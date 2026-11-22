@@ -5585,6 +5585,943 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:2:263",
+   "ar": "كلام طيب وعفو عما بدر مِن السائل مِن إلحافٍ في السؤال، خير من صدقة يتبعها من المتصدق أذى وإساءة. والله غني عن صدقات العباد، حليم لا يعاجلهم بالعقوبة.",
+   "sentences": [
+    "Ọ̀rọ̀ dáadáa àti àforíjìn fún ohun tí ó ti ọ̀dọ̀ olùtọrọ wá nínú títẹnumọ́ ìtọrọ – ní ti sàráà tí olùtọrẹ fi ìpalára àti ìwà àìdáa tẹ̀lé – “lóore ju sàráà tí ìpalára tẹ̀lé. Allāhu sì ni Ọlọ́rọ̀” [al-Baƙarah 2:263, ìtumọ̀ al-Ƙur’ān ti Mikail]",
+    "– kò bùkátà sí sàráà àwọn ẹrú Rẹ̀ –, Aláfaradà sì ni, tí kì í kánjú fi ìyà jẹ wọ́n."
+   ],
+   "text": "Ọ̀rọ̀ dáadáa àti àforíjìn fún ohun tí ó ti ọ̀dọ̀ olùtọrọ wá nínú títẹnumọ́ ìtọrọ – ní ti sàráà tí olùtọrẹ fi ìpalára àti ìwà àìdáa tẹ̀lé – “lóore ju sàráà tí ìpalára tẹ̀lé. Allāhu sì ni Ọlọ́rọ̀” [al-Baƙarah 2:263, ìtumọ̀ al-Ƙur’ān ti Mikail] – kò bùkátà sí sàráà àwọn ẹrú Rẹ̀ –, Aláfaradà sì ni, tí kì í kánjú fi ìyà jẹ wọ́n.",
+   "backSentences": [
+    "Kind speech and pardon for what came from the asker in pressing his asking – as against a charity the giver follows with harm and ill conduct – \"is better than a charity followed by harm. And Allah is the Rich\" [2:263, translation of the meanings by Mikail]",
+    "– He has no need of the charities of His servants –, and He is the Forbearing, who does not hasten to punish them."
+   ],
+   "backTranslation": "Kind speech and pardon for what came from the asker in pressing his asking – as against a charity the giver follows with harm and ill conduct – \"is better than a charity followed by harm. And Allah is the Rich\" [2:263, translation of the meanings by Mikail] – He has no need of the charities of His servants –, and He is the Forbearing, who does not hasten to punish them.",
+   "glossaryTerms": [],
+   "termExceptions": {
+    "m.allah": "rendered inside Mikail's quote «Allāhu sì ni Ọlọ́rọ̀», which our data writes in decomposed Unicode (NFD), so the byte match misses the render"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:263",
+     "sura": 2,
+     "aya": 263,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "lóore ju sàráà tí ìpalára tẹ̀lé. Allāhu sì ni Ọlọ́rọ̀",
+     "ar": "خَيْرٌ مِّن صَدَقَةٍ يَتْبَعُهَا أَذًى ۗ وَاللَّهُ غَنِيٌّ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:264",
+   "ar": "يا من آمنتم بالله واليوم الآخر لا تُذْهِبُوا ثواب ما تتصدقون به بالمنِّ والأذى، فهذا شبيه بالذي يخرج ماله ليراه الناس، فيُثنوا عليه، وهو لا يؤمن بالله ولا يوقن باليوم الآخر، فمثل ذلك مثل حجر أملس عليه تراب هطل عليه مطر غزير فأزاح عنه التراب، فتركه أملس لا شيء عليه، فكذلك هؤلاء المراؤون تضمحلُّ أعمالهم عند الله، ولا يجدون شيئًا من الثواب على ما أنفقوه. والله لا يوفق الكافرين لإصابة الحق في نفقاتهم وغيرها.",
+   "sentences": [
+    "Ẹ̀yin tí ẹ gbàgbọ́ nínú Allāhu àti Ọjọ́ Ìkẹ́yìn, ẹ má ṣe pa ẹ̀san ohun tí ẹ ń fi tọrẹ rẹ́ pẹ̀lú ìrègún àti ìpalára; èyí jọ ẹni tí ń ná dúkìá rẹ̀ kí àwọn ènìyàn lè rí i, kí wọ́n sì máa yìn ín, tí kò sì gbàgbọ́ nínú Allāhu, tí kò sì ní àmọ̀dájú nípa Ọjọ́ Ìkẹ́yìn; àpèjúwe ìyẹn dà bí àpáta kan tí ó jọ̀lọ̀, tí erùpẹ̀ wà lórí rẹ̀, tí òjò ńlá rọ̀ sí i, tí ó gbá erùpẹ̀ kúrò lórí rẹ̀, tí ó sì fi í sílẹ̀ ní jíjọ̀lọ̀ láìsí kiní kan lórí rẹ̀; bẹ́ẹ̀ ni àwọn aláṣehàn wọ̀nyí, iṣẹ́ wọn ń parẹ́ lọ́dọ̀ Allāhu, wọn kò sì níí rí kiní kan nínú ẹ̀san lórí ohun tí wọ́n ná.",
+    "Allāhu kò sì níí fún àwọn aláìgbàgbọ́ ní àṣeyọrí láti dé ibi òdodo nínú ìnáwó wọn àti nínú ohun mìíràn."
+   ],
+   "text": "Ẹ̀yin tí ẹ gbàgbọ́ nínú Allāhu àti Ọjọ́ Ìkẹ́yìn, ẹ má ṣe pa ẹ̀san ohun tí ẹ ń fi tọrẹ rẹ́ pẹ̀lú ìrègún àti ìpalára; èyí jọ ẹni tí ń ná dúkìá rẹ̀ kí àwọn ènìyàn lè rí i, kí wọ́n sì máa yìn ín, tí kò sì gbàgbọ́ nínú Allāhu, tí kò sì ní àmọ̀dájú nípa Ọjọ́ Ìkẹ́yìn; àpèjúwe ìyẹn dà bí àpáta kan tí ó jọ̀lọ̀, tí erùpẹ̀ wà lórí rẹ̀, tí òjò ńlá rọ̀ sí i, tí ó gbá erùpẹ̀ kúrò lórí rẹ̀, tí ó sì fi í sílẹ̀ ní jíjọ̀lọ̀ láìsí kiní kan lórí rẹ̀; bẹ́ẹ̀ ni àwọn aláṣehàn wọ̀nyí, iṣẹ́ wọn ń parẹ́ lọ́dọ̀ Allāhu, wọn kò sì níí rí kiní kan nínú ẹ̀san lórí ohun tí wọ́n ná. Allāhu kò sì níí fún àwọn aláìgbàgbọ́ ní àṣeyọrí láti dé ibi òdodo nínú ìnáwó wọn àti nínú ohun mìíràn.",
+   "backSentences": [
+    "O you who believe in Allah and the Last Day, do not wipe out the reward of what you give in charity with reproach and harm; this resembles the one who spends his wealth so that people may see him and praise him, while he does not believe in Allah and has no certainty about the Last Day; the likeness of that is a smooth rock with soil on it, on which heavy rain fell, swept the soil off it and left it smooth with nothing on it; so are these show-offs: their deeds vanish with Allah, and they will find nothing of reward for what they spent.",
+    "And Allah will not grant the disbelievers success in reaching the truth in their spending and in other things."
+   ],
+   "backTranslation": "O you who believe in Allah and the Last Day, do not wipe out the reward of what you give in charity with reproach and harm; this resembles the one who spends his wealth so that people may see him and praise him, while he does not believe in Allah and has no certainty about the Last Day; the likeness of that is a smooth rock with soil on it, on which heavy rain fell, swept the soil off it and left it smooth with nothing on it; so are these show-offs: their deeds vanish with Allah, and they will find nothing of reward for what they spent. And Allah will not grant the disbelievers success in reaching the truth in their spending and in other things.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:265",
+   "ar": "ومثل الذين ينفقون أموالهم طلبًا لرضا الله واعتقادًا راسخًا بصدق وعده، كمثل بستان عظيم بأرض عالية طيبة هطلت عليه أمطار غزيرة، فتضاعفت ثمراته، وإن لم تسقط عليه الأمطار الغزيرة فيكفيه رذاذ المطر ليعطي الثمرة المضاعفة، وكذلك نفقات المخلصين تُقبل عند الله وتُضاعف، قلَّت أم كثُرت، فالله المُطَّلِع على السرائر، البصير بالظواهر والبواطن، يثيب كلا بحسب إخلاصه.",
+   "sentences": [
+    "Àpèjúwe àwọn tí ń ná dúkìá wọn láti wá ìyọ́nú Allāhu àti pẹ̀lú ìgbàgbọ́ tí ó rinlẹ̀ nínú òdodo àdéhùn Rẹ̀ dà bí ọgbà oko ńlá kan lórí ilẹ̀ gíga tí ó dára, tí òjò ńlá rọ̀ sí, tí àwọn èso rẹ̀ sì di ìlọ́po méjì; tí òjò ńlá kò bá sì rọ̀ sí i, ìrì òjò tó fún un láti mú èso ìlọ́po méjì jáde; bẹ́ẹ̀ ni ìnáwó àwọn olóòótọ́-ọkàn ṣe ń jẹ́ títẹ́wọ́gbà lọ́dọ̀ Allāhu, tí a sì ń ṣe àdìpèlé rẹ̀, ìbáà kéré tàbí kí ó pọ̀; nítorí pé Allāhu ni Ẹni tí ó mọ àṣírí, Olùríran nípa ohun tí ó hàn àti ohun tí ó pamọ́, Ó sì ń san olúkúlùkù ní ẹ̀san gẹ́gẹ́ bí mímọ́-inú rẹ̀."
+   ],
+   "text": "Àpèjúwe àwọn tí ń ná dúkìá wọn láti wá ìyọ́nú Allāhu àti pẹ̀lú ìgbàgbọ́ tí ó rinlẹ̀ nínú òdodo àdéhùn Rẹ̀ dà bí ọgbà oko ńlá kan lórí ilẹ̀ gíga tí ó dára, tí òjò ńlá rọ̀ sí, tí àwọn èso rẹ̀ sì di ìlọ́po méjì; tí òjò ńlá kò bá sì rọ̀ sí i, ìrì òjò tó fún un láti mú èso ìlọ́po méjì jáde; bẹ́ẹ̀ ni ìnáwó àwọn olóòótọ́-ọkàn ṣe ń jẹ́ títẹ́wọ́gbà lọ́dọ̀ Allāhu, tí a sì ń ṣe àdìpèlé rẹ̀, ìbáà kéré tàbí kí ó pọ̀; nítorí pé Allāhu ni Ẹni tí ó mọ àṣírí, Olùríran nípa ohun tí ó hàn àti ohun tí ó pamọ́, Ó sì ń san olúkúlùkù ní ẹ̀san gẹ́gẹ́ bí mímọ́-inú rẹ̀.",
+   "backSentences": [
+    "The likeness of those who spend their wealth seeking the pleasure of Allah and with a firm belief in the truth of His promise is a great garden on high, good ground, on which heavy rain fell and its fruits doubled; and if heavy rain does not fall on it, the drizzle suffices it to bring out double fruit; so the spending of the sincere is accepted with Allah and multiplied, be it little or much; for Allah is the One who knows the secrets, the Seer of what is apparent and what is hidden, and He rewards each according to his sincerity."
+   ],
+   "backTranslation": "The likeness of those who spend their wealth seeking the pleasure of Allah and with a firm belief in the truth of His promise is a great garden on high, good ground, on which heavy rain fell and its fruits doubled; and if heavy rain does not fall on it, the drizzle suffices it to bring out double fruit; so the spending of the sincere is accepted with Allah and multiplied, be it little or much; for Allah is the One who knows the secrets, the Seer of what is apparent and what is hidden, and He rewards each according to his sincerity.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:266",
+   "ar": "أيرغب الواحد منكم أن يكون له بستان فيه النخيل والأعناب، تجري من تحت أشجارِه المياه العذبة، وله فيه من كل ألوان الثمرات، وقد بلغ الكِبَر، ولا يستطيع أن يغرس مثل هذا الغرس، وله أولاد صغار في حاجة إلى هذا البستان وفي هذه الحالة هبَّت عليه ريح شديدة، فيها نار محرقة فأحرقته؛ وهكذا حال غير المخلصين في نفقاتهم، يأتون يوم القيامة ولا حسنة لهم. وبمثل هذا البيان يبيِّن الله لكم ما ينفعكم؛ كي تتأملوا، فتخلصوا نفقاتكم لله.",
+   "sentences": [
+    "Ṣé ẹnì kan nínú yín nífẹ̀ẹ́ sí kí ó ní ọgbà oko kan tí dàbínù àti àjàrà wà nínú rẹ̀, tí omi dídùn ń ṣàn lábẹ́ àwọn igi rẹ̀, tí oríṣiríṣi èso gbogbo sì wà fún un nínú rẹ̀, tí ogbó sì ti dé bá a, tí kò sì lè gbin irú ọ̀gbìn yìí mọ́, tí ó sì ní àwọn ọmọ kékeré tí wọ́n bùkátà sí ọgbà oko yìí, ní ipò yìí ni atẹ́gùn líle tí iná jíjó wà nínú rẹ̀ fẹ́ lù ú, tí ó sì jó o?",
+    "Báyìí ni ipò àwọn tí kò ní mímọ́-inú nínú ìnáwó wọn ṣe rí, wọn yóò wá ní Ọjọ́ Àjíǹde láìní iṣẹ́ rere kankan.",
+    "Pẹ̀lú irú àlàyé yìí ni Allāhu ń ṣàlàyé ohun tí ó ṣe yín ní àǹfààní fún yín;",
+    "kí ẹ lè ronú, kí ẹ sì ṣe ìnáwó yín ní mímọ́ fún Allāhu."
+   ],
+   "text": "Ṣé ẹnì kan nínú yín nífẹ̀ẹ́ sí kí ó ní ọgbà oko kan tí dàbínù àti àjàrà wà nínú rẹ̀, tí omi dídùn ń ṣàn lábẹ́ àwọn igi rẹ̀, tí oríṣiríṣi èso gbogbo sì wà fún un nínú rẹ̀, tí ogbó sì ti dé bá a, tí kò sì lè gbin irú ọ̀gbìn yìí mọ́, tí ó sì ní àwọn ọmọ kékeré tí wọ́n bùkátà sí ọgbà oko yìí, ní ipò yìí ni atẹ́gùn líle tí iná jíjó wà nínú rẹ̀ fẹ́ lù ú, tí ó sì jó o? Báyìí ni ipò àwọn tí kò ní mímọ́-inú nínú ìnáwó wọn ṣe rí, wọn yóò wá ní Ọjọ́ Àjíǹde láìní iṣẹ́ rere kankan. Pẹ̀lú irú àlàyé yìí ni Allāhu ń ṣàlàyé ohun tí ó ṣe yín ní àǹfààní fún yín; kí ẹ lè ronú, kí ẹ sì ṣe ìnáwó yín ní mímọ́ fún Allāhu.",
+   "backSentences": [
+    "Would one of you like to have a garden with date palms and grapevines in it, with sweet water flowing under its trees, and every kind of fruit for him in it, while old age has reached him and he can no longer plant the like of this planting, and he has small children who need this garden, and in this state a violent wind with burning fire in it blows on it and burns it?",
+    "Such is the state of those who have no sincerity in their spending: they will come on the Day of Resurrection with no good deed at all.",
+    "With such an explanation Allah makes clear to you what benefits you;",
+    "so that you may reflect and make your spending pure for Allah."
+   ],
+   "backTranslation": "Would one of you like to have a garden with date palms and grapevines in it, with sweet water flowing under its trees, and every kind of fruit for him in it, while old age has reached him and he can no longer plant the like of this planting, and he has small children who need this garden, and in this state a violent wind with burning fire in it blows on it and burns it? Such is the state of those who have no sincerity in their spending: they will come on the Day of Resurrection with no good deed at all. With such an explanation Allah makes clear to you what benefits you; so that you may reflect and make your spending pure for Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:268",
+   "ar": "هذا البخل واختيار الرديء للصدقة من الشيطان الذي يخوفكم الفقر، ويغريكم بالبخل، ويأمركم بالمعاصي ومخالفة الله تعالى، والله سبحانه وتعالى يعدكم على إنفاقكم غفرانًا لذنوبكم ورزقا واسعا. والله واسع الفضل، عليم بالأعمال والنيَّات.",
+   "sentences": [
+    "Ahun yìí àti ṣíṣa èyí tí kò dára fún sàráà ti ọ̀dọ̀ aṣ-Ṣaetọ̄n wá, ẹni tí ń fi òṣì dẹ́rù bà yín, tí ń tàn yín sí ahun, tí ó sì ń pa yín láṣẹ ẹ̀ṣẹ̀ àti ìyapa Allāhu – Ẹni gíga –; Allāhu – mímọ́ ni fún Un, Ẹni gíga – sì ń ṣe àdéhùn àforíjìn àwọn ẹ̀ṣẹ̀ yín àti arísìkí tí ó gbòòrò fún yín lórí ìnáwó yín.",
+    "Allāhu gbòòrò ní oore àjùlọ, Onímọ̀ sì ni nípa àwọn iṣẹ́ àti àwọn èròǹgbà."
+   ],
+   "text": "Ahun yìí àti ṣíṣa èyí tí kò dára fún sàráà ti ọ̀dọ̀ aṣ-Ṣaetọ̄n wá, ẹni tí ń fi òṣì dẹ́rù bà yín, tí ń tàn yín sí ahun, tí ó sì ń pa yín láṣẹ ẹ̀ṣẹ̀ àti ìyapa Allāhu – Ẹni gíga –; Allāhu – mímọ́ ni fún Un, Ẹni gíga – sì ń ṣe àdéhùn àforíjìn àwọn ẹ̀ṣẹ̀ yín àti arísìkí tí ó gbòòrò fún yín lórí ìnáwó yín. Allāhu gbòòrò ní oore àjùlọ, Onímọ̀ sì ni nípa àwọn iṣẹ́ àti àwọn èròǹgbà.",
+   "backSentences": [
+    "This miserliness and choosing what is not good for charity come from Satan, who frightens you with poverty, lures you to miserliness and commands you to sins and to opposing Allah – the Exalted –; and Allah – glory be to Him, the Exalted – promises you forgiveness of your sins and ample provision for your spending.",
+    "Allah is vast in bounty, and He is Knowing of deeds and intentions."
+   ],
+   "backTranslation": "This miserliness and choosing what is not good for charity come from Satan, who frightens you with poverty, lures you to miserliness and commands you to sins and to opposing Allah – the Exalted –; and Allah – glory be to Him, the Exalted – promises you forgiveness of your sins and ample provision for your spending. Allah is vast in bounty, and He is Knowing of deeds and intentions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:270",
+   "ar": "وما أعطيتم من مال أو غيره كثير أو قليل تتصدقون به ابتغاء مرضات الله أو أوجبتم على أنفسكم شيئًا من مال أو غيره، فإن الله يعلمه، وهو المُطَّلِع على نياتكم، وسوف يثيبكم على ذلك. ومَن منع حق الله فهو ظالم، والظالمون ليس لهم أنصار يمنعونهم من عذاب الله.",
+   "sentences": [
+    "Ohunkóhun tí ẹ bá fún ní dúkìá tàbí ohun mìíràn, ó pọ̀ tàbí ó kéré, tí ẹ fi ń tọrẹ láti wá ìyọ́nú Allāhu, tàbí tí ẹ ṣe ní dandan fún ara yín nínú dúkìá tàbí ohun mìíràn, dájúdájú Allāhu mọ̀ ọ́n, Òun sì ni Ẹni tí ó mọ èròǹgbà yín, Ó sì máa san yín ní ẹ̀san lórí rẹ̀.",
+    "Ẹni tí ó bá dí ẹ̀tọ́ Allāhu lọ́wọ́, alábòsí ni, àwọn alábòsí kò sì ní olùrànlọ́wọ́ tí yóò dáàbò bò wọ́n kúrò nínú ìyà Allāhu."
+   ],
+   "text": "Ohunkóhun tí ẹ bá fún ní dúkìá tàbí ohun mìíràn, ó pọ̀ tàbí ó kéré, tí ẹ fi ń tọrẹ láti wá ìyọ́nú Allāhu, tàbí tí ẹ ṣe ní dandan fún ara yín nínú dúkìá tàbí ohun mìíràn, dájúdájú Allāhu mọ̀ ọ́n, Òun sì ni Ẹni tí ó mọ èròǹgbà yín, Ó sì máa san yín ní ẹ̀san lórí rẹ̀. Ẹni tí ó bá dí ẹ̀tọ́ Allāhu lọ́wọ́, alábòsí ni, àwọn alábòsí kò sì ní olùrànlọ́wọ́ tí yóò dáàbò bò wọ́n kúrò nínú ìyà Allāhu.",
+   "backSentences": [
+    "Whatever you give of wealth or other things, much or little, giving it in charity to seek the pleasure of Allah, or whatever of wealth or other things you make binding on yourselves, Allah surely knows it; He is the One who knows your intentions, and He will reward you for it.",
+    "Whoever withholds the right of Allah is a wrongdoer, and the wrongdoers have no helpers to protect them from the punishment of Allah."
+   ],
+   "backTranslation": "Whatever you give of wealth or other things, much or little, giving it in charity to seek the pleasure of Allah, or whatever of wealth or other things you make binding on yourselves, Allah surely knows it; He is the One who knows your intentions, and He will reward you for it. Whoever withholds the right of Allah is a wrongdoer, and the wrongdoers have no helpers to protect them from the punishment of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:271",
+   "ar": "إن تظهروا ما تتصدقون به لله فنِعْمَ ما تصدقتم به، وإن تسرُّوا بها، وتعطوها الفقراء فهذا أفضل لكم؛ لأنه أبعد عن الرياء، وفي الصدقة -مع الإخلاص- محو لذنوبكم. والله الذي يعلم دقائق الأمور، لا يخفى عليه شيء من أحوالكم، وسيجازي كلا بعمله.",
+   "sentences": [
+    "Tí ẹ bá ṣàfihàn ohun tí ẹ̀ ń fi tọrẹ fún Allāhu, ohun tí ẹ fi tọrẹ dára; tí ẹ bá sì fi pamọ́, tí ẹ fún àwọn aláìní, èyí lóore jùlọ fún yín;",
+    "nítorí pé ó jìnnà jù sí ṣekárími, àti pé nínú sàráà – pẹ̀lú mímọ́-inú – ni ìparẹ́ àwọn ẹ̀ṣẹ̀ yín wà.",
+    "Allāhu tí ó mọ àwọn ọ̀rọ̀ tí ó farasin, kiní kan kò pamọ́ fún Un nínú ìṣesí yín, Ó sì máa san olúkúlùkù ní ẹ̀san iṣẹ́ rẹ̀."
+   ],
+   "text": "Tí ẹ bá ṣàfihàn ohun tí ẹ̀ ń fi tọrẹ fún Allāhu, ohun tí ẹ fi tọrẹ dára; tí ẹ bá sì fi pamọ́, tí ẹ fún àwọn aláìní, èyí lóore jùlọ fún yín; nítorí pé ó jìnnà jù sí ṣekárími, àti pé nínú sàráà – pẹ̀lú mímọ́-inú – ni ìparẹ́ àwọn ẹ̀ṣẹ̀ yín wà. Allāhu tí ó mọ àwọn ọ̀rọ̀ tí ó farasin, kiní kan kò pamọ́ fún Un nínú ìṣesí yín, Ó sì máa san olúkúlùkù ní ẹ̀san iṣẹ́ rẹ̀.",
+   "backSentences": [
+    "If you show what you give in charity for Allah, what you gave is good; and if you conceal it and give it to the poor, that is better for you;",
+    "because it is farther from showing off, and in charity – with sincerity – is the wiping out of your sins.",
+    "Allah, who knows the hidden fine points of matters, nothing of your states is hidden from Him, and He will reward each for his deed."
+   ],
+   "backTranslation": "If you show what you give in charity for Allah, what you gave is good; and if you conceal it and give it to the poor, that is better for you; because it is farther from showing off, and in charity – with sincerity – is the wiping out of your sins. Allah, who knows the hidden fine points of matters, nothing of your states is hidden from Him, and He will reward each for his deed.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:272",
+   "ar": "لست -أيها الرسول- مسئولا عن توفيق الكافرين للهداية، ولكن الله يشرح صدور مَن يشاء لدينه، ويوفقه له. وما تبذلوا من مال يَعُدْ عليكم نَفْعُه من الله، والمؤمنون لا ينفقون إلا طلبًا لمرضاة الله. وما تنفقوا من مال -مخلصين لله- توفوا ثوابه، ولا تُنْقَصُوا شيئا من ذلك. وفي الآية إثبات صفة الوجه لله تعالى على ما يليق به سبحانه.",
+   "sentences": [
+    "Ìwọ – Òjíṣẹ́ – kò ní ojúṣe láti fún àwọn aláìgbàgbọ́ ní àṣeyọrí sí ìmọ̀nà, ṣùgbọ́n Allāhu ń ṣí ọkàn ẹni tí Ó bá fẹ́ payá sí ẹ̀sìn Rẹ̀, Ó sì ń fún un ní àṣeyọrí sí i.",
+    "Ohunkóhun tí ẹ bá ná nínú dúkìá, àǹfààní rẹ̀ yóò padà sí ọ̀dọ̀ yín láti ọ̀dọ̀ Allāhu; àwọn onígbàgbọ́ òdodo kì í sì náwó àfi láti wá ìyọ́nú Allāhu.",
+    "Ohunkóhun tí ẹ bá ná nínú dúkìá – ní mímọ́-inú fún Allāhu –, a ó san ẹ̀san rẹ̀ fún yín ní ẹ̀kúnrẹ́rẹ́, a kò sì níí dín kiní kan kù nínú rẹ̀ fún yín.",
+    "Nínú āyah yìí ni ìfìdímúlẹ̀ ìròyìn ojú wà fún Allāhu – Ẹni gíga – gẹ́gẹ́ bí ó ṣe yẹ Ẹ – mímọ́ ni fún Un –."
+   ],
+   "text": "Ìwọ – Òjíṣẹ́ – kò ní ojúṣe láti fún àwọn aláìgbàgbọ́ ní àṣeyọrí sí ìmọ̀nà, ṣùgbọ́n Allāhu ń ṣí ọkàn ẹni tí Ó bá fẹ́ payá sí ẹ̀sìn Rẹ̀, Ó sì ń fún un ní àṣeyọrí sí i. Ohunkóhun tí ẹ bá ná nínú dúkìá, àǹfààní rẹ̀ yóò padà sí ọ̀dọ̀ yín láti ọ̀dọ̀ Allāhu; àwọn onígbàgbọ́ òdodo kì í sì náwó àfi láti wá ìyọ́nú Allāhu. Ohunkóhun tí ẹ bá ná nínú dúkìá – ní mímọ́-inú fún Allāhu –, a ó san ẹ̀san rẹ̀ fún yín ní ẹ̀kúnrẹ́rẹ́, a kò sì níí dín kiní kan kù nínú rẹ̀ fún yín. Nínú āyah yìí ni ìfìdímúlẹ̀ ìròyìn ojú wà fún Allāhu – Ẹni gíga – gẹ́gẹ́ bí ó ṣe yẹ Ẹ – mímọ́ ni fún Un –.",
+   "backSentences": [
+    "You – Messenger – are not responsible for granting the disbelievers success to guidance, but Allah opens wide the heart of whom He wills to His religion and grants him success to it.",
+    "Whatever wealth you spend, its benefit returns to you from Allah; and the believers do not spend except to seek the pleasure of Allah.",
+    "Whatever wealth you spend – sincere to Allah –, its reward will be paid to you in full, and nothing of it will be reduced for you.",
+    "In this ayah is the affirmation of the attribute of the Face for Allah – the Exalted – as befits Him – glory be to Him –."
+   ],
+   "backTranslation": "You – Messenger – are not responsible for granting the disbelievers success to guidance, but Allah opens wide the heart of whom He wills to His religion and grants him success to it. Whatever wealth you spend, its benefit returns to you from Allah; and the believers do not spend except to seek the pleasure of Allah. Whatever wealth you spend – sincere to Allah –, its reward will be paid to you in full, and nothing of it will be reduced for you. In this ayah is the affirmation of the attribute of the Face for Allah – the Exalted – as befits Him – glory be to Him –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:274",
+   "ar": "الذين يُخْرجون أموالهم مرضاة لله ليلا ونهارًا مسرِّين ومعلنين، فلهم أجرهم عند ربهم، ولا خوف عليهم فيما يستقبلونه من أمر الآخرة، ولا هم يحزنون على ما فاتهم من حظوظ الدنيا. ذلك التشريع الإلهي الحكيم هو منهاج الإسلام في الإنفاق لما فيه مِن سدِّ حاجة الفقراء في كرامة وعزة، وتطهير مال الأغنياء، وتحقيق التعاون على البر والتقوى؛ ابتغاء وجه الله دون قهر أو إكراه.",
+   "sentences": [
+    "Àwọn tí ń ná dúkìá wọn fún ìyọ́nú Allāhu ní òru àti ní ọ̀sán, ní ìkọ̀kọ̀ àti ní gbangba, “ẹ̀san wọn ń bẹ fún wọn ní ọ̀dọ̀ Olúwa wọn. Kò sí ìpáyà fún wọn” [al-Baƙarah 2:274, ìtumọ̀ al-Ƙur’ān ti Mikail] – nínú ohun tí wọn yóò bá pàdé nínú ọ̀rọ̀ Ọjọ́ Ìkẹ́yìn –, wọn kò sì níí banújẹ́ lórí ohun tí ó bọ́ lọ́wọ́ wọn nínú ìpín ayé.",
+    "Òfin àtọ̀runwá tí ó kún fún ọgbọ́n yìí ni ọ̀nà Islām nínú ìnáwó, nítorí ohun tí ó wà nínú rẹ̀ nínú dídí bùkátà àwọn aláìní pẹ̀lú àpọ́nlé àti iyì, fífọ dúkìá àwọn ọlọ́rọ̀ mọ́, àti mímú ìfọwọ́sowọ́pọ̀ lórí rere àti ìbẹ̀rù Allāhu ṣẹ;",
+    "láti fi wá ojú Allāhu, láìsí ìfipá mú tàbí ìfagbára mú."
+   ],
+   "text": "Àwọn tí ń ná dúkìá wọn fún ìyọ́nú Allāhu ní òru àti ní ọ̀sán, ní ìkọ̀kọ̀ àti ní gbangba, “ẹ̀san wọn ń bẹ fún wọn ní ọ̀dọ̀ Olúwa wọn. Kò sí ìpáyà fún wọn” [al-Baƙarah 2:274, ìtumọ̀ al-Ƙur’ān ti Mikail] – nínú ohun tí wọn yóò bá pàdé nínú ọ̀rọ̀ Ọjọ́ Ìkẹ́yìn –, wọn kò sì níí banújẹ́ lórí ohun tí ó bọ́ lọ́wọ́ wọn nínú ìpín ayé. Òfin àtọ̀runwá tí ó kún fún ọgbọ́n yìí ni ọ̀nà Islām nínú ìnáwó, nítorí ohun tí ó wà nínú rẹ̀ nínú dídí bùkátà àwọn aláìní pẹ̀lú àpọ́nlé àti iyì, fífọ dúkìá àwọn ọlọ́rọ̀ mọ́, àti mímú ìfọwọ́sowọ́pọ̀ lórí rere àti ìbẹ̀rù Allāhu ṣẹ; láti fi wá ojú Allāhu, láìsí ìfipá mú tàbí ìfagbára mú.",
+   "backSentences": [
+    "Those who spend their wealth for the pleasure of Allah by night and by day, secretly and openly, \"their reward is with their Lord. There is no fear for them\" [2:274, translation of the meanings by Mikail] – in what they will meet of the matter of the Last Day –, nor will they grieve over what slipped from them of the share of this world.",
+    "This wise divine law is the way of Islam in spending, because of what is in it of meeting the need of the poor with honour and dignity, cleansing the wealth of the rich, and bringing about cooperation in goodness and the fear of Allah;",
+    "to seek the Face of Allah, without force or compulsion."
+   ],
+   "backTranslation": "Those who spend their wealth for the pleasure of Allah by night and by day, secretly and openly, \"their reward is with their Lord. There is no fear for them\" [2:274, translation of the meanings by Mikail] – in what they will meet of the matter of the Last Day –, nor will they grieve over what slipped from them of the share of this world. This wise divine law is the way of Islam in spending, because of what is in it of meeting the need of the poor with honour and dignity, cleansing the wealth of the rich, and bringing about cooperation in goodness and the fear of Allah; to seek the Face of Allah, without force or compulsion.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.islam",
+    "m.taqwa"
+   ],
+   "termExceptions": {
+    "m.rabb": "rendered inside Mikail's quote «ní ọ̀dọ̀ Olúwa wọn», which our data writes in decomposed Unicode (NFD), so the byte match misses the render"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:274",
+     "sura": 2,
+     "aya": 274,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ẹ̀san wọn ń bẹ fún wọn ní ọ̀dọ̀ Olúwa wọn. Kò sí ìpáyà fún wọn",
+     "ar": "فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:275",
+   "ar": "الذين يتعاملون بالربا -وهو الزيادة على رأس المال- لا يقومون في الآخرة من قبورهم إلا كما يقوم الذي يتخبطه الشيطان من الجنون؛ ذلك لأنهم قالوا: إنما البيع مثل الربا، في أن كلا منهما حلال، ويؤدي إلى زيادة المال، فأكذبهم الله، وبيَّن أنه أحل البيع وحرَّم الربا؛ لما في البيع والشراء من نفع للأفراد والجماعات، ولما في الربا من استغلال وضياع وهلاك. فمن بلغه نهي الله عن الربا فارتدع، فله ما مضى قبل أن يبلغه التحريم لا إثم عليه فيه، وأمره إلى الله فيما يستقبل من زمانه، فإن استمرَّ على توبته فالله لا يضيع أجر المحسنين، ومن عاد إلى الربا ففعله بعد بلوغه نهي الله عنه، فقد استوجب العقوبة، وقامت عليه الحجة، ولهذا قال سبحانه: (فَأُولَئِكَ أَصْحَابُ النَّارِ هُمْ فِيهَا خَالِدُونَ)",
+   "sentences": [
+    "Àwọn tí ń ṣe òwò èlé – òun ni àlékún lórí ojú-owó – “kò níí dìde (nínú sàréè) àfi bí ẹni tí aṣ-Ṣaetọ̄n fọwọ́ bà tí ń ta gẹ̀ẹ́gẹ̀ẹ́ yó ṣe dìde” [al-Baƙarah 2:275, ìtumọ̀ al-Ƙur’ān ti Mikail] – ní Ọjọ́ Ìkẹ́yìn, nítorí wèrè –;",
+    "Ìyẹn nítorí pé wọ́n sọ pé: Òwò ṣíṣe dà bí èlé, ní ti pé méjèèjì jẹ́ ẹ̀tọ́, wọ́n sì ń mú àlékún bá dúkìá; Allāhu sì pè wọ́n ní òpùrọ́, Ó ṣàlàyé pé Òun ṣe òwò ṣíṣe ní ẹ̀tọ́, Ó sì ṣe èlé ní èèwọ̀;",
+    "nítorí àǹfààní tí ó wà nínú títà àti rírà fún ẹnì kọ̀ọ̀kan àti fún àwùjọ, àti nítorí ìrẹ́jẹ, òfò àti ìparun tí ó wà nínú èlé.",
+    "Ẹni tí ìkọ̀ Allāhu nípa èlé bá dé bá, tí ó sì jáwọ́, tirẹ̀ ni èyí tí ó ti kọjá ṣáájú kí èèwọ̀ náà tó dé bá a, kò sí ẹ̀ṣẹ̀ fún un nínú rẹ̀, ọ̀rọ̀ rẹ̀ sì di ọ̀dọ̀ Allāhu nínú ohun tí ó ṣẹ́kù nínú ìgbà rẹ̀; tí ó bá tẹ̀síwájú nínú ìronúpìwàdà rẹ̀, Allāhu kò níí fi ẹ̀san àwọn olùṣe-rere ráre; ẹni tí ó bá sì padà sí èlé, ó ṣe é lẹ́yìn tí ìkọ̀ Allāhu ti dé bá a, ó ti lẹ́tọ̀ọ́ sí ìyà, ẹ̀rí sì ti fìdí múlẹ̀ lórí rẹ̀; nítorí ìyẹn ni Ó – mímọ́ ni fún Un – fi sọ pé: “àwọn wọ̀nyẹn ni èrò inú Iná. Olùṣegbére sì ni wọ́n nínú rẹ̀” [al-Baƙarah 2:275, ìtumọ̀ al-Ƙur’ān ti Mikail]."
+   ],
+   "text": "Àwọn tí ń ṣe òwò èlé – òun ni àlékún lórí ojú-owó – “kò níí dìde (nínú sàréè) àfi bí ẹni tí aṣ-Ṣaetọ̄n fọwọ́ bà tí ń ta gẹ̀ẹ́gẹ̀ẹ́ yó ṣe dìde” [al-Baƙarah 2:275, ìtumọ̀ al-Ƙur’ān ti Mikail] – ní Ọjọ́ Ìkẹ́yìn, nítorí wèrè –; Ìyẹn nítorí pé wọ́n sọ pé: Òwò ṣíṣe dà bí èlé, ní ti pé méjèèjì jẹ́ ẹ̀tọ́, wọ́n sì ń mú àlékún bá dúkìá; Allāhu sì pè wọ́n ní òpùrọ́, Ó ṣàlàyé pé Òun ṣe òwò ṣíṣe ní ẹ̀tọ́, Ó sì ṣe èlé ní èèwọ̀; nítorí àǹfààní tí ó wà nínú títà àti rírà fún ẹnì kọ̀ọ̀kan àti fún àwùjọ, àti nítorí ìrẹ́jẹ, òfò àti ìparun tí ó wà nínú èlé. Ẹni tí ìkọ̀ Allāhu nípa èlé bá dé bá, tí ó sì jáwọ́, tirẹ̀ ni èyí tí ó ti kọjá ṣáájú kí èèwọ̀ náà tó dé bá a, kò sí ẹ̀ṣẹ̀ fún un nínú rẹ̀, ọ̀rọ̀ rẹ̀ sì di ọ̀dọ̀ Allāhu nínú ohun tí ó ṣẹ́kù nínú ìgbà rẹ̀; tí ó bá tẹ̀síwájú nínú ìronúpìwàdà rẹ̀, Allāhu kò níí fi ẹ̀san àwọn olùṣe-rere ráre; ẹni tí ó bá sì padà sí èlé, ó ṣe é lẹ́yìn tí ìkọ̀ Allāhu ti dé bá a, ó ti lẹ́tọ̀ọ́ sí ìyà, ẹ̀rí sì ti fìdí múlẹ̀ lórí rẹ̀; nítorí ìyẹn ni Ó – mímọ́ ni fún Un – fi sọ pé: “àwọn wọ̀nyẹn ni èrò inú Iná. Olùṣegbére sì ni wọ́n nínú rẹ̀” [al-Baƙarah 2:275, ìtumọ̀ al-Ƙur’ān ti Mikail].",
+   "backSentences": [
+    "Those who deal in usury – which is the increase over the capital – \"will not rise (from the grave) except as rises the one whom Satan has touched and who staggers\" [2:275, translation of the meanings by Mikail] – on the Last Day, because of madness –;",
+    "That is because they said: Trade is like usury, in that both are lawful and bring increase to wealth; and Allah called them liars and made clear that He has made trade lawful and usury unlawful;",
+    "because of the benefit in selling and buying for individuals and for society, and because of the exploitation, loss and ruin in usury.",
+    "Whoever is reached by Allah's prohibition of usury and refrains, what passed before the prohibition reached him is his, with no sin on him in it, and his affair is with Allah for what remains of his time; if he continues in his repentance, Allah will not let the reward of the doers of good be lost; and whoever returns to usury has done it after Allah's prohibition reached him, has deserved punishment, and the proof has been established against him; for that He – glory be to Him – said: \"those are the people of the Fire. They will abide in it forever\" [2:275, translation of the meanings by Mikail]."
+   ],
+   "backTranslation": "Those who deal in usury – which is the increase over the capital – \"will not rise (from the grave) except as rises the one whom Satan has touched and who staggers\" [2:275, translation of the meanings by Mikail] – on the Last Day, because of madness –; That is because they said: Trade is like usury, in that both are lawful and bring increase to wealth; and Allah called them liars and made clear that He has made trade lawful and usury unlawful; because of the benefit in selling and buying for individuals and for society, and because of the exploitation, loss and ruin in usury. Whoever is reached by Allah's prohibition of usury and refrains, what passed before the prohibition reached him is his, with no sin on him in it, and his affair is with Allah for what remains of his time; if he continues in his repentance, Allah will not let the reward of the doers of good be lost; and whoever returns to usury has done it after Allah's prohibition reached him, has deserved punishment, and the proof has been established against him; for that He – glory be to Him – said: \"those are the people of the Fire. They will abide in it forever\" [2:275, translation of the meanings by Mikail].",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.shaytan"
+   ],
+   "termExceptions": {
+    "m.nar": "rendered inside Mikail's quote «èrò inú Iná», which our data writes in decomposed Unicode (NFD), so the byte match misses the render"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:275",
+     "sura": 2,
+     "aya": 275,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kò níí dìde (nínú sàréè) àfi bí ẹni tí aṣ-Ṣaetọ̄n fọwọ́ bà tí ń ta gẹ̀ẹ́gẹ̀ẹ́ yó ṣe dìde",
+     "ar": "لَا يَقُومُونَ إِلَّا كَمَا يَقُومُ الَّذِي يَتَخَبَّطُهُ الشَّيْطَانُ مِنَ الْمَسِّ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:275",
+     "sura": 2,
+     "aya": 275,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "àwọn wọ̀nyẹn ni èrò inú Iná. Olùṣegbére sì ni wọ́n nínú rẹ̀",
+     "ar": "فَأُولَٰئِكَ أَصْحَابُ النَّارِ ۖ هُمْ فِيهَا خَالِدُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:276",
+   "ar": "يذهب الله الربا كله أو يحرم صاحبه بركة ماله، فلا ينتفع به، وينمي الصدقات ويكثرها، ويضاعف الأجر للمتصدقين، ويبارك لهم في أموالهم. والله لا يحب كل مُصِرٍّ على كفره، مُسْتَحِلٍّ أكل الربا، متمادٍ في الإثم والحرام ومعاصي الله.",
+   "sentences": [
+    "Allāhu máa mú èlé lọ pátápátá tàbí kí Ó gba oríire dúkìá lọ́wọ́ olówó rẹ̀, kí ó má jàǹfààní nínú rẹ̀; Ó sì ń mú àwọn ọrẹ dàgbà, Ó ń sọ wọ́n di púpọ̀, Ó ń ṣe àdìpèlé ẹ̀san fún àwọn olùtọrẹ, Ó sì ń fi oríire sí dúkìá wọn.",
+    "Allāhu kò nífẹ̀ẹ́ gbogbo ẹni tí ó takú sórí àìgbàgbọ́ rẹ̀, tí ó ka jíjẹ èlé sí ẹ̀tọ́, tí ó ń tẹ̀síwájú nínú ẹ̀ṣẹ̀, èèwọ̀ àti ìyapa àṣẹ Allāhu."
+   ],
+   "text": "Allāhu máa mú èlé lọ pátápátá tàbí kí Ó gba oríire dúkìá lọ́wọ́ olówó rẹ̀, kí ó má jàǹfààní nínú rẹ̀; Ó sì ń mú àwọn ọrẹ dàgbà, Ó ń sọ wọ́n di púpọ̀, Ó ń ṣe àdìpèlé ẹ̀san fún àwọn olùtọrẹ, Ó sì ń fi oríire sí dúkìá wọn. Allāhu kò nífẹ̀ẹ́ gbogbo ẹni tí ó takú sórí àìgbàgbọ́ rẹ̀, tí ó ka jíjẹ èlé sí ẹ̀tọ́, tí ó ń tẹ̀síwájú nínú ẹ̀ṣẹ̀, èèwọ̀ àti ìyapa àṣẹ Allāhu.",
+   "backSentences": [
+    "Allah takes usury away entirely or deprives its owner of the blessing of the wealth, so that he does not benefit from it; and He makes charities grow, increases them, multiplies the reward for those who give charity, and puts blessing in their wealth.",
+    "Allah does not love anyone who persists in his disbelief, deems eating usury lawful, and goes on in sin, the unlawful and disobedience to the command of Allah."
+   ],
+   "backTranslation": "Allah takes usury away entirely or deprives its owner of the blessing of the wealth, so that he does not benefit from it; and He makes charities grow, increases them, multiplies the reward for those who give charity, and puts blessing in their wealth. Allah does not love anyone who persists in his disbelief, deems eating usury lawful, and goes on in sin, the unlawful and disobedience to the command of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:277",
+   "ar": "إن الذين صدقوا الله ورسوله، وعملوا الأعمال الطيبة، وأدَّوا الصلاة كما أمر الله ورسوله، وأخرجوا زكاة أموالهم، لهم ثواب عظيم خاص بهم عند ربهم ورازقهم، ولا يلحقهم خوف في آخرتهم، ولا حزن على ما فاتهم من حظوظ دنياهم.",
+   "sentences": [
+    "Dájúdájú àwọn tí wọ́n gba Allāhu àti Òjíṣẹ́ Rẹ̀ lódodo, tí wọ́n ṣe àwọn iṣẹ́ dáadáa, tí wọ́n gbé ìrun dúró gẹ́gẹ́ bí Allāhu àti Òjíṣẹ́ Rẹ̀ ṣe pa á láṣẹ, tí wọ́n sì yọ zakāh dúkìá wọn, ẹ̀san ńlá kan tí ó jẹ́ tiwọn nìkan ń bẹ fún wọn lọ́dọ̀ Olúwa wọn, Olùpèsè wọn; ìpáyà kò níí bá wọn ní Ọjọ́ Ìkẹ́yìn wọn, wọn kò sì níí banújẹ́ lórí ohun tí ó bọ́ lọ́wọ́ wọn nínú ìpín ayé wọn."
+   ],
+   "text": "Dájúdájú àwọn tí wọ́n gba Allāhu àti Òjíṣẹ́ Rẹ̀ lódodo, tí wọ́n ṣe àwọn iṣẹ́ dáadáa, tí wọ́n gbé ìrun dúró gẹ́gẹ́ bí Allāhu àti Òjíṣẹ́ Rẹ̀ ṣe pa á láṣẹ, tí wọ́n sì yọ zakāh dúkìá wọn, ẹ̀san ńlá kan tí ó jẹ́ tiwọn nìkan ń bẹ fún wọn lọ́dọ̀ Olúwa wọn, Olùpèsè wọn; ìpáyà kò níí bá wọn ní Ọjọ́ Ìkẹ́yìn wọn, wọn kò sì níí banújẹ́ lórí ohun tí ó bọ́ lọ́wọ́ wọn nínú ìpín ayé wọn.",
+   "backSentences": [
+    "Indeed those who believed Allah and His Messenger, did good deeds, established the prayer as Allah and His Messenger commanded, and paid the zakah of their wealth, have a great reward belonging to them alone with their Lord, their Provider; no fear will reach them in their Last Day, nor will they grieve over what slipped from them of the share of their world."
+   ],
+   "backTranslation": "Indeed those who believed Allah and His Messenger, did good deeds, established the prayer as Allah and His Messenger commanded, and paid the zakah of their wealth, have a great reward belonging to them alone with their Lord, their Provider; no fear will reach them in their Last Day, nor will they grieve over what slipped from them of the share of their world.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:278",
+   "ar": "يا من آمنتم بالله واتبعتم رسوله خافوا الله، واتركوا طلب ما بقي لكم من زيادة على رؤوس أموالكم التي كانت لكم قبل تحريم الربا، إن كنتم محققين إيمانكم قولا وعملا.",
+   "sentences": [
+    "Ẹ̀yin tí ẹ gbàgbọ́ nínú Allāhu, tí ẹ sì tẹ̀lé Òjíṣẹ́ Rẹ̀, ẹ bẹ̀rù Allāhu, kí ẹ sì fi bíbéèrè ohun tí ó ṣẹ́kù fún yín nínú àlékún lórí ojú-owó yín, tí ó jẹ́ tiyín ṣáájú èèwọ̀ èlé, sílẹ̀, tí ẹ bá jẹ́ ẹni tí ó mú ìgbàgbọ́ yín ṣẹ ní ọ̀rọ̀ àti ní ìṣe."
+   ],
+   "text": "Ẹ̀yin tí ẹ gbàgbọ́ nínú Allāhu, tí ẹ sì tẹ̀lé Òjíṣẹ́ Rẹ̀, ẹ bẹ̀rù Allāhu, kí ẹ sì fi bíbéèrè ohun tí ó ṣẹ́kù fún yín nínú àlékún lórí ojú-owó yín, tí ó jẹ́ tiyín ṣáájú èèwọ̀ èlé, sílẹ̀, tí ẹ bá jẹ́ ẹni tí ó mú ìgbàgbọ́ yín ṣẹ ní ọ̀rọ̀ àti ní ìṣe.",
+   "backSentences": [
+    "O you who believe in Allah and follow His Messenger, fear Allah, and give up claiming what remains due to you of increase over your capital, which was yours before the prohibition of usury, if you are those who fulfil your faith in word and deed."
+   ],
+   "backTranslation": "O you who believe in Allah and follow His Messenger, fear Allah, and give up claiming what remains due to you of increase over your capital, which was yours before the prohibition of usury, if you are those who fulfil your faith in word and deed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:279",
+   "ar": "فإن لم ترتدعوا عما نهاكم الله عنه فاستيقنوا بحرب من الله ورسوله، وإن رجعتم إلى ربكم وتركتم أَكْلَ الربا فلكم أَخْذُ ما لكم من ديون دون زيادة، لا تَظْلمون أحدًا بأخذ ما زاد على رؤوس أموالكم، ولا يظلمكم أحد بنقص ما أقرضتم.",
+   "sentences": [
+    "Tí ẹ kò bá jáwọ́ nínú ohun tí Allāhu kọ̀ fún yín, ẹ ní àmọ̀dájú ogun láti ọ̀dọ̀ Allāhu àti Òjíṣẹ́ Rẹ̀; tí ẹ bá sì padà sí ọ̀dọ̀ Olúwa yín, tí ẹ fi jíjẹ èlé sílẹ̀, tiyín ni gbígba ohun tí ó jẹ́ tiyín nínú gbèsè láìsí àlékún; ẹ kò níí ṣàbòsí sí ẹnikẹ́ni nípa gbígba ohun tí ó lé lórí ojú-owó yín, ẹnikẹ́ni kò sì níí ṣàbòsí sí yín nípa dídín ohun tí ẹ yá ní kù."
+   ],
+   "text": "Tí ẹ kò bá jáwọ́ nínú ohun tí Allāhu kọ̀ fún yín, ẹ ní àmọ̀dájú ogun láti ọ̀dọ̀ Allāhu àti Òjíṣẹ́ Rẹ̀; tí ẹ bá sì padà sí ọ̀dọ̀ Olúwa yín, tí ẹ fi jíjẹ èlé sílẹ̀, tiyín ni gbígba ohun tí ó jẹ́ tiyín nínú gbèsè láìsí àlékún; ẹ kò níí ṣàbòsí sí ẹnikẹ́ni nípa gbígba ohun tí ó lé lórí ojú-owó yín, ẹnikẹ́ni kò sì níí ṣàbòsí sí yín nípa dídín ohun tí ẹ yá ní kù.",
+   "backSentences": [
+    "If you do not refrain from what Allah has forbidden you, be certain of a war from Allah and His Messenger; and if you return to your Lord and give up eating usury, yours is the taking of what is yours of debts without increase; you will not wrong anyone by taking what exceeds your capital, and no one will wrong you by reducing what you lent."
+   ],
+   "backTranslation": "If you do not refrain from what Allah has forbidden you, be certain of a war from Allah and His Messenger; and if you return to your Lord and give up eating usury, yours is the taking of what is yours of debts without increase; you will not wrong anyone by taking what exceeds your capital, and no one will wrong you by reducing what you lent.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:280",
+   "ar": "وإن كان المدين غير قادر على السداد فأمهلوه إلى أن ييسِّر الله له رزقًا فيدفع إليكم مالكم، وإن تتركوا رأس المال كله أو بعضه وتضعوه عن المدين فهو أفضل لكم، إن كنتم تعلمون فَضْلَ ذلك، وأنَّه خير لكم في الدنيا والآخرة.",
+   "sentences": [
+    "Tí onígbèsè kò bá ní agbára láti san gbèsè, ẹ fún un ní àsìkò títí Allāhu yóò fi ṣe arísìkí ní ìrọ̀rùn fún un, kí ó lè san owó yín fún yín; tí ẹ bá sì fi gbogbo ojú-owó náà tàbí apá kan rẹ̀ sílẹ̀, tí ẹ yọ ọ́ kúrò lọ́rùn onígbèsè, èyí ló lóore jùlọ fún yín, tí ẹ bá mọ ọlá ìyẹn, àti pé ó dára fún yín ní ayé àti ní Ọjọ́ Ìkẹ́yìn."
+   ],
+   "text": "Tí onígbèsè kò bá ní agbára láti san gbèsè, ẹ fún un ní àsìkò títí Allāhu yóò fi ṣe arísìkí ní ìrọ̀rùn fún un, kí ó lè san owó yín fún yín; tí ẹ bá sì fi gbogbo ojú-owó náà tàbí apá kan rẹ̀ sílẹ̀, tí ẹ yọ ọ́ kúrò lọ́rùn onígbèsè, èyí ló lóore jùlọ fún yín, tí ẹ bá mọ ọlá ìyẹn, àti pé ó dára fún yín ní ayé àti ní Ọjọ́ Ìkẹ́yìn.",
+   "backSentences": [
+    "If the debtor is not able to pay, give him time until Allah makes provision easy for him so that he pays you your money; and if you give up all the capital or part of it and remove it from the debtor's neck, that is better for you, if you know the merit of that and that it is good for you in this world and on the Last Day."
+   ],
+   "backTranslation": "If the debtor is not able to pay, give him time until Allah makes provision easy for him so that he pays you your money; and if you give up all the capital or part of it and remove it from the debtor's neck, that is better for you, if you know the merit of that and that it is good for you in this world and on the Last Day.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:281",
+   "ar": "واحذروا -أيها الناس- يومًا ترجعون فيه إلى الله، وهو يوم القيامة، حيث تعرضون على الله ليحاسبكم، فيجازي كل واحد منكم بما عمل من خير أو شر دون أن يناله ظلم. وفي الآية إشارة إلى أن اجتناب ما حرم الله من المكاسب الربوية، تكميل للإيمان وحقوقه من إقام الصلاة وإيتاء الزكاة وعمل الصالحات.",
+   "sentences": [
+    "– Ẹ̀yin ènìyàn – ẹ ṣọ́ra fún ọjọ́ kan tí wọn yóò dá yín padà sí ọ̀dọ̀ Allāhu nínú rẹ̀, òun ni Ọjọ́ Àjíǹde, nígbà tí wọn yóò kó yín wá síwájú Allāhu kí Ó lè ṣe ìṣírò yín, Ó sì máa san ẹnì kọ̀ọ̀kan nínú yín ní ẹ̀san ohun tí ó ṣe nínú rere tàbí aburú láìsí pé àbòsí kan bá a.",
+    "Nínú āyah náà ni ìtọ́ka wà pé jíjìnnà sí àwọn owó èlé tí Allāhu ṣe ní èèwọ̀ jẹ́ ìmúpé ìgbàgbọ́ àti àwọn ẹ̀tọ́ rẹ̀, nínú èyí tí gbígbé ìrun dúró, yíyọ zakāh àti ṣíṣe àwọn iṣẹ́ rere wà."
+   ],
+   "text": "– Ẹ̀yin ènìyàn – ẹ ṣọ́ra fún ọjọ́ kan tí wọn yóò dá yín padà sí ọ̀dọ̀ Allāhu nínú rẹ̀, òun ni Ọjọ́ Àjíǹde, nígbà tí wọn yóò kó yín wá síwájú Allāhu kí Ó lè ṣe ìṣírò yín, Ó sì máa san ẹnì kọ̀ọ̀kan nínú yín ní ẹ̀san ohun tí ó ṣe nínú rere tàbí aburú láìsí pé àbòsí kan bá a. Nínú āyah náà ni ìtọ́ka wà pé jíjìnnà sí àwọn owó èlé tí Allāhu ṣe ní èèwọ̀ jẹ́ ìmúpé ìgbàgbọ́ àti àwọn ẹ̀tọ́ rẹ̀, nínú èyí tí gbígbé ìrun dúró, yíyọ zakāh àti ṣíṣe àwọn iṣẹ́ rere wà.",
+   "backSentences": [
+    "– O people – beware of a day in which you will be returned to Allah, which is the Day of Resurrection, when you will be brought before Allah so that He takes account of you, and He will recompense each one of you for what he did of good or evil without any injustice reaching him.",
+    "In the ayah is a pointer that keeping away from the usurious earnings Allah made unlawful is a completion of faith and its rights, among which are establishing the prayer, paying the zakah and doing good deeds."
+   ],
+   "backTranslation": "– O people – beware of a day in which you will be returned to Allah, which is the Day of Resurrection, when you will be brought before Allah so that He takes account of you, and He will recompense each one of you for what he did of good or evil without any injustice reaching him. In the ayah is a pointer that keeping away from the usurious earnings Allah made unlawful is a completion of faith and its rights, among which are establishing the prayer, paying the zakah and doing good deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.qiyamah",
+    "m.salah",
+    "m.zakah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:282",
+   "ar": "يا من آمنتم بالله واتبعتم رسوله محمدًا صلى الله عليه وسلم إذا تعاملتم بدَيْن إلى وقت معلوم فاكتبوه؛ حفظًا للمال ودفعًا للنزاع. ولْيقُم بالكتابة رجل أمين ضابط، ولا يمتنع مَن علَّمه الله الكتابة عن ذلك، ولْيقم المدين بإملاء ما عليه من الدَّيْن، وليراقب ربه، ولا ينقص من دينه شيئا. فإن كان المدين محجورًا عليه لتبذيره وإسرافه، أو كان صغيرًا أو مجنونًا، أو لا يستطيع النطق لخرس به أو عدم قدرة كاملة على الكلام، فليتولَّ الإملاء عن المدين القائم بأمره، واطلبوا شهادة رجلين مسلمَيْن بالِغَيْن عاقلَيْن من أهل العدالة. فإن لم يوجد رجلان، فاطلبوا شهادة رجل وامرأتين ترضون شهادتهم، حتى إذا نَسِيَتْ إحداهما ذكَّرتها الأخرى، وعلى الشهداء أن يجيبوا مَن دعاهم إلى الشهادة، وعليهم أداؤها إذا ما دعوا إليها، ولا تَمَلُّوا من كتابة الدَّين قليلا أو كثيرًا إلى وقته المعلوم. ذلكم أعدل في شرع الله وهديه، وأعظم عونًا على إقامة الشهادة وأدائها، وأقرب إلى نفي الشك في جنس الدَّين وقدره وأجله. لكن إن كانت المسألة مسألة بيع وشراء، بأخذ سلعة ودفع ثمنها في الحال، فلا حاجة إلى الكتابة، ويستحب الإشهاد على ذلك منعًا للنزاع والشقاق، ومن الواجب على الشاهد والكاتب أداء الشهادة على وجهها والكتابة كما أمر الله. ولا يجوز لصاحب الحق ومَن عليه الحق الإضرار بالكُتَّاب والشهود، وكذلك لا يجوز للكُتَّاب والشهود أن يضارُّوا بمن احتاج إلى كتابتهم أو شهادتهم، وإن تفعلوا ما نهيتم عنه فإنه خروج عن طاعة الله، وعاقبة ذلك حالَّة بكم. وخافوا الله في جميع ما أمركم به، ونهاكم عنه، ويعلمكم الله جميع ما يصلح دنياكم وأخراكم. والله بكل شيء عليم، فلا يخفى عليه شيء من أموركم، وسيجازيكم على ذلك.",
+   "sentences": [
+    "Ẹ̀yin tí ẹ gbàgbọ́ nínú Allāhu, tí ẹ sì tẹ̀lé Òjíṣẹ́ Rẹ̀ Muhammad ﷺ, nígbà tí ẹ bá ṣe kátà-kárà pẹ̀lú gbèsè títí di àkókò kan tí a mọ̀, ẹ kọ ọ́ sílẹ̀;",
+    "láti fi ṣọ́ dúkìá, àti láti fi dènà àríyànjiyàn.",
+    "Kí ọkùnrin olùfọkàntán tí ó péye ṣe àkọsílẹ̀ náà, kí ẹni tí Allāhu fi kíkọ mọ̀ ọ́n má ṣe kọ̀ láti ṣe bẹ́ẹ̀; kí onígbèsè pe gbèsè tí ó wà lọ́rùn rẹ̀ fún akọ̀wé, kí ó máa ṣọ́ Olúwa rẹ̀, kí ó má sì dín kiní kan kù nínú gbèsè rẹ̀.",
+    "Tí onígbèsè bá jẹ́ ẹni tí a ti dá dúró nínú ìṣàkóso dúkìá rẹ̀ nítorí ìfiṣòfò àti àṣejù rẹ̀, tàbí tí ó jẹ́ ọmọdé tàbí wèrè, tàbí tí kò lè sọ̀rọ̀ nítorí odi tàbí àìní agbára pípé lórí ọ̀rọ̀ sísọ, kí ẹni tí ń ṣàkóso ọ̀rọ̀ rẹ̀ pe é fún akọ̀wé ní ipò onígbèsè; kí ẹ sì wá ìjẹ́rìí ọkùnrin mùsùlùmí méjì tí wọ́n ti bàlágà, tí wọ́n ní làákàyè, nínú àwọn olódodo.",
+    "Tí a kò bá rí ọkùnrin méjì, ẹ wá ìjẹ́rìí ọkùnrin kan àti obìnrin méjì tí ẹ yọ́nú sí ìjẹ́rìí wọn, kí ó jẹ́ pé tí ọ̀kan nínú wọn bá gbàgbé, èkejì yóò rán an létí; ó sì di dandan fún àwọn ẹlẹ́rìí láti jẹ́ ìpè ẹni tí ó pè wọ́n sí ìjẹ́rìí, àti láti jẹ́rìí nígbà tí wọ́n bá pè wọ́n; ẹ má sì ṣe káàárẹ̀ láti kọ gbèsè sílẹ̀, ó kéré tàbí ó pọ̀, títí di àkókò rẹ̀ tí a mọ̀.",
+    "Ìyẹn ni ó dúró déédé jùlọ nínú òfin Allāhu àti ìmọ̀nà Rẹ̀, ó ṣe ìrànlọ́wọ́ jùlọ fún gbígbé ìjẹ́rìí dúró àti jíjẹ́rìí, ó sì súnmọ́ jùlọ sí mímú iyèméjì kúrò nípa irú gbèsè, iye rẹ̀ àti àkókò rẹ̀.",
+    "Ṣùgbọ́n tí ọ̀rọ̀ náà bá jẹ́ ti títà àti rírà, pẹ̀lú gbígba ọjà àti sísan owó rẹ̀ lójú ẹsẹ̀, kò sí bùkátà sí àkọsílẹ̀, ṣùgbọ́n wíwá ẹlẹ́rìí sí i dára láti fi dènà àríyànjiyàn àti ìyapa; ó sì di dandan fún ẹlẹ́rìí àti akọ̀wé láti jẹ́rìí bí ó ṣe yẹ, àti láti kọ̀wé gẹ́gẹ́ bí Allāhu ṣe pa á láṣẹ.",
+    "Kò lẹ́tọ̀ọ́ fún ẹni tí ẹ̀tọ́ jẹ́ tirẹ̀ àti ẹni tí ẹ̀tọ́ wà lọ́rùn rẹ̀ láti kó ìnira bá àwọn akọ̀wé àti àwọn ẹlẹ́rìí, bẹ́ẹ̀ náà ni kò lẹ́tọ̀ọ́ fún àwọn akọ̀wé àti àwọn ẹlẹ́rìí láti kó ìnira bá ẹni tí ó bùkátà sí àkọsílẹ̀ wọn tàbí ìjẹ́rìí wọn; tí ẹ bá sì ṣe ohun tí a kọ̀ fún yín, dájúdájú ìjáde kúrò nínú ìtẹ̀lé àṣẹ Allāhu ni, àbájáde ìyẹn yóò sì bá yín.",
+    "Ẹ bẹ̀rù Allāhu nínú gbogbo ohun tí Ó pa yín láṣẹ rẹ̀ àti ohun tí Ó kọ̀ fún yín, Allāhu sì ń kọ́ yín ní gbogbo ohun tí yóò ṣe ayé yín àti Ọjọ́ Ìkẹ́yìn yín ní àǹfààní.",
+    "Allāhu sì ni Onímọ̀ nípa gbogbo nǹkan, kiní kan kò pamọ́ fún Un nínú ọ̀rọ̀ yín, Ó sì máa san yín ní ẹ̀san lórí ìyẹn."
+   ],
+   "text": "Ẹ̀yin tí ẹ gbàgbọ́ nínú Allāhu, tí ẹ sì tẹ̀lé Òjíṣẹ́ Rẹ̀ Muhammad ﷺ, nígbà tí ẹ bá ṣe kátà-kárà pẹ̀lú gbèsè títí di àkókò kan tí a mọ̀, ẹ kọ ọ́ sílẹ̀; láti fi ṣọ́ dúkìá, àti láti fi dènà àríyànjiyàn. Kí ọkùnrin olùfọkàntán tí ó péye ṣe àkọsílẹ̀ náà, kí ẹni tí Allāhu fi kíkọ mọ̀ ọ́n má ṣe kọ̀ láti ṣe bẹ́ẹ̀; kí onígbèsè pe gbèsè tí ó wà lọ́rùn rẹ̀ fún akọ̀wé, kí ó máa ṣọ́ Olúwa rẹ̀, kí ó má sì dín kiní kan kù nínú gbèsè rẹ̀. Tí onígbèsè bá jẹ́ ẹni tí a ti dá dúró nínú ìṣàkóso dúkìá rẹ̀ nítorí ìfiṣòfò àti àṣejù rẹ̀, tàbí tí ó jẹ́ ọmọdé tàbí wèrè, tàbí tí kò lè sọ̀rọ̀ nítorí odi tàbí àìní agbára pípé lórí ọ̀rọ̀ sísọ, kí ẹni tí ń ṣàkóso ọ̀rọ̀ rẹ̀ pe é fún akọ̀wé ní ipò onígbèsè; kí ẹ sì wá ìjẹ́rìí ọkùnrin mùsùlùmí méjì tí wọ́n ti bàlágà, tí wọ́n ní làákàyè, nínú àwọn olódodo. Tí a kò bá rí ọkùnrin méjì, ẹ wá ìjẹ́rìí ọkùnrin kan àti obìnrin méjì tí ẹ yọ́nú sí ìjẹ́rìí wọn, kí ó jẹ́ pé tí ọ̀kan nínú wọn bá gbàgbé, èkejì yóò rán an létí; ó sì di dandan fún àwọn ẹlẹ́rìí láti jẹ́ ìpè ẹni tí ó pè wọ́n sí ìjẹ́rìí, àti láti jẹ́rìí nígbà tí wọ́n bá pè wọ́n; ẹ má sì ṣe káàárẹ̀ láti kọ gbèsè sílẹ̀, ó kéré tàbí ó pọ̀, títí di àkókò rẹ̀ tí a mọ̀. Ìyẹn ni ó dúró déédé jùlọ nínú òfin Allāhu àti ìmọ̀nà Rẹ̀, ó ṣe ìrànlọ́wọ́ jùlọ fún gbígbé ìjẹ́rìí dúró àti jíjẹ́rìí, ó sì súnmọ́ jùlọ sí mímú iyèméjì kúrò nípa irú gbèsè, iye rẹ̀ àti àkókò rẹ̀. Ṣùgbọ́n tí ọ̀rọ̀ náà bá jẹ́ ti títà àti rírà, pẹ̀lú gbígba ọjà àti sísan owó rẹ̀ lójú ẹsẹ̀, kò sí bùkátà sí àkọsílẹ̀, ṣùgbọ́n wíwá ẹlẹ́rìí sí i dára láti fi dènà àríyànjiyàn àti ìyapa; ó sì di dandan fún ẹlẹ́rìí àti akọ̀wé láti jẹ́rìí bí ó ṣe yẹ, àti láti kọ̀wé gẹ́gẹ́ bí Allāhu ṣe pa á láṣẹ. Kò lẹ́tọ̀ọ́ fún ẹni tí ẹ̀tọ́ jẹ́ tirẹ̀ àti ẹni tí ẹ̀tọ́ wà lọ́rùn rẹ̀ láti kó ìnira bá àwọn akọ̀wé àti àwọn ẹlẹ́rìí, bẹ́ẹ̀ náà ni kò lẹ́tọ̀ọ́ fún àwọn akọ̀wé àti àwọn ẹlẹ́rìí láti kó ìnira bá ẹni tí ó bùkátà sí àkọsílẹ̀ wọn tàbí ìjẹ́rìí wọn; tí ẹ bá sì ṣe ohun tí a kọ̀ fún yín, dájúdájú ìjáde kúrò nínú ìtẹ̀lé àṣẹ Allāhu ni, àbájáde ìyẹn yóò sì bá yín. Ẹ bẹ̀rù Allāhu nínú gbogbo ohun tí Ó pa yín láṣẹ rẹ̀ àti ohun tí Ó kọ̀ fún yín, Allāhu sì ń kọ́ yín ní gbogbo ohun tí yóò ṣe ayé yín àti Ọjọ́ Ìkẹ́yìn yín ní àǹfààní. Allāhu sì ni Onímọ̀ nípa gbogbo nǹkan, kiní kan kò pamọ́ fún Un nínú ọ̀rọ̀ yín, Ó sì máa san yín ní ẹ̀san lórí ìyẹn.",
+   "backSentences": [
+    "O you who believe in Allah and follow His Messenger Muhammad ﷺ, when you trade with a debt for a known term, write it down;",
+    "to guard wealth and to prevent dispute.",
+    "Let a trustworthy, accurate man do the writing, and let the one whom Allah taught writing not refuse to do so; let the debtor dictate the debt that is on his neck to the writer, be mindful of his Lord, and not reduce anything of his debt.",
+    "If the debtor is one restrained from managing his wealth because of his wastefulness and excess, or is a child or insane, or cannot speak because of muteness or lack of full ability to speak, let the one who manages his affairs dictate to the writer in the debtor's place; and seek the testimony of two Muslim men who have come of age and have sound minds, of the upright.",
+    "If two men are not found, seek the testimony of one man and two women whose testimony you accept, so that if one of them forgets, the other will remind her; and it is binding on the witnesses to answer the call of whoever calls them to testify, and to testify when they are called; and do not weary of writing down the debt, small or large, up to its known term.",
+    "That is most upright in the law of Allah and His guidance, most helpful for establishing and giving testimony, and nearest to removing doubt about the kind of debt, its amount and its term.",
+    "But if the matter is one of selling and buying, with the goods taken and their price paid on the spot, there is no need of writing, though seeking witnesses to it is good to prevent dispute and discord; and it is binding on the witness and the writer to testify as is due and to write as Allah commanded.",
+    "It is not permitted for the one whose right it is and the one on whose neck the right is to bring hardship on the writers and the witnesses, and likewise it is not permitted for the writers and the witnesses to bring hardship on the one who needs their writing or their testimony; and if you do what you were forbidden, it is surely leaving obedience to Allah's command, and the consequence of that will reach you.",
+    "Fear Allah in all He commanded you and all He forbade you; and Allah teaches you all that will benefit your world and your Last Day.",
+    "And Allah is Knowing of everything; nothing of your affairs is hidden from Him, and He will recompense you for that."
+   ],
+   "backTranslation": "O you who believe in Allah and follow His Messenger Muhammad ﷺ, when you trade with a debt for a known term, write it down; to guard wealth and to prevent dispute. Let a trustworthy, accurate man do the writing, and let the one whom Allah taught writing not refuse to do so; let the debtor dictate the debt that is on his neck to the writer, be mindful of his Lord, and not reduce anything of his debt. If the debtor is one restrained from managing his wealth because of his wastefulness and excess, or is a child or insane, or cannot speak because of muteness or lack of full ability to speak, let the one who manages his affairs dictate to the writer in the debtor's place; and seek the testimony of two Muslim men who have come of age and have sound minds, of the upright. If two men are not found, seek the testimony of one man and two women whose testimony you accept, so that if one of them forgets, the other will remind her; and it is binding on the witnesses to answer the call of whoever calls them to testify, and to testify when they are called; and do not weary of writing down the debt, small or large, up to its known term. That is most upright in the law of Allah and His guidance, most helpful for establishing and giving testimony, and nearest to removing doubt about the kind of debt, its amount and its term. But if the matter is one of selling and buying, with the goods taken and their price paid on the spot, there is no need of writing, though seeking witnesses to it is good to prevent dispute and discord; and it is binding on the witness and the writer to testify as is due and to write as Allah commanded. It is not permitted for the one whose right it is and the one on whose neck the right is to bring hardship on the writers and the witnesses, and likewise it is not permitted for the writers and the witnesses to bring hardship on the one who needs their writing or their testimony; and if you do what you were forbidden, it is surely leaving obedience to Allah's command, and the consequence of that will reach you. Fear Allah in all He commanded you and all He forbade you; and Allah teaches you all that will benefit your world and your Last Day. And Allah is Knowing of everything; nothing of your affairs is hidden from Him, and He will recompense you for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:283",
+   "ar": "وإن كنتم مسافرين ولم تجدوا مَن يكتب لكم فادفعوا إلى صاحب الحق شيئًا يكون عنده ضمانًا لحقِّه إلى أن يردَّ المدينُ ما عليه من دين، فإن وثق بعضكم ببعض فلا حرج في ترك الكتابة والإشهاد والرهن، ويبقى الدَّين أمانة في ذمَّة المدين، عليه أداؤه، وعليه أن يراقب الله فلا يخون صاحبه. فإن أنكر المدين ما عليه من دين، وكان هناك مَن حضر وشهد، فعليه أن يظهر شهادته، ومن أخفى هذه الشهادة فهو صاحب قلب غادر فاجر. والله المُطَّلِع على السرائر، المحيط علمه بكل أموركم، سيحاسبكم على ذلك.",
+   "sentences": [
+    "Tí ẹ bá wà lórí ìrìn-àjò, tí ẹ kò sì rí ẹni tí yóò kọ̀wé fún yín, ẹ fún ẹni tí ẹ̀tọ́ jẹ́ tirẹ̀ ní kiní kan tí yóò wà lọ́dọ̀ rẹ̀ gẹ́gẹ́ bí ìdánilójú ẹ̀tọ́ rẹ̀ títí onígbèsè yóò fi dá gbèsè tí ó wà lọ́rùn rẹ̀ padà; tí apá kan yín bá sì fọkàn tán apá kan, kò sí ẹ̀ṣẹ̀ nínú fífi àkọsílẹ̀, ẹlẹ́rìí àti ìdógò sílẹ̀, gbèsè náà yóò sì wà gẹ́gẹ́ bí àgbàfipamọ́ lọ́rùn onígbèsè, ó di dandan fún un láti san án, ó sì di dandan fún un láti máa ṣọ́ Allāhu, kí ó má ṣe dalẹ̀ ẹlẹgbẹ́ rẹ̀.",
+    "Tí onígbèsè bá sẹ́ gbèsè tí ó wà lọ́rùn rẹ̀, tí ẹni tí ó wà níbẹ̀ tí ó sì jẹ́rìí bá wà, ó di dandan fún un láti fi ìjẹ́rìí rẹ̀ hàn; ẹni tí ó bá sì fi ìjẹ́rìí yìí pamọ́, ẹni tí ó ní ọkàn ọ̀dàlẹ̀ àti oníwà ìbàjẹ́ ni.",
+    "Allāhu, Ẹni tí ó mọ àwọn àṣírí, tí ìmọ̀ Rẹ̀ yí gbogbo ọ̀rọ̀ yín ká, yóò ṣe ìṣírò yín lórí ìyẹn."
+   ],
+   "text": "Tí ẹ bá wà lórí ìrìn-àjò, tí ẹ kò sì rí ẹni tí yóò kọ̀wé fún yín, ẹ fún ẹni tí ẹ̀tọ́ jẹ́ tirẹ̀ ní kiní kan tí yóò wà lọ́dọ̀ rẹ̀ gẹ́gẹ́ bí ìdánilójú ẹ̀tọ́ rẹ̀ títí onígbèsè yóò fi dá gbèsè tí ó wà lọ́rùn rẹ̀ padà; tí apá kan yín bá sì fọkàn tán apá kan, kò sí ẹ̀ṣẹ̀ nínú fífi àkọsílẹ̀, ẹlẹ́rìí àti ìdógò sílẹ̀, gbèsè náà yóò sì wà gẹ́gẹ́ bí àgbàfipamọ́ lọ́rùn onígbèsè, ó di dandan fún un láti san án, ó sì di dandan fún un láti máa ṣọ́ Allāhu, kí ó má ṣe dalẹ̀ ẹlẹgbẹ́ rẹ̀. Tí onígbèsè bá sẹ́ gbèsè tí ó wà lọ́rùn rẹ̀, tí ẹni tí ó wà níbẹ̀ tí ó sì jẹ́rìí bá wà, ó di dandan fún un láti fi ìjẹ́rìí rẹ̀ hàn; ẹni tí ó bá sì fi ìjẹ́rìí yìí pamọ́, ẹni tí ó ní ọkàn ọ̀dàlẹ̀ àti oníwà ìbàjẹ́ ni. Allāhu, Ẹni tí ó mọ àwọn àṣírí, tí ìmọ̀ Rẹ̀ yí gbogbo ọ̀rọ̀ yín ká, yóò ṣe ìṣírò yín lórí ìyẹn.",
+   "backSentences": [
+    "If you are on a journey and do not find someone to write for you, give the one whose right it is something that stays with him as a guarantee of his right until the debtor returns the debt on his neck; and if some of you trust others, there is no sin in leaving the writing, the witnesses and the pledge, and the debt remains as a trust on the debtor's neck, binding on him to pay, and binding on him to be mindful of Allah and not betray his fellow.",
+    "If the debtor denies the debt on his neck, and there is one who was present and witnessed, it is binding on him to make his testimony known; and whoever conceals this testimony is one with a treacherous heart and of corrupt conduct.",
+    "Allah, the One who knows the secrets, whose knowledge encompasses all your affairs, will take account of you for that."
+   ],
+   "backTranslation": "If you are on a journey and do not find someone to write for you, give the one whose right it is something that stays with him as a guarantee of his right until the debtor returns the debt on his neck; and if some of you trust others, there is no sin in leaving the writing, the witnesses and the pledge, and the debt remains as a trust on the debtor's neck, binding on him to pay, and binding on him to be mindful of Allah and not betray his fellow. If the debtor denies the debt on his neck, and there is one who was present and witnessed, it is binding on him to make his testimony known; and whoever conceals this testimony is one with a treacherous heart and of corrupt conduct. Allah, the One who knows the secrets, whose knowledge encompasses all your affairs, will take account of you for that.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:286",
+   "ar": "دين الله يسر لا مشقة فيه، فلا يطلب الله مِن عباده ما لا يطيقونه، فمن فعل خيرًا نال خيرًا، ومن فعل شرّاً نال شرّاً. ربنا لا تعاقبنا إن نسينا شيئًا مما افترضته علينا، أو أخطأنا في فِعْل شيء نهيتنا عن فعله، ربَّنا ولا تكلفنا من الأعمال الشاقة ما كلفته مَن قبلنا من العصاة عقوبة لهم، ربنا ولا تُحَمِّلْنَا ما لا نستطيعه من التكاليف والمصائب، وامح ذنوبنا، واستر عيوبنا، وأحسن إلينا، أنت مالك أمرنا ومدبره، فانصرنا على مَن جحدوا دينك وأنكروا وحدانيتك، وكذَّبوا نبيك محمدًا صلى الله عليه وسلم، واجعل العاقبة لنا عليهم في الدنيا والآخرة.",
+   "sentences": [
+    "Ẹ̀sìn Allāhu jẹ́ ìrọ̀rùn tí kò sí ìnira nínú rẹ̀, Allāhu kò sì níí bèèrè lọ́wọ́ àwọn ẹrú Rẹ̀ ohun tí wọn kò lágbára rẹ̀; ẹni tí ó bá ṣe rere yóò rí rere, ẹni tí ó bá sì ṣe aburú yóò rí aburú.",
+    "Olúwa wa, má ṣe fi ìyà jẹ wá tí a bá gbàgbé kiní kan nínú ohun tí O ṣe ní dandan fún wa, tàbí tí a bá ṣàṣìṣe nínú ṣíṣe ohun tí O kọ̀ fún wa láti ṣe; Olúwa wa, má sì ṣe di àwọn iṣẹ́ tí ó nira lé wa lórí, èyí tí O dì lé àwọn ẹlẹ́ṣẹ̀ tí wọ́n ṣíwájú wa lórí gẹ́gẹ́ bí ìyà fún wọn; Olúwa wa, má sì ṣe dì ru wá ohun tí a kò ní agbára rẹ̀ nínú àwọn ojúṣe àti àwọn àdánwò; pa àwọn ẹ̀ṣẹ̀ wa rẹ́, bo àléébù wa mọ́lẹ̀, kí O sì ṣe dáadáa sí wa; Ìwọ ni Olùkápá ọ̀rọ̀ wa àti Olùṣàkóso rẹ̀, nítorí náà ràn wá lọ́wọ́ lórí àwọn tí wọ́n tako ẹ̀sìn Rẹ, tí wọ́n sẹ́ ìṣọ̀kan Rẹ, tí wọ́n sì pe Ànábì Rẹ Muhammad ﷺ ní òpùrọ́, kí O sì fi àtubọ̀tán rere fún wa lórí wọn ní ayé àti ní Ọjọ́ Ìkẹ́yìn."
+   ],
+   "text": "Ẹ̀sìn Allāhu jẹ́ ìrọ̀rùn tí kò sí ìnira nínú rẹ̀, Allāhu kò sì níí bèèrè lọ́wọ́ àwọn ẹrú Rẹ̀ ohun tí wọn kò lágbára rẹ̀; ẹni tí ó bá ṣe rere yóò rí rere, ẹni tí ó bá sì ṣe aburú yóò rí aburú. Olúwa wa, má ṣe fi ìyà jẹ wá tí a bá gbàgbé kiní kan nínú ohun tí O ṣe ní dandan fún wa, tàbí tí a bá ṣàṣìṣe nínú ṣíṣe ohun tí O kọ̀ fún wa láti ṣe; Olúwa wa, má sì ṣe di àwọn iṣẹ́ tí ó nira lé wa lórí, èyí tí O dì lé àwọn ẹlẹ́ṣẹ̀ tí wọ́n ṣíwájú wa lórí gẹ́gẹ́ bí ìyà fún wọn; Olúwa wa, má sì ṣe dì ru wá ohun tí a kò ní agbára rẹ̀ nínú àwọn ojúṣe àti àwọn àdánwò; pa àwọn ẹ̀ṣẹ̀ wa rẹ́, bo àléébù wa mọ́lẹ̀, kí O sì ṣe dáadáa sí wa; Ìwọ ni Olùkápá ọ̀rọ̀ wa àti Olùṣàkóso rẹ̀, nítorí náà ràn wá lọ́wọ́ lórí àwọn tí wọ́n tako ẹ̀sìn Rẹ, tí wọ́n sẹ́ ìṣọ̀kan Rẹ, tí wọ́n sì pe Ànábì Rẹ Muhammad ﷺ ní òpùrọ́, kí O sì fi àtubọ̀tán rere fún wa lórí wọn ní ayé àti ní Ọjọ́ Ìkẹ́yìn.",
+   "backSentences": [
+    "The religion of Allah is ease with no hardship in it, and Allah does not ask of His servants what they have no power for; whoever does good will find good, and whoever does evil will find evil.",
+    "Our Lord, do not punish us if we forget something of what You made obligatory on us, or if we err in doing what You forbade us to do; our Lord, do not lay on us the hard works You laid on the sinners before us as a punishment for them; our Lord, do not load us with what we have no power for of duties and trials; wipe out our sins, cover our faults and do good to us; You are the Master of our affair and its Disposer, so help us against those who opposed Your religion, denied Your oneness and called Your Prophet Muhammad ﷺ a liar, and give us the good outcome over them in this world and on the Last Day."
+   ],
+   "backTranslation": "The religion of Allah is ease with no hardship in it, and Allah does not ask of His servants what they have no power for; whoever does good will find good, and whoever does evil will find evil. Our Lord, do not punish us if we forget something of what You made obligatory on us, or if we err in doing what You forbade us to do; our Lord, do not lay on us the hard works You laid on the sinners before us as a punishment for them; our Lord, do not load us with what we have no power for of duties and trials; wipe out our sins, cover our faults and do good to us; You are the Master of our affair and its Disposer, so help us against those who opposed Your religion, denied Your oneness and called Your Prophet Muhammad ﷺ a liar, and give us the good outcome over them in this world and on the Last Day.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rabb",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:2",
+   "ar": "هو الله، لا معبود بحق إلا هو، المتصف بالحياة الكاملة كما يليق بجلاله، القائم على كل شيء.",
+   "sentences": [
+    "Òun ni Allāhu, kò sí ẹni tí ó lẹ́tọ̀ọ́ sí ìjọ́sìn ní ọ̀nà òdodo àfi Òun, Ẹni tí a fi ìṣẹ̀mí pípé ṣe ìròyìn Rẹ̀ gẹ́gẹ́ bí ó ṣe yẹ títóbi Rẹ̀, Olùdúró ti gbogbo nǹkan."
+   ],
+   "text": "Òun ni Allāhu, kò sí ẹni tí ó lẹ́tọ̀ọ́ sí ìjọ́sìn ní ọ̀nà òdodo àfi Òun, Ẹni tí a fi ìṣẹ̀mí pípé ṣe ìròyìn Rẹ̀ gẹ́gẹ́ bí ó ṣe yẹ títóbi Rẹ̀, Olùdúró ti gbogbo nǹkan.",
+   "backSentences": [
+    "He is Allah; none has the right to worship in truth but He, the One described by perfect life as befits His majesty, the Sustainer of all things."
+   ],
+   "backTranslation": "He is Allah; none has the right to worship in truth but He, the One described by perfect life as befits His majesty, the Sustainer of all things.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:3",
+   "ar": "نَزَّل عليك القرآن بالحق الذي لا ريب فيه، مصدِّقًا لما قبله من كتب ورسل، وأنزل التوراة على موسى علبه السلام، والإنجيل على عيسى عليه السلام من قبل نزول القرآن؛ لإرشاد المتقين إلى الإيمان، وصلاح دينهم ودنياهم، وأنزل ما يفرق بين الحق والباطل. والذين كفروا بآيات الله المنزلة، لهم عذاب عظيم. والله عزيز لا يُغَالَب، ذو انتقام بمن جحد حججه وأدلته، وتفرُّده بالألوهية.",
+   "sentences": [
+    "Ó sọ al-Ƙur’ān kalẹ̀ fún ọ pẹ̀lú òdodo tí kò sí iyèméjì nínú rẹ̀, tí ó ń jẹ́rìí sí òdodo àwọn tírà àti àwọn òjíṣẹ́ tí ó ṣíwájú rẹ̀; Ó sì sọ Tawrāh kalẹ̀ fún Mūsā – kí ìkẹ́ Ọlọ́hun máa bá a –, àti al-’Injīl fún ‘Īsā – kí ìkẹ́ Ọlọ́hun máa bá a – ṣáájú ìsọ̀kalẹ̀ al-Ƙur’ān;",
+    "láti tọ́ àwọn tí wọ́n ní ìbẹ̀rù Allāhu sí ìgbàgbọ́, àti fún àtúnṣe ẹ̀sìn wọn àti ayé wọn; Ó sì sọ ohun tí ó ń ya òdodo sọ́tọ̀ kúrò lára irọ́ kalẹ̀.",
+    "Àti pé “àwọn tó ṣàì gbàgbọ́ nínú àwọn āyah Allāhu, ìyà tó le ń bẹ fún wọn” [Āl ‘Imrān 3:4, ìtumọ̀ al-Ƙur’ān ti Mikail] – àwọn āyah tí Ó sọ̀kalẹ̀; ìyà ńlá ni –.",
+    "Allāhu ni Alágbára tí a kò lè borí, Olùgbẹ̀san lára ẹni tí ó tako àwọn ẹ̀rí Rẹ̀ àti àwọn àmì Rẹ̀, àti jíjẹ́ ọ̀kan ṣoṣo Rẹ̀ nínú jíjẹ́ Ọlọ́hun."
+   ],
+   "text": "Ó sọ al-Ƙur’ān kalẹ̀ fún ọ pẹ̀lú òdodo tí kò sí iyèméjì nínú rẹ̀, tí ó ń jẹ́rìí sí òdodo àwọn tírà àti àwọn òjíṣẹ́ tí ó ṣíwájú rẹ̀; Ó sì sọ Tawrāh kalẹ̀ fún Mūsā – kí ìkẹ́ Ọlọ́hun máa bá a –, àti al-’Injīl fún ‘Īsā – kí ìkẹ́ Ọlọ́hun máa bá a – ṣáájú ìsọ̀kalẹ̀ al-Ƙur’ān; láti tọ́ àwọn tí wọ́n ní ìbẹ̀rù Allāhu sí ìgbàgbọ́, àti fún àtúnṣe ẹ̀sìn wọn àti ayé wọn; Ó sì sọ ohun tí ó ń ya òdodo sọ́tọ̀ kúrò lára irọ́ kalẹ̀. Àti pé “àwọn tó ṣàì gbàgbọ́ nínú àwọn āyah Allāhu, ìyà tó le ń bẹ fún wọn” [Āl ‘Imrān 3:4, ìtumọ̀ al-Ƙur’ān ti Mikail] – àwọn āyah tí Ó sọ̀kalẹ̀; ìyà ńlá ni –. Allāhu ni Alágbára tí a kò lè borí, Olùgbẹ̀san lára ẹni tí ó tako àwọn ẹ̀rí Rẹ̀ àti àwọn àmì Rẹ̀, àti jíjẹ́ ọ̀kan ṣoṣo Rẹ̀ nínú jíjẹ́ Ọlọ́hun.",
+   "backSentences": [
+    "He sent down the Qur'an to you with the truth in which there is no doubt, confirming the truth of the books and messengers before it; and He sent down the Torah to Musa – peace be upon him –, and the Gospel to Isa – peace be upon him – before the sending down of the Qur'an;",
+    "to guide those who have the fear of Allah to faith, and for the soundness of their religion and their world; and He sent down what separates truth from falsehood.",
+    "And \"those who disbelieve in the ayat of Allah, a severe punishment is for them\" [3:4, translation of the meanings by Mikail] – the ayat He sent down; a great punishment –.",
+    "Allah is the Mighty who cannot be overcome, the Avenger against whoever opposes His proofs and signs and His being alone in divinity."
+   ],
+   "backTranslation": "He sent down the Qur'an to you with the truth in which there is no doubt, confirming the truth of the books and messengers before it; and He sent down the Torah to Musa – peace be upon him –, and the Gospel to Isa – peace be upon him – before the sending down of the Qur'an; to guide those who have the fear of Allah to faith, and for the soundness of their religion and their world; and He sent down what separates truth from falsehood. And \"those who disbelieve in the ayat of Allah, a severe punishment is for them\" [3:4, translation of the meanings by Mikail] – the ayat He sent down; a great punishment –. Allah is the Mighty who cannot be overcome, the Avenger against whoever opposes His proofs and signs and His being alone in divinity.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.iman",
+    "m.isa",
+    "m.musa",
+    "m.quran",
+    "m.taqwa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:4",
+     "sura": 3,
+     "aya": 4,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "àwọn tó ṣàì gbàgbọ́ nínú àwọn āyah Allāhu, ìyà tó le ń bẹ fún wọn",
+     "ar": "الَّذِينَ كَفَرُوا بِآيَاتِ اللَّهِ لَهُمْ عَذَابٌ شَدِيدٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:5",
+   "ar": "إن الله محيط علمه بالخلائق، لا يخفى عليه شيء في الأرض ولا في السماء، قلَّ أو كثر.",
+   "sentences": [
+    "Dájúdájú Allāhu, ìmọ̀ Rẹ̀ yí gbogbo ẹ̀dá ká, “kò sí kiní kan tó pamọ́ fún Un nínú ilẹ̀ àti nínú sánmọ̀” [Āl ‘Imrān 3:5, ìtumọ̀ al-Ƙur’ān ti Mikail], ìbáà kéré tàbí ó pọ̀."
+   ],
+   "text": "Dájúdájú Allāhu, ìmọ̀ Rẹ̀ yí gbogbo ẹ̀dá ká, “kò sí kiní kan tó pamọ́ fún Un nínú ilẹ̀ àti nínú sánmọ̀” [Āl ‘Imrān 3:5, ìtumọ̀ al-Ƙur’ān ti Mikail], ìbáà kéré tàbí ó pọ̀.",
+   "backSentences": [
+    "Indeed Allah, His knowledge encompasses all creatures; \"nothing is hidden from Him in the earth or in the sky\" [3:5, translation of the meanings by Mikail], be it little or much."
+   ],
+   "backTranslation": "Indeed Allah, His knowledge encompasses all creatures; \"nothing is hidden from Him in the earth or in the sky\" [3:5, translation of the meanings by Mikail], be it little or much.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:5",
+     "sura": 3,
+     "aya": 5,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kò sí kiní kan tó pamọ́ fún Un nínú ilẹ̀ àti nínú sánmọ̀",
+     "ar": "لَا يَخْفَىٰ عَلَيْهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:6",
+   "ar": "هو وحده الذي يخلقكم في أرحام أمهاتكم كما يشاء، من ذكر وأنثى، وحسن وقبيح، وشقي وسعيد، لا معبود بحق سواه، العزيز الذي لا يُغالَب، الحكيم في أمره وتدبيره.",
+   "sentences": [
+    "Òun nìkan ni Ẹni tí ń ṣẹ̀dá yín sínú ilé-ọmọ àwọn ìyá yín bí Ó ṣe fẹ́, ní akọ àti abo, ní arẹwà àti ẹni tí kò rẹwà, ní olóríburúkú àti olóríire; kò sí ẹni tí ó lẹ́tọ̀ọ́ sí ìjọ́sìn ní ọ̀nà òdodo àfi Òun, Alágbára tí a kò lè borí, Ọlọ́gbọ́n nínú àṣẹ Rẹ̀ àti ìṣàkóso Rẹ̀."
+   ],
+   "text": "Òun nìkan ni Ẹni tí ń ṣẹ̀dá yín sínú ilé-ọmọ àwọn ìyá yín bí Ó ṣe fẹ́, ní akọ àti abo, ní arẹwà àti ẹni tí kò rẹwà, ní olóríburúkú àti olóríire; kò sí ẹni tí ó lẹ́tọ̀ọ́ sí ìjọ́sìn ní ọ̀nà òdodo àfi Òun, Alágbára tí a kò lè borí, Ọlọ́gbọ́n nínú àṣẹ Rẹ̀ àti ìṣàkóso Rẹ̀.",
+   "backSentences": [
+    "He alone is the One who creates you in the wombs of your mothers as He wills, male and female, handsome and ugly, wretched and happy; none has the right to worship in truth but He, the Mighty who cannot be overcome, the Wise in His command and His governance."
+   ],
+   "backTranslation": "He alone is the One who creates you in the wombs of your mothers as He wills, male and female, handsome and ugly, wretched and happy; none has the right to worship in truth but He, the Mighty who cannot be overcome, the Wise in His command and His governance.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:8",
+   "ar": "ويقولون: يا ربنا لا تَصْرِف قلوبنا عن الإيمان بك بعد أن مننت علينا بالهداية لدينك، وامنحنا من فضلك رحمة واسعة، إنك أنت الوهاب: كثير الفضل والعطاء، تعطي مَن تشاء بغير حساب.",
+   "sentences": [
+    "Wọ́n sì ń sọ pé: Olúwa wa, má ṣe yí ọkàn wa padà kúrò níbi ìgbàgbọ́ nínú Rẹ lẹ́yìn tí O ti ṣe oore ìmọ̀nà sí ẹ̀sìn Rẹ fún wa, kí O sì fún wa ní ìkẹ́ tí ó gbòòrò láti inú oore àjùlọ Rẹ; dájúdájú Ìwọ ni Ọlọ́rẹ: Olóore àjùlọ àti ẹ̀bùn púpọ̀, tí ń fún ẹni tí O bá fẹ́ láìsí ìṣírò."
+   ],
+   "text": "Wọ́n sì ń sọ pé: Olúwa wa, má ṣe yí ọkàn wa padà kúrò níbi ìgbàgbọ́ nínú Rẹ lẹ́yìn tí O ti ṣe oore ìmọ̀nà sí ẹ̀sìn Rẹ fún wa, kí O sì fún wa ní ìkẹ́ tí ó gbòòrò láti inú oore àjùlọ Rẹ; dájúdájú Ìwọ ni Ọlọ́rẹ: Olóore àjùlọ àti ẹ̀bùn púpọ̀, tí ń fún ẹni tí O bá fẹ́ láìsí ìṣírò.",
+   "backSentences": [
+    "And they say: Our Lord, do not turn our hearts away from faith in You after You favoured us with guidance to Your religion, and give us wide mercy from Your bounty; indeed You are the Bestower: of much bounty and giving, who gives whom You will without reckoning."
+   ],
+   "backTranslation": "And they say: Our Lord, do not turn our hearts away from faith in You after You favoured us with guidance to Your religion, and give us wide mercy from Your bounty; indeed You are the Bestower: of much bounty and giving, who gives whom You will without reckoning.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:9",
+   "ar": "يا ربنا إنا نُقِرُّ ونشهد بأنك ستجمع الناس في يوم لا شَكَّ فيه، وهو يوم القيامة، إنَّك لا تُخلف ما وعَدْتَ به عبادك.",
+   "sentences": [
+    "Olúwa wa, dájúdájú àwa gbà, a sì jẹ́rìí pé Ìwọ yóò kó àwọn ènìyàn jọ ní ọjọ́ kan tí kò sí iyèméjì nínú rẹ̀, òun ni Ọjọ́ Àjíǹde; dájúdájú Ìwọ kì í yẹ ohun tí O ṣe ní àdéhùn fún àwọn ẹrú Rẹ."
+   ],
+   "text": "Olúwa wa, dájúdájú àwa gbà, a sì jẹ́rìí pé Ìwọ yóò kó àwọn ènìyàn jọ ní ọjọ́ kan tí kò sí iyèméjì nínú rẹ̀, òun ni Ọjọ́ Àjíǹde; dájúdájú Ìwọ kì í yẹ ohun tí O ṣe ní àdéhùn fún àwọn ẹrú Rẹ.",
+   "backSentences": [
+    "Our Lord, we affirm and bear witness that You will gather mankind on a day in which there is no doubt, which is the Day of Resurrection; indeed You do not break what You promised Your servants."
+   ],
+   "backTranslation": "Our Lord, we affirm and bear witness that You will gather mankind on a day in which there is no doubt, which is the Day of Resurrection; indeed You do not break what You promised Your servants.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:10",
+   "ar": "إن الذين جحدوا الدين الحق وأنكروه، لن تنفعهم أموالهم ولا أولادهم من عذاب الله شيئًا إن وقع بهم في الدنيا، ولن تدفعه عنهم في الآخرة، وهؤلاء هم حطب النار يوم القيامة.",
+   "sentences": [
+    "Dájúdájú àwọn tí wọ́n tako ẹ̀sìn òdodo, tí wọ́n sì sẹ́ ẹ, tí ìyà bá ṣẹlẹ̀ sí wọn ní ayé, “àwọn dúkìá wọn àti àwọn ọmọ wọn kò níí rọ̀ wọ́n lọ́rọ̀ kiní kan lọ́dọ̀ Allāhu” [Āl ‘Imrān 3:10, ìtumọ̀ al-Ƙur’ān ti Mikail] – kúrò nínú ìyà Allāhu –, wọn kò sì níí dáàbò bò wọ́n kúrò nínú rẹ̀ ní Ọjọ́ Ìkẹ́yìn; àwọn wọ̀nyí sì ni igi ìdáná Iná ní Ọjọ́ Àjíǹde."
+   ],
+   "text": "Dájúdájú àwọn tí wọ́n tako ẹ̀sìn òdodo, tí wọ́n sì sẹ́ ẹ, tí ìyà bá ṣẹlẹ̀ sí wọn ní ayé, “àwọn dúkìá wọn àti àwọn ọmọ wọn kò níí rọ̀ wọ́n lọ́rọ̀ kiní kan lọ́dọ̀ Allāhu” [Āl ‘Imrān 3:10, ìtumọ̀ al-Ƙur’ān ti Mikail] – kúrò nínú ìyà Allāhu –, wọn kò sì níí dáàbò bò wọ́n kúrò nínú rẹ̀ ní Ọjọ́ Ìkẹ́yìn; àwọn wọ̀nyí sì ni igi ìdáná Iná ní Ọjọ́ Àjíǹde.",
+   "backSentences": [
+    "Indeed those who opposed the true religion and denied it, if punishment befalls them in this world, \"their wealth and their children will not make them free of need of anything with Allah\" [3:10, translation of the meanings by Mikail] – from the punishment of Allah –, nor will they protect them from it on the Last Day; and these are the firewood of the Fire on the Day of Resurrection."
+   ],
+   "backTranslation": "Indeed those who opposed the true religion and denied it, if punishment befalls them in this world, \"their wealth and their children will not make them free of need of anything with Allah\" [3:10, translation of the meanings by Mikail] – from the punishment of Allah –, nor will they protect them from it on the Last Day; and these are the firewood of the Fire on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:10",
+     "sura": 3,
+     "aya": 10,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "àwọn dúkìá wọn àti àwọn ọmọ wọn kò níí rọ̀ wọ́n lọ́rọ̀ kiní kan lọ́dọ̀ Allāhu",
+     "ar": "لَن تُغْنِيَ عَنْهُمْ أَمْوَالُهُمْ وَلَا أَوْلَادُهُم مِّنَ اللَّهِ شَيْئًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:11",
+   "ar": "شأن الكافرين في تكذيبهم وما ينزل بهم، شأن آل فرعون والذين من قبلهم من الكافرين، أنكروا آيات الله الواضحة، فعاجلهم بالعقوبة بسبب تكذيبهم وعنادهم. والله شديد العقاب لمن كفر به وكذَّب رسله.",
+   "sentences": [
+    "Ìṣesí àwọn aláìgbàgbọ́ nínú pípe òdodo nírọ́ àti nínú ohun tí ó ń dé bá wọn dà bí ìṣesí àwọn ènìyàn Fir‘aon àti àwọn aláìgbàgbọ́ tí wọ́n ṣíwájú wọn; wọ́n sẹ́ àwọn āyah Allāhu tí ó hàn kedere, Ó sì kánjú fi ìyà jẹ wọ́n nítorí pípe òdodo nírọ́ àti oríkunkun wọn.",
+    "Allāhu sì le níbi ìyà fún ẹni tí ó ṣàì gbàgbọ́ nínú Rẹ̀, tí ó sì pe àwọn òjíṣẹ́ Rẹ̀ ní òpùrọ́."
+   ],
+   "text": "Ìṣesí àwọn aláìgbàgbọ́ nínú pípe òdodo nírọ́ àti nínú ohun tí ó ń dé bá wọn dà bí ìṣesí àwọn ènìyàn Fir‘aon àti àwọn aláìgbàgbọ́ tí wọ́n ṣíwájú wọn; wọ́n sẹ́ àwọn āyah Allāhu tí ó hàn kedere, Ó sì kánjú fi ìyà jẹ wọ́n nítorí pípe òdodo nírọ́ àti oríkunkun wọn. Allāhu sì le níbi ìyà fún ẹni tí ó ṣàì gbàgbọ́ nínú Rẹ̀, tí ó sì pe àwọn òjíṣẹ́ Rẹ̀ ní òpùrọ́.",
+   "backSentences": [
+    "The way of the disbelievers in calling the truth a lie and in what befalls them is like the way of Pharaoh's people and the disbelievers before them; they denied the clear signs of Allah, and He hastened punishment on them because of their denial and their stubbornness.",
+    "And Allah is severe in punishment for whoever disbelieves in Him and calls His messengers liars."
+   ],
+   "backTranslation": "The way of the disbelievers in calling the truth a lie and in what befalls them is like the way of Pharaoh's people and the disbelievers before them; they denied the clear signs of Allah, and He hastened punishment on them because of their denial and their stubbornness. And Allah is severe in punishment for whoever disbelieves in Him and calls His messengers liars.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:12",
+   "ar": "قل -أيها الرسول-، للذين كفروا من اليهود وغيرهم والذين استهانوا بنصرك في \"بَدْر\": إنكم ستُهْزَمون في الدنيا وستموتون على الكفر، وتحشرون إلى نار جهنم؛ لتكون فراشًا دائمًا لكم، وبئس الفراش.",
+   "sentences": [
+    "Sọ – ìwọ Òjíṣẹ́ – fún àwọn tí wọ́n ṣàì gbàgbọ́ nínú àwọn yẹhudi àti àwọn mìíràn, àti àwọn tí wọ́n fojú di àrànṣe rẹ ní Badr pé: Wọn yóò ṣẹ́gun yín ní ayé, ẹ ó sì kú sórí àìgbàgbọ́, wọn yóò sì kó yín jọ lọ sínú Iná Jahanamọ;",
+    "kí ó lè jẹ́ ìtẹ́ ayérayé fún yín, ìtẹ́ náà sì burú."
+   ],
+   "text": "Sọ – ìwọ Òjíṣẹ́ – fún àwọn tí wọ́n ṣàì gbàgbọ́ nínú àwọn yẹhudi àti àwọn mìíràn, àti àwọn tí wọ́n fojú di àrànṣe rẹ ní Badr pé: Wọn yóò ṣẹ́gun yín ní ayé, ẹ ó sì kú sórí àìgbàgbọ́, wọn yóò sì kó yín jọ lọ sínú Iná Jahanamọ; kí ó lè jẹ́ ìtẹ́ ayérayé fún yín, ìtẹ́ náà sì burú.",
+   "backSentences": [
+    "Say – O Messenger – to those who disbelieved among the Jews and others, and those who made light of your victory at Badr: You will be defeated in this world, you will die in disbelief, and you will be gathered into the Fire of Hell;",
+    "so that it may be a lasting bed for you, and an evil bed it is."
+   ],
+   "backTranslation": "Say – O Messenger – to those who disbelieved among the Jews and others, and those who made light of your victory at Badr: You will be defeated in this world, you will die in disbelief, and you will be gathered into the Fire of Hell; so that it may be a lasting bed for you, and an evil bed it is.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jahannam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:14",
+   "ar": "حُسِّن للناس حبُّ الشهوات من النساء والبنين، والأموال الكثيرة من الذهب والفضة، والخيل الحسان، والأنعام من الإبل والبقر والغنم، والأرض المتَّخَذة للغراس والزراعة. ذلك زهرة الحياة الدنيا وزينتها الفانية. والله عنده حسن المرجع والثواب، وهو الجنَّة.",
+   "sentences": [
+    "“Wọ́n ṣe é ní ọ̀ṣọ́ fún àwọn ènìyàn; ìfẹ́ ìgbádùn ara lára àwọn obìnrin, àwọn ọmọkùnrin” [Āl ‘Imrān 3:14, ìtumọ̀ al-Ƙur’ān ti Mikail] – wọ́n ṣe ìfẹ́ àwọn adùn ní dáradára lójú wọn –, àti dúkìá púpọ̀ nínú wúrà àti fàdákà, àwọn ẹṣin arẹwà, àwọn ẹran-ọ̀sìn nínú ràkúnmí, màálù àti àgùntàn, àti ilẹ̀ tí a pèsè fún gbígbin igi àti ọ̀gbìn.",
+    "Ìyẹn ni òdòdó ìṣẹ̀mí ayé àti ọ̀ṣọ́ rẹ̀ tí ó ń parẹ́.",
+    "Ọ̀dọ̀ Allāhu sì ni àbọ̀ àti ẹ̀san rere wà, òun ni Ọgbà Ìdẹ̀ra."
+   ],
+   "text": "“Wọ́n ṣe é ní ọ̀ṣọ́ fún àwọn ènìyàn; ìfẹ́ ìgbádùn ara lára àwọn obìnrin, àwọn ọmọkùnrin” [Āl ‘Imrān 3:14, ìtumọ̀ al-Ƙur’ān ti Mikail] – wọ́n ṣe ìfẹ́ àwọn adùn ní dáradára lójú wọn –, àti dúkìá púpọ̀ nínú wúrà àti fàdákà, àwọn ẹṣin arẹwà, àwọn ẹran-ọ̀sìn nínú ràkúnmí, màálù àti àgùntàn, àti ilẹ̀ tí a pèsè fún gbígbin igi àti ọ̀gbìn. Ìyẹn ni òdòdó ìṣẹ̀mí ayé àti ọ̀ṣọ́ rẹ̀ tí ó ń parẹ́. Ọ̀dọ̀ Allāhu sì ni àbọ̀ àti ẹ̀san rere wà, òun ni Ọgbà Ìdẹ̀ra.",
+   "backSentences": [
+    "\"It has been made an adornment for people: the love of bodily pleasures in women and sons\" [3:14, translation of the meanings by Mikail] – the love of desires was made fair in their eyes –, and much wealth of gold and silver, fine horses, livestock of camels, cattle and sheep, and land prepared for planting trees and for farming.",
+    "That is the flower of the life of this world and its passing adornment.",
+    "And with Allah is the good return and reward, which is Paradise."
+   ],
+   "backTranslation": "\"It has been made an adornment for people: the love of bodily pleasures in women and sons\" [3:14, translation of the meanings by Mikail] – the love of desires was made fair in their eyes –, and much wealth of gold and silver, fine horses, livestock of camels, cattle and sheep, and land prepared for planting trees and for farming. That is the flower of the life of this world and its passing adornment. And with Allah is the good return and reward, which is Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:14",
+     "sura": 3,
+     "aya": 14,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Wọ́n ṣe é ní ọ̀ṣọ́ fún àwọn ènìyàn; ìfẹ́ ìgbádùn ara lára àwọn obìnrin, àwọn ọmọkùnrin",
+     "ar": "زُيِّنَ لِلنَّاسِ حُبُّ الشَّهَوَاتِ مِنَ النِّسَاءِ وَالْبَنِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:15",
+   "ar": "قل -أيها الرسول-: أأخبركم بخير مما زُيِّن للنَّاس في هذه الحياة الدنيا، لمن راقب الله وخاف عقابه جنات تجري من تحت قصورها وأشجارها الأنهار، خالدين فيها، ولهم فيها أزواج مطهرات من الحيض والنفاس وسوء الخلق، ولهم أعظم من ذلك: رضوان من الله. والله مطَّلِع على سرائر خلقه، عالم بأحوالهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Sọ – ìwọ Òjíṣẹ́ –: Ṣé kí n sọ ohun tí ó dára ju ohun tí wọ́n ṣe ní ọ̀ṣọ́ fún àwọn ènìyàn nínú ìṣẹ̀mí ayé yìí fún yín? “Àwọn Ọgbà tí àwọn odò ń ṣàn ní ìsàlẹ̀ rẹ̀ ń bẹ fún àwọn tó bá bẹ̀rù (Allāhu) ní ọ̀dọ̀ Olúwa wọn. Olùṣegbére ni wọ́n nínú rẹ̀” [Āl ‘Imrān 3:15, ìtumọ̀ al-Ƙur’ān ti Mikail] – fún ẹni tí ó ń ṣọ́ Allāhu, tí ó sì ń bẹ̀rù ìyà Rẹ̀; àwọn odò ń ṣàn lábẹ́ àwọn ààfin wọn àti àwọn igi wọn –, àwọn ìyàwó tí a ti fọ̀ mọ́ kúrò nínú nǹkan oṣù, ẹ̀jẹ̀ ìbímọ àti ìwà burúkú sì ń bẹ fún wọn nínú rẹ̀, ohun tí ó tóbi ju ìyẹn lọ sì ń bẹ fún wọn: ìyọ́nú láti ọ̀dọ̀ Allāhu.",
+    "Allāhu ń rí àṣírí àwọn ẹ̀dá Rẹ̀, Onímọ̀ nípa ìṣesí wọn ni, Ó sì máa san wọ́n ní ẹ̀san lórí ìyẹn."
+   ],
+   "text": "Sọ – ìwọ Òjíṣẹ́ –: Ṣé kí n sọ ohun tí ó dára ju ohun tí wọ́n ṣe ní ọ̀ṣọ́ fún àwọn ènìyàn nínú ìṣẹ̀mí ayé yìí fún yín? “Àwọn Ọgbà tí àwọn odò ń ṣàn ní ìsàlẹ̀ rẹ̀ ń bẹ fún àwọn tó bá bẹ̀rù (Allāhu) ní ọ̀dọ̀ Olúwa wọn. Olùṣegbére ni wọ́n nínú rẹ̀” [Āl ‘Imrān 3:15, ìtumọ̀ al-Ƙur’ān ti Mikail] – fún ẹni tí ó ń ṣọ́ Allāhu, tí ó sì ń bẹ̀rù ìyà Rẹ̀; àwọn odò ń ṣàn lábẹ́ àwọn ààfin wọn àti àwọn igi wọn –, àwọn ìyàwó tí a ti fọ̀ mọ́ kúrò nínú nǹkan oṣù, ẹ̀jẹ̀ ìbímọ àti ìwà burúkú sì ń bẹ fún wọn nínú rẹ̀, ohun tí ó tóbi ju ìyẹn lọ sì ń bẹ fún wọn: ìyọ́nú láti ọ̀dọ̀ Allāhu. Allāhu ń rí àṣírí àwọn ẹ̀dá Rẹ̀, Onímọ̀ nípa ìṣesí wọn ni, Ó sì máa san wọ́n ní ẹ̀san lórí ìyẹn.",
+   "backSentences": [
+    "Say – O Messenger –: Shall I tell you of what is better than what has been made an adornment for people in this life of the world? \"Gardens beneath which rivers flow are for those who fear (Allah) with their Lord. They will abide in them forever\" [3:15, translation of the meanings by Mikail] – for whoever is mindful of Allah and fears His punishment; the rivers flow beneath their palaces and their trees –, and for them in it are wives purified from menstruation, the bleeding after birth and bad character, and for them is what is greater than that: good pleasure from Allah.",
+    "Allah sees the secrets of His creatures, He is Knowing of their states, and He will recompense them for that."
+   ],
+   "backTranslation": "Say – O Messenger –: Shall I tell you of what is better than what has been made an adornment for people in this life of the world? \"Gardens beneath which rivers flow are for those who fear (Allah) with their Lord. They will abide in them forever\" [3:15, translation of the meanings by Mikail] – for whoever is mindful of Allah and fears His punishment; the rivers flow beneath their palaces and their trees –, and for them in it are wives purified from menstruation, the bleeding after birth and bad character, and for them is what is greater than that: good pleasure from Allah. Allah sees the secrets of His creatures, He is Knowing of their states, and He will recompense them for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:15",
+     "sura": 3,
+     "aya": 15,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Àwọn Ọgbà tí àwọn odò ń ṣàn ní ìsàlẹ̀ rẹ̀ ń bẹ fún àwọn tó bá bẹ̀rù (Allāhu) ní ọ̀dọ̀ Olúwa wọn. Olùṣegbére ni wọ́n nínú rẹ̀",
+     "ar": "لِلَّذِينَ اتَّقَوْا عِندَ رَبِّهِمْ جَنَّاتٌ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:16",
+   "ar": "هؤلاء العباد المتقون يقولون: إننا آمنا بك، واتبعنا رسولك محمدًا صلى الله عليه وسلم، فامْحُ عنا ما اقترفناه من ذنوب، ونجنا من عذاب النار.",
+   "sentences": [
+    "Àwọn ẹrú wọ̀nyí tí wọ́n ní ìbẹ̀rù Allāhu ń sọ pé: Dájúdájú àwa ti gbàgbọ́ nínú Rẹ, a sì ti tẹ̀lé Òjíṣẹ́ Rẹ Muhammad ﷺ, nítorí náà pa àwọn ẹ̀ṣẹ̀ tí a dá rẹ́ fún wa, kí O sì là wá kúrò nínú ìyà Iná."
+   ],
+   "text": "Àwọn ẹrú wọ̀nyí tí wọ́n ní ìbẹ̀rù Allāhu ń sọ pé: Dájúdájú àwa ti gbàgbọ́ nínú Rẹ, a sì ti tẹ̀lé Òjíṣẹ́ Rẹ Muhammad ﷺ, nítorí náà pa àwọn ẹ̀ṣẹ̀ tí a dá rẹ́ fún wa, kí O sì là wá kúrò nínú ìyà Iná.",
+   "backSentences": [
+    "These servants who have the fear of Allah say: We have indeed believed in You and followed Your Messenger Muhammad ﷺ, so wipe out for us the sins we committed, and save us from the punishment of the Fire."
+   ],
+   "backTranslation": "These servants who have the fear of Allah say: We have indeed believed in You and followed Your Messenger Muhammad ﷺ, so wipe out for us the sins we committed, and save us from the punishment of the Fire.",
+   "glossaryTerms": [
+    "m.nar",
+    "m.saw",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:17",
+   "ar": "هم الذين اتصفوا بالصبر على الطاعات، وعن المعاصي، وعلى ما يصيبهم من أقدار الله المؤلمة، وبالصدق في الأقوال والأفعال وبالطاعة التامة، وبالإنفاق سرا وعلانية، وبالاستغفار في آخر الليل؛ لأنه مَظِنَّة القبول وإجابة الدعاء.",
+   "sentences": [
+    "Àwọn ni wọ́n ní ìròyìn sùúrù lórí àwọn ìtẹ̀lé-àṣẹ, àti kúrò níbi àwọn ẹ̀ṣẹ̀, àti lórí àwọn kádàrá Allāhu tí ń dunni tí ó ń ṣẹlẹ̀ sí wọn, àti òdodo nínú ọ̀rọ̀ àti ìṣe, àti ìtẹ̀lé-àṣẹ pípé, àti níná owó ní ìkọ̀kọ̀ àti ní gbangba, àti títọrọ àforíjìn ní ìparí òru;",
+    "nítorí pé àsìkò tí a ń retí ìtẹ́wọ́gbà àti ìjẹ́pè àdúà ni."
+   ],
+   "text": "Àwọn ni wọ́n ní ìròyìn sùúrù lórí àwọn ìtẹ̀lé-àṣẹ, àti kúrò níbi àwọn ẹ̀ṣẹ̀, àti lórí àwọn kádàrá Allāhu tí ń dunni tí ó ń ṣẹlẹ̀ sí wọn, àti òdodo nínú ọ̀rọ̀ àti ìṣe, àti ìtẹ̀lé-àṣẹ pípé, àti níná owó ní ìkọ̀kọ̀ àti ní gbangba, àti títọrọ àforíjìn ní ìparí òru; nítorí pé àsìkò tí a ń retí ìtẹ́wọ́gbà àti ìjẹ́pè àdúà ni.",
+   "backSentences": [
+    "They are the ones described by patience in acts of obedience, in keeping from sins and over the painful decrees of Allah that befall them, by truthfulness in words and deeds, by complete obedience, by spending secretly and openly, and by seeking forgiveness at the end of the night;",
+    "because it is the time when acceptance and the answering of supplication are hoped for."
+   ],
+   "backTranslation": "They are the ones described by patience in acts of obedience, in keeping from sins and over the painful decrees of Allah that befall them, by truthfulness in words and deeds, by complete obedience, by spending secretly and openly, and by seeking forgiveness at the end of the night; because it is the time when acceptance and the answering of supplication are hoped for.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:18",
+   "ar": "شهد الله أنه المتفرد بالإلهية، وقَرَنَ شهادته بشهادة الملائكة وأهل العلم، على أجلِّ مشهود عليه، وهو توحيده تعالى وقيامه بالعدل، لا إله إلا هو العزيز الذي لا يمتنع عليه شيء أراده، الحكيم في أقواله وأفعاله.",
+   "sentences": [
+    "Allāhu jẹ́rìí pé Òun nìkan ṣoṣo ni Ọlọ́hun, Ó sì so ìjẹ́rìí Rẹ̀ pọ̀ mọ́ ìjẹ́rìí àwọn mọlāika àti àwọn onímọ̀, lórí ohun tí ó tóbi jùlọ tí a lè jẹ́rìí sí, òun ni ìṣọ̀kan Rẹ̀ – Ẹni gíga – àti dídúró Rẹ̀ pẹ̀lú déédé; kò sí ẹni tí ó lẹ́tọ̀ọ́ sí ìjọ́sìn àfi Òun, Alágbára tí ohun kan tí Ó bá fẹ́ kò lè kọ̀ fún Un, Ọlọ́gbọ́n nínú àwọn ọ̀rọ̀ Rẹ̀ àti àwọn ìṣe Rẹ̀."
+   ],
+   "text": "Allāhu jẹ́rìí pé Òun nìkan ṣoṣo ni Ọlọ́hun, Ó sì so ìjẹ́rìí Rẹ̀ pọ̀ mọ́ ìjẹ́rìí àwọn mọlāika àti àwọn onímọ̀, lórí ohun tí ó tóbi jùlọ tí a lè jẹ́rìí sí, òun ni ìṣọ̀kan Rẹ̀ – Ẹni gíga – àti dídúró Rẹ̀ pẹ̀lú déédé; kò sí ẹni tí ó lẹ́tọ̀ọ́ sí ìjọ́sìn àfi Òun, Alágbára tí ohun kan tí Ó bá fẹ́ kò lè kọ̀ fún Un, Ọlọ́gbọ́n nínú àwọn ọ̀rọ̀ Rẹ̀ àti àwọn ìṣe Rẹ̀.",
+   "backSentences": [
+    "Allah bore witness that He alone is God, and He joined His testimony with the testimony of the angels and the people of knowledge, on the greatest thing testified to, which is His oneness – the Exalted – and His upholding of justice; none has the right to worship but He, the Mighty from whom nothing He wills can be withheld, the Wise in His words and His acts."
+   ],
+   "backTranslation": "Allah bore witness that He alone is God, and He joined His testimony with the testimony of the angels and the people of knowledge, on the greatest thing testified to, which is His oneness – the Exalted – and His upholding of justice; none has the right to worship but He, the Mighty from whom nothing He wills can be withheld, the Wise in His words and His acts.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:19",
+   "ar": "إن الدين الذي ارتضاه الله لخلقه وأرسل به رسله، ولا يَقْبَل غيره هو الإسلام، وهو الانقياد لله وحده بالطاعة والاستسلام له بالعبودية، واتباع الرسل فيما بعثهم الله به في كل حين حتى خُتموا بمحمد صلى الله عليه وسلم، الذي لا يقبل الله مِن أحد بعد بعثته دينًا سوى الإسلام الذي أُرسل به. وما وقع الخلاف بين أهل الكتاب من اليهود والنصارى، فتفرقوا شيعًا وأحزابًا إلا من بعد ما قامت الحجة عليهم بإرسال الرسل وإنزال الكتب؛ بغيًا وحسدًا طلبًا للدنيا. ومن يجحد آيات الله المنزلة وآياته الدالة على ربوبيته وألوهيته، فإن الله سريع الحساب، وسيجزيهم بما كانوا يعملون.",
+   "sentences": [
+    "Dájúdájú ẹ̀sìn tí Allāhu yàn fún àwọn ẹ̀dá Rẹ̀, tí Ó fi rán àwọn òjíṣẹ́ Rẹ̀, tí kò sì níí gba òmíràn, òun ni Islām: òun ni títẹríba fún Allāhu nìkan pẹ̀lú ìtẹ̀lé-àṣẹ, jíjúwọ́-jusẹ̀ sílẹ̀ fún Un pẹ̀lú jíjẹ́ ẹrú, àti títẹ̀lé àwọn òjíṣẹ́ nínú ohun tí Allāhu fi rán wọn ní gbogbo ìgbà, títí tí a fi fi Muhammad ﷺ parí wọn, ẹni tí Allāhu kò níí gba ẹ̀sìn kan lọ́wọ́ ẹnikẹ́ni lẹ́yìn ìgbà tí a rán an àfi Islām tí a fi rán an.",
+    "Àríyànjiyàn kò ṣẹlẹ̀ láàrin àwọn ahlul-kitāb nínú àwọn yẹhudi àti nasara, tí wọ́n fi pín sí ìjọ-ìjọ àti ẹgbẹ́-ẹgbẹ́, àfi lẹ́yìn tí ẹ̀rí ti fìdí múlẹ̀ lórí wọn nípa rírán àwọn òjíṣẹ́ àti sísọ àwọn tírà kalẹ̀;",
+    "nítorí ìtayọ-ẹnu-ààlà àti ìlara, ní wíwá ayé.",
+    "Ẹni tí ó bá sì tako àwọn āyah Allāhu tí Ó sọ̀kalẹ̀ àti àwọn āyah Rẹ̀ tí ó ń tọ́ka sí jíjẹ́ Olúwa Rẹ̀ àti jíjẹ́ Ọlọ́hun Rẹ̀, dájúdájú Allāhu yára níbi ìṣírò, Ó sì máa san wọ́n ní ẹ̀san ohun tí wọ́n ń ṣe."
+   ],
+   "text": "Dájúdájú ẹ̀sìn tí Allāhu yàn fún àwọn ẹ̀dá Rẹ̀, tí Ó fi rán àwọn òjíṣẹ́ Rẹ̀, tí kò sì níí gba òmíràn, òun ni Islām: òun ni títẹríba fún Allāhu nìkan pẹ̀lú ìtẹ̀lé-àṣẹ, jíjúwọ́-jusẹ̀ sílẹ̀ fún Un pẹ̀lú jíjẹ́ ẹrú, àti títẹ̀lé àwọn òjíṣẹ́ nínú ohun tí Allāhu fi rán wọn ní gbogbo ìgbà, títí tí a fi fi Muhammad ﷺ parí wọn, ẹni tí Allāhu kò níí gba ẹ̀sìn kan lọ́wọ́ ẹnikẹ́ni lẹ́yìn ìgbà tí a rán an àfi Islām tí a fi rán an. Àríyànjiyàn kò ṣẹlẹ̀ láàrin àwọn ahlul-kitāb nínú àwọn yẹhudi àti nasara, tí wọ́n fi pín sí ìjọ-ìjọ àti ẹgbẹ́-ẹgbẹ́, àfi lẹ́yìn tí ẹ̀rí ti fìdí múlẹ̀ lórí wọn nípa rírán àwọn òjíṣẹ́ àti sísọ àwọn tírà kalẹ̀; nítorí ìtayọ-ẹnu-ààlà àti ìlara, ní wíwá ayé. Ẹni tí ó bá sì tako àwọn āyah Allāhu tí Ó sọ̀kalẹ̀ àti àwọn āyah Rẹ̀ tí ó ń tọ́ka sí jíjẹ́ Olúwa Rẹ̀ àti jíjẹ́ Ọlọ́hun Rẹ̀, dájúdájú Allāhu yára níbi ìṣírò, Ó sì máa san wọ́n ní ẹ̀san ohun tí wọ́n ń ṣe.",
+   "backSentences": [
+    "Indeed the religion that Allah chose for His creatures and sent His messengers with, and besides which He accepts no other, is Islam: it is submitting to Allah alone in obedience, yielding to Him in servitude, and following the messengers in what Allah sent them with in every age, until they were sealed with Muhammad ﷺ, after whose sending Allah accepts from no one any religion but the Islam he was sent with.",
+    "And dispute did not occur among the people of the Book, the Jews and the Christians, so that they split into sects and parties, except after the proof had been established against them by the sending of messengers and the sending down of Books;",
+    "out of transgression and envy, seeking the world.",
+    "And whoever opposes the sent-down ayat of Allah and His signs that point to His lordship and His divinity, Allah is swift in reckoning, and He will recompense them for what they used to do."
+   ],
+   "backTranslation": "Indeed the religion that Allah chose for His creatures and sent His messengers with, and besides which He accepts no other, is Islam: it is submitting to Allah alone in obedience, yielding to Him in servitude, and following the messengers in what Allah sent them with in every age, until they were sealed with Muhammad ﷺ, after whose sending Allah accepts from no one any religion but the Islam he was sent with. And dispute did not occur among the people of the Book, the Jews and the Christians, so that they split into sects and parties, except after the proof had been established against them by the sending of messengers and the sending down of Books; out of transgression and envy, seeking the world. And whoever opposes the sent-down ayat of Allah and His signs that point to His lordship and His divinity, Allah is swift in reckoning, and He will recompense them for what they used to do.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.hisab",
+    "m.islam",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:20",
+   "ar": "فإن جادلك -أيها الرسول- أهل الكتاب في التوحيد بعد أن أقمت الحجة عليهم فقل لهم: إنني أخلصت لله وحده فلا أشرك به أحدًا، وكذلك من اتبعني من المؤمنين، أخلصوا لله وانقادوا له. وقل لهم ولمشركي العرب وغيرهم: إن أسلمتم فأنتم على الطريق المستقيم والهدى والحق، وإن توليتم فحسابكم على الله، وليس عليَّ إلا البلاغ، وقد أبلغتكم وأقمت عليكم الحجة. والله بصير بالعباد، لا يخفى عليه من أمرهم شيء.",
+   "sentences": [
+    "Tí àwọn ahlul-kitāb bá jà ọ́ níyàn – ìwọ Òjíṣẹ́ – nípa ìṣọ̀kan Allāhu lẹ́yìn tí o ti fi ẹ̀rí lélẹ̀ fún wọn, sọ fún wọn pé: Dájúdájú èmi ti ṣe ara mi ní mímọ́ fún Allāhu nìkan, èmi kò sì níí fi ẹnikẹ́ni ṣẹbọ sí I, bẹ́ẹ̀ náà ni àwọn tí wọ́n tẹ̀lé mi nínú àwọn onígbàgbọ́ òdodo, wọ́n ti ṣe ara wọn ní mímọ́ fún Allāhu, wọ́n sì ti tẹríba fún Un.",
+    "Sọ fún wọn àti fún àwọn ọ̀ṣẹbọ Lárúbáwá àti àwọn mìíràn pé: Tí ẹ bá gba Islām, ẹ ti wà lójú ọ̀nà tààrà, ìmọ̀nà àti òdodo; tí ẹ bá sì kẹ̀yìn, ìṣírò yín wà lọ́dọ̀ Allāhu, kò sì sí ohun kan lọ́rùn mi àfi ìkéde, mo sì ti jẹ́ ìkéde náà fún yín, mo sì ti fi ẹ̀rí lélẹ̀ fún yín.",
+    "Allāhu ni Olùríran nípa àwọn ẹrú, kiní kan kò pamọ́ fún Un nínú ọ̀rọ̀ wọn."
+   ],
+   "text": "Tí àwọn ahlul-kitāb bá jà ọ́ níyàn – ìwọ Òjíṣẹ́ – nípa ìṣọ̀kan Allāhu lẹ́yìn tí o ti fi ẹ̀rí lélẹ̀ fún wọn, sọ fún wọn pé: Dájúdájú èmi ti ṣe ara mi ní mímọ́ fún Allāhu nìkan, èmi kò sì níí fi ẹnikẹ́ni ṣẹbọ sí I, bẹ́ẹ̀ náà ni àwọn tí wọ́n tẹ̀lé mi nínú àwọn onígbàgbọ́ òdodo, wọ́n ti ṣe ara wọn ní mímọ́ fún Allāhu, wọ́n sì ti tẹríba fún Un. Sọ fún wọn àti fún àwọn ọ̀ṣẹbọ Lárúbáwá àti àwọn mìíràn pé: Tí ẹ bá gba Islām, ẹ ti wà lójú ọ̀nà tààrà, ìmọ̀nà àti òdodo; tí ẹ bá sì kẹ̀yìn, ìṣírò yín wà lọ́dọ̀ Allāhu, kò sì sí ohun kan lọ́rùn mi àfi ìkéde, mo sì ti jẹ́ ìkéde náà fún yín, mo sì ti fi ẹ̀rí lélẹ̀ fún yín. Allāhu ni Olùríran nípa àwọn ẹrú, kiní kan kò pamọ́ fún Un nínú ọ̀rọ̀ wọn.",
+   "backSentences": [
+    "If the people of the Book dispute with you – O Messenger – about the oneness of Allah after you have established the proof against them, say to them: I have made myself pure for Allah alone and I associate no one with Him, and likewise those of the believers who followed me have made themselves pure for Allah and submitted to Him.",
+    "And say to them and to the polytheists of the Arabs and others: If you accept Islam, you are on the straight path, guidance and truth; and if you turn away, your reckoning is with Allah, and nothing is on me but the conveying, and I have conveyed it to you and established the proof against you.",
+    "Allah is the Seer of the servants; nothing of their affair is hidden from Him."
+   ],
+   "backTranslation": "If the people of the Book dispute with you – O Messenger – about the oneness of Allah after you have established the proof against them, say to them: I have made myself pure for Allah alone and I associate no one with Him, and likewise those of the believers who followed me have made themselves pure for Allah and submitted to Him. And say to them and to the polytheists of the Arabs and others: If you accept Islam, you are on the straight path, guidance and truth; and if you turn away, your reckoning is with Allah, and nothing is on me but the conveying, and I have conveyed it to you and established the proof against you. Allah is the Seer of the servants; nothing of their affair is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
