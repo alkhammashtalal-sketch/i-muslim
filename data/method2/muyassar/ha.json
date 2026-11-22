@@ -1263,6 +1263,413 @@
    "reviewer": null
   },
   {
+   "id": "quran:10:46",
+   "ar": "وإمَّا نرينَّك -أيها الرسول- في حياتك بعض الذي نَعِدُهم من العقاب في الدنيا، أو نتوفينك قبل أن نريك ذلك فيهم، فإلينا وحدنا يرجع أمرهم في الحالتين، ثم الله شهيد على أفعالهم التي كانوا يفعلونها في الدنيا، لا يخفى عليه شيء منها، فيجازيهم بها جزاءهم الذي يستحقونه.",
+   "sentences": [
+    "Kuma imma Mu nũna maka – ya Manzo – a rayuwarka sashen abin da Muke yi musu alkawari da shi na uƙuba a dũniya, ko kuma Mu karɓi ranka kafin Mu nũna maka haka a kansu, to, zuwa gare Mu kaɗai al'amarinsu yake komawa a halaye biyun; “Sa'an nan kuma Allah ne shaida a kan abin da suke aikatãwa” [Sũrar Yũnus 10:46, ma'anar Alƙur'ãni ta Gummi] – wato ayyukansu waɗanda suka kasance suna aikatawa a dũniya, wani abu daga cikinsu bã ya ɓoyuwa gare Shi, sai Ya saka musu da su sakamakon da ya cancance su –."
+   ],
+   "text": "Kuma imma Mu nũna maka – ya Manzo – a rayuwarka sashen abin da Muke yi musu alkawari da shi na uƙuba a dũniya, ko kuma Mu karɓi ranka kafin Mu nũna maka haka a kansu, to, zuwa gare Mu kaɗai al'amarinsu yake komawa a halaye biyun; “Sa'an nan kuma Allah ne shaida a kan abin da suke aikatãwa” [Sũrar Yũnus 10:46, ma'anar Alƙur'ãni ta Gummi] – wato ayyukansu waɗanda suka kasance suna aikatawa a dũniya, wani abu daga cikinsu bã ya ɓoyuwa gare Shi, sai Ya saka musu da su sakamakon da ya cancance su –.",
+   "backSentences": [
+    "And whether We show you – O Messenger – in your lifetime some of the punishment in this world that We promise them, or We take your soul before We show you that upon them, to Us alone their affair returns in both cases; \"then Allah is witness over what they do\" [10:46, translation of the meanings by Gummi] – that is, their deeds which they used to do in this world, nothing of which is hidden from Him, so He requites them for them with the recompense they deserve –."
+   ],
+   "backTranslation": "And whether We show you – O Messenger – in your lifetime some of the punishment in this world that We promise them, or We take your soul before We show you that upon them, to Us alone their affair returns in both cases; \"then Allah is witness over what they do\" [10:46, translation of the meanings by Gummi] – that is, their deeds which they used to do in this world, nothing of which is hidden from Him, so He requites them for them with the recompense they deserve –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:46",
+     "sura": 10,
+     "aya": 46,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sa'an nan kuma Allah ne shaida a kan abin da suke aikatãwa",
+     "ar": "ثُمَّ اللَّهُ شَهِيدٌ عَلَىٰ مَا يَفْعَلُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:48",
+   "ar": "ويقول المشركون من قومك -أيها الرسول-: متى قيام الساعة إن كنت أنت ومَن تبعك من الصادقين فيما تَعِدوننا به؟",
+   "sentences": [
+    "Kuma mushirikai daga cikin mutanenka – ya Manzo – suna cewa: Yaushe ne Sa'a za ta tsaya, idan kai da waɗanda suka bi ka kun kasance daga masu gaskiya a cikin abin da kuke yi mana alkawari da shi?"
+   ],
+   "text": "Kuma mushirikai daga cikin mutanenka – ya Manzo – suna cewa: Yaushe ne Sa'a za ta tsaya, idan kai da waɗanda suka bi ka kun kasance daga masu gaskiya a cikin abin da kuke yi mana alkawari da shi?",
+   "backSentences": [
+    "And the polytheists among your people – O Messenger – say: When will the Hour be established, if you and those who followed you are of the truthful in what you promise us?"
+   ],
+   "backTranslation": "And the polytheists among your people – O Messenger – say: When will the Hour be established, if you and those who followed you are of the truthful in what you promise us?",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:49",
+   "ar": "قل لهم -أيها الرسول-: لا أستطيع أن أدفع عن نفسي ضرًا، ولا أجلب لها نفعًا، إلا ما شاء الله أن يدفع عني مِن ضرٍّ أو يجلب لي من نفع. لكل قوم وقت لانقضاء مدتهم وأجلهم، إذا جاء وقت انقضاء أجلهم وفناء أعمارهم، فلا يستأخرون عنه ساعة فيُمْهلون، ولا يتقدم أجلهم عن الوقت المعلوم.",
+   "sentences": [
+    "Ka ce musu – ya Manzo –: Ba zan iya tunkuɗe wata cũta daga kaina ba, kuma ba zan iya jawo mata wani amfani ba, “sai abin da Allah Ya so” [Sũrar Yũnus 10:49, ma'anar Alƙur'ãni ta Gummi] – na tunkuɗe wata cũta daga gare ni, ko jawo mini wani amfani –.",
+    "Kowace al'umma tana da lokaci na ƙarewar wa'adinta da ajalinta; idan lokacin ƙarewar ajalinsu da ƙarewar rayuwarsu ya zo, to, ba za su jinkirta daga gare shi ko da sa'a guda ba har a yi musu jinkiri, kuma ajalinsu bã ya gabata daga lokacin da aka sani."
+   ],
+   "text": "Ka ce musu – ya Manzo –: Ba zan iya tunkuɗe wata cũta daga kaina ba, kuma ba zan iya jawo mata wani amfani ba, “sai abin da Allah Ya so” [Sũrar Yũnus 10:49, ma'anar Alƙur'ãni ta Gummi] – na tunkuɗe wata cũta daga gare ni, ko jawo mini wani amfani –. Kowace al'umma tana da lokaci na ƙarewar wa'adinta da ajalinta; idan lokacin ƙarewar ajalinsu da ƙarewar rayuwarsu ya zo, to, ba za su jinkirta daga gare shi ko da sa'a guda ba har a yi musu jinkiri, kuma ajalinsu bã ya gabata daga lokacin da aka sani.",
+   "backSentences": [
+    "Say to them – O Messenger –: I cannot ward off any harm from myself, nor bring it any benefit, \"except what Allah wills\" [10:49, translation of the meanings by Gummi] – of warding off some harm from me, or bringing me some benefit –.",
+    "Every nation has a time for the end of its span and its term; when the time of the end of their term and the end of their lives comes, they will not stay behind it even an hour so as to be given respite, and their term does not come before the known time."
+   ],
+   "backTranslation": "Say to them – O Messenger –: I cannot ward off any harm from myself, nor bring it any benefit, \"except what Allah wills\" [10:49, translation of the meanings by Gummi] – of warding off some harm from me, or bringing me some benefit –. Every nation has a time for the end of its span and its term; when the time of the end of their term and the end of their lives comes, they will not stay behind it even an hour so as to be given respite, and their term does not come before the known time.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:49",
+     "sura": 10,
+     "aya": 49,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sai abin da Allah Ya so",
+     "ar": "إِلَّا مَا شَاءَ اللَّهُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:50",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: أخبروني إن أتاكم عذاب الله ليلا أو نهارًا، فأي شيء تستعجلون أيها المجرمون بنزول العذاب؟",
+   "sentences": [
+    "Ka ce – ya Manzo – ga waɗannan mushirikai: Ku ba ni labari, idan azabar Allah ta zo muku da dare ko da rana, to, wane abu ne kuke nema a gaggauta – ya ku masu laifi – na saukar azaba?"
+   ],
+   "text": "Ka ce – ya Manzo – ga waɗannan mushirikai: Ku ba ni labari, idan azabar Allah ta zo muku da dare ko da rana, to, wane abu ne kuke nema a gaggauta – ya ku masu laifi – na saukar azaba?",
+   "backSentences": [
+    "Say – O Messenger – to these polytheists: Tell me, if the punishment of Allah comes to you by night or by day, then what is it that you seek to hasten – O you criminals – of the coming down of the punishment?"
+   ],
+   "backTranslation": "Say – O Messenger – to these polytheists: Tell me, if the punishment of Allah comes to you by night or by day, then what is it that you seek to hasten – O you criminals – of the coming down of the punishment?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:51",
+   "ar": "أبعدما وقع عذاب الله بكم -أيها المشركون- آمنتم في وقت لا ينفعكم فيه الإيمان؟ وقيل لكم حينئذ: آلآن تؤمنون به، وقد كنتم من قبل تستعجلون به؟",
+   "sentences": [
+    "Shin bayan azabar Allah ta auka muku – ya ku mushirikai – ne kuka yi ĩmãni, a lokacin da ĩmãni bã ya amfanar ku?",
+    "Kuma aka ce muku a lokacin: Shin yanzu ne kuke yin ĩmãni da shi? “Yanzu kuwa, alhãli kun kasance game da shi kunã nẽman gaggãwar aukuwarsa?” [Sũrar Yũnus 10:51, ma'anar Alƙur'ãni ta Gummi] – tun a gabãni –."
+   ],
+   "text": "Shin bayan azabar Allah ta auka muku – ya ku mushirikai – ne kuka yi ĩmãni, a lokacin da ĩmãni bã ya amfanar ku? Kuma aka ce muku a lokacin: Shin yanzu ne kuke yin ĩmãni da shi? “Yanzu kuwa, alhãli kun kasance game da shi kunã nẽman gaggãwar aukuwarsa?” [Sũrar Yũnus 10:51, ma'anar Alƙur'ãni ta Gummi] – tun a gabãni –.",
+   "backSentences": [
+    "Is it after the punishment of Allah has fallen upon you – O polytheists – that you believed, at a time when faith does not benefit you?",
+    "And it was said to you then: Is it now that you believe in it? \"Now indeed, while you used to seek to hasten its occurrence?\" [10:51, translation of the meanings by Gummi] – before this –."
+   ],
+   "backTranslation": "Is it after the punishment of Allah has fallen upon you – O polytheists – that you believed, at a time when faith does not benefit you? And it was said to you then: Is it now that you believe in it? \"Now indeed, while you used to seek to hasten its occurrence?\" [10:51, translation of the meanings by Gummi] – before this –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.mushrikun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:51",
+     "sura": 10,
+     "aya": 51,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Yanzu kuwa, alhãli kun kasance game da shi kunã nẽman gaggãwar aukuwarsa?",
+     "ar": "آلْآنَ وَقَدْ كُنتُم بِهِ تَسْتَعْجِلُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:52",
+   "ar": "ثم قيل للذين ظلموا أنفسهم بكفرهم بالله: تجرَّعوا عذاب الله الدائم لكم أبدًا، فهل تُعاقَبون إلا بما كنتم تعملون في حياتكم من معاصي الله؟",
+   "sentences": [
+    "Sa'an nan aka ce wa waɗanda suka zalunci kansu da kafircinsu ga Allah: Ku kwankwaɗi azabar Allah mai dawwama a gare ku har abada; shin ana yi muku uƙuba ne fãce da abin da kuka kasance kuna aikatawa a rayuwarku na saɓon Allah?"
+   ],
+   "text": "Sa'an nan aka ce wa waɗanda suka zalunci kansu da kafircinsu ga Allah: Ku kwankwaɗi azabar Allah mai dawwama a gare ku har abada; shin ana yi muku uƙuba ne fãce da abin da kuka kasance kuna aikatawa a rayuwarku na saɓon Allah?",
+   "backSentences": [
+    "Then it was said to those who wronged themselves by their disbelief in Allah: Gulp down the punishment of Allah, lasting for you forever; are you punished except for what you used to do in your lives of disobedience to Allah?"
+   ],
+   "backTranslation": "Then it was said to those who wronged themselves by their disbelief in Allah: Gulp down the punishment of Allah, lasting for you forever; are you punished except for what you used to do in your lives of disobedience to Allah?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:53",
+   "ar": "ويستخبرك هؤلاء المشركون من قومك -أيها الرسول- عن العذاب يوم القيامة، أحقٌّ هو؟ قل لهم -أيها الرسول-: نعم وربي إنه لحق لا شك فيه، وما أنتم بمعجزين الله أن يبعثكم ويجازيكم، فأنتم في قبضته وسلطانه.",
+   "sentences": [
+    "Kuma waɗannan mushirikai daga cikin mutanenka – ya Manzo – suna tambayar ka labarin azaba a Ranar Ƙiyãma: Shin gaskiya ne?",
+    "Ka ce musu – ya Manzo –: “Ĩ, ina rantsuwa da Ubangijĩna. Lalle gaskiya ne” [Sũrar Yũnus 10:53, ma'anar Alƙur'ãni ta Gummi] – bãbu shakka a cikinsa –; “kuma ba ku zama mãsu buwãya ba” [Sũrar Yũnus 10:53, ma'anar Alƙur'ãni ta Gummi] – ba za ku gagari Allah ba ga tãyar da ku da saka muku –, domin kuna cikin damƙarsa da ikonsa."
+   ],
+   "text": "Kuma waɗannan mushirikai daga cikin mutanenka – ya Manzo – suna tambayar ka labarin azaba a Ranar Ƙiyãma: Shin gaskiya ne? Ka ce musu – ya Manzo –: “Ĩ, ina rantsuwa da Ubangijĩna. Lalle gaskiya ne” [Sũrar Yũnus 10:53, ma'anar Alƙur'ãni ta Gummi] – bãbu shakka a cikinsa –; “kuma ba ku zama mãsu buwãya ba” [Sũrar Yũnus 10:53, ma'anar Alƙur'ãni ta Gummi] – ba za ku gagari Allah ba ga tãyar da ku da saka muku –, domin kuna cikin damƙarsa da ikonsa.",
+   "backSentences": [
+    "And these polytheists among your people – O Messenger – ask you for news of the punishment on the Day of Resurrection: Is it true?",
+    "Say to them – O Messenger –: \"Yes, I swear by my Lord. Surely it is true\" [10:53, translation of the meanings by Gummi] – there is no doubt in it –; \"and you are not able to escape\" [10:53, translation of the meanings by Gummi] – you cannot frustrate Allah from raising you and requiting you –, for you are in His grasp and His power."
+   ],
+   "backTranslation": "And these polytheists among your people – O Messenger – ask you for news of the punishment on the Day of Resurrection: Is it true? Say to them – O Messenger –: \"Yes, I swear by my Lord. Surely it is true\" [10:53, translation of the meanings by Gummi] – there is no doubt in it –; \"and you are not able to escape\" [10:53, translation of the meanings by Gummi] – you cannot frustrate Allah from raising you and requiting you –, for you are in His grasp and His power.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "termExceptions": {
+    "m.rabb": "«وربي» is rendered inside Gummi's human quote of 10:53 as «Ubangijĩna» (his spelling with ĩ); not our wording"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:53",
+     "sura": 10,
+     "aya": 53,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ĩ, ina rantsuwa da Ubangijĩna. Lalle gaskiya ne",
+     "ar": "إِي وَرَبِّي إِنَّهُ لَحَقٌّ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:53",
+     "sura": 10,
+     "aya": 53,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma ba ku zama mãsu buwãya ba",
+     "ar": "وَمَا أَنتُم بِمُعْجِزِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:54",
+   "ar": "ولو أن لكل نفس أشركت وكفرت بالله جميع ما في الأرض، وأمكنها أن تجعله فداء لها من ذلك العذاب لافتدت به، وأخفى الذين ظلموا حسرتهم حين أبصروا عذاب الله واقعا بهم جميعًا، وقضى الله عز وجل بينهم بالعدل، وهم لا يُظلَمون؛ لأن الله تعالى لا يعاقب أحدا إلا بذنبه.",
+   "sentences": [
+    "Kuma dã kowane rai da ya yi shirka, ya kafirce wa Allah yana da dukkan abin da yake cikin ƙasa, kuma ya samu damar mayar da shi fansa gare shi daga wannan azaba, dã ya yi fansa da shi; kuma waɗanda suka yi zalunci suka ɓoye nadamarsu a lokacin da suka ga azabar Allah tana aukuwa a kansu gaba ɗaya; kuma Allah Mai girma da ɗaukaka Ya yi hukunci a tsakaninsu da adalci, “kuma bã zã a zãlunce su ba” [Sũrar Yũnus 10:54, ma'anar Alƙur'ãni ta Gummi];",
+    "domin Allah Maɗaukaki bã Ya yi wa kowa uƙuba fãce saboda laifinsa."
+   ],
+   "text": "Kuma dã kowane rai da ya yi shirka, ya kafirce wa Allah yana da dukkan abin da yake cikin ƙasa, kuma ya samu damar mayar da shi fansa gare shi daga wannan azaba, dã ya yi fansa da shi; kuma waɗanda suka yi zalunci suka ɓoye nadamarsu a lokacin da suka ga azabar Allah tana aukuwa a kansu gaba ɗaya; kuma Allah Mai girma da ɗaukaka Ya yi hukunci a tsakaninsu da adalci, “kuma bã zã a zãlunce su ba” [Sũrar Yũnus 10:54, ma'anar Alƙur'ãni ta Gummi]; domin Allah Maɗaukaki bã Ya yi wa kowa uƙuba fãce saboda laifinsa.",
+   "backSentences": [
+    "And if every soul that associated partners and disbelieved in Allah had all that is in the earth, and could make it a ransom for itself from that punishment, it would ransom itself with it; and those who did wrong hid their remorse when they saw the punishment of Allah falling upon them all; and Allah, Mighty and Majestic, judged between them with justice, \"and no wrong will be done to them\" [10:54, translation of the meanings by Gummi];",
+    "because Allah the Exalted does not punish anyone except for his sin."
+   ],
+   "backTranslation": "And if every soul that associated partners and disbelieved in Allah had all that is in the earth, and could make it a ransom for itself from that punishment, it would ransom itself with it; and those who did wrong hid their remorse when they saw the punishment of Allah falling upon them all; and Allah, Mighty and Majestic, judged between them with justice, \"and no wrong will be done to them\" [10:54, translation of the meanings by Gummi]; because Allah the Exalted does not punish anyone except for his sin.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:54",
+     "sura": 10,
+     "aya": 54,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma bã zã a zãlunce su ba",
+     "ar": "وَهُمْ لَا يُظْلَمُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:55",
+   "ar": "ألا إن كل ما في السموات وما في الأرض ملك لله تعالى، لا شيء من ذلك لأحد سواه. ألا إن لقاء الله تعالى وعذابه للمشركين كائن، ولكن أكثرهم لا يعلمون حقيقة ذلك.",
+   "sentences": [
+    "Ku saurara, lalle dukkan abin da yake cikin sammai da abin da yake cikin ƙasa mulkin Allah Maɗaukaki ne, bãbu wani abu daga cikin haka na wani wanda ba Shi ba.",
+    "Ku saurara, lalle gamuwa da Allah Maɗaukaki da azabarsa ga mushirikai abu ne mai aukuwa; “Amma kuma mafi yawansu ba su sani ba” [Sũrar Yũnus 10:55, ma'anar Alƙur'ãni ta Gummi] – haƙiƙanin haka –."
+   ],
+   "text": "Ku saurara, lalle dukkan abin da yake cikin sammai da abin da yake cikin ƙasa mulkin Allah Maɗaukaki ne, bãbu wani abu daga cikin haka na wani wanda ba Shi ba. Ku saurara, lalle gamuwa da Allah Maɗaukaki da azabarsa ga mushirikai abu ne mai aukuwa; “Amma kuma mafi yawansu ba su sani ba” [Sũrar Yũnus 10:55, ma'anar Alƙur'ãni ta Gummi] – haƙiƙanin haka –.",
+   "backSentences": [
+    "Listen, indeed all that is in the heavens and all that is in the earth is the dominion of Allah the Exalted, nothing of that belongs to anyone other than Him.",
+    "Listen, indeed the meeting with Allah the Exalted and His punishment for the polytheists is bound to happen; \"but the greater part of them do not know\" [10:55, translation of the meanings by Gummi] – the reality of that –."
+   ],
+   "backTranslation": "Listen, indeed all that is in the heavens and all that is in the earth is the dominion of Allah the Exalted, nothing of that belongs to anyone other than Him. Listen, indeed the meeting with Allah the Exalted and His punishment for the polytheists is bound to happen; \"but the greater part of them do not know\" [10:55, translation of the meanings by Gummi] – the reality of that –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:55",
+     "sura": 10,
+     "aya": 55,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Amma kuma mafi yawansu ba su sani ba",
+     "ar": "وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:56",
+   "ar": "إن الله هو المحيي والمميت لا يتعذَّر عليه إحياء الناس بعد موتهم، كما لا تعجزه إماتتهم إذا أراد ذلك، وهم إليه راجعون بعد موتهم.",
+   "sentences": [
+    "Lalle Allah, Shi ne Mai rayarwa kuma Mai matarwa; rayar da mutane bayan mutuwarsu bã ya gagara gare Shi, kamar yadda matar da su bã ya gajiyar da Shi idan Ya so haka, kuma su zuwa gare Shi suke komawa bayan mutuwarsu."
+   ],
+   "text": "Lalle Allah, Shi ne Mai rayarwa kuma Mai matarwa; rayar da mutane bayan mutuwarsu bã ya gagara gare Shi, kamar yadda matar da su bã ya gajiyar da Shi idan Ya so haka, kuma su zuwa gare Shi suke komawa bayan mutuwarsu.",
+   "backSentences": [
+    "Indeed Allah, He is the Giver of life and the Causer of death; bringing people back to life after their death is not impossible for Him, just as causing them to die does not weary Him if He wills that, and they return to Him after their death."
+   ],
+   "backTranslation": "Indeed Allah, He is the Giver of life and the Causer of death; bringing people back to life after their death is not impossible for Him, just as causing them to die does not weary Him if He wills that, and they return to Him after their death.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:57",
+   "ar": "يا أيها الناس قد جاءتكم موعظة من ربكم تذكِّركم عقاب الله وتخوفكم وعيده، وهي القرآن وما اشتمل عليه من الآيات والعظات لإصلاح أخلاقكم وأعمالكم، وفيه دواء لما في القلوب من الجهل والشرك وسائر الأمراض، ورشد لمن اتبعه من الخلق فينجيه من الهلاك، جعله سبحانه وتعالى نعمة ورحمة للمؤمنين، وخصَّهم بذلك؛ لأنهم المنتفعون بالإيمان، وأما الكافرون فهو عليهم عَمَى.",
+   "sentences": [
+    "“Ya ku mutãne! Lalle wa'azi yã jẽ muku daga Ubangijinku” [Sũrar Yũnus 10:57, ma'anar Alƙur'ãni ta Gummi] – wa'azi da yake tunatar da ku uƙubar Allah, yana tsoratar da ku narkonsa, shi ne Alƙur'ãni da abin da ya ƙunsa na ãyoyi da wa'azozi domin gyaran ɗabi'unku da ayyukanku –; kuma a cikinsa akwai magani ga abin da yake cikin zukata na jahilci da shirka da sauran cututtuka, da shiriya ga wanda ya bi shi daga cikin halitta, sai Ya tseratar da shi daga halaka; Allah – Mai tsarki, Maɗaukaki – Ya sanya shi ni'ima da rahama ga mũminai, kuma Ya keɓance su da haka;",
+    "domin su ne masu amfana da ĩmãni; amma kãfirai, shi makanta ne a kansu."
+   ],
+   "text": "“Ya ku mutãne! Lalle wa'azi yã jẽ muku daga Ubangijinku” [Sũrar Yũnus 10:57, ma'anar Alƙur'ãni ta Gummi] – wa'azi da yake tunatar da ku uƙubar Allah, yana tsoratar da ku narkonsa, shi ne Alƙur'ãni da abin da ya ƙunsa na ãyoyi da wa'azozi domin gyaran ɗabi'unku da ayyukanku –; kuma a cikinsa akwai magani ga abin da yake cikin zukata na jahilci da shirka da sauran cututtuka, da shiriya ga wanda ya bi shi daga cikin halitta, sai Ya tseratar da shi daga halaka; Allah – Mai tsarki, Maɗaukaki – Ya sanya shi ni'ima da rahama ga mũminai, kuma Ya keɓance su da haka; domin su ne masu amfana da ĩmãni; amma kãfirai, shi makanta ne a kansu.",
+   "backSentences": [
+    "\"O people, admonition has come to you from your Lord\" [10:57, translation of the meanings by Gummi] – an admonition that reminds you of the punishment of Allah and makes you fear His threat, which is the Qur'an and the ayat and exhortations it contains for the reform of your morals and your deeds –; and in it there is a cure for what is in the hearts of ignorance, shirk and the other diseases, and right guidance for whoever of the creation follows it, so He saves him from destruction; Allah – Glorified and Exalted – made it a favour and a mercy for the believers, and singled them out for that;",
+    "because they are the ones who benefit from faith; as for the disbelievers, it is blindness upon them."
+   ],
+   "backTranslation": "\"O people, admonition has come to you from your Lord\" [10:57, translation of the meanings by Gummi] – an admonition that reminds you of the punishment of Allah and makes you fear His threat, which is the Qur'an and the ayat and exhortations it contains for the reform of your morals and your deeds –; and in it there is a cure for what is in the hearts of ignorance, shirk and the other diseases, and right guidance for whoever of the creation follows it, so He saves him from destruction; Allah – Glorified and Exalted – made it a favour and a mercy for the believers, and singled them out for that; because they are the ones who benefit from faith; as for the disbelievers, it is blindness upon them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.kuffar",
+    "m.muminun",
+    "m.quran",
+    "m.rabb",
+    "m.shirk",
+    "m.subhanahu"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:57",
+     "sura": 10,
+     "aya": 57,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ya ku mutãne! Lalle wa'azi yã jẽ muku daga Ubangijinku",
+     "ar": "يَا أَيُّهَا النَّاسُ قَدْ جَاءَتْكُم مَّوْعِظَةٌ مِّن رَّبِّكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:58",
+   "ar": "قل -أيها الرسول- لجميع الناس: بفضل الله وبرحمته، وهو ما جاءهم من الله من الهدى ودين الحق وهو الإسلام، فبذلك فليفرحوا؛ فإن الإسلام الذي دعاهم الله إليه، والقرآن الذي أنزله على محمد صلى الله عليه وسلم، خير مما يجمعون من حطام الدنيا وما فيها من الزهرة الفانية الذاهبة.",
+   "sentences": [
+    "Ka ce – ya Manzo – ga dukkan mutane: “Da falalar Allah da rahamar Sa” [Sũrar Yũnus 10:58, ma'anar Alƙur'ãni ta Gummi] – shi ne abin da ya zo musu daga Allah na shiriya da addinin gaskiya, wato Musulunci –, “Sai su yi farin ciki da wannan” [Sũrar Yũnus 10:58, ma'anar Alƙur'ãni ta Gummi];",
+    "domin Musuluncin da Allah Ya kira su zuwa gare shi, da Alƙur'ãnin da Ya saukar wa Muhammadu ﷺ, “mafi alhẽri daga abin da suke tãrãwa” [Sũrar Yũnus 10:58, ma'anar Alƙur'ãni ta Gummi] – na tarkacen dũniya da abin da ke cikinta na ƙawa mai ƙarewa, mai gushewa –."
+   ],
+   "text": "Ka ce – ya Manzo – ga dukkan mutane: “Da falalar Allah da rahamar Sa” [Sũrar Yũnus 10:58, ma'anar Alƙur'ãni ta Gummi] – shi ne abin da ya zo musu daga Allah na shiriya da addinin gaskiya, wato Musulunci –, “Sai su yi farin ciki da wannan” [Sũrar Yũnus 10:58, ma'anar Alƙur'ãni ta Gummi]; domin Musuluncin da Allah Ya kira su zuwa gare shi, da Alƙur'ãnin da Ya saukar wa Muhammadu ﷺ, “mafi alhẽri daga abin da suke tãrãwa” [Sũrar Yũnus 10:58, ma'anar Alƙur'ãni ta Gummi] – na tarkacen dũniya da abin da ke cikinta na ƙawa mai ƙarewa, mai gushewa –.",
+   "backSentences": [
+    "Say – O Messenger – to all people: \"In the bounty of Allah and His mercy\" [10:58, translation of the meanings by Gummi] – that is what came to them from Allah of guidance and the religion of truth, namely Islam –, \"let them rejoice in that\" [10:58, translation of the meanings by Gummi];",
+    "for the Islam to which Allah called them, and the Qur'an which He sent down to Muhammad ﷺ, \"is better than what they gather\" [10:58, translation of the meanings by Gummi] – of the debris of this world and what is in it of perishing, passing adornment –."
+   ],
+   "backTranslation": "Say – O Messenger – to all people: \"In the bounty of Allah and His mercy\" [10:58, translation of the meanings by Gummi] – that is what came to them from Allah of guidance and the religion of truth, namely Islam –, \"let them rejoice in that\" [10:58, translation of the meanings by Gummi]; for the Islam to which Allah called them, and the Qur'an which He sent down to Muhammad ﷺ, \"is better than what they gather\" [10:58, translation of the meanings by Gummi] – of the debris of this world and what is in it of perishing, passing adornment –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.huda",
+    "m.islam",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:58",
+     "sura": 10,
+     "aya": 58,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Da falalar Allah da rahamar Sa",
+     "ar": "بِفَضْلِ اللَّهِ وَبِرَحْمَتِهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:58",
+     "sura": 10,
+     "aya": 58,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai su yi farin ciki da wannan",
+     "ar": "فَبِذَٰلِكَ فَلْيَفْرَحُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:58",
+     "sura": 10,
+     "aya": 58,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "mafi alhẽri daga abin da suke tãrãwa",
+     "ar": "خَيْرٌ مِّمَّا يَجْمَعُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:11:1",
    "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
