@@ -1564,6 +1564,311 @@
    "reviewer": null
   },
   {
+   "id": "quran:8:64",
+   "ar": "يا أيها النبي إن الله كافيك، وكافي الذين معك من المؤمنين شرَّ أعدائكم.",
+   "sentences": [
+    "Ya kai Annabi, lalle Allah ne Mai isar maka, kuma Mai isar wa waɗanda suke tãre da kai daga mũminai sharrin maƙiyanku."
+   ],
+   "text": "Ya kai Annabi, lalle Allah ne Mai isar maka, kuma Mai isar wa waɗanda suke tãre da kai daga mũminai sharrin maƙiyanku.",
+   "backSentences": [
+    "O Prophet, surely Allah is the One who suffices you, and who suffices those with you among the believers against the evil of your enemies."
+   ],
+   "backTranslation": "O Prophet, surely Allah is the One who suffices you, and who suffices those with you among the believers against the evil of your enemies.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:65",
+   "ar": "يا أيها النبي حُثَّ المؤمنين بك على القتال، إن يكن منكم عشرون صابرون عند لقاء العدو يغلبوا مائتين منهم، فإن يكن منكم مائة مجاهدة صابرة يغلبوا ألفًا من الكفار؛ لأنهم قوم لا عِلْم ولا فهم عندهم لما أعدَّ الله للمجاهدين في سبيله، فهم يقاتلون من أجل العلو في الأرض والفساد فيها.",
+   "sentences": [
+    "Ya kai Annabi, “Ka kwaɗaitar da mũminai a kan yãƙi” [Sũrar Al-Anfal 8:65, ma'anar Alƙur'ãni ta Gummi] – waɗanda suka yi ĩmãni da kai –; “Idan mutum ashirin mãsu haƙuri sun kasance daga gare ku, zã su rinjãyi mẽtan” [Sũrar Al-Anfal 8:65, ma'anar Alƙur'ãni ta Gummi] daga cikinsu a lõkacin haɗuwa da maƙiyi, “kuma idan ɗari suka kasance daga gare ku, zã su rinjãyi dubu daga waɗanda suka kãfirta” [Sũrar Al-Anfal 8:65, ma'anar Alƙur'ãni ta Gummi] – wato ɗari mãsu jihãdi, “mãsu haƙuri” [Sũrar Al-Anfal 8:66, ma'anar Alƙur'ãni ta Gummi], a kan dubu daga kãfirai –;",
+    "sabõda sũ mutãne ne waɗanda bã su da ilmi, kuma bã su da fahimta ga abin da Allah Ya yi tattali dõmin mãsu jihãdi a cikin hanyarSa, sabõda haka sunã yãƙi dõmin ɗaukaka a cikin ƙasa da fasãdi a cikinta."
+   ],
+   "text": "Ya kai Annabi, “Ka kwaɗaitar da mũminai a kan yãƙi” [Sũrar Al-Anfal 8:65, ma'anar Alƙur'ãni ta Gummi] – waɗanda suka yi ĩmãni da kai –; “Idan mutum ashirin mãsu haƙuri sun kasance daga gare ku, zã su rinjãyi mẽtan” [Sũrar Al-Anfal 8:65, ma'anar Alƙur'ãni ta Gummi] daga cikinsu a lõkacin haɗuwa da maƙiyi, “kuma idan ɗari suka kasance daga gare ku, zã su rinjãyi dubu daga waɗanda suka kãfirta” [Sũrar Al-Anfal 8:65, ma'anar Alƙur'ãni ta Gummi] – wato ɗari mãsu jihãdi, “mãsu haƙuri” [Sũrar Al-Anfal 8:66, ma'anar Alƙur'ãni ta Gummi], a kan dubu daga kãfirai –; sabõda sũ mutãne ne waɗanda bã su da ilmi, kuma bã su da fahimta ga abin da Allah Ya yi tattali dõmin mãsu jihãdi a cikin hanyarSa, sabõda haka sunã yãƙi dõmin ɗaukaka a cikin ƙasa da fasãdi a cikinta.",
+   "backSentences": [
+    "O Prophet, \"urge on the believers to the fighting\" [8:65, translation of the meanings by Gummi] – those who have believed in you –; \"if twenty men who endure are from among you, they will get the better of two hundred\" [8:65, translation of the meanings by Gummi] of them at the time of meeting the enemy, \"and if a hundred are from among you, they will get the better of a thousand of those who have disbelieved\" [8:65, translation of the meanings by Gummi] – that is, a hundred who strive, \"ones who endure\" [8:66, translation of the meanings by Gummi], against a thousand of the disbelievers –;",
+    "because they are a people who have no knowledge, and have no understanding of what Allah has prepared for those who strive in His way, so they fight for exaltation in the land and corruption in it."
+   ],
+   "backTranslation": "O Prophet, \"urge on the believers to the fighting\" [8:65, translation of the meanings by Gummi] – those who have believed in you –; \"if twenty men who endure are from among you, they will get the better of two hundred\" [8:65, translation of the meanings by Gummi] of them at the time of meeting the enemy, \"and if a hundred are from among you, they will get the better of a thousand of those who have disbelieved\" [8:65, translation of the meanings by Gummi] – that is, a hundred who strive, \"ones who endure\" [8:66, translation of the meanings by Gummi], against a thousand of the disbelievers –; because they are a people who have no knowledge, and have no understanding of what Allah has prepared for those who strive in His way, so they fight for exaltation in the land and corruption in it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "8:65",
+     "sura": 8,
+     "aya": 65,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ka kwaɗaitar da mũminai a kan yãƙi",
+     "ar": "حَرِّضِ الْمُؤْمِنِينَ عَلَى الْقِتَالِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "8:65",
+     "sura": 8,
+     "aya": 65,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Idan mutum ashirin mãsu haƙuri sun kasance daga gare ku, zã su rinjãyi mẽtan",
+     "ar": "إِن يَكُن مِّنكُمْ عِشْرُونَ صَابِرُونَ يَغْلِبُوا مِائَتَيْنِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "8:65",
+     "sura": 8,
+     "aya": 65,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma idan ɗari suka kasance daga gare ku, zã su rinjãyi dubu daga waɗanda suka kãfirta",
+     "ar": "وَإِن يَكُن مِّنكُم مِّائَةٌ يَغْلِبُوا أَلْفًا مِّنَ الَّذِينَ كَفَرُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "8:66",
+     "sura": 8,
+     "aya": 66,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "mãsu haƙuri",
+     "ar": "صَابِرَةٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:66",
+   "ar": "الآن خفف الله عنكم أيها المؤمنون لما فيكم من الضعف، فإن يكن منكم مائة صابرة يغلبوا مائتين من الكافرين، وإن يكن منكم ألف يغلبوا ألفين منهم بإذن الله تعالى. والله مع الصابرين بتأييده ونصره.",
+   "sentences": [
+    "Yanzu Allah Ya yi muku sauƙi – ya kũ mũminai – sabõda raunin da yake a cikinku: “idan mutum ɗari, mãsu haƙuri, suka kasance daga gare ku, zã su rinjãyi mẽtan” [Sũrar Al-Anfal 8:66, ma'anar Alƙur'ãni ta Gummi] daga kãfirai, “kuma idan dubu suka kasance daga gare ku, zã su rinjãyi dubu biyu, da iznin Allah” [Sũrar Al-Anfal 8:66, ma'anar Alƙur'ãni ta Gummi] – Maɗaukaki –.",
+    "“Kuma Allah Yanã tãre da mãsu haƙuri” [Sũrar Al-Anfal 8:66, ma'anar Alƙur'ãni ta Gummi] da ƙarfafawarSa da taimakonSa."
+   ],
+   "text": "Yanzu Allah Ya yi muku sauƙi – ya kũ mũminai – sabõda raunin da yake a cikinku: “idan mutum ɗari, mãsu haƙuri, suka kasance daga gare ku, zã su rinjãyi mẽtan” [Sũrar Al-Anfal 8:66, ma'anar Alƙur'ãni ta Gummi] daga kãfirai, “kuma idan dubu suka kasance daga gare ku, zã su rinjãyi dubu biyu, da iznin Allah” [Sũrar Al-Anfal 8:66, ma'anar Alƙur'ãni ta Gummi] – Maɗaukaki –. “Kuma Allah Yanã tãre da mãsu haƙuri” [Sũrar Al-Anfal 8:66, ma'anar Alƙur'ãni ta Gummi] da ƙarfafawarSa da taimakonSa.",
+   "backSentences": [
+    "Now Allah has made it light for you – O believers – because of the weakness that is in you: \"if a hundred men, enduring ones, are from among you, they will get the better of two hundred\" [8:66, translation of the meanings by Gummi] of the disbelievers, \"and if a thousand are from among you, they will get the better of two thousand, by the leave of Allah\" [8:66, translation of the meanings by Gummi] – the Exalted –.",
+    "\"And Allah is in company with the enduring\" [8:66, translation of the meanings by Gummi] by His strengthening and His help."
+   ],
+   "backTranslation": "Now Allah has made it light for you – O believers – because of the weakness that is in you: \"if a hundred men, enduring ones, are from among you, they will get the better of two hundred\" [8:66, translation of the meanings by Gummi] of the disbelievers, \"and if a thousand are from among you, they will get the better of two thousand, by the leave of Allah\" [8:66, translation of the meanings by Gummi] – the Exalted –. \"And Allah is in company with the enduring\" [8:66, translation of the meanings by Gummi] by His strengthening and His help.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "8:66",
+     "sura": 8,
+     "aya": 66,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "idan mutum ɗari, mãsu haƙuri, suka kasance daga gare ku, zã su rinjãyi mẽtan",
+     "ar": "فَإِن يَكُن مِّنكُم مِّائَةٌ صَابِرَةٌ يَغْلِبُوا مِائَتَيْنِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "8:66",
+     "sura": 8,
+     "aya": 66,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma idan dubu suka kasance daga gare ku, zã su rinjãyi dubu biyu, da iznin Allah",
+     "ar": "وَإِن يَكُن مِّنكُمْ أَلْفٌ يَغْلِبُوا أَلْفَيْنِ بِإِذْنِ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "8:66",
+     "sura": 8,
+     "aya": 66,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma Allah Yanã tãre da mãsu haƙuri",
+     "ar": "وَاللَّهُ مَعَ الصَّابِرِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:69",
+   "ar": "فكلوا من الغنائم وفداء الأسرى فهو حلال طيب، وحافظوا على أحكام دين الله وتشريعاته. إن الله غفور لعباده، رحيم بهم.",
+   "sentences": [
+    "Sabõda haka ku ci daga ganĩma da fansar kãmammu, dõmin shi halal ne mai kyau, kuma ku kiyaye hukunce-hukuncen addĩnin Allah da shari'õ'inSa.",
+    "Lalle Allah Mai gãfara ne ga bãyinSa, Mai jin ƙai gare su."
+   ],
+   "text": "Sabõda haka ku ci daga ganĩma da fansar kãmammu, dõmin shi halal ne mai kyau, kuma ku kiyaye hukunce-hukuncen addĩnin Allah da shari'õ'inSa. Lalle Allah Mai gãfara ne ga bãyinSa, Mai jin ƙai gare su.",
+   "backSentences": [
+    "So eat of the spoils and of the ransom of the captives, for it is lawful and good, and keep the rulings of the religion of Allah and its laws.",
+    "Surely Allah is Forgiving to His servants, Merciful to them."
+   ],
+   "backTranslation": "So eat of the spoils and of the ransom of the captives, for it is lawful and good, and keep the rulings of the religion of Allah and its laws. Surely Allah is Forgiving to His servants, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:70",
+   "ar": "يا أيها النبي قل لمن أسرتموهم في \"بدر\": لا تأسوا على الفداء الذي أخذ منكم، إن يعلم الله تعالى في قلوبكم خيرًا يؤتكم خيرًا مما أُخذ منكم من المال بأن يُيَسِّر لكم من فضله خيرًا كثيرًا -وقد أنجز الله وعده للعباس رضي الله عنه وغيره-، ويغفر لكم ذنوبكم. والله سبحانه غفور لذنوب عباده إذا تابوا، رحيم بهم.",
+   "sentences": [
+    "“Ya kai Annabi” [Sũrar Al-Anfal 8:70, ma'anar Alƙur'ãni ta Gummi], “Ka ce wa wanda yake a cikin hannãyenku daga kãmammu” [Sũrar Al-Anfal 8:70, ma'anar Alƙur'ãni ta Gummi] – wato waɗanda kuka kãma a “Badar” –: Kada ku yi baƙin ciki a kan fansar da aka karɓa daga gare ku; “Idan Allah Ya san akwai wani alhẽri a cikin zukãtanku, zai kawo muku mafi alhẽri daga abin da aka karɓa daga gare ku” [Sũrar Al-Anfal 8:70, ma'anar Alƙur'ãni ta Gummi] na dũkiya, ta yadda zai sauƙaƙe muku alhẽri mai yawa daga falalarSa – kuma haƙĩƙa Allah Yã cika alƙawarinSa ga “Abbas”, Allah Ya yarda da shi, da waninsa –, kuma Ya gãfarta muku zunubanku.",
+    "Kuma Allah – Mai tsarki, Maɗaukaki – Mai gãfara ne ga zunuban bãyinSa idan sun tũba, Mai jin ƙai gare su."
+   ],
+   "text": "“Ya kai Annabi” [Sũrar Al-Anfal 8:70, ma'anar Alƙur'ãni ta Gummi], “Ka ce wa wanda yake a cikin hannãyenku daga kãmammu” [Sũrar Al-Anfal 8:70, ma'anar Alƙur'ãni ta Gummi] – wato waɗanda kuka kãma a “Badar” –: Kada ku yi baƙin ciki a kan fansar da aka karɓa daga gare ku; “Idan Allah Ya san akwai wani alhẽri a cikin zukãtanku, zai kawo muku mafi alhẽri daga abin da aka karɓa daga gare ku” [Sũrar Al-Anfal 8:70, ma'anar Alƙur'ãni ta Gummi] na dũkiya, ta yadda zai sauƙaƙe muku alhẽri mai yawa daga falalarSa – kuma haƙĩƙa Allah Yã cika alƙawarinSa ga “Abbas”, Allah Ya yarda da shi, da waninsa –, kuma Ya gãfarta muku zunubanku. Kuma Allah – Mai tsarki, Maɗaukaki – Mai gãfara ne ga zunuban bãyinSa idan sun tũba, Mai jin ƙai gare su.",
+   "backSentences": [
+    "\"O you Prophet\" [8:70, translation of the meanings by Gummi], \"tell the one who is within your hands from among the captured ones\" [8:70, translation of the meanings by Gummi] – that is, those you took captive at \"Badr\" –: Do not grieve over the ransom that was taken from you; \"should Allah know some good to be in your hearts, He will bring you what is superior to that which was taken away from you\" [8:70, translation of the meanings by Gummi] of wealth, in that He will make easy for you much good from His bounty – and Allah has indeed fulfilled His promise to \"Abbas\", may Allah be pleased with him, and to others –, and He will forgive you your sins.",
+    "And Allah – the Holy, the Exalted – is Forgiving of the sins of His servants when they repent, Merciful to them."
+   ],
+   "backTranslation": "\"O you Prophet\" [8:70, translation of the meanings by Gummi], \"tell the one who is within your hands from among the captured ones\" [8:70, translation of the meanings by Gummi] – that is, those you took captive at \"Badr\" –: Do not grieve over the ransom that was taken from you; \"should Allah know some good to be in your hearts, He will bring you what is superior to that which was taken away from you\" [8:70, translation of the meanings by Gummi] of wealth, in that He will make easy for you much good from His bounty – and Allah has indeed fulfilled His promise to \"Abbas\", may Allah be pleased with him, and to others –, and He will forgive you your sins. And Allah – the Holy, the Exalted – is Forgiving of the sins of His servants when they repent, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "8:70",
+     "sura": 8,
+     "aya": 70,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ya kai Annabi",
+     "ar": "يَا أَيُّهَا النَّبِيُّ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "8:70",
+     "sura": 8,
+     "aya": 70,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ka ce wa wanda yake a cikin hannãyenku daga kãmammu",
+     "ar": "قُل لِّمَن فِي أَيْدِيكُم مِّنَ الْأَسْرَىٰ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "8:70",
+     "sura": 8,
+     "aya": 70,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Idan Allah Ya san akwai wani alhẽri a cikin zukãtanku, zai kawo muku mafi alhẽri daga abin da aka karɓa daga gare ku",
+     "ar": "إِن يَعْلَمِ اللَّهُ فِي قُلُوبِكُمْ خَيْرًا يُؤْتِكُمْ خَيْرًا مِّمَّا أُخِذَ مِنكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:71",
+   "ar": "وإن يرد الذين أَطْلَقْتَ سراحهم -أيها النبي- من الأسرى الغدر بك مرة أخرى فلا تَيْئسْ، فقد خانوا الله من قبل وحاربوك، فنصرك الله عليهم. والله عليم بما تنطوي عليه الصدور، حكيم في تدبير شؤون عباده.",
+   "sentences": [
+    "Kuma idan waɗanda ka bari suka tafi daga kãmammu – ya Annabi – sun yi nufin yaudararka a wani karo, to, kada ka yanke ƙauna, dõmin haƙĩƙa sun yaudari Allah a gabãnin haka, kuma suka yãƙe ka, sai Allah Ya ba ka nasara a kansu.",
+    "Kuma Allah Masani ne ga abin da ƙirãza suke ɓõyewa, Mai hikima a cikin gudãnar da al'amuran bãyinSa."
+   ],
+   "text": "Kuma idan waɗanda ka bari suka tafi daga kãmammu – ya Annabi – sun yi nufin yaudararka a wani karo, to, kada ka yanke ƙauna, dõmin haƙĩƙa sun yaudari Allah a gabãnin haka, kuma suka yãƙe ka, sai Allah Ya ba ka nasara a kansu. Kuma Allah Masani ne ga abin da ƙirãza suke ɓõyewa, Mai hikima a cikin gudãnar da al'amuran bãyinSa.",
+   "backSentences": [
+    "And if those of the captives whom you let go – O Prophet – intend to betray you another time, then do not despair, for they indeed betrayed Allah before that, and fought you, and Allah gave you victory over them.",
+    "And Allah is Knowing of what the breasts conceal, Wise in the running of the affairs of His servants."
+   ],
+   "backTranslation": "And if those of the captives whom you let go – O Prophet – intend to betray you another time, then do not despair, for they indeed betrayed Allah before that, and fought you, and Allah gave you victory over them. And Allah is Knowing of what the breasts conceal, Wise in the running of the affairs of His servants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:73",
+   "ar": "والذين كفروا بعضهم نصراء بعض، وإن لم تكونوا -أيها المؤمنون- نصراء بعض تكن في الأرض فتنة للمؤمنين عن دين الله، وفساد عريض بالصد عن سبيل الله وتقوية دعائم الكفر.",
+   "sentences": [
+    "Kuma waɗanda suka kãfirta sãshensu mataimakan sãshe ne, kuma idan ba ku kasance – ya kũ mũminai – mataimakan jũna ba, wata fitina zã ta kasance a cikin ƙasa ga mũminai daga addĩnin Allah, da fasãdi mai faɗi ta hanyar hana mutãne daga hanyar Allah da ƙarfafa ginshiƙan kãfirci."
+   ],
+   "text": "Kuma waɗanda suka kãfirta sãshensu mataimakan sãshe ne, kuma idan ba ku kasance – ya kũ mũminai – mataimakan jũna ba, wata fitina zã ta kasance a cikin ƙasa ga mũminai daga addĩnin Allah, da fasãdi mai faɗi ta hanyar hana mutãne daga hanyar Allah da ƙarfafa ginshiƙan kãfirci.",
+   "backSentences": [
+    "And those who disbelieved are helpers of one another, and if you – O believers – are not helpers of one another, there will be a trial in the land for the believers away from the religion of Allah, and a wide corruption by turning people away from the way of Allah and strengthening the pillars of disbelief."
+   ],
+   "backTranslation": "And those who disbelieved are helpers of one another, and if you – O believers – are not helpers of one another, there will be a trial in the land for the believers away from the religion of Allah, and a wide corruption by turning people away from the way of Allah and strengthening the pillars of disbelief.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:74",
+   "ar": "والذين آمنوا بالله ورسوله، وتركوا ديارهم قاصدين دار الإسلام أو بلدًا يتمكنون فيه من عبادة ربهم، وجاهدوا لإعلاء كلمة الله، والذين نصروا إخوانهم المهاجرين وآووهم وواسوهم بالمال والتأييد، أولئك هم المؤمنون الصادقون حقًا، لهم مغفرة لذنوبهم، ورزق كريم واسع في جنات النعيم.",
+   "sentences": [
+    "Kuma waɗanda suka yi ĩmãni da Allah da ManzonSa, kuma suka bar gidãjensu sunã nufin ƙasar Musulunci ko wani gari da zã su iya bauta wa Ubangijinsu a cikinsa, kuma suka yi jihãdi dõmin ɗaukaka kalmar Allah, da waɗanda suka taimaki 'yan'uwansu Muhãjirĩna, kuma suka ba su masauki, kuma suka taimake su da dũkiya da ƙarfafawa, “waɗannan sũ ne mũminai da gaskiya, sunãda gãfara da wani Abinci na karamci” [Sũrar Al-Anfal 8:74, ma'anar Alƙur'ãni ta Gummi]: gãfarar zunubansu, da arziki mai yalwa a cikin Aljannar ni'ima."
+   ],
+   "text": "Kuma waɗanda suka yi ĩmãni da Allah da ManzonSa, kuma suka bar gidãjensu sunã nufin ƙasar Musulunci ko wani gari da zã su iya bauta wa Ubangijinsu a cikinsa, kuma suka yi jihãdi dõmin ɗaukaka kalmar Allah, da waɗanda suka taimaki 'yan'uwansu Muhãjirĩna, kuma suka ba su masauki, kuma suka taimake su da dũkiya da ƙarfafawa, “waɗannan sũ ne mũminai da gaskiya, sunãda gãfara da wani Abinci na karamci” [Sũrar Al-Anfal 8:74, ma'anar Alƙur'ãni ta Gummi]: gãfarar zunubansu, da arziki mai yalwa a cikin Aljannar ni'ima.",
+   "backSentences": [
+    "And those who believed in Allah and His Messenger, and left their homes heading for the land of Islam or a town in which they could worship their Lord, and strove to raise high the word of Allah, and those who helped their brothers the Emigrants, and gave them lodging, and supported them with wealth and strengthening, \"these are the believers in truth, they have forgiveness and a provision of generosity\" [8:74, translation of the meanings by Gummi]: forgiveness of their sins, and an ample provision in the Garden of bliss."
+   ],
+   "backTranslation": "And those who believed in Allah and His Messenger, and left their homes heading for the land of Islam or a town in which they could worship their Lord, and strove to raise high the word of Allah, and those who helped their brothers the Emigrants, and gave them lodging, and supported them with wealth and strengthening, \"these are the believers in truth, they have forgiveness and a provision of generosity\" [8:74, translation of the meanings by Gummi]: forgiveness of their sins, and an ample provision in the Garden of bliss.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.muminun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "8:74",
+     "sura": 8,
+     "aya": 74,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "waɗannan sũ ne mũminai da gaskiya, sunãda gãfara da wani Abinci na karamci",
+     "ar": "أُولَٰئِكَ هُمُ الْمُؤْمِنُونَ حَقًّا ۚ لَّهُم مَّغْفِرَةٌ وَرِزْقٌ كَرِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:9:3",
    "ar": "وإعلام من الله ورسوله وإنذار إلى الناس يوم النحر أن الله بريء من المشركين، ورسوله بريء منهم كذلك. فإن رجعتم -أيها المشركون- إلى الحق وتركتم شرككم فهو خير لكم، وإن أعرضتم عن قَبول الحق وأبيتم الدخول في دين الله فاعلموا أنكم لن تُفْلِتوا من عذاب الله. وأنذر -أيها الرسول- هؤلاء المعرضين عن الإسلام عذاب الله الموجع.",
    "sentences": [
