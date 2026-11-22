@@ -2540,6 +2540,420 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "3162:sharh",
+   "hadith": "3162",
+   "field": "sharh",
+   "ar": "يخبر النبي -عليه السلام- في هذا الحديث القدسي، أنَّ من ابتلي بفقد حبيبه من قريب ونحو ذلك إذا صبر الإنسان على قبض من يصطفيه الإنسان ويختاره ويرى أنه ذو صلة منه قوية، من ولد، أو أخ، أو عم، أو أب، أو أم، أو صديق، إذا أخذه الله عز وجل ثم احتسبه الإنسان فليس له جزاء إلا الجنة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3162",
+   "sentences": [
+    "Annabi aminci ya tabbata agare shi yana ba da labari a cikin wannan hadisi ƙudsi cewa wanda aka jarabta da rashin masoyinsa daga makusanci da makamancin haka, idan mutum ya yi haƙuri a kan karɓar wanda yake zaɓa kuma yake fifitawa kuma yake ganin yana da alaƙa mai ƙarfi da shi, ɗa ne, ko ɗan'uwa, ko baffa, ko uba, ko uwa, ko aboki, idan Allah Mai girma da ɗaukaka Ya karɓe shi sannan mutumin ya nemi ladansa a wurin Allah, to ba shi da wani sakamako sai Aljanna."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Annabi aminci ya tabbata agare shi yana ba da labari a cikin wannan hadisi ƙudsi cewa wanda aka jarabta da rashin masoyinsa daga makusanci da makamancin haka, idan mutum ya yi haƙuri a kan karɓar wanda yake zaɓa kuma yake fifitawa kuma yake ganin yana da alaƙa mai ƙarfi da shi, ɗa ne, ko ɗan'uwa, ko baffa, ko uba, ko uwa, ko aboki, idan Allah Mai girma da ɗaukaka Ya karɓe shi sannan mutumin ya nemi ladansa a wurin Allah, to ba shi da wani sakamako sai Aljanna.",
+   "backSentences": [
+    "The Prophet, peace be upon him, tells in this hadith qudsi that whoever is tried with the loss of a loved one, a relative and the like: if a person is patient at the taking of the one he has chosen and preferred and sees as having a strong tie to him, a child, or a brother, or an uncle, or a father, or a mother, or a friend, if Allah, Mighty and Majestic, takes him and the person then seeks the reward with Allah for him, he has no reward but Paradise."
+   ],
+   "backTranslation": "The Prophet, peace be upon him, tells in this hadith qudsi that whoever is tried with the loss of a loved one, a relative and the like: if a person is patient at the taking of the one he has chosen and preferred and sees as having a strong tie to him, a child, or a brother, or an uncle, or a father, or a mother, or a friend, if Allah, Mighty and Majestic, takes him and the person then seeks the reward with Allah for him, he has no reward but Paradise.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.jannah",
+    "s.nabi"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3162:benefits",
+   "hadith": "3162",
+   "field": "benefits",
+   "ar": [
+    "أن من صبر على المصيبة واحتسب ثوابها عند الله -تعالى-، فإن جزاءه الجنة.",
+    "أن من أعظم المصائب التي تنزل بالإنسان فقد الأحبة.",
+    "أن الكافر مهما عمل من عمل صالح، فليس له به عند الله شيء، لعدم الإيمان.",
+    "يوفى الصابرون أجرهم بغير حساب وخاتمة ذلك دخول الجنة.",
+    "فضيلة الصبر على قبض الحبيب من الدنيا، وأن الله -عز وجل- يجازي الإنسان إذا صبر على ذلك رجاء ما عند الله الجنة.",
+    "في الحديث دليل على سعة فضل الله -سبحانه وتعالى- وكرمه على عباده، فإن الملك ملكه، والأمر أمره، ومع ذلك فإذا قبض الله صفي الإنسان واحتسب، فإن له هذا الجزاء العظيم.",
+    "الإشارة إلى أفعال الله، من قوله: \"إذا قبضت صفيه\"."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3162",
+   "sentences": [
+    "Cewa wanda ya yi haƙuri a kan musiba kuma ya nemi ladanta a wurin Allah Maɗaukakin sarki, to sakamakonsa Aljanna ne.",
+    "Cewa daga cikin manyan musibu da ke saukar wa mutum akwai rashin masoya.",
+    "Cewa kafiri duk irin aikin kirki da ya yi, ba shi da komai game da shi a wurin Allah, saboda rashin imani.",
+    "(Yuwaffaṣ-ṣābirūna ajrahum bighairi ḥisāb) [39:10], kuma ƙarshen hakan shi ne shiga Aljanna.",
+    "Falalar haƙuri a kan karɓar masoyi daga duniya, kuma cewa Allah Mai girma da ɗaukaka Yana saka wa mutum idan ya yi haƙuri a kan hakan, yana fatan abin da ke wurin Allah, wato Aljanna.",
+    "A cikin hadisin akwai dalili a kan yalwar falalar Allah tsarki ya tabbata a gare Shi Maɗaukakin sarki da karamcinSa ga bayinSa, domin mulki mulkinSa ne, al'amari kuma al'amarinSa ne, duk da haka idan Allah Ya karɓi zaɓaɓɓen mutum kuma ya nemi lada, to yana da wannan sakamako mai girma.",
+    "Nuni zuwa ga ayyukan Allah, daga faɗinSa: «إذا قبضت صفيه»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Cewa wanda ya yi haƙuri a kan musiba kuma ya nemi ladanta a wurin Allah Maɗaukakin sarki, to sakamakonsa Aljanna ne.",
+    "Cewa daga cikin manyan musibu da ke saukar wa mutum akwai rashin masoya.",
+    "Cewa kafiri duk irin aikin kirki da ya yi, ba shi da komai game da shi a wurin Allah, saboda rashin imani.",
+    "(Yuwaffaṣ-ṣābirūna ajrahum bighairi ḥisāb) [39:10], kuma ƙarshen hakan shi ne shiga Aljanna.",
+    "Falalar haƙuri a kan karɓar masoyi daga duniya, kuma cewa Allah Mai girma da ɗaukaka Yana saka wa mutum idan ya yi haƙuri a kan hakan, yana fatan abin da ke wurin Allah, wato Aljanna.",
+    "A cikin hadisin akwai dalili a kan yalwar falalar Allah tsarki ya tabbata a gare Shi Maɗaukakin sarki da karamcinSa ga bayinSa, domin mulki mulkinSa ne, al'amari kuma al'amarinSa ne, duk da haka idan Allah Ya karɓi zaɓaɓɓen mutum kuma ya nemi lada, to yana da wannan sakamako mai girma.",
+    "Nuni zuwa ga ayyukan Allah, daga faɗinSa: «إذا قبضت صفيه»."
+   ],
+   "backSentences": [
+    "Whoever is patient at the calamity and seeks its reward with Allah the Exalted, his reward is Paradise.",
+    "Among the greatest calamities that befall a person is the loss of loved ones.",
+    "The disbeliever, whatever righteous deed he does, has nothing for it with Allah, because of the absence of faith.",
+    "(Yuwaffaṣ-ṣābirūna ajrahum bighairi ḥisāb) [39:10], and the end of that is entering Paradise.",
+    "The merit of patience at the taking of the loved one from this world, and that Allah, Mighty and Majestic, rewards a person if he is patient at that, hoping for what is with Allah, Paradise.",
+    "In the hadith is evidence of the vastness of the bounty of Allah, Glorified and Exalted is He, and His generosity to His servants, for the dominion is His dominion and the command is His command, and despite that, if Allah takes a person's chosen one and he seeks the reward, he has this great reward.",
+    "The indication of the acts of Allah, from His saying: «إذا قبضت صفيه»."
+   ],
+   "backTranslation": "Whoever is patient at the calamity and seeks its reward with Allah the Exalted, his reward is Paradise. Among the greatest calamities that befall a person is the loss of loved ones. The disbeliever, whatever righteous deed he does, has nothing for it with Allah, because of the absence of faith. (Yuwaffaṣ-ṣābirūna ajrahum bighairi ḥisāb) [39:10], and the end of that is entering Paradise. The merit of patience at the taking of the loved one from this world, and that Allah, Mighty and Majestic, rewards a person if he is patient at that, hoping for what is with Allah, Paradise. In the hadith is evidence of the vastness of the bounty of Allah, Glorified and Exalted is He, and His generosity to His servants, for the dominion is His dominion and the command is His command, and despite that, if Allah takes a person's chosen one and he seeks the reward, he has this great reward. The indication of the acts of Allah, from His saying: «إذا قبضت صفيه».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.dunya",
+    "s.iman",
+    "s.jannah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "إذا قبضت صفيه"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3166:sharh",
+   "hadith": "3166",
+   "field": "sharh",
+   "ar": "جلس النبي صلى الله عليه وسلم مع أصحابه في خيمة صغيرة، وكانوا قرابة أربعين رجلاً، فسألهم صلى الله عليه وسلم : هل ترضون أن تكونوا ربع أهل الجنة؟ قالوا: نعم، فقال: هل ترضون أن تكونوا ثلث أهل الجنة؟ قالوا: نعم، فأقسم النبي صلى الله عليه وسلم بربه ثم قال: إني لأرجو أن تكونوا نصف أهل الجنة، والنصف الآخر من سائر الأمم، فإن الجنة لا يدخلها إلا مسلم فلا يدخلها كافر، وما أنتم في أهل الشرك من سائر الأمم إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض، والشك من الراوي.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3166",
+   "sentences": [
+    "Annabi tsira da amincin Allah su tabbata agare shi ya zauna tare da sahabbansa a cikin wata ƙaramar tanti, kuma sun kai kusan mutum arba'in, sai ya tambaye su tsira da amincin Allah su tabbata agare shi: Shin «ترضون أن تكونوا ربع أهل الجنة»?",
+    "Suka ce: E, sai ya ce: Shin «ترضون أن تكونوا ثلث أهل الجنة»?",
+    "Suka ce: E, sai Annabi tsira da amincin Allah su tabbata agare shi ya yi rantsuwa da Ubangijinsa sannan ya ce: «إني لأرجو أن تكونوا نصف أهل الجنة», rabin kuma daga sauran al'ummomi, domin «الجنة لا يدخلها إلا مسلم», kafiri ba ya shiga ta, «وما أنتم في أهل الشرك» daga sauran al'ummomi «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض», kuma kokwanton daga mai ruwaya ne."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Annabi tsira da amincin Allah su tabbata agare shi ya zauna tare da sahabbansa a cikin wata ƙaramar tanti, kuma sun kai kusan mutum arba'in, sai ya tambaye su tsira da amincin Allah su tabbata agare shi: Shin «ترضون أن تكونوا ربع أهل الجنة»? Suka ce: E, sai ya ce: Shin «ترضون أن تكونوا ثلث أهل الجنة»? Suka ce: E, sai Annabi tsira da amincin Allah su tabbata agare shi ya yi rantsuwa da Ubangijinsa sannan ya ce: «إني لأرجو أن تكونوا نصف أهل الجنة», rabin kuma daga sauran al'ummomi, domin «الجنة لا يدخلها إلا مسلم», kafiri ba ya shiga ta, «وما أنتم في أهل الشرك» daga sauran al'ummomi «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض», kuma kokwanton daga mai ruwaya ne.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, sat with his Companions in a small tent, and they were about forty men, and he, peace and blessings of Allah be upon him, asked them: Do «ترضون أن تكونوا ربع أهل الجنة»?",
+    "They said: Yes; so he said: Do «ترضون أن تكونوا ثلث أهل الجنة»?",
+    "They said: Yes; so the Prophet, peace and blessings of Allah be upon him, swore by his Lord and then said: «إني لأرجو أن تكونوا نصف أهل الجنة», and the other half from the rest of the nations, for «الجنة لا يدخلها إلا مسلم», so no disbeliever enters it, «وما أنتم في أهل الشرك» of the rest of the nations «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض», and the doubt is from the narrator."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, sat with his Companions in a small tent, and they were about forty men, and he, peace and blessings of Allah be upon him, asked them: Do «ترضون أن تكونوا ربع أهل الجنة»? They said: Yes; so he said: Do «ترضون أن تكونوا ثلث أهل الجنة»? They said: Yes; so the Prophet, peace and blessings of Allah be upon him, swore by his Lord and then said: «إني لأرجو أن تكونوا نصف أهل الجنة», and the other half from the rest of the nations, for «الجنة لا يدخلها إلا مسلم», so no disbeliever enters it, «وما أنتم في أهل الشرك» of the rest of the nations «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض», and the doubt is from the narrator.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ترضون أن تكونوا ربع أهل الجنة",
+    "ترضون أن تكونوا ثلث أهل الجنة",
+    "إني لأرجو أن تكونوا نصف أهل الجنة",
+    "الجنة لا يدخلها إلا مسلم",
+    "وما أنتم في أهل الشرك",
+    "إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض"
+   ],
+   "keptMore": [
+    {
+     "ar": "ترضون أن تكونوا ربع أهل الجنة",
+     "why": "speech"
+    },
+    {
+     "ar": "ترضون أن تكونوا ثلث أهل الجنة",
+     "why": "speech"
+    },
+    {
+     "ar": "الجنة لا يدخلها إلا مسلم",
+     "why": "sentence"
+    },
+    {
+     "ar": "وما أنتم في أهل الشرك",
+     "why": "speech"
+    },
+    {
+     "ar": "إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3166:benefits",
+   "hadith": "3166",
+   "field": "benefits",
+   "ar": [
+    "جواز التدرج وتكرار البشارة مرة بعد مرة ليكون أدعى لتجديد الشكر مرة بعد مرة.",
+    "المسلمون من أمة محمد -صلى الله عليه وسلم- هم أكثر أهل الجنة، وهذا دليل على مكانة هذه الأمة.",
+    "لا يدخل الجنة إلا نفس مسلمة مؤمنة.",
+    "جواز الحلف بغير استحلاف؛ لتأكيد الحديث باليمين.",
+    "استحباب ضرب المثل لتقريب الفهم للسامعين.",
+    "قال العلماء: كل رجاء جاء عن الله تعالى أو عن النبي -صلى الله عليه وسلم- فهو كائن."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3166",
+   "sentences": [
+    "Halaccin bi a hankali da maimaita bushara sau bayan sau domin hakan ya fi kiran sabunta godiya sau bayan sau.",
+    "Musulmai daga al'ummar Muhammad tsira da amincin Allah su tabbata agare shi su ne mafi yawan 'yan Aljanna, kuma wannan dalili ne a kan matsayin wannan al'umma.",
+    "«لا يدخل الجنة إلا نفس مسلمة», mumina.",
+    "Halaccin yin rantsuwa ba tare da an nemi rantsuwa ba;",
+    "don ƙarfafa magana da rantsuwa.",
+    "Mustahabbancin buga misali don kusantar da fahimta ga masu saurare.",
+    "Malamai sun ce: duk wani fata da ya zo daga Allah Maɗaukakin sarki ko daga Annabi tsira da amincin Allah su tabbata agare shi, to zai tabbata."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "text": [
+    "Halaccin bi a hankali da maimaita bushara sau bayan sau domin hakan ya fi kiran sabunta godiya sau bayan sau.",
+    "Musulmai daga al'ummar Muhammad tsira da amincin Allah su tabbata agare shi su ne mafi yawan 'yan Aljanna, kuma wannan dalili ne a kan matsayin wannan al'umma.",
+    "«لا يدخل الجنة إلا نفس مسلمة», mumina.",
+    "Halaccin yin rantsuwa ba tare da an nemi rantsuwa ba; don ƙarfafa magana da rantsuwa.",
+    "Mustahabbancin buga misali don kusantar da fahimta ga masu saurare.",
+    "Malamai sun ce: duk wani fata da ya zo daga Allah Maɗaukakin sarki ko daga Annabi tsira da amincin Allah su tabbata agare shi, to zai tabbata."
+   ],
+   "backSentences": [
+    "The permissibility of going step by step and repeating the glad tidings time after time, so that it more strongly prompts renewing thanks time after time.",
+    "The Muslims of the ummah of Muhammad, peace and blessings of Allah be upon him, are most of the people of Paradise, and this is evidence of the standing of this ummah.",
+    "«لا يدخل الجنة إلا نفس مسلمة», a believing one.",
+    "The permissibility of swearing without being asked to swear;",
+    "to confirm the speech with the oath.",
+    "The recommendation of striking parables to bring understanding near to the listeners.",
+    "The scholars said: every hope that came from Allah the Exalted or from the Prophet, peace and blessings of Allah be upon him, will come to be."
+   ],
+   "backTranslation": "The permissibility of going step by step and repeating the glad tidings time after time, so that it more strongly prompts renewing thanks time after time. The Muslims of the ummah of Muhammad, peace and blessings of Allah be upon him, are most of the people of Paradise, and this is evidence of the standing of this ummah. «لا يدخل الجنة إلا نفس مسلمة», a believing one. The permissibility of swearing without being asked to swear; to confirm the speech with the oath. The recommendation of striking parables to bring understanding near to the listeners. The scholars said: every hope that came from Allah the Exalted or from the Prophet, peace and blessings of Allah be upon him, will come to be.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "لا يدخل الجنة إلا نفس مسلمة"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يدخل الجنة إلا نفس مسلمة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3167:sharh",
+   "hadith": "3167",
+   "field": "sharh",
+   "ar": "في الحديث أمر(ألظوا)، بمعنى: الزموا هذه الدعوة وأكثروا منها، فالمراد: داوموا على قولكم ذلك في دعائكم واجعلوه على لسانكم \nوقد اشتمل على اسم من أسماء الله قيل إنه الاسم الأعظم، لكونه يشمل جميع صفات الربوبية والألوهية.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3167",
+   "sentences": [
+    "A cikin hadisin akwai umarni («ألظوا»), ma'ana: ku lazimci wannan addu'a ku yawaita ta, abin da ake nufi: ku dawwama a kan faɗar hakan a cikin addu'o'inku ku sanya shi a kan harshenku",
+    "Kuma ya ƙunshi wani suna daga cikin sunayen Allah da aka ce shi ne Sunan Allah mafi girma, saboda ya ƙunshi dukkan siffofin Ubangijintaka da bautarwa."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "A cikin hadisin akwai umarni («ألظوا»), ma'ana: ku lazimci wannan addu'a ku yawaita ta, abin da ake nufi: ku dawwama a kan faɗar hakan a cikin addu'o'inku ku sanya shi a kan harshenku\n\nKuma ya ƙunshi wani suna daga cikin sunayen Allah da aka ce shi ne Sunan Allah mafi girma, saboda ya ƙunshi dukkan siffofin Ubangijintaka da bautarwa.",
+   "backSentences": [
+    "In the hadith is a command («ألظوا»), meaning: keep to this supplication and say it much; what is meant is: persist in saying that in your supplication and make it constantly on your tongue",
+    "And it includes a name of the names of Allah said to be the Greatest Name, because it encompasses all the attributes of lordship and divinity."
+   ],
+   "backTranslation": "In the hadith is a command («ألظوا»), meaning: keep to this supplication and say it much; what is meant is: persist in saying that in your supplication and make it constantly on your tongue And it includes a name of the names of Allah said to be the Greatest Name, because it encompasses all the attributes of lordship and divinity.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [
+    "ألظوا"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3167:benefits",
+   "hadith": "3167",
+   "field": "benefits",
+   "ar": [
+    "الحث على الإكثار من الدعاء بهذه الكلمات الواردة؛ لما فيها من الثناء التام لله -تعالى- ووصفه بصفات الكمال.",
+    "من آداب الدعاء الثناء على الله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3167",
+   "sentences": [
+    "Kwaɗaitarwa a kan yawaita addu'a da waɗannan kalmomi da suka zo;",
+    "saboda abin da ke cikinsu na cikakken yabo ga Allah Maɗaukakin sarki da siffanta Shi da siffofin kamala.",
+    "Daga cikin ladubban addu'a akwai yabon Allah."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "Kwaɗaitarwa a kan yawaita addu'a da waɗannan kalmomi da suka zo; saboda abin da ke cikinsu na cikakken yabo ga Allah Maɗaukakin sarki da siffanta Shi da siffofin kamala.",
+    "Daga cikin ladubban addu'a akwai yabon Allah."
+   ],
+   "backSentences": [
+    "Urging to supplicate much with these words that have come;",
+    "because of the complete praise of Allah the Exalted in them, and describing Him with the attributes of perfection.",
+    "Among the manners of supplication is praising Allah."
+   ],
+   "backTranslation": "Urging to supplicate much with these words that have come; because of the complete praise of Allah the Exalted in them, and describing Him with the attributes of perfection. Among the manners of supplication is praising Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3184:sharh",
+   "hadith": "3184",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم في الحديث أنه اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ، وذلك لأن الفقراء ليس عندهم ما يطغيهم، فهم متمسكنون خاضعون، ولهذا من تأمل الآيات؛ وجد أن الذين يكذبون الرسل هم الملأ الأشراف والأغنياء، وأن المستضعفين هم الذين يتبعون الرسل، فلهذا كانوا أكثر أهل الجنة.\nوالحديث لا يوجب فضل كل فقير على كل غني، وإنما معناه الفقراء في الجنة أكثر من الأغنياء فأخبر عن ذلك، وليس الفقر أدخلهم الجنة، وإن كان خفف من حسابهم، إنما دخلوا بصلاحهم معه، فالفقير إذا لم يكن صالحاً لا يفضل.\nكما أخبر صلى الله عليه وسلم أنه اطَّلَع في النار فرأى أكثرَ أهلِها النساء؛ وذلك لقيامهن بعادات سيئة تغلب على طباعهن، وتتعلق بهن، من ذلك كُفران العشير وكثرة اللعن.\nفالواجب عليهن أن يحافظن على أمر الدين ليسلمن من النار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3184",
+   "sentences": [
+    "Annabi tsira da amincin Allah su tabbata agare shi yana ba da labari a cikin hadisin cewa ya «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ», hakan kuwa domin talakawa ba su da abin da zai sa su yi girman kai, don haka suna masu ƙasƙantar da kai masu miƙa wuya; saboda haka wanda ya yi tunani kan ayoyi;",
+    "zai ga cewa waɗanda suke ƙaryata manzanni su ne manyan mutane masu daraja da mawadata, kuma cewa raunana su ne masu bin manzanni, saboda haka suka kasance mafi yawan 'yan Aljanna.",
+    "Hadisin kuma ba ya wajabta fifikon kowane talaka a kan kowane mawadaci, kawai ma'anarsa ita ce talakawa a Aljanna sun fi mawadata yawa, sai ya ba da labari game da hakan; kuma ba talauci ne ya shigar da su Aljanna ba, koda ya sauƙaƙa musu hisabinsu; kawai sun shiga ne da kyawawan ayyukansu tare da shi, don haka talaka idan ba nagari ba ne ba shi da fifiko.",
+    "Kamar yadda ya ba da labari tsira da amincin Allah su tabbata agare shi cewa ya «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»;",
+    "hakan kuwa saboda aikata munanan ɗabi'u da suke rinjayar halayensu kuma suke manne musu, daga ciki akwai butulci ga miji da yawan la'ana.",
+    "Don haka wajibi ne a kansu su kiyaye al'amarin addini don su tsira daga wuta."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "text": "Annabi tsira da amincin Allah su tabbata agare shi yana ba da labari a cikin hadisin cewa ya «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ», hakan kuwa domin talakawa ba su da abin da zai sa su yi girman kai, don haka suna masu ƙasƙantar da kai masu miƙa wuya; saboda haka wanda ya yi tunani kan ayoyi; zai ga cewa waɗanda suke ƙaryata manzanni su ne manyan mutane masu daraja da mawadata, kuma cewa raunana su ne masu bin manzanni, saboda haka suka kasance mafi yawan 'yan Aljanna.\n\nHadisin kuma ba ya wajabta fifikon kowane talaka a kan kowane mawadaci, kawai ma'anarsa ita ce talakawa a Aljanna sun fi mawadata yawa, sai ya ba da labari game da hakan; kuma ba talauci ne ya shigar da su Aljanna ba, koda ya sauƙaƙa musu hisabinsu; kawai sun shiga ne da kyawawan ayyukansu tare da shi, don haka talaka idan ba nagari ba ne ba shi da fifiko.\n\nKamar yadda ya ba da labari tsira da amincin Allah su tabbata agare shi cewa ya «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»; hakan kuwa saboda aikata munanan ɗabi'u da suke rinjayar halayensu kuma suke manne musu, daga ciki akwai butulci ga miji da yawan la'ana.\n\nDon haka wajibi ne a kansu su kiyaye al'amarin addini don su tsira daga wuta.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells in the hadith that he «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ», and that is because the poor have nothing that makes them transgress, so they are humble and submissive; and therefore whoever reflects on the ayat;",
+    "finds that those who deny the messengers are the chiefs, the nobles and the rich, and that the weak are those who follow the messengers; therefore they were most of the people of Paradise.",
+    "And the hadith does not entail the superiority of every poor person over every rich one; rather its meaning is that the poor in Paradise are more than the rich, so he told of that; and it was not poverty that made them enter Paradise, even if it lightened their reckoning; they only entered by their righteousness along with it, so the poor person, if he is not righteous, is not superior.",
+    "As he, peace and blessings of Allah be upon him, told that he «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»;",
+    "and that is because of their practising bad habits that overcome their natures and cling to them, among them ingratitude to the husband and much cursing.",
+    "So what is obligatory on them is to keep to the matter of the religion so that they are saved from the Fire."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells in the hadith that he «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ», and that is because the poor have nothing that makes them transgress, so they are humble and submissive; and therefore whoever reflects on the ayat; finds that those who deny the messengers are the chiefs, the nobles and the rich, and that the weak are those who follow the messengers; therefore they were most of the people of Paradise. And the hadith does not entail the superiority of every poor person over every rich one; rather its meaning is that the poor in Paradise are more than the rich, so he told of that; and it was not poverty that made them enter Paradise, even if it lightened their reckoning; they only entered by their righteousness along with it, so the poor person, if he is not righteous, is not superior. As he, peace and blessings of Allah be upon him, told that he «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»; and that is because of their practising bad habits that overcome their natures and cling to them, among them ingratitude to the husband and much cursing. So what is obligatory on them is to keep to the matter of the religion so that they are saved from the Fire.",
+   "glossaryTerms": [
+    "s.jannah",
+    "s.nabi",
+    "s.nar",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ",
+    "اطَّلَع في النار فرأى أكثرَ أهلِها النساء"
+   ],
+   "keptMore": [
+    {
+     "ar": "اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ",
+     "why": "sentence"
+    },
+    {
+     "ar": "اطَّلَع في النار فرأى أكثرَ أهلِها النساء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3184:benefits",
+   "hadith": "3184",
+   "field": "benefits",
+   "ar": [
+    "أن الفقراء في الجنة أكثر من الأغنياء, والفقير لم يدخل الجنة بسبب فقره, وإنما دخلها بعمله الصالح.",
+    "التحريض على ترك التوسع في الدنيا والاستزادة من متاعها.",
+    "تحريض النساء على المحافظة على أمر الدين ليسلمن من النار, والإخبار بأنهن أكثر أهل النار.",
+    "أن الجنة والنار مخلوقتان موجودتان.",
+    "أن من أساليب الدعوة: الترهيب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3184",
+   "sentences": [
+    "Cewa talakawa a Aljanna sun fi mawadata yawa, kuma talaka bai shiga Aljanna saboda talaucinsa ba, kawai ya shige ta ne da kyakkyawan aikinsa.",
+    "Kwaɗaitarwa a kan barin faɗaɗawa a duniya da neman ƙarin jin daɗinta.",
+    "Kwaɗaita wa mata kiyaye al'amarin addini don su tsira daga wuta, da ba da labarin cewa su ne mafi yawan 'yan wuta.",
+    "Cewa Aljanna da wuta halittattu ne kuma suna nan.",
+    "Cewa daga cikin hanyoyin da'awa: tsoratarwa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Cewa talakawa a Aljanna sun fi mawadata yawa, kuma talaka bai shiga Aljanna saboda talaucinsa ba, kawai ya shige ta ne da kyakkyawan aikinsa.",
+    "Kwaɗaitarwa a kan barin faɗaɗawa a duniya da neman ƙarin jin daɗinta.",
+    "Kwaɗaita wa mata kiyaye al'amarin addini don su tsira daga wuta, da ba da labarin cewa su ne mafi yawan 'yan wuta.",
+    "Cewa Aljanna da wuta halittattu ne kuma suna nan.",
+    "Cewa daga cikin hanyoyin da'awa: tsoratarwa."
+   ],
+   "backSentences": [
+    "The poor in Paradise are more than the rich, and the poor person did not enter Paradise because of his poverty, but entered it by his righteous deed.",
+    "Urging to leave expanding in this world and seeking more of its enjoyment.",
+    "Urging women to keep to the matter of the religion so that they are saved from the Fire, and telling that they are most of the people of the Fire.",
+    "Paradise and the Fire are created and existing.",
+    "Among the methods of calling to Allah: inspiring fear."
+   ],
+   "backTranslation": "The poor in Paradise are more than the rich, and the poor person did not enter Paradise because of his poverty, but entered it by his righteous deed. Urging to leave expanding in this world and seeking more of its enjoyment. Urging women to keep to the matter of the religion so that they are saved from the Fire, and telling that they are most of the people of the Fire. Paradise and the Fire are created and existing. Among the methods of calling to Allah: inspiring fear.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.jannah",
+    "s.nar"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
