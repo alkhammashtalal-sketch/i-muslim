@@ -373,6 +373,16 @@ describe.skipIf(!DATA)('A2: rule 5c, the hadith’s words with the tense changed
     // the explainer's own noun phrase is not a near run
     expect(await near('وفي الحديث استحباب إطالة القيام في صلاة الليل.', H1)).toEqual([])
   })
+  it('does not ask for a copula with a place and a name, a compound name, or a list of the prayers’ names (the 117 review, 1.3.1)', { timeout: T }, async () => {
+    // 65509: «كنا عند عمار» → «أنهم كانوا عند عمار بن ياسر»: a form of كان, a preposition and a name
+    expect(await near('روى الراوي أنهم كانوا عند عمار بن ياسر رضي الله عنه في ذلك اليوم.', 'عن رجل قال: كنا عند عمار بن ياسر في يوم الشك.')).toEqual([])
+    // 4505: «وما فينا صائم إلا رسول الله وعبد الله بن رواحة»: «عبد» belongs to the name
+    expect(await near('وما فيهم صائم إلا النبي صلى الله عليه وسلم وعبد الله بن رواحة رضي الله عنه.', 'عن رجل قال: وما فينا صائم إلا رسول الله صلى الله عليه وسلم وعبد الله بن رواحة.')).toEqual([])
+    // 10622: صلى بها الظهر والعصر والمغرب والعشاء والفجر → a list of names, the explainer's own ruling
+    expect(await near('ويستحب صلاة الظهر، والعصر، والمغرب، والعشاء، وفجر يوم التاسع فيها.', 'عن رجل قال: فصلى بها الظهر والعصر والمغرب والعشاء والفجر ثم مكث.')).toEqual([])
+    // the shapes of review 14 are still found
+    expect(await near(E2, H2)).toEqual(['صام وهو مسافر'])
+  })
   it('is an error in the languages Opus translates now, a warning elsewhere; keptMore or notOwn answers it', { timeout: T }, async () => {
     expect(NEAR_STRICT.has('so') && NEAR_STRICT.has('ha') && !NEAR_STRICT.has('en')).toBe(true)
     const c = (lang: string) => ctxFor(lang, { hadeeth: H2, explanation: E2 })
