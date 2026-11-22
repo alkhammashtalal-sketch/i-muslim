@@ -11662,6 +11662,307 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3727:sharh",
+   "hadith": "3727",
+   "field": "sharh",
+   "ar": "قام حذيفة مع النبي صلى الله عليه وسلم في قيام الليل فأطال الصلاة، قرأ في ركعة واحدة البقرة ثم النساء ثم آل عمران، وكان إذا مر بآية سؤال سأل وإذا مر بآية تسبيح سبح وإذا مر بآية تعوذ تعوذ، في أثناء قراءته، وكانت صلاته متناسقة في الطول، الركوع قريبا من القيام، والسجود قريبا من الركوع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3727",
+   "sentences": [
+    "حذیفه له نبي صلی الله علیه وسلم سره د شپې په لمانځه کې ودرېد، او هغه لمونځ اوږد کړ؛ په یوه رکعت کې یې البقره، بیا النساء، بیا آل عمران ولوستل؛ او کله به چې د غوښتنې پر آیت تېر شو، غوښتنه به یې وکړه، او کله چې د تسبیح پر آیت تېر شو، تسبیح به یې ووایه، او کله چې د پناه غوښتلو پر آیت تېر شو، پناه به یې وغوښته، د خپل قرائت په جریان کې؛ او لمونځ یې په اوږدوالي کې متناسب و: رکوع قیام ته نږدې، او سجده رکوع ته نږدې."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "حذیفه له نبي صلی الله علیه وسلم سره د شپې په لمانځه کې ودرېد، او هغه لمونځ اوږد کړ؛ په یوه رکعت کې یې البقره، بیا النساء، بیا آل عمران ولوستل؛ او کله به چې د غوښتنې پر آیت تېر شو، غوښتنه به یې وکړه، او کله چې د تسبیح پر آیت تېر شو، تسبیح به یې ووایه، او کله چې د پناه غوښتلو پر آیت تېر شو، پناه به یې وغوښته، د خپل قرائت په جریان کې؛ او لمونځ یې په اوږدوالي کې متناسب و: رکوع قیام ته نږدې، او سجده رکوع ته نږدې.",
+   "backSentences": [
+    "Hudhayfah stood with the Prophet, peace and blessings of Allah be upon him, in the night prayer, and he lengthened the prayer; he recited in one rak'ah al-Baqarah, then al-Nisa', then Al Imran; and when he passed a verse of asking he asked, when he passed a verse of glorification he glorified, and when he passed a verse of seeking refuge he sought refuge, during his recitation; and his prayer was balanced in length: the bowing close to the standing, and the prostration close to the bowing."
+   ],
+   "backTranslation": "Hudhayfah stood with the Prophet, peace and blessings of Allah be upon him, in the night prayer, and he lengthened the prayer; he recited in one rak'ah al-Baqarah, then al-Nisa', then Al Imran; and when he passed a verse of asking he asked, when he passed a verse of glorification he glorified, and when he passed a verse of seeking refuge he sought refuge, during his recitation; and his prayer was balanced in length: the bowing close to the standing, and the prostration close to the bowing.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ruku",
+    "s.salah",
+    "s.saw",
+    "s.sujud"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3727:benefits",
+   "hadith": "3727",
+   "field": "benefits",
+   "ar": [
+    "جواز صلاة الليل في جماعة، لا على وجه المداومة.",
+    "يستحب تطويل القيام في صلاة الليل.",
+    "استحباب تطويل الركوع والاعتدال والسجود وجعله نحوا من القيام.",
+    "جواز القراءة في صلاة الليل على غير ترتيب سور المصحف.",
+    "استحباب تكرار التسبيح في الركوع والسجود ولا حصر له في صلاة الليل.",
+    "قراءة القرآن تكون بتدبر لآياته وفهم لمعانيه.",
+    "يستحب تسبيح الله -تعالى- إذا مر بآية فيها تسبيح.",
+    "يستحب أن يكون القيام والركوع والاعتدال والسجود قريبا من السواء.",
+    "جواز إطلاق البقرة وآل عمران دون إضافة سورة كذا.",
+    "اجتهاد النبي -صلى الله عليه وسلم- في العبادة، ومجاهدته لنفسه في طاعة الله.",
+    "فيه فضيلة حذيفة بن اليمان -رضي الله عنهما- حيث قام مع رسول الله -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3727",
+   "sentences": [
+    "د شپې لمونځ په جماعت سره روا دی، خو نه د دوام په توګه.",
+    "د شپې په لمانځه کې د قیام اوږدول مستحب دي.",
+    "د رکوع، اعتدال او سجدې اوږدول او قیام ته یې نږدې کول مستحب دي.",
+    "د شپې په لمانځه کې د مصحف د سورتونو له ترتیب پرته لوستل روا دي.",
+    "په رکوع او سجده کې د تسبیح تکرارول مستحب دي، او د شپې په لمانځه کې یې هېڅ حد نشته.",
+    "د قرآن لوستل باید د هغه د آیتونو په غور او د هغه د معناوو په پوهېدو سره وي.",
+    "کله چې پر داسې آیت تېرېږي چې تسبیح پکې وي، د الله تعالی تسبیح ویل مستحب دي.",
+    "مستحب ده چې قیام، رکوع، اعتدال او سجده په اوږدوالي کې سره نږدې وي.",
+    "د البقره او آل عمران ویل د سورت د کلمې له زیاتولو پرته روا دي.",
+    "په عبادت کې د نبي صلی الله علیه وسلم هڅه، او د الله په طاعت کې له خپل نفس سره د هغه مجاهده.",
+    "په دې کې د حذیفه بن الیمان رضی الله عنهما فضیلت دی، چې له رسول الله صلی الله علیه وسلم سره ودرېد."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": [
+    "د شپې لمونځ په جماعت سره روا دی، خو نه د دوام په توګه.",
+    "د شپې په لمانځه کې د قیام اوږدول مستحب دي.",
+    "د رکوع، اعتدال او سجدې اوږدول او قیام ته یې نږدې کول مستحب دي.",
+    "د شپې په لمانځه کې د مصحف د سورتونو له ترتیب پرته لوستل روا دي.",
+    "په رکوع او سجده کې د تسبیح تکرارول مستحب دي، او د شپې په لمانځه کې یې هېڅ حد نشته.",
+    "د قرآن لوستل باید د هغه د آیتونو په غور او د هغه د معناوو په پوهېدو سره وي.",
+    "کله چې پر داسې آیت تېرېږي چې تسبیح پکې وي، د الله تعالی تسبیح ویل مستحب دي.",
+    "مستحب ده چې قیام، رکوع، اعتدال او سجده په اوږدوالي کې سره نږدې وي.",
+    "د البقره او آل عمران ویل د سورت د کلمې له زیاتولو پرته روا دي.",
+    "په عبادت کې د نبي صلی الله علیه وسلم هڅه، او د الله په طاعت کې له خپل نفس سره د هغه مجاهده.",
+    "په دې کې د حذیفه بن الیمان رضی الله عنهما فضیلت دی، چې له رسول الله صلی الله علیه وسلم سره ودرېد."
+   ],
+   "backSentences": [
+    "The permissibility of the night prayer in congregation, not as a constant practice.",
+    "Lengthening the standing in the night prayer is recommended.",
+    "The recommendation of lengthening the bowing, the straightening up and the prostration, and making them close to the standing.",
+    "The permissibility of reciting in the night prayer not in the order of the surahs of the Mushaf.",
+    "The recommendation of repeating the glorification in the bowing and the prostration, with no limit to it in the night prayer.",
+    "Reciting the Quran is with reflection on its verses and understanding of its meanings.",
+    "Glorifying Allah the Exalted is recommended when one passes a verse in which there is glorification.",
+    "It is recommended that the standing, the bowing, the straightening up and the prostration be nearly equal.",
+    "The permissibility of saying al-Baqarah and Al Imran without adding the word surah.",
+    "The striving of the Prophet, peace and blessings of Allah be upon him, in worship, and his struggling with himself in obedience to Allah.",
+    "In it is the merit of Hudhayfah ibn al-Yaman, may Allah be pleased with them both, in that he stood with the Messenger of Allah, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "The permissibility of the night prayer in congregation, not as a constant practice. Lengthening the standing in the night prayer is recommended. The recommendation of lengthening the bowing, the straightening up and the prostration, and making them close to the standing. The permissibility of reciting in the night prayer not in the order of the surahs of the Mushaf. The recommendation of repeating the glorification in the bowing and the prostration, with no limit to it in the night prayer. Reciting the Quran is with reflection on its verses and understanding of its meanings. Glorifying Allah the Exalted is recommended when one passes a verse in which there is glorification. It is recommended that the standing, the bowing, the straightening up and the prostration be nearly equal. The permissibility of saying al-Baqarah and Al Imran without adding the word surah. The striving of the Prophet, peace and blessings of Allah be upon him, in worship, and his struggling with himself in obedience to Allah. In it is the merit of Hudhayfah ibn al-Yaman, may Allah be pleased with them both, in that he stood with the Messenger of Allah, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.ruku",
+    "s.saw",
+    "s.sujud",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3728:benefits",
+   "hadith": "3728",
+   "field": "benefits",
+   "ar": [
+    "الحض على الرفق بالغريم والإحسان إليه بالوضع عنه.",
+    "الزجر على الحلف على ترك الخير، والسعي للإصلاح بين المتخاصمين.",
+    "لا يجوز الحلف على ترك فعل الخير.",
+    "السعي للإصلاح بين الخُصوم: قربة إلى الله -تعالى-.",
+    "استحباب الصفح عما يجري بين المتخاصمين من اللغط ورفع الصوت عند القاضي.",
+    "جواز طلب المدين من الدائن الإنظار أو الوضع ، لكن بشرط أن لا ينتهي إلى الإلحاح وإهانة النفس أو الإيذاء ونحو ذلك إلا من ضرورة.",
+    "وجوب إنظار المعسر والرفق به، قال -تعالى-: (وإن كان ذو عسرة فنظرة إلى ميسرة).",
+    "استحباب تدخل الإمام للإصلاح بين الخصمين.",
+    "الإنكار على من حلف لا يفعل خيرًا.",
+    "فيه الشفاعة إلى أصحاب الحقوق وقبول الشفاعة في الخير.",
+    "حرص النبي -صلى الله عليه وسلم- على الإصلاح بين ذات البين.",
+    "جواز المطالبة بالدين في المسجد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3728",
+   "sentences": [
+    "له پوروړي سره نرمۍ ته هڅونه، او د هغه له پوره د یوې برخې د کمولو له لارې ورسره ښېګڼه.",
+    "د خیر د پرېښودو پر لوړه زجر، او د شخړه کوونکو ترمنځ د روغې جوړې لپاره هڅه.",
+    "د خیر د کار د پرېښودو پر لوړه کول روا نه دي.",
+    "د شخړه کوونکو ترمنځ د روغې جوړې هڅه الله تعالی ته د نږدېوالي وسیله ده.",
+    "د قاضي په وړاندې د شخړه کوونکو ترمنځ له شور او د غږ له لوړېدو تېرېدل مستحب دي.",
+    "پوروړي ته روا ده چې له پور ورکوونکي مهلت یا کمول وغواړي، خو په دې شرط چې ټینګار، د ځان سپکاوي یا ځورونې او داسې نورو ته ونه رسېږي، مګر له اړتیا.",
+    "تنګلاسي ته مهلت ورکول او ورسره نرمي کول واجب دي؛ الله تعالی فرمایلي: (wa in kāna dhū ʿusratin fa-naẓiratun ilā maysarah) [2:280].",
+    "د دواړو شخړه کوونکو ترمنځ د روغې جوړې لپاره د امام مداخله مستحب ده.",
+    "پر هغه چا انکار چې قسم یې کړی وي چې خیر به نه کوي.",
+    "په دې کې د حق خاوندانو ته شفاعت او په خیر کې د شفاعت منل دي.",
+    "د خلکو ترمنځ د روغې جوړې لپاره د نبي صلی الله علیه وسلم لېوالتیا.",
+    "په جومات کې د پور غوښتل روا دي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "text": [
+    "له پوروړي سره نرمۍ ته هڅونه، او د هغه له پوره د یوې برخې د کمولو له لارې ورسره ښېګڼه.",
+    "د خیر د پرېښودو پر لوړه زجر، او د شخړه کوونکو ترمنځ د روغې جوړې لپاره هڅه.",
+    "د خیر د کار د پرېښودو پر لوړه کول روا نه دي.",
+    "د شخړه کوونکو ترمنځ د روغې جوړې هڅه الله تعالی ته د نږدېوالي وسیله ده.",
+    "د قاضي په وړاندې د شخړه کوونکو ترمنځ له شور او د غږ له لوړېدو تېرېدل مستحب دي.",
+    "پوروړي ته روا ده چې له پور ورکوونکي مهلت یا کمول وغواړي، خو په دې شرط چې ټینګار، د ځان سپکاوي یا ځورونې او داسې نورو ته ونه رسېږي، مګر له اړتیا.",
+    "تنګلاسي ته مهلت ورکول او ورسره نرمي کول واجب دي؛ الله تعالی فرمایلي: (wa in kāna dhū ʿusratin fa-naẓiratun ilā maysarah) [2:280].",
+    "د دواړو شخړه کوونکو ترمنځ د روغې جوړې لپاره د امام مداخله مستحب ده.",
+    "پر هغه چا انکار چې قسم یې کړی وي چې خیر به نه کوي.",
+    "په دې کې د حق خاوندانو ته شفاعت او په خیر کې د شفاعت منل دي.",
+    "د خلکو ترمنځ د روغې جوړې لپاره د نبي صلی الله علیه وسلم لېوالتیا.",
+    "په جومات کې د پور غوښتل روا دي."
+   ],
+   "backSentences": [
+    "Urging gentleness with the debtor and kindness to him by reducing part of the debt for him.",
+    "Rebuke for swearing to leave good, and striving to make peace between those disputing.",
+    "It is not permitted to swear to leave doing good.",
+    "Striving to make peace between opponents is a means of drawing near to Allah the Exalted.",
+    "It is recommended to overlook the clamour and raised voices that happen between opponents before the judge.",
+    "It is permitted for the debtor to ask the one who lent to him to wait for him or to reduce part, but on condition that it does not end in insistence, self-abasement or harm and the like, except out of necessity.",
+    "It is obligatory to wait for the one in hardship and be gentle with him; Allah the Exalted said: (wa in kāna dhū ʿusratin fa-naẓiratun ilā maysarah) [2:280].",
+    "It is recommended that the ruler intervene to make peace between the two opponents.",
+    "Rebuking whoever swears that he will not do good.",
+    "In it is interceding with those who have rights and accepting intercession in good.",
+    "The Prophet's eagerness, peace and blessings of Allah be upon him, to make peace between those at odds.",
+    "It is permitted to claim a debt in the mosque."
+   ],
+   "backTranslation": "Urging gentleness with the debtor and kindness to him by reducing part of the debt for him. Rebuke for swearing to leave good, and striving to make peace between those disputing. It is not permitted to swear to leave doing good. Striving to make peace between opponents is a means of drawing near to Allah the Exalted. It is recommended to overlook the clamour and raised voices that happen between opponents before the judge. It is permitted for the debtor to ask the one who lent to him to wait for him or to reduce part, but on condition that it does not end in insistence, self-abasement or harm and the like, except out of necessity. It is obligatory to wait for the one in hardship and be gentle with him; Allah the Exalted said: (wa in kāna dhū ʿusratin fa-naẓiratun ilā maysarah) [2:280]. It is recommended that the ruler intervene to make peace between the two opponents. Rebuking whoever swears that he will not do good. In it is interceding with those who have rights and accepting intercession in good. The Prophet's eagerness, peace and blessings of Allah be upon him, to make peace between those at odds. It is permitted to claim a debt in the mosque.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.masjid",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "وإن كان ذو عسرة فنظرة إلى ميسرة",
+     "sura": 2,
+     "aya": 280,
+     "whole": false,
+     "translit": "wa in kāna dhū ʿusratin fa-naẓiratun ilā maysarah"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3729:benefits",
+   "hadith": "3729",
+   "field": "benefits",
+   "ar": [
+    "السنة في الخُطبة البدء بالحمد والثناء على الله بما هو أهله.",
+    "المال والمتاع ليس مقياس كرامة الإنسان ومكانته.",
+    "حكمة رسول الله صلى الله عليه وسلم في تأليف القلوب وإنقاذها من الهلاك.",
+    "تصرف الإمام في المال والعطاء حسب المصلحة العامة.",
+    "الحث على الرضا بما يأتي المسلم من رزق دون سؤال أو إلحاح.",
+    "سرور المؤمن وفرحه بما يبدو منه من خير.",
+    "فضيلة عَمَرِو بن تَغْلِبْ رضي الله عنه.",
+    "جواز الحلف من غير استحلاف.",
+    "تأليف القلوب بالمال ."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3729",
+   "sentences": [
+    "په خطبه کې سنت دا دی چې د الله په هغه ستاینه او ثنا پیل شي چې د هغه وړ ده.",
+    "مال او شتمني د انسان د عزت او مقام معیار نه دي.",
+    "د زړونو په راکښلو او له هلاکت څخه د هغوی په ژغورلو کې د رسول الله صلی الله علیه وسلم حکمت.",
+    "په مال او بخښنو کې د امام تصرف د عامې ګټې سره سم.",
+    "هغه روزۍ ته چې مسلمان ته بې له غوښتنې او ټینګار راځي د رضایت هڅونه.",
+    "د مؤمن خوښي او خوشحالي په هغه خیر چې له هغه ښکاره کېږي.",
+    "د عمرو بن تغلب رضی الله عنه فضیلت.",
+    "له قسم غوښتلو پرته قسم کول روا دي.",
+    "په مال سره د زړونو راکښل."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "په خطبه کې سنت دا دی چې د الله په هغه ستاینه او ثنا پیل شي چې د هغه وړ ده.",
+    "مال او شتمني د انسان د عزت او مقام معیار نه دي.",
+    "د زړونو په راکښلو او له هلاکت څخه د هغوی په ژغورلو کې د رسول الله صلی الله علیه وسلم حکمت.",
+    "په مال او بخښنو کې د امام تصرف د عامې ګټې سره سم.",
+    "هغه روزۍ ته چې مسلمان ته بې له غوښتنې او ټینګار راځي د رضایت هڅونه.",
+    "د مؤمن خوښي او خوشحالي په هغه خیر چې له هغه ښکاره کېږي.",
+    "د عمرو بن تغلب رضی الله عنه فضیلت.",
+    "له قسم غوښتلو پرته قسم کول روا دي.",
+    "په مال سره د زړونو راکښل."
+   ],
+   "backSentences": [
+    "The Sunnah in the sermon is to begin with praise and extolling Allah as He deserves.",
+    "Wealth and goods are not the measure of a person's honour and standing.",
+    "The wisdom of the Messenger of Allah, peace and blessings of Allah be upon him, in reconciling hearts and saving them from ruin.",
+    "The ruler's handling of wealth and gifts according to the general interest.",
+    "Urging contentment with the provision that comes to the Muslim without asking or insistence.",
+    "The believer's happiness and joy at the good that appears from him.",
+    "The merit of Amr ibn Taghlib, may Allah be pleased with him.",
+    "The permissibility of swearing without being asked to swear.",
+    "Reconciling hearts with wealth."
+   ],
+   "backTranslation": "The Sunnah in the sermon is to begin with praise and extolling Allah as He deserves. Wealth and goods are not the measure of a person's honour and standing. The wisdom of the Messenger of Allah, peace and blessings of Allah be upon him, in reconciling hearts and saving them from ruin. The ruler's handling of wealth and gifts according to the general interest. Urging contentment with the provision that comes to the Muslim without asking or insistence. The believer's happiness and joy at the good that appears from him. The merit of Amr ibn Taghlib, may Allah be pleased with him. The permissibility of swearing without being asked to swear. Reconciling hearts with wealth.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -12216,6 +12517,14 @@
   {
    "id": "3688:sharh",
    "reason": "Sentence 2 brings, in quotation marks, the Prophet's words «يا عائشة، متى عَهِدْتِنِي فَحَّاشًا، إن شَرَّ الناس عند الله منزلة يوم القيامة من تركه الناس اتقاء شره», which stand word for word in no HadeethEnc Arabic text in our data (the checker finds only near 3328, another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus4) and ta (opus6). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3728:sharh",
+   "reason": "Sentence 1 quotes another narration, «إن شئتَ وضعتُ ما نقصوا، وإن شئت من رأس المال، فوضعَ ما نقصوا» (Ahmad 24405, Ibn Hibban 5032), and al-Bukhari and Muslim's story of Ka'b ibn Malik («يا كعب» … «فأخذ نصف ما عليه وترك نصفا»), which stand word for word in no HadeethEnc Arabic text in our data (the checker asks to declare them or leave the row): narrations with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3729:sharh",
+   "reason": "Sentence 6 quotes «وفي الحديث الآخر: إني لأعطي الرجل وغيره أحب إليَّ منه، خَشية أن يكب في النار على وجهه» (رواه مسلم), another hadith (Sa'd's) in no HadeethEnc Arabic text of our data; the checker reads it as this hadith's words (it shares «إني لأعطي الرجل»), but it is another hadith with no number here; translating around it or keeping it as this hadith's words would misattribute it (CLAUDE.md §1); decision 37: left out. For the coordinator: ha kept this row in opus5 (keptArabic). Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
