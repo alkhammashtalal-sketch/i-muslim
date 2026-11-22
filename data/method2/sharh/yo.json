@@ -17758,6 +17758,217 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4182:benefits",
+   "hadith": "4182",
+   "field": "benefits",
+   "ar": [
+    "عظيم حق الوالدين.",
+    "زيادة الوصية بالأم لضعفها وحاجتها.",
+    "إكرام ذوي القرابات ليس على درجة واحدة.",
+    "ترتيب الحقوق ووضعها في مواضعها هو الأصل والعدل.",
+    "تقديم الأم على الأب في النفقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4182",
+   "sentences": [
+    "Titobi ẹtọ awọn obi mejeeji.",
+    "Asọtẹlẹ to pọ si nipa iya, nitori ailagbara rẹ ati bukaata rẹ.",
+    "Ṣiṣe apọnle awọn ẹbi ko si ni ipo kan naa.",
+    "Títo awọn ẹtọ lẹsẹẹsẹ ati fifi wọn si aaye wọn ni ipilẹ ati ni ododo.",
+    "Ṣiṣaaju iya siwaju baba ninu ìnáwó."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Titobi ẹtọ awọn obi mejeeji.",
+    "Asọtẹlẹ to pọ si nipa iya, nitori ailagbara rẹ ati bukaata rẹ.",
+    "Ṣiṣe apọnle awọn ẹbi ko si ni ipo kan naa.",
+    "Títo awọn ẹtọ lẹsẹẹsẹ ati fifi wọn si aaye wọn ni ipilẹ ati ni ododo.",
+    "Ṣiṣaaju iya siwaju baba ninu ìnáwó."
+   ],
+   "backSentences": [
+    "The great right of the parents.",
+    "The greater enjoining concerning the mother, because of her weakness and her need.",
+    "Honouring relatives is not of one degree.",
+    "Ordering rights and putting them in their places is the principle and justice.",
+    "Putting the mother before the father in spending."
+   ],
+   "backTranslation": "The great right of the parents. The greater enjoining concerning the mother, because of her weakness and her need. Honouring relatives is not of one degree. Ordering rights and putting them in their places is the principle and justice. Putting the mother before the father in spending.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4187:sharh",
+   "hadith": "4187",
+   "field": "sharh",
+   "ar": "من تصدق بشيئين من أي شيء مثل المأكولات أو الملبوسات أو المركوبات أو النقود، ابتغاء رضوان الله نادته الملائكة من أبواب الجنَّة مُرَحِّبة بقدومه إليها، وهي تقول: لقد قدمت خيرا ًكثيراً تثاب عليه اليوم ثَوابا ًكبيراً.\nفالمكثرون من الصلاة ينادون من باب الصلاة، ويدخلون منه، والمكثرون من الصدقة ينادون من باب الصدقة، ويدخلون منه، والمكثرون من الصوم تستقبلهم الملائكة عند باب الرَّيَّان داعية لهم بالدخول منه، ومعنى الرَّيان: الذي يَروي من العطش؛ لأن الصائمين يمتنعون عن الماء فيصابون بالعطش ولاسيما في أيام الصيف الطويلة الحارة، فيجازون على عطشهم بالري الدائم في الجنة التي يدخلون إليها من ذلك الباب.\nفلما سمع أبو بكر رضي الله عنه هذا الحديث، قال: يا رسول الله: \"بأبي أنت وأمي\" من دخل من هذه الأبواب لا نقص عليه ولا خسارة، ثم قال: \"فهل يُدْعى أحدٌ من تلك الأبواب كلها\"، فقال صلى الله عليه وسلم : \"نعم وأرجو أن تكون منهم\".",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4187",
+   "sentences": [
+    "Ẹnikẹni ti o ba ṣe saara pẹlu nnkan meji ninu nnkan yoowu, gẹgẹ bi ounjẹ tabi aṣọ tabi nnkan igun tabi owo, lati fi wa iyọnu Ọlọhun, awọn Malaika yoo pe e lati awọn ẹnu ọna Alujanna, wọn yoo maa ki i kaabọ si wiwa rẹ sibẹ, wọn yoo si maa sọ pe: Dajudaju o ti ti oore pupọ siwaju, ti wọn yoo fi san ẹsan nla fun ọ loni.",
+    "Nitori naa awọn ti wọn maa n ki irun lọpọlọpọ, wọn yoo pe wọn lati ẹnu ọna irun, wọn yoo si wọle lati ibẹ; awọn ti wọn maa n ṣe saara lọpọlọpọ, wọn yoo pe wọn lati ẹnu ọna saara, wọn yoo si wọle lati ibẹ; awọn ti wọn maa n gba aawẹ lọpọlọpọ, awọn Malaika yoo pade wọn ni ẹnu ọna Ar-Rayyan, wọn yoo maa pe wọn lati wọle lati ibẹ; itumọ Ar-Rayyan si ni: eyi ti n pa ongbẹ;",
+    "nitori pe awọn alaawẹ maa n takete si omi, ongbẹ yoo si maa gbẹ wọn, paapaa julọ ni awọn ọjọ ẹrun gigun ti o gbona, nitori naa wọn yoo san ẹsan fun wọn lori ongbẹ wọn pẹlu ìmúnimi ti ko nipẹkun ninu Alujanna ti wọn yoo wọ lati ẹnu ọna yẹn.",
+    "Nigba ti Abu Bakr, Ọlọhun yọnu si i, gbọ hadiisi yii, o sọ pe: Irẹ Ojiṣẹ Ọlọhun: «بأبي أنت وأمي»; ẹni ti o ba wọle lati awọn ẹnu ọna wọnyi, ko si adinku tabi ofo kankan fun un; lẹyin naa o sọ pe: «فهل يُدْعى أحدٌ من تلك الأبواب كلها»; Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, si sọ pe: «نعم وأرجو أن تكون منهم»."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": "Ẹnikẹni ti o ba ṣe saara pẹlu nnkan meji ninu nnkan yoowu, gẹgẹ bi ounjẹ tabi aṣọ tabi nnkan igun tabi owo, lati fi wa iyọnu Ọlọhun, awọn Malaika yoo pe e lati awọn ẹnu ọna Alujanna, wọn yoo maa ki i kaabọ si wiwa rẹ sibẹ, wọn yoo si maa sọ pe: Dajudaju o ti ti oore pupọ siwaju, ti wọn yoo fi san ẹsan nla fun ọ loni.\n\nNitori naa awọn ti wọn maa n ki irun lọpọlọpọ, wọn yoo pe wọn lati ẹnu ọna irun, wọn yoo si wọle lati ibẹ; awọn ti wọn maa n ṣe saara lọpọlọpọ, wọn yoo pe wọn lati ẹnu ọna saara, wọn yoo si wọle lati ibẹ; awọn ti wọn maa n gba aawẹ lọpọlọpọ, awọn Malaika yoo pade wọn ni ẹnu ọna Ar-Rayyan, wọn yoo maa pe wọn lati wọle lati ibẹ; itumọ Ar-Rayyan si ni: eyi ti n pa ongbẹ; nitori pe awọn alaawẹ maa n takete si omi, ongbẹ yoo si maa gbẹ wọn, paapaa julọ ni awọn ọjọ ẹrun gigun ti o gbona, nitori naa wọn yoo san ẹsan fun wọn lori ongbẹ wọn pẹlu ìmúnimi ti ko nipẹkun ninu Alujanna ti wọn yoo wọ lati ẹnu ọna yẹn.\n\nNigba ti Abu Bakr, Ọlọhun yọnu si i, gbọ hadiisi yii, o sọ pe: Irẹ Ojiṣẹ Ọlọhun: «بأبي أنت وأمي»; ẹni ti o ba wọle lati awọn ẹnu ọna wọnyi, ko si adinku tabi ofo kankan fun un; lẹyin naa o sọ pe: «فهل يُدْعى أحدٌ من تلك الأبواب كلها»; Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, si sọ pe: «نعم وأرجو أن تكون منهم».",
+   "backSentences": [
+    "Whoever gives in charity two things of anything, such as foods, clothes, mounts or money, seeking Allah's pleasure, the angels call him from the gates of Paradise, welcoming his coming to it, saying: You have indeed sent forth much good, for which you will be rewarded today with a great reward.",
+    "So those who pray much are called from the gate of prayer and enter by it; those who give much charity are called from the gate of charity and enter by it; and those who fast much, the angels receive them at the gate of al-Rayyan, calling them to enter by it; and the meaning of al-Rayyan: that which quenches thirst;",
+    "because those who fast abstain from water and suffer thirst, especially in the long hot days of summer, so they are rewarded for their thirst with lasting quenching in Paradise, which they enter by that gate.",
+    "When Abu Bakr, may Allah be pleased with him, heard this hadith, he said: O Messenger of Allah: «بأبي أنت وأمي»; whoever enters by these gates has no deficiency and no loss; then he said: «فهل يُدْعى أحدٌ من تلك الأبواب كلها»; and the Prophet, peace and blessings of Allah be upon him, said: «نعم وأرجو أن تكون منهم»."
+   ],
+   "backTranslation": "Whoever gives in charity two things of anything, such as foods, clothes, mounts or money, seeking Allah's pleasure, the angels call him from the gates of Paradise, welcoming his coming to it, saying: You have indeed sent forth much good, for which you will be rewarded today with a great reward. So those who pray much are called from the gate of prayer and enter by it; those who give much charity are called from the gate of charity and enter by it; and those who fast much, the angels receive them at the gate of al-Rayyan, calling them to enter by it; and the meaning of al-Rayyan: that which quenches thirst; because those who fast abstain from water and suffer thirst, especially in the long hot days of summer, so they are rewarded for their thirst with lasting quenching in Paradise, which they enter by that gate. When Abu Bakr, may Allah be pleased with him, heard this hadith, he said: O Messenger of Allah: «بأبي أنت وأمي»; whoever enters by these gates has no deficiency and no loss; then he said: «فهل يُدْعى أحدٌ من تلك الأبواب كلها»; and the Prophet, peace and blessings of Allah be upon him, said: «نعم وأرجو أن تكون منهم».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.malaikah",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.salah",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "بأبي أنت وأمي",
+    "فهل يُدْعى أحدٌ من تلك الأبواب كلها",
+    "نعم وأرجو أن تكون منهم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4187:benefits",
+   "hadith": "4187",
+   "field": "benefits",
+   "ar": [
+    "بيان فضل أبي بكر الصديق -رضي الله عنه-، وأنه تجتمع له أعمال البر، فيدعى من جميع أبواب الجنة تكريمًا له.",
+    "جواز الثناء على الإنسان في وجهه، إذا لم يَخَفْ عليه العُجب.",
+    "بيان أن للجنة أبواباً تقوم عليها الملائكة.",
+    "من العباد من يُدعى من كل هذه الأبواب.",
+    "جواز فِدَاء النبي -صلى الله عليه وسلم- بالأب والأم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4187",
+   "sentences": [
+    "Alaye ọla Abu Bakr As-Siddiq, Ọlọhun yọnu si i, ati pe awọn iṣẹ oore pejọ si ọdọ rẹ, nitori naa wọn yoo pe e lati gbogbo ẹnu ọna Alujanna lati fi ṣe apọnle rẹ.",
+    "O lẹtọọ lati yin eniyan ni oju rẹ, ti a ko ba bẹru pe ara rẹ yoo maa jọ ọ loju.",
+    "Alaye pe Alujanna ni awọn ẹnu ọna ti awọn Malaika duro le lori.",
+    "O wa ninu awọn ẹrusin ẹni ti wọn yoo pe lati gbogbo awọn ẹnu ọna wọnyi.",
+    "O lẹtọọ lati fi baba ati iya ṣe irapada fun Anabi, ki ikẹ ati ọla Ọlọhun maa ba a."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Alaye ọla Abu Bakr As-Siddiq, Ọlọhun yọnu si i, ati pe awọn iṣẹ oore pejọ si ọdọ rẹ, nitori naa wọn yoo pe e lati gbogbo ẹnu ọna Alujanna lati fi ṣe apọnle rẹ.",
+    "O lẹtọọ lati yin eniyan ni oju rẹ, ti a ko ba bẹru pe ara rẹ yoo maa jọ ọ loju.",
+    "Alaye pe Alujanna ni awọn ẹnu ọna ti awọn Malaika duro le lori.",
+    "O wa ninu awọn ẹrusin ẹni ti wọn yoo pe lati gbogbo awọn ẹnu ọna wọnyi.",
+    "O lẹtọọ lati fi baba ati iya ṣe irapada fun Anabi, ki ikẹ ati ọla Ọlọhun maa ba a."
+   ],
+   "backSentences": [
+    "Showing the virtue of Abu Bakr al-Siddiq, may Allah be pleased with him, and that deeds of righteousness come together in him, so he is called from all the gates of Paradise in honour of him.",
+    "It is permissible to praise a person to his face, if self-admiration is not feared for him.",
+    "Showing that Paradise has gates over which angels stand.",
+    "Among the servants are some who are called from all these gates.",
+    "It is permissible to offer father and mother as ransom for the Prophet, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "Showing the virtue of Abu Bakr al-Siddiq, may Allah be pleased with him, and that deeds of righteousness come together in him, so he is called from all the gates of Paradise in honour of him. It is permissible to praise a person to his face, if self-admiration is not feared for him. Showing that Paradise has gates over which angels stand. Among the servants are some who are called from all these gates. It is permissible to offer father and mother as ransom for the Prophet, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.jannah",
+    "s.malaikah",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4192:benefits",
+   "hadith": "4192",
+   "field": "benefits",
+   "ar": [
+    "من خصائصه -صلى الله عليه وسلم- أن الشيطان لا يَتَمَثَّل به.",
+    "تمثل الشيطان في المنام بغيره -صلى الله عليه وسلم– وأن الله تعالى جعل له قدرة على ذلك.",
+    "رؤيا النبي -صلى الله عليه وسلم- أمارة على صحة الرؤيا وخروجها على سبيل الحق.",
+    "المراد برؤيا النبي -صلى الله عليه وسلم- رؤيته على صفته المعروفة المذكورة في كتب الشمائل، ولذلك كان ابن سيرين -رحمه الله-: إذا قص عليه رجل أنه رأى النبي -صلى الله عليه وسلم-، قال: صفْ لي الذي رأيته، فإن وصف له صفة لا يعرفها، قال: لم تره.",
+    "بشارة لمن رأى النبي -صلى الله عليه وسلم- في الرؤيا أنه يراه يوم القيامة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4192",
+   "sentences": [
+    "Ninu awọn nnkan ti Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, fi da yatọ ni pe Èṣù ko le gbe irisi rẹ wọ.",
+    "Èṣù maa n gbe irisi awọn miiran yatọ si i, ki ikẹ ati ọla Ọlọhun maa ba a, wọ loju oorun, ati pe Ọlọhun ti ọla Rẹ ga fun un ni agbara lori iyẹn.",
+    "Riri Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, loju àlá jẹ ami pe àlá naa ni alaafia, ati pe o wa ni ọna ododo.",
+    "Ohun ti a gbero pẹlu riri Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ni riri i ni irisi rẹ ti a mọ, eyi ti wọn darukọ ninu awọn tira Ash-Shama'il; nitori eyi ni Ibn Sirin, ki Ọlọhun kẹ ẹ, fi maa n sọ nigba ti ọkunrin kan ba sọ fun un pe oun ri Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, pe: Ṣe apejuwe ẹni ti o ri fun mi; ti o ba si ṣe apejuwe kan ti oun ko mọ fun un, yoo sọ pe: O ko ri i.",
+    "Iro idunnu fun ẹni ti o ba ri Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, loju àlá pe yoo ri i ni Ọjọ Igbende."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Ninu awọn nnkan ti Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, fi da yatọ ni pe Èṣù ko le gbe irisi rẹ wọ.",
+    "Èṣù maa n gbe irisi awọn miiran yatọ si i, ki ikẹ ati ọla Ọlọhun maa ba a, wọ loju oorun, ati pe Ọlọhun ti ọla Rẹ ga fun un ni agbara lori iyẹn.",
+    "Riri Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, loju àlá jẹ ami pe àlá naa ni alaafia, ati pe o wa ni ọna ododo.",
+    "Ohun ti a gbero pẹlu riri Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ni riri i ni irisi rẹ ti a mọ, eyi ti wọn darukọ ninu awọn tira Ash-Shama'il; nitori eyi ni Ibn Sirin, ki Ọlọhun kẹ ẹ, fi maa n sọ nigba ti ọkunrin kan ba sọ fun un pe oun ri Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, pe: Ṣe apejuwe ẹni ti o ri fun mi; ti o ba si ṣe apejuwe kan ti oun ko mọ fun un, yoo sọ pe: O ko ri i.",
+    "Iro idunnu fun ẹni ti o ba ri Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, loju àlá pe yoo ri i ni Ọjọ Igbende."
+   ],
+   "backSentences": [
+    "Among the special traits of the Prophet, peace and blessings of Allah be upon him, is that the devil cannot take his form.",
+    "The devil takes in dreams the form of others than him, peace and blessings of Allah be upon him, and Allah the Exalted gave him the power to do so.",
+    "Seeing the Prophet, peace and blessings of Allah be upon him, in a dream is a sign that the dream is sound and that it came by way of truth.",
+    "What is meant by seeing the Prophet, peace and blessings of Allah be upon him, is seeing him in his known description mentioned in the books of al-Shama'il; so Ibn Sirin, may Allah have mercy on him, when a man told him that he had seen the Prophet, peace and blessings of Allah be upon him, would say: Describe to me the one you saw; and if he described a description he did not know, he would say: You did not see him.",
+    "Glad tidings for whoever sees the Prophet, peace and blessings of Allah be upon him, in a dream, that he will see him on the Day of Resurrection."
+   ],
+   "backTranslation": "Among the special traits of the Prophet, peace and blessings of Allah be upon him, is that the devil cannot take his form. The devil takes in dreams the form of others than him, peace and blessings of Allah be upon him, and Allah the Exalted gave him the power to do so. Seeing the Prophet, peace and blessings of Allah be upon him, in a dream is a sign that the dream is sound and that it came by way of truth. What is meant by seeing the Prophet, peace and blessings of Allah be upon him, is seeing him in his known description mentioned in the books of al-Shama'il; so Ibn Sirin, may Allah have mercy on him, when a man told him that he had seen the Prophet, peace and blessings of Allah be upon him, would say: Describe to me the one you saw; and if he described a description he did not know, he would say: You did not see him. Glad tidings for whoever sees the Prophet, peace and blessings of Allah be upon him, in a dream, that he will see him on the Day of Resurrection.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw",
+    "s.shaytan",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -18400,6 +18611,14 @@
   {
    "id": "4179:sharh",
    "reason": "Sentences 2-3 quote other narrations in quotation marks: «قالت: والله، ما بي إلا كراهية أن يتشاءم الناس، بأول من يقوم في مقام رسول الله صلى الله عليه وسلم» and «ليصل بالناس أبو بكر فإنكن صواحب يوسف» (رواية في مسلم), in no HadeethEnc Arabic text of our data, and «وما حملني على مراجعته إلا أنه لم يقع في قلبي أن يحب الناس بعده رجلاً قام مقامه», HadeethEnc 66356 with words changed (66356: «وما حملني على كثرة مراجعته…»); the checker asks to declare them or leave the row: hadiths with no number here, and a numbered hadith quoted with changed words (the coordinator's ruling: left out, neither kept nor translated); translating them would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4182:sharh",
+   "reason": "Sentence 6 is «ووضعته كرهًا» alone, two words of 46:15, and sentence 7 quotes 46:15 in part; the coordinator's ruling (23 Nov 2026) leaves this row out in yo am ps ml ta with the reason «tool cannot declare a two-word partial; no transliteration in non-Latin script (decision 62ب)», so yo is left out with its sister languages (one route for the five); decision 37. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4192:sharh",
+   "reason": "Sentence 10 quotes, from Ahmad and al-Tirmidhi's al-Shama'il, Yazid al-Farisi's report with the Prophet's words «إن الشيطان لا يسِتطيع أن يتشبَّه بي، فمن رآني في النوم فقد رآني» and Ibn Abbas's reply, and sentences 7 and 8 quote other narrations («من رآني في المنام فقد رأى الحق», «من رآني في النوم فقد رآني، إنه لا ينبغي للشيطان أن يتمثل في صورتي»); none stands word for word in a HadeethEnc Arabic text of our data: narrations with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8). Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
