@@ -96,7 +96,9 @@ describe.skipIf(!fs.existsSync(path.join(PUB, 'ar.json')) || !fs.existsSync(BOOK
       const it = a.items[r.n - 1]
       expect(it.n).toBe(r.n)
       expect(it.text).toBe(r.text)
-      expect(it.takhrij).toBe(takhrijSaid(r.takhrij))
+      // add-on 0072-add240 §2: HadeethEnc's own attribution where it matches the hadith, else the key words, else nothing
+      if (r.hadeethenc) expect(typeof it.takhrij).toBe('string')
+      else expect(it.takhrij).toBe(takhrijSaid(r.takhrij))
       expect(it.narrator).toBe(narratorLine(r.text))
       if (r.hadeethenc) {
         expect(a.he[r.n].id).toBe(r.hadeethenc.id)
