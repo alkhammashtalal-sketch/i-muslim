@@ -9510,6 +9510,314 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3506:sharh",
+   "hadith": "3506",
+   "field": "sharh",
+   "ar": "حديث جرير بن عبد الله البجلي رضي الله عنه حديث عظيم يتبين منه حرص النبي صلى الله عليه وسلم وشفقته على أمته -صلوات الله وسلامه عليه-، فبينما هم مع رسول الله صلى الله عليه وسلم في أول النهار إذا جاء قوم عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف رضي الله عنهم ، يعني أن الإنسان ليس عليه إلا ثوبه قد اجتباه يستر به عورته، وقد ربطه على رقبته، ومعهم السيوف؛ استعداداً لما يؤمرون به من الجهاد رضي الله عنهم .\nفتغيَّر وجه النبي صلى الله عليه وسلم وتلون؛ لما رأى فيهم من الحاجة، وهم من مضر، من أشرف قبائل العرب، وقد بلغت بهم الحاجة إلى هذا الحال، ثم دخل بيته -عليه الصلاة والسلام-، ثم خرج، ثم أمر بلالاً فأذن، ثم صلى، ثم خطب الناس -عليه الصلاة والسلام-، فحمد الله صلى الله عليه وسلم كما هي عادته، ثم قرأ قول الله تعالى : (يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً) ، وقوله تعالى : (يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ).\nثم حث على الصدقة، فقال: (تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة) وكان الصحابة رضي الله عنهم أحرص الناس على الخير، وأسرعهم إليه، وأشدهم مسابقة، فخرجوا إلى بيوتهم فجاءوا بالصدقات، حتى جاء رجل بصرة معه في يده كادت تعجز يده عن حملها، بل قد عجزت من فضة ثم وضعها بين يدي الرسول -عليه الصلاة والسلام-.\nثم رأى جرير كومين من الطعام والثياب وغيرها قد جُمِع في المسجد، فصار وجه النبي -عليه الصلاة والسلام- بعد أن تغيَّر يتهلل كأنه مذهبة؛ يعني من شدة بريقه ولمعانه وسروره -عليه الصلاة والسلام- لما حصل من هذه المسابقة التي فيها سد حاجة هؤلاء الفقراء، ثم قال صلى الله عليه وسلم : (من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء).\nوالمراد بالسنة في قوله صلى الله عليه وسلم : (من سن في الإسلام سنة حسنة) ابتدأ العمل بسنة، وليس من أحدث؛ لأن من أحدث في الإسلام ما ليس منه فهو رد وليس بحسن، لكن المراد بمن سنها، أي: صار أول من عمل بها، كهذا الرجل الذي جاء بالصرة رضي الله عنه .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3506",
+   "sentences": [
+    "د جریر بن عبدالله البجلي حدیث، رضی الله عنه، یو لوی حدیث دی چې له هغه څخه د نبي صلی الله علیه وسلم حرص او پر خپل امت د هغه شفقت څرګندېږي، د الله درود او سلام دې پر هغه وي؛ په داسې حال کې چې هغوی د ورځې په پیل کې له رسول الله صلی الله علیه وسلم سره وو، یو قوم راغی «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف»، رضی الله عنهم، یعنې پر سړي له هغې جامې پرته بل څه نه وو چې سوری کړې یې وه او اغوستې یې وه چې خپل عورت پرې پټ کړي، او پر غاړه یې تړلې وه، او تورې ورسره وې؛",
+    "د هغه جهاد لپاره د چمتووالي په توګه چې امر به پرې کېده، رضی الله عنهم.",
+    "نو د نبي صلی الله علیه وسلم مخ بدل شو او رنګ یې واوښت؛",
+    "د هغې اړتیا له امله چې په هغوی کې یې ولیده، په داسې حال کې چې هغوی د مضر وو، چې د عربو له تر ټولو شریفو قبیلو څخه دي، او اړتیا دې حالت ته رسولي وو؛ بیا خپل کور ته ننوت، پر هغه دې درود او سلام وي، بیا راووت، بیا «أمر بلالاً فأذن»، بیا «صلى، ثم خطب» خلکو ته، پر هغه دې درود او سلام وي، او د خپل عادت سره سم یې د الله ستاینه وکړه صلی الله علیه وسلم، بیا یې د الله تعالی وینا ولوستله: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً» (\"اې خلكو له خپل هغه رب مو وډارشئ چې له يوكس نه يې پيدا كړئ او له هغه يې بيا جوړه ورته پيدا كړه او بيا يې له دغو دواړه ډېر سړي او ښځې خپاره كړل او له هغه الله نه ووېريږئ چې خپلو كې غوښتنه پرې كوئ او هم د خپلوئ په اړه، يقيناً الله پر تاسو څارونكى دى.\" [4:1])، او د هغه تعالی وینا: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ» (\"اې هغو کسانو چې ايمان يې راوړی له الله څخه ووېرېږئ او هر كس دې وګوري چې د سبا لپاره يې څه وړاندې لېږلي؟ او له الله څخه وېره كوئ، بېشكه الله خو ستاسي په كړنو ښه خبر دى.\" [59:18]).",
+    "بیا یې پر صدقه ورکولو ټینګار وکړ، او وې ویل: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة»)؛ او صحابه، رضی الله عنهم، پر خیر تر ټولو خلکو ډېر حریص، هغه ته تر ټولو چټک او په سیالۍ کې تر ټولو سخت وو، نو خپلو کورونو ته لاړل او صدقه یې راوړه، تر دې چې یو سړی په لاس کې له یوې کڅوړې سره راغی چې نږدې وه لاس یې له پورته کولو عاجز شي، «بل قد عجزت»، د سپینو زرو وه، بیا یې د رسول صلی الله علیه وسلم مخې ته کېښوده.",
+    "بیا جریر ولیدل «كومين من الطعام والثياب» او نور شیان چې په جومات کې راټول شوي وو، او د نبي صلی الله علیه وسلم مخ له بدلېدو وروسته «يتهلل كأنه مذهبة» شو؛",
+    "یعنې د هغه د ځلا او برېښنا له شدته او د هغه له خوښۍ، پر هغه دې درود او سلام وي، د دې سیالۍ له امله چې په هغې سره د دې فقیرانو اړتیا پوره شوه؛ بیا یې وویل صلی الله علیه وسلم: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»).",
+    "او د هغه صلی الله علیه وسلم په دې وینا کې: («من سن في الإسلام سنة حسنة») له سنت څخه مراد د یو سنت پر عمل پیل کول دي، نه هغه څوک چې بدعت یې راویستی وي؛",
+    "ځکه څوک چې په اسلام کې هغه څه راوباسي چې له هغه څخه نه وي، هغه رد دی او ښه نه دی، خو له هغه چا څخه مراد چې پیل یې کړی، دا دی چې: هغه لومړنی کس شو چې پرې یې عمل وکړ، لکه دا سړی چې کڅوړه یې راوړه، رضی الله عنه."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5,
+    7
+   ],
+   "text": "د جریر بن عبدالله البجلي حدیث، رضی الله عنه، یو لوی حدیث دی چې له هغه څخه د نبي صلی الله علیه وسلم حرص او پر خپل امت د هغه شفقت څرګندېږي، د الله درود او سلام دې پر هغه وي؛ په داسې حال کې چې هغوی د ورځې په پیل کې له رسول الله صلی الله علیه وسلم سره وو، یو قوم راغی «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف»، رضی الله عنهم، یعنې پر سړي له هغې جامې پرته بل څه نه وو چې سوری کړې یې وه او اغوستې یې وه چې خپل عورت پرې پټ کړي، او پر غاړه یې تړلې وه، او تورې ورسره وې؛ د هغه جهاد لپاره د چمتووالي په توګه چې امر به پرې کېده، رضی الله عنهم.\n\nنو د نبي صلی الله علیه وسلم مخ بدل شو او رنګ یې واوښت؛ د هغې اړتیا له امله چې په هغوی کې یې ولیده، په داسې حال کې چې هغوی د مضر وو، چې د عربو له تر ټولو شریفو قبیلو څخه دي، او اړتیا دې حالت ته رسولي وو؛ بیا خپل کور ته ننوت، پر هغه دې درود او سلام وي، بیا راووت، بیا «أمر بلالاً فأذن»، بیا «صلى، ثم خطب» خلکو ته، پر هغه دې درود او سلام وي، او د خپل عادت سره سم یې د الله ستاینه وکړه صلی الله علیه وسلم، بیا یې د الله تعالی وینا ولوستله: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً» (\"اې خلكو له خپل هغه رب مو وډارشئ چې له يوكس نه يې پيدا كړئ او له هغه يې بيا جوړه ورته پيدا كړه او بيا يې له دغو دواړه ډېر سړي او ښځې خپاره كړل او له هغه الله نه ووېريږئ چې خپلو كې غوښتنه پرې كوئ او هم د خپلوئ په اړه، يقيناً الله پر تاسو څارونكى دى.\" [4:1])، او د هغه تعالی وینا: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ» (\"اې هغو کسانو چې ايمان يې راوړی له الله څخه ووېرېږئ او هر كس دې وګوري چې د سبا لپاره يې څه وړاندې لېږلي؟ او له الله څخه وېره كوئ، بېشكه الله خو ستاسي په كړنو ښه خبر دى.\" [59:18]).\n\nبیا یې پر صدقه ورکولو ټینګار وکړ، او وې ویل: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة»)؛ او صحابه، رضی الله عنهم، پر خیر تر ټولو خلکو ډېر حریص، هغه ته تر ټولو چټک او په سیالۍ کې تر ټولو سخت وو، نو خپلو کورونو ته لاړل او صدقه یې راوړه، تر دې چې یو سړی په لاس کې له یوې کڅوړې سره راغی چې نږدې وه لاس یې له پورته کولو عاجز شي، «بل قد عجزت»، د سپینو زرو وه، بیا یې د رسول صلی الله علیه وسلم مخې ته کېښوده.\n\nبیا جریر ولیدل «كومين من الطعام والثياب» او نور شیان چې په جومات کې راټول شوي وو، او د نبي صلی الله علیه وسلم مخ له بدلېدو وروسته «يتهلل كأنه مذهبة» شو؛ یعنې د هغه د ځلا او برېښنا له شدته او د هغه له خوښۍ، پر هغه دې درود او سلام وي، د دې سیالۍ له امله چې په هغې سره د دې فقیرانو اړتیا پوره شوه؛ بیا یې وویل صلی الله علیه وسلم: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»).\n\nاو د هغه صلی الله علیه وسلم په دې وینا کې: («من سن في الإسلام سنة حسنة») له سنت څخه مراد د یو سنت پر عمل پیل کول دي، نه هغه څوک چې بدعت یې راویستی وي؛ ځکه څوک چې په اسلام کې هغه څه راوباسي چې له هغه څخه نه وي، هغه رد دی او ښه نه دی، خو له هغه چا څخه مراد چې پیل یې کړی، دا دی چې: هغه لومړنی کس شو چې پرې یې عمل وکړ، لکه دا سړی چې کڅوړه یې راوړه، رضی الله عنه.",
+   "backSentences": [
+    "The hadith of Jarir ibn Abdullah al-Bajali, may Allah be pleased with him, is a great hadith from which the eagerness of the Prophet, peace and blessings of Allah be upon him, and his compassion for his ummah - the blessings and peace of Allah be upon him - become clear; while they were with the Messenger of Allah, peace and blessings of Allah be upon him, at the beginning of the day, some people came «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف», may Allah be pleased with them, meaning a man had nothing but his garment which he had pierced and put on to cover his nakedness, and had tied it at his neck, and the swords were with them;",
+    "in readiness for the jihad they would be commanded to, may Allah be pleased with them.",
+    "So the face of the Prophet, peace and blessings of Allah be upon him, changed and coloured;",
+    "because of the need he saw in them, while they were of Mudar, of the noblest tribes of the Arabs, and need had brought them to this state; then he entered his house, peace and blessings of Allah be upon him, then came out, then «أمر بلالاً فأذن», then «صلى، ثم خطب» the people, peace and blessings of Allah be upon him, and praised Allah, peace and blessings of Allah be upon him, as was his custom, then recited the saying of Allah the Exalted: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً» (\"O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women; and fear Allah, through whom you ask one another, and the wombs.[1] Indeed Allah is ever, over you, an Observer.\" [4:1]), and His saying, the Exalted: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ» (\"O you who have believed, fear Allah, and let a soul look to what it has put forth for tomorrow, and fear Allah; indeed Allah is Acquainted with what you do.[1]\" [59:18]).",
+    "Then he urged charity, saying: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة»); and the Companions, may Allah be pleased with them, were the most eager of people for good, the quickest to it and the most intense in competing, so they went out to their houses and came with charities, until a man came with a bundle in his hand that his hand almost could not carry, «بل قد عجزت», of silver, then put it before the Messenger, peace and blessings of Allah be upon him.",
+    "Then Jarir saw «كومين من الطعام والثياب» and other things gathered in the mosque, and the face of the Prophet, peace and blessings of Allah be upon him, after it had changed, became «يتهلل كأنه مذهبة»;",
+    "meaning from the intensity of its brightness, its shining and his joy, peace and blessings of Allah be upon him, at what happened of this competition in which the need of these poor was met; then he said, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»).",
+    "What is meant by the Sunnah in his saying, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة») is beginning to act on a Sunnah, not one who innovated;",
+    "because whoever innovates in Islam what is not of it, it is rejected and not good; but what is meant by the one who began it is: he became the first to act on it, like this man who came with the bundle, may Allah be pleased with him."
+   ],
+   "backTranslation": "The hadith of Jarir ibn Abdullah al-Bajali, may Allah be pleased with him, is a great hadith from which the eagerness of the Prophet, peace and blessings of Allah be upon him, and his compassion for his ummah - the blessings and peace of Allah be upon him - become clear; while they were with the Messenger of Allah, peace and blessings of Allah be upon him, at the beginning of the day, some people came «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف», may Allah be pleased with them, meaning a man had nothing but his garment which he had pierced and put on to cover his nakedness, and had tied it at his neck, and the swords were with them; in readiness for the jihad they would be commanded to, may Allah be pleased with them. So the face of the Prophet, peace and blessings of Allah be upon him, changed and coloured; because of the need he saw in them, while they were of Mudar, of the noblest tribes of the Arabs, and need had brought them to this state; then he entered his house, peace and blessings of Allah be upon him, then came out, then «أمر بلالاً فأذن», then «صلى، ثم خطب» the people, peace and blessings of Allah be upon him, and praised Allah, peace and blessings of Allah be upon him, as was his custom, then recited the saying of Allah the Exalted: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً» (\"O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women; and fear Allah, through whom you ask one another, and the wombs.[1] Indeed Allah is ever, over you, an Observer.\" [4:1]), and His saying, the Exalted: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ» (\"O you who have believed, fear Allah, and let a soul look to what it has put forth for tomorrow, and fear Allah; indeed Allah is Acquainted with what you do.[1]\" [59:18]). Then he urged charity, saying: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة»); and the Companions, may Allah be pleased with them, were the most eager of people for good, the quickest to it and the most intense in competing, so they went out to their houses and came with charities, until a man came with a bundle in his hand that his hand almost could not carry, «بل قد عجزت», of silver, then put it before the Messenger, peace and blessings of Allah be upon him. Then Jarir saw «كومين من الطعام والثياب» and other things gathered in the mosque, and the face of the Prophet, peace and blessings of Allah be upon him, after it had changed, became «يتهلل كأنه مذهبة»; meaning from the intensity of its brightness, its shining and his joy, peace and blessings of Allah be upon him, at what happened of this competition in which the need of these poor was met; then he said, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»). What is meant by the Sunnah in his saying, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة») is beginning to act on a Sunnah, not one who innovated; because whoever innovates in Islam what is not of it, it is rejected and not good; but what is meant by the one who began it is: he became the first to act on it, like this man who came with the bundle, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.masjid",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.sahabah",
+    "s.saw",
+    "s.sunnah",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف",
+    "أمر بلالاً فأذن",
+    "صلى، ثم خطب",
+    "يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً",
+    "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ",
+    "تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة",
+    "بل قد عجزت",
+    "كومين من الطعام والثياب",
+    "يتهلل كأنه مذهبة",
+    "من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء",
+    "من سن في الإسلام سنة حسنة"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً",
+     "sura": 4,
+     "aya": 1,
+     "whole": true,
+     "kept": true,
+     "sourceKey": "pashto_rwwad",
+     "text": "اې خلكو له خپل هغه رب مو وډارشئ چې له يوكس نه يې پيدا كړئ او له هغه يې بيا جوړه ورته پيدا كړه او بيا يې له دغو دواړه ډېر سړي او ښځې خپاره كړل او له هغه الله نه ووېريږئ چې خپلو كې غوښتنه پرې كوئ او هم د خپلوئ په اړه، يقيناً الله پر تاسو څارونكى دى."
+    },
+    {
+     "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ",
+     "sura": 59,
+     "aya": 18,
+     "whole": true,
+     "kept": true,
+     "sourceKey": "pashto_rwwad",
+     "text": "اې هغو کسانو چې ايمان يې راوړی له الله څخه ووېرېږئ او هر كس دې وګوري چې د سبا لپاره يې څه وړاندې لېږلي؟ او له الله څخه وېره كوئ، بېشكه الله خو ستاسي په كړنو ښه خبر دى."
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف",
+     "why": "speech"
+    },
+    {
+     "ar": "أمر بلالاً فأذن",
+     "why": "speech"
+    },
+    {
+     "ar": "صلى، ثم خطب",
+     "why": "speech"
+    },
+    {
+     "ar": "تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة",
+     "why": "speech"
+    },
+    {
+     "ar": "بل قد عجزت",
+     "why": "speech"
+    },
+    {
+     "ar": "كومين من الطعام والثياب",
+     "why": "speech"
+    },
+    {
+     "ar": "يتهلل كأنه مذهبة",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3506:benefits",
+   "hadith": "3506",
+   "field": "benefits",
+   "ar": [
+    "إشفاق النبي -صلى الله عليه وسلم-، وتألمه على الفقراء والمحتاجين.",
+    "من واجب أهل الدثور واليسار أن يتفقدوا أصحاب الحاجة، ويبادروا إلى دفع الضرر عنهم.",
+    "الحث على الصدقة والإنفاق ولو كان بشيء يسير؛ فإنَّ الكثير يكون من القليل.",
+    "حسن توجيه النبي -صلى الله عليه وسلم- وحكمته في توثيق عرى الأخوة والمحبة بين المسلمين، ولفت النظر إلى ضرورة التعاون.",
+    "أثر الإيمان بالله -تعالى- واليوم الآخر في سلوك المسلم والمبادرة إلى فعل الخير.",
+    "سُرعة استجابة المسلمين لهدي الرسول -صلى الله عليه وسلم-، وتسابقهم إلى فعل الخيرات.",
+    "سرور النبي -صلى الله عليه وسلم- لسرور الفقراء، وسعيه لجلب النفع لهم ومساعدتهم.",
+    "الترغيب في فعل السنن التي تركت وهجرت.",
+    "الحض على أن يكون المسلم قدوة صالحة في الخير والبر والإحسان، والتحذير من أن يكون قدوة سيئة في الباطل والمنكر.",
+    "من سعى إلى خير كان له مثل أجر فاعله، ومن سعى في شر كان عليه مثل إثم مرتكبه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3506",
+   "sentences": [
+    "د نبي صلی الله علیه وسلم شفقت او پر فقیرانو او اړمنو د هغه درد.",
+    "د شتمنو او هوسا خلکو له مسؤلیتونو څخه دا دي چې د اړتیا لرونکو پوښتنه وکړي او له هغوی څخه د زیان لرې کولو ته بېړه وکړي.",
+    "پر صدقه ورکولو او لګښت ټینګار که څه هم په لږ شي وي؛",
+    "ځکه ډېر له لږ څخه جوړېږي.",
+    "د نبي صلی الله علیه وسلم ښه لارښوونه او په مسلمانانو کې د ورورګلوۍ او مینې د تړونونو په ټینګولو کې د هغه حکمت، او د همکارۍ اړتیا ته پاملرنه را اړول.",
+    "د الله تعالی او د آخرت پر ورځ د ایمان اغېز د مسلمان په چلند او د خیر کار ته په بېړه کې.",
+    "د رسول صلی الله علیه وسلم لارښوونې ته د مسلمانانو چټک ځواب، او د نېکو کارونو په کولو کې د هغوی سیالي.",
+    "د فقیرانو په خوښۍ د نبي صلی الله علیه وسلم خوښي، او هغوی ته د ګټې رسولو او مرستې لپاره د هغه هڅه.",
+    "د هغو سنتونو پر کولو هڅول چې پرېښودل شوي او هېر شوي دي.",
+    "پر دې ټینګار چې مسلمان په خیر، نېکۍ او احسان کې ښه بېلګه وي، او له دې څخه خبرداری چې په باطل او منکر کې بده بېلګه وي.",
+    "څوک چې د خیر لپاره هڅه وکړي هغه ته د کوونکي د ثواب په شان ثواب دی، او څوک چې په شر کې هڅه وکړي پر هغه د کوونکي د ګناه په شان ګناه ده."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": [
+    "د نبي صلی الله علیه وسلم شفقت او پر فقیرانو او اړمنو د هغه درد.",
+    "د شتمنو او هوسا خلکو له مسؤلیتونو څخه دا دي چې د اړتیا لرونکو پوښتنه وکړي او له هغوی څخه د زیان لرې کولو ته بېړه وکړي.",
+    "پر صدقه ورکولو او لګښت ټینګار که څه هم په لږ شي وي؛ ځکه ډېر له لږ څخه جوړېږي.",
+    "د نبي صلی الله علیه وسلم ښه لارښوونه او په مسلمانانو کې د ورورګلوۍ او مینې د تړونونو په ټینګولو کې د هغه حکمت، او د همکارۍ اړتیا ته پاملرنه را اړول.",
+    "د الله تعالی او د آخرت پر ورځ د ایمان اغېز د مسلمان په چلند او د خیر کار ته په بېړه کې.",
+    "د رسول صلی الله علیه وسلم لارښوونې ته د مسلمانانو چټک ځواب، او د نېکو کارونو په کولو کې د هغوی سیالي.",
+    "د فقیرانو په خوښۍ د نبي صلی الله علیه وسلم خوښي، او هغوی ته د ګټې رسولو او مرستې لپاره د هغه هڅه.",
+    "د هغو سنتونو پر کولو هڅول چې پرېښودل شوي او هېر شوي دي.",
+    "پر دې ټینګار چې مسلمان په خیر، نېکۍ او احسان کې ښه بېلګه وي، او له دې څخه خبرداری چې په باطل او منکر کې بده بېلګه وي.",
+    "څوک چې د خیر لپاره هڅه وکړي هغه ته د کوونکي د ثواب په شان ثواب دی، او څوک چې په شر کې هڅه وکړي پر هغه د کوونکي د ګناه په شان ګناه ده."
+   ],
+   "backSentences": [
+    "The compassion of the Prophet, peace and blessings of Allah be upon him, and his pain for the poor and the needy.",
+    "Among the duties of the people of wealth and ease is to look after those in need and hasten to remove harm from them.",
+    "Urging charity and spending even with a little thing;",
+    "for much comes from little.",
+    "The good guidance of the Prophet, peace and blessings of Allah be upon him, and his wisdom in strengthening the bonds of brotherhood and love among the Muslims, and drawing attention to the necessity of cooperation.",
+    "The effect of faith in Allah the Exalted and the Last Day on the conduct of the Muslim and hastening to do good.",
+    "The quick response of the Muslims to the guidance of the Messenger, peace and blessings of Allah be upon him, and their competing to do good deeds.",
+    "The joy of the Prophet, peace and blessings of Allah be upon him, at the joy of the poor, and his striving to bring them benefit and help them.",
+    "Encouragement to do the Sunnahs that have been left and abandoned.",
+    "Urging that the Muslim be a good example in good, righteousness and kindness, and warning against being a bad example in falsehood and evil.",
+    "Whoever strives toward good has the like of the reward of its doer, and whoever strives in evil bears the like of the sin of its perpetrator."
+   ],
+   "backTranslation": "The compassion of the Prophet, peace and blessings of Allah be upon him, and his pain for the poor and the needy. Among the duties of the people of wealth and ease is to look after those in need and hasten to remove harm from them. Urging charity and spending even with a little thing; for much comes from little. The good guidance of the Prophet, peace and blessings of Allah be upon him, and his wisdom in strengthening the bonds of brotherhood and love among the Muslims, and drawing attention to the necessity of cooperation. The effect of faith in Allah the Exalted and the Last Day on the conduct of the Muslim and hastening to do good. The quick response of the Muslims to the guidance of the Messenger, peace and blessings of Allah be upon him, and their competing to do good deeds. The joy of the Prophet, peace and blessings of Allah be upon him, at the joy of the poor, and his striving to bring them benefit and help them. Encouragement to do the Sunnahs that have been left and abandoned. Urging that the Muslim be a good example in good, righteousness and kindness, and warning against being a bad example in falsehood and evil. Whoever strives toward good has the like of the reward of its doer, and whoever strives in evil bears the like of the sin of its perpetrator.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.muslim",
+    "s.nabi",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3535:sharh",
+   "hadith": "3535",
+   "field": "sharh",
+   "ar": "يحذر النبي صلى الله عليه وسلم من التهاون بأمر الوضوء والتقصير فيه، ويحث على الاعتناء بإتمامه، ولما كان مؤخر القدم -غالبًا- لا يصل إليه ماء الوضوء، فيكون الخلل في الطهارة والصلاة منه، أخبر أن العذاب منصب عليه وعلى صاحبه المتهاون في طهارته الشرعية.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3535",
+   "sentences": [
+    "نبي صلی الله علیه وسلم د اودس په چاره کې له سستۍ او په هغه کې له کمښت څخه خبرداری ورکوي، او د هغه په بشپړولو کې پاملرنې ته هڅوي، او ځکه چې د پښې شاتنۍ برخې ته اکثره د اودس اوبه نه رسېږي، نو په طهارت او لمانځه کې نیمګړتیا له هغې څخه راځي، خبر یې ورکړ چې عذاب پر هغې او پر هغه خاوند یې راځي چې په خپل شرعي طهارت کې سستي کوي."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي صلی الله علیه وسلم د اودس په چاره کې له سستۍ او په هغه کې له کمښت څخه خبرداری ورکوي، او د هغه په بشپړولو کې پاملرنې ته هڅوي، او ځکه چې د پښې شاتنۍ برخې ته اکثره د اودس اوبه نه رسېږي، نو په طهارت او لمانځه کې نیمګړتیا له هغې څخه راځي، خبر یې ورکړ چې عذاب پر هغې او پر هغه خاوند یې راځي چې په خپل شرعي طهارت کې سستي کوي.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, warns against neglecting the matter of ablution and falling short in it, and urges care in completing it; and since the back of the foot is often not reached by the water of ablution, so that the defect in purification and prayer comes from it, he told that the punishment falls on it and on its owner who neglects his lawful purification."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, warns against neglecting the matter of ablution and falling short in it, and urges care in completing it; and since the back of the foot is often not reached by the water of ablution, so that the defect in purification and prayer comes from it, he told that the punishment falls on it and on its owner who neglects his lawful purification.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3535:benefits",
+   "hadith": "3535",
+   "field": "benefits",
+   "ar": [
+    "الواجب في الرجلين الغسل في الوضوء، وهو ما تضافرت عليه الأدلة الصحيحة، وإجماع الأمة، خلافا لشذوذ الشيعة الذين خالفوا به الأحاديث الثابتة والإجماع والقياس المستقيم.",
+    "وجوب الاعتناء بأعضاء الوضوء، وعدم الإخلال بشيء منها، وقد نص الحديث على القدمين وبقية الأعضاء مقيسة عليهما، مع وجود نصوص لها.",
+    "الوعيد الشديد للمخل بوضوئه.",
+    "وجوب استيعاب أعضاء الوضوء بالتطهير.",
+    "التقصير في شيء من أعضاء الطهارة يعتبر كبيرة من كبائر الذنوب.",
+    "وجوب غسل الرجلين إذا كانتا مكشوفتين.",
+    "إثبات الجزاء على الأعمال، وأن الجزاء من جنس العمل.",
+    "العقب محل للتطهير في الوضوء، فيبطل قول من يكتفي بغسل بعض القدم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3535",
+   "sentences": [
+    "په اودس کې پر پښو واجب مینځل دي، او په دې صحیح دلیلونه او د امت اجماع سره یو شوي، د شیعه وو د شذوذ پر خلاف چې په دې یې ثابت حدیثونه، اجماع او سم قیاس مخالفت کړي.",
+    "د اودس د غړو پاملرنه او له هغو څخه د هېڅ شي نه پرېښودل واجب دي، او حدیث پر پښو تصریح کړې او نور غړي پرې قیاس کېږي، سره له دې چې د هغو لپاره نصوص هم شته.",
+    "د هغه چا لپاره سخت وعید چې په خپل اودس کې کمښت کوي.",
+    "د اودس د غړو په پاکولو سره د ټولو پوښلو واجبوالی.",
+    "د طهارت په یوه غړي کې هم کمښت له لویو ګناهونو څخه یوه لویه ګناه ګڼل کېږي.",
+    "د پښو مینځل واجب دي کله چې ښکاره وي.",
+    "پر عملونو د بدلې اثبات، او دا چې بدله د عمل له جنس څخه ده.",
+    "پونده په اودس کې د پاکولو ځای دی، نو د هغه چا خبره باطلېږي چې د پښې په یوې برخې مینځلو بسنه کوي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "په اودس کې پر پښو واجب مینځل دي، او په دې صحیح دلیلونه او د امت اجماع سره یو شوي، د شیعه وو د شذوذ پر خلاف چې په دې یې ثابت حدیثونه، اجماع او سم قیاس مخالفت کړي.",
+    "د اودس د غړو پاملرنه او له هغو څخه د هېڅ شي نه پرېښودل واجب دي، او حدیث پر پښو تصریح کړې او نور غړي پرې قیاس کېږي، سره له دې چې د هغو لپاره نصوص هم شته.",
+    "د هغه چا لپاره سخت وعید چې په خپل اودس کې کمښت کوي.",
+    "د اودس د غړو په پاکولو سره د ټولو پوښلو واجبوالی.",
+    "د طهارت په یوه غړي کې هم کمښت له لویو ګناهونو څخه یوه لویه ګناه ګڼل کېږي.",
+    "د پښو مینځل واجب دي کله چې ښکاره وي.",
+    "پر عملونو د بدلې اثبات، او دا چې بدله د عمل له جنس څخه ده.",
+    "پونده په اودس کې د پاکولو ځای دی، نو د هغه چا خبره باطلېږي چې د پښې په یوې برخې مینځلو بسنه کوي."
+   ],
+   "backSentences": [
+    "What is obligatory for the feet in ablution is washing, which is what the sound proofs and the consensus of the ummah agree on, contrary to the deviation of the Shia, who thereby opposed the established hadiths, the consensus and sound analogy.",
+    "The obligation of taking care of the limbs of ablution and not neglecting any of them; the hadith states the feet, and the rest of the limbs are measured on them, alongside the texts there are for them.",
+    "The severe threat for one who neglects his ablution.",
+    "The obligation of covering the limbs of ablution fully with purification.",
+    "Falling short in any of the limbs of purification is counted a major sin among the major sins.",
+    "The obligation of washing the feet when they are uncovered.",
+    "Affirming recompense for deeds, and that the recompense is of the kind of the deed.",
+    "The heel is a place to be purified in ablution, so the view of one who is content with washing part of the foot is void."
+   ],
+   "backTranslation": "What is obligatory for the feet in ablution is washing, which is what the sound proofs and the consensus of the ummah agree on, contrary to the deviation of the Shia, who thereby opposed the established hadiths, the consensus and sound analogy. The obligation of taking care of the limbs of ablution and not neglecting any of them; the hadith states the feet, and the rest of the limbs are measured on them, alongside the texts there are for them. The severe threat for one who neglects his ablution. The obligation of covering the limbs of ablution fully with purification. Falling short in any of the limbs of purification is counted a major sin among the major sins. The obligation of washing the feet when they are uncovered. Affirming recompense for deeds, and that the recompense is of the kind of the deed. The heel is a place to be purified in ablution, so the view of one who is content with washing part of the foot is void.",
+   "glossaryTerms": [
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
