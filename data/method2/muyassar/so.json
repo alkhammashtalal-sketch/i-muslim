@@ -11624,6 +11624,445 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:27",
+   "ar": "والله يريد أن يتوب عليكم، ويتجاوز عن خطاياكم، ويريد الذين ينقادون لشهواتهم وملذاتهم أن تنحرفوا عن الدين انحرافًا كبيرًا.",
+   "sentences": [
+    "“Alle Wuxuu rabaa inuu idinka tawbad aqbalo” [An-Nisaa 4:27, tarjumaadda macnaha ee Yacob], oo uu iska dhaafo khaladaadkiinna; kuwa u hoggaansama shahwadooda iyo raaxadooda waxay doonayaan inaad diinta ka leexataan leexasho weyn."
+   ],
+   "text": "“Alle Wuxuu rabaa inuu idinka tawbad aqbalo” [An-Nisaa 4:27, tarjumaadda macnaha ee Yacob], oo uu iska dhaafo khaladaadkiinna; kuwa u hoggaansama shahwadooda iyo raaxadooda waxay doonayaan inaad diinta ka leexataan leexasho weyn.",
+   "backSentences": [
+    "\"Allah desires that He accept repentance from you\" [4:27, translation of the meanings by Yacob], and that He pass over your faults; and those who give themselves up to their desires and pleasures want you to turn away from the religion with a great turning."
+   ],
+   "backTranslation": "\"Allah desires that He accept repentance from you\" [4:27, translation of the meanings by Yacob], and that He pass over your faults; and those who give themselves up to their desires and pleasures want you to turn away from the religion with a great turning.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:27",
+     "sura": 4,
+     "aya": 27,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle Wuxuu rabaa inuu idinka tawbad aqbalo",
+     "ar": "وَاللَّهُ يُرِيدُ أَن يَتُوبَ عَلَيْكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:28",
+   "ar": "يريد الله تعالى بما شرعه لكم التيسير، وعدم التشديد عليكم؛ لأنكم خلقتم ضعفاء.",
+   "sentences": [
+    "Alle Sarreeyaha ah wuxuu ku doonayaa waxa uu idiin sharciyeeyey fududayn, iyo inaan laydinku adkeyn;",
+    "maxaa yeelay waxaa laydin abuuray idinkoo daciif ah."
+   ],
+   "text": "Alle Sarreeyaha ah wuxuu ku doonayaa waxa uu idiin sharciyeeyey fududayn, iyo inaan laydinku adkeyn; maxaa yeelay waxaa laydin abuuray idinkoo daciif ah.",
+   "backSentences": [
+    "Allah the Exalted wants, by what He has legislated for you, ease, and not being hard on you;",
+    "because you were created weak."
+   ],
+   "backTranslation": "Allah the Exalted wants, by what He has legislated for you, ease, and not being hard on you; because you were created weak.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:30",
+   "ar": "ومن يرتكب ما نهى الله عنه من أخذ المال الحرام كالسرقة والغصب والغش معتديًا متجاوزًا حد الشرع، فسوف يدخله الله نارًا يقاسي حرَّها، وكان ذلك على الله يسيرًا.",
+   "sentences": [
+    "Qofkii gala waxa Alle reebay oo ah qaadashada maalka xaaraanta ah, sida xatooyada, boobka iyo khiyaanada, isagoo xadgudbaya oo dhaafaya xadka sharciga, Alle wuxuu gelin doonaa “Naar, arrinkaana Alle wuu u fudud yahay” [An-Nisaa 4:30, tarjumaadda macnaha ee Yacob] – naar uu dhibaato kala kulmo kulaylkeeda –."
+   ],
+   "text": "Qofkii gala waxa Alle reebay oo ah qaadashada maalka xaaraanta ah, sida xatooyada, boobka iyo khiyaanada, isagoo xadgudbaya oo dhaafaya xadka sharciga, Alle wuxuu gelin doonaa “Naar, arrinkaana Alle wuu u fudud yahay” [An-Nisaa 4:30, tarjumaadda macnaha ee Yacob] – naar uu dhibaato kala kulmo kulaylkeeda –.",
+   "backSentences": [
+    "Whoever commits what Allah has forbidden of taking unlawful wealth, such as theft, robbery and cheating, transgressing and going beyond the limit of the law, Allah will admit him into \"a Fire, and that matter is light for Allah\" [4:30, translation of the meanings by Yacob] – a fire whose heat he meets hardship from –."
+   ],
+   "backTranslation": "Whoever commits what Allah has forbidden of taking unlawful wealth, such as theft, robbery and cheating, transgressing and going beyond the limit of the law, Allah will admit him into \"a Fire, and that matter is light for Allah\" [4:30, translation of the meanings by Yacob] – a fire whose heat he meets hardship from –.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:30",
+     "sura": 4,
+     "aya": 30,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Naar, arrinkaana Alle wuu u fudud yahay",
+     "ar": "نَارًا ۚ وَكَانَ ذَٰلِكَ عَلَى اللَّهِ يَسِيرًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:31",
+   "ar": "إن تبتعدوا -أيها المؤمنون- عن كبائر الذنوب كالإشراك بالله وعقوق الوالدين وقَتْلِ النفس بغير الحق وغير ذلك، نكفِّر عنكم ما دونها من الصغائر، وندخلكم مدخلا كريمًا، وهو الجنَّة.",
+   "sentences": [
+    "Haddii aad iska ilaalisaan – mu’miniintow – denbiyada waaweyn, sida in Alle wax lala wadaajiyo, caasinimada waalidka, iyo dilka naf xaq la’aan iyo kuwa kale, waxaan idinka tirtiri doonnaa denbiyada ka hooseeya oo ah kuwa yar yar, “waxaana idin gelin meel gelitaan sharaf leh” [An-Nisaa 4:31, tarjumaadda macnaha ee Yacob], waana Jannada."
+   ],
+   "text": "Haddii aad iska ilaalisaan – mu’miniintow – denbiyada waaweyn, sida in Alle wax lala wadaajiyo, caasinimada waalidka, iyo dilka naf xaq la’aan iyo kuwa kale, waxaan idinka tirtiri doonnaa denbiyada ka hooseeya oo ah kuwa yar yar, “waxaana idin gelin meel gelitaan sharaf leh” [An-Nisaa 4:31, tarjumaadda macnaha ee Yacob], waana Jannada.",
+   "backSentences": [
+    "If you keep away – O believers – from the major sins, such as associating partners with Allah, disobedience to parents, and killing a soul without right, and others, We will wipe away from you the sins below them, the small ones, \"and We will admit you into a place of entry that has honour\" [4:31, translation of the meanings by Yacob], and it is Paradise."
+   ],
+   "backTranslation": "If you keep away – O believers – from the major sins, such as associating partners with Allah, disobedience to parents, and killing a soul without right, and others, We will wipe away from you the sins below them, the small ones, \"and We will admit you into a place of entry that has honour\" [4:31, translation of the meanings by Yacob], and it is Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:31",
+     "sura": 4,
+     "aya": 31,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "waxaana idin gelin meel gelitaan sharaf leh",
+     "ar": "وَنُدْخِلْكُم مُّدْخَلًا كَرِيمًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:32",
+   "ar": "ولا تتمنوا ما فضَّل الله به بعضكم على بعض، في المواهب والأرزاق وغير ذلك، فقد جعل الله للرجال نصيبًا مقدَّرًا من الجزاء بحسب عملهم، وجعل للنساء نصيبًا مما عملن، واسألوا الله الكريم الوهاب يُعْطِكم من فضله بدلا من التمني. إن الله كان بكل شيء عليمًا، وهو أعلم بما يصلح عباده فيما قسمه لهم من خير.",
+   "sentences": [
+    "“Ha u hanqal taagina wuxuu Alle dheereysiiyey qaarkiinba qaarka kale” [An-Nisaa 4:32, tarjumaadda macnaha ee Yacob] – xagga hibooyinka, arzaaqda iyo wixii kale –; Alle wuxuu u yeelay ragga saami la qadarey oo abaal-gud ah oo ku eg camalkooda, “haweenkuna waxay leeyihiin saamiga waxay shaqeystaan” [An-Nisaa 4:32, tarjumaadda macnaha ee Yacob]; weydiistana Alle, Deeqsiga, Kan Deeq Bixinta Badan, inuu idinka siiyo deeqdiisa, halkii aad hanqal taagi lahaydeen.",
+    "“Hubaal, Alle wax walba wuu Ogsoon yahay” [An-Nisaa 4:32, tarjumaadda macnaha ee Yacob], wuxuuna ugu og yahay waxa toosiya addoomihiisa ee ku saabsan khayrka uu u qaybiyey."
+   ],
+   "text": "“Ha u hanqal taagina wuxuu Alle dheereysiiyey qaarkiinba qaarka kale” [An-Nisaa 4:32, tarjumaadda macnaha ee Yacob] – xagga hibooyinka, arzaaqda iyo wixii kale –; Alle wuxuu u yeelay ragga saami la qadarey oo abaal-gud ah oo ku eg camalkooda, “haweenkuna waxay leeyihiin saamiga waxay shaqeystaan” [An-Nisaa 4:32, tarjumaadda macnaha ee Yacob]; weydiistana Alle, Deeqsiga, Kan Deeq Bixinta Badan, inuu idinka siiyo deeqdiisa, halkii aad hanqal taagi lahaydeen. “Hubaal, Alle wax walba wuu Ogsoon yahay” [An-Nisaa 4:32, tarjumaadda macnaha ee Yacob], wuxuuna ugu og yahay waxa toosiya addoomihiisa ee ku saabsan khayrka uu u qaybiyey.",
+   "backSentences": [
+    "\"Do not crane your necks at what Allah raised some of you above the others in\" [4:32, translation of the meanings by Yacob] – in gifts, provisions and other things –; Allah has made for men a decreed share of reward according to their deeds, \"and women have the portion of that which they work for\" [4:32, translation of the meanings by Yacob]; and ask Allah, the Generous, the Great Bestower, to give you of His bounty, instead of craning your necks.",
+    "\"Truly, Allah is Knowing of everything\" [4:32, translation of the meanings by Yacob], and He knows best what sets right His servants in the good He has apportioned to them."
+   ],
+   "backTranslation": "\"Do not crane your necks at what Allah raised some of you above the others in\" [4:32, translation of the meanings by Yacob] – in gifts, provisions and other things –; Allah has made for men a decreed share of reward according to their deeds, \"and women have the portion of that which they work for\" [4:32, translation of the meanings by Yacob]; and ask Allah, the Generous, the Great Bestower, to give you of His bounty, instead of craning your necks. \"Truly, Allah is Knowing of everything\" [4:32, translation of the meanings by Yacob], and He knows best what sets right His servants in the good He has apportioned to them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:32",
+     "sura": 4,
+     "aya": 32,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ha u hanqal taagina wuxuu Alle dheereysiiyey qaarkiinba qaarka kale",
+     "ar": "وَلَا تَتَمَنَّوْا مَا فَضَّلَ اللَّهُ بِهِ بَعْضَكُمْ عَلَىٰ بَعْضٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:32",
+     "sura": 4,
+     "aya": 32,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "haweenkuna waxay leeyihiin saamiga waxay shaqeystaan",
+     "ar": "وَلِلنِّسَاءِ نَصِيبٌ مِّمَّا اكْتَسَبْنَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:32",
+     "sura": 4,
+     "aya": 32,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Hubaal, Alle wax walba wuu Ogsoon yahay",
+     "ar": "إِنَّ اللَّهَ كَانَ بِكُلِّ شَيْءٍ عَلِيمًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:33",
+   "ar": "ولكل واحد منكم جعلنا ورثة يرثون مما ترك الوالدان والأقربون، والذين تحالفتم معهم بالأيمان المؤكدة على النصرة وإعطائهم شيئًا من الميراث فأعطوهم ما قُدِّر لهم. والميراث بالتحالف كان في أول الإسلام، ثم رُفع حكمه بنزول آيات المواريث. إن الله كان مُطَّلِعًا على كل شيء من أعمالكم، وسيجازيكم على ذلك.",
+   "sentences": [
+    "“Mid walbaa Waxaan u yeelnay dhaxlayaal (dhaxla) waxa (hanti ah) ay waalidka iyo qaraabada dhow ka tagaan” [An-Nisaa 4:33, tarjumaadda macnaha ee Yacob]; kuwa aad la gasheen heshiis dhaar lagu adkeeyey oo ah inaad is-gargaartaan oo aad dhaxalka wax ka siisaan, siiya wixii loo qadarey.",
+    "Dhaxalka heshiiska ku dhisan wuxuu jiray bilowgii Islaamka, kadibna xukunkiisa waa la qaaday markii ay soo degeen aayadaha dhaxalka.",
+    "“Hubaal, Alle wax kasta waa u marag shaahid ah oo wuu u jeedaa” [An-Nisaa 4:33, tarjumaadda macnaha ee Yacob] – wuu la socdaa wax kasta oo camalladiinna ka mid ah –, wuuna idinka abaal-marin doonaa taas."
+   ],
+   "text": "“Mid walbaa Waxaan u yeelnay dhaxlayaal (dhaxla) waxa (hanti ah) ay waalidka iyo qaraabada dhow ka tagaan” [An-Nisaa 4:33, tarjumaadda macnaha ee Yacob]; kuwa aad la gasheen heshiis dhaar lagu adkeeyey oo ah inaad is-gargaartaan oo aad dhaxalka wax ka siisaan, siiya wixii loo qadarey. Dhaxalka heshiiska ku dhisan wuxuu jiray bilowgii Islaamka, kadibna xukunkiisa waa la qaaday markii ay soo degeen aayadaha dhaxalka. “Hubaal, Alle wax kasta waa u marag shaahid ah oo wuu u jeedaa” [An-Nisaa 4:33, tarjumaadda macnaha ee Yacob] – wuu la socdaa wax kasta oo camalladiinna ka mid ah –, wuuna idinka abaal-marin doonaa taas.",
+   "backSentences": [
+    "\"For each one We made inheritors (who inherit) what (wealth) the parents and close relatives leave\" [4:33, translation of the meanings by Yacob]; those with whom you made a pact by firm oaths to help one another and give them something of the inheritance, give them what was decreed for them.",
+    "Inheritance by pact was at the beginning of Islam, then its ruling was lifted when the verses of inheritance came down.",
+    "\"Truly, Allah is a present witness over every thing and He watches it\" [4:33, translation of the meanings by Yacob] – He is aware of every thing of your deeds –, and He will repay you for that."
+   ],
+   "backTranslation": "\"For each one We made inheritors (who inherit) what (wealth) the parents and close relatives leave\" [4:33, translation of the meanings by Yacob]; those with whom you made a pact by firm oaths to help one another and give them something of the inheritance, give them what was decreed for them. Inheritance by pact was at the beginning of Islam, then its ruling was lifted when the verses of inheritance came down. \"Truly, Allah is a present witness over every thing and He watches it\" [4:33, translation of the meanings by Yacob] – He is aware of every thing of your deeds –, and He will repay you for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:33",
+     "sura": 4,
+     "aya": 33,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Mid walbaa Waxaan u yeelnay dhaxlayaal (dhaxla) waxa (hanti ah) ay waalidka iyo qaraabada dhow ka tagaan",
+     "ar": "وَلِكُلٍّ جَعَلْنَا مَوَالِيَ مِمَّا تَرَكَ الْوَالِدَانِ وَالْأَقْرَبُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:33",
+     "sura": 4,
+     "aya": 33,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Hubaal, Alle wax kasta waa u marag shaahid ah oo wuu u jeedaa",
+     "ar": "إِنَّ اللَّهَ كَانَ عَلَىٰ كُلِّ شَيْءٍ شَهِيدًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:35",
+   "ar": "وإن علمتم -يا أولياء الزوجين- شقاقًا بينهما يؤدي إلى الفراق، فأرسلوا إليهما حكمًا عدلا من أهل الزوج، وحكمًا عدلا من أهل الزوجة؛ لينظرا ويحكما بما فيه المصلحة لهما، وبسبب رغبة الحكمين في الإصلاح، واستعمالهما الأسلوب الطيب يوفق الله بين الزوجين. إن الله تعالى عليم، لا يخفى عليه شيء من أمر عباده، خبير بما تنطوي عليه نفوسهم.",
+   "sentences": [
+    "Haddaad ogaataan – waliyayaasha labada isqabta – kala go’ dhex mara labadooda oo u horseedaya kala tag, u dira labadooda garsoore cadaalad ah oo ka tirsan ehelka ninka, iyo garsoore cadaalad ah oo ka tirsan ehelka haweeneyda;",
+    "si ay u eegaan oo ugu xukumaan waxa maslaxadda labadooda ku jirto; sababta rabitaanka labada garsoore ee heshiisiinta, iyo isticmaalkooda qaab wanaagsan, “Alle wuu is waafajin” [An-Nisaa 4:35, tarjumaadda macnaha ee Yacob] – labada isqabta –.",
+    "Hubaal Alle – Kan Sarreeya – waa Ogsoone, waxba kagama qarsoona arrimaha addoomihiisa, waana Xog Ogaal waxa naftoodu ku duuban tahay."
+   ],
+   "text": "Haddaad ogaataan – waliyayaasha labada isqabta – kala go’ dhex mara labadooda oo u horseedaya kala tag, u dira labadooda garsoore cadaalad ah oo ka tirsan ehelka ninka, iyo garsoore cadaalad ah oo ka tirsan ehelka haweeneyda; si ay u eegaan oo ugu xukumaan waxa maslaxadda labadooda ku jirto; sababta rabitaanka labada garsoore ee heshiisiinta, iyo isticmaalkooda qaab wanaagsan, “Alle wuu is waafajin” [An-Nisaa 4:35, tarjumaadda macnaha ee Yacob] – labada isqabta –. Hubaal Alle – Kan Sarreeya – waa Ogsoone, waxba kagama qarsoona arrimaha addoomihiisa, waana Xog Ogaal waxa naftoodu ku duuban tahay.",
+   "backSentences": [
+    "If you know – O guardians of the spouses – of a rift between the two that leads to separation, send to them a just arbiter from the husband's family and a just arbiter from the wife's family;",
+    "so that they look and judge by what holds the good of the two; and because of the arbiters' wish for reconciliation, and their use of a good manner, \"Allah will bring agreement\" [4:35, translation of the meanings by Yacob] – between the spouses –.",
+    "Truly Allah – the Exalted – is All-Knowing, nothing of the affairs of His servants is hidden from Him, and All-Aware of what their souls hold within."
+   ],
+   "backTranslation": "If you know – O guardians of the spouses – of a rift between the two that leads to separation, send to them a just arbiter from the husband's family and a just arbiter from the wife's family; so that they look and judge by what holds the good of the two; and because of the arbiters' wish for reconciliation, and their use of a good manner, \"Allah will bring agreement\" [4:35, translation of the meanings by Yacob] – between the spouses –. Truly Allah – the Exalted – is All-Knowing, nothing of the affairs of His servants is hidden from Him, and All-Aware of what their souls hold within.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:35",
+     "sura": 4,
+     "aya": 35,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle wuu is waafajin",
+     "ar": "يُوَفِّقِ اللَّهُ بَيْنَهُمَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:38",
+   "ar": "وأعتدنا هذا العذاب كذلك للذين ينفقون أموالهم رياءً وسمعةً، ولا يصدقون بالله اعتقادًا وعملا ولا بيوم القيامة. وهذه الأعمال السيئة مما يدعو إليها الشيطان. ومن يكن الشيطان له ملازمًا فبئس الملازم والقرين.",
+   "sentences": [
+    "Waxaan kale oo cadaabkan u diyaarinnay “kuwa u bixiya maalkooda (sadaqo ay ugala jeedaan) istuska dadka” [An-Nisaa 4:38, tarjumaadda macnaha ee Yacob] iyo in lagu sheego, oo aan rumaysnayn Alle – rumayn iyo camal ahaan –, iyo Maalinta Qiyaamaha.",
+    "Camalladan xun waxay ka mid yihiin waxa Shaydaanku ugu yeero.",
+    "“qofkii uu Sheydaan ku xiriiro; muxuu xiriir xun yeeshay” [An-Nisaa 4:38, tarjumaadda macnaha ee Yacob] – Shaydaanka ku dheggan waa saaxiib iyo weheliye xun –."
+   ],
+   "text": "Waxaan kale oo cadaabkan u diyaarinnay “kuwa u bixiya maalkooda (sadaqo ay ugala jeedaan) istuska dadka” [An-Nisaa 4:38, tarjumaadda macnaha ee Yacob] iyo in lagu sheego, oo aan rumaysnayn Alle – rumayn iyo camal ahaan –, iyo Maalinta Qiyaamaha. Camalladan xun waxay ka mid yihiin waxa Shaydaanku ugu yeero. “qofkii uu Sheydaan ku xiriiro; muxuu xiriir xun yeeshay” [An-Nisaa 4:38, tarjumaadda macnaha ee Yacob] – Shaydaanka ku dheggan waa saaxiib iyo weheliye xun –.",
+   "backSentences": [
+    "And We have also prepared this punishment for \"those who give out their wealth (as charity by which they aim at) showing off to people\" [4:38, translation of the meanings by Yacob] and to be talked of, and who do not believe in Allah – in belief and in deed – nor in the Day of Resurrection.",
+    "These evil deeds are among what Satan calls to.",
+    "\"whoever Satan attaches himself to; what an evil attachment he has made\" [4:38, translation of the meanings by Yacob] – the Satan who clings to him is an evil companion and associate –."
+   ],
+   "backTranslation": "And We have also prepared this punishment for \"those who give out their wealth (as charity by which they aim at) showing off to people\" [4:38, translation of the meanings by Yacob] and to be talked of, and who do not believe in Allah – in belief and in deed – nor in the Day of Resurrection. These evil deeds are among what Satan calls to. \"whoever Satan attaches himself to; what an evil attachment he has made\" [4:38, translation of the meanings by Yacob] – the Satan who clings to him is an evil companion and associate –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.shaytan"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:38",
+     "sura": 4,
+     "aya": 38,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuwa u bixiya maalkooda (sadaqo ay ugala jeedaan) istuska dadka",
+     "ar": "وَالَّذِينَ يُنفِقُونَ أَمْوَالَهُمْ رِئَاءَ النَّاسِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:38",
+     "sura": 4,
+     "aya": 38,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "qofkii uu Sheydaan ku xiriiro; muxuu xiriir xun yeeshay",
+     "ar": "وَمَن يَكُنِ الشَّيْطَانُ لَهُ قَرِينًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:39",
+   "ar": "وأيُّ ضرر يلحقهم لو صدَّقوا بالله واليوم الآخر اعتقادًا وعملا وأنفقوا مما أعطاهم الله باحتساب وإخلاص، والله تعالى عليم بهم وبما يعملون، وسيحاسبهم على ذلك.",
+   "sentences": [
+    "Maxaa dhib ah oo soo gaari lahaa “hadday rumeeyaan Alle iyo Maalinta Aakhiro” [An-Nisaa 4:39, tarjumaadda macnaha ee Yacob] – rumayn iyo camal ahaan –, oo ay wax ka bixiyaan waxa Alle siiyey iyagoo ajar ka filanaya oo ikhlaas leh? Alle – Kan Sarreeya – waa u Ogsoone iyaga iyo waxa ay falaan, wuuna kula xisaabtami doonaa taas."
+   ],
+   "text": "Maxaa dhib ah oo soo gaari lahaa “hadday rumeeyaan Alle iyo Maalinta Aakhiro” [An-Nisaa 4:39, tarjumaadda macnaha ee Yacob] – rumayn iyo camal ahaan –, oo ay wax ka bixiyaan waxa Alle siiyey iyagoo ajar ka filanaya oo ikhlaas leh? Alle – Kan Sarreeya – waa u Ogsoone iyaga iyo waxa ay falaan, wuuna kula xisaabtami doonaa taas.",
+   "backSentences": [
+    "What harm would reach them \"should they have faith in Allah as well as the Day of the Hereafter\" [4:39, translation of the meanings by Yacob] – in belief and in deed –, and spend of what Allah gave them, hoping for the reward and sincere? Allah – the Exalted – is Knowing of them and of what they do, and He will call them to account for that."
+   ],
+   "backTranslation": "What harm would reach them \"should they have faith in Allah as well as the Day of the Hereafter\" [4:39, translation of the meanings by Yacob] – in belief and in deed –, and spend of what Allah gave them, hoping for the reward and sincere? Allah – the Exalted – is Knowing of them and of what they do, and He will call them to account for that.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:39",
+     "sura": 4,
+     "aya": 39,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "hadday rumeeyaan Alle iyo Maalinta Aakhiro",
+     "ar": "لَوْ آمَنُوا بِاللَّهِ وَالْيَوْمِ الْآخِرِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:40",
+   "ar": "إن الله تعالى لا ينقص أحدًا من جزاء عمله مقدار ذرة، وإن تكن زنة الذرة حسنة فإنه سبحانه يزيدها ويكثرها لصاحبها، ويتفضل عليه بالمزيد، فيعطيه من عنده ثوابًا كبيرًا هو الجنة.",
+   "sentences": [
+    "“Hubaal, Alle ma dulmiyo 'dadka' wax saxar le’egba ha ahaatee” [An-Nisaa 4:40, tarjumaadda macnaha ee Yacob] – Alle Sarreeyaha ah kama dhimo qofna abaal-gudka camalkiisa wax le’eg saxar –; haddii miisaanka saxarku uu yahay wanaag, isaga – Subxaanahu – wuu u kordhiyaa oo u badiyaa qofka lahaa, wuxuuna ku deeqaa siyaado, oo xaggiisa ka siiyaa ajar weyn, kaas oo ah Jannada."
+   ],
+   "text": "“Hubaal, Alle ma dulmiyo 'dadka' wax saxar le’egba ha ahaatee” [An-Nisaa 4:40, tarjumaadda macnaha ee Yacob] – Alle Sarreeyaha ah kama dhimo qofna abaal-gudka camalkiisa wax le’eg saxar –; haddii miisaanka saxarku uu yahay wanaag, isaga – Subxaanahu – wuu u kordhiyaa oo u badiyaa qofka lahaa, wuxuuna ku deeqaa siyaado, oo xaggiisa ka siiyaa ajar weyn, kaas oo ah Jannada.",
+   "backSentences": [
+    "\"Truly, Allah does not wrong 'people' even the weight of a speck\" [4:40, translation of the meanings by Yacob] – Allah the Exalted does not lessen anyone the reward of his deed by the measure of a speck –; and if the weight of the speck is a good deed, He – Glorified is He – increases it and multiplies it for its doer, and bestows more on him, and grants him a great reward from His own side, which is Paradise."
+   ],
+   "backTranslation": "\"Truly, Allah does not wrong 'people' even the weight of a speck\" [4:40, translation of the meanings by Yacob] – Allah the Exalted does not lessen anyone the reward of his deed by the measure of a speck –; and if the weight of the speck is a good deed, He – Glorified is He – increases it and multiplies it for its doer, and bestows more on him, and grants him a great reward from His own side, which is Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:40",
+     "sura": 4,
+     "aya": 40,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Hubaal, Alle ma dulmiyo 'dadka' wax saxar le’egba ha ahaatee",
+     "ar": "إِنَّ اللَّهَ لَا يَظْلِمُ مِثْقَالَ ذَرَّةٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:41",
+   "ar": "فكيف يكون حال الناس يوم القيامة، إذا جاء الله من كل أمة برسولها ليشهد عليها بما عملت، وجاء بك -أيها الرسول- لتكون شهيدًا على أمتك أنك بلغتهم رسالة ربِّك.",
+   "sentences": [
+    "Sidee ayuu noqon doonaa xaalka dadka Maalinta Qiyaamaha, “markaan ka keenno ummad walba markhaati” [An-Nisaa 4:41, tarjumaadda macnaha ee Yacob] – markuu Alle ka keeno ummad walba Rasuulkeeda si uu uga marag furo waxay fashay –, “oo aan ku keenno adiga (Nabiyow) si aad uga ahaato markhaati kuwan” [An-Nisaa 4:41, tarjumaadda macnaha ee Yacob] – Rasuulow –, oo aad markhaati uga noqoto ummaddaada inaad u gaarsiisay farriinta Rabbigaa?"
+   ],
+   "text": "Sidee ayuu noqon doonaa xaalka dadka Maalinta Qiyaamaha, “markaan ka keenno ummad walba markhaati” [An-Nisaa 4:41, tarjumaadda macnaha ee Yacob] – markuu Alle ka keeno ummad walba Rasuulkeeda si uu uga marag furo waxay fashay –, “oo aan ku keenno adiga (Nabiyow) si aad uga ahaato markhaati kuwan” [An-Nisaa 4:41, tarjumaadda macnaha ee Yacob] – Rasuulow –, oo aad markhaati uga noqoto ummaddaada inaad u gaarsiisay farriinta Rabbigaa?",
+   "backSentences": [
+    "How will the state of people be on the Day of Resurrection, \"at the time We bring a witness out of each nation\" [4:41, translation of the meanings by Yacob] – when Allah brings from each nation its Messenger to bear witness against it about what it did –, \"and We make you come (O Prophet) so that you become a witness over these ones\" [4:41, translation of the meanings by Yacob] – O Messenger –, and you are a witness over your nation that you conveyed to them the message of your Lord?"
+   ],
+   "backTranslation": "How will the state of people be on the Day of Resurrection, \"at the time We bring a witness out of each nation\" [4:41, translation of the meanings by Yacob] – when Allah brings from each nation its Messenger to bear witness against it about what it did –, \"and We make you come (O Prophet) so that you become a witness over these ones\" [4:41, translation of the meanings by Yacob] – O Messenger –, and you are a witness over your nation that you conveyed to them the message of your Lord?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:41",
+     "sura": 4,
+     "aya": 41,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "markaan ka keenno ummad walba markhaati",
+     "ar": "إِذَا جِئْنَا مِن كُلِّ أُمَّةٍ بِشَهِيدٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:41",
+     "sura": 4,
+     "aya": 41,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "oo aan ku keenno adiga (Nabiyow) si aad uga ahaato markhaati kuwan",
+     "ar": "وَجِئْنَا بِكَ عَلَىٰ هَٰؤُلَاءِ شَهِيدًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:42",
+   "ar": "يوم يكون ذلك، يتمنى الذين كفروا بالله تعالى وخالفوا الرسول ولم يطيعوه، لو يجعلهم الله والأرض سواء، فيصيرون ترابًا، حتى لا يبعثوا وهم لا يستطيعون أن يُخفوا عن الله شيئًا مما في أنفسهم، إذ ختم الله على أفواههم، وشَهِدَتْ عليهم جوارحهم بما كانوا يعملون.",
+   "sentences": [
+    "Maalintaas, kuwa ka gaaloobay Alle – Kan Sarreeya – oo ka hor yimid Rasuulka oo aan adeecin waxay jeclaan lahaayeen in Alle iyaga iyo dhulka isku mid ka dhigo, oo ay carro noqdaan si aan loo soo bixin; mana awoodaan inay Alle ka qariyaan waxba oo naftooda ku jira, maadaama Alle shaabadeeyey afkooda, oo ay xubnahoodu ka marag fureen waxay falayeen."
+   ],
+   "text": "Maalintaas, kuwa ka gaaloobay Alle – Kan Sarreeya – oo ka hor yimid Rasuulka oo aan adeecin waxay jeclaan lahaayeen in Alle iyaga iyo dhulka isku mid ka dhigo, oo ay carro noqdaan si aan loo soo bixin; mana awoodaan inay Alle ka qariyaan waxba oo naftooda ku jira, maadaama Alle shaabadeeyey afkooda, oo ay xubnahoodu ka marag fureen waxay falayeen.",
+   "backSentences": [
+    "On that Day, those who disbelieved in Allah – the Exalted – and opposed the Messenger and did not obey him would wish that Allah made them and the earth alike, so that they became dust, so as not to be raised; and they are unable to hide from Allah anything that is in their souls, since Allah has sealed their mouths and their limbs have testified against them about what they used to do."
+   ],
+   "backTranslation": "On that Day, those who disbelieved in Allah – the Exalted – and opposed the Messenger and did not obey him would wish that Allah made them and the earth alike, so that they became dust, so as not to be raised; and they are unable to hide from Allah anything that is in their souls, since Allah has sealed their mouths and their limbs have testified against them about what they used to do.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
