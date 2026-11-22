@@ -16672,6 +16672,596 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3853:benefits",
+   "hadith": "3853",
+   "field": "benefits",
+   "ar": [
+    "الكذب حرام من حيث الأصل، وإنما أبيح على سبيل الترخيص في هذه الأمور الثلاثة، لعظم المصلحة المترتبة على ذلك.",
+    "جواز الكذب لأجل الإصلاح بين المسلمين المتخاصمين.",
+    "جواز الكذب في حال الحرب ومخادعة العدو.",
+    "جواز إخبار الرجل زوجته بخلاف ما في قلبه تجاهها، وكذا العكس.",
+    "جواز التورية والمعاريض في الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3853",
+   "sentences": [
+    "Irọ pipa jẹ eewọ ni ipilẹ, wọn kan yọnda rẹ ni ọna iyọnda ninu awọn ọrọ mẹtẹẹta yii, nitori titobi anfaani ti o n tẹle e.",
+    "Iyọnda pipa irọ lati ṣe atunṣe laarin awọn Musulumi ti wọn n ba ara wọn ja.",
+    "Iyọnda pipa irọ ni asiko ogun ati titan ọta jẹ.",
+    "Iyọnda fun ọkọ lati sọ fun iyawo rẹ ohun ti o yatọ si ohun ti o wa ninu ọkan rẹ si i, bẹẹ naa ni idakeji rẹ.",
+    "Iyọnda lilo ọrọ olumọ meji ati ọrọ itọka ninu ọrọ sisọ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Irọ pipa jẹ eewọ ni ipilẹ, wọn kan yọnda rẹ ni ọna iyọnda ninu awọn ọrọ mẹtẹẹta yii, nitori titobi anfaani ti o n tẹle e.",
+    "Iyọnda pipa irọ lati ṣe atunṣe laarin awọn Musulumi ti wọn n ba ara wọn ja.",
+    "Iyọnda pipa irọ ni asiko ogun ati titan ọta jẹ.",
+    "Iyọnda fun ọkọ lati sọ fun iyawo rẹ ohun ti o yatọ si ohun ti o wa ninu ọkan rẹ si i, bẹẹ naa ni idakeji rẹ.",
+    "Iyọnda lilo ọrọ olumọ meji ati ọrọ itọka ninu ọrọ sisọ."
+   ],
+   "backSentences": [
+    "Lying is forbidden in principle; it was only allowed by way of concession in these three matters, because of the greatness of the benefit that follows it.",
+    "The permissibility of lying to set things right between Muslims who are quarrelling with each other.",
+    "The permissibility of lying in time of war and in deceiving the enemy.",
+    "The permissibility for a husband to tell his wife what differs from what is in his heart towards her, and likewise the reverse.",
+    "The permissibility of using words of double meaning and words of hint in speech."
+   ],
+   "backTranslation": "Lying is forbidden in principle; it was only allowed by way of concession in these three matters, because of the greatness of the benefit that follows it. The permissibility of lying to set things right between Muslims who are quarrelling with each other. The permissibility of lying in time of war and in deceiving the enemy. The permissibility for a husband to tell his wife what differs from what is in his heart towards her, and likewise the reverse. The permissibility of using words of double meaning and words of hint in speech.",
+   "glossaryTerms": [
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3855:sharh",
+   "hadith": "3855",
+   "field": "sharh",
+   "ar": "يحكي أنس بن مالك أن أنس بن النَّضْرِ -عمه- لم يكن مع الرسول صلى الله عليه وسلم في بدر، وذلك لأن غزوة بدر خرج إليها النبي صلى الله عليه وسلم وهو لا يريد القتال، وإنما يريد عِير قريش وليس معه إلا ثلاثمائة وبضعة عشر رجلًا، معهم سبعون بعيرا وفرسان يتعاقبون عليها، قال أنس بن النضر للنبي -عليه الصلاة والسلام- يبين له أنه لم يكن معه في أول قتال قاتل فيه المشركين، وقال: \"لئن أدركت قتالًا ليُرينَّ الله ما أصنع\".\nفلما كانت غزوة أحد، وهي بعد غزوة بدر بسنة وشهر، خرج الناس وقاتلوا مع النبي صلى الله عليه وسلم ، وصارت الدائرة في أول النهار للمسلمين، ولكن ترك الرماة منازلهم التي أنزلهم النبي صلى الله عليه وسلم فيها حال لقاء العدو ونهاهم عن التحول عنها ، فلما انكسر المشركون وانهزموا نزل بعض أولئك القوم عن تلك المنازل ، فهجم فرسان المشركين على المسلمين من تلك الناحية ، واختلطوا بهم، انكشف المسلمون وفرَّ من فرَّ منهم، إلا أن أنسا رضي الله عنه تقدم إلى جهة الكفار وقال: (اللهم إني أعتذر إليك مما صنع هؤلاء) يعني أصحابه الذين فروا ، (وأبرأ إليك مما صنع هؤلاء)، يعني المشركين من قتال النبي ومن معه من المؤمنين. \nوعندما تقدم رضي الله عنه استقبله سعد بن معاذ، فسأله إلى أين؟\nقال: يا سعد، إني لأجد ريح الجنة دون أحد، وهذا وجدان حقيقي، ليس تخيلا أو توهما، ولكن من كرامة الله لهذا الرجل شم رائحة الجنة قبل أن يستشهد رضي الله عنه من أجل أن يقدم ولا يحجم، فتقدم فقاتل ، حتى قتل رضي الله عنه.\nقال سعد رضي الله عنه : فما استطعت يا رسول الله ما صنع! أي: أنه رضي الله عنه بذل مجهودا لا أقدر على مثله. \nووجد فيه بضع وثمانون، ما بين ضربة بسيف، أو برمح، أو بسهم، حتى إنه قد تمزق جلده، فلم يعرفه أحد إلا أخته، لم تعرفه إلا ببنانه أي إصبعه ـ رضي الله عنه. \nفكان المسلمون يرون أن الله قد أنزل فيه وفي أشباهه هذه الآية: (من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا) (الأحزاب: 23)، ولا شك أن هذا وأمثاله رضي الله عنهم يدخلون دخولا أوليا في هذه الآية، فإنهم صدقوا ما عاهدوا الله عليه، حيث قال أنس رضي الله عنه : والله ليُرينَّ الله ما أصنع، ففعل، فصنع صنعا لا يصنعه أحد إلا من مَنَّ الله عليه بمثله حتى استشهد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3855",
+   "sentences": [
+    "Anas ọmọ Malik n sọ itan pe Anas ọmọ An-Nadr, arakunrin baba rẹ, ko si pẹlu Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ni Badr, nitori pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a jade lọ si ogun Badr lai ni erongba ogun, ohun ti o n fẹ ni ẹru irinajo awọn Quraysh nikan, ko si si pẹlu rẹ ayafi ọọdunrun ọkunrin le diẹ ni mẹwaa, wọn ni rakunmi aadọrin ati ẹṣin meji ti wọn n gun ni ọkọọkan; Anas ọmọ An-Nadr sọ fun Anabi ki ikẹ ati ọla Ọlọhun maa ba a, lati ṣalaye fun un pe oun ko si pẹlu rẹ ni ogun akọkọ ti o ba awọn ọṣẹbọ ja, o si sọ pe: «لئن أدركت قتالًا ليُرينَّ الله ما أصنع».",
+    "Nigba ti ogun Uhud de, eyi ti o wa lẹyin ogun Badr pẹlu ọdun kan ati oṣu kan, awọn eniyan jade, wọn si ja pẹlu Anabi ki ikẹ ati ọla Ọlọhun maa ba a, iṣẹgun si jẹ ti awọn Musulumi ni ibẹrẹ ọjọ, ṣugbọn awọn tafatafa fi aaye wọn ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a fi wọn si nigba ipade ọta silẹ, o si ti kọ fun wọn lati kuro nibẹ; nigba ti awọn ọṣẹbọ fọ, ti wọn si sa, apakan awọn eniyan wọnyẹn sọkalẹ kuro ni aaye wọnyẹn, awọn ẹlẹṣin ọṣẹbọ si kọlu awọn Musulumi lati ẹgbẹ yẹn, wọn si darapọ mọ wọn; awọn Musulumi tuka, ẹni ti o sa ninu wọn si sa, ayafi pe Anas, Ọlọhun yọnu si i, tẹsiwaju si ọdọ awọn alaigbagbọ, o si sọ pe: «اللهم إني أعتذر إليك مما صنع هؤلاء», o n tọka si awọn ẹgbẹ rẹ ti wọn sa, «وأبرأ إليك مما صنع هؤلاء», o n tọka si awọn ọṣẹbọ, nipa bi wọn ṣe ba Anabi ati awọn olugbagbọ ti wọn wa pẹlu rẹ ja.",
+    "Nigba ti o tẹsiwaju, Ọlọhun yọnu si i, Sa'd ọmọ Mu'adh pade rẹ, o si bi i pe: Nibo ni o n lọ?",
+    "Anas sọ pe: Iwọ Sa'd, «إني لأجد ريح الجنة دون أحد»; eyi jẹ imọlara ododo, kii ṣe ero inu tabi iruju, ṣugbọn o wa ninu apọnle Ọlọhun fun ọkunrin yii pe o gbọ oorun Alujanna ṣaaju ki o to ku iku ajẹriku, Ọlọhun yọnu si i, ki o le tẹsiwaju ki o ma si sẹyin; o si tẹsiwaju, o ja titi wọn fi pa a, Ọlọhun yọnu si i.",
+    "Sa'd, Ọlọhun yọnu si i, sọ pe: «فما استطعت يا رسول الله ما صنع».",
+    "Itumọ rẹ ni pe: oun, Ọlọhun yọnu si i, ṣe akitiyan ti emi ko le ṣe iru rẹ.",
+    "Wọn ri ọgbẹ ti o le ni ọgọrin lara rẹ, laarin lilu pẹlu ida, ọkọ ati ọfa, titi awọ ara rẹ fi ya pẹrẹpẹrẹ, «فلم يعرفه أحد إلا أخته», ko si da a mọ ayafi «ببنانه», iyẹn ni ika rẹ, Ọlọhun yọnu si i.",
+    "Awọn Musulumi a maa ri i pe Ọlọhun sọ aaya yii kalẹ nipa rẹ ati awọn ti wọn jọ ọ: «من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا» (\"Ó wà nínú àwọn onígbàgbọ́ òdodo, àwọn ọkùnrin kan tí wọ́n jẹ́ olódodo nípa àdéhùn tí wọ́n bá Allāhu ṣe; ó wà nínú wọn ẹni tí ó pé àdéhùn rẹ̀ (tó sì kú sójú ogun ẹ̀sìn), ó sì wà nínú wọn ẹni tó ń retí (ikú tirẹ̀). Wọn kò sì yí (àdéhùn) padà rárá.\" [33:23]) («الأحزاب: 23»); ko si iyemeji pe oun ati awọn ti wọn jọ ọ, Ọlọhun yọnu si wọn, ni wọn kọkọ wọ inu aaya yii, nitori pe wọn mu ohun ti wọn ba Ọlọhun ṣe adehun le lori ṣẹ, gẹgẹ bi Anas, Ọlọhun yọnu si i, ṣe sọ pe: «والله ليُرينَّ الله ما أصنع», o si ṣe e; o ṣe iṣẹ ti ẹnikan kii ṣe ayafi ẹni ti Ọlọhun ba ṣe idẹra iru rẹ fun, titi o fi ku iku ajẹriku."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "text": "Anas ọmọ Malik n sọ itan pe Anas ọmọ An-Nadr, arakunrin baba rẹ, ko si pẹlu Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ni Badr, nitori pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a jade lọ si ogun Badr lai ni erongba ogun, ohun ti o n fẹ ni ẹru irinajo awọn Quraysh nikan, ko si si pẹlu rẹ ayafi ọọdunrun ọkunrin le diẹ ni mẹwaa, wọn ni rakunmi aadọrin ati ẹṣin meji ti wọn n gun ni ọkọọkan; Anas ọmọ An-Nadr sọ fun Anabi ki ikẹ ati ọla Ọlọhun maa ba a, lati ṣalaye fun un pe oun ko si pẹlu rẹ ni ogun akọkọ ti o ba awọn ọṣẹbọ ja, o si sọ pe: «لئن أدركت قتالًا ليُرينَّ الله ما أصنع».\n\nNigba ti ogun Uhud de, eyi ti o wa lẹyin ogun Badr pẹlu ọdun kan ati oṣu kan, awọn eniyan jade, wọn si ja pẹlu Anabi ki ikẹ ati ọla Ọlọhun maa ba a, iṣẹgun si jẹ ti awọn Musulumi ni ibẹrẹ ọjọ, ṣugbọn awọn tafatafa fi aaye wọn ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a fi wọn si nigba ipade ọta silẹ, o si ti kọ fun wọn lati kuro nibẹ; nigba ti awọn ọṣẹbọ fọ, ti wọn si sa, apakan awọn eniyan wọnyẹn sọkalẹ kuro ni aaye wọnyẹn, awọn ẹlẹṣin ọṣẹbọ si kọlu awọn Musulumi lati ẹgbẹ yẹn, wọn si darapọ mọ wọn; awọn Musulumi tuka, ẹni ti o sa ninu wọn si sa, ayafi pe Anas, Ọlọhun yọnu si i, tẹsiwaju si ọdọ awọn alaigbagbọ, o si sọ pe: «اللهم إني أعتذر إليك مما صنع هؤلاء», o n tọka si awọn ẹgbẹ rẹ ti wọn sa, «وأبرأ إليك مما صنع هؤلاء», o n tọka si awọn ọṣẹbọ, nipa bi wọn ṣe ba Anabi ati awọn olugbagbọ ti wọn wa pẹlu rẹ ja.\n\nNigba ti o tẹsiwaju, Ọlọhun yọnu si i, Sa'd ọmọ Mu'adh pade rẹ, o si bi i pe: Nibo ni o n lọ?\n\nAnas sọ pe: Iwọ Sa'd, «إني لأجد ريح الجنة دون أحد»; eyi jẹ imọlara ododo, kii ṣe ero inu tabi iruju, ṣugbọn o wa ninu apọnle Ọlọhun fun ọkunrin yii pe o gbọ oorun Alujanna ṣaaju ki o to ku iku ajẹriku, Ọlọhun yọnu si i, ki o le tẹsiwaju ki o ma si sẹyin; o si tẹsiwaju, o ja titi wọn fi pa a, Ọlọhun yọnu si i.\n\nSa'd, Ọlọhun yọnu si i, sọ pe: «فما استطعت يا رسول الله ما صنع». Itumọ rẹ ni pe: oun, Ọlọhun yọnu si i, ṣe akitiyan ti emi ko le ṣe iru rẹ.\n\nWọn ri ọgbẹ ti o le ni ọgọrin lara rẹ, laarin lilu pẹlu ida, ọkọ ati ọfa, titi awọ ara rẹ fi ya pẹrẹpẹrẹ, «فلم يعرفه أحد إلا أخته», ko si da a mọ ayafi «ببنانه», iyẹn ni ika rẹ, Ọlọhun yọnu si i.\n\nAwọn Musulumi a maa ri i pe Ọlọhun sọ aaya yii kalẹ nipa rẹ ati awọn ti wọn jọ ọ: «من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا» (\"Ó wà nínú àwọn onígbàgbọ́ òdodo, àwọn ọkùnrin kan tí wọ́n jẹ́ olódodo nípa àdéhùn tí wọ́n bá Allāhu ṣe; ó wà nínú wọn ẹni tí ó pé àdéhùn rẹ̀ (tó sì kú sójú ogun ẹ̀sìn), ó sì wà nínú wọn ẹni tó ń retí (ikú tirẹ̀). Wọn kò sì yí (àdéhùn) padà rárá.\" [33:23]) («الأحزاب: 23»); ko si iyemeji pe oun ati awọn ti wọn jọ ọ, Ọlọhun yọnu si wọn, ni wọn kọkọ wọ inu aaya yii, nitori pe wọn mu ohun ti wọn ba Ọlọhun ṣe adehun le lori ṣẹ, gẹgẹ bi Anas, Ọlọhun yọnu si i, ṣe sọ pe: «والله ليُرينَّ الله ما أصنع», o si ṣe e; o ṣe iṣẹ ti ẹnikan kii ṣe ayafi ẹni ti Ọlọhun ba ṣe idẹra iru rẹ fun, titi o fi ku iku ajẹriku.",
+   "backSentences": [
+    "Anas ibn Malik relates that Anas ibn al-Nadr, his father's brother, was not with the Messenger of Allah, may Allah's mercy and honour be upon him, at Badr, because the Prophet, may Allah's mercy and honour be upon him, went out to the battle of Badr without intending battle; what he wanted was only the caravan of Quraysh, and there were with him only three hundred and ten-odd men, with seventy camels and two horses which they rode in turns; Anas ibn al-Nadr said to the Prophet, may Allah's mercy and honour be upon him, explaining to him that he had not been with him in the first battle in which he fought the polytheists, and he said: «لئن أدركت قتالًا ليُرينَّ الله ما أصنع».",
+    "When the battle of Uhud came, which was a year and a month after the battle of Badr, the people went out and fought with the Prophet, may Allah's mercy and honour be upon him, and victory was for the Muslims at the start of the day, but the archers left the positions in which the Prophet, may Allah's mercy and honour be upon him, had placed them at the meeting with the enemy, and he had forbidden them to leave them; when the polytheists broke and fled, some of those people came down from those positions, and the polytheists' horsemen attacked the Muslims from that side and mixed with them; the Muslims scattered, and those of them who fled fled, except that Anas, may Allah be pleased with him, advanced toward the disbelievers and said: «اللهم إني أعتذر إليك مما صنع هؤلاء», pointing to his companions who fled, «وأبرأ إليك مما صنع هؤلاء», pointing to the polytheists, for how they fought the Prophet and the believers who were with him.",
+    "When he advanced, may Allah be pleased with him, Sa'd ibn Mu'adh met him and asked him: Where are you going?",
+    "Anas said: O Sa'd, «إني لأجد ريح الجنة دون أحد»; this is a true perception, not imagination or illusion, but it is of Allah's honouring of this man that he smelled the scent of Paradise before he died a martyr, may Allah be pleased with him, so that he would advance and not hold back; and he advanced and fought until they killed him, may Allah be pleased with him.",
+    "Sa'd, may Allah be pleased with him, said: «فما استطعت يا رسول الله ما صنع».",
+    "Its meaning is: he, may Allah be pleased with him, made an effort the like of which I cannot make.",
+    "They found more than eighty wounds on him, between strikes with the sword, the spear and the arrow, until his skin was torn to pieces, «فلم يعرفه أحد إلا أخته», and she recognised him only «ببنانه», that is his finger, may Allah be pleased with him.",
+    "The Muslims used to think that Allah sent down this ayah about him and those like him: «من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا» (\"Among the believers are men who were true to the covenant they made with Allah; among them is he who fulfilled his vow, and among them is he who waits; and they did not change it at all.\" [33:23]) («الأحزاب: 23»); there is no doubt that he and those like him, may Allah be pleased with them, are the first to enter into this ayah, because they fulfilled what they had promised Allah, as Anas, may Allah be pleased with him, said: «والله ليُرينَّ الله ما أصنع», and he did it; he did a deed that nobody does except one whom Allah has graced with the like of it, until he died a martyr."
+   ],
+   "backTranslation": "Anas ibn Malik relates that Anas ibn al-Nadr, his father's brother, was not with the Messenger of Allah, may Allah's mercy and honour be upon him, at Badr, because the Prophet, may Allah's mercy and honour be upon him, went out to the battle of Badr without intending battle; what he wanted was only the caravan of Quraysh, and there were with him only three hundred and ten-odd men, with seventy camels and two horses which they rode in turns; Anas ibn al-Nadr said to the Prophet, may Allah's mercy and honour be upon him, explaining to him that he had not been with him in the first battle in which he fought the polytheists, and he said: «لئن أدركت قتالًا ليُرينَّ الله ما أصنع». When the battle of Uhud came, which was a year and a month after the battle of Badr, the people went out and fought with the Prophet, may Allah's mercy and honour be upon him, and victory was for the Muslims at the start of the day, but the archers left the positions in which the Prophet, may Allah's mercy and honour be upon him, had placed them at the meeting with the enemy, and he had forbidden them to leave them; when the polytheists broke and fled, some of those people came down from those positions, and the polytheists' horsemen attacked the Muslims from that side and mixed with them; the Muslims scattered, and those of them who fled fled, except that Anas, may Allah be pleased with him, advanced toward the disbelievers and said: «اللهم إني أعتذر إليك مما صنع هؤلاء», pointing to his companions who fled, «وأبرأ إليك مما صنع هؤلاء», pointing to the polytheists, for how they fought the Prophet and the believers who were with him. When he advanced, may Allah be pleased with him, Sa'd ibn Mu'adh met him and asked him: Where are you going? Anas said: O Sa'd, «إني لأجد ريح الجنة دون أحد»; this is a true perception, not imagination or illusion, but it is of Allah's honouring of this man that he smelled the scent of Paradise before he died a martyr, may Allah be pleased with him, so that he would advance and not hold back; and he advanced and fought until they killed him, may Allah be pleased with him. Sa'd, may Allah be pleased with him, said: «فما استطعت يا رسول الله ما صنع». Its meaning is: he, may Allah be pleased with him, made an effort the like of which I cannot make. They found more than eighty wounds on him, between strikes with the sword, the spear and the arrow, until his skin was torn to pieces, «فلم يعرفه أحد إلا أخته», and she recognised him only «ببنانه», that is his finger, may Allah be pleased with him. The Muslims used to think that Allah sent down this ayah about him and those like him: «من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا» (\"Among the believers are men who were true to the covenant they made with Allah; among them is he who fulfilled his vow, and among them is he who waits; and they did not change it at all.\" [33:23]) («الأحزاب: 23»); there is no doubt that he and those like him, may Allah be pleased with them, are the first to enter into this ayah, because they fulfilled what they had promised Allah, as Anas, may Allah be pleased with him, said: «والله ليُرينَّ الله ما أصنع», and he did it; he did a deed that nobody does except one whom Allah has graced with the like of it, until he died a martyr.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.mumin",
+    "s.muslim",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لئن أدركت قتالًا ليُرينَّ الله ما أصنع",
+    "اللهم إني أعتذر إليك مما صنع هؤلاء",
+    "وأبرأ إليك مما صنع هؤلاء",
+    "إني لأجد ريح الجنة دون أحد",
+    "فما استطعت يا رسول الله ما صنع",
+    "فلم يعرفه أحد إلا أخته",
+    "ببنانه",
+    "من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا",
+    "الأحزاب: 23",
+    "والله ليُرينَّ الله ما أصنع"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا",
+     "sura": 33,
+     "aya": 23,
+     "whole": true,
+     "kept": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "Ó wà nínú àwọn onígbàgbọ́ òdodo, àwọn ọkùnrin kan tí wọ́n jẹ́ olódodo nípa àdéhùn tí wọ́n bá Allāhu ṣe; ó wà nínú wọn ẹni tí ó pé àdéhùn rẹ̀ (tó sì kú sójú ogun ẹ̀sìn), ó sì wà nínú wọn ẹni tó ń retí (ikú tirẹ̀). Wọn kò sì yí (àdéhùn) padà rárá."
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "إني لأجد ريح الجنة دون أحد",
+     "why": "speech"
+    },
+    {
+     "ar": "فلم يعرفه أحد إلا أخته",
+     "why": "sentence"
+    },
+    {
+     "ar": "ببنانه",
+     "why": "sentence"
+    },
+    {
+     "ar": "والله ليُرينَّ الله ما أصنع",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (sentence 1), given as the blessing formula «ki ikẹ ati ọla Ọlọhun maa ba a», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3855:benefits",
+   "hadith": "3855",
+   "field": "benefits",
+   "ar": [
+    "جواز الوعد الحسن، وإلزام النفس بما هو خير.",
+    "صدق أصحاب رسول الله -صلى الله عليه وسلم- في طلب الشهادة وتشوقهم إلى الجنة.",
+    "استحباب بذل النفس في الجهاد في سبيل الله وإشهاد الله على ذلك.",
+    "شدة يقين أنس بن النضر وكمال إيمانه.",
+    "المجاهد الصادق المقبل على الله الحريص على بلوغ منازل الشهداء، قد يشم رائحة الجنة؛ فيكون أدعى لمواصلة الجهاد، وهذا تثبيت من الله لعباده المخلصين.",
+    "جواز الحكم بالقرائن، وهذا تجده في تعرف أخت أنس بن النضر عليه ببنانه.",
+    "فضيلة أنس بن النضر -رضي الله عنه-.",
+    "جواز الأخذ بالشدة في الجهاد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3855",
+   "sentences": [
+    "Iyọnda ileri rere, ati didi ara ẹni mọ ohun ti o jẹ oore.",
+    "Ododo awọn Saabe Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ninu wiwa iku ajẹriku, ati ifẹ wọn si Alujanna.",
+    "Jijẹ ohun ti a fẹran fifi ẹmi ẹni jin ninu jihad loju ọna Ọlọhun, ati fifi Ọlọhun ṣe ẹlẹri lori iyẹn.",
+    "Agbara idaniloju Anas ọmọ An-Nadr ati pipe ìgbàgbọ́ rẹ.",
+    "Olujagun ododo ti o kọju si Ọlọhun, ti o n ṣojukokoro lati de ipo awọn ajẹriku, le gbọ oorun Alujanna;",
+    "eyi a si maa ru u soke ju lati maa tẹsiwaju ninu jihad, eyi si jẹ ifẹsẹmulẹ lati ọdọ Ọlọhun fun awọn ẹru Rẹ ti wọn jẹ olododo-ọkan.",
+    "Iyọnda idajọ pẹlu awọn ami, eyi ni o maa ri ninu bi arabinrin Anas ọmọ An-Nadr ṣe da a mọ pẹlu ika rẹ.",
+    "Ọla Anas ọmọ An-Nadr, Ọlọhun yọnu si i.",
+    "Iyọnda gbigba ọna lile ninu jihad."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Iyọnda ileri rere, ati didi ara ẹni mọ ohun ti o jẹ oore.",
+    "Ododo awọn Saabe Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ninu wiwa iku ajẹriku, ati ifẹ wọn si Alujanna.",
+    "Jijẹ ohun ti a fẹran fifi ẹmi ẹni jin ninu jihad loju ọna Ọlọhun, ati fifi Ọlọhun ṣe ẹlẹri lori iyẹn.",
+    "Agbara idaniloju Anas ọmọ An-Nadr ati pipe ìgbàgbọ́ rẹ.",
+    "Olujagun ododo ti o kọju si Ọlọhun, ti o n ṣojukokoro lati de ipo awọn ajẹriku, le gbọ oorun Alujanna; eyi a si maa ru u soke ju lati maa tẹsiwaju ninu jihad, eyi si jẹ ifẹsẹmulẹ lati ọdọ Ọlọhun fun awọn ẹru Rẹ ti wọn jẹ olododo-ọkan.",
+    "Iyọnda idajọ pẹlu awọn ami, eyi ni o maa ri ninu bi arabinrin Anas ọmọ An-Nadr ṣe da a mọ pẹlu ika rẹ.",
+    "Ọla Anas ọmọ An-Nadr, Ọlọhun yọnu si i.",
+    "Iyọnda gbigba ọna lile ninu jihad."
+   ],
+   "backSentences": [
+    "The permissibility of a good promise, and of binding oneself to what is good.",
+    "The truthfulness of the Companions of the Messenger of Allah, may Allah's mercy and honour be upon him, in seeking martyrdom, and their love of Paradise.",
+    "It being liked to give one's life in jihad in the path of Allah, and to make Allah witness to that.",
+    "The strength of the certainty of Anas ibn al-Nadr and the completeness of his faith.",
+    "The truthful fighter who turns to Allah, eager to reach the rank of the martyrs, may smell the scent of Paradise;",
+    "and this stirs him more to continue in jihad, and this is a making-firm from Allah for His servants who are sincere of heart.",
+    "The permissibility of judging by signs; this you find in how the sister of Anas ibn al-Nadr recognised him by his finger.",
+    "The merit of Anas ibn al-Nadr, may Allah be pleased with him.",
+    "The permissibility of taking the hard way in jihad."
+   ],
+   "backTranslation": "The permissibility of a good promise, and of binding oneself to what is good. The truthfulness of the Companions of the Messenger of Allah, may Allah's mercy and honour be upon him, in seeking martyrdom, and their love of Paradise. It being liked to give one's life in jihad in the path of Allah, and to make Allah witness to that. The strength of the certainty of Anas ibn al-Nadr and the completeness of his faith. The truthful fighter who turns to Allah, eager to reach the rank of the martyrs, may smell the scent of Paradise; and this stirs him more to continue in jihad, and this is a making-firm from Allah for His servants who are sincere of heart. The permissibility of judging by signs; this you find in how the sister of Anas ibn al-Nadr recognised him by his finger. The merit of Anas ibn al-Nadr, may Allah be pleased with him. The permissibility of taking the hard way in jihad.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3861:sharh",
+   "hadith": "3861",
+   "field": "sharh",
+   "ar": "يذكر زيد بن الأرْقَم رضي الله عنه أنه كان مع النبي صلى الله عليه وسلم في سفر وكان معه المؤمنون والمنافقون فأصاب الناس ضِيق وشدة لقلة ما عندهم من الزاد، فتكلم عبد الله بن أُبي بن سَلول -رأس الكفر والنفاق-، فقال: (لاَ تُنْفِقُوا على مَنْ عند رسول الله حتى يَنْفَضُّوا) [المنافقون: 7] يعني: لا تعطوهم شيئاً من النفقة، حتى يجوعوا ويتفرقوا ويتركوا النبي صلى الله عليه وسلم .\nوقال أيضًا : (لَئِنْ رجعنا إلى المدينة لَيُخْرِجَنَّ الأَعَزُّ منها الأَذَلَّ) [المنافقون: 8] ويعني بالأعَزِّ نفسه وقومه، وبالأذَلِّ رسول الله صلى الله عليه وسلم فسمع ذلك زيد بن الأرْقَم رضي الله عنه فأتى إلى النبي صلى الله عليه وسلم فأخبره؛ بأن عبد الله بن أبي بن سلول يقول كذا وكذا، يحذره منه، فأرسل إليه النبي صلى الله عليه وسلم ، فحلف واشتد في الحلف أنه لم يَقْل ذلك، وهذا هو دأب المنافقين، يحلفون على الكذب وهم يعلمون فأقسم أنه ما قال ذلك، وكان النبي صلى الله عليه وسلم يَقبل علانيتهم ويترك سريرتهم إلى الله، فلما بَلَغ ذلك زيد بن الأرْقَم اشتد عليه الأمر؛ لأن الرجل حَلَف وأقسم عند الرسول الله صلى الله عليه وسلم واجتهد يمينه في ذلك ، فقالوا: كَذَب زيد بن الأرْقَم رسول الله صلى الله عليه وسلم يعني أخبر زيدٌ بن الأرقَم رسول الله صلى الله عليه وسلم بخبر كَذَب، فاشتد ذلك على زيد بن الأرْقَم حتى أنزل الله تصديق وبينه بقوله : \"إذا جاءك المنافقون\" أي: سورة المنافقين ثم دعا النبي صلى الله عليه وسلم : المنافقين وعلى رأسهم عبد الله بن أبي؛ ليستغفر لهم عمَّا صدر منهم من فُحش القول، فاعرضوا عن ذلك استكبارا، واحتقارا للنبي صلى الله عليه وسلم ، في كونه يَسْتَغِفر لهم عند الله تعالى .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3861",
+   "sentences": [
+    "Zayd ọmọ Arqam, Ọlọhun yọnu si i, sọ pe oun wa pẹlu Anabi ki ikẹ ati ọla Ọlọhun maa ba a ni irinajo kan, awọn olugbagbọ ati awọn munaafiki si wa pẹlu rẹ, inira ati iṣoro si ba awọn eniyan nitori ounjẹ irinajo ti o kere lọwọ wọn; nigba naa ni Abdullah ọmọ Ubayy ọmọ Salul, olori aigbagbọ ati iṣọbẹ-ṣelu, sọrọ, o si sọ pe: «لاَ تُنْفِقُوا على مَنْ عند رسول الله حتى يَنْفَضُّوا» [63:7], itumọ rẹ ni pe: ẹ ma fun wọn ni nnkan kan ninu inawo, titi ebi yoo fi pa wọn, ti wọn yoo tuka, ti wọn yoo si fi Anabi ki ikẹ ati ọla Ọlọhun maa ba a silẹ.",
+    "O tun sọ pe: «لَئِنْ رجعنا إلى المدينة لَيُخْرِجَنَّ الأَعَزُّ منها الأَذَلَّ» [63:8], ẹni ti o ni iyi ju ni o n tọka si ara rẹ ati awọn eniyan rẹ, ẹni ti o yẹpẹrẹ ju si ni o n tọka si Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a; Zayd ọmọ Arqam, Ọlọhun yọnu si i, gbọ iyẹn, o wa si ọdọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a, o si sọ fun un;",
+    "pe Abdullah ọmọ Ubayy ọmọ Salul n sọ bayii ati bayii, o n kilọ fun un nipa rẹ; Anabi ki ikẹ ati ọla Ọlọhun maa ba a ranṣẹ si i, o si bura, o si le koko ninu ibura pe oun ko sọ bẹẹ; eyi si ni iṣe awọn munaafiki, «يحلفون على الكذب وهم يعلمون» (\"Wọ́n yó sì máa búra lórí irọ́, wọ́n sì mọ̀\") [58:14], o si bura pe oun ko sọ ọ; Anabi ki ikẹ ati ọla Ọlọhun maa ba a si maa n gba ohun ti o han lara wọn, yoo si fi aṣiri inu wọn le Ọlọhun lọwọ; nigba ti iyẹn de ọdọ Zayd ọmọ Arqam, ọrọ naa le lara rẹ;",
+    "nitori pe ọkunrin naa bura, o si fi ibura le e niwaju Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, «واجتهد يمينه» ninu rẹ; wọn si sọ pe: «كَذَب زيد بن الأرْقَم رسول الله صلى الله عليه وسلم», itumọ rẹ ni pe Zayd ọmọ Arqam sọ iroyin irọ fun Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a; iyẹn si le lara Zayd ọmọ Arqam «حتى أنزل الله تصديق», O si ṣalaye rẹ pẹlu ọrọ Rẹ: «إذا جاءك المنافقون», iyẹn ni Suuratul-Munaafiquun; lẹyin naa Anabi ki ikẹ ati ọla Ọlọhun maa ba a pe awọn munaafiki, Abdullah ọmọ Ubayy si wa ni iwaju wọn;",
+    "«ليستغفر لهم» nitori ọrọ ibajẹ ti o jade lati ọdọ wọn, ṣugbọn wọn kọ ẹyin si iyẹn nitori igberaga ati yiyẹpẹrẹ Anabi ki ikẹ ati ọla Ọlọhun maa ba a, pe ki o tọrọ aforiji fun wọn lọdọ Ọlọhun ti ọla Rẹ ga."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Zayd ọmọ Arqam, Ọlọhun yọnu si i, sọ pe oun wa pẹlu Anabi ki ikẹ ati ọla Ọlọhun maa ba a ni irinajo kan, awọn olugbagbọ ati awọn munaafiki si wa pẹlu rẹ, inira ati iṣoro si ba awọn eniyan nitori ounjẹ irinajo ti o kere lọwọ wọn; nigba naa ni Abdullah ọmọ Ubayy ọmọ Salul, olori aigbagbọ ati iṣọbẹ-ṣelu, sọrọ, o si sọ pe: «لاَ تُنْفِقُوا على مَنْ عند رسول الله حتى يَنْفَضُّوا» [63:7], itumọ rẹ ni pe: ẹ ma fun wọn ni nnkan kan ninu inawo, titi ebi yoo fi pa wọn, ti wọn yoo tuka, ti wọn yoo si fi Anabi ki ikẹ ati ọla Ọlọhun maa ba a silẹ.\n\nO tun sọ pe: «لَئِنْ رجعنا إلى المدينة لَيُخْرِجَنَّ الأَعَزُّ منها الأَذَلَّ» [63:8], ẹni ti o ni iyi ju ni o n tọka si ara rẹ ati awọn eniyan rẹ, ẹni ti o yẹpẹrẹ ju si ni o n tọka si Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a; Zayd ọmọ Arqam, Ọlọhun yọnu si i, gbọ iyẹn, o wa si ọdọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a, o si sọ fun un; pe Abdullah ọmọ Ubayy ọmọ Salul n sọ bayii ati bayii, o n kilọ fun un nipa rẹ; Anabi ki ikẹ ati ọla Ọlọhun maa ba a ranṣẹ si i, o si bura, o si le koko ninu ibura pe oun ko sọ bẹẹ; eyi si ni iṣe awọn munaafiki, «يحلفون على الكذب وهم يعلمون» (\"Wọ́n yó sì máa búra lórí irọ́, wọ́n sì mọ̀\") [58:14], o si bura pe oun ko sọ ọ; Anabi ki ikẹ ati ọla Ọlọhun maa ba a si maa n gba ohun ti o han lara wọn, yoo si fi aṣiri inu wọn le Ọlọhun lọwọ; nigba ti iyẹn de ọdọ Zayd ọmọ Arqam, ọrọ naa le lara rẹ; nitori pe ọkunrin naa bura, o si fi ibura le e niwaju Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, «واجتهد يمينه» ninu rẹ; wọn si sọ pe: «كَذَب زيد بن الأرْقَم رسول الله صلى الله عليه وسلم», itumọ rẹ ni pe Zayd ọmọ Arqam sọ iroyin irọ fun Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a; iyẹn si le lara Zayd ọmọ Arqam «حتى أنزل الله تصديق», O si ṣalaye rẹ pẹlu ọrọ Rẹ: «إذا جاءك المنافقون», iyẹn ni Suuratul-Munaafiquun; lẹyin naa Anabi ki ikẹ ati ọla Ọlọhun maa ba a pe awọn munaafiki, Abdullah ọmọ Ubayy si wa ni iwaju wọn; «ليستغفر لهم» nitori ọrọ ibajẹ ti o jade lati ọdọ wọn, ṣugbọn wọn kọ ẹyin si iyẹn nitori igberaga ati yiyẹpẹrẹ Anabi ki ikẹ ati ọla Ọlọhun maa ba a, pe ki o tọrọ aforiji fun wọn lọdọ Ọlọhun ti ọla Rẹ ga.",
+   "backSentences": [
+    "Zayd ibn Arqam, may Allah be pleased with him, says that he was with the Prophet, may Allah's mercy and honour be upon him, on a journey, and the believers and the hypocrites were with him, and hardship and difficulty befell the people because of the little provision for the journey they had; then Abdullah ibn Ubayy ibn Salul, the head of disbelief and hypocrisy, spoke and said: «لاَ تُنْفِقُوا على مَنْ عند رسول الله حتى يَنْفَضُّوا» [63:7], its meaning is: do not give them anything of spending, until hunger strikes them, they scatter and they leave the Prophet, may Allah's mercy and honour be upon him.",
+    "He also said: «لَئِنْ رجعنا إلى المدينة لَيُخْرِجَنَّ الأَعَزُّ منها الأَذَلَّ» [63:8]; by the one with more honour he pointed to himself and his people, and by the more humble he pointed to the Messenger of Allah, may Allah's mercy and honour be upon him; Zayd ibn Arqam, may Allah be pleased with him, heard that, came to the Prophet, may Allah's mercy and honour be upon him, and told him;",
+    "that Abdullah ibn Ubayy ibn Salul was saying such and such, warning him about him; the Prophet, may Allah's mercy and honour be upon him, sent for him, and he swore, and was emphatic in swearing that he had not said so; and this is the practice of the hypocrites, «يحلفون على الكذب وهم يعلمون» (they swear upon a lie while they know) [58:14], and he swore that he had not said it; and the Prophet, may Allah's mercy and honour be upon him, used to accept what appeared of them and leave their inner secrets to Allah; when that reached Zayd ibn Arqam, the matter weighed on him;",
+    "because the man swore and pressed the oath before the Messenger of Allah, may Allah's mercy and honour be upon him, «واجتهد يمينه» in it; and they said: «كَذَب زيد بن الأرْقَم رسول الله صلى الله عليه وسلم», its meaning is that Zayd ibn Arqam told the Messenger of Allah, may Allah's mercy and honour be upon him, a false report; that weighed on Zayd ibn Arqam «حتى أنزل الله تصديق», and He made it clear by His word: «إذا جاءك المنافقون», that is Surat al-Munafiqun; then the Prophet, may Allah's mercy and honour be upon him, called the hypocrites, with Abdullah ibn Ubayy at their head;",
+    "«ليستغفر لهم» for the evil speech that had come from them, but they turned their backs on that out of arrogance and contempt for the Prophet, may Allah's mercy and honour be upon him, that he would seek forgiveness for them with Allah, exalted be He."
+   ],
+   "backTranslation": "Zayd ibn Arqam, may Allah be pleased with him, says that he was with the Prophet, may Allah's mercy and honour be upon him, on a journey, and the believers and the hypocrites were with him, and hardship and difficulty befell the people because of the little provision for the journey they had; then Abdullah ibn Ubayy ibn Salul, the head of disbelief and hypocrisy, spoke and said: «لاَ تُنْفِقُوا على مَنْ عند رسول الله حتى يَنْفَضُّوا» [63:7], its meaning is: do not give them anything of spending, until hunger strikes them, they scatter and they leave the Prophet, may Allah's mercy and honour be upon him. He also said: «لَئِنْ رجعنا إلى المدينة لَيُخْرِجَنَّ الأَعَزُّ منها الأَذَلَّ» [63:8]; by the one with more honour he pointed to himself and his people, and by the more humble he pointed to the Messenger of Allah, may Allah's mercy and honour be upon him; Zayd ibn Arqam, may Allah be pleased with him, heard that, came to the Prophet, may Allah's mercy and honour be upon him, and told him; that Abdullah ibn Ubayy ibn Salul was saying such and such, warning him about him; the Prophet, may Allah's mercy and honour be upon him, sent for him, and he swore, and was emphatic in swearing that he had not said so; and this is the practice of the hypocrites, «يحلفون على الكذب وهم يعلمون» (they swear upon a lie while they know) [58:14], and he swore that he had not said it; and the Prophet, may Allah's mercy and honour be upon him, used to accept what appeared of them and leave their inner secrets to Allah; when that reached Zayd ibn Arqam, the matter weighed on him; because the man swore and pressed the oath before the Messenger of Allah, may Allah's mercy and honour be upon him, «واجتهد يمينه» in it; and they said: «كَذَب زيد بن الأرْقَم رسول الله صلى الله عليه وسلم», its meaning is that Zayd ibn Arqam told the Messenger of Allah, may Allah's mercy and honour be upon him, a false report; that weighed on Zayd ibn Arqam «حتى أنزل الله تصديق», and He made it clear by His word: «إذا جاءك المنافقون», that is Surat al-Munafiqun; then the Prophet, may Allah's mercy and honour be upon him, called the hypocrites, with Abdullah ibn Ubayy at their head; «ليستغفر لهم» for the evil speech that had come from them, but they turned their backs on that out of arrogance and contempt for the Prophet, may Allah's mercy and honour be upon him, that he would seek forgiveness for them with Allah, exalted be He.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لاَ تُنْفِقُوا على مَنْ عند رسول الله حتى يَنْفَضُّوا",
+    "لَئِنْ رجعنا إلى المدينة لَيُخْرِجَنَّ الأَعَزُّ منها الأَذَلَّ",
+    "واجتهد يمينه",
+    "كَذَب زيد بن الأرْقَم رسول الله صلى الله عليه وسلم",
+    "حتى أنزل الله تصديق",
+    "إذا جاءك المنافقون",
+    "ليستغفر لهم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "يحلفون على الكذب وهم يعلمون",
+     "sura": 58,
+     "aya": 14,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "Wọ́n yó sì máa búra lórí irọ́, wọ́n sì mọ̀"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "واجتهد يمينه",
+     "why": "sentence"
+    },
+    {
+     "ar": "كَذَب زيد بن الأرْقَم رسول الله صلى الله عليه وسلم",
+     "why": "speech"
+    },
+    {
+     "ar": "حتى أنزل الله تصديق",
+     "why": "sentence"
+    },
+    {
+     "ar": "ليستغفر لهم",
+     "why": "sentence"
+    }
+   ],
+   "notOwn": [
+    {
+     "ar": "مع النبي صلى الله عليه وسلم في سفر",
+     "why": "the explainer's own report of the setting («النبي» for the hadith's «رسول الله», «كان معه» for «خرجنا»), a retelling in his words, not a quotation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3861:benefits",
+   "hadith": "3861",
+   "field": "benefits",
+   "ar": [
+    "تحمل النبي -صلى الله عليه وسلم- وأصحابه -رضي الله عنهم- ما يلاقونه من ضنك العيش في سبيل الله -تعالى-.",
+    "عدم الاغترار بمن خرج للقتال في سبيل الله تعالى، فقد كان المنافقون يخرجون مع النبي -صلى الله وعليه وسلم- وهم في الدرك الأسفل من النار.",
+    "جواز إفشاء أسرار المنافقين، والخائنين، ولا يعتبر ذلك من الغِيبَة.",
+    "في الحديث: إحدى وسائل أهل النفاق في محاربة الدِّين وأهله [لا تنفقوا..] لأجل تفريقهم بعد اجتماعهم على النبي -صلى الله عليه وسلم-.",
+    "من صدق مع الله لم يَكِله إلى نفسه، بل قَوَّاه وبَرَّأه وجعل له شأنا.",
+    "فيه إقرار أهل الكفر والنفاق برسالة النبي -صلى الله عليه وسلم- ولولا إقرارهم لقالوا: (لا تنفقوا على من عند محمد).",
+    "فيه فضيلة زيد بن أرْقَم -رضي الله عنه- وأن الله تعالى صَدَّقه من فوق سبع سماوات.",
+    "في الحديث التثبت من الأخبار ولو كان ناقل الخبر من العدول.",
+    "رحمة النبي -صلى الله عليه وسلم- وشفقته بالمنافقين؛ فقد دعاهم ليستغفر لهم مع ما صدر منهم.",
+    "فيه حُلم النبي -صلى الله عليه وسلم- وصبره على أهل النفاق.",
+    "فيه تكذيب الله -تعالى- للمنافقين والرِّد عليهم.",
+    "فيه كذب المنافقين واتخاذهم آيات الله هزوا، فقد حلفوا أيمانا فاجرة، أنهم لم يقولوا، فكذبهم الله تعالى."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3861",
+   "sentences": [
+    "Bi Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati awọn Saabe rẹ, Ọlọhun yọnu si wọn, ṣe farada inira igbe aye ti wọn ba pade loju ọna Ọlọhun ti ọla Rẹ ga.",
+    "Ki eniyan ma tan ara rẹ jẹ pẹlu ẹnikẹni ti o jade lọ jagun loju ọna Ọlọhun ti ọla Rẹ ga, nitori pe awọn munaafiki maa n jade pẹlu Anabi ki ikẹ ati ọla Ọlọhun maa ba a, bẹẹ wọn wa «في الدرك الأسفل من النار» (\"nínú àjà ìsàlẹ̀ pátápátá nínú Iná\") [4:145].",
+    "Iyọnda ṣiṣe afihan aṣiri awọn munaafiki ati awọn ọdalẹ, a ko si ka iyẹn si sisọ ọrọ eniyan lẹyin rẹ.",
+    "Ninu hadith naa ni ọkan ninu awọn ọna awọn munaafiki ninu bibá ẹsin ati awọn eniyan rẹ ja, [«لا تنفقوا»..], lati tu wọn ka lẹyin ti wọn kojọ yi Anabi ki ikẹ ati ọla Ọlọhun maa ba a ka.",
+    "Ẹni ti o ba ṣe ododo pẹlu Ọlọhun, Ko ni i fi i le ara rẹ lọwọ, ṣugbọn Yoo fun un ni agbara, Yoo fọ ọ mọ kuro ninu ẹsun, Yoo si fun un ni ipo.",
+    "Ninu rẹ ni ijẹwọ awọn alaigbagbọ ati awọn munaafiki nipa jijẹ ojiṣẹ Anabi ki ikẹ ati ọla Ọlọhun maa ba a; ti kii ba ṣe ijẹwọ wọn ni, wọn iba sọ pe: «لا تنفقوا على من عند محمد».",
+    "Ninu rẹ ni ọla Zayd ọmọ Arqam, Ọlọhun yọnu si i, ati pe Ọlọhun ti ọla Rẹ ga fi ododo rẹ rinlẹ lati oke sanmọ meje.",
+    "Ninu hadith naa ni wiwadii iroyin daadaa, koda ki ẹni ti o mu iroyin wa jẹ ọkan ninu awọn olotitọ.",
+    "Aanu Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati iyọnu rẹ si awọn munaafiki;",
+    "nitori pe «دعاهم ليستغفر لهم» pẹlu ohun ti o jade lati ọdọ wọn.",
+    "Ninu rẹ ni ifarada Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati suuru rẹ lori awọn munaafiki.",
+    "Ninu rẹ ni bi Ọlọhun ti ọla Rẹ ga ṣe pe awọn munaafiki ni opurọ, ti O si da wọn lohun.",
+    "Ninu rẹ ni irọ awọn munaafiki ati bi wọn ṣe n mu «آيات الله هزوا» (\"àwọn āyah Allāhu di n̄ǹkan yẹ̀yẹ́\") [2:231], nitori pe wọn bura ibura irọ pe awọn ko sọ ọ, Ọlọhun ti ọla Rẹ ga si pe wọn ni opurọ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "text": [
+    "Bi Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati awọn Saabe rẹ, Ọlọhun yọnu si wọn, ṣe farada inira igbe aye ti wọn ba pade loju ọna Ọlọhun ti ọla Rẹ ga.",
+    "Ki eniyan ma tan ara rẹ jẹ pẹlu ẹnikẹni ti o jade lọ jagun loju ọna Ọlọhun ti ọla Rẹ ga, nitori pe awọn munaafiki maa n jade pẹlu Anabi ki ikẹ ati ọla Ọlọhun maa ba a, bẹẹ wọn wa «في الدرك الأسفل من النار» (\"nínú àjà ìsàlẹ̀ pátápátá nínú Iná\") [4:145].",
+    "Iyọnda ṣiṣe afihan aṣiri awọn munaafiki ati awọn ọdalẹ, a ko si ka iyẹn si sisọ ọrọ eniyan lẹyin rẹ.",
+    "Ninu hadith naa ni ọkan ninu awọn ọna awọn munaafiki ninu bibá ẹsin ati awọn eniyan rẹ ja, [«لا تنفقوا»..], lati tu wọn ka lẹyin ti wọn kojọ yi Anabi ki ikẹ ati ọla Ọlọhun maa ba a ka.",
+    "Ẹni ti o ba ṣe ododo pẹlu Ọlọhun, Ko ni i fi i le ara rẹ lọwọ, ṣugbọn Yoo fun un ni agbara, Yoo fọ ọ mọ kuro ninu ẹsun, Yoo si fun un ni ipo.",
+    "Ninu rẹ ni ijẹwọ awọn alaigbagbọ ati awọn munaafiki nipa jijẹ ojiṣẹ Anabi ki ikẹ ati ọla Ọlọhun maa ba a; ti kii ba ṣe ijẹwọ wọn ni, wọn iba sọ pe: «لا تنفقوا على من عند محمد».",
+    "Ninu rẹ ni ọla Zayd ọmọ Arqam, Ọlọhun yọnu si i, ati pe Ọlọhun ti ọla Rẹ ga fi ododo rẹ rinlẹ lati oke sanmọ meje.",
+    "Ninu hadith naa ni wiwadii iroyin daadaa, koda ki ẹni ti o mu iroyin wa jẹ ọkan ninu awọn olotitọ.",
+    "Aanu Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati iyọnu rẹ si awọn munaafiki; nitori pe «دعاهم ليستغفر لهم» pẹlu ohun ti o jade lati ọdọ wọn.",
+    "Ninu rẹ ni ifarada Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati suuru rẹ lori awọn munaafiki.",
+    "Ninu rẹ ni bi Ọlọhun ti ọla Rẹ ga ṣe pe awọn munaafiki ni opurọ, ti O si da wọn lohun.",
+    "Ninu rẹ ni irọ awọn munaafiki ati bi wọn ṣe n mu «آيات الله هزوا» (\"àwọn āyah Allāhu di n̄ǹkan yẹ̀yẹ́\") [2:231], nitori pe wọn bura ibura irọ pe awọn ko sọ ọ, Ọlọhun ti ọla Rẹ ga si pe wọn ni opurọ."
+   ],
+   "backSentences": [
+    "How the Prophet, may Allah's mercy and honour be upon him, and his Companions, may Allah be pleased with them, bore the hardship of life they met in the path of Allah, exalted be He.",
+    "That one should not be deceived by whoever goes out to fight in the path of Allah, exalted be He, for the hypocrites used to go out with the Prophet, may Allah's mercy and honour be upon him, while they are «في الدرك الأسفل من النار» (in the lowest depth of the Fire) [4:145].",
+    "The permissibility of exposing the secrets of the hypocrites and the traitors, and that is not counted as speaking of a person behind his back.",
+    "In the hadith is one of the ways of the hypocrites in fighting the religion and its people, [«لا تنفقوا»..], to scatter them after they had gathered around the Prophet, may Allah's mercy and honour be upon him.",
+    "Whoever is truthful with Allah, He does not leave him to himself, but He gives him strength, clears him of the charge and gives him standing.",
+    "In it is the acknowledgement of the disbelievers and the hypocrites of the Prophet's being a messenger, may Allah's mercy and honour be upon him; were it not for their acknowledgement, they would have said: «لا تنفقوا على من عند محمد».",
+    "In it is the merit of Zayd ibn Arqam, may Allah be pleased with him, and that Allah, exalted be He, confirmed his truthfulness from above seven heavens.",
+    "In the hadith is examining reports well, even if the one who brings the report is one of the trustworthy.",
+    "The mercy of the Prophet, may Allah's mercy and honour be upon him, and his compassion toward the hypocrites;",
+    "because «دعاهم ليستغفر لهم» despite what had come from them.",
+    "In it is the forbearance of the Prophet, may Allah's mercy and honour be upon him, and his patience with the hypocrites.",
+    "In it is how Allah, exalted be He, called the hypocrites liars and answered them.",
+    "In it is the lying of the hypocrites and how they take «آيات الله هزوا» (the ayat of Allah as a thing of mockery) [2:231], for they swore a false oath that they had not said it, and Allah, exalted be He, called them liars."
+   ],
+   "backTranslation": "How the Prophet, may Allah's mercy and honour be upon him, and his Companions, may Allah be pleased with them, bore the hardship of life they met in the path of Allah, exalted be He. That one should not be deceived by whoever goes out to fight in the path of Allah, exalted be He, for the hypocrites used to go out with the Prophet, may Allah's mercy and honour be upon him, while they are «في الدرك الأسفل من النار» (in the lowest depth of the Fire) [4:145]. The permissibility of exposing the secrets of the hypocrites and the traitors, and that is not counted as speaking of a person behind his back. In the hadith is one of the ways of the hypocrites in fighting the religion and its people, [«لا تنفقوا»..], to scatter them after they had gathered around the Prophet, may Allah's mercy and honour be upon him. Whoever is truthful with Allah, He does not leave him to himself, but He gives him strength, clears him of the charge and gives him standing. In it is the acknowledgement of the disbelievers and the hypocrites of the Prophet's being a messenger, may Allah's mercy and honour be upon him; were it not for their acknowledgement, they would have said: «لا تنفقوا على من عند محمد». In it is the merit of Zayd ibn Arqam, may Allah be pleased with him, and that Allah, exalted be He, confirmed his truthfulness from above seven heavens. In the hadith is examining reports well, even if the one who brings the report is one of the trustworthy. The mercy of the Prophet, may Allah's mercy and honour be upon him, and his compassion toward the hypocrites; because «دعاهم ليستغفر لهم» despite what had come from them. In it is the forbearance of the Prophet, may Allah's mercy and honour be upon him, and his patience with the hypocrites. In it is how Allah, exalted be He, called the hypocrites liars and answered them. In it is the lying of the hypocrites and how they take «آيات الله هزوا» (the ayat of Allah as a thing of mockery) [2:231], for they swore a false oath that they had not said it, and Allah, exalted be He, called them liars.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لا تنفقوا",
+    "لا تنفقوا على من عند محمد",
+    "دعاهم ليستغفر لهم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "في الدرك الأسفل من النار",
+     "sura": 4,
+     "aya": 145,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "nínú àjà ìsàlẹ̀ pátápátá nínú Iná"
+    },
+    {
+     "ar": "آيات الله هزوا",
+     "sura": 2,
+     "aya": 231,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "àwọn āyah Allāhu di n̄ǹkan yẹ̀yẹ́"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "لا تنفقوا",
+     "why": "citation"
+    },
+    {
+     "ar": "دعاهم ليستغفر لهم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3866:benefits",
+   "hadith": "3866",
+   "field": "benefits",
+   "ar": [
+    "جواز غِيبَة أهل النفاق، حتى لا يلتبس ظاهر حالهم على من يجهل أمرهم.",
+    "بيان أن بعض الظن جائز.",
+    "جواز كشف حال من عرف بالنفاق.",
+    "الظن المنهي عنه إنما هو ظَنَّ السوء بالمسلم السالم في دِينه وعرضه.",
+    "معرفة النبي -صلى الله عليه وسلم- المنافقين."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3866",
+   "sentences": [
+    "Iyọnda sisọ ọrọ awọn munaafiki lẹyin wọn, ki ohun ti o han ninu ipo wọn ma ba a ru ẹni ti ko mọ ọrọ wọn loju.",
+    "Alaye pe apakan ero inu lẹtọọ.",
+    "Iyọnda ṣiṣe afihan ipo ẹni ti a mọ pẹlu iṣọbẹ-ṣelu.",
+    "Ero ti a kọ ni ero aburu nipa Musulumi ti o la ninu ẹsin rẹ ati ọla rẹ nikan.",
+    "Mimọ ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a mọ awọn munaafiki."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Iyọnda sisọ ọrọ awọn munaafiki lẹyin wọn, ki ohun ti o han ninu ipo wọn ma ba a ru ẹni ti ko mọ ọrọ wọn loju.",
+    "Alaye pe apakan ero inu lẹtọọ.",
+    "Iyọnda ṣiṣe afihan ipo ẹni ti a mọ pẹlu iṣọbẹ-ṣelu.",
+    "Ero ti a kọ ni ero aburu nipa Musulumi ti o la ninu ẹsin rẹ ati ọla rẹ nikan.",
+    "Mimọ ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a mọ awọn munaafiki."
+   ],
+   "backSentences": [
+    "The permissibility of speaking of the hypocrites behind their backs, so that what appears of their state does not confuse whoever does not know their affair.",
+    "An explanation that some supposition is permitted.",
+    "The permissibility of exposing the state of whoever is known for hypocrisy.",
+    "The supposition that is forbidden is only evil supposition about a Muslim who is sound in his religion and his honour.",
+    "The knowledge the Prophet, may Allah's mercy and honour be upon him, had of the hypocrites."
+   ],
+   "backTranslation": "The permissibility of speaking of the hypocrites behind their backs, so that what appears of their state does not confuse whoever does not know their affair. An explanation that some supposition is permitted. The permissibility of exposing the state of whoever is known for hypocrisy. The supposition that is forbidden is only evil supposition about a Muslim who is sound in his religion and his honour. The knowledge the Prophet, may Allah's mercy and honour be upon him, had of the hypocrites.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3876:sharh",
+   "hadith": "3876",
+   "field": "sharh",
+   "ar": "معنى هذا الحديث: أنك إذا أردت أن تعرف حقيقة الدنيا بالنسبة للآخرة، فضع إصبعك في البحر، ثم ارفعها، ثم انظر بماذا ترجع؟!\nلا ترجع بشيء، مقارنة بالبحر، وهذا معنى الدنيا بالنسبة إلى الآخرة في قصر مدتها وفناء لذاتها ودوام الآخرة ودوام لذاتها ونعيمها إلا كنسبة الماء الذي يعلق بالأصبع إلى باقي البحر.\nوقال تعالى: (فما متاع الحياة الدنيا في الآخرة إلا قليل).\nفجميع ما أوتيه الخلق من نعيم الدنيا وملاذها، يتمتع بها العبد وقتاً قصيراً، محشواً بالمنغصات، ممزوجاً بالمكدرات، ويتزين به الإنسان زماناً يسيرا للفخر والرياء، ثم يزول ذلك سريعا، ويعقب الحسرة والندامة: (وما أوتيتم من شيء فمتاع الحياة الدنيا وزينتها وما عند الله خير وأبقى أفلا تعقلون).\nفما عند الله من النعيم المقيم، والعيش الهني، والقصور والسرور خير وأبقى في صفته وكميته، وهو دائم أبدًا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3876",
+   "sentences": [
+    "Itumọ hadith yii ni pe: ti o ba fẹ mọ otitọ ayé ni ifiwera pẹlu ọrun, fi ika rẹ bọ inu okun, lẹyin naa gbe e soke, lẹyin naa wo ohun ti o mu pada wa?",
+    "Ko mu nnkan kan pada wa ni ifiwera pẹlu okun; eyi ni itumọ ayé ni ifiwera pẹlu ọrun, ninu kikuru asiko rẹ ati pipare igbadun rẹ, ati wiwa titi lailai ọrun ati wiwa titi lailai igbadun rẹ ati idẹra rẹ: ko jẹ nnkan kan ayafi bi ipin omi ti o lẹ mọ ika ṣe ri ni ifiwera pẹlu iyoku okun.",
+    "Ọlọhun ti ọla Rẹ ga sọ pe: «فما متاع الحياة الدنيا في الآخرة إلا قليل» [9:38].",
+    "Gbogbo ohun ti a fun awọn ẹda ninu idẹra ayé ati igbadun rẹ, ẹru n jẹ igbadun rẹ fun igba kukuru, ti o kun fun awọn ohun ti n ba inu jẹ, ti o si dapọ mọ awọn wahala, eniyan si n fi i ṣe ọṣọ fun igba diẹ fun iyanran ati ṣekarimi, lẹyin naa iyẹn yoo yara pare, yoo si fi abamọ ati ibanujẹ silẹ lẹyin: \"Kò sí ohun tí A fún yín bí kò ṣe nítorí ìgbádùn ayé àti ọ̀ṣọ́ rẹ̀. Ohun tó ń bẹ lọ́dọ̀ Allāhu lóore jùlọ, ó sì máa wà títí láéláé. Nítorí náà, ṣé ẹ kò níí ṣe làákàyè ni?\" [28:60].",
+    "Ohun ti o wa lọdọ Ọlọhun ninu idẹra ti o duro, igbe aye ti o dun, awọn aafin ati idunnu, lo loore julọ, o si wa titi ju ni iroyin rẹ ati iye rẹ, yoo si maa wa titi lailai."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "Itumọ hadith yii ni pe: ti o ba fẹ mọ otitọ ayé ni ifiwera pẹlu ọrun, fi ika rẹ bọ inu okun, lẹyin naa gbe e soke, lẹyin naa wo ohun ti o mu pada wa?\n\nKo mu nnkan kan pada wa ni ifiwera pẹlu okun; eyi ni itumọ ayé ni ifiwera pẹlu ọrun, ninu kikuru asiko rẹ ati pipare igbadun rẹ, ati wiwa titi lailai ọrun ati wiwa titi lailai igbadun rẹ ati idẹra rẹ: ko jẹ nnkan kan ayafi bi ipin omi ti o lẹ mọ ika ṣe ri ni ifiwera pẹlu iyoku okun.\n\nỌlọhun ti ọla Rẹ ga sọ pe: «فما متاع الحياة الدنيا في الآخرة إلا قليل» [9:38].\n\nGbogbo ohun ti a fun awọn ẹda ninu idẹra ayé ati igbadun rẹ, ẹru n jẹ igbadun rẹ fun igba kukuru, ti o kun fun awọn ohun ti n ba inu jẹ, ti o si dapọ mọ awọn wahala, eniyan si n fi i ṣe ọṣọ fun igba diẹ fun iyanran ati ṣekarimi, lẹyin naa iyẹn yoo yara pare, yoo si fi abamọ ati ibanujẹ silẹ lẹyin: \"Kò sí ohun tí A fún yín bí kò ṣe nítorí ìgbádùn ayé àti ọ̀ṣọ́ rẹ̀. Ohun tó ń bẹ lọ́dọ̀ Allāhu lóore jùlọ, ó sì máa wà títí láéláé. Nítorí náà, ṣé ẹ kò níí ṣe làákàyè ni?\" [28:60].\n\nOhun ti o wa lọdọ Ọlọhun ninu idẹra ti o duro, igbe aye ti o dun, awọn aafin ati idunnu, lo loore julọ, o si wa titi ju ni iroyin rẹ ati iye rẹ, yoo si maa wa titi lailai.",
+   "backSentences": [
+    "The meaning of this hadith is: if you want to know the reality of this world compared with the Hereafter, dip your finger into the sea, then lift it, then look at what it brings back?",
+    "It brings back nothing compared with the sea; this is the meaning of this world compared with the Hereafter, in the shortness of its time and the passing of its pleasure, and the lasting for ever of the Hereafter and the lasting for ever of its pleasure and its bliss: it is nothing but like the share of water that clings to the finger compared with the rest of the sea.",
+    "Allah, exalted be He, said: «فما متاع الحياة الدنيا في الآخرة إلا قليل» [9:38].",
+    "All that the creatures have been given of the bliss of this world and its pleasure, the servant enjoys it for a short time, full of things that spoil the heart and mixed with troubles, and man adorns himself with it for a little time for boasting and showing off, then that passes away quickly and leaves regret and sorrow behind: \"There is nothing you were given except for the enjoyment of this world and its adornment; what is with Allah is better and lasts for ever; so will you not use reason?\" [28:60].",
+    "What is with Allah of lasting bliss, pleasant life, palaces and joy is better, and more lasting in its quality and its quantity, and it will last for ever."
+   ],
+   "backTranslation": "The meaning of this hadith is: if you want to know the reality of this world compared with the Hereafter, dip your finger into the sea, then lift it, then look at what it brings back? It brings back nothing compared with the sea; this is the meaning of this world compared with the Hereafter, in the shortness of its time and the passing of its pleasure, and the lasting for ever of the Hereafter and the lasting for ever of its pleasure and its bliss: it is nothing but like the share of water that clings to the finger compared with the rest of the sea. Allah, exalted be He, said: «فما متاع الحياة الدنيا في الآخرة إلا قليل» [9:38]. All that the creatures have been given of the bliss of this world and its pleasure, the servant enjoys it for a short time, full of things that spoil the heart and mixed with troubles, and man adorns himself with it for a little time for boasting and showing off, then that passes away quickly and leaves regret and sorrow behind: \"There is nothing you were given except for the enjoyment of this world and its adornment; what is with Allah is better and lasts for ever; so will you not use reason?\" [28:60]. What is with Allah of lasting bliss, pleasant life, palaces and joy is better, and more lasting in its quality and its quantity, and it will last for ever.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "فما متاع الحياة الدنيا في الآخرة إلا قليل"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "وما أوتيتم من شيء فمتاع الحياة الدنيا وزينتها وما عند الله خير وأبقى أفلا تعقلون",
+     "sura": 28,
+     "aya": 60,
+     "whole": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "Kò sí ohun tí A fún yín bí kò ṣe nítorí ìgbádùn ayé àti ọ̀ṣọ́ rẹ̀. Ohun tó ń bẹ lọ́dọ̀ Allāhu lóore jùlọ, ó sì máa wà títí láéláé. Nítorí náà, ṣé ẹ kò níí ṣe làákàyè ni?"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3876:benefits",
+   "hadith": "3876",
+   "field": "benefits",
+   "ar": [
+    "بيان حقيقة الدنيا أمام نعيم الآخرة، وأن نسبة نعيم الدنيا وزمانها إلى نعيم الآخرة ليس إلا مثل نسبة الماء اللاصق بإصبع أحدكم إذا غمسها في البحر.",
+    "الدنيا لا تخدع عاقلاً وإنما تغر من كان جاهلاً، فمتاعها في الآخرة قليل.",
+    "حسن تعليم النبي -صلى الله عليه وسلم- أصحابه وذلك بضرب الأمثال المقربة للمقصود."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3876",
+   "sentences": [
+    "Alaye otitọ ayé niwaju idẹra ọrun, ati pe ipin idẹra ayé ati asiko rẹ si idẹra ọrun ko ju bi ipin omi ti o lẹ mọ ika ẹnikan ninu yin nigba ti o ba ri i bọ inu okun.",
+    "Ayé ko le tan ọlọgbọn jẹ, ẹni ti o jẹ alaimọkan nikan ni o n tan jẹ, nitori igbadun rẹ ni ifiwera pẹlu ọrun kere.",
+    "Ẹkọ rere ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a fi kọ awọn Saabe rẹ, pẹlu pipa awọn owe ti o n sun erongba mọ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Alaye otitọ ayé niwaju idẹra ọrun, ati pe ipin idẹra ayé ati asiko rẹ si idẹra ọrun ko ju bi ipin omi ti o lẹ mọ ika ẹnikan ninu yin nigba ti o ba ri i bọ inu okun.",
+    "Ayé ko le tan ọlọgbọn jẹ, ẹni ti o jẹ alaimọkan nikan ni o n tan jẹ, nitori igbadun rẹ ni ifiwera pẹlu ọrun kere.",
+    "Ẹkọ rere ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a fi kọ awọn Saabe rẹ, pẹlu pipa awọn owe ti o n sun erongba mọ."
+   ],
+   "backSentences": [
+    "An explanation of the reality of this world before the bliss of the Hereafter, and that the share of the bliss of this world and its time to the bliss of the Hereafter is no more than the share of water that clings to the finger of one of you when he dips it into the sea.",
+    "This world cannot deceive the intelligent; it deceives only whoever is ignorant, for its enjoyment compared with the Hereafter is little.",
+    "The good teaching with which the Prophet, may Allah's mercy and honour be upon him, taught his Companions, by striking parables that bring the aim near."
+   ],
+   "backTranslation": "An explanation of the reality of this world before the bliss of the Hereafter, and that the share of the bliss of this world and its time to the bliss of the Hereafter is no more than the share of water that clings to the finger of one of you when he dips it into the sea. This world cannot deceive the intelligent; it deceives only whoever is ignorant, for its enjoyment compared with the Hereafter is little. The good teaching with which the Prophet, may Allah's mercy and honour be upon him, taught his Companions, by striking parables that bring the aim near.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -17282,6 +17872,14 @@
   {
    "id": "3850:benefits",
    "reason": "Benefit 4 gives, unquoted, «فقد كان ينفق إنفاق من لا يخشى الفقر», the words of HadeethEnc 3885 («فإن محمدا يعطي عطاء من لا يخشى الفقر») with one word changed; the checker gives no note (under its run threshold), and no tool keeps another hadith it did not find (the blind spot of 3703:benefits, left out in yo and ta in opus7 for the same words; ta left this row out in opus8): translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3853:sharh",
+   "reason": "Sentence 2 quotes in round brackets, after «لقوله صلى الله عليه وسلم», «إياكم والكذب، فإن الكذب يهدي إلى الفجور …» (رواه مسلم), a hadith that stands in no HadeethEnc Arabic text in our data other than this explanation; the checker printed no note on it (the round-bracket blind spot noted in hadith-opus4): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus4) and am ps ml ta (opus8). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3866:sharh",
+   "reason": "Sentence 6 quotes Ibn Abbas, may Allah be pleased with him: «كنا نسمي سورة براءة: الفاضحة» and «ما زالت تنزل ومنهم ومنهم حتى خشينا», a Companion's report that stands in no HadeethEnc Arabic text in our data (the checker asks for it to be declared; its «near 2753, 2935, 2938, 2974, 3010» are loose words only); a Companion's report with no number in our data cannot be declared in otherQuotes (OTHER_KINDS: scholar, phrase, arabic), and translating it would translate a report (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
