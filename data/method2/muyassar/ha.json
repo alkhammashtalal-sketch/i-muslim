@@ -198,6 +198,363 @@
    "reviewer": null
   },
   {
+   "id": "quran:10:8",
+   "ar": "أولئك مقرُّهم نار جهنم في الآخرة؛ جزاء بما كانوا يكسبون في دنياهم من الآثام والخطايا.",
+   "sentences": [
+    "Waɗannan, matattararsu ita ce wutar Jahannama a Lãhira;",
+    "saboda sakamakon abin da suka kasance suna aikatawa a dũniyarsu na zunubai da kurakurai."
+   ],
+   "text": "Waɗannan, matattararsu ita ce wutar Jahannama a Lãhira; saboda sakamakon abin da suka kasance suna aikatawa a dũniyarsu na zunubai da kurakurai.",
+   "backSentences": [
+    "Those, their abode is the fire of Jahannam in the Hereafter;",
+    "as recompense for what they used to do in their worldly life of sins and errors."
+   ],
+   "backTranslation": "Those, their abode is the fire of Jahannam in the Hereafter; as recompense for what they used to do in their worldly life of sins and errors.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:9",
+   "ar": "إن الذين آمنوا بالله ورسوله وعملوا الصالحات يدلهم ربهم إلى طريق الجنة ويوفقهم إلى العمل الموصل إليه؛ بسبب إيمانهم، ثم يثيبهم بدخول الجنة وإحلال رضوانه عليهم، تجري من تحتهم الأنهار في جنات النعيم.",
+   "sentences": [
+    "Lalle waɗanda suka yi imani da Allah da Manzonsa kuma suka aikata ayyuka nagari, Ubangijinsu Yana shiryar da su zuwa ga hanyar Aljanna, kuma Yana datar da su zuwa ga aikin da yake kai wa gare ta;",
+    "saboda imaninsu, sa'an nan Ya saka musu da shigar da su Aljanna da saukar da yardarsa a kansu, “ƙõramu sunã gudãna daga ƙarƙashinsu, a cikin gidãjen Aljannar ni'ima” [Sũrar Yũnus 10:9, ma'anar Alƙur'ãni ta Gummi]."
+   ],
+   "text": "Lalle waɗanda suka yi imani da Allah da Manzonsa kuma suka aikata ayyuka nagari, Ubangijinsu Yana shiryar da su zuwa ga hanyar Aljanna, kuma Yana datar da su zuwa ga aikin da yake kai wa gare ta; saboda imaninsu, sa'an nan Ya saka musu da shigar da su Aljanna da saukar da yardarsa a kansu, “ƙõramu sunã gudãna daga ƙarƙashinsu, a cikin gidãjen Aljannar ni'ima” [Sũrar Yũnus 10:9, ma'anar Alƙur'ãni ta Gummi].",
+   "backSentences": [
+    "Indeed those who believed in Allah and His Messenger and did righteous deeds, their Lord guides them to the way of Paradise, and grants them success in the deed that leads to it;",
+    "because of their faith; then He rewards them by admitting them to Paradise and sending down His good pleasure upon them, \"streams flowing from beneath them, in the gardens of the Paradise of bliss\" [10:9, translation of the meanings by Gummi]."
+   ],
+   "backTranslation": "Indeed those who believed in Allah and His Messenger and did righteous deeds, their Lord guides them to the way of Paradise, and grants them success in the deed that leads to it; because of their faith; then He rewards them by admitting them to Paradise and sending down His good pleasure upon them, \"streams flowing from beneath them, in the gardens of the Paradise of bliss\" [10:9, translation of the meanings by Gummi].",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:9",
+     "sura": 10,
+     "aya": 9,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ƙõramu sunã gudãna daga ƙarƙashinsu, a cikin gidãjen Aljannar ni'ima",
+     "ar": "تَجْرِي مِن تَحْتِهِمُ الْأَنْهَارُ فِي جَنَّاتِ النَّعِيمِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:10",
+   "ar": "دعاؤهم في الجنة التسبيح (سبحانك اللهم)، وتحية الله وملائكته لهم، وتحية بعضهم بعضًا في الجنة (سلام)، وآخر دعائهم قولهم: \"الحمد لله رب العالمين\" أي: الشكر والثناء لله خالق المخلوقات ومربِّيها بنعمه.",
+   "sentences": [
+    "Addu'arsu a cikin Aljanna tasbihi ce: “Tsarkin Ka yã Allah” [Sũrar Yũnus 10:10, ma'anar Alƙur'ãni ta Gummi], kuma gaisuwar Allah da mala'ikunsa gare su, da gaisuwar sashinsu ga sashi a cikin Aljanna: “Salãmun” [Sũrar Yũnus 10:10, ma'anar Alƙur'ãni ta Gummi], kuma ƙarshen addu'arsu faɗarsu: “Gõdiya ta tabbata ga Allah Ubangijin halittu” [Sũrar Yũnus 10:10, ma'anar Alƙur'ãni ta Gummi], wato godiya da yabo ga Allah Mahaliccin halittu, Mai renon su da ni'imominsa."
+   ],
+   "text": "Addu'arsu a cikin Aljanna tasbihi ce: “Tsarkin Ka yã Allah” [Sũrar Yũnus 10:10, ma'anar Alƙur'ãni ta Gummi], kuma gaisuwar Allah da mala'ikunsa gare su, da gaisuwar sashinsu ga sashi a cikin Aljanna: “Salãmun” [Sũrar Yũnus 10:10, ma'anar Alƙur'ãni ta Gummi], kuma ƙarshen addu'arsu faɗarsu: “Gõdiya ta tabbata ga Allah Ubangijin halittu” [Sũrar Yũnus 10:10, ma'anar Alƙur'ãni ta Gummi], wato godiya da yabo ga Allah Mahaliccin halittu, Mai renon su da ni'imominsa.",
+   "backSentences": [
+    "Their supplication in Paradise is glorification: \"Holiness be Yours, O Allah\" [10:10, translation of the meanings by Gummi], and the greeting of Allah and His angels to them, and the greeting of some of them to others in Paradise: \"Peace\" [10:10, translation of the meanings by Gummi], and the last of their supplication is their saying: \"Thanks be to Allah, the Lord of the creatures\" [10:10, translation of the meanings by Gummi], that is, thanks and praise to Allah, the Creator of the creatures, who nurtures them with His favours."
+   ],
+   "backTranslation": "Their supplication in Paradise is glorification: \"Holiness be Yours, O Allah\" [10:10, translation of the meanings by Gummi], and the greeting of Allah and His angels to them, and the greeting of some of them to others in Paradise: \"Peace\" [10:10, translation of the meanings by Gummi], and the last of their supplication is their saying: \"Thanks be to Allah, the Lord of the creatures\" [10:10, translation of the meanings by Gummi], that is, thanks and praise to Allah, the Creator of the creatures, who nurtures them with His favours.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:10",
+     "sura": 10,
+     "aya": 10,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Tsarkin Ka yã Allah",
+     "ar": "سُبْحَانَكَ اللَّهُمَّ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:10",
+     "sura": 10,
+     "aya": 10,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Salãmun",
+     "ar": "سَلَامٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:10",
+     "sura": 10,
+     "aya": 10,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Gõdiya ta tabbata ga Allah Ubangijin halittu",
+     "ar": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:11",
+   "ar": "ولو يعجِّل الله للناس إجابة دعائهم في الشر كاستعجاله لهم في الخير بالإجابة لهلكوا، فنترك الذين لا يخافون عقابنا، ولا يوقنون بالبعث والنشور في تمرُّدهم وعتوِّهم، يترددون حائرين.",
+   "sentences": [
+    "“Kuma dã Allah Yana gaggãwa ga mutãne” [Sũrar Yũnus 10:11, ma'anar Alƙur'ãni ta Gummi] – da amsar addu'arsu a cikin sharri kamar yadda Yake gaggauta musu amsa a cikin alheri –, da sun halaka; saboda haka Muna barin waɗanda ba sa tsoron azabarmu, kuma ba sa sakankancewa da tãyar da matattu da tashinsu, a cikin taurin kansu da girman kansu, suna ta kai-komo cikin ruɗani."
+   ],
+   "text": "“Kuma dã Allah Yana gaggãwa ga mutãne” [Sũrar Yũnus 10:11, ma'anar Alƙur'ãni ta Gummi] – da amsar addu'arsu a cikin sharri kamar yadda Yake gaggauta musu amsa a cikin alheri –, da sun halaka; saboda haka Muna barin waɗanda ba sa tsoron azabarmu, kuma ba sa sakankancewa da tãyar da matattu da tashinsu, a cikin taurin kansu da girman kansu, suna ta kai-komo cikin ruɗani.",
+   "backSentences": [
+    "\"And if Allah were to hasten for the people\" [10:11, translation of the meanings by Gummi] – the answer to their supplication in evil as He hastens for them the answer in good –, they would have perished; so We leave those who do not fear Our punishment, and are not certain of the raising of the dead and their resurrection, in their obstinacy and arrogance, going to and fro in bewilderment."
+   ],
+   "backTranslation": "\"And if Allah were to hasten for the people\" [10:11, translation of the meanings by Gummi] – the answer to their supplication in evil as He hastens for them the answer in good –, they would have perished; so We leave those who do not fear Our punishment, and are not certain of the raising of the dead and their resurrection, in their obstinacy and arrogance, going to and fro in bewilderment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:11",
+     "sura": 10,
+     "aya": 11,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma dã Allah Yana gaggãwa ga mutãne",
+     "ar": "وَلَوْ يُعَجِّلُ اللَّهُ لِلنَّاسِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:12",
+   "ar": "وإذا أصاب الإنسانَ الشدةُ استغاث بنا في كشف ذلك عنه مضطجعًا لجنبه أو قاعدًا أو قائمًا، على حسب الحال التي يكون بها عند نزول ذلك الضرِّ به. فلما كشفنا عنه الشدة التي أصابته استمرَّ على طريقته الأولى قبل أن يصيبه الضر، ونسي ما كان فيه من الشدة والبلاء، وترك الشكر لربه الذي فرَّج عنه ما كان قد نزل به من البلاء، كما زُيِّن لهذا الإنسان استمراره على جحوده وعناده بعد كشف الله عنه ما كان فيه من الضر، زُيِّن للذين أسرفوا في الكذب على الله وعلى أنبيائه ما كانوا يعملون من معاصي الله والشرك به.",
+   "sentences": [
+    "Kuma idan wahala ta sami mutum, sai ya nemi taimakonmu wajen yaye masa ita, yana kwance a gefensa, ko zaune, ko a tsaye, gwargwadon halin da yake a ciki a lokacin da cutar ta sauka a kansa.",
+    "To lokacin da Muka yaye masa wahalar da ta same shi, sai ya ci gaba a kan hanyarsa ta farko kafin cutar ta same shi, ya manta da abin da yake ciki na wahala da bala'i, ya bar gode wa Ubangijinsa wanda Ya yaye masa abin da ya sauka a kansa na bala'i; kamar yadda aka ƙawata wa wannan mutum ci gaba a kan musunsa da taurin kansa bayan Allah Ya yaye masa cutar da yake ciki, haka aka ƙawata wa waɗanda suka yi ɓarna wajen yi wa Allah da Annabawansa ƙarya abin da suka kasance suna aikatawa na saɓon Allah da shirka da Shi."
+   ],
+   "text": "Kuma idan wahala ta sami mutum, sai ya nemi taimakonmu wajen yaye masa ita, yana kwance a gefensa, ko zaune, ko a tsaye, gwargwadon halin da yake a ciki a lokacin da cutar ta sauka a kansa. To lokacin da Muka yaye masa wahalar da ta same shi, sai ya ci gaba a kan hanyarsa ta farko kafin cutar ta same shi, ya manta da abin da yake ciki na wahala da bala'i, ya bar gode wa Ubangijinsa wanda Ya yaye masa abin da ya sauka a kansa na bala'i; kamar yadda aka ƙawata wa wannan mutum ci gaba a kan musunsa da taurin kansa bayan Allah Ya yaye masa cutar da yake ciki, haka aka ƙawata wa waɗanda suka yi ɓarna wajen yi wa Allah da Annabawansa ƙarya abin da suka kasance suna aikatawa na saɓon Allah da shirka da Shi.",
+   "backSentences": [
+    "And when hardship strikes a person, he calls on Us for help to remove it from him, lying on his side, or sitting, or standing, according to the state he is in when that harm comes down on him.",
+    "Then when We remove from him the hardship that struck him, he carries on in his former way before the harm struck him, forgets the hardship and trial he was in, and leaves off thanking his Lord who relieved him of the trial that had come down on him; just as this person's persisting in his denial and obstinacy after Allah removed from him the harm he was in was made to seem fair to him, so was made to seem fair to those who went to excess in lying against Allah and His prophets what they used to do of disobedience to Allah and associating partners with Him."
+   ],
+   "backTranslation": "And when hardship strikes a person, he calls on Us for help to remove it from him, lying on his side, or sitting, or standing, according to the state he is in when that harm comes down on him. Then when We remove from him the hardship that struck him, he carries on in his former way before the harm struck him, forgets the hardship and trial he was in, and leaves off thanking his Lord who relieved him of the trial that had come down on him; just as this person's persisting in his denial and obstinacy after Allah removed from him the harm he was in was made to seem fair to him, so was made to seem fair to those who went to excess in lying against Allah and His prophets what they used to do of disobedience to Allah and associating partners with Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:13",
+   "ar": "ولقد أهلكنا الأمم التي كذَّبت رسل الله من قبلكم -أيها المشركون بربهم- لـمَّا أشركوا، وجاءتهم رسلهم من عند الله بالمعجزات الواضحات والحجج التي تبين صدق مَن جاء بها، فلم تكن هذه الأمم التي أهلكناها لتصدق رسلها وتنقاد لها، فاستحقوا الهلاك، ومثل ذلك الإهلاك نجزي كل مجرم متجاوز حدود الله.",
+   "sentences": [
+    "Kuma haƙiƙa Mun halakar da al'ummomin da suka ƙaryata Manzannin Allah a gabaninku – ya ku mushirikai game da Ubangijinsu – a lokacin da suka yi shirki, kuma Manzanninsu suka zo musu daga wurin Allah da mu'ujizozi bayyanannu da hujjoji masu bayyana gaskiyar wanda ya zo da su, amma waɗannan al'ummomi da Muka halakar ba su kasance masu gaskata Manzanninsu da biyayya gare su ba, sai suka cancanci halaka; kuma kamar wannan halakarwa ne Muke saka wa kowane mai laifi mai ƙetare iyakokin Allah."
+   ],
+   "text": "Kuma haƙiƙa Mun halakar da al'ummomin da suka ƙaryata Manzannin Allah a gabaninku – ya ku mushirikai game da Ubangijinsu – a lokacin da suka yi shirki, kuma Manzanninsu suka zo musu daga wurin Allah da mu'ujizozi bayyanannu da hujjoji masu bayyana gaskiyar wanda ya zo da su, amma waɗannan al'ummomi da Muka halakar ba su kasance masu gaskata Manzanninsu da biyayya gare su ba, sai suka cancanci halaka; kuma kamar wannan halakarwa ne Muke saka wa kowane mai laifi mai ƙetare iyakokin Allah.",
+   "backSentences": [
+    "And indeed We destroyed the nations that denied the Messengers of Allah before you – O you who associate partners with your Lord – when they associated partners, and their Messengers came to them from Allah with clear miracles and proofs showing the truthfulness of the one who brought them, but these nations that We destroyed were not ones to believe their Messengers and yield to them, so they deserved destruction; and like that destruction We recompense every criminal who oversteps the limits of Allah."
+   ],
+   "backTranslation": "And indeed We destroyed the nations that denied the Messengers of Allah before you – O you who associate partners with your Lord – when they associated partners, and their Messengers came to them from Allah with clear miracles and proofs showing the truthfulness of the one who brought them, but these nations that We destroyed were not ones to believe their Messengers and yield to them, so they deserved destruction; and like that destruction We recompense every criminal who oversteps the limits of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:14",
+   "ar": "ثم جعلناكم -أيها الناس- خَلَفًا في الأرض من بعد القرون الـمُهْلَكة، لننظر كيف تعملون: أخيرًا أم شرًا، فنجازيكم بذلك حسب عملكم.",
+   "sentences": [
+    "Sa'an nan – ya ku mutane – “Muka sanya ku mãsu mayẽwa a cikin ƙasa daga bãyansu, dõmin Mu ga yãya kuke aikatãwa” [Sũrar Yũnus 10:14, ma'anar Alƙur'ãni ta Gummi] – bayan al'ummomin da aka halakar –: alheri ko sharri, sai Mu saka muku da shi gwargwadon aikinku."
+   ],
+   "text": "Sa'an nan – ya ku mutane – “Muka sanya ku mãsu mayẽwa a cikin ƙasa daga bãyansu, dõmin Mu ga yãya kuke aikatãwa” [Sũrar Yũnus 10:14, ma'anar Alƙur'ãni ta Gummi] – bayan al'ummomin da aka halakar –: alheri ko sharri, sai Mu saka muku da shi gwargwadon aikinku.",
+   "backSentences": [
+    "Then – O people – \"We made you successors in the land after them, so that We see how you act\" [10:14, translation of the meanings by Gummi] – after the destroyed generations –: good or evil, and We recompense you for it according to your deeds."
+   ],
+   "backTranslation": "Then – O people – \"We made you successors in the land after them, so that We see how you act\" [10:14, translation of the meanings by Gummi] – after the destroyed generations –: good or evil, and We recompense you for it according to your deeds.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:14",
+     "sura": 10,
+     "aya": 14,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Muka sanya ku mãsu mayẽwa a cikin ƙasa daga bãyansu, dõmin Mu ga yãya kuke aikatãwa",
+     "ar": "جَعَلْنَاكُمْ خَلَائِفَ فِي الْأَرْضِ مِن بَعْدِهِمْ لِنَنظُرَ كَيْفَ تَعْمَلُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:16",
+   "ar": "قل لهم -أيها الرسول-: لو شاء الله ما تلوت هذا القرآن عليكم، ولا أعلمكم الله به، فاعلموا أنه الحق من الله، فإنكم تعلمون أنني مكثت فيكم زمنًا طويلا من قبل أن يوحيه إليَّ ربي، ومن قبل أن أتلوه عليكم، أفلا تستعملون عقولكم بالتدبر والتفكر؟",
+   "sentences": [
+    "Ka ce musu – ya Manzo –: “Dã Allah Ya so dã ban karanta shi ba a kanku” [Sũrar Yũnus 10:16, ma'anar Alƙur'ãni ta Gummi] – wannan Alƙur'ani –, kuma da Allah bai sanar da ku shi ba; saboda haka ku sani cewa shi gaskiya ne daga Allah, domin kun sani cewa na zauna a cikinku zamani mai tsawo kafin Ubangijina Ya yi mini wahayinsa, kuma kafin in karanta muku shi; shin ba za ku yi amfani da hankalinku ba ta hanyar lura da tunani?"
+   ],
+   "text": "Ka ce musu – ya Manzo –: “Dã Allah Ya so dã ban karanta shi ba a kanku” [Sũrar Yũnus 10:16, ma'anar Alƙur'ãni ta Gummi] – wannan Alƙur'ani –, kuma da Allah bai sanar da ku shi ba; saboda haka ku sani cewa shi gaskiya ne daga Allah, domin kun sani cewa na zauna a cikinku zamani mai tsawo kafin Ubangijina Ya yi mini wahayinsa, kuma kafin in karanta muku shi; shin ba za ku yi amfani da hankalinku ba ta hanyar lura da tunani?",
+   "backSentences": [
+    "Say to them – O Messenger –: \"Had Allah willed, I would not have recited it to you\" [10:16, translation of the meanings by Gummi] – this Qur'an –, and Allah would not have made it known to you; so know that it is the truth from Allah, for you know that I stayed among you a long time before my Lord revealed it to me, and before I recited it to you; will you not use your minds by reflecting and thinking?"
+   ],
+   "backTranslation": "Say to them – O Messenger –: \"Had Allah willed, I would not have recited it to you\" [10:16, translation of the meanings by Gummi] – this Qur'an –, and Allah would not have made it known to you; so know that it is the truth from Allah, for you know that I stayed among you a long time before my Lord revealed it to me, and before I recited it to you; will you not use your minds by reflecting and thinking?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:16",
+     "sura": 10,
+     "aya": 16,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dã Allah Ya so dã ban karanta shi ba a kanku",
+     "ar": "لَّوْ شَاءَ اللَّهُ مَا تَلَوْتُهُ عَلَيْكُمْ",
+     "edge": "وَلَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:17",
+   "ar": "لا أحد أشد ظلمًا ممن اختلق على الله الكذب أو كذَّب بآياته إنه لا ينجح مَن كذَّب أنبياء الله ورسله، ولا ينالون الفلاح.",
+   "sentences": [
+    "Babu wanda ya fi zalunci daga wanda ya ƙirƙira wa Allah ƙarya, ko ya ƙaryata ãyoyinSa; lalle wanda ya ƙaryata Annabawan Allah da Manzanninsa ba ya cin nasara, kuma ba sa samun babban rabo."
+   ],
+   "text": "Babu wanda ya fi zalunci daga wanda ya ƙirƙira wa Allah ƙarya, ko ya ƙaryata ãyoyinSa; lalle wanda ya ƙaryata Annabawan Allah da Manzanninsa ba ya cin nasara, kuma ba sa samun babban rabo.",
+   "backSentences": [
+    "No one is more unjust than one who invents a lie against Allah, or denies His signs; indeed whoever denies the prophets of Allah and His messengers does not succeed, and they will not attain prosperity."
+   ],
+   "backTranslation": "No one is more unjust than one who invents a lie against Allah, or denies His signs; indeed whoever denies the prophets of Allah and His messengers does not succeed, and they will not attain prosperity.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:18",
+   "ar": "ويعبد هؤلاء المشركون من دون الله ما لا يضرهم شيئًا، ولا ينفعهم في الدنيا والآخرة، ويقولون: إنما نعبدهم ليشفعوا لنا عند الله، قل لهم -أيها الرسول-: أتخبرون الله تعالى بشيء لا يعلمه مِن أمر هؤلاء الشفعاء في السموات أو في الأرض؟ فإنه لو كان فيهما شفعاء يشفعون لكم عنده لكان أعلم بهم منكم، فالله تعالى منزَّه عما يفعله هؤلاء المشركون من إشراكهم في عبادته ما لا يضر ولا ينفع.",
+   "sentences": [
+    "“Kuma sunã bautã wa, baicin Allah, abin da bã ya cũtar dasu kuma bã ya amfãninsu” [Sũrar Yũnus 10:18, ma'anar Alƙur'ãni ta Gummi] – waɗannan mushirikai, ba ya cutar da su da komai, kuma ba ya amfanar su a dũniya da Lãhira –, kuma suna cewa: muna bauta musu ne kawai domin su yi mana ceto a wurin Allah; ka ce musu – ya Manzo –: shin kuna ba Allah – Maɗaukaki – labarin wani abu da bai sani ba na al'amarin waɗannan masu ceto a cikin sammai ko a cikin ƙasa?",
+    "Domin da akwai masu ceto a cikinsu da za su yi muku ceto a wurinsa, da Shi ne Ya fi ku sanin su; to Allah – Maɗaukaki – Ya tsarkaka daga abin da waɗannan mushirikai suke aikatawa na haɗa Shi a cikin bautarsa da abin da ba ya cutarwa kuma ba ya amfanarwa."
+   ],
+   "text": "“Kuma sunã bautã wa, baicin Allah, abin da bã ya cũtar dasu kuma bã ya amfãninsu” [Sũrar Yũnus 10:18, ma'anar Alƙur'ãni ta Gummi] – waɗannan mushirikai, ba ya cutar da su da komai, kuma ba ya amfanar su a dũniya da Lãhira –, kuma suna cewa: muna bauta musu ne kawai domin su yi mana ceto a wurin Allah; ka ce musu – ya Manzo –: shin kuna ba Allah – Maɗaukaki – labarin wani abu da bai sani ba na al'amarin waɗannan masu ceto a cikin sammai ko a cikin ƙasa? Domin da akwai masu ceto a cikinsu da za su yi muku ceto a wurinsa, da Shi ne Ya fi ku sanin su; to Allah – Maɗaukaki – Ya tsarkaka daga abin da waɗannan mushirikai suke aikatawa na haɗa Shi a cikin bautarsa da abin da ba ya cutarwa kuma ba ya amfanarwa.",
+   "backSentences": [
+    "\"And they worship, besides Allah, what does not harm them and does not benefit them\" [10:18, translation of the meanings by Gummi] – these polytheists, it does not harm them in anything, nor benefit them in this world and the Hereafter –, and they say: we only worship them so that they intercede for us with Allah; say to them – O Messenger –: do you inform Allah – the Exalted – of something He does not know about these intercessors in the heavens or on the earth?",
+    "For if there were intercessors in them who would intercede for you with Him, He would know them better than you; so Allah – the Exalted – is far above what these polytheists do of associating with Him in His worship what neither harms nor benefits."
+   ],
+   "backTranslation": "\"And they worship, besides Allah, what does not harm them and does not benefit them\" [10:18, translation of the meanings by Gummi] – these polytheists, it does not harm them in anything, nor benefit them in this world and the Hereafter –, and they say: we only worship them so that they intercede for us with Allah; say to them – O Messenger –: do you inform Allah – the Exalted – of something He does not know about these intercessors in the heavens or on the earth? For if there were intercessors in them who would intercede for you with Him, He would know them better than you; so Allah – the Exalted – is far above what these polytheists do of associating with Him in His worship what neither harms nor benefits.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:18",
+     "sura": 10,
+     "aya": 18,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma sunã bautã wa, baicin Allah, abin da bã ya cũtar dasu kuma bã ya amfãninsu",
+     "ar": "وَيَعْبُدُونَ مِن دُونِ اللَّهِ مَا لَا يَضُرُّهُمْ وَلَا يَنفَعُهُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:19",
+   "ar": "كان الناس على دين واحد وهو الإسلام، ثم اختلفوا بعد ذلك، فكفر بعضهم، وثبت بعضهم على الحق. ولولا كلمة سبقت من الله بإمهال العاصين وعدم معاجلتهم بذنوبهم لقُضِيَ بينهم: بأن يُهْلك أهل الباطل منهم، وينجي أهل الحق.",
+   "sentences": [
+    "Mutane sun kasance a kan addini guda, wato Musulunci, sa'an nan suka saɓa wa juna bayan haka, sai wasunsu suka kafirta, wasunsu kuma suka tabbata a kan gaskiya.",
+    "Kuma ba don wata kalma da ta gabata daga Allah ta jinkirta wa masu saɓo da rashin gaggauta musu azaba saboda zunubansu ba, da an yi hukunci a tsakaninsu: ta hanyar halakar da ma'abota ƙarya daga cikinsu, da tsirar da ma'abota gaskiya."
+   ],
+   "text": "Mutane sun kasance a kan addini guda, wato Musulunci, sa'an nan suka saɓa wa juna bayan haka, sai wasunsu suka kafirta, wasunsu kuma suka tabbata a kan gaskiya. Kuma ba don wata kalma da ta gabata daga Allah ta jinkirta wa masu saɓo da rashin gaggauta musu azaba saboda zunubansu ba, da an yi hukunci a tsakaninsu: ta hanyar halakar da ma'abota ƙarya daga cikinsu, da tsirar da ma'abota gaskiya.",
+   "backSentences": [
+    "The people were upon one religion, which is Islam, then they differed after that, and some of them disbelieved, and some of them stood firm on the truth.",
+    "And were it not for a word that went before from Allah, granting respite to the disobedient and not hastening punishment on them for their sins, it would have been judged between them: by destroying the people of falsehood among them, and saving the people of truth."
+   ],
+   "backTranslation": "The people were upon one religion, which is Islam, then they differed after that, and some of them disbelieved, and some of them stood firm on the truth. And were it not for a word that went before from Allah, granting respite to the disobedient and not hastening punishment on them for their sins, it would have been judged between them: by destroying the people of falsehood among them, and saving the people of truth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:20",
+   "ar": "ويقول هؤلاء الكفرة المعاندون: هلاَّ أُنزل على محمد علم ودليل، وآية حسية من ربه نعلم بها أنه على حق فيما يقول، فقل لهم -أيها الرسول-: لا يعلم الغيب أحد إلا الله، فإن شاء فعل وإن شاء لم يفعل، فانتظروا -أيها القوم- قضاء الله بيننا وبينكم بتعجيل عقوبته للمبطل منا، ونصرة صاحب الحق، إني منتظر ذلك.",
+   "sentences": [
+    "Kuma waɗannan kafirai masu taurin kai suna cewa: don me ba a saukar wa Muhammadu wata alama da dalili ba, da wata ãya ta zahiri daga Ubangijinsa, wadda za mu san cewa yana kan gaskiya a cikin abin da yake faɗa? To ka ce musu – ya Manzo –: babu wanda ya san gaibi sai Allah, idan Ya so sai Ya yi, idan kuma Ya so sai Ya ƙi yi; to ku jira – ya ku mutane – hukuncin Allah a tsakaninmu da ku ta hanyar gaggauta azabarsa ga mai ƙarya daga cikinmu, da taimakon mai gaskiya; lalle ni ina jiran haka."
+   ],
+   "text": "Kuma waɗannan kafirai masu taurin kai suna cewa: don me ba a saukar wa Muhammadu wata alama da dalili ba, da wata ãya ta zahiri daga Ubangijinsa, wadda za mu san cewa yana kan gaskiya a cikin abin da yake faɗa? To ka ce musu – ya Manzo –: babu wanda ya san gaibi sai Allah, idan Ya so sai Ya yi, idan kuma Ya so sai Ya ƙi yi; to ku jira – ya ku mutane – hukuncin Allah a tsakaninmu da ku ta hanyar gaggauta azabarsa ga mai ƙarya daga cikinmu, da taimakon mai gaskiya; lalle ni ina jiran haka.",
+   "backSentences": [
+    "And these obstinate disbelievers say: why has there not been sent down to Muhammad a token and evidence, a perceptible sign from his Lord, by which we would know that he is upon the truth in what he says? So say to them – O Messenger –: no one knows the unseen but Allah; if He wills He does it, and if He wills He does not; so wait – O people – for the judgment of Allah between us and you by His hastening His punishment on the one of us who is false, and His help to the one who is in the right; indeed I am waiting for that."
+   ],
+   "backTranslation": "And these obstinate disbelievers say: why has there not been sent down to Muhammad a token and evidence, a perceptible sign from his Lord, by which we would know that he is upon the truth in what he says? So say to them – O Messenger –: no one knows the unseen but Allah; if He wills He does it, and if He wills He does not; so wait – O people – for the judgment of Allah between us and you by His hastening His punishment on the one of us who is false, and His help to the one who is in the right; indeed I am waiting for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:11:1",
    "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
