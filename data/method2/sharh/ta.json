@@ -11543,6 +11543,159 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3624:sharh",
+   "hadith": "3624",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم في هذا الحديث عن فضل المجاهدين في سبيله وأن الله تعالى قد أعَدَّ لهم في الجنة مائة درجة ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3624",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் இந்த ஹதீஸில் அவனது பாதையில் போரிடுபவர்களின் சிறப்பைப் பற்றியும், உயர்ந்தவனாகிய அல்லாஹ் அவர்களுக்காக «في الجنة مائة درجة» தயார் செய்துள்ளான் என்பதையும் அறிவிக்கிறார்கள்: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் இந்த ஹதீஸில் அவனது பாதையில் போரிடுபவர்களின் சிறப்பைப் பற்றியும், உயர்ந்தவனாகிய அல்லாஹ் அவர்களுக்காக «في الجنة مائة درجة» தயார் செய்துள்ளான் என்பதையும் அறிவிக்கிறார்கள்: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض».",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells in this hadith of the merit of those who strive in His path, and that Allah the Exalted has prepared for them «في الجنة مائة درجة»: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells in this hadith of the merit of those who strive in His path, and that Allah the Exalted has prepared for them «في الجنة مائة درجة»: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "في الجنة مائة درجة",
+    "ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض"
+   ],
+   "keptMore": [
+    {
+     "ar": "في الجنة مائة درجة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3624:benefits",
+   "hadith": "3624",
+   "field": "benefits",
+   "ar": [
+    "عظيم ما أعد الله للمجاهدين من جزيل الثواب ورفيع المقامات في الجنة.",
+    "بيان لعظم الجنة، وما فيها من نعيم أعد للمجاهدين في سبيله.",
+    "بيان منازل الجنة وأنها درجات، كل امرئ يأخذ مكانه فيها على قدر عمله.",
+    "في الحديث إشارة إلى أن هذه الدرجة قد يحصل عليها غير المجاهد، وذلك إما بالنية أو بالأعمال الصالحة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3624",
+   "sentences": [
+    "போரிடுபவர்களுக்கு அல்லாஹ் தயார் செய்துள்ள மகத்தான கூலி, சொர்க்கத்தில் உள்ள உயர்ந்த அந்தஸ்துகள் ஆகியவற்றின் மகத்துவம்.",
+    "சொர்க்கத்தின் மகத்துவத்தையும், அவனது பாதையில் போரிடுபவர்களுக்குத் தயார் செய்யப்பட்டுள்ள அதிலுள்ள இன்பங்களையும் விளக்குதல்.",
+    "சொர்க்கத்தின் தங்குமிடங்கள் படித்தரங்கள் என்பதையும், ஒவ்வொருவரும் தம் செயலின் அளவுக்கு ஏற்ப அதில் தம் இடத்தைப் பெறுவார் என்பதையும் விளக்குதல்.",
+    "போரிடாதவரும் எண்ணத்தாலோ நற்செயல்களாலோ இந்தப் படித்தரத்தை அடையக்கூடும் என்பதற்கு ஹதீஸில் சுட்டிக்காட்டுதல் உள்ளது."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "போரிடுபவர்களுக்கு அல்லாஹ் தயார் செய்துள்ள மகத்தான கூலி, சொர்க்கத்தில் உள்ள உயர்ந்த அந்தஸ்துகள் ஆகியவற்றின் மகத்துவம்.",
+    "சொர்க்கத்தின் மகத்துவத்தையும், அவனது பாதையில் போரிடுபவர்களுக்குத் தயார் செய்யப்பட்டுள்ள அதிலுள்ள இன்பங்களையும் விளக்குதல்.",
+    "சொர்க்கத்தின் தங்குமிடங்கள் படித்தரங்கள் என்பதையும், ஒவ்வொருவரும் தம் செயலின் அளவுக்கு ஏற்ப அதில் தம் இடத்தைப் பெறுவார் என்பதையும் விளக்குதல்.",
+    "போரிடாதவரும் எண்ணத்தாலோ நற்செயல்களாலோ இந்தப் படித்தரத்தை அடையக்கூடும் என்பதற்கு ஹதீஸில் சுட்டிக்காட்டுதல் உள்ளது."
+   ],
+   "backSentences": [
+    "The greatness of the abundant reward and lofty stations in Paradise that Allah has prepared for those who strive.",
+    "An explanation of the greatness of Paradise, and of the bliss in it prepared for those who strive in His path.",
+    "An explanation of the stations of Paradise, that they are degrees, and each person takes his place in it according to his deeds.",
+    "In the hadith is an indication that this degree may be attained by one who does not fight, either by intention or by righteous deeds."
+   ],
+   "backTranslation": "The greatness of the abundant reward and lofty stations in Paradise that Allah has prepared for those who strive. An explanation of the greatness of Paradise, and of the bliss in it prepared for those who strive in His path. An explanation of the stations of Paradise, that they are degrees, and each person takes his place in it according to his deeds. In the hadith is an indication that this degree may be attained by one who does not fight, either by intention or by righteous deeds.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.jannah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3625:sharh",
+   "hadith": "3625",
+   "field": "sharh",
+   "ar": "في كل ليلة ساعة يُستجاب فيها الدعاء، فلا يصادفها عبد مسلم لا يدعو فيها بمحرم إلا استجاب الله دعاءه، وهي ثلث الليل الآخر، كما في النصوص الصحيحة الأخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3625",
+   "sentences": [
+    "ஒவ்வொரு இரவிலும் துஆ ஏற்கப்படும் ஒரு நேரம் உண்டு; அதில் தடுக்கப்பட்டதைக் கேட்காத ஒரு முஸ்லிம் அடியார் அந்நேரத்தை அடைந்தால், அல்லாஹ் அவரது துஆவை ஏற்காமல் இருப்பதில்லை; அது இரவின் கடைசி மூன்றில் ஒரு பகுதியாகும், மற்ற ஸஹீஹான ஆதாரங்களில் உள்ளது போல."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ஒவ்வொரு இரவிலும் துஆ ஏற்கப்படும் ஒரு நேரம் உண்டு; அதில் தடுக்கப்பட்டதைக் கேட்காத ஒரு முஸ்லிம் அடியார் அந்நேரத்தை அடைந்தால், அல்லாஹ் அவரது துஆவை ஏற்காமல் இருப்பதில்லை; அது இரவின் கடைசி மூன்றில் ஒரு பகுதியாகும், மற்ற ஸஹீஹான ஆதாரங்களில் உள்ளது போல.",
+   "backSentences": [
+    "Every night there is an hour in which supplication is answered; no Muslim servant who does not supplicate in it for something forbidden meets it without Allah answering his supplication; it is the last third of the night, as in the other sound texts."
+   ],
+   "backTranslation": "Every night there is an hour in which supplication is answered; no Muslim servant who does not supplicate in it for something forbidden meets it without Allah answering his supplication; it is the last third of the night, as in the other sound texts.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3625:benefits",
+   "hadith": "3625",
+   "field": "benefits",
+   "ar": [
+    "الحث على القيام في الليل، أي ساعة من ساعاته.",
+    "إثبات ساعة الإجابة في كل ليلة، وذلك في الثلث الأخير منها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3625",
+   "sentences": [
+    "இரவில், அதன் எந்த நேரத்திலாவது தொழுகைக்காக நிற்பதற்கு ஆர்வமூட்டுதல்.",
+    "ஒவ்வொரு இரவிலும் பதிலளிக்கப்படும் நேரம் உண்டு என்பதை உறுதிப்படுத்துதல்; அது அதன் கடைசி மூன்றில் ஒரு பகுதியில் உள்ளது."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "இரவில், அதன் எந்த நேரத்திலாவது தொழுகைக்காக நிற்பதற்கு ஆர்வமூட்டுதல்.",
+    "ஒவ்வொரு இரவிலும் பதிலளிக்கப்படும் நேரம் உண்டு என்பதை உறுதிப்படுத்துதல்; அது அதன் கடைசி மூன்றில் ஒரு பகுதியில் உள்ளது."
+   ],
+   "backSentences": [
+    "Urging to stand in prayer at night, at any of its hours.",
+    "Affirming the hour of answering in every night, which is in its last third."
+   ],
+   "backTranslation": "Urging to stand in prayer at night, at any of its hours. Affirming the hour of answering in every night, which is in its last third.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
