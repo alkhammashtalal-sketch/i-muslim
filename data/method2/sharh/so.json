@@ -14297,6 +14297,287 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3584:sharh",
+   "hadith": "3584",
+   "field": "sharh",
+   "ar": "أخبر النبي صلى الله عليه وسلم أن الحياة الدنيا للمؤمن كالسجن لالتزامه بالتكاليف الشرعية من فعل المأمور وترك المحذور، فإذا مات استراح من هذا وانقلب إلى ما أعد الله تعالى له من النعيم الدائم، وهي للكافر كالجنة؛ لأنه يفعل فيها كل ما تشتهيه نفسه ويأمره به هواه، فإذا مات انقلب إلى ما أعد الله تعالى له يوم القيامة من العذاب المقيم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3584",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in nolosha aduunka ay muuminka u tahay sida xabsi, maadaama uu ku xiran yahay waajibaadka shareecada, oo ah samaynta waxa la amray iyo ka tagidda waxa la reebay; markuu dhinto wuu ka nasanayaa taas, wuxuuna u wareegayaa waxa Ilaahay ee sarreeya u diyaariyay oo ah nicmo joogto ah; gaalkase aduunku wuxuu u yahay sida Janada;",
+    "maxaa yeelay wuxuu ku sameeyaa wax kasta oo naftiisu jeceshahay oo hawadiisu ku amarto; markuu dhintana wuxuu u wareegayaa waxa Ilaahay ee sarreeya u diyaariyay Maalinta Qiyaamaha oo ah cadaab joogto ah."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in nolosha aduunka ay muuminka u tahay sida xabsi, maadaama uu ku xiran yahay waajibaadka shareecada, oo ah samaynta waxa la amray iyo ka tagidda waxa la reebay; markuu dhinto wuu ka nasanayaa taas, wuxuuna u wareegayaa waxa Ilaahay ee sarreeya u diyaariyay oo ah nicmo joogto ah; gaalkase aduunku wuxuu u yahay sida Janada; maxaa yeelay wuxuu ku sameeyaa wax kasta oo naftiisu jeceshahay oo hawadiisu ku amarto; markuu dhintana wuxuu u wareegayaa waxa Ilaahay ee sarreeya u diyaariyay Maalinta Qiyaamaha oo ah cadaab joogto ah.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that the life of this world is for the believer like a prison, since he is bound by the duties of the Sharia, which are doing what is commanded and leaving what is forbidden; when he dies he rests from this and moves on to what Allah the Exalted has prepared for him of lasting bliss; but for the disbeliever this world is like Paradise;",
+    "because he does in it everything his soul desires and his whim commands him; and when he dies he moves on to what Allah the Exalted has prepared for him on the Day of Resurrection of lasting punishment."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that the life of this world is for the believer like a prison, since he is bound by the duties of the Sharia, which are doing what is commanded and leaving what is forbidden; when he dies he rests from this and moves on to what Allah the Exalted has prepared for him of lasting bliss; but for the disbeliever this world is like Paradise; because he does in it everything his soul desires and his whim commands him; and when he dies he moves on to what Allah the Exalted has prepared for him on the Day of Resurrection of lasting punishment.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.jannah",
+    "s.mumin",
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3584:benefits",
+   "hadith": "3584",
+   "field": "benefits",
+   "ar": [
+    "قال النووي: كل مؤمن مسجون ممنوع في الدنيا من الشهوات المحرمة والمكروهة، مكلف بفعل الطاعات الشاقة، فإذا مات استراح من هذا، وانقلب إلى ما أعد الله تعالى له من النعيم الدائم، والراحة الخالصة من النقصان، وأما الكافر فإنما له من ذلك ما حصل في الدنيا مع قلته وتكديره بالمنغصات، فإذا مات صار إلى العذاب الدائم، وشقاء الأبد.",
+    "قال السندي: قوله (سجن المؤمن) فإنه وإن كان في نعمة فالجنة خير له منها، (وجنة الكافر) فإنه وإن كان في مقيتة فالنار شر له منها.",
+    "هوان الدنيا على الله تعالى.",
+    "الدنيا دار ابتلاء وامتحان لأهل الإيمان.",
+    "الكافر استعجل جنته في دنياه؛ فعوقب بحرمان جنة الآخرة ونعيمها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3584",
+   "sentences": [
+    "An-Nawawi wuxuu yiri: muuminiinta mid kastaa aduunka wuxuu ku yahay maxbuus laga reebay rabitaannada xaaraanta ah iyo kuwa la nacay, waxaana lagu waajibiyay samaynta adeecooyinka adag; markuu dhinto wuu ka nasanayaa taas, wuxuuna u wareegayaa waxa Ilaahay ee sarreeya u diyaariyay oo ah nicmo joogto ah iyo raaxo ka saafi ah dhimmanaan; gaalkase wuxuu taas ka helaa oo keliya wixii aduunka ugu soo hoyday, iyadoo yar oo ay qasayaan dhibaatooyin; markuu dhintana wuxuu u gudbayaa cadaab joogto ah iyo nasiibdarro weligeed ah.",
+    "As-Sindi wuxuu yiri: erayga uu yiri «سجن المؤمن», maxaa yeelay xitaa haddii uu nicmo ku jiro, Janada ayaa uga khayr badan; «وجنة الكافر», maxaa yeelay xitaa haddii uu dhib ku jiro, naarta ayaa uga xun.",
+    "In aduunku Ilaahay ee sarreeya agtiisa ka yahay wax yar oo aan qiimo lahayn.",
+    "In aduunku yahay guri imtixaan iyo tijaabo loogu talagalay ehlu iimaanka.",
+    "Gaalku wuxuu ku degdegay Janada uu aduunkiisa ku haysto;",
+    "sidaas darteed waxaa lagu ciqaabay in laga reebo Janada aakhiro iyo nicmadeeda."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "An-Nawawi wuxuu yiri: muuminiinta mid kastaa aduunka wuxuu ku yahay maxbuus laga reebay rabitaannada xaaraanta ah iyo kuwa la nacay, waxaana lagu waajibiyay samaynta adeecooyinka adag; markuu dhinto wuu ka nasanayaa taas, wuxuuna u wareegayaa waxa Ilaahay ee sarreeya u diyaariyay oo ah nicmo joogto ah iyo raaxo ka saafi ah dhimmanaan; gaalkase wuxuu taas ka helaa oo keliya wixii aduunka ugu soo hoyday, iyadoo yar oo ay qasayaan dhibaatooyin; markuu dhintana wuxuu u gudbayaa cadaab joogto ah iyo nasiibdarro weligeed ah.",
+    "As-Sindi wuxuu yiri: erayga uu yiri «سجن المؤمن», maxaa yeelay xitaa haddii uu nicmo ku jiro, Janada ayaa uga khayr badan; «وجنة الكافر», maxaa yeelay xitaa haddii uu dhib ku jiro, naarta ayaa uga xun.",
+    "In aduunku Ilaahay ee sarreeya agtiisa ka yahay wax yar oo aan qiimo lahayn.",
+    "In aduunku yahay guri imtixaan iyo tijaabo loogu talagalay ehlu iimaanka.",
+    "Gaalku wuxuu ku degdegay Janada uu aduunkiisa ku haysto; sidaas darteed waxaa lagu ciqaabay in laga reebo Janada aakhiro iyo nicmadeeda."
+   ],
+   "backSentences": [
+    "Al-Nawawi said: every one of the believers is in this world a prisoner barred from forbidden and disliked desires, and charged with doing hard acts of obedience; when he dies he rests from this and moves on to what Allah the Exalted has prepared for him of lasting bliss and rest free of deficiency; but the disbeliever has of that only what came to him in this world, little as it is and spoiled by troubles; and when he dies he passes on to lasting punishment and everlasting misery.",
+    "Al-Sindi said: his saying «سجن المؤمن», because even if he is in blessing, Paradise is better for him than it; «وجنة الكافر», because even if he is in hardship, the Fire is worse for him than it.",
+    "That this world is a small thing of no worth with Allah the Exalted.",
+    "That this world is an abode of trial and testing for the people of faith.",
+    "The disbeliever hastened the Paradise he has in his world;",
+    "so he was punished by being barred from the Paradise of the Hereafter and its bliss."
+   ],
+   "backTranslation": "Al-Nawawi said: every one of the believers is in this world a prisoner barred from forbidden and disliked desires, and charged with doing hard acts of obedience; when he dies he rests from this and moves on to what Allah the Exalted has prepared for him of lasting bliss and rest free of deficiency; but the disbeliever has of that only what came to him in this world, little as it is and spoiled by troubles; and when he dies he passes on to lasting punishment and everlasting misery. Al-Sindi said: his saying «سجن المؤمن», because even if he is in blessing, Paradise is better for him than it; «وجنة الكافر», because even if he is in hardship, the Fire is worse for him than it. That this world is a small thing of no worth with Allah the Exalted. That this world is an abode of trial and testing for the people of faith. The disbeliever hastened the Paradise he has in his world; so he was punished by being barred from the Paradise of the Hereafter and its bliss.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.iman",
+    "s.jannah",
+    "s.nar",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "سجن المؤمن",
+    "وجنة الكافر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3586:sharh",
+   "hadith": "3586",
+   "field": "sharh",
+   "ar": "أَخْبَرَ النبيُّ صلى الله عليه وسلم أنَّ الرؤيا الصالحةَ المُفْرِحةَ في المنام مِن الله، والحُلُم وهو رؤيا ما يَكرَه ويُحْزِن فمِن الشيطان. \n\nفمَن رأى ما يَكره فَلْيَبْزُق جهة يساره، ولْيَسْتَعِذ بالله مِن شرها؛ فإنها لا تَضُرّه حيث جَعَلَ الله ما ذُكر سببًا للسلامة مِن المَكروه المُتَرَتِّب على الرؤيا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3586",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in riyada wanaagsan ee farxadda leh ee hurdada lagu arko ay Ilaahay ka timaaddo, riyada xun oo ah arkidda wax la neceb yahay oo murugo leh ay shaydaanka ka timaaddo.",
+    "Qofkii arka wax uu neceb yahay ha ku tufo dhinaca bidixdiisa, hana Ilaahay ka magan galo sharkeeda;",
+    "«فإنها لا تَضُرّه», maxaa yeelay Ilaahay wuxuu waxa la sheegay ka dhigay sabab looga badbaado xumaanta riyada ka dhalan karta."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in riyada wanaagsan ee farxadda leh ee hurdada lagu arko ay Ilaahay ka timaaddo, riyada xun oo ah arkidda wax la neceb yahay oo murugo leh ay shaydaanka ka timaaddo.\n\nQofkii arka wax uu neceb yahay ha ku tufo dhinaca bidixdiisa, hana Ilaahay ka magan galo sharkeeda; «فإنها لا تَضُرّه», maxaa yeelay Ilaahay wuxuu waxa la sheegay ka dhigay sabab looga badbaado xumaanta riyada ka dhalan karta.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that the good, gladdening dream seen in sleep is from Allah, and the bad dream, which is seeing what is disliked and saddening, is from the devil.",
+    "Whoever sees what he dislikes, let him spit towards his left side and seek refuge with Allah from its evil;",
+    "«فإنها لا تَضُرّه», because Allah made what was mentioned a means of safety from the harm that may follow the dream."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that the good, gladdening dream seen in sleep is from Allah, and the bad dream, which is seeing what is disliked and saddening, is from the devil. Whoever sees what he dislikes, let him spit towards his left side and seek refuge with Allah from its evil; «فإنها لا تَضُرّه», because Allah made what was mentioned a means of safety from the harm that may follow the dream.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.shaytan"
+   ],
+   "keptArabic": [
+    "فإنها لا تَضُرّه"
+   ],
+   "keptMore": [
+    {
+     "ar": "فإنها لا تَضُرّه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3586:benefits",
+   "hadith": "3586",
+   "field": "benefits",
+   "ar": [
+    "الرؤيا والحُلُم عبارة عمّا يراه النائم في نومِهِ مِن الأشياء، لكن غَلَبت الرؤيا على ما يراه من الخير والشيء الحسن، وغَلَب الحلم على ما يراه من الشر والقبيح ويُستعمل كلُّ واحد منهما موضع الآخر.",
+    "أقسام الرؤيا: 1- الرؤيا الصالحة، وهي رؤيا حق وبشرى من الله يراها أو ترى له، 2- حديث النَّفْس، وهي ما يُحدِّث بها الرجل نفسه في اليقظة، 3- تحزين وتخويف الشيطان وأهاويل منه ليحزن ابن آدم.",
+    "حاصل ما ذُكر من أبواب الرؤيا الصالحة ثلاث أشياء: أنْ يَحمدَ اللهَ عليها، وأن يَستبشرَ بها، وأن يَتحدث بها لكن لِمَن يُحب دون مَن يكره.",
+    "حاصل ما ذكر من أدب الرؤيا المكروهة خمسة أشياء: أن يتعوذ بالله من شرها، ومن شر الشيطان، وأن يَتْفُل حين يَهُبُّ من نومه عن يساره ثلاثًا، ولا يَذكرها لأحد أصلًا، وإذا أراد أن يَرجع لنومه يَتَحَوّل عن جنبه الذي كان عليه؛ فإنها لا تضره."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3586",
+   "sentences": [
+    "Ar-ru'yaa iyo al-xulum labaduba waxay ka dhigan yihiin waxa qofka hurdaa ku arko hurdadiisa, laakiin ar-ru'yaa waxaa inta badan loo adeegsadaa waxa khayrka iyo wanaagga ah ee uu arko, al-xulumna waxa sharka iyo foosha xun ee uu arko, mid kastana waxaa loo adeegsadaa meesha kan kale.",
+    "Noocyada riyada: 1- riyada wanaagsan, taas oo ah riyo run ah iyo bishaaro Ilaahay ka timid oo qofku arko ama loo arko, 2- hadalka nafta, taas oo ah waxa qofku naftiisa kula hadlo isagoo soo jeeda, 3- murugo gelin iyo cabsi gelin shaydaanka ka timaadda iyo waxyaabo laga argagaxo oo uu ku murugeeyo bini-aadamka.",
+    "Waxa laga soo koobay adabta riyada wanaagsan waa saddex shay: inuu Ilaahay ku mahadiyo, inuu ku bishaaraysto, iyo inuu ka sheekeeyo, laakiin uu u sheego qofka uu jecel yahay ee aanu u sheegin qofka uu neceb yahay.",
+    "Waxa laga soo koobay adabta riyada la neceb yahay waa shan shay: inuu Ilaahay ka magan galo sharkeeda iyo sharka shaydaanka, inuu bidixdiisa saddex jeer u tufo markuu hurdada ka kaco, inaanu cidna weligiis u sheegin, iyo haddii uu doonayo inuu hurdadiisa ku noqdo inuu ka rogmado dhinacii uu ku jiifay;",
+    "Sidaas darteed: «فإنها لا تضره»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Ar-ru'yaa iyo al-xulum labaduba waxay ka dhigan yihiin waxa qofka hurdaa ku arko hurdadiisa, laakiin ar-ru'yaa waxaa inta badan loo adeegsadaa waxa khayrka iyo wanaagga ah ee uu arko, al-xulumna waxa sharka iyo foosha xun ee uu arko, mid kastana waxaa loo adeegsadaa meesha kan kale.",
+    "Noocyada riyada: 1- riyada wanaagsan, taas oo ah riyo run ah iyo bishaaro Ilaahay ka timid oo qofku arko ama loo arko, 2- hadalka nafta, taas oo ah waxa qofku naftiisa kula hadlo isagoo soo jeeda, 3- murugo gelin iyo cabsi gelin shaydaanka ka timaadda iyo waxyaabo laga argagaxo oo uu ku murugeeyo bini-aadamka.",
+    "Waxa laga soo koobay adabta riyada wanaagsan waa saddex shay: inuu Ilaahay ku mahadiyo, inuu ku bishaaraysto, iyo inuu ka sheekeeyo, laakiin uu u sheego qofka uu jecel yahay ee aanu u sheegin qofka uu neceb yahay.",
+    "Waxa laga soo koobay adabta riyada la neceb yahay waa shan shay: inuu Ilaahay ka magan galo sharkeeda iyo sharka shaydaanka, inuu bidixdiisa saddex jeer u tufo markuu hurdada ka kaco, inaanu cidna weligiis u sheegin, iyo haddii uu doonayo inuu hurdadiisa ku noqdo inuu ka rogmado dhinacii uu ku jiifay; Sidaas darteed: «فإنها لا تضره»."
+   ],
+   "backSentences": [
+    "Al-ru'ya and al-hulum both stand for what the sleeper sees in his sleep, but al-ru'ya is mostly used for the good and fine things he sees, and al-hulum for the evil and ugly things he sees, and each is used in place of the other.",
+    "The kinds of dreams: 1- the good dream, which is a true dream and glad tidings from Allah that a person sees or that is seen for him, 2- the talk of the soul, which is what a person tells himself while awake, 3- saddening and frightening from the devil and terrors by which he grieves the son of Adam.",
+    "What is summed up of the manners of the good dream is three things: that he praises Allah for it, that he takes glad tidings from it, and that he tells of it, but to one he loves and not to one he dislikes.",
+    "What is summed up of the manners of the disliked dream is five things: that he seeks refuge with Allah from its evil and from the evil of the devil, that he spits to his left three times when he wakes from his sleep, that he never mentions it to anyone, and, if he wants to return to his sleep, that he turns from the side he was lying on;",
+    "Therefore: «فإنها لا تضره»."
+   ],
+   "backTranslation": "Al-ru'ya and al-hulum both stand for what the sleeper sees in his sleep, but al-ru'ya is mostly used for the good and fine things he sees, and al-hulum for the evil and ugly things he sees, and each is used in place of the other. The kinds of dreams: 1- the good dream, which is a true dream and glad tidings from Allah that a person sees or that is seen for him, 2- the talk of the soul, which is what a person tells himself while awake, 3- saddening and frightening from the devil and terrors by which he grieves the son of Adam. What is summed up of the manners of the good dream is three things: that he praises Allah for it, that he takes glad tidings from it, and that he tells of it, but to one he loves and not to one he dislikes. What is summed up of the manners of the disliked dream is five things: that he seeks refuge with Allah from its evil and from the evil of the devil, that he spits to his left three times when he wakes from his sleep, that he never mentions it to anyone, and, if he wants to return to his sleep, that he turns from the side he was lying on; Therefore: «فإنها لا تضره».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.shaytan"
+   ],
+   "keptArabic": [
+    "فإنها لا تضره"
+   ],
+   "keptMore": [
+    {
+     "ar": "فإنها لا تضره",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3592:sharh",
+   "hadith": "3592",
+   "field": "sharh",
+   "ar": "معنى الحديث: أن المتمسك بالعبادة في زمن كثرة الفتن واختلاط الأمور والاقتتال فضله كفضل من هاجر إلى النبي صلى الله عليه وسلم قبل فتح مكة؛ لأنه وافقه من حيث أن المهاجر فَرَّ بدينه ممن يَصُدُّه عنه للاعتصام بالنبي صلى الله عليه وسلم وكذا المنقطع في عبادة الله تعالى فَرَّ من الناس بِدِينه إلى الاعتصام بعبادة ربِّه، فهو في الحقيقة قد هاجر إلى ربِّه، وفرَّ من جميع خلقه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3592",
+   "sentences": [
+    "Macnaha xadiiska: qofka ku dhegan cibaadada xilliga fitnooyinku bataan, arrimuhu isku qasmaan oo dagaalku bato, fadligiisu waa sida fadliga qofkii u hijrooday Nabiga nabadgelyo iyo naxariis Allaha siiyee ka hor furashadii Makkah;",
+    "maxaa yeelay wuu la mid noqday, maadaama muhaajirku diintiisa ula cararay cidda uga celinaysa si uu ugu xirmo Nabiga nabadgelyo iyo naxariis Allaha siiyee, sidoo kale qofka isu go'ay cibaadada Ilaahay ee sarreeya wuxuu diintiisa dadka kala cararay si uu ugu xirmo cibaadada Rabbigiis; sidaas darteed runtii wuxuu u hijrooday Rabbigiis, wuxuuna ka cararay dhammaan abuurkiisa."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Macnaha xadiiska: qofka ku dhegan cibaadada xilliga fitnooyinku bataan, arrimuhu isku qasmaan oo dagaalku bato, fadligiisu waa sida fadliga qofkii u hijrooday Nabiga nabadgelyo iyo naxariis Allaha siiyee ka hor furashadii Makkah; maxaa yeelay wuu la mid noqday, maadaama muhaajirku diintiisa ula cararay cidda uga celinaysa si uu ugu xirmo Nabiga nabadgelyo iyo naxariis Allaha siiyee, sidoo kale qofka isu go'ay cibaadada Ilaahay ee sarreeya wuxuu diintiisa dadka kala cararay si uu ugu xirmo cibaadada Rabbigiis; sidaas darteed runtii wuxuu u hijrooday Rabbigiis, wuxuuna ka cararay dhammaan abuurkiisa.",
+   "backSentences": [
+    "The meaning of the hadith: the one who holds fast to worship in a time when trials abound, matters are confused and fighting is much, his merit is like the merit of one who emigrated to the Prophet, peace and blessings of Allah be upon him, before the conquest of Makkah;",
+    "because he resembles him, in that the emigrant fled with his religion from whoever turned him from it, to hold fast to the Prophet, peace and blessings of Allah be upon him; likewise the one devoted to the worship of Allah the Exalted fled from people with his religion to hold fast to the worship of his Lord; so in truth he has emigrated to his Lord, and fled from all His creation."
+   ],
+   "backTranslation": "The meaning of the hadith: the one who holds fast to worship in a time when trials abound, matters are confused and fighting is much, his merit is like the merit of one who emigrated to the Prophet, peace and blessings of Allah be upon him, before the conquest of Makkah; because he resembles him, in that the emigrant fled with his religion from whoever turned him from it, to hold fast to the Prophet, peace and blessings of Allah be upon him; likewise the one devoted to the worship of Allah the Exalted fled from people with his religion to hold fast to the worship of his Lord; so in truth he has emigrated to his Lord, and fled from all His creation.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3592:benefits",
+   "hadith": "3592",
+   "field": "benefits",
+   "ar": [
+    "الحث على العبادة والإقبال على الله تعالى أيام الفتن.",
+    "فضل العبادة زمن الفتن.",
+    "ينبغي للمسلم اعتزال مواطن الفتن والغفلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3592",
+   "sentences": [
+    "Ku boorinta cibaadada iyo u soo jeedashada Ilaahay ee sarreeya maalmaha fitnooyinka.",
+    "Fadliga cibaadada xilliga fitnooyinka.",
+    "Waxaa habboon in muslimku ka fogaado goobaha fitnooyinka iyo halmaanta."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Ku boorinta cibaadada iyo u soo jeedashada Ilaahay ee sarreeya maalmaha fitnooyinka.",
+    "Fadliga cibaadada xilliga fitnooyinka.",
+    "Waxaa habboon in muslimku ka fogaado goobaha fitnooyinka iyo halmaanta."
+   ],
+   "backSentences": [
+    "Urging worship and turning to Allah the Exalted in the days of trials.",
+    "The merit of worship in the time of trials.",
+    "The Muslim should keep away from the places of trials and heedlessness."
+   ],
+   "backTranslation": "Urging worship and turning to Allah the Exalted in the days of trials. The merit of worship in the time of trials. The Muslim should keep away from the places of trials and heedlessness.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.muslim",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -14861,6 +15142,14 @@
   {
    "id": "3576:sharh",
    "reason": "Sentence 3 quotes a narration of Ahmad and al-Nasa'i, «أن حارثة خَرَج نَظَّارا …», and sentences 7-8 one of al-Bukhari, «أجنة واحدة هي؟ إنها جِنَان كثيرة …», in quotation marks; neither stands in a HadeethEnc Arabic text in our data (the checker asks to declare them or leave the row): hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: the row is left out, as ha (opus3) and yo am ps ml ta (opus5). Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3578:sharh",
+   "reason": "Sentence 4 gives, unquoted, the angry man's reply «أَمَجنون أنا؟!», the wording of another narration of this story (al-Bukhari: «أترى بي بأس، أمجنون أنا»), not the words of this hadith («وَهَلْ بِي جُنُونٌ؟») and in no HadeethEnc Arabic text in our data; under the checker's threshold, so it gave no note: words of a narration with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3578:benefits",
+   "reason": "Benefit 9 quotes al-Nawawi on «هل ترى بي مِن جنون», the wording of another narration of this story (Muslim), not this hadith's text in our data and in no HadeethEnc Arabic text: a narration with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
