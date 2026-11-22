@@ -14138,6 +14138,167 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:118",
+   "ar": "طرده الله تعالى من رحمته. وقال الشيطان: لأتخذن مِن عبادك جزءًا معلومًا في إغوائهم قولا وعملا.",
+   "sentences": [
+    "Alle – Sarreeyaha ah – wuxuu ka eryay naxariistiisa.",
+    "Shaydaankuna wuxuu yidhi: Waxaan ka yeelan doonaa addoomahaaga qayb la yaqaan oo aan ku habaabiyo hadal iyo camal ahaanba."
+   ],
+   "text": "Alle – Sarreeyaha ah – wuxuu ka eryay naxariistiisa. Shaydaankuna wuxuu yidhi: Waxaan ka yeelan doonaa addoomahaaga qayb la yaqaan oo aan ku habaabiyo hadal iyo camal ahaanba.",
+   "backSentences": [
+    "Allah – the Exalted – drove him out of His mercy.",
+    "And the devil said: I will surely take from Your servants a known portion whom I lead astray in word and in deed."
+   ],
+   "backTranslation": "Allah – the Exalted – drove him out of His mercy. And the devil said: I will surely take from Your servants a known portion whom I lead astray in word and in deed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:120",
+   "ar": "يعد الشيطان أتباعه بالوعود الكاذبة، ويغريهم بالأماني الباطلة الخادعة، وما يَعِدهم إلا خديعة لا صحة لها، ولا دليل عليها.",
+   "sentences": [
+    "Shaydaanku wuxuu kuwa raaca u ballan qaadaa ballamo been ah, oo wuxuu ku khiyaaneeyaa rajooyin baadil ah oo dhagar ah, mana u ballan qaado waxaan ahayn khiyaano aan run lahayn, oo aan daliil lahayn."
+   ],
+   "text": "Shaydaanku wuxuu kuwa raaca u ballan qaadaa ballamo been ah, oo wuxuu ku khiyaaneeyaa rajooyin baadil ah oo dhagar ah, mana u ballan qaado waxaan ahayn khiyaano aan run lahayn, oo aan daliil lahayn.",
+   "backSentences": [
+    "The devil makes promises to those who follow him with false promises, and deceives them with vain hopes that are a trick, and he promises them nothing but a deception that has no truth, and has no proof."
+   ],
+   "backTranslation": "The devil makes promises to those who follow him with false promises, and deceives them with vain hopes that are a trick, and he promises them nothing but a deception that has no truth, and has no proof.",
+   "glossaryTerms": [
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:121",
+   "ar": "أولئك مآلهم جهنم، ولا يجدون عنها معدلا ولا ملجأً.",
+   "sentences": [
+    "Kuwaasi aayotiinkoodu waa Jahannam, kamana helaan meel ay uga leexdaan iyo meel ay magan galaan."
+   ],
+   "text": "Kuwaasi aayotiinkoodu waa Jahannam, kamana helaan meel ay uga leexdaan iyo meel ay magan galaan.",
+   "backSentences": [
+    "Those, their end is Jahannam, and they find from it no place to turn aside to and no place to take refuge in."
+   ],
+   "backTranslation": "Those, their end is Jahannam, and they find from it no place to turn aside to and no place to take refuge in.",
+   "glossaryTerms": [
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:122",
+   "ar": "والذين صَدَقوا في إيمانهم بالله تعالى، وأتبعوا الإيمان بالأعمال الصالحة سيدخلهم الله -بفضله- جنات تجري من تحت أشجارها الأنهار ماكثين فيها أبدًا، وعدا من الله تعالى الذي لا يخلف وعده. ولا أحد أصدق من الله تعالى في قوله ووعده.",
+   "sentences": [
+    "Kuwa ku run ahaa iimaankooda ay Alle – Sarreeyaha ah – rumeeyeen, oo iimaanka ku raaciyey camallada wanaagsan, Alle – fadligiisa – wuxuu galin doonaa Jannooyin ay geedahooda hoostooda webiyo ka socdaan, iyagoo ku dhex waaraya weligood; waa ballan ka yimid Alle – Sarreeyaha ah – oo aan ka bixin ballankiisa.",
+    "Ciduna kama run badna Alle – Sarreeyaha ah – hadalkiisa iyo ballankiisa."
+   ],
+   "text": "Kuwa ku run ahaa iimaankooda ay Alle – Sarreeyaha ah – rumeeyeen, oo iimaanka ku raaciyey camallada wanaagsan, Alle – fadligiisa – wuxuu galin doonaa Jannooyin ay geedahooda hoostooda webiyo ka socdaan, iyagoo ku dhex waaraya weligood; waa ballan ka yimid Alle – Sarreeyaha ah – oo aan ka bixin ballankiisa. Ciduna kama run badna Alle – Sarreeyaha ah – hadalkiisa iyo ballankiisa.",
+   "backSentences": [
+    "Those who were truthful in their faith in Allah – the Exalted –, and followed faith with righteous deeds, Allah – by His bounty – will admit them to Gardens beneath whose trees rivers flow, abiding in them forever; it is a promise from Allah – the Exalted – who does not break His promise.",
+    "And no one is more truthful than Allah – the Exalted – in His word and His promise."
+   ],
+   "backTranslation": "Those who were truthful in their faith in Allah – the Exalted –, and followed faith with righteous deeds, Allah – by His bounty – will admit them to Gardens beneath whose trees rivers flow, abiding in them forever; it is a promise from Allah – the Exalted – who does not break His promise. And no one is more truthful than Allah – the Exalted – in His word and His promise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:124",
+   "ar": "ومن يعمل من الأعمال الصالحة من ذكر أو أنثى، وهو مؤمن بالله تعالى وبما أنزل من الحق، فأولئك يدخلهم الله الجنة دار النعيم المقيم، ولا يُنْقَصون من ثواب أعمالهم شيئًا، ولو كان مقدار النقرة في ظهر النواة.",
+   "sentences": [
+    "Qofkii fala camallada wanaagsan, lab ha ahaado ama dheddig, isagoo rumeeyey Alle – Sarreeyaha ah – iyo xaqa uu soo dejiyey, kuwaasi Alle wuxuu geliyaa Jannada oo ah guriga nicmada waarta, lagamana dhimo ajarka camalladooda waxba, xataa haddii uu le’eg yahay godka yar ee dhabarka laf timireedka."
+   ],
+   "text": "Qofkii fala camallada wanaagsan, lab ha ahaado ama dheddig, isagoo rumeeyey Alle – Sarreeyaha ah – iyo xaqa uu soo dejiyey, kuwaasi Alle wuxuu geliyaa Jannada oo ah guriga nicmada waarta, lagamana dhimo ajarka camalladooda waxba, xataa haddii uu le’eg yahay godka yar ee dhabarka laf timireedka.",
+   "backSentences": [
+    "Whoever does righteous deeds, be it male or female, while he believes in Allah – the Exalted – and in the truth He sent down, those Allah admits into the Garden, which is the abode of lasting bliss, and nothing is taken away from the reward of their deeds, even if it is the size of the small hollow on the back of a date stone."
+   ],
+   "backTranslation": "Whoever does righteous deeds, be it male or female, while he believes in Allah – the Exalted – and in the truth He sent down, those Allah admits into the Garden, which is the abode of lasting bliss, and nothing is taken away from the reward of their deeds, even if it is the size of the small hollow on the back of a date stone.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:125",
+   "ar": "لا أحد أحسن دينًا ممن انقاد بقلبه وسائر جوارحه لله تعالى وحده، وهو محسن، واتبع دين إبراهيم وشرعه، مائلا عن العقائد الفاسدة والشرائع الباطلة. وقد اصطفى الله إبراهيم -عليه الصلاة والسلام- واتخذه صفيّاً من بين سائر خلقه. وفي هذه الآية، إثبات صفة الخُلّة لله -تعالى- وهي أعلى مقامات المحبة، والاصطفاء.",
+   "sentences": [
+    "Ma jiro qof diin ahaan ka fiican mid qalbigiisa iyo xubnihiisa kale oo dhan u hoggaansamay Alle – Sarreeyaha ah – keligiis, isagoo sama fale ah, oo raacay diinta Ibraahiim iyo sharcigiisa, isagoo ka leexanaya caqiidooyinka fasaadsan iyo sharciyada baadilka ah.",
+    "Alle wuxuu doortay Ibraahiim – salaadda iyo nabadgelyadu korkiisa ha ahaadeen –, oo wuxuu ka yeelay saaxiib u gaar ah oo uu ka doortay uunkiisa kale oo dhan.",
+    "Aayaddanna waxaa ku jira sugidda sifada saaxiibtinnimada gaarka ah ee Alle – Sarreeyaha ah –, taas oo ah heerka ugu sarreeya ee jaceylka, iyo sugidda doorashada."
+   ],
+   "text": "Ma jiro qof diin ahaan ka fiican mid qalbigiisa iyo xubnihiisa kale oo dhan u hoggaansamay Alle – Sarreeyaha ah – keligiis, isagoo sama fale ah, oo raacay diinta Ibraahiim iyo sharcigiisa, isagoo ka leexanaya caqiidooyinka fasaadsan iyo sharciyada baadilka ah. Alle wuxuu doortay Ibraahiim – salaadda iyo nabadgelyadu korkiisa ha ahaadeen –, oo wuxuu ka yeelay saaxiib u gaar ah oo uu ka doortay uunkiisa kale oo dhan. Aayaddanna waxaa ku jira sugidda sifada saaxiibtinnimada gaarka ah ee Alle – Sarreeyaha ah –, taas oo ah heerka ugu sarreeya ee jaceylka, iyo sugidda doorashada.",
+   "backSentences": [
+    "No one is better in religion than one who submitted his heart and all his other limbs to Allah – the Exalted – alone, while he is a doer of good, and followed the religion of Abraham and his law, turning away from the corrupt creeds and the false laws.",
+    "And Allah chose Abraham – prayer and peace be upon him –, and took him as a friend special to Him whom He chose out of all the rest of His creation.",
+    "And in this verse is the affirmation of the attribute of special friendship of Allah – the Exalted –, which is the highest station of love, and the affirmation of choosing."
+   ],
+   "backTranslation": "No one is better in religion than one who submitted his heart and all his other limbs to Allah – the Exalted – alone, while he is a doer of good, and followed the religion of Abraham and his law, turning away from the corrupt creeds and the false laws. And Allah chose Abraham – prayer and peace be upon him –, and took him as a friend special to Him whom He chose out of all the rest of His creation. And in this verse is the affirmation of the attribute of special friendship of Allah – the Exalted –, which is the highest station of love, and the affirmation of choosing.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:126",
+   "ar": "ولله جميع ما في هذا الكون من المخلوقات، فهي ملك له تعالى وحده. وكان الله تعالى بكل شيء محيطًا، لا يخفى عليه شيء من أمور خلقه.",
+   "sentences": [
+    "Alle ayaa leh dhammaan waxa uunkan ku jira oo idil; waa milkiga Alle – Sarreeyaha ah – keligiis.",
+    "“Alle waa wax walba koobe” [An-Nisaa 4:126, tarjumaadda macnaha ee Yacob] – Sarreeyaha ah –, waxba kagama qarsoona arrimaha uunkiisa."
+   ],
+   "text": "Alle ayaa leh dhammaan waxa uunkan ku jira oo idil; waa milkiga Alle – Sarreeyaha ah – keligiis. “Alle waa wax walba koobe” [An-Nisaa 4:126, tarjumaadda macnaha ee Yacob] – Sarreeyaha ah –, waxba kagama qarsoona arrimaha uunkiisa.",
+   "backSentences": [
+    "To Allah belongs all that is in this universe of created things, entirely; it is the possession of Allah – the Exalted – alone.",
+    "\"Allah is One who takes in every thing\" [4:126, translation of the meanings by Yacob] – the Exalted –, nothing of the affairs of His creation is hidden from Him."
+   ],
+   "backTranslation": "To Allah belongs all that is in this universe of created things, entirely; it is the possession of Allah – the Exalted – alone. \"Allah is One who takes in every thing\" [4:126, translation of the meanings by Yacob] – the Exalted –, nothing of the affairs of His creation is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:126",
+     "sura": 4,
+     "aya": 126,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle waa wax walba koobe",
+     "ar": "وَكَانَ اللَّهُ بِكُلِّ شَيْءٍ مُّحِيطًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
