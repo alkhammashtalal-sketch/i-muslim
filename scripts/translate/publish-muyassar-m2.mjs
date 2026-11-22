@@ -49,6 +49,10 @@ export function replaceKeys(raw) {
 /** Decision 37 and Talal's open question on 2:237: these ayat are never published, in any language, whatever a verdict says. */
 export const HELD_IDS = new Set(['quran:55:13', 'quran:2:237'])
 
+/** add239 §1.1: QuranEnc's own hausa_gummi (1.2.2, the latest) writes «Ƙ» as «¡» in 84 ayat («¡iyãma»). A human Gummi quote that carries
+ *  the character is the source's own bytes, never ours to correct and never ours to guess: such a row is held, the rest published. */
+export const HELD_CHARS = { ha: /¡/ }
+
 /** Publish. Returns what was written, replaced, refused and left; writes nothing on a dry run. */
 export async function publishMuyassar({ verdicts, dataDir = path.join(ROOT, MUYASSAR_DIR), outDir = path.join(ROOT, 'web/public/explain'), reviewedAt, dryRun = false, ctxOf = muyassarContext, replace = new Set() }) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(reviewedAt ?? '')) throw new Error('reviewedAt: YYYY-MM-DD')
@@ -71,6 +75,10 @@ export async function publishMuyassar({ verdicts, dataDir = path.join(ROOT, MUYA
       const row = rows.get(id)
       if (!row) {
         res.notInData.push(`${id}|${lang}`)
+        continue
+      }
+      if (HELD_CHARS[lang]?.test(JSON.stringify(row))) {
+        res.held.push(`${id}|${lang}`)
         continue
       }
       const { errors } = await checkMuyassarRow(row, lang, ctx)

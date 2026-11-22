@@ -190,7 +190,9 @@ export function humanQuoteSpans(quotes, ayahText) {
       by.get(q.ref).parts.push({ s: at, e: at + w.length, edge: wordsOf(q.edge ?? '') })
     }
   }
-  for (const { aw, parts } of by.values()) {
+  const tails = new Map() // "S:A" → the span that ends the ayah (its words), for the join below
+  const heads = new Map() // "S:A" → the span that begins the ayah
+  for (const [ref, { aw, parts }] of by.entries()) {
     parts.sort((a, b) => a.s - b.s)
     const merged = []
     for (const p of parts) {
@@ -205,7 +207,18 @@ export function humanQuoteSpans(quotes, ayahText) {
       if (m.s > 0 && m.edge.includes(aw[m.s - 1])) span.lo = aw[m.s - 1]
       if (m.e < aw.length && m.edge.includes(aw[m.e])) span.hi = aw[m.e]
       out.push(span)
+      if (m.e === aw.length) tails.set(ref, span)
+      if (m.s === 0) heads.set(ref, span)
     }
+  }
+  // add239 §1.3: the Muyassar may say one run of an ayah's wording that goes across two ayat (16:27–28: «ما كانوا يعبدون من دون الله» is
+  // the end of 37:22 and the beginning of 37:23). Two quotes of consecutive ayat of one sura, the first ending its ayah and the second
+  // beginning the next, cover that run together; each is still checked on its own against the human translation of its ayah
+  // (humanQuoteArErrors), so the joined words are the Quran's own, in order.
+  for (const [ref, tail] of tails) {
+    const [s, a] = ref.split(':').map(Number)
+    const head = heads.get(`${s}:${a + 1}`)
+    if (head) out.push({ words: [...tail.words, ...head.words], edge: [] })
   }
   return out
 }
