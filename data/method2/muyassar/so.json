@@ -14299,6 +14299,151 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:129",
+   "ar": "ولن تقدروا -أيها الرجال- على تحقيق العدل التام بين النساء في المحبة وميل القلب، مهما بذلتم في ذلك من الجهد، فلا تعرضوا عن المرغوب عنها كل الإعراض، فتتركوها كالمرأة التي ليست بذات زوج ولا هي مطلقة فتأثموا. وإن تصلحوا أعمالكم فتعدلوا في قَسْمكم بين زوجاتكم، وتراقبوا الله تعالى وتخشوه فيهن، فإن الله تعالى كان غفورًا لعباده، رحيمًا بهم.",
+   "sentences": [
+    "Ma awoodi doontaan – raggow – inaad caddaalad dhammaystiran dhex marisaan haweenka xagga jaceylka iyo u janjeedhka qalbiga, si kasta oo aad dadaal ugu bixisaan taas; ee ha ka jeedsannina tan aydaan jeclayn gebi ahaanba, oo aad uga tagtaan iyada oo la mid ah haweeney aan nin lahayn oo aan haddana la furin, markaasna aad denbi gashaan.",
+    "Haddaad wanaajisaan camalladiinna oo aad caddaalad ku samaysaan qaybinta xaasaskiinna dhexdooda, oo aad ka dhowrsataan Alle – Sarreeyaha ah – kana cabsataan arrintooda, hubaal Alle – Sarreeyaha ah – wuxuu ahaa mid u denbi dhaaf badan addoomihiisa, una naxariis badan."
+   ],
+   "text": "Ma awoodi doontaan – raggow – inaad caddaalad dhammaystiran dhex marisaan haweenka xagga jaceylka iyo u janjeedhka qalbiga, si kasta oo aad dadaal ugu bixisaan taas; ee ha ka jeedsannina tan aydaan jeclayn gebi ahaanba, oo aad uga tagtaan iyada oo la mid ah haweeney aan nin lahayn oo aan haddana la furin, markaasna aad denbi gashaan. Haddaad wanaajisaan camalladiinna oo aad caddaalad ku samaysaan qaybinta xaasaskiinna dhexdooda, oo aad ka dhowrsataan Alle – Sarreeyaha ah – kana cabsataan arrintooda, hubaal Alle – Sarreeyaha ah – wuxuu ahaa mid u denbi dhaaf badan addoomihiisa, una naxariis badan.",
+   "backSentences": [
+    "You will not be able – O men – to do complete justice between women in love and in the inclination of the heart, however much effort you spend on that; so do not turn away entirely from the one you do not love, leaving her like a woman who has no husband and yet is not divorced, and so you fall into sin.",
+    "And if you set your deeds right and are just in the division between your wives, and guard yourselves against Allah – the Exalted – and fear Him in their matter, surely Allah – the Exalted – has been much forgiving to His servants, and much merciful to them."
+   ],
+   "backTranslation": "You will not be able – O men – to do complete justice between women in love and in the inclination of the heart, however much effort you spend on that; so do not turn away entirely from the one you do not love, leaving her like a woman who has no husband and yet is not divorced, and so you fall into sin. And if you set your deeds right and are just in the division between your wives, and guard yourselves against Allah – the Exalted – and fear Him in their matter, surely Allah – the Exalted – has been much forgiving to His servants, and much merciful to them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:130",
+   "ar": "وإن وقعت الفرقة بين الرجل وامرأته، فإن الله تعالى يغني كلا منهما من فضله وسعته؛ فإنه سبحانه وتعالى واسع الفضل والمنة، حكيم فيما يقضي به بين عباده.",
+   "sentences": [
+    "Haddii kala tag dhex maro ninka iyo xaaskiisa, Alle – Sarreeyaha ah – wuxuu mid walba ku filnaysiiyaa fadligiisa iyo deeqdiisa ballaaran;",
+    "maxaa yeelay Isaga – Subxaanahu wa Tacaalaa – waa mid fadligiisa iyo deeqdiisu ballaaran yihiin, xikmad badan waxa uu ku xukumo addoomihiisa dhexdooda."
+   ],
+   "text": "Haddii kala tag dhex maro ninka iyo xaaskiisa, Alle – Sarreeyaha ah – wuxuu mid walba ku filnaysiiyaa fadligiisa iyo deeqdiisa ballaaran; maxaa yeelay Isaga – Subxaanahu wa Tacaalaa – waa mid fadligiisa iyo deeqdiisu ballaaran yihiin, xikmad badan waxa uu ku xukumo addoomihiisa dhexdooda.",
+   "backSentences": [
+    "And if separation takes place between the man and his wife, Allah – the Exalted – makes each of them self-sufficient by His bounty and His ample gift;",
+    "for He – glorified and exalted is He – is One whose bounty and gift are ample, much wise in what He decides between His servants."
+   ],
+   "backTranslation": "And if separation takes place between the man and his wife, Allah – the Exalted – makes each of them self-sufficient by His bounty and His ample gift; for He – glorified and exalted is He – is One whose bounty and gift are ample, much wise in what He decides between His servants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:131",
+   "ar": "ولله ملك ما في السموات وما في الأرض وما بينهما. ولقد عهدنا إلى الذين أُعطوا الكتاب من قبلكم من اليهود والنصارى، وعهدنا إليكم كذلك -يا أمة محمد- بتقوى الله تعالى، والقيام بأمره واجتناب نهيه، وبيَّنَّا لكم أنكم إن تجحدوا وحدانية الله تعالى وشرعه فإنه سبحانه غني عنكم؛ لأن له جميع ما في السموات والأرض. وكان الله غنيّاً عن خلقه، حميدًا في صفاته وأفعاله.",
+   "sentences": [
+    "“Alle baana iska leh waxa ku sugan samooyinka iyo waxa ku sugan arlada” [An-Nisaa 4:131, tarjumaadda macnaha ee Yacob] iyo waxa u dhexeeyaba.",
+    "Waxaanu ballan ku qaadnay kuwii la siiyey Kitaabka ka hor idinka oo ah Yuhuudda iyo Nasaarada, sidoo kale waxaanu idinka ballan qaadnay – ummadda Muxammadow – inaad ka dhowrsataan Alle – Sarreeyaha ah –, oo aad fulisaan amarkiisa, kana fogaataan waxa uu reebay, waxaanuna idiin caddaynay in haddaad diiddaan kalinimada Alle – Sarreeyaha ah – iyo sharcigiisa, Isaga – Subxaanahu wa Tacaalaa – uu idinka hodan yahay;",
+    "maxaa yeelay isaga ayaa leh dhammaan waxa ku sugan samooyinka iyo arlada.",
+    "Alle wuxuu ahaa mid ka hodan ah uunkiisa, oo lagu ammaano sifooyinkiisa iyo falalkiisa."
+   ],
+   "text": "“Alle baana iska leh waxa ku sugan samooyinka iyo waxa ku sugan arlada” [An-Nisaa 4:131, tarjumaadda macnaha ee Yacob] iyo waxa u dhexeeyaba. Waxaanu ballan ku qaadnay kuwii la siiyey Kitaabka ka hor idinka oo ah Yuhuudda iyo Nasaarada, sidoo kale waxaanu idinka ballan qaadnay – ummadda Muxammadow – inaad ka dhowrsataan Alle – Sarreeyaha ah –, oo aad fulisaan amarkiisa, kana fogaataan waxa uu reebay, waxaanuna idiin caddaynay in haddaad diiddaan kalinimada Alle – Sarreeyaha ah – iyo sharcigiisa, Isaga – Subxaanahu wa Tacaalaa – uu idinka hodan yahay; maxaa yeelay isaga ayaa leh dhammaan waxa ku sugan samooyinka iyo arlada. Alle wuxuu ahaa mid ka hodan ah uunkiisa, oo lagu ammaano sifooyinkiisa iyo falalkiisa.",
+   "backSentences": [
+    "\"And Allah alone owns what is in the heavens and what is in the earth\" [4:131, translation of the meanings by Yacob] and what is between them as well.",
+    "And We took a covenant from those who were given the Book before you, the Jews and the Christians, and likewise We took a covenant from you – O nation of Muhammad – that you guard yourselves against Allah – the Exalted –, and carry out His command, and keep far from what He forbade, and We made clear to you that if you deny the oneness of Allah – the Exalted – and His law, He – glorified and exalted is He – is free of need of you;",
+    "because to Him belongs all that is in the heavens and the earth.",
+    "And Allah has been free of need of His creation, praised in His attributes and His acts."
+   ],
+   "backTranslation": "\"And Allah alone owns what is in the heavens and what is in the earth\" [4:131, translation of the meanings by Yacob] and what is between them as well. And We took a covenant from those who were given the Book before you, the Jews and the Christians, and likewise We took a covenant from you – O nation of Muhammad – that you guard yourselves against Allah – the Exalted –, and carry out His command, and keep far from what He forbade, and We made clear to you that if you deny the oneness of Allah – the Exalted – and His law, He – glorified and exalted is He – is free of need of you; because to Him belongs all that is in the heavens and the earth. And Allah has been free of need of His creation, praised in His attributes and His acts.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:131",
+     "sura": 4,
+     "aya": 131,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle baana iska leh waxa ku sugan samooyinka iyo waxa ku sugan arlada",
+     "ar": "وَلِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:132",
+   "ar": "ولله ملك ما في هذا الكون من الكائنات، وكفى به سبحانه قائمًا بشؤون خلقه حافظًا لها.",
+   "sentences": [
+    "Alle ayaa leh waxa uunkan ku jira oo idil, waxaana ku filan Isaga – Subxaanahu wa Tacaalaa – inuu yahay kan u taagan arrimaha uunkiisa oo ilaaliya."
+   ],
+   "text": "Alle ayaa leh waxa uunkan ku jira oo idil, waxaana ku filan Isaga – Subxaanahu wa Tacaalaa – inuu yahay kan u taagan arrimaha uunkiisa oo ilaaliya.",
+   "backSentences": [
+    "To Allah belongs all that is in this universe, and sufficient is He – glorified and exalted is He – as the One who stands over the affairs of His creation and guards them."
+   ],
+   "backTranslation": "To Allah belongs all that is in this universe, and sufficient is He – glorified and exalted is He – as the One who stands over the affairs of His creation and guards them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:133",
+   "ar": "إن يشأ الله يُهلكُّم أيها الناس، ويأت بقوم آخرين غيركم. وكان الله على ذلك قديرًا.",
+   "sentences": [
+    "Hadduu Alle doono wuu idin halaagi, “dadow, oo keeni kuwo kale” [An-Nisaa 4:133, tarjumaadda macnaha ee Yacob] oo aan idinka ahayn.",
+    "“Alle wuu Karaa inuu sidaa yeelo” [An-Nisaa 4:133, tarjumaadda macnaha ee Yacob]."
+   ],
+   "text": "Hadduu Alle doono wuu idin halaagi, “dadow, oo keeni kuwo kale” [An-Nisaa 4:133, tarjumaadda macnaha ee Yacob] oo aan idinka ahayn. “Alle wuu Karaa inuu sidaa yeelo” [An-Nisaa 4:133, tarjumaadda macnaha ee Yacob].",
+   "backSentences": [
+    "If Allah wills He will destroy you, \"O people, and will bring other ones\" [4:133, translation of the meanings by Yacob] who are not you.",
+    "\"Allah is able to make it so\" [4:133, translation of the meanings by Yacob]."
+   ],
+   "backTranslation": "If Allah wills He will destroy you, \"O people, and will bring other ones\" [4:133, translation of the meanings by Yacob] who are not you. \"Allah is able to make it so\" [4:133, translation of the meanings by Yacob].",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:133",
+     "sura": 4,
+     "aya": 133,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dadow, oo keeni kuwo kale",
+     "ar": "أَيُّهَا النَّاسُ وَيَأْتِ بِآخَرِينَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:133",
+     "sura": 4,
+     "aya": 133,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle wuu Karaa inuu sidaa yeelo",
+     "ar": "وَكَانَ اللَّهُ عَلَىٰ ذَٰلِكَ قَدِيرًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
