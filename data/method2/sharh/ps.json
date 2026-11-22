@@ -4793,6 +4793,223 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3140:sharh",
+   "hadith": "3140",
+   "field": "sharh",
+   "ar": "تقول عائشة رضي الله عنها : ما غِرْت على أحد من نساء النبي صلى الله عليه وسلم مثلما غرت على خديجة رضي الله عنها ، وهي أُولى زوجات النبي صلى الله عليه وسلم ، وقد توفيت قبل أن تراها عائشة، وكان النبي صلى الله عليه وسلم في المدينة إذا ذبح شاة أخذ من لحمها وأهداه إلى صديقات خديجة رضي الله عنها ، ولم تصبر عائشة رضي الله عنها على ذلك، فقالت: يا رسول الله، كأن لم يكن في الدنيا إلا خديجة.\nفذكر صلى الله عليه وسلم أنها كانت تفعل كذا، وتفعل كذا، وذكر من خصالها رضي الله عنها .\nوأضاف صلى الله عليه وسلم أيضًا مؤكدًا سرَّ هذا الحب والود والارتباط العميق: \"وكان لي منها ولد\" وأولاده أربع بنات وثلاثة أولاد كلهم منها إلا ولدًا واحدًا هو إبراهيم رضي الله عنه ، فإنه كان من مارية القبطية التي أهداها إليه ملك القبط.\nوجاءت مرة هالة بنت خويلد أخت خديجة رضي الله عنهما ، فاستأذنت فكان استأذانها شبيها بصفة استئذان خديجة لشبه صوتها بصوت أختها فتذكر خديجة بذلك، ففرح بذلك وسُر صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3140",
+   "sentences": [
+    "عایشه رضی الله عنها وایي: «ما غِرْت على أحد من نساء النبي» صلی الله علیه وسلم، هومره لکه څومره چې «غرت على خديجة» رضی الله عنها، چې د نبي صلی الله علیه وسلم لومړۍ مېرمن وه، او مخکې له دې چې عایشه یې وویني وفات شوې وه؛ او نبي صلی الله علیه وسلم به په مدینه کې چې کله پسه حلال کړ، له غوښې به یې واخیستل او د خدیجې رضی الله عنها ملګرو ته به یې ډالۍ کړل، او عایشې رضی الله عنها پر دې صبر نشو کولی، نو ویې ویل: ای د الله رسوله، «كأن لم يكن في الدنيا إلا خديجة».",
+    "نو هغه صلی الله علیه وسلم یاد کړل چې هغې به داسې کول او داسې کول، او د هغې رضی الله عنها ځینې ښې ځانګړنې یې یاد کړې.",
+    "او هغه صلی الله علیه وسلم د دې مینې، محبت او ژورې اړیکې د راز د ټینګولو لپاره نور هم زیات کړل: «وكان لي منها ولد»؛ او د هغه اولادونه څلور لوڼې او درې زامن وو، ټول له هغې څخه، پرته له یوه زوی چې ابراهیم رضی الله عنه و، هغه له ماریه قبطیې څخه و چې د قبطیانو پاچا ورته ډالۍ کړې وه.",
+    "او یو ځل د خدیجې خور هاله بنت خویلد رضی الله عنهما راغله او د ننوتلو اجازه یې وغوښته، او د هغې اجازه غوښتل د خدیجې د اجازې غوښتلو ته ورته وو ځکه د هغې غږ د خپلې خور غږ ته ورته و، نو په دې یې خدیجه را یاده شوه، او هغه صلی الله علیه وسلم پرې خوشحاله او خوښ شو."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "عایشه رضی الله عنها وایي: «ما غِرْت على أحد من نساء النبي» صلی الله علیه وسلم، هومره لکه څومره چې «غرت على خديجة» رضی الله عنها، چې د نبي صلی الله علیه وسلم لومړۍ مېرمن وه، او مخکې له دې چې عایشه یې وویني وفات شوې وه؛ او نبي صلی الله علیه وسلم به په مدینه کې چې کله پسه حلال کړ، له غوښې به یې واخیستل او د خدیجې رضی الله عنها ملګرو ته به یې ډالۍ کړل، او عایشې رضی الله عنها پر دې صبر نشو کولی، نو ویې ویل: ای د الله رسوله، «كأن لم يكن في الدنيا إلا خديجة».\n\nنو هغه صلی الله علیه وسلم یاد کړل چې هغې به داسې کول او داسې کول، او د هغې رضی الله عنها ځینې ښې ځانګړنې یې یاد کړې.\n\nاو هغه صلی الله علیه وسلم د دې مینې، محبت او ژورې اړیکې د راز د ټینګولو لپاره نور هم زیات کړل: «وكان لي منها ولد»؛ او د هغه اولادونه څلور لوڼې او درې زامن وو، ټول له هغې څخه، پرته له یوه زوی چې ابراهیم رضی الله عنه و، هغه له ماریه قبطیې څخه و چې د قبطیانو پاچا ورته ډالۍ کړې وه.\n\nاو یو ځل د خدیجې خور هاله بنت خویلد رضی الله عنهما راغله او د ننوتلو اجازه یې وغوښته، او د هغې اجازه غوښتل د خدیجې د اجازې غوښتلو ته ورته وو ځکه د هغې غږ د خپلې خور غږ ته ورته و، نو په دې یې خدیجه را یاده شوه، او هغه صلی الله علیه وسلم پرې خوشحاله او خوښ شو.",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, says: «ما غِرْت على أحد من نساء النبي», peace and blessings of Allah be upon him, as much as «غرت على خديجة», may Allah be pleased with her, who was the first of the wives of the Prophet, peace and blessings of Allah be upon him, and she died before Aisha saw her; and the Prophet, peace and blessings of Allah be upon him, in Madinah, when he slaughtered a sheep, would take some of its meat and send it as a gift to the friends of Khadijah, may Allah be pleased with her; and Aisha, may Allah be pleased with her, could not bear that, so she said: O Messenger of Allah, «كأن لم يكن في الدنيا إلا خديجة».",
+    "So he, peace and blessings of Allah be upon him, mentioned that she used to do such and such, and do such and such, and mentioned some of her qualities, may Allah be pleased with her.",
+    "And he, peace and blessings of Allah be upon him, also added, confirming the secret of this love, affection and deep attachment: «وكان لي منها ولد»; and his children were four daughters and three sons, all of them from her except one son, Ibrahim, may Allah be pleased with him, who was from Mariyah the Copt, whom the king of the Copts gave to him as a gift.",
+    "And once Halah bint Khuwaylid, the sister of Khadijah, may Allah be pleased with them both, came and asked permission, and her asking permission resembled Khadijah's asking permission, because her voice resembled her sister's voice, so he remembered Khadijah by that, and he, peace and blessings of Allah be upon him, was glad and happy at that."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, says: «ما غِرْت على أحد من نساء النبي», peace and blessings of Allah be upon him, as much as «غرت على خديجة», may Allah be pleased with her, who was the first of the wives of the Prophet, peace and blessings of Allah be upon him, and she died before Aisha saw her; and the Prophet, peace and blessings of Allah be upon him, in Madinah, when he slaughtered a sheep, would take some of its meat and send it as a gift to the friends of Khadijah, may Allah be pleased with her; and Aisha, may Allah be pleased with her, could not bear that, so she said: O Messenger of Allah, «كأن لم يكن في الدنيا إلا خديجة». So he, peace and blessings of Allah be upon him, mentioned that she used to do such and such, and do such and such, and mentioned some of her qualities, may Allah be pleased with her. And he, peace and blessings of Allah be upon him, also added, confirming the secret of this love, affection and deep attachment: «وكان لي منها ولد»; and his children were four daughters and three sons, all of them from her except one son, Ibrahim, may Allah be pleased with him, who was from Mariyah the Copt, whom the king of the Copts gave to him as a gift. And once Halah bint Khuwaylid, the sister of Khadijah, may Allah be pleased with them both, came and asked permission, and her asking permission resembled Khadijah's asking permission, because her voice resembled her sister's voice, so he remembered Khadijah by that, and he, peace and blessings of Allah be upon him, was glad and happy at that.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ما غِرْت على أحد من نساء النبي",
+    "غرت على خديجة",
+    "كأن لم يكن في الدنيا إلا خديجة",
+    "وكان لي منها ولد"
+   ],
+   "keptMore": [
+    {
+     "ar": "غرت على خديجة",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3140:benefits",
+   "hadith": "3140",
+   "field": "benefits",
+   "ar": [
+    "بيان فضل أم المؤمنين خديجة بنت خويلد -رضي الله عنها-، ومحبة النبي -صلى الله عليه وسلم- لها، ووفاؤه لذكراها؛ لِمَا كان لها من فضل ووفاء.",
+    "ثبوت الغيرة وأنها غير مستنكرة من النساء الفاضلات.",
+    "من الخصال المُحَبَّبة في المرأة أن تكون ودودًا ولودًا؛ فلذلك أمر الرسول -صلى الله عليه وسلم- بالزواج منها.",
+    "كثرة الذكر تدل على كثرة المحبة، ولذلك كان شعار المحبين لله رب العالمين أنهم من الذاكرين الله كثيرًا والذاكرات.",
+    "ينبغي على المسلم أن يحفظ عهد زوجته وصاحبه ومعاشره ويرعى وُدَّهُ حيًّا وميِّتًا بتذكره والثناء على خصال الخير التي كانت فيه وإكرام معارفه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3140",
+   "sentences": [
+    "د مؤمنانو د مور خدیجې بنت خویلد رضی الله عنها د فضیلت بیان، او له هغې سره د نبي صلی الله علیه وسلم مینه، او د هغې یاد ته د هغه وفاداري؛",
+    "د هغه فضیلت او وفادارۍ له امله چې هغې درلوده.",
+    "د غیرت ثبوت، او دا چې له غوره ښځو څخه بد نه ګڼل کېږي.",
+    "په ښځه کې له خوښو ځانګړنو څخه دا ده چې مینه ناکه او ډېر زېږوونکې وي؛",
+    "له همدې امله رسول صلی الله علیه وسلم د داسې ښځې د واده امر کړی.",
+    "ډېر ذکر په ډېرې مینې دلالت کوي، له همدې امله د الله رب العالمین د مینه والو شعار دا دی چې هغوی له (والذاکرین الله کثیرا والذاکرات) [33:35] څخه دي.",
+    "مسلمان ته ښایي چې د خپلې مېرمنې، ملګري او ګډ ژوند کوونکي ژمنه وساتي، او د هغه مینه په ژوند او مرګ کې وساتي، د هغه په یادولو، د هغو ښو ځانګړنو په ستاینه چې په هغه کې وې، او د هغه د پېژندګلو په درناوي."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    6
+   ],
+   "text": [
+    "د مؤمنانو د مور خدیجې بنت خویلد رضی الله عنها د فضیلت بیان، او له هغې سره د نبي صلی الله علیه وسلم مینه، او د هغې یاد ته د هغه وفاداري؛ د هغه فضیلت او وفادارۍ له امله چې هغې درلوده.",
+    "د غیرت ثبوت، او دا چې له غوره ښځو څخه بد نه ګڼل کېږي.",
+    "په ښځه کې له خوښو ځانګړنو څخه دا ده چې مینه ناکه او ډېر زېږوونکې وي؛ له همدې امله رسول صلی الله علیه وسلم د داسې ښځې د واده امر کړی.",
+    "ډېر ذکر په ډېرې مینې دلالت کوي، له همدې امله د الله رب العالمین د مینه والو شعار دا دی چې هغوی له (والذاکرین الله کثیرا والذاکرات) [33:35] څخه دي.",
+    "مسلمان ته ښایي چې د خپلې مېرمنې، ملګري او ګډ ژوند کوونکي ژمنه وساتي، او د هغه مینه په ژوند او مرګ کې وساتي، د هغه په یادولو، د هغو ښو ځانګړنو په ستاینه چې په هغه کې وې، او د هغه د پېژندګلو په درناوي."
+   ],
+   "backSentences": [
+    "Explaining the merit of the Mother of the Believers Khadijah bint Khuwaylid, may Allah be pleased with her, the love of the Prophet, peace and blessings of Allah be upon him, for her, and his faithfulness to her memory;",
+    "because of the merit and faithfulness she had.",
+    "The reality of jealousy, and that it is not condemned in virtuous women.",
+    "Among the beloved qualities in a woman is that she be loving and child-bearing;",
+    "therefore the Messenger, peace and blessings of Allah be upon him, commanded marrying such a woman.",
+    "Much remembrance shows much love; therefore the mark of those who love Allah, the Lord of the worlds, is that they are among (adh-dhākirīna llāha kathīran wadh-dhākirāt) [33:35].",
+    "The Muslim should keep faith with his wife, his companion and the one he lived with, and preserve his affection, alive and dead, by remembering him, praising the good qualities that were in him, and honouring his acquaintances."
+   ],
+   "backTranslation": "Explaining the merit of the Mother of the Believers Khadijah bint Khuwaylid, may Allah be pleased with her, the love of the Prophet, peace and blessings of Allah be upon him, for her, and his faithfulness to her memory; because of the merit and faithfulness she had. The reality of jealousy, and that it is not condemned in virtuous women. Among the beloved qualities in a woman is that she be loving and child-bearing; therefore the Messenger, peace and blessings of Allah be upon him, commanded marrying such a woman. Much remembrance shows much love; therefore the mark of those who love Allah, the Lord of the worlds, is that they are among (adh-dhākirīna llāha kathīran wadh-dhākirāt) [33:35]. The Muslim should keep faith with his wife, his companion and the one he lived with, and preserve his affection, alive and dead, by remembering him, praising the good qualities that were in him, and honouring his acquaintances.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.mumin",
+    "s.muslim",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3141:sharh",
+   "hadith": "3141",
+   "field": "sharh",
+   "ar": "يُوضح هذا الحديث حقيقة المسكنة، وأن المسكين الممدوح من المساكين الأحق بالصدقة والأحوج بها هو المتعفف، وإنما نفى صلى الله عليه وسلم المسكنة عن السائل الطوَّاف؛ لأنه تأتيه الكفاية، وقد تأتيه الزكاة فتزول خصاصته، وإنما تدوم الحاجة فيمن لا يسأل ولا يعطف عليه فيعطى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3141",
+   "sentences": [
+    "دا حدیث د مسکینۍ حقیقت روښانه کوي، او دا چې له مسکینانو څخه ستایل شوی مسکین، چې صدقه ورکولو ته تر ټولو ډېر وړ او محتاج دی، هغه دی چې له سوال څخه ځان ساتي؛ او هغه صلی الله علیه وسلم مسکیني یوازې له هغه سوالګر څخه نفې کړه چې ګرځي؛",
+    "ځکه بسیا ورته راځي، او کېدای شي زکات ورته راشي او اړتیا یې ختمه شي؛ اړتیا یوازې په هغه چا کې دوام کوي چې سوال نه کوي او څوک یې نه پېژني چې ورکړه ورته وکړي."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "دا حدیث د مسکینۍ حقیقت روښانه کوي، او دا چې له مسکینانو څخه ستایل شوی مسکین، چې صدقه ورکولو ته تر ټولو ډېر وړ او محتاج دی، هغه دی چې له سوال څخه ځان ساتي؛ او هغه صلی الله علیه وسلم مسکیني یوازې له هغه سوالګر څخه نفې کړه چې ګرځي؛ ځکه بسیا ورته راځي، او کېدای شي زکات ورته راشي او اړتیا یې ختمه شي؛ اړتیا یوازې په هغه چا کې دوام کوي چې سوال نه کوي او څوک یې نه پېژني چې ورکړه ورته وکړي.",
+   "backSentences": [
+    "This hadith makes clear the reality of neediness, and that the praised needy one among the needy, the most entitled to charity and the most in need of it, is the one who refrains from asking; and he, peace and blessings of Allah be upon him, only denied neediness of the beggar who goes around;",
+    "because sufficiency comes to him, and zakah may come to him and his want ends; the need only lasts in the one who does not ask and is not noticed so as to be given."
+   ],
+   "backTranslation": "This hadith makes clear the reality of neediness, and that the praised needy one among the needy, the most entitled to charity and the most in need of it, is the one who refrains from asking; and he, peace and blessings of Allah be upon him, only denied neediness of the beggar who goes around; because sufficiency comes to him, and zakah may come to him and his want ends; the need only lasts in the one who does not ask and is not noticed so as to be given.",
+   "glossaryTerms": [
+    "s.sadaqah",
+    "s.saw",
+    "s.zakah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3141:benefits",
+   "hadith": "3141",
+   "field": "benefits",
+   "ar": [
+    "ذم المسألة.",
+    "الحض على التعفف، قال تعالى مادحا أهل التعفف: \"يحسبهم الجاهل أغنياء من التعفف\".",
+    "المَسْكَنة صفة تُمدح إذا لازَمَتها العِفَّة عن السؤال، والصبر على الشِدَّة، والرِضى بما قسم الله.",
+    "مدح الحياء في كل الأحوال والأحيان، وأنه لا يأتي إلا بخير.",
+    "استحباب التحَرِّي لِوضع الصدقة فيمن صفته التعفُّف دون الإلحاح أو التعريف.",
+    "جواز التصدُّق ولو باليسِير: كالتَّمرة أو اللُّقمة؛ فإنَّها وِقاية من النار."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3141",
+   "sentences": [
+    "د سوال غندنه.",
+    "له سوال څخه پر ځان ساتلو هڅونه؛ تعالی د ځان ساتونکو په ستاینه کې وفرمایل: (yaḥsabuhumul-jāhilu aghniyā'a minat-taʿaffuf) [2:273].",
+    "مسکیني هغه صفت دی چې ستایل کېږي کله چې له سوال څخه ځان ساتل، پر سختۍ صبر او پر هغه څه رضا ورسره وي چې الله ویشلي.",
+    "په ټولو حالاتو او وختونو کې د حیا ستاینه، او دا چې یوازې خیر راوړي.",
+    "د صدقه ورکولو لپاره د هغه چا د لټولو استحباب چې صفت یې له سوال څخه ځان ساتل وي، پرته له ټینګار یا ځان ښودلو.",
+    "د لږ شي په صدقه کولو هم جواز: لکه یوه خرما یا یوه ګوله؛",
+    "ځکه دا له اور څخه ساتنه ده."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "د سوال غندنه.",
+    "له سوال څخه پر ځان ساتلو هڅونه؛ تعالی د ځان ساتونکو په ستاینه کې وفرمایل: (yaḥsabuhumul-jāhilu aghniyā'a minat-taʿaffuf) [2:273].",
+    "مسکیني هغه صفت دی چې ستایل کېږي کله چې له سوال څخه ځان ساتل، پر سختۍ صبر او پر هغه څه رضا ورسره وي چې الله ویشلي.",
+    "په ټولو حالاتو او وختونو کې د حیا ستاینه، او دا چې یوازې خیر راوړي.",
+    "د صدقه ورکولو لپاره د هغه چا د لټولو استحباب چې صفت یې له سوال څخه ځان ساتل وي، پرته له ټینګار یا ځان ښودلو.",
+    "د لږ شي په صدقه کولو هم جواز: لکه یوه خرما یا یوه ګوله؛ ځکه دا له اور څخه ساتنه ده."
+   ],
+   "backSentences": [
+    "The blame of begging.",
+    "Urging to refrain from asking; the Exalted said, praising those who refrain: (yaḥsabuhumul-jāhilu aghniyā'a minat-taʿaffuf) [2:273].",
+    "Neediness is a quality that is praised if it is accompanied by refraining from asking, patience in hardship, and contentment with what Allah has apportioned.",
+    "Praising modesty in all states and times, and that it brings only good.",
+    "The recommendation of seeking out, to place charity, the one whose quality is refraining from asking, without insisting or making himself known.",
+    "The permissibility of giving charity even with a little, like a date or a morsel;",
+    "for it is a protection from the Fire."
+   ],
+   "backTranslation": "The blame of begging. Urging to refrain from asking; the Exalted said, praising those who refrain: (yaḥsabuhumul-jāhilu aghniyā'a minat-taʿaffuf) [2:273]. Neediness is a quality that is praised if it is accompanied by refraining from asking, patience in hardship, and contentment with what Allah has apportioned. Praising modesty in all states and times, and that it brings only good. The recommendation of seeking out, to place charity, the one whose quality is refraining from asking, without insisting or making himself known. The permissibility of giving charity even with a little, like a date or a morsel; for it is a protection from the Fire.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nar",
+    "s.sadaqah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "يحسبهم الجاهل أغنياء من التعفف",
+     "sura": 2,
+     "aya": 273,
+     "whole": false,
+     "translit": "yaḥsabuhumul-jāhilu aghniyā'a minat-taʿaffuf"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
