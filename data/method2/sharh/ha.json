@@ -2954,6 +2954,179 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "3227:sharh",
+   "hadith": "3227",
+   "field": "sharh",
+   "ar": "كان أنس رضي الله عنه يقول إني سأجتهد فلا أقَصر أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا، لتقتدوا به، فتصلوا مثله.\nقال ثابت البناني: فكان أنس يصنع شيئا من تمام الصلاة وحسنها، لا أراكم تصنعون مثله،كان يطيل القيَام بعد الركوع، والجلوس بعد السجود، فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل -من طول قيامه- قد نَسيَ أنه في القيام الذي بين الركوع والسجود، وإذا رفع رأسه من السجدة مكث حتى يقول القائل -من طول جلوسه-: قد نسي أيضا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3227",
+   "sentences": [
+    "Anas Allah Ya yarda da shi ya kasance yana cewa: zan yi ƙoƙari ba zan gaza ba «أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا», don ku yi koyi da shi, ku yi salla kamarsa.",
+    "Sabitu al-Bunani ya ce: «فكان أنس يصنع شيئا» daga cikin cikar salla da kyawunta, «لا أراكم تصنعون مثله»: yana tsawaita tsayuwa bayan ruku'u, da zama bayan sujjada; «فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل» (saboda tsawon tsayuwarsa) ya manta cewa yana cikin tsayuwar da ke tsakanin ruku'u da sujjada, «وإذا رفع رأسه من السجدة مكث حتى يقول القائل» (saboda tsawon zamansa): ya manta shi ma."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Anas Allah Ya yarda da shi ya kasance yana cewa: zan yi ƙoƙari ba zan gaza ba «أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا», don ku yi koyi da shi, ku yi salla kamarsa.\n\nSabitu al-Bunani ya ce: «فكان أنس يصنع شيئا» daga cikin cikar salla da kyawunta, «لا أراكم تصنعون مثله»: yana tsawaita tsayuwa bayan ruku'u, da zama bayan sujjada; «فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل» (saboda tsawon tsayuwarsa) ya manta cewa yana cikin tsayuwar da ke tsakanin ruku'u da sujjada, «وإذا رفع رأسه من السجدة مكث حتى يقول القائل» (saboda tsawon zamansa): ya manta shi ma.",
+   "backSentences": [
+    "Anas, may Allah be pleased with him, used to say: I will strive and not fall short «أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا», so that you follow him and pray like him.",
+    "Thabit al-Bunani said: «فكان أنس يصنع شيئا» of the completeness and excellence of the prayer, «لا أراكم تصنعون مثله»: he used to lengthen the standing after bowing and the sitting after prostration; «فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل» (from the length of his standing) he has forgotten that he is in the standing between bowing and prostration, «وإذا رفع رأسه من السجدة مكث حتى يقول القائل» (from the length of his sitting): he has forgotten as well."
+   ],
+   "backTranslation": "Anas, may Allah be pleased with him, used to say: I will strive and not fall short «أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا», so that you follow him and pray like him. Thabit al-Bunani said: «فكان أنس يصنع شيئا» of the completeness and excellence of the prayer, «لا أراكم تصنعون مثله»: he used to lengthen the standing after bowing and the sitting after prostration; «فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل» (from the length of his standing) he has forgotten that he is in the standing between bowing and prostration, «وإذا رفع رأسه من السجدة مكث حتى يقول القائل» (from the length of his sitting): he has forgotten as well.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.ruku",
+    "s.salah",
+    "s.sujud"
+   ],
+   "keptArabic": [
+    "أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا",
+    "فكان أنس يصنع شيئا",
+    "لا أراكم تصنعون مثله",
+    "فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل",
+    "وإذا رفع رأسه من السجدة مكث حتى يقول القائل"
+   ],
+   "keptMore": [
+    {
+     "ar": "فكان أنس يصنع شيئا",
+     "why": "sentence"
+    },
+    {
+     "ar": "لا أراكم تصنعون مثله",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3227:benefits",
+   "hadith": "3227",
+   "field": "benefits",
+   "ar": [
+    "مشروعية تطويل القيام بعد الركوع، وتطويل الجلوس بعد السجود، وأنه فعل النبي -صلى الله عليه وسلم-.",
+    "حرص الصحابة على التمسك بالسنة، وحث الناس عليها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3227",
+   "sentences": [
+    "Shar'anta tsawaita tsayuwa bayan ruku'u, da tsawaita zama bayan sujjada, kuma cewa aikin Annabi ne tsira da amincin Allah su tabbata agare shi.",
+    "Kwaɗayin Sahabbai a kan riƙo da Sunna, da kwaɗaitar da mutane a kanta."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Shar'anta tsawaita tsayuwa bayan ruku'u, da tsawaita zama bayan sujjada, kuma cewa aikin Annabi ne tsira da amincin Allah su tabbata agare shi.",
+    "Kwaɗayin Sahabbai a kan riƙo da Sunna, da kwaɗaitar da mutane a kanta."
+   ],
+   "backSentences": [
+    "The legitimacy of lengthening the standing after bowing and lengthening the sitting after prostration, and that it was the practice of the Prophet, peace and blessings of Allah be upon him.",
+    "The Companions' keenness to hold fast to the Sunnah, and urging people to it."
+   ],
+   "backTranslation": "The legitimacy of lengthening the standing after bowing and lengthening the sitting after prostration, and that it was the practice of the Prophet, peace and blessings of Allah be upon him. The Companions' keenness to hold fast to the Sunnah, and urging people to it.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ruku",
+    "s.sahabah",
+    "s.saw",
+    "s.sujud",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3230:sharh",
+   "hadith": "3230",
+   "field": "sharh",
+   "ar": "أمر الله تعالى نبيه محمدًا صلى الله عليه وسلم أن يسجد له على سبعة أعضاء، هي أشرف أعضاء البدن وأفضلها؛ ليكون ذله وعبادته لله، وقد أجملها النبي صلى الله عليه وسلم ، ثم فصلها ليكون أبلغ في حفظها وأشوق في تلقيها:\nالأولى منها: الجبهة مع الأنف.\nوالثاني والثالث: اليدان، يباشر الأرض منهما بطونهما.\nوالرابع والخامس: الركبتان.\nوالسادس والسابع: أطراف القدمين، موجهًا أصابعهما نحو القبلة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3230",
+   "sentences": [
+    "Allah Maɗaukakin sarki Ya umarci AnnabinSa Muhammadu tsira da amincin Allah su tabbata agare shi da ya yi masa sujjada a kan gaɓoɓi bakwai, waɗanda su ne mafi darajar gaɓoɓin jiki kuma mafi falalarsu;",
+    "don ƙasƙancinsa da bautarsa su kasance ga Allah; kuma Annabi tsira da amincin Allah su tabbata agare shi ya faɗe su a dunƙule, sannan ya rarrabe su domin hakan ya fi isa wajen haddace su kuma ya fi sa sha'awar karɓar su:",
+    "Na farkonsu: goshi tare da hanci.",
+    "Na biyu da na uku: hannaye biyu, cikin tafukansu yana taɓa ƙasa.",
+    "Na huɗu da na biyar: gwiwoyi biyu.",
+    "Na shida da na bakwai: gefen ƙafafu biyu, yana fuskantar da yatsunsu zuwa alƙibla."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": "Allah Maɗaukakin sarki Ya umarci AnnabinSa Muhammadu tsira da amincin Allah su tabbata agare shi da ya yi masa sujjada a kan gaɓoɓi bakwai, waɗanda su ne mafi darajar gaɓoɓin jiki kuma mafi falalarsu; don ƙasƙancinsa da bautarsa su kasance ga Allah; kuma Annabi tsira da amincin Allah su tabbata agare shi ya faɗe su a dunƙule, sannan ya rarrabe su domin hakan ya fi isa wajen haddace su kuma ya fi sa sha'awar karɓar su:\n\nNa farkonsu: goshi tare da hanci.\n\nNa biyu da na uku: hannaye biyu, cikin tafukansu yana taɓa ƙasa.\n\nNa huɗu da na biyar: gwiwoyi biyu.\n\nNa shida da na bakwai: gefen ƙafafu biyu, yana fuskantar da yatsunsu zuwa alƙibla.",
+   "backSentences": [
+    "Allah the Exalted commanded His Prophet Muhammad, peace and blessings of Allah be upon him, to prostrate to Him on seven parts, which are the noblest and best parts of the body;",
+    "so that his humility and worship are for Allah; and the Prophet, peace and blessings of Allah be upon him, mentioned them in summary, then detailed them, so that it is more effective in memorizing them and more eager in receiving them:",
+    "The first of them: the forehead with the nose.",
+    "The second and the third: the two hands, their palms touching the ground.",
+    "The fourth and the fifth: the two knees.",
+    "The sixth and the seventh: the ends of the two feet, with their toes directed toward the qiblah."
+   ],
+   "backTranslation": "Allah the Exalted commanded His Prophet Muhammad, peace and blessings of Allah be upon him, to prostrate to Him on seven parts, which are the noblest and best parts of the body; so that his humility and worship are for Allah; and the Prophet, peace and blessings of Allah be upon him, mentioned them in summary, then detailed them, so that it is more effective in memorizing them and more eager in receiving them: The first of them: the forehead with the nose. The second and the third: the two hands, their palms touching the ground. The fourth and the fifth: the two knees. The sixth and the seventh: the ends of the two feet, with their toes directed toward the qiblah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3230:benefits",
+   "hadith": "3230",
+   "field": "benefits",
+   "ar": [
+    "وجوب السجود على هذه الأعضاء السبعة جميعها، وفي السجود على هذه الأعضاء أداء لواجب السجود، وتعظيم لله -تعالى- وإظهار للذل والمسكنة بين يديه.",
+    "أن الأنف تابع للجبهة، وهو متمم للسجود؛ وعليه فلا تكفي الجبهة بدونه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3230",
+   "sentences": [
+    "Wajabcin yin sujjada a kan dukkan waɗannan gaɓoɓi bakwai; kuma a cikin yin sujjada a kan waɗannan gaɓoɓi akwai sauke wajibin sujjada, da girmama Allah Maɗaukakin sarki da bayyana ƙasƙanci da talauci a gabanSa.",
+    "Cewa hanci yana bin goshi, kuma shi ne mai cika sujjada;",
+    "saboda haka goshi ba tare da shi ba bai isa ba."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Wajabcin yin sujjada a kan dukkan waɗannan gaɓoɓi bakwai; kuma a cikin yin sujjada a kan waɗannan gaɓoɓi akwai sauke wajibin sujjada, da girmama Allah Maɗaukakin sarki da bayyana ƙasƙanci da talauci a gabanSa.",
+    "Cewa hanci yana bin goshi, kuma shi ne mai cika sujjada; saboda haka goshi ba tare da shi ba bai isa ba."
+   ],
+   "backSentences": [
+    "The obligation of prostrating on all these seven parts; and in prostrating on these parts is the fulfilling of the obligation of prostration, glorification of Allah the Exalted, and showing humility and lowliness before Him.",
+    "The nose follows the forehead, and it completes the prostration;",
+    "and therefore the forehead without it is not sufficient."
+   ],
+   "backTranslation": "The obligation of prostrating on all these seven parts; and in prostrating on these parts is the fulfilling of the obligation of prostration, glorification of Allah the Exalted, and showing humility and lowliness before Him. The nose follows the forehead, and it completes the prostration; and therefore the forehead without it is not sufficient.",
+   "glossaryTerms": [
+    "s.sujud",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
