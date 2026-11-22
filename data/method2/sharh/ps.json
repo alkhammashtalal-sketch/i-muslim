@@ -9301,6 +9301,215 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3502:sharh",
+   "hadith": "3502",
+   "field": "sharh",
+   "ar": "عن ثابت عن أنس خادم رسول الله صلى الله عليه وسلم : \nأن النبي صلى الله عليه وسلم مر به وهو يلعب مع الصبيان؛ لأن أنسًا كان صبيًّا صغيرًا، فسلم على الصبيان وهم يلعبون، ثم دعا أنس بن مالك رضي الله عنه وأرسله في حاجة، فتأخر على أمه، فلما جاء إليها سألته: ما الذي أبطأ بك؟ قال: أرسلني النبي صلى الله عليه وسلم في حاجة، قالت: ما حاجته؟ قال: ما كنت لأخبر بسر رسول الله صلى الله عليه وسلم ، يعني لا أخبر بهذا السر أحدا، فقالت: لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم ؛ تأييدًا له وتثبيتًا له وإقامةً للعذر له؛ لأنه أبى أن يخبرها بسر رسول الله صلى الله عليه وسلم ، ثم قال أنس لتلميذه ثابت البناني وكان ملازمًا له: لو كنت مخبرًا أحدًا بالحاجة التي أرسلني النبي صلى الله عليه وسلم بها لأخبرتك بها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3502",
+   "sentences": [
+    "له ثابت څخه، له انس څخه چې د رسول الله صلی الله علیه وسلم خادم و:",
+    "چې نبي صلی الله علیه وسلم پر هغه تېر شو په داسې حال کې چې له هلکانو سره یې لوبې کولې؛",
+    "ځکه انس یو کوچنی هلک و، نو پر هلکانو یې سلام وکړ په داسې حال کې چې لوبې یې کولې، بیا یې انس بن مالک راوغوښت رضی الله عنه او په یوه کار پسې یې ولېږه، نو مور ته یې ناوخته شو، کله چې ورته راغی ترې یې وپوښتل: څه شي ناوخته کړې؟",
+    "هغه وویل: نبي صلی الله علیه وسلم په یوه کار پسې لېږلی وم، هغې وویل: د هغه کار څه و؟",
+    "هغه وویل: زه د رسول الله صلی الله علیه وسلم راز نه وایم، یعنې دا راز هیچا ته نه وایم، نو هغې وویل: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»؛",
+    "د هغه د ملاتړ، ټینګښت او د عذر منلو لپاره؛",
+    "ځکه هغه انکار وکړ چې هغې ته د رسول الله صلی الله علیه وسلم راز ووایي، بیا انس خپل شاګرد ثابت البناني ته چې تل ورسره یوځای و، وویل: که ما هغه کار چې نبي صلی الله علیه وسلم پرې لېږلی وم چا ته ویلی وای، نو تا ته به مې ویلی وای."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "له ثابت څخه، له انس څخه چې د رسول الله صلی الله علیه وسلم خادم و:\n\nچې نبي صلی الله علیه وسلم پر هغه تېر شو په داسې حال کې چې له هلکانو سره یې لوبې کولې؛ ځکه انس یو کوچنی هلک و، نو پر هلکانو یې سلام وکړ په داسې حال کې چې لوبې یې کولې، بیا یې انس بن مالک راوغوښت رضی الله عنه او په یوه کار پسې یې ولېږه، نو مور ته یې ناوخته شو، کله چې ورته راغی ترې یې وپوښتل: څه شي ناوخته کړې؟ هغه وویل: نبي صلی الله علیه وسلم په یوه کار پسې لېږلی وم، هغې وویل: د هغه کار څه و؟ هغه وویل: زه د رسول الله صلی الله علیه وسلم راز نه وایم، یعنې دا راز هیچا ته نه وایم، نو هغې وویل: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»؛ د هغه د ملاتړ، ټینګښت او د عذر منلو لپاره؛ ځکه هغه انکار وکړ چې هغې ته د رسول الله صلی الله علیه وسلم راز ووایي، بیا انس خپل شاګرد ثابت البناني ته چې تل ورسره یوځای و، وویل: که ما هغه کار چې نبي صلی الله علیه وسلم پرې لېږلی وم چا ته ویلی وای، نو تا ته به مې ویلی وای.",
+   "backSentences": [
+    "From Thabit from Anas, the servant of the Messenger of Allah, peace and blessings of Allah be upon him:",
+    "That the Prophet, peace and blessings of Allah be upon him, passed by him while he was playing with the boys;",
+    "because Anas was a small boy; and he greeted the boys while they were playing, then called Anas ibn Malik, may Allah be pleased with him, and sent him on an errand, and he was late to his mother, and when he came to her she asked him: What delayed you?",
+    "He said: The Prophet, peace and blessings of Allah be upon him, sent me on an errand; she said: What was his errand?",
+    "He said: I would not tell the secret of the Messenger of Allah, peace and blessings of Allah be upon him, that is, I will not tell anyone this secret; so she said: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»;",
+    "supporting him, making him firm and excusing him;",
+    "because he refused to tell her the secret of the Messenger of Allah, peace and blessings of Allah be upon him; then Anas said to his student Thabit al-Bunani, who kept close to him: If I were to tell anyone the errand on which the Prophet, peace and blessings of Allah be upon him, sent me, I would have told you."
+   ],
+   "backTranslation": "From Thabit from Anas, the servant of the Messenger of Allah, peace and blessings of Allah be upon him: That the Prophet, peace and blessings of Allah be upon him, passed by him while he was playing with the boys; because Anas was a small boy; and he greeted the boys while they were playing, then called Anas ibn Malik, may Allah be pleased with him, and sent him on an errand, and he was late to his mother, and when he came to her she asked him: What delayed you? He said: The Prophet, peace and blessings of Allah be upon him, sent me on an errand; she said: What was his errand? He said: I would not tell the secret of the Messenger of Allah, peace and blessings of Allah be upon him, that is, I will not tell anyone this secret; so she said: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»; supporting him, making him firm and excusing him; because he refused to tell her the secret of the Messenger of Allah, peace and blessings of Allah be upon him; then Anas said to his student Thabit al-Bunani, who kept close to him: If I were to tell anyone the errand on which the Prophet, peace and blessings of Allah be upon him, sent me, I would have told you.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3502:benefits",
+   "hadith": "3502",
+   "field": "benefits",
+   "ar": [
+    "مشروعية السلام على الصبيان.",
+    "فضل أنس بن مالك -رضي الله عنه-، وعظيم لطفه، وصدق أمانته ووفائه، وكتمان سر رسول الله -صلى الله عليه وسلم- حيًّا وميتًا.",
+    "حسن تربية أم أنس لابنها؛ فإنها أوصته بعدم التحدث بسر رسول الله -صلى الله عليه وسلم-.",
+    "كتم سر الإخوان وعدم إفشائه من كرم الأخلاق والآداب الإسلامية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3502",
+   "sentences": [
+    "پر هلکانو د سلام کولو مشروعیت.",
+    "د انس بن مالک فضیلت رضی الله عنه، د هغه لویه مهرباني، د هغه د امانت او وفا رښتینوالی، او د رسول الله صلی الله علیه وسلم د راز ساتل په ژوند او له مرګ وروسته.",
+    "د انس د مور له خوا د خپل زوی ښه روزنه؛",
+    "ځکه هغې ورته وصیت وکړ چې د رسول الله صلی الله علیه وسلم راز ونه وایي.",
+    "د وروڼو د راز پټول او نه خپرول له غوره اخلاقو او اسلامي آدابو څخه دي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "text": [
+    "پر هلکانو د سلام کولو مشروعیت.",
+    "د انس بن مالک فضیلت رضی الله عنه، د هغه لویه مهرباني، د هغه د امانت او وفا رښتینوالی، او د رسول الله صلی الله علیه وسلم د راز ساتل په ژوند او له مرګ وروسته.",
+    "د انس د مور له خوا د خپل زوی ښه روزنه؛ ځکه هغې ورته وصیت وکړ چې د رسول الله صلی الله علیه وسلم راز ونه وایي.",
+    "د وروڼو د راز پټول او نه خپرول له غوره اخلاقو او اسلامي آدابو څخه دي."
+   ],
+   "backSentences": [
+    "The legitimacy of greeting boys.",
+    "The merit of Anas ibn Malik, may Allah be pleased with him, his great gentleness, the truth of his trustworthiness and his loyalty, and keeping the secret of the Messenger of Allah, peace and blessings of Allah be upon him, in his life and after his death.",
+    "The good upbringing by Anas's mother of her son;",
+    "for she enjoined him not to speak of the secret of the Messenger of Allah, peace and blessings of Allah be upon him.",
+    "Keeping the secret of brothers and not spreading it is among noble manners and Islamic etiquette."
+   ],
+   "backTranslation": "The legitimacy of greeting boys. The merit of Anas ibn Malik, may Allah be pleased with him, his great gentleness, the truth of his trustworthiness and his loyalty, and keeping the secret of the Messenger of Allah, peace and blessings of Allah be upon him, in his life and after his death. The good upbringing by Anas's mother of her son; for she enjoined him not to speak of the secret of the Messenger of Allah, peace and blessings of Allah be upon him. Keeping the secret of brothers and not spreading it is among noble manners and Islamic etiquette.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3504:sharh",
+   "hadith": "3504",
+   "field": "sharh",
+   "ar": "أخبر رسول الله صلى الله عليه وسلم أن الرجل إذا خرج من بيته فقال: باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله، يناديه ملك يا عبد الله هديت إلى طريق الحق، وكفيت همك، وحفظت من الأعداء؛ فيبتعد عنه الشيطان الموكل عليه، فيقول شيطان آخر لهذا الشيطان: كيف لك بإضلال رجل قد هدي، وكفي، ووقي من الشياطين أجمعين؟ لأنه قال هذه الكلمات فإنك لا تقدر عليه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3504",
+   "sentences": [
+    "رسول الله صلی الله علیه وسلم خبر ورکړ چې کله سړی له خپل کوره ووځي او ووايي: «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله»، نو یوه پرښته ورته غږ کوي: ای د الله بنده، د حق لارې ته دې هدایت وشو، ستا غم دې کفایت شو، او له دښمنانو وساتل شوې؛",
+    "نو هغه شیطان چې پرې ګمارل شوی ترې لرې کېږي، او بل شیطان دې شیطان ته وایي: ته څنګه داسې سړی ګمراه کولی شې چې «قد هدي، وكفي، ووقي» له ټولو شیطانانو څخه؟",
+    "ځکه هغه دا کلمې وویلې، نو ته پرې قادر نه یې."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "رسول الله صلی الله علیه وسلم خبر ورکړ چې کله سړی له خپل کوره ووځي او ووايي: «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله»، نو یوه پرښته ورته غږ کوي: ای د الله بنده، د حق لارې ته دې هدایت وشو، ستا غم دې کفایت شو، او له دښمنانو وساتل شوې؛ نو هغه شیطان چې پرې ګمارل شوی ترې لرې کېږي، او بل شیطان دې شیطان ته وایي: ته څنګه داسې سړی ګمراه کولی شې چې «قد هدي، وكفي، ووقي» له ټولو شیطانانو څخه؟ ځکه هغه دا کلمې وویلې، نو ته پرې قادر نه یې.",
+   "backSentences": [
+    "The Messenger of Allah, peace and blessings of Allah be upon him, told that when a man goes out of his house and says: «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله», an angel calls to him: O servant of Allah, you have been guided to the path of truth, your concern has been sufficed, and you have been protected from enemies;",
+    "so the devil assigned to him moves away from him, and another devil says to this devil: How can you lead astray a man who «قد هدي، وكفي، ووقي» from all the devils?",
+    "Because he said these words, you have no power over him."
+   ],
+   "backTranslation": "The Messenger of Allah, peace and blessings of Allah be upon him, told that when a man goes out of his house and says: «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله», an angel calls to him: O servant of Allah, you have been guided to the path of truth, your concern has been sufficed, and you have been protected from enemies; so the devil assigned to him moves away from him, and another devil says to this devil: How can you lead astray a man who «قد هدي، وكفي، ووقي» from all the devils? Because he said these words, you have no power over him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.rasul",
+    "s.saw",
+    "s.shaytan"
+   ],
+   "keptArabic": [
+    "باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله",
+    "قد هدي، وكفي، ووقي"
+   ],
+   "keptMore": [
+    {
+     "ar": "باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله",
+     "why": "sentence"
+    },
+    {
+     "ar": "قد هدي، وكفي، ووقي",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3504:benefits",
+   "hadith": "3504",
+   "field": "benefits",
+   "ar": [
+    "استحباب هذا القول عند الخروج من المنزل؛ ليحصل ما فيه من خير.",
+    "فضل التوكل على الله -عز وجل-، والالتجاء إليه بالقول والفعل، وأن ذلك حصن للمؤمن من كل شر.",
+    "لا حول ولا قوة للعبد في كافة أموره إلا بالله.",
+    "عجز الشيطان عن غواية من هداه الله، وحبَّب إليه الإيمان وزينه في قلبه.",
+    "تعاون الشياطين لإضلال العباد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3504",
+   "sentences": [
+    "له کوره د وتلو پر مهال د دې وینا مستحب والی؛",
+    "څو هغه خیر ترلاسه شي چې په کې دی.",
+    "پر الله عزوجل د توکل او په وینا او عمل سره هغه ته د پناه وړلو فضیلت، او دا چې دا د مؤمن لپاره له هر شر څخه کلا ده.",
+    "بنده په خپلو ټولو چارو کې پرته له الله څخه هېڅ قوت او طاقت نه لري.",
+    "د شیطان عاجزي د هغه چا له ګمراه کولو څخه چې الله هدایت کړی، ایمان یې ورته محبوب کړی او په زړه کې یې ورته ښکلی کړی.",
+    "د بندګانو د ګمراه کولو لپاره د شیطانانو همکاري."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "له کوره د وتلو پر مهال د دې وینا مستحب والی؛ څو هغه خیر ترلاسه شي چې په کې دی.",
+    "پر الله عزوجل د توکل او په وینا او عمل سره هغه ته د پناه وړلو فضیلت، او دا چې دا د مؤمن لپاره له هر شر څخه کلا ده.",
+    "بنده په خپلو ټولو چارو کې پرته له الله څخه هېڅ قوت او طاقت نه لري.",
+    "د شیطان عاجزي د هغه چا له ګمراه کولو څخه چې الله هدایت کړی، ایمان یې ورته محبوب کړی او په زړه کې یې ورته ښکلی کړی.",
+    "د بندګانو د ګمراه کولو لپاره د شیطانانو همکاري."
+   ],
+   "backSentences": [
+    "The recommendation of this saying when going out of the house;",
+    "so that the good in it is gained.",
+    "The merit of reliance on Allah, Mighty and Majestic, and of turning to Him in word and deed, and that this is a fortress for the believer from every evil.",
+    "The servant has no might and no power in all his affairs except by Allah.",
+    "The inability of the devil to mislead one whom Allah has guided and to whom He has made faith beloved and adorned it in his heart.",
+    "The devils' cooperating to lead the servants astray."
+   ],
+   "backTranslation": "The recommendation of this saying when going out of the house; so that the good in it is gained. The merit of reliance on Allah, Mighty and Majestic, and of turning to Him in word and deed, and that this is a fortress for the believer from every evil. The servant has no might and no power in all his affairs except by Allah. The inability of the devil to mislead one whom Allah has guided and to whom He has made faith beloved and adorned it in his heart. The devils' cooperating to lead the servants astray.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.iman",
+    "s.mumin",
+    "s.shaytan"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
