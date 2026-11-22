@@ -13729,6 +13729,263 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:104",
+   "ar": "ولا تضعفوا في طلب عدوكم وقتاله، إن تكونوا تتألمون من القتال وآثاره، فأعداؤكم كذلك يتألمون منه أشد الألم، ومع ذلك لا يكفون عن قتالكم، فأنتم أولى بذلك منهم، لما ترجونه من الثواب والنصر والتأييد، وهم لا يرجون ذلك. وكان الله عليمًا بكل أحوالكم، حكيمًا في أمره وتدبيره.",
+   "sentences": [
+    "Ha ka qalbi dabcina doonidda cadawgiinna iyo la dagaallankooda; haddaad xanuun ka dareemaysaan dagaalka iyo raadadkiisa, cadawgiinnuna sidoo kale wuu ka dareemaa xanuun ka sii daran, haddana kama joogsadaan la dagaallankiinna; ee idinka ayaa taas uga mudan iyaga, waxaad rajaynaysaan ajarka, guusha iyo taageerada darteed, iyaguse waa kuwa “aanay rajaynin” [An-Nisaa 4:104, tarjumaadda macnaha ee Yacob] taas.",
+    "“Alle waa wax kasta Ogsoone, Xakiim ah” [An-Nisaa 4:104, tarjumaadda macnaha ee Yacob]: xaaladihiinna oo dhan ayuu og yahay, xikmadiisuna waxay ku jirtaa amarkiisa iyo maamulkiisa."
+   ],
+   "text": "Ha ka qalbi dabcina doonidda cadawgiinna iyo la dagaallankooda; haddaad xanuun ka dareemaysaan dagaalka iyo raadadkiisa, cadawgiinnuna sidoo kale wuu ka dareemaa xanuun ka sii daran, haddana kama joogsadaan la dagaallankiinna; ee idinka ayaa taas uga mudan iyaga, waxaad rajaynaysaan ajarka, guusha iyo taageerada darteed, iyaguse waa kuwa “aanay rajaynin” [An-Nisaa 4:104, tarjumaadda macnaha ee Yacob] taas. “Alle waa wax kasta Ogsoone, Xakiim ah” [An-Nisaa 4:104, tarjumaadda macnaha ee Yacob]: xaaladihiinna oo dhan ayuu og yahay, xikmadiisuna waxay ku jirtaa amarkiisa iyo maamulkiisa.",
+   "backSentences": [
+    "Do not slacken in seeking your enemy and fighting them; if you feel pain from the fighting and its effects, your enemy likewise feels a pain even more severe from it, and still they do not cease fighting you; so you are more worthy of that than they are, because of the reward, the victory and the support you hope for, while they are those \"who do not hope\" [4:104, translation of the meanings by Yacob] for that.",
+    "\"Allah is Knowing of everything, Wise\" [4:104, translation of the meanings by Yacob]: He knows all your states, and His wisdom is in His command and His management."
+   ],
+   "backTranslation": "Do not slacken in seeking your enemy and fighting them; if you feel pain from the fighting and its effects, your enemy likewise feels a pain even more severe from it, and still they do not cease fighting you; so you are more worthy of that than they are, because of the reward, the victory and the support you hope for, while they are those \"who do not hope\" [4:104, translation of the meanings by Yacob] for that. \"Allah is Knowing of everything, Wise\" [4:104, translation of the meanings by Yacob]: He knows all your states, and His wisdom is in His command and His management.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:104",
+     "sura": 4,
+     "aya": 104,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "aanay rajaynin",
+     "ar": "لَا يَرْجُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:104",
+     "sura": 4,
+     "aya": 104,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle waa wax kasta Ogsoone, Xakiim ah",
+     "ar": "وَكَانَ اللَّهُ عَلِيمًا حَكِيمًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:105",
+   "ar": "إنا أنزلنا إليك -أيها الرسول- القرآن مشتملا على الحق؛ لتفصل بين الناس جميعًا بما أوحى الله إليك، وبَصَّرك به، فلا تكن للذين يخونون أنفسهم -بكتمان الحق- مدافعًا عنهم بما أبدوه لك من القول المخالف للحقيقة.",
+   "sentences": [
+    "“Waxaanu kuugu soo dejinnay” [An-Nisaa 4:105, tarjumaadda macnaha ee Yacob] – Rasuulow – Qur’aanka oo xaqa ka kooban;",
+    "si aad ugu kala garsoorto dadka dhexdooda dhammaan waxa Alle kuu waxyooday, oo uu kugu baray, ee ha u noqon kuwa nafahooda khiyaameeya – iyagoo xaqa qarinaya – qof ka difaaca waxay kuu muujiyeen oo hadal ah oo xaqiiqada ka soo horjeeda."
+   ],
+   "text": "“Waxaanu kuugu soo dejinnay” [An-Nisaa 4:105, tarjumaadda macnaha ee Yacob] – Rasuulow – Qur’aanka oo xaqa ka kooban; si aad ugu kala garsoorto dadka dhexdooda dhammaan waxa Alle kuu waxyooday, oo uu kugu baray, ee ha u noqon kuwa nafahooda khiyaameeya – iyagoo xaqa qarinaya – qof ka difaaca waxay kuu muujiyeen oo hadal ah oo xaqiiqada ka soo horjeeda.",
+   "backSentences": [
+    "\"We have sent down to you\" [4:105, translation of the meanings by Yacob] – O Messenger – the Qur'an containing the truth;",
+    "so that you judge between all the people by what Allah has revealed to you, and taught you by it; so do not be, for those who betray themselves – concealing the truth –, one who defends them by the speech contrary to the reality that they showed you."
+   ],
+   "backTranslation": "\"We have sent down to you\" [4:105, translation of the meanings by Yacob] – O Messenger – the Qur'an containing the truth; so that you judge between all the people by what Allah has revealed to you, and taught you by it; so do not be, for those who betray themselves – concealing the truth –, one who defends them by the speech contrary to the reality that they showed you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:105",
+     "sura": 4,
+     "aya": 105,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Waxaanu kuugu soo dejinnay",
+     "ar": "إِنَّا أَنزَلْنَا إِلَيْكَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:107",
+   "ar": "ولا تدافع عن الذين يخونون أنفسهم بمعصية الله. إن الله -سبحانه- لا يحب مَن عَظُمَتْ خيانته، وكثر ذنبه.",
+   "sentences": [
+    "Ha ka difaacin “kuwa khiyaameeya nafahooda” [An-Nisaa 4:107, tarjumaadda macnaha ee Yacob] inay Alle caasiyaan.",
+    "“Hubaal, Alle ma jecla mid” [An-Nisaa 4:107, tarjumaadda macnaha ee Yacob] – Subxaanahu wa Tacaalaa – khiyaano weyn iyo denbi badan leh."
+   ],
+   "text": "Ha ka difaacin “kuwa khiyaameeya nafahooda” [An-Nisaa 4:107, tarjumaadda macnaha ee Yacob] inay Alle caasiyaan. “Hubaal, Alle ma jecla mid” [An-Nisaa 4:107, tarjumaadda macnaha ee Yacob] – Subxaanahu wa Tacaalaa – khiyaano weyn iyo denbi badan leh.",
+   "backSentences": [
+    "Do not defend \"those who betray their selves\" [4:107, translation of the meanings by Yacob] by disobeying Allah.",
+    "\"Surely, Allah does not love one\" [4:107, translation of the meanings by Yacob] – Glorified and Exalted is He – who has great betrayal and many sins."
+   ],
+   "backTranslation": "Do not defend \"those who betray their selves\" [4:107, translation of the meanings by Yacob] by disobeying Allah. \"Surely, Allah does not love one\" [4:107, translation of the meanings by Yacob] – Glorified and Exalted is He – who has great betrayal and many sins.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:107",
+     "sura": 4,
+     "aya": 107,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuwa khiyaameeya nafahooda",
+     "ar": "الَّذِينَ يَخْتَانُونَ أَنفُسَهُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:107",
+     "sura": 4,
+     "aya": 107,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Hubaal, Alle ma jecla mid",
+     "ar": "إِنَّ اللَّهَ لَا يُحِبُّ مَن",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:108",
+   "ar": "يستترون من الناس خوفًا من اطلاعهم على أعمالهم السيئة، ولا يستترون من الله تعالى ولا يستحيون منه، وهو عزَّ شأنه معهم بعلمه، مطلع عليهم حين يدبِّرون -ليلا- ما لا يرضى من القول، وكان الله -تعالى- محيطًا بجميع أقوالهم وأفعالهم، لا يخفى عليه منها شيء.",
+   "sentences": [
+    "Waxay iska qariyaan dadka iyagoo ka baqaya inay ogaadaan camalladooda xun, umase qarsadaan Alle – Sarreeyaha ah –, kamana xishoodaan, isagoo – arrintiisu weyn tahay – la jira Cilmigiisa, oo arka markay habeenkii ku tashadaan “hadal uusan raalli ka ahayn” [An-Nisaa 4:108, tarjumaadda macnaha ee Yacob]; “Allena wuu koobaa waxay camal falaan” [An-Nisaa 4:108, tarjumaadda macnaha ee Yacob] – Sarreeyaha ah – hadalladooda iyo falalkooda oo dhan, oo wax ka mid ah kama qarsoona."
+   ],
+   "text": "Waxay iska qariyaan dadka iyagoo ka baqaya inay ogaadaan camalladooda xun, umase qarsadaan Alle – Sarreeyaha ah –, kamana xishoodaan, isagoo – arrintiisu weyn tahay – la jira Cilmigiisa, oo arka markay habeenkii ku tashadaan “hadal uusan raalli ka ahayn” [An-Nisaa 4:108, tarjumaadda macnaha ee Yacob]; “Allena wuu koobaa waxay camal falaan” [An-Nisaa 4:108, tarjumaadda macnaha ee Yacob] – Sarreeyaha ah – hadalladooda iyo falalkooda oo dhan, oo wax ka mid ah kama qarsoona.",
+   "backSentences": [
+    "They hide themselves from the people, fearing that they would come to know their evil deeds, but they do not hide from Allah – the Exalted –, nor feel shame before Him, while He – great is His affair – is with them by His Knowledge, and sees them when at night they plot \"speech that He is not pleased with\" [4:108, translation of the meanings by Yacob]; \"and Allah encompasses what they do\" [4:108, translation of the meanings by Yacob] – the Exalted – all their sayings and their deeds, and nothing of them is hidden from Him."
+   ],
+   "backTranslation": "They hide themselves from the people, fearing that they would come to know their evil deeds, but they do not hide from Allah – the Exalted –, nor feel shame before Him, while He – great is His affair – is with them by His Knowledge, and sees them when at night they plot \"speech that He is not pleased with\" [4:108, translation of the meanings by Yacob]; \"and Allah encompasses what they do\" [4:108, translation of the meanings by Yacob] – the Exalted – all their sayings and their deeds, and nothing of them is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:108",
+     "sura": 4,
+     "aya": 108,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "hadal uusan raalli ka ahayn",
+     "ar": "مَا لَا يَرْضَىٰ مِنَ الْقَوْلِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:108",
+     "sura": 4,
+     "aya": 108,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allena wuu koobaa waxay camal falaan",
+     "ar": "وَكَانَ اللَّهُ بِمَا يَعْمَلُونَ مُحِيطًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:109",
+   "ar": "ها أنتم -أيها المؤمنون- قد حاججتم عن هؤلاء الخائنين لأنفسهم في هذه الحياة الدنيا، فمن يحاجج الله تعالى عنهم يوم البعث والحساب؟ ومن ذا الذي يكون على هؤلاء الخائنين وكيلا يوم القيامة؟",
+   "sentences": [
+    "Bal eega – mu’miniintow – waxaad u doodeen kuwan nafahooda khiyaameeyay nolosha adduunkan, ee yaa Alle – Sarreeyaha ah – ugala doodi doona Maalinta soo nooleynta iyo xisaabta?",
+    "Yaase u noqon doona kuwan khiyaanada leh wakiil Maalinta Qiyaamaha?"
+   ],
+   "text": "Bal eega – mu’miniintow – waxaad u doodeen kuwan nafahooda khiyaameeyay nolosha adduunkan, ee yaa Alle – Sarreeyaha ah – ugala doodi doona Maalinta soo nooleynta iyo xisaabta? Yaase u noqon doona kuwan khiyaanada leh wakiil Maalinta Qiyaamaha?",
+   "backSentences": [
+    "Look – O believers – you have argued on behalf of these who betrayed themselves in the life of this world, so who will argue with Allah – the Exalted – on their behalf on the Day of the raising up and of the reckoning?",
+    "And who will be a representative for these who betray on the Day of Resurrection?"
+   ],
+   "backTranslation": "Look – O believers – you have argued on behalf of these who betrayed themselves in the life of this world, so who will argue with Allah – the Exalted – on their behalf on the Day of the raising up and of the reckoning? And who will be a representative for these who betray on the Day of Resurrection?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.dunya",
+    "m.hisab",
+    "m.muminun",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:110",
+   "ar": "ومن يُقْدِمْ على عمل سيِّئ قبيح، أو يظلم نفسه بارتكاب ما يخالف حكم الله وشرعه، ثم يرجع إلى الله نادمًا على ما عمل، راجيًا مغفرته وستر ذنبه، يجد الله تعالى غفورًا له، رحيمًا به.",
+   "sentences": [
+    "Qofkii ku dhaca camal xun oo fool xun, “ama dulmiya naftiisa” [An-Nisaa 4:110, tarjumaadda macnaha ee Yacob] isagoo gala wax ka soo horjeeda xukunka Alle iyo sharcigiisa, markaas u soo noqda Alle isagoo ka qoomamaynaya wixii uu falay, rajaynayana denbi dhaafkiisa iyo inuu denbigiisa asturo, “wuxuu heli Alle oo ah Denbi Dhaaf Badane, Naxariis Badan” [An-Nisaa 4:110, tarjumaadda macnaha ee Yacob] isaga u ah."
+   ],
+   "text": "Qofkii ku dhaca camal xun oo fool xun, “ama dulmiya naftiisa” [An-Nisaa 4:110, tarjumaadda macnaha ee Yacob] isagoo gala wax ka soo horjeeda xukunka Alle iyo sharcigiisa, markaas u soo noqda Alle isagoo ka qoomamaynaya wixii uu falay, rajaynayana denbi dhaafkiisa iyo inuu denbigiisa asturo, “wuxuu heli Alle oo ah Denbi Dhaaf Badane, Naxariis Badan” [An-Nisaa 4:110, tarjumaadda macnaha ee Yacob] isaga u ah.",
+   "backSentences": [
+    "Whoever falls into an evil, ugly deed, \"or wrongs his own self\" [4:110, translation of the meanings by Yacob] by committing what opposes the ruling of Allah and His law, then returns to Allah regretting what he did, and hoping for His forgiveness and that He cover his sin, \"he will find Allah to be Much-Forgiving, Most Merciful\" [4:110, translation of the meanings by Yacob] to him."
+   ],
+   "backTranslation": "Whoever falls into an evil, ugly deed, \"or wrongs his own self\" [4:110, translation of the meanings by Yacob] by committing what opposes the ruling of Allah and His law, then returns to Allah regretting what he did, and hoping for His forgiveness and that He cover his sin, \"he will find Allah to be Much-Forgiving, Most Merciful\" [4:110, translation of the meanings by Yacob] to him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:110",
+     "sura": 4,
+     "aya": 110,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ama dulmiya naftiisa",
+     "ar": "أَوْ يَظْلِمْ نَفْسَهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:110",
+     "sura": 4,
+     "aya": 110,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wuxuu heli Alle oo ah Denbi Dhaaf Badane, Naxariis Badan",
+     "ar": "يَجِدِ اللَّهَ غَفُورًا رَّحِيمًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:111",
+   "ar": "ومن يعمد إلى ارتكاب ذنب فإنما يضر بذلك نفسه وحدها، وكان الله تعالى عليمًا بحقيقة أمر عباده، حكيمًا فيما يقضي به بين خلقه.",
+   "sentences": [
+    "Qofkii u ula kaca inuu denbi galo, wuxuu taas ku dhibaa naftiisa oo keliya; Alle – Sarreeyaha ah – wuxuu ahaa Oge xaqiiqada arrinta addoomadiisa, Xakiim ku ah waxa uu ku kala xukumo uunkiisa."
+   ],
+   "text": "Qofkii u ula kaca inuu denbi galo, wuxuu taas ku dhibaa naftiisa oo keliya; Alle – Sarreeyaha ah – wuxuu ahaa Oge xaqiiqada arrinta addoomadiisa, Xakiim ku ah waxa uu ku kala xukumo uunkiisa.",
+   "backSentences": [
+    "Whoever deliberately sets out to commit a sin, he harms by that his own self only; and Allah – the Exalted – has been Knowing of the reality of the affair of His servants, Wise in what He judges between His creation."
+   ],
+   "backTranslation": "Whoever deliberately sets out to commit a sin, he harms by that his own self only; and Allah – the Exalted – has been Knowing of the reality of the affair of His servants, Wise in what He judges between His creation.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
