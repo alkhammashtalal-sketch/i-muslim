@@ -14,8 +14,10 @@
 export const REVIEWED_LANGS: readonly string[] = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'de', 'pt', 'ha', 'so', 'am', 'yo']
 
 /** The languages «معناه» is published in (item A2 of 1.3): the 23 reviewed languages of method 2 (shared/langs.ts
- *  EXPLAIN_LANGS) but Arabic. Written out: this file is read by the Worker and the app alike, with no import. */
-export const SHARH_LANGS: readonly string[] = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'fa', 'ru', 'zh', 'sw', 'de', 'uz', 'bs', 'tl', 'th', 'vi', 'ja', 'pt', 'it', 'az']
+ *  EXPLAIN_LANGS) but Arabic, then the seven of the eight drafts whose rows passed the Opus translation and the Sonnet
+ *  crossCheck of decision 169 and were published (1.3.1: am, ha, ml, ps, so, ta, yo; Kurdish has none yet). Written out: this
+ *  file is read by the Worker and the app alike, with no import. */
+export const SHARH_LANGS: readonly string[] = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'fa', 'ru', 'zh', 'sw', 'de', 'uz', 'bs', 'tl', 'th', 'vi', 'ja', 'pt', 'it', 'az', 'am', 'ha', 'ml', 'ps', 'so', 'ta', 'yo']
 
 const n = (s: string, max: number) => {
   const v = Number(s)
