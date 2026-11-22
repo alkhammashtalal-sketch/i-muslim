@@ -44,6 +44,377 @@
    "reviewer": null
   },
   {
+   "id": "quran:11:2",
+   "ar": "وإنزال القرآن وبيان أحكامه وتفصيلها وإحكامها؛ لأجل أن لا تعبدوا إلا الله وحده لا شريك له. إنني لكم -أيها الناس- من عند الله نذير ينذركم عقابه، وبشير يبشِّركم بثوابه.",
+   "sentences": [
+    "Kuma saukar da Alƙur'ãni, da bayyana hukunce-hukuncensa, da rarrabe su, da kyautata su;",
+    "domin kada ku bauta wa kowa sai Allah shi kaɗai, ba shi da abokin tarayya.",
+    "Lalle ni a gare ku – ya ku mutane – mai gargaɗi ne daga wurin Allah, ina gargaɗar ku azabarSa, kuma mai bushara ne, ina yi muku bushara da ladarSa."
+   ],
+   "text": "Kuma saukar da Alƙur'ãni, da bayyana hukunce-hukuncensa, da rarrabe su, da kyautata su; domin kada ku bauta wa kowa sai Allah shi kaɗai, ba shi da abokin tarayya. Lalle ni a gare ku – ya ku mutane – mai gargaɗi ne daga wurin Allah, ina gargaɗar ku azabarSa, kuma mai bushara ne, ina yi muku bushara da ladarSa.",
+   "backSentences": [
+    "And the sending down of the Qur'an, the making clear of its rulings, their detailing and their perfecting;",
+    "so that you worship none but Allah alone, who has no partner.",
+    "Indeed I am to you – O people – a warner from Allah, warning you of His punishment, and a bringer of glad tidings, giving you glad tidings of His reward."
+   ],
+   "backTranslation": "And the sending down of the Qur'an, the making clear of its rulings, their detailing and their perfecting; so that you worship none but Allah alone, who has no partner. Indeed I am to you – O people – a warner from Allah, warning you of His punishment, and a bringer of glad tidings, giving you glad tidings of His reward.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:3",
+   "ar": "واسألوه أن يغفر لكم ذنوبكم، ثم ارجعوا إليه نادمين يمتعْكم في دنياكم متاعًا حسنًا بالحياة الطيبة فيها، إلى أن يحين أجلكم، ويُعطِ كل ذي فضل من علم وعمل جزاء فضله كاملا لا نقص فيه، وإن تعرضوا عمَّا أدعوكم إليه فإني أخشى عليكم عذاب يوم شديد، وهو يوم القيامة. وهذا تهديد شديد لمن تولَّى عن أوامر الله تعالى وكذَّب رسله.",
+   "sentences": [
+    "Kuma ku roƙe Shi Ya gafarta muku zunubanku, sa'an nan ku koma zuwa gare Shi kuna masu nadama, Ya jiyar da ku daɗi a dũniyarku jiyarwa mai kyau da rayuwa mai daɗi a cikinta, har zuwa lokacin da ajalinku ya zo, kuma Ya bai wa kowane ma'abucin falala ta ilmi da aiki sakamakon falalarsa cikakke ba tare da tauyewa ba; idan kuwa kun juya daga abin da nake kiran ku zuwa gare shi, to, lalle ina tsoron azabar wani yini mai tsanani a kanku, shi ne Ranar Ƙiyãma.",
+    "Kuma wannan barazana ce mai tsanani ga wanda ya juya baya ga umurnin Allah Maɗaukaki, kuma ya ƙaryata manzanninSa."
+   ],
+   "text": "Kuma ku roƙe Shi Ya gafarta muku zunubanku, sa'an nan ku koma zuwa gare Shi kuna masu nadama, Ya jiyar da ku daɗi a dũniyarku jiyarwa mai kyau da rayuwa mai daɗi a cikinta, har zuwa lokacin da ajalinku ya zo, kuma Ya bai wa kowane ma'abucin falala ta ilmi da aiki sakamakon falalarsa cikakke ba tare da tauyewa ba; idan kuwa kun juya daga abin da nake kiran ku zuwa gare shi, to, lalle ina tsoron azabar wani yini mai tsanani a kanku, shi ne Ranar Ƙiyãma. Kuma wannan barazana ce mai tsanani ga wanda ya juya baya ga umurnin Allah Maɗaukaki, kuma ya ƙaryata manzanninSa.",
+   "backSentences": [
+    "And ask Him to forgive you your sins, then return to Him in remorse; He will let you enjoy in your world a good enjoyment, with a good life in it, until your term comes, and He will give every possessor of merit, in knowledge and deed, the reward of his merit in full without any lessening; but if you turn away from what I call you to, then indeed I fear for you the punishment of a severe day, which is the Day of Resurrection.",
+    "And this is a severe threat to whoever turns his back on the commands of Allah the Exalted and denies His messengers."
+   ],
+   "backTranslation": "And ask Him to forgive you your sins, then return to Him in remorse; He will let you enjoy in your world a good enjoyment, with a good life in it, until your term comes, and He will give every possessor of merit, in knowledge and deed, the reward of his merit in full without any lessening; but if you turn away from what I call you to, then indeed I fear for you the punishment of a severe day, which is the Day of Resurrection. And this is a severe threat to whoever turns his back on the commands of Allah the Exalted and denies His messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:4",
+   "ar": "إلى الله رجوعكم بعد موتكم جميعًا فاحذروا عقابه، وهو سبحانه قادر على بعثكم وحشركم وجزائكم.",
+   "sentences": [
+    "Zuwa ga Allah komawarku take bayan mutuwarku gaba ɗaya, sai ku kiyayi azabarSa; kuma Shi – Mai tsarki ne Shi – Mai ikon tãyar da ku ne, da tara ku, da saka muku."
+   ],
+   "text": "Zuwa ga Allah komawarku take bayan mutuwarku gaba ɗaya, sai ku kiyayi azabarSa; kuma Shi – Mai tsarki ne Shi – Mai ikon tãyar da ku ne, da tara ku, da saka muku.",
+   "backSentences": [
+    "To Allah is your return after your death, all of you, so beware of His punishment; and He – glory be to Him – is able to raise you, gather you and recompense you."
+   ],
+   "backTranslation": "To Allah is your return after your death, all of you, so beware of His punishment; and He – glory be to Him – is able to raise you, gather you and recompense you.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:7",
+   "ar": "وهو الذي خلق السماوات والأرض وما فيهن في ستة أيام، وكان عرشه على الماء قبل ذلك؛ ليختبركم أيكم أحسن له طاعةً وعملا وهو ما كان خالصًا لله موافقًا لما كان عليه رسول الله صلى الله عليه وسلم. ولئن قلت -أيها الرسول- لهؤلاء المشركين من قومك: إنكم مبعوثون أحياءً بعد موتكم، لسارعوا إلى التكذيب وقالوا: ما هذا القرآن الذي تتلوه علينا إلا سحر بيِّن.",
+   "sentences": [
+    "Kuma “shi ne wanda Ya halicci sammai da ƙasa a cikin kwanaki shida, kuma Al'arshinSa ya kasance akan ruwa, dõmin Ya jarrabã ku, wannan ne daga cikinku mafi kyãwon aiki” [Sũrar Hũd 11:7, ma'anar Alƙur'ãni ta Gummi] – Ya halicci sammai da ƙasa da abin da ke cikinsu, kuma Al'arshinSa ya kasance a kan ruwa kafin haka –;",
+    "mafi kyawon biyayya da aiki gare Shi kuwa shi ne wanda ya zama tsarkakakke saboda Allah, mai dacewa da abin da Manzon Allah ﷺ ya kasance a kai.",
+    "Kuma idan ka ce – ya Manzo – ga waɗannan mushirikai na mutanenka: Lalle ku za a tãyar da ku rayayyu bayan mutuwarku, to, za su yi gaggawar ƙaryatawa, su ce: Wannan Alƙur'ãni da kake karanta mana ba komai ba ne face sihiri bayyananne."
+   ],
+   "text": "Kuma “shi ne wanda Ya halicci sammai da ƙasa a cikin kwanaki shida, kuma Al'arshinSa ya kasance akan ruwa, dõmin Ya jarrabã ku, wannan ne daga cikinku mafi kyãwon aiki” [Sũrar Hũd 11:7, ma'anar Alƙur'ãni ta Gummi] – Ya halicci sammai da ƙasa da abin da ke cikinsu, kuma Al'arshinSa ya kasance a kan ruwa kafin haka –; mafi kyawon biyayya da aiki gare Shi kuwa shi ne wanda ya zama tsarkakakke saboda Allah, mai dacewa da abin da Manzon Allah ﷺ ya kasance a kai. Kuma idan ka ce – ya Manzo – ga waɗannan mushirikai na mutanenka: Lalle ku za a tãyar da ku rayayyu bayan mutuwarku, to, za su yi gaggawar ƙaryatawa, su ce: Wannan Alƙur'ãni da kake karanta mana ba komai ba ne face sihiri bayyananne.",
+   "backSentences": [
+    "And \"He is the One who created the heavens and the earth in six days, and His Throne was upon the water, in order to test you, which of you is best in deed\" [11:7, translation of the meanings by Gummi] – He created the heavens and the earth and what is in them, and His Throne was upon the water before that –;",
+    "and the best in obedience and deed for Him is what is purely for Allah and in accord with what the Messenger of Allah ﷺ was upon.",
+    "And if you say – O Messenger – to these polytheists of your people: You will surely be raised alive after your death, they will hasten to deny and say: This Qur'an you recite to us is nothing but plain magic."
+   ],
+   "backTranslation": "And \"He is the One who created the heavens and the earth in six days, and His Throne was upon the water, in order to test you, which of you is best in deed\" [11:7, translation of the meanings by Gummi] – He created the heavens and the earth and what is in them, and His Throne was upon the water before that –; and the best in obedience and deed for Him is what is purely for Allah and in accord with what the Messenger of Allah ﷺ was upon. And if you say – O Messenger – to these polytheists of your people: You will surely be raised alive after your death, they will hasten to deny and say: This Qur'an you recite to us is nothing but plain magic.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:7",
+     "sura": 11,
+     "aya": 7,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "shi ne wanda Ya halicci sammai da ƙasa a cikin kwanaki shida, kuma Al'arshinSa ya kasance akan ruwa, dõmin Ya jarrabã ku, wannan ne daga cikinku mafi kyãwon aiki",
+     "ar": "وَهُوَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ فِي سِتَّةِ أَيَّامٍ وَكَانَ عَرْشُهُ عَلَى الْمَاءِ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:9",
+   "ar": "ولئن أعطينا الإنسان مِنَّا نعمة من صحة وأمن وغيرهما، ثم سلبناها منه، إنه لَشديد اليأس من رحمة الله، جَحود بالنعم التي أنعم الله بها عليه.",
+   "sentences": [
+    "Kuma idan Mun bai wa mutum wata ni'ima daga gare Mu, ta lafiya da aminci da waninsu, sa'an nan Muka zare ta daga gare shi, lalle shi mai tsananin yanke ƙauna ne daga rahamar Allah, mai yawan musun ni'imomin da Allah Ya yi masa."
+   ],
+   "text": "Kuma idan Mun bai wa mutum wata ni'ima daga gare Mu, ta lafiya da aminci da waninsu, sa'an nan Muka zare ta daga gare shi, lalle shi mai tsananin yanke ƙauna ne daga rahamar Allah, mai yawan musun ni'imomin da Allah Ya yi masa.",
+   "backSentences": [
+    "And if We give man a blessing from Us, of health, safety and the like, then take it away from him, he is surely intensely despairing of the mercy of Allah, much denying of the blessings Allah bestowed on him."
+   ],
+   "backTranslation": "And if We give man a blessing from Us, of health, safety and the like, then take it away from him, he is surely intensely despairing of the mercy of Allah, much denying of the blessings Allah bestowed on him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:10",
+   "ar": "ولئن بسطنا للإنسان في دنياه ووسَّعنا عليه في رزقه بعد ضيق من العيش، ليقولَنَّ عند ذلك: ذهب الضيق عني وزالت الشدائد، إنه لبَطِر بالنعم، مبالغ في الفخر والتعالي على الناس.",
+   "sentences": [
+    "Kuma idan Muka shimfiɗa wa mutum a dũniyarsa, Muka yalwata masa arzikinsa bayan ƙuncin rayuwa, to, lalle zai ce a lokacin: Ƙunci ya tafi daga gare ni, wahalhalu sun gushe; lalle shi mai girman kai ne game da ni'imomi, mai wuce iyaka wajen alfahari da ɗaukaka kai a kan mutane."
+   ],
+   "text": "Kuma idan Muka shimfiɗa wa mutum a dũniyarsa, Muka yalwata masa arzikinsa bayan ƙuncin rayuwa, to, lalle zai ce a lokacin: Ƙunci ya tafi daga gare ni, wahalhalu sun gushe; lalle shi mai girman kai ne game da ni'imomi, mai wuce iyaka wajen alfahari da ɗaukaka kai a kan mutane.",
+   "backSentences": [
+    "And if We spread out for man in his world and widen his provision for him after hardship of living, he will surely say then: Hardship has gone from me and the difficulties have ceased; he is indeed arrogant about blessings, going to excess in boasting and in exalting himself over people."
+   ],
+   "backTranslation": "And if We spread out for man in his world and widen his provision for him after hardship of living, he will surely say then: Hardship has gone from me and the difficulties have ceased; he is indeed arrogant about blessings, going to excess in boasting and in exalting himself over people.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:11",
+   "ar": "لكن الذين صبروا على ما أصابهم من الضراء إيمانًا بالله واحتسابًا للأجر عنده، وعملوا الصالحات شكرا لله على نعمه، هؤلاء لهم مغفرة لذنوبهم وأجر كبير في الآخرة.",
+   "sentences": [
+    "Amma waɗanda suka yi haƙuri a kan cutar da ta same su, saboda ĩmãni da Allah da neman lada a wurinSa, kuma suka aikata ayyuka na ƙwarai domin gode wa Allah a kan ni'imominSa, waɗannan suna da gafarar zunubansu da lada mai girma a Lãhira."
+   ],
+   "text": "Amma waɗanda suka yi haƙuri a kan cutar da ta same su, saboda ĩmãni da Allah da neman lada a wurinSa, kuma suka aikata ayyuka na ƙwarai domin gode wa Allah a kan ni'imominSa, waɗannan suna da gafarar zunubansu da lada mai girma a Lãhira.",
+   "backSentences": [
+    "But those who were patient over the harm that struck them, out of faith in Allah and seeking reward with Him, and did righteous deeds in thanks to Allah for His blessings, those will have forgiveness of their sins and a great reward in the Hereafter."
+   ],
+   "backTranslation": "But those who were patient over the harm that struck them, out of faith in Allah and seeking reward with Him, and did righteous deeds in thanks to Allah for His blessings, those will have forgiveness of their sins and a great reward in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:14",
+   "ar": "فإن لم يستجب هؤلاء المشركون لكم -أيها الرسول ومَن آمن معك- لما تدعونهم إليه؛ لِعَجْز الجميع عن ذلك، فاعلموا أن هذا القرآن إنما أنزله الله على رسوله بعلمه وليس من قول البشر، واعلموا أن لا إله يُعبد بحق إلا الله، فهل أنتم -بعد قيام هذه الحجة عليكم- مسلمون منقادون لله ورسوله؟",
+   "sentences": [
+    "To, idan waɗannan mushirikai ba su amsa muku ba – ya Manzo, kai da waɗanda suka yi ĩmãni tare da kai – ga abin da kuke kiran su zuwa gare shi;",
+    "saboda gazawar su duka game da haka, to, ku sani cewa wannan Alƙur'ãni Allah ne kawai Ya saukar da shi ga ManzonSa da saninSa, kuma ba maganar mutum ba ne; kuma ku sani cewa babu abin bauta da gaskiya sai Allah; to, shin, ku – bayan wannan hujja ta tabbata a kanku – masu sallamawa ne, masu miƙa wuya ga Allah da ManzonSa?"
+   ],
+   "text": "To, idan waɗannan mushirikai ba su amsa muku ba – ya Manzo, kai da waɗanda suka yi ĩmãni tare da kai – ga abin da kuke kiran su zuwa gare shi; saboda gazawar su duka game da haka, to, ku sani cewa wannan Alƙur'ãni Allah ne kawai Ya saukar da shi ga ManzonSa da saninSa, kuma ba maganar mutum ba ne; kuma ku sani cewa babu abin bauta da gaskiya sai Allah; to, shin, ku – bayan wannan hujja ta tabbata a kanku – masu sallamawa ne, masu miƙa wuya ga Allah da ManzonSa?",
+   "backSentences": [
+    "So if these polytheists do not answer you – O Messenger, you and those who believe with you – in what you call them to;",
+    "because of the inability of all of them to do that, then know that this Qur'an Allah alone sent down to His Messenger with His knowledge, and it is not the speech of a human; and know that there is no god worshipped in truth but Allah; so are you – after this proof has been established against you – submitting, yielding to Allah and His Messenger?"
+   ],
+   "backTranslation": "So if these polytheists do not answer you – O Messenger, you and those who believe with you – in what you call them to; because of the inability of all of them to do that, then know that this Qur'an Allah alone sent down to His Messenger with His knowledge, and it is not the speech of a human; and know that there is no god worshipped in truth but Allah; so are you – after this proof has been established against you – submitting, yielding to Allah and His Messenger?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:15",
+   "ar": "من كان يريد بعمله الحياة الدنيا ومُتَعها نعطهم ما قُسِم لهم من ثواب أعمالهم في الحياة الدنيا كاملا غير منقوص.",
+   "sentences": [
+    "Wanda ya kasance yana nufin rayuwar dũniya da jin daɗinta da aikinsa, za Mu ba su abin da aka raba musu na ladar ayyukansu a rayuwar dũniya cikakke, ba tare da tauyewa ba."
+   ],
+   "text": "Wanda ya kasance yana nufin rayuwar dũniya da jin daɗinta da aikinsa, za Mu ba su abin da aka raba musu na ladar ayyukansu a rayuwar dũniya cikakke, ba tare da tauyewa ba.",
+   "backSentences": [
+    "Whoever wants by his deeds the life of this world and its enjoyments, We give them what was allotted to them of the reward of their deeds in the life of this world in full, without lessening."
+   ],
+   "backTranslation": "Whoever wants by his deeds the life of this world and its enjoyments, We give them what was allotted to them of the reward of their deeds in the life of this world in full, without lessening.",
+   "glossaryTerms": [
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:16",
+   "ar": "أولئك ليس لهم في الآخرة إلا نار جهنم يقاسون حرَّها، وذهب عنهم نَفْع ما عملوه، وكان عملهم باطلا لأنه لم يكن لوجه الله.",
+   "sentences": [
+    "“Waɗannan ne waɗanda bã su da kõme a cikin Lãhira fãce wuta” [Sũrar Hũd 11:16, ma'anar Alƙur'ãni ta Gummi] – wutar Jahannama, suna shan zafinta –, kuma amfanin abin da suka aikata ya tafi daga gare su, aikinsu kuma ya kasance ɓatacce, domin bai kasance don neman fuskar Allah ba."
+   ],
+   "text": "“Waɗannan ne waɗanda bã su da kõme a cikin Lãhira fãce wuta” [Sũrar Hũd 11:16, ma'anar Alƙur'ãni ta Gummi] – wutar Jahannama, suna shan zafinta –, kuma amfanin abin da suka aikata ya tafi daga gare su, aikinsu kuma ya kasance ɓatacce, domin bai kasance don neman fuskar Allah ba.",
+   "backSentences": [
+    "\"Those are the ones who have nothing in the Hereafter but the Fire\" [11:16, translation of the meanings by Gummi] – the fire of Hell, suffering its heat –, and the benefit of what they did has gone from them, and their deeds were void, because they were not for the Face of Allah."
+   ],
+   "backTranslation": "\"Those are the ones who have nothing in the Hereafter but the Fire\" [11:16, translation of the meanings by Gummi] – the fire of Hell, suffering its heat –, and the benefit of what they did has gone from them, and their deeds were void, because they were not for the Face of Allah.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.jahannam"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:16",
+     "sura": 11,
+     "aya": 16,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Waɗannan ne waɗanda bã su da kõme a cikin Lãhira fãce wuta",
+     "ar": "أُولَٰئِكَ الَّذِينَ لَيْسَ لَهُمْ فِي الْآخِرَةِ إِلَّا النَّارُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:17",
+   "ar": "أفمَن كان على حجة وبصيرة من ربه فيما يؤمن به، ويدعو إليه بالوحي الذي أنزل الله فيه هذه البينة، ويتلوها برهان آخر شاهد منه، وهو جبريل أو محمد عليهما السلام، ويؤيد ذلك برهان ثالث من قبل القرآن، وهو التوراة -الكتاب الذي أنزل على موسى إمامًا ورحمة لمن آمن به-، كمن كان همه الحياة الفانية بزينتها؟ أولئك يصدِّقون بهذا القرآن ويعملون بأحكامه، ومن يكفر بهذا القرآن من الذين تحزَّبوا على رسول الله صلى الله عليه وسلم فجزاؤه النار، يَرِدُها لا محالة، فلا تك -أيها الرسول- في شك من أمر القرآن وكونه من عند الله تعالى بعد ما شهدت بذلك الأدلة والحجج، واعلم أن هذا الدين هو الحق من ربك، ولكن أكثر الناس لا يصدِّقون ولا يعملون بما أُمروا به. وهذا توجيه عام لأمة محمد صلى الله عليه وسلم.",
+   "sentences": [
+    "Shin, wanda ya kasance a kan hujja da basira daga Ubangijinsa game da abin da yake ĩmãni da shi, kuma yake kira zuwa gare shi da wahayin da Allah Ya saukar wanda wannan hujja bayyananniya take cikinsa, kuma wata hujja ta biyu tana biye da ita, mai shaida daga gare Shi – shi ne Jibrĩlu ko Muhammadu, amincin Allah ya tabbata a gare su –, kuma wata hujja ta uku tana ƙarfafa haka tun kafin Alƙur'ãni, ita ce Attaura – littafin da aka saukar wa Mũsã, abin koyi da rahama ga wanda ya yi ĩmãni da shi –, kamar wanda burinsa rayuwa mai ƙarewa ce da ƙawarta?",
+    "Waɗannan suna gaskata wannan Alƙur'ãni, suna aiki da hukunce-hukuncensa; kuma wanda ya kafirce wa wannan Alƙur'ãni daga cikin waɗanda suka haɗa ƙungiya a kan Manzon Allah ﷺ, to, sakamakonsa wuta ce, zai shige ta babu makawa; saboda haka kada ka kasance – ya Manzo – cikin shakka game da al'amarin Alƙur'ãni da kasancewarsa daga wurin Allah Maɗaukaki bayan dalilai da hujjoji sun shaida haka; kuma ka sani cewa wannan addini shi ne “gaskiya daga Ubangijinka, amma kuma mafi yawan mutãne bã su yin ĩmãni” [Sũrar Hũd 11:17, ma'anar Alƙur'ãni ta Gummi], kuma ba sa aiki da abin da aka umarce su da shi.",
+    "Kuma wannan umurni ne na gaba ɗaya ga al'ummar Muhammadu ﷺ."
+   ],
+   "text": "Shin, wanda ya kasance a kan hujja da basira daga Ubangijinsa game da abin da yake ĩmãni da shi, kuma yake kira zuwa gare shi da wahayin da Allah Ya saukar wanda wannan hujja bayyananniya take cikinsa, kuma wata hujja ta biyu tana biye da ita, mai shaida daga gare Shi – shi ne Jibrĩlu ko Muhammadu, amincin Allah ya tabbata a gare su –, kuma wata hujja ta uku tana ƙarfafa haka tun kafin Alƙur'ãni, ita ce Attaura – littafin da aka saukar wa Mũsã, abin koyi da rahama ga wanda ya yi ĩmãni da shi –, kamar wanda burinsa rayuwa mai ƙarewa ce da ƙawarta? Waɗannan suna gaskata wannan Alƙur'ãni, suna aiki da hukunce-hukuncensa; kuma wanda ya kafirce wa wannan Alƙur'ãni daga cikin waɗanda suka haɗa ƙungiya a kan Manzon Allah ﷺ, to, sakamakonsa wuta ce, zai shige ta babu makawa; saboda haka kada ka kasance – ya Manzo – cikin shakka game da al'amarin Alƙur'ãni da kasancewarsa daga wurin Allah Maɗaukaki bayan dalilai da hujjoji sun shaida haka; kuma ka sani cewa wannan addini shi ne “gaskiya daga Ubangijinka, amma kuma mafi yawan mutãne bã su yin ĩmãni” [Sũrar Hũd 11:17, ma'anar Alƙur'ãni ta Gummi], kuma ba sa aiki da abin da aka umarce su da shi. Kuma wannan umurni ne na gaba ɗaya ga al'ummar Muhammadu ﷺ.",
+   "backSentences": [
+    "Is the one who is upon proof and insight from his Lord in what he believes, and calls to it by the revelation Allah sent down in which this clear proof is, and a second proof follows it, a witness from Him – Jibril or Muhammad, peace be upon them –, and a third proof supports that from before the Qur'an, the Torah – the Book sent down to Musa, a guide and a mercy for whoever believes in it –, like the one whose concern is the passing life and its adornment?",
+    "Those believe in this Qur'an and act on its rulings; and whoever disbelieves in this Qur'an of those who formed parties against the Messenger of Allah ﷺ, his recompense is the Fire, which he will enter without fail; so do not be – O Messenger – in doubt about the matter of the Qur'an and its being from Allah the Exalted after the evidences and proofs have testified to that; and know that this religion is \"truth from your Lord, but yet the majority of people do not have faith\" [11:17, translation of the meanings by Gummi], and do not act on what they were commanded.",
+    "And this is a general direction to the nation of Muhammad ﷺ."
+   ],
+   "backTranslation": "Is the one who is upon proof and insight from his Lord in what he believes, and calls to it by the revelation Allah sent down in which this clear proof is, and a second proof follows it, a witness from Him – Jibril or Muhammad, peace be upon them –, and a third proof supports that from before the Qur'an, the Torah – the Book sent down to Musa, a guide and a mercy for whoever believes in it –, like the one whose concern is the passing life and its adornment? Those believe in this Qur'an and act on its rulings; and whoever disbelieves in this Qur'an of those who formed parties against the Messenger of Allah ﷺ, his recompense is the Fire, which he will enter without fail; so do not be – O Messenger – in doubt about the matter of the Qur'an and its being from Allah the Exalted after the evidences and proofs have testified to that; and know that this religion is \"truth from your Lord, but yet the majority of people do not have faith\" [11:17, translation of the meanings by Gummi], and do not act on what they were commanded. And this is a general direction to the nation of Muhammad ﷺ.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.jibril",
+    "m.musa",
+    "m.nar",
+    "m.quran",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:17",
+     "sura": 11,
+     "aya": 17,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "gaskiya daga Ubangijinka, amma kuma mafi yawan mutãne bã su yin ĩmãni",
+     "ar": "الْحَقُّ مِن رَّبِّكَ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يُؤْمِنُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:18",
+   "ar": "ولا أحد أظلم ممن اختلق على الله كذبًا، أولئك سيعرضون على ربهم يوم القيامة؛ ليحاسبهم على أعمالهم، ويقول الأشهاد من الملائكة والنبيين وغيرهم: هؤلاء الذين كذبوا على ربهم في الدنيا قد سخط الله عليهم، ولعنهم لعنة لا تنقطع؛ لأن ظلمهم صار وصفًا ملازمًا لهم.",
+   "sentences": [
+    "Kuma babu wanda ya fi zalunci daga wanda “ya ƙirƙira ƙarya ga Allah? Waɗannan anã gitta su ga Ubangijinsu” [Sũrar Hũd 11:18, ma'anar Alƙur'ãni ta Gummi] a Ranar Ƙiyãma;",
+    "domin Ya yi musu lissafi a kan ayyukansu, kuma masu shaida daga mala'iku da annabawa da waninsu za su ce: Waɗannan ne suka yi ƙarya ga Ubangijinsu a dũniya; haƙiƙa Allah Ya yi fushi da su, Ya la'ance su la'ana wadda ba ta yankewa;",
+    "domin zaluncinsu ya zama siffa mai lazimtar su."
+   ],
+   "text": "Kuma babu wanda ya fi zalunci daga wanda “ya ƙirƙira ƙarya ga Allah? Waɗannan anã gitta su ga Ubangijinsu” [Sũrar Hũd 11:18, ma'anar Alƙur'ãni ta Gummi] a Ranar Ƙiyãma; domin Ya yi musu lissafi a kan ayyukansu, kuma masu shaida daga mala'iku da annabawa da waninsu za su ce: Waɗannan ne suka yi ƙarya ga Ubangijinsu a dũniya; haƙiƙa Allah Ya yi fushi da su, Ya la'ance su la'ana wadda ba ta yankewa; domin zaluncinsu ya zama siffa mai lazimtar su.",
+   "backSentences": [
+    "And no one is more unjust than one who \"fabricates a lie against Allah? Those will be presented to their Lord\" [11:18, translation of the meanings by Gummi] on the Day of Resurrection;",
+    "so that He holds them to account for their deeds, and the witnesses from the angels, the prophets and others will say: These are the ones who lied against their Lord in the world; Allah has become angry with them and cursed them with a curse that does not end;",
+    "because their wrongdoing has become a quality that clings to them."
+   ],
+   "backTranslation": "And no one is more unjust than one who \"fabricates a lie against Allah? Those will be presented to their Lord\" [11:18, translation of the meanings by Gummi] on the Day of Resurrection; so that He holds them to account for their deeds, and the witnesses from the angels, the prophets and others will say: These are the ones who lied against their Lord in the world; Allah has become angry with them and cursed them with a curse that does not end; because their wrongdoing has become a quality that clings to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.malaikah",
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:18",
+     "sura": 11,
+     "aya": 18,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ya ƙirƙira ƙarya ga Allah? Waɗannan anã gitta su ga Ubangijinsu",
+     "ar": "افْتَرَىٰ عَلَى اللَّهِ كَذِبًا ۚ أُولَٰئِكَ يُعْرَضُونَ عَلَىٰ رَبِّهِمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:19",
+   "ar": "هؤلاء الظالمون الذين يمنعون الناس عن سبيل الله الموصلة إلى عبادته، ويريدون أن تكون هذه السبيل عوجاء بموافقتها لأهوائهم، وهم كافرون بالآخرة لا يؤمنون ببعث ولا جزاء.",
+   "sentences": [
+    "Waɗannan azzalumai su ne waɗanda suke hana mutane hanyar Allah mai isarwa zuwa bautarSa, kuma suna son wannan hanya ta zama karkatacciya ta dace da son zuciyarsu, kuma su kãfirai ne game da Lãhira, ba sa ĩmãni da tãyarwa ko sakamako."
+   ],
+   "text": "Waɗannan azzalumai su ne waɗanda suke hana mutane hanyar Allah mai isarwa zuwa bautarSa, kuma suna son wannan hanya ta zama karkatacciya ta dace da son zuciyarsu, kuma su kãfirai ne game da Lãhira, ba sa ĩmãni da tãyarwa ko sakamako.",
+   "backSentences": [
+    "These wrongdoers are those who bar people from the way of Allah that leads to His worship, and want this way to be crooked by agreeing with their desires, and they are disbelievers in the Hereafter, not believing in resurrection or recompense."
+   ],
+   "backTranslation": "These wrongdoers are those who bar people from the way of Allah that leads to His worship, and want this way to be crooked by agreeing with their desires, and they are disbelievers in the Hereafter, not believing in resurrection or recompense.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:20",
+   "ar": "أولئك الكافرون لم يكونوا ليفوتوا الله في الدنيا هربًا، وما كان لهم مِن أنصار يمنعونهم من عقابه. يضاعَفُ لهم العذاب في جهنم؛ لأنهم كانوا لا يستطيعون أن يسمعوا القرآن سماع منتفع، أو يبصروا آيات الله في هذا الكون إبصار مهتد؛ لاشتغالهم بالكفر الذي كانوا عليه مقيمين.",
+   "sentences": [
+    "Waɗannan kãfirai ba su kasance masu kubuce wa Allah a dũniya ta hanyar gudu ba, kuma ba su da wasu mataimaka da za su kare su daga azabarSa.",
+    "Za a ninka musu azaba a cikin Jahannama;",
+    "domin sun kasance ba sa iya jin Alƙur'ãni jin mai amfana, ko ganin ayoyin Allah a cikin wannan halitta ganin mai neman shiriya;",
+    "saboda shagaltuwarsu da kafircin da suka kasance suna zaune a kansa."
+   ],
+   "text": "Waɗannan kãfirai ba su kasance masu kubuce wa Allah a dũniya ta hanyar gudu ba, kuma ba su da wasu mataimaka da za su kare su daga azabarSa. Za a ninka musu azaba a cikin Jahannama; domin sun kasance ba sa iya jin Alƙur'ãni jin mai amfana, ko ganin ayoyin Allah a cikin wannan halitta ganin mai neman shiriya; saboda shagaltuwarsu da kafircin da suka kasance suna zaune a kansa.",
+   "backSentences": [
+    "These disbelievers could not escape Allah in the world by fleeing, and they have no helpers to protect them from His punishment.",
+    "The punishment will be doubled for them in Hell;",
+    "because they could not hear the Qur'an as one who benefits hears, or see the signs of Allah in this creation as one seeking guidance sees;",
+    "because of their being occupied with the disbelief they kept to."
+   ],
+   "backTranslation": "These disbelievers could not escape Allah in the world by fleeing, and they have no helpers to protect them from His punishment. The punishment will be doubled for them in Hell; because they could not hear the Qur'an as one who benefits hears, or see the signs of Allah in this creation as one seeking guidance sees; because of their being occupied with the disbelief they kept to.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jahannam",
+    "m.kuffar",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:12:1",
    "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
