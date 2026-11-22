@@ -13605,6 +13605,349 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3557:sharh",
+   "hadith": "3557",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم، فقال: \n\nيا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي؟\n\nقال: فلا يلزمك أن تستسلم له وتعطيَه مالَك، قال: \n\nأرأيت إن قاتلني؟ \n\nقال: يجوز لك مقاتلته، قال: \n\nأرأيت إن قتلني؟ \n\nقال: فأنت شهيد، قال: \n\nأرأيت إن قتلته؟ \n\nقال: هو مستحق أن يعاقب في النار يوم القيامة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3557",
+   "sentences": [
+    "«جاء رجل» Nabiga nabadgelyo iyo naxariis Allaha siiyee, wuxuuna yiri:",
+    "«يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي»?",
+    "Nabigu wuxuu yiri: Kuguma waajibin inaad isu dhiibto oo aad siiso maalkaaga; ninkiina wuxuu yiri:",
+    "«أرأيت إن قاتلني»?",
+    "Nabigu wuxuu yiri: Waad la dagaallami kartaa; ninkiina wuxuu yiri:",
+    "«أرأيت إن قتلني»?",
+    "Nabigu wuxuu yiri: «فأنت شهيد»; ninkiina wuxuu yiri:",
+    "«أرأيت إن قتلته»?",
+    "Nabigu wuxuu yiri: Isagu wuxuu mutaystay in lagu ciqaabo naarta Maalinta Qiyaamaha."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": "«جاء رجل» Nabiga nabadgelyo iyo naxariis Allaha siiyee, wuxuuna yiri:\n\n«يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي»?\n\nNabigu wuxuu yiri: Kuguma waajibin inaad isu dhiibto oo aad siiso maalkaaga; ninkiina wuxuu yiri:\n\n«أرأيت إن قاتلني»?\n\nNabigu wuxuu yiri: Waad la dagaallami kartaa; ninkiina wuxuu yiri:\n\n«أرأيت إن قتلني»?\n\nNabigu wuxuu yiri: «فأنت شهيد»; ninkiina wuxuu yiri:\n\n«أرأيت إن قتلته»?\n\nNabigu wuxuu yiri: Isagu wuxuu mutaystay in lagu ciqaabo naarta Maalinta Qiyaamaha.",
+   "backSentences": [
+    "«جاء رجل» to the Prophet, peace and blessings of Allah be upon him, and said:",
+    "«يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي»?",
+    "The Prophet said: You are not obliged to surrender to him and give him your wealth; the man said:",
+    "«أرأيت إن قاتلني»?",
+    "The Prophet said: You may fight him; the man said:",
+    "«أرأيت إن قتلني»?",
+    "The Prophet said: «فأنت شهيد»; the man said:",
+    "«أرأيت إن قتلته»?",
+    "The Prophet said: He has deserved to be punished in the Fire on the Day of Resurrection."
+   ],
+   "backTranslation": "«جاء رجل» to the Prophet, peace and blessings of Allah be upon him, and said: «يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي»? The Prophet said: You are not obliged to surrender to him and give him your wealth; the man said: «أرأيت إن قاتلني»? The Prophet said: You may fight him; the man said: «أرأيت إن قتلني»? The Prophet said: «فأنت شهيد»; the man said: «أرأيت إن قتلته»? The Prophet said: He has deserved to be punished in the Fire on the Day of Resurrection.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.nar",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "جاء رجل",
+    "يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي",
+    "أرأيت إن قاتلني",
+    "أرأيت إن قتلني",
+    "فأنت شهيد",
+    "أرأيت إن قتلته"
+   ],
+   "keptMore": [
+    {
+     "ar": "جاء رجل",
+     "why": "sentence"
+    },
+    {
+     "ar": "أرأيت إن قاتلني",
+     "why": "speech"
+    },
+    {
+     "ar": "أرأيت إن قتلني",
+     "why": "speech"
+    },
+    {
+     "ar": "فأنت شهيد",
+     "why": "speech"
+    },
+    {
+     "ar": "أرأيت إن قتلته",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3557:benefits",
+   "hadith": "3557",
+   "field": "benefits",
+   "ar": [
+    "قال النووي: المدافعة عن الحريم فواجبة بلا خلاف، وفي المدافعة عن النفس بالقتل خلاف في مذهبنا ومذهب غيرنا، والمدافعة عن المال جائزة غير واجبة.",
+    "الحديث دليل على أن العلم قبل العمل، حيث سأل هذا الصحابي رسول الله صلى الله عليه وسلم عما يجب عليه قبل عمله.",
+    "ينبغي التدرج في دفع الصائل بالوعظ أو الاستغاثة قبل الشروع في قتاله، فإن شرع في قتاله فليكن همه دفعه لا قتله.",
+    "دَمُ المسلم وماله وعرضه حرام.",
+    "قال النووي: اعلم أن الشهيد ثلاثة أقسام؛ أحدها المقتول في حرب الكفار بسبب من أسباب القتال، فهذا له حكم الشهداء في ثواب الآخرة وفي أحكام الدنيا، وهو أنه لا يغسل ولا يصلى عليه، والثاني شهيد في الثواب دون أحكام الدنيا وهو المبطون، والمطعون، وصاحب الهدم، ومن قتل دون ماله، وغيرهم ممن جاءت الأحاديث الصحيحة بتسميته شهيدًا، فهذا يغسل ويصلى عليه وله في الآخرة ثواب الشهداء، ولا يلزم أن يكون مثل ثواب الأول، والثالث من غل في الغنيمة وشبهه من وردت الآثار بنفي تسميته شهيدًا إذا قتل في حرب الكفار، فهذا له حكم الشهداء في الدنيا فلا يغسل، ولا يصلى عليه، وليس له ثوابهم الكامل في الآخرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3557",
+   "sentences": [
+    "An-Nawawi wuxuu yiri: difaacidda xurmada qoyska waa waajib iyadoo aan khilaaf jirin; difaacidda nafta iyadoo la dilayo waxaa ku jira khilaaf madhabkayaga iyo madhabka kuwa kale; difaacidda maalkuna waa bannaan tahay mana aha waajib.",
+    "Xadiisku wuxuu caddayn u yahay in cilmigu ka horreeyo camalka, maadaama saxaabigan uu Rasuulka nabadgelyo iyo naxariis Allaha siiyee weydiiyey waxa ku waajib ah ka hor camalkiisa.",
+    "Waa in si tartiib ah loo celiyo qofka soo weeraray, waano ama gargaar-raadin ka hor intaan dagaalkiisa la bilaabin; haddii uu dagaalkiisa bilaabona, ujeeddadiisu ha ahaato inuu iska celiyo, ee yuusan ahaan inuu dilo.",
+    "Dhiigga muslimka, maalkiisa iyo sharaftiisuba waa xaaraan.",
+    "An-Nawawi wuxuu yiri: ogow in shahiidku uu yahay saddex qaybood;",
+    "midkood waa kan lagu dilo dagaalka gaalada sabab ka mid ah sababaha dagaalka; kani wuxuu leeyahay xukunka shuhadada xagga ajarka aakhiro iyo xukunnada aduunka, taas oo ah in aan la maydhin oo aan lagu tukan; kan labaad waa shahiid xagga ajarka ah ee aan ahayn xukunnada aduunka, waana kan caloosha u dhinta, kan daacuunka u dhinta, kan dumis ku dhinta, kan lagu dilo isagoo maalkiisa difaacaya, iyo kuwa kale oo xadiisyada saxiixa ah ay ku magacaabeen shahiid; kani waa la maydhaa waana lagu tukadaa, wuxuuna aakhiro ku leeyahay ajarka shuhadada, mana aha in uu la mid noqdo ajarka kan koowaad; kan saddexaad waa kan wax ka xaday qaniimada iyo wixii la mid ah, kuwaas oo athar ay diideen in loogu magac daro shahiid haddii lagu dilo dagaalka gaalada; kani wuxuu leeyahay xukunka shuhadada xagga aduunka, lama maydho lagumana tukado, mana laha ajarkooda dhammaystiran ee aakhiro."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "An-Nawawi wuxuu yiri: difaacidda xurmada qoyska waa waajib iyadoo aan khilaaf jirin; difaacidda nafta iyadoo la dilayo waxaa ku jira khilaaf madhabkayaga iyo madhabka kuwa kale; difaacidda maalkuna waa bannaan tahay mana aha waajib.",
+    "Xadiisku wuxuu caddayn u yahay in cilmigu ka horreeyo camalka, maadaama saxaabigan uu Rasuulka nabadgelyo iyo naxariis Allaha siiyee weydiiyey waxa ku waajib ah ka hor camalkiisa.",
+    "Waa in si tartiib ah loo celiyo qofka soo weeraray, waano ama gargaar-raadin ka hor intaan dagaalkiisa la bilaabin; haddii uu dagaalkiisa bilaabona, ujeeddadiisu ha ahaato inuu iska celiyo, ee yuusan ahaan inuu dilo.",
+    "Dhiigga muslimka, maalkiisa iyo sharaftiisuba waa xaaraan.",
+    "An-Nawawi wuxuu yiri: ogow in shahiidku uu yahay saddex qaybood; midkood waa kan lagu dilo dagaalka gaalada sabab ka mid ah sababaha dagaalka; kani wuxuu leeyahay xukunka shuhadada xagga ajarka aakhiro iyo xukunnada aduunka, taas oo ah in aan la maydhin oo aan lagu tukan; kan labaad waa shahiid xagga ajarka ah ee aan ahayn xukunnada aduunka, waana kan caloosha u dhinta, kan daacuunka u dhinta, kan dumis ku dhinta, kan lagu dilo isagoo maalkiisa difaacaya, iyo kuwa kale oo xadiisyada saxiixa ah ay ku magacaabeen shahiid; kani waa la maydhaa waana lagu tukadaa, wuxuuna aakhiro ku leeyahay ajarka shuhadada, mana aha in uu la mid noqdo ajarka kan koowaad; kan saddexaad waa kan wax ka xaday qaniimada iyo wixii la mid ah, kuwaas oo athar ay diideen in loogu magac daro shahiid haddii lagu dilo dagaalka gaalada; kani wuxuu leeyahay xukunka shuhadada xagga aduunka, lama maydho lagumana tukado, mana laha ajarkooda dhammaystiran ee aakhiro."
+   ],
+   "backSentences": [
+    "Al-Nawawi said: defending the inviolability of one's family is obligatory without disagreement; on defending oneself by killing there is disagreement in our school and in the school of others; and defending wealth is permitted and not obligatory.",
+    "The hadith is a proof that knowledge comes before action, since this Companion asked the Messenger, peace and blessings of Allah be upon him, what was obligatory on him before his action.",
+    "The attacker should be repelled gradually, by admonition or seeking help before beginning to fight him; and if he begins to fight him, let his aim be to repel him, and not to kill him.",
+    "The blood of the Muslim, his wealth and his honour are all forbidden.",
+    "Al-Nawawi said: know that the martyr is of three kinds;",
+    "the first is the one killed in war against the disbelievers by one of the causes of fighting; he has the ruling of the martyrs in the reward of the Hereafter and in the rulings of this world, which is that he is not washed and not prayed over; the second is a martyr in reward but not in the rulings of this world, and he is the one who dies of a stomach illness, the one who dies of plague, the one who dies under a collapse, the one killed while defending his wealth, and others whom the sound hadiths named martyrs; he is washed and prayed over, and has in the Hereafter the reward of the martyrs, and it need not be like the reward of the first; the third is the one who stole from the spoils and the like, of whom reports denied calling him a martyr if he is killed in war against the disbelievers; he has the ruling of the martyrs in this world, he is not washed and not prayed over, and he does not have their full reward in the Hereafter."
+   ],
+   "backTranslation": "Al-Nawawi said: defending the inviolability of one's family is obligatory without disagreement; on defending oneself by killing there is disagreement in our school and in the school of others; and defending wealth is permitted and not obligatory. The hadith is a proof that knowledge comes before action, since this Companion asked the Messenger, peace and blessings of Allah be upon him, what was obligatory on him before his action. The attacker should be repelled gradually, by admonition or seeking help before beginning to fight him; and if he begins to fight him, let his aim be to repel him, and not to kill him. The blood of the Muslim, his wealth and his honour are all forbidden. Al-Nawawi said: know that the martyr is of three kinds; the first is the one killed in war against the disbelievers by one of the causes of fighting; he has the ruling of the martyrs in the reward of the Hereafter and in the rulings of this world, which is that he is not washed and not prayed over; the second is a martyr in reward but not in the rulings of this world, and he is the one who dies of a stomach illness, the one who dies of plague, the one who dies under a collapse, the one killed while defending his wealth, and others whom the sound hadiths named martyrs; he is washed and prayed over, and has in the Hereafter the reward of the martyrs, and it need not be like the reward of the first; the third is the one who stole from the spoils and the like, of whom reports denied calling him a martyr if he is killed in war against the disbelievers; he has the ruling of the martyrs in this world, he is not washed and not prayed over, and he does not have their full reward in the Hereafter.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.akhirah",
+    "s.dunya",
+    "s.muslim",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3558:sharh",
+   "hadith": "3558",
+   "field": "sharh",
+   "ar": "رغَّب النبي صلى الله عليه وسلم أمته ببذل المعروف وذكر العدد وأنه أربعون خصلة، وأبهم النوع غير خصلة واحدة هي أعلاها، وهي: أن يكون عند الإنسان غنم فيمنح أنثاها لفقير لينتفع بحليبها، فإذا قضى حاجته منها أرجعها إلى صاحبها.\nليفهم أن هذه الأعمال يسيرة وكثيرة، ليتنافس الناس في عمل الخير.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3558",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu ummadda ku dhiirri-geliyey bixinta samaha, wuxuuna sheegay tirada, inay yihiin afartan dabeecadood, wuxuuna qariyey noocyadooda marka laga reebo hal dabeecad oo ah tan ugu sarreysa, taas oo ah: in qofku uu ido haysto oo uu mid dheddig ah u amaahiyo faqiir si uu caanaheeda uga faa'iideysto, markuu baahidiisa ka gaarana uu u celiyo qofkii lahaa.",
+    "Si loo fahmo in camalladani ay fudud yihiin oo ay badan yihiin, si dadku ugu tartamaan samafalka."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu ummadda ku dhiirri-geliyey bixinta samaha, wuxuuna sheegay tirada, inay yihiin afartan dabeecadood, wuxuuna qariyey noocyadooda marka laga reebo hal dabeecad oo ah tan ugu sarreysa, taas oo ah: in qofku uu ido haysto oo uu mid dheddig ah u amaahiyo faqiir si uu caanaheeda uga faa'iideysto, markuu baahidiisa ka gaarana uu u celiyo qofkii lahaa.\n\nSi loo fahmo in camalladani ay fudud yihiin oo ay badan yihiin, si dadku ugu tartamaan samafalka.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, encouraged the ummah to give kindness, and mentioned the number, that they are forty traits, and concealed their kinds except one trait which is the highest of them, namely: that a person has sheep and lends a female one to a poor man so that he benefits from its milk, and when he has had his need of it he returns it to its owner.",
+    "So that it is understood that these deeds are easy and many, so that people compete in doing good."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, encouraged the ummah to give kindness, and mentioned the number, that they are forty traits, and concealed their kinds except one trait which is the highest of them, namely: that a person has sheep and lends a female one to a poor man so that he benefits from its milk, and when he has had his need of it he returns it to its owner. So that it is understood that these deeds are easy and many, so that people compete in doing good.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3563:sharh",
+   "hadith": "3563",
+   "field": "sharh",
+   "ar": "هذا الحديث متضمن لأصل كبير وفائدة عظيمة، وهو أنه ينبغي للعبد أن يسعى في أمور الخير، سواء أثمرت مقاصدها ونتائجها أو حصل بعضها، أو لم يتم منها شيء. وذلك كالشفاعة لأصحاب الحاجات عند الملوك والكبراء، ومن تعلقت حاجاتهم بهم ، فإن كثيراً من الناس يمتنع من السعي فيها إذا لم يعلم قبول شفاعته. فيفوّت على نفسه خيراً كثيراً من الله، ومعروفاً عند أخيه المسلم. فلهذا أمر النبي صلّى الله عليه وسلم أصحابه أن يساعدوا أصحاب الحاجة بالشفاعة لهم عنده ليتعجلوا الأجر عند الله، لقوله: (اشفعوا تؤجروا) فإن الشفاعة الحسنة محبوبة لله، ومرضية له، قال تعالى: (من يَشْفَعْ شَفَاعَةً حَسَنَةً يَكُن لَّهُ نَصِيبٌ مِّنْهَا) ، ومع تعجله للأجر الحاضر، فإنه أيضاً يتعجل الإحسان وفعل المعروف مع أخيه، ويكون له بذلك عنده يد.\nوأيضاً، فلعل شفاعته تكون سبباً لتحصيل مراده من المشفوع له أو لبعضه.\nفالسعي في أمور الخير والمعروف التي يحتمل أن تحصل أو لا تحصل خير عاجل، وتعويد للنفوس على الإعانة على الخير، وتمهيد للقيام بالشفاعات التي يتحقق أو يُظن قبولها. \nقوله: \"ويقضي الله على لسان نبيه ما شاء\"، أي ما أراد مما سبق في علمه من وقوع الأمر وحصوله أو عدمه، فالمطلوب: الشفاعة. والثواب مرتب عليها، سواء حصل المشفوع به أو قام مانع من حصوله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3563",
+   "sentences": [
+    "Xadiiskani wuxuu ka kooban yahay asal weyn iyo faa'iido weyn, taas oo ah in addoonku uu ku dadaalo arrimaha khayrka, ha midho dhaleen ujeeddooyinkooda iyo natiijooyinkooduba, ama qaar ka mid ah ha la gaaro, ama waxba yaan laga dhammaystirin.",
+    "Taasina waa sida u shafeeceynta dadka baahida qaba boqorrada iyo waaweynta agtooda, iyo kuwa baahiyahoodu ku xiran yihiin; dad badan ayaa iska dhaafa inay ku dadaalaan marka aysan ogeyn in shafeecadooda la aqbalayo.",
+    "Sidaas darteed wuxuu naftiisa ka lumiyaa khayr badan oo xagga Ilaahay ah, iyo sama uu walaalkiis muslimka ah u falo.",
+    "Sidaas darteed Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu asxaabtiisa faray inay ku caawiyaan dadka baahida qaba inay agtiisa ugu shafeeceeyaan, si ay ajarka Ilaahay agtiisa ugu degdegaan, hadalkiisa dartiis: «اشفعوا تؤجروا»; shafeecada wanaagsan waa mid Ilaahay jecel yahay oo uu raalli ka yahay; Ilaahay ee sarreeya wuxuu yiri: (man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā) [4:85]; isagoo ajarka hadda jooga u degdegaya, wuxuu sidoo kale u degdegaa samafalka iyo wanaagga walaalkiis, sidaasna wuxuu agtiisa ku yeeshaa abaal.",
+    "Sidoo kale, waxaa laga yaabaa in shafeecadiisu ay sabab u noqoto in uu ka helo kan loo shafeeceeyey waxa uu doonayo ama qayb ka mid ah.",
+    "Ku dadaalidda arrimaha khayrka iyo samaha ee laga yaabo in la gaaro ama aan la gaarin waa khayr degdeg ah, iyo naftu inay barato ku kaalmaynta khayrka, iyo u diyaargarow shafeecooyinka la hubo ama la filayo in la aqbalo.",
+    "Hadalkiisa: «ويقضي الله على لسان نبيه ما شاء», ujeeddadu waa wixii uu doonay oo ku hor jiray cilmigiisa oo ah arrinta inay dhacdo oo la gaaro iyo in kale; waxa la doonayaana waa shafeecada.",
+    "Abaalkuna wuxuu ku xiran yahay, ha la gaaro waxa loo shafeeceeyey ama ha jiro wax ka hor istaaga."
+   ],
+   "breaks": [
+    0,
+    4,
+    5,
+    6
+   ],
+   "text": "Xadiiskani wuxuu ka kooban yahay asal weyn iyo faa'iido weyn, taas oo ah in addoonku uu ku dadaalo arrimaha khayrka, ha midho dhaleen ujeeddooyinkooda iyo natiijooyinkooduba, ama qaar ka mid ah ha la gaaro, ama waxba yaan laga dhammaystirin. Taasina waa sida u shafeeceynta dadka baahida qaba boqorrada iyo waaweynta agtooda, iyo kuwa baahiyahoodu ku xiran yihiin; dad badan ayaa iska dhaafa inay ku dadaalaan marka aysan ogeyn in shafeecadooda la aqbalayo. Sidaas darteed wuxuu naftiisa ka lumiyaa khayr badan oo xagga Ilaahay ah, iyo sama uu walaalkiis muslimka ah u falo. Sidaas darteed Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu asxaabtiisa faray inay ku caawiyaan dadka baahida qaba inay agtiisa ugu shafeeceeyaan, si ay ajarka Ilaahay agtiisa ugu degdegaan, hadalkiisa dartiis: «اشفعوا تؤجروا»; shafeecada wanaagsan waa mid Ilaahay jecel yahay oo uu raalli ka yahay; Ilaahay ee sarreeya wuxuu yiri: (man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā) [4:85]; isagoo ajarka hadda jooga u degdegaya, wuxuu sidoo kale u degdegaa samafalka iyo wanaagga walaalkiis, sidaasna wuxuu agtiisa ku yeeshaa abaal.\n\nSidoo kale, waxaa laga yaabaa in shafeecadiisu ay sabab u noqoto in uu ka helo kan loo shafeeceeyey waxa uu doonayo ama qayb ka mid ah.\n\nKu dadaalidda arrimaha khayrka iyo samaha ee laga yaabo in la gaaro ama aan la gaarin waa khayr degdeg ah, iyo naftu inay barato ku kaalmaynta khayrka, iyo u diyaargarow shafeecooyinka la hubo ama la filayo in la aqbalo.\n\nHadalkiisa: «ويقضي الله على لسان نبيه ما شاء», ujeeddadu waa wixii uu doonay oo ku hor jiray cilmigiisa oo ah arrinta inay dhacdo oo la gaaro iyo in kale; waxa la doonayaana waa shafeecada. Abaalkuna wuxuu ku xiran yahay, ha la gaaro waxa loo shafeeceeyey ama ha jiro wax ka hor istaaga.",
+   "backSentences": [
+    "This hadith contains a great principle and a great benefit, namely that the servant should strive in matters of good, whether their aims and their results all bear fruit, or some of them are achieved, or nothing of them is completed.",
+    "That is like interceding for people in need before kings and the great, and those on whom their needs depend; many people refrain from striving in it when they do not know that their intercession will be accepted.",
+    "So he loses for himself much good from Allah, and a kindness he would do for his Muslim brother.",
+    "For that reason the Prophet, peace and blessings of Allah be upon him, commanded his companions to help the people in need by interceding for them with him, so that they hasten the reward with Allah, because of his saying: «اشفعوا تؤجروا»; good intercession is something Allah loves and is pleased with; Allah the Exalted said: (man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā) [4:85]; while hastening the present reward, he also hastens doing good and kindness to his brother, and by that he gains a favour with him.",
+    "Also, perhaps his intercession becomes a cause for him to obtain from the one interceded with what he wants, or part of it.",
+    "Striving in matters of good and kindness that may or may not be achieved is a present good, a training of the soul to help in good, and a preparation for intercessions whose acceptance is certain or expected.",
+    "His saying: «ويقضي الله على لسان نبيه ما شاء», the meaning is what He willed that preceded in His knowledge of the matter happening and being achieved or not; and what is sought is the intercession.",
+    "And the reward is tied to it, whether what was interceded for is achieved or something prevents it."
+   ],
+   "backTranslation": "This hadith contains a great principle and a great benefit, namely that the servant should strive in matters of good, whether their aims and their results all bear fruit, or some of them are achieved, or nothing of them is completed. That is like interceding for people in need before kings and the great, and those on whom their needs depend; many people refrain from striving in it when they do not know that their intercession will be accepted. So he loses for himself much good from Allah, and a kindness he would do for his Muslim brother. For that reason the Prophet, peace and blessings of Allah be upon him, commanded his companions to help the people in need by interceding for them with him, so that they hasten the reward with Allah, because of his saying: «اشفعوا تؤجروا»; good intercession is something Allah loves and is pleased with; Allah the Exalted said: (man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā) [4:85]; while hastening the present reward, he also hastens doing good and kindness to his brother, and by that he gains a favour with him. Also, perhaps his intercession becomes a cause for him to obtain from the one interceded with what he wants, or part of it. Striving in matters of good and kindness that may or may not be achieved is a present good, a training of the soul to help in good, and a preparation for intercessions whose acceptance is certain or expected. His saying: «ويقضي الله على لسان نبيه ما شاء», the meaning is what He willed that preceded in His knowledge of the matter happening and being achieved or not; and what is sought is the intercession. And the reward is tied to it, whether what was interceded for is achieved or something prevents it.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "اشفعوا تؤجروا",
+    "ويقضي الله على لسان نبيه ما شاء"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "من يَشْفَعْ شَفَاعَةً حَسَنَةً يَكُن لَّهُ نَصِيبٌ مِّنْهَا",
+     "sura": 4,
+     "aya": 85,
+     "whole": false,
+     "translit": "man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3563:benefits",
+   "hadith": "3563",
+   "field": "benefits",
+   "ar": [
+    "الترغيب في الشفاعة لما فيها من الأجر سواء أقضيت الحاجة أم لا.",
+    "لا شفاعة في حدود الله -تعالى-، إذا وصل أمرها إلى الحاكم.",
+    "رحمة النبي -صلّى الله عليه وسلم- في حصول الخير لأمته بكل طريق.",
+    "حصول الأجر للشافع، سواء قُضيت حاجة المشفوع أو لم تقض.",
+    "لا يقع إلا ما أراد الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3563",
+   "sentences": [
+    "Ku dhiirri-gelinta shafeecada, ajarka ku jira dartiis, ha la gudo baahida ama yaan la gudin.",
+    "Shafeeco ma jirto xadka Ilaahay ee sarreeya marka arrintoodu gaarto xaakimka.",
+    "Naxariista Nabiga nabadgelyo iyo naxariis Allaha siiyee ee ah in khayr uu ummadda ku gaaro jid kasta.",
+    "Ajarka oo u hela kan shafeeceeya, ha la gudo baahida kan loo shafeeceeyey ama yaan la gudin.",
+    "Waxba ma dhacaan marka laga reebo wixii Ilaahay ee sarreeya doonay."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Ku dhiirri-gelinta shafeecada, ajarka ku jira dartiis, ha la gudo baahida ama yaan la gudin.",
+    "Shafeeco ma jirto xadka Ilaahay ee sarreeya marka arrintoodu gaarto xaakimka.",
+    "Naxariista Nabiga nabadgelyo iyo naxariis Allaha siiyee ee ah in khayr uu ummadda ku gaaro jid kasta.",
+    "Ajarka oo u hela kan shafeeceeya, ha la gudo baahida kan loo shafeeceeyey ama yaan la gudin.",
+    "Waxba ma dhacaan marka laga reebo wixii Ilaahay ee sarreeya doonay."
+   ],
+   "backSentences": [
+    "Encouraging intercession, because of the reward in it, whether the need is fulfilled or not.",
+    "There is no intercession in the prescribed limits of Allah the Exalted once their matter reaches the ruler.",
+    "The mercy of the Prophet, peace and blessings of Allah be upon him, in good reaching the ummah by every way.",
+    "The reward reaching the intercessor, whether the need of the one interceded for is fulfilled or not.",
+    "Nothing happens except what Allah the Exalted willed."
+   ],
+   "backTranslation": "Encouraging intercession, because of the reward in it, whether the need is fulfilled or not. There is no intercession in the prescribed limits of Allah the Exalted once their matter reaches the ruler. The mercy of the Prophet, peace and blessings of Allah be upon him, in good reaching the ummah by every way. The reward reaching the intercessor, whether the need of the one interceded for is fulfilled or not. Nothing happens except what Allah the Exalted willed.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3564:benefits",
+   "hadith": "3564",
+   "field": "benefits",
+   "ar": [
+    "الصادق في حديثه لا يرى إلا صدقاً، بخلاف الكاذب والمخلط فإنه يفسد قلبه ويظلم فلا يرى إلا تخليطاً أو أضغاثاً.",
+    "الرؤيا الصادقة جزء من النبوة، وهذا لا يكون إلا للمؤمن، فأما الكافر والمنافق والمُخَلِّط إذا صدقت رؤياهم في بعض الأوقات، فإنها لا تكون من الوحي ولا من النبوة، إذ ليس كل من صدق في شيء يكون خبره ذلك نبوة؛ فقد يقول الكاهن كلمة حق، وقد يحدث المنجم فيصيب، لكن كل ذلك على النُدْرَةِ والقِلِّة.",
+    "الحكمة في اختصاص ذلك بآخر الزمان: أن المؤمن يكون غريباً في ذلك الوقت؛ فيقل أنيس المؤمن ومعينه في ذلك الوقت؛ فيكرم بالرؤيا الصادقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3564",
+   "sentences": [
+    "Kan runta ku sheega hadalkiisa wuxuu arkaa run oo keliya, si ka duwan beenaalaha iyo kan isku qasa, kaas oo qalbigiisu xumaado oo mugdi galo, oo aan arkin wax aan ahayn isku qas ama riyooyin isku dhex yaacsan.",
+    "Riyada runta ah waa qayb ka mid ah nabinimada, tanina ma aha mid u jirta qofka muuminka ah mooyee; laakiin gaalka, munaafiqa iyo kan isku qasa, haddii riyadoodu run noqoto waqtiyada qaarkood, kama aha waxyiga iyo nabinimada, maadaama aan qof kasta oo wax run ka sheegay warkiisaasi noqonayn nabinimo;",
+    "Waayo kaahinku wuxuu sheegi karaa kelmad run ah, xiddigiyahankuna wuu hadli karaa oo wuu saxi karaa, laakiin waxaas oo dhan waa naadir iyo wax yar.",
+    "Xikmadda ay taasi ugu gaar tahay dhammaadka waqtiga: in qofka muuminka ah uu waqtigaas ahaan doono shisheeye;",
+    "Sidaas darteed waqtigaas waxaa yaraada saaxiibka iyo kaalmeeyaha muuminka;",
+    "Sidaas darteed waxaa lagu sharfaa riyada runta ah."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "Kan runta ku sheega hadalkiisa wuxuu arkaa run oo keliya, si ka duwan beenaalaha iyo kan isku qasa, kaas oo qalbigiisu xumaado oo mugdi galo, oo aan arkin wax aan ahayn isku qas ama riyooyin isku dhex yaacsan.",
+    "Riyada runta ah waa qayb ka mid ah nabinimada, tanina ma aha mid u jirta qofka muuminka ah mooyee; laakiin gaalka, munaafiqa iyo kan isku qasa, haddii riyadoodu run noqoto waqtiyada qaarkood, kama aha waxyiga iyo nabinimada, maadaama aan qof kasta oo wax run ka sheegay warkiisaasi noqonayn nabinimo; Waayo kaahinku wuxuu sheegi karaa kelmad run ah, xiddigiyahankuna wuu hadli karaa oo wuu saxi karaa, laakiin waxaas oo dhan waa naadir iyo wax yar.",
+    "Xikmadda ay taasi ugu gaar tahay dhammaadka waqtiga: in qofka muuminka ah uu waqtigaas ahaan doono shisheeye; Sidaas darteed waqtigaas waxaa yaraada saaxiibka iyo kaalmeeyaha muuminka; Sidaas darteed waxaa lagu sharfaa riyada runta ah."
+   ],
+   "backSentences": [
+    "The one who is truthful in his speech sees only truth, unlike the liar and the one who mixes, whose heart becomes corrupt and dark, and who sees nothing but confusion or jumbled dreams.",
+    "The true dream is a part of prophethood, and this is only for the believer; but the disbeliever, the hypocrite and the one who mixes, if their dream comes true at some times, it is not from revelation or prophethood, since not everyone who tells something truly has that report of his be prophethood;",
+    "For the soothsayer may tell a true word, and the astrologer may speak and be right, but all of that is rare and little.",
+    "The wisdom in this being particular to the end of time: that the believer will be a stranger at that time;",
+    "So at that time the companion and helper of the believer become few;",
+    "So he is honoured with the true dream."
+   ],
+   "backTranslation": "The one who is truthful in his speech sees only truth, unlike the liar and the one who mixes, whose heart becomes corrupt and dark, and who sees nothing but confusion or jumbled dreams. The true dream is a part of prophethood, and this is only for the believer; but the disbeliever, the hypocrite and the one who mixes, if their dream comes true at some times, it is not from revelation or prophethood, since not everyone who tells something truly has that report of his be prophethood; For the soothsayer may tell a true word, and the astrologer may speak and be right, but all of that is rare and little. The wisdom in this being particular to the end of time: that the believer will be a stranger at that time; So at that time the companion and helper of the believer become few; So he is honoured with the true dream.",
+   "glossaryTerms": [
+    "s.mumin"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -14153,6 +14496,14 @@
   {
    "id": "3507:benefits",
    "reason": "Benefit 15 quotes, in quotation marks after «لقوله صلى الله عليه وسلم», «إذا أكل أحدكم فليذكر اسم الله، فإن نسي أن يذكر الله في أوله فليقل: بسم الله أوله وآخره», which stands word for word in no HadeethEnc Arabic text in our data (the checker finds only near 65997, another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. As yo and ta left it out in hadith-opus4. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3558:benefits",
+   "reason": "Benefit 4 (sentence 5) quotes «بيت لا تمر فيه جياع أهله» in quotation marks after «حديث», a hadith with no number in our data (the checker finds it in no HadeethEnc Arabic text and names no near id): decision 37, the row is left out, never translated; as ha (opus3) and yo am ps ml ta (opus5) left it out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3564:sharh",
+   "reason": "Sentence 7 quotes, in quotation marks after «ولهذا قيده في حديث البخاري», «الرُّؤْيَا الحَسَنَةُ، مِنَ الرَّجُلِ الصالح», a hadith of al-Bukhari that stands in no HadeethEnc Arabic text in our data (the checker names no near id): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: the row is left out, as yo am ps ml ta (opus5). Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
