@@ -15,7 +15,7 @@
 //                                                                  "s": [sentences], "b": [English back-translation, one
 //                                                                  per sentence], "x": { "<term key>": "why the term is
 //                                                                  not rendered" }, "q": [ayahQuotes], "h": [hadithQuotes],
-//                                                                  "o": [otherQuotes], "k": [keptMore: { ar, why }] } | { "leave": "why the row is
+//                                                                  "o": [otherQuotes], "k": [keptMore: { ar, why }], "n": [notOwn: { ar, why }] } | { "leave": "why the row is
 //                                                                  left out" (decision 37) }, "_translator": "<model>" }
 //
 // `add` takes the Arabic from data/processed/hadith.jsonl itself (byte for byte, by id), builds each row (keptArabic and
@@ -66,7 +66,10 @@ function writeFile(lang, d) {
   fs.renameSync(tmp, f)
 }
 
-const without = (s, parts) => parts.reduce((t, x) => (x ? t.split(x).join(' ') : t), String(s ?? ''))
+/** Add-on 0072-add238 §2: the weak languages whose remaining rows Opus translates (and Sonnet checks, decision 169). */
+export const TAKEN_OVER = Object.fromEntries(['so', 'yo', 'am', 'ps', 'ml', 'ta', 'ha'].map((l) => [l, 'Claude Opus 5.5']))
+
+const without = (s, parts) => [...parts].sort((a, b) => String(b ?? '').length - String(a ?? '').length).reduce((t, x) => (x ? t.split(x).join(' ') : t), String(s ?? '')) // the longest first (sharh-check.mjs)
 
 /** One row from the translator's chunk entry; A is analyse() of the Arabic. */
 export function buildRow(hadith, field, a, entry, A, gl) {
@@ -102,6 +105,7 @@ export function buildRow(hadith, field, a, entry, A, gl) {
     ...(entry.o?.length ? { otherQuotes: entry.o } : {}),
     ...(entry.k?.length ? { keptMore: entry.k } : {}),
     ...(entry.x && Object.keys(entry.x).length ? { termExceptions: entry.x } : {}),
+    ...(entry.n?.length ? { notOwn: entry.n } : {}),
     mark: 'machine',
     label: 'ترجمة آلية',
     status: 'draft',
@@ -151,6 +155,7 @@ async function next(lang, n, set) {
         }
         for (const y of x.hadith) console.log(`   another hadith, kept in Arabic with «HadeethEnc ${y.ids[0]}» ${hadeethencUrl(y.ids[0])}${y.ids.length > 1 ? ` (or ${y.ids.slice(1).join(', ')})` : ''}: «${y.ar}»`)
         for (const y of x.other) console.log(`   declare in otherQuotes, or leave the row out if it is a hadith with no number in our data${y.near.length ? ` (near HadeethEnc ${y.near.join(', ')})` : ''}: «${y.ar}»`)
+        for (const [k, y] of x.near.entries()) console.log(`   @N${k + 1}@ near the hadith's words (tense changed or a name between, review 14): keep «${y.words.map(([p, q]) => x.ar.slice(p, q)).join('», «')}» in Arabic by keptMore (e.g. «${y.ar}»), or name it in notOwn: «${y.ar}»`)
         for (const w of x.warn) console.log(`   note: ${w}`)
       }
     }
@@ -172,9 +177,15 @@ async function add(lang, chunkFile) {
   const warnings = []
   const rows = []
   const leaves = []
-  // "_translator": the model that wrote the chunk (the file names it; a chunk by another model is refused)
+  // "_translator": the model that wrote the chunk (the file names it). A chunk by another model is refused, except where
+  // add-on 0072-add238 §2 moved a language to Opus (TAKEN_OVER): its rows then carry their own `translator`, so the
+  // reviewer is chosen against the row's writer (decision 169)
+  let rowTranslator = null
   if (chunk._translator) {
-    if (d.translator && d.translator !== chunk._translator) errors.push(`the file's translator is ${d.translator}, the chunk's ${chunk._translator}`)
+    if (d.translator && d.translator !== chunk._translator) {
+      if (TAKEN_OVER[lang] === chunk._translator) rowTranslator = chunk._translator
+      else errors.push(`the file's translator is ${d.translator}, the chunk's ${chunk._translator}`)
+    }
     d.translator ??= chunk._translator
   } else if (!d.translator) errors.push('the chunk names no "_translator" and the file has none yet')
   for (const [id, entry] of Object.entries(chunk)) {
@@ -201,6 +212,7 @@ async function add(lang, chunkFile) {
     const a = ctx.ar(hadith)
     const A = await analyse(arabicOf(a, field), hadith, a.hadeeth)
     const row = buildRow(hadith, field, a, entry, A, ctx.gl)
+    if (rowTranslator) row.translator = rowTranslator
     const r = await checkSharhRow(row, lang, ctx)
     errors.push(...r.errors)
     warnings.push(...r.warnings)
