@@ -645,6 +645,509 @@
    "reviewer": null
   },
   {
+   "id": "quran:12:44",
+   "ar": "قالوا: رؤياك هذه أخلاط أحلام لا تأويل لها، وما نحن بتفسير الأحلام بعالمين.",
+   "sentences": [
+    "Suka ce: Wannan mafarkin naka cuɗanyar mafarkai ne da ba su da fassara, kuma mu ba masana fassarar mafarkai ba ne."
+   ],
+   "text": "Suka ce: Wannan mafarkin naka cuɗanyar mafarkai ne da ba su da fassara, kuma mu ba masana fassarar mafarkai ba ne.",
+   "backSentences": [
+    "They said: This dream of yours is a jumble of dreams with no interpretation, and we are not knowers of the interpretation of dreams."
+   ],
+   "backTranslation": "They said: This dream of yours is a jumble of dreams with no interpretation, and we are not knowers of the interpretation of dreams.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:45",
+   "ar": "وقال الذي نجا من القتل من صاحبَي يوسف في السجن وتذكر بعد مدة ما نسي من أمر يوسف: أنا أخبركم بتأويل هذه الرؤيا، فابعثوني إلى يوسف لآتيكم بتفسيرها.",
+   "sentences": [
+    "Kuma wanda ya tsira daga kisa daga cikin abokan Yũsufu biyu na kurkuku, ya kuma tuna bayan wani lokaci abin da ya manta na al'amarin Yũsufu, ya ce: Ni zan ba ku labarin fassarar wannan mafarki, don haka ku aike ni wurin Yũsufu in zo muku da fassararsa."
+   ],
+   "text": "Kuma wanda ya tsira daga kisa daga cikin abokan Yũsufu biyu na kurkuku, ya kuma tuna bayan wani lokaci abin da ya manta na al'amarin Yũsufu, ya ce: Ni zan ba ku labarin fassarar wannan mafarki, don haka ku aike ni wurin Yũsufu in zo muku da fassararsa.",
+   "backSentences": [
+    "And the one of Joseph's two prison companions who had escaped being killed, and who remembered after a while what he had forgotten of Joseph's affair, said: I will tell you the interpretation of this dream, so send me to Joseph that I may bring you its explanation."
+   ],
+   "backTranslation": "And the one of Joseph's two prison companions who had escaped being killed, and who remembered after a while what he had forgotten of Joseph's affair, said: I will tell you the interpretation of this dream, so send me to Joseph that I may bring you its explanation.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:46",
+   "ar": "وعندما وصل الرجل إلى يوسف قال له: يوسف أيها الصديق فسِّر لنا رؤيا مَن رأى سبع بقرات سمان يأكلهن سبع بقرات هزيلات، ورأى سبع سنبلات خضر وأخر يابسات؛ لعلي أرجع إلى الملك وأصحابه فأخبرهم؛ ليعلموا تأويل ما سألتك عنه، وليعلموا مكانتك وفضلك.",
+   "sentences": [
+    "Da mutumin ya isa wurin Yũsufu ya ce masa: Ya Yũsufu, ya kai mai yawan gaskiya, ka fassara mana mafarkin wanda ya ga “shãnu bakwai mãsu ƙiba, waɗansu bakwai rãmammu sunã cin su” [Sũrar Yũsuf 12:46, ma'anar Alƙur'ãni ta Gummi], kuma ya ga “zangarku bakwai kõrãye da waɗansu ƙẽƙasassu” [Sũrar Yũsuf 12:46, ma'anar Alƙur'ãni ta Gummi];",
+    "“tsammãnĩna in kõma ga mutãne” [Sũrar Yũsuf 12:46, ma'anar Alƙur'ãni ta Gummi] – ga sarki da abokansa –, in ba su labari;",
+    "domin su san fassarar abin da na tambaye ka a kai, kuma su san matsayinka da falalarka."
+   ],
+   "text": "Da mutumin ya isa wurin Yũsufu ya ce masa: Ya Yũsufu, ya kai mai yawan gaskiya, ka fassara mana mafarkin wanda ya ga “shãnu bakwai mãsu ƙiba, waɗansu bakwai rãmammu sunã cin su” [Sũrar Yũsuf 12:46, ma'anar Alƙur'ãni ta Gummi], kuma ya ga “zangarku bakwai kõrãye da waɗansu ƙẽƙasassu” [Sũrar Yũsuf 12:46, ma'anar Alƙur'ãni ta Gummi]; “tsammãnĩna in kõma ga mutãne” [Sũrar Yũsuf 12:46, ma'anar Alƙur'ãni ta Gummi] – ga sarki da abokansa –, in ba su labari; domin su san fassarar abin da na tambaye ka a kai, kuma su san matsayinka da falalarka.",
+   "backSentences": [
+    "When the man reached Joseph he said to him: Joseph, O man of much truthfulness, interpret for us the dream of one who saw \"seven fat cows, which seven lean ones were eating\" [12:46, translation of the meanings by Gummi], and saw \"seven green ears and others dried up\" [12:46, translation of the meanings by Gummi];",
+    "\"perhaps I may go back to the people\" [12:46, translation of the meanings by Gummi] – to the king and his companions – and tell them;",
+    "so that they may know the interpretation of what I asked you about, and know your standing and your merit."
+   ],
+   "backTranslation": "When the man reached Joseph he said to him: Joseph, O man of much truthfulness, interpret for us the dream of one who saw \"seven fat cows, which seven lean ones were eating\" [12:46, translation of the meanings by Gummi], and saw \"seven green ears and others dried up\" [12:46, translation of the meanings by Gummi]; \"perhaps I may go back to the people\" [12:46, translation of the meanings by Gummi] – to the king and his companions – and tell them; so that they may know the interpretation of what I asked you about, and know your standing and your merit.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:46",
+     "sura": 12,
+     "aya": 46,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "shãnu bakwai mãsu ƙiba, waɗansu bakwai rãmammu sunã cin su",
+     "ar": "سَبْعِ بَقَرَاتٍ سِمَانٍ يَأْكُلُهُنَّ سَبْعٌ عِجَافٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "12:46",
+     "sura": 12,
+     "aya": 46,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "zangarku bakwai kõrãye da waɗansu ƙẽƙasassu",
+     "ar": "وَسَبْعِ سُنبُلَاتٍ خُضْرٍ وَأُخَرَ يَابِسَاتٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "12:46",
+     "sura": 12,
+     "aya": 46,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "tsammãnĩna in kõma ga mutãne",
+     "ar": "لَّعَلِّي أَرْجِعُ إِلَى النَّاسِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:48",
+   "ar": "ثم يأتي بعد هذه السنين الخِصْبة سبع سنين شديدة الجَدْب، يأكل أهلها كل ما ادَّخرتم لهن من قبل، إلا قليلا مما تحفظونه وتدَّخرونه ليكون بذورًا للزراعة.",
+   "sentences": [
+    "Sannan bayan waɗannan shekaru na yalwa, shekaru bakwai masu tsananin fari za su zo, mutanensu za su cinye dukkan abin da kuka ajiye musu a baya, sai kaɗan daga abin da kuke kiyayewa kuke ajiyewa domin ya zama iri na shuka."
+   ],
+   "text": "Sannan bayan waɗannan shekaru na yalwa, shekaru bakwai masu tsananin fari za su zo, mutanensu za su cinye dukkan abin da kuka ajiye musu a baya, sai kaɗan daga abin da kuke kiyayewa kuke ajiyewa domin ya zama iri na shuka.",
+   "backSentences": [
+    "Then after these years of plenty there will come seven years of severe drought, whose people will eat all that you stored for them before, except a little of what you keep and store to be seed for sowing."
+   ],
+   "backTranslation": "Then after these years of plenty there will come seven years of severe drought, whose people will eat all that you stored for them before, except a little of what you keep and store to be seed for sowing.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:49",
+   "ar": "ثم يأتي من بعد هذه السنين المجدبة عام يغاث فيه الناس بالمطر، فيرفع الله تعالى عنهم الشدة، ويعصرون فيه الثمار من كثرة الخِصْب والنماء.",
+   "sentences": [
+    "Sannan bayan waɗannan shekaru na fari wata shekara za ta zo wadda za a yi wa mutane ruwan sama a cikinta, sai Allah Maɗaukaki Ya ɗauke musu tsanani, kuma su matse 'ya'yan itatuwa a cikinta saboda yawan yalwa da albarka."
+   ],
+   "text": "Sannan bayan waɗannan shekaru na fari wata shekara za ta zo wadda za a yi wa mutane ruwan sama a cikinta, sai Allah Maɗaukaki Ya ɗauke musu tsanani, kuma su matse 'ya'yan itatuwa a cikinta saboda yawan yalwa da albarka.",
+   "backSentences": [
+    "Then after these years of drought there will come a year in which people will be given rain, and Allah the Exalted will lift the hardship from them, and they will press fruits in it from the abundance of plenty and growth."
+   ],
+   "backTranslation": "Then after these years of drought there will come a year in which people will be given rain, and Allah the Exalted will lift the hardship from them, and they will press fruits in it from the abundance of plenty and growth.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:50",
+   "ar": "وقال الملك لأعوانه: أخرجوا الرجل المعبِّر للرؤيا من السجن وأحضروه لي، فلما جاءه رسول الملك يدعوه قال يوسف للرسول: ارجع إلى سيدك الملك، واطلب منه أن يسأل النسوة اللاتي جرحن أيديهن عن حقيقة أمرهن وشأنهن معي؛ لتظهر الحقيقة للجميع، وتتضح براءتي، إن ربي عليم بصنيعهن وأفعالهن لا يخفى عليه شيء من ذلك.",
+   "sentences": [
+    "Sai sarki ya ce wa mataimakansa: Ku fitar da mutumin nan mai fassarar mafarki daga kurkuku, ku kawo mini shi; da manzon sarki ya zo masa yana kiran sa, Yũsufu ya ce wa manzon: Ka koma wurin ubangidanka sarki, ka roƙe shi ya tambayi matan da suka yanke hannayensu game da haƙiƙanin al'amarinsu da sha'aninsu da ni;",
+    "domin gaskiya ta bayyana ga kowa, kuɓutata kuma ta fito fili; lalle Ubangijina Masani ne game da aikinsu da ayyukansu, babu wani abu daga wannan da ke ɓoye a gare Shi."
+   ],
+   "text": "Sai sarki ya ce wa mataimakansa: Ku fitar da mutumin nan mai fassarar mafarki daga kurkuku, ku kawo mini shi; da manzon sarki ya zo masa yana kiran sa, Yũsufu ya ce wa manzon: Ka koma wurin ubangidanka sarki, ka roƙe shi ya tambayi matan da suka yanke hannayensu game da haƙiƙanin al'amarinsu da sha'aninsu da ni; domin gaskiya ta bayyana ga kowa, kuɓutata kuma ta fito fili; lalle Ubangijina Masani ne game da aikinsu da ayyukansu, babu wani abu daga wannan da ke ɓoye a gare Shi.",
+   "backSentences": [
+    "And the king said to his helpers: Bring out of prison the man who interprets dreams and fetch him to me; when the king's messenger came to call him, Joseph said to the messenger: Return to your master the king and ask him to question the women who cut their hands about the truth of their affair and their dealings with me;",
+    "so that the truth may appear to all and my innocence become clear; indeed my Lord is Knowing of their doing and their deeds; nothing of that is hidden from Him."
+   ],
+   "backTranslation": "And the king said to his helpers: Bring out of prison the man who interprets dreams and fetch him to me; when the king's messenger came to call him, Joseph said to the messenger: Return to your master the king and ask him to question the women who cut their hands about the truth of their affair and their dealings with me; so that the truth may appear to all and my innocence become clear; indeed my Lord is Knowing of their doing and their deeds; nothing of that is hidden from Him.",
+   "glossaryTerms": [
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:52",
+   "ar": "ذلك القول الذي قلته في تنزيهه والإقرار على نفسي ليعلم زوجي أني لم أخنه بالكذب عليه، ولم تقع مني الفاحشة، وأنني راودته، واعترفت بذلك لإظهار براءتي وبراءته، وأن الله لا يوفق أهل الخيانة، ولا يرشدهم في خيانتهم.",
+   "sentences": [
+    "Wannan maganar da na faɗa wajen tsarkake shi da kuma yarda da laifina, domin mijina ya san cewa ban ci amanarsa ba ta hanyar yi masa ƙarya, kuma alfasha ba ta auku daga gare ni ba, kuma cewa ni ce na nemi shi, kuma na yarda da haka domin bayyana kuɓutata da kuɓutarsa; kuma cewa Allah ba Ya dace wa masu ha'inci, kuma ba Ya shiryar da su a ha'incinsu."
+   ],
+   "text": "Wannan maganar da na faɗa wajen tsarkake shi da kuma yarda da laifina, domin mijina ya san cewa ban ci amanarsa ba ta hanyar yi masa ƙarya, kuma alfasha ba ta auku daga gare ni ba, kuma cewa ni ce na nemi shi, kuma na yarda da haka domin bayyana kuɓutata da kuɓutarsa; kuma cewa Allah ba Ya dace wa masu ha'inci, kuma ba Ya shiryar da su a ha'incinsu.",
+   "backSentences": [
+    "That statement I made in clearing him and confessing against myself is so that my husband may know that I did not betray him by lying to him, that indecency did not take place from me, and that it was I who tried to seduce him; and I confessed that to show my innocence and his; and that Allah does not grant success to the treacherous, nor guide them in their treachery."
+   ],
+   "backTranslation": "That statement I made in clearing him and confessing against myself is so that my husband may know that I did not betray him by lying to him, that indecency did not take place from me, and that it was I who tried to seduce him; and I confessed that to show my innocence and his; and that Allah does not grant success to the treacherous, nor guide them in their treachery.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:53",
+   "ar": "قالت امرأة العزيز: وما أزكي نفسي ولا أبرئها، إن النفس لكثيرة الأمر لصاحبها بعمل المعاصي طلبا لملذاتها، إلا مَن عصمه الله. إن الله غفور لذنوب مَن تاب مِن عباده، رحيم بهم.",
+   "sentences": [
+    "Matar Azizu ta ce: Kuma ba na tsarkake kaina, ba kuma na kuɓutar da ita; lalle rai mai yawan umurtar mai shi da aikata saɓo ne domin neman jin daɗinta, sai wanda Allah Ya tsare.",
+    "Lalle Allah Mai gafarar zunuban wanda ya tuba ne daga bayinSa, Mai jin ƙai gare su."
+   ],
+   "text": "Matar Azizu ta ce: Kuma ba na tsarkake kaina, ba kuma na kuɓutar da ita; lalle rai mai yawan umurtar mai shi da aikata saɓo ne domin neman jin daɗinta, sai wanda Allah Ya tsare. Lalle Allah Mai gafarar zunuban wanda ya tuba ne daga bayinSa, Mai jin ƙai gare su.",
+   "backSentences": [
+    "The wife of al-'Aziz said: And I do not declare myself pure nor absolve it; indeed the soul much commands its owner to commit sins in pursuit of its pleasures, except whom Allah protects.",
+    "Indeed Allah is Forgiving of the sins of whoever of His servants repents, Merciful to them."
+   ],
+   "backTranslation": "The wife of al-'Aziz said: And I do not declare myself pure nor absolve it; indeed the soul much commands its owner to commit sins in pursuit of its pleasures, except whom Allah protects. Indeed Allah is Forgiving of the sins of whoever of His servants repents, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:55",
+   "ar": "وأراد يوسف أن ينفع العباد، ويقيم العدل بينهم، فقال للملك: اجعلني واليًا على خزائن \"مصر\"، فإني خازن أمين، ذو علم وبصيرة بما أتولاه.",
+   "sentences": [
+    "Kuma Yũsufu ya so ya amfani bayi, ya tsayar da adalci a tsakaninsu, sai ya ce wa sarki: Ka sanya ni shugaba a kan taskokin \"Masar\", domin ni mai tsaron taska ne amintacce, ma'abucin ilimi da hangen nesa game da abin da zan jagoranta."
+   ],
+   "text": "Kuma Yũsufu ya so ya amfani bayi, ya tsayar da adalci a tsakaninsu, sai ya ce wa sarki: Ka sanya ni shugaba a kan taskokin \"Masar\", domin ni mai tsaron taska ne amintacce, ma'abucin ilimi da hangen nesa game da abin da zan jagoranta.",
+   "backSentences": [
+    "And Joseph wanted to benefit the servants and establish justice among them, so he said to the king: Make me governor over the storehouses of \"Egypt\", for I am a trustworthy keeper, possessing knowledge and insight into what I will manage."
+   ],
+   "backTranslation": "And Joseph wanted to benefit the servants and establish justice among them, so he said to the king: Make me governor over the storehouses of \"Egypt\", for I am a trustworthy keeper, possessing knowledge and insight into what I will manage.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:57",
+   "ar": "ولَثواب الآخرة عند الله أعظم من ثواب الدنيا لأهل الإيمان والتقوى الذين يخافون عقاب الله، ويطيعونه في أمره ونهيه.",
+   "sentences": [
+    "Kuma haƙiƙa ladan Lãhira a wurin Allah ya fi ladan dũniya girma ga ma'abuta ĩmãni da taƙawa, waɗanda suke tsoron azabar Allah, suna yi Masa biyayya a umurninSa da haninSa."
+   ],
+   "text": "Kuma haƙiƙa ladan Lãhira a wurin Allah ya fi ladan dũniya girma ga ma'abuta ĩmãni da taƙawa, waɗanda suke tsoron azabar Allah, suna yi Masa biyayya a umurninSa da haninSa.",
+   "backSentences": [
+    "And indeed the reward of the Hereafter with Allah is greater than the reward of this world for the people of faith and piety, who fear the punishment of Allah and obey Him in His command and prohibition."
+   ],
+   "backTranslation": "And indeed the reward of the Hereafter with Allah is greater than the reward of this world for the people of faith and piety, who fear the punishment of Allah and obey Him in His command and prohibition.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:59",
+   "ar": "وقد أمر يوسف بإكرامهم وحسن ضيافتهم، ثم أعطاهم من الطعام ما طلبوا، وكانوا قد أخبروه أن لهم أخًا من أبيهم لم يُحضروه معهم -يريدون شقيقه- فقال: ائتوني بأخيكم من أبيكم، ألم تروا أني أوفيتُ لكم الكيل وأكرمتكم في الضيافة، وأنا خير المضيفين لكم؟",
+   "sentences": [
+    "Kuma Yũsufu ya umurta a girmama su a kyautata musu baƙunci, sannan ya ba su abincin da suka nema; kuma sun gaya masa cewa suna da wani ɗan'uwa daga ubansu da ba su zo da shi tare da su ba – suna nufin ɗan'uwansa na uwa ɗaya –; sai ya ce: Ku zo mini da ɗan'uwanku daga ubanku; ashe ba ku ga cewa na cika muku awo, na girmama ku a baƙunci, kuma ni ne mafi alherin masu baƙunci a gare ku ba?"
+   ],
+   "text": "Kuma Yũsufu ya umurta a girmama su a kyautata musu baƙunci, sannan ya ba su abincin da suka nema; kuma sun gaya masa cewa suna da wani ɗan'uwa daga ubansu da ba su zo da shi tare da su ba – suna nufin ɗan'uwansa na uwa ɗaya –; sai ya ce: Ku zo mini da ɗan'uwanku daga ubanku; ashe ba ku ga cewa na cika muku awo, na girmama ku a baƙunci, kuma ni ne mafi alherin masu baƙunci a gare ku ba?",
+   "backSentences": [
+    "And Joseph ordered that they be honoured and well entertained, then he gave them the food they asked for; and they had told him that they had a brother from their father whom they had not brought with them – meaning his full brother –; so he said: Bring me your brother from your father; do you not see that I have given you full measure and honoured you in hospitality, and that I am the best of hosts for you?"
+   ],
+   "backTranslation": "And Joseph ordered that they be honoured and well entertained, then he gave them the food they asked for; and they had told him that they had a brother from their father whom they had not brought with them – meaning his full brother –; so he said: Bring me your brother from your father; do you not see that I have given you full measure and honoured you in hospitality, and that I am the best of hosts for you?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:60",
+   "ar": "فإن لم تأتوني به فليس لكم عندي طعام أكيله لكم، ولا تأتوا إليَّ.",
+   "sentences": [
+    "To idan ba ku zo mini da shi ba, ba ku da wani abinci a wurina da zan auna muku, kuma kada ku zo wurina."
+   ],
+   "text": "To idan ba ku zo mini da shi ba, ba ku da wani abinci a wurina da zan auna muku, kuma kada ku zo wurina.",
+   "backSentences": [
+    "But if you do not bring him to me, you will have no food with me to measure out for you, and do not come to me."
+   ],
+   "backTranslation": "But if you do not bring him to me, you will have no food with me to measure out for you, and do not come to me.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:61",
+   "ar": "قالوا: سنبذل جهدنا لإقناع أبيه أن يرسله معنا، ولن نقصِّر في ذلك.",
+   "sentences": [
+    "Suka ce: Za mu yi iyakar ƙoƙarinmu wajen gamsar da mahaifinsa ya sake shi tare da mu, kuma ba za mu yi sakaci a kan haka ba."
+   ],
+   "text": "Suka ce: Za mu yi iyakar ƙoƙarinmu wajen gamsar da mahaifinsa ya sake shi tare da mu, kuma ba za mu yi sakaci a kan haka ba.",
+   "backSentences": [
+    "They said: We will do our utmost to persuade his father to send him with us, and we will not fall short in that."
+   ],
+   "backTranslation": "They said: We will do our utmost to persuade his father to send him with us, and we will not fall short in that.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:62",
+   "ar": "وقال يوسف لغلمانه: اجعلوا ثمن ما أخذوه في أمتعتهم سرًا؛ رجاء أن يعرفوه إذا رجعوا إلى أهلهم، ويقدِّروا إكرامنا لهم؛ ليرجعوا طمعًا في عطائنا.",
+   "sentences": [
+    "Kuma Yũsufu ya ce wa yaransa: Ku sanya kuɗin abin da suka ɗauka a cikin kayansu a ɓoye;",
+    "da fatan za su gane shi idan sun koma wurin iyalansu, kuma su san darajar karramawarmu gare su;",
+    "domin su dawo suna kwaɗayin kyautarmu."
+   ],
+   "text": "Kuma Yũsufu ya ce wa yaransa: Ku sanya kuɗin abin da suka ɗauka a cikin kayansu a ɓoye; da fatan za su gane shi idan sun koma wurin iyalansu, kuma su san darajar karramawarmu gare su; domin su dawo suna kwaɗayin kyautarmu.",
+   "backSentences": [
+    "And Joseph said to his young men: Put the price of what they took into their baggage secretly;",
+    "hoping that they will recognise it when they return to their families and appreciate our honouring them;",
+    "so that they return, desiring our giving."
+   ],
+   "backTranslation": "And Joseph said to his young men: Put the price of what they took into their baggage secretly; hoping that they will recognise it when they return to their families and appreciate our honouring them; so that they return, desiring our giving.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:63",
+   "ar": "فلما رجعوا إلى أبيهم قصُّوا عليه ما كان من إكرام العزيز لهم، وقالوا: إنه لن يعطينا مستقبَلا إلا إذا كان معنا أخونا الذي أخبرناه به، فأرسلْه معنا نحضر الطعام وافيًا، ونتعهد لك بحفظه.",
+   "sentences": [
+    "Da suka koma wurin mahaifinsu, suka ba shi labarin abin da ya kasance na karramawar Azizu gare su, suka ce: Lalle ba zai sake ba mu ba a nan gaba sai idan ɗan'uwanmu da muka gaya masa labarinsa yana tare da mu; don haka ka sake shi tare da mu, mu kawo abinci cikakke, kuma muna maka alƙawarin kiyaye shi."
+   ],
+   "text": "Da suka koma wurin mahaifinsu, suka ba shi labarin abin da ya kasance na karramawar Azizu gare su, suka ce: Lalle ba zai sake ba mu ba a nan gaba sai idan ɗan'uwanmu da muka gaya masa labarinsa yana tare da mu; don haka ka sake shi tare da mu, mu kawo abinci cikakke, kuma muna maka alƙawarin kiyaye shi.",
+   "backSentences": [
+    "When they returned to their father, they told him of al-'Aziz's honouring them, and said: He will not give to us in the future unless our brother of whom we told him is with us; so send him with us and we will bring the food in full, and we pledge to you to guard him."
+   ],
+   "backTranslation": "When they returned to their father, they told him of al-'Aziz's honouring them, and said: He will not give to us in the future unless our brother of whom we told him is with us; so send him with us and we will bring the food in full, and we pledge to you to guard him.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:64",
+   "ar": "قال لهم أبوهم: كيف آمنكم على \"بنيامين\" وقد أمنتكم على أخيه يوسف من قبل، والتزمتم بحفظه فلم تفوا بذلك؟ فلا أثق بالتزامكم وحفظكم، ولكني أثق بحفظ الله، خير الحافظين وأرحم الراحمين، أرجو أن يرحمني فيحفظه ويرده عليَّ.",
+   "sentences": [
+    "Mahaifinsu ya ce musu: Ta yaya zan amince muku a kan \"Binyamin\", alhali na amince muku a kan ɗan'uwansa Yũsufu a dã, kuka ɗauki nauyin kiyaye shi amma ba ku cika ba?",
+    "Don haka ba na dogara da nauyin da kuka ɗauka da kiyayewarku, amma ina dogara da kiyayewar Allah, Mafi alherin masu kiyayewa, Mafi rahamar masu rahama; ina fatan Ya yi mini rahama, Ya kiyaye shi, Ya mayar mini da shi."
+   ],
+   "text": "Mahaifinsu ya ce musu: Ta yaya zan amince muku a kan \"Binyamin\", alhali na amince muku a kan ɗan'uwansa Yũsufu a dã, kuka ɗauki nauyin kiyaye shi amma ba ku cika ba? Don haka ba na dogara da nauyin da kuka ɗauka da kiyayewarku, amma ina dogara da kiyayewar Allah, Mafi alherin masu kiyayewa, Mafi rahamar masu rahama; ina fatan Ya yi mini rahama, Ya kiyaye shi, Ya mayar mini da shi.",
+   "backSentences": [
+    "Their father said to them: How can I trust you with \"Benjamin\", when I trusted you with his brother Joseph before, and you undertook to guard him but did not fulfil it?",
+    "So I do not rely on your undertaking and your guarding, but I rely on the guarding of Allah, the best of guardians and the most merciful of the merciful; I hope that He will have mercy on me, guard him and return him to me."
+   ],
+   "backTranslation": "Their father said to them: How can I trust you with \"Benjamin\", when I trusted you with his brother Joseph before, and you undertook to guard him but did not fulfil it? So I do not rely on your undertaking and your guarding, but I rely on the guarding of Allah, the best of guardians and the most merciful of the merciful; I hope that He will have mercy on me, guard him and return him to me.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:65",
+   "ar": "ولما فتحوا أوعيتهم وجدوا ثمن بضاعتهم الذي دفعوه قد رُدَّ إليهم قالوا: يا أبانا ماذا نطلب أكثر من هذا؟ هذا ثمن بضاعتنا ردَّه العزيز إلينا، فكن مطمئنًا على أخينا، وأرسله معنا؛ لنجلب طعامًا وفيرًا لأهلنا، ونحفظ أخانا، ونزداد حِمْلَ بعير له؛ فإن العزيز يكيل لكل واحد حِمْلَ بعير، وذلك كيل يسير عليه.",
+   "sentences": [
+    "Da suka buɗe kayansu suka sami kuɗin hajjarsu da suka biya an mayar musu da shi, suka ce: Ya babanmu, me kuma za mu nema fiye da wannan?",
+    "Wannan kuɗin hajjarmu ne Azizu ya mayar mana da shi, don haka ka natsu game da ɗan'uwanmu, ka sake shi tare da mu;",
+    "domin mu kawo wa iyalanmu abinci mai yawa, mu kiyaye ɗan'uwanmu, mu ƙara kayan raƙumi ɗaya saboda shi;",
+    "domin Azizu yana auna wa kowane mutum kayan raƙumi ɗaya, kuma wannan awo ne mai sauƙi a gare shi."
+   ],
+   "text": "Da suka buɗe kayansu suka sami kuɗin hajjarsu da suka biya an mayar musu da shi, suka ce: Ya babanmu, me kuma za mu nema fiye da wannan? Wannan kuɗin hajjarmu ne Azizu ya mayar mana da shi, don haka ka natsu game da ɗan'uwanmu, ka sake shi tare da mu; domin mu kawo wa iyalanmu abinci mai yawa, mu kiyaye ɗan'uwanmu, mu ƙara kayan raƙumi ɗaya saboda shi; domin Azizu yana auna wa kowane mutum kayan raƙumi ɗaya, kuma wannan awo ne mai sauƙi a gare shi.",
+   "backSentences": [
+    "When they opened their bags and found the price of their goods which they had paid returned to them, they said: O our father, what more could we seek than this?",
+    "This is the price of our goods which al-'Aziz returned to us, so be at ease about our brother and send him with us;",
+    "so that we may bring plenty of food for our family, guard our brother and get an extra camel-load for him;",
+    "for al-'Aziz measures out a camel-load for each person, and that is an easy measure for him."
+   ],
+   "backTranslation": "When they opened their bags and found the price of their goods which they had paid returned to them, they said: O our father, what more could we seek than this? This is the price of our goods which al-'Aziz returned to us, so be at ease about our brother and send him with us; so that we may bring plenty of food for our family, guard our brother and get an extra camel-load for him; for al-'Aziz measures out a camel-load for each person, and that is an easy measure for him.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:66",
+   "ar": "قال لهم يعقوب: لن أتركه يذهب معكم حتى تتعهدوا وتحلفوا لي بالله أن تردوه إليَّ، إلا أن تُغْلبوا عليه فلا تستطيعوا تخليصه، فلما أعطَوْه عهد الله على ما طلب، قال يعقوب: الله على ما نقول وكيل، أي تكفينا شهادته علينا وحفظه لنا.",
+   "sentences": [
+    "Yãƙũba ya ce musu: Ba zan bar shi ya tafi tare da ku ba sai kun ɗauki alƙawari kun rantse mini da Allah cewa za ku dawo mini da shi, sai dai idan an rinjaye ku a kansa ba ku iya kuɓutar da shi ba; da suka ba shi alƙawarin Allah a kan abin da ya nema, Yãƙũba ya ce: “Allah ne wakĩli a kan abin da muke faɗa” [Sũrar Yũsuf 12:66, ma'anar Alƙur'ãni ta Gummi], wato shaidarSa a kanmu da kiyayewarSa gare mu sun isar mana."
+   ],
+   "text": "Yãƙũba ya ce musu: Ba zan bar shi ya tafi tare da ku ba sai kun ɗauki alƙawari kun rantse mini da Allah cewa za ku dawo mini da shi, sai dai idan an rinjaye ku a kansa ba ku iya kuɓutar da shi ba; da suka ba shi alƙawarin Allah a kan abin da ya nema, Yãƙũba ya ce: “Allah ne wakĩli a kan abin da muke faɗa” [Sũrar Yũsuf 12:66, ma'anar Alƙur'ãni ta Gummi], wato shaidarSa a kanmu da kiyayewarSa gare mu sun isar mana.",
+   "backSentences": [
+    "Jacob said to them: I will not let him go with you until you pledge and swear to me by Allah that you will bring him back to me, unless you are overpowered and cannot rescue him; when they gave him the covenant of Allah for what he asked, Jacob said: \"Allah is Guardian over what we say\" [12:66, translation of the meanings by Gummi], that is, His witness over us and His guarding of us suffice us."
+   ],
+   "backTranslation": "Jacob said to them: I will not let him go with you until you pledge and swear to me by Allah that you will bring him back to me, unless you are overpowered and cannot rescue him; when they gave him the covenant of Allah for what he asked, Jacob said: \"Allah is Guardian over what we say\" [12:66, translation of the meanings by Gummi], that is, His witness over us and His guarding of us suffice us.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:66",
+     "sura": 12,
+     "aya": 66,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allah ne wakĩli a kan abin da muke faɗa",
+     "ar": "اللَّهُ عَلَىٰ مَا نَقُولُ وَكِيلٌ",
+     "edge": "قال",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:68",
+   "ar": "ولما دخلوا من أبواب متفرقة كما أمرهم أبوهم، ما كان ذلك ليدفع قضاء الله عنهم، ولكن كان شفقة في نفس يعقوب عليهم أن تصيبهم العين، وإن يعقوب لصاحب علمٍ عظيم بأمر دينه علَّمه الله له وحْيًا، ولكن أكثر الناس لا يعلمون عواقب الأمور ودقائق الأشياء، وما يعلمه يعقوب -عليه السلام- مِن أمر دينه.",
+   "sentences": [
+    "Kuma da suka shiga ta ƙofofi dabam-dabam kamar yadda mahaifinsu ya umurce su, wannan bai kasance mai tunkuɗe hukuncin Allah daga gare su ba, amma ya kasance tausayi ne a ran Yãƙũba a kansu, kada kambun baka ya same su; kuma lalle Yãƙũba ma'abucin ilimi ne mai girma game da al'amarin addininsa, wanda Allah Ya sanar da shi ta hanyar wahayi; amma mafi yawan mutane ba su san ƙarshen al'amura da daƙiƙan abubuwa ba, da abin da Yãƙũba – amincin Allah ya tabbata a gare shi – ya sani na al'amarin addininsa."
+   ],
+   "text": "Kuma da suka shiga ta ƙofofi dabam-dabam kamar yadda mahaifinsu ya umurce su, wannan bai kasance mai tunkuɗe hukuncin Allah daga gare su ba, amma ya kasance tausayi ne a ran Yãƙũba a kansu, kada kambun baka ya same su; kuma lalle Yãƙũba ma'abucin ilimi ne mai girma game da al'amarin addininsa, wanda Allah Ya sanar da shi ta hanyar wahayi; amma mafi yawan mutane ba su san ƙarshen al'amura da daƙiƙan abubuwa ba, da abin da Yãƙũba – amincin Allah ya tabbata a gare shi – ya sani na al'amarin addininsa.",
+   "backSentences": [
+    "And when they entered by different gates as their father had commanded them, that was not to ward off the decree of Allah from them, but it was compassion in Jacob's soul for them lest the evil eye strike them; and indeed Jacob possessed great knowledge of the matter of his religion, which Allah taught him by revelation; but most people do not know the outcomes of matters and the fine details of things, nor what Jacob – peace be upon him – knew of the matter of his religion."
+   ],
+   "backTranslation": "And when they entered by different gates as their father had commanded them, that was not to ward off the decree of Allah from them, but it was compassion in Jacob's soul for them lest the evil eye strike them; and indeed Jacob possessed great knowledge of the matter of his religion, which Allah taught him by revelation; but most people do not know the outcomes of matters and the fine details of things, nor what Jacob – peace be upon him – knew of the matter of his religion.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:69",
+   "ar": "ولما دخل إخوة يوسف عليه في منزل ضيافته ومعهم شقيقه، ضم يوسف إليه شقيقه، وقال له سرًا: إني أنا أخوك فلا تحزن، ولا تغتمَّ بما صنعوه بي فيما مضى. وأمره بكتمان ذلك عنهم.",
+   "sentences": [
+    "Da 'yan'uwan Yũsufu suka shiga wurinsa a masaukin baƙuncinsa, tare da su akwai ɗan'uwansa na uwa ɗaya, Yũsufu ya jawo ɗan'uwansa zuwa gare shi, ya ce masa a ɓoye: Lalle ni ne ɗan'uwanka, don haka kada ka yi baƙin ciki, kada kuma ka damu da abin da suka yi mini a baya.",
+    "Kuma ya umurce shi da ya ɓoye musu haka."
+   ],
+   "text": "Da 'yan'uwan Yũsufu suka shiga wurinsa a masaukin baƙuncinsa, tare da su akwai ɗan'uwansa na uwa ɗaya, Yũsufu ya jawo ɗan'uwansa zuwa gare shi, ya ce masa a ɓoye: Lalle ni ne ɗan'uwanka, don haka kada ka yi baƙin ciki, kada kuma ka damu da abin da suka yi mini a baya. Kuma ya umurce shi da ya ɓoye musu haka.",
+   "backSentences": [
+    "When Joseph's brothers entered upon him in his guest house, with them his full brother, Joseph drew his brother to himself and said to him secretly: I am your brother, so do not grieve, nor be troubled by what they did to me in the past.",
+    "And he commanded him to conceal that from them."
+   ],
+   "backTranslation": "When Joseph's brothers entered upon him in his guest house, with them his full brother, Joseph drew his brother to himself and said to him secretly: I am your brother, so do not grieve, nor be troubled by what they did to me in the past. And he commanded him to conceal that from them.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:70",
+   "ar": "فلما جهزَّهم يوسف، وحمَّل إبلهم بالطعام، أمر عماله، فوضعوا الإناء الذي كان يكيل للناس به في متاع أخيه \"بنيامين\" من حيث لا يشعر أحد، ولما ركبوا ليسيروا نادى منادٍ قائلا يا أصحاب هذه العير المحمَّلة بالطعام، إنكم لسارقون.",
+   "sentences": [
+    "Da Yũsufu ya yi musu tattali, ya ɗora wa raƙumansu abinci, sai ya umurci ma'aikatansa, suka sanya ƙwaryar da yake auna wa mutane da ita a cikin kayan ɗan'uwansa \"Binyamin\" ba tare da kowa ya sani ba; kuma da suka hau domin tafiya, mai kira ya yi kira yana cewa: Ya ku masu wannan ayari da aka ɗora wa abinci, lalle ku ɓarayi ne."
+   ],
+   "text": "Da Yũsufu ya yi musu tattali, ya ɗora wa raƙumansu abinci, sai ya umurci ma'aikatansa, suka sanya ƙwaryar da yake auna wa mutane da ita a cikin kayan ɗan'uwansa \"Binyamin\" ba tare da kowa ya sani ba; kuma da suka hau domin tafiya, mai kira ya yi kira yana cewa: Ya ku masu wannan ayari da aka ɗora wa abinci, lalle ku ɓarayi ne.",
+   "backSentences": [
+    "When Joseph had equipped them and loaded their camels with food, he ordered his workers, and they put the vessel with which he measured for people into the baggage of his brother \"Benjamin\" without anyone knowing; and when they mounted to travel, a caller called out, saying: O people of this caravan laden with food, you are thieves."
+   ],
+   "backTranslation": "When Joseph had equipped them and loaded their camels with food, he ordered his workers, and they put the vessel with which he measured for people into the baggage of his brother \"Benjamin\" without anyone knowing; and when they mounted to travel, a caller called out, saying: O people of this caravan laden with food, you are thieves.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:71",
+   "ar": "قال أولاد يعقوب مقبلين على المنادي: ما الذي تفقدونه؟",
+   "sentences": [
+    "'Ya'yan Yãƙũba suka ce, suna fuskantar mai kiran: Mene ne kuka rasa?"
+   ],
+   "text": "'Ya'yan Yãƙũba suka ce, suna fuskantar mai kiran: Mene ne kuka rasa?",
+   "backSentences": [
+    "The sons of Jacob said, turning to the caller: What is it that you are missing?"
+   ],
+   "backTranslation": "The sons of Jacob said, turning to the caller: What is it that you are missing?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:72",
+   "ar": "قال المنادي ومَن بحضرته: نفقد المكيال الذي يكيل الملك به، ومكافأة من يحضره مقدار حِمْل بعير من الطعام، وقال المنادي: وأنا بحِمْل البعير من الطعام ضامن وكفيل.",
+   "sentences": [
+    "Mai kiran da waɗanda ke tare da shi suka ce: Mun rasa mudun da sarki yake auna da shi, kuma ladan wanda ya kawo shi kayan raƙumi ɗaya ne na abinci; kuma mai kiran ya ce: Ni kuma lamuni ne, mai ɗaukar nauyin kayan raƙumin na abinci."
+   ],
+   "text": "Mai kiran da waɗanda ke tare da shi suka ce: Mun rasa mudun da sarki yake auna da shi, kuma ladan wanda ya kawo shi kayan raƙumi ɗaya ne na abinci; kuma mai kiran ya ce: Ni kuma lamuni ne, mai ɗaukar nauyin kayan raƙumin na abinci.",
+   "backSentences": [
+    "The caller and those with him said: We are missing the measure with which the king measures, and the reward of whoever brings it is a camel-load of food; and the caller said: And I am guarantor and surety for the camel-load of food."
+   ],
+   "backTranslation": "The caller and those with him said: We are missing the measure with which the king measures, and the reward of whoever brings it is a camel-load of food; and the caller said: And I am guarantor and surety for the camel-load of food.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:73",
+   "ar": "قال إخوة يوسف: والله لقد تحققتم مما شاهدتموه منا أننا ما جئنا أرض \"مصر\" من أجل الإفساد فيها، وليس من صفاتنا أن نكون سارقين.",
+   "sentences": [
+    "'Yan'uwan Yũsufu suka ce: Wallahi haƙiƙa kun tabbatar daga abin da kuka gani daga gare mu cewa ba mu zo ƙasar \"Masar\" domin yin ɓarna a cikinta ba, kuma ba yana daga siffofinmu mu zama ɓarayi ba."
+   ],
+   "text": "'Yan'uwan Yũsufu suka ce: Wallahi haƙiƙa kun tabbatar daga abin da kuka gani daga gare mu cewa ba mu zo ƙasar \"Masar\" domin yin ɓarna a cikinta ba, kuma ba yana daga siffofinmu mu zama ɓarayi ba.",
+   "backSentences": [
+    "Joseph's brothers said: By Allah, you have made sure from what you have seen of us that we did not come to the land of \"Egypt\" to cause corruption in it, and it is not of our qualities to be thieves."
+   ],
+   "backTranslation": "Joseph's brothers said: By Allah, you have made sure from what you have seen of us that we did not come to the land of \"Egypt\" to cause corruption in it, and it is not of our qualities to be thieves.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:13:1",
    "ar": "(المر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
