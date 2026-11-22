@@ -5527,6 +5527,594 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "3624:sharh",
+   "hadith": "3624",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم في هذا الحديث عن فضل المجاهدين في سبيله وأن الله تعالى قد أعَدَّ لهم في الجنة مائة درجة ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3624",
+   "sentences": [
+    "Annabi tsira da amincin Allah su tabbata agare shi yana ba da labari a cikin wannan hadisin game da falalar mayaƙa a tafarkinSa, kuma cewa Allah Maɗaukakin Sarki Ya tanadar musu a cikin Aljanna darajoji ɗari «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Annabi tsira da amincin Allah su tabbata agare shi yana ba da labari a cikin wannan hadisin game da falalar mayaƙa a tafarkinSa, kuma cewa Allah Maɗaukakin Sarki Ya tanadar musu a cikin Aljanna darajoji ɗari «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض».",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells in this hadith of the merit of those who strive in His path, and that Allah the Exalted has prepared for them in Paradise a hundred ranks «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells in this hadith of the merit of those who strive in His path, and that Allah the Exalted has prepared for them in Paradise a hundred ranks «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3624:benefits",
+   "hadith": "3624",
+   "field": "benefits",
+   "ar": [
+    "عظيم ما أعد الله للمجاهدين من جزيل الثواب ورفيع المقامات في الجنة.",
+    "بيان لعظم الجنة، وما فيها من نعيم أعد للمجاهدين في سبيله.",
+    "بيان منازل الجنة وأنها درجات، كل امرئ يأخذ مكانه فيها على قدر عمله.",
+    "في الحديث إشارة إلى أن هذه الدرجة قد يحصل عليها غير المجاهد، وذلك إما بالنية أو بالأعمال الصالحة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3624",
+   "sentences": [
+    "Girman abin da Allah Ya tanadar wa mayaƙa na lada mai yawa da manyan matsayi a cikin Aljanna.",
+    "Bayani game da girman Aljanna, da abin da ke cikinta na ni'ima da aka tanadar wa mayaƙa a tafarkinSa.",
+    "Bayanin matsayoyin Aljanna da cewa su darajoji ne, kowane mutum yana ɗaukar matsayinsa a cikinta gwargwadon aikinsa.",
+    "A cikin hadisin akwai nuni cewa wanda ba mayaƙi ba yana iya samun wannan darajar, ko dai ta hanyar niyya ko ta hanyar ayyuka nagari."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Girman abin da Allah Ya tanadar wa mayaƙa na lada mai yawa da manyan matsayi a cikin Aljanna.",
+    "Bayani game da girman Aljanna, da abin da ke cikinta na ni'ima da aka tanadar wa mayaƙa a tafarkinSa.",
+    "Bayanin matsayoyin Aljanna da cewa su darajoji ne, kowane mutum yana ɗaukar matsayinsa a cikinta gwargwadon aikinsa.",
+    "A cikin hadisin akwai nuni cewa wanda ba mayaƙi ba yana iya samun wannan darajar, ko dai ta hanyar niyya ko ta hanyar ayyuka nagari."
+   ],
+   "backSentences": [
+    "The greatness of what Allah has prepared for the strivers of abundant reward and lofty stations in Paradise.",
+    "A statement of the greatness of Paradise and of the bliss in it prepared for those who strive in His path.",
+    "A statement of the levels of Paradise and that they are ranks; every person takes his place in it according to his deeds.",
+    "In the hadith is an indication that one who is not a striver may attain this rank, either by intention or by righteous deeds."
+   ],
+   "backTranslation": "The greatness of what Allah has prepared for the strivers of abundant reward and lofty stations in Paradise. A statement of the greatness of Paradise and of the bliss in it prepared for those who strive in His path. A statement of the levels of Paradise and that they are ranks; every person takes his place in it according to his deeds. In the hadith is an indication that one who is not a striver may attain this rank, either by intention or by righteous deeds.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.jannah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3625:sharh",
+   "hadith": "3625",
+   "field": "sharh",
+   "ar": "في كل ليلة ساعة يُستجاب فيها الدعاء، فلا يصادفها عبد مسلم لا يدعو فيها بمحرم إلا استجاب الله دعاءه، وهي ثلث الليل الآخر، كما في النصوص الصحيحة الأخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3625",
+   "sentences": [
+    "A kowane dare akwai wata sa'a da ake amsa addu'a a cikinta, babu wani bawa Musulmi da zai dace da ita, ba ya addu'a a cikinta da abin da yake haramun, face Allah Ya amsa addu'arsa, kuma ita ce sulusin ƙarshe na dare, kamar yadda yake a cikin sauran nassoshi ingantattu."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "A kowane dare akwai wata sa'a da ake amsa addu'a a cikinta, babu wani bawa Musulmi da zai dace da ita, ba ya addu'a a cikinta da abin da yake haramun, face Allah Ya amsa addu'arsa, kuma ita ce sulusin ƙarshe na dare, kamar yadda yake a cikin sauran nassoshi ingantattu.",
+   "backSentences": [
+    "In every night is an hour in which supplication is answered; no Muslim servant meets it, not supplicating in it for anything forbidden, but Allah answers his supplication; and it is the last third of the night, as in the other authentic texts."
+   ],
+   "backTranslation": "In every night is an hour in which supplication is answered; no Muslim servant meets it, not supplicating in it for anything forbidden, but Allah answers his supplication; and it is the last third of the night, as in the other authentic texts.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3625:benefits",
+   "hadith": "3625",
+   "field": "benefits",
+   "ar": [
+    "الحث على القيام في الليل، أي ساعة من ساعاته.",
+    "إثبات ساعة الإجابة في كل ليلة، وذلك في الثلث الأخير منها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3625",
+   "sentences": [
+    "Kwaɗaitarwa a kan tsayuwar dare, a kowace sa'a daga cikin sa'o'insa.",
+    "Tabbatar da sa'ar amsawa a kowane dare, kuma hakan yana cikin sulusin ƙarshe nasa."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Kwaɗaitarwa a kan tsayuwar dare, a kowace sa'a daga cikin sa'o'insa.",
+    "Tabbatar da sa'ar amsawa a kowane dare, kuma hakan yana cikin sulusin ƙarshe nasa."
+   ],
+   "backSentences": [
+    "Urging to stand in prayer at night, at any of its hours.",
+    "Affirming the hour of answering in every night, and that is in its last third."
+   ],
+   "backTranslation": "Urging to stand in prayer at night, at any of its hours. Affirming the hour of answering in every night, and that is in its last third.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3633:sharh",
+   "hadith": "3633",
+   "field": "sharh",
+   "ar": "إن من أشدِّ الكذبِ على الله تعالى : أن يَنْسبَ الرجل نفسه إلى غير أبيه الحقيقي أو يَنْسِبَه أحدٌ إلى غير أبيه فيُقِرَّه على ذلك. فهذا من أشدِّ أنواع الكذب، وإن من أعظم الكذب وأشده عند الله تعالى كذلك أن يدعي المرء أنه رأى في المنام شيئًا ولم يره أصلًا، وإن من أعظم الكذب وأشده عند الله تعالى أيضًا أن ينسب للنبي صلى الله عليه وسلم قولًا أو فعلًا أو تقريرًا ولم يوجد منه صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3633",
+   "sentences": [
+    "Lalle daga cikin mafi tsananin ƙarya a kan Allah Maɗaukakin Sarki: mutum ya danganta kansa ga wanda ba mahaifinsa na haƙiƙa ba, ko wani ya danganta shi ga wanda ba mahaifinsa ba sai ya tabbatar masa da hakan.",
+    "Wannan yana daga cikin mafi tsananin nau'o'in ƙarya, kuma lalle daga cikin mafi girman ƙarya kuma mafi tsanani a wurin Allah Maɗaukakin Sarki haka nan, mutum ya yi da'awar cewa ya ga wani abu a mafarki alhali bai gan shi ba ko kaɗan, kuma lalle daga cikin mafi girman ƙarya kuma mafi tsanani a wurin Allah Maɗaukakin Sarki har ila yau, ya danganta wa Annabi tsira da amincin Allah su tabbata agare shi wata magana ko wani aiki ko wata amincewa alhali hakan bai samu daga gare shi tsira da amincin Allah su tabbata agare shi ba."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Lalle daga cikin mafi tsananin ƙarya a kan Allah Maɗaukakin Sarki: mutum ya danganta kansa ga wanda ba mahaifinsa na haƙiƙa ba, ko wani ya danganta shi ga wanda ba mahaifinsa ba sai ya tabbatar masa da hakan. Wannan yana daga cikin mafi tsananin nau'o'in ƙarya, kuma lalle daga cikin mafi girman ƙarya kuma mafi tsanani a wurin Allah Maɗaukakin Sarki haka nan, mutum ya yi da'awar cewa ya ga wani abu a mafarki alhali bai gan shi ba ko kaɗan, kuma lalle daga cikin mafi girman ƙarya kuma mafi tsanani a wurin Allah Maɗaukakin Sarki har ila yau, ya danganta wa Annabi tsira da amincin Allah su tabbata agare shi wata magana ko wani aiki ko wata amincewa alhali hakan bai samu daga gare shi tsira da amincin Allah su tabbata agare shi ba.",
+   "backSentences": [
+    "Among the gravest lies against Allah the Exalted: that a man attributes himself to other than his real father, or someone attributes him to other than his father and he confirms him in that.",
+    "This is among the gravest kinds of lying; and among the greatest and gravest lies with Allah the Exalted likewise is that a person claims he saw something in a dream when he did not see it at all; and among the greatest and gravest lies with Allah the Exalted also is that he attributes to the Prophet, peace and blessings of Allah be upon him, a saying, a deed or an approval that did not come from him, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "Among the gravest lies against Allah the Exalted: that a man attributes himself to other than his real father, or someone attributes him to other than his father and he confirms him in that. This is among the gravest kinds of lying; and among the greatest and gravest lies with Allah the Exalted likewise is that a person claims he saw something in a dream when he did not see it at all; and among the greatest and gravest lies with Allah the Exalted also is that he attributes to the Prophet, peace and blessings of Allah be upon him, a saying, a deed or an approval that did not come from him, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3633:benefits",
+   "hadith": "3633",
+   "field": "benefits",
+   "ar": [
+    "أن الانتساب إلى غير أبيه كبيرة؛لأن فيها تضييعًا للأنساب، وإدخال على الأسر ما ليس منه، ويترتب على ذلك محاذير شرعية كثيرة.",
+    "الكذب في الرؤيا كبيرة؛ لأنه كذِبٌ على الله -تعالى-.",
+    "الكذب على رسول الله -صلى الله عليه وسلم- كبيرة من كبائر الذنوب.",
+    "حرص الإسلام على تربية أتباعه على الصدق في كل الأحوال في النوم واليقظة، ومع الله -تعالى- ومع رسوله -صلى الله عليه وسلم- ومع النفس؛ فالصدق منجاة وطمأنينة وسكينة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3633",
+   "sentences": [
+    "Cewa danganta kai ga wanda ba mahaifinsa ba babban zunubi ne; domin a cikinsa akwai ɓata nasaba, da shigar da wanda ba nasu ba cikin iyalai, kuma hakan yana haifar da abubuwa masu yawa da shari'a ta hana.",
+    "Ƙarya a cikin mafarki babban zunubi ne;",
+    "domin ƙarya ce a kan Allah Maɗaukakin Sarki.",
+    "Ƙarya a kan Manzon Allah tsira da amincin Allah su tabbata agare shi babban zunubi ne daga cikin manyan zunubai.",
+    "Kwaɗayin Musulunci wajen tarbiyyar mabiyansa a kan gaskiya a kowane hali, a barci da farke, da kuma tare da Allah Maɗaukakin Sarki da Manzonsa tsira da amincin Allah su tabbata agare shi da kuma kai;",
+    "domin gaskiya tsira ce da natsuwa da kwanciyar hankali."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": [
+    "Cewa danganta kai ga wanda ba mahaifinsa ba babban zunubi ne; domin a cikinsa akwai ɓata nasaba, da shigar da wanda ba nasu ba cikin iyalai, kuma hakan yana haifar da abubuwa masu yawa da shari'a ta hana.",
+    "Ƙarya a cikin mafarki babban zunubi ne; domin ƙarya ce a kan Allah Maɗaukakin Sarki.",
+    "Ƙarya a kan Manzon Allah tsira da amincin Allah su tabbata agare shi babban zunubi ne daga cikin manyan zunubai.",
+    "Kwaɗayin Musulunci wajen tarbiyyar mabiyansa a kan gaskiya a kowane hali, a barci da farke, da kuma tare da Allah Maɗaukakin Sarki da Manzonsa tsira da amincin Allah su tabbata agare shi da kuma kai; domin gaskiya tsira ce da natsuwa da kwanciyar hankali."
+   ],
+   "backSentences": [
+    "That attributing oneself to other than one's father is a major sin, because in it is the loss of lineages and bringing into families one who is not of them, and many things forbidden by the law follow from it.",
+    "Lying about a dream is a major sin;",
+    "because it is a lie against Allah the Exalted.",
+    "Lying about the Messenger of Allah, peace and blessings of Allah be upon him, is a major sin among the major sins.",
+    "Islam's care to raise its followers on truthfulness in every state, in sleep and wakefulness, with Allah the Exalted, with His Messenger, peace and blessings of Allah be upon him, and with oneself;",
+    "for truthfulness is salvation, reassurance and tranquillity."
+   ],
+   "backTranslation": "That attributing oneself to other than one's father is a major sin, because in it is the loss of lineages and bringing into families one who is not of them, and many things forbidden by the law follow from it. Lying about a dream is a major sin; because it is a lie against Allah the Exalted. Lying about the Messenger of Allah, peace and blessings of Allah be upon him, is a major sin among the major sins. Islam's care to raise its followers on truthfulness in every state, in sleep and wakefulness, with Allah the Exalted, with His Messenger, peace and blessings of Allah be upon him, and with oneself; for truthfulness is salvation, reassurance and tranquillity.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3667:sharh",
+   "hadith": "3667",
+   "field": "sharh",
+   "ar": "معنى هذا الحديث: أن الله تعالى إذا أراد خيرًا بأمة من الأمم قبض نبيها، وبقيت أمته بعده فيكون فرطها في الجنة، ويكون هو الشفيع لهذه الأمة.\nوأصل الفرط: هو الذي يتقدم الواردين ليهيئ لهم ما يحتاجون إليه عند نزولهم في منازلهم ثم استعمل للشفيع فيمن خلفه.\nوفي الحديث الآخر: قال صلى الله عليه وسلم : \"أنا فرطكم على الحوض\". أي: سابقكم لأرتاد لكم الماء.\n\"وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر\" كما وقع لنوح -عليه الصلاة والسلام- مع قومه وغيره من الأنبياء.\nفهنا النبي صلى الله عليه وسلم كأنه يخبرهم عن رحمة رب العالمين بهذه الأمة، وهو رحمة مهداة إلى هذه الأمة -صلوات الله وسلامه عليه-، فالله عز وجل قال: (وما أرسلناك إلا رحمة للعالمين)، وقد وعَدَ الله هذه الأمة ألا يعذبهم وهو فيهم صلى الله عليه وسلم ، وزادهم من فضله وكرمه، فقال تعالى : (وما كان الله ليعذبهم وأنت فيهم وما كان الله معذبهم وهم يستغفرون).",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3667",
+   "sentences": [
+    "Ma'anar wannan hadisin: cewa Allah Maɗaukakin Sarki idan Ya nufi alheri ga wata al'umma daga cikin al'ummai, sai Ya karɓi ran Annabinta, al'ummarsa ta wanzu bayansa, sai ya zama mai gabatar musu a Aljanna, kuma shi ne mai ceto ga wannan al'umma.",
+    "Asalin kalmar farad kuwa: shi ne wanda yake gabatar da masu zuwa domin ya shirya musu abin da suke buƙata lokacin saukarsu a masaukansu, sannan aka yi amfani da shi ga mai ceto a kan waɗanda ya bari a bayansa.",
+    "A cikin wani hadisin kuma, ya ce tsira da amincin Allah su tabbata agare shi: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171).",
+    "Wato: wanda zai riga ku domin ya nemo muku ruwa.",
+    "«وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر», kamar yadda ya faru ga Nuhu, tsira da aminci su tabbata agare shi, tare da mutanensa, da waninsa daga cikin annabawa.",
+    "Anan Annabi tsira da amincin Allah su tabbata agare shi kamar yana ba su labari ne game da rahamar Ubangijin talikai ga wannan al'umma, kuma shi rahama ce da aka yi kyautarta ga wannan al'umma, tsira da amincin Allah su tabbata agare shi; Allah Mai girma da ɗaukaka Ya ce: \"Kuma ba Mu aike ka ba fãce dõmin wata rahama ga talikai.\" [21:107], kuma Allah Ya yi wa wannan al'umma alkawarin ba zai azabtar da su ba alhali shi yana cikinsu tsira da amincin Allah su tabbata agare shi, kuma Ya ƙara musu daga falalarsa da karamcinsa, sai Maɗaukakin Sarki Ya ce: \"Kuma Allah bai kasance Yanã yi musu azãba ba alhãli kuwa kai kanã cikinsu,[1] kuma Allah bai kasance Mai yi musu azãba ba alhãli kuwa sunã yin istigfãri.\" [8:33]."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": "Ma'anar wannan hadisin: cewa Allah Maɗaukakin Sarki idan Ya nufi alheri ga wata al'umma daga cikin al'ummai, sai Ya karɓi ran Annabinta, al'ummarsa ta wanzu bayansa, sai ya zama mai gabatar musu a Aljanna, kuma shi ne mai ceto ga wannan al'umma.\n\nAsalin kalmar farad kuwa: shi ne wanda yake gabatar da masu zuwa domin ya shirya musu abin da suke buƙata lokacin saukarsu a masaukansu, sannan aka yi amfani da shi ga mai ceto a kan waɗanda ya bari a bayansa.\n\nA cikin wani hadisin kuma, ya ce tsira da amincin Allah su tabbata agare shi: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171). Wato: wanda zai riga ku domin ya nemo muku ruwa.\n\n«وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر», kamar yadda ya faru ga Nuhu, tsira da aminci su tabbata agare shi, tare da mutanensa, da waninsa daga cikin annabawa.\n\nAnan Annabi tsira da amincin Allah su tabbata agare shi kamar yana ba su labari ne game da rahamar Ubangijin talikai ga wannan al'umma, kuma shi rahama ce da aka yi kyautarta ga wannan al'umma, tsira da amincin Allah su tabbata agare shi; Allah Mai girma da ɗaukaka Ya ce: \"Kuma ba Mu aike ka ba fãce dõmin wata rahama ga talikai.\" [21:107], kuma Allah Ya yi wa wannan al'umma alkawarin ba zai azabtar da su ba alhali shi yana cikinsu tsira da amincin Allah su tabbata agare shi, kuma Ya ƙara musu daga falalarsa da karamcinsa, sai Maɗaukakin Sarki Ya ce: \"Kuma Allah bai kasance Yanã yi musu azãba ba alhãli kuwa kai kanã cikinsu,[1] kuma Allah bai kasance Mai yi musu azãba ba alhãli kuwa sunã yin istigfãri.\" [8:33].",
+   "backSentences": [
+    "The meaning of this hadith: that Allah the Exalted, when He wills good for a nation among the nations, takes its prophet, and his nation remains after him, so he is its forerunner in Paradise, and he is the intercessor for this nation.",
+    "The origin of farat: he is the one who goes ahead of those arriving to prepare for them what they need when they stop at their halting places; then it was used for the intercessor for those he left behind.",
+    "And in the other hadith he said, peace and blessings of Allah be upon him: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171).",
+    "That is: your forerunner, to seek out water for you.",
+    "«وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر», as happened to Nuh, blessings and peace be upon him, with his people, and to others of the prophets.",
+    "Here the Prophet, peace and blessings of Allah be upon him, is as if telling them of the mercy of the Lord of the worlds to this nation, and he is a mercy gifted to this nation, the blessings and peace of Allah be upon him; Allah, Mighty and Majestic, said: \"And We have not sent you except as a mercy to the worlds\" [21:107]; and Allah promised this nation not to punish them while he is among them, peace and blessings of Allah be upon him, and gave them more of His bounty and generosity, so the Exalted said: \"And Allah would not punish them while you are among them, and Allah would not punish them while they seek forgiveness\" [8:33]."
+   ],
+   "backTranslation": "The meaning of this hadith: that Allah the Exalted, when He wills good for a nation among the nations, takes its prophet, and his nation remains after him, so he is its forerunner in Paradise, and he is the intercessor for this nation. The origin of farat: he is the one who goes ahead of those arriving to prepare for them what they need when they stop at their halting places; then it was used for the intercessor for those he left behind. And in the other hadith he said, peace and blessings of Allah be upon him: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171). That is: your forerunner, to seek out water for you. «وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر», as happened to Nuh, blessings and peace be upon him, with his people, and to others of the prophets. Here the Prophet, peace and blessings of Allah be upon him, is as if telling them of the mercy of the Lord of the worlds to this nation, and he is a mercy gifted to this nation, the blessings and peace of Allah be upon him; Allah, Mighty and Majestic, said: \"And We have not sent you except as a mercy to the worlds\" [21:107]; and Allah promised this nation not to punish them while he is among them, peace and blessings of Allah be upon him, and gave them more of His bounty and generosity, so the Exalted said: \"And Allah would not punish them while you are among them, and Allah would not punish them while they seek forgiveness\" [8:33].",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.jannah",
+    "s.nabi",
+    "s.saw",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "وما أرسلناك إلا رحمة للعالمين",
+     "sura": 21,
+     "aya": 107,
+     "whole": true,
+     "sourceKey": "hausa_gummi",
+     "text": "Kuma ba Mu aike ka ba fãce dõmin wata rahama ga talikai."
+    },
+    {
+     "ar": "وما كان الله ليعذبهم وأنت فيهم وما كان الله معذبهم وهم يستغفرون",
+     "sura": 8,
+     "aya": 33,
+     "whole": true,
+     "sourceKey": "hausa_gummi",
+     "text": "Kuma Allah bai kasance Yanã yi musu azãba ba alhãli kuwa kai kanã cikinsu,[1] kuma Allah bai kasance Mai yi musu azãba ba alhãli kuwa sunã yin istigfãri."
+    }
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "source": "HadeethEnc",
+     "hadith": "65171",
+     "ar": "أنا فرطكم على الحوض",
+     "url": "https://hadeethenc.com/ar/browse/hadith/65171"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet Nuh), rendered by the blessing formula, not «salla»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3667:benefits",
+   "hadith": "3667",
+   "field": "benefits",
+   "ar": [
+    "رحمة الله بهذه الأمة المحمدية زادها الله شرفًا؛ فإنها أمة مرحومة، حيث قبض نبيها قبلها.",
+    "اهتمام الأنبياء بأقوامهم وحرصهم على رعايتهم وإصلاح شؤونهم.",
+    "تعذيب الكفار وإهلاكهم فيه إقرار عين الأنبياء وأتباعهم.",
+    "فيه تطييب لقلب الرسول -صلى الله عليه  وسلم- الذي دعا قومه إلى الخير، فقابلوه بالكفر.",
+    "هلاك من كذب رسل الله ولم يتبع ما جاءوا به من الحق.",
+    "نصرة الله تعالى للمظلوم ولو بعد حين، (حتى إذا استيأس الرسل وظنوا أنهم قد كذبوا جاءهم نصرنا) الآية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3667",
+   "sentences": [
+    "Rahamar Allah ga wannan al'umma ta Muhammadu, Allah Ya ƙara mata daraja;",
+    "domin ita al'umma ce da aka yi wa rahama, inda aka karɓi ran Annabinta kafin ita.",
+    "Kulawar annabawa da mutanensu da kwaɗayinsu wajen kula da su da gyara al'amuransu.",
+    "Azabtar da kafirai da halaka su akwai sanyaya idanun annabawa da mabiyansu a cikinsa.",
+    "A cikinsa akwai faranta zuciyar Manzo tsira da amincin Allah su tabbata agare shi, wanda ya kira mutanensa zuwa ga alheri, sai suka tarbe shi da kafirci.",
+    "Halakar wanda ya ƙaryata manzannin Allah bai bi abin da suka zo da shi na gaskiya ba.",
+    "Taimakon Allah Maɗaukakin Sarki ga wanda aka zalunta ko da bayan wani lokaci ne: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110], har zuwa ƙarshen ayar."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Rahamar Allah ga wannan al'umma ta Muhammadu, Allah Ya ƙara mata daraja; domin ita al'umma ce da aka yi wa rahama, inda aka karɓi ran Annabinta kafin ita.",
+    "Kulawar annabawa da mutanensu da kwaɗayinsu wajen kula da su da gyara al'amuransu.",
+    "Azabtar da kafirai da halaka su akwai sanyaya idanun annabawa da mabiyansu a cikinsa.",
+    "A cikinsa akwai faranta zuciyar Manzo tsira da amincin Allah su tabbata agare shi, wanda ya kira mutanensa zuwa ga alheri, sai suka tarbe shi da kafirci.",
+    "Halakar wanda ya ƙaryata manzannin Allah bai bi abin da suka zo da shi na gaskiya ba.",
+    "Taimakon Allah Maɗaukakin Sarki ga wanda aka zalunta ko da bayan wani lokaci ne: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110], har zuwa ƙarshen ayar."
+   ],
+   "backSentences": [
+    "Allah's mercy to this nation of Muhammad, may Allah increase it in honour;",
+    "for it is a nation shown mercy, in that its prophet was taken before it.",
+    "The prophets' concern for their peoples and their eagerness to look after them and set their affairs right.",
+    "In the punishment and destruction of the disbelievers is the comfort of the eyes of the prophets and their followers.",
+    "In it is comforting the heart of the Messenger, peace and blessings of Allah be upon him, who called his people to good and they met him with disbelief.",
+    "The destruction of whoever denied the messengers of Allah and did not follow the truth they brought.",
+    "Allah the Exalted's help for the wronged even after a while: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110], to the end of the ayah."
+   ],
+   "backTranslation": "Allah's mercy to this nation of Muhammad, may Allah increase it in honour; for it is a nation shown mercy, in that its prophet was taken before it. The prophets' concern for their peoples and their eagerness to look after them and set their affairs right. In the punishment and destruction of the disbelievers is the comfort of the eyes of the prophets and their followers. In it is comforting the heart of the Messenger, peace and blessings of Allah be upon him, who called his people to good and they met him with disbelief. The destruction of whoever denied the messengers of Allah and did not follow the truth they brought. Allah the Exalted's help for the wronged even after a while: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110], to the end of the ayah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.rasul",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "حتى إذا استيأس الرسل وظنوا أنهم قد كذبوا جاءهم نصرنا",
+     "sura": 12,
+     "aya": 110,
+     "whole": false,
+     "translit": "ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3688:benefits",
+   "hadith": "3688",
+   "field": "benefits",
+   "ar": [
+    "جواز غِيْبَة أهل الفساد وأهل الرِّيب؛ تحذيرًا من الاغترار بظواهرهم.",
+    "قول النبي -صلى الله عليه وسلم- في أمته بالأمور التي يسميهم بها، ويضيفها إليهم من الأمور المكروهة، ليست من الغيبة.",
+    "من عَلم فُشْحًا في غيره ورأى أن ثالثا سيَغْتَر بهذا الفاحش، فعليه أن ينصحه ويعظه، ويحذره منه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3688",
+   "sentences": [
+    "Halaccin ambaton mutanen ɓarna da masu kawo shakku a bayan idonsu;",
+    "domin gargaɗi daga ruɗuwa da zahirinsu.",
+    "Faɗin Annabi tsira da amincin Allah su tabbata agare shi game da mutanen al'ummarsa, da abubuwan da yake kiransu da su, yake kuma danganta su gare su na abubuwa abin ƙi, ba gulma ba ne.",
+    "Wanda ya san wata alfasha a cikin wani, kuma ya ga cewa wani na uku zai ruɗu da wannan mai alfashar, to wajibi ne a kansa ya yi masa nasiha, ya yi masa wa'azi, kuma ya gargaɗe shi daga gare shi."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "Halaccin ambaton mutanen ɓarna da masu kawo shakku a bayan idonsu; domin gargaɗi daga ruɗuwa da zahirinsu.",
+    "Faɗin Annabi tsira da amincin Allah su tabbata agare shi game da mutanen al'ummarsa, da abubuwan da yake kiransu da su, yake kuma danganta su gare su na abubuwa abin ƙi, ba gulma ba ne.",
+    "Wanda ya san wata alfasha a cikin wani, kuma ya ga cewa wani na uku zai ruɗu da wannan mai alfashar, to wajibi ne a kansa ya yi masa nasiha, ya yi masa wa'azi, kuma ya gargaɗe shi daga gare shi."
+   ],
+   "backSentences": [
+    "The permissibility of mentioning the people of corruption and doubt in their absence;",
+    "as a warning against being deceived by their outward appearance.",
+    "The Prophet's saying, peace and blessings of Allah be upon him, about members of his ummah, the disliked things he names them by and attributes to them, is not backbiting.",
+    "Whoever knows of obscenity in another and sees that a third will be deceived by this obscene person must advise him, admonish him and warn him against him."
+   ],
+   "backTranslation": "The permissibility of mentioning the people of corruption and doubt in their absence; as a warning against being deceived by their outward appearance. The Prophet's saying, peace and blessings of Allah be upon him, about members of his ummah, the disliked things he names them by and attributes to them, is not backbiting. Whoever knows of obscenity in another and sees that a third will be deceived by this obscene person must advise him, admonish him and warn him against him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3698:sharh",
+   "hadith": "3698",
+   "field": "sharh",
+   "ar": "معنى هذا الحديث: أن عبد الرحمن بن عوف رضي الله عنه كان في يوم من الأيام صائمًا، ولما حان وقت الإفطار جيء له بالطعام، والصائم يشتهي الطعام عادة، ولكنه رضي الله عنه تذكر ما كان عليه الصحابة الأولون، وهو رضي الله عنه من الصحابة الأولين من المهاجرين رضي الله عنهم، لكنه قال احتقارًا لنفسه قال: إن مصعب بن عمير رضي الله عنه كان خيرا ًمني تواضعاً وهضما لنفسه، أو من حيثية اختيار الفقر والصبر، وإلا فقد صرح العلماء بأن العشرة المبشرة أفضل من بقية الصحابة.\nومصعب رضي الله عنه كان قبل الإسلام عند والديه بمكة وكان والداه أغنياء، وأمه وأبوه يلبسانه من خير اللباس: لباس الشباب والفتيان، وقد دللاه دلالاً عظيماً، فلما أسلم هجراه وأبعداه، وهاجر مع النبي صلى الله عليه وسلم، فكان مع المهاجرين، وكان عليه ثوب مرقع بعدما كان في مكة عند أبويه يلبس أحسن الثياب، لكنه ترك ذلك كله مهاجراً إلى الله ورسوله.\nوأعطاه النبي صلى الله عليه وسلم الراية يوم أحد، فاستشهد رضي الله عنه، وكان معه بردة- أي ثوب- إذا غطوا به رأسه بدت رجلاه- وذلك لقصر الثوب- وإن غطوا رجليه بدا رأسه، فأمر النبي صلى الله عليه وسلم أن يستر به رأسه وأن تستر رجلاه بالإذخر؛ نبات معروف.\nفكان عبد الرحمن بن عوف يذكر حال هذا الرجل، ثم يقول: إنهم قد مضوا وسلموا مما فتح الله به من الدنيا على من بعدهم من المغانم الكثيرة، كما قال تعالى: ( ومغانم كثيرة يأخذونها ).\nثم قال عبد الرحمن بن عوف رضي الله عنه: \"قد خشينا أن تكون حسناتنا عجلت لنا\" أي: خفنا أن ندخل في زمرة من قيل فيه: (من كان يريد العاجلة عجلنا له فيها ما نشاء لمن نريد ثم جعلنا له جهنم يصلاها مذمومًا مدحورًا) أو قوله تعالى: (أذهبتم طيباتكم في حياتكم الدنيا واستمتعتم بها). كما جاء عن عمر رضي الله عنه، وهذا لما كان الخوف غالباً عليهم فخشي رضي الله عنه أن تكون حسناتهم قد عجلت لهم في هذه الدنيا، فبكى خوفاً وخشية أن لا يلحق بمن تقدمه من الصالحين، ثم ترك الطعام رضي الله عنه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3698",
+   "sentences": [
+    "Ma'anar wannan hadisin: cewa Abdurrahman ɗan Auf, Allah Ya yarda da shi, ya kasance yana azumi a wata rana, da lokacin buɗe baki ya yi sai aka kawo masa abinci, mai azumi kuwa yakan yi sha'awar abinci a al'adance, amma shi, Allah Ya yarda da shi, ya tuna da halin da Sahabbai na farko suka kasance a kai, shi kuma, Allah Ya yarda da shi, yana daga cikin Sahabbai na farko daga Muhajirai, Allah ya yarda da su; sai dai ya faɗa domin ƙasƙantar da kansa: Lalle Mus'ab ɗan Umairu, Allah Ya yarda da shi, «كان خيرا ًمني», domin tawali'u da ƙasƙantar da kai, ko kuma ta fuskar zaɓin talauci da haƙuri, in ba haka ba malamai sun bayyana cewa mutum goma da aka yi wa bushara sun fi sauran Sahabbai falala.",
+    "Mus'ab kuma, Allah Ya yarda da shi, kafin Musulunci yana tare da iyayensa a Makka, iyayensa kuwa mawadata ne, mahaifiyarsa da mahaifinsa suna sanya masa mafi kyawun tufafi: tufafin samari da matasa, kuma sun shagwaɓa shi ƙwarai; da ya musulunta sai suka ƙaurace masa suka nesanta shi, sai ya yi hijira tare da Annabi tsira da amincin Allah su tabbata agare shi, ya kasance tare da Muhajirai, yana sanye da tufa mai faci bayan da yake sanya mafi kyawun tufafi a Makka a wurin iyayensa, amma ya bar duk wannan yana mai hijira zuwa ga Allah da Manzonsa.",
+    "Annabi tsira da amincin Allah su tabbata agare shi ya ba shi tuta a ranar Uhudu, sai ya yi shahada, Allah Ya yarda da shi, yana da wata burda, wato tufa, idan suka rufe kansa da ita «بدت رجلاه», saboda gajartar tufar, idan kuma suka rufe ƙafafunsa «بدا رأسه», sai Annabi tsira da amincin Allah su tabbata agare shi ya yi umarni a rufe kansa da ita, a rufe ƙafafunsa da izkhir;",
+    "wata shuka ce sananniya.",
+    "Abdurrahman ɗan Auf ya kasance yana ambaton halin wannan mutumin, sannan ya ce: Lalle su sun shuɗe kuma sun tsira daga abin da Allah Ya buɗe na duniya ga waɗanda suka zo bayansu na ganimomi masu yawa, kamar yadda Maɗaukakin Sarki Ya ce: (wa maghānima kathīratan yaʾkhudhūnahā) [48:19].",
+    "Sannan Abdurrahman ɗan Auf, Allah Ya yarda da shi, ya ce: «قد خشينا أن تكون حسناتنا عجلت لنا», wato: mun ji tsoron mu shiga cikin rukunin waɗanda aka ce game da su: \"Wanda ya kasance yanã nufin mai gaggãwa, sai Mu gaggauta masa a cikinta, abin da Muke so ga wanda Muke nufi, sa'an nan kuma Mu sanya masa Jahannama, ya ƙõnu da ita, yanã abin zargi kuma abin tunkuɗewa.\" [17:18], ko kuma faɗin Maɗaukakin Sarki: (adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā) [46:20].",
+    "Kamar yadda ya zo daga Umar, Allah Ya yarda da shi; wannan kuwa saboda tsoro ya rinjaye su ne, sai ya ji tsoro, Allah Ya yarda da shi, cewa ayyukansu nagari an gaggauta musu su a wannan duniya, sai ya yi kuka saboda tsoro da fargabar kada ya riski salihan da suka gabace shi, sannan ya bar abincin, Allah Ya yarda da shi."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": "Ma'anar wannan hadisin: cewa Abdurrahman ɗan Auf, Allah Ya yarda da shi, ya kasance yana azumi a wata rana, da lokacin buɗe baki ya yi sai aka kawo masa abinci, mai azumi kuwa yakan yi sha'awar abinci a al'adance, amma shi, Allah Ya yarda da shi, ya tuna da halin da Sahabbai na farko suka kasance a kai, shi kuma, Allah Ya yarda da shi, yana daga cikin Sahabbai na farko daga Muhajirai, Allah ya yarda da su; sai dai ya faɗa domin ƙasƙantar da kansa: Lalle Mus'ab ɗan Umairu, Allah Ya yarda da shi, «كان خيرا ًمني», domin tawali'u da ƙasƙantar da kai, ko kuma ta fuskar zaɓin talauci da haƙuri, in ba haka ba malamai sun bayyana cewa mutum goma da aka yi wa bushara sun fi sauran Sahabbai falala.\n\nMus'ab kuma, Allah Ya yarda da shi, kafin Musulunci yana tare da iyayensa a Makka, iyayensa kuwa mawadata ne, mahaifiyarsa da mahaifinsa suna sanya masa mafi kyawun tufafi: tufafin samari da matasa, kuma sun shagwaɓa shi ƙwarai; da ya musulunta sai suka ƙaurace masa suka nesanta shi, sai ya yi hijira tare da Annabi tsira da amincin Allah su tabbata agare shi, ya kasance tare da Muhajirai, yana sanye da tufa mai faci bayan da yake sanya mafi kyawun tufafi a Makka a wurin iyayensa, amma ya bar duk wannan yana mai hijira zuwa ga Allah da Manzonsa.\n\nAnnabi tsira da amincin Allah su tabbata agare shi ya ba shi tuta a ranar Uhudu, sai ya yi shahada, Allah Ya yarda da shi, yana da wata burda, wato tufa, idan suka rufe kansa da ita «بدت رجلاه», saboda gajartar tufar, idan kuma suka rufe ƙafafunsa «بدا رأسه», sai Annabi tsira da amincin Allah su tabbata agare shi ya yi umarni a rufe kansa da ita, a rufe ƙafafunsa da izkhir; wata shuka ce sananniya.\n\nAbdurrahman ɗan Auf ya kasance yana ambaton halin wannan mutumin, sannan ya ce: Lalle su sun shuɗe kuma sun tsira daga abin da Allah Ya buɗe na duniya ga waɗanda suka zo bayansu na ganimomi masu yawa, kamar yadda Maɗaukakin Sarki Ya ce: (wa maghānima kathīratan yaʾkhudhūnahā) [48:19].\n\nSannan Abdurrahman ɗan Auf, Allah Ya yarda da shi, ya ce: «قد خشينا أن تكون حسناتنا عجلت لنا», wato: mun ji tsoron mu shiga cikin rukunin waɗanda aka ce game da su: \"Wanda ya kasance yanã nufin mai gaggãwa, sai Mu gaggauta masa a cikinta, abin da Muke so ga wanda Muke nufi, sa'an nan kuma Mu sanya masa Jahannama, ya ƙõnu da ita, yanã abin zargi kuma abin tunkuɗewa.\" [17:18], ko kuma faɗin Maɗaukakin Sarki: (adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā) [46:20]. Kamar yadda ya zo daga Umar, Allah Ya yarda da shi; wannan kuwa saboda tsoro ya rinjaye su ne, sai ya ji tsoro, Allah Ya yarda da shi, cewa ayyukansu nagari an gaggauta musu su a wannan duniya, sai ya yi kuka saboda tsoro da fargabar kada ya riski salihan da suka gabace shi, sannan ya bar abincin, Allah Ya yarda da shi.",
+   "backSentences": [
+    "The meaning of this hadith: that Abd al-Rahman ibn Awf, may Allah be pleased with him, was fasting one day, and when the time of breaking the fast came, food was brought to him, and the fasting person usually desires food; but he, may Allah be pleased with him, remembered what the first Companions were upon, and he, may Allah be pleased with him, is among the first Companions of the Emigrants, may Allah be pleased with them; but he said, belittling himself: Mus'ab ibn Umayr, may Allah be pleased with him, «كان خيرا ًمني», out of humility and self-effacement, or in respect of choosing poverty and patience; otherwise the scholars have stated that the ten given glad tidings are better than the rest of the Companions.",
+    "And Mus'ab, may Allah be pleased with him, before Islam was with his parents in Makkah, and his parents were rich; his mother and father dressed him in the best clothing, the clothing of youths and young men, and they pampered him greatly; when he became Muslim they deserted him and sent him away, and he emigrated with the Prophet, peace and blessings of Allah be upon him, and was with the Emigrants, and he wore a patched garment after he had worn the best clothes with his parents in Makkah; but he left all that, emigrating to Allah and His Messenger.",
+    "And the Prophet, peace and blessings of Allah be upon him, gave him the banner on the day of Uhud, and he was martyred, may Allah be pleased with him, and he had a burdah, i.e. a garment: if they covered his head with it «بدت رجلاه», because of the shortness of the garment, and if they covered his feet «بدا رأسه»; so the Prophet, peace and blessings of Allah be upon him, ordered that his head be covered with it and his feet be covered with idhkhir;",
+    "a known plant.",
+    "So Abd al-Rahman ibn Awf would mention the state of this man, then say: they have passed on and were safe from what Allah opened of this world to those after them of the many spoils, as the Exalted said: (wa maghānima kathīratan yaʾkhudhūnahā) [48:19].",
+    "Then Abd al-Rahman ibn Awf, may Allah be pleased with him, said: «قد خشينا أن تكون حسناتنا عجلت لنا», i.e. we feared to enter the group of those about whom it was said: \"Whoever desires the immediate, We hasten for him in it what We will, for whom We intend; then We have made for him Hell, which he will burn in, censured and rejected\" [17:18], or the saying of the Exalted: (adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā) [46:20].",
+    "As came from Umar, may Allah be pleased with him; and this was because fear prevailed over them, so he, may Allah be pleased with him, feared that their good deeds had been hastened for them in this world, so he wept out of fear and dread that he would not join the righteous who went before him; then he left the food, may Allah be pleased with him."
+   ],
+   "backTranslation": "The meaning of this hadith: that Abd al-Rahman ibn Awf, may Allah be pleased with him, was fasting one day, and when the time of breaking the fast came, food was brought to him, and the fasting person usually desires food; but he, may Allah be pleased with him, remembered what the first Companions were upon, and he, may Allah be pleased with him, is among the first Companions of the Emigrants, may Allah be pleased with them; but he said, belittling himself: Mus'ab ibn Umayr, may Allah be pleased with him, «كان خيرا ًمني», out of humility and self-effacement, or in respect of choosing poverty and patience; otherwise the scholars have stated that the ten given glad tidings are better than the rest of the Companions. And Mus'ab, may Allah be pleased with him, before Islam was with his parents in Makkah, and his parents were rich; his mother and father dressed him in the best clothing, the clothing of youths and young men, and they pampered him greatly; when he became Muslim they deserted him and sent him away, and he emigrated with the Prophet, peace and blessings of Allah be upon him, and was with the Emigrants, and he wore a patched garment after he had worn the best clothes with his parents in Makkah; but he left all that, emigrating to Allah and His Messenger. And the Prophet, peace and blessings of Allah be upon him, gave him the banner on the day of Uhud, and he was martyred, may Allah be pleased with him, and he had a burdah, i.e. a garment: if they covered his head with it «بدت رجلاه», because of the shortness of the garment, and if they covered his feet «بدا رأسه»; so the Prophet, peace and blessings of Allah be upon him, ordered that his head be covered with it and his feet be covered with idhkhir; a known plant. So Abd al-Rahman ibn Awf would mention the state of this man, then say: they have passed on and were safe from what Allah opened of this world to those after them of the many spoils, as the Exalted said: (wa maghānima kathīratan yaʾkhudhūnahā) [48:19]. Then Abd al-Rahman ibn Awf, may Allah be pleased with him, said: «قد خشينا أن تكون حسناتنا عجلت لنا», i.e. we feared to enter the group of those about whom it was said: \"Whoever desires the immediate, We hasten for him in it what We will, for whom We intend; then We have made for him Hell, which he will burn in, censured and rejected\" [17:18], or the saying of the Exalted: (adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā) [46:20]. As came from Umar, may Allah be pleased with him; and this was because fear prevailed over them, so he, may Allah be pleased with him, feared that their good deeds had been hastened for them in this world, so he wept out of fear and dread that he would not join the righteous who went before him; then he left the food, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.islam",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "كان خيرا ًمني",
+    "بدت رجلاه",
+    "بدا رأسه",
+    "قد خشينا أن تكون حسناتنا عجلت لنا"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "ومغانم كثيرة يأخذونها",
+     "sura": 48,
+     "aya": 19,
+     "whole": false,
+     "translit": "wa maghānima kathīratan yaʾkhudhūnahā"
+    },
+    {
+     "ar": "أذهبتم طيباتكم في حياتكم الدنيا واستمتعتم بها",
+     "sura": 46,
+     "aya": 20,
+     "whole": false,
+     "translit": "adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā"
+    },
+    {
+     "ar": "من كان يريد العاجلة عجلنا له فيها ما نشاء لمن نريد ثم جعلنا له جهنم يصلاها مذمومًا مدحورًا",
+     "sura": 17,
+     "aya": 18,
+     "whole": true,
+     "sourceKey": "hausa_gummi",
+     "text": "Wanda ya kasance yanã nufin mai gaggãwa, sai Mu gaggauta masa a cikinta, abin da Muke so ga wanda Muke nufi, sa'an nan kuma Mu sanya masa Jahannama, ya ƙõnu da ita, yanã abin zargi kuma abin tunkuɗewa."
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "كان خيرا ًمني",
+     "why": "speech"
+    },
+    {
+     "ar": "بدت رجلاه",
+     "why": "sentence"
+    },
+    {
+     "ar": "بدا رأسه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3698:benefits",
+   "hadith": "3698",
+   "field": "benefits",
+   "ar": [
+    "تواضع الصحابة -رضي الله عنهم- وكمال فضلهم حيث كان أحدهم يرى نفسه آخر الناس، وإلا فعبد الرحمن بن عوف من المشرين بالجنة، وهو أفضل من مصعب لا سيما أن غناه كان وسيلة لنفع المسلمين -رضي الله عنهم أجمعين-.",
+    "الحث على التقلل من الدنيا وزينتها والحذر من التوسع في الدنيا من الاشتغال بها والتقصير عن الواجبات بسببها، وعدم شكر المنعم عليها بترك أداء ما وجب فيها من حقوق.",
+    "استحباب تذكر سِيَر الصالحين والزهاد ليقلل الإنسان من تمسكه بالدنيا.",
+    "بيان فضل السابقين الأولين كمصعب بن عمير وحمزة بن عبد المطلب وغيرهما ممن قتل في سبيل الله في أول الأمر.",
+    "ينبغي على المرء أن يذكر أصحابه وإخوانه بجميل فعالهم وحسن مناقبهم وأن يستغفر لهم وأن يتجنب ذكر ما يسوؤهم أو يتنقصهم.",
+    "شدة خوف الصحابة -رضي الله عنهم-، فهذا عبد الرحمن بن عوف وهو أحد المبشرين بالجنة كان صائما، وها هو يتذكر إخوانه من السابقين، وهو يخشى على نفسه ألا يتقبل منه، وأن تكون حسناته قد عجلت له في الدنيا.",
+    "ينبغي على المرء أن ينظر في الطاعة إلى من فوقه، وفي أمور الدنيا بمن دونه ليبقى حريصا على الاستكثار من الطاعة شاكرا لأنعم الله وجزيل فضله.",
+    "فيه ما كان عليه بعض الصحابة -رضي الله عنهم- من الفقر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3698",
+   "sentences": [
+    "Tawali'un Sahabbai, Allah ya yarda da su, da cikar falalarsu, inda ɗayansu yake ganin kansa a matsayin na ƙarshen mutane, in ba haka ba Abdurrahman ɗan Auf yana daga cikin waɗanda aka yi wa bushara da Aljanna, kuma ya fi Mus'ab falala, musamman ma dukiyarsa ta kasance hanyar amfanar Musulmai, Allah ya yarda da su baki ɗaya.",
+    "Kwaɗaitarwa a kan rage riƙon duniya da kayan adonta, da gargaɗi daga faɗaɗawa a duniya, da shagaltuwa da ita da gazawa a kan wajibai saboda ita, da rashin gode wa Mai ni'ima a kanta ta hanyar barin ba da haƙƙoƙin da suka wajaba a cikinta.",
+    "Abin so ne a tuna da tarihin salihai da masu zuhudu, domin mutum ya rage riƙonsa ga duniya.",
+    "Bayanin falalar magabata na farko kamar Mus'ab ɗan Umairu da Hamza ɗan Abdulmuɗɗalib da waninsu daga cikin waɗanda aka kashe a tafarkin Allah a farkon al'amari.",
+    "Ya kamata mutum ya ambaci abokansa da 'yan'uwansa da kyawawan ayyukansu da kyawawan halayensu, ya nema musu gafara, kuma ya nisanci ambaton abin da zai ɓata musu rai ko ya rage darajarsu.",
+    "Tsananin tsoron Sahabbai, Allah ya yarda da su: ga Abdurrahman ɗan Auf, ɗaya daga cikin waɗanda aka yi wa bushara da Aljanna, yana azumi, ga shi yana tuna 'yan'uwansa daga cikin magabata, yana jin tsoro a kan kansa kada a karɓa daga gare shi, kuma kada ayyukansa nagari sun kasance an gaggauta masa su a duniya.",
+    "Ya kamata mutum ya duba wanda yake sama da shi a cikin biyayya, kuma a al'amuran duniya ya duba wanda yake ƙasa da shi, domin ya ci gaba da kwaɗayin yawaita biyayya, yana mai gode wa ni'imomin Allah da yalwar falalarSa.",
+    "A cikinsa akwai talaucin da wasu daga cikin Sahabbai, Allah ya yarda da su, suka kasance a ciki."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Tawali'un Sahabbai, Allah ya yarda da su, da cikar falalarsu, inda ɗayansu yake ganin kansa a matsayin na ƙarshen mutane, in ba haka ba Abdurrahman ɗan Auf yana daga cikin waɗanda aka yi wa bushara da Aljanna, kuma ya fi Mus'ab falala, musamman ma dukiyarsa ta kasance hanyar amfanar Musulmai, Allah ya yarda da su baki ɗaya.",
+    "Kwaɗaitarwa a kan rage riƙon duniya da kayan adonta, da gargaɗi daga faɗaɗawa a duniya, da shagaltuwa da ita da gazawa a kan wajibai saboda ita, da rashin gode wa Mai ni'ima a kanta ta hanyar barin ba da haƙƙoƙin da suka wajaba a cikinta.",
+    "Abin so ne a tuna da tarihin salihai da masu zuhudu, domin mutum ya rage riƙonsa ga duniya.",
+    "Bayanin falalar magabata na farko kamar Mus'ab ɗan Umairu da Hamza ɗan Abdulmuɗɗalib da waninsu daga cikin waɗanda aka kashe a tafarkin Allah a farkon al'amari.",
+    "Ya kamata mutum ya ambaci abokansa da 'yan'uwansa da kyawawan ayyukansu da kyawawan halayensu, ya nema musu gafara, kuma ya nisanci ambaton abin da zai ɓata musu rai ko ya rage darajarsu.",
+    "Tsananin tsoron Sahabbai, Allah ya yarda da su: ga Abdurrahman ɗan Auf, ɗaya daga cikin waɗanda aka yi wa bushara da Aljanna, yana azumi, ga shi yana tuna 'yan'uwansa daga cikin magabata, yana jin tsoro a kan kansa kada a karɓa daga gare shi, kuma kada ayyukansa nagari sun kasance an gaggauta masa su a duniya.",
+    "Ya kamata mutum ya duba wanda yake sama da shi a cikin biyayya, kuma a al'amuran duniya ya duba wanda yake ƙasa da shi, domin ya ci gaba da kwaɗayin yawaita biyayya, yana mai gode wa ni'imomin Allah da yalwar falalarSa.",
+    "A cikinsa akwai talaucin da wasu daga cikin Sahabbai, Allah ya yarda da su, suka kasance a ciki."
+   ],
+   "backSentences": [
+    "The humility of the Companions, may Allah be pleased with them, and the perfection of their merit, in that one of them would see himself as the last of people; otherwise Abd al-Rahman ibn Awf is among those given the glad tidings of Paradise, and he is better than Mus'ab, especially as his wealth was a means of benefit to the Muslims, may Allah be pleased with them all.",
+    "Urging to take little of this world and its adornment, and caution against expanding in this world, being occupied with it and falling short in duties because of it, and not thanking the Giver for it by leaving the rights due in it.",
+    "The recommendation of remembering the lives of the righteous and the ascetics, so that a person lessens his attachment to this world.",
+    "A statement of the merit of the first forerunners such as Mus'ab ibn Umayr, Hamzah ibn Abd al-Muttalib and others who were killed in the path of Allah at the beginning of the matter.",
+    "A person should remind his companions and brothers of their fine deeds and good virtues, seek forgiveness for them, and avoid mentioning what harms them or belittles them.",
+    "The intensity of the Companions' fear, may Allah be pleased with them: here is Abd al-Rahman ibn Awf, one of those given the glad tidings of Paradise, fasting, remembering his brothers among the forerunners, and fearing for himself that it would not be accepted from him, and that his good deeds had been hastened for him in this world.",
+    "A person should look, in obedience, at those above him, and in worldly matters at those below him, so that he remains eager to increase in obedience, grateful for the blessings of Allah and His abundant bounty.",
+    "In it is the poverty some of the Companions, may Allah be pleased with them, were in."
+   ],
+   "backTranslation": "The humility of the Companions, may Allah be pleased with them, and the perfection of their merit, in that one of them would see himself as the last of people; otherwise Abd al-Rahman ibn Awf is among those given the glad tidings of Paradise, and he is better than Mus'ab, especially as his wealth was a means of benefit to the Muslims, may Allah be pleased with them all. Urging to take little of this world and its adornment, and caution against expanding in this world, being occupied with it and falling short in duties because of it, and not thanking the Giver for it by leaving the rights due in it. The recommendation of remembering the lives of the righteous and the ascetics, so that a person lessens his attachment to this world. A statement of the merit of the first forerunners such as Mus'ab ibn Umayr, Hamzah ibn Abd al-Muttalib and others who were killed in the path of Allah at the beginning of the matter. A person should remind his companions and brothers of their fine deeds and good virtues, seek forgiveness for them, and avoid mentioning what harms them or belittles them. The intensity of the Companions' fear, may Allah be pleased with them: here is Abd al-Rahman ibn Awf, one of those given the glad tidings of Paradise, fasting, remembering his brothers among the forerunners, and fearing for himself that it would not be accepted from him, and that his good deeds had been hastened for him in this world. A person should look, in obedience, at those above him, and in worldly matters at those below him, so that he remains eager to increase in obedience, grateful for the blessings of Allah and His abundant bounty. In it is the poverty some of the Companions, may Allah be pleased with them, were in.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.jannah",
+    "s.muslim",
+    "s.ra",
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
@@ -5589,6 +6177,26 @@
   {
    "id": "3597:sharh",
    "reason": "Sentence 5 brings two other narrations in quotation marks, «ألا بَلِّغوا عنَّا قوْمَنا أنا قد لقِيْنَا ربَّنا فَرَضِي عنَّا وأرضَانا» and, from al-Bukhari, «أنهم قد لقوا ربهم، فرَضِى عنهم وأرضاهم», which stand word for word in no HadeethEnc Arabic text in our data: reports with no number here; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3656:sharh",
+   "reason": "Sentence 2 quotes «ما من مسلم يذنب ذنبًا ثم يتوضأ فيصلي ركعتين ثم يستغفر الله تعالى لذلك الذنب إلا غفر له» as «الحديث الآخر» (our data has only 65063, another wording: «ما من رجل يذنب ذنبا، ثم يقوم فيتطهر…»; the checker gives no note on it), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3656:benefits",
+   "reason": "Benefit 4 gives, unquoted, the hadith «ما خلا رجل بامرأة إلا والشيطان ثالثهما» (the narration «لا يخلون رجل بامرأة إلا كان ثالثهما الشيطان»), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3658:sharh",
+   "reason": "Sentence 2 quotes in brackets Anas's words «ولم يسأله عنه» from another narration of the story (not in the hadith's text in our data, nor in 65316), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3658:benefits",
+   "reason": "Benefit 6 quotes in brackets «لم يكن الرفق في شيء إلا زانه وما نُزع من شيء إلا شانه» (our data has only 5796, another wording: «إن الرفق لا يكون في شيء إلا زانه، ولا ينزع من شيء إلا شانه»; the checker gives no note on it), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3688:sharh",
+   "reason": "Sentence 2 brings, in quotation marks, the Prophet's words «يا عائشة، متى عَهِدْتِنِي فَحَّاشًا، إن شَرَّ الناس عند الله منزلة يوم القيامة من تركه الناس اتقاء شره», which stand word for word in no HadeethEnc Arabic text in our data (the checker finds only near 3328, another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }

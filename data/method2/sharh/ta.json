@@ -8339,6 +8339,94 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3422:sharh",
+   "hadith": "3422",
+   "field": "sharh",
+   "ar": "يُخْبِرُ النبيُّ صلى الله عليه وسلم بأنَّ العدوى التي كان يَعتقدُها أهلَ الجاهلية بأنَّ المَرضَ يَنتقل بنفسه إلى الآخر من دون قَدَرِ الله بأنها باطلة، \nوأنَّ الطيرة باطلة، وهي التشاؤم من أيِّ شيءٍ مسموعًا كان أو مرئيًّا، من الطيور أو الحيوانات أو أصحاب العَاهَات أو الأرقام أو الأيام أو غير ذلك،\nوإنما ذَكَرَ الطيرَ لأنه كان المشهور عند الجاهلية، وأصله إطلاق الطير عند الشروع في عملٍ من سفر أو تجارة أو غير ذلك، فإن طار جهة اليمين تفاءل ومضى لما يريد، وإن طار جهة الشمال تشاءم وكَفَّ عمّا يريد. \nثم أخبر صلى الله عليه وسلم أنه يُعجبه الفَأْل، وهو ما يَحْدُثُ للإنسانِ من الفرح والسرور من كلمة طيبة يسمعها، وتجعله يحسن الظن بربه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3422",
+   "sentences": [
+    "அல்லாஹ்வின் விதியின்றி நோய் தானாகவே மற்றவருக்குப் பரவும் என்று ஜாஹிலிய்யா மக்கள் நம்பிவந்த தொற்று வீணானது என்று நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அறிவிக்கிறார்கள்,",
+    "மேலும் தியரா எனும் அபசகுனம் வீணானது என்றும்; அது கேட்கப்படுவதோ பார்க்கப்படுவதோ, பறவைகள், விலங்குகள், ஊனமுற்றோர், எண்கள், நாட்கள் அல்லது பிறவற்றில் எதிலிருந்தும் அபசகுனம் கொள்வதாகும்,",
+    "அவர்கள் பறவையைக் குறிப்பிட்டதற்குக் காரணம், அது ஜாஹிலிய்யா மக்களிடம் பிரபலமாக இருந்ததுதான்; அதன் அடிப்படை, பயணம், வியாபாரம் போன்ற ஒரு செயலைத் தொடங்கும்போது பறவையைப் பறக்கவிடுவதாகும்; அது வலப்புறமாகப் பறந்தால் நற்சகுனம் கொண்டு தான் நாடியதைத் தொடர்வார், இடப்புறமாகப் பறந்தால் அபசகுனம் கொண்டு தான் நாடியதிலிருந்து விலகிக்கொள்வார்.",
+    "பின்னர் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள், தமக்கு நற்குறி பிடிக்கும் என்று அறிவித்தார்கள்; அது ஒரு மனிதர் தாம் கேட்கும் நல்ல வார்த்தையால் அடையும் மகிழ்ச்சியும் சந்தோஷமும் ஆகும், அது அவரைத் தம் இறைவனைப் பற்றி நல்லெண்ணம் கொள்ளச் செய்கிறது."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "அல்லாஹ்வின் விதியின்றி நோய் தானாகவே மற்றவருக்குப் பரவும் என்று ஜாஹிலிய்யா மக்கள் நம்பிவந்த தொற்று வீணானது என்று நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அறிவிக்கிறார்கள்,\n\nமேலும் தியரா எனும் அபசகுனம் வீணானது என்றும்; அது கேட்கப்படுவதோ பார்க்கப்படுவதோ, பறவைகள், விலங்குகள், ஊனமுற்றோர், எண்கள், நாட்கள் அல்லது பிறவற்றில் எதிலிருந்தும் அபசகுனம் கொள்வதாகும்,\n\nஅவர்கள் பறவையைக் குறிப்பிட்டதற்குக் காரணம், அது ஜாஹிலிய்யா மக்களிடம் பிரபலமாக இருந்ததுதான்; அதன் அடிப்படை, பயணம், வியாபாரம் போன்ற ஒரு செயலைத் தொடங்கும்போது பறவையைப் பறக்கவிடுவதாகும்; அது வலப்புறமாகப் பறந்தால் நற்சகுனம் கொண்டு தான் நாடியதைத் தொடர்வார், இடப்புறமாகப் பறந்தால் அபசகுனம் கொண்டு தான் நாடியதிலிருந்து விலகிக்கொள்வார்.\n\nபின்னர் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள், தமக்கு நற்குறி பிடிக்கும் என்று அறிவித்தார்கள்; அது ஒரு மனிதர் தாம் கேட்கும் நல்ல வார்த்தையால் அடையும் மகிழ்ச்சியும் சந்தோஷமும் ஆகும், அது அவரைத் தம் இறைவனைப் பற்றி நல்லெண்ணம் கொள்ளச் செய்கிறது.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells that the contagion the people of the Jahiliyyah believed in, that a disease passes by itself to another without the decree of Allah, is false,",
+    "and that tiyarah, the evil omen, is false, which is taking an evil omen from anything, heard or seen, from birds or animals or people with disabilities or numbers or days or anything else,",
+    "and he mentioned birds only because that was the well-known one among the people of the Jahiliyyah; its origin is releasing a bird when starting a deed such as travel or trade: if it flew to the right he took a good omen and went on with what he wanted, and if it flew to the left he took an evil omen and held back from what he wanted.",
+    "Then the Prophet, peace and blessings of Allah be upon him, told that he likes the good omen (fa'l), which is the joy and gladness a person feels from a good word he hears, and which makes him think well of his Lord."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells that the contagion the people of the Jahiliyyah believed in, that a disease passes by itself to another without the decree of Allah, is false, and that tiyarah, the evil omen, is false, which is taking an evil omen from anything, heard or seen, from birds or animals or people with disabilities or numbers or days or anything else, and he mentioned birds only because that was the well-known one among the people of the Jahiliyyah; its origin is releasing a bird when starting a deed such as travel or trade: if it flew to the right he took a good omen and went on with what he wanted, and if it flew to the left he took an evil omen and held back from what he wanted. Then the Prophet, peace and blessings of Allah be upon him, told that he likes the good omen (fa'l), which is the joy and gladness a person feels from a good word he hears, and which makes him think well of his Lord.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3422:benefits",
+   "hadith": "3422",
+   "field": "benefits",
+   "ar": [
+    "التوكُّل على الله تعالى، وأنه لا يأتي بالخير إلا الله، ولا يدفع الشر إلا الله.",
+    "النهي عن الطيرة، وهي ما يُتشاءم منه، ويصد عن العمل.",
+    "الفأل ليس من الطيرة المنهي عنها، بل هو من حُسْنِ الظن بالله تعالى.",
+    "كل شيء يحصل بتقدير الله عز وجل وحده لا شريك له."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3422",
+   "sentences": [
+    "உயர்ந்தவனான அல்லாஹ்வின் மீது தவக்குல் வைத்தல்; அல்லாஹ்வைத் தவிர வேறு எவரும் நன்மையைக் கொண்டுவருவதில்லை, அல்லாஹ்வைத் தவிர வேறு எவரும் தீமையைத் தடுப்பதில்லை.",
+    "தியரா தடுக்கப்பட்டுள்ளது; அது அபசகுனமாகக் கருதப்பட்டு, செயலிலிருந்து தடுப்பதாகும்.",
+    "நற்குறி தடுக்கப்பட்ட தியராவைச் சேர்ந்தது அல்ல; மாறாக அது உயர்ந்தவனான அல்லாஹ்வைப் பற்றிய நல்லெண்ணத்தைச் சேர்ந்தது.",
+    "ஒவ்வொன்றும் அல்லாஹ் -அஸ்ஸ வஜல்ல- ஒருவனின் விதிப்படியே நிகழ்கிறது; அவனுக்கு இணை எவருமில்லை."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "உயர்ந்தவனான அல்லாஹ்வின் மீது தவக்குல் வைத்தல்; அல்லாஹ்வைத் தவிர வேறு எவரும் நன்மையைக் கொண்டுவருவதில்லை, அல்லாஹ்வைத் தவிர வேறு எவரும் தீமையைத் தடுப்பதில்லை.",
+    "தியரா தடுக்கப்பட்டுள்ளது; அது அபசகுனமாகக் கருதப்பட்டு, செயலிலிருந்து தடுப்பதாகும்.",
+    "நற்குறி தடுக்கப்பட்ட தியராவைச் சேர்ந்தது அல்ல; மாறாக அது உயர்ந்தவனான அல்லாஹ்வைப் பற்றிய நல்லெண்ணத்தைச் சேர்ந்தது.",
+    "ஒவ்வொன்றும் அல்லாஹ் -அஸ்ஸ வஜல்ல- ஒருவனின் விதிப்படியே நிகழ்கிறது; அவனுக்கு இணை எவருமில்லை."
+   ],
+   "backSentences": [
+    "Reliance (tawakkul) on Allah the Exalted; none but Allah brings good, and none but Allah repels evil.",
+    "Tiyarah is forbidden; it is what is taken as an evil omen and turns one away from the deed.",
+    "The good omen is not of the forbidden tiyarah; rather it belongs to thinking well of Allah the Exalted.",
+    "Everything happens only by the decree of Allah, Mighty and Majestic, alone; He has no partner."
+   ],
+   "backTranslation": "Reliance (tawakkul) on Allah the Exalted; none but Allah brings good, and none but Allah repels evil. Tiyarah is forbidden; it is what is taken as an evil omen and turns one away from the deed. The good omen is not of the forbidden tiyarah; rather it belongs to thinking well of Allah the Exalted. Everything happens only by the decree of Allah, Mighty and Majestic, alone; He has no partner.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "3433:sharh",
    "hadith": "3433",
    "field": "sharh",
@@ -8449,6 +8537,387 @@
      "why": "speech"
     }
    ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3435:sharh",
+   "hadith": "3435",
+   "field": "sharh",
+   "ar": "أخبر النبي صلى الله عليه وسلم بأن صلاة الرجل في جماعة تزيد أجرًا وثوابًا على صلاته في بيته وفي سوقه، أي: منفرداً كما يومىء إليه مقابلته بصلاة الجماعة؛ ولأن الغالب في فعلها في البيت والسوق الانفراد، ومقدار الزيادة خمسٌ وعشرون ضعفاً، وقوله: (وذلك) إن كان المشار إليه فضل صلاة الجماعة على صلاة الفذ اقتضى اختصاص ذلك بجماعة المسجد، وقوله: (أنه) أي الشأن أو الرجل إذا توضأ فأحسن الوضوء أي أسبغه مع الإتيان بالسنن والآداب ثم خرج إلى المسجد متوجهاً إليه لا يخرجه إلا الصلاة -فإن أخرجه إليه غيرها، أو هي مع غيرها فاته ما يأتي-: لم يخط خطوة إلا رفعت له بها درجة وحط عنه بها خطيئة، أي من الصغائر المتعلقة بحق الله تعالى ، فإذا صلى لم تزل الملائكة تصلي عليه تترحم وتستغفر له ما دام في مصلاه أي جالساً فيه، ويحتمل أن يراد ما دام مستمراً فيه ولو مضطجعاً، ما لم يحدث قول: (اللهم صل عليه اللهم ارحمه)، ولا يزال المصلي في صلاة ما انتظر الصلاة، أي: مدة انتظاره إياها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3435",
+   "sentences": [
+    "ஒரு மனிதர் ஜமாஅத்தாகத் தொழும் தொழுகை, கூலியிலும் நன்மையிலும் «على صلاته في بيته وفي سوقه» அதிகமாகும் என்று நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அறிவித்தார்கள்; அதாவது: தனியாகத் தொழுவதை, ஜமாஅத் தொழுகையுடன் அதை ஒப்பிட்டது அதைச் சுட்டிக்காட்டுவது போல;",
+    "மேலும் வீட்டிலும் கடைத்தெருவிலும் அதை நிறைவேற்றுவது பெரும்பாலும் தனியாகவே இருப்பதால்; அதிகரிப்பின் அளவு இருபத்தைந்து மடங்கு ஆகும்; «وذلك» என்ற அவர்களின் சொல்: சுட்டிக்காட்டப்பட்டது தனியாகத் தொழுபவரின் தொழுகையை விட ஜமாஅத் தொழுகைக்குள்ள சிறப்பு என்றால், அது பள்ளிவாசல் ஜமாஅத்துக்கு மட்டுமே உரியது என்பதை அது வேண்டுகிறது; «أنه» என்ற அவர்களின் சொல், அதாவது விஷயம் அல்லது அந்த மனிதர், «إذا توضأ فأحسن الوضوء» அதாவது சுன்னாக்களையும் ஒழுங்குகளையும் கடைப்பிடித்து அதைப் பூரணமாகச் செய்தால், «ثم خرج إلى المسجد» அதை நோக்கிச் சென்றவராக, «لا يخرجه إلا الصلاة» (வேறொன்று அவரை அதற்குப் புறப்படச் செய்தால், அல்லது தொழுகையுடன் வேறொன்றும் சேர்ந்தால், பின்னால் வருவது அவருக்குத் தவறிவிடும்): «لم يخط خطوة إلا رفعت له بها درجة وحط عنه بها خطيئة» அதாவது உயர்ந்தவனான அல்லாஹ்வின் உரிமையுடன் தொடர்புடைய சிறு பாவங்களில்; «فإذا صلى لم تزل الملائكة تصلي عليه» அவருக்காக அருளையும் மன்னிப்பையும் வேண்டியவாறு, «ما دام في مصلاه» அதாவது அதில் அமர்ந்திருக்கும் வரை, படுத்திருந்தாலும் அதில் தொடர்ந்திருக்கும் வரை என்றும் கருதப்படலாம், அவரது வுழூ முறியாத வரை, «اللهم صل عليه اللهم ارحمه» என்று கூறியவாறு; தொழுபவர் «في صلاة ما انتظر الصلاة» இருந்து கொண்டே இருப்பார், அதாவது: அதை அவர் எதிர்பார்க்கும் காலம் முழுவதும்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ஒரு மனிதர் ஜமாஅத்தாகத் தொழும் தொழுகை, கூலியிலும் நன்மையிலும் «على صلاته في بيته وفي سوقه» அதிகமாகும் என்று நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அறிவித்தார்கள்; அதாவது: தனியாகத் தொழுவதை, ஜமாஅத் தொழுகையுடன் அதை ஒப்பிட்டது அதைச் சுட்டிக்காட்டுவது போல; மேலும் வீட்டிலும் கடைத்தெருவிலும் அதை நிறைவேற்றுவது பெரும்பாலும் தனியாகவே இருப்பதால்; அதிகரிப்பின் அளவு இருபத்தைந்து மடங்கு ஆகும்; «وذلك» என்ற அவர்களின் சொல்: சுட்டிக்காட்டப்பட்டது தனியாகத் தொழுபவரின் தொழுகையை விட ஜமாஅத் தொழுகைக்குள்ள சிறப்பு என்றால், அது பள்ளிவாசல் ஜமாஅத்துக்கு மட்டுமே உரியது என்பதை அது வேண்டுகிறது; «أنه» என்ற அவர்களின் சொல், அதாவது விஷயம் அல்லது அந்த மனிதர், «إذا توضأ فأحسن الوضوء» அதாவது சுன்னாக்களையும் ஒழுங்குகளையும் கடைப்பிடித்து அதைப் பூரணமாகச் செய்தால், «ثم خرج إلى المسجد» அதை நோக்கிச் சென்றவராக, «لا يخرجه إلا الصلاة» (வேறொன்று அவரை அதற்குப் புறப்படச் செய்தால், அல்லது தொழுகையுடன் வேறொன்றும் சேர்ந்தால், பின்னால் வருவது அவருக்குத் தவறிவிடும்): «لم يخط خطوة إلا رفعت له بها درجة وحط عنه بها خطيئة» அதாவது உயர்ந்தவனான அல்லாஹ்வின் உரிமையுடன் தொடர்புடைய சிறு பாவங்களில்; «فإذا صلى لم تزل الملائكة تصلي عليه» அவருக்காக அருளையும் மன்னிப்பையும் வேண்டியவாறு, «ما دام في مصلاه» அதாவது அதில் அமர்ந்திருக்கும் வரை, படுத்திருந்தாலும் அதில் தொடர்ந்திருக்கும் வரை என்றும் கருதப்படலாம், அவரது வுழூ முறியாத வரை, «اللهم صل عليه اللهم ارحمه» என்று கூறியவாறு; தொழுபவர் «في صلاة ما انتظر الصلاة» இருந்து கொண்டே இருப்பார், அதாவது: அதை அவர் எதிர்பார்க்கும் காலம் முழுவதும்.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that a man's prayer in congregation exceeds in reward and recompense «على صلاته في بيته وفي سوقه», that is: alone, as its being set against congregational prayer indicates;",
+    "and because doing it at home and in the market is mostly alone; and the amount of the increase is twenty-five times; and his words «وذلك»: if what is pointed to is the merit of congregational prayer over the prayer of one alone, it requires that this be particular to the congregation of the mosque; and his words «أنه», i.e. the matter or the man, «إذا توضأ فأحسن الوضوء», i.e. completed it, bringing the sunnah acts and manners, «ثم خرج إلى المسجد» heading for it, «لا يخرجه إلا الصلاة» (if something else brought him out to it, or the prayer together with something else, he misses what follows): «لم يخط خطوة إلا رفعت له بها درجة وحط عنه بها خطيئة», i.e. of the minor sins connected with the right of Allah the Exalted; «فإذا صلى لم تزل الملائكة تصلي عليه», asking mercy and forgiveness for him, «ما دام في مصلاه», i.e. sitting in it, and it may mean as long as he stays in it even lying down, as long as he does not break his ablution, saying: «اللهم صل عليه اللهم ارحمه»; and the one praying remains «في صلاة ما انتظر الصلاة», i.e. for the time he waits for it."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that a man's prayer in congregation exceeds in reward and recompense «على صلاته في بيته وفي سوقه», that is: alone, as its being set against congregational prayer indicates; and because doing it at home and in the market is mostly alone; and the amount of the increase is twenty-five times; and his words «وذلك»: if what is pointed to is the merit of congregational prayer over the prayer of one alone, it requires that this be particular to the congregation of the mosque; and his words «أنه», i.e. the matter or the man, «إذا توضأ فأحسن الوضوء», i.e. completed it, bringing the sunnah acts and manners, «ثم خرج إلى المسجد» heading for it, «لا يخرجه إلا الصلاة» (if something else brought him out to it, or the prayer together with something else, he misses what follows): «لم يخط خطوة إلا رفعت له بها درجة وحط عنه بها خطيئة», i.e. of the minor sins connected with the right of Allah the Exalted; «فإذا صلى لم تزل الملائكة تصلي عليه», asking mercy and forgiveness for him, «ما دام في مصلاه», i.e. sitting in it, and it may mean as long as he stays in it even lying down, as long as he does not break his ablution, saying: «اللهم صل عليه اللهم ارحمه»; and the one praying remains «في صلاة ما انتظر الصلاة», i.e. for the time he waits for it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.masjid",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "على صلاته في بيته وفي سوقه",
+    "وذلك",
+    "أنه",
+    "إذا توضأ فأحسن الوضوء",
+    "ثم خرج إلى المسجد",
+    "لا يخرجه إلا الصلاة",
+    "لم يخط خطوة إلا رفعت له بها درجة وحط عنه بها خطيئة",
+    "فإذا صلى لم تزل الملائكة تصلي عليه",
+    "ما دام في مصلاه",
+    "اللهم صل عليه اللهم ارحمه",
+    "في صلاة ما انتظر الصلاة"
+   ],
+   "keptMore": [
+    {
+     "ar": "إذا توضأ فأحسن الوضوء",
+     "why": "sentence"
+    },
+    {
+     "ar": "ثم خرج إلى المسجد",
+     "why": "sentence"
+    },
+    {
+     "ar": "لا يخرجه إلا الصلاة",
+     "why": "sentence"
+    },
+    {
+     "ar": "ما دام في مصلاه",
+     "why": "sentence"
+    },
+    {
+     "ar": "في صلاة ما انتظر الصلاة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3435:benefits",
+   "hadith": "3435",
+   "field": "benefits",
+   "ar": [
+    "فضيلة صلاة الجماعة في المسجد ومضاعفتها، وفضيلة الجماعة تحصل بأي عدد يصدق عليه معنى الجماعة، على أن كثرة العدد أدعى لحصول الزيادة في الثواب.",
+    "النقص في صلاة المنفرد وتأخرها في الفضل عن صلاة الجماعة.",
+    "كل هذا الفضل، من: رفعة الدرجات، وحَطِّ الخطايا، واستغفار الملائكة؛ مرتب على إحسان الوضوء، والخروج من البيت إلى المسجد؛ لقصد الصلاة بِنِيَّة خالصة، فالثواب المذكور مرتب على مجموع الأعمال، فلو خلا منه جزء لم يترتب عليه ما ذكر من الأجر.",
+    "فضيلة الوضوء والإخلاص.",
+    "أن ثواب من خرج متطهرًا للصلاة لا ينوي إلا الصلاة أن لا يخطو خطوة إلا رفعه الله بها درجة، وحط عنه بها خطيئة حتى يدخل إلى المسجد.",
+    "إثبات وجود الملائكة -عليهم الصلاة والسلام-.",
+    "دعاء الملائكة بالصلاة والمغفرة والرحمة لمن صلى في المسجد، ثم جلس ينتظر الصلاة.",
+    "أفضلية الصلاة على غيرها من الأعمال بعد الإيمان؛ لأن فيها صلاة الملائكة على فاعلها ودعاءهم له بالرحمة والمغفرة.",
+    "إن المنتظر الصلاة ثواب من هو في الصلاة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3435",
+   "sentences": [
+    "பள்ளிவாசலில் ஜமாஅத் தொழுகையின் சிறப்பும் அது பன்மடங்காக்கப்படுவதும்; ஜமாஅத் என்ற பொருள் பொருந்தும் எந்த எண்ணிக்கையிலும் ஜமாஅத்தின் சிறப்பு கிடைக்கும், எனினும் எண்ணிக்கை அதிகமாக இருப்பது நன்மையில் அதிகரிப்பு கிடைப்பதற்கு மிகவும் உகந்தது.",
+    "தனியாகத் தொழுபவரின் தொழுகையில் உள்ள குறையும், சிறப்பில் அது ஜமாஅத் தொழுகையை விடப் பின்தங்குவதும்.",
+    "இந்தச் சிறப்புகள் அனைத்தும், அதாவது தகுதிகள் உயர்த்தப்படுவது, பாவங்கள் அழிக்கப்படுவது, வானவர்கள் பாவமன்னிப்புத் தேடுவது;",
+    "வுழூவை அழகாகச் செய்வதையும் வீட்டிலிருந்து பள்ளிவாசலுக்குப் புறப்படுவதையும் சார்ந்துள்ளன;",
+    "தூய எண்ணத்துடன் தொழுகையை நாடி; எனவே குறிப்பிடப்பட்ட நன்மை இந்த அமல்கள் அனைத்தும் சேர்ந்ததைச் சார்ந்துள்ளது; அதில் ஒரு பகுதி இல்லாமல் போனால், குறிப்பிடப்பட்ட கூலி அதன் மீது கிடைக்காது.",
+    "வுழூவின் சிறப்பும் மனத்தூய்மையின் சிறப்பும்.",
+    "தொழுகையைத் தவிர வேறு எதையும் நாடாமல் தூய்மையுடன் தொழுகைக்காகப் புறப்படுபவரின் கூலி, பள்ளிவாசலுக்குள் நுழையும் வரை அவர் எடுத்து வைக்கும் ஒவ்வொரு அடியின் மூலமும் அல்லாஹ் அவரை «بها درجة، وحط عنه بها خطيئة» உயர்த்துகிறான் என்பதாகும்.",
+    "வானவர்கள் இருப்பதை உறுதிப்படுத்துதல், அவர்கள் மீது ஸலாத்தும் ஸலாமும் உண்டாகட்டும்.",
+    "பள்ளிவாசலில் தொழுதுவிட்டுப் பின்னர் தொழுகையை எதிர்பார்த்து அமர்ந்திருப்பவருக்காக வானவர்கள் அருள், மன்னிப்பு, கருணை வேண்டிச் செய்யும் துஆ.",
+    "நம்பிக்கைக்குப் பின்னர் மற்ற அமல்களை விடத் தொழுகைக்குள்ள சிறப்பு;",
+    "ஏனெனில் அதில் அதைச் செய்பவர் மீது வானவர்களின் ஸலாத்தும், கருணையையும் மன்னிப்பையும் கொண்டு அவருக்காக அவர்கள் செய்யும் துஆவும் உள்ளன.",
+    "தொழுகையை எதிர்பார்ப்பவருக்குத் தொழுகையில் இருப்பவரின் கூலி உண்டு."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "text": [
+    "பள்ளிவாசலில் ஜமாஅத் தொழுகையின் சிறப்பும் அது பன்மடங்காக்கப்படுவதும்; ஜமாஅத் என்ற பொருள் பொருந்தும் எந்த எண்ணிக்கையிலும் ஜமாஅத்தின் சிறப்பு கிடைக்கும், எனினும் எண்ணிக்கை அதிகமாக இருப்பது நன்மையில் அதிகரிப்பு கிடைப்பதற்கு மிகவும் உகந்தது.",
+    "தனியாகத் தொழுபவரின் தொழுகையில் உள்ள குறையும், சிறப்பில் அது ஜமாஅத் தொழுகையை விடப் பின்தங்குவதும்.",
+    "இந்தச் சிறப்புகள் அனைத்தும், அதாவது தகுதிகள் உயர்த்தப்படுவது, பாவங்கள் அழிக்கப்படுவது, வானவர்கள் பாவமன்னிப்புத் தேடுவது; வுழூவை அழகாகச் செய்வதையும் வீட்டிலிருந்து பள்ளிவாசலுக்குப் புறப்படுவதையும் சார்ந்துள்ளன; தூய எண்ணத்துடன் தொழுகையை நாடி; எனவே குறிப்பிடப்பட்ட நன்மை இந்த அமல்கள் அனைத்தும் சேர்ந்ததைச் சார்ந்துள்ளது; அதில் ஒரு பகுதி இல்லாமல் போனால், குறிப்பிடப்பட்ட கூலி அதன் மீது கிடைக்காது.",
+    "வுழூவின் சிறப்பும் மனத்தூய்மையின் சிறப்பும்.",
+    "தொழுகையைத் தவிர வேறு எதையும் நாடாமல் தூய்மையுடன் தொழுகைக்காகப் புறப்படுபவரின் கூலி, பள்ளிவாசலுக்குள் நுழையும் வரை அவர் எடுத்து வைக்கும் ஒவ்வொரு அடியின் மூலமும் அல்லாஹ் அவரை «بها درجة، وحط عنه بها خطيئة» உயர்த்துகிறான் என்பதாகும்.",
+    "வானவர்கள் இருப்பதை உறுதிப்படுத்துதல், அவர்கள் மீது ஸலாத்தும் ஸலாமும் உண்டாகட்டும்.",
+    "பள்ளிவாசலில் தொழுதுவிட்டுப் பின்னர் தொழுகையை எதிர்பார்த்து அமர்ந்திருப்பவருக்காக வானவர்கள் அருள், மன்னிப்பு, கருணை வேண்டிச் செய்யும் துஆ.",
+    "நம்பிக்கைக்குப் பின்னர் மற்ற அமல்களை விடத் தொழுகைக்குள்ள சிறப்பு; ஏனெனில் அதில் அதைச் செய்பவர் மீது வானவர்களின் ஸலாத்தும், கருணையையும் மன்னிப்பையும் கொண்டு அவருக்காக அவர்கள் செய்யும் துஆவும் உள்ளன.",
+    "தொழுகையை எதிர்பார்ப்பவருக்குத் தொழுகையில் இருப்பவரின் கூலி உண்டு."
+   ],
+   "backSentences": [
+    "The merit of congregational prayer in the mosque and its multiplication; and the merit of congregation is gained by any number to which the meaning of congregation applies, though a larger number is more likely to bring an increase in reward.",
+    "The deficiency of the prayer of one praying alone and its falling behind congregational prayer in merit.",
+    "All this merit, namely the raising of ranks, the removal of sins and the angels' asking forgiveness;",
+    "is tied to performing ablution well, and going out from the house to the mosque;",
+    "intending the prayer with a sincere intention; so the reward mentioned is tied to all the deeds together, and if a part of it were missing, the reward mentioned would not follow.",
+    "The merit of ablution and of sincerity.",
+    "That the reward of one who goes out purified for the prayer, intending nothing but the prayer, is that he takes no step but that Allah raises him «بها درجة، وحط عنه بها خطيئة» until he enters the mosque.",
+    "Affirming the existence of the angels, blessings and peace be upon them.",
+    "The angels' supplication with blessing, forgiveness and mercy for one who prays in the mosque and then sits waiting for the prayer.",
+    "The superiority of prayer over other deeds after faith;",
+    "because in it is the angels' blessing on the one who does it and their supplication for him with mercy and forgiveness.",
+    "That the one waiting for the prayer has the reward of one who is in prayer."
+   ],
+   "backTranslation": "The merit of congregational prayer in the mosque and its multiplication; and the merit of congregation is gained by any number to which the meaning of congregation applies, though a larger number is more likely to bring an increase in reward. The deficiency of the prayer of one praying alone and its falling behind congregational prayer in merit. All this merit, namely the raising of ranks, the removal of sins and the angels' asking forgiveness; is tied to performing ablution well, and going out from the house to the mosque; intending the prayer with a sincere intention; so the reward mentioned is tied to all the deeds together, and if a part of it were missing, the reward mentioned would not follow. The merit of ablution and of sincerity. That the reward of one who goes out purified for the prayer, intending nothing but the prayer, is that he takes no step but that Allah raises him «بها درجة، وحط عنه بها خطيئة» until he enters the mosque. Affirming the existence of the angels, blessings and peace be upon them. The angels' supplication with blessing, forgiveness and mercy for one who prays in the mosque and then sits waiting for the prayer. The superiority of prayer over other deeds after faith; because in it is the angels' blessing on the one who does it and their supplication for him with mercy and forgiveness. That the one waiting for the prayer has the reward of one who is in prayer.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.iman",
+    "s.malaikah",
+    "s.masjid",
+    "s.salah",
+    "s.wudu"
+   ],
+   "keptArabic": [
+    "بها درجة، وحط عنه بها خطيئة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3436:sharh",
+   "hadith": "3436",
+   "field": "sharh",
+   "ar": "كان عمر بن الخطاب إذا أتى عليه جماعات الغزاة من أهل اليمن الذين يمدون جيوش الإسلام في الغزو، سألهم: أفيكم أويس بن عامر، فما زال كذلك حتى جاء أويس رحمه الله فقال له عمر: هل أنت أويس بن عامر؟ قال: نعم، قال عمر: هل أنت من قبيلة مراد ثم من قرن؟ قال: نعم، ثم قال له عمر: وهل كان بك برص فشُفيت منه إلا موضع درهم؟ قال: نعم، قال عمر: هل لك والدة؟ قال: نعم، فقال عمر: فإني سمعت رسول الله صلى الله عليه وسلم يقول: إنه سيأتي عليكم أويس بن عامر، مع جماعات الغزاة من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص فشفاه الله منه إلا موضع درهم، له والدة هو بار بها، لو أقسم على الله بحصول أمر لأبرّه الله بحصول ذلك المقسم على حصوله فإن استطعت يا عمر أن يستغفر لك فافعل،\nولا يفهم من هذا أفضليته على عمر، ولا أن عمر غير مغفور له للإجماع على أن عمر أفضل منه لأنه تابعي والصحابي أفضل منه، إنما مضمون ذلك الإخبار بأن أويساً ممن يستجاب له الدعاء، وإرشاد عمر إلى الازدياد من الخير واغتنام دعاء من تُرجى إجابته، وهذا نحو مما أمرنا النبي به من الدعاء له، والصلاة عليه وسؤال الوسيلة له وإن كان النبي أفضل ولد آدم.\nثم سأله عمر أن يستغفر له فاستغفر له، ثم قال له عمر: ما هو المكان الذي سوف تذهب إليه؟ فقال: الكوفة، قال عمر: هل أكتب لك إلى أميرها ليعطيك من بيت مال المسلمين ما يكفيك؟ قال أويس: لأن أكون في عوام الناس وفقرائهم أحبّ إلي، فلما كان من العام المقبل، حج رجل من أشراف أهل الكوفة فقابل عمر فسأله عمر عن أويس فقال: تركته وبيته متواضع وأثاث بيته قليل قال عمر سمعت رسول الله صلى الله عليه وسلم يقول: إنه سيأتي عليكم أويس بن عامر، مع جماعات الغزاة من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص فشفاه الله منه إلا موضع درهم، له والدة هو بار بها، لو أقسم على الله بحصول أمر لأبرّه الله بحصول ذلك المقسم على حصوله فإن استطعت يا عمر أن يستغفر لك فافعل.\nفأتى ذلك الرجل أويساً فقال له: استغفر لي، فقال: أويس أنت أقرب عهداً بسفر صالح فاستغفر لي، فتنبه أويس أنه لعله لقي عمر، فقال له: هل لقيت عمر؟ قال: نعم، فاستغفر أويس له فتنبه الناس لهذا الأمر فأقبلوا عليه، فخرج من الكوفة وذهب إلى مكان آخر لا يعرفه فيه الناس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3436",
+   "sentences": [
+    "உமர் இப்னுல் கத்தாப் அவர்களிடம், போரில் இஸ்லாம் படைகளுக்கு உதவி செய்யும் யமன் மக்களைச் சேர்ந்த போர்வீரர் குழுக்கள் வந்தால், அவர்களிடம் கேட்பார்கள்: «أفيكم أويس بن عامر», உவைஸ் -அல்லாஹ் அவருக்குக் கருணை புரிவானாக- வரும் வரை இவ்வாறே தொடர்ந்தார்கள், அப்போது உமர் அவரிடம் கேட்டார்கள்: «أنت أويس بن عامر»?",
+    "அவர் கூறினார்: ஆம், உமர் கேட்டார்கள்: நீர் «مراد ثم من قرن» கோத்திரத்தைச் சேர்ந்தவரா?",
+    "அவர் கூறினார்: ஆம், பின்னர் உமர் அவரிடம் கேட்டார்கள்: «كان بك برص», பின்னர் நீர் குணமடைந்தீரா «منه إلا موضع درهم»?",
+    "அவர் கூறினார்: ஆம், உமர் கேட்டார்கள்: உமக்குத் தாய் இருக்கிறாரா?",
+    "அவர் கூறினார்: ஆம், அப்போது உமர் கூறினார்கள்: அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் இவ்வாறு கூறுவதை நான் செவியுற்றுள்ளேன்: «سيأتي عليكم أويس بن عامر», போர்வீரர் குழுக்களுடன் «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», அல்லாஹ் அவரைக் குணப்படுத்தினான் «منه إلا موضع درهم، له والدة هو» அவருக்கு நன்மை செய்பவர், «لو أقسم على الله» ஒரு காரியம் நிகழ வேண்டும் என்று, அவர் சத்தியம் செய்ததை நிகழச் செய்து அல்லாஹ் அவரது சத்தியத்தை நிறைவேற்றுவான், «فإن استطعت يا عمر أن يستغفر لك فافعل»,",
+    "இதிலிருந்து உமரை விட அவருக்குச் சிறப்பு உண்டு என்றோ, உமர் மன்னிக்கப்படவில்லை என்றோ விளங்கக் கூடாது; ஏனெனில் உமர் அவரை விடச் சிறந்தவர் என்பதில் ஏகோபித்த கருத்து உள்ளது, ஏனெனில் அவர் தாபிஈ ஆவார், நபித்தோழர் அவரை விடச் சிறந்தவர்; இதன் உள்ளடக்கம், உவைஸ் துஆ ஏற்கப்படுபவர்களில் ஒருவர் என்று அறிவிப்பதும், நன்மையை அதிகப்படுத்தவும் ஏற்கப்படும் என்று நம்பப்படுபவரின் துஆவைப் பயன்படுத்திக்கொள்ளவும் உமருக்கு வழிகாட்டுவதும் மட்டுமே; இது, நபிக்காகத் துஆச் செய்யவும், அவர்கள் மீது ஸலவாத் சொல்லவும், அவர்களுக்காக வஸீலாவைக் கேட்கவும் நபி நமக்குக் கட்டளையிட்டதைப் போன்றது, நபி ஆதமின் மக்களில் மிகச் சிறந்தவராக இருந்தாலும் கூட.",
+    "பின்னர் உமர் தமக்காகப் பாவமன்னிப்புத் தேடுமாறு அவரிடம் கேட்டார்கள், அவரும் அவருக்காகப் பாவமன்னிப்புத் தேடினார், பின்னர் உமர் அவரிடம் கேட்டார்கள்: நீர் செல்லவிருக்கும் இடம் எது?",
+    "அவர் கூறினார்: கூஃபா, உமர் கேட்டார்கள்: முஸ்லிம்களின் பொதுக் கருவூலத்திலிருந்து உமக்குப் போதுமானதைத் தருமாறு «أكتب لك إلى» அதன் ஆளுநருக்கு?",
+    "உவைஸ் கூறினார்: மக்களில் சாதாரணமானவர்களுடனும் ஏழைகளுடனும் இருப்பது «أحبّ إلي، فلما كان من العام المقبل، حج رجل من» கூஃபாவின் பிரமுகர்களில், அவர் உமரைச் சந்தித்தார், உமர் அவரிடம் உவைஸைப் பற்றிக் கேட்டார்கள், அவர் கூறினார்: அவரது வீடு எளியதாகவும் வீட்டுப் பொருட்கள் குறைவாகவும் இருக்க நான் அவரை விட்டு வந்தேன்; உமர் கூறினார்கள்: அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் இவ்வாறு கூறுவதை நான் செவியுற்றுள்ளேன்: «سيأتي عليكم أويس بن عامر», போர்வீரர் குழுக்களுடன் «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», அல்லாஹ் அவரைக் குணப்படுத்தினான் «منه إلا موضع درهم، له والدة هو» அவருக்கு நன்மை செய்பவர், «لو أقسم على الله» ஒரு காரியம் நிகழ வேண்டும் என்று, அவர் சத்தியம் செய்ததை நிகழச் செய்து அல்லாஹ் அவரது சத்தியத்தை நிறைவேற்றுவான், «فإن استطعت يا عمر أن يستغفر لك فافعل».",
+    "அந்த மனிதர் உவைஸிடம் வந்து அவரிடம் கூறினார்: எனக்காகப் பாவமன்னிப்புத் தேடுவீராக, உவைஸ் கூறினார்: நீர்தான் மிக அண்மையில் «عهداً بسفر صالح فاستغفر لي», அவர் உமரைச் சந்தித்திருக்கலாம் என்று உவைஸ் உணர்ந்து, அவரிடம் கேட்டார்: நீர் உமரைச் சந்தித்தீரா?",
+    "அவர் கூறினார்: ஆம், அப்போது உவைஸ் அவருக்காகப் பாவமன்னிப்புத் தேடினார், மக்கள் இந்த விஷயத்தை உணர்ந்து அவரை நோக்கி வந்தனர், எனவே அவர் கூஃபாவிலிருந்து வெளியேறி மக்கள் தம்மை அறியாத வேறோர் இடத்திற்குச் சென்றுவிட்டார்."
+   ],
+   "breaks": [
+    0,
+    5,
+    6,
+    9
+   ],
+   "text": "உமர் இப்னுல் கத்தாப் அவர்களிடம், போரில் இஸ்லாம் படைகளுக்கு உதவி செய்யும் யமன் மக்களைச் சேர்ந்த போர்வீரர் குழுக்கள் வந்தால், அவர்களிடம் கேட்பார்கள்: «أفيكم أويس بن عامر», உவைஸ் -அல்லாஹ் அவருக்குக் கருணை புரிவானாக- வரும் வரை இவ்வாறே தொடர்ந்தார்கள், அப்போது உமர் அவரிடம் கேட்டார்கள்: «أنت أويس بن عامر»? அவர் கூறினார்: ஆம், உமர் கேட்டார்கள்: நீர் «مراد ثم من قرن» கோத்திரத்தைச் சேர்ந்தவரா? அவர் கூறினார்: ஆம், பின்னர் உமர் அவரிடம் கேட்டார்கள்: «كان بك برص», பின்னர் நீர் குணமடைந்தீரா «منه إلا موضع درهم»? அவர் கூறினார்: ஆம், உமர் கேட்டார்கள்: உமக்குத் தாய் இருக்கிறாரா? அவர் கூறினார்: ஆம், அப்போது உமர் கூறினார்கள்: அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் இவ்வாறு கூறுவதை நான் செவியுற்றுள்ளேன்: «سيأتي عليكم أويس بن عامر», போர்வீரர் குழுக்களுடன் «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», அல்லாஹ் அவரைக் குணப்படுத்தினான் «منه إلا موضع درهم، له والدة هو» அவருக்கு நன்மை செய்பவர், «لو أقسم على الله» ஒரு காரியம் நிகழ வேண்டும் என்று, அவர் சத்தியம் செய்ததை நிகழச் செய்து அல்லாஹ் அவரது சத்தியத்தை நிறைவேற்றுவான், «فإن استطعت يا عمر أن يستغفر لك فافعل»,\n\nஇதிலிருந்து உமரை விட அவருக்குச் சிறப்பு உண்டு என்றோ, உமர் மன்னிக்கப்படவில்லை என்றோ விளங்கக் கூடாது; ஏனெனில் உமர் அவரை விடச் சிறந்தவர் என்பதில் ஏகோபித்த கருத்து உள்ளது, ஏனெனில் அவர் தாபிஈ ஆவார், நபித்தோழர் அவரை விடச் சிறந்தவர்; இதன் உள்ளடக்கம், உவைஸ் துஆ ஏற்கப்படுபவர்களில் ஒருவர் என்று அறிவிப்பதும், நன்மையை அதிகப்படுத்தவும் ஏற்கப்படும் என்று நம்பப்படுபவரின் துஆவைப் பயன்படுத்திக்கொள்ளவும் உமருக்கு வழிகாட்டுவதும் மட்டுமே; இது, நபிக்காகத் துஆச் செய்யவும், அவர்கள் மீது ஸலவாத் சொல்லவும், அவர்களுக்காக வஸீலாவைக் கேட்கவும் நபி நமக்குக் கட்டளையிட்டதைப் போன்றது, நபி ஆதமின் மக்களில் மிகச் சிறந்தவராக இருந்தாலும் கூட.\n\nபின்னர் உமர் தமக்காகப் பாவமன்னிப்புத் தேடுமாறு அவரிடம் கேட்டார்கள், அவரும் அவருக்காகப் பாவமன்னிப்புத் தேடினார், பின்னர் உமர் அவரிடம் கேட்டார்கள்: நீர் செல்லவிருக்கும் இடம் எது? அவர் கூறினார்: கூஃபா, உமர் கேட்டார்கள்: முஸ்லிம்களின் பொதுக் கருவூலத்திலிருந்து உமக்குப் போதுமானதைத் தருமாறு «أكتب لك إلى» அதன் ஆளுநருக்கு? உவைஸ் கூறினார்: மக்களில் சாதாரணமானவர்களுடனும் ஏழைகளுடனும் இருப்பது «أحبّ إلي، فلما كان من العام المقبل، حج رجل من» கூஃபாவின் பிரமுகர்களில், அவர் உமரைச் சந்தித்தார், உமர் அவரிடம் உவைஸைப் பற்றிக் கேட்டார்கள், அவர் கூறினார்: அவரது வீடு எளியதாகவும் வீட்டுப் பொருட்கள் குறைவாகவும் இருக்க நான் அவரை விட்டு வந்தேன்; உமர் கூறினார்கள்: அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் இவ்வாறு கூறுவதை நான் செவியுற்றுள்ளேன்: «سيأتي عليكم أويس بن عامر», போர்வீரர் குழுக்களுடன் «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», அல்லாஹ் அவரைக் குணப்படுத்தினான் «منه إلا موضع درهم، له والدة هو» அவருக்கு நன்மை செய்பவர், «لو أقسم على الله» ஒரு காரியம் நிகழ வேண்டும் என்று, அவர் சத்தியம் செய்ததை நிகழச் செய்து அல்லாஹ் அவரது சத்தியத்தை நிறைவேற்றுவான், «فإن استطعت يا عمر أن يستغفر لك فافعل».\n\nஅந்த மனிதர் உவைஸிடம் வந்து அவரிடம் கூறினார்: எனக்காகப் பாவமன்னிப்புத் தேடுவீராக, உவைஸ் கூறினார்: நீர்தான் மிக அண்மையில் «عهداً بسفر صالح فاستغفر لي», அவர் உமரைச் சந்தித்திருக்கலாம் என்று உவைஸ் உணர்ந்து, அவரிடம் கேட்டார்: நீர் உமரைச் சந்தித்தீரா? அவர் கூறினார்: ஆம், அப்போது உவைஸ் அவருக்காகப் பாவமன்னிப்புத் தேடினார், மக்கள் இந்த விஷயத்தை உணர்ந்து அவரை நோக்கி வந்தனர், எனவே அவர் கூஃபாவிலிருந்து வெளியேறி மக்கள் தம்மை அறியாத வேறோர் இடத்திற்குச் சென்றுவிட்டார்.",
+   "backSentences": [
+    "Umar ibn al-Khattab, when the groups of fighters from the people of Yemen who reinforced the armies of Islam in battle came to him, used to ask them: «أفيكم أويس بن عامر», and so he went on until Uways, may Allah have mercy on him, came, and Umar said to him: Are «أنت أويس بن عامر»?",
+    "He said: Yes; Umar said: Are you from the tribe of «مراد ثم من قرن»?",
+    "He said: Yes; then Umar said to him: Did «كان بك برص» and you were cured «منه إلا موضع درهم»?",
+    "He said: Yes; Umar said: Do you have a mother?",
+    "He said: Yes; so Umar said: I heard the Messenger of Allah, peace and blessings of Allah be upon him, say: «سيأتي عليكم أويس بن عامر», with the groups of fighters «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», and Allah cured him «منه إلا موضع درهم، له والدة هو» dutiful to her, «لو أقسم على الله» for something to happen, Allah would fulfil his oath with the happening of what he swore on, «فإن استطعت يا عمر أن يستغفر لك فافعل»,",
+    "And one does not understand from this his superiority over Umar, nor that Umar is not forgiven, because of the consensus that Umar is better than him, since he is a Tabi'i and the Companion is better than him; what it contains is only the news that Uways is among those whose supplication is answered, and guiding Umar to increase in good and to seize the supplication of one whose answer is hoped for; and this is like what the Prophet commanded us of supplicating for him, sending blessings on him and asking the Wasilah for him, even though the Prophet is the best of the children of Adam.",
+    "Then Umar asked him to seek forgiveness for him, and he sought forgiveness for him; then Umar said to him: What is the place you will go to?",
+    "He said: Kufa; Umar said: Shall «أكتب لك إلى» its governor to give you from the treasury of the Muslims what suffices you?",
+    "Uways said: That I be among the common people and their poor «أحبّ إلي، فلما كان من العام المقبل، حج رجل من» the nobles of Kufa, and he met Umar, and Umar asked him about Uways, and he said: I left him with a humble house and little furniture; Umar said: I heard the Messenger of Allah, peace and blessings of Allah be upon him, say: «سيأتي عليكم أويس بن عامر», with the groups of fighters «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», and Allah cured him «منه إلا موضع درهم، له والدة هو» dutiful to her, «لو أقسم على الله» for something to happen, Allah would fulfil his oath with the happening of what he swore on, «فإن استطعت يا عمر أن يستغفر لك فافعل».",
+    "So that man came to Uways and said to him: Seek forgiveness for me; Uways said: You are nearer «عهداً بسفر صالح فاستغفر لي»; and Uways realised that perhaps he had met Umar, so he said to him: Did you meet Umar?",
+    "He said: Yes; so Uways sought forgiveness for him, and people became aware of this matter and turned to him, so he left Kufa and went to another place where people did not know him."
+   ],
+   "backTranslation": "Umar ibn al-Khattab, when the groups of fighters from the people of Yemen who reinforced the armies of Islam in battle came to him, used to ask them: «أفيكم أويس بن عامر», and so he went on until Uways, may Allah have mercy on him, came, and Umar said to him: Are «أنت أويس بن عامر»? He said: Yes; Umar said: Are you from the tribe of «مراد ثم من قرن»? He said: Yes; then Umar said to him: Did «كان بك برص» and you were cured «منه إلا موضع درهم»? He said: Yes; Umar said: Do you have a mother? He said: Yes; so Umar said: I heard the Messenger of Allah, peace and blessings of Allah be upon him, say: «سيأتي عليكم أويس بن عامر», with the groups of fighters «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», and Allah cured him «منه إلا موضع درهم، له والدة هو» dutiful to her, «لو أقسم على الله» for something to happen, Allah would fulfil his oath with the happening of what he swore on, «فإن استطعت يا عمر أن يستغفر لك فافعل», And one does not understand from this his superiority over Umar, nor that Umar is not forgiven, because of the consensus that Umar is better than him, since he is a Tabi'i and the Companion is better than him; what it contains is only the news that Uways is among those whose supplication is answered, and guiding Umar to increase in good and to seize the supplication of one whose answer is hoped for; and this is like what the Prophet commanded us of supplicating for him, sending blessings on him and asking the Wasilah for him, even though the Prophet is the best of the children of Adam. Then Umar asked him to seek forgiveness for him, and he sought forgiveness for him; then Umar said to him: What is the place you will go to? He said: Kufa; Umar said: Shall «أكتب لك إلى» its governor to give you from the treasury of the Muslims what suffices you? Uways said: That I be among the common people and their poor «أحبّ إلي، فلما كان من العام المقبل، حج رجل من» the nobles of Kufa, and he met Umar, and Umar asked him about Uways, and he said: I left him with a humble house and little furniture; Umar said: I heard the Messenger of Allah, peace and blessings of Allah be upon him, say: «سيأتي عليكم أويس بن عامر», with the groups of fighters «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», and Allah cured him «منه إلا موضع درهم، له والدة هو» dutiful to her, «لو أقسم على الله» for something to happen, Allah would fulfil his oath with the happening of what he swore on, «فإن استطعت يا عمر أن يستغفر لك فافعل». So that man came to Uways and said to him: Seek forgiveness for me; Uways said: You are nearer «عهداً بسفر صالح فاستغفر لي»; and Uways realised that perhaps he had met Umar, so he said to him: Did you meet Umar? He said: Yes; so Uways sought forgiveness for him, and people became aware of this matter and turned to him, so he left Kufa and went to another place where people did not know him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.islam",
+    "s.muslim",
+    "s.nabi",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أفيكم أويس بن عامر",
+    "أنت أويس بن عامر",
+    "مراد ثم من قرن",
+    "كان بك برص",
+    "منه إلا موضع درهم",
+    "سيأتي عليكم أويس بن عامر",
+    "من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص",
+    "منه إلا موضع درهم، له والدة هو",
+    "لو أقسم على الله",
+    "فإن استطعت يا عمر أن يستغفر لك فافعل",
+    "أكتب لك إلى",
+    "أحبّ إلي، فلما كان من العام المقبل، حج رجل من",
+    "سيأتي عليكم أويس بن عامر",
+    "من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص",
+    "منه إلا موضع درهم، له والدة هو",
+    "لو أقسم على الله",
+    "فإن استطعت يا عمر أن يستغفر لك فافعل",
+    "عهداً بسفر صالح فاستغفر لي"
+   ],
+   "keptMore": [
+    {
+     "ar": "أفيكم أويس بن عامر",
+     "why": "speech"
+    },
+    {
+     "ar": "أنت أويس بن عامر",
+     "why": "speech"
+    },
+    {
+     "ar": "مراد ثم من قرن",
+     "why": "speech"
+    },
+    {
+     "ar": "كان بك برص",
+     "why": "speech"
+    },
+    {
+     "ar": "منه إلا موضع درهم",
+     "why": "speech"
+    },
+    {
+     "ar": "سيأتي عليكم أويس بن عامر",
+     "why": "speech"
+    },
+    {
+     "ar": "من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص",
+     "why": "speech"
+    },
+    {
+     "ar": "لو أقسم على الله",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن استطعت يا عمر أن يستغفر لك فافعل",
+     "why": "speech"
+    },
+    {
+     "ar": "سيأتي عليكم أويس بن عامر",
+     "why": "speech"
+    },
+    {
+     "ar": "من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص",
+     "why": "speech"
+    },
+    {
+     "ar": "لو أقسم على الله",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن استطعت يا عمر أن يستغفر لك فافعل",
+     "why": "speech"
+    },
+    {
+     "ar": "أكتب لك إلى",
+     "why": "speech"
+    },
+    {
+     "ar": "عهداً بسفر صالح فاستغفر لي",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is «الصلاة عليه», sending blessings on the Prophet (ஸலவாத்), not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3436:benefits",
+   "hadith": "3436",
+   "field": "benefits",
+   "ar": [
+    "فضل أويس بن عامر وأنه خير التابعين.",
+    "معجزة للنبي -صلى الله عليه وسلم- لما فيه من الإخبار بالأمر قبل وقوعه، وذكر أويسا باسمه، وصفته، وعلامته، واجتماعه بعمر، وإنما يعلم النبي ما أطلعه الله عليه من الغيب فقط.",
+    "ما فعله عمر -رضي الله عنه- تبليغ الشريعة ونشر السنة، والإقرار بالفضل لأهله، والثناء على من لا يُخشى عليه عجب بذلك.",
+    "تواضع عمر -رضي الله عنه- وحرصه على الخير، وهو يومئذ خليفة المسلمين.",
+    "جواز اعتزال الناس إذا خشي المرء على نفسه الفتنة.",
+    "الإنسان بجوهره وليس بمظهره، ولذلك؛ فإن مقياس العباد للناس غير مقياس الحق -تبارك وتعالى-؛ فالناس ينظرون إلى مظاهر الدنيا وزينتها ولذلك يسخرون من المؤمنين، والحق سبحانه ينظر إلى قلوب عباده وأعمالهم.",
+    "الإقرار بالفضل لأهله.",
+    "فضل بر الوالدة وأنه من أفضل القربات.",
+    "طلب الدعاء من الصالحين وإن كان الطالب أفضل، بشرط ألا يدع الطالب الدعاء بنفسه وأن يأمن من حصول فتنة للمطلوب منه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3436",
+   "sentences": [
+    "உவைஸ் இப்னு ஆமிர் அவர்களின் சிறப்பும், அவர் தாபிஈன்களில் சிறந்தவர் என்பதும்.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுக்கு ஓர் அற்புதம்; ஏனெனில் ஒரு காரியம் நிகழும் முன்பே அதை அறிவித்ததும், உவைஸை அவரது பெயர், பண்பு, அடையாளம், உமருடனான அவரது சந்திப்பு ஆகியவற்றுடன் குறிப்பிட்டதும் இதில் உள்ளன; அல்லாஹ் நபிக்கு அறிவித்துக் கொடுத்த மறைவானவற்றை மட்டுமே நபி அறிவார்கள்.",
+    "உமர் ரழியல்லாஹு அன்ஹு அவர்கள் செய்தது, ஷரீஆவை எத்திவைத்தலும் சுன்னாவைப் பரப்புதலும், சிறப்புக்குரியவர்களுக்கு அவர்களின் சிறப்பை ஒப்புக்கொள்வதும், அதனால் தற்பெருமை ஏற்படும் என்று அஞ்சப்படாதவரைப் புகழ்வதும் ஆகும்.",
+    "உமர் ரழியல்லாஹு அன்ஹு அவர்களின் பணிவும் நன்மையின் மீதான அவர்களின் ஆர்வமும், அவர்கள் அன்று முஸ்லிம்களின் கலீஃபாவாக இருந்த நிலையில்.",
+    "ஒருவர் தம்மீது சோதனை ஏற்படும் என்று அஞ்சினால் மக்களை விட்டு ஒதுங்கியிருப்பது ஆகுமானது.",
+    "மனிதன் அவனது உள்ளார்ந்த தன்மையைக் கொண்டே மதிக்கப்படுகிறான், அவனது வெளித்தோற்றத்தைக் கொண்டு அல்ல, எனவே;",
+    "மக்களைப் பற்றிய அடியார்களின் அளவுகோல், உண்மையாளனான அல்லாஹ்வின் -தபாரக வதஆலா- அளவுகோல் அல்ல;",
+    "மக்கள் உலக வாழ்க்கையின் வெளித்தோற்றங்களையும் அதன் அலங்காரத்தையும் பார்க்கின்றனர், அதனால் அவர்கள் முஃமின்களைக் கேலி செய்கின்றனர்; உண்மையாளனான அல்லாஹ் -அவன் தூயவன்- தன் அடியார்களின் உள்ளங்களையும் அவர்களின் செயல்களையும் பார்க்கிறான்.",
+    "சிறப்புக்குரியவர்களுக்கு அவர்களின் சிறப்பை ஒப்புக்கொள்ளுதல்.",
+    "தாய்க்கு நன்மை செய்வதன் சிறப்பும், அது இறைவனை நெருங்கச் செய்யும் சிறந்த செயல்களில் ஒன்று என்பதும்.",
+    "கேட்பவர் சிறந்தவராக இருந்தாலும் நல்லோரிடம் துஆச் செய்யுமாறு கேட்பது; கேட்பவர் தாமே துஆச் செய்வதை விட்டுவிடக் கூடாது, கேட்கப்படுபவருக்குச் சோதனை ஏற்படுவதிலிருந்து பாதுகாப்பு இருக்க வேண்டும் என்ற நிபந்தனையுடன்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10
+   ],
+   "text": [
+    "உவைஸ் இப்னு ஆமிர் அவர்களின் சிறப்பும், அவர் தாபிஈன்களில் சிறந்தவர் என்பதும்.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுக்கு ஓர் அற்புதம்; ஏனெனில் ஒரு காரியம் நிகழும் முன்பே அதை அறிவித்ததும், உவைஸை அவரது பெயர், பண்பு, அடையாளம், உமருடனான அவரது சந்திப்பு ஆகியவற்றுடன் குறிப்பிட்டதும் இதில் உள்ளன; அல்லாஹ் நபிக்கு அறிவித்துக் கொடுத்த மறைவானவற்றை மட்டுமே நபி அறிவார்கள்.",
+    "உமர் ரழியல்லாஹு அன்ஹு அவர்கள் செய்தது, ஷரீஆவை எத்திவைத்தலும் சுன்னாவைப் பரப்புதலும், சிறப்புக்குரியவர்களுக்கு அவர்களின் சிறப்பை ஒப்புக்கொள்வதும், அதனால் தற்பெருமை ஏற்படும் என்று அஞ்சப்படாதவரைப் புகழ்வதும் ஆகும்.",
+    "உமர் ரழியல்லாஹு அன்ஹு அவர்களின் பணிவும் நன்மையின் மீதான அவர்களின் ஆர்வமும், அவர்கள் அன்று முஸ்லிம்களின் கலீஃபாவாக இருந்த நிலையில்.",
+    "ஒருவர் தம்மீது சோதனை ஏற்படும் என்று அஞ்சினால் மக்களை விட்டு ஒதுங்கியிருப்பது ஆகுமானது.",
+    "மனிதன் அவனது உள்ளார்ந்த தன்மையைக் கொண்டே மதிக்கப்படுகிறான், அவனது வெளித்தோற்றத்தைக் கொண்டு அல்ல, எனவே; மக்களைப் பற்றிய அடியார்களின் அளவுகோல், உண்மையாளனான அல்லாஹ்வின் -தபாரக வதஆலா- அளவுகோல் அல்ல; மக்கள் உலக வாழ்க்கையின் வெளித்தோற்றங்களையும் அதன் அலங்காரத்தையும் பார்க்கின்றனர், அதனால் அவர்கள் முஃமின்களைக் கேலி செய்கின்றனர்; உண்மையாளனான அல்லாஹ் -அவன் தூயவன்- தன் அடியார்களின் உள்ளங்களையும் அவர்களின் செயல்களையும் பார்க்கிறான்.",
+    "சிறப்புக்குரியவர்களுக்கு அவர்களின் சிறப்பை ஒப்புக்கொள்ளுதல்.",
+    "தாய்க்கு நன்மை செய்வதன் சிறப்பும், அது இறைவனை நெருங்கச் செய்யும் சிறந்த செயல்களில் ஒன்று என்பதும்.",
+    "கேட்பவர் சிறந்தவராக இருந்தாலும் நல்லோரிடம் துஆச் செய்யுமாறு கேட்பது; கேட்பவர் தாமே துஆச் செய்வதை விட்டுவிடக் கூடாது, கேட்கப்படுபவருக்குச் சோதனை ஏற்படுவதிலிருந்து பாதுகாப்பு இருக்க வேண்டும் என்ற நிபந்தனையுடன்."
+   ],
+   "backSentences": [
+    "The merit of Uways ibn Amir, and that he is the best of the Tabi'un.",
+    "A miracle of the Prophet, peace and blessings of Allah be upon him, for what is in it of telling the matter before it happened, and mentioning Uways by his name, his description, his sign and his meeting with Umar; and the Prophet knows only what Allah has shown him of the unseen.",
+    "What Umar, may Allah be pleased with him, did is conveying the law and spreading the Sunnah, acknowledging merit to its people, and praising one for whom vanity is not feared because of that.",
+    "The humility of Umar, may Allah be pleased with him, and his eagerness for good, while he was at that time the caliph of the Muslims.",
+    "The permissibility of withdrawing from people if a person fears trial for himself.",
+    "A person is worth his essence and not his appearance, and so;",
+    "the measure of the servants for people is not the measure of Allah, the Truth, Blessed and Exalted is He;",
+    "people look at the appearances of this world and its adornment and so mock the believers, while the Truth, Glorified is He, looks at the hearts of His servants and their deeds.",
+    "Acknowledging merit to its people.",
+    "The merit of dutifulness to the mother, and that it is among the best acts that bring one near.",
+    "Asking the righteous for supplication even if the one asking is better, on condition that the one asking does not leave supplicating himself and that he is safe from trial befalling the one asked."
+   ],
+   "backTranslation": "The merit of Uways ibn Amir, and that he is the best of the Tabi'un. A miracle of the Prophet, peace and blessings of Allah be upon him, for what is in it of telling the matter before it happened, and mentioning Uways by his name, his description, his sign and his meeting with Umar; and the Prophet knows only what Allah has shown him of the unseen. What Umar, may Allah be pleased with him, did is conveying the law and spreading the Sunnah, acknowledging merit to its people, and praising one for whom vanity is not feared because of that. The humility of Umar, may Allah be pleased with him, and his eagerness for good, while he was at that time the caliph of the Muslims. The permissibility of withdrawing from people if a person fears trial for himself. A person is worth his essence and not his appearance, and so; the measure of the servants for people is not the measure of Allah, the Truth, Blessed and Exalted is He; people look at the appearances of this world and its adornment and so mock the believers, while the Truth, Glorified is He, looks at the hearts of His servants and their deeds. Acknowledging merit to its people. The merit of dutifulness to the mother, and that it is among the best acts that bring one near. Asking the righteous for supplication even if the one asking is better, on condition that the one asking does not leave supplicating himself and that he is safe from trial befalling the one asked.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.dunya",
+    "s.mumin",
+    "s.muslim",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.subhanahu",
+    "s.sunnah",
+    "s.tabaraka"
+   ],
+   "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -8776,6 +9245,113 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3449:sharh",
+   "hadith": "3449",
+   "field": "sharh",
+   "ar": "سألت معاذة العدوية أم المؤمنين عائشة رضي الله عنها، فقالت: ما بال الحائض تقضي الصوم، ولا تقضي الصلاة؟ \n\nفقالت لها: أأنت من الخوارج الحرورية الذين يكثرون الأسئلة للتَّعَنُّت والتشدد؟ \n\nقلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا الحيض مع النبي صلى الله عليه وسلم، فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "முஃமின்களின் தாய் ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்களிடம் முஆதா அல்-அதவிய்யா கேட்டார்: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»?",
+    "அதற்கு அவர்கள் அவரிடம் கூறினார்கள்: பிடிவாதத்திற்காகவும் கடுமைக்காகவும் அதிகமாகக் கேள்வி கேட்கும் ஹரூரிய்யா கவாரிஜ்களில் நீயும் ஒருத்தியா?",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» மாதவிடாய், நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுடன் இருக்கும்போது, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "முஃமின்களின் தாய் ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்களிடம் முஆதா அல்-அதவிய்யா கேட்டார்: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»?\n\nஅதற்கு அவர்கள் அவரிடம் கூறினார்கள்: பிடிவாதத்திற்காகவும் கடுமைக்காகவும் அதிகமாகக் கேள்வி கேட்கும் ஹரூரிய்யா கவாரிஜ்களில் நீயும் ஒருத்தியா?\n\n«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» மாதவிடாய், நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுடன் இருக்கும்போது, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة».",
+   "backSentences": [
+    "Mu'adhah al-'Adawiyyah asked the Mother of the Believers 'A'ishah, may Allah be pleased with her: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»?",
+    "She said to her: Are you one of the Khawarij, the Haruriyyah, who ask many questions out of obstinacy and harshness?",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» the periods, while with the Prophet, peace and blessings of Allah be upon him, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»."
+   ],
+   "backTranslation": "Mu'adhah al-'Adawiyyah asked the Mother of the Believers 'A'ishah, may Allah be pleased with her: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»? She said to her: Are you one of the Khawarij, the Haruriyyah, who ask many questions out of obstinacy and harshness? «قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» the periods, while with the Prophet, peace and blessings of Allah be upon him, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة».",
+   "glossaryTerms": [
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ما بال الحائض تقضي الصوم، ولا تقضي الصلاة",
+    "قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا",
+    "فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3449:benefits",
+   "hadith": "3449",
+   "field": "benefits",
+   "ar": [
+    "الإنكار على كل من سأل سؤال تعنُّت ومجادلة.",
+    "الحرورية نسبة إلى بلدة قرب الكوفة، اسمها \"حروراء\": طائفة من الخوارج، شبهتها بهم لتشددهم في أمرهم وكثرة مسائلهم وتعنتهم بها.",
+    "تبيين المعلم لمن طلبه للتعلم والاسترشاد.",
+    "الإجابة بالنص أولى؛ لأن عائشة رضي الله عنها لم تتعرض للمعنى الذي سألت عنه السائلة؛ وذلك لأن الإجابة بالنص أقطع للمعارضة.",
+    "التسليم لحكم الله ورسوله صلى الله عليه وسلم وإن لم يعرف العبد الحكمة.",
+    "قال النووي: معنى قول عائشة رضي الله عنها أن طائفة من الخوارج يوجبون على الحائض قضاء الصلاة الفائتة في زمن الحيض وهو خلاف إجماع المسلمين، وهذا الاستفهام الذي استفهمته عائشة هو استفهام إنكار أي: هذه طريقة الحرورية وبئست الطريقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "பிடிவாதத்துடனும் தர்க்கத்துடனும் கேள்வி கேட்கும் ஒவ்வொருவரையும் கண்டித்தல்.",
+    "ஹரூரிய்யா என்பது கூஃபாவுக்கு அருகிலுள்ள ஹரூரா என்ற ஊருடன் தொடர்புபடுத்திய பெயர்: கவாரிஜ்களில் ஒரு பிரிவினர்; அவர்கள் தம் விஷயத்தில் கடுமையாக இருந்ததாலும், அதிகமாகக் கேள்வி கேட்டதாலும், அவற்றில் பிடிவாதம் செய்ததாலும் அவர் அவளை அவர்களுக்கு ஒப்பிட்டார்.",
+    "கற்கவும் வழிகாட்டல் பெறவும் தம்மிடம் கேட்பவருக்கு ஆசிரியர் தெளிவுபடுத்துதல்.",
+    "ஆதாரத்தைக் கொண்டு பதிலளிப்பதே சிறந்தது;",
+    "ஏனெனில் ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்கள், கேட்டவர் கேட்ட காரணத்தைப் பற்றிப் பேசவில்லை;",
+    "அதற்குக் காரணம், ஆதாரத்தைக் கொண்டு பதிலளிப்பது எதிர்ப்பை மிக உறுதியாகத் துண்டிக்கும் என்பதே.",
+    "அடியான் அதன் ஞானத்தை அறியாவிட்டாலும், அல்லாஹ்வும் அவனுடைய தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களும் இட்ட கட்டளைக்குக் கட்டுப்படுதல்.",
+    "நவவீ கூறினார்: ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்களின் கூற்றின் பொருள், கவாரிஜ்களில் ஒரு பிரிவினர் மாதவிடாய்க் காலத்தில் தவறிய தொழுகையை மாதவிடாய்ப் பெண் களாச் செய்வதைக் கடமையாக்குகின்றனர் என்பதாகும்; இது முஸ்லிம்களின் ஏகோபித்த கருத்துக்கு மாற்றமானது; ஆயிஷா கேட்ட இந்தக் கேள்வி மறுப்புக் கேள்வியாகும், அதாவது: இது ஹரூரிய்யாக்களின் வழிமுறை, அது மிகக் கெட்ட வழிமுறை."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "text": [
+    "பிடிவாதத்துடனும் தர்க்கத்துடனும் கேள்வி கேட்கும் ஒவ்வொருவரையும் கண்டித்தல்.",
+    "ஹரூரிய்யா என்பது கூஃபாவுக்கு அருகிலுள்ள ஹரூரா என்ற ஊருடன் தொடர்புபடுத்திய பெயர்: கவாரிஜ்களில் ஒரு பிரிவினர்; அவர்கள் தம் விஷயத்தில் கடுமையாக இருந்ததாலும், அதிகமாகக் கேள்வி கேட்டதாலும், அவற்றில் பிடிவாதம் செய்ததாலும் அவர் அவளை அவர்களுக்கு ஒப்பிட்டார்.",
+    "கற்கவும் வழிகாட்டல் பெறவும் தம்மிடம் கேட்பவருக்கு ஆசிரியர் தெளிவுபடுத்துதல்.",
+    "ஆதாரத்தைக் கொண்டு பதிலளிப்பதே சிறந்தது; ஏனெனில் ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்கள், கேட்டவர் கேட்ட காரணத்தைப் பற்றிப் பேசவில்லை; அதற்குக் காரணம், ஆதாரத்தைக் கொண்டு பதிலளிப்பது எதிர்ப்பை மிக உறுதியாகத் துண்டிக்கும் என்பதே.",
+    "அடியான் அதன் ஞானத்தை அறியாவிட்டாலும், அல்லாஹ்வும் அவனுடைய தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களும் இட்ட கட்டளைக்குக் கட்டுப்படுதல்.",
+    "நவவீ கூறினார்: ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்களின் கூற்றின் பொருள், கவாரிஜ்களில் ஒரு பிரிவினர் மாதவிடாய்க் காலத்தில் தவறிய தொழுகையை மாதவிடாய்ப் பெண் களாச் செய்வதைக் கடமையாக்குகின்றனர் என்பதாகும்; இது முஸ்லிம்களின் ஏகோபித்த கருத்துக்கு மாற்றமானது; ஆயிஷா கேட்ட இந்தக் கேள்வி மறுப்புக் கேள்வியாகும், அதாவது: இது ஹரூரிய்யாக்களின் வழிமுறை, அது மிகக் கெட்ட வழிமுறை."
+   ],
+   "backSentences": [
+    "Rebuking everyone who asks a question out of obstinacy and argument.",
+    "Al-Haruriyyah is a name taken from Harura', a town near Kufa: a sect of the Khawarij; she likened her to them because of their harshness in their affair, their many questions and their obstinacy in them.",
+    "The teacher making things clear to one who asks him in order to learn and be guided.",
+    "Answering with the text is better;",
+    "because 'A'ishah, may Allah be pleased with her, did not address the reason the questioner asked about;",
+    "and that is because answering with the text cuts off objection most decisively.",
+    "Submitting to the command of Allah and His Messenger, peace and blessings of Allah be upon him, even if the servant does not know its wisdom.",
+    "Al-Nawawi said: the meaning of 'A'ishah's words, may Allah be pleased with her, is that a sect of the Khawarij oblige the menstruating woman to make up the prayer missed in the time of menses, and this is against the consensus of the Muslims; and this question 'A'ishah asked is a question of rebuke, i.e. this is the way of the Haruriyyah, and it is a very evil way."
+   ],
+   "backTranslation": "Rebuking everyone who asks a question out of obstinacy and argument. Al-Haruriyyah is a name taken from Harura', a town near Kufa: a sect of the Khawarij; she likened her to them because of their harshness in their affair, their many questions and their obstinacy in them. The teacher making things clear to one who asks him in order to learn and be guided. Answering with the text is better; because 'A'ishah, may Allah be pleased with her, did not address the reason the questioner asked about; and that is because answering with the text cuts off objection most decisively. Submitting to the command of Allah and His Messenger, peace and blessings of Allah be upon him, even if the servant does not know its wisdom. Al-Nawawi said: the meaning of 'A'ishah's words, may Allah be pleased with her, is that a sect of the Khawarij oblige the menstruating woman to make up the prayer missed in the time of menses, and this is against the consensus of the Muslims; and this question 'A'ishah asked is a question of rebuke, i.e. this is the way of the Haruriyyah, and it is a very evil way.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "3463:sharh",
    "hadith": "3463",
    "field": "sharh",
@@ -8978,6 +9554,941 @@
     "s.allah",
     "s.subhanahu",
     "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3473:sharh",
+   "hadith": "3473",
+   "field": "sharh",
+   "ar": "كان الصحابة يرون عمر يحكم على أمور لا تكون ظاهرة واضحة لغيره من الناس، ثم لما تتضح تلك الأمور يظهر أنَّ حكم عمر عليها قبل ظهورها كان موافقا لما وقعت وظهرت في الواقع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3473",
+   "sentences": [
+    "மற்ற மக்களுக்கு வெளிப்படையாகவும் தெளிவாகவும் இல்லாத விஷயங்களில் உமர் தீர்ப்புக் கூறுவதை நபித்தோழர்கள் காண்பார்கள்; பின்னர் அந்த விஷயங்கள் தெளிவாகும்போது, அவை வெளிப்படுவதற்கு முன்பே அவற்றின் மீது உமர் கூறிய தீர்ப்பு, உண்மையில் அவை நிகழ்ந்து வெளிப்பட்டதற்கு ஒத்ததாக இருந்தது என்பது தெரியவரும்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "மற்ற மக்களுக்கு வெளிப்படையாகவும் தெளிவாகவும் இல்லாத விஷயங்களில் உமர் தீர்ப்புக் கூறுவதை நபித்தோழர்கள் காண்பார்கள்; பின்னர் அந்த விஷயங்கள் தெளிவாகும்போது, அவை வெளிப்படுவதற்கு முன்பே அவற்றின் மீது உமர் கூறிய தீர்ப்பு, உண்மையில் அவை நிகழ்ந்து வெளிப்பட்டதற்கு ஒத்ததாக இருந்தது என்பது தெரியவரும்.",
+   "backSentences": [
+    "The Companions used to see Umar judge matters that were not apparent and clear to other people; then, when those matters became clear, it appeared that Umar's judgement on them before they appeared agreed with how they happened and appeared in reality."
+   ],
+   "backTranslation": "The Companions used to see Umar judge matters that were not apparent and clear to other people; then, when those matters became clear, it appeared that Umar's judgement on them before they appeared agreed with how they happened and appeared in reality.",
+   "glossaryTerms": [
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3473:benefits",
+   "hadith": "3473",
+   "field": "benefits",
+   "ar": [
+    "فضل عمر -رضي الله عنه- وفراسته وبيان قوة توقعه وشدة ذكائه، وهذا من فضل الله عليه؛ فإن الله -تعالى- يمنح عبده الصالح مثل ذلك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3473",
+   "sentences": [
+    "உமர் ரழியல்லாஹு அன்ஹு அவர்களின் சிறப்பும் உள்ளுணர்வும், அவர்களின் கணிப்பின் வலிமையையும் கூர்மையான அறிவையும் தெளிவுபடுத்துதலும்; இது அல்லாஹ் அவர்கள் மீது புரிந்த அருளில் உள்ளதாகும்;",
+    "ஏனெனில் உயர்ந்தவனான அல்லாஹ் தன் நல்லடியாருக்கு அது போன்றதை வழங்குகிறான்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "உமர் ரழியல்லாஹு அன்ஹு அவர்களின் சிறப்பும் உள்ளுணர்வும், அவர்களின் கணிப்பின் வலிமையையும் கூர்மையான அறிவையும் தெளிவுபடுத்துதலும்; இது அல்லாஹ் அவர்கள் மீது புரிந்த அருளில் உள்ளதாகும்; ஏனெனில் உயர்ந்தவனான அல்லாஹ் தன் நல்லடியாருக்கு அது போன்றதை வழங்குகிறான்."
+   ],
+   "backSentences": [
+    "The merit of Umar, may Allah be pleased with him, and his insight, and a statement of the strength of his foresight and the sharpness of his intelligence; and this is of Allah's favour upon him;",
+    "for Allah the Exalted grants His righteous servant the like of that."
+   ],
+   "backTranslation": "The merit of Umar, may Allah be pleased with him, and his insight, and a statement of the strength of his foresight and the sharpness of his intelligence; and this is of Allah's favour upon him; for Allah the Exalted grants His righteous servant the like of that.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3492:sharh",
+   "hadith": "3492",
+   "field": "sharh",
+   "ar": "عن أنس بن مالك رضي الله عنه أن رجلًا جاء النبي صلى الله عليه وسلم يريد السفر، فجاء مستأذنًا للسفر طالبًا الزاد؛ فدعا له النبي صلى الله عليه وسلم دعاءً يكون نفعه كالزاد، أن يكون زاده امتثال الأوامر واجتناب النواهي. \nثم كرَّر طلب الزيادة؛ رجاء الخير وبركة الدعاء، فأجابه صلى الله عليه وسلم في طلبه الزيادة؛ تطييبا لقلبه، فقال: وغفر ذنبك.\nثم كرَّر طلب الزيادة رجاء الخير وبركة الدعاء؛ فما كان من المصطفى صلى الله عليه وسلم إلاَّ أن ختم له بخاتمة جميلة جامعة للبر والفلاح، فدعا له أن يسهَّل له خير الدارين في أي مكان حل، وفي أيِّ زمان نزل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3492",
+   "sentences": [
+    "அனஸ் இப்னு மாலிக் ரழியல்லாஹு அன்ஹு அவர்களிடமிருந்து: பயணம் செல்ல நாடிய ஒருவர் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் வந்தார், பயணத்திற்கு அனுமதி கேட்டும் பயண உணவைக் கேட்டும் வந்தார்;",
+    "அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள், பயண உணவைப் போலப் பயனளிக்கும் ஒரு துஆவை அவருக்காகச் செய்தார்கள்: கட்டளைகளை நிறைவேற்றுவதும் தடைகளைத் தவிர்ப்பதும் அவரது பயண உணவாக இருக்கட்டும் என்று.",
+    "பின்னர் அவர் மேலும் தருமாறு கேட்பதைத் திரும்பச் செய்தார்;",
+    "நன்மையையும் துஆவின் பரக்கத்தையும் எதிர்பார்த்து; அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மேலும் தருமாறு அவர் கேட்டதற்கு பதிலளித்தார்கள்;",
+    "அவரது மனதை மகிழ்விப்பதற்காக, அவர்கள் கூறினார்கள்: «وغفر ذنبك».",
+    "பின்னர் நன்மையையும் துஆவின் பரக்கத்தையும் எதிர்பார்த்து அவர் மேலும் தருமாறு கேட்பதைத் திரும்பச் செய்தார்;",
+    "தேர்ந்தெடுக்கப்பட்டவர்களான நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள், நன்மையையும் வெற்றியையும் ஒருங்கிணைக்கும் அழகிய முடிவைக் கொண்டு முடித்து வைத்ததைத் தவிர வேறெதுவும் செய்யவில்லை; அவர் எந்த இடத்தில் தங்கினாலும் எந்த நேரத்தில் வந்தாலும் ஈருலக நன்மையும் அவருக்கு எளிதாக்கப்பட வேண்டும் என்று அவருக்காகத் துஆச் செய்தார்கள்."
+   ],
+   "breaks": [
+    0,
+    2,
+    5
+   ],
+   "text": "அனஸ் இப்னு மாலிக் ரழியல்லாஹு அன்ஹு அவர்களிடமிருந்து: பயணம் செல்ல நாடிய ஒருவர் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் வந்தார், பயணத்திற்கு அனுமதி கேட்டும் பயண உணவைக் கேட்டும் வந்தார்; அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள், பயண உணவைப் போலப் பயனளிக்கும் ஒரு துஆவை அவருக்காகச் செய்தார்கள்: கட்டளைகளை நிறைவேற்றுவதும் தடைகளைத் தவிர்ப்பதும் அவரது பயண உணவாக இருக்கட்டும் என்று.\n\nபின்னர் அவர் மேலும் தருமாறு கேட்பதைத் திரும்பச் செய்தார்; நன்மையையும் துஆவின் பரக்கத்தையும் எதிர்பார்த்து; அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மேலும் தருமாறு அவர் கேட்டதற்கு பதிலளித்தார்கள்; அவரது மனதை மகிழ்விப்பதற்காக, அவர்கள் கூறினார்கள்: «وغفر ذنبك».\n\nபின்னர் நன்மையையும் துஆவின் பரக்கத்தையும் எதிர்பார்த்து அவர் மேலும் தருமாறு கேட்பதைத் திரும்பச் செய்தார்; தேர்ந்தெடுக்கப்பட்டவர்களான நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள், நன்மையையும் வெற்றியையும் ஒருங்கிணைக்கும் அழகிய முடிவைக் கொண்டு முடித்து வைத்ததைத் தவிர வேறெதுவும் செய்யவில்லை; அவர் எந்த இடத்தில் தங்கினாலும் எந்த நேரத்தில் வந்தாலும் ஈருலக நன்மையும் அவருக்கு எளிதாக்கப்பட வேண்டும் என்று அவருக்காகத் துஆச் செய்தார்கள்.",
+   "backSentences": [
+    "From Anas ibn Malik, may Allah be pleased with him, that a man came to the Prophet, peace and blessings of Allah be upon him, wanting to travel, so he came asking permission for travel and asking for provision;",
+    "so the Prophet, peace and blessings of Allah be upon him, made for him a supplication whose benefit would be like provision: that his provision be obeying the commands and avoiding what is forbidden.",
+    "Then he repeated the request for more;",
+    "hoping for good and the blessing of supplication, so the Prophet, peace and blessings of Allah be upon him, answered him in his request for more;",
+    "to comfort his heart, and he said: «وغفر ذنبك».",
+    "Then he repeated the request for more, hoping for good and the blessing of supplication;",
+    "and the Chosen One, peace and blessings of Allah be upon him, did nothing but close for him with a beautiful close gathering righteousness and success, and supplicated for him that the good of the two abodes be made easy for him wherever he stopped and at whatever time he came."
+   ],
+   "backTranslation": "From Anas ibn Malik, may Allah be pleased with him, that a man came to the Prophet, peace and blessings of Allah be upon him, wanting to travel, so he came asking permission for travel and asking for provision; so the Prophet, peace and blessings of Allah be upon him, made for him a supplication whose benefit would be like provision: that his provision be obeying the commands and avoiding what is forbidden. Then he repeated the request for more; hoping for good and the blessing of supplication, so the Prophet, peace and blessings of Allah be upon him, answered him in his request for more; to comfort his heart, and he said: «وغفر ذنبك». Then he repeated the request for more, hoping for good and the blessing of supplication; and the Chosen One, peace and blessings of Allah be upon him, did nothing but close for him with a beautiful close gathering righteousness and success, and supplicated for him that the good of the two abodes be made easy for him wherever he stopped and at whatever time he came.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "وغفر ذنبك"
+   ],
+   "keptMore": [
+    {
+     "ar": "وغفر ذنبك",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3492:benefits",
+   "hadith": "3492",
+   "field": "benefits",
+   "ar": [
+    "استحباب أن يدعو الإخوة لأخيهم المسافر بما ورد في هذا الحديث أو بجوامع الخير، وأن يزيدوه متى طلب منهم ذلك تطييبا لقلبه.",
+    "أعظم ما يوصي به العبد أخاه المسلم تقوى الله.",
+    "استحباب الاستزادة من الدعاء.",
+    "استحباب زيادة الخير باستكثار الدعاء من أهل الصلاح.",
+    "استحباب استئذان الرسول -صلى الله عليه وسلم- في السفر وإعلامه بذلك .",
+    "حرص الصحابة - رضي الله عنهم- على دعاء الرسول -صلى الله عليه وسلم لهم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3492",
+   "sentences": [
+    "பயணம் செல்லும் தம் சகோதரருக்காக, இந்த ஹதீஸில் வந்துள்ளதைக் கொண்டோ நன்மையின் விரிவான வார்த்தைகளைக் கொண்டோ சகோதரர்கள் துஆச் செய்வதும், அவர் அதைக் கேட்கும்போதெல்லாம் அவரது மனதை மகிழ்விப்பதற்காக மேலும் அதிகப்படுத்துவதும் விரும்பத்தக்கதாகும்.",
+    "ஓர் அடியான் தன் முஸ்லிம் சகோதரருக்குச் செய்யும் உபதேசங்களில் மிகப் பெரியது அல்லாஹ்வை அஞ்சுவதாகும்.",
+    "அதிகமாகத் துஆச் செய்யுமாறு கேட்பது விரும்பத்தக்கதாகும்.",
+    "நல்லோரிடம் அதிகமாகத் துஆக் கேட்பதன் மூலம் நன்மையை அதிகப்படுத்துவது விரும்பத்தக்கதாகும்.",
+    "பயணம் செல்வதற்குத் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் அனுமதி கேட்பதும் அதைப் பற்றி அவர்களுக்கு அறிவிப்பதும் விரும்பத்தக்கதாகும்.",
+    "தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தங்களுக்காகத் துஆச் செய்வதில் நபித்தோழர்கள் -ரழியல்லாஹு அன்ஹும்- கொண்டிருந்த ஆர்வம்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "பயணம் செல்லும் தம் சகோதரருக்காக, இந்த ஹதீஸில் வந்துள்ளதைக் கொண்டோ நன்மையின் விரிவான வார்த்தைகளைக் கொண்டோ சகோதரர்கள் துஆச் செய்வதும், அவர் அதைக் கேட்கும்போதெல்லாம் அவரது மனதை மகிழ்விப்பதற்காக மேலும் அதிகப்படுத்துவதும் விரும்பத்தக்கதாகும்.",
+    "ஓர் அடியான் தன் முஸ்லிம் சகோதரருக்குச் செய்யும் உபதேசங்களில் மிகப் பெரியது அல்லாஹ்வை அஞ்சுவதாகும்.",
+    "அதிகமாகத் துஆச் செய்யுமாறு கேட்பது விரும்பத்தக்கதாகும்.",
+    "நல்லோரிடம் அதிகமாகத் துஆக் கேட்பதன் மூலம் நன்மையை அதிகப்படுத்துவது விரும்பத்தக்கதாகும்.",
+    "பயணம் செல்வதற்குத் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் அனுமதி கேட்பதும் அதைப் பற்றி அவர்களுக்கு அறிவிப்பதும் விரும்பத்தக்கதாகும்.",
+    "தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தங்களுக்காகத் துஆச் செய்வதில் நபித்தோழர்கள் -ரழியல்லாஹு அன்ஹும்- கொண்டிருந்த ஆர்வம்."
+   ],
+   "backSentences": [
+    "The recommendation that brothers supplicate for their travelling brother with what came in this hadith or with comprehensive words of good, and that they give him more whenever he asks them for that, to comfort his heart.",
+    "The greatest thing a servant enjoins on his Muslim brother is the fear of Allah.",
+    "The recommendation of asking for more supplication.",
+    "The recommendation of increasing good by asking much for supplication from the righteous.",
+    "The recommendation of asking the Messenger, peace and blessings of Allah be upon him, for permission to travel and informing him of it.",
+    "The eagerness of the Companions, may Allah be pleased with them, for the supplication of the Messenger, peace and blessings of Allah be upon him, for them."
+   ],
+   "backTranslation": "The recommendation that brothers supplicate for their travelling brother with what came in this hadith or with comprehensive words of good, and that they give him more whenever he asks them for that, to comfort his heart. The greatest thing a servant enjoins on his Muslim brother is the fear of Allah. The recommendation of asking for more supplication. The recommendation of increasing good by asking much for supplication from the righteous. The recommendation of asking the Messenger, peace and blessings of Allah be upon him, for permission to travel and informing him of it. The eagerness of the Companions, may Allah be pleased with them, for the supplication of the Messenger, peace and blessings of Allah be upon him, for them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3493:sharh",
+   "hadith": "3493",
+   "field": "sharh",
+   "ar": "كان ابن عمر رضي الله عنهما إذا خرج إلى مكة حاجا يكون معه حمار يَتروَّح عليه إذا مل الركوب على الراحلة -أي البعير- فيستريح على هذا الحمار ثم يركب الراحلة.\nوفي يوم من الأيام لقيه أعرابي فسأله ابن عمر: أنت فلان ابن فلان؟ قال: نعم، فنزل عن الحمار وقال: خذ هذا اركب عليه، وأعطاه عمامة كان قد شد بها رأسه، وقال لهذا الأعرابي: اشدد رأسك بهذا.\nفقيل لعبد الله بن عمر: أصلحك الله أو غفر الله لك! إنهم الأعراب، والأعراب يرضون بدون ذلك، يعنون: كيف تنزل أنت عن الحمار تمشي على قدميك، وتعطيه عمامتك التي تشد بها رأسك، وهو أعرابي يرضى بأقل من ذلك.\nفقال: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: يعني أن أبر البر إذا مات أبو الرجل أو أمه أو أحد من أقاربه أن تَبُرَّ أهل وُدِّهِ، يعني ليس صديقه فقط بل حتى أقارب صديقه.\nوقوله:7و \"إِنَّ أبا هذا كان صديقا لعمر\" أي: لعمر بن الخطاب أبيه، فلما كان صديقا لأبيه؛ أكرمه برًّا بأبيه عمر رضي الله عنه .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3493",
+   "sentences": [
+    "இப்னு உமர் ரழியல்லாஹு அன்ஹுமா அவர்கள் ஹஜ் செய்வதற்காக «خرج إلى مكة» என்றால், «حمار يَتروَّح عليه إذا مل الركوب» அவர்களுடன் இருக்கும், அதாவது வாகனமான ஒட்டகத்தில் பயணிப்பது; அந்தக் கழுதையின் மீது ஓய்வெடுத்துவிட்டுப் பின்னர் ஒட்டகத்தில் ஏறுவார்கள்.",
+    "ஒரு நாள் ஒரு கிராமவாசி அவர்களைச் சந்தித்தார், இப்னு உமர் அவரிடம் கேட்டார்கள்: «أنت فلان ابن فلان»?",
+    "அவர் கூறினார்: ஆம், அப்போது அவர்கள் கழுதையிலிருந்து இறங்கி: «خذ هذا اركب عليه» என்று கூறி, தமது தலையைக் கட்டியிருந்த தலைப்பாகையையும் அவருக்குக் கொடுத்து, அந்தக் கிராமவாசியிடம்: «اشدد رأسك بهذا» என்று கூறினார்கள்.",
+    "அப்போது அப்துல்லாஹ் இப்னு உமர் அவர்களிடம் கூறப்பட்டது: «أصلحك الله أو غفر الله لك».",
+    "«إنهم الأعراب», கிராமவாசிகள் அதைவிடக் குறைவானதைக் கொண்டே திருப்தியடைவார்கள்; அவர்கள் கருதியது: நீங்கள் எப்படிக் கழுதையிலிருந்து இறங்கி உங்கள் கால்களால் நடந்து, உங்கள் தலையைக் கட்டும் உங்கள் தலைப்பாகையையும் அவருக்குக் கொடுக்கிறீர்கள், அவரோ அதைவிடக் குறைவானதைக் கொண்டு திருப்தியடையும் கிராமவாசியாக இருக்கும் நிலையில்.",
+    "அப்போது அவர்கள் கூறினார்கள்: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: அதாவது ஒருவரின் தந்தையோ தாயோ உறவினர்களில் ஒருவரோ இறந்துவிட்டால், நற்செயல்களில் மிகச் சிறந்தது அவர் நேசித்தவர்களுக்கு நன்மை செய்வதாகும்; அதாவது அவரது நண்பருக்கு மட்டுமல்ல, நண்பரின் உறவினர்களுக்கும் கூட.",
+    "«إِنَّ أبا هذا كان صديقا لعمر» என்ற அவர்களின் கூற்று, அதாவது: தம் தந்தை உமர் இப்னுல் கத்தாபுக்கு; அவர் தம் தந்தையின் நண்பராக இருந்ததால்;",
+    "தம் தந்தை உமர் ரழியல்லாஹு அன்ஹு அவர்களுக்குச் செய்யும் நன்மையாக அவரைக் கண்ணியப்படுத்தினார்கள்."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5,
+    6
+   ],
+   "text": "இப்னு உமர் ரழியல்லாஹு அன்ஹுமா அவர்கள் ஹஜ் செய்வதற்காக «خرج إلى مكة» என்றால், «حمار يَتروَّح عليه إذا مل الركوب» அவர்களுடன் இருக்கும், அதாவது வாகனமான ஒட்டகத்தில் பயணிப்பது; அந்தக் கழுதையின் மீது ஓய்வெடுத்துவிட்டுப் பின்னர் ஒட்டகத்தில் ஏறுவார்கள்.\n\nஒரு நாள் ஒரு கிராமவாசி அவர்களைச் சந்தித்தார், இப்னு உமர் அவரிடம் கேட்டார்கள்: «أنت فلان ابن فلان»? அவர் கூறினார்: ஆம், அப்போது அவர்கள் கழுதையிலிருந்து இறங்கி: «خذ هذا اركب عليه» என்று கூறி, தமது தலையைக் கட்டியிருந்த தலைப்பாகையையும் அவருக்குக் கொடுத்து, அந்தக் கிராமவாசியிடம்: «اشدد رأسك بهذا» என்று கூறினார்கள்.\n\nஅப்போது அப்துல்லாஹ் இப்னு உமர் அவர்களிடம் கூறப்பட்டது: «أصلحك الله أو غفر الله لك». «إنهم الأعراب», கிராமவாசிகள் அதைவிடக் குறைவானதைக் கொண்டே திருப்தியடைவார்கள்; அவர்கள் கருதியது: நீங்கள் எப்படிக் கழுதையிலிருந்து இறங்கி உங்கள் கால்களால் நடந்து, உங்கள் தலையைக் கட்டும் உங்கள் தலைப்பாகையையும் அவருக்குக் கொடுக்கிறீர்கள், அவரோ அதைவிடக் குறைவானதைக் கொண்டு திருப்தியடையும் கிராமவாசியாக இருக்கும் நிலையில்.\n\nஅப்போது அவர்கள் கூறினார்கள்: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: அதாவது ஒருவரின் தந்தையோ தாயோ உறவினர்களில் ஒருவரோ இறந்துவிட்டால், நற்செயல்களில் மிகச் சிறந்தது அவர் நேசித்தவர்களுக்கு நன்மை செய்வதாகும்; அதாவது அவரது நண்பருக்கு மட்டுமல்ல, நண்பரின் உறவினர்களுக்கும் கூட.\n\n«إِنَّ أبا هذا كان صديقا لعمر» என்ற அவர்களின் கூற்று, அதாவது: தம் தந்தை உமர் இப்னுல் கத்தாபுக்கு; அவர் தம் தந்தையின் நண்பராக இருந்ததால்; தம் தந்தை உமர் ரழியல்லாஹு அன்ஹு அவர்களுக்குச் செய்யும் நன்மையாக அவரைக் கண்ணியப்படுத்தினார்கள்.",
+   "backSentences": [
+    "Ibn Umar, may Allah be pleased with them both, when he «خرج إلى مكة» for Hajj, would have with him a «حمار يَتروَّح عليه إذا مل الركوب», i.e. riding the mount, the camel; so he would rest on this donkey and then ride the mount again.",
+    "One day a Bedouin met him, and Ibn Umar asked him: «أنت فلان ابن فلان»?",
+    "He said: Yes; so he got down from the donkey and said: «خذ هذا اركب عليه», and gave him a turban with which he had tied his head, and said to this Bedouin: «اشدد رأسك بهذا».",
+    "It was said to Abdullah ibn Umar: «أصلحك الله أو غفر الله لك».",
+    "«إنهم الأعراب», and the Bedouins are content with less than that; they mean: how do you get down from the donkey and walk on your feet, and give him your turban with which you tie your head, while he is a Bedouin content with less than that.",
+    "So he said: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: meaning that the highest piety, when a man's father or mother or one of his relatives dies, is to be dutiful to the people he loved; meaning not only his friend but even his friend's relatives.",
+    "And his words «إِنَّ أبا هذا كان صديقا لعمر», i.e. to Umar ibn al-Khattab, his father; so since he was a friend of his father;",
+    "he honoured him out of dutifulness to his father Umar, may Allah be pleased with him."
+   ],
+   "backTranslation": "Ibn Umar, may Allah be pleased with them both, when he «خرج إلى مكة» for Hajj, would have with him a «حمار يَتروَّح عليه إذا مل الركوب», i.e. riding the mount, the camel; so he would rest on this donkey and then ride the mount again. One day a Bedouin met him, and Ibn Umar asked him: «أنت فلان ابن فلان»? He said: Yes; so he got down from the donkey and said: «خذ هذا اركب عليه», and gave him a turban with which he had tied his head, and said to this Bedouin: «اشدد رأسك بهذا». It was said to Abdullah ibn Umar: «أصلحك الله أو غفر الله لك». «إنهم الأعراب», and the Bedouins are content with less than that; they mean: how do you get down from the donkey and walk on your feet, and give him your turban with which you tie your head, while he is a Bedouin content with less than that. So he said: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: meaning that the highest piety, when a man's father or mother or one of his relatives dies, is to be dutiful to the people he loved; meaning not only his friend but even his friend's relatives. And his words «إِنَّ أبا هذا كان صديقا لعمر», i.e. to Umar ibn al-Khattab, his father; so since he was a friend of his father; he honoured him out of dutifulness to his father Umar, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.ra"
+   ],
+   "keptArabic": [
+    "خرج إلى مكة",
+    "حمار يَتروَّح عليه إذا مل الركوب",
+    "أنت فلان ابن فلان",
+    "خذ هذا اركب عليه",
+    "اشدد رأسك بهذا",
+    "أصلحك الله أو غفر الله لك",
+    "إنهم الأعراب",
+    "إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه",
+    "إِنَّ أبا هذا كان صديقا لعمر"
+   ],
+   "keptMore": [
+    {
+     "ar": "خرج إلى مكة",
+     "why": "sentence"
+    },
+    {
+     "ar": "حمار يَتروَّح عليه إذا مل الركوب",
+     "why": "sentence"
+    },
+    {
+     "ar": "أنت فلان ابن فلان",
+     "why": "speech"
+    },
+    {
+     "ar": "خذ هذا اركب عليه",
+     "why": "speech"
+    },
+    {
+     "ar": "اشدد رأسك بهذا",
+     "why": "speech"
+    },
+    {
+     "ar": "أصلحك الله أو غفر الله لك",
+     "why": "speech"
+    },
+    {
+     "ar": "إنهم الأعراب",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.allah": "«الله» here is inside the name «عبد الله» (Abdullah ibn Umar), given as the name அப்துல்லாஹ்"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3493:benefits",
+   "hadith": "3493",
+   "field": "benefits",
+   "ar": [
+    "من بر الرجل بوالده أن يحب أصحابه بعد موته ويحسن إليهم.",
+    "تعليم أدب الدعاء المتضمن اللطف في العتاب في قولهم: غفر الله لك، وأصلحك الله، وهذا أدب القرآن المستفاد من قوله تعالى: (عَفَا اللَّهُ عَنْكَ لِمَ أَذِنْتَ لَهُمْ حَتَّى يَتَبَيَّنَ لَكَ الَّذِينَ صَدَقُوا وَتَعْلَمَ الْكَاذِبِينَ)، التوبة: (43).",
+    "في وصف أصحاب ابن عمر للأعراب بأنهم يرضون باليسير؛ دلالة على تأثر الإنسان ببيئته؛ فالأعراب أهل كفاف فلذلك يقنعون باليسير.",
+    "كثرة فضائل عبد الله بن عمر، فمنها شدة وفائه وحبه لأبيه، ووَصْلِ أحبائه بعد موته، واستجابته لسنة رسول الله -صلى الله عليه وسلم-، وإنفاقه من طِيب ماله، وإيثاره غيره على نفسه.",
+    "امتثال الصحابة -رضي الله عنهم-، ورغبتهم في الخير ومسارعتهم إليه.",
+    "من تمام بر الوالدين صِلة أصدقائهما بعد موتهما، وصورة ذلك: أنَّه إذا كان لأبيك أو أمك أحد بينهم وبينه وُدٌّ فأكرمه، كذلك إذا كان هناك نسوة صديقات لأمك؛ فأكرم هؤلاء النسوة، وإذا كان رجال أصدقاء لأبيك؛ فأكرم هؤلاء الرجال، فإن هذا من البر بهما، ويحصل بالقليل، فمن لم يجد فبالزيارة أو الكلمة الطيبة.",
+    "سعة رحمة الله -عز وجل-، حيث إنَّ البِرَّ بابه واسع لا يختص بالوالد والأم فقط؛ بل حتى أصدقاء الوالد وأصدقاء الأم، إذا أحسنت إليهم فإِنَّما بررت والديك فتثاب ثواب البار بوالديه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3493",
+   "sentences": [
+    "ஒருவர் தம் தந்தைக்குச் செய்யும் நன்மைகளில் ஒன்று, தந்தையின் மரணத்திற்குப் பின் அவரது தோழர்களை நேசித்து அவர்களுக்கு நன்மை செய்வதாகும்.",
+    "கண்டிப்பதில் மென்மையை உள்ளடக்கிய துஆவின் ஒழுக்கத்தைக் கற்பித்தல், அவர்களின் இந்தக் கூற்றில்: «غفر الله لك، وأصلحك الله»; இது உயர்ந்தவனான அல்லாஹ்வின் இந்த வசனத்திலிருந்து பெறப்படும், குர்ஆன் கற்றுத்தரும் ஒழுக்கமாகும்: \"அல்லாஹ் உம்மை மன்னிப்பான்! (அவர்களில்) உண்மை உரைத்தவர்கள் (எவர்கள் என்று) உமக்குத் தெளிவாகின்ற வரை; இன்னும், பொய்யர்களை(யும் அவர்கள் யாரென்று) நீர் அறிகின்ற வரை ஏன் அவர்களுக்கு அனுமதியளித்தீர்?\" [9:43].",
+    "இப்னு உமரின் தோழர்கள் கிராமவாசிகளைக் குறைவானதைக் கொண்டு திருப்தியடைபவர்கள் என்று வர்ணித்ததில்;",
+    "மனிதன் தன் சூழலால் பாதிக்கப்படுகிறான் என்பதற்கு ஆதாரம் உள்ளது;",
+    "கிராமவாசிகள் அடிப்படைத் தேவை மட்டும் உள்ளவர்கள், எனவே அவர்கள் குறைவானதைக் கொண்டு திருப்தியடைகின்றனர்.",
+    "அப்துல்லாஹ் இப்னு உமர் அவர்களின் சிறப்புகள் அதிகம்; அவற்றில்: தம் தந்தை மீதான அவர்களின் கடுமையான விசுவாசமும் அன்பும், தந்தையின் மரணத்திற்குப் பின் அவர் நேசித்தவர்களுடன் உறவைப் பேணுதலும், அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் சுன்னாவுக்குப் பதிலளித்தலும், தமது சிறந்த செல்வத்திலிருந்து செலவு செய்தலும், பிறரைத் தம்மை விட முன்னுரிமைப்படுத்துதலும்.",
+    "நபித்தோழர்கள் -ரழியல்லாஹு அன்ஹும்- கட்டுப்பட்டு நடந்ததும், நன்மையின் மீதான அவர்களின் விருப்பமும் அதை நோக்கி அவர்கள் விரைந்ததும்.",
+    "பெற்றோரின் மரணத்திற்குப் பின் அவர்களின் நண்பர்களுடன் உறவைப் பேணுவது பெற்றோருக்குச் செய்யும் நன்மையின் பூரணத்துவத்தில் உள்ளதாகும்; அதன் வடிவம்: உம் தந்தைக்கோ தாய்க்கோ அன்புத் தொடர்பு இருந்த ஒருவர் இருந்தால் அவரைக் கண்ணியப்படுத்துவீராக, அவ்வாறே உம் தாயின் தோழிகளான பெண்கள் இருந்தால்;",
+    "அந்தப் பெண்களைக் கண்ணியப்படுத்துவீராக, உம் தந்தையின் நண்பர்களான ஆண்கள் இருந்தால்;",
+    "அந்த ஆண்களைக் கண்ணியப்படுத்துவீராக, ஏனெனில் இது அவர்களுக்குச் செய்யும் நன்மையாகும், சிறியதைக் கொண்டும் இது நிறைவேறும்; எதையும் பெறாதவர் சந்திப்பதன் மூலமோ நல்ல வார்த்தையின் மூலமோ செய்யலாம்.",
+    "அல்லாஹ் -அஸ்ஸ வஜல்ல- வின் கருணையின் விசாலம்; ஏனெனில் நன்மையின் வாசல் விசாலமானது, அது தந்தைக்கும் தாய்க்கும் மட்டும் உரியதல்ல;",
+    "மாறாகத் தந்தையின் நண்பர்களுக்கும் தாயின் தோழிகளுக்கும் கூட; அவர்களுக்கு நீர் நன்மை செய்தால் உம் பெற்றோருக்கு நன்மை செய்தவராவீர், எனவே தம் பெற்றோருக்கு நன்மை செய்பவரின் கூலி உமக்கு வழங்கப்படும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": [
+    "ஒருவர் தம் தந்தைக்குச் செய்யும் நன்மைகளில் ஒன்று, தந்தையின் மரணத்திற்குப் பின் அவரது தோழர்களை நேசித்து அவர்களுக்கு நன்மை செய்வதாகும்.",
+    "கண்டிப்பதில் மென்மையை உள்ளடக்கிய துஆவின் ஒழுக்கத்தைக் கற்பித்தல், அவர்களின் இந்தக் கூற்றில்: «غفر الله لك، وأصلحك الله»; இது உயர்ந்தவனான அல்லாஹ்வின் இந்த வசனத்திலிருந்து பெறப்படும், குர்ஆன் கற்றுத்தரும் ஒழுக்கமாகும்: \"அல்லாஹ் உம்மை மன்னிப்பான்! (அவர்களில்) உண்மை உரைத்தவர்கள் (எவர்கள் என்று) உமக்குத் தெளிவாகின்ற வரை; இன்னும், பொய்யர்களை(யும் அவர்கள் யாரென்று) நீர் அறிகின்ற வரை ஏன் அவர்களுக்கு அனுமதியளித்தீர்?\" [9:43].",
+    "இப்னு உமரின் தோழர்கள் கிராமவாசிகளைக் குறைவானதைக் கொண்டு திருப்தியடைபவர்கள் என்று வர்ணித்ததில்; மனிதன் தன் சூழலால் பாதிக்கப்படுகிறான் என்பதற்கு ஆதாரம் உள்ளது; கிராமவாசிகள் அடிப்படைத் தேவை மட்டும் உள்ளவர்கள், எனவே அவர்கள் குறைவானதைக் கொண்டு திருப்தியடைகின்றனர்.",
+    "அப்துல்லாஹ் இப்னு உமர் அவர்களின் சிறப்புகள் அதிகம்; அவற்றில்: தம் தந்தை மீதான அவர்களின் கடுமையான விசுவாசமும் அன்பும், தந்தையின் மரணத்திற்குப் பின் அவர் நேசித்தவர்களுடன் உறவைப் பேணுதலும், அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் சுன்னாவுக்குப் பதிலளித்தலும், தமது சிறந்த செல்வத்திலிருந்து செலவு செய்தலும், பிறரைத் தம்மை விட முன்னுரிமைப்படுத்துதலும்.",
+    "நபித்தோழர்கள் -ரழியல்லாஹு அன்ஹும்- கட்டுப்பட்டு நடந்ததும், நன்மையின் மீதான அவர்களின் விருப்பமும் அதை நோக்கி அவர்கள் விரைந்ததும்.",
+    "பெற்றோரின் மரணத்திற்குப் பின் அவர்களின் நண்பர்களுடன் உறவைப் பேணுவது பெற்றோருக்குச் செய்யும் நன்மையின் பூரணத்துவத்தில் உள்ளதாகும்; அதன் வடிவம்: உம் தந்தைக்கோ தாய்க்கோ அன்புத் தொடர்பு இருந்த ஒருவர் இருந்தால் அவரைக் கண்ணியப்படுத்துவீராக, அவ்வாறே உம் தாயின் தோழிகளான பெண்கள் இருந்தால்; அந்தப் பெண்களைக் கண்ணியப்படுத்துவீராக, உம் தந்தையின் நண்பர்களான ஆண்கள் இருந்தால்; அந்த ஆண்களைக் கண்ணியப்படுத்துவீராக, ஏனெனில் இது அவர்களுக்குச் செய்யும் நன்மையாகும், சிறியதைக் கொண்டும் இது நிறைவேறும்; எதையும் பெறாதவர் சந்திப்பதன் மூலமோ நல்ல வார்த்தையின் மூலமோ செய்யலாம்.",
+    "அல்லாஹ் -அஸ்ஸ வஜல்ல- வின் கருணையின் விசாலம்; ஏனெனில் நன்மையின் வாசல் விசாலமானது, அது தந்தைக்கும் தாய்க்கும் மட்டும் உரியதல்ல; மாறாகத் தந்தையின் நண்பர்களுக்கும் தாயின் தோழிகளுக்கும் கூட; அவர்களுக்கு நீர் நன்மை செய்தால் உம் பெற்றோருக்கு நன்மை செய்தவராவீர், எனவே தம் பெற்றோருக்கு நன்மை செய்பவரின் கூலி உமக்கு வழங்கப்படும்."
+   ],
+   "backSentences": [
+    "Of a man's dutifulness to his father is that he loves his companions after his death and does good to them.",
+    "Teaching the manners of supplication that contain gentleness in reproach, in their saying: «غفر الله لك، وأصلحك الله»; and this is the manners of the Quran taken from the saying of Allah the Exalted: \"Allah has pardoned you; why did you give them leave until it became clear to you who were truthful and you knew the liars?\" [9:43].",
+    "In the description by Ibn Umar's companions of the Bedouins as content with little;",
+    "is an indication that a person is affected by his environment;",
+    "for the Bedouins are people of bare sufficiency, so they are content with little.",
+    "The many merits of Abdullah ibn Umar, among them his great loyalty and love for his father, his keeping ties with those his father loved after his death, his response to the Sunnah of the Messenger of Allah, peace and blessings of Allah be upon him, his spending from the best of his wealth, and his preferring others over himself.",
+    "The Companions' obedience, may Allah be pleased with them, and their desire for good and hastening to it.",
+    "Of the completeness of dutifulness to parents is keeping ties with their friends after their death; and its form: if your father or mother had someone with whom there was affection, honour him; likewise if there are women who were friends of your mother;",
+    "honour these women; and if there are men who were friends of your father;",
+    "honour these men, for this is part of dutifulness to them, and it is achieved with little; whoever finds nothing, then by a visit or a good word.",
+    "The vastness of the mercy of Allah, Mighty and Majestic, in that the door of dutifulness is wide and not limited to the father and the mother only;",
+    "but even the father's friends and the mother's friends: if you do good to them, you have been dutiful to your parents, and you are rewarded with the reward of one dutiful to his parents."
+   ],
+   "backTranslation": "Of a man's dutifulness to his father is that he loves his companions after his death and does good to them. Teaching the manners of supplication that contain gentleness in reproach, in their saying: «غفر الله لك، وأصلحك الله»; and this is the manners of the Quran taken from the saying of Allah the Exalted: \"Allah has pardoned you; why did you give them leave until it became clear to you who were truthful and you knew the liars?\" [9:43]. In the description by Ibn Umar's companions of the Bedouins as content with little; is an indication that a person is affected by his environment; for the Bedouins are people of bare sufficiency, so they are content with little. The many merits of Abdullah ibn Umar, among them his great loyalty and love for his father, his keeping ties with those his father loved after his death, his response to the Sunnah of the Messenger of Allah, peace and blessings of Allah be upon him, his spending from the best of his wealth, and his preferring others over himself. The Companions' obedience, may Allah be pleased with them, and their desire for good and hastening to it. Of the completeness of dutifulness to parents is keeping ties with their friends after their death; and its form: if your father or mother had someone with whom there was affection, honour him; likewise if there are women who were friends of your mother; honour these women; and if there are men who were friends of your father; honour these men, for this is part of dutifulness to them, and it is achieved with little; whoever finds nothing, then by a visit or a good word. The vastness of the mercy of Allah, Mighty and Majestic, in that the door of dutifulness is wide and not limited to the father and the mother only; but even the father's friends and the mother's friends: if you do good to them, you have been dutiful to your parents, and you are rewarded with the reward of one dutiful to his parents.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.dua",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "غفر الله لك، وأصلحك الله"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "عَفَا اللَّهُ عَنْكَ لِمَ أَذِنْتَ لَهُمْ حَتَّى يَتَبَيَّنَ لَكَ الَّذِينَ صَدَقُوا وَتَعْلَمَ الْكَاذِبِينَ",
+     "sura": 9,
+     "aya": 43,
+     "whole": true,
+     "sourceKey": "tamil_omar",
+     "text": "அல்லாஹ் உம்மை மன்னிப்பான்! (அவர்களில்) உண்மை உரைத்தவர்கள் (எவர்கள் என்று) உமக்குத் தெளிவாகின்ற வரை; இன்னும், பொய்யர்களை(யும் அவர்கள் யாரென்று) நீர் அறிகின்ற வரை ஏன் அவர்களுக்கு அனுமதியளித்தீர்?"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "غفر الله لك، وأصلحك الله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.tawbah": "«التوبة» here is the name of the surah (al-Tawbah, 9), given by its reference [9:43], not repentance"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3502:sharh",
+   "hadith": "3502",
+   "field": "sharh",
+   "ar": "عن ثابت عن أنس خادم رسول الله صلى الله عليه وسلم : \nأن النبي صلى الله عليه وسلم مر به وهو يلعب مع الصبيان؛ لأن أنسًا كان صبيًّا صغيرًا، فسلم على الصبيان وهم يلعبون، ثم دعا أنس بن مالك رضي الله عنه وأرسله في حاجة، فتأخر على أمه، فلما جاء إليها سألته: ما الذي أبطأ بك؟ قال: أرسلني النبي صلى الله عليه وسلم في حاجة، قالت: ما حاجته؟ قال: ما كنت لأخبر بسر رسول الله صلى الله عليه وسلم ، يعني لا أخبر بهذا السر أحدا، فقالت: لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم ؛ تأييدًا له وتثبيتًا له وإقامةً للعذر له؛ لأنه أبى أن يخبرها بسر رسول الله صلى الله عليه وسلم ، ثم قال أنس لتلميذه ثابت البناني وكان ملازمًا له: لو كنت مخبرًا أحدًا بالحاجة التي أرسلني النبي صلى الله عليه وسلم بها لأخبرتك بها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3502",
+   "sentences": [
+    "அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் பணியாளரான அனஸ் அவர்களிடமிருந்து ஸாபித் அறிவிக்கிறார்:",
+    "அனஸ் சிறுவர்களுடன் விளையாடிக்கொண்டிருந்தபோது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அவரைக் கடந்து சென்றார்கள்;",
+    "ஏனெனில் அனஸ் சிறிய பையனாக இருந்தார்; சிறுவர்கள் விளையாடிக்கொண்டிருக்கும்போது அவர்களுக்கு ஸலாம் கூறினார்கள், பின்னர் அனஸ் இப்னு மாலிக் ரழியல்லாஹு அன்ஹு அவர்களை அழைத்து ஒரு தேவைக்காக அனுப்பினார்கள்; அதனால் அவர் தம் தாயிடம் செல்லத் தாமதமானது; அவர் அவரிடம் வந்தபோது அவர் கேட்டார்: உன்னைத் தாமதப்படுத்தியது எது?",
+    "அவர் கூறினார்: நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் என்னை ஒரு தேவைக்காக அனுப்பினார்கள்; அவர் கேட்டார்: அவர்களின் தேவை என்ன?",
+    "அவர் கூறினார்: அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் இரகசியத்தை நான் சொல்பவன் அல்ல, அதாவது இந்த இரகசியத்தை நான் யாரிடமும் சொல்ல மாட்டேன்; அப்போது அவர் கூறினார்: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»;",
+    "அவரை ஆதரித்தும் உறுதிப்படுத்தியும் அவரது காரணத்தை ஏற்றுக்கொண்டும்;",
+    "ஏனெனில் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் இரகசியத்தை அவரிடம் சொல்ல அவர் மறுத்தார்; பின்னர் அனஸ் தம்முடன் எப்போதும் இருந்த தம் மாணவர் ஸாபித் அல்-புனானியிடம் கூறினார்: நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் என்னை அனுப்பிய தேவையை நான் யாரிடமாவது சொல்வதாக இருந்தால் உம்மிடம் சொல்லியிருப்பேன்."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் பணியாளரான அனஸ் அவர்களிடமிருந்து ஸாபித் அறிவிக்கிறார்:\n\nஅனஸ் சிறுவர்களுடன் விளையாடிக்கொண்டிருந்தபோது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அவரைக் கடந்து சென்றார்கள்; ஏனெனில் அனஸ் சிறிய பையனாக இருந்தார்; சிறுவர்கள் விளையாடிக்கொண்டிருக்கும்போது அவர்களுக்கு ஸலாம் கூறினார்கள், பின்னர் அனஸ் இப்னு மாலிக் ரழியல்லாஹு அன்ஹு அவர்களை அழைத்து ஒரு தேவைக்காக அனுப்பினார்கள்; அதனால் அவர் தம் தாயிடம் செல்லத் தாமதமானது; அவர் அவரிடம் வந்தபோது அவர் கேட்டார்: உன்னைத் தாமதப்படுத்தியது எது? அவர் கூறினார்: நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் என்னை ஒரு தேவைக்காக அனுப்பினார்கள்; அவர் கேட்டார்: அவர்களின் தேவை என்ன? அவர் கூறினார்: அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் இரகசியத்தை நான் சொல்பவன் அல்ல, அதாவது இந்த இரகசியத்தை நான் யாரிடமும் சொல்ல மாட்டேன்; அப்போது அவர் கூறினார்: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»; அவரை ஆதரித்தும் உறுதிப்படுத்தியும் அவரது காரணத்தை ஏற்றுக்கொண்டும்; ஏனெனில் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் இரகசியத்தை அவரிடம் சொல்ல அவர் மறுத்தார்; பின்னர் அனஸ் தம்முடன் எப்போதும் இருந்த தம் மாணவர் ஸாபித் அல்-புனானியிடம் கூறினார்: நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் என்னை அனுப்பிய தேவையை நான் யாரிடமாவது சொல்வதாக இருந்தால் உம்மிடம் சொல்லியிருப்பேன்.",
+   "backSentences": [
+    "From Thabit from Anas, the servant of the Messenger of Allah, peace and blessings of Allah be upon him:",
+    "That the Prophet, peace and blessings of Allah be upon him, passed by him while he was playing with the boys;",
+    "because Anas was a small boy; and he greeted the boys while they were playing, then called Anas ibn Malik, may Allah be pleased with him, and sent him on an errand, and he was late to his mother, and when he came to her she asked him: What delayed you?",
+    "He said: The Prophet, peace and blessings of Allah be upon him, sent me on an errand; she said: What was his errand?",
+    "He said: I would not tell the secret of the Messenger of Allah, peace and blessings of Allah be upon him, that is, I will not tell anyone this secret; so she said: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»;",
+    "supporting him, making him firm and excusing him;",
+    "because he refused to tell her the secret of the Messenger of Allah, peace and blessings of Allah be upon him; then Anas said to his student Thabit al-Bunani, who kept close to him: If I were to tell anyone the errand on which the Prophet, peace and blessings of Allah be upon him, sent me, I would have told you."
+   ],
+   "backTranslation": "From Thabit from Anas, the servant of the Messenger of Allah, peace and blessings of Allah be upon him: That the Prophet, peace and blessings of Allah be upon him, passed by him while he was playing with the boys; because Anas was a small boy; and he greeted the boys while they were playing, then called Anas ibn Malik, may Allah be pleased with him, and sent him on an errand, and he was late to his mother, and when he came to her she asked him: What delayed you? He said: The Prophet, peace and blessings of Allah be upon him, sent me on an errand; she said: What was his errand? He said: I would not tell the secret of the Messenger of Allah, peace and blessings of Allah be upon him, that is, I will not tell anyone this secret; so she said: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»; supporting him, making him firm and excusing him; because he refused to tell her the secret of the Messenger of Allah, peace and blessings of Allah be upon him; then Anas said to his student Thabit al-Bunani, who kept close to him: If I were to tell anyone the errand on which the Prophet, peace and blessings of Allah be upon him, sent me, I would have told you.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3502:benefits",
+   "hadith": "3502",
+   "field": "benefits",
+   "ar": [
+    "مشروعية السلام على الصبيان.",
+    "فضل أنس بن مالك -رضي الله عنه-، وعظيم لطفه، وصدق أمانته ووفائه، وكتمان سر رسول الله -صلى الله عليه وسلم- حيًّا وميتًا.",
+    "حسن تربية أم أنس لابنها؛ فإنها أوصته بعدم التحدث بسر رسول الله -صلى الله عليه وسلم-.",
+    "كتم سر الإخوان وعدم إفشائه من كرم الأخلاق والآداب الإسلامية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3502",
+   "sentences": [
+    "சிறுவர்களுக்கு ஸலாம் கூறுவது மார்க்கத்தில் உள்ளதாகும்.",
+    "அனஸ் இப்னு மாலிக் ரழியல்லாஹு அன்ஹு அவர்களின் சிறப்பும், அவர்களின் பெரும் மென்மையும், அவர்களின் நம்பகத்தன்மை மற்றும் விசுவாசத்தின் உண்மையும், அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் இரகசியத்தை அவர்கள் உயிருடன் இருக்கும்போதும் மரணித்த பின்னரும் காத்ததும்.",
+    "அனஸின் தாய் தம் மகனை நன்றாக வளர்த்தது;",
+    "ஏனெனில் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் இரகசியத்தைப் பேச வேண்டாம் என்று அவர் அவருக்கு அறிவுறுத்தினார்.",
+    "சகோதரர்களின் இரகசியத்தை மறைப்பதும் அதைப் பரப்பாமல் இருப்பதும் உயர்ந்த குணங்களிலும் இஸ்லாம் கற்றுத்தரும் ஒழுக்கங்களிலும் உள்ளதாகும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "text": [
+    "சிறுவர்களுக்கு ஸலாம் கூறுவது மார்க்கத்தில் உள்ளதாகும்.",
+    "அனஸ் இப்னு மாலிக் ரழியல்லாஹு அன்ஹு அவர்களின் சிறப்பும், அவர்களின் பெரும் மென்மையும், அவர்களின் நம்பகத்தன்மை மற்றும் விசுவாசத்தின் உண்மையும், அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் இரகசியத்தை அவர்கள் உயிருடன் இருக்கும்போதும் மரணித்த பின்னரும் காத்ததும்.",
+    "அனஸின் தாய் தம் மகனை நன்றாக வளர்த்தது; ஏனெனில் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் இரகசியத்தைப் பேச வேண்டாம் என்று அவர் அவருக்கு அறிவுறுத்தினார்.",
+    "சகோதரர்களின் இரகசியத்தை மறைப்பதும் அதைப் பரப்பாமல் இருப்பதும் உயர்ந்த குணங்களிலும் இஸ்லாம் கற்றுத்தரும் ஒழுக்கங்களிலும் உள்ளதாகும்."
+   ],
+   "backSentences": [
+    "The legitimacy of greeting boys.",
+    "The merit of Anas ibn Malik, may Allah be pleased with him, his great gentleness, the truth of his trustworthiness and his loyalty, and keeping the secret of the Messenger of Allah, peace and blessings of Allah be upon him, in his life and after his death.",
+    "The good upbringing by Anas's mother of her son;",
+    "for she enjoined him not to speak of the secret of the Messenger of Allah, peace and blessings of Allah be upon him.",
+    "Keeping the secret of brothers and not spreading it is among noble manners and Islamic etiquette."
+   ],
+   "backTranslation": "The legitimacy of greeting boys. The merit of Anas ibn Malik, may Allah be pleased with him, his great gentleness, the truth of his trustworthiness and his loyalty, and keeping the secret of the Messenger of Allah, peace and blessings of Allah be upon him, in his life and after his death. The good upbringing by Anas's mother of her son; for she enjoined him not to speak of the secret of the Messenger of Allah, peace and blessings of Allah be upon him. Keeping the secret of brothers and not spreading it is among noble manners and Islamic etiquette.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3504:sharh",
+   "hadith": "3504",
+   "field": "sharh",
+   "ar": "أخبر رسول الله صلى الله عليه وسلم أن الرجل إذا خرج من بيته فقال: باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله، يناديه ملك يا عبد الله هديت إلى طريق الحق، وكفيت همك، وحفظت من الأعداء؛ فيبتعد عنه الشيطان الموكل عليه، فيقول شيطان آخر لهذا الشيطان: كيف لك بإضلال رجل قد هدي، وكفي، ووقي من الشياطين أجمعين؟ لأنه قال هذه الكلمات فإنك لا تقدر عليه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3504",
+   "sentences": [
+    "ஒருவர் தம் வீட்டிலிருந்து வெளியேறும்போது «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله» என்று கூறினால், ஒரு வானவர் அவரை அழைத்து: அல்லாஹ்வின் அடியாரே, நீர் சத்திய வழிக்கு நேர்வழி காட்டப்பட்டீர், உமது கவலை போதுமாக்கப்பட்டது, எதிரிகளிடமிருந்து நீர் பாதுகாக்கப்பட்டீர் என்று கூறுவார் என அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அறிவித்தார்கள்;",
+    "எனவே அவர் மீது நியமிக்கப்பட்ட ஷைத்தான் அவரை விட்டு விலகிவிடுவான்; மற்றொரு ஷைத்தான் இந்த ஷைத்தானிடம் கூறுவான்: எல்லா ஷைத்தான்களிடமிருந்தும் «قد هدي، وكفي، ووقي» ஆன ஒரு மனிதரை நீ எப்படி வழிகெடுக்க முடியும்?",
+    "ஏனெனில் அவர் இந்த வார்த்தைகளைக் கூறிவிட்டார், எனவே நீ அவர் மீது சக்தி பெறமாட்டாய்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ஒருவர் தம் வீட்டிலிருந்து வெளியேறும்போது «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله» என்று கூறினால், ஒரு வானவர் அவரை அழைத்து: அல்லாஹ்வின் அடியாரே, நீர் சத்திய வழிக்கு நேர்வழி காட்டப்பட்டீர், உமது கவலை போதுமாக்கப்பட்டது, எதிரிகளிடமிருந்து நீர் பாதுகாக்கப்பட்டீர் என்று கூறுவார் என அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அறிவித்தார்கள்; எனவே அவர் மீது நியமிக்கப்பட்ட ஷைத்தான் அவரை விட்டு விலகிவிடுவான்; மற்றொரு ஷைத்தான் இந்த ஷைத்தானிடம் கூறுவான்: எல்லா ஷைத்தான்களிடமிருந்தும் «قد هدي، وكفي، ووقي» ஆன ஒரு மனிதரை நீ எப்படி வழிகெடுக்க முடியும்? ஏனெனில் அவர் இந்த வார்த்தைகளைக் கூறிவிட்டார், எனவே நீ அவர் மீது சக்தி பெறமாட்டாய்.",
+   "backSentences": [
+    "The Messenger of Allah, peace and blessings of Allah be upon him, told that when a man goes out of his house and says: «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله», an angel calls to him: O servant of Allah, you have been guided to the path of truth, your concern has been sufficed, and you have been protected from enemies;",
+    "so the devil assigned to him moves away from him, and another devil says to this devil: How can you lead astray a man who «قد هدي، وكفي، ووقي» from all the devils?",
+    "Because he said these words, you have no power over him."
+   ],
+   "backTranslation": "The Messenger of Allah, peace and blessings of Allah be upon him, told that when a man goes out of his house and says: «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله», an angel calls to him: O servant of Allah, you have been guided to the path of truth, your concern has been sufficed, and you have been protected from enemies; so the devil assigned to him moves away from him, and another devil says to this devil: How can you lead astray a man who «قد هدي، وكفي، ووقي» from all the devils? Because he said these words, you have no power over him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.rasul",
+    "s.saw",
+    "s.shaytan"
+   ],
+   "keptArabic": [
+    "باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله",
+    "قد هدي، وكفي، ووقي"
+   ],
+   "keptMore": [
+    {
+     "ar": "باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله",
+     "why": "sentence"
+    },
+    {
+     "ar": "قد هدي، وكفي، ووقي",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3504:benefits",
+   "hadith": "3504",
+   "field": "benefits",
+   "ar": [
+    "استحباب هذا القول عند الخروج من المنزل؛ ليحصل ما فيه من خير.",
+    "فضل التوكل على الله -عز وجل-، والالتجاء إليه بالقول والفعل، وأن ذلك حصن للمؤمن من كل شر.",
+    "لا حول ولا قوة للعبد في كافة أموره إلا بالله.",
+    "عجز الشيطان عن غواية من هداه الله، وحبَّب إليه الإيمان وزينه في قلبه.",
+    "تعاون الشياطين لإضلال العباد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3504",
+   "sentences": [
+    "வீட்டிலிருந்து வெளியேறும்போது இந்தக் கூற்றைக் கூறுவது விரும்பத்தக்கதாகும்;",
+    "அதிலுள்ள நன்மை கிடைப்பதற்காக.",
+    "அல்லாஹ் -அஸ்ஸ வஜல்ல- வின் மீது தவக்குல் வைப்பதன் சிறப்பும், சொல்லாலும் செயலாலும் அவனிடம் அடைக்கலம் தேடுவதன் சிறப்பும்; அது எல்லாத் தீமையிலிருந்தும் முஃமின்களுக்குக் கோட்டையாகும் என்பதும்.",
+    "அடியானுக்குத் தன் எல்லா விஷயங்களிலும் அல்லாஹ்வைக் கொண்டே தவிர எந்த ஆற்றலும் சக்தியும் இல்லை.",
+    "அல்லாஹ் நேர்வழி காட்டி, நம்பிக்கையை விருப்பமானதாக்கி உள்ளத்தில் அலங்கரித்துக் கொடுத்தவரை வழிகெடுப்பதில் ஷைத்தானின் இயலாமை.",
+    "அடியார்களை வழிகெடுப்பதற்கு ஷைத்தான்கள் ஒத்துழைப்பது."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "வீட்டிலிருந்து வெளியேறும்போது இந்தக் கூற்றைக் கூறுவது விரும்பத்தக்கதாகும்; அதிலுள்ள நன்மை கிடைப்பதற்காக.",
+    "அல்லாஹ் -அஸ்ஸ வஜல்ல- வின் மீது தவக்குல் வைப்பதன் சிறப்பும், சொல்லாலும் செயலாலும் அவனிடம் அடைக்கலம் தேடுவதன் சிறப்பும்; அது எல்லாத் தீமையிலிருந்தும் முஃமின்களுக்குக் கோட்டையாகும் என்பதும்.",
+    "அடியானுக்குத் தன் எல்லா விஷயங்களிலும் அல்லாஹ்வைக் கொண்டே தவிர எந்த ஆற்றலும் சக்தியும் இல்லை.",
+    "அல்லாஹ் நேர்வழி காட்டி, நம்பிக்கையை விருப்பமானதாக்கி உள்ளத்தில் அலங்கரித்துக் கொடுத்தவரை வழிகெடுப்பதில் ஷைத்தானின் இயலாமை.",
+    "அடியார்களை வழிகெடுப்பதற்கு ஷைத்தான்கள் ஒத்துழைப்பது."
+   ],
+   "backSentences": [
+    "The recommendation of this saying when going out of the house;",
+    "so that the good in it is gained.",
+    "The merit of reliance on Allah, Mighty and Majestic, and of turning to Him in word and deed, and that this is a fortress for the believer from every evil.",
+    "The servant has no might and no power in all his affairs except by Allah.",
+    "The inability of the devil to mislead one whom Allah has guided and to whom He has made faith beloved and adorned it in his heart.",
+    "The devils' cooperating to lead the servants astray."
+   ],
+   "backTranslation": "The recommendation of this saying when going out of the house; so that the good in it is gained. The merit of reliance on Allah, Mighty and Majestic, and of turning to Him in word and deed, and that this is a fortress for the believer from every evil. The servant has no might and no power in all his affairs except by Allah. The inability of the devil to mislead one whom Allah has guided and to whom He has made faith beloved and adorned it in his heart. The devils' cooperating to lead the servants astray.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.iman",
+    "s.mumin",
+    "s.shaytan"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3506:sharh",
+   "hadith": "3506",
+   "field": "sharh",
+   "ar": "حديث جرير بن عبد الله البجلي رضي الله عنه حديث عظيم يتبين منه حرص النبي صلى الله عليه وسلم وشفقته على أمته -صلوات الله وسلامه عليه-، فبينما هم مع رسول الله صلى الله عليه وسلم في أول النهار إذا جاء قوم عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف رضي الله عنهم ، يعني أن الإنسان ليس عليه إلا ثوبه قد اجتباه يستر به عورته، وقد ربطه على رقبته، ومعهم السيوف؛ استعداداً لما يؤمرون به من الجهاد رضي الله عنهم .\nفتغيَّر وجه النبي صلى الله عليه وسلم وتلون؛ لما رأى فيهم من الحاجة، وهم من مضر، من أشرف قبائل العرب، وقد بلغت بهم الحاجة إلى هذا الحال، ثم دخل بيته -عليه الصلاة والسلام-، ثم خرج، ثم أمر بلالاً فأذن، ثم صلى، ثم خطب الناس -عليه الصلاة والسلام-، فحمد الله صلى الله عليه وسلم كما هي عادته، ثم قرأ قول الله تعالى : (يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً) ، وقوله تعالى : (يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ).\nثم حث على الصدقة، فقال: (تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة) وكان الصحابة رضي الله عنهم أحرص الناس على الخير، وأسرعهم إليه، وأشدهم مسابقة، فخرجوا إلى بيوتهم فجاءوا بالصدقات، حتى جاء رجل بصرة معه في يده كادت تعجز يده عن حملها، بل قد عجزت من فضة ثم وضعها بين يدي الرسول -عليه الصلاة والسلام-.\nثم رأى جرير كومين من الطعام والثياب وغيرها قد جُمِع في المسجد، فصار وجه النبي -عليه الصلاة والسلام- بعد أن تغيَّر يتهلل كأنه مذهبة؛ يعني من شدة بريقه ولمعانه وسروره -عليه الصلاة والسلام- لما حصل من هذه المسابقة التي فيها سد حاجة هؤلاء الفقراء، ثم قال صلى الله عليه وسلم : (من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء).\nوالمراد بالسنة في قوله صلى الله عليه وسلم : (من سن في الإسلام سنة حسنة) ابتدأ العمل بسنة، وليس من أحدث؛ لأن من أحدث في الإسلام ما ليس منه فهو رد وليس بحسن، لكن المراد بمن سنها، أي: صار أول من عمل بها، كهذا الرجل الذي جاء بالصرة رضي الله عنه .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3506",
+   "sentences": [
+    "ஜரீர் இப்னு அப்தில்லாஹ் அல்-பஜலீ ரழியல்லாஹு அன்ஹு அவர்களின் ஹதீஸ் ஒரு மகத்தான ஹதீஸாகும்; அதிலிருந்து நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் ஆர்வமும் தம் உம்மத்தின் மீதான அவர்களின் இரக்கமும் -அல்லாஹ்வின் ஸலவாத்தும் ஸலாமும் அவர்கள் மீது உண்டாகட்டும்- தெளிவாகின்றன; அவர்கள் பகலின் தொடக்கத்தில் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுடன் இருந்தபோது சிலர் வந்தனர் «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف», ரழியல்லாஹு அன்ஹும்; அதாவது ஒருவருக்குத் தம் மறைவிடத்தை மறைப்பதற்காகத் துளையிட்டு அணிந்து கழுத்தில் கட்டியிருந்த ஆடையைத் தவிர வேறெதுவும் இல்லை, வாள்கள் அவர்களுடன் இருந்தன;",
+    "தங்களுக்குக் கட்டளையிடப்படவிருக்கும் ஜிஹாதுக்கான தயாரிப்பாக, ரழியல்லாஹு அன்ஹும்.",
+    "அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் முகம் மாறி நிறம் மாறியது;",
+    "அவர்களிடம் கண்ட தேவையின் காரணமாக; அவர்கள் அரபுக் கோத்திரங்களில் மிகக் கண்ணியமான முளர் கோத்திரத்தைச் சேர்ந்தவர்களாக இருந்தும் தேவை அவர்களை இந்த நிலைக்குக் கொண்டுவந்திருந்தது; பின்னர் அவர்கள் -அவர்கள் மீது ஸலவாத்தும் ஸலாமும் உண்டாகட்டும்- தம் வீட்டினுள் சென்றார்கள், பின்னர் வெளியே வந்தார்கள், பின்னர் «أمر بلالاً فأذن», பின்னர் «صلى، ثم خطب» மக்களுக்கு, -அவர்கள் மீது ஸலவாத்தும் ஸலாமும் உண்டாகட்டும்-, தம் வழக்கப்படி அல்லாஹ்வைப் புகழ்ந்தார்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம், பின்னர் உயர்ந்தவனான அல்லாஹ்வின் கூற்றை ஓதினார்கள்: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً» (\"மனிதர்களே! உங்கள் இறைவனை அஞ்சுங்கள். (அவன்) உங்களை ஒரே ஓர் ஆன்மாவிலிருந்து படைத்தான். இன்னும், அதிலிருந்து அதனுடைய மனைவியைப் படைத்தான். இன்னும், அவ்விருவரிலிருந்து அதிகமான ஆண்களையும் பெண்களையும் (இவ்வுலகத்தின் பல பாகங்களில்) பரப்பினான். அல்லாஹ்வை அஞ்சுங்கள். அவன் மூலமாகவே உங்களுக்குள் (தேவைகளை ஒருவர் மற்றவரிடம்) கேட்டுக் கொள்கிறீர்கள். இன்னும், இரத்த உறவுகளை முறிப்பதை பயந்து கொள்ளுங்கள்! நிச்சயமாக அல்லாஹ் உங்கள் மீது கண்காணிப்பாளனாக இருக்கிறான்.\" [4:1]), உயர்ந்தவனின் கூற்றையும்: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ» (\"நம்பிக்கையாளர்களே! அல்லாஹ்வை அஞ்சுங்கள்! ஓர் ஆன்மா, அது (தனது) மறுமைக்காக எதை முற்படுத்தி இருக்கிறது என்று பார்த்துக் கொள்ளட்டும். இன்னும், அல்லாஹ்வை அஞ்சுங்கள்! நீங்கள் செய்பவற்றை நிச்சயமாக அல்லாஹ் ஆழ்ந்தறிபவன் ஆவான்.\" [59:18]).",
+    "பின்னர் அவர்கள் தர்மம் செய்யுமாறு தூண்டி, கூறினார்கள்: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة»); நபித்தோழர்கள் -ரழியல்லாஹு அன்ஹும்- நன்மையில் மக்களிலேயே மிக ஆர்வமுள்ளவர்களாகவும் அதை நோக்கி மிக விரைபவர்களாகவும் போட்டியில் மிகக் கடுமையானவர்களாகவும் இருந்தனர்; அவர்கள் தம் வீடுகளுக்குச் சென்று தர்மங்களைக் கொண்டு வந்தனர்; ஒருவர் தம் கை சுமக்க இயலாது போகும் அளவுக்கு ஒரு பையைக் கையில் ஏந்தி வரும் வரை, «بل قد عجزت», வெள்ளியால் ஆனது, பின்னர் அதைத் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் முன்னால் வைத்தார்.",
+    "பின்னர் ஜரீர் «كومين من الطعام والثياب» மற்றவையும் பள்ளிவாசலில் சேகரிக்கப்பட்டிருப்பதைக் கண்டார்; நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் முகம் மாறிய பின் «يتهلل كأنه مذهبة» ஆனது;",
+    "அதாவது அதன் பிரகாசம், மினுமினுப்பு ஆகியவற்றின் தீவிரத்தாலும், அவர்களின் -அவர்கள் மீது ஸலவாத்தும் ஸலாமும் உண்டாகட்டும்- மகிழ்ச்சியாலும், இந்த ஏழைகளின் தேவை நிறைவேற்றப்பட்ட இந்தப் போட்டி நிகழ்ந்ததால்; பின்னர் அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் கூறினார்கள்: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»).",
+    "அவர்களின் ஸல்லல்லாஹு அலைஹி வஸல்லம் («من سن في الإسلام سنة حسنة») என்ற கூற்றில் சுன்னா என்பதன் கருத்து, ஒரு சுன்னாவைச் செயல்படுத்தத் தொடங்குவதாகும், புதுமையை உருவாக்கியவர் அல்ல;",
+    "ஏனெனில் இஸ்லாத்தில் அதில் இல்லாததைப் புதிதாக உருவாக்குபவரின் செயல் நிராகரிக்கப்படும், அது நல்லதல்ல; ஆனால் அதைத் தொடங்கியவர் என்பதன் கருத்து: அதைச் செயல்படுத்திய முதல் நபராக ஆனார் என்பதாகும், பையைக் கொண்டு வந்த இந்த மனிதரைப் போல, ரழியல்லாஹு அன்ஹு."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5,
+    7
+   ],
+   "text": "ஜரீர் இப்னு அப்தில்லாஹ் அல்-பஜலீ ரழியல்லாஹு அன்ஹு அவர்களின் ஹதீஸ் ஒரு மகத்தான ஹதீஸாகும்; அதிலிருந்து நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் ஆர்வமும் தம் உம்மத்தின் மீதான அவர்களின் இரக்கமும் -அல்லாஹ்வின் ஸலவாத்தும் ஸலாமும் அவர்கள் மீது உண்டாகட்டும்- தெளிவாகின்றன; அவர்கள் பகலின் தொடக்கத்தில் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுடன் இருந்தபோது சிலர் வந்தனர் «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف», ரழியல்லாஹு அன்ஹும்; அதாவது ஒருவருக்குத் தம் மறைவிடத்தை மறைப்பதற்காகத் துளையிட்டு அணிந்து கழுத்தில் கட்டியிருந்த ஆடையைத் தவிர வேறெதுவும் இல்லை, வாள்கள் அவர்களுடன் இருந்தன; தங்களுக்குக் கட்டளையிடப்படவிருக்கும் ஜிஹாதுக்கான தயாரிப்பாக, ரழியல்லாஹு அன்ஹும்.\n\nஅப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் முகம் மாறி நிறம் மாறியது; அவர்களிடம் கண்ட தேவையின் காரணமாக; அவர்கள் அரபுக் கோத்திரங்களில் மிகக் கண்ணியமான முளர் கோத்திரத்தைச் சேர்ந்தவர்களாக இருந்தும் தேவை அவர்களை இந்த நிலைக்குக் கொண்டுவந்திருந்தது; பின்னர் அவர்கள் -அவர்கள் மீது ஸலவாத்தும் ஸலாமும் உண்டாகட்டும்- தம் வீட்டினுள் சென்றார்கள், பின்னர் வெளியே வந்தார்கள், பின்னர் «أمر بلالاً فأذن», பின்னர் «صلى، ثم خطب» மக்களுக்கு, -அவர்கள் மீது ஸலவாத்தும் ஸலாமும் உண்டாகட்டும்-, தம் வழக்கப்படி அல்லாஹ்வைப் புகழ்ந்தார்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம், பின்னர் உயர்ந்தவனான அல்லாஹ்வின் கூற்றை ஓதினார்கள்: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً» (\"மனிதர்களே! உங்கள் இறைவனை அஞ்சுங்கள். (அவன்) உங்களை ஒரே ஓர் ஆன்மாவிலிருந்து படைத்தான். இன்னும், அதிலிருந்து அதனுடைய மனைவியைப் படைத்தான். இன்னும், அவ்விருவரிலிருந்து அதிகமான ஆண்களையும் பெண்களையும் (இவ்வுலகத்தின் பல பாகங்களில்) பரப்பினான். அல்லாஹ்வை அஞ்சுங்கள். அவன் மூலமாகவே உங்களுக்குள் (தேவைகளை ஒருவர் மற்றவரிடம்) கேட்டுக் கொள்கிறீர்கள். இன்னும், இரத்த உறவுகளை முறிப்பதை பயந்து கொள்ளுங்கள்! நிச்சயமாக அல்லாஹ் உங்கள் மீது கண்காணிப்பாளனாக இருக்கிறான்.\" [4:1]), உயர்ந்தவனின் கூற்றையும்: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ» (\"நம்பிக்கையாளர்களே! அல்லாஹ்வை அஞ்சுங்கள்! ஓர் ஆன்மா, அது (தனது) மறுமைக்காக எதை முற்படுத்தி இருக்கிறது என்று பார்த்துக் கொள்ளட்டும். இன்னும், அல்லாஹ்வை அஞ்சுங்கள்! நீங்கள் செய்பவற்றை நிச்சயமாக அல்லாஹ் ஆழ்ந்தறிபவன் ஆவான்.\" [59:18]).\n\nபின்னர் அவர்கள் தர்மம் செய்யுமாறு தூண்டி, கூறினார்கள்: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة»); நபித்தோழர்கள் -ரழியல்லாஹு அன்ஹும்- நன்மையில் மக்களிலேயே மிக ஆர்வமுள்ளவர்களாகவும் அதை நோக்கி மிக விரைபவர்களாகவும் போட்டியில் மிகக் கடுமையானவர்களாகவும் இருந்தனர்; அவர்கள் தம் வீடுகளுக்குச் சென்று தர்மங்களைக் கொண்டு வந்தனர்; ஒருவர் தம் கை சுமக்க இயலாது போகும் அளவுக்கு ஒரு பையைக் கையில் ஏந்தி வரும் வரை, «بل قد عجزت», வெள்ளியால் ஆனது, பின்னர் அதைத் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் முன்னால் வைத்தார்.\n\nபின்னர் ஜரீர் «كومين من الطعام والثياب» மற்றவையும் பள்ளிவாசலில் சேகரிக்கப்பட்டிருப்பதைக் கண்டார்; நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் முகம் மாறிய பின் «يتهلل كأنه مذهبة» ஆனது; அதாவது அதன் பிரகாசம், மினுமினுப்பு ஆகியவற்றின் தீவிரத்தாலும், அவர்களின் -அவர்கள் மீது ஸலவாத்தும் ஸலாமும் உண்டாகட்டும்- மகிழ்ச்சியாலும், இந்த ஏழைகளின் தேவை நிறைவேற்றப்பட்ட இந்தப் போட்டி நிகழ்ந்ததால்; பின்னர் அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் கூறினார்கள்: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»).\n\nஅவர்களின் ஸல்லல்லாஹு அலைஹி வஸல்லம் («من سن في الإسلام سنة حسنة») என்ற கூற்றில் சுன்னா என்பதன் கருத்து, ஒரு சுன்னாவைச் செயல்படுத்தத் தொடங்குவதாகும், புதுமையை உருவாக்கியவர் அல்ல; ஏனெனில் இஸ்லாத்தில் அதில் இல்லாததைப் புதிதாக உருவாக்குபவரின் செயல் நிராகரிக்கப்படும், அது நல்லதல்ல; ஆனால் அதைத் தொடங்கியவர் என்பதன் கருத்து: அதைச் செயல்படுத்திய முதல் நபராக ஆனார் என்பதாகும், பையைக் கொண்டு வந்த இந்த மனிதரைப் போல, ரழியல்லாஹு அன்ஹு.",
+   "backSentences": [
+    "The hadith of Jarir ibn Abdullah al-Bajali, may Allah be pleased with him, is a great hadith from which the eagerness of the Prophet, peace and blessings of Allah be upon him, and his compassion for his ummah - the blessings and peace of Allah be upon him - become clear; while they were with the Messenger of Allah, peace and blessings of Allah be upon him, at the beginning of the day, some people came «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف», may Allah be pleased with them, meaning a man had nothing but his garment which he had pierced and put on to cover his nakedness, and had tied it at his neck, and the swords were with them;",
+    "in readiness for the jihad they would be commanded to, may Allah be pleased with them.",
+    "So the face of the Prophet, peace and blessings of Allah be upon him, changed and coloured;",
+    "because of the need he saw in them, while they were of Mudar, of the noblest tribes of the Arabs, and need had brought them to this state; then he entered his house, peace and blessings of Allah be upon him, then came out, then «أمر بلالاً فأذن», then «صلى، ثم خطب» the people, peace and blessings of Allah be upon him, and praised Allah, peace and blessings of Allah be upon him, as was his custom, then recited the saying of Allah the Exalted: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً» (\"O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women; and fear Allah, through whom you ask one another, and the wombs.[1] Indeed Allah is ever, over you, an Observer.\" [4:1]), and His saying, the Exalted: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ» (\"O you who have believed, fear Allah, and let a soul look to what it has put forth for tomorrow, and fear Allah; indeed Allah is Acquainted with what you do.[1]\" [59:18]).",
+    "Then he urged charity, saying: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة»); and the Companions, may Allah be pleased with them, were the most eager of people for good, the quickest to it and the most intense in competing, so they went out to their houses and came with charities, until a man came with a bundle in his hand that his hand almost could not carry, «بل قد عجزت», of silver, then put it before the Messenger, peace and blessings of Allah be upon him.",
+    "Then Jarir saw «كومين من الطعام والثياب» and other things gathered in the mosque, and the face of the Prophet, peace and blessings of Allah be upon him, after it had changed, became «يتهلل كأنه مذهبة»;",
+    "meaning from the intensity of its brightness, its shining and his joy, peace and blessings of Allah be upon him, at what happened of this competition in which the need of these poor was met; then he said, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»).",
+    "What is meant by the Sunnah in his saying, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة») is beginning to act on a Sunnah, not one who innovated;",
+    "because whoever innovates in Islam what is not of it, it is rejected and not good; but what is meant by the one who began it is: he became the first to act on it, like this man who came with the bundle, may Allah be pleased with him."
+   ],
+   "backTranslation": "The hadith of Jarir ibn Abdullah al-Bajali, may Allah be pleased with him, is a great hadith from which the eagerness of the Prophet, peace and blessings of Allah be upon him, and his compassion for his ummah - the blessings and peace of Allah be upon him - become clear; while they were with the Messenger of Allah, peace and blessings of Allah be upon him, at the beginning of the day, some people came «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف», may Allah be pleased with them, meaning a man had nothing but his garment which he had pierced and put on to cover his nakedness, and had tied it at his neck, and the swords were with them; in readiness for the jihad they would be commanded to, may Allah be pleased with them. So the face of the Prophet, peace and blessings of Allah be upon him, changed and coloured; because of the need he saw in them, while they were of Mudar, of the noblest tribes of the Arabs, and need had brought them to this state; then he entered his house, peace and blessings of Allah be upon him, then came out, then «أمر بلالاً فأذن», then «صلى، ثم خطب» the people, peace and blessings of Allah be upon him, and praised Allah, peace and blessings of Allah be upon him, as was his custom, then recited the saying of Allah the Exalted: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً» (\"O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women; and fear Allah, through whom you ask one another, and the wombs.[1] Indeed Allah is ever, over you, an Observer.\" [4:1]), and His saying, the Exalted: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ» (\"O you who have believed, fear Allah, and let a soul look to what it has put forth for tomorrow, and fear Allah; indeed Allah is Acquainted with what you do.[1]\" [59:18]). Then he urged charity, saying: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة»); and the Companions, may Allah be pleased with them, were the most eager of people for good, the quickest to it and the most intense in competing, so they went out to their houses and came with charities, until a man came with a bundle in his hand that his hand almost could not carry, «بل قد عجزت», of silver, then put it before the Messenger, peace and blessings of Allah be upon him. Then Jarir saw «كومين من الطعام والثياب» and other things gathered in the mosque, and the face of the Prophet, peace and blessings of Allah be upon him, after it had changed, became «يتهلل كأنه مذهبة»; meaning from the intensity of its brightness, its shining and his joy, peace and blessings of Allah be upon him, at what happened of this competition in which the need of these poor was met; then he said, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»). What is meant by the Sunnah in his saying, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة») is beginning to act on a Sunnah, not one who innovated; because whoever innovates in Islam what is not of it, it is rejected and not good; but what is meant by the one who began it is: he became the first to act on it, like this man who came with the bundle, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.masjid",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.sahabah",
+    "s.saw",
+    "s.sunnah",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف",
+    "أمر بلالاً فأذن",
+    "صلى، ثم خطب",
+    "يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً",
+    "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ",
+    "تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة",
+    "بل قد عجزت",
+    "كومين من الطعام والثياب",
+    "يتهلل كأنه مذهبة",
+    "من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء",
+    "من سن في الإسلام سنة حسنة"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً",
+     "sura": 4,
+     "aya": 1,
+     "whole": true,
+     "kept": true,
+     "sourceKey": "tamil_omar",
+     "text": "மனிதர்களே! உங்கள் இறைவனை அஞ்சுங்கள். (அவன்) உங்களை ஒரே ஓர் ஆன்மாவிலிருந்து படைத்தான். இன்னும், அதிலிருந்து அதனுடைய மனைவியைப் படைத்தான். இன்னும், அவ்விருவரிலிருந்து அதிகமான ஆண்களையும் பெண்களையும் (இவ்வுலகத்தின் பல பாகங்களில்) பரப்பினான். அல்லாஹ்வை அஞ்சுங்கள். அவன் மூலமாகவே உங்களுக்குள் (தேவைகளை ஒருவர் மற்றவரிடம்) கேட்டுக் கொள்கிறீர்கள். இன்னும், இரத்த உறவுகளை முறிப்பதை பயந்து கொள்ளுங்கள்! நிச்சயமாக அல்லாஹ் உங்கள் மீது கண்காணிப்பாளனாக இருக்கிறான்."
+    },
+    {
+     "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ",
+     "sura": 59,
+     "aya": 18,
+     "whole": true,
+     "kept": true,
+     "sourceKey": "tamil_omar",
+     "text": "நம்பிக்கையாளர்களே! அல்லாஹ்வை அஞ்சுங்கள்! ஓர் ஆன்மா, அது (தனது) மறுமைக்காக எதை முற்படுத்தி இருக்கிறது என்று பார்த்துக் கொள்ளட்டும். இன்னும், அல்லாஹ்வை அஞ்சுங்கள்! நீங்கள் செய்பவற்றை நிச்சயமாக அல்லாஹ் ஆழ்ந்தறிபவன் ஆவான்."
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف",
+     "why": "speech"
+    },
+    {
+     "ar": "أمر بلالاً فأذن",
+     "why": "speech"
+    },
+    {
+     "ar": "صلى، ثم خطب",
+     "why": "speech"
+    },
+    {
+     "ar": "تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة",
+     "why": "speech"
+    },
+    {
+     "ar": "بل قد عجزت",
+     "why": "speech"
+    },
+    {
+     "ar": "كومين من الطعام والثياب",
+     "why": "speech"
+    },
+    {
+     "ar": "يتهلل كأنه مذهبة",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3506:benefits",
+   "hadith": "3506",
+   "field": "benefits",
+   "ar": [
+    "إشفاق النبي -صلى الله عليه وسلم-، وتألمه على الفقراء والمحتاجين.",
+    "من واجب أهل الدثور واليسار أن يتفقدوا أصحاب الحاجة، ويبادروا إلى دفع الضرر عنهم.",
+    "الحث على الصدقة والإنفاق ولو كان بشيء يسير؛ فإنَّ الكثير يكون من القليل.",
+    "حسن توجيه النبي -صلى الله عليه وسلم- وحكمته في توثيق عرى الأخوة والمحبة بين المسلمين، ولفت النظر إلى ضرورة التعاون.",
+    "أثر الإيمان بالله -تعالى- واليوم الآخر في سلوك المسلم والمبادرة إلى فعل الخير.",
+    "سُرعة استجابة المسلمين لهدي الرسول -صلى الله عليه وسلم-، وتسابقهم إلى فعل الخيرات.",
+    "سرور النبي -صلى الله عليه وسلم- لسرور الفقراء، وسعيه لجلب النفع لهم ومساعدتهم.",
+    "الترغيب في فعل السنن التي تركت وهجرت.",
+    "الحض على أن يكون المسلم قدوة صالحة في الخير والبر والإحسان، والتحذير من أن يكون قدوة سيئة في الباطل والمنكر.",
+    "من سعى إلى خير كان له مثل أجر فاعله، ومن سعى في شر كان عليه مثل إثم مرتكبه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3506",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் இரக்கமும் ஏழைகள் மற்றும் தேவையுடையோருக்காக அவர்கள் வேதனைப்பட்டதும்.",
+    "தேவையுடையோரைக் கவனிப்பதும் அவர்களை விட்டுத் தீங்கை அகற்ற விரைவதும் செல்வந்தர்கள் மற்றும் வசதி படைத்தோரின் கடமைகளில் உள்ளதாகும்.",
+    "சிறிய பொருளைக் கொண்டேனும் தர்மம் செய்யவும் செலவு செய்யவும் தூண்டுதல்;",
+    "ஏனெனில் அதிகமானது குறைவானதிலிருந்தே உருவாகிறது.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் அழகிய வழிகாட்டலும், முஸ்லிம்களுக்கு இடையே சகோதரத்துவம் மற்றும் அன்பின் பிணைப்புகளை உறுதிப்படுத்துவதில் அவர்களின் ஞானமும், ஒத்துழைப்பின் அவசியத்தின் பால் கவனத்தை ஈர்த்ததும்.",
+    "உயர்ந்தவனான அல்லாஹ்வின் மீதும் இறுதி நாளின் மீதும் கொள்ளும் நம்பிக்கை ஒரு முஸ்லிமின் நடத்தையிலும் நன்மை செய்ய விரைவதிலும் ஏற்படுத்தும் தாக்கம்.",
+    "தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் வழிகாட்டலுக்கு முஸ்லிம்கள் விரைந்து பதிலளித்ததும் நற்செயல்களைச் செய்வதில் அவர்கள் போட்டியிட்டதும்.",
+    "ஏழைகளின் மகிழ்ச்சியால் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மகிழ்ந்ததும், அவர்களுக்குப் பயன் தேடித்தரவும் உதவவும் அவர்கள் முயன்றதும்.",
+    "கைவிடப்பட்டு மறக்கப்பட்ட சுன்னாக்களைச் செயல்படுத்த ஆர்வமூட்டுதல்.",
+    "நன்மையிலும் நற்செயலிலும் உபகாரத்திலும் ஒரு முஸ்லிம் நல்ல முன்மாதிரியாக இருக்கத் தூண்டுவதும், அசத்தியத்திலும் தீமையிலும் கெட்ட முன்மாதிரியாக இருப்பதை விட்டு எச்சரிப்பதும்.",
+    "நன்மையின் பால் முயற்சிப்பவருக்கு அதைச் செய்பவரின் கூலியைப் போன்றது உண்டு; தீமையில் முயற்சிப்பவர் மீது அதைச் செய்பவரின் பாவத்தைப் போன்றது உண்டு."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் இரக்கமும் ஏழைகள் மற்றும் தேவையுடையோருக்காக அவர்கள் வேதனைப்பட்டதும்.",
+    "தேவையுடையோரைக் கவனிப்பதும் அவர்களை விட்டுத் தீங்கை அகற்ற விரைவதும் செல்வந்தர்கள் மற்றும் வசதி படைத்தோரின் கடமைகளில் உள்ளதாகும்.",
+    "சிறிய பொருளைக் கொண்டேனும் தர்மம் செய்யவும் செலவு செய்யவும் தூண்டுதல்; ஏனெனில் அதிகமானது குறைவானதிலிருந்தே உருவாகிறது.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் அழகிய வழிகாட்டலும், முஸ்லிம்களுக்கு இடையே சகோதரத்துவம் மற்றும் அன்பின் பிணைப்புகளை உறுதிப்படுத்துவதில் அவர்களின் ஞானமும், ஒத்துழைப்பின் அவசியத்தின் பால் கவனத்தை ஈர்த்ததும்.",
+    "உயர்ந்தவனான அல்லாஹ்வின் மீதும் இறுதி நாளின் மீதும் கொள்ளும் நம்பிக்கை ஒரு முஸ்லிமின் நடத்தையிலும் நன்மை செய்ய விரைவதிலும் ஏற்படுத்தும் தாக்கம்.",
+    "தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் வழிகாட்டலுக்கு முஸ்லிம்கள் விரைந்து பதிலளித்ததும் நற்செயல்களைச் செய்வதில் அவர்கள் போட்டியிட்டதும்.",
+    "ஏழைகளின் மகிழ்ச்சியால் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மகிழ்ந்ததும், அவர்களுக்குப் பயன் தேடித்தரவும் உதவவும் அவர்கள் முயன்றதும்.",
+    "கைவிடப்பட்டு மறக்கப்பட்ட சுன்னாக்களைச் செயல்படுத்த ஆர்வமூட்டுதல்.",
+    "நன்மையிலும் நற்செயலிலும் உபகாரத்திலும் ஒரு முஸ்லிம் நல்ல முன்மாதிரியாக இருக்கத் தூண்டுவதும், அசத்தியத்திலும் தீமையிலும் கெட்ட முன்மாதிரியாக இருப்பதை விட்டு எச்சரிப்பதும்.",
+    "நன்மையின் பால் முயற்சிப்பவருக்கு அதைச் செய்பவரின் கூலியைப் போன்றது உண்டு; தீமையில் முயற்சிப்பவர் மீது அதைச் செய்பவரின் பாவத்தைப் போன்றது உண்டு."
+   ],
+   "backSentences": [
+    "The compassion of the Prophet, peace and blessings of Allah be upon him, and his pain for the poor and the needy.",
+    "Among the duties of the people of wealth and ease is to look after those in need and hasten to remove harm from them.",
+    "Urging charity and spending even with a little thing;",
+    "for much comes from little.",
+    "The good guidance of the Prophet, peace and blessings of Allah be upon him, and his wisdom in strengthening the bonds of brotherhood and love among the Muslims, and drawing attention to the necessity of cooperation.",
+    "The effect of faith in Allah the Exalted and the Last Day on the conduct of the Muslim and hastening to do good.",
+    "The quick response of the Muslims to the guidance of the Messenger, peace and blessings of Allah be upon him, and their competing to do good deeds.",
+    "The joy of the Prophet, peace and blessings of Allah be upon him, at the joy of the poor, and his striving to bring them benefit and help them.",
+    "Encouragement to do the Sunnahs that have been left and abandoned.",
+    "Urging that the Muslim be a good example in good, righteousness and kindness, and warning against being a bad example in falsehood and evil.",
+    "Whoever strives toward good has the like of the reward of its doer, and whoever strives in evil bears the like of the sin of its perpetrator."
+   ],
+   "backTranslation": "The compassion of the Prophet, peace and blessings of Allah be upon him, and his pain for the poor and the needy. Among the duties of the people of wealth and ease is to look after those in need and hasten to remove harm from them. Urging charity and spending even with a little thing; for much comes from little. The good guidance of the Prophet, peace and blessings of Allah be upon him, and his wisdom in strengthening the bonds of brotherhood and love among the Muslims, and drawing attention to the necessity of cooperation. The effect of faith in Allah the Exalted and the Last Day on the conduct of the Muslim and hastening to do good. The quick response of the Muslims to the guidance of the Messenger, peace and blessings of Allah be upon him, and their competing to do good deeds. The joy of the Prophet, peace and blessings of Allah be upon him, at the joy of the poor, and his striving to bring them benefit and help them. Encouragement to do the Sunnahs that have been left and abandoned. Urging that the Muslim be a good example in good, righteousness and kindness, and warning against being a bad example in falsehood and evil. Whoever strives toward good has the like of the reward of its doer, and whoever strives in evil bears the like of the sin of its perpetrator.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.muslim",
+    "s.nabi",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3507:sharh",
+   "hadith": "3507",
+   "field": "sharh",
+   "ar": "ذكر حذيفة رضي الله عنه أنهم إذا حضروا مع النبي صلى الله عليه وسلم طعامًا لم يضعوا أيديهم فيه حتى يبدأ رسول الله صلى الله عليه وسلم فيضع يده، وإنا حضرنا معه مرة طعامًا، فجاءت جارية من شدة سرعتها كأنها تدفع، فذهبت لتضع يدها في الطعام، فأخذ رسول الله صلى الله عليه وسلم بيدها، ثم جاء أعرابي كأنما يدفع فأخذ بيده قبل أن يمس الطعام، فقال رسول الله صلى الله عليه وسلم: \n\nإن الشيطان يتمكن من أكل الطعام إذا شرع فيه إنسان بغير ذكر الله تعالى، وإنه جاء بهذه الجارية ليستحل بها الأكل فأخذت بيدها، فجاء بهذا الأعرابي ليستحل به فأخذت بيده، والذي نفسي بيده، إن يد الشيطان في يدي مع يدها، ثم ذكر اسم الله تعالى وأكل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3507",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுடன் தாங்கள் உணவுக்குச் சென்றால் «حتى يبدأ رسول الله صلى الله عليه وسلم فيضع يده، وإنا حضرنا معه مرة طعامًا، فجاءت جارية» தங்கள் கைகளை அதில் வைக்க மாட்டார்கள் என்று ஹுதைஃபா ரழியல்லாஹு அன்ஹு குறிப்பிட்டார்கள்; அவள் மிக விரைவாக வந்ததால் «كأنها تدفع، فذهبت لتضع يدها في الطعام، فأخذ رسول الله صلى الله عليه وسلم بيدها، ثم جاء أعرابي كأنما يدفع فأخذ بيده» அவர் உணவைத் தொடுவதற்கு முன்பே; பின்னர் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் கூறினார்கள்:",
+    "மனிதர் உயர்ந்தவனான அல்லாஹ்வின் பெயரைக் கூறாமல் உணவைத் தொடங்கினால் ஷைத்தான் அந்த உணவை உண்ண முடிகிறது; «وإنه جاء بهذه الجارية ليستحل بها» உண்பதை, «فأخذت بيدها، فجاء بهذا الأعرابي ليستحل به فأخذت بيده، والذي نفسي بيده، إن» ஷைத்தானின் கை அவளுடைய கையுடன் என் கையில் உள்ளது; பின்னர் அவர்கள் உயர்ந்தவனான அல்லாஹ்வின் பெயரைக் கூறி உண்டார்கள்."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுடன் தாங்கள் உணவுக்குச் சென்றால் «حتى يبدأ رسول الله صلى الله عليه وسلم فيضع يده، وإنا حضرنا معه مرة طعامًا، فجاءت جارية» தங்கள் கைகளை அதில் வைக்க மாட்டார்கள் என்று ஹுதைஃபா ரழியல்லாஹு அன்ஹு குறிப்பிட்டார்கள்; அவள் மிக விரைவாக வந்ததால் «كأنها تدفع، فذهبت لتضع يدها في الطعام، فأخذ رسول الله صلى الله عليه وسلم بيدها، ثم جاء أعرابي كأنما يدفع فأخذ بيده» அவர் உணவைத் தொடுவதற்கு முன்பே; பின்னர் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் கூறினார்கள்:\n\nமனிதர் உயர்ந்தவனான அல்லாஹ்வின் பெயரைக் கூறாமல் உணவைத் தொடங்கினால் ஷைத்தான் அந்த உணவை உண்ண முடிகிறது; «وإنه جاء بهذه الجارية ليستحل بها» உண்பதை, «فأخذت بيدها، فجاء بهذا الأعرابي ليستحل به فأخذت بيده، والذي نفسي بيده، إن» ஷைத்தானின் கை அவளுடைய கையுடன் என் கையில் உள்ளது; பின்னர் அவர்கள் உயர்ந்தவனான அல்லாஹ்வின் பெயரைக் கூறி உண்டார்கள்.",
+   "backSentences": [
+    "Hudhayfah, may Allah be pleased with him, mentioned that when they attended food with the Prophet, peace and blessings of Allah be upon him, they would not put their hands in it «حتى يبدأ رسول الله صلى الله عليه وسلم فيضع يده، وإنا حضرنا معه مرة طعامًا، فجاءت جارية» from the intensity of her speed «كأنها تدفع، فذهبت لتضع يدها في الطعام، فأخذ رسول الله صلى الله عليه وسلم بيدها، ثم جاء أعرابي كأنما يدفع فأخذ بيده» before he touched the food; then the Messenger of Allah, peace and blessings of Allah be upon him, said:",
+    "The devil is able to eat food when a person begins it without mentioning Allah the Exalted, «وإنه جاء بهذه الجارية ليستحل بها» the eating, «فأخذت بيدها، فجاء بهذا الأعرابي ليستحل به فأخذت بيده، والذي نفسي بيده، إن» the hand of the devil is in my hand with her hand; then he mentioned the name of Allah the Exalted and ate."
+   ],
+   "backTranslation": "Hudhayfah, may Allah be pleased with him, mentioned that when they attended food with the Prophet, peace and blessings of Allah be upon him, they would not put their hands in it «حتى يبدأ رسول الله صلى الله عليه وسلم فيضع يده، وإنا حضرنا معه مرة طعامًا، فجاءت جارية» from the intensity of her speed «كأنها تدفع، فذهبت لتضع يدها في الطعام، فأخذ رسول الله صلى الله عليه وسلم بيدها، ثم جاء أعرابي كأنما يدفع فأخذ بيده» before he touched the food; then the Messenger of Allah, peace and blessings of Allah be upon him, said: The devil is able to eat food when a person begins it without mentioning Allah the Exalted, «وإنه جاء بهذه الجارية ليستحل بها» the eating, «فأخذت بيدها، فجاء بهذا الأعرابي ليستحل به فأخذت بيده، والذي نفسي بيده، إن» the hand of the devil is in my hand with her hand; then he mentioned the name of Allah the Exalted and ate.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.shaytan",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حتى يبدأ رسول الله صلى الله عليه وسلم فيضع يده، وإنا حضرنا معه مرة طعامًا، فجاءت جارية",
+    "كأنها تدفع، فذهبت لتضع يدها في الطعام، فأخذ رسول الله صلى الله عليه وسلم بيدها، ثم جاء أعرابي كأنما يدفع فأخذ بيده",
+    "وإنه جاء بهذه الجارية ليستحل بها",
+    "فأخذت بيدها، فجاء بهذا الأعرابي ليستحل به فأخذت بيده، والذي نفسي بيده، إن"
+   ],
+   "notOwn": [
+    {
+     "ar": "الله تعالى، وإنه جاء بهذه الجارية ليستحل بها",
+     "why": "«الله تعالى» ends the explainer's «بغير ذكر الله تعالى» (beginning food without mentioning Allah), not the hadith's «اسم الله»; the hadith's own words after it, «وإنه جاء بهذه الجارية ليستحل بها», are kept in Arabic"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3535:sharh",
+   "hadith": "3535",
+   "field": "sharh",
+   "ar": "يحذر النبي صلى الله عليه وسلم من التهاون بأمر الوضوء والتقصير فيه، ويحث على الاعتناء بإتمامه، ولما كان مؤخر القدم -غالبًا- لا يصل إليه ماء الوضوء، فيكون الخلل في الطهارة والصلاة منه، أخبر أن العذاب منصب عليه وعلى صاحبه المتهاون في طهارته الشرعية.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3535",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் வுழூவின் விஷயத்தில் அலட்சியம் காட்டுவதையும் அதில் குறைவு செய்வதையும் எச்சரிக்கிறார்கள், அதைப் பூரணமாகச் செய்வதில் கவனம் செலுத்துமாறு தூண்டுகிறார்கள்; பாதத்தின் பின்பகுதியைப் பெரும்பாலும் வுழூவின் தண்ணீர் சென்றடையாததாலும், தூய்மையிலும் தொழுகையிலும் உள்ள குறைபாடு அதிலிருந்தே ஏற்படுவதாலும், வேதனை அதன் மீதும் தனது மார்க்க ரீதியான தூய்மையில் அலட்சியம் காட்டும் அதன் உரிமையாளர் மீதும் இறங்கும் என்று அறிவித்தார்கள்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் வுழூவின் விஷயத்தில் அலட்சியம் காட்டுவதையும் அதில் குறைவு செய்வதையும் எச்சரிக்கிறார்கள், அதைப் பூரணமாகச் செய்வதில் கவனம் செலுத்துமாறு தூண்டுகிறார்கள்; பாதத்தின் பின்பகுதியைப் பெரும்பாலும் வுழூவின் தண்ணீர் சென்றடையாததாலும், தூய்மையிலும் தொழுகையிலும் உள்ள குறைபாடு அதிலிருந்தே ஏற்படுவதாலும், வேதனை அதன் மீதும் தனது மார்க்க ரீதியான தூய்மையில் அலட்சியம் காட்டும் அதன் உரிமையாளர் மீதும் இறங்கும் என்று அறிவித்தார்கள்.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, warns against neglecting the matter of ablution and falling short in it, and urges care in completing it; and since the back of the foot is often not reached by the water of ablution, so that the defect in purification and prayer comes from it, he told that the punishment falls on it and on its owner who neglects his lawful purification."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, warns against neglecting the matter of ablution and falling short in it, and urges care in completing it; and since the back of the foot is often not reached by the water of ablution, so that the defect in purification and prayer comes from it, he told that the punishment falls on it and on its owner who neglects his lawful purification.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3535:benefits",
+   "hadith": "3535",
+   "field": "benefits",
+   "ar": [
+    "الواجب في الرجلين الغسل في الوضوء، وهو ما تضافرت عليه الأدلة الصحيحة، وإجماع الأمة، خلافا لشذوذ الشيعة الذين خالفوا به الأحاديث الثابتة والإجماع والقياس المستقيم.",
+    "وجوب الاعتناء بأعضاء الوضوء، وعدم الإخلال بشيء منها، وقد نص الحديث على القدمين وبقية الأعضاء مقيسة عليهما، مع وجود نصوص لها.",
+    "الوعيد الشديد للمخل بوضوئه.",
+    "وجوب استيعاب أعضاء الوضوء بالتطهير.",
+    "التقصير في شيء من أعضاء الطهارة يعتبر كبيرة من كبائر الذنوب.",
+    "وجوب غسل الرجلين إذا كانتا مكشوفتين.",
+    "إثبات الجزاء على الأعمال، وأن الجزاء من جنس العمل.",
+    "العقب محل للتطهير في الوضوء، فيبطل قول من يكتفي بغسل بعض القدم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3535",
+   "sentences": [
+    "வுழூவில் கால்களுக்குக் கடமையானது கழுவுவதே; ஆதாரப்பூர்வமான சான்றுகளும் உம்மத்தின் ஏகோபித்த கருத்தும் இதில் ஒன்றுபட்டுள்ளன; இதன் மூலம் உறுதியான ஹதீஸ்களுக்கும் ஏகோபித்த கருத்துக்கும் சரியான கியாஸுக்கும் மாறுசெய்த ஷீஆக்களின் பிறழ்வுக்கு மாற்றமாக.",
+    "வுழூவின் உறுப்புகளைக் கவனிப்பதும் அவற்றில் எதிலும் குறைவு செய்யாமல் இருப்பதும் கடமையாகும்; ஹதீஸ் பாதங்களைக் குறிப்பிட்டுள்ளது, மற்ற உறுப்புகள் அவற்றுடன் ஒப்பிடப்படுகின்றன, அவற்றுக்கும் சான்றுகள் இருப்பதுடன்.",
+    "தனது வுழூவில் குறைவு செய்பவருக்குக் கடுமையான எச்சரிக்கை.",
+    "வுழூவின் உறுப்புகள் முழுவதையும் தூய்மைப்படுத்துவது கடமையாகும்.",
+    "தூய்மையின் உறுப்புகளில் எதிலும் குறைவு செய்வது பெரும் பாவங்களில் ஒரு பெரும் பாவமாகக் கருதப்படும்.",
+    "கால்கள் திறந்திருக்கும்போது அவற்றைக் கழுவுவது கடமையாகும்.",
+    "செயல்களுக்குக் கூலி உண்டு என்பதை உறுதிப்படுத்துதல், கூலி செயலின் வகையைச் சார்ந்ததே என்பதும்.",
+    "குதிகால் வுழூவில் தூய்மைப்படுத்த வேண்டிய இடமாகும்; எனவே பாதத்தின் ஒரு பகுதியைக் கழுவினால் போதும் என்பவரின் கருத்து செல்லாததாகிறது."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "வுழூவில் கால்களுக்குக் கடமையானது கழுவுவதே; ஆதாரப்பூர்வமான சான்றுகளும் உம்மத்தின் ஏகோபித்த கருத்தும் இதில் ஒன்றுபட்டுள்ளன; இதன் மூலம் உறுதியான ஹதீஸ்களுக்கும் ஏகோபித்த கருத்துக்கும் சரியான கியாஸுக்கும் மாறுசெய்த ஷீஆக்களின் பிறழ்வுக்கு மாற்றமாக.",
+    "வுழூவின் உறுப்புகளைக் கவனிப்பதும் அவற்றில் எதிலும் குறைவு செய்யாமல் இருப்பதும் கடமையாகும்; ஹதீஸ் பாதங்களைக் குறிப்பிட்டுள்ளது, மற்ற உறுப்புகள் அவற்றுடன் ஒப்பிடப்படுகின்றன, அவற்றுக்கும் சான்றுகள் இருப்பதுடன்.",
+    "தனது வுழூவில் குறைவு செய்பவருக்குக் கடுமையான எச்சரிக்கை.",
+    "வுழூவின் உறுப்புகள் முழுவதையும் தூய்மைப்படுத்துவது கடமையாகும்.",
+    "தூய்மையின் உறுப்புகளில் எதிலும் குறைவு செய்வது பெரும் பாவங்களில் ஒரு பெரும் பாவமாகக் கருதப்படும்.",
+    "கால்கள் திறந்திருக்கும்போது அவற்றைக் கழுவுவது கடமையாகும்.",
+    "செயல்களுக்குக் கூலி உண்டு என்பதை உறுதிப்படுத்துதல், கூலி செயலின் வகையைச் சார்ந்ததே என்பதும்.",
+    "குதிகால் வுழூவில் தூய்மைப்படுத்த வேண்டிய இடமாகும்; எனவே பாதத்தின் ஒரு பகுதியைக் கழுவினால் போதும் என்பவரின் கருத்து செல்லாததாகிறது."
+   ],
+   "backSentences": [
+    "What is obligatory for the feet in ablution is washing, which is what the sound proofs and the consensus of the ummah agree on, contrary to the deviation of the Shia, who thereby opposed the established hadiths, the consensus and sound analogy.",
+    "The obligation of taking care of the limbs of ablution and not neglecting any of them; the hadith states the feet, and the rest of the limbs are measured on them, alongside the texts there are for them.",
+    "The severe threat for one who neglects his ablution.",
+    "The obligation of covering the limbs of ablution fully with purification.",
+    "Falling short in any of the limbs of purification is counted a major sin among the major sins.",
+    "The obligation of washing the feet when they are uncovered.",
+    "Affirming recompense for deeds, and that the recompense is of the kind of the deed.",
+    "The heel is a place to be purified in ablution, so the view of one who is content with washing part of the foot is void."
+   ],
+   "backTranslation": "What is obligatory for the feet in ablution is washing, which is what the sound proofs and the consensus of the ummah agree on, contrary to the deviation of the Shia, who thereby opposed the established hadiths, the consensus and sound analogy. The obligation of taking care of the limbs of ablution and not neglecting any of them; the hadith states the feet, and the rest of the limbs are measured on them, alongside the texts there are for them. The severe threat for one who neglects his ablution. The obligation of covering the limbs of ablution fully with purification. Falling short in any of the limbs of purification is counted a major sin among the major sins. The obligation of washing the feet when they are uncovered. Affirming recompense for deeds, and that the recompense is of the kind of the deed. The heel is a place to be purified in ablution, so the view of one who is content with washing part of the foot is void.",
+   "glossaryTerms": [
+    "s.wudu"
    ],
    "keptArabic": [],
    "mark": "machine",
@@ -9491,6 +11002,10 @@
   {
    "id": "3446:sharh",
    "reason": "Sentence 8 brings, in quotation marks, the Prophet's words «الحج المبرور ليس له جزاء إلا الجنة» (the checker finds only near 65626, another wording), and sentences 28-29 «استغفروا لأخيكم، واسألوا له التثبيت؛ فإنه الآن يسأل», hadiths that stand word for word in no HadeethEnc Arabic text in our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as in ha. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3507:benefits",
+   "reason": "Benefit 15 quotes, in quotation marks after «لقوله صلى الله عليه وسلم», «إذا أكل أحدكم فليذكر اسم الله، فإن نسي أن يذكر الله في أوله فليقل: بسم الله أوله وآخره», which stands word for word in no HadeethEnc Arabic text in our data (the checker finds only near 65997, another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
