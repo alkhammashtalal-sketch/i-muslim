@@ -7829,6 +7829,130 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3421:sharh",
+   "hadith": "3421",
+   "field": "sharh",
+   "ar": "يفسر ابن عباس رضي الله عنهما هذه الآية الكريمة بأن هذه الآلهة التي ذكر الله تعالى أن قوم نوح تواصوا بالاستمرار على عبادتها بعدما نهاهم نبيهم نوح -عليه السلام- عن الشرك بالله- أنها في الأصل أسماء رجال صالحين منهم، غلوا فيهم بتسويل الشيطان لهم حتى نصبوا صورهم، فآل الأمر بهذه الصور إلى أن صارت أصناماً تعبد من دون الله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3421",
+   "sentences": [
+    "ኢብኑ ዐባስ አላህ መልካም ሥራቸውን ይውደድላቸውና ይህን የተከበረ አንቀጽ እንዲህ ያብራራሉ፤ የላቀው አላህ የኑሕ ሕዝቦች ነቢያቸው ኑሕ ዐለይሂ ሰላም በአላህ ላይ ከማጋራት ከከለከላቸው በኋላ በአምልኮአቸው ላይ እንዲጸኑ እርስ በርሳቸው እንደተመካከሩባቸው የጠቀሳቸው እነዚህ አማልክት በመሠረቱ ከእነርሱ መካከል የነበሩ የደጋግ ሰዎች ስሞች ናቸው፤ ሰይጣን አስውቦላቸው በእነርሱ ላይ ወሰን አለፉ፣ ምስሎቻቸውንም እስኪያቆሙ ድረስ፤ የእነዚህ ምስሎች ጉዳይም ከአላህ ሌላ የሚመለኩ ጣዖታት ወደ መሆን አመራ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ኢብኑ ዐባስ አላህ መልካም ሥራቸውን ይውደድላቸውና ይህን የተከበረ አንቀጽ እንዲህ ያብራራሉ፤ የላቀው አላህ የኑሕ ሕዝቦች ነቢያቸው ኑሕ ዐለይሂ ሰላም በአላህ ላይ ከማጋራት ከከለከላቸው በኋላ በአምልኮአቸው ላይ እንዲጸኑ እርስ በርሳቸው እንደተመካከሩባቸው የጠቀሳቸው እነዚህ አማልክት በመሠረቱ ከእነርሱ መካከል የነበሩ የደጋግ ሰዎች ስሞች ናቸው፤ ሰይጣን አስውቦላቸው በእነርሱ ላይ ወሰን አለፉ፣ ምስሎቻቸውንም እስኪያቆሙ ድረስ፤ የእነዚህ ምስሎች ጉዳይም ከአላህ ሌላ የሚመለኩ ጣዖታት ወደ መሆን አመራ።",
+   "backSentences": [
+    "Ibn Abbas, may Allah be pleased with them both, explains this noble ayah: that these gods, which Allah the Exalted mentioned that the people of Nuh enjoined one another to keep worshipping after their prophet Nuh, peace be upon him, had forbidden them from associating partners with Allah, were originally the names of righteous men among them, about whom they went to excess through Satan's enticing them, until they set up their images; and the matter of these images ended in their becoming idols worshipped besides Allah."
+   ],
+   "backTranslation": "Ibn Abbas, may Allah be pleased with them both, explains this noble ayah: that these gods, which Allah the Exalted mentioned that the people of Nuh enjoined one another to keep worshipping after their prophet Nuh, peace be upon him, had forbidden them from associating partners with Allah, were originally the names of righteous men among them, about whom they went to excess through Satan's enticing them, until they set up their images; and the matter of these images ended in their becoming idols worshipped besides Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.ra",
+    "s.shaytan",
+    "s.shirk",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3421:benefits",
+   "hadith": "3421",
+   "field": "benefits",
+   "ar": [
+    "أن الغلو في الصالحين سببٌ لعبادتهم من دون الله وترك الدين بالكلية.",
+    "التحذير من التصوير وتعليق الصور، لا سيما صور العظماء.",
+    "التحذير من مكر الشيطان وعرضه الباطل في صورة الحق.",
+    "التحذير من البدع والمحدثات ولو حسُن قصد فاعلها.",
+    "أن التصوير من الوسائل إلى الشرك فيجب الحذر من تصوير ذوات الأرواح.",
+    "معرفة قدر وجود العلم ومضرة فقده.",
+    "أن سبب فقد العلم هو موت العلماء.",
+    "التحذير من التقليد، وأنه قد يؤول بأهله إلى المروق من الإسلام.",
+    "قدم الشرك في الأمم السابقة.",
+    "أن هذه الأسماء الخمسة المذكورات من معبودات قوم نوح.",
+    "بيان تكاتف وتعاون أهل الباطل على باطلهم.",
+    "جواز الدعاء على الكفار على سبيل العموم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3421",
+   "sentences": [
+    "በደጋግ ሰዎች ላይ ወሰን ማለፍ ከአላህ ሌላ ለማምለካቸውና ሃይማኖትን ሙሉ በሙሉ ለመተው ምክንያት መሆኑ።",
+    "ምስል ከመሣልና ምስሎችን ከመስቀል፣ በተለይም የታላላቅ ሰዎችን ምስሎች፣ ማስጠንቀቅ።",
+    "ከሰይጣን ተንኮልና ውሸትን በእውነት መልክ ከማቅረቡ ማስጠንቀቅ።",
+    "ከቢድዓዎችና ከአዳዲስ ፈጠራዎች ማስጠንቀቅ፣ የፈጻሚያቸው ዓላማ መልካም ቢሆንም እንኳ።",
+    "ምስል መሣል ወደ ሽርክ ከሚያደርሱ መንገዶች መሆኑ፤ ስለዚህ ነፍስ ያላቸውን ፍጥረታት ከመሣል መጠንቀቅ ግዴታ ነው።",
+    "የዕውቀት መኖርን ዋጋና የመጥፋቱን ጉዳት ማወቅ።",
+    "ዕውቀት የሚጠፋበት ምክንያት የዑለማዎች ሞት መሆኑ።",
+    "በጭፍን ከመከተል ማስጠንቀቅ፣ ባለቤቶቹንም ከኢስላም ወደ መውጣት ሊያደርስ እንደሚችል።",
+    "በቀደሙት ሕዝቦች ውስጥ የሽርክ ጥንታዊነት።",
+    "እነዚህ የተጠቀሱት አምስት ስሞች የኑሕ ሕዝቦች ከሚያመልኳቸው መካከል መሆናቸው።",
+    "የውሸት ባለቤቶች በውሸታቸው ላይ እርስ በርስ መተጋገዛቸውንና መረዳዳታቸውን ማብራራት።",
+    "በከሃዲዎች ላይ በጥቅሉ ዱዓ ማድረግ የተፈቀደ መሆኑ።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "text": [
+    "በደጋግ ሰዎች ላይ ወሰን ማለፍ ከአላህ ሌላ ለማምለካቸውና ሃይማኖትን ሙሉ በሙሉ ለመተው ምክንያት መሆኑ።",
+    "ምስል ከመሣልና ምስሎችን ከመስቀል፣ በተለይም የታላላቅ ሰዎችን ምስሎች፣ ማስጠንቀቅ።",
+    "ከሰይጣን ተንኮልና ውሸትን በእውነት መልክ ከማቅረቡ ማስጠንቀቅ።",
+    "ከቢድዓዎችና ከአዳዲስ ፈጠራዎች ማስጠንቀቅ፣ የፈጻሚያቸው ዓላማ መልካም ቢሆንም እንኳ።",
+    "ምስል መሣል ወደ ሽርክ ከሚያደርሱ መንገዶች መሆኑ፤ ስለዚህ ነፍስ ያላቸውን ፍጥረታት ከመሣል መጠንቀቅ ግዴታ ነው።",
+    "የዕውቀት መኖርን ዋጋና የመጥፋቱን ጉዳት ማወቅ።",
+    "ዕውቀት የሚጠፋበት ምክንያት የዑለማዎች ሞት መሆኑ።",
+    "በጭፍን ከመከተል ማስጠንቀቅ፣ ባለቤቶቹንም ከኢስላም ወደ መውጣት ሊያደርስ እንደሚችል።",
+    "በቀደሙት ሕዝቦች ውስጥ የሽርክ ጥንታዊነት።",
+    "እነዚህ የተጠቀሱት አምስት ስሞች የኑሕ ሕዝቦች ከሚያመልኳቸው መካከል መሆናቸው።",
+    "የውሸት ባለቤቶች በውሸታቸው ላይ እርስ በርስ መተጋገዛቸውንና መረዳዳታቸውን ማብራራት።",
+    "በከሃዲዎች ላይ በጥቅሉ ዱዓ ማድረግ የተፈቀደ መሆኑ።"
+   ],
+   "backSentences": [
+    "That excess about the righteous is a cause of worshipping them besides Allah and of abandoning the religion entirely.",
+    "Warning against making images and hanging pictures, especially pictures of great people.",
+    "Warning against the plotting of Satan and his presenting falsehood in the form of truth.",
+    "Warning against innovations and newly invented matters, even if the intention of the one who does them is good.",
+    "That image-making is among the means to shirk, so one must beware of making images of beings with souls.",
+    "Knowing the value of the presence of knowledge and the harm of its loss.",
+    "That the cause of the loss of knowledge is the death of the scholars.",
+    "Warning against blind following, and that it may lead its people to leave Islam.",
+    "The antiquity of shirk in the earlier nations.",
+    "That these five names mentioned are among the objects of worship of the people of Nuh.",
+    "A statement of how the people of falsehood support and help one another in their falsehood.",
+    "The permissibility of supplicating against the disbelievers in general."
+   ],
+   "backTranslation": "That excess about the righteous is a cause of worshipping them besides Allah and of abandoning the religion entirely. Warning against making images and hanging pictures, especially pictures of great people. Warning against the plotting of Satan and his presenting falsehood in the form of truth. Warning against innovations and newly invented matters, even if the intention of the one who does them is good. That image-making is among the means to shirk, so one must beware of making images of beings with souls. Knowing the value of the presence of knowledge and the harm of its loss. That the cause of the loss of knowledge is the death of the scholars. Warning against blind following, and that it may lead its people to leave Islam. The antiquity of shirk in the earlier nations. That these five names mentioned are among the objects of worship of the people of Nuh. A statement of how the people of falsehood support and help one another in their falsehood. The permissibility of supplicating against the disbelievers in general.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.islam",
+    "s.shaytan",
+    "s.shirk"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "3433:sharh",
    "hadith": "3433",
    "field": "sharh",
