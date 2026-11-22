@@ -8348,6 +8348,256 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:70",
+   "ar": "يا أهل التوراة والإنجيل لم تجحدون آيات الله التي أنزلها على رسله في كتبكم، وفيها أن محمدًا صلى الله عليه وسلم هو الرسول المنتظر، وأن ما جاءكم به هو الحق، وأنتم تشهدون بذلك؟ ولكنكم تنكرونه.",
+   "sentences": [
+    "Ehelka Towraadda iyo Injiilka ahow, maxaad u diidaysaan aayadaha Alle ee uu ku soo dejiyey Rasuulladiisa kutubtiinna, ee ay ku jirto in Muxammad ﷺ yahay Rasuulka la sugayay, iyo in waxa uu idiin la yimid ay xaq yihiin, idinkoo taas ka markhaati kacaya?",
+    "Laakiin waad dafiraysaan."
+   ],
+   "text": "Ehelka Towraadda iyo Injiilka ahow, maxaad u diidaysaan aayadaha Alle ee uu ku soo dejiyey Rasuulladiisa kutubtiinna, ee ay ku jirto in Muxammad ﷺ yahay Rasuulka la sugayay, iyo in waxa uu idiin la yimid ay xaq yihiin, idinkoo taas ka markhaati kacaya? Laakiin waad dafiraysaan.",
+   "backSentences": [
+    "O people of the Torah and the Gospel, why do you reject the signs of Allah which He sent down to His Messengers in your Books, in which is that Muhammad ﷺ is the awaited Messenger and that what he brought you is the truth, while you bear witness to that?",
+    "But you deny it."
+   ],
+   "backTranslation": "O people of the Torah and the Gospel, why do you reject the signs of Allah which He sent down to His Messengers in your Books, in which is that Muhammad ﷺ is the awaited Messenger and that what he brought you is the truth, while you bear witness to that? But you deny it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:71",
+   "ar": "يا أهل التوراة والإنجيل لِمَ تخلطون الحق في كتبكم بما حرفتموه وكتبتموه من الباطل بأيديكم، وتُخْفون ما فيهما من صفة محمد صلى الله عليه وسلم، وأن دينه هو الحق، وأنتم تعلمون ذلك؟",
+   "sentences": [
+    "Ehelka Towraadda iyo Injiilka ahow, maxaad xaqa kutubtiinna ugu khaldaysaan baadilka aad leexiseen oo aad gacmihiinna ku qorteen, oo aad u qarinaysaan waxa labadooda ku jira ee sifada Muxammad ﷺ iyo in diintiisu tahay xaqa, idinkoo taas og?"
+   ],
+   "text": "Ehelka Towraadda iyo Injiilka ahow, maxaad xaqa kutubtiinna ugu khaldaysaan baadilka aad leexiseen oo aad gacmihiinna ku qorteen, oo aad u qarinaysaan waxa labadooda ku jira ee sifada Muxammad ﷺ iyo in diintiisu tahay xaqa, idinkoo taas og?",
+   "backSentences": [
+    "O people of the Torah and the Gospel, why do you mix the truth in your Books with the falsehood you distorted and wrote with your hands, and conceal what is in both of them of the description of Muhammad ﷺ and that his religion is the truth, while you know that?"
+   ],
+   "backTranslation": "O people of the Torah and the Gospel, why do you mix the truth in your Books with the falsehood you distorted and wrote with your hands, and conceal what is in both of them of the description of Muhammad ﷺ and that his religion is the truth, while you know that?",
+   "glossaryTerms": [
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:73",
+   "ar": "ولا تصدِّقوا تصديقًا صحيحًا إلا لمَن تبع دينكم فكان يهودياً، قل لهم -أيها الرسول-: إن الهدى والتوفيق هدى الله وتوفيقه للإيمان الصحيح. وقالوا: لا تظهروا ما عندكم من العلم للمسلمين فيتعلمون منكم فيساووكم في العلم به، وتكون لهم الأفضلية عليكم، أو أن يتخذوه حجة عند ربكم يغلبونكم بها. قل لهم -أيها الرسول-: إن الفضل والعطاء والأمور كلها بيد الله وتحت تصرفه، يؤتيها من يشاء ممن آمن به وبرسوله. والله واسع عليم، يَسَعُ بعلمه وعطائه جميع مخلوقاته، ممن يستحق فضله ونعمه.",
+   "sentences": [
+    "Hana rumaynina si sax ah cid aan ahayn kan raaca diintiinna oo Yuhuudi ah; dheh – Rasuulow –: “Hanuunka (xaqa ah) waa hanuunka Alle (Islaamka)” [Aal Cimraan 3:73, tarjumaadda macnaha ee Yacob] – hanuunka iyo guul-siintu waa hanuunka Alle iyo guul-siintiisa iimaanka saxda ah –.",
+    "Waxayna yidhaahdeen: Ha u muujinina Muslimiinta cilmiga aad haysataan, si aanay idiinka baran oo cilmigiisa idinkula sinnaan, oo ay idinka fadli roonaadaan, ama ay idinkaga dhigtaan xujo Rabbigiin agtiisa oo ay idinkaga adkaadaan.",
+    "Dheh – Rasuulow –: Fadliga, deeqda iyo arrimaha oo dhammi waxay ku jiraan gacanta Alle iyo maamulkiisa, wuxuu siiyaa kuu doono oo ka mid ah kuwa rumeeyey Isaga iyo Rasuulkiisa.",
+    "Alle waa Deeq Ballaaran, wax walba Og, wuxuu cilmigiisa iyo deeqdiisa ku gaadhaa makhluuqaadkiisa oo dhan, kuwa mudan fadligiisa iyo nicmadiisa."
+   ],
+   "text": "Hana rumaynina si sax ah cid aan ahayn kan raaca diintiinna oo Yuhuudi ah; dheh – Rasuulow –: “Hanuunka (xaqa ah) waa hanuunka Alle (Islaamka)” [Aal Cimraan 3:73, tarjumaadda macnaha ee Yacob] – hanuunka iyo guul-siintu waa hanuunka Alle iyo guul-siintiisa iimaanka saxda ah –. Waxayna yidhaahdeen: Ha u muujinina Muslimiinta cilmiga aad haysataan, si aanay idiinka baran oo cilmigiisa idinkula sinnaan, oo ay idinka fadli roonaadaan, ama ay idinkaga dhigtaan xujo Rabbigiin agtiisa oo ay idinkaga adkaadaan. Dheh – Rasuulow –: Fadliga, deeqda iyo arrimaha oo dhammi waxay ku jiraan gacanta Alle iyo maamulkiisa, wuxuu siiyaa kuu doono oo ka mid ah kuwa rumeeyey Isaga iyo Rasuulkiisa. Alle waa Deeq Ballaaran, wax walba Og, wuxuu cilmigiisa iyo deeqdiisa ku gaadhaa makhluuqaadkiisa oo dhan, kuwa mudan fadligiisa iyo nicmadiisa.",
+   "backSentences": [
+    "And do not truly believe anyone except one who follows your religion, being a Jew; say – O Messenger –: \"The (true) guidance is the guidance of Allah (Islam)\" [3:73, translation of the meanings by Yacob] – guidance and granting success are the guidance of Allah and His granting success to true faith –.",
+    "And they said: Do not show the Muslims the knowledge you have, lest they learn it from you and equal you in knowledge of it, and have the advantage over you, or take it as a proof against you before your Lord and overcome you with it.",
+    "Say – O Messenger –: Bounty, giving and all matters are in the hand of Allah and under His disposal; He gives it to whom He wills of those who believe in Him and His Messenger.",
+    "Allah is All-Encompassing, All-Knowing; He encompasses all His creatures with His knowledge and His giving, those who deserve His bounty and His favours."
+   ],
+   "backTranslation": "And do not truly believe anyone except one who follows your religion, being a Jew; say – O Messenger –: \"The (true) guidance is the guidance of Allah (Islam)\" [3:73, translation of the meanings by Yacob] – guidance and granting success are the guidance of Allah and His granting success to true faith –. And they said: Do not show the Muslims the knowledge you have, lest they learn it from you and equal you in knowledge of it, and have the advantage over you, or take it as a proof against you before your Lord and overcome you with it. Say – O Messenger –: Bounty, giving and all matters are in the hand of Allah and under His disposal; He gives it to whom He wills of those who believe in Him and His Messenger. Allah is All-Encompassing, All-Knowing; He encompasses all His creatures with His knowledge and His giving, those who deserve His bounty and His favours.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.iman",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:73",
+     "sura": 3,
+     "aya": 73,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Hanuunka (xaqa ah) waa hanuunka Alle (Islaamka)",
+     "ar": "إِنَّ الْهُدَىٰ هُدَى اللَّهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:74",
+   "ar": "إن الله يختص مِن خلقه مَن يشاء بالنبوة والهداية إلى أكمل الشرائع، والله ذو الفضل العظيم.",
+   "sentences": [
+    "Alle wuxuu khalqiisa ka doortaa kuu doono Nabinimada iyo ku hanuuninta shareecooyinka ugu kaamilsan; Allena waa kan leh fadliga weyn."
+   ],
+   "text": "Alle wuxuu khalqiisa ka doortaa kuu doono Nabinimada iyo ku hanuuninta shareecooyinka ugu kaamilsan; Allena waa kan leh fadliga weyn.",
+   "backSentences": [
+    "Allah singles out of His creation whom He wills for prophethood and for guidance to the most perfect of laws; and Allah is the Owner of great bounty."
+   ],
+   "backTranslation": "Allah singles out of His creation whom He wills for prophethood and for guidance to the most perfect of laws; and Allah is the Owner of great bounty.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:76",
+   "ar": "ليس الأمر كما زعم هؤلاء الكاذبون، فإن المتقي حقاً هو من أوفى بما عاهد الله عليه من أداء الأمانة والإيمان به وبرسله والتزم هديه وشرعه، وخاف الله عز وجل فامتثل أمره وانتهى عما نهى عنه. والله يحب المتقين الذين يتقون الشرك والمعاصي.",
+   "sentences": [
+    "Arrintu ma aha sida ay sheegteen beenaalayaashan; dhowrsanaha xaqa ahi waa kan oofiya waxa uu Alle kula ballamay ee ah gudashada amaanada iyo iimaanka Isaga iyo Rasuulladiisa, oo ku dhega hanuunkiisa iyo shareecadiisa, oo ka cabsada Alle – Kan sharafta leh ee weyn – oo fuliya amarkiisa, kana joogsada waxa uu reebay.",
+    "Alle wuxuu jecel yahay kuwa dhowrsan ee ka dhowrsada shirkiga iyo dembiyada."
+   ],
+   "text": "Arrintu ma aha sida ay sheegteen beenaalayaashan; dhowrsanaha xaqa ahi waa kan oofiya waxa uu Alle kula ballamay ee ah gudashada amaanada iyo iimaanka Isaga iyo Rasuulladiisa, oo ku dhega hanuunkiisa iyo shareecadiisa, oo ka cabsada Alle – Kan sharafta leh ee weyn – oo fuliya amarkiisa, kana joogsada waxa uu reebay. Alle wuxuu jecel yahay kuwa dhowrsan ee ka dhowrsada shirkiga iyo dembiyada.",
+   "backSentences": [
+    "The matter is not as these liars claimed; the truly mindful one is he who fulfils what he pledged to Allah of rendering the trust and faith in Him and His Messengers, holds to His guidance and His law, and fears Allah – the Mighty and Majestic – so that he carries out His command and refrains from what He forbade.",
+    "And Allah loves the mindful who guard against associating partners and sins."
+   ],
+   "backTranslation": "The matter is not as these liars claimed; the truly mindful one is he who fulfils what he pledged to Allah of rendering the trust and faith in Him and His Messengers, holds to His guidance and His law, and fears Allah – the Mighty and Majestic – so that he carries out His command and refrains from what He forbade. And Allah loves the mindful who guard against associating partners and sins.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.shirk",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:78",
+   "ar": "وإن مِن اليهود لَجماعةً يحرفون الكلام عن مواضعه، ويبدلون كلام الله؛ ليوهموا غيرهم أن هذا من الكلام المنزل، وهو التوراة، وما هو منها في شيء، ويقولون: هذا من عند الله أوحاه الله إلى نبيه موسى، وما هو من عند الله، وهم لأجل دنياهم يقولون على الله الكذب وهم يعلمون أنهم كاذبون.",
+   "sentences": [
+    "Yuhuudda waxaa ka mid ah koox hadalka ka leexisa meelihiisa, oo beddesha hadalka Alle;",
+    "si ay dadka kale ugu maleysiiyaan in kani ka mid yahay hadalka la soo dejiyey – oo ah Towraadda – isagoon waxba ka ahayn, waxayna yidhaahdaan: Kani wuxuu ka yimid Alle, oo Alle u waxyooday Nabigiisa Muuse, isagoon Alle ka iman; iyaguna adduunyadooda dartood “waxayna ka sheegaan Alle been iyagoo ogsoon” [Aal Cimraan 3:78, tarjumaadda macnaha ee Yacob] – inay yihiin beenaalayaal –."
+   ],
+   "text": "Yuhuudda waxaa ka mid ah koox hadalka ka leexisa meelihiisa, oo beddesha hadalka Alle; si ay dadka kale ugu maleysiiyaan in kani ka mid yahay hadalka la soo dejiyey – oo ah Towraadda – isagoon waxba ka ahayn, waxayna yidhaahdaan: Kani wuxuu ka yimid Alle, oo Alle u waxyooday Nabigiisa Muuse, isagoon Alle ka iman; iyaguna adduunyadooda dartood “waxayna ka sheegaan Alle been iyagoo ogsoon” [Aal Cimraan 3:78, tarjumaadda macnaha ee Yacob] – inay yihiin beenaalayaal –.",
+   "backSentences": [
+    "Among the Jews is a group who distort words from their places and change the speech of Allah;",
+    "so as to make others think that this is of the sent-down speech – which is the Torah – while it is nothing of it, and they say: This is from Allah, which Allah revealed to His Prophet Musa, while it is not from Allah; and for the sake of their world \"they tell lies about Allah while they know\" [3:78, translation of the meanings by Yacob] – that they are liars –."
+   ],
+   "backTranslation": "Among the Jews is a group who distort words from their places and change the speech of Allah; so as to make others think that this is of the sent-down speech – which is the Torah – while it is nothing of it, and they say: This is from Allah, which Allah revealed to His Prophet Musa, while it is not from Allah; and for the sake of their world \"they tell lies about Allah while they know\" [3:78, translation of the meanings by Yacob] – that they are liars –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:78",
+     "sura": 3,
+     "aya": 78,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "waxayna ka sheegaan Alle been iyagoo ogsoon",
+     "ar": "وَيَقُولُونَ عَلَى اللَّهِ الْكَذِبَ وَهُمْ يَعْلَمُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:79",
+   "ar": "ما ينبغي لأحد من البشر أن يُنزِّل الله عليه كتابه ويجعله حكمًا بين خلقه ويختاره نبياً، ثم يقول للناس: اعبدوني من دون الله، ولكن يقول: كونوا حكماء فقهاء علماء بما كنتم تُعَلِّمونه غيركم من وحي الله تعالى، وبما تدرسونه منه حفظًا وعلمًا وفقهًا.",
+   "sentences": [
+    "Kuma habboona qof bini’aadam ah oo Alle kitaabkiisa ku soo dejiyo, kana dhigo garsoore khalqiisa dhexdooda, oo u doorto Nabi, inuu markaas dadka ku yidhaahdo: I caabuda Alle ka sokow; laakiin wuxuu ku odhanayaa: Noqda kuwa xikmad leh, faqiih ah, cilmi leh, waxaad dadka kale ka bari jirteen waxyiga Alle – Kan sarreeya – iyo waxaad ka baranaysaan xifdi, cilmi iyo faqiinimo dartood."
+   ],
+   "text": "Kuma habboona qof bini’aadam ah oo Alle kitaabkiisa ku soo dejiyo, kana dhigo garsoore khalqiisa dhexdooda, oo u doorto Nabi, inuu markaas dadka ku yidhaahdo: I caabuda Alle ka sokow; laakiin wuxuu ku odhanayaa: Noqda kuwa xikmad leh, faqiih ah, cilmi leh, waxaad dadka kale ka bari jirteen waxyiga Alle – Kan sarreeya – iyo waxaad ka baranaysaan xifdi, cilmi iyo faqiinimo dartood.",
+   "backSentences": [
+    "It is not fitting for any human being on whom Allah sends down His Book, whom He makes a judge among His creatures and chooses as a Prophet, that he then say to people: Worship me besides Allah; rather he says: Be wise, learned in the religion, knowing, because of what you used to teach others of the revelation of Allah – the Exalted – and what you study of it in memorising, knowledge and understanding."
+   ],
+   "backTranslation": "It is not fitting for any human being on whom Allah sends down His Book, whom He makes a judge among His creatures and chooses as a Prophet, that he then say to people: Worship me besides Allah; rather he says: Be wise, learned in the religion, knowing, because of what you used to teach others of the revelation of Allah – the Exalted – and what you study of it in memorising, knowledge and understanding.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:80",
+   "ar": "وما كان لأحد منهم أن يأمركم باتخاذ الملائكة والنبيين أربابًا تعبدونهم من دون الله. أَيُعْقَلُ -أيها الناس- أن يأمركم بالكفر بالله بعد انقيادكم لأمره؟",
+   "sentences": [
+    "Midkoodna kuma habboona inuu idin amro inaad malaa’igta iyo Nabiyada ka dhigataan rabbiyo aad caabuddaan Alle ka sokow.",
+    "Ma la garan karaa – dadow – inuu idin amro inaad Alle ku gaalowdaan intaad amarkiisa u hoggaansanteen kaddib?"
+   ],
+   "text": "Midkoodna kuma habboona inuu idin amro inaad malaa’igta iyo Nabiyada ka dhigataan rabbiyo aad caabuddaan Alle ka sokow. Ma la garan karaa – dadow – inuu idin amro inaad Alle ku gaalowdaan intaad amarkiisa u hoggaansanteen kaddib?",
+   "backSentences": [
+    "It is not fitting for any of them to command you to take the angels and the Prophets as lords you worship besides Allah.",
+    "Is it reasonable – O people – that he command you to disbelieve in Allah after your submitting to His command?"
+   ],
+   "backTranslation": "It is not fitting for any of them to command you to take the angels and the Prophets as lords you worship besides Allah. Is it reasonable – O people – that he command you to disbelieve in Allah after your submitting to His command?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:82",
+   "ar": "فمن أعرض عن دعوة الإسلام بعد هذا البيان وهذا العهد الذي أخذه الله على أنبيائه، فأولئك هم الخارجون عن دين الله وطاعة ربهم.",
+   "sentences": [
+    "Qofkii ka jeesta dacwada Islaamka bayaankan iyo ballankan uu Alle ka qaaday Nabiyadiisa kaddib, kuwaasi waa kuwa ka baxay diinta Alle iyo adeecidda Rabbigood."
+   ],
+   "text": "Qofkii ka jeesta dacwada Islaamka bayaankan iyo ballankan uu Alle ka qaaday Nabiyadiisa kaddib, kuwaasi waa kuwa ka baxay diinta Alle iyo adeecidda Rabbigood.",
+   "backSentences": [
+    "Whoever turns away from the call of Islam after this explanation and this covenant which Allah took from His Prophets, those are the ones who have gone out of the religion of Allah and obedience to their Lord."
+   ],
+   "backTranslation": "Whoever turns away from the call of Islam after this explanation and this covenant which Allah took from His Prophets, those are the ones who have gone out of the religion of Allah and obedience to their Lord.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:83",
+   "ar": "أيريد هؤلاء الفاسقون من أهل الكتاب غير دين الله -وهو الإسلام الذي بعث الله به محمدا صلى الله عليه وسلم-، مع أن كل مَن في السموات والأرض استسلم وانقاد وخضع لله طواعية -كالمؤمنين- ورغمًا عنهم عند الشدائد، حين لا ينفعهم ذلك وهم الكفار، كما خضع له سائر الكائنات، وإليه يُرجَعون يوم المعاد، فيجازي كلا بعمله. وهذا تحذير من الله تعالى لخلقه أن يرجع إليه أحد منهم على غير ملة الإسلام.",
+   "sentences": [
+    "Ma fasiqiintan ehlu Kitaabka ah waxay doonayaan diin aan ahayn diinta Alle – taasoo ah Islaamka uu Alle ku soo diray Muxammad ﷺ –, iyadoo qof kasta oo ku jira samooyinka iyo dhulka uu u hoggaansamay, u debcay oo Alle u khushuucay ikhtiyaar – sida mu’miniinta – iyo iyagoo diidan markay dhibaatooyin la kulmaan, xilli aanay taasi waxba u tarayn – iyaguna waa gaalo –, sida ay ugu hoggaansameen dhammaan waxyaalaha jira; Isaga ayaana loo celin doonaa maalinta soo noqoshada, markaasuu mid kasta ku abaalmariyaa camalkiisa.",
+    "Tanina waa digniin Alle – Kan sarreeya – uga digayo khalqiisa in midkood ugu noqdo Isaga isagoo aan ku sugnayn diinta Islaamka."
+   ],
+   "text": "Ma fasiqiintan ehlu Kitaabka ah waxay doonayaan diin aan ahayn diinta Alle – taasoo ah Islaamka uu Alle ku soo diray Muxammad ﷺ –, iyadoo qof kasta oo ku jira samooyinka iyo dhulka uu u hoggaansamay, u debcay oo Alle u khushuucay ikhtiyaar – sida mu’miniinta – iyo iyagoo diidan markay dhibaatooyin la kulmaan, xilli aanay taasi waxba u tarayn – iyaguna waa gaalo –, sida ay ugu hoggaansameen dhammaan waxyaalaha jira; Isaga ayaana loo celin doonaa maalinta soo noqoshada, markaasuu mid kasta ku abaalmariyaa camalkiisa. Tanina waa digniin Alle – Kan sarreeya – uga digayo khalqiisa in midkood ugu noqdo Isaga isagoo aan ku sugnayn diinta Islaamka.",
+   "backSentences": [
+    "Do these defiant ones of the people of the Book want a religion other than the religion of Allah – which is the Islam with which Allah sent Muhammad ﷺ –, while everyone in the heavens and the earth has submitted, yielded and humbled himself to Allah willingly – like the believers – and against their will in hardships, when that does not benefit them – and they are the disbelievers –, as all beings have submitted to Him; and to Him they will be returned on the day of the return, and He will recompense each for his deed.",
+    "And this is a warning from Allah – the Exalted – to His creatures, lest any of them return to Him on other than the religion of Islam."
+   ],
+   "backTranslation": "Do these defiant ones of the people of the Book want a religion other than the religion of Allah – which is the Islam with which Allah sent Muhammad ﷺ –, while everyone in the heavens and the earth has submitted, yielded and humbled himself to Allah willingly – like the believers – and against their will in hardships, when that does not benefit them – and they are the disbelievers –, as all beings have submitted to Him; and to Him they will be returned on the day of the return, and He will recompense each for his deed. And this is a warning from Allah – the Exalted – to His creatures, lest any of them return to Him on other than the religion of Islam.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.kuffar",
+    "m.muminun",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
