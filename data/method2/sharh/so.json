@@ -11634,6 +11634,470 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3463:sharh",
+   "hadith": "3463",
+   "field": "sharh",
+   "ar": "في حديث أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم بالكلمة أعادها ثلاثا حتى تفهم عنه.\nفقوله: \"حتى تفهم عنه\" يدل على أنها إذا فهمت بدون تكرار فإنه لا يكررها.\nلكن إذا لم يفهم الإنسان؛ بأن كان لا يعرف المعنى جيدا فكرر عليه حتى يفهم، أو كان سمعه ثقيلا لا يسمع، أو كان هناك ضجة، فهنا يستحب أن تكرر له حتى يفهم عنك.\nوكان صلى الله عليه وسلم إذا سلم على قوم \"سلم عليهم ثلاثا\" يعني: أنه كان لا يكرر أكثر من ثلاث: يسلم مرة فإذا لم يجب سلم الثانية، فإذا لم يجب سلم الثالثة، فإذا لم يجب تركه.\nوكذلك في الاستئذان كان صلى الله عليه وسلم يستأذن ثلاثا، يعني إذا جاء للإنسان يستأذن في الدخول على بيته، يدق عليه الباب ثلاث مرات، فإذا لم يُجب انصرف، فهذه سنته -عليه الصلاة والسلام- أن يكرر الأمور ثلاثا ثم ينتهي.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3463",
+   "sentences": [
+    "Xadiiska «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه».",
+    "Hadalkiisa: «حتى تفهم عنه» wuxuu tilmaamayaa in haddii la fahmo ku celin la'aan aanu ku celin.",
+    "Laakiin haddii qofku fahmi waayo;",
+    "sida marka uusan si fiican u aqoon macnaha, markaas wuu ugu celinayaa ilaa uu ka fahmo, ama dhegihiisu culus yihiin oo uusan maqlin, ama ay jirto buuq, halkan waa la jecel yahay in loogu celiyo ilaa uu kaa fahmo.",
+    "Nabiguna nabadgelyo iyo naxariis Allaha siiyee markuu dadka salaamo «سلم عليهم ثلاثا», macnaheedu waa: kama badin saddex jeer: hal mar ayuu salaamaa, haddii aan loo jawaabin mar labaad ayuu salaamaa, haddii aan loo jawaabin mar saddexaad ayuu salaamaa, haddii aan loo jawaabin wuu ka tagaa.",
+    "Sidoo kale fasax weydiisashada, Nabigu nabadgelyo iyo naxariis Allaha siiyee saddex jeer ayuu fasax weydiisan jiray, taas oo ah haddii uu qof u yimaado isagoo fasax ka weydiisanaya inuu galo gurigiisa, saddex jeer ayuu albaabkiisa garaacaa, haddii aan loo jawaabin wuu noqdaa; kanina waa hanuunkiisa nabadgelyo iyo naxariis Allaha siiyee, inuu arrimaha saddex jeer ku celiyo kaddibna joojiyo."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": "Xadiiska «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه».\n\nHadalkiisa: «حتى تفهم عنه» wuxuu tilmaamayaa in haddii la fahmo ku celin la'aan aanu ku celin.\n\nLaakiin haddii qofku fahmi waayo; sida marka uusan si fiican u aqoon macnaha, markaas wuu ugu celinayaa ilaa uu ka fahmo, ama dhegihiisu culus yihiin oo uusan maqlin, ama ay jirto buuq, halkan waa la jecel yahay in loogu celiyo ilaa uu kaa fahmo.\n\nNabiguna nabadgelyo iyo naxariis Allaha siiyee markuu dadka salaamo «سلم عليهم ثلاثا», macnaheedu waa: kama badin saddex jeer: hal mar ayuu salaamaa, haddii aan loo jawaabin mar labaad ayuu salaamaa, haddii aan loo jawaabin mar saddexaad ayuu salaamaa, haddii aan loo jawaabin wuu ka tagaa.\n\nSidoo kale fasax weydiisashada, Nabigu nabadgelyo iyo naxariis Allaha siiyee saddex jeer ayuu fasax weydiisan jiray, taas oo ah haddii uu qof u yimaado isagoo fasax ka weydiisanaya inuu galo gurigiisa, saddex jeer ayuu albaabkiisa garaacaa, haddii aan loo jawaabin wuu noqdaa; kanina waa hanuunkiisa nabadgelyo iyo naxariis Allaha siiyee, inuu arrimaha saddex jeer ku celiyo kaddibna joojiyo.",
+   "backSentences": [
+    "In the hadith of «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه».",
+    "His saying: «حتى تفهم عنه» shows that if it is understood without repetition, he does not repeat it.",
+    "But if the person does not understand;",
+    "as when he does not know the meaning well, so he repeats it to him until he understands, or his hearing is heavy and he does not hear, or there is noise, then here it is recommended to repeat it to him until he understands you.",
+    "And the Prophet, peace and blessings of Allah be upon him, when he greeted people «سلم عليهم ثلاثا», meaning: he did not repeat more than three times: he greets once, and if he is not answered he greets the second time, and if he is not answered he greets the third, and if he is not answered he leaves him.",
+    "Likewise in asking permission, the Prophet, peace and blessings of Allah be upon him, asked permission three times, that is, if he came to a person asking permission to enter his house, he knocks on his door three times, and if he is not answered he turns away; this is his way, peace and blessings of Allah be upon him, to repeat matters three times and then stop."
+   ],
+   "backTranslation": "In the hadith of «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه». His saying: «حتى تفهم عنه» shows that if it is understood without repetition, he does not repeat it. But if the person does not understand; as when he does not know the meaning well, so he repeats it to him until he understands, or his hearing is heavy and he does not hear, or there is noise, then here it is recommended to repeat it to him until he understands you. And the Prophet, peace and blessings of Allah be upon him, when he greeted people «سلم عليهم ثلاثا», meaning: he did not repeat more than three times: he greets once, and if he is not answered he greets the second time, and if he is not answered he greets the third, and if he is not answered he leaves him. Likewise in asking permission, the Prophet, peace and blessings of Allah be upon him, asked permission three times, that is, if he came to a person asking permission to enter his house, he knocks on his door three times, and if he is not answered he turns away; this is his way, peace and blessings of Allah be upon him, to repeat matters three times and then stop.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم",
+    "بالكلمة أعادها ثلاثا حتى تفهم عنه",
+    "حتى تفهم عنه",
+    "سلم عليهم ثلاثا"
+   ],
+   "keptMore": [
+    {
+     "ar": "بالكلمة أعادها ثلاثا حتى تفهم عنه",
+     "why": "sentence"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula, not «salaad»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3463:benefits",
+   "hadith": "3463",
+   "field": "benefits",
+   "ar": [
+    "التكرار ثلاث مرات غاية ما يقع به البيان.",
+    "الاقتصار على الثلاث إشعار بأن مراتب الفهم كذلك، أعلى وأوسط وأدنى.",
+    "بيان لحسن خلقه -صلى الله عليه وسلم- ومزيد شفقته ورحمته بالعباد.",
+    "توجيه المعلمين إلى أسلوب الخطاب والكلام.",
+    "بيان أسلوب الخطاب والكلام في التعليم والوعظ.",
+    "تكرار السلام والكلام عند خشية عدم السماع أو الفهم أمر مستحب.",
+    "إعطاء العذر لمن لم يرد السلام بانشغاله، وعدم انتباهه وسماعه للمسلِّم.",
+    "الاستئذان عادة يكون قبل السلام، وقد يكون معه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3463",
+   "sentences": [
+    "Ku celinta saddex jeer waa heerka ugu sarreeya ee caddayntu ku dhacdo.",
+    "Ku koobidda saddexda waxay tilmaamaysaa in heerarka fahamku sidaas yihiin: sare, dhexe iyo hoose.",
+    "Caddaynta akhlaaqdiisa wanaagsan nabadgelyo iyo naxariis Allaha siiyee, iyo naxariistiisa badan ee uu u hayo addoomaha.",
+    "Ku hagidda macallimiinta qaabka khudbada iyo hadalka.",
+    "Caddaynta qaabka khudbada iyo hadalka ee waxbaridda iyo waaninta.",
+    "Ku celinta salaanta iyo hadalka marka laga cabsado in aan la maqlin ama aan la fahmin waa arrin la jecel yahay.",
+    "Cudurdaar siinta qofka aan salaanta celin mashquulnimadiisa awgeed, iyo inuusan dareemin ama maqlin qofka salaamaya.",
+    "Fasax weydiisashadu badanaa waxay ka horreysaa salaanta, waxaana laga yaabaa inay la jirto."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Ku celinta saddex jeer waa heerka ugu sarreeya ee caddayntu ku dhacdo.",
+    "Ku koobidda saddexda waxay tilmaamaysaa in heerarka fahamku sidaas yihiin: sare, dhexe iyo hoose.",
+    "Caddaynta akhlaaqdiisa wanaagsan nabadgelyo iyo naxariis Allaha siiyee, iyo naxariistiisa badan ee uu u hayo addoomaha.",
+    "Ku hagidda macallimiinta qaabka khudbada iyo hadalka.",
+    "Caddaynta qaabka khudbada iyo hadalka ee waxbaridda iyo waaninta.",
+    "Ku celinta salaanta iyo hadalka marka laga cabsado in aan la maqlin ama aan la fahmin waa arrin la jecel yahay.",
+    "Cudurdaar siinta qofka aan salaanta celin mashquulnimadiisa awgeed, iyo inuusan dareemin ama maqlin qofka salaamaya.",
+    "Fasax weydiisashadu badanaa waxay ka horreysaa salaanta, waxaana laga yaabaa inay la jirto."
+   ],
+   "backSentences": [
+    "Repeating three times is the utmost by which clarity is reached.",
+    "Limiting it to three is a sign that the levels of understanding are likewise: high, middle and low.",
+    "A statement of his good character, peace and blessings of Allah be upon him, and his great compassion and mercy to the servants.",
+    "Directing teachers to the manner of address and speech.",
+    "A statement of the manner of address and speech in teaching and admonition.",
+    "Repeating the greeting and speech when one fears not being heard or understood is recommended.",
+    "Excusing the one who did not return the greeting because of his being busy, and his not noticing or hearing the one who greets.",
+    "Asking permission is usually before the greeting, and it may be with it."
+   ],
+   "backTranslation": "Repeating three times is the utmost by which clarity is reached. Limiting it to three is a sign that the levels of understanding are likewise: high, middle and low. A statement of his good character, peace and blessings of Allah be upon him, and his great compassion and mercy to the servants. Directing teachers to the manner of address and speech. A statement of the manner of address and speech in teaching and admonition. Repeating the greeting and speech when one fears not being heard or understood is recommended. Excusing the one who did not return the greeting because of his being busy, and his not noticing or hearing the one who greets. Asking permission is usually before the greeting, and it may be with it.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.muslim": "«للمسلِّم» here is «the one who gives the greeting of peace» (from سلَّم), not «Muslim»; rendered «qofka salaamaya»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3466:sharh",
+   "hadith": "3466",
+   "field": "sharh",
+   "ar": "في هذا الحديث الشريف كرامة ظاهرة لرجلين من أصحاب النبي صلى الله عليه وسلم ، وقد جاء في بعض طرق الحديث أنهما: عبَاد بن بشر، وأُسيد بن حضير رضي الله عنهما .\nوذلك أن هذين الصحابيين الجليلين كانا عند النبي صلى الله عليه وسلم في ليلة ذات ظلام شديد لا يستطيع الإنسان عادة السير فيها بسهولة؛ فأكرمهما الله تعالى بكرامة عجيبة؛ وهي أنه جعل أمامهما نورا يشبه ضوء لمبة الكهرباء يضيء لهما الطريق الذي يسيران فيه، فلما افترق هذان الصحابيان الجليلان أصبح مع كل واحد منهما ضوء مستقل ليصل كل واحد منهما إلى بيته بسهولة واطمئنان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3466",
+   "sentences": [
+    "Xadiiskan sharafta leh waxaa ku jira karaamo cad oo la siiyey laba nin oo ka mid ah asxaabta Nabiga nabadgelyo iyo naxariis Allaha siiyee; waxaana ku yimid qaar ka mid ah riwaayadaha xadiiska inay ahaayeen: Cabbaad ibnu Bishr iyo Usayd ibnu Xudayr, Allaha ka raali ahaadee.",
+    "Taas oo ah in labadan saxaabi ee sharafta leh ay joogeen Nabiga nabadgelyo iyo naxariis Allaha siiyee habeen mugdi daran leh oo uusan qofku caadi ahaan si fudud ugu socon karin;",
+    "markaasaa Ilaahay ee sarreeya ku sharfay karaamo yaab leh;",
+    "taas oo ah inuu hortooda yeelay iftiin u eg iftiinka nalka korontada, oo u iftiiminaya waddada ay ku socdaan; markii labadan saxaabi ee sharafta leh kala tageenna mid kasta waxaa la jiray iftiin u gaar ah, si mid kastaa ugu gaadho gurigiisa si fudud oo xasilloon."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Xadiiskan sharafta leh waxaa ku jira karaamo cad oo la siiyey laba nin oo ka mid ah asxaabta Nabiga nabadgelyo iyo naxariis Allaha siiyee; waxaana ku yimid qaar ka mid ah riwaayadaha xadiiska inay ahaayeen: Cabbaad ibnu Bishr iyo Usayd ibnu Xudayr, Allaha ka raali ahaadee.\n\nTaas oo ah in labadan saxaabi ee sharafta leh ay joogeen Nabiga nabadgelyo iyo naxariis Allaha siiyee habeen mugdi daran leh oo uusan qofku caadi ahaan si fudud ugu socon karin; markaasaa Ilaahay ee sarreeya ku sharfay karaamo yaab leh; taas oo ah inuu hortooda yeelay iftiin u eg iftiinka nalka korontada, oo u iftiiminaya waddada ay ku socdaan; markii labadan saxaabi ee sharafta leh kala tageenna mid kasta waxaa la jiray iftiin u gaar ah, si mid kastaa ugu gaadho gurigiisa si fudud oo xasilloon.",
+   "backSentences": [
+    "In this noble hadith is a manifest wonder granted to two men of the companions of the Prophet, peace and blessings of Allah be upon him, and it came in some routes of the hadith that they are: Abbad ibn Bishr and Usayd ibn Hudayr, may Allah be pleased with them.",
+    "That is, these two great Companions were with the Prophet, peace and blessings of Allah be upon him, on a night of intense darkness in which a person usually cannot walk easily;",
+    "So Allah the Exalted honoured them with a wondrous favour;",
+    "which is that He placed before them a light like the light of an electric lamp, lighting for them the road they walked on; and when these two great Companions parted, each of them had a light of his own, so that each reached his house easily and in peace."
+   ],
+   "backTranslation": "In this noble hadith is a manifest wonder granted to two men of the companions of the Prophet, peace and blessings of Allah be upon him, and it came in some routes of the hadith that they are: Abbad ibn Bishr and Usayd ibn Hudayr, may Allah be pleased with them. That is, these two great Companions were with the Prophet, peace and blessings of Allah be upon him, on a night of intense darkness in which a person usually cannot walk easily; So Allah the Exalted honoured them with a wondrous favour; which is that He placed before them a light like the light of an electric lamp, lighting for them the road they walked on; and when these two great Companions parted, each of them had a light of his own, so that each reached his house easily and in peace.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3466:benefits",
+   "hadith": "3466",
+   "field": "benefits",
+   "ar": [
+    "كرامة الصحابيين عباد بن بشر وأسيد بن حضير؛ بأن الله تعالى قد أنار لهما طريقهما في ليلة مظلمة لا نور فيها.",
+    "الله سبحانه يعين كل من خرج من بيته في سبيل مرضاته سبحانه والقيام بما يحبه ويرضاه.",
+    "النور الحسي الذي أظهره الله لهذين الصحابيين يتضمن نورا معنويا، وهو أن الله يفتح على من يشاء من عباده بأنوار الهداية والاستقامة والعلم وغيرها لرضاه عنهما."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3466",
+   "sentences": [
+    "Karaamada labada saxaabi Cabbaad ibnu Bishr iyo Usayd ibnu Xudayr;",
+    "in Ilaahay ee sarreeya u iftiimiyey waddadooda habeen mugdi ah oo aan iftiin lahayn.",
+    "Ilaahay, isagaa nusqaan ka hufane, wuxuu caawiyaa qof kasta oo gurigiisa ka baxa isagoo raadinaya raalli ahaanshihiisa iyo samaynta waxa uu jecel yahay oo uu raalli ka yahay.",
+    "Iftiinka muuqda ee Ilaahay u muujiyey labadan saxaabi wuxuu ka kooban yahay iftiin macnawi ah, kaas oo ah in Ilaahay u furo cidduu doono oo addoomihiisa ka mid ah iftiinka hanuunka, toosnaanta, cilmiga iyo wax kale, raalli ahaanshihiisa awgeed."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "Karaamada labada saxaabi Cabbaad ibnu Bishr iyo Usayd ibnu Xudayr; in Ilaahay ee sarreeya u iftiimiyey waddadooda habeen mugdi ah oo aan iftiin lahayn.",
+    "Ilaahay, isagaa nusqaan ka hufane, wuxuu caawiyaa qof kasta oo gurigiisa ka baxa isagoo raadinaya raalli ahaanshihiisa iyo samaynta waxa uu jecel yahay oo uu raalli ka yahay.",
+    "Iftiinka muuqda ee Ilaahay u muujiyey labadan saxaabi wuxuu ka kooban yahay iftiin macnawi ah, kaas oo ah in Ilaahay u furo cidduu doono oo addoomihiisa ka mid ah iftiinka hanuunka, toosnaanta, cilmiga iyo wax kale, raalli ahaanshihiisa awgeed."
+   ],
+   "backSentences": [
+    "The wonder granted to the two Companions Abbad ibn Bishr and Usayd ibn Hudayr;",
+    "in that Allah the Exalted lit their road for them on a dark night with no light in it.",
+    "Allah, Glorified is He, helps everyone who leaves his house seeking His pleasure and doing what He loves and is pleased with.",
+    "The physical light that Allah showed to these two Companions contains a light of meaning, which is that Allah opens to whom He wills of His servants with the lights of guidance, uprightness, knowledge and others, because of His pleasure with them."
+   ],
+   "backTranslation": "The wonder granted to the two Companions Abbad ibn Bishr and Usayd ibn Hudayr; in that Allah the Exalted lit their road for them on a dark night with no light in it. Allah, Glorified is He, helps everyone who leaves his house seeking His pleasure and doing what He loves and is pleased with. The physical light that Allah showed to these two Companions contains a light of meaning, which is that Allah opens to whom He wills of His servants with the lights of guidance, uprightness, knowledge and others, because of His pleasure with them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3469:sharh",
+   "hadith": "3469",
+   "field": "sharh",
+   "ar": "يَحُثُّ النبيُّ صلى الله عليه وسلم الصحابة على أنْ يعملوا، وأنْ يتقوا الله ما استطاعوا، دون غُلُوٍّ ولا تَقصير، وأن يقصِدوا بعملهم الصواب بالإخلاص لله واتّباع السنة لِيُقبَل عملُهم فتكون سببًا لنزول الرحمة عليهم.\n\nثم أَخبرَهم بأنه لن يُنجيَ أحدًا منكم عملُه فقط؛ بل لا بد من رحمة الله.\n\nقالوا: حتى أنت يا رسول الله لا ينجيك عملُك مع عِظَمِ قدره؟ \n\nفقال: حتى أنا، إلّا أن يَستُرَني اللهُ بفضل رحمته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3469",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu asxaabta ku boorrinayaa inay camal falaan, oo ay Ilaahay ka cabsadaan intii karaankooda ah, xad-gudub iyo gaabis la'aan, iyo inay camalkooda ula jeedaan waxa saxda ah, iyagoo Ilaahay u daacad ah oo raacaya Sunada, si camalkooda loo aqbalo oo uu u noqdo sabab naxariistu ugu soo degto.",
+    "Kaddibna wuxuu u sheegay in qofna aanu badbaadin camalkiisa oo keliya;",
+    "balse waa lagama maarmaan naxariista Ilaahay.",
+    "Waxay yiraahdeen: Xitaa adiga, Rasuulka Ilaahayow, camalkaagu ku badbaadin maayo inkastoo uu weyn yahay?",
+    "Wuxuu yiri: Xitaa aniga, ilaa uu Ilaahay igu asturo fadliga naxariistiisa."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu asxaabta ku boorrinayaa inay camal falaan, oo ay Ilaahay ka cabsadaan intii karaankooda ah, xad-gudub iyo gaabis la'aan, iyo inay camalkooda ula jeedaan waxa saxda ah, iyagoo Ilaahay u daacad ah oo raacaya Sunada, si camalkooda loo aqbalo oo uu u noqdo sabab naxariistu ugu soo degto.\n\nKaddibna wuxuu u sheegay in qofna aanu badbaadin camalkiisa oo keliya; balse waa lagama maarmaan naxariista Ilaahay.\n\nWaxay yiraahdeen: Xitaa adiga, Rasuulka Ilaahayow, camalkaagu ku badbaadin maayo inkastoo uu weyn yahay?\n\nWuxuu yiri: Xitaa aniga, ilaa uu Ilaahay igu asturo fadliga naxariistiisa.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, urges the Companions to work and to fear Allah as much as they can, without excess and without falling short, and to aim in their deeds at what is right, with sincerity to Allah and following the Sunnah, so that their deeds are accepted and become a cause for mercy to descend on them.",
+    "Then he told them that his deed alone will not save any one of you;",
+    "rather the mercy of Allah is needed.",
+    "They said: Even you, O Messenger of Allah, your deed will not save you despite its greatness?",
+    "He said: Even I, unless Allah covers me with the bounty of His mercy."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, urges the Companions to work and to fear Allah as much as they can, without excess and without falling short, and to aim in their deeds at what is right, with sincerity to Allah and following the Sunnah, so that their deeds are accepted and become a cause for mercy to descend on them. Then he told them that his deed alone will not save any one of you; rather the mercy of Allah is needed. They said: Even you, O Messenger of Allah, your deed will not save you despite its greatness? He said: Even I, unless Allah covers me with the bounty of His mercy.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3473:sharh",
+   "hadith": "3473",
+   "field": "sharh",
+   "ar": "كان الصحابة يرون عمر يحكم على أمور لا تكون ظاهرة واضحة لغيره من الناس، ثم لما تتضح تلك الأمور يظهر أنَّ حكم عمر عليها قبل ظهورها كان موافقا لما وقعت وظهرت في الواقع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3473",
+   "sentences": [
+    "Asxaabtu waxay arki jireen Cumar oo xukun ku ridaya arrimo aan dadka kale u muuqan oo aan u caddayn, kaddib markay arrimahaasi caddaadaan waxaa soo baxa in xukunka Cumar ku riday intaanay soo bixin uu la jaanqaaday sida ay dhab ahaan u dhaceen oo u soo baxeen."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Asxaabtu waxay arki jireen Cumar oo xukun ku ridaya arrimo aan dadka kale u muuqan oo aan u caddayn, kaddib markay arrimahaasi caddaadaan waxaa soo baxa in xukunka Cumar ku riday intaanay soo bixin uu la jaanqaaday sida ay dhab ahaan u dhaceen oo u soo baxeen.",
+   "backSentences": [
+    "The Companions used to see Umar judge matters that were not apparent and clear to other people; then, when those matters became clear, it appeared that Umar's judgement on them before they appeared agreed with how they happened and appeared in reality."
+   ],
+   "backTranslation": "The Companions used to see Umar judge matters that were not apparent and clear to other people; then, when those matters became clear, it appeared that Umar's judgement on them before they appeared agreed with how they happened and appeared in reality.",
+   "glossaryTerms": [
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3473:benefits",
+   "hadith": "3473",
+   "field": "benefits",
+   "ar": [
+    "فضل عمر -رضي الله عنه- وفراسته وبيان قوة توقعه وشدة ذكائه، وهذا من فضل الله عليه؛ فإن الله -تعالى- يمنح عبده الصالح مثل ذلك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3473",
+   "sentences": [
+    "Fadliga Cumar, Allaha ka raali ahaadee, iyo garaadkiisa, iyo caddaynta xoogga saadaashiisa iyo adkaanta caqligiisa; tanina waa fadliga Ilaahay ee korkiisa;",
+    "maxaa yeelay Ilaahay ee sarreeya wuxuu addoonkiisa wanaagsan siiyaa wax la mid ah taas."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "Fadliga Cumar, Allaha ka raali ahaadee, iyo garaadkiisa, iyo caddaynta xoogga saadaashiisa iyo adkaanta caqligiisa; tanina waa fadliga Ilaahay ee korkiisa; maxaa yeelay Ilaahay ee sarreeya wuxuu addoonkiisa wanaagsan siiyaa wax la mid ah taas."
+   ],
+   "backSentences": [
+    "The merit of Umar, may Allah be pleased with him, and his insight, and a statement of the strength of his foresight and the sharpness of his intelligence; and this is of Allah's favour upon him;",
+    "for Allah the Exalted grants His righteous servant the like of that."
+   ],
+   "backTranslation": "The merit of Umar, may Allah be pleased with him, and his insight, and a statement of the strength of his foresight and the sharpness of his intelligence; and this is of Allah's favour upon him; for Allah the Exalted grants His righteous servant the like of that.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3479:sharh",
+   "hadith": "3479",
+   "field": "sharh",
+   "ar": "يخبرنا صلى الله عليه وسلم أن هناك من الناس من لا يفكر عند إرادته الكلام هل هذا الكلام الذي سيقوله خير أم لا؟.\nوالنتيجة تكون أن هذا المتكلم يقع بسبب عدم هذا التفكير في المحظور، ويعرض نفسه لعذاب الله في نار جهنم – عياذاً بالله- وربما يسقط في النار لمسافة هي أبعد مما بين المشرق والمغرب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3479",
+   "sentences": [
+    "Isagu nabadgelyo iyo naxariis Allaha siiyee wuxuu noo sheegayaa in dadka qaarkood ay jiraan kuwo aan ka fikirin marka ay hadal rabaan, hadalkan uu odhanayo ma khayr baa mise maya?",
+    "Natiijaduna waxay noqonaysaa in qofkan hadlaya uu fikir la'aantan awgeed ku dhaco wax xaaraan ah, oo uu naftiisa u bandhigo cadaabka Ilaahay ee naarta Jahannamo, Ilaahay ha naga badbaadiyee, waxaana laga yaabaa inuu naarta ugu dhaco masaafo ah «أبعد مما بين المشرق والمغرب»."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Isagu nabadgelyo iyo naxariis Allaha siiyee wuxuu noo sheegayaa in dadka qaarkood ay jiraan kuwo aan ka fikirin marka ay hadal rabaan, hadalkan uu odhanayo ma khayr baa mise maya?\n\nNatiijaduna waxay noqonaysaa in qofkan hadlaya uu fikir la'aantan awgeed ku dhaco wax xaaraan ah, oo uu naftiisa u bandhigo cadaabka Ilaahay ee naarta Jahannamo, Ilaahay ha naga badbaadiyee, waxaana laga yaabaa inuu naarta ugu dhaco masaafo ah «أبعد مما بين المشرق والمغرب».",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells us that among people is one who does not think, when he wants to speak, whether this speech he will say is good or not?",
+    "And the result is that this speaker falls, because of this lack of thought, into the forbidden, and exposes himself to the punishment of Allah in the fire of Hell - Allah protect us - and he may fall into the Fire a distance that is «أبعد مما بين المشرق والمغرب»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells us that among people is one who does not think, when he wants to speak, whether this speech he will say is good or not? And the result is that this speaker falls, because of this lack of thought, into the forbidden, and exposes himself to the punishment of Allah in the fire of Hell - Allah protect us - and he may fall into the Fire a distance that is «أبعد مما بين المشرق والمغرب».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nar",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أبعد مما بين المشرق والمغرب"
+   ],
+   "keptMore": [
+    {
+     "ar": "أبعد مما بين المشرق والمغرب",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3479:benefits",
+   "hadith": "3479",
+   "field": "benefits",
+   "ar": [
+    "ينبغي للإنسان أن لا يكثر الكلام.",
+    "يجب على الإنسان أن يحفظ لسانه في كل أحواله، كالغضب والرضا، وألا يتكلم فيما لا يعنيه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3479",
+   "sentences": [
+    "Qofku ma habboona inuu hadalka badiyo.",
+    "Qofka waxaa waajib ku ah inuu carrabkiisa ilaaliyo xaaladihiisa oo dhan, sida cadhada iyo raallinimada, oo uusan ka hadlin waxa aan khusayn."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Qofku ma habboona inuu hadalka badiyo.",
+    "Qofka waxaa waajib ku ah inuu carrabkiisa ilaaliyo xaaladihiisa oo dhan, sida cadhada iyo raallinimada, oo uusan ka hadlin waxa aan khusayn."
+   ],
+   "backSentences": [
+    "A person should not speak much.",
+    "A person must guard his tongue in all his states, such as anger and contentment, and not speak about what does not concern him."
+   ],
+   "backTranslation": "A person should not speak much. A person must guard his tongue in all his states, such as anger and contentment, and not speak about what does not concern him.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3480:benefits",
+   "hadith": "3480",
+   "field": "benefits",
+   "ar": [
+    "الحث على مجاهدة المخالفين للشرع بأقوالهم وأفعالهم.",
+    "عدم إنكار القلب للمنكر دليلٌ على ضَعْفِ الإيمان أو ذَهابِه.",
+    "تيسير الله سبحانه وتعالى للأنبياء مَن يَحمِلُ رسالتَهم مِن بعدِهم.",
+    "مَن أراد النجاة فعليه باتباع منهج الأنبياء؛ لأنَّ كل طريق سوى طريقهم هلاك وغواية.",
+    "كلَّما بَعُد العهدُ مِن النبي صلى الله عليه وسلم وأصحابه رضي الله عنهم تَرَكَ الناس السُّنَنَ واتبعوا الأهواءَ وأَحَدَثُوا البِدَع.",
+    "بيان مراتب الجهاد، وأنه باليد لمن يستطيع التغيير، كأولياء الأمور والحكَّام والأمراء، وبالقول يكون ببيان الحق والدعوة إليه، وبالقلب يكون بإنكار المنكر وعدم حُبِّه أو الرضا به.",
+    "وجوب الأمر بالمعروف والنهي عن المنكر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3480",
+   "sentences": [
+    "Ku boorrinta la dagaallanka kuwa sharciga ku khilaafa hadalkooda iyo ficilkooda.",
+    "Qalbiga oo aan diidin xumaanta waa daliil ku tusaya daciifnimada iimaanka ama tegitaankiisa.",
+    "Ilaahay, isagaa nusqaan ka hufane oo sarreeya, oo u fududeeyey nabiyada cid qaadda risaaladooda kaddib.",
+    "Qofkii doona badbaado waa inuu raaco jidka nabiyada;",
+    "maxaa yeelay jid kasta oo aan jidkooda ahayn waa halaag iyo baadi.",
+    "Mar kasta oo waqtigu ka fogaado Nabiga nabadgelyo iyo naxariis Allaha siiyee iyo asxaabtiisa, Allaha ka raali ahaadee, dadku waxay ka tagaan waxyaabaha Sunada ah, raacaan hawooyinka, oo hal-abuuraan bidcooyin.",
+    "Caddaynta heerarka jihaadka: gacanta ayuu ku yahay qofka awooda beddelka, sida madaxda, xukaamta iyo amiirrada; hadalka wuxuu ku yahay caddaynta xaqa iyo ugu yeeridda; qalbiguna wuxuu ku yahay diidmada xumaanta iyo jeclaan la'aanteeda ama raalli ka ahaan la'aanteeda.",
+    "Waajibnimada amarka wanaagga iyo reebidda xumaanta."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Ku boorrinta la dagaallanka kuwa sharciga ku khilaafa hadalkooda iyo ficilkooda.",
+    "Qalbiga oo aan diidin xumaanta waa daliil ku tusaya daciifnimada iimaanka ama tegitaankiisa.",
+    "Ilaahay, isagaa nusqaan ka hufane oo sarreeya, oo u fududeeyey nabiyada cid qaadda risaaladooda kaddib.",
+    "Qofkii doona badbaado waa inuu raaco jidka nabiyada; maxaa yeelay jid kasta oo aan jidkooda ahayn waa halaag iyo baadi.",
+    "Mar kasta oo waqtigu ka fogaado Nabiga nabadgelyo iyo naxariis Allaha siiyee iyo asxaabtiisa, Allaha ka raali ahaadee, dadku waxay ka tagaan waxyaabaha Sunada ah, raacaan hawooyinka, oo hal-abuuraan bidcooyin.",
+    "Caddaynta heerarka jihaadka: gacanta ayuu ku yahay qofka awooda beddelka, sida madaxda, xukaamta iyo amiirrada; hadalka wuxuu ku yahay caddaynta xaqa iyo ugu yeeridda; qalbiguna wuxuu ku yahay diidmada xumaanta iyo jeclaan la'aanteeda ama raalli ka ahaan la'aanteeda.",
+    "Waajibnimada amarka wanaagga iyo reebidda xumaanta."
+   ],
+   "backSentences": [
+    "Urging to strive against those who oppose the law by their words and deeds.",
+    "The heart's not rejecting the wrong is evidence of weakness of faith or its loss.",
+    "Allah, Glorified and Exalted is He, making easy for the prophets those who carry their message after them.",
+    "Whoever wants salvation must follow the way of the prophets;",
+    "because every path other than theirs is ruin and error.",
+    "The further the time from the Prophet, peace and blessings of Allah be upon him, and his Companions, may Allah be pleased with them, the more people abandon the Sunnahs, follow desires and invent innovations.",
+    "A statement of the levels of striving: by the hand for one able to change, such as those in authority, rulers and governors; by word, by making the truth clear and calling to it; and by the heart, by rejecting the wrong and not loving it or being pleased with it.",
+    "The obligation of enjoining the good and forbidding the wrong."
+   ],
+   "backTranslation": "Urging to strive against those who oppose the law by their words and deeds. The heart's not rejecting the wrong is evidence of weakness of faith or its loss. Allah, Glorified and Exalted is He, making easy for the prophets those who carry their message after them. Whoever wants salvation must follow the way of the prophets; because every path other than theirs is ruin and error. The further the time from the Prophet, peace and blessings of Allah be upon him, and his Companions, may Allah be pleased with them, the more people abandon the Sunnahs, follow desires and invent innovations. A statement of the levels of striving: by the hand for one able to change, such as those in authority, rulers and governors; by word, by making the truth clear and calling to it; and by the heart, by rejecting the wrong and not loving it or being pleased with it. The obligation of enjoining the good and forbidding the wrong.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -12170,6 +12634,14 @@
   {
    "id": "3446:sharh",
    "reason": "Sentence 8 brings, in quotation marks, the Prophet's words «الحج المبرور ليس له جزاء إلا الجنة» (the checker finds only near 65626, another wording), and sentences 28-29 «استغفروا لأخيكم، واسألوا له التثبيت؛ فإنه الآن يسأل», hadiths that stand word for word in no HadeethEnc Arabic text in our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as in ha yo ta am ps ml. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3469:benefits",
+   "reason": "Benefit 1 quotes in brackets the hadith's own words in another order, «سدِّدوا وقاربوا» (the hadith has «قَارِبُوا وَسَدِّدُوا»): decision 114 keeps them in Arabic, but keptMore refuses the span (as the checker folds, «سدِّدوا» and «وقاربوا» share no word with «وَسَدِّدُوا» and «قَارِبُوا»: the conjunction sits on the other word), and translating them would translate the hadith (CLAUDE.md §1): left out, for the coordinator (a keptMore gap). Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3480:sharh",
+   "reason": "Kept_share 0.65 once the hadith's own words are kept (decision 114), as in yo: sentence 4 is the hadith's own text whole («فمَن جاهدَهم بيده … حَبَّةُ خَرْدَلٍ»), sentence 3 «يقولون ما لا يفعلون، ويفعلون ما لا يؤمرون», and the hadith's words «ما مِن نبيٍّ بعثَه الله في أمة», «إلا كان له مِن أمته» and «يأخذون بِسنّته، ويقتدون بأمره»: more than half of the Arabic words stay in Arabic («الشرح يعيد الحديث بلفظه»), decision 79: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
