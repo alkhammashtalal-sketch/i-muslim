@@ -4107,6 +4107,489 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3115:sharh",
+   "hadith": "3115",
+   "field": "sharh",
+   "ar": "يخبرنا نبينا الكريم صلى الله عليه وسلم أن قرب قيام الساعة يكشف نهر الفرات عن كنز من ذهب أو جبل من ذهب بمعنى أن الذهب يخرج جبلا، وأن الناس سيقتتلون عليه لأن ذلك من الفتن، ثم ينهانا صلى الله عليه وسلم عن الأخذ منه لمن أدرك ذلك؛ لأنه لا أحد ينجو منه، وربما يتأول بعض من يحضر ذلك هذا الحديث ويصرفه عن معناه ليسوغ لنفسه الأخذ منه، نعوذ بالله من الفتن.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3115",
+   "sentences": [
+    "மறுமை நாள் நெருங்கும்போது யூஃப்ரடீஸ் நதி தங்கப் புதையலையோ தங்க மலையையோ வெளிப்படுத்தும் என்றும், அதாவது தங்கம் மலை போல வெளிவரும் என்றும், அது குழப்பங்களில் உள்ளதால் மக்கள் அதற்காகச் சண்டையிடுவார்கள் என்றும் கண்ணியமிக்க நம் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் நமக்கு அறிவிக்கிறார்கள்; பின்னர் அக்காலத்தை அடைபவர் அதிலிருந்து எதையும் எடுப்பதை அவர்கள் தடுக்கிறார்கள்;",
+    "ஏனெனில் அதிலிருந்து எவரும் தப்ப மாட்டார்; அங்கு இருப்பவர்களில் சிலர் இந்த ஹதீஸைத் தவறாக விளக்கி, அதிலிருந்து எடுப்பதைத் தமக்கு ஆகுமாக்கிக்கொள்ள அதன் பொருளிலிருந்து திருப்பிவிடக்கூடும்; குழப்பங்களிலிருந்து அல்லாஹ்விடம் நாங்கள் பாதுகாப்புத் தேடுகிறோம்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "மறுமை நாள் நெருங்கும்போது யூஃப்ரடீஸ் நதி தங்கப் புதையலையோ தங்க மலையையோ வெளிப்படுத்தும் என்றும், அதாவது தங்கம் மலை போல வெளிவரும் என்றும், அது குழப்பங்களில் உள்ளதால் மக்கள் அதற்காகச் சண்டையிடுவார்கள் என்றும் கண்ணியமிக்க நம் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் நமக்கு அறிவிக்கிறார்கள்; பின்னர் அக்காலத்தை அடைபவர் அதிலிருந்து எதையும் எடுப்பதை அவர்கள் தடுக்கிறார்கள்; ஏனெனில் அதிலிருந்து எவரும் தப்ப மாட்டார்; அங்கு இருப்பவர்களில் சிலர் இந்த ஹதீஸைத் தவறாக விளக்கி, அதிலிருந்து எடுப்பதைத் தமக்கு ஆகுமாக்கிக்கொள்ள அதன் பொருளிலிருந்து திருப்பிவிடக்கூடும்; குழப்பங்களிலிருந்து அல்லாஹ்விடம் நாங்கள் பாதுகாப்புத் தேடுகிறோம்.",
+   "backSentences": [
+    "Our noble Prophet, peace and blessings of Allah be upon him, tells us that near the coming of the Hour the river Euphrates will uncover a treasure of gold or a mountain of gold, meaning that the gold comes out like a mountain, and that people will fight over it because that is among the trials; then he, peace and blessings of Allah be upon him, forbids whoever lives to see that from taking any of it;",
+    "because no one is saved from it, and perhaps some of those present at that will misinterpret this hadith and turn it from its meaning to permit himself to take from it; we seek refuge in Allah from the trials."
+   ],
+   "backTranslation": "Our noble Prophet, peace and blessings of Allah be upon him, tells us that near the coming of the Hour the river Euphrates will uncover a treasure of gold or a mountain of gold, meaning that the gold comes out like a mountain, and that people will fight over it because that is among the trials; then he, peace and blessings of Allah be upon him, forbids whoever lives to see that from taking any of it; because no one is saved from it, and perhaps some of those present at that will misinterpret this hadith and turn it from its meaning to permit himself to take from it; we seek refuge in Allah from the trials.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3115:benefits",
+   "hadith": "3115",
+   "field": "benefits",
+   "ar": [
+    "فيه التنبيه إلى قرب الساعة وأن الناس غافلون عما فيها من أهوال.",
+    "التنافس على حطام الدنيا وزينتها يفضي إلى البغي والاقتتال.",
+    "أن الذهب يسلب العقول، فكل إنسان يقاتل غيره ويقول لعلي أنا الذي أنجو ويقاتل من أجل أن يحصل على الذهب.",
+    "أن الناس جبلوا على الطمع والجشع بسبب حبهم للدنيا فلو كان لأحدهم وادي من ذهب لابتغى واحدا آخر.",
+    "حرمة الأخذ من ذلك الذهب لقوله -صلى الله عليه وسلم-: \"فمن حضره لا يأخذ منه شيئا\"."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3115",
+   "sentences": [
+    "மறுமை நாள் நெருங்கியிருப்பது பற்றியும், அதிலுள்ள பயங்கரங்களைப் பற்றி மக்கள் கவனமற்றிருப்பது பற்றியும் இதில் எச்சரிக்கை உள்ளது.",
+    "உலகின் அற்பப் பொருட்களுக்காகவும் அலங்காரத்துக்காகவும் போட்டியிடுவது அநீதிக்கும் சண்டைக்கும் இட்டுச் செல்லும்.",
+    "தங்கம் அறிவைப் பறித்துவிடும்; எனவே ஒவ்வொரு மனிதனும் மற்றவனுடன் சண்டையிட்டு «لعلي أنا الذي أنجو» என்று கூறுவான், தங்கத்தைப் பெறுவதற்காகச் சண்டையிடுவான்.",
+    "உலகின் மீதுள்ள நேசத்தால் மனிதர்கள் பேராசையிலும் கஞ்சத்தனத்திலும் படைக்கப்பட்டுள்ளனர்; அவர்களில் ஒருவருக்கு ஒரு தங்கப் பள்ளத்தாக்கு இருந்தால் இன்னொன்றையும் தேடுவார்.",
+    "அந்தத் தங்கத்திலிருந்து எடுப்பது ஹராம்; ஏனெனில் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் கூறினார்கள்: «فمن حضره لا يأخذ منه شيئا»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "மறுமை நாள் நெருங்கியிருப்பது பற்றியும், அதிலுள்ள பயங்கரங்களைப் பற்றி மக்கள் கவனமற்றிருப்பது பற்றியும் இதில் எச்சரிக்கை உள்ளது.",
+    "உலகின் அற்பப் பொருட்களுக்காகவும் அலங்காரத்துக்காகவும் போட்டியிடுவது அநீதிக்கும் சண்டைக்கும் இட்டுச் செல்லும்.",
+    "தங்கம் அறிவைப் பறித்துவிடும்; எனவே ஒவ்வொரு மனிதனும் மற்றவனுடன் சண்டையிட்டு «لعلي أنا الذي أنجو» என்று கூறுவான், தங்கத்தைப் பெறுவதற்காகச் சண்டையிடுவான்.",
+    "உலகின் மீதுள்ள நேசத்தால் மனிதர்கள் பேராசையிலும் கஞ்சத்தனத்திலும் படைக்கப்பட்டுள்ளனர்; அவர்களில் ஒருவருக்கு ஒரு தங்கப் பள்ளத்தாக்கு இருந்தால் இன்னொன்றையும் தேடுவார்.",
+    "அந்தத் தங்கத்திலிருந்து எடுப்பது ஹராம்; ஏனெனில் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் கூறினார்கள்: «فمن حضره لا يأخذ منه شيئا»."
+   ],
+   "backSentences": [
+    "In it is the warning of the nearness of the Hour, and that people are heedless of the terrors in it.",
+    "Competing for the debris of this world and its adornment leads to injustice and fighting.",
+    "Gold robs the minds, so every person fights others and says: «لعلي أنا الذي أنجو», and fights in order to get the gold.",
+    "People are made with greed and avarice because of their love of this world, so if one of them had a valley of gold he would seek another one.",
+    "The prohibition of taking from that gold, because of his saying, peace and blessings of Allah be upon him: «فمن حضره لا يأخذ منه شيئا»."
+   ],
+   "backTranslation": "In it is the warning of the nearness of the Hour, and that people are heedless of the terrors in it. Competing for the debris of this world and its adornment leads to injustice and fighting. Gold robs the minds, so every person fights others and says: «لعلي أنا الذي أنجو», and fights in order to get the gold. People are made with greed and avarice because of their love of this world, so if one of them had a valley of gold he would seek another one. The prohibition of taking from that gold, because of his saying, peace and blessings of Allah be upon him: «فمن حضره لا يأخذ منه شيئا».",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لعلي أنا الذي أنجو",
+    "فمن حضره لا يأخذ منه شيئا"
+   ],
+   "keptMore": [
+    {
+     "ar": "لعلي أنا الذي أنجو",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3116:sharh",
+   "hadith": "3116",
+   "field": "sharh",
+   "ar": "يخبرنا النبي الكريم -ضلى الله عليه وسلم- في هذا الحديث أن المدينة النبوية زادها الله تشريفا وتعظيما يخرج عنها ساكنوها، ولا يبقى فيها إلا السباع والطيور ليس فيها أحد، وأن هذا سيحصل في آخر الزمان، وأنه سيأتي راعيا غنم من مزينة إلى المدينة يصيحان بغنمهما، فيجدانها ذات وحشة لخلائها، وهما آخر من يحشر، فإذا بلغا ثنية الوداع سقطا ميتين.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3116",
+   "sentences": [
+    "கண்ணியமிக்க நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் இந்த ஹதீஸில் நமக்கு அறிவிக்கிறார்கள்: நபியின் நகரம், அல்லாஹ் அதற்குச் சிறப்பையும் கண்ணியத்தையும் அதிகப்படுத்துவானாக, அதில் வசிப்பவர்கள் அதிலிருந்து வெளியேறுவார்கள், காட்டு விலங்குகளையும் பறவைகளையும் தவிர அதில் எதுவும் மிஞ்சாது, அதில் யாரும் இருக்க மாட்டார்கள்; இது இறுதிக் காலத்தில் நிகழும்; முஸைனா கோத்திரத்தைச் சேர்ந்த இரண்டு ஆட்டு இடையர்கள் தங்கள் ஆடுகளை அழைத்தவாறு நகரத்துக்கு வருவார்கள், அது காலியாக இருப்பதால் வெறிச்சோடியதாக அதைக் காண்பார்கள்; அவர்கள் «آخر من يحشر» ஆவர்; «فإذا بلغا ثنية الوداع» அவர்கள் இறந்து விழுவார்கள்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "கண்ணியமிக்க நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் இந்த ஹதீஸில் நமக்கு அறிவிக்கிறார்கள்: நபியின் நகரம், அல்லாஹ் அதற்குச் சிறப்பையும் கண்ணியத்தையும் அதிகப்படுத்துவானாக, அதில் வசிப்பவர்கள் அதிலிருந்து வெளியேறுவார்கள், காட்டு விலங்குகளையும் பறவைகளையும் தவிர அதில் எதுவும் மிஞ்சாது, அதில் யாரும் இருக்க மாட்டார்கள்; இது இறுதிக் காலத்தில் நிகழும்; முஸைனா கோத்திரத்தைச் சேர்ந்த இரண்டு ஆட்டு இடையர்கள் தங்கள் ஆடுகளை அழைத்தவாறு நகரத்துக்கு வருவார்கள், அது காலியாக இருப்பதால் வெறிச்சோடியதாக அதைக் காண்பார்கள்; அவர்கள் «آخر من يحشر» ஆவர்; «فإذا بلغا ثنية الوداع» அவர்கள் இறந்து விழுவார்கள்.",
+   "backSentences": [
+    "The noble Prophet, peace and blessings of Allah be upon him, tells us in this hadith that the Prophet's city, may Allah increase it in honour and greatness, will be left by its inhabitants, and nothing will remain in it but beasts of prey and birds, no one in it, and that this will happen at the end of time, and that two shepherds of sheep from Muzaynah will come to the city calling out to their sheep, and find it desolate because it is empty, and they are «آخر من يحشر», and «فإذا بلغا ثنية الوداع» they fall down dead."
+   ],
+   "backTranslation": "The noble Prophet, peace and blessings of Allah be upon him, tells us in this hadith that the Prophet's city, may Allah increase it in honour and greatness, will be left by its inhabitants, and nothing will remain in it but beasts of prey and birds, no one in it, and that this will happen at the end of time, and that two shepherds of sheep from Muzaynah will come to the city calling out to their sheep, and find it desolate because it is empty, and they are «آخر من يحشر», and «فإذا بلغا ثنية الوداع» they fall down dead.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi"
+   ],
+   "keptArabic": [
+    "آخر من يحشر",
+    "فإذا بلغا ثنية الوداع"
+   ],
+   "keptMore": [
+    {
+     "ar": "آخر من يحشر",
+     "why": "sentence"
+    },
+    {
+     "ar": "فإذا بلغا ثنية الوداع",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3116:benefits",
+   "hadith": "3116",
+   "field": "benefits",
+   "ar": [
+    "أن الترك للمدينة سيكون في آخر الزمان عند قيام الساعة، ويوضحه قوله (وآخر من يحشر).",
+    "أن الناس قرب قيام الساعة سوف يهجرون المدينة النبوية، ويهاجرون إلى غيرها من البلدان؛ طلبا لشهواتهم، وهي يومئذ خير البلاد.",
+    "الإخبار عن أمر مستقبل وهو أمر غيبي، وهذا من أعلام النبوة ودلائلها.",
+    "الإخبار عن آخر الناس موتا، وهما راعيان من قبيلة مزينة، ووصف دقيق لحالهما."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3116",
+   "sentences": [
+    "நகரத்தை விட்டுவிடுவது இறுதிக் காலத்தில் மறுமை நாள் நிகழும்போது இருக்கும்; («وآخر من يحشر») என்ற அவர்களின் சொல் அதைத் தெளிவுபடுத்துகிறது.",
+    "மறுமை நாள் நெருங்கும்போது மக்கள் நபியின் நகரத்தைக் கைவிட்டு வேறு நாடுகளுக்கு இடம்பெயர்வார்கள்;",
+    "தங்கள் இச்சைகளைத் தேடி, அந்நாளில் அது நாடுகளில் சிறந்ததாக இருக்கும் நிலையில்.",
+    "எதிர்காலத்தில் நிகழவிருக்கும் ஒரு விஷயத்தைப் பற்றி, அதாவது மறைவான ஒரு விஷயத்தைப் பற்றி அறிவித்தல்; இது நபித்துவத்தின் அடையாளங்களிலும் ஆதாரங்களிலும் உள்ளதாகும்.",
+    "மக்களில் கடைசியாக இறப்பவர்களைப் பற்றி அறிவித்தல், அவர்கள் முஸைனா கோத்திரத்தைச் சேர்ந்த இரண்டு இடையர்கள்; அவர்களின் நிலை பற்றிய துல்லியமான வர்ணனையும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": [
+    "நகரத்தை விட்டுவிடுவது இறுதிக் காலத்தில் மறுமை நாள் நிகழும்போது இருக்கும்; («وآخر من يحشر») என்ற அவர்களின் சொல் அதைத் தெளிவுபடுத்துகிறது.",
+    "மறுமை நாள் நெருங்கும்போது மக்கள் நபியின் நகரத்தைக் கைவிட்டு வேறு நாடுகளுக்கு இடம்பெயர்வார்கள்; தங்கள் இச்சைகளைத் தேடி, அந்நாளில் அது நாடுகளில் சிறந்ததாக இருக்கும் நிலையில்.",
+    "எதிர்காலத்தில் நிகழவிருக்கும் ஒரு விஷயத்தைப் பற்றி, அதாவது மறைவான ஒரு விஷயத்தைப் பற்றி அறிவித்தல்; இது நபித்துவத்தின் அடையாளங்களிலும் ஆதாரங்களிலும் உள்ளதாகும்.",
+    "மக்களில் கடைசியாக இறப்பவர்களைப் பற்றி அறிவித்தல், அவர்கள் முஸைனா கோத்திரத்தைச் சேர்ந்த இரண்டு இடையர்கள்; அவர்களின் நிலை பற்றிய துல்லியமான வர்ணனையும்."
+   ],
+   "backSentences": [
+    "The leaving of the city will be at the end of time, at the coming of the Hour, and his saying («وآخر من يحشر») makes it clear.",
+    "Near the coming of the Hour people will abandon the Prophet's city and emigrate to other lands;",
+    "seeking their desires, while it is on that day the best of lands.",
+    "Telling of a future matter, which is a matter of the unseen, and this is among the signs and proofs of prophethood.",
+    "Telling of the last of people to die, who are two shepherds of the tribe of Muzaynah, and a precise description of their state."
+   ],
+   "backTranslation": "The leaving of the city will be at the end of time, at the coming of the Hour, and his saying («وآخر من يحشر») makes it clear. Near the coming of the Hour people will abandon the Prophet's city and emigrate to other lands; seeking their desires, while it is on that day the best of lands. Telling of a future matter, which is a matter of the unseen, and this is among the signs and proofs of prophethood. Telling of the last of people to die, who are two shepherds of the tribe of Muzaynah, and a precise description of their state.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "وآخر من يحشر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3117:sharh",
+   "hadith": "3117",
+   "field": "sharh",
+   "ar": "يخبرنا الرسول الكريم صلى الله عليه وسلم أنه في آخر الزمان يقوم خليفة المسلمين بإنفاق المال بلا عدد ولا حساب لكثرة الأموال والغنائم مع سخاء نفسه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3117",
+   "sentences": [
+    "இறுதிக் காலத்தில் முஸ்லிம்களின் கலீஃபா, செல்வம் மற்றும் போர்ச்செல்வத்தின் பெருக்கத்தாலும் தமது தாராள மனப்பான்மையாலும், எண்ணிக்கையும் கணக்கும் இன்றிச் செல்வத்தை வாரி வழங்குவார் என்று கண்ணியமிக்க தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் நமக்கு அறிவிக்கிறார்கள்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "இறுதிக் காலத்தில் முஸ்லிம்களின் கலீஃபா, செல்வம் மற்றும் போர்ச்செல்வத்தின் பெருக்கத்தாலும் தமது தாராள மனப்பான்மையாலும், எண்ணிக்கையும் கணக்கும் இன்றிச் செல்வத்தை வாரி வழங்குவார் என்று கண்ணியமிக்க தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் நமக்கு அறிவிக்கிறார்கள்.",
+   "backSentences": [
+    "The noble Messenger, peace and blessings of Allah be upon him, tells us that at the end of time the caliph of the Muslims will spend wealth without counting or reckoning, because of the abundance of wealth and spoils, together with his own generosity."
+   ],
+   "backTranslation": "The noble Messenger, peace and blessings of Allah be upon him, tells us that at the end of time the caliph of the Muslims will spend wealth without counting or reckoning, because of the abundance of wealth and spoils, together with his own generosity.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3117:benefits",
+   "hadith": "3117",
+   "field": "benefits",
+   "ar": [
+    "تبشير المسلمين بكثرة المال والغنائم في آخر الزمان.",
+    "جواز إطلاق لفظ الخليفة على من يحكم المسلمين، ولو لم يكن من الخلفاء الراشدين."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3117",
+   "sentences": [
+    "இறுதிக் காலத்தில் செல்வம் மற்றும் போர்ச்செல்வத்தின் பெருக்கம் பற்றி முஸ்லிம்களுக்கு நற்செய்தி.",
+    "முஸ்லிம்களை ஆட்சி செய்பவரை, அவர் நேர்வழி பெற்ற கலீஃபாக்களில் ஒருவராக இல்லாவிட்டாலும், கலீஃபா என்று அழைப்பது ஆகுமானது."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "இறுதிக் காலத்தில் செல்வம் மற்றும் போர்ச்செல்வத்தின் பெருக்கம் பற்றி முஸ்லிம்களுக்கு நற்செய்தி.",
+    "முஸ்லிம்களை ஆட்சி செய்பவரை, அவர் நேர்வழி பெற்ற கலீஃபாக்களில் ஒருவராக இல்லாவிட்டாலும், கலீஃபா என்று அழைப்பது ஆகுமானது."
+   ],
+   "backSentences": [
+    "Glad tidings to the Muslims of the abundance of wealth and spoils at the end of time.",
+    "The permissibility of applying the word caliph to whoever rules the Muslims, even if he is not one of the Rightly Guided Caliphs."
+   ],
+   "backTranslation": "Glad tidings to the Muslims of the abundance of wealth and spoils at the end of time. The permissibility of applying the word caliph to whoever rules the Muslims, even if he is not one of the Rightly Guided Caliphs.",
+   "glossaryTerms": [
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3118:sharh",
+   "hadith": "3118",
+   "field": "sharh",
+   "ar": "سيكثر المال بين يدي الناس حتى لا يوجد من يأخذه، وسيقل الرجال ويكثر النساء إما بسبب الحروب الطاحنة وإما لكثرة ولادة النساء، حتى يكون للرجل الواحد أربعون امرأة، من بنات وأخوات وشبههن من القريبات يلتجئن إليه ويستغثن به.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3118",
+   "sentences": [
+    "மக்களின் கைகளில் செல்வம் பெருகும், அதைப் பெற்றுக்கொள்ள யாரும் கிடைக்காத அளவுக்கு; ஆண்கள் குறைந்து பெண்கள் அதிகரிப்பார்கள், அழிவுகரமான போர்களின் காரணமாகவோ அல்லது பெண் குழந்தைகள் அதிகம் பிறப்பதன் காரணமாகவோ; ஒரு ஆணுக்கு நாற்பது பெண்கள் இருக்கும் அளவுக்கு, மகள்கள், சகோதரிகள் மற்றும் அவர்களைப் போன்ற உறவினர் பெண்கள், அவர்கள் அவனிடம் அடைக்கலம் தேடி உதவி கோருவார்கள்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "மக்களின் கைகளில் செல்வம் பெருகும், அதைப் பெற்றுக்கொள்ள யாரும் கிடைக்காத அளவுக்கு; ஆண்கள் குறைந்து பெண்கள் அதிகரிப்பார்கள், அழிவுகரமான போர்களின் காரணமாகவோ அல்லது பெண் குழந்தைகள் அதிகம் பிறப்பதன் காரணமாகவோ; ஒரு ஆணுக்கு நாற்பது பெண்கள் இருக்கும் அளவுக்கு, மகள்கள், சகோதரிகள் மற்றும் அவர்களைப் போன்ற உறவினர் பெண்கள், அவர்கள் அவனிடம் அடைக்கலம் தேடி உதவி கோருவார்கள்.",
+   "backSentences": [
+    "Wealth will become abundant in the hands of people until no one is found to take it, and men will become few and women many, either because of crushing wars or because of the many births of girls, until one man has forty women, daughters, sisters and the like among female relatives, taking refuge with him and seeking his help."
+   ],
+   "backTranslation": "Wealth will become abundant in the hands of people until no one is found to take it, and men will become few and women many, either because of crushing wars or because of the many births of girls, until one man has forty women, daughters, sisters and the like among female relatives, taking refuge with him and seeking his help.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3118:benefits",
+   "hadith": "3118",
+   "field": "benefits",
+   "ar": [
+    "الحض على التبكير في إخراج الصدقات.",
+    "الإشارة إلى كثرة المال بين يدي الناس حتى لا يوجد من يأخذه في آخر الزمان.",
+    "الإشارة إلى كثرة الحروب والقتل في آخر الزمان مما يؤدي إلى قتل الرجال فيقلون ويكثر النساء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3118",
+   "sentences": [
+    "தர்மங்களை வழங்குவதில் விரைந்து செயல்படுமாறு தூண்டுதல்.",
+    "இறுதிக் காலத்தில் பெற்றுக்கொள்ள யாரும் கிடைக்காத அளவுக்கு மக்களின் கைகளில் செல்வம் பெருகும் என்பதற்கான சுட்டிக்காட்டல்.",
+    "இறுதிக் காலத்தில் போர்களும் கொலைகளும் அதிகரிக்கும் என்பதற்கான சுட்டிக்காட்டல்; அது ஆண்கள் கொல்லப்படுவதற்கு வழிவகுக்கும், அதனால் அவர்கள் குறைந்து பெண்கள் அதிகரிப்பார்கள்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "தர்மங்களை வழங்குவதில் விரைந்து செயல்படுமாறு தூண்டுதல்.",
+    "இறுதிக் காலத்தில் பெற்றுக்கொள்ள யாரும் கிடைக்காத அளவுக்கு மக்களின் கைகளில் செல்வம் பெருகும் என்பதற்கான சுட்டிக்காட்டல்.",
+    "இறுதிக் காலத்தில் போர்களும் கொலைகளும் அதிகரிக்கும் என்பதற்கான சுட்டிக்காட்டல்; அது ஆண்கள் கொல்லப்படுவதற்கு வழிவகுக்கும், அதனால் அவர்கள் குறைந்து பெண்கள் அதிகரிப்பார்கள்."
+   ],
+   "backSentences": [
+    "Urging to hasten in giving charities.",
+    "The indication of the abundance of wealth in the hands of people at the end of time, until no one is found to take it.",
+    "The indication of the many wars and killings at the end of time, which leads to the killing of men, so they become few and women many."
+   ],
+   "backTranslation": "Urging to hasten in giving charities. The indication of the abundance of wealth in the hands of people at the end of time, until no one is found to take it. The indication of the many wars and killings at the end of time, which leads to the killing of men, so they become few and women many.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3119:sharh",
+   "hadith": "3119",
+   "field": "sharh",
+   "ar": "يخبرنا النبي صلى الله عليه وسلم أن رجلاً اشترى من رجل أرضا فوجد المشتري بها ذهبا ولشدة ورعه رد هذا الذهب إلى البائع؛ لأنه اشترى الأرض ولم يشتر الذهب الذي أودع فيه، فأبى البائع أيضا أن يأخذه؛ لشدة تحريه وورعه، ولأنه باع الأرض بما فيها، فاختصما وقالا للقاضي: ابعث من يقبضه وتضعه حيث رأيت، فامتنع، فسألهما هل عندهما أولاد؟ فأخبر أحدهما أن عنده غلام، وأخبر الآخر أن عنده جارية، فاقترح عليهما أن يزوج الشاب البنت وينفق عليهما من هذا الذهب وأن يتصدقا منه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3119",
+   "sentences": [
+    "ஒருவர் மற்றொருவரிடமிருந்து நிலம் வாங்கினார், வாங்கியவர் அதில் தங்கத்தைக் கண்டார், தமது கடுமையான பேணுதலின் காரணமாக அந்தத் தங்கத்தை விற்றவரிடம் திருப்பிக் கொடுத்தார் என்று நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் நமக்கு அறிவிக்கிறார்கள்;",
+    "ஏனெனில் அவர் வாங்கியது: «الأرض ولم يشتر الذهب», அதில் புதைக்கப்பட்டிருந்ததை; விற்றவரும் அதை வாங்க மறுத்தார்;",
+    "தமது கடுமையான கவனம் மற்றும் பேணுதலின் காரணமாகவும், நிலத்தை அதிலுள்ளவற்றுடன் சேர்த்தே விற்றதாலும்; எனவே அவர்கள் இருவரும் வழக்காடி, அதைப் பெற்றுக்கொள்ள ஒருவரை அனுப்பித் தாம் பொருத்தமெனக் கருதும் இடத்தில் வைக்குமாறு நீதிபதியிடம் கூறினார்கள்; அவர் மறுத்து, அவர்களுக்குப் பிள்ளைகள் உள்ளனரா என்று கேட்டார்?",
+    "அவர்களில் ஒருவர் தமக்கு ஒரு மகன் இருப்பதாகவும், மற்றவர் தமக்கு ஒரு மகள் இருப்பதாகவும் அறிவித்தனர்; இளைஞன் அந்தப் பெண்ணை மணந்துகொள்ளவும், இந்தத் தங்கத்திலிருந்து அவ்விருவருக்கும் செலவு செய்யவும், அதிலிருந்து தர்மம் செய்யவும் அவர் அவர்களுக்கு ஆலோசனை கூறினார்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ஒருவர் மற்றொருவரிடமிருந்து நிலம் வாங்கினார், வாங்கியவர் அதில் தங்கத்தைக் கண்டார், தமது கடுமையான பேணுதலின் காரணமாக அந்தத் தங்கத்தை விற்றவரிடம் திருப்பிக் கொடுத்தார் என்று நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் நமக்கு அறிவிக்கிறார்கள்; ஏனெனில் அவர் வாங்கியது: «الأرض ولم يشتر الذهب», அதில் புதைக்கப்பட்டிருந்ததை; விற்றவரும் அதை வாங்க மறுத்தார்; தமது கடுமையான கவனம் மற்றும் பேணுதலின் காரணமாகவும், நிலத்தை அதிலுள்ளவற்றுடன் சேர்த்தே விற்றதாலும்; எனவே அவர்கள் இருவரும் வழக்காடி, அதைப் பெற்றுக்கொள்ள ஒருவரை அனுப்பித் தாம் பொருத்தமெனக் கருதும் இடத்தில் வைக்குமாறு நீதிபதியிடம் கூறினார்கள்; அவர் மறுத்து, அவர்களுக்குப் பிள்ளைகள் உள்ளனரா என்று கேட்டார்? அவர்களில் ஒருவர் தமக்கு ஒரு மகன் இருப்பதாகவும், மற்றவர் தமக்கு ஒரு மகள் இருப்பதாகவும் அறிவித்தனர்; இளைஞன் அந்தப் பெண்ணை மணந்துகொள்ளவும், இந்தத் தங்கத்திலிருந்து அவ்விருவருக்கும் செலவு செய்யவும், அதிலிருந்து தர்மம் செய்யவும் அவர் அவர்களுக்கு ஆலோசனை கூறினார்.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells us that a man bought land from a man and the buyer found gold in it, and out of his great scrupulousness he returned this gold to the seller;",
+    "because he bought: «الأرض ولم يشتر الذهب» that was deposited in it; and the seller also refused to take it;",
+    "out of his great care and scrupulousness, and because he had sold the land with what was in it; so they disputed and told the judge to send someone to take it and put it where he saw fit, but he refused, and asked them whether they had children?",
+    "So one of them told that he had a boy, and the other told that he had a girl, so he suggested to them that the young man marry the girl, that the two of them be spent on from this gold, and that they give charity from it."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells us that a man bought land from a man and the buyer found gold in it, and out of his great scrupulousness he returned this gold to the seller; because he bought: «الأرض ولم يشتر الذهب» that was deposited in it; and the seller also refused to take it; out of his great care and scrupulousness, and because he had sold the land with what was in it; so they disputed and told the judge to send someone to take it and put it where he saw fit, but he refused, and asked them whether they had children? So one of them told that he had a boy, and the other told that he had a girl, so he suggested to them that the young man marry the girl, that the two of them be spent on from this gold, and that they give charity from it.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "الأرض ولم يشتر الذهب"
+   ],
+   "keptMore": [
+    {
+     "ar": "الأرض ولم يشتر الذهب",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3119:benefits",
+   "hadith": "3119",
+   "field": "benefits",
+   "ar": [
+    "فيه تورع البائع والمشتري، وإنصاف الحاكم بينهما، وعدم طمعه.",
+    "وجوب رد الحقوق إلى أهلها إذا عرف أصحابها.",
+    "استحباب نكاح أبناء الرجال الصالحين بعضهم لبعض.",
+    "فضل الورع وترك ما فيه شبهة من المال.",
+    "فضل التصدق والإنفاق في سبيل الله تعالى."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3119",
+   "sentences": [
+    "விற்றவர் மற்றும் வாங்கியவரின் பேணுதலும், அவர்களிடையே தீர்ப்பளித்தவரின் நியாயமும் அவரது பேராசையின்மையும் இதில் உள்ளன.",
+    "உரிமையாளர்கள் அறியப்பட்டால் உரிமைகளை அவற்றுக்குரியவர்களிடம் திருப்பிக் கொடுப்பது கடமையாகும்.",
+    "நல்ல மனிதர்களின் பிள்ளைகள் ஒருவரை ஒருவர் மணந்துகொள்வது விரும்பத்தக்கது.",
+    "பேணுதலின் சிறப்பும், சந்தேகம் உள்ள செல்வத்தை விட்டுவிடுவதன் சிறப்பும்.",
+    "உயர்ந்தவனான அல்லாஹ்வின் பாதையில் தர்மம் செய்வதன் மற்றும் செலவிடுவதன் சிறப்பு."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "விற்றவர் மற்றும் வாங்கியவரின் பேணுதலும், அவர்களிடையே தீர்ப்பளித்தவரின் நியாயமும் அவரது பேராசையின்மையும் இதில் உள்ளன.",
+    "உரிமையாளர்கள் அறியப்பட்டால் உரிமைகளை அவற்றுக்குரியவர்களிடம் திருப்பிக் கொடுப்பது கடமையாகும்.",
+    "நல்ல மனிதர்களின் பிள்ளைகள் ஒருவரை ஒருவர் மணந்துகொள்வது விரும்பத்தக்கது.",
+    "பேணுதலின் சிறப்பும், சந்தேகம் உள்ள செல்வத்தை விட்டுவிடுவதன் சிறப்பும்.",
+    "உயர்ந்தவனான அல்லாஹ்வின் பாதையில் தர்மம் செய்வதன் மற்றும் செலவிடுவதன் சிறப்பு."
+   ],
+   "backSentences": [
+    "In it is the scrupulousness of the seller and the buyer, the fairness of the judge between them and his lack of greed.",
+    "The obligation of returning rights to their people if their owners are known.",
+    "The recommendation of the children of righteous men marrying one another.",
+    "The merit of scrupulousness and of leaving wealth in which there is doubt.",
+    "The merit of giving charity and spending in the path of Allah the Exalted."
+   ],
+   "backTranslation": "In it is the scrupulousness of the seller and the buyer, the fairness of the judge between them and his lack of greed. The obligation of returning rights to their people if their owners are known. The recommendation of the children of righteous men marrying one another. The merit of scrupulousness and of leaving wealth in which there is doubt. The merit of giving charity and spending in the path of Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3121:sharh",
+   "hadith": "3121",
+   "field": "sharh",
+   "ar": "يخبرنا النبي الكريم صلى الله عليه وسلم أنه في آخر الزمان يقبض الله أرواح الصالحين، ويبقى أناس ليسوا أهلًا للعناية، فلا يرفع الله لهم قدراً ولا يقيم لهم وزناً ولا يرحمهم ولا ينزل عليهم الرحمة وهم شرار الخلق عند الله وعليهم تقوم الساعة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3121",
+   "sentences": [
+    "இறுதிக் காலத்தில் அல்லாஹ் நல்லோர்களின் உயிர்களைக் கைப்பற்றுவான் என்றும், கவனிப்புக்குத் தகுதியற்ற மக்கள் மிஞ்சுவார்கள் என்றும், அல்லாஹ் அவர்களின் அந்தஸ்தை உயர்த்த மாட்டான், அவர்களுக்கு எந்த மதிப்பும் அளிக்க மாட்டான், அவர்களுக்குக் கருணை காட்ட மாட்டான், அவர்கள் மீது அருளை இறக்க மாட்டான் என்றும் கண்ணியமிக்க நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் நமக்கு அறிவிக்கிறார்கள்; அவர்கள் அல்லாஹ்விடம் படைப்புகளில் மிக மோசமானவர்கள், அவர்கள் மீதுதான் மறுமை நாள் நிகழும்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "இறுதிக் காலத்தில் அல்லாஹ் நல்லோர்களின் உயிர்களைக் கைப்பற்றுவான் என்றும், கவனிப்புக்குத் தகுதியற்ற மக்கள் மிஞ்சுவார்கள் என்றும், அல்லாஹ் அவர்களின் அந்தஸ்தை உயர்த்த மாட்டான், அவர்களுக்கு எந்த மதிப்பும் அளிக்க மாட்டான், அவர்களுக்குக் கருணை காட்ட மாட்டான், அவர்கள் மீது அருளை இறக்க மாட்டான் என்றும் கண்ணியமிக்க நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் நமக்கு அறிவிக்கிறார்கள்; அவர்கள் அல்லாஹ்விடம் படைப்புகளில் மிக மோசமானவர்கள், அவர்கள் மீதுதான் மறுமை நாள் நிகழும்.",
+   "backSentences": [
+    "The noble Prophet, peace and blessings of Allah be upon him, tells us that at the end of time Allah will take the souls of the righteous, and people will remain who are not worthy of care, so Allah will not raise their standing, nor give them any weight, nor have mercy on them, nor send down mercy on them; and they are the worst of creation in the sight of Allah, and upon them the Hour will come."
+   ],
+   "backTranslation": "The noble Prophet, peace and blessings of Allah be upon him, tells us that at the end of time Allah will take the souls of the righteous, and people will remain who are not worthy of care, so Allah will not raise their standing, nor give them any weight, nor have mercy on them, nor send down mercy on them; and they are the worst of creation in the sight of Allah, and upon them the Hour will come.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3121:benefits",
+   "hadith": "3121",
+   "field": "benefits",
+   "ar": [
+    "أن موت الصالحين وأهل العلم والفضل من أشراط الساعة.",
+    "الندب إلى الاقتداء بأهل الخير، والتحذير من مخالفتهم.",
+    "لا يبقى في آخر الزمان إلا أهل الجهل ممن لا يعرفون معروفًا ولا ينكرون منكرًا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3121",
+   "sentences": [
+    "நல்லோர்கள் மற்றும் கல்வி, சிறப்பு உடையவர்களின் மரணம் மறுமை நாளின் அடையாளங்களில் உள்ளதாகும்.",
+    "நன்மை உடையவர்களைப் பின்பற்றுமாறு தூண்டுதலும், அவர்களுக்கு மாறு செய்வது பற்றிய எச்சரிக்கையும்.",
+    "நன்மையை அறியாத, தீமையைத் தடுக்காத அறிவீனர்களைத் தவிர இறுதிக் காலத்தில் யாரும் மிஞ்ச மாட்டார்கள்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "நல்லோர்கள் மற்றும் கல்வி, சிறப்பு உடையவர்களின் மரணம் மறுமை நாளின் அடையாளங்களில் உள்ளதாகும்.",
+    "நன்மை உடையவர்களைப் பின்பற்றுமாறு தூண்டுதலும், அவர்களுக்கு மாறு செய்வது பற்றிய எச்சரிக்கையும்.",
+    "நன்மையை அறியாத, தீமையைத் தடுக்காத அறிவீனர்களைத் தவிர இறுதிக் காலத்தில் யாரும் மிஞ்ச மாட்டார்கள்."
+   ],
+   "backSentences": [
+    "The death of the righteous and of the people of knowledge and virtue is among the signs of the Hour.",
+    "The encouragement to follow the example of the people of good, and the warning against opposing them.",
+    "At the end of time there will remain only the people of ignorance, who neither recognize good nor reject evil."
+   ],
+   "backTranslation": "The death of the righteous and of the people of knowledge and virtue is among the signs of the Hour. The encouragement to follow the example of the people of good, and the warning against opposing them. At the end of time there will remain only the people of ignorance, who neither recognize good nor reject evil.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
