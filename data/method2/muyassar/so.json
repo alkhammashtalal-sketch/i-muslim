@@ -12852,6 +12852,407 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:70",
+   "ar": "ذلك العطاء الجزيل من الله وحده. وكفى بالله عليما يعلم أحوال عباده، ومَن يَستحقُّ منهم الثواب الجزيل بما قام به من الأعمال الصالحة.",
+   "sentences": [
+    "Deeqdaas badan waxay ka timid Alle oo keliya.",
+    "“kuna Filan Alle inuu yahay wax kasta Oge” [An-Nisaa 4:70, tarjumaadda macnaha ee Yacob] – wuxuu og yahay xaalka addoomihiisa, iyo kuwa ka mid ah ee mudan abaalmarinta badan camallada wanaagsan ee ay qabteen awgood –."
+   ],
+   "text": "Deeqdaas badan waxay ka timid Alle oo keliya. “kuna Filan Alle inuu yahay wax kasta Oge” [An-Nisaa 4:70, tarjumaadda macnaha ee Yacob] – wuxuu og yahay xaalka addoomihiisa, iyo kuwa ka mid ah ee mudan abaalmarinta badan camallada wanaagsan ee ay qabteen awgood –.",
+   "backSentences": [
+    "That abundant gift is from Allah alone.",
+    "\"and Allah suffices as being the Knower of everything\" [4:70, translation of the meanings by Yacob] – He knows the state of His servants, and those of them who deserve the abundant reward for the righteous deeds they performed –."
+   ],
+   "backTranslation": "That abundant gift is from Allah alone. \"and Allah suffices as being the Knower of everything\" [4:70, translation of the meanings by Yacob] – He knows the state of His servants, and those of them who deserve the abundant reward for the righteous deeds they performed –.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:70",
+     "sura": 4,
+     "aya": 70,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuna Filan Alle inuu yahay wax kasta Oge",
+     "ar": "وَكَفَىٰ بِاللَّهِ عَلِيمًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:71",
+   "ar": "يا أيها الذين آمنوا خذوا حذركم بالاستعداد لعدوكم، فاخرجوا لملاقاته جماعة بعد جماعة أو مجتمعين.",
+   "sentences": [
+    "“Kuwa (Xaqa) rumeeyow! Qaata digtoonidiinna” [An-Nisaa 4:71, tarjumaadda macnaha ee Yacob] si aad isugu diyaarisaan cadowgiinna, ee u baxa inaad la kulantaan kooxba koox ka dib ama idinkoo isu urursan."
+   ],
+   "text": "“Kuwa (Xaqa) rumeeyow! Qaata digtoonidiinna” [An-Nisaa 4:71, tarjumaadda macnaha ee Yacob] si aad isugu diyaarisaan cadowgiinna, ee u baxa inaad la kulantaan kooxba koox ka dib ama idinkoo isu urursan.",
+   "backSentences": [
+    "\"You who believed (the Truth), take your vigilance\" [4:71, translation of the meanings by Yacob] by preparing for your enemy, and go out to meet him group after group or gathered together."
+   ],
+   "backTranslation": "\"You who believed (the Truth), take your vigilance\" [4:71, translation of the meanings by Yacob] by preparing for your enemy, and go out to meet him group after group or gathered together.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:71",
+     "sura": 4,
+     "aya": 71,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuwa (Xaqa) rumeeyow! Qaata digtoonidiinna",
+     "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا خُذُوا حِذْرَكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:72",
+   "ar": "وإنَّ منكم لنفرًا يتأخر عن الخروج لملاقاة الأعداء متثاقلا ويثبط غيره عن عمد وإصرار، فإن قُدِّر عليكم وأُصِبتم بقتل وهزيمة، قال مستبشرًا: قد حفظني الله، حين لم أكن حاضرًا مع أولئك الذين وقع لهم ما أكرهه لنفسي، وسرَّه تخلفه عنكم.",
+   "sentences": [
+    "Waxaa idinka mid ah koox ka dib dhacda ka bixitaanka la kulanka cadowga iyagoo culus, kuwa kalena niyadda ka jebiya si ula kac ah oo ku adkaysi leh; haddii la idin qaddaro oo dil iyo jab idin gaadho, wuxuu yidhaahdaa isagoo faraxsan: Alle wuu i ilaaliyey, markii aanan la joogin kuwaas oo ay ku dhacday wax aan naftayda u nebcahay; dib u harkiisa idinka ayaa ka farxiyey."
+   ],
+   "text": "Waxaa idinka mid ah koox ka dib dhacda ka bixitaanka la kulanka cadowga iyagoo culus, kuwa kalena niyadda ka jebiya si ula kac ah oo ku adkaysi leh; haddii la idin qaddaro oo dil iyo jab idin gaadho, wuxuu yidhaahdaa isagoo faraxsan: Alle wuu i ilaaliyey, markii aanan la joogin kuwaas oo ay ku dhacday wax aan naftayda u nebcahay; dib u harkiisa idinka ayaa ka farxiyey.",
+   "backSentences": [
+    "Among you is a group who lags behind from going out to meet the enemy, sluggish, and who discourages others deliberately and persistently; if it is decreed for you and you are struck by killing and defeat, he says rejoicing: Allah protected me, when I was not present with those to whom happened what I dislike for myself; and his staying behind from you pleased him."
+   ],
+   "backTranslation": "Among you is a group who lags behind from going out to meet the enemy, sluggish, and who discourages others deliberately and persistently; if it is decreed for you and you are struck by killing and defeat, he says rejoicing: Allah protected me, when I was not present with those to whom happened what I dislike for myself; and his staying behind from you pleased him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:73",
+   "ar": "ولئن نالكم فضل من الله وغنيمة، ليقولن -حاسدًا متحسرًا، كأن لم تكن بينكم وبينه مودة في الظاهر-: يا ليتني كنت معهم فأظفر بما ظَفِروا به من النجاة والنصرة والغنيمة.",
+   "sentences": [
+    "“Haddaadse ka heshaan fadli xagga Alle” [An-Nisaa 4:73, tarjumaadda macnaha ee Yacob] iyo qaniimo, “wuxuu odhan - sidiiyoo ayna idinka iyo isaga marnaba ka dhexeynin kalgacal” [An-Nisaa 4:73, tarjumaadda macnaha ee Yacob] – isagoo xaasid ah oo qoomamaysan, kalgacalkaasna wuxuu ahaa muuqaal oo keliya –: “Alla aniguye! Haddaan la jiri lahaa” [An-Nisaa 4:73, tarjumaadda macnaha ee Yacob], markaa waxaan ku liibaani lahaa waxay ku liibaaneen oo ah badbaado, gargaar iyo qaniimo."
+   ],
+   "text": "“Haddaadse ka heshaan fadli xagga Alle” [An-Nisaa 4:73, tarjumaadda macnaha ee Yacob] iyo qaniimo, “wuxuu odhan - sidiiyoo ayna idinka iyo isaga marnaba ka dhexeynin kalgacal” [An-Nisaa 4:73, tarjumaadda macnaha ee Yacob] – isagoo xaasid ah oo qoomamaysan, kalgacalkaasna wuxuu ahaa muuqaal oo keliya –: “Alla aniguye! Haddaan la jiri lahaa” [An-Nisaa 4:73, tarjumaadda macnaha ee Yacob], markaa waxaan ku liibaani lahaa waxay ku liibaaneen oo ah badbaado, gargaar iyo qaniimo.",
+   "backSentences": [
+    "\"But if you get bounty from Allah\" [4:73, translation of the meanings by Yacob] and spoils, \"he will say – as though between you and him there had never been any affection\" [4:73, translation of the meanings by Yacob] – envious and regretful, that affection being only outward –: \"Oh me, if only I had been with (them)\" [4:73, translation of the meanings by Yacob], then I would have won what they won of safety, help and spoils."
+   ],
+   "backTranslation": "\"But if you get bounty from Allah\" [4:73, translation of the meanings by Yacob] and spoils, \"he will say – as though between you and him there had never been any affection\" [4:73, translation of the meanings by Yacob] – envious and regretful, that affection being only outward –: \"Oh me, if only I had been with (them)\" [4:73, translation of the meanings by Yacob], then I would have won what they won of safety, help and spoils.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:73",
+     "sura": 4,
+     "aya": 73,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Haddaadse ka heshaan fadli xagga Alle",
+     "ar": "وَلَئِنْ أَصَابَكُمْ فَضْلٌ مِّنَ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:73",
+     "sura": 4,
+     "aya": 73,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wuxuu odhan - sidiiyoo ayna idinka iyo isaga marnaba ka dhexeynin kalgacal",
+     "ar": "لَيَقُولَنَّ كَأَن لَّمْ تَكُن بَيْنَكُمْ وَبَيْنَهُ مَوَدَّةٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:73",
+     "sura": 4,
+     "aya": 73,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alla aniguye! Haddaan la jiri lahaa",
+     "ar": "يَا لَيْتَنِي كُنتُ مَعَهُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:74",
+   "ar": "فليجاهد في سبيل نصرة دين الله، وإعلاء كلمته، الذين يبيعون الحياة الدنيا بالدار الآخرة وثوابها. ومن يجاهد في سبيل الله مخلصًا، فيُقْتَلْ أو يَغْلِبْ، فسوف نؤتيه أجرًا عظيمًا.",
+   "sentences": [
+    "Ha u jihaadaan jidka u gargaaridda diinta Alle iyo kor u qaadidda kalimaddiisa kuwa nolosha adduunka ku iibiya guriga Aakhiro iyo abaalkiisa.",
+    "“qofkii u dagaallama Jidka Alle” [An-Nisaa 4:74, tarjumaadda macnaha ee Yacob] isagoo daacad ah, “markaa la dilo ama lib hela, waxaan siineynaa Ajar aad u Weyn” [An-Nisaa 4:74, tarjumaadda macnaha ee Yacob]."
+   ],
+   "text": "Ha u jihaadaan jidka u gargaaridda diinta Alle iyo kor u qaadidda kalimaddiisa kuwa nolosha adduunka ku iibiya guriga Aakhiro iyo abaalkiisa. “qofkii u dagaallama Jidka Alle” [An-Nisaa 4:74, tarjumaadda macnaha ee Yacob] isagoo daacad ah, “markaa la dilo ama lib hela, waxaan siineynaa Ajar aad u Weyn” [An-Nisaa 4:74, tarjumaadda macnaha ee Yacob].",
+   "backSentences": [
+    "Let those strive in the path of supporting the religion of Allah and raising His word who sell the worldly life for the abode of the Hereafter and its reward.",
+    "\"Whoever fights for the Path of Allah\" [4:74, translation of the meanings by Yacob] sincerely, \"then is killed or gains victory, We shall give him a very great Reward\" [4:74, translation of the meanings by Yacob]."
+   ],
+   "backTranslation": "Let those strive in the path of supporting the religion of Allah and raising His word who sell the worldly life for the abode of the Hereafter and its reward. \"Whoever fights for the Path of Allah\" [4:74, translation of the meanings by Yacob] sincerely, \"then is killed or gains victory, We shall give him a very great Reward\" [4:74, translation of the meanings by Yacob].",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:74",
+     "sura": 4,
+     "aya": 74,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "qofkii u dagaallama Jidka Alle",
+     "ar": "وَمَن يُقَاتِلْ فِي سَبِيلِ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:74",
+     "sura": 4,
+     "aya": 74,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "markaa la dilo ama lib hela, waxaan siineynaa Ajar aad u Weyn",
+     "ar": "فَيُقْتَلْ أَوْ يَغْلِبْ فَسَوْفَ نُؤْتِيهِ أَجْرًا عَظِيمًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:75",
+   "ar": "وما الذي يمنعكم -أيها المؤمنون- عن الجهاد في سبيل نصرة دين الله، ونصرة عباده المستضعفين من الرجال والنساء والصغار الذين اعتُدي عليهم، ولا حيلة لهم ولا وسيلة لديهم إلا الاستغاثة بربهم، يدعونه قائلين: ربنا أخرجنا من هذه القرية -يعني \"مكة \"- التي ظَلَم أهلها أنفسهم بالكفر والمؤمنين بالأذى، واجعل لنا من عندك وليّاً يتولى أمورنا، ونصيرًا ينصرنا على الظالمين؟",
+   "sentences": [
+    "Maxaa cudurdaar ah oo aad u haysataan – mu’miniintow – “inaydaan u dagaallamin Jidka Alle, iyo dartood kuwaa tabarta daran ee la dulleysto oo leh ragga iyo haweenka iyo carruurtaba” [An-Nisaa 4:75, tarjumaadda macnaha ee Yacob] – u gargaaridda diinta Alle iyo addoomihiisa –, ee lagu xadgudbay, oo aan xeelad iyo waddo midna haysan waxaan ahayn inay Rabbigood gargaar weydiistaan, iyagoo u baryaya oo leh: “Rabbigayow! Naga saar magaaladan” [An-Nisaa 4:75, tarjumaadda macnaha ee Yacob] – waa Makkah – ay dadkeedu nafahooda ku dulmiyeen gaalnimo, mu’miniintana dhib, “oo nooga yeel Xaggaaga ilaaliye na xafida” [An-Nisaa 4:75, tarjumaadda macnaha ee Yacob] – oo arrimahayaga maamula –, iyo gargaare noogu gargaara daalimiinta?"
+   ],
+   "text": "Maxaa cudurdaar ah oo aad u haysataan – mu’miniintow – “inaydaan u dagaallamin Jidka Alle, iyo dartood kuwaa tabarta daran ee la dulleysto oo leh ragga iyo haweenka iyo carruurtaba” [An-Nisaa 4:75, tarjumaadda macnaha ee Yacob] – u gargaaridda diinta Alle iyo addoomihiisa –, ee lagu xadgudbay, oo aan xeelad iyo waddo midna haysan waxaan ahayn inay Rabbigood gargaar weydiistaan, iyagoo u baryaya oo leh: “Rabbigayow! Naga saar magaaladan” [An-Nisaa 4:75, tarjumaadda macnaha ee Yacob] – waa Makkah – ay dadkeedu nafahooda ku dulmiyeen gaalnimo, mu’miniintana dhib, “oo nooga yeel Xaggaaga ilaaliye na xafida” [An-Nisaa 4:75, tarjumaadda macnaha ee Yacob] – oo arrimahayaga maamula –, iyo gargaare noogu gargaara daalimiinta?",
+   "backSentences": [
+    "What excuse do you have – O believers – \"that you do not fight for the Path of Allah, and for the sake of those whose strength is weak who are humiliated, consisting of men and women and children\" [4:75, translation of the meanings by Yacob] – supporting the religion of Allah and His servants –, who were transgressed against and have no stratagem and no way except to seek help from their Lord, calling on Him and saying: \"Our Lord, take us out of this town\" [4:75, translation of the meanings by Yacob] – meaning Makkah – whose people wronged themselves by disbelief and the believers by harm, \"and make for us from Your side a guardian who protects us\" [4:75, translation of the meanings by Yacob] – who manages our affairs –, and a helper who helps us against the wrongdoers?"
+   ],
+   "backTranslation": "What excuse do you have – O believers – \"that you do not fight for the Path of Allah, and for the sake of those whose strength is weak who are humiliated, consisting of men and women and children\" [4:75, translation of the meanings by Yacob] – supporting the religion of Allah and His servants –, who were transgressed against and have no stratagem and no way except to seek help from their Lord, calling on Him and saying: \"Our Lord, take us out of this town\" [4:75, translation of the meanings by Yacob] – meaning Makkah – whose people wronged themselves by disbelief and the believers by harm, \"and make for us from Your side a guardian who protects us\" [4:75, translation of the meanings by Yacob] – who manages our affairs –, and a helper who helps us against the wrongdoers?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.makkah",
+    "m.muminun",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:75",
+     "sura": 4,
+     "aya": 75,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "inaydaan u dagaallamin Jidka Alle, iyo dartood kuwaa tabarta daran ee la dulleysto oo leh ragga iyo haweenka iyo carruurtaba",
+     "ar": "لَا تُقَاتِلُونَ فِي سَبِيلِ اللَّهِ وَالْمُسْتَضْعَفِينَ مِنَ الرِّجَالِ وَالنِّسَاءِ وَالْوِلْدَانِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:75",
+     "sura": 4,
+     "aya": 75,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Rabbigayow! Naga saar magaaladan",
+     "ar": "رَبَّنَا أَخْرِجْنَا مِنْ هَٰذِهِ الْقَرْيَةِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:75",
+     "sura": 4,
+     "aya": 75,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "oo nooga yeel Xaggaaga ilaaliye na xafida",
+     "ar": "وَاجْعَل لَّنَا مِن لَّدُنكَ وَلِيًّا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:76",
+   "ar": "الذين صدَقُوا في إيمانهم اعتقادًا وعملا يجاهدون في سبيل نصرة الحق وأهله، والذين كفروا يقاتلون في سبيل البغي والفساد في الأرض، فقاتلوا أيها المؤمنون أهل الكفر والشرك الذين يتولَّون الشيطان، ويطيعون أمره، إن تدبير الشيطان لأوليائه كان ضعيفًا.",
+   "sentences": [
+    "Kuwa iimaankooda ku runta ah, rumayn iyo camalba, waxay u jihaadaan jidka u gargaaridda xaqa iyo ehelkiisa, “kuwase gaalooba waxay u dagaallamaan jidka” [An-Nisaa 4:76, tarjumaadda macnaha ee Yacob] xadgudubka iyo fasaadka dhulka; ee la dagaallama – mu’miniintow – ehelka gaalnimada iyo shirkiga ee Shaydaanka xulufo ka dhigta, amarkiisana adeeca; hubaal maaraynta Shaydaanku u sameeyo xulufadiisa waxay ahayd mid daciif ah."
+   ],
+   "text": "Kuwa iimaankooda ku runta ah, rumayn iyo camalba, waxay u jihaadaan jidka u gargaaridda xaqa iyo ehelkiisa, “kuwase gaalooba waxay u dagaallamaan jidka” [An-Nisaa 4:76, tarjumaadda macnaha ee Yacob] xadgudubka iyo fasaadka dhulka; ee la dagaallama – mu’miniintow – ehelka gaalnimada iyo shirkiga ee Shaydaanka xulufo ka dhigta, amarkiisana adeeca; hubaal maaraynta Shaydaanku u sameeyo xulufadiisa waxay ahayd mid daciif ah.",
+   "backSentences": [
+    "Those who are truthful in their faith, in belief and in deed, strive in the path of supporting the truth and its people, \"whereas those who disbelieve fight for the path\" [4:76, translation of the meanings by Yacob] of transgression and corruption in the land; so fight – O believers – the people of disbelief and polytheism who take Satan as an ally and obey his command; surely Satan's planning for his allies has ever been weak."
+   ],
+   "backTranslation": "Those who are truthful in their faith, in belief and in deed, strive in the path of supporting the truth and its people, \"whereas those who disbelieve fight for the path\" [4:76, translation of the meanings by Yacob] of transgression and corruption in the land; so fight – O believers – the people of disbelief and polytheism who take Satan as an ally and obey his command; surely Satan's planning for his allies has ever been weak.",
+   "glossaryTerms": [
+    "m.muminun",
+    "m.shaytan",
+    "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:76",
+     "sura": 4,
+     "aya": 76,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuwase gaalooba waxay u dagaallamaan jidka",
+     "ar": "وَالَّذِينَ كَفَرُوا يُقَاتِلُونَ فِي سَبِيلِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:78",
+   "ar": "أينما تكونوا يلحقكم الموت في أي مكان كنتم فيه عند حلول آجالكم، ولو كنتم في حصون منيعة بعيدة عن ساحة المعارك والقتال. وإن يحصل لهم ما يسرُّهم من متاع هذه الحياة، ينسبوا حصوله إلى الله تعالى، وإن وقع عليهم ما يكرهونه ينسبوه إلى الرسول محمد صلى الله عليه وسلم جهالة وتشاؤمًا، وما علموا أن ذلك كله من عند الله وحده، بقضائه وقدره، فما بالهم لا يقاربون فَهْمَ أيِّ حديث تحدثهم به؟",
+   "sentences": [
+    "“Meel kastoo aad joogtaan geeridu way idin haleeli” [An-Nisaa 4:78, tarjumaadda macnaha ee Yacob] goob kasta oo aad ku sugan tihiin markuu ajalkiinnu yimaado, “xitaa haddaad ku jirtaan” [An-Nisaa 4:78, tarjumaadda macnaha ee Yacob] meelo adag oo la adkeeyey oo ka fog goobaha dagaalka iyo isku dhaca.",
+    "Hadday helaan wax ka farxiya oo ah raaxada noloshan, waxay helitaankiisa u nisbeeyaan Alle Sarreeyaha ah, haddiise ay ku dhacdo wax ay nacaan waxay u nisbeeyaan Rasuulka Muxammad ﷺ, jaahilnimo darteed iyo inay isaga u arkaan sabab xumo; mana ogaan in “wax walba waxay ka yimaadaan xagga Alle” [An-Nisaa 4:78, tarjumaadda macnaha ee Yacob] – taas oo dhammi waxay ka timid Alle oo keliya, qaddarkiisa iyo go’aankiisa –; ee maxaa ku dhacay oo aysan ugu dhowaanaynin fahamka hadal kasta oo aad kala hadasho?"
+   ],
+   "text": "“Meel kastoo aad joogtaan geeridu way idin haleeli” [An-Nisaa 4:78, tarjumaadda macnaha ee Yacob] goob kasta oo aad ku sugan tihiin markuu ajalkiinnu yimaado, “xitaa haddaad ku jirtaan” [An-Nisaa 4:78, tarjumaadda macnaha ee Yacob] meelo adag oo la adkeeyey oo ka fog goobaha dagaalka iyo isku dhaca. Hadday helaan wax ka farxiya oo ah raaxada noloshan, waxay helitaankiisa u nisbeeyaan Alle Sarreeyaha ah, haddiise ay ku dhacdo wax ay nacaan waxay u nisbeeyaan Rasuulka Muxammad ﷺ, jaahilnimo darteed iyo inay isaga u arkaan sabab xumo; mana ogaan in “wax walba waxay ka yimaadaan xagga Alle” [An-Nisaa 4:78, tarjumaadda macnaha ee Yacob] – taas oo dhammi waxay ka timid Alle oo keliya, qaddarkiisa iyo go’aankiisa –; ee maxaa ku dhacay oo aysan ugu dhowaanaynin fahamka hadal kasta oo aad kala hadasho?",
+   "backSentences": [
+    "\"Wherever you are, death will reach you\" [4:78, translation of the meanings by Yacob] in whatever place you are when your appointed term comes, \"even if you are inside\" [4:78, translation of the meanings by Yacob] strong fortified places far from the fields of battle and clashing.",
+    "If they get something that pleases them of the enjoyment of this life, they attribute getting it to Allah the Exalted, but if something they hate befalls them they attribute it to the Messenger Muhammad ﷺ, out of ignorance and seeing him as a cause of ill; and they did not know that \"every thing comes from the side of Allah\" [4:78, translation of the meanings by Yacob] – all of that is from Allah alone, by His decree and His determination –; so what has happened to them that they do not come near understanding any speech you tell them?"
+   ],
+   "backTranslation": "\"Wherever you are, death will reach you\" [4:78, translation of the meanings by Yacob] in whatever place you are when your appointed term comes, \"even if you are inside\" [4:78, translation of the meanings by Yacob] strong fortified places far from the fields of battle and clashing. If they get something that pleases them of the enjoyment of this life, they attribute getting it to Allah the Exalted, but if something they hate befalls them they attribute it to the Messenger Muhammad ﷺ, out of ignorance and seeing him as a cause of ill; and they did not know that \"every thing comes from the side of Allah\" [4:78, translation of the meanings by Yacob] – all of that is from Allah alone, by His decree and His determination –; so what has happened to them that they do not come near understanding any speech you tell them?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:78",
+     "sura": 4,
+     "aya": 78,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Meel kastoo aad joogtaan geeridu way idin haleeli",
+     "ar": "أَيْنَمَا تَكُونُوا يُدْرِككُّمُ الْمَوْتُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:78",
+     "sura": 4,
+     "aya": 78,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "xitaa haddaad ku jirtaan",
+     "ar": "وَلَوْ كُنتُمْ فِي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:78",
+     "sura": 4,
+     "aya": 78,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wax walba waxay ka yimaadaan xagga Alle",
+     "ar": "كُلٌّ مِّنْ عِندِ اللَّهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:79",
+   "ar": "ما أصابك -أيها الإنسان- مِن خير ونعمة فهو من الله تعالى وحده، فضلا وإحسانًا، وما أصابك من جهد وشدة فبسبب عملك السيئ، وما اقترفته يداك من الخطايا والسيئات. وبعثناك -أيها الرسول- لعموم الناس رسولا تبلغهم رسالة ربك، وكفى بالله شهيدًا على صدق رسالتك.",
+   "sentences": [
+    "Wixii ku gaadha – Aadmigow – oo khayr iyo nicmo ah waa xagga Alle Sarreeyaha ah oo keliya, deeq iyo samafal ahaan; “waxase kugu dhaca oo xumaan ah” [An-Nisaa 4:79, tarjumaadda macnaha ee Yacob] – dhib iyo culays – waa camalkaaga xun darti, iyo waxa gacmahaagu kasbadeen oo gafaf iyo xumaan ah.",
+    "Adiga – Rasuulow – waxaan kuugu diray dadka oo dhan Rasuul ahaan, si aad ugu gaarsiiso farriinta Rabbigaa; “oo Alle baa ku filan Marag ahaan” [An-Nisaa 4:79, tarjumaadda macnaha ee Yacob] – runta risaaladdaada –."
+   ],
+   "text": "Wixii ku gaadha – Aadmigow – oo khayr iyo nicmo ah waa xagga Alle Sarreeyaha ah oo keliya, deeq iyo samafal ahaan; “waxase kugu dhaca oo xumaan ah” [An-Nisaa 4:79, tarjumaadda macnaha ee Yacob] – dhib iyo culays – waa camalkaaga xun darti, iyo waxa gacmahaagu kasbadeen oo gafaf iyo xumaan ah. Adiga – Rasuulow – waxaan kuugu diray dadka oo dhan Rasuul ahaan, si aad ugu gaarsiiso farriinta Rabbigaa; “oo Alle baa ku filan Marag ahaan” [An-Nisaa 4:79, tarjumaadda macnaha ee Yacob] – runta risaaladdaada –.",
+   "backSentences": [
+    "Whatever reaches you – O human – of good and blessing is from Allah the Exalted alone, as bounty and kindness; \"but what befalls you of evil\" [4:79, translation of the meanings by Yacob] – of hardship and burden – is because of your bad deeds and what your hands earned of faults and evil.",
+    "You – O Messenger – We sent to all people as a Messenger, to convey to them the message of your Lord; \"and Allah is sufficient as a Witness\" [4:79, translation of the meanings by Yacob] – to the truth of your message –."
+   ],
+   "backTranslation": "Whatever reaches you – O human – of good and blessing is from Allah the Exalted alone, as bounty and kindness; \"but what befalls you of evil\" [4:79, translation of the meanings by Yacob] – of hardship and burden – is because of your bad deeds and what your hands earned of faults and evil. You – O Messenger – We sent to all people as a Messenger, to convey to them the message of your Lord; \"and Allah is sufficient as a Witness\" [4:79, translation of the meanings by Yacob] – to the truth of your message –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:79",
+     "sura": 4,
+     "aya": 79,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "waxase kugu dhaca oo xumaan ah",
+     "ar": "وَمَا أَصَابَكَ مِن سَيِّئَةٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:79",
+     "sura": 4,
+     "aya": 79,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "oo Alle baa ku filan Marag ahaan",
+     "ar": "وَكَفَىٰ بِاللَّهِ شَهِيدًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:80",
+   "ar": "من يستجب للرسول صلى الله عليه وسلم، ويعمل بهديه، فقد استجاب لله تعالى وامتثل أمره، ومن أعرض عن طاعة الله ورسوله فما بعثناك -أيها الرسول- على هؤلاء المعترضين رقيبًا تحفظ أعمالهم وتحاسبهم عليها، فحسابهم علينا.",
+   "sentences": [
+    "Qofkii ka jawaaba Rasuulka ﷺ, oo ku camal fala hanuunkiisa, wuxuu ka jawaabay Alle Sarreeyaha ah, amarkiisana wuu fuliyey; qofkii ka jeesta adeecidda Alle iyo Rasuulkiisa, kuuma aanaan dirin – Rasuulow – kuwan diidan ilaaliye ahaan oo camalladooda xafida oo kula xisaabtama; xisaabtoodu annaga ayay na saaran tahay."
+   ],
+   "text": "Qofkii ka jawaaba Rasuulka ﷺ, oo ku camal fala hanuunkiisa, wuxuu ka jawaabay Alle Sarreeyaha ah, amarkiisana wuu fuliyey; qofkii ka jeesta adeecidda Alle iyo Rasuulkiisa, kuuma aanaan dirin – Rasuulow – kuwan diidan ilaaliye ahaan oo camalladooda xafida oo kula xisaabtama; xisaabtoodu annaga ayay na saaran tahay.",
+   "backSentences": [
+    "Whoever responds to the Messenger ﷺ and acts by his guidance has responded to Allah the Exalted and carried out His command; and whoever turns away from obeying Allah and His Messenger, We did not send you – O Messenger – over these objectors as a watcher who keeps their deeds and holds them to account for them; their reckoning is upon Us."
+   ],
+   "backTranslation": "Whoever responds to the Messenger ﷺ and acts by his guidance has responded to Allah the Exalted and carried out His command; and whoever turns away from obeying Allah and His Messenger, We did not send you – O Messenger – over these objectors as a watcher who keeps their deeds and holds them to account for them; their reckoning is upon Us.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
