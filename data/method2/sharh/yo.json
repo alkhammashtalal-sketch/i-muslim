@@ -6144,6 +6144,324 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3142:benefits",
+   "hadith": "3142",
+   "field": "benefits",
+   "ar": [
+    "خضوع النبي صلى الله عليه وسلم لربِّه وتضرُّعه إليه، وإرشاد الأمة إلى سؤال ذلك.",
+    "أهمية الاستقامة والثبات على الدين، وأنَّ العبرة بالخاتمة.",
+    "العبد لا يستغني عن تثبيت الله له على الإسلام طرفة عين.",
+    "الحث على الإكثار من هذا الدعاء، تأسِّيًا بالنبي عليه الصلاة والسلام.",
+    "الثبات على الإسلام هو النعمة العظمى التي ينبغي على العبد أن يسعى إليها ويشكر مولاه عليها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3142",
+   "sentences": [
+    "Ìtẹríba Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, fún Olúwa rẹ̀ àti ìrẹ̀lẹ̀ rẹ̀ sí I, àti títọ́ ìjọ sọ́nà láti máa tọrọ ìyẹn.",
+    "Pàtàkì ìdúróṣinṣin àti ìfẹsẹ̀múlẹ̀ lórí ẹ̀sìn, àti pé òpin ni ohun tí a ń wò.",
+    "Ẹrú kò lè ṣe láìsí kí Ọlọhun fi ẹsẹ̀ rẹ̀ múlẹ̀ lórí Isilaamu fún ìṣẹ́jú àáyá kan.",
+    "Ìgbaniníyànjú láti máa ṣe adua yìí lọ́pọ̀lọpọ̀, ní títẹ̀lé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Ìfẹsẹ̀múlẹ̀ lórí Isilaamu ni ìdẹ̀ra tí ó tóbi jùlọ tí ó yẹ kí ẹrú máa làkàkà fún, kí ó sì máa dúpẹ́ lọ́wọ́ Olúwa rẹ̀ lórí rẹ̀."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Ìtẹríba Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, fún Olúwa rẹ̀ àti ìrẹ̀lẹ̀ rẹ̀ sí I, àti títọ́ ìjọ sọ́nà láti máa tọrọ ìyẹn.",
+    "Pàtàkì ìdúróṣinṣin àti ìfẹsẹ̀múlẹ̀ lórí ẹ̀sìn, àti pé òpin ni ohun tí a ń wò.",
+    "Ẹrú kò lè ṣe láìsí kí Ọlọhun fi ẹsẹ̀ rẹ̀ múlẹ̀ lórí Isilaamu fún ìṣẹ́jú àáyá kan.",
+    "Ìgbaniníyànjú láti máa ṣe adua yìí lọ́pọ̀lọpọ̀, ní títẹ̀lé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Ìfẹsẹ̀múlẹ̀ lórí Isilaamu ni ìdẹ̀ra tí ó tóbi jùlọ tí ó yẹ kí ẹrú máa làkàkà fún, kí ó sì máa dúpẹ́ lọ́wọ́ Olúwa rẹ̀ lórí rẹ̀."
+   ],
+   "backSentences": [
+    "The submission of the Prophet, peace and blessings of Allah be upon him, to his Lord and his humbling himself before Him, and guiding the ummah to ask for that.",
+    "The importance of uprightness and firmness on the religion, and that what counts is the end.",
+    "The servant cannot do without Allah's making him firm on Islam for the blink of an eye.",
+    "Urging to say this supplication much, following the example of the Prophet, peace and blessings of Allah be upon him.",
+    "Firmness on Islam is the greatest blessing, which the servant should strive for and thank his Master for."
+   ],
+   "backTranslation": "The submission of the Prophet, peace and blessings of Allah be upon him, to his Lord and his humbling himself before Him, and guiding the ummah to ask for that. The importance of uprightness and firmness on the religion, and that what counts is the end. The servant cannot do without Allah's making him firm on Islam for the blink of an eye. Urging to say this supplication much, following the example of the Prophet, peace and blessings of Allah be upon him. Firmness on Islam is the greatest blessing, which the servant should strive for and thank his Master for.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.islam",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3145:sharh",
+   "hadith": "3145",
+   "field": "sharh",
+   "ar": "دَخَلَ النبيُّ صلى الله عليه وسلم على زينب بنت جَحْش رضي الله عنها فَزِعًا خائفًا، وهو يقول: لا إله إلا الله، إيذانًا بتوقُّع أمرٍ مكروهٍ يَحْدُث، ولا نجاة منه إلا بالالتجاء إلى الله سبحانه، ثم قال صلى الله عليه وسلم: \nويل للعرب من شر قد اقترب وقوعُه، فُتِح اليوم من رَدم يأجوج ومأجوج، وهو السَّدُّ الذي بناه ذو القرنين، مثل هذه، وحَلَّق بإصبعه الإبهام والتي تليها، \nفقالت زينب رضي الله عنها: كيف يُسلِّط الله علينا الهلاك وفينا المؤمنون الصالحون؟ \nفقال لها النبي صلى الله عليه وسلم: إذا كَثُرَ الخَبَث مِن الفسوق والفجور والمعاصي، والزنا، والخمور، وغيرها، عَمَّ الهلاكُ الجميع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3145",
+   "sentences": [
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, wọlé tọ Zaynab ọmọbìnrin Jahsh, Ọlọhun yọnu si i, pẹ̀lú ìpáyà àti ìbẹ̀rù, ó ń sọ pé: «لا إله إلا الله», ní fífi ìfojúsọ́nà ọ̀rọ̀ tí a kórìíra tí yóò ṣẹlẹ̀ hàn, tí kò sí ìgbàlà kúrò nínú rẹ̀ àyàfi nípa sísá di Ọlọhun mimọ ni fun Un; lẹ́yìn náà ó, ki ikẹ ati ọla Ọlọhun maa ba a, sọ pé:",
+    "«ويل للعرب من شر قد اقترب» ìṣẹlẹ̀ rẹ̀, «فُتِح اليوم من رَدم يأجوج ومأجوج», òun ni odi tí Dhul-Qarnayn kọ́, «مثل هذه، وحَلَّق بإصبعه الإبهام والتي تليها»,",
+    "Zaynab, Ọlọhun yọnu si i, sì sọ pé: báwo ni Ọlọhun yóò ṣe mú ìparun bá wa «وفينا المؤمنون الصالحون»?",
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì sọ fún un pé: «إذا كَثُرَ الخَبَث» nínú ìwà ìbàjẹ́, ìwà pálapàla àti àwọn ẹ̀ṣẹ̀, zina, ọtí àti àwọn mìíràn, ìparun yóò kárí gbogbo wọn."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, wọlé tọ Zaynab ọmọbìnrin Jahsh, Ọlọhun yọnu si i, pẹ̀lú ìpáyà àti ìbẹ̀rù, ó ń sọ pé: «لا إله إلا الله», ní fífi ìfojúsọ́nà ọ̀rọ̀ tí a kórìíra tí yóò ṣẹlẹ̀ hàn, tí kò sí ìgbàlà kúrò nínú rẹ̀ àyàfi nípa sísá di Ọlọhun mimọ ni fun Un; lẹ́yìn náà ó, ki ikẹ ati ọla Ọlọhun maa ba a, sọ pé:\n\n«ويل للعرب من شر قد اقترب» ìṣẹlẹ̀ rẹ̀, «فُتِح اليوم من رَدم يأجوج ومأجوج», òun ni odi tí Dhul-Qarnayn kọ́, «مثل هذه، وحَلَّق بإصبعه الإبهام والتي تليها»,\n\nZaynab, Ọlọhun yọnu si i, sì sọ pé: báwo ni Ọlọhun yóò ṣe mú ìparun bá wa «وفينا المؤمنون الصالحون»?\n\nAnabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì sọ fún un pé: «إذا كَثُرَ الخَبَث» nínú ìwà ìbàjẹ́, ìwà pálapàla àti àwọn ẹ̀ṣẹ̀, zina, ọtí àti àwọn mìíràn, ìparun yóò kárí gbogbo wọn.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, entered upon Zaynab bint Jahsh, may Allah be pleased with her, alarmed and afraid, saying: «لا إله إلا الله», announcing the expectation of a hateful matter that would happen, from which there is no escape except by taking refuge with Allah, Glorified is He; then he, peace and blessings of Allah be upon him, said:",
+    "«ويل للعرب من شر قد اقترب» its occurrence, «فُتِح اليوم من رَدم يأجوج ومأجوج», which is the barrier that Dhul-Qarnayn built, «مثل هذه، وحَلَّق بإصبعه الإبهام والتي تليها»,",
+    "So Zaynab, may Allah be pleased with her, said: how will Allah set destruction upon us «وفينا المؤمنون الصالحون»?",
+    "So the Prophet, peace and blessings of Allah be upon him, said to her: «إذا كَثُرَ الخَبَث» of wickedness, immorality and sins, fornication, wine and other things, destruction will encompass everyone."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, entered upon Zaynab bint Jahsh, may Allah be pleased with her, alarmed and afraid, saying: «لا إله إلا الله», announcing the expectation of a hateful matter that would happen, from which there is no escape except by taking refuge with Allah, Glorified is He; then he, peace and blessings of Allah be upon him, said: «ويل للعرب من شر قد اقترب» its occurrence, «فُتِح اليوم من رَدم يأجوج ومأجوج», which is the barrier that Dhul-Qarnayn built, «مثل هذه، وحَلَّق بإصبعه الإبهام والتي تليها», So Zaynab, may Allah be pleased with her, said: how will Allah set destruction upon us «وفينا المؤمنون الصالحون»? So the Prophet, peace and blessings of Allah be upon him, said to her: «إذا كَثُرَ الخَبَث» of wickedness, immorality and sins, fornication, wine and other things, destruction will encompass everyone.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "لا إله إلا الله",
+    "ويل للعرب من شر قد اقترب",
+    "فُتِح اليوم من رَدم يأجوج ومأجوج",
+    "مثل هذه، وحَلَّق بإصبعه الإبهام والتي تليها",
+    "وفينا المؤمنون الصالحون",
+    "إذا كَثُرَ الخَبَث"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا إله إلا الله",
+     "why": "speech"
+    },
+    {
+     "ar": "وفينا المؤمنون الصالحون",
+     "why": "speech"
+    },
+    {
+     "ar": "إذا كَثُرَ الخَبَث",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3145:benefits",
+   "hadith": "3145",
+   "field": "benefits",
+   "ar": [
+    "الفَزَع لا يشغل قلبَ المؤمن عن ذكر الله عند الخوف؛ لأنه بذكر الله تطمئن القلوب.",
+    "الحث على إنكار المعاصي ومنع وقوعها.",
+    "يحصل الهلاك العامُّ بسبب كثرة المعاصي وانتشارها وعدم إنكارها وإن كثر الصالحون.",
+    "المصائب تعمُّ الناس جميعًا صالحين وفاسدين، ولكنهم يُبعَثون على نيّاتهم.",
+    "خصَّ العربَ في قوله: \"وَيْلٌ لِلْعَرَبِ مِنْ شَرٍّ قَدِ اقْتَرَبَ\"؛ لأنهم مُعظم مَن أَسْلَم حين قال ذلك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3145",
+   "sentences": [
+    "Ìpáyà kì í gba ọkàn olugbagbọ lọ́wọ́ ìrántí Ọlọhun nígbà ìbẹ̀rù;",
+    "nítorí pé (bi-dhikri llāhi taṭma'innul-qulūb) [13:28].",
+    "Ìgbaniníyànjú láti kọ àwọn ẹ̀ṣẹ̀ àti láti dènà ṣíṣẹlẹ̀ wọn.",
+    "Ìparun gbogbogbò máa ń ṣẹlẹ̀ nítorí ọ̀pọ̀ ẹ̀ṣẹ̀, títàn wọn kálẹ̀ àti àìkọ̀ wọ́n, bí àwọn ẹni rere tilẹ̀ pọ̀.",
+    "Àwọn àjálù máa ń kárí gbogbo ènìyàn, ẹni rere àti oníbàjẹ́, ṣùgbọ́n a ó gbé wọn dìde ní ìbámu pẹ̀lú èrò ọkàn wọn.",
+    "Ó ya àwọn Lárúbáwá sọ́tọ̀ nínú ọ̀rọ̀ rẹ̀: «وَيْلٌ لِلْعَرَبِ مِنْ شَرٍّ قَدِ اقْتَرَبَ»;",
+    "nítorí pé àwọn ni ọ̀pọ̀ jùlọ nínú àwọn tí wọ́n ti gba Isilaamu nígbà tí ó sọ ìyẹn."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Ìpáyà kì í gba ọkàn olugbagbọ lọ́wọ́ ìrántí Ọlọhun nígbà ìbẹ̀rù; nítorí pé (bi-dhikri llāhi taṭma'innul-qulūb) [13:28].",
+    "Ìgbaniníyànjú láti kọ àwọn ẹ̀ṣẹ̀ àti láti dènà ṣíṣẹlẹ̀ wọn.",
+    "Ìparun gbogbogbò máa ń ṣẹlẹ̀ nítorí ọ̀pọ̀ ẹ̀ṣẹ̀, títàn wọn kálẹ̀ àti àìkọ̀ wọ́n, bí àwọn ẹni rere tilẹ̀ pọ̀.",
+    "Àwọn àjálù máa ń kárí gbogbo ènìyàn, ẹni rere àti oníbàjẹ́, ṣùgbọ́n a ó gbé wọn dìde ní ìbámu pẹ̀lú èrò ọkàn wọn.",
+    "Ó ya àwọn Lárúbáwá sọ́tọ̀ nínú ọ̀rọ̀ rẹ̀: «وَيْلٌ لِلْعَرَبِ مِنْ شَرٍّ قَدِ اقْتَرَبَ»; nítorí pé àwọn ni ọ̀pọ̀ jùlọ nínú àwọn tí wọ́n ti gba Isilaamu nígbà tí ó sọ ìyẹn."
+   ],
+   "backSentences": [
+    "Alarm does not distract the heart of the believer from the remembrance of Allah at the time of fear;",
+    "because (bi-dhikri llāhi taṭma'innul-qulūb) [13:28].",
+    "Urging to reject sins and prevent them from happening.",
+    "General destruction happens because of many sins, their spreading and their not being rejected, even if the righteous are many.",
+    "Calamities encompass all people, righteous and corrupt, but they will be resurrected according to their intentions.",
+    "He singled out the Arabs in his saying: «وَيْلٌ لِلْعَرَبِ مِنْ شَرٍّ قَدِ اقْتَرَبَ»;",
+    "because they were most of those who had become Muslim when he said that."
+   ],
+   "backTranslation": "Alarm does not distract the heart of the believer from the remembrance of Allah at the time of fear; because (bi-dhikri llāhi taṭma'innul-qulūb) [13:28]. Urging to reject sins and prevent them from happening. General destruction happens because of many sins, their spreading and their not being rejected, even if the righteous are many. Calamities encompass all people, righteous and corrupt, but they will be resurrected according to their intentions. He singled out the Arabs in his saying: «وَيْلٌ لِلْعَرَبِ مِنْ شَرٍّ قَدِ اقْتَرَبَ»; because they were most of those who had become Muslim when he said that.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin"
+   ],
+   "keptArabic": [
+    "وَيْلٌ لِلْعَرَبِ مِنْ شَرٍّ قَدِ اقْتَرَبَ"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3155:sharh",
+   "hadith": "3155",
+   "field": "sharh",
+   "ar": "يُحدِثُنا الصحابي الجليل عبد الله بن عباس رضي الله عنهما عما حصل لأمير المؤمنين عمر بن الخطاب رضي الله عنه ، حيث قدم عليه عيينة بن حصن رضي الله عنه ، وكان من كبار قومه، فبدأ كلامه الفض بالتهجُّم والاستنكار، ثم عقَّبه بالمُعاتبة قائلاً: إِنَّك لا تُعطِينا الجزل، ولا تحكم فينا بالعدل، فغضب عمر رضي الله عنه غضبا حتى كاد يضربه، ولكن قام بعض القُرَّاء ومنهم ابن أخي عيينة وهو الحر بن قيس مخاطبا الخليفة الراشد رضي الله عنه : يا أمير المؤمنين، إن الله تعالى قال لنبيه صلى الله عليه وسلم : \"خذ العفو وأمر بالعرف وأعرض عن الجاهلين\" ، وإن هذا من الجاهلين، فوقف عمر عندها وكتم غضبه، ولم يتجاوزها؛ لأنه كان وقَّافا عند كتاب الله -رضي الله عنه وأرضاه-، فوقف وما ضرب الرجل؛ لأجل الآية التي تُلِيت على مسامعه.\nفهذا هو أدب الصحابة رضي الله عنهم عند كتاب الله؛ لا يتجاوزونه، إذا قيل لهم هذا قول الله وَقَفُوا، مهما كان الأمر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3155",
+   "sentences": [
+    "Alábàárìn ńlá náà Abdullah ọmọ Abbas, Ọlọhun yọnu si àwọn méjèèjì, sọ fún wa nípa ohun tí ó ṣẹlẹ̀ sí Olórí àwọn olugbagbọ Umar ọmọ al-Khattab, Ọlọhun yọnu si i, nígbà tí Uyaynah ọmọ Hisn, Ọlọhun yọnu si i, tí ó jẹ́ ọ̀kan nínú àwọn àgbààgbà ìjọ rẹ̀, wá bá a, tí ó sì bẹ̀rẹ̀ ọ̀rọ̀ líle rẹ̀ pẹ̀lú ìkọlù àti àtakò, lẹ́yìn náà ó tẹ̀lé e pẹ̀lú ìbáwí, ó ń sọ pé: ìwọ kì í «تُعطِينا الجزل، ولا تحكم فينا بالعدل، فغضب عمر», Ọlọhun yọnu si i, ìbínú títí ó fi fẹ́rẹ̀ẹ́ lù ú; ṣùgbọ́n díẹ̀ nínú àwọn olùkéwú dìde, lára wọn ni ọmọ arákùnrin Uyaynah, al-Hurr ọmọ Qays, ó ń bá khalifa olùtọ́sọ́nà náà sọ̀rọ̀, Ọlọhun yọnu si i: «يا أمير المؤمنين، إن الله تعالى قال لنبيه», ki ikẹ ati ọla Ọlọhun maa ba a: «خذ العفو وأمر بالعرف وأعرض عن الجاهلين», «وإن هذا من الجاهلين»; Umar sì dúró níbẹ̀, ó pa ìbínú rẹ̀ mọ́ra, kò sì kọjá rẹ̀;",
+    "nítorí pé «كان وقَّافا عند كتاب الله», Ọlọhun yọnu si i, kí Ó sì mú un yọ́nú; ó sì dúró, kò sì lu ọkùnrin náà;",
+    "nítorí āyah tí a ké sí etígbọ̀ọ́ rẹ̀.",
+    "Èyí ni ìwà ọmọlúàbí àwọn Saabe, Ọlọhun yọnu si wọn, níwájú Tírà Ọlọhun;",
+    "wọn kì í kọjá rẹ̀; bí a bá sọ fún wọn pé: èyí ni ọ̀rọ̀ Ọlọhun, wọn yóò dúró, bí ọ̀rọ̀ náà ti wù kí ó rí."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Alábàárìn ńlá náà Abdullah ọmọ Abbas, Ọlọhun yọnu si àwọn méjèèjì, sọ fún wa nípa ohun tí ó ṣẹlẹ̀ sí Olórí àwọn olugbagbọ Umar ọmọ al-Khattab, Ọlọhun yọnu si i, nígbà tí Uyaynah ọmọ Hisn, Ọlọhun yọnu si i, tí ó jẹ́ ọ̀kan nínú àwọn àgbààgbà ìjọ rẹ̀, wá bá a, tí ó sì bẹ̀rẹ̀ ọ̀rọ̀ líle rẹ̀ pẹ̀lú ìkọlù àti àtakò, lẹ́yìn náà ó tẹ̀lé e pẹ̀lú ìbáwí, ó ń sọ pé: ìwọ kì í «تُعطِينا الجزل، ولا تحكم فينا بالعدل، فغضب عمر», Ọlọhun yọnu si i, ìbínú títí ó fi fẹ́rẹ̀ẹ́ lù ú; ṣùgbọ́n díẹ̀ nínú àwọn olùkéwú dìde, lára wọn ni ọmọ arákùnrin Uyaynah, al-Hurr ọmọ Qays, ó ń bá khalifa olùtọ́sọ́nà náà sọ̀rọ̀, Ọlọhun yọnu si i: «يا أمير المؤمنين، إن الله تعالى قال لنبيه», ki ikẹ ati ọla Ọlọhun maa ba a: «خذ العفو وأمر بالعرف وأعرض عن الجاهلين», «وإن هذا من الجاهلين»; Umar sì dúró níbẹ̀, ó pa ìbínú rẹ̀ mọ́ra, kò sì kọjá rẹ̀; nítorí pé «كان وقَّافا عند كتاب الله», Ọlọhun yọnu si i, kí Ó sì mú un yọ́nú; ó sì dúró, kò sì lu ọkùnrin náà; nítorí āyah tí a ké sí etígbọ̀ọ́ rẹ̀.\n\nÈyí ni ìwà ọmọlúàbí àwọn Saabe, Ọlọhun yọnu si wọn, níwájú Tírà Ọlọhun; wọn kì í kọjá rẹ̀; bí a bá sọ fún wọn pé: èyí ni ọ̀rọ̀ Ọlọhun, wọn yóò dúró, bí ọ̀rọ̀ náà ti wù kí ó rí.",
+   "backSentences": [
+    "The great Companion Abdullah ibn Abbas, may Allah be pleased with them both, tells us of what happened to the Commander of the Believers Umar ibn al-Khattab, may Allah be pleased with him, when Uyaynah ibn Hisn, may Allah be pleased with him, who was among the leaders of his people, came to him and began his rude speech with attack and disapproval, then followed it with reproach, saying: you never «تُعطِينا الجزل، ولا تحكم فينا بالعدل، فغضب عمر», may Allah be pleased with him, in anger until he almost struck him; but some of the reciters stood up, among them Uyaynah's nephew al-Hurr ibn Qays, addressing the rightly guided caliph, may Allah be pleased with him: «يا أمير المؤمنين، إن الله تعالى قال لنبيه», peace and blessings of Allah be upon him: «خذ العفو وأمر بالعرف وأعرض عن الجاهلين», «وإن هذا من الجاهلين»; so Umar stopped at it, held back his anger and did not go beyond it;",
+    "because «كان وقَّافا عند كتاب الله», may Allah be pleased with him and please him; so he stopped and did not strike the man;",
+    "because of the ayah that was recited in his hearing.",
+    "This is the manner of the Companions, may Allah be pleased with them, at the Book of Allah;",
+    "they do not go beyond it; if it is said to them: this is the word of Allah, they stop, whatever the matter."
+   ],
+   "backTranslation": "The great Companion Abdullah ibn Abbas, may Allah be pleased with them both, tells us of what happened to the Commander of the Believers Umar ibn al-Khattab, may Allah be pleased with him, when Uyaynah ibn Hisn, may Allah be pleased with him, who was among the leaders of his people, came to him and began his rude speech with attack and disapproval, then followed it with reproach, saying: you never «تُعطِينا الجزل، ولا تحكم فينا بالعدل، فغضب عمر», may Allah be pleased with him, in anger until he almost struck him; but some of the reciters stood up, among them Uyaynah's nephew al-Hurr ibn Qays, addressing the rightly guided caliph, may Allah be pleased with him: «يا أمير المؤمنين، إن الله تعالى قال لنبيه», peace and blessings of Allah be upon him: «خذ العفو وأمر بالعرف وأعرض عن الجاهلين», «وإن هذا من الجاهلين»; so Umar stopped at it, held back his anger and did not go beyond it; because «كان وقَّافا عند كتاب الله», may Allah be pleased with him and please him; so he stopped and did not strike the man; because of the ayah that was recited in his hearing. This is the manner of the Companions, may Allah be pleased with them, at the Book of Allah; they do not go beyond it; if it is said to them: this is the word of Allah, they stop, whatever the matter.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.ra",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "تُعطِينا الجزل، ولا تحكم فينا بالعدل، فغضب عمر",
+    "يا أمير المؤمنين، إن الله تعالى قال لنبيه",
+    "خذ العفو وأمر بالعرف وأعرض عن الجاهلين",
+    "وإن هذا من الجاهلين",
+    "كان وقَّافا عند كتاب الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "وإن هذا من الجاهلين",
+     "why": "speech"
+    },
+    {
+     "ar": "كان وقَّافا عند كتاب الله",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3155:benefits",
+   "hadith": "3155",
+   "field": "benefits",
+   "ar": [
+    "منزلة قُرَّاء القرآن، وهم العلماء العاملون بأحكامه، لا المتكسبون بتلاوته في المآتم والأفراح.",
+    "أنه ينبغي لولي الأمر مجالسة القراء والفقهاء ليذكروه إذا نسي، ويعينوه إذا ذكر.",
+    "رأي أهل العلم لا يكون بهوى ولا لمصلحة، بل يكون نصرة لله ورسوله -صلى الله عليه وسلم-، فالحق أحب إليهم من أنفسهم وآبائهم وأبنائهم وعشيرتهم.",
+    "تحبب الحاكم لأهل العلم وأهل مشورته بأن يستجيب لطلباتهم ما لم يكن فيه معصية.",
+    "منقبة عمر بن الخطاب -رضي الله عنه- بأنه كان وقَّافا عند حدود الله ممتثلا لأوامره، لا يتجاوزها ولا يتعدَّاها.",
+    "استحباب صبر الإمام على الرعية، والحرص على مصالحها؛ فقد ظهر صبر أمير المؤمنين عمر بن الخطاب -رضي الله عنه- في مواطن من هذا الحديث.",
+    "حكمة العالم في تذكير إمامه.",
+    "فضل الحلم والصفح عن الجهال."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3155",
+   "sentences": [
+    "Ipò àwọn olùkéwú Kuraani, àwọn ni onímọ̀ tí ń ṣiṣẹ́ pẹ̀lú àwọn ìdájọ́ rẹ̀, kì í ṣe àwọn tí ń fi kíkà rẹ̀ wá owó níbi òkú àti ìgbéyàwó.",
+    "Ó yẹ kí aláṣẹ máa bá àwọn olùkéwú àti àwọn onímọ̀ fiqh jókòó, kí wọ́n lè rán an létí bí ó bá gbàgbé, kí wọ́n sì ràn án lọ́wọ́ bí ó bá rántí.",
+    "Èrò àwọn onímọ̀ kì í wá láti inú ìfẹ́-inú tàbí fún àǹfààní, ṣùgbọ́n ó jẹ́ fún ìrànlọ́wọ́ Ọlọhun àti Òjíṣẹ́ Rẹ̀, ki ikẹ ati ọla Ọlọhun maa ba a; òtítọ́ wù wọ́n ju ara wọn, àwọn bàbá wọn, àwọn ọmọ wọn àti ẹbí wọn lọ.",
+    "Kí aláṣẹ máa mú ara rẹ̀ wù àwọn onímọ̀ àti àwọn tí ó ń bá ṣe ìmọ̀ràn nípa dídáhùn sí ìbéèrè wọn níwọ̀n ìgbà tí kò sí ẹ̀ṣẹ̀ nínú rẹ̀.",
+    "Ọlá Umar ọmọ al-Khattab, Ọlọhun yọnu si i, pé «كان وقَّافا عند حدود الله», ó ń tẹ̀lé àwọn àṣẹ Rẹ̀, kò kọjá wọn, kò sì tayọ wọn.",
+    "Jíjẹ́ ohun tí a fẹ́ràn kí aláṣẹ ní sùúrù pẹ̀lú àwọn ará ìlú, kí ó sì máa ṣọ́ àǹfààní wọn;",
+    "nítorí pé sùúrù Olórí àwọn olugbagbọ Umar ọmọ al-Khattab, Ọlọhun yọnu si i, hàn ní àwọn ibì kan nínú hadith yìí.",
+    "Ọgbọ́n onímọ̀ nínú rírán aláṣẹ rẹ̀ létí.",
+    "Ọlá ìfaradà àti ṣíṣe àforíjìn fún àwọn aláìmọ̀kan."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "text": [
+    "Ipò àwọn olùkéwú Kuraani, àwọn ni onímọ̀ tí ń ṣiṣẹ́ pẹ̀lú àwọn ìdájọ́ rẹ̀, kì í ṣe àwọn tí ń fi kíkà rẹ̀ wá owó níbi òkú àti ìgbéyàwó.",
+    "Ó yẹ kí aláṣẹ máa bá àwọn olùkéwú àti àwọn onímọ̀ fiqh jókòó, kí wọ́n lè rán an létí bí ó bá gbàgbé, kí wọ́n sì ràn án lọ́wọ́ bí ó bá rántí.",
+    "Èrò àwọn onímọ̀ kì í wá láti inú ìfẹ́-inú tàbí fún àǹfààní, ṣùgbọ́n ó jẹ́ fún ìrànlọ́wọ́ Ọlọhun àti Òjíṣẹ́ Rẹ̀, ki ikẹ ati ọla Ọlọhun maa ba a; òtítọ́ wù wọ́n ju ara wọn, àwọn bàbá wọn, àwọn ọmọ wọn àti ẹbí wọn lọ.",
+    "Kí aláṣẹ máa mú ara rẹ̀ wù àwọn onímọ̀ àti àwọn tí ó ń bá ṣe ìmọ̀ràn nípa dídáhùn sí ìbéèrè wọn níwọ̀n ìgbà tí kò sí ẹ̀ṣẹ̀ nínú rẹ̀.",
+    "Ọlá Umar ọmọ al-Khattab, Ọlọhun yọnu si i, pé «كان وقَّافا عند حدود الله», ó ń tẹ̀lé àwọn àṣẹ Rẹ̀, kò kọjá wọn, kò sì tayọ wọn.",
+    "Jíjẹ́ ohun tí a fẹ́ràn kí aláṣẹ ní sùúrù pẹ̀lú àwọn ará ìlú, kí ó sì máa ṣọ́ àǹfààní wọn; nítorí pé sùúrù Olórí àwọn olugbagbọ Umar ọmọ al-Khattab, Ọlọhun yọnu si i, hàn ní àwọn ibì kan nínú hadith yìí.",
+    "Ọgbọ́n onímọ̀ nínú rírán aláṣẹ rẹ̀ létí.",
+    "Ọlá ìfaradà àti ṣíṣe àforíjìn fún àwọn aláìmọ̀kan."
+   ],
+   "backSentences": [
+    "The standing of the reciters of the Quran, who are the scholars who act by its rulings, not those who earn by reciting it at funerals and weddings.",
+    "The one in authority should sit with the reciters and the jurists so that they remind him if he forgets and help him if he remembers.",
+    "The opinion of the people of knowledge is not from desire or for an interest; rather it is in support of Allah and His Messenger, peace and blessings of Allah be upon him; the truth is dearer to them than themselves, their fathers, their sons and their kin.",
+    "The ruler's endearing himself to the people of knowledge and those he consults by responding to their requests as long as there is no sin in it.",
+    "A virtue of Umar ibn al-Khattab, may Allah be pleased with him: that «كان وقَّافا عند حدود الله», carrying out His commands, not going beyond them nor transgressing them.",
+    "The recommendation of the ruler's patience with the subjects, and care for their interests;",
+    "for the patience of the Commander of the Believers Umar ibn al-Khattab, may Allah be pleased with him, appeared in places of this hadith.",
+    "The wisdom of the scholar in reminding his ruler.",
+    "The merit of forbearance and of pardoning the ignorant."
+   ],
+   "backTranslation": "The standing of the reciters of the Quran, who are the scholars who act by its rulings, not those who earn by reciting it at funerals and weddings. The one in authority should sit with the reciters and the jurists so that they remind him if he forgets and help him if he remembers. The opinion of the people of knowledge is not from desire or for an interest; rather it is in support of Allah and His Messenger, peace and blessings of Allah be upon him; the truth is dearer to them than themselves, their fathers, their sons and their kin. The ruler's endearing himself to the people of knowledge and those he consults by responding to their requests as long as there is no sin in it. A virtue of Umar ibn al-Khattab, may Allah be pleased with him: that «كان وقَّافا عند حدود الله», carrying out His commands, not going beyond them nor transgressing them. The recommendation of the ruler's patience with the subjects, and care for their interests; for the patience of the Commander of the Believers Umar ibn al-Khattab, may Allah be pleased with him, appeared in places of this hadith. The wisdom of the scholar in reminding his ruler. The merit of forbearance and of pardoning the ignorant.",
+   "glossaryTerms": [
+    "s.mumin",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "كان وقَّافا عند حدود الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "كان وقَّافا عند حدود الله",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -6630,6 +6948,10 @@
   {
    "id": "3139:sharh",
    "reason": "Sentence 13 brings the Prophet's own words in another narration («إنَّ جبريل أخبرني أنه ليس امرأة من نساء المسلمين أعظم ذرية منك فلا تكوني أدنى امرأة منهن صبرًا»), a hadith with no number in our data: translating it would translate a hadith; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3142:sharh",
+   "reason": "Sentence 4 brings, unquoted, «فهو أَشَدُّ انقِلابًا مِن القِدْرِ إِذا اجتمعَتْ غَلْيًا», the Prophet's words in another hadith (on the heart) that stands in no HadeethEnc text in our data: translating it would translate a hadith; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
