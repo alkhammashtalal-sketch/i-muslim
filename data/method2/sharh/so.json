@@ -4377,6 +4377,392 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3102:sharh",
+   "hadith": "3102",
+   "field": "sharh",
+   "ar": "لما ذهب ضوء الشمس أو شيء منه في عهد النبي صلى الله عليه وسلم قام فزعًا، لأن معرفته الكاملة بربه تعالى أوجبت له أن يصير كثير الخوف وشديد المراقبة؛ لضلال أكثر أهل الأرض وطغيانهم أو أن ساعة النفخ في الصور حضرت فدخل المسجد، فصلى بالناس صلاة الكسوف، فأطال إطالة لم تعهد من قبلُ إظهارا للتوبة والإنابة، فلما فرغ المصطفى من مناشدته ربه ومناجاته، توجه إلى الناس يعظهم، ويبين لهم أن هذه الآيات يرسلها الله عبرة لعباده، وتذكيرا وتخويفا، ليبادروا إلى الدعاء والاستغفار والذكر والصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3102",
+   "sentences": [
+    "Markii iftiinka qorraxda ama qayb ka mid ahi tagay waqtigii Nabiga nabadgelyo iyo naxariis Allaha siiyee, wuxuu istaagay isagoo baqdin qaba, maxaa yeelay aqoontiisa dhammaystiran ee uu u leeyahay Rabbigiis ee sarreeya waxay ku waajibisay inuu noqdo mid cabsi badan oo aad u feejigan;",
+    "baadida iyo xadgudubka dadka dhulka intooda badan darteed, ama in saacaddii afuufidda suurka ay timid; markaasuu masjidka galay oo dadka ku tujiyay salaadda qorrax-madoobaadka, wuxuuna u dheereeyay dheereyn aan hore loo aqoon, isagoo muujinaya towbada iyo u noqoshada Ilaahay; markii uu Kan la doortay dhammeeyay baryadii iyo la-hadalkii qarsoodiga ahaa ee Rabbigiis, wuxuu u jeestay dadka isagoo wacdinaya, wuxuuna u caddeeyay in calaamadahan uu Ilaahay u soo diro cibro addoomihiisa, xusuusin iyo cabsigelin, si ay ugu degdegaan ducada, dambi-dhaaf weydiisiga, dikriga iyo salaadda."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Markii iftiinka qorraxda ama qayb ka mid ahi tagay waqtigii Nabiga nabadgelyo iyo naxariis Allaha siiyee, wuxuu istaagay isagoo baqdin qaba, maxaa yeelay aqoontiisa dhammaystiran ee uu u leeyahay Rabbigiis ee sarreeya waxay ku waajibisay inuu noqdo mid cabsi badan oo aad u feejigan; baadida iyo xadgudubka dadka dhulka intooda badan darteed, ama in saacaddii afuufidda suurka ay timid; markaasuu masjidka galay oo dadka ku tujiyay salaadda qorrax-madoobaadka, wuxuuna u dheereeyay dheereyn aan hore loo aqoon, isagoo muujinaya towbada iyo u noqoshada Ilaahay; markii uu Kan la doortay dhammeeyay baryadii iyo la-hadalkii qarsoodiga ahaa ee Rabbigiis, wuxuu u jeestay dadka isagoo wacdinaya, wuxuuna u caddeeyay in calaamadahan uu Ilaahay u soo diro cibro addoomihiisa, xusuusin iyo cabsigelin, si ay ugu degdegaan ducada, dambi-dhaaf weydiisiga, dikriga iyo salaadda.",
+   "backSentences": [
+    "When the light of the sun, or some of it, went in the time of the Prophet, peace and blessings of Allah be upon him, he stood up alarmed, because his complete knowledge of his Lord, the Exalted, made him greatly fearful and intensely watchful;",
+    "because of the misguidance of most of the people of the earth and their transgression, or lest the hour of the blowing of the Trumpet had come; so he entered the mosque and led the people in the eclipse prayer, and lengthened it as had never been known before, showing repentance and turning back to Allah; and when the Chosen One finished imploring his Lord and speaking privately to Him, he turned to the people to exhort them, and explained to them that these signs Allah sends as a lesson for His servants, a reminder and a warning, so that they hasten to supplication, seeking forgiveness, remembrance and prayer."
+   ],
+   "backTranslation": "When the light of the sun, or some of it, went in the time of the Prophet, peace and blessings of Allah be upon him, he stood up alarmed, because his complete knowledge of his Lord, the Exalted, made him greatly fearful and intensely watchful; because of the misguidance of most of the people of the earth and their transgression, or lest the hour of the blowing of the Trumpet had come; so he entered the mosque and led the people in the eclipse prayer, and lengthened it as had never been known before, showing repentance and turning back to Allah; and when the Chosen One finished imploring his Lord and speaking privately to Him, he turned to the people to exhort them, and explained to them that these signs Allah sends as a lesson for His servants, a reminder and a warning, so that they hasten to supplication, seeking forgiveness, remembrance and prayer.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.dua",
+    "s.masjid",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3102:benefits",
+   "hadith": "3102",
+   "field": "benefits",
+   "ar": [
+    "شدة خوف النبي -صلى الله عليه وسلم- من الله تعالى لكمال علمه بالله وبعظمته.",
+    "مشروعية صلاة الكسوف في المسجد والإطالة فيها.",
+    "جواز الإخبار بما يوجب الظن من شاهد الحال؛ لأن النبي -صلى الله عليه وسلم- لم يبين سبب خوفه.",
+    "دوام المراقبة لفعل الله تعالى.",
+    "مشروعية الخطبة بعدها وبيان الحكمة من الكسوف.",
+    "أن الحكمة من الآيات تخويف الناس لا موت أحد أو حياته.",
+    "مشروعية الفزع إلى ذكر الله تعالى ودعائه واستغفاره عند رؤية الكسوف وآيات التخويف.",
+    "الذنوب سبب للعقوبات."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3102",
+   "sentences": [
+    "Cabsida weyn ee Nabigu nabadgelyo iyo naxariis Allaha siiyee uu ka qabay Ilaahay ee sarreeya, dhammaystirnaanta aqoontiisa uu u leeyahay Ilaahay iyo weynaantiisa darteed.",
+    "Sharciyadda salaadda qorrax-madoobaadka ee masjidka iyo dheereynteeda.",
+    "Bannaanaanta in laga warramo waxa ay xaaladda muuqataa ka dhigayso male;",
+    "maxaa yeelay Nabigu nabadgelyo iyo naxariis Allaha siiyee ma sheegin sababta cabsidiisa.",
+    "Joogtaynta ilaalinta falka Ilaahay ee sarreeya.",
+    "Sharciyadda khudbadda kaddib, iyo caddaynta xikmadda qorrax-madoobaadka.",
+    "In xikmadda calaamaduhu tahay cabsigelinta dadka, ee aanay ahayn geerida qof ama noloshiisa.",
+    "Sharciyadda «الفزع إلى ذكر الله» ee sarreeya, iyo baryadiisa iyo dambi-dhaaf weydiisigiisa, marka la arko qorrax-madoobaadka iyo calaamadaha cabsigelinta.",
+    "Dembiyadu waa sababta ciqaabaha."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Cabsida weyn ee Nabigu nabadgelyo iyo naxariis Allaha siiyee uu ka qabay Ilaahay ee sarreeya, dhammaystirnaanta aqoontiisa uu u leeyahay Ilaahay iyo weynaantiisa darteed.",
+    "Sharciyadda salaadda qorrax-madoobaadka ee masjidka iyo dheereynteeda.",
+    "Bannaanaanta in laga warramo waxa ay xaaladda muuqataa ka dhigayso male; maxaa yeelay Nabigu nabadgelyo iyo naxariis Allaha siiyee ma sheegin sababta cabsidiisa.",
+    "Joogtaynta ilaalinta falka Ilaahay ee sarreeya.",
+    "Sharciyadda khudbadda kaddib, iyo caddaynta xikmadda qorrax-madoobaadka.",
+    "In xikmadda calaamaduhu tahay cabsigelinta dadka, ee aanay ahayn geerida qof ama noloshiisa.",
+    "Sharciyadda «الفزع إلى ذكر الله» ee sarreeya, iyo baryadiisa iyo dambi-dhaaf weydiisigiisa, marka la arko qorrax-madoobaadka iyo calaamadaha cabsigelinta.",
+    "Dembiyadu waa sababta ciqaabaha."
+   ],
+   "backSentences": [
+    "The intensity of the Prophet's fear, peace and blessings of Allah be upon him, of Allah the Exalted, because of the perfection of his knowledge of Allah and His greatness.",
+    "The legitimacy of the eclipse prayer in the mosque and of lengthening it.",
+    "The permissibility of telling what the circumstances one sees lead one to suppose;",
+    "because the Prophet, peace and blessings of Allah be upon him, did not state the cause of his fear.",
+    "Constant watchfulness over the acts of Allah the Exalted.",
+    "The legitimacy of the sermon after it, and of explaining the wisdom of the eclipse.",
+    "The wisdom of the signs is to make people fear, not the death or life of anyone.",
+    "The legitimacy of «الفزع إلى ذكر الله», the Exalted, and of supplicating Him and seeking His forgiveness, on seeing the eclipse and the signs of warning.",
+    "Sins are a cause of punishments."
+   ],
+   "backTranslation": "The intensity of the Prophet's fear, peace and blessings of Allah be upon him, of Allah the Exalted, because of the perfection of his knowledge of Allah and His greatness. The legitimacy of the eclipse prayer in the mosque and of lengthening it. The permissibility of telling what the circumstances one sees lead one to suppose; because the Prophet, peace and blessings of Allah be upon him, did not state the cause of his fear. Constant watchfulness over the acts of Allah the Exalted. The legitimacy of the sermon after it, and of explaining the wisdom of the eclipse. The wisdom of the signs is to make people fear, not the death or life of anyone. The legitimacy of «الفزع إلى ذكر الله», the Exalted, and of supplicating Him and seeking His forgiveness, on seeing the eclipse and the signs of warning. Sins are a cause of punishments.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.masjid",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "الفزع إلى ذكر الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "الفزع إلى ذكر الله",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3105:sharh",
+   "hadith": "3105",
+   "field": "sharh",
+   "ar": "الصلاة كلها تعظيم لله بالقول والفعل، في هذا الحديث الشريف بيان شعار الصلاة، وهو إثبات الكبرياء لله سبحانه وتعالى والعظمة، فما جعل هذا شعارها وسمتها، إلا لأنها شرعت لتعظيم الله وتمجيده.\nفحين يدخل فيها، يكبر تكبيرة الإحرام، وهو واقف معتدل القامة.\nوبعد أن يفرغ من القراءة ويهوى للركوع يكبر.\nفإذا رفع من الركوع، قال: \"سمع الله لمن حمده\" واستتم قائماً، ثم حمد الله وأثنى عليه في القيام.\nثم يكبر في هُوِيه إلى السجود، ثم يكبر حين يرفع رأسه من السجود، ثم يفعل ذلك في صلاته كلها، حتى يفرغ منها، وإذا قام من التشهد الأول في الصلاة ذات التشهدين، كبر في حال قيامه، فخص الشارع كل انتقال بالتكبير إلا الرفع من الركوع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3105",
+   "sentences": [
+    "Salaadda oo dhan waa weynayn Ilaahay hadal iyo fal ahaanba; xadiiskan sharafta leh waxaa ku jira caddaynta astaanta salaadda, taas oo ah in Ilaahay, isagaa nusqaan ka hufane ee sarreeya, loo caddeeyo haybadda iyo weynaanta; looma yeelin astaanteeda iyo calaamaddeeda waxaas sabab kale ma ahee in loo sharciyeeyay weynaynta iyo ammaanidda Ilaahay.",
+    "Marka uu galo, wuxuu odhanayaa takbiirta furitaanka, isagoo istaagan oo toosan.",
+    "Kaddib marka uu dhammeeyo akhriska oo uu u foorarsado rukuuca, wuxuu odhanayaa takbiir.",
+    "Marka uu ka soo kaco rukuuca, wuxuu odhanayaa: «سمع الله لمن حمده», oo si buuxda u istaagaa, kaddibna Ilaahay ayuu ku mahadiyaa oo ammaanaa isagoo taagan.",
+    "«ثم يكبر في هُوِيه إلى السجود، ثم يكبر حين يرفع رأسه من السجود، ثم يفعل ذلك في صلاته كلها، حتى» uu ka dhammeeyo; marka uu ka kaco tashahhudka koowaad ee salaadda leh laba tashahhud, wuxuu odhanayaa takbiir isagoo kacaya; sidaas darteed Sharci-dejiyuhu wareeg kasta wuxuu u gooni yeelay takbiirta, marka laga reebo ka kicidda rukuuca."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "Salaadda oo dhan waa weynayn Ilaahay hadal iyo fal ahaanba; xadiiskan sharafta leh waxaa ku jira caddaynta astaanta salaadda, taas oo ah in Ilaahay, isagaa nusqaan ka hufane ee sarreeya, loo caddeeyo haybadda iyo weynaanta; looma yeelin astaanteeda iyo calaamaddeeda waxaas sabab kale ma ahee in loo sharciyeeyay weynaynta iyo ammaanidda Ilaahay.\n\nMarka uu galo, wuxuu odhanayaa takbiirta furitaanka, isagoo istaagan oo toosan.\n\nKaddib marka uu dhammeeyo akhriska oo uu u foorarsado rukuuca, wuxuu odhanayaa takbiir.\n\nMarka uu ka soo kaco rukuuca, wuxuu odhanayaa: «سمع الله لمن حمده», oo si buuxda u istaagaa, kaddibna Ilaahay ayuu ku mahadiyaa oo ammaanaa isagoo taagan.\n\n«ثم يكبر في هُوِيه إلى السجود، ثم يكبر حين يرفع رأسه من السجود، ثم يفعل ذلك في صلاته كلها، حتى» uu ka dhammeeyo; marka uu ka kaco tashahhudka koowaad ee salaadda leh laba tashahhud, wuxuu odhanayaa takbiir isagoo kacaya; sidaas darteed Sharci-dejiyuhu wareeg kasta wuxuu u gooni yeelay takbiirta, marka laga reebo ka kicidda rukuuca.",
+   "backSentences": [
+    "The whole prayer is glorification of Allah in word and deed; in this noble hadith is the explanation of the emblem of the prayer, which is affirming majesty and greatness for Allah, Glorified and Exalted is He; it was made its emblem and mark only because it was legislated to glorify and extol Allah.",
+    "So when he enters it, he says the opening takbir, standing upright.",
+    "And after he finishes the recitation and goes down to bowing, he says takbir.",
+    "And when he rises from bowing, he says: «سمع الله لمن حمده», and stands fully upright, then praises Allah and extols Him while standing.",
+    "«ثم يكبر في هُوِيه إلى السجود، ثم يكبر حين يرفع رأسه من السجود، ثم يفعل ذلك في صلاته كلها، حتى» he finishes it; and when he stands from the first tashahhud in a prayer that has two tashahhuds, he says takbir as he stands; so the Lawgiver singled out every movement with takbir except rising from bowing."
+   ],
+   "backTranslation": "The whole prayer is glorification of Allah in word and deed; in this noble hadith is the explanation of the emblem of the prayer, which is affirming majesty and greatness for Allah, Glorified and Exalted is He; it was made its emblem and mark only because it was legislated to glorify and extol Allah. So when he enters it, he says the opening takbir, standing upright. And after he finishes the recitation and goes down to bowing, he says takbir. And when he rises from bowing, he says: «سمع الله لمن حمده», and stands fully upright, then praises Allah and extols Him while standing. «ثم يكبر في هُوِيه إلى السجود، ثم يكبر حين يرفع رأسه من السجود، ثم يفعل ذلك في صلاته كلها، حتى» he finishes it; and when he stands from the first tashahhud in a prayer that has two tashahhuds, he says takbir as he stands; so the Lawgiver singled out every movement with takbir except rising from bowing.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ruku",
+    "s.salah",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "سمع الله لمن حمده",
+    "ثم يكبر في هُوِيه إلى السجود، ثم يكبر حين يرفع رأسه من السجود، ثم يفعل ذلك في صلاته كلها، حتى"
+   ],
+   "keptMore": [
+    {
+     "ar": "ثم يكبر في هُوِيه إلى السجود، ثم يكبر حين يرفع رأسه من السجود، ثم يفعل ذلك في صلاته كلها، حتى",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3105:benefits",
+   "hadith": "3105",
+   "field": "benefits",
+   "ar": [
+    "مشروعية تكبيرة الإحرام، وأن تكون في حال القيام.",
+    "مشروعية تكبيرة الركوع، وأن يكون في حال الانتقال من القيام إلى الركوع.",
+    "التسميع للإمام والمنفرد، ويكون في حال الرفع من الركوع.",
+    "التحميد لكل من الإمام والمأموم والمنفرد في حال القيام.",
+    "الطمأنينة بعد الرفع من الركوع.",
+    "التكبير حال الرفع من السجود إلى الجلوس بين السجدتين .",
+    "أن يفعل ما تقدم- عدا تكبيرة الإحرام- في جميع الركعات.",
+    "التكبير عند القيام من التشهد الأول إلى القيام في الصلاة ذات التشهدين.",
+    "المفهوم من لفظ (حين) أن التكبير يقارن الانتقال، فلا يتقدمه، ولا يتأخر عنه، وهذا هو المشروع.",
+    "أن تجديد التكبير في كل ركعة وحركة بمثابة تجديد النية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3105",
+   "sentences": [
+    "Sharciyadda takbiirta furitaanka, iyo inay ahaato xaaladda istaagga.",
+    "Sharciyadda takbiirta rukuuca, iyo inay ahaato marka laga wareegayo istaagga loona wareegayo rukuuca.",
+    "Tasmiicda (erayga la yiraahdo marka la kacayo) ee imaamka iyo kan keligiis tukanaya, waxayna ahaanaysaa marka laga kacayo rukuuca.",
+    "Taxmiidka (ammaanidda Ilaahay) ee imaamka, ka raacsan iyo kan keligiis tukanayaba, xaaladda istaagga.",
+    "Xasilloonida kaddib ka kicidda rukuuca.",
+    "Takbiirta marka laga kacayo sujuudda loona fadhiisanayo fadhiga u dhexeeya labada sujuudood.",
+    "In uu sameeyo wixii hore u soo maray, marka laga reebo takbiirta furitaanka, rakcadaha oo dhan.",
+    "Takbiirta marka laga kacayo tashahhudka koowaad loona istaagayo, salaadda leh laba tashahhud.",
+    "Waxa laga fahmayo erayga («حين») waa in takbiirtu la socoto wareegga, oo aanay ka horrayn kana dambayn, taasina waa waxa la sharciyeeyay.",
+    "In cusboonaysiinta takbiirta rakcad kasta iyo dhaqdhaqaaq kasta ay la mid tahay cusboonaysiinta niyadda."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "text": [
+    "Sharciyadda takbiirta furitaanka, iyo inay ahaato xaaladda istaagga.",
+    "Sharciyadda takbiirta rukuuca, iyo inay ahaato marka laga wareegayo istaagga loona wareegayo rukuuca.",
+    "Tasmiicda (erayga la yiraahdo marka la kacayo) ee imaamka iyo kan keligiis tukanaya, waxayna ahaanaysaa marka laga kacayo rukuuca.",
+    "Taxmiidka (ammaanidda Ilaahay) ee imaamka, ka raacsan iyo kan keligiis tukanayaba, xaaladda istaagga.",
+    "Xasilloonida kaddib ka kicidda rukuuca.",
+    "Takbiirta marka laga kacayo sujuudda loona fadhiisanayo fadhiga u dhexeeya labada sujuudood.",
+    "In uu sameeyo wixii hore u soo maray, marka laga reebo takbiirta furitaanka, rakcadaha oo dhan.",
+    "Takbiirta marka laga kacayo tashahhudka koowaad loona istaagayo, salaadda leh laba tashahhud.",
+    "Waxa laga fahmayo erayga («حين») waa in takbiirtu la socoto wareegga, oo aanay ka horrayn kana dambayn, taasina waa waxa la sharciyeeyay.",
+    "In cusboonaysiinta takbiirta rakcad kasta iyo dhaqdhaqaaq kasta ay la mid tahay cusboonaysiinta niyadda."
+   ],
+   "backSentences": [
+    "The legitimacy of the opening takbir, and that it is while standing.",
+    "The legitimacy of the takbir of bowing, and that it is while moving from standing to bowing.",
+    "The tasmi' (the words said on rising) for the imam and the one praying alone, and it is while rising from bowing.",
+    "The tahmid (praising Allah) for each of the imam, the follower and the one praying alone, while standing.",
+    "Calmness after rising from bowing.",
+    "The takbir while rising from prostration to the sitting between the two prostrations.",
+    "That he does what preceded, except the opening takbir, in all the rak'ahs.",
+    "The takbir on rising from the first tashahhud to standing in a prayer that has two tashahhuds.",
+    "What is understood from the word («حين») is that the takbir accompanies the movement, neither preceding it nor coming after it, and this is what is legislated.",
+    "Renewing the takbir in every rak'ah and movement is like renewing the intention."
+   ],
+   "backTranslation": "The legitimacy of the opening takbir, and that it is while standing. The legitimacy of the takbir of bowing, and that it is while moving from standing to bowing. The tasmi' (the words said on rising) for the imam and the one praying alone, and it is while rising from bowing. The tahmid (praising Allah) for each of the imam, the follower and the one praying alone, while standing. Calmness after rising from bowing. The takbir while rising from prostration to the sitting between the two prostrations. That he does what preceded, except the opening takbir, in all the rak'ahs. The takbir on rising from the first tashahhud to standing in a prayer that has two tashahhuds. What is understood from the word («حين») is that the takbir accompanies the movement, neither preceding it nor coming after it, and this is what is legislated. Renewing the takbir in every rak'ah and movement is like renewing the intention.",
+   "glossaryTerms": [
+    "s.ruku",
+    "s.salah",
+    "s.sujud"
+   ],
+   "keptArabic": [
+    "حين"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3108:sharh",
+   "hadith": "3108",
+   "field": "sharh",
+   "ar": "المبيت بمِنى ليالي التشريق أحد واجبات الحج التي فعلها النبي صلى الله عليه وسلم ، فإن الإقامة بـ\"منى\" تلك الليالي والأيام من الطاعة لله تعالى ومن شعائر الحج.\nولما كانت سِقاية الحجيج من القُرَبِ المفضلة، لأنها خدمة لحجاج بيته وأضيافه، رخص صلى الله عليه وسلم لعمه العباس في ترك المبيت بـمِنى؛ لكونه قائماً على السقاية، فيقوم بِسَقْي الحجاج، وهي مصلحة عامة، مما دلَّ على أن غيره، ممن لا يعمل مثل عمله وليس له عذر ليس له هذه الرخصة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3108",
+   "sentences": [
+    "Ku hoyashada Minaa habeennada tashriiqa waa mid ka mid ah waajibaadka xajka ee Nabigu nabadgelyo iyo naxariis Allaha siiyee sameeyay, maxaa yeelay joogitaanka «منى» habeennadaas iyo maalmahaas waa adeecidda Ilaahay ee sarreeya waana astaamaha xajka.",
+    "Maadaama waraabinta xujaajta ay ka mid tahay camallada Ilaahay loogu dhowaado ee ugu fadliga badan, maxaa yeelay waa u adeegidda xujaajta Baytkiisa iyo martidiisa, wuxuu nabadgelyo iyo naxariis Allaha siiyee adeerkiis Cabbaas u oggolaaday inuu ka tago ku hoyashada Minaa;",
+    "maxaa yeelay isagaa mas'uul ka ahaa waraabinta, oo xujaajta waraabin jiray, taas oo ah maslaxad guud; taasina waxay tusinaysaa in kuwa kale, ee aan qaban shaqo la mid ah shaqadiisa oo aan cudur-daar lahayn, aanay lahayn oggolaanshahan."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Ku hoyashada Minaa habeennada tashriiqa waa mid ka mid ah waajibaadka xajka ee Nabigu nabadgelyo iyo naxariis Allaha siiyee sameeyay, maxaa yeelay joogitaanka «منى» habeennadaas iyo maalmahaas waa adeecidda Ilaahay ee sarreeya waana astaamaha xajka.\n\nMaadaama waraabinta xujaajta ay ka mid tahay camallada Ilaahay loogu dhowaado ee ugu fadliga badan, maxaa yeelay waa u adeegidda xujaajta Baytkiisa iyo martidiisa, wuxuu nabadgelyo iyo naxariis Allaha siiyee adeerkiis Cabbaas u oggolaaday inuu ka tago ku hoyashada Minaa; maxaa yeelay isagaa mas'uul ka ahaa waraabinta, oo xujaajta waraabin jiray, taas oo ah maslaxad guud; taasina waxay tusinaysaa in kuwa kale, ee aan qaban shaqo la mid ah shaqadiisa oo aan cudur-daar lahayn, aanay lahayn oggolaanshahan.",
+   "backSentences": [
+    "Spending the nights at Mina in the nights of Tashriq is one of the obligatory acts of Hajj that the Prophet, peace and blessings of Allah be upon him, did, for staying at «منى» on those nights and days is obedience to Allah the Exalted and among the rites of Hajj.",
+    "And since giving water to the pilgrims is among the most excellent acts of drawing near, because it is service to the pilgrims of His House and His guests, he, peace and blessings of Allah be upon him, gave his uncle al-Abbas a concession to leave spending the nights at Mina;",
+    "because he was in charge of the water-giving, giving water to the pilgrims, which is a public interest; which shows that others, who do no work like his and have no excuse, do not have this concession."
+   ],
+   "backTranslation": "Spending the nights at Mina in the nights of Tashriq is one of the obligatory acts of Hajj that the Prophet, peace and blessings of Allah be upon him, did, for staying at «منى» on those nights and days is obedience to Allah the Exalted and among the rites of Hajj. And since giving water to the pilgrims is among the most excellent acts of drawing near, because it is service to the pilgrims of His House and His guests, he, peace and blessings of Allah be upon him, gave his uncle al-Abbas a concession to leave spending the nights at Mina; because he was in charge of the water-giving, giving water to the pilgrims, which is a public interest; which shows that others, who do no work like his and have no excuse, do not have this concession.",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "منى"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3108:benefits",
+   "hadith": "3108",
+   "field": "benefits",
+   "ar": [
+    "وجوب المبيت بـ\"منى\" ليالي أيام التشريق.",
+    "المراد بالمبيت، الإقامة بـ\"منى\" أكثر الليل.",
+    "الرُّخصة في ترك المبيت لسقاة الحاج، وألحقوا بهم الرعاة وأصحاب الحاجات الضرورية، كمن له مال يخاف ضياعه، أو مريض ليس عنده من يمرضه، ومن له حاجة تتعلق بمصلحة الحج أو الحجاج كالعاملين في المستشفيات وأصحاب الحافلات الذين لو توقفوا لأضر ذلك بمصلحة الحجاج والحج وما إلى ذلك من هذه الأمور .",
+    "ما كان عليه أهل مكة في جاهليتهم من إكرام الحجاج والقيام بخدمتهم وتسهيل أمورهم، ويعتبرون هذا من المفاخر الجليلة فجاء الإسلام فزاد من إكرامهم.",
+    "فضيلة العَبَّاس بْن عَبْدِ الْمُطَّلِب -رضي الله عنه-.",
+    "فضل العِناية بمصالح المسلمين."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3108",
+   "sentences": [
+    "Waajibnimada ku hoyashada «منى» habeennada maalmaha tashriiqa.",
+    "Ku hoyashada waxaa loola jeedaa joogitaanka «منى» habeenka intiisa badan.",
+    "Oggolaanshaha ka tagidda ku hoyashada ee waraabiyayaasha xujaajta; waxaana lagu daray xoolo-raacatada iyo dadka baahiyaha lama-huraanka ah qaba, sida qof leh maal uu ka baqayo inuu lumo, ama qof buka oo aan lahayn cid kalkaalisa, iyo qof leh baahi la xidhiidha maslaxadda xajka ama xujaajta, sida shaqaalaha isbitaallada iyo milkiilayaasha basaska oo haddii ay joogsadaan ay waxyeello u geysan lahaayeen maslaxadda xujaajta iyo xajka, iyo arrimaha la midka ah.",
+    "Wixii ay dadka Makka ku sugnaayeen jaahiliyaddoodii oo ahaa sharfidda xujaajta, u adeegiddooda iyo u fududaynta arrimahooda, waxayna arrintan u tirin jireen faanka waaweyn; markaasaa Islaamku yimid oo kordhiyay sharfiddooda.",
+    "Fadliga Cabbaas ibnu Cabdulmuddalib, Allaha ka raali ahaade.",
+    "Fadliga daryeelka maslaxadaha muslimiinta."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Waajibnimada ku hoyashada «منى» habeennada maalmaha tashriiqa.",
+    "Ku hoyashada waxaa loola jeedaa joogitaanka «منى» habeenka intiisa badan.",
+    "Oggolaanshaha ka tagidda ku hoyashada ee waraabiyayaasha xujaajta; waxaana lagu daray xoolo-raacatada iyo dadka baahiyaha lama-huraanka ah qaba, sida qof leh maal uu ka baqayo inuu lumo, ama qof buka oo aan lahayn cid kalkaalisa, iyo qof leh baahi la xidhiidha maslaxadda xajka ama xujaajta, sida shaqaalaha isbitaallada iyo milkiilayaasha basaska oo haddii ay joogsadaan ay waxyeello u geysan lahaayeen maslaxadda xujaajta iyo xajka, iyo arrimaha la midka ah.",
+    "Wixii ay dadka Makka ku sugnaayeen jaahiliyaddoodii oo ahaa sharfidda xujaajta, u adeegiddooda iyo u fududaynta arrimahooda, waxayna arrintan u tirin jireen faanka waaweyn; markaasaa Islaamku yimid oo kordhiyay sharfiddooda.",
+    "Fadliga Cabbaas ibnu Cabdulmuddalib, Allaha ka raali ahaade.",
+    "Fadliga daryeelka maslaxadaha muslimiinta."
+   ],
+   "backSentences": [
+    "The obligation of spending the nights at «منى» in the nights of the days of Tashriq.",
+    "What is meant by spending the night is staying at «منى» for most of the night.",
+    "The concession to leave spending the nights for those giving water to the pilgrims; and joined to them were the herders and people with necessary needs, such as one who has property he fears losing, or a sick person with no one to nurse him, and one whose need relates to the interest of the Hajj or the pilgrims, like workers in hospitals and bus owners who, if they stopped, would harm the interest of the pilgrims and the Hajj, and similar matters.",
+    "What the people of Makkah were upon in their Jahiliyyah of honouring the pilgrims, serving them and easing their affairs, and they counted this among the great glories; then Islam came and increased their honouring.",
+    "The merit of al-Abbas ibn Abd al-Muttalib, may Allah be pleased with him.",
+    "The merit of caring for the interests of the Muslims."
+   ],
+   "backTranslation": "The obligation of spending the nights at «منى» in the nights of the days of Tashriq. What is meant by spending the night is staying at «منى» for most of the night. The concession to leave spending the nights for those giving water to the pilgrims; and joined to them were the herders and people with necessary needs, such as one who has property he fears losing, or a sick person with no one to nurse him, and one whose need relates to the interest of the Hajj or the pilgrims, like workers in hospitals and bus owners who, if they stopped, would harm the interest of the pilgrims and the Hajj, and similar matters. What the people of Makkah were upon in their Jahiliyyah of honouring the pilgrims, serving them and easing their affairs, and they counted this among the great glories; then Islam came and increased their honouring. The merit of al-Abbas ibn Abd al-Muttalib, may Allah be pleased with him. The merit of caring for the interests of the Muslims.",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.islam",
+    "s.muslim",
+    "s.ra"
+   ],
+   "keptArabic": [
+    "منى",
+    "منى"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3114:sharh",
+   "hadith": "3114",
+   "field": "sharh",
+   "ar": "يخبرنا النبي الكريم صلى الله عليه وسلم أنه في آخر الزمان يمر الرجل بقبر الرجل فيتقلب في التراب يريد أن يكون مكانه مما أصابه من الأنكاد الدنيوية وكثرة الفتن والمحن، وذلك لاستراحة الميت من نصب الدنيا وعنائها.\nوليس في الحديث تمني الموت وإنما هو إخبار عما سيقع في آخر الزمان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3114",
+   "sentences": [
+    "Nabiga sharafta leh nabadgelyo iyo naxariis Allaha siiyee wuxuu noo sheegayaa in dhammaadka zamanka uu nin mari doono qabriga nin kale oo uu ciidda ku rogrogmi doono, isagoo jecel inuu meeshiisa joogo, dhibaatooyinka aduunka ee ku dhacay iyo fitnooyinka iyo imtixaannada badan darteed, taasina waa maxaa yeelay meydku wuu ka nasday daalka iyo dhibka aduunka.",
+    "Xadiiska kuma jiro jeclaysiga geerida, balse waa warbixin ku saabsan waxa dhici doona dhammaadka zamanka."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Nabiga sharafta leh nabadgelyo iyo naxariis Allaha siiyee wuxuu noo sheegayaa in dhammaadka zamanka uu nin mari doono qabriga nin kale oo uu ciidda ku rogrogmi doono, isagoo jecel inuu meeshiisa joogo, dhibaatooyinka aduunka ee ku dhacay iyo fitnooyinka iyo imtixaannada badan darteed, taasina waa maxaa yeelay meydku wuu ka nasday daalka iyo dhibka aduunka.\n\nXadiiska kuma jiro jeclaysiga geerida, balse waa warbixin ku saabsan waxa dhici doona dhammaadka zamanka.",
+   "backSentences": [
+    "The noble Prophet, peace and blessings of Allah be upon him, tells us that at the end of time a man will pass by the grave of a man and roll in the dust, wishing to be in his place, because of the worldly hardships and the many trials and tribulations that have befallen him, and that is because the dead man has rest from the toil and trouble of this world.",
+    "And there is no wishing for death in the hadith; rather it is a report of what will happen at the end of time."
+   ],
+   "backTranslation": "The noble Prophet, peace and blessings of Allah be upon him, tells us that at the end of time a man will pass by the grave of a man and roll in the dust, wishing to be in his place, because of the worldly hardships and the many trials and tribulations that have befallen him, and that is because the dead man has rest from the toil and trouble of this world. And there is no wishing for death in the hadith; rather it is a report of what will happen at the end of time.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -4853,6 +5239,10 @@
   {
    "id": "3073:sharh",
    "reason": "Sentence 14 brings, unquoted, the Prophet's own words «ذهبت أنا وأبو بكر وعمر، وجئت أنا وأبو بكر وعمر», a hadith with no number in our data: translating it would translate a hadith (CLAUDE.md §1); decision 37, as 2935:sharh. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3114:benefits",
+   "reason": "Sentence 4 brings, unquoted, the supplication «فليقل: اللهم أحيني ما كانت الحياة خيرا ًلي وأمتني إذا كان الموت خيراً لي»: its first eight words are the text of HadeethEnc 66069, and its end («وأمتني إذا كان الموت خيراً لي») is another wording that stands in no HadeethEnc text in our data, so it is not one run that can be kept with its number (decision 116), and translating it would translate a hadith; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
