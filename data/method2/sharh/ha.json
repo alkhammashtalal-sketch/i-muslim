@@ -8850,6 +8850,555 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "4310:sharh",
+   "hadith": "4310",
+   "field": "sharh",
+   "ar": "قال النبي صلى الله عليه وسلم : كان في أمة من الأمم قبلنا رجل قتل تسعة وتسعين نفسًا، ثم إنه ندم وسأل عن أعلم أهل الأرض يسأله: هل له من توبة؟ فدل على رجل، فوجد عابدًا ولكنه ليس عنده علم، فلما سأله قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة؟ فاستعظم الراهب هذا الذنب وقال: ليس لك توبة! فغضب الرجل وانزعج وقتل الراهب، فأتم به مائة نفس، ثم إنه سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال له: إنه قتل مائة نفس فهل له من توبة؟ قال: نعم! ومن الذي يحول بينه وبين التوبة؟ باب التوبة مفتوح، ولكن اذهب إلى القرية الفلانية؛ فإن فيها قومًا يعبدون الله، والأرض التي كان فيها كأنها -والله أعلم- دار كفر فأمره هذا العالم أن يهاجر بدينه إلى هذه القرية التي يعبد فيها الله سبحانه وتعالى ، فخرج تائبا نادمًا مهاجرًا بدينه إلى الأرض التي فيها القوم الذين يعبدون الله عز وجل، وفي منتصف الطريق أتاه الموت، فاختصمت فيه ملائكة العذاب وملائكة الرحمة، تقول ملائكة الرحمة: إنه تاب وجاء نادمًا تائبًا، فحصل بينهما خصومة، فبعث الله إليهم ملكًا ليحكم بينهم، فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها.\n فإن كانت أرض الكفر أقرب إليه فملائكة العذاب تقبض روحه، وإن كان إلى بلد الإيمان أقرب فملائكة الرحمة تقبض روحه.\nفقاسوا ما بينهما؛ فإذا البلد التي اتجه إليها -وهي بلد الإيمان-أقرب من البلد التي هاجر منها بنحو شبر -مسافة قريبة- فقبضته ملائكة الرحمة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4310",
+   "sentences": [
+    "Annabi, tsira da amincin Allah su tabbata a gare shi, ya ce: a cikin wata al'umma daga al'ummomin da suka gabace mu akwai wani mutum da ya kashe rayuka casa'in da tara, sannan ya yi nadama, ya tambayi mafi ilimin mutanen ƙasa domin ya tambaye shi: shin yana da tuba?",
+    "Sai aka nuna masa wani mutum, sai ya sami wani mai ibada amma ba shi da ilimi; lokacin da ya tambaye shi, «قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة»?",
+    "Sai mai ibadar ya ga wannan zunubi babba ne, ya ce: Ba ka da tuba.",
+    "Sai mutumin ya yi fushi ya damu, ya kashe mai ibadar, ya cika rayuka ɗari da shi, sannan ya «سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال» masa: «إنه قتل مائة نفس فهل له من توبة»?",
+    "Malamin ya ce: «نعم».",
+    "«ومن الذي يحول بينه وبين التوبة»?",
+    "Ƙofar tuba a buɗe take, amma ka tafi garin wane;",
+    "domin a cikinsa akwai mutane da suke bauta wa Allah, kuma ƙasar da yake cikinta kamar -Allah ne mafi sani- ƙasar kafirci ce; sai wannan malamin ya umarce shi ya yi hijira da addininsa zuwa wannan garin da ake bauta wa Allah, tsarki ya tabbata a gare Shi, Maɗaukakin Sarki, a cikinsa; sai ya fita yana mai tuba, mai nadama, mai hijira da addininsa zuwa ƙasar da mutanen da suke bauta wa Allah Mai girma da ɗaukaka suke cikinta, kuma a tsakiyar «الطريق أتاه الموت، فاختصمت فيه ملائكة» na azaba da mala'ikun rahama suka yi jayayya a kansa; mala'ikun rahama suna cewa: shi ya tuba ya zo yana mai nadama mai tuba; sai jayayya ta auku a tsakaninsu, sai Allah ya aiko musu wani mala'ika domin ya yi hukunci a tsakaninsu, «فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها».",
+    "Idan ƙasar kafirci ce ta fi kusa da shi, to mala'ikun azaba za su karɓi ransa, idan kuma ya fi kusa da garin imani, to mala'ikun rahama za su karɓi ransa.",
+    "Sai suka auna abin da ke tsakaninsu;",
+    "sai ga garin da ya nufa -shi ne garin imani- ya fi kusa da garin da ya yi hijira daga gare shi da kamar tsawon tafin hannu -nisa kaɗan- sai mala'ikun rahama suka karɓe shi."
+   ],
+   "breaks": [
+    0,
+    8,
+    9
+   ],
+   "text": "Annabi, tsira da amincin Allah su tabbata a gare shi, ya ce: a cikin wata al'umma daga al'ummomin da suka gabace mu akwai wani mutum da ya kashe rayuka casa'in da tara, sannan ya yi nadama, ya tambayi mafi ilimin mutanen ƙasa domin ya tambaye shi: shin yana da tuba? Sai aka nuna masa wani mutum, sai ya sami wani mai ibada amma ba shi da ilimi; lokacin da ya tambaye shi, «قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة»? Sai mai ibadar ya ga wannan zunubi babba ne, ya ce: Ba ka da tuba. Sai mutumin ya yi fushi ya damu, ya kashe mai ibadar, ya cika rayuka ɗari da shi, sannan ya «سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال» masa: «إنه قتل مائة نفس فهل له من توبة»? Malamin ya ce: «نعم». «ومن الذي يحول بينه وبين التوبة»? Ƙofar tuba a buɗe take, amma ka tafi garin wane; domin a cikinsa akwai mutane da suke bauta wa Allah, kuma ƙasar da yake cikinta kamar -Allah ne mafi sani- ƙasar kafirci ce; sai wannan malamin ya umarce shi ya yi hijira da addininsa zuwa wannan garin da ake bauta wa Allah, tsarki ya tabbata a gare Shi, Maɗaukakin Sarki, a cikinsa; sai ya fita yana mai tuba, mai nadama, mai hijira da addininsa zuwa ƙasar da mutanen da suke bauta wa Allah Mai girma da ɗaukaka suke cikinta, kuma a tsakiyar «الطريق أتاه الموت، فاختصمت فيه ملائكة» na azaba da mala'ikun rahama suka yi jayayya a kansa; mala'ikun rahama suna cewa: shi ya tuba ya zo yana mai nadama mai tuba; sai jayayya ta auku a tsakaninsu, sai Allah ya aiko musu wani mala'ika domin ya yi hukunci a tsakaninsu, «فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها».\n\nIdan ƙasar kafirci ce ta fi kusa da shi, to mala'ikun azaba za su karɓi ransa, idan kuma ya fi kusa da garin imani, to mala'ikun rahama za su karɓi ransa.\n\nSai suka auna abin da ke tsakaninsu; sai ga garin da ya nufa -shi ne garin imani- ya fi kusa da garin da ya yi hijira daga gare shi da kamar tsawon tafin hannu -nisa kaɗan- sai mala'ikun rahama suka karɓe shi.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, said: in a nation of the nations before us there was a man who killed ninety-nine souls, then he regretted it and asked about the most knowledgeable of the people of the earth, to ask him: does he have any repentance?",
+    "He was directed to a man, and he found a worshipper who had no knowledge; when he asked him, «قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة»?",
+    "The worshipper considered this sin enormous and said: You have no repentance.",
+    "The man became angry and upset and killed the worshipper, completing a hundred souls with him; then he «سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال» to him: «إنه قتل مائة نفس فهل له من توبة»?",
+    "The scholar said: «نعم».",
+    "«ومن الذي يحول بينه وبين التوبة»?",
+    "The door of repentance is open, but go to such-and-such a town;",
+    "for in it are people who worship Allah, and the land he was in was, it seems -and Allah knows best- a land of disbelief; so this scholar commanded him to emigrate with his religion to this town in which Allah, glory be to Him, the Exalted, is worshipped; so he went out repentant, regretful, emigrating with his religion to the land in which are the people who worship Allah, mighty and majestic, and in the middle of «الطريق أتاه الموت، فاختصمت فيه ملائكة» of punishment and the angels of mercy disputed over him; the angels of mercy said: he repented and came regretful and repentant; a dispute arose between them, and Allah sent them an angel to judge between them, «فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها».",
+    "If the land of disbelief was nearer to him, the angels of punishment would take his soul, and if he was nearer to the land of faith, the angels of mercy would take his soul.",
+    "So they measured what was between them;",
+    "and the town he was heading for -the land of faith- was nearer than the town he had emigrated from by about a hand-span -a short distance- so the angels of mercy took him."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, said: in a nation of the nations before us there was a man who killed ninety-nine souls, then he regretted it and asked about the most knowledgeable of the people of the earth, to ask him: does he have any repentance? He was directed to a man, and he found a worshipper who had no knowledge; when he asked him, «قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة»? The worshipper considered this sin enormous and said: You have no repentance. The man became angry and upset and killed the worshipper, completing a hundred souls with him; then he «سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال» to him: «إنه قتل مائة نفس فهل له من توبة»? The scholar said: «نعم». «ومن الذي يحول بينه وبين التوبة»? The door of repentance is open, but go to such-and-such a town; for in it are people who worship Allah, and the land he was in was, it seems -and Allah knows best- a land of disbelief; so this scholar commanded him to emigrate with his religion to this town in which Allah, glory be to Him, the Exalted, is worshipped; so he went out repentant, regretful, emigrating with his religion to the land in which are the people who worship Allah, mighty and majestic, and in the middle of «الطريق أتاه الموت، فاختصمت فيه ملائكة» of punishment and the angels of mercy disputed over him; the angels of mercy said: he repented and came regretful and repentant; a dispute arose between them, and Allah sent them an angel to judge between them, «فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها». If the land of disbelief was nearer to him, the angels of punishment would take his soul, and if he was nearer to the land of faith, the angels of mercy would take his soul. So they measured what was between them; and the town he was heading for -the land of faith- was nearer than the town he had emigrated from by about a hand-span -a short distance- so the angels of mercy took him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.iman",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu",
+    "s.tawbah"
+   ],
+   "keptArabic": [
+    "قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة",
+    "سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال",
+    "إنه قتل مائة نفس فهل له من توبة",
+    "نعم",
+    "ومن الذي يحول بينه وبين التوبة",
+    "الطريق أتاه الموت، فاختصمت فيه ملائكة",
+    "فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها"
+   ],
+   "keptMore": [
+    {
+     "ar": "نعم",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن الذي يحول بينه وبين التوبة",
+     "why": "speech"
+    },
+    {
+     "ar": "فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4310:benefits",
+   "hadith": "4310",
+   "field": "benefits",
+   "ar": [
+    "حسن أسلوب النبي -صلى الله عليه وسلم- واستعماله أسلوب القصة في التوجيه والموعظة.",
+    "جواز التحدث عن الأمم السابقة مما لم يأت الإسلام بما يخالفه.",
+    "النفوس التي فيها استعداد للخير والحق ترجع إلى الاستقامة وإن انحرفت بها الأهواء حينًا عن طريق الهدى.",
+    "فضل العلم مع قلة العبادة على كثرة العبادة مع الجهل.",
+    "العالم يهتدي بنور الحق والعلم فيوفق للهدى فينتفع وينفع.",
+    "باب التوبة مفتوح، والتائب مقبول مهما عظُم منه الذنب وكثُر.",
+    "على الداعي إلى الخير أن يكون ذا حكمة بالغة؛ بحيث يفطن إلى ما يصلح النفوس، ويسلك بها سبيل الأمل وفتح باب الرجاء.",
+    "قبول توبة القاتل عمدًا.",
+    "مجانبة أهل المعاصي ومقاطعتهم ما داموا على حالهم، ومصاحبة أهل التقوى والعلم والصلاح.",
+    "حب الله تعالى لتوبة عباده وإخباره الملائكة بذلك مباهاة بهم.",
+    "بذل الجهد وتحمل المشقة من أجل اللحاق بالصالحين، وفعل عمل المقربين دليل صدق الرغبة في التوبة إلى الله -عز وجل-.",
+    "قدرة الملائكة على التشكل.",
+    "إذا تعارضت الأدلة والأحوال وتعددت البينات عند الحاكم، فله أن يستدل بالقرائن على الترجيح.",
+    "جواز التحكيم.",
+    "من خرج مهاجرًا في سبيل الله فمات فقد وقع أجره على الله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4310",
+   "sentences": [
+    "Kyawun salon Annabi, tsira da amincin Allah su tabbata a gare shi, da amfani da salon labari wajen shiryarwa da wa'azi.",
+    "Halaccin magana game da al'ummomin da suka gabata a cikin abin da Musulunci bai zo da abin da ya saɓa masa ba.",
+    "Rayukan da ke da shirin karɓar alheri da gaskiya suna komawa ga mikewa, ko da son zuciya ya karkatar da su na ɗan lokaci daga hanyar shiriya.",
+    "Falalar ilimi tare da ƙarancin ibada a kan yawan ibada tare da jahilci.",
+    "Malami yana shiryuwa da hasken gaskiya da ilimi, sai a dace da shi ga shiriya, sai ya amfana ya kuma amfanar.",
+    "Ƙofar tuba a buɗe take, kuma ana karɓar mai tuba komai girman zunubinsa da yawansa.",
+    "Wajibi ne mai kira zuwa ga alheri ya kasance mai cikakkiyar hikima;",
+    "ta yadda zai gane abin da ke gyara rayuka, ya bi da su hanyar fata da buɗe ƙofar kyakkyawan zato.",
+    "Karɓar tubar wanda ya yi kisan kai da gangan.",
+    "Nisantar ma'abota saɓo da yanke hulɗa da su matuƙar suna kan halinsu, da abota da ma'abota taƙawa da ilimi da nagarta.",
+    "Son Allah Maɗaukakin Sarki ga tubar bayinsa da sanar da mala'iku hakan don yin alfahari da su.",
+    "Ƙoƙari da ɗaukar wahala domin riskar salihai, da aikata aikin makusanta, shaida ce ta gaskiyar son tuba zuwa ga Allah Mai girma da ɗaukaka.",
+    "Ikon mala'iku na sauya kamanni.",
+    "Idan dalilai da halaye suka ci karo, kuma hujjoji suka yawaita a wurin mai hukunci, to yana iya kafa dalili da alamu wajen fifita ɗaya.",
+    "Halaccin sanya mai sasantawa.",
+    "Wanda ya fita yana mai hijira a hanyar Allah sai ya mutu, to ladansa ya tabbata a wurin Allah."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "text": [
+    "Kyawun salon Annabi, tsira da amincin Allah su tabbata a gare shi, da amfani da salon labari wajen shiryarwa da wa'azi.",
+    "Halaccin magana game da al'ummomin da suka gabata a cikin abin da Musulunci bai zo da abin da ya saɓa masa ba.",
+    "Rayukan da ke da shirin karɓar alheri da gaskiya suna komawa ga mikewa, ko da son zuciya ya karkatar da su na ɗan lokaci daga hanyar shiriya.",
+    "Falalar ilimi tare da ƙarancin ibada a kan yawan ibada tare da jahilci.",
+    "Malami yana shiryuwa da hasken gaskiya da ilimi, sai a dace da shi ga shiriya, sai ya amfana ya kuma amfanar.",
+    "Ƙofar tuba a buɗe take, kuma ana karɓar mai tuba komai girman zunubinsa da yawansa.",
+    "Wajibi ne mai kira zuwa ga alheri ya kasance mai cikakkiyar hikima; ta yadda zai gane abin da ke gyara rayuka, ya bi da su hanyar fata da buɗe ƙofar kyakkyawan zato.",
+    "Karɓar tubar wanda ya yi kisan kai da gangan.",
+    "Nisantar ma'abota saɓo da yanke hulɗa da su matuƙar suna kan halinsu, da abota da ma'abota taƙawa da ilimi da nagarta.",
+    "Son Allah Maɗaukakin Sarki ga tubar bayinsa da sanar da mala'iku hakan don yin alfahari da su.",
+    "Ƙoƙari da ɗaukar wahala domin riskar salihai, da aikata aikin makusanta, shaida ce ta gaskiyar son tuba zuwa ga Allah Mai girma da ɗaukaka.",
+    "Ikon mala'iku na sauya kamanni.",
+    "Idan dalilai da halaye suka ci karo, kuma hujjoji suka yawaita a wurin mai hukunci, to yana iya kafa dalili da alamu wajen fifita ɗaya.",
+    "Halaccin sanya mai sasantawa.",
+    "Wanda ya fita yana mai hijira a hanyar Allah sai ya mutu, to ladansa ya tabbata a wurin Allah."
+   ],
+   "backSentences": [
+    "The excellence of the Prophet's manner, peace and blessings of Allah be upon him, and his use of the story in guidance and admonition.",
+    "The permissibility of speaking about earlier nations in what Islam has not brought anything contrary to.",
+    "Souls in which there is readiness for good and truth return to uprightness, even if desires turn them aside for a while from the way of guidance.",
+    "The superiority of knowledge with little worship over much worship with ignorance.",
+    "The scholar is guided by the light of truth and knowledge, so he is granted success to guidance, benefits and brings benefit.",
+    "The door of repentance is open, and the repentant is accepted however great and many his sins.",
+    "The one who calls to good must have consummate wisdom;",
+    "so that he perceives what sets souls right, and leads them along the way of hope and opening the door of good expectation.",
+    "The acceptance of the repentance of one who killed intentionally.",
+    "Keeping away from the people of sins and cutting them off as long as they remain in their state, and keeping company with the people of piety, knowledge and righteousness.",
+    "Allah the Exalted's love of the repentance of His servants, and His telling the angels of it, taking pride in them.",
+    "Striving and bearing hardship to join the righteous, and doing the deeds of those brought near, is a sign of a true wish to repent to Allah, mighty and majestic.",
+    "The ability of the angels to take on forms.",
+    "If proofs and circumstances conflict and the evidences multiply before the judge, he may use indications to decide which is weightier.",
+    "The permissibility of appointing an arbiter.",
+    "Whoever goes out emigrating in the path of Allah and dies, his reward is established with Allah."
+   ],
+   "backTranslation": "The excellence of the Prophet's manner, peace and blessings of Allah be upon him, and his use of the story in guidance and admonition. The permissibility of speaking about earlier nations in what Islam has not brought anything contrary to. Souls in which there is readiness for good and truth return to uprightness, even if desires turn them aside for a while from the way of guidance. The superiority of knowledge with little worship over much worship with ignorance. The scholar is guided by the light of truth and knowledge, so he is granted success to guidance, benefits and brings benefit. The door of repentance is open, and the repentant is accepted however great and many his sins. The one who calls to good must have consummate wisdom; so that he perceives what sets souls right, and leads them along the way of hope and opening the door of good expectation. The acceptance of the repentance of one who killed intentionally. Keeping away from the people of sins and cutting them off as long as they remain in their state, and keeping company with the people of piety, knowledge and righteousness. Allah the Exalted's love of the repentance of His servants, and His telling the angels of it, taking pride in them. Striving and bearing hardship to join the righteous, and doing the deeds of those brought near, is a sign of a true wish to repent to Allah, mighty and majestic. The ability of the angels to take on forms. If proofs and circumstances conflict and the evidences multiply before the judge, he may use indications to decide which is weightier. The permissibility of appointing an arbiter. Whoever goes out emigrating in the path of Allah and dies, his reward is established with Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.ibadah",
+    "s.islam",
+    "s.malaikah",
+    "s.nabi",
+    "s.saw",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4448:sharh",
+   "hadith": "4448",
+   "field": "sharh",
+   "ar": "رميُ الجمار في يوم النحر وأيام التشريق عبادة جليلة، فيها معنى الخضوع لله تعالى، وامتثال أوامره والاقتداء بإبراهيم الخليل عليه الصلاة والسلام، وأول ما يبدأ به الحاج يوم النحر هو رمي الجمرة الكبرى لتكون فاتحة أعمال ذلك اليوم الجليلة، فيقف منها موقف النبي صلى الله عليه وسلم حيث الكعبة المشرفة عن يساره ومني عن يمينه واستقبلها ورماها بسبع حصيات يكبر مع كل واحدة كما وقف ابن مسعود رضي الله عنه هكذا وأخبر أن هذا هو مقام الذي أنزلت عليه سورة البقرة، صلى الله عليه وسلم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4448",
+   "sentences": [
+    "Jifan jamarori a ranar layya da kwanakin tashrik ibada ce mai girma, a cikinta akwai ma'anar ƙasƙantar da kai ga Allah Maɗaukakin Sarki, da bin umarninsa, da koyi da Ibrahim Badaɗayin Allah, tsira da aminci su tabbata a gare shi; kuma abu na farko da mahajjaci yake farawa da shi a ranar layya shi ne jifan babbar jamara domin ta zama farkon ayyukan wannan rana masu girma; sai ya tsaya daga gare ta inda Annabi, tsira da amincin Allah su tabbata a gare shi, ya tsaya, inda Ka'aba mai daraja take a hagunsa, Mina kuma a damansa, ya fuskance ta, ya jefe ta da tsakuwa bakwai yana kabbara tare da kowace ɗaya, kamar yadda Ibnu Mas'ud, Allah ya yarda da shi, ya tsaya haka, ya kuma ba da labarin cewa wannan shi ne «مقام الذي أنزلت عليه سورة البقرة», tsira da amincin Allah su tabbata a gare shi."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Jifan jamarori a ranar layya da kwanakin tashrik ibada ce mai girma, a cikinta akwai ma'anar ƙasƙantar da kai ga Allah Maɗaukakin Sarki, da bin umarninsa, da koyi da Ibrahim Badaɗayin Allah, tsira da aminci su tabbata a gare shi; kuma abu na farko da mahajjaci yake farawa da shi a ranar layya shi ne jifan babbar jamara domin ta zama farkon ayyukan wannan rana masu girma; sai ya tsaya daga gare ta inda Annabi, tsira da amincin Allah su tabbata a gare shi, ya tsaya, inda Ka'aba mai daraja take a hagunsa, Mina kuma a damansa, ya fuskance ta, ya jefe ta da tsakuwa bakwai yana kabbara tare da kowace ɗaya, kamar yadda Ibnu Mas'ud, Allah ya yarda da shi, ya tsaya haka, ya kuma ba da labarin cewa wannan shi ne «مقام الذي أنزلت عليه سورة البقرة», tsira da amincin Allah su tabbata a gare shi.",
+   "backSentences": [
+    "Stoning the jamarat on the day of sacrifice and the days of tashriq is a great act of worship, in which is the meaning of humbling oneself before Allah the Exalted, obeying His commands and following Ibrahim, the close friend of Allah, blessings and peace be upon him; and the first thing the pilgrim begins with on the day of sacrifice is stoning the great jamrah, so that it is the opening of the great deeds of that day; he stands at it where the Prophet, peace and blessings of Allah be upon him, stood, with the noble Ka'bah on his left and Mina on his right, faces it and stones it with seven pebbles, saying takbir with each one, as Ibn Mas'ud, may Allah be pleased with him, stood thus and told that this is «مقام الذي أنزلت عليه سورة البقرة», peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "Stoning the jamarat on the day of sacrifice and the days of tashriq is a great act of worship, in which is the meaning of humbling oneself before Allah the Exalted, obeying His commands and following Ibrahim, the close friend of Allah, blessings and peace be upon him; and the first thing the pilgrim begins with on the day of sacrifice is stoning the great jamrah, so that it is the opening of the great deeds of that day; he stands at it where the Prophet, peace and blessings of Allah be upon him, stood, with the noble Ka'bah on his left and Mina on his right, faces it and stones it with seven pebbles, saying takbir with each one, as Ibn Mas'ud, may Allah be pleased with him, stood thus and told that this is «مقام الذي أنزلت عليه سورة البقرة», peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "مقام الذي أنزلت عليه سورة البقرة"
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (on Ibrahim, sentence 1), given as «tsira da aminci su tabbata a gare shi», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4448:benefits",
+   "hadith": "4448",
+   "field": "benefits",
+   "ar": [
+    "مشروعية رمي جَمرَة العَقَبَة وحدها يوم النحر.",
+    "السُّنَّة في رمي جَمرَة العَقَبَة أن يستقبلها، بحيث تكون الكعبة عن يساره ومنى عن يمينه.",
+    "جواز رمي جَمَرَة العَقَبَة من أي مكان، سواء استقبلها، أو جعلها عن يمينه، أو عن يساره، أو من فوقها، أو من أسفلها، أو وسطها المهم أن تقع الجمار في الحوض.",
+    "يؤخذ من الحديث عدم مشروعية الوقوف للدعاء بعد رمي جمرة العقبة يوم النحر.",
+    "وجوب الرمي بسبع حصيات متعاقبات -واحدة بعد أخرى-.",
+    "شرع الرمي للتأسي به صلى الله عليه وسلم ، لا كما يعتقده العامة من رمي الشيطان.",
+    "تسمية هذه المواقف بـ\"الجمرات\" لا ما يقوله بعض الناس جهلا من تسميتها بـ\"الشيطان الكبير\" أو\" الشيطان الصغير\".",
+    "أن القرآن كلام الله منزل غير مخلوق.",
+    "جواز إضافة السورة إلى البقرة، خلافاً لمن منع ذلك.",
+    "ثبوت علو الله تعالى بذاته.",
+    "فضل ابن مسعود رضي الله عنه وحرصه على نشر السنة.",
+    "الحرص على مصاحبة ذوي العلم والفضل في سفر الحج."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4448",
+   "sentences": [
+    "Shar'antar jifan jamaratul Aƙaba ita kaɗai a ranar layya.",
+    "Sunna a jifan jamaratul Aƙaba ita ce a fuskance ta, ta yadda Ka'aba za ta kasance a hagunsa, Mina kuma a damansa.",
+    "Halaccin jifan jamaratul Aƙaba daga kowane wuri, ko ya fuskance ta, ko ya sanya ta a damansa, ko a hagunsa, ko daga samanta, ko daga ƙasanta, ko tsakiyarta; abin da ke da muhimmanci shi ne tsakuwar ta faɗa cikin kwamin.",
+    "Ana fahimta daga hadisin rashin shar'antar tsayawa don yin addu'a bayan jifan jamaratul Aƙaba a ranar layya.",
+    "Wajibcin jifa da tsakuwa bakwai a jere -ɗaya bayan ɗaya-.",
+    "An shar'anta jifa ne domin koyi da shi, tsira da amincin Allah su tabbata a gare shi, ba kamar yadda gama-garin mutane suke ƙudurtawa na jifan Shaiɗan ba.",
+    "Sanya wa waɗannan wurare suna \"jamarori\", ba abin da wasu mutane suke faɗa saboda jahilci na kiran su \"babban Shaiɗan\" ko \"ƙaramin Shaiɗan\" ba.",
+    "Alƙur'ani maganar Allah ne, saukakke, ba halitta ba.",
+    "Halaccin danganta sura ga Baƙara, saɓanin wanda ya hana hakan.",
+    "Tabbatar da ɗaukakar Allah Maɗaukakin Sarki da zatinsa.",
+    "Falalar Ibnu Mas'ud, Allah ya yarda da shi, da kwaɗayinsa na yaɗa Sunna.",
+    "Kwaɗayin abota da ma'abota ilimi da falala a tafiyar Hajji."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "text": [
+    "Shar'antar jifan jamaratul Aƙaba ita kaɗai a ranar layya.",
+    "Sunna a jifan jamaratul Aƙaba ita ce a fuskance ta, ta yadda Ka'aba za ta kasance a hagunsa, Mina kuma a damansa.",
+    "Halaccin jifan jamaratul Aƙaba daga kowane wuri, ko ya fuskance ta, ko ya sanya ta a damansa, ko a hagunsa, ko daga samanta, ko daga ƙasanta, ko tsakiyarta; abin da ke da muhimmanci shi ne tsakuwar ta faɗa cikin kwamin.",
+    "Ana fahimta daga hadisin rashin shar'antar tsayawa don yin addu'a bayan jifan jamaratul Aƙaba a ranar layya.",
+    "Wajibcin jifa da tsakuwa bakwai a jere -ɗaya bayan ɗaya-.",
+    "An shar'anta jifa ne domin koyi da shi, tsira da amincin Allah su tabbata a gare shi, ba kamar yadda gama-garin mutane suke ƙudurtawa na jifan Shaiɗan ba.",
+    "Sanya wa waɗannan wurare suna \"jamarori\", ba abin da wasu mutane suke faɗa saboda jahilci na kiran su \"babban Shaiɗan\" ko \"ƙaramin Shaiɗan\" ba.",
+    "Alƙur'ani maganar Allah ne, saukakke, ba halitta ba.",
+    "Halaccin danganta sura ga Baƙara, saɓanin wanda ya hana hakan.",
+    "Tabbatar da ɗaukakar Allah Maɗaukakin Sarki da zatinsa.",
+    "Falalar Ibnu Mas'ud, Allah ya yarda da shi, da kwaɗayinsa na yaɗa Sunna.",
+    "Kwaɗayin abota da ma'abota ilimi da falala a tafiyar Hajji."
+   ],
+   "backSentences": [
+    "The legitimacy of stoning Jamrat al-Aqabah alone on the day of sacrifice.",
+    "The Sunnah in stoning Jamrat al-Aqabah is to face it, so that the Ka'bah is on his left and Mina on his right.",
+    "The permissibility of stoning Jamrat al-Aqabah from any place, whether he faces it, puts it on his right or on his left, or from above it, below it or its middle; what matters is that the pebbles fall in the basin.",
+    "It is taken from the hadith that standing to supplicate after stoning Jamrat al-Aqabah on the day of sacrifice is not prescribed.",
+    "It is obligatory to throw seven pebbles in succession -one after another-.",
+    "Stoning was prescribed to follow his example, peace and blessings of Allah be upon him, not as common people believe, stoning the devil.",
+    "Calling these places \"the jamarat\", not what some people say out of ignorance, calling them \"the big devil\" or \"the small devil\".",
+    "The Quran is the speech of Allah, sent down, not created.",
+    "The permissibility of naming the surah after al-Baqarah, contrary to whoever forbade that.",
+    "Affirming the highness of Allah the Exalted in His essence.",
+    "The merit of Ibn Mas'ud, may Allah be pleased with him, and his eagerness to spread the Sunnah.",
+    "Eagerness to accompany people of knowledge and merit on the journey of Hajj."
+   ],
+   "backTranslation": "The legitimacy of stoning Jamrat al-Aqabah alone on the day of sacrifice. The Sunnah in stoning Jamrat al-Aqabah is to face it, so that the Ka'bah is on his left and Mina on his right. The permissibility of stoning Jamrat al-Aqabah from any place, whether he faces it, puts it on his right or on his left, or from above it, below it or its middle; what matters is that the pebbles fall in the basin. It is taken from the hadith that standing to supplicate after stoning Jamrat al-Aqabah on the day of sacrifice is not prescribed. It is obligatory to throw seven pebbles in succession -one after another-. Stoning was prescribed to follow his example, peace and blessings of Allah be upon him, not as common people believe, stoning the devil. Calling these places \"the jamarat\", not what some people say out of ignorance, calling them \"the big devil\" or \"the small devil\". The Quran is the speech of Allah, sent down, not created. The permissibility of naming the surah after al-Baqarah, contrary to whoever forbade that. Affirming the highness of Allah the Exalted in His essence. The merit of Ibn Mas'ud, may Allah be pleased with him, and his eagerness to spread the Sunnah. Eagerness to accompany people of knowledge and merit on the journey of Hajj.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.hajj",
+    "s.quran",
+    "s.ra",
+    "s.saw",
+    "s.shaytan",
+    "s.sunnah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4449:sharh",
+   "hadith": "4449",
+   "field": "sharh",
+   "ar": "نهى النبي صلى الله عليه وسلم عن صوم يوم الجمعة، إلا أن يُقرن به صوم يومٍ قبله أو بعده، أو يكون ضمن صوم معتاد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "Annabi, tsira da amincin Allah su tabbata a gare shi, ya hana yin azumin ranar Juma'a, sai dai idan an haɗa shi da azumin rana kafin ta ko bayan ta, ko kuma ya kasance a cikin azumin da aka saba."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Annabi, tsira da amincin Allah su tabbata a gare shi, ya hana yin azumin ranar Juma'a, sai dai idan an haɗa shi da azumin rana kafin ta ko bayan ta, ko kuma ya kasance a cikin azumin da aka saba.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, forbade fasting on Friday, unless the fast of a day before it or after it is joined to it, or it falls within a habitual fast."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, forbade fasting on Friday, unless the fast of a day before it or after it is joined to it, or it falls within a habitual fast.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4449:benefits",
+   "hadith": "4449",
+   "field": "benefits",
+   "ar": [
+    "النهي عن صوم يوم الجمعة إلا أن يصوم يوما قبله أو يوما بعده.",
+    "حكمة التشريع الإسلامي ، حيث فُرق بين صوم يومي العيدين ويوم الجمعة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "Hani daga azumin «يوم الجمعة إلا أن يصوم يوما قبله أو» wata rana bayanta.",
+    "Hikimar shari'ar Musulunci, inda aka bambanta tsakanin azumin ranakun idi biyu da ranar Juma'a."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Hani daga azumin «يوم الجمعة إلا أن يصوم يوما قبله أو» wata rana bayanta.",
+    "Hikimar shari'ar Musulunci, inda aka bambanta tsakanin azumin ranakun idi biyu da ranar Juma'a."
+   ],
+   "backSentences": [
+    "The prohibition of fasting «يوم الجمعة إلا أن يصوم يوما قبله أو» a day after it.",
+    "The wisdom of Islamic law, in that a difference is made between fasting the two days of Eid and Friday."
+   ],
+   "backTranslation": "The prohibition of fasting «يوم الجمعة إلا أن يصوم يوما قبله أو» a day after it. The wisdom of Islamic law, in that a difference is made between fasting the two days of Eid and Friday.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "يوم الجمعة إلا أن يصوم يوما قبله أو"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4528:sharh",
+   "hadith": "4528",
+   "field": "sharh",
+   "ar": "تحاور عبدالله بن عباس وَالْمِسْوَرِ بْنِ مَخْرَمَةَ رضي الله عنهم في الغُسل للمُحرم هل يغسل المحرم رأسه أم لا وموضع الشبهة فيه أنه لو حرك شعر رأسه لأمكن أن يكون متسبباً في سقوط بعض الشعر، فأرسلا عبدالله بن حنين إلى أبي أيوب رضي الله عنه ، فوجده يغتسل، فقال له أرسلني إليك ابن عباس يسألك كيف كان رسول الله -عليه الصلاة والسلام- يغتسل، فقال للذي يصب عليه الماء: اصبُبْ. بعد أن طأطأ الثوب الذي يستره، حتى بدا رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا رأيت رسول الله صلى الله عليه وسلم يفعل.\nفلما جاء الرسول وأخبرهما بتصويب ما رآه عبد الله بن عباس -وكانوا يطلبون الحق-، رجع الْمِسْوَرُ رضي الله عنه ، واعترف بالفضل لصاحبه، فقال: لا أُمَارِيكَ أبداً.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4528",
+   "sentences": [
+    "Abdullahi ɗan Abbas da Miswar ɗan Makhrama, Allah ya yarda da su, sun yi muhawara game da wankan mai harama: shin mai harama zai wanke kansa ko a'a; wurin shubuhar a ciki shi ne idan ya motsa gashin kansa zai iya zama sanadin faɗuwar wani gashi; sai suka aika Abdullahi ɗan Hunain zuwa wurin Abu Ayyub, Allah ya yarda da shi, sai ya same shi yana wanka, ya ce masa: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله», tsira da aminci su tabbata a gare shi, yake yin wanka; sai Abu Ayyub ya ce wa wanda ke zuba masa ruwa: «اصبُبْ».",
+    "Abu Ayyub, bayan ya sunkuyar da tufafin da ke rufe shi, har ya bayyana «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل».",
+    "Lokacin da ɗan saƙon ya zo ya ba su labarin dacewar abin da Abdullahi ɗan Abbas ya gani -kuma sun kasance suna neman gaskiya-, sai Miswar, Allah ya yarda da shi, ya koma, ya kuma yarda da falalar abokinsa, ya ce: «لا أُمَارِيكَ أبداً»."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "Abdullahi ɗan Abbas da Miswar ɗan Makhrama, Allah ya yarda da su, sun yi muhawara game da wankan mai harama: shin mai harama zai wanke kansa ko a'a; wurin shubuhar a ciki shi ne idan ya motsa gashin kansa zai iya zama sanadin faɗuwar wani gashi; sai suka aika Abdullahi ɗan Hunain zuwa wurin Abu Ayyub, Allah ya yarda da shi, sai ya same shi yana wanka, ya ce masa: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله», tsira da aminci su tabbata a gare shi, yake yin wanka; sai Abu Ayyub ya ce wa wanda ke zuba masa ruwa: «اصبُبْ». Abu Ayyub, bayan ya sunkuyar da tufafin da ke rufe shi, har ya bayyana «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل».\n\nLokacin da ɗan saƙon ya zo ya ba su labarin dacewar abin da Abdullahi ɗan Abbas ya gani -kuma sun kasance suna neman gaskiya-, sai Miswar, Allah ya yarda da shi, ya koma, ya kuma yarda da falalar abokinsa, ya ce: «لا أُمَارِيكَ أبداً».",
+   "backSentences": [
+    "Abdullah ibn Abbas and al-Miswar ibn Makhramah, may Allah be pleased with them, debated about the ritual bath of the one in ihram: does the one in ihram wash his head or not; the place of doubt in it is that if he moved the hair of his head he might cause some hair to fall; so they sent Abdullah ibn Hunayn to Abu Ayyub, may Allah be pleased with him, and he found him bathing; he said to him: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله», blessings and peace be upon him, used to bathe; then Abu Ayyub said to the one pouring water on him: «اصبُبْ».",
+    "Abu Ayyub, after he lowered the cloth that screened him, until there appeared «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل».",
+    "When the messenger came and told them that what Abdullah ibn Abbas had held was right -and they were seeking the truth-, al-Miswar, may Allah be pleased with him, turned back, acknowledged the merit of his companion and said: «لا أُمَارِيكَ أبداً»."
+   ],
+   "backTranslation": "Abdullah ibn Abbas and al-Miswar ibn Makhramah, may Allah be pleased with them, debated about the ritual bath of the one in ihram: does the one in ihram wash his head or not; the place of doubt in it is that if he moved the hair of his head he might cause some hair to fall; so they sent Abdullah ibn Hunayn to Abu Ayyub, may Allah be pleased with him, and he found him bathing; he said to him: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله», blessings and peace be upon him, used to bathe; then Abu Ayyub said to the one pouring water on him: «اصبُبْ». Abu Ayyub, after he lowered the cloth that screened him, until there appeared «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل». When the messenger came and told them that what Abdullah ibn Abbas had held was right -and they were seeking the truth-, al-Miswar, may Allah be pleased with him, turned back, acknowledged the merit of his companion and said: «لا أُمَارِيكَ أبداً».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra"
+   ],
+   "keptArabic": [
+    "أرسلني إليك ابن عباس يسألك كيف كان رسول الله",
+    "اصبُبْ",
+    "رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا",
+    "رأيت رسول الله صلى الله عليه وسلم يفعل",
+    "لا أُمَارِيكَ أبداً"
+   ],
+   "keptMore": [
+    {
+     "ar": "اصبُبْ",
+     "why": "speech"
+    },
+    {
+     "ar": "رأيت رسول الله صلى الله عليه وسلم يفعل",
+     "why": "speech"
+    },
+    {
+     "ar": "لا أُمَارِيكَ أبداً",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (sentence 1), given as «tsira da aminci su tabbata a gare shi», not the prayer",
+    "s.rasul": "«الرسول» in sentence 3 is the messenger the two Companions sent (Abdullah ibn Hunayn), not the Messenger of Allah: given as «ɗan saƙon»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4528:benefits",
+   "hadith": "4528",
+   "field": "benefits",
+   "ar": [
+    "جواز غسل المحرم رأسه، وتحريكه بيديه.",
+    "جواز إمرار اليد على شعر الرأس بالغسل إذا لم ينتف شعراً، ويسقطه.",
+    "جواز المناظرة في المسائل الشرعية لإظهار الحق.",
+    "قبول خبر الواحد في المسائل الدينية، وأن العمل به سائغ شائع عند الصحابة.",
+    "الرجوع إلى النصوص الشرعية عند الاختلاف، وترك الاجتهاد والقياس عندها.",
+    "جواز توكيل الثقة في السؤال عن العلم وقبول خبره فيه.",
+    "عِلم ابن عباس السابق بالحكم الشرعي ولهذا جاء السؤال: كيف كان يغسل رأسه ولم يَقُل: هل كان يغسل رأسه.",
+    "جواز إلقاء السلام على المتطهر في وضوء أو غسل، ومحادثته عند الحاجة.",
+    "جواز الاغتسال أمام الناس، إذا كان مستور العورة.",
+    "استحباب التستر وقت الغسل، فإن خاف من ينظر إليه وجب الستر.",
+    "جواز الاستعانة في الطهارة بالغير.",
+    "أن الأولى تسمية الرجل نفسه لمن قال له من أنت؟",
+    "سلوك طريق التعليم بالفعل؛ لأنه أقرب للفهم وأرسخ في الذهن.",
+    "الاعتراف للفاضل بفضله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4528",
+   "sentences": [
+    "Halaccin mai harama ya wanke kansa, ya motsa shi da hannayensa.",
+    "Halaccin shafa hannu a kan gashin kai da wanka idan bai tumɓuke gashi ya kuma kaɗa shi ba.",
+    "Halaccin muhawara a mas'alolin shari'a domin bayyana gaskiya.",
+    "Karɓar labarin mutum ɗaya a mas'alolin addini, kuma aiki da shi ya halatta kuma ya yaɗu a wurin Sahabbai.",
+    "Komawa ga nassoshin shari'a yayin saɓani, da barin ijtihadi da ƙiyasi a gabansu.",
+    "Halaccin wakilta amintacce wajen tambaya game da ilimi da karɓar labarinsa a cikinsa.",
+    "Sanin Ibnu Abbas a baya game da hukuncin shari'a, don haka tambayar ta zo: «كيف كان يغسل رأسه», bai ce: shin ya kasance «يغسل رأسه» ba.",
+    "Halaccin yin sallama ga mai tsarki a cikin alwala ko wanka, da yin magana da shi yayin buƙata.",
+    "Halaccin yin wanka a gaban mutane, idan al'aura a rufe take.",
+    "Ana so a suturta lokacin wanka, idan kuma ya ji tsoron wanda zai kalle shi, to rufewa ta wajaba.",
+    "Halaccin neman taimakon wani a cikin tsarki.",
+    "Abin da ya fi shi ne mutum ya ambaci sunansa ga wanda ya ce masa: kai wane ne?",
+    "Bin hanyar koyarwa da aiki;",
+    "domin ya fi kusa ga fahimta kuma ya fi kafuwa a cikin zuciya.",
+    "Yarda da falalar mai falala."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14
+   ],
+   "text": [
+    "Halaccin mai harama ya wanke kansa, ya motsa shi da hannayensa.",
+    "Halaccin shafa hannu a kan gashin kai da wanka idan bai tumɓuke gashi ya kuma kaɗa shi ba.",
+    "Halaccin muhawara a mas'alolin shari'a domin bayyana gaskiya.",
+    "Karɓar labarin mutum ɗaya a mas'alolin addini, kuma aiki da shi ya halatta kuma ya yaɗu a wurin Sahabbai.",
+    "Komawa ga nassoshin shari'a yayin saɓani, da barin ijtihadi da ƙiyasi a gabansu.",
+    "Halaccin wakilta amintacce wajen tambaya game da ilimi da karɓar labarinsa a cikinsa.",
+    "Sanin Ibnu Abbas a baya game da hukuncin shari'a, don haka tambayar ta zo: «كيف كان يغسل رأسه», bai ce: shin ya kasance «يغسل رأسه» ba.",
+    "Halaccin yin sallama ga mai tsarki a cikin alwala ko wanka, da yin magana da shi yayin buƙata.",
+    "Halaccin yin wanka a gaban mutane, idan al'aura a rufe take.",
+    "Ana so a suturta lokacin wanka, idan kuma ya ji tsoron wanda zai kalle shi, to rufewa ta wajaba.",
+    "Halaccin neman taimakon wani a cikin tsarki.",
+    "Abin da ya fi shi ne mutum ya ambaci sunansa ga wanda ya ce masa: kai wane ne?",
+    "Bin hanyar koyarwa da aiki; domin ya fi kusa ga fahimta kuma ya fi kafuwa a cikin zuciya.",
+    "Yarda da falalar mai falala."
+   ],
+   "backSentences": [
+    "The permissibility of the one in ihram washing his head and moving it with his hands.",
+    "The permissibility of passing the hand over the hair of the head in washing if it does not pluck out hair and make it fall.",
+    "The permissibility of debate in matters of the Shari'ah to make the truth appear.",
+    "Accepting the report of a single narrator in religious matters, and that acting on it was accepted and widespread among the Companions.",
+    "Returning to the texts of the Shari'ah at disagreement, and leaving independent reasoning and analogy before them.",
+    "The permissibility of appointing a trustworthy person to ask about knowledge and accepting his report in it.",
+    "Ibn Abbas's prior knowledge of the ruling of the Shari'ah; therefore the question came: «كيف كان يغسل رأسه», and he did not say: did he «يغسل رأسه».",
+    "The permissibility of greeting someone purifying himself in ablution or bathing, and speaking with him when needed.",
+    "The permissibility of bathing in front of people, if the private parts are covered.",
+    "It is recommended to screen oneself at the time of bathing, and if he fears someone will look at him, screening becomes obligatory.",
+    "The permissibility of seeking another's help in purification.",
+    "It is better for a man to name himself to whoever says to him: who are you?",
+    "Following the way of teaching by action;",
+    "because it is nearer to understanding and firmer in the mind.",
+    "Acknowledging the merit of the one of merit."
+   ],
+   "backTranslation": "The permissibility of the one in ihram washing his head and moving it with his hands. The permissibility of passing the hand over the hair of the head in washing if it does not pluck out hair and make it fall. The permissibility of debate in matters of the Shari'ah to make the truth appear. Accepting the report of a single narrator in religious matters, and that acting on it was accepted and widespread among the Companions. Returning to the texts of the Shari'ah at disagreement, and leaving independent reasoning and analogy before them. The permissibility of appointing a trustworthy person to ask about knowledge and accepting his report in it. Ibn Abbas's prior knowledge of the ruling of the Shari'ah; therefore the question came: «كيف كان يغسل رأسه», and he did not say: did he «يغسل رأسه». The permissibility of greeting someone purifying himself in ablution or bathing, and speaking with him when needed. The permissibility of bathing in front of people, if the private parts are covered. It is recommended to screen oneself at the time of bathing, and if he fears someone will look at him, screening becomes obligatory. The permissibility of seeking another's help in purification. It is better for a man to name himself to whoever says to him: who are you? Following the way of teaching by action; because it is nearer to understanding and firmer in the mind. Acknowledging the merit of the one of merit.",
+   "glossaryTerms": [
+    "s.sahabah"
+   ],
+   "keptArabic": [
+    "كيف كان يغسل رأسه",
+    "يغسل رأسه"
+   ],
+   "keptMore": [
+    {
+     "ar": "كيف كان يغسل رأسه",
+     "why": "sentence"
+    },
+    {
+     "ar": "يغسل رأسه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
