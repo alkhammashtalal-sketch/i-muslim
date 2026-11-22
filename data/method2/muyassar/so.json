@@ -10134,6 +10134,392 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:160",
+   "ar": "إن يمددكم الله بنصره ومعونته فلا أحد يستطيع أن يغلبكم، وإن يخذلكم فمن هذا الذي يستطيع أن ينصركم من بعد خذلانه لكم؟ وعلى الله وحده فليتوكل المؤمنون.",
+   "sentences": [
+    "Hadduu Alle idinku taageero gargaarkiisa iyo kaalmadiisa, ma jiro cid idinka adkaan karta, hadduu idin dayicona, yaa idiin gargaari kara kaddib markuu idin dayacay?",
+    "Alle keligiis ha isku halleeyaan mu’miniintu."
+   ],
+   "text": "Hadduu Alle idinku taageero gargaarkiisa iyo kaalmadiisa, ma jiro cid idinka adkaan karta, hadduu idin dayicona, yaa idiin gargaari kara kaddib markuu idin dayacay? Alle keligiis ha isku halleeyaan mu’miniintu.",
+   "backSentences": [
+    "If Allah supports you with His help and His aid, there is no one who can overcome you, and if He forsakes you, who is able to help you after His forsaking you?",
+    "And upon Allah alone let the believers rely."
+   ],
+   "backTranslation": "If Allah supports you with His help and His aid, there is no one who can overcome you, and if He forsakes you, who is able to help you after His forsaking you? And upon Allah alone let the believers rely.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:162",
+   "ar": "لا يستوي من كان قصده رضوان الله ومن هو مُكِبٌ على المعاصي، مسخط لربه، فاستحق بذلك سكن جهنم، وبئس المصير.",
+   "sentences": [
+    "Ma sinna qofka ujeeddadiisu tahay raallinimada Alle iyo kan ku dhex jira dembiyada oo Rabbigiis cadhaysiiya, markaas taas ku mutaystay inuu ku hoydo Jahannam; waana meel loo ahaado oo xun."
+   ],
+   "text": "Ma sinna qofka ujeeddadiisu tahay raallinimada Alle iyo kan ku dhex jira dembiyada oo Rabbigiis cadhaysiiya, markaas taas ku mutaystay inuu ku hoydo Jahannam; waana meel loo ahaado oo xun.",
+   "backSentences": [
+    "Not equal are the one whose aim is the good pleasure of Allah and the one who is given over to sins, angering his Lord, and by that has earned dwelling in Jahannam; and evil is that destination."
+   ],
+   "backTranslation": "Not equal are the one whose aim is the good pleasure of Allah and the one who is given over to sins, angering his Lord, and by that has earned dwelling in Jahannam; and evil is that destination.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:163",
+   "ar": "أصحاب الجنة المتبعون لما يرضي الله متفاوتون في الدرجات، وأصحاب النار المتبعون لما يسخط الله متفاوتون في الدركات، لا يستوون. والله بصير بأعمالهم لا يخفى عليه منها شيء.",
+   "sentences": [
+    "Ehlu Jannada oo raaca waxa Alle raalli geliya darajooyin bay ku kala duwan yihiin, ehlu Naartana oo raaca waxa Alle cadhaysiiya heerar hoose ayay ku kala duwan yihiin; ma sinna.",
+    "Alle wuu arkaa camalladooda, waxba kama qarsoona."
+   ],
+   "text": "Ehlu Jannada oo raaca waxa Alle raalli geliya darajooyin bay ku kala duwan yihiin, ehlu Naartana oo raaca waxa Alle cadhaysiiya heerar hoose ayay ku kala duwan yihiin; ma sinna. Alle wuu arkaa camalladooda, waxba kama qarsoona.",
+   "backSentences": [
+    "The people of Paradise, who follow what pleases Allah, differ in degrees, and the people of the Fire, who follow what angers Allah, differ in lower levels; they are not equal.",
+    "And Allah sees their deeds, nothing of them is hidden from Him."
+   ],
+   "backTranslation": "The people of Paradise, who follow what pleases Allah, differ in degrees, and the people of the Fire, who follow what angers Allah, differ in lower levels; they are not equal. And Allah sees their deeds, nothing of them is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:164",
+   "ar": "لقد أنعم الله على المؤمنين من العرب؛ إذ بعث فيهم رسولا من أنفسهم، يتلو عليهم آيات القرآن، ويطهرهم من الشرك والأخلاق الفاسدة، ويعلمهم القرآن والسنة، وإن كانوا من قبل هذا الرسول لفي غيٍّ وجهل ظاهر.",
+   "sentences": [
+    "“Alle wuxuu ku manneystay (Nicmo Weyn) mu’miniinta” [Aal Cimraan 3:164, tarjumaadda macnaha ee Yacob] – Alle wuxuu nicmo siiyey mu’miniinta Carabta ah –;",
+    "“markuu ka soo saaray dhexdooda Rasuul ka mid ah (Nabi Muxammad), u akhriyaya Aayadihiisa” [Aal Cimraan 3:164, tarjumaadda macnaha ee Yacob] – aayadaha Qur’aanka –, oo ka daahiriya shirkiga iyo akhlaaqda xun, oo bara Qur’aanka iyo Sunnada, iyagoo Rasuulkan ka hor ku jiray lumis iyo jahli muuqda."
+   ],
+   "text": "“Alle wuxuu ku manneystay (Nicmo Weyn) mu’miniinta” [Aal Cimraan 3:164, tarjumaadda macnaha ee Yacob] – Alle wuxuu nicmo siiyey mu’miniinta Carabta ah –; “markuu ka soo saaray dhexdooda Rasuul ka mid ah (Nabi Muxammad), u akhriyaya Aayadihiisa” [Aal Cimraan 3:164, tarjumaadda macnaha ee Yacob] – aayadaha Qur’aanka –, oo ka daahiriya shirkiga iyo akhlaaqda xun, oo bara Qur’aanka iyo Sunnada, iyagoo Rasuulkan ka hor ku jiray lumis iyo jahli muuqda.",
+   "backSentences": [
+    "\"Allah has bestowed (a great favour) on the believers\" [3:164, translation of the meanings by Yacob] – Allah favoured the believers among the Arabs –;",
+    "\"when He brought out from their midst a Messenger who is one of them (the Prophet Muhammad), reading to them His Ayat\" [3:164, translation of the meanings by Yacob] – the ayat of the Qur'an –, purifying them of associating partners and of bad character, and teaching them the Qur'an and the Sunnah, while before this Messenger they were in straying and plain ignorance."
+   ],
+   "backTranslation": "\"Allah has bestowed (a great favour) on the believers\" [3:164, translation of the meanings by Yacob] – Allah favoured the believers among the Arabs –; \"when He brought out from their midst a Messenger who is one of them (the Prophet Muhammad), reading to them His Ayat\" [3:164, translation of the meanings by Yacob] – the ayat of the Qur'an –, purifying them of associating partners and of bad character, and teaching them the Qur'an and the Sunnah, while before this Messenger they were in straying and plain ignorance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.quran",
+    "m.rasul",
+    "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:164",
+     "sura": 3,
+     "aya": 164,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle wuxuu ku manneystay (Nicmo Weyn) mu’miniinta",
+     "ar": "لَقَدْ مَنَّ اللَّهُ عَلَى الْمُؤْمِنِينَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:164",
+     "sura": 3,
+     "aya": 164,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "markuu ka soo saaray dhexdooda Rasuul ka mid ah (Nabi Muxammad), u akhriyaya Aayadihiisa",
+     "ar": "إِذْ بَعَثَ فِيهِمْ رَسُولًا مِّنْ أَنفُسِهِمْ يَتْلُو عَلَيْهِمْ آيَاتِهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:165",
+   "ar": "أولما أصابتكم -أيها المؤمنون- مصيبة، وهي ما أُصيب منكم يوم \"أُحد\" قد أصبتم مثليها من المشركين في يوم \"بدْر\"، قلتم متعجبين: كيف يكون هذا ونحن مسلمون ورسول الله صلى الله عليه وسلم فينا وهؤلاء مشركون؟ قل لهم -أيها النبي-: هذا الذي أصابكم هو من عند أنفسكم بسبب مخالفتكم أمْرَ رسولكم وإقبالكم على جمع الغنائم. إن الله يفعل ما يشاء ويحكم ما يريد، لا معقِّب ‌‌‌‌لحكمه.",
+   "sentences": [
+    "Ma markii – mu’miniintow – ay idinku dhacday musiibo, taasoo ah wixii laydinka helay maalintii Uxud, iyadoo aad mushrikiinta ka gaarsiiseen labanlaabkeed maalintii Badar, ayaad tidhaahdeen idinkoo la yaabban: sidee taasi ku dhacday annagoo Muslimiin ah, Rasuulka Alle ﷺ uu nala joogo, kuwanna ay mushrikiin yihiin?",
+    "Dheh – Nabiyow –: tan idin gaartay “Waa xagga nafahiinna” [Aal Cimraan 3:165, tarjumaadda macnaha ee Yacob], sababtoo ah inaad ka hor timaaddeen amarka Rasuulkiinna oo aad u jeesateen ururinta qanaa’imta.",
+    "Alle wuxuu falaa wuxuu doono, wuxuuna xukumaa wuxuu rabo, ma jiro cid dib u celin karta xukunkiisa."
+   ],
+   "text": "Ma markii – mu’miniintow – ay idinku dhacday musiibo, taasoo ah wixii laydinka helay maalintii Uxud, iyadoo aad mushrikiinta ka gaarsiiseen labanlaabkeed maalintii Badar, ayaad tidhaahdeen idinkoo la yaabban: sidee taasi ku dhacday annagoo Muslimiin ah, Rasuulka Alle ﷺ uu nala joogo, kuwanna ay mushrikiin yihiin? Dheh – Nabiyow –: tan idin gaartay “Waa xagga nafahiinna” [Aal Cimraan 3:165, tarjumaadda macnaha ee Yacob], sababtoo ah inaad ka hor timaaddeen amarka Rasuulkiinna oo aad u jeesateen ururinta qanaa’imta. Alle wuxuu falaa wuxuu doono, wuxuuna xukumaa wuxuu rabo, ma jiro cid dib u celin karta xukunkiisa.",
+   "backSentences": [
+    "Is it that when – O believers – a calamity struck you, namely what was inflicted on you on the day of Uhud, while you had inflicted twice as much on the polytheists on the day of Badr, you said in wonder: how did this happen, when we are Muslims, the Messenger of Allah ﷺ is with us, and these are polytheists?",
+    "Say – O Prophet –: this that struck you, \"it is from your own selves\" [3:165, translation of the meanings by Yacob], because you went against the command of your Messenger and turned to gathering the spoils.",
+    "Allah does what He wills and decrees what He wants, there is no one who can reverse His decree."
+   ],
+   "backTranslation": "Is it that when – O believers – a calamity struck you, namely what was inflicted on you on the day of Uhud, while you had inflicted twice as much on the polytheists on the day of Badr, you said in wonder: how did this happen, when we are Muslims, the Messenger of Allah ﷺ is with us, and these are polytheists? Say – O Prophet –: this that struck you, \"it is from your own selves\" [3:165, translation of the meanings by Yacob], because you went against the command of your Messenger and turned to gathering the spoils. Allah does what He wills and decrees what He wants, there is no one who can reverse His decree.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:165",
+     "sura": 3,
+     "aya": 165,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Waa xagga nafahiinna",
+     "ar": "هُوَ مِنْ عِندِ أَنفُسِكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:166",
+   "ar": "وما وقع بكم مِن جراح أو قتل في غزوة \"أُحد\" يوم التقى جَمْعُ المؤمنين وجمع المشركين فكان النصر للمؤمنين أولا ثم للمشركين ثانيًا، فذلك كله بقضاء الله وقدره، وليظهر ما علمه الله في الأزل؛ ليميز المؤمنين الصادقين منكم.",
+   "sentences": [
+    "Wixii idinku dhacay oo dhaawac ama dil ah duullaankii Uxud, maalintii ay kulmeen jamaacada mu’miniinta iyo jamaacada mushrikiinta, guushuna marka hore mu’miniinta u ahayd kaddibna mushrikiinta, dhammaan taasi waxay ahayd go’aanka iyo qaddarka Alle, iyo si ay u muuqato wixii Alle ogaa azalkii;",
+    "si uu u sooco mu’miniinta runta ah ee idinka mid ah."
+   ],
+   "text": "Wixii idinku dhacay oo dhaawac ama dil ah duullaankii Uxud, maalintii ay kulmeen jamaacada mu’miniinta iyo jamaacada mushrikiinta, guushuna marka hore mu’miniinta u ahayd kaddibna mushrikiinta, dhammaan taasi waxay ahayd go’aanka iyo qaddarka Alle, iyo si ay u muuqato wixii Alle ogaa azalkii; si uu u sooco mu’miniinta runta ah ee idinka mid ah.",
+   "backSentences": [
+    "What befell you of wounds or killing at the battle of Uhud, the day the host of the believers and the host of the polytheists met, and victory was the believers' first and then the polytheists', all of that was by the decree and the measuring of Allah, and so that what Allah knew from eternity might appear;",
+    "so that He might distinguish the truthful believers among you."
+   ],
+   "backTranslation": "What befell you of wounds or killing at the battle of Uhud, the day the host of the believers and the host of the polytheists met, and victory was the believers' first and then the polytheists', all of that was by the decree and the measuring of Allah, and so that what Allah knew from eternity might appear; so that He might distinguish the truthful believers among you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:167",
+   "ar": "وليعلم المنافقين الذين كشف الله ما في قلوبهم حين قال المؤمنون لهم: تعالوا قاتلوا معنا في سبيل الله، أو كونوا عونًا لنا بتكثيركم سوادنا، فقالوا: لو نعلم أنكم تقاتلون أحدًا لكنا معكم عليهم، هم للكفر في هذا اليوم أقرب منهم للإيمان؛ لأنهم يقولون بأفواههم ما ليس في قلوبهم. والله أعلم بما يُخفون في صدورهم.",
+   "sentences": [
+    "Iyo si uu Alle u muujiyo munaafiqiinta uu soo bandhigay waxa quluubtooda ku jira, markii mu’miniintu ku yidhaahdeen: kaalaya oo nala dagaallama jidka Alle, ama noqda gargaar noo ah idinkoo tiradayada badinaya, markaasay yidhaahdeen: haddaan ogaan lahayn inaad cid la dagaallamaysaan, waan idinla jiri lahayn iyaga ka dhan; iyagu maalintaas gaalnimada ayay uga dhowaayeen iimaanka;",
+    "maxaa yeelay “Waxay ka yidhaahdaan afafkooda waxaan ku jirin quluubtooda” [Aal Cimraan 3:167, tarjumaadda macnaha ee Yacob].",
+    "“Allena wuu Og yahay waxay qarin” [Aal Cimraan 3:167, tarjumaadda macnaha ee Yacob] – waxay laabtooda ku qarinayaan –."
+   ],
+   "text": "Iyo si uu Alle u muujiyo munaafiqiinta uu soo bandhigay waxa quluubtooda ku jira, markii mu’miniintu ku yidhaahdeen: kaalaya oo nala dagaallama jidka Alle, ama noqda gargaar noo ah idinkoo tiradayada badinaya, markaasay yidhaahdeen: haddaan ogaan lahayn inaad cid la dagaallamaysaan, waan idinla jiri lahayn iyaga ka dhan; iyagu maalintaas gaalnimada ayay uga dhowaayeen iimaanka; maxaa yeelay “Waxay ka yidhaahdaan afafkooda waxaan ku jirin quluubtooda” [Aal Cimraan 3:167, tarjumaadda macnaha ee Yacob]. “Allena wuu Og yahay waxay qarin” [Aal Cimraan 3:167, tarjumaadda macnaha ee Yacob] – waxay laabtooda ku qarinayaan –.",
+   "backSentences": [
+    "And so that Allah might make evident the hypocrites, whose hearts He laid bare, when the believers said to them: come and fight with us in the way of Allah, or be a help to us by adding to our numbers, and they said: if we knew that you would fight anyone, we would be with you against them; they were that day nearer to disbelief than to faith;",
+    "because \"they say with their mouths what is not in their hearts\" [3:167, translation of the meanings by Yacob].",
+    "\"And Allah knows what they hide\" [3:167, translation of the meanings by Yacob] – what they conceal in their breasts –."
+   ],
+   "backTranslation": "And so that Allah might make evident the hypocrites, whose hearts He laid bare, when the believers said to them: come and fight with us in the way of Allah, or be a help to us by adding to our numbers, and they said: if we knew that you would fight anyone, we would be with you against them; they were that day nearer to disbelief than to faith; because \"they say with their mouths what is not in their hearts\" [3:167, translation of the meanings by Yacob]. \"And Allah knows what they hide\" [3:167, translation of the meanings by Yacob] – what they conceal in their breasts –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:167",
+     "sura": 3,
+     "aya": 167,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Waxay ka yidhaahdaan afafkooda waxaan ku jirin quluubtooda",
+     "ar": "يَقُولُونَ بِأَفْوَاهِهِم مَّا لَيْسَ فِي قُلُوبِهِمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:167",
+     "sura": 3,
+     "aya": 167,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allena wuu Og yahay waxay qarin",
+     "ar": "وَاللَّهُ أَعْلَمُ بِمَا يَكْتُمُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:168",
+   "ar": "هؤلاء المنافقون هم الذين قعدوا وقالوا لإخوانهم الذين أصيبوا مع المسلمين في حربهم المشركين يوم \"أُحد\": لو أطاعَنا هؤلاء ما قتلوا. قل لهم -أيها الرسول-: فادفعوا عن أنفسكم الموت إن كنتم صادقين في دعواكم أنهم لو أطاعوكم ما قتلوا، وأنكم قد نجوتم منه بقعودكم عن القتال.",
+   "sentences": [
+    "Munaafiqiintan waa kuwii fadhiistay oo ku yidhi walaalahood ee wax ku dhacay iyagoo la jira Muslimiinta dagaalkoodii ay la galeen mushrikiinta maalintii Uxud: haddii kuwani na adeeci lahaayeen lama dileen.",
+    "Dheh – Rasuulow –: “Ka dhawra nafahiinna dhimashada, haddaad run sheegaysaan” [Aal Cimraan 3:168, tarjumaadda macnaha ee Yacob] – sheegashadiinna ah inay haddii ay idin adeeci lahaayeen aan la dileen, iyo inaad idinku ka badbaadeen dhimashada fadhiisigiinna dagaalka –."
+   ],
+   "text": "Munaafiqiintan waa kuwii fadhiistay oo ku yidhi walaalahood ee wax ku dhacay iyagoo la jira Muslimiinta dagaalkoodii ay la galeen mushrikiinta maalintii Uxud: haddii kuwani na adeeci lahaayeen lama dileen. Dheh – Rasuulow –: “Ka dhawra nafahiinna dhimashada, haddaad run sheegaysaan” [Aal Cimraan 3:168, tarjumaadda macnaha ee Yacob] – sheegashadiinna ah inay haddii ay idin adeeci lahaayeen aan la dileen, iyo inaad idinku ka badbaadeen dhimashada fadhiisigiinna dagaalka –.",
+   "backSentences": [
+    "These hypocrites are the ones who sat back and said of their brothers who were struck while with the Muslims in their war against the polytheists on the day of Uhud: had these obeyed us, they would not have been killed.",
+    "Say – O Messenger –: \"Ward off death from your own selves, if you are telling the truth\" [3:168, translation of the meanings by Yacob] – in your claim that had they obeyed you they would not have been killed, and that you escaped death by sitting back from the fighting –."
+   ],
+   "backTranslation": "These hypocrites are the ones who sat back and said of their brothers who were struck while with the Muslims in their war against the polytheists on the day of Uhud: had these obeyed us, they would not have been killed. Say – O Messenger –: \"Ward off death from your own selves, if you are telling the truth\" [3:168, translation of the meanings by Yacob] – in your claim that had they obeyed you they would not have been killed, and that you escaped death by sitting back from the fighting –.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:168",
+     "sura": 3,
+     "aya": 168,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ka dhawra nafahiinna dhimashada, haddaad run sheegaysaan",
+     "ar": "فَادْرَءُوا عَنْ أَنفُسِكُمُ الْمَوْتَ إِن كُنتُمْ صَادِقِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:169",
+   "ar": "ولا تظنَّنَّ -أيها النبي- أن الذين قتلوا في سبيل الله أموات لا يُحِسُّون شيئًا، بل هم أحياء حياة برزخية في جوار ربهم الذي جاهدوا من أجله، وماتوا في سبيله، يجري عليهم رزقهم في الجنة، ويُنعَّمون.",
+   "sentences": [
+    "– Nabiyow – “Ha moodina kuwa lagu dilay Arrinka Alle meyti” [Aal Cimraan 3:169, tarjumaadda macnaha ee Yacob] oo aan waxba dareemin, ee waa nool yihiin nolol barzakh ah, iyagoo jooga Rabbigood agtiisa ee ay u jihaadeen, jidkiisana ku dhinteen; waxaa loo soo jaraa risqigooda Jannada dhexdeeda, waana la nicmeeyaa."
+   ],
+   "text": "– Nabiyow – “Ha moodina kuwa lagu dilay Arrinka Alle meyti” [Aal Cimraan 3:169, tarjumaadda macnaha ee Yacob] oo aan waxba dareemin, ee waa nool yihiin nolol barzakh ah, iyagoo jooga Rabbigood agtiisa ee ay u jihaadeen, jidkiisana ku dhinteen; waxaa loo soo jaraa risqigooda Jannada dhexdeeda, waana la nicmeeyaa.",
+   "backSentences": [
+    "– O Prophet – \"do not suppose those slain on the Path of Allah to be dead\" [3:169, translation of the meanings by Yacob], perceiving nothing; rather they are alive with a life of the barzakh, near their Lord for whom they strove and in whose way they died; their provision flows to them in Paradise, and they are granted bliss."
+   ],
+   "backTranslation": "– O Prophet – \"do not suppose those slain on the Path of Allah to be dead\" [3:169, translation of the meanings by Yacob], perceiving nothing; rather they are alive with a life of the barzakh, near their Lord for whom they strove and in whose way they died; their provision flows to them in Paradise, and they are granted bliss.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:169",
+     "sura": 3,
+     "aya": 169,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ha moodina kuwa lagu dilay Arrinka Alle meyti",
+     "ar": "وَلَا تَحْسَبَنَّ الَّذِينَ قُتِلُوا فِي سَبِيلِ اللَّهِ أَمْوَاتًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:171",
+   "ar": "وإنهم في فرحة غامرة بما أُعطوا من نعم الله وجزيل عطائه، وأن الله لا يضيع أجر المؤمنين به، بل ينمِّيه ويزيده من فضله.",
+   "sentences": [
+    "Waxayna ku jiraan farxad aad u weyn wixii la siiyey oo ah nicmooyinka Alle iyo deeqdiisa badan, “iyo inaanu Alle dayaceyn ajarka mu’miniinta” [Aal Cimraan 3:171, tarjumaadda macnaha ee Yacob] – mu’miniinta rumaysan isaga –, balse wuu kordhiyaa oo wuxuu ugu daraa fadligiisa."
+   ],
+   "text": "Waxayna ku jiraan farxad aad u weyn wixii la siiyey oo ah nicmooyinka Alle iyo deeqdiisa badan, “iyo inaanu Alle dayaceyn ajarka mu’miniinta” [Aal Cimraan 3:171, tarjumaadda macnaha ee Yacob] – mu’miniinta rumaysan isaga –, balse wuu kordhiyaa oo wuxuu ugu daraa fadligiisa.",
+   "backSentences": [
+    "And they are in overflowing joy at what they were given of the favours of Allah and His abundant giving, \"and that Allah does not let the reward of the believers go to waste\" [3:171, translation of the meanings by Yacob] – the believers who believe in Him –, rather He makes it grow and adds to it from His bounty."
+   ],
+   "backTranslation": "And they are in overflowing joy at what they were given of the favours of Allah and His abundant giving, \"and that Allah does not let the reward of the believers go to waste\" [3:171, translation of the meanings by Yacob] – the believers who believe in Him –, rather He makes it grow and adds to it from His bounty.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:171",
+     "sura": 3,
+     "aya": 171,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "iyo inaanu Alle dayaceyn ajarka mu’miniinta",
+     "ar": "وَأَنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُؤْمِنِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:172",
+   "ar": "الذين لبُّوا نداء الله ورسوله وخرجوا في أعقاب المشركين إلى \"حمراء الأسد\" بعد هزيمتهم في غزوة \"أُحد\" مع ما كان بهم من آلام وجراح، وبذلوا غاية جهدهم، والتزموا بهدي نبيهم، للمحسنين منهم والمتقين ثواب عظيم.",
+   "sentences": [
+    "Kuwii ka jawaabay baaqa Alle iyo Rasuulkiisa oo ka daba baxay mushrikiinta ilaa Xamraa’ul-Asad, jabkoodii duullaankii Uxud kaddib, iyagoo qaba xanuun iyo dhaawacyo, oo bixiyey dadaalkoodii ugu sarreeyey, oo ku dhegay hanuunka Nabigooda, kuwooda sama fala oo dhowrsada waxay leeyihiin abaal weyn."
+   ],
+   "text": "Kuwii ka jawaabay baaqa Alle iyo Rasuulkiisa oo ka daba baxay mushrikiinta ilaa Xamraa’ul-Asad, jabkoodii duullaankii Uxud kaddib, iyagoo qaba xanuun iyo dhaawacyo, oo bixiyey dadaalkoodii ugu sarreeyey, oo ku dhegay hanuunka Nabigooda, kuwooda sama fala oo dhowrsada waxay leeyihiin abaal weyn.",
+   "backSentences": [
+    "Those who answered the call of Allah and His Messenger and went out after the polytheists as far as Hamra' al-Asad, after their defeat at the battle of Uhud, despite the pains and wounds they had, and gave their utmost effort, and held to the guidance of their Prophet, for those of them who do good and guard themselves there is a great reward."
+   ],
+   "backTranslation": "Those who answered the call of Allah and His Messenger and went out after the polytheists as far as Hamra' al-Asad, after their defeat at the battle of Uhud, despite the pains and wounds they had, and gave their utmost effort, and held to the guidance of their Prophet, for those of them who do good and guard themselves there is a great reward.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:173",
+   "ar": "وهم الذين قال لهم بعض المشركين: إن أبا سفيان ومن معه قد أجمعوا أمرهم على الرجوع إليكم لاستئصالكم، فاحذروهم واتقوا لقاءهم، فإنه لا طاقة لكم بهم، فزادهم ذلك التخويف يقينًا وتصديقًا بوعد الله لهم، ولم يَثْنِهم ذلك عن عزمهم، فساروا إلى حيث شاء الله، وقالوا: حسبنا الله أي: كافينا، ونِعْم الوكيل المفوَّض إليه تدبير عباده.",
+   "sentences": [
+    "Waana kuwii ay qaar ka mid ah mushrikiintu ku yidhaahdeen: Abuu Sufyaan iyo kuwa la jiraa waxay go’aansadeen inay idiin soo noqdaan si ay idiin tirtiraan, ee ka digtoonaada oo ka fogaada la kulankooda, maxaa yeelay awood uma lihidin; markaas cabsigelintaasi waxay u kordhisay yaqiin iyo rumayn ballanka Alle ee ay u lahaayeen, umana celin go’aankoodii, ee waxay u socdeen meeshii Alle doonay, waxayna yidhaahdeen: “Alle baa nagu filan, Isagaana u fiican wakiil” [Aal Cimraan 3:173, tarjumaadda macnaha ee Yacob] – Alle ayaa nagu filan; isaguna waa wakiilka ugu wanaagsan ee loo xilsaaray maamulka addoomihiisa –."
+   ],
+   "text": "Waana kuwii ay qaar ka mid ah mushrikiintu ku yidhaahdeen: Abuu Sufyaan iyo kuwa la jiraa waxay go’aansadeen inay idiin soo noqdaan si ay idiin tirtiraan, ee ka digtoonaada oo ka fogaada la kulankooda, maxaa yeelay awood uma lihidin; markaas cabsigelintaasi waxay u kordhisay yaqiin iyo rumayn ballanka Alle ee ay u lahaayeen, umana celin go’aankoodii, ee waxay u socdeen meeshii Alle doonay, waxayna yidhaahdeen: “Alle baa nagu filan, Isagaana u fiican wakiil” [Aal Cimraan 3:173, tarjumaadda macnaha ee Yacob] – Alle ayaa nagu filan; isaguna waa wakiilka ugu wanaagsan ee loo xilsaaray maamulka addoomihiisa –.",
+   "backSentences": [
+    "And they are those to whom some of the polytheists said: Abu Sufyan and those with him have resolved to come back to you to wipe you out, so beware of them and avoid meeting them, for you have no strength against them; and that frightening increased them in certainty and in believing the promise of Allah to them, and it did not turn them from their resolve, but they went where Allah willed, and they said: \"Allah is enough for us, and He is the finest trustee\" [3:173, translation of the meanings by Yacob] – Allah suffices us; and He is the best Trustee, to whom the governing of His servants is entrusted –."
+   ],
+   "backTranslation": "And they are those to whom some of the polytheists said: Abu Sufyan and those with him have resolved to come back to you to wipe you out, so beware of them and avoid meeting them, for you have no strength against them; and that frightening increased them in certainty and in believing the promise of Allah to them, and it did not turn them from their resolve, but they went where Allah willed, and they said: \"Allah is enough for us, and He is the finest trustee\" [3:173, translation of the meanings by Yacob] – Allah suffices us; and He is the best Trustee, to whom the governing of His servants is entrusted –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:173",
+     "sura": 3,
+     "aya": 173,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle baa nagu filan, Isagaana u fiican wakiil",
+     "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
