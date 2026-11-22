@@ -6470,6 +6470,732 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3157:sharh",
+   "hadith": "3157",
+   "field": "sharh",
+   "ar": "يُخْبِرُ النبيُّ صلى الله عليه وسلم أنَّ مَن طَلَبَ الشهادةَ والقتلَ في سبيل الله، وكان صادقًا مخلصًا في نيته تلك لله عز وجل، أعطاه الله درجات الشهداء بنيته الصادقة وإن مات على الفِراش في غير الجهاد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3157",
+   "sentences": [
+    "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu ka warramayaa in qofkii raadsada shahaadada iyo in lagu dilo jidka Ilaahay, isagoo run ka ah oo daacad ugu ah niyaddiisaas Ilaahay Casa Wajala, uu Ilaahay siinayo darajooyinka shuhadada niyaddiisa runta ah darteed, «وإن مات على الفِراش» meel aan jihaad ahayn."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu ka warramayaa in qofkii raadsada shahaadada iyo in lagu dilo jidka Ilaahay, isagoo run ka ah oo daacad ugu ah niyaddiisaas Ilaahay Casa Wajala, uu Ilaahay siinayo darajooyinka shuhadada niyaddiisa runta ah darteed, «وإن مات على الفِراش» meel aan jihaad ahayn.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells that whoever seeks martyrdom and being killed in the path of Allah, being truthful and sincere in that intention of his for Allah, Mighty and Majestic, Allah gives him the ranks of the martyrs because of his truthful intention, «وإن مات على الفِراش» outside jihad."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells that whoever seeks martyrdom and being killed in the path of Allah, being truthful and sincere in that intention of his for Allah, Mighty and Majestic, Allah gives him the ranks of the martyrs because of his truthful intention, «وإن مات على الفِراش» outside jihad.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "وإن مات على الفِراش"
+   ],
+   "keptMore": [
+    {
+     "ar": "وإن مات على الفِراش",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3157:benefits",
+   "hadith": "3157",
+   "field": "benefits",
+   "ar": [
+    "صدق النية مع فعل المستطاع سبب لبلوغ المقصود من الأجر والثواب، وإن لم يُبَاشر العمل المطلوب.",
+    "الترغيب في الجهاد وطلب الشهادة في سبيل الله عز وجل.",
+    "إكرام الله تعالى لهذه الأمة، فهو يعطيها بقليل من العمل أعلى الدرجات في الجنة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3157",
+   "sentences": [
+    "Run ahaanshaha niyadda iyadoo la sameeyo wixii la awoodo waa sabab lagu gaaro waxa la doonayo ee ajarka iyo abaalmarinta, xitaa haddii aan si toos ah loo qabsan camalka la doonayo.",
+    "Ku dhiirrigelinta jihaadka iyo raadsashada shahaadada jidka Ilaahay Casa Wajala.",
+    "Sharfidda Ilaahay ee sarreeya u sharfay ummadda, waayo wuxuu ku siiyaa camal yar darajooyinka ugu sarreeya ee Janada."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Run ahaanshaha niyadda iyadoo la sameeyo wixii la awoodo waa sabab lagu gaaro waxa la doonayo ee ajarka iyo abaalmarinta, xitaa haddii aan si toos ah loo qabsan camalka la doonayo.",
+    "Ku dhiirrigelinta jihaadka iyo raadsashada shahaadada jidka Ilaahay Casa Wajala.",
+    "Sharfidda Ilaahay ee sarreeya u sharfay ummadda, waayo wuxuu ku siiyaa camal yar darajooyinka ugu sarreeya ee Janada."
+   ],
+   "backSentences": [
+    "Truthfulness of intention, together with doing what one is able, is a cause of reaching the intended reward and recompense, even if the required deed is not undertaken directly.",
+    "Encouragement to jihad and to seeking martyrdom in the path of Allah, Mighty and Majestic.",
+    "The honour Allah the Exalted gives the ummah, for He gives it for a little deed the highest ranks in Paradise."
+   ],
+   "backTranslation": "Truthfulness of intention, together with doing what one is able, is a cause of reaching the intended reward and recompense, even if the required deed is not undertaken directly. Encouragement to jihad and to seeking martyrdom in the path of Allah, Mighty and Majestic. The honour Allah the Exalted gives the ummah, for He gives it for a little deed the highest ranks in Paradise.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.azza",
+    "s.jannah",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3160:sharh",
+   "hadith": "3160",
+   "field": "sharh",
+   "ar": "قال ابن عباس رضي الله عنهما لعطاء بن أبي رباح: ألا أريك امرأة من أهل الجنة؟ \n\nقال عطاء: بلى، قال: هذه المرأة الحبشية السوداء، أتت النبي صلى الله عليه وسلم، قالت: \n\nإن بي مرض فأصرع وإني أتكشف ويظهر شيء من جسدي وأنا لا أشعر، فادع الله أن يعافيني، قال: \n\nإن شئت صبرت ولك الجنة، وإن شئت دعوت الله أن يعافيك، قالت: \n\nأصبر إذن، ثم قالت: \n\nفادع الله أن لا أتكشف إن صرعت، فدعا الله لها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3160",
+   "sentences": [
+    "Ibnu Cabbaas, Allaha ka raali ahaade labadoodaba, wuxuu yiri «لعطاء بن أبي رباح: ألا أريك امرأة من أهل الجنة»?",
+    "Cadaa wuxuu yiri: Haa, wuxuu yiri: Waa naagtan Xabashida ah ee madow, waxay u timid Nabiga nabadgelyo iyo naxariis Allaha siiyee, waxayna tiri:",
+    "Cudur baa i haya «فأصرع وإني أتكشف» oo wax jidhkayga ka mid ah ayaa muuqda anigoon dareemin, «فادع الله أن يعافيني», wuxuu yiri:",
+    "«إن شئت صبرت ولك الجنة، وإن شئت دعوت الله أن يعافيك، قالت»:",
+    "Haddaba waan samrayaa, kadibna waxay tiri:",
+    "«فادع الله أن لا أتكشف» haddii aan suuxo, markaasuu Ilaahay u baryay iyada."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": "Ibnu Cabbaas, Allaha ka raali ahaade labadoodaba, wuxuu yiri «لعطاء بن أبي رباح: ألا أريك امرأة من أهل الجنة»?\n\nCadaa wuxuu yiri: Haa, wuxuu yiri: Waa naagtan Xabashida ah ee madow, waxay u timid Nabiga nabadgelyo iyo naxariis Allaha siiyee, waxayna tiri:\n\nCudur baa i haya «فأصرع وإني أتكشف» oo wax jidhkayga ka mid ah ayaa muuqda anigoon dareemin, «فادع الله أن يعافيني», wuxuu yiri:\n\n«إن شئت صبرت ولك الجنة، وإن شئت دعوت الله أن يعافيك، قالت»:\n\nHaddaba waan samrayaa, kadibna waxay tiri:\n\n«فادع الله أن لا أتكشف» haddii aan suuxo, markaasuu Ilaahay u baryay iyada.",
+   "backSentences": [
+    "Ibn Abbas, may Allah be pleased with them both, said «لعطاء بن أبي رباح: ألا أريك امرأة من أهل الجنة»?",
+    "Ata said: Yes; he said: It is this black Abyssinian woman; she came to the Prophet, peace and blessings of Allah be upon him, and said:",
+    "An illness is on me «فأصرع وإني أتكشف» and something of my body shows while I do not feel it, «فادع الله أن يعافيني»; he said:",
+    "«إن شئت صبرت ولك الجنة، وإن شئت دعوت الله أن يعافيك، قالت»:",
+    "Then I will be patient; then she said:",
+    "«فادع الله أن لا أتكشف» if I have a seizure; so he prayed to Allah for her."
+   ],
+   "backTranslation": "Ibn Abbas, may Allah be pleased with them both, said «لعطاء بن أبي رباح: ألا أريك امرأة من أهل الجنة»? Ata said: Yes; he said: It is this black Abyssinian woman; she came to the Prophet, peace and blessings of Allah be upon him, and said: An illness is on me «فأصرع وإني أتكشف» and something of my body shows while I do not feel it, «فادع الله أن يعافيني»; he said: «إن شئت صبرت ولك الجنة، وإن شئت دعوت الله أن يعافيك، قالت»: Then I will be patient; then she said: «فادع الله أن لا أتكشف» if I have a seizure; so he prayed to Allah for her.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لعطاء بن أبي رباح: ألا أريك امرأة من أهل الجنة",
+    "فأصرع وإني أتكشف",
+    "فادع الله أن يعافيني",
+    "إن شئت صبرت ولك الجنة، وإن شئت دعوت الله أن يعافيك، قالت",
+    "فادع الله أن لا أتكشف"
+   ],
+   "keptMore": [
+    {
+     "ar": "فأصرع وإني أتكشف",
+     "why": "speech"
+    },
+    {
+     "ar": "فادع الله أن يعافيني",
+     "why": "speech"
+    },
+    {
+     "ar": "فادع الله أن لا أتكشف",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3160:benefits",
+   "hadith": "3160",
+   "field": "benefits",
+   "ar": [
+    "الصبر على البلاء في الدنيا يورث الجنة.",
+    "قال النووي: وفيه دليل على أن الصرع يثاب عليه أكمل ثواب.",
+    "عفة وحياء نساء الصحابة، وحرصهن على الستر، رضي الله عنهن، فهذه المرأة كانت أكثر ما تخشاه أن ينكشف شيءٌ من جسمها.",
+    "قال ابن حجر: أن الأخذ بالشدة أفضل من الأخذ بالرخصة لمن علم من نفسه الطاقة ولم يضعف عن التزام الشدة.",
+    "قال ابن حجر: وفيه أن علاج الأمراض كلها بالدعاء والالتجاء إلى الله أنجع وأنفع من العلاج بالعقاقير، وأن تأثير ذلك وانفعال البدن عنه أعظم من تأثير الأدوية البدنية، ولكن إنما ينجع بأمرين: أحدهما من جهة العليل وهو صدق القصد، والآخر من جهة المداوي، وهو قوة توجهه وقوة قلبه بالتقوى والتوكل، والله أعلم.",
+    "قال ابن حجر: فيه دليل على جواز ترك التداوي."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3160",
+   "sentences": [
+    "Ku samrida ibtilada aduunka waxay dhaxalsiisaa Janada.",
+    "An-Nawawi wuxuu yiri: Waxaa ku jira caddayn in suuxdinta lagu abaal mariyo abaalmarinta ugu dhammaystiran.",
+    "Dhawrsanaanta iyo xishoodka haweenka asaxaabta, iyo dadaalkooda asturnaanta, Allaha ka raali ahaade iyaga, naagtanina waxa ugu badan ee ay ka baqaysay wuxuu ahaa in wax jidhkeeda ka mid ah muuqdo.",
+    "Ibnu Xajar wuxuu yiri: In qaadashada adkaanta ay ka fadli badan tahay qaadashada fududaynta qofkii naftiisa ka garta awood oo aan ka itaal darnayn ku dhegganaanta adkaanta.",
+    "Ibnu Xajar wuxuu yiri: Waxaa ku jira in daawaynta cudurrada oo dhan ee ducada iyo u magangalka Ilaahay ay ka waxtar badan tahay oo ka faa'iido badan tahay daawaynta dawooyinka, iyo in saamaynta taas iyo ka falcelinta jidhku ay ka weyn tahay saamaynta dawooyinka jidhka, laakiin waxay waxtartaa oo keliya laba arrimood: mid waa dhinaca bukaanka oo ah run ahaanshaha ujeeddada, kan kalena waa dhinaca daaweeyaha oo ah xoogga u jeedsigiisa iyo xoogga qalbigiisa ee cabsida Ilaahay iyo isku hallaynta, Ilaahayna waa ogyahay.",
+    "Ibnu Xajar wuxuu yiri: Waxaa ku jira caddayn in la oggol yahay ka tagista daawaynta."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Ku samrida ibtilada aduunka waxay dhaxalsiisaa Janada.",
+    "An-Nawawi wuxuu yiri: Waxaa ku jira caddayn in suuxdinta lagu abaal mariyo abaalmarinta ugu dhammaystiran.",
+    "Dhawrsanaanta iyo xishoodka haweenka asaxaabta, iyo dadaalkooda asturnaanta, Allaha ka raali ahaade iyaga, naagtanina waxa ugu badan ee ay ka baqaysay wuxuu ahaa in wax jidhkeeda ka mid ah muuqdo.",
+    "Ibnu Xajar wuxuu yiri: In qaadashada adkaanta ay ka fadli badan tahay qaadashada fududaynta qofkii naftiisa ka garta awood oo aan ka itaal darnayn ku dhegganaanta adkaanta.",
+    "Ibnu Xajar wuxuu yiri: Waxaa ku jira in daawaynta cudurrada oo dhan ee ducada iyo u magangalka Ilaahay ay ka waxtar badan tahay oo ka faa'iido badan tahay daawaynta dawooyinka, iyo in saamaynta taas iyo ka falcelinta jidhku ay ka weyn tahay saamaynta dawooyinka jidhka, laakiin waxay waxtartaa oo keliya laba arrimood: mid waa dhinaca bukaanka oo ah run ahaanshaha ujeeddada, kan kalena waa dhinaca daaweeyaha oo ah xoogga u jeedsigiisa iyo xoogga qalbigiisa ee cabsida Ilaahay iyo isku hallaynta, Ilaahayna waa ogyahay.",
+    "Ibnu Xajar wuxuu yiri: Waxaa ku jira caddayn in la oggol yahay ka tagista daawaynta."
+   ],
+   "backSentences": [
+    "Patience with affliction in this world brings Paradise as inheritance.",
+    "An-Nawawi said: In it is evidence that epilepsy is rewarded with the most complete reward.",
+    "The chastity and modesty of the women of the Companions, and their eagerness for covering, may Allah be pleased with them; this woman's greatest fear was that something of her body would show.",
+    "Ibn Hajar said: Taking the stricter way is better than taking the concession for one who knows in himself the strength and does not weaken from holding to the stricter way.",
+    "Ibn Hajar said: In it is that treating all illnesses with supplication and taking refuge in Allah is more effective and more beneficial than treatment with drugs, and that the effect of that and the body's response to it is greater than the effect of bodily medicines, but it works only by two things: one on the side of the sick, which is the truthfulness of intent, and the other on the side of the healer, which is the strength of his turning and the strength of his heart through God-fearing and reliance; and Allah knows best.",
+    "Ibn Hajar said: In it is evidence that leaving medical treatment is permitted."
+   ],
+   "backTranslation": "Patience with affliction in this world brings Paradise as inheritance. An-Nawawi said: In it is evidence that epilepsy is rewarded with the most complete reward. The chastity and modesty of the women of the Companions, and their eagerness for covering, may Allah be pleased with them; this woman's greatest fear was that something of her body would show. Ibn Hajar said: Taking the stricter way is better than taking the concession for one who knows in himself the strength and does not weaken from holding to the stricter way. Ibn Hajar said: In it is that treating all illnesses with supplication and taking refuge in Allah is more effective and more beneficial than treatment with drugs, and that the effect of that and the body's response to it is greater than the effect of bodily medicines, but it works only by two things: one on the side of the sick, which is the truthfulness of intent, and the other on the side of the healer, which is the strength of his turning and the strength of his heart through God-fearing and reliance; and Allah knows best. Ibn Hajar said: In it is evidence that leaving medical treatment is permitted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.dunya",
+    "s.jannah",
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3161:benefits",
+   "hadith": "3161",
+   "field": "benefits",
+   "ar": [
+    "أصل الطاعون عذاب ورجز على الأمم السابقة.",
+    "رحمة الله بهذه الأمة الإسلامية وما خصَّها الله من خير فقد جعل الله ما كان عذاباً لغيرها رحمة بها.",
+    "الأجر على ما يصيب العبد من هم وحزن وغم وأذى خاص بأهل الإيمان دون غيرهم.",
+    "لا يقتصر أجر الشهيد على من مات في الحرب، وإنما يشمل أناسا كثيرين.",
+    "من مات بالطاعون صابرًا محتسبًا كان له أجر الشهيد.",
+    "من مات مطعونا أو مبطونا -بسبب مرض في البطن- أو غريقا أو النفساء ممن عدَّهم الإسلام في زمرة الشهداء لا يعاملون معاملة شهيد الحرب بل لهم أجر الشهداء.",
+    "إذا وقع الطاعون بأرض والعبد فيها، فلا يجوز له الخروج منها، بل عليه أن يبقى فيها محتسبا راضيا بأمر الله وقدره.",
+    "حرص الإسلام على محاصرة الأمراض الخبيثة والمعدية وعدم انتشارها، وهذا هو مبدأ \"الحَجر الصحي\"."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3161",
+   "sentences": [
+    "Asalka daacuunku wuxuu ahaa cadaab iyo ciqaab saarnaa ummadihii hore.",
+    "Naxariista Ilaahay u naxariistay ummadda Islaamka ah iyo khayrka Ilaahay u gaar yeelay, waayo Ilaahay wuxuu u yeelay wixii cadaab ku ahaa kuwa kale naxariis iyada.",
+    "Ajarka lagu helo waxa addoonka ku dhaca ee walwal, murugo, tiiraanyo iyo dhib waxay u gaar tahay ahlu iimaanka oo aan cid kale ahayn.",
+    "Ajarka shahiidku kuma koobna qofka ku dhinta dagaalka, balse wuxuu ka kooban yahay dad badan.",
+    "Qofkii ku dhinta daacuunka isagoo samirsan oo ajarka rajaynaya, wuxuu leeyahay ajarka shahiidka.",
+    "Qofkii u dhinta daacuun ama calool -cudur caloosha ka dhaca darteed- ama qof hafta ama haweeneyda dhalmada kadib dhimata, oo ka mid ah kuwa Islaamku ku tiriyay kooxda shuhadada, looma dhaqmo sida shahiidka dagaalka, balse waxay leeyihiin ajarka shuhadada.",
+    "Haddii daacuunku ka dhaco dhul addoonkuna ku sugan yahay, uma bannaana inuu ka baxo, balse waa inuu ku sii joogaa isagoo ajar rajaynaya oo raalli ku ah amarka Ilaahay iyo qaddarkiisa.",
+    "Dadaalka Islaamka ee ku xayirista cudurrada xun iyo kuwa faafa iyo inaysan faafin, tanina waa mabda'a \"karantiilka caafimaadka\"."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Asalka daacuunku wuxuu ahaa cadaab iyo ciqaab saarnaa ummadihii hore.",
+    "Naxariista Ilaahay u naxariistay ummadda Islaamka ah iyo khayrka Ilaahay u gaar yeelay, waayo Ilaahay wuxuu u yeelay wixii cadaab ku ahaa kuwa kale naxariis iyada.",
+    "Ajarka lagu helo waxa addoonka ku dhaca ee walwal, murugo, tiiraanyo iyo dhib waxay u gaar tahay ahlu iimaanka oo aan cid kale ahayn.",
+    "Ajarka shahiidku kuma koobna qofka ku dhinta dagaalka, balse wuxuu ka kooban yahay dad badan.",
+    "Qofkii ku dhinta daacuunka isagoo samirsan oo ajarka rajaynaya, wuxuu leeyahay ajarka shahiidka.",
+    "Qofkii u dhinta daacuun ama calool -cudur caloosha ka dhaca darteed- ama qof hafta ama haweeneyda dhalmada kadib dhimata, oo ka mid ah kuwa Islaamku ku tiriyay kooxda shuhadada, looma dhaqmo sida shahiidka dagaalka, balse waxay leeyihiin ajarka shuhadada.",
+    "Haddii daacuunku ka dhaco dhul addoonkuna ku sugan yahay, uma bannaana inuu ka baxo, balse waa inuu ku sii joogaa isagoo ajar rajaynaya oo raalli ku ah amarka Ilaahay iyo qaddarkiisa.",
+    "Dadaalka Islaamka ee ku xayirista cudurrada xun iyo kuwa faafa iyo inaysan faafin, tanina waa mabda'a \"karantiilka caafimaadka\"."
+   ],
+   "backSentences": [
+    "The origin of plague is a torment and punishment upon the earlier nations.",
+    "Allah's mercy to the Islamic ummah and the good Allah singled it out with, for Allah made what was a torment for others a mercy for it.",
+    "The reward for what befalls the servant of worry, grief, sorrow and harm is particular to the people of faith and not others.",
+    "The reward of the martyr is not limited to the one who dies in war; rather it includes many people.",
+    "Whoever dies of plague, patient and hoping for the reward, has the reward of the martyr.",
+    "Whoever dies of plague or of the belly - because of an illness in the belly - or drowned, or the woman dying after childbirth, among those Islam counted in the group of martyrs, are not treated as the martyr of war, but they have the reward of martyrs.",
+    "If plague falls in a land while the servant is in it, it is not permitted for him to leave it; rather he must stay in it hoping for the reward, content with the command of Allah and His decree.",
+    "Islam's eagerness to contain malignant and contagious diseases and that they not spread, and this is the principle of \"health quarantine\"."
+   ],
+   "backTranslation": "The origin of plague is a torment and punishment upon the earlier nations. Allah's mercy to the Islamic ummah and the good Allah singled it out with, for Allah made what was a torment for others a mercy for it. The reward for what befalls the servant of worry, grief, sorrow and harm is particular to the people of faith and not others. The reward of the martyr is not limited to the one who dies in war; rather it includes many people. Whoever dies of plague, patient and hoping for the reward, has the reward of the martyr. Whoever dies of plague or of the belly - because of an illness in the belly - or drowned, or the woman dying after childbirth, among those Islam counted in the group of martyrs, are not treated as the martyr of war, but they have the reward of martyrs. If plague falls in a land while the servant is in it, it is not permitted for him to leave it; rather he must stay in it hoping for the reward, content with the command of Allah and His decree. Islam's eagerness to contain malignant and contagious diseases and that they not spread, and this is the principle of \"health quarantine\".",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.iman",
+    "s.islam",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3162:sharh",
+   "hadith": "3162",
+   "field": "sharh",
+   "ar": "يخبر النبي -عليه السلام- في هذا الحديث القدسي، أنَّ من ابتلي بفقد حبيبه من قريب ونحو ذلك إذا صبر الإنسان على قبض من يصطفيه الإنسان ويختاره ويرى أنه ذو صلة منه قوية، من ولد، أو أخ، أو عم، أو أب، أو أم، أو صديق، إذا أخذه الله عز وجل ثم احتسبه الإنسان فليس له جزاء إلا الجنة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3162",
+   "sentences": [
+    "Nabiga, nabadi korkiisa ha ahaatee, wuxuu xadiiskan qudsiga ah ku sheegayaa in qofkii lagu imtixaamo waayidda qof uu jecel yahay oo qaraabo ah iyo wax la mid ah, haddii qofku ku samro qabashada qofka uu doorto oo uu xusho oo uu u arko inuu xiriir adag la leeyahay, sida ilmo, ama walaal, ama adeer, ama aabbe, ama hooyo, ama saaxiib, haddii Ilaahay Casa Wajala qaado, kadibna qofku ajarkiisa rajeeyo, ma laha abaalmarin aan Janada ahayn."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabiga, nabadi korkiisa ha ahaatee, wuxuu xadiiskan qudsiga ah ku sheegayaa in qofkii lagu imtixaamo waayidda qof uu jecel yahay oo qaraabo ah iyo wax la mid ah, haddii qofku ku samro qabashada qofka uu doorto oo uu xusho oo uu u arko inuu xiriir adag la leeyahay, sida ilmo, ama walaal, ama adeer, ama aabbe, ama hooyo, ama saaxiib, haddii Ilaahay Casa Wajala qaado, kadibna qofku ajarkiisa rajeeyo, ma laha abaalmarin aan Janada ahayn.",
+   "backSentences": [
+    "The Prophet, peace be upon him, tells in this hadith qudsi that whoever is tried with the loss of one he loves, a relative and the like: if the person is patient at the taking of the one he chooses and selects and sees as having a strong tie to him, such as a child, or a brother, or an uncle, or a father, or a mother, or a friend, if Allah, Mighty and Majestic, takes him and the person then hopes for its reward, he has no recompense but Paradise."
+   ],
+   "backTranslation": "The Prophet, peace be upon him, tells in this hadith qudsi that whoever is tried with the loss of one he loves, a relative and the like: if the person is patient at the taking of the one he chooses and selects and sees as having a strong tie to him, such as a child, or a brother, or an uncle, or a father, or a mother, or a friend, if Allah, Mighty and Majestic, takes him and the person then hopes for its reward, he has no recompense but Paradise.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.jannah",
+    "s.nabi"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3162:benefits",
+   "hadith": "3162",
+   "field": "benefits",
+   "ar": [
+    "أن من صبر على المصيبة واحتسب ثوابها عند الله -تعالى-، فإن جزاءه الجنة.",
+    "أن من أعظم المصائب التي تنزل بالإنسان فقد الأحبة.",
+    "أن الكافر مهما عمل من عمل صالح، فليس له به عند الله شيء، لعدم الإيمان.",
+    "يوفى الصابرون أجرهم بغير حساب وخاتمة ذلك دخول الجنة.",
+    "فضيلة الصبر على قبض الحبيب من الدنيا، وأن الله -عز وجل- يجازي الإنسان إذا صبر على ذلك رجاء ما عند الله الجنة.",
+    "في الحديث دليل على سعة فضل الله -سبحانه وتعالى- وكرمه على عباده، فإن الملك ملكه، والأمر أمره، ومع ذلك فإذا قبض الله صفي الإنسان واحتسب، فإن له هذا الجزاء العظيم.",
+    "الإشارة إلى أفعال الله، من قوله: \"إذا قبضت صفيه\"."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3162",
+   "sentences": [
+    "In qofkii ku samra musiibada oo abaalmarinteeda ka rajeeya Ilaahay ee sarreeya, abaalmarintiisu tahay Janada.",
+    "In musiibooyinka ugu waaweyn ee qofka ku dega ay ka mid tahay waayidda dadka la jecel yahay.",
+    "In gaalku, wax kasta oo camal wanaagsan ah ha sameeyee, uusan ku lahayn waxba Ilaahay agtiisa, iimaan la'aan darteed.",
+    "(Yuwaffaa as-saabiruuna ajrahum bighayri xisaab) [39:10], dhammaadka taasina waa galitaanka Janada.",
+    "Fadliga samirka ee qabashada qofka la jecel yahay ee aduunka, iyo in Ilaahay Casa Wajala abaal mariyo qofka haddii uu ku samro taas isagoo rajaynaya waxa Ilaahay agtiisa ah, oo ah Janada.",
+    "Xadiiska waxaa ku jira caddayn ku saabsan ballaarnaanta fadliga Ilaahay, isagaa nusqaan ka hufane, iyo deeqsinimadiisa uu u leeyahay addoomihiisa, waayo boqortooyadu waa boqortooyadiisa, amarkuna waa amarkiisa, haddana haddii Ilaahay qaado qofka uu qofku doortay oo uu ajarka rajeeyo, wuxuu leeyahay abaalmarintan weyn.",
+    "Tilmaanta ficillada Ilaahay, oo laga helo hadalkiisa: «إذا قبضت صفيه»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "In qofkii ku samra musiibada oo abaalmarinteeda ka rajeeya Ilaahay ee sarreeya, abaalmarintiisu tahay Janada.",
+    "In musiibooyinka ugu waaweyn ee qofka ku dega ay ka mid tahay waayidda dadka la jecel yahay.",
+    "In gaalku, wax kasta oo camal wanaagsan ah ha sameeyee, uusan ku lahayn waxba Ilaahay agtiisa, iimaan la'aan darteed.",
+    "(Yuwaffaa as-saabiruuna ajrahum bighayri xisaab) [39:10], dhammaadka taasina waa galitaanka Janada.",
+    "Fadliga samirka ee qabashada qofka la jecel yahay ee aduunka, iyo in Ilaahay Casa Wajala abaal mariyo qofka haddii uu ku samro taas isagoo rajaynaya waxa Ilaahay agtiisa ah, oo ah Janada.",
+    "Xadiiska waxaa ku jira caddayn ku saabsan ballaarnaanta fadliga Ilaahay, isagaa nusqaan ka hufane, iyo deeqsinimadiisa uu u leeyahay addoomihiisa, waayo boqortooyadu waa boqortooyadiisa, amarkuna waa amarkiisa, haddana haddii Ilaahay qaado qofka uu qofku doortay oo uu ajarka rajeeyo, wuxuu leeyahay abaalmarintan weyn.",
+    "Tilmaanta ficillada Ilaahay, oo laga helo hadalkiisa: «إذا قبضت صفيه»."
+   ],
+   "backSentences": [
+    "Whoever is patient with the calamity and hopes for its reward from Allah the Exalted, his recompense is Paradise.",
+    "Among the greatest calamities that befall a person is the loss of loved ones.",
+    "The disbeliever, whatever righteous deed he does, has nothing for it with Allah, because of the absence of faith.",
+    "(Yuwaffaa as-saabiruuna ajrahum bighayri xisaab) [39:10], and the end of that is entering Paradise.",
+    "The merit of patience at the taking of the loved one from this world, and that Allah, Mighty and Majestic, rewards a person if he is patient at that, hoping for what is with Allah, which is Paradise.",
+    "In the hadith is evidence of the vastness of the bounty of Allah, Glorified and Exalted is He, and His generosity to His servants, for the dominion is His dominion and the command is His command, and yet if Allah takes the one the person chose and he hopes for the reward, he has this great recompense.",
+    "The indication of the acts of Allah, from His saying: «إذا قبضت صفيه»."
+   ],
+   "backTranslation": "Whoever is patient with the calamity and hopes for its reward from Allah the Exalted, his recompense is Paradise. Among the greatest calamities that befall a person is the loss of loved ones. The disbeliever, whatever righteous deed he does, has nothing for it with Allah, because of the absence of faith. (Yuwaffaa as-saabiruuna ajrahum bighayri xisaab) [39:10], and the end of that is entering Paradise. The merit of patience at the taking of the loved one from this world, and that Allah, Mighty and Majestic, rewards a person if he is patient at that, hoping for what is with Allah, which is Paradise. In the hadith is evidence of the vastness of the bounty of Allah, Glorified and Exalted is He, and His generosity to His servants, for the dominion is His dominion and the command is His command, and yet if Allah takes the one the person chose and he hopes for the reward, he has this great recompense. The indication of the acts of Allah, from His saying: «إذا قبضت صفيه».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.dunya",
+    "s.iman",
+    "s.jannah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "إذا قبضت صفيه"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3165:sharh",
+   "hadith": "3165",
+   "field": "sharh",
+   "ar": "يسأل النبي صلى الله عليه وسلم الصحابة رضوان الله عليهم فيقول: \"أتدرون من المفلس\". فأخبروه بما هو معروف بين الناس، فقالوا: هو الفقير الذي ليس عنده نقود ولا متاع. \nفأخبرهم النبي صلى الله عليه وسلم أن المفلس من هذه الامة من يأتي يوم القيامة بحسنات عظيمة، وأعمال صالحات كثيرة من صلاة وصيام وزكاة، فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا، والناس يريدون أن يأخذوا حقهم؛ فما لا يأخذونه في الدنيا يأخذونه في الآخرة، فيقتص لهم منه؛ فيأخذ هذا من حسناته، وهذا من حسناته، وهذا من حسناته بالعدل والقصاص بالحق، فإن فنيت حسناته أخذ من سيئاتهم فطرحت عليه، ثم طرح في النار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3165",
+   "sentences": [
+    "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu weydiinayaa asaxaabta, Ilaahay raalli ha ka ahaado, isagoo leh: «أتدرون من المفلس».",
+    "Markaasay u sheegeen wixii dadka dhexdooda caan ka ahaa, waxayna yiraahdeen: Waa faqiirka aan haysan lacag iyo alaab midna.",
+    "Markaasaa Nabiga nabadgelyo iyo naxariis Allaha siiyee u sheegay in muflisku ummadda ka mid ah yahay «من يأتي يوم القيامة» isagoo wata xasanaad waaweyn iyo camallo wanaagsan oo badan oo ah «صلاة وصيام وزكاة», «فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا», dadkuna waxay doonayaan inay xaqooda qaataan;",
+    "Waxa aysan ka qaadan aduunka waxay ka qaadanayaan aakhiro, waana laga qisaasayaa isaga iyaga darteed;",
+    "Markaas waxaa la qaadanayaa «هذا من حسناته، وهذا من حسناته، وهذا من حسناته» si caddaalad ah iyo qisaas xaq ah, «فإن فنيت حسناته» waxaa laga qaadayaa xumaatooyinkooda «فطرحت عليه، ثم طرح في النار»."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu weydiinayaa asaxaabta, Ilaahay raalli ha ka ahaado, isagoo leh: «أتدرون من المفلس». Markaasay u sheegeen wixii dadka dhexdooda caan ka ahaa, waxayna yiraahdeen: Waa faqiirka aan haysan lacag iyo alaab midna.\n\nMarkaasaa Nabiga nabadgelyo iyo naxariis Allaha siiyee u sheegay in muflisku ummadda ka mid ah yahay «من يأتي يوم القيامة» isagoo wata xasanaad waaweyn iyo camallo wanaagsan oo badan oo ah «صلاة وصيام وزكاة», «فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا», dadkuna waxay doonayaan inay xaqooda qaataan; Waxa aysan ka qaadan aduunka waxay ka qaadanayaan aakhiro, waana laga qisaasayaa isaga iyaga darteed; Markaas waxaa la qaadanayaa «هذا من حسناته، وهذا من حسناته، وهذا من حسناته» si caddaalad ah iyo qisaas xaq ah, «فإن فنيت حسناته» waxaa laga qaadayaa xumaatooyinkooda «فطرحت عليه، ثم طرح في النار».",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, asks the Companions, may Allah be pleased with them, saying: «أتدرون من المفلس».",
+    "So they told him what was known among people, and they said: It is the poor man who has neither money nor goods.",
+    "So the Prophet, peace and blessings of Allah be upon him, told them that the bankrupt of the ummah is «من يأتي يوم القيامة» bringing great good deeds and many righteous works of «صلاة وصيام وزكاة», «فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا», and the people want to take their right;",
+    "What they do not take in this world they take in the Hereafter, and retribution is taken from him for them;",
+    "So there is taken «هذا من حسناته، وهذا من حسناته، وهذا من حسناته» with justice and rightful retribution, «فإن فنيت حسناته» there is taken from their bad deeds «فطرحت عليه، ثم طرح في النار»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, asks the Companions, may Allah be pleased with them, saying: «أتدرون من المفلس». So they told him what was known among people, and they said: It is the poor man who has neither money nor goods. So the Prophet, peace and blessings of Allah be upon him, told them that the bankrupt of the ummah is «من يأتي يوم القيامة» bringing great good deeds and many righteous works of «صلاة وصيام وزكاة», «فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا», and the people want to take their right; What they do not take in this world they take in the Hereafter, and retribution is taken from him for them; So there is taken «هذا من حسناته، وهذا من حسناته، وهذا من حسناته» with justice and rightful retribution, «فإن فنيت حسناته» there is taken from their bad deeds «فطرحت عليه، ثم طرح في النار».",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أتدرون من المفلس",
+    "من يأتي يوم القيامة",
+    "صلاة وصيام وزكاة",
+    "فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا",
+    "هذا من حسناته، وهذا من حسناته، وهذا من حسناته",
+    "فإن فنيت حسناته",
+    "فطرحت عليه، ثم طرح في النار"
+   ],
+   "keptMore": [
+    {
+     "ar": "من يأتي يوم القيامة",
+     "why": "sentence"
+    },
+    {
+     "ar": "صلاة وصيام وزكاة",
+     "why": "sentence"
+    },
+    {
+     "ar": "فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا",
+     "why": "sentence"
+    },
+    {
+     "ar": "هذا من حسناته، وهذا من حسناته، وهذا من حسناته",
+     "why": "sentence"
+    },
+    {
+     "ar": "فإن فنيت حسناته",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3165:benefits",
+   "hadith": "3165",
+   "field": "benefits",
+   "ar": [
+    "التحذير من الوقوع في المحرمات؛ وخاصة ما يتعلق بحقوق العباد المادية والمعنوية.",
+    "الوقوع في المحرمات؛ وخاصة ظلم الناس والاعتداء عليهم يفسد الأعمال الصالحة ويضيع على الفاعل أجرها ونفعها يوم القيامة.",
+    "استعمال طريقة المحاورة والاستجواب التي تشوق السامع وتلفت نظره وتثير اهتمامه؛ وخاصة في التربية والتوجيه.",
+    "الإفلاس الحقيقي هو خسران النفس والأهل يوم القيامة.",
+    "معاملة الله للخلق قائمة على العدل والحق."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3165",
+   "sentences": [
+    "Ka digista ku dhaca waxyaabaha xaaraanta ah;",
+    "gaar ahaan waxa la xiriira xuquuqda addoomaha ee maaddiga ah iyo kuwa macnawiga ah.",
+    "Ku dhaca waxyaabaha xaaraanta ah;",
+    "gaar ahaan dulmiga dadka iyo ku xadgudubkooda, wuxuu fasahaadiyaa camallada wanaagsan, wuxuuna sameeyaha ka lumiyaa ajarkooda iyo faa'iidadooda Maalinta Qiyaamaha.",
+    "Isticmaalka habka wada-hadalka iyo su'aalaha ee xiiseeya dhegeystaha, indhihiisa soo jiita, danayntiisana kiciya;",
+    "gaar ahaan tarbiyada iyo hagidda.",
+    "Muflisnimada dhabta ahi waa khasaaraha nafta iyo ehelka Maalinta Qiyaamaha.",
+    "Sida Ilaahay ula dhaqmo makhluuqa waxay ku dhisan tahay caddaalad iyo xaq."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    6,
+    7
+   ],
+   "text": [
+    "Ka digista ku dhaca waxyaabaha xaaraanta ah; gaar ahaan waxa la xiriira xuquuqda addoomaha ee maaddiga ah iyo kuwa macnawiga ah.",
+    "Ku dhaca waxyaabaha xaaraanta ah; gaar ahaan dulmiga dadka iyo ku xadgudubkooda, wuxuu fasahaadiyaa camallada wanaagsan, wuxuuna sameeyaha ka lumiyaa ajarkooda iyo faa'iidadooda Maalinta Qiyaamaha.",
+    "Isticmaalka habka wada-hadalka iyo su'aalaha ee xiiseeya dhegeystaha, indhihiisa soo jiita, danayntiisana kiciya; gaar ahaan tarbiyada iyo hagidda.",
+    "Muflisnimada dhabta ahi waa khasaaraha nafta iyo ehelka Maalinta Qiyaamaha.",
+    "Sida Ilaahay ula dhaqmo makhluuqa waxay ku dhisan tahay caddaalad iyo xaq."
+   ],
+   "backSentences": [
+    "The warning against falling into forbidden things;",
+    "especially what relates to the rights of servants, material and moral.",
+    "Falling into forbidden things;",
+    "especially wronging people and transgressing against them, spoils righteous deeds and makes the doer lose their reward and benefit on the Day of Resurrection.",
+    "Using the method of dialogue and questioning, which makes the listener eager, draws his attention and arouses his interest;",
+    "especially in upbringing and guidance.",
+    "True bankruptcy is the loss of oneself and one's family on the Day of Resurrection.",
+    "Allah's dealing with creation is founded on justice and truth."
+   ],
+   "backTranslation": "The warning against falling into forbidden things; especially what relates to the rights of servants, material and moral. Falling into forbidden things; especially wronging people and transgressing against them, spoils righteous deeds and makes the doer lose their reward and benefit on the Day of Resurrection. Using the method of dialogue and questioning, which makes the listener eager, draws his attention and arouses his interest; especially in upbringing and guidance. True bankruptcy is the loss of oneself and one's family on the Day of Resurrection. Allah's dealing with creation is founded on justice and truth.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.qiyamah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3166:sharh",
+   "hadith": "3166",
+   "field": "sharh",
+   "ar": "جلس النبي صلى الله عليه وسلم مع أصحابه في خيمة صغيرة، وكانوا قرابة أربعين رجلاً، فسألهم صلى الله عليه وسلم : هل ترضون أن تكونوا ربع أهل الجنة؟ قالوا: نعم، فقال: هل ترضون أن تكونوا ثلث أهل الجنة؟ قالوا: نعم، فأقسم النبي صلى الله عليه وسلم بربه ثم قال: إني لأرجو أن تكونوا نصف أهل الجنة، والنصف الآخر من سائر الأمم، فإن الجنة لا يدخلها إلا مسلم فلا يدخلها كافر، وما أنتم في أهل الشرك من سائر الأمم إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض، والشك من الراوي.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3166",
+   "sentences": [
+    "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu la fadhiistay asxaabtiisa teendho yar gudaheed, waxayna ahaayeen ku dhawaad afartan nin, markaasuu weydiiyay nabadgelyo iyo naxariis Allaha siiyee: Ma «ترضون أن تكونوا ربع أهل الجنة»?",
+    "Waxay yiraahdeen: Haa, markaasuu yiri: Ma «ترضون أن تكونوا ثلث أهل الجنة»?",
+    "Waxay yiraahdeen: Haa, markaasaa Nabiga nabadgelyo iyo naxariis Allaha siiyee ku dhaartay Rabbigiis, kadibna wuxuu yiri: «إني لأرجو أن تكونوا نصف أهل الجنة», badhka kalena waa ummadaha kale, waayo «الجنة لا يدخلها إلا مسلم», gaalna ma galo, «وما أنتم في أهل الشرك» ee ummadaha kale «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض», shakiguna wuxuu ka yimid weriyaha."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu la fadhiistay asxaabtiisa teendho yar gudaheed, waxayna ahaayeen ku dhawaad afartan nin, markaasuu weydiiyay nabadgelyo iyo naxariis Allaha siiyee: Ma «ترضون أن تكونوا ربع أهل الجنة»? Waxay yiraahdeen: Haa, markaasuu yiri: Ma «ترضون أن تكونوا ثلث أهل الجنة»? Waxay yiraahdeen: Haa, markaasaa Nabiga nabadgelyo iyo naxariis Allaha siiyee ku dhaartay Rabbigiis, kadibna wuxuu yiri: «إني لأرجو أن تكونوا نصف أهل الجنة», badhka kalena waa ummadaha kale, waayo «الجنة لا يدخلها إلا مسلم», gaalna ma galo, «وما أنتم في أهل الشرك» ee ummadaha kale «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض», shakiguna wuxuu ka yimid weriyaha.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, sat with his companions inside a small tent, and they were about forty men, and he asked them, peace and blessings of Allah be upon him: Do «ترضون أن تكونوا ربع أهل الجنة»?",
+    "They said: Yes; so he said: Do «ترضون أن تكونوا ثلث أهل الجنة»?",
+    "They said: Yes; so the Prophet, peace and blessings of Allah be upon him, swore by his Lord, then said: «إني لأرجو أن تكونوا نصف أهل الجنة», and the other half from the other nations, for «الجنة لا يدخلها إلا مسلم», and a disbeliever does not enter it, «وما أنتم في أهل الشرك» of the other nations «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض», and the doubt is from the narrator."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, sat with his companions inside a small tent, and they were about forty men, and he asked them, peace and blessings of Allah be upon him: Do «ترضون أن تكونوا ربع أهل الجنة»? They said: Yes; so he said: Do «ترضون أن تكونوا ثلث أهل الجنة»? They said: Yes; so the Prophet, peace and blessings of Allah be upon him, swore by his Lord, then said: «إني لأرجو أن تكونوا نصف أهل الجنة», and the other half from the other nations, for «الجنة لا يدخلها إلا مسلم», and a disbeliever does not enter it, «وما أنتم في أهل الشرك» of the other nations «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض», and the doubt is from the narrator.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ترضون أن تكونوا ربع أهل الجنة",
+    "ترضون أن تكونوا ثلث أهل الجنة",
+    "إني لأرجو أن تكونوا نصف أهل الجنة",
+    "الجنة لا يدخلها إلا مسلم",
+    "وما أنتم في أهل الشرك",
+    "إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض"
+   ],
+   "keptMore": [
+    {
+     "ar": "ترضون أن تكونوا ربع أهل الجنة",
+     "why": "speech"
+    },
+    {
+     "ar": "ترضون أن تكونوا ثلث أهل الجنة",
+     "why": "speech"
+    },
+    {
+     "ar": "الجنة لا يدخلها إلا مسلم",
+     "why": "sentence"
+    },
+    {
+     "ar": "وما أنتم في أهل الشرك",
+     "why": "speech"
+    },
+    {
+     "ar": "إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3166:benefits",
+   "hadith": "3166",
+   "field": "benefits",
+   "ar": [
+    "جواز التدرج وتكرار البشارة مرة بعد مرة ليكون أدعى لتجديد الشكر مرة بعد مرة.",
+    "المسلمون من أمة محمد -صلى الله عليه وسلم- هم أكثر أهل الجنة، وهذا دليل على مكانة هذه الأمة.",
+    "لا يدخل الجنة إلا نفس مسلمة مؤمنة.",
+    "جواز الحلف بغير استحلاف؛ لتأكيد الحديث باليمين.",
+    "استحباب ضرب المثل لتقريب الفهم للسامعين.",
+    "قال العلماء: كل رجاء جاء عن الله تعالى أو عن النبي -صلى الله عليه وسلم- فهو كائن."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3166",
+   "sentences": [
+    "Bannaanaanta tartiibinta iyo ku celcelinta bishaaraynta mar kasta oo kale si ay ugu yeedhid badan tahay cusboonaysiinta mahadnaqa mar kasta.",
+    "Ehlu Janada inta ugu badan waa muslimiinta ka mid ah ummadda Muxammad nabadgelyo iyo naxariis Allaha siiyee, tanina waa caddayn muujinaysa heerka ummadda.",
+    "«لا يدخل الجنة إلا نفس مسلمة» oo mu'mina ah.",
+    "Bannaanaanta dhaarta iyadoo aan la weydiisan;",
+    "si loogu xoojiyo hadalka dhaarta.",
+    "Mustaxabnimada tusaale u soo qaadashada si fahamka loogu dhaweeyo dhegeystayaasha.",
+    "Culimadu waxay yiraahdeen: rajo kasta oo ka timid Ilaahay ee sarreeya ama Nabiga nabadgelyo iyo naxariis Allaha siiyee way dhacaysaa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "text": [
+    "Bannaanaanta tartiibinta iyo ku celcelinta bishaaraynta mar kasta oo kale si ay ugu yeedhid badan tahay cusboonaysiinta mahadnaqa mar kasta.",
+    "Ehlu Janada inta ugu badan waa muslimiinta ka mid ah ummadda Muxammad nabadgelyo iyo naxariis Allaha siiyee, tanina waa caddayn muujinaysa heerka ummadda.",
+    "«لا يدخل الجنة إلا نفس مسلمة» oo mu'mina ah.",
+    "Bannaanaanta dhaarta iyadoo aan la weydiisan; si loogu xoojiyo hadalka dhaarta.",
+    "Mustaxabnimada tusaale u soo qaadashada si fahamka loogu dhaweeyo dhegeystayaasha.",
+    "Culimadu waxay yiraahdeen: rajo kasta oo ka timid Ilaahay ee sarreeya ama Nabiga nabadgelyo iyo naxariis Allaha siiyee way dhacaysaa."
+   ],
+   "backSentences": [
+    "The permissibility of going in stages and repeating the glad tidings time after time, so that it more strongly calls for renewing thanks time after time.",
+    "Most of the people of Paradise are the Muslims of the ummah of Muhammad, peace and blessings of Allah be upon him, and this is evidence of the standing of the ummah.",
+    "«لا يدخل الجنة إلا نفس مسلمة» who is a believer.",
+    "The permissibility of swearing without being asked to swear;",
+    "to strengthen the speech with the oath.",
+    "The recommendation of striking parables to bring understanding near to the listeners.",
+    "The scholars said: every hope that came from Allah the Exalted or from the Prophet, peace and blessings of Allah be upon him, will come to be."
+   ],
+   "backTranslation": "The permissibility of going in stages and repeating the glad tidings time after time, so that it more strongly calls for renewing thanks time after time. Most of the people of Paradise are the Muslims of the ummah of Muhammad, peace and blessings of Allah be upon him, and this is evidence of the standing of the ummah. «لا يدخل الجنة إلا نفس مسلمة» who is a believer. The permissibility of swearing without being asked to swear; to strengthen the speech with the oath. The recommendation of striking parables to bring understanding near to the listeners. The scholars said: every hope that came from Allah the Exalted or from the Prophet, peace and blessings of Allah be upon him, will come to be.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "لا يدخل الجنة إلا نفس مسلمة"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يدخل الجنة إلا نفس مسلمة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3167:sharh",
+   "hadith": "3167",
+   "field": "sharh",
+   "ar": "في الحديث أمر(ألظوا)، بمعنى: الزموا هذه الدعوة وأكثروا منها، فالمراد: داوموا على قولكم ذلك في دعائكم واجعلوه على لسانكم \nوقد اشتمل على اسم من أسماء الله قيل إنه الاسم الأعظم، لكونه يشمل جميع صفات الربوبية والألوهية.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3167",
+   "sentences": [
+    "Xadiiska waxaa ku jira amar («ألظوا»), oo macnihiisu yahay: ku dheggana ducadan oo badiya, ujeeddaduna waa: ku joogteeya inaad tidhaahdaan taas markaad baryootamaysaan oo ka dhiga mid carrabkiinna ku jira",
+    "Wuxuu ka kooban yahay magac ka mid ah magacyada Ilaahay oo la yiri waa magaca ugu weyn, maadaama uu koobayo dhammaan sifooyinka rabbinimada iyo ilaahnimada."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Xadiiska waxaa ku jira amar («ألظوا»), oo macnihiisu yahay: ku dheggana ducadan oo badiya, ujeeddaduna waa: ku joogteeya inaad tidhaahdaan taas markaad baryootamaysaan oo ka dhiga mid carrabkiinna ku jira\n\nWuxuu ka kooban yahay magac ka mid ah magacyada Ilaahay oo la yiri waa magaca ugu weyn, maadaama uu koobayo dhammaan sifooyinka rabbinimada iyo ilaahnimada.",
+   "backSentences": [
+    "In the hadith is a command («ألظوا»), meaning: hold to this supplication and do it much; what is meant is: keep saying that when you supplicate and make it be on your tongue",
+    "It contains one of the names of Allah, said to be the Greatest Name, since it includes all the attributes of lordship and divinity."
+   ],
+   "backTranslation": "In the hadith is a command («ألظوا»), meaning: hold to this supplication and do it much; what is meant is: keep saying that when you supplicate and make it be on your tongue It contains one of the names of Allah, said to be the Greatest Name, since it includes all the attributes of lordship and divinity.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [
+    "ألظوا"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3167:benefits",
+   "hadith": "3167",
+   "field": "benefits",
+   "ar": [
+    "الحث على الإكثار من الدعاء بهذه الكلمات الواردة؛ لما فيها من الثناء التام لله -تعالى- ووصفه بصفات الكمال.",
+    "من آداب الدعاء الثناء على الله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3167",
+   "sentences": [
+    "Ku dhiirrigelinta in la badiyo ducada kelmadahan la soo weriyay;",
+    "waayo waxay ka kooban yihiin ammaanta dhammaystiran ee Ilaahay ee sarreeya iyo ku tilmaamiddiisa sifooyinka kamaalka.",
+    "Waxaa ka mid ah edebta ducada ammaanta Ilaahay."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "Ku dhiirrigelinta in la badiyo ducada kelmadahan la soo weriyay; waayo waxay ka kooban yihiin ammaanta dhammaystiran ee Ilaahay ee sarreeya iyo ku tilmaamiddiisa sifooyinka kamaalka.",
+    "Waxaa ka mid ah edebta ducada ammaanta Ilaahay."
+   ],
+   "backSentences": [
+    "Encouragement to supplicate much with these reported words;",
+    "for they contain the complete praise of Allah the Exalted and describing Him with the attributes of perfection.",
+    "Among the manners of supplication is praising Allah."
+   ],
+   "backTranslation": "Encouragement to supplicate much with these reported words; for they contain the complete praise of Allah the Exalted and describing Him with the attributes of perfection. Among the manners of supplication is praising Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -6962,6 +7688,10 @@
   {
    "id": "3142:sharh",
    "reason": "Sentence 4 brings, unquoted, «فهو أَشَدُّ انقِلابًا مِن القِدْرِ إِذا اجتمعَتْ غَلْيًا», the Prophet's words in another hadith (on the heart) that stands in no HadeethEnc text in our data: translating it would translate a hadith; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3161:sharh",
+   "reason": "Sentence 3 brings, in quotation marks, the Prophet's words in the narration of Abd al-Rahman ibn Awf («إذا سمعتم به بأرض فلا تقدموا عليه، وإذا وقع بأرض وأنتم بها فلا تخرجوا فراراً منه»), which stands word for word in no HadeethEnc Arabic text in our data (the checker finds only near 5737, Usama's narration with another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
