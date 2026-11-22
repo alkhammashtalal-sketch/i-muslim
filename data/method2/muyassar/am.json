@@ -10311,6 +10311,328 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:71",
+   "ar": "يا أهل التوراة والإنجيل لِمَ تخلطون الحق في كتبكم بما حرفتموه وكتبتموه من الباطل بأيديكم، وتُخْفون ما فيهما من صفة محمد صلى الله عليه وسلم، وأن دينه هو الحق، وأنتم تعلمون ذلك؟",
+   "sentences": [
+    "የተውራትና የኢንጂል ባለቤቶች ሆይ፣ በመጻሕፍታችሁ ያለውን እውነት በእጆቻችሁ ካጣመማችሁትና ከጻፋችሁት ውሸት ጋር ለምን ትቀላቅላላችሁ፤ በሁለቱም ውስጥ ያለውን የሙሐመድ ﷺ መገለጫና ሃይማኖቱ እውነት መሆኑን ለምን ትደብቃላችሁ፣ እናንተ ይህን የምታውቁ ስትሆኑ?"
+   ],
+   "text": "የተውራትና የኢንጂል ባለቤቶች ሆይ፣ በመጻሕፍታችሁ ያለውን እውነት በእጆቻችሁ ካጣመማችሁትና ከጻፋችሁት ውሸት ጋር ለምን ትቀላቅላላችሁ፤ በሁለቱም ውስጥ ያለውን የሙሐመድ ﷺ መገለጫና ሃይማኖቱ እውነት መሆኑን ለምን ትደብቃላችሁ፣ እናንተ ይህን የምታውቁ ስትሆኑ?",
+   "backSentences": [
+    "O people of the Tawrat and the Injil, why do you mix the truth in your books with the falsehood you have distorted and written with your hands; and why do you hide what is in both of them of the description of Muhammad ﷺ and that his religion is the truth, while you know that?"
+   ],
+   "backTranslation": "O people of the Tawrat and the Injil, why do you mix the truth in your books with the falsehood you have distorted and written with your hands; and why do you hide what is in both of them of the description of Muhammad ﷺ and that his religion is the truth, while you know that?",
+   "glossaryTerms": [
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:72",
+   "ar": "وقالت جماعة من أهل الكتاب من اليهود: صدِّقوا بالذي أُنزل على الذين آمنوا أول النهار واكفروا آخره؛ لعلهم يتشككون في دينهم، ويرجعون عنه.",
+   "sentences": [
+    "ከመጽሐፉ ባለቤቶች ከአይሁድ የሆኑ ጭፍሮችም አሉ፡- በእነዚያ ባመኑት ላይ በተወረደው በቀኑ መጀመሪያ እመኑ፤ በመጨረሻውም ካዱ፤",
+    "ምናልባት በሃይማኖታቸው ይጠራጠሩና ከእርሱ ይመለሱ ይሆናል።"
+   ],
+   "text": "ከመጽሐፉ ባለቤቶች ከአይሁድ የሆኑ ጭፍሮችም አሉ፡- በእነዚያ ባመኑት ላይ በተወረደው በቀኑ መጀመሪያ እመኑ፤ በመጨረሻውም ካዱ፤ ምናልባት በሃይማኖታቸው ይጠራጠሩና ከእርሱ ይመለሱ ይሆናል።",
+   "backSentences": [
+    "And a band of the People of the Book, of the Jews, said: Affirm what was sent down upon those who believed at the start of the day, and disbelieve at its end;",
+    "perhaps they will doubt their religion and turn back from it."
+   ],
+   "backTranslation": "And a band of the People of the Book, of the Jews, said: Affirm what was sent down upon those who believed at the start of the day, and disbelieve at its end; perhaps they will doubt their religion and turn back from it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:73",
+   "ar": "ولا تصدِّقوا تصديقًا صحيحًا إلا لمَن تبع دينكم فكان يهودياً، قل لهم -أيها الرسول-: إن الهدى والتوفيق هدى الله وتوفيقه للإيمان الصحيح. وقالوا: لا تظهروا ما عندكم من العلم للمسلمين فيتعلمون منكم فيساووكم في العلم به، وتكون لهم الأفضلية عليكم، أو أن يتخذوه حجة عند ربكم يغلبونكم بها. قل لهم -أيها الرسول-: إن الفضل والعطاء والأمور كلها بيد الله وتحت تصرفه، يؤتيها من يشاء ممن آمن به وبرسوله. والله واسع عليم، يَسَعُ بعلمه وعطائه جميع مخلوقاته، ممن يستحق فضله ونعمه.",
+   "sentences": [
+    "ሃይማኖታችሁን ለተከተለና አይሁዳዊ ለሆነ ሰው እንጂ ትክክለኛ ማመንን አታምኑ፤ – መልክተኛው ሆይ – በላቸው፡- መምራትና ለመልካም ማብቃት የአላህ መምራትና ወደ ትክክለኛው እምነት ማብቃቱ ብቻ ነው።",
+    "እንዲህም አሉ፡- ከእናንተ ተምረው በዚያ ዕውቀት እንዳይተካከሏችሁና በእናንተ ላይ ብልጫ እንዳይኖራቸው፣ ወይም በጌታችሁ ዘንድ የሚያሸንፏችሁ ማስረጃ አድርገው እንዳይይዙት እናንተ ዘንድ ያለውን ዕውቀት ለሙስሊሞች አትግለጹ።",
+    "– መልክተኛው ሆይ – በላቸው፡- ችሮታውም ስጦታውም ነገሮችም ሁሉ በአላህ እጅና በእርሱ አስተዳደር ሥር ናቸው፤ በእርሱና በመልክተኛው ካመኑት ለሚሻው ይሰጣቸዋል።",
+    "“አላህም ችሮታው ሰፊ ዐዋቂ ነው” [ኣሊ ዒምራን 3:73፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ በዕውቀቱና በስጦታው ፍጥረታቱን ሁሉ ያካልላል፤ ችሮታውንና ጸጋውን ለሚገባው ይሰጣል።"
+   ],
+   "text": "ሃይማኖታችሁን ለተከተለና አይሁዳዊ ለሆነ ሰው እንጂ ትክክለኛ ማመንን አታምኑ፤ – መልክተኛው ሆይ – በላቸው፡- መምራትና ለመልካም ማብቃት የአላህ መምራትና ወደ ትክክለኛው እምነት ማብቃቱ ብቻ ነው። እንዲህም አሉ፡- ከእናንተ ተምረው በዚያ ዕውቀት እንዳይተካከሏችሁና በእናንተ ላይ ብልጫ እንዳይኖራቸው፣ ወይም በጌታችሁ ዘንድ የሚያሸንፏችሁ ማስረጃ አድርገው እንዳይይዙት እናንተ ዘንድ ያለውን ዕውቀት ለሙስሊሞች አትግለጹ። – መልክተኛው ሆይ – በላቸው፡- ችሮታውም ስጦታውም ነገሮችም ሁሉ በአላህ እጅና በእርሱ አስተዳደር ሥር ናቸው፤ በእርሱና በመልክተኛው ካመኑት ለሚሻው ይሰጣቸዋል። “አላህም ችሮታው ሰፊ ዐዋቂ ነው” [ኣሊ ዒምራን 3:73፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ በዕውቀቱና በስጦታው ፍጥረታቱን ሁሉ ያካልላል፤ ችሮታውንና ጸጋውን ለሚገባው ይሰጣል።",
+   "backSentences": [
+    "Do not truly believe anyone except the one who follows your religion and is a Jew; – O Messenger – say: guidance and enabling to good are only Allah's guidance and His enabling to true faith.",
+    "And they said: Do not reveal the knowledge you have to the Muslims, lest they learn from you and become equal with you in that knowledge and have preference over you, or take it as a proof before your Lord by which they overcome you.",
+    "– O Messenger – say: the bounty and the giving and all matters are in the hand of Allah and under His disposal; He gives them to whom He wills of those who believed in Him and His Messenger.",
+    "\"And Allah's bounty is wide, He is all-knowing\" [3:73, translation of the meanings by Sadiq]; with His knowledge and His giving He encompasses all His creatures; He gives His bounty and favour to the one who deserves it."
+   ],
+   "backTranslation": "Do not truly believe anyone except the one who follows your religion and is a Jew; – O Messenger – say: guidance and enabling to good are only Allah's guidance and His enabling to true faith. And they said: Do not reveal the knowledge you have to the Muslims, lest they learn from you and become equal with you in that knowledge and have preference over you, or take it as a proof before your Lord by which they overcome you. – O Messenger – say: the bounty and the giving and all matters are in the hand of Allah and under His disposal; He gives them to whom He wills of those who believed in Him and His Messenger. \"And Allah's bounty is wide, He is all-knowing\" [3:73, translation of the meanings by Sadiq]; with His knowledge and His giving He encompasses all His creatures; He gives His bounty and favour to the one who deserves it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.iman",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:73",
+     "sura": 3,
+     "aya": 73,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህም ችሮታው ሰፊ ዐዋቂ ነው",
+     "ar": "وَاللَّهُ وَاسِعٌ عَلِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:74",
+   "ar": "إن الله يختص مِن خلقه مَن يشاء بالنبوة والهداية إلى أكمل الشرائع، والله ذو الفضل العظيم.",
+   "sentences": [
+    "አላህ ከፍጥረቱ የሚሻውን በነቢይነትና ወደ ፍጹሙ ሕግ በመምራት ይለያል፤ “አላህም የታላቅ ችሮታ ባለቤት ነው” [ኣሊ ዒምራን 3:74፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]።"
+   ],
+   "text": "አላህ ከፍጥረቱ የሚሻውን በነቢይነትና ወደ ፍጹሙ ሕግ በመምራት ይለያል፤ “አላህም የታላቅ ችሮታ ባለቤት ነው” [ኣሊ ዒምራን 3:74፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]።",
+   "backSentences": [
+    "Allah singles out of His creation whom He wills with prophethood and with guidance to the most perfect of laws; \"And Allah is the owner of great bounty\" [3:74, translation of the meanings by Sadiq]."
+   ],
+   "backTranslation": "Allah singles out of His creation whom He wills with prophethood and with guidance to the most perfect of laws; \"And Allah is the owner of great bounty\" [3:74, translation of the meanings by Sadiq].",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:74",
+     "sura": 3,
+     "aya": 74,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህም የታላቅ ችሮታ ባለቤት ነው",
+     "ar": "وَاللَّهُ ذُو الْفَضْلِ الْعَظِيمِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:75",
+   "ar": "ومن أهل الكتاب من اليهود مَن إنْ تأمنه على كثير من المال يؤدِّه إليك من غير خيانة، ومنهم مَن إنْ تأمنه على دينار واحد لا يؤدِّه اليك، إلا إذا بذلت غاية الجهد في مطالبته. وسبب ذلك عقيدة فاسدة تجعلهم يستحلُّون أموال العرب بالباطل، ويقولون: ليس علينا في أكل أموالهم إثم ولا حرج؛ لأن الله أحلَّها لنا. وهذا كذب على الله، يقولونه بألسنتهم، وهم يعلمون أنهم كاذبون.",
+   "sentences": [
+    "ከመጽሐፉ ባለቤቶች ከአይሁድ ብዙ ገንዘብ ብታምነው ያለ ማታለል ወደ አንተ የሚመልስ አለ፤ ከእነርሱም አንድ ዲናር ብታምነው በመጠየቁ ከፍተኛ ጥረት ካላደረግህ በስተቀር ወደ አንተ የማይመልስ አለ።",
+    "የዚህም ምክንያት የዐረቦችን ገንዘብ በከንቱ የተፈቀደ አድርገው እንዲቆጥሩ የሚያደርጋቸው የተበላሸ እምነት ነው፤ እንዲህም ይላሉ፡- ገንዘባቸውን በመብላት በእኛ ላይ ኃጢአትም ችግርም የለብንም፤",
+    "ምክንያቱም አላህ ለእኛ ፈቅዶታልና።",
+    "ይህም በአላህ ላይ የሚዋሹት ውሸት ነው፤ በምላሶቻቸው ይናገሩታል፤ እነርሱም ውሸታሞች መሆናቸውን ያውቃሉ።"
+   ],
+   "text": "ከመጽሐፉ ባለቤቶች ከአይሁድ ብዙ ገንዘብ ብታምነው ያለ ማታለል ወደ አንተ የሚመልስ አለ፤ ከእነርሱም አንድ ዲናር ብታምነው በመጠየቁ ከፍተኛ ጥረት ካላደረግህ በስተቀር ወደ አንተ የማይመልስ አለ። የዚህም ምክንያት የዐረቦችን ገንዘብ በከንቱ የተፈቀደ አድርገው እንዲቆጥሩ የሚያደርጋቸው የተበላሸ እምነት ነው፤ እንዲህም ይላሉ፡- ገንዘባቸውን በመብላት በእኛ ላይ ኃጢአትም ችግርም የለብንም፤ ምክንያቱም አላህ ለእኛ ፈቅዶታልና። ይህም በአላህ ላይ የሚዋሹት ውሸት ነው፤ በምላሶቻቸው ይናገሩታል፤ እነርሱም ውሸታሞች መሆናቸውን ያውቃሉ።",
+   "backSentences": [
+    "Among the People of the Book, of the Jews, is one who, if you entrust him with much wealth, returns it to you without cheating; and among them is one who, if you entrust him with one dinar, does not return it to you unless you make the utmost effort in demanding it.",
+    "And the cause of that is a corrupt creed that makes them count the wealth of the Arabs lawful by falsehood; and they say: there is no sin or blame on us in consuming their wealth;",
+    "because Allah has permitted it to us.",
+    "And this is a lie they tell against Allah; they say it with their tongues, and they know that they are liars."
+   ],
+   "backTranslation": "Among the People of the Book, of the Jews, is one who, if you entrust him with much wealth, returns it to you without cheating; and among them is one who, if you entrust him with one dinar, does not return it to you unless you make the utmost effort in demanding it. And the cause of that is a corrupt creed that makes them count the wealth of the Arabs lawful by falsehood; and they say: there is no sin or blame on us in consuming their wealth; because Allah has permitted it to us. And this is a lie they tell against Allah; they say it with their tongues, and they know that they are liars.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:76",
+   "ar": "ليس الأمر كما زعم هؤلاء الكاذبون، فإن المتقي حقاً هو من أوفى بما عاهد الله عليه من أداء الأمانة والإيمان به وبرسله والتزم هديه وشرعه، وخاف الله عز وجل فامتثل أمره وانتهى عما نهى عنه. والله يحب المتقين الذين يتقون الشرك والمعاصي.",
+   "sentences": [
+    "ነገሩ እነዚህ ውሸታሞች እንደሞገቱት አይደለም፤ በእውነት አላህን የሚፈራ ባለ ጥንቃቄ አደራን በመመለስና በእርሱና በመልክተኞቹ በማመን አላህን ቃል የገባበትን የሞላ፣ መምሪያውንና ሕጉን የያዘ፣ አላህንም – ኃያሉና የላቀው – ፈርቶ ትእዛዙን የፈጸመና ከከለከለውም የራቀ ነው።",
+    "አላህም ማጋራትንና ወንጀሎችን የሚጠነቀቁትን ጥንቁቆች ይወዳል።"
+   ],
+   "text": "ነገሩ እነዚህ ውሸታሞች እንደሞገቱት አይደለም፤ በእውነት አላህን የሚፈራ ባለ ጥንቃቄ አደራን በመመለስና በእርሱና በመልክተኞቹ በማመን አላህን ቃል የገባበትን የሞላ፣ መምሪያውንና ሕጉን የያዘ፣ አላህንም – ኃያሉና የላቀው – ፈርቶ ትእዛዙን የፈጸመና ከከለከለውም የራቀ ነው። አላህም ማጋራትንና ወንጀሎችን የሚጠነቀቁትን ጥንቁቆች ይወዳል።",
+   "backSentences": [
+    "The matter is not as these liars claimed; the one who truly fears Allah with heedfulness is he who fulfils what he covenanted with Allah, of returning the trust and believing in Him and His messengers, and holds to His guidance and His law, and fears Allah – the Mighty and Majestic –, carrying out His command and keeping away from what He forbade.",
+    "And Allah loves the heedful who guard against associating partners and against sins."
+   ],
+   "backTranslation": "The matter is not as these liars claimed; the one who truly fears Allah with heedfulness is he who fulfils what he covenanted with Allah, of returning the trust and believing in Him and His messengers, and holds to His guidance and His law, and fears Allah – the Mighty and Majestic –, carrying out His command and keeping away from what He forbade. And Allah loves the heedful who guard against associating partners and against sins.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.shirk",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:77",
+   "ar": "إن الذين يستبدلون بعهد الله ووصيته التي أوصى بها في الكتب التي أنزلها على أنبيائهم، عوضًا وبدلا خسيسًا من عرض الدنيا وحطامها، أولئك لا نصيب لهم من الثواب في الآخرة، ولا يكلمهم الله بما يسرهم، ولا ينظر إليهم يوم القيامة بعين الرحمة، ولا يطهرهم من دنس الذنوب والكفر، ولهم عذاب موجع.",
+   "sentences": [
+    "እነዚያ የአላህን ቃል ኪዳንና በነቢያቶቻቸው ላይ ባወረዳቸው መጻሕፍት ያዘዘውን ትእዛዝ በቅርቢቱ ዓለም ጥቅማ ጥቅምና ፍርፋሪ በሆነ ዝቅተኛ ምትክና ለውጥ የሚለውጡ፣ እነዚያ በመጨረሻይቱ ዓለም ከምንዳ ምንም ዕድል የላቸውም፤ አላህም በሚያስደስታቸው ነገር አያነጋግራቸውም፤ በትንሣኤ ቀንም በእዝነት ዓይን አይመለከታቸውም፤ ከኃጢአቶችና ከክህደት እድፍም አያጠራቸውም፤ ለእነርሱም አሳማሚ ቅጣት አላቸው።"
+   ],
+   "text": "እነዚያ የአላህን ቃል ኪዳንና በነቢያቶቻቸው ላይ ባወረዳቸው መጻሕፍት ያዘዘውን ትእዛዝ በቅርቢቱ ዓለም ጥቅማ ጥቅምና ፍርፋሪ በሆነ ዝቅተኛ ምትክና ለውጥ የሚለውጡ፣ እነዚያ በመጨረሻይቱ ዓለም ከምንዳ ምንም ዕድል የላቸውም፤ አላህም በሚያስደስታቸው ነገር አያነጋግራቸውም፤ በትንሣኤ ቀንም በእዝነት ዓይን አይመለከታቸውም፤ ከኃጢአቶችና ከክህደት እድፍም አያጠራቸውም፤ ለእነርሱም አሳማሚ ቅጣት አላቸው።",
+   "backSentences": [
+    "Those who exchange the covenant of Allah and His charge that He enjoined in the books He sent down upon their prophets for a base substitute and exchange of the goods and scraps of this nearer world, those have no share of reward in the Hereafter; and Allah will not speak to them with what pleases them; nor look at them on the Day of Resurrection with the eye of mercy; nor cleanse them of the filth of sins and disbelief; and they will have a painful punishment."
+   ],
+   "backTranslation": "Those who exchange the covenant of Allah and His charge that He enjoined in the books He sent down upon their prophets for a base substitute and exchange of the goods and scraps of this nearer world, those have no share of reward in the Hereafter; and Allah will not speak to them with what pleases them; nor look at them on the Day of Resurrection with the eye of mercy; nor cleanse them of the filth of sins and disbelief; and they will have a painful punishment.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:78",
+   "ar": "وإن مِن اليهود لَجماعةً يحرفون الكلام عن مواضعه، ويبدلون كلام الله؛ ليوهموا غيرهم أن هذا من الكلام المنزل، وهو التوراة، وما هو منها في شيء، ويقولون: هذا من عند الله أوحاه الله إلى نبيه موسى، وما هو من عند الله، وهم لأجل دنياهم يقولون على الله الكذب وهم يعلمون أنهم كاذبون.",
+   "sentences": [
+    "ከአይሁድም ንግግርን ከቦታው የሚያጣምሙና የአላህን ንግግር የሚለውጡ ጭፍሮች አሉ፤",
+    "ሌሎችን ይህ የተወረደው ንግግር – እርሱም ተውራት – ነው ብለው እንዲያስቡ ለማድረግ፣ ከእርሱ ምንም ያልሆነ ሲሆን፤ ይህ ከአላህ ዘንድ ነው፤ አላህ ወደ ነቢዩ ሙሳ አወረደው ይላሉ፤ ከአላህ ዘንድ ያልሆነ ሲሆን፤ ለዱንያቸው ሲሉም “እነርሱ የሚያውቁ ሲኾኑም በአላህ ላይ ውሸትን ይናገራሉ” [ኣሊ ዒምራን 3:78፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ውሸታሞች መሆናቸውን ያውቃሉ –።"
+   ],
+   "text": "ከአይሁድም ንግግርን ከቦታው የሚያጣምሙና የአላህን ንግግር የሚለውጡ ጭፍሮች አሉ፤ ሌሎችን ይህ የተወረደው ንግግር – እርሱም ተውራት – ነው ብለው እንዲያስቡ ለማድረግ፣ ከእርሱ ምንም ያልሆነ ሲሆን፤ ይህ ከአላህ ዘንድ ነው፤ አላህ ወደ ነቢዩ ሙሳ አወረደው ይላሉ፤ ከአላህ ዘንድ ያልሆነ ሲሆን፤ ለዱንያቸው ሲሉም “እነርሱ የሚያውቁ ሲኾኑም በአላህ ላይ ውሸትን ይናገራሉ” [ኣሊ ዒምራን 3:78፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ውሸታሞች መሆናቸውን ያውቃሉ –።",
+   "backSentences": [
+    "And among the Jews there are bands who twist words from their places and change the word of Allah;",
+    "to make others think that this is of the revealed word – which is the Tawrat –, while it is nothing of it; and they say: this is from Allah; Allah sent it down to His Prophet Musa; while it is not from Allah; and for the sake of their worldly life \"they, while they know, speak a lie against Allah\" [3:78, translation of the meanings by Sadiq] – they know that they are liars –."
+   ],
+   "backTranslation": "And among the Jews there are bands who twist words from their places and change the word of Allah; to make others think that this is of the revealed word – which is the Tawrat –, while it is nothing of it; and they say: this is from Allah; Allah sent it down to His Prophet Musa; while it is not from Allah; and for the sake of their worldly life \"they, while they know, speak a lie against Allah\" [3:78, translation of the meanings by Sadiq] – they know that they are liars –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:78",
+     "sura": 3,
+     "aya": 78,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እነርሱ የሚያውቁ ሲኾኑም በአላህ ላይ ውሸትን ይናገራሉ",
+     "ar": "وَيَقُولُونَ عَلَى اللَّهِ الْكَذِبَ وَهُمْ يَعْلَمُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:79",
+   "ar": "ما ينبغي لأحد من البشر أن يُنزِّل الله عليه كتابه ويجعله حكمًا بين خلقه ويختاره نبياً، ثم يقول للناس: اعبدوني من دون الله، ولكن يقول: كونوا حكماء فقهاء علماء بما كنتم تُعَلِّمونه غيركم من وحي الله تعالى، وبما تدرسونه منه حفظًا وعلمًا وفقهًا.",
+   "sentences": [
+    "ለማንም ሰው አላህ መጽሐፉን አውርዶለት በፍጥረቱ መካከል ዳኛ አድርጎት ነቢይም አድርጎ መርጦት ከዚያም ለሰዎች፡- ከአላህ ሌላ ተገዙልኝ ሊል አይገባውም፤ ግን፡- የአላህን – ከፍ ያለው – ወሕይ ሌሎችን ታስተምሩት በነበራችሁትና ከእርሱ በመሸምደድ፣ በዕውቀትና በመረዳት ታጠኑት በነበራችሁት ጥበበኞች፣ የሃይማኖት ሊቃውንትና ዐዋቂዎች ሁኑ ይላል።"
+   ],
+   "text": "ለማንም ሰው አላህ መጽሐፉን አውርዶለት በፍጥረቱ መካከል ዳኛ አድርጎት ነቢይም አድርጎ መርጦት ከዚያም ለሰዎች፡- ከአላህ ሌላ ተገዙልኝ ሊል አይገባውም፤ ግን፡- የአላህን – ከፍ ያለው – ወሕይ ሌሎችን ታስተምሩት በነበራችሁትና ከእርሱ በመሸምደድ፣ በዕውቀትና በመረዳት ታጠኑት በነበራችሁት ጥበበኞች፣ የሃይማኖት ሊቃውንትና ዐዋቂዎች ሁኑ ይላል።",
+   "backSentences": [
+    "It is not fitting for any human to whom Allah sent down His Book, whom He made a judge among His creatures and chose as a prophet, that he should then say to the people: worship me besides Allah; but he says: be wise men, scholars of religion and knowers, by what you used to teach others of the revelation of Allah – the Exalted –, and by what you used to study of it in memorising, knowledge and understanding."
+   ],
+   "backTranslation": "It is not fitting for any human to whom Allah sent down His Book, whom He made a judge among His creatures and chose as a prophet, that he should then say to the people: worship me besides Allah; but he says: be wise men, scholars of religion and knowers, by what you used to teach others of the revelation of Allah – the Exalted –, and by what you used to study of it in memorising, knowledge and understanding.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:80",
+   "ar": "وما كان لأحد منهم أن يأمركم باتخاذ الملائكة والنبيين أربابًا تعبدونهم من دون الله. أَيُعْقَلُ -أيها الناس- أن يأمركم بالكفر بالله بعد انقيادكم لأمره؟",
+   "sentences": [
+    "ከእነርሱም አንዳቸው መላእክትንና ነቢያትን ከአላህ ሌላ የምትገዟቸው ጌቶች አድርጋችሁ እንድትይዙ ሊያዛችሁ አይገባውም።",
+    "– ሰዎች ሆይ – ለትእዛዙ እጅ ከሰጣችሁ በኋላ በአላህ እንድትክዱ ያዛችኋል ማለት የሚታሰብ ነውን?"
+   ],
+   "text": "ከእነርሱም አንዳቸው መላእክትንና ነቢያትን ከአላህ ሌላ የምትገዟቸው ጌቶች አድርጋችሁ እንድትይዙ ሊያዛችሁ አይገባውም። – ሰዎች ሆይ – ለትእዛዙ እጅ ከሰጣችሁ በኋላ በአላህ እንድትክዱ ያዛችኋል ማለት የሚታሰብ ነውን?",
+   "backSentences": [
+    "And it is not for any of them to command you to take the angels and the prophets as lords whom you worship besides Allah.",
+    "– O people – is it conceivable that he would command you to disbelieve in Allah after you had yielded to His command?"
+   ],
+   "backTranslation": "And it is not for any of them to command you to take the angels and the prophets as lords whom you worship besides Allah. – O people – is it conceivable that he would command you to disbelieve in Allah after you had yielded to His command?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:81",
+   "ar": "واذكر -أيها الرسول- إذ أخذ الله سبحانه العهد المؤكد على جميع الأنبياء: لَئِنْ آتيتكم من كتاب وحكمة، ثم جاءكم رسول من عندي، مصدق لما معكم لتؤمنن به ولتنصرنَّه. فهل أقررتم واعترفتم بذلك وأخذتم على ذلك عهدي الموثق؟ قالوا: أقررنا بذلك، قال: فليشهدْ بعضكم على بعض، واشهدوا على أممكم بذلك، وأنا معكم من الشاهدين عليكم وعليهم. وفي هذا أن الله أخذ الميثاق على كل نبي أن يؤمن بمحمد صلى الله عليه وسلم، وأخذ الميثاق على أمم الأنبياء بذلك.",
+   "sentences": [
+    "– መልክተኛው ሆይ – አላህ – ጥራት ይገባው – በነቢያት ሁሉ ላይ የጠነከረውን ቃል ኪዳን በያዘ ጊዜ አስታውስ፡- “ከመጽሐፍና ከጥበብ ሰጥቻችሁ ከዚያም «ከእናንተ ጋር ላለው (መጽሐፍ) የሚያረጋግጥ መልክተኛ ቢመጣላችሁ በርሱ በእርግጥ እንደምታምኑበት በእርግጥም እንድትረዱት” [ኣሊ ዒምራን 3:81፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከእኔ ዘንድ የሆነ መልክተኛ ቢመጣላችሁ –።",
+    "በዚህ አረጋገጣችሁን፣ አመናችሁን፣ በእርሱም ላይ የጠነከረውን ቃል ኪዳኔን ያዛችሁን?",
+    "እነርሱም፡- በዚህ አረጋገጥን አሉ፤ እርሱም አለ፡- እንግዲያውስ ከፊላችሁ በከፊሉ ላይ ይመስክር፤ በሕዝቦቻችሁም ላይ በዚህ መስክሩ፤ እኔም ከእናንተ ጋር በእናንተና በእነርሱ ላይ ከመስካሪዎቹ ነኝ።",
+    "በዚህም ውስጥ አላህ በእያንዳንዱ ነቢይ ላይ በሙሐመድ ﷺ እንዲያምን ቃል ኪዳን መያዙ፣ በነቢያት ሕዝቦችም ላይ በዚሁ ቃል ኪዳን መያዙ አለ።"
+   ],
+   "text": "– መልክተኛው ሆይ – አላህ – ጥራት ይገባው – በነቢያት ሁሉ ላይ የጠነከረውን ቃል ኪዳን በያዘ ጊዜ አስታውስ፡- “ከመጽሐፍና ከጥበብ ሰጥቻችሁ ከዚያም «ከእናንተ ጋር ላለው (መጽሐፍ) የሚያረጋግጥ መልክተኛ ቢመጣላችሁ በርሱ በእርግጥ እንደምታምኑበት በእርግጥም እንድትረዱት” [ኣሊ ዒምራን 3:81፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከእኔ ዘንድ የሆነ መልክተኛ ቢመጣላችሁ –። በዚህ አረጋገጣችሁን፣ አመናችሁን፣ በእርሱም ላይ የጠነከረውን ቃል ኪዳኔን ያዛችሁን? እነርሱም፡- በዚህ አረጋገጥን አሉ፤ እርሱም አለ፡- እንግዲያውስ ከፊላችሁ በከፊሉ ላይ ይመስክር፤ በሕዝቦቻችሁም ላይ በዚህ መስክሩ፤ እኔም ከእናንተ ጋር በእናንተና በእነርሱ ላይ ከመስካሪዎቹ ነኝ። በዚህም ውስጥ አላህ በእያንዳንዱ ነቢይ ላይ በሙሐመድ ﷺ እንዲያምን ቃል ኪዳን መያዙ፣ በነቢያት ሕዝቦችም ላይ በዚሁ ቃል ኪዳን መያዙ አለ።",
+   "backSentences": [
+    "– O Messenger – remember when Allah – glory be to Him – took the firm covenant from all the prophets: \"I having given you of the Book and of wisdom, then «if a messenger comes to you confirming what (book) is with you, that you will surely believe in him and surely help him\" [3:81, translation of the meanings by Sadiq] – if a messenger from Me comes to you –.",
+    "Have you affirmed this, acknowledged it, and taken upon it My firm covenant?",
+    "They said: we affirm it; He said: then let some of you bear witness against others, and bear witness to it against your nations, and I am with you among the witnesses against you and against them.",
+    "And in this is that Allah took the covenant from every prophet that he would believe in Muhammad ﷺ, and took the same covenant from the nations of the prophets."
+   ],
+   "backTranslation": "– O Messenger – remember when Allah – glory be to Him – took the firm covenant from all the prophets: \"I having given you of the Book and of wisdom, then «if a messenger comes to you confirming what (book) is with you, that you will surely believe in him and surely help him\" [3:81, translation of the meanings by Sadiq] – if a messenger from Me comes to you –. Have you affirmed this, acknowledged it, and taken upon it My firm covenant? They said: we affirm it; He said: then let some of you bear witness against others, and bear witness to it against your nations, and I am with you among the witnesses against you and against them. And in this is that Allah took the covenant from every prophet that he would believe in Muhammad ﷺ, and took the same covenant from the nations of the prophets.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:81",
+     "sura": 3,
+     "aya": 81,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ከመጽሐፍና ከጥበብ ሰጥቻችሁ ከዚያም «ከእናንተ ጋር ላለው (መጽሐፍ) የሚያረጋግጥ መልክተኛ ቢመጣላችሁ በርሱ በእርግጥ እንደምታምኑበት በእርግጥም እንድትረዱት",
+     "ar": "لَمَا آتَيْتُكُم مِّن كِتَابٍ وَحِكْمَةٍ ثُمَّ جَاءَكُمْ رَسُولٌ مُّصَدِّقٌ لِّمَا مَعَكُمْ لَتُؤْمِنُنَّ بِهِ وَلَتَنصُرُنَّهُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:82",
+   "ar": "فمن أعرض عن دعوة الإسلام بعد هذا البيان وهذا العهد الذي أخذه الله على أنبيائه، فأولئك هم الخارجون عن دين الله وطاعة ربهم.",
+   "sentences": [
+    "ከዚህ ገለጻና አላህ በነቢያቱ ላይ ከያዘው ከዚህ ቃል ኪዳን በኋላ ከኢስላም ጥሪ የዞረ ሰው፣ እነዚያ ከአላህ ሃይማኖትና ከጌታቸው መታዘዝ የወጡት እነርሱ ናቸው።"
+   ],
+   "text": "ከዚህ ገለጻና አላህ በነቢያቱ ላይ ከያዘው ከዚህ ቃል ኪዳን በኋላ ከኢስላም ጥሪ የዞረ ሰው፣ እነዚያ ከአላህ ሃይማኖትና ከጌታቸው መታዘዝ የወጡት እነርሱ ናቸው።",
+   "backSentences": [
+    "Whoever turns away from the call of Islam after this clarification and this covenant that Allah took from His prophets, those are the ones who have gone out of the religion of Allah and of obedience to their Lord."
+   ],
+   "backTranslation": "Whoever turns away from the call of Islam after this clarification and this covenant that Allah took from His prophets, those are the ones who have gone out of the religion of Allah and of obedience to their Lord.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
