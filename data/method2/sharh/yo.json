@@ -11922,6 +11922,473 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3502:sharh",
+   "hadith": "3502",
+   "field": "sharh",
+   "ar": "عن ثابت عن أنس خادم رسول الله صلى الله عليه وسلم : \nأن النبي صلى الله عليه وسلم مر به وهو يلعب مع الصبيان؛ لأن أنسًا كان صبيًّا صغيرًا، فسلم على الصبيان وهم يلعبون، ثم دعا أنس بن مالك رضي الله عنه وأرسله في حاجة، فتأخر على أمه، فلما جاء إليها سألته: ما الذي أبطأ بك؟ قال: أرسلني النبي صلى الله عليه وسلم في حاجة، قالت: ما حاجته؟ قال: ما كنت لأخبر بسر رسول الله صلى الله عليه وسلم ، يعني لا أخبر بهذا السر أحدا، فقالت: لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم ؛ تأييدًا له وتثبيتًا له وإقامةً للعذر له؛ لأنه أبى أن يخبرها بسر رسول الله صلى الله عليه وسلم ، ثم قال أنس لتلميذه ثابت البناني وكان ملازمًا له: لو كنت مخبرًا أحدًا بالحاجة التي أرسلني النبي صلى الله عليه وسلم بها لأخبرتك بها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3502",
+   "sentences": [
+    "Lati ọdọ Thaabit, lati ọdọ Anas, iranṣẹ Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a:",
+    "Pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a kọja lọdọ rẹ nigba ti o n ṣere pẹlu awọn ọmọde;",
+    "nitori pe Anas jẹ ọmọde kekere; o si ki awọn ọmọde naa nigba ti wọn n ṣere, lẹyin naa o pe Anas ọmọ Maalik, ki Ọlọhun yọnu si i, o si ran an niṣẹ kan, o si pẹ ki o to de ọdọ iya rẹ; nigba ti o de ọdọ rẹ, o bi i lere pe: Ki lo da ọ duro?",
+    "O ni: Anabi ki ikẹ ati ọla Ọlọhun maa ba a ran mi niṣẹ kan, o ni: Ki ni iṣẹ rẹ?",
+    "O ni: Emi ko ni i sọ aṣiri Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, iyẹn ni pe emi ko ni i sọ aṣiri yii fun ẹnikẹni; o si sọ pe: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»;",
+    "lati ṣe atilẹyin fun un, lati fi i lọkan balẹ ati lati gba awawi rẹ;",
+    "nitori pe o kọ lati sọ aṣiri Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a fun un; lẹyin naa Anas sọ fun akẹkọọ rẹ Thaabit Al-Bunaani, ti o maa n wa pẹlu rẹ nigba gbogbo, pe: Ti mo ba jẹ ẹni ti yoo sọ iṣẹ ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a ran mi fun ẹnikẹni ni, emi i ba ti sọ ọ fun ọ."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Lati ọdọ Thaabit, lati ọdọ Anas, iranṣẹ Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a:\n\nPe Anabi ki ikẹ ati ọla Ọlọhun maa ba a kọja lọdọ rẹ nigba ti o n ṣere pẹlu awọn ọmọde; nitori pe Anas jẹ ọmọde kekere; o si ki awọn ọmọde naa nigba ti wọn n ṣere, lẹyin naa o pe Anas ọmọ Maalik, ki Ọlọhun yọnu si i, o si ran an niṣẹ kan, o si pẹ ki o to de ọdọ iya rẹ; nigba ti o de ọdọ rẹ, o bi i lere pe: Ki lo da ọ duro? O ni: Anabi ki ikẹ ati ọla Ọlọhun maa ba a ran mi niṣẹ kan, o ni: Ki ni iṣẹ rẹ? O ni: Emi ko ni i sọ aṣiri Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, iyẹn ni pe emi ko ni i sọ aṣiri yii fun ẹnikẹni; o si sọ pe: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»; lati ṣe atilẹyin fun un, lati fi i lọkan balẹ ati lati gba awawi rẹ; nitori pe o kọ lati sọ aṣiri Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a fun un; lẹyin naa Anas sọ fun akẹkọọ rẹ Thaabit Al-Bunaani, ti o maa n wa pẹlu rẹ nigba gbogbo, pe: Ti mo ba jẹ ẹni ti yoo sọ iṣẹ ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a ran mi fun ẹnikẹni ni, emi i ba ti sọ ọ fun ọ.",
+   "backSentences": [
+    "From Thabit from Anas, the servant of the Messenger of Allah, peace and blessings of Allah be upon him:",
+    "That the Prophet, peace and blessings of Allah be upon him, passed by him while he was playing with the boys;",
+    "because Anas was a small boy; and he greeted the boys while they were playing, then called Anas ibn Malik, may Allah be pleased with him, and sent him on an errand, and he was late to his mother, and when he came to her she asked him: What delayed you?",
+    "He said: The Prophet, peace and blessings of Allah be upon him, sent me on an errand; she said: What was his errand?",
+    "He said: I would not tell the secret of the Messenger of Allah, peace and blessings of Allah be upon him, that is, I will not tell anyone this secret; so she said: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»;",
+    "supporting him, making him firm and excusing him;",
+    "because he refused to tell her the secret of the Messenger of Allah, peace and blessings of Allah be upon him; then Anas said to his student Thabit al-Bunani, who kept close to him: If I were to tell anyone the errand on which the Prophet, peace and blessings of Allah be upon him, sent me, I would have told you."
+   ],
+   "backTranslation": "From Thabit from Anas, the servant of the Messenger of Allah, peace and blessings of Allah be upon him: That the Prophet, peace and blessings of Allah be upon him, passed by him while he was playing with the boys; because Anas was a small boy; and he greeted the boys while they were playing, then called Anas ibn Malik, may Allah be pleased with him, and sent him on an errand, and he was late to his mother, and when he came to her she asked him: What delayed you? He said: The Prophet, peace and blessings of Allah be upon him, sent me on an errand; she said: What was his errand? He said: I would not tell the secret of the Messenger of Allah, peace and blessings of Allah be upon him, that is, I will not tell anyone this secret; so she said: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»; supporting him, making him firm and excusing him; because he refused to tell her the secret of the Messenger of Allah, peace and blessings of Allah be upon him; then Anas said to his student Thabit al-Bunani, who kept close to him: If I were to tell anyone the errand on which the Prophet, peace and blessings of Allah be upon him, sent me, I would have told you.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3502:benefits",
+   "hadith": "3502",
+   "field": "benefits",
+   "ar": [
+    "مشروعية السلام على الصبيان.",
+    "فضل أنس بن مالك -رضي الله عنه-، وعظيم لطفه، وصدق أمانته ووفائه، وكتمان سر رسول الله -صلى الله عليه وسلم- حيًّا وميتًا.",
+    "حسن تربية أم أنس لابنها؛ فإنها أوصته بعدم التحدث بسر رسول الله -صلى الله عليه وسلم-.",
+    "كتم سر الإخوان وعدم إفشائه من كرم الأخلاق والآداب الإسلامية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3502",
+   "sentences": [
+    "Ẹtọ kiki awọn ọmọde ni salamọ.",
+    "Ọla Anas ọmọ Maalik, ki Ọlọhun yọnu si i, irọra rẹ ti o tobi, otitọ ifọkantan ati imu adehun ṣẹ rẹ, ati pipa aṣiri Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a mọ ni igba aye rẹ ati lẹyin iku rẹ.",
+    "Itọju rere ti iya Anas fi tọ ọmọ rẹ;",
+    "nitori pe o sọ asọọlẹ fun un pe ko gbọdọ sọ aṣiri Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Pipa aṣiri awọn ọmọ-iya mọ ati aitan an kalẹ wa ninu iwa ọlọla ati awọn ẹkọ Isilaamu."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "text": [
+    "Ẹtọ kiki awọn ọmọde ni salamọ.",
+    "Ọla Anas ọmọ Maalik, ki Ọlọhun yọnu si i, irọra rẹ ti o tobi, otitọ ifọkantan ati imu adehun ṣẹ rẹ, ati pipa aṣiri Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a mọ ni igba aye rẹ ati lẹyin iku rẹ.",
+    "Itọju rere ti iya Anas fi tọ ọmọ rẹ; nitori pe o sọ asọọlẹ fun un pe ko gbọdọ sọ aṣiri Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Pipa aṣiri awọn ọmọ-iya mọ ati aitan an kalẹ wa ninu iwa ọlọla ati awọn ẹkọ Isilaamu."
+   ],
+   "backSentences": [
+    "The legitimacy of greeting boys.",
+    "The merit of Anas ibn Malik, may Allah be pleased with him, his great gentleness, the truth of his trustworthiness and his loyalty, and keeping the secret of the Messenger of Allah, peace and blessings of Allah be upon him, in his life and after his death.",
+    "The good upbringing by Anas's mother of her son;",
+    "for she enjoined him not to speak of the secret of the Messenger of Allah, peace and blessings of Allah be upon him.",
+    "Keeping the secret of brothers and not spreading it is among noble manners and Islamic etiquette."
+   ],
+   "backTranslation": "The legitimacy of greeting boys. The merit of Anas ibn Malik, may Allah be pleased with him, his great gentleness, the truth of his trustworthiness and his loyalty, and keeping the secret of the Messenger of Allah, peace and blessings of Allah be upon him, in his life and after his death. The good upbringing by Anas's mother of her son; for she enjoined him not to speak of the secret of the Messenger of Allah, peace and blessings of Allah be upon him. Keeping the secret of brothers and not spreading it is among noble manners and Islamic etiquette.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3504:sharh",
+   "hadith": "3504",
+   "field": "sharh",
+   "ar": "أخبر رسول الله صلى الله عليه وسلم أن الرجل إذا خرج من بيته فقال: باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله، يناديه ملك يا عبد الله هديت إلى طريق الحق، وكفيت همك، وحفظت من الأعداء؛ فيبتعد عنه الشيطان الموكل عليه، فيقول شيطان آخر لهذا الشيطان: كيف لك بإضلال رجل قد هدي، وكفي، ووقي من الشياطين أجمعين؟ لأنه قال هذه الكلمات فإنك لا تقدر عليه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3504",
+   "sentences": [
+    "Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a sọ pe nigba ti ọkunrin kan ba jade kuro ni ile rẹ ti o si sọ pe: «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله», Malaika kan yoo pe e pe: Iwọ ẹru Ọlọhun, a ti tọ ọ si ọna ododo, a ti to ọ ninu aniyan rẹ, a si ti ṣọ ọ kuro lọwọ awọn ọta;",
+    "ni Eṣu ti a yan le e lori yoo ba jinna si i, Eṣu miran yoo si sọ fun Eṣu yii pe: Bawo ni o ṣe le ṣi ọkunrin kan lọna ti o «قد هدي، وكفي، ووقي» kuro lọwọ gbogbo awọn eṣu?",
+    "Nitori pe o ti sọ awọn ọrọ wọnyi, iwọ ko ni agbara lori rẹ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a sọ pe nigba ti ọkunrin kan ba jade kuro ni ile rẹ ti o si sọ pe: «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله», Malaika kan yoo pe e pe: Iwọ ẹru Ọlọhun, a ti tọ ọ si ọna ododo, a ti to ọ ninu aniyan rẹ, a si ti ṣọ ọ kuro lọwọ awọn ọta; ni Eṣu ti a yan le e lori yoo ba jinna si i, Eṣu miran yoo si sọ fun Eṣu yii pe: Bawo ni o ṣe le ṣi ọkunrin kan lọna ti o «قد هدي، وكفي، ووقي» kuro lọwọ gbogbo awọn eṣu? Nitori pe o ti sọ awọn ọrọ wọnyi, iwọ ko ni agbara lori rẹ.",
+   "backSentences": [
+    "The Messenger of Allah, peace and blessings of Allah be upon him, told that when a man goes out of his house and says: «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله», an angel calls to him: O servant of Allah, you have been guided to the path of truth, your concern has been sufficed, and you have been protected from enemies;",
+    "so the devil assigned to him moves away from him, and another devil says to this devil: How can you lead astray a man who «قد هدي، وكفي، ووقي» from all the devils?",
+    "Because he said these words, you have no power over him."
+   ],
+   "backTranslation": "The Messenger of Allah, peace and blessings of Allah be upon him, told that when a man goes out of his house and says: «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله», an angel calls to him: O servant of Allah, you have been guided to the path of truth, your concern has been sufficed, and you have been protected from enemies; so the devil assigned to him moves away from him, and another devil says to this devil: How can you lead astray a man who «قد هدي، وكفي، ووقي» from all the devils? Because he said these words, you have no power over him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.rasul",
+    "s.saw",
+    "s.shaytan"
+   ],
+   "keptArabic": [
+    "باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله",
+    "قد هدي، وكفي، ووقي"
+   ],
+   "keptMore": [
+    {
+     "ar": "باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله",
+     "why": "sentence"
+    },
+    {
+     "ar": "قد هدي، وكفي، ووقي",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3504:benefits",
+   "hadith": "3504",
+   "field": "benefits",
+   "ar": [
+    "استحباب هذا القول عند الخروج من المنزل؛ ليحصل ما فيه من خير.",
+    "فضل التوكل على الله -عز وجل-، والالتجاء إليه بالقول والفعل، وأن ذلك حصن للمؤمن من كل شر.",
+    "لا حول ولا قوة للعبد في كافة أموره إلا بالله.",
+    "عجز الشيطان عن غواية من هداه الله، وحبَّب إليه الإيمان وزينه في قلبه.",
+    "تعاون الشياطين لإضلال العباد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3504",
+   "sentences": [
+    "O jẹ ohun ti a fẹ lati sọ ọrọ yii nigba ti a ba n jade kuro ni ile;",
+    "ki oore ti o wa ninu rẹ le waye.",
+    "Ọla gbigbara le Ọlọhun ti O gbọnngbọn, ati sisa di I pẹlu ọrọ ati iṣe, ati pe iyẹn jẹ odi fun olugbagbọ kuro nibi gbogbo aburu.",
+    "Ko si ọgbọn ati agbara fun ẹru ninu gbogbo ọrọ rẹ ayafi pẹlu Ọlọhun.",
+    "Ailagbara Eṣu lati ṣi ẹni ti Ọlọhun ti tọ sọna lọna, ti O si mu ìgbàgbọ́ wu u, ti O si ṣe e lọṣọ ninu ọkan rẹ.",
+    "Ifọwọsowọpọ awọn eṣu lati ṣi awọn ẹru lọna."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "O jẹ ohun ti a fẹ lati sọ ọrọ yii nigba ti a ba n jade kuro ni ile; ki oore ti o wa ninu rẹ le waye.",
+    "Ọla gbigbara le Ọlọhun ti O gbọnngbọn, ati sisa di I pẹlu ọrọ ati iṣe, ati pe iyẹn jẹ odi fun olugbagbọ kuro nibi gbogbo aburu.",
+    "Ko si ọgbọn ati agbara fun ẹru ninu gbogbo ọrọ rẹ ayafi pẹlu Ọlọhun.",
+    "Ailagbara Eṣu lati ṣi ẹni ti Ọlọhun ti tọ sọna lọna, ti O si mu ìgbàgbọ́ wu u, ti O si ṣe e lọṣọ ninu ọkan rẹ.",
+    "Ifọwọsowọpọ awọn eṣu lati ṣi awọn ẹru lọna."
+   ],
+   "backSentences": [
+    "The recommendation of this saying when going out of the house;",
+    "so that the good in it is gained.",
+    "The merit of reliance on Allah, Mighty and Majestic, and of turning to Him in word and deed, and that this is a fortress for the believer from every evil.",
+    "The servant has no might and no power in all his affairs except by Allah.",
+    "The inability of the devil to mislead one whom Allah has guided and to whom He has made faith beloved and adorned it in his heart.",
+    "The devils' cooperating to lead the servants astray."
+   ],
+   "backTranslation": "The recommendation of this saying when going out of the house; so that the good in it is gained. The merit of reliance on Allah, Mighty and Majestic, and of turning to Him in word and deed, and that this is a fortress for the believer from every evil. The servant has no might and no power in all his affairs except by Allah. The inability of the devil to mislead one whom Allah has guided and to whom He has made faith beloved and adorned it in his heart. The devils' cooperating to lead the servants astray.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.iman",
+    "s.mumin",
+    "s.shaytan"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3506:sharh",
+   "hadith": "3506",
+   "field": "sharh",
+   "ar": "حديث جرير بن عبد الله البجلي رضي الله عنه حديث عظيم يتبين منه حرص النبي صلى الله عليه وسلم وشفقته على أمته -صلوات الله وسلامه عليه-، فبينما هم مع رسول الله صلى الله عليه وسلم في أول النهار إذا جاء قوم عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف رضي الله عنهم ، يعني أن الإنسان ليس عليه إلا ثوبه قد اجتباه يستر به عورته، وقد ربطه على رقبته، ومعهم السيوف؛ استعداداً لما يؤمرون به من الجهاد رضي الله عنهم .\nفتغيَّر وجه النبي صلى الله عليه وسلم وتلون؛ لما رأى فيهم من الحاجة، وهم من مضر، من أشرف قبائل العرب، وقد بلغت بهم الحاجة إلى هذا الحال، ثم دخل بيته -عليه الصلاة والسلام-، ثم خرج، ثم أمر بلالاً فأذن، ثم صلى، ثم خطب الناس -عليه الصلاة والسلام-، فحمد الله صلى الله عليه وسلم كما هي عادته، ثم قرأ قول الله تعالى : (يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً) ، وقوله تعالى : (يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ).\nثم حث على الصدقة، فقال: (تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة) وكان الصحابة رضي الله عنهم أحرص الناس على الخير، وأسرعهم إليه، وأشدهم مسابقة، فخرجوا إلى بيوتهم فجاءوا بالصدقات، حتى جاء رجل بصرة معه في يده كادت تعجز يده عن حملها، بل قد عجزت من فضة ثم وضعها بين يدي الرسول -عليه الصلاة والسلام-.\nثم رأى جرير كومين من الطعام والثياب وغيرها قد جُمِع في المسجد، فصار وجه النبي -عليه الصلاة والسلام- بعد أن تغيَّر يتهلل كأنه مذهبة؛ يعني من شدة بريقه ولمعانه وسروره -عليه الصلاة والسلام- لما حصل من هذه المسابقة التي فيها سد حاجة هؤلاء الفقراء، ثم قال صلى الله عليه وسلم : (من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء).\nوالمراد بالسنة في قوله صلى الله عليه وسلم : (من سن في الإسلام سنة حسنة) ابتدأ العمل بسنة، وليس من أحدث؛ لأن من أحدث في الإسلام ما ليس منه فهو رد وليس بحسن، لكن المراد بمن سنها، أي: صار أول من عمل بها، كهذا الرجل الذي جاء بالصرة رضي الله عنه .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3506",
+   "sentences": [
+    "Hadiisi Jariir ọmọ Abdullah Al-Bajali, ki Ọlọhun yọnu si i, jẹ hadiisi nla kan ti itara Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati aanu rẹ si ijọ rẹ, ikẹ ati ọla Ọlọhun maa ba a, fi han ninu rẹ; nigba ti wọn wa pẹlu Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ni ibẹrẹ ọjọ, awọn eniyan kan de «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف», ki Ọlọhun yọnu si wọn, itumọ rẹ ni pe ọkunrin kan ko ni nkankan lara ayafi aṣọ rẹ ti o ti lu iho si ti o wọ lati fi bo ihoho rẹ, ti o si so o mọ ọrun rẹ, ida si wa pẹlu wọn;",
+    "ni imurasilẹ fun jihaad ti a o pa wọn laṣẹ rẹ, ki Ọlọhun yọnu si wọn.",
+    "Oju Anabi ki ikẹ ati ọla Ọlọhun maa ba a si yipada, o si pa awọ da;",
+    "nitori aini ti o ri lara wọn, nigba ti wọn jẹ ara Mudar, ninu awọn ẹya Larubawa ti o ni iyi julọ, ti aini si ti mu wọn de ipo yii; lẹyin naa o wọ ile rẹ, ki ikẹ ati ọla maa ba a, lẹyin naa o jade, lẹyin naa «أمر بلالاً فأذن», lẹyin naa «صلى، ثم خطب» awọn eniyan, ki ikẹ ati ọla maa ba a, o si dupẹ fun Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a gẹgẹ bi iṣe rẹ, lẹyin naa o ka ọrọ Ọlọhun ti ọla Rẹ ga: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً» (\"Ẹ̀yin ènìyàn, ẹ bẹ̀rù Olúwa yín, Ẹni tí Ó ṣẹ̀dá yín láti ara ẹ̀mí ẹyọ kan (ìyẹn, Ànábì Ādam). Ó sì ṣẹ̀dá aya rẹ̀ (Hawā’) láti ara rẹ̀. Ó fọ́n ọ̀pọ̀lọ́pọ̀ ọkùnrin àti obìnrin jáde láti ara àwọn méjèèjì. Kí ẹ sì bẹ̀rù Allāhu, Ẹni tí ẹ̀ ń fi bẹ ara yín. (Ẹ ṣọ́) okùn-ìbí. Dájúdájú Allāhu ń jẹ́ Olùṣọ́ lórí yín.\" [4:1]), ati ọrọ Rẹ ti ọla Rẹ ga: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ» (\"Ẹ̀yin tí ẹ gbàgbọ́ ní òdodo, ẹ bẹ̀rù Allāhu. Kí ẹ̀mí kan sì wòye sí ohun tí ó tì ṣíwájú fún ọ̀la (àlùkìyáámọ̀). Ẹ bẹ̀rù Allāhu. Dájúdájú Allāhu ni Alámọ̀tán nípa ohun tí ẹ̀ ń ṣe níṣẹ́.\" [59:18]).",
+    "Lẹyin naa o gba wọn niyanju lati ṣe saara, o ni: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة»); awọn Saabe, ki Ọlọhun yọnu si wọn, ni wọn ni itara julọ ninu awọn eniyan si oore, ti wọn yara julọ si i, ti wọn si le julọ ninu idije, wọn lọ si ile wọn, wọn si mu awọn saara wa, titi ọkunrin kan fi de pẹlu apo kan ni ọwọ rẹ ti ọwọ rẹ fẹẹ ma le gbe e, «بل قد عجزت», ti fadaka, lẹyin naa o gbe e siwaju Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Lẹyin naa Jariir ri «كومين من الطعام والثياب» ati awọn nkan miran ti a ko jọ ni mọsalasi, oju Anabi ki ikẹ ati ọla Ọlọhun maa ba a, lẹyin ti o ti yipada, si di «يتهلل كأنه مذهبة»;",
+    "iyẹn ni pe lati inu lile itanna rẹ, didan rẹ ati idunnu rẹ, ki ikẹ ati ọla maa ba a, nitori idije yii ti o ṣẹlẹ ninu eyi ti a ti bo aini awọn alaini wọnyi; lẹyin naa o sọ pe, ki ikẹ ati ọla Ọlọhun maa ba a: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»).",
+    "Ohun ti a gba lero pẹlu Sunnah ninu ọrọ rẹ ki ikẹ ati ọla Ọlọhun maa ba a: («من سن في الإسلام سنة حسنة») ni bibẹrẹ iṣe kan ti Sunnah, kii ṣe ẹni ti o da adadaalẹ silẹ;",
+    "nitori pe ẹni ti o ba da ohun ti ko si ninu Isilaamu silẹ ninu rẹ, a o da a pada, ko si dara; ṣugbọn ohun ti a gba lero pẹlu ẹni ti o bẹrẹ rẹ ni pe: o di ẹni akọkọ ti o ṣe e, gẹgẹ bi ọkunrin yii ti o mu apo naa wa, ki Ọlọhun yọnu si i."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5,
+    7
+   ],
+   "text": "Hadiisi Jariir ọmọ Abdullah Al-Bajali, ki Ọlọhun yọnu si i, jẹ hadiisi nla kan ti itara Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati aanu rẹ si ijọ rẹ, ikẹ ati ọla Ọlọhun maa ba a, fi han ninu rẹ; nigba ti wọn wa pẹlu Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ni ibẹrẹ ọjọ, awọn eniyan kan de «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف», ki Ọlọhun yọnu si wọn, itumọ rẹ ni pe ọkunrin kan ko ni nkankan lara ayafi aṣọ rẹ ti o ti lu iho si ti o wọ lati fi bo ihoho rẹ, ti o si so o mọ ọrun rẹ, ida si wa pẹlu wọn; ni imurasilẹ fun jihaad ti a o pa wọn laṣẹ rẹ, ki Ọlọhun yọnu si wọn.\n\nOju Anabi ki ikẹ ati ọla Ọlọhun maa ba a si yipada, o si pa awọ da; nitori aini ti o ri lara wọn, nigba ti wọn jẹ ara Mudar, ninu awọn ẹya Larubawa ti o ni iyi julọ, ti aini si ti mu wọn de ipo yii; lẹyin naa o wọ ile rẹ, ki ikẹ ati ọla maa ba a, lẹyin naa o jade, lẹyin naa «أمر بلالاً فأذن», lẹyin naa «صلى، ثم خطب» awọn eniyan, ki ikẹ ati ọla maa ba a, o si dupẹ fun Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a gẹgẹ bi iṣe rẹ, lẹyin naa o ka ọrọ Ọlọhun ti ọla Rẹ ga: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً» (\"Ẹ̀yin ènìyàn, ẹ bẹ̀rù Olúwa yín, Ẹni tí Ó ṣẹ̀dá yín láti ara ẹ̀mí ẹyọ kan (ìyẹn, Ànábì Ādam). Ó sì ṣẹ̀dá aya rẹ̀ (Hawā’) láti ara rẹ̀. Ó fọ́n ọ̀pọ̀lọ́pọ̀ ọkùnrin àti obìnrin jáde láti ara àwọn méjèèjì. Kí ẹ sì bẹ̀rù Allāhu, Ẹni tí ẹ̀ ń fi bẹ ara yín. (Ẹ ṣọ́) okùn-ìbí. Dájúdájú Allāhu ń jẹ́ Olùṣọ́ lórí yín.\" [4:1]), ati ọrọ Rẹ ti ọla Rẹ ga: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ» (\"Ẹ̀yin tí ẹ gbàgbọ́ ní òdodo, ẹ bẹ̀rù Allāhu. Kí ẹ̀mí kan sì wòye sí ohun tí ó tì ṣíwájú fún ọ̀la (àlùkìyáámọ̀). Ẹ bẹ̀rù Allāhu. Dájúdájú Allāhu ni Alámọ̀tán nípa ohun tí ẹ̀ ń ṣe níṣẹ́.\" [59:18]).\n\nLẹyin naa o gba wọn niyanju lati ṣe saara, o ni: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة»); awọn Saabe, ki Ọlọhun yọnu si wọn, ni wọn ni itara julọ ninu awọn eniyan si oore, ti wọn yara julọ si i, ti wọn si le julọ ninu idije, wọn lọ si ile wọn, wọn si mu awọn saara wa, titi ọkunrin kan fi de pẹlu apo kan ni ọwọ rẹ ti ọwọ rẹ fẹẹ ma le gbe e, «بل قد عجزت», ti fadaka, lẹyin naa o gbe e siwaju Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a.\n\nLẹyin naa Jariir ri «كومين من الطعام والثياب» ati awọn nkan miran ti a ko jọ ni mọsalasi, oju Anabi ki ikẹ ati ọla Ọlọhun maa ba a, lẹyin ti o ti yipada, si di «يتهلل كأنه مذهبة»; iyẹn ni pe lati inu lile itanna rẹ, didan rẹ ati idunnu rẹ, ki ikẹ ati ọla maa ba a, nitori idije yii ti o ṣẹlẹ ninu eyi ti a ti bo aini awọn alaini wọnyi; lẹyin naa o sọ pe, ki ikẹ ati ọla Ọlọhun maa ba a: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»).\n\nOhun ti a gba lero pẹlu Sunnah ninu ọrọ rẹ ki ikẹ ati ọla Ọlọhun maa ba a: («من سن في الإسلام سنة حسنة») ni bibẹrẹ iṣe kan ti Sunnah, kii ṣe ẹni ti o da adadaalẹ silẹ; nitori pe ẹni ti o ba da ohun ti ko si ninu Isilaamu silẹ ninu rẹ, a o da a pada, ko si dara; ṣugbọn ohun ti a gba lero pẹlu ẹni ti o bẹrẹ rẹ ni pe: o di ẹni akọkọ ti o ṣe e, gẹgẹ bi ọkunrin yii ti o mu apo naa wa, ki Ọlọhun yọnu si i.",
+   "backSentences": [
+    "The hadith of Jarir ibn Abdullah al-Bajali, may Allah be pleased with him, is a great hadith from which the eagerness of the Prophet, peace and blessings of Allah be upon him, and his compassion for his ummah - the blessings and peace of Allah be upon him - become clear; while they were with the Messenger of Allah, peace and blessings of Allah be upon him, at the beginning of the day, some people came «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف», may Allah be pleased with them, meaning a man had nothing but his garment which he had pierced and put on to cover his nakedness, and had tied it at his neck, and the swords were with them;",
+    "in readiness for the jihad they would be commanded to, may Allah be pleased with them.",
+    "So the face of the Prophet, peace and blessings of Allah be upon him, changed and coloured;",
+    "because of the need he saw in them, while they were of Mudar, of the noblest tribes of the Arabs, and need had brought them to this state; then he entered his house, peace and blessings of Allah be upon him, then came out, then «أمر بلالاً فأذن», then «صلى، ثم خطب» the people, peace and blessings of Allah be upon him, and praised Allah, peace and blessings of Allah be upon him, as was his custom, then recited the saying of Allah the Exalted: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً» (\"O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women; and fear Allah, through whom you ask one another, and the wombs.[1] Indeed Allah is ever, over you, an Observer.\" [4:1]), and His saying, the Exalted: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ» (\"O you who have believed, fear Allah, and let a soul look to what it has put forth for tomorrow, and fear Allah; indeed Allah is Acquainted with what you do.[1]\" [59:18]).",
+    "Then he urged charity, saying: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة»); and the Companions, may Allah be pleased with them, were the most eager of people for good, the quickest to it and the most intense in competing, so they went out to their houses and came with charities, until a man came with a bundle in his hand that his hand almost could not carry, «بل قد عجزت», of silver, then put it before the Messenger, peace and blessings of Allah be upon him.",
+    "Then Jarir saw «كومين من الطعام والثياب» and other things gathered in the mosque, and the face of the Prophet, peace and blessings of Allah be upon him, after it had changed, became «يتهلل كأنه مذهبة»;",
+    "meaning from the intensity of its brightness, its shining and his joy, peace and blessings of Allah be upon him, at what happened of this competition in which the need of these poor was met; then he said, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»).",
+    "What is meant by the Sunnah in his saying, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة») is beginning to act on a Sunnah, not one who innovated;",
+    "because whoever innovates in Islam what is not of it, it is rejected and not good; but what is meant by the one who began it is: he became the first to act on it, like this man who came with the bundle, may Allah be pleased with him."
+   ],
+   "backTranslation": "The hadith of Jarir ibn Abdullah al-Bajali, may Allah be pleased with him, is a great hadith from which the eagerness of the Prophet, peace and blessings of Allah be upon him, and his compassion for his ummah - the blessings and peace of Allah be upon him - become clear; while they were with the Messenger of Allah, peace and blessings of Allah be upon him, at the beginning of the day, some people came «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف», may Allah be pleased with them, meaning a man had nothing but his garment which he had pierced and put on to cover his nakedness, and had tied it at his neck, and the swords were with them; in readiness for the jihad they would be commanded to, may Allah be pleased with them. So the face of the Prophet, peace and blessings of Allah be upon him, changed and coloured; because of the need he saw in them, while they were of Mudar, of the noblest tribes of the Arabs, and need had brought them to this state; then he entered his house, peace and blessings of Allah be upon him, then came out, then «أمر بلالاً فأذن», then «صلى، ثم خطب» the people, peace and blessings of Allah be upon him, and praised Allah, peace and blessings of Allah be upon him, as was his custom, then recited the saying of Allah the Exalted: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً» (\"O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women; and fear Allah, through whom you ask one another, and the wombs.[1] Indeed Allah is ever, over you, an Observer.\" [4:1]), and His saying, the Exalted: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ» (\"O you who have believed, fear Allah, and let a soul look to what it has put forth for tomorrow, and fear Allah; indeed Allah is Acquainted with what you do.[1]\" [59:18]). Then he urged charity, saying: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة»); and the Companions, may Allah be pleased with them, were the most eager of people for good, the quickest to it and the most intense in competing, so they went out to their houses and came with charities, until a man came with a bundle in his hand that his hand almost could not carry, «بل قد عجزت», of silver, then put it before the Messenger, peace and blessings of Allah be upon him. Then Jarir saw «كومين من الطعام والثياب» and other things gathered in the mosque, and the face of the Prophet, peace and blessings of Allah be upon him, after it had changed, became «يتهلل كأنه مذهبة»; meaning from the intensity of its brightness, its shining and his joy, peace and blessings of Allah be upon him, at what happened of this competition in which the need of these poor was met; then he said, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»). What is meant by the Sunnah in his saying, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة») is beginning to act on a Sunnah, not one who innovated; because whoever innovates in Islam what is not of it, it is rejected and not good; but what is meant by the one who began it is: he became the first to act on it, like this man who came with the bundle, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.masjid",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.sahabah",
+    "s.saw",
+    "s.sunnah",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف",
+    "أمر بلالاً فأذن",
+    "صلى، ثم خطب",
+    "يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً",
+    "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ",
+    "تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة",
+    "بل قد عجزت",
+    "كومين من الطعام والثياب",
+    "يتهلل كأنه مذهبة",
+    "من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء",
+    "من سن في الإسلام سنة حسنة"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً",
+     "sura": 4,
+     "aya": 1,
+     "whole": true,
+     "kept": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "Ẹ̀yin ènìyàn, ẹ bẹ̀rù Olúwa yín, Ẹni tí Ó ṣẹ̀dá yín láti ara ẹ̀mí ẹyọ kan (ìyẹn, Ànábì Ādam). Ó sì ṣẹ̀dá aya rẹ̀ (Hawā’) láti ara rẹ̀. Ó fọ́n ọ̀pọ̀lọ́pọ̀ ọkùnrin àti obìnrin jáde láti ara àwọn méjèèjì. Kí ẹ sì bẹ̀rù Allāhu, Ẹni tí ẹ̀ ń fi bẹ ara yín. (Ẹ ṣọ́) okùn-ìbí. Dájúdájú Allāhu ń jẹ́ Olùṣọ́ lórí yín."
+    },
+    {
+     "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ",
+     "sura": 59,
+     "aya": 18,
+     "whole": true,
+     "kept": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "Ẹ̀yin tí ẹ gbàgbọ́ ní òdodo, ẹ bẹ̀rù Allāhu. Kí ẹ̀mí kan sì wòye sí ohun tí ó tì ṣíwájú fún ọ̀la (àlùkìyáámọ̀). Ẹ bẹ̀rù Allāhu. Dájúdájú Allāhu ni Alámọ̀tán nípa ohun tí ẹ̀ ń ṣe níṣẹ́."
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف",
+     "why": "speech"
+    },
+    {
+     "ar": "أمر بلالاً فأذن",
+     "why": "speech"
+    },
+    {
+     "ar": "صلى، ثم خطب",
+     "why": "speech"
+    },
+    {
+     "ar": "تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة",
+     "why": "speech"
+    },
+    {
+     "ar": "بل قد عجزت",
+     "why": "speech"
+    },
+    {
+     "ar": "كومين من الطعام والثياب",
+     "why": "speech"
+    },
+    {
+     "ar": "يتهلل كأنه مذهبة",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3506:benefits",
+   "hadith": "3506",
+   "field": "benefits",
+   "ar": [
+    "إشفاق النبي -صلى الله عليه وسلم-، وتألمه على الفقراء والمحتاجين.",
+    "من واجب أهل الدثور واليسار أن يتفقدوا أصحاب الحاجة، ويبادروا إلى دفع الضرر عنهم.",
+    "الحث على الصدقة والإنفاق ولو كان بشيء يسير؛ فإنَّ الكثير يكون من القليل.",
+    "حسن توجيه النبي -صلى الله عليه وسلم- وحكمته في توثيق عرى الأخوة والمحبة بين المسلمين، ولفت النظر إلى ضرورة التعاون.",
+    "أثر الإيمان بالله -تعالى- واليوم الآخر في سلوك المسلم والمبادرة إلى فعل الخير.",
+    "سُرعة استجابة المسلمين لهدي الرسول -صلى الله عليه وسلم-، وتسابقهم إلى فعل الخيرات.",
+    "سرور النبي -صلى الله عليه وسلم- لسرور الفقراء، وسعيه لجلب النفع لهم ومساعدتهم.",
+    "الترغيب في فعل السنن التي تركت وهجرت.",
+    "الحض على أن يكون المسلم قدوة صالحة في الخير والبر والإحسان، والتحذير من أن يكون قدوة سيئة في الباطل والمنكر.",
+    "من سعى إلى خير كان له مثل أجر فاعله، ومن سعى في شر كان عليه مثل إثم مرتكبه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3506",
+   "sentences": [
+    "Aanu Anabi ki ikẹ ati ọla Ọlọhun maa ba a, ati irora rẹ lori awọn talaka ati awọn alaini.",
+    "Ninu ojuṣe awọn ọlọrọ ati awọn ti ọrọ rọrun fun ni ki wọn maa wo awọn ti o ni bukaata, ki wọn si yara lati mu inira kuro lọdọ wọn.",
+    "Igbaniniyanju lori saara ati nina owo bi o tilẹ jẹ pẹlu nkan diẹ;",
+    "nitori pe ohun ti o pọ maa n wa lati inu ohun ti o kere.",
+    "Itọsọna rere Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati ọgbọn rẹ ninu fifi idi okun ẹgbẹ ati ifẹ mulẹ laarin awọn Musulumi, ati pipe akiyesi si dandan ifọwọsowọpọ.",
+    "Ipa ìgbàgbọ́ ninu Ọlọhun ti ọla Rẹ ga ati Ọjọ ikẹyin lori iwa Musulumi ati yiyara lati ṣe rere.",
+    "Yiyara awọn Musulumi lati dahun si itọsọna Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, ati idije wọn lati ṣe awọn iṣẹ rere.",
+    "Idunnu Anabi ki ikẹ ati ọla Ọlọhun maa ba a nitori idunnu awọn talaka, ati igbiyanju rẹ lati mu anfaani wa fun wọn ati lati ran wọn lọwọ.",
+    "Igbaniniyanju lati ṣe awọn Sunnah ti a ti fi silẹ ti a si ti kọ silẹ.",
+    "Igbaniniyanju pe ki Musulumi jẹ awokọṣe rere ninu oore, daadaa ati ṣiṣe rere, ati ikilọ kuro nibi jijẹ awokọṣe buruku ninu irọ ati aburu.",
+    "Ẹni ti o ba gbiyanju si oore yoo ni iru ẹsan ẹni ti o ṣe e, ẹni ti o ba si gbiyanju ninu aburu yoo ru iru ẹṣẹ ẹni ti o da a."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": [
+    "Aanu Anabi ki ikẹ ati ọla Ọlọhun maa ba a, ati irora rẹ lori awọn talaka ati awọn alaini.",
+    "Ninu ojuṣe awọn ọlọrọ ati awọn ti ọrọ rọrun fun ni ki wọn maa wo awọn ti o ni bukaata, ki wọn si yara lati mu inira kuro lọdọ wọn.",
+    "Igbaniniyanju lori saara ati nina owo bi o tilẹ jẹ pẹlu nkan diẹ; nitori pe ohun ti o pọ maa n wa lati inu ohun ti o kere.",
+    "Itọsọna rere Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati ọgbọn rẹ ninu fifi idi okun ẹgbẹ ati ifẹ mulẹ laarin awọn Musulumi, ati pipe akiyesi si dandan ifọwọsowọpọ.",
+    "Ipa ìgbàgbọ́ ninu Ọlọhun ti ọla Rẹ ga ati Ọjọ ikẹyin lori iwa Musulumi ati yiyara lati ṣe rere.",
+    "Yiyara awọn Musulumi lati dahun si itọsọna Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, ati idije wọn lati ṣe awọn iṣẹ rere.",
+    "Idunnu Anabi ki ikẹ ati ọla Ọlọhun maa ba a nitori idunnu awọn talaka, ati igbiyanju rẹ lati mu anfaani wa fun wọn ati lati ran wọn lọwọ.",
+    "Igbaniniyanju lati ṣe awọn Sunnah ti a ti fi silẹ ti a si ti kọ silẹ.",
+    "Igbaniniyanju pe ki Musulumi jẹ awokọṣe rere ninu oore, daadaa ati ṣiṣe rere, ati ikilọ kuro nibi jijẹ awokọṣe buruku ninu irọ ati aburu.",
+    "Ẹni ti o ba gbiyanju si oore yoo ni iru ẹsan ẹni ti o ṣe e, ẹni ti o ba si gbiyanju ninu aburu yoo ru iru ẹṣẹ ẹni ti o da a."
+   ],
+   "backSentences": [
+    "The compassion of the Prophet, peace and blessings of Allah be upon him, and his pain for the poor and the needy.",
+    "Among the duties of the people of wealth and ease is to look after those in need and hasten to remove harm from them.",
+    "Urging charity and spending even with a little thing;",
+    "for much comes from little.",
+    "The good guidance of the Prophet, peace and blessings of Allah be upon him, and his wisdom in strengthening the bonds of brotherhood and love among the Muslims, and drawing attention to the necessity of cooperation.",
+    "The effect of faith in Allah the Exalted and the Last Day on the conduct of the Muslim and hastening to do good.",
+    "The quick response of the Muslims to the guidance of the Messenger, peace and blessings of Allah be upon him, and their competing to do good deeds.",
+    "The joy of the Prophet, peace and blessings of Allah be upon him, at the joy of the poor, and his striving to bring them benefit and help them.",
+    "Encouragement to do the Sunnahs that have been left and abandoned.",
+    "Urging that the Muslim be a good example in good, righteousness and kindness, and warning against being a bad example in falsehood and evil.",
+    "Whoever strives toward good has the like of the reward of its doer, and whoever strives in evil bears the like of the sin of its perpetrator."
+   ],
+   "backTranslation": "The compassion of the Prophet, peace and blessings of Allah be upon him, and his pain for the poor and the needy. Among the duties of the people of wealth and ease is to look after those in need and hasten to remove harm from them. Urging charity and spending even with a little thing; for much comes from little. The good guidance of the Prophet, peace and blessings of Allah be upon him, and his wisdom in strengthening the bonds of brotherhood and love among the Muslims, and drawing attention to the necessity of cooperation. The effect of faith in Allah the Exalted and the Last Day on the conduct of the Muslim and hastening to do good. The quick response of the Muslims to the guidance of the Messenger, peace and blessings of Allah be upon him, and their competing to do good deeds. The joy of the Prophet, peace and blessings of Allah be upon him, at the joy of the poor, and his striving to bring them benefit and help them. Encouragement to do the Sunnahs that have been left and abandoned. Urging that the Muslim be a good example in good, righteousness and kindness, and warning against being a bad example in falsehood and evil. Whoever strives toward good has the like of the reward of its doer, and whoever strives in evil bears the like of the sin of its perpetrator.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.muslim",
+    "s.nabi",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3507:sharh",
+   "hadith": "3507",
+   "field": "sharh",
+   "ar": "ذكر حذيفة رضي الله عنه أنهم إذا حضروا مع النبي صلى الله عليه وسلم طعامًا لم يضعوا أيديهم فيه حتى يبدأ رسول الله صلى الله عليه وسلم فيضع يده، وإنا حضرنا معه مرة طعامًا، فجاءت جارية من شدة سرعتها كأنها تدفع، فذهبت لتضع يدها في الطعام، فأخذ رسول الله صلى الله عليه وسلم بيدها، ثم جاء أعرابي كأنما يدفع فأخذ بيده قبل أن يمس الطعام، فقال رسول الله صلى الله عليه وسلم: \n\nإن الشيطان يتمكن من أكل الطعام إذا شرع فيه إنسان بغير ذكر الله تعالى، وإنه جاء بهذه الجارية ليستحل بها الأكل فأخذت بيدها، فجاء بهذا الأعرابي ليستحل به فأخذت بيده، والذي نفسي بيده، إن يد الشيطان في يدي مع يدها، ثم ذكر اسم الله تعالى وأكل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3507",
+   "sentences": [
+    "Hudhayfah, ki Ọlọhun yọnu si i, sọ pe nigba ti wọn ba wa nibi ounjẹ pẹlu Anabi ki ikẹ ati ọla Ọlọhun maa ba a, wọn ko ni i fi ọwọ wọn sinu rẹ «حتى يبدأ رسول الله صلى الله عليه وسلم فيضع يده، وإنا حضرنا معه مرة طعامًا، فجاءت جارية» nitori bi o ṣe yara to «كأنها تدفع، فذهبت لتضع يدها في الطعام، فأخذ رسول الله صلى الله عليه وسلم بيدها، ثم جاء أعرابي كأنما يدفع فأخذ بيده» ṣaaju ki o to fọwọ kan ounjẹ naa; lẹyin naa Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a sọ pe:",
+    "Eṣu maa n ri aye jẹ ounjẹ nigba ti eniyan ba bẹrẹ si i laisi iranti Ọlọhun ti ọla Rẹ ga, «وإنه جاء بهذه الجارية ليستحل بها» jijẹ naa, «فأخذت بيدها، فجاء بهذا الأعرابي ليستحل به فأخذت بيده، والذي نفسي بيده، إن» ọwọ Eṣu wa ni ọwọ mi pẹlu ọwọ rẹ; lẹyin naa o darukọ orukọ Ọlọhun ti ọla Rẹ ga, o si jẹun."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Hudhayfah, ki Ọlọhun yọnu si i, sọ pe nigba ti wọn ba wa nibi ounjẹ pẹlu Anabi ki ikẹ ati ọla Ọlọhun maa ba a, wọn ko ni i fi ọwọ wọn sinu rẹ «حتى يبدأ رسول الله صلى الله عليه وسلم فيضع يده، وإنا حضرنا معه مرة طعامًا، فجاءت جارية» nitori bi o ṣe yara to «كأنها تدفع، فذهبت لتضع يدها في الطعام، فأخذ رسول الله صلى الله عليه وسلم بيدها، ثم جاء أعرابي كأنما يدفع فأخذ بيده» ṣaaju ki o to fọwọ kan ounjẹ naa; lẹyin naa Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a sọ pe:\n\nEṣu maa n ri aye jẹ ounjẹ nigba ti eniyan ba bẹrẹ si i laisi iranti Ọlọhun ti ọla Rẹ ga, «وإنه جاء بهذه الجارية ليستحل بها» jijẹ naa, «فأخذت بيدها، فجاء بهذا الأعرابي ليستحل به فأخذت بيده، والذي نفسي بيده، إن» ọwọ Eṣu wa ni ọwọ mi pẹlu ọwọ rẹ; lẹyin naa o darukọ orukọ Ọlọhun ti ọla Rẹ ga, o si jẹun.",
+   "backSentences": [
+    "Hudhayfah, may Allah be pleased with him, mentioned that when they attended food with the Prophet, peace and blessings of Allah be upon him, they would not put their hands in it «حتى يبدأ رسول الله صلى الله عليه وسلم فيضع يده، وإنا حضرنا معه مرة طعامًا، فجاءت جارية» from the intensity of her speed «كأنها تدفع، فذهبت لتضع يدها في الطعام، فأخذ رسول الله صلى الله عليه وسلم بيدها، ثم جاء أعرابي كأنما يدفع فأخذ بيده» before he touched the food; then the Messenger of Allah, peace and blessings of Allah be upon him, said:",
+    "The devil is able to eat food when a person begins it without mentioning Allah the Exalted, «وإنه جاء بهذه الجارية ليستحل بها» the eating, «فأخذت بيدها، فجاء بهذا الأعرابي ليستحل به فأخذت بيده، والذي نفسي بيده، إن» the hand of the devil is in my hand with her hand; then he mentioned the name of Allah the Exalted and ate."
+   ],
+   "backTranslation": "Hudhayfah, may Allah be pleased with him, mentioned that when they attended food with the Prophet, peace and blessings of Allah be upon him, they would not put their hands in it «حتى يبدأ رسول الله صلى الله عليه وسلم فيضع يده، وإنا حضرنا معه مرة طعامًا، فجاءت جارية» from the intensity of her speed «كأنها تدفع، فذهبت لتضع يدها في الطعام، فأخذ رسول الله صلى الله عليه وسلم بيدها، ثم جاء أعرابي كأنما يدفع فأخذ بيده» before he touched the food; then the Messenger of Allah, peace and blessings of Allah be upon him, said: The devil is able to eat food when a person begins it without mentioning Allah the Exalted, «وإنه جاء بهذه الجارية ليستحل بها» the eating, «فأخذت بيدها، فجاء بهذا الأعرابي ليستحل به فأخذت بيده، والذي نفسي بيده، إن» the hand of the devil is in my hand with her hand; then he mentioned the name of Allah the Exalted and ate.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.shaytan",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حتى يبدأ رسول الله صلى الله عليه وسلم فيضع يده، وإنا حضرنا معه مرة طعامًا، فجاءت جارية",
+    "كأنها تدفع، فذهبت لتضع يدها في الطعام، فأخذ رسول الله صلى الله عليه وسلم بيدها، ثم جاء أعرابي كأنما يدفع فأخذ بيده",
+    "وإنه جاء بهذه الجارية ليستحل بها",
+    "فأخذت بيدها، فجاء بهذا الأعرابي ليستحل به فأخذت بيده، والذي نفسي بيده، إن"
+   ],
+   "notOwn": [
+    {
+     "ar": "الله تعالى، وإنه جاء بهذه الجارية ليستحل بها",
+     "why": "«الله تعالى» ends the explainer's «بغير ذكر الله تعالى» (beginning food without mentioning Allah), not the hadith's «اسم الله»; the hadith's own words after it, «وإنه جاء بهذه الجارية ليستحل بها», are kept in Arabic"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -12460,6 +12927,10 @@
   {
    "id": "3480:sharh",
    "reason": "Kept_share 0.65 once the hadith's own words are kept (decision 114): sentence 4 is the hadith's own text whole («فمَن جاهدَهم بيده … حَبَّةُ خَرْدَلٍ»), sentence 3 «يقولون ما لا يفعلون، ويفعلون ما لا يؤمرون», and the hadith's words «ما مِن نبيٍّ بعثَه الله في أمة», «إلا كان له مِن أمته» and «يأخذون بِسنّته، ويقتدون بأمره»: more than half of the Arabic words stay in Arabic («الشرح يعيد الحديث بلفظه»), decision 79: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3507:benefits",
+   "reason": "Benefit 15 quotes, in quotation marks after «لقوله صلى الله عليه وسلم», «إذا أكل أحدكم فليذكر اسم الله، فإن نسي أن يذكر الله في أوله فليقل: بسم الله أوله وآخره», which stands word for word in no HadeethEnc Arabic text in our data (the checker finds only near 65997, another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
