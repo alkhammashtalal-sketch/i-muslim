@@ -5592,6 +5592,477 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:2:242",
+   "ar": "مثل ذلك البيان الواضح في أحكام الأولاد والنساء، يبيِّن الله لكم آياته وأحكامه في كل ما تحتاجونه في معاشكم ومعادكم؛ لكي تعقلوها وتعملوا بها.",
+   "sentences": [
+    "Sida caddayntaas cad ee xukunnada carruurta iyo haweenka, ayuu Alle idiinku caddeeyaa aayadihiisa iyo xukunnadiisa wax kasta oo aad u baahan tihiin noloshiinna adduun iyo noloshiinna Aakhiro;",
+    "si aad u fahantaan oo aad ugu camal fashaan."
+   ],
+   "text": "Sida caddayntaas cad ee xukunnada carruurta iyo haweenka, ayuu Alle idiinku caddeeyaa aayadihiisa iyo xukunnadiisa wax kasta oo aad u baahan tihiin noloshiinna adduun iyo noloshiinna Aakhiro; si aad u fahantaan oo aad ugu camal fashaan.",
+   "backSentences": [
+    "Like that clear explanation of the rulings on children and women, Allah makes clear to you His verses and His rulings in everything you need for your life here and your life in the Hereafter;",
+    "so that you understand them and act by them."
+   ],
+   "backTranslation": "Like that clear explanation of the rulings on children and women, Allah makes clear to you His verses and His rulings in everything you need for your life here and your life in the Hereafter; so that you understand them and act by them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:243",
+   "ar": "ألم تعلم -أيها الرسول- قصة الذين فرُّوا من أرضهم ومنازلهم، وهم ألوف كثيرة؛ خشية الموت من الطاعون أو القتال، فقال لهم الله: موتوا، فماتوا دفعة واحدة عقوبة على فرارهم من قدر الله، ثم أحياهم الله تعالى بعد مدة؛ ليستوفوا آجالهم، وليتعظوا ويتوبوا؟ إن الله لذو فضل عظيم على الناس بنعمه الكثيرة، ولكن أكثر الناس لا يشكرون فضل الله عليهم.",
+   "sentences": [
+    "Miyaanad ogayn – Rasuulow – qisadii kuwii ka cararay dalkoodii iyo guryahoodii, iyagoo kumanyaal badan ah;",
+    "iyagoo ka baqaya geerida daacuunka ama dagaalka, markaasuu Alle ku yidhi: Dhinta, oo hal mar ayay wada dhinteen iyagoo loo ciqaabay cararkoodii ay ka cararayeen qaddarka Alle, kaddibna Alle – Kan sarreeya – wuu soo nooleeyey muddo kaddib;",
+    "si ay u dhammaystaan cimrigooda, oo ay waano u qaataan oo u toobad keenaan?",
+    "“Alle waa u Roon yahay dadka, dadkuse badankiisu ma mahad naqaan” [al-Baqarah 2:243, tarjumaadda macnaha ee Yacob] – Alle wuxuu dadka ugu deeqay fadli weyn oo ah nicmooyinkiisa badan, dadka badankooduse kuma mahad naqaan fadliga Alle ee korkooda –."
+   ],
+   "text": "Miyaanad ogayn – Rasuulow – qisadii kuwii ka cararay dalkoodii iyo guryahoodii, iyagoo kumanyaal badan ah; iyagoo ka baqaya geerida daacuunka ama dagaalka, markaasuu Alle ku yidhi: Dhinta, oo hal mar ayay wada dhinteen iyagoo loo ciqaabay cararkoodii ay ka cararayeen qaddarka Alle, kaddibna Alle – Kan sarreeya – wuu soo nooleeyey muddo kaddib; si ay u dhammaystaan cimrigooda, oo ay waano u qaataan oo u toobad keenaan? “Alle waa u Roon yahay dadka, dadkuse badankiisu ma mahad naqaan” [al-Baqarah 2:243, tarjumaadda macnaha ee Yacob] – Alle wuxuu dadka ugu deeqay fadli weyn oo ah nicmooyinkiisa badan, dadka badankooduse kuma mahad naqaan fadliga Alle ee korkooda –.",
+   "backSentences": [
+    "Do you not know – O Messenger – the story of those who fled from their land and their homes, being many thousands;",
+    "fearing death from plague or fighting, so Allah said to them: Die, and they died all at once as a punishment for fleeing from the decree of Allah; then Allah – the Exalted – brought them back to life after a time;",
+    "so that they might complete their lifespans and take admonition and repent?",
+    "\"Allah is gracious to people, but most people do not give thanks\" [2:243, translation of the meanings by Yacob] – Allah has bestowed great bounty on people through His many favours, but most of them do not give thanks for Allah's bounty upon them –."
+   ],
+   "backTranslation": "Do you not know – O Messenger – the story of those who fled from their land and their homes, being many thousands; fearing death from plague or fighting, so Allah said to them: Die, and they died all at once as a punishment for fleeing from the decree of Allah; then Allah – the Exalted – brought them back to life after a time; so that they might complete their lifespans and take admonition and repent? \"Allah is gracious to people, but most people do not give thanks\" [2:243, translation of the meanings by Yacob] – Allah has bestowed great bounty on people through His many favours, but most of them do not give thanks for Allah's bounty upon them –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:243",
+     "sura": 2,
+     "aya": 243,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle waa u Roon yahay dadka, dadkuse badankiisu ma mahad naqaan",
+     "ar": "إِنَّ اللَّهَ لَذُو فَضْلٍ عَلَى النَّاسِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَشْكُرُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:244",
+   "ar": "وقاتلوا -أيها المسلمون- الكفار لنصرة دين الله، واعلموا أن الله سميع لأقوالكم، عليم بنيَّاتكم وأعمالكم.",
+   "sentences": [
+    "La dagaallama – Muslimiintow – gaalada si aad diinta Alle u gargaartaan, “oo ogaada inuu Alle yahay wax kasta Maqle, wax kasta Ogsoon” [al-Baqarah 2:244, tarjumaadda macnaha ee Yacob] – Maqle hadalladiinna, Ogsoon niyadihiinna iyo camalladiinna –."
+   ],
+   "text": "La dagaallama – Muslimiintow – gaalada si aad diinta Alle u gargaartaan, “oo ogaada inuu Alle yahay wax kasta Maqle, wax kasta Ogsoon” [al-Baqarah 2:244, tarjumaadda macnaha ee Yacob] – Maqle hadalladiinna, Ogsoon niyadihiinna iyo camalladiinna –.",
+   "backSentences": [
+    "Fight – O Muslims – the disbelievers to support the religion of Allah, \"and know that Allah is All-Hearing, All-Knowing\" [2:244, translation of the meanings by Yacob] – Hearing your words, Knowing your intentions and deeds –."
+   ],
+   "backTranslation": "Fight – O Muslims – the disbelievers to support the religion of Allah, \"and know that Allah is All-Hearing, All-Knowing\" [2:244, translation of the meanings by Yacob] – Hearing your words, Knowing your intentions and deeds –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:244",
+     "sura": 2,
+     "aya": 244,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "oo ogaada inuu Alle yahay wax kasta Maqle, wax kasta Ogsoon",
+     "ar": "وَاعْلَمُوا أَنَّ اللَّهَ سَمِيعٌ عَلِيمٌ",
+     "edge": "الله",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:245",
+   "ar": "من ذا الذي ينفق في سبيل الله إنفاقًا حسنًا احتسابًا للأجر، فيضاعفه له أضعافا كثيرة لا تحصى من الثواب وحسن الجزاء؟ والله يقبض ويبسط، فأنفقوا ولا تبالوا؛ فإنه هو الرزاق، يُضيِّق على مَن يشاء من عباده في الرزق، ويوسعه على آخرين، له الحكمة البالغة في ذلك، وإليه وحده ترجعون بعد الموت، فيجازيكم على أعمالكم.",
+   "sentences": [
+    "Waa kuma kan Jidka Alle wax ku bixiya bixin wanaagsan isagoo ajarka ka filanaya, oo uu Alle u laablaabo laab badan oo aan la tirin karin oo ah abaal iyo abaalmarin wanaagsan?",
+    "Alle wuu cidhiidhyiyaa wuuna ballaadhiyaa, ee wax bixiya hana walwalina;",
+    "maxaa yeelay Isaga ayaa ah Arzaaqa: wuxuu risqiga ku cidhiidhyiyaa cidduu doono oo addoomadiisa ka mid ah, wuuna u ballaadhiyaa kuwo kale, wuxuuna arrintaas ku leeyahay xikmad dhammaystiran; Isaga keliya ayaa dhimashada kaddib laydiin celin doonaa, wuuna idinka abaal marin doonaa camalladiinna."
+   ],
+   "text": "Waa kuma kan Jidka Alle wax ku bixiya bixin wanaagsan isagoo ajarka ka filanaya, oo uu Alle u laablaabo laab badan oo aan la tirin karin oo ah abaal iyo abaalmarin wanaagsan? Alle wuu cidhiidhyiyaa wuuna ballaadhiyaa, ee wax bixiya hana walwalina; maxaa yeelay Isaga ayaa ah Arzaaqa: wuxuu risqiga ku cidhiidhyiyaa cidduu doono oo addoomadiisa ka mid ah, wuuna u ballaadhiyaa kuwo kale, wuxuuna arrintaas ku leeyahay xikmad dhammaystiran; Isaga keliya ayaa dhimashada kaddib laydiin celin doonaa, wuuna idinka abaal marin doonaa camalladiinna.",
+   "backSentences": [
+    "Who is it that spends in the way of Allah a good spending, seeking the reward, so that Allah multiplies it for him many times over, beyond counting, in reward and good recompense?",
+    "Allah restricts and extends, so spend and do not worry;",
+    "for He is the Provider: He restricts provision for whom He wills of His servants and extends it for others, and He has perfect wisdom in that; to Him alone you will be returned after death, and He will recompense you for your deeds."
+   ],
+   "backTranslation": "Who is it that spends in the way of Allah a good spending, seeking the reward, so that Allah multiplies it for him many times over, beyond counting, in reward and good recompense? Allah restricts and extends, so spend and do not worry; for He is the Provider: He restricts provision for whom He wills of His servants and extends it for others, and He has perfect wisdom in that; to Him alone you will be returned after death, and He will recompense you for your deeds.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:246",
+   "ar": "ألم تعلم -أيها الرسول- قصة الأشراف والوجهاء من بني إسرائيل من بعد زمان موسى؛ حين طلبوا من نبيهم أن يولي عليهم ملكا، يجتمعون تحت قيادته، ويقاتلون أعداءهم في سبيل الله. قال لهم نبيهم: هل الأمر كما أتوقعه إنْ فُرِض عليكم القتال في سبيل الله أنكم لا تقاتلون؛ فإني أتوقع جبنكم وفراركم من القتال، قالوا مستنكرين توقع نبيهم: وأي مانع يمنعنا عن القتال في سبيل الله، وقد أَخْرَجَنَا عدوُّنا من ديارنا، وأبعدنا عن أولادنا بالقتل والأسر؟ فلما فرض الله عليهم القتال مع الملِك الذي عيَّنه لهم جَبُنوا وفرُّوا عن القتال، إلا قليلا منهم ثبتوا بفضل الله. والله عليم بالظالمين الناكثين عهودهم.",
+   "sentences": [
+    "Miyaanad ogayn – Rasuulow – qisadii madaxdii iyo waxgaradkii reer bani Israa’iil ee ka dambeeyey waqtigii Muuse;",
+    "markay Nabigoodii ka codsadeen inuu u magacaabo boqor ay hoggaankiisa ku midoobaan oo ay kula dagaallamaan cadowgooda Jidka Alle.",
+    "Nabigoodii wuxuu ku yidhi: Miyay arrintu noqonaysaa sidaan filayo, haddii dagaalka Jidka Alle laydinku waajibiyo inaydaan dagaallamin;",
+    "maxaa yeelay waxaan filayaa fulaynimadiinna iyo inaad dagaalka ka cararaysaan; waxay yidhaahdeen iyagoo diidan waxa Nabigoodu filayo: Maxaa naga hor istaagaya inaan ku dagaallanno “Jidka Alle innagoo nalaka soo saaray guryahayagii” [al-Baqarah 2:246, tarjumaadda macnaha ee Yacob] – cadowgayagaa naga soo saaray –, oo carruurtayadana nalaga fogeeyey dil iyo maxaabiisnimo?",
+    "Markii Alle ku waajibiyey dagaalka ay la galaan boqorkii uu u magacaabay, way fulaysteen oo dagaalka ka carareen, in yar oo ka mid ah oo fadliga Alle ku adkaystay mooyaane.",
+    "Alle waa Ogsoon yahay daalimiinta jebiya ballamadooda."
+   ],
+   "text": "Miyaanad ogayn – Rasuulow – qisadii madaxdii iyo waxgaradkii reer bani Israa’iil ee ka dambeeyey waqtigii Muuse; markay Nabigoodii ka codsadeen inuu u magacaabo boqor ay hoggaankiisa ku midoobaan oo ay kula dagaallamaan cadowgooda Jidka Alle. Nabigoodii wuxuu ku yidhi: Miyay arrintu noqonaysaa sidaan filayo, haddii dagaalka Jidka Alle laydinku waajibiyo inaydaan dagaallamin; maxaa yeelay waxaan filayaa fulaynimadiinna iyo inaad dagaalka ka cararaysaan; waxay yidhaahdeen iyagoo diidan waxa Nabigoodu filayo: Maxaa naga hor istaagaya inaan ku dagaallanno “Jidka Alle innagoo nalaka soo saaray guryahayagii” [al-Baqarah 2:246, tarjumaadda macnaha ee Yacob] – cadowgayagaa naga soo saaray –, oo carruurtayadana nalaga fogeeyey dil iyo maxaabiisnimo? Markii Alle ku waajibiyey dagaalka ay la galaan boqorkii uu u magacaabay, way fulaysteen oo dagaalka ka carareen, in yar oo ka mid ah oo fadliga Alle ku adkaystay mooyaane. Alle waa Ogsoon yahay daalimiinta jebiya ballamadooda.",
+   "backSentences": [
+    "Do you not know – O Messenger – the story of the chiefs and notables of the Children of Israel after the time of Moses;",
+    "when they asked their Prophet to appoint a king over them, under whose leadership they would unite and fight their enemies in the way of Allah.",
+    "Their Prophet said to them: Will the matter be as I expect, that if fighting in the way of Allah is prescribed for you, you will not fight;",
+    "for I expect your cowardice and your fleeing from fighting; they said, rejecting what their Prophet expected: What prevents us from fighting \"in the way of Allah, when we have been driven out of our homes\" [2:246, translation of the meanings by Yacob] – our enemy drove us out –, and our children have been taken far from us by killing and captivity?",
+    "When Allah prescribed for them fighting with the king He had appointed for them, they were cowardly and fled from fighting, except a few of them who stood firm by the bounty of Allah.",
+    "And Allah is Knowing of the wrongdoers who break their covenants."
+   ],
+   "backTranslation": "Do you not know – O Messenger – the story of the chiefs and notables of the Children of Israel after the time of Moses; when they asked their Prophet to appoint a king over them, under whose leadership they would unite and fight their enemies in the way of Allah. Their Prophet said to them: Will the matter be as I expect, that if fighting in the way of Allah is prescribed for you, you will not fight; for I expect your cowardice and your fleeing from fighting; they said, rejecting what their Prophet expected: What prevents us from fighting \"in the way of Allah, when we have been driven out of our homes\" [2:246, translation of the meanings by Yacob] – our enemy drove us out –, and our children have been taken far from us by killing and captivity? When Allah prescribed for them fighting with the king He had appointed for them, they were cowardly and fled from fighting, except a few of them who stood firm by the bounty of Allah. And Allah is Knowing of the wrongdoers who break their covenants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:246",
+     "sura": 2,
+     "aya": 246,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Jidka Alle innagoo nalaka soo saaray guryahayagii",
+     "ar": "فِي سَبِيلِ اللَّهِ وَقَدْ أُخْرِجْنَا مِن دِيَارِنَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:247",
+   "ar": "وقال لهم نبيهم: إن الله قد أرسل إليكم طالوت مَلِكًا إجابة لطلبكم، يقودكم لقتال عدوكم كما طلبتم. قال كبراء بني إسرائيل: كيف يكون طالوت مَلِكًا علينا، وهو لا يستحق ذلك؟ لأنه ليس من سبط الملوك، ولا من بيت النبوة، ولم يُعْط كثرة في الأموال يستعين بها في ملكه، فنحن أحق بالملك منه؛ لأننا من سبط الملوك ومن بيت النبوة. قال لهم نبيهم: إن الله اختاره عليكم وهو سبحانه أعلم بأمور عباده، وزاده سَعَة في العلم وقوة في الجسم ليجاهد العدو. والله مالك الملك يعطي ملكه مَن يشاء من عباده، والله واسع الفضل والعطاء، عليم بحقائق الأمور، لا يخفى عليه شيء.",
+   "sentences": [
+    "“Nabigoodii (Samuel) wuxuu ku yidhi: Alle wuxuu idiin soo baxshay Daaluut boqor ahaan” [al-Baqarah 2:247, tarjumaadda macnaha ee Yacob] si codsigiinna loo aqbalo, oo uu idiinku hoggaamiyo la dagaallanka cadowgiinna sidaad codsateen.",
+    "Madaxdii reer bani Israa’iil waxay yidhaahdeen: Sidee buu Daaluut noogu noqonayaa boqor, isagoo aan taas u qalmin?",
+    "Maxaa yeelay ma aha qabiilka boqorrada, mana aha reerka nabinnimada, lamana siin maal badan oo uu boqortooyadiisa ku kaalmaysto, annaga ayaana boqortooyada uga xaq leh isaga;",
+    "maxaa yeelay waxaan ka mid nahay qabiilka boqorrada iyo reerka nabinnimada.",
+    "Nabigoodii wuxuu ku yidhi: Alle ayaa idinka doortay isaga, Isaga – Subxaanahu – ayaana si fiican u yaqaan arrimaha addoomadiisa, wuxuuna u kordhiyey ballaadhnaan cilmi ah iyo xoog jidh ah si uu cadowga ula jihaado.",
+    "Alle – oo ah Kan boqortooyada leh –: “Alle wuxuu siiyaa boqortooaydiisa qofkuu doono. Allena waa Deeq Ballaarane, wax kasta Ogsoon” [al-Baqarah 2:247, tarjumaadda macnaha ee Yacob] – wuxuu siiyaa addoomadiisa cidduu doono, waana ballaadhka fadliga iyo deeqda, wuxuuna og yahay xaqiiqooyinka arrimaha, oo aanay waxba ka qarsoonayn –."
+   ],
+   "text": "“Nabigoodii (Samuel) wuxuu ku yidhi: Alle wuxuu idiin soo baxshay Daaluut boqor ahaan” [al-Baqarah 2:247, tarjumaadda macnaha ee Yacob] si codsigiinna loo aqbalo, oo uu idiinku hoggaamiyo la dagaallanka cadowgiinna sidaad codsateen. Madaxdii reer bani Israa’iil waxay yidhaahdeen: Sidee buu Daaluut noogu noqonayaa boqor, isagoo aan taas u qalmin? Maxaa yeelay ma aha qabiilka boqorrada, mana aha reerka nabinnimada, lamana siin maal badan oo uu boqortooyadiisa ku kaalmaysto, annaga ayaana boqortooyada uga xaq leh isaga; maxaa yeelay waxaan ka mid nahay qabiilka boqorrada iyo reerka nabinnimada. Nabigoodii wuxuu ku yidhi: Alle ayaa idinka doortay isaga, Isaga – Subxaanahu – ayaana si fiican u yaqaan arrimaha addoomadiisa, wuxuuna u kordhiyey ballaadhnaan cilmi ah iyo xoog jidh ah si uu cadowga ula jihaado. Alle – oo ah Kan boqortooyada leh –: “Alle wuxuu siiyaa boqortooaydiisa qofkuu doono. Allena waa Deeq Ballaarane, wax kasta Ogsoon” [al-Baqarah 2:247, tarjumaadda macnaha ee Yacob] – wuxuu siiyaa addoomadiisa cidduu doono, waana ballaadhka fadliga iyo deeqda, wuxuuna og yahay xaqiiqooyinka arrimaha, oo aanay waxba ka qarsoonayn –.",
+   "backSentences": [
+    "\"Their Prophet (Samuel) said to them: Allah has raised up for you Talut as a king\" [2:247, translation of the meanings by Yacob] in answer to your request, to lead you in fighting your enemy as you asked.",
+    "The chiefs of the Children of Israel said: How can Talut be king over us, when he does not deserve it?",
+    "For he is not of the tribe of kings, nor of the house of prophethood, nor has he been given abundant wealth to help him in his kingship; we are more deserving of kingship than he;",
+    "because we are of the tribe of kings and of the house of prophethood.",
+    "Their Prophet said to them: Allah has chosen him over you, and He – glory be to Him – knows best the affairs of His servants, and He increased him in breadth of knowledge and strength of body to fight the enemy.",
+    "Allah – the Owner of kingship –: \"Allah gives His kingship to whom He wills. And Allah is All-Encompassing in bounty, All-Knowing\" [2:247, translation of the meanings by Yacob] – He gives it to whom He wills of His servants, and He is vast in bounty and giving, and knows the realities of matters, nothing being hidden from Him –."
+   ],
+   "backTranslation": "\"Their Prophet (Samuel) said to them: Allah has raised up for you Talut as a king\" [2:247, translation of the meanings by Yacob] in answer to your request, to lead you in fighting your enemy as you asked. The chiefs of the Children of Israel said: How can Talut be king over us, when he does not deserve it? For he is not of the tribe of kings, nor of the house of prophethood, nor has he been given abundant wealth to help him in his kingship; we are more deserving of kingship than he; because we are of the tribe of kings and of the house of prophethood. Their Prophet said to them: Allah has chosen him over you, and He – glory be to Him – knows best the affairs of His servants, and He increased him in breadth of knowledge and strength of body to fight the enemy. Allah – the Owner of kingship –: \"Allah gives His kingship to whom He wills. And Allah is All-Encompassing in bounty, All-Knowing\" [2:247, translation of the meanings by Yacob] – He gives it to whom He wills of His servants, and He is vast in bounty and giving, and knows the realities of matters, nothing being hidden from Him –.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:247",
+     "sura": 2,
+     "aya": 247,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Nabigoodii (Samuel) wuxuu ku yidhi: Alle wuxuu idiin soo baxshay Daaluut boqor ahaan",
+     "ar": "وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ اللَّهَ قَدْ بَعَثَ لَكُمْ طَالُوتَ مَلِكًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:247",
+     "sura": 2,
+     "aya": 247,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle wuxuu siiyaa boqortooaydiisa qofkuu doono. Allena waa Deeq Ballaarane, wax kasta Ogsoon",
+     "ar": "وَاللَّهُ يُؤْتِي مُلْكَهُ مَن يَشَاءُ وَاللَّهُ وَاسِعٌ عَلِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:248",
+   "ar": "وقال لهم نبيهم: إن علامة ملكه أن يأتيكم الصندوق الذي فيه التوراة -وكان أعداؤهم قد انتزعوه منهم- فيه طمأنينة من ربكم تثبت قلوب المخلصين، وفيه بقية من بعض أشياء تركها آل موسى وآل هارون، مثل العصا وفُتات الألواح تحمله الملائكة. إن في ذلك لأعظم برهان لكم على اختيار طالوت ملكًا عليكم بأمر الله، إن كنتم مصدقين بالله ورسله.",
+   "sentences": [
+    "Nabigoodii wuxuu ku yidhi: Calaamadda boqortooyadiisa waxay tahay inuu idiin yimaado sanduuqa uu Tawraadku ku jiro – cadowgoodu wuu kala wareegay –, oo ay ku jirto xasilooni ka timid Rabbigiin oo qalbiyada mukhlisiinta xasilisa, oo ay ku jiraan haraa ka mid ah waxyaabo ay ka tageen reer Muuse iyo reer Haaruun, sida ushii iyo jajabka looxyada, oo ay siddo malaa’igtu.",
+    "Hubaal arrintaas waxaa ku jira caddaynta ugu weyn ee idiin ah in Daaluut amarka Alle lagu doortay boqor korkiinna ah, haddaad rumaysan tihiin Alle iyo rasuulladiisa."
+   ],
+   "text": "Nabigoodii wuxuu ku yidhi: Calaamadda boqortooyadiisa waxay tahay inuu idiin yimaado sanduuqa uu Tawraadku ku jiro – cadowgoodu wuu kala wareegay –, oo ay ku jirto xasilooni ka timid Rabbigiin oo qalbiyada mukhlisiinta xasilisa, oo ay ku jiraan haraa ka mid ah waxyaabo ay ka tageen reer Muuse iyo reer Haaruun, sida ushii iyo jajabka looxyada, oo ay siddo malaa’igtu. Hubaal arrintaas waxaa ku jira caddaynta ugu weyn ee idiin ah in Daaluut amarka Alle lagu doortay boqor korkiinna ah, haddaad rumaysan tihiin Alle iyo rasuulladiisa.",
+   "backSentences": [
+    "Their Prophet said to them: The sign of his kingship is that the chest in which the Torah was will come to you – their enemies had seized it from them –, in which is tranquillity from your Lord that makes firm the hearts of the sincere, and in which is a remnant of some things left by the family of Moses and the family of Aaron, such as the staff and fragments of the tablets, carried by the angels.",
+    "Indeed in that is the greatest proof for you that Talut was chosen as king over you by the command of Allah, if you believe in Allah and His messengers."
+   ],
+   "backTranslation": "Their Prophet said to them: The sign of his kingship is that the chest in which the Torah was will come to you – their enemies had seized it from them –, in which is tranquillity from your Lord that makes firm the hearts of the sincere, and in which is a remnant of some things left by the family of Moses and the family of Aaron, such as the staff and fragments of the tablets, carried by the angels. Indeed in that is the greatest proof for you that Talut was chosen as king over you by the command of Allah, if you believe in Allah and His messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:249",
+   "ar": "فلما خرج طالوت بجنوده لقتال العمالقة قال لهم: إن الله ممتحنكم على الصبر بنهر أمامكم تعبرونه؛ ليتميَّز المؤمن من المنافق، فمن شرب منكم من ماء النهر فليس مني، ولا يصلح للجهاد معي، ومن لم يذق الماء فإنه مني؛ لأنه مطيع لأمري وصالح للجهاد، إلا مَن ترخَّص واغترف غُرْفة واحدة بيده فلا لوم عليه. فلما وصلوا إلى النهر انكبوا على الماء، وأفرطوا في الشرب منه، إلا عددًا قليلا منهم صبروا على العطش والحر، واكتفوا بغُرْفة اليد، وحينئذ تخلف العصاة. ولما عبر طالوت النهر هو والقلة المؤمنة معه -وهم ثلاثمائة وبضعة عشر رجلا لملاقاة العدو، ورأوا كثرة عدوهم وعدَّتهم، قالوا: لا قدرة لنا اليوم بجالوت وجنوده الأشداء، فأجاب الذين يوقنون بلقاء الله، يُذَكِّرون إخوانهم بالله وقدرته قائلين: كم من جماعة قليلة مؤمنة صابرة، غلبت بإذن الله وأمره جماعة كثيرة كافرة باغية. والله مع الصابرين بتوفيقه ونصره، وحسن مثوبته.",
+   "sentences": [
+    "Markuu Daaluut ciidammadiisii la baxay si uu ula dagaallamo Camaaliqa, wuxuu ku yidhi: Alle wuxuu idinku imtixaamayaa samirka webi idin hor yaal oo aad ka gudbaysaan;",
+    "si mu’minka looga sooco munaafaqa; ee qofkii idinka mid ah ee biyaha webiga ka cabba, iga mid ma aha, umana habboona inuu jihaadka ila galo, qofkii aan biyaha dhadhaminna, isagu waa iga mid;",
+    "maxaa yeelay wuu adeecayaa amarkayga, waana u habboon yahay jihaadka, qofkii fasax qaata oo gacantiisa hal mar ku darsada mooyaane, isaga eed ma saarna.",
+    "Markay webiga gaadheen biyihii bay ku dhaceen, oo cabbiddii ayay ku xadgudbeen, tiro yar oo ka mid ah oo ku samray harraadka iyo kulaylka oo ku qanacay hal darsasho gacan mooyaane; markaasaa caasiyiintu ka hareen.",
+    "Markuu Daaluut webiga ka gudbay isaga iyo inta yar ee mu’miniinta ah ee la jirtay – waxayna ahaayeen saddex boqol iyo toban iyo dhowr nin – si ay cadowga ula kulmaan, oo ay arkeen badnaanta cadowgooda iyo hubkiisa, waxay yidhaahdeen: Maanta awood uma lihin Jaaluut iyo ciidammadiisa xoogga badan; markaasay ugu jawaabeen kuwii yaqiinsanaa inay Alle la kulmi doonaan, iyagoo walaalahood xusuusinaya Alle iyo awooddiisa: Badanaa intay koox yar oo mu’min ah oo samir leh, idanka Alle iyo amarkiisa, ka adkaatay koox badan oo gaal ah oo xadgudub badan.",
+    "Allena wuxuu la jiraa kuwa samra isagoo ku waafajinaya, gargaaraya, abaalmarinta wanaagsanna siinaya."
+   ],
+   "text": "Markuu Daaluut ciidammadiisii la baxay si uu ula dagaallamo Camaaliqa, wuxuu ku yidhi: Alle wuxuu idinku imtixaamayaa samirka webi idin hor yaal oo aad ka gudbaysaan; si mu’minka looga sooco munaafaqa; ee qofkii idinka mid ah ee biyaha webiga ka cabba, iga mid ma aha, umana habboona inuu jihaadka ila galo, qofkii aan biyaha dhadhaminna, isagu waa iga mid; maxaa yeelay wuu adeecayaa amarkayga, waana u habboon yahay jihaadka, qofkii fasax qaata oo gacantiisa hal mar ku darsada mooyaane, isaga eed ma saarna. Markay webiga gaadheen biyihii bay ku dhaceen, oo cabbiddii ayay ku xadgudbeen, tiro yar oo ka mid ah oo ku samray harraadka iyo kulaylka oo ku qanacay hal darsasho gacan mooyaane; markaasaa caasiyiintu ka hareen. Markuu Daaluut webiga ka gudbay isaga iyo inta yar ee mu’miniinta ah ee la jirtay – waxayna ahaayeen saddex boqol iyo toban iyo dhowr nin – si ay cadowga ula kulmaan, oo ay arkeen badnaanta cadowgooda iyo hubkiisa, waxay yidhaahdeen: Maanta awood uma lihin Jaaluut iyo ciidammadiisa xoogga badan; markaasay ugu jawaabeen kuwii yaqiinsanaa inay Alle la kulmi doonaan, iyagoo walaalahood xusuusinaya Alle iyo awooddiisa: Badanaa intay koox yar oo mu’min ah oo samir leh, idanka Alle iyo amarkiisa, ka adkaatay koox badan oo gaal ah oo xadgudub badan. Allena wuxuu la jiraa kuwa samra isagoo ku waafajinaya, gargaaraya, abaalmarinta wanaagsanna siinaya.",
+   "backSentences": [
+    "When Talut set out with his soldiers to fight the Amalekites, he said to them: Allah is testing your patience with a river before you which you will cross;",
+    "so that the believer is distinguished from the hypocrite; whoever of you drinks of the river's water is not of me and is not fit to fight with me, and whoever does not taste the water is of me;",
+    "because he obeys my command and is fit to fight, except one who takes the allowance and scoops a single scoop with his hand; there is no blame on him.",
+    "When they reached the river they fell upon the water and drank excessively of it, except a small number of them who bore thirst and heat patiently and were content with a scoop of the hand; then the disobedient stayed behind.",
+    "When Talut crossed the river, he and the few believers with him – they were three hundred and some ten men – to meet the enemy, and they saw the great number of their enemy and his equipment, they said: We have no power today against Goliath and his mighty soldiers; then those who were certain of meeting Allah answered, reminding their brothers of Allah and His power: How often has a small believing, patient group overcome, by the permission and command of Allah, a large disbelieving, transgressing group.",
+    "And Allah is with the patient, granting them success and help and a good reward."
+   ],
+   "backTranslation": "When Talut set out with his soldiers to fight the Amalekites, he said to them: Allah is testing your patience with a river before you which you will cross; so that the believer is distinguished from the hypocrite; whoever of you drinks of the river's water is not of me and is not fit to fight with me, and whoever does not taste the water is of me; because he obeys my command and is fit to fight, except one who takes the allowance and scoops a single scoop with his hand; there is no blame on him. When they reached the river they fell upon the water and drank excessively of it, except a small number of them who bore thirst and heat patiently and were content with a scoop of the hand; then the disobedient stayed behind. When Talut crossed the river, he and the few believers with him – they were three hundred and some ten men – to meet the enemy, and they saw the great number of their enemy and his equipment, they said: We have no power today against Goliath and his mighty soldiers; then those who were certain of meeting Allah answered, reminding their brothers of Allah and His power: How often has a small believing, patient group overcome, by the permission and command of Allah, a large disbelieving, transgressing group. And Allah is with the patient, granting them success and help and a good reward.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:250",
+   "ar": "ولما ظهروا لجالوت وجنوده، ورأوا الخطر رأي العين، فزعوا إلى الله بالدعاء والضراعة قائلين: ربنا أنزل على قلوبنا صبرًا عظيمًا، وثبت أقدامنا، واجعلها راسخة في قتال العدو، لا تفر مِن هول الحرب، وانصرنا بعونك وتأييدك على القوم الكافرين.",
+   "sentences": [
+    "Markay u soo muuqdeen Jaaluut iyo ciidammadiisii, oo ay khatarta indhahooda ku arkeen, Alle bay u carareen iyagoo baryaya oo ku dhawaaqaya: Rabbigayow, qalbiyadayada ku soo deji samir weyn, oo cagahayaga noo sugi, oo ka dhig kuwo ku adag la dagaallanka cadowga oo aan ka carin cabsida dagaalka, oo kaalmadaada iyo taageeradaada noogu gargaar qolada gaalada ah."
+   ],
+   "text": "Markay u soo muuqdeen Jaaluut iyo ciidammadiisii, oo ay khatarta indhahooda ku arkeen, Alle bay u carareen iyagoo baryaya oo ku dhawaaqaya: Rabbigayow, qalbiyadayada ku soo deji samir weyn, oo cagahayaga noo sugi, oo ka dhig kuwo ku adag la dagaallanka cadowga oo aan ka carin cabsida dagaalka, oo kaalmadaada iyo taageeradaada noogu gargaar qolada gaalada ah.",
+   "backSentences": [
+    "When they came out to face Goliath and his soldiers and saw the danger with their own eyes, they fled to Allah, supplicating and imploring: Our Lord, send down upon our hearts great patience, make our feet firm, and make them steadfast in fighting the enemy, not fleeing from the terror of war, and help us with Your aid and support against the disbelieving people."
+   ],
+   "backTranslation": "When they came out to face Goliath and his soldiers and saw the danger with their own eyes, they fled to Allah, supplicating and imploring: Our Lord, send down upon our hearts great patience, make our feet firm, and make them steadfast in fighting the enemy, not fleeing from the terror of war, and help us with Your aid and support against the disbelieving people.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:251",
+   "ar": "فهزموهم بإذن الله، وقتل داود -عليه السلام- جالوتَ قائدَ الجبابرة، وأعطى الله عز وجل داود بعد ذلك الملك والنبوة في بني إسرائيل، وعَلَّمه مما يشاء من العلوم. ولولا أن يدفع الله ببعض الناس -وهم أهل الطاعة له والإيمان به- بعضًا، وهم أهل المعصية لله والشرك به، لفسدت الأرض بغلبة الكفر، وتمكُّن الطغيان، وأهل المعاصي، ولكن الله ذو فضل على المخلوقين جميعًا.",
+   "sentences": [
+    "“Markaasay ku jabiyeen Idanka Alle, Daawuudna dilay Jaaluut” [al-Baqarah 2:251, tarjumaadda macnaha ee Yacob] – Daawuud calayhi salaam –, Jaaluut oo ahaa hoggaamiyihii kuwa kibirka iyo xoogga badnaa; kaddibna Alle – Kan sharafta iyo haybadda leh – wuxuu Daawuud siiyey boqortooyada iyo nabinnimada reer bani Israa’iil dhexdooda, wuxuuna baray cilmiga wuxuu doono.",
+    "Haddaanu Alle dadka qaarkood – oo ah kuwa isaga adeeca oo iimaan ku leh – ku celin qaarka kale – oo ah kuwa Alle caasiya oo shirk la yimaada –, dhulka waxaa fasaadin lahaa gaalnimada oo adkaata, xadgudubka iyo dadka caasiyiinta ah oo awood yeesha; laakiin Alle wuxuu fadli u leeyahay makhluuqaadka oo dhan."
+   ],
+   "text": "“Markaasay ku jabiyeen Idanka Alle, Daawuudna dilay Jaaluut” [al-Baqarah 2:251, tarjumaadda macnaha ee Yacob] – Daawuud calayhi salaam –, Jaaluut oo ahaa hoggaamiyihii kuwa kibirka iyo xoogga badnaa; kaddibna Alle – Kan sharafta iyo haybadda leh – wuxuu Daawuud siiyey boqortooyada iyo nabinnimada reer bani Israa’iil dhexdooda, wuxuuna baray cilmiga wuxuu doono. Haddaanu Alle dadka qaarkood – oo ah kuwa isaga adeeca oo iimaan ku leh – ku celin qaarka kale – oo ah kuwa Alle caasiya oo shirk la yimaada –, dhulka waxaa fasaadin lahaa gaalnimada oo adkaata, xadgudubka iyo dadka caasiyiinta ah oo awood yeesha; laakiin Alle wuxuu fadli u leeyahay makhluuqaadka oo dhan.",
+   "backSentences": [
+    "\"Then they defeated them by the permission of Allah, and David killed Goliath\" [2:251, translation of the meanings by Yacob] – David, peace be upon him –, Goliath who was the leader of the arrogant and mighty; then Allah – the Possessor of glory and majesty – gave David afterwards kingship and prophethood among the Children of Israel, and taught him of knowledge what He willed.",
+    "Were it not that Allah repels some people – those who obey Him and have faith in Him – by means of others – those who disobey Allah and associate partners with Him –, the earth would be corrupted by disbelief prevailing and by tyranny and the people of sins gaining power; but Allah is full of bounty to all creatures."
+   ],
+   "backTranslation": "\"Then they defeated them by the permission of Allah, and David killed Goliath\" [2:251, translation of the meanings by Yacob] – David, peace be upon him –, Goliath who was the leader of the arrogant and mighty; then Allah – the Possessor of glory and majesty – gave David afterwards kingship and prophethood among the Children of Israel, and taught him of knowledge what He willed. Were it not that Allah repels some people – those who obey Him and have faith in Him – by means of others – those who disobey Allah and associate partners with Him –, the earth would be corrupted by disbelief prevailing and by tyranny and the people of sins gaining power; but Allah is full of bounty to all creatures.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.iman",
+    "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:251",
+     "sura": 2,
+     "aya": 251,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Markaasay ku jabiyeen Idanka Alle, Daawuudna dilay Jaaluut",
+     "ar": "فَهَزَمُوهُم بِإِذْنِ اللَّهِ وَقَتَلَ دَاوُودُ جَالُوتَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:252",
+   "ar": "تلك حجج الله وبراهينه، نقصُّها عليك -أيها النبي- بالصدق، وإنك لمن المرسلين الصادقين.",
+   "sentences": [
+    "Kuwaasi waa xujooyinka Alle iyo caddaymihiisa, oo aan kuugu sheekaynayno – Nabiyow – si run ah, adiguna hubaal waxaad ka mid tahay rasuullada runta sheega."
+   ],
+   "text": "Kuwaasi waa xujooyinka Alle iyo caddaymihiisa, oo aan kuugu sheekaynayno – Nabiyow – si run ah, adiguna hubaal waxaad ka mid tahay rasuullada runta sheega.",
+   "backSentences": [
+    "Those are the arguments and proofs of Allah, which We narrate to you – O Prophet – truthfully, and you are indeed among the truthful messengers."
+   ],
+   "backTranslation": "Those are the arguments and proofs of Allah, which We narrate to you – O Prophet – truthfully, and you are indeed among the truthful messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:253",
+   "ar": "هؤلاء الرسل الكرام فضَّل الله بعضهم على بعض، بحسب ما منَّ الله به عليهم: فمنهم مَن كلمه الله كموسى ومحمد عليهما الصلاة والسلام، وفي هذا إثبات صفة الكلام لله عز وجل على الوجه اللائق بجلاله، ومنهم مَن رفعه الله درجاتٍ عاليةً كمحمد صلى الله عليه وسلم، بعموم رسالته، وختم النبوة به، وتفضيل أمته على جميع الأمم، وغير ذلك. وآتى الله تعالى عيسى ابن مريم عليه السلام البينات المعجزات الباهرات، كإبراء مَن ولد أعمى بإذن الله تعالى، ومَن به برص بإذن الله، وكإحيائه الموتى بإذن الله، وأيده بجبريل عليه السلام. ولو شاء الله ألا يقتتل الذين جاؤوا مِن بعد هؤلاء الرسل مِن بعد ما جاءتهم البينات ما اقتتلوا، ولكن وقع الاختلاف بينهم: فمنهم مَن ثبت على إيمانه، ومنهم مَن أصر على كفره. ولو شاء الله بعد ما وقع الاختلاف بينهم، الموجب للاقتتال، ما اقتتلوا، ولكن الله يوفق مَن يشاء لطاعته والإيمان به، ويخذل مَن يشاء، فيعصيه ويكفر به، فهو يفعل ما يشاء ويختار.",
+   "sentences": [
+    "Rasuulladan sharafta leh ayuu Alle qaarkood qaar kale ka sarreysiiyey, sida uu ugu deeqay: waxaa ka mid ah mid Alle la hadlay, sida Muuse iyo Muxammad – naxariis iyo nabadi korkooda ha ahaatee –, taasna waxaa ku jira caddaynta sifada hadalka ee Alle – Kan sharafta iyo haybadda leh – si ku habboon weynaantiisa; waxaana ka mid ah mid Alle darajooyin sare u qaaday, sida Muxammad ﷺ, isagoo risaaladiisu guud tahay, nabinnimadana lagu xidhay, ummaddiisana loo fadilay ummadaha oo dhan, iyo wax kale.",
+    "Alle – Kan sarreeya – wuxuu Ciise ina Maryam calayhi salaam siiyey xujooyinka cad iyo mucjisooyinka yaabka leh, sida inuu bogsiiyo qofkii indha la’aan ku dhashay idanka Alle – Kan sarreeya –, iyo kan baraska qaba idanka Alle, iyo inuu dhimanaha nooleeyo idanka Alle; wuxuuna ku taageeray Jabriil calayhi salaam.",
+    "“Hadduu Alle doono, facyadaas xigsaday ma ay is dagaaleen, kaddib markay Xujooyin cad u yimaadeen” [al-Baqarah 2:253, tarjumaadda macnaha ee Yacob] – hadduu Alle doono in aanay dagaallamin kuwii rasuulladan ka dambeeyey –; laakiin khilaaf ayaa dhexdooda ka dhacay: qaar ka mid ah ayaa iimaankoodii ku adkaystay, qaarna gaalnimadoodii ayay ku sii socdeen.",
+    "Hadduu Alle doono, khilaafka dhexdooda ka dhacay ee dagaalka keena kaddib, ma ay dagaallameen; laakiin Alle wuxuu u waafajiyaa cidduu doono adeecitaankiisa iyo rumaynta Isaga, wuuna ka tagaa cidduu doono, oo caasiya oo gaaloobaa; Isagu wuxuu falaa wuxuu doono oo uu doorto."
+   ],
+   "text": "Rasuulladan sharafta leh ayuu Alle qaarkood qaar kale ka sarreysiiyey, sida uu ugu deeqay: waxaa ka mid ah mid Alle la hadlay, sida Muuse iyo Muxammad – naxariis iyo nabadi korkooda ha ahaatee –, taasna waxaa ku jira caddaynta sifada hadalka ee Alle – Kan sharafta iyo haybadda leh – si ku habboon weynaantiisa; waxaana ka mid ah mid Alle darajooyin sare u qaaday, sida Muxammad ﷺ, isagoo risaaladiisu guud tahay, nabinnimadana lagu xidhay, ummaddiisana loo fadilay ummadaha oo dhan, iyo wax kale. Alle – Kan sarreeya – wuxuu Ciise ina Maryam calayhi salaam siiyey xujooyinka cad iyo mucjisooyinka yaabka leh, sida inuu bogsiiyo qofkii indha la’aan ku dhashay idanka Alle – Kan sarreeya –, iyo kan baraska qaba idanka Alle, iyo inuu dhimanaha nooleeyo idanka Alle; wuxuuna ku taageeray Jabriil calayhi salaam. “Hadduu Alle doono, facyadaas xigsaday ma ay is dagaaleen, kaddib markay Xujooyin cad u yimaadeen” [al-Baqarah 2:253, tarjumaadda macnaha ee Yacob] – hadduu Alle doono in aanay dagaallamin kuwii rasuulladan ka dambeeyey –; laakiin khilaaf ayaa dhexdooda ka dhacay: qaar ka mid ah ayaa iimaankoodii ku adkaystay, qaarna gaalnimadoodii ayay ku sii socdeen. Hadduu Alle doono, khilaafka dhexdooda ka dhacay ee dagaalka keena kaddib, ma ay dagaallameen; laakiin Alle wuxuu u waafajiyaa cidduu doono adeecitaankiisa iyo rumaynta Isaga, wuuna ka tagaa cidduu doono, oo caasiya oo gaaloobaa; Isagu wuxuu falaa wuxuu doono oo uu doorto.",
+   "backSentences": [
+    "These noble messengers, Allah preferred some of them over others, according to what He bestowed on them: among them is one to whom Allah spoke, like Moses and Muhammad – mercy and peace be upon them –, and in this is an affirmation of the attribute of speech for Allah – the Possessor of glory and majesty – in the manner befitting His majesty; and among them is one whom Allah raised in high degrees, like Muhammad ﷺ, with his message being universal, prophethood being sealed with him, his nation being preferred over all nations, and other than that.",
+    "And Allah – the Exalted – gave Jesus son of Mary, peace be upon him, the clear proofs and dazzling miracles, such as healing one born blind by the permission of Allah – the Exalted –, and one with leprosy by the permission of Allah, and his reviving the dead by the permission of Allah; and He supported him with Gabriel, peace be upon him.",
+    "\"Had Allah willed, those generations that followed would not have fought one another, after the clear proofs had come to them\" [2:253, translation of the meanings by Yacob] – had Allah willed that those who came after these messengers should not fight –; but disagreement occurred among them: some of them stood firm in their faith, and some persisted in their disbelief.",
+    "Had Allah willed, after the disagreement among them that leads to fighting, they would not have fought; but Allah grants success to whom He wills to obey Him and believe in Him, and forsakes whom He wills, who then disobeys Him and disbelieves; He does what He wills and chooses."
+   ],
+   "backTranslation": "These noble messengers, Allah preferred some of them over others, according to what He bestowed on them: among them is one to whom Allah spoke, like Moses and Muhammad – mercy and peace be upon them –, and in this is an affirmation of the attribute of speech for Allah – the Possessor of glory and majesty – in the manner befitting His majesty; and among them is one whom Allah raised in high degrees, like Muhammad ﷺ, with his message being universal, prophethood being sealed with him, his nation being preferred over all nations, and other than that. And Allah – the Exalted – gave Jesus son of Mary, peace be upon him, the clear proofs and dazzling miracles, such as healing one born blind by the permission of Allah – the Exalted –, and one with leprosy by the permission of Allah, and his reviving the dead by the permission of Allah; and He supported him with Gabriel, peace be upon him. \"Had Allah willed, those generations that followed would not have fought one another, after the clear proofs had come to them\" [2:253, translation of the meanings by Yacob] – had Allah willed that those who came after these messengers should not fight –; but disagreement occurred among them: some of them stood firm in their faith, and some persisted in their disbelief. Had Allah willed, after the disagreement among them that leads to fighting, they would not have fought; but Allah grants success to whom He wills to obey Him and believe in Him, and forsakes whom He wills, who then disobeys Him and disbelieves; He does what He wills and chooses.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.iman",
+    "m.isa",
+    "m.jibril",
+    "m.musa",
+    "m.rasul",
+    "m.saw"
+   ],
+   "termExceptions": {
+    "m.salah": "«الصلاة» here is the blessing formula «عليهما الصلاة والسلام» (rendered by HadeethEnc's Somali formula, decision 227 (ج)), not the prayer"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:253",
+     "sura": 2,
+     "aya": 253,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Hadduu Alle doono, facyadaas xigsaday ma ay is dagaaleen, kaddib markay Xujooyin cad u yimaadeen",
+     "ar": "وَلَوْ شَاءَ اللَّهُ مَا اقْتَتَلَ الَّذِينَ مِن بَعْدِهِم مِّن بَعْدِ مَا جَاءَتْهُمُ الْبَيِّنَاتُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:254",
+   "ar": "يا من آمنتم بالله وصدَّقتم رسوله وعملتم بهديه أخرجوا الزكاة المفروضة، وتصدَّقوا مما أعطاكم الله قبل مجيء يوم القيامة حين لا بيع فيكون ربح، ولا مال تفتدون به أنفسكم مِن عذاب الله، ولا صداقة صديق تُنقذكم، ولا شافع يملك تخفيف العذاب عنكم. والكافرون هم الظالمون المتجاوزون حدود الله.",
+   "sentences": [
+    "Kuwa Alle rumeeyow, Rasuulkiisana run u qirow, hanuunkiisana ku camal falow, bixiya Zakada waajibka ah, oo wax ka sadaqaysta waxa Alle idin siiyey ka hor imaatinka Maalinta Qiyaamaha, markaas oo aanay jirin iib faa’iido lagu helo, iyo maal aad naftiinna kaga furtaan cadaabta Alle, iyo saaxiibnimo saaxiib idin samatabixisa, iyo shafeeceeye awood u leh inuu cadaabta idinka fududeeyo.",
+    "Gaaladu waa iyaga daalimiinta xadgudba xuduudaha Alle."
+   ],
+   "text": "Kuwa Alle rumeeyow, Rasuulkiisana run u qirow, hanuunkiisana ku camal falow, bixiya Zakada waajibka ah, oo wax ka sadaqaysta waxa Alle idin siiyey ka hor imaatinka Maalinta Qiyaamaha, markaas oo aanay jirin iib faa’iido lagu helo, iyo maal aad naftiinna kaga furtaan cadaabta Alle, iyo saaxiibnimo saaxiib idin samatabixisa, iyo shafeeceeye awood u leh inuu cadaabta idinka fududeeyo. Gaaladu waa iyaga daalimiinta xadgudba xuduudaha Alle.",
+   "backSentences": [
+    "O you who believe in Allah, confirm His Messenger and act by his guidance, pay the obligatory zakah, and give in charity from what Allah has given you before the coming of the Day of Resurrection, when there is no sale yielding profit, no wealth with which to ransom yourselves from the punishment of Allah, no friendship of a friend to save you, and no intercessor able to lighten the punishment for you.",
+    "And the disbelievers are the wrongdoers who overstep the limits of Allah."
+   ],
+   "backTranslation": "O you who believe in Allah, confirm His Messenger and act by his guidance, pay the obligatory zakah, and give in charity from what Allah has given you before the coming of the Day of Resurrection, when there is no sale yielding profit, no wealth with which to ransom yourselves from the punishment of Allah, no friendship of a friend to save you, and no intercessor able to lighten the punishment for you. And the disbelievers are the wrongdoers who overstep the limits of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.qiyamah",
+    "m.rasul",
+    "m.zakah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:259",
+   "ar": "أو هل رأيت -أيها الرسول- مثل الذي مرَّ على قرية قد تهدَّمت دورها، وخَوَتْ على عروشها، فقال: كيف يحيي الله هذه القرية بعد موتها؟ فأماته الله مائة عام، ثم ردَّ إليه روحه، وقال له: كم قدر الزمان الذي لبثت ميتًا؟ قال: بقيت يومًا أو بعض يوم، فأخبره بأنه بقي ميتًا مائة عام، وأمره أن ينظر إلى طعامه وشرابه، وكيف حفظهما الله من التغيُّر هذه المدة الطويلة، وأمره أن ينظر إلى حماره كيف أحياه الله بعد أن كان عظامًا متفرقة؟ وقال له: ولنجعلك آية للناس، أي: دلالة ظاهرة على قدرة الله على البعث بعد الموت، وأمره أن ينظر إلى العظام كيف يرفع الله بعضها على بعض، ويصل بعضها ببعض، ثم يكسوها بعد الالتئام لحمًا، ثم يعيد فيها الحياة؟ فلما اتضح له ذلك عِيانًا اعترف بعظمة الله، وأنه على كل شيء قدير، وصار آية للناس.",
+   "sentences": [
+    "Mise ma aragtay – Rasuulow – mid la mid ah kii soo maray magaalo guryaheedii dumeen oo saqafyadeedii ku soo dhaceen, oo yidhi: “Goorma buu Alle nooleyn tani dhimashadeeda kaddib” [al-Baqarah 2:259, tarjumaadda macnaha ee Yacob] – sidee buu Alle u nooleyn doonaa magaaladan –?",
+    "“Markaasuu Alle sababay inuu mowtanaado boqol sano” [al-Baqarah 2:259, tarjumaadda macnaha ee Yacob], kaddibna ruuxiisii u soo celiyey, wuxuuna ku yidhi: Intee in le’eg ayaad negaatay adoo meyd ah?",
+    "Wuxuu yidhi: Waxaan negaaday maalin ama maalin qayb ka mid ah; markaasuu u sheegay inuu meyd ahaa boqol sano, wuxuuna faray inuu eego cuntadiisii iyo cabbitaankiisii iyo sidii Alle uga ilaaliyey isbeddel muddadan dheer, wuxuuna faray inuu eego dameerkiisii sidii Alle u nooleeyey kaddib markuu ahaa lafo kala firirsan?",
+    "Wuxuuna ku yidhi: Waxaanu kaa dhigaynaa calaamo dadka, ayadoo ah tilmaan cad oo muujinaysa awoodda Alle ee soo nooleynta dhimashada kaddib; wuxuuna faray inuu eego lafaha sida Alle qaarkood qaar kale kor ugu saarayo, qaarna qaar ugu xidhayo, kaddib marka ay isku xidhmaan uu hilib u huwinayo, kaddibna uu nolosha ku soo celinayo?",
+    "Markay taasi indhihiisa ugu caddaatay, wuxuu qirtay weynaanta Alle, iyo inuu wax walba karo, wuxuuna noqday calaamo dadka."
+   ],
+   "text": "Mise ma aragtay – Rasuulow – mid la mid ah kii soo maray magaalo guryaheedii dumeen oo saqafyadeedii ku soo dhaceen, oo yidhi: “Goorma buu Alle nooleyn tani dhimashadeeda kaddib” [al-Baqarah 2:259, tarjumaadda macnaha ee Yacob] – sidee buu Alle u nooleyn doonaa magaaladan –? “Markaasuu Alle sababay inuu mowtanaado boqol sano” [al-Baqarah 2:259, tarjumaadda macnaha ee Yacob], kaddibna ruuxiisii u soo celiyey, wuxuuna ku yidhi: Intee in le’eg ayaad negaatay adoo meyd ah? Wuxuu yidhi: Waxaan negaaday maalin ama maalin qayb ka mid ah; markaasuu u sheegay inuu meyd ahaa boqol sano, wuxuuna faray inuu eego cuntadiisii iyo cabbitaankiisii iyo sidii Alle uga ilaaliyey isbeddel muddadan dheer, wuxuuna faray inuu eego dameerkiisii sidii Alle u nooleeyey kaddib markuu ahaa lafo kala firirsan? Wuxuuna ku yidhi: Waxaanu kaa dhigaynaa calaamo dadka, ayadoo ah tilmaan cad oo muujinaysa awoodda Alle ee soo nooleynta dhimashada kaddib; wuxuuna faray inuu eego lafaha sida Alle qaarkood qaar kale kor ugu saarayo, qaarna qaar ugu xidhayo, kaddib marka ay isku xidhmaan uu hilib u huwinayo, kaddibna uu nolosha ku soo celinayo? Markay taasi indhihiisa ugu caddaatay, wuxuu qirtay weynaanta Alle, iyo inuu wax walba karo, wuxuuna noqday calaamo dadka.",
+   "backSentences": [
+    "Or have you seen – O Messenger – the like of the one who passed by a town whose houses had collapsed and fallen in upon their roofs, and said: \"When will Allah bring this to life after its death\" [2:259, translation of the meanings by Yacob] – how will Allah bring this town to life –?",
+    "\"Then Allah brought it about that he lay dead a hundred years\" [2:259, translation of the meanings by Yacob], then returned his soul to him and said to him: How long a time did you remain dead?",
+    "He said: I remained a day or part of a day; so He told him that he had remained dead for a hundred years, and commanded him to look at his food and drink and how Allah had preserved them from change for this long time, and commanded him to look at his donkey, how Allah brought it to life after it had been scattered bones?",
+    "And He said to him: And We will make you a sign for people, that is, a clear indication of Allah's power to resurrect after death; and He commanded him to look at the bones, how Allah raises some of them upon others and joins some to others, then after they have joined clothes them with flesh, then brings life back into them?",
+    "When that became clear to him with his own eyes, he acknowledged the greatness of Allah and that He is able to do all things, and he became a sign for people."
+   ],
+   "backTranslation": "Or have you seen – O Messenger – the like of the one who passed by a town whose houses had collapsed and fallen in upon their roofs, and said: \"When will Allah bring this to life after its death\" [2:259, translation of the meanings by Yacob] – how will Allah bring this town to life –? \"Then Allah brought it about that he lay dead a hundred years\" [2:259, translation of the meanings by Yacob], then returned his soul to him and said to him: How long a time did you remain dead? He said: I remained a day or part of a day; so He told him that he had remained dead for a hundred years, and commanded him to look at his food and drink and how Allah had preserved them from change for this long time, and commanded him to look at his donkey, how Allah brought it to life after it had been scattered bones? And He said to him: And We will make you a sign for people, that is, a clear indication of Allah's power to resurrect after death; and He commanded him to look at the bones, how Allah raises some of them upon others and joins some to others, then after they have joined clothes them with flesh, then brings life back into them? When that became clear to him with his own eyes, he acknowledged the greatness of Allah and that He is able to do all things, and he became a sign for people.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:259",
+     "sura": 2,
+     "aya": 259,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Goorma buu Alle nooleyn tani dhimashadeeda kaddib",
+     "ar": "أَنَّىٰ يُحْيِي هَٰذِهِ اللَّهُ بَعْدَ مَوْتِهَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:259",
+     "sura": 2,
+     "aya": 259,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Markaasuu Alle sababay inuu mowtanaado boqol sano",
+     "ar": "فَأَمَاتَهُ اللَّهُ مِائَةَ عَامٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
