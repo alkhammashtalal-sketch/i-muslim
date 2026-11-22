@@ -7192,6 +7192,358 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3177:sharh",
+   "hadith": "3177",
+   "field": "sharh",
+   "ar": "قرأ النبي صلى الله عليه وسلم بسورة التين والزيتون في الركعة الأولى في صلاة العِشاء؛ لأنه كان في سفر، والسفر يراعى فيه التخفيف والتسهيل؛ لمشقته وعنائه، ومع كون النبي صلى الله عليه وسلم مسافرًا، فإنه لم يترك ما يبعث على الخشوع وإحضار القلب عند سماع القرآن، وهو تحسين الصوت في قراءة الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3177",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a ka Suuratu At-Tiin ni rakah akọkọ ninu irun Ishai;",
+    "nitori pe o wa ni irin-ajo, a si maa n ṣe akiyesi ifuyẹ ati irọrun ni irin-ajo;",
+    "nitori inira ati wahala rẹ; pẹlu pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a jẹ arinrin-ajo, ko fi ohun ti o maa n mu iteriba ati wiwa ọkan wa silẹ nigba ti eniyan ba n gbọ Kuraani, oun ni mimu ohun dara ninu kika irun."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a ka Suuratu At-Tiin ni rakah akọkọ ninu irun Ishai; nitori pe o wa ni irin-ajo, a si maa n ṣe akiyesi ifuyẹ ati irọrun ni irin-ajo; nitori inira ati wahala rẹ; pẹlu pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a jẹ arinrin-ajo, ko fi ohun ti o maa n mu iteriba ati wiwa ọkan wa silẹ nigba ti eniyan ba n gbọ Kuraani, oun ni mimu ohun dara ninu kika irun.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, recited Surat al-Tin in the first rak'ah of the Isha prayer;",
+    "because he was on a journey, and on a journey lightening and easing are observed;",
+    "because of its hardship and toil; and although the Prophet, peace and blessings of Allah be upon him, was travelling, he did not leave what brings about humility and presence of heart on hearing the Quran, which is beautifying the voice in the recitation of the prayer."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, recited Surat al-Tin in the first rak'ah of the Isha prayer; because he was on a journey, and on a journey lightening and easing are observed; because of its hardship and toil; and although the Prophet, peace and blessings of Allah be upon him, was travelling, he did not leave what brings about humility and presence of heart on hearing the Quran, which is beautifying the voice in the recitation of the prayer.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.quran",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3177:benefits",
+   "hadith": "3177",
+   "field": "benefits",
+   "ar": [
+    "جواز قراءة قصار المُفَصَّل في صلاة العشاء.",
+    "أن الأحسن تخفيف الصلاة في السفر، ومراعاة حال المسافرين، ولو كان عند الإمام رغبة في التطويل.",
+    "استحباب تحسين الصوت في القراءة، ومن ذلك القراءة في الصلاة؛ لأنه يبعث على الخشوع والحضور.",
+    "الجهر في صلاة العشاء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3177",
+   "sentences": [
+    "Ẹtọ kika awọn Suura kekere ti Mufassal ninu irun Ishai.",
+    "Pe ohun ti o dara ju ni ki a fuyẹ irun ni irin-ajo, ki a si ṣe akiyesi ipo awọn arinrin-ajo, koda ti imaamu ba ni ifẹ si gigun un.",
+    "Ohun ti a fẹ ni mimu ohun dara ninu kika, ati pe ninu iyẹn ni kika ninu irun;",
+    "nitori pe o maa n mu iteriba ati wiwa ọkan wa.",
+    "Kika soke ninu irun Ishai."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "text": [
+    "Ẹtọ kika awọn Suura kekere ti Mufassal ninu irun Ishai.",
+    "Pe ohun ti o dara ju ni ki a fuyẹ irun ni irin-ajo, ki a si ṣe akiyesi ipo awọn arinrin-ajo, koda ti imaamu ba ni ifẹ si gigun un.",
+    "Ohun ti a fẹ ni mimu ohun dara ninu kika, ati pe ninu iyẹn ni kika ninu irun; nitori pe o maa n mu iteriba ati wiwa ọkan wa.",
+    "Kika soke ninu irun Ishai."
+   ],
+   "backSentences": [
+    "The permissibility of reciting the short suras of the Mufassal in the Isha prayer.",
+    "That it is better to lighten the prayer on a journey and to consider the state of the travellers, even if the imam wishes to lengthen.",
+    "The recommendation of beautifying the voice in recitation, and of that is the recitation in prayer;",
+    "for it brings about humility and presence of heart.",
+    "Reciting aloud in the Isha prayer."
+   ],
+   "backTranslation": "The permissibility of reciting the short suras of the Mufassal in the Isha prayer. That it is better to lighten the prayer on a journey and to consider the state of the travellers, even if the imam wishes to lengthen. The recommendation of beautifying the voice in recitation, and of that is the recitation in prayer; for it brings about humility and presence of heart. Reciting aloud in the Isha prayer.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3180:sharh",
+   "hadith": "3180",
+   "field": "sharh",
+   "ar": "بينما كان رجل من الصحابة واقفاً في عرفة على راحلته في حجة الوداع محرمًا إذ وقع منها، فانكسرت عنقه فمات؛ فأمرهم النبي صلى الله عليه وسلم أن يغسلوه كغيره من سائر الموتى، بماء، وسدر، ويكفنوه في إزاره وردائه، اللذين أحرم بهما.\nوبما أنه محرم بالحج وآثار العبادة باقية عليه، فقد نهاهم النبي صلى الله عليه وسلم أن يُطيبوه وأن يغطوا رأسه،\nوذكر لهم الحكمة في ذلك؛ وهي أنه يبعثه الله على ما مات عليه، وهو التلبية التي هي شعار الحج.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "Nigba ti ọkunrin kan ninu awọn Saabe duro ni Arafa lori ẹran ti o n gun ni Hajj idagbere, ti o wa ninu harami, o ṣubu kuro lori rẹ, ọrun rẹ si kan, o si ku;",
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a si pa wọn laṣẹ pe ki wọn wẹ ẹ gẹgẹ bii awọn oku yooku, «بماء، وسدر، ويكفنوه» ninu aṣọ isalẹ ati ti oke rẹ ti o fi wọ harami.",
+    "Ati pe nigba ti o wa ninu harami hajj ti oripa ijọsin si wa lara rẹ, Anabi ki ikẹ ati ọla Ọlọhun maa ba a kọ fun wọn lati fi turari si i ati lati bo ori rẹ,",
+    "O si sọ ọgbọn ti o wa ninu iyẹn fun wọn;",
+    "oun ni pe Ọlọhun yoo gbe e dide lori ohun ti o ku le lori, oun ni Talbiyah ti o jẹ ami hajj."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Nigba ti ọkunrin kan ninu awọn Saabe duro ni Arafa lori ẹran ti o n gun ni Hajj idagbere, ti o wa ninu harami, o ṣubu kuro lori rẹ, ọrun rẹ si kan, o si ku; Anabi ki ikẹ ati ọla Ọlọhun maa ba a si pa wọn laṣẹ pe ki wọn wẹ ẹ gẹgẹ bii awọn oku yooku, «بماء، وسدر، ويكفنوه» ninu aṣọ isalẹ ati ti oke rẹ ti o fi wọ harami.\n\nAti pe nigba ti o wa ninu harami hajj ti oripa ijọsin si wa lara rẹ, Anabi ki ikẹ ati ọla Ọlọhun maa ba a kọ fun wọn lati fi turari si i ati lati bo ori rẹ,\n\nO si sọ ọgbọn ti o wa ninu iyẹn fun wọn; oun ni pe Ọlọhun yoo gbe e dide lori ohun ti o ku le lori, oun ni Talbiyah ti o jẹ ami hajj.",
+   "backSentences": [
+    "While a man of the Companions was standing at Arafah on his mount in the Farewell Hajj, in ihram, he fell from it, and his neck broke and he died;",
+    "so the Prophet, peace and blessings of Allah be upon him, commanded them to wash him like all the other dead, «بماء، وسدر، ويكفنوه» in his lower and upper garments in which he had entered ihram.",
+    "And since he was in ihram for Hajj and the traces of the worship remained on him, the Prophet, peace and blessings of Allah be upon him, forbade them to perfume him and to cover his head,",
+    "And he mentioned to them the wisdom in that;",
+    "which is that Allah will raise him on what he died on, which is the Talbiyah, the emblem of Hajj."
+   ],
+   "backTranslation": "While a man of the Companions was standing at Arafah on his mount in the Farewell Hajj, in ihram, he fell from it, and his neck broke and he died; so the Prophet, peace and blessings of Allah be upon him, commanded them to wash him like all the other dead, «بماء، وسدر، ويكفنوه» in his lower and upper garments in which he had entered ihram. And since he was in ihram for Hajj and the traces of the worship remained on him, the Prophet, peace and blessings of Allah be upon him, forbade them to perfume him and to cover his head, And he mentioned to them the wisdom in that; which is that Allah will raise him on what he died on, which is the Talbiyah, the emblem of Hajj.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.hajj",
+    "s.ibadah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "بماء، وسدر، ويكفنوه"
+   ],
+   "keptMore": [
+    {
+     "ar": "بماء، وسدر، ويكفنوه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3180:benefits",
+   "hadith": "3180",
+   "field": "benefits",
+   "ar": [
+    "وجوب تغسيل الميت، وأنه فرض كفاية.",
+    "جواز اغتسال المحرم، كما ثبت ذلك في حديث أبي أيوب أيضًا.",
+    "الاعتناء بنظافة الميت وتنقيته، إذ أمرهم أن يجعلوا مع الماء سدراً.",
+    "أن تغير الماء بالطاهرات، لا يخرج الماء عن كونه مطهرا لغيره.",
+    "وجوب تكفين الميت، وأن الكفن مقدم على حق الغريم، والوصيِّ، والوارث.",
+    "مشروعية تكفين المحرم بثوبي إحرامه.",
+    "جواز الاقتصار في الكفن على الإزار والرداء، وبهذا يعلم أنه يكفي للميت لفافة واحدة.",
+    "تحريم الطيب على المحرم: حيًّا أو ميتًا، ذكرا أو أنثى.",
+    "مشروعية تحنيط الميت غير المحرم.",
+    "أن المحرم غير ممنوع من مباشرة الأشياء التي ليس فيها طيب: كالسِّدْرِ، والأشنان، والصابون غير المطيّب، ونحوها.",
+    "تحريم تغطية رأس الميت المحرم، والوجه للأنثى ما لم يكن بحضرة رجال أجانب عنها.",
+    "فضل من مات محرماً، وأن عمله لا ينقطع إلى يوم القيامة، حين يبعث عليه.",
+    "أن من شرع في عمل صالح -من طلب علم أو جهاد، أو غيرهما ومن نيته أن يكمله، فمات قبل ذلك- بلغت نيته الطيبة، وجرى عليه ثمرته إلى يوم القيامة.",
+    "المحرم إذا مات لا يكمل عنه بقية نسكه ولو كان فرضا.",
+    "حسن تعليم النبي -صلى الله عليه وسلم- حيث يقرن الحكم بعلته؛ ليزداد الاطمئنان إليه، ويعرف به سمو الشريعة، وموافقتها للحكمة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "Dandan wiwẹ oku, ati pe o jẹ ọranyan ti o ba ti ọdọ apakan to fun gbogbo.",
+    "Ẹtọ wiwẹ fun ẹni ti o wa ninu harami, gẹgẹ bi o ṣe fi rinlẹ ninu hadiisi Abu Ayyub pẹlu.",
+    "Itọju imọtoto oku ati fifọ ọ mọ, nitori pe o pa wọn laṣẹ lati fi ewe sidr si inu omi.",
+    "Pe yiyipada omi pẹlu awọn nnkan mimọ ko yọ omi kuro ninu jijẹ eyi ti n fọ nnkan miiran mọ.",
+    "Dandan fifi aṣọ oku bo oku, ati pe aṣọ oku ṣaaju ẹtọ ẹni ti a jẹ ni gbese, alaṣẹ wasiyya, ati arole.",
+    "Ofin fifi aṣọ harami meji rẹ bo ẹni ti o ku ninu harami.",
+    "Ẹtọ fifi aṣọ isalẹ ati ti oke to ninu aṣọ oku, nipa eyi a mọ pe aṣọ kan ṣoṣo to fun oku.",
+    "Eewọ turari fun ẹni ti o wa ninu harami: laaye tabi oku, ọkunrin tabi obinrin.",
+    "Ofin fifi turari si ara oku ti ko si ninu harami.",
+    "Pe a ko kọ fun ẹni ti o wa ninu harami lati fi ọwọ kan awọn nnkan ti ko si turari ninu wọn: gẹgẹ bii sidr, ushnan, ọṣẹ ti ko ni oorun didun, ati iru wọn.",
+    "Eewọ bibo ori oku ti o wa ninu harami, ati oju fun obinrin niwọn igba ti ko ba si niwaju awọn ọkunrin ti kii ṣe ẹbi rẹ.",
+    "Ọla ẹni ti o ku ninu harami, ati pe iṣẹ rẹ ko ni dawọ duro titi di Ọjọ igbedide, nigba ti a o gbe e dide lori rẹ.",
+    "Pe ẹnikẹni ti o ba bẹrẹ iṣẹ rere kan -bii wiwa imọ tabi jihad, tabi omiran, ti o si ni erongba lati pari rẹ, ti o si ku ṣaaju iyẹn- erongba rere rẹ yoo de ibi ti o fẹ, eso rẹ yoo si maa ṣan fun un titi di Ọjọ igbedide.",
+    "Ẹni ti o wa ninu harami ti o ba ku, a ki i pari iyoku awọn ilana rẹ fun un, koda ti o ba jẹ ọranyan.",
+    "Ẹkọ ti o dara ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a, nibi ti o ti n so idajọ pọ mọ idi rẹ;",
+    "ki ifọkanbalẹ si i le pọ si, ki a si fi mọ giga Sharia ati bi o ṣe ba ọgbọn mu."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "text": [
+    "Dandan wiwẹ oku, ati pe o jẹ ọranyan ti o ba ti ọdọ apakan to fun gbogbo.",
+    "Ẹtọ wiwẹ fun ẹni ti o wa ninu harami, gẹgẹ bi o ṣe fi rinlẹ ninu hadiisi Abu Ayyub pẹlu.",
+    "Itọju imọtoto oku ati fifọ ọ mọ, nitori pe o pa wọn laṣẹ lati fi ewe sidr si inu omi.",
+    "Pe yiyipada omi pẹlu awọn nnkan mimọ ko yọ omi kuro ninu jijẹ eyi ti n fọ nnkan miiran mọ.",
+    "Dandan fifi aṣọ oku bo oku, ati pe aṣọ oku ṣaaju ẹtọ ẹni ti a jẹ ni gbese, alaṣẹ wasiyya, ati arole.",
+    "Ofin fifi aṣọ harami meji rẹ bo ẹni ti o ku ninu harami.",
+    "Ẹtọ fifi aṣọ isalẹ ati ti oke to ninu aṣọ oku, nipa eyi a mọ pe aṣọ kan ṣoṣo to fun oku.",
+    "Eewọ turari fun ẹni ti o wa ninu harami: laaye tabi oku, ọkunrin tabi obinrin.",
+    "Ofin fifi turari si ara oku ti ko si ninu harami.",
+    "Pe a ko kọ fun ẹni ti o wa ninu harami lati fi ọwọ kan awọn nnkan ti ko si turari ninu wọn: gẹgẹ bii sidr, ushnan, ọṣẹ ti ko ni oorun didun, ati iru wọn.",
+    "Eewọ bibo ori oku ti o wa ninu harami, ati oju fun obinrin niwọn igba ti ko ba si niwaju awọn ọkunrin ti kii ṣe ẹbi rẹ.",
+    "Ọla ẹni ti o ku ninu harami, ati pe iṣẹ rẹ ko ni dawọ duro titi di Ọjọ igbedide, nigba ti a o gbe e dide lori rẹ.",
+    "Pe ẹnikẹni ti o ba bẹrẹ iṣẹ rere kan -bii wiwa imọ tabi jihad, tabi omiran, ti o si ni erongba lati pari rẹ, ti o si ku ṣaaju iyẹn- erongba rere rẹ yoo de ibi ti o fẹ, eso rẹ yoo si maa ṣan fun un titi di Ọjọ igbedide.",
+    "Ẹni ti o wa ninu harami ti o ba ku, a ki i pari iyoku awọn ilana rẹ fun un, koda ti o ba jẹ ọranyan.",
+    "Ẹkọ ti o dara ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a, nibi ti o ti n so idajọ pọ mọ idi rẹ; ki ifọkanbalẹ si i le pọ si, ki a si fi mọ giga Sharia ati bi o ṣe ba ọgbọn mu."
+   ],
+   "backSentences": [
+    "The obligation of washing the dead, and that it is a communal obligation.",
+    "The permissibility of the muhrim washing himself, as it is also established in the hadith of Abu Ayyub.",
+    "Care for the cleanliness and purification of the dead, since he commanded them to put lote-tree leaves with the water.",
+    "That the change of water by pure things does not take the water out of being purifying for other things.",
+    "The obligation of shrouding the dead, and that the shroud comes before the right of the creditor, the executor and the heir.",
+    "The legitimacy of shrouding the muhrim in his two garments of ihram.",
+    "The permissibility of limiting the shroud to the lower and upper garment, and by this it is known that one wrapping is enough for the dead.",
+    "The prohibition of perfume for the muhrim, alive or dead, male or female.",
+    "The legitimacy of perfuming the dead who is not in ihram.",
+    "That the muhrim is not forbidden from touching things in which there is no perfume, such as lote-tree leaves, potash, unscented soap and the like.",
+    "The prohibition of covering the head of the dead muhrim, and the face for the woman, as long as she is not in the presence of men who are strangers to her.",
+    "The merit of one who dies in ihram, and that his deed is not cut off until the Day of Resurrection, when he is raised upon it.",
+    "That whoever starts a righteous deed - seeking knowledge or jihad or other than these, intending to complete it, and dies before that - his good intention reaches its goal, and its fruit continues for him until the Day of Resurrection.",
+    "The muhrim, if he dies, does not have the rest of his rites completed for him, even if it was obligatory.",
+    "The good teaching of the Prophet, peace and blessings of Allah be upon him, as he joins the ruling with its reason;",
+    "so that reassurance in it increases, and by it the loftiness of the Shariah and its agreement with wisdom are known."
+   ],
+   "backTranslation": "The obligation of washing the dead, and that it is a communal obligation. The permissibility of the muhrim washing himself, as it is also established in the hadith of Abu Ayyub. Care for the cleanliness and purification of the dead, since he commanded them to put lote-tree leaves with the water. That the change of water by pure things does not take the water out of being purifying for other things. The obligation of shrouding the dead, and that the shroud comes before the right of the creditor, the executor and the heir. The legitimacy of shrouding the muhrim in his two garments of ihram. The permissibility of limiting the shroud to the lower and upper garment, and by this it is known that one wrapping is enough for the dead. The prohibition of perfume for the muhrim, alive or dead, male or female. The legitimacy of perfuming the dead who is not in ihram. That the muhrim is not forbidden from touching things in which there is no perfume, such as lote-tree leaves, potash, unscented soap and the like. The prohibition of covering the head of the dead muhrim, and the face for the woman, as long as she is not in the presence of men who are strangers to her. The merit of one who dies in ihram, and that his deed is not cut off until the Day of Resurrection, when he is raised upon it. That whoever starts a righteous deed - seeking knowledge or jihad or other than these, intending to complete it, and dies before that - his good intention reaches its goal, and its fruit continues for him until the Day of Resurrection. The muhrim, if he dies, does not have the rest of his rites completed for him, even if it was obligatory. The good teaching of the Prophet, peace and blessings of Allah be upon him, as he joins the ruling with its reason; so that reassurance in it increases, and by it the loftiness of the Shariah and its agreement with wisdom are known.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3184:sharh",
+   "hadith": "3184",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم في الحديث أنه اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ، وذلك لأن الفقراء ليس عندهم ما يطغيهم، فهم متمسكنون خاضعون، ولهذا من تأمل الآيات؛ وجد أن الذين يكذبون الرسل هم الملأ الأشراف والأغنياء، وأن المستضعفين هم الذين يتبعون الرسل، فلهذا كانوا أكثر أهل الجنة.\nوالحديث لا يوجب فضل كل فقير على كل غني، وإنما معناه الفقراء في الجنة أكثر من الأغنياء فأخبر عن ذلك، وليس الفقر أدخلهم الجنة، وإن كان خفف من حسابهم، إنما دخلوا بصلاحهم معه، فالفقير إذا لم يكن صالحاً لا يفضل.\nكما أخبر صلى الله عليه وسلم أنه اطَّلَع في النار فرأى أكثرَ أهلِها النساء؛ وذلك لقيامهن بعادات سيئة تغلب على طباعهن، وتتعلق بهن، من ذلك كُفران العشير وكثرة اللعن.\nفالواجب عليهن أن يحافظن على أمر الدين ليسلمن من النار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3184",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a n sọ ninu hadiisi naa pe oun «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ», iyẹn ri bẹẹ nitori pe awọn talaka ko ni ohun ti yoo mu wọn tayọ ẹnu-aala, nitori naa wọn jẹ onirẹlẹ ati olutẹriba; nitori eyi ẹni ti o ba ronu nipa awọn aayah",
+    "yoo ri i pe awọn ti n pe awọn ojiṣẹ ni opurọ ni awọn agba, awọn ọlọla ati awọn ọlọrọ, ati pe awọn alailera ni awọn ti n tẹle awọn ojiṣẹ, nitori eyi ni wọn fi pọ ju ninu awọn ara Alujanna.",
+    "Hadiisi naa ko sọ pe gbogbo talaka lọla ju gbogbo ọlọrọ lọ, itumọ rẹ nikan ni pe awọn talaka ninu Alujanna pọ ju awọn ọlọrọ lọ, o si sọ nipa iyẹn; kii ṣe aini ni o mu wọn wọ Alujanna, koda ti o ba fuyẹ iṣiro wọn, wọn wọ ọ nikan nipa iwa rere wọn pẹlu rẹ, talaka ti ko ba jẹ ẹni rere ko ni ọla.",
+    "Gẹgẹ bi o ti sọ, ki ikẹ ati ọla Ọlọhun maa ba a, pe oun «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»;",
+    "iyẹn si ri bẹẹ nitori bi wọn ṣe n hu awọn iwa buburu ti o bori iwa abinibi wọn ti o si lẹ mọ wọn, ninu iyẹn ni aimoore si ọkọ ati epe pupọ.",
+    "Nitori naa o jẹ dandan fun wọn lati ṣọ ọrọ ẹsin ki wọn le la kuro ninu Ina."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a n sọ ninu hadiisi naa pe oun «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ», iyẹn ri bẹẹ nitori pe awọn talaka ko ni ohun ti yoo mu wọn tayọ ẹnu-aala, nitori naa wọn jẹ onirẹlẹ ati olutẹriba; nitori eyi ẹni ti o ba ronu nipa awọn aayah yoo ri i pe awọn ti n pe awọn ojiṣẹ ni opurọ ni awọn agba, awọn ọlọla ati awọn ọlọrọ, ati pe awọn alailera ni awọn ti n tẹle awọn ojiṣẹ, nitori eyi ni wọn fi pọ ju ninu awọn ara Alujanna.\n\nHadiisi naa ko sọ pe gbogbo talaka lọla ju gbogbo ọlọrọ lọ, itumọ rẹ nikan ni pe awọn talaka ninu Alujanna pọ ju awọn ọlọrọ lọ, o si sọ nipa iyẹn; kii ṣe aini ni o mu wọn wọ Alujanna, koda ti o ba fuyẹ iṣiro wọn, wọn wọ ọ nikan nipa iwa rere wọn pẹlu rẹ, talaka ti ko ba jẹ ẹni rere ko ni ọla.\n\nGẹgẹ bi o ti sọ, ki ikẹ ati ọla Ọlọhun maa ba a, pe oun «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»; iyẹn si ri bẹẹ nitori bi wọn ṣe n hu awọn iwa buburu ti o bori iwa abinibi wọn ti o si lẹ mọ wọn, ninu iyẹn ni aimoore si ọkọ ati epe pupọ.\n\nNitori naa o jẹ dandan fun wọn lati ṣọ ọrọ ẹsin ki wọn le la kuro ninu Ina.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells in the hadith that he «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ», and that is because the poor have nothing that makes them transgress, so they are humble and submissive; and for this, whoever reflects on the ayat",
+    "finds that those who deny the messengers are the chiefs, the nobles and the rich, and that the weak are those who follow the messengers, and for this they were most of the people of Paradise.",
+    "And the hadith does not make every poor person better than every rich person; its meaning is only that the poor in Paradise are more than the rich, so he told of that; and it is not poverty that brought them into Paradise, even if it lightened their reckoning; they entered only by their righteousness with it, so the poor person, if he is not righteous, is not preferred.",
+    "As he, peace and blessings of Allah be upon him, told that he «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»;",
+    "and that is because of their keeping to bad habits that overcome their natures and cling to them, among them ingratitude to the husband and much cursing.",
+    "So it is obligatory on them to guard the matter of the religion so that they may be safe from the Fire."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells in the hadith that he «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ», and that is because the poor have nothing that makes them transgress, so they are humble and submissive; and for this, whoever reflects on the ayat finds that those who deny the messengers are the chiefs, the nobles and the rich, and that the weak are those who follow the messengers, and for this they were most of the people of Paradise. And the hadith does not make every poor person better than every rich person; its meaning is only that the poor in Paradise are more than the rich, so he told of that; and it is not poverty that brought them into Paradise, even if it lightened their reckoning; they entered only by their righteousness with it, so the poor person, if he is not righteous, is not preferred. As he, peace and blessings of Allah be upon him, told that he «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»; and that is because of their keeping to bad habits that overcome their natures and cling to them, among them ingratitude to the husband and much cursing. So it is obligatory on them to guard the matter of the religion so that they may be safe from the Fire.",
+   "glossaryTerms": [
+    "s.jannah",
+    "s.nabi",
+    "s.nar",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ",
+    "اطَّلَع في النار فرأى أكثرَ أهلِها النساء"
+   ],
+   "keptMore": [
+    {
+     "ar": "اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ",
+     "why": "sentence"
+    },
+    {
+     "ar": "اطَّلَع في النار فرأى أكثرَ أهلِها النساء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3184:benefits",
+   "hadith": "3184",
+   "field": "benefits",
+   "ar": [
+    "أن الفقراء في الجنة أكثر من الأغنياء, والفقير لم يدخل الجنة بسبب فقره, وإنما دخلها بعمله الصالح.",
+    "التحريض على ترك التوسع في الدنيا والاستزادة من متاعها.",
+    "تحريض النساء على المحافظة على أمر الدين ليسلمن من النار, والإخبار بأنهن أكثر أهل النار.",
+    "أن الجنة والنار مخلوقتان موجودتان.",
+    "أن من أساليب الدعوة: الترهيب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3184",
+   "sentences": [
+    "Pe awọn talaka ninu Alujanna pọ ju awọn ọlọrọ lọ, talaka ko wọ Alujanna nitori aini rẹ, ṣugbọn o wọ ọ nipa iṣẹ rere rẹ.",
+    "Igbaniyanju lori fifi gbigbooro ninu ayé ati wiwa afikun ninu igbadun rẹ silẹ.",
+    "Igbaniyanju fun awọn obinrin lori ṣiṣọ ọrọ ẹsin ki wọn le la kuro ninu Ina, ati sisọ pe awọn ni wọn pọ ju ninu awọn ara Ina.",
+    "Pe Alujanna ati Ina ni a ti da, wọn si wa.",
+    "Pe ninu awọn ọna ipepe ni idẹruba."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Pe awọn talaka ninu Alujanna pọ ju awọn ọlọrọ lọ, talaka ko wọ Alujanna nitori aini rẹ, ṣugbọn o wọ ọ nipa iṣẹ rere rẹ.",
+    "Igbaniyanju lori fifi gbigbooro ninu ayé ati wiwa afikun ninu igbadun rẹ silẹ.",
+    "Igbaniyanju fun awọn obinrin lori ṣiṣọ ọrọ ẹsin ki wọn le la kuro ninu Ina, ati sisọ pe awọn ni wọn pọ ju ninu awọn ara Ina.",
+    "Pe Alujanna ati Ina ni a ti da, wọn si wa.",
+    "Pe ninu awọn ọna ipepe ni idẹruba."
+   ],
+   "backSentences": [
+    "That the poor in Paradise are more than the rich, and the poor person did not enter Paradise because of his poverty, but entered it by his righteous deed.",
+    "Urging to leave expanding in this world and seeking more of its enjoyment.",
+    "Urging women to guard the matter of the religion so that they may be safe from the Fire, and telling that they are most of the people of the Fire.",
+    "That Paradise and the Fire are created and exist.",
+    "That among the methods of the call is warning."
+   ],
+   "backTranslation": "That the poor in Paradise are more than the rich, and the poor person did not enter Paradise because of his poverty, but entered it by his righteous deed. Urging to leave expanding in this world and seeking more of its enjoyment. Urging women to guard the matter of the religion so that they may be safe from the Fire, and telling that they are most of the people of the Fire. That Paradise and the Fire are created and exist. That among the methods of the call is warning.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.jannah",
+    "s.nar"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
