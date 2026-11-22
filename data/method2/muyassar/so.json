@@ -14444,6 +14444,93 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:134",
+   "ar": "من يرغب منكم -أيها الناس- في ثواب الدنيا ويعرض عن الآخرة، فعند الله وحده ثواب الدنيا والآخرة، فليطلب من الله وحده خيري الدنيا والآخرة، فهو الذي يملكهما. وكان الله سميعًا لأقوال عباده، بصيرًا بأعمالهم ونياتهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Qofkii idinka mid ah – dadow – doonaya abaalka adduunyada oo ka jeedsada Aakhirada, abaalka adduunyada iyo Aakhiradaba waxaa haya Alle keligiis; ee ha ka doono Alle keligiis khayrka adduunyada iyo Aakhirada, maxaa yeelay isaga ayaa iska leh labadaba.",
+    "Alle wuxuu ahaa mid maqla hadalka addoomihiisa, oo arka camalladooda iyo niyadahooda, wuuna ku abaalmarin doonaa taas."
+   ],
+   "text": "Qofkii idinka mid ah – dadow – doonaya abaalka adduunyada oo ka jeedsada Aakhirada, abaalka adduunyada iyo Aakhiradaba waxaa haya Alle keligiis; ee ha ka doono Alle keligiis khayrka adduunyada iyo Aakhirada, maxaa yeelay isaga ayaa iska leh labadaba. Alle wuxuu ahaa mid maqla hadalka addoomihiisa, oo arka camalladooda iyo niyadahooda, wuuna ku abaalmarin doonaa taas.",
+   "backSentences": [
+    "Whoever among you – O people – wants the reward of this world and turns away from the Hereafter, the reward of this world and of the Hereafter is with Allah alone; so let him seek from Allah alone the good of this world and of the Hereafter, for He is the One who owns both.",
+    "And Allah has been One who hears the words of His servants, and sees their deeds and their intentions, and He will reward them for that."
+   ],
+   "backTranslation": "Whoever among you – O people – wants the reward of this world and turns away from the Hereafter, the reward of this world and of the Hereafter is with Allah alone; so let him seek from Allah alone the good of this world and of the Hereafter, for He is the One who owns both. And Allah has been One who hears the words of His servants, and sees their deeds and their intentions, and He will reward them for that.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:137",
+   "ar": "إن الذين دخلوا في الإيمان، ثم رجعوا عنه إلى الكفر، ثم عادوا إلى الإيمان، ثم رجعوا إلى الكفر مرة أخرى، ثم أصرُّوا على كفرهم واستمروا عليه، لم يكن الله ليغفر لهم، ولا ليدلهم على طريق من طرق الهداية، التي ينجون بها من سوء العاقبة.",
+   "sentences": [
+    "Kuwa iimaanka galay, haddana uga noqday gaalnimo, haddana ku noqday iimaanka, haddana mar kale ku noqday gaalnimo, markaas ku adkaystay gaalnimadooda oo ku sii socday, Alle uma cafin doono, umana tilmaami doono jid ka mid ah jidadka hanuunka ee ay kaga badbaadaan dhammaadka xun."
+   ],
+   "text": "Kuwa iimaanka galay, haddana uga noqday gaalnimo, haddana ku noqday iimaanka, haddana mar kale ku noqday gaalnimo, markaas ku adkaystay gaalnimadooda oo ku sii socday, Alle uma cafin doono, umana tilmaami doono jid ka mid ah jidadka hanuunka ee ay kaga badbaadaan dhammaadka xun.",
+   "backSentences": [
+    "Those who entered into faith, then went back from it to disbelief, then returned to faith, then went back to disbelief once more, then persisted in their disbelief and carried on in it, Allah will not forgive them, nor will He direct them to any way of the ways of guidance by which they would be saved from the evil end."
+   ],
+   "backTranslation": "Those who entered into faith, then went back from it to disbelief, then returned to faith, then went back to disbelief once more, then persisted in their disbelief and carried on in it, Allah will not forgive them, nor will He direct them to any way of the ways of guidance by which they would be saved from the evil end.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:138",
+   "ar": "بشّر -أيها الرسول- المنافقين -وهم الذين يظهرون الإيمان ويبطنون الكفر- بأن لهم عذابًا موجعًا.",
+   "sentences": [
+    "U bishaaree – Rasuulow – munaafiqiinta – waana kuwa muujiya iimaanka oo qarsada gaalnimada – in cadaab xanuun badan u sugan yahay."
+   ],
+   "text": "U bishaaree – Rasuulow – munaafiqiinta – waana kuwa muujiya iimaanka oo qarsada gaalnimada – in cadaab xanuun badan u sugan yahay.",
+   "backSentences": [
+    "Give the tidings – O Messenger – to the hypocrites – and they are those who show faith and hide disbelief – that a painful punishment awaits them."
+   ],
+   "backTranslation": "Give the tidings – O Messenger – to the hypocrites – and they are those who show faith and hide disbelief – that a painful punishment awaits them.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:143",
+   "ar": "إنَّ مِن شأن هؤلاء المنافقين التردد والحَيْرة والاضطراب، لا يستقرون على حال، فلا هم مع المؤمنين ولا هم مع الكافرين. ومن يصرف الله قلبه عن الإيمان به والاستمساك بهديه، فلن تجد له طريقًا إلى الهداية واليقين.",
+   "sentences": [
+    "Waxaa ka mid ah xaalka munaafiqiintan kala wareeg, jaha wareer iyo degganaan la'aan, kumana sugnaadaan xaal, oo ma ahan kuwo la jira mu’miniinta, mana ahan kuwo la jira gaalada.",
+    "Qofkii Alle ka leexiyo qalbigiisa iimaanka uu isaga rumeeyo iyo ku adkaysiga hanuunkiisa, uma heli doontid jid uu ku gaadho hanuunka iyo yaqiinka."
+   ],
+   "text": "Waxaa ka mid ah xaalka munaafiqiintan kala wareeg, jaha wareer iyo degganaan la'aan, kumana sugnaadaan xaal, oo ma ahan kuwo la jira mu’miniinta, mana ahan kuwo la jira gaalada. Qofkii Alle ka leexiyo qalbigiisa iimaanka uu isaga rumeeyo iyo ku adkaysiga hanuunkiisa, uma heli doontid jid uu ku gaadho hanuunka iyo yaqiinka.",
+   "backSentences": [
+    "Part of the state of these hypocrites is wavering, bewilderment and unsteadiness, and they do not stay in one state, so they are neither with the believers nor with the disbelievers.",
+    "And whoever Allah turns his heart away from believing in Him and holding firmly to His guidance, you will not find for him a way to reach guidance and certainty."
+   ],
+   "backTranslation": "Part of the state of these hypocrites is wavering, bewilderment and unsteadiness, and they do not stay in one state, so they are neither with the believers nor with the disbelievers. And whoever Allah turns his heart away from believing in Him and holding firmly to His guidance, you will not find for him a way to reach guidance and certainty.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
