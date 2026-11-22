@@ -5152,6 +5152,519 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3161:benefits",
+   "hadith": "3161",
+   "field": "benefits",
+   "ar": [
+    "أصل الطاعون عذاب ورجز على الأمم السابقة.",
+    "رحمة الله بهذه الأمة الإسلامية وما خصَّها الله من خير فقد جعل الله ما كان عذاباً لغيرها رحمة بها.",
+    "الأجر على ما يصيب العبد من هم وحزن وغم وأذى خاص بأهل الإيمان دون غيرهم.",
+    "لا يقتصر أجر الشهيد على من مات في الحرب، وإنما يشمل أناسا كثيرين.",
+    "من مات بالطاعون صابرًا محتسبًا كان له أجر الشهيد.",
+    "من مات مطعونا أو مبطونا -بسبب مرض في البطن- أو غريقا أو النفساء ممن عدَّهم الإسلام في زمرة الشهداء لا يعاملون معاملة شهيد الحرب بل لهم أجر الشهداء.",
+    "إذا وقع الطاعون بأرض والعبد فيها، فلا يجوز له الخروج منها، بل عليه أن يبقى فيها محتسبا راضيا بأمر الله وقدره.",
+    "حرص الإسلام على محاصرة الأمراض الخبيثة والمعدية وعدم انتشارها، وهذا هو مبدأ \"الحَجر الصحي\"."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3161",
+   "sentences": [
+    "د طاعون اصل په پخوانیو امتونو باندې عذاب او سزا وه.",
+    "پر دې اسلامي امت د الله رحمت او هغه خیر چې الله دې ته ځانګړی کړی، ځکه الله هغه څه چې د نورو لپاره عذاب و، د دې لپاره رحمت وګرځاوه.",
+    "په هغه څه چې بنده ته رسیږي لکه اندېښنه، غم، خپګان او ځور، ثواب یوازې د ایمان والو لپاره ځانګړی دی، نه د نورو لپاره.",
+    "د شهید ثواب یوازې په هغه چا پورې محدود نه دی چې په جګړه کې مړ شي، بلکې ډېر خلک رانغاړي.",
+    "څوک چې په طاعون مړ شي په داسې حال کې چې صبر کوونکی وي او د ثواب هیله لري، د شهید ثواب لري.",
+    "څوک چې په طاعون یا د ګېډې په ناروغۍ -د ګېډې د یوې ناروغۍ له امله- مړ شي یا ډوب شي یا هغه ښځه چې د زېږون له امله مړه شي، له هغو څخه چې اسلام د شهیدانو په ډله کې شمېرلي، له هغوی سره د جګړې د شهید په څېر چلند نه کېږي، بلکې د شهیدانو ثواب لري.",
+    "که طاعون په یوه ځمکه کې پېښ شي او بنده په کې وي، نو له هغې څخه وتل ورته روا نه دي، بلکې پر هغه لازم دي چې د ثواب په هیله او د الله په امر او تقدیر راضي په کې پاتې شي.",
+    "د اسلام هڅه د خبیثو او ساري ناروغیو د محاصرې او نه خپرېدو لپاره، او دا د \"روغتیايي قرنطین\" اصل دی."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "د طاعون اصل په پخوانیو امتونو باندې عذاب او سزا وه.",
+    "پر دې اسلامي امت د الله رحمت او هغه خیر چې الله دې ته ځانګړی کړی، ځکه الله هغه څه چې د نورو لپاره عذاب و، د دې لپاره رحمت وګرځاوه.",
+    "په هغه څه چې بنده ته رسیږي لکه اندېښنه، غم، خپګان او ځور، ثواب یوازې د ایمان والو لپاره ځانګړی دی، نه د نورو لپاره.",
+    "د شهید ثواب یوازې په هغه چا پورې محدود نه دی چې په جګړه کې مړ شي، بلکې ډېر خلک رانغاړي.",
+    "څوک چې په طاعون مړ شي په داسې حال کې چې صبر کوونکی وي او د ثواب هیله لري، د شهید ثواب لري.",
+    "څوک چې په طاعون یا د ګېډې په ناروغۍ -د ګېډې د یوې ناروغۍ له امله- مړ شي یا ډوب شي یا هغه ښځه چې د زېږون له امله مړه شي، له هغو څخه چې اسلام د شهیدانو په ډله کې شمېرلي، له هغوی سره د جګړې د شهید په څېر چلند نه کېږي، بلکې د شهیدانو ثواب لري.",
+    "که طاعون په یوه ځمکه کې پېښ شي او بنده په کې وي، نو له هغې څخه وتل ورته روا نه دي، بلکې پر هغه لازم دي چې د ثواب په هیله او د الله په امر او تقدیر راضي په کې پاتې شي.",
+    "د اسلام هڅه د خبیثو او ساري ناروغیو د محاصرې او نه خپرېدو لپاره، او دا د \"روغتیايي قرنطین\" اصل دی."
+   ],
+   "backSentences": [
+    "The origin of plague is a torment and punishment upon the earlier nations.",
+    "Allah's mercy to the Islamic ummah and the good Allah singled it out with, for Allah made what was a torment for others a mercy for it.",
+    "The reward for what befalls the servant of worry, grief, sorrow and harm is particular to the people of faith and not others.",
+    "The reward of the martyr is not limited to the one who dies in war; rather it includes many people.",
+    "Whoever dies of plague, patient and hoping for the reward, has the reward of the martyr.",
+    "Whoever dies of plague or of the belly - because of an illness in the belly - or drowned, or the woman dying after childbirth, among those Islam counted in the group of martyrs, are not treated as the martyr of war, but they have the reward of martyrs.",
+    "If plague falls in a land while the servant is in it, it is not permitted for him to leave it; rather he must stay in it hoping for the reward, content with the command of Allah and His decree.",
+    "Islam's eagerness to contain malignant and contagious diseases and that they not spread, and this is the principle of \"health quarantine\"."
+   ],
+   "backTranslation": "The origin of plague is a torment and punishment upon the earlier nations. Allah's mercy to the Islamic ummah and the good Allah singled it out with, for Allah made what was a torment for others a mercy for it. The reward for what befalls the servant of worry, grief, sorrow and harm is particular to the people of faith and not others. The reward of the martyr is not limited to the one who dies in war; rather it includes many people. Whoever dies of plague, patient and hoping for the reward, has the reward of the martyr. Whoever dies of plague or of the belly - because of an illness in the belly - or drowned, or the woman dying after childbirth, among those Islam counted in the group of martyrs, are not treated as the martyr of war, but they have the reward of martyrs. If plague falls in a land while the servant is in it, it is not permitted for him to leave it; rather he must stay in it hoping for the reward, content with the command of Allah and His decree. Islam's eagerness to contain malignant and contagious diseases and that they not spread, and this is the principle of \"health quarantine\".",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.iman",
+    "s.islam",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3162:sharh",
+   "hadith": "3162",
+   "field": "sharh",
+   "ar": "يخبر النبي -عليه السلام- في هذا الحديث القدسي، أنَّ من ابتلي بفقد حبيبه من قريب ونحو ذلك إذا صبر الإنسان على قبض من يصطفيه الإنسان ويختاره ويرى أنه ذو صلة منه قوية، من ولد، أو أخ، أو عم، أو أب، أو أم، أو صديق، إذا أخذه الله عز وجل ثم احتسبه الإنسان فليس له جزاء إلا الجنة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3162",
+   "sentences": [
+    "نبي علیه السلام په دې قدسي حدیث کې خبر ورکوي چې څوک د خپل یو خوږ لکه نږدې خپلوان او داسې نورو په له لاسه ورکولو ازمویل شي، که انسان د هغه چا په اخیستلو صبر وکړي چې غوره کوي یې او خوښوي یې او ګڼي چې له ده سره قوي اړیکه لري، لکه زوی، یا ورور، یا تره، یا پلار، یا مور، یا ملګری، کله چې الله عزوجل هغه واخلي او بیا انسان د هغه ثواب هیله وکړي، نو له جنت پرته بله بدله نه لري."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي علیه السلام په دې قدسي حدیث کې خبر ورکوي چې څوک د خپل یو خوږ لکه نږدې خپلوان او داسې نورو په له لاسه ورکولو ازمویل شي، که انسان د هغه چا په اخیستلو صبر وکړي چې غوره کوي یې او خوښوي یې او ګڼي چې له ده سره قوي اړیکه لري، لکه زوی، یا ورور، یا تره، یا پلار، یا مور، یا ملګری، کله چې الله عزوجل هغه واخلي او بیا انسان د هغه ثواب هیله وکړي، نو له جنت پرته بله بدله نه لري.",
+   "backSentences": [
+    "The Prophet, peace be upon him, tells in this hadith qudsi that whoever is tried with the loss of one he loves, a relative and the like: if the person is patient at the taking of the one he chooses and selects and sees as having a strong tie to him, such as a child, or a brother, or an uncle, or a father, or a mother, or a friend, if Allah, Mighty and Majestic, takes him and the person then hopes for its reward, he has no recompense but Paradise."
+   ],
+   "backTranslation": "The Prophet, peace be upon him, tells in this hadith qudsi that whoever is tried with the loss of one he loves, a relative and the like: if the person is patient at the taking of the one he chooses and selects and sees as having a strong tie to him, such as a child, or a brother, or an uncle, or a father, or a mother, or a friend, if Allah, Mighty and Majestic, takes him and the person then hopes for its reward, he has no recompense but Paradise.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.jannah",
+    "s.nabi"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3162:benefits",
+   "hadith": "3162",
+   "field": "benefits",
+   "ar": [
+    "أن من صبر على المصيبة واحتسب ثوابها عند الله -تعالى-، فإن جزاءه الجنة.",
+    "أن من أعظم المصائب التي تنزل بالإنسان فقد الأحبة.",
+    "أن الكافر مهما عمل من عمل صالح، فليس له به عند الله شيء، لعدم الإيمان.",
+    "يوفى الصابرون أجرهم بغير حساب وخاتمة ذلك دخول الجنة.",
+    "فضيلة الصبر على قبض الحبيب من الدنيا، وأن الله -عز وجل- يجازي الإنسان إذا صبر على ذلك رجاء ما عند الله الجنة.",
+    "في الحديث دليل على سعة فضل الله -سبحانه وتعالى- وكرمه على عباده، فإن الملك ملكه، والأمر أمره، ومع ذلك فإذا قبض الله صفي الإنسان واحتسب، فإن له هذا الجزاء العظيم.",
+    "الإشارة إلى أفعال الله، من قوله: \"إذا قبضت صفيه\"."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3162",
+   "sentences": [
+    "دا چې څوک پر مصیبت صبر وکړي او د هغه ثواب د الله تعالی په وړاندې وغواړي، بدله یې جنت دی.",
+    "دا چې تر ټولو لویو مصیبتونو څخه چې پر انسان نازلېږي، د خوږو له لاسه ورکول دي.",
+    "دا چې کافر هر څومره نېک عمل وکړي، د ایمان د نشتوالي له امله یې د الله په وړاندې څه نه لري.",
+    "(یوفی الصابرون اجرهم بغیر حساب) [39:10]، او د دې پای جنت ته ننوتل دي.",
+    "د دنیا څخه د خوږ د اخیستلو پر وخت د صبر فضیلت، او دا چې الله عزوجل انسان ته بدله ورکوي که چېرې پر هغه صبر وکړي او د هغه څه هیله ولري چې د الله سره دي، چې هغه جنت دی.",
+    "په حدیث کې د الله سبحانه د فضل پر پراخوالي او پر خپلو بندګانو د هغه پر کرم دلیل دی، ځکه پاچاهي د هغه پاچاهي ده، او امر د هغه امر دی، سره له دې هم کله چې الله د انسان غوره کړی خوږ واخلي او هغه د ثواب هیله وکړي، نو دا لویه بدله لري.",
+    "د الله افعالو ته اشاره، د هغه له دې وینا څخه: «إذا قبضت صفيه»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "دا چې څوک پر مصیبت صبر وکړي او د هغه ثواب د الله تعالی په وړاندې وغواړي، بدله یې جنت دی.",
+    "دا چې تر ټولو لویو مصیبتونو څخه چې پر انسان نازلېږي، د خوږو له لاسه ورکول دي.",
+    "دا چې کافر هر څومره نېک عمل وکړي، د ایمان د نشتوالي له امله یې د الله په وړاندې څه نه لري.",
+    "(یوفی الصابرون اجرهم بغیر حساب) [39:10]، او د دې پای جنت ته ننوتل دي.",
+    "د دنیا څخه د خوږ د اخیستلو پر وخت د صبر فضیلت، او دا چې الله عزوجل انسان ته بدله ورکوي که چېرې پر هغه صبر وکړي او د هغه څه هیله ولري چې د الله سره دي، چې هغه جنت دی.",
+    "په حدیث کې د الله سبحانه د فضل پر پراخوالي او پر خپلو بندګانو د هغه پر کرم دلیل دی، ځکه پاچاهي د هغه پاچاهي ده، او امر د هغه امر دی، سره له دې هم کله چې الله د انسان غوره کړی خوږ واخلي او هغه د ثواب هیله وکړي، نو دا لویه بدله لري.",
+    "د الله افعالو ته اشاره، د هغه له دې وینا څخه: «إذا قبضت صفيه»."
+   ],
+   "backSentences": [
+    "Whoever is patient with the calamity and hopes for its reward from Allah the Exalted, his recompense is Paradise.",
+    "Among the greatest calamities that befall a person is the loss of loved ones.",
+    "The disbeliever, whatever righteous deed he does, has nothing for it with Allah, because of the absence of faith.",
+    "(the transliteration of the part of 39:10, «the patient will be given their reward without account») [39:10], and the end of that is entering Paradise.",
+    "The merit of patience at the taking of the loved one from this world, and that Allah, Mighty and Majestic, rewards a person if he is patient at that, hoping for what is with Allah, which is Paradise.",
+    "In the hadith is evidence of the vastness of the bounty of Allah, Glorified and Exalted is He, and His generosity to His servants, for the dominion is His dominion and the command is His command, and yet if Allah takes the one the person chose and he hopes for the reward, he has this great recompense.",
+    "The indication of the acts of Allah, from His saying: «إذا قبضت صفيه»."
+   ],
+   "backTranslation": "Whoever is patient with the calamity and hopes for its reward from Allah the Exalted, his recompense is Paradise. Among the greatest calamities that befall a person is the loss of loved ones. The disbeliever, whatever righteous deed he does, has nothing for it with Allah, because of the absence of faith. (the transliteration of the part of 39:10, «the patient will be given their reward without account») [39:10], and the end of that is entering Paradise. The merit of patience at the taking of the loved one from this world, and that Allah, Mighty and Majestic, rewards a person if he is patient at that, hoping for what is with Allah, which is Paradise. In the hadith is evidence of the vastness of the bounty of Allah, Glorified and Exalted is He, and His generosity to His servants, for the dominion is His dominion and the command is His command, and yet if Allah takes the one the person chose and he hopes for the reward, he has this great recompense. The indication of the acts of Allah, from His saying: «إذا قبضت صفيه».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.dunya",
+    "s.iman",
+    "s.jannah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "إذا قبضت صفيه"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3165:sharh",
+   "hadith": "3165",
+   "field": "sharh",
+   "ar": "يسأل النبي صلى الله عليه وسلم الصحابة رضوان الله عليهم فيقول: \"أتدرون من المفلس\". فأخبروه بما هو معروف بين الناس، فقالوا: هو الفقير الذي ليس عنده نقود ولا متاع. \nفأخبرهم النبي صلى الله عليه وسلم أن المفلس من هذه الامة من يأتي يوم القيامة بحسنات عظيمة، وأعمال صالحات كثيرة من صلاة وصيام وزكاة، فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا، والناس يريدون أن يأخذوا حقهم؛ فما لا يأخذونه في الدنيا يأخذونه في الآخرة، فيقتص لهم منه؛ فيأخذ هذا من حسناته، وهذا من حسناته، وهذا من حسناته بالعدل والقصاص بالحق، فإن فنيت حسناته أخذ من سيئاتهم فطرحت عليه، ثم طرح في النار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3165",
+   "sentences": [
+    "نبي صلی الله علیه وسلم له صحابه وو رضي الله عنهم څخه پوښتنه کوي او وايي: «أتدرون من المفلس».",
+    "هغوی ورته هغه څه وویل چې د خلکو ترمنځ پېژندل شوي وو، ویې ویل: هغه فقیر دی چې نه پیسې لري او نه سامان.",
+    "نو نبي صلی الله علیه وسلم ورته خبر ورکړ چې د دې امت مفلس «من يأتي يوم القيامة» له لویو نېکیو او ډېرو نېکو عملونو سره لکه «صلاة وصيام وزكاة»، «فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا»، او خلک غواړي خپل حق واخلي؛",
+    "هغه څه چې په دنیا کې یې نه اخلي په آخرت کې یې اخلي، او له هغه څخه ورته قصاص اخیستل کېږي؛",
+    "نو اخیستل کېږي «هذا من حسناته، وهذا من حسناته، وهذا من حسناته» په عدل او په حقه قصاص سره، «فإن فنيت حسناته» د هغوی له ګناهونو اخیستل کېږي «فطرحت عليه، ثم طرح في النار»."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "نبي صلی الله علیه وسلم له صحابه وو رضي الله عنهم څخه پوښتنه کوي او وايي: «أتدرون من المفلس». هغوی ورته هغه څه وویل چې د خلکو ترمنځ پېژندل شوي وو، ویې ویل: هغه فقیر دی چې نه پیسې لري او نه سامان.\n\nنو نبي صلی الله علیه وسلم ورته خبر ورکړ چې د دې امت مفلس «من يأتي يوم القيامة» له لویو نېکیو او ډېرو نېکو عملونو سره لکه «صلاة وصيام وزكاة»، «فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا»، او خلک غواړي خپل حق واخلي؛ هغه څه چې په دنیا کې یې نه اخلي په آخرت کې یې اخلي، او له هغه څخه ورته قصاص اخیستل کېږي؛ نو اخیستل کېږي «هذا من حسناته، وهذا من حسناته، وهذا من حسناته» په عدل او په حقه قصاص سره، «فإن فنيت حسناته» د هغوی له ګناهونو اخیستل کېږي «فطرحت عليه، ثم طرح في النار».",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, asks the Companions, may Allah be pleased with them, saying: «أتدرون من المفلس».",
+    "So they told him what was known among people, and they said: It is the poor man who has neither money nor goods.",
+    "So the Prophet, peace and blessings of Allah be upon him, told them that the bankrupt of the ummah is «من يأتي يوم القيامة» bringing great good deeds and many righteous works of «صلاة وصيام وزكاة», «فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا», and the people want to take their right;",
+    "What they do not take in this world they take in the Hereafter, and retribution is taken from him for them;",
+    "So there is taken «هذا من حسناته، وهذا من حسناته، وهذا من حسناته» with justice and rightful retribution, «فإن فنيت حسناته» there is taken from their bad deeds «فطرحت عليه، ثم طرح في النار»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, asks the Companions, may Allah be pleased with them, saying: «أتدرون من المفلس». So they told him what was known among people, and they said: It is the poor man who has neither money nor goods. So the Prophet, peace and blessings of Allah be upon him, told them that the bankrupt of the ummah is «من يأتي يوم القيامة» bringing great good deeds and many righteous works of «صلاة وصيام وزكاة», «فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا», and the people want to take their right; What they do not take in this world they take in the Hereafter, and retribution is taken from him for them; So there is taken «هذا من حسناته، وهذا من حسناته، وهذا من حسناته» with justice and rightful retribution, «فإن فنيت حسناته» there is taken from their bad deeds «فطرحت عليه، ثم طرح في النار».",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أتدرون من المفلس",
+    "من يأتي يوم القيامة",
+    "صلاة وصيام وزكاة",
+    "فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا",
+    "هذا من حسناته، وهذا من حسناته، وهذا من حسناته",
+    "فإن فنيت حسناته",
+    "فطرحت عليه، ثم طرح في النار"
+   ],
+   "keptMore": [
+    {
+     "ar": "من يأتي يوم القيامة",
+     "why": "sentence"
+    },
+    {
+     "ar": "صلاة وصيام وزكاة",
+     "why": "sentence"
+    },
+    {
+     "ar": "فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا",
+     "why": "sentence"
+    },
+    {
+     "ar": "هذا من حسناته، وهذا من حسناته، وهذا من حسناته",
+     "why": "sentence"
+    },
+    {
+     "ar": "فإن فنيت حسناته",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3165:benefits",
+   "hadith": "3165",
+   "field": "benefits",
+   "ar": [
+    "التحذير من الوقوع في المحرمات؛ وخاصة ما يتعلق بحقوق العباد المادية والمعنوية.",
+    "الوقوع في المحرمات؛ وخاصة ظلم الناس والاعتداء عليهم يفسد الأعمال الصالحة ويضيع على الفاعل أجرها ونفعها يوم القيامة.",
+    "استعمال طريقة المحاورة والاستجواب التي تشوق السامع وتلفت نظره وتثير اهتمامه؛ وخاصة في التربية والتوجيه.",
+    "الإفلاس الحقيقي هو خسران النفس والأهل يوم القيامة.",
+    "معاملة الله للخلق قائمة على العدل والحق."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3165",
+   "sentences": [
+    "په حرامو کې له لوېدو څخه خبرداری؛",
+    "په ځانګړي ډول هغه څه چې د بندګانو له مادي او معنوي حقونو سره تړاو لري.",
+    "په حرامو کې لوېدل؛",
+    "په ځانګړي ډول پر خلکو ظلم او پر هغوی تېری، نېک عملونه خرابوي او د کوونکي څخه یې د قیامت په ورځ ثواب او ګټه ضایع کوي.",
+    "د خبرو اترو او پوښتنې د طریقې کارول چې اورېدونکی شوقي کوي، پام یې راکاږي او علاقه یې راپاروي؛",
+    "په ځانګړي ډول په روزنه او لارښوونه کې.",
+    "رښتینی افلاس د قیامت په ورځ د ځان او کورنۍ تاوان دی.",
+    "له مخلوق سره د الله چلند پر عدل او حق ولاړ دی."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    6,
+    7
+   ],
+   "text": [
+    "په حرامو کې له لوېدو څخه خبرداری؛ په ځانګړي ډول هغه څه چې د بندګانو له مادي او معنوي حقونو سره تړاو لري.",
+    "په حرامو کې لوېدل؛ په ځانګړي ډول پر خلکو ظلم او پر هغوی تېری، نېک عملونه خرابوي او د کوونکي څخه یې د قیامت په ورځ ثواب او ګټه ضایع کوي.",
+    "د خبرو اترو او پوښتنې د طریقې کارول چې اورېدونکی شوقي کوي، پام یې راکاږي او علاقه یې راپاروي؛ په ځانګړي ډول په روزنه او لارښوونه کې.",
+    "رښتینی افلاس د قیامت په ورځ د ځان او کورنۍ تاوان دی.",
+    "له مخلوق سره د الله چلند پر عدل او حق ولاړ دی."
+   ],
+   "backSentences": [
+    "The warning against falling into forbidden things;",
+    "especially what relates to the rights of servants, material and moral.",
+    "Falling into forbidden things;",
+    "especially wronging people and transgressing against them, spoils righteous deeds and makes the doer lose their reward and benefit on the Day of Resurrection.",
+    "Using the method of dialogue and questioning, which makes the listener eager, draws his attention and arouses his interest;",
+    "especially in upbringing and guidance.",
+    "True bankruptcy is the loss of oneself and one's family on the Day of Resurrection.",
+    "Allah's dealing with creation is founded on justice and truth."
+   ],
+   "backTranslation": "The warning against falling into forbidden things; especially what relates to the rights of servants, material and moral. Falling into forbidden things; especially wronging people and transgressing against them, spoils righteous deeds and makes the doer lose their reward and benefit on the Day of Resurrection. Using the method of dialogue and questioning, which makes the listener eager, draws his attention and arouses his interest; especially in upbringing and guidance. True bankruptcy is the loss of oneself and one's family on the Day of Resurrection. Allah's dealing with creation is founded on justice and truth.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.qiyamah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3166:sharh",
+   "hadith": "3166",
+   "field": "sharh",
+   "ar": "جلس النبي صلى الله عليه وسلم مع أصحابه في خيمة صغيرة، وكانوا قرابة أربعين رجلاً، فسألهم صلى الله عليه وسلم : هل ترضون أن تكونوا ربع أهل الجنة؟ قالوا: نعم، فقال: هل ترضون أن تكونوا ثلث أهل الجنة؟ قالوا: نعم، فأقسم النبي صلى الله عليه وسلم بربه ثم قال: إني لأرجو أن تكونوا نصف أهل الجنة، والنصف الآخر من سائر الأمم، فإن الجنة لا يدخلها إلا مسلم فلا يدخلها كافر، وما أنتم في أهل الشرك من سائر الأمم إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض، والشك من الراوي.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3166",
+   "sentences": [
+    "نبي صلی الله علیه وسلم له خپلو ملګرو سره په یوه کوچنۍ خیمه کې کېناست، او هغوی شاوخوا څلوېښت سړي وو، نو صلی الله علیه وسلم ترې وپوښتل: آیا «ترضون أن تكونوا ربع أهل الجنة»؟",
+    "ویې ویل: هو، نو ویې ویل: آیا «ترضون أن تكونوا ثلث أهل الجنة»؟",
+    "ویې ویل: هو، نو نبي صلی الله علیه وسلم په خپل رب قسم وکړ بیا یې وویل: «إني لأرجو أن تكونوا نصف أهل الجنة»، او بله نیمایي له نورو امتونو څخه ده، ځکه «الجنة لا يدخلها إلا مسلم»، کافر نه ورننوځي، «وما أنتم في أهل الشرك» د نورو امتونو «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض»، او شک له راوي څخه دی."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي صلی الله علیه وسلم له خپلو ملګرو سره په یوه کوچنۍ خیمه کې کېناست، او هغوی شاوخوا څلوېښت سړي وو، نو صلی الله علیه وسلم ترې وپوښتل: آیا «ترضون أن تكونوا ربع أهل الجنة»؟ ویې ویل: هو، نو ویې ویل: آیا «ترضون أن تكونوا ثلث أهل الجنة»؟ ویې ویل: هو، نو نبي صلی الله علیه وسلم په خپل رب قسم وکړ بیا یې وویل: «إني لأرجو أن تكونوا نصف أهل الجنة»، او بله نیمایي له نورو امتونو څخه ده، ځکه «الجنة لا يدخلها إلا مسلم»، کافر نه ورننوځي، «وما أنتم في أهل الشرك» د نورو امتونو «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض»، او شک له راوي څخه دی.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, sat with his companions inside a small tent, and they were about forty men, and he asked them, peace and blessings of Allah be upon him: Do «ترضون أن تكونوا ربع أهل الجنة»?",
+    "They said: Yes; so he said: Do «ترضون أن تكونوا ثلث أهل الجنة»?",
+    "They said: Yes; so the Prophet, peace and blessings of Allah be upon him, swore by his Lord, then said: «إني لأرجو أن تكونوا نصف أهل الجنة», and the other half from the other nations, for «الجنة لا يدخلها إلا مسلم», and a disbeliever does not enter it, «وما أنتم في أهل الشرك» of the other nations «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض», and the doubt is from the narrator."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, sat with his companions inside a small tent, and they were about forty men, and he asked them, peace and blessings of Allah be upon him: Do «ترضون أن تكونوا ربع أهل الجنة»? They said: Yes; so he said: Do «ترضون أن تكونوا ثلث أهل الجنة»? They said: Yes; so the Prophet, peace and blessings of Allah be upon him, swore by his Lord, then said: «إني لأرجو أن تكونوا نصف أهل الجنة», and the other half from the other nations, for «الجنة لا يدخلها إلا مسلم», and a disbeliever does not enter it, «وما أنتم في أهل الشرك» of the other nations «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض», and the doubt is from the narrator.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ترضون أن تكونوا ربع أهل الجنة",
+    "ترضون أن تكونوا ثلث أهل الجنة",
+    "إني لأرجو أن تكونوا نصف أهل الجنة",
+    "الجنة لا يدخلها إلا مسلم",
+    "وما أنتم في أهل الشرك",
+    "إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض"
+   ],
+   "keptMore": [
+    {
+     "ar": "ترضون أن تكونوا ربع أهل الجنة",
+     "why": "speech"
+    },
+    {
+     "ar": "ترضون أن تكونوا ثلث أهل الجنة",
+     "why": "speech"
+    },
+    {
+     "ar": "الجنة لا يدخلها إلا مسلم",
+     "why": "sentence"
+    },
+    {
+     "ar": "وما أنتم في أهل الشرك",
+     "why": "speech"
+    },
+    {
+     "ar": "إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3166:benefits",
+   "hadith": "3166",
+   "field": "benefits",
+   "ar": [
+    "جواز التدرج وتكرار البشارة مرة بعد مرة ليكون أدعى لتجديد الشكر مرة بعد مرة.",
+    "المسلمون من أمة محمد -صلى الله عليه وسلم- هم أكثر أهل الجنة، وهذا دليل على مكانة هذه الأمة.",
+    "لا يدخل الجنة إلا نفس مسلمة مؤمنة.",
+    "جواز الحلف بغير استحلاف؛ لتأكيد الحديث باليمين.",
+    "استحباب ضرب المثل لتقريب الفهم للسامعين.",
+    "قال العلماء: كل رجاء جاء عن الله تعالى أو عن النبي -صلى الله عليه وسلم- فهو كائن."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3166",
+   "sentences": [
+    "په تدریج او د زېري د بیا بیا تکرار جواز، تر څو د شکر د بیا بیا تازه کولو لپاره ډېر بلونکی وي.",
+    "د محمد صلی الله علیه وسلم د امت مسلمانان د جنت د اوسېدونکو ډېری برخه ده، او دا د دې امت پر مقام دلیل دی.",
+    "«لا يدخل الجنة إلا نفس مسلمة» چې مؤمنه وي.",
+    "له غوښتنې پرته د قسم کولو جواز؛",
+    "د خبرې د ټینګولو لپاره په قسم سره.",
+    "اورېدونکو ته د پوهې د نږدې کولو لپاره د مثال راوړلو مستحب والی.",
+    "علماوو ویلي دي: هره هیله چې د الله تعالی یا د نبي صلی الله علیه وسلم له خوا راغلې وي، هغه به کېږي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "text": [
+    "په تدریج او د زېري د بیا بیا تکرار جواز، تر څو د شکر د بیا بیا تازه کولو لپاره ډېر بلونکی وي.",
+    "د محمد صلی الله علیه وسلم د امت مسلمانان د جنت د اوسېدونکو ډېری برخه ده، او دا د دې امت پر مقام دلیل دی.",
+    "«لا يدخل الجنة إلا نفس مسلمة» چې مؤمنه وي.",
+    "له غوښتنې پرته د قسم کولو جواز؛ د خبرې د ټینګولو لپاره په قسم سره.",
+    "اورېدونکو ته د پوهې د نږدې کولو لپاره د مثال راوړلو مستحب والی.",
+    "علماوو ویلي دي: هره هیله چې د الله تعالی یا د نبي صلی الله علیه وسلم له خوا راغلې وي، هغه به کېږي."
+   ],
+   "backSentences": [
+    "The permissibility of going in stages and repeating the glad tidings time after time, so that it more strongly calls for renewing thanks time after time.",
+    "Most of the people of Paradise are the Muslims of the ummah of Muhammad, peace and blessings of Allah be upon him, and this is evidence of the standing of the ummah.",
+    "«لا يدخل الجنة إلا نفس مسلمة» who is a believer.",
+    "The permissibility of swearing without being asked to swear;",
+    "to strengthen the speech with the oath.",
+    "The recommendation of striking parables to bring understanding near to the listeners.",
+    "The scholars said: every hope that came from Allah the Exalted or from the Prophet, peace and blessings of Allah be upon him, will come to be."
+   ],
+   "backTranslation": "The permissibility of going in stages and repeating the glad tidings time after time, so that it more strongly calls for renewing thanks time after time. Most of the people of Paradise are the Muslims of the ummah of Muhammad, peace and blessings of Allah be upon him, and this is evidence of the standing of the ummah. «لا يدخل الجنة إلا نفس مسلمة» who is a believer. The permissibility of swearing without being asked to swear; to strengthen the speech with the oath. The recommendation of striking parables to bring understanding near to the listeners. The scholars said: every hope that came from Allah the Exalted or from the Prophet, peace and blessings of Allah be upon him, will come to be.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "لا يدخل الجنة إلا نفس مسلمة"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يدخل الجنة إلا نفس مسلمة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3167:sharh",
+   "hadith": "3167",
+   "field": "sharh",
+   "ar": "في الحديث أمر(ألظوا)، بمعنى: الزموا هذه الدعوة وأكثروا منها، فالمراد: داوموا على قولكم ذلك في دعائكم واجعلوه على لسانكم \nوقد اشتمل على اسم من أسماء الله قيل إنه الاسم الأعظم، لكونه يشمل جميع صفات الربوبية والألوهية.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3167",
+   "sentences": [
+    "په حدیث کې امر («ألظوا») دی، په دې معنی: دا دعا ټینګه ونیسئ او ډېره یې کړئ، مطلب دا دی: په خپلو دعاګانو کې دا ویلو ته دوام ورکړئ او پر خپلو ژبو یې وګرځوئ",
+    "دا د الله له نومونو څخه یو نوم رانغاړي چې ویل شوي دي دا اسم اعظم دی، ځکه چې د ربوبیت او الوهیت ټول صفتونه رانغاړي."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "په حدیث کې امر («ألظوا») دی، په دې معنی: دا دعا ټینګه ونیسئ او ډېره یې کړئ، مطلب دا دی: په خپلو دعاګانو کې دا ویلو ته دوام ورکړئ او پر خپلو ژبو یې وګرځوئ\n\nدا د الله له نومونو څخه یو نوم رانغاړي چې ویل شوي دي دا اسم اعظم دی، ځکه چې د ربوبیت او الوهیت ټول صفتونه رانغاړي.",
+   "backSentences": [
+    "In the hadith is a command («ألظوا»), meaning: hold to this supplication and do it much; what is meant is: keep saying that when you supplicate and make it be on your tongue",
+    "It contains one of the names of Allah, said to be the Greatest Name, since it includes all the attributes of lordship and divinity."
+   ],
+   "backTranslation": "In the hadith is a command («ألظوا»), meaning: hold to this supplication and do it much; what is meant is: keep saying that when you supplicate and make it be on your tongue It contains one of the names of Allah, said to be the Greatest Name, since it includes all the attributes of lordship and divinity.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [
+    "ألظوا"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3167:benefits",
+   "hadith": "3167",
+   "field": "benefits",
+   "ar": [
+    "الحث على الإكثار من الدعاء بهذه الكلمات الواردة؛ لما فيها من الثناء التام لله -تعالى- ووصفه بصفات الكمال.",
+    "من آداب الدعاء الثناء على الله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3167",
+   "sentences": [
+    "په دې راغلو کلماتو سره د ډېرې دعا کولو هڅونه؛",
+    "ځکه په دې کې د الله تعالی بشپړه ستاینه او د کمال په صفتونو د هغه توصیف دی.",
+    "د دعا له آدابو څخه پر الله ثنا ویل دي."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "په دې راغلو کلماتو سره د ډېرې دعا کولو هڅونه؛ ځکه په دې کې د الله تعالی بشپړه ستاینه او د کمال په صفتونو د هغه توصیف دی.",
+    "د دعا له آدابو څخه پر الله ثنا ویل دي."
+   ],
+   "backSentences": [
+    "Encouragement to supplicate much with these reported words;",
+    "for they contain the complete praise of Allah the Exalted and describing Him with the attributes of perfection.",
+    "Among the manners of supplication is praising Allah."
+   ],
+   "backTranslation": "Encouragement to supplicate much with these reported words; for they contain the complete praise of Allah the Exalted and describing Him with the attributes of perfection. Among the manners of supplication is praising Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -5630,6 +6143,10 @@
   {
    "id": "3139:sharh",
    "reason": "Sentence 13 brings the Prophet's own words in another narration («إنَّ جبريل أخبرني أنه ليس امرأة من نساء المسلمين أعظم ذرية منك فلا تكوني أدنى امرأة منهن صبرًا»), a hadith with no number in our data: translating it would translate a hadith; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3161:sharh",
+   "reason": "Sentence 3 brings, in quotation marks, the Prophet's words in the narration of Abd al-Rahman ibn Awf («إذا سمعتم به بأرض فلا تقدموا عليه، وإذا وقع بأرض وأنتم بها فلا تخرجوا فراراً منه»), which stands word for word in no HadeethEnc Arabic text in our data (the checker finds only near 5737, Usama's narration with another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
