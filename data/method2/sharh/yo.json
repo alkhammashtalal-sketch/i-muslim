@@ -10149,6 +10149,438 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3421:sharh",
+   "hadith": "3421",
+   "field": "sharh",
+   "ar": "يفسر ابن عباس رضي الله عنهما هذه الآية الكريمة بأن هذه الآلهة التي ذكر الله تعالى أن قوم نوح تواصوا بالاستمرار على عبادتها بعدما نهاهم نبيهم نوح -عليه السلام- عن الشرك بالله- أنها في الأصل أسماء رجال صالحين منهم، غلوا فيهم بتسويل الشيطان لهم حتى نصبوا صورهم، فآل الأمر بهذه الصور إلى أن صارت أصناماً تعبد من دون الله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3421",
+   "sentences": [
+    "Ibn Abbas, ki Ọlọhun yọnu si awọn mejeeji, n ṣe alaye aayah alapọnle yii pe awọn oriṣa wọnyi, ti Ọlọhun ti ọla Rẹ ga sọ pe awọn eniyan Nuh gba ara wọn niyanju lati maa tẹsiwaju ninu ijọsin wọn lẹyin ti Anabi wọn Nuh, ki ọla maa ba a, kọ fun wọn nibi ṣiṣe ẹbọ si Ọlọhun, ni ipilẹṣẹ wọn jẹ orukọ awọn ọkunrin rere kan ninu wọn, ti wọn ṣe aṣeju nipa wọn nipasẹ itanjẹ Èṣù fun wọn, titi wọn fi gbe awọn aworan wọn kalẹ; ọrọ awọn aworan wọnyi si yọri si pe wọn di oriṣa ti a n jọsin fun lẹyin Ọlọhun."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ibn Abbas, ki Ọlọhun yọnu si awọn mejeeji, n ṣe alaye aayah alapọnle yii pe awọn oriṣa wọnyi, ti Ọlọhun ti ọla Rẹ ga sọ pe awọn eniyan Nuh gba ara wọn niyanju lati maa tẹsiwaju ninu ijọsin wọn lẹyin ti Anabi wọn Nuh, ki ọla maa ba a, kọ fun wọn nibi ṣiṣe ẹbọ si Ọlọhun, ni ipilẹṣẹ wọn jẹ orukọ awọn ọkunrin rere kan ninu wọn, ti wọn ṣe aṣeju nipa wọn nipasẹ itanjẹ Èṣù fun wọn, titi wọn fi gbe awọn aworan wọn kalẹ; ọrọ awọn aworan wọnyi si yọri si pe wọn di oriṣa ti a n jọsin fun lẹyin Ọlọhun.",
+   "backSentences": [
+    "Ibn Abbas, may Allah be pleased with them both, explains this noble ayah: that these gods, which Allah the Exalted mentioned that the people of Nuh enjoined one another to keep worshipping after their prophet Nuh, peace be upon him, had forbidden them from associating partners with Allah, were originally the names of righteous men among them, about whom they went to excess through Satan's enticing them, until they set up their images; and the matter of these images ended in their becoming idols worshipped besides Allah."
+   ],
+   "backTranslation": "Ibn Abbas, may Allah be pleased with them both, explains this noble ayah: that these gods, which Allah the Exalted mentioned that the people of Nuh enjoined one another to keep worshipping after their prophet Nuh, peace be upon him, had forbidden them from associating partners with Allah, were originally the names of righteous men among them, about whom they went to excess through Satan's enticing them, until they set up their images; and the matter of these images ended in their becoming idols worshipped besides Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.ra",
+    "s.shaytan",
+    "s.shirk",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3421:benefits",
+   "hadith": "3421",
+   "field": "benefits",
+   "ar": [
+    "أن الغلو في الصالحين سببٌ لعبادتهم من دون الله وترك الدين بالكلية.",
+    "التحذير من التصوير وتعليق الصور، لا سيما صور العظماء.",
+    "التحذير من مكر الشيطان وعرضه الباطل في صورة الحق.",
+    "التحذير من البدع والمحدثات ولو حسُن قصد فاعلها.",
+    "أن التصوير من الوسائل إلى الشرك فيجب الحذر من تصوير ذوات الأرواح.",
+    "معرفة قدر وجود العلم ومضرة فقده.",
+    "أن سبب فقد العلم هو موت العلماء.",
+    "التحذير من التقليد، وأنه قد يؤول بأهله إلى المروق من الإسلام.",
+    "قدم الشرك في الأمم السابقة.",
+    "أن هذه الأسماء الخمسة المذكورات من معبودات قوم نوح.",
+    "بيان تكاتف وتعاون أهل الباطل على باطلهم.",
+    "جواز الدعاء على الكفار على سبيل العموم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3421",
+   "sentences": [
+    "Pe aṣeju nipa awọn ẹni rere jẹ okunfa jijọsin fun wọn lẹyin Ọlọhun ati fifi ẹsin silẹ patapata.",
+    "Ikilọ kuro nibi yiya aworan ati gbigbe awọn aworan kọ, paapaa julọ awọn aworan awọn eniyan nla.",
+    "Ikilọ kuro nibi ete Èṣù ati bi o ṣe n gbe irọ kalẹ ni aworan ododo.",
+    "Ikilọ kuro nibi awọn adadaalẹ ati awọn ohun titun ninu ẹsin, bi erongba ẹni ti o n ṣe e ba tilẹ dara.",
+    "Pe yiya aworan wa ninu awọn ọna ti o n yọri si ẹbọ, nitori naa o jẹ dandan lati ṣọra fun yiya aworan awọn ẹda ti o ni ẹmi.",
+    "Mimọ iyi wiwa imọ ati inira sisọnu rẹ.",
+    "Pe okunfa sisọnu imọ ni iku awọn onimọ.",
+    "Ikilọ kuro nibi titẹle afọju, ati pe o le mu awọn oniwun rẹ jade kuro ninu Isilaamu.",
+    "Pipẹ ẹbọ ninu awọn ijọ iṣaaju.",
+    "Pe awọn orukọ marun-un wọnyi ti a darukọ wa ninu awọn ohun ti awọn eniyan Nuh n jọsin fun.",
+    "Alaye bi awọn eniyan irọ ṣe n ran ara wọn lọwọ ti wọn si n ṣe iranlọwọ fun ara wọn lori irọ wọn.",
+    "Ẹtọ ṣiṣe adua le awọn alaigbagbọ lori ni gbogbogbo."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "text": [
+    "Pe aṣeju nipa awọn ẹni rere jẹ okunfa jijọsin fun wọn lẹyin Ọlọhun ati fifi ẹsin silẹ patapata.",
+    "Ikilọ kuro nibi yiya aworan ati gbigbe awọn aworan kọ, paapaa julọ awọn aworan awọn eniyan nla.",
+    "Ikilọ kuro nibi ete Èṣù ati bi o ṣe n gbe irọ kalẹ ni aworan ododo.",
+    "Ikilọ kuro nibi awọn adadaalẹ ati awọn ohun titun ninu ẹsin, bi erongba ẹni ti o n ṣe e ba tilẹ dara.",
+    "Pe yiya aworan wa ninu awọn ọna ti o n yọri si ẹbọ, nitori naa o jẹ dandan lati ṣọra fun yiya aworan awọn ẹda ti o ni ẹmi.",
+    "Mimọ iyi wiwa imọ ati inira sisọnu rẹ.",
+    "Pe okunfa sisọnu imọ ni iku awọn onimọ.",
+    "Ikilọ kuro nibi titẹle afọju, ati pe o le mu awọn oniwun rẹ jade kuro ninu Isilaamu.",
+    "Pipẹ ẹbọ ninu awọn ijọ iṣaaju.",
+    "Pe awọn orukọ marun-un wọnyi ti a darukọ wa ninu awọn ohun ti awọn eniyan Nuh n jọsin fun.",
+    "Alaye bi awọn eniyan irọ ṣe n ran ara wọn lọwọ ti wọn si n ṣe iranlọwọ fun ara wọn lori irọ wọn.",
+    "Ẹtọ ṣiṣe adua le awọn alaigbagbọ lori ni gbogbogbo."
+   ],
+   "backSentences": [
+    "That excess about the righteous is a cause of worshipping them besides Allah and of abandoning the religion entirely.",
+    "Warning against making images and hanging pictures, especially pictures of great people.",
+    "Warning against the plotting of Satan and his presenting falsehood in the form of truth.",
+    "Warning against innovations and newly invented matters, even if the intention of the one who does them is good.",
+    "That image-making is among the means to shirk, so one must beware of making images of beings with souls.",
+    "Knowing the value of the presence of knowledge and the harm of its loss.",
+    "That the cause of the loss of knowledge is the death of the scholars.",
+    "Warning against blind following, and that it may lead its people to leave Islam.",
+    "The antiquity of shirk in the earlier nations.",
+    "That these five names mentioned are among the objects of worship of the people of Nuh.",
+    "A statement of how the people of falsehood support and help one another in their falsehood.",
+    "The permissibility of supplicating against the disbelievers in general."
+   ],
+   "backTranslation": "That excess about the righteous is a cause of worshipping them besides Allah and of abandoning the religion entirely. Warning against making images and hanging pictures, especially pictures of great people. Warning against the plotting of Satan and his presenting falsehood in the form of truth. Warning against innovations and newly invented matters, even if the intention of the one who does them is good. That image-making is among the means to shirk, so one must beware of making images of beings with souls. Knowing the value of the presence of knowledge and the harm of its loss. That the cause of the loss of knowledge is the death of the scholars. Warning against blind following, and that it may lead its people to leave Islam. The antiquity of shirk in the earlier nations. That these five names mentioned are among the objects of worship of the people of Nuh. A statement of how the people of falsehood support and help one another in their falsehood. The permissibility of supplicating against the disbelievers in general.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.islam",
+    "s.shaytan",
+    "s.shirk"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3433:sharh",
+   "hadith": "3433",
+   "field": "sharh",
+   "ar": "دل الحديث على أن المسلم إذا عطس فعليه أن يحمد الله تعالى ؛ لأن العاطس قد حصل له بالعطاس نعمة ومنفعة بخروج الأبخرة المحْتَقَنَة في دِماغِه التي لو بقيت فيه لأحدثت له أمراضًا عَسِرَة، لذا شُرع له حمد الله تعالى على هذه النعمة، ثم يجب على من يسمعه أن يشمته، بأن يقول له: يرحمك الله، ويرد عليه العاطس بقوله: يهديكم الله ويصلح بالكم، فحصل بالعطاس منفعةٌ عائدة على العاطس وعلى السامع، وهذا من عظيم فضل هذا الدين على الناس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3433",
+   "sentences": [
+    "Hadiisi naa tọka si pe Musulumi ti o ba sin, o yẹ ki o dupẹ fun Ọlọhun ti ọla Rẹ ga;",
+    "nitori pe ẹni ti o sin ti ri idẹra ati anfaani nipasẹ sinsin, pẹlu jijade awọn eefin ti o ti di sinu ọpọlọ rẹ, eyi ti o ba jẹ pe wọn duro sibẹ, wọn iba fa awọn aisan lile fun un; nitori naa a ṣe e ni ofin fun un lati dupẹ fun Ọlọhun ti ọla Rẹ ga lori idẹra yii; lẹyin naa o jẹ ọranyan fun ẹni ti o ba gbọ ọ lati da a lohun, nipa sisọ fun un pe: «يرحمك الله», ẹni ti o sin naa yoo si da a lohun pẹlu ọrọ rẹ: «يهديكم الله ويصلح بالكم»; bayii, nipasẹ sinsin, anfaani kan waye ti o pada si ẹni ti o sin ati ẹni ti o gbọ, eyi si wa ninu titobi ọla ẹsin yii lori awọn eniyan."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Hadiisi naa tọka si pe Musulumi ti o ba sin, o yẹ ki o dupẹ fun Ọlọhun ti ọla Rẹ ga; nitori pe ẹni ti o sin ti ri idẹra ati anfaani nipasẹ sinsin, pẹlu jijade awọn eefin ti o ti di sinu ọpọlọ rẹ, eyi ti o ba jẹ pe wọn duro sibẹ, wọn iba fa awọn aisan lile fun un; nitori naa a ṣe e ni ofin fun un lati dupẹ fun Ọlọhun ti ọla Rẹ ga lori idẹra yii; lẹyin naa o jẹ ọranyan fun ẹni ti o ba gbọ ọ lati da a lohun, nipa sisọ fun un pe: «يرحمك الله», ẹni ti o sin naa yoo si da a lohun pẹlu ọrọ rẹ: «يهديكم الله ويصلح بالكم»; bayii, nipasẹ sinsin, anfaani kan waye ti o pada si ẹni ti o sin ati ẹni ti o gbọ, eyi si wa ninu titobi ọla ẹsin yii lori awọn eniyan.",
+   "backSentences": [
+    "The hadith shows that the Muslim, when he sneezes, should praise Allah the Exalted;",
+    "because the sneezer has gained by the sneeze a blessing and a benefit through the release of the vapours trapped in his brain, which, had they remained in it, would have caused him difficult illnesses; so praising Allah the Exalted for this blessing was prescribed for him; then it is obligatory upon whoever hears him to respond to him by saying to him: «يرحمك الله», and the sneezer answers him by saying: «يهديكم الله ويصلح بالكم»; so through the sneeze a benefit came that returns to the sneezer and to the hearer, and this is part of the great favour of this religion upon people."
+   ],
+   "backTranslation": "The hadith shows that the Muslim, when he sneezes, should praise Allah the Exalted; because the sneezer has gained by the sneeze a blessing and a benefit through the release of the vapours trapped in his brain, which, had they remained in it, would have caused him difficult illnesses; so praising Allah the Exalted for this blessing was prescribed for him; then it is obligatory upon whoever hears him to respond to him by saying to him: «يرحمك الله», and the sneezer answers him by saying: «يهديكم الله ويصلح بالكم»; so through the sneeze a benefit came that returns to the sneezer and to the hearer, and this is part of the great favour of this religion upon people.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يرحمك الله",
+    "يهديكم الله ويصلح بالكم"
+   ],
+   "keptMore": [
+    {
+     "ar": "يرحمك الله",
+     "why": "speech"
+    },
+    {
+     "ar": "يهديكم الله ويصلح بالكم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3433:benefits",
+   "hadith": "3433",
+   "field": "benefits",
+   "ar": [
+    "السنة أن يقول العاطس: الحمد لله, ويجب على من سمعه بعد حمد الله أن يقول له: يرحمك الله, ويرد العاطس بعدها بقوله: يهديكم الله ويصلح بالكم.",
+    "الزيادة على ما ورد من الأدعية في الحديث غير مشروعة والاتباع خير من الابتداع.",
+    "الحث على مقابلة الدعاء بمثله، والمكافأة على الجميل بالجميل مما يدعم الحب والإخاء.",
+    "الحديث دليل على عظيم نعمة الله على العاطس, ويؤخذ ذلك مما رتب عليه من الخير.",
+    "شرع الله هذه النعم المتواليات في زمن يسير فضلا منه وإحسانا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3433",
+   "sentences": [
+    "Sunnah ni ki ẹni ti o sin sọ pe: «الحمد لله», o si jẹ ọranyan fun ẹni ti o ba gbọ ọ, lẹyin ti o ba dupẹ fun Ọlọhun, lati sọ fun un pe: «يرحمك الله», ẹni ti o sin yoo si da a lohun lẹyin naa pẹlu ọrọ rẹ: «يهديكم الله ويصلح بالكم».",
+    "Fifi kun awọn adua ti o wa ninu hadiisi naa ko si ninu ofin, titẹle si dara ju adadaalẹ lọ.",
+    "Igbaniniyanju lati fi iru rẹ da adua pada, ati lati fi rere san rere, eyi ti o n fun ifẹ ati ẹgbẹ-ọmọ-iya lokun.",
+    "Hadiisi naa jẹ ẹri lori titobi idẹra Ọlọhun lori ẹni ti o sin, a si mu iyẹn lati inu rere ti a to le e lori.",
+    "Ọlọhun ṣe awọn idẹra ti o tẹle ara wọn yii ni ofin ni igba diẹ, ni ti oore ati daadaa lati ọdọ Rẹ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Sunnah ni ki ẹni ti o sin sọ pe: «الحمد لله», o si jẹ ọranyan fun ẹni ti o ba gbọ ọ, lẹyin ti o ba dupẹ fun Ọlọhun, lati sọ fun un pe: «يرحمك الله», ẹni ti o sin yoo si da a lohun lẹyin naa pẹlu ọrọ rẹ: «يهديكم الله ويصلح بالكم».",
+    "Fifi kun awọn adua ti o wa ninu hadiisi naa ko si ninu ofin, titẹle si dara ju adadaalẹ lọ.",
+    "Igbaniniyanju lati fi iru rẹ da adua pada, ati lati fi rere san rere, eyi ti o n fun ifẹ ati ẹgbẹ-ọmọ-iya lokun.",
+    "Hadiisi naa jẹ ẹri lori titobi idẹra Ọlọhun lori ẹni ti o sin, a si mu iyẹn lati inu rere ti a to le e lori.",
+    "Ọlọhun ṣe awọn idẹra ti o tẹle ara wọn yii ni ofin ni igba diẹ, ni ti oore ati daadaa lati ọdọ Rẹ."
+   ],
+   "backSentences": [
+    "The Sunnah is that the sneezer says: «الحمد لله», and it is obligatory upon whoever hears him, after he praises Allah, to say to him: «يرحمك الله», and after that the sneezer answers by saying: «يهديكم الله ويصلح بالكم».",
+    "Adding to the supplications that came in the hadith is not prescribed, and following is better than innovating.",
+    "Urging to answer a supplication with its like and to repay kindness with kindness, which strengthens love and brotherhood.",
+    "The hadith is evidence of Allah's great blessing upon the sneezer, and this is taken from the good that is arranged upon it.",
+    "Allah prescribed these successive blessings in a short time, out of His bounty and kindness."
+   ],
+   "backTranslation": "The Sunnah is that the sneezer says: «الحمد لله», and it is obligatory upon whoever hears him, after he praises Allah, to say to him: «يرحمك الله», and after that the sneezer answers by saying: «يهديكم الله ويصلح بالكم». Adding to the supplications that came in the hadith is not prescribed, and following is better than innovating. Urging to answer a supplication with its like and to repay kindness with kindness, which strengthens love and brotherhood. The hadith is evidence of Allah's great blessing upon the sneezer, and this is taken from the good that is arranged upon it. Allah prescribed these successive blessings in a short time, out of His bounty and kindness.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "الحمد لله",
+    "يرحمك الله",
+    "يهديكم الله ويصلح بالكم"
+   ],
+   "keptMore": [
+    {
+     "ar": "الحمد لله",
+     "why": "speech"
+    },
+    {
+     "ar": "يرحمك الله",
+     "why": "speech"
+    },
+    {
+     "ar": "يهديكم الله ويصلح بالكم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3439:sharh",
+   "hadith": "3439",
+   "field": "sharh",
+   "ar": "بشر النبي صلى الله عليه وسلم خديجة رضي الله عنها بواسطة جبريل -عليه السلام-، بقصر في الجنة من لؤلؤ مجوف ليس فيه أصوات مزعجة وليس فيه تعب، وأم المؤمنين خديجة هي أوَّل امرأة تزوجها النبي صلى الله عليه وسلم ، تزوجها وهو صلى الله عليه وسلم ابن خمس وعشرين سنة، ولها أربعون سنة، وقيل ثمانية وعشرون سنة، وكانت ثيبًا، وولدت له بناته الأربع وأولاده الثلاثة أو الاثنان، ولم يتزوج عليها أحدا حتى ماتت رضي الله عنها ، وكانت امرأة عاقلة ذكية حكيمة، لها مناقب معروفة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3439",
+   "sentences": [
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, fun Khadijah, ki Ọlọhun yọnu si i, ni iro idunnu, nipasẹ Jibril, ki ọla maa ba a, nipa aafin kan ninu Alujanna ti a fi okuta iyebiye ti o ni iho ninu kọ, ti ko si ariwo ti n daamu ninu rẹ, ti ko si si ikaarẹ ninu rẹ; Iya awọn olugbagbọ, Khadijah, ni obinrin akọkọ ti Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, fẹ; o fẹ ẹ nigba ti oun, ki ikẹ ati ọla Ọlọhun maa ba a, jẹ ọmọ ọdun mẹẹdọgbọn, oun si jẹ ọmọ ogoji ọdun, a si sọ pe ọdun mejidinlọgbọn; o ti fẹ ọkọ ri ṣaaju, o si bi awọn ọmọbinrin rẹ mẹrẹẹrin fun un ati awọn ọmọkunrin rẹ mẹtẹẹta tabi mejeeji; ko si fẹ ẹlomiran le e lori titi o fi ku, ki Ọlọhun yọnu si i; o jẹ obinrin ọlọgbọn, onilaakaye, oniwa ọgbọn, ti o ni awọn iwa ọla ti a mọ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, fun Khadijah, ki Ọlọhun yọnu si i, ni iro idunnu, nipasẹ Jibril, ki ọla maa ba a, nipa aafin kan ninu Alujanna ti a fi okuta iyebiye ti o ni iho ninu kọ, ti ko si ariwo ti n daamu ninu rẹ, ti ko si si ikaarẹ ninu rẹ; Iya awọn olugbagbọ, Khadijah, ni obinrin akọkọ ti Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, fẹ; o fẹ ẹ nigba ti oun, ki ikẹ ati ọla Ọlọhun maa ba a, jẹ ọmọ ọdun mẹẹdọgbọn, oun si jẹ ọmọ ogoji ọdun, a si sọ pe ọdun mejidinlọgbọn; o ti fẹ ọkọ ri ṣaaju, o si bi awọn ọmọbinrin rẹ mẹrẹẹrin fun un ati awọn ọmọkunrin rẹ mẹtẹẹta tabi mejeeji; ko si fẹ ẹlomiran le e lori titi o fi ku, ki Ọlọhun yọnu si i; o jẹ obinrin ọlọgbọn, onilaakaye, oniwa ọgbọn, ti o ni awọn iwa ọla ti a mọ.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, gave Khadijah, may Allah be pleased with her, through Jibril, peace be upon him, the glad tidings of a palace in Paradise of hollow pearl, with no disturbing noises and no toil in it; and the Mother of the Believers Khadijah is the first woman the Prophet, peace and blessings of Allah be upon him, married; he married her when he, peace and blessings of Allah be upon him, was twenty-five years old and she was forty, and it was said twenty-eight; she had been married before, and she bore him his four daughters and his three sons, or two; and he married no one else alongside her until she died, may Allah be pleased with her; and she was a wise, intelligent and sensible woman, with well-known virtues."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, gave Khadijah, may Allah be pleased with her, through Jibril, peace be upon him, the glad tidings of a palace in Paradise of hollow pearl, with no disturbing noises and no toil in it; and the Mother of the Believers Khadijah is the first woman the Prophet, peace and blessings of Allah be upon him, married; he married her when he, peace and blessings of Allah be upon him, was twenty-five years old and she was forty, and it was said twenty-eight; she had been married before, and she bore him his four daughters and his three sons, or two; and he married no one else alongside her until she died, may Allah be pleased with her; and she was a wise, intelligent and sensible woman, with well-known virtues.",
+   "glossaryTerms": [
+    "s.as",
+    "s.jannah",
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3439:benefits",
+   "hadith": "3439",
+   "field": "benefits",
+   "ar": [
+    "فيه دلالة على حسن العهد، وحفظ الود، ورعاية حرمة الصاحب والمعاشر حيًّا وميتًا.",
+    "أن الجنة لا تعب فيها؛ لأنها منزل تشريف وإجلال لا دار تكليف وأعمال.",
+    "استحباب البشارة بالخير؛ لأن فيها تطييبًا لقلب المؤمن.",
+    "يبشر الله -عز وجل- من شاء من عباده بما له في الآخرة بعد موته.",
+    "بيان فضل خديجة بنت خويلد -رضي الله عنها-؛ فهي من السابقين للإسلام، وقد أعانت رسول الله في شِدَّته.",
+    "في الحديث دلالة على عظيم قدر خديجة في نفس رسول الله -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3439",
+   "sentences": [
+    "Ẹri wa ninu rẹ lori mimu adehun ṣẹ daadaa, ṣiṣọ ifẹ, ati bibọwọ fun ọwọ ọrẹ ati ẹni ti a jọ gbe, ni aye ati ni iku.",
+    "Pe ko si ikaarẹ ninu Alujanna;",
+    "nitori pe ibugbe apọnle ati iyi ni, kii ṣe ile ojuṣe ati iṣẹ.",
+    "Ṣiṣe e ni ohun ti a fẹ lati fun ni ni iro idunnu rere;",
+    "nitori pe ninu rẹ ni mimu ọkan olugbagbọ dun wa.",
+    "Ọlọhun, ti O gbọnngbọn, maa n fun ẹni ti O ba fẹ ninu awọn ẹru Rẹ ni iro idunnu nipa ohun ti o ni ni ọrun lẹyin iku rẹ.",
+    "Alaye ọla Khadijah ọmọbinrin Khuwaylid, ki Ọlọhun yọnu si i;",
+    "nitori pe o wa ninu awọn ti wọn ṣaaju wọ Isilaamu, o si ran Ojiṣẹ Ọlọhun lọwọ ni asiko inira rẹ.",
+    "Ẹri wa ninu hadiisi naa lori titobi ipo Khadijah ninu ẹmi Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8
+   ],
+   "text": [
+    "Ẹri wa ninu rẹ lori mimu adehun ṣẹ daadaa, ṣiṣọ ifẹ, ati bibọwọ fun ọwọ ọrẹ ati ẹni ti a jọ gbe, ni aye ati ni iku.",
+    "Pe ko si ikaarẹ ninu Alujanna; nitori pe ibugbe apọnle ati iyi ni, kii ṣe ile ojuṣe ati iṣẹ.",
+    "Ṣiṣe e ni ohun ti a fẹ lati fun ni ni iro idunnu rere; nitori pe ninu rẹ ni mimu ọkan olugbagbọ dun wa.",
+    "Ọlọhun, ti O gbọnngbọn, maa n fun ẹni ti O ba fẹ ninu awọn ẹru Rẹ ni iro idunnu nipa ohun ti o ni ni ọrun lẹyin iku rẹ.",
+    "Alaye ọla Khadijah ọmọbinrin Khuwaylid, ki Ọlọhun yọnu si i; nitori pe o wa ninu awọn ti wọn ṣaaju wọ Isilaamu, o si ran Ojiṣẹ Ọlọhun lọwọ ni asiko inira rẹ.",
+    "Ẹri wa ninu hadiisi naa lori titobi ipo Khadijah ninu ẹmi Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a."
+   ],
+   "backSentences": [
+    "In it is an indication of good faithfulness, keeping affection, and honouring the sanctity of the companion and the one lived with, alive and dead.",
+    "That there is no toil in Paradise;",
+    "because it is an abode of honour and reverence, not an abode of obligation and deeds.",
+    "The recommendation of giving glad tidings of good;",
+    "because in it is gladdening the heart of the believer.",
+    "Allah, Mighty and Majestic, gives glad tidings to whom He wills of His servants of what he will have in the Hereafter after his death.",
+    "A statement of the merit of Khadijah bint Khuwaylid, may Allah be pleased with her;",
+    "for she is among the first to Islam, and she helped the Messenger of Allah in his hardship.",
+    "In the hadith is an indication of the great standing of Khadijah in the soul of the Messenger of Allah, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "In it is an indication of good faithfulness, keeping affection, and honouring the sanctity of the companion and the one lived with, alive and dead. That there is no toil in Paradise; because it is an abode of honour and reverence, not an abode of obligation and deeds. The recommendation of giving glad tidings of good; because in it is gladdening the heart of the believer. Allah, Mighty and Majestic, gives glad tidings to whom He wills of His servants of what he will have in the Hereafter after his death. A statement of the merit of Khadijah bint Khuwaylid, may Allah be pleased with her; for she is among the first to Islam, and she helped the Messenger of Allah in his hardship. In the hadith is an indication of the great standing of Khadijah in the soul of the Messenger of Allah, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.azza",
+    "s.islam",
+    "s.jannah",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3445:sharh",
+   "hadith": "3445",
+   "field": "sharh",
+   "ar": "يحكي هذا الحديث سبب تَحمُّل أحد ابني آدم تَبِعَات الدِّماء التي تُهدَر بعده، قيل: قابيل قتل أخاه هابيل حسدا له، فهما أول قاتل ومقتول من ولد آدم؛ فيتحمَّل قابيل نصيبًا من إثم الدماء التي تسفك من بعده؛ لأنه كان أول من سنَّ القتل؛ لأنَّ كل من فعله بعده مُقتدٍ به.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3445",
+   "sentences": [
+    "Hadiisi yii n sọ idi ti ọkan ninu awọn ọmọ Adam mejeeji fi n ru abajade awọn ẹjẹ ti a n ta silẹ lẹyin rẹ; a sọ pe: Qabil pa arakunrin rẹ Habil nitori keeta, nitori naa awọn ni apaniyan akọkọ ati ẹni akọkọ ti a pa ninu awọn ọmọ Adam;",
+    "nitori naa Qabil yoo ru ipin kan ninu ẹṣẹ awọn ẹjẹ ti a n ta silẹ lẹyin rẹ;",
+    "«لأنه كان أول من سنَّ القتل»;",
+    "nitori pe gbogbo ẹni ti o ba ṣe e lẹyin rẹ n tẹle e ni."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Hadiisi yii n sọ idi ti ọkan ninu awọn ọmọ Adam mejeeji fi n ru abajade awọn ẹjẹ ti a n ta silẹ lẹyin rẹ; a sọ pe: Qabil pa arakunrin rẹ Habil nitori keeta, nitori naa awọn ni apaniyan akọkọ ati ẹni akọkọ ti a pa ninu awọn ọmọ Adam; nitori naa Qabil yoo ru ipin kan ninu ẹṣẹ awọn ẹjẹ ti a n ta silẹ lẹyin rẹ; «لأنه كان أول من سنَّ القتل»; nitori pe gbogbo ẹni ti o ba ṣe e lẹyin rẹ n tẹle e ni.",
+   "backSentences": [
+    "This hadith tells the reason why one of the two sons of Adam bears the consequences of the blood shed after him; it was said: Qabil killed his brother Habil out of envy of him, so they are the first killer and the first killed among the children of Adam;",
+    "so Qabil bears a share of the sin of the blood that is shed after him;",
+    "«لأنه كان أول من سنَّ القتل»;",
+    "because everyone who does it after him is following his example."
+   ],
+   "backTranslation": "This hadith tells the reason why one of the two sons of Adam bears the consequences of the blood shed after him; it was said: Qabil killed his brother Habil out of envy of him, so they are the first killer and the first killed among the children of Adam; so Qabil bears a share of the sin of the blood that is shed after him; «لأنه كان أول من سنَّ القتل»; because everyone who does it after him is following his example.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "لأنه كان أول من سنَّ القتل"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3445:benefits",
+   "hadith": "3445",
+   "field": "benefits",
+   "ar": [
+    "حرمة القتل بغير الحق.",
+    "الترغيب في المحافظة على الأنفس.",
+    "الترهيب من سن السنة السيئة.",
+    "أن من كان قدوة في الشر كان له مثل أوزار من اقتدى به، ومن كان قدوة في الخير كان له مثل أجور من اقتدى به.",
+    "الترهيب من الدعوة إلى الشر بالقول أو الفعل."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3445",
+   "sentences": [
+    "Eewọ pipa eniyan lai ni ẹtọ.",
+    "Igbaniniyanju lori ṣiṣọ awọn ẹmi.",
+    "Idẹruba kuro nibi bibẹrẹ iṣe buruku.",
+    "Pe ẹni ti o ba jẹ awokọṣe ninu aburu yoo ni iru ẹru ẹṣẹ awọn ti o tẹle e, ẹni ti o ba si jẹ awokọṣe ninu rere yoo ni iru ẹsan awọn ti o tẹle e.",
+    "Idẹruba kuro nibi pipe si aburu pẹlu ọrọ tabi iṣe."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Eewọ pipa eniyan lai ni ẹtọ.",
+    "Igbaniniyanju lori ṣiṣọ awọn ẹmi.",
+    "Idẹruba kuro nibi bibẹrẹ iṣe buruku.",
+    "Pe ẹni ti o ba jẹ awokọṣe ninu aburu yoo ni iru ẹru ẹṣẹ awọn ti o tẹle e, ẹni ti o ba si jẹ awokọṣe ninu rere yoo ni iru ẹsan awọn ti o tẹle e.",
+    "Idẹruba kuro nibi pipe si aburu pẹlu ọrọ tabi iṣe."
+   ],
+   "backSentences": [
+    "The prohibition of killing without right.",
+    "Encouraging the preservation of lives.",
+    "Warning against setting an evil practice.",
+    "That whoever is an example in evil has the like of the burdens of those who followed him, and whoever is an example in good has the like of the rewards of those who followed him.",
+    "Warning against calling to evil by word or deed."
+   ],
+   "backTranslation": "The prohibition of killing without right. Encouraging the preservation of lives. Warning against setting an evil practice. That whoever is an example in evil has the like of the burdens of those who followed him, and whoever is an example in good has the like of the rewards of those who followed him. Warning against calling to evil by word or deed.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.sunnah": "«السنة السيئة» here is «an evil practice» a person starts (from سنَّ, as «أول من سنَّ القتل»), not the Prophet's Sunnah; rendered by the word for a practice or way"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
