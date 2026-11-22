@@ -5225,6 +5225,320 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "3592:sharh",
+   "hadith": "3592",
+   "field": "sharh",
+   "ar": "معنى الحديث: أن المتمسك بالعبادة في زمن كثرة الفتن واختلاط الأمور والاقتتال فضله كفضل من هاجر إلى النبي صلى الله عليه وسلم قبل فتح مكة؛ لأنه وافقه من حيث أن المهاجر فَرَّ بدينه ممن يَصُدُّه عنه للاعتصام بالنبي صلى الله عليه وسلم وكذا المنقطع في عبادة الله تعالى فَرَّ من الناس بِدِينه إلى الاعتصام بعبادة ربِّه، فهو في الحقيقة قد هاجر إلى ربِّه، وفرَّ من جميع خلقه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3592",
+   "sentences": [
+    "Ma'anar hadisin: cewa wanda ya yi riƙo da ibada a lokacin yawaitar fitintinu da cakuɗewar al'amura da yaƙe-yaƙe, falalarsa kamar falalar wanda ya yi hijira zuwa ga Annabi tsira da amincin Allah su tabbata agare shi kafin buɗe Makka;",
+    "domin ya dace da shi ta fuskar cewa mai hijira ya guje wa wanda ke hana shi addininsa, don riƙo da Annabi tsira da amincin Allah su tabbata agare shi, haka nan wanda ya keɓe kansa a cikin bautar Allah Maɗaukakin sarki ya guje wa mutane da addininsa zuwa riƙo da bautar Ubangijinsa, to a haƙiƙa ya yi hijira zuwa ga Ubangijinsa, kuma ya guje wa dukan halittunSa."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ma'anar hadisin: cewa wanda ya yi riƙo da ibada a lokacin yawaitar fitintinu da cakuɗewar al'amura da yaƙe-yaƙe, falalarsa kamar falalar wanda ya yi hijira zuwa ga Annabi tsira da amincin Allah su tabbata agare shi kafin buɗe Makka; domin ya dace da shi ta fuskar cewa mai hijira ya guje wa wanda ke hana shi addininsa, don riƙo da Annabi tsira da amincin Allah su tabbata agare shi, haka nan wanda ya keɓe kansa a cikin bautar Allah Maɗaukakin sarki ya guje wa mutane da addininsa zuwa riƙo da bautar Ubangijinsa, to a haƙiƙa ya yi hijira zuwa ga Ubangijinsa, kuma ya guje wa dukan halittunSa.",
+   "backSentences": [
+    "The meaning of the hadith: that whoever holds fast to worship in a time of many trials, confusion of matters and fighting, his merit is like the merit of one who emigrated to the Prophet, peace and blessings of Allah be upon him, before the conquest of Makkah;",
+    "because he agrees with him in that the emigrant fled with his religion from whoever turned him away from it, to hold fast to the Prophet, peace and blessings of Allah be upon him; and likewise the one devoted to the worship of Allah the Exalted fled from people with his religion to holding fast to the worship of his Lord; so in truth he has emigrated to his Lord and fled from all His creatures."
+   ],
+   "backTranslation": "The meaning of the hadith: that whoever holds fast to worship in a time of many trials, confusion of matters and fighting, his merit is like the merit of one who emigrated to the Prophet, peace and blessings of Allah be upon him, before the conquest of Makkah; because he agrees with him in that the emigrant fled with his religion from whoever turned him away from it, to hold fast to the Prophet, peace and blessings of Allah be upon him; and likewise the one devoted to the worship of Allah the Exalted fled from people with his religion to holding fast to the worship of his Lord; so in truth he has emigrated to his Lord and fled from all His creatures.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3592:benefits",
+   "hadith": "3592",
+   "field": "benefits",
+   "ar": [
+    "الحث على العبادة والإقبال على الله تعالى أيام الفتن.",
+    "فضل العبادة زمن الفتن.",
+    "ينبغي للمسلم اعتزال مواطن الفتن والغفلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3592",
+   "sentences": [
+    "Kwaɗaitarwa a kan ibada da fuskantar Allah Maɗaukakin sarki a kwanakin fitintinu.",
+    "Falalar ibada a lokacin fitintinu.",
+    "Ya kamata Musulmi ya nisanci wuraren fitintinu da gafala."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Kwaɗaitarwa a kan ibada da fuskantar Allah Maɗaukakin sarki a kwanakin fitintinu.",
+    "Falalar ibada a lokacin fitintinu.",
+    "Ya kamata Musulmi ya nisanci wuraren fitintinu da gafala."
+   ],
+   "backSentences": [
+    "Urging worship and turning to Allah the Exalted in the days of trials.",
+    "The merit of worship in the time of trials.",
+    "The Muslim should keep away from the places of trials and heedlessness."
+   ],
+   "backTranslation": "Urging worship and turning to Allah the Exalted in the days of trials. The merit of worship in the time of trials. The Muslim should keep away from the places of trials and heedlessness.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.muslim",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3594:sharh",
+   "hadith": "3594",
+   "field": "sharh",
+   "ar": "حكى نبيُّنا صلى الله عليه وسلم عن نبيٍّ من الأنبياء: أن قومه ضربوه؛ فجعل يمسح الدم عن وجهه، وهو يدعو لهم بالمغفرة، وهذا غاية ما يكون من الصبر والحلم، ولم يقتصر على الدعاء لهم بل واعتذر عنهم من باب الإشفاق عليهم؛ لجهلهم بحقائق الأمور.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3594",
+   "sentences": [
+    "Annabinmu tsira da amincin Allah su tabbata agare shi ya ba da labari game da wani annabi daga cikin annabawa: cewa mutanensa sun doke shi;",
+    "sai ya riƙa share jinin daga fuskarsa, alhali yana yi musu addu'ar gafara, wannan kuwa shi ne ƙarshen abin da zai kasance na haƙuri da kawaici, kuma bai taƙaita ga yi musu addu'a ba, har ma ya ba da uzuri game da su saboda tausayi a kansu;",
+    "saboda jahilcinsu da haƙiƙanin al'amura."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Annabinmu tsira da amincin Allah su tabbata agare shi ya ba da labari game da wani annabi daga cikin annabawa: cewa mutanensa sun doke shi; sai ya riƙa share jinin daga fuskarsa, alhali yana yi musu addu'ar gafara, wannan kuwa shi ne ƙarshen abin da zai kasance na haƙuri da kawaici, kuma bai taƙaita ga yi musu addu'a ba, har ma ya ba da uzuri game da su saboda tausayi a kansu; saboda jahilcinsu da haƙiƙanin al'amura.",
+   "backSentences": [
+    "Our Prophet, peace and blessings of Allah be upon him, told about a prophet among the prophets: that his people beat him;",
+    "so he kept wiping the blood from his face while supplicating for forgiveness for them, and this is the utmost of patience and forbearance; and he did not stop at supplicating for them but even excused them, out of compassion for them;",
+    "because of their ignorance of the realities of matters."
+   ],
+   "backTranslation": "Our Prophet, peace and blessings of Allah be upon him, told about a prophet among the prophets: that his people beat him; so he kept wiping the blood from his face while supplicating for forgiveness for them, and this is the utmost of patience and forbearance; and he did not stop at supplicating for them but even excused them, out of compassion for them; because of their ignorance of the realities of matters.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3594:benefits",
+   "hadith": "3594",
+   "field": "benefits",
+   "ar": [
+    "أن المحُدِّث أو المُخبِر يُخبر بما يؤيد ضبطه للخبَر والحديث \"كأني أنظر..\".",
+    "التأسي بأخلاق النبي -صلى الله عليه وسلم- في تحمل الأذى؛ فقد شج وجهه وسال دمه يوم أحد، ولم يزد على أن قال: \"اللهم اغفر لقومي؛ فإنهم لا يعلمون\".",
+    "صبر الأنبياء، وتحملهم الأذى في سبيل تبليغ دعوتهم للناس.",
+    "من أخلاق الأنبياء: مقابلة الجهل بالغفران والمسامحة.",
+    "فضل الصبر على الأذى.",
+    "عدم معاملة الجاهلين بمثل أعمالهم، ولا بالدعاء عليهم، بل بطلب الهداية لهم والحرص عليهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3594",
+   "sentences": [
+    "Cewa mai ba da hadisi ko mai ba da labari yana faɗin abin da ke tabbatar da kiyayewarsa ga labarin, kuma hadisin: «كأني أنظر».",
+    "Koyi da ɗabi'un Annabi tsira da amincin Allah su tabbata agare shi wajen ɗaukar cutarwa;",
+    "domin an fasa fuskarsa jininsa ya gudana a ranar Uhudu, kuma bai ƙara a kan cewa: «اللهم اغفر لقومي»;",
+    "«فإنهم لا يعلمون».",
+    "Haƙurin annabawa da ɗaukarsu ga cutarwa wajen isar da kiransu ga mutane.",
+    "Daga cikin ɗabi'un annabawa: fuskantar jahilci da gafara da yafiya.",
+    "Falalar haƙuri a kan cutarwa.",
+    "Rashin mu'amalantar jahilai da irin ayyukansu, ko da yi musu mummunar addu'a, sai dai da neman shiriya gare su da kwaɗayi a kansu."
+   ],
+   "breaks": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Cewa mai ba da hadisi ko mai ba da labari yana faɗin abin da ke tabbatar da kiyayewarsa ga labarin, kuma hadisin: «كأني أنظر».",
+    "Koyi da ɗabi'un Annabi tsira da amincin Allah su tabbata agare shi wajen ɗaukar cutarwa; domin an fasa fuskarsa jininsa ya gudana a ranar Uhudu, kuma bai ƙara a kan cewa: «اللهم اغفر لقومي»; «فإنهم لا يعلمون».",
+    "Haƙurin annabawa da ɗaukarsu ga cutarwa wajen isar da kiransu ga mutane.",
+    "Daga cikin ɗabi'un annabawa: fuskantar jahilci da gafara da yafiya.",
+    "Falalar haƙuri a kan cutarwa.",
+    "Rashin mu'amalantar jahilai da irin ayyukansu, ko da yi musu mummunar addu'a, sai dai da neman shiriya gare su da kwaɗayi a kansu."
+   ],
+   "backSentences": [
+    "That the narrator or the reporter states what confirms his precision in the report, and the hadith: «كأني أنظر».",
+    "Following the character of the Prophet, peace and blessings of Allah be upon him, in bearing harm;",
+    "for his face was wounded and his blood flowed on the day of Uhud, and he added nothing to saying: «اللهم اغفر لقومي»;",
+    "«فإنهم لا يعلمون».",
+    "The patience of the prophets and their bearing harm in conveying their call to people.",
+    "Among the character of the prophets: meeting ignorance with forgiveness and pardon.",
+    "The merit of patience with harm.",
+    "Not dealing with the ignorant like their deeds, nor by supplicating against them, but by seeking guidance for them and caring for them."
+   ],
+   "backTranslation": "That the narrator or the reporter states what confirms his precision in the report, and the hadith: «كأني أنظر». Following the character of the Prophet, peace and blessings of Allah be upon him, in bearing harm; for his face was wounded and his blood flowed on the day of Uhud, and he added nothing to saying: «اللهم اغفر لقومي»; «فإنهم لا يعلمون». The patience of the prophets and their bearing harm in conveying their call to people. Among the character of the prophets: meeting ignorance with forgiveness and pardon. The merit of patience with harm. Not dealing with the ignorant like their deeds, nor by supplicating against them, but by seeking guidance for them and caring for them.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "كأني أنظر",
+    "اللهم اغفر لقومي",
+    "فإنهم لا يعلمون"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3597:benefits",
+   "hadith": "3597",
+   "field": "benefits",
+   "ar": [
+    "إقبال الصحابة على قراءة القرآن وطلب العلم.",
+    "تمسك الصحابة بدينهم مع شدة فقرهم.",
+    "جواز وضع الطعام والشراب في المسجد.",
+    "جواز الأكل والشرب في المسجد إذا دعت الحاجة إلى ذلك وكان الطعام  يسيراً.",
+    "مشروعية الصدقة وفضيلة الاكتساب من الحلال لها.",
+    "بذل الجهد في العبادة لا يمنع من التكسب.",
+    "جواز عمل صُفَّة  في المسجد، وهو الموضع المظلَّل.",
+    "جواز المبيت في المسجد.",
+    "تواضع الصحابة وعدم تكلفهم -رضي الله عنهم-.",
+    "ينبغي على الإمام بعث العلماء لتعليم الناس.",
+    "أهل الكفر قوم غادرون ينبغي على المسلمين أخذ الحذر منهم.",
+    "فيه جواز الحلف برب الكعبة.",
+    "إثبات صفة السمع والرؤيا والرضا وغير ذلك لله -تبارك وتعالى-.",
+    "أهل الإسلام على يقين في حياتهم وبعد موتهم بما أخبر به النبي -صلى الله عليه وسلم- من الفوز والفلاح.",
+    "تكريم الله لهم بتسخير الوحي للإخبار عنهم.",
+    "فيه فضيلة ظاهرة للشهداء وثبوت الرضا منهم ولهم وهو موافق؛ لقوله -تعالى-: (رضي الله عنهم ورضوا عنه).",
+    "أن النبي -صلى الله عليه وسلم- لا يَعْلم الغَيْب ولو كان يعلم الغيب لعلم بمقتل أصحابه -رضي الله عنهم- بل ولعلم بمكر أولئك القوم.",
+    "إثبات الكرامات لأولياء الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3597",
+   "sentences": [
+    "Fuskantar Sahabbai ga karatun Alƙur'ani da neman ilimi.",
+    "Riƙon Sahabbai da addininsu duk da tsananin talaucinsu.",
+    "Halaccin ajiye abinci da abin sha a masallaci.",
+    "Halaccin ci da sha a masallaci idan buƙata ta kira zuwa ga hakan kuma abincin kaɗan ne.",
+    "Shar'antar sadaka da falalar nema daga halal saboda ita.",
+    "Ƙoƙari a cikin ibada ba ya hana nema.",
+    "Halaccin yin rumfa a masallaci, wato wuri mai inuwa.",
+    "Halaccin kwana a masallaci.",
+    "Tawali'un Sahabbai da rashin takura wa kansu, Allah Ya yarda da su.",
+    "Ya kamata shugaba ya aika malamai don koyar da mutane.",
+    "Mutanen kafirci mutane ne masu yaudara, ya kamata Musulmai su yi hattara da su.",
+    "A cikinsa akwai halaccin rantsuwa da Ubangijin Ka'aba.",
+    "Tabbatar da siffar ji da gani da yarda da waninsu ga Allah Mai albarka Maɗaukakin sarki.",
+    "Mutanen Musulunci suna kan yaƙini a rayuwarsu da bayan mutuwarsu game da abin da Annabi tsira da amincin Allah su tabbata agare shi ya ba da labari na rabauta da nasara.",
+    "Girmama Allah gare su ta hanyar hore wahayi don ba da labari game da su.",
+    "A cikinsa akwai falala bayyananniya ga shahidai da tabbatar da yarda daga gare su da kuma gare su, kuma wannan ya dace;",
+    "da faɗinSa Maɗaukakin sarki: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "Cewa Annabi tsira da amincin Allah su tabbata agare shi ba ya sanin gaibi, da ya kasance yana sanin gaibi da ya san kisan Sahabbai nasa Allah Ya yarda da su, har ma da ya san makircin waɗannan mutane.",
+    "Tabbatar da karamomi ga waliyyan Allah Maɗaukakin sarki."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18
+   ],
+   "text": [
+    "Fuskantar Sahabbai ga karatun Alƙur'ani da neman ilimi.",
+    "Riƙon Sahabbai da addininsu duk da tsananin talaucinsu.",
+    "Halaccin ajiye abinci da abin sha a masallaci.",
+    "Halaccin ci da sha a masallaci idan buƙata ta kira zuwa ga hakan kuma abincin kaɗan ne.",
+    "Shar'antar sadaka da falalar nema daga halal saboda ita.",
+    "Ƙoƙari a cikin ibada ba ya hana nema.",
+    "Halaccin yin rumfa a masallaci, wato wuri mai inuwa.",
+    "Halaccin kwana a masallaci.",
+    "Tawali'un Sahabbai da rashin takura wa kansu, Allah Ya yarda da su.",
+    "Ya kamata shugaba ya aika malamai don koyar da mutane.",
+    "Mutanen kafirci mutane ne masu yaudara, ya kamata Musulmai su yi hattara da su.",
+    "A cikinsa akwai halaccin rantsuwa da Ubangijin Ka'aba.",
+    "Tabbatar da siffar ji da gani da yarda da waninsu ga Allah Mai albarka Maɗaukakin sarki.",
+    "Mutanen Musulunci suna kan yaƙini a rayuwarsu da bayan mutuwarsu game da abin da Annabi tsira da amincin Allah su tabbata agare shi ya ba da labari na rabauta da nasara.",
+    "Girmama Allah gare su ta hanyar hore wahayi don ba da labari game da su.",
+    "A cikinsa akwai falala bayyananniya ga shahidai da tabbatar da yarda daga gare su da kuma gare su, kuma wannan ya dace; da faɗinSa Maɗaukakin sarki: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "Cewa Annabi tsira da amincin Allah su tabbata agare shi ba ya sanin gaibi, da ya kasance yana sanin gaibi da ya san kisan Sahabbai nasa Allah Ya yarda da su, har ma da ya san makircin waɗannan mutane.",
+    "Tabbatar da karamomi ga waliyyan Allah Maɗaukakin sarki."
+   ],
+   "backSentences": [
+    "The Companions' devotion to reciting the Qur'an and seeking knowledge.",
+    "The Companions' holding fast to their religion despite their severe poverty.",
+    "The permissibility of placing food and drink in the mosque.",
+    "The permissibility of eating and drinking in the mosque if need calls for it and the food is little.",
+    "The legitimacy of charity, and the merit of earning from the lawful for it.",
+    "Exerting effort in worship does not prevent earning.",
+    "The permissibility of making a shaded place (suffah) in the mosque, that is, the shaded spot.",
+    "The permissibility of spending the night in the mosque.",
+    "The humility of the Companions and their lack of affectation, may Allah be pleased with them.",
+    "The leader should send scholars to teach people.",
+    "The people of disbelief are a treacherous people; the Muslims should be wary of them.",
+    "In it is the permissibility of swearing by the Lord of the Ka'bah.",
+    "Affirming the attribute of hearing, seeing, pleasure and others for Allah, Blessed and Exalted is He.",
+    "The people of Islam are certain, in their life and after their death, of what the Prophet, peace and blessings of Allah be upon him, told of success and prosperity.",
+    "Allah's honouring them by employing revelation to tell about them.",
+    "In it is a manifest merit for the martyrs and the affirmation of pleasure from them and for them, and it agrees;",
+    "with His saying, the Exalted: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "That the Prophet, peace and blessings of Allah be upon him, does not know the unseen; had he known the unseen, he would have known of the killing of his Companions, may Allah be pleased with them, and even of the plotting of those people.",
+    "Affirming the miracles of honour for the friends of Allah the Exalted."
+   ],
+   "backTranslation": "The Companions' devotion to reciting the Qur'an and seeking knowledge. The Companions' holding fast to their religion despite their severe poverty. The permissibility of placing food and drink in the mosque. The permissibility of eating and drinking in the mosque if need calls for it and the food is little. The legitimacy of charity, and the merit of earning from the lawful for it. Exerting effort in worship does not prevent earning. The permissibility of making a shaded place (suffah) in the mosque, that is, the shaded spot. The permissibility of spending the night in the mosque. The humility of the Companions and their lack of affectation, may Allah be pleased with them. The leader should send scholars to teach people. The people of disbelief are a treacherous people; the Muslims should be wary of them. In it is the permissibility of swearing by the Lord of the Ka'bah. Affirming the attribute of hearing, seeing, pleasure and others for Allah, Blessed and Exalted is He. The people of Islam are certain, in their life and after their death, of what the Prophet, peace and blessings of Allah be upon him, told of success and prosperity. Allah's honouring them by employing revelation to tell about them. In it is a manifest merit for the martyrs and the affirmation of pleasure from them and for them, and it agrees; with His saying, the Exalted: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119]. That the Prophet, peace and blessings of Allah be upon him, does not know the unseen; had he known the unseen, he would have known of the killing of his Companions, may Allah be pleased with them, and even of the plotting of those people. Affirming the miracles of honour for the friends of Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.islam",
+    "s.masjid",
+    "s.muslim",
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.sadaqah",
+    "s.sahabah",
+    "s.saw",
+    "s.taala",
+    "s.tabaraka"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "رضي الله عنهم ورضوا عنه",
+     "sura": 5,
+     "aya": 119,
+     "whole": false,
+     "translit": "Raḍiya Allāhu ʿanhum wa raḍū ʿanh"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
@@ -5283,6 +5597,10 @@
   {
    "id": "3576:sharh",
    "reason": "Sentence 3 quotes another narration «أن حارثة خَرَج نَظَّارا … فأتاه سَهْم فقتله» (Ahmad and al-Nasa'i), and sentence 7 another narration of al-Bukhari, hadiths that stand word for word in no HadeethEnc Arabic text in our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3597:sharh",
+   "reason": "Sentence 5 brings two other narrations in quotation marks, «ألا بَلِّغوا عنَّا قوْمَنا أنا قد لقِيْنَا ربَّنا فَرَضِي عنَّا وأرضَانا» and, from al-Bukhari, «أنهم قد لقوا ربهم، فرَضِى عنهم وأرضاهم», which stand word for word in no HadeethEnc Arabic text in our data: reports with no number here; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
