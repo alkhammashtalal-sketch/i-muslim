@@ -12508,6 +12508,251 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3503:sharh",
+   "hadith": "3503",
+   "field": "sharh",
+   "ar": "أَخْبَرَ النبيُّ صلى الله عليه وسلم أنَّ الله أعطاه خمسَ خصالٍ لم يُعْطَهُنَّ أحدٌ مِن الأنبياء قبله: \n\nأولًا: نُصِرْتُ بالرُّعْب يُقذَف في قُلوب أعدائي ولو كان بيني وبينهم مَسِيْرَة شهر. \n\nثانيًا: جُعِلَت لنا الأرضُ مسجدًا نُصلِّي أينَما كُنَّا، وطَهُورًا بالتُّراب عند العَجْز عن الماء. \n\nثالثًا: أُحِلَّتْ لنا غَنائمُ الحَرْب، وهي التي يأخذُها المسلمون في حربِهم مع الكفار. \n\nرابعًا: أُعْطِيْتُ الشَّفاعَة العُظْمَى في إراحة الناس مِن هَوْلِ مَوْقِفِ يوم القيامة. \n\nخامسًا: أُرسِلْتُ إلى الخَلْق كافة إنسِهم وجنِّهم، بخلاف الأنبياء قبله فكانوا يبعثون إلى أقوامهم فقط.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3503",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in Ilaahay siiyey shan astaamood oo aan la siin cid ka mid ah nabiyadii ka horreeyey:",
+    "Marka hore: «نُصِرْتُ بالرُّعْب» oo lagu tuuro quluubta cadowgayga xitaa haddii ay inoo dhexeyso «مَسِيْرَة شهر».",
+    "Marka labaad: «جُعِلَت لنا الأرضُ مسجدًا», waxaan tukanaynaa meel kasta oo aan joogno, «وطَهُورًا» ciidda marka biyaha la waayo.",
+    "Marka saddexaad: waxaa naloo xalaaleeyey qaniimooyinka dagaalka, waana waxa muslimiintu ka qaataan dagaalkooda ay la galaan gaalada.",
+    "Marka afraad: «أُعْطِيْتُ الشَّفاعَة» tan weyn ee dadka looga nasiyo cabsida taagnaanta Maalinta Qiyaamaha.",
+    "Marka shanaad: waxaa la ii diray makhluuqa oo dhan, insigooda iyo jinnigooda, si ka duwan nabiyadii ka horreeyey oo loo diri jiray qowmiyadooda oo keliya."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in Ilaahay siiyey shan astaamood oo aan la siin cid ka mid ah nabiyadii ka horreeyey:\n\nMarka hore: «نُصِرْتُ بالرُّعْب» oo lagu tuuro quluubta cadowgayga xitaa haddii ay inoo dhexeyso «مَسِيْرَة شهر».\n\nMarka labaad: «جُعِلَت لنا الأرضُ مسجدًا», waxaan tukanaynaa meel kasta oo aan joogno, «وطَهُورًا» ciidda marka biyaha la waayo.\n\nMarka saddexaad: waxaa naloo xalaaleeyey qaniimooyinka dagaalka, waana waxa muslimiintu ka qaataan dagaalkooda ay la galaan gaalada.\n\nMarka afraad: «أُعْطِيْتُ الشَّفاعَة» tan weyn ee dadka looga nasiyo cabsida taagnaanta Maalinta Qiyaamaha.\n\nMarka shanaad: waxaa la ii diray makhluuqa oo dhan, insigooda iyo jinnigooda, si ka duwan nabiyadii ka horreeyey oo loo diri jiray qowmiyadooda oo keliya.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that Allah gave him five traits not given to any of the prophets before him:",
+    "First: «نُصِرْتُ بالرُّعْب» cast into the hearts of my enemies, even if between me and them there is «مَسِيْرَة شهر».",
+    "Second: «جُعِلَت لنا الأرضُ مسجدًا», we pray wherever we are, «وطَهُورًا» with soil when unable to find water.",
+    "Third: the spoils of war were made lawful for us, which is what the Muslims take in their war with the disbelievers.",
+    "Fourth: «أُعْطِيْتُ الشَّفاعَة», the greatest one, in relieving people from the terror of the standing on the Day of Resurrection.",
+    "Fifth: I was sent to all creation, their humans and their jinn, unlike the prophets before him, who were sent to their peoples only."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that Allah gave him five traits not given to any of the prophets before him: First: «نُصِرْتُ بالرُّعْب» cast into the hearts of my enemies, even if between me and them there is «مَسِيْرَة شهر». Second: «جُعِلَت لنا الأرضُ مسجدًا», we pray wherever we are, «وطَهُورًا» with soil when unable to find water. Third: the spoils of war were made lawful for us, which is what the Muslims take in their war with the disbelievers. Fourth: «أُعْطِيْتُ الشَّفاعَة», the greatest one, in relieving people from the terror of the standing on the Day of Resurrection. Fifth: I was sent to all creation, their humans and their jinn, unlike the prophets before him, who were sent to their peoples only.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "نُصِرْتُ بالرُّعْب",
+    "مَسِيْرَة شهر",
+    "جُعِلَت لنا الأرضُ مسجدًا",
+    "وطَهُورًا",
+    "أُعْطِيْتُ الشَّفاعَة"
+   ],
+   "keptMore": [
+    {
+     "ar": "نُصِرْتُ بالرُّعْب",
+     "why": "sentence"
+    },
+    {
+     "ar": "مَسِيْرَة شهر",
+     "why": "sentence"
+    },
+    {
+     "ar": "جُعِلَت لنا الأرضُ مسجدًا",
+     "why": "sentence"
+    },
+    {
+     "ar": "وطَهُورًا",
+     "why": "sentence"
+    },
+    {
+     "ar": "أُعْطِيْتُ الشَّفاعَة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3503:benefits",
+   "hadith": "3503",
+   "field": "benefits",
+   "ar": [
+    "مشروعية تَعديد العبد لِنِعَم الله عليه إخبارًا بها وشُكرًا لله عليها.",
+    "فضل الله عز وجل على هذه الأمة وعلى نبيِّها بهذه الخِصال.",
+    "وجوب فعل الصلاة في وقتِها على أيِّ حالٍ كانت، ويَفعل ما يَقدر عليه من شروطها وأركانها وواجباتها.",
+    "الشفاعة التي اختص بها النبي صلى الله عليه وسلم من بين الأنبياء، أنواع؛ أحدها: شفاعته للخلق في فَصْلِ القَضَاء بينهم، ومنها: شفاعته في دخول أهل الجنة الجنة، ومنها: شفاعته خاصة في عمِّه أبي طالب في تخفيف النار عنه لا في الخروج؛ لأنه مات كافرًا.",
+    "خِصال للنبي صلى الله عليه وسلم كثيرة لم تُذْكَر في هذا الحديث ومنها: أُعْطِيَ جوامع الكلم، وخُتِمَ به النبيُّون، وجُعلت صفوفُنا كصفوف الملائكة وغيرها من الخصال."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3503",
+   "sentences": [
+    "Sharci ahaanshaha in addoonku tiriyo nicmooyinka Ilaahay ee korkiisa ah, isagoo ka warramaya oo Ilaahay ugu mahadnaqaya.",
+    "Fadliga Ilaahay Casa Wajala ee uu ummaddan iyo Nabigeeda ugu yeelay astaamahan.",
+    "Waajibnimada in salaadda la tukado waqtigeeda xaalad kasta oo ay tahay, oo uu sameeyo wixii uu awoodo oo shuruudaheeda, tiirarkeeda iyo waajibaadkeeda ah.",
+    "Shafeecada uu Nabigu nabadgelyo iyo naxariis Allaha siiyee ku gaar noqday nabiyada dhexdooda waa noocyo;",
+    "midkood: shafeecadiisa makhluuqa ee kala saaridda xukunka dhexdooda, waxaana ka mid ah: shafeecadiisa in dadka Janada gala Janada, waxaana ka mid ah: shafeecadiisa gaarka ah ee adeerkiis Abuu Daalib in naarta laga fududeeyo ee ma aha inuu ka soo baxo;",
+    "maxaa yeelay wuxuu dhintay isagoo gaal ah.",
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu leeyahay astaamo badan oo aan lagu sheegin xadiiskan, waxaana ka mid ah: waxaa la siiyey erayada kooban ee macnaha badan, isaga ayaa lagu xiray nabiyada, safafkayagana waxaa laga dhigay sida safafka malaa'igta, iyo astaamo kale."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    6
+   ],
+   "text": [
+    "Sharci ahaanshaha in addoonku tiriyo nicmooyinka Ilaahay ee korkiisa ah, isagoo ka warramaya oo Ilaahay ugu mahadnaqaya.",
+    "Fadliga Ilaahay Casa Wajala ee uu ummaddan iyo Nabigeeda ugu yeelay astaamahan.",
+    "Waajibnimada in salaadda la tukado waqtigeeda xaalad kasta oo ay tahay, oo uu sameeyo wixii uu awoodo oo shuruudaheeda, tiirarkeeda iyo waajibaadkeeda ah.",
+    "Shafeecada uu Nabigu nabadgelyo iyo naxariis Allaha siiyee ku gaar noqday nabiyada dhexdooda waa noocyo; midkood: shafeecadiisa makhluuqa ee kala saaridda xukunka dhexdooda, waxaana ka mid ah: shafeecadiisa in dadka Janada gala Janada, waxaana ka mid ah: shafeecadiisa gaarka ah ee adeerkiis Abuu Daalib in naarta laga fududeeyo ee ma aha inuu ka soo baxo; maxaa yeelay wuxuu dhintay isagoo gaal ah.",
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu leeyahay astaamo badan oo aan lagu sheegin xadiiskan, waxaana ka mid ah: waxaa la siiyey erayada kooban ee macnaha badan, isaga ayaa lagu xiray nabiyada, safafkayagana waxaa laga dhigay sida safafka malaa'igta, iyo astaamo kale."
+   ],
+   "backSentences": [
+    "The legitimacy of the servant counting the blessings of Allah upon him, telling of them and thanking Allah for them.",
+    "The favour of Allah, Mighty and Majestic, on this ummah and on its Prophet with these traits.",
+    "The obligation of performing the prayer in its time in whatever state, doing what one is able to of its conditions, pillars and obligations.",
+    "The intercession by which the Prophet, peace and blessings of Allah be upon him, was singled out among the prophets is of kinds;",
+    "one of them: his intercession for creation in the judgement between them; and of them: his intercession for the people of Paradise to enter Paradise; and of them: his particular intercession for his uncle Abu Talib, to lighten the Fire for him, not to bring him out;",
+    "because he died a disbeliever.",
+    "The Prophet, peace and blessings of Allah be upon him, has many traits not mentioned in this hadith, among them: he was given concise comprehensive words, the prophets were sealed with him, and our rows were made like the rows of the angels, and other traits."
+   ],
+   "backTranslation": "The legitimacy of the servant counting the blessings of Allah upon him, telling of them and thanking Allah for them. The favour of Allah, Mighty and Majestic, on this ummah and on its Prophet with these traits. The obligation of performing the prayer in its time in whatever state, doing what one is able to of its conditions, pillars and obligations. The intercession by which the Prophet, peace and blessings of Allah be upon him, was singled out among the prophets is of kinds; one of them: his intercession for creation in the judgement between them; and of them: his intercession for the people of Paradise to enter Paradise; and of them: his particular intercession for his uncle Abu Talib, to lighten the Fire for him, not to bring him out; because he died a disbeliever. The Prophet, peace and blessings of Allah be upon him, has many traits not mentioned in this hadith, among them: he was given concise comprehensive words, the prophets were sealed with him, and our rows were made like the rows of the angels, and other traits.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.jannah",
+    "s.malaikah",
+    "s.nabi",
+    "s.nar",
+    "s.salah",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3504:sharh",
+   "hadith": "3504",
+   "field": "sharh",
+   "ar": "أخبر رسول الله صلى الله عليه وسلم أن الرجل إذا خرج من بيته فقال: باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله، يناديه ملك يا عبد الله هديت إلى طريق الحق، وكفيت همك، وحفظت من الأعداء؛ فيبتعد عنه الشيطان الموكل عليه، فيقول شيطان آخر لهذا الشيطان: كيف لك بإضلال رجل قد هدي، وكفي، ووقي من الشياطين أجمعين؟ لأنه قال هذه الكلمات فإنك لا تقدر عليه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3504",
+   "sentences": [
+    "Rasuulka Ilaahay nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in ninku marka uu gurigiisa ka baxo oo uu yiraahdo: «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله», uu u yeero malag: Addoonka Ilaahayow, waxaa laguu hanuuniyey jidka xaqa, waxaa lagaa filnaaday walwalkaaga, waxaana lagaa ilaaliyey cadowga;",
+    "markaasaa ka fogaada shaydaanka loo xilsaaray, markaasaa shaydaan kale ku yiraahda shaydaankan: Sidee baad u lumin kartaa nin «قد هدي، وكفي، ووقي» shayaadiinta oo dhan?",
+    "Maxaa yeelay wuxuu yiri erayadan, adigu awood uma lihid."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Rasuulka Ilaahay nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in ninku marka uu gurigiisa ka baxo oo uu yiraahdo: «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله», uu u yeero malag: Addoonka Ilaahayow, waxaa laguu hanuuniyey jidka xaqa, waxaa lagaa filnaaday walwalkaaga, waxaana lagaa ilaaliyey cadowga; markaasaa ka fogaada shaydaanka loo xilsaaray, markaasaa shaydaan kale ku yiraahda shaydaankan: Sidee baad u lumin kartaa nin «قد هدي، وكفي، ووقي» shayaadiinta oo dhan? Maxaa yeelay wuxuu yiri erayadan, adigu awood uma lihid.",
+   "backSentences": [
+    "The Messenger of Allah, peace and blessings of Allah be upon him, told that when a man goes out of his house and says: «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله», an angel calls to him: O servant of Allah, you have been guided to the path of truth, your concern has been sufficed, and you have been protected from enemies;",
+    "so the devil assigned to him moves away from him, and another devil says to this devil: How can you lead astray a man who «قد هدي، وكفي، ووقي» from all the devils?",
+    "Because he said these words, you have no power over him."
+   ],
+   "backTranslation": "The Messenger of Allah, peace and blessings of Allah be upon him, told that when a man goes out of his house and says: «باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله», an angel calls to him: O servant of Allah, you have been guided to the path of truth, your concern has been sufficed, and you have been protected from enemies; so the devil assigned to him moves away from him, and another devil says to this devil: How can you lead astray a man who «قد هدي، وكفي، ووقي» from all the devils? Because he said these words, you have no power over him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.rasul",
+    "s.saw",
+    "s.shaytan"
+   ],
+   "keptArabic": [
+    "باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله",
+    "قد هدي، وكفي، ووقي"
+   ],
+   "keptMore": [
+    {
+     "ar": "باسم الله، توكلت على الله، لا حول ولا قوة إلا بالله",
+     "why": "sentence"
+    },
+    {
+     "ar": "قد هدي، وكفي، ووقي",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3504:benefits",
+   "hadith": "3504",
+   "field": "benefits",
+   "ar": [
+    "استحباب هذا القول عند الخروج من المنزل؛ ليحصل ما فيه من خير.",
+    "فضل التوكل على الله -عز وجل-، والالتجاء إليه بالقول والفعل، وأن ذلك حصن للمؤمن من كل شر.",
+    "لا حول ولا قوة للعبد في كافة أموره إلا بالله.",
+    "عجز الشيطان عن غواية من هداه الله، وحبَّب إليه الإيمان وزينه في قلبه.",
+    "تعاون الشياطين لإضلال العباد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3504",
+   "sentences": [
+    "Waxaa la jecel yahay hadalkan marka guriga laga baxayo;",
+    "si loo helo khayrka ku jira.",
+    "Fadliga ku tawakalka Ilaahay Casa Wajala, iyo u magangalkiisa hadal iyo ficil, iyo in taasi tahay qalcad u ah muuminka shar kasta.",
+    "Addoonku ma laha xeelad iyo xoog arrimihiisa oo dhan Ilaahay mooyee.",
+    "Shaydaanku wuu ka awood beelay inuu lumiyo qofkii Ilaahay hanuuniyey oo iimaanka u jeclaysiiyey oo qalbigiisa ku qurxiyey.",
+    "Iskaashiga shayaadiinta si ay u lumiyaan addoomada."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Waxaa la jecel yahay hadalkan marka guriga laga baxayo; si loo helo khayrka ku jira.",
+    "Fadliga ku tawakalka Ilaahay Casa Wajala, iyo u magangalkiisa hadal iyo ficil, iyo in taasi tahay qalcad u ah muuminka shar kasta.",
+    "Addoonku ma laha xeelad iyo xoog arrimihiisa oo dhan Ilaahay mooyee.",
+    "Shaydaanku wuu ka awood beelay inuu lumiyo qofkii Ilaahay hanuuniyey oo iimaanka u jeclaysiiyey oo qalbigiisa ku qurxiyey.",
+    "Iskaashiga shayaadiinta si ay u lumiyaan addoomada."
+   ],
+   "backSentences": [
+    "The recommendation of this saying when going out of the house;",
+    "so that the good in it is gained.",
+    "The merit of reliance on Allah, Mighty and Majestic, and of turning to Him in word and deed, and that this is a fortress for the believer from every evil.",
+    "The servant has no might and no power in all his affairs except by Allah.",
+    "The inability of the devil to mislead one whom Allah has guided and to whom He has made faith beloved and adorned it in his heart.",
+    "The devils' cooperating to lead the servants astray."
+   ],
+   "backTranslation": "The recommendation of this saying when going out of the house; so that the good in it is gained. The merit of reliance on Allah, Mighty and Majestic, and of turning to Him in word and deed, and that this is a fortress for the believer from every evil. The servant has no might and no power in all his affairs except by Allah. The inability of the devil to mislead one whom Allah has guided and to whom He has made faith beloved and adorned it in his heart. The devils' cooperating to lead the servants astray.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.iman",
+    "s.mumin",
+    "s.shaytan"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
