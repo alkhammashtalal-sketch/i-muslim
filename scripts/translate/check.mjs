@@ -847,9 +847,13 @@ export async function checkMuyassarRow(row, lang, ctx) {
   } else if (lang === 'am') {
     // Amharic is written in Ethiopic script: at least 80% of the letters, the ayah's Arabic words kept in quotation
     // marks or parentheses (decision 62, as Urdu) set aside, and no Latin letter at all
-    const own = (textOut.replace(/\p{Script=Arabic}+/gu, ' ').match(/\p{L}/gu) ?? []).length || 1
-    if ((textOut.match(/\p{Script=Ethiopic}/gu) ?? []).length / own < 0.8) err('not_target_language: under 80% Ethiopic script')
-    const latin = text.match(/[A-Za-zÀ-ɏ]+/g)
+    // (a hadith's Latin reference, add239 §1.2, is not the translator's own writing: it is set aside as in bn and hi)
+    const noRefAm = hq6.reduce((a, q) => a.split(q.url).join(' ').split(`HadeethEnc ${q.hadith}`).join(' '), textOut)
+    const own = (noRefAm.replace(/\p{Script=Arabic}+/gu, ' ').match(/\p{L}/gu) ?? []).length || 1
+    if ((noRefAm.match(/\p{Script=Ethiopic}/gu) ?? []).length / own < 0.8) err('not_target_language: under 80% Ethiopic script')
+    // add239 §1.2: a Latin source reference is allowed when it stands in the translation itself and names a hadith the row keeps
+    // (hadithQuotes: «HadeethEnc N» and its URL, as ur/bn/hi); every other Latin letter is an error, the Amharic script is written instead
+    const latin = hq6.reduce((a, q) => a.split(q.url).join(' ').split(`HadeethEnc ${q.hadith}`).join(' '), text).match(/[A-Za-zÀ-ɏ]+/g)
     if (latin) err(`Latin letters in Amharic: ${latin.slice(0, 5).join(' ')}`)
   } else if (lang in MUYASSAR_NON_LATIN) {
     // decision 147: Bengali and Hindi as Urdu. The ayah's words kept byte for byte are Arabic script (decision 62) and the

@@ -1619,6 +1619,39 @@
    "reviewer": null
   },
   {
+   "id": "quran:2:59",
+   "ar": "فبدَّل الجائرون الضالون من بني إسرائيل قول الله، وحرَّفوا القول والفعل جميعًا، إذ دخلوا يزحفون على أستاههم وقالوا: حبة في شعرة، واستهزءوا بدين الله. فأنزل الله عليهم عذابًا من السماء؛ بسبب تمردهم وخروجهم عن طاعة الله.",
+   "sentences": [
+    "ከእስራኤል ልጆች ውስጥ በዳዮችና ተሳሳቾች የአላህን ቃል ለወጡ፤ ንግግርንም ሥራንም በአንድነት አጣመሙ፤ በገቡ ጊዜ፦ \"يزحفون على أستاههم وقالوا: حبة في شعرة\" (HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268)፤ የአላህንም ሃይማኖት አላገጡ።",
+    "አላህም ከሰማይ በእነርሱ ላይ ቅጣትን አወረደ፤",
+    "ይህም በማመጻቸውና ከአላህ ትእዛዝ በመውጣታቸው ምክንያት ነው።"
+   ],
+   "text": "ከእስራኤል ልጆች ውስጥ በዳዮችና ተሳሳቾች የአላህን ቃል ለወጡ፤ ንግግርንም ሥራንም በአንድነት አጣመሙ፤ በገቡ ጊዜ፦ \"يزحفون على أستاههم وقالوا: حبة في شعرة\" (HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268)፤ የአላህንም ሃይማኖት አላገጡ። አላህም ከሰማይ በእነርሱ ላይ ቅጣትን አወረደ፤ ይህም በማመጻቸውና ከአላህ ትእዛዝ በመውጣታቸው ምክንያት ነው።",
+   "backSentences": [
+    "The unjust and the astray among the Children of Israel changed the word of Allah, and distorted both speech and deed together; when they entered: \"[kept in Arabic]\" (HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268); and they mocked the religion of Allah.",
+    "So Allah sent down a punishment upon them from the sky;",
+    "this is because of their rebellion and their going out from the command of Allah."
+   ],
+   "backTranslation": "The unjust and the astray among the Children of Israel changed the word of Allah, and distorted both speech and deed together; when they entered: \"[kept in Arabic]\" (HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268); and they mocked the religion of Allah. So Allah sent down a punishment upon them from the sky; this is because of their rebellion and their going out from the command of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "يزحفون على أستاههم وقالوا: حبة في شعرة",
+     "source": "HadeethEnc",
+     "hadith": "65268",
+     "url": "https://hadeethenc.com/ar/browse/hadith/65268",
+     "ref": "HadeethEnc 65268 (متفق عليه, صحيح): the Prophet's words, as the Muyassar gives them"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:2:60",
    "ar": "واذكروا نعمتنا عليكم -وأنتم عطاش في التِّيْه- حين دعانا موسى -بضراعة- أن نسقي قومه، فقلنا: اضرب بعصاك الحجر، فضرب، فانفجرت منه اثنتا عشرة عينًا، بعدد القبائل، مع إعلام كل قبيلة بالعين الخاصة بها حتى لا يتنازعوا. وقلنا لهم: كلوا واشربوا من رزق الله، ولا تسعوا في الأرض مفسدين.",
    "sentences": [

@@ -10,6 +10,74 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:10:1",
+   "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(Alif Laam Raa) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara."
+   ],
+   "text": "(Alif Laam Raa) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara.",
+   "backSentences": [
+    "(Alif Laam Raa) The discussion of the disconnected letters has passed at the beginning of Surat Al-Baqarah."
+   ],
+   "backTranslation": "(Alif Laam Raa) The discussion of the disconnected letters has passed at the beginning of Surat Al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:1",
+   "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(Alif Laam Raa) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara."
+   ],
+   "text": "(Alif Laam Raa) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara.",
+   "backSentences": [
+    "(Alif Laam Raa) The discussion of the disconnected letters has passed at the beginning of Surat Al-Baqarah."
+   ],
+   "backTranslation": "(Alif Laam Raa) The discussion of the disconnected letters has passed at the beginning of Surat Al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:1",
+   "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(Alif Laam Raa) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara."
+   ],
+   "text": "(Alif Laam Raa) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara.",
+   "backSentences": [
+    "(Alif Laam Raa) The discussion of the disconnected letters has passed at the beginning of Surat Al-Baqarah."
+   ],
+   "backTranslation": "(Alif Laam Raa) The discussion of the disconnected letters has passed at the beginning of Surat Al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:1",
+   "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(Alif Laam Raa) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara."
+   ],
+   "text": "(Alif Laam Raa) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara.",
+   "backSentences": [
+    "(Alif Laam Raa) The discussion of the disconnected letters has passed at the beginning of Surat Al-Baqarah."
+   ],
+   "backTranslation": "(Alif Laam Raa) The discussion of the disconnected letters has passed at the beginning of Surat Al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:15:3",
    "ar": "اترك -أيها الرسول- الكفار يأكلوا، ويستمتعوا بدنياهم، ويشغلهم الطمع فيها عن طاعة الله، فسوف يعلمون عاقبة أمرهم الخاسرة في الدنيا والآخرة.",
    "sentences": [
@@ -1216,6 +1284,110 @@
    "glossaryTerms": [
     "m.islam",
     "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:16:27",
+   "ar": "ثم يوم القيامة يفضحهم الله بالعذاب ويذلُّهم به، ويقول: أين شركائي من الآلهة التي عبدتموها من دوني؛ ليدفعوا عنكم العذاب، وقد كنتم تحاربون الأنبياء والمؤمنين وتعادونهم لأجلهم؟ قال العلماء الربانيون: إن الذل في هذا اليوم والعذاب على الكافرين بالله ورسله، الذين تقبض الملائكة أرواحهم في حال ظلمهم لأنفسهم بالكفر، فاستسْلَموا لأمر الله حين رأوا الموت، وأنكروا ما كانوا يعبدون من دون الله، وقالوا: ما كنا نعمل شيئًا من المعاصي، فيقال لهم: كَذَبْتم، قد كنتم تعملونها، إن الله عليم بأعمالكم كلها، وسيجازيكم عليها.",
+   "sentences": [
+    "Sa'an nan a Ranar Ƙiyãma Allah zai kunyata su da azãba, Ya wulãkanta su da ita, kuma Ya ce: Ina abõkan tarayyaTa daga abubuwan bautãwa waɗanda kuka bauta musu ba Ni ba;",
+    "dõmin su tunkuɗe muku azãba, alhãli kuwa kun kasance kunã yãƙar annabãwa da mũminai kuma kunã ƙin su sabõda waɗannan abubuwan bautãwa?",
+    "Malamai masu ilmi na Ubangiji suka ce: Lalle ne wulãkanci a yau da azãba suna kan kãfirai waɗanda suka ƙaryata Allah da manzanninSa, waɗanda mala'iku ke karɓar rãyukansu a hãlin sunã zãluntar kansu da kãfirci; sai suka miƙa wuya ga umarnin Allah lõkacin da suka ga mutuwa, suka musunta “abin da suka kasance sunã bautãwa” [Sũrar As-Saffat 37:22, ma'anar Alƙur'ãni ta Gummi], “Wanin Allah” [Sũrar As-Saffat 37:23, ma'anar Alƙur'ãni ta Gummi], kuma suka ce: Ba mu kasance muna aikata wani abu na sãɓo ba. Sai a ce musu: Kun yi ƙarya, haƙĩƙa kun kasance kunã aikatã shi; lalle Allah Masani ne ga ayyukanku duka, kuma zai sãka muku a kansu."
+   ],
+   "text": "Sa'an nan a Ranar Ƙiyãma Allah zai kunyata su da azãba, Ya wulãkanta su da ita, kuma Ya ce: Ina abõkan tarayyaTa daga abubuwan bautãwa waɗanda kuka bauta musu ba Ni ba; dõmin su tunkuɗe muku azãba, alhãli kuwa kun kasance kunã yãƙar annabãwa da mũminai kuma kunã ƙin su sabõda waɗannan abubuwan bautãwa? Malamai masu ilmi na Ubangiji suka ce: Lalle ne wulãkanci a yau da azãba suna kan kãfirai waɗanda suka ƙaryata Allah da manzanninSa, waɗanda mala'iku ke karɓar rãyukansu a hãlin sunã zãluntar kansu da kãfirci; sai suka miƙa wuya ga umarnin Allah lõkacin da suka ga mutuwa, suka musunta “abin da suka kasance sunã bautãwa” [Sũrar As-Saffat 37:22, ma'anar Alƙur'ãni ta Gummi], “Wanin Allah” [Sũrar As-Saffat 37:23, ma'anar Alƙur'ãni ta Gummi], kuma suka ce: Ba mu kasance muna aikata wani abu na sãɓo ba. Sai a ce musu: Kun yi ƙarya, haƙĩƙa kun kasance kunã aikatã shi; lalle Allah Masani ne ga ayyukanku duka, kuma zai sãka muku a kansu.",
+   "backSentences": [
+    "Then on the Day of Resurrection Allah will shame them with punishment and humiliate them by it, and will say: Where are My partners from the objects of worship that you worshipped other than Me;",
+    "so that they would ward off the punishment from you, while you used to fight the prophets and the believers and to hate them for the sake of those objects of worship?",
+    "The learned scholars of the Lord said: Surely disgrace today and punishment are upon the disbelievers who denied Allah and His messengers, whose souls the angels take while they are wronging themselves by disbelief; so they submitted to the command of Allah when they saw death, and they denied \"what they used to worship\" [As-Saffat 37:22, translation of the meanings by Gummi], \"Other than Allah\" [As-Saffat 37:23, translation of the meanings by Gummi], and said: We were not doing any sin. Then it is said to them: You have lied, you indeed used to do it; surely Allah is Knowing of all your deeds, and will recompense you for them."
+   ],
+   "backTranslation": "Then on the Day of Resurrection Allah will shame them with punishment and humiliate them by it, and will say: Where are My partners from the objects of worship that you worshipped other than Me; so that they would ward off the punishment from you, while you used to fight the prophets and the believers and to hate them for the sake of those objects of worship? The learned scholars of the Lord said: Surely disgrace today and punishment are upon the disbelievers who denied Allah and His messengers, whose souls the angels take while they are wronging themselves by disbelief; so they submitted to the command of Allah when they saw death, and they denied \"what they used to worship\" [As-Saffat 37:22, translation of the meanings by Gummi], \"Other than Allah\" [As-Saffat 37:23, translation of the meanings by Gummi], and said: We were not doing any sin. Then it is said to them: You have lied, you indeed used to do it; surely Allah is Knowing of all your deeds, and will recompense you for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.malaikah",
+    "m.muminun",
+    "m.nabi",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:22",
+     "sura": 37,
+     "aya": 22,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "abin da suka kasance sunã bautãwa",
+     "ar": "وَمَا كَانُوا يَعْبُدُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "37:23",
+     "sura": 37,
+     "aya": 23,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Wanin Allah",
+     "ar": "مِن دُونِ اللَّهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:16:28",
+   "ar": "ثم يوم القيامة يفضحهم الله بالعذاب ويذلُّهم به، ويقول: أين شركائي من الآلهة التي عبدتموها من دوني؛ ليدفعوا عنكم العذاب، وقد كنتم تحاربون الأنبياء والمؤمنين وتعادونهم لأجلهم؟ قال العلماء الربانيون: إن الذل في هذا اليوم والعذاب على الكافرين بالله ورسله، الذين تقبض الملائكة أرواحهم في حال ظلمهم لأنفسهم بالكفر، فاستسْلَموا لأمر الله حين رأوا الموت، وأنكروا ما كانوا يعبدون من دون الله، وقالوا: ما كنا نعمل شيئًا من المعاصي، فيقال لهم: كَذَبْتم، قد كنتم تعملونها، إن الله عليم بأعمالكم كلها، وسيجازيكم عليها.",
+   "sentences": [
+    "Sa'an nan a Ranar Ƙiyãma Allah zai kunyata su da azãba, Ya wulãkanta su da ita, kuma Ya ce: Ina abõkan tarayyaTa daga abubuwan bautãwa waɗanda kuka bauta musu ba Ni ba;",
+    "dõmin su tunkuɗe muku azãba, alhãli kuwa kun kasance kunã yãƙar annabãwa da mũminai kuma kunã ƙin su sabõda waɗannan abubuwan bautãwa?",
+    "Malamai masu ilmi na Ubangiji suka ce: Lalle ne wulãkanci a yau da azãba suna kan kãfirai waɗanda suka ƙaryata Allah da manzanninSa, waɗanda mala'iku ke karɓar rãyukansu a hãlin sunã zãluntar kansu da kãfirci; sai suka miƙa wuya ga umarnin Allah lõkacin da suka ga mutuwa, suka musunta “abin da suka kasance sunã bautãwa” [Sũrar As-Saffat 37:22, ma'anar Alƙur'ãni ta Gummi], “Wanin Allah” [Sũrar As-Saffat 37:23, ma'anar Alƙur'ãni ta Gummi], kuma suka ce: Ba mu kasance muna aikata wani abu na sãɓo ba. Sai a ce musu: Kun yi ƙarya, haƙĩƙa kun kasance kunã aikatã shi; lalle Allah Masani ne ga ayyukanku duka, kuma zai sãka muku a kansu."
+   ],
+   "text": "Sa'an nan a Ranar Ƙiyãma Allah zai kunyata su da azãba, Ya wulãkanta su da ita, kuma Ya ce: Ina abõkan tarayyaTa daga abubuwan bautãwa waɗanda kuka bauta musu ba Ni ba; dõmin su tunkuɗe muku azãba, alhãli kuwa kun kasance kunã yãƙar annabãwa da mũminai kuma kunã ƙin su sabõda waɗannan abubuwan bautãwa? Malamai masu ilmi na Ubangiji suka ce: Lalle ne wulãkanci a yau da azãba suna kan kãfirai waɗanda suka ƙaryata Allah da manzanninSa, waɗanda mala'iku ke karɓar rãyukansu a hãlin sunã zãluntar kansu da kãfirci; sai suka miƙa wuya ga umarnin Allah lõkacin da suka ga mutuwa, suka musunta “abin da suka kasance sunã bautãwa” [Sũrar As-Saffat 37:22, ma'anar Alƙur'ãni ta Gummi], “Wanin Allah” [Sũrar As-Saffat 37:23, ma'anar Alƙur'ãni ta Gummi], kuma suka ce: Ba mu kasance muna aikata wani abu na sãɓo ba. Sai a ce musu: Kun yi ƙarya, haƙĩƙa kun kasance kunã aikatã shi; lalle Allah Masani ne ga ayyukanku duka, kuma zai sãka muku a kansu.",
+   "backSentences": [
+    "Then on the Day of Resurrection Allah will shame them with punishment and humiliate them by it, and will say: Where are My partners from the objects of worship that you worshipped other than Me;",
+    "so that they would ward off the punishment from you, while you used to fight the prophets and the believers and to hate them for the sake of those objects of worship?",
+    "The learned scholars of the Lord said: Surely disgrace today and punishment are upon the disbelievers who denied Allah and His messengers, whose souls the angels take while they are wronging themselves by disbelief; so they submitted to the command of Allah when they saw death, and they denied \"what they used to worship\" [As-Saffat 37:22, translation of the meanings by Gummi], \"Other than Allah\" [As-Saffat 37:23, translation of the meanings by Gummi], and said: We were not doing any sin. Then it is said to them: You have lied, you indeed used to do it; surely Allah is Knowing of all your deeds, and will recompense you for them."
+   ],
+   "backTranslation": "Then on the Day of Resurrection Allah will shame them with punishment and humiliate them by it, and will say: Where are My partners from the objects of worship that you worshipped other than Me; so that they would ward off the punishment from you, while you used to fight the prophets and the believers and to hate them for the sake of those objects of worship? The learned scholars of the Lord said: Surely disgrace today and punishment are upon the disbelievers who denied Allah and His messengers, whose souls the angels take while they are wronging themselves by disbelief; so they submitted to the command of Allah when they saw death, and they denied \"what they used to worship\" [As-Saffat 37:22, translation of the meanings by Gummi], \"Other than Allah\" [As-Saffat 37:23, translation of the meanings by Gummi], and said: We were not doing any sin. Then it is said to them: You have lied, you indeed used to do it; surely Allah is Knowing of all your deeds, and will recompense you for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.malaikah",
+    "m.muminun",
+    "m.nabi",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:22",
+     "sura": 37,
+     "aya": 22,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "abin da suka kasance sunã bautãwa",
+     "ar": "وَمَا كَانُوا يَعْبُدُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "37:23",
+     "sura": 37,
+     "aya": 23,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Wanin Allah",
+     "ar": "مِن دُونِ اللَّهِ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
