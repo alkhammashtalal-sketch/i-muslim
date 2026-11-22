@@ -11409,6 +11409,519 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3473:sharh",
+   "hadith": "3473",
+   "field": "sharh",
+   "ar": "كان الصحابة يرون عمر يحكم على أمور لا تكون ظاهرة واضحة لغيره من الناس، ثم لما تتضح تلك الأمور يظهر أنَّ حكم عمر عليها قبل ظهورها كان موافقا لما وقعت وظهرت في الواقع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3473",
+   "sentences": [
+    "Awọn Saabe maa n ri Umar ti o n dajọ lori awọn ọrọ ti ko han gbangba fun awọn eniyan miran; lẹyin naa nigba ti awọn ọrọ naa ba han, yoo fi han pe idajọ Umar lori wọn ṣaaju ki wọn to han ba bi wọn ṣe ṣẹlẹ ti wọn si han ni otitọ mu."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Awọn Saabe maa n ri Umar ti o n dajọ lori awọn ọrọ ti ko han gbangba fun awọn eniyan miran; lẹyin naa nigba ti awọn ọrọ naa ba han, yoo fi han pe idajọ Umar lori wọn ṣaaju ki wọn to han ba bi wọn ṣe ṣẹlẹ ti wọn si han ni otitọ mu.",
+   "backSentences": [
+    "The Companions used to see Umar judge matters that were not apparent and clear to other people; then, when those matters became clear, it appeared that Umar's judgement on them before they appeared agreed with how they happened and appeared in reality."
+   ],
+   "backTranslation": "The Companions used to see Umar judge matters that were not apparent and clear to other people; then, when those matters became clear, it appeared that Umar's judgement on them before they appeared agreed with how they happened and appeared in reality.",
+   "glossaryTerms": [
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3473:benefits",
+   "hadith": "3473",
+   "field": "benefits",
+   "ar": [
+    "فضل عمر -رضي الله عنه- وفراسته وبيان قوة توقعه وشدة ذكائه، وهذا من فضل الله عليه؛ فإن الله -تعالى- يمنح عبده الصالح مثل ذلك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3473",
+   "sentences": [
+    "Ọla Umar, ki Ọlọhun yọnu si i, ati oye ọkan rẹ, ati alaye agbara asọtẹlẹ rẹ ati lile ọgbọn rẹ; eyi si wa ninu oore Ọlọhun lori rẹ;",
+    "nitori pe Ọlọhun ti ọla Rẹ ga maa n fun ẹru Rẹ ti o jẹ ẹni rere ni iru iyẹn."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "Ọla Umar, ki Ọlọhun yọnu si i, ati oye ọkan rẹ, ati alaye agbara asọtẹlẹ rẹ ati lile ọgbọn rẹ; eyi si wa ninu oore Ọlọhun lori rẹ; nitori pe Ọlọhun ti ọla Rẹ ga maa n fun ẹru Rẹ ti o jẹ ẹni rere ni iru iyẹn."
+   ],
+   "backSentences": [
+    "The merit of Umar, may Allah be pleased with him, and his insight, and a statement of the strength of his foresight and the sharpness of his intelligence; and this is of Allah's favour upon him;",
+    "for Allah the Exalted grants His righteous servant the like of that."
+   ],
+   "backTranslation": "The merit of Umar, may Allah be pleased with him, and his insight, and a statement of the strength of his foresight and the sharpness of his intelligence; and this is of Allah's favour upon him; for Allah the Exalted grants His righteous servant the like of that.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3479:sharh",
+   "hadith": "3479",
+   "field": "sharh",
+   "ar": "يخبرنا صلى الله عليه وسلم أن هناك من الناس من لا يفكر عند إرادته الكلام هل هذا الكلام الذي سيقوله خير أم لا؟.\nوالنتيجة تكون أن هذا المتكلم يقع بسبب عدم هذا التفكير في المحظور، ويعرض نفسه لعذاب الله في نار جهنم – عياذاً بالله- وربما يسقط في النار لمسافة هي أبعد مما بين المشرق والمغرب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3479",
+   "sentences": [
+    "O ki ikẹ ati ọla Ọlọhun maa ba a n sọ fun wa pe awọn kan wa ninu awọn eniyan ti ko ni i ronu nigba ti wọn ba fẹ sọrọ, boya ọrọ yii ti oun fẹ sọ dara tabi ko dara?",
+    "Abajade rẹ ni pe ẹni ti n sọrọ yii yoo ko sinu ohun eewọ nitori aironu yii, yoo si fi ara rẹ han si iya Ọlọhun ninu Ina Jahannama, Ọlọhun ṣọ wa, o si le ja sinu Ina ni ijinna kan ti o jẹ «أبعد مما بين المشرق والمغرب»."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "O ki ikẹ ati ọla Ọlọhun maa ba a n sọ fun wa pe awọn kan wa ninu awọn eniyan ti ko ni i ronu nigba ti wọn ba fẹ sọrọ, boya ọrọ yii ti oun fẹ sọ dara tabi ko dara?\n\nAbajade rẹ ni pe ẹni ti n sọrọ yii yoo ko sinu ohun eewọ nitori aironu yii, yoo si fi ara rẹ han si iya Ọlọhun ninu Ina Jahannama, Ọlọhun ṣọ wa, o si le ja sinu Ina ni ijinna kan ti o jẹ «أبعد مما بين المشرق والمغرب».",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells us that among people is one who does not think, when he wants to speak, whether this speech he will say is good or not?",
+    "And the result is that this speaker falls, because of this lack of thought, into the forbidden, and exposes himself to the punishment of Allah in the fire of Hell - Allah protect us - and he may fall into the Fire a distance that is «أبعد مما بين المشرق والمغرب»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells us that among people is one who does not think, when he wants to speak, whether this speech he will say is good or not? And the result is that this speaker falls, because of this lack of thought, into the forbidden, and exposes himself to the punishment of Allah in the fire of Hell - Allah protect us - and he may fall into the Fire a distance that is «أبعد مما بين المشرق والمغرب».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nar",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أبعد مما بين المشرق والمغرب"
+   ],
+   "keptMore": [
+    {
+     "ar": "أبعد مما بين المشرق والمغرب",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3479:benefits",
+   "hadith": "3479",
+   "field": "benefits",
+   "ar": [
+    "ينبغي للإنسان أن لا يكثر الكلام.",
+    "يجب على الإنسان أن يحفظ لسانه في كل أحواله، كالغضب والرضا، وألا يتكلم فيما لا يعنيه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3479",
+   "sentences": [
+    "Ko yẹ ki eniyan maa sọrọ pupọ.",
+    "O jẹ dandan fun eniyan lati ṣọ ahọn rẹ ni gbogbo ipo rẹ, gẹgẹ bi ibinu ati idunnu, ki o si ma sọrọ nipa ohun ti ko kan an."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Ko yẹ ki eniyan maa sọrọ pupọ.",
+    "O jẹ dandan fun eniyan lati ṣọ ahọn rẹ ni gbogbo ipo rẹ, gẹgẹ bi ibinu ati idunnu, ki o si ma sọrọ nipa ohun ti ko kan an."
+   ],
+   "backSentences": [
+    "A person should not speak much.",
+    "A person must guard his tongue in all his states, such as anger and contentment, and not speak about what does not concern him."
+   ],
+   "backTranslation": "A person should not speak much. A person must guard his tongue in all his states, such as anger and contentment, and not speak about what does not concern him.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3480:benefits",
+   "hadith": "3480",
+   "field": "benefits",
+   "ar": [
+    "الحث على مجاهدة المخالفين للشرع بأقوالهم وأفعالهم.",
+    "عدم إنكار القلب للمنكر دليلٌ على ضَعْفِ الإيمان أو ذَهابِه.",
+    "تيسير الله سبحانه وتعالى للأنبياء مَن يَحمِلُ رسالتَهم مِن بعدِهم.",
+    "مَن أراد النجاة فعليه باتباع منهج الأنبياء؛ لأنَّ كل طريق سوى طريقهم هلاك وغواية.",
+    "كلَّما بَعُد العهدُ مِن النبي صلى الله عليه وسلم وأصحابه رضي الله عنهم تَرَكَ الناس السُّنَنَ واتبعوا الأهواءَ وأَحَدَثُوا البِدَع.",
+    "بيان مراتب الجهاد، وأنه باليد لمن يستطيع التغيير، كأولياء الأمور والحكَّام والأمراء، وبالقول يكون ببيان الحق والدعوة إليه، وبالقلب يكون بإنكار المنكر وعدم حُبِّه أو الرضا به.",
+    "وجوب الأمر بالمعروف والنهي عن المنكر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3480",
+   "sentences": [
+    "Igbaniniyanju lati gbiyanju takuntakun lodi si awọn ti o tako ofin ẹsin pẹlu ọrọ ati iṣe wọn.",
+    "Ki ọkan ma tako aburu jẹ ẹri ailagbara ìgbàgbọ́ tabi pipadanu rẹ.",
+    "Bi Ọlọhun, mimọ ni fun Un ti ọla Rẹ ga, ṣe rọ awọn Anabi lọrun pẹlu awọn ti yoo gbe iṣẹ wọn lẹyin wọn.",
+    "Ẹni ti o ba fẹ igbala, ki o tẹle ọna awọn Anabi;",
+    "nitori pe gbogbo ọna yatọ si ọna wọn jẹ iparun ati iṣina.",
+    "Bi igba ti n jinna si Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati awọn Saabe rẹ, ki Ọlọhun yọnu si wọn, ṣe n pọ si, bẹẹ ni awọn eniyan n fi awọn Sunnah silẹ, ti wọn n tẹle ifẹkufẹ, ti wọn si n da adadaalẹ silẹ.",
+    "Alaye awọn ipele jihaad: pẹlu ọwọ fun ẹni ti o ba le yi i pada, gẹgẹ bi awọn alaṣẹ, awọn ọba ati awọn gomina; pẹlu ọrọ, nipa ṣiṣe alaye ododo ati pipe si i; ati pẹlu ọkan, nipa titako aburu ati aifẹran rẹ tabi aiyọnu si i.",
+    "Ọranyan pipa ni laṣẹ ohun rere ati kikọ fun ohun buruku."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Igbaniniyanju lati gbiyanju takuntakun lodi si awọn ti o tako ofin ẹsin pẹlu ọrọ ati iṣe wọn.",
+    "Ki ọkan ma tako aburu jẹ ẹri ailagbara ìgbàgbọ́ tabi pipadanu rẹ.",
+    "Bi Ọlọhun, mimọ ni fun Un ti ọla Rẹ ga, ṣe rọ awọn Anabi lọrun pẹlu awọn ti yoo gbe iṣẹ wọn lẹyin wọn.",
+    "Ẹni ti o ba fẹ igbala, ki o tẹle ọna awọn Anabi; nitori pe gbogbo ọna yatọ si ọna wọn jẹ iparun ati iṣina.",
+    "Bi igba ti n jinna si Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati awọn Saabe rẹ, ki Ọlọhun yọnu si wọn, ṣe n pọ si, bẹẹ ni awọn eniyan n fi awọn Sunnah silẹ, ti wọn n tẹle ifẹkufẹ, ti wọn si n da adadaalẹ silẹ.",
+    "Alaye awọn ipele jihaad: pẹlu ọwọ fun ẹni ti o ba le yi i pada, gẹgẹ bi awọn alaṣẹ, awọn ọba ati awọn gomina; pẹlu ọrọ, nipa ṣiṣe alaye ododo ati pipe si i; ati pẹlu ọkan, nipa titako aburu ati aifẹran rẹ tabi aiyọnu si i.",
+    "Ọranyan pipa ni laṣẹ ohun rere ati kikọ fun ohun buruku."
+   ],
+   "backSentences": [
+    "Urging to strive against those who oppose the law by their words and deeds.",
+    "The heart's not rejecting the wrong is evidence of weakness of faith or its loss.",
+    "Allah, Glorified and Exalted is He, making easy for the prophets those who carry their message after them.",
+    "Whoever wants salvation must follow the way of the prophets;",
+    "because every path other than theirs is ruin and error.",
+    "The further the time from the Prophet, peace and blessings of Allah be upon him, and his Companions, may Allah be pleased with them, the more people abandon the Sunnahs, follow desires and invent innovations.",
+    "A statement of the levels of striving: by the hand for one able to change, such as those in authority, rulers and governors; by word, by making the truth clear and calling to it; and by the heart, by rejecting the wrong and not loving it or being pleased with it.",
+    "The obligation of enjoining the good and forbidding the wrong."
+   ],
+   "backTranslation": "Urging to strive against those who oppose the law by their words and deeds. The heart's not rejecting the wrong is evidence of weakness of faith or its loss. Allah, Glorified and Exalted is He, making easy for the prophets those who carry their message after them. Whoever wants salvation must follow the way of the prophets; because every path other than theirs is ruin and error. The further the time from the Prophet, peace and blessings of Allah be upon him, and his Companions, may Allah be pleased with them, the more people abandon the Sunnahs, follow desires and invent innovations. A statement of the levels of striving: by the hand for one able to change, such as those in authority, rulers and governors; by word, by making the truth clear and calling to it; and by the heart, by rejecting the wrong and not loving it or being pleased with it. The obligation of enjoining the good and forbidding the wrong.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3492:sharh",
+   "hadith": "3492",
+   "field": "sharh",
+   "ar": "عن أنس بن مالك رضي الله عنه أن رجلًا جاء النبي صلى الله عليه وسلم يريد السفر، فجاء مستأذنًا للسفر طالبًا الزاد؛ فدعا له النبي صلى الله عليه وسلم دعاءً يكون نفعه كالزاد، أن يكون زاده امتثال الأوامر واجتناب النواهي. \nثم كرَّر طلب الزيادة؛ رجاء الخير وبركة الدعاء، فأجابه صلى الله عليه وسلم في طلبه الزيادة؛ تطييبا لقلبه، فقال: وغفر ذنبك.\nثم كرَّر طلب الزيادة رجاء الخير وبركة الدعاء؛ فما كان من المصطفى صلى الله عليه وسلم إلاَّ أن ختم له بخاتمة جميلة جامعة للبر والفلاح، فدعا له أن يسهَّل له خير الدارين في أي مكان حل، وفي أيِّ زمان نزل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3492",
+   "sentences": [
+    "Lati ọdọ Anas ọmọ Maalik, ki Ọlọhun yọnu si i, pe ọkunrin kan wa si ọdọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a, ti o fẹ rin irin-ajo, o wa ti o n tọrọ aṣẹ fun irin-ajo, ti o si n beere ipese ọna;",
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a si ṣe adua kan fun un ti anfaani rẹ yoo dabi ipese ọna: ki ipese ọna rẹ jẹ titẹle awọn aṣẹ ati jijinna si awọn eewọ.",
+    "Lẹyin naa o tun beere fun alekun;",
+    "ni ireti oore ati ibukun adua, Anabi ki ikẹ ati ọla Ọlọhun maa ba a si da a lohun ninu ibeere alekun rẹ;",
+    "lati tu ọkan rẹ ninu, o sọ pe: «وغفر ذنبك».",
+    "Lẹyin naa o tun beere fun alekun ni ireti oore ati ibukun adua;",
+    "Ayanfẹ naa, ki ikẹ ati ọla Ọlọhun maa ba a, ko ṣe ju pe o fi ipari ti o rẹwa ti o ko rere ati aṣeyọri jọ pari rẹ fun un, o si ṣe adua fun un pe ki oore aye mejeeji rọrun fun un nibikibi ti o ba sọkalẹ ati nigbakigba ti o ba de."
+   ],
+   "breaks": [
+    0,
+    2,
+    5
+   ],
+   "text": "Lati ọdọ Anas ọmọ Maalik, ki Ọlọhun yọnu si i, pe ọkunrin kan wa si ọdọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a, ti o fẹ rin irin-ajo, o wa ti o n tọrọ aṣẹ fun irin-ajo, ti o si n beere ipese ọna; Anabi ki ikẹ ati ọla Ọlọhun maa ba a si ṣe adua kan fun un ti anfaani rẹ yoo dabi ipese ọna: ki ipese ọna rẹ jẹ titẹle awọn aṣẹ ati jijinna si awọn eewọ.\n\nLẹyin naa o tun beere fun alekun; ni ireti oore ati ibukun adua, Anabi ki ikẹ ati ọla Ọlọhun maa ba a si da a lohun ninu ibeere alekun rẹ; lati tu ọkan rẹ ninu, o sọ pe: «وغفر ذنبك».\n\nLẹyin naa o tun beere fun alekun ni ireti oore ati ibukun adua; Ayanfẹ naa, ki ikẹ ati ọla Ọlọhun maa ba a, ko ṣe ju pe o fi ipari ti o rẹwa ti o ko rere ati aṣeyọri jọ pari rẹ fun un, o si ṣe adua fun un pe ki oore aye mejeeji rọrun fun un nibikibi ti o ba sọkalẹ ati nigbakigba ti o ba de.",
+   "backSentences": [
+    "From Anas ibn Malik, may Allah be pleased with him, that a man came to the Prophet, peace and blessings of Allah be upon him, wanting to travel, so he came asking permission for travel and asking for provision;",
+    "so the Prophet, peace and blessings of Allah be upon him, made for him a supplication whose benefit would be like provision: that his provision be obeying the commands and avoiding what is forbidden.",
+    "Then he repeated the request for more;",
+    "hoping for good and the blessing of supplication, so the Prophet, peace and blessings of Allah be upon him, answered him in his request for more;",
+    "to comfort his heart, and he said: «وغفر ذنبك».",
+    "Then he repeated the request for more, hoping for good and the blessing of supplication;",
+    "and the Chosen One, peace and blessings of Allah be upon him, did nothing but close for him with a beautiful close gathering righteousness and success, and supplicated for him that the good of the two abodes be made easy for him wherever he stopped and at whatever time he came."
+   ],
+   "backTranslation": "From Anas ibn Malik, may Allah be pleased with him, that a man came to the Prophet, peace and blessings of Allah be upon him, wanting to travel, so he came asking permission for travel and asking for provision; so the Prophet, peace and blessings of Allah be upon him, made for him a supplication whose benefit would be like provision: that his provision be obeying the commands and avoiding what is forbidden. Then he repeated the request for more; hoping for good and the blessing of supplication, so the Prophet, peace and blessings of Allah be upon him, answered him in his request for more; to comfort his heart, and he said: «وغفر ذنبك». Then he repeated the request for more, hoping for good and the blessing of supplication; and the Chosen One, peace and blessings of Allah be upon him, did nothing but close for him with a beautiful close gathering righteousness and success, and supplicated for him that the good of the two abodes be made easy for him wherever he stopped and at whatever time he came.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "وغفر ذنبك"
+   ],
+   "keptMore": [
+    {
+     "ar": "وغفر ذنبك",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3492:benefits",
+   "hadith": "3492",
+   "field": "benefits",
+   "ar": [
+    "استحباب أن يدعو الإخوة لأخيهم المسافر بما ورد في هذا الحديث أو بجوامع الخير، وأن يزيدوه متى طلب منهم ذلك تطييبا لقلبه.",
+    "أعظم ما يوصي به العبد أخاه المسلم تقوى الله.",
+    "استحباب الاستزادة من الدعاء.",
+    "استحباب زيادة الخير باستكثار الدعاء من أهل الصلاح.",
+    "استحباب استئذان الرسول -صلى الله عليه وسلم- في السفر وإعلامه بذلك .",
+    "حرص الصحابة - رضي الله عنهم- على دعاء الرسول -صلى الله عليه وسلم لهم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3492",
+   "sentences": [
+    "O jẹ ohun ti a fẹ ki awọn ọmọ-iya ṣe adua fun arakunrin wọn ti n rin irin-ajo pẹlu ohun ti o wa ninu hadiisi yii tabi pẹlu awọn ọrọ rere ti o kopa, ki wọn si fi kun un nigbakigba ti o ba beere iyẹn lọwọ wọn, lati tu ọkan rẹ ninu.",
+    "Ohun ti o tobi julọ ti ẹru le gba arakunrin rẹ Musulumi niyanju rẹ ni ipaya Ọlọhun.",
+    "O jẹ ohun ti a fẹ lati beere fun alekun adua.",
+    "O jẹ ohun ti a fẹ lati ṣe alekun oore nipa bibeere adua pupọ lọdọ awọn ẹni rere.",
+    "O jẹ ohun ti a fẹ lati tọrọ aṣẹ lọdọ Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a fun irin-ajo, ati lati fi to o leti.",
+    "Itara awọn Saabe, ki Ọlọhun yọnu si wọn, si adua Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a fun wọn."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "O jẹ ohun ti a fẹ ki awọn ọmọ-iya ṣe adua fun arakunrin wọn ti n rin irin-ajo pẹlu ohun ti o wa ninu hadiisi yii tabi pẹlu awọn ọrọ rere ti o kopa, ki wọn si fi kun un nigbakigba ti o ba beere iyẹn lọwọ wọn, lati tu ọkan rẹ ninu.",
+    "Ohun ti o tobi julọ ti ẹru le gba arakunrin rẹ Musulumi niyanju rẹ ni ipaya Ọlọhun.",
+    "O jẹ ohun ti a fẹ lati beere fun alekun adua.",
+    "O jẹ ohun ti a fẹ lati ṣe alekun oore nipa bibeere adua pupọ lọdọ awọn ẹni rere.",
+    "O jẹ ohun ti a fẹ lati tọrọ aṣẹ lọdọ Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a fun irin-ajo, ati lati fi to o leti.",
+    "Itara awọn Saabe, ki Ọlọhun yọnu si wọn, si adua Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a fun wọn."
+   ],
+   "backSentences": [
+    "The recommendation that brothers supplicate for their travelling brother with what came in this hadith or with comprehensive words of good, and that they give him more whenever he asks them for that, to comfort his heart.",
+    "The greatest thing a servant enjoins on his Muslim brother is the fear of Allah.",
+    "The recommendation of asking for more supplication.",
+    "The recommendation of increasing good by asking much for supplication from the righteous.",
+    "The recommendation of asking the Messenger, peace and blessings of Allah be upon him, for permission to travel and informing him of it.",
+    "The eagerness of the Companions, may Allah be pleased with them, for the supplication of the Messenger, peace and blessings of Allah be upon him, for them."
+   ],
+   "backTranslation": "The recommendation that brothers supplicate for their travelling brother with what came in this hadith or with comprehensive words of good, and that they give him more whenever he asks them for that, to comfort his heart. The greatest thing a servant enjoins on his Muslim brother is the fear of Allah. The recommendation of asking for more supplication. The recommendation of increasing good by asking much for supplication from the righteous. The recommendation of asking the Messenger, peace and blessings of Allah be upon him, for permission to travel and informing him of it. The eagerness of the Companions, may Allah be pleased with them, for the supplication of the Messenger, peace and blessings of Allah be upon him, for them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3493:sharh",
+   "hadith": "3493",
+   "field": "sharh",
+   "ar": "كان ابن عمر رضي الله عنهما إذا خرج إلى مكة حاجا يكون معه حمار يَتروَّح عليه إذا مل الركوب على الراحلة -أي البعير- فيستريح على هذا الحمار ثم يركب الراحلة.\nوفي يوم من الأيام لقيه أعرابي فسأله ابن عمر: أنت فلان ابن فلان؟ قال: نعم، فنزل عن الحمار وقال: خذ هذا اركب عليه، وأعطاه عمامة كان قد شد بها رأسه، وقال لهذا الأعرابي: اشدد رأسك بهذا.\nفقيل لعبد الله بن عمر: أصلحك الله أو غفر الله لك! إنهم الأعراب، والأعراب يرضون بدون ذلك، يعنون: كيف تنزل أنت عن الحمار تمشي على قدميك، وتعطيه عمامتك التي تشد بها رأسك، وهو أعرابي يرضى بأقل من ذلك.\nفقال: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: يعني أن أبر البر إذا مات أبو الرجل أو أمه أو أحد من أقاربه أن تَبُرَّ أهل وُدِّهِ، يعني ليس صديقه فقط بل حتى أقارب صديقه.\nوقوله:7و \"إِنَّ أبا هذا كان صديقا لعمر\" أي: لعمر بن الخطاب أبيه، فلما كان صديقا لأبيه؛ أكرمه برًّا بأبيه عمر رضي الله عنه .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3493",
+   "sentences": [
+    "Ibn Umar, ki Ọlọhun yọnu si awọn mejeeji, nigba ti o ba «خرج إلى مكة» fun Hajj, «حمار يَتروَّح عليه إذا مل الركوب» maa n wa pẹlu rẹ, iyẹn ni gigun nkan ọgun, rakunmi; yoo sinmi lori kẹtẹkẹtẹ yii lẹyin naa yoo tun gun nkan ọgun naa.",
+    "Ni ọjọ kan, Larubawa oko kan pade rẹ, Ibn Umar si bi i lere pe: «أنت فلان ابن فلان»?",
+    "O ni: Bẹẹni, o si sọkalẹ kuro lori kẹtẹkẹtẹ naa o si sọ pe: «خذ هذا اركب عليه», o si fun un ni lawani kan ti o ti fi di ori rẹ, o si sọ fun Larubawa oko yii pe: «اشدد رأسك بهذا».",
+    "Wọn sọ fun Abdullah ọmọ Umar pe: «أصلحك الله أو غفر الله لك».",
+    "«إنهم الأعراب», awọn Larubawa oko si maa n yọnu si ohun ti o kere si iyẹn; ohun ti wọn n sọ ni pe: bawo ni iwọ yoo ṣe sọkalẹ kuro lori kẹtẹkẹtẹ ti iwọ yoo fi ẹsẹ rin, ti iwọ yoo si fun un ni lawani rẹ ti o fi n di ori rẹ, nigba ti oun jẹ Larubawa oko ti o maa n yọnu si ohun ti o kere si iyẹn.",
+    "O si sọ pe: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: itumọ rẹ ni pe daadaa ti o ga julọ, nigba ti baba ọkunrin tabi iya rẹ tabi ọkan ninu awọn ẹbi rẹ ba ku, ni ki o ṣe daadaa si awọn ti o nifẹẹ; iyẹn ni pe kii ṣe ọrẹ rẹ nikan, bikoṣe awọn ẹbi ọrẹ rẹ paapaa.",
+    "Ọrọ rẹ «إِنَّ أبا هذا كان صديقا لعمر», iyẹn ni: si Umar ọmọ Al-Khattab, baba rẹ; nigba ti o jẹ ọrẹ baba rẹ;",
+    "o pọn ọn le lati ṣe daadaa si baba rẹ Umar, ki Ọlọhun yọnu si i."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5,
+    6
+   ],
+   "text": "Ibn Umar, ki Ọlọhun yọnu si awọn mejeeji, nigba ti o ba «خرج إلى مكة» fun Hajj, «حمار يَتروَّح عليه إذا مل الركوب» maa n wa pẹlu rẹ, iyẹn ni gigun nkan ọgun, rakunmi; yoo sinmi lori kẹtẹkẹtẹ yii lẹyin naa yoo tun gun nkan ọgun naa.\n\nNi ọjọ kan, Larubawa oko kan pade rẹ, Ibn Umar si bi i lere pe: «أنت فلان ابن فلان»? O ni: Bẹẹni, o si sọkalẹ kuro lori kẹtẹkẹtẹ naa o si sọ pe: «خذ هذا اركب عليه», o si fun un ni lawani kan ti o ti fi di ori rẹ, o si sọ fun Larubawa oko yii pe: «اشدد رأسك بهذا».\n\nWọn sọ fun Abdullah ọmọ Umar pe: «أصلحك الله أو غفر الله لك». «إنهم الأعراب», awọn Larubawa oko si maa n yọnu si ohun ti o kere si iyẹn; ohun ti wọn n sọ ni pe: bawo ni iwọ yoo ṣe sọkalẹ kuro lori kẹtẹkẹtẹ ti iwọ yoo fi ẹsẹ rin, ti iwọ yoo si fun un ni lawani rẹ ti o fi n di ori rẹ, nigba ti oun jẹ Larubawa oko ti o maa n yọnu si ohun ti o kere si iyẹn.\n\nO si sọ pe: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: itumọ rẹ ni pe daadaa ti o ga julọ, nigba ti baba ọkunrin tabi iya rẹ tabi ọkan ninu awọn ẹbi rẹ ba ku, ni ki o ṣe daadaa si awọn ti o nifẹẹ; iyẹn ni pe kii ṣe ọrẹ rẹ nikan, bikoṣe awọn ẹbi ọrẹ rẹ paapaa.\n\nỌrọ rẹ «إِنَّ أبا هذا كان صديقا لعمر», iyẹn ni: si Umar ọmọ Al-Khattab, baba rẹ; nigba ti o jẹ ọrẹ baba rẹ; o pọn ọn le lati ṣe daadaa si baba rẹ Umar, ki Ọlọhun yọnu si i.",
+   "backSentences": [
+    "Ibn Umar, may Allah be pleased with them both, when he «خرج إلى مكة» for Hajj, would have with him a «حمار يَتروَّح عليه إذا مل الركوب», i.e. riding the mount, the camel; so he would rest on this donkey and then ride the mount again.",
+    "One day a Bedouin met him, and Ibn Umar asked him: «أنت فلان ابن فلان»?",
+    "He said: Yes; so he got down from the donkey and said: «خذ هذا اركب عليه», and gave him a turban with which he had tied his head, and said to this Bedouin: «اشدد رأسك بهذا».",
+    "It was said to Abdullah ibn Umar: «أصلحك الله أو غفر الله لك».",
+    "«إنهم الأعراب», and the Bedouins are content with less than that; they mean: how do you get down from the donkey and walk on your feet, and give him your turban with which you tie your head, while he is a Bedouin content with less than that.",
+    "So he said: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: meaning that the highest piety, when a man's father or mother or one of his relatives dies, is to be dutiful to the people he loved; meaning not only his friend but even his friend's relatives.",
+    "And his words «إِنَّ أبا هذا كان صديقا لعمر», i.e. to Umar ibn al-Khattab, his father; so since he was a friend of his father;",
+    "he honoured him out of dutifulness to his father Umar, may Allah be pleased with him."
+   ],
+   "backTranslation": "Ibn Umar, may Allah be pleased with them both, when he «خرج إلى مكة» for Hajj, would have with him a «حمار يَتروَّح عليه إذا مل الركوب», i.e. riding the mount, the camel; so he would rest on this donkey and then ride the mount again. One day a Bedouin met him, and Ibn Umar asked him: «أنت فلان ابن فلان»? He said: Yes; so he got down from the donkey and said: «خذ هذا اركب عليه», and gave him a turban with which he had tied his head, and said to this Bedouin: «اشدد رأسك بهذا». It was said to Abdullah ibn Umar: «أصلحك الله أو غفر الله لك». «إنهم الأعراب», and the Bedouins are content with less than that; they mean: how do you get down from the donkey and walk on your feet, and give him your turban with which you tie your head, while he is a Bedouin content with less than that. So he said: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: meaning that the highest piety, when a man's father or mother or one of his relatives dies, is to be dutiful to the people he loved; meaning not only his friend but even his friend's relatives. And his words «إِنَّ أبا هذا كان صديقا لعمر», i.e. to Umar ibn al-Khattab, his father; so since he was a friend of his father; he honoured him out of dutifulness to his father Umar, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra"
+   ],
+   "keptArabic": [
+    "خرج إلى مكة",
+    "حمار يَتروَّح عليه إذا مل الركوب",
+    "أنت فلان ابن فلان",
+    "خذ هذا اركب عليه",
+    "اشدد رأسك بهذا",
+    "أصلحك الله أو غفر الله لك",
+    "إنهم الأعراب",
+    "إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه",
+    "إِنَّ أبا هذا كان صديقا لعمر"
+   ],
+   "keptMore": [
+    {
+     "ar": "خرج إلى مكة",
+     "why": "sentence"
+    },
+    {
+     "ar": "حمار يَتروَّح عليه إذا مل الركوب",
+     "why": "sentence"
+    },
+    {
+     "ar": "أنت فلان ابن فلان",
+     "why": "speech"
+    },
+    {
+     "ar": "خذ هذا اركب عليه",
+     "why": "speech"
+    },
+    {
+     "ar": "اشدد رأسك بهذا",
+     "why": "speech"
+    },
+    {
+     "ar": "أصلحك الله أو غفر الله لك",
+     "why": "speech"
+    },
+    {
+     "ar": "إنهم الأعراب",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3493:benefits",
+   "hadith": "3493",
+   "field": "benefits",
+   "ar": [
+    "من بر الرجل بوالده أن يحب أصحابه بعد موته ويحسن إليهم.",
+    "تعليم أدب الدعاء المتضمن اللطف في العتاب في قولهم: غفر الله لك، وأصلحك الله، وهذا أدب القرآن المستفاد من قوله تعالى: (عَفَا اللَّهُ عَنْكَ لِمَ أَذِنْتَ لَهُمْ حَتَّى يَتَبَيَّنَ لَكَ الَّذِينَ صَدَقُوا وَتَعْلَمَ الْكَاذِبِينَ)، التوبة: (43).",
+    "في وصف أصحاب ابن عمر للأعراب بأنهم يرضون باليسير؛ دلالة على تأثر الإنسان ببيئته؛ فالأعراب أهل كفاف فلذلك يقنعون باليسير.",
+    "كثرة فضائل عبد الله بن عمر، فمنها شدة وفائه وحبه لأبيه، ووَصْلِ أحبائه بعد موته، واستجابته لسنة رسول الله -صلى الله عليه وسلم-، وإنفاقه من طِيب ماله، وإيثاره غيره على نفسه.",
+    "امتثال الصحابة -رضي الله عنهم-، ورغبتهم في الخير ومسارعتهم إليه.",
+    "من تمام بر الوالدين صِلة أصدقائهما بعد موتهما، وصورة ذلك: أنَّه إذا كان لأبيك أو أمك أحد بينهم وبينه وُدٌّ فأكرمه، كذلك إذا كان هناك نسوة صديقات لأمك؛ فأكرم هؤلاء النسوة، وإذا كان رجال أصدقاء لأبيك؛ فأكرم هؤلاء الرجال، فإن هذا من البر بهما، ويحصل بالقليل، فمن لم يجد فبالزيارة أو الكلمة الطيبة.",
+    "سعة رحمة الله -عز وجل-، حيث إنَّ البِرَّ بابه واسع لا يختص بالوالد والأم فقط؛ بل حتى أصدقاء الوالد وأصدقاء الأم، إذا أحسنت إليهم فإِنَّما بررت والديك فتثاب ثواب البار بوالديه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3493",
+   "sentences": [
+    "Ninu daadaa ọkunrin si baba rẹ ni ki o nifẹẹ awọn ọrẹ rẹ lẹyin iku rẹ, ki o si ṣe daadaa si wọn.",
+    "Kikọni ni ẹkọ adua ti o ni irọra ninu ibawi, ninu ọrọ wọn: «غفر الله لك، وأصلحك الله»; eyi si ni ẹkọ Kuraani ti a mu lati inu ọrọ Ọlọhun ti ọla Rẹ ga: \"Allāhu ti ṣàmójúkúrò fún ọ. Kí ló mú ọ yọ̀ǹda fún wọn (pé kí wọ́n dúró sílé? Ìwọ ìbá má ṣe bẹ́ẹ̀) títí ọ̀rọ̀ àwọn tó sòdodo yóò fi hàn sí ọ kedere àti (títí) ìwọ yó fi mọ àwọn òpùrọ́.\" [9:43].",
+    "Ninu bi awọn ọrẹ Ibn Umar ṣe ṣapejuwe awọn Larubawa oko pe wọn maa n yọnu si ohun kekere;",
+    "ni itọka wa pe agbegbe eniyan maa n nipa lori rẹ;",
+    "nitori pe awọn Larubawa oko jẹ ẹni ti o ni ohun ti o to wọn nikan, nitori naa wọn maa n yọnu si ohun kekere.",
+    "Ọpọ ọla Abdullah ọmọ Umar, ninu rẹ ni: lile ifọkansin ati ifẹ rẹ si baba rẹ, didapọ mọ awọn ti baba rẹ nifẹẹ lẹyin iku rẹ, idahun rẹ si Sunnah Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, nina rẹ ninu dukia rẹ ti o dara julọ, ati fifi awọn ẹlomiran ṣaaju ara rẹ.",
+    "Itẹle aṣẹ awọn Saabe, ki Ọlọhun yọnu si wọn, ati ifẹ wọn si oore ati yiyara wọn si i.",
+    "Ninu pipe daadaa si awọn obi ni didapọ mọ awọn ọrẹ wọn lẹyin iku wọn; aworan rẹ ni pe: ti baba rẹ tabi iya rẹ ba ni ẹnikan ti ifẹ wa laarin wọn, pọn ọn le; bakan naa ti awọn obinrin ba wa ti wọn jẹ ọrẹ iya rẹ;",
+    "pọn awọn obinrin wọnyi le; ti awọn ọkunrin ba si wa ti wọn jẹ ọrẹ baba rẹ;",
+    "pọn awọn ọkunrin wọnyi le, nitori pe eyi wa ninu daadaa si wọn, o si maa n waye pẹlu nkan kekere; ẹni ti ko ba ri nkankan, nipa ibẹwo tabi ọrọ rere.",
+    "Ibu aanu Ọlọhun ti O gbọnngbọn, nitori pe ilẹkun daadaa gbooro, ko mọ si baba ati iya nikan;",
+    "bikoṣe awọn ọrẹ baba ati awọn ọrẹ iya paapaa; ti o ba ṣe daadaa si wọn, o ti ṣe daadaa si awọn obi rẹ, a o si san ọ ni ẹsan ẹni ti o ṣe daadaa si awọn obi rẹ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": [
+    "Ninu daadaa ọkunrin si baba rẹ ni ki o nifẹẹ awọn ọrẹ rẹ lẹyin iku rẹ, ki o si ṣe daadaa si wọn.",
+    "Kikọni ni ẹkọ adua ti o ni irọra ninu ibawi, ninu ọrọ wọn: «غفر الله لك، وأصلحك الله»; eyi si ni ẹkọ Kuraani ti a mu lati inu ọrọ Ọlọhun ti ọla Rẹ ga: \"Allāhu ti ṣàmójúkúrò fún ọ. Kí ló mú ọ yọ̀ǹda fún wọn (pé kí wọ́n dúró sílé? Ìwọ ìbá má ṣe bẹ́ẹ̀) títí ọ̀rọ̀ àwọn tó sòdodo yóò fi hàn sí ọ kedere àti (títí) ìwọ yó fi mọ àwọn òpùrọ́.\" [9:43].",
+    "Ninu bi awọn ọrẹ Ibn Umar ṣe ṣapejuwe awọn Larubawa oko pe wọn maa n yọnu si ohun kekere; ni itọka wa pe agbegbe eniyan maa n nipa lori rẹ; nitori pe awọn Larubawa oko jẹ ẹni ti o ni ohun ti o to wọn nikan, nitori naa wọn maa n yọnu si ohun kekere.",
+    "Ọpọ ọla Abdullah ọmọ Umar, ninu rẹ ni: lile ifọkansin ati ifẹ rẹ si baba rẹ, didapọ mọ awọn ti baba rẹ nifẹẹ lẹyin iku rẹ, idahun rẹ si Sunnah Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, nina rẹ ninu dukia rẹ ti o dara julọ, ati fifi awọn ẹlomiran ṣaaju ara rẹ.",
+    "Itẹle aṣẹ awọn Saabe, ki Ọlọhun yọnu si wọn, ati ifẹ wọn si oore ati yiyara wọn si i.",
+    "Ninu pipe daadaa si awọn obi ni didapọ mọ awọn ọrẹ wọn lẹyin iku wọn; aworan rẹ ni pe: ti baba rẹ tabi iya rẹ ba ni ẹnikan ti ifẹ wa laarin wọn, pọn ọn le; bakan naa ti awọn obinrin ba wa ti wọn jẹ ọrẹ iya rẹ; pọn awọn obinrin wọnyi le; ti awọn ọkunrin ba si wa ti wọn jẹ ọrẹ baba rẹ; pọn awọn ọkunrin wọnyi le, nitori pe eyi wa ninu daadaa si wọn, o si maa n waye pẹlu nkan kekere; ẹni ti ko ba ri nkankan, nipa ibẹwo tabi ọrọ rere.",
+    "Ibu aanu Ọlọhun ti O gbọnngbọn, nitori pe ilẹkun daadaa gbooro, ko mọ si baba ati iya nikan; bikoṣe awọn ọrẹ baba ati awọn ọrẹ iya paapaa; ti o ba ṣe daadaa si wọn, o ti ṣe daadaa si awọn obi rẹ, a o si san ọ ni ẹsan ẹni ti o ṣe daadaa si awọn obi rẹ."
+   ],
+   "backSentences": [
+    "Of a man's dutifulness to his father is that he loves his companions after his death and does good to them.",
+    "Teaching the manners of supplication that contain gentleness in reproach, in their saying: «غفر الله لك، وأصلحك الله»; and this is the manners of the Quran taken from the saying of Allah the Exalted: \"Allah has pardoned you; why did you give them leave until it became clear to you who were truthful and you knew the liars?\" [9:43].",
+    "In the description by Ibn Umar's companions of the Bedouins as content with little;",
+    "is an indication that a person is affected by his environment;",
+    "for the Bedouins are people of bare sufficiency, so they are content with little.",
+    "The many merits of Abdullah ibn Umar, among them his great loyalty and love for his father, his keeping ties with those his father loved after his death, his response to the Sunnah of the Messenger of Allah, peace and blessings of Allah be upon him, his spending from the best of his wealth, and his preferring others over himself.",
+    "The Companions' obedience, may Allah be pleased with them, and their desire for good and hastening to it.",
+    "Of the completeness of dutifulness to parents is keeping ties with their friends after their death; and its form: if your father or mother had someone with whom there was affection, honour him; likewise if there are women who were friends of your mother;",
+    "honour these women; and if there are men who were friends of your father;",
+    "honour these men, for this is part of dutifulness to them, and it is achieved with little; whoever finds nothing, then by a visit or a good word.",
+    "The vastness of the mercy of Allah, Mighty and Majestic, in that the door of dutifulness is wide and not limited to the father and the mother only;",
+    "but even the father's friends and the mother's friends: if you do good to them, you have been dutiful to your parents, and you are rewarded with the reward of one dutiful to his parents."
+   ],
+   "backTranslation": "Of a man's dutifulness to his father is that he loves his companions after his death and does good to them. Teaching the manners of supplication that contain gentleness in reproach, in their saying: «غفر الله لك، وأصلحك الله»; and this is the manners of the Quran taken from the saying of Allah the Exalted: \"Allah has pardoned you; why did you give them leave until it became clear to you who were truthful and you knew the liars?\" [9:43]. In the description by Ibn Umar's companions of the Bedouins as content with little; is an indication that a person is affected by his environment; for the Bedouins are people of bare sufficiency, so they are content with little. The many merits of Abdullah ibn Umar, among them his great loyalty and love for his father, his keeping ties with those his father loved after his death, his response to the Sunnah of the Messenger of Allah, peace and blessings of Allah be upon him, his spending from the best of his wealth, and his preferring others over himself. The Companions' obedience, may Allah be pleased with them, and their desire for good and hastening to it. Of the completeness of dutifulness to parents is keeping ties with their friends after their death; and its form: if your father or mother had someone with whom there was affection, honour him; likewise if there are women who were friends of your mother; honour these women; and if there are men who were friends of your father; honour these men, for this is part of dutifulness to them, and it is achieved with little; whoever finds nothing, then by a visit or a good word. The vastness of the mercy of Allah, Mighty and Majestic, in that the door of dutifulness is wide and not limited to the father and the mother only; but even the father's friends and the mother's friends: if you do good to them, you have been dutiful to your parents, and you are rewarded with the reward of one dutiful to his parents.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.dua",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "غفر الله لك، وأصلحك الله"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "عَفَا اللَّهُ عَنْكَ لِمَ أَذِنْتَ لَهُمْ حَتَّى يَتَبَيَّنَ لَكَ الَّذِينَ صَدَقُوا وَتَعْلَمَ الْكَاذِبِينَ",
+     "sura": 9,
+     "aya": 43,
+     "whole": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "Allāhu ti ṣàmójúkúrò fún ọ. Kí ló mú ọ yọ̀ǹda fún wọn (pé kí wọ́n dúró sílé? Ìwọ ìbá má ṣe bẹ́ẹ̀) títí ọ̀rọ̀ àwọn tó sòdodo yóò fi hàn sí ọ kedere àti (títí) ìwọ yó fi mọ àwọn òpùrọ́."
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "غفر الله لك، وأصلحك الله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.tawbah": "«التوبة» here is the name of the surah (al-Tawbah, 9), given by its reference [9:43], not repentance"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -11943,6 +12456,10 @@
   {
    "id": "3446:sharh",
    "reason": "Sentence 8 brings, in quotation marks, the Prophet's words «الحج المبرور ليس له جزاء إلا الجنة» (the checker finds only near 65626, another wording), and sentences 28-29 «استغفروا لأخيكم، واسألوا له التثبيت؛ فإنه الآن يسأل», hadiths that stand word for word in no HadeethEnc Arabic text in our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as in ha ta am ps ml. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3480:sharh",
+   "reason": "Kept_share 0.65 once the hadith's own words are kept (decision 114): sentence 4 is the hadith's own text whole («فمَن جاهدَهم بيده … حَبَّةُ خَرْدَلٍ»), sentence 3 «يقولون ما لا يفعلون، ويفعلون ما لا يؤمرون», and the hadith's words «ما مِن نبيٍّ بعثَه الله في أمة», «إلا كان له مِن أمته» and «يأخذون بِسنّته، ويقتدون بأمره»: more than half of the Arabic words stay in Arabic («الشرح يعيد الحديث بلفظه»), decision 79: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
