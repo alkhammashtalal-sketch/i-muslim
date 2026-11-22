@@ -13986,6 +13986,158 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:113",
+   "ar": "ولولا أن الله تعالى قد مَنَّ عليك -أيها الرسول- ورحمك بنعمة النبوة، فعصمك بتوفيقه بما أوحى إليك، لعزمت جماعة من الذين يخونون أنفسهم أن يُزِلُّوكَ عن طريق الحق، وما يُزِلُّونَ بذلك إلا أنفسهم، وما يقدرون على إيذائك لعصمة الله لك، وأنزل الله عليك القرآن والسنة المبينة له، وهداك إلى علم ما لم تكن تعلمه مِن قبل، وكان ما خصَّك الله به من فضلٍ أمرًا عظيمًا.",
+   "sentences": [
+    "Hadduusan Alle – Sarreeyaha ah – kugu manneysan – Rasuulow – oo uusan kuugu naxariisan nicmada nabinnimada, oo uusan kaa ilaalin waafajintiisa iyo waxa uu kuu waxyooday, koox ka mid ah kuwa nafahooda khiyaameeya waxay go’aansan lahaayeen inay kaa simbiriirixiyaan jidka xaqa, mana simbiriirixiyaan taas waxaan nafahooda ahayn, mana awoodaan inay ku dhibaan ilaalinta Alle ee aad leedahay darteed; “Wuxuuna Alle kugu soo dejiyey” [An-Nisaa 4:113, tarjumaadda macnaha ee Yacob] Qur’aanka iyo Sunnada caddaynaysa, wuxuuna kugu hanuuniyey cilmiga “wax aadan horay u aqoon” [An-Nisaa 4:113, tarjumaadda macnaha ee Yacob]; waxa uu Alle kuugu gaar yeelay oo fadli ah wuxuu ahaa arrin weyn."
+   ],
+   "text": "Hadduusan Alle – Sarreeyaha ah – kugu manneysan – Rasuulow – oo uusan kuugu naxariisan nicmada nabinnimada, oo uusan kaa ilaalin waafajintiisa iyo waxa uu kuu waxyooday, koox ka mid ah kuwa nafahooda khiyaameeya waxay go’aansan lahaayeen inay kaa simbiriirixiyaan jidka xaqa, mana simbiriirixiyaan taas waxaan nafahooda ahayn, mana awoodaan inay ku dhibaan ilaalinta Alle ee aad leedahay darteed; “Wuxuuna Alle kugu soo dejiyey” [An-Nisaa 4:113, tarjumaadda macnaha ee Yacob] Qur’aanka iyo Sunnada caddaynaysa, wuxuuna kugu hanuuniyey cilmiga “wax aadan horay u aqoon” [An-Nisaa 4:113, tarjumaadda macnaha ee Yacob]; waxa uu Alle kuugu gaar yeelay oo fadli ah wuxuu ahaa arrin weyn.",
+   "backSentences": [
+    "Had Allah – the Exalted – not bestowed favour on you – O Messenger – and had mercy on you with the blessing of prophethood, and protected you by His enabling and by what He revealed to you, a group of those who betray themselves would have resolved to make you slip from the path of the truth, and they make none slip by that but themselves, and they are not able to harm you because of the protection of Allah that you have; \"and Allah sent down to you\" [4:113, translation of the meanings by Yacob] the Qur'an and the Sunnah that explains it, and guided you to the knowledge \"of things you did not know before\" [4:113, translation of the meanings by Yacob]; and what Allah singled you out with of favour has been a great matter."
+   ],
+   "backTranslation": "Had Allah – the Exalted – not bestowed favour on you – O Messenger – and had mercy on you with the blessing of prophethood, and protected you by His enabling and by what He revealed to you, a group of those who betray themselves would have resolved to make you slip from the path of the truth, and they make none slip by that but themselves, and they are not able to harm you because of the protection of Allah that you have; \"and Allah sent down to you\" [4:113, translation of the meanings by Yacob] the Qur'an and the Sunnah that explains it, and guided you to the knowledge \"of things you did not know before\" [4:113, translation of the meanings by Yacob]; and what Allah singled you out with of favour has been a great matter.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:113",
+     "sura": 4,
+     "aya": 113,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Wuxuuna Alle kugu soo dejiyey",
+     "ar": "وَأَنزَلَ اللَّهُ عَلَيْكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:113",
+     "sura": 4,
+     "aya": 113,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wax aadan horay u aqoon",
+     "ar": "مَا لَمْ تَكُن تَعْلَمُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:114",
+   "ar": "لا نفع في كثير من كلام الناس سرّاً فيما بينهم، إلا إذا كان حديثًا داعيًا إلى بذل المعروف من الصدقة، أو الكلمة الطيبة، أو التوفيق بين الناس، ومن يفعل تلك الأمور طلبًا لرضا الله تعالى راجيًا ثوابه، فسوف نؤتيه ثوابًا جزيلا واسعًا.",
+   "sentences": [
+    "Wax tar ah kuma jiro wax badan oo ka mid ah hadalka dadka ee ay si qarsoodi ah isugu sheegaan, marka laga reebo haddii uu yahay hadal ugu yeeraya bixinta wanaagga oo ah sadaqo, ama erayga wanaagsan, ama kala maslaxidda dadka; qofkii fala arrimahaas isagoo doonaya raalli ahaanshaha Alle – Sarreeyaha ah –, rajaynayana ajarkiisa, waxaan siin doonnaa ajar badan oo ballaaran."
+   ],
+   "text": "Wax tar ah kuma jiro wax badan oo ka mid ah hadalka dadka ee ay si qarsoodi ah isugu sheegaan, marka laga reebo haddii uu yahay hadal ugu yeeraya bixinta wanaagga oo ah sadaqo, ama erayga wanaagsan, ama kala maslaxidda dadka; qofkii fala arrimahaas isagoo doonaya raalli ahaanshaha Alle – Sarreeyaha ah –, rajaynayana ajarkiisa, waxaan siin doonnaa ajar badan oo ballaaran.",
+   "backSentences": [
+    "There is no benefit in much of the talk of people which they tell one another secretly, except if it is talk calling to the giving of good, which is charity, or the good word, or reconciling between the people; whoever does those things seeking the pleasure of Allah – the Exalted –, and hoping for His reward, We will give him an abundant and wide reward."
+   ],
+   "backTranslation": "There is no benefit in much of the talk of people which they tell one another secretly, except if it is talk calling to the giving of good, which is charity, or the good word, or reconciling between the people; whoever does those things seeking the pleasure of Allah – the Exalted –, and hoping for His reward, We will give him an abundant and wide reward.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:115",
+   "ar": "ومن يخالف الرسول صلى الله عليه وسلم من بعد ما ظهر له الحق، ويسلك طريقًا غير طريق المؤمنين، وما هم عليه من الحق، نتركه وما توجَّه إليه، فلا نوفقه للخير، وندخله نار جهنم يقاسي حرَّها، وبئس هذا المرجع والمآل.",
+   "sentences": [
+    "Qofkii khilaafa Rasuulka ﷺ kaddib markuu xaqu u caddaaday, oo mara jid aan ahayn jidka mu’miniinta iyo xaqa ay ku sugan yihiin, waxaan u daynaa waxa uu u jeestay, oo uma waafajinno khayrka, waxaanan galinaa naarta Jahannam isagoo dhibaataynaya kulaylkeeda; meeshaas laga noqdo iyo aayahaas ayaa xun."
+   ],
+   "text": "Qofkii khilaafa Rasuulka ﷺ kaddib markuu xaqu u caddaaday, oo mara jid aan ahayn jidka mu’miniinta iyo xaqa ay ku sugan yihiin, waxaan u daynaa waxa uu u jeestay, oo uma waafajinno khayrka, waxaanan galinaa naarta Jahannam isagoo dhibaataynaya kulaylkeeda; meeshaas laga noqdo iyo aayahaas ayaa xun.",
+   "backSentences": [
+    "Whoever opposes the Messenger ﷺ after the truth has become clear to him, and walks a way other than the way of the believers and the truth they are upon, We leave him to what he turned to, and We do not enable him for good, and We make him enter the fire of Jahannam, suffering its heat; evil is that place of return and that end."
+   ],
+   "backTranslation": "Whoever opposes the Messenger ﷺ after the truth has become clear to him, and walks a way other than the way of the believers and the truth they are upon, We leave him to what he turned to, and We do not enable him for good, and We make him enter the fire of Jahannam, suffering its heat; evil is that place of return and that end.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.muminun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:116",
+   "ar": "إن الله تعالى لا يغفر أن يشرك به، ويغفر ما دون الشرك من الذنوب لمن يشاء من عباده. ومن يجعل لله تعالى الواحد الأحد شريكًا من خلقه، فقد بَعُدَ عن الحق بعدًا كبيرًا.",
+   "sentences": [
+    "“Hubaal, Alle ma dhaafo in wax uun lala wadaajiyo (cibaadada)” [An-Nisaa 4:116, tarjumaadda macnaha ee Yacob] – Sarreeyaha ah –, “wuxuuse u dhaafaa waxa aan (shirki, iwm) ahayn” [An-Nisaa 4:116, tarjumaadda macnaha ee Yacob] oo denbiyada ah, qofkuu doono oo addoomadiisa ka mid ah.",
+    "Qofkii u yeela Alle – Sarreeyaha ah, Kan Keliya ah – shariig ka mid ah uunkiisa, wuxuu ka fogaaday xaqa fogaansho weyn."
+   ],
+   "text": "“Hubaal, Alle ma dhaafo in wax uun lala wadaajiyo (cibaadada)” [An-Nisaa 4:116, tarjumaadda macnaha ee Yacob] – Sarreeyaha ah –, “wuxuuse u dhaafaa waxa aan (shirki, iwm) ahayn” [An-Nisaa 4:116, tarjumaadda macnaha ee Yacob] oo denbiyada ah, qofkuu doono oo addoomadiisa ka mid ah. Qofkii u yeela Alle – Sarreeyaha ah, Kan Keliya ah – shariig ka mid ah uunkiisa, wuxuu ka fogaaday xaqa fogaansho weyn.",
+   "backSentences": [
+    "\"Surely, Allah does not forgive that anything at all be made a partner with Him (in worship)\" [4:116, translation of the meanings by Yacob] – the Exalted –, \"but He forgives what is other than (shirk, etc.)\" [4:116, translation of the meanings by Yacob] of sins, for whomever He wills of His servants.",
+    "Whoever makes for Allah – the Exalted, the One Alone – a partner from among His creation, has gone far from the truth, a great going far."
+   ],
+   "backTranslation": "\"Surely, Allah does not forgive that anything at all be made a partner with Him (in worship)\" [4:116, translation of the meanings by Yacob] – the Exalted –, \"but He forgives what is other than (shirk, etc.)\" [4:116, translation of the meanings by Yacob] of sins, for whomever He wills of His servants. Whoever makes for Allah – the Exalted, the One Alone – a partner from among His creation, has gone far from the truth, a great going far.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:116",
+     "sura": 4,
+     "aya": 116,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Hubaal, Alle ma dhaafo in wax uun lala wadaajiyo (cibaadada)",
+     "ar": "إِنَّ اللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:116",
+     "sura": 4,
+     "aya": 116,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wuxuuse u dhaafaa waxa aan (shirki, iwm) ahayn",
+     "ar": "وَيَغْفِرُ مَا دُونَ ذَٰلِكَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:117",
+   "ar": "ما يعبد المشركون من دون الله تعالى إلا أوثانًا لا تنفع ولا تضر، وما يعبدون إلا شيطانًا متمردًا على الله، بلغ في الفساد والإفساد حدّاً كبيرًا.",
+   "sentences": [
+    "Mushrikiintu waxay Alle – Sarreeyaha ah – ka sokow caabudaan waa uun sanamyo aan wax tarin waxna yeelin, mana caabudaan waxaan ahayn shaydaan Alle ka fallaagoobay, oo gaadhay xad weyn xumaynta iyo fasaadinta."
+   ],
+   "text": "Mushrikiintu waxay Alle – Sarreeyaha ah – ka sokow caabudaan waa uun sanamyo aan wax tarin waxna yeelin, mana caabudaan waxaan ahayn shaydaan Alle ka fallaagoobay, oo gaadhay xad weyn xumaynta iyo fasaadinta.",
+   "backSentences": [
+    "What the associators worship besides Allah – the Exalted – is only idols that neither benefit nor harm, and they worship nothing but a devil who rebelled against Allah, and who reached a great extent in corrupting and spreading corruption."
+   ],
+   "backTranslation": "What the associators worship besides Allah – the Exalted – is only idols that neither benefit nor harm, and they worship nothing but a devil who rebelled against Allah, and who reached a great extent in corrupting and spreading corruption.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
