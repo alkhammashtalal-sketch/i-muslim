@@ -6522,6 +6522,340 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:21",
+   "ar": "إن الذين يجحدون بالدلائل الواضحة وما جاء به المرسلون، ويقتلون أنبياء الله ظلمًا بغير حق، ويقتلون الذين يأمرون بالعدل واتباع طريق الأنبياء، فبشِّرهم بعذاب موجع.",
+   "sentences": [
+    "Dájúdájú àwọn tí wọ́n ń tako àwọn ẹ̀rí tó hàn kedere àti ohun tí àwọn Òjíṣẹ́ mú wá, tí wọ́n ń pa àwọn Ànábì Allāhu ní àbòsí láì lẹ́tọ̀ọ́, tí wọ́n sì ń pa àwọn tí ń pàṣẹ ìdájọ́ òdodo àti títẹ̀lé ọ̀nà àwọn Ànábì, nítorí náà fún wọn ní ìró ìyà tí ń dunni ní ìrora."
+   ],
+   "text": "Dájúdájú àwọn tí wọ́n ń tako àwọn ẹ̀rí tó hàn kedere àti ohun tí àwọn Òjíṣẹ́ mú wá, tí wọ́n ń pa àwọn Ànábì Allāhu ní àbòsí láì lẹ́tọ̀ọ́, tí wọ́n sì ń pa àwọn tí ń pàṣẹ ìdájọ́ òdodo àti títẹ̀lé ọ̀nà àwọn Ànábì, nítorí náà fún wọn ní ìró ìyà tí ń dunni ní ìrora.",
+   "backSentences": [
+    "Indeed those who deny the clear proofs and what the Messengers brought, and kill the Prophets of Allah wrongfully without right, and kill those who command justice and following the way of the Prophets, so give them tidings of a punishment that hurts with pain."
+   ],
+   "backTranslation": "Indeed those who deny the clear proofs and what the Messengers brought, and kill the Prophets of Allah wrongfully without right, and kill those who command justice and following the way of the Prophets, so give them tidings of a punishment that hurts with pain.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:22",
+   "ar": "أولئك الذين بطلت أعمالهم في الدنيا والآخرة، فلا يُقبل لهم عمل، وما لهم من ناصرٍ ينصرهم من عذاب الله.",
+   "sentences": [
+    "Àwọn wọ̀nyẹn ni àwọn tí àwọn iṣẹ́ wọn ti di òfo nílé ayé àti ní Ọjọ́ Ìkẹ́yìn; wọn kò níí gba iṣẹ́ kankan lọ́wọ́ wọn, kò sì sí olùrànlọ́wọ́ kan fún wọn tí yóò ràn wọ́n lọ́wọ́ kúrò nínú ìyà Allāhu."
+   ],
+   "text": "Àwọn wọ̀nyẹn ni àwọn tí àwọn iṣẹ́ wọn ti di òfo nílé ayé àti ní Ọjọ́ Ìkẹ́yìn; wọn kò níí gba iṣẹ́ kankan lọ́wọ́ wọn, kò sì sí olùrànlọ́wọ́ kan fún wọn tí yóò ràn wọ́n lọ́wọ́ kúrò nínú ìyà Allāhu.",
+   "backSentences": [
+    "Those are the ones whose deeds have come to nothing in this world and in the Hereafter; no deed will be accepted from them, and there is no helper for them who will help them out of the punishment of Allah."
+   ],
+   "backTranslation": "Those are the ones whose deeds have come to nothing in this world and in the Hereafter; no deed will be accepted from them, and there is no helper for them who will help them out of the punishment of Allah.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:23",
+   "ar": "أرأيت -أيها الرسول- أعجب من حال هؤلاء اليهود الذين أتاهم الله حظا من الكتاب فعلموا أن ما جئت به هو الحق، يُدْعون إلى ما جاء في كتاب الله -وهو القرآن- ليفصل بينهم فيما اختلفوا فيه، فإن لم يوافق أهواءهم يَأْبَ كثير منهم حكم الله؛ لأن من عادتهم الإعراض عن الحق؟",
+   "sentences": [
+    "Ṣé o rí – ìwọ Òjíṣẹ́ – ohun tí ó yani lẹ́nu ju ìṣesí àwọn Yahudi wọ̀nyí lọ, àwọn tí Allāhu fún ní ìpín kan nínú Tírà, tí wọ́n sì mọ̀ pé òdodo ni ohun tí o mú wá; wọ́n ń pè wọ́n síbi ohun tí ó wà nínú Tírà Allāhu – òun ni al-Ƙur’ān – kí ó lè ṣèdájọ́ láàárín wọn nínú ohun tí wọ́n yapa sí, ṣùgbọ́n tí kò bá bá ìfẹ́-inú wọn mu, ọ̀pọ̀ nínú wọn á kọ ìdájọ́ Allāhu;",
+    "nítorí pé àṣà wọn ni láti máa gbúnrí kúrò níbi òdodo?"
+   ],
+   "text": "Ṣé o rí – ìwọ Òjíṣẹ́ – ohun tí ó yani lẹ́nu ju ìṣesí àwọn Yahudi wọ̀nyí lọ, àwọn tí Allāhu fún ní ìpín kan nínú Tírà, tí wọ́n sì mọ̀ pé òdodo ni ohun tí o mú wá; wọ́n ń pè wọ́n síbi ohun tí ó wà nínú Tírà Allāhu – òun ni al-Ƙur’ān – kí ó lè ṣèdájọ́ láàárín wọn nínú ohun tí wọ́n yapa sí, ṣùgbọ́n tí kò bá bá ìfẹ́-inú wọn mu, ọ̀pọ̀ nínú wọn á kọ ìdájọ́ Allāhu; nítorí pé àṣà wọn ni láti máa gbúnrí kúrò níbi òdodo?",
+   "backSentences": [
+    "Have you seen – O Messenger – anything more wondrous than the state of these Jews, those to whom Allah gave a portion of the Book and who knew that what you brought is the truth; they are called to what is in the Book of Allah – which is the Quran – that it may judge between them in what they differed over, but if it does not agree with their desires, many of them refuse the judgment of Allah;",
+    "because it is their habit to turn away from the truth?"
+   ],
+   "backTranslation": "Have you seen – O Messenger – anything more wondrous than the state of these Jews, those to whom Allah gave a portion of the Book and who knew that what you brought is the truth; they are called to what is in the Book of Allah – which is the Quran – that it may judge between them in what they differed over, but if it does not agree with their desires, many of them refuse the judgment of Allah; because it is their habit to turn away from the truth?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:24",
+   "ar": "ذلك الانصراف عن الحق سببه اعتقاد فاسد لدى أهل الكتاب؛ بأنهم لن يعذَّبوا إلا أيامًا قليلة، وهذا الاعتقاد أدى إلى جرأتهم على الله واستهانتهم بدينه، واستمرارهم على دينهم الباطل الذي خَدَعوا به أنفسهم.",
+   "sentences": [
+    "Ìdí ìpẹ̀yìndà kúrò níbi òdodo yẹn ni èrò ìbàjẹ́ kan tí ó wà lọ́kàn àwọn onítírà;",
+    "pé wọn kò níí jẹ wọ́n níyà àyàfi fún ọjọ́ díẹ̀; èrò yìí ló sì mú wọn láyà lórí Allāhu, tí wọ́n ń fojú tínrín ẹ̀sìn Rẹ̀, tí wọ́n sì ń tẹpẹlẹ mọ́ ẹ̀sìn irọ́ wọn tí wọ́n fi tan ara wọn jẹ."
+   ],
+   "text": "Ìdí ìpẹ̀yìndà kúrò níbi òdodo yẹn ni èrò ìbàjẹ́ kan tí ó wà lọ́kàn àwọn onítírà; pé wọn kò níí jẹ wọ́n níyà àyàfi fún ọjọ́ díẹ̀; èrò yìí ló sì mú wọn láyà lórí Allāhu, tí wọ́n ń fojú tínrín ẹ̀sìn Rẹ̀, tí wọ́n sì ń tẹpẹlẹ mọ́ ẹ̀sìn irọ́ wọn tí wọ́n fi tan ara wọn jẹ.",
+   "backSentences": [
+    "The cause of that turning away from the truth is a corrupt notion in the hearts of the People of the Book;",
+    "that they will not be punished except for a few days; and this notion is what made them bold against Allah, making light of His religion, and persisting in their false religion with which they deceived themselves."
+   ],
+   "backTranslation": "The cause of that turning away from the truth is a corrupt notion in the hearts of the People of the Book; that they will not be punished except for a few days; and this notion is what made them bold against Allah, making light of His religion, and persisting in their false religion with which they deceived themselves.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:25",
+   "ar": "فكيف يكون حالهم إذا جمعهم الله ليحاسَبوا في يوم لا شك في وقوعه -وهو يوم القيامة-، وأخذ كل واحد جزاءَ ما اكتسب، وهم لا يظلمون شيئا؟",
+   "sentences": [
+    "Báwo ni ìṣesí wọn yóò ṣe rí nígbà tí Allāhu bá kó wọn jọ fún ìṣírò ní ọjọ́ kan tí kò sí iyèméjì nínú ìṣẹlẹ̀ rẹ̀ – òun ni Ọjọ́ Àjíǹde –, tí ẹnì kọ̀ọ̀kan sì gba ẹ̀san ohun tí ó ṣe, tí wọn kò sì níí ṣàbòsí sí wọn ní nǹkan kan?"
+   ],
+   "text": "Báwo ni ìṣesí wọn yóò ṣe rí nígbà tí Allāhu bá kó wọn jọ fún ìṣírò ní ọjọ́ kan tí kò sí iyèméjì nínú ìṣẹlẹ̀ rẹ̀ – òun ni Ọjọ́ Àjíǹde –, tí ẹnì kọ̀ọ̀kan sì gba ẹ̀san ohun tí ó ṣe, tí wọn kò sì níí ṣàbòsí sí wọn ní nǹkan kan?",
+   "backSentences": [
+    "How will their state be when Allah gathers them for the reckoning on a day about whose coming there is no doubt – which is the Day of Resurrection –, and each one receives the recompense of what he did, and they will not be wronged in anything?"
+   ],
+   "backTranslation": "How will their state be when Allah gathers them for the reckoning on a day about whose coming there is no doubt – which is the Day of Resurrection –, and each one receives the recompense of what he did, and they will not be wronged in anything?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:26",
+   "ar": "قل -أيها النبي متوجها إلى ربك بالدعاء-: يا مَن لك الملك كلُّه، أنت الذي تمنح الملك والمال والتمكين في الأرض مَن تشاء مِن خلقك، وتسلب الملك ممن تشاء، وتهب العزة في الدنيا والآخرة مَن تشاء، وتجعل الذلَّة على من تشاء، بيدك الخير، إنك -وحدك- على كل شيء قدير. وفي الآية إثبات لصفة اليد لله تعالى على ما يليق به سبحانه.",
+   "sentences": [
+    "Sọ – ìwọ Ànábì, ní ìdojúkọ Olúwa rẹ pẹ̀lú àdúà –: Ìwọ tí gbogbo ìjọba jẹ́ tìrẹ, Ìwọ ni Ẹni tí ń fi ìjọba, owó àti ìfẹsẹ̀múlẹ̀ lórí ilẹ̀ fún ẹni tí O bá fẹ́ nínú àwọn ẹ̀dá Rẹ, Ò ń gba ìjọba kúrò lọ́wọ́ ẹni tí O bá fẹ́, Ò ń fi iyì fún ẹni tí O bá fẹ́ nílé ayé àti ní Ọjọ́ Ìkẹ́yìn, “O sì ń tàbùkù ẹni tí O bá fẹ́. Ọwọ́ Rẹ ni oore wà. Dájúdájú Ìwọ ni Alágbárá lórí gbogbo n̄ǹkan” [Āl ‘Imrān 3:26, ìtumọ̀ al-Ƙur’ān ti Mikail] – Ìwọ nìkan –.",
+    "Nínú āyah náà ni ìfìdímúlẹ̀ ìròyìn ọwọ́ wà fún Allāhu – Ẹni gíga – ní ọ̀nà tí ó yẹ Ẹ, mímọ́ ni fún Un."
+   ],
+   "text": "Sọ – ìwọ Ànábì, ní ìdojúkọ Olúwa rẹ pẹ̀lú àdúà –: Ìwọ tí gbogbo ìjọba jẹ́ tìrẹ, Ìwọ ni Ẹni tí ń fi ìjọba, owó àti ìfẹsẹ̀múlẹ̀ lórí ilẹ̀ fún ẹni tí O bá fẹ́ nínú àwọn ẹ̀dá Rẹ, Ò ń gba ìjọba kúrò lọ́wọ́ ẹni tí O bá fẹ́, Ò ń fi iyì fún ẹni tí O bá fẹ́ nílé ayé àti ní Ọjọ́ Ìkẹ́yìn, “O sì ń tàbùkù ẹni tí O bá fẹ́. Ọwọ́ Rẹ ni oore wà. Dájúdájú Ìwọ ni Alágbárá lórí gbogbo n̄ǹkan” [Āl ‘Imrān 3:26, ìtumọ̀ al-Ƙur’ān ti Mikail] – Ìwọ nìkan –. Nínú āyah náà ni ìfìdímúlẹ̀ ìròyìn ọwọ́ wà fún Allāhu – Ẹni gíga – ní ọ̀nà tí ó yẹ Ẹ, mímọ́ ni fún Un.",
+   "backSentences": [
+    "Say – O Prophet, turning to your Lord in supplication –: You to whom all sovereignty belongs, You are the One who gives sovereignty, wealth and establishment in the land to whom You will of Your creatures, You take sovereignty away from whom You will, You give honour to whom You will in this world and in the Hereafter, \"And You disgrace whomever You want. In Your hand goodness lies. Truly You are the Powerful over every thing\" [3:26, translation of the meanings by Mikail] – You alone –.",
+    "In the ayah is the affirmation of the attribute of the hand for Allah – the Exalted – in the way that befits Him, glory be to Him."
+   ],
+   "backTranslation": "Say – O Prophet, turning to your Lord in supplication –: You to whom all sovereignty belongs, You are the One who gives sovereignty, wealth and establishment in the land to whom You will of Your creatures, You take sovereignty away from whom You will, You give honour to whom You will in this world and in the Hereafter, \"And You disgrace whomever You want. In Your hand goodness lies. Truly You are the Powerful over every thing\" [3:26, translation of the meanings by Mikail] – You alone –. In the ayah is the affirmation of the attribute of the hand for Allah – the Exalted – in the way that befits Him, glory be to Him.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:26",
+     "sura": 3,
+     "aya": 26,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "O sì ń tàbùkù ẹni tí O bá fẹ́. Ọwọ́ Rẹ ni oore wà. Dájúdájú Ìwọ ni Alágbárá lórí gbogbo n̄ǹkan",
+     "ar": "وَتُذِلُّ مَن تَشَاءُ ۖ بِيَدِكَ الْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:29",
+   "ar": "قل -أيها النبي- للمؤمنين: إن تكتموا ما استقر في قلوبكم من موالاة الكافرين ونصرتهم أو تظهروا ذلك لا يَخْفَ على الله منه شيء، فإنَّ علمه محيط بكل ما في السماوات وما في الأرض، وله القدرة التامة على كل شيء.",
+   "sentences": [
+    "Sọ – ìwọ Ànábì – fún àwọn onígbàgbọ́ òdodo: Tí ẹ bá fi ohun tí ó ti fìdí múlẹ̀ nínú ọkàn yín pamọ́ nínú ìbáṣọ̀rẹ́ pẹ̀lú àwọn aláìgbàgbọ́ àti ríràn wọ́n lọ́wọ́, tàbí ẹ fi hàn, kò sí kiní kan nínú rẹ̀ tí ó pamọ́ fún Allāhu; nítorí pé ìmọ̀ Rẹ̀ yí “ohunkóhun tó wà nínú àwọn sánmọ̀ àti ohunkóhun tó wà nínú ilẹ̀” [Āl ‘Imrān 3:29, ìtumọ̀ al-Ƙur’ān ti Mikail] ká, Òun sì ni ó ní agbára pípé lórí gbogbo nǹkan."
+   ],
+   "text": "Sọ – ìwọ Ànábì – fún àwọn onígbàgbọ́ òdodo: Tí ẹ bá fi ohun tí ó ti fìdí múlẹ̀ nínú ọkàn yín pamọ́ nínú ìbáṣọ̀rẹ́ pẹ̀lú àwọn aláìgbàgbọ́ àti ríràn wọ́n lọ́wọ́, tàbí ẹ fi hàn, kò sí kiní kan nínú rẹ̀ tí ó pamọ́ fún Allāhu; nítorí pé ìmọ̀ Rẹ̀ yí “ohunkóhun tó wà nínú àwọn sánmọ̀ àti ohunkóhun tó wà nínú ilẹ̀” [Āl ‘Imrān 3:29, ìtumọ̀ al-Ƙur’ān ti Mikail] ká, Òun sì ni ó ní agbára pípé lórí gbogbo nǹkan.",
+   "backSentences": [
+    "Say – O Prophet – to the believers: If you hide what has settled in your hearts of friendship with the disbelievers and helping them, or show it, nothing of it is hidden from Allah; for His knowledge encompasses \"whatever exists within the skies and whatever exists within the land\" [3:29, translation of the meanings by Mikail], and He has full power over everything."
+   ],
+   "backTranslation": "Say – O Prophet – to the believers: If you hide what has settled in your hearts of friendship with the disbelievers and helping them, or show it, nothing of it is hidden from Allah; for His knowledge encompasses \"whatever exists within the skies and whatever exists within the land\" [3:29, translation of the meanings by Mikail], and He has full power over everything.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:29",
+     "sura": 3,
+     "aya": 29,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ohunkóhun tó wà nínú àwọn sánmọ̀ àti ohunkóhun tó wà nínú ilẹ̀",
+     "ar": "مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:30",
+   "ar": "وفي يوم القيامة يوم الجزاء تجد كل نفس ما عملت من خير ينتظرها موفرًا لتُجزَى به، وما عملت من عمل سيِّئ تجده في انتظارها أيضًا، فتتمنى لو أن بينها وبين هذا العمل زمنًا بعيدًا. فاستعدوا لهذا اليوم، وخافوا بطش الإله الجبار. ومع شدَّة عقابه فإنه سبحانه رءوف بالعباد.",
+   "sentences": [
+    "Ní Ọjọ́ Àjíǹde – ọjọ́ ẹ̀san –, “Ní ọjọ́ tí ẹ̀mí kọ̀ọ̀kan yóò rí ohun tí ó ṣe nínú iṣẹ́ rere níwájú (rẹ̀)” [Āl ‘Imrān 3:30, ìtumọ̀ al-Ƙur’ān ti Mikail] – ó ń dúró dè é ní pípé kí wọ́n lè fi san án lẹ́san –, ohun tí ó ṣe nínú iṣẹ́ aburú, ó máa bá a níbi tí ó ti ń dúró dè é bákan náà, yóò sì máa fẹ́ pé ìbá jẹ́ pé ìgbà pípẹ́ wà láàárín òun àti iṣẹ́ náà.",
+    "Nítorí náà, ẹ múra sílẹ̀ fún ọjọ́ yìí, kí ẹ sì máa bẹ̀rù ìgbámú líle ti Ọlọ́hun Alágbára.",
+    "Pẹ̀lú bí ìyà Rẹ̀ ṣe le tó, Òun – mímọ́ ni fún Un – jẹ́ Oníyọ̀nú sí àwọn ẹrú Rẹ̀."
+   ],
+   "text": "Ní Ọjọ́ Àjíǹde – ọjọ́ ẹ̀san –, “Ní ọjọ́ tí ẹ̀mí kọ̀ọ̀kan yóò rí ohun tí ó ṣe nínú iṣẹ́ rere níwájú (rẹ̀)” [Āl ‘Imrān 3:30, ìtumọ̀ al-Ƙur’ān ti Mikail] – ó ń dúró dè é ní pípé kí wọ́n lè fi san án lẹ́san –, ohun tí ó ṣe nínú iṣẹ́ aburú, ó máa bá a níbi tí ó ti ń dúró dè é bákan náà, yóò sì máa fẹ́ pé ìbá jẹ́ pé ìgbà pípẹ́ wà láàárín òun àti iṣẹ́ náà. Nítorí náà, ẹ múra sílẹ̀ fún ọjọ́ yìí, kí ẹ sì máa bẹ̀rù ìgbámú líle ti Ọlọ́hun Alágbára. Pẹ̀lú bí ìyà Rẹ̀ ṣe le tó, Òun – mímọ́ ni fún Un – jẹ́ Oníyọ̀nú sí àwọn ẹrú Rẹ̀.",
+   "backSentences": [
+    "On the Day of Resurrection – the day of recompense –, \"On the day when each soul will see what it did of good work before (it)\" [3:30, translation of the meanings by Mikail] – it waits for it in full so that it may be recompensed by it –, what it did of evil work, it will find it waiting for it likewise, and it will wish that there were a long time between itself and that deed.",
+    "So prepare for this day, and fear the severe seizing of the Mighty God.",
+    "With how severe His punishment is, He – glory be to Him – is Kind to His servants."
+   ],
+   "backTranslation": "On the Day of Resurrection – the day of recompense –, \"On the day when each soul will see what it did of good work before (it)\" [3:30, translation of the meanings by Mikail] – it waits for it in full so that it may be recompensed by it –, what it did of evil work, it will find it waiting for it likewise, and it will wish that there were a long time between itself and that deed. So prepare for this day, and fear the severe seizing of the Mighty God. With how severe His punishment is, He – glory be to Him – is Kind to His servants.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:30",
+     "sura": 3,
+     "aya": 30,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ní ọjọ́ tí ẹ̀mí kọ̀ọ̀kan yóò rí ohun tí ó ṣe nínú iṣẹ́ rere níwájú (rẹ̀)",
+     "ar": "يَوْمَ تَجِدُ كُلُّ نَفْسٍ مَّا عَمِلَتْ مِنْ خَيْرٍ مُّحْضَرًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:31",
+   "ar": "قل -أيها الرسول-: إن كنتم تحبون الله حقا فاتبعوني وآمنوا بي ظاهرًا وباطنًا، يحببكم الله، ويمحُ ذنوبكم، فإنه غفور لذنوب عباده المؤمنين، رحيم بهم. وهذه الآية الكريمة حاكمة على كل من ادعى محبة الله -تعالى- وليس متبعًا لنبيه محمد صلى الله عيه وسلم حق الاتباع، مطيعًا له في أمره ونهيه، فإنه كاذب في دعواه حتى يتابع الرسول صلى الله عليه وسلم حق الاتباع.",
+   "sentences": [
+    "Sọ – ìwọ Òjíṣẹ́ –: “Tí ẹ̀yin bá nífẹ̀ẹ́ Allāhu, ẹ tẹ̀lé mi” [Āl ‘Imrān 3:31, ìtumọ̀ al-Ƙur’ān ti Mikail] – tí ẹ bá nífẹ̀ẹ́ Rẹ̀ ní òdodo –, kí ẹ sì gbà mí gbọ́ ní gbangba àti ní kọ̀rọ̀; Allāhu yóò nífẹ̀ẹ́ yín, yóò sì pa ẹ̀ṣẹ̀ yín rẹ́; nítorí pé Òun ni Aláforíjìn fún ẹ̀ṣẹ̀ àwọn ẹrú Rẹ̀ onígbàgbọ́ òdodo, Aláàánú sí wọn.",
+    "Āyah alápọ̀ọ́nlé yìí ń ṣèdájọ́ lórí gbogbo ẹni tí ó bá ń sọ pé òun nífẹ̀ẹ́ Allāhu – Ẹni gíga –, tí kò sì tẹ̀lé Ànábì Rẹ̀ Muhammad ﷺ bí ó ti yẹ kí wọ́n tẹ̀lé e, tí kò tẹ̀lé àṣẹ rẹ̀ àti ìkọ̀ rẹ̀; nítorí pé òpùrọ́ ni nínú ẹ̀tọ́ tí ó ń pè, títí tí yóò fi tẹ̀lé Òjíṣẹ́ ﷺ bí ó ti yẹ kí wọ́n tẹ̀lé e."
+   ],
+   "text": "Sọ – ìwọ Òjíṣẹ́ –: “Tí ẹ̀yin bá nífẹ̀ẹ́ Allāhu, ẹ tẹ̀lé mi” [Āl ‘Imrān 3:31, ìtumọ̀ al-Ƙur’ān ti Mikail] – tí ẹ bá nífẹ̀ẹ́ Rẹ̀ ní òdodo –, kí ẹ sì gbà mí gbọ́ ní gbangba àti ní kọ̀rọ̀; Allāhu yóò nífẹ̀ẹ́ yín, yóò sì pa ẹ̀ṣẹ̀ yín rẹ́; nítorí pé Òun ni Aláforíjìn fún ẹ̀ṣẹ̀ àwọn ẹrú Rẹ̀ onígbàgbọ́ òdodo, Aláàánú sí wọn. Āyah alápọ̀ọ́nlé yìí ń ṣèdájọ́ lórí gbogbo ẹni tí ó bá ń sọ pé òun nífẹ̀ẹ́ Allāhu – Ẹni gíga –, tí kò sì tẹ̀lé Ànábì Rẹ̀ Muhammad ﷺ bí ó ti yẹ kí wọ́n tẹ̀lé e, tí kò tẹ̀lé àṣẹ rẹ̀ àti ìkọ̀ rẹ̀; nítorí pé òpùrọ́ ni nínú ẹ̀tọ́ tí ó ń pè, títí tí yóò fi tẹ̀lé Òjíṣẹ́ ﷺ bí ó ti yẹ kí wọ́n tẹ̀lé e.",
+   "backSentences": [
+    "Say – O Messenger –: \"If you have love for Allah, follow me\" [3:31, translation of the meanings by Mikail] – if you love Him truly –, and believe in me openly and in secret; Allah will love you, and wipe out your sins; for He is the Forgiving of the sins of His believing servants, Merciful to them.",
+    "This noble ayah judges everyone who says that he loves Allah – the Exalted –, and does not follow His Prophet Muhammad ﷺ as he should be followed, not following his command and his prohibition; for he is a liar in the claim he makes, until he follows the Messenger ﷺ as he should be followed."
+   ],
+   "backTranslation": "Say – O Messenger –: \"If you have love for Allah, follow me\" [3:31, translation of the meanings by Mikail] – if you love Him truly –, and believe in me openly and in secret; Allah will love you, and wipe out your sins; for He is the Forgiving of the sins of His believing servants, Merciful to them. This noble ayah judges everyone who says that he loves Allah – the Exalted –, and does not follow His Prophet Muhammad ﷺ as he should be followed, not following his command and his prohibition; for he is a liar in the claim he makes, until he follows the Messenger ﷺ as he should be followed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:31",
+     "sura": 3,
+     "aya": 31,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Tí ẹ̀yin bá nífẹ̀ẹ́ Allāhu, ẹ tẹ̀lé mi",
+     "ar": "إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي",
+     "edge": "قُلْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:32",
+   "ar": "قل -أيها الرسول-: أطيعوا الله باتباع كتابه، وأطيعوا الرسول باتباع سنته في حياته وبعد مماته، فإن هم أعرضوا عنك، وأصروا على ما هم عليه مِن كفر وضلال، فليسوا أهلا لمحبة الله؛ فإن الله لا يحب الكافرين.",
+   "sentences": [
+    "Sọ – ìwọ Òjíṣẹ́ –: Ẹ tẹ̀lé àṣẹ Allāhu nípa títẹ̀lé Tírà Rẹ̀, kí ẹ sì tẹ̀lé àṣẹ Òjíṣẹ́ nípa títẹ̀lé sunnah rẹ̀ nígbà ayé rẹ̀ àti lẹ́yìn ikú rẹ̀; tí wọ́n bá gbúnrí kúrò lọ́dọ̀ rẹ, tí wọ́n sì tẹpẹlẹ mọ́ àìgbàgbọ́ àti ìṣìnà tí wọ́n wà lórí rẹ̀, wọn kò yẹ fún ìfẹ́ Allāhu;",
+    "nítorí pé Allāhu kò nífẹ̀ẹ́ àwọn aláìgbàgbọ́."
+   ],
+   "text": "Sọ – ìwọ Òjíṣẹ́ –: Ẹ tẹ̀lé àṣẹ Allāhu nípa títẹ̀lé Tírà Rẹ̀, kí ẹ sì tẹ̀lé àṣẹ Òjíṣẹ́ nípa títẹ̀lé sunnah rẹ̀ nígbà ayé rẹ̀ àti lẹ́yìn ikú rẹ̀; tí wọ́n bá gbúnrí kúrò lọ́dọ̀ rẹ, tí wọ́n sì tẹpẹlẹ mọ́ àìgbàgbọ́ àti ìṣìnà tí wọ́n wà lórí rẹ̀, wọn kò yẹ fún ìfẹ́ Allāhu; nítorí pé Allāhu kò nífẹ̀ẹ́ àwọn aláìgbàgbọ́.",
+   "backSentences": [
+    "Say – O Messenger –: Obey Allah by following His Book, and obey the Messenger by following his Sunnah in his lifetime and after his death; if they turn away from you, and persist in the disbelief and error they are upon, they are not worthy of the love of Allah;",
+    "for Allah does not love the disbelievers."
+   ],
+   "backTranslation": "Say – O Messenger –: Obey Allah by following His Book, and obey the Messenger by following his Sunnah in his lifetime and after his death; if they turn away from you, and persist in the disbelief and error they are upon, they are not worthy of the love of Allah; for Allah does not love the disbelievers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:33",
+   "ar": "إن الله اختار آدم ونوحًا وآل إبراهيم وآل عمران، وجعلهم أفضل أهل زمانهم.",
+   "sentences": [
+    "Dájúdájú Allāhu ṣa “Ādam, Nūh, ará ilé ’Ibrọ̄hīm àti ará ilé ‘Imrọ̄n” [Āl ‘Imrān 3:33, ìtumọ̀ al-Ƙur’ān ti Mikail] lẹ́ṣà, Ó sì ṣe wọ́n ní ẹni tí ó lọ́lá jùlọ nínú àwọn ènìyàn àsìkò wọn."
+   ],
+   "text": "Dájúdájú Allāhu ṣa “Ādam, Nūh, ará ilé ’Ibrọ̄hīm àti ará ilé ‘Imrọ̄n” [Āl ‘Imrān 3:33, ìtumọ̀ al-Ƙur’ān ti Mikail] lẹ́ṣà, Ó sì ṣe wọ́n ní ẹni tí ó lọ́lá jùlọ nínú àwọn ènìyàn àsìkò wọn.",
+   "backSentences": [
+    "Indeed Allah chose \"Adam, Nuh, the household of Ibrahim and the household of 'Imran\" [3:33, translation of the meanings by Mikail], and made them the most honoured of the people of their time."
+   ],
+   "backTranslation": "Indeed Allah chose \"Adam, Nuh, the household of Ibrahim and the household of 'Imran\" [3:33, translation of the meanings by Mikail], and made them the most honoured of the people of their time.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "termExceptions": {
+    "m.ibrahim": "rendered only inside Mikail's quote, whose text is in decomposed Unicode (NFD) and copied byte for byte"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:33",
+     "sura": 3,
+     "aya": 33,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ādam, Nūh, ará ilé ’Ibrọ̄hīm àti ará ilé ‘Imrọ̄n",
+     "ar": "آدَمَ وَنُوحًا وَآلَ إِبْرَاهِيمَ وَآلَ عِمْرَانَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:34",
+   "ar": "هؤلاء الأنبياء والرسل سلسلة طُهْر متواصلة في الإخلاص لله وتوحيده والعمل بوحيه. والله سميع لأقوال عباده، عليم بأفعالهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Àwọn Ànábì àti Òjíṣẹ́ wọ̀nyí jẹ́ ẹ̀wọ̀n ìmọ́tótó tí ó so pọ̀ nínú ṣíṣe àfọ̀mọ́ fún Allāhu, ní ṣíṣe Rẹ̀ lọ́kan, àti ṣíṣe iṣẹ́ pẹ̀lú ìmísí Rẹ̀.",
+    "Allāhu ń gbọ́ ọ̀rọ̀ àwọn ẹrú Rẹ̀, Ó mọ àwọn iṣẹ́ wọn, Ó sì máa san wọ́n lẹ́san lórí ìyẹn."
+   ],
+   "text": "Àwọn Ànábì àti Òjíṣẹ́ wọ̀nyí jẹ́ ẹ̀wọ̀n ìmọ́tótó tí ó so pọ̀ nínú ṣíṣe àfọ̀mọ́ fún Allāhu, ní ṣíṣe Rẹ̀ lọ́kan, àti ṣíṣe iṣẹ́ pẹ̀lú ìmísí Rẹ̀. Allāhu ń gbọ́ ọ̀rọ̀ àwọn ẹrú Rẹ̀, Ó mọ àwọn iṣẹ́ wọn, Ó sì máa san wọ́n lẹ́san lórí ìyẹn.",
+   "backSentences": [
+    "These Prophets and Messengers are a chain of purity joined together in sincerity to Allah, in affirming Him as One, and in acting by His revelation.",
+    "Allah hears the speech of His servants, knows their deeds, and will recompense them for that."
+   ],
+   "backTranslation": "These Prophets and Messengers are a chain of purity joined together in sincerity to Allah, in affirming Him as One, and in acting by His revelation. Allah hears the speech of His servants, knows their deeds, and will recompense them for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
