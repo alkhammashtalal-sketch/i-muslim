@@ -10866,6 +10866,418 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:189",
+   "ar": "ولله وحده ملك السموات والأرض وما فيهما، والله على كل شيء قدير.",
+   "sentences": [
+    "“Alle baana iska leh Boqortooyada (runta ah ee) samooyinka iyo arladaba” [Aal Cimraan 3:189, tarjumaadda macnaha ee Yacob] – isaga keligiis, iyo waxa labadooda ku jira –, “Alle wax walba wuu Karaa” [Aal Cimraan 3:189, tarjumaadda macnaha ee Yacob]."
+   ],
+   "text": "“Alle baana iska leh Boqortooyada (runta ah ee) samooyinka iyo arladaba” [Aal Cimraan 3:189, tarjumaadda macnaha ee Yacob] – isaga keligiis, iyo waxa labadooda ku jira –, “Alle wax walba wuu Karaa” [Aal Cimraan 3:189, tarjumaadda macnaha ee Yacob].",
+   "backSentences": [
+    "\"And Allah owns the (true) kingdom of the skies and the land\" [3:189, translation of the meanings by Yacob] – He alone, and what is in the two of them –, \"Allah is able to do everything\" [3:189, translation of the meanings by Yacob]."
+   ],
+   "backTranslation": "\"And Allah owns the (true) kingdom of the skies and the land\" [3:189, translation of the meanings by Yacob] – He alone, and what is in the two of them –, \"Allah is able to do everything\" [3:189, translation of the meanings by Yacob].",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:189",
+     "sura": 3,
+     "aya": 189,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle baana iska leh Boqortooyada (runta ah ee) samooyinka iyo arladaba",
+     "ar": "وَلِلَّهِ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:189",
+     "sura": 3,
+     "aya": 189,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle wax walba wuu Karaa",
+     "ar": "وَاللَّهُ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:190",
+   "ar": "إن في خلق السموات والأرض على غير مثال سابق، وفي تعاقُب الليل والنهار، واختلافهما طولا وقِصَرًا لدلائل وبراهين عظيمة على وحدانية الله لأصحاب العقول السليمة.",
+   "sentences": [
+    "Xaqiiq, “abuurista samooyinka iyo arlada” [Aal Cimraan 3:190, tarjumaadda macnaha ee Yacob] – iyagoo aan lahayn tusaale hore –, iyo isku xigxiga habeenka iyo maalinta iyo kala duwanaanshahooda dherer iyo gaabnaan, waxaa ku jira calaamooyin iyo caddaymo waaweyn oo tusinaya kelinimada Alle, oo loogu talagalay dadka caqliga saliimka ah leh."
+   ],
+   "text": "Xaqiiq, “abuurista samooyinka iyo arlada” [Aal Cimraan 3:190, tarjumaadda macnaha ee Yacob] – iyagoo aan lahayn tusaale hore –, iyo isku xigxiga habeenka iyo maalinta iyo kala duwanaanshahooda dherer iyo gaabnaan, waxaa ku jira calaamooyin iyo caddaymo waaweyn oo tusinaya kelinimada Alle, oo loogu talagalay dadka caqliga saliimka ah leh.",
+   "backSentences": [
+    "Truly, in \"the creation of the skies and the land\" [3:190, translation of the meanings by Yacob] – without any earlier model –, and in the succession of night and day and their differing in length and shortness, there are great signs and proofs showing the oneness of Allah, for people who have sound minds."
+   ],
+   "backTranslation": "Truly, in \"the creation of the skies and the land\" [3:190, translation of the meanings by Yacob] – without any earlier model –, and in the succession of night and day and their differing in length and shortness, there are great signs and proofs showing the oneness of Allah, for people who have sound minds.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:190",
+     "sura": 3,
+     "aya": 190,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "abuurista samooyinka iyo arlada",
+     "ar": "خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:191",
+   "ar": "الذين يذكرون الله في جميع أحوالهم: قيامًا وقعودًا وعلى جنوبهم، وهم يتدبرون في خلق السموات والأرض، قائلين: يا ربنا ما أوجدت هذا الخلق عبثًا، فأنت منزَّه عن ذلك، فاصْرِف عنا عذاب النار.",
+   "sentences": [
+    "Kuwa Alle ku xusa xaaladahooda oo dhan: “joog iyo fadhi iyo iyagoo u jiifa dhinacyadoodaba” [Aal Cimraan 3:191, tarjumaadda macnaha ee Yacob], iyagoo ka fekeraya “abuurista samooyinka iyo arlada” [Aal Cimraan 3:191, tarjumaadda macnaha ee Yacob], iyagoo leh: Rabbigayow, abuurkan uma aadan samayn si aan ujeeddo lahayn, adiguna waad ka sarreysaa oo ka hufan tahay taas, ee naga celi cadaabka Naarta."
+   ],
+   "text": "Kuwa Alle ku xusa xaaladahooda oo dhan: “joog iyo fadhi iyo iyagoo u jiifa dhinacyadoodaba” [Aal Cimraan 3:191, tarjumaadda macnaha ee Yacob], iyagoo ka fekeraya “abuurista samooyinka iyo arlada” [Aal Cimraan 3:191, tarjumaadda macnaha ee Yacob], iyagoo leh: Rabbigayow, abuurkan uma aadan samayn si aan ujeeddo lahayn, adiguna waad ka sarreysaa oo ka hufan tahay taas, ee naga celi cadaabka Naarta.",
+   "backSentences": [
+    "Those who remember Allah in all their states: \"standing and sitting and lying on their sides\" [3:191, translation of the meanings by Yacob], while they reflect on \"the creation of the skies and the land\" [3:191, translation of the meanings by Yacob], saying: O our Lord, You did not bring this creation about without purpose, and You are above and free of that, so turn away from us the punishment of the Fire."
+   ],
+   "backTranslation": "Those who remember Allah in all their states: \"standing and sitting and lying on their sides\" [3:191, translation of the meanings by Yacob], while they reflect on \"the creation of the skies and the land\" [3:191, translation of the meanings by Yacob], saying: O our Lord, You did not bring this creation about without purpose, and You are above and free of that, so turn away from us the punishment of the Fire.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nar",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:191",
+     "sura": 3,
+     "aya": 191,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "joog iyo fadhi iyo iyagoo u jiifa dhinacyadoodaba",
+     "ar": "قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:191",
+     "sura": 3,
+     "aya": 191,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "abuurista samooyinka iyo arlada",
+     "ar": "خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:192",
+   "ar": "يا ربنا نجِّنا من النار، فإنك -يا ألله- مَن تُدخِلْه النار بذنوبه فقد فضحته وأهنته، وما للمذنبين الظالمين لأنفسهم من أحد يدفع عنهم عقاب الله يوم القيامة.",
+   "sentences": [
+    "Rabbigayow, naga badbaadi Naarta, maxaa yeelay – Allow – “Qofkii aad geliso Naar, xaqiiq waa dulleysay” [Aal Cimraan 3:192, tarjumaadda macnaha ee Yacob] – qofkii aad denbiyadiisa darteed Naarta u geliso waad fadeexaysay oo dulleysay –; denbiilayaasha naftooda dulmiyey ma laha cid ka celisa ciqaabta Alle Maalinta Qiyaamaha."
+   ],
+   "text": "Rabbigayow, naga badbaadi Naarta, maxaa yeelay – Allow – “Qofkii aad geliso Naar, xaqiiq waa dulleysay” [Aal Cimraan 3:192, tarjumaadda macnaha ee Yacob] – qofkii aad denbiyadiisa darteed Naarta u geliso waad fadeexaysay oo dulleysay –; denbiilayaasha naftooda dulmiyey ma laha cid ka celisa ciqaabta Alle Maalinta Qiyaamaha.",
+   "backSentences": [
+    "O our Lord, save us from the Fire, for – O Allah – \"the one You put into the Fire, You have truly disgraced\" [3:192, translation of the meanings by Yacob] – the one You put into the Fire because of his sins You have exposed and disgraced –; and the sinners who wronged themselves have no one to ward off from them the punishment of Allah on the Day of Resurrection."
+   ],
+   "backTranslation": "O our Lord, save us from the Fire, for – O Allah – \"the one You put into the Fire, You have truly disgraced\" [3:192, translation of the meanings by Yacob] – the one You put into the Fire because of his sins You have exposed and disgraced –; and the sinners who wronged themselves have no one to ward off from them the punishment of Allah on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nar",
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:192",
+     "sura": 3,
+     "aya": 192,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Qofkii aad geliso Naar, xaqiiq waa dulleysay",
+     "ar": "مَن تُدْخِلِ النَّارَ فَقَدْ أَخْزَيْتَهُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:193",
+   "ar": "يا ربنا إننا سمعنا مناديا -هو نبيك محمد صلى الله عليه وسلم- ينادي الناس للتصديق بك، والإقرار بوحدانيتك، والعمل بشرعك، فأجبنا دعوته وصدَّقنا رسالته، فاغفر لنا ذنوبنا، واستر عيوبنا، وألحقنا بالصالحين.",
+   "sentences": [
+    "Rabbigayow, “Waxaanu maqallay baaqe (Nabi Muxammad) ku baaqaya” [Aal Cimraan 3:193, tarjumaadda macnaha ee Yacob] – waa Nabigaaga Muxammad ﷺ – dadka inay ku rumeeyaan, oo ay qirtaan kelinimadaada, oo ay ku camal falaan sharcigaaga; markaasaanu ka jawaabnay baaqiisa oo rumaynay risaaladiisa; “Ee noo dhaaf dunuubtayada” [Aal Cimraan 3:193, tarjumaadda macnaha ee Yacob], noo astur ceebahayaga, nagu darna kuwa wanaagsan."
+   ],
+   "text": "Rabbigayow, “Waxaanu maqallay baaqe (Nabi Muxammad) ku baaqaya” [Aal Cimraan 3:193, tarjumaadda macnaha ee Yacob] – waa Nabigaaga Muxammad ﷺ – dadka inay ku rumeeyaan, oo ay qirtaan kelinimadaada, oo ay ku camal falaan sharcigaaga; markaasaanu ka jawaabnay baaqiisa oo rumaynay risaaladiisa; “Ee noo dhaaf dunuubtayada” [Aal Cimraan 3:193, tarjumaadda macnaha ee Yacob], noo astur ceebahayaga, nagu darna kuwa wanaagsan.",
+   "backSentences": [
+    "O our Lord, \"we have heard a caller (the Prophet Muhammad) calling\" [3:193, translation of the meanings by Yacob] – he is Your Prophet Muhammad ﷺ – people to believe in You, and to affirm Your oneness, and to act by Your law; so we answered his call and believed his message; \"so pardon us our sins\" [3:193, translation of the meanings by Yacob], cover our faults, and join us to the righteous."
+   ],
+   "backTranslation": "O our Lord, \"we have heard a caller (the Prophet Muhammad) calling\" [3:193, translation of the meanings by Yacob] – he is Your Prophet Muhammad ﷺ – people to believe in You, and to affirm Your oneness, and to act by Your law; so we answered his call and believed his message; \"so pardon us our sins\" [3:193, translation of the meanings by Yacob], cover our faults, and join us to the righteous.",
+   "glossaryTerms": [
+    "m.rabb",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:193",
+     "sura": 3,
+     "aya": 193,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Waxaanu maqallay baaqe (Nabi Muxammad) ku baaqaya",
+     "ar": "إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِي",
+     "edge": "رَّبَّنَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:193",
+     "sura": 3,
+     "aya": 193,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ee noo dhaaf dunuubtayada",
+     "ar": "فَاغْفِرْ لَنَا ذُنُوبَنَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:194",
+   "ar": "يا ربنا أعطنا ما وعدتنا على ألسنة رسلك من نصر وتمكين وتوفيق وهداية، ولا تفضحنا بذنوبنا يوم القيامة، فإنك كريم لا تُخْلف وعدًا وَعَدْتَ به عبادك.",
+   "sentences": [
+    "Rabbigayow, na sii waxaad noogu ballan qaadday carrabka Rusushaada oo ah guul, awood, waafajin iyo hanuun, hana nagu fadeexayn denbiyadayada Maalinta Qiyaamaha, maxaa yeelay waxaad tahay Deeqsi aan ka bixin ballan aad u ballan qaadday addoomahaaga."
+   ],
+   "text": "Rabbigayow, na sii waxaad noogu ballan qaadday carrabka Rusushaada oo ah guul, awood, waafajin iyo hanuun, hana nagu fadeexayn denbiyadayada Maalinta Qiyaamaha, maxaa yeelay waxaad tahay Deeqsi aan ka bixin ballan aad u ballan qaadday addoomahaaga.",
+   "backSentences": [
+    "O our Lord, give us what You promised us on the tongues of Your messengers of victory, establishment, success and guidance, and do not expose us for our sins on the Day of Resurrection, for You are Generous, not breaking a promise You have made to Your servants."
+   ],
+   "backTranslation": "O our Lord, give us what You promised us on the tongues of Your messengers of victory, establishment, success and guidance, and do not expose us for our sins on the Day of Resurrection, for You are Generous, not breaking a promise You have made to Your servants.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:195",
+   "ar": "فأجاب الله دعاءهم بأنه لا يضيع جهد مَن عمل منهم عملا صالحًا ذكرًا كان أو أنثى، وهم في أُخُوَّة الدين وقَبول الأعمال والجزاء عليها سواء، فالذين هاجروا رغبةً في رضا الله تعالى، وأُخرجوا من ديارهم، وأوذوا في طاعة ربهم وعبادتهم إيّاه، وقاتلوا وقُتِلوا في سبيل الله لإعلاء كلمته، ليسترنَّ الله عليهم ما ارتكبوه من المعاصي، كما سترها عليهم في الدنيا، فلا يحاسبهم عليها، وليدخلنَّهم جنات تجري من تحت قصورها وأشجارها الأنهار جزاء من عند الله، والله عنده حسن الثواب.",
+   "sentences": [
+    "Markaasuu Alle ka aqbalay ducadoodii inuusan dayacayn dadaalka qof kasta oo iyaga ka mid ah oo camal suubban sameeya, ha ahaado lab ama dheddig; iyagu way u siman yihiin walaalnimada diinta, aqbalaadda camallada iyo abaal-gudkooda; kuwii u haajiray iyagoo jecel raalli ahaanshaha Alle Sarreeyaha ah, “ee looga soo saaray guryahooda debedda” [Aal Cimraan 3:195, tarjumaadda macnaha ee Yacob], oo lagu dhibay adeecidda Rabbigood iyo cibaadadooda isaga, oo dagaallamay oo lagu dilay jidka Alle si ereygiisu u sarreeyo, Alle wuxuu hubaal ka asturi doonaa macaasidii ay galeen, sida uu adduunka ugu asturay, oo kalama xisaabtamo, wuxuuna hubaal gelin doonaa Jannooyin ay webiyadu ka socdaan hoosta qasriyadooda iyo geedahooda, “Abaalgud xagga Alle ah, Alle baana haya oo weliba baxsha abaalgud wanaagsan” [Aal Cimraan 3:195, tarjumaadda macnaha ee Yacob]."
+   ],
+   "text": "Markaasuu Alle ka aqbalay ducadoodii inuusan dayacayn dadaalka qof kasta oo iyaga ka mid ah oo camal suubban sameeya, ha ahaado lab ama dheddig; iyagu way u siman yihiin walaalnimada diinta, aqbalaadda camallada iyo abaal-gudkooda; kuwii u haajiray iyagoo jecel raalli ahaanshaha Alle Sarreeyaha ah, “ee looga soo saaray guryahooda debedda” [Aal Cimraan 3:195, tarjumaadda macnaha ee Yacob], oo lagu dhibay adeecidda Rabbigood iyo cibaadadooda isaga, oo dagaallamay oo lagu dilay jidka Alle si ereygiisu u sarreeyo, Alle wuxuu hubaal ka asturi doonaa macaasidii ay galeen, sida uu adduunka ugu asturay, oo kalama xisaabtamo, wuxuuna hubaal gelin doonaa Jannooyin ay webiyadu ka socdaan hoosta qasriyadooda iyo geedahooda, “Abaalgud xagga Alle ah, Alle baana haya oo weliba baxsha abaalgud wanaagsan” [Aal Cimraan 3:195, tarjumaadda macnaha ee Yacob].",
+   "backSentences": [
+    "So Allah answered their supplication that He does not let the effort of anyone of them who does a righteous deed be lost, be it male or female; they are equal in the brotherhood of religion, in the acceptance of deeds and in their recompense; those who emigrated out of desire for the good pleasure of Allah the Exalted, \"and who were driven out of their homes\" [3:195, translation of the meanings by Yacob], and were harmed in obeying their Lord and worshipping Him, and fought and were killed in the way of Allah so that His word be uppermost, Allah will surely cover for them the sins they committed, as He covered them in this world, and not call them to account for them, and He will surely admit them into Gardens with rivers flowing beneath their palaces and trees, \"a reward from Allah, and with Allah, who also gives it, is the good reward\" [3:195, translation of the meanings by Yacob]."
+   ],
+   "backTranslation": "So Allah answered their supplication that He does not let the effort of anyone of them who does a righteous deed be lost, be it male or female; they are equal in the brotherhood of religion, in the acceptance of deeds and in their recompense; those who emigrated out of desire for the good pleasure of Allah the Exalted, \"and who were driven out of their homes\" [3:195, translation of the meanings by Yacob], and were harmed in obeying their Lord and worshipping Him, and fought and were killed in the way of Allah so that His word be uppermost, Allah will surely cover for them the sins they committed, as He covered them in this world, and not call them to account for them, and He will surely admit them into Gardens with rivers flowing beneath their palaces and trees, \"a reward from Allah, and with Allah, who also gives it, is the good reward\" [3:195, translation of the meanings by Yacob].",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:195",
+     "sura": 3,
+     "aya": 195,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ee looga soo saaray guryahooda debedda",
+     "ar": "وَأُخْرِجُوا مِن دِيَارِهِمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:195",
+     "sura": 3,
+     "aya": 195,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Abaalgud xagga Alle ah, Alle baana haya oo weliba baxsha abaalgud wanaagsan",
+     "ar": "ثَوَابًا مِّنْ عِندِ اللَّهِ ۗ وَاللَّهُ عِندَهُ حُسْنُ الثَّوَابِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:196",
+   "ar": "لا تغتر -أيها الرسول- بما عليه أهل الكفر بالله من بسطة في العيش، وسَعَة في الرزق، وانتقالهم من مكان إلى مكان للتجارات وطلب الأرباح والأموال، فعمَّا قليل يزول هذا كلُّه عنهم، ويصبحون مرتهنين بأعمالهم السيئة.",
+   "sentences": [
+    "Yaanay ku khiyaanayn – Rasuulow – waxa ay ku sugan yihiin kuwa Alle ku gaaloobay oo ah ballaadhnaanta nolosha, ballaadhka risqiga, iyo u guuritaankooda meel ilaa meel ganacsiyo iyo doonista faa’iidooyin iyo maal darteed; dhawaan waxaas oo dhammi way ka tagi doonaan, waxayna noqon doonaan kuwo lagu haysto camalladooda xun."
+   ],
+   "text": "Yaanay ku khiyaanayn – Rasuulow – waxa ay ku sugan yihiin kuwa Alle ku gaaloobay oo ah ballaadhnaanta nolosha, ballaadhka risqiga, iyo u guuritaankooda meel ilaa meel ganacsiyo iyo doonista faa’iidooyin iyo maal darteed; dhawaan waxaas oo dhammi way ka tagi doonaan, waxayna noqon doonaan kuwo lagu haysto camalladooda xun.",
+   "backSentences": [
+    "Do not be deceived – O Messenger – by what those who disbelieve in Allah have of ease of living, abundance of provision, and their moving from place to place for trade and seeking profits and wealth; shortly all of this will leave them, and they will become held in pledge by their evil deeds."
+   ],
+   "backTranslation": "Do not be deceived – O Messenger – by what those who disbelieve in Allah have of ease of living, abundance of provision, and their moving from place to place for trade and seeking profits and wealth; shortly all of this will leave them, and they will become held in pledge by their evil deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:197",
+   "ar": "متاع قليل زائل، ثم يكون مصيرهم يوم القيامة إلى النار، وبئس الفراش.",
+   "sentences": [
+    "Waa raaxo yar oo baaba’aysa, kaddibna Maalinta Qiyaamaha hoygoodu wuxuu noqon doonaa Naarta; gogoshaasina waa gogol xun."
+   ],
+   "text": "Waa raaxo yar oo baaba’aysa, kaddibna Maalinta Qiyaamaha hoygoodu wuxuu noqon doonaa Naarta; gogoshaasina waa gogol xun.",
+   "backSentences": [
+    "It is a small, passing enjoyment, then on the Day of Resurrection their destination will be the Fire; and that is an evil bed."
+   ],
+   "backTranslation": "It is a small, passing enjoyment, then on the Day of Resurrection their destination will be the Fire; and that is an evil bed.",
+   "glossaryTerms": [
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:198",
+   "ar": "لكن الذين خافوا ربهم، وامتثلوا أوامره، واجتنبوا نواهيه، قد أعدَّ الله لهم جنات تجري من تحت أشجارها الأنهار، هي منزلهم الدائم لا يخرجون منه. وما عند الله أعظم وأفضل لأهل الطاعة مما يتقلب فيه الذين كفروا من نعيم الدنيا.",
+   "sentences": [
+    "Laakiin kuwa ka cabsaday Rabbigood, oo fuliyey amarradiisa, oo ka fogaaday waxa uu reebay, Alle wuxuu u diyaariyey Jannooyin ay webiyadu ka socdaan hoosta geedahooda; waa hoygooda joogtada ah oo aanay ka bixi doonin.",
+    "“waxa Alle agti ah” [Aal Cimraan 3:198, tarjumaadda macnaha ee Yacob] ayaa u weyn oo uga fadli badan dadka adeeca waxa ay gaaladu ku dhex nool yihiin oo ah nicmada adduunka."
+   ],
+   "text": "Laakiin kuwa ka cabsaday Rabbigood, oo fuliyey amarradiisa, oo ka fogaaday waxa uu reebay, Alle wuxuu u diyaariyey Jannooyin ay webiyadu ka socdaan hoosta geedahooda; waa hoygooda joogtada ah oo aanay ka bixi doonin. “waxa Alle agti ah” [Aal Cimraan 3:198, tarjumaadda macnaha ee Yacob] ayaa u weyn oo uga fadli badan dadka adeeca waxa ay gaaladu ku dhex nool yihiin oo ah nicmada adduunka.",
+   "backSentences": [
+    "But those who feared their Lord, and carried out His commands, and kept away from what He forbade, Allah has prepared for them Gardens with rivers flowing beneath their trees; it is their lasting abode which they will not leave.",
+    "\"And what is with Allah\" [3:198, translation of the meanings by Yacob] is greater and better for the people of obedience than the delights of this world amid which the disbelievers move about."
+   ],
+   "backTranslation": "But those who feared their Lord, and carried out His commands, and kept away from what He forbade, Allah has prepared for them Gardens with rivers flowing beneath their trees; it is their lasting abode which they will not leave. \"And what is with Allah\" [3:198, translation of the meanings by Yacob] is greater and better for the people of obedience than the delights of this world amid which the disbelievers move about.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:198",
+     "sura": 3,
+     "aya": 198,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "waxa Alle agti ah",
+     "ar": "وَمَا عِندَ اللَّهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:199",
+   "ar": "وإن بعضًا من أهل الكتاب لَيصدِّق بالله ربًّا واحدًا وإلهًا معبودًا، وبما أُنزِل إليكم من هذا القرآن، وبما أُنزِل إليهم من التوراة والإنجيل متذللين لله، خاضعين له، لا يشترون بآيات الله ثمنًا قليلا من حطام الدنيا، ولا يكتمون ما أنزل الله، ولا يحرفونه كغيرهم من أهل الكتاب. أولئك لهم ثواب عظيم عنده يوم يلقونه، فيوفيهم إياه غير منقوص. إنَّ الله سريع الحساب، لا يعجزه إحصاء أعمالهم، ومحاسبتهم عليها.",
+   "sentences": [
+    "Ehlul Kitaabka qaar ka mid ah waxay rumaysan yihiin Alle oo ah Rabbi keli ah iyo Ilaah la caabudo, iyo waxa laydiin soo dejiyey oo ah Qur’aankan, iyo waxa iyaga loo soo dejiyey oo ah Tawraadda iyo Injiilka, iyagoo u is-hoosaysiinaya Alle oo u khushuucaya, “oo aan ku iibsan Aayadaha Alle qiimo yar” [Aal Cimraan 3:199, tarjumaadda macnaha ee Yacob] – tarkaanka adduunka –, mana qariyaan waxa Alle soo dejiyey, mana leexiyaan sida kuwa kale ee Ehlul Kitaabka.",
+    "Kuwaasi waxay leeyihiin abaal-gud weyn oo isaga agtiisa ah maalinta ay la kulmaan, wuxuuna u oofin doonaa iyagoo aan waxba laga dhimin.",
+    "“hubaal Alle wuu ku Dhaqso Badan yahay xisaabinta” [Aal Cimraan 3:199, tarjumaadda macnaha ee Yacob]; ma daaliyo tirinta camalladooda iyo la xisaabtankooda."
+   ],
+   "text": "Ehlul Kitaabka qaar ka mid ah waxay rumaysan yihiin Alle oo ah Rabbi keli ah iyo Ilaah la caabudo, iyo waxa laydiin soo dejiyey oo ah Qur’aankan, iyo waxa iyaga loo soo dejiyey oo ah Tawraadda iyo Injiilka, iyagoo u is-hoosaysiinaya Alle oo u khushuucaya, “oo aan ku iibsan Aayadaha Alle qiimo yar” [Aal Cimraan 3:199, tarjumaadda macnaha ee Yacob] – tarkaanka adduunka –, mana qariyaan waxa Alle soo dejiyey, mana leexiyaan sida kuwa kale ee Ehlul Kitaabka. Kuwaasi waxay leeyihiin abaal-gud weyn oo isaga agtiisa ah maalinta ay la kulmaan, wuxuuna u oofin doonaa iyagoo aan waxba laga dhimin. “hubaal Alle wuu ku Dhaqso Badan yahay xisaabinta” [Aal Cimraan 3:199, tarjumaadda macnaha ee Yacob]; ma daaliyo tirinta camalladooda iyo la xisaabtankooda.",
+   "backSentences": [
+    "Among the people of the Book are some who believe in Allah as the one Lord and the God who is worshipped, and in what was sent down to you of this Qur'an, and in what was sent down to them of the Torah and the Injil, humbling themselves before Allah and submitting to Him, \"and do not buy with the signs of Allah a small price\" [3:199, translation of the meanings by Yacob] – the debris of this world –, and they do not hide what Allah sent down, nor distort it like others of the people of the Book.",
+    "Those have a great reward with Him on the day they meet Him, and He will pay it to them in full with nothing lessened.",
+    "\"Truly Allah is Swift in reckoning\" [3:199, translation of the meanings by Yacob]; counting their deeds and calling them to account for them does not tire Him."
+   ],
+   "backTranslation": "Among the people of the Book are some who believe in Allah as the one Lord and the God who is worshipped, and in what was sent down to you of this Qur'an, and in what was sent down to them of the Torah and the Injil, humbling themselves before Allah and submitting to Him, \"and do not buy with the signs of Allah a small price\" [3:199, translation of the meanings by Yacob] – the debris of this world –, and they do not hide what Allah sent down, nor distort it like others of the people of the Book. Those have a great reward with Him on the day they meet Him, and He will pay it to them in full with nothing lessened. \"Truly Allah is Swift in reckoning\" [3:199, translation of the meanings by Yacob]; counting their deeds and calling them to account for them does not tire Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.hisab",
+    "m.quran"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:199",
+     "sura": 3,
+     "aya": 199,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "oo aan ku iibsan Aayadaha Alle qiimo yar",
+     "ar": "لَا يَشْتَرُونَ بِآيَاتِ اللَّهِ ثَمَنًا قَلِيلًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:199",
+     "sura": 3,
+     "aya": 199,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "hubaal Alle wuu ku Dhaqso Badan yahay xisaabinta",
+     "ar": "إِنَّ اللَّهَ سَرِيعُ الْحِسَابِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:2",
+   "ar": "وأعطوا مَن مات آباؤهم وهم دون البلوغ، وكنتم عليهم أوصياء، أموالهم إذا وصلوا سن البلوغ، ورأيتم منهم قدرة على حفظ أموالهم، ولا تأخذوا الجيِّد من أموالهم، وتجعلوا مكانه الرديء من أموالكم، ولا تخلطوا أموالهم بأموالكم؛ لتحتالوا بذلك على أكل أموالهم. إن من تجرأ على ذلك فقد ارتكب إثمًا عظيمًا.",
+   "sentences": [
+    "Siiya kuwa aabbayaashood dhinteen iyagoo aan qaan-gaadhin, oo aad ahaydeen waasiyiintooda, maalkooda markay gaadhaan da’da qaan-gaadhka, oo aad ku aragtaan awood ay ku ilaaliyaan maalkooda; hana ka qaadanina maalkooda kan wanaagsan oo aad meeshiisa dhigtaan kan xun ee maalkiinna, hana ku darina maalkooda maalkiinna;",
+    "si aad sidaas ugu hagrataan cunidda maalkooda.",
+    "Hubaal qofkii ku dhiirrada taas wuxuu galay denbi weyn."
+   ],
+   "text": "Siiya kuwa aabbayaashood dhinteen iyagoo aan qaan-gaadhin, oo aad ahaydeen waasiyiintooda, maalkooda markay gaadhaan da’da qaan-gaadhka, oo aad ku aragtaan awood ay ku ilaaliyaan maalkooda; hana ka qaadanina maalkooda kan wanaagsan oo aad meeshiisa dhigtaan kan xun ee maalkiinna, hana ku darina maalkooda maalkiinna; si aad sidaas ugu hagrataan cunidda maalkooda. Hubaal qofkii ku dhiirrada taas wuxuu galay denbi weyn.",
+   "backSentences": [
+    "Give those whose fathers died while they were below the age of puberty, and you were their guardians, their wealth when they reach the age of puberty, and you see in them the ability to look after their wealth; and do not take the good of their wealth and put in its place the bad of your wealth, and do not mix their wealth with your wealth;",
+    "so as to use that as a trick for consuming their wealth.",
+    "Truly whoever dares to do that has committed a great sin."
+   ],
+   "backTranslation": "Give those whose fathers died while they were below the age of puberty, and you were their guardians, their wealth when they reach the age of puberty, and you see in them the ability to look after their wealth; and do not take the good of their wealth and put in its place the bad of your wealth, and do not mix their wealth with your wealth; so as to use that as a trick for consuming their wealth. Truly whoever dares to do that has committed a great sin.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
