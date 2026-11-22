@@ -9563,6 +9563,376 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3473:sharh",
+   "hadith": "3473",
+   "field": "sharh",
+   "ar": "كان الصحابة يرون عمر يحكم على أمور لا تكون ظاهرة واضحة لغيره من الناس، ثم لما تتضح تلك الأمور يظهر أنَّ حكم عمر عليها قبل ظهورها كان موافقا لما وقعت وظهرت في الواقع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3473",
+   "sentences": [
+    "மற்ற மக்களுக்கு வெளிப்படையாகவும் தெளிவாகவும் இல்லாத விஷயங்களில் உமர் தீர்ப்புக் கூறுவதை நபித்தோழர்கள் காண்பார்கள்; பின்னர் அந்த விஷயங்கள் தெளிவாகும்போது, அவை வெளிப்படுவதற்கு முன்பே அவற்றின் மீது உமர் கூறிய தீர்ப்பு, உண்மையில் அவை நிகழ்ந்து வெளிப்பட்டதற்கு ஒத்ததாக இருந்தது என்பது தெரியவரும்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "மற்ற மக்களுக்கு வெளிப்படையாகவும் தெளிவாகவும் இல்லாத விஷயங்களில் உமர் தீர்ப்புக் கூறுவதை நபித்தோழர்கள் காண்பார்கள்; பின்னர் அந்த விஷயங்கள் தெளிவாகும்போது, அவை வெளிப்படுவதற்கு முன்பே அவற்றின் மீது உமர் கூறிய தீர்ப்பு, உண்மையில் அவை நிகழ்ந்து வெளிப்பட்டதற்கு ஒத்ததாக இருந்தது என்பது தெரியவரும்.",
+   "backSentences": [
+    "The Companions used to see Umar judge matters that were not apparent and clear to other people; then, when those matters became clear, it appeared that Umar's judgement on them before they appeared agreed with how they happened and appeared in reality."
+   ],
+   "backTranslation": "The Companions used to see Umar judge matters that were not apparent and clear to other people; then, when those matters became clear, it appeared that Umar's judgement on them before they appeared agreed with how they happened and appeared in reality.",
+   "glossaryTerms": [
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3473:benefits",
+   "hadith": "3473",
+   "field": "benefits",
+   "ar": [
+    "فضل عمر -رضي الله عنه- وفراسته وبيان قوة توقعه وشدة ذكائه، وهذا من فضل الله عليه؛ فإن الله -تعالى- يمنح عبده الصالح مثل ذلك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3473",
+   "sentences": [
+    "உமர் ரழியல்லாஹு அன்ஹு அவர்களின் சிறப்பும் உள்ளுணர்வும், அவர்களின் கணிப்பின் வலிமையையும் கூர்மையான அறிவையும் தெளிவுபடுத்துதலும்; இது அல்லாஹ் அவர்கள் மீது புரிந்த அருளில் உள்ளதாகும்;",
+    "ஏனெனில் உயர்ந்தவனான அல்லாஹ் தன் நல்லடியாருக்கு அது போன்றதை வழங்குகிறான்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "உமர் ரழியல்லாஹு அன்ஹு அவர்களின் சிறப்பும் உள்ளுணர்வும், அவர்களின் கணிப்பின் வலிமையையும் கூர்மையான அறிவையும் தெளிவுபடுத்துதலும்; இது அல்லாஹ் அவர்கள் மீது புரிந்த அருளில் உள்ளதாகும்; ஏனெனில் உயர்ந்தவனான அல்லாஹ் தன் நல்லடியாருக்கு அது போன்றதை வழங்குகிறான்."
+   ],
+   "backSentences": [
+    "The merit of Umar, may Allah be pleased with him, and his insight, and a statement of the strength of his foresight and the sharpness of his intelligence; and this is of Allah's favour upon him;",
+    "for Allah the Exalted grants His righteous servant the like of that."
+   ],
+   "backTranslation": "The merit of Umar, may Allah be pleased with him, and his insight, and a statement of the strength of his foresight and the sharpness of his intelligence; and this is of Allah's favour upon him; for Allah the Exalted grants His righteous servant the like of that.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3492:sharh",
+   "hadith": "3492",
+   "field": "sharh",
+   "ar": "عن أنس بن مالك رضي الله عنه أن رجلًا جاء النبي صلى الله عليه وسلم يريد السفر، فجاء مستأذنًا للسفر طالبًا الزاد؛ فدعا له النبي صلى الله عليه وسلم دعاءً يكون نفعه كالزاد، أن يكون زاده امتثال الأوامر واجتناب النواهي. \nثم كرَّر طلب الزيادة؛ رجاء الخير وبركة الدعاء، فأجابه صلى الله عليه وسلم في طلبه الزيادة؛ تطييبا لقلبه، فقال: وغفر ذنبك.\nثم كرَّر طلب الزيادة رجاء الخير وبركة الدعاء؛ فما كان من المصطفى صلى الله عليه وسلم إلاَّ أن ختم له بخاتمة جميلة جامعة للبر والفلاح، فدعا له أن يسهَّل له خير الدارين في أي مكان حل، وفي أيِّ زمان نزل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3492",
+   "sentences": [
+    "அனஸ் இப்னு மாலிக் ரழியல்லாஹு அன்ஹு அவர்களிடமிருந்து: பயணம் செல்ல நாடிய ஒருவர் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் வந்தார், பயணத்திற்கு அனுமதி கேட்டும் பயண உணவைக் கேட்டும் வந்தார்;",
+    "அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள், பயண உணவைப் போலப் பயனளிக்கும் ஒரு துஆவை அவருக்காகச் செய்தார்கள்: கட்டளைகளை நிறைவேற்றுவதும் தடைகளைத் தவிர்ப்பதும் அவரது பயண உணவாக இருக்கட்டும் என்று.",
+    "பின்னர் அவர் மேலும் தருமாறு கேட்பதைத் திரும்பச் செய்தார்;",
+    "நன்மையையும் துஆவின் பரக்கத்தையும் எதிர்பார்த்து; அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மேலும் தருமாறு அவர் கேட்டதற்கு பதிலளித்தார்கள்;",
+    "அவரது மனதை மகிழ்விப்பதற்காக, அவர்கள் கூறினார்கள்: «وغفر ذنبك».",
+    "பின்னர் நன்மையையும் துஆவின் பரக்கத்தையும் எதிர்பார்த்து அவர் மேலும் தருமாறு கேட்பதைத் திரும்பச் செய்தார்;",
+    "தேர்ந்தெடுக்கப்பட்டவர்களான நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள், நன்மையையும் வெற்றியையும் ஒருங்கிணைக்கும் அழகிய முடிவைக் கொண்டு முடித்து வைத்ததைத் தவிர வேறெதுவும் செய்யவில்லை; அவர் எந்த இடத்தில் தங்கினாலும் எந்த நேரத்தில் வந்தாலும் ஈருலக நன்மையும் அவருக்கு எளிதாக்கப்பட வேண்டும் என்று அவருக்காகத் துஆச் செய்தார்கள்."
+   ],
+   "breaks": [
+    0,
+    2,
+    5
+   ],
+   "text": "அனஸ் இப்னு மாலிக் ரழியல்லாஹு அன்ஹு அவர்களிடமிருந்து: பயணம் செல்ல நாடிய ஒருவர் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் வந்தார், பயணத்திற்கு அனுமதி கேட்டும் பயண உணவைக் கேட்டும் வந்தார்; அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள், பயண உணவைப் போலப் பயனளிக்கும் ஒரு துஆவை அவருக்காகச் செய்தார்கள்: கட்டளைகளை நிறைவேற்றுவதும் தடைகளைத் தவிர்ப்பதும் அவரது பயண உணவாக இருக்கட்டும் என்று.\n\nபின்னர் அவர் மேலும் தருமாறு கேட்பதைத் திரும்பச் செய்தார்; நன்மையையும் துஆவின் பரக்கத்தையும் எதிர்பார்த்து; அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மேலும் தருமாறு அவர் கேட்டதற்கு பதிலளித்தார்கள்; அவரது மனதை மகிழ்விப்பதற்காக, அவர்கள் கூறினார்கள்: «وغفر ذنبك».\n\nபின்னர் நன்மையையும் துஆவின் பரக்கத்தையும் எதிர்பார்த்து அவர் மேலும் தருமாறு கேட்பதைத் திரும்பச் செய்தார்; தேர்ந்தெடுக்கப்பட்டவர்களான நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள், நன்மையையும் வெற்றியையும் ஒருங்கிணைக்கும் அழகிய முடிவைக் கொண்டு முடித்து வைத்ததைத் தவிர வேறெதுவும் செய்யவில்லை; அவர் எந்த இடத்தில் தங்கினாலும் எந்த நேரத்தில் வந்தாலும் ஈருலக நன்மையும் அவருக்கு எளிதாக்கப்பட வேண்டும் என்று அவருக்காகத் துஆச் செய்தார்கள்.",
+   "backSentences": [
+    "From Anas ibn Malik, may Allah be pleased with him, that a man came to the Prophet, peace and blessings of Allah be upon him, wanting to travel, so he came asking permission for travel and asking for provision;",
+    "so the Prophet, peace and blessings of Allah be upon him, made for him a supplication whose benefit would be like provision: that his provision be obeying the commands and avoiding what is forbidden.",
+    "Then he repeated the request for more;",
+    "hoping for good and the blessing of supplication, so the Prophet, peace and blessings of Allah be upon him, answered him in his request for more;",
+    "to comfort his heart, and he said: «وغفر ذنبك».",
+    "Then he repeated the request for more, hoping for good and the blessing of supplication;",
+    "and the Chosen One, peace and blessings of Allah be upon him, did nothing but close for him with a beautiful close gathering righteousness and success, and supplicated for him that the good of the two abodes be made easy for him wherever he stopped and at whatever time he came."
+   ],
+   "backTranslation": "From Anas ibn Malik, may Allah be pleased with him, that a man came to the Prophet, peace and blessings of Allah be upon him, wanting to travel, so he came asking permission for travel and asking for provision; so the Prophet, peace and blessings of Allah be upon him, made for him a supplication whose benefit would be like provision: that his provision be obeying the commands and avoiding what is forbidden. Then he repeated the request for more; hoping for good and the blessing of supplication, so the Prophet, peace and blessings of Allah be upon him, answered him in his request for more; to comfort his heart, and he said: «وغفر ذنبك». Then he repeated the request for more, hoping for good and the blessing of supplication; and the Chosen One, peace and blessings of Allah be upon him, did nothing but close for him with a beautiful close gathering righteousness and success, and supplicated for him that the good of the two abodes be made easy for him wherever he stopped and at whatever time he came.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "وغفر ذنبك"
+   ],
+   "keptMore": [
+    {
+     "ar": "وغفر ذنبك",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3492:benefits",
+   "hadith": "3492",
+   "field": "benefits",
+   "ar": [
+    "استحباب أن يدعو الإخوة لأخيهم المسافر بما ورد في هذا الحديث أو بجوامع الخير، وأن يزيدوه متى طلب منهم ذلك تطييبا لقلبه.",
+    "أعظم ما يوصي به العبد أخاه المسلم تقوى الله.",
+    "استحباب الاستزادة من الدعاء.",
+    "استحباب زيادة الخير باستكثار الدعاء من أهل الصلاح.",
+    "استحباب استئذان الرسول -صلى الله عليه وسلم- في السفر وإعلامه بذلك .",
+    "حرص الصحابة - رضي الله عنهم- على دعاء الرسول -صلى الله عليه وسلم لهم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3492",
+   "sentences": [
+    "பயணம் செல்லும் தம் சகோதரருக்காக, இந்த ஹதீஸில் வந்துள்ளதைக் கொண்டோ நன்மையின் விரிவான வார்த்தைகளைக் கொண்டோ சகோதரர்கள் துஆச் செய்வதும், அவர் அதைக் கேட்கும்போதெல்லாம் அவரது மனதை மகிழ்விப்பதற்காக மேலும் அதிகப்படுத்துவதும் விரும்பத்தக்கதாகும்.",
+    "ஓர் அடியான் தன் முஸ்லிம் சகோதரருக்குச் செய்யும் உபதேசங்களில் மிகப் பெரியது அல்லாஹ்வை அஞ்சுவதாகும்.",
+    "அதிகமாகத் துஆச் செய்யுமாறு கேட்பது விரும்பத்தக்கதாகும்.",
+    "நல்லோரிடம் அதிகமாகத் துஆக் கேட்பதன் மூலம் நன்மையை அதிகப்படுத்துவது விரும்பத்தக்கதாகும்.",
+    "பயணம் செல்வதற்குத் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் அனுமதி கேட்பதும் அதைப் பற்றி அவர்களுக்கு அறிவிப்பதும் விரும்பத்தக்கதாகும்.",
+    "தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தங்களுக்காகத் துஆச் செய்வதில் நபித்தோழர்கள் -ரழியல்லாஹு அன்ஹும்- கொண்டிருந்த ஆர்வம்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "பயணம் செல்லும் தம் சகோதரருக்காக, இந்த ஹதீஸில் வந்துள்ளதைக் கொண்டோ நன்மையின் விரிவான வார்த்தைகளைக் கொண்டோ சகோதரர்கள் துஆச் செய்வதும், அவர் அதைக் கேட்கும்போதெல்லாம் அவரது மனதை மகிழ்விப்பதற்காக மேலும் அதிகப்படுத்துவதும் விரும்பத்தக்கதாகும்.",
+    "ஓர் அடியான் தன் முஸ்லிம் சகோதரருக்குச் செய்யும் உபதேசங்களில் மிகப் பெரியது அல்லாஹ்வை அஞ்சுவதாகும்.",
+    "அதிகமாகத் துஆச் செய்யுமாறு கேட்பது விரும்பத்தக்கதாகும்.",
+    "நல்லோரிடம் அதிகமாகத் துஆக் கேட்பதன் மூலம் நன்மையை அதிகப்படுத்துவது விரும்பத்தக்கதாகும்.",
+    "பயணம் செல்வதற்குத் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் அனுமதி கேட்பதும் அதைப் பற்றி அவர்களுக்கு அறிவிப்பதும் விரும்பத்தக்கதாகும்.",
+    "தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தங்களுக்காகத் துஆச் செய்வதில் நபித்தோழர்கள் -ரழியல்லாஹு அன்ஹும்- கொண்டிருந்த ஆர்வம்."
+   ],
+   "backSentences": [
+    "The recommendation that brothers supplicate for their travelling brother with what came in this hadith or with comprehensive words of good, and that they give him more whenever he asks them for that, to comfort his heart.",
+    "The greatest thing a servant enjoins on his Muslim brother is the fear of Allah.",
+    "The recommendation of asking for more supplication.",
+    "The recommendation of increasing good by asking much for supplication from the righteous.",
+    "The recommendation of asking the Messenger, peace and blessings of Allah be upon him, for permission to travel and informing him of it.",
+    "The eagerness of the Companions, may Allah be pleased with them, for the supplication of the Messenger, peace and blessings of Allah be upon him, for them."
+   ],
+   "backTranslation": "The recommendation that brothers supplicate for their travelling brother with what came in this hadith or with comprehensive words of good, and that they give him more whenever he asks them for that, to comfort his heart. The greatest thing a servant enjoins on his Muslim brother is the fear of Allah. The recommendation of asking for more supplication. The recommendation of increasing good by asking much for supplication from the righteous. The recommendation of asking the Messenger, peace and blessings of Allah be upon him, for permission to travel and informing him of it. The eagerness of the Companions, may Allah be pleased with them, for the supplication of the Messenger, peace and blessings of Allah be upon him, for them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3493:sharh",
+   "hadith": "3493",
+   "field": "sharh",
+   "ar": "كان ابن عمر رضي الله عنهما إذا خرج إلى مكة حاجا يكون معه حمار يَتروَّح عليه إذا مل الركوب على الراحلة -أي البعير- فيستريح على هذا الحمار ثم يركب الراحلة.\nوفي يوم من الأيام لقيه أعرابي فسأله ابن عمر: أنت فلان ابن فلان؟ قال: نعم، فنزل عن الحمار وقال: خذ هذا اركب عليه، وأعطاه عمامة كان قد شد بها رأسه، وقال لهذا الأعرابي: اشدد رأسك بهذا.\nفقيل لعبد الله بن عمر: أصلحك الله أو غفر الله لك! إنهم الأعراب، والأعراب يرضون بدون ذلك، يعنون: كيف تنزل أنت عن الحمار تمشي على قدميك، وتعطيه عمامتك التي تشد بها رأسك، وهو أعرابي يرضى بأقل من ذلك.\nفقال: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: يعني أن أبر البر إذا مات أبو الرجل أو أمه أو أحد من أقاربه أن تَبُرَّ أهل وُدِّهِ، يعني ليس صديقه فقط بل حتى أقارب صديقه.\nوقوله:7و \"إِنَّ أبا هذا كان صديقا لعمر\" أي: لعمر بن الخطاب أبيه، فلما كان صديقا لأبيه؛ أكرمه برًّا بأبيه عمر رضي الله عنه .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3493",
+   "sentences": [
+    "இப்னு உமர் ரழியல்லாஹு அன்ஹுமா அவர்கள் ஹஜ் செய்வதற்காக «خرج إلى مكة» என்றால், «حمار يَتروَّح عليه إذا مل الركوب» அவர்களுடன் இருக்கும், அதாவது வாகனமான ஒட்டகத்தில் பயணிப்பது; அந்தக் கழுதையின் மீது ஓய்வெடுத்துவிட்டுப் பின்னர் ஒட்டகத்தில் ஏறுவார்கள்.",
+    "ஒரு நாள் ஒரு கிராமவாசி அவர்களைச் சந்தித்தார், இப்னு உமர் அவரிடம் கேட்டார்கள்: «أنت فلان ابن فلان»?",
+    "அவர் கூறினார்: ஆம், அப்போது அவர்கள் கழுதையிலிருந்து இறங்கி: «خذ هذا اركب عليه» என்று கூறி, தமது தலையைக் கட்டியிருந்த தலைப்பாகையையும் அவருக்குக் கொடுத்து, அந்தக் கிராமவாசியிடம்: «اشدد رأسك بهذا» என்று கூறினார்கள்.",
+    "அப்போது அப்துல்லாஹ் இப்னு உமர் அவர்களிடம் கூறப்பட்டது: «أصلحك الله أو غفر الله لك».",
+    "«إنهم الأعراب», கிராமவாசிகள் அதைவிடக் குறைவானதைக் கொண்டே திருப்தியடைவார்கள்; அவர்கள் கருதியது: நீங்கள் எப்படிக் கழுதையிலிருந்து இறங்கி உங்கள் கால்களால் நடந்து, உங்கள் தலையைக் கட்டும் உங்கள் தலைப்பாகையையும் அவருக்குக் கொடுக்கிறீர்கள், அவரோ அதைவிடக் குறைவானதைக் கொண்டு திருப்தியடையும் கிராமவாசியாக இருக்கும் நிலையில்.",
+    "அப்போது அவர்கள் கூறினார்கள்: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: அதாவது ஒருவரின் தந்தையோ தாயோ உறவினர்களில் ஒருவரோ இறந்துவிட்டால், நற்செயல்களில் மிகச் சிறந்தது அவர் நேசித்தவர்களுக்கு நன்மை செய்வதாகும்; அதாவது அவரது நண்பருக்கு மட்டுமல்ல, நண்பரின் உறவினர்களுக்கும் கூட.",
+    "«إِنَّ أبا هذا كان صديقا لعمر» என்ற அவர்களின் கூற்று, அதாவது: தம் தந்தை உமர் இப்னுல் கத்தாபுக்கு; அவர் தம் தந்தையின் நண்பராக இருந்ததால்;",
+    "தம் தந்தை உமர் ரழியல்லாஹு அன்ஹு அவர்களுக்குச் செய்யும் நன்மையாக அவரைக் கண்ணியப்படுத்தினார்கள்."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5,
+    6
+   ],
+   "text": "இப்னு உமர் ரழியல்லாஹு அன்ஹுமா அவர்கள் ஹஜ் செய்வதற்காக «خرج إلى مكة» என்றால், «حمار يَتروَّح عليه إذا مل الركوب» அவர்களுடன் இருக்கும், அதாவது வாகனமான ஒட்டகத்தில் பயணிப்பது; அந்தக் கழுதையின் மீது ஓய்வெடுத்துவிட்டுப் பின்னர் ஒட்டகத்தில் ஏறுவார்கள்.\n\nஒரு நாள் ஒரு கிராமவாசி அவர்களைச் சந்தித்தார், இப்னு உமர் அவரிடம் கேட்டார்கள்: «أنت فلان ابن فلان»? அவர் கூறினார்: ஆம், அப்போது அவர்கள் கழுதையிலிருந்து இறங்கி: «خذ هذا اركب عليه» என்று கூறி, தமது தலையைக் கட்டியிருந்த தலைப்பாகையையும் அவருக்குக் கொடுத்து, அந்தக் கிராமவாசியிடம்: «اشدد رأسك بهذا» என்று கூறினார்கள்.\n\nஅப்போது அப்துல்லாஹ் இப்னு உமர் அவர்களிடம் கூறப்பட்டது: «أصلحك الله أو غفر الله لك». «إنهم الأعراب», கிராமவாசிகள் அதைவிடக் குறைவானதைக் கொண்டே திருப்தியடைவார்கள்; அவர்கள் கருதியது: நீங்கள் எப்படிக் கழுதையிலிருந்து இறங்கி உங்கள் கால்களால் நடந்து, உங்கள் தலையைக் கட்டும் உங்கள் தலைப்பாகையையும் அவருக்குக் கொடுக்கிறீர்கள், அவரோ அதைவிடக் குறைவானதைக் கொண்டு திருப்தியடையும் கிராமவாசியாக இருக்கும் நிலையில்.\n\nஅப்போது அவர்கள் கூறினார்கள்: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: அதாவது ஒருவரின் தந்தையோ தாயோ உறவினர்களில் ஒருவரோ இறந்துவிட்டால், நற்செயல்களில் மிகச் சிறந்தது அவர் நேசித்தவர்களுக்கு நன்மை செய்வதாகும்; அதாவது அவரது நண்பருக்கு மட்டுமல்ல, நண்பரின் உறவினர்களுக்கும் கூட.\n\n«إِنَّ أبا هذا كان صديقا لعمر» என்ற அவர்களின் கூற்று, அதாவது: தம் தந்தை உமர் இப்னுல் கத்தாபுக்கு; அவர் தம் தந்தையின் நண்பராக இருந்ததால்; தம் தந்தை உமர் ரழியல்லாஹு அன்ஹு அவர்களுக்குச் செய்யும் நன்மையாக அவரைக் கண்ணியப்படுத்தினார்கள்.",
+   "backSentences": [
+    "Ibn Umar, may Allah be pleased with them both, when he «خرج إلى مكة» for Hajj, would have with him a «حمار يَتروَّح عليه إذا مل الركوب», i.e. riding the mount, the camel; so he would rest on this donkey and then ride the mount again.",
+    "One day a Bedouin met him, and Ibn Umar asked him: «أنت فلان ابن فلان»?",
+    "He said: Yes; so he got down from the donkey and said: «خذ هذا اركب عليه», and gave him a turban with which he had tied his head, and said to this Bedouin: «اشدد رأسك بهذا».",
+    "It was said to Abdullah ibn Umar: «أصلحك الله أو غفر الله لك».",
+    "«إنهم الأعراب», and the Bedouins are content with less than that; they mean: how do you get down from the donkey and walk on your feet, and give him your turban with which you tie your head, while he is a Bedouin content with less than that.",
+    "So he said: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: meaning that the highest piety, when a man's father or mother or one of his relatives dies, is to be dutiful to the people he loved; meaning not only his friend but even his friend's relatives.",
+    "And his words «إِنَّ أبا هذا كان صديقا لعمر», i.e. to Umar ibn al-Khattab, his father; so since he was a friend of his father;",
+    "he honoured him out of dutifulness to his father Umar, may Allah be pleased with him."
+   ],
+   "backTranslation": "Ibn Umar, may Allah be pleased with them both, when he «خرج إلى مكة» for Hajj, would have with him a «حمار يَتروَّح عليه إذا مل الركوب», i.e. riding the mount, the camel; so he would rest on this donkey and then ride the mount again. One day a Bedouin met him, and Ibn Umar asked him: «أنت فلان ابن فلان»? He said: Yes; so he got down from the donkey and said: «خذ هذا اركب عليه», and gave him a turban with which he had tied his head, and said to this Bedouin: «اشدد رأسك بهذا». It was said to Abdullah ibn Umar: «أصلحك الله أو غفر الله لك». «إنهم الأعراب», and the Bedouins are content with less than that; they mean: how do you get down from the donkey and walk on your feet, and give him your turban with which you tie your head, while he is a Bedouin content with less than that. So he said: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: meaning that the highest piety, when a man's father or mother or one of his relatives dies, is to be dutiful to the people he loved; meaning not only his friend but even his friend's relatives. And his words «إِنَّ أبا هذا كان صديقا لعمر», i.e. to Umar ibn al-Khattab, his father; so since he was a friend of his father; he honoured him out of dutifulness to his father Umar, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.ra"
+   ],
+   "keptArabic": [
+    "خرج إلى مكة",
+    "حمار يَتروَّح عليه إذا مل الركوب",
+    "أنت فلان ابن فلان",
+    "خذ هذا اركب عليه",
+    "اشدد رأسك بهذا",
+    "أصلحك الله أو غفر الله لك",
+    "إنهم الأعراب",
+    "إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه",
+    "إِنَّ أبا هذا كان صديقا لعمر"
+   ],
+   "keptMore": [
+    {
+     "ar": "خرج إلى مكة",
+     "why": "sentence"
+    },
+    {
+     "ar": "حمار يَتروَّح عليه إذا مل الركوب",
+     "why": "sentence"
+    },
+    {
+     "ar": "أنت فلان ابن فلان",
+     "why": "speech"
+    },
+    {
+     "ar": "خذ هذا اركب عليه",
+     "why": "speech"
+    },
+    {
+     "ar": "اشدد رأسك بهذا",
+     "why": "speech"
+    },
+    {
+     "ar": "أصلحك الله أو غفر الله لك",
+     "why": "speech"
+    },
+    {
+     "ar": "إنهم الأعراب",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.allah": "«الله» here is inside the name «عبد الله» (Abdullah ibn Umar), given as the name அப்துல்லாஹ்"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3493:benefits",
+   "hadith": "3493",
+   "field": "benefits",
+   "ar": [
+    "من بر الرجل بوالده أن يحب أصحابه بعد موته ويحسن إليهم.",
+    "تعليم أدب الدعاء المتضمن اللطف في العتاب في قولهم: غفر الله لك، وأصلحك الله، وهذا أدب القرآن المستفاد من قوله تعالى: (عَفَا اللَّهُ عَنْكَ لِمَ أَذِنْتَ لَهُمْ حَتَّى يَتَبَيَّنَ لَكَ الَّذِينَ صَدَقُوا وَتَعْلَمَ الْكَاذِبِينَ)، التوبة: (43).",
+    "في وصف أصحاب ابن عمر للأعراب بأنهم يرضون باليسير؛ دلالة على تأثر الإنسان ببيئته؛ فالأعراب أهل كفاف فلذلك يقنعون باليسير.",
+    "كثرة فضائل عبد الله بن عمر، فمنها شدة وفائه وحبه لأبيه، ووَصْلِ أحبائه بعد موته، واستجابته لسنة رسول الله -صلى الله عليه وسلم-، وإنفاقه من طِيب ماله، وإيثاره غيره على نفسه.",
+    "امتثال الصحابة -رضي الله عنهم-، ورغبتهم في الخير ومسارعتهم إليه.",
+    "من تمام بر الوالدين صِلة أصدقائهما بعد موتهما، وصورة ذلك: أنَّه إذا كان لأبيك أو أمك أحد بينهم وبينه وُدٌّ فأكرمه، كذلك إذا كان هناك نسوة صديقات لأمك؛ فأكرم هؤلاء النسوة، وإذا كان رجال أصدقاء لأبيك؛ فأكرم هؤلاء الرجال، فإن هذا من البر بهما، ويحصل بالقليل، فمن لم يجد فبالزيارة أو الكلمة الطيبة.",
+    "سعة رحمة الله -عز وجل-، حيث إنَّ البِرَّ بابه واسع لا يختص بالوالد والأم فقط؛ بل حتى أصدقاء الوالد وأصدقاء الأم، إذا أحسنت إليهم فإِنَّما بررت والديك فتثاب ثواب البار بوالديه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3493",
+   "sentences": [
+    "ஒருவர் தம் தந்தைக்குச் செய்யும் நன்மைகளில் ஒன்று, தந்தையின் மரணத்திற்குப் பின் அவரது தோழர்களை நேசித்து அவர்களுக்கு நன்மை செய்வதாகும்.",
+    "கண்டிப்பதில் மென்மையை உள்ளடக்கிய துஆவின் ஒழுக்கத்தைக் கற்பித்தல், அவர்களின் இந்தக் கூற்றில்: «غفر الله لك، وأصلحك الله»; இது உயர்ந்தவனான அல்லாஹ்வின் இந்த வசனத்திலிருந்து பெறப்படும், குர்ஆன் கற்றுத்தரும் ஒழுக்கமாகும்: \"அல்லாஹ் உம்மை மன்னிப்பான்! (அவர்களில்) உண்மை உரைத்தவர்கள் (எவர்கள் என்று) உமக்குத் தெளிவாகின்ற வரை; இன்னும், பொய்யர்களை(யும் அவர்கள் யாரென்று) நீர் அறிகின்ற வரை ஏன் அவர்களுக்கு அனுமதியளித்தீர்?\" [9:43].",
+    "இப்னு உமரின் தோழர்கள் கிராமவாசிகளைக் குறைவானதைக் கொண்டு திருப்தியடைபவர்கள் என்று வர்ணித்ததில்;",
+    "மனிதன் தன் சூழலால் பாதிக்கப்படுகிறான் என்பதற்கு ஆதாரம் உள்ளது;",
+    "கிராமவாசிகள் அடிப்படைத் தேவை மட்டும் உள்ளவர்கள், எனவே அவர்கள் குறைவானதைக் கொண்டு திருப்தியடைகின்றனர்.",
+    "அப்துல்லாஹ் இப்னு உமர் அவர்களின் சிறப்புகள் அதிகம்; அவற்றில்: தம் தந்தை மீதான அவர்களின் கடுமையான விசுவாசமும் அன்பும், தந்தையின் மரணத்திற்குப் பின் அவர் நேசித்தவர்களுடன் உறவைப் பேணுதலும், அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் சுன்னாவுக்குப் பதிலளித்தலும், தமது சிறந்த செல்வத்திலிருந்து செலவு செய்தலும், பிறரைத் தம்மை விட முன்னுரிமைப்படுத்துதலும்.",
+    "நபித்தோழர்கள் -ரழியல்லாஹு அன்ஹும்- கட்டுப்பட்டு நடந்ததும், நன்மையின் மீதான அவர்களின் விருப்பமும் அதை நோக்கி அவர்கள் விரைந்ததும்.",
+    "பெற்றோரின் மரணத்திற்குப் பின் அவர்களின் நண்பர்களுடன் உறவைப் பேணுவது பெற்றோருக்குச் செய்யும் நன்மையின் பூரணத்துவத்தில் உள்ளதாகும்; அதன் வடிவம்: உம் தந்தைக்கோ தாய்க்கோ அன்புத் தொடர்பு இருந்த ஒருவர் இருந்தால் அவரைக் கண்ணியப்படுத்துவீராக, அவ்வாறே உம் தாயின் தோழிகளான பெண்கள் இருந்தால்;",
+    "அந்தப் பெண்களைக் கண்ணியப்படுத்துவீராக, உம் தந்தையின் நண்பர்களான ஆண்கள் இருந்தால்;",
+    "அந்த ஆண்களைக் கண்ணியப்படுத்துவீராக, ஏனெனில் இது அவர்களுக்குச் செய்யும் நன்மையாகும், சிறியதைக் கொண்டும் இது நிறைவேறும்; எதையும் பெறாதவர் சந்திப்பதன் மூலமோ நல்ல வார்த்தையின் மூலமோ செய்யலாம்.",
+    "அல்லாஹ் -அஸ்ஸ வஜல்ல- வின் கருணையின் விசாலம்; ஏனெனில் நன்மையின் வாசல் விசாலமானது, அது தந்தைக்கும் தாய்க்கும் மட்டும் உரியதல்ல;",
+    "மாறாகத் தந்தையின் நண்பர்களுக்கும் தாயின் தோழிகளுக்கும் கூட; அவர்களுக்கு நீர் நன்மை செய்தால் உம் பெற்றோருக்கு நன்மை செய்தவராவீர், எனவே தம் பெற்றோருக்கு நன்மை செய்பவரின் கூலி உமக்கு வழங்கப்படும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": [
+    "ஒருவர் தம் தந்தைக்குச் செய்யும் நன்மைகளில் ஒன்று, தந்தையின் மரணத்திற்குப் பின் அவரது தோழர்களை நேசித்து அவர்களுக்கு நன்மை செய்வதாகும்.",
+    "கண்டிப்பதில் மென்மையை உள்ளடக்கிய துஆவின் ஒழுக்கத்தைக் கற்பித்தல், அவர்களின் இந்தக் கூற்றில்: «غفر الله لك، وأصلحك الله»; இது உயர்ந்தவனான அல்லாஹ்வின் இந்த வசனத்திலிருந்து பெறப்படும், குர்ஆன் கற்றுத்தரும் ஒழுக்கமாகும்: \"அல்லாஹ் உம்மை மன்னிப்பான்! (அவர்களில்) உண்மை உரைத்தவர்கள் (எவர்கள் என்று) உமக்குத் தெளிவாகின்ற வரை; இன்னும், பொய்யர்களை(யும் அவர்கள் யாரென்று) நீர் அறிகின்ற வரை ஏன் அவர்களுக்கு அனுமதியளித்தீர்?\" [9:43].",
+    "இப்னு உமரின் தோழர்கள் கிராமவாசிகளைக் குறைவானதைக் கொண்டு திருப்தியடைபவர்கள் என்று வர்ணித்ததில்; மனிதன் தன் சூழலால் பாதிக்கப்படுகிறான் என்பதற்கு ஆதாரம் உள்ளது; கிராமவாசிகள் அடிப்படைத் தேவை மட்டும் உள்ளவர்கள், எனவே அவர்கள் குறைவானதைக் கொண்டு திருப்தியடைகின்றனர்.",
+    "அப்துல்லாஹ் இப்னு உமர் அவர்களின் சிறப்புகள் அதிகம்; அவற்றில்: தம் தந்தை மீதான அவர்களின் கடுமையான விசுவாசமும் அன்பும், தந்தையின் மரணத்திற்குப் பின் அவர் நேசித்தவர்களுடன் உறவைப் பேணுதலும், அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் சுன்னாவுக்குப் பதிலளித்தலும், தமது சிறந்த செல்வத்திலிருந்து செலவு செய்தலும், பிறரைத் தம்மை விட முன்னுரிமைப்படுத்துதலும்.",
+    "நபித்தோழர்கள் -ரழியல்லாஹு அன்ஹும்- கட்டுப்பட்டு நடந்ததும், நன்மையின் மீதான அவர்களின் விருப்பமும் அதை நோக்கி அவர்கள் விரைந்ததும்.",
+    "பெற்றோரின் மரணத்திற்குப் பின் அவர்களின் நண்பர்களுடன் உறவைப் பேணுவது பெற்றோருக்குச் செய்யும் நன்மையின் பூரணத்துவத்தில் உள்ளதாகும்; அதன் வடிவம்: உம் தந்தைக்கோ தாய்க்கோ அன்புத் தொடர்பு இருந்த ஒருவர் இருந்தால் அவரைக் கண்ணியப்படுத்துவீராக, அவ்வாறே உம் தாயின் தோழிகளான பெண்கள் இருந்தால்; அந்தப் பெண்களைக் கண்ணியப்படுத்துவீராக, உம் தந்தையின் நண்பர்களான ஆண்கள் இருந்தால்; அந்த ஆண்களைக் கண்ணியப்படுத்துவீராக, ஏனெனில் இது அவர்களுக்குச் செய்யும் நன்மையாகும், சிறியதைக் கொண்டும் இது நிறைவேறும்; எதையும் பெறாதவர் சந்திப்பதன் மூலமோ நல்ல வார்த்தையின் மூலமோ செய்யலாம்.",
+    "அல்லாஹ் -அஸ்ஸ வஜல்ல- வின் கருணையின் விசாலம்; ஏனெனில் நன்மையின் வாசல் விசாலமானது, அது தந்தைக்கும் தாய்க்கும் மட்டும் உரியதல்ல; மாறாகத் தந்தையின் நண்பர்களுக்கும் தாயின் தோழிகளுக்கும் கூட; அவர்களுக்கு நீர் நன்மை செய்தால் உம் பெற்றோருக்கு நன்மை செய்தவராவீர், எனவே தம் பெற்றோருக்கு நன்மை செய்பவரின் கூலி உமக்கு வழங்கப்படும்."
+   ],
+   "backSentences": [
+    "Of a man's dutifulness to his father is that he loves his companions after his death and does good to them.",
+    "Teaching the manners of supplication that contain gentleness in reproach, in their saying: «غفر الله لك، وأصلحك الله»; and this is the manners of the Quran taken from the saying of Allah the Exalted: \"Allah has pardoned you; why did you give them leave until it became clear to you who were truthful and you knew the liars?\" [9:43].",
+    "In the description by Ibn Umar's companions of the Bedouins as content with little;",
+    "is an indication that a person is affected by his environment;",
+    "for the Bedouins are people of bare sufficiency, so they are content with little.",
+    "The many merits of Abdullah ibn Umar, among them his great loyalty and love for his father, his keeping ties with those his father loved after his death, his response to the Sunnah of the Messenger of Allah, peace and blessings of Allah be upon him, his spending from the best of his wealth, and his preferring others over himself.",
+    "The Companions' obedience, may Allah be pleased with them, and their desire for good and hastening to it.",
+    "Of the completeness of dutifulness to parents is keeping ties with their friends after their death; and its form: if your father or mother had someone with whom there was affection, honour him; likewise if there are women who were friends of your mother;",
+    "honour these women; and if there are men who were friends of your father;",
+    "honour these men, for this is part of dutifulness to them, and it is achieved with little; whoever finds nothing, then by a visit or a good word.",
+    "The vastness of the mercy of Allah, Mighty and Majestic, in that the door of dutifulness is wide and not limited to the father and the mother only;",
+    "but even the father's friends and the mother's friends: if you do good to them, you have been dutiful to your parents, and you are rewarded with the reward of one dutiful to his parents."
+   ],
+   "backTranslation": "Of a man's dutifulness to his father is that he loves his companions after his death and does good to them. Teaching the manners of supplication that contain gentleness in reproach, in their saying: «غفر الله لك، وأصلحك الله»; and this is the manners of the Quran taken from the saying of Allah the Exalted: \"Allah has pardoned you; why did you give them leave until it became clear to you who were truthful and you knew the liars?\" [9:43]. In the description by Ibn Umar's companions of the Bedouins as content with little; is an indication that a person is affected by his environment; for the Bedouins are people of bare sufficiency, so they are content with little. The many merits of Abdullah ibn Umar, among them his great loyalty and love for his father, his keeping ties with those his father loved after his death, his response to the Sunnah of the Messenger of Allah, peace and blessings of Allah be upon him, his spending from the best of his wealth, and his preferring others over himself. The Companions' obedience, may Allah be pleased with them, and their desire for good and hastening to it. Of the completeness of dutifulness to parents is keeping ties with their friends after their death; and its form: if your father or mother had someone with whom there was affection, honour him; likewise if there are women who were friends of your mother; honour these women; and if there are men who were friends of your father; honour these men, for this is part of dutifulness to them, and it is achieved with little; whoever finds nothing, then by a visit or a good word. The vastness of the mercy of Allah, Mighty and Majestic, in that the door of dutifulness is wide and not limited to the father and the mother only; but even the father's friends and the mother's friends: if you do good to them, you have been dutiful to your parents, and you are rewarded with the reward of one dutiful to his parents.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.dua",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "غفر الله لك، وأصلحك الله"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "عَفَا اللَّهُ عَنْكَ لِمَ أَذِنْتَ لَهُمْ حَتَّى يَتَبَيَّنَ لَكَ الَّذِينَ صَدَقُوا وَتَعْلَمَ الْكَاذِبِينَ",
+     "sura": 9,
+     "aya": 43,
+     "whole": true,
+     "sourceKey": "tamil_omar",
+     "text": "அல்லாஹ் உம்மை மன்னிப்பான்! (அவர்களில்) உண்மை உரைத்தவர்கள் (எவர்கள் என்று) உமக்குத் தெளிவாகின்ற வரை; இன்னும், பொய்யர்களை(யும் அவர்கள் யாரென்று) நீர் அறிகின்ற வரை ஏன் அவர்களுக்கு அனுமதியளித்தீர்?"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "غفر الله لك، وأصلحك الله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.tawbah": "«التوبة» here is the name of the surah (al-Tawbah, 9), given by its reference [9:43], not repentance"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
