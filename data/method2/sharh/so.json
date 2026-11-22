@@ -13125,6 +13125,296 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3535:sharh",
+   "hadith": "3535",
+   "field": "sharh",
+   "ar": "يحذر النبي صلى الله عليه وسلم من التهاون بأمر الوضوء والتقصير فيه، ويحث على الاعتناء بإتمامه، ولما كان مؤخر القدم -غالبًا- لا يصل إليه ماء الوضوء، فيكون الخلل في الطهارة والصلاة منه، أخبر أن العذاب منصب عليه وعلى صاحبه المتهاون في طهارته الشرعية.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3535",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu ka digayaa ka dayacidda arrinta waysada iyo ku gaabinteeda, wuxuuna ku boorrinayaa daryeelidda dhammaystirkeeda; maadaama gadaasha cagta inta badan aanay gaarin biyaha waysadu, oo cilladda daahirnimada iyo salaaddu ay ka timaaddo, wuxuu sheegay in cadaabku ku dhacayo iyada iyo qofka leh ee dayaca daahirnimadiisa sharciga ah."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu ka digayaa ka dayacidda arrinta waysada iyo ku gaabinteeda, wuxuuna ku boorrinayaa daryeelidda dhammaystirkeeda; maadaama gadaasha cagta inta badan aanay gaarin biyaha waysadu, oo cilladda daahirnimada iyo salaaddu ay ka timaaddo, wuxuu sheegay in cadaabku ku dhacayo iyada iyo qofka leh ee dayaca daahirnimadiisa sharciga ah.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, warns against neglecting the matter of ablution and falling short in it, and urges care in completing it; and since the back of the foot is often not reached by the water of ablution, so that the defect in purification and prayer comes from it, he told that the punishment falls on it and on its owner who neglects his lawful purification."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, warns against neglecting the matter of ablution and falling short in it, and urges care in completing it; and since the back of the foot is often not reached by the water of ablution, so that the defect in purification and prayer comes from it, he told that the punishment falls on it and on its owner who neglects his lawful purification.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3535:benefits",
+   "hadith": "3535",
+   "field": "benefits",
+   "ar": [
+    "الواجب في الرجلين الغسل في الوضوء، وهو ما تضافرت عليه الأدلة الصحيحة، وإجماع الأمة، خلافا لشذوذ الشيعة الذين خالفوا به الأحاديث الثابتة والإجماع والقياس المستقيم.",
+    "وجوب الاعتناء بأعضاء الوضوء، وعدم الإخلال بشيء منها، وقد نص الحديث على القدمين وبقية الأعضاء مقيسة عليهما، مع وجود نصوص لها.",
+    "الوعيد الشديد للمخل بوضوئه.",
+    "وجوب استيعاب أعضاء الوضوء بالتطهير.",
+    "التقصير في شيء من أعضاء الطهارة يعتبر كبيرة من كبائر الذنوب.",
+    "وجوب غسل الرجلين إذا كانتا مكشوفتين.",
+    "إثبات الجزاء على الأعمال، وأن الجزاء من جنس العمل.",
+    "العقب محل للتطهير في الوضوء، فيبطل قول من يكتفي بغسل بعض القدم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3535",
+   "sentences": [
+    "Waxa waajibka ku ah lugaha waysada waa dhaqid, taas oo ay ku heshiiyeen caddaymaha saxda ah iyo ijmaaca ummadda, si ka duwan leexashada Shiicada oo ku diiday xadiisyada sugan, ijmaaca iyo qiyaaska toosan.",
+    "Waajibnimada daryeelidda xubnaha waysada iyo inaan midkood la dayicin; xadiisku wuxuu xusay labada cagood, xubnaha kalena iyaga ayaa lagu qiyaasaa, iyadoo ay jiraan nusuus iyaga u gaar ah.",
+    "Hanjabaadda daran ee qofka dayaca waysadiisa.",
+    "Waajibnimada in xubnaha waysada si buuxda loo daahiriyo.",
+    "Ku gaabinta xubin ka mid ah xubnaha daahirnimada waxaa loo tiriyaa dembi weyn oo ka mid ah dembiyada waaweyn.",
+    "Waajibnimada dhaqidda labada lugood marka ay qaawan yihiin.",
+    "Caddaynta abaalmarinta camalada, iyo in abaalmarintu tahay nooca camalka.",
+    "Cidhibtu waa meel la daahiriyo waysada, sidaas darteed waa baadil qawlka qofkii ku qanca dhaqidda qayb ka mid ah cagta."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Waxa waajibka ku ah lugaha waysada waa dhaqid, taas oo ay ku heshiiyeen caddaymaha saxda ah iyo ijmaaca ummadda, si ka duwan leexashada Shiicada oo ku diiday xadiisyada sugan, ijmaaca iyo qiyaaska toosan.",
+    "Waajibnimada daryeelidda xubnaha waysada iyo inaan midkood la dayicin; xadiisku wuxuu xusay labada cagood, xubnaha kalena iyaga ayaa lagu qiyaasaa, iyadoo ay jiraan nusuus iyaga u gaar ah.",
+    "Hanjabaadda daran ee qofka dayaca waysadiisa.",
+    "Waajibnimada in xubnaha waysada si buuxda loo daahiriyo.",
+    "Ku gaabinta xubin ka mid ah xubnaha daahirnimada waxaa loo tiriyaa dembi weyn oo ka mid ah dembiyada waaweyn.",
+    "Waajibnimada dhaqidda labada lugood marka ay qaawan yihiin.",
+    "Caddaynta abaalmarinta camalada, iyo in abaalmarintu tahay nooca camalka.",
+    "Cidhibtu waa meel la daahiriyo waysada, sidaas darteed waa baadil qawlka qofkii ku qanca dhaqidda qayb ka mid ah cagta."
+   ],
+   "backSentences": [
+    "What is obligatory for the feet in ablution is washing, which is what the sound proofs and the consensus of the ummah agree on, contrary to the deviation of the Shia, who thereby opposed the established hadiths, the consensus and sound analogy.",
+    "The obligation of taking care of the limbs of ablution and not neglecting any of them; the hadith states the feet, and the rest of the limbs are measured on them, alongside the texts there are for them.",
+    "The severe threat for one who neglects his ablution.",
+    "The obligation of covering the limbs of ablution fully with purification.",
+    "Falling short in any of the limbs of purification is counted a major sin among the major sins.",
+    "The obligation of washing the feet when they are uncovered.",
+    "Affirming recompense for deeds, and that the recompense is of the kind of the deed.",
+    "The heel is a place to be purified in ablution, so the view of one who is content with washing part of the foot is void."
+   ],
+   "backTranslation": "What is obligatory for the feet in ablution is washing, which is what the sound proofs and the consensus of the ummah agree on, contrary to the deviation of the Shia, who thereby opposed the established hadiths, the consensus and sound analogy. The obligation of taking care of the limbs of ablution and not neglecting any of them; the hadith states the feet, and the rest of the limbs are measured on them, alongside the texts there are for them. The severe threat for one who neglects his ablution. The obligation of covering the limbs of ablution fully with purification. Falling short in any of the limbs of purification is counted a major sin among the major sins. The obligation of washing the feet when they are uncovered. Affirming recompense for deeds, and that the recompense is of the kind of the deed. The heel is a place to be purified in ablution, so the view of one who is content with washing part of the foot is void.",
+   "glossaryTerms": [
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3546:sharh",
+   "hadith": "3546",
+   "field": "sharh",
+   "ar": "أَخْبَرَ النبيُّ صلى الله عليه وسلم أنَّ الله تعالى يقول في الحديث القدسي: \n\nكل عمل ابن آدم يُضاعَف الحسنةُ بعشرِ أمثالها إلى سبعمائة ضعف، إلا الصيام؛ فإنه لي حيث لا يقع فيه الرياء، وأنا أجزي به فأَنْفَرِد بِعلِم مِقدار ثوابه وتضعيف حسناته. \n\nثم قال: (والصيام جُنّة) ووقاية وسِتْر وحِصْن حَصِيْن مِن النار؛ لأنه إمساك عن الشهوات والوقوع بالآثام، والنارُ مَحْفُوفة بالشهوات. \n\n(فإذا كان يوم صوم أحدكم فلا يرفث) بالجماع ومُقَدِّماته، ولا بالكلام الفاحش مطلقًا. \n\n(ولا يَصخب) بالخِصَام والصِّياح. \n\n(فإنْ سابّه أحد أو قاتله) في رمضان فليقل: إني امرؤٌ صائم؛ لعله يكف عنه، فإنْ أصرَّ إلا المقاتلة حقيقة دَفَعَهُ بالأخفِّ فالأخف كالصَّائل. \n\nثم حَلَف صلى الله عليه وسلم وأقسم بالذي نفسه بيده أنَّ تَغَيُّرَ رائحةِ فمِ الصائم بسبب الصيام أطيبُ عند الله يوم القيامة من ريح المِسْك عندكم، وأكثر ثوابًا من المسك المندوب إليه في الجُمَع ومجالس الذكر. \n\nوللصائم فرحتان يفرحهما: إذا أفطر فَرِح بفطره بزوال جوعه وعطشه حيث أُبِيْحَ له الفطر، وفَرِحَ بتمام صومه وخاتمة عبادته، وتخفيف من ربه، ومعونة على مستقبل صومه. \n\n(وإذا لقي ربه فرح بصومه) بجزائه وثوابه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3546",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in Ilaahay ee sarreeya uu ku leeyahay xadiiska qudsiga:",
+    "«كل عمل ابن آدم» waa la laablaabaa, wanaagga waxaa loo dhigaa toban jeer ilaa toddoba boqol oo laab, «إلا الصيام»;",
+    "«فإنه لي» maadaama aanu riyo galin, «وأنا أجزي به», anigaa keligay og cabbirka abaalkiisa iyo laablaabidda wanaaggiisa.",
+    "Kaddib wuxuu yiri: «والصيام جُنّة», ilaalin, astur iyo qalcad adag oo naarta laga galo;",
+    "maxaa yeelay waa iska celin rabitaannada iyo ku dhaca dembiyada, naartuna waxaa lagu wareejiyey rabitaannada.",
+    "«فإذا كان يوم صوم أحدكم فلا يرفث» galmo iyo waxa u horseeda, iyo hadal fool xun guud ahaan.",
+    "«ولا يَصخب» dood iyo qaylo.",
+    "«فإنْ سابّه أحد أو قاتله» Ramadaan, «فليقل: إني امرؤٌ صائم»;",
+    "laga yaabee inuu iska daayo; haddii uu ku adkaysto wax aan ahayn dagaal dhab ah, wuxuu ku celiyaa wax ugu fudud kaddibna wax ugu fudud, sida qofka soo weeraray.",
+    "Kaddib wuu dhaartay, nabadgelyo iyo naxariis Allaha siiyee, wuxuuna ku dhaartay Kan naftiisu gacantiisa ku jirto in isbeddelka urta afka qofka soomanaya ee soonka dartiis uu «أطيبُ عند الله» Maalinta Qiyaamaha «من ريح المِسْك» idinka agtiinna, ajarkiisuna ka badan yahay kan miskiga lagu boorriyey maalmaha Jimcaha iyo golaha dikriga.",
+    "«وللصائم فرحتان يفرحهما: إذا أفطر فَرِح» furashadiisa maxaa yeelay gaajadii iyo harraadkii ayaa ka tagay, maadaama afurka loo banneeyey, wuxuuna ku farxaa dhammaystirka soonkiisa iyo dhammaadka cibaadadiisa, iyo fududayn xagga Rabbigiis ah, iyo kaalmo soonkiisa soo socda.",
+    "«وإذا لقي ربه فرح بصومه» abaalkiisa iyo ajarkiisa."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in Ilaahay ee sarreeya uu ku leeyahay xadiiska qudsiga:\n\n«كل عمل ابن آدم» waa la laablaabaa, wanaagga waxaa loo dhigaa toban jeer ilaa toddoba boqol oo laab, «إلا الصيام»; «فإنه لي» maadaama aanu riyo galin, «وأنا أجزي به», anigaa keligay og cabbirka abaalkiisa iyo laablaabidda wanaaggiisa.\n\nKaddib wuxuu yiri: «والصيام جُنّة», ilaalin, astur iyo qalcad adag oo naarta laga galo; maxaa yeelay waa iska celin rabitaannada iyo ku dhaca dembiyada, naartuna waxaa lagu wareejiyey rabitaannada.\n\n«فإذا كان يوم صوم أحدكم فلا يرفث» galmo iyo waxa u horseeda, iyo hadal fool xun guud ahaan.\n\n«ولا يَصخب» dood iyo qaylo.\n\n«فإنْ سابّه أحد أو قاتله» Ramadaan, «فليقل: إني امرؤٌ صائم»; laga yaabee inuu iska daayo; haddii uu ku adkaysto wax aan ahayn dagaal dhab ah, wuxuu ku celiyaa wax ugu fudud kaddibna wax ugu fudud, sida qofka soo weeraray.\n\nKaddib wuu dhaartay, nabadgelyo iyo naxariis Allaha siiyee, wuxuuna ku dhaartay Kan naftiisu gacantiisa ku jirto in isbeddelka urta afka qofka soomanaya ee soonka dartiis uu «أطيبُ عند الله» Maalinta Qiyaamaha «من ريح المِسْك» idinka agtiinna, ajarkiisuna ka badan yahay kan miskiga lagu boorriyey maalmaha Jimcaha iyo golaha dikriga.\n\n«وللصائم فرحتان يفرحهما: إذا أفطر فَرِح» furashadiisa maxaa yeelay gaajadii iyo harraadkii ayaa ka tagay, maadaama afurka loo banneeyey, wuxuuna ku farxaa dhammaystirka soonkiisa iyo dhammaadka cibaadadiisa, iyo fududayn xagga Rabbigiis ah, iyo kaalmo soonkiisa soo socda.\n\n«وإذا لقي ربه فرح بصومه» abaalkiisa iyo ajarkiisa.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that Allah the Exalted says in the hadith qudsi:",
+    "«كل عمل ابن آدم» is multiplied, a good deed tenfold up to seven hundred times, «إلا الصيام»;",
+    "«فإنه لي» since showing off does not enter it, «وأنا أجزي به», so I alone know the measure of its reward and the multiplying of its good deeds.",
+    "Then he said: «والصيام جُنّة», a protection, a cover and a strong fortress from the Fire;",
+    "because it is restraint from desires and from falling into sins, and the Fire is surrounded by desires.",
+    "«فإذا كان يوم صوم أحدكم فلا يرفث» by intercourse and what leads to it, nor by obscene speech at all.",
+    "«ولا يَصخب» by quarrelling and shouting.",
+    "«فإنْ سابّه أحد أو قاتله» in Ramadan, «فليقل: إني امرؤٌ صائم»;",
+    "perhaps he will leave him; and if he insists on nothing but real fighting, he repels him with the lightest and then the lightest means, like an attacker.",
+    "Then he swore, peace and blessings of Allah be upon him, by the One in whose hand his soul is, that the change in the smell of the fasting person's mouth because of fasting is «أطيبُ عند الله» on the Day of Resurrection «من ريح المِسْك» among you, and of more reward than the musk recommended on Fridays and in gatherings of remembrance.",
+    "«وللصائم فرحتان يفرحهما: إذا أفطر فَرِح» at his breaking the fast, because his hunger and thirst have gone, since breaking the fast is permitted to him, and he rejoices at the completion of his fast and the close of his worship, a lightening from his Lord, and a help for his fasting to come.",
+    "«وإذا لقي ربه فرح بصومه» with its recompense and reward."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that Allah the Exalted says in the hadith qudsi: «كل عمل ابن آدم» is multiplied, a good deed tenfold up to seven hundred times, «إلا الصيام»; «فإنه لي» since showing off does not enter it, «وأنا أجزي به», so I alone know the measure of its reward and the multiplying of its good deeds. Then he said: «والصيام جُنّة», a protection, a cover and a strong fortress from the Fire; because it is restraint from desires and from falling into sins, and the Fire is surrounded by desires. «فإذا كان يوم صوم أحدكم فلا يرفث» by intercourse and what leads to it, nor by obscene speech at all. «ولا يَصخب» by quarrelling and shouting. «فإنْ سابّه أحد أو قاتله» in Ramadan, «فليقل: إني امرؤٌ صائم»; perhaps he will leave him; and if he insists on nothing but real fighting, he repels him with the lightest and then the lightest means, like an attacker. Then he swore, peace and blessings of Allah be upon him, by the One in whose hand his soul is, that the change in the smell of the fasting person's mouth because of fasting is «أطيبُ عند الله» on the Day of Resurrection «من ريح المِسْك» among you, and of more reward than the musk recommended on Fridays and in gatherings of remembrance. «وللصائم فرحتان يفرحهما: إذا أفطر فَرِح» at his breaking the fast, because his hunger and thirst have gone, since breaking the fast is permitted to him, and he rejoices at the completion of his fast and the close of his worship, a lightening from his Lord, and a help for his fasting to come. «وإذا لقي ربه فرح بصومه» with its recompense and reward.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.nabi",
+    "s.nar",
+    "s.qiyamah",
+    "s.saw",
+    "s.siyam",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "كل عمل ابن آدم",
+    "إلا الصيام",
+    "فإنه لي",
+    "وأنا أجزي به",
+    "والصيام جُنّة",
+    "فإذا كان يوم صوم أحدكم فلا يرفث",
+    "ولا يَصخب",
+    "فإنْ سابّه أحد أو قاتله",
+    "فليقل: إني امرؤٌ صائم",
+    "أطيبُ عند الله",
+    "من ريح المِسْك",
+    "وللصائم فرحتان يفرحهما: إذا أفطر فَرِح",
+    "وإذا لقي ربه فرح بصومه"
+   ],
+   "keptMore": [
+    {
+     "ar": "كل عمل ابن آدم",
+     "why": "sentence"
+    },
+    {
+     "ar": "إلا الصيام",
+     "why": "sentence"
+    },
+    {
+     "ar": "فإنه لي",
+     "why": "sentence"
+    },
+    {
+     "ar": "وأنا أجزي به",
+     "why": "sentence"
+    },
+    {
+     "ar": "فليقل: إني امرؤٌ صائم",
+     "why": "sentence"
+    },
+    {
+     "ar": "أطيبُ عند الله",
+     "why": "sentence"
+    },
+    {
+     "ar": "من ريح المِسْك",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3546:benefits",
+   "hadith": "3546",
+   "field": "benefits",
+   "ar": [
+    "فضل الصيام وأنه يحفظ صاحبَه في الدنيا من الشهوات، وفي الآخرة من عذاب النار.",
+    "من آداب الصوم ترك الكلام الفاحش واللَّغَط، والصبر على أذَى الناس ومقابلة إساءتهم بالصبر والإحسان.",
+    "الصائم أو العابد إذا فَرِح بسبب إكمال عبادته والانتهاء منها لم ينقص ذلك من أجره في الآخرة.",
+    "الفرحة الكاملة هي بلقاء الله تعالى، عندما يُوَفَّى الصابرون والصائمون أجرهم بغير حساب.",
+    "إعلام الناس بالطاعة عند الحاجة والمصلحة ليس من الرياء لقوله: (إني صائم).",
+    "الصائم الكامل صومه هو الذي صامت جوارحه عن الآثام، ولسانه عن الكذب والفحش، وقول الزور، وبطنه عن الطعام والشراب.",
+    "تأكيد النهي عن الصَّخَب والخِصام والصِّياح حالَ الصوم، وإلا فَغَيْرُ الصائم مَنهيٌّ عن ذلك أيضًا.",
+    "هذا الحديث مما يرويه النبي صلى الله عليه وسلم عن ربه، ويسمى بالحديث القدسي أو الإلهي، وهو الذي لفظه ومعناه من الله، غير أنه ليست فيه خصائص القرآن التي امتاز بها عما سواه، مِن التَّعَبُّد بتلاوته والطهارة له والتَّحَدِّي والإعجاز وغير ذلك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3546",
+   "sentences": [
+    "Fadliga soonka iyo inuu qofka leh ka ilaaliyo rabitaannada aduunka, cadaabka naartana aakhiro.",
+    "Waxaa ka mid ah edebta soonka ka tegidda hadalka fool xun iyo buuqa, iyo ku samirka dhibka dadka iyo ka jawaabidda xumaantooda samir iyo wanaag.",
+    "Qofka soomanaya ama caabidka, haddii uu ku farxo dhammaystirka cibaadadiisa iyo ka dhammaadkeeda, taasi kama dhimayso ajarkiisa aakhiro.",
+    "Farxadda dhammaystiran waa la kulanka Ilaahay ee sarreeya, marka samirayaasha iyo soomayaasha si buuxda loo siiyo ajarkooda xisaab la'aan.",
+    "U sheegidda dadka adeecadda marka loo baahdo oo maslaxo jirto ma aha riyo, hadalkiisa dartiis: «إني صائم».",
+    "Qofka soonkiisu dhammaystiran yahay waa kan xubnihiisu ka soomeen dembiyada, carrabkiisuna beenta, hadalka fool xun iyo marag beenaadka, calooshiisuna cuntada iyo cabbitaanka.",
+    "Xoojinta reebitaanka buuqa, doodda iyo qaylada xilliga soonka; haddii kale qofka aan soomanayn isna waa laga reebay taas.",
+    "Xadiiskan wuxuu ka mid yahay waxa Nabigu nabadgelyo iyo naxariis Allaha siiyee ka weriyo Rabbigiis, waxaana loo yaqaan xadiiska qudsiga ah ama ilaahiga ah, waana kan erayadiisa iyo macnihiisaba ay Ilaahay ka yimaadeen, balse aanu lahayn astaamaha Qur'aanka ee uu kaga duwan yahay wax kasta oo kale, sida cibaado ahaanshaha akhriskiisa, daahirnimada loo yeesho, loolanka iyo mucjisada iyo wax kale."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Fadliga soonka iyo inuu qofka leh ka ilaaliyo rabitaannada aduunka, cadaabka naartana aakhiro.",
+    "Waxaa ka mid ah edebta soonka ka tegidda hadalka fool xun iyo buuqa, iyo ku samirka dhibka dadka iyo ka jawaabidda xumaantooda samir iyo wanaag.",
+    "Qofka soomanaya ama caabidka, haddii uu ku farxo dhammaystirka cibaadadiisa iyo ka dhammaadkeeda, taasi kama dhimayso ajarkiisa aakhiro.",
+    "Farxadda dhammaystiran waa la kulanka Ilaahay ee sarreeya, marka samirayaasha iyo soomayaasha si buuxda loo siiyo ajarkooda xisaab la'aan.",
+    "U sheegidda dadka adeecadda marka loo baahdo oo maslaxo jirto ma aha riyo, hadalkiisa dartiis: «إني صائم».",
+    "Qofka soonkiisu dhammaystiran yahay waa kan xubnihiisu ka soomeen dembiyada, carrabkiisuna beenta, hadalka fool xun iyo marag beenaadka, calooshiisuna cuntada iyo cabbitaanka.",
+    "Xoojinta reebitaanka buuqa, doodda iyo qaylada xilliga soonka; haddii kale qofka aan soomanayn isna waa laga reebay taas.",
+    "Xadiiskan wuxuu ka mid yahay waxa Nabigu nabadgelyo iyo naxariis Allaha siiyee ka weriyo Rabbigiis, waxaana loo yaqaan xadiiska qudsiga ah ama ilaahiga ah, waana kan erayadiisa iyo macnihiisaba ay Ilaahay ka yimaadeen, balse aanu lahayn astaamaha Qur'aanka ee uu kaga duwan yahay wax kasta oo kale, sida cibaado ahaanshaha akhriskiisa, daahirnimada loo yeesho, loolanka iyo mucjisada iyo wax kale."
+   ],
+   "backSentences": [
+    "The merit of fasting, and that it guards its doer in this world from desires and in the Hereafter from the punishment of the Fire.",
+    "Among the manners of fasting are leaving obscene speech and clamour, patience with people's harm and meeting their wrong with patience and kindness.",
+    "The fasting person or the worshipper, if he rejoices because of completing his worship and finishing it, that does not decrease his reward in the Hereafter.",
+    "The complete joy is in meeting Allah the Exalted, when the patient and the fasting are given their reward in full without reckoning.",
+    "Informing people of an act of obedience when there is need and benefit is not showing off, because of his saying: «إني صائم».",
+    "The one whose fast is complete is he whose limbs fast from sins, his tongue from lying, obscenity and false speech, and his stomach from food and drink.",
+    "Emphasising the prohibition of clamour, quarrelling and shouting while fasting; otherwise the one not fasting is also forbidden that.",
+    "This hadith is among what the Prophet, peace and blessings of Allah be upon him, narrates from his Lord, and it is called the hadith qudsi or divine hadith, which is that whose wording and meaning are from Allah, except that it does not have the qualities of the Quran by which it is distinguished from everything else, such as worship by reciting it, purification for it, the challenge, the inimitability and so on."
+   ],
+   "backTranslation": "The merit of fasting, and that it guards its doer in this world from desires and in the Hereafter from the punishment of the Fire. Among the manners of fasting are leaving obscene speech and clamour, patience with people's harm and meeting their wrong with patience and kindness. The fasting person or the worshipper, if he rejoices because of completing his worship and finishing it, that does not decrease his reward in the Hereafter. The complete joy is in meeting Allah the Exalted, when the patient and the fasting are given their reward in full without reckoning. Informing people of an act of obedience when there is need and benefit is not showing off, because of his saying: «إني صائم». The one whose fast is complete is he whose limbs fast from sins, his tongue from lying, obscenity and false speech, and his stomach from food and drink. Emphasising the prohibition of clamour, quarrelling and shouting while fasting; otherwise the one not fasting is also forbidden that. This hadith is among what the Prophet, peace and blessings of Allah be upon him, narrates from his Lord, and it is called the hadith qudsi or divine hadith, which is that whose wording and meaning are from Allah, except that it does not have the qualities of the Quran by which it is distinguished from everything else, such as worship by reciting it, purification for it, the challenge, the inimitability and so on.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.nar",
+    "s.quran",
+    "s.saw",
+    "s.siyam",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "إني صائم"
+   ],
+   "keptMore": [
+    {
+     "ar": "إني صائم",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
