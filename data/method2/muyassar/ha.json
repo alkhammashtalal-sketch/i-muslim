@@ -2115,6 +2115,444 @@
    "reviewer": null
   },
   {
+   "id": "quran:10:74",
+   "ar": "ثم بعثنا من بعد نوح رسلا إلى أقوامهم (هودًا وصالحًا وإبراهيم ولوطًا وشعيبًا وغيرَهم) فجاء كل رسول قومه بالمعجزات الدالة على رسالته، وعلى صحة ما دعاهم إليه، فما كانوا ليصدِّقوا ويعملوا بما كذَّب به قوم نوح ومَن سبقهم من الأمم الخالية. وكما ختم الله على قلوب هؤلاء الأقوام فلم يؤمنوا، كذلك يختم على قلوب مَن شابههم ممن بعدهم من الذين تجاوزوا حدود الله، وخالفوا ما دعاهم إليه رسلهم من طاعته عقوبة لهم على معاصيهم.",
+   "sentences": [
+    "“Sa'an nan kuma Muka aika waɗansu Manzanni daga bãyansa zuwa ga mutãnensu” [Sũrar Yũnus 10:74, ma'anar Alƙur'ãni ta Gummi] – bayan Nũhu – (Hũdu da Sãlihu da Ibrãhĩm da Lũɗu da Shu'aibu da waɗansunsu), sai kowane Manzo ya zo wa mutanensa da mu'ujizõji masu nuna manzancinsa da ingancin abin da ya kira su zuwa gare shi; to, ba su kasance za su gaskata ba, kuma su yi aiki da abin da mutanen Nũhu da waɗanda suka gabace su daga al'ummomin da suka shuɗe suka ƙaryata.",
+    "Kuma kamar yadda Allah ya rufe zukatan waɗannan mutane, ba su yi ĩmãni ba, haka nan Yake rufe zukatan waɗanda suka yi kama da su daga masu zuwa bayansu, waɗanda suka ƙetare iyakokin Allah, suka saɓa wa abin da Manzanninsu suka kira su zuwa gare shi na yi masa biyayya, a matsayin uƙuba gare su a kan saɓonsu."
+   ],
+   "text": "“Sa'an nan kuma Muka aika waɗansu Manzanni daga bãyansa zuwa ga mutãnensu” [Sũrar Yũnus 10:74, ma'anar Alƙur'ãni ta Gummi] – bayan Nũhu – (Hũdu da Sãlihu da Ibrãhĩm da Lũɗu da Shu'aibu da waɗansunsu), sai kowane Manzo ya zo wa mutanensa da mu'ujizõji masu nuna manzancinsa da ingancin abin da ya kira su zuwa gare shi; to, ba su kasance za su gaskata ba, kuma su yi aiki da abin da mutanen Nũhu da waɗanda suka gabace su daga al'ummomin da suka shuɗe suka ƙaryata. Kuma kamar yadda Allah ya rufe zukatan waɗannan mutane, ba su yi ĩmãni ba, haka nan Yake rufe zukatan waɗanda suka yi kama da su daga masu zuwa bayansu, waɗanda suka ƙetare iyakokin Allah, suka saɓa wa abin da Manzanninsu suka kira su zuwa gare shi na yi masa biyayya, a matsayin uƙuba gare su a kan saɓonsu.",
+   "backSentences": [
+    "\"Then We sent some Messengers from behind him to their people\" [10:74, translation of the meanings by Gummi] – after Nuh – (Hud, Salih, Ibrahim, Lut, Shu'ayb and others), and each Messenger came to his people with miracles that show his messengership and the soundness of what he called them to; but they were not going to believe and act upon what the people of Nuh and those before them of the past nations had denied.",
+    "And just as Allah sealed the hearts of these peoples, so they did not believe, so He seals the hearts of those like them among those who come after them, who overstepped the limits of Allah and went against what their Messengers called them to of obeying Him, as a punishment for them for their sins."
+   ],
+   "backTranslation": "\"Then We sent some Messengers from behind him to their people\" [10:74, translation of the meanings by Gummi] – after Nuh – (Hud, Salih, Ibrahim, Lut, Shu'ayb and others), and each Messenger came to his people with miracles that show his messengership and the soundness of what he called them to; but they were not going to believe and act upon what the people of Nuh and those before them of the past nations had denied. And just as Allah sealed the hearts of these peoples, so they did not believe, so He seals the hearts of those like them among those who come after them, who overstepped the limits of Allah and went against what their Messengers called them to of obeying Him, as a punishment for them for their sins.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:74",
+     "sura": 10,
+     "aya": 74,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sa'an nan kuma Muka aika waɗansu Manzanni daga bãyansa zuwa ga mutãnensu",
+     "ar": "ثُمَّ بَعَثْنَا مِن بَعْدِهِ رُسُلًا إِلَىٰ قَوْمِهِمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:75",
+   "ar": "ثم بعثنا مِن بعد أولئك الرسل موسى وهارون عليهما السلام إلى فرعون وأشراف قومه بالمعجزات الدالة على صدقهما، فاستكبروا عن قَبول الحق، وكانوا قومًا مشركين مجرمين مكذبين.",
+   "sentences": [
+    "“Sa'an nan kuma a bãyansu Muka aika Mũsa da Hãrũna zuwa ga Fir'auna” [Sũrar Yũnus 10:75, ma'anar Alƙur'ãni ta Gummi] – wato bayan waɗancan Manzanni; amincin Allah ya tabbata a gare su, Mũsã da Hãrũna – da manyan mutanen Fir'auna, tare da mu'ujizõji masu nuna gaskiyarsu; “Sai suka kangara kuma sun kasance mutãne mãsu laifi” [Sũrar Yũnus 10:75, ma'anar Alƙur'ãni ta Gummi] – sun kangara daga karɓar gaskiya, kuma sun kasance mushirikai, masu ƙaryatawa –."
+   ],
+   "text": "“Sa'an nan kuma a bãyansu Muka aika Mũsa da Hãrũna zuwa ga Fir'auna” [Sũrar Yũnus 10:75, ma'anar Alƙur'ãni ta Gummi] – wato bayan waɗancan Manzanni; amincin Allah ya tabbata a gare su, Mũsã da Hãrũna – da manyan mutanen Fir'auna, tare da mu'ujizõji masu nuna gaskiyarsu; “Sai suka kangara kuma sun kasance mutãne mãsu laifi” [Sũrar Yũnus 10:75, ma'anar Alƙur'ãni ta Gummi] – sun kangara daga karɓar gaskiya, kuma sun kasance mushirikai, masu ƙaryatawa –.",
+   "backSentences": [
+    "\"And then after them We sent Musa and Harun to Pharaoh\" [10:75, translation of the meanings by Gummi] – that is, after those Messengers; peace be upon them, Musa and Harun – and to the chiefs of the people of Pharaoh, with miracles that show their truthfulness; \"so they were stubborn, and they were people of crime\" [10:75, translation of the meanings by Gummi] – they were too proud to accept the truth, and they were polytheists and deniers –."
+   ],
+   "backTranslation": "\"And then after them We sent Musa and Harun to Pharaoh\" [10:75, translation of the meanings by Gummi] – that is, after those Messengers; peace be upon them, Musa and Harun – and to the chiefs of the people of Pharaoh, with miracles that show their truthfulness; \"so they were stubborn, and they were people of crime\" [10:75, translation of the meanings by Gummi] – they were too proud to accept the truth, and they were polytheists and deniers –.",
+   "glossaryTerms": [
+    "m.as",
+    "m.firawn",
+    "m.musa",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:75",
+     "sura": 10,
+     "aya": 75,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sa'an nan kuma a bãyansu Muka aika Mũsa da Hãrũna zuwa ga Fir'auna",
+     "ar": "ثُمَّ بَعَثْنَا مِن بَعْدِهِم مُّوسَىٰ وَهَارُونَ إِلَىٰ فِرْعَوْنَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:75",
+     "sura": 10,
+     "aya": 75,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai suka kangara kuma sun kasance mutãne mãsu laifi",
+     "ar": "فَاسْتَكْبَرُوا وَكَانُوا قَوْمًا مُّجْرِمِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:76",
+   "ar": "فلما أتى فرعونَ وقومَه الحقُّ الذي جاء به موسى قالوا: إن الذي جاء به موسى من الآيات إنما هو سحر ظاهر.",
+   "sentences": [
+    "To, a lokacin da gaskiyar da Mũsã ya zo da ita ta je wa Fir'auna da mutanensa, suka ce: Lalle abin da Mũsã ya zo da shi na ãyoyi, sihiri ne kawai bayyananne."
+   ],
+   "text": "To, a lokacin da gaskiyar da Mũsã ya zo da ita ta je wa Fir'auna da mutanensa, suka ce: Lalle abin da Mũsã ya zo da shi na ãyoyi, sihiri ne kawai bayyananne.",
+   "backSentences": [
+    "So when the truth that Musa brought came to Pharaoh and his people, they said: Indeed what Musa has brought of signs is only plain magic."
+   ],
+   "backTranslation": "So when the truth that Musa brought came to Pharaoh and his people, they said: Indeed what Musa has brought of signs is only plain magic.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:77",
+   "ar": "قال لهم موسى متعجبًا مِن قولهم: أتقولون للحق لما جاءكم: إنه سحر مبين؟ انظروا وَصْفَ ما جاءكم وما اشتمل عليه تجدوه الحق. ولا يفلح الساحرون، ولا يفوزون في الدنيا ولا في الآخرة.",
+   "sentences": [
+    "Mũsã ya ce musu, yana mamakin maganarsu: “Shin, kunã cẽwa ga gaskiya a lõkacin data zo muku?” [Sũrar Yũnus 10:77, ma'anar Alƙur'ãni ta Gummi] – kuna ce mata: Sihiri ne bayyananne? –",
+    "Ku dubi siffar abin da ya zo muku da abin da ya ƙunsa, za ku same shi gaskiya ne.",
+    "“Lalle masihirci, bã ya cin Nasara” [Sũrar Yũnus 10:77, ma'anar Alƙur'ãni ta Gummi], kuma masihirta ba sa rabauta a dũniya ko a Lãhira."
+   ],
+   "text": "Mũsã ya ce musu, yana mamakin maganarsu: “Shin, kunã cẽwa ga gaskiya a lõkacin data zo muku?” [Sũrar Yũnus 10:77, ma'anar Alƙur'ãni ta Gummi] – kuna ce mata: Sihiri ne bayyananne? – Ku dubi siffar abin da ya zo muku da abin da ya ƙunsa, za ku same shi gaskiya ne. “Lalle masihirci, bã ya cin Nasara” [Sũrar Yũnus 10:77, ma'anar Alƙur'ãni ta Gummi], kuma masihirta ba sa rabauta a dũniya ko a Lãhira.",
+   "backSentences": [
+    "Musa said to them, wondering at their words: \"Are you saying to the truth, at the time it came to you?\" [10:77, translation of the meanings by Gummi] – you say of it: It is plain magic? –",
+    "Look at the description of what has come to you and what it contains, you will find it to be the truth.",
+    "\"Indeed the sorcerer does not gain the victory\" [10:77, translation of the meanings by Gummi], and sorcerers do not win in this world nor in the Hereafter."
+   ],
+   "backTranslation": "Musa said to them, wondering at their words: \"Are you saying to the truth, at the time it came to you?\" [10:77, translation of the meanings by Gummi] – you say of it: It is plain magic? – Look at the description of what has come to you and what it contains, you will find it to be the truth. \"Indeed the sorcerer does not gain the victory\" [10:77, translation of the meanings by Gummi], and sorcerers do not win in this world nor in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:77",
+     "sura": 10,
+     "aya": 77,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Shin, kunã cẽwa ga gaskiya a lõkacin data zo muku?",
+     "ar": "أَتَقُولُونَ لِلْحَقِّ لَمَّا جَاءَكُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:77",
+     "sura": 10,
+     "aya": 77,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle masihirci, bã ya cin Nasara",
+     "ar": "وَلَا يُفْلِحُ السَّاحِرُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:78",
+   "ar": "قال فرعون وملؤه لموسى: أجئتنا لتصرفنا عما وجدنا عليه آباءنا من عبادة غير الله، وتكون لكما أنت وهارون العظمة والسلطان في أرض \"مصر\"؟ وما نحن لكما بمقرِّين بأنكما رسولان أُرسلتما إلينا؛ لنعبد الله وحده لا شريك له.",
+   "sentences": [
+    "Fir'auna da manyan mutanensa suka ce wa Mũsã: “Shin, ka zo mana ne dõmin ka jũyar da mu daga abin da muka iske ubanninmu a kansa” [Sũrar Yũnus 10:78, ma'anar Alƙur'ãni ta Gummi] na bautar wanin Allah, “kuma girma ya kasance gare ku, ku biyu a cikin ƙasa” [Sũrar Yũnus 10:78, ma'anar Alƙur'ãni ta Gummi], wato kai da Hãrũna ku sami girma da mulki a ƙasar Masar?",
+    "“Bã zã mu zama mãsu ĩmãni ba sabõda ku” [Sũrar Yũnus 10:78, ma'anar Alƙur'ãni ta Gummi] – ba mu yarda cewa ku biyu Manzanni ne da aka aiko zuwa gare mu ba –;",
+    "dõmin mu bauta wa Allah Shi kaɗai, ba Shi da abokin tarayya."
+   ],
+   "text": "Fir'auna da manyan mutanensa suka ce wa Mũsã: “Shin, ka zo mana ne dõmin ka jũyar da mu daga abin da muka iske ubanninmu a kansa” [Sũrar Yũnus 10:78, ma'anar Alƙur'ãni ta Gummi] na bautar wanin Allah, “kuma girma ya kasance gare ku, ku biyu a cikin ƙasa” [Sũrar Yũnus 10:78, ma'anar Alƙur'ãni ta Gummi], wato kai da Hãrũna ku sami girma da mulki a ƙasar Masar? “Bã zã mu zama mãsu ĩmãni ba sabõda ku” [Sũrar Yũnus 10:78, ma'anar Alƙur'ãni ta Gummi] – ba mu yarda cewa ku biyu Manzanni ne da aka aiko zuwa gare mu ba –; dõmin mu bauta wa Allah Shi kaɗai, ba Shi da abokin tarayya.",
+   "backSentences": [
+    "Pharaoh and the chiefs of his people said to Musa: \"Is it that you have come to us so that you turn us from what we met our forefathers upon\" [10:78, translation of the meanings by Gummi] of the worship of other than Allah, \"and that greatness be for you, you two, in the land\" [10:78, translation of the meanings by Gummi], that is, that you and Harun have greatness and rule in the land of Egypt?",
+    "\"We shall not become believers because of you\" [10:78, translation of the meanings by Gummi] – we do not accept that you two are Messengers sent to us –;",
+    "so that we worship Allah alone, He has no partner."
+   ],
+   "backTranslation": "Pharaoh and the chiefs of his people said to Musa: \"Is it that you have come to us so that you turn us from what we met our forefathers upon\" [10:78, translation of the meanings by Gummi] of the worship of other than Allah, \"and that greatness be for you, you two, in the land\" [10:78, translation of the meanings by Gummi], that is, that you and Harun have greatness and rule in the land of Egypt? \"We shall not become believers because of you\" [10:78, translation of the meanings by Gummi] – we do not accept that you two are Messengers sent to us –; so that we worship Allah alone, He has no partner.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:78",
+     "sura": 10,
+     "aya": 78,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Shin, ka zo mana ne dõmin ka jũyar da mu daga abin da muka iske ubanninmu a kansa",
+     "ar": "أَجِئْتَنَا لِتَلْفِتَنَا عَمَّا وَجَدْنَا عَلَيْهِ آبَاءَنَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:78",
+     "sura": 10,
+     "aya": 78,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma girma ya kasance gare ku, ku biyu a cikin ƙasa",
+     "ar": "وَتَكُونَ لَكُمَا الْكِبْرِيَاءُ فِي الْأَرْضِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:78",
+     "sura": 10,
+     "aya": 78,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Bã zã mu zama mãsu ĩmãni ba sabõda ku",
+     "ar": "وَمَا نَحْنُ لَكُمَا بِمُؤْمِنِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:79",
+   "ar": "وقال فرعون: جيئوني بكل ساحر متقن للسحر.",
+   "sentences": [
+    "Kuma Fir'auna ya ce: Ku kawo mini kowane masihirci wanda ya ƙware a sihiri."
+   ],
+   "text": "Kuma Fir'auna ya ce: Ku kawo mini kowane masihirci wanda ya ƙware a sihiri.",
+   "backSentences": [
+    "And Pharaoh said: Bring me every sorcerer who is skilled in sorcery."
+   ],
+   "backTranslation": "And Pharaoh said: Bring me every sorcerer who is skilled in sorcery.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:80",
+   "ar": "فلما جاء السحرة فرعون قال لهم موسى: ألقوا على الأرض ما معكم من حبالكم وعصيِّكم.",
+   "sentences": [
+    "“To, a lõkacin da masihirta suka je, Mũsã ya ce musu,\"Ku jẽfa abin da kuke jẽfãwa.\"” [Sũrar Yũnus 10:80, ma'anar Alƙur'ãni ta Gummi] – masihirtan sun zo wa Fir'auna, kuma Mũsã ya ce su jefa a ƙasa abin da ke tare da su na igiyoyinsu da sandunansu –."
+   ],
+   "text": "“To, a lõkacin da masihirta suka je, Mũsã ya ce musu,\"Ku jẽfa abin da kuke jẽfãwa.\"” [Sũrar Yũnus 10:80, ma'anar Alƙur'ãni ta Gummi] – masihirtan sun zo wa Fir'auna, kuma Mũsã ya ce su jefa a ƙasa abin da ke tare da su na igiyoyinsu da sandunansu –.",
+   "backSentences": [
+    "\"So when the magicians came, Moses said to them, \"Throw down whatever you will throw.\"\" [10:80, in the Sahih International translation] – the magicians came to Pharaoh, and Musa told them to throw on the ground what they had with them of their ropes and their staffs –."
+   ],
+   "backTranslation": "\"So when the magicians came, Moses said to them, \"Throw down whatever you will throw.\"\" [10:80, in the Sahih International translation] – the magicians came to Pharaoh, and Musa told them to throw on the ground what they had with them of their ropes and their staffs –.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:80",
+     "sura": 10,
+     "aya": 80,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "To, a lõkacin da masihirta suka je, Mũsã ya ce musu,\"Ku jẽfa abin da kuke jẽfãwa.\"",
+     "ar": "فَلَمَّا جَاءَ السَّحَرَةُ قَالَ لَهُم مُّوسَىٰ أَلْقُوا مَا أَنتُم مُّلْقُونَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:81",
+   "ar": "فلما ألقَوا حبالهم وعصيَّهم قال لهم موسى: إنَّ الذي جئتم به وألقيتموه هو السحر، إن الله سيُذْهب ما جئتم به وسيُبطله، إن الله لا يصلح عمل مَن سعى في أرض الله بما يكرهه، وأفسد فيها بمعصيته.",
+   "sentences": [
+    "Sa'ad da suka jefa igiyoyinsu da sandunansu, Mũsã ya ce musu: Lalle abin da kuka zo da shi kuka jefa, shi ne sihiri; “Lalle ne Allah zai ɓãta shi. Haƙĩƙa Allah bã Ya gyãra aikin maɓarnata” [Sũrar Yũnus 10:81, ma'anar Alƙur'ãni ta Gummi] – Allah zai kawar da abin da kuka zo da shi, ya rushe shi; kuma ba Ya gyara aikin wanda ya yi ƙoƙari a ƙasar Allah da abin da Yake ƙi, ya yi ɓarna a cikinta da saɓonsa –."
+   ],
+   "text": "Sa'ad da suka jefa igiyoyinsu da sandunansu, Mũsã ya ce musu: Lalle abin da kuka zo da shi kuka jefa, shi ne sihiri; “Lalle ne Allah zai ɓãta shi. Haƙĩƙa Allah bã Ya gyãra aikin maɓarnata” [Sũrar Yũnus 10:81, ma'anar Alƙur'ãni ta Gummi] – Allah zai kawar da abin da kuka zo da shi, ya rushe shi; kuma ba Ya gyara aikin wanda ya yi ƙoƙari a ƙasar Allah da abin da Yake ƙi, ya yi ɓarna a cikinta da saɓonsa –.",
+   "backSentences": [
+    "When they threw their ropes and their staffs, Musa said to them: Indeed what you have brought and thrown is magic; \"Surely Allah will spoil it. Truly Allah does not set right the work of the spoilers\" [10:81, translation of the meanings by Gummi] – Allah will remove what you have brought and bring it to nothing; and He does not set right the work of whoever strives in the land of Allah with what He hates and spreads corruption in it by his disobedience –."
+   ],
+   "backTranslation": "When they threw their ropes and their staffs, Musa said to them: Indeed what you have brought and thrown is magic; \"Surely Allah will spoil it. Truly Allah does not set right the work of the spoilers\" [10:81, translation of the meanings by Gummi] – Allah will remove what you have brought and bring it to nothing; and He does not set right the work of whoever strives in the land of Allah with what He hates and spreads corruption in it by his disobedience –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:81",
+     "sura": 10,
+     "aya": 81,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne Allah zai ɓãta shi. Haƙĩƙa Allah bã Ya gyãra aikin maɓarnata",
+     "ar": "إِنَّ اللَّهَ سَيُبْطِلُهُ ۖ إِنَّ اللَّهَ لَا يُصْلِحُ عَمَلَ الْمُفْسِدِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:82",
+   "ar": "ويثبِّت الله الحق الذي جئتكم به من عنده فيُعليه على باطلكم بكلماته وأمره، ولو كره المجرمون أصحاب المعاصي مِن آل فرعون.",
+   "sentences": [
+    "Allah kuma Yana tabbatar da gaskiyar da na zo muku da ita daga wurinSa, Ya ɗaukaka ta a kan ƙaryarku da kalmominSa da umurninSa, “kõ dã mãsu laifi sun ƙi” [Sũrar Yũnus 10:82, ma'anar Alƙur'ãni ta Gummi] – masu saɓo daga mutanen Fir'auna –."
+   ],
+   "text": "Allah kuma Yana tabbatar da gaskiyar da na zo muku da ita daga wurinSa, Ya ɗaukaka ta a kan ƙaryarku da kalmominSa da umurninSa, “kõ dã mãsu laifi sun ƙi” [Sũrar Yũnus 10:82, ma'anar Alƙur'ãni ta Gummi] – masu saɓo daga mutanen Fir'auna –.",
+   "backSentences": [
+    "And Allah establishes the truth I have brought you from Him, and raises it above your falsehood by His words and His command, \"even if the people of crime hate it\" [10:82, translation of the meanings by Gummi] – the people of sin from the folk of Pharaoh –."
+   ],
+   "backTranslation": "And Allah establishes the truth I have brought you from Him, and raises it above your falsehood by His words and His command, \"even if the people of crime hate it\" [10:82, translation of the meanings by Gummi] – the people of sin from the folk of Pharaoh –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:82",
+     "sura": 10,
+     "aya": 82,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kõ dã mãsu laifi sun ƙi",
+     "ar": "وَلَوْ كَرِهَ الْمُجْرِمُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:83",
+   "ar": "فما آمن لموسى عليه السلام مع ما أتاهم به من الحجج والأدلة إلا ذرية من قومه من بني إسرائيل، وهم خائفون من فرعون وملئه أن يفتنوهم بالعذاب، فيصدُّوهم عن دينهم، وإن فرعون لَجبار مستكبر في الأرض، وإنه لمن المتجاوزين الحد في الكفر والفساد.",
+   "sentences": [
+    "“Sa'an nan bãbu wanda ya yi ĩmãni da Mũsa” [Sũrar Yũnus 10:83, ma'anar Alƙur'ãni ta Gummi] – amincin Allah ya tabbata a gare shi – duk da abin da Mũsã ya zo musu da shi na hujjoji da dalilai, “fãce zuriya daga mutãnensa” [Sũrar Yũnus 10:83, ma'anar Alƙur'ãni ta Gummi] daga Banĩ Isrã'ĩla, alhali suna tsoron Fir'auna da manyan mutanensa kada su fitine su da azaba, su kange su daga addininsu; kuma lalle Fir'auna azzalumi ne, mai girman kai a cikin ƙasa, kuma lalle yana daga waɗanda suka ƙetare iyaka a cikin kafirci da ɓarna."
+   ],
+   "text": "“Sa'an nan bãbu wanda ya yi ĩmãni da Mũsa” [Sũrar Yũnus 10:83, ma'anar Alƙur'ãni ta Gummi] – amincin Allah ya tabbata a gare shi – duk da abin da Mũsã ya zo musu da shi na hujjoji da dalilai, “fãce zuriya daga mutãnensa” [Sũrar Yũnus 10:83, ma'anar Alƙur'ãni ta Gummi] daga Banĩ Isrã'ĩla, alhali suna tsoron Fir'auna da manyan mutanensa kada su fitine su da azaba, su kange su daga addininsu; kuma lalle Fir'auna azzalumi ne, mai girman kai a cikin ƙasa, kuma lalle yana daga waɗanda suka ƙetare iyaka a cikin kafirci da ɓarna.",
+   "backSentences": [
+    "\"And then none believed in Musa\" [10:83, translation of the meanings by Gummi] – peace be upon him – despite the proofs and evidences Musa brought them, \"except some offspring from among his people\" [10:83, translation of the meanings by Gummi] of the Children of Israel, while they feared Pharaoh and his chiefs, that they would put them to trial with punishment and turn them away from their religion; and indeed Pharaoh was a tyrant, arrogant in the land, and indeed he was of those who went beyond the limit in disbelief and corruption."
+   ],
+   "backTranslation": "\"And then none believed in Musa\" [10:83, translation of the meanings by Gummi] – peace be upon him – despite the proofs and evidences Musa brought them, \"except some offspring from among his people\" [10:83, translation of the meanings by Gummi] of the Children of Israel, while they feared Pharaoh and his chiefs, that they would put them to trial with punishment and turn them away from their religion; and indeed Pharaoh was a tyrant, arrogant in the land, and indeed he was of those who went beyond the limit in disbelief and corruption.",
+   "glossaryTerms": [
+    "m.as",
+    "m.firawn",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:83",
+     "sura": 10,
+     "aya": 83,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sa'an nan bãbu wanda ya yi ĩmãni da Mũsa",
+     "ar": "فَمَا آمَنَ لِمُوسَىٰ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:83",
+     "sura": 10,
+     "aya": 83,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "fãce zuriya daga mutãnensa",
+     "ar": "إِلَّا ذُرِّيَّةٌ مِّن قَوْمِهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:84",
+   "ar": "وقال موسى: يا قومي إن صدقتم بالله -جلَّ وعلا- وامتثلتم شرعه فثقوا به، وسلِّموا لأمره، وعلى الله توكلوا إن كنتم مذعنين له بالطاعة.",
+   "sentences": [
+    "Kuma Mũsã ya ce: Ya mutanena, “Idan kun kasance kun yi ĩmãni da Allah” [Sũrar Yũnus 10:84, ma'anar Alƙur'ãni ta Gummi] – Mai girma da ɗaukaka – kuka bi shari'arSa, to, ku amince da Shi, ku miƙa wuya ga umurninSa, kuma “a gare Shi sai ku dõgara, idan kun kasance Musulmi” [Sũrar Yũnus 10:84, ma'anar Alƙur'ãni ta Gummi] – masu miƙa wuya gare Shi da biyayya –."
+   ],
+   "text": "Kuma Mũsã ya ce: Ya mutanena, “Idan kun kasance kun yi ĩmãni da Allah” [Sũrar Yũnus 10:84, ma'anar Alƙur'ãni ta Gummi] – Mai girma da ɗaukaka – kuka bi shari'arSa, to, ku amince da Shi, ku miƙa wuya ga umurninSa, kuma “a gare Shi sai ku dõgara, idan kun kasance Musulmi” [Sũrar Yũnus 10:84, ma'anar Alƙur'ãni ta Gummi] – masu miƙa wuya gare Shi da biyayya –.",
+   "backSentences": [
+    "And Musa said: My people, \"if it is that you believed in Allah\" [10:84, translation of the meanings by Gummi] – Mighty and Exalted – and followed His law, then trust Him and submit to His command, and \"then on Him you must rely, if you are Muslims\" [10:84, translation of the meanings by Gummi] – submitting to Him in obedience –."
+   ],
+   "backTranslation": "And Musa said: My people, \"if it is that you believed in Allah\" [10:84, translation of the meanings by Gummi] – Mighty and Exalted – and followed His law, then trust Him and submit to His command, and \"then on Him you must rely, if you are Muslims\" [10:84, translation of the meanings by Gummi] – submitting to Him in obedience –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:84",
+     "sura": 10,
+     "aya": 84,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Idan kun kasance kun yi ĩmãni da Allah",
+     "ar": "إِن كُنتُمْ آمَنتُم بِاللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:84",
+     "sura": 10,
+     "aya": 84,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "a gare Shi sai ku dõgara, idan kun kasance Musulmi",
+     "ar": "فَعَلَيْهِ تَوَكَّلُوا إِن كُنتُم مُّسْلِمِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:85",
+   "ar": "فقال قوم موسى له: على الله وحده لا شريك له اعتمدنا، وإليه فوَّضنا أمرنا، ربنا لا تنصرهم علينا فيكون ذلك فتنة لنا عن الدين، أو يُفتن الكفارُ بنصرهم، فيقولوا: لو كانوا على حق لما غُلبوا.",
+   "sentences": [
+    "Sai mutanen Mũsã suka ce masa: Ga Allah Shi kaɗai, ba Shi da abokin tarayya, muka dogara, kuma gare Shi muka miƙa al'amarinmu; ya Ubangijinmu, kada Ka taimake su a kanmu, har hakan ya zama fitina gare mu da za ta juyar da mu daga addini, ko kuma kãfirai su fitinu da nasararsu, su ce: Da sun kasance a kan gaskiya, da ba a rinjaye su ba."
+   ],
+   "text": "Sai mutanen Mũsã suka ce masa: Ga Allah Shi kaɗai, ba Shi da abokin tarayya, muka dogara, kuma gare Shi muka miƙa al'amarinmu; ya Ubangijinmu, kada Ka taimake su a kanmu, har hakan ya zama fitina gare mu da za ta juyar da mu daga addini, ko kuma kãfirai su fitinu da nasararsu, su ce: Da sun kasance a kan gaskiya, da ba a rinjaye su ba.",
+   "backSentences": [
+    "So the people of Musa said to him: On Allah alone, who has no partner, we have relied, and to Him we have entrusted our affair; O our Lord, do not give them victory over us, so that this becomes a trial for us that turns us away from the religion, or the disbelievers are tempted by their victory and say: Had they been upon the truth, they would not have been overcome."
+   ],
+   "backTranslation": "So the people of Musa said to him: On Allah alone, who has no partner, we have relied, and to Him we have entrusted our affair; O our Lord, do not give them victory over us, so that this becomes a trial for us that turns us away from the religion, or the disbelievers are tempted by their victory and say: Had they been upon the truth, they would not have been overcome.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:11:1",
    "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
