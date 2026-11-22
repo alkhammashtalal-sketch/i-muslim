@@ -7991,6 +7991,363 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:57",
+   "ar": "وأما الذين آمنوا بالله ورسله وعملوا الأعمال الصالحة، فيعطيهم الله ثواب أعمالهم كاملا غير منقوص. والله لا يحب الظالمين بالشرك والكفر.",
+   "sentences": [
+    "Kuwa se rumeeyey Alle iyo Rasuulladiisa, oo sameeyey camallada wanaagsan, Alle wuxuu siinayaa abaalka camalladooda oo dhammaystiran, aan waxba laga dhimin.",
+    "Alle ma jecla kuwa dulmiga ku sameeya shirkiga iyo gaalo-nimada."
+   ],
+   "text": "Kuwa se rumeeyey Alle iyo Rasuulladiisa, oo sameeyey camallada wanaagsan, Alle wuxuu siinayaa abaalka camalladooda oo dhammaystiran, aan waxba laga dhimin. Alle ma jecla kuwa dulmiga ku sameeya shirkiga iyo gaalo-nimada.",
+   "backSentences": [
+    "As for those who believed in Allah and His Messengers and did righteous deeds, Allah gives them the reward of their deeds in full, with nothing taken from it.",
+    "And Allah does not love those who do wrong by associating partners and by disbelief."
+   ],
+   "backTranslation": "As for those who believed in Allah and His Messengers and did righteous deeds, Allah gives them the reward of their deeds in full, with nothing taken from it. And Allah does not love those who do wrong by associating partners and by disbelief.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:58",
+   "ar": "ذلك الذي نقصُّه عليك في شأن عيسى، من الدلائل الواضحة على صحة رسالتك، وصحة القرآن الحكيم الذي يفصل بين الحق والباطل، فلا شك فيه ولا امتراء.",
+   "sentences": [
+    "Waxan aan kaaga sheekaynayno arrinta Ciise waxay ka mid yihiin caddaymaha cad ee tusinaya saxnaanta risaaladaada iyo saxnaanta Qur’aanka xikmadda leh ee kala saara xaqa iyo baadilka, ee shaki iyo labalabayn midna kuma jiro."
+   ],
+   "text": "Waxan aan kaaga sheekaynayno arrinta Ciise waxay ka mid yihiin caddaymaha cad ee tusinaya saxnaanta risaaladaada iyo saxnaanta Qur’aanka xikmadda leh ee kala saara xaqa iyo baadilka, ee shaki iyo labalabayn midna kuma jiro.",
+   "backSentences": [
+    "What We relate to you about the matter of Isa is among the clear proofs of the truth of your message and of the truth of the wise Qur'an, which separates truth from falsehood, in which there is neither doubt nor wavering."
+   ],
+   "backTranslation": "What We relate to you about the matter of Isa is among the clear proofs of the truth of your message and of the truth of the wise Qur'an, which separates truth from falsehood, in which there is neither doubt nor wavering.",
+   "glossaryTerms": [
+    "m.isa",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:59",
+   "ar": "إنَّ خَلْقَ الله لعيسى من غير أب مثَلُه كمثل خلق الله لآدم من غير أب ولا أم، إذ خلقه من تراب الأرض، ثم قال له: \"كن بشرًا\" فكان. فدعوى إلهية عيسى لكونه خلق من غير أب دعوى باطلة؛ فآدم عليه السلام خلق من غير أب ولا أم، واتفق الجميع على أنه عَبْد من عباد الله.",
+   "sentences": [
+    "Abuuritaanka Alle ee Ciise aan aabbe lahayn, tusaalihiisu waa sida abuuritaanka Alle ee Aadam aan aabbe iyo hooyo midna lahayn, markuu “ka abuuray carro, markaasuu ku yidhi: Ahow, wuuna ahaaday” [Aal Cimraan 3:59, tarjumaadda macnaha ee Yacob] – wuxuu ku yidhi: bini’aadam ahow, wuuna noqday –.",
+    "Sheegashada ilaahnimada Ciise iyadoo loo cuskanayo inuu aabbe la’aan ku abuurmay waa sheegasho baadil ah;",
+    "maxaa yeelay Aadam calayhi salaam waxaa la abuuray aabbe iyo hooyo la’aan, dhammaantoodna waxay isku raaceen inuu yahay addoon ka mid ah addoommada Alle."
+   ],
+   "text": "Abuuritaanka Alle ee Ciise aan aabbe lahayn, tusaalihiisu waa sida abuuritaanka Alle ee Aadam aan aabbe iyo hooyo midna lahayn, markuu “ka abuuray carro, markaasuu ku yidhi: Ahow, wuuna ahaaday” [Aal Cimraan 3:59, tarjumaadda macnaha ee Yacob] – wuxuu ku yidhi: bini’aadam ahow, wuuna noqday –. Sheegashada ilaahnimada Ciise iyadoo loo cuskanayo inuu aabbe la’aan ku abuurmay waa sheegasho baadil ah; maxaa yeelay Aadam calayhi salaam waxaa la abuuray aabbe iyo hooyo la’aan, dhammaantoodna waxay isku raaceen inuu yahay addoon ka mid ah addoommada Alle.",
+   "backSentences": [
+    "Allah's creating of Isa without a father, its likeness is as Allah's creating of Adam without father or mother, when He \"created him from soil, then said to him: Be, and he was\" [3:59, translation of the meanings by Yacob] – He said to him: be a human, and he became one –.",
+    "So the claim of the divinity of Isa on the ground that he was created without a father is a false claim;",
+    "for Adam, peace be upon him, was created without father or mother, and all agree that he is a servant among the servants of Allah."
+   ],
+   "backTranslation": "Allah's creating of Isa without a father, its likeness is as Allah's creating of Adam without father or mother, when He \"created him from soil, then said to him: Be, and he was\" [3:59, translation of the meanings by Yacob] – He said to him: be a human, and he became one –. So the claim of the divinity of Isa on the ground that he was created without a father is a false claim; for Adam, peace be upon him, was created without father or mother, and all agree that he is a servant among the servants of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:59",
+     "sura": 3,
+     "aya": 59,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ka abuuray carro, markaasuu ku yidhi: Ahow, wuuna ahaaday",
+     "ar": "خَلَقَهُ مِن تُرَابٍ ثُمَّ قَالَ لَهُ كُن فَيَكُونُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:60",
+   "ar": "الحق الذي لا شك فيه في أمر عيسى هو الذي جاءك -أيها الرسول- من ربك، فدل على يقينك، وعلى ما أنت عليه من ترك الافتراء، ولا تكن من الشاكِّين، وفي هذا تثبيت وطمأنة لرسول الله صلى الله عليه وسلم.",
+   "sentences": [
+    "Xaqa aan shaki ku jirin ee arrinta Ciise waa kan kaaga yimid – Rasuulow – xagga Rabbigaa, oo tusinaya yaqiinkaaga iyo inaad ka fogtahay been-abuurka; ee ha ka mid noqon kuwa shakiya; tanina waa adkayn iyo xasilin loogu talagalay Rasuulka Alle ﷺ."
+   ],
+   "text": "Xaqa aan shaki ku jirin ee arrinta Ciise waa kan kaaga yimid – Rasuulow – xagga Rabbigaa, oo tusinaya yaqiinkaaga iyo inaad ka fogtahay been-abuurka; ee ha ka mid noqon kuwa shakiya; tanina waa adkayn iyo xasilin loogu talagalay Rasuulka Alle ﷺ.",
+   "backSentences": [
+    "The truth in which there is no doubt about the matter of Isa is what came to you – O Messenger – from your Lord, showing your certainty and that you are far from fabrication; so do not be among those who doubt; and this is a strengthening and reassurance for the Messenger of Allah ﷺ."
+   ],
+   "backTranslation": "The truth in which there is no doubt about the matter of Isa is what came to you – O Messenger – from your Lord, showing your certainty and that you are far from fabrication; so do not be among those who doubt; and this is a strengthening and reassurance for the Messenger of Allah ﷺ.",
+   "glossaryTerms": [
+    "m.isa",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:61",
+   "ar": "فمَن جادلك -أيها الرسول- في المسيح عيسى ابن مريم من بعد ما جاءك من العلم في أمر عيسى عليه السلام، فقل لهم: تعالوا نُحْضِر أبناءنا وأبناءكم، ونساءنا ونساءكم، وأنفسنا وأنفسكم، ثم نتجه إلى الله بالدعاء أن يُنزل عقوبته ولعنته على الكاذبين في قولهم، المصرِّين على عنادهم.",
+   "sentences": [
+    "Qofkii kaala dooda – Rasuulow – arrinta Al-Masiix Ciise ibnu Maryam “kaddib waxa kuu yimid oo cilmi ah” [Aal Cimraan 3:61, tarjumaadda macnaha ee Yacob] – arrinta Ciise calayhi salaam –, “kolkaa dheh: Kaalaya, aan u yeerno wiilasheenna iyo wiilashiinna, iyo dumarkayaga iyo dumarkiinna iyo kuwa dad noo xiga iyo kuwa dad idiin xiga, markaas aan baryootanno” [Aal Cimraan 3:61, tarjumaadda macnaha ee Yacob] – aan Alle ugu jeesanno baryo ah inuu ciqaabtiisa iyo nacaladdiisa ku soo dejiyo kuwa been sheegaya hadalkooda, ee ku adkaysanaya cinaadkooda –."
+   ],
+   "text": "Qofkii kaala dooda – Rasuulow – arrinta Al-Masiix Ciise ibnu Maryam “kaddib waxa kuu yimid oo cilmi ah” [Aal Cimraan 3:61, tarjumaadda macnaha ee Yacob] – arrinta Ciise calayhi salaam –, “kolkaa dheh: Kaalaya, aan u yeerno wiilasheenna iyo wiilashiinna, iyo dumarkayaga iyo dumarkiinna iyo kuwa dad noo xiga iyo kuwa dad idiin xiga, markaas aan baryootanno” [Aal Cimraan 3:61, tarjumaadda macnaha ee Yacob] – aan Alle ugu jeesanno baryo ah inuu ciqaabtiisa iyo nacaladdiisa ku soo dejiyo kuwa been sheegaya hadalkooda, ee ku adkaysanaya cinaadkooda –.",
+   "backSentences": [
+    "Whoever disputes with you – O Messenger – about the Messiah Isa son of Maryam \"after what came to you of knowledge\" [3:61, translation of the meanings by Yacob] – about the matter of Isa, peace be upon him –, \"then say: Come, let us call our sons and your sons, our women and your women, those close to us and those close to you, then let us earnestly supplicate\" [3:61, translation of the meanings by Yacob] – let us turn to Allah in supplication that He send down His punishment and His curse on those who lie in what they say and persist in their obstinacy –."
+   ],
+   "backTranslation": "Whoever disputes with you – O Messenger – about the Messiah Isa son of Maryam \"after what came to you of knowledge\" [3:61, translation of the meanings by Yacob] – about the matter of Isa, peace be upon him –, \"then say: Come, let us call our sons and your sons, our women and your women, those close to us and those close to you, then let us earnestly supplicate\" [3:61, translation of the meanings by Yacob] – let us turn to Allah in supplication that He send down His punishment and His curse on those who lie in what they say and persist in their obstinacy –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:61",
+     "sura": 3,
+     "aya": 61,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kaddib waxa kuu yimid oo cilmi ah",
+     "ar": "مِن بَعْدِ مَا جَاءَكَ مِنَ الْعِلْمِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:61",
+     "sura": 3,
+     "aya": 61,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kolkaa dheh: Kaalaya, aan u yeerno wiilasheenna iyo wiilashiinna, iyo dumarkayaga iyo dumarkiinna iyo kuwa dad noo xiga iyo kuwa dad idiin xiga, markaas aan baryootanno",
+     "ar": "فَقُلْ تَعَالَوْا نَدْعُ أَبْنَاءَنَا وَأَبْنَاءَكُمْ وَنِسَاءَنَا وَنِسَاءَكُمْ وَأَنفُسَنَا وَأَنفُسَكُمْ ثُمَّ نَبْتَهِلْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:62",
+   "ar": "إن هذا الذي أنبأتك به من أمر عيسى لهو النبأ الحق الذي لا شك فيه، وما من معبود يستحق العبادة إلا الله وحده، وإن الله لهو العزيز في ملكه، الحكيم في تدبيره وفعله.",
+   "sentences": [
+    "Waxan aan kaaga warramay arrinta Ciise waa warka xaqa ah ee aan shaki ku jirin, “ma jiro ilaah (xaq ah) aan ahayn Allaah. Alle waa Adkaadaha, Xakiimka ah” [Aal Cimraan 3:62, tarjumaadda macnaha ee Yacob] – ma jiro wax la caabudo oo mudan cibaadada Alle mooyee, Isaga oo keliya; Adkaadaha xukunkiisa, Xakiimka maaraynta iyo falkiisa –."
+   ],
+   "text": "Waxan aan kaaga warramay arrinta Ciise waa warka xaqa ah ee aan shaki ku jirin, “ma jiro ilaah (xaq ah) aan ahayn Allaah. Alle waa Adkaadaha, Xakiimka ah” [Aal Cimraan 3:62, tarjumaadda macnaha ee Yacob] – ma jiro wax la caabudo oo mudan cibaadada Alle mooyee, Isaga oo keliya; Adkaadaha xukunkiisa, Xakiimka maaraynta iyo falkiisa –.",
+   "backSentences": [
+    "What I have told you of the matter of Isa is the true account in which there is no doubt; \"there is no god (in truth) but Allah. Allah is the Mighty, the Wise\" [3:62, translation of the meanings by Yacob] – there is nothing worshipped that deserves worship except Allah, He alone; Mighty in His dominion, Wise in His governance and His acts –."
+   ],
+   "backTranslation": "What I have told you of the matter of Isa is the true account in which there is no doubt; \"there is no god (in truth) but Allah. Allah is the Mighty, the Wise\" [3:62, translation of the meanings by Yacob] – there is nothing worshipped that deserves worship except Allah, He alone; Mighty in His dominion, Wise in His governance and His acts –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.isa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:62",
+     "sura": 3,
+     "aya": 62,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ma jiro ilaah (xaq ah) aan ahayn Allaah. Alle waa Adkaadaha, Xakiimka ah",
+     "ar": "وَمَا مِنْ إِلَٰهٍ إِلَّا اللَّهُ ۚ وَإِنَّ اللَّهَ لَهُوَ الْعَزِيزُ الْحَكِيمُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:63",
+   "ar": "فإن أعرضوا عن تصديقك واتباعك فهم المفسدون، والله عليم بهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Hadday ka jeestaan rumaynta iyo raacitaankaaga, iyagu waa kuwa wax fasaadiya, Alle wuu ogyahay iyaga, wuuna uga abaalmarin doonaa arrintaas."
+   ],
+   "text": "Hadday ka jeestaan rumaynta iyo raacitaankaaga, iyagu waa kuwa wax fasaadiya, Alle wuu ogyahay iyaga, wuuna uga abaalmarin doonaa arrintaas.",
+   "backSentences": [
+    "If they turn away from believing you and following you, they are the corrupters; and Allah knows them, and He will recompense them for that."
+   ],
+   "backTranslation": "If they turn away from believing you and following you, they are the corrupters; and Allah knows them, and He will recompense them for that.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:64",
+   "ar": "قل -أيها الرسول- لأهل الكتاب من اليهود والنصارى: تعالَوْا إلى كلمة عدل وحق نلتزم بها جميعًا: وهي أن نَخُص الله وحده بالعبادة، ولا نتخذ أي شريك معه، من وثن أو صنم أو صليب أو طاغوت أو غير ذلك، ولا يدين بعضنا لبعض بالطاعة من دون الله. فإن أعرضوا عن هذه الدعوة الطيبة فقولوا لهم - أيها المؤمنون -: اشهدوا علينا بأنا مسلمون منقادون لربنا بالعبودية والإخلاص. والدعوة إلى كلمة سواء، كما تُوجَّه إلى اليهود والنصارى، توجَّه إلى من جرى مجراهم.",
+   "sentences": [
+    "Dheh – Rasuulow – ehlu Kitaabka ee Yuhuudda iyo Nasaarada: Kaalaya aan u nimaadno kelmad caddaalad iyo xaq ah oo aan dhammaanteen ku dhegno: taasoo ah inaan Alle keligiis u gaarno cibaadada, oon la yeelan wax shariig ah, ha ahaado sanam, taswiir, iskutallaab, daaguut ama wax kale, oo aynaan qaarkeen qaar kale u adeecin si Alle ka sokow ah.",
+    "Hadday ka jeestaan dacwadan wanaagsan, ku dhaha – mu’miniintow –: Ka markhaati ahaada inaan nahay Muslimiin u hoggaansan Rabbigeen addoonnimo iyo daacadnimo.",
+    "Dacwada loogu yeerayo kelmadda siman, sida loogu jeediyo Yuhuudda iyo Nasaarada, ayaa loogu jeediyaa kuwa jidkooda maray."
+   ],
+   "text": "Dheh – Rasuulow – ehlu Kitaabka ee Yuhuudda iyo Nasaarada: Kaalaya aan u nimaadno kelmad caddaalad iyo xaq ah oo aan dhammaanteen ku dhegno: taasoo ah inaan Alle keligiis u gaarno cibaadada, oon la yeelan wax shariig ah, ha ahaado sanam, taswiir, iskutallaab, daaguut ama wax kale, oo aynaan qaarkeen qaar kale u adeecin si Alle ka sokow ah. Hadday ka jeestaan dacwadan wanaagsan, ku dhaha – mu’miniintow –: Ka markhaati ahaada inaan nahay Muslimiin u hoggaansan Rabbigeen addoonnimo iyo daacadnimo. Dacwada loogu yeerayo kelmadda siman, sida loogu jeediyo Yuhuudda iyo Nasaarada, ayaa loogu jeediyaa kuwa jidkooda maray.",
+   "backSentences": [
+    "Say – O Messenger – to the people of the Book, the Jews and the Christians: Come to a word of justice and truth to which we all hold: that we single out Allah alone for worship and take no partner with Him, be it an idol, an image, a cross, a false deity or anything else, and that none of us obeys others besides Allah.",
+    "If they turn away from this good call, say to them – O believers –: Bear witness that we are Muslims, submitting to our Lord in servitude and sincerity.",
+    "And the call to a common word, as it is directed to the Jews and the Christians, is directed to those who took their course."
+   ],
+   "backTranslation": "Say – O Messenger – to the people of the Book, the Jews and the Christians: Come to a word of justice and truth to which we all hold: that we single out Allah alone for worship and take no partner with Him, be it an idol, an image, a cross, a false deity or anything else, and that none of us obeys others besides Allah. If they turn away from this good call, say to them – O believers –: Bear witness that we are Muslims, submitting to our Lord in servitude and sincerity. And the call to a common word, as it is directed to the Jews and the Christians, is directed to those who took their course.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.muminun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:65",
+   "ar": "يا أصحاب الكتب المنزلة من اليهود والنصارى، كيف يجادل كل منكم في أن إبراهيم عليه السلام كان على ملَّته، وما أُنزلت التوراة والإنجيل إلا من بعده؟ أفلا تفقهون خطأ قولكم: إن إبراهيم كان يهودياً أو نصرانياً، وقد علمتم أن اليهودية والنصرانية حدثت بعد وفاته بحين؟",
+   "sentences": [
+    "Ehelka kutubta la soo dejiyey ee Yuhuudda iyo Nasaarada ahow, sidee bay mid kastaa idinka ah ugu doodaa in Ibraahiim calayhi salaam uu ku sugnaa diintiisa, “lamana soo dejin Towraadda iyo Injiilka isaga kaddib maahee” [Aal Cimraan 3:65, tarjumaadda macnaha ee Yacob]?",
+    "Miyeydaan garanayn qaladka hadalkiinna ah: Ibraahiim wuxuu ahaa Yuhuudi ama Nasraani, idinkoo ogsoon in Yuhuudnimada iyo Nasraaninimada ay dhasheen muddo dheer geeridiisa kaddib?"
+   ],
+   "text": "Ehelka kutubta la soo dejiyey ee Yuhuudda iyo Nasaarada ahow, sidee bay mid kastaa idinka ah ugu doodaa in Ibraahiim calayhi salaam uu ku sugnaa diintiisa, “lamana soo dejin Towraadda iyo Injiilka isaga kaddib maahee” [Aal Cimraan 3:65, tarjumaadda macnaha ee Yacob]? Miyeydaan garanayn qaladka hadalkiinna ah: Ibraahiim wuxuu ahaa Yuhuudi ama Nasraani, idinkoo ogsoon in Yuhuudnimada iyo Nasraaninimada ay dhasheen muddo dheer geeridiisa kaddib?",
+   "backSentences": [
+    "O people of the revealed Books, the Jews and the Christians, how does each of you dispute that Ibrahim, peace be upon him, was upon his religion, \"when the Torah and the Gospel were not sent down except after him\" [3:65, translation of the meanings by Yacob]?",
+    "Do you not understand the error of your saying: Ibrahim was a Jew or a Christian, when you know that Judaism and Christianity arose a long time after his death?"
+   ],
+   "backTranslation": "O people of the revealed Books, the Jews and the Christians, how does each of you dispute that Ibrahim, peace be upon him, was upon his religion, \"when the Torah and the Gospel were not sent down except after him\" [3:65, translation of the meanings by Yacob]? Do you not understand the error of your saying: Ibrahim was a Jew or a Christian, when you know that Judaism and Christianity arose a long time after his death?",
+   "glossaryTerms": [
+    "m.as",
+    "m.ibrahim"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:65",
+     "sura": 3,
+     "aya": 65,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "lamana soo dejin Towraadda iyo Injiilka isaga kaddib maahee",
+     "ar": "وَمَا أُنزِلَتِ التَّوْرَاةُ وَالْإِنجِيلُ إِلَّا مِن بَعْدِهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:66",
+   "ar": "ها أنتم يا هؤلاء جادلتم رسول الله محمدًا صلى الله عليه وسلم فيما لكم به علم مِن أمر دينكم، مما تعتقدون صحته في كتبكم، فلِمَ تجادلون فيما ليس لكم به علم من أمر إبراهيم؟ والله يعلم الأمور على خفائها، وأنتم لا تعلمون.",
+   "sentences": [
+    "Bal eega, idinkan, waxaad la dooddeen Rasuulka Alle Muxammad ﷺ wixii aad aqoon u lahaydeen oo arrinta diintiinna ah, oo aad aaminsan tihiin saxnaantiisa kutubtiinna, ee maxaad ugu doodaysaan wax aydaan aqoon u lahayn oo arrinta Ibraahiim ah?",
+    "Alle wuu ogyahay arrimaha in kastoo ay qarsoon yihiin, idinkuse ma ogidin."
+   ],
+   "text": "Bal eega, idinkan, waxaad la dooddeen Rasuulka Alle Muxammad ﷺ wixii aad aqoon u lahaydeen oo arrinta diintiinna ah, oo aad aaminsan tihiin saxnaantiisa kutubtiinna, ee maxaad ugu doodaysaan wax aydaan aqoon u lahayn oo arrinta Ibraahiim ah? Alle wuu ogyahay arrimaha in kastoo ay qarsoon yihiin, idinkuse ma ogidin.",
+   "backSentences": [
+    "Look, you there, you disputed with the Messenger of Allah, Muhammad ﷺ, about what you had knowledge of in the matter of your religion, which you hold to be true in your Books; so why do you dispute about what you have no knowledge of in the matter of Ibrahim?",
+    "Allah knows matters though they are hidden, and you do not know."
+   ],
+   "backTranslation": "Look, you there, you disputed with the Messenger of Allah, Muhammad ﷺ, about what you had knowledge of in the matter of your religion, which you hold to be true in your Books; so why do you dispute about what you have no knowledge of in the matter of Ibrahim? Allah knows matters though they are hidden, and you do not know.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:68",
+   "ar": "إنَّ أحق الناس بإبراهيم وأخصهم به، الذين آمنوا به وصدقوا برسالته واتبعوه على دينه، وهذا النبي محمد صلى الله عليه وسلم والذين آمنوا به. والله وليُّ المؤمنين به المتبعين شرعه.",
+   "sentences": [
+    "Dadka ugu mudan Ibraahiim uguna gaarsan waa kuwii rumeeyey, risaaladiisa rumeysay oo diintiisa ku raacay, iyo Nabigan Muxammad ﷺ iyo kuwa isaga rumeeyey: “Kuwa u xiga Ibraahiim dadka waa kuwaa raacay, iyo Nabigaan (Nabi Muxammad) iyo kuwa rumeeyey (Muslimiinta). Alle waa Gargaaraha mu’miniinta” [Aal Cimraan 3:68, tarjumaadda macnaha ee Yacob].",
+    "Alle waa Gargaaraha mu’miniinta isaga rumeeyey ee raaca shareecadiisa."
+   ],
+   "text": "Dadka ugu mudan Ibraahiim uguna gaarsan waa kuwii rumeeyey, risaaladiisa rumeysay oo diintiisa ku raacay, iyo Nabigan Muxammad ﷺ iyo kuwa isaga rumeeyey: “Kuwa u xiga Ibraahiim dadka waa kuwaa raacay, iyo Nabigaan (Nabi Muxammad) iyo kuwa rumeeyey (Muslimiinta). Alle waa Gargaaraha mu’miniinta” [Aal Cimraan 3:68, tarjumaadda macnaha ee Yacob]. Alle waa Gargaaraha mu’miniinta isaga rumeeyey ee raaca shareecadiisa.",
+   "backSentences": [
+    "The people most deserving of Ibrahim and most especially tied to him are those who believed in him, believed his message and followed him in his religion, and this Prophet Muhammad ﷺ and those who believed in him: \"The closest of people to Ibrahim are those who followed him, and this Prophet (the Prophet Muhammad) and those who believed (the Muslims). Allah is the Protector of the believers\" [3:68, translation of the meanings by Yacob].",
+    "Allah is the Protector of the believers who believe in him and follow his law."
+   ],
+   "backTranslation": "The people most deserving of Ibrahim and most especially tied to him are those who believed in him, believed his message and followed him in his religion, and this Prophet Muhammad ﷺ and those who believed in him: \"The closest of people to Ibrahim are those who followed him, and this Prophet (the Prophet Muhammad) and those who believed (the Muslims). Allah is the Protector of the believers\" [3:68, translation of the meanings by Yacob]. Allah is the Protector of the believers who believe in him and follow his law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.muminun",
+    "m.nabi",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:68",
+     "sura": 3,
+     "aya": 68,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuwa u xiga Ibraahiim dadka waa kuwaa raacay, iyo Nabigaan (Nabi Muxammad) iyo kuwa rumeeyey (Muslimiinta). Alle waa Gargaaraha mu’miniinta",
+     "ar": "إِنَّ أَوْلَى النَّاسِ بِإِبْرَاهِيمَ لَلَّذِينَ اتَّبَعُوهُ وَهَٰذَا النَّبِيُّ وَالَّذِينَ آمَنُوا ۗ وَاللَّهُ وَلِيُّ الْمُؤْمِنِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:69",
+   "ar": "تمنَّت جماعة من اليهود والنصارى لو يضلونكم - أيها المسلمون - عن الإسلام، وما يضلون إلا أنفسهم وأتباعهم، وما يدرون ذلك ولا يعلمونه.",
+   "sentences": [
+    "Koox ka mid ah Yuhuudda iyo Nasaarada waxay jeclaan lahaayeen “inay idin lumiyaan. Mase lumiyaan waxaan aheyn nafahooda, mase dareensana” [Aal Cimraan 3:69, tarjumaadda macnaha ee Yacob] – inay idinka lumiyaan Islaamka, Muslimiintow; mana lumiyaan waxaan ahayn nafahooda iyo kuwa raaca, taasna ma oga –."
+   ],
+   "text": "Koox ka mid ah Yuhuudda iyo Nasaarada waxay jeclaan lahaayeen “inay idin lumiyaan. Mase lumiyaan waxaan aheyn nafahooda, mase dareensana” [Aal Cimraan 3:69, tarjumaadda macnaha ee Yacob] – inay idinka lumiyaan Islaamka, Muslimiintow; mana lumiyaan waxaan ahayn nafahooda iyo kuwa raaca, taasna ma oga –.",
+   "backSentences": [
+    "A group of the Jews and the Christians wished \"to lead you astray. But they lead astray none but themselves, and they do not perceive\" [3:69, translation of the meanings by Yacob] – to lead you away from Islam, O Muslims; and they lead astray none but themselves and their followers, and they do not know it –."
+   ],
+   "backTranslation": "A group of the Jews and the Christians wished \"to lead you astray. But they lead astray none but themselves, and they do not perceive\" [3:69, translation of the meanings by Yacob] – to lead you away from Islam, O Muslims; and they lead astray none but themselves and their followers, and they do not know it –.",
+   "glossaryTerms": [
+    "m.islam"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:69",
+     "sura": 3,
+     "aya": 69,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "inay idin lumiyaan. Mase lumiyaan waxaan aheyn nafahooda, mase dareensana",
+     "ar": "لَوْ يُضِلُّونَكُمْ وَمَا يُضِلُّونَ إِلَّا أَنفُسَهُمْ وَمَا يَشْعُرُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
