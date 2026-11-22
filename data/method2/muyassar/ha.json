@@ -1096,6 +1096,305 @@
    "reviewer": null
   },
   {
+   "id": "quran:11:49",
+   "ar": "تلك القصة التي قصصناها عليك -أيها الرسول- عن نوح وقومه هي من أخبار الغيب السالفة، نوحيها إليك، ما كنت تعلمها أنت ولا قومك مِن قبل هذا البيان، فاصبر على تكذيب قومك وإيذائهم لك، كما صبر الأنبياء من قبل، إن العاقبة الطيبة في الدنيا والآخرة للمتقين الذين يخشون الله.",
+   "sentences": [
+    "Wannan ƙissa wadda Muka ba ka labarinta – ya Manzo – game da Nũhu da mutanensa, “tanã daga lãbãran gaibi, Munã yin wahayinsu zuwa gare ka (Muhammadu). Ba ka kasance kanã sanin su ba, haka kuma mutãnenka ba su sani ba daga gabãnin wannan. Sai ka yi haƙuri” [Sũrar Hũd 11:49, ma'anar Alƙur'ãni ta Gummi] – labaran gaibi ne na zamanin da, kuma ba ku san su ba kafin wannan bayani –, game da ƙaryatawar mutanenka da cutarwar da suke yi maka, kamar yadda Annabawa suka yi haƙuri a gabaninka; lalle kyakkyawan ƙarshe a dũniya da Lãhira na masu taƙawa ne, waɗanda suke tsoron Allah."
+   ],
+   "text": "Wannan ƙissa wadda Muka ba ka labarinta – ya Manzo – game da Nũhu da mutanensa, “tanã daga lãbãran gaibi, Munã yin wahayinsu zuwa gare ka (Muhammadu). Ba ka kasance kanã sanin su ba, haka kuma mutãnenka ba su sani ba daga gabãnin wannan. Sai ka yi haƙuri” [Sũrar Hũd 11:49, ma'anar Alƙur'ãni ta Gummi] – labaran gaibi ne na zamanin da, kuma ba ku san su ba kafin wannan bayani –, game da ƙaryatawar mutanenka da cutarwar da suke yi maka, kamar yadda Annabawa suka yi haƙuri a gabaninka; lalle kyakkyawan ƙarshe a dũniya da Lãhira na masu taƙawa ne, waɗanda suke tsoron Allah.",
+   "backSentences": [
+    "This story which We have told you – O Messenger – about Nuh and his people, \"is of the tidings of the unseen; We reveal them to you (Muhammad). You were not knowing them, and likewise your people did not know them before this. So be patient\" [11:49, translation of the meanings by Gummi] – they are tidings of the unseen from times past, and you did not know them before this explanation –, with your people's denial and the harm they do you, as the Prophets were patient before you; indeed the good end in this world and the Hereafter belongs to the mindful, who fear Allah."
+   ],
+   "backTranslation": "This story which We have told you – O Messenger – about Nuh and his people, \"is of the tidings of the unseen; We reveal them to you (Muhammad). You were not knowing them, and likewise your people did not know them before this. So be patient\" [11:49, translation of the meanings by Gummi] – they are tidings of the unseen from times past, and you did not know them before this explanation –, with your people's denial and the harm they do you, as the Prophets were patient before you; indeed the good end in this world and the Hereafter belongs to the mindful, who fear Allah.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nabi",
+    "m.rasul",
+    "m.taqwa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:49",
+     "sura": 11,
+     "aya": 49,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "tanã daga lãbãran gaibi, Munã yin wahayinsu zuwa gare ka (Muhammadu). Ba ka kasance kanã sanin su ba, haka kuma mutãnenka ba su sani ba daga gabãnin wannan. Sai ka yi haƙuri",
+     "ar": "مِنْ أَنبَاءِ الْغَيْبِ نُوحِيهَا إِلَيْكَ ۖ مَا كُنتَ تَعْلَمُهَا أَنتَ وَلَا قَوْمُكَ مِن قَبْلِ هَٰذَا ۖ فَاصْبِرْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:50",
+   "ar": "وأرسلنا إلى عاد أخاهم هودًا، قال لهم: يا قوم اعبدوا الله وحده، ليس لكم من إله يستحق العبادة غيره جل وعلا، فأخلصوا له العبادة، فما أنتم إلا كاذبون في إشراككم بالله.",
+   "sentences": [
+    "Kuma Mun aika zuwa ga Ãdãwa ɗan'uwansu Hũdu, ya ce musu: Ya mutanena, ku bauta wa Allah shi kaɗai; ba ku da wani abin bauta wanda ya cancanci bauta fãce Shi – Mai girma da ɗaukaka –, saboda haka ku tsarkake masa bauta; ba ku zama kõme ba fãce maƙaryata a cikin tarayyar da kuke yi wa Allah."
+   ],
+   "text": "Kuma Mun aika zuwa ga Ãdãwa ɗan'uwansu Hũdu, ya ce musu: Ya mutanena, ku bauta wa Allah shi kaɗai; ba ku da wani abin bauta wanda ya cancanci bauta fãce Shi – Mai girma da ɗaukaka –, saboda haka ku tsarkake masa bauta; ba ku zama kõme ba fãce maƙaryata a cikin tarayyar da kuke yi wa Allah.",
+   "backSentences": [
+    "And We sent to 'Ad their brother Hud; he said to them: O my people, worship Allah alone; you have no god deserving worship other than Him – Majestic and Exalted is He –, so make worship sincerely His; you are nothing but liars in the partners you associate with Allah."
+   ],
+   "backTranslation": "And We sent to 'Ad their brother Hud; he said to them: O my people, worship Allah alone; you have no god deserving worship other than Him – Majestic and Exalted is He –, so make worship sincerely His; you are nothing but liars in the partners you associate with Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:51",
+   "ar": "يا قوم لا أسألكم على ما أدعوكم إليه من إخلاص العبادة لله وترك عبادة الأوثان أجرًا، ما أجري على دعوتي لكم إلا على الله الذي خلقني، أفلا تعقلون فتميِّزوا بين الحق والباطل؟",
+   "sentences": [
+    "Ya mutanena, ba na tambayar ku wani lada a kan abin da nake kiran ku zuwa gare shi na tsarkake bauta ga Allah da barin bautar gumaka; ladana a kan kiran da nake yi muku bai zama ba fãce a wurin Allah wanda Ya halicce ni; shin ba za ku hankalta ba, har ku rarrabe tsakanin gaskiya da ƙarya?"
+   ],
+   "text": "Ya mutanena, ba na tambayar ku wani lada a kan abin da nake kiran ku zuwa gare shi na tsarkake bauta ga Allah da barin bautar gumaka; ladana a kan kiran da nake yi muku bai zama ba fãce a wurin Allah wanda Ya halicce ni; shin ba za ku hankalta ba, har ku rarrabe tsakanin gaskiya da ƙarya?",
+   "backSentences": [
+    "O my people, I do not ask you any reward for what I call you to of making worship sincerely Allah's and leaving the worship of idols; my reward for my calling you is only with Allah who created me; will you not then reason, so that you distinguish between truth and falsehood?"
+   ],
+   "backTranslation": "O my people, I do not ask you any reward for what I call you to of making worship sincerely Allah's and leaving the worship of idols; my reward for my calling you is only with Allah who created me; will you not then reason, so that you distinguish between truth and falsehood?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:52",
+   "ar": "ويا قوم اطلبوا مغفرة الله والإيمان به، ثم توبوا إليه من ذنوبكم، فإنكم إن فعلتم ذلك يرسل المطر عليكم متتابعًا كثيرًا، فتكثر خيراتكم، ويزدكم قوة إلى قوتكم بكثرة ذرياتكم وتتابع النِّعم عليكم، ولا تُعرضوا عما دعوتكم إليه مصرِّين على إجرامكم.",
+   "sentences": [
+    "Kuma ya mutanena, ku nemi gafarar Allah da ĩmãni da Shi, sa'an nan ku tuba zuwa gare Shi daga zunubanku; domin idan kun yi haka, zai saukar muku da ruwan sama a jere, mai yawa, sai alherinku ya yawaita, kuma Ya ƙara muku ƙarfi a kan ƙarfinku ta yawan zuriyarku da jerantuwar ni'imomi a gare ku; kuma kada ku bijire wa abin da na kira ku zuwa gare shi, kuna masu dagewa a kan laifukanku."
+   ],
+   "text": "Kuma ya mutanena, ku nemi gafarar Allah da ĩmãni da Shi, sa'an nan ku tuba zuwa gare Shi daga zunubanku; domin idan kun yi haka, zai saukar muku da ruwan sama a jere, mai yawa, sai alherinku ya yawaita, kuma Ya ƙara muku ƙarfi a kan ƙarfinku ta yawan zuriyarku da jerantuwar ni'imomi a gare ku; kuma kada ku bijire wa abin da na kira ku zuwa gare shi, kuna masu dagewa a kan laifukanku.",
+   "backSentences": [
+    "And O my people, seek Allah's forgiveness and faith in Him, then repent to Him from your sins; for if you do that He will send rain upon you in succession, abundant, so your good things increase, and He will add strength to your strength through the abundance of your offspring and the succession of blessings upon you; and do not turn away from what I have called you to, persisting in your crimes."
+   ],
+   "backTranslation": "And O my people, seek Allah's forgiveness and faith in Him, then repent to Him from your sins; for if you do that He will send rain upon you in succession, abundant, so your good things increase, and He will add strength to your strength through the abundance of your offspring and the succession of blessings upon you; and do not turn away from what I have called you to, persisting in your crimes.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:53",
+   "ar": "قالوا: يا هود ما جئتنا بحجة واضحة على صحة ما تدعونا إليه، وما نحن بتاركي آلهتنا التي نعبدها من أجل قولك، وما نحن بمصدِّقين لك فيما تدَّعيه.",
+   "sentences": [
+    "Suka ce: Ya Hũdu, ba ka zo mana da wata hujja bayyananniya a kan ingancin abin da kake kiran mu zuwa gare shi ba, kuma mu ba masu barin allolinmu ne waɗanda muke bauta wa ba saboda maganarka, kuma mu ba masu gaskata ka ba ne a cikin abin da kake da'awa."
+   ],
+   "text": "Suka ce: Ya Hũdu, ba ka zo mana da wata hujja bayyananniya a kan ingancin abin da kake kiran mu zuwa gare shi ba, kuma mu ba masu barin allolinmu ne waɗanda muke bauta wa ba saboda maganarka, kuma mu ba masu gaskata ka ba ne a cikin abin da kake da'awa.",
+   "backSentences": [
+    "They said: O Hud, you have not brought us any clear proof of the soundness of what you call us to, and we are not ones to leave our gods whom we worship because of your word, and we are not believers in you in what you claim."
+   ],
+   "backTranslation": "They said: O Hud, you have not brought us any clear proof of the soundness of what you call us to, and we are not ones to leave our gods whom we worship because of your word, and we are not believers in you in what you claim.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:54",
+   "ar": "ما نقول إلا أن بعض آلهتنا أصابك بجنون بسبب نهيك عن عبادتها. قال لهم: إني أُشهد الله على ما أقول، وأُشهدكم على أنني بريء مما تشركون، مِن دون الله من الأنداد والأصنام، فانظروا واجتهدوا أنتم ومَن زعمتم من آلهتكم في إلحاق الضرر بي، ثم لا تؤخروا ذلك طرفة عين؛ ذلك أن هودًا واثق كل الوثوق أنه لا يصيبه منهم ولا من آلهتهم أذى.",
+   "sentences": [
+    "Ba mu cewa kõme sai dai cewa wasu daga allolinmu sun sãme ka da hauka saboda hanin da kake yi game da bauta musu.",
+    "Ya ce musu: Lalle nĩ ina shaidar da Allah a kan abin da nake faɗa, kuma ina shaidar da ku a kan cewa ni barrantacce ne daga abin da kuke tarayya da shi baicin Allah, na kishiyoyi da gumaka; to ku duba, ku yi iyakar ƙoƙari, ku da waɗanda kuka riya cewa alloli ne naku, wajen jawo mini cutarwa, sa'an nan kada ku jinkirta hakan ko da ƙyiftawar ido;",
+    "hakan kuwa domin Hũdu yana da cikakkiyar amincewa cewa wata cuta ba za ta same shi daga gare su ba, ko daga allolinsu."
+   ],
+   "text": "Ba mu cewa kõme sai dai cewa wasu daga allolinmu sun sãme ka da hauka saboda hanin da kake yi game da bauta musu. Ya ce musu: Lalle nĩ ina shaidar da Allah a kan abin da nake faɗa, kuma ina shaidar da ku a kan cewa ni barrantacce ne daga abin da kuke tarayya da shi baicin Allah, na kishiyoyi da gumaka; to ku duba, ku yi iyakar ƙoƙari, ku da waɗanda kuka riya cewa alloli ne naku, wajen jawo mini cutarwa, sa'an nan kada ku jinkirta hakan ko da ƙyiftawar ido; hakan kuwa domin Hũdu yana da cikakkiyar amincewa cewa wata cuta ba za ta same shi daga gare su ba, ko daga allolinsu.",
+   "backSentences": [
+    "We say nothing except that some of our gods have struck you with madness because of your forbidding their worship.",
+    "He said to them: I call Allah to witness over what I say, and I call you to witness that I am free of what you associate besides Allah, of rivals and idols; so see to it and strive your utmost, you and those you claim are your gods, in bringing harm upon me, then do not delay it even the blink of an eye;",
+    "that is because Hud was fully confident that no harm would reach him from them or from their gods."
+   ],
+   "backTranslation": "We say nothing except that some of our gods have struck you with madness because of your forbidding their worship. He said to them: I call Allah to witness over what I say, and I call you to witness that I am free of what you associate besides Allah, of rivals and idols; so see to it and strive your utmost, you and those you claim are your gods, in bringing harm upon me, then do not delay it even the blink of an eye; that is because Hud was fully confident that no harm would reach him from them or from their gods.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:55",
+   "ar": "ما نقول إلا أن بعض آلهتنا أصابك بجنون بسبب نهيك عن عبادتها. قال لهم: إني أُشهد الله على ما أقول، وأُشهدكم على أنني بريء مما تشركون، مِن دون الله من الأنداد والأصنام، فانظروا واجتهدوا أنتم ومَن زعمتم من آلهتكم في إلحاق الضرر بي، ثم لا تؤخروا ذلك طرفة عين؛ ذلك أن هودًا واثق كل الوثوق أنه لا يصيبه منهم ولا من آلهتهم أذى.",
+   "sentences": [
+    "Ba mu cewa kõme sai dai cewa wasu daga allolinmu sun sãme ka da hauka saboda hanin da kake yi game da bauta musu.",
+    "Ya ce musu: Lalle nĩ ina shaidar da Allah a kan abin da nake faɗa, kuma ina shaidar da ku a kan cewa ni barrantacce ne daga abin da kuke tarayya da shi baicin Allah, na kishiyoyi da gumaka; to ku duba, ku yi iyakar ƙoƙari, ku da waɗanda kuka riya cewa alloli ne naku, wajen jawo mini cutarwa, sa'an nan kada ku jinkirta hakan ko da ƙyiftawar ido;",
+    "hakan kuwa domin Hũdu yana da cikakkiyar amincewa cewa wata cuta ba za ta same shi daga gare su ba, ko daga allolinsu."
+   ],
+   "text": "Ba mu cewa kõme sai dai cewa wasu daga allolinmu sun sãme ka da hauka saboda hanin da kake yi game da bauta musu. Ya ce musu: Lalle nĩ ina shaidar da Allah a kan abin da nake faɗa, kuma ina shaidar da ku a kan cewa ni barrantacce ne daga abin da kuke tarayya da shi baicin Allah, na kishiyoyi da gumaka; to ku duba, ku yi iyakar ƙoƙari, ku da waɗanda kuka riya cewa alloli ne naku, wajen jawo mini cutarwa, sa'an nan kada ku jinkirta hakan ko da ƙyiftawar ido; hakan kuwa domin Hũdu yana da cikakkiyar amincewa cewa wata cuta ba za ta same shi daga gare su ba, ko daga allolinsu.",
+   "backSentences": [
+    "We say nothing except that some of our gods have struck you with madness because of your forbidding their worship.",
+    "He said to them: I call Allah to witness over what I say, and I call you to witness that I am free of what you associate besides Allah, of rivals and idols; so see to it and strive your utmost, you and those you claim are your gods, in bringing harm upon me, then do not delay it even the blink of an eye;",
+    "that is because Hud was fully confident that no harm would reach him from them or from their gods."
+   ],
+   "backTranslation": "We say nothing except that some of our gods have struck you with madness because of your forbidding their worship. He said to them: I call Allah to witness over what I say, and I call you to witness that I am free of what you associate besides Allah, of rivals and idols; so see to it and strive your utmost, you and those you claim are your gods, in bringing harm upon me, then do not delay it even the blink of an eye; that is because Hud was fully confident that no harm would reach him from them or from their gods.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:57",
+   "ar": "فإن تُعرضوا عما أدعوكم إليه من توحيد الله وإخلاص العبادة له فقد أبلغتكم رسالة ربي إليكم، وقامت عليكم الحجة، وحيث لم تؤمنوا بالله فسيهلككم ويأتي بقوم آخرين يخلفونكم في دياركم وأموالكم، ويخلصون لله العبادة، ولا تضرونه شيئًا، إن ربي على كل شيء حفيظ، فهو الذي يحفظني من أن تنالوني بسوء.",
+   "sentences": [
+    "To idan kun bijire wa abin da nake kiran ku zuwa gare shi na tauhidin Allah da tsarkake masa bauta, haƙĩƙa na isar muku da saƙon Ubangijina zuwa gare ku, kuma hujja ta tabbata a kanku; tun da ba ku yi ĩmãni da Allah ba, zai halaka ku, Ya kawo wasu mutane waɗanda za su maye gurbinku a gidajenku da dukiyoyinku, suna tsarkake wa Allah bauta; “Kuma bã ku cũtar Sa da kõme. Lalle Ubangijina a kan dukkan kõme, Matsari ne” [Sũrar Hũd 11:57, ma'anar Alƙur'ãni ta Gummi], domin Shi ne Yake kiyaye ni daga ku same ni da wani mummunan abu."
+   ],
+   "text": "To idan kun bijire wa abin da nake kiran ku zuwa gare shi na tauhidin Allah da tsarkake masa bauta, haƙĩƙa na isar muku da saƙon Ubangijina zuwa gare ku, kuma hujja ta tabbata a kanku; tun da ba ku yi ĩmãni da Allah ba, zai halaka ku, Ya kawo wasu mutane waɗanda za su maye gurbinku a gidajenku da dukiyoyinku, suna tsarkake wa Allah bauta; “Kuma bã ku cũtar Sa da kõme. Lalle Ubangijina a kan dukkan kõme, Matsari ne” [Sũrar Hũd 11:57, ma'anar Alƙur'ãni ta Gummi], domin Shi ne Yake kiyaye ni daga ku same ni da wani mummunan abu.",
+   "backSentences": [
+    "So if you turn away from what I call you to of the oneness of Allah and making worship sincerely His, I have conveyed to you the message of my Lord to you, and the proof stands against you; since you did not believe in Allah, He will destroy you and bring other people who will take your place in your homes and your wealth, making worship sincerely Allah's; \"And you do not harm Him in anything. Indeed my Lord is a Keeper over everything\" [11:57, translation of the meanings by Gummi], for He is the One who protects me from your reaching me with any harm."
+   ],
+   "backTranslation": "So if you turn away from what I call you to of the oneness of Allah and making worship sincerely His, I have conveyed to you the message of my Lord to you, and the proof stands against you; since you did not believe in Allah, He will destroy you and bring other people who will take your place in your homes and your wealth, making worship sincerely Allah's; \"And you do not harm Him in anything. Indeed my Lord is a Keeper over everything\" [11:57, translation of the meanings by Gummi], for He is the One who protects me from your reaching me with any harm.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:57",
+     "sura": 11,
+     "aya": 57,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma bã ku cũtar Sa da kõme. Lalle Ubangijina a kan dukkan kõme, Matsari ne",
+     "ar": "وَلَا تَضُرُّونَهُ شَيْئًا ۚ إِنَّ رَبِّي عَلَىٰ كُلِّ شَيْءٍ حَفِيظٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:58",
+   "ar": "ولما جاء أمرنا بعذاب قوم هود نجَّينا منه هودًا والمؤمنين بفضل منَّا عليهم ورحمة، ونجَّيناهم من عذاب شديد أحله الله بعادٍ فأصبحوا لا يُرى إلا مساكنُهم.",
+   "sentences": [
+    "Kuma a lokacin da umurninMu na azabar mutanen Hũdu ya zo, Muka tseratar da Hũdu da mũminai daga gare ta, saboda falala daga gare Mu a kansu da rahama, kuma Muka tseratar da su daga azaba mai tsanani wadda Allah Ya saukar wa Ãdãwa, sai suka wayi gari ba a ganin kõme sai gidajensu."
+   ],
+   "text": "Kuma a lokacin da umurninMu na azabar mutanen Hũdu ya zo, Muka tseratar da Hũdu da mũminai daga gare ta, saboda falala daga gare Mu a kansu da rahama, kuma Muka tseratar da su daga azaba mai tsanani wadda Allah Ya saukar wa Ãdãwa, sai suka wayi gari ba a ganin kõme sai gidajensu.",
+   "backSentences": [
+    "And when Our command of the punishment of Hud's people came, We saved Hud and the believers from it, by a favour from Us upon them and mercy, and We saved them from a severe punishment which Allah brought down upon 'Ad, so they became such that nothing was seen but their dwellings."
+   ],
+   "backTranslation": "And when Our command of the punishment of Hud's people came, We saved Hud and the believers from it, by a favour from Us upon them and mercy, and We saved them from a severe punishment which Allah brought down upon 'Ad, so they became such that nothing was seen but their dwellings.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:59",
+   "ar": "وتلك عاد كفروا بآيات الله وعصَوا رسله، وأطاعوا أمر كل مستكبر على الله لا يقبل الحق ولا يُذْعن له.",
+   "sentences": [
+    "Waɗannan su ne Ãdãwa: sun kafirta da ayoyin Allah, sun saɓa wa ManzanninSa, kuma sun bi umurnin duk wani mai girman kai a kan Allah, wanda ba ya karɓar gaskiya, kuma ba ya miƙa wuya gare ta."
+   ],
+   "text": "Waɗannan su ne Ãdãwa: sun kafirta da ayoyin Allah, sun saɓa wa ManzanninSa, kuma sun bi umurnin duk wani mai girman kai a kan Allah, wanda ba ya karɓar gaskiya, kuma ba ya miƙa wuya gare ta.",
+   "backSentences": [
+    "And those were 'Ad: they disbelieved in the signs of Allah and disobeyed His messengers, and obeyed the command of every one who was arrogant against Allah, who does not accept the truth nor yield to it."
+   ],
+   "backTranslation": "And those were 'Ad: they disbelieved in the signs of Allah and disobeyed His messengers, and obeyed the command of every one who was arrogant against Allah, who does not accept the truth nor yield to it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:60",
+   "ar": "وأُتبعوا في هذه الدنيا لعنة من الله وسخطًا منه يوم القيامة. ألا إن عادًا جحدوا ربهم وكذَّبوا رسله. ألا بُعْدًا وهلاكًا لعاد قوم هود؛ بسبب شركهم وكفرهم نعمة ربهم.",
+   "sentences": [
+    "Kuma an biyar musu da la'ana daga Allah a cikin wannan dũniya, da fushi daga gare Shi a Ranar Ƙiyãma.",
+    "Ku saurara, lalle Ãdãwa sun yi musun Ubangijinsu, kuma sun ƙaryata ManzanninSa.",
+    "“To, Nĩsa ya tabbata ga Ãdãwa, mutãnen Hũdu!” [Sũrar Hũd 11:60, ma'anar Alƙur'ãni ta Gummi] – nisa daga rahama da halaka –;",
+    "saboda shirkinsu da kafircinsu ga ni'imar Ubangijinsu."
+   ],
+   "text": "Kuma an biyar musu da la'ana daga Allah a cikin wannan dũniya, da fushi daga gare Shi a Ranar Ƙiyãma. Ku saurara, lalle Ãdãwa sun yi musun Ubangijinsu, kuma sun ƙaryata ManzanninSa. “To, Nĩsa ya tabbata ga Ãdãwa, mutãnen Hũdu!” [Sũrar Hũd 11:60, ma'anar Alƙur'ãni ta Gummi] – nisa daga rahama da halaka –; saboda shirkinsu da kafircinsu ga ni'imar Ubangijinsu.",
+   "backSentences": [
+    "And they were followed in this world by a curse from Allah, and by anger from Him on the Day of Resurrection.",
+    "Listen, indeed 'Ad denied their Lord and belied His messengers.",
+    "\"So, may distance be the lot of 'Ad, the people of Hud\" [11:60, translation of the meanings by Gummi] – distance from mercy, and destruction –;",
+    "because of their associating partners and their ingratitude for the blessing of their Lord."
+   ],
+   "backTranslation": "And they were followed in this world by a curse from Allah, and by anger from Him on the Day of Resurrection. Listen, indeed 'Ad denied their Lord and belied His messengers. \"So, may distance be the lot of 'Ad, the people of Hud\" [11:60, translation of the meanings by Gummi] – distance from mercy, and destruction –; because of their associating partners and their ingratitude for the blessing of their Lord.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:60",
+     "sura": 11,
+     "aya": 60,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "To, Nĩsa ya tabbata ga Ãdãwa, mutãnen Hũdu!",
+     "ar": "أَلَا بُعْدًا لِّعَادٍ قَوْمِ هُودٍ",
+     "edge": "رَبَّهُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:61",
+   "ar": "وأرسلنا إلى ثمود أخاهم صالحًا، فقال لهم: يا قوم اعبدوا الله وحده ليس لكم من إله يستحق العبادة غيره جل وعلا، فأخلصوا له العبادة، هو الذي بدأ خَلْقكم من الأرض بخلق أبيكم آدم منها، وجعلكم عُمَّارا لها، فاسألوه أن يغفر لكم ذنوبكم، وارجعوا إليه بالتوبة النصوح. إن ربي قريب لمن أخلص له العبادة، ورغب إليه في التوبة، مجيب له إذا دعاه.",
+   "sentences": [
+    "Kuma Mun aika zuwa ga Samũdãwa ɗan'uwansu Sãlihu, sai ya ce musu: Ya mutanena, ku bauta wa Allah shi kaɗai; ba ku da wani abin bauta wanda ya cancanci bauta fãce Shi – Mai girma da ɗaukaka –, saboda haka ku tsarkake masa bauta; Shi ne Ya fara halittarku daga ƙasa ta halittar ubanku Ãdamu daga gare ta, kuma Ya sanya ku masu raya ta; saboda haka ku roƙe Shi Ya gafarta muku zunubanku, kuma ku koma zuwa gare Shi da tuba ta gaskiya.",
+    "Lalle Ubangijina na kusa ga wanda ya tsarkake masa bauta, ya kuma yi kwaɗayin tuba zuwa gare Shi, kuma Yana amsa masa idan ya roƙe Shi."
+   ],
+   "text": "Kuma Mun aika zuwa ga Samũdãwa ɗan'uwansu Sãlihu, sai ya ce musu: Ya mutanena, ku bauta wa Allah shi kaɗai; ba ku da wani abin bauta wanda ya cancanci bauta fãce Shi – Mai girma da ɗaukaka –, saboda haka ku tsarkake masa bauta; Shi ne Ya fara halittarku daga ƙasa ta halittar ubanku Ãdamu daga gare ta, kuma Ya sanya ku masu raya ta; saboda haka ku roƙe Shi Ya gafarta muku zunubanku, kuma ku koma zuwa gare Shi da tuba ta gaskiya. Lalle Ubangijina na kusa ga wanda ya tsarkake masa bauta, ya kuma yi kwaɗayin tuba zuwa gare Shi, kuma Yana amsa masa idan ya roƙe Shi.",
+   "backSentences": [
+    "And We sent to Thamud their brother Salih, and he said to them: O my people, worship Allah alone; you have no god deserving worship other than Him – Majestic and Exalted is He –, so make worship sincerely His; He it is who began your creation from the earth by creating your father Adam from it, and made you its builders; so ask Him to forgive you your sins, and return to Him with sincere repentance.",
+    "Indeed my Lord is near to whoever makes worship sincerely His and longs to repent to Him, and He answers him when he calls on Him."
+   ],
+   "backTranslation": "And We sent to Thamud their brother Salih, and he said to them: O my people, worship Allah alone; you have no god deserving worship other than Him – Majestic and Exalted is He –, so make worship sincerely His; He it is who began your creation from the earth by creating your father Adam from it, and made you its builders; so ask Him to forgive you your sins, and return to Him with sincere repentance. Indeed my Lord is near to whoever makes worship sincerely His and longs to repent to Him, and He answers him when he calls on Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:12:1",
    "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
