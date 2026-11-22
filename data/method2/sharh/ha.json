@@ -7920,6 +7920,548 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "4217:sharh",
+   "hadith": "4217",
+   "field": "sharh",
+   "ar": "أكثر الله عز وجل من إنزال الوحي على رسول الله صلى الله عليه وسلم قبل وفاته؛ حتى تكمل الشريعة؛ حتى توفي الرسول صلى الله عليه وسلم في وقت كثرة نزوله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4217",
+   "sentences": [
+    "Allah Mai girma da ɗaukaka Ya yawaita saukar da «الوحي على رسول الله صلى الله عليه وسلم قبل وفاته»;",
+    "domin shari'a ta cika;",
+    "har Manzo tsira da amincin Allah su tabbata agare shi ya rasu a lokacin da saukarsa ta yawaita."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Allah Mai girma da ɗaukaka Ya yawaita saukar da «الوحي على رسول الله صلى الله عليه وسلم قبل وفاته»; domin shari'a ta cika; har Manzo tsira da amincin Allah su tabbata agare shi ya rasu a lokacin da saukarsa ta yawaita.",
+   "backSentences": [
+    "Allah, Mighty and Majestic, increased the sending down of «الوحي على رسول الله صلى الله عليه وسلم قبل وفاته»;",
+    "so that the Sharia would be complete;",
+    "until the Messenger, may Allah's peace and blessings be upon him, died at a time when its coming down was abundant."
+   ],
+   "backTranslation": "Allah, Mighty and Majestic, increased the sending down of «الوحي على رسول الله صلى الله عليه وسلم قبل وفاته»; so that the Sharia would be complete; until the Messenger, may Allah's peace and blessings be upon him, died at a time when its coming down was abundant.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "الوحي على رسول الله صلى الله عليه وسلم قبل وفاته"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4217:benefits",
+   "hadith": "4217",
+   "field": "benefits",
+   "ar": [
+    "تكامل نزول الوحي قبل وفاته -صلى الله عليه وسلم-.",
+    "تتابع الوحي في آخر الرسالة بخلاف أولها حين انقطع فترة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4217",
+   "sentences": [
+    "Cikar saukar wahayi kafin rasuwarsa tsira da amincin Allah su tabbata agare shi.",
+    "Jerin saukar wahayi a ƙarshen aikensa, saɓanin farkonsa lokacin da ya yanke na wani lokaci."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Cikar saukar wahayi kafin rasuwarsa tsira da amincin Allah su tabbata agare shi.",
+    "Jerin saukar wahayi a ƙarshen aikensa, saɓanin farkonsa lokacin da ya yanke na wani lokaci."
+   ],
+   "backSentences": [
+    "The completion of the coming down of revelation before his death, may Allah's peace and blessings be upon him.",
+    "The succession of revelation at the end of his mission, unlike its beginning, when it stopped for a period."
+   ],
+   "backTranslation": "The completion of the coming down of revelation before his death, may Allah's peace and blessings be upon him. The succession of revelation at the end of his mission, unlike its beginning, when it stopped for a period.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4219:sharh",
+   "hadith": "4219",
+   "field": "sharh",
+   "ar": "عن جبلة بن سحيم قال: أصابنا عام قحط مع ابن الزبير رضي الله عنهما ، فأعطانا تمرا، فكان ابن عمر رضي الله عنهما يمر بنا ونحن نأكل، فيخبرنا أن النبي صلى الله عليه وسلم نهى أن يقرن الرجل بين التمرتين ونحوهما مما يؤكل أفرادا، إذا كان مع جماعة إلا بإذن أصحابه.\nفالشيء الذي جرت العادة أن يؤكل واحدة واحدة، كالتمر إذا كان معك جماعة فلا تأكل تمرتين في لقمة واحدة؛ لأن هذا يضر بإخوانك الذين معك، فلا تأكل أكثر منهم إلا إذا استأذنت، وقلت: تأذنون لي أن آكل تمرتين في آن واحد، فإن أذنوا لك فلا بأس.\nملحوظة: في صحيح البخاري: فرزقنا بأربع فتحات، والفاعل ابن الزبير، والمعنى أعطانا، وفي رواية البيهقي: فرزقنا بضم الراء بالبناء للمجهول، ويحتمل الرازق الله تعالى .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4219",
+   "sentences": [
+    "«عن جبلة بن سحيم قال: أصابنا عام» na fari tare da Ibnu Zubair Allah ya yarda da su, sai ya ba mu dabino, sai Ibnu Umar Allah ya yarda da su ya kasance yana wucewa ta wurinmu muna cin abinci, sai ya ba mu labari cewa Annabi tsira da amincin Allah su tabbata agare shi ya hana mutum ya haɗa dabino biyu da makamantansu daga abin da ake ci ɗaya-ɗaya, idan yana tare da jama'a, sai da izinin abokansa.",
+    "Abin da al'ada ta gudana a kai cewa ana cinsa ɗaya bayan ɗaya, kamar dabino, idan kana tare da jama'a to kada ka ci dabino biyu a loma ɗaya;",
+    "domin wannan yana cutar da 'yan'uwanka da ke tare da kai, don haka kada ka ci fiye da su sai idan ka nemi izini, ka ce: Shin za ku yi min izini in ci dabino biyu a lokaci ɗaya, idan sun yi maka izini to babu laifi.",
+    "Lura: a cikin Sahihul Bukhari: «فرزقنا» da fataha huɗu, mai aikatawa kuma shi ne Ibnu Zubair, ma'anar kuma ita ce: ya ba mu; a riwayar Baihaƙi kuma: «فرزقنا» da rufin harafin Ra, a ginin wanda ba a ambaci mai aikatawa ba, kuma yana yiwuwa mai arzutawa shi ne Allah Maɗaukakin sarki."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": "«عن جبلة بن سحيم قال: أصابنا عام» na fari tare da Ibnu Zubair Allah ya yarda da su, sai ya ba mu dabino, sai Ibnu Umar Allah ya yarda da su ya kasance yana wucewa ta wurinmu muna cin abinci, sai ya ba mu labari cewa Annabi tsira da amincin Allah su tabbata agare shi ya hana mutum ya haɗa dabino biyu da makamantansu daga abin da ake ci ɗaya-ɗaya, idan yana tare da jama'a, sai da izinin abokansa.\n\nAbin da al'ada ta gudana a kai cewa ana cinsa ɗaya bayan ɗaya, kamar dabino, idan kana tare da jama'a to kada ka ci dabino biyu a loma ɗaya; domin wannan yana cutar da 'yan'uwanka da ke tare da kai, don haka kada ka ci fiye da su sai idan ka nemi izini, ka ce: Shin za ku yi min izini in ci dabino biyu a lokaci ɗaya, idan sun yi maka izini to babu laifi.\n\nLura: a cikin Sahihul Bukhari: «فرزقنا» da fataha huɗu, mai aikatawa kuma shi ne Ibnu Zubair, ma'anar kuma ita ce: ya ba mu; a riwayar Baihaƙi kuma: «فرزقنا» da rufin harafin Ra, a ginin wanda ba a ambaci mai aikatawa ba, kuma yana yiwuwa mai arzutawa shi ne Allah Maɗaukakin sarki.",
+   "backSentences": [
+    "«عن جبلة بن سحيم قال: أصابنا عام» of drought with Ibn al-Zubayr, may Allah be pleased with them, and he gave us dates; and Ibn Umar, may Allah be pleased with them, would pass by us while we were eating, and he told us that the Prophet, may Allah's peace and blessings be upon him, forbade a man to join two dates and the like of what is eaten one by one, when he is with a group, except with the permission of his companions.",
+    "What custom has it that it is eaten one by one, such as dates: if you are with a group, do not eat two dates in one mouthful;",
+    "because this harms your brothers who are with you, so do not eat more than them unless you ask permission and say: Will you permit me to eat two dates at once? If they permit you, there is no harm.",
+    "Note: in Sahih al-Bukhari: «فرزقنا» with four fathas, the doer being Ibn al-Zubayr, and the meaning is: he gave us; and in al-Bayhaqi's narration: «فرزقنا» with a damma on the letter Ra, in the form whose doer is not named, and the provider may be Allah the Exalted."
+   ],
+   "backTranslation": "«عن جبلة بن سحيم قال: أصابنا عام» of drought with Ibn al-Zubayr, may Allah be pleased with them, and he gave us dates; and Ibn Umar, may Allah be pleased with them, would pass by us while we were eating, and he told us that the Prophet, may Allah's peace and blessings be upon him, forbade a man to join two dates and the like of what is eaten one by one, when he is with a group, except with the permission of his companions. What custom has it that it is eaten one by one, such as dates: if you are with a group, do not eat two dates in one mouthful; because this harms your brothers who are with you, so do not eat more than them unless you ask permission and say: Will you permit me to eat two dates at once? If they permit you, there is no harm. Note: in Sahih al-Bukhari: «فرزقنا» with four fathas, the doer being Ibn al-Zubayr, and the meaning is: he gave us; and in al-Bayhaqi's narration: «فرزقنا» with a damma on the letter Ra, in the form whose doer is not named, and the provider may be Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "عن جبلة بن سحيم قال: أصابنا عام",
+    "فرزقنا"
+   ],
+   "keptMore": [
+    {
+     "ar": "فرزقنا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4219:benefits",
+   "hadith": "4219",
+   "field": "benefits",
+   "ar": [
+    "الاجتماع على الطعام سنة ممدوحة، وفيه بركة بخلاف الفُرقة.",
+    "جواز مراقبة العلماء لمن دونهم لتعليمهم السنة.",
+    "تحريم ظلم الآخرين في الأكل والشرب وكافة شؤون الحياة.",
+    "كراهة القران في الطعام من غير إذن لمن يأكل معهم لما فيه من ظلم لرفيقه.",
+    "قال العلماء: إن كان يعلم رضا الشركاء بقرنه بينهما جاز، والنهي عن القرآن من حسن الأدب في الأكل."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4219",
+   "sentences": [
+    "Taruwa a kan abinci Sunna ce abar yabo, kuma akwai albarka a cikinta saɓanin rarrabuwa.",
+    "Halaccin malamai su sa ido a kan waɗanda ke ƙasa da su domin koya musu Sunna.",
+    "Haramcin zaluntar wasu a ci da sha da dukkan al'amuran rayuwa.",
+    "Ƙyamar haɗa dabino biyu a cikin abinci ba tare da izinin waɗanda ake ci tare da su ba, saboda abin da ke cikinsa na zaluntar abokinsa.",
+    "Malamai sun ce: idan ya san yardar abokan tarayya da haɗawarsa a tsakaninsu to ya halatta, kuma hana haɗawa yana daga kyawawan ladubban cin abinci."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Taruwa a kan abinci Sunna ce abar yabo, kuma akwai albarka a cikinta saɓanin rarrabuwa.",
+    "Halaccin malamai su sa ido a kan waɗanda ke ƙasa da su domin koya musu Sunna.",
+    "Haramcin zaluntar wasu a ci da sha da dukkan al'amuran rayuwa.",
+    "Ƙyamar haɗa dabino biyu a cikin abinci ba tare da izinin waɗanda ake ci tare da su ba, saboda abin da ke cikinsa na zaluntar abokinsa.",
+    "Malamai sun ce: idan ya san yardar abokan tarayya da haɗawarsa a tsakaninsu to ya halatta, kuma hana haɗawa yana daga kyawawan ladubban cin abinci."
+   ],
+   "backSentences": [
+    "Gathering over food is a praised Sunnah, and there is blessing in it, unlike separation.",
+    "The permissibility of scholars watching over those below them to teach them the Sunnah.",
+    "The prohibition of wronging others in eating, drinking and all matters of life.",
+    "The dislike of joining two dates in food without the permission of those one eats with, because of the wrong to one's companion in it.",
+    "The scholars said: if he knows his partners are pleased with his joining them, it is permitted, and the forbidding of joining is part of good manners in eating."
+   ],
+   "backTranslation": "Gathering over food is a praised Sunnah, and there is blessing in it, unlike separation. The permissibility of scholars watching over those below them to teach them the Sunnah. The prohibition of wronging others in eating, drinking and all matters of life. The dislike of joining two dates in food without the permission of those one eats with, because of the wrong to one's companion in it. The scholars said: if he knows his partners are pleased with his joining them, it is permitted, and the forbidding of joining is part of good manners in eating.",
+   "glossaryTerms": [
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.quran": "«القرآن» in benefit 5 is a slip in the Arabic for «القِران», joining two dates in one mouthful (the subject of the hadith and of benefit 4), not the Quran: rendered «haɗawa»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4232:sharh",
+   "hadith": "4232",
+   "field": "sharh",
+   "ar": "يخبر حذيفة رضي الله عنه أنه يُؤتى برجل من عباد الله تعالى يوم القيامة آتاه الله مالًا، فيسأله ربه عن ماله: ماذا عمل به ؟ قال: أي حذيفة رضي الله عنه : \"ولَا يَكْتُمُونَ اللهَ حَدِيثًا\" أي: لا يستطيعون إخفاء شيء عن الله تعالى يوم القيامة، كما قال تعالى: (يوم تشهد عليهم ألسنتهم وأيديهم وأرجلهم بما كانوا يعملون). \"قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس\" أي: أعَامل الناس بالبيوع والمداينة وكان مما اتصفت به من أخلاق: الجواز، ثم فسره بقوله: \"فكنت أَتَيَسَّرُ على المُوسِرِ\" أي: أُسَهِّل عليه وأقبل منه ما جاء مع نقص يسير. \"وأنْظِر المُعْسِر\" أي: أصبر على المُعْسِر، فلا أطالبه وأفسح له في الأجل. فقال الله تعالى: \"أنا أحَقُّ بِذَا مِنك\" أي: فما دمت قد تجاوزت عن عبادي وتخلقت بخلقي، فنحن أحق بالتجاوز والعفو عنك. \"تَجَاوزُوا عن عَبْدِي\"\nأي: عفا الله عنه، وغَفَر له ما كان من سيئاته، بسبب عفوه وسماحته وحسن معاملته لعباد الله تعالى، وهل جزاء الإحسان إلا الإحسان. \"فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم .\" والمعنى: أنهما سمعا ما حدث به حذيفة رضي الله عنه من النبي صلى الله عليه وسلم كما حدث به حذيفة رضي الله عنه من غير زيادة ولا نقص.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4232",
+   "sentences": [
+    "Huzaifa Allah Ya yarda da shi yana ba da labari cewa za a zo da wani mutum daga cikin bayin Allah Maɗaukakin sarki a ranar Alkiyama wanda Allah Ya ba shi dukiya, sai Ubangijinsa Ya tambaye shi game da dukiyarsa: me ya aikata da ita?",
+    "Huzaifa Allah Ya yarda da shi ya ce: «ولَا يَكْتُمُونَ اللهَ حَدِيثًا», wato: ba za su iya ɓoye wa Allah Maɗaukakin sarki komai ba a ranar Alkiyama, kamar yadda Maɗaukakin sarki Ya ce: \"A rãnar da harsunansu da hannãyensu, da ƙafãfunsu suke bãyar da shaida a kansu, game da abin da suka kasance sunã aikatãwa.\" [24:24].",
+    "Mutumin: «قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس», wato: ina mu'amala da mutane ta hanyar saye da sayarwa da bashi, kuma daga cikin halayen da na siffantu da su akwai sassauci, sannan ya fassara shi da faɗinsa: «فكنت أَتَيَسَّرُ على المُوسِرِ», wato: ina sauƙaƙa masa kuma ina karɓar abin da ya zo da shi ko da da ɗan tawaya.",
+    "Ya ƙara da cewa: «وأنْظِر المُعْسِر», wato: ina haƙuri da wanda yake cikin ƙunci, ba na matsa masa, kuma ina ƙara masa wa'adi.",
+    "Sai Allah Maɗaukakin sarki Ya ce: «أنا أحَقُّ بِذَا مِنك», wato: tun da ka yafe wa bayina kuma ka yi irin halina, to Mu ne Mafi cancanta da yafiya da afuwa a gare ka.",
+    "Allah Ya ce: «تَجَاوزُوا عن عَبْدِي»",
+    "Wato: Allah Ya yafe masa, kuma Ya gafarta masa abin da ya kasance na munanan ayyukansa, saboda yafiyarsa da sassaucinsa da kyakkyawar mu'amalarsa da bayin Allah Maɗaukakin sarki, kuma \"Shin, kyautatãwa nã da wani sakamako? (Ã'aha) fãce kyautatãwa.\" [55:60].",
+    "«فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم». Ma'anar ita ce: su biyun sun ji abin da Huzaifa Allah Ya yarda da shi ya ba da labarinsa daga Annabi tsira da amincin Allah su tabbata agare shi kamar yadda Huzaifa Allah Ya yarda da shi ya ba da labarinsa, ba tare da ƙari ko ragi ba."
+   ],
+   "breaks": [
+    0,
+    6
+   ],
+   "text": "Huzaifa Allah Ya yarda da shi yana ba da labari cewa za a zo da wani mutum daga cikin bayin Allah Maɗaukakin sarki a ranar Alkiyama wanda Allah Ya ba shi dukiya, sai Ubangijinsa Ya tambaye shi game da dukiyarsa: me ya aikata da ita? Huzaifa Allah Ya yarda da shi ya ce: «ولَا يَكْتُمُونَ اللهَ حَدِيثًا», wato: ba za su iya ɓoye wa Allah Maɗaukakin sarki komai ba a ranar Alkiyama, kamar yadda Maɗaukakin sarki Ya ce: \"A rãnar da harsunansu da hannãyensu, da ƙafãfunsu suke bãyar da shaida a kansu, game da abin da suka kasance sunã aikatãwa.\" [24:24]. Mutumin: «قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس», wato: ina mu'amala da mutane ta hanyar saye da sayarwa da bashi, kuma daga cikin halayen da na siffantu da su akwai sassauci, sannan ya fassara shi da faɗinsa: «فكنت أَتَيَسَّرُ على المُوسِرِ», wato: ina sauƙaƙa masa kuma ina karɓar abin da ya zo da shi ko da da ɗan tawaya. Ya ƙara da cewa: «وأنْظِر المُعْسِر», wato: ina haƙuri da wanda yake cikin ƙunci, ba na matsa masa, kuma ina ƙara masa wa'adi. Sai Allah Maɗaukakin sarki Ya ce: «أنا أحَقُّ بِذَا مِنك», wato: tun da ka yafe wa bayina kuma ka yi irin halina, to Mu ne Mafi cancanta da yafiya da afuwa a gare ka. Allah Ya ce: «تَجَاوزُوا عن عَبْدِي»\n\nWato: Allah Ya yafe masa, kuma Ya gafarta masa abin da ya kasance na munanan ayyukansa, saboda yafiyarsa da sassaucinsa da kyakkyawar mu'amalarsa da bayin Allah Maɗaukakin sarki, kuma \"Shin, kyautatãwa nã da wani sakamako? (Ã'aha) fãce kyautatãwa.\" [55:60]. «فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم». Ma'anar ita ce: su biyun sun ji abin da Huzaifa Allah Ya yarda da shi ya ba da labarinsa daga Annabi tsira da amincin Allah su tabbata agare shi kamar yadda Huzaifa Allah Ya yarda da shi ya ba da labarinsa, ba tare da ƙari ko ragi ba.",
+   "backSentences": [
+    "Hudhayfah, may Allah be pleased with him, tells that on the Day of Resurrection a man from among the servants of Allah the Exalted, to whom Allah had given wealth, will be brought, and his Lord will ask him about his wealth: what did he do with it?",
+    "Hudhayfah, may Allah be pleased with him, said: «ولَا يَكْتُمُونَ اللهَ حَدِيثًا», that is: they cannot hide anything from Allah the Exalted on the Day of Resurrection, as the Exalted said: \"On the day their tongues, their hands and their feet bear witness against them about what they used to do.\" [24:24].",
+    "The man: «قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس», that is: I dealt with people by buying, selling and lending, and among the traits I was known by was leniency; then he explained it by saying: «فكنت أَتَيَسَّرُ على المُوسِرِ», that is: I made things easy for him and accepted from him what he brought even with a small shortfall.",
+    "He added: «وأنْظِر المُعْسِر», that is: I am patient with the one in hardship, I do not press him, and I extend his term.",
+    "Then Allah the Exalted said: «أنا أحَقُّ بِذَا مِنك», that is: since you pardoned My servants and took on My trait, We are more entitled to pardon and forgive you.",
+    "Allah said: «تَجَاوزُوا عن عَبْدِي»",
+    "That is: Allah pardoned him and forgave him the bad deeds he had, because of his pardoning, his leniency and his good dealing with the servants of Allah the Exalted, and \"Is the reward for good anything (no) but good?\" [55:60].",
+    "«فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم». The meaning is: the two of them heard what Hudhayfah, may Allah be pleased with him, narrated from the Prophet, may Allah's peace and blessings be upon him, just as Hudhayfah, may Allah be pleased with him, narrated it, without addition or omission."
+   ],
+   "backTranslation": "Hudhayfah, may Allah be pleased with him, tells that on the Day of Resurrection a man from among the servants of Allah the Exalted, to whom Allah had given wealth, will be brought, and his Lord will ask him about his wealth: what did he do with it? Hudhayfah, may Allah be pleased with him, said: «ولَا يَكْتُمُونَ اللهَ حَدِيثًا», that is: they cannot hide anything from Allah the Exalted on the Day of Resurrection, as the Exalted said: \"On the day their tongues, their hands and their feet bear witness against them about what they used to do.\" [24:24]. The man: «قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس», that is: I dealt with people by buying, selling and lending, and among the traits I was known by was leniency; then he explained it by saying: «فكنت أَتَيَسَّرُ على المُوسِرِ», that is: I made things easy for him and accepted from him what he brought even with a small shortfall. He added: «وأنْظِر المُعْسِر», that is: I am patient with the one in hardship, I do not press him, and I extend his term. Then Allah the Exalted said: «أنا أحَقُّ بِذَا مِنك», that is: since you pardoned My servants and took on My trait, We are more entitled to pardon and forgive you. Allah said: «تَجَاوزُوا عن عَبْدِي» That is: Allah pardoned him and forgave him the bad deeds he had, because of his pardoning, his leniency and his good dealing with the servants of Allah the Exalted, and \"Is the reward for good anything (no) but good?\" [55:60]. «فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم». The meaning is: the two of them heard what Hudhayfah, may Allah be pleased with him, narrated from the Prophet, may Allah's peace and blessings be upon him, just as Hudhayfah, may Allah be pleased with him, narrated it, without addition or omission.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.qiyamah",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "ولَا يَكْتُمُونَ اللهَ حَدِيثًا",
+    "قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس",
+    "فكنت أَتَيَسَّرُ على المُوسِرِ",
+    "وأنْظِر المُعْسِر",
+    "أنا أحَقُّ بِذَا مِنك",
+    "تَجَاوزُوا عن عَبْدِي",
+    "فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "يوم تشهد عليهم ألسنتهم وأيديهم وأرجلهم بما كانوا يعملون",
+     "sura": 24,
+     "aya": 24,
+     "whole": true,
+     "sourceKey": "hausa_gummi",
+     "text": "A rãnar da harsunansu da hannãyensu, da ƙafãfunsu suke bãyar da shaida a kansu, game da abin da suka kasance sunã aikatãwa."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4239:sharh",
+   "hadith": "4239",
+   "field": "sharh",
+   "ar": "تخبر عائشة رضي الله عنها أن النبي صلى الله عليه وسلم توفي وما في بيتها إلا شطر شعير، ومعناه: شيء من شعير، كما فسره الترمذي، فظلت تأكل من الشعير الذي تركه صلى الله عليه وسلم زمنًا، فلما وزنته نفد، وهذا دليل على استمرار بركته صلى الله عليه وسلم في ذلك الطعام القليل، مع عدم الكيل الدال على التوكل، فالكيل عند المبايعة مطلوب من أجل تعلق حق المتابعين، أما الكيل عند الإنفاق فغير مستحب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4239",
+   "sentences": [
+    "A'isha Allah ya yarda da ita tana ba da labari cewa Annabi tsira da amincin Allah su tabbata agare shi ya rasu kuma babu komai a ɗakinta «إلا شطر شعير», ma'anarsa kuma: wani abu na sha'ir, kamar yadda Tirmizi ya fassara shi, sai ta ci gaba da cin sha'ir ɗin da ya bari tsira da amincin Allah su tabbata agare shi na wani lokaci, da ta auna shi sai ya ƙare; wannan kuma dalili ne a kan ci gaban albarkarsa tsira da amincin Allah su tabbata agare shi a cikin wannan ɗan abinci, tare da rashin aunawa wanda ke nuna dogaro, domin aunawa a lokacin saye da sayarwa abin nema ne saboda haƙƙin masu saye da sayarwa da ke rataye da shi, amma aunawa a lokacin ciyarwa ba abin so ba ne."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "A'isha Allah ya yarda da ita tana ba da labari cewa Annabi tsira da amincin Allah su tabbata agare shi ya rasu kuma babu komai a ɗakinta «إلا شطر شعير», ma'anarsa kuma: wani abu na sha'ir, kamar yadda Tirmizi ya fassara shi, sai ta ci gaba da cin sha'ir ɗin da ya bari tsira da amincin Allah su tabbata agare shi na wani lokaci, da ta auna shi sai ya ƙare; wannan kuma dalili ne a kan ci gaban albarkarsa tsira da amincin Allah su tabbata agare shi a cikin wannan ɗan abinci, tare da rashin aunawa wanda ke nuna dogaro, domin aunawa a lokacin saye da sayarwa abin nema ne saboda haƙƙin masu saye da sayarwa da ke rataye da shi, amma aunawa a lokacin ciyarwa ba abin so ba ne.",
+   "backSentences": [
+    "A'ishah, may Allah be pleased with her, tells that the Prophet, may Allah's peace and blessings be upon him, died and there was nothing in her room «إلا شطر شعير», and its meaning is: something of barley, as al-Tirmidhi explained it; she went on eating the barley he left, may Allah's peace and blessings be upon him, for a time, and when she measured it, it ran out; this is evidence of the continuance of his blessing, may Allah's peace and blessings be upon him, in that little food, together with not measuring, which shows reliance; for measuring at the time of buying and selling is required because of the right of the buyers and sellers tied to it, but measuring at the time of spending is not liked."
+   ],
+   "backTranslation": "A'ishah, may Allah be pleased with her, tells that the Prophet, may Allah's peace and blessings be upon him, died and there was nothing in her room «إلا شطر شعير», and its meaning is: something of barley, as al-Tirmidhi explained it; she went on eating the barley he left, may Allah's peace and blessings be upon him, for a time, and when she measured it, it ran out; this is evidence of the continuance of his blessing, may Allah's peace and blessings be upon him, in that little food, together with not measuring, which shows reliance; for measuring at the time of buying and selling is required because of the right of the buyers and sellers tied to it, but measuring at the time of spending is not liked.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "إلا شطر شعير"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا شطر شعير",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4239:benefits",
+   "hadith": "4239",
+   "field": "benefits",
+   "ar": [
+    "إعراض النبي -صلى الله عليه وسلم- عن الدنيا وقد دانت له الجزيرة العربية، ومع ذلك فلم يكن في بيت أحب الناس إليه إلا هذا الشيء اليسير من الشعير.",
+    "استحباب الاقتصاد في النفقة.",
+    "من رزقه الله شيئًا، أو أكرمه بكرامة، أو لطف به في أمر، فعليه أن يشكر الله -تعالى-.",
+    "الكيل عند المبايعة مطلوب من أجل تعلق حق المتابعين، أما الكيل عند الإنفاق فغير مستحب؛ لأن الباعث عليه الشح، وقد فني الشعير بعد كيله؛ لأن كيله مناف للتسليم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4239",
+   "sentences": [
+    "Kau da kan Annabi tsira da amincin Allah su tabbata agare shi daga duniya, alhali tsibirin Larabawa ya yi masa biyayya, duk da haka babu komai a ɗakin wadda ta fi kowa soyuwa a gare shi sai wannan ɗan abu kaɗan na sha'ir.",
+    "Kyawun tsakaitawa a cikin ciyarwa.",
+    "Wanda Allah Ya arzuta shi da wani abu, ko Ya girmama shi da wata karama, ko Ya tausaya masa a wani al'amari, to ya wajaba a kansa ya gode wa Allah Maɗaukakin sarki.",
+    "Aunawa a lokacin saye da sayarwa abin nema ne saboda haƙƙin masu saye da sayarwa da ke rataye da shi, amma aunawa a lokacin ciyarwa ba abin so ba ne;",
+    "domin abin da ke sa a yi shi shi ne rowa, kuma sha'ir ɗin ya ƙare bayan an auna shi;",
+    "domin aunawarsa ta saɓa wa miƙa al'amari ga Allah."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Kau da kan Annabi tsira da amincin Allah su tabbata agare shi daga duniya, alhali tsibirin Larabawa ya yi masa biyayya, duk da haka babu komai a ɗakin wadda ta fi kowa soyuwa a gare shi sai wannan ɗan abu kaɗan na sha'ir.",
+    "Kyawun tsakaitawa a cikin ciyarwa.",
+    "Wanda Allah Ya arzuta shi da wani abu, ko Ya girmama shi da wata karama, ko Ya tausaya masa a wani al'amari, to ya wajaba a kansa ya gode wa Allah Maɗaukakin sarki.",
+    "Aunawa a lokacin saye da sayarwa abin nema ne saboda haƙƙin masu saye da sayarwa da ke rataye da shi, amma aunawa a lokacin ciyarwa ba abin so ba ne; domin abin da ke sa a yi shi shi ne rowa, kuma sha'ir ɗin ya ƙare bayan an auna shi; domin aunawarsa ta saɓa wa miƙa al'amari ga Allah."
+   ],
+   "backSentences": [
+    "The Prophet's turning away, may Allah's peace and blessings be upon him, from this world, while the Arabian Peninsula had submitted to him; even so there was nothing in the room of the one dearest of all to him except this little bit of barley.",
+    "The merit of moderation in spending.",
+    "Whoever Allah provides with something, or honours with a mark of honour, or is kind to in a matter, must thank Allah the Exalted.",
+    "Measuring at the time of buying and selling is required because of the right of the buyers and sellers tied to it, but measuring at the time of spending is not liked;",
+    "because what moves one to it is stinginess, and the barley ran out after it was measured;",
+    "because measuring it goes against handing the matter over to Allah."
+   ],
+   "backTranslation": "The Prophet's turning away, may Allah's peace and blessings be upon him, from this world, while the Arabian Peninsula had submitted to him; even so there was nothing in the room of the one dearest of all to him except this little bit of barley. The merit of moderation in spending. Whoever Allah provides with something, or honours with a mark of honour, or is kind to in a matter, must thank Allah the Exalted. Measuring at the time of buying and selling is required because of the right of the buyers and sellers tied to it, but measuring at the time of spending is not liked; because what moves one to it is stinginess, and the barley ran out after it was measured; because measuring it goes against handing the matter over to Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4245:sharh",
+   "hadith": "4245",
+   "field": "sharh",
+   "ar": "قال أبو مسعود رضي الله عنه لما نزلت آية الصدقة: يعني الآية التي فيها الحث على الصدقة قال الحافظ: كأنه يشير إلى قوله تعالى : (خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا) جعل الصحابة رضي الله عنهم يبادرون ويسارعون في بذل الصدقات إلى رسول الله صلى الله عليه وسلم ، كل واحد يحمل بقدرته من الصدقة إلى رسول الله صلى الله عليه وسلم ، فجاء رجل بصدقة كثيرة، وجاء رجل بصدقة قليلة، فكان المنافقون إذا جاء الرجل بالصدقة الكثيرة؛ قالوا: هذا مُراءٍ، ما قصد به وجه الله، وإذا جاء الرجل بالصدقة القليلة؛ قالوا: إن الله غني عنه، وجاء رجل بصاع، قالوا: إن الله غني عن صاعك هذا.\nفأنزل الله عز وجل : (الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم) أي: يعيبون المتطوعين المتصدقين، والذين لا يجدون إلا جهدهم، فهم يلمزون هؤلاء وهؤلاء، (فيسخرون منهم سخر الله منهم ولهم عذاب أليم)، فهم سخروا بالمؤمنين؛ فسخر الله منهم، والعياذ بالله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4245",
+   "sentences": [
+    "Abu Mas'ud Allah Ya yarda da shi ya ce «لما نزلت آية الصدقة»: wato ayar da ke cikinta kwaɗaitarwa a kan sadaka, Hafiz ya ce: kamar yana nuni ne zuwa faɗin Maɗaukakin sarki: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103], sai Sahabbai Allah ya yarda da su suka fara gaggawa da hanzari wajen ba da sadakoki ga Manzon Allah tsira da amincin Allah su tabbata agare shi, kowanne yana ɗauko gwargwadon ikonsa na sadaka zuwa ga Manzon Allah tsira da amincin Allah su tabbata agare shi, sai wani mutum ya zo da sadaka mai yawa, wani mutum kuma ya zo da sadaka kaɗan, sai munafukai idan mutum ya zo da sadaka mai yawa;",
+    "Sai munafukan su ce: wannan mai riya ne, bai nufi yardar Allah da ita ba, idan kuma mutum ya zo da sadaka kaɗan;",
+    "sai su ce: Allah Mawadaci ne daga gare ta, wani mutum kuma ya zo da sa'i guda, sai suka ce: Allah Mawadaci ne daga wannan sa'in naka.",
+    "Sai Allah Mai girma da ɗaukaka Ya saukar da: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», wato: suna aibata masu yin sadaka na nafila, da waɗanda ba sa samun komai sai iyakar ƙoƙarinsu, suna aibata waɗannan da waɗannan, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79], su sun yi izgili ga muminai;",
+    "Sai Allah Ya yi izgili gare su, muna neman tsarin Allah."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Abu Mas'ud Allah Ya yarda da shi ya ce «لما نزلت آية الصدقة»: wato ayar da ke cikinta kwaɗaitarwa a kan sadaka, Hafiz ya ce: kamar yana nuni ne zuwa faɗin Maɗaukakin sarki: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103], sai Sahabbai Allah ya yarda da su suka fara gaggawa da hanzari wajen ba da sadakoki ga Manzon Allah tsira da amincin Allah su tabbata agare shi, kowanne yana ɗauko gwargwadon ikonsa na sadaka zuwa ga Manzon Allah tsira da amincin Allah su tabbata agare shi, sai wani mutum ya zo da sadaka mai yawa, wani mutum kuma ya zo da sadaka kaɗan, sai munafukai idan mutum ya zo da sadaka mai yawa; Sai munafukan su ce: wannan mai riya ne, bai nufi yardar Allah da ita ba, idan kuma mutum ya zo da sadaka kaɗan; sai su ce: Allah Mawadaci ne daga gare ta, wani mutum kuma ya zo da sa'i guda, sai suka ce: Allah Mawadaci ne daga wannan sa'in naka.\n\nSai Allah Mai girma da ɗaukaka Ya saukar da: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», wato: suna aibata masu yin sadaka na nafila, da waɗanda ba sa samun komai sai iyakar ƙoƙarinsu, suna aibata waɗannan da waɗannan, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79], su sun yi izgili ga muminai; Sai Allah Ya yi izgili gare su, muna neman tsarin Allah.",
+   "backSentences": [
+    "Abu Mas'ud, may Allah be pleased with him, said «لما نزلت آية الصدقة»: that is, the ayah in which there is urging to charity; al-Hafiz said: as though he is pointing to the saying of the Exalted: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; then the Companions, may Allah be pleased with them, began to hasten and hurry in giving charities to the Messenger of Allah, may Allah's peace and blessings be upon him, each carrying according to his ability of charity to the Messenger of Allah, may Allah's peace and blessings be upon him; a man came with a large charity, and another man came with a small charity; and the hypocrites, when a man came with a large charity;",
+    "the hypocrites would say: this one is showing off, he did not intend the pleasure of Allah by it; and when a man came with a small charity;",
+    "they would say: Allah is free of need of it; and another man came with one sa', and they said: Allah is free of need of this sa' of yours.",
+    "Then Allah, Mighty and Majestic, sent down: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», that is: they find fault with those who give voluntary charity, and with those who find nothing but the utmost of their effort; they find fault with these and those, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]; they mocked the believers;",
+    "so Allah mocked them; we seek refuge with Allah."
+   ],
+   "backTranslation": "Abu Mas'ud, may Allah be pleased with him, said «لما نزلت آية الصدقة»: that is, the ayah in which there is urging to charity; al-Hafiz said: as though he is pointing to the saying of the Exalted: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; then the Companions, may Allah be pleased with them, began to hasten and hurry in giving charities to the Messenger of Allah, may Allah's peace and blessings be upon him, each carrying according to his ability of charity to the Messenger of Allah, may Allah's peace and blessings be upon him; a man came with a large charity, and another man came with a small charity; and the hypocrites, when a man came with a large charity; the hypocrites would say: this one is showing off, he did not intend the pleasure of Allah by it; and when a man came with a small charity; they would say: Allah is free of need of it; and another man came with one sa', and they said: Allah is free of need of this sa' of yours. Then Allah, Mighty and Majestic, sent down: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», that is: they find fault with those who give voluntary charity, and with those who find nothing but the utmost of their effort; they find fault with these and those, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]; they mocked the believers; so Allah mocked them; we seek refuge with Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لما نزلت آية الصدقة",
+    "الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا",
+     "sura": 9,
+     "aya": 103,
+     "whole": false,
+     "translit": "khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā"
+    },
+    {
+     "ar": "فيسخرون منهم سخر الله منهم ولهم عذاب أليم",
+     "sura": 9,
+     "aya": 79,
+     "whole": false,
+     "translit": "fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "لما نزلت آية الصدقة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4245:benefits",
+   "hadith": "4245",
+   "field": "benefits",
+   "ar": [
+    "مسارعة الصحابة إلى فعل الطاعات، ومجاهدة أنفسهم على ذلك مع قلة ما في أيديهم.",
+    "على المسلم أن يعمل ويخلص عمله لله، ولا يلتفت بعد ذلك إلى المُثَبِّطِين.",
+    "الحث على الصدقة ولو بالشيء اليسير.",
+    "عدم احتقار المعروف وإن كان قليلًا.",
+    "على الإنسان أن يطيع ربه قدر استطاعته، ويتصدق بما يقدر عليه وإن قل، وعليه ألا يلتفت إلى الآخرين من المنافقين وأصحاب الدعايات السيئة.",
+    "فيه ضيق أحوال بعض الصحابة -رضي الله عنهم-.",
+    "مُدافعة الله -عزو جل- للمؤمنين.",
+    "شِدَّة عداوة المنافقين للمؤمنين."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4245",
+   "sentences": [
+    "Gaggawar Sahabbai zuwa aikata ayyukan biyayya, da yaƙi da zukatansu a kan haka duk da ƙarancin abin da ke hannunsu.",
+    "Wajibi ne a kan Musulmi ya yi aiki ya kuma tsarkake aikinsa domin Allah, kuma kada ya kula da masu karya gwiwa bayan haka.",
+    "Kwaɗaitarwa a kan sadaka ko da da ɗan abu kaɗan ne.",
+    "Rashin raina kyakkyawan aiki ko da ya kasance kaɗan ne.",
+    "Wajibi ne a kan mutum ya bi Ubangijinsa gwargwadon ikonsa, ya yi sadaka da abin da zai iya ko da ya yi kaɗan, kuma kada ya kula da waɗansu daga munafukai da masu yaɗa munanan maganganu.",
+    "A cikinsa akwai ƙuncin halin wasu daga cikin Sahabbai Allah ya yarda da su.",
+    "Kare muminai da Allah Mai girma da ɗaukaka Yake yi.",
+    "Tsananin ƙiyayyar munafukai ga muminai."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Gaggawar Sahabbai zuwa aikata ayyukan biyayya, da yaƙi da zukatansu a kan haka duk da ƙarancin abin da ke hannunsu.",
+    "Wajibi ne a kan Musulmi ya yi aiki ya kuma tsarkake aikinsa domin Allah, kuma kada ya kula da masu karya gwiwa bayan haka.",
+    "Kwaɗaitarwa a kan sadaka ko da da ɗan abu kaɗan ne.",
+    "Rashin raina kyakkyawan aiki ko da ya kasance kaɗan ne.",
+    "Wajibi ne a kan mutum ya bi Ubangijinsa gwargwadon ikonsa, ya yi sadaka da abin da zai iya ko da ya yi kaɗan, kuma kada ya kula da waɗansu daga munafukai da masu yaɗa munanan maganganu.",
+    "A cikinsa akwai ƙuncin halin wasu daga cikin Sahabbai Allah ya yarda da su.",
+    "Kare muminai da Allah Mai girma da ɗaukaka Yake yi.",
+    "Tsananin ƙiyayyar munafukai ga muminai."
+   ],
+   "backSentences": [
+    "The Companions' hastening to do acts of obedience, and their striving against themselves for it despite the little in their hands.",
+    "A Muslim must work and make his work sincere for Allah, and not heed those who discourage after that.",
+    "Urging charity, even with a small thing.",
+    "Not belittling a good deed even if it is small.",
+    "A person must obey his Lord as far as he is able, and give in charity what he can even if it is little, and not heed others among the hypocrites and those who spread evil talk.",
+    "In it is the straitened state of some of the Companions, may Allah be pleased with them.",
+    "Allah's defending of the believers, Mighty and Majestic is He.",
+    "The intensity of the hypocrites' enmity towards the believers."
+   ],
+   "backTranslation": "The Companions' hastening to do acts of obedience, and their striving against themselves for it despite the little in their hands. A Muslim must work and make his work sincere for Allah, and not heed those who discourage after that. Urging charity, even with a small thing. Not belittling a good deed even if it is small. A person must obey his Lord as far as he is able, and give in charity what he can even if it is little, and not heed others among the hypocrites and those who spread evil talk. In it is the straitened state of some of the Companions, may Allah be pleased with them. Allah's defending of the believers, Mighty and Majestic is He. The intensity of the hypocrites' enmity towards the believers.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.muslim",
+    "s.ra",
+    "s.sadaqah",
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4252:sharh",
+   "hadith": "4252",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم يسأله أفضل الصدقة، فقال له: أن تتصدق وأنت صحيح البدن شحيح النفس، تخاف من الفقر إن طالت بك حياتك، وتطمع في الغِنى؛ ولا تؤخر الصدقة حتى إذا جاءك الموت وعلمت أنك خارج من الدنيا قلت لفلان كذا من المال صدقة أو وصية، ولفلان كذا من المال صدقة أو وصية؛ وقد كان المال لغيرك الذي يرثك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Wani mutum ya zo wurin Annabi tsira da amincin Allah su tabbata agare shi yana tambayarsa mafificiyar sadaka, sai Annabi ya ce masa: Ka yi sadaka alhali kana da lafiyar jiki kuma zuciyarka tana da rowa, kana tsoron talauci idan rayuwarka ta yi tsawo, kuma kana kwaɗayin wadata;",
+    "Kuma kada ka jinkirta sadaka har sai lokacin da mutuwa ta zo maka ka kuma san cewa kana fita daga duniya, sannan ka ce: wane a ba shi kaza na dukiya sadaka ko wasiyya, wane kuma kaza na dukiya sadaka ko wasiyya;",
+    "Alhali dukiyar ta riga ta zama ta waninka wanda zai gaje ka."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Wani mutum ya zo wurin Annabi tsira da amincin Allah su tabbata agare shi yana tambayarsa mafificiyar sadaka, sai Annabi ya ce masa: Ka yi sadaka alhali kana da lafiyar jiki kuma zuciyarka tana da rowa, kana tsoron talauci idan rayuwarka ta yi tsawo, kuma kana kwaɗayin wadata; Kuma kada ka jinkirta sadaka har sai lokacin da mutuwa ta zo maka ka kuma san cewa kana fita daga duniya, sannan ka ce: wane a ba shi kaza na dukiya sadaka ko wasiyya, wane kuma kaza na dukiya sadaka ko wasiyya; Alhali dukiyar ta riga ta zama ta waninka wanda zai gaje ka.",
+   "backSentences": [
+    "A man came to the Prophet, may Allah's peace and blessings be upon him, asking him about the best charity, and the Prophet said to him: that you give charity while you are healthy in body and your heart is stingy, fearing poverty if your life is long, and longing for wealth;",
+    "and do not delay charity until death comes to you and you know you are leaving this world, then say: to so-and-so such of the wealth as charity or bequest, and to so-and-so such of the wealth as charity or bequest;",
+    "when the wealth has already become someone else's, the one who will inherit from you."
+   ],
+   "backTranslation": "A man came to the Prophet, may Allah's peace and blessings be upon him, asking him about the best charity, and the Prophet said to him: that you give charity while you are healthy in body and your heart is stingy, fearing poverty if your life is long, and longing for wealth; and do not delay charity until death comes to you and you know you are leaving this world, then say: to so-and-so such of the wealth as charity or bequest, and to so-and-so such of the wealth as charity or bequest; when the wealth has already become someone else's, the one who will inherit from you.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.nabi",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4252:benefits",
+   "hadith": "4252",
+   "field": "benefits",
+   "ar": [
+    "صدقة الصحة أفضل من صدقة المرض؛ لأن الشح غالب على الإنسان في حال الصحة، فإذا سمح بها وتصدق دل ذلك على صدق نيته وعظيم محبته لله -تعالى-.",
+    "الترغيب في المسارعة إلى الخيرات، وأداء الصدقات قبل نزول بوادر الموت بالإنسان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Sadakar lokacin lafiya ta fi sadakar lokacin rashin lafiya;",
+    "domin rowa ta fi rinjaye a kan mutum a lokacin lafiya, idan ya yi kyauta da ita ya kuma yi sadaka, hakan zai nuna gaskiyar niyyarsa da girman soyayyarsa ga Allah Maɗaukakin sarki.",
+    "Kwaɗaitarwa a kan gaggawa zuwa ayyukan alheri, da ba da sadakoki kafin alamomin mutuwa su sauka ga mutum."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "Sadakar lokacin lafiya ta fi sadakar lokacin rashin lafiya; domin rowa ta fi rinjaye a kan mutum a lokacin lafiya, idan ya yi kyauta da ita ya kuma yi sadaka, hakan zai nuna gaskiyar niyyarsa da girman soyayyarsa ga Allah Maɗaukakin sarki.",
+    "Kwaɗaitarwa a kan gaggawa zuwa ayyukan alheri, da ba da sadakoki kafin alamomin mutuwa su sauka ga mutum."
+   ],
+   "backSentences": [
+    "Charity at the time of health is better than charity at the time of illness;",
+    "because stinginess prevails more over a person in health; if he is generous with it and gives charity, that shows the truth of his intention and the greatness of his love for Allah the Exalted.",
+    "Urging haste to good deeds, and giving charities before the signs of death come upon a person."
+   ],
+   "backTranslation": "Charity at the time of health is better than charity at the time of illness; because stinginess prevails more over a person in health; if he is generous with it and gives charity, that shows the truth of his intention and the greatness of his love for Allah the Exalted. Urging haste to good deeds, and giving charities before the signs of death come upon a person.",
+   "glossaryTerms": [
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
@@ -8030,6 +8572,10 @@
   {
    "id": "3729:sharh",
    "reason": "Sentence 6 keeps «وفي الحديث الآخر: إني لأعطي الرجل وغيره أحب إليَّ منه، خَشية أن يكب في النار على وجهه» (Muslim), another hadith (Sa'd's, not 3729's wording) that is in no HadeethEnc text of our data: it has no number in our data, so it can be neither kept nor declared (decision 37, checker rule 7); the row is left out and withdrawn from what was published (ruling of the second crossCheck, verdicts30; the yo, am, ps and ml rows were left out for it). Claude Sonnet 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4232:benefits",
+   "reason": "Benefit 3 gives, unquoted, «أن من فَرَّج على أخيه كُربة من كُرب الدنيا فرَّج الله عنه كُربة من كرب يوم القيامة», the hadith «من نفس عن مؤمن كربة من كرب الدنيا نفس الله عنه كربة من كرب يوم القيامة» (HadeethEnc 4801 in our data, Muslim) reworded (فرج for نفس, أخيه for مؤمن); the checker gives no note (under its run threshold once the words change), and no tool keeps another hadith it did not find (the blind spot of 3703:benefits and 3715:benefits, opus7): translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }

@@ -12256,6 +12256,957 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3745:sharh",
+   "hadith": "3745",
+   "field": "sharh",
+   "ar": "الفقراء والمساكين يدخلون الجنة قبل الأغنياء؛ وذلك لأنهم فقراء لا مال لهم يحاسبون عليه، وإكرامًا من الله تعالى لهم، وتعويضًا لهم على ما فاتهم من نعيم الدنيا وزينتها، أما أصحاب الحظ الفاني من أرباب الأموال والمناصب فهم محبوسون في عرصات القيامة لطول حسابهم في المتاعب بسبب كثرة أموالهم، وتوسيع جاههم، وتلذذهم بهما في الدنيا، وتمتعهم على وفق شهوات النفس والهوى، فإن حلال الدنيا حساب وحرامها عقاب، والفقراء من هذا براء، وأكثر من يدخل النار النساء؛ لأنهن يكثرن الشكاية وينكرن جميل الأزواج.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3745",
+   "sentences": [
+    "ድሆችና ምስኪኖች ከሀብታሞች በፊት ጀነት ይገባሉ፤",
+    "ይህም የሆነው ድሆች በመሆናቸውና የሚተሳሰቡበት ገንዘብ ስለሌላቸው፣ ከአላህ ተዓላ ዘንድ ለእነርሱ የተሰጠ ክብር በመሆኑና ካመለጣቸው የዱንያ ጸጋና ጌጥ ካሳ በመሆኑ ነው፤ የጠፊው እድል ባለቤቶች የሆኑት የገንዘብና የሥልጣን ባለቤቶች ግን በገንዘባቸው ብዛት፣ በክብራቸው ስፋት፣ በዱንያ በሁለቱም በመደሰታቸውና የነፍስንና የዝንባሌን ስሜት ተከትለው በመጠቀማቸው ምክንያት በችግር ውስጥ ሒሳባቸው ስለሚረዝም በትንሳኤ ቀን አደባባዮች ይታገዳሉ፤ የዱንያ የተፈቀደው ሒሳብ፣ የተከለከለውም ቅጣት ነውና፤ ድሆች ደግሞ ከዚህ ነጻ ናቸው፤ እሳት ከሚገቡት ሰዎች አብዛኞቹ ሴቶች ናቸው፤",
+    "ምክንያቱም ብዙ ጊዜ ያማርራሉ፣ የባሎቻቸውንም ውለታ ይክዳሉ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ድሆችና ምስኪኖች ከሀብታሞች በፊት ጀነት ይገባሉ፤ ይህም የሆነው ድሆች በመሆናቸውና የሚተሳሰቡበት ገንዘብ ስለሌላቸው፣ ከአላህ ተዓላ ዘንድ ለእነርሱ የተሰጠ ክብር በመሆኑና ካመለጣቸው የዱንያ ጸጋና ጌጥ ካሳ በመሆኑ ነው፤ የጠፊው እድል ባለቤቶች የሆኑት የገንዘብና የሥልጣን ባለቤቶች ግን በገንዘባቸው ብዛት፣ በክብራቸው ስፋት፣ በዱንያ በሁለቱም በመደሰታቸውና የነፍስንና የዝንባሌን ስሜት ተከትለው በመጠቀማቸው ምክንያት በችግር ውስጥ ሒሳባቸው ስለሚረዝም በትንሳኤ ቀን አደባባዮች ይታገዳሉ፤ የዱንያ የተፈቀደው ሒሳብ፣ የተከለከለውም ቅጣት ነውና፤ ድሆች ደግሞ ከዚህ ነጻ ናቸው፤ እሳት ከሚገቡት ሰዎች አብዛኞቹ ሴቶች ናቸው፤ ምክንያቱም ብዙ ጊዜ ያማርራሉ፣ የባሎቻቸውንም ውለታ ይክዳሉ።",
+   "backSentences": [
+    "The poor and the needy enter Paradise before the rich;",
+    "That is because they are poor and have no wealth to be reckoned for, because it is an honour given to them from Allah, exalted be He, and a compensation for the delights and adornment of this world they missed; but the owners of the passing fortune, the owners of wealth and authority, are held back in the plains of the Day of Resurrection, because their reckoning grows long in hardship owing to the abundance of their wealth, the breadth of their standing, their enjoying both in this world and their using them following the passion of the self and inclination; for what is permitted of this world is reckoning, and what is forbidden is punishment; and the poor are free of this; most of the people who enter the Fire are women;",
+    "because they often complain and deny their husbands' kindness."
+   ],
+   "backTranslation": "The poor and the needy enter Paradise before the rich; That is because they are poor and have no wealth to be reckoned for, because it is an honour given to them from Allah, exalted be He, and a compensation for the delights and adornment of this world they missed; but the owners of the passing fortune, the owners of wealth and authority, are held back in the plains of the Day of Resurrection, because their reckoning grows long in hardship owing to the abundance of their wealth, the breadth of their standing, their enjoying both in this world and their using them following the passion of the self and inclination; for what is permitted of this world is reckoning, and what is forbidden is punishment; and the poor are free of this; most of the people who enter the Fire are women; because they often complain and deny their husbands' kindness.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.jannah",
+    "s.nar",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3745:benefits",
+   "hadith": "3745",
+   "field": "benefits",
+   "ar": [
+    "إخبار النبي صلى الله عليه وسلم بالمغيبات بأحوال أهل الجنة والنار.",
+    "أول من يدخل الجنة المساكين والفقراء، إكرامًا لهم على ما فاتهم من نعيم الدنيا.",
+    "لا ينفع مال ولا بنون يوم القيامة إلا من أتى الله بقلب سليم.",
+    "النساء اللاتي يعصين ربهن وينكرن الجميل ويكفرن العشير يدخلن النار.",
+    "المال مسؤولية كبيرة عند الله تعالى، فينبغي على مالكه أن يضعه حيث أمر الله ليكون حسابه يوم القيامة يسيرا.",
+    "فضل الفقراء الصابرين على الضراء.",
+    "أن الذين يؤدون حقوق المال، ويسلمون من فتنته هم الأقلون، وأن الكفار يدخلون النار ولا يحبسون عنها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3745",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ስለ ሩቅ ሚስጥሮች፣ ስለ ጀነትና ስለ እሳት ሰዎች ሁኔታ መናገራቸው።",
+    "ጀነት ቀድመው የሚገቡት ምስኪኖችና ድሆች ናቸው፣ ይህም ካመለጣቸው የዱንያ ጸጋ አንጻር ለእነርሱ የተሰጠ ክብር ነው።",
+    "በትንሳኤ ቀን «لا ينفع مال ولا بنون»፣ \"ገንዘብም ልጆችም በማይጠቅሙበት\" [26:88]፣ \"ወደ አላህ በንጹህ ልብ የመጣ ሰው ቢኾን እንጅ፡፡\" [26:89]።",
+    "ጌታቸውን የሚያምፁ፣ ውለታን የሚክዱና የባሎቻቸውን መልካምነት የሚክዱ ሴቶች እሳት ይገባሉ።",
+    "ገንዘብ በአላህ ተዓላ ዘንድ ትልቅ ኃላፊነት ነው፣ ስለዚህ ባለቤቱ በትንሳኤ ቀን ሒሳቡ ቀላል እንዲሆን አላህ ባዘዘው ቦታ ሊያውለው ይገባል።",
+    "በችግር ላይ የሚታገሱ ድሆች ያላቸው ብልጫ።",
+    "የገንዘብን መብቶች የሚወጡና ከፈተናው የሚድኑ ሰዎች ጥቂቶች መሆናቸው፣ ከሓዲያንም እሳት እንደሚገቡና ወደርሷ ከመሄድ እንደማይታገዱ።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ስለ ሩቅ ሚስጥሮች፣ ስለ ጀነትና ስለ እሳት ሰዎች ሁኔታ መናገራቸው።",
+    "ጀነት ቀድመው የሚገቡት ምስኪኖችና ድሆች ናቸው፣ ይህም ካመለጣቸው የዱንያ ጸጋ አንጻር ለእነርሱ የተሰጠ ክብር ነው።",
+    "በትንሳኤ ቀን «لا ينفع مال ولا بنون»፣ \"ገንዘብም ልጆችም በማይጠቅሙበት\" [26:88]፣ \"ወደ አላህ በንጹህ ልብ የመጣ ሰው ቢኾን እንጅ፡፡\" [26:89]።",
+    "ጌታቸውን የሚያምፁ፣ ውለታን የሚክዱና የባሎቻቸውን መልካምነት የሚክዱ ሴቶች እሳት ይገባሉ።",
+    "ገንዘብ በአላህ ተዓላ ዘንድ ትልቅ ኃላፊነት ነው፣ ስለዚህ ባለቤቱ በትንሳኤ ቀን ሒሳቡ ቀላል እንዲሆን አላህ ባዘዘው ቦታ ሊያውለው ይገባል።",
+    "በችግር ላይ የሚታገሱ ድሆች ያላቸው ብልጫ።",
+    "የገንዘብን መብቶች የሚወጡና ከፈተናው የሚድኑ ሰዎች ጥቂቶች መሆናቸው፣ ከሓዲያንም እሳት እንደሚገቡና ወደርሷ ከመሄድ እንደማይታገዱ።"
+   ],
+   "backSentences": [
+    "The Prophet, may Allah's blessing and peace be upon him, telling of hidden secrets, of the state of the people of Paradise and of the Fire.",
+    "Those who enter Paradise first are the needy and the poor; this is an honour given to them for the delights of this world they missed.",
+    "On the Day of Resurrection «لا ينفع مال ولا بنون», \"on which wealth and children do not benefit\" [26:88], \"Except whoever comes to Allah with a pure heart.\" [26:89].",
+    "Women who disobey their Lord, deny kindness and deny the goodness of their husbands enter the Fire.",
+    "Wealth is a great responsibility before Allah, exalted be He; so its owner should spend it where Allah commanded, so that his reckoning may be easy on the Day of Resurrection.",
+    "The merit of the poor who are patient in hardship.",
+    "That those who fulfil the dues of wealth and are saved from its trial are few, and that the unbelievers enter the Fire and are not held back from going to it."
+   ],
+   "backTranslation": "The Prophet, may Allah's blessing and peace be upon him, telling of hidden secrets, of the state of the people of Paradise and of the Fire. Those who enter Paradise first are the needy and the poor; this is an honour given to them for the delights of this world they missed. On the Day of Resurrection «لا ينفع مال ولا بنون», \"on which wealth and children do not benefit\" [26:88], \"Except whoever comes to Allah with a pure heart.\" [26:89]. Women who disobey their Lord, deny kindness and deny the goodness of their husbands enter the Fire. Wealth is a great responsibility before Allah, exalted be He; so its owner should spend it where Allah commanded, so that his reckoning may be easy on the Day of Resurrection. The merit of the poor who are patient in hardship. That those who fulfil the dues of wealth and are saved from its trial are few, and that the unbelievers enter the Fire and are not held back from going to it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.jannah",
+    "s.nabi",
+    "s.nar",
+    "s.qiyamah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "لا ينفع مال ولا بنون",
+     "sura": 26,
+     "aya": 88,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "amharic_sadiq",
+     "text": "ገንዘብም ልጆችም በማይጠቅሙበት"
+    },
+    {
+     "ar": "إلا من أتى الله بقلب سليم",
+     "sura": 26,
+     "aya": 89,
+     "whole": true,
+     "sourceKey": "amharic_sadiq",
+     "text": "ወደ አላህ በንጹህ ልብ የመጣ ሰው ቢኾን እንጅ፡፡"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3754:sharh",
+   "hadith": "3754",
+   "field": "sharh",
+   "ar": "يخبر صلى الله عليه وسلم في هذا الحديث أن المهنة التي كان زكريا -عليه السلام- يتكسب منها: هي مهنة النجارة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3754",
+   "sentences": [
+    "በዚህ ሐዲስ ውስጥ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ዘከሪያ ዐለይሂ ሰላም ኑሮውን ያገኝበት የነበረው ሙያ የአናጺነት ሙያ እንደነበረ ይናገራሉ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "በዚህ ሐዲስ ውስጥ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ዘከሪያ ዐለይሂ ሰላም ኑሮውን ያገኝበት የነበረው ሙያ የአናጺነት ሙያ እንደነበረ ይናገራሉ።",
+   "backSentences": [
+    "In this hadith the Prophet, may Allah's blessing and peace be upon him, tells that the trade by which Zakariyya, peace be upon him, earned his living was the trade of carpentry."
+   ],
+   "backTranslation": "In this hadith the Prophet, may Allah's blessing and peace be upon him, tells that the trade by which Zakariyya, peace be upon him, earned his living was the trade of carpentry.",
+   "glossaryTerms": [
+    "s.as",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3754:benefits",
+   "hadith": "3754",
+   "field": "benefits",
+   "ar": [
+    "فضل العمل والصناعات اقتداء بسلوك الأنبياء -عليهم السلام-.",
+    "جواز الصنائع وأن النجارة لا تسقط المروءة وأنها صنعة فاضلة.",
+    "فضيلة لزكريا -صلى الله عليه وسلم-، فإنه كان صانعا يأكل من كسبه.",
+    "سعي الأنبياء -عليهم الصلاة والسلام- إلى تحصيل مكاسبهم من عمل أيديهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3754",
+   "sentences": [
+    "የነቢያትን ዐለይሂሙ ሰላም ፈለግ በመከተል የሥራና የሙያ ብልጫ።",
+    "ሙያዎች የተፈቀዱ መሆናቸው፣ አናጺነት የሰውን ክብር እንደማያጎድልና የተከበረች ሙያ እንደሆነች።",
+    "ለዘከሪያ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ያለው ብልጫ፣ እርሱ ከድካሙ የሚበላ ባለሙያ ነበርና።",
+    "ነቢያት የአላህ ሶላትና ሰላም በእነርሱ ላይ ይስፈን ገቢያቸውን ከእጃቸው ሥራ ለማግኘት መጣራቸው።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "የነቢያትን ዐለይሂሙ ሰላም ፈለግ በመከተል የሥራና የሙያ ብልጫ።",
+    "ሙያዎች የተፈቀዱ መሆናቸው፣ አናጺነት የሰውን ክብር እንደማያጎድልና የተከበረች ሙያ እንደሆነች።",
+    "ለዘከሪያ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ያለው ብልጫ፣ እርሱ ከድካሙ የሚበላ ባለሙያ ነበርና።",
+    "ነቢያት የአላህ ሶላትና ሰላም በእነርሱ ላይ ይስፈን ገቢያቸውን ከእጃቸው ሥራ ለማግኘት መጣራቸው።"
+   ],
+   "backSentences": [
+    "The merit of work and crafts, following the way of the prophets, peace be upon them.",
+    "That crafts are permitted, that carpentry does not lessen a person's dignity and is an honoured craft.",
+    "A merit belonging to Zakariyya, may Allah's blessing and peace be upon him, for he was a craftsman who ate from his toil.",
+    "The prophets, may Allah's blessing and peace be upon them, striving to obtain their earnings from the work of their hands."
+   ],
+   "backTranslation": "The merit of work and crafts, following the way of the prophets, peace be upon them. That crafts are permitted, that carpentry does not lessen a person's dignity and is an honoured craft. A merit belonging to Zakariyya, may Allah's blessing and peace be upon him, for he was a craftsman who ate from his toil. The prophets, may Allah's blessing and peace be upon them, striving to obtain their earnings from the work of their hands.",
+   "glossaryTerms": [
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.as": "«عليه السلام» here is the plural formula «عليهم السلام» (on the prophets, sentence 1), given in the plural «ዐለይሂሙ ሰላም», not the singular «ዐለይሂ ሰላም»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3757:sharh",
+   "hadith": "3757",
+   "field": "sharh",
+   "ar": "كان المقداد ومن معه رضي الله عنهم بعد أن يحلبوا الشاة ويشربوا نصيبهم من اللَّبن يرفعون نصيبه صلى الله عليه وسلم ، حتى يأتي ليشربه، فكان صلى الله عليه وسلم إذا جاءهم من الليل وهم نيام سلَّم عليهم تسليمًا بصوت متوسط بين أقل الجهر وما فوقه، بحيث لا يوقظ نائما، وفي نفس الوقت يسمع اليقظان منهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3757",
+   "sentences": [
+    "ሚቅዳድና አብረውት የነበሩት አላህ መልካም ሥራቸውን ይውደድላቸውና በጓን አልበው የራሳቸውን የወተት ድርሻ ከጠጡ በኋላ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መጥተው እስኪጠጡት ድረስ የእርሳቸውን ድርሻ ያስቀምጡላቸው ነበር፤ እርሳቸውም እነርሱ ተኝተው ሳሉ በሌሊት ወደ እነርሱ በመጡ ጊዜ ከዝቅተኛው ድምፅና ከዚያ በላይ ባለው መካከል በሆነ መካከለኛ ድምፅ ሰላምታ ያቀርቡላቸው ነበር፤ በዚህም «لا يوقظ نائما»፣ በዚያው ጊዜም ከእነርሱ መካከል «يسمع اليقظان»።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ሚቅዳድና አብረውት የነበሩት አላህ መልካም ሥራቸውን ይውደድላቸውና በጓን አልበው የራሳቸውን የወተት ድርሻ ከጠጡ በኋላ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መጥተው እስኪጠጡት ድረስ የእርሳቸውን ድርሻ ያስቀምጡላቸው ነበር፤ እርሳቸውም እነርሱ ተኝተው ሳሉ በሌሊት ወደ እነርሱ በመጡ ጊዜ ከዝቅተኛው ድምፅና ከዚያ በላይ ባለው መካከል በሆነ መካከለኛ ድምፅ ሰላምታ ያቀርቡላቸው ነበር፤ በዚህም «لا يوقظ نائما»፣ በዚያው ጊዜም ከእነርሱ መካከል «يسمع اليقظان»።",
+   "backSentences": [
+    "After al-Miqdad and those who were with him, may Allah be pleased with their good deeds, milked the sheep and drank their own share of the milk, they would set aside the share of the Prophet, may Allah's blessing and peace be upon him, until he came and drank it; and when he came to them at night while they were asleep, he would greet them with a middle voice between the lowest voice and what is above it; thus «لا يوقظ نائما», and at the same time, among them, «يسمع اليقظان»."
+   ],
+   "backTranslation": "After al-Miqdad and those who were with him, may Allah be pleased with their good deeds, milked the sheep and drank their own share of the milk, they would set aside the share of the Prophet, may Allah's blessing and peace be upon him, until he came and drank it; and when he came to them at night while they were asleep, he would greet them with a middle voice between the lowest voice and what is above it; thus «لا يوقظ نائما», and at the same time, among them, «يسمع اليقظان».",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا يوقظ نائما",
+    "يسمع اليقظان"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يوقظ نائما",
+     "why": "sentence"
+    },
+    {
+     "ar": "يسمع اليقظان",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3757:benefits",
+   "hadith": "3757",
+   "field": "benefits",
+   "ar": [
+    "مشروعية السلام على قوم فيهم نيام، ولكن السنة ألا يرفع صوته بحيث يسمع اليقظان ولا يوقظ النائم.",
+    "مشروعية حفظ الطعام للغائب.",
+    "جواز الدخول على الأهل ليلًا إذا لم يكن في سفر.",
+    "بيان الشدة والضيق الذي كان يعيشه النبي -صلى الله عليه وسلم- وأصحابه.",
+    "بيان لعظيم خلق رسول -صلى الله عليه وسلم- وتعليمه آداب التسليم.",
+    "تواضع النبي -صلى الله عليه وسلم- لأصحابه، فإنه كان يخالط الصغير والكبير لا كما هو حال كثير من عظماء اليوم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3757",
+   "sentences": [
+    "ተኝተው ያሉ ሰዎች ባሉበት ሕዝብ ላይ ሰላምታ ማቅረብ የተደነገገ መሆኑ፣ ነገር ግን ሱናው ነቅቶ ያለው እንዲሰማ፣ የተኛውንም እንዳይቀሰቅስ አድርጎ ድምፁን ከፍ አለማድረግ ነው።",
+    "ለሌለ ሰው ምግብን ማስቀመጥ የተደነገገ መሆኑ።",
+    "ከጉዞ የሚመለስ ካልሆነ በሌሊት ወደ ቤተሰብ መግባት የተፈቀደ መሆኑ።",
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ባልደረቦቻቸውም ይኖሩበት የነበረውን ችግርና ጥበት መግለጹ።",
+    "የመልክተኛው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የሥነ ምግባራቸውን ታላቅነትና የሰላምታ አሰጣጥ ሥርዓትን ማስተማራቸውን መግለጹ።",
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ለባልደረቦቻቸው የነበራቸው ትሕትና፣ ትንሹንም ትልቁንም ይቀላቀሉ ነበርና፣ እንደ ብዙዎቹ የዛሬዎቹ ታላላቅ ሰዎች ሁኔታ አይደለም።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "ተኝተው ያሉ ሰዎች ባሉበት ሕዝብ ላይ ሰላምታ ማቅረብ የተደነገገ መሆኑ፣ ነገር ግን ሱናው ነቅቶ ያለው እንዲሰማ፣ የተኛውንም እንዳይቀሰቅስ አድርጎ ድምፁን ከፍ አለማድረግ ነው።",
+    "ለሌለ ሰው ምግብን ማስቀመጥ የተደነገገ መሆኑ።",
+    "ከጉዞ የሚመለስ ካልሆነ በሌሊት ወደ ቤተሰብ መግባት የተፈቀደ መሆኑ።",
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ባልደረቦቻቸውም ይኖሩበት የነበረውን ችግርና ጥበት መግለጹ።",
+    "የመልክተኛው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የሥነ ምግባራቸውን ታላቅነትና የሰላምታ አሰጣጥ ሥርዓትን ማስተማራቸውን መግለጹ።",
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ለባልደረቦቻቸው የነበራቸው ትሕትና፣ ትንሹንም ትልቁንም ይቀላቀሉ ነበርና፣ እንደ ብዙዎቹ የዛሬዎቹ ታላላቅ ሰዎች ሁኔታ አይደለም።"
+   ],
+   "backSentences": [
+    "That greeting people among whom there are sleepers is legislated, but the Sunnah is not to raise one's voice, so that the one awake hears and the one asleep is not woken.",
+    "That keeping food for someone who is absent is legislated.",
+    "That entering upon the family at night is permitted if one is not returning from a journey.",
+    "It shows the hardship and straitness in which the Prophet, may Allah's blessing and peace be upon him, and his companions lived.",
+    "It shows the greatness of the character of the Messenger, may Allah's blessing and peace be upon him, and his teaching the manners of greeting.",
+    "The humility of the Prophet, may Allah's blessing and peace be upon him, towards his companions, for he mixed with young and old, unlike the state of many of today's great people."
+   ],
+   "backTranslation": "That greeting people among whom there are sleepers is legislated, but the Sunnah is not to raise one's voice, so that the one awake hears and the one asleep is not woken. That keeping food for someone who is absent is legislated. That entering upon the family at night is permitted if one is not returning from a journey. It shows the hardship and straitness in which the Prophet, may Allah's blessing and peace be upon him, and his companions lived. It shows the greatness of the character of the Messenger, may Allah's blessing and peace be upon him, and his teaching the manners of greeting. The humility of the Prophet, may Allah's blessing and peace be upon him, towards his companions, for he mixed with young and old, unlike the state of many of today's great people.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3768:sharh",
+   "hadith": "3768",
+   "field": "sharh",
+   "ar": "بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين ليأخذ منهم الجزية، فلما قدم أبو عبيدة رضي الله عنه المدينة، وسمع الأنصار بذلك، جاءوا إلى النبي صلى الله عليه وسلم فاجتمعوا عنده صلى الله عليه وسلم في صلاة الفجر، فلما انصرف من الصلاة تعرضوا له فتبسم عليه الصلاة والسلام؛ لأنهم جاءوا متشوفين للمال.\nفقال لهم: لعلكم سمعتم بقدوم أبي عبيدة من البحرين؟ قالوا: أجل يا رسول الله. سمعنا بذلك يعني وجئنا لننال نصيبنا.\nفبشرهم النبي صلى الله عليه وسلم بما يسرهم.\nوأخبرهم عليه الصلاة والسلام أنه لا يخاف عليهم من الفقر؛ لأن الفقير في الغالب أقرب إلى الحق من الغني، ولكنه يخشى أن تفتح عليهم الدنيا؛ فيقعون في التنافس فيها، ولا يكفي المرء حينئذ ما يأتيه، بل يريد أكثر وأكثر، بأي طريق يحصل منه على المال، لا يبالي بحلال ولا حرام، ولا شك أن هذا من التنافس المذموم المؤدي إلى الإقبال على الدنيا والبعد عن الآخرة، فيهلك كما هلك من كان قبلهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3768",
+   "sentences": [
+    "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» ከእነርሱ ጂዝያን እንዲወስድ፤ አቡ ዑበይዳ አላህ መልካም ሥራውን ይውደድለትና መዲና በደረሰ ጊዜ አንሷሮችም ይህን በሰሙ ጊዜ ወደ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መጡ፤ በፈጅር ሶላትም እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ዘንድ ተሰበሰቡ፤ ከሶላቱ በዞሩ ጊዜ ፊታቸው ቀረቡ፤ እርሳቸውም የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ፈገግ አሉ፤",
+    "ምክንያቱም ገንዘቡን በመጓጓት ነበር የመጡት።",
+    "እርሳቸውም እንዲህ አሏቸው፦ ምናልባት አቡ ዑበይዳ ከበሕሬን መምጣቱን ሰምታችሁ ይሆን?",
+    "እነርሱም፦ «أجل يا رسول الله» አሉ።",
+    "ይህን ሰምተናል፤ ማለትም፦ ድርሻችንን ለማግኘት መጥተናል።",
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የሚያስደስታቸውን ነገር አበሰሯቸው።",
+    "እርሳቸውም የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በእነርሱ ላይ ድህነትን እንደማይፈሩ ነገሯቸው፤",
+    "ምክንያቱም ድሃ ብዙውን ጊዜ ከሀብታም ይልቅ ለእውነት የቀረበ ነው፤ ነገር ግን ዱንያ በእነርሱ ላይ እንዳትከፈት ይፈራሉ፤",
+    "በእርሷም ይፎካከራሉ፤ ያን ጊዜም ሰው የሚመጣለት አይበቃውም፤ ይልቁንም በየትኛውም መንገድ ገንዘብ ቢያገኝ የበለጠና የበለጠ ይፈልጋል፤ የተፈቀደ ወይም የተከለከለ መሆኑን አያስብም፤ ይህ ወደ ዱንያ ወደ መዞርና ከመጪው አለም ወደ መራቅ የሚያደርስ የተወገዘ ፉክክር እንደሆነ ጥርጥር የለውም፤ ከእነርሱ በፊት የነበሩት እንደጠፉም ይጠፋል።"
+   ],
+   "breaks": [
+    0,
+    2,
+    5,
+    6
+   ],
+   "text": "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» ከእነርሱ ጂዝያን እንዲወስድ፤ አቡ ዑበይዳ አላህ መልካም ሥራውን ይውደድለትና መዲና በደረሰ ጊዜ አንሷሮችም ይህን በሰሙ ጊዜ ወደ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መጡ፤ በፈጅር ሶላትም እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ዘንድ ተሰበሰቡ፤ ከሶላቱ በዞሩ ጊዜ ፊታቸው ቀረቡ፤ እርሳቸውም የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ፈገግ አሉ፤ ምክንያቱም ገንዘቡን በመጓጓት ነበር የመጡት።\n\nእርሳቸውም እንዲህ አሏቸው፦ ምናልባት አቡ ዑበይዳ ከበሕሬን መምጣቱን ሰምታችሁ ይሆን? እነርሱም፦ «أجل يا رسول الله» አሉ። ይህን ሰምተናል፤ ማለትም፦ ድርሻችንን ለማግኘት መጥተናል።\n\nነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የሚያስደስታቸውን ነገር አበሰሯቸው።\n\nእርሳቸውም የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በእነርሱ ላይ ድህነትን እንደማይፈሩ ነገሯቸው፤ ምክንያቱም ድሃ ብዙውን ጊዜ ከሀብታም ይልቅ ለእውነት የቀረበ ነው፤ ነገር ግን ዱንያ በእነርሱ ላይ እንዳትከፈት ይፈራሉ፤ በእርሷም ይፎካከራሉ፤ ያን ጊዜም ሰው የሚመጣለት አይበቃውም፤ ይልቁንም በየትኛውም መንገድ ገንዘብ ቢያገኝ የበለጠና የበለጠ ይፈልጋል፤ የተፈቀደ ወይም የተከለከለ መሆኑን አያስብም፤ ይህ ወደ ዱንያ ወደ መዞርና ከመጪው አለም ወደ መራቅ የሚያደርስ የተወገዘ ፉክክር እንደሆነ ጥርጥር የለውም፤ ከእነርሱ በፊት የነበሩት እንደጠፉም ይጠፋል።",
+   "backSentences": [
+    "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» to take the jizyah from them; when Abu Ubaydah, may Allah be pleased with his good deeds, arrived in Madinah and the Ansar heard of it, they came to the Prophet, may Allah's blessing and peace be upon him; they gathered with him, may Allah's blessing and peace be upon him, at the Fajr prayer; when he turned from the prayer they came before him; and he, may Allah's blessing and peace be upon him, smiled;",
+    "because they had come longing for the wealth.",
+    "He said to them: Perhaps you have heard that Abu Ubaydah has come from Bahrain?",
+    "They said: «أجل يا رسول الله».",
+    "We have heard this; that is: we have come to get our share.",
+    "The Prophet, may Allah's blessing and peace be upon him, gave them glad tidings of what would please them.",
+    "And he, may Allah's blessing and peace be upon him, told them that he did not fear poverty for them;",
+    "because the poor man is usually nearer to the truth than the rich, but he fears that this world will be opened to them;",
+    "and they will compete over it; then what comes to a person will not suffice him, rather he wants more and more by whatever way he gets wealth; he does not consider whether it is permitted or forbidden; no doubt this is a blameworthy competition that leads to turning to this world and away from the Hereafter; and he perishes as those before them perished."
+   ],
+   "backTranslation": "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» to take the jizyah from them; when Abu Ubaydah, may Allah be pleased with his good deeds, arrived in Madinah and the Ansar heard of it, they came to the Prophet, may Allah's blessing and peace be upon him; they gathered with him, may Allah's blessing and peace be upon him, at the Fajr prayer; when he turned from the prayer they came before him; and he, may Allah's blessing and peace be upon him, smiled; because they had come longing for the wealth. He said to them: Perhaps you have heard that Abu Ubaydah has come from Bahrain? They said: «أجل يا رسول الله». We have heard this; that is: we have come to get our share. The Prophet, may Allah's blessing and peace be upon him, gave them glad tidings of what would please them. And he, may Allah's blessing and peace be upon him, told them that he did not fear poverty for them; because the poor man is usually nearer to the truth than the rich, but he fears that this world will be opened to them; and they will compete over it; then what comes to a person will not suffice him, rather he wants more and more by whatever way he gets wealth; he does not consider whether it is permitted or forbidden; no doubt this is a blameworthy competition that leads to turning to this world and away from the Hereafter; and he perishes as those before them perished.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.nabi",
+    "s.ra",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين",
+    "أجل يا رسول الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين",
+     "why": "sentence"
+    },
+    {
+     "ar": "أجل يا رسول الله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3768:benefits",
+   "hadith": "3768",
+   "field": "benefits",
+   "ar": [
+    "تحذير من فتحت عليه الدنيا من سوء عاقبتها وشر فتنتها.",
+    "التنافس في الدنيا قد يجر الإنسان إلى فساد في الدين؛ لأن المال مرغوب فيه فترتاح النفس لطلبه فتمنع منه فتقع العداوة المقتضية للمقاتلة المفضية إلى الهلاك.",
+    "عدم الاطمئنان إلى زخارف الحياة الدنيا وشهواتها وعدم التنافس فيها.",
+    "جواز مصالحة أهل الكتاب على الجزية والمجوس يُسن فيهم سنة أهل الكتاب.",
+    "ينبغي على العامل أن يأتي بالمال جميعه إلى إمام المسلمين ليصرفه كما أمر الله تعالى.",
+    "رسوخ رسول الله صلى الله عليه وسلم في معالجة النفوس البشرية بما يصلحها، فقد عرف ما يريد الأنصار فبشرهم وأملهم لتطمئن نفوسهم وتسكن قلوبهم لما أرادت، فلا يضطرب إيمانها ولا يخالجها شك وقلق.",
+    "جواز الحلف من غير استحلاف."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3768",
+   "sentences": [
+    "ዱንያ የተከፈተለትን ሰው ከመጥፎ መጨረሻዋና ከፈተናዋ ክፋት ማስጠንቀቅ።",
+    "በዱንያ መፎካከር ሰውን ወደ ሃይማኖት ብልሽት ሊጎትተው ይችላል፤",
+    "ምክንያቱም ገንዘብ ተፈላጊ ነው፤ ነፍስም እርሱን በመፈለግ ትረካለች፤ ከእርሱም ስትከለከል ጠላትነት ይከሰታል፤ ይህም ወደ ጥፋት የሚያደርስ መጋደልን ያስከትላል።",
+    "በቅርቢቱ ሕይወት ጌጣጌጦችና ፍላጎቶች አለመረጋጋትና በእርሷ አለመፎካከር።",
+    "የመጽሐፉ ባለቤቶችን በጂዝያ ላይ ማስታረቅ የተፈቀደ መሆኑ፣ መጁሶችም በመጽሐፉ ባለቤቶች ሥርዓት ይያዛሉ።",
+    "ሰራተኛው ገንዘቡን በሙሉ ወደ ሙስሊም ማኅበረሰብ መሪ ሊያመጣው ይገባል፣ አላህ ተዓላ ባዘዘው መሠረት እንዲያውለው።",
+    "የአላህ መልክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የሰውን ነፍስ በሚያስተካክላት ነገር በማከም ረገድ ያላቸው ጽናት፤ አንሷሮች የሚፈልጉትን አውቀዋልና አበሰሯቸው፣ ተስፋም ሰጧቸው፣ ነፍሶቻቸው እንዲረጋጉና ልቦቻቸው በፈለጉት ነገር እንዲረኩ፣ ኢማናቸው እንዳይናወጥና ጥርጣሬና ጭንቀት እንዳይገባው።",
+    "ሳይጠየቁ መማል የተፈቀደ መሆኑ።"
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "ዱንያ የተከፈተለትን ሰው ከመጥፎ መጨረሻዋና ከፈተናዋ ክፋት ማስጠንቀቅ።",
+    "በዱንያ መፎካከር ሰውን ወደ ሃይማኖት ብልሽት ሊጎትተው ይችላል፤ ምክንያቱም ገንዘብ ተፈላጊ ነው፤ ነፍስም እርሱን በመፈለግ ትረካለች፤ ከእርሱም ስትከለከል ጠላትነት ይከሰታል፤ ይህም ወደ ጥፋት የሚያደርስ መጋደልን ያስከትላል።",
+    "በቅርቢቱ ሕይወት ጌጣጌጦችና ፍላጎቶች አለመረጋጋትና በእርሷ አለመፎካከር።",
+    "የመጽሐፉ ባለቤቶችን በጂዝያ ላይ ማስታረቅ የተፈቀደ መሆኑ፣ መጁሶችም በመጽሐፉ ባለቤቶች ሥርዓት ይያዛሉ።",
+    "ሰራተኛው ገንዘቡን በሙሉ ወደ ሙስሊም ማኅበረሰብ መሪ ሊያመጣው ይገባል፣ አላህ ተዓላ ባዘዘው መሠረት እንዲያውለው።",
+    "የአላህ መልክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የሰውን ነፍስ በሚያስተካክላት ነገር በማከም ረገድ ያላቸው ጽናት፤ አንሷሮች የሚፈልጉትን አውቀዋልና አበሰሯቸው፣ ተስፋም ሰጧቸው፣ ነፍሶቻቸው እንዲረጋጉና ልቦቻቸው በፈለጉት ነገር እንዲረኩ፣ ኢማናቸው እንዳይናወጥና ጥርጣሬና ጭንቀት እንዳይገባው።",
+    "ሳይጠየቁ መማል የተፈቀደ መሆኑ።"
+   ],
+   "backSentences": [
+    "Warning the one to whom this world has been opened of its bad end and the evil of its trial.",
+    "Competing in this world may drag a person to corruption of religion;",
+    "because wealth is desired; the soul is pleased in seeking it; when it is withheld from it, enmity arises; this brings fighting that leads to ruin.",
+    "Not being at rest with the adornments and desires of the near life, and not competing in it.",
+    "That making peace with the People of the Book on the jizyah is permitted, and the Magians are treated by the way of the People of the Book.",
+    "The worker should bring all the wealth to the leader of the Muslim community, so that he spends it as Allah the Exalted commanded.",
+    "The firmness of the Messenger of Allah, may Allah's blessing and peace be upon him, in treating the human soul with what sets it right; he knew what the Ansar wanted, so he gave them glad tidings and gave them hope, so that their souls would be at rest and their hearts content with what they wanted, so that their faith would not be shaken and doubt and anxiety would not enter it.",
+    "That swearing without being asked is permitted."
+   ],
+   "backTranslation": "Warning the one to whom this world has been opened of its bad end and the evil of its trial. Competing in this world may drag a person to corruption of religion; because wealth is desired; the soul is pleased in seeking it; when it is withheld from it, enmity arises; this brings fighting that leads to ruin. Not being at rest with the adornments and desires of the near life, and not competing in it. That making peace with the People of the Book on the jizyah is permitted, and the Magians are treated by the way of the People of the Book. The worker should bring all the wealth to the leader of the Muslim community, so that he spends it as Allah the Exalted commanded. The firmness of the Messenger of Allah, may Allah's blessing and peace be upon him, in treating the human soul with what sets it right; he knew what the Ansar wanted, so he gave them glad tidings and gave them hope, so that their souls would be at rest and their hearts content with what they wanted, so that their faith would not be shaken and doubt and anxiety would not enter it. That swearing without being asked is permitted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.muslim",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3775:sharh",
+   "hadith": "3775",
+   "field": "sharh",
+   "ar": "لا يقوم ولد بما لأبيه عليه من حق ولا يكافئه بإحسانه به إلا أن يجده مملوكًا فيشتريه ويعتقه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3775",
+   "sentences": [
+    "ልጅ አባቱ በእርሱ ላይ ያለውን ሐቅ አይወጣም፣ በጎነቱንም አይመልስለትም፣ «إلا أن يجده مملوكًا فيشتريه»፣ ከዚያም ነጻ ሲያወጣው።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ልጅ አባቱ በእርሱ ላይ ያለውን ሐቅ አይወጣም፣ በጎነቱንም አይመልስለትም፣ «إلا أن يجده مملوكًا فيشتريه»፣ ከዚያም ነጻ ሲያወጣው።",
+   "backSentences": [
+    "A child does not fulfil the right his father has over him, nor repay his kindness, «إلا أن يجده مملوكًا فيشتريه», and then sets him free."
+   ],
+   "backTranslation": "A child does not fulfil the right his father has over him, nor repay his kindness, «إلا أن يجده مملوكًا فيشتريه», and then sets him free.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "إلا أن يجده مملوكًا فيشتريه"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا أن يجده مملوكًا فيشتريه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3775:benefits",
+   "hadith": "3775",
+   "field": "benefits",
+   "ar": [
+    "عظيم حق الوالدين في الإسلام.",
+    "ظاهر الحديث: أنه لا بد من التصريح بالعتق، ولكن هذا الظاهر غير مراد بل يُعتق الأب على الابن بمجرد الشراء، ولا يحتاج إلى تصريح بالعتق.",
+    "إذا اشترى الولد أمه المملوكة عُتقت عليه بمجرد الشراء ولا يحتاج إلى تصريح بالعتق.",
+    "لا يجوز للولد أن يسترق أبويه أو أحدهما، فإن حدث ذلك؛ فهو من أمارات الساعة، ودلائل تغيير الزمان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3775",
+   "sentences": [
+    "በኢስላም የወላጆች ሐቅ ታላቅነት።",
+    "የሐዲሱ ግልጽ ትርጉም ነጻ ማውጣትን በግልጽ መናገር ግድ እንደሆነ ነው፤ ነገር ግን ይህ ግልጽ ትርጉም አልተፈለገም፤ ይልቁንም አባት በመግዛት ብቻ በልጁ ላይ ነጻ ይወጣል፤ ነጻ ማውጣትን በግልጽ መናገር አያስፈልገውም።",
+    "ልጁ ባሪያ የሆነችውን እናቱን ከገዛ በመግዛት ብቻ ነጻ ትወጣለታለች፣ ነጻ ማውጣትን በግልጽ መናገር አያስፈልገውም።",
+    "ልጅ ወላጆቹን ወይም ከሁለቱ አንዱን ባሪያ ማድረግ አይፈቀድለትም፤ ይህ ከተከሰተ፤",
+    "ከሰዓቲቱ ምልክቶችና ከዘመን መለወጥ ማስረጃዎች ነው።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "በኢስላም የወላጆች ሐቅ ታላቅነት።",
+    "የሐዲሱ ግልጽ ትርጉም ነጻ ማውጣትን በግልጽ መናገር ግድ እንደሆነ ነው፤ ነገር ግን ይህ ግልጽ ትርጉም አልተፈለገም፤ ይልቁንም አባት በመግዛት ብቻ በልጁ ላይ ነጻ ይወጣል፤ ነጻ ማውጣትን በግልጽ መናገር አያስፈልገውም።",
+    "ልጁ ባሪያ የሆነችውን እናቱን ከገዛ በመግዛት ብቻ ነጻ ትወጣለታለች፣ ነጻ ማውጣትን በግልጽ መናገር አያስፈልገውም።",
+    "ልጅ ወላጆቹን ወይም ከሁለቱ አንዱን ባሪያ ማድረግ አይፈቀድለትም፤ ይህ ከተከሰተ፤ ከሰዓቲቱ ምልክቶችና ከዘመን መለወጥ ማስረጃዎች ነው።"
+   ],
+   "backSentences": [
+    "The greatness of the right of parents in Islam.",
+    "The apparent meaning of the hadith is that freeing must be stated openly; but this apparent meaning is not intended; rather the father becomes free upon his son by the purchase alone; there is no need to state the freeing openly.",
+    "If the child buys his mother who is a slave, she becomes free for him by the purchase alone, and there is no need to state the freeing openly.",
+    "It is not permitted for a child to make his parents or one of the two slaves; if this happens;",
+    "it is among the signs of the Hour and the proofs of the changing of the times."
+   ],
+   "backTranslation": "The greatness of the right of parents in Islam. The apparent meaning of the hadith is that freeing must be stated openly; but this apparent meaning is not intended; rather the father becomes free upon his son by the purchase alone; there is no need to state the freeing openly. If the child buys his mother who is a slave, she becomes free for him by the purchase alone, and there is no need to state the freeing openly. It is not permitted for a child to make his parents or one of the two slaves; if this happens; it is among the signs of the Hour and the proofs of the changing of the times.",
+   "glossaryTerms": [
+    "s.islam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3776:sharh",
+   "hadith": "3776",
+   "field": "sharh",
+   "ar": "إن الرجل العظيم صاحب البنية الضخمة المتعاظم على خلق الله في الدنيا المتجبر المتغطرس بأفعاله وأقواله، فإنه يوم القيامة لا يزن عند الله جناح بعوضة، ولا تكون له قيمة ولا منزلة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3776",
+   "sentences": [
+    "ትልቅ የሆነው፣ ግዙፍ የሰውነት አቋም ባለቤት የሆነው፣ በዱንያ ሕይወት በአላህ ፍጡራን ላይ ራሱን ከፍ አድርጎ የሚኮራው፣ በሥራዎቹና በንግግሮቹ ጨቋኝና ትዕቢተኛ የሆነው ሰው፣ እርሱ «يوم القيامة لا يزن عند الله جناح بعوضة»፣ ለእርሱም ምንም ዓይነት ዋጋም ሆነ ደረጃ አይኖረውም።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ትልቅ የሆነው፣ ግዙፍ የሰውነት አቋም ባለቤት የሆነው፣ በዱንያ ሕይወት በአላህ ፍጡራን ላይ ራሱን ከፍ አድርጎ የሚኮራው፣ በሥራዎቹና በንግግሮቹ ጨቋኝና ትዕቢተኛ የሆነው ሰው፣ እርሱ «يوم القيامة لا يزن عند الله جناح بعوضة»፣ ለእርሱም ምንም ዓይነት ዋጋም ሆነ ደረጃ አይኖረውም።",
+   "backSentences": [
+    "The big man, the owner of a huge build, who exalts himself proudly over Allah's creatures in the life of this world, who is oppressive and arrogant in his deeds and his words, he «يوم القيامة لا يزن عند الله جناح بعوضة», and he will have no value or standing of any kind."
+   ],
+   "backTranslation": "The big man, the owner of a huge build, who exalts himself proudly over Allah's creatures in the life of this world, who is oppressive and arrogant in his deeds and his words, he «يوم القيامة لا يزن عند الله جناح بعوضة», and he will have no value or standing of any kind.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya"
+   ],
+   "keptArabic": [
+    "يوم القيامة لا يزن عند الله جناح بعوضة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3776:benefits",
+   "hadith": "3776",
+   "field": "benefits",
+   "ar": [
+    "أن قيمة الإنسان بعمله لا بشكله وجسمه يوم القيامة.",
+    "العبرة بالمقاييس الشرعية لا بالتصورات البشرية .",
+    "أنَّ ذا القَدْر والجَاه في الدنيا إذا لم يكن ذا تقوى، فليس له قَدْر عند الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3776",
+   "sentences": [
+    "በትንሳኤ ቀን የሰው ዋጋ የሚለካው በሥራው እንጂ በመልኩና በሰውነቱ አለመሆኑ።",
+    "ዋናው ቁም ነገር የሸሪዓ መለኪያዎች እንጂ የሰው ልጆች ግምቶችና አመለካከቶች አይደሉም።",
+    "በዱንያ ደረጃና ክብር ያለው ሰው አላህን የሚፈራ ካልሆነ በአላህ ተዓላ ዘንድ ምንም ደረጃ የለውም።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "በትንሳኤ ቀን የሰው ዋጋ የሚለካው በሥራው እንጂ በመልኩና በሰውነቱ አለመሆኑ።",
+    "ዋናው ቁም ነገር የሸሪዓ መለኪያዎች እንጂ የሰው ልጆች ግምቶችና አመለካከቶች አይደሉም።",
+    "በዱንያ ደረጃና ክብር ያለው ሰው አላህን የሚፈራ ካልሆነ በአላህ ተዓላ ዘንድ ምንም ደረጃ የለውም።"
+   ],
+   "backSentences": [
+    "That on the Day of Resurrection a person's value is measured by his deeds, not by his looks and his body.",
+    "The main thing is the measures of the Sharia, not the notions and views of human beings.",
+    "A person with rank and honour in this world, if he is not one who fears Allah, has no rank at all with Allah the Exalted."
+   ],
+   "backTranslation": "That on the Day of Resurrection a person's value is measured by his deeds, not by his looks and his body. The main thing is the measures of the Sharia, not the notions and views of human beings. A person with rank and honour in this world, if he is not one who fears Allah, has no rank at all with Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.qiyamah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3792:sharh",
+   "hadith": "3792",
+   "field": "sharh",
+   "ar": "معنى الحديث: أي إذا أصلح العبد حاله مع سيده؛ بأن قام بما وجب عليه من طاعته فيما يأمره به بالمعروف وقام بحق الله تعالى من أداء الواجبات واجتناب المنهيات، فإن له الأجر مرتين يوم القيامة.\nالأول: أجر قيامه بحق سيده فيما وجب عليه.\nالثاني: أجر القيام بحق الله تعالى فيما افترضه الله عليه.\nو أبو هريرة رضي الله عنه بعد رواية الحديث: أقسم بالله أنه لولا الجهاد في سبيل الله والحج وبرُّ أمه، لتمنى أن يكون عبداً مملوكًا.\nإلا أن الذي يمنعه من ذلك: الجهاد في سبيل الله؛ لأن العبد ليس له الخروج للجهاد، إلا بإذن سيده وقد يمنعه لحاجته أو خوف هلاكه.\nولولا الحج لتمنى أن يكون عبداً مملوكاً؛ لأن العبد ليس له الخروج للحج إلا بإذن سيده، فقد يمنعه من الحج لحاجته إليه. \nومما يمنعه من تمني العبودية، بِرُّ أمه وطاعتها؛ فإن طاعة السيد مقدمة على طاعة والدته وحقه أوكد من حقها؛ لأن كلَّ منافعه مملوكة لسيده، فله التصرف المطلق، وهذا مما قد يمنعه من القيام على أمه وبرها وطاعتها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3792",
+   "sentences": [
+    "የሐዲሱ ትርጉም፦ ባሪያ ከጌታው ጋር ያለውን ሁኔታ ካስተካከለ፤",
+    "ማለትም ጌታው በመልካም በሚያዘው ነገር እርሱን መታዘዝ በእርሱ ላይ ግዴታ የሆነውን ከፈጸመ፣ ግዴታዎችን በመወጣትና የተከለከሉትን በመራቅ የአላህ ተዓላን ሐቅም ከፈጸመ፣ በትንሳኤ ቀን ለእርሱ ሁለት ጊዜ ምንዳ አለው።",
+    "የመጀመሪያው፦ በእርሱ ላይ ግዴታ በሆነው ነገር የጌታውን ሐቅ በመፈጸሙ የሚያገኘው ምንዳ።",
+    "ሁለተኛው፦ አላህ በእርሱ ላይ ግዴታ ባደረገው ነገር የአላህ ተዓላን ሐቅ በመፈጸሙ የሚያገኘው ምንዳ።",
+    "አቡ ሁረይራ አላህ መልካም ሥራውን ይውደድለትና ሐዲሱን ካስተላለፈ በኋላ፣ «لولا الجهاد في سبيل الله والحج وبرُّ» እናቱ ባይኖሩ ኖሮ የተገዛ ባሪያ መሆንን ይመኝ እንደነበር በአላህ ማለ።",
+    "ነገር ግን ከዚህ የሚከለክለው፦ በአላህ መንገድ ላይ ጂሃድ ነው፤",
+    "ምክንያቱም ባሪያ ያለ ጌታው ፈቃድ ለጂሃድ መውጣት አይችልም፣ ጌታውም ለራሱ ጉዳይ ወይም እንዳይጠፋ በመፍራት ሊከለክለው ይችላል።",
+    "ሐጅ ባይኖር ኖሮ የተገዛ ባሪያ መሆንን ይመኝ ነበር፤",
+    "ምክንያቱም ባሪያ ያለ ጌታው ፈቃድ ለሐጅ መውጣት አይችልም፣ ጌታውም ስለሚፈልገው ከሐጅ ሊከለክለው ይችላል።",
+    "የባርነትን መመኘት ከሚከለክሉት ነገሮች መካከል ለእናቱ በጎ መዋልና እርሷን መታዘዝ ነው፤",
+    "ምክንያቱም ጌታን መታዘዝ እናትን ከመታዘዝ ይቀድማል፣ የእርሱም ሐቅ ከእርሷ ሐቅ የበለጠ የጸና ነው፤",
+    "ምክንያቱም የባሪያው ጥቅሞች በሙሉ የጌታው ንብረት ናቸው፣ ፍጹም የማዘዝ ሥልጣንም አለው፣ ይህም እናቱን ከመንከባከብ፣ ለእርሷ በጎ ከመዋልና እርሷን ከመታዘዝ ሊከለክለው ይችላል።"
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
+   "text": "የሐዲሱ ትርጉም፦ ባሪያ ከጌታው ጋር ያለውን ሁኔታ ካስተካከለ፤ ማለትም ጌታው በመልካም በሚያዘው ነገር እርሱን መታዘዝ በእርሱ ላይ ግዴታ የሆነውን ከፈጸመ፣ ግዴታዎችን በመወጣትና የተከለከሉትን በመራቅ የአላህ ተዓላን ሐቅም ከፈጸመ፣ በትንሳኤ ቀን ለእርሱ ሁለት ጊዜ ምንዳ አለው።\n\nየመጀመሪያው፦ በእርሱ ላይ ግዴታ በሆነው ነገር የጌታውን ሐቅ በመፈጸሙ የሚያገኘው ምንዳ።\n\nሁለተኛው፦ አላህ በእርሱ ላይ ግዴታ ባደረገው ነገር የአላህ ተዓላን ሐቅ በመፈጸሙ የሚያገኘው ምንዳ።\n\nአቡ ሁረይራ አላህ መልካም ሥራውን ይውደድለትና ሐዲሱን ካስተላለፈ በኋላ፣ «لولا الجهاد في سبيل الله والحج وبرُّ» እናቱ ባይኖሩ ኖሮ የተገዛ ባሪያ መሆንን ይመኝ እንደነበር በአላህ ማለ።\n\nነገር ግን ከዚህ የሚከለክለው፦ በአላህ መንገድ ላይ ጂሃድ ነው፤ ምክንያቱም ባሪያ ያለ ጌታው ፈቃድ ለጂሃድ መውጣት አይችልም፣ ጌታውም ለራሱ ጉዳይ ወይም እንዳይጠፋ በመፍራት ሊከለክለው ይችላል።\n\nሐጅ ባይኖር ኖሮ የተገዛ ባሪያ መሆንን ይመኝ ነበር፤ ምክንያቱም ባሪያ ያለ ጌታው ፈቃድ ለሐጅ መውጣት አይችልም፣ ጌታውም ስለሚፈልገው ከሐጅ ሊከለክለው ይችላል።\n\nየባርነትን መመኘት ከሚከለክሉት ነገሮች መካከል ለእናቱ በጎ መዋልና እርሷን መታዘዝ ነው፤ ምክንያቱም ጌታን መታዘዝ እናትን ከመታዘዝ ይቀድማል፣ የእርሱም ሐቅ ከእርሷ ሐቅ የበለጠ የጸና ነው፤ ምክንያቱም የባሪያው ጥቅሞች በሙሉ የጌታው ንብረት ናቸው፣ ፍጹም የማዘዝ ሥልጣንም አለው፣ ይህም እናቱን ከመንከባከብ፣ ለእርሷ በጎ ከመዋልና እርሷን ከመታዘዝ ሊከለክለው ይችላል።",
+   "backSentences": [
+    "The meaning of the hadith: if the slave sets right his state with his master;",
+    "that is, if he fulfils what is obligatory on him of obeying his master in what he commands of good, and also fulfils the right of Allah the Exalted by carrying out the obligations and avoiding what is forbidden, he has a reward twice on the Day of Resurrection.",
+    "The first: the reward he gets for fulfilling his master's right in what is obligatory on him.",
+    "The second: the reward he gets for fulfilling the right of Allah the Exalted in what Allah made obligatory on him.",
+    "Abu Hurayrah, may Allah be pleased with his good deeds, after narrating the hadith, swore by Allah that were it not for «لولا الجهاد في سبيل الله والحج وبرُّ» his mother, he would wish to be an owned slave.",
+    "But what prevents him from this: striving in the path of Allah;",
+    "because a slave cannot go out for striving without his master's permission, and his master may prevent him for his own affair or for fear of his perishing.",
+    "Were it not for the Hajj, he would wish to be an owned slave;",
+    "because a slave cannot go out for the Hajj without his master's permission, and his master may prevent him from the Hajj because he needs him.",
+    "Among the things that prevent the wish for slavery is being dutiful to his mother and obeying her;",
+    "because obeying the master comes before obeying the mother, and his right is more binding than her right;",
+    "because all the slave's benefits are his master's property, and he has full authority to command, and this may prevent him from caring for his mother, being dutiful to her and obeying her."
+   ],
+   "backTranslation": "The meaning of the hadith: if the slave sets right his state with his master; that is, if he fulfils what is obligatory on him of obeying his master in what he commands of good, and also fulfils the right of Allah the Exalted by carrying out the obligations and avoiding what is forbidden, he has a reward twice on the Day of Resurrection. The first: the reward he gets for fulfilling his master's right in what is obligatory on him. The second: the reward he gets for fulfilling the right of Allah the Exalted in what Allah made obligatory on him. Abu Hurayrah, may Allah be pleased with his good deeds, after narrating the hadith, swore by Allah that were it not for «لولا الجهاد في سبيل الله والحج وبرُّ» his mother, he would wish to be an owned slave. But what prevents him from this: striving in the path of Allah; because a slave cannot go out for striving without his master's permission, and his master may prevent him for his own affair or for fear of his perishing. Were it not for the Hajj, he would wish to be an owned slave; because a slave cannot go out for the Hajj without his master's permission, and his master may prevent him from the Hajj because he needs him. Among the things that prevent the wish for slavery is being dutiful to his mother and obeying her; because obeying the master comes before obeying the mother, and his right is more binding than her right; because all the slave's benefits are his master's property, and he has full authority to command, and this may prevent him from caring for his mother, being dutiful to her and obeying her.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.hajj",
+    "s.qiyamah",
+    "s.ra",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لولا الجهاد في سبيل الله والحج وبرُّ"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3792:benefits",
+   "hadith": "3792",
+   "field": "benefits",
+   "ar": [
+    "مزيد الفضل للعبد الموصوف بتلك الصفة، لما يدخل عليه من مشقة الرق.",
+    "فضيلة الجهاد والحج وبر الوالدين، وخاصة الأم.",
+    "العبد لا جهاد عليه ولا حج، وإن صح ذلك منه.",
+    "الصلاح يشمل إحسان العبد والنصح لسيده."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3792",
+   "sentences": [
+    "ለባርነት ችግር ስለሚጋለጥ በዚያ ባሕሪ ለተገለጸው ባሪያ ተጨማሪ ብልጫ አለው።",
+    "የጂሃድ፣ የሐጅና ለወላጆች በጎ የመዋል በተለይም ለእናት ብልጫ።",
+    "ባሪያ ላይ ጂሃድም ሐጅም ግዴታ አይደለም፣ ቢፈጽማቸው ግን ትክክል ይሆናል።",
+    "መስተካከል ባሪያው መልካም መሥራቱንና ለጌታው መምከሩን ያካትታል።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "ለባርነት ችግር ስለሚጋለጥ በዚያ ባሕሪ ለተገለጸው ባሪያ ተጨማሪ ብልጫ አለው።",
+    "የጂሃድ፣ የሐጅና ለወላጆች በጎ የመዋል በተለይም ለእናት ብልጫ።",
+    "ባሪያ ላይ ጂሃድም ሐጅም ግዴታ አይደለም፣ ቢፈጽማቸው ግን ትክክል ይሆናል።",
+    "መስተካከል ባሪያው መልካም መሥራቱንና ለጌታው መምከሩን ያካትታል።"
+   ],
+   "backSentences": [
+    "The slave described by that quality has extra merit, because he is exposed to the hardship of slavery.",
+    "The merit of striving, the Hajj and being dutiful to parents, especially to the mother.",
+    "Neither striving nor the Hajj is obligatory on a slave, but if he performs them they are valid.",
+    "Being upright includes the slave's doing good and his sincere advice to his master."
+   ],
+   "backTranslation": "The slave described by that quality has extra merit, because he is exposed to the hardship of slavery. The merit of striving, the Hajj and being dutiful to parents, especially to the mother. Neither striving nor the Hajj is obligatory on a slave, but if he performs them they are valid. Being upright includes the slave's doing good and his sincere advice to his master.",
+   "glossaryTerms": [
+    "s.hajj"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3795:sharh",
+   "hadith": "3795",
+   "field": "sharh",
+   "ar": "يشير النبي صلى الله عليه وسلم إلى أن الرؤيا الصالحة هي المبشرات، وهي من آثار النبوة الباقية بعد انقطاع الوحي، ولا يبقى ما يعلم منه ما سيكون إلا الرؤيا الصالحة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3795",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መልካም ሕልም አብሳሪዎቹ መሆኗን፣ እርሷም ወሕይ ከተቋረጠ በኋላ ከቀሩት የነቢይነት ፈለጎች አንዷ መሆኗን፣ ከመልካም ሕልም በስተቀር ወደፊት የሚሆነው የሚታወቅበት ነገር እንዳልቀረ ይጠቁማሉ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መልካም ሕልም አብሳሪዎቹ መሆኗን፣ እርሷም ወሕይ ከተቋረጠ በኋላ ከቀሩት የነቢይነት ፈለጎች አንዷ መሆኗን፣ ከመልካም ሕልም በስተቀር ወደፊት የሚሆነው የሚታወቅበት ነገር እንዳልቀረ ይጠቁማሉ።",
+   "backSentences": [
+    "The Prophet, may Allah's blessing and peace be upon him, points out that the good dream is the glad tidings, that it is one of the traces of prophethood remaining after revelation ceased, and that nothing remains by which what will happen is known except the good dream."
+   ],
+   "backTranslation": "The Prophet, may Allah's blessing and peace be upon him, points out that the good dream is the glad tidings, that it is one of the traces of prophethood remaining after revelation ceased, and that nothing remains by which what will happen is known except the good dream.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3795:benefits",
+   "hadith": "3795",
+   "field": "benefits",
+   "ar": [
+    "أن من الرؤى ما هو حق يطلع بها الله المؤمن على ما سيكون من خير وشر. وذكر المبشرات خاصة خرج مخرج الأغلب أو اكتفاء بها عما يقابلها من المنذرات.",
+    "ما يراه العبد في منامه؛ فإما أن يكون رؤيا، وإما أن يكون حلمًا، والأول هو المراد هنا، والثاني من الشيطان.",
+    "الرؤيا لا يراها إلا المؤمن، وقد تُرى له، وهي في كل حال متعلقة به، وهي إكرام من الله لعبده، وهي قليلة في غيره.",
+    "الرؤيا جزء من أجزاء النبوة، بمعنى أن أول نبوة النبي صلى الله عليه وسلم كان يرى الرؤيا فتقع مثل فلق الصبح.",
+    "لا وحي لأحد بعد وفاة النبي -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3795",
+   "sentences": [
+    "ከሕልሞች መካከል እውነት የሆኑ አሉ፣ በእነርሱም አላህ ለአማኙ ወደፊት የሚሆነውን መልካምም ሆነ ክፉ ያሳውቀዋል።",
+    "አብሳሪዎቹን ብቻ መጥቀሱ በአብዛኛው ሁኔታ ላይ ተመሥርቶ ወይም በተቃራኒያቸው ያሉትን አስጠንቃቂዎች ከመጥቀስ በእነርሱ በቃ በማለት ነው።",
+    "ባሪያው በእንቅልፉ የሚያየው ነገር፤",
+    "ወይ መልካም ሕልም ይሆናል፣ ወይም ቅዠት ይሆናል፣ እዚህ የተፈለገው የመጀመሪያው ነው፣ ሁለተኛው ከሰይጣን ነው።",
+    "መልካም ሕልምን የሚያየው አማኝ ብቻ ነው፣ ወይም ለእርሱ ሊታይለት ይችላል፣ በማንኛውም ሁኔታ ከእርሱ ጋር የተያያዘ ነው፣ ከአላህ ለባሪያው የሚሰጥ ክብር ነው፣ በሌሎች ዘንድ ጥቂት ነው።",
+    "ሕልም ከነቢይነት ክፍሎች አንዱ ክፍል ነው፣ ይህም ማለት ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በነቢይነታቸው መጀመሪያ ሕልም ያዩ ነበር፣ እርሱም እንደ ንጋት ብርሃን ይፈጸም ነበር።",
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ከሞቱ በኋላ ለማንም ወሕይ የለም።"
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "ከሕልሞች መካከል እውነት የሆኑ አሉ፣ በእነርሱም አላህ ለአማኙ ወደፊት የሚሆነውን መልካምም ሆነ ክፉ ያሳውቀዋል። አብሳሪዎቹን ብቻ መጥቀሱ በአብዛኛው ሁኔታ ላይ ተመሥርቶ ወይም በተቃራኒያቸው ያሉትን አስጠንቃቂዎች ከመጥቀስ በእነርሱ በቃ በማለት ነው።",
+    "ባሪያው በእንቅልፉ የሚያየው ነገር፤ ወይ መልካም ሕልም ይሆናል፣ ወይም ቅዠት ይሆናል፣ እዚህ የተፈለገው የመጀመሪያው ነው፣ ሁለተኛው ከሰይጣን ነው።",
+    "መልካም ሕልምን የሚያየው አማኝ ብቻ ነው፣ ወይም ለእርሱ ሊታይለት ይችላል፣ በማንኛውም ሁኔታ ከእርሱ ጋር የተያያዘ ነው፣ ከአላህ ለባሪያው የሚሰጥ ክብር ነው፣ በሌሎች ዘንድ ጥቂት ነው።",
+    "ሕልም ከነቢይነት ክፍሎች አንዱ ክፍል ነው፣ ይህም ማለት ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በነቢይነታቸው መጀመሪያ ሕልም ያዩ ነበር፣ እርሱም እንደ ንጋት ብርሃን ይፈጸም ነበር።",
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ከሞቱ በኋላ ለማንም ወሕይ የለም።"
+   ],
+   "backSentences": [
+    "Among dreams there are true ones, through which Allah informs the believer of what will happen, good or bad.",
+    "Mentioning only the glad tidings is based on the most common case, or by making do with them instead of mentioning their opposite, the warnings.",
+    "What the servant sees in his sleep;",
+    "it is either a good dream or a nightmare; what is meant here is the first; the second is from the devil.",
+    "Only the believer sees the good dream, or it may be seen for him; in any case it concerns him; it is an honour given by Allah to the servant; it is rare among others.",
+    "The dream is one part of the parts of prophethood, meaning that the Prophet, may Allah's blessing and peace be upon him, saw dreams at the beginning of his prophethood, and they came true like the light of dawn.",
+    "There is no revelation for anyone after the Prophet, may Allah's blessing and peace be upon him, died."
+   ],
+   "backTranslation": "Among dreams there are true ones, through which Allah informs the believer of what will happen, good or bad. Mentioning only the glad tidings is based on the most common case, or by making do with them instead of mentioning their opposite, the warnings. What the servant sees in his sleep; it is either a good dream or a nightmare; what is meant here is the first; the second is from the devil. Only the believer sees the good dream, or it may be seen for him; in any case it concerns him; it is an honour given by Allah to the servant; it is rare among others. The dream is one part of the parts of prophethood, meaning that the Prophet, may Allah's blessing and peace be upon him, saw dreams at the beginning of his prophethood, and they came true like the light of dawn. There is no revelation for anyone after the Prophet, may Allah's blessing and peace be upon him, died.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.nabi",
+    "s.saw",
+    "s.shaytan"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3850:sharh",
+   "hadith": "3850",
+   "field": "sharh",
+   "ar": "لو كنت أملك من المال مقدار جبل أحد من الذهب الخالص لأنفقته كله في سبيل الله، ولم أبق منه إلا الشيء الذي أحتاج إليه في قضاء الحقوق، وتسديد الديون التي عليّ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3850",
+   "sentences": [
+    "የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ንግግር ትርጉም፦ የኡሑድ ተራራን የሚያክል ንጹህ ወርቅ ገንዘብ ቢኖረኝ ኖሮ ሁሉንም በአላህ መንገድ ላይ እለግሰው ነበር፣ መብቶችን ለመወጣትና በእኔ ላይ ያሉትን እዳዎች ለመክፈል ከሚያስፈልገኝ ነገር በስተቀር ከእርሱ ምንም አላስቀርም ነበር።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ንግግር ትርጉም፦ የኡሑድ ተራራን የሚያክል ንጹህ ወርቅ ገንዘብ ቢኖረኝ ኖሮ ሁሉንም በአላህ መንገድ ላይ እለግሰው ነበር፣ መብቶችን ለመወጣትና በእኔ ላይ ያሉትን እዳዎች ለመክፈል ከሚያስፈልገኝ ነገር በስተቀር ከእርሱ ምንም አላስቀርም ነበር።",
+   "backSentences": [
+    "The meaning of the words of the Prophet, peace and blessings of Allah be upon him: if I had wealth of pure gold the size of Mount Uhud, I would spend all of it in the path of Allah, and I would keep nothing of it except what I need to fulfil rights and to pay the debts upon me."
+   ],
+   "backTranslation": "The meaning of the words of the Prophet, peace and blessings of Allah be upon him: if I had wealth of pure gold the size of Mount Uhud, I would spend all of it in the path of Allah, and I would keep nothing of it except what I need to fulfil rights and to pay the debts upon me.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3852:sharh",
+   "hadith": "3852",
+   "field": "sharh",
+   "ar": "بين النبي صلى الله عليه وسلم أن حقيقة الغِنى ليس بكثرة المال، وإنما الغِنى الحقيقي غِنى النفس، فإذا استغنى المرء بما أوتي وقنِع به ورضي ولم يحرص على الازدياد ولا يلحَّ في الطلب، كان من أغنى الناس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3852",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የሀብት እውነታ በገንዘብ ብዛት እንዳልሆነ፣ እውነተኛው ሀብት የነፍስ ሀብት እንደሆነ ገለጹ፤ ሰው በተሰጠው ነገር ከተብቃቃ፣ በእርሱ ከረካና ከወደደ፣ ለመጨመር ካልጓጓና በመለመን ካልተጨቃጨቀ፣ ከሰዎች ሁሉ እጅግ ሀብታም ይሆናል።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የሀብት እውነታ በገንዘብ ብዛት እንዳልሆነ፣ እውነተኛው ሀብት የነፍስ ሀብት እንደሆነ ገለጹ፤ ሰው በተሰጠው ነገር ከተብቃቃ፣ በእርሱ ከረካና ከወደደ፣ ለመጨመር ካልጓጓና በመለመን ካልተጨቃጨቀ፣ ከሰዎች ሁሉ እጅግ ሀብታም ይሆናል።",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, made clear that the reality of richness is not in much wealth, but true richness is the richness of the soul; when a person makes do with what he was given, is content and pleased with it, does not crave increase and does not insist in asking, he will be the richest of people."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, made clear that the reality of richness is not in much wealth, but true richness is the richness of the soul; when a person makes do with what he was given, is content and pleased with it, does not crave increase and does not insist in asking, he will be the richest of people.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3852:benefits",
+   "hadith": "3852",
+   "field": "benefits",
+   "ar": [
+    "فيه بيان حقيقة الغنى.",
+    "الحث على الرضا بما قسمه الله تعالى، وعدم الحرص على الازدياد لغير حاجة والتطلع لما في أيدي الآخرين.",
+    "الغنى النافع الممدوح هو غنى النفس؛ لأنها إذا استغنت عما في أيدي الناس وقنعت بما قسمه الله لها كفت عن المطامع، وحفزت صاحبها إلى معالي الأمور ومكارم الأخلاق."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3852",
+   "sentences": [
+    "በውስጡ የሀብት እውነታ መገለጽ አለ።",
+    "አላህ ተዓላ ባከፋፈለው ነገር ላይ ወደ መውደድ ማነሳሳት፣ ያለ አስፈላጊነት ለመጨመር አለመጓጓትና በሌሎች እጅ ያለውን አለመመኘት።",
+    "ጠቃሚውና የተመሰገነው ሀብት የነፍስ ሀብት ነው፤",
+    "ምክንያቱም ነፍስ በሰዎች እጅ ካለው ነገር ስትብቃቃና አላህ ባከፋፈላት ነገር ስትረካ ከስግብግብነት ትቆጠባለች፣ ባለቤቷንም ወደ ከፍተኛ ጉዳዮችና ወደ መልካም ሥነ ምግባር ትገፋፋዋለች።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "በውስጡ የሀብት እውነታ መገለጽ አለ።",
+    "አላህ ተዓላ ባከፋፈለው ነገር ላይ ወደ መውደድ ማነሳሳት፣ ያለ አስፈላጊነት ለመጨመር አለመጓጓትና በሌሎች እጅ ያለውን አለመመኘት።",
+    "ጠቃሚውና የተመሰገነው ሀብት የነፍስ ሀብት ነው፤ ምክንያቱም ነፍስ በሰዎች እጅ ካለው ነገር ስትብቃቃና አላህ ባከፋፈላት ነገር ስትረካ ከስግብግብነት ትቆጠባለች፣ ባለቤቷንም ወደ ከፍተኛ ጉዳዮችና ወደ መልካም ሥነ ምግባር ትገፋፋዋለች።"
+   ],
+   "backSentences": [
+    "In it is the explanation of the reality of richness.",
+    "Urging contentment with what Allah the Exalted apportioned, not craving increase without need, and not looking to what is in the hands of others.",
+    "The beneficial and praised richness is the richness of the soul;",
+    "because when the soul is free of need for what is in people's hands and content with what Allah apportioned it, it refrains from greed and spurs its owner to lofty matters and noble character."
+   ],
+   "backTranslation": "In it is the explanation of the reality of richness. Urging contentment with what Allah the Exalted apportioned, not craving increase without need, and not looking to what is in the hands of others. The beneficial and praised richness is the richness of the soul; because when the soul is free of need for what is in people's hands and content with what Allah apportioned it, it refrains from greed and spurs its owner to lofty matters and noble character.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3853:benefits",
+   "hadith": "3853",
+   "field": "benefits",
+   "ar": [
+    "الكذب حرام من حيث الأصل، وإنما أبيح على سبيل الترخيص في هذه الأمور الثلاثة، لعظم المصلحة المترتبة على ذلك.",
+    "جواز الكذب لأجل الإصلاح بين المسلمين المتخاصمين.",
+    "جواز الكذب في حال الحرب ومخادعة العدو.",
+    "جواز إخبار الرجل زوجته بخلاف ما في قلبه تجاهها، وكذا العكس.",
+    "جواز التورية والمعاريض في الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3853",
+   "sentences": [
+    "ውሸት በመሠረቱ የተከለከለ ነው፤ የተፈቀደው በእነዚህ ሦስት ጉዳዮች ብቻ ሲሆን፣ ይህም በእነርሱ ላይ በሚመሠረተው ታላቅ ጥቅም ምክንያት እንደ ልዩ ፈቃድ ነው።",
+    "በተጣሉ የሙስሊም ወገኖች መካከል እርቅ ለማውረድ ሲባል መዋሸት የተፈቀደ መሆኑ።",
+    "በጦርነት ወቅትና ጠላትን በማታለል ረገድ መዋሸት የተፈቀደ መሆኑ።",
+    "ባል ለሚስቱ በልቡ ስለ እርሷ ካለው ስሜት ተቃራኒውን መናገሩ የተፈቀደ መሆኑ፣ ሚስትም እንዲሁ።",
+    "በንግግር ውስጥ ሁለት ትርጉም ያላቸውን አባባሎችና ፍንጮችን መጠቀም የተፈቀደ መሆኑ።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "ውሸት በመሠረቱ የተከለከለ ነው፤ የተፈቀደው በእነዚህ ሦስት ጉዳዮች ብቻ ሲሆን፣ ይህም በእነርሱ ላይ በሚመሠረተው ታላቅ ጥቅም ምክንያት እንደ ልዩ ፈቃድ ነው።",
+    "በተጣሉ የሙስሊም ወገኖች መካከል እርቅ ለማውረድ ሲባል መዋሸት የተፈቀደ መሆኑ።",
+    "በጦርነት ወቅትና ጠላትን በማታለል ረገድ መዋሸት የተፈቀደ መሆኑ።",
+    "ባል ለሚስቱ በልቡ ስለ እርሷ ካለው ስሜት ተቃራኒውን መናገሩ የተፈቀደ መሆኑ፣ ሚስትም እንዲሁ።",
+    "በንግግር ውስጥ ሁለት ትርጉም ያላቸውን አባባሎችና ፍንጮችን መጠቀም የተፈቀደ መሆኑ።"
+   ],
+   "backSentences": [
+    "Lying is forbidden in principle; it was allowed only as a concession in these three matters, because of the great benefit that rests on them.",
+    "The permissibility of lying to make peace between quarrelling Muslims.",
+    "The permissibility of lying in time of war and in deceiving the enemy.",
+    "The permissibility of a husband telling his wife the opposite of what is in his heart about her, and the wife likewise.",
+    "The permissibility of using words with a double meaning and hints in speech."
+   ],
+   "backTranslation": "Lying is forbidden in principle; it was allowed only as a concession in these three matters, because of the great benefit that rests on them. The permissibility of lying to make peace between quarrelling Muslims. The permissibility of lying in time of war and in deceiving the enemy. The permissibility of a husband telling his wife the opposite of what is in his heart about her, and the wife likewise. The permissibility of using words with a double meaning and hints in speech.",
+   "glossaryTerms": [
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -12818,6 +13769,14 @@
   {
    "id": "3729:sharh",
    "reason": "Sentence 6 quotes «وفي الحديث الآخر: إني لأعطي الرجل وغيره أحب إليَّ منه، خَشية أن يكب في النار على وجهه» (رواه مسلم), another hadith (Sa'd's) in no HadeethEnc Arabic text of our data; the checker reads it as this hadith's words (it shares «إني لأعطي الرجل»), but it is another hadith with no number here; translating around it or keeping it as this hadith's words would misattribute it (CLAUDE.md §1); decision 37: left out. For the coordinator: ha kept this row in opus5 (keptArabic). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3850:benefits",
+   "reason": "Benefit 4 gives, unquoted, «فقد كان ينفق إنفاق من لا يخشى الفقر», the words of HadeethEnc 3885 («فإن محمدا يعطي عطاء من لا يخشى الفقر») with one word changed; the checker gives no note (under its run threshold), and no tool keeps another hadith it did not find (the blind spot of 3703:benefits, left out in yo and ta in opus7 for the same words; ta and yo left this row out in opus8): translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3853:sharh",
+   "reason": "Sentence 2 quotes in round brackets, after «لقوله صلى الله عليه وسلم», «إياكم والكذب، فإن الكذب يهدي إلى الفجور …» (رواه مسلم), a hadith that stands in no HadeethEnc Arabic text in our data other than this explanation; the checker printed no note on it (the round-bracket blind spot noted in hadith-opus4): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus4) and ta (opus8). Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
