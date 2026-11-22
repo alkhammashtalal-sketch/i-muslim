@@ -1064,14 +1064,14 @@
    "ar": "ليس من شأن المؤمنين بالله ورسوله واليوم الآخر أن يستأذنوك -أيها النبي- في التخلف عن الجهاد في سبيل الله بالنفس والمال، وإنما هذا من شأن المنافقين. والله عليم بمن خافه فاتقاه بأداء فرائضه واجتناب نواهيه.",
    "sentences": [
     "Bai dace da mũminai masu ĩmãni da Allah da ManzonSa da Rãnar Lãhira ba su nemi izininka – ya Annabi – na zaman baya daga jihãdi a hanyar Allah da rai da dukiya; wannan dai yana daga sha'anin munãfukai ne.",
-    "Kuma Allah Masani ne ga wanda ya ji tsoronSa, ya kiyaye Shi ta hanyar sauke farillanSa da nisantar haninSa."
+    "Kuma Allah Masani ne ga wanda ya ji tsoronSa, ya yi taƙawa ta hanyar sauke farillanSa da nisantar haninSa."
    ],
-   "text": "Bai dace da mũminai masu ĩmãni da Allah da ManzonSa da Rãnar Lãhira ba su nemi izininka – ya Annabi – na zaman baya daga jihãdi a hanyar Allah da rai da dukiya; wannan dai yana daga sha'anin munãfukai ne. Kuma Allah Masani ne ga wanda ya ji tsoronSa, ya kiyaye Shi ta hanyar sauke farillanSa da nisantar haninSa.",
+   "text": "Bai dace da mũminai masu ĩmãni da Allah da ManzonSa da Rãnar Lãhira ba su nemi izininka – ya Annabi – na zaman baya daga jihãdi a hanyar Allah da rai da dukiya; wannan dai yana daga sha'anin munãfukai ne. Kuma Allah Masani ne ga wanda ya ji tsoronSa, ya yi taƙawa ta hanyar sauke farillanSa da nisantar haninSa.",
    "backSentences": [
     "It is not the way of the believers who believe in Allah, His Messenger and the Last Day to ask your permission – O Prophet – to stay behind from jihad in the path of Allah with life and wealth; this is only the way of the hypocrites.",
-    "And Allah is Knowing of whoever fears Him and guards against Him by fulfilling His obligations and avoiding His prohibitions."
+    "And Allah is Knowing of whoever fears Him and practises taqwa by fulfilling His obligations and avoiding His prohibitions."
    ],
-   "backTranslation": "It is not the way of the believers who believe in Allah, His Messenger and the Last Day to ask your permission – O Prophet – to stay behind from jihad in the path of Allah with life and wealth; this is only the way of the hypocrites. And Allah is Knowing of whoever fears Him and guards against Him by fulfilling His obligations and avoiding His prohibitions.",
+   "backTranslation": "It is not the way of the believers who believe in Allah, His Messenger and the Last Day to ask your permission – O Prophet – to stay behind from jihad in the path of Allah with life and wealth; this is only the way of the hypocrites. And Allah is Knowing of whoever fears Him and practises taqwa by fulfilling His obligations and avoiding His prohibitions.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
@@ -1275,13 +1275,13 @@
    "id": "quran:9:56",
    "ar": "ويحلف هؤلاء المنافقون بالله لكم أيها المؤمنون كذبًا وباطلا إنهم لمنكم، وليسوا منكم، ولكنهم قوم يخافون فيحلفون تَقِيَّة لكم.",
    "sentences": [
-    "Kuma waɗannan munãfukai suna rantsuwa da Allah gare ku – ya ku mũminai – ƙarya da ɓarna cewa lalle su daga cikinku suke, alhali ba daga cikinku suke ba, amma su mutane ne masu tsoro, sai suke rantsuwa don kare kansu daga gare ku."
+    "Kuma waɗannan munãfukai suna rantsuwa da Allah gare ku – ya ku mũminai – ƙarya da banza cewa lalle su daga cikinku suke, alhali ba daga cikinku suke ba, amma su mutane ne masu tsoro, sai suke rantsuwa don kare kansu daga gare ku."
    ],
-   "text": "Kuma waɗannan munãfukai suna rantsuwa da Allah gare ku – ya ku mũminai – ƙarya da ɓarna cewa lalle su daga cikinku suke, alhali ba daga cikinku suke ba, amma su mutane ne masu tsoro, sai suke rantsuwa don kare kansu daga gare ku.",
+   "text": "Kuma waɗannan munãfukai suna rantsuwa da Allah gare ku – ya ku mũminai – ƙarya da banza cewa lalle su daga cikinku suke, alhali ba daga cikinku suke ba, amma su mutane ne masu tsoro, sai suke rantsuwa don kare kansu daga gare ku.",
    "backSentences": [
-    "And these hypocrites swear by Allah to you – O believers – falsely and vainly that they are of you, while they are not of you, but they are a people who fear, so they swear to shield themselves from you."
+    "And these hypocrites swear by Allah to you – O believers – falsely and in vain that they are of you, while they are not of you, but they are a people who fear, so they swear to shield themselves from you."
    ],
-   "backTranslation": "And these hypocrites swear by Allah to you – O believers – falsely and vainly that they are of you, while they are not of you, but they are a people who fear, so they swear to shield themselves from you.",
+   "backTranslation": "And these hypocrites swear by Allah to you – O believers – falsely and in vain that they are of you, while they are not of you, but they are a people who fear, so they swear to shield themselves from you.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun"
@@ -1458,13 +1458,13 @@
    "id": "quran:9:64",
    "ar": "يخاف المنافقون أن تنزل في شأنهم سورة تخبرهم بما يضمرونه في قلوبهم من الكفر، قل لهم -أيها النبي-: استمروا على ما أنتم عليه من الاستهزاء والسخرية، إن الله مخرج حقيقة ما تحذرون.",
    "sentences": [
-    "“Munãfukai sunã tsõron a saukar da wata sũra a kansu” [Sũrar At-Tawba 9:64, ma'anar Alƙur'ãni ta Gummi] – game da sha'aninsu –, wadda za ta ba su labarin abin da suke ɓoyewa a cikin zukatansu na kafirci; ka ce musu – ya Annabi –: Ku ci gaba a kan abin da kuke kai na izgili da wulakantarwa, “Lalle ne, Allah ne Mai fitai da abin da kuke tsõro” [Sũrar At-Tawba 9:64, ma'anar Alƙur'ãni ta Gummi] – gaskiyarsa –."
+    "“Munãfukai sunã tsõron a saukar da wata sũra a kansu” [Sũrar At-Tawba 9:64, ma'anar Alƙur'ãni ta Gummi] – game da sha'aninsu –, wadda za ta ba su labarin abin da suke ɓoyewa a cikin zukatansu na kafirci; ka ce musu – ya Annabi –: Ku ci gaba a kan abin da kuke kai na izgili da dãriya, “Lalle ne, Allah ne Mai fitai da abin da kuke tsõro” [Sũrar At-Tawba 9:64, ma'anar Alƙur'ãni ta Gummi] – gaskiyarsa –."
    ],
-   "text": "“Munãfukai sunã tsõron a saukar da wata sũra a kansu” [Sũrar At-Tawba 9:64, ma'anar Alƙur'ãni ta Gummi] – game da sha'aninsu –, wadda za ta ba su labarin abin da suke ɓoyewa a cikin zukatansu na kafirci; ka ce musu – ya Annabi –: Ku ci gaba a kan abin da kuke kai na izgili da wulakantarwa, “Lalle ne, Allah ne Mai fitai da abin da kuke tsõro” [Sũrar At-Tawba 9:64, ma'anar Alƙur'ãni ta Gummi] – gaskiyarsa –.",
+   "text": "“Munãfukai sunã tsõron a saukar da wata sũra a kansu” [Sũrar At-Tawba 9:64, ma'anar Alƙur'ãni ta Gummi] – game da sha'aninsu –, wadda za ta ba su labarin abin da suke ɓoyewa a cikin zukatansu na kafirci; ka ce musu – ya Annabi –: Ku ci gaba a kan abin da kuke kai na izgili da dãriya, “Lalle ne, Allah ne Mai fitai da abin da kuke tsõro” [Sũrar At-Tawba 9:64, ma'anar Alƙur'ãni ta Gummi] – gaskiyarsa –.",
    "backSentences": [
-    "\"The hypocrites are in fear that a sura be sent down upon them\" [9:64, translation of the meanings by Gummi] – concerning their affair –, which would tell them what they hide in their hearts of disbelief; say to them – O Prophet –: Carry on with the mockery and ridicule you are upon, \"surely Allah is the One who brings out what you fear\" [9:64, translation of the meanings by Gummi] – its reality –."
+    "\"The hypocrites are in fear that a sura be sent down upon them\" [9:64, translation of the meanings by Gummi] – concerning their affair –, which would tell them what they hide in their hearts of disbelief; say to them – O Prophet –: Carry on with the mockery and laughter at others you are upon, \"surely Allah is the One who brings out what you fear\" [9:64, translation of the meanings by Gummi] – its reality –."
    ],
-   "backTranslation": "\"The hypocrites are in fear that a sura be sent down upon them\" [9:64, translation of the meanings by Gummi] – concerning their affair –, which would tell them what they hide in their hearts of disbelief; say to them – O Prophet –: Carry on with the mockery and ridicule you are upon, \"surely Allah is the One who brings out what you fear\" [9:64, translation of the meanings by Gummi] – its reality –.",
+   "backTranslation": "\"The hypocrites are in fear that a sura be sent down upon them\" [9:64, translation of the meanings by Gummi] – concerning their affair –, which would tell them what they hide in their hearts of disbelief; say to them – O Prophet –: Carry on with the mockery and laughter at others you are upon, \"surely Allah is the One who brings out what you fear\" [9:64, translation of the meanings by Gummi] – its reality –.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi"
