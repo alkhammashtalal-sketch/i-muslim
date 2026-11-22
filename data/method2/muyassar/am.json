@@ -5279,6 +5279,340 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:2:184",
+   "ar": "فرض الله عليكم صيام أيام معلومة العدد وهي أيام شهر رمضان. فمن كان منكم مريضًا يشق عليه الصوم، أو مسافرًا فله أن يفطر، وعليه صيام عدد من أيام أُخَر بقدر التي أفطر فيها. وعلى الذين يتكلفون الصيام ويشقُّ عليهم مشقة غير محتملة كالشيخ الكبير، والمريض الذي لا يُرْجَى شفاؤه، فدية عن كل يوم يفطره، وهي طعام مسكين، فمن زاد في قدر الفدية تبرعًا منه فهو خير له، وصيامكم خير لكم -مع تحمُّل المشقة- من إعطاء الفدية، إن كنتم تعلمون الفضل العظيم للصوم عند الله تعالى.",
+   "sentences": [
+    "አላህ በእናንተ ላይ ቁጥራቸው የታወቀ ቀኖችን መጾም ግዴታ አደረገ፤ እነርሱም የረመዳን ወር ቀኖች ናቸው።",
+    "ከእናንተ ጾም የሚያስቸግረው በሽተኛ ወይም መንገደኛ የሆነ ሰው ማፍጠር ይችላል፤ ባፈጠረባቸው ቀኖች ልክም ከሌሎች ቀኖች ቁጥር መጾም አለበት።",
+    "በእነዚያ ጾምን በታላቅ ችግር በሚችሉትና የማይቻል ችግር በሚያስከትልባቸው ላይ፣ እንደ ትልቅ ሽማግሌና መዳኑ ተስፋ እንደማይደረግ በሽተኛ፣ ለሚያፈጥሩት ለእያንዳንዱ ቀን ቤዛ አለባቸው፤ እርሱም ድሃን ማብላት ነው፤ በቤዛው መጠን ላይ በፈቃዱ የጨመረ ሰው እርሱ ለእርሱ የተሻለ ነው፤ ችግሩን ተሸክማችሁ መጾማችሁም ቤዛን ከመስጠት ለእናንተ የተሻለ ነው፤ የጾምን በአላህ – ከፍ ያለው – ዘንድ ያለውን ታላቅ ብልጫ የምታውቁ ብትሆኑ።"
+   ],
+   "text": "አላህ በእናንተ ላይ ቁጥራቸው የታወቀ ቀኖችን መጾም ግዴታ አደረገ፤ እነርሱም የረመዳን ወር ቀኖች ናቸው። ከእናንተ ጾም የሚያስቸግረው በሽተኛ ወይም መንገደኛ የሆነ ሰው ማፍጠር ይችላል፤ ባፈጠረባቸው ቀኖች ልክም ከሌሎች ቀኖች ቁጥር መጾም አለበት። በእነዚያ ጾምን በታላቅ ችግር በሚችሉትና የማይቻል ችግር በሚያስከትልባቸው ላይ፣ እንደ ትልቅ ሽማግሌና መዳኑ ተስፋ እንደማይደረግ በሽተኛ፣ ለሚያፈጥሩት ለእያንዳንዱ ቀን ቤዛ አለባቸው፤ እርሱም ድሃን ማብላት ነው፤ በቤዛው መጠን ላይ በፈቃዱ የጨመረ ሰው እርሱ ለእርሱ የተሻለ ነው፤ ችግሩን ተሸክማችሁ መጾማችሁም ቤዛን ከመስጠት ለእናንተ የተሻለ ነው፤ የጾምን በአላህ – ከፍ ያለው – ዘንድ ያለውን ታላቅ ብልጫ የምታውቁ ብትሆኑ።",
+   "backSentences": [
+    "Allah made obligatory on you fasting a known number of days, which are the days of the month of Ramadan.",
+    "Whoever of you is ill, for whom fasting is hard, or a traveller, may break the fast, and he must fast a number of other days equal to those on which he broke it.",
+    "And upon those who manage the fast only with great hardship that cannot be borne, such as the very old man and the sick person whose recovery is not hoped for, is a ransom for each day they break, which is feeding a poor person; whoever voluntarily adds to the amount of the ransom, it is better for him; and your fasting – bearing the hardship – is better for you than giving the ransom, if you know the great merit of fasting with Allah – the Exalted –."
+   ],
+   "backTranslation": "Allah made obligatory on you fasting a known number of days, which are the days of the month of Ramadan. Whoever of you is ill, for whom fasting is hard, or a traveller, may break the fast, and he must fast a number of other days equal to those on which he broke it. And upon those who manage the fast only with great hardship that cannot be borne, such as the very old man and the sick person whose recovery is not hoped for, is a ransom for each day they break, which is feeding a poor person; whoever voluntarily adds to the amount of the ransom, it is better for him; and your fasting – bearing the hardship – is better for you than giving the ransom, if you know the great merit of fasting with Allah – the Exalted –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.siyam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:185",
+   "ar": "شهر رمضان الذي ابتدأ الله فيه إنزال القرآن في ليلة القدر؛ هداية للناس إلى الحق، فيه أوضح الدلائل على هدى الله، وعلى الفارق بين الحق والباطل. فمن حضر منكم الشهر وكان صحيحًا مقيمًا فليصم نهاره. ويُرخَّص للمريض والمسافر في الفطر، ثم يقضيان عدد تلك الأيام. يريد الله تعالى بكم اليسر والسهولة في شرائعه، ولا يريد بكم العسر والمشقة، ولتكملوا عدة الصيام شهرًا، ولتختموا الصيام بتكبير الله في عيد الفطر، ولتعظموه على هدايته لكم، ولكي تشكروا له على ما أنعم به عليكم من الهداية والتوفيق والتيسير.",
+   "sentences": [
+    "የረመዳን ወር አላህ በእርሱ ውስጥ በለይለተል ቀድር ቁርኣንን ማውረድ የጀመረበት ነው፤",
+    "ለሰዎች ወደ እውነት መምሪያ ሆኖ፣ በእርሱ ውስጥ በአላህ መምራት ላይና እውነትን ከውሸት በሚለየው ላይ እጅግ ግልጽ ማስረጃዎች አሉ።",
+    "ከእናንተ ወሩን ያገኘ፣ ጤነኛና ነዋሪ የሆነ ሰው ቀኑን ይጹም።",
+    "ለበሽተኛና ለመንገደኛ ማፍጠር ተፈቅዷል፤ ከዚያም የእነዚያን ቀኖች ቁጥር ይቅሩ።",
+    "አላህ – ከፍ ያለው – በሕግጋቱ ውስጥ በእናንተ ገርነትንና ቀላልነትን ይሻል፤ በእናንተ ችግርንና አስቸጋሪነትን አይሻም፤ የጾምን ቁጥር አንድ ወር እንድትሞሉ፣ ጾምንም በዒደል ፊጥር አላህን በማላቅ እንድትደመድሙ፣ ስለመራችሁም እንድታከብሩት፣ ከመምራት፣ ከማገጣጠምና ከማገራት በእናንተ ላይ ስለዋለው ጸጋ እንድታመሰግኑትም ነው።"
+   ],
+   "text": "የረመዳን ወር አላህ በእርሱ ውስጥ በለይለተል ቀድር ቁርኣንን ማውረድ የጀመረበት ነው፤ ለሰዎች ወደ እውነት መምሪያ ሆኖ፣ በእርሱ ውስጥ በአላህ መምራት ላይና እውነትን ከውሸት በሚለየው ላይ እጅግ ግልጽ ማስረጃዎች አሉ። ከእናንተ ወሩን ያገኘ፣ ጤነኛና ነዋሪ የሆነ ሰው ቀኑን ይጹም። ለበሽተኛና ለመንገደኛ ማፍጠር ተፈቅዷል፤ ከዚያም የእነዚያን ቀኖች ቁጥር ይቅሩ። አላህ – ከፍ ያለው – በሕግጋቱ ውስጥ በእናንተ ገርነትንና ቀላልነትን ይሻል፤ በእናንተ ችግርንና አስቸጋሪነትን አይሻም፤ የጾምን ቁጥር አንድ ወር እንድትሞሉ፣ ጾምንም በዒደል ፊጥር አላህን በማላቅ እንድትደመድሙ፣ ስለመራችሁም እንድታከብሩት፣ ከመምራት፣ ከማገጣጠምና ከማገራት በእናንተ ላይ ስለዋለው ጸጋ እንድታመሰግኑትም ነው።",
+   "backSentences": [
+    "The month of Ramadan is the one in which Allah began the sending down of the Qur'an, on the Night of Decree;",
+    "as guidance for people to the truth; in it are the clearest proofs of the guidance of Allah and of the criterion between truth and falsehood.",
+    "Whoever of you witnesses the month, being healthy and resident, let him fast its days.",
+    "The sick and the traveller are permitted to break the fast, then they make up the number of those days.",
+    "Allah – the Exalted – wants ease and lightness for you in His laws, and does not want hardship and difficulty for you; and that you complete the number of the fast, a month, and seal the fast by magnifying Allah on the feast of breaking the fast, and honour Him for guiding you, and that you thank Him for what He bestowed on you of guidance, success and ease."
+   ],
+   "backTranslation": "The month of Ramadan is the one in which Allah began the sending down of the Qur'an, on the Night of Decree; as guidance for people to the truth; in it are the clearest proofs of the guidance of Allah and of the criterion between truth and falsehood. Whoever of you witnesses the month, being healthy and resident, let him fast its days. The sick and the traveller are permitted to break the fast, then they make up the number of those days. Allah – the Exalted – wants ease and lightness for you in His laws, and does not want hardship and difficulty for you; and that you complete the number of the fast, a month, and seal the fast by magnifying Allah on the feast of breaking the fast, and honour Him for guiding you, and that you thank Him for what He bestowed on you of guidance, success and ease.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.siyam"
+   ],
+   "hadithExceptions": [
+    {
+     "run": "القرآن في ليلة القدر",
+     "reason": "the Muyassar's own statement that the Quran began to be sent down on the Night of Decree, explaining 2:185 (and 97:1); HadeethEnc 65232 (a report of Ibn Abbas) has the same four words inside a different sentence of his, which the Muyassar does not quote"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:186",
+   "ar": "وإذا سألك -أيها النبي- عبادي عني فقل لهم: إني قريب منهم، أُجيب دعوة الداعي إذا دعاني، فليطيعوني فيما أمرتهم به ونهيتهم عنه، وليؤمنوا بي، لعلهم يهتدون إلى مصالح دينهم ودنياهم. وفي هذه الآية إخبار منه سبحانه عن قربه من عباده، القرب اللائق بجلاله.",
+   "sentences": [
+    "“ባሮቼም ከእኔ በጠየቁህ ጊዜ (እንዲህ በላቸው)፡- እኔ ቅርብ ነኝ፡፡ የለማኝን ጸሎት በለመነኝ ጊዜ እቀበለዋለሁ” [አል-በቀራ 2:186፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ነቢዩ ሆይ፣ በጠየቁህ ጊዜ ለእነርሱ ቅርብ መሆኔን ንገራቸው –፤ ስለዚህ ባዘዝኳቸውና በከለከልኳቸው ነገር ይታዘዙኝ፣ በእኔም ይመኑ፤ ለሃይማኖታቸውና ለቅርቢቱ ዓለማቸው ወደሚበጃቸው ይመሩ ዘንድ።",
+    "በዚህ አንቀጽ ውስጥ ከእርሱ – ጥራት ይገባውና – ለባሮቹ ስላለው ቅርበት፣ ለክብሩ የሚገባ ቅርበት፣ ዜና አለ።"
+   ],
+   "text": "“ባሮቼም ከእኔ በጠየቁህ ጊዜ (እንዲህ በላቸው)፡- እኔ ቅርብ ነኝ፡፡ የለማኝን ጸሎት በለመነኝ ጊዜ እቀበለዋለሁ” [አል-በቀራ 2:186፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ነቢዩ ሆይ፣ በጠየቁህ ጊዜ ለእነርሱ ቅርብ መሆኔን ንገራቸው –፤ ስለዚህ ባዘዝኳቸውና በከለከልኳቸው ነገር ይታዘዙኝ፣ በእኔም ይመኑ፤ ለሃይማኖታቸውና ለቅርቢቱ ዓለማቸው ወደሚበጃቸው ይመሩ ዘንድ። በዚህ አንቀጽ ውስጥ ከእርሱ – ጥራት ይገባውና – ለባሮቹ ስላለው ቅርበት፣ ለክብሩ የሚገባ ቅርበት፣ ዜና አለ።",
+   "backSentences": [
+    "\"And when My servants ask you about Me (say to them): I am near. I answer the prayer of the supplicant when he calls upon Me\" [2:186, translation of the meanings by Sadiq] – O Prophet, when they ask you, tell them that I am near to them –; so let them obey Me in what I command and forbid them, and believe in Me, so that they may be guided to what is good for their religion and their world.",
+    "In this verse is news from Him – glory be to Him – of His nearness to His servants, a nearness befitting His majesty."
+   ],
+   "backTranslation": "\"And when My servants ask you about Me (say to them): I am near. I answer the prayer of the supplicant when he calls upon Me\" [2:186, translation of the meanings by Sadiq] – O Prophet, when they ask you, tell them that I am near to them –; so let them obey Me in what I command and forbid them, and believe in Me, so that they may be guided to what is good for their religion and their world. In this verse is news from Him – glory be to Him – of His nearness to His servants, a nearness befitting His majesty.",
+   "glossaryTerms": [
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:186",
+     "sura": 2,
+     "aya": 186,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ባሮቼም ከእኔ በጠየቁህ ጊዜ (እንዲህ በላቸው)፡- እኔ ቅርብ ነኝ፡፡ የለማኝን ጸሎት በለመነኝ ጊዜ እቀበለዋለሁ",
+     "ar": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:187",
+   "ar": "أباح الله لكم في ليالي شهر رمضان جماعَ نسائكم، هنَّ ستر وحفظ لكم، وأنتم ستر وحفظ لهن. علم الله أنكم كنتم تخونون أنفسكم؛ بمخالفة ما حرَّمه الله عليكم من مجامعة النساء بعد العشاء في ليالي الصيام -وكان ذلك في أول الإسلام-، فتاب الله عليكم ووسَّع لكم في الأمر، فالآن جامعوهن، واطلبوا ما قدَّره الله لكم من الأولاد، وكلوا واشربوا حتى يتبَيَّن ضياء الصباح من سواد الليل، بظهور الفجر الصادق، ثم أتموا الصيام بالإمساك عن المفطرات إلى دخول الليل بغروب الشمس. ولا تجامعوا نساءكم أو تتعاطوا ما يفضي إلى جماعهن إذا كنتم معتكفين في المساجد؛ لأن هذا يفسد الاعتكاف (وهو الإقامة في المسجد مدة معلومة بنيَّة التقرب إلى الله تعالى). تلك الأحكام التي شرعها الله لكم هي حدوده الفاصلة بين الحلال والحرام، فلا تقربوها حتى لا تقعوا في الحرام. بمثل هذا البيان الواضح يبين الله آياته وأحكامه للناس؛ كي يتقوه ويخشَوْه.",
+   "sentences": [
+    "አላህ በረመዳን ወር ሌሊቶች ከሴቶቻችሁ ጋር መገናኘትን ለእናንተ ፈቀደ፤ እነርሱ ለእናንተ መሸፈኛና መጠበቂያ ናቸው፤ እናንተም ለእነርሱ መሸፈኛና መጠበቂያ ናችሁ።",
+    "አላህ ነፍሶቻችሁን ታታልሉ እንደነበራችሁ ዐወቀ፤",
+    "አላህ በእናንተ ላይ እርም ያደረገውን – በጾም ሌሊቶች ከዒሻእ በኋላ ከሴቶች ጋር መገናኘትን – በመጣሳችሁ፤ ይህም በእስልምና መጀመሪያ ላይ ነበር፤ አላህም ንስሐችሁን ተቀበለ፤ ጉዳዩንም አሰፋላችሁ፤ ስለዚህ አሁን ተገናኙዋቸው፤ “አላህም ለናንተ የጻፈላችሁን ነገር (ልጅን) ፈልጉ፡፡ ከጎህ የኾነው ነጩ ክርም ከጥቁሩ ክር (ከሌሊት ጨለማ) ለእናንተ እስከሚገልጽላችሁ ድረስ ብሉ፤ ጠጡም” [አል-በቀራ 2:187፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – እውነተኛው ጎህ በመውጣቱ የንጋት ብርሃን ከሌሊት ጨለማ እስኪለይ ድረስ –፤ ከዚያም ጾምን ከሚያፈጥሩ ነገሮች በመታቀብ ፀሐይ በመጥለቋ ሌሊቱ እስኪገባ ድረስ ሙሉ።",
+    "በመስጊዶች ውስጥ ኢዕቲካፍ ላይ ስትሆኑ ከሴቶቻችሁ ጋር አትገናኙ፣ ወደ መገናኘት የሚያደርሰውንም አትፈጽሙ፤",
+    "ምክንያቱም ይህ ኢዕቲካፍን ያበላሻል (እርሱም ወደ አላህ – ከፍ ያለው – የመቃረብ ኒያ በማድረግ ለተወሰነ ጊዜ በመስጊድ ውስጥ መቆየት ነው)።",
+    "እነዚያ አላህ ለእናንተ የደነገጋቸው ሕግጋት በተፈቀደውና እርም በሆነው መካከል የሚለዩ ድንበሮቹ ናቸው፤ እርም ውስጥ እንዳትወድቁ አትቅረቧቸው።",
+    "በዚህ በመሰለ ግልጽ ማብራሪያ አላህ አንቀጾቹንና ሕግጋቱን ለሰዎች ያብራራል፤",
+    "እርሱን እንዲፈሩትና እንዲሰጉት።"
+   ],
+   "text": "አላህ በረመዳን ወር ሌሊቶች ከሴቶቻችሁ ጋር መገናኘትን ለእናንተ ፈቀደ፤ እነርሱ ለእናንተ መሸፈኛና መጠበቂያ ናቸው፤ እናንተም ለእነርሱ መሸፈኛና መጠበቂያ ናችሁ። አላህ ነፍሶቻችሁን ታታልሉ እንደነበራችሁ ዐወቀ፤ አላህ በእናንተ ላይ እርም ያደረገውን – በጾም ሌሊቶች ከዒሻእ በኋላ ከሴቶች ጋር መገናኘትን – በመጣሳችሁ፤ ይህም በእስልምና መጀመሪያ ላይ ነበር፤ አላህም ንስሐችሁን ተቀበለ፤ ጉዳዩንም አሰፋላችሁ፤ ስለዚህ አሁን ተገናኙዋቸው፤ “አላህም ለናንተ የጻፈላችሁን ነገር (ልጅን) ፈልጉ፡፡ ከጎህ የኾነው ነጩ ክርም ከጥቁሩ ክር (ከሌሊት ጨለማ) ለእናንተ እስከሚገልጽላችሁ ድረስ ብሉ፤ ጠጡም” [አል-በቀራ 2:187፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – እውነተኛው ጎህ በመውጣቱ የንጋት ብርሃን ከሌሊት ጨለማ እስኪለይ ድረስ –፤ ከዚያም ጾምን ከሚያፈጥሩ ነገሮች በመታቀብ ፀሐይ በመጥለቋ ሌሊቱ እስኪገባ ድረስ ሙሉ። በመስጊዶች ውስጥ ኢዕቲካፍ ላይ ስትሆኑ ከሴቶቻችሁ ጋር አትገናኙ፣ ወደ መገናኘት የሚያደርሰውንም አትፈጽሙ፤ ምክንያቱም ይህ ኢዕቲካፍን ያበላሻል (እርሱም ወደ አላህ – ከፍ ያለው – የመቃረብ ኒያ በማድረግ ለተወሰነ ጊዜ በመስጊድ ውስጥ መቆየት ነው)። እነዚያ አላህ ለእናንተ የደነገጋቸው ሕግጋት በተፈቀደውና እርም በሆነው መካከል የሚለዩ ድንበሮቹ ናቸው፤ እርም ውስጥ እንዳትወድቁ አትቅረቧቸው። በዚህ በመሰለ ግልጽ ማብራሪያ አላህ አንቀጾቹንና ሕግጋቱን ለሰዎች ያብራራል፤ እርሱን እንዲፈሩትና እንዲሰጉት።",
+   "backSentences": [
+    "Allah has made lawful for you intercourse with your wives in the nights of the month of Ramadan; they are a covering and protection for you, and you are a covering and protection for them.",
+    "Allah knew that you used to deceive yourselves;",
+    "by breaking what Allah had forbidden you – intercourse with women after the night prayer in the nights of fasting; this was at the beginning of Islam –; and Allah accepted your repentance and widened the matter for you; so now have intercourse with them, \"and seek what Allah has written for you (a child). And eat and drink until the white thread of dawn becomes distinct to you from the black thread (the darkness of night)\" [2:187, translation of the meanings by Sadiq] – until the light of morning is distinct from the darkness of night by the rise of the true dawn –; then complete the fast by abstaining from what breaks it until the night comes with the setting of the sun.",
+    "Do not have intercourse with your wives, nor do what leads to it, while you are in i'tikaf in the mosques;",
+    "because this spoils i'tikaf (which is staying in the mosque for a set time with the intention of drawing near to Allah – the Exalted –).",
+    "Those rulings that Allah has laid down for you are His limits separating the lawful from the unlawful; do not approach them lest you fall into the unlawful.",
+    "With the like of this clear explanation Allah makes clear His verses and His rulings to people;",
+    "so that they may fear Him and dread Him."
+   ],
+   "backTranslation": "Allah has made lawful for you intercourse with your wives in the nights of the month of Ramadan; they are a covering and protection for you, and you are a covering and protection for them. Allah knew that you used to deceive yourselves; by breaking what Allah had forbidden you – intercourse with women after the night prayer in the nights of fasting; this was at the beginning of Islam –; and Allah accepted your repentance and widened the matter for you; so now have intercourse with them, \"and seek what Allah has written for you (a child). And eat and drink until the white thread of dawn becomes distinct to you from the black thread (the darkness of night)\" [2:187, translation of the meanings by Sadiq] – until the light of morning is distinct from the darkness of night by the rise of the true dawn –; then complete the fast by abstaining from what breaks it until the night comes with the setting of the sun. Do not have intercourse with your wives, nor do what leads to it, while you are in i'tikaf in the mosques; because this spoils i'tikaf (which is staying in the mosque for a set time with the intention of drawing near to Allah – the Exalted –). Those rulings that Allah has laid down for you are His limits separating the lawful from the unlawful; do not approach them lest you fall into the unlawful. With the like of this clear explanation Allah makes clear His verses and His rulings to people; so that they may fear Him and dread Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.siyam"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:187",
+     "sura": 2,
+     "aya": 187,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህም ለናንተ የጻፈላችሁን ነገር (ልጅን) ፈልጉ፡፡ ከጎህ የኾነው ነጩ ክርም ከጥቁሩ ክር (ከሌሊት ጨለማ) ለእናንተ እስከሚገልጽላችሁ ድረስ ብሉ፤ ጠጡም",
+     "ar": "وَابْتَغُوا مَا كَتَبَ اللَّهُ لَكُمْ وَكُلُوا وَاشْرَبُوا حَتَّىٰ يَتَبَيَّنَ لَكُمُ الْخَيْطُ الْأَبْيَضُ مِنَ الْخَيْطِ الْأَسْوَدِ مِنَ الْفَجْرِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:188",
+   "ar": "ولا يأكل بعضكم مال بعض بسبب باطل كاليمين الكاذبة، والغصب، والسرقة، والرشوة، والربا ونحو ذلك، ولا تلقوا بالحجج الباطلة إلى الحكام؛ لتأكلوا عن طريق التخاصم أموال طائفة من الناس بالباطل، وأنتم تعلمون تحريم ذلك عليكم.",
+   "sentences": [
+    "ከፊላችሁ የከፊሉን ገንዘብ በከንቱ ምክንያት አይብላ፤ እንደ ውሸት መሐላ፣ መቀማት፣ መስረቅ፣ ጉቦ፣ አራጣና የመሳሰሉት፤ በከንቱ ማስረጃዎችም ወደ ዳኞች አትሂዱ፤",
+    "በመከራከር መንገድ ከሰዎች የአንድ ወገንን ገንዘቦች በከንቱ ልትበሉ፣ እናንተም ይህ በእናንተ ላይ እርም መሆኑን የምታውቁ ስትሆኑ።"
+   ],
+   "text": "ከፊላችሁ የከፊሉን ገንዘብ በከንቱ ምክንያት አይብላ፤ እንደ ውሸት መሐላ፣ መቀማት፣ መስረቅ፣ ጉቦ፣ አራጣና የመሳሰሉት፤ በከንቱ ማስረጃዎችም ወደ ዳኞች አትሂዱ፤ በመከራከር መንገድ ከሰዎች የአንድ ወገንን ገንዘቦች በከንቱ ልትበሉ፣ እናንተም ይህ በእናንተ ላይ እርም መሆኑን የምታውቁ ስትሆኑ።",
+   "backSentences": [
+    "Let none of you consume another's wealth by a false means, such as a lying oath, seizure, theft, bribery, usury and the like; and do not go to the judges with false arguments;",
+    "so as to consume by way of litigation the wealth of a group of people falsely, while you know that it is forbidden to you."
+   ],
+   "backTranslation": "Let none of you consume another's wealth by a false means, such as a lying oath, seizure, theft, bribery, usury and the like; and do not go to the judges with false arguments; so as to consume by way of litigation the wealth of a group of people falsely, while you know that it is forbidden to you.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:189",
+   "ar": "يسألك أصحابك -أيها النبي-: عن الأهلة وتغيُّر أحوالها، قل لهم: جعل اللهُ الأهلة علامات يعرف بها الناس أوقات عباداتهم المحددة بوقت مثل الصيام والحج، ومعاملاتهم. وليس الخير ما تعودتم عليه في الجاهلية وأول الإسلام من دخول البيوت من ظهورها حين تُحْرِمون بالحج أو العمرة، ظانين أن ذلك قربة إلى الله، ولكن الخير هو فِعْلُ مَنِ اتقى الله واجتنب المعاصي، وادخلوا البيوت من أبوابها عند إحرامكم بالحج أو العمرة، واخشوا الله تعالى في كل أموركم، لتفوزوا بكل ما تحبون من خيري الدنيا والآخرة.",
+   "sentences": [
+    "ነቢዩ ሆይ፣ ባልደረቦችህ ስለ ለጋ ጨረቃዎችና ስለ ሁኔታቸው መለዋወጥ ይጠይቁሃል፤ እንዲህ በላቸው፡- አላህ ለጋ ጨረቃዎችን ሰዎች ጊዜያቸው የተወሰነውን የአምልኮዎቻቸውን ጊዜያት እንደ ጾምና ሐጅ፣ እንዲሁም የግንኙነቶቻቸውን ጊዜያት የሚያውቁባቸው ምልክቶች አደረጋቸው።",
+    "መልካምነት በድንቁርና ዘመንና በእስልምና መጀመሪያ የለመዳችሁት፣ ለሐጅ ወይም ለዑምራ ኢሕራም በምታደርጉ ጊዜ ቤቶችን ከጀርባቸው መግባት፣ ይህ ወደ አላህ መቃረቢያ ነው ብላችሁ በማሰብ፣ አይደለም፤ መልካምነት ግን አላህን የፈራና ወንጀሎችን የራቀ ሰው ሥራ ነው፤ ለሐጅ ወይም ለዑምራ ኢሕራም በምታደርጉ ጊዜ ቤቶችን ከደጃፎቻቸው ግቡ፤ ከቅርቢቱ ዓለምና ከመጨረሻይቱ ዓለም መልካም የምትወዱትን ሁሉ እንድታገኙም በጉዳዮቻችሁ ሁሉ አላህን – ከፍ ያለውን – ፍሩ።"
+   ],
+   "text": "ነቢዩ ሆይ፣ ባልደረቦችህ ስለ ለጋ ጨረቃዎችና ስለ ሁኔታቸው መለዋወጥ ይጠይቁሃል፤ እንዲህ በላቸው፡- አላህ ለጋ ጨረቃዎችን ሰዎች ጊዜያቸው የተወሰነውን የአምልኮዎቻቸውን ጊዜያት እንደ ጾምና ሐጅ፣ እንዲሁም የግንኙነቶቻቸውን ጊዜያት የሚያውቁባቸው ምልክቶች አደረጋቸው። መልካምነት በድንቁርና ዘመንና በእስልምና መጀመሪያ የለመዳችሁት፣ ለሐጅ ወይም ለዑምራ ኢሕራም በምታደርጉ ጊዜ ቤቶችን ከጀርባቸው መግባት፣ ይህ ወደ አላህ መቃረቢያ ነው ብላችሁ በማሰብ፣ አይደለም፤ መልካምነት ግን አላህን የፈራና ወንጀሎችን የራቀ ሰው ሥራ ነው፤ ለሐጅ ወይም ለዑምራ ኢሕራም በምታደርጉ ጊዜ ቤቶችን ከደጃፎቻቸው ግቡ፤ ከቅርቢቱ ዓለምና ከመጨረሻይቱ ዓለም መልካም የምትወዱትን ሁሉ እንድታገኙም በጉዳዮቻችሁ ሁሉ አላህን – ከፍ ያለውን – ፍሩ።",
+   "backSentences": [
+    "O Prophet, your companions ask you about the new moons and the change of their states; say: Allah made the new moons signs by which people know the times of their acts of worship whose time is fixed, such as fasting and Hajj, and the times of their dealings.",
+    "Righteousness is not what you were used to in the Days of Ignorance and at the beginning of Islam, entering houses from their backs when you entered ihram for Hajj or 'Umrah, thinking it a means of nearness to Allah; but righteousness is the deed of one who fears Allah and avoids sins; enter houses by their doors when you enter ihram for Hajj or 'Umrah, and fear Allah – the Exalted – in all your affairs, so that you may obtain all the good you love of this world and the Hereafter."
+   ],
+   "backTranslation": "O Prophet, your companions ask you about the new moons and the change of their states; say: Allah made the new moons signs by which people know the times of their acts of worship whose time is fixed, such as fasting and Hajj, and the times of their dealings. Righteousness is not what you were used to in the Days of Ignorance and at the beginning of Islam, entering houses from their backs when you entered ihram for Hajj or 'Umrah, thinking it a means of nearness to Allah; but righteousness is the deed of one who fears Allah and avoids sins; enter houses by their doors when you enter ihram for Hajj or 'Umrah, and fear Allah – the Exalted – in all your affairs, so that you may obtain all the good you love of this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.hajj",
+    "m.islam",
+    "m.nabi",
+    "m.siyam",
+    "m.umrah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:190",
+   "ar": "وقاتلوا -أيها المؤمنون- لنصرة دين الله الذين يقاتلونكم، ولا ترتكبوا المناهي من المُثْلة، والغُلول، وقَتْلِ من لا يحل قتله من النساء والصبيان والشيوخ، ومن في حكمهم. إن الله لا يحب الذين يجاوزون حدوده، فيستحلون ما حرَّم الله ورسوله.",
+   "sentences": [
+    "ምእምናን ሆይ፣ የአላህን ሃይማኖት ለመርዳት እነዚያን የሚጋደሏችሁን ተጋደሉ፤ የተከለከሉትንም አትፈጽሙ፤ አካልን ማጉደል፣ ከምርኮ መስረቅ፣ እንዲሁም መግደላቸው የማይፈቀደውን እንደ ሴቶች፣ ሕፃናትና ሽማግሌዎች፣ በእነርሱ ደረጃ ያሉትንም መግደል።",
+    "አላህ እነዚያን ድንበሮቹን የሚያልፉትን፣ አላህና መልክተኛው እርም ያደረጉትንም የሚፈቅዱትን አይወድም።"
+   ],
+   "text": "ምእምናን ሆይ፣ የአላህን ሃይማኖት ለመርዳት እነዚያን የሚጋደሏችሁን ተጋደሉ፤ የተከለከሉትንም አትፈጽሙ፤ አካልን ማጉደል፣ ከምርኮ መስረቅ፣ እንዲሁም መግደላቸው የማይፈቀደውን እንደ ሴቶች፣ ሕፃናትና ሽማግሌዎች፣ በእነርሱ ደረጃ ያሉትንም መግደል። አላህ እነዚያን ድንበሮቹን የሚያልፉትን፣ አላህና መልክተኛው እርም ያደረጉትንም የሚፈቅዱትን አይወድም።",
+   "backSentences": [
+    "O believers, fight those who fight you to support the religion of Allah, and do not commit the forbidden things: mutilation, stealing from the spoils, and killing those whose killing is not lawful, such as women, children and the old, and those in their position.",
+    "Allah does not love those who overstep His limits and make lawful what Allah and His Messenger have forbidden."
+   ],
+   "backTranslation": "O believers, fight those who fight you to support the religion of Allah, and do not commit the forbidden things: mutilation, stealing from the spoils, and killing those whose killing is not lawful, such as women, children and the old, and those in their position. Allah does not love those who overstep His limits and make lawful what Allah and His Messenger have forbidden.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:191",
+   "ar": "واقتلوا الذين يقاتلونكم من المشركين حيث وجدتموهم، وأخرجوهم من المكان الذي أخرجوكم منه وهو \"مكة\". والفتنة -وهي الكفر والشرك والصد عن الإسلام- أشد من قتلكم إياهم. ولا تبدؤوهم بالقتال عند المسجد الحرام تعظيمًا لحرماته حتى يبدؤوكم بالقتال فيه، فإن قاتلوكم في المسجد الحرام فاقتلوهم فيه. مثل ذلك الجزاء الرادع يكون جزاء الكافرين.",
+   "sentences": [
+    "ከአጋሪዎች እነዚያን የሚጋደሏችሁን ባገኛችኋቸው ስፍራ ሁሉ ግደሏቸው፤ ካወጧችሁም ስፍራ አውጧቸው፤ እርሱም \"መካ\" ነው።",
+    "ፈተና – እርሱም ክህደት፣ ማጋራትና ከእስልምና ማገድ ነው – እነርሱን ከመግደላችሁ ይበልጥ የበረታ ነው።",
+    "የተከበረውን መስጊድ ክብሮች በማላቅ እነርሱ በእርሱ ውስጥ በውጊያ እስኪጀምሯችሁ ድረስ በእርሱ ዘንድ በውጊያ አትጀምሯቸው፤ በተከበረው መስጊድ ውስጥ ቢጋደሏችሁ በእርሱ ውስጥ ግደሏቸው።",
+    "የከሓዲዎች ምንዳ እንደዚያ የሚገታ ምንዳ ነው።"
+   ],
+   "text": "ከአጋሪዎች እነዚያን የሚጋደሏችሁን ባገኛችኋቸው ስፍራ ሁሉ ግደሏቸው፤ ካወጧችሁም ስፍራ አውጧቸው፤ እርሱም \"መካ\" ነው። ፈተና – እርሱም ክህደት፣ ማጋራትና ከእስልምና ማገድ ነው – እነርሱን ከመግደላችሁ ይበልጥ የበረታ ነው። የተከበረውን መስጊድ ክብሮች በማላቅ እነርሱ በእርሱ ውስጥ በውጊያ እስኪጀምሯችሁ ድረስ በእርሱ ዘንድ በውጊያ አትጀምሯቸው፤ በተከበረው መስጊድ ውስጥ ቢጋደሏችሁ በእርሱ ውስጥ ግደሏቸው። የከሓዲዎች ምንዳ እንደዚያ የሚገታ ምንዳ ነው።",
+   "backSentences": [
+    "Kill those of the polytheists who fight you wherever you find them, and drive them out from where they drove you out, which is \"Makkah\".",
+    "Persecution – which is disbelief, associating partners and barring from Islam – is more severe than your killing them.",
+    "Out of honour for the sanctities of the Sacred Mosque, do not start fighting them at it until they start fighting you in it; if they fight you in the Sacred Mosque, kill them in it.",
+    "The recompense of the disbelievers is such a deterring recompense."
+   ],
+   "backTranslation": "Kill those of the polytheists who fight you wherever you find them, and drive them out from where they drove you out, which is \"Makkah\". Persecution – which is disbelief, associating partners and barring from Islam – is more severe than your killing them. Out of honour for the sanctities of the Sacred Mosque, do not start fighting them at it until they start fighting you in it; if they fight you in the Sacred Mosque, kill them in it. The recompense of the disbelievers is such a deterring recompense.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.kuffar",
+    "m.makkah",
+    "m.mushrikun",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:192",
+   "ar": "فإن تركوا ما هم فيه من الكفر وقتالكم عند المسجد الحرام، ودخلوا في الإيمان، فإن الله غفور لعباده، رحيم بهم.",
+   "sentences": [
+    "ያሉበትን ክህደትና በተከበረው መስጊድ ዘንድ እናንተን መጋደላቸውን ቢተዉና ወደ እምነት ቢገቡ፣ አላህ ለባሮቹ መሓሪ፣ ለእነርሱ አዛኝ ነው።"
+   ],
+   "text": "ያሉበትን ክህደትና በተከበረው መስጊድ ዘንድ እናንተን መጋደላቸውን ቢተዉና ወደ እምነት ቢገቡ፣ አላህ ለባሮቹ መሓሪ፣ ለእነርሱ አዛኝ ነው።",
+   "backSentences": [
+    "If they abandon the disbelief they are in and their fighting you at the Sacred Mosque, and enter into faith, then Allah is Forgiving to His servants, Merciful to them."
+   ],
+   "backTranslation": "If they abandon the disbelief they are in and their fighting you at the Sacred Mosque, and enter into faith, then Allah is Forgiving to His servants, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:193",
+   "ar": "واستمروا- أيها المؤمنون- في قتال المشركين المعتدين، حتى لا تكون فتنة للمسلمين عن دينهم ولا شرك بالله، ويبقى الدين لله وحده خالصًا لا يُعْبَد معه غيره. فإن كفُّوا عن الكفر والقتال فكُفُّوا عنهم؛ فالعقوبة لا تكون إلا على المستمرين على كفرهم وعدوانهم.",
+   "sentences": [
+    "ምእምናን ሆይ፣ ለሙስሊሞች ከሃይማኖታቸው የሚያርቅ ፈተናም ሆነ በአላህ ማጋራት እስከማይኖርና ሃይማኖት ለአላህ ብቻ ጥርት ብሎ፣ ከእርሱ ጋር ሌላ የማይገዛ ሆኖ እስኪቀር ድረስ ወሰን አላፊዎቹን አጋሪዎች በመጋደል ቀጥሉ።",
+    "ከክህደትና ከውጊያ ቢታቀቡ ከእነርሱ ታቀቡ፤",
+    "ቅጣቱ በክህደታቸውና በወሰን ማለፋቸው ላይ በሚቀጥሉት ላይ እንጂ አይሆንምና።"
+   ],
+   "text": "ምእምናን ሆይ፣ ለሙስሊሞች ከሃይማኖታቸው የሚያርቅ ፈተናም ሆነ በአላህ ማጋራት እስከማይኖርና ሃይማኖት ለአላህ ብቻ ጥርት ብሎ፣ ከእርሱ ጋር ሌላ የማይገዛ ሆኖ እስኪቀር ድረስ ወሰን አላፊዎቹን አጋሪዎች በመጋደል ቀጥሉ። ከክህደትና ከውጊያ ቢታቀቡ ከእነርሱ ታቀቡ፤ ቅጣቱ በክህደታቸውና በወሰን ማለፋቸው ላይ በሚቀጥሉት ላይ እንጂ አይሆንምና።",
+   "backSentences": [
+    "O believers, continue fighting the transgressing polytheists until there is no persecution turning the Muslims from their religion, nor association of partners with Allah, and the religion remains for Allah alone, pure, none other being worshipped with Him.",
+    "If they refrain from disbelief and fighting, refrain from them;",
+    "for punishment is only upon those who persist in their disbelief and transgression."
+   ],
+   "backTranslation": "O believers, continue fighting the transgressing polytheists until there is no persecution turning the Muslims from their religion, nor association of partners with Allah, and the religion remains for Allah alone, pure, none other being worshipped with Him. If they refrain from disbelief and fighting, refrain from them; for punishment is only upon those who persist in their disbelief and transgression.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:194",
+   "ar": "قتالكم -أيها المؤمنون- للمشركين في الشهر الذي حرَّم الله القتال فيه هو جزاء لقتالهم لكم في الشهر الحرام. والذي يعتدي على ما حَرَّم الله من المكان والزمان، يعاقب بمثل فعله، ومن جنس عمله. فمن اعتدى عليكم بالقتال أو غيره فأنزلوا به عقوبة مماثلة لجنايته، ولا حرج عليكم في ذلك؛ لأنهم هم البادئون بالعدوان، وخافوا الله فلا تتجاوزوا المماثلة في العقوبة، واعلموا أن الله مع الذين يتقونه ويطيعونه بأداء فرائضه وتجنب محارمه.",
+   "sentences": [
+    "ምእምናን ሆይ፣ አላህ በውስጡ ውጊያን እርም ባደረገበት ወር አጋሪዎችን መጋደላችሁ በተከበረው ወር እናንተን ስለተጋደሉ የሚሆን ምንዳ ነው።",
+    "አላህ እርም ባደረገው ቦታና ጊዜ ላይ ወሰን የሚያልፍም በሥራው ብጤና ከሥራው ዓይነት ይቀጣል።",
+    "በእናንተ ላይ በውጊያ ወይም በሌላ ወሰን ያለፈባችሁን ሰው ከወንጀሉ ጋር የሚመሳሰል ቅጣት አውርዱበት፤ በዚህም በእናንተ ላይ ችግር የለባችሁም፤",
+    "ምክንያቱም ወሰን በማለፍ የጀመሩት እነርሱ ናቸው፤ አላህንም ፍሩ፤ በቅጣትም መመሳሰልን አትለፉ፤ አላህም ግዴታዎቹን በመፈጸምና ክልከላዎቹን በመራቅ ከሚፈሩትና ከሚታዘዙት ጋር መሆኑን ዕወቁ።"
+   ],
+   "text": "ምእምናን ሆይ፣ አላህ በውስጡ ውጊያን እርም ባደረገበት ወር አጋሪዎችን መጋደላችሁ በተከበረው ወር እናንተን ስለተጋደሉ የሚሆን ምንዳ ነው። አላህ እርም ባደረገው ቦታና ጊዜ ላይ ወሰን የሚያልፍም በሥራው ብጤና ከሥራው ዓይነት ይቀጣል። በእናንተ ላይ በውጊያ ወይም በሌላ ወሰን ያለፈባችሁን ሰው ከወንጀሉ ጋር የሚመሳሰል ቅጣት አውርዱበት፤ በዚህም በእናንተ ላይ ችግር የለባችሁም፤ ምክንያቱም ወሰን በማለፍ የጀመሩት እነርሱ ናቸው፤ አላህንም ፍሩ፤ በቅጣትም መመሳሰልን አትለፉ፤ አላህም ግዴታዎቹን በመፈጸምና ክልከላዎቹን በመራቅ ከሚፈሩትና ከሚታዘዙት ጋር መሆኑን ዕወቁ።",
+   "backSentences": [
+    "O believers, your fighting the polytheists in the month in which Allah forbade fighting is a recompense for their fighting you in the sacred month.",
+    "And whoever transgresses against what Allah has made sacred of place and time is punished with the like of his deed and of the kind of his act.",
+    "Whoever transgresses against you by fighting or otherwise, inflict on him a punishment equal to his offence; there is no blame on you in that;",
+    "because they are the ones who began the aggression; and fear Allah, and do not exceed equality in punishment; and know that Allah is with those who fear Him and obey Him by fulfilling His obligations and avoiding His prohibitions."
+   ],
+   "backTranslation": "O believers, your fighting the polytheists in the month in which Allah forbade fighting is a recompense for their fighting you in the sacred month. And whoever transgresses against what Allah has made sacred of place and time is punished with the like of his deed and of the kind of his act. Whoever transgresses against you by fighting or otherwise, inflict on him a punishment equal to his offence; there is no blame on you in that; because they are the ones who began the aggression; and fear Allah, and do not exceed equality in punishment; and know that Allah is with those who fear Him and obey Him by fulfilling His obligations and avoiding His prohibitions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:195",
+   "ar": "واستمروا- أيها المؤمنون- في إنفاق الأموال لنصرة دين الله تعالى، والجهاد في سبيله، ولا توقعوا أنفسكم في المهالك بترك الجهاد في سبيل الله، وعدم الإنفاق فيه، وأحسنوا في الانفاق والطاعة، واجعلوا عملكم كله خالصًا لوجه الله تعالى. إن الله يحب أهل الإخلاص والإحسان.",
+   "sentences": [
+    "ምእምናን ሆይ፣ የአላህን – ከፍ ያለው – ሃይማኖት ለመርዳትና በመንገዱ ለመታገል ገንዘብን በመለገስ ቀጥሉ፤ በአላህ መንገድ መታገልንና በእርሱ ውስጥ መለገስን በመተው ነፍሶቻችሁን ወደ ጥፋቶች አትጣሉ፤ በልግስናና በመታዘዝ መልካም አድርጉ፤ ሥራችሁንም በሙሉ ለአላህ – ከፍ ያለው – ፊት ጥርት አድርጉ።",
+    "አላህ የጥራትና የመልካምነት ባለቤቶችን ይወዳል።"
+   ],
+   "text": "ምእምናን ሆይ፣ የአላህን – ከፍ ያለው – ሃይማኖት ለመርዳትና በመንገዱ ለመታገል ገንዘብን በመለገስ ቀጥሉ፤ በአላህ መንገድ መታገልንና በእርሱ ውስጥ መለገስን በመተው ነፍሶቻችሁን ወደ ጥፋቶች አትጣሉ፤ በልግስናና በመታዘዝ መልካም አድርጉ፤ ሥራችሁንም በሙሉ ለአላህ – ከፍ ያለው – ፊት ጥርት አድርጉ። አላህ የጥራትና የመልካምነት ባለቤቶችን ይወዳል።",
+   "backSentences": [
+    "O believers, continue spending wealth to support the religion of Allah – the Exalted – and to strive in His way; do not cast yourselves into destruction by abandoning striving in the way of Allah and spending in it; do good in spending and obedience, and make all your work pure for the Face of Allah – the Exalted –.",
+    "Allah loves the people of sincerity and excellence."
+   ],
+   "backTranslation": "O believers, continue spending wealth to support the religion of Allah – the Exalted – and to strive in His way; do not cast yourselves into destruction by abandoning striving in the way of Allah and spending in it; do good in spending and obedience, and make all your work pure for the Face of Allah – the Exalted –. Allah loves the people of sincerity and excellence.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
