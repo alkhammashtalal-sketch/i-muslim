@@ -13415,6 +13415,196 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3554:sharh",
+   "hadith": "3554",
+   "field": "sharh",
+   "ar": "أخبر النبيُّ صلى الله عليه وسلم أنه إذا وضعت الجنازة على السرير، واحتملها الرجال على أعناقهم، فإن كانت صالحة قالت: قدموني لما تراه أمامها من النعيم، وإن كانت غير صالحة صاحت بصوت منكر: يا هلاكها أين يذهبون بها؟! لما تراه أمامها من العذاب، يسمع صوتها كل شيء إلا الإنسان، ولو سمعه لغشي عليه من شدة ما يسمعه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3554",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in marka janaasada la dhigo sariirta, «واحتملها الرجال على أعناقهم، فإن كانت صالحة قالت: قدموني», iyadoo ay ugu wacan tahay nicmada ay hor yaal ku aragto, haddiise aysan wanaagsanayn ay ku qaylinayso cod xun: Hoogeed, xaggee bay u wadaan?",
+    "iyadoo ay ugu wacan tahay cadaabka ay hor yaal ku aragto, «يسمع صوتها كل شيء إلا الإنسان، ولو سمعه» waa uu suuxi lahaa culayska waxa uu maqlayo dartiis."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in marka janaasada la dhigo sariirta, «واحتملها الرجال على أعناقهم، فإن كانت صالحة قالت: قدموني», iyadoo ay ugu wacan tahay nicmada ay hor yaal ku aragto, haddiise aysan wanaagsanayn ay ku qaylinayso cod xun: Hoogeed, xaggee bay u wadaan? iyadoo ay ugu wacan tahay cadaabka ay hor yaal ku aragto, «يسمع صوتها كل شيء إلا الإنسان، ولو سمعه» waa uu suuxi lahaa culayska waxa uu maqlayo dartiis.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that when the bier is placed on the bed, «واحتملها الرجال على أعناقهم، فإن كانت صالحة قالت: قدموني», because of the bliss it sees ahead of it, and if it is not righteous it cries out with a dreadful voice: Woe to it, where are they taking it?",
+    "because of the punishment it sees ahead of it, «يسمع صوتها كل شيء إلا الإنسان، ولو سمعه» he would faint from the severity of what he hears."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that when the bier is placed on the bed, «واحتملها الرجال على أعناقهم، فإن كانت صالحة قالت: قدموني», because of the bliss it sees ahead of it, and if it is not righteous it cries out with a dreadful voice: Woe to it, where are they taking it? because of the punishment it sees ahead of it, «يسمع صوتها كل شيء إلا الإنسان، ولو سمعه» he would faint from the severity of what he hears.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "واحتملها الرجال على أعناقهم، فإن كانت صالحة قالت: قدموني",
+    "يسمع صوتها كل شيء إلا الإنسان، ولو سمعه"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3554:benefits",
+   "hadith": "3554",
+   "field": "benefits",
+   "ar": [
+    "الميت الصالح يرى المُبَشِّرات قبل دفنه، ويجزع الكافر، ويرى عكس ذلك.",
+    "بعض الأصوات يسمعها غير الإنسان، ولا يستطيع الإنسان سماعها.",
+    "السنة حمل الجنازة على أعناق الرجال دون النساء؛ لنهي النبي صلى الله عليه وسلم النساء عن اتباعها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3554",
+   "sentences": [
+    "Qofka dhintay ee wanaagsan wuxuu arkaa bishaarooyin ka hor intaan la aasin, gaalkuna wuu argaggaxaa oo wuxuu arkaa wax taas ka soo horjeeda.",
+    "Codadka qaarkood waxaa maqla wax aan bini'aadam ahayn, bini'aadamkuna ma awoodo inuu maqlo.",
+    "Sunada waa in janaasada lagu qaado garbaha raggu ee aan dumarku qaadin;",
+    "maxaa yeelay Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu dumarka ka reebay inay raacaan."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Qofka dhintay ee wanaagsan wuxuu arkaa bishaarooyin ka hor intaan la aasin, gaalkuna wuu argaggaxaa oo wuxuu arkaa wax taas ka soo horjeeda.",
+    "Codadka qaarkood waxaa maqla wax aan bini'aadam ahayn, bini'aadamkuna ma awoodo inuu maqlo.",
+    "Sunada waa in janaasada lagu qaado garbaha raggu ee aan dumarku qaadin; maxaa yeelay Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu dumarka ka reebay inay raacaan."
+   ],
+   "backSentences": [
+    "The righteous dead person sees glad tidings before his burial, and the disbeliever is alarmed and sees the opposite of that.",
+    "Some sounds are heard by other than humans, and humans cannot hear them.",
+    "The Sunnah is that the bier is carried on the shoulders of the men and not the women;",
+    "because the Prophet, peace and blessings of Allah be upon him, forbade women to follow it."
+   ],
+   "backTranslation": "The righteous dead person sees glad tidings before his burial, and the disbeliever is alarmed and sees the opposite of that. Some sounds are heard by other than humans, and humans cannot hear them. The Sunnah is that the bier is carried on the shoulders of the men and not the women; because the Prophet, peace and blessings of Allah be upon him, forbade women to follow it.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3556:sharh",
+   "hadith": "3556",
+   "field": "sharh",
+   "ar": "معنى الحديث: لما خلق الله آدم أمره الله أن يذهب إلى نَفَرٍ من الملائكة، والنفر ما بين الثلاثة والتسعة، فيحييهم بالسلام، ويستمع إلى إجابتهم عليه، فتكون تلك التحية المتبادلة بينه وبينهم هي التحية المشروعة له ولذريته من بعده ممن هم على دين الرسل، ويتبعون سنتهم.\nفقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه : \"ورحمة الله\"، فكانت هذه الصيغة هي المشروعة عند إلقاء السلام والرد عليه، وجاءت الأحاديث الأخرى بزيادة: \"ورحمة الله وبركاته\" سواء في إلقاء السلام أو رده.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3556",
+   "sentences": [
+    "Macnaha xadiiska: «لما خلق الله آدم» Ilaahay wuxuu faray inuu u tago «نَفَرٍ من الملائكة», nafarku waa inta u dhexeysa saddex ilaa sagaal, si uu salaan ugu salaamo, una dhegaysto jawaabtooda, sidaas darteedna salaantaas ay is dhaafsadeen isaga iyo iyaga waxay noqotay salaanta loo sharciyeeyey isaga iyo farcankiisa ka dambeeya ee ku jira diinta rasuullada oo raacsan jidkooda.",
+    "«فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه»: «ورحمة الله»; sidaas darteed qaabkan wuxuu noqday kan la sharciyeeyey marka salaanta la bixinayo iyo marka laga jawaabayo, xadiisyo kalena waxay la yimaadeen kordhin ah 'iyo barakadiisa' kadib «ورحمة الله», ha ahaato bixinta salaanta ama ka jawaabkeeda."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Macnaha xadiiska: «لما خلق الله آدم» Ilaahay wuxuu faray inuu u tago «نَفَرٍ من الملائكة», nafarku waa inta u dhexeysa saddex ilaa sagaal, si uu salaan ugu salaamo, una dhegaysto jawaabtooda, sidaas darteedna salaantaas ay is dhaafsadeen isaga iyo iyaga waxay noqotay salaanta loo sharciyeeyey isaga iyo farcankiisa ka dambeeya ee ku jira diinta rasuullada oo raacsan jidkooda.\n\n«فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه»: «ورحمة الله»; sidaas darteed qaabkan wuxuu noqday kan la sharciyeeyey marka salaanta la bixinayo iyo marka laga jawaabayo, xadiisyo kalena waxay la yimaadeen kordhin ah 'iyo barakadiisa' kadib «ورحمة الله», ha ahaato bixinta salaanta ama ka jawaabkeeda.",
+   "backSentences": [
+    "The meaning of the hadith: «لما خلق الله آدم» Allah commanded him to go to «نَفَرٍ من الملائكة», and a nafar is between three and nine, to greet them with the salam and listen to their reply; so that greeting exchanged between him and them became the greeting prescribed for him and his offspring after him who are on the religion of the messengers and follow their way.",
+    "«فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه»: «ورحمة الله»; so this form became the prescribed one when giving the salam and replying to it, and other hadiths came with an addition, 'and His blessings', after «ورحمة الله», whether in giving the salam or replying to it."
+   ],
+   "backTranslation": "The meaning of the hadith: «لما خلق الله آدم» Allah commanded him to go to «نَفَرٍ من الملائكة», and a nafar is between three and nine, to greet them with the salam and listen to their reply; so that greeting exchanged between him and them became the greeting prescribed for him and his offspring after him who are on the religion of the messengers and follow their way. «فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه»: «ورحمة الله»; so this form became the prescribed one when giving the salam and replying to it, and other hadiths came with an addition, 'and His blessings', after «ورحمة الله», whether in giving the salam or replying to it.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [
+    "لما خلق الله آدم",
+    "نَفَرٍ من الملائكة",
+    "ورحمة الله",
+    "فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه"
+   ],
+   "keptMore": [
+    {
+     "ar": "لما خلق الله آدم",
+     "why": "sentence"
+    },
+    {
+     "ar": "نَفَرٍ من الملائكة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3556:benefits",
+   "hadith": "3556",
+   "field": "benefits",
+   "ar": [
+    "فيه إشعار أن الملائكة المذكورين كانوا على بعد من آدم -عليه السلام-.",
+    "بيان أن الله -تعالى- علمه كيفية السلام.",
+    "بيان كيفية السلام المشروعة عند الابتداء والرد.",
+    "مشروعية الزيادة على المبتدئ في رد السلام وذلك كما قال تعالى: (فحيوا بأحسن منها أو ردوها) (النساء:86).",
+    "الأمر بتعليم العلم وأخذه عن أهله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3556",
+   "sentences": [
+    "Waxaa ku jira tilmaan in malaa'igta la xusay ay Aadam nabadi korkiisa ha ahaatee ka fogaayeen.",
+    "Caddaynta in Ilaahay ee sarreeya uu baray sida salaanta loo bixiyo.",
+    "Caddaynta qaabka salaanta ee la sharciyeeyey marka la bilaabayo iyo marka laga jawaabayo.",
+    "Sharciyeynta in laga badiyo waxa uu yiri kan bilaabay marka salaanta laga jawaabayo, sida Ilaahay ee sarreeya yiri: (fa-ḥayyū bi-aḥsana minhā aw ruddūhā) [4:86].",
+    "Amarka in cilmiga la baro oo laga qaato ehelkiisa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Waxaa ku jira tilmaan in malaa'igta la xusay ay Aadam nabadi korkiisa ha ahaatee ka fogaayeen.",
+    "Caddaynta in Ilaahay ee sarreeya uu baray sida salaanta loo bixiyo.",
+    "Caddaynta qaabka salaanta ee la sharciyeeyey marka la bilaabayo iyo marka laga jawaabayo.",
+    "Sharciyeynta in laga badiyo waxa uu yiri kan bilaabay marka salaanta laga jawaabayo, sida Ilaahay ee sarreeya yiri: (fa-ḥayyū bi-aḥsana minhā aw ruddūhā) [4:86].",
+    "Amarka in cilmiga la baro oo laga qaato ehelkiisa."
+   ],
+   "backSentences": [
+    "In it is an indication that the angels mentioned were at a distance from Adam, peace be upon him.",
+    "Explanation that Allah the Exalted taught him how to give the salam.",
+    "Explanation of the prescribed manner of the salam when beginning and when replying.",
+    "The legitimacy of adding to what the beginner said when replying to the salam, as Allah the Exalted said: (fa-ḥayyū bi-aḥsana minhā aw ruddūhā) [4:86].",
+    "The command to teach knowledge and to take it from its people."
+   ],
+   "backTranslation": "In it is an indication that the angels mentioned were at a distance from Adam, peace be upon him. Explanation that Allah the Exalted taught him how to give the salam. Explanation of the prescribed manner of the salam when beginning and when replying. The legitimacy of adding to what the beginner said when replying to the salam, as Allah the Exalted said: (fa-ḥayyū bi-aḥsana minhā aw ruddūhā) [4:86]. The command to teach knowledge and to take it from its people.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.malaikah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "فحيوا بأحسن منها أو ردوها",
+     "sura": 4,
+     "aya": 86,
+     "whole": false,
+     "translit": "fa-ḥayyū bi-aḥsana minhā aw ruddūhā"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
