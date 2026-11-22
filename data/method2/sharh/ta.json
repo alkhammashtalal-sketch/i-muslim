@@ -5492,6 +5492,144 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3155:sharh",
+   "hadith": "3155",
+   "field": "sharh",
+   "ar": "يُحدِثُنا الصحابي الجليل عبد الله بن عباس رضي الله عنهما عما حصل لأمير المؤمنين عمر بن الخطاب رضي الله عنه ، حيث قدم عليه عيينة بن حصن رضي الله عنه ، وكان من كبار قومه، فبدأ كلامه الفض بالتهجُّم والاستنكار، ثم عقَّبه بالمُعاتبة قائلاً: إِنَّك لا تُعطِينا الجزل، ولا تحكم فينا بالعدل، فغضب عمر رضي الله عنه غضبا حتى كاد يضربه، ولكن قام بعض القُرَّاء ومنهم ابن أخي عيينة وهو الحر بن قيس مخاطبا الخليفة الراشد رضي الله عنه : يا أمير المؤمنين، إن الله تعالى قال لنبيه صلى الله عليه وسلم : \"خذ العفو وأمر بالعرف وأعرض عن الجاهلين\" ، وإن هذا من الجاهلين، فوقف عمر عندها وكتم غضبه، ولم يتجاوزها؛ لأنه كان وقَّافا عند كتاب الله -رضي الله عنه وأرضاه-، فوقف وما ضرب الرجل؛ لأجل الآية التي تُلِيت على مسامعه.\nفهذا هو أدب الصحابة رضي الله عنهم عند كتاب الله؛ لا يتجاوزونه، إذا قيل لهم هذا قول الله وَقَفُوا، مهما كان الأمر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3155",
+   "sentences": [
+    "மகத்தான நபித்தோழர் அப்துல்லாஹ் இப்னு அப்பாஸ் ரழியல்லாஹு அன்ஹுமா அவர்கள், முஃமின்களின் தலைவர் உமர் இப்னுல் கத்தாப் ரழியல்லாஹு அன்ஹு அவர்களுக்கு நடந்ததைப் பற்றி நமக்கு அறிவிக்கிறார்கள்: தம் கூட்டத்தாரின் தலைவர்களில் ஒருவரான உயைனா இப்னு ஹிஸ்ன் ரழியல்லாஹு அன்ஹு அவர்களிடம் வந்தார்; தமது கடுமையான பேச்சைத் தாக்குதலுடனும் மறுப்புடனும் தொடங்கினார், பின்னர் கண்டனத்துடன் தொடர்ந்து கூறினார்: நீர் ஒருபோதும் «تُعطِينا الجزل، ولا تحكم فينا بالعدل، فغضب عمر» ரழியல்லாஹு அன்ஹு, அவரை அடிக்கும் அளவுக்குக் கோபமடைந்தார்; ஆனால் குர்ஆன் ஓதுபவர்களில் சிலர் எழுந்தனர், அவர்களில் உயைனாவின் சகோதரர் மகன் அல்ஹுர்ர் இப்னு கைஸும் இருந்தார், நேர்வழி பெற்ற கலீஃபா ரழியல்லாஹு அன்ஹு அவர்களை நோக்கிக் கூறினார்: «يا أمير المؤمنين، إن الله تعالى قال لنبيه» ஸல்லல்லாஹு அலைஹிவஸல்லம்: «خذ العفو وأمر بالعرف وأعرض عن الجاهلين», «وإن هذا من الجاهلين»; உடனே உமர் அங்கேயே நின்றார், தமது கோபத்தை அடக்கிக்கொண்டார், அதை மீறவில்லை;",
+    "ஏனெனில் «كان وقَّافا عند كتاب الله», ரழியல்லாஹு அன்ஹு வஅர்ழாஹு; எனவே அவர் நின்றார், அந்த மனிதரை அடிக்கவில்லை;",
+    "அவரது செவிகளில் ஓதப்பட்ட ஆயத்தின் காரணமாக.",
+    "அல்லாஹ்வின் வேதத்தின் முன் நபித்தோழர்கள் ரழியல்லாஹு அன்ஹும் கொண்டிருந்த ஒழுக்கம் இதுவே;",
+    "அவர்கள் அதை மீற மாட்டார்கள்; இது அல்லாஹ்வின் சொல் என்று அவர்களிடம் கூறப்பட்டால், விஷயம் எதுவாக இருந்தாலும் நின்றுவிடுவார்கள்."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "மகத்தான நபித்தோழர் அப்துல்லாஹ் இப்னு அப்பாஸ் ரழியல்லாஹு அன்ஹுமா அவர்கள், முஃமின்களின் தலைவர் உமர் இப்னுல் கத்தாப் ரழியல்லாஹு அன்ஹு அவர்களுக்கு நடந்ததைப் பற்றி நமக்கு அறிவிக்கிறார்கள்: தம் கூட்டத்தாரின் தலைவர்களில் ஒருவரான உயைனா இப்னு ஹிஸ்ன் ரழியல்லாஹு அன்ஹு அவர்களிடம் வந்தார்; தமது கடுமையான பேச்சைத் தாக்குதலுடனும் மறுப்புடனும் தொடங்கினார், பின்னர் கண்டனத்துடன் தொடர்ந்து கூறினார்: நீர் ஒருபோதும் «تُعطِينا الجزل، ولا تحكم فينا بالعدل، فغضب عمر» ரழியல்லாஹு அன்ஹு, அவரை அடிக்கும் அளவுக்குக் கோபமடைந்தார்; ஆனால் குர்ஆன் ஓதுபவர்களில் சிலர் எழுந்தனர், அவர்களில் உயைனாவின் சகோதரர் மகன் அல்ஹுர்ர் இப்னு கைஸும் இருந்தார், நேர்வழி பெற்ற கலீஃபா ரழியல்லாஹு அன்ஹு அவர்களை நோக்கிக் கூறினார்: «يا أمير المؤمنين، إن الله تعالى قال لنبيه» ஸல்லல்லாஹு அலைஹிவஸல்லம்: «خذ العفو وأمر بالعرف وأعرض عن الجاهلين», «وإن هذا من الجاهلين»; உடனே உமர் அங்கேயே நின்றார், தமது கோபத்தை அடக்கிக்கொண்டார், அதை மீறவில்லை; ஏனெனில் «كان وقَّافا عند كتاب الله», ரழியல்லாஹு அன்ஹு வஅர்ழாஹு; எனவே அவர் நின்றார், அந்த மனிதரை அடிக்கவில்லை; அவரது செவிகளில் ஓதப்பட்ட ஆயத்தின் காரணமாக.\n\nஅல்லாஹ்வின் வேதத்தின் முன் நபித்தோழர்கள் ரழியல்லாஹு அன்ஹும் கொண்டிருந்த ஒழுக்கம் இதுவே; அவர்கள் அதை மீற மாட்டார்கள்; இது அல்லாஹ்வின் சொல் என்று அவர்களிடம் கூறப்பட்டால், விஷயம் எதுவாக இருந்தாலும் நின்றுவிடுவார்கள்.",
+   "backSentences": [
+    "The great Companion Abdullah ibn Abbas, may Allah be pleased with them both, tells us of what happened to the Commander of the Believers Umar ibn al-Khattab, may Allah be pleased with him, when Uyaynah ibn Hisn, may Allah be pleased with him, who was among the leaders of his people, came to him and began his rude speech with attack and disapproval, then followed it with reproach, saying: you never «تُعطِينا الجزل، ولا تحكم فينا بالعدل، فغضب عمر», may Allah be pleased with him, in anger until he almost struck him; but some of the reciters stood up, among them Uyaynah's nephew al-Hurr ibn Qays, addressing the rightly guided caliph, may Allah be pleased with him: «يا أمير المؤمنين، إن الله تعالى قال لنبيه», peace and blessings of Allah be upon him: «خذ العفو وأمر بالعرف وأعرض عن الجاهلين», «وإن هذا من الجاهلين»; so Umar stopped at it, held back his anger and did not go beyond it;",
+    "because «كان وقَّافا عند كتاب الله», may Allah be pleased with him and please him; so he stopped and did not strike the man;",
+    "because of the ayah that was recited in his hearing.",
+    "This is the manner of the Companions, may Allah be pleased with them, at the Book of Allah;",
+    "they do not go beyond it; if it is said to them: this is the word of Allah, they stop, whatever the matter."
+   ],
+   "backTranslation": "The great Companion Abdullah ibn Abbas, may Allah be pleased with them both, tells us of what happened to the Commander of the Believers Umar ibn al-Khattab, may Allah be pleased with him, when Uyaynah ibn Hisn, may Allah be pleased with him, who was among the leaders of his people, came to him and began his rude speech with attack and disapproval, then followed it with reproach, saying: you never «تُعطِينا الجزل، ولا تحكم فينا بالعدل، فغضب عمر», may Allah be pleased with him, in anger until he almost struck him; but some of the reciters stood up, among them Uyaynah's nephew al-Hurr ibn Qays, addressing the rightly guided caliph, may Allah be pleased with him: «يا أمير المؤمنين، إن الله تعالى قال لنبيه», peace and blessings of Allah be upon him: «خذ العفو وأمر بالعرف وأعرض عن الجاهلين», «وإن هذا من الجاهلين»; so Umar stopped at it, held back his anger and did not go beyond it; because «كان وقَّافا عند كتاب الله», may Allah be pleased with him and please him; so he stopped and did not strike the man; because of the ayah that was recited in his hearing. This is the manner of the Companions, may Allah be pleased with them, at the Book of Allah; they do not go beyond it; if it is said to them: this is the word of Allah, they stop, whatever the matter.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.ra",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "تُعطِينا الجزل، ولا تحكم فينا بالعدل، فغضب عمر",
+    "يا أمير المؤمنين، إن الله تعالى قال لنبيه",
+    "خذ العفو وأمر بالعرف وأعرض عن الجاهلين",
+    "وإن هذا من الجاهلين",
+    "كان وقَّافا عند كتاب الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "وإن هذا من الجاهلين",
+     "why": "speech"
+    },
+    {
+     "ar": "كان وقَّافا عند كتاب الله",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3155:benefits",
+   "hadith": "3155",
+   "field": "benefits",
+   "ar": [
+    "منزلة قُرَّاء القرآن، وهم العلماء العاملون بأحكامه، لا المتكسبون بتلاوته في المآتم والأفراح.",
+    "أنه ينبغي لولي الأمر مجالسة القراء والفقهاء ليذكروه إذا نسي، ويعينوه إذا ذكر.",
+    "رأي أهل العلم لا يكون بهوى ولا لمصلحة، بل يكون نصرة لله ورسوله -صلى الله عليه وسلم-، فالحق أحب إليهم من أنفسهم وآبائهم وأبنائهم وعشيرتهم.",
+    "تحبب الحاكم لأهل العلم وأهل مشورته بأن يستجيب لطلباتهم ما لم يكن فيه معصية.",
+    "منقبة عمر بن الخطاب -رضي الله عنه- بأنه كان وقَّافا عند حدود الله ممتثلا لأوامره، لا يتجاوزها ولا يتعدَّاها.",
+    "استحباب صبر الإمام على الرعية، والحرص على مصالحها؛ فقد ظهر صبر أمير المؤمنين عمر بن الخطاب -رضي الله عنه- في مواطن من هذا الحديث.",
+    "حكمة العالم في تذكير إمامه.",
+    "فضل الحلم والصفح عن الجهال."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3155",
+   "sentences": [
+    "குர்ஆன் ஓதுபவர்களின் அந்தஸ்து; அவர்கள் அதன் சட்டங்களின்படி செயல்படும் அறிஞர்கள், இழவு வீடுகளிலும் விழாக்களிலும் அதை ஓதிச் சம்பாதிப்பவர்கள் அல்லர்.",
+    "ஆட்சியாளர் மறந்தால் நினைவூட்டவும் நினைவுகூர்ந்தால் உதவவும் ஓதுபவர்களுடனும் மார்க்க அறிஞர்களுடனும் அமர்வது அவருக்குத் தகும்.",
+    "அறிஞர்களின் கருத்து மன இச்சையாலோ ஆதாயத்துக்காகவோ இருக்காது; மாறாக அல்லாஹ்வுக்கும் அவனது தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்களுக்கும் உதவுவதாகவே இருக்கும்; உண்மை அவர்களுக்குத் தங்களை விடவும், தங்கள் தந்தையர், மகன்கள், உறவினர்களை விடவும் பிரியமானது.",
+    "பாவம் இல்லாத வரை அவர்களின் கோரிக்கைகளை ஏற்பதன் மூலம் ஆட்சியாளர் அறிஞர்களுக்கும் தமது ஆலோசகர்களுக்கும் தம்மைப் பிரியமாக்கிக் கொள்வது.",
+    "உமர் இப்னுல் கத்தாப் ரழியல்லாஹு அன்ஹு அவர்களின் சிறப்பு: «كان وقَّافا عند حدود الله», அவனது கட்டளைகளை நிறைவேற்றுபவராக, அவற்றை மீறாதவராக, அவற்றைத் தாண்டாதவராக இருந்தார்.",
+    "குடிமக்கள் மீது தலைவர் பொறுமை காட்டுவதும் அவர்களின் நலன்களில் அக்கறை செலுத்துவதும் விரும்பத்தக்கது;",
+    "ஏனெனில் முஃமின்களின் தலைவர் உமர் இப்னுல் கத்தாப் ரழியல்லாஹு அன்ஹு அவர்களின் பொறுமை இந்த ஹதீஸின் பல இடங்களில் வெளிப்பட்டது.",
+    "தமது தலைவருக்கு நினைவூட்டுவதில் அறிஞரின் ஞானம்.",
+    "சகிப்புத்தன்மையின் சிறப்பும் அறிவீனர்களை மன்னிப்பதன் சிறப்பும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "text": [
+    "குர்ஆன் ஓதுபவர்களின் அந்தஸ்து; அவர்கள் அதன் சட்டங்களின்படி செயல்படும் அறிஞர்கள், இழவு வீடுகளிலும் விழாக்களிலும் அதை ஓதிச் சம்பாதிப்பவர்கள் அல்லர்.",
+    "ஆட்சியாளர் மறந்தால் நினைவூட்டவும் நினைவுகூர்ந்தால் உதவவும் ஓதுபவர்களுடனும் மார்க்க அறிஞர்களுடனும் அமர்வது அவருக்குத் தகும்.",
+    "அறிஞர்களின் கருத்து மன இச்சையாலோ ஆதாயத்துக்காகவோ இருக்காது; மாறாக அல்லாஹ்வுக்கும் அவனது தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்களுக்கும் உதவுவதாகவே இருக்கும்; உண்மை அவர்களுக்குத் தங்களை விடவும், தங்கள் தந்தையர், மகன்கள், உறவினர்களை விடவும் பிரியமானது.",
+    "பாவம் இல்லாத வரை அவர்களின் கோரிக்கைகளை ஏற்பதன் மூலம் ஆட்சியாளர் அறிஞர்களுக்கும் தமது ஆலோசகர்களுக்கும் தம்மைப் பிரியமாக்கிக் கொள்வது.",
+    "உமர் இப்னுல் கத்தாப் ரழியல்லாஹு அன்ஹு அவர்களின் சிறப்பு: «كان وقَّافا عند حدود الله», அவனது கட்டளைகளை நிறைவேற்றுபவராக, அவற்றை மீறாதவராக, அவற்றைத் தாண்டாதவராக இருந்தார்.",
+    "குடிமக்கள் மீது தலைவர் பொறுமை காட்டுவதும் அவர்களின் நலன்களில் அக்கறை செலுத்துவதும் விரும்பத்தக்கது; ஏனெனில் முஃமின்களின் தலைவர் உமர் இப்னுல் கத்தாப் ரழியல்லாஹு அன்ஹு அவர்களின் பொறுமை இந்த ஹதீஸின் பல இடங்களில் வெளிப்பட்டது.",
+    "தமது தலைவருக்கு நினைவூட்டுவதில் அறிஞரின் ஞானம்.",
+    "சகிப்புத்தன்மையின் சிறப்பும் அறிவீனர்களை மன்னிப்பதன் சிறப்பும்."
+   ],
+   "backSentences": [
+    "The standing of the reciters of the Quran, who are the scholars who act by its rulings, not those who earn by reciting it at funerals and weddings.",
+    "The one in authority should sit with the reciters and the jurists so that they remind him if he forgets and help him if he remembers.",
+    "The opinion of the people of knowledge is not from desire or for an interest; rather it is in support of Allah and His Messenger, peace and blessings of Allah be upon him; the truth is dearer to them than themselves, their fathers, their sons and their kin.",
+    "The ruler's endearing himself to the people of knowledge and those he consults by responding to their requests as long as there is no sin in it.",
+    "A virtue of Umar ibn al-Khattab, may Allah be pleased with him: that «كان وقَّافا عند حدود الله», carrying out His commands, not going beyond them nor transgressing them.",
+    "The recommendation of the ruler's patience with the subjects, and care for their interests;",
+    "for the patience of the Commander of the Believers Umar ibn al-Khattab, may Allah be pleased with him, appeared in places of this hadith.",
+    "The wisdom of the scholar in reminding his ruler.",
+    "The merit of forbearance and of pardoning the ignorant."
+   ],
+   "backTranslation": "The standing of the reciters of the Quran, who are the scholars who act by its rulings, not those who earn by reciting it at funerals and weddings. The one in authority should sit with the reciters and the jurists so that they remind him if he forgets and help him if he remembers. The opinion of the people of knowledge is not from desire or for an interest; rather it is in support of Allah and His Messenger, peace and blessings of Allah be upon him; the truth is dearer to them than themselves, their fathers, their sons and their kin. The ruler's endearing himself to the people of knowledge and those he consults by responding to their requests as long as there is no sin in it. A virtue of Umar ibn al-Khattab, may Allah be pleased with him: that «كان وقَّافا عند حدود الله», carrying out His commands, not going beyond them nor transgressing them. The recommendation of the ruler's patience with the subjects, and care for their interests; for the patience of the Commander of the Believers Umar ibn al-Khattab, may Allah be pleased with him, appeared in places of this hadith. The wisdom of the scholar in reminding his ruler. The merit of forbearance and of pardoning the ignorant.",
+   "glossaryTerms": [
+    "s.mumin",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "كان وقَّافا عند حدود الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "كان وقَّافا عند حدود الله",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
