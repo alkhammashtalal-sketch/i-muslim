@@ -7986,6 +7986,333 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3231:sharh",
+   "hadith": "3231",
+   "field": "sharh",
+   "ar": "يحذر الرسول صلى الله عليه وسلم في هذا الحديث وينهى عن الدعاء على النفس والأولاد والأموال؛ لأن الدعاء شأنه عظيم، قد يمضيه الله على العباد، لو وافق ساعة إجابة فيكون ضرره على صاحبه وما يتعلق به من أولاده وماله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3231",
+   "sentences": [
+    "Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a n kilọ ninu hadiisi yii, o si n kọ adua ibi le ara ẹni, awọn ọmọ ati awọn dukia lori;",
+    "nitori pe ọrọ adua tobi, Ọlọhun le mu u ṣẹ lori awọn ẹru, ti o ba ṣe deede wakati ti a n gba adua, nigba naa ipalara rẹ yoo ba ẹni ti o ṣe e ati ohun ti o jẹ tirẹ ninu awọn ọmọ rẹ ati dukia rẹ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a n kilọ ninu hadiisi yii, o si n kọ adua ibi le ara ẹni, awọn ọmọ ati awọn dukia lori; nitori pe ọrọ adua tobi, Ọlọhun le mu u ṣẹ lori awọn ẹru, ti o ba ṣe deede wakati ti a n gba adua, nigba naa ipalara rẹ yoo ba ẹni ti o ṣe e ati ohun ti o jẹ tirẹ ninu awọn ọmọ rẹ ati dukia rẹ.",
+   "backSentences": [
+    "The Messenger, peace and blessings of Allah be upon him, warns in this hadith and forbids supplicating against oneself, one's children and one's wealth;",
+    "for supplication is a great matter; Allah may carry it out on the servants if it coincides with an hour of answering, and then its harm falls on its owner and on what belongs to him of his children and wealth."
+   ],
+   "backTranslation": "The Messenger, peace and blessings of Allah be upon him, warns in this hadith and forbids supplicating against oneself, one's children and one's wealth; for supplication is a great matter; Allah may carry it out on the servants if it coincides with an hour of answering, and then its harm falls on its owner and on what belongs to him of his children and wealth.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3231:benefits",
+   "hadith": "3231",
+   "field": "benefits",
+   "ar": [
+    "النهي عن الدعاء على النفس أو الأولاد أو المال بشيء من الضرر لئلا يصادف هذا الدعاء القبول.",
+    "أن للأزمنة خواصاً يتقبل الله فيها الدعاء، فيتحرى المؤمن الساعات المباركة بالدعاء.",
+    "يكون دعاء المسلم دعاء خير ورحمة وعافية، لا دعاء عذاب وهلاك.",
+    "ينبغي على العبد أن يحرص على كلامه وعباراته، ويزنها قبل أن يخرجها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3231",
+   "sentences": [
+    "Kikọ ṣiṣe adua ibi le ara ẹni tabi awọn ọmọ tabi dukia pẹlu nnkan kan ninu ipalara, ki adua yii ma baa ṣe deede igba gbigba.",
+    "Pe awọn asiko ni awọn ẹya ti Ọlọhun maa n gba adua ninu wọn, nitori naa olugbagbọ yoo maa wa awọn wakati alabukun fun adua.",
+    "Adua Musulumi gbọdọ jẹ adua oore, aanu ati alaafia, kii ṣe adua iya ati iparun.",
+    "O yẹ ki ẹru maa ṣọ ọrọ rẹ ati awọn gbolohun rẹ, ki o si wọn wọn ki o to sọ wọn jade."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Kikọ ṣiṣe adua ibi le ara ẹni tabi awọn ọmọ tabi dukia pẹlu nnkan kan ninu ipalara, ki adua yii ma baa ṣe deede igba gbigba.",
+    "Pe awọn asiko ni awọn ẹya ti Ọlọhun maa n gba adua ninu wọn, nitori naa olugbagbọ yoo maa wa awọn wakati alabukun fun adua.",
+    "Adua Musulumi gbọdọ jẹ adua oore, aanu ati alaafia, kii ṣe adua iya ati iparun.",
+    "O yẹ ki ẹru maa ṣọ ọrọ rẹ ati awọn gbolohun rẹ, ki o si wọn wọn ki o to sọ wọn jade."
+   ],
+   "backSentences": [
+    "The prohibition of supplicating against oneself, one's children or one's wealth with some harm, lest this supplication meet with acceptance.",
+    "That times have properties in which Allah accepts supplication, so the believer seeks out the blessed hours for supplication.",
+    "The supplication of the Muslim is a supplication of good, mercy and wellbeing, not a supplication of punishment and destruction.",
+    "The servant should take care over his words and expressions and weigh them before he lets them out."
+   ],
+   "backTranslation": "The prohibition of supplicating against oneself, one's children or one's wealth with some harm, lest this supplication meet with acceptance. That times have properties in which Allah accepts supplication, so the believer seeks out the blessed hours for supplication. The supplication of the Muslim is a supplication of good, mercy and wellbeing, not a supplication of punishment and destruction. The servant should take care over his words and expressions and weigh them before he lets them out.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.mumin",
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3232:benefits",
+   "hadith": "3232",
+   "field": "benefits",
+   "ar": [
+    "الحث على الدعاء؛ فإنه لب العبادة.",
+    "من موانع إجابة الدعاء الاستعجال والضجر وترك الدعاء، وكذلك الدعاء بإثم وقطيعة رحم.",
+    "تكفل الله بإجابة دعاء المسلم.",
+    "الاستعجال يؤدي إلى الفتور والانقطاع عن عبادة الدعاء.",
+    "الأمر كله بيد الله، وقد جعل لكل شيء قدراً."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3232",
+   "sentences": [
+    "Igbaniyanju lori adua;",
+    "nitori pe oun ni kókó ijọsin.",
+    "Ninu awọn idena gbigba adua ni ikanju, ìrẹ̀wẹ̀sì ati fifi adua silẹ, bẹẹ naa ni ṣiṣe adua ẹṣẹ ati jija okun ẹbi.",
+    "Ìdúró Ọlọhun fun gbigba adua Musulumi.",
+    "Ikanju maa n yọri si ìmẹ́lẹ́ ati jija kuro ninu ijọsin adua.",
+    "Gbogbo ọrọ naa wa lọwọ Ọlọhun, ati pe (qad jaʿala likulli shay'in qadraa) [65:3]."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Igbaniyanju lori adua; nitori pe oun ni kókó ijọsin.",
+    "Ninu awọn idena gbigba adua ni ikanju, ìrẹ̀wẹ̀sì ati fifi adua silẹ, bẹẹ naa ni ṣiṣe adua ẹṣẹ ati jija okun ẹbi.",
+    "Ìdúró Ọlọhun fun gbigba adua Musulumi.",
+    "Ikanju maa n yọri si ìmẹ́lẹ́ ati jija kuro ninu ijọsin adua.",
+    "Gbogbo ọrọ naa wa lọwọ Ọlọhun, ati pe (qad jaʿala likulli shay'in qadraa) [65:3]."
+   ],
+   "backSentences": [
+    "Urging to supplicate;",
+    "for it is the core of worship.",
+    "Among the obstacles to the answering of supplication are hastiness, weariness and leaving supplication, and likewise supplicating for a sin or the cutting of family ties.",
+    "Allah's guarantee to answer the supplication of the Muslim.",
+    "Hastiness leads to slackness and cutting off from the worship of supplication.",
+    "The whole matter is in the hand of Allah, and (qad jaʿala likulli shay'in qadrā) [65:3]."
+   ],
+   "backTranslation": "Urging to supplicate; for it is the core of worship. Among the obstacles to the answering of supplication are hastiness, weariness and leaving supplication, and likewise supplicating for a sin or the cutting of family ties. Allah's guarantee to answer the supplication of the Muslim. Hastiness leads to slackness and cutting off from the worship of supplication. The whole matter is in the hand of Allah, and (qad jaʿala likulli shay'in qadrā) [65:3].",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.ibadah",
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3261:benefits",
+   "hadith": "3261",
+   "field": "benefits",
+   "ar": [
+    "بشارة المؤمنين المستضعفين بالجنة، ووعيد المتكبرين والجبارين بالنار.",
+    "أن الله تعالى شاء أن يترك الناس أحراراً يختار كل واحد منهم العمل الذي يريده بعد أن يبين لهم طريق الحق من الباطل، وقد علم سبحانه أن فريقاً سيختار طريق الشر ويكون مصيره النار فيملؤها ، وأن فريقاً سيختار بإرادته طريق الخير فيكون مصيره الجنة فيملؤها .",
+    "هذا الحديث على ظاهره، فقد جعل الله في الجنة والنار تمييزاً تدركان به؛ فتحاجتا وكان لهما قولاً.",
+    "التواضع لله وخفض الجناح للمؤمنين سبب في رحمة الله ودخول الجنة.",
+    "الجنة دار رحمة الله يرحم بها من يشاء من أوليائه، والنار دار عذابه يعذب بها من يشاء من أعدائه.",
+    "جواز المناظرة، وأنها مشروعة لإظهار الحق وإزهاق الباطل.",
+    "أن الفقراء والضعفاء هم أهل الجنة؛ لأنهم في الغالب هم الذين ينقادون للحق، وأن الجبارين المتكبرين هم أهل النار والعياذ بالله؛ لأنهم مستكبرون على الحق ."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3261",
+   "sentences": [
+    "Iro idunnu Alujanna fun awọn olugbagbọ alailera, ati ileri iya Ina fun awọn onigbeeraga ati awọn alagbara-onroro.",
+    "Pe Ọlọhun ti ọla Rẹ ga fẹ lati fi awọn eniyan silẹ ni ominira, ki ẹnikọọkan wọn yan iṣẹ ti o ba fẹ lẹyin ti O ba ti ṣe alaye ọna otitọ ati irọ fun wọn, O si ti mọ, mimọ ni fun Un, pe ẹgbẹ kan yoo yan ọna aburu ti ibugbe rẹ yoo jẹ Ina ti yoo si kun un, ati pe ẹgbẹ kan yoo fi ifẹ rẹ yan ọna oore ti ibugbe rẹ yoo jẹ Alujanna ti yoo si kun un.",
+    "Hadiisi yii wa lori itumọ ti o han: Ọlọhun fi oye kan si inu Alujanna ati Ina ti wọn fi n mọ nnkan;",
+    "nitori naa wọn ṣe ariyanjiyan, wọn si ni ọrọ.",
+    "Irẹlẹ fun Ọlọhun ati rirẹ apa silẹ fun awọn olugbagbọ jẹ okunfa aanu Ọlọhun ati wiwọ Alujanna.",
+    "Alujanna ni ile aanu Ọlọhun, «يرحم بها من يشاء» ninu awọn ọrẹ Rẹ, Ina si ni ile iya Rẹ, «يعذب بها من يشاء» ninu awọn ọta Rẹ.",
+    "Ẹtọ ijiroro, ati pe ofin ni lati fi han otitọ ati lati pa irọ run.",
+    "Pe awọn talaka ati awọn alailera ni awọn ara Alujanna;",
+    "nitori pe ni ọpọ igba awọn ni wọn maa n tẹle otitọ, ati pe awọn alagbara-onroro onigbeeraga ni awọn ara Ina, a wa iṣọra lọdọ Ọlọhun;",
+    "nitori pe wọn n ṣe igberaga si otitọ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Iro idunnu Alujanna fun awọn olugbagbọ alailera, ati ileri iya Ina fun awọn onigbeeraga ati awọn alagbara-onroro.",
+    "Pe Ọlọhun ti ọla Rẹ ga fẹ lati fi awọn eniyan silẹ ni ominira, ki ẹnikọọkan wọn yan iṣẹ ti o ba fẹ lẹyin ti O ba ti ṣe alaye ọna otitọ ati irọ fun wọn, O si ti mọ, mimọ ni fun Un, pe ẹgbẹ kan yoo yan ọna aburu ti ibugbe rẹ yoo jẹ Ina ti yoo si kun un, ati pe ẹgbẹ kan yoo fi ifẹ rẹ yan ọna oore ti ibugbe rẹ yoo jẹ Alujanna ti yoo si kun un.",
+    "Hadiisi yii wa lori itumọ ti o han: Ọlọhun fi oye kan si inu Alujanna ati Ina ti wọn fi n mọ nnkan; nitori naa wọn ṣe ariyanjiyan, wọn si ni ọrọ.",
+    "Irẹlẹ fun Ọlọhun ati rirẹ apa silẹ fun awọn olugbagbọ jẹ okunfa aanu Ọlọhun ati wiwọ Alujanna.",
+    "Alujanna ni ile aanu Ọlọhun, «يرحم بها من يشاء» ninu awọn ọrẹ Rẹ, Ina si ni ile iya Rẹ, «يعذب بها من يشاء» ninu awọn ọta Rẹ.",
+    "Ẹtọ ijiroro, ati pe ofin ni lati fi han otitọ ati lati pa irọ run.",
+    "Pe awọn talaka ati awọn alailera ni awọn ara Alujanna; nitori pe ni ọpọ igba awọn ni wọn maa n tẹle otitọ, ati pe awọn alagbara-onroro onigbeeraga ni awọn ara Ina, a wa iṣọra lọdọ Ọlọhun; nitori pe wọn n ṣe igberaga si otitọ."
+   ],
+   "backSentences": [
+    "Glad tidings of Paradise to the weak believers, and the threat of the Fire to the arrogant and the tyrants.",
+    "Allah the Exalted willed to leave people free, each of them choosing the deed he wants after He has made clear to them the way of truth from falsehood; and He, Glorified is He, knew that a group would choose the way of evil and its end would be the Fire and fill it, and that a group would choose by its will the way of good and its end would be Paradise and fill it.",
+    "This hadith is on its apparent meaning: Allah placed in Paradise and the Fire a discernment by which they perceive;",
+    "so they disputed and had speech.",
+    "Humility to Allah and lowering the wing to the believers is a cause of Allah's mercy and of entering Paradise.",
+    "Paradise is the abode of Allah's mercy, «يرحم بها من يشاء» of His allies, and the Fire is the abode of His punishment, «يعذب بها من يشاء» of His enemies.",
+    "The permissibility of debate, and that it is legislated to make the truth appear and to defeat falsehood.",
+    "The poor and the weak are the people of Paradise;",
+    "because they are mostly the ones who submit to the truth, and that the arrogant tyrants are the people of the Fire, refuge is with Allah;",
+    "because they are arrogant against the truth."
+   ],
+   "backTranslation": "Glad tidings of Paradise to the weak believers, and the threat of the Fire to the arrogant and the tyrants. Allah the Exalted willed to leave people free, each of them choosing the deed he wants after He has made clear to them the way of truth from falsehood; and He, Glorified is He, knew that a group would choose the way of evil and its end would be the Fire and fill it, and that a group would choose by its will the way of good and its end would be Paradise and fill it. This hadith is on its apparent meaning: Allah placed in Paradise and the Fire a discernment by which they perceive; so they disputed and had speech. Humility to Allah and lowering the wing to the believers is a cause of Allah's mercy and of entering Paradise. Paradise is the abode of Allah's mercy, «يرحم بها من يشاء» of His allies, and the Fire is the abode of His punishment, «يعذب بها من يشاء» of His enemies. The permissibility of debate, and that it is legislated to make the truth appear and to defeat falsehood. The poor and the weak are the people of Paradise; because they are mostly the ones who submit to the truth, and that the arrogant tyrants are the people of the Fire, refuge is with Allah; because they are arrogant against the truth.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.mumin",
+    "s.nar",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يرحم بها من يشاء",
+    "يعذب بها من يشاء"
+   ],
+   "keptMore": [
+    {
+     "ar": "يرحم بها من يشاء",
+     "why": "sentence"
+    },
+    {
+     "ar": "يعذب بها من يشاء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3276:sharh",
+   "hadith": "3276",
+   "field": "sharh",
+   "ar": "الإيمان ليس خصلة واحدة، أو شعبة واحدة، ولكنه شعب كثيرة، بضع وسبعون، أو بضع وستون شعبة، ولكن أفضها كلمة واحدة: وهي لا إله إلا الله، وأيسرها إزالة كل ما يؤذي المارين، من حجر، أو شوك، أو غير ذلك من الطريق، والحياء شعبة من الإيمان، فالأعمال من الإيمان عند أهل السنة والجماعة، وهو الحق الذي دلت عليه الأدلة الشرعية وهذه منها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3276",
+   "sentences": [
+    "Ìgbàgbọ́ kii ṣe iwa kan ṣoṣo, tabi ẹka kan ṣoṣo, ṣugbọn ẹka pupọ ni, «بضع وسبعون، أو بضع وستون شعبة», ṣugbọn eyi ti o lọla ju ninu wọn ni gbolohun kan: oun ni «لا إله إلا الله», eyi ti o rọrun ju ninu wọn si ni yiyọ gbogbo ohun ti n pa awọn ti n kọja lara kuro, bii okuta, tabi ẹgun, tabi omiran, ni oju ọna, «والحياء شعبة من الإيمان», nitori naa awọn iṣẹ wa ninu ìgbàgbọ́ lọdọ Ahlus-Sunnah wal-Jamaa'ah, oun si ni otitọ ti awọn ẹri Sharia tọka si, eleyii si wa ninu wọn."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ìgbàgbọ́ kii ṣe iwa kan ṣoṣo, tabi ẹka kan ṣoṣo, ṣugbọn ẹka pupọ ni, «بضع وسبعون، أو بضع وستون شعبة», ṣugbọn eyi ti o lọla ju ninu wọn ni gbolohun kan: oun ni «لا إله إلا الله», eyi ti o rọrun ju ninu wọn si ni yiyọ gbogbo ohun ti n pa awọn ti n kọja lara kuro, bii okuta, tabi ẹgun, tabi omiran, ni oju ọna, «والحياء شعبة من الإيمان», nitori naa awọn iṣẹ wa ninu ìgbàgbọ́ lọdọ Ahlus-Sunnah wal-Jamaa'ah, oun si ni otitọ ti awọn ẹri Sharia tọka si, eleyii si wa ninu wọn.",
+   "backSentences": [
+    "Faith is not a single trait, or a single branch, but many branches, «بضع وسبعون، أو بضع وستون شعبة», but the best of them is one word: it is «لا إله إلا الله», and the easiest of them is removing everything that harms passers-by, such as a stone, or thorns, or other than that, from the road, «والحياء شعبة من الإيمان», so deeds are part of faith with Ahl al-Sunnah wal-Jama'ah, and it is the truth that the legal proofs have shown, and this is one of them."
+   ],
+   "backTranslation": "Faith is not a single trait, or a single branch, but many branches, «بضع وسبعون، أو بضع وستون شعبة», but the best of them is one word: it is «لا إله إلا الله», and the easiest of them is removing everything that harms passers-by, such as a stone, or thorns, or other than that, from the road, «والحياء شعبة من الإيمان», so deeds are part of faith with Ahl al-Sunnah wal-Jama'ah, and it is the truth that the legal proofs have shown, and this is one of them.",
+   "glossaryTerms": [
+    "s.iman",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "بضع وسبعون، أو بضع وستون شعبة",
+    "لا إله إلا الله",
+    "والحياء شعبة من الإيمان"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا إله إلا الله",
+     "why": "sentence"
+    },
+    {
+     "ar": "والحياء شعبة من الإيمان",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3276:benefits",
+   "hadith": "3276",
+   "field": "benefits",
+   "ar": [
+    "الإيمان مراتب بعضها فوق بعض في الأهمية.",
+    "الإيمان عند أهل السنة قول وعمل.",
+    "الإيمان دافع للعمل الصالح.",
+    "الإيمان يتجزأ ولذلك فهو يزيد وينقص.",
+    "الإيمان أمر مكتسب.",
+    "فضيلة الحياء والحث على التخلق به."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3276",
+   "sentences": [
+    "Ìgbàgbọ́ ni awọn ipo, apakan wọn ga ju apakan lọ ni pataki.",
+    "Ìgbàgbọ́ lọdọ Ahlus-Sunnah ni ọrọ ati iṣẹ.",
+    "Ìgbàgbọ́ jẹ okunfa si iṣẹ rere.",
+    "Ìgbàgbọ́ maa n pin, nitori naa o maa n lekun, o si maa n dinku.",
+    "Ìgbàgbọ́ jẹ ohun ti eniyan n ṣe aṣeyọri rẹ.",
+    "Ọla itiju ati igbaniyanju lori nini i ni iwa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Ìgbàgbọ́ ni awọn ipo, apakan wọn ga ju apakan lọ ni pataki.",
+    "Ìgbàgbọ́ lọdọ Ahlus-Sunnah ni ọrọ ati iṣẹ.",
+    "Ìgbàgbọ́ jẹ okunfa si iṣẹ rere.",
+    "Ìgbàgbọ́ maa n pin, nitori naa o maa n lekun, o si maa n dinku.",
+    "Ìgbàgbọ́ jẹ ohun ti eniyan n ṣe aṣeyọri rẹ.",
+    "Ọla itiju ati igbaniyanju lori nini i ni iwa."
+   ],
+   "backSentences": [
+    "Faith is in ranks, some above others in importance.",
+    "Faith with Ahl al-Sunnah is word and deed.",
+    "Faith is a motive to righteous deeds.",
+    "Faith is divisible, and so it increases and decreases.",
+    "Faith is something a person acquires.",
+    "The merit of modesty and the encouragement to take it as one's character."
+   ],
+   "backTranslation": "Faith is in ranks, some above others in importance. Faith with Ahl al-Sunnah is word and deed. Faith is a motive to righteous deeds. Faith is divisible, and so it increases and decreases. Faith is something a person acquires. The merit of modesty and the encouragement to take it as one's character.",
+   "glossaryTerms": [
+    "s.iman",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -8484,6 +8811,22 @@
   {
    "id": "3185:sharh",
    "reason": "Sentence 8 weaves, unquoted, the Prophet's words from other narrations of this hadith into the explanation («ثم اقرأ بأم القرآن وبما شاء الله أن تقرأ», «وامدد ظهرك وتمكَّن لركوعك», «حتى ترجع العظام إلى مفاصلها»): parts of them stand in HadeethEnc 10901 (Rifa'a's narration) and «وبما شاء الله أن تقرأ» in no HadeethEnc text in our data, so they are not one run that can be kept with its number (decision 116, as 3114:benefits), and translating them would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3232:sharh",
+   "reason": "The explanation retells Muslim's narration in its words («يستجاب للعبد … ما لم يدع … أو قطيعة رحم، وما لم يستعجل … فلم يستجب لي» beside the checker's two quoted spans): kept in Arabic as decision 114 asks, more than half of its Arabic words stay in Arabic; decision 79 («الشرح يعيد الحديث بلفظه»): left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3260:sharh",
+   "reason": "Sentence 1 quotes «ارجع عليهما فأضحكهما كما أبكيتهما» (Abu Dawud's narration) and sentence 3 another hadith («برك بوالديك خير», Ibn Hibban), with no number in our data: decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3260:benefits",
+   "reason": "Sentence 4 quotes «ارجع فاستأذنهما، فإن أذنا لك فجاهد، وإلا فبرهما» (Abu Dawud's narration; the checker finds only the near id 64599), a hadith with no number in our data: decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3261:sharh",
+   "reason": "Sentence 2 quotes in parentheses the Prophet's words on pride «إنه بطر الحق وغمط الناس», and sentence 12 brings unquoted another narration («فيضع الله عليها رجله … وتقول: قط قط»), hadiths with no number in our data: decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
