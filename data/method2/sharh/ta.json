@@ -10608,6 +10608,149 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3557:sharh",
+   "hadith": "3557",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم، فقال: \n\nيا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي؟\n\nقال: فلا يلزمك أن تستسلم له وتعطيَه مالَك، قال: \n\nأرأيت إن قاتلني؟ \n\nقال: يجوز لك مقاتلته، قال: \n\nأرأيت إن قتلني؟ \n\nقال: فأنت شهيد، قال: \n\nأرأيت إن قتلته؟ \n\nقال: هو مستحق أن يعاقب في النار يوم القيامة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3557",
+   "sentences": [
+    "«جاء رجل» நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம், அவர் கூறினார்:",
+    "«يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي»?",
+    "அவர்கள் கூறினார்கள்: அவனிடம் சரணடைந்து உமது செல்வத்தை அவனுக்குக் கொடுப்பது உம்மீது கடமையில்லை; அவர் கூறினார்:",
+    "«أرأيت إن قاتلني»?",
+    "அவர்கள்: அவனுடன் சண்டையிடலாம் என்றார்கள்; அவர் கூறினார்:",
+    "«أرأيت إن قتلني»?",
+    "அவர்கள் கூறினார்கள்: «فأنت شهيد»; அவர் கூறினார்:",
+    "«أرأيت إن قتلته»?",
+    "அவர்கள் கூறினார்கள்: அவன் மறுமை நாளில் நரகத்தில் தண்டிக்கப்படுவதற்குத் தகுதியானவன்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": "«جاء رجل» நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம், அவர் கூறினார்:\n\n«يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي»?\n\nஅவர்கள் கூறினார்கள்: அவனிடம் சரணடைந்து உமது செல்வத்தை அவனுக்குக் கொடுப்பது உம்மீது கடமையில்லை; அவர் கூறினார்:\n\n«أرأيت إن قاتلني»?\n\nஅவர்கள்: அவனுடன் சண்டையிடலாம் என்றார்கள்; அவர் கூறினார்:\n\n«أرأيت إن قتلني»?\n\nஅவர்கள் கூறினார்கள்: «فأنت شهيد»; அவர் கூறினார்:\n\n«أرأيت إن قتلته»?\n\nஅவர்கள் கூறினார்கள்: அவன் மறுமை நாளில் நரகத்தில் தண்டிக்கப்படுவதற்குத் தகுதியானவன்.",
+   "backSentences": [
+    "«جاء رجل» to the Prophet, peace and blessings of Allah be upon him, and said:",
+    "«يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي»?",
+    "He said: Then you are not obliged to surrender to him and give him your wealth; he said:",
+    "«أرأيت إن قاتلني»?",
+    "He said: It is permitted for you to fight him; he said:",
+    "«أرأيت إن قتلني»?",
+    "He said: «فأنت شهيد»; he said:",
+    "«أرأيت إن قتلته»?",
+    "He said: He deserves to be punished in the Fire on the Day of Resurrection."
+   ],
+   "backTranslation": "«جاء رجل» to the Prophet, peace and blessings of Allah be upon him, and said: «يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي»? He said: Then you are not obliged to surrender to him and give him your wealth; he said: «أرأيت إن قاتلني»? He said: It is permitted for you to fight him; he said: «أرأيت إن قتلني»? He said: «فأنت شهيد»; he said: «أرأيت إن قتلته»? He said: He deserves to be punished in the Fire on the Day of Resurrection.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.nar",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "جاء رجل",
+    "يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي",
+    "أرأيت إن قاتلني",
+    "أرأيت إن قتلني",
+    "فأنت شهيد",
+    "أرأيت إن قتلته"
+   ],
+   "keptMore": [
+    {
+     "ar": "جاء رجل",
+     "why": "sentence"
+    },
+    {
+     "ar": "أرأيت إن قاتلني",
+     "why": "speech"
+    },
+    {
+     "ar": "أرأيت إن قتلني",
+     "why": "speech"
+    },
+    {
+     "ar": "فأنت شهيد",
+     "why": "speech"
+    },
+    {
+     "ar": "أرأيت إن قتلته",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3557:benefits",
+   "hadith": "3557",
+   "field": "benefits",
+   "ar": [
+    "قال النووي: المدافعة عن الحريم فواجبة بلا خلاف، وفي المدافعة عن النفس بالقتل خلاف في مذهبنا ومذهب غيرنا، والمدافعة عن المال جائزة غير واجبة.",
+    "الحديث دليل على أن العلم قبل العمل، حيث سأل هذا الصحابي رسول الله صلى الله عليه وسلم عما يجب عليه قبل عمله.",
+    "ينبغي التدرج في دفع الصائل بالوعظ أو الاستغاثة قبل الشروع في قتاله، فإن شرع في قتاله فليكن همه دفعه لا قتله.",
+    "دَمُ المسلم وماله وعرضه حرام.",
+    "قال النووي: اعلم أن الشهيد ثلاثة أقسام؛ أحدها المقتول في حرب الكفار بسبب من أسباب القتال، فهذا له حكم الشهداء في ثواب الآخرة وفي أحكام الدنيا، وهو أنه لا يغسل ولا يصلى عليه، والثاني شهيد في الثواب دون أحكام الدنيا وهو المبطون، والمطعون، وصاحب الهدم، ومن قتل دون ماله، وغيرهم ممن جاءت الأحاديث الصحيحة بتسميته شهيدًا، فهذا يغسل ويصلى عليه وله في الآخرة ثواب الشهداء، ولا يلزم أن يكون مثل ثواب الأول، والثالث من غل في الغنيمة وشبهه من وردت الآثار بنفي تسميته شهيدًا إذا قتل في حرب الكفار، فهذا له حكم الشهداء في الدنيا فلا يغسل، ولا يصلى عليه، وليس له ثوابهم الكامل في الآخرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3557",
+   "sentences": [
+    "அந்நவவீ கூறினார்: குடும்பப் பெண்களைப் பாதுகாப்பது கருத்து வேறுபாடின்றிக் கடமையாகும்; கொல்வதன் மூலம் தன்னைப் பாதுகாப்பதில் எமது மத்ஹபிலும் பிறரின் மத்ஹபிலும் கருத்து வேறுபாடு உள்ளது; செல்வத்தைப் பாதுகாப்பது அனுமதிக்கப்பட்டது, கடமையல்ல.",
+    "அறிவு செயலுக்கு முன் என்பதற்கு இந்த ஹதீஸ் ஆதாரமாகும்; ஏனெனில் இந்தத் தோழர் தமது செயலுக்கு முன் தம்மீது கடமையானது பற்றி அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் கேட்டார்.",
+    "தாக்க வருபவனைத் தடுப்பதில் படிப்படியாகச் செல்ல வேண்டும்: அவனுடன் சண்டையிடத் தொடங்குவதற்கு முன் அறிவுரை கூறியோ உதவி தேடியோ; அவனுடன் சண்டையிடத் தொடங்கினால், அவனைக் கொல்வதல்ல, தடுப்பதே அவரது நோக்கமாக இருக்கட்டும்.",
+    "முஸ்லிம் ஒருவரின் இரத்தமும் அவரது செல்வமும் மானமும் புனிதமானவை.",
+    "அந்நவவீ கூறினார்: ஷஹீத் மூன்று வகைப்படுவர் என்பதை அறிந்துகொள்;",
+    "முதலாமவர் நிராகரிப்பாளர்களுடனான போரில் சண்டையின் காரணங்களில் ஒன்றால் கொல்லப்பட்டவர்; இவருக்கு மறுமையின் கூலியிலும் இவ்வுலகச் சட்டங்களிலும் ஷஹீத்களின் சட்டம் உண்டு, அதாவது அவர் குளிப்பாட்டப்படமாட்டார், அவருக்குத் தொழுகை நடத்தப்படமாட்டாது; இரண்டாமவர் இவ்வுலகச் சட்டங்களில் அல்லாமல் கூலியில் மட்டும் ஷஹீத் ஆவார்: வயிற்று நோயால் இறந்தவர், கொள்ளை நோயால் இறந்தவர், இடிபாட்டில் இறந்தவர், தமது செல்வத்தைக் காப்பதில் கொல்லப்பட்டவர், இன்னும் ஸஹீஹான ஹதீஸ்கள் ஷஹீத் எனப் பெயரிட்ட பிறர்; இவர் குளிப்பாட்டப்படுவார், இவருக்குத் தொழுகை நடத்தப்படும், இவருக்கு மறுமையில் ஷஹீத்களின் கூலி உண்டு, அது முதலாமவரின் கூலியைப் போன்றிருக்க வேண்டியதில்லை; மூன்றாமவர் போர்ச்செல்வத்தில் மோசடி செய்தவரும் அவரைப் போன்றவரும், நிராகரிப்பாளர்களுடனான போரில் கொல்லப்பட்டால் அவரை ஷஹீத் என்று அழைப்பதை மறுக்கும் அறிவிப்புகள் வந்துள்ளவர்; இவருக்கு இவ்வுலகில் ஷஹீத்களின் சட்டம் உண்டு, ஆகவே அவர் குளிப்பாட்டப்படமாட்டார், அவருக்குத் தொழுகை நடத்தப்படமாட்டாது, மறுமையில் அவர்களின் முழுமையான கூலி அவருக்கு இல்லை."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "அந்நவவீ கூறினார்: குடும்பப் பெண்களைப் பாதுகாப்பது கருத்து வேறுபாடின்றிக் கடமையாகும்; கொல்வதன் மூலம் தன்னைப் பாதுகாப்பதில் எமது மத்ஹபிலும் பிறரின் மத்ஹபிலும் கருத்து வேறுபாடு உள்ளது; செல்வத்தைப் பாதுகாப்பது அனுமதிக்கப்பட்டது, கடமையல்ல.",
+    "அறிவு செயலுக்கு முன் என்பதற்கு இந்த ஹதீஸ் ஆதாரமாகும்; ஏனெனில் இந்தத் தோழர் தமது செயலுக்கு முன் தம்மீது கடமையானது பற்றி அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் கேட்டார்.",
+    "தாக்க வருபவனைத் தடுப்பதில் படிப்படியாகச் செல்ல வேண்டும்: அவனுடன் சண்டையிடத் தொடங்குவதற்கு முன் அறிவுரை கூறியோ உதவி தேடியோ; அவனுடன் சண்டையிடத் தொடங்கினால், அவனைக் கொல்வதல்ல, தடுப்பதே அவரது நோக்கமாக இருக்கட்டும்.",
+    "முஸ்லிம் ஒருவரின் இரத்தமும் அவரது செல்வமும் மானமும் புனிதமானவை.",
+    "அந்நவவீ கூறினார்: ஷஹீத் மூன்று வகைப்படுவர் என்பதை அறிந்துகொள்; முதலாமவர் நிராகரிப்பாளர்களுடனான போரில் சண்டையின் காரணங்களில் ஒன்றால் கொல்லப்பட்டவர்; இவருக்கு மறுமையின் கூலியிலும் இவ்வுலகச் சட்டங்களிலும் ஷஹீத்களின் சட்டம் உண்டு, அதாவது அவர் குளிப்பாட்டப்படமாட்டார், அவருக்குத் தொழுகை நடத்தப்படமாட்டாது; இரண்டாமவர் இவ்வுலகச் சட்டங்களில் அல்லாமல் கூலியில் மட்டும் ஷஹீத் ஆவார்: வயிற்று நோயால் இறந்தவர், கொள்ளை நோயால் இறந்தவர், இடிபாட்டில் இறந்தவர், தமது செல்வத்தைக் காப்பதில் கொல்லப்பட்டவர், இன்னும் ஸஹீஹான ஹதீஸ்கள் ஷஹீத் எனப் பெயரிட்ட பிறர்; இவர் குளிப்பாட்டப்படுவார், இவருக்குத் தொழுகை நடத்தப்படும், இவருக்கு மறுமையில் ஷஹீத்களின் கூலி உண்டு, அது முதலாமவரின் கூலியைப் போன்றிருக்க வேண்டியதில்லை; மூன்றாமவர் போர்ச்செல்வத்தில் மோசடி செய்தவரும் அவரைப் போன்றவரும், நிராகரிப்பாளர்களுடனான போரில் கொல்லப்பட்டால் அவரை ஷஹீத் என்று அழைப்பதை மறுக்கும் அறிவிப்புகள் வந்துள்ளவர்; இவருக்கு இவ்வுலகில் ஷஹீத்களின் சட்டம் உண்டு, ஆகவே அவர் குளிப்பாட்டப்படமாட்டார், அவருக்குத் தொழுகை நடத்தப்படமாட்டாது, மறுமையில் அவர்களின் முழுமையான கூலி அவருக்கு இல்லை."
+   ],
+   "backSentences": [
+    "Al-Nawawi said: defending one's womenfolk is obligatory without disagreement; on defending oneself by killing there is disagreement in our school and in others'; and defending wealth is permitted, not obligatory.",
+    "The hadith is a proof that knowledge comes before action, since this Companion asked the Messenger of Allah, peace and blessings of Allah be upon him, about what was obligatory on him before acting.",
+    "One should proceed gradually in repelling an attacker, by admonition or calling for help before starting to fight him; and if he starts to fight him, let his aim be to repel him, not to kill him.",
+    "The blood of the Muslim, his wealth and his honour are inviolable.",
+    "Al-Nawawi said: know that the martyr is of three kinds;",
+    "the first is the one killed in war against the disbelievers by one of the causes of fighting; he has the ruling of the martyrs in the reward of the Hereafter and in the rulings of this world, which is that he is not washed and not prayed over; the second is a martyr in reward but not in the rulings of this world: the one who dies of a stomach illness, of plague, under a collapsed building, the one killed defending his wealth, and others whom the sound hadiths named martyrs; he is washed and prayed over and has in the Hereafter the reward of the martyrs, and it need not be like the reward of the first; the third is one who stole from the spoils and the like, of whom reports deny calling him a martyr if he is killed in war against the disbelievers; he has the ruling of the martyrs in this world, so he is not washed and not prayed over, and he does not have their full reward in the Hereafter."
+   ],
+   "backTranslation": "Al-Nawawi said: defending one's womenfolk is obligatory without disagreement; on defending oneself by killing there is disagreement in our school and in others'; and defending wealth is permitted, not obligatory. The hadith is a proof that knowledge comes before action, since this Companion asked the Messenger of Allah, peace and blessings of Allah be upon him, about what was obligatory on him before acting. One should proceed gradually in repelling an attacker, by admonition or calling for help before starting to fight him; and if he starts to fight him, let his aim be to repel him, not to kill him. The blood of the Muslim, his wealth and his honour are inviolable. Al-Nawawi said: know that the martyr is of three kinds; the first is the one killed in war against the disbelievers by one of the causes of fighting; he has the ruling of the martyrs in the reward of the Hereafter and in the rulings of this world, which is that he is not washed and not prayed over; the second is a martyr in reward but not in the rulings of this world: the one who dies of a stomach illness, of plague, under a collapsed building, the one killed defending his wealth, and others whom the sound hadiths named martyrs; he is washed and prayed over and has in the Hereafter the reward of the martyrs, and it need not be like the reward of the first; the third is one who stole from the spoils and the like, of whom reports deny calling him a martyr if he is killed in war against the disbelievers; he has the ruling of the martyrs in this world, so he is not washed and not prayed over, and he does not have their full reward in the Hereafter.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.akhirah",
+    "s.dunya",
+    "s.muslim",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "3558:sharh",
    "hadith": "3558",
    "field": "sharh",
@@ -10632,6 +10775,173 @@
     "s.nabi",
     "s.saw",
     "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3563:sharh",
+   "hadith": "3563",
+   "field": "sharh",
+   "ar": "هذا الحديث متضمن لأصل كبير وفائدة عظيمة، وهو أنه ينبغي للعبد أن يسعى في أمور الخير، سواء أثمرت مقاصدها ونتائجها أو حصل بعضها، أو لم يتم منها شيء. وذلك كالشفاعة لأصحاب الحاجات عند الملوك والكبراء، ومن تعلقت حاجاتهم بهم ، فإن كثيراً من الناس يمتنع من السعي فيها إذا لم يعلم قبول شفاعته. فيفوّت على نفسه خيراً كثيراً من الله، ومعروفاً عند أخيه المسلم. فلهذا أمر النبي صلّى الله عليه وسلم أصحابه أن يساعدوا أصحاب الحاجة بالشفاعة لهم عنده ليتعجلوا الأجر عند الله، لقوله: (اشفعوا تؤجروا) فإن الشفاعة الحسنة محبوبة لله، ومرضية له، قال تعالى: (من يَشْفَعْ شَفَاعَةً حَسَنَةً يَكُن لَّهُ نَصِيبٌ مِّنْهَا) ، ومع تعجله للأجر الحاضر، فإنه أيضاً يتعجل الإحسان وفعل المعروف مع أخيه، ويكون له بذلك عنده يد.\nوأيضاً، فلعل شفاعته تكون سبباً لتحصيل مراده من المشفوع له أو لبعضه.\nفالسعي في أمور الخير والمعروف التي يحتمل أن تحصل أو لا تحصل خير عاجل، وتعويد للنفوس على الإعانة على الخير، وتمهيد للقيام بالشفاعات التي يتحقق أو يُظن قبولها. \nقوله: \"ويقضي الله على لسان نبيه ما شاء\"، أي ما أراد مما سبق في علمه من وقوع الأمر وحصوله أو عدمه، فالمطلوب: الشفاعة. والثواب مرتب عليها، سواء حصل المشفوع به أو قام مانع من حصوله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3563",
+   "sentences": [
+    "இந்த ஹதீஸ் ஒரு பெரிய அடிப்படையையும் மகத்தான பயனையும் உள்ளடக்கியுள்ளது; அதாவது, அடியான் நன்மையான காரியங்களில் முயற்சி செய்ய வேண்டும்; அவற்றின் நோக்கங்களும் விளைவுகளும் பலனளித்தாலும், அவற்றில் சில கிடைத்தாலும், அல்லது அவற்றில் எதுவும் நிறைவேறாவிட்டாலும் சரியே.",
+    "இது மன்னர்களிடமும் பெரியவர்களிடமும், மக்களின் தேவைகள் யாருடன் தொடர்புடையவையோ அவர்களிடமும் தேவையுடையோருக்காகப் பரிந்துரை செய்வதைப் போன்றது; ஏனெனில் தமது பரிந்துரை ஏற்றுக்கொள்ளப்படும் என்று அறியாதபோது மக்களில் பலர் அதில் முயற்சி செய்வதிலிருந்து விலகிக்கொள்கின்றனர்.",
+    "ஆகவே அல்லாஹ்விடமிருந்து அதிகமான நன்மையையும் தனது முஸ்லிம் சகோதரரிடம் ஓர் உபகாரத்தையும் அவர் தமக்குத் தவறவிடுகிறார்.",
+    "இதனால்தான் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தமது தோழர்களிடம் தேவையுடையோருக்காகத் தம்மிடம் பரிந்துரை செய்து அவர்களுக்கு உதவுமாறு கட்டளையிட்டார்கள், அல்லாஹ்விடம் கூலியை விரைவாகப் பெறுவதற்காக; அவர்களின் «اشفعوا تؤجروا» என்ற கூற்றின் காரணமாக; ஏனெனில் நல்ல பரிந்துரை அல்லாஹ்வுக்கு விருப்பமானதும் அவனுக்குத் திருப்தியானதும் ஆகும்; உயர்ந்தவன் கூறினான்: (man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā) [4:85]; தற்போதைய கூலியை விரைவாகப் பெறுவதுடன், தனது சகோதரருக்கு நன்மையும் உபகாரமும் செய்வதையும் அவர் விரைவுபடுத்துகிறார்; அதனால் அவரிடம் அவருக்கு ஓர் உபகாரம் உண்டாகிறது.",
+    "மேலும், ஒருவேளை அவரது பரிந்துரை, யாரிடம் பரிந்துரைக்கப்பட்டதோ அவரிடமிருந்து அவர் நாடியதையோ அதில் ஒரு பகுதியையோ பெறுவதற்குக் காரணமாகலாம்.",
+    "ஆகவே கிடைக்கவோ கிடைக்காமலோ போகக்கூடிய நன்மையான, உபகாரமான காரியங்களில் முயற்சி செய்வது உடனடியான நன்மையும், நன்மையில் உதவுவதற்கு உள்ளங்களைப் பழக்குவதும், ஏற்றுக்கொள்ளப்படுவது உறுதியான அல்லது எதிர்பார்க்கப்படுகின்ற பரிந்துரைகளைச் செய்வதற்கான முன்னேற்பாடும் ஆகும்.",
+    "அவர்களின் கூற்று: «ويقضي الله على لسان نبيه ما شاء», அதாவது காரியம் நிகழ்வதையும் கிடைப்பதையும் அல்லது கிடைக்காததையும் பற்றி அவனது அறிவில் முன்பே இருந்தவற்றிலிருந்து அவன் நாடியது; ஆகவே வேண்டப்படுவது பரிந்துரையே.",
+    "கூலி அதன் மீதே அமைந்துள்ளது, பரிந்துரைக்கப்பட்டது கிடைத்தாலும் அல்லது அது கிடைப்பதற்குத் தடை ஏற்பட்டாலும் சரியே."
+   ],
+   "breaks": [
+    0,
+    4,
+    5,
+    6
+   ],
+   "text": "இந்த ஹதீஸ் ஒரு பெரிய அடிப்படையையும் மகத்தான பயனையும் உள்ளடக்கியுள்ளது; அதாவது, அடியான் நன்மையான காரியங்களில் முயற்சி செய்ய வேண்டும்; அவற்றின் நோக்கங்களும் விளைவுகளும் பலனளித்தாலும், அவற்றில் சில கிடைத்தாலும், அல்லது அவற்றில் எதுவும் நிறைவேறாவிட்டாலும் சரியே. இது மன்னர்களிடமும் பெரியவர்களிடமும், மக்களின் தேவைகள் யாருடன் தொடர்புடையவையோ அவர்களிடமும் தேவையுடையோருக்காகப் பரிந்துரை செய்வதைப் போன்றது; ஏனெனில் தமது பரிந்துரை ஏற்றுக்கொள்ளப்படும் என்று அறியாதபோது மக்களில் பலர் அதில் முயற்சி செய்வதிலிருந்து விலகிக்கொள்கின்றனர். ஆகவே அல்லாஹ்விடமிருந்து அதிகமான நன்மையையும் தனது முஸ்லிம் சகோதரரிடம் ஓர் உபகாரத்தையும் அவர் தமக்குத் தவறவிடுகிறார். இதனால்தான் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தமது தோழர்களிடம் தேவையுடையோருக்காகத் தம்மிடம் பரிந்துரை செய்து அவர்களுக்கு உதவுமாறு கட்டளையிட்டார்கள், அல்லாஹ்விடம் கூலியை விரைவாகப் பெறுவதற்காக; அவர்களின் «اشفعوا تؤجروا» என்ற கூற்றின் காரணமாக; ஏனெனில் நல்ல பரிந்துரை அல்லாஹ்வுக்கு விருப்பமானதும் அவனுக்குத் திருப்தியானதும் ஆகும்; உயர்ந்தவன் கூறினான்: (man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā) [4:85]; தற்போதைய கூலியை விரைவாகப் பெறுவதுடன், தனது சகோதரருக்கு நன்மையும் உபகாரமும் செய்வதையும் அவர் விரைவுபடுத்துகிறார்; அதனால் அவரிடம் அவருக்கு ஓர் உபகாரம் உண்டாகிறது.\n\nமேலும், ஒருவேளை அவரது பரிந்துரை, யாரிடம் பரிந்துரைக்கப்பட்டதோ அவரிடமிருந்து அவர் நாடியதையோ அதில் ஒரு பகுதியையோ பெறுவதற்குக் காரணமாகலாம்.\n\nஆகவே கிடைக்கவோ கிடைக்காமலோ போகக்கூடிய நன்மையான, உபகாரமான காரியங்களில் முயற்சி செய்வது உடனடியான நன்மையும், நன்மையில் உதவுவதற்கு உள்ளங்களைப் பழக்குவதும், ஏற்றுக்கொள்ளப்படுவது உறுதியான அல்லது எதிர்பார்க்கப்படுகின்ற பரிந்துரைகளைச் செய்வதற்கான முன்னேற்பாடும் ஆகும்.\n\nஅவர்களின் கூற்று: «ويقضي الله على لسان نبيه ما شاء», அதாவது காரியம் நிகழ்வதையும் கிடைப்பதையும் அல்லது கிடைக்காததையும் பற்றி அவனது அறிவில் முன்பே இருந்தவற்றிலிருந்து அவன் நாடியது; ஆகவே வேண்டப்படுவது பரிந்துரையே. கூலி அதன் மீதே அமைந்துள்ளது, பரிந்துரைக்கப்பட்டது கிடைத்தாலும் அல்லது அது கிடைப்பதற்குத் தடை ஏற்பட்டாலும் சரியே.",
+   "backSentences": [
+    "This hadith contains a great principle and a great benefit, namely that the servant should strive in matters of good, whether their aims and results bear fruit, or some of them are achieved, or nothing of them is completed.",
+    "That is like interceding for people with needs before kings and the great, and those on whom people's needs depend; for many people refrain from striving in it when they do not know that their intercession will be accepted.",
+    "So he misses for himself much good from Allah, and a kindness with his Muslim brother.",
+    "For this reason the Prophet, peace and blessings of Allah be upon him, commanded his companions to help the people in need by interceding for them with him, so that they hasten the reward with Allah, because of his saying: «اشفعوا تؤجروا»; for good intercession is loved by Allah and pleasing to Him; the Exalted said: (man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā) [4:85]; and besides hastening the present reward, he also hastens doing good and kindness to his brother, and by that he has a favour with him.",
+    "Also, perhaps his intercession will be a cause of obtaining his aim, or part of it, from the one interceded with.",
+    "So striving in matters of good and kindness, which may or may not be achieved, is a present good, a training of souls to help in good, and a preparation for undertaking intercessions whose acceptance is certain or thought likely.",
+    "His saying: «ويقضي الله على لسان نبيه ما شاء», that is, what He willed of what preceded in His knowledge of the matter happening and being achieved or not; so what is asked is the intercession.",
+    "And the reward is tied to it, whether what was interceded for is achieved or something prevents it."
+   ],
+   "backTranslation": "This hadith contains a great principle and a great benefit, namely that the servant should strive in matters of good, whether their aims and results bear fruit, or some of them are achieved, or nothing of them is completed. That is like interceding for people with needs before kings and the great, and those on whom people's needs depend; for many people refrain from striving in it when they do not know that their intercession will be accepted. So he misses for himself much good from Allah, and a kindness with his Muslim brother. For this reason the Prophet, peace and blessings of Allah be upon him, commanded his companions to help the people in need by interceding for them with him, so that they hasten the reward with Allah, because of his saying: «اشفعوا تؤجروا»; for good intercession is loved by Allah and pleasing to Him; the Exalted said: (man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā) [4:85]; and besides hastening the present reward, he also hastens doing good and kindness to his brother, and by that he has a favour with him. Also, perhaps his intercession will be a cause of obtaining his aim, or part of it, from the one interceded with. So striving in matters of good and kindness, which may or may not be achieved, is a present good, a training of souls to help in good, and a preparation for undertaking intercessions whose acceptance is certain or thought likely. His saying: «ويقضي الله على لسان نبيه ما شاء», that is, what He willed of what preceded in His knowledge of the matter happening and being achieved or not; so what is asked is the intercession. And the reward is tied to it, whether what was interceded for is achieved or something prevents it.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "اشفعوا تؤجروا",
+    "ويقضي الله على لسان نبيه ما شاء"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "من يَشْفَعْ شَفَاعَةً حَسَنَةً يَكُن لَّهُ نَصِيبٌ مِّنْهَا",
+     "sura": 4,
+     "aya": 85,
+     "whole": false,
+     "translit": "man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3563:benefits",
+   "hadith": "3563",
+   "field": "benefits",
+   "ar": [
+    "الترغيب في الشفاعة لما فيها من الأجر سواء أقضيت الحاجة أم لا.",
+    "لا شفاعة في حدود الله -تعالى-، إذا وصل أمرها إلى الحاكم.",
+    "رحمة النبي -صلّى الله عليه وسلم- في حصول الخير لأمته بكل طريق.",
+    "حصول الأجر للشافع، سواء قُضيت حاجة المشفوع أو لم تقض.",
+    "لا يقع إلا ما أراد الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3563",
+   "sentences": [
+    "பரிந்துரை செய்வதற்கு ஆர்வமூட்டுதல், அதிலுள்ள கூலியின் காரணமாக, தேவை நிறைவேறினாலும் இல்லாவிட்டாலும்.",
+    "உயர்ந்த அல்லாஹ்வின் தண்டனைச் சட்டங்களில், அவற்றின் விஷயம் ஆட்சியாளரிடம் சென்றடைந்துவிட்டால், பரிந்துரை இல்லை.",
+    "தமது சமூகத்துக்கு எல்லா வழிகளிலும் நன்மை கிடைப்பதில் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் கருணை.",
+    "பரிந்துரைப்பவருக்குக் கூலி கிடைத்தல், பரிந்துரைக்கப்பட்டவரின் தேவை நிறைவேறினாலும் இல்லாவிட்டாலும்.",
+    "உயர்ந்த அல்லாஹ் நாடியதைத் தவிர எதுவும் நிகழாது."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "பரிந்துரை செய்வதற்கு ஆர்வமூட்டுதல், அதிலுள்ள கூலியின் காரணமாக, தேவை நிறைவேறினாலும் இல்லாவிட்டாலும்.",
+    "உயர்ந்த அல்லாஹ்வின் தண்டனைச் சட்டங்களில், அவற்றின் விஷயம் ஆட்சியாளரிடம் சென்றடைந்துவிட்டால், பரிந்துரை இல்லை.",
+    "தமது சமூகத்துக்கு எல்லா வழிகளிலும் நன்மை கிடைப்பதில் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் கருணை.",
+    "பரிந்துரைப்பவருக்குக் கூலி கிடைத்தல், பரிந்துரைக்கப்பட்டவரின் தேவை நிறைவேறினாலும் இல்லாவிட்டாலும்.",
+    "உயர்ந்த அல்லாஹ் நாடியதைத் தவிர எதுவும் நிகழாது."
+   ],
+   "backSentences": [
+    "Encouraging intercession, for the reward in it, whether the need is fulfilled or not.",
+    "There is no intercession in the prescribed punishments of Allah the Exalted once their matter has reached the ruler.",
+    "The mercy of the Prophet, peace and blessings of Allah be upon him, in good reaching his ummah by every way.",
+    "The intercessor obtains the reward, whether the need of the one interceded for is fulfilled or not.",
+    "Nothing happens except what Allah the Exalted wills."
+   ],
+   "backTranslation": "Encouraging intercession, for the reward in it, whether the need is fulfilled or not. There is no intercession in the prescribed punishments of Allah the Exalted once their matter has reached the ruler. The mercy of the Prophet, peace and blessings of Allah be upon him, in good reaching his ummah by every way. The intercessor obtains the reward, whether the need of the one interceded for is fulfilled or not. Nothing happens except what Allah the Exalted wills.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3564:benefits",
+   "hadith": "3564",
+   "field": "benefits",
+   "ar": [
+    "الصادق في حديثه لا يرى إلا صدقاً، بخلاف الكاذب والمخلط فإنه يفسد قلبه ويظلم فلا يرى إلا تخليطاً أو أضغاثاً.",
+    "الرؤيا الصادقة جزء من النبوة، وهذا لا يكون إلا للمؤمن، فأما الكافر والمنافق والمُخَلِّط إذا صدقت رؤياهم في بعض الأوقات، فإنها لا تكون من الوحي ولا من النبوة، إذ ليس كل من صدق في شيء يكون خبره ذلك نبوة؛ فقد يقول الكاهن كلمة حق، وقد يحدث المنجم فيصيب، لكن كل ذلك على النُدْرَةِ والقِلِّة.",
+    "الحكمة في اختصاص ذلك بآخر الزمان: أن المؤمن يكون غريباً في ذلك الوقت؛ فيقل أنيس المؤمن ومعينه في ذلك الوقت؛ فيكرم بالرؤيا الصادقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3564",
+   "sentences": [
+    "தனது பேச்சில் உண்மையாளராக இருப்பவர் உண்மையைத் தவிர வேறெதையும் காணமாட்டார்; பொய்யரையும் கலப்பவரையும் போலல்லாமல்; அவரது உள்ளம் கெட்டு இருண்டுவிடுகிறது; ஆகவே குழப்பத்தையோ கலவையான கனவுகளையோ தவிர அவர் காணமாட்டார்.",
+    "உண்மையான கனவு நபித்துவத்தின் ஒரு பகுதியாகும்; இது முஃமினுக்கு மட்டுமே உரியது; நிராகரிப்பவர், நயவஞ்சகர், கலப்பவர் ஆகியோரின் கனவுகள் சில நேரங்களில் உண்மையானாலும், அது இறைச்செய்தியிலிருந்தோ நபித்துவத்திலிருந்தோ உள்ளதல்ல; ஏனெனில் ஒரு விஷயத்தில் உண்மை கூறிய ஒவ்வொருவரின் அந்தச் செய்தியும் நபித்துவமாகிவிடாது;",
+    "ஏனெனில் குறிசொல்பவன் சில நேரம் ஓர் உண்மையான வார்த்தையைக் கூறலாம், சோதிடன் பேசி அது சரியாகலாம்; ஆனால் அவை அனைத்தும் அரிதானவையும் குறைவானவையுமே.",
+    "இது இறுதிக் காலத்துக்கு உரியதாக்கப்பட்டதன் ஞானம்: அந்த நேரத்தில் முஃமின் அந்நியராக இருப்பார் என்பதாகும்;",
+    "ஆகவே அந்த நேரத்தில் முஃமினின் தோழரும் உதவியாளரும் குறைந்துவிடுவர்;",
+    "ஆகவே உண்மையான கனவைக் கொண்டு அவர் கண்ணியப்படுத்தப்படுகிறார்."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "தனது பேச்சில் உண்மையாளராக இருப்பவர் உண்மையைத் தவிர வேறெதையும் காணமாட்டார்; பொய்யரையும் கலப்பவரையும் போலல்லாமல்; அவரது உள்ளம் கெட்டு இருண்டுவிடுகிறது; ஆகவே குழப்பத்தையோ கலவையான கனவுகளையோ தவிர அவர் காணமாட்டார்.",
+    "உண்மையான கனவு நபித்துவத்தின் ஒரு பகுதியாகும்; இது முஃமினுக்கு மட்டுமே உரியது; நிராகரிப்பவர், நயவஞ்சகர், கலப்பவர் ஆகியோரின் கனவுகள் சில நேரங்களில் உண்மையானாலும், அது இறைச்செய்தியிலிருந்தோ நபித்துவத்திலிருந்தோ உள்ளதல்ல; ஏனெனில் ஒரு விஷயத்தில் உண்மை கூறிய ஒவ்வொருவரின் அந்தச் செய்தியும் நபித்துவமாகிவிடாது; ஏனெனில் குறிசொல்பவன் சில நேரம் ஓர் உண்மையான வார்த்தையைக் கூறலாம், சோதிடன் பேசி அது சரியாகலாம்; ஆனால் அவை அனைத்தும் அரிதானவையும் குறைவானவையுமே.",
+    "இது இறுதிக் காலத்துக்கு உரியதாக்கப்பட்டதன் ஞானம்: அந்த நேரத்தில் முஃமின் அந்நியராக இருப்பார் என்பதாகும்; ஆகவே அந்த நேரத்தில் முஃமினின் தோழரும் உதவியாளரும் குறைந்துவிடுவர்; ஆகவே உண்மையான கனவைக் கொண்டு அவர் கண்ணியப்படுத்தப்படுகிறார்."
+   ],
+   "backSentences": [
+    "The one truthful in his speech sees only truth, unlike the liar and the one who mixes, for his heart becomes corrupt and dark, so he sees only confusion or jumbled dreams.",
+    "The true dream is a part of prophethood, and this is only for the believer; as for the disbeliever, the hypocrite and the one who mixes, if their dreams come true at some times, they are not from revelation nor from prophethood, since not everyone who is truthful in something has his report be prophethood;",
+    "for the soothsayer may say a word of truth, and the astrologer may speak and be right, but all of that is rare and little.",
+    "The wisdom in this being particular to the end of time: that the believer will be a stranger at that time;",
+    "so the believer's companion and helper will be few at that time;",
+    "so he is honoured with the true dream."
+   ],
+   "backTranslation": "The one truthful in his speech sees only truth, unlike the liar and the one who mixes, for his heart becomes corrupt and dark, so he sees only confusion or jumbled dreams. The true dream is a part of prophethood, and this is only for the believer; as for the disbeliever, the hypocrite and the one who mixes, if their dreams come true at some times, they are not from revelation nor from prophethood, since not everyone who is truthful in something has his report be prophethood; for the soothsayer may say a word of truth, and the astrologer may speak and be right, but all of that is rare and little. The wisdom in this being particular to the end of time: that the believer will be a stranger at that time; so the believer's companion and helper will be few at that time; so he is honoured with the true dream.",
+   "glossaryTerms": [
+    "s.mumin"
    ],
    "keptArabic": [],
    "mark": "machine",
@@ -11153,6 +11463,10 @@
   {
    "id": "3558:benefits",
    "reason": "Benefit 4 (sentence 5) quotes «بيت لا تمر فيه جياع أهله» in quotation marks after «حديث», a hadith with no number in our data (the checker finds it in no HadeethEnc Arabic text and names no near id; ha left the same row out in hadith-opus3): decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3564:sharh",
+   "reason": "Sentence 7 quotes, in quotation marks after «ولهذا قيده في حديث البخاري», «الرُّؤْيَا الحَسَنَةُ، مِنَ الرَّجُلِ الصالح», a hadith of al-Bukhari that stands in no HadeethEnc Arabic text in our data (the checker names no near id): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: the row is left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
