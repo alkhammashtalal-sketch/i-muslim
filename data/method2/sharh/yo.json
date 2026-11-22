@@ -14216,6 +14216,384 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3624:sharh",
+   "hadith": "3624",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم في هذا الحديث عن فضل المجاهدين في سبيله وأن الله تعالى قد أعَدَّ لهم في الجنة مائة درجة ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3624",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a n sọ ninu hadith yii nipa ọla awọn ti n jagun ẹsin loju ọna Rẹ, ati pe Ọlọhun ti ọla Rẹ ga ti pese silẹ fun wọn «في الجنة مائة درجة»: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a n sọ ninu hadith yii nipa ọla awọn ti n jagun ẹsin loju ọna Rẹ, ati pe Ọlọhun ti ọla Rẹ ga ti pese silẹ fun wọn «في الجنة مائة درجة»: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض».",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells in this hadith of the merit of those who fight in His path, and that Allah the Exalted has prepared for them «في الجنة مائة درجة»: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells in this hadith of the merit of those who fight in His path, and that Allah the Exalted has prepared for them «في الجنة مائة درجة»: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "في الجنة مائة درجة",
+    "ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض"
+   ],
+   "keptMore": [
+    {
+     "ar": "في الجنة مائة درجة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3624:benefits",
+   "hadith": "3624",
+   "field": "benefits",
+   "ar": [
+    "عظيم ما أعد الله للمجاهدين من جزيل الثواب ورفيع المقامات في الجنة.",
+    "بيان لعظم الجنة، وما فيها من نعيم أعد للمجاهدين في سبيله.",
+    "بيان منازل الجنة وأنها درجات، كل امرئ يأخذ مكانه فيها على قدر عمله.",
+    "في الحديث إشارة إلى أن هذه الدرجة قد يحصل عليها غير المجاهد، وذلك إما بالنية أو بالأعمال الصالحة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3624",
+   "sentences": [
+    "Titobi ohun ti Ọlọhun pese silẹ fun awọn ti n jagun ẹsin loju ọna Rẹ ninu ẹsan ti o pọ ati awọn ipo giga ninu Alujanna.",
+    "Alaye titobi Alujanna, ati idẹra ti o wa ninu rẹ ti a pese silẹ fun awọn ti n jagun ẹsin loju ọna Rẹ.",
+    "Alaye awọn ibugbe Alujanna ati pe ipo-ipo ni wọn, ti olukuluku yoo si gba aaye rẹ ninu rẹ gẹgẹ bi iṣẹ rẹ ti to.",
+    "Itọka wa ninu hadith naa pe ẹni ti kii ṣe olujagun le ri ipo yii, yala nipasẹ aniyan tabi nipasẹ awọn iṣẹ rere."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Titobi ohun ti Ọlọhun pese silẹ fun awọn ti n jagun ẹsin loju ọna Rẹ ninu ẹsan ti o pọ ati awọn ipo giga ninu Alujanna.",
+    "Alaye titobi Alujanna, ati idẹra ti o wa ninu rẹ ti a pese silẹ fun awọn ti n jagun ẹsin loju ọna Rẹ.",
+    "Alaye awọn ibugbe Alujanna ati pe ipo-ipo ni wọn, ti olukuluku yoo si gba aaye rẹ ninu rẹ gẹgẹ bi iṣẹ rẹ ti to.",
+    "Itọka wa ninu hadith naa pe ẹni ti kii ṣe olujagun le ri ipo yii, yala nipasẹ aniyan tabi nipasẹ awọn iṣẹ rere."
+   ],
+   "backSentences": [
+    "The greatness of what Allah has prepared for those who fight in His path of abundant reward and high ranks in Paradise.",
+    "Explaining the greatness of Paradise, and the bliss in it prepared for those who fight in His path.",
+    "Explaining the dwellings of Paradise and that they are ranks, and each one will take his place in it according to his deeds.",
+    "There is an indication in the hadith that one who is not a fighter may attain this rank, either through intention or through righteous deeds."
+   ],
+   "backTranslation": "The greatness of what Allah has prepared for those who fight in His path of abundant reward and high ranks in Paradise. Explaining the greatness of Paradise, and the bliss in it prepared for those who fight in His path. Explaining the dwellings of Paradise and that they are ranks, and each one will take his place in it according to his deeds. There is an indication in the hadith that one who is not a fighter may attain this rank, either through intention or through righteous deeds.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.jannah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3625:sharh",
+   "hadith": "3625",
+   "field": "sharh",
+   "ar": "في كل ليلة ساعة يُستجاب فيها الدعاء، فلا يصادفها عبد مسلم لا يدعو فيها بمحرم إلا استجاب الله دعاءه، وهي ثلث الليل الآخر، كما في النصوص الصحيحة الأخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3625",
+   "sentences": [
+    "Ni gbogbo oru ni wakati kan wa ti a maa n gba adua ninu rẹ; ko si ẹru Musulumi kan ti ko ṣe adua ohun eewọ ninu rẹ ti o ba a pade ayafi ki Ọlọhun gba adua rẹ; oun ni idamẹta ti o kẹyin ninu oru, gẹgẹ bi o ti wa ninu awọn ẹri ti o ni alaafia miran."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ni gbogbo oru ni wakati kan wa ti a maa n gba adua ninu rẹ; ko si ẹru Musulumi kan ti ko ṣe adua ohun eewọ ninu rẹ ti o ba a pade ayafi ki Ọlọhun gba adua rẹ; oun ni idamẹta ti o kẹyin ninu oru, gẹgẹ bi o ti wa ninu awọn ẹri ti o ni alaafia miran.",
+   "backSentences": [
+    "In every night there is an hour in which supplication is accepted; no Muslim servant who does not supplicate in it for something forbidden meets it without Allah accepting his supplication; it is the last third of the night, as it is in the other sound proofs."
+   ],
+   "backTranslation": "In every night there is an hour in which supplication is accepted; no Muslim servant who does not supplicate in it for something forbidden meets it without Allah accepting his supplication; it is the last third of the night, as it is in the other sound proofs.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3625:benefits",
+   "hadith": "3625",
+   "field": "benefits",
+   "ar": [
+    "الحث على القيام في الليل، أي ساعة من ساعاته.",
+    "إثبات ساعة الإجابة في كل ليلة، وذلك في الثلث الأخير منها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3625",
+   "sentences": [
+    "Ṣiṣe koriya lati dide kirun ni oru, ni wakati yoowu ninu awọn wakati rẹ.",
+    "Fifi idi wakati gbigba adua mulẹ ni gbogbo oru, iyẹn si wa ni idamẹta ti o kẹyin ninu rẹ."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Ṣiṣe koriya lati dide kirun ni oru, ni wakati yoowu ninu awọn wakati rẹ.",
+    "Fifi idi wakati gbigba adua mulẹ ni gbogbo oru, iyẹn si wa ni idamẹta ti o kẹyin ninu rẹ."
+   ],
+   "backSentences": [
+    "Urging to rise to pray at night, at whichever of its hours.",
+    "Affirming the hour of acceptance of supplication in every night, and it is in its last third."
+   ],
+   "backTranslation": "Urging to rise to pray at night, at whichever of its hours. Affirming the hour of acceptance of supplication in every night, and it is in its last third.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3633:sharh",
+   "hadith": "3633",
+   "field": "sharh",
+   "ar": "إن من أشدِّ الكذبِ على الله تعالى : أن يَنْسبَ الرجل نفسه إلى غير أبيه الحقيقي أو يَنْسِبَه أحدٌ إلى غير أبيه فيُقِرَّه على ذلك. فهذا من أشدِّ أنواع الكذب، وإن من أعظم الكذب وأشده عند الله تعالى كذلك أن يدعي المرء أنه رأى في المنام شيئًا ولم يره أصلًا، وإن من أعظم الكذب وأشده عند الله تعالى أيضًا أن ينسب للنبي صلى الله عليه وسلم قولًا أو فعلًا أو تقريرًا ولم يوجد منه صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3633",
+   "sentences": [
+    "Ninu irọ ti o le julọ ti a pa mọ Ọlọhun ti ọla Rẹ ga ni: ki eniyan fi ara rẹ ti si ẹlomiran yatọ si baba rẹ gan-an, tabi ki ẹnikan fi i ti si ẹlomiran yatọ si baba rẹ ki o si gba bẹẹ.",
+    "Eyi wa ninu awọn iru irọ ti o le julọ; bakan naa, ninu irọ ti o tobi julọ ti o si le julọ lọdọ Ọlọhun ti ọla Rẹ ga ni ki eniyan sọ pe oun ri nkan loju ala nigba ti ko ri i rara; ati pe ninu irọ ti o tobi julọ ti o si le julọ lọdọ Ọlọhun ti ọla Rẹ ga pẹlu ni ki o fi ọrọ, iṣe tabi ifọwọsi kan ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a nigba ti ko wa lati ọdọ rẹ, ki ikẹ ati ọla Ọlọhun maa ba a."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ninu irọ ti o le julọ ti a pa mọ Ọlọhun ti ọla Rẹ ga ni: ki eniyan fi ara rẹ ti si ẹlomiran yatọ si baba rẹ gan-an, tabi ki ẹnikan fi i ti si ẹlomiran yatọ si baba rẹ ki o si gba bẹẹ. Eyi wa ninu awọn iru irọ ti o le julọ; bakan naa, ninu irọ ti o tobi julọ ti o si le julọ lọdọ Ọlọhun ti ọla Rẹ ga ni ki eniyan sọ pe oun ri nkan loju ala nigba ti ko ri i rara; ati pe ninu irọ ti o tobi julọ ti o si le julọ lọdọ Ọlọhun ti ọla Rẹ ga pẹlu ni ki o fi ọrọ, iṣe tabi ifọwọsi kan ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a nigba ti ko wa lati ọdọ rẹ, ki ikẹ ati ọla Ọlọhun maa ba a.",
+   "backSentences": [
+    "Among the gravest lying against Allah the Exalted: that a man ascribes himself to other than his real father, or someone ascribes him to other than his father and he accepts it.",
+    "This is among the gravest kinds of lying; likewise, among the greatest and gravest lying before Allah the Exalted is that a person claims he saw something in a dream when he did not see it at all; and among the greatest and gravest lying before Allah the Exalted also is that he ascribes to the Prophet, peace and blessings of Allah be upon him, a saying, a deed or an approval that did not come from him, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "Among the gravest lying against Allah the Exalted: that a man ascribes himself to other than his real father, or someone ascribes him to other than his father and he accepts it. This is among the gravest kinds of lying; likewise, among the greatest and gravest lying before Allah the Exalted is that a person claims he saw something in a dream when he did not see it at all; and among the greatest and gravest lying before Allah the Exalted also is that he ascribes to the Prophet, peace and blessings of Allah be upon him, a saying, a deed or an approval that did not come from him, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3633:benefits",
+   "hadith": "3633",
+   "field": "benefits",
+   "ar": [
+    "أن الانتساب إلى غير أبيه كبيرة؛لأن فيها تضييعًا للأنساب، وإدخال على الأسر ما ليس منه، ويترتب على ذلك محاذير شرعية كثيرة.",
+    "الكذب في الرؤيا كبيرة؛ لأنه كذِبٌ على الله -تعالى-.",
+    "الكذب على رسول الله -صلى الله عليه وسلم- كبيرة من كبائر الذنوب.",
+    "حرص الإسلام على تربية أتباعه على الصدق في كل الأحوال في النوم واليقظة، ومع الله -تعالى- ومع رسوله -صلى الله عليه وسلم- ومع النفس؛ فالصدق منجاة وطمأنينة وسكينة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3633",
+   "sentences": [
+    "Fifi ara ẹni ti si ẹlomiran yatọ si baba ẹni jẹ ẹṣẹ nla; nitori pe ifi iran ṣofo wa ninu rẹ, ati fifi ohun ti kii ṣe ti idile kun un, ọpọlọpọ ohun ti ofin kọ si n tẹle e.",
+    "Irọ nipa ala jẹ ẹṣẹ nla;",
+    "nitori pe irọ ni lori Ọlọhun ti ọla Rẹ ga.",
+    "Irọ lori Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a jẹ ọkan ninu awọn ẹṣẹ nla.",
+    "Bi Isilaamu ṣe ni itara lati tọ awọn ọmọlẹyin rẹ lori ododo ni gbogbo ipo, ni oorun ati ni ijiji, pẹlu Ọlọhun ti ọla Rẹ ga, pẹlu Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, ati pẹlu ẹmi ẹni;",
+    "nitori ododo ni igbala, ifọkanbalẹ ati iserọ."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": [
+    "Fifi ara ẹni ti si ẹlomiran yatọ si baba ẹni jẹ ẹṣẹ nla; nitori pe ifi iran ṣofo wa ninu rẹ, ati fifi ohun ti kii ṣe ti idile kun un, ọpọlọpọ ohun ti ofin kọ si n tẹle e.",
+    "Irọ nipa ala jẹ ẹṣẹ nla; nitori pe irọ ni lori Ọlọhun ti ọla Rẹ ga.",
+    "Irọ lori Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a jẹ ọkan ninu awọn ẹṣẹ nla.",
+    "Bi Isilaamu ṣe ni itara lati tọ awọn ọmọlẹyin rẹ lori ododo ni gbogbo ipo, ni oorun ati ni ijiji, pẹlu Ọlọhun ti ọla Rẹ ga, pẹlu Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, ati pẹlu ẹmi ẹni; nitori ododo ni igbala, ifọkanbalẹ ati iserọ."
+   ],
+   "backSentences": [
+    "Ascribing oneself to other than one's father is a major sin, because in it is the loss of lineages and bringing into families what is not of them, and many prohibitions of the Shari'ah follow from that.",
+    "Lying about a dream is a major sin;",
+    "because it is lying against Allah the Exalted.",
+    "Lying against the Messenger of Allah, peace and blessings of Allah be upon him, is one of the major sins.",
+    "Islam's care to raise its followers on truthfulness in all states, in sleep and waking, with Allah the Exalted, with His Messenger, peace and blessings of Allah be upon him, and with oneself;",
+    "for truthfulness is salvation, reassurance and tranquillity."
+   ],
+   "backTranslation": "Ascribing oneself to other than one's father is a major sin, because in it is the loss of lineages and bringing into families what is not of them, and many prohibitions of the Shari'ah follow from that. Lying about a dream is a major sin; because it is lying against Allah the Exalted. Lying against the Messenger of Allah, peace and blessings of Allah be upon him, is one of the major sins. Islam's care to raise its followers on truthfulness in all states, in sleep and waking, with Allah the Exalted, with His Messenger, peace and blessings of Allah be upon him, and with oneself; for truthfulness is salvation, reassurance and tranquillity.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3645:sharh",
+   "hadith": "3645",
+   "field": "sharh",
+   "ar": "أهل الصفة هم أصحاب النبي صلى الله عليه وسلم من المهاجرين الفقراء الذين تركوا ديارهم وأموالهم في مكة وهاجروا منها إلى المدينة بعد أن كانت أحب البلاد إليهم.\nوكان أهل الصفة أكثر من سبعين رجلاً، والصفة سقيفة مظللة كانت موجودة في آخر مسجد النبي صلى الله عليه وسلم ينام تحتها هؤلاء الفقراء من المهاجرين.\nأما ثيابهم التي كانوا يرتدونها في الصيف وفي الشتاء فيخبرنا عنها أبو هريرة رضي الله عنه وقد كان أحد أصحاب الصفة فيقول: (ما منهم رجل عليه رداء إما إزار وإما كساء)، إذ إنه من أجل أن يلبس أحدهم رداء لا بد أن يلبس تحته إزارا فالرداء يقال عنه اليوم البدلة وكانت تسمى أيضا حُلة، وأبو هريرة يذكر أن أحدهم ما كان يلقى هذا الشيء، بل هو ثوب واحد يستر به نفسه من أعلى إلى أسفل يشبه ما يسمى اليوم الملاية القصيرة.\nقال أبو هريرة: (قد ربطوا في أعناقهم) أي: يربطها أحدهم في رقبته كما يربط الصبي ثوبه في رقبته؛ لأنه لا يكفيه الثوب الذي عليه أن يفصله ويلبسه، وإنما طرفه في رقبته رضي الله عنهم. \nثم قال أبو هريرة: (فمنها ما يبلغ نصف الساقين) أي: أن الطول لهذا الثوب من المنكب إلى نصف الساقين، فلا يصل إلى الكعبين.\nثم قال: (ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته) أي: أنه في أثناء الصلاة يلمه على نفسه حتى لا ترى عورته وهو راكع أو ساجد رضي الله تبارك وتعالى عنهم أجمعين.\nوهذا هو حال كثير من الصحابة رضي الله عنهم، فقد عاشوا على الفقر والحاجة ولم يركنوا إلى الدنيا وزينتها، حتى لما فتحت عليهم الدنيا لم ينشغلوا بها ، وظلوا على قناعتهم وزهدهم، حتى توفاهم الله تعالى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3645",
+   "sentences": [
+    "Awọn ara Suffah ni awọn Saabe Anabi ki ikẹ ati ọla Ọlọhun maa ba a ninu awọn Muhajirun alaini ti wọn fi ile ati dukia wọn silẹ ni Makkah, ti wọn si ṣe hijra kuro nibẹ lọ si Madinah lẹyin ti o ti jẹ ilu ti o wu wọn julọ.",
+    "Awọn ara Suffah ju ọkunrin aadọrin lọ; Suffah si jẹ ibi ti a bo lori ti o ni iboji ni opin mọsalasi Anabi ki ikẹ ati ọla Ọlọhun maa ba a, ti awọn alaini wọnyi ninu awọn Muhajirun maa n sun labẹ rẹ.",
+    "Ni ti aṣọ wọn ti wọn maa n wọ ni igba ooru ati igba otutu, Abu Hurairah, ki Ọlọhun yọnu si i, ti o jẹ ọkan ninu awọn ara Suffah, n sọ fun wa nipa rẹ, o ni: «ما منهم رجل عليه رداء إما إزار وإما كساء»; nitori pe ki ẹnikan ninu wọn to le wọ aṣọ oke (rida'), dandan ni ki o wọ aṣọ isalẹ (izar) labẹ rẹ; rida' ni a n pe ni suit loni, wọn si tun maa n pe e ni hullah; Abu Hurairah si sọ pe ẹnikan ninu wọn ki i ri nkan yii, bi ko ṣe aṣọ kan ṣoṣo ti o fi n bo ara rẹ lati oke de isalẹ, ti o jọ ohun ti a n pe ni aṣọ iborun kukuru loni.",
+    "Abu Hurairah sọ pe: «قد ربطوا في أعناقهم», iyẹn ni: ẹnikan ninu wọn a so o mọ ọrun rẹ gẹgẹ bi ọmọde ṣe n so aṣọ rẹ mọ ọrun rẹ;",
+    "nitori pe aṣọ ti o wa lara rẹ ko to fun un lati ge e ki o si wọ ọ, bi ko ṣe pe eti rẹ wa ni ọrun rẹ, ki Ọlọhun yọnu si wọn.",
+    "Lẹyin naa Abu Hurairah sọ pe: «فمنها ما يبلغ نصف الساقين», iyẹn ni: gigun aṣọ yii jẹ lati ejika de idaji ojugun, ko si de kokosẹ.",
+    "Lẹyin naa Abu Hurairah sọ pe: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», iyẹn ni: lasiko irun yoo ko o jọ mọ ara rẹ ki a ma baa ri ihoho rẹ nigba ti o ba n rukuu tabi ti o n forikanlẹ, ki Ọlọhun ẹni ìbùkún ti ọla Rẹ ga yọnu si gbogbo wọn.",
+    "Eyi ni ipo ọpọlọpọ ninu awọn Saabe, ki Ọlọhun yọnu si wọn; wọn gbe igbesi aye osi ati bukaata, wọn ko si fi ara ti ayé ati ọṣọ rẹ, koda nigba ti a ṣi ayé silẹ fun wọn, ko di wọn lọwọ, wọn si duro lori itẹlọrun ati ijinna si ayé wọn titi Ọlọhun ti ọla Rẹ ga fi pa wọn."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "text": "Awọn ara Suffah ni awọn Saabe Anabi ki ikẹ ati ọla Ọlọhun maa ba a ninu awọn Muhajirun alaini ti wọn fi ile ati dukia wọn silẹ ni Makkah, ti wọn si ṣe hijra kuro nibẹ lọ si Madinah lẹyin ti o ti jẹ ilu ti o wu wọn julọ.\n\nAwọn ara Suffah ju ọkunrin aadọrin lọ; Suffah si jẹ ibi ti a bo lori ti o ni iboji ni opin mọsalasi Anabi ki ikẹ ati ọla Ọlọhun maa ba a, ti awọn alaini wọnyi ninu awọn Muhajirun maa n sun labẹ rẹ.\n\nNi ti aṣọ wọn ti wọn maa n wọ ni igba ooru ati igba otutu, Abu Hurairah, ki Ọlọhun yọnu si i, ti o jẹ ọkan ninu awọn ara Suffah, n sọ fun wa nipa rẹ, o ni: «ما منهم رجل عليه رداء إما إزار وإما كساء»; nitori pe ki ẹnikan ninu wọn to le wọ aṣọ oke (rida'), dandan ni ki o wọ aṣọ isalẹ (izar) labẹ rẹ; rida' ni a n pe ni suit loni, wọn si tun maa n pe e ni hullah; Abu Hurairah si sọ pe ẹnikan ninu wọn ki i ri nkan yii, bi ko ṣe aṣọ kan ṣoṣo ti o fi n bo ara rẹ lati oke de isalẹ, ti o jọ ohun ti a n pe ni aṣọ iborun kukuru loni.\n\nAbu Hurairah sọ pe: «قد ربطوا في أعناقهم», iyẹn ni: ẹnikan ninu wọn a so o mọ ọrun rẹ gẹgẹ bi ọmọde ṣe n so aṣọ rẹ mọ ọrun rẹ; nitori pe aṣọ ti o wa lara rẹ ko to fun un lati ge e ki o si wọ ọ, bi ko ṣe pe eti rẹ wa ni ọrun rẹ, ki Ọlọhun yọnu si wọn.\n\nLẹyin naa Abu Hurairah sọ pe: «فمنها ما يبلغ نصف الساقين», iyẹn ni: gigun aṣọ yii jẹ lati ejika de idaji ojugun, ko si de kokosẹ.\n\nLẹyin naa Abu Hurairah sọ pe: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», iyẹn ni: lasiko irun yoo ko o jọ mọ ara rẹ ki a ma baa ri ihoho rẹ nigba ti o ba n rukuu tabi ti o n forikanlẹ, ki Ọlọhun ẹni ìbùkún ti ọla Rẹ ga yọnu si gbogbo wọn.\n\nEyi ni ipo ọpọlọpọ ninu awọn Saabe, ki Ọlọhun yọnu si wọn; wọn gbe igbesi aye osi ati bukaata, wọn ko si fi ara ti ayé ati ọṣọ rẹ, koda nigba ti a ṣi ayé silẹ fun wọn, ko di wọn lọwọ, wọn si duro lori itẹlọrun ati ijinna si ayé wọn titi Ọlọhun ti ọla Rẹ ga fi pa wọn.",
+   "backSentences": [
+    "The people of the Suffah are companions of the Prophet, peace and blessings of Allah be upon him, from the poor Emigrants who left their homes and wealth in Makkah and emigrated from it to Madinah, after it had been the dearest of lands to them.",
+    "The people of the Suffah were more than seventy men; the Suffah was a shaded roofed place at the back of the mosque of the Prophet, peace and blessings of Allah be upon him, under which these poor Emigrants slept.",
+    "As for the clothes they wore in summer and winter, Abu Hurayrah, may Allah be pleased with him, who was one of the people of the Suffah, tells us of them, saying: «ما منهم رجل عليه رداء إما إزار وإما كساء»; for one of them to wear an upper garment (rida') he must wear a lower garment (izar) beneath it; the rida' is today called a suit, and it was also called a hullah; Abu Hurayrah mentions that none of them could find this; rather it was a single garment with which he covered himself from top to bottom, resembling what is today called a short sheet.",
+    "Abu Hurayrah said: «قد ربطوا في أعناقهم», that is: one of them ties it at his neck as a child ties his garment at his neck;",
+    "because the garment on him is not enough for him to cut and wear; only its end is at his neck, may Allah be pleased with them.",
+    "Then Abu Hurayrah said: «فمنها ما يبلغ نصف الساقين», that is: the length of this garment is from the shoulder to the middle of the shins, and it does not reach the ankles.",
+    "Then he said: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», that is: during the prayer he gathers it around himself so that his private parts are not seen while he bows or prostrates, may Allah, Blessed and Exalted, be pleased with them all.",
+    "This was the state of many of the Companions, may Allah be pleased with them: they lived in poverty and need and did not incline to this world and its adornment; even when this world was opened to them they were not occupied with it, and they remained in their contentment and abstinence until Allah the Exalted took them."
+   ],
+   "backTranslation": "The people of the Suffah are companions of the Prophet, peace and blessings of Allah be upon him, from the poor Emigrants who left their homes and wealth in Makkah and emigrated from it to Madinah, after it had been the dearest of lands to them. The people of the Suffah were more than seventy men; the Suffah was a shaded roofed place at the back of the mosque of the Prophet, peace and blessings of Allah be upon him, under which these poor Emigrants slept. As for the clothes they wore in summer and winter, Abu Hurayrah, may Allah be pleased with him, who was one of the people of the Suffah, tells us of them, saying: «ما منهم رجل عليه رداء إما إزار وإما كساء»; for one of them to wear an upper garment (rida') he must wear a lower garment (izar) beneath it; the rida' is today called a suit, and it was also called a hullah; Abu Hurayrah mentions that none of them could find this; rather it was a single garment with which he covered himself from top to bottom, resembling what is today called a short sheet. Abu Hurayrah said: «قد ربطوا في أعناقهم», that is: one of them ties it at his neck as a child ties his garment at his neck; because the garment on him is not enough for him to cut and wear; only its end is at his neck, may Allah be pleased with them. Then Abu Hurayrah said: «فمنها ما يبلغ نصف الساقين», that is: the length of this garment is from the shoulder to the middle of the shins, and it does not reach the ankles. Then he said: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», that is: during the prayer he gathers it around himself so that his private parts are not seen while he bows or prostrates, may Allah, Blessed and Exalted, be pleased with them all. This was the state of many of the Companions, may Allah be pleased with them: they lived in poverty and need and did not incline to this world and its adornment; even when this world was opened to them they were not occupied with it, and they remained in their contentment and abstinence until Allah the Exalted took them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.salah",
+    "s.saw",
+    "s.taala",
+    "s.tabaraka"
+   ],
+   "keptArabic": [
+    "ما منهم رجل عليه رداء إما إزار وإما كساء",
+    "قد ربطوا في أعناقهم",
+    "فمنها ما يبلغ نصف الساقين",
+    "ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3645:benefits",
+   "hadith": "3645",
+   "field": "benefits",
+   "ar": [
+    "جواز لبس الثوب الواحد.",
+    "جواز المبيت في المسجد.",
+    "زهد أهل الصفة وانقطاعهم للعلم والجهاد في سبيل الله.",
+    "فيه دليل على أنه ليس من شرط صحة الصلاة ستر العاتقين.",
+    "حرص المؤمن على ستر عورته.",
+    "فضيلة الصحابة رضي الله عنهم، وصبرهم على الفقر، وضيق الحال، والاجتزاء من اللباس على ما يستر العورة، وقد أثابهم الله على ذلك فاستخلفهم في الأرض، ومكن لهم دينهم وبدلهم من بعد فقرهم غنى، ومن بعد خوفهم أمنا مع ما أعد الله لهم في الآخرة من الثواب في الجنة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3645",
+   "sentences": [
+    "Ẹtọ ni lati wọ aṣọ kan ṣoṣo.",
+    "Ẹtọ ni lati sun moju ninu mọsalasi.",
+    "Ijinna awọn ara Suffah si ayé ati bi wọn ṣe ya ara wọn sọtọ fun imọ ati jihad loju ọna Ọlọhun.",
+    "Ẹri wa ninu rẹ pe bibo ejika mejeeji kii ṣe majẹmu fun ẹtọ irun.",
+    "Itara olugbagbọ lati bo ihoho rẹ.",
+    "Ọla awọn Saabe, ki Ọlọhun yọnu si wọn, ati suuru wọn lori osi ati inira ipo, ati itẹlọrun wọn pẹlu aṣọ ti o bo ihoho; Ọlọhun si san wọn lẹsan fun iyẹn, O fi wọn ṣe arole lori ilẹ, O fi ẹsin wọn rinlẹ fun wọn, O si fi ọrọ rọpo osi wọn, ati «من بعد خوفهم أمنا» (Lẹ́yìn ìbẹ̀rù wọn, dájúdájú Ó máa fi ìfàyàbalẹ̀ dípò rẹ̀ fún wọn) [24:55], pẹlu ohun ti Ọlọhun pese silẹ fun wọn ni ọrun ninu ẹsan ni Alujanna."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Ẹtọ ni lati wọ aṣọ kan ṣoṣo.",
+    "Ẹtọ ni lati sun moju ninu mọsalasi.",
+    "Ijinna awọn ara Suffah si ayé ati bi wọn ṣe ya ara wọn sọtọ fun imọ ati jihad loju ọna Ọlọhun.",
+    "Ẹri wa ninu rẹ pe bibo ejika mejeeji kii ṣe majẹmu fun ẹtọ irun.",
+    "Itara olugbagbọ lati bo ihoho rẹ.",
+    "Ọla awọn Saabe, ki Ọlọhun yọnu si wọn, ati suuru wọn lori osi ati inira ipo, ati itẹlọrun wọn pẹlu aṣọ ti o bo ihoho; Ọlọhun si san wọn lẹsan fun iyẹn, O fi wọn ṣe arole lori ilẹ, O fi ẹsin wọn rinlẹ fun wọn, O si fi ọrọ rọpo osi wọn, ati «من بعد خوفهم أمنا» (Lẹ́yìn ìbẹ̀rù wọn, dájúdájú Ó máa fi ìfàyàbalẹ̀ dípò rẹ̀ fún wọn) [24:55], pẹlu ohun ti Ọlọhun pese silẹ fun wọn ni ọrun ninu ẹsan ni Alujanna."
+   ],
+   "backSentences": [
+    "The permissibility of wearing a single garment.",
+    "The permissibility of spending the night in the mosque.",
+    "The abstinence of the people of the Suffah and their devoting themselves to knowledge and to jihad in the path of Allah.",
+    "In it is a proof that covering the shoulders is not a condition of the validity of the prayer.",
+    "The believer's care to cover his private parts.",
+    "The merit of the Companions, may Allah be pleased with them, their patience with poverty and straitened circumstances, and their being content with clothing that covers the private parts; Allah rewarded them for that: He made them successors in the land, established their religion for them, replaced their poverty with wealth, and «من بعد خوفهم أمنا» (after their fear, He will surely give them security in its place) [24:55], besides the reward Allah has prepared for them in the Hereafter in Paradise."
+   ],
+   "backTranslation": "The permissibility of wearing a single garment. The permissibility of spending the night in the mosque. The abstinence of the people of the Suffah and their devoting themselves to knowledge and to jihad in the path of Allah. In it is a proof that covering the shoulders is not a condition of the validity of the prayer. The believer's care to cover his private parts. The merit of the Companions, may Allah be pleased with them, their patience with poverty and straitened circumstances, and their being content with clothing that covers the private parts; Allah rewarded them for that: He made them successors in the land, established their religion for them, replaced their poverty with wealth, and «من بعد خوفهم أمنا» (after their fear, He will surely give them security in its place) [24:55], besides the reward Allah has prepared for them in the Hereafter in Paradise.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.akhirah",
+    "s.allah",
+    "s.jannah",
+    "s.masjid",
+    "s.mumin",
+    "s.ra",
+    "s.sahabah",
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "من بعد خوفهم أمنا",
+     "sura": 24,
+     "aya": 55,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "Lẹ́yìn ìbẹ̀rù wọn, dájúdájú Ó máa fi ìfàyàbalẹ̀ dípò rẹ̀ fún wọn"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
