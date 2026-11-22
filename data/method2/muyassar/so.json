@@ -8598,6 +8598,929 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:84",
+   "ar": "قل لهم -أيها الرسول-: صدَّقنا بالله وأطعنا، فلا رب لنا غيره، ولا معبود لنا سواه، وآمنَّا بالوحي الذي أنزله الله علينا، والذي أنزله على إبراهيم خليل الله، وابنيه إسماعبل وإسحاق، وابن ابنه يعقوب بن إسحاق، والذي أنزله على الأسباط -وهم الأنبياء الذين كانوا في قبائل بني إسرائيل الاثنتي عشرة مِن ولد يعقوب- وما أوتي موسى وعيسى من التوراة والإنجيل، وما أنزله الله على أنبيائه، نؤمن بذلك كله، ولا نفرق بين أحد منهم، ونحن لله وحده منقادون بالطاعة، مُقِرُّون له بالربوبية والألوهية والعبادة.",
+   "sentences": [
+    "U dheh – Rasuulow –: Waxaan rumeynay Alle oo adeecnay, Rabbi kale oo aan isaga ahayn ma lihin, mid aan caabudno oo aan isaga ahaynna ma lihin; waxaan rumeynay waxyigii Alle nagu soo dejiyey, iyo kii uu ku soo dejiyey Ibraahiim – saaxiibkii Alle –, iyo labadiisa wiil Ismaaciil iyo Isxaaq, iyo wiilka wiilkiisa Yacquub ina Isxaaq, iyo kii uu ku soo dejiyey Asbaadka – waana Nabiyadii ku jiray laba iyo tobanka qabiilo ee Banii Israa’iil oo ka dhashay Yacquub –, iyo wixii Muuse iyo Ciise la siiyey oo ah Towraadda iyo Injiilka, iyo wixii Alle ku soo dejiyey Nabiyadiisa; dhammaan taas waan rumeynaa, kalana sooci mayno midkoodna, annaguna Alle keligiis ayaan u hoggaansannahay adeecid, annagoo u qiraya Rabbinimada, Ilaahnimada iyo cibaadada."
+   ],
+   "text": "U dheh – Rasuulow –: Waxaan rumeynay Alle oo adeecnay, Rabbi kale oo aan isaga ahayn ma lihin, mid aan caabudno oo aan isaga ahaynna ma lihin; waxaan rumeynay waxyigii Alle nagu soo dejiyey, iyo kii uu ku soo dejiyey Ibraahiim – saaxiibkii Alle –, iyo labadiisa wiil Ismaaciil iyo Isxaaq, iyo wiilka wiilkiisa Yacquub ina Isxaaq, iyo kii uu ku soo dejiyey Asbaadka – waana Nabiyadii ku jiray laba iyo tobanka qabiilo ee Banii Israa’iil oo ka dhashay Yacquub –, iyo wixii Muuse iyo Ciise la siiyey oo ah Towraadda iyo Injiilka, iyo wixii Alle ku soo dejiyey Nabiyadiisa; dhammaan taas waan rumeynaa, kalana sooci mayno midkoodna, annaguna Alle keligiis ayaan u hoggaansannahay adeecid, annagoo u qiraya Rabbinimada, Ilaahnimada iyo cibaadada.",
+   "backSentences": [
+    "Say to them – O Messenger –: We have believed in Allah and obeyed, we have no Lord other than Him and no one we worship besides Him; and we have believed in the revelation which Allah sent down to us, and that which He sent down to Ibrahim – the intimate friend of Allah –, and his two sons Isma'il and Ishaq, and his son's son Ya'qub son of Ishaq, and that which He sent down to the Tribes – they are the Prophets who were in the twelve tribes of the Children of Israel, born of Ya'qub –, and what Musa and 'Isa were given of the Torah and the Gospel, and what Allah sent down to His Prophets; we believe in all of that, and we make no distinction between any of them, and we submit to Allah alone in obedience, acknowledging to Him Lordship, divinity and worship."
+   ],
+   "backTranslation": "Say to them – O Messenger –: We have believed in Allah and obeyed, we have no Lord other than Him and no one we worship besides Him; and we have believed in the revelation which Allah sent down to us, and that which He sent down to Ibrahim – the intimate friend of Allah –, and his two sons Isma'il and Ishaq, and his son's son Ya'qub son of Ishaq, and that which He sent down to the Tribes – they are the Prophets who were in the twelve tribes of the Children of Israel, born of Ya'qub –, and what Musa and 'Isa were given of the Torah and the Gospel, and what Allah sent down to His Prophets; we believe in all of that, and we make no distinction between any of them, and we submit to Allah alone in obedience, acknowledging to Him Lordship, divinity and worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.isa",
+    "m.musa",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:85",
+   "ar": "ومن يطلب دينًا غير دين الإسلام الذي هو الاستسلام لله بالتوحيد والانقياد له بالطاعة، والعبودية، ولرسوله النبي الخاتم محمد صلى الله عليه وسلم بالإيمان به وبمتابعته ومحبته ظاهرًا وباطنًا، فلن يُقبل منه ذلك، وهو في الآخرة من الخاسرين الذين بخسوا أنفسهم حظوظها.",
+   "sentences": [
+    "Qofkii doona diin aan ahayn diinta Islaamka – oo ah u hoggaansanaanta Alle Tawxiid, u debecsanaantiisa adeecid iyo cubuudiyad, iyo u hoggaansanaanta Rasuulkiisa, Nabiga ugu dambeeya Muxammad ﷺ, isagoo iimaan lagu keeno, la raaco oo la jeclaado dibadda iyo gudahaba –, “marnaba lagama aqbalayo, wuxuuna Aakhirada ka mid ahaan kuwa ku sugan khasaaraha” [Aal Cimraan 3:85, tarjumaadda macnaha ee Yacob] – kuwaas oo naftooda ka khasaariyey nasiibkeeda –."
+   ],
+   "text": "Qofkii doona diin aan ahayn diinta Islaamka – oo ah u hoggaansanaanta Alle Tawxiid, u debecsanaantiisa adeecid iyo cubuudiyad, iyo u hoggaansanaanta Rasuulkiisa, Nabiga ugu dambeeya Muxammad ﷺ, isagoo iimaan lagu keeno, la raaco oo la jeclaado dibadda iyo gudahaba –, “marnaba lagama aqbalayo, wuxuuna Aakhirada ka mid ahaan kuwa ku sugan khasaaraha” [Aal Cimraan 3:85, tarjumaadda macnaha ee Yacob] – kuwaas oo naftooda ka khasaariyey nasiibkeeda –.",
+   "backSentences": [
+    "Whoever seeks a religion other than the religion of Islam – which is submitting to Allah with Tawhid, yielding to Him in obedience and servitude, and submitting to His Messenger, the last Prophet Muhammad ﷺ, by having faith in him, following him and loving him outwardly and inwardly –, \"it will not ever be accepted from him, and in the Hereafter he will be one of those who remain in loss\" [3:85, translation of the meanings by Yacob] – those who cheated themselves of their share –."
+   ],
+   "backTranslation": "Whoever seeks a religion other than the religion of Islam – which is submitting to Allah with Tawhid, yielding to Him in obedience and servitude, and submitting to His Messenger, the last Prophet Muhammad ﷺ, by having faith in him, following him and loving him outwardly and inwardly –, \"it will not ever be accepted from him, and in the Hereafter he will be one of those who remain in loss\" [3:85, translation of the meanings by Yacob] – those who cheated themselves of their share –.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.nabi",
+    "m.rasul",
+    "m.saw",
+    "m.tawhid"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:85",
+     "sura": 3,
+     "aya": 85,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "marnaba lagama aqbalayo, wuxuuna Aakhirada ka mid ahaan kuwa ku sugan khasaaraha",
+     "ar": "فَلَن يُقْبَلَ مِنْهُ وَهُوَ فِي الْآخِرَةِ مِنَ الْخَاسِرِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:86",
+   "ar": "كيف يوفق الله للإيمان به وبرسوله قومًا جحدوا نبوة محمد صلى الله عليه وسلم بعد إيمانهم به، وشهدوا أن محمدًا صلى الله عليه وسلم حق وما جاء به هو الحق، وجاءهم الحجج من عند الله والدلائل بصحة ذلك؟ والله لا يوفق للحق والصواب الجماعة الظلمة، وهم الذين عدلوا عن الحق إلى الباطل، فاختاروا الكفر على الإيمان.",
+   "sentences": [
+    "Sidee buu Alle ugu waafajinayaa iimaanka isaga iyo Rasuulkiisa qolo diiday nabinimada Muxammad ﷺ intay rumeeyeen kaddib, oo marag ka furay in Muxammad ﷺ xaq yahay oo waxa uu keenay ay xaq yihiin, oo ay u yimaadeen xujooyin xagga Alle ka yimid iyo caddeymo muujinaya runta taas?",
+    "Allena kuma waafajiyo xaqa iyo saxnaanta qoloda daalimiinta ah, waana kuwa xaqa ka leexday oo baadilka u leexday, markaasay gaalnimada ka doorteen iimaanka."
+   ],
+   "text": "Sidee buu Alle ugu waafajinayaa iimaanka isaga iyo Rasuulkiisa qolo diiday nabinimada Muxammad ﷺ intay rumeeyeen kaddib, oo marag ka furay in Muxammad ﷺ xaq yahay oo waxa uu keenay ay xaq yihiin, oo ay u yimaadeen xujooyin xagga Alle ka yimid iyo caddeymo muujinaya runta taas? Allena kuma waafajiyo xaqa iyo saxnaanta qoloda daalimiinta ah, waana kuwa xaqa ka leexday oo baadilka u leexday, markaasay gaalnimada ka doorteen iimaanka.",
+   "backSentences": [
+    "How would Allah grant success to faith in Him and His Messenger to a people who denied the prophethood of Muhammad ﷺ after they had believed in him, and bore witness that Muhammad ﷺ is true and that what he brought is the truth, and proofs from Allah and evidences of the soundness of that came to them?",
+    "And Allah does not grant success to the truth and the right to the wrongdoing people, who are those who turned from the truth to falsehood, and so chose disbelief over faith."
+   ],
+   "backTranslation": "How would Allah grant success to faith in Him and His Messenger to a people who denied the prophethood of Muhammad ﷺ after they had believed in him, and bore witness that Muhammad ﷺ is true and that what he brought is the truth, and proofs from Allah and evidences of the soundness of that came to them? And Allah does not grant success to the truth and the right to the wrongdoing people, who are those who turned from the truth to falsehood, and so chose disbelief over faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:87",
+   "ar": "أولئك الظالمون جزاؤهم أنَّ عليهم لعنة الله والملائكة والناسِ أجمعين، فهم مطرودون من رحمة الله.",
+   "sentences": [
+    "Kuwaas oo ah daalimiinta: “Kuwaasi abaalkoodu waa inay korkooda ahaato Nacladda Alle , iyo malaa`igta iyo dadkoo dhan” [Aal Cimraan 3:87, tarjumaadda macnaha ee Yacob], waana kuwo laga eryey naxariista Alle."
+   ],
+   "text": "Kuwaas oo ah daalimiinta: “Kuwaasi abaalkoodu waa inay korkooda ahaato Nacladda Alle , iyo malaa`igta iyo dadkoo dhan” [Aal Cimraan 3:87, tarjumaadda macnaha ee Yacob], waana kuwo laga eryey naxariista Alle.",
+   "backSentences": [
+    "Those who are the wrongdoers: \"Those, their reward is that Allah's curse shall be on them, and the angels' and all the people's\" [3:87, translation of the meanings by Yacob], and they are driven away from the mercy of Allah."
+   ],
+   "backTranslation": "Those who are the wrongdoers: \"Those, their reward is that Allah's curse shall be on them, and the angels' and all the people's\" [3:87, translation of the meanings by Yacob], and they are driven away from the mercy of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "termExceptions": {
+    "m.malaikah": "the angels are named only inside Yacob's quote, which spells «malaa`igta»"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:87",
+     "sura": 3,
+     "aya": 87,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuwaasi abaalkoodu waa inay korkooda ahaato Nacladda Alle , iyo malaa`igta iyo dadkoo dhan",
+     "ar": "أُولَٰئِكَ جَزَاؤُهُمْ أَنَّ عَلَيْهِمْ لَعْنَةَ اللَّهِ وَالْمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:88",
+   "ar": "ماكثين في النار، لا يُرفع عنهم العذاب قليلا ليستريحوا، ولا يُؤخر عنهم لمعذرة يعتذرون بها.",
+   "sentences": [
+    "Iyagoo ku waaraya Naarta, cadaabka lagama qaado xitaa wax yar si ay u nastaan, lamana dib uga dhigo si ay cudurdaar u keenaan."
+   ],
+   "text": "Iyagoo ku waaraya Naarta, cadaabka lagama qaado xitaa wax yar si ay u nastaan, lamana dib uga dhigo si ay cudurdaar u keenaan.",
+   "backSentences": [
+    "Remaining in the Fire, the punishment is not lifted from them even a little so that they may rest, nor is it delayed for them so that they may bring an excuse."
+   ],
+   "backTranslation": "Remaining in the Fire, the punishment is not lifted from them even a little so that they may rest, nor is it delayed for them so that they may bring an excuse.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:89",
+   "ar": "إلا الذين رجعوا إلى ربهم بالتوبة النصوح من بعد كفرهم وظلمهم، وأصلحوا ما أفسدوه بتوبتهم فإن الله يقبلها، فهو غفور لذنوب عباده، رحيم بهم.",
+   "sentences": [
+    "Kuwa Rabbigood ugu noqda tawbad daacad ah gaalnimadooda iyo dulmigooda kaddib, oo tawbaddooda ku hagaajiya wixii ay xumeeyeen mooyee; Alle wuu aqbalaa tawbaddaas, waayo waa u Dambi dhaafe dambiyada addoomadiisa, waana u Naxariiste iyaga."
+   ],
+   "text": "Kuwa Rabbigood ugu noqda tawbad daacad ah gaalnimadooda iyo dulmigooda kaddib, oo tawbaddooda ku hagaajiya wixii ay xumeeyeen mooyee; Alle wuu aqbalaa tawbaddaas, waayo waa u Dambi dhaafe dambiyada addoomadiisa, waana u Naxariiste iyaga.",
+   "backSentences": [
+    "Except those who return to their Lord with sincere repentance after their disbelief and their wrongdoing, and set right by their repentance what they had corrupted; Allah accepts that repentance, for He is Forgiving of the sins of His servants, and Merciful to them."
+   ],
+   "backTranslation": "Except those who return to their Lord with sincere repentance after their disbelief and their wrongdoing, and set right by their repentance what they had corrupted; Allah accepts that repentance, for He is Forgiving of the sins of His servants, and Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:90",
+   "ar": "إن الذين كفروا بعد إيمانهم واستمروا على الكفر إلى الممات لن تُقبل لهم توبة عند حضور الموت، وأولئك هم الذين ضلُّوا السبيل، فأخطَؤُوا منهجه.",
+   "sentences": [
+    "Hubaal kuwa gaalooba iimaankooda kaddib, oo ku sii socda gaalnimada ilaa ay ka dhintaan, lagama aqbalo tawbad marka geeridu u timaado; kuwaasi waa kuwa jidka ka lumay, oo khaldamay habkiisa."
+   ],
+   "text": "Hubaal kuwa gaalooba iimaankooda kaddib, oo ku sii socda gaalnimada ilaa ay ka dhintaan, lagama aqbalo tawbad marka geeridu u timaado; kuwaasi waa kuwa jidka ka lumay, oo khaldamay habkiisa.",
+   "backSentences": [
+    "Indeed those who disbelieve after their faith, and continue in disbelief until they die, no repentance will be accepted from them when death comes; those are the ones who have strayed from the way, and missed its course."
+   ],
+   "backTranslation": "Indeed those who disbelieve after their faith, and continue in disbelief until they die, no repentance will be accepted from them when death comes; those are the ones who have strayed from the way, and missed its course.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:91",
+   "ar": "إن الذين جحدوا نبوة محمد صلى الله عليه وسلم، وماتوا على الكفر بالله ورسوله، فلن يُقبل من أحدهم يوم القيامة ملء الأرض ذهبًا؛ ليفتدي به نفسه من عذاب الله، ولو افتدى به نفسه فِعْلا. أولئك لهم عذاب موجع، وما لهم من أحد ينقذهم من عذاب الله.",
+   "sentences": [
+    "Hubaal kuwa diiday nabinimada Muxammad ﷺ, oo ku dhintay gaalnimada Alle iyo Rasuulkiisa, Maalinta Qiyaamaha “lagama aqbalo midkoodna dhulka muggi oo dahab ah” [Aal Cimraan 3:91, tarjumaadda macnaha ee Yacob];",
+    "si uu naftiisa uga furto cadaabka Alle, “walow uu u isku furto” [Aal Cimraan 3:91, tarjumaadda macnaha ee Yacob] – xitaa haddii uu dhab ahaan naftiisa ugu furto –.",
+    "“Kuwaa weeye kuwa leh cadaab xanuun badan” [Aal Cimraan 3:91, tarjumaadda macnaha ee Yacob], mana jiro qof ka badbaadiya cadaabka Alle."
+   ],
+   "text": "Hubaal kuwa diiday nabinimada Muxammad ﷺ, oo ku dhintay gaalnimada Alle iyo Rasuulkiisa, Maalinta Qiyaamaha “lagama aqbalo midkoodna dhulka muggi oo dahab ah” [Aal Cimraan 3:91, tarjumaadda macnaha ee Yacob]; si uu naftiisa uga furto cadaabka Alle, “walow uu u isku furto” [Aal Cimraan 3:91, tarjumaadda macnaha ee Yacob] – xitaa haddii uu dhab ahaan naftiisa ugu furto –. “Kuwaa weeye kuwa leh cadaab xanuun badan” [Aal Cimraan 3:91, tarjumaadda macnaha ee Yacob], mana jiro qof ka badbaadiya cadaabka Alle.",
+   "backSentences": [
+    "Indeed those who denied the prophethood of Muhammad ﷺ, and died in disbelief in Allah and His Messenger, on the Day of Resurrection \"not accepted from any one of them is the earth's fill of gold\" [3:91, translation of the meanings by Yacob];",
+    "so that he may free himself by it from the punishment of Allah, \"even if he should buy himself free by it\" [3:91, translation of the meanings by Yacob] – even if he actually ransomed himself with it –.",
+    "\"Those are the ones who have a punishment of much pain\" [3:91, translation of the meanings by Yacob], and there is no one who will rescue them from the punishment of Allah."
+   ],
+   "backTranslation": "Indeed those who denied the prophethood of Muhammad ﷺ, and died in disbelief in Allah and His Messenger, on the Day of Resurrection \"not accepted from any one of them is the earth's fill of gold\" [3:91, translation of the meanings by Yacob]; so that he may free himself by it from the punishment of Allah, \"even if he should buy himself free by it\" [3:91, translation of the meanings by Yacob] – even if he actually ransomed himself with it –. \"Those are the ones who have a punishment of much pain\" [3:91, translation of the meanings by Yacob], and there is no one who will rescue them from the punishment of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:91",
+     "sura": 3,
+     "aya": 91,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "lagama aqbalo midkoodna dhulka muggi oo dahab ah",
+     "ar": "فَلَن يُقْبَلَ مِنْ أَحَدِهِم مِّلْءُ الْأَرْضِ ذَهَبًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:91",
+     "sura": 3,
+     "aya": 91,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "walow uu u isku furto",
+     "ar": "وَلَوِ افْتَدَىٰ بِهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:91",
+     "sura": 3,
+     "aya": 91,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuwaa weeye kuwa leh cadaab xanuun badan",
+     "ar": "أُولَٰئِكَ لَهُمْ عَذَابٌ أَلِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:92",
+   "ar": "لن تدركوا الجنة حتى تتصدقوا مما تحبون، وأي شيء تتصدقوا به مهما كان قليلا أو كثيرًا فإن الله به عليم، وسيجازي كل منفق بحسب عمله.",
+   "sentences": [
+    "Marnaba ma gaari doontaan Jannada jeer aad sadaqaysaan wax ka mid ah waxaad jeceshihiin; wax kasta oo aad sadaqaysaan, ha yaraado ama ha bataan, hubaal Alle wuu og yahay, wuxuuna qof kasta oo wax bixiya ku abaalmarin doonaa sida camalkiisu yahay."
+   ],
+   "text": "Marnaba ma gaari doontaan Jannada jeer aad sadaqaysaan wax ka mid ah waxaad jeceshihiin; wax kasta oo aad sadaqaysaan, ha yaraado ama ha bataan, hubaal Alle wuu og yahay, wuxuuna qof kasta oo wax bixiya ku abaalmarin doonaa sida camalkiisu yahay.",
+   "backSentences": [
+    "You will never attain Paradise until you give in charity from what you love; and whatever you give in charity, be it little or much, Allah surely knows it, and He will recompense everyone who spends according to his deed."
+   ],
+   "backTranslation": "You will never attain Paradise until you give in charity from what you love; and whatever you give in charity, be it little or much, Allah surely knows it, and He will recompense everyone who spends according to his deed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:94",
+   "ar": "فمَن كذب على الله من بعد قراءة التوراة ووضوح الحقيقة، فأولئك هم الظالمون القائلون على الله بالباطل.",
+   "sentences": [
+    "Qofkii been ku sheega Alle akhriska Towraadda iyo caddaanshaha xaqiiqada kaddib, kuwaasi waa daalimiinta Alle ka sheega baadil."
+   ],
+   "text": "Qofkii been ku sheega Alle akhriska Towraadda iyo caddaanshaha xaqiiqada kaddib, kuwaasi waa daalimiinta Alle ka sheega baadil.",
+   "backSentences": [
+    "Whoever tells a lie against Allah after the reading of the Torah and the truth having become clear, those are the wrongdoers who say falsehood about Allah."
+   ],
+   "backTranslation": "Whoever tells a lie against Allah after the reading of the Torah and the truth having become clear, those are the wrongdoers who say falsehood about Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:95",
+   "ar": "قل لهم -أيها الرسول- صَدَق الله فيما أخبر به وفيما شرعه. فإن كنتم صادقين في محبتكم وانتسابكم لخليل الله إبراهيم عليه السلام فاتبعوا ملَّته التي شرعها الله على لسان محمد صلى الله عليه وسلم، فإنها الحق الذي لا شك فيه. وما كان إبراهيم عليه السلام من المشركين بالله في توحيده وعبادته أحدًا.",
+   "sentences": [
+    "U dheh – Rasuulow –: Alle wuu run sheegay wixii uu ka warramay iyo wixii uu sharciyeeyeyba.",
+    "Haddaad run ku tihiin jacaylkiinna iyo isku abtirsiintiinna saaxiibka Alle Ibraahiim calayhi salaam, raaca diintiisa uu Alle ku sharciyeeyey carrabka Muxammad ﷺ, waayo waa xaqa aan shaki ku jirin.",
+    "Ibraahiim calayhi salaam kama mid ahayn mushrikiinta Alle la wadaajiya cid kale Tawxiidkiisa iyo cibaadadiisa."
+   ],
+   "text": "U dheh – Rasuulow –: Alle wuu run sheegay wixii uu ka warramay iyo wixii uu sharciyeeyeyba. Haddaad run ku tihiin jacaylkiinna iyo isku abtirsiintiinna saaxiibka Alle Ibraahiim calayhi salaam, raaca diintiisa uu Alle ku sharciyeeyey carrabka Muxammad ﷺ, waayo waa xaqa aan shaki ku jirin. Ibraahiim calayhi salaam kama mid ahayn mushrikiinta Alle la wadaajiya cid kale Tawxiidkiisa iyo cibaadadiisa.",
+   "backSentences": [
+    "Say to them – O Messenger –: Allah has spoken the truth in what He has told and in what He has legislated.",
+    "If you are truthful in your love and your claim of descent from the intimate friend of Allah, Ibrahim, peace be upon him, then follow his religion which Allah has legislated on the tongue of Muhammad ﷺ, for it is the truth in which there is no doubt.",
+    "And Ibrahim, peace be upon him, was not of those who associate anyone with Allah in His oneness and His worship."
+   ],
+   "backTranslation": "Say to them – O Messenger –: Allah has spoken the truth in what He has told and in what He has legislated. If you are truthful in your love and your claim of descent from the intimate friend of Allah, Ibrahim, peace be upon him, then follow his religion which Allah has legislated on the tongue of Muhammad ﷺ, for it is the truth in which there is no doubt. And Ibrahim, peace be upon him, was not of those who associate anyone with Allah in His oneness and His worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.ibrahim",
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:98",
+   "ar": "قل -أيها الرسول- لأهل الكتاب من اليهود والنصارى: لِمَ تجحدون حجج الله التي دلَّتْ على أن دين الله هو الإسلام، وتنكرون ما في كتبهم من دلائل وبراهين على ذلك، وأنتم تعلمون؟ والله شهيد على صنيعكم. وفي ذلك تهديد ووعيد لهم.",
+   "sentences": [
+    "Dheh – Rasuulow – ehlu Kitaabka ah ee Yuhuudda iyo Nasaarada: Maxaad u diiddan tihiin xujooyinka Alle ee tilmaamay in diinta Alle ay tahay Islaamka, oo aad u inkirtaan waxa kutubtooda ku jira oo caddeymo iyo xujooyin ah oo taas tusinaya, idinkoo og?",
+    "Allena waa markhaati ka ah waxaad samaynaysaan.",
+    "Taasna waxaa ku jira hanjabaad iyo digniin loogu talagalay iyaga."
+   ],
+   "text": "Dheh – Rasuulow – ehlu Kitaabka ah ee Yuhuudda iyo Nasaarada: Maxaad u diiddan tihiin xujooyinka Alle ee tilmaamay in diinta Alle ay tahay Islaamka, oo aad u inkirtaan waxa kutubtooda ku jira oo caddeymo iyo xujooyin ah oo taas tusinaya, idinkoo og? Allena waa markhaati ka ah waxaad samaynaysaan. Taasna waxaa ku jira hanjabaad iyo digniin loogu talagalay iyaga.",
+   "backSentences": [
+    "Say – O Messenger – to the People of the Book, the Jews and the Christians: Why do you deny the proofs of Allah which have shown that the religion of Allah is Islam, and reject what is in their books of evidences and proofs of that, while you know?",
+    "And Allah is a witness over what you do.",
+    "And in that is a threat and a warning to them."
+   ],
+   "backTranslation": "Say – O Messenger – to the People of the Book, the Jews and the Christians: Why do you deny the proofs of Allah which have shown that the religion of Allah is Islam, and reject what is in their books of evidences and proofs of that, while you know? And Allah is a witness over what you do. And in that is a threat and a warning to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:99",
+   "ar": "قل -أيها الرسول- لليهود والنصارى: لِمَ تمنعون من الإسلام من يريد الدخول فيه تطلبون له زيغًا وميلا عن القصد والاستقامة، وأنتم تعلمون أن ما جئتُ به هو الحق؟ وما الله بغافل عما تعملون، وسوف يجازيكم على ذلك.",
+   "sentences": [
+    "U dheh – Rasuulow – Yuhuudda iyo Nasaarada: Maxaad Islaamka uga celisaan qofka doonaya inuu galo, idinkoo u doonaya leexasho iyo ka weecasho jidka dhexe iyo toosnaanta, idinkoo og in waxa aan keenay ay xaq yihiin?",
+    "Alle kama gafline waxaad samaynaysaan, wuuna idinku abaalmarin doonaa taas."
+   ],
+   "text": "U dheh – Rasuulow – Yuhuudda iyo Nasaarada: Maxaad Islaamka uga celisaan qofka doonaya inuu galo, idinkoo u doonaya leexasho iyo ka weecasho jidka dhexe iyo toosnaanta, idinkoo og in waxa aan keenay ay xaq yihiin? Alle kama gafline waxaad samaynaysaan, wuuna idinku abaalmarin doonaa taas.",
+   "backSentences": [
+    "Say – O Messenger – to the Jews and the Christians: Why do you turn away from Islam whoever wants to enter it, seeking for him deviation and swerving from the middle way and uprightness, while you know that what I have brought is the truth?",
+    "Allah is not heedless of what you do, and He will recompense you for that."
+   ],
+   "backTranslation": "Say – O Messenger – to the Jews and the Christians: Why do you turn away from Islam whoever wants to enter it, seeking for him deviation and swerving from the middle way and uprightness, while you know that what I have brought is the truth? Allah is not heedless of what you do, and He will recompense you for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:100",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، إن تطيعوا جماعة من اليهود والنصارى ممن آتاهم الله التوراة والإنجيل، يضلوكم، ويلقوا إليكم الشُّبَه في دينكم؛ لترجعوا جاحدين للحق بعد أن كنتم مؤمنين به، فلا تأمنوهم على دينكم، ولا تقبلوا لهم رأيًا أو مشورة.",
+   "sentences": [
+    "Kuwa rumeeyey Alle iyo Rasuulkiisa oo ku dhaqmay sharcigiisow, haddaad adeecdaan koox ka mid ah Yuhuudda iyo Nasaarada oo Alle siiyey Towraadda iyo Injiilka, way idin lumin, oo waxay idiin soo tuurayaan shubuhaad ku saabsan diintiinna;",
+    "si aad u noqotaan kuwo diida xaqa intaad rumeyn jirteen kaddib; ee ha ku aaminina diintiinna, hana ka aqbalina ra’yi ama talo."
+   ],
+   "text": "Kuwa rumeeyey Alle iyo Rasuulkiisa oo ku dhaqmay sharcigiisow, haddaad adeecdaan koox ka mid ah Yuhuudda iyo Nasaarada oo Alle siiyey Towraadda iyo Injiilka, way idin lumin, oo waxay idiin soo tuurayaan shubuhaad ku saabsan diintiinna; si aad u noqotaan kuwo diida xaqa intaad rumeyn jirteen kaddib; ee ha ku aaminina diintiinna, hana ka aqbalina ra’yi ama talo.",
+   "backSentences": [
+    "O you who have believed in Allah and His Messenger and acted on His law, if you obey a group of the Jews and the Christians whom Allah gave the Torah and the Gospel, they will lead you astray, and cast doubts to you about your religion;",
+    "so that you become deniers of the truth after you had believed in it; so do not trust them with your religion, and do not accept from them any opinion or counsel."
+   ],
+   "backTranslation": "O you who have believed in Allah and His Messenger and acted on His law, if you obey a group of the Jews and the Christians whom Allah gave the Torah and the Gospel, they will lead you astray, and cast doubts to you about your religion; so that you become deniers of the truth after you had believed in it; so do not trust them with your religion, and do not accept from them any opinion or counsel.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:101",
+   "ar": "وكيف تكفرون بالله -أيها المؤمنون -، وآيات القرآن تتلى عليكم، وفيكم رسول الله محمد صلى الله عليه وسلم يبلغها لكم؟ ومَن يتوكل على الله ويستمسك بالقرآن والسنة فقد وُفِّق لطريق واضح، ومنهاج مستقيم.",
+   "sentences": [
+    "Sidee baad Alle ugu gaaloobaysaan – mu’miniintow –, idinkoo Aayadaha Qur’aanka laydiin akhrinayo, oo uu idinku dhex jiro Rasuulka Alle Muxammad ﷺ oo idiin gaarsiinaya?",
+    "Qofkii Alle talo saarta oo si adag u qabsada Qur’aanka iyo Sunnada, waxaa loo waafajiyey jid cad iyo hab toosan."
+   ],
+   "text": "Sidee baad Alle ugu gaaloobaysaan – mu’miniintow –, idinkoo Aayadaha Qur’aanka laydiin akhrinayo, oo uu idinku dhex jiro Rasuulka Alle Muxammad ﷺ oo idiin gaarsiinaya? Qofkii Alle talo saarta oo si adag u qabsada Qur’aanka iyo Sunnada, waxaa loo waafajiyey jid cad iyo hab toosan.",
+   "backSentences": [
+    "How could you disbelieve in Allah – O believers –, while the verses of the Quran are recited to you, and among you is the Messenger of Allah Muhammad ﷺ conveying them to you?",
+    "Whoever relies on Allah and holds firmly to the Quran and the Sunnah has been granted success to a clear road and a straight course."
+   ],
+   "backTranslation": "How could you disbelieve in Allah – O believers –, while the verses of the Quran are recited to you, and among you is the Messenger of Allah Muhammad ﷺ conveying them to you? Whoever relies on Allah and holds firmly to the Quran and the Sunnah has been granted success to a clear road and a straight course.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:102",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله، وعملوا بشرعه، خافوا الله حق خوفه: وذلك بأن يطاع فلا يُعصى، ويُشكَر فلا يكفر، ويُذكَر فلا ينسى، وداوموا على تمسككم بإسلامكم إلى آخر حياتكم؛ لتلقوا الله وأنتم عليه.",
+   "sentences": [
+    "Kuwa rumeeyey Alle iyo Rasuulkiisa oo ku dhaqmay sharcigiisow, Alle uga cabsada cabsida xaqa ah ee uu mudan yahay: taasna waa in la adeeco oo aan lagu caasiyoobin, loo mahadceliyo oo aan nicmadiisa la diidin, la xuso oo aan la illoobin; kuna sii adkaysta qabsashada Islaamkiinna ilaa dhammaadka noloshiinna;",
+    "si aad Alle ula kulantaan idinkoo ku sugan."
+   ],
+   "text": "Kuwa rumeeyey Alle iyo Rasuulkiisa oo ku dhaqmay sharcigiisow, Alle uga cabsada cabsida xaqa ah ee uu mudan yahay: taasna waa in la adeeco oo aan lagu caasiyoobin, loo mahadceliyo oo aan nicmadiisa la diidin, la xuso oo aan la illoobin; kuna sii adkaysta qabsashada Islaamkiinna ilaa dhammaadka noloshiinna; si aad Alle ula kulantaan idinkoo ku sugan.",
+   "backSentences": [
+    "O you who have believed in Allah and His Messenger and acted on His law, fear Allah with the true fear He deserves: that is, that He be obeyed and not disobeyed, thanked and His blessing not denied, remembered and not forgotten; and keep holding firmly to your Islam until the end of your lives;",
+    "so that you meet Allah while you are upon it."
+   ],
+   "backTranslation": "O you who have believed in Allah and His Messenger and acted on His law, fear Allah with the true fear He deserves: that is, that He be obeyed and not disobeyed, thanked and His blessing not denied, remembered and not forgotten; and keep holding firmly to your Islam until the end of your lives; so that you meet Allah while you are upon it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:103",
+   "ar": "وتمسَّكوا جميعًا بكتاب ربكم وهدي نبيكم، ولا تفعلوا ما يؤدي إلى فرقتكم. واذكروا نعمة جليلة أنعم الله بها عليكم: إذ كنتم -أيها المؤمنون- قبل الإسلام أعداء، فجمع الله قلوبكم على محبته ومحبة رسوله، وألقى في قلوبكم محبة بعضكم لبعض، فأصبحتم -بفضله- إخوانا متحابين، وكنتم على حافة نار جهنم، فهداكم الله بالإسلام ونجَّاكم من النار. وكما بيَّن الله لكم معالم الإيمان الصحيح فكذلك يبيِّن لكم كل ما فيه صلاحكم؛ لتهتدوا إلى سبيل الرشاد، وتسلكوها، فلا تضلوا عنها.",
+   "sentences": [
+    "Dhammaantiin si adag u qabsada Kitaabka Rabbigiin iyo hanuunka Nabigiinna, hana samaynina waxa idin kala qaybinaya.",
+    "Xusuustana nicmad weyn oo Alle idinku galladaystay: markaad – mu’miniintow – Islaamka ka hor cadaawayaal ahaydeen, markaasuu Alle quluubtiinna isugu keenay jacaylkiisa iyo jacaylka Rasuulkiisa, quluubtiinnana wuxuu ku riday inaad is jeclaataan, markaasaad – fadligiisa – noqoteen walaalo is jecel; waxaadna ku sugnaydeen qarka Naarta Jahannam, markaasuu Alle Islaamka idiinku hanuuniyey, Naartana idinka badbaadiyey.",
+    "Sida Alle idiinku caddeeyey calaamadaha iimaanka saxda ah, sidaas oo kale ayuu idiinku caddeeyaa wax kasta oo wanaaggiinnu ku jiro;",
+    "si aad ugu hanuuntaan jidka toosnaanta, oo aad u martaan, oo aydaan uga lumin."
+   ],
+   "text": "Dhammaantiin si adag u qabsada Kitaabka Rabbigiin iyo hanuunka Nabigiinna, hana samaynina waxa idin kala qaybinaya. Xusuustana nicmad weyn oo Alle idinku galladaystay: markaad – mu’miniintow – Islaamka ka hor cadaawayaal ahaydeen, markaasuu Alle quluubtiinna isugu keenay jacaylkiisa iyo jacaylka Rasuulkiisa, quluubtiinnana wuxuu ku riday inaad is jeclaataan, markaasaad – fadligiisa – noqoteen walaalo is jecel; waxaadna ku sugnaydeen qarka Naarta Jahannam, markaasuu Alle Islaamka idiinku hanuuniyey, Naartana idinka badbaadiyey. Sida Alle idiinku caddeeyey calaamadaha iimaanka saxda ah, sidaas oo kale ayuu idiinku caddeeyaa wax kasta oo wanaaggiinnu ku jiro; si aad ugu hanuuntaan jidka toosnaanta, oo aad u martaan, oo aydaan uga lumin.",
+   "backSentences": [
+    "Hold firmly all together to the Book of your Lord and the guidance of your Prophet, and do not do what leads to your division.",
+    "And remember a great blessing Allah bestowed on you: when you – O believers – were enemies before Islam, and Allah brought your hearts together upon His love and the love of His Messenger, and put into your hearts love for one another, and you became – by His grace – brothers loving one another; and you were on the edge of the Fire of Jahannam, and Allah guided you by Islam and saved you from the Fire.",
+    "Just as Allah has made clear to you the marks of sound faith, so He makes clear to you everything in which your welfare lies;",
+    "so that you are guided to the path of right conduct, and walk it, and do not stray from it."
+   ],
+   "backTranslation": "Hold firmly all together to the Book of your Lord and the guidance of your Prophet, and do not do what leads to your division. And remember a great blessing Allah bestowed on you: when you – O believers – were enemies before Islam, and Allah brought your hearts together upon His love and the love of His Messenger, and put into your hearts love for one another, and you became – by His grace – brothers loving one another; and you were on the edge of the Fire of Jahannam, and Allah guided you by Islam and saved you from the Fire. Just as Allah has made clear to you the marks of sound faith, so He makes clear to you everything in which your welfare lies; so that you are guided to the path of right conduct, and walk it, and do not stray from it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.jahannam",
+    "m.muminun",
+    "m.nar",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:104",
+   "ar": "ولتكن منكم -أيها المؤمنون- جماعة تدعو إلى الخير وتأمر بالمعروف، وهو ما عُرف حسنه شرعًا وعقلا وتنهى عن المنكر، وهو ما عُرف قبحه شرعًا وعقلا وأولئك هم الفائزون بجنات النعيم.",
+   "sentences": [
+    "Ha idinka mid ahaato – mu’miniintow – koox ugu yeerta khayrka, oo farta wanaagga – waana waxa wanaaggiisa lagu yaqaan sharciga iyo caqliga –, oo ka reebta xumaha – waana waxa xumaantiisa lagu yaqaan sharciga iyo caqliga –; kuwaasi waa kuwa ku guuleysta Jannooyinka nicmada."
+   ],
+   "text": "Ha idinka mid ahaato – mu’miniintow – koox ugu yeerta khayrka, oo farta wanaagga – waana waxa wanaaggiisa lagu yaqaan sharciga iyo caqliga –, oo ka reebta xumaha – waana waxa xumaantiisa lagu yaqaan sharciga iyo caqliga –; kuwaasi waa kuwa ku guuleysta Jannooyinka nicmada.",
+   "backSentences": [
+    "Let there be among you – O believers – a group calling to good, and commanding what is right – which is what is known to be good by the law and by reason –, and forbidding what is wrong – which is what is known to be evil by the law and by reason –; those are the ones who win the Gardens of bliss."
+   ],
+   "backTranslation": "Let there be among you – O believers – a group calling to good, and commanding what is right – which is what is known to be good by the law and by reason –, and forbidding what is wrong – which is what is known to be evil by the law and by reason –; those are the ones who win the Gardens of bliss.",
+   "glossaryTerms": [
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:105",
+   "ar": "ولا تكونوا -أيها المؤمنون- كأهل الكتاب الذين وقعت بينهم العداوة والبغضاء فتفرَّقوا شيعًا وأحزابًا، واختلفوا في أصول دينهم من بعد أن اتضح لهم الحق، وأولئك مستحقون لعذابٍ عظيم موجع.",
+   "sentences": [
+    "Ha noqonina – mu’miniintow – sida ehlu Kitaabka oo ay dhexdooda ka dhacday cadaawad iyo nacayb, markaasay u kala qaybsameen kooxo iyo xisbiyo, oo isku khilaafeen asalka diintooda intuu xaqu u caddaaday kaddib; kuwaasi waxay mudan yihiin cadaab weyn oo xanuun badan."
+   ],
+   "text": "Ha noqonina – mu’miniintow – sida ehlu Kitaabka oo ay dhexdooda ka dhacday cadaawad iyo nacayb, markaasay u kala qaybsameen kooxo iyo xisbiyo, oo isku khilaafeen asalka diintooda intuu xaqu u caddaaday kaddib; kuwaasi waxay mudan yihiin cadaab weyn oo xanuun badan.",
+   "backSentences": [
+    "Do not be – O believers – like the People of the Book, between whom enmity and hatred arose, so they split into sects and parties, and differed over the foundations of their religion after the truth had become clear to them; those deserve a great, painful punishment."
+   ],
+   "backTranslation": "Do not be – O believers – like the People of the Book, between whom enmity and hatred arose, so they split into sects and parties, and differed over the foundations of their religion after the truth had become clear to them; those deserve a great, painful punishment.",
+   "glossaryTerms": [
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:106",
+   "ar": "يوم القيامة تَبْيَضُّ وجوه أهل السعادة الذين آمنوا بالله ورسوله، وامتثلوا أمره، وتَسْوَدُّ وجوه أهل الشقاوة ممن كذبوا رسوله، وعصوا أمره. فأما الذين اسودَّت وجوههم، فيقال لهم توبيخًا: أكفرتم بعد إيمانكم، فاخترتم الكفر على الإيمان؟ فذوقوا العذاب بسبب كفركم.",
+   "sentences": [
+    "Maalinta Qiyaamaha waxaa caddaada wejiyada dadka barakaysan ee rumeeyey Alle iyo Rasuulkiisa oo amarkiisa fuliyey, waxaana madoobaada wejiyada dadka nasiib-darrada ah ee beeniyey Rasuulkiisa oo amarkiisa caasiyey.",
+    "Kuwa wejiyadoodu madoobaadeen, waxaa lagu odhan doonaa iyagoo la canaanayo: Ma iimaankiinnii kaddib ayaad gaalowdeen, oo gaalnimada ka doorateen iimaanka?",
+    "Haddaba cadaabka dhadhamiya, sababtuna waa gaalnimadiinna."
+   ],
+   "text": "Maalinta Qiyaamaha waxaa caddaada wejiyada dadka barakaysan ee rumeeyey Alle iyo Rasuulkiisa oo amarkiisa fuliyey, waxaana madoobaada wejiyada dadka nasiib-darrada ah ee beeniyey Rasuulkiisa oo amarkiisa caasiyey. Kuwa wejiyadoodu madoobaadeen, waxaa lagu odhan doonaa iyagoo la canaanayo: Ma iimaankiinnii kaddib ayaad gaalowdeen, oo gaalnimada ka doorateen iimaanka? Haddaba cadaabka dhadhamiya, sababtuna waa gaalnimadiinna.",
+   "backSentences": [
+    "On the Day of Resurrection the faces of the people of happiness, who believed in Allah and His Messenger and carried out His command, will turn white, and the faces of the people of misery, who belied His Messenger and disobeyed His command, will turn black.",
+    "As for those whose faces turned black, it will be said to them in rebuke: Was it after your faith that you disbelieved, and chose disbelief over faith?",
+    "So taste the punishment; the cause is your disbelief."
+   ],
+   "backTranslation": "On the Day of Resurrection the faces of the people of happiness, who believed in Allah and His Messenger and carried out His command, will turn white, and the faces of the people of misery, who belied His Messenger and disobeyed His command, will turn black. As for those whose faces turned black, it will be said to them in rebuke: Was it after your faith that you disbelieved, and chose disbelief over faith? So taste the punishment; the cause is your disbelief.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:107",
+   "ar": "وأما الذين ابيضَّتْ وجوهم بنضرة النعيم، وما بُشِّروا به من الخير، فهم في جنة الله ونعيمها، وهم باقون فيها، لا يخرجون منها أبدًا.",
+   "sentences": [
+    "Kuwase wejiyadoodu ku caddaadeen ifka nicmada iyo khayrka loogu bishaareeyey, waxay ku jiraan Jannada Alle iyo nicmadeeda, iyagoo ku waaraya, weligoodna aan ka bixin."
+   ],
+   "text": "Kuwase wejiyadoodu ku caddaadeen ifka nicmada iyo khayrka loogu bishaareeyey, waxay ku jiraan Jannada Alle iyo nicmadeeda, iyagoo ku waaraya, weligoodna aan ka bixin.",
+   "backSentences": [
+    "But those whose faces turned white with the radiance of bliss and the good they were given tidings of, they are in the Paradise of Allah and its bliss, remaining in it, never leaving it."
+   ],
+   "backTranslation": "But those whose faces turned white with the radiance of bliss and the good they were given tidings of, they are in the Paradise of Allah and its bliss, remaining in it, never leaving it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:108",
+   "ar": "هذه آيات الله وبراهينه الساطعة، نتلوها ونقصُّها عليك -أيها الرسول- بالصدق واليقين. وما الله بظالم أحدًا من خلقه، ولا بمنقص شيئًا من أعمالهم؛ لأنه الحاكم العدل الذي لا يجور.",
+   "sentences": [
+    "Kuwani waa Aayadaha Alle iyo xujooyinkiisa iftiimaya, oo aan kuu akhrinayno oo kuu sheegayno – Rasuulow – run iyo yaqiin.",
+    "Allena ma dulmiyo qofna oo ka mid ah khalqiisa, waxna kama dhimo camalladooda;",
+    "waayo isagu waa Xaakimka caadilka ah ee aan dulmin."
+   ],
+   "text": "Kuwani waa Aayadaha Alle iyo xujooyinkiisa iftiimaya, oo aan kuu akhrinayno oo kuu sheegayno – Rasuulow – run iyo yaqiin. Allena ma dulmiyo qofna oo ka mid ah khalqiisa, waxna kama dhimo camalladooda; waayo isagu waa Xaakimka caadilka ah ee aan dulmin.",
+   "backSentences": [
+    "These are the verses of Allah and His shining proofs, which We recite and relate to you – O Messenger – in truth and certainty.",
+    "And Allah wrongs no one of His creatures, nor diminishes anything of their deeds;",
+    "for He is the just Judge who does not oppress."
+   ],
+   "backTranslation": "These are the verses of Allah and His shining proofs, which We recite and relate to you – O Messenger – in truth and certainty. And Allah wrongs no one of His creatures, nor diminishes anything of their deeds; for He is the just Judge who does not oppress.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:109",
+   "ar": "ولله ما في السموات وما في الأرض، ملكٌ له وحده خلقًا وتدبيرًا، ومصير جميع الخلائق إليه وحده، فيجازي كلا على قدر استحقاقه.",
+   "sentences": [
+    "“Alle baana leh waxa ku sugan samooyinka iyo waxa ku sugan arlada” [Aal Cimraan 3:109, tarjumaadda macnaha ee Yacob] – waa mulkiga isaga keligiis, abuurid iyo maamulidba –, khalqiga oo dhanna isaga keligiis ayay u noqonayaan, markaasuu mid kasta ugu abaalmariyaa sida uu mudan yahay."
+   ],
+   "text": "“Alle baana leh waxa ku sugan samooyinka iyo waxa ku sugan arlada” [Aal Cimraan 3:109, tarjumaadda macnaha ee Yacob] – waa mulkiga isaga keligiis, abuurid iyo maamulidba –, khalqiga oo dhanna isaga keligiis ayay u noqonayaan, markaasuu mid kasta ugu abaalmariyaa sida uu mudan yahay.",
+   "backSentences": [
+    "\"And to Allah belongs that which dwells in the skies and that which dwells in the land\" [3:109, translation of the meanings by Yacob] – a dominion of His alone, in creation and in governing –, and all the creatures return to Him alone, and He recompenses each according to what he deserves."
+   ],
+   "backTranslation": "\"And to Allah belongs that which dwells in the skies and that which dwells in the land\" [3:109, translation of the meanings by Yacob] – a dominion of His alone, in creation and in governing –, and all the creatures return to Him alone, and He recompenses each according to what he deserves.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:109",
+     "sura": 3,
+     "aya": 109,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle baana leh waxa ku sugan samooyinka iyo waxa ku sugan arlada",
+     "ar": "وَلِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:110",
+   "ar": "أنتم - يا أمة محمد - خير الأمم وأنفع الناس للناس، تأمرون بالمعروف، وهو ما عُرف حسنه شرعًا وعقلا وتنهون عن المنكر، وهو ما عُرف قبحه شرعًا وعقلا وتصدقون بالله تصديقًا جازمًا يؤيده العمل. ولو آمن أهل الكتاب من اليهود والنصارى بمحمد صلى الله عليه وسلم وما جاءهم به من عند الله كما آمنتم، لكان خيرا لهم في الدنيا والآخرة، منهم المؤمنون المصدقون برسالة محمد صلى الله عليه وسلم العاملون بها، وهم قليل، وأكثرهم الخارجون عن دين الله وطاعته.",
+   "sentences": [
+    "Idinku – ummadda Muxammadow – waxaad tihiin ummadaha kuwa ugu khayr badan, dadkana kuwa ugu tarka badan dadka: waxaad farataan wanaagga – waana waxa wanaaggiisa lagu yaqaan sharciga iyo caqliga –, waxaadna ka reebtaan xumaha – waana waxa xumaantiisa lagu yaqaan sharciga iyo caqliga –, waxaadna Alle u rumeysaan rumeyn adag oo camalku xoojiyo.",
+    "Haddii ehlu Kitaabka – Yuhuudda iyo Nasaarada – ay rumeyn lahaayeen Muxammad ﷺ iyo wixii uu uga keenay xagga Alle sidaad idinku u rumeyseen, waxay u ahaan lahayd khayr adduunka iyo Aakhirada; waxaa ka mid ah mu’miniinta rumeysan risaaladda Muxammad ﷺ oo ku dhaqma, waana tiro yar, badankooduse waa kuwa ka baxay diinta Alle iyo adeecaaddiisa."
+   ],
+   "text": "Idinku – ummadda Muxammadow – waxaad tihiin ummadaha kuwa ugu khayr badan, dadkana kuwa ugu tarka badan dadka: waxaad farataan wanaagga – waana waxa wanaaggiisa lagu yaqaan sharciga iyo caqliga –, waxaadna ka reebtaan xumaha – waana waxa xumaantiisa lagu yaqaan sharciga iyo caqliga –, waxaadna Alle u rumeysaan rumeyn adag oo camalku xoojiyo. Haddii ehlu Kitaabka – Yuhuudda iyo Nasaarada – ay rumeyn lahaayeen Muxammad ﷺ iyo wixii uu uga keenay xagga Alle sidaad idinku u rumeyseen, waxay u ahaan lahayd khayr adduunka iyo Aakhirada; waxaa ka mid ah mu’miniinta rumeysan risaaladda Muxammad ﷺ oo ku dhaqma, waana tiro yar, badankooduse waa kuwa ka baxay diinta Alle iyo adeecaaddiisa.",
+   "backSentences": [
+    "You – O nation of Muhammad – are the best of nations and the most beneficial of people to people: you command what is right – which is what is known to be good by the law and by reason –, and forbid what is wrong – which is what is known to be evil by the law and by reason –, and you believe in Allah with a firm belief that action supports.",
+    "And if the People of the Book – the Jews and the Christians – had believed in Muhammad ﷺ and what he brought them from Allah as you have believed, it would have been good for them in this world and the Hereafter; among them are believers who affirm the message of Muhammad ﷺ and act on it, and they are few, but most of them are those who have gone out of the religion of Allah and obedience to Him."
+   ],
+   "backTranslation": "You – O nation of Muhammad – are the best of nations and the most beneficial of people to people: you command what is right – which is what is known to be good by the law and by reason –, and forbid what is wrong – which is what is known to be evil by the law and by reason –, and you believe in Allah with a firm belief that action supports. And if the People of the Book – the Jews and the Christians – had believed in Muhammad ﷺ and what he brought them from Allah as you have believed, it would have been good for them in this world and the Hereafter; among them are believers who affirm the message of Muhammad ﷺ and act on it, and they are few, but most of them are those who have gone out of the religion of Allah and obedience to Him.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.muminun",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:111",
+   "ar": "لن يضركم هؤلاء الفاسقون من أهل الكتاب إلا ما يؤذي أسماعكم من ألفاظ الشرك والكفر وغير ذلك، فإن يقاتلوكم يُهْزَموا، ويهربوا مولِّين الأدبار، ثم لا ينصرون عليكم بأي حال.",
+   "sentences": [
+    "Fasiqiintan ehlu Kitaabka ah waxba idinma yeeli karaan, waxaan ahayn waxa dhegihiinna dhibaya oo ah erayada shirkiga iyo gaalnimada iyo wax kale; haddayse idinla dagaallamaan, waa la jebinayaa, oo way cararayaan iyagoo dhabarka jeedinaya, markaas idinka laguma gargaaro xaal kasta."
+   ],
+   "text": "Fasiqiintan ehlu Kitaabka ah waxba idinma yeeli karaan, waxaan ahayn waxa dhegihiinna dhibaya oo ah erayada shirkiga iyo gaalnimada iyo wax kale; haddayse idinla dagaallamaan, waa la jebinayaa, oo way cararayaan iyagoo dhabarka jeedinaya, markaas idinka laguma gargaaro xaal kasta.",
+   "backSentences": [
+    "These defiantly disobedient ones of the People of the Book cannot harm you except with what hurts your ears of words of shirk and disbelief and the like; and if they fight you, they will be defeated, and flee turning their backs, then they will not be helped against you in any way."
+   ],
+   "backTranslation": "These defiantly disobedient ones of the People of the Book cannot harm you except with what hurts your ears of words of shirk and disbelief and the like; and if they fight you, they will be defeated, and flee turning their backs, then they will not be helped against you in any way.",
+   "glossaryTerms": [
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:112",
+   "ar": "جعل الله الهوان والصغار أمرًا لازمًا لا يفارق اليهود، فهم أذلاء محتقرون أينما وُجِدوا، إلا بعهد من الله وعهد من الناس يأمنون به على أنفسهم وأموالهم، وذلك هو عقد الذمة لهم وإلزامهم أحكام الإسلام، ورجعوا بغضب من الله مستحقين له، وضُربت عليهم الذلَّة والمسكنة، فلا ترى اليهوديَّ إلا وعليه الخوف والرعب من أهل الإيمان؛ ذلك الذي جعله الله عليهم بسبب كفرهم بالله، وتجاوزهم حدوده، وقَتْلهم الأنبياء ظلمًا واعتداء، وما جرَّأهم على هذا إلا ارتكابهم للمعاصي، وتجاوزهم حدود الله.",
+   "sentences": [
+    "Alle wuxuu ka dhigay dullinimada iyo yaraanta arrin joogto ah oo aan ka tagin Yuhuudda; waa dulleysan yihiin oo la quudhsado meel kasta oo laga helo, marka laga reebo ballan xagga Alle ah iyo ballan xagga dadka ah oo ay ku aamin noqdaan naftooda iyo maalkooda – taasina waa heshiiska dhimmada iyo ku waajibinta axkaamta Islaamka –; waxayna la noqdeen cadho xagga Alle ah iyagoo mudan, waxaana lagu dul dhigay dullinimo iyo miskiinnimo, mana aragtid Yuhuudi aan ku sugnayn cabsi iyo argagax uu ka qabo dadka iimaanka;",
+    "Taas uu Alle ku dul dhigay waxaa sabab u ah gaalnimadooda Alle, ka gudubkooda xuduudihiisa, iyo dilkooda Nabiyada dulmi iyo xadgudub; waxna kuma dhiirrigelin taas waxaan ahayn samayntooda dembiyada iyo ka gudubkooda xuduudaha Alle."
+   ],
+   "text": "Alle wuxuu ka dhigay dullinimada iyo yaraanta arrin joogto ah oo aan ka tagin Yuhuudda; waa dulleysan yihiin oo la quudhsado meel kasta oo laga helo, marka laga reebo ballan xagga Alle ah iyo ballan xagga dadka ah oo ay ku aamin noqdaan naftooda iyo maalkooda – taasina waa heshiiska dhimmada iyo ku waajibinta axkaamta Islaamka –; waxayna la noqdeen cadho xagga Alle ah iyagoo mudan, waxaana lagu dul dhigay dullinimo iyo miskiinnimo, mana aragtid Yuhuudi aan ku sugnayn cabsi iyo argagax uu ka qabo dadka iimaanka; Taas uu Alle ku dul dhigay waxaa sabab u ah gaalnimadooda Alle, ka gudubkooda xuduudihiisa, iyo dilkooda Nabiyada dulmi iyo xadgudub; waxna kuma dhiirrigelin taas waxaan ahayn samayntooda dembiyada iyo ka gudubkooda xuduudaha Alle.",
+   "backSentences": [
+    "Allah made humiliation and abasement a lasting thing that does not leave the Jews; they are humbled and despised wherever they are found, except by a covenant from Allah and a covenant from people by which they are safe in their lives and their wealth – and that is the compact of protection for them and binding them to the rulings of Islam –; and they returned with anger from Allah, deserving it, and humiliation and wretchedness were laid upon them, so you do not see a Jew but that fear and terror of the people of faith is upon him;",
+    "That which Allah laid upon them is because of their disbelief in Allah, their overstepping His limits, and their killing the Prophets wrongfully and in aggression; and nothing emboldened them to this but their committing sins and overstepping the limits of Allah."
+   ],
+   "backTranslation": "Allah made humiliation and abasement a lasting thing that does not leave the Jews; they are humbled and despised wherever they are found, except by a covenant from Allah and a covenant from people by which they are safe in their lives and their wealth – and that is the compact of protection for them and binding them to the rulings of Islam –; and they returned with anger from Allah, deserving it, and humiliation and wretchedness were laid upon them, so you do not see a Jew but that fear and terror of the people of faith is upon him; That which Allah laid upon them is because of their disbelief in Allah, their overstepping His limits, and their killing the Prophets wrongfully and in aggression; and nothing emboldened them to this but their committing sins and overstepping the limits of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:115",
+   "ar": "وأيُّ عمل قلَّ أو كَثُر من أعمال الخير تعمله هذه الطائفة المؤمنة فلن يضيع عند الله، بل يُشكر لهم، ويجازون عليه. والله عليم بالمتقين الذين فعلوا الخيرات وابتعدوا عن المحرمات؛ ابتغاء رضوان الله، وطلبًا لثوابه.",
+   "sentences": [
+    "Camal kasta oo khayr ah, ha yaraado ama ha bato, oo ay samayso kooxdan mu’minka ah, Alle agtiisa kuma lumi doono, balse waa loogu mahadcelin doonaa, waana lagu abaalmarin doonaa.",
+    "Allena waa Ogaade kuwa dhowrsada ee sameeyey khayraadka oo ka fogaaday xaaraanta;",
+    "iyagoo doonaya raalli ahaanshaha Alle, oo raadinaya abaalkiisa."
+   ],
+   "text": "Camal kasta oo khayr ah, ha yaraado ama ha bato, oo ay samayso kooxdan mu’minka ah, Alle agtiisa kuma lumi doono, balse waa loogu mahadcelin doonaa, waana lagu abaalmarin doonaa. Allena waa Ogaade kuwa dhowrsada ee sameeyey khayraadka oo ka fogaaday xaaraanta; iyagoo doonaya raalli ahaanshaha Alle, oo raadinaya abaalkiisa.",
+   "backSentences": [
+    "And whatever deed of good, little or much, this believing group does will not be lost with Allah; rather they will be thanked for it, and recompensed for it.",
+    "And Allah knows the mindful who did good deeds and kept away from what is forbidden;",
+    "seeking the good pleasure of Allah, and seeking His reward."
+   ],
+   "backTranslation": "And whatever deed of good, little or much, this believing group does will not be lost with Allah; rather they will be thanked for it, and recompensed for it. And Allah knows the mindful who did good deeds and kept away from what is forbidden; seeking the good pleasure of Allah, and seeking His reward.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:116",
+   "ar": "إن الذين كفروا بآيات الله، وكذبوا رسله، لن تدفع عنهم أموالهم ولا أولادهم شيئًا من عذاب الله في الدنيا ولا في الآخرة، وأولئك أصحاب النار الملازمون لها، لا يخرجون منها.",
+   "sentences": [
+    "Hubaal kuwa ku gaaloobay Aayadaha Alle oo beeniyey Rusushiisa, maalkooda iyo carruurtoodu waxba kama celin doonaan cadaabka Alle adduunka iyo Aakhirada midna; kuwaasi waa ehlu Naarka oo ku sugan, kamana baxaan."
+   ],
+   "text": "Hubaal kuwa ku gaaloobay Aayadaha Alle oo beeniyey Rusushiisa, maalkooda iyo carruurtoodu waxba kama celin doonaan cadaabka Alle adduunka iyo Aakhirada midna; kuwaasi waa ehlu Naarka oo ku sugan, kamana baxaan.",
+   "backSentences": [
+    "Indeed those who disbelieved in the verses of Allah and belied His messengers, their wealth and their children will not ward off anything of the punishment of Allah from them, in this world or in the Hereafter; those are the people of the Fire, abiding in it, and they will not come out of it."
+   ],
+   "backTranslation": "Indeed those who disbelieved in the verses of Allah and belied His messengers, their wealth and their children will not ward off anything of the punishment of Allah from them, in this world or in the Hereafter; those are the people of the Fire, abiding in it, and they will not come out of it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:117",
+   "ar": "مَثَلُ ما ينفق الكافرون في وجوه الخير في هذه الحياة الدنيا وما يؤملونه من ثواب، كمثل ريح فيها برد شديد هَبَّتْ على زرع قوم كانوا يرجون خيره، وبسبب ذنوبهم لم تُبْقِ الريح منه شيئًا. وهؤلاء الكافرون لا يجدون في الآخرة ثوابًا، وما ظلمهم الله بذلك، ولكنهم ظلموا أنفسهم بكفرهم وعصيانهم.",
+   "sentences": [
+    "Tusaalaha waxa gaaladu ku bixiyaan jidadka khayrka noloshan adduunka ah iyo abaalka ay rajeynayaan, waa sida dabayl uu ku jiro qabow daran oo ku dhacday beer qolo rajeynaysay khayrkeeda, dembiyadoodana darteed dabayshu waxba kama reebin.",
+    "Kuwan gaalada ah Aakhirada abaal kuma helaan; Allena kuma dulmin taas, laakiin iyagaa naftooda ku dulmiyey gaalnimadooda iyo caasinimadooda."
+   ],
+   "text": "Tusaalaha waxa gaaladu ku bixiyaan jidadka khayrka noloshan adduunka ah iyo abaalka ay rajeynayaan, waa sida dabayl uu ku jiro qabow daran oo ku dhacday beer qolo rajeynaysay khayrkeeda, dembiyadoodana darteed dabayshu waxba kama reebin. Kuwan gaalada ah Aakhirada abaal kuma helaan; Allena kuma dulmin taas, laakiin iyagaa naftooda ku dulmiyey gaalnimadooda iyo caasinimadooda.",
+   "backSentences": [
+    "The likeness of what the disbelievers spend in the ways of good in this life of the world, and the reward they hope for, is like a wind with severe cold in it that struck the crops of a people who hoped for its yield, and because of their sins the wind left nothing of it.",
+    "These disbelievers find no reward in the Hereafter; and Allah did not wrong them by that, but they wronged themselves by their disbelief and disobedience."
+   ],
+   "backTranslation": "The likeness of what the disbelievers spend in the ways of good in this life of the world, and the reward they hope for, is like a wind with severe cold in it that struck the crops of a people who hoped for its yield, and because of their sins the wind left nothing of it. These disbelievers find no reward in the Hereafter; and Allah did not wrong them by that, but they wronged themselves by their disbelief and disobedience.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:118",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، لا تتخذوا الكافرين أولياء من دون المؤمنين، تُطْلعونهم على أسراركم، فهؤلاء لا يَفْتُرون عن إفساد حالكم، وهم يفرحون بما يصيبكم من ضرر ومكروه، وقد ظهرت شدة البغض في كلامهم، وما تخفي صدورهم من العداوة لكم أكبر وأعظم. قد بيَّنَّا لكم البراهين والحجج، لتتعظوا وتحذروا، إن كنتم تعقلون عن الله مواعظه وأمره ونهيه.",
+   "sentences": [
+    "Kuwa rumeeyey Alle iyo Rasuulkiisa oo ku dhaqmay sharcigiisow, “Ha ka yeelannina gaalada sokeeya halkii mu’miniinta” [An-Nisaa 4:144, tarjumaadda macnaha ee Yacob] – idinkoo u bandhigaya siraha –; kuwaasi kama daalaan inay xaaladdiinna xumeeyaan, waxayna ku farxaan dhibka iyo waxa xun ee idin gaara; nacaybkooda xumaantiisu waxay ka muuqatay hadalkooda, waxa laabahoodu idinka qarinayaan oo cadaawad ah ayaana ka weyn oo ka sii daran.",
+    "Waxaan idiin caddaynay caddeymaha iyo xujooyinka si aad wacdi uga qaadataan oo aad u digtoonaataan, haddaad ka fahmaysaan Alle waanadiisa, amarkiisa iyo reebitaankiisa."
+   ],
+   "text": "Kuwa rumeeyey Alle iyo Rasuulkiisa oo ku dhaqmay sharcigiisow, “Ha ka yeelannina gaalada sokeeya halkii mu’miniinta” [An-Nisaa 4:144, tarjumaadda macnaha ee Yacob] – idinkoo u bandhigaya siraha –; kuwaasi kama daalaan inay xaaladdiinna xumeeyaan, waxayna ku farxaan dhibka iyo waxa xun ee idin gaara; nacaybkooda xumaantiisu waxay ka muuqatay hadalkooda, waxa laabahoodu idinka qarinayaan oo cadaawad ah ayaana ka weyn oo ka sii daran. Waxaan idiin caddaynay caddeymaha iyo xujooyinka si aad wacdi uga qaadataan oo aad u digtoonaataan, haddaad ka fahmaysaan Alle waanadiisa, amarkiisa iyo reebitaankiisa.",
+   "backSentences": [
+    "O you who have believed in Allah and His Messenger and acted on His law, \"Make not the unbelievers your intimates in place of the believers\" [4:144, translation of the meanings by Yacob] – showing them your secrets –; those do not tire of spoiling your state, and they rejoice at the harm and the hardship that strikes you; the severity of their hatred has shown in their speech, and the enmity for you which their breasts hide is greater and worse.",
+    "We have made clear to you the evidences and the proofs, so that you take admonition and beware, if you understand from Allah His admonitions, His command and His prohibition."
+   ],
+   "backTranslation": "O you who have believed in Allah and His Messenger and acted on His law, \"Make not the unbelievers your intimates in place of the believers\" [4:144, translation of the meanings by Yacob] – showing them your secrets –; those do not tire of spoiling your state, and they rejoice at the harm and the hardship that strikes you; the severity of their hatred has shown in their speech, and the enmity for you which their breasts hide is greater and worse. We have made clear to you the evidences and the proofs, so that you take admonition and beware, if you understand from Allah His admonitions, His command and His prohibition.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:144",
+     "sura": 4,
+     "aya": 144,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ha ka yeelannina gaalada sokeeya halkii mu’miniinta",
+     "ar": "لَا تَتَّخِذُوا الْكَافِرِينَ أَوْلِيَاءَ مِن دُونِ الْمُؤْمِنِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:119",
+   "ar": "ها هوذا الدليل على خطئكم في محبتهم، فأنتم تحبونهم وتحسنون إليهم، وهم لا يحبونكم ويحملون لكم العداوة والبغضاء، وأنتم تؤمنون بالكتب المنزلة كلها ومنها كتابهم، وهم لا يؤمنون بكتابكم، فكيف تحبونهم؟ وإذا لقوكم قالوا -نفاقًا-: آمنَّا وصدَّقْنا، وإذا خلا بعضهم إلى بعض بدا عليهم الغم والحزن، فعَضُّوا أطراف أصابعهم من شدة الغضب، لما يرون من ألفة المسلمين واجتماع كلمتهم، وإعزاز الإسلام، وإذلالهم به. قل لهم -أيها الرسول-: موتوا بشدة غضبكم. إن الله مطَّلِع على ما تخفي الصدور، وسيجازي كلا على ما قدَّم مِن خير أو شر.",
+   "sentences": [
+    "Waa kan caddaynta qaladkiinna jacaylkooda: idinku waad jeceshihiin oo waad u samafashaan, iyaguse idinma jecla, oo waxay idiin hayaan cadaawad iyo nacayb; idinku waxaad rumaysan tihiin kutubta la soo dejiyey oo dhan oo ay ku jirto kitaabkoodu, iyaguse ma rumaysna kitaabkiinna; haddaba sidee baad u jeclaanaysaan?",
+    "Markay idinla kulmaanna waxay yidhaahdaan – iyagoo nifaaqaya –: Waan rumaynay oo waan qirnay; markay qaarkood qaar kale la kaliyoobaanna waxaa ka muuqda murugo iyo walbahaar, markaasay qaniinaan darafyada farahooda cadho daran awgeed, waxay arkaan isku-duubnaanta Muslimiinta, midnimada hadalkooda, sharafta Islaamka iyo dulligooda uu keenay darteed.",
+    "U dheh – Rasuulow –: Ku dhinta cadhadiinna daran.",
+    "Hubaal Alle wuu ogyahay waxa laabuhu qarinayaan, wuxuuna qof kasta ku abaalmarin doonaa wixii uu hormarsaday oo khayr ama shar ah."
+   ],
+   "text": "Waa kan caddaynta qaladkiinna jacaylkooda: idinku waad jeceshihiin oo waad u samafashaan, iyaguse idinma jecla, oo waxay idiin hayaan cadaawad iyo nacayb; idinku waxaad rumaysan tihiin kutubta la soo dejiyey oo dhan oo ay ku jirto kitaabkoodu, iyaguse ma rumaysna kitaabkiinna; haddaba sidee baad u jeclaanaysaan? Markay idinla kulmaanna waxay yidhaahdaan – iyagoo nifaaqaya –: Waan rumaynay oo waan qirnay; markay qaarkood qaar kale la kaliyoobaanna waxaa ka muuqda murugo iyo walbahaar, markaasay qaniinaan darafyada farahooda cadho daran awgeed, waxay arkaan isku-duubnaanta Muslimiinta, midnimada hadalkooda, sharafta Islaamka iyo dulligooda uu keenay darteed. U dheh – Rasuulow –: Ku dhinta cadhadiinna daran. Hubaal Alle wuu ogyahay waxa laabuhu qarinayaan, wuxuuna qof kasta ku abaalmarin doonaa wixii uu hormarsaday oo khayr ama shar ah.",
+   "backSentences": [
+    "Here is the proof of your error in loving them: you love them and do good to them, but they do not love you, and they bear enmity and hatred for you; you believe in all the revealed books, among them their book, but they do not believe in your book; so how can you love them?",
+    "And when they meet you they say – in hypocrisy –: We have believed and affirmed; and when they are alone with one another, grief and sorrow show on them, and they bite the tips of their fingers from intense rage, because of what they see of the harmony of the Muslims, the unity of their word, the honour of Islam, and their own humiliation by it.",
+    "Say to them – O Messenger –: Die in your intense rage.",
+    "Indeed Allah is aware of what the breasts hide, and He will recompense each for the good or evil he sent ahead."
+   ],
+   "backTranslation": "Here is the proof of your error in loving them: you love them and do good to them, but they do not love you, and they bear enmity and hatred for you; you believe in all the revealed books, among them their book, but they do not believe in your book; so how can you love them? And when they meet you they say – in hypocrisy –: We have believed and affirmed; and when they are alone with one another, grief and sorrow show on them, and they bite the tips of their fingers from intense rage, because of what they see of the harmony of the Muslims, the unity of their word, the honour of Islam, and their own humiliation by it. Say to them – O Messenger –: Die in your intense rage. Indeed Allah is aware of what the breasts hide, and He will recompense each for the good or evil he sent ahead.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:120",
+   "ar": "ومن عداوة هؤلاء أنكم -أيها المؤمنون- إن نزل بكم أمرٌ حسن مِن نصر وغنيمة ظهرت عليهم الكآبة والحزن، وإن وقع بكم مكروه من هزيمة أو نقص في الأموال والأنفس والثمرات فرحوا بذلك، وإن تصبروا على ما أصابكم، وتتقوا الله فيما أمركم به ونهاكم عنه، لا يضركم أذى مكرهم. والله بجميع ما يعمل هؤلاء الكفار من الفساد محيط، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Cadaawadda kuwaas waxaa ka mid ah in – mu’miniintow – haddii arrin wanaagsan oo guul iyo qanimo ah ay idinku soo degto, ay ka muuqato iyaga murugo iyo walbahaar, haddii wax xun oo jab ah ama dhimis maalka, nafaha iyo midhaha ah idinku dhacona ay ku farxaan; haddaad ku samirtaan waxa idin gaaray, oo aad Alle uga dhowrsataan wixii uu idin faray iyo wixii uu idinka reebay, dhibka dhagartoodu waxba idin yeeli mayso.",
+    "Allena wuu koobaa dhammaan waxa ay kuwan gaalada ahi ka samaynayaan fasaadka, wuuna ku abaalmarin doonaa taas."
+   ],
+   "text": "Cadaawadda kuwaas waxaa ka mid ah in – mu’miniintow – haddii arrin wanaagsan oo guul iyo qanimo ah ay idinku soo degto, ay ka muuqato iyaga murugo iyo walbahaar, haddii wax xun oo jab ah ama dhimis maalka, nafaha iyo midhaha ah idinku dhacona ay ku farxaan; haddaad ku samirtaan waxa idin gaaray, oo aad Alle uga dhowrsataan wixii uu idin faray iyo wixii uu idinka reebay, dhibka dhagartoodu waxba idin yeeli mayso. Allena wuu koobaa dhammaan waxa ay kuwan gaalada ahi ka samaynayaan fasaadka, wuuna ku abaalmarin doonaa taas.",
+   "backSentences": [
+    "Of the enmity of these is that – O believers – if a good thing of victory and spoils comes down on you, gloom and sorrow show on them, and if a hardship of defeat or loss in wealth, lives and fruits strikes you, they rejoice at it; and if you are patient with what has struck you, and fear Allah in what He commanded you and forbade you, the harm of their scheming will not hurt you.",
+    "And Allah encompasses all the corruption these disbelievers do, and He will recompense them for that."
+   ],
+   "backTranslation": "Of the enmity of these is that – O believers – if a good thing of victory and spoils comes down on you, gloom and sorrow show on them, and if a hardship of defeat or loss in wealth, lives and fruits strikes you, they rejoice at it; and if you are patient with what has struck you, and fear Allah in what He commanded you and forbade you, the harm of their scheming will not hurt you. And Allah encompasses all the corruption these disbelievers do, and He will recompense them for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:123",
+   "ar": "ولقد نصركم الله -أيها المؤمنون- بـ \"بدر\" على أعدائكم المشركين مع قلة عَدَدكم وعُدَدكم، فخافوا الله بفعل أوامره واجتناب نواهيه؛ لعلكم تشكرون له نعمه.",
+   "sentences": [
+    "Haddana Alle wuxuu idiinku gargaaray – mu’miniintow – Badar cadaawayaashiinna mushrikiinta ah, iyadoo tiradiinna iyo qalabkiinnuba yaraayeen; ee Alle ka cabsada idinkoo fulinaya amarradiisa oo ka fogaanaya waxa uu reebay;",
+    "si aad ugu mahadnaqdaan nicmadihiisa."
+   ],
+   "text": "Haddana Alle wuxuu idiinku gargaaray – mu’miniintow – Badar cadaawayaashiinna mushrikiinta ah, iyadoo tiradiinna iyo qalabkiinnuba yaraayeen; ee Alle ka cabsada idinkoo fulinaya amarradiisa oo ka fogaanaya waxa uu reebay; si aad ugu mahadnaqdaan nicmadihiisa.",
+   "backSentences": [
+    "And Allah gave you victory – O believers – at Badr over your enemies, the polytheists, though your numbers and your equipment were few; so fear Allah by doing what He commands and avoiding what He forbids;",
+    "so that you may thank Him for His blessings."
+   ],
+   "backTranslation": "And Allah gave you victory – O believers – at Badr over your enemies, the polytheists, though your numbers and your equipment were few; so fear Allah by doing what He commands and avoiding what He forbids; so that you may thank Him for His blessings.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:124",
+   "ar": "اذكر -أيها الرسول- ما كان من أمر أصحابك في \"بدر\" حين شقَّ عليهم أن يأتي مَدَد للمشركين، فأوحينا إليك أن تقول لهم: ألن تكفيكم معونة ربكم بأن يمدكم بثلاثة آلاف من الملائكة مُنْزَلين من السماء إلى أرض المعركة، يثبتونكم، ويقاتلون معكم؟",
+   "sentences": [
+    "Xusuuso – Rasuulow – arrinkii asxaabtaada ee Badar markay ku adkaatay inay mushrikiinta u timaaddo kaalmo, markaasaan kuu waxyoonnay inaad ku tidhaahdo: Kaalmada Rabbigiin miyaanay idinku filnaan karin, isagoo idiin soo dira saddex kun oo malaa’ig ah oo laga soo dejiyey samada ilaa dhulka dagaalka, oo idin sugaya oo idinla dagaallamaya?"
+   ],
+   "text": "Xusuuso – Rasuulow – arrinkii asxaabtaada ee Badar markay ku adkaatay inay mushrikiinta u timaaddo kaalmo, markaasaan kuu waxyoonnay inaad ku tidhaahdo: Kaalmada Rabbigiin miyaanay idinku filnaan karin, isagoo idiin soo dira saddex kun oo malaa’ig ah oo laga soo dejiyey samada ilaa dhulka dagaalka, oo idin sugaya oo idinla dagaallamaya?",
+   "backSentences": [
+    "Remember – O Messenger – what happened with your companions at Badr when it was hard on them that reinforcement should come to the polytheists, and We revealed to you that you should say to them: Is the help of your Lord not enough for you, as He sends you three thousand angels sent down from the sky to the field of battle, making you firm and fighting alongside you?"
+   ],
+   "backTranslation": "Remember – O Messenger – what happened with your companions at Badr when it was hard on them that reinforcement should come to the polytheists, and We revealed to you that you should say to them: Is the help of your Lord not enough for you, as He sends you three thousand angels sent down from the sky to the field of battle, making you firm and fighting alongside you?",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.mushrikun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:125",
+   "ar": "بلى يكفيكم هذا المَدَد. وبشارة أخرى لكم: إن تصبروا على لقاء العدو وتتقوا الله بفِعْل ما أمركم به واجتناب ما نهاكم عنه، ويأت كفار \"مكة\" على الفور مسرعين لقتالكم، يظنون أنهم يستأصلونكم، فإن الله يمدكم بخمسة آلاف من الملائكة مسوِّمين أي: قد أعلموا أنفسهم وخيولهم بعلامات واضحات.",
+   "sentences": [
+    "Haa, kaalmadani way idinku filan tahay.",
+    "Bishaaro kale oo idiinka ah: haddaad ku samirtaan la kulanka cadawga, oo aad Alle uga dhowrsataan idinkoo fulinaya wixii uu idin faray oo ka fogaanaya wixii uu idinka reebay, oo ay gaalada Makkah isla markiiba idiinku yimaadaan iyagoo u degdegaya inay idinla dagaallamaan, iyagoo u malaynaya inay idin tirtirayaan, Alle wuxuu idinku taageerayaa shan kun oo malaa’ig ah oo calaamadaysan, taasoo ah: inay naftooda iyo fardahoodaba ku calaamadeeyeen calaamado cad."
+   ],
+   "text": "Haa, kaalmadani way idinku filan tahay. Bishaaro kale oo idiinka ah: haddaad ku samirtaan la kulanka cadawga, oo aad Alle uga dhowrsataan idinkoo fulinaya wixii uu idin faray oo ka fogaanaya wixii uu idinka reebay, oo ay gaalada Makkah isla markiiba idiinku yimaadaan iyagoo u degdegaya inay idinla dagaallamaan, iyagoo u malaynaya inay idin tirtirayaan, Alle wuxuu idinku taageerayaa shan kun oo malaa’ig ah oo calaamadaysan, taasoo ah: inay naftooda iyo fardahoodaba ku calaamadeeyeen calaamado cad.",
+   "backSentences": [
+    "Yes, this reinforcement is enough for you.",
+    "And another glad tiding for you: if you are patient in meeting the enemy, and fear Allah by doing what He commanded you and avoiding what He forbade you, and the disbelievers of Makkah come upon you at once hurrying to fight you, thinking they will wipe you out, Allah will reinforce you with five thousand angels bearing marks, that is: they had marked themselves and their horses with clear marks."
+   ],
+   "backTranslation": "Yes, this reinforcement is enough for you. And another glad tiding for you: if you are patient in meeting the enemy, and fear Allah by doing what He commanded you and avoiding what He forbade you, and the disbelievers of Makkah come upon you at once hurrying to fight you, thinking they will wipe you out, Allah will reinforce you with five thousand angels bearing marks, that is: they had marked themselves and their horses with clear marks.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.makkah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:126",
+   "ar": "وما جعل الله هذا الإمداد بالملائكة إلا بشرى لكم يبشركم بها ولتطمئن قلوبكم، وتطيب بوعد الله لكم. وما النصر إلا من عند الله العزيز الذي لا يغالَب، الحكيم في تدبيره وفعله.",
+   "sentences": [
+    "Alle uma yeelin taageeradan malaa’igta waxaan ahayn bishaaro uu idinku bishaareeyo, iyo inay quluubtiinnu ku xasilaan oo ku raaxaystaan ballanka Alle ee idiin ah.",
+    "“Guusha kama timaaddo waxaan aheyn xagga Alle, Adkaadaha, Xakiimka ah” [Aal Cimraan 3:126, tarjumaadda macnaha ee Yacob] – Kan aan laga adkaan karin, Xakiimka ku ah maamulkiisa iyo falkiisa –."
+   ],
+   "text": "Alle uma yeelin taageeradan malaa’igta waxaan ahayn bishaaro uu idinku bishaareeyo, iyo inay quluubtiinnu ku xasilaan oo ku raaxaystaan ballanka Alle ee idiin ah. “Guusha kama timaaddo waxaan aheyn xagga Alle, Adkaadaha, Xakiimka ah” [Aal Cimraan 3:126, tarjumaadda macnaha ee Yacob] – Kan aan laga adkaan karin, Xakiimka ku ah maamulkiisa iyo falkiisa –.",
+   "backSentences": [
+    "And Allah made this reinforcement with angels nothing but glad tidings by which He gives you good news, and that your hearts may be at rest and at ease with the promise of Allah to you.",
+    "\"Triumph comes from nowhere but from the side of Allah, the Overpowering, the All-Wise\" [3:126, translation of the meanings by Yacob] – the One who is not overcome, Wise in His governing and His doing –."
+   ],
+   "backTranslation": "And Allah made this reinforcement with angels nothing but glad tidings by which He gives you good news, and that your hearts may be at rest and at ease with the promise of Allah to you. \"Triumph comes from nowhere but from the side of Allah, the Overpowering, the All-Wise\" [3:126, translation of the meanings by Yacob] – the One who is not overcome, Wise in His governing and His doing –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:126",
+     "sura": 3,
+     "aya": 126,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Guusha kama timaaddo waxaan aheyn xagga Alle, Adkaadaha, Xakiimka ah",
+     "ar": "وَمَا النَّصْرُ إِلَّا مِنْ عِندِ اللَّهِ الْعَزِيزِ الْحَكِيمِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }

@@ -8960,6 +8960,1008 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:23",
+   "ar": "أرأيت -أيها الرسول- أعجب من حال هؤلاء اليهود الذين أتاهم الله حظا من الكتاب فعلموا أن ما جئت به هو الحق، يُدْعون إلى ما جاء في كتاب الله -وهو القرآن- ليفصل بينهم فيما اختلفوا فيه، فإن لم يوافق أهواءهم يَأْبَ كثير منهم حكم الله؛ لأن من عادتهم الإعراض عن الحق؟",
+   "sentences": [
+    "– መልክተኛው ሆይ – አላህ ከመጽሐፉ ዕድልን የሰጣቸውና ያመጣኸው እውነት መሆኑን ያወቁት የእነዚህ አይሁዶች ሁኔታ ይበልጥ የሚያስደንቅ ነገር አየህን፤ በተለያዩበት ነገር በመካከላቸው ይፈርድ ዘንድ በአላህ መጽሐፍ – እርሱም ቁርኣን ነው – ወደ መጣው ይጠራሉ፤ ዝንባሌዎቻቸውን ካልተስማማ ግን ብዙዎቻቸው የአላህን ፍርድ እምቢ ይላሉ፤",
+    "ከእውነት መሸሽ ልማዳቸው ስለሆነ?"
+   ],
+   "text": "– መልክተኛው ሆይ – አላህ ከመጽሐፉ ዕድልን የሰጣቸውና ያመጣኸው እውነት መሆኑን ያወቁት የእነዚህ አይሁዶች ሁኔታ ይበልጥ የሚያስደንቅ ነገር አየህን፤ በተለያዩበት ነገር በመካከላቸው ይፈርድ ዘንድ በአላህ መጽሐፍ – እርሱም ቁርኣን ነው – ወደ መጣው ይጠራሉ፤ ዝንባሌዎቻቸውን ካልተስማማ ግን ብዙዎቻቸው የአላህን ፍርድ እምቢ ይላሉ፤ ከእውነት መሸሽ ልማዳቸው ስለሆነ?",
+   "backSentences": [
+    "– O Messenger – have you seen anything more wondrous than the state of these Jews whom Allah gave a portion of the Book and who knew that what you brought is the truth; they are called to what came in the Book of Allah – which is the Quran – that it may judge between them in what they differed over; but if it does not agree with their desires, many of them refuse the judgment of Allah;",
+    "because turning away from the truth is their habit?"
+   ],
+   "backTranslation": "– O Messenger – have you seen anything more wondrous than the state of these Jews whom Allah gave a portion of the Book and who knew that what you brought is the truth; they are called to what came in the Book of Allah – which is the Quran – that it may judge between them in what they differed over; but if it does not agree with their desires, many of them refuse the judgment of Allah; because turning away from the truth is their habit?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:24",
+   "ar": "ذلك الانصراف عن الحق سببه اعتقاد فاسد لدى أهل الكتاب؛ بأنهم لن يعذَّبوا إلا أيامًا قليلة، وهذا الاعتقاد أدى إلى جرأتهم على الله واستهانتهم بدينه، واستمرارهم على دينهم الباطل الذي خَدَعوا به أنفسهم.",
+   "sentences": [
+    "ያ ከእውነት መዞር ምክንያቱ በመጽሐፉ ባለቤቶች ዘንድ ያለ የተበላሸ አመለካከት ነው፤",
+    "ጥቂት ቀናትን እንጂ አይቀጡም የሚል፤ ይህም አመለካከት በአላህ ላይ ወደ መድፈራቸውና ሃይማኖቱን ወደ ማቃለላቸው፣ ራሳቸውን ባታለሉበት በከንቱ ሃይማኖታቸው ላይ ወደ መዘውተራቸውም አደረሳቸው።"
+   ],
+   "text": "ያ ከእውነት መዞር ምክንያቱ በመጽሐፉ ባለቤቶች ዘንድ ያለ የተበላሸ አመለካከት ነው፤ ጥቂት ቀናትን እንጂ አይቀጡም የሚል፤ ይህም አመለካከት በአላህ ላይ ወደ መድፈራቸውና ሃይማኖቱን ወደ ማቃለላቸው፣ ራሳቸውን ባታለሉበት በከንቱ ሃይማኖታቸው ላይ ወደ መዘውተራቸውም አደረሳቸው።",
+   "backSentences": [
+    "That turning from the truth is caused by a corrupt belief held by the People of the Book;",
+    "that they will not be punished except for a few days; and this belief led them to boldness against Allah and to making light of His religion, and to persisting in their false religion with which they deceived themselves."
+   ],
+   "backTranslation": "That turning from the truth is caused by a corrupt belief held by the People of the Book; that they will not be punished except for a few days; and this belief led them to boldness against Allah and to making light of His religion, and to persisting in their false religion with which they deceived themselves.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:25",
+   "ar": "فكيف يكون حالهم إذا جمعهم الله ليحاسَبوا في يوم لا شك في وقوعه -وهو يوم القيامة-، وأخذ كل واحد جزاءَ ما اكتسب، وهم لا يظلمون شيئا؟",
+   "sentences": [
+    "አላህ ለምርመራ በመከሰቱ ጥርጥር በሌለበት ቀን – እርሱም የትንሣኤ ቀን ነው – በሰበሰባቸውና እያንዳንዱም የሠራውን ዋጋ በወሰደ ጊዜ ሁኔታቸው እንዴት ይሆናል፤ እነርሱም ምንም የማይበደሉ ሲሆኑ?"
+   ],
+   "text": "አላህ ለምርመራ በመከሰቱ ጥርጥር በሌለበት ቀን – እርሱም የትንሣኤ ቀን ነው – በሰበሰባቸውና እያንዳንዱም የሠራውን ዋጋ በወሰደ ጊዜ ሁኔታቸው እንዴት ይሆናል፤ እነርሱም ምንም የማይበደሉ ሲሆኑ?",
+   "backSentences": [
+    "How will their state be when Allah gathers them to be called to account on a day whose coming is beyond doubt – which is the Day of Resurrection –, and each one takes the recompense of what he earned, while they are not wronged in anything?"
+   ],
+   "backTranslation": "How will their state be when Allah gathers them to be called to account on a day whose coming is beyond doubt – which is the Day of Resurrection –, and each one takes the recompense of what he earned, while they are not wronged in anything?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:26",
+   "ar": "قل -أيها النبي متوجها إلى ربك بالدعاء-: يا مَن لك الملك كلُّه، أنت الذي تمنح الملك والمال والتمكين في الأرض مَن تشاء مِن خلقك، وتسلب الملك ممن تشاء، وتهب العزة في الدنيا والآخرة مَن تشاء، وتجعل الذلَّة على من تشاء، بيدك الخير، إنك -وحدك- على كل شيء قدير. وفي الآية إثبات لصفة اليد لله تعالى على ما يليق به سبحانه.",
+   "sentences": [
+    "– ነቢዩ ሆይ፣ ወደ ጌታህ በጸሎት እየተመለስክ – በል፡- ንግሥና ሁሉ የአንተ የሆነ ሆይ፣ ንግሥናን፣ ገንዘብንና በምድር ላይ መደላደልን ከፍጡራንህ ለምትሻው የምትሰጥ አንተ ነህ፤ ከምትሻውም ንግሥናን ትገፍፋለህ፤ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ክብርን ለምትሻው ትለግሳለህ፤ “የምትሻውንም ሰው ታዋርዳለህ፡፡ መልካም ነገር ሁሉ በእጅህ (በችሎታህ) ነው፤ አንተ በነገሩ ሁሉ ላይ ቻይ ነህና” [ኣሊ ዒምራን 3:26፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – አንተ ብቻህን –።",
+    "በአንቀጹም ውስጥ ለአላህ – ከፍ ያለው – ለእርሱ በሚገባው መልኩ የእጅ ባሕርይ መረጋገጥ አለ፤ ጥራት ይገባው።"
+   ],
+   "text": "– ነቢዩ ሆይ፣ ወደ ጌታህ በጸሎት እየተመለስክ – በል፡- ንግሥና ሁሉ የአንተ የሆነ ሆይ፣ ንግሥናን፣ ገንዘብንና በምድር ላይ መደላደልን ከፍጡራንህ ለምትሻው የምትሰጥ አንተ ነህ፤ ከምትሻውም ንግሥናን ትገፍፋለህ፤ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ክብርን ለምትሻው ትለግሳለህ፤ “የምትሻውንም ሰው ታዋርዳለህ፡፡ መልካም ነገር ሁሉ በእጅህ (በችሎታህ) ነው፤ አንተ በነገሩ ሁሉ ላይ ቻይ ነህና” [ኣሊ ዒምራን 3:26፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – አንተ ብቻህን –። በአንቀጹም ውስጥ ለአላህ – ከፍ ያለው – ለእርሱ በሚገባው መልኩ የእጅ ባሕርይ መረጋገጥ አለ፤ ጥራት ይገባው።",
+   "backSentences": [
+    "– O Prophet, turning to your Lord in supplication – say: O You to whom all sovereignty belongs, You are the one who grants sovereignty, wealth and establishment in the land to whom You will of Your creatures; and You strip sovereignty from whom You will; and You bestow honour in this world and the Hereafter on whom You will; \"And You humble whomever You wish. All good things are in Your hand (in Your power); for You are capable over everything\" [3:26, translation of the meanings by Sadiq] – You alone –.",
+    "And in the ayah is the affirmation of the attribute of the hand for Allah – the Exalted – as befits Him; glory be to Him."
+   ],
+   "backTranslation": "– O Prophet, turning to your Lord in supplication – say: O You to whom all sovereignty belongs, You are the one who grants sovereignty, wealth and establishment in the land to whom You will of Your creatures; and You strip sovereignty from whom You will; and You bestow honour in this world and the Hereafter on whom You will; \"And You humble whomever You wish. All good things are in Your hand (in Your power); for You are capable over everything\" [3:26, translation of the meanings by Sadiq] – You alone –. And in the ayah is the affirmation of the attribute of the hand for Allah – the Exalted – as befits Him; glory be to Him.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:26",
+     "sura": 3,
+     "aya": 26,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "የምትሻውንም ሰው ታዋርዳለህ፡፡ መልካም ነገር ሁሉ በእጅህ (በችሎታህ) ነው፤ አንተ በነገሩ ሁሉ ላይ ቻይ ነህና",
+     "ar": "وَتُذِلُّ مَن تَشَاءُ ۖ بِيَدِكَ الْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:27",
+   "ar": "ومن دلائل قدرتك أنك تُدخل الليل في النهار، وتُدخل النهار في الليل، فيطول هذا ويقصر ذاك، وتُخرج الحي من الميت الذي لا حياة فيه، كإخراج الزرع من الحب، والمؤمن من الكافر، وتُخرج الميت من الحي كإخراج البيض من الدجاج، وترزق من تشاء مَن خلقك بغير حساب.",
+   "sentences": [
+    "ከችሎታህ ማስረጃዎችም፡- ሌሊቱን በቀን ውስጥ ማስገባትህ፣ ቀኑንም በሌሊት ውስጥ ማስገባትህ ነው፤ ይህ ይረዝማል፣ ያም ያጥራል፤ ሕያውን ሕይወት ከሌለበት ሙት ታወጣለህ፤ ቡቃያን ከፍሬ፣ አማኝንም ከከሓዲ እንደማውጣት፤ ሙትንም ከሕያው ታወጣለህ፤ እንቁላልን ከዶሮ እንደማውጣት፤ ከፍጡራንህም ለምትሻው ያለ ግምት ትሰጣለህ።"
+   ],
+   "text": "ከችሎታህ ማስረጃዎችም፡- ሌሊቱን በቀን ውስጥ ማስገባትህ፣ ቀኑንም በሌሊት ውስጥ ማስገባትህ ነው፤ ይህ ይረዝማል፣ ያም ያጥራል፤ ሕያውን ሕይወት ከሌለበት ሙት ታወጣለህ፤ ቡቃያን ከፍሬ፣ አማኝንም ከከሓዲ እንደማውጣት፤ ሙትንም ከሕያው ታወጣለህ፤ እንቁላልን ከዶሮ እንደማውጣት፤ ከፍጡራንህም ለምትሻው ያለ ግምት ትሰጣለህ።",
+   "backSentences": [
+    "And among the proofs of Your power: that You make the night enter into the day, and make the day enter into the night; this lengthens and that shortens; You bring the living out of the dead in which there is no life, as bringing the crop out of the seed, and the believer out of the disbeliever; and You bring the dead out of the living, as bringing the egg out of the hen; and You provide for whom You will of Your creatures without reckoning."
+   ],
+   "backTranslation": "And among the proofs of Your power: that You make the night enter into the day, and make the day enter into the night; this lengthens and that shortens; You bring the living out of the dead in which there is no life, as bringing the crop out of the seed, and the believer out of the disbeliever; and You bring the dead out of the living, as bringing the egg out of the hen; and You provide for whom You will of Your creatures without reckoning.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:28",
+   "ar": "ينهى الله المؤمنين أن يتخذوا الكافرين أولياء بالمحبة والنصرة من دون المؤمنين، ومَن يتولهم فقد برِئ من الله، والله برِيء منه، إلا أن تكونوا ضعافًا خائفين فقد رخَّص الله لكم في مهادنتهم اتقاء لشرهم، حتى تقوى شوكتكم، ويحذركم الله نفسه، فاتقوه وخافوه. وإلى الله وحده رجوع الخلائق للحساب والجزاء.",
+   "sentences": [
+    "አላህ ምእምናንን ከምእምናን ሌላ ከሓዲዎችን በውዴታና በእርዳታ ወዳጆች አድርገው እንዳይይዙ ይከለክላቸዋል፤ የሚወዳጃቸውም ሰው ከአላህ ተለየ፤ አላህም ከእርሱ የጠራ ነው፤ ደካሞችና ፈሪዎች ብትሆኑ እንጂ፤ ያን ጊዜ ኃይላችሁ እስኪጠነክር ድረስ ክፋታቸውን ለመጠበቅ ከእነርሱ ጋር እንድትታረቁ አላህ ፈቅዶላችኋል፤ አላህም ነፍሱን ያስጠነቅቃችኋል፤ ስለዚህ ፍሩት፣ ተጠንቀቁትም።",
+    "የፍጡራን መመለሻም ለምርመራና ለምንዳ ወደ አላህ ብቻ ነው።"
+   ],
+   "text": "አላህ ምእምናንን ከምእምናን ሌላ ከሓዲዎችን በውዴታና በእርዳታ ወዳጆች አድርገው እንዳይይዙ ይከለክላቸዋል፤ የሚወዳጃቸውም ሰው ከአላህ ተለየ፤ አላህም ከእርሱ የጠራ ነው፤ ደካሞችና ፈሪዎች ብትሆኑ እንጂ፤ ያን ጊዜ ኃይላችሁ እስኪጠነክር ድረስ ክፋታቸውን ለመጠበቅ ከእነርሱ ጋር እንድትታረቁ አላህ ፈቅዶላችኋል፤ አላህም ነፍሱን ያስጠነቅቃችኋል፤ ስለዚህ ፍሩት፣ ተጠንቀቁትም። የፍጡራን መመለሻም ለምርመራና ለምንዳ ወደ አላህ ብቻ ነው።",
+   "backSentences": [
+    "Allah forbids the believers to take the disbelievers as allies in love and support rather than the believers; and whoever befriends them has parted from Allah, and Allah is free of him; unless you are weak and afraid: then Allah has permitted you to make truce with them to guard against their evil, until your strength grows; and Allah warns you of Himself, so fear Him and beware of Him.",
+    "And to Allah alone is the return of the creatures for the reckoning and the recompense."
+   ],
+   "backTranslation": "Allah forbids the believers to take the disbelievers as allies in love and support rather than the believers; and whoever befriends them has parted from Allah, and Allah is free of him; unless you are weak and afraid: then Allah has permitted you to make truce with them to guard against their evil, until your strength grows; and Allah warns you of Himself, so fear Him and beware of Him. And to Allah alone is the return of the creatures for the reckoning and the recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:29",
+   "ar": "قل -أيها النبي- للمؤمنين: إن تكتموا ما استقر في قلوبكم من موالاة الكافرين ونصرتهم أو تظهروا ذلك لا يَخْفَ على الله منه شيء، فإنَّ علمه محيط بكل ما في السماوات وما في الأرض، وله القدرة التامة على كل شيء.",
+   "sentences": [
+    "– ነቢዩ ሆይ – ለምእምናን በላቸው፡- ከከሓዲዎች ጋር መወዳጀትንና እነርሱን መርዳትን በልቦቻችሁ ውስጥ የረጋውን ብትደብቁ ወይም ብትገልጹት ከእርሱ ምንም ነገር በአላህ ላይ አይሰወርም፤ ዕውቀቱ “በሰማያት ያለውንና በምድርም ያለውን” [ኣሊ ዒምራን 3:29፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] ሁሉ የከበበ ነውና፤ በነገር ሁሉ ላይም ሙሉ ችሎታ አለው።"
+   ],
+   "text": "– ነቢዩ ሆይ – ለምእምናን በላቸው፡- ከከሓዲዎች ጋር መወዳጀትንና እነርሱን መርዳትን በልቦቻችሁ ውስጥ የረጋውን ብትደብቁ ወይም ብትገልጹት ከእርሱ ምንም ነገር በአላህ ላይ አይሰወርም፤ ዕውቀቱ “በሰማያት ያለውንና በምድርም ያለውን” [ኣሊ ዒምራን 3:29፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] ሁሉ የከበበ ነውና፤ በነገር ሁሉ ላይም ሙሉ ችሎታ አለው።",
+   "backSentences": [
+    "– O Prophet – say to the believers: If you hide what has settled in your hearts of befriending the disbelievers and supporting them, or show it, nothing of it is hidden from Allah; for His knowledge encompasses all \"whatever is within the heavens, and whatever is on earth\" [3:29, translation of the meanings by Sadiq]; and He has full power over everything."
+   ],
+   "backTranslation": "– O Prophet – say to the believers: If you hide what has settled in your hearts of befriending the disbelievers and supporting them, or show it, nothing of it is hidden from Allah; for His knowledge encompasses all \"whatever is within the heavens, and whatever is on earth\" [3:29, translation of the meanings by Sadiq]; and He has full power over everything.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:29",
+     "sura": 3,
+     "aya": 29,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "በሰማያት ያለውንና በምድርም ያለውን",
+     "ar": "مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:30",
+   "ar": "وفي يوم القيامة يوم الجزاء تجد كل نفس ما عملت من خير ينتظرها موفرًا لتُجزَى به، وما عملت من عمل سيِّئ تجده في انتظارها أيضًا، فتتمنى لو أن بينها وبين هذا العمل زمنًا بعيدًا. فاستعدوا لهذا اليوم، وخافوا بطش الإله الجبار. ومع شدَّة عقابه فإنه سبحانه رءوف بالعباد.",
+   "sentences": [
+    "በትንሣኤ ቀን – የምንዳ ቀን – “ነፍስ ሁሉ ከመልካም ነገር የሠራችውን የቀረበ ኾኖ የምታገኝበትን ቀን” [ኣሊ ዒምራን 3:30፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – እንድትመነዳበት ተሟልቶ ይጠብቃታል –፤ ከመጥፎ ሥራም የሠራችውን እንደዚሁ ሲጠብቃት ታገኘዋለች፤ በእርሷና በዚህ ሥራ መካከል የራቀ ጊዜ በኖረ ኖሮ ትመኛለች።",
+    "ስለዚህ ለዚህ ቀን ተዘጋጁ፤ የኃያሉን አምላክ ብርቱ ቅጣት ፍሩ።",
+    "ከቅጣቱ ብርቱነት ጋር እርሱ – ጥራት ይገባው – ለባሮች ርኅሩኅ ነው።"
+   ],
+   "text": "በትንሣኤ ቀን – የምንዳ ቀን – “ነፍስ ሁሉ ከመልካም ነገር የሠራችውን የቀረበ ኾኖ የምታገኝበትን ቀን” [ኣሊ ዒምራን 3:30፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – እንድትመነዳበት ተሟልቶ ይጠብቃታል –፤ ከመጥፎ ሥራም የሠራችውን እንደዚሁ ሲጠብቃት ታገኘዋለች፤ በእርሷና በዚህ ሥራ መካከል የራቀ ጊዜ በኖረ ኖሮ ትመኛለች። ስለዚህ ለዚህ ቀን ተዘጋጁ፤ የኃያሉን አምላክ ብርቱ ቅጣት ፍሩ። ከቅጣቱ ብርቱነት ጋር እርሱ – ጥራት ይገባው – ለባሮች ርኅሩኅ ነው።",
+   "backSentences": [
+    "On the Day of Resurrection – the day of recompense – \"the day on which every soul finds what it did of good brought near\" [3:30, translation of the meanings by Sadiq] – it waits for it in full, that it may be recompensed by it –; and what it did of evil deeds it finds likewise waiting for it; it will wish that there were a far span of time between itself and that deed.",
+    "So prepare for this day, and fear the severe assault of the Mighty God.",
+    "And with the severity of His punishment He – glory be to Him – is kind to the servants."
+   ],
+   "backTranslation": "On the Day of Resurrection – the day of recompense – \"the day on which every soul finds what it did of good brought near\" [3:30, translation of the meanings by Sadiq] – it waits for it in full, that it may be recompensed by it –; and what it did of evil deeds it finds likewise waiting for it; it will wish that there were a far span of time between itself and that deed. So prepare for this day, and fear the severe assault of the Mighty God. And with the severity of His punishment He – glory be to Him – is kind to the servants.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:30",
+     "sura": 3,
+     "aya": 30,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ነፍስ ሁሉ ከመልካም ነገር የሠራችውን የቀረበ ኾኖ የምታገኝበትን ቀን",
+     "ar": "يَوْمَ تَجِدُ كُلُّ نَفْسٍ مَّا عَمِلَتْ مِنْ خَيْرٍ مُّحْضَرًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:31",
+   "ar": "قل -أيها الرسول-: إن كنتم تحبون الله حقا فاتبعوني وآمنوا بي ظاهرًا وباطنًا، يحببكم الله، ويمحُ ذنوبكم، فإنه غفور لذنوب عباده المؤمنين، رحيم بهم. وهذه الآية الكريمة حاكمة على كل من ادعى محبة الله -تعالى- وليس متبعًا لنبيه محمد صلى الله عيه وسلم حق الاتباع، مطيعًا له في أمره ونهيه، فإنه كاذب في دعواه حتى يتابع الرسول صلى الله عليه وسلم حق الاتباع.",
+   "sentences": [
+    "– መልክተኛው ሆይ – በላቸው፡- “አላህን የምትወዱ እንደኾናችሁ ተከተሉኝ” [ኣሊ ዒምራን 3:31፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በእውነት የምትወዱት ከሆናችሁ –፤ በግልጽም በስውርም በእኔ እመኑ፤ አላህ ይወዳችኋል፤ ኃጢአቶቻችሁንም ያብሳል፤ እርሱ ለምእምናን ባሮቹ ኃጢአቶች መሓሪ፣ ለእነርሱም አዛኝ ነውና።",
+    "ይህች የተከበረች አንቀጽ የአላህን – ከፍ ያለው – ውዴታ የሚሞግትና ነቢዩን ሙሐመድ ﷺ በትክክለኛ መከተል የማይከተል፣ በትእዛዙና በክልከላውም የማይታዘዘውን ሁሉ የምትፈርድበት ናት፤ መልክተኛውን ﷺ በትክክለኛ መከተል እስኪከተል ድረስ በሙግቱ ውሸታም ነውና።"
+   ],
+   "text": "– መልክተኛው ሆይ – በላቸው፡- “አላህን የምትወዱ እንደኾናችሁ ተከተሉኝ” [ኣሊ ዒምራን 3:31፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በእውነት የምትወዱት ከሆናችሁ –፤ በግልጽም በስውርም በእኔ እመኑ፤ አላህ ይወዳችኋል፤ ኃጢአቶቻችሁንም ያብሳል፤ እርሱ ለምእምናን ባሮቹ ኃጢአቶች መሓሪ፣ ለእነርሱም አዛኝ ነውና። ይህች የተከበረች አንቀጽ የአላህን – ከፍ ያለው – ውዴታ የሚሞግትና ነቢዩን ሙሐመድ ﷺ በትክክለኛ መከተል የማይከተል፣ በትእዛዙና በክልከላውም የማይታዘዘውን ሁሉ የምትፈርድበት ናት፤ መልክተኛውን ﷺ በትክክለኛ መከተል እስኪከተል ድረስ በሙግቱ ውሸታም ነውና።",
+   "backSentences": [
+    "– O Messenger – say: \"If you are ones who love Allah, follow me\" [3:31, translation of the meanings by Sadiq] – if you truly love Him –; and believe in me outwardly and inwardly; Allah will love you, and wipe out your sins; for He is Forgiving of the sins of His believing servants, and Merciful to them.",
+    "This noble ayah is a judgment upon everyone who claims love of Allah – the Exalted – and does not follow His Prophet Muhammad ﷺ as he truly should be followed, obeying him in his command and his prohibition; for he is a liar in his claim until he follows the Messenger ﷺ as he truly should be followed."
+   ],
+   "backTranslation": "– O Messenger – say: \"If you are ones who love Allah, follow me\" [3:31, translation of the meanings by Sadiq] – if you truly love Him –; and believe in me outwardly and inwardly; Allah will love you, and wipe out your sins; for He is Forgiving of the sins of His believing servants, and Merciful to them. This noble ayah is a judgment upon everyone who claims love of Allah – the Exalted – and does not follow His Prophet Muhammad ﷺ as he truly should be followed, obeying him in his command and his prohibition; for he is a liar in his claim until he follows the Messenger ﷺ as he truly should be followed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:31",
+     "sura": 3,
+     "aya": 31,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህን የምትወዱ እንደኾናችሁ ተከተሉኝ",
+     "ar": "إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي",
+     "edge": "قُلْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:32",
+   "ar": "قل -أيها الرسول-: أطيعوا الله باتباع كتابه، وأطيعوا الرسول باتباع سنته في حياته وبعد مماته، فإن هم أعرضوا عنك، وأصروا على ما هم عليه مِن كفر وضلال، فليسوا أهلا لمحبة الله؛ فإن الله لا يحب الكافرين.",
+   "sentences": [
+    "– መልክተኛው ሆይ – በላቸው፡- መጽሐፉን በመከተል አላህን ታዘዙ፤ በሕይወቱም ከሞቱም በኋላ ሱናውን በመከተል መልክተኛውን ታዘዙ፤ ከአንተ ቢዞሩና ባሉበት ክህደትና ጥመት ላይ ቢዘወትሩ ለአላህ ውዴታ ብቁ አይደሉም፤",
+    "አላህ ከሓዲዎችን አይወድምና።"
+   ],
+   "text": "– መልክተኛው ሆይ – በላቸው፡- መጽሐፉን በመከተል አላህን ታዘዙ፤ በሕይወቱም ከሞቱም በኋላ ሱናውን በመከተል መልክተኛውን ታዘዙ፤ ከአንተ ቢዞሩና ባሉበት ክህደትና ጥመት ላይ ቢዘወትሩ ለአላህ ውዴታ ብቁ አይደሉም፤ አላህ ከሓዲዎችን አይወድምና።",
+   "backSentences": [
+    "– O Messenger – say: Obey Allah by following His Book, and obey the Messenger by following his Sunnah in his life and after his death; and if they turn away from you and persist in the disbelief and error they are in, they are not worthy of the love of Allah;",
+    "for Allah does not love the disbelievers."
+   ],
+   "backTranslation": "– O Messenger – say: Obey Allah by following His Book, and obey the Messenger by following his Sunnah in his life and after his death; and if they turn away from you and persist in the disbelief and error they are in, they are not worthy of the love of Allah; for Allah does not love the disbelievers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:33",
+   "ar": "إن الله اختار آدم ونوحًا وآل إبراهيم وآل عمران، وجعلهم أفضل أهل زمانهم.",
+   "sentences": [
+    "አላህ “አደምን፣ ኑሕንም፣ የኢብራሂምንም ቤተሰብ፣ የዒምራንንም ቤተሰብ” [ኣሊ ዒምራን 3:33፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] መረጠ፤ በዘመናቸውም ሰዎች ላይ በላጮች አደረጋቸው።"
+   ],
+   "text": "አላህ “አደምን፣ ኑሕንም፣ የኢብራሂምንም ቤተሰብ፣ የዒምራንንም ቤተሰብ” [ኣሊ ዒምራን 3:33፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] መረጠ፤ በዘመናቸውም ሰዎች ላይ በላጮች አደረጋቸው።",
+   "backSentences": [
+    "Allah chose \"Adam, and Nuh, and the household of Ibrahim, and the household of 'Imran\" [3:33, translation of the meanings by Sadiq], and made them the best of the people of their time."
+   ],
+   "backTranslation": "Allah chose \"Adam, and Nuh, and the household of Ibrahim, and the household of 'Imran\" [3:33, translation of the meanings by Sadiq], and made them the best of the people of their time.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:33",
+     "sura": 3,
+     "aya": 33,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አደምን፣ ኑሕንም፣ የኢብራሂምንም ቤተሰብ፣ የዒምራንንም ቤተሰብ",
+     "ar": "آدَمَ وَنُوحًا وَآلَ إِبْرَاهِيمَ وَآلَ عِمْرَانَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:34",
+   "ar": "هؤلاء الأنبياء والرسل سلسلة طُهْر متواصلة في الإخلاص لله وتوحيده والعمل بوحيه. والله سميع لأقوال عباده، عليم بأفعالهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "እነዚህ ነቢያትና መልክተኞች ለአላህ በማጥራት፣ በአንድነቱና በወሕዩ በመሥራት የተያያዘ የንጽሕና ሰንሰለት ናቸው።",
+    "አላህም የባሮቹን ንግግሮች ሰሚ፣ ሥራዎቻቸውን ዐዋቂ ነው፤ በዚያም ላይ ይመነዳቸዋል።"
+   ],
+   "text": "እነዚህ ነቢያትና መልክተኞች ለአላህ በማጥራት፣ በአንድነቱና በወሕዩ በመሥራት የተያያዘ የንጽሕና ሰንሰለት ናቸው። አላህም የባሮቹን ንግግሮች ሰሚ፣ ሥራዎቻቸውን ዐዋቂ ነው፤ በዚያም ላይ ይመነዳቸዋል።",
+   "backSentences": [
+    "These Prophets and Messengers are a continuous chain of purity in sincerity to Allah, His oneness and acting upon His revelation.",
+    "And Allah hears the sayings of His servants and knows their deeds, and He will recompense them for that."
+   ],
+   "backTranslation": "These Prophets and Messengers are a continuous chain of purity in sincerity to Allah, His oneness and acting upon His revelation. And Allah hears the sayings of His servants and knows their deeds, and He will recompense them for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:35",
+   "ar": "اذكر -أيها الرسول- ما كان من أمر مريم وأمها وابنها عيسى عليه السلام؛ لتردَّ بذلك على من ادعوا أُلوهية عيسى أو بنوَّته لله سبحانه، إذ قالت امرأة عمران حين حملت: يا ربِّ إني جعلت لك ما في بطني خالصا لك، لخدمة \"بيت المقدس\"، فتقبَّل مني؛ إنك أنت وحدك السميع لدعائي، العليم بنيتي.",
+   "sentences": [
+    "– መልክተኛው ሆይ – የመርየምን፣ የእናቷንና የልጇን የዒሳን ዐለይሂ ሰላም ጉዳይ አስታውስ፤",
+    "በዚህም የዒሳን አምላክነት ወይም የአላህ – ጥራት ይገባው – ልጅነቱን የሞገቱትን ትመልስ ዘንድ ነው፤ የዒምራን ሚስት ባረገዘች ጊዜ እንዲህ አለች፡- ጌታዬ ሆይ፣ በሆዴ ውስጥ ያለውን ለበይተል መቅዲስ አገልግሎት ለአንተ ብቻ የጠራ አደረግሁልህ፤ “ከእኔም ተቀበል” [ኣሊ ዒምራን 3:35፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤",
+    "“አንተ ሰሚው ዐዋቂው ነህና” [ኣሊ ዒምራን 3:35፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – አንተ ብቻህን ጸሎቴን ሰሚ፣ ኒያዬን ዐዋቂ ነህ –።"
+   ],
+   "text": "– መልክተኛው ሆይ – የመርየምን፣ የእናቷንና የልጇን የዒሳን ዐለይሂ ሰላም ጉዳይ አስታውስ፤ በዚህም የዒሳን አምላክነት ወይም የአላህ – ጥራት ይገባው – ልጅነቱን የሞገቱትን ትመልስ ዘንድ ነው፤ የዒምራን ሚስት ባረገዘች ጊዜ እንዲህ አለች፡- ጌታዬ ሆይ፣ በሆዴ ውስጥ ያለውን ለበይተል መቅዲስ አገልግሎት ለአንተ ብቻ የጠራ አደረግሁልህ፤ “ከእኔም ተቀበል” [ኣሊ ዒምራን 3:35፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ “አንተ ሰሚው ዐዋቂው ነህና” [ኣሊ ዒምራን 3:35፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – አንተ ብቻህን ጸሎቴን ሰሚ፣ ኒያዬን ዐዋቂ ነህ –።",
+   "backSentences": [
+    "– O Messenger – remember the affair of Maryam, her mother and her son 'Isa, peace be upon him;",
+    "so that by it you answer those who claimed the divinity of 'Isa or his sonship to Allah – glory be to Him –; when the wife of 'Imran conceived, she said: My Lord, I have made what is in my womb purely Yours, for the service of Bayt al-Maqdis; \"and accept from me\" [3:35, translation of the meanings by Sadiq];",
+    "\"for You are the Hearer, the Knower\" [3:35, translation of the meanings by Sadiq] – You alone hear my supplication and know my intention –."
+   ],
+   "backTranslation": "– O Messenger – remember the affair of Maryam, her mother and her son 'Isa, peace be upon him; so that by it you answer those who claimed the divinity of 'Isa or his sonship to Allah – glory be to Him –; when the wife of 'Imran conceived, she said: My Lord, I have made what is in my womb purely Yours, for the service of Bayt al-Maqdis; \"and accept from me\" [3:35, translation of the meanings by Sadiq]; \"for You are the Hearer, the Knower\" [3:35, translation of the meanings by Sadiq] – You alone hear my supplication and know my intention –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:35",
+     "sura": 3,
+     "aya": 35,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ከእኔም ተቀበል",
+     "ar": "فَتَقَبَّلْ مِنِّي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:35",
+     "sura": 3,
+     "aya": 35,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አንተ ሰሚው ዐዋቂው ነህና",
+     "ar": "إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:36",
+   "ar": "فلما تمَّ حملها ووضعت مولودها قالت: ربِّ إني وضعتها أنثى لا تصلح للخدمة في \"بيت المقدس\" -والله أعلم بما وضَعَتْ، وسوف يجعل الله لها شأنًا- وقالت: وليس الذكر الذي أردت للخدمة كالأنثى في ذلك؛ لأن الذكر أقوى على الخدمة وأقْوَم بها، وإني سمَّيتها مريم، وإني حصَّنتها بك هي وذريَّتها من الشيطان المطرود من رحمتك.",
+   "sentences": [
+    "“በወለደቻትም ጊዜ፡- «ጌታዬ ሆይ! እኔ ሴት ኾና ወለድኋት፡፡»” [ኣሊ ዒምራን 3:36፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – እርግዝናዋ ተፈጽሞ ልጇን በወለደች ጊዜ፤ ሴቷ በበይተል መቅዲስ ለአገልግሎት የማትበጅ ናት –፤ – አላህ እርሷ የወለደችውን ይበልጥ ያውቃል፤ አላህም ለእርሷ ታላቅ ደረጃ ያደርግላታል –፤ አለችም፡- ለአገልግሎት የፈለግሁት ወንድ በዚያ እንደ ሴቷ አይደለም፤",
+    "ወንዱ ለአገልግሎቱ ይበልጥ ብርቱና ይበልጥ ተስማሚ ነውና፤ እኔም መርየም ብዬ ሰየምኋት፤ እርሷንም ዘሮቿንም ከእዝነትህ ከተባረረው ሰይጣን በአንተ አጠበቅኋቸው።"
+   ],
+   "text": "“በወለደቻትም ጊዜ፡- «ጌታዬ ሆይ! እኔ ሴት ኾና ወለድኋት፡፡»” [ኣሊ ዒምራን 3:36፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – እርግዝናዋ ተፈጽሞ ልጇን በወለደች ጊዜ፤ ሴቷ በበይተል መቅዲስ ለአገልግሎት የማትበጅ ናት –፤ – አላህ እርሷ የወለደችውን ይበልጥ ያውቃል፤ አላህም ለእርሷ ታላቅ ደረጃ ያደርግላታል –፤ አለችም፡- ለአገልግሎት የፈለግሁት ወንድ በዚያ እንደ ሴቷ አይደለም፤ ወንዱ ለአገልግሎቱ ይበልጥ ብርቱና ይበልጥ ተስማሚ ነውና፤ እኔም መርየም ብዬ ሰየምኋት፤ እርሷንም ዘሮቿንም ከእዝነትህ ከተባረረው ሰይጣን በአንተ አጠበቅኋቸው።",
+   "backSentences": [
+    "\"And at the time she bore her: 'O my Lord, I, she was a female when I bore her.'\" [3:36, translation of the meanings by Sadiq] – when her pregnancy was complete and she gave birth to her child; a female is not fit for service in Bayt al-Maqdis –; – and Allah knows better what she bore; and Allah will give her a great standing –; and she said: The male I wanted for the service is not like the female in that;",
+    "for the male is stronger for the service and better suited to it; and I have named her Maryam, and I have protected her and her offspring by You from Satan, driven away from Your mercy."
+   ],
+   "backTranslation": "\"And at the time she bore her: 'O my Lord, I, she was a female when I bore her.'\" [3:36, translation of the meanings by Sadiq] – when her pregnancy was complete and she gave birth to her child; a female is not fit for service in Bayt al-Maqdis –; – and Allah knows better what she bore; and Allah will give her a great standing –; and she said: The male I wanted for the service is not like the female in that; for the male is stronger for the service and better suited to it; and I have named her Maryam, and I have protected her and her offspring by You from Satan, driven away from Your mercy.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:36",
+     "sura": 3,
+     "aya": 36,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "በወለደቻትም ጊዜ፡- «ጌታዬ ሆይ! እኔ ሴት ኾና ወለድኋት፡፡»",
+     "ar": "فَلَمَّا وَضَعَتْهَا قَالَتْ رَبِّ إِنِّي وَضَعْتُهَا أُنثَىٰ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:37",
+   "ar": "فاستجاب الله دعاءها وقبل منها نَذْرها أحسن قَبول، وتولَّى ابنتها مريم بالرعاية فأنبتها نباتًا حسنًا، ويسَّر الله لها زكريا عليه السلام كافلا فأسكنها في مكان عبادته، وكان كلَّما دخل عليها هذا المكان وجد عندها رزقًا هنيئًا معدّاً قال: يا مريم من أين لكِ هذا الرزق الطيب؟ قالت: هو رزق من عند الله. إن الله -بفضله- يرزق مَن يشاء مِن خلقه بغير حساب.",
+   "sentences": [
+    "አላህም ጸሎቷን ተቀበለ፤ ስለቷንም በጣም መልካም በሆነ አቀባበል ተቀበላት፤ ልጇን መርየምንም በእንክብካቤ ያዛት፤ መልካም አድርጎም አሳደጋት፤ አላህም ዘከሪያን ዐለይሂ ሰላም አሳዳጊ አድርጎ አገራላት፤ በአምልኮ ቦታውም አኖራት፤ ወደዚያ ቦታ በእርሷ ላይ በገባ ቁጥር “እርስዋ ዘንድ ሲሳይን አገኘ፡፡ «መርየም ሆይ! ይህ ለአንቺ ከየት ነው” [ኣሊ ዒምራን 3:37፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – የተዘጋጀ ጣፋጭ ሲሳይ አገኘ፤ ይህ መልካም ሲሳይ ከየት ነው –?",
+    "እርሷም፡- “እርሱ ከአላህ ዘንድ ነው” [ኣሊ ዒምራን 3:37፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ሲሳይ ነው – አለች።",
+    "“አላህ ለሚሻው ሰው ሲሳዩን ያለ ድካም ይሰጣል” [ኣሊ ዒምራን 3:37፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በችሮታው፣ ከፍጡራኑ –።"
+   ],
+   "text": "አላህም ጸሎቷን ተቀበለ፤ ስለቷንም በጣም መልካም በሆነ አቀባበል ተቀበላት፤ ልጇን መርየምንም በእንክብካቤ ያዛት፤ መልካም አድርጎም አሳደጋት፤ አላህም ዘከሪያን ዐለይሂ ሰላም አሳዳጊ አድርጎ አገራላት፤ በአምልኮ ቦታውም አኖራት፤ ወደዚያ ቦታ በእርሷ ላይ በገባ ቁጥር “እርስዋ ዘንድ ሲሳይን አገኘ፡፡ «መርየም ሆይ! ይህ ለአንቺ ከየት ነው” [ኣሊ ዒምራን 3:37፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – የተዘጋጀ ጣፋጭ ሲሳይ አገኘ፤ ይህ መልካም ሲሳይ ከየት ነው –? እርሷም፡- “እርሱ ከአላህ ዘንድ ነው” [ኣሊ ዒምራን 3:37፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ሲሳይ ነው – አለች። “አላህ ለሚሻው ሰው ሲሳዩን ያለ ድካም ይሰጣል” [ኣሊ ዒምራን 3:37፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በችሮታው፣ ከፍጡራኑ –።",
+   "backSentences": [
+    "And Allah answered her supplication; and He accepted her vow with the best acceptance; and He took her daughter Maryam into His care; and He raised her well; and Allah made Zakariyya, peace be upon him, easy for her as a guardian; and he lodged her in his place of worship; every time he entered upon her in that place \"he came upon sustenance beside her. 'Maryam, where does this come to you from'\" [3:37, translation of the meanings by Sadiq] – he found wholesome provision made ready; where is this good provision from –?",
+    "She said: \"That, it comes from with Allah\" [3:37, translation of the meanings by Sadiq] – it is provision –.",
+    "\"Allah grants His provision to whom He wishes without toil\" [3:37, translation of the meanings by Sadiq] – by His grace, of His creatures –."
+   ],
+   "backTranslation": "And Allah answered her supplication; and He accepted her vow with the best acceptance; and He took her daughter Maryam into His care; and He raised her well; and Allah made Zakariyya, peace be upon him, easy for her as a guardian; and he lodged her in his place of worship; every time he entered upon her in that place \"he came upon sustenance beside her. 'Maryam, where does this come to you from'\" [3:37, translation of the meanings by Sadiq] – he found wholesome provision made ready; where is this good provision from –? She said: \"That, it comes from with Allah\" [3:37, translation of the meanings by Sadiq] – it is provision –. \"Allah grants His provision to whom He wishes without toil\" [3:37, translation of the meanings by Sadiq] – by His grace, of His creatures –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:37",
+     "sura": 3,
+     "aya": 37,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እርስዋ ዘንድ ሲሳይን አገኘ፡፡ «መርየም ሆይ! ይህ ለአንቺ ከየት ነው",
+     "ar": "وَجَدَ عِندَهَا رِزْقًا ۖ قَالَ يَا مَرْيَمُ أَنَّىٰ لَكِ هَٰذَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:37",
+     "sura": 3,
+     "aya": 37,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እርሱ ከአላህ ዘንድ ነው",
+     "ar": "هُوَ مِنْ عِندِ اللَّهِ",
+     "edge": "قَالَتْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:37",
+     "sura": 3,
+     "aya": 37,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህ ለሚሻው ሰው ሲሳዩን ያለ ድካም ይሰጣል",
+     "ar": "إِنَّ اللَّهَ يَرْزُقُ مَن يَشَاءُ بِغَيْرِ حِسَابٍ",
+     "span": true
+    }
+   ],
+   "hadithExceptions": [
+    {
+     "run": "من أين لك هذا",
+     "reason": "the Muyassar's own words for the question of ayah 3:37 (أنى لك هذا), asked by Zakariyya of Maryam about the provision found with her; HadeethEnc 6033 has these words in another question, but nothing here is its saying (as so, ms and de)"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:38",
+   "ar": "عندما رأى زكريا ما أكرم الله به مريم مِن رزقه وفضله توجه إلى ربه قائلا يا ربِّ أعطني من عندك ولدًا صالحًا مباركًا، إنك سميع الدعاء لمن دعاك.",
+   "sentences": [
+    "ዘከሪያ አላህ መርየምን በሲሳዩና በችሮታው ያከበራትን ባየ ጊዜ፡- ጌታዬ ሆይ፣ ከአንተ የሆነ መልካምና የተባረከ ልጅን ለግሰኝ፤ አንተ ለለመነህ ጸሎትን ሰሚ ነህና እያለ ወደ ጌታው ዞረ።"
+   ],
+   "text": "ዘከሪያ አላህ መርየምን በሲሳዩና በችሮታው ያከበራትን ባየ ጊዜ፡- ጌታዬ ሆይ፣ ከአንተ የሆነ መልካምና የተባረከ ልጅን ለግሰኝ፤ አንተ ለለመነህ ጸሎትን ሰሚ ነህና እያለ ወደ ጌታው ዞረ።",
+   "backSentences": [
+    "When Zakariyya saw how Allah had honoured Maryam with His provision and His grace, he turned to his Lord saying: My Lord, grant me from Yourself a righteous and blessed child; for You hear the supplication of whoever calls on You."
+   ],
+   "backTranslation": "When Zakariyya saw how Allah had honoured Maryam with His provision and His grace, he turned to his Lord saying: My Lord, grant me from Yourself a righteous and blessed child; for You hear the supplication of whoever calls on You.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:39",
+   "ar": "فنادته الملائكة وهو واقف بين يدي الله في مكان صلاته يدعوه: أن الله يخبرك بخبر يسرُّك، وهو أنك سترزق بولد اسمه يحيى، يُصَدِّق بكلمة من الله -وهو عيسى ابن مريم عليه السلام-، ويكون يحيى سيدًا في قومه، له المكانة والمنزلة العالية، وحصورًا لا يأتي الذنوب والشهوات الضارة، ويكون نبيّاً من الصالحين الذين بلغوا في الصَّلاح ذروته.",
+   "sentences": [
+    "እርሱም በሶላቱ ቦታ በአላህ ፊት ቆሞ እየለመነው ሳለ መላእክት ጠሩት፡- አላህ የሚያስደስትህን ወሬ ይነግርሃል፤ እርሱም ስሙ የሕያ የሆነ ልጅ እንደሚሰጥህ ነው፤ ከአላህ በሆነ ቃል – እርሱም የመርየም ልጅ ዒሳ ዐለይሂ ሰላም ነው – የሚያረጋግጥ ይሆናል፤ የሕያም በሕዝቡ ውስጥ አለቃ፣ ከፍተኛ ቦታና ደረጃ ያለው፣ ወደ ኃጢአቶችና ወደ ጎጂ ፍላጎቶች የማይቀርብ ራሱን ጠባቂ ይሆናል፤ በደግነትም ጫፍ ከደረሱት ደጋጎች የሆነ ነቢይም ይሆናል።"
+   ],
+   "text": "እርሱም በሶላቱ ቦታ በአላህ ፊት ቆሞ እየለመነው ሳለ መላእክት ጠሩት፡- አላህ የሚያስደስትህን ወሬ ይነግርሃል፤ እርሱም ስሙ የሕያ የሆነ ልጅ እንደሚሰጥህ ነው፤ ከአላህ በሆነ ቃል – እርሱም የመርየም ልጅ ዒሳ ዐለይሂ ሰላም ነው – የሚያረጋግጥ ይሆናል፤ የሕያም በሕዝቡ ውስጥ አለቃ፣ ከፍተኛ ቦታና ደረጃ ያለው፣ ወደ ኃጢአቶችና ወደ ጎጂ ፍላጎቶች የማይቀርብ ራሱን ጠባቂ ይሆናል፤ በደግነትም ጫፍ ከደረሱት ደጋጎች የሆነ ነቢይም ይሆናል።",
+   "backSentences": [
+    "And the angels called him while he was standing before Allah in his place of prayer supplicating Him: Allah tells you news that will gladden you, which is that you will be given a child named Yahya; he will confirm a word from Allah – which is 'Isa son of Maryam, peace be upon him –; and Yahya will be a master among his people, of high standing and rank, one who restrains himself and does not approach sins and harmful desires; and he will be a prophet among the righteous who reached the summit of righteousness."
+   ],
+   "backTranslation": "And the angels called him while he was standing before Allah in his place of prayer supplicating Him: Allah tells you news that will gladden you, which is that you will be given a child named Yahya; he will confirm a word from Allah – which is 'Isa son of Maryam, peace be upon him –; and Yahya will be a master among his people, of high standing and rank, one who restrains himself and does not approach sins and harmful desires; and he will be a prophet among the righteous who reached the summit of righteousness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:40",
+   "ar": "قال زكريا فرحًا متعجبًا: ربِّ أنَّى يكون لي غلام مع أن الشيخوخة قد بلغت مني مبلغها، وامرأتي عقيم لا تلد؟ قال: كذلك يفعل الله ما يشاء من الأفعال العجيبة المخالفة للعادة.",
+   "sentences": [
+    "ዘከሪያ እየተደሰተና እየተደነቀ አለ፡- “ጌታዬ ሆይ! እኔ እርጅና በእርግጥ የደረሰብኝ ስኾን ባልተቤቴም መሐን ስትሆን ለእኔ እንዴት ልጅ ይኖረኛል” [ኣሊ ዒምራን 3:40፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – እርጅና ጫፉ ደርሶብኛል፤ ሚስቴም የማትወልድ መሐን ናት –?",
+    "እርሱም አለ፡- “እንደዚሁ አላህ የሚሻውን ነገር ይሠራል” [ኣሊ ዒምራን 3:40፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከልማድ የወጡ አስደናቂ ሥራዎችን –።"
+   ],
+   "text": "ዘከሪያ እየተደሰተና እየተደነቀ አለ፡- “ጌታዬ ሆይ! እኔ እርጅና በእርግጥ የደረሰብኝ ስኾን ባልተቤቴም መሐን ስትሆን ለእኔ እንዴት ልጅ ይኖረኛል” [ኣሊ ዒምራን 3:40፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – እርጅና ጫፉ ደርሶብኛል፤ ሚስቴም የማትወልድ መሐን ናት –? እርሱም አለ፡- “እንደዚሁ አላህ የሚሻውን ነገር ይሠራል” [ኣሊ ዒምራን 3:40፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከልማድ የወጡ አስደናቂ ሥራዎችን –።",
+   "backSentences": [
+    "Zakariyya said, glad and wondering: \"O my Lord, old age having truly come upon me, and my spouse being barren, how will a child be mine\" [3:40, translation of the meanings by Sadiq] – old age has reached its utmost in me, and my wife is barren and does not give birth –?",
+    "He said: \"Like that, Allah does what thing He wishes\" [3:40, translation of the meanings by Sadiq] – of wondrous deeds beyond the usual –."
+   ],
+   "backTranslation": "Zakariyya said, glad and wondering: \"O my Lord, old age having truly come upon me, and my spouse being barren, how will a child be mine\" [3:40, translation of the meanings by Sadiq] – old age has reached its utmost in me, and my wife is barren and does not give birth –? He said: \"Like that, Allah does what thing He wishes\" [3:40, translation of the meanings by Sadiq] – of wondrous deeds beyond the usual –.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:40",
+     "sura": 3,
+     "aya": 40,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ጌታዬ ሆይ! እኔ እርጅና በእርግጥ የደረሰብኝ ስኾን ባልተቤቴም መሐን ስትሆን ለእኔ እንዴት ልጅ ይኖረኛል",
+     "ar": "رَبِّ أَنَّىٰ يَكُونُ لِي غُلَامٌ وَقَدْ بَلَغَنِيَ الْكِبَرُ وَامْرَأَتِي عَاقِرٌ",
+     "edge": "قَالَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:40",
+     "sura": 3,
+     "aya": 40,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እንደዚሁ አላህ የሚሻውን ነገር ይሠራል",
+     "ar": "كَذَٰلِكَ اللَّهُ يَفْعَلُ مَا يَشَاءُ",
+     "edge": "قَالَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:41",
+   "ar": "قال زكريَّا: رب اجعل لي علامةً أستدلُّ بها على وجود الولد مني؛ ليحصل لي السرور والاستبشار، قال: علامتك التي طلبتها: ألا تستطيع التحدث إلى الناس ثلاثة أيام إلا بإشارة إليهم، مع أنك سويٌّ صحيح، وفي هذه المدة أكثِرْ من ذكر ربك، وصلِّ له أواخر النهار وأوائله.",
+   "sentences": [
+    "ዘከሪያ አለ፡- ጌታዬ ሆይ፣ ከእኔ ልጅ መገኘቱን የማውቅበትን ምልክት አድርግልኝ፤",
+    "ደስታና ብስራት ይገኝልኝ ዘንድ፤ እርሱም አለ፡- የጠየቅኸው ምልክትህ፡- ጤነኛና ሙሉ ሆነህ ሳለ ለሦስት ቀናት በጥቅሻ እንጂ ሰዎችን ማናገር አለመቻልህ ነው፤ በዚህም ጊዜ ውስጥ ጌታህን ማውሳት አብዛ፤ በቀኑ መጨረሻና በመጀመሪያውም ስገድለት።"
+   ],
+   "text": "ዘከሪያ አለ፡- ጌታዬ ሆይ፣ ከእኔ ልጅ መገኘቱን የማውቅበትን ምልክት አድርግልኝ፤ ደስታና ብስራት ይገኝልኝ ዘንድ፤ እርሱም አለ፡- የጠየቅኸው ምልክትህ፡- ጤነኛና ሙሉ ሆነህ ሳለ ለሦስት ቀናት በጥቅሻ እንጂ ሰዎችን ማናገር አለመቻልህ ነው፤ በዚህም ጊዜ ውስጥ ጌታህን ማውሳት አብዛ፤ በቀኑ መጨረሻና በመጀመሪያውም ስገድለት።",
+   "backSentences": [
+    "Zakariyya said: My Lord, make for me a sign by which I may know that a child will come from me;",
+    "so that joy and good cheer may come to me; He said: Your sign that you asked for: that you will not be able to speak to people for three days except by gesture, though you are sound and well; and in this time remember your Lord much, and pray to Him at the end of the day and its beginning."
+   ],
+   "backTranslation": "Zakariyya said: My Lord, make for me a sign by which I may know that a child will come from me; so that joy and good cheer may come to me; He said: Your sign that you asked for: that you will not be able to speak to people for three days except by gesture, though you are sound and well; and in this time remember your Lord much, and pray to Him at the end of the day and its beginning.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:42",
+   "ar": "واذكر -أيها الرسول- حين قالت الملائكة: يا مريم إن الله اختاركِ لطاعته وطهَّركِ من الأخلاق الرذيلة، واختاركِ على نساء العالمين في زمانك.",
+   "sentences": [
+    "– መልክተኛው ሆይ – “መላእክትም ያሉትን (አስታውስ)፡፡ «መርየም ሆይ! አላህ በእርግጥ መረጠሸ፡፡ አነጻሽም፡፡ በዓለማት ሴቶችም ላይ መረጠሽ” [ኣሊ ዒምራን 3:42፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ለመታዘዙ መረጠሽ፤ ከወራዳ ጠባዮችም አጠራሽ፤ በዘመንሽ ከነበሩት የዓለማት ሴቶች ላይ መረጠሽ –።"
+   ],
+   "text": "– መልክተኛው ሆይ – “መላእክትም ያሉትን (አስታውስ)፡፡ «መርየም ሆይ! አላህ በእርግጥ መረጠሸ፡፡ አነጻሽም፡፡ በዓለማት ሴቶችም ላይ መረጠሽ” [ኣሊ ዒምራን 3:42፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ለመታዘዙ መረጠሽ፤ ከወራዳ ጠባዮችም አጠራሽ፤ በዘመንሽ ከነበሩት የዓለማት ሴቶች ላይ መረጠሽ –።",
+   "backSentences": [
+    "– O Messenger – \"(Remember) what the angels said. 'O Maryam, Allah has truly chosen you. And He made you pure. And He chose you over the worlds' women'\" [3:42, translation of the meanings by Sadiq] – He chose you for His obedience; He purified you from base character; He chose you over the women of the worlds in your time –."
+   ],
+   "backTranslation": "– O Messenger – \"(Remember) what the angels said. 'O Maryam, Allah has truly chosen you. And He made you pure. And He chose you over the worlds' women'\" [3:42, translation of the meanings by Sadiq] – He chose you for His obedience; He purified you from base character; He chose you over the women of the worlds in your time –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:42",
+     "sura": 3,
+     "aya": 42,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "መላእክትም ያሉትን (አስታውስ)፡፡ «መርየም ሆይ! አላህ በእርግጥ መረጠሸ፡፡ አነጻሽም፡፡ በዓለማት ሴቶችም ላይ መረጠሽ",
+     "ar": "وَإِذْ قَالَتِ الْمَلَائِكَةُ يَا مَرْيَمُ إِنَّ اللَّهَ اصْطَفَاكِ وَطَهَّرَكِ وَاصْطَفَاكِ عَلَىٰ نِسَاءِ الْعَالَمِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:43",
+   "ar": "يا مريم داومي على الطاعة لربك، وقومي في خشوع وتواضع، واسجدي واركعي مع الراكعين؛ شكرًا لله على ما أولاكِ من نعمه.",
+   "sentences": [
+    "መርየም ሆይ፣ ለጌታሽ በመታዘዝ ላይ ዘውትሪ፤ በፍርሃትና በትሕትና ቁሚ፤ ስገጂ፤ ከሚያጎነብሱትም ጋር አጎንብሺ፤",
+    "አላህ ለሰጠሽ ጸጋዎቹ ለእርሱ ምስጋና ይሆን ዘንድ።"
+   ],
+   "text": "መርየም ሆይ፣ ለጌታሽ በመታዘዝ ላይ ዘውትሪ፤ በፍርሃትና በትሕትና ቁሚ፤ ስገጂ፤ ከሚያጎነብሱትም ጋር አጎንብሺ፤ አላህ ለሰጠሽ ጸጋዎቹ ለእርሱ ምስጋና ይሆን ዘንድ።",
+   "backSentences": [
+    "O Maryam, persist in obedience to your Lord; stand in humility and lowliness; prostrate; and bow with those who bow;",
+    "in thanks to Allah for the blessings He has bestowed on you."
+   ],
+   "backTranslation": "O Maryam, persist in obedience to your Lord; stand in humility and lowliness; prostrate; and bow with those who bow; in thanks to Allah for the blessings He has bestowed on you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:44",
+   "ar": "ذلك الذي قصصناه عليك -أيها الرسول- من أخبار الغيب التي أوحاها الله إليك، إذ لم تكن معهم حين اختلفوا في كفالة مريم أيُّهم أحق بها وأولى، ووقع بينهم الخصام، فأجْرَوْا القرعة لإلقاء أقلامهم، ففاز زكريا عليه السلام بكفالتها.",
+   "sentences": [
+    "– መልክተኛው ሆይ – ያ በአንተ ላይ የተረክነው አላህ ወደ አንተ ካወረዳቸው የሩቅ ወሬዎች ነው፤ መርየምን በማሳደግ ማናቸው ይበልጥ ተገቢና የቀረበ እንደሆነ በተለያዩና ክርክር በመካከላቸው በተከሰተ ጊዜ ከእነርሱ ጋር አልነበርክምና፤ ብርዖቻቸውንም በመጣል ዕጣ አወጡ፤ ዘከሪያም ዐለይሂ ሰላም እርሷን በማሳደግ አሸነፈ።"
+   ],
+   "text": "– መልክተኛው ሆይ – ያ በአንተ ላይ የተረክነው አላህ ወደ አንተ ካወረዳቸው የሩቅ ወሬዎች ነው፤ መርየምን በማሳደግ ማናቸው ይበልጥ ተገቢና የቀረበ እንደሆነ በተለያዩና ክርክር በመካከላቸው በተከሰተ ጊዜ ከእነርሱ ጋር አልነበርክምና፤ ብርዖቻቸውንም በመጣል ዕጣ አወጡ፤ ዘከሪያም ዐለይሂ ሰላም እርሷን በማሳደግ አሸነፈ።",
+   "backSentences": [
+    "– O Messenger – that which We have related to you is of the tidings of the unseen which Allah revealed to you; for you were not with them when they differed over the guardianship of Maryam, which of them was more entitled to her and nearer, and a dispute arose between them; and they cast lots by throwing their pens; and Zakariyya, peace be upon him, won her guardianship."
+   ],
+   "backTranslation": "– O Messenger – that which We have related to you is of the tidings of the unseen which Allah revealed to you; for you were not with them when they differed over the guardianship of Maryam, which of them was more entitled to her and nearer, and a dispute arose between them; and they cast lots by throwing their pens; and Zakariyya, peace be upon him, won her guardianship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:45",
+   "ar": "وما كنت - يا نبي الله - هناك حين قالت الملائكة: يا مريم إن الله يُبَشِّرْكِ بولد يكون وجوده بكلمة من الله، أي يقول له: \"كن\"، فيكون، اسمه المسيح عيسى ابن مريم، له الجاه العظيم في الدنيا والآخرة، ومن المقربين عند الله يوم القيامة.",
+   "sentences": [
+    "– የአላህ ነቢይ ሆይ – በዚያ አልነበርክም፤ “መላእክት ያሉትን (አስታውስ)፡- «መርየም ሆይ! አላህ ከርሱ በኾነው ቃል ስሙ አልመሲሕ ዒሳ የመርየም ልጅ በዚህ ዓለምና በመጨረሻውም ዓለም የተከበረ ከባለሟሎችም በኾነ (ልጅ) ያበስርሻል” [ኣሊ ዒምራን 3:45፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – መገኘቱ ከአላህ በሆነ ቃል የሚሆን ልጅን ያበስርሻል፤ ማለትም፡- ሁን ይለዋል፤ ወዲያውም ይሆናል፤ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ታላቅ ክብር አለው፤ በትንሣኤ ቀንም አላህ ዘንድ ከተቃረቡት ነው –።"
+   ],
+   "text": "– የአላህ ነቢይ ሆይ – በዚያ አልነበርክም፤ “መላእክት ያሉትን (አስታውስ)፡- «መርየም ሆይ! አላህ ከርሱ በኾነው ቃል ስሙ አልመሲሕ ዒሳ የመርየም ልጅ በዚህ ዓለምና በመጨረሻውም ዓለም የተከበረ ከባለሟሎችም በኾነ (ልጅ) ያበስርሻል” [ኣሊ ዒምራን 3:45፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – መገኘቱ ከአላህ በሆነ ቃል የሚሆን ልጅን ያበስርሻል፤ ማለትም፡- ሁን ይለዋል፤ ወዲያውም ይሆናል፤ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ታላቅ ክብር አለው፤ በትንሣኤ ቀንም አላህ ዘንድ ከተቃረቡት ነው –።",
+   "backSentences": [
+    "– O Prophet of Allah – you were not there; \"(Remember) what the angels said: 'O Maryam, Allah gives you glad tidings of (a child) through a word that is from Him, whose name is al-Masih 'Isa, son of Maryam, honored in the present world and the last world, and of those close (to Him)'\" [3:45, translation of the meanings by Sadiq] – He gives you tidings of a child whose being is by a word from Allah; that is, He says to him: Be, and he is; he has great standing in this world and the Hereafter; and on the Day of Resurrection he is among those brought near to Allah –."
+   ],
+   "backTranslation": "– O Prophet of Allah – you were not there; \"(Remember) what the angels said: 'O Maryam, Allah gives you glad tidings of (a child) through a word that is from Him, whose name is al-Masih 'Isa, son of Maryam, honored in the present world and the last world, and of those close (to Him)'\" [3:45, translation of the meanings by Sadiq] – He gives you tidings of a child whose being is by a word from Allah; that is, He says to him: Be, and he is; he has great standing in this world and the Hereafter; and on the Day of Resurrection he is among those brought near to Allah –.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.isa",
+    "m.malaikah",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:45",
+     "sura": 3,
+     "aya": 45,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "መላእክት ያሉትን (አስታውስ)፡- «መርየም ሆይ! አላህ ከርሱ በኾነው ቃል ስሙ አልመሲሕ ዒሳ የመርየም ልጅ በዚህ ዓለምና በመጨረሻውም ዓለም የተከበረ ከባለሟሎችም በኾነ (ልጅ) ያበስርሻል",
+     "ar": "إِذْ قَالَتِ الْمَلَائِكَةُ يَا مَرْيَمُ إِنَّ اللَّهَ يُبَشِّرُكِ بِكَلِمَةٍ مِّنْهُ اسْمُهُ الْمَسِيحُ عِيسَى ابْنُ مَرْيَمَ وَجِيهًا فِي الدُّنْيَا وَالْآخِرَةِ وَمِنَ الْمُقَرَّبِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:46",
+   "ar": "ويكلم الناس في المهد بعد ولادته، وكذلك يكلمهم في حال كهولته بما أوحاه الله إليه. وهذا تكليم النبوَّة والدعوة والإرشاد، وهو معدود من أهل الصلاح والفضل في قوله وعمله.",
+   "sentences": [
+    "ከተወለደ በኋላ ገና በሕፃን አልጋ ሳለ ሰዎችን ያናግራል፤ እንደዚሁም በጎልማሳነቱ ጊዜ አላህ ወደ እርሱ ባወረደው ያናግራቸዋል።",
+    "ይህም የነቢይነት፣ የጥሪና የመመሪያ ንግግር ነው፤ እርሱም በንግግሩና በሥራው ከደግነትና ከትሩፋት ባለቤቶች የሚቆጠር ነው።"
+   ],
+   "text": "ከተወለደ በኋላ ገና በሕፃን አልጋ ሳለ ሰዎችን ያናግራል፤ እንደዚሁም በጎልማሳነቱ ጊዜ አላህ ወደ እርሱ ባወረደው ያናግራቸዋል። ይህም የነቢይነት፣ የጥሪና የመመሪያ ንግግር ነው፤ እርሱም በንግግሩና በሥራው ከደግነትና ከትሩፋት ባለቤቶች የሚቆጠር ነው።",
+   "backSentences": [
+    "And he will speak to people in the cradle after his birth, and likewise he will speak to them in his mature age with what Allah revealed to him.",
+    "And this is the speech of prophethood, calling and guidance, and he is counted among the people of righteousness and virtue in his word and deed."
+   ],
+   "backTranslation": "And he will speak to people in the cradle after his birth, and likewise he will speak to them in his mature age with what Allah revealed to him. And this is the speech of prophethood, calling and guidance, and he is counted among the people of righteousness and virtue in his word and deed.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:47",
+   "ar": "قالت مريم متعجبة من هذا الأمر: أنَّى يكون لي ولد وأنا لست بذات زوج ولا بَغِيٍّ؟ قال لها المَلَك: هذا الذي يحدث لكِ ليس بمستبعد على الإله القادر، الذي يوجِد ما يشاء من العدم، فإذا أراد إيجاد شيء فإنما يقول له: \"كُن\" فيكون.",
+   "sentences": [
+    "መርየም በዚህ ጉዳይ እየተደነቀች አለች፡- ባል የሌለኝና አመንዝራም ያልሆንኩ ስሆን እንዴት ልጅ ይኖረኛል?",
+    "መልአኩ እንዲህ አላት፡- ይህ በአንቺ ላይ የሚከሰተው የሚሻውን ከምንም በሚያስገኘው ቻይ አምላክ ዘንድ የራቀ አይደለም፤ አንዳች ነገር ማስገኘት በፈለገ ጊዜ ሁን ብቻ ይለዋል፤ እርሱም ይሆናል።"
+   ],
+   "text": "መርየም በዚህ ጉዳይ እየተደነቀች አለች፡- ባል የሌለኝና አመንዝራም ያልሆንኩ ስሆን እንዴት ልጅ ይኖረኛል? መልአኩ እንዲህ አላት፡- ይህ በአንቺ ላይ የሚከሰተው የሚሻውን ከምንም በሚያስገኘው ቻይ አምላክ ዘንድ የራቀ አይደለም፤ አንዳች ነገር ማስገኘት በፈለገ ጊዜ ሁን ብቻ ይለዋል፤ እርሱም ይሆናል።",
+   "backSentences": [
+    "Maryam said, wondering at this matter: How shall I have a child when I have no husband and am not unchaste?",
+    "The angel said to her: This which is happening to you is not far for the Powerful God who brings what He wills into being out of nothing; when He wants to bring a thing into being, He only says to it: Be, and it is."
+   ],
+   "backTranslation": "Maryam said, wondering at this matter: How shall I have a child when I have no husband and am not unchaste? The angel said to her: This which is happening to you is not far for the Powerful God who brings what He wills into being out of nothing; when He wants to bring a thing into being, He only says to it: Be, and it is.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:48",
+   "ar": "ويعلمه الكتابة، والسداد في القول والفعل، والتوراة التي أوحاها الله إلى موسى عليه السلام، والإنجيل الذي أنزل الله عليه.",
+   "sentences": [
+    "ጽሕፈትን፣ በንግግርና በሥራ ትክክለኛነትን፣ አላህ ወደ ሙሳ ዐለይሂ ሰላም ያወረደውን ተውራትንና አላህ በእርሱ ላይ ያወረደውን ኢንጂልን ያስተምረዋል።"
+   ],
+   "text": "ጽሕፈትን፣ በንግግርና በሥራ ትክክለኛነትን፣ አላህ ወደ ሙሳ ዐለይሂ ሰላም ያወረደውን ተውራትንና አላህ በእርሱ ላይ ያወረደውን ኢንጂልን ያስተምረዋል።",
+   "backSentences": [
+    "And He will teach him writing, rightness in word and deed, the Torah which Allah revealed to Musa, peace be upon him, and the Gospel which Allah sent down to him."
+   ],
+   "backTranslation": "And He will teach him writing, rightness in word and deed, the Torah which Allah revealed to Musa, peace be upon him, and the Gospel which Allah sent down to him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:49",
+   "ar": "ويجعله رسولا إلى بني إسرائيل، ويقول لهم: إني قد جئتكم بعلامة من ربكم تدلُّ على أني مرسل من الله، وهي أني أصنع لكم من الطين مثل شكل الطير، فأنفخ فيه فيكون طيرًا حقيقيا بإذن الله، وأَشفي مَن وُلِد أعمى، ومَن به برص، وأُحيي من كان ميتًا بإذن الله، وأخبركم بما تأكلون وتدَّخرون في بيوتكم من طعامكم. إن في هذه الأمور العظيمة التي ليست في قدرة البشر لدليلا على أني نبي الله ورسوله، إن كنتم مصدِّقين حجج الله وآياته، مقرِّين بتوحيده.",
+   "sentences": [
+    "ለእስራኤል ልጆችም መልክተኛ ያደርገዋል፤ እንዲህም ይላቸዋል፡- እኔ ከአላህ የተላክሁ መሆኔን የሚያመለክት ከጌታችሁ የሆነ ምልክት ይዤ መጣኋችሁ፤ እርሱም፡- ለእናንተ ከጭቃ “እንደ ወፍ ቅርፅ እፈጥራለሁ፡፡ በርሱም እተነፍስበታለሁ፡፡ በአላህም ፈቃድ ወፍ ይኾናል” [ኣሊ ዒምራን 3:49፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – እውነተኛ ወፍ ይሆናል –፤ ዕውር ሆኖ የተወለደውንና ለምጽ ያለበትን አድናለሁ፤ የሞተውንም በአላህ ፈቃድ ሕያው አደርጋለሁ፤ ከምግባችሁ የምትበሉትንና በቤቶቻችሁ የምታከማቹትንም እነግራችኋለሁ።",
+    "የሰው ልጅ በማይችላቸው በእነዚህ ታላላቅ ነገሮች ውስጥ እኔ የአላህ ነቢይና መልክተኛው መሆኔን የሚያመለክት ማስረጃ አለ፤ የአላህን ማስረጃዎችና አንቀጾች የምታረጋግጡ፣ አንድነቱን የምታምኑ ከሆናችሁ።"
+   ],
+   "text": "ለእስራኤል ልጆችም መልክተኛ ያደርገዋል፤ እንዲህም ይላቸዋል፡- እኔ ከአላህ የተላክሁ መሆኔን የሚያመለክት ከጌታችሁ የሆነ ምልክት ይዤ መጣኋችሁ፤ እርሱም፡- ለእናንተ ከጭቃ “እንደ ወፍ ቅርፅ እፈጥራለሁ፡፡ በርሱም እተነፍስበታለሁ፡፡ በአላህም ፈቃድ ወፍ ይኾናል” [ኣሊ ዒምራን 3:49፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – እውነተኛ ወፍ ይሆናል –፤ ዕውር ሆኖ የተወለደውንና ለምጽ ያለበትን አድናለሁ፤ የሞተውንም በአላህ ፈቃድ ሕያው አደርጋለሁ፤ ከምግባችሁ የምትበሉትንና በቤቶቻችሁ የምታከማቹትንም እነግራችኋለሁ። የሰው ልጅ በማይችላቸው በእነዚህ ታላላቅ ነገሮች ውስጥ እኔ የአላህ ነቢይና መልክተኛው መሆኔን የሚያመለክት ማስረጃ አለ፤ የአላህን ማስረጃዎችና አንቀጾች የምታረጋግጡ፣ አንድነቱን የምታምኑ ከሆናችሁ።",
+   "backSentences": [
+    "And He will make him a messenger to the Children of Israel, and he will say to them: I have come to you with a sign from your Lord showing that I am sent from Allah; it is this: for you, from clay, \"I fashion as a bird's shape. And into it I blow. And with Allah's leave it turns into a bird\" [3:49, translation of the meanings by Sadiq] – it becomes a real bird –; and I heal the one born blind and the one with leprosy; and I give life to the dead by the permission of Allah; and I tell you what you eat of your food and what you store in your houses.",
+    "In these great things, which are not within the power of human beings, is a proof that I am the Prophet of Allah and His Messenger, if you affirm the proofs and signs of Allah and acknowledge His oneness."
+   ],
+   "backTranslation": "And He will make him a messenger to the Children of Israel, and he will say to them: I have come to you with a sign from your Lord showing that I am sent from Allah; it is this: for you, from clay, \"I fashion as a bird's shape. And into it I blow. And with Allah's leave it turns into a bird\" [3:49, translation of the meanings by Sadiq] – it becomes a real bird –; and I heal the one born blind and the one with leprosy; and I give life to the dead by the permission of Allah; and I tell you what you eat of your food and what you store in your houses. In these great things, which are not within the power of human beings, is a proof that I am the Prophet of Allah and His Messenger, if you affirm the proofs and signs of Allah and acknowledge His oneness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:49",
+     "sura": 3,
+     "aya": 49,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እንደ ወፍ ቅርፅ እፈጥራለሁ፡፡ በርሱም እተነፍስበታለሁ፡፡ በአላህም ፈቃድ ወፍ ይኾናል",
+     "ar": "كَهَيْئَةِ الطَّيْرِ فَأَنفُخُ فِيهِ فَيَكُونُ طَيْرًا بِإِذْنِ اللَّهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:50",
+   "ar": "وجئتكم مصدقًا بما في التوراة، ولأحلَّ لكم بوحي من الله بعض ما حرَّمه الله عليكم تخفيفًا من الله ورحمة، وجئتكم بحجة من ربكم على صدق ما أقول لكم، فاتقوا الله ولا تخالفوا أمره، وأطيعوني فيما أبلغكم به عن الله.",
+   "sentences": [
+    "በተውራት ውስጥ ያለውን የማረጋግጥ ሆኜ መጣኋችሁ፤ ከአላህም በሆነ ወሕይ አላህ በእናንተ ላይ እርም ካደረገው ከፊሉን ከአላህ የሆነ ማቃለልና እዝነት ሆኖ እፈቅድላችሁ ዘንድ፤ በምነግራችሁም እውነትነት ላይ ከጌታችሁ የሆነ ማስረጃ ይዤ መጣኋችሁ፤ ስለዚህ አላህን ፍሩ፤ ትእዛዙንም አትጣሱ፤ ከአላህ በማደርስላችሁም ነገር ታዘዙኝ።"
+   ],
+   "text": "በተውራት ውስጥ ያለውን የማረጋግጥ ሆኜ መጣኋችሁ፤ ከአላህም በሆነ ወሕይ አላህ በእናንተ ላይ እርም ካደረገው ከፊሉን ከአላህ የሆነ ማቃለልና እዝነት ሆኖ እፈቅድላችሁ ዘንድ፤ በምነግራችሁም እውነትነት ላይ ከጌታችሁ የሆነ ማስረጃ ይዤ መጣኋችሁ፤ ስለዚህ አላህን ፍሩ፤ ትእዛዙንም አትጣሱ፤ ከአላህ በማደርስላችሁም ነገር ታዘዙኝ።",
+   "backSentences": [
+    "I have come to you confirming what is in the Torah; and to make lawful for you, by revelation from Allah, part of what Allah made unlawful for you, as a lightening and a mercy from Allah; and I have come to you with a proof from your Lord of the truth of what I tell you; so fear Allah, do not go against His command, and obey me in what I convey to you from Allah."
+   ],
+   "backTranslation": "I have come to you confirming what is in the Torah; and to make lawful for you, by revelation from Allah, part of what Allah made unlawful for you, as a lightening and a mercy from Allah; and I have come to you with a proof from your Lord of the truth of what I tell you; so fear Allah, do not go against His command, and obey me in what I convey to you from Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:51",
+   "ar": "إن الله الذي أدعوكم إليه هو وحده ربي وربكم فاعبدوه، فأنا وأنتم سواء في العبودية والخضوع له، وهذا هو الطريق الذي لا اعوجاج فيه.",
+   "sentences": [
+    "እኔ ወደ እርሱ የምጠራችሁ አላህ እርሱ ብቻ ጌታዬና ጌታችሁ ነው፤ ስለዚህ ተገዙት፤ እኔና እናንተ ለእርሱ በባርነትና በመተናነስ እኩል ነን፤ ይህም ጠማማነት የሌለበት መንገድ ነው።"
+   ],
+   "text": "እኔ ወደ እርሱ የምጠራችሁ አላህ እርሱ ብቻ ጌታዬና ጌታችሁ ነው፤ ስለዚህ ተገዙት፤ እኔና እናንተ ለእርሱ በባርነትና በመተናነስ እኩል ነን፤ ይህም ጠማማነት የሌለበት መንገድ ነው።",
+   "backSentences": [
+    "Indeed Allah, to whom I call you, He alone is my Lord and your Lord, so worship Him; I and you are equal in servitude and humility to Him; and this is the path in which there is no crookedness."
+   ],
+   "backTranslation": "Indeed Allah, to whom I call you, He alone is my Lord and your Lord, so worship Him; I and you are equal in servitude and humility to Him; and this is the path in which there is no crookedness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:52",
+   "ar": "فلما استشعر عيسى منهم التصميم على الكفر نادى في أصحابه الخُلَّص: مَن يكون معي في نصرة دين الله؟ قال أصفياء عيسى: نحن أنصار دين الله والداعون إليه، صدَّقنا بالله واتبعناك، واشهد أنت يا عيسى بأنا مستسلمون لله بالتوحيد والطاعة.",
+   "sentences": [
+    "ዒሳ ከእነርሱ በክህደት ላይ ቁርጠኝነትን በተሰማው ጊዜ የተጠሩ ባልደረቦቹን ጠራ፡- የአላህን ሃይማኖት በመርዳት ከእኔ ጋር የሚሆን ማን ነው?",
+    "የዒሳ ምርጦች አሉ፡- እኛ የአላህ ሃይማኖት ረዳቶችና ወደ እርሱ ጠሪዎች ነን፤ በአላህ አመንን፤ አንተንም ተከተልን፤ ዒሳ ሆይ፣ አንተም እኛ ለአላህ በአንድነቱና በመታዘዝ እጅ የሰጠን መሆናችንን መስክር።"
+   ],
+   "text": "ዒሳ ከእነርሱ በክህደት ላይ ቁርጠኝነትን በተሰማው ጊዜ የተጠሩ ባልደረቦቹን ጠራ፡- የአላህን ሃይማኖት በመርዳት ከእኔ ጋር የሚሆን ማን ነው? የዒሳ ምርጦች አሉ፡- እኛ የአላህ ሃይማኖት ረዳቶችና ወደ እርሱ ጠሪዎች ነን፤ በአላህ አመንን፤ አንተንም ተከተልን፤ ዒሳ ሆይ፣ አንተም እኛ ለአላህ በአንድነቱና በመታዘዝ እጅ የሰጠን መሆናችንን መስክር።",
+   "backSentences": [
+    "When 'Isa sensed in them resolve on disbelief, he called to his sincere companions: Who will be with me in supporting the religion of Allah?",
+    "The chosen ones of 'Isa said: We are the supporters of the religion of Allah and callers to it; we have believed in Allah, and followed you; O 'Isa, bear witness that we have submitted to Allah with His oneness and obedience."
+   ],
+   "backTranslation": "When 'Isa sensed in them resolve on disbelief, he called to his sincere companions: Who will be with me in supporting the religion of Allah? The chosen ones of 'Isa said: We are the supporters of the religion of Allah and callers to it; we have believed in Allah, and followed you; O 'Isa, bear witness that we have submitted to Allah with His oneness and obedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.isa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:53",
+   "ar": "ربنا صدَّقنا بما أنزلت من الإنجيل، واتبعنا رسولك عيسى عليه السلام، فاجعلنا ممن شهدوا لك بالوحدانية ولأنبيائك بالرسالة، وهم أمة محمد صلى الله عليه وسلم الذين يشهدون للرسل بأنهم بلَّغوا أممهم.",
+   "sentences": [
+    "ጌታችን ሆይ፣ ከኢንጂል ባወረድከው አመንን፤ መልክተኛህን ዒሳን ዐለይሂ ሰላም ተከተልን፤ ስለዚህ ለአንተ በአንድነት፣ ለነቢያትህም በመልክተኝነት ከመሰከሩት አድርገን፤ እነርሱም ለመልክተኞች ሕዝቦቻቸውን እንዳደረሱ የሚመሰክሩት የሙሐመድ ﷺ ሕዝብ ናቸው።"
+   ],
+   "text": "ጌታችን ሆይ፣ ከኢንጂል ባወረድከው አመንን፤ መልክተኛህን ዒሳን ዐለይሂ ሰላም ተከተልን፤ ስለዚህ ለአንተ በአንድነት፣ ለነቢያትህም በመልክተኝነት ከመሰከሩት አድርገን፤ እነርሱም ለመልክተኞች ሕዝቦቻቸውን እንዳደረሱ የሚመሰክሩት የሙሐመድ ﷺ ሕዝብ ናቸው።",
+   "backSentences": [
+    "Our Lord, we have believed in what You sent down of the Gospel, and followed Your Messenger 'Isa, peace be upon him; so make us among those who bore witness to You of oneness and to Your Prophets of their message, who are the nation of Muhammad ﷺ who bear witness for the Messengers that they conveyed to their nations."
+   ],
+   "backTranslation": "Our Lord, we have believed in what You sent down of the Gospel, and followed Your Messenger 'Isa, peace be upon him; so make us among those who bore witness to You of oneness and to Your Prophets of their message, who are the nation of Muhammad ﷺ who bear witness for the Messengers that they conveyed to their nations.",
+   "glossaryTerms": [
+    "m.as",
+    "m.isa",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:54",
+   "ar": "ومكر الذين كفروا من بني إسرائيل بعيسى عليه السلام، بأن وكَّلوا به من يقتله غِيْلة، فألقى الله شَبَه عيسى على رجل دلَّهم عليه فأمسكوا به، وقتلوه وصلبوه ظناً منهم أنه عيسى عليه السلام، والله خير الماكرين. وفي هذا إثبات صفة المكر لله -تعالى- على ما يليق بجلاله وكماله؛ لأنه مكر بحق، وفي مقابلة مكر الماكرين.",
+   "sentences": [
+    "ከእስራኤል ልጆች እነዚያ የካዱት በዒሳ ዐለይሂ ሰላም ላይ አደሙ፤ በድብቅ የሚገድለውን ሰው በእርሱ ላይ በመመደብ፤ አላህም የዒሳን መመሳሰል ወደ እርሱ በመራቸው ሰው ላይ ጣለ፤ ያዙትም፤ እርሱ ዒሳ ዐለይሂ ሰላም ነው ብለው በመጠርጠር ገደሉት፤ ሰቀሉትም፤ አላህም ከአድመኞች በላጩ ነው።",
+    "በዚህም ውስጥ ለአላህ – ከፍ ያለው – በልቅናውና በምሉዕነቱ በሚገባው መልኩ የማድባት ባሕርይ መረጋገጥ አለ፤",
+    "ምክንያቱም በእውነት የሆነና የአድመኞችን ሴራ በመመለስ የሆነ ማድባት ነውና።"
+   ],
+   "text": "ከእስራኤል ልጆች እነዚያ የካዱት በዒሳ ዐለይሂ ሰላም ላይ አደሙ፤ በድብቅ የሚገድለውን ሰው በእርሱ ላይ በመመደብ፤ አላህም የዒሳን መመሳሰል ወደ እርሱ በመራቸው ሰው ላይ ጣለ፤ ያዙትም፤ እርሱ ዒሳ ዐለይሂ ሰላም ነው ብለው በመጠርጠር ገደሉት፤ ሰቀሉትም፤ አላህም ከአድመኞች በላጩ ነው። በዚህም ውስጥ ለአላህ – ከፍ ያለው – በልቅናውና በምሉዕነቱ በሚገባው መልኩ የማድባት ባሕርይ መረጋገጥ አለ፤ ምክንያቱም በእውነት የሆነና የአድመኞችን ሴራ በመመለስ የሆነ ማድባት ነውና።",
+   "backSentences": [
+    "And those of the Children of Israel who disbelieved plotted against 'Isa, peace be upon him, by assigning someone to kill him by stealth; and Allah cast the likeness of 'Isa upon a man who guided them to him; and they seized him, and killed him and crucified him, supposing that he was 'Isa, peace be upon him; and Allah is the best of planners.",
+    "And in this is the affirmation of the attribute of planning for Allah – the Exalted – as befits His majesty and perfection;",
+    "for it is planning by right, and in answer to the plotting of the plotters."
+   ],
+   "backTranslation": "And those of the Children of Israel who disbelieved plotted against 'Isa, peace be upon him, by assigning someone to kill him by stealth; and Allah cast the likeness of 'Isa upon a man who guided them to him; and they seized him, and killed him and crucified him, supposing that he was 'Isa, peace be upon him; and Allah is the best of planners. And in this is the affirmation of the attribute of planning for Allah – the Exalted – as befits His majesty and perfection; for it is planning by right, and in answer to the plotting of the plotters.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:55",
+   "ar": "ومكر الله بهم حين قال الله لعيسى: إني قابضك من الأرض من غير أن ينالك سوء، ورافعك إليَّ ببدنك وروحك، ومخلصك من الذين كفروا بك، وجاعل الذين اتبعوك أي على دينك وما جئت به عن الله من الدين والبشارة بمحمد صلى الله عليه وسلم وآمَنوا بمحمد صلى الله عليه وسلم، بعد بعثته، والتزموا شريعته ظاهرين على الذين جحدوا نبوتك إلى يوم القيامة، ثم إليّ مصيركم جميعًا يوم الحساب، فأفصِل بينكم فيما كنتم فيه تختلفون من أمر عيسى عليه السلام.",
+   "sentences": [
+    "አላህም በእነርሱ ላይ አደመ፤ አላህ ለዒሳ እንዲህ ባለ ጊዜ፡- እኔ ክፉ ነገር ሳያገኝህ ከምድር እወስድሃለሁ፤ በአካልህና በነፍስህ ወደ እኔ አነሳሃለሁ፤ ከእነዚያ በአንተ ከካዱት አድንሃለሁ፤ እነዚያንም የተከተሉህን – ማለትም በሃይማኖትህና ከአላህ ዘንድ ባመጣኸው ሃይማኖትና በሙሐመድ ﷺ ብስራት ላይ የሆኑትን፣ ከተላከም በኋላ በሙሐመድ ﷺ ያመኑትንና ሕጉን የያዙትን – ነቢይነትህን በካዱት ላይ እስከ የትንሣኤ ቀን ድረስ አሸናፊዎች አደርጋለሁ፤ ከዚያም በምርመራው ቀን መመለሻችሁ ሁላችሁም ወደ እኔ ነው፤ ከዒሳ ዐለይሂ ሰላም ጉዳይ በእርሱ ትለያዩበት በነበራችሁት ነገር በመካከላችሁ እፈርዳለሁ።"
+   ],
+   "text": "አላህም በእነርሱ ላይ አደመ፤ አላህ ለዒሳ እንዲህ ባለ ጊዜ፡- እኔ ክፉ ነገር ሳያገኝህ ከምድር እወስድሃለሁ፤ በአካልህና በነፍስህ ወደ እኔ አነሳሃለሁ፤ ከእነዚያ በአንተ ከካዱት አድንሃለሁ፤ እነዚያንም የተከተሉህን – ማለትም በሃይማኖትህና ከአላህ ዘንድ ባመጣኸው ሃይማኖትና በሙሐመድ ﷺ ብስራት ላይ የሆኑትን፣ ከተላከም በኋላ በሙሐመድ ﷺ ያመኑትንና ሕጉን የያዙትን – ነቢይነትህን በካዱት ላይ እስከ የትንሣኤ ቀን ድረስ አሸናፊዎች አደርጋለሁ፤ ከዚያም በምርመራው ቀን መመለሻችሁ ሁላችሁም ወደ እኔ ነው፤ ከዒሳ ዐለይሂ ሰላም ጉዳይ በእርሱ ትለያዩበት በነበራችሁት ነገር በመካከላችሁ እፈርዳለሁ።",
+   "backSentences": [
+    "And Allah planned against them, when Allah said to 'Isa: I will take you from the earth without harm reaching you; I will raise you to Myself in your body and your soul; I will rescue you from those who disbelieved in you; and I will make those who followed you – that is, those upon your religion and the religion you brought from Allah and the glad tidings of Muhammad ﷺ, who believed in Muhammad ﷺ after he was sent and held to his law – prevail over those who denied your prophethood until the Day of Resurrection; then to Me is the return of you all on the Day of Reckoning, and I will judge between you in what you used to differ over of the matter of 'Isa, peace be upon him."
+   ],
+   "backTranslation": "And Allah planned against them, when Allah said to 'Isa: I will take you from the earth without harm reaching you; I will raise you to Myself in your body and your soul; I will rescue you from those who disbelieved in you; and I will make those who followed you – that is, those upon your religion and the religion you brought from Allah and the glad tidings of Muhammad ﷺ, who believed in Muhammad ﷺ after he was sent and held to his law – prevail over those who denied your prophethood until the Day of Resurrection; then to Me is the return of you all on the Day of Reckoning, and I will judge between you in what you used to differ over of the matter of 'Isa, peace be upon him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.hisab",
+    "m.isa",
+    "m.qiyamah",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:56",
+   "ar": "فأمَّا الذين كفروا بالمسيح من اليهود أو غَلَوا فيه من النصارى، فأعذبهم عذابًا شديدًا في الدنيا: بالقتل وسلْبِ الأموال وإزالة الملك، وفي الآخرة بالنار، وما لهم مِن ناصر ينصرهم ويدفع عنهم عذاب الله.",
+   "sentences": [
+    "እነዚያ ከአይሁድ በመሲሑ የካዱት ወይም ከክርስቲያኖች በእርሱ ወሰን ያለፉትማ፣ በቅርቢቱ ዓለም በመገደል፣ ገንዘብን በመነጠቅና ንግሥናን በማጣት፣ በመጨረሻይቱ ዓለምም በእሳት ብርቱ ቅጣትን እቀጣቸዋለሁ፤ የሚረዳቸውና የአላህን ቅጣት ከእነርሱ የሚመልስ ረዳትም የላቸውም።"
+   ],
+   "text": "እነዚያ ከአይሁድ በመሲሑ የካዱት ወይም ከክርስቲያኖች በእርሱ ወሰን ያለፉትማ፣ በቅርቢቱ ዓለም በመገደል፣ ገንዘብን በመነጠቅና ንግሥናን በማጣት፣ በመጨረሻይቱ ዓለምም በእሳት ብርቱ ቅጣትን እቀጣቸዋለሁ፤ የሚረዳቸውና የአላህን ቅጣት ከእነርሱ የሚመልስ ረዳትም የላቸውም።",
+   "backSentences": [
+    "As for those of the Jews who disbelieved in the Messiah, or of the Christians who went to excess about him, I will punish them with a severe punishment in this world, by killing, the seizing of wealth and the loss of rule, and in the Hereafter by the Fire; and they have no helper to help them and ward off from them the punishment of Allah."
+   ],
+   "backTranslation": "As for those of the Jews who disbelieved in the Messiah, or of the Christians who went to excess about him, I will punish them with a severe punishment in this world, by killing, the seizing of wealth and the loss of rule, and in the Hereafter by the Fire; and they have no helper to help them and ward off from them the punishment of Allah.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:57",
+   "ar": "وأما الذين آمنوا بالله ورسله وعملوا الأعمال الصالحة، فيعطيهم الله ثواب أعمالهم كاملا غير منقوص. والله لا يحب الظالمين بالشرك والكفر.",
+   "sentences": [
+    "እነዚያ በአላህና በመልክተኞቹ ያመኑትና መልካም ሥራዎችን የሠሩትማ፣ አላህ የሥራዎቻቸውን ምንዳ ሳይጎድል ሙሉ አድርጎ ይሰጣቸዋል።",
+    "አላህም በማጋራትና በክህደት በዳዮችን አይወድም።"
+   ],
+   "text": "እነዚያ በአላህና በመልክተኞቹ ያመኑትና መልካም ሥራዎችን የሠሩትማ፣ አላህ የሥራዎቻቸውን ምንዳ ሳይጎድል ሙሉ አድርጎ ይሰጣቸዋል። አላህም በማጋራትና በክህደት በዳዮችን አይወድም።",
+   "backSentences": [
+    "As for those who believed in Allah and His messengers and did righteous deeds, Allah gives them the reward of their deeds in full, undiminished.",
+    "And Allah does not love those who do wrong by associating partners and disbelief."
+   ],
+   "backTranslation": "As for those who believed in Allah and His messengers and did righteous deeds, Allah gives them the reward of their deeds in full, undiminished. And Allah does not love those who do wrong by associating partners and disbelief.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:58",
+   "ar": "ذلك الذي نقصُّه عليك في شأن عيسى، من الدلائل الواضحة على صحة رسالتك، وصحة القرآن الحكيم الذي يفصل بين الحق والباطل، فلا شك فيه ولا امتراء.",
+   "sentences": [
+    "ያ በዒሳ ጉዳይ በአንተ ላይ የምንተርከው የመልክተኝነትህንና በእውነትና በውሸት መካከል የሚለየውን ጥበብ የተሞላውን ቁርኣን ትክክለኛነት የሚያመለክቱ ግልጽ ማስረጃዎች ነው፤ በእርሱ ውስጥ ጥርጥርም ማወላወልም የለም።"
+   ],
+   "text": "ያ በዒሳ ጉዳይ በአንተ ላይ የምንተርከው የመልክተኝነትህንና በእውነትና በውሸት መካከል የሚለየውን ጥበብ የተሞላውን ቁርኣን ትክክለኛነት የሚያመለክቱ ግልጽ ማስረጃዎች ነው፤ በእርሱ ውስጥ ጥርጥርም ማወላወልም የለም።",
+   "backSentences": [
+    "That which We relate to you about 'Isa is of the clear proofs of the truth of your message, and of the truth of the wise Quran which separates truth from falsehood; there is no doubt or wavering in it."
+   ],
+   "backTranslation": "That which We relate to you about 'Isa is of the clear proofs of the truth of your message, and of the truth of the wise Quran which separates truth from falsehood; there is no doubt or wavering in it.",
+   "glossaryTerms": [
+    "m.isa",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
