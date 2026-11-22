@@ -1415,6 +1415,573 @@
    "reviewer": null
   },
   {
+   "id": "quran:15:66",
+   "ar": "وأوحينا إلى لوط أن قومك مستأصَلون بالهلاك عن آخرهم عند طلوع الصبح.",
+   "sentences": [
+    "Kuma Mun yi wahayi zuwa ga Lũɗu cewa za a shafe mutanensa da halaka har na ƙarshensu a lokacin ketowar alfijir."
+   ],
+   "text": "Kuma Mun yi wahayi zuwa ga Lũɗu cewa za a shafe mutanensa da halaka har na ƙarshensu a lokacin ketowar alfijir.",
+   "backSentences": [
+    "And We revealed to Lot that his people would be wiped out by destruction to the last of them at the break of dawn."
+   ],
+   "backTranslation": "And We revealed to Lot that his people would be wiped out by destruction to the last of them at the break of dawn.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:67",
+   "ar": "وجاء أهل مدينة لوط إلى لوط حين علموا بمن عنده من الضيوف، وهم فرحون يستبشرون بضيوفه؛ ليأخذوهم ويفعلوا بهم الفاحشة.",
+   "sentences": [
+    "Kuma mutanen garin Lũɗu suka zo wurin Lũɗu a lokacin da suka san baƙin da ke wurinsa, suna farin ciki, suna murna da baƙinsa;",
+    "domin su kama su su aikata alfasha da su."
+   ],
+   "text": "Kuma mutanen garin Lũɗu suka zo wurin Lũɗu a lokacin da suka san baƙin da ke wurinsa, suna farin ciki, suna murna da baƙinsa; domin su kama su su aikata alfasha da su.",
+   "backSentences": [
+    "And the people of Lot's city came to Lot when they learned of the guests who were with him, rejoicing and delighted at his guests;",
+    "so as to seize them and commit indecency with them."
+   ],
+   "backTranslation": "And the people of Lot's city came to Lot when they learned of the guests who were with him, rejoicing and delighted at his guests; so as to seize them and commit indecency with them.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:68",
+   "ar": "قال لهم لوط: إن هؤلاء ضيفي وهم في حمايتي فلا تفضحوني، وخافوا عقاب الله، ولا تتعرضوا لهم، فتوقعوني في الذل والهوان بإيذائكم لضيوفي.",
+   "sentences": [
+    "Lũɗu ya ce musu: Lalle waɗannan baƙina ne, kuma suna ƙarƙashin kariyata, don haka kada ku kunyata ni; ku ji tsoron azabar Allah, kada ku taɓa su, har ku jefa ni cikin ƙasƙanci da wulakanci ta hanyar cutar da baƙina."
+   ],
+   "text": "Lũɗu ya ce musu: Lalle waɗannan baƙina ne, kuma suna ƙarƙashin kariyata, don haka kada ku kunyata ni; ku ji tsoron azabar Allah, kada ku taɓa su, har ku jefa ni cikin ƙasƙanci da wulakanci ta hanyar cutar da baƙina.",
+   "backSentences": [
+    "Lot said to them: Indeed these are my guests and they are under my protection, so do not disgrace me; fear the punishment of Allah and do not molest them, so that you cast me into humiliation and disgrace by harming my guests."
+   ],
+   "backTranslation": "Lot said to them: Indeed these are my guests and they are under my protection, so do not disgrace me; fear the punishment of Allah and do not molest them, so that you cast me into humiliation and disgrace by harming my guests.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:69",
+   "ar": "قال لهم لوط: إن هؤلاء ضيفي وهم في حمايتي فلا تفضحوني، وخافوا عقاب الله، ولا تتعرضوا لهم، فتوقعوني في الذل والهوان بإيذائكم لضيوفي.",
+   "sentences": [
+    "Lũɗu ya ce musu: Lalle waɗannan baƙina ne, kuma suna ƙarƙashin kariyata, don haka kada ku kunyata ni; ku ji tsoron azabar Allah, kada ku taɓa su, har ku jefa ni cikin ƙasƙanci da wulakanci ta hanyar cutar da baƙina."
+   ],
+   "text": "Lũɗu ya ce musu: Lalle waɗannan baƙina ne, kuma suna ƙarƙashin kariyata, don haka kada ku kunyata ni; ku ji tsoron azabar Allah, kada ku taɓa su, har ku jefa ni cikin ƙasƙanci da wulakanci ta hanyar cutar da baƙina.",
+   "backSentences": [
+    "Lot said to them: Indeed these are my guests and they are under my protection, so do not disgrace me; fear the punishment of Allah and do not molest them, so that you cast me into humiliation and disgrace by harming my guests."
+   ],
+   "backTranslation": "Lot said to them: Indeed these are my guests and they are under my protection, so do not disgrace me; fear the punishment of Allah and do not molest them, so that you cast me into humiliation and disgrace by harming my guests.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:70",
+   "ar": "قال قومه: أولم نَنْهَكَ أن تضيِّف أحدا من العالمين؛ لأنَّا نريد منهم الفاحشة؟",
+   "sentences": [
+    "Mutanensa suka ce: Ashe ba mu hana ka ka yi wa wani daga cikin talikai baƙunci ba;",
+    "saboda muna nufin aikata alfasha da su?"
+   ],
+   "text": "Mutanensa suka ce: Ashe ba mu hana ka ka yi wa wani daga cikin talikai baƙunci ba; saboda muna nufin aikata alfasha da su?",
+   "backSentences": [
+    "His people said: Did we not forbid you to host anyone of all people;",
+    "because we want indecency with them?"
+   ],
+   "backTranslation": "His people said: Did we not forbid you to host anyone of all people; because we want indecency with them?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:73",
+   "ar": "يقسم الخالق بمن يشاء وبما يشاء، أما المخلوق فلا يجوز له القسم إلا بالله، وقد أقسم الله تعالى بحياة محمد صلى الله عليه وسلم تشريفًا له. إن قوم لوط في غفلة شديدة يترددون ويتمادون، حتى حلَّتْ بهم صاعقة العذاب وقت شروق الشمس.",
+   "sentences": [
+    "Mahalicci Yana rantsuwa da wanda Ya so da abin da Ya so; amma halitta, bai halatta gare shi ya yi rantsuwa ba sai da Allah; kuma Allah Maɗaukaki Ya yi rantsuwa da rayuwar Muhammadu ﷺ domin girmama shi.",
+    "Lalle mutanen Lũɗu suna cikin gafala mai tsanani, suna kai-komo, suna ci gaba a cikinta, har tsawar azaba ta sauka a kansu a lokacin fitowar rana."
+   ],
+   "text": "Mahalicci Yana rantsuwa da wanda Ya so da abin da Ya so; amma halitta, bai halatta gare shi ya yi rantsuwa ba sai da Allah; kuma Allah Maɗaukaki Ya yi rantsuwa da rayuwar Muhammadu ﷺ domin girmama shi. Lalle mutanen Lũɗu suna cikin gafala mai tsanani, suna kai-komo, suna ci gaba a cikinta, har tsawar azaba ta sauka a kansu a lokacin fitowar rana.",
+   "backSentences": [
+    "The Creator swears by whom He wills and by what He wills; as for the created, it is not permitted for him to swear except by Allah; and Allah the Exalted swore by the life of Muhammad ﷺ to honour him.",
+    "Indeed the people of Lot were in severe heedlessness, wavering and persisting in it, until the thunderbolt of punishment fell upon them at the time of sunrise."
+   ],
+   "backTranslation": "The Creator swears by whom He wills and by what He wills; as for the created, it is not permitted for him to swear except by Allah; and Allah the Exalted swore by the life of Muhammad ﷺ to honour him. Indeed the people of Lot were in severe heedlessness, wavering and persisting in it, until the thunderbolt of punishment fell upon them at the time of sunrise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:74",
+   "ar": "فقلبنا قُراهم فجعلنا عاليها سافلها، وأمطرنا عليهم حجارة من طين متصلب متين.",
+   "sentences": [
+    "Sai Muka birkice alƙaryunsu: “Muka sanya samanta ya kõma ƙasanta, kuma Muka yi ruwan duwãtsu” [Sũrar Al-Hijr 15:74, ma'anar Alƙur'ãni ta Gummi] a kansu na yumɓu mai ƙarfi, mai tauri."
+   ],
+   "text": "Sai Muka birkice alƙaryunsu: “Muka sanya samanta ya kõma ƙasanta, kuma Muka yi ruwan duwãtsu” [Sũrar Al-Hijr 15:74, ma'anar Alƙur'ãni ta Gummi] a kansu na yumɓu mai ƙarfi, mai tauri.",
+   "backSentences": [
+    "So We overturned their towns: \"We made its top become its bottom, and We rained stones\" [15:74, translation of the meanings by Gummi] upon them of hard, firm clay."
+   ],
+   "backTranslation": "So We overturned their towns: \"We made its top become its bottom, and We rained stones\" [15:74, translation of the meanings by Gummi] upon them of hard, firm clay.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:74",
+     "sura": 15,
+     "aya": 74,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Muka sanya samanta ya kõma ƙasanta, kuma Muka yi ruwan duwãtsu",
+     "ar": "فَجَعَلْنَا عَالِيَهَا سَافِلَهَا وَأَمْطَرْنَا عَلَيْهِمْ حِجَارَةً",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:75",
+   "ar": "إن فيما أصابهم لَعظاتٍ للناظرين المعتبرين، وإن قراهم لفي طريق ثابت يراها المسافرون المارُّون بها. إن في إهلاكنا لهم لَدلالةً بيِّنةً للمصدقين العاملين بشرع الله.",
+   "sentences": [
+    "Lalle a cikin abin da ya same su akwai wa'azi ga masu dubawa masu ɗaukar darasi; kuma lalle alƙaryunsu suna kan hanya tabbatacciya, matafiya masu wucewa ta wurinsu suna ganinsu.",
+    "Lalle a cikin halakar da Muka yi musu akwai alama bayyananna ga masu gaskatawa, masu aiki da shari'ar Allah."
+   ],
+   "text": "Lalle a cikin abin da ya same su akwai wa'azi ga masu dubawa masu ɗaukar darasi; kuma lalle alƙaryunsu suna kan hanya tabbatacciya, matafiya masu wucewa ta wurinsu suna ganinsu. Lalle a cikin halakar da Muka yi musu akwai alama bayyananna ga masu gaskatawa, masu aiki da shari'ar Allah.",
+   "backSentences": [
+    "Indeed in what befell them are lessons for those who look and take heed; and indeed their towns are on an established road, which the travellers passing by them see.",
+    "Indeed in Our destroying them is a clear sign for those who believe and act by the law of Allah."
+   ],
+   "backTranslation": "Indeed in what befell them are lessons for those who look and take heed; and indeed their towns are on an established road, which the travellers passing by them see. Indeed in Our destroying them is a clear sign for those who believe and act by the law of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:77",
+   "ar": "إن فيما أصابهم لَعظاتٍ للناظرين المعتبرين، وإن قراهم لفي طريق ثابت يراها المسافرون المارُّون بها. إن في إهلاكنا لهم لَدلالةً بيِّنةً للمصدقين العاملين بشرع الله.",
+   "sentences": [
+    "Lalle a cikin abin da ya same su akwai wa'azi ga masu dubawa masu ɗaukar darasi; kuma lalle alƙaryunsu suna kan hanya tabbatacciya, matafiya masu wucewa ta wurinsu suna ganinsu.",
+    "Lalle a cikin halakar da Muka yi musu akwai alama bayyananna ga masu gaskatawa, masu aiki da shari'ar Allah."
+   ],
+   "text": "Lalle a cikin abin da ya same su akwai wa'azi ga masu dubawa masu ɗaukar darasi; kuma lalle alƙaryunsu suna kan hanya tabbatacciya, matafiya masu wucewa ta wurinsu suna ganinsu. Lalle a cikin halakar da Muka yi musu akwai alama bayyananna ga masu gaskatawa, masu aiki da shari'ar Allah.",
+   "backSentences": [
+    "Indeed in what befell them are lessons for those who look and take heed; and indeed their towns are on an established road, which the travellers passing by them see.",
+    "Indeed in Our destroying them is a clear sign for those who believe and act by the law of Allah."
+   ],
+   "backTranslation": "Indeed in what befell them are lessons for those who look and take heed; and indeed their towns are on an established road, which the travellers passing by them see. Indeed in Our destroying them is a clear sign for those who believe and act by the law of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:79",
+   "ar": "وقد كان أصحاب المدينة الملتفة الشجر -وهم قوم شعيب- ظالمين لأنفسهم لكفرهم بالله ورسولهم الكريم، فانتقمنا منهم بالرجفة وعذاب يوم الظلة، وإن مساكن قوم لوط وشعيب لفي طريق واضح يمرُّ بهما الناس في سفرهم فيعتبرون.",
+   "sentences": [
+    "Kuma lalle mutanen garin da itatuwa suka cunkushe – su ne mutanen Shu'aibu – sun kasance masu zaluntar kansu saboda kafircinsu da Allah da Manzonsu mai daraja; sai Muka yi musu azabar ramuwa da girgizar ƙasa da azabar ranar inuwar gajimare; kuma lalle mazaunan mutanen Lũɗu da Shu'aibu suna kan hanya bayyananna wadda mutane ke wucewa ta wurinsu a tafiye-tafiyensu, sai su ɗauki darasi."
+   ],
+   "text": "Kuma lalle mutanen garin da itatuwa suka cunkushe – su ne mutanen Shu'aibu – sun kasance masu zaluntar kansu saboda kafircinsu da Allah da Manzonsu mai daraja; sai Muka yi musu azabar ramuwa da girgizar ƙasa da azabar ranar inuwar gajimare; kuma lalle mazaunan mutanen Lũɗu da Shu'aibu suna kan hanya bayyananna wadda mutane ke wucewa ta wurinsu a tafiye-tafiyensu, sai su ɗauki darasi.",
+   "backSentences": [
+    "And indeed the people of the city of dense trees – they are the people of Shu'ayb – were wronging themselves by their disbelief in Allah and their noble Messenger; so We took retribution on them with the earthquake and the punishment of the day of the shadowing cloud; and indeed the dwellings of the people of Lot and of Shu'ayb are on a clear road which people pass by on their journeys, and so take heed."
+   ],
+   "backTranslation": "And indeed the people of the city of dense trees – they are the people of Shu'ayb – were wronging themselves by their disbelief in Allah and their noble Messenger; so We took retribution on them with the earthquake and the punishment of the day of the shadowing cloud; and indeed the dwellings of the people of Lot and of Shu'ayb are on a clear road which people pass by on their journeys, and so take heed.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:81",
+   "ar": "وآتينا قوم صالح آياتنا الدالة على صحة ما جاءهم به صالح من الحق، ومن جملتها الناقة، فلم يعتبروا بها، وكانوا عنها مبتعدين معرضين.",
+   "sentences": [
+    "Kuma Muka bai wa mutanen Sãlihu ayoyinMu masu nuna ingancin gaskiyar da Sãlihu ya zo musu da ita, daga cikinsu har da taguwa; amma ba su ɗauki darasi da su ba, kuma sun kasance masu nisanta daga gare su, masu bijirewa."
+   ],
+   "text": "Kuma Muka bai wa mutanen Sãlihu ayoyinMu masu nuna ingancin gaskiyar da Sãlihu ya zo musu da ita, daga cikinsu har da taguwa; amma ba su ɗauki darasi da su ba, kuma sun kasance masu nisanta daga gare su, masu bijirewa.",
+   "backSentences": [
+    "And We gave the people of Salih Our signs showing the soundness of the truth that Salih brought them, among them the she-camel; but they did not take heed of them, and they kept far from them, turning away."
+   ],
+   "backTranslation": "And We gave the people of Salih Our signs showing the soundness of the truth that Salih brought them, among them the she-camel; but they did not take heed of them, and they kept far from them, turning away.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:82",
+   "ar": "وكانوا ينحتون الجبال، فيتخذون منها بيوتًا، وهم آمنون من أن تسقط عليهم أو تخرب.",
+   "sentences": [
+    "Kuma sun kasance suna sassaƙa duwatsu, suna yin gidaje daga cikinsu, alhali suna amintattu daga faɗuwarsu a kansu ko rushewarsu."
+   ],
+   "text": "Kuma sun kasance suna sassaƙa duwatsu, suna yin gidaje daga cikinsu, alhali suna amintattu daga faɗuwarsu a kansu ko rushewarsu.",
+   "backSentences": [
+    "And they used to hew the mountains, making houses from them, while feeling safe from their falling on them or crumbling."
+   ],
+   "backTranslation": "And they used to hew the mountains, making houses from them, while feeling safe from their falling on them or crumbling.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:83",
+   "ar": "فأخذتهم صاعقة العذاب وقت الصباح مبكرين، فما دفع عنهم عذابَ الله الأموالُ والحصونُ في الجبال، ولا ما أُعطوه من قوة وجاه.",
+   "sentences": [
+    "Sai tsawar azaba ta kama su a lokacin safiya da wuri; dukiya da garu a cikin duwatsu ba su kare musu azabar Allah ba, haka nan abin da aka ba su na ƙarfi da daraja."
+   ],
+   "text": "Sai tsawar azaba ta kama su a lokacin safiya da wuri; dukiya da garu a cikin duwatsu ba su kare musu azabar Allah ba, haka nan abin da aka ba su na ƙarfi da daraja.",
+   "backSentences": [
+    "So the thunderbolt of punishment seized them in the early morning; wealth and the fortresses in the mountains did not ward off from them the punishment of Allah, nor did the strength and standing they had been given."
+   ],
+   "backTranslation": "So the thunderbolt of punishment seized them in the early morning; wealth and the fortresses in the mountains did not ward off from them the punishment of Allah, nor did the strength and standing they had been given.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:84",
+   "ar": "فأخذتهم صاعقة العذاب وقت الصباح مبكرين، فما دفع عنهم عذابَ الله الأموالُ والحصونُ في الجبال، ولا ما أُعطوه من قوة وجاه.",
+   "sentences": [
+    "Sai tsawar azaba ta kama su a lokacin safiya da wuri; dukiya da garu a cikin duwatsu ba su kare musu azabar Allah ba, haka nan abin da aka ba su na ƙarfi da daraja."
+   ],
+   "text": "Sai tsawar azaba ta kama su a lokacin safiya da wuri; dukiya da garu a cikin duwatsu ba su kare musu azabar Allah ba, haka nan abin da aka ba su na ƙarfi da daraja.",
+   "backSentences": [
+    "So the thunderbolt of punishment seized them in the early morning; wealth and the fortresses in the mountains did not ward off from them the punishment of Allah, nor did the strength and standing they had been given."
+   ],
+   "backTranslation": "So the thunderbolt of punishment seized them in the early morning; wealth and the fortresses in the mountains did not ward off from them the punishment of Allah, nor did the strength and standing they had been given.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:85",
+   "ar": "وما خلَقْنا السموات والأرض وما بينهما إلا بالحق دالتين على كمال خالقهما واقتداره، وأنه الذي لا تنبغي العبادة إلا له وحده لا شريك له. وإن الساعة التي تقوم فيها القيامة لآتية لا محالة؛ لتوفَّى كل نفس بما عملت، فاعف -أيها الرسول- عن المشركين، واصفح عنهم وتجاوز عما يفعلونه.",
+   "sentences": [
+    "Kuma “ba Mu halicci sammai da ƙasa da abin da yake a tsakãninsu ba fãce da gaskiya” [Sũrar Al-Hijr 15:85, ma'anar Alƙur'ãni ta Gummi], suna masu nuna cikar Mahaliccinsu da ikonSa, da kuma cewa Shi ne wanda bauta ba ta cancanta ba sai gare Shi kaɗai, ba Shi da abokin tarayya.",
+    "Kuma lalle Sa'ar da Ƙiyãma za ta tsaya a cikinta mai zuwa ce babu makawa;",
+    "domin a cika wa kowane rai abin da ya aikata; don haka ka yafe – ya Manzo – wa mushirikai, ka kau da kai daga gare su, ka ƙyale abin da suke aikatawa."
+   ],
+   "text": "Kuma “ba Mu halicci sammai da ƙasa da abin da yake a tsakãninsu ba fãce da gaskiya” [Sũrar Al-Hijr 15:85, ma'anar Alƙur'ãni ta Gummi], suna masu nuna cikar Mahaliccinsu da ikonSa, da kuma cewa Shi ne wanda bauta ba ta cancanta ba sai gare Shi kaɗai, ba Shi da abokin tarayya. Kuma lalle Sa'ar da Ƙiyãma za ta tsaya a cikinta mai zuwa ce babu makawa; domin a cika wa kowane rai abin da ya aikata; don haka ka yafe – ya Manzo – wa mushirikai, ka kau da kai daga gare su, ka ƙyale abin da suke aikatawa.",
+   "backSentences": [
+    "And \"We did not create the heavens and the earth and what is between them except with truth\" [15:85, translation of the meanings by Gummi], showing the perfection of their Creator and His power, and that He is the one to whom alone worship is due, who has no partner.",
+    "And indeed the Hour in which the Resurrection will take place is surely coming;",
+    "so that every soul is paid in full for what it did; so pardon – O Messenger – the polytheists, overlook them and let pass what they do."
+   ],
+   "backTranslation": "And \"We did not create the heavens and the earth and what is between them except with truth\" [15:85, translation of the meanings by Gummi], showing the perfection of their Creator and His power, and that He is the one to whom alone worship is due, who has no partner. And indeed the Hour in which the Resurrection will take place is surely coming; so that every soul is paid in full for what it did; so pardon – O Messenger – the polytheists, overlook them and let pass what they do.",
+   "glossaryTerms": [
+    "m.ibadah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:85",
+     "sura": 15,
+     "aya": 85,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ba Mu halicci sammai da ƙasa da abin da yake a tsakãninsu ba fãce da gaskiya",
+     "ar": "وَمَا خَلَقْنَا السَّمَاوَاتِ وَالْأَرْضَ وَمَا بَيْنَهُمَا إِلَّا بِالْحَقِّ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:86",
+   "ar": "إنَّ ربك هو الخلاَّق لكل شيء، العليم به، فلا يعجزه شيء في الأرض ولا في السماء، ولا يخفى عليه.",
+   "sentences": [
+    "“Lalle ne Ubangijinka, shi ne Mai yawan halitta, Masani.” [Sũrar Al-Hijr 15:86, ma'anar Alƙur'ãni ta Gummi] – Mai halittar kowane abu, Masani game da shi –; babu wani abu da ya gagare Shi “a cikin ƙasa, kuma bãbu a cikin sama” [Sũrar Al Imran 3:5, ma'anar Alƙur'ãni ta Gummi], kuma babu abin da ke ɓoye a gare Shi."
+   ],
+   "text": "“Lalle ne Ubangijinka, shi ne Mai yawan halitta, Masani.” [Sũrar Al-Hijr 15:86, ma'anar Alƙur'ãni ta Gummi] – Mai halittar kowane abu, Masani game da shi –; babu wani abu da ya gagare Shi “a cikin ƙasa, kuma bãbu a cikin sama” [Sũrar Al Imran 3:5, ma'anar Alƙur'ãni ta Gummi], kuma babu abin da ke ɓoye a gare Shi.",
+   "backSentences": [
+    "“Indeed, your Lord - He is the Knowing Creator.” [15:86, in the Sahih International translation] – the Creator of everything, Knowing of it –; nothing is beyond Him \"in the earth, and none in the heaven\" [3:5, translation of the meanings by Gummi], and nothing is hidden from Him."
+   ],
+   "backTranslation": "“Indeed, your Lord - He is the Knowing Creator.” [15:86, in the Sahih International translation] – the Creator of everything, Knowing of it –; nothing is beyond Him \"in the earth, and none in the heaven\" [3:5, translation of the meanings by Gummi], and nothing is hidden from Him.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:86",
+     "sura": 15,
+     "aya": 86,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne Ubangijinka, shi ne Mai yawan halitta, Masani.",
+     "ar": "إِنَّ رَبَّكَ هُوَ الْخَلَّاقُ الْعَلِيمُ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:5",
+     "sura": 3,
+     "aya": 5,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "a cikin ƙasa, kuma bãbu a cikin sama",
+     "ar": "فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
+     "edge": "شيء",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:88",
+   "ar": "لا تنظر بعينيك وتتمنَّ ما مَتَّعْنا به أصنافًا من الكفار مِن مُتَع الدنيا، ولا تحزن على كفرهم، وتواضَعْ للمؤمنين بالله ورسوله.",
+   "sentences": [
+    "Kada ka kalla da idanunka, kana burin abin da Muka jiyar da wasu nau'o'i na kãfirai daɗinsa daga jin daɗin dũniya, kuma kada ka yi baƙin ciki a kan kafircinsu, kuma ka ƙasƙantar da kai ga mũminai masu imani da Allah da ManzonSa."
+   ],
+   "text": "Kada ka kalla da idanunka, kana burin abin da Muka jiyar da wasu nau'o'i na kãfirai daɗinsa daga jin daɗin dũniya, kuma kada ka yi baƙin ciki a kan kafircinsu, kuma ka ƙasƙantar da kai ga mũminai masu imani da Allah da ManzonSa.",
+   "backSentences": [
+    "Do not look with your eyes, longing for what We have given certain kinds of the disbelievers to enjoy of the pleasures of the world, and do not grieve over their disbelief, and be humble towards the believers who believe in Allah and His Messenger."
+   ],
+   "backTranslation": "Do not look with your eyes, longing for what We have given certain kinds of the disbelievers to enjoy of the pleasures of the world, and do not grieve over their disbelief, and be humble towards the believers who believe in Allah and His Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.kuffar",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:89",
+   "ar": "وقل: إني أنا المنذر الموضِّح لما يهتدي به الناس إلى الإيمان بالله رب العالمين، ومنذركم أن يصيبكم العذاب، كما أنزله الله على الذين قسَّموا القرآن، فآمنوا ببعضه، وكفروا ببعضه الآخر من اليهود والنصارى وغيرهم.",
+   "sentences": [
+    "Kuma ka ce: Lalle ni ne mai gargaɗi, mai bayyana abin da mutane ke shiryuwa da shi zuwa ĩmãni da Allah, Ubangijin talikai, kuma mai gargaɗin ku daga azaba ta same ku, kamar yadda Allah Ya saukar da ita a kan waɗanda suka rarraba Alƙur'ãni, suka yi imani da wani sashensa, suka kafirta da wani sashensa, daga Yahudawa da Nasara da waɗansunsu."
+   ],
+   "text": "Kuma ka ce: Lalle ni ne mai gargaɗi, mai bayyana abin da mutane ke shiryuwa da shi zuwa ĩmãni da Allah, Ubangijin talikai, kuma mai gargaɗin ku daga azaba ta same ku, kamar yadda Allah Ya saukar da ita a kan waɗanda suka rarraba Alƙur'ãni, suka yi imani da wani sashensa, suka kafirta da wani sashensa, daga Yahudawa da Nasara da waɗansunsu.",
+   "backSentences": [
+    "And say: Indeed I am the warner who makes clear that by which people are guided to faith in Allah, the Lord of the worlds, and who warns you lest the punishment strike you, as Allah sent it down upon those who divided the Qur'an, believing in part of it and disbelieving in another part, of the Jews, the Christians and others."
+   ],
+   "backTranslation": "And say: Indeed I am the warner who makes clear that by which people are guided to faith in Allah, the Lord of the worlds, and who warns you lest the punishment strike you, as Allah sent it down upon those who divided the Qur'an, believing in part of it and disbelieving in another part, of the Jews, the Christians and others.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:91",
+   "ar": "وهم الذين جعلوا القرآن أقسامًا وأجزاء، فمنهم من يقول: سحر، ومنهم من يقول كَهَانة، ومنهم من يقول غير ذلك، يصرِّفونه بحسب أهوائهم؛ ليصدوا الناس عن الهدى.",
+   "sentences": [
+    "Su ne waɗanda suka mayar da Alƙur'ãni kashi-kashi da sassa-sassa: daga cikinsu akwai mai cewa sihiri ne, wani na cewa bokanci ne, wani kuma na faɗin wani abu daban; suna jujjuya shi gwargwadon son zuciyarsu;",
+    "domin su kange mutane daga shiriya."
+   ],
+   "text": "Su ne waɗanda suka mayar da Alƙur'ãni kashi-kashi da sassa-sassa: daga cikinsu akwai mai cewa sihiri ne, wani na cewa bokanci ne, wani kuma na faɗin wani abu daban; suna jujjuya shi gwargwadon son zuciyarsu; domin su kange mutane daga shiriya.",
+   "backSentences": [
+    "They are those who made the Qur'an into portions and parts: among them is one who says it is magic, another who says it is soothsaying, and another who says something else; they turn it about according to their whims;",
+    "to bar people from guidance."
+   ],
+   "backTranslation": "They are those who made the Qur'an into portions and parts: among them is one who says it is magic, another who says it is soothsaying, and another who says something else; they turn it about according to their whims; to bar people from guidance.",
+   "glossaryTerms": [
+    "m.huda",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:93",
+   "ar": "فوربك لنحاسبنَّهم يوم القيامة ولنجزينهم أجمعين، عن تقسيمهم للقرآن بافتراءاتهم، وتحريفه وتبديله، وغير ذلك مما كانوا يعملونه من عبادة الأوثان، ومن المعاصي والآثام. وفي هذا ترهيب وزجر لهم من الإقامة على هذه الأفعال القبيحة.",
+   "sentences": [
+    "Na rantse da Ubangijinka, haƙiƙa za Mu yi musu lissafi a Ranar Ƙiyãma, kuma haƙiƙa za Mu saka musu gaba ɗaya, a kan rarraba Alƙur'ãni da suka yi da ƙage-ƙagensu, da karkatar da shi da canza shi, da wasu abubuwa da suka kasance suna aikatawa na bautar gumaka da saɓo da zunubai.",
+    "Kuma a cikin wannan akwai tsoratarwa da tsawatarwa gare su daga dawwama a kan waɗannan munanan ayyuka."
+   ],
+   "text": "Na rantse da Ubangijinka, haƙiƙa za Mu yi musu lissafi a Ranar Ƙiyãma, kuma haƙiƙa za Mu saka musu gaba ɗaya, a kan rarraba Alƙur'ãni da suka yi da ƙage-ƙagensu, da karkatar da shi da canza shi, da wasu abubuwa da suka kasance suna aikatawa na bautar gumaka da saɓo da zunubai. Kuma a cikin wannan akwai tsoratarwa da tsawatarwa gare su daga dawwama a kan waɗannan munanan ayyuka.",
+   "backSentences": [
+    "By your Lord, We will surely call them to account on the Day of Resurrection, and We will surely requite them all, for their dividing of the Qur'an with their fabrications, and for distorting and altering it, and for other things they used to do of worshipping idols and of sins and transgressions.",
+    "And in this is an intimidation and a rebuke to them against persisting in these ugly deeds."
+   ],
+   "backTranslation": "By your Lord, We will surely call them to account on the Day of Resurrection, and We will surely requite them all, for their dividing of the Qur'an with their fabrications, and for distorting and altering it, and for other things they used to do of worshipping idols and of sins and transgressions. And in this is an intimidation and a rebuke to them against persisting in these ugly deeds.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:94",
+   "ar": "فاجهر بدعوة الحق التي أمرك الله بها، ولا تبال بالمشركين، فقد برَّأك الله ممَّا يقولون.",
+   "sentences": [
+    "Ka bayyana kiran gaskiya da Allah Ya umurce ka da shi a fili, kuma kada ka damu da mushirikai, domin Allah Ya kuɓutar da kai daga abin da suke faɗa."
+   ],
+   "text": "Ka bayyana kiran gaskiya da Allah Ya umurce ka da shi a fili, kuma kada ka damu da mushirikai, domin Allah Ya kuɓutar da kai daga abin da suke faɗa.",
+   "backSentences": [
+    "Proclaim openly the call to the truth that Allah has commanded you, and do not mind the polytheists, for Allah has cleared you of what they say."
+   ],
+   "backTranslation": "Proclaim openly the call to the truth that Allah has commanded you, and do not mind the polytheists, for Allah has cleared you of what they say.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:96",
+   "ar": "إنَّا كَفَيْناك المستهزئين الساخرين من زعماء قريش، الذين اتخذوا شريكًا مع الله من الأوثان وغيرها، فسوف يعلمون عاقبة عملهم في الدنيا والآخرة.",
+   "sentences": [
+    "“Lalle ne Mũ Mun isar maka daga mãsu izgili.” [Sũrar Al-Hijr 15:95, ma'anar Alƙur'ãni ta Gummi] – masu yin ba'a daga shugabannin Kuraishãwa –, waɗanda suka riƙi abokin tarayya tare da Allah daga gumaka da waɗansunsu; to da sannu za su san ƙarshen aikinsu a dũniya da Lãhira."
+   ],
+   "text": "“Lalle ne Mũ Mun isar maka daga mãsu izgili.” [Sũrar Al-Hijr 15:95, ma'anar Alƙur'ãni ta Gummi] – masu yin ba'a daga shugabannin Kuraishãwa –, waɗanda suka riƙi abokin tarayya tare da Allah daga gumaka da waɗansunsu; to da sannu za su san ƙarshen aikinsu a dũniya da Lãhira.",
+   "backSentences": [
+    "“Indeed, We are sufficient for you against the mockers” [15:95, in the Sahih International translation] – the scoffers among the chiefs of Quraysh –, who took a partner with Allah from among idols and others; they will soon know the outcome of their deeds in this world and the Hereafter."
+   ],
+   "backTranslation": "“Indeed, We are sufficient for you against the mockers” [15:95, in the Sahih International translation] – the scoffers among the chiefs of Quraysh –, who took a partner with Allah from among idols and others; they will soon know the outcome of their deeds in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.quraysh"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:95",
+     "sura": 15,
+     "aya": 95,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne Mũ Mun isar maka daga mãsu izgili.",
+     "ar": "إِنَّا كَفَيْنَاكَ الْمُسْتَهْزِئِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:97",
+   "ar": "ولقد نعلم بانقباض صدرك -أيها الرسول-؛ بسبب ما يقوله المشركون فيك وفي دعوتك.",
+   "sentences": [
+    "Kuma haƙiƙa Mun san ƙuncin ƙirjinka – ya Manzo –;",
+    "saboda abin da mushirikai suke faɗa game da kai da kuma kiranka."
+   ],
+   "text": "Kuma haƙiƙa Mun san ƙuncin ƙirjinka – ya Manzo –; saboda abin da mushirikai suke faɗa game da kai da kuma kiranka.",
+   "backSentences": [
+    "And We indeed know the tightness of your breast – O Messenger –;",
+    "because of what the polytheists say about you and your call."
+   ],
+   "backTranslation": "And We indeed know the tightness of your breast – O Messenger –; because of what the polytheists say about you and your call.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:98",
+   "ar": "فافزع إلى ربك عند ضيق صدرك، وسَبِّح بحمده شاكرًا له مثنيا عليه، وكن من المصلِّين لله العابدين له، فإن ذلك يكفيك ما أهمَّك.",
+   "sentences": [
+    "Don haka ka nemi mafaka ga Ubangijinka yayin da ƙirjinka ya yi ƙunci, ka yi tasbihi tare da gode Masa, kana mai yi Masa godiya, mai yabonSa, kuma ka kasance daga masu salla ga Allah, masu bauta Masa; domin wannan zai isar maka abin da ya dame ka."
+   ],
+   "text": "Don haka ka nemi mafaka ga Ubangijinka yayin da ƙirjinka ya yi ƙunci, ka yi tasbihi tare da gode Masa, kana mai yi Masa godiya, mai yabonSa, kuma ka kasance daga masu salla ga Allah, masu bauta Masa; domin wannan zai isar maka abin da ya dame ka.",
+   "backSentences": [
+    "So turn for refuge to your Lord when your breast is tight, glorify Him with His praise, thanking Him and extolling Him, and be among those who pray to Allah and worship Him; for that will suffice you against what troubles you."
+   ],
+   "backTranslation": "So turn for refuge to your Lord when your breast is tight, glorify Him with His praise, thanking Him and extolling Him, and be among those who pray to Allah and worship Him; for that will suffice you against what troubles you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:99",
+   "ar": "واستمِرَّ في عبادة ربك مدة حياتك حتى يأتيك اليقين، وهو الموت. وامتثل رسول الله صلى الله عليه وسلم أمر ربه، فلم يزل دائبًا في عبادة الله، حتى أتاه اليقين من ربه.",
+   "sentences": [
+    "Kuma ka dawwama a kan bautar Ubangijinka tsawon rayuwarka har yaƙini ya zo maka, wato mutuwa.",
+    "Kuma Manzon Allah ﷺ ya bi umurnin Ubangijinsa, bai gushe ba yana dagewa a kan bautar Allah har yaƙini ya zo masa daga Ubangijinsa."
+   ],
+   "text": "Kuma ka dawwama a kan bautar Ubangijinka tsawon rayuwarka har yaƙini ya zo maka, wato mutuwa. Kuma Manzon Allah ﷺ ya bi umurnin Ubangijinsa, bai gushe ba yana dagewa a kan bautar Allah har yaƙini ya zo masa daga Ubangijinsa.",
+   "backSentences": [
+    "And continue in the worship of your Lord throughout your life until the certainty comes to you, that is, death.",
+    "And the Messenger of Allah ﷺ obeyed the command of his Lord, and did not cease to persevere in the worship of Allah until the certainty came to him from his Lord."
+   ],
+   "backTranslation": "And continue in the worship of your Lord throughout your life until the certainty comes to you, that is, death. And the Messenger of Allah ﷺ obeyed the command of his Lord, and did not cease to persevere in the worship of Allah until the certainty came to him from his Lord.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:16:1",
    "ar": "قَرُب قيام الساعة وقضاء الله بعذابكم -أيها الكفار- فلا تستعجلوا العذاب استهزاء بوعيد الرسول لكم. تنزَّه الله سبحانه وتعالى عن الشرك والشركاء.",
    "sentences": [
