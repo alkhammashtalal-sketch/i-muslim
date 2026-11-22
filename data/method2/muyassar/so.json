@@ -6838,6 +6838,391 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:12",
+   "ar": "قل -أيها الرسول-، للذين كفروا من اليهود وغيرهم والذين استهانوا بنصرك في \"بَدْر\": إنكم ستُهْزَمون في الدنيا وستموتون على الكفر، وتحشرون إلى نار جهنم؛ لتكون فراشًا دائمًا لكم، وبئس الفراش.",
+   "sentences": [
+    "Dheh – Rasuulow – kuwa gaaloobay oo Yuhuudda iyo kuwa kale ah, iyo kuwii fudaydsaday guushaadii \"Badar\": Waa laydinka adkaan doonaa adduunka, waxaadna ku dhiman doontaan gaalnimo, waxaana laydin soo kulmin doonaa Naarta Jahannam;",
+    "si ay idiin noqoto gogol joogto ah, waana gogosha ugu xun."
+   ],
+   "text": "Dheh – Rasuulow – kuwa gaaloobay oo Yuhuudda iyo kuwa kale ah, iyo kuwii fudaydsaday guushaadii \"Badar\": Waa laydinka adkaan doonaa adduunka, waxaadna ku dhiman doontaan gaalnimo, waxaana laydin soo kulmin doonaa Naarta Jahannam; si ay idiin noqoto gogol joogto ah, waana gogosha ugu xun.",
+   "backSentences": [
+    "Say – O Messenger – to those who disbelieved among the Jews and others, and those who made light of your victory at \"Badr\": You will be defeated in this world, you will die in disbelief, and you will be gathered to the fire of Hell;",
+    "to be a lasting bed for you, and evil is the bed."
+   ],
+   "backTranslation": "Say – O Messenger – to those who disbelieved among the Jews and others, and those who made light of your victory at \"Badr\": You will be defeated in this world, you will die in disbelief, and you will be gathered to the fire of Hell; to be a lasting bed for you, and evil is the bed.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jahannam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:13",
+   "ar": "قد كان لكم -أيها اليهود المتكبرون المعاندون- دلالة عظيمة في جماعتين تقابلتا في معركة \"بَدْر\": جماعة تقاتل من أجل دين الله، وهم محمد صلى الله عليه وسلم وأصحابه، وجماعة أخرى كافرة بالله، تقاتل من أجل الباطل، ترى المؤمنين في العدد مثليهم رأي العين، وقد جعل الله ذلك سببًا لنصر المسلمين عليهم. والله يؤيِّد بنصره من يشاء من عباده. إن في هذا الذي حدث لَعِظة عظيمة لأصحاب البصائر الذين يهتدون إلى حكم الله وأفعاله.",
+   "sentences": [
+    "Waxaa idiin sugnaa – Yuhuudda isla weyn ee cinaadka badanow – calaamo weyn labadii koox ee ku kulmay dagaalkii \"Badar\": koox u dagaallamaysay diinta Alle darteed, waana Muxammad ﷺ iyo asxaabtiisa, iyo koox kale oo Alle ka gaalowday, oo baadilka u dagaallamaysay; waxay mu’miniinta tiro ahaan u arkayeen laba jibbaarkood, si isha loo arko; Allena taas wuxuu ka dhigay sabab Muslimiinta loogu guuleeyo iyaga.",
+    "“Allena wuxuu ku xoojiyaa Gargaarkiisa qofkuu doono.",
+    "hubaal arrinkani waxaa ugu sugan cibrad kuwa aragtida dheer leh” [Aal Cimraan 3:13, tarjumaadda macnaha ee Yacob] – addoomadiisa ka mid ah; waxa dhacay waa waano weyn oo loogu talagalay kuwa aragtida qalbiga leh –."
+   ],
+   "text": "Waxaa idiin sugnaa – Yuhuudda isla weyn ee cinaadka badanow – calaamo weyn labadii koox ee ku kulmay dagaalkii \"Badar\": koox u dagaallamaysay diinta Alle darteed, waana Muxammad ﷺ iyo asxaabtiisa, iyo koox kale oo Alle ka gaalowday, oo baadilka u dagaallamaysay; waxay mu’miniinta tiro ahaan u arkayeen laba jibbaarkood, si isha loo arko; Allena taas wuxuu ka dhigay sabab Muslimiinta loogu guuleeyo iyaga. “Allena wuxuu ku xoojiyaa Gargaarkiisa qofkuu doono. hubaal arrinkani waxaa ugu sugan cibrad kuwa aragtida dheer leh” [Aal Cimraan 3:13, tarjumaadda macnaha ee Yacob] – addoomadiisa ka mid ah; waxa dhacay waa waano weyn oo loogu talagalay kuwa aragtida qalbiga leh –.",
+   "backSentences": [
+    "There was for you – O arrogant, obstinate Jews – a great sign in the two groups that met in the battle of \"Badr\": a group fighting for the religion of Allah, which was Muhammad ﷺ and his companions, and another group disbelieving in Allah, fighting for falsehood; they saw the believers as twice their number, as the eye sees; and Allah made that a cause of the Muslims' victory over them.",
+    "\"And Allah strengthens with His help whom He wills.",
+    "surely in this there is a lesson for those of deep insight\" [3:13, translation of the meanings by Yacob] – of His servants; what happened is a great lesson for those of inner sight –."
+   ],
+   "backTranslation": "There was for you – O arrogant, obstinate Jews – a great sign in the two groups that met in the battle of \"Badr\": a group fighting for the religion of Allah, which was Muhammad ﷺ and his companions, and another group disbelieving in Allah, fighting for falsehood; they saw the believers as twice their number, as the eye sees; and Allah made that a cause of the Muslims' victory over them. \"And Allah strengthens with His help whom He wills. surely in this there is a lesson for those of deep insight\" [3:13, translation of the meanings by Yacob] – of His servants; what happened is a great lesson for those of inner sight –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:13",
+     "sura": 3,
+     "aya": 13,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allena wuxuu ku xoojiyaa Gargaarkiisa qofkuu doono. hubaal arrinkani waxaa ugu sugan cibrad kuwa aragtida dheer leh",
+     "ar": "وَاللَّهُ يُؤَيِّدُ بِنَصْرِهِ مَن يَشَاءُ إِنَّ فِي ذَٰلِكَ لَعِبْرَةً لِّأُولِي الْأَبْصَارِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:14",
+   "ar": "حُسِّن للناس حبُّ الشهوات من النساء والبنين، والأموال الكثيرة من الذهب والفضة، والخيل الحسان، والأنعام من الإبل والبقر والغنم، والأرض المتَّخَذة للغراس والزراعة. ذلك زهرة الحياة الدنيا وزينتها الفانية. والله عنده حسن المرجع والثواب، وهو الجنَّة.",
+   "sentences": [
+    "“Waxaa loo qurxiyey dadka Jaceylka waxyaalaha naftu rabto, oo leh haween, ilmo, iyo kayd badan oo dahab iyo qalin ah (maal) iyo fardo laylan oo qurxoon (gaadiid fiican) iyo xoolo iyo dhul si fiican u beeran” [Aal Cimraan 3:14, tarjumaadda macnaha ee Yacob] – maal badan oo dahab iyo qalin ah, fardo qurxoon, xoolo ah geel, lo’ iyo ido, iyo dhul loo qaatay beeris iyo abuur –.",
+    "Taasi waa ubaxa nolosha adduunka iyo quruxdeeda baaba’aysa.",
+    "Alle agtiisa ayaa ah meel noqodka iyo abaalka wanaagsan, oo ah Jannada."
+   ],
+   "text": "“Waxaa loo qurxiyey dadka Jaceylka waxyaalaha naftu rabto, oo leh haween, ilmo, iyo kayd badan oo dahab iyo qalin ah (maal) iyo fardo laylan oo qurxoon (gaadiid fiican) iyo xoolo iyo dhul si fiican u beeran” [Aal Cimraan 3:14, tarjumaadda macnaha ee Yacob] – maal badan oo dahab iyo qalin ah, fardo qurxoon, xoolo ah geel, lo’ iyo ido, iyo dhul loo qaatay beeris iyo abuur –. Taasi waa ubaxa nolosha adduunka iyo quruxdeeda baaba’aysa. Alle agtiisa ayaa ah meel noqodka iyo abaalka wanaagsan, oo ah Jannada.",
+   "backSentences": [
+    "\"Made attractive to people is the love of the things the soul desires, of women, children, and great stores of gold and silver (wealth), and trained, handsome horses (fine mounts), and livestock and well-tilled land\" [3:14, translation of the meanings by Yacob] – much wealth of gold and silver, fine horses, livestock of camels, cattle and sheep, and land taken for planting and sowing –.",
+    "That is the bloom of the life of this world and its passing adornment.",
+    "And with Allah is the good return and reward, which is Paradise."
+   ],
+   "backTranslation": "\"Made attractive to people is the love of the things the soul desires, of women, children, and great stores of gold and silver (wealth), and trained, handsome horses (fine mounts), and livestock and well-tilled land\" [3:14, translation of the meanings by Yacob] – much wealth of gold and silver, fine horses, livestock of camels, cattle and sheep, and land taken for planting and sowing –. That is the bloom of the life of this world and its passing adornment. And with Allah is the good return and reward, which is Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:14",
+     "sura": 3,
+     "aya": 14,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Waxaa loo qurxiyey dadka Jaceylka waxyaalaha naftu rabto, oo leh haween, ilmo, iyo kayd badan oo dahab iyo qalin ah (maal) iyo fardo laylan oo qurxoon (gaadiid fiican) iyo xoolo iyo dhul si fiican u beeran",
+     "ar": "زُيِّنَ لِلنَّاسِ حُبُّ الشَّهَوَاتِ مِنَ النِّسَاءِ وَالْبَنِينَ وَالْقَنَاطِيرِ الْمُقَنطَرَةِ مِنَ الذَّهَبِ وَالْفِضَّةِ وَالْخَيْلِ الْمُسَوَّمَةِ وَالْأَنْعَامِ وَالْحَرْثِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:15",
+   "ar": "قل -أيها الرسول-: أأخبركم بخير مما زُيِّن للنَّاس في هذه الحياة الدنيا، لمن راقب الله وخاف عقابه جنات تجري من تحت قصورها وأشجارها الأنهار، خالدين فيها، ولهم فيها أزواج مطهرات من الحيض والنفاس وسوء الخلق، ولهم أعظم من ذلك: رضوان من الله. والله مطَّلِع على سرائر خلقه، عالم بأحوالهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Dheh – Rasuulow –: Ma idiin sheegaa wax ka khayr badan waxa loo qurxiyey dadka noloshan adduunka? Kuwa Alle ilaaliya oo ciqaabtiisa ka cabsada waxay leeyihiin “beero Rabbigood agtiis ah ay hoostoodu qulqulaan webiyo, iyagoo ku dhex waaraya weligood” [Aal Cimraan 3:15, tarjumaadda macnaha ee Yacob] – webiyadu waxay ka socdaan qasriyadeeda iyo geedaheeda hoostooda –, waxayna ku leeyihiin xaasas ka daahir ah xayl, umul iyo akhlaaq xumo, waxayna leeyihiin wax intaas ka weyn: raallinimo xagga Alle ka timid.",
+    "Alle wuu og yahay waxa qarsoon ee makhluuqiisa, wuuna og yahay xaaladahooda, wuuna uga abaal marin doonaa arrintaas."
+   ],
+   "text": "Dheh – Rasuulow –: Ma idiin sheegaa wax ka khayr badan waxa loo qurxiyey dadka noloshan adduunka? Kuwa Alle ilaaliya oo ciqaabtiisa ka cabsada waxay leeyihiin “beero Rabbigood agtiis ah ay hoostoodu qulqulaan webiyo, iyagoo ku dhex waaraya weligood” [Aal Cimraan 3:15, tarjumaadda macnaha ee Yacob] – webiyadu waxay ka socdaan qasriyadeeda iyo geedaheeda hoostooda –, waxayna ku leeyihiin xaasas ka daahir ah xayl, umul iyo akhlaaq xumo, waxayna leeyihiin wax intaas ka weyn: raallinimo xagga Alle ka timid. Alle wuu og yahay waxa qarsoon ee makhluuqiisa, wuuna og yahay xaaladahooda, wuuna uga abaal marin doonaa arrintaas.",
+   "backSentences": [
+    "Say – O Messenger –: Shall I tell you of what is better than what has been made attractive to people in this worldly life? Those who are watchful of Allah and fear His punishment will have \"gardens with their Lord beneath which rivers flow, abiding in them for ever\" [3:15, translation of the meanings by Yacob] – the rivers flow beneath its palaces and trees –, and they will have in them spouses purified from menstruation, childbirth bleeding and bad character, and they will have what is greater than that: pleasure from Allah.",
+    "And Allah knows the secrets of His creation and knows their states, and He will recompense them for that."
+   ],
+   "backTranslation": "Say – O Messenger –: Shall I tell you of what is better than what has been made attractive to people in this worldly life? Those who are watchful of Allah and fear His punishment will have \"gardens with their Lord beneath which rivers flow, abiding in them for ever\" [3:15, translation of the meanings by Yacob] – the rivers flow beneath its palaces and trees –, and they will have in them spouses purified from menstruation, childbirth bleeding and bad character, and they will have what is greater than that: pleasure from Allah. And Allah knows the secrets of His creation and knows their states, and He will recompense them for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:15",
+     "sura": 3,
+     "aya": 15,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "beero Rabbigood agtiis ah ay hoostoodu qulqulaan webiyo, iyagoo ku dhex waaraya weligood",
+     "ar": "عِندَ رَبِّهِمْ جَنَّاتٌ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:16",
+   "ar": "هؤلاء العباد المتقون يقولون: إننا آمنا بك، واتبعنا رسولك محمدًا صلى الله عليه وسلم، فامْحُ عنا ما اقترفناه من ذنوب، ونجنا من عذاب النار.",
+   "sentences": [
+    "Addoomadan dhowrsoon waxay yidhaahdaan: Annagu waan ku rumaynay, waanan raacnay Rasuulkaaga Muxammad ﷺ, ee naga tirtir dembiyadii aan galnay, oo naga samatabixi cadaabka Naarta."
+   ],
+   "text": "Addoomadan dhowrsoon waxay yidhaahdaan: Annagu waan ku rumaynay, waanan raacnay Rasuulkaaga Muxammad ﷺ, ee naga tirtir dembiyadii aan galnay, oo naga samatabixi cadaabka Naarta.",
+   "backSentences": [
+    "These pious servants say: We have believed in You and followed Your Messenger Muhammad ﷺ, so wipe away from us the sins we have committed, and save us from the punishment of the Fire."
+   ],
+   "backTranslation": "These pious servants say: We have believed in You and followed Your Messenger Muhammad ﷺ, so wipe away from us the sins we have committed, and save us from the punishment of the Fire.",
+   "glossaryTerms": [
+    "m.nar",
+    "m.saw",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:17",
+   "ar": "هم الذين اتصفوا بالصبر على الطاعات، وعن المعاصي، وعلى ما يصيبهم من أقدار الله المؤلمة، وبالصدق في الأقوال والأفعال وبالطاعة التامة، وبالإنفاق سرا وعلانية، وبالاستغفار في آخر الليل؛ لأنه مَظِنَّة القبول وإجابة الدعاء.",
+   "sentences": [
+    "Waa kuwa ku sifoobay samirka adeecitaanka, iyo ka fogaanshaha dembiyada, iyo waxa ku dhaca oo qaddarka Alle ee xanuunka leh ah, iyo runta hadallada iyo falalka, iyo adeecid dhammaystiran, iyo wax bixin qarsoodi iyo caddaanba, iyo dembi dhaaf weydiisi dhammaadka habeenka;",
+    "maxaa yeelay waa waqti la filayo aqbalaadda iyo ka jawaabidda ducada."
+   ],
+   "text": "Waa kuwa ku sifoobay samirka adeecitaanka, iyo ka fogaanshaha dembiyada, iyo waxa ku dhaca oo qaddarka Alle ee xanuunka leh ah, iyo runta hadallada iyo falalka, iyo adeecid dhammaystiran, iyo wax bixin qarsoodi iyo caddaanba, iyo dembi dhaaf weydiisi dhammaadka habeenka; maxaa yeelay waa waqti la filayo aqbalaadda iyo ka jawaabidda ducada.",
+   "backSentences": [
+    "They are those described by patience in obedience, in keeping away from sins and with the painful decrees of Allah that befall them, by truthfulness in words and deeds, by complete obedience, by spending secretly and openly, and by seeking forgiveness at the end of the night;",
+    "because it is a time when acceptance and the answering of supplication are to be expected."
+   ],
+   "backTranslation": "They are those described by patience in obedience, in keeping away from sins and with the painful decrees of Allah that befall them, by truthfulness in words and deeds, by complete obedience, by spending secretly and openly, and by seeking forgiveness at the end of the night; because it is a time when acceptance and the answering of supplication are to be expected.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:18",
+   "ar": "شهد الله أنه المتفرد بالإلهية، وقَرَنَ شهادته بشهادة الملائكة وأهل العلم، على أجلِّ مشهود عليه، وهو توحيده تعالى وقيامه بالعدل، لا إله إلا هو العزيز الذي لا يمتنع عليه شيء أراده، الحكيم في أقواله وأفعاله.",
+   "sentences": [
+    "Alle wuxuu marag ka furay inuu Isagu keligiis Ilaahnimada leeyahay, maraggiisana wuxuu la xidhiidhiyey maragga malaa’igta iyo culimada, wax kasta oo lagu marag furo kan ugu weyn, oo ah tawxiidkiisa – Kan sarreeya – iyo inuu caddaaladda wax ku maamulo; ilaah xaq lagu caabudo ma jiro Isaga mooyaane, Adkaadaha aan waxba ka diidi karin wax uu doonay, Xakiimka ku ah hadalladiisa iyo falalkiisa."
+   ],
+   "text": "Alle wuxuu marag ka furay inuu Isagu keligiis Ilaahnimada leeyahay, maraggiisana wuxuu la xidhiidhiyey maragga malaa’igta iyo culimada, wax kasta oo lagu marag furo kan ugu weyn, oo ah tawxiidkiisa – Kan sarreeya – iyo inuu caddaaladda wax ku maamulo; ilaah xaq lagu caabudo ma jiro Isaga mooyaane, Adkaadaha aan waxba ka diidi karin wax uu doonay, Xakiimka ku ah hadalladiisa iyo falalkiisa.",
+   "backSentences": [
+    "Allah testified that He alone has godhood, and joined His testimony to the testimony of the angels and the people of knowledge, to the greatest thing ever testified to, which is His oneness – the Exalted – and His upholding of justice; there is none worthy of worship in truth but He, the Mighty whom nothing He wills can resist, the Wise in His words and deeds."
+   ],
+   "backTranslation": "Allah testified that He alone has godhood, and joined His testimony to the testimony of the angels and the people of knowledge, to the greatest thing ever testified to, which is His oneness – the Exalted – and His upholding of justice; there is none worthy of worship in truth but He, the Mighty whom nothing He wills can resist, the Wise in His words and deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:19",
+   "ar": "إن الدين الذي ارتضاه الله لخلقه وأرسل به رسله، ولا يَقْبَل غيره هو الإسلام، وهو الانقياد لله وحده بالطاعة والاستسلام له بالعبودية، واتباع الرسل فيما بعثهم الله به في كل حين حتى خُتموا بمحمد صلى الله عليه وسلم، الذي لا يقبل الله مِن أحد بعد بعثته دينًا سوى الإسلام الذي أُرسل به. وما وقع الخلاف بين أهل الكتاب من اليهود والنصارى، فتفرقوا شيعًا وأحزابًا إلا من بعد ما قامت الحجة عليهم بإرسال الرسل وإنزال الكتب؛ بغيًا وحسدًا طلبًا للدنيا. ومن يجحد آيات الله المنزلة وآياته الدالة على ربوبيته وألوهيته، فإن الله سريع الحساب، وسيجزيهم بما كانوا يعملون.",
+   "sentences": [
+    "Diinta Alle u doortay makhluuqiisa, ee uu rasuulladiisa ula soo diray, oo aanu wax kale aqbalayn, waa Islaamka, kaas oo ah u hoggaansanaanta Alle keligiis adeecid ahaan, iyo isu dhiibidda cibaado ahaan, iyo raacidda rasuullada waxa Alle ula soo diray waqti kasta, ilaa lagu xidhay Muxammad ﷺ, kaas oo Alle aanu soo dirkiisa kaddib qofna ka aqbalayn diin aan ahayn Islaamka uu ula soo diray.",
+    "Khilaafku kuma dhicin ehlu kitaabka oo ah Yuhuudda iyo Nasaarada, oo ay u kala qaybsameen kooxo iyo xisbiyo, wax kale ma aha ee xujadu kolkay ku dhidibbadaysay iyagoo loo soo diray rasuullo oo loo soo dejiyey kutub kaddib;",
+    "iyagoo xadgudub iyo xasad u leh oo adduunka doonaya.",
+    "Qofkii inkira aayadaha Alle ee la soo dejiyey iyo aayadihiisa tilmaamaya Rabbinimadiisa iyo Ilaahnimadiisa, Alle waa degdeg xisaabtiisu, wuuna uga abaal marin doonaa waxay samayn jireen."
+   ],
+   "text": "Diinta Alle u doortay makhluuqiisa, ee uu rasuulladiisa ula soo diray, oo aanu wax kale aqbalayn, waa Islaamka, kaas oo ah u hoggaansanaanta Alle keligiis adeecid ahaan, iyo isu dhiibidda cibaado ahaan, iyo raacidda rasuullada waxa Alle ula soo diray waqti kasta, ilaa lagu xidhay Muxammad ﷺ, kaas oo Alle aanu soo dirkiisa kaddib qofna ka aqbalayn diin aan ahayn Islaamka uu ula soo diray. Khilaafku kuma dhicin ehlu kitaabka oo ah Yuhuudda iyo Nasaarada, oo ay u kala qaybsameen kooxo iyo xisbiyo, wax kale ma aha ee xujadu kolkay ku dhidibbadaysay iyagoo loo soo diray rasuullo oo loo soo dejiyey kutub kaddib; iyagoo xadgudub iyo xasad u leh oo adduunka doonaya. Qofkii inkira aayadaha Alle ee la soo dejiyey iyo aayadihiisa tilmaamaya Rabbinimadiisa iyo Ilaahnimadiisa, Alle waa degdeg xisaabtiisu, wuuna uga abaal marin doonaa waxay samayn jireen.",
+   "backSentences": [
+    "The religion Allah chose for His creation, with which He sent His messengers and besides which He accepts nothing, is Islam, which is submitting to Allah alone in obedience, surrendering to Him in worship, and following the messengers in what Allah sent them with at every time, until they were sealed with Muhammad ﷺ, from whom, after his sending, Allah accepts from no one any religion but the Islam he was sent with.",
+    "And dispute did not occur among the people of the Book, the Jews and the Christians, so that they split into sects and parties, except after the proof had been established against them by the sending of messengers and the sending down of books;",
+    "out of transgression and envy, seeking the world.",
+    "And whoever denies the revealed verses of Allah and His signs that point to His lordship and godhood, then Allah is swift in reckoning, and He will recompense them for what they used to do."
+   ],
+   "backTranslation": "The religion Allah chose for His creation, with which He sent His messengers and besides which He accepts nothing, is Islam, which is submitting to Allah alone in obedience, surrendering to Him in worship, and following the messengers in what Allah sent them with at every time, until they were sealed with Muhammad ﷺ, from whom, after his sending, Allah accepts from no one any religion but the Islam he was sent with. And dispute did not occur among the people of the Book, the Jews and the Christians, so that they split into sects and parties, except after the proof had been established against them by the sending of messengers and the sending down of books; out of transgression and envy, seeking the world. And whoever denies the revealed verses of Allah and His signs that point to His lordship and godhood, then Allah is swift in reckoning, and He will recompense them for what they used to do.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.hisab",
+    "m.islam",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:22",
+   "ar": "أولئك الذين بطلت أعمالهم في الدنيا والآخرة، فلا يُقبل لهم عمل، وما لهم من ناصرٍ ينصرهم من عذاب الله.",
+   "sentences": [
+    "Kuwaasi waa kuwa ay camalladoodu ku baaba’een adduunka iyo Aakhiro, oo aan camal looga aqbalayn, mana laha gargaare ka gargaara cadaabta Alle."
+   ],
+   "text": "Kuwaasi waa kuwa ay camalladoodu ku baaba’een adduunka iyo Aakhiro, oo aan camal looga aqbalayn, mana laha gargaare ka gargaara cadaabta Alle.",
+   "backSentences": [
+    "Those are the ones whose deeds have come to nothing in this world and the Hereafter, so no deed is accepted from them, and they have no helper to help them against the punishment of Allah."
+   ],
+   "backTranslation": "Those are the ones whose deeds have come to nothing in this world and the Hereafter, so no deed is accepted from them, and they have no helper to help them against the punishment of Allah.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:23",
+   "ar": "أرأيت -أيها الرسول- أعجب من حال هؤلاء اليهود الذين أتاهم الله حظا من الكتاب فعلموا أن ما جئت به هو الحق، يُدْعون إلى ما جاء في كتاب الله -وهو القرآن- ليفصل بينهم فيما اختلفوا فيه، فإن لم يوافق أهواءهم يَأْبَ كثير منهم حكم الله؛ لأن من عادتهم الإعراض عن الحق؟",
+   "sentences": [
+    "Ma aragtay – Rasuulow – wax ka yaab badan xaalka Yuhuuddan uu Alle siiyey qayb ka mid ah Kitaabka, oo ay ogaadeen in waxa aad la timid uu yahay xaqa: waxaa loogu yeedhaa waxa ku jira Kitaabka Alle – oo ah Qur’aanka – si uu dhexdooda ugu kala xukumo waxay isku khilaafeen, haddii aanu waafaqin hawadooda qaar badan oo ka mid ahi way diidaan xukunka Alle;",
+    "maxaa yeelay caadadooda ayaa ah ka jeedsiga xaqa?"
+   ],
+   "text": "Ma aragtay – Rasuulow – wax ka yaab badan xaalka Yuhuuddan uu Alle siiyey qayb ka mid ah Kitaabka, oo ay ogaadeen in waxa aad la timid uu yahay xaqa: waxaa loogu yeedhaa waxa ku jira Kitaabka Alle – oo ah Qur’aanka – si uu dhexdooda ugu kala xukumo waxay isku khilaafeen, haddii aanu waafaqin hawadooda qaar badan oo ka mid ahi way diidaan xukunka Alle; maxaa yeelay caadadooda ayaa ah ka jeedsiga xaqa?",
+   "backSentences": [
+    "Have you seen – O Messenger – anything more astonishing than the state of these Jews to whom Allah gave a share of the Book, and who knew that what you brought is the truth: they are called to what is in the Book of Allah – which is the Qur'an – to judge between them in what they differed over, and if it does not agree with their whims, many of them refuse the judgement of Allah;",
+    "because turning away from the truth is their habit?"
+   ],
+   "backTranslation": "Have you seen – O Messenger – anything more astonishing than the state of these Jews to whom Allah gave a share of the Book, and who knew that what you brought is the truth: they are called to what is in the Book of Allah – which is the Qur'an – to judge between them in what they differed over, and if it does not agree with their whims, many of them refuse the judgement of Allah; because turning away from the truth is their habit?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:24",
+   "ar": "ذلك الانصراف عن الحق سببه اعتقاد فاسد لدى أهل الكتاب؛ بأنهم لن يعذَّبوا إلا أيامًا قليلة، وهذا الاعتقاد أدى إلى جرأتهم على الله واستهانتهم بدينه، واستمرارهم على دينهم الباطل الذي خَدَعوا به أنفسهم.",
+   "sentences": [
+    "Ka jeedsigaas xaqa waxaa sababay aaminaad fasaadsan oo ehlu kitaabka ku jirta;",
+    "inaan la cadaabi doonin wax aan ahayn maalmo yar, aaminaaddaas ayaa u horseeday inay Alle ku dhiirradaan oo diintiisa fududaystaan, oo ay ku sii socdaan diintoodii baadilka ahayd ee ay naftooda ku khiyaameeyeen."
+   ],
+   "text": "Ka jeedsigaas xaqa waxaa sababay aaminaad fasaadsan oo ehlu kitaabka ku jirta; inaan la cadaabi doonin wax aan ahayn maalmo yar, aaminaaddaas ayaa u horseeday inay Alle ku dhiirradaan oo diintiisa fududaystaan, oo ay ku sii socdaan diintoodii baadilka ahayd ee ay naftooda ku khiyaameeyeen.",
+   "backSentences": [
+    "That turning away from the truth was caused by a corrupt belief among the people of the Book;",
+    "that they would not be punished except for a few days; and this belief led to their boldness against Allah, their making light of His religion and their persisting in their false religion with which they deceived themselves."
+   ],
+   "backTranslation": "That turning away from the truth was caused by a corrupt belief among the people of the Book; that they would not be punished except for a few days; and this belief led to their boldness against Allah, their making light of His religion and their persisting in their false religion with which they deceived themselves.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:25",
+   "ar": "فكيف يكون حالهم إذا جمعهم الله ليحاسَبوا في يوم لا شك في وقوعه -وهو يوم القيامة-، وأخذ كل واحد جزاءَ ما اكتسب، وهم لا يظلمون شيئا؟",
+   "sentences": [
+    "Ee sidee bay xaaladdoodu noqon doontaa markuu Alle isugu keeno si loo xisaabiyo maalin aan dhicisteeda shaki ku jirin – waana Maalinta Qiyaamaha –, oo qof kastaa uu qaato abaalka wuxuu kasbaday, iyagoo aan waxba la dulmiyeyn?"
+   ],
+   "text": "Ee sidee bay xaaladdoodu noqon doontaa markuu Alle isugu keeno si loo xisaabiyo maalin aan dhicisteeda shaki ku jirin – waana Maalinta Qiyaamaha –, oo qof kastaa uu qaato abaalka wuxuu kasbaday, iyagoo aan waxba la dulmiyeyn?",
+   "backSentences": [
+    "So how will their state be when Allah gathers them to be called to account on a day whose coming is beyond doubt – which is the Day of Resurrection –, and each one takes the recompense of what he earned, while they are not wronged in anything?"
+   ],
+   "backTranslation": "So how will their state be when Allah gathers them to be called to account on a day whose coming is beyond doubt – which is the Day of Resurrection –, and each one takes the recompense of what he earned, while they are not wronged in anything?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:26",
+   "ar": "قل -أيها النبي متوجها إلى ربك بالدعاء-: يا مَن لك الملك كلُّه، أنت الذي تمنح الملك والمال والتمكين في الأرض مَن تشاء مِن خلقك، وتسلب الملك ممن تشاء، وتهب العزة في الدنيا والآخرة مَن تشاء، وتجعل الذلَّة على من تشاء، بيدك الخير، إنك -وحدك- على كل شيء قدير. وفي الآية إثبات لصفة اليد لله تعالى على ما يليق به سبحانه.",
+   "sentences": [
+    "Dheh – Nabiyow, adigoo Rabbigaa ducada u jeedinaya –: Kan boqortooyada oo dhan iska lahow, adiga ayaa siiya boqortooyada, maalka iyo awoodda dhulka cidda aad doonto oo makhluuqaadkaaga ka mid ah, oo ka qaada boqortooyada cidda aad doonto, oo siiya cisada adduunka iyo Aakhiro cidda aad doonto, “oo dulleysaa midkaad doonto. Gacantaada buu ku jiraa khayroo dhan. Hubaal Adigaa wax kasta Kara” [Aal Cimraan 3:26, tarjumaadda macnaha ee Yacob] – adiga keligaa –.",
+    "Aayaddana waxaa ku jira caddaynta sifada Gacanta ee Alle – Kan sarreeya – sida ugu habboon Isaga – Subxaanahu –."
+   ],
+   "text": "Dheh – Nabiyow, adigoo Rabbigaa ducada u jeedinaya –: Kan boqortooyada oo dhan iska lahow, adiga ayaa siiya boqortooyada, maalka iyo awoodda dhulka cidda aad doonto oo makhluuqaadkaaga ka mid ah, oo ka qaada boqortooyada cidda aad doonto, oo siiya cisada adduunka iyo Aakhiro cidda aad doonto, “oo dulleysaa midkaad doonto. Gacantaada buu ku jiraa khayroo dhan. Hubaal Adigaa wax kasta Kara” [Aal Cimraan 3:26, tarjumaadda macnaha ee Yacob] – adiga keligaa –. Aayaddana waxaa ku jira caddaynta sifada Gacanta ee Alle – Kan sarreeya – sida ugu habboon Isaga – Subxaanahu –.",
+   "backSentences": [
+    "Say – O Prophet, turning to your Lord in supplication –: O You to whom all dominion belongs, You give dominion, wealth and power in the land to whom You will of Your creation, take dominion from whom You will, give honour in this world and the Hereafter to whom You will, \"and humble whom You will. In Your hand is all good. Surely You are able to do all things\" [3:26, translation of the meanings by Yacob] – You alone –.",
+    "And in the verse is an affirmation of the attribute of the Hand for Allah – the Exalted – as befits Him – glory be to Him –."
+   ],
+   "backTranslation": "Say – O Prophet, turning to your Lord in supplication –: O You to whom all dominion belongs, You give dominion, wealth and power in the land to whom You will of Your creation, take dominion from whom You will, give honour in this world and the Hereafter to whom You will, \"and humble whom You will. In Your hand is all good. Surely You are able to do all things\" [3:26, translation of the meanings by Yacob] – You alone –. And in the verse is an affirmation of the attribute of the Hand for Allah – the Exalted – as befits Him – glory be to Him –.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:26",
+     "sura": 3,
+     "aya": 26,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "oo dulleysaa midkaad doonto. Gacantaada buu ku jiraa khayroo dhan. Hubaal Adigaa wax kasta Kara",
+     "ar": "وَتُذِلُّ مَن تَشَاءُ بِيَدِكَ الْخَيْرُ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:29",
+   "ar": "قل -أيها النبي- للمؤمنين: إن تكتموا ما استقر في قلوبكم من موالاة الكافرين ونصرتهم أو تظهروا ذلك لا يَخْفَ على الله منه شيء، فإنَّ علمه محيط بكل ما في السماوات وما في الأرض، وله القدرة التامة على كل شيء.",
+   "sentences": [
+    "Dheh – Nabiyow – mu’miniinta: Haddaad qarisaan waxa quluubtiinna ku sugan oo ah la saaxiibidda gaalada iyo u gargaaridda, ama aad muujisaan, Alle waxba kama qarsoona; maxaa yeelay cilmigiisu wuxuu koobay “waxa ku sugan samooyinka iyo waxa ku sugan arlada” [Aal Cimraan 3:29, tarjumaadda macnaha ee Yacob], wuxuuna leeyahay awood dhammaystiran oo wax walba ah."
+   ],
+   "text": "Dheh – Nabiyow – mu’miniinta: Haddaad qarisaan waxa quluubtiinna ku sugan oo ah la saaxiibidda gaalada iyo u gargaaridda, ama aad muujisaan, Alle waxba kama qarsoona; maxaa yeelay cilmigiisu wuxuu koobay “waxa ku sugan samooyinka iyo waxa ku sugan arlada” [Aal Cimraan 3:29, tarjumaadda macnaha ee Yacob], wuxuuna leeyahay awood dhammaystiran oo wax walba ah.",
+   "backSentences": [
+    "Say – O Prophet – to the believers: Whether you conceal what is settled in your hearts of allegiance to the disbelievers and supporting them, or disclose it, nothing of it is hidden from Allah; for His knowledge encompasses \"what is in the heavens and what is in the earth\" [3:29, translation of the meanings by Yacob], and He has complete power over all things."
+   ],
+   "backTranslation": "Say – O Prophet – to the believers: Whether you conceal what is settled in your hearts of allegiance to the disbelievers and supporting them, or disclose it, nothing of it is hidden from Allah; for His knowledge encompasses \"what is in the heavens and what is in the earth\" [3:29, translation of the meanings by Yacob], and He has complete power over all things.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:29",
+     "sura": 3,
+     "aya": 29,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "waxa ku sugan samooyinka iyo waxa ku sugan arlada",
+     "ar": "مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
