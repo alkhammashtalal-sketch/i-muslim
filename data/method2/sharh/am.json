@@ -8984,6 +8984,450 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3473:sharh",
+   "hadith": "3473",
+   "field": "sharh",
+   "ar": "كان الصحابة يرون عمر يحكم على أمور لا تكون ظاهرة واضحة لغيره من الناس، ثم لما تتضح تلك الأمور يظهر أنَّ حكم عمر عليها قبل ظهورها كان موافقا لما وقعت وظهرت في الواقع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3473",
+   "sentences": [
+    "ሶሐቦች ዑመር ለሌሎች ሰዎች ግልጽና የተብራሩ ባልሆኑ ጉዳዮች ላይ ሲፈርድ ያዩት ነበር፤ ከዚያም እነዚያ ጉዳዮች ሲብራሩ ዑመር ከመገለጣቸው በፊት በእነርሱ ላይ የሰጠው ፍርድ በእውነታው ከተከሰቱበትና ከተገለጡበት ጋር የሚስማማ እንደነበር ይገለጻል።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ሶሐቦች ዑመር ለሌሎች ሰዎች ግልጽና የተብራሩ ባልሆኑ ጉዳዮች ላይ ሲፈርድ ያዩት ነበር፤ ከዚያም እነዚያ ጉዳዮች ሲብራሩ ዑመር ከመገለጣቸው በፊት በእነርሱ ላይ የሰጠው ፍርድ በእውነታው ከተከሰቱበትና ከተገለጡበት ጋር የሚስማማ እንደነበር ይገለጻል።",
+   "backSentences": [
+    "The Companions used to see Umar judge matters that were not apparent and clear to other people; then, when those matters became clear, it appeared that Umar's judgement on them before they appeared agreed with how they happened and appeared in reality."
+   ],
+   "backTranslation": "The Companions used to see Umar judge matters that were not apparent and clear to other people; then, when those matters became clear, it appeared that Umar's judgement on them before they appeared agreed with how they happened and appeared in reality.",
+   "glossaryTerms": [
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3473:benefits",
+   "hadith": "3473",
+   "field": "benefits",
+   "ar": [
+    "فضل عمر -رضي الله عنه- وفراسته وبيان قوة توقعه وشدة ذكائه، وهذا من فضل الله عليه؛ فإن الله -تعالى- يمنح عبده الصالح مثل ذلك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3473",
+   "sentences": [
+    "የዑመር አላህ መልካም ሥራውን ይውደድለትና ትሩፋትና ልበ ብርሃንነቱ፣ የግምቱን ጥንካሬና የብልህነቱን ብርታት መግለጽ፤ ይህም አላህ በእርሱ ላይ ከዋለው ችሮታ ነው፤",
+    "የላቀው አላህ ለመልካም ባሪያው እንዲህ ያለውን ይሰጣልና።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "የዑመር አላህ መልካም ሥራውን ይውደድለትና ትሩፋትና ልበ ብርሃንነቱ፣ የግምቱን ጥንካሬና የብልህነቱን ብርታት መግለጽ፤ ይህም አላህ በእርሱ ላይ ከዋለው ችሮታ ነው፤ የላቀው አላህ ለመልካም ባሪያው እንዲህ ያለውን ይሰጣልና።"
+   ],
+   "backSentences": [
+    "The merit of Umar, may Allah be pleased with him, and his insight, and a statement of the strength of his foresight and the sharpness of his intelligence; and this is of Allah's favour upon him;",
+    "for Allah the Exalted grants His righteous servant the like of that."
+   ],
+   "backTranslation": "The merit of Umar, may Allah be pleased with him, and his insight, and a statement of the strength of his foresight and the sharpness of his intelligence; and this is of Allah's favour upon him; for Allah the Exalted grants His righteous servant the like of that.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3479:sharh",
+   "hadith": "3479",
+   "field": "sharh",
+   "ar": "يخبرنا صلى الله عليه وسلم أن هناك من الناس من لا يفكر عند إرادته الكلام هل هذا الكلام الذي سيقوله خير أم لا؟.\nوالنتيجة تكون أن هذا المتكلم يقع بسبب عدم هذا التفكير في المحظور، ويعرض نفسه لعذاب الله في نار جهنم – عياذاً بالله- وربما يسقط في النار لمسافة هي أبعد مما بين المشرق والمغرب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3479",
+   "sentences": [
+    "እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ከሰዎች መካከል ለመናገር ሲፈልግ የሚናገረው ይህ ንግግር መልካም ነው ወይስ አይደለም ብሎ የማያስብ እንዳለ ይነግሩናል።",
+    "ውጤቱም ይህ ተናጋሪ በዚህ ያለማሰብ ምክንያት በተከለከለው ነገር ላይ ይወድቃል፤ ራሱንም በጀሀነም እሳት ውስጥ ለአላህ ቅጣት ያጋልጣል፤ በአላህ እንጠበቃለን፤ ምናልባትም «أبعد مما بين المشرق والمغرب» በሆነ ርቀት ወደ እሳት ይወድቃል።"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ከሰዎች መካከል ለመናገር ሲፈልግ የሚናገረው ይህ ንግግር መልካም ነው ወይስ አይደለም ብሎ የማያስብ እንዳለ ይነግሩናል።\n\nውጤቱም ይህ ተናጋሪ በዚህ ያለማሰብ ምክንያት በተከለከለው ነገር ላይ ይወድቃል፤ ራሱንም በጀሀነም እሳት ውስጥ ለአላህ ቅጣት ያጋልጣል፤ በአላህ እንጠበቃለን፤ ምናልባትም «أبعد مما بين المشرق والمغرب» በሆነ ርቀት ወደ እሳት ይወድቃል።",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells us that among people is one who does not think, when he wants to speak, whether this speech he will say is good or not?",
+    "And the result is that this speaker falls, because of this lack of thought, into the forbidden, and exposes himself to the punishment of Allah in the fire of Hell - Allah protect us - and he may fall into the Fire a distance that is «أبعد مما بين المشرق والمغرب»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells us that among people is one who does not think, when he wants to speak, whether this speech he will say is good or not? And the result is that this speaker falls, because of this lack of thought, into the forbidden, and exposes himself to the punishment of Allah in the fire of Hell - Allah protect us - and he may fall into the Fire a distance that is «أبعد مما بين المشرق والمغرب».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nar",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أبعد مما بين المشرق والمغرب"
+   ],
+   "keptMore": [
+    {
+     "ar": "أبعد مما بين المشرق والمغرب",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3479:benefits",
+   "hadith": "3479",
+   "field": "benefits",
+   "ar": [
+    "ينبغي للإنسان أن لا يكثر الكلام.",
+    "يجب على الإنسان أن يحفظ لسانه في كل أحواله، كالغضب والرضا، وألا يتكلم فيما لا يعنيه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3479",
+   "sentences": [
+    "ለሰው ልጅ ንግግርን አለማብዛት ይገባዋል።",
+    "የሰው ልጅ እንደ ቁጣና እንደ ውዴታ ባሉ ሁኔታዎቹ ሁሉ ምላሱን መጠበቅ፣ በማይመለከተው ጉዳይም ላይ አለመናገር ግዴታ አለበት።"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "ለሰው ልጅ ንግግርን አለማብዛት ይገባዋል።",
+    "የሰው ልጅ እንደ ቁጣና እንደ ውዴታ ባሉ ሁኔታዎቹ ሁሉ ምላሱን መጠበቅ፣ በማይመለከተው ጉዳይም ላይ አለመናገር ግዴታ አለበት።"
+   ],
+   "backSentences": [
+    "A person should not speak much.",
+    "A person must guard his tongue in all his states, such as anger and contentment, and not speak about what does not concern him."
+   ],
+   "backTranslation": "A person should not speak much. A person must guard his tongue in all his states, such as anger and contentment, and not speak about what does not concern him.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3492:sharh",
+   "hadith": "3492",
+   "field": "sharh",
+   "ar": "عن أنس بن مالك رضي الله عنه أن رجلًا جاء النبي صلى الله عليه وسلم يريد السفر، فجاء مستأذنًا للسفر طالبًا الزاد؛ فدعا له النبي صلى الله عليه وسلم دعاءً يكون نفعه كالزاد، أن يكون زاده امتثال الأوامر واجتناب النواهي. \nثم كرَّر طلب الزيادة؛ رجاء الخير وبركة الدعاء، فأجابه صلى الله عليه وسلم في طلبه الزيادة؛ تطييبا لقلبه، فقال: وغفر ذنبك.\nثم كرَّر طلب الزيادة رجاء الخير وبركة الدعاء؛ فما كان من المصطفى صلى الله عليه وسلم إلاَّ أن ختم له بخاتمة جميلة جامعة للبر والفلاح، فدعا له أن يسهَّل له خير الدارين في أي مكان حل، وفي أيِّ زمان نزل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3492",
+   "sentences": [
+    "ከአነስ ኢብኑ ማሊክ አላህ መልካም ሥራውን ይውደድለትና እንደተዘገበው አንድ ሰው መጓዝ ፈልጎ ወደ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መጣ፤ ለጉዞ ፈቃድ እየጠየቀና ስንቅ እየፈለገ መጣ፤",
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ጥቅሙ እንደ ስንቅ የሆነ ዱዓ አደረጉለት፤ ስንቁ ትእዛዛትን መፈጸምና ክልከላዎችን መራቅ እንዲሆን።",
+    "ከዚያም የተጨማሪ ጥያቄውን ደገመ፤",
+    "መልካምንና የዱዓን በረከት በመከጀል፤ እርሳቸውም የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በተጨማሪ ጥያቄው መለሱለት፤",
+    "ልቡን ለማስደሰት፤ «وغفر ذنبك» አሉ።",
+    "ከዚያም መልካምንና የዱዓን በረከት በመከጀል የተጨማሪ ጥያቄውን ደገመ፤",
+    "የተመረጡት ነቢይ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መልካምነትንና ስኬትን በሚሰበስብ ውብ መደምደሚያ ከመደምደም በቀር ሌላ አላደረጉም፤ በየትኛውም ቦታ ቢያርፍና በየትኛውም ጊዜ ቢሰፍር የሁለቱ ዓለማት መልካም ነገር እንዲገራለት ዱዓ አደረጉለት።"
+   ],
+   "breaks": [
+    0,
+    2,
+    5
+   ],
+   "text": "ከአነስ ኢብኑ ማሊክ አላህ መልካም ሥራውን ይውደድለትና እንደተዘገበው አንድ ሰው መጓዝ ፈልጎ ወደ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መጣ፤ ለጉዞ ፈቃድ እየጠየቀና ስንቅ እየፈለገ መጣ፤ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ጥቅሙ እንደ ስንቅ የሆነ ዱዓ አደረጉለት፤ ስንቁ ትእዛዛትን መፈጸምና ክልከላዎችን መራቅ እንዲሆን።\n\nከዚያም የተጨማሪ ጥያቄውን ደገመ፤ መልካምንና የዱዓን በረከት በመከጀል፤ እርሳቸውም የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በተጨማሪ ጥያቄው መለሱለት፤ ልቡን ለማስደሰት፤ «وغفر ذنبك» አሉ።\n\nከዚያም መልካምንና የዱዓን በረከት በመከጀል የተጨማሪ ጥያቄውን ደገመ፤ የተመረጡት ነቢይ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መልካምነትንና ስኬትን በሚሰበስብ ውብ መደምደሚያ ከመደምደም በቀር ሌላ አላደረጉም፤ በየትኛውም ቦታ ቢያርፍና በየትኛውም ጊዜ ቢሰፍር የሁለቱ ዓለማት መልካም ነገር እንዲገራለት ዱዓ አደረጉለት።",
+   "backSentences": [
+    "From Anas ibn Malik, may Allah be pleased with him, that a man came to the Prophet, peace and blessings of Allah be upon him, wanting to travel, so he came asking permission for travel and asking for provision;",
+    "so the Prophet, peace and blessings of Allah be upon him, made for him a supplication whose benefit would be like provision: that his provision be obeying the commands and avoiding what is forbidden.",
+    "Then he repeated the request for more;",
+    "hoping for good and the blessing of supplication, so the Prophet, peace and blessings of Allah be upon him, answered him in his request for more;",
+    "to comfort his heart, and he said: «وغفر ذنبك».",
+    "Then he repeated the request for more, hoping for good and the blessing of supplication;",
+    "and the Chosen One, peace and blessings of Allah be upon him, did nothing but close for him with a beautiful close gathering righteousness and success, and supplicated for him that the good of the two abodes be made easy for him wherever he stopped and at whatever time he came."
+   ],
+   "backTranslation": "From Anas ibn Malik, may Allah be pleased with him, that a man came to the Prophet, peace and blessings of Allah be upon him, wanting to travel, so he came asking permission for travel and asking for provision; so the Prophet, peace and blessings of Allah be upon him, made for him a supplication whose benefit would be like provision: that his provision be obeying the commands and avoiding what is forbidden. Then he repeated the request for more; hoping for good and the blessing of supplication, so the Prophet, peace and blessings of Allah be upon him, answered him in his request for more; to comfort his heart, and he said: «وغفر ذنبك». Then he repeated the request for more, hoping for good and the blessing of supplication; and the Chosen One, peace and blessings of Allah be upon him, did nothing but close for him with a beautiful close gathering righteousness and success, and supplicated for him that the good of the two abodes be made easy for him wherever he stopped and at whatever time he came.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "وغفر ذنبك"
+   ],
+   "keptMore": [
+    {
+     "ar": "وغفر ذنبك",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3492:benefits",
+   "hadith": "3492",
+   "field": "benefits",
+   "ar": [
+    "استحباب أن يدعو الإخوة لأخيهم المسافر بما ورد في هذا الحديث أو بجوامع الخير، وأن يزيدوه متى طلب منهم ذلك تطييبا لقلبه.",
+    "أعظم ما يوصي به العبد أخاه المسلم تقوى الله.",
+    "استحباب الاستزادة من الدعاء.",
+    "استحباب زيادة الخير باستكثار الدعاء من أهل الصلاح.",
+    "استحباب استئذان الرسول -صلى الله عليه وسلم- في السفر وإعلامه بذلك .",
+    "حرص الصحابة - رضي الله عنهم- على دعاء الرسول -صلى الله عليه وسلم لهم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3492",
+   "sentences": [
+    "ወንድሞች ለተጓዡ ወንድማቸው በዚህ ሐዲሥ በመጣው ወይም አጠቃላይ በሆኑ የመልካም ቃላት ዱዓ ማድረጋቸውና ልቡን ለማስደሰት ይህንን በጠየቃቸው ጊዜ ሁሉ መጨመራቸው ተወዳጅ መሆኑ።",
+    "አንድ ባሪያ ለሙስሊም ወንድሙ ከሚያስመክረው ሁሉ ታላቁ አላህን መፍራት ነው።",
+    "ዱዓን አብዝቶ መጠየቅ ተወዳጅ መሆኑ።",
+    "ከመልካም ሰዎች ዱዓን አብዝቶ በመጠየቅ መልካምን መጨመር ተወዳጅ መሆኑ።",
+    "መልዕክተኛውን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ለጉዞ ፈቃድ መጠየቅና ስለእርሱ ማሳወቅ ተወዳጅ መሆኑ።",
+    "ሶሐቦች አላህ መልካም ሥራቸውን ይውደድላቸውና መልዕክተኛው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ለእነርሱ ዱዓ እንዲያደርጉላቸው ያላቸው ጉጉት።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "ወንድሞች ለተጓዡ ወንድማቸው በዚህ ሐዲሥ በመጣው ወይም አጠቃላይ በሆኑ የመልካም ቃላት ዱዓ ማድረጋቸውና ልቡን ለማስደሰት ይህንን በጠየቃቸው ጊዜ ሁሉ መጨመራቸው ተወዳጅ መሆኑ።",
+    "አንድ ባሪያ ለሙስሊም ወንድሙ ከሚያስመክረው ሁሉ ታላቁ አላህን መፍራት ነው።",
+    "ዱዓን አብዝቶ መጠየቅ ተወዳጅ መሆኑ።",
+    "ከመልካም ሰዎች ዱዓን አብዝቶ በመጠየቅ መልካምን መጨመር ተወዳጅ መሆኑ።",
+    "መልዕክተኛውን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ለጉዞ ፈቃድ መጠየቅና ስለእርሱ ማሳወቅ ተወዳጅ መሆኑ።",
+    "ሶሐቦች አላህ መልካም ሥራቸውን ይውደድላቸውና መልዕክተኛው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ለእነርሱ ዱዓ እንዲያደርጉላቸው ያላቸው ጉጉት።"
+   ],
+   "backSentences": [
+    "The recommendation that brothers supplicate for their travelling brother with what came in this hadith or with comprehensive words of good, and that they give him more whenever he asks them for that, to comfort his heart.",
+    "The greatest thing a servant enjoins on his Muslim brother is the fear of Allah.",
+    "The recommendation of asking for more supplication.",
+    "The recommendation of increasing good by asking much for supplication from the righteous.",
+    "The recommendation of asking the Messenger, peace and blessings of Allah be upon him, for permission to travel and informing him of it.",
+    "The eagerness of the Companions, may Allah be pleased with them, for the supplication of the Messenger, peace and blessings of Allah be upon him, for them."
+   ],
+   "backTranslation": "The recommendation that brothers supplicate for their travelling brother with what came in this hadith or with comprehensive words of good, and that they give him more whenever he asks them for that, to comfort his heart. The greatest thing a servant enjoins on his Muslim brother is the fear of Allah. The recommendation of asking for more supplication. The recommendation of increasing good by asking much for supplication from the righteous. The recommendation of asking the Messenger, peace and blessings of Allah be upon him, for permission to travel and informing him of it. The eagerness of the Companions, may Allah be pleased with them, for the supplication of the Messenger, peace and blessings of Allah be upon him, for them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3493:sharh",
+   "hadith": "3493",
+   "field": "sharh",
+   "ar": "كان ابن عمر رضي الله عنهما إذا خرج إلى مكة حاجا يكون معه حمار يَتروَّح عليه إذا مل الركوب على الراحلة -أي البعير- فيستريح على هذا الحمار ثم يركب الراحلة.\nوفي يوم من الأيام لقيه أعرابي فسأله ابن عمر: أنت فلان ابن فلان؟ قال: نعم، فنزل عن الحمار وقال: خذ هذا اركب عليه، وأعطاه عمامة كان قد شد بها رأسه، وقال لهذا الأعرابي: اشدد رأسك بهذا.\nفقيل لعبد الله بن عمر: أصلحك الله أو غفر الله لك! إنهم الأعراب، والأعراب يرضون بدون ذلك، يعنون: كيف تنزل أنت عن الحمار تمشي على قدميك، وتعطيه عمامتك التي تشد بها رأسك، وهو أعرابي يرضى بأقل من ذلك.\nفقال: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: يعني أن أبر البر إذا مات أبو الرجل أو أمه أو أحد من أقاربه أن تَبُرَّ أهل وُدِّهِ، يعني ليس صديقه فقط بل حتى أقارب صديقه.\nوقوله:7و \"إِنَّ أبا هذا كان صديقا لعمر\" أي: لعمر بن الخطاب أبيه، فلما كان صديقا لأبيه؛ أكرمه برًّا بأبيه عمر رضي الله عنه .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3493",
+   "sentences": [
+    "ኢብኑ ዑመር አላህ መልካም ሥራቸውን ይውደድላቸውና ለሐጅ «خرج إلى مكة» ጊዜ «حمار يَتروَّح عليه إذا مل الركوب» አብሮት ይሆን ነበር፤ ማለትም በመጓጓዣው በግመሉ ላይ መጋለብ፤ በዚህ አህያ ላይ አርፎ ከዚያም ግመሉን ይጋልባል።",
+    "አንድ ቀንም አንድ የገጠር ዐረብ አገኘው፤ ኢብኑ ዑመርም፦ «أنت فلان ابن فلان»? ብሎ ጠየቀው።",
+    "አዎ አለ፤ ከአህያውም ወረደና፦ «خذ هذا اركب عليه» አለው፤ ራሱን ያሰረበትን ጥምጣምም ሰጠው፤ ለዚህ የገጠር ዐረብም፦ «اشدد رأسك بهذا» አለው።",
+    "ለዐብዱላህ ኢብኑ ዑመርም፦ «أصلحك الله أو غفر الله لك» ተባለ።",
+    "«إنهم الأعراب»፤ የገጠር ዐረቦች ደግሞ ከዚያ ባነሰ ይረካሉ፤ ማለታቸውም፦ አንተ እንዴት ከአህያው ወርደህ በእግርህ ትሄዳለህ፣ ራስህን የምታስርበትን ጥምጣምህንም ትሰጠዋለህ፣ እርሱ ከዚያ ባነሰ የሚረካ የገጠር ዐረብ ሆኖ ሳለ? ነው።",
+    "እርሱም፦ «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه» አለ፤ ማለትም የሰውየው አባት ወይም እናቱ ወይም ከዘመዶቹ አንዱ በሞተ ጊዜ ከበጎ ሥራዎች ሁሉ በላጩ የወዳጆቹን ሰዎች በጎ መዋል ነው፤ ማለትም ጓደኛውን ብቻ ሳይሆን የጓደኛውን ዘመዶች ጭምር።",
+    "«إِنَّ أبا هذا كان صديقا لعمر» ማለታቸውም ለአባቱ ለዑመር ኢብኑል ኸጣብ ማለት ነው፤ ለአባቱ ጓደኛ ስለነበረ፤",
+    "ለአባቱ ለዑመር አላህ መልካም ሥራውን ይውደድለትና በጎ ለመዋል አከበረው።"
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5,
+    6
+   ],
+   "text": "ኢብኑ ዑመር አላህ መልካም ሥራቸውን ይውደድላቸውና ለሐጅ «خرج إلى مكة» ጊዜ «حمار يَتروَّح عليه إذا مل الركوب» አብሮት ይሆን ነበር፤ ማለትም በመጓጓዣው በግመሉ ላይ መጋለብ፤ በዚህ አህያ ላይ አርፎ ከዚያም ግመሉን ይጋልባል።\n\nአንድ ቀንም አንድ የገጠር ዐረብ አገኘው፤ ኢብኑ ዑመርም፦ «أنت فلان ابن فلان»? ብሎ ጠየቀው። አዎ አለ፤ ከአህያውም ወረደና፦ «خذ هذا اركب عليه» አለው፤ ራሱን ያሰረበትን ጥምጣምም ሰጠው፤ ለዚህ የገጠር ዐረብም፦ «اشدد رأسك بهذا» አለው።\n\nለዐብዱላህ ኢብኑ ዑመርም፦ «أصلحك الله أو غفر الله لك» ተባለ። «إنهم الأعراب»፤ የገጠር ዐረቦች ደግሞ ከዚያ ባነሰ ይረካሉ፤ ማለታቸውም፦ አንተ እንዴት ከአህያው ወርደህ በእግርህ ትሄዳለህ፣ ራስህን የምታስርበትን ጥምጣምህንም ትሰጠዋለህ፣ እርሱ ከዚያ ባነሰ የሚረካ የገጠር ዐረብ ሆኖ ሳለ? ነው።\n\nእርሱም፦ «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه» አለ፤ ማለትም የሰውየው አባት ወይም እናቱ ወይም ከዘመዶቹ አንዱ በሞተ ጊዜ ከበጎ ሥራዎች ሁሉ በላጩ የወዳጆቹን ሰዎች በጎ መዋል ነው፤ ማለትም ጓደኛውን ብቻ ሳይሆን የጓደኛውን ዘመዶች ጭምር።\n\n«إِنَّ أبا هذا كان صديقا لعمر» ማለታቸውም ለአባቱ ለዑመር ኢብኑል ኸጣብ ማለት ነው፤ ለአባቱ ጓደኛ ስለነበረ፤ ለአባቱ ለዑመር አላህ መልካም ሥራውን ይውደድለትና በጎ ለመዋል አከበረው።",
+   "backSentences": [
+    "Ibn Umar, may Allah be pleased with them both, when he «خرج إلى مكة» for Hajj, would have with him a «حمار يَتروَّح عليه إذا مل الركوب», i.e. riding the mount, the camel; so he would rest on this donkey and then ride the mount again.",
+    "One day a Bedouin met him, and Ibn Umar asked him: «أنت فلان ابن فلان»?",
+    "He said: Yes; so he got down from the donkey and said: «خذ هذا اركب عليه», and gave him a turban with which he had tied his head, and said to this Bedouin: «اشدد رأسك بهذا».",
+    "It was said to Abdullah ibn Umar: «أصلحك الله أو غفر الله لك».",
+    "«إنهم الأعراب», and the Bedouins are content with less than that; they mean: how do you get down from the donkey and walk on your feet, and give him your turban with which you tie your head, while he is a Bedouin content with less than that.",
+    "So he said: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: meaning that the highest piety, when a man's father or mother or one of his relatives dies, is to be dutiful to the people he loved; meaning not only his friend but even his friend's relatives.",
+    "And his words «إِنَّ أبا هذا كان صديقا لعمر», i.e. to Umar ibn al-Khattab, his father; so since he was a friend of his father;",
+    "he honoured him out of dutifulness to his father Umar, may Allah be pleased with him."
+   ],
+   "backTranslation": "Ibn Umar, may Allah be pleased with them both, when he «خرج إلى مكة» for Hajj, would have with him a «حمار يَتروَّح عليه إذا مل الركوب», i.e. riding the mount, the camel; so he would rest on this donkey and then ride the mount again. One day a Bedouin met him, and Ibn Umar asked him: «أنت فلان ابن فلان»? He said: Yes; so he got down from the donkey and said: «خذ هذا اركب عليه», and gave him a turban with which he had tied his head, and said to this Bedouin: «اشدد رأسك بهذا». It was said to Abdullah ibn Umar: «أصلحك الله أو غفر الله لك». «إنهم الأعراب», and the Bedouins are content with less than that; they mean: how do you get down from the donkey and walk on your feet, and give him your turban with which you tie your head, while he is a Bedouin content with less than that. So he said: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: meaning that the highest piety, when a man's father or mother or one of his relatives dies, is to be dutiful to the people he loved; meaning not only his friend but even his friend's relatives. And his words «إِنَّ أبا هذا كان صديقا لعمر», i.e. to Umar ibn al-Khattab, his father; so since he was a friend of his father; he honoured him out of dutifulness to his father Umar, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra"
+   ],
+   "keptArabic": [
+    "خرج إلى مكة",
+    "حمار يَتروَّح عليه إذا مل الركوب",
+    "أنت فلان ابن فلان",
+    "خذ هذا اركب عليه",
+    "اشدد رأسك بهذا",
+    "أصلحك الله أو غفر الله لك",
+    "إنهم الأعراب",
+    "إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه",
+    "إِنَّ أبا هذا كان صديقا لعمر"
+   ],
+   "keptMore": [
+    {
+     "ar": "خرج إلى مكة",
+     "why": "sentence"
+    },
+    {
+     "ar": "حمار يَتروَّح عليه إذا مل الركوب",
+     "why": "sentence"
+    },
+    {
+     "ar": "أنت فلان ابن فلان",
+     "why": "speech"
+    },
+    {
+     "ar": "خذ هذا اركب عليه",
+     "why": "speech"
+    },
+    {
+     "ar": "اشدد رأسك بهذا",
+     "why": "speech"
+    },
+    {
+     "ar": "أصلحك الله أو غفر الله لك",
+     "why": "speech"
+    },
+    {
+     "ar": "إنهم الأعراب",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3493:benefits",
+   "hadith": "3493",
+   "field": "benefits",
+   "ar": [
+    "من بر الرجل بوالده أن يحب أصحابه بعد موته ويحسن إليهم.",
+    "تعليم أدب الدعاء المتضمن اللطف في العتاب في قولهم: غفر الله لك، وأصلحك الله، وهذا أدب القرآن المستفاد من قوله تعالى: (عَفَا اللَّهُ عَنْكَ لِمَ أَذِنْتَ لَهُمْ حَتَّى يَتَبَيَّنَ لَكَ الَّذِينَ صَدَقُوا وَتَعْلَمَ الْكَاذِبِينَ)، التوبة: (43).",
+    "في وصف أصحاب ابن عمر للأعراب بأنهم يرضون باليسير؛ دلالة على تأثر الإنسان ببيئته؛ فالأعراب أهل كفاف فلذلك يقنعون باليسير.",
+    "كثرة فضائل عبد الله بن عمر، فمنها شدة وفائه وحبه لأبيه، ووَصْلِ أحبائه بعد موته، واستجابته لسنة رسول الله -صلى الله عليه وسلم-، وإنفاقه من طِيب ماله، وإيثاره غيره على نفسه.",
+    "امتثال الصحابة -رضي الله عنهم-، ورغبتهم في الخير ومسارعتهم إليه.",
+    "من تمام بر الوالدين صِلة أصدقائهما بعد موتهما، وصورة ذلك: أنَّه إذا كان لأبيك أو أمك أحد بينهم وبينه وُدٌّ فأكرمه، كذلك إذا كان هناك نسوة صديقات لأمك؛ فأكرم هؤلاء النسوة، وإذا كان رجال أصدقاء لأبيك؛ فأكرم هؤلاء الرجال، فإن هذا من البر بهما، ويحصل بالقليل، فمن لم يجد فبالزيارة أو الكلمة الطيبة.",
+    "سعة رحمة الله -عز وجل-، حيث إنَّ البِرَّ بابه واسع لا يختص بالوالد والأم فقط؛ بل حتى أصدقاء الوالد وأصدقاء الأم، إذا أحسنت إليهم فإِنَّما بررت والديك فتثاب ثواب البار بوالديه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3493",
+   "sentences": [
+    "ሰው ለአባቱ ከሚውለው በጎነት አንዱ ከሞቱ በኋላ ባልደረቦቹን መውደዱና ለእነርሱ መልካም መዋሉ ነው።",
+    "በወቀሳ ላይ ልስላሴን የያዘውን የዱዓ ሥርዓት ማስተማር፤ «غفر الله لك، وأصلحك الله» በማለታቸው፤ ይህም ከየላቀው አላህ ንግግር የተገኘ የቁርኣን ሥርዓት ነው፦ \"አላህ ከአንተ ይቅር አለ፡፡ እነዚያ እውነተኛዎቹ ላንተ እስከሚገለጹልህና ውሸታሞቹንም እስከምታውቅ ድረስ ለነርሱ (እንዲቀሩ) ለምን ፈቀድክላቸው\" [9:43]።",
+    "የኢብኑ ዑመር ባልደረቦች የገጠር ዐረቦችን በጥቂት የሚረኩ ናቸው ብለው በመግለጻቸው ውስጥ፤",
+    "ሰው በአካባቢው እንደሚነካ የሚያመለክት አለ፤",
+    "የገጠር ዐረቦች በቂ ብቻ ያላቸው ሰዎች ናቸውና ስለዚህ በጥቂት ይረካሉ።",
+    "የዐብዱላህ ኢብኑ ዑመር ትሩፋቶች ብዛት፤ ከእነርሱም መካከል ለአባቱ ያለው ብርቱ ታማኝነትና ፍቅር፣ ከሞቱ በኋላ የሚወዳቸውን መቀጠሉ፣ የአላህ መልዕክተኛን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ሱና መቀበሉ፣ ከንጹሕ ገንዘቡ መለገሱና ሌሎችን ከራሱ ማስቀደሙ።",
+    "ሶሐቦች አላህ መልካም ሥራቸውን ይውደድላቸውና ትእዛዝን መፈጸማቸው፣ ለመልካም ነገር ያላቸው ፍላጎትና ወደርሱ መሽቀዳደማቸው።",
+    "ወላጆችን በበጎ የመዋል ሙሉነት ከሞታቸው በኋላ ጓደኞቻቸውን መቀጠል ነው፤ የዚህም ገጽታ፦ ለአባትህ ወይም ለእናትህ በመካከላቸው ወዳጅነት ያለ ሰው ካለ አክብረው፤ እንዲሁም የእናትህ ጓደኞች የሆኑ ሴቶች ካሉ፤",
+    "እነዚህን ሴቶች አክብር፤ የአባትህ ጓደኞች የሆኑ ወንዶች ካሉ፤",
+    "እነዚህን ወንዶች አክብር፤ ይህ ለእነርሱ በጎ መዋል ነውና፤ በጥቂትም ይገኛል፤ ያላገኘ ሰው በመጠየቅ ወይም በመልካም ቃል።",
+    "የአላህ ዐዘ ወጀል እዝነት ስፋት፤ የበጎነት በሩ ሰፊ ስለሆነ ለአባትና ለእናት ብቻ የተወሰነ አይደለም፤",
+    "ይልቁንም የአባትና የእናት ጓደኞች ጭምር፤ ለእነርሱ መልካም ብትውል ወላጆችህን በጎ ዋልክ፤ ለወላጆቹ በጎ የሚውል ሰው ምንዳም ትመነዳለህ።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": [
+    "ሰው ለአባቱ ከሚውለው በጎነት አንዱ ከሞቱ በኋላ ባልደረቦቹን መውደዱና ለእነርሱ መልካም መዋሉ ነው።",
+    "በወቀሳ ላይ ልስላሴን የያዘውን የዱዓ ሥርዓት ማስተማር፤ «غفر الله لك، وأصلحك الله» በማለታቸው፤ ይህም ከየላቀው አላህ ንግግር የተገኘ የቁርኣን ሥርዓት ነው፦ \"አላህ ከአንተ ይቅር አለ፡፡ እነዚያ እውነተኛዎቹ ላንተ እስከሚገለጹልህና ውሸታሞቹንም እስከምታውቅ ድረስ ለነርሱ (እንዲቀሩ) ለምን ፈቀድክላቸው\" [9:43]።",
+    "የኢብኑ ዑመር ባልደረቦች የገጠር ዐረቦችን በጥቂት የሚረኩ ናቸው ብለው በመግለጻቸው ውስጥ፤ ሰው በአካባቢው እንደሚነካ የሚያመለክት አለ፤ የገጠር ዐረቦች በቂ ብቻ ያላቸው ሰዎች ናቸውና ስለዚህ በጥቂት ይረካሉ።",
+    "የዐብዱላህ ኢብኑ ዑመር ትሩፋቶች ብዛት፤ ከእነርሱም መካከል ለአባቱ ያለው ብርቱ ታማኝነትና ፍቅር፣ ከሞቱ በኋላ የሚወዳቸውን መቀጠሉ፣ የአላህ መልዕክተኛን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ሱና መቀበሉ፣ ከንጹሕ ገንዘቡ መለገሱና ሌሎችን ከራሱ ማስቀደሙ።",
+    "ሶሐቦች አላህ መልካም ሥራቸውን ይውደድላቸውና ትእዛዝን መፈጸማቸው፣ ለመልካም ነገር ያላቸው ፍላጎትና ወደርሱ መሽቀዳደማቸው።",
+    "ወላጆችን በበጎ የመዋል ሙሉነት ከሞታቸው በኋላ ጓደኞቻቸውን መቀጠል ነው፤ የዚህም ገጽታ፦ ለአባትህ ወይም ለእናትህ በመካከላቸው ወዳጅነት ያለ ሰው ካለ አክብረው፤ እንዲሁም የእናትህ ጓደኞች የሆኑ ሴቶች ካሉ፤ እነዚህን ሴቶች አክብር፤ የአባትህ ጓደኞች የሆኑ ወንዶች ካሉ፤ እነዚህን ወንዶች አክብር፤ ይህ ለእነርሱ በጎ መዋል ነውና፤ በጥቂትም ይገኛል፤ ያላገኘ ሰው በመጠየቅ ወይም በመልካም ቃል።",
+    "የአላህ ዐዘ ወጀል እዝነት ስፋት፤ የበጎነት በሩ ሰፊ ስለሆነ ለአባትና ለእናት ብቻ የተወሰነ አይደለም፤ ይልቁንም የአባትና የእናት ጓደኞች ጭምር፤ ለእነርሱ መልካም ብትውል ወላጆችህን በጎ ዋልክ፤ ለወላጆቹ በጎ የሚውል ሰው ምንዳም ትመነዳለህ።"
+   ],
+   "backSentences": [
+    "Of a man's dutifulness to his father is that he loves his companions after his death and does good to them.",
+    "Teaching the manners of supplication that contain gentleness in reproach, in their saying: «غفر الله لك، وأصلحك الله»; and this is the manners of the Quran taken from the saying of Allah the Exalted: \"Allah has pardoned you; why did you give them leave until it became clear to you who were truthful and you knew the liars?\" [9:43].",
+    "In the description by Ibn Umar's companions of the Bedouins as content with little;",
+    "is an indication that a person is affected by his environment;",
+    "for the Bedouins are people of bare sufficiency, so they are content with little.",
+    "The many merits of Abdullah ibn Umar, among them his great loyalty and love for his father, his keeping ties with those his father loved after his death, his response to the Sunnah of the Messenger of Allah, peace and blessings of Allah be upon him, his spending from the best of his wealth, and his preferring others over himself.",
+    "The Companions' obedience, may Allah be pleased with them, and their desire for good and hastening to it.",
+    "Of the completeness of dutifulness to parents is keeping ties with their friends after their death; and its form: if your father or mother had someone with whom there was affection, honour him; likewise if there are women who were friends of your mother;",
+    "honour these women; and if there are men who were friends of your father;",
+    "honour these men, for this is part of dutifulness to them, and it is achieved with little; whoever finds nothing, then by a visit or a good word.",
+    "The vastness of the mercy of Allah, Mighty and Majestic, in that the door of dutifulness is wide and not limited to the father and the mother only;",
+    "but even the father's friends and the mother's friends: if you do good to them, you have been dutiful to your parents, and you are rewarded with the reward of one dutiful to his parents."
+   ],
+   "backTranslation": "Of a man's dutifulness to his father is that he loves his companions after his death and does good to them. Teaching the manners of supplication that contain gentleness in reproach, in their saying: «غفر الله لك، وأصلحك الله»; and this is the manners of the Quran taken from the saying of Allah the Exalted: \"Allah has pardoned you; why did you give them leave until it became clear to you who were truthful and you knew the liars?\" [9:43]. In the description by Ibn Umar's companions of the Bedouins as content with little; is an indication that a person is affected by his environment; for the Bedouins are people of bare sufficiency, so they are content with little. The many merits of Abdullah ibn Umar, among them his great loyalty and love for his father, his keeping ties with those his father loved after his death, his response to the Sunnah of the Messenger of Allah, peace and blessings of Allah be upon him, his spending from the best of his wealth, and his preferring others over himself. The Companions' obedience, may Allah be pleased with them, and their desire for good and hastening to it. Of the completeness of dutifulness to parents is keeping ties with their friends after their death; and its form: if your father or mother had someone with whom there was affection, honour him; likewise if there are women who were friends of your mother; honour these women; and if there are men who were friends of your father; honour these men, for this is part of dutifulness to them, and it is achieved with little; whoever finds nothing, then by a visit or a good word. The vastness of the mercy of Allah, Mighty and Majestic, in that the door of dutifulness is wide and not limited to the father and the mother only; but even the father's friends and the mother's friends: if you do good to them, you have been dutiful to your parents, and you are rewarded with the reward of one dutiful to his parents.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.dua",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "غفر الله لك، وأصلحك الله"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "عَفَا اللَّهُ عَنْكَ لِمَ أَذِنْتَ لَهُمْ حَتَّى يَتَبَيَّنَ لَكَ الَّذِينَ صَدَقُوا وَتَعْلَمَ الْكَاذِبِينَ",
+     "sura": 9,
+     "aya": 43,
+     "whole": true,
+     "sourceKey": "amharic_sadiq",
+     "text": "አላህ ከአንተ ይቅር አለ፡፡ እነዚያ እውነተኛዎቹ ላንተ እስከሚገለጹልህና ውሸታሞቹንም እስከምታውቅ ድረስ ለነርሱ (እንዲቀሩ) ለምን ፈቀድክላቸው"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "غفر الله لك، وأصلحك الله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.tawbah": "«التوبة» here is the name of the surah (al-Tawbah, 9), given by its reference [9:43], not repentance"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
