@@ -12278,6 +12278,205 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3792:sharh",
+   "hadith": "3792",
+   "field": "sharh",
+   "ar": "معنى الحديث: أي إذا أصلح العبد حاله مع سيده؛ بأن قام بما وجب عليه من طاعته فيما يأمره به بالمعروف وقام بحق الله تعالى من أداء الواجبات واجتناب المنهيات، فإن له الأجر مرتين يوم القيامة.\nالأول: أجر قيامه بحق سيده فيما وجب عليه.\nالثاني: أجر القيام بحق الله تعالى فيما افترضه الله عليه.\nو أبو هريرة رضي الله عنه بعد رواية الحديث: أقسم بالله أنه لولا الجهاد في سبيل الله والحج وبرُّ أمه، لتمنى أن يكون عبداً مملوكًا.\nإلا أن الذي يمنعه من ذلك: الجهاد في سبيل الله؛ لأن العبد ليس له الخروج للجهاد، إلا بإذن سيده وقد يمنعه لحاجته أو خوف هلاكه.\nولولا الحج لتمنى أن يكون عبداً مملوكاً؛ لأن العبد ليس له الخروج للحج إلا بإذن سيده، فقد يمنعه من الحج لحاجته إليه. \nومما يمنعه من تمني العبودية، بِرُّ أمه وطاعتها؛ فإن طاعة السيد مقدمة على طاعة والدته وحقه أوكد من حقها؛ لأن كلَّ منافعه مملوكة لسيده، فله التصرف المطلق، وهذا مما قد يمنعه من القيام على أمه وبرها وطاعتها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3792",
+   "sentences": [
+    "இந்த ஹதீஸின் பொருள்: அடிமை தன் எஜமானுடன் தன் நிலையைச் சீராக்கிக் கொண்டால்;",
+    "அதாவது, எஜமான் நல்லவற்றில் ஏவுவதில் அவருக்குக் கீழ்ப்படிவது என்ற தன் மீது கடமையானதை அவன் நிறைவேற்றி, கடமைகளை நிறைவேற்றுவதன் மூலமும் தடுக்கப்பட்டவற்றைத் தவிர்ப்பதன் மூலமும் உயர்ந்தவனான அல்லாஹ்வின் உரிமையையும் நிறைவேற்றினால், மறுமை நாளில் அவனுக்கு இரண்டு முறை கூலி உண்டு.",
+    "முதலாவது: தன் மீது கடமையானவற்றில் தன் எஜமானின் உரிமையை நிறைவேற்றியதற்கான கூலி.",
+    "இரண்டாவது: உயர்ந்தவனான அல்லாஹ் தன் மீது கடமையாக்கியவற்றில் அல்லாஹ்வின் உரிமையை நிறைவேற்றியதற்கான கூலி.",
+    "அபூ ஹுரைரா ரழியல்லாஹு அன்ஹு ஹதீஸை அறிவித்த பின்னர், «لولا الجهاد في سبيل الله والحج وبرُّ» தன் தாய்க்கு என்பவை இல்லாவிட்டால், தான் உடைமையாக்கப்பட்ட அடிமையாக இருக்க விரும்பியிருப்பேன் என்று அல்லாஹ்வின் மீது சத்தியம் செய்தார்.",
+    "ஆனால் அதை விட்டும் அவரைத் தடுப்பது: அல்லாஹ்வின் பாதையில் ஜிஹாத்;",
+    "ஏனெனில், அடிமை தன் எஜமானின் அனுமதியின்றி ஜிஹாதுக்குப் புறப்பட முடியாது, எஜமான் தன் தேவைக்காகவோ அவன் அழிந்துவிடுவான் என்ற அச்சத்தாலோ அவனைத் தடுக்கக்கூடும்.",
+    "ஹஜ் இல்லையென்றால் அவர் உடைமையாக்கப்பட்ட அடிமையாக இருக்க விரும்பியிருப்பார்;",
+    "ஏனெனில், அடிமை தன் எஜமானின் அனுமதியின்றி ஹஜ்ஜுக்குப் புறப்பட முடியாது, எஜமானுக்கு அவன் தேவைப்படுவதால் ஹஜ்ஜை விட்டும் அவனைத் தடுக்கக்கூடும்.",
+    "அடிமைத்தனத்தை விரும்புவதிலிருந்து அவரைத் தடுப்பவற்றில், தன் தாய்க்கு நன்மை செய்வதும் அவளுக்குக் கீழ்ப்படிவதும் அடங்கும்;",
+    "ஏனெனில், எஜமானுக்குக் கீழ்ப்படிவது தாய்க்குக் கீழ்ப்படிவதை விட முற்படுத்தப்பட்டது, அவனுடைய உரிமை அவளுடைய உரிமையை விட வலியுறுத்தப்பட்டது;",
+    "ஏனெனில், அடிமையின் அனைத்துப் பயன்களும் அவனுடைய எஜமானுக்கு உடைமையானவை, அவனுக்கு முழுமையான அதிகாரம் உண்டு, இது தன் தாயைப் பராமரிப்பதிலிருந்தும் அவளுக்கு நன்மை செய்வதிலிருந்தும் அவளுக்குக் கீழ்ப்படிவதிலிருந்தும் அவனைத் தடுக்கக்கூடும்."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
+   "text": "இந்த ஹதீஸின் பொருள்: அடிமை தன் எஜமானுடன் தன் நிலையைச் சீராக்கிக் கொண்டால்; அதாவது, எஜமான் நல்லவற்றில் ஏவுவதில் அவருக்குக் கீழ்ப்படிவது என்ற தன் மீது கடமையானதை அவன் நிறைவேற்றி, கடமைகளை நிறைவேற்றுவதன் மூலமும் தடுக்கப்பட்டவற்றைத் தவிர்ப்பதன் மூலமும் உயர்ந்தவனான அல்லாஹ்வின் உரிமையையும் நிறைவேற்றினால், மறுமை நாளில் அவனுக்கு இரண்டு முறை கூலி உண்டு.\n\nமுதலாவது: தன் மீது கடமையானவற்றில் தன் எஜமானின் உரிமையை நிறைவேற்றியதற்கான கூலி.\n\nஇரண்டாவது: உயர்ந்தவனான அல்லாஹ் தன் மீது கடமையாக்கியவற்றில் அல்லாஹ்வின் உரிமையை நிறைவேற்றியதற்கான கூலி.\n\nஅபூ ஹுரைரா ரழியல்லாஹு அன்ஹு ஹதீஸை அறிவித்த பின்னர், «لولا الجهاد في سبيل الله والحج وبرُّ» தன் தாய்க்கு என்பவை இல்லாவிட்டால், தான் உடைமையாக்கப்பட்ட அடிமையாக இருக்க விரும்பியிருப்பேன் என்று அல்லாஹ்வின் மீது சத்தியம் செய்தார்.\n\nஆனால் அதை விட்டும் அவரைத் தடுப்பது: அல்லாஹ்வின் பாதையில் ஜிஹாத்; ஏனெனில், அடிமை தன் எஜமானின் அனுமதியின்றி ஜிஹாதுக்குப் புறப்பட முடியாது, எஜமான் தன் தேவைக்காகவோ அவன் அழிந்துவிடுவான் என்ற அச்சத்தாலோ அவனைத் தடுக்கக்கூடும்.\n\nஹஜ் இல்லையென்றால் அவர் உடைமையாக்கப்பட்ட அடிமையாக இருக்க விரும்பியிருப்பார்; ஏனெனில், அடிமை தன் எஜமானின் அனுமதியின்றி ஹஜ்ஜுக்குப் புறப்பட முடியாது, எஜமானுக்கு அவன் தேவைப்படுவதால் ஹஜ்ஜை விட்டும் அவனைத் தடுக்கக்கூடும்.\n\nஅடிமைத்தனத்தை விரும்புவதிலிருந்து அவரைத் தடுப்பவற்றில், தன் தாய்க்கு நன்மை செய்வதும் அவளுக்குக் கீழ்ப்படிவதும் அடங்கும்; ஏனெனில், எஜமானுக்குக் கீழ்ப்படிவது தாய்க்குக் கீழ்ப்படிவதை விட முற்படுத்தப்பட்டது, அவனுடைய உரிமை அவளுடைய உரிமையை விட வலியுறுத்தப்பட்டது; ஏனெனில், அடிமையின் அனைத்துப் பயன்களும் அவனுடைய எஜமானுக்கு உடைமையானவை, அவனுக்கு முழுமையான அதிகாரம் உண்டு, இது தன் தாயைப் பராமரிப்பதிலிருந்தும் அவளுக்கு நன்மை செய்வதிலிருந்தும் அவளுக்குக் கீழ்ப்படிவதிலிருந்தும் அவனைத் தடுக்கக்கூடும்.",
+   "backSentences": [
+    "The meaning of this hadith: when the slave sets his state right with his master;",
+    "that is, if he fulfils what is due from him of obeying the master in what he commands him of good, and also fulfils the right of Allah, the Exalted, by doing the obligations and avoiding what is forbidden, then he has a reward twice on the Day of Resurrection.",
+    "The first: the reward for fulfilling his master's right in what is due from him.",
+    "The second: the reward for fulfilling the right of Allah in what Allah, the Exalted, made obligatory on him.",
+    "Abu Hurayrah, may Allah be pleased with him, after narrating the hadith, swore by Allah that were it not for «لولا الجهاد في سبيل الله والحج وبرُّ» to his mother, he would have wished to be an owned slave.",
+    "But what prevents him from that: striving in the path of Allah;",
+    "because the slave cannot go out to striving without his master's permission, and the master may stop him for his own need or for fear of his perishing.",
+    "Were it not for the Hajj, he would have wished to be an owned slave;",
+    "because the slave cannot go out to the Hajj without his master's permission, and the master may stop him from the Hajj because he needs him.",
+    "Among what prevents him from wishing for slavery is being dutiful to his mother and obeying her;",
+    "for obeying the master comes before obeying the mother, and his right is more binding than hers;",
+    "because all the slave's benefits are owned by his master, who has full authority, and this may prevent him from looking after his mother, being dutiful to her and obeying her."
+   ],
+   "backTranslation": "The meaning of this hadith: when the slave sets his state right with his master; that is, if he fulfils what is due from him of obeying the master in what he commands him of good, and also fulfils the right of Allah, the Exalted, by doing the obligations and avoiding what is forbidden, then he has a reward twice on the Day of Resurrection. The first: the reward for fulfilling his master's right in what is due from him. The second: the reward for fulfilling the right of Allah in what Allah, the Exalted, made obligatory on him. Abu Hurayrah, may Allah be pleased with him, after narrating the hadith, swore by Allah that were it not for «لولا الجهاد في سبيل الله والحج وبرُّ» to his mother, he would have wished to be an owned slave. But what prevents him from that: striving in the path of Allah; because the slave cannot go out to striving without his master's permission, and the master may stop him for his own need or for fear of his perishing. Were it not for the Hajj, he would have wished to be an owned slave; because the slave cannot go out to the Hajj without his master's permission, and the master may stop him from the Hajj because he needs him. Among what prevents him from wishing for slavery is being dutiful to his mother and obeying her; for obeying the master comes before obeying the mother, and his right is more binding than hers; because all the slave's benefits are owned by his master, who has full authority, and this may prevent him from looking after his mother, being dutiful to her and obeying her.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.hajj",
+    "s.qiyamah",
+    "s.ra",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لولا الجهاد في سبيل الله والحج وبرُّ"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3792:benefits",
+   "hadith": "3792",
+   "field": "benefits",
+   "ar": [
+    "مزيد الفضل للعبد الموصوف بتلك الصفة، لما يدخل عليه من مشقة الرق.",
+    "فضيلة الجهاد والحج وبر الوالدين، وخاصة الأم.",
+    "العبد لا جهاد عليه ولا حج، وإن صح ذلك منه.",
+    "الصلاح يشمل إحسان العبد والنصح لسيده."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3792",
+   "sentences": [
+    "இந்தப் பண்பைக் கொண்ட அடிமைக்கு, அடிமைத்தனத்தின் சிரமம் அவனுக்கு ஏற்படுவதால், கூடுதல் சிறப்பு உண்டு.",
+    "ஜிஹாத், ஹஜ், பெற்றோருக்கு நன்மை செய்தல், குறிப்பாகத் தாய்க்கு, ஆகியவற்றின் சிறப்பு.",
+    "அடிமையின் மீது ஜிஹாதும் இல்லை, ஹஜ்ஜும் இல்லை, அவன் அவற்றைச் செய்தால் அது செல்லுபடியாகும் என்றாலும்.",
+    "சீராக இருத்தல் என்பது அடிமை நல்லறம் புரிவதையும் தன் எஜமானுக்கு நலம் நாடுவதையும் உள்ளடக்கும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "இந்தப் பண்பைக் கொண்ட அடிமைக்கு, அடிமைத்தனத்தின் சிரமம் அவனுக்கு ஏற்படுவதால், கூடுதல் சிறப்பு உண்டு.",
+    "ஜிஹாத், ஹஜ், பெற்றோருக்கு நன்மை செய்தல், குறிப்பாகத் தாய்க்கு, ஆகியவற்றின் சிறப்பு.",
+    "அடிமையின் மீது ஜிஹாதும் இல்லை, ஹஜ்ஜும் இல்லை, அவன் அவற்றைச் செய்தால் அது செல்லுபடியாகும் என்றாலும்.",
+    "சீராக இருத்தல் என்பது அடிமை நல்லறம் புரிவதையும் தன் எஜமானுக்கு நலம் நாடுவதையும் உள்ளடக்கும்."
+   ],
+   "backSentences": [
+    "The slave described with that quality has extra merit, because of the hardship of slavery that befalls him.",
+    "The merit of striving, the Hajj and being dutiful to parents, especially the mother.",
+    "There is no striving and no Hajj due from the slave, though if he does them they are valid.",
+    "Being upright includes the slave's doing good and his sincerity towards his master."
+   ],
+   "backTranslation": "The slave described with that quality has extra merit, because of the hardship of slavery that befalls him. The merit of striving, the Hajj and being dutiful to parents, especially the mother. There is no striving and no Hajj due from the slave, though if he does them they are valid. Being upright includes the slave's doing good and his sincerity towards his master.",
+   "glossaryTerms": [
+    "s.hajj"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3795:sharh",
+   "hadith": "3795",
+   "field": "sharh",
+   "ar": "يشير النبي صلى الله عليه وسلم إلى أن الرؤيا الصالحة هي المبشرات، وهي من آثار النبوة الباقية بعد انقطاع الوحي، ولا يبقى ما يعلم منه ما سيكون إلا الرؤيا الصالحة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3795",
+   "sentences": [
+    "நல்ல கனவுதான் நற்செய்திகள் என்றும், அது இறைச்செய்தி நின்றுபோன பின்னர் எஞ்சியிருக்கும் நபித்துவத்தின் அடையாளங்களில் ஒன்று என்றும், நல்ல கனவைத் தவிர நடக்கவிருப்பதை அறியக்கூடிய எதுவும் எஞ்சியிருக்கவில்லை என்றும் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் சுட்டிக்காட்டுகிறார்கள்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "நல்ல கனவுதான் நற்செய்திகள் என்றும், அது இறைச்செய்தி நின்றுபோன பின்னர் எஞ்சியிருக்கும் நபித்துவத்தின் அடையாளங்களில் ஒன்று என்றும், நல்ல கனவைத் தவிர நடக்கவிருப்பதை அறியக்கூடிய எதுவும் எஞ்சியிருக்கவில்லை என்றும் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் சுட்டிக்காட்டுகிறார்கள்.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, points out that the good dream is the glad tidings, that it is one of the traces of prophethood remaining after revelation ceased, and that nothing remains from which what will happen is known except the good dream."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, points out that the good dream is the glad tidings, that it is one of the traces of prophethood remaining after revelation ceased, and that nothing remains from which what will happen is known except the good dream.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3795:benefits",
+   "hadith": "3795",
+   "field": "benefits",
+   "ar": [
+    "أن من الرؤى ما هو حق يطلع بها الله المؤمن على ما سيكون من خير وشر. وذكر المبشرات خاصة خرج مخرج الأغلب أو اكتفاء بها عما يقابلها من المنذرات.",
+    "ما يراه العبد في منامه؛ فإما أن يكون رؤيا، وإما أن يكون حلمًا، والأول هو المراد هنا، والثاني من الشيطان.",
+    "الرؤيا لا يراها إلا المؤمن، وقد تُرى له، وهي في كل حال متعلقة به، وهي إكرام من الله لعبده، وهي قليلة في غيره.",
+    "الرؤيا جزء من أجزاء النبوة، بمعنى أن أول نبوة النبي صلى الله عليه وسلم كان يرى الرؤيا فتقع مثل فلق الصبح.",
+    "لا وحي لأحد بعد وفاة النبي -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3795",
+   "sentences": [
+    "கனவுகளில் உண்மையானவையும் உண்டு, அவற்றின் மூலம் அல்லாஹ் முஃமினுக்கு நடக்கவிருக்கும் நன்மையையும் தீமையையும் அறிவிக்கிறான்.",
+    "நற்செய்திகளை மட்டும் குறிப்பிட்டது பெரும்பான்மையைக் கருத்தில் கொண்டோ, அல்லது அவற்றுக்கு எதிரான எச்சரிக்கைகளைக் குறிப்பிடாமல் அவற்றைக் கொண்டு போதுமாக்கியோ ஆகும்.",
+    "அடியான் தன் தூக்கத்தில் காண்பது;",
+    "ஒன்று அது நல்ல கனவாக இருக்கும், அல்லது குழப்பக் கனவாக இருக்கும், முதலாவதுதான் இங்கு நாடப்படுவது, இரண்டாவது ஷைத்தானிடமிருந்து வருவது.",
+    "நல்ல கனவை முஃமின் மட்டுமே காண்கிறார், அல்லது அவருக்காக அது காணப்படலாம், எந்நிலையிலும் அது அவருடன் தொடர்புடையது, அது அல்லாஹ் தன் அடியானுக்கு அளிக்கும் கண்ணியம், மற்றவர்களிடம் அது குறைவு.",
+    "கனவு நபித்துவத்தின் பகுதிகளில் ஒரு பகுதி, அதாவது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் நபித்துவத்தின் ஆரம்பத்தில் அவர்கள் கனவு காண்பார்கள், அது அதிகாலைப் பொழுதின் வெளிச்சம் போல் நிகழும்.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் மரணத்திற்குப் பின்னர் யாருக்கும் இறைச்செய்தி இல்லை."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "கனவுகளில் உண்மையானவையும் உண்டு, அவற்றின் மூலம் அல்லாஹ் முஃமினுக்கு நடக்கவிருக்கும் நன்மையையும் தீமையையும் அறிவிக்கிறான். நற்செய்திகளை மட்டும் குறிப்பிட்டது பெரும்பான்மையைக் கருத்தில் கொண்டோ, அல்லது அவற்றுக்கு எதிரான எச்சரிக்கைகளைக் குறிப்பிடாமல் அவற்றைக் கொண்டு போதுமாக்கியோ ஆகும்.",
+    "அடியான் தன் தூக்கத்தில் காண்பது; ஒன்று அது நல்ல கனவாக இருக்கும், அல்லது குழப்பக் கனவாக இருக்கும், முதலாவதுதான் இங்கு நாடப்படுவது, இரண்டாவது ஷைத்தானிடமிருந்து வருவது.",
+    "நல்ல கனவை முஃமின் மட்டுமே காண்கிறார், அல்லது அவருக்காக அது காணப்படலாம், எந்நிலையிலும் அது அவருடன் தொடர்புடையது, அது அல்லாஹ் தன் அடியானுக்கு அளிக்கும் கண்ணியம், மற்றவர்களிடம் அது குறைவு.",
+    "கனவு நபித்துவத்தின் பகுதிகளில் ஒரு பகுதி, அதாவது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் நபித்துவத்தின் ஆரம்பத்தில் அவர்கள் கனவு காண்பார்கள், அது அதிகாலைப் பொழுதின் வெளிச்சம் போல் நிகழும்.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் மரணத்திற்குப் பின்னர் யாருக்கும் இறைச்செய்தி இல்லை."
+   ],
+   "backSentences": [
+    "Among dreams are true ones, through which Allah informs the believer of good and evil that will happen.",
+    "Mentioning only the glad tidings was by way of the most common case, or making do with them instead of mentioning their opposite, the warnings.",
+    "What the servant sees in his sleep;",
+    "it is either a good dream or a confused dream; the first is what is meant here, and the second comes from the devil.",
+    "Only the believer sees the good dream, or it may be seen for him; in every case it concerns him; it is an honour from Allah to His servant, and it is rare in others.",
+    "The dream is one of the parts of prophethood, meaning that at the beginning of the prophethood of the Prophet, peace and blessings of Allah be upon him, he would see a dream and it would come true like the light of daybreak.",
+    "There is no revelation for anyone after the death of the Prophet, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "Among dreams are true ones, through which Allah informs the believer of good and evil that will happen. Mentioning only the glad tidings was by way of the most common case, or making do with them instead of mentioning their opposite, the warnings. What the servant sees in his sleep; it is either a good dream or a confused dream; the first is what is meant here, and the second comes from the devil. Only the believer sees the good dream, or it may be seen for him; in every case it concerns him; it is an honour from Allah to His servant, and it is rare in others. The dream is one of the parts of prophethood, meaning that at the beginning of the prophethood of the Prophet, peace and blessings of Allah be upon him, he would see a dream and it would come true like the light of daybreak. There is no revelation for anyone after the death of the Prophet, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.nabi",
+    "s.saw",
+    "s.shaytan"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
