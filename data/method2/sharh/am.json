@@ -11201,6 +11201,231 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3633:sharh",
+   "hadith": "3633",
+   "field": "sharh",
+   "ar": "إن من أشدِّ الكذبِ على الله تعالى : أن يَنْسبَ الرجل نفسه إلى غير أبيه الحقيقي أو يَنْسِبَه أحدٌ إلى غير أبيه فيُقِرَّه على ذلك. فهذا من أشدِّ أنواع الكذب، وإن من أعظم الكذب وأشده عند الله تعالى كذلك أن يدعي المرء أنه رأى في المنام شيئًا ولم يره أصلًا، وإن من أعظم الكذب وأشده عند الله تعالى أيضًا أن ينسب للنبي صلى الله عليه وسلم قولًا أو فعلًا أو تقريرًا ولم يوجد منه صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3633",
+   "sentences": [
+    "በአላህ ተዓላ ላይ ከሚዋሹት ውሸቶች በጣም ከባዱ፦ ሰው ራሱን ከእውነተኛ አባቱ ውጭ ላለ ሰው ማስጠጋቱ ወይም አንድ ሰው ከአባቱ ውጭ ላለ ሰው አስጠግቶት እርሱም በዚያ ላይ መስማማቱ ነው።",
+    "ይህ ከውሸት ዓይነቶች በጣም ከባዱ ነው፤ እንዲሁም በአላህ ተዓላ ዘንድ ከውሸት ሁሉ ታላቁና ከባዱ ሰው በሕልሙ ያላየውን ነገር አየሁ ብሎ መናገሩ ነው፤ በአላህ ተዓላ ዘንድ ከውሸት ሁሉ ታላቁና ከባዱ ደግሞ ከነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ያልተገኘን ንግግር ወይም ተግባር ወይም ማጽደቅ ወደ እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ማስጠጋቱ ነው።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "በአላህ ተዓላ ላይ ከሚዋሹት ውሸቶች በጣም ከባዱ፦ ሰው ራሱን ከእውነተኛ አባቱ ውጭ ላለ ሰው ማስጠጋቱ ወይም አንድ ሰው ከአባቱ ውጭ ላለ ሰው አስጠግቶት እርሱም በዚያ ላይ መስማማቱ ነው። ይህ ከውሸት ዓይነቶች በጣም ከባዱ ነው፤ እንዲሁም በአላህ ተዓላ ዘንድ ከውሸት ሁሉ ታላቁና ከባዱ ሰው በሕልሙ ያላየውን ነገር አየሁ ብሎ መናገሩ ነው፤ በአላህ ተዓላ ዘንድ ከውሸት ሁሉ ታላቁና ከባዱ ደግሞ ከነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ያልተገኘን ንግግር ወይም ተግባር ወይም ማጽደቅ ወደ እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ማስጠጋቱ ነው።",
+   "backSentences": [
+    "Among the gravest lying against Allah the Exalted: that a man ascribes himself to other than his real father, or someone ascribes him to other than his father and he accepts it.",
+    "This is among the gravest kinds of lying; likewise, among the greatest and gravest lying before Allah the Exalted is that a person claims he saw something in a dream when he did not see it at all; and among the greatest and gravest lying before Allah the Exalted also is that he ascribes to the Prophet, peace and blessings of Allah be upon him, a saying, a deed or an approval that did not come from him, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "Among the gravest lying against Allah the Exalted: that a man ascribes himself to other than his real father, or someone ascribes him to other than his father and he accepts it. This is among the gravest kinds of lying; likewise, among the greatest and gravest lying before Allah the Exalted is that a person claims he saw something in a dream when he did not see it at all; and among the greatest and gravest lying before Allah the Exalted also is that he ascribes to the Prophet, peace and blessings of Allah be upon him, a saying, a deed or an approval that did not come from him, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3633:benefits",
+   "hadith": "3633",
+   "field": "benefits",
+   "ar": [
+    "أن الانتساب إلى غير أبيه كبيرة؛لأن فيها تضييعًا للأنساب، وإدخال على الأسر ما ليس منه، ويترتب على ذلك محاذير شرعية كثيرة.",
+    "الكذب في الرؤيا كبيرة؛ لأنه كذِبٌ على الله -تعالى-.",
+    "الكذب على رسول الله -صلى الله عليه وسلم- كبيرة من كبائر الذنوب.",
+    "حرص الإسلام على تربية أتباعه على الصدق في كل الأحوال في النوم واليقظة، ومع الله -تعالى- ومع رسوله -صلى الله عليه وسلم- ومع النفس؛ فالصدق منجاة وطمأنينة وسكينة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3633",
+   "sentences": [
+    "ከአባት ውጭ ወደ ሌላ መጠጋት ከታላላቅ ወንጀሎች ነው፤ በእርሱ ውስጥ የዘር ሐረጎችን ማጥፋትና ከቤተሰቦች ያልሆነን ማስገባት አለና፤ በዚህም ላይ ብዙ ሸሪዓዊ ክልከላዎች ይከተላሉ።",
+    "በሕልም መዋሸት ከታላላቅ ወንጀሎች ነው፤",
+    "ምክንያቱም በአላህ ተዓላ ላይ መዋሸት ነውና።",
+    "በአላህ መልክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ላይ መዋሸት ከታላላቅ ወንጀሎች አንዱ ነው።",
+    "ኢስላም ተከታዮቹን በሁሉም ሁኔታ፣ በእንቅልፍም በንቃትም፣ ከአላህ ተዓላ ጋር፣ ከመልክተኛው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ጋርና ከራስ ጋር በእውነተኛነት ላይ ለማሳደግ ያለው ጉጉት፤",
+    "እውነተኝነት መዳን፣ እርካታና መረጋጋት ነውና።"
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": [
+    "ከአባት ውጭ ወደ ሌላ መጠጋት ከታላላቅ ወንጀሎች ነው፤ በእርሱ ውስጥ የዘር ሐረጎችን ማጥፋትና ከቤተሰቦች ያልሆነን ማስገባት አለና፤ በዚህም ላይ ብዙ ሸሪዓዊ ክልከላዎች ይከተላሉ።",
+    "በሕልም መዋሸት ከታላላቅ ወንጀሎች ነው፤ ምክንያቱም በአላህ ተዓላ ላይ መዋሸት ነውና።",
+    "በአላህ መልክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ላይ መዋሸት ከታላላቅ ወንጀሎች አንዱ ነው።",
+    "ኢስላም ተከታዮቹን በሁሉም ሁኔታ፣ በእንቅልፍም በንቃትም፣ ከአላህ ተዓላ ጋር፣ ከመልክተኛው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ጋርና ከራስ ጋር በእውነተኛነት ላይ ለማሳደግ ያለው ጉጉት፤ እውነተኝነት መዳን፣ እርካታና መረጋጋት ነውና።"
+   ],
+   "backSentences": [
+    "Ascribing oneself to other than one's father is a major sin, because in it is the loss of lineages and bringing into families what is not of them, and many prohibitions of the Shari'ah follow from that.",
+    "Lying about a dream is a major sin;",
+    "because it is lying against Allah the Exalted.",
+    "Lying against the Messenger of Allah, peace and blessings of Allah be upon him, is one of the major sins.",
+    "Islam's care to raise its followers on truthfulness in all states, in sleep and waking, with Allah the Exalted, with His Messenger, peace and blessings of Allah be upon him, and with oneself;",
+    "for truthfulness is salvation, reassurance and tranquillity."
+   ],
+   "backTranslation": "Ascribing oneself to other than one's father is a major sin, because in it is the loss of lineages and bringing into families what is not of them, and many prohibitions of the Shari'ah follow from that. Lying about a dream is a major sin; because it is lying against Allah the Exalted. Lying against the Messenger of Allah, peace and blessings of Allah be upon him, is one of the major sins. Islam's care to raise its followers on truthfulness in all states, in sleep and waking, with Allah the Exalted, with His Messenger, peace and blessings of Allah be upon him, and with oneself; for truthfulness is salvation, reassurance and tranquillity.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3645:sharh",
+   "hadith": "3645",
+   "field": "sharh",
+   "ar": "أهل الصفة هم أصحاب النبي صلى الله عليه وسلم من المهاجرين الفقراء الذين تركوا ديارهم وأموالهم في مكة وهاجروا منها إلى المدينة بعد أن كانت أحب البلاد إليهم.\nوكان أهل الصفة أكثر من سبعين رجلاً، والصفة سقيفة مظللة كانت موجودة في آخر مسجد النبي صلى الله عليه وسلم ينام تحتها هؤلاء الفقراء من المهاجرين.\nأما ثيابهم التي كانوا يرتدونها في الصيف وفي الشتاء فيخبرنا عنها أبو هريرة رضي الله عنه وقد كان أحد أصحاب الصفة فيقول: (ما منهم رجل عليه رداء إما إزار وإما كساء)، إذ إنه من أجل أن يلبس أحدهم رداء لا بد أن يلبس تحته إزارا فالرداء يقال عنه اليوم البدلة وكانت تسمى أيضا حُلة، وأبو هريرة يذكر أن أحدهم ما كان يلقى هذا الشيء، بل هو ثوب واحد يستر به نفسه من أعلى إلى أسفل يشبه ما يسمى اليوم الملاية القصيرة.\nقال أبو هريرة: (قد ربطوا في أعناقهم) أي: يربطها أحدهم في رقبته كما يربط الصبي ثوبه في رقبته؛ لأنه لا يكفيه الثوب الذي عليه أن يفصله ويلبسه، وإنما طرفه في رقبته رضي الله عنهم. \nثم قال أبو هريرة: (فمنها ما يبلغ نصف الساقين) أي: أن الطول لهذا الثوب من المنكب إلى نصف الساقين، فلا يصل إلى الكعبين.\nثم قال: (ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته) أي: أنه في أثناء الصلاة يلمه على نفسه حتى لا ترى عورته وهو راكع أو ساجد رضي الله تبارك وتعالى عنهم أجمعين.\nوهذا هو حال كثير من الصحابة رضي الله عنهم، فقد عاشوا على الفقر والحاجة ولم يركنوا إلى الدنيا وزينتها، حتى لما فتحت عليهم الدنيا لم ينشغلوا بها ، وظلوا على قناعتهم وزهدهم، حتى توفاهم الله تعالى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3645",
+   "sentences": [
+    "የሱፋ ሰዎች ከነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ባልደረቦች መካከል መካ ውስጥ ቤቶቻቸውንና ንብረቶቻቸውን ትተው፣ ከአገሮች ሁሉ የበለጠ ተወዳጅ ከነበረችላቸው በኋላ ከእርሷ ወደ መዲና የተሰደዱ ድሆች ሙሃጂሮች ናቸው።",
+    "የሱፋ ሰዎች ከሰባ ሰዎች በላይ ነበሩ፤ ሱፋ በነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መስጂድ መጨረሻ ላይ የነበረች ጥላ ያላት መጠለያ ስትሆን እነዚህ ከሙሃጂሮች የሆኑ ድሆች ከሥሯ ይተኙ ነበር።",
+    "በበጋና በክረምት ይለብሷቸው የነበሩትን ልብሶቻቸውን በተመለከተ ከሱፋ ሰዎች አንዱ የነበረው አቡ ሁረይራ አላህ መልካም ሥራውን ይውደድለትና እንዲህ ብሎ ይነግረናል፦ «ما منهم رجل عليه رداء إما إزار وإما كساء»፤ ምክንያቱም አንዳቸው የላይኛውን ልብስ (ሪዳእ) ለመልበስ ከሥሩ የታችኛውን ልብስ (ኢዛር) መልበስ ግድ ነው፤ ሪዳእ ዛሬ ሙሉ ልብስ ይባላል፤ ሑላ ተብሎም ይጠራ ነበር፤ አቡ ሁረይራ እንደሚጠቅሰው አንዳቸውም ይህን ነገር አያገኙም ነበር፤ ይልቁንም ከላይ እስከ ታች ራሱን የሚሸፍንበት አንድ ልብስ ብቻ ነበር፤ ይህም ዛሬ አጭር አንሶላ የሚባለውን ይመስላል።",
+    "አቡ ሁረይራ እንዲህ አለ፦ «قد ربطوا في أعناقهم» ማለትም፦ አንዳቸው ሕፃን ልብሱን በአንገቱ እንደሚያስር በአንገቱ ያስረዋል፤",
+    "ምክንያቱም በላዩ ያለው ልብስ ቆርጦ እንዲለብሰው አይበቃውም፤ ጫፉ በአንገቱ ላይ ብቻ ነው፤ አላህ መልካም ሥራቸውን ይውደድላቸውና።",
+    "ከዚያም አቡ ሁረይራ እንዲህ አለ፦ «فمنها ما يبلغ نصف الساقين» ማለትም፦ የዚህ ልብስ ርዝመት ከትከሻ እስከ ባት እኩሌታ ነው፤ ቁርጭምጭሚት አይደርስም።",
+    "ከዚያም እንዲህ አለ፦ «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته» ማለትም፦ በሶላት ጊዜ ሩኩዕ ሲያደርግ ወይም ሱጁድ ሲያደርግ ሀፍረተ ገላው እንዳይታይ በራሱ ላይ ይሰበስበዋል፤ ተባረከ ወተዓላ የሆነው አላህ ሁሉንም መልካም ሥራቸውን ይውደድላቸውና።",
+    "ይህ የብዙዎቹ ሶሐቦች አላህ መልካም ሥራቸውን ይውደድላቸውና ሁኔታ ነው፤ በድህነትና በችግር ኖሩ፤ ወደ ዱንያና ጌጧም አልተጠጉም፤ ዱንያ በተከፈተችላቸው ጊዜ እንኳ በእርሷ አልተጠመዱም፤ አላህ ተዓላ እስኪወስዳቸው ድረስ በቃናቸውና በዙህዳቸው ላይ ጸኑ።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "text": "የሱፋ ሰዎች ከነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ባልደረቦች መካከል መካ ውስጥ ቤቶቻቸውንና ንብረቶቻቸውን ትተው፣ ከአገሮች ሁሉ የበለጠ ተወዳጅ ከነበረችላቸው በኋላ ከእርሷ ወደ መዲና የተሰደዱ ድሆች ሙሃጂሮች ናቸው።\n\nየሱፋ ሰዎች ከሰባ ሰዎች በላይ ነበሩ፤ ሱፋ በነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መስጂድ መጨረሻ ላይ የነበረች ጥላ ያላት መጠለያ ስትሆን እነዚህ ከሙሃጂሮች የሆኑ ድሆች ከሥሯ ይተኙ ነበር።\n\nበበጋና በክረምት ይለብሷቸው የነበሩትን ልብሶቻቸውን በተመለከተ ከሱፋ ሰዎች አንዱ የነበረው አቡ ሁረይራ አላህ መልካም ሥራውን ይውደድለትና እንዲህ ብሎ ይነግረናል፦ «ما منهم رجل عليه رداء إما إزار وإما كساء»፤ ምክንያቱም አንዳቸው የላይኛውን ልብስ (ሪዳእ) ለመልበስ ከሥሩ የታችኛውን ልብስ (ኢዛር) መልበስ ግድ ነው፤ ሪዳእ ዛሬ ሙሉ ልብስ ይባላል፤ ሑላ ተብሎም ይጠራ ነበር፤ አቡ ሁረይራ እንደሚጠቅሰው አንዳቸውም ይህን ነገር አያገኙም ነበር፤ ይልቁንም ከላይ እስከ ታች ራሱን የሚሸፍንበት አንድ ልብስ ብቻ ነበር፤ ይህም ዛሬ አጭር አንሶላ የሚባለውን ይመስላል።\n\nአቡ ሁረይራ እንዲህ አለ፦ «قد ربطوا في أعناقهم» ማለትም፦ አንዳቸው ሕፃን ልብሱን በአንገቱ እንደሚያስር በአንገቱ ያስረዋል፤ ምክንያቱም በላዩ ያለው ልብስ ቆርጦ እንዲለብሰው አይበቃውም፤ ጫፉ በአንገቱ ላይ ብቻ ነው፤ አላህ መልካም ሥራቸውን ይውደድላቸውና።\n\nከዚያም አቡ ሁረይራ እንዲህ አለ፦ «فمنها ما يبلغ نصف الساقين» ማለትም፦ የዚህ ልብስ ርዝመት ከትከሻ እስከ ባት እኩሌታ ነው፤ ቁርጭምጭሚት አይደርስም።\n\nከዚያም እንዲህ አለ፦ «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته» ማለትም፦ በሶላት ጊዜ ሩኩዕ ሲያደርግ ወይም ሱጁድ ሲያደርግ ሀፍረተ ገላው እንዳይታይ በራሱ ላይ ይሰበስበዋል፤ ተባረከ ወተዓላ የሆነው አላህ ሁሉንም መልካም ሥራቸውን ይውደድላቸውና።\n\nይህ የብዙዎቹ ሶሐቦች አላህ መልካም ሥራቸውን ይውደድላቸውና ሁኔታ ነው፤ በድህነትና በችግር ኖሩ፤ ወደ ዱንያና ጌጧም አልተጠጉም፤ ዱንያ በተከፈተችላቸው ጊዜ እንኳ በእርሷ አልተጠመዱም፤ አላህ ተዓላ እስኪወስዳቸው ድረስ በቃናቸውና በዙህዳቸው ላይ ጸኑ።",
+   "backSentences": [
+    "The people of the Suffah are companions of the Prophet, peace and blessings of Allah be upon him, from the poor Emigrants who left their homes and wealth in Makkah and emigrated from it to Madinah, after it had been the dearest of lands to them.",
+    "The people of the Suffah were more than seventy men; the Suffah was a shaded roofed place at the back of the mosque of the Prophet, peace and blessings of Allah be upon him, under which these poor Emigrants slept.",
+    "As for the clothes they wore in summer and winter, Abu Hurayrah, may Allah be pleased with him, who was one of the people of the Suffah, tells us of them, saying: «ما منهم رجل عليه رداء إما إزار وإما كساء»; for one of them to wear an upper garment (rida') he must wear a lower garment (izar) beneath it; the rida' is today called a suit, and it was also called a hullah; Abu Hurayrah mentions that none of them could find this; rather it was a single garment with which he covered himself from top to bottom, resembling what is today called a short sheet.",
+    "Abu Hurayrah said: «قد ربطوا في أعناقهم», that is: one of them ties it at his neck as a child ties his garment at his neck;",
+    "because the garment on him is not enough for him to cut and wear; only its end is at his neck, may Allah be pleased with them.",
+    "Then Abu Hurayrah said: «فمنها ما يبلغ نصف الساقين», that is: the length of this garment is from the shoulder to the middle of the shins, and it does not reach the ankles.",
+    "Then he said: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», that is: during the prayer he gathers it around himself so that his private parts are not seen while he bows or prostrates, may Allah, Blessed and Exalted, be pleased with them all.",
+    "This was the state of many of the Companions, may Allah be pleased with them: they lived in poverty and need and did not incline to this world and its adornment; even when this world was opened to them they were not occupied with it, and they remained in their contentment and abstinence until Allah the Exalted took them."
+   ],
+   "backTranslation": "The people of the Suffah are companions of the Prophet, peace and blessings of Allah be upon him, from the poor Emigrants who left their homes and wealth in Makkah and emigrated from it to Madinah, after it had been the dearest of lands to them. The people of the Suffah were more than seventy men; the Suffah was a shaded roofed place at the back of the mosque of the Prophet, peace and blessings of Allah be upon him, under which these poor Emigrants slept. As for the clothes they wore in summer and winter, Abu Hurayrah, may Allah be pleased with him, who was one of the people of the Suffah, tells us of them, saying: «ما منهم رجل عليه رداء إما إزار وإما كساء»; for one of them to wear an upper garment (rida') he must wear a lower garment (izar) beneath it; the rida' is today called a suit, and it was also called a hullah; Abu Hurayrah mentions that none of them could find this; rather it was a single garment with which he covered himself from top to bottom, resembling what is today called a short sheet. Abu Hurayrah said: «قد ربطوا في أعناقهم», that is: one of them ties it at his neck as a child ties his garment at his neck; because the garment on him is not enough for him to cut and wear; only its end is at his neck, may Allah be pleased with them. Then Abu Hurayrah said: «فمنها ما يبلغ نصف الساقين», that is: the length of this garment is from the shoulder to the middle of the shins, and it does not reach the ankles. Then he said: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», that is: during the prayer he gathers it around himself so that his private parts are not seen while he bows or prostrates, may Allah, Blessed and Exalted, be pleased with them all. This was the state of many of the Companions, may Allah be pleased with them: they lived in poverty and need and did not incline to this world and its adornment; even when this world was opened to them they were not occupied with it, and they remained in their contentment and abstinence until Allah the Exalted took them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.salah",
+    "s.saw",
+    "s.taala",
+    "s.tabaraka"
+   ],
+   "keptArabic": [
+    "ما منهم رجل عليه رداء إما إزار وإما كساء",
+    "قد ربطوا في أعناقهم",
+    "فمنها ما يبلغ نصف الساقين",
+    "ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3645:benefits",
+   "hadith": "3645",
+   "field": "benefits",
+   "ar": [
+    "جواز لبس الثوب الواحد.",
+    "جواز المبيت في المسجد.",
+    "زهد أهل الصفة وانقطاعهم للعلم والجهاد في سبيل الله.",
+    "فيه دليل على أنه ليس من شرط صحة الصلاة ستر العاتقين.",
+    "حرص المؤمن على ستر عورته.",
+    "فضيلة الصحابة رضي الله عنهم، وصبرهم على الفقر، وضيق الحال، والاجتزاء من اللباس على ما يستر العورة، وقد أثابهم الله على ذلك فاستخلفهم في الأرض، ومكن لهم دينهم وبدلهم من بعد فقرهم غنى، ومن بعد خوفهم أمنا مع ما أعد الله لهم في الآخرة من الثواب في الجنة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3645",
+   "sentences": [
+    "አንድ ልብስ ብቻ መልበስ የተፈቀደ መሆኑ።",
+    "በመስጂድ ውስጥ ማደር የተፈቀደ መሆኑ።",
+    "የሱፋ ሰዎች ዙህድና ለዕውቀትና በአላህ መንገድ ለጂሃድ ራሳቸውን መስጠታቸው።",
+    "በዚህ ውስጥ ትከሻዎችን መሸፈን ለሶላት ትክክለኛነት መስፈርት አለመሆኑን የሚያሳይ ማስረጃ አለ።",
+    "አማኝ ሀፍረተ ገላውን ለመሸፈን ያለው ጉጉት።",
+    "የሶሐቦች አላህ መልካም ሥራቸውን ይውደድላቸውና ትሩፋት፣ በድህነትና በኑሮ ጥበት ላይ መታገሳቸው፣ ሀፍረተ ገላን በሚሸፍን ልብስ መብቃቃታቸው፤ አላህም በዚህ ላይ ምንዳ ሰጣቸው፤ በምድር ላይ ተተኪዎች አደረጋቸው፤ ሃይማኖታቸውንም አደላደለላቸው፤ ከድህነታቸውም በኋላ ሀብትን ለወጠላቸው፤ «من بعد خوفهم أمنا» (ከፍርሃታቸውም በኋላ ጸጥታን ሊለውጥላቸው) [24:55]፤ ከዚህም ጋር አላህ በመጪው አለም በጀነት ውስጥ ያዘጋጀላቸው ምንዳ አለ።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "አንድ ልብስ ብቻ መልበስ የተፈቀደ መሆኑ።",
+    "በመስጂድ ውስጥ ማደር የተፈቀደ መሆኑ።",
+    "የሱፋ ሰዎች ዙህድና ለዕውቀትና በአላህ መንገድ ለጂሃድ ራሳቸውን መስጠታቸው።",
+    "በዚህ ውስጥ ትከሻዎችን መሸፈን ለሶላት ትክክለኛነት መስፈርት አለመሆኑን የሚያሳይ ማስረጃ አለ።",
+    "አማኝ ሀፍረተ ገላውን ለመሸፈን ያለው ጉጉት።",
+    "የሶሐቦች አላህ መልካም ሥራቸውን ይውደድላቸውና ትሩፋት፣ በድህነትና በኑሮ ጥበት ላይ መታገሳቸው፣ ሀፍረተ ገላን በሚሸፍን ልብስ መብቃቃታቸው፤ አላህም በዚህ ላይ ምንዳ ሰጣቸው፤ በምድር ላይ ተተኪዎች አደረጋቸው፤ ሃይማኖታቸውንም አደላደለላቸው፤ ከድህነታቸውም በኋላ ሀብትን ለወጠላቸው፤ «من بعد خوفهم أمنا» (ከፍርሃታቸውም በኋላ ጸጥታን ሊለውጥላቸው) [24:55]፤ ከዚህም ጋር አላህ በመጪው አለም በጀነት ውስጥ ያዘጋጀላቸው ምንዳ አለ።"
+   ],
+   "backSentences": [
+    "The permissibility of wearing a single garment.",
+    "The permissibility of spending the night in the mosque.",
+    "The abstinence of the people of the Suffah and their devoting themselves to knowledge and to jihad in the path of Allah.",
+    "In it is a proof that covering the shoulders is not a condition of the validity of the prayer.",
+    "The believer's care to cover his private parts.",
+    "The merit of the Companions, may Allah be pleased with them, their patience with poverty and straitened circumstances, and their being content with clothing that covers the private parts; Allah rewarded them for that: He made them successors in the land, established their religion for them, replaced their poverty with wealth, and «من بعد خوفهم أمنا» (and after their fear to change it for them into security) [24:55], besides the reward Allah has prepared for them in the Hereafter in Paradise."
+   ],
+   "backTranslation": "The permissibility of wearing a single garment. The permissibility of spending the night in the mosque. The abstinence of the people of the Suffah and their devoting themselves to knowledge and to jihad in the path of Allah. In it is a proof that covering the shoulders is not a condition of the validity of the prayer. The believer's care to cover his private parts. The merit of the Companions, may Allah be pleased with them, their patience with poverty and straitened circumstances, and their being content with clothing that covers the private parts; Allah rewarded them for that: He made them successors in the land, established their religion for them, replaced their poverty with wealth, and «من بعد خوفهم أمنا» (and after their fear to change it for them into security) [24:55], besides the reward Allah has prepared for them in the Hereafter in Paradise.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.akhirah",
+    "s.allah",
+    "s.jannah",
+    "s.masjid",
+    "s.mumin",
+    "s.ra",
+    "s.sahabah",
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "من بعد خوفهم أمنا",
+     "sura": 24,
+     "aya": 55,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "amharic_sadiq",
+     "text": "ከፍርሃታቸውም በኋላ ጸጥታን ሊለውጥላቸው"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
