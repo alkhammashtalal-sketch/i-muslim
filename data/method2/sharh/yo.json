@@ -9440,6 +9440,376 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3370:sharh",
+   "hadith": "3370",
+   "field": "sharh",
+   "ar": "سَمِعَ النبيُّ صلى الله عليه وسلم صوتًا مُزْعِجًا كسقوطِ جسمٍ من الأجسام، فسأل مَن عنده من الصحابة رضي الله عنهم عن ذلك الصوت، فقالوا: الله ورسوله أعلم.\n\nفقال لهم صلى الله عليه وسلم: إنَّ هذا الصوت الذي سمعتموه هو لحَجَرٍ رُمي به من شَفِيْر جهنم منذ سبعين عامًا، فهو يهوي ويسقط فيها، حتى انتهى إلى قَعرِها الآن حين سمعتم الصوت.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3370",
+   "sentences": [
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, gbọ ohun kan ti o ba ni lẹru bii jijabọ ara kan ninu awọn ara, o si bi awọn Saabe, ki Ọlọhun yọnu si wọn, ti wọn wa lọdọ rẹ nipa ohun naa, wọn si sọ pe: «الله ورسوله أعلم».",
+    "Nigba naa o sọ fun wọn, ki ikẹ ati ọla Ọlọhun maa ba a: Ohun ti ẹ gbọ yii ni ti okuta kan ti a ju lati eti Jahannama lati aadọrin ọdun sẹyin, o si n ja bọ, o n lọ silẹ ninu rẹ, titi o fi de isalẹ rẹ patapata ni bayii nigba ti ẹ gbọ ohun naa."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, gbọ ohun kan ti o ba ni lẹru bii jijabọ ara kan ninu awọn ara, o si bi awọn Saabe, ki Ọlọhun yọnu si wọn, ti wọn wa lọdọ rẹ nipa ohun naa, wọn si sọ pe: «الله ورسوله أعلم».\n\nNigba naa o sọ fun wọn, ki ikẹ ati ọla Ọlọhun maa ba a: Ohun ti ẹ gbọ yii ni ti okuta kan ti a ju lati eti Jahannama lati aadọrin ọdun sẹyin, o si n ja bọ, o n lọ silẹ ninu rẹ, titi o fi de isalẹ rẹ patapata ni bayii nigba ti ẹ gbọ ohun naa.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, heard an alarming sound like the fall of one of the bodies, so he asked the Companions, may Allah be pleased with them, who were with him about that sound, and they said: «الله ورسوله أعلم».",
+    "So he said to them, peace and blessings of Allah be upon him: This sound you heard is of a stone thrown from the edge of Hell seventy years ago, and it kept falling, going down in it, until it has now reached its very bottom, when you heard the sound."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, heard an alarming sound like the fall of one of the bodies, so he asked the Companions, may Allah be pleased with them, who were with him about that sound, and they said: «الله ورسوله أعلم». So he said to them, peace and blessings of Allah be upon him: This sound you heard is of a stone thrown from the edge of Hell seventy years ago, and it kept falling, going down in it, until it has now reached its very bottom, when you heard the sound.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "الله ورسوله أعلم"
+   ],
+   "keptMore": [
+    {
+     "ar": "الله ورسوله أعلم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3370:benefits",
+   "hadith": "3370",
+   "field": "benefits",
+   "ar": [
+    "الحث على الاستعداد لليوم الآخر بالعمل الصالح، والتحذير من جهنم.",
+    "استحباب إسناد العلم إلى الله تعالى فيما لا علم للإنسان به.",
+    "إثارة المعلّم الاهتمام والانتباه قبل البيان؛ ليكون أدعى إلى الإفهام."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3370",
+   "sentences": [
+    "Igbaniniyanju lati mura silẹ fun Ọjọ ikẹyin pẹlu iṣẹ rere, ati ikilọ kuro nibi Jahannama.",
+    "O jẹ ohun ti a fẹ lati da imọ pada si ọdọ Ọlọhun ti ọla Rẹ ga nibi ohun ti eniyan ko ni imọ nipa rẹ.",
+    "Olukọ ti n ru ifẹ ati akiyesi soke ṣaaju alaye;",
+    "ki o le mu oye wa ju."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Igbaniniyanju lati mura silẹ fun Ọjọ ikẹyin pẹlu iṣẹ rere, ati ikilọ kuro nibi Jahannama.",
+    "O jẹ ohun ti a fẹ lati da imọ pada si ọdọ Ọlọhun ti ọla Rẹ ga nibi ohun ti eniyan ko ni imọ nipa rẹ.",
+    "Olukọ ti n ru ifẹ ati akiyesi soke ṣaaju alaye; ki o le mu oye wa ju."
+   ],
+   "backSentences": [
+    "Urging preparation for the Last Day with righteous deeds, and warning against Hell.",
+    "It is recommended to refer knowledge to Allah the Exalted in what a person has no knowledge of.",
+    "The teacher arousing interest and attention before the explanation;",
+    "so that it brings understanding more."
+   ],
+   "backTranslation": "Urging preparation for the Last Day with righteous deeds, and warning against Hell. It is recommended to refer knowledge to Allah the Exalted in what a person has no knowledge of. The teacher arousing interest and attention before the explanation; so that it brings understanding more.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3386:sharh",
+   "hadith": "3386",
+   "field": "sharh",
+   "ar": "يخبرنا ابن مسعود رضي الله عنه أن رجلا من علماء اليهود جاء إلى النبي صلى الله عليه وسلم وذكر له أنهم يجدون في كتبهم أن الله سبحانه يوم القيامة يجعل السموات على إصبع، والأرضين على إصبع، والشجر على إصبع، والثرى على إصبع، وفي رواية: والماء على إصبع، وسائر المخلوقات على إصبع، من أصابعه جل وعلا ، وهي خمسة كما في الروايات الصحيحة، وليست كأصابع المخلوقين، وأنه يظهر شيئا من قدرته وعظمته عزوجل فيهزهن ويعلن ملكه الحقيقي، وكمال تصرفه المطلق وألوهيته الحقة.\nفضحك النبي صلى الله عليه وسلم حتى بدت نواجذه تصديقا لقول الحبر، ثم قرأ: {وَمَا قَدَرُوا اللَّهَ حَقَّ قَدْرِهِ وَالأَرْضُ جَمِيعاً قَبْضَتُهُ يَوْمَ الْقِيَامَةِ}.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3386",
+   "sentences": [
+    "Ibn Mas'ud, ki Ọlọhun yọnu si i, n sọ fun wa pe ọkunrin kan ninu awọn onimọ Yahudi wa si ọdọ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, o si sọ fun un pe wọn ri i ninu awọn tira wọn pe Ọlọhun, mimọ ni fun Un, ni Ọjọ igbedide «يجعل السموات على إصبع، والأرضين على إصبع، والشجر على إصبع», «والثرى على إصبع», ati ninu ẹgbawa kan: «والماء على إصبع», ati gbogbo awọn ẹda yooku lori ika kan, ninu awọn ika Rẹ, ti O gbọnngbọn ti O si ga, awọn ni marun-un gẹgẹ bi o ti wa ninu awọn ẹgbawa ti o ni alaafia, wọn ko si dabi awọn ika awọn ẹda; ati pe O maa fi nnkan han ninu agbara Rẹ ati titobi Rẹ, ti O gbọnngbọn, yoo mi wọn, yoo si kede ijọba Rẹ ododo, pipe iṣakoso Rẹ ti ko ni aala ati jijẹ Ọlọhun Rẹ ododo.",
+    "«فضحك النبي صلى الله عليه وسلم حتى بدت نواجذه تصديقا لقول الحبر، ثم قرأ»: (Wa mā qadarū Allāha ḥaqqa qadrihī wal-arḍu jamīʿan qabḍatuhū yawma l-qiyāmah) [39:67]."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Ibn Mas'ud, ki Ọlọhun yọnu si i, n sọ fun wa pe ọkunrin kan ninu awọn onimọ Yahudi wa si ọdọ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, o si sọ fun un pe wọn ri i ninu awọn tira wọn pe Ọlọhun, mimọ ni fun Un, ni Ọjọ igbedide «يجعل السموات على إصبع، والأرضين على إصبع، والشجر على إصبع», «والثرى على إصبع», ati ninu ẹgbawa kan: «والماء على إصبع», ati gbogbo awọn ẹda yooku lori ika kan, ninu awọn ika Rẹ, ti O gbọnngbọn ti O si ga, awọn ni marun-un gẹgẹ bi o ti wa ninu awọn ẹgbawa ti o ni alaafia, wọn ko si dabi awọn ika awọn ẹda; ati pe O maa fi nnkan han ninu agbara Rẹ ati titobi Rẹ, ti O gbọnngbọn, yoo mi wọn, yoo si kede ijọba Rẹ ododo, pipe iṣakoso Rẹ ti ko ni aala ati jijẹ Ọlọhun Rẹ ododo.\n\n«فضحك النبي صلى الله عليه وسلم حتى بدت نواجذه تصديقا لقول الحبر، ثم قرأ»: (Wa mā qadarū Allāha ḥaqqa qadrihī wal-arḍu jamīʿan qabḍatuhū yawma l-qiyāmah) [39:67].",
+   "backSentences": [
+    "Ibn Mas'ud, may Allah be pleased with him, tells us that a man of the Jewish scholars came to the Prophet, peace and blessings of Allah be upon him, and told him that they find in their books that Allah, Glorified is He, on the Day of Resurrection «يجعل السموات على إصبع، والأرضين على إصبع، والشجر على إصبع», «والثرى على إصبع», and in a narration: «والماء على إصبع», and all the remaining creatures on a finger, of His fingers, Mighty and Exalted is He, and they are five as in the authentic narrations, and they are not like the fingers of creatures; and that He shows something of His power and His greatness, Mighty is He, shakes them, and announces His true dominion, the perfection of His unlimited disposal and His true divinity.",
+    "«فضحك النبي صلى الله عليه وسلم حتى بدت نواجذه تصديقا لقول الحبر، ثم قرأ»: (Wa mā qadarū Allāha ḥaqqa qadrihī wal-arḍu jamīʿan qabḍatuhū yawma l-qiyāmah) [39:67]."
+   ],
+   "backTranslation": "Ibn Mas'ud, may Allah be pleased with him, tells us that a man of the Jewish scholars came to the Prophet, peace and blessings of Allah be upon him, and told him that they find in their books that Allah, Glorified is He, on the Day of Resurrection «يجعل السموات على إصبع، والأرضين على إصبع، والشجر على إصبع», «والثرى على إصبع», and in a narration: «والماء على إصبع», and all the remaining creatures on a finger, of His fingers, Mighty and Exalted is He, and they are five as in the authentic narrations, and they are not like the fingers of creatures; and that He shows something of His power and His greatness, Mighty is He, shakes them, and announces His true dominion, the perfection of His unlimited disposal and His true divinity. «فضحك النبي صلى الله عليه وسلم حتى بدت نواجذه تصديقا لقول الحبر، ثم قرأ»: (Wa mā qadarū Allāha ḥaqqa qadrihī wal-arḍu jamīʿan qabḍatuhū yawma l-qiyāmah) [39:67].",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.qiyamah",
+    "s.ra",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "يجعل السموات على إصبع، والأرضين على إصبع، والشجر على إصبع",
+    "والثرى على إصبع",
+    "والماء على إصبع",
+    "فضحك النبي صلى الله عليه وسلم حتى بدت نواجذه تصديقا لقول الحبر، ثم قرأ"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "وَمَا قَدَرُوا اللَّهَ حَقَّ قَدْرِهِ وَالأَرْضُ جَمِيعاً قَبْضَتُهُ يَوْمَ الْقِيَامَةِ",
+     "sura": 39,
+     "aya": 67,
+     "whole": false,
+     "translit": "Wa mā qadarū Allāha ḥaqqa qadrihī wal-arḍu jamīʿan qabḍatuhū yawma l-qiyāmah"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "يجعل السموات على إصبع، والأرضين على إصبع، والشجر على إصبع",
+     "why": "sentence"
+    },
+    {
+     "ar": "والثرى على إصبع",
+     "why": "speech"
+    },
+    {
+     "ar": "والماء على إصبع",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3386:benefits",
+   "hadith": "3386",
+   "field": "benefits",
+   "ar": [
+    "بيان عظمة الله سبحانه وصغر المخلوقات بالنسبة إليه.",
+    "أن من أشرك به سبحانه لم يُقدِّره حق قدره.",
+    "إثبات اليدين والأصابع واليمين والشمال والكف والقبضة لله -سبحانه- على ما يليق به.",
+    "أن هذه العلوم الجليلة التي في التوراة باقيةٌ عند اليهود الذين في زمن الرسول -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ- لم ينكِروها ولم يحرِّفوها.",
+    "تفرّد الله سبحانه بالملك وزوال كل ملكٍ لغيره.",
+    "اتفاق اليهودية والإسلام في إثبات الأصابع لله على وجه يليق بجلاله.",
+    "الضحك لسبب لا ينافي الأدب.",
+    "وجوب قبول الحق مهما كان مصدره.",
+    "إثبات اسمين من أسماء الله وهما: الملك، والله، ويتضمنان صفتين هما الملك والألوهية.",
+    "إثبات صفة القول لله -تبارك وتعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3386",
+   "sentences": [
+    "Alaye titobi Ọlọhun, mimọ ni fun Un, ati kikere awọn ẹda ni ifiwera si I.",
+    "Pe ẹnikẹni ti o ba ṣe ẹbọ si I, mimọ ni fun Un, ko fun Un ni iwọn ti o tọ si I.",
+    "Ifidimulẹ ọwọ mejeeji, awọn ika, ọtun ati osi, atẹlẹwọ ati ikunwọ fun Ọlọhun, mimọ ni fun Un, gẹgẹ bi o ti tọ si I.",
+    "Pe awọn imọ giga yii ti o wa ninu Taorah wa lọdọ awọn Yahudi ti wọn wa ni asiko Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a; wọn ko tako o, wọn ko si yi i pada.",
+    "Didayatọ Ọlọhun, mimọ ni fun Un, pẹlu ijọba, ati piparẹ gbogbo ijọba ẹlomiran.",
+    "Ifohunṣọkan ẹsin Yahudi ati Isilaamu nibi ifidimulẹ awọn ika fun Ọlọhun ni ọna ti o tọ si gbigbọnngbọn Rẹ.",
+    "Rinrin ẹrin fun idi kan ko tako iwa ọmọluabi.",
+    "Ọranyan gbigba ododo, ibikibi ti o ba ti wa.",
+    "Ifidimulẹ meji ninu awọn orukọ Ọlọhun, awọn ni: al-Malik ati Allāhu, wọn si ko iroyin meji sinu: ijọba ati jijẹ Ọlọhun.",
+    "Ifidimulẹ iroyin ọrọ sisọ fun Ọlọhun, ìbùkún ni fun Un, ti ọla Rẹ ga."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "text": [
+    "Alaye titobi Ọlọhun, mimọ ni fun Un, ati kikere awọn ẹda ni ifiwera si I.",
+    "Pe ẹnikẹni ti o ba ṣe ẹbọ si I, mimọ ni fun Un, ko fun Un ni iwọn ti o tọ si I.",
+    "Ifidimulẹ ọwọ mejeeji, awọn ika, ọtun ati osi, atẹlẹwọ ati ikunwọ fun Ọlọhun, mimọ ni fun Un, gẹgẹ bi o ti tọ si I.",
+    "Pe awọn imọ giga yii ti o wa ninu Taorah wa lọdọ awọn Yahudi ti wọn wa ni asiko Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a; wọn ko tako o, wọn ko si yi i pada.",
+    "Didayatọ Ọlọhun, mimọ ni fun Un, pẹlu ijọba, ati piparẹ gbogbo ijọba ẹlomiran.",
+    "Ifohunṣọkan ẹsin Yahudi ati Isilaamu nibi ifidimulẹ awọn ika fun Ọlọhun ni ọna ti o tọ si gbigbọnngbọn Rẹ.",
+    "Rinrin ẹrin fun idi kan ko tako iwa ọmọluabi.",
+    "Ọranyan gbigba ododo, ibikibi ti o ba ti wa.",
+    "Ifidimulẹ meji ninu awọn orukọ Ọlọhun, awọn ni: al-Malik ati Allāhu, wọn si ko iroyin meji sinu: ijọba ati jijẹ Ọlọhun.",
+    "Ifidimulẹ iroyin ọrọ sisọ fun Ọlọhun, ìbùkún ni fun Un, ti ọla Rẹ ga."
+   ],
+   "backSentences": [
+    "A statement of the greatness of Allah, Glorified is He, and the smallness of creatures in relation to Him.",
+    "That whoever associates partners with Him, Glorified is He, has not given Him the estimation due to Him.",
+    "Affirming the two hands, the fingers, the right and the left, the palm and the grip for Allah, Glorified is He, as befits Him.",
+    "That this sublime knowledge in the Torah was with the Jews in the time of the Messenger of Allah, peace and blessings of Allah be upon him; they did not deny it nor change it.",
+    "Allah's being alone, Glorified is He, in dominion, and the passing of every dominion of others.",
+    "The agreement of Judaism and Islam in affirming the fingers for Allah in a way befitting His majesty.",
+    "Laughing for a reason does not contradict good manners.",
+    "The obligation of accepting the truth, wherever it comes from.",
+    "Affirming two of the names of Allah, al-Malik and Allah, which contain two attributes: dominion and divinity.",
+    "Affirming the attribute of speech for Allah, Blessed is He, the Exalted."
+   ],
+   "backTranslation": "A statement of the greatness of Allah, Glorified is He, and the smallness of creatures in relation to Him. That whoever associates partners with Him, Glorified is He, has not given Him the estimation due to Him. Affirming the two hands, the fingers, the right and the left, the palm and the grip for Allah, Glorified is He, as befits Him. That this sublime knowledge in the Torah was with the Jews in the time of the Messenger of Allah, peace and blessings of Allah be upon him; they did not deny it nor change it. Allah's being alone, Glorified is He, in dominion, and the passing of every dominion of others. The agreement of Judaism and Islam in affirming the fingers for Allah in a way befitting His majesty. Laughing for a reason does not contradict good manners. The obligation of accepting the truth, wherever it comes from. Affirming two of the names of Allah, al-Malik and Allah, which contain two attributes: dominion and divinity. Affirming the attribute of speech for Allah, Blessed is He, the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.rasul",
+    "s.saw",
+    "s.subhanahu",
+    "s.tabaraka"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3387:sharh",
+   "hadith": "3387",
+   "field": "sharh",
+   "ar": "يخبرنا ابن عمر رضي الله عنهما أن النبي صلى الله عليه وسلم أخبرهم بأن الله عز وجل سوف يطوي السموات السبع يوم القيامة ويأخذهن بيده اليمنى، ويطوي الأرضين السبع ويأخذهن بيده الشمال، وأنه كلما طوى واحدة منهن نادى أولئك الجبارين والمتكبرين مستصغرا شأنهم معلنا أنه هو صاحب الملك الحقيقي الكامل الذي لا يضعف ولا يزول، وأن كل من سواه من ملك ومملوك وعادل وجائر زائل وذليل بين يديه عزوجل، لا يسأل عما يفعل وهم يسألون.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3387",
+   "sentences": [
+    "Ibn Umar, ki Ọlọhun yọnu si awọn mejeeji, n sọ fun wa pe Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ fun wọn pe Ọlọhun, ti O gbọnngbọn, yoo ka sanma meje naa ni Ọjọ igbedide «ويأخذهن بيده اليمنى», «ويطوي الأرضين السبع», yoo si fi ọwọ osi Rẹ mu wọn, ati pe nigbakugba ti O ba ka ọkan ninu wọn, O maa pe awọn alagbara onirẹjẹ ati awọn onigberaga wọnni, ni ti fifi ipo wọn wọlẹ, ni ti kikede pe Oun ni Olohun ijọba ododo ati pipe ti ko ni ailera tabi piparẹ, ati pe gbogbo ẹni ti o yatọ si I, ọba ati ẹru, olododo ati alabosi, yoo parẹ, yoo si yẹpẹrẹ niwaju Rẹ, ti O gbọnngbọn: \"Wọn kò níí bi (Allāhu) ní ìbéèrè nípa n̄ǹkan tí Ó ń ṣe. Àwọn ni wọ́n máa bi ní ìbéèrè (nípa iṣẹ́ ọwọ́ wọn).\" [21:23]."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ibn Umar, ki Ọlọhun yọnu si awọn mejeeji, n sọ fun wa pe Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ fun wọn pe Ọlọhun, ti O gbọnngbọn, yoo ka sanma meje naa ni Ọjọ igbedide «ويأخذهن بيده اليمنى», «ويطوي الأرضين السبع», yoo si fi ọwọ osi Rẹ mu wọn, ati pe nigbakugba ti O ba ka ọkan ninu wọn, O maa pe awọn alagbara onirẹjẹ ati awọn onigberaga wọnni, ni ti fifi ipo wọn wọlẹ, ni ti kikede pe Oun ni Olohun ijọba ododo ati pipe ti ko ni ailera tabi piparẹ, ati pe gbogbo ẹni ti o yatọ si I, ọba ati ẹru, olododo ati alabosi, yoo parẹ, yoo si yẹpẹrẹ niwaju Rẹ, ti O gbọnngbọn: \"Wọn kò níí bi (Allāhu) ní ìbéèrè nípa n̄ǹkan tí Ó ń ṣe. Àwọn ni wọ́n máa bi ní ìbéèrè (nípa iṣẹ́ ọwọ́ wọn).\" [21:23].",
+   "backSentences": [
+    "Ibn Umar, may Allah be pleased with them both, tells us that the Prophet, peace and blessings of Allah be upon him, told them that Allah, Mighty and Majestic, will fold the seven heavens on the Day of Resurrection «ويأخذهن بيده اليمنى», «ويطوي الأرضين السبع», and take them with His left hand, and that whenever He folds one of them He calls those tyrants and arrogant ones, belittling their standing, announcing that He is the owner of the true and perfect dominion that has no weakness or passing away, and that everyone besides Him, king and slave, just and unjust, will pass away and be lowly before Him, Mighty and Majestic: \"They will not question (Allah) about anything He does. It is they who will be questioned (about their deeds).\" [21:23]."
+   ],
+   "backTranslation": "Ibn Umar, may Allah be pleased with them both, tells us that the Prophet, peace and blessings of Allah be upon him, told them that Allah, Mighty and Majestic, will fold the seven heavens on the Day of Resurrection «ويأخذهن بيده اليمنى», «ويطوي الأرضين السبع», and take them with His left hand, and that whenever He folds one of them He calls those tyrants and arrogant ones, belittling their standing, announcing that He is the owner of the true and perfect dominion that has no weakness or passing away, and that everyone besides Him, king and slave, just and unjust, will pass away and be lowly before Him, Mighty and Majestic: \"They will not question (Allah) about anything He does. It is they who will be questioned (about their deeds).\" [21:23].",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.qiyamah",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ويأخذهن بيده اليمنى",
+    "ويطوي الأرضين السبع"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "لا يسأل عما يفعل وهم يسألون",
+     "sura": 21,
+     "aya": 23,
+     "whole": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "Wọn kò níí bi (Allāhu) ní ìbéèrè nípa n̄ǹkan tí Ó ń ṣe. Àwọn ni wọ́n máa bi ní ìbéèrè (nípa iṣẹ́ ọwọ́ wọn)."
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "ويأخذهن بيده اليمنى",
+     "why": "speech"
+    },
+    {
+     "ar": "ويطوي الأرضين السبع",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3393:sharh",
+   "hadith": "3393",
+   "field": "sharh",
+   "ar": "يأتي رسول الله –صلى الله عليه وسلم - يوم القيامة فيسجد لله، ويدعو، ثم يأذن الله له في الشفاعة العظمى، ويقول له ربه: سل تعط واشفع تشفع، أي سؤالك مقبول وشفاعتك مقبولة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3393",
+   "sentences": [
+    "Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, yoo wa ni Ọjọ igbedide, yoo ṣe iforikanlẹ fun Ọlọhun, yoo si ṣe adua, lẹyin naa Ọlọhun yoo yọnda ṣipẹ nla fun un, Oluwa rẹ yoo si sọ fun un pe: «سل تعط واشفع تشفع», iyẹn ni pe a o gba ibeere rẹ, a o si gba ṣipẹ rẹ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, yoo wa ni Ọjọ igbedide, yoo ṣe iforikanlẹ fun Ọlọhun, yoo si ṣe adua, lẹyin naa Ọlọhun yoo yọnda ṣipẹ nla fun un, Oluwa rẹ yoo si sọ fun un pe: «سل تعط واشفع تشفع», iyẹn ni pe a o gba ibeere rẹ, a o si gba ṣipẹ rẹ.",
+   "backSentences": [
+    "The Messenger of Allah, peace and blessings of Allah be upon him, will come on the Day of Resurrection, prostrate to Allah and supplicate, then Allah will permit him the Great Intercession, and his Lord will say to him: «سل تعط واشفع تشفع», that is, your request will be accepted and your intercession will be accepted."
+   ],
+   "backTranslation": "The Messenger of Allah, peace and blessings of Allah be upon him, will come on the Day of Resurrection, prostrate to Allah and supplicate, then Allah will permit him the Great Intercession, and his Lord will say to him: «سل تعط واشفع تشفع», that is, your request will be accepted and your intercession will be accepted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.qiyamah",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "سل تعط واشفع تشفع"
+   ],
+   "keptMore": [
+    {
+     "ar": "سل تعط واشفع تشفع",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3393:benefits",
+   "hadith": "3393",
+   "field": "benefits",
+   "ar": [
+    "إثبات الشفاعة العظمى والمقام المحمود.",
+    "فضل نبينا محمد – صلى الله عليه وسلم – على سائر الأنبياء.",
+    "إثبات صفة الكلام لله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3393",
+   "sentences": [
+    "Ifidimulẹ ṣipẹ nla ati ipo ti a n yin.",
+    "Ọla Anabi wa Muhammad, ki ikẹ ati ọla Ọlọhun maa ba a, lori gbogbo awọn Anabi.",
+    "Ifidimulẹ iroyin ọrọ sisọ fun Ọlọhun."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Ifidimulẹ ṣipẹ nla ati ipo ti a n yin.",
+    "Ọla Anabi wa Muhammad, ki ikẹ ati ọla Ọlọhun maa ba a, lori gbogbo awọn Anabi.",
+    "Ifidimulẹ iroyin ọrọ sisọ fun Ọlọhun."
+   ],
+   "backSentences": [
+    "Affirming the Great Intercession and the Praised Station.",
+    "The merit of our Prophet Muhammad, peace and blessings of Allah be upon him, over all the prophets.",
+    "Affirming the attribute of speech for Allah."
+   ],
+   "backTranslation": "Affirming the Great Intercession and the Praised Station. The merit of our Prophet Muhammad, peace and blessings of Allah be upon him, over all the prophets. Affirming the attribute of speech for Allah.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -9966,6 +10336,10 @@
   {
    "id": "3368:sharh",
    "reason": "Sentence 2 quotes Abu Hurayrah's own words «من قدر على إطالة هذه الغرّة فليفعل», a Companion's report in a wording that stands in no HadeethEnc text in our data (the hadith's own text has «فمن استطاع منكم أن يطيل غرته وتحجيله فليفعل»): decision 37 (a report with no number in our data): left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3387:benefits",
+   "reason": "Sentence 1 quotes in parentheses two hadiths, «إن قلوب بني آدم بين أصبعين من أصابع الرحمن» and «كتب الله التوراة بيده», which stand word for word in no HadeethEnc Arabic text in our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as in am, ps, ml, ta. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
