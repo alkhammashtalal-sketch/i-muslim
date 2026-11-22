@@ -10962,6 +10962,453 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3446:benefits",
+   "hadith": "3446",
+   "field": "benefits",
+   "ar": [
+    "جواز البكاء عند الاحتضار، رجاء عفو الله، واتعاظ الأحياء الحاضرين.",
+    "في هذا الحديث: أن المؤمن لا تفارقه خشية الله ولو عمل من الصالحات ما عمل، كما قال -تعالى-: (والذين يؤتون ما آتوا وقلوبهم وجلة أنهم إلى ربهم راجعون).",
+    "استحباب ذكر أحسن أعمال المحتضر عنده؛ ليحسن ظنه بالله -تعالى- ويموت عليه.",
+    "تطييب نفس المحتضر وتبشيره برحمة الله وعفوه.",
+    "استحباب تنبيه المحتضر على إحسان ظنه بالله -سبحانه وتعالى-، وذكر آيات الرجاء، وأحاديث العفو عنده، وتبشيره بما أعده الله -تعالى- للمسلمين.",
+    "أن الكافر إذا أسلم لا يسأل عما مضى من الذنوب.",
+    "عِظَم موقع الإسلام والهجرة والحج، وأن كل واحد منها يهدم ما قبله من المعاصي.",
+    "أن الهجرة والحج والصلاة تكفر الصغائر من الذنوب، وأن الكبائر تكفرها التوبة بشروطها.",
+    "إجلال الصحابة -رضي الله عنهم- لرسول الله -صلى الله عليه وسلم- وحبهم له.",
+    "حرمة النياحة على الميت، واتباع جنازته بنار.",
+    "امتثال نهي رسول الله -صلى الله عليه وسلم- من عدم اتباعه بنائحة ولا نار.",
+    "استحباب الوصية قبل الموت.",
+    "استئناس الميت بدعاء إخوانه وأهله له عند قبره.",
+    "إثبات فتنة القبر، وسؤال الملكين.",
+    "استحباب المكث عند القبر مدة قصيرة؛ للدعاء والاستغفار للميت."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3446",
+   "sentences": [
+    "Ẹtọ sisunkun nigba ti iku ba de, ni ireti aforijin Ọlọhun, ati ki awọn alaaye ti wọn wa nibẹ gba waasi.",
+    "Ninu hadiisi yii: pe ibẹru Ọlọhun ko ni i kuro lọdọ olugbagbọ bi o tilẹ ṣe iṣẹ rere ti o ṣe, gẹgẹ bi Ọlọhun ti ọla Rẹ ga ti sọ: \"àti àwọn tí wọ́n ń ṣe ohun wọ́n ń ṣe (nínú àwọn iṣẹ́ rere) pẹ̀lú ìbẹ̀rù nínú ọkàn wọn pé dájúdájú àwọn yóò padà sí ọ̀dọ̀ Olúwa wọn;\" [23:60].",
+    "O jẹ ohun ti a fẹ lati darukọ awọn iṣẹ rẹ ti o dara julọ lọdọ ẹni ti iku de ba;",
+    "ki o le ni ero rere si Ọlọhun ti ọla Rẹ ga, ki o si ku lori iyẹn.",
+    "Titu ẹni ti iku de ba ninu ati fifun un ni iro idunnu aanu Ọlọhun ati aforijin Rẹ.",
+    "O jẹ ohun ti a fẹ lati ran ẹni ti iku de ba leti lati ni ero rere si Ọlọhun, mimọ ni fun Un ti ọla Rẹ ga, ati didarukọ awọn aaya ireti ati awọn hadiisi aforijin lọdọ rẹ, ati fifun un ni iro idunnu ohun ti Ọlọhun ti ọla Rẹ ga pese silẹ fun awọn Musulumi.",
+    "Pe alaigbagbọ, nigba ti o ba gba Isilaamu, a ko ni i bi i lere nipa awọn ẹṣẹ ti o ti kọja.",
+    "Titobi ipo Isilaamu, Hijrah ati Hajj, ati pe ọkọọkan wọn n pa ohun ti o ṣaaju rẹ rẹ ninu awọn ẹṣẹ.",
+    "Pe Hijrah, Hajj ati irun n pa awọn ẹṣẹ kekere rẹ, ati pe ironupiwada pẹlu awọn majẹmu rẹ ni o n pa awọn ẹṣẹ nla rẹ.",
+    "Bi awọn Saabe, ki Ọlọhun yọnu si wọn, ṣe n bu iyi fun Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, ati ifẹ wọn si i.",
+    "Eewọ ẹkun igbe le oku lori, ati titẹle oku rẹ pẹlu ina.",
+    "Titẹle eewọ Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, pẹlu ki a ma fi obinrin ti n pohunrere ẹkun tabi ina tẹle e.",
+    "O jẹ ohun ti a fẹ lati sọ asọọlẹ igbẹyin ṣaaju iku.",
+    "Bi oku ṣe n ri ifọkanbalẹ ninu adua awọn arakunrin rẹ ati ẹbi rẹ fun un ni ẹba saare rẹ.",
+    "Fifi idi adanwo saare mulẹ, ati ibeere awọn Malaika meji.",
+    "O jẹ ohun ti a fẹ lati duro ni ẹba saare fun igba diẹ;",
+    "fun adua ati itọrọ aforijin fun oku naa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "text": [
+    "Ẹtọ sisunkun nigba ti iku ba de, ni ireti aforijin Ọlọhun, ati ki awọn alaaye ti wọn wa nibẹ gba waasi.",
+    "Ninu hadiisi yii: pe ibẹru Ọlọhun ko ni i kuro lọdọ olugbagbọ bi o tilẹ ṣe iṣẹ rere ti o ṣe, gẹgẹ bi Ọlọhun ti ọla Rẹ ga ti sọ: \"àti àwọn tí wọ́n ń ṣe ohun wọ́n ń ṣe (nínú àwọn iṣẹ́ rere) pẹ̀lú ìbẹ̀rù nínú ọkàn wọn pé dájúdájú àwọn yóò padà sí ọ̀dọ̀ Olúwa wọn;\" [23:60].",
+    "O jẹ ohun ti a fẹ lati darukọ awọn iṣẹ rẹ ti o dara julọ lọdọ ẹni ti iku de ba; ki o le ni ero rere si Ọlọhun ti ọla Rẹ ga, ki o si ku lori iyẹn.",
+    "Titu ẹni ti iku de ba ninu ati fifun un ni iro idunnu aanu Ọlọhun ati aforijin Rẹ.",
+    "O jẹ ohun ti a fẹ lati ran ẹni ti iku de ba leti lati ni ero rere si Ọlọhun, mimọ ni fun Un ti ọla Rẹ ga, ati didarukọ awọn aaya ireti ati awọn hadiisi aforijin lọdọ rẹ, ati fifun un ni iro idunnu ohun ti Ọlọhun ti ọla Rẹ ga pese silẹ fun awọn Musulumi.",
+    "Pe alaigbagbọ, nigba ti o ba gba Isilaamu, a ko ni i bi i lere nipa awọn ẹṣẹ ti o ti kọja.",
+    "Titobi ipo Isilaamu, Hijrah ati Hajj, ati pe ọkọọkan wọn n pa ohun ti o ṣaaju rẹ rẹ ninu awọn ẹṣẹ.",
+    "Pe Hijrah, Hajj ati irun n pa awọn ẹṣẹ kekere rẹ, ati pe ironupiwada pẹlu awọn majẹmu rẹ ni o n pa awọn ẹṣẹ nla rẹ.",
+    "Bi awọn Saabe, ki Ọlọhun yọnu si wọn, ṣe n bu iyi fun Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, ati ifẹ wọn si i.",
+    "Eewọ ẹkun igbe le oku lori, ati titẹle oku rẹ pẹlu ina.",
+    "Titẹle eewọ Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, pẹlu ki a ma fi obinrin ti n pohunrere ẹkun tabi ina tẹle e.",
+    "O jẹ ohun ti a fẹ lati sọ asọọlẹ igbẹyin ṣaaju iku.",
+    "Bi oku ṣe n ri ifọkanbalẹ ninu adua awọn arakunrin rẹ ati ẹbi rẹ fun un ni ẹba saare rẹ.",
+    "Fifi idi adanwo saare mulẹ, ati ibeere awọn Malaika meji.",
+    "O jẹ ohun ti a fẹ lati duro ni ẹba saare fun igba diẹ; fun adua ati itọrọ aforijin fun oku naa."
+   ],
+   "backSentences": [
+    "The permissibility of weeping at the approach of death, hoping for Allah's pardon, and the admonition of the living who are present.",
+    "In this hadith: that the fear of Allah does not leave the believers even if they have done whatever righteous deeds, as Allah the Exalted said: \"And they who give what they give while their hearts are fearful because they will be returning to their Lord,\" [23:60].",
+    "The recommendation of mentioning the best deeds of the dying person to him;",
+    "so that he thinks well of Allah the Exalted and dies upon that.",
+    "Comforting the dying person and giving him glad tidings of Allah's mercy and His pardon.",
+    "The recommendation of reminding the dying person to think well of Allah, Glorified and Exalted is He, mentioning the ayat of hope and the hadiths of pardon to him, and giving him glad tidings of what Allah the Exalted has prepared for the Muslims.",
+    "That the disbeliever, when he becomes Muslim, is not asked about the sins that have passed.",
+    "The great standing of Islam, the Hijrah and Hajj, and that each of them demolishes the sins before it.",
+    "That the Hijrah, Hajj and prayer expiate the minor sins, and the major ones are expiated by repentance with its conditions.",
+    "The Companions' reverence, may Allah be pleased with them, for the Messenger of Allah, peace and blessings of Allah be upon him, and their love for him.",
+    "The prohibition of wailing over the dead, and following his funeral with fire.",
+    "Obeying the prohibition of the Messenger of Allah, peace and blessings of Allah be upon him, by not following him with a wailing woman or fire.",
+    "The recommendation of the will before death.",
+    "The dead person's comfort in the supplication of his brothers and family for him at his grave.",
+    "Affirming the trial of the grave and the questioning of the two angels.",
+    "The recommendation of staying at the grave for a short while;",
+    "for supplication and seeking forgiveness for the dead."
+   ],
+   "backTranslation": "The permissibility of weeping at the approach of death, hoping for Allah's pardon, and the admonition of the living who are present. In this hadith: that the fear of Allah does not leave the believers even if they have done whatever righteous deeds, as Allah the Exalted said: \"And they who give what they give while their hearts are fearful because they will be returning to their Lord,\" [23:60]. The recommendation of mentioning the best deeds of the dying person to him; so that he thinks well of Allah the Exalted and dies upon that. Comforting the dying person and giving him glad tidings of Allah's mercy and His pardon. The recommendation of reminding the dying person to think well of Allah, Glorified and Exalted is He, mentioning the ayat of hope and the hadiths of pardon to him, and giving him glad tidings of what Allah the Exalted has prepared for the Muslims. That the disbeliever, when he becomes Muslim, is not asked about the sins that have passed. The great standing of Islam, the Hijrah and Hajj, and that each of them demolishes the sins before it. That the Hijrah, Hajj and prayer expiate the minor sins, and the major ones are expiated by repentance with its conditions. The Companions' reverence, may Allah be pleased with them, for the Messenger of Allah, peace and blessings of Allah be upon him, and their love for him. The prohibition of wailing over the dead, and following his funeral with fire. Obeying the prohibition of the Messenger of Allah, peace and blessings of Allah be upon him, by not following him with a wailing woman or fire. The recommendation of the will before death. The dead person's comfort in the supplication of his brothers and family for him at his grave. Affirming the trial of the grave and the questioning of the two angels. The recommendation of staying at the grave for a short while; for supplication and seeking forgiveness for the dead.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.hajj",
+    "s.islam",
+    "s.mumin",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.salah",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "والذين يؤتون ما آتوا وقلوبهم وجلة أنهم إلى ربهم راجعون",
+     "sura": 23,
+     "aya": 60,
+     "whole": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "àti àwọn tí wọ́n ń ṣe ohun wọ́n ń ṣe (nínú àwọn iṣẹ́ rere) pẹ̀lú ìbẹ̀rù nínú ọkàn wọn pé dájúdájú àwọn yóò padà sí ọ̀dọ̀ Olúwa wọn;"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3449:sharh",
+   "hadith": "3449",
+   "field": "sharh",
+   "ar": "سألت معاذة العدوية أم المؤمنين عائشة رضي الله عنها، فقالت: ما بال الحائض تقضي الصوم، ولا تقضي الصلاة؟ \n\nفقالت لها: أأنت من الخوارج الحرورية الذين يكثرون الأسئلة للتَّعَنُّت والتشدد؟ \n\nقلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا الحيض مع النبي صلى الله عليه وسلم، فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "Mu'aadha Al-Adawiyya bi iya awọn olugbagbọ Aaisha, ki Ọlọhun yọnu si i, lere pe: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»?",
+    "O sọ fun un pe: Ṣe o wa ninu awọn Khawaarij, Haruuriyya, ti wọn maa n bi ibeere pupọ nitori agidi ati lile?",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» nkan oṣu, nigba ti a wa pẹlu Anabi ki ikẹ ati ọla Ọlọhun maa ba a, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "Mu'aadha Al-Adawiyya bi iya awọn olugbagbọ Aaisha, ki Ọlọhun yọnu si i, lere pe: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»?\n\nO sọ fun un pe: Ṣe o wa ninu awọn Khawaarij, Haruuriyya, ti wọn maa n bi ibeere pupọ nitori agidi ati lile?\n\n«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» nkan oṣu, nigba ti a wa pẹlu Anabi ki ikẹ ati ọla Ọlọhun maa ba a, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة».",
+   "backSentences": [
+    "Mu'adhah al-'Adawiyyah asked the Mother of the Believers 'A'ishah, may Allah be pleased with her: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»?",
+    "She said to her: Are you one of the Khawarij, the Haruriyyah, who ask many questions out of obstinacy and harshness?",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» the periods, while with the Prophet, peace and blessings of Allah be upon him, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»."
+   ],
+   "backTranslation": "Mu'adhah al-'Adawiyyah asked the Mother of the Believers 'A'ishah, may Allah be pleased with her: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»? She said to her: Are you one of the Khawarij, the Haruriyyah, who ask many questions out of obstinacy and harshness? «قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» the periods, while with the Prophet, peace and blessings of Allah be upon him, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة».",
+   "glossaryTerms": [
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ما بال الحائض تقضي الصوم، ولا تقضي الصلاة",
+    "قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا",
+    "فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3449:benefits",
+   "hadith": "3449",
+   "field": "benefits",
+   "ar": [
+    "الإنكار على كل من سأل سؤال تعنُّت ومجادلة.",
+    "الحرورية نسبة إلى بلدة قرب الكوفة، اسمها \"حروراء\": طائفة من الخوارج، شبهتها بهم لتشددهم في أمرهم وكثرة مسائلهم وتعنتهم بها.",
+    "تبيين المعلم لمن طلبه للتعلم والاسترشاد.",
+    "الإجابة بالنص أولى؛ لأن عائشة رضي الله عنها لم تتعرض للمعنى الذي سألت عنه السائلة؛ وذلك لأن الإجابة بالنص أقطع للمعارضة.",
+    "التسليم لحكم الله ورسوله صلى الله عليه وسلم وإن لم يعرف العبد الحكمة.",
+    "قال النووي: معنى قول عائشة رضي الله عنها أن طائفة من الخوارج يوجبون على الحائض قضاء الصلاة الفائتة في زمن الحيض وهو خلاف إجماع المسلمين، وهذا الاستفهام الذي استفهمته عائشة هو استفهام إنكار أي: هذه طريقة الحرورية وبئست الطريقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "Bibu ẹnu atẹ lu gbogbo ẹni ti o ba bi ibeere agidi ati ariyanjiyan.",
+    "Haruuriyya jẹ orukọ ti a mu lati Haruuraa, ilu kan ti o sunmọ Kufa: ẹgbẹ kan ninu awọn Khawaarij; o fi i we wọn nitori lile wọn ninu ọrọ wọn, ọpọ ibeere wọn ati agidi wọn ninu rẹ.",
+    "Alaye olukọ fun ẹni ti o bi i lere lati kẹkọọ ati lati ri itọsọna.",
+    "Didahun pẹlu ẹri ọrọ lo dara julọ;",
+    "nitori pe Aaisha, ki Ọlọhun yọnu si i, ko sọ nipa idi ti ẹni ti o bi ibeere naa beere nipa rẹ;",
+    "iyẹn si ri bẹẹ nitori pe didahun pẹlu ẹri ọrọ lo ge atako kuro julọ.",
+    "Itẹriba fun aṣẹ Ọlọhun ati Òjíṣẹ́ Rẹ ki ikẹ ati ọla Ọlọhun maa ba a, bi o tilẹ jẹ pe ẹru ko mọ ọgbọn rẹ.",
+    "An-Nawawi sọ pe: itumọ ọrọ Aaisha, ki Ọlọhun yọnu si i, ni pe ẹgbẹ kan ninu awọn Khawaarij n sọ ọ di dandan fun obinrin ti o n ṣe nkan oṣu lati san irun ti o bọ mọ ọ lọwọ ni asiko nkan oṣu, eyi si lodi si ifẹnukonu awọn Musulumi; ibeere yii ti Aaisha beere jẹ ibeere ibawi, iyẹn ni pe: eyi ni ọna awọn Haruuriyya, o si jẹ ọna ti o buru gan."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "text": [
+    "Bibu ẹnu atẹ lu gbogbo ẹni ti o ba bi ibeere agidi ati ariyanjiyan.",
+    "Haruuriyya jẹ orukọ ti a mu lati Haruuraa, ilu kan ti o sunmọ Kufa: ẹgbẹ kan ninu awọn Khawaarij; o fi i we wọn nitori lile wọn ninu ọrọ wọn, ọpọ ibeere wọn ati agidi wọn ninu rẹ.",
+    "Alaye olukọ fun ẹni ti o bi i lere lati kẹkọọ ati lati ri itọsọna.",
+    "Didahun pẹlu ẹri ọrọ lo dara julọ; nitori pe Aaisha, ki Ọlọhun yọnu si i, ko sọ nipa idi ti ẹni ti o bi ibeere naa beere nipa rẹ; iyẹn si ri bẹẹ nitori pe didahun pẹlu ẹri ọrọ lo ge atako kuro julọ.",
+    "Itẹriba fun aṣẹ Ọlọhun ati Òjíṣẹ́ Rẹ ki ikẹ ati ọla Ọlọhun maa ba a, bi o tilẹ jẹ pe ẹru ko mọ ọgbọn rẹ.",
+    "An-Nawawi sọ pe: itumọ ọrọ Aaisha, ki Ọlọhun yọnu si i, ni pe ẹgbẹ kan ninu awọn Khawaarij n sọ ọ di dandan fun obinrin ti o n ṣe nkan oṣu lati san irun ti o bọ mọ ọ lọwọ ni asiko nkan oṣu, eyi si lodi si ifẹnukonu awọn Musulumi; ibeere yii ti Aaisha beere jẹ ibeere ibawi, iyẹn ni pe: eyi ni ọna awọn Haruuriyya, o si jẹ ọna ti o buru gan."
+   ],
+   "backSentences": [
+    "Rebuking everyone who asks a question out of obstinacy and argument.",
+    "Al-Haruriyyah is a name taken from Harura', a town near Kufa: a sect of the Khawarij; she likened her to them because of their harshness in their affair, their many questions and their obstinacy in them.",
+    "The teacher making things clear to one who asks him in order to learn and be guided.",
+    "Answering with the text is better;",
+    "because 'A'ishah, may Allah be pleased with her, did not address the reason the questioner asked about;",
+    "and that is because answering with the text cuts off objection most decisively.",
+    "Submitting to the command of Allah and His Messenger, peace and blessings of Allah be upon him, even if the servant does not know its wisdom.",
+    "Al-Nawawi said: the meaning of 'A'ishah's words, may Allah be pleased with her, is that a sect of the Khawarij oblige the menstruating woman to make up the prayer missed in the time of menses, and this is against the consensus of the Muslims; and this question 'A'ishah asked is a question of rebuke, i.e. this is the way of the Haruriyyah, and it is a very evil way."
+   ],
+   "backTranslation": "Rebuking everyone who asks a question out of obstinacy and argument. Al-Haruriyyah is a name taken from Harura', a town near Kufa: a sect of the Khawarij; she likened her to them because of their harshness in their affair, their many questions and their obstinacy in them. The teacher making things clear to one who asks him in order to learn and be guided. Answering with the text is better; because 'A'ishah, may Allah be pleased with her, did not address the reason the questioner asked about; and that is because answering with the text cuts off objection most decisively. Submitting to the command of Allah and His Messenger, peace and blessings of Allah be upon him, even if the servant does not know its wisdom. Al-Nawawi said: the meaning of 'A'ishah's words, may Allah be pleased with her, is that a sect of the Khawarij oblige the menstruating woman to make up the prayer missed in the time of menses, and this is against the consensus of the Muslims; and this question 'A'ishah asked is a question of rebuke, i.e. this is the way of the Haruriyyah, and it is a very evil way.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3463:sharh",
+   "hadith": "3463",
+   "field": "sharh",
+   "ar": "في حديث أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم بالكلمة أعادها ثلاثا حتى تفهم عنه.\nفقوله: \"حتى تفهم عنه\" يدل على أنها إذا فهمت بدون تكرار فإنه لا يكررها.\nلكن إذا لم يفهم الإنسان؛ بأن كان لا يعرف المعنى جيدا فكرر عليه حتى يفهم، أو كان سمعه ثقيلا لا يسمع، أو كان هناك ضجة، فهنا يستحب أن تكرر له حتى يفهم عنك.\nوكان صلى الله عليه وسلم إذا سلم على قوم \"سلم عليهم ثلاثا\" يعني: أنه كان لا يكرر أكثر من ثلاث: يسلم مرة فإذا لم يجب سلم الثانية، فإذا لم يجب سلم الثالثة، فإذا لم يجب تركه.\nوكذلك في الاستئذان كان صلى الله عليه وسلم يستأذن ثلاثا، يعني إذا جاء للإنسان يستأذن في الدخول على بيته، يدق عليه الباب ثلاث مرات، فإذا لم يُجب انصرف، فهذه سنته -عليه الصلاة والسلام- أن يكرر الأمور ثلاثا ثم ينتهي.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3463",
+   "sentences": [
+    "Ninu hadiisi «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه».",
+    "Ọrọ rẹ: «حتى تفهم عنه» fi han pe ti a ba ti gbọ ọ ye laisi atunwi, ko ni i tun un sọ.",
+    "Ṣugbọn ti eniyan ko ba gbọ ọ ye;",
+    "gẹgẹ bi igba ti ko mọ itumọ rẹ daadaa, ki o tun un sọ fun un titi yoo fi ye e, tabi ti eti rẹ wuwo ti ko gbọ, tabi ariwo wa, nibi yii o jẹ ohun ti a fẹ lati tun un sọ fun un titi yoo fi ye ọ.",
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a, nigba ti o ba ki awọn eniyan «سلم عليهم ثلاثا», itumọ rẹ ni pe: ko ni i tun un ṣe ju ẹẹmẹta lọ: yoo salamọ lẹẹkan, ti a ko ba da a lohun yoo salamọ lẹẹkeji, ti a ko ba da a lohun yoo salamọ lẹẹkẹta, ti a ko ba da a lohun yoo fi i silẹ.",
+    "Bakan naa ni gbigba aṣẹ, Anabi ki ikẹ ati ọla Ọlọhun maa ba a maa n gba aṣẹ lẹẹmẹta, iyẹn ni pe ti o ba wa ba eniyan lati gba aṣẹ lati wọ ile rẹ, yoo kan ilẹkun rẹ lẹẹmẹta, ti a ko ba da a lohun yoo pada; eyi ni ọna rẹ ki ikẹ ati ọla Ọlọhun maa ba a, lati tun awọn ọrọ sọ lẹẹmẹta lẹyin naa ki o duro."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": "Ninu hadiisi «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه».\n\nỌrọ rẹ: «حتى تفهم عنه» fi han pe ti a ba ti gbọ ọ ye laisi atunwi, ko ni i tun un sọ.\n\nṢugbọn ti eniyan ko ba gbọ ọ ye; gẹgẹ bi igba ti ko mọ itumọ rẹ daadaa, ki o tun un sọ fun un titi yoo fi ye e, tabi ti eti rẹ wuwo ti ko gbọ, tabi ariwo wa, nibi yii o jẹ ohun ti a fẹ lati tun un sọ fun un titi yoo fi ye ọ.\n\nAnabi ki ikẹ ati ọla Ọlọhun maa ba a, nigba ti o ba ki awọn eniyan «سلم عليهم ثلاثا», itumọ rẹ ni pe: ko ni i tun un ṣe ju ẹẹmẹta lọ: yoo salamọ lẹẹkan, ti a ko ba da a lohun yoo salamọ lẹẹkeji, ti a ko ba da a lohun yoo salamọ lẹẹkẹta, ti a ko ba da a lohun yoo fi i silẹ.\n\nBakan naa ni gbigba aṣẹ, Anabi ki ikẹ ati ọla Ọlọhun maa ba a maa n gba aṣẹ lẹẹmẹta, iyẹn ni pe ti o ba wa ba eniyan lati gba aṣẹ lati wọ ile rẹ, yoo kan ilẹkun rẹ lẹẹmẹta, ti a ko ba da a lohun yoo pada; eyi ni ọna rẹ ki ikẹ ati ọla Ọlọhun maa ba a, lati tun awọn ọrọ sọ lẹẹmẹta lẹyin naa ki o duro.",
+   "backSentences": [
+    "In the hadith of «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه».",
+    "His saying: «حتى تفهم عنه» shows that if it is understood without repetition, he does not repeat it.",
+    "But if the person does not understand;",
+    "as when he does not know the meaning well, so he repeats it to him until he understands, or his hearing is heavy and he does not hear, or there is noise, then here it is recommended to repeat it to him until he understands you.",
+    "And the Prophet, peace and blessings of Allah be upon him, when he greeted people «سلم عليهم ثلاثا», meaning: he did not repeat more than three times: he greets once, and if he is not answered he greets the second time, and if he is not answered he greets the third, and if he is not answered he leaves him.",
+    "Likewise in asking permission, the Prophet, peace and blessings of Allah be upon him, asked permission three times, that is, if he came to a person asking permission to enter his house, he knocks on his door three times, and if he is not answered he turns away; this is his way, peace and blessings of Allah be upon him, to repeat matters three times and then stop."
+   ],
+   "backTranslation": "In the hadith of «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه». His saying: «حتى تفهم عنه» shows that if it is understood without repetition, he does not repeat it. But if the person does not understand; as when he does not know the meaning well, so he repeats it to him until he understands, or his hearing is heavy and he does not hear, or there is noise, then here it is recommended to repeat it to him until he understands you. And the Prophet, peace and blessings of Allah be upon him, when he greeted people «سلم عليهم ثلاثا», meaning: he did not repeat more than three times: he greets once, and if he is not answered he greets the second time, and if he is not answered he greets the third, and if he is not answered he leaves him. Likewise in asking permission, the Prophet, peace and blessings of Allah be upon him, asked permission three times, that is, if he came to a person asking permission to enter his house, he knocks on his door three times, and if he is not answered he turns away; this is his way, peace and blessings of Allah be upon him, to repeat matters three times and then stop.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم",
+    "بالكلمة أعادها ثلاثا حتى تفهم عنه",
+    "حتى تفهم عنه",
+    "سلم عليهم ثلاثا"
+   ],
+   "keptMore": [
+    {
+     "ar": "بالكلمة أعادها ثلاثا حتى تفهم عنه",
+     "why": "sentence"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3463:benefits",
+   "hadith": "3463",
+   "field": "benefits",
+   "ar": [
+    "التكرار ثلاث مرات غاية ما يقع به البيان.",
+    "الاقتصار على الثلاث إشعار بأن مراتب الفهم كذلك، أعلى وأوسط وأدنى.",
+    "بيان لحسن خلقه -صلى الله عليه وسلم- ومزيد شفقته ورحمته بالعباد.",
+    "توجيه المعلمين إلى أسلوب الخطاب والكلام.",
+    "بيان أسلوب الخطاب والكلام في التعليم والوعظ.",
+    "تكرار السلام والكلام عند خشية عدم السماع أو الفهم أمر مستحب.",
+    "إعطاء العذر لمن لم يرد السلام بانشغاله، وعدم انتباهه وسماعه للمسلِّم.",
+    "الاستئذان عادة يكون قبل السلام، وقد يكون معه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3463",
+   "sentences": [
+    "Atunwi lẹẹmẹta ni opin ohun ti alaye fi n waye.",
+    "Didiwọn rẹ mọ mẹta jẹ itọka pe awọn ipele oye ri bẹẹ naa: oke, aarin ati isalẹ.",
+    "Alaye iwa rere rẹ ki ikẹ ati ọla Ọlọhun maa ba a, ati alekun aanu ati ikẹ rẹ si awọn ẹru.",
+    "Titọ awọn olukọ si ọna ibanisọrọ ati ọrọ.",
+    "Alaye ọna ibanisọrọ ati ọrọ ninu ikọni ati iwaasu.",
+    "Atunwi salamọ ati ọrọ nigba ti a ba bẹru pe a ko ni i gbọ tabi ki o ye ni, jẹ ohun ti a fẹ.",
+    "Fifun ẹni ti ko da salamọ pada ni awawi nitori ọwọ rẹ dí, ati pe ko kiyesi tabi gbọ ẹni ti o salamọ.",
+    "Gbigba aṣẹ maa n ṣaaju salamọ ni deede, o si le wa pẹlu rẹ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Atunwi lẹẹmẹta ni opin ohun ti alaye fi n waye.",
+    "Didiwọn rẹ mọ mẹta jẹ itọka pe awọn ipele oye ri bẹẹ naa: oke, aarin ati isalẹ.",
+    "Alaye iwa rere rẹ ki ikẹ ati ọla Ọlọhun maa ba a, ati alekun aanu ati ikẹ rẹ si awọn ẹru.",
+    "Titọ awọn olukọ si ọna ibanisọrọ ati ọrọ.",
+    "Alaye ọna ibanisọrọ ati ọrọ ninu ikọni ati iwaasu.",
+    "Atunwi salamọ ati ọrọ nigba ti a ba bẹru pe a ko ni i gbọ tabi ki o ye ni, jẹ ohun ti a fẹ.",
+    "Fifun ẹni ti ko da salamọ pada ni awawi nitori ọwọ rẹ dí, ati pe ko kiyesi tabi gbọ ẹni ti o salamọ.",
+    "Gbigba aṣẹ maa n ṣaaju salamọ ni deede, o si le wa pẹlu rẹ."
+   ],
+   "backSentences": [
+    "Repeating three times is the utmost by which clarity is reached.",
+    "Limiting it to three is a sign that the levels of understanding are likewise: high, middle and low.",
+    "A statement of his good character, peace and blessings of Allah be upon him, and his great compassion and mercy to the servants.",
+    "Directing teachers to the manner of address and speech.",
+    "A statement of the manner of address and speech in teaching and admonition.",
+    "Repeating the greeting and speech when one fears not being heard or understood is recommended.",
+    "Excusing the one who did not return the greeting because of his being busy, and his not noticing or hearing the one who greets.",
+    "Asking permission is usually before the greeting, and it may be with it."
+   ],
+   "backTranslation": "Repeating three times is the utmost by which clarity is reached. Limiting it to three is a sign that the levels of understanding are likewise: high, middle and low. A statement of his good character, peace and blessings of Allah be upon him, and his great compassion and mercy to the servants. Directing teachers to the manner of address and speech. A statement of the manner of address and speech in teaching and admonition. Repeating the greeting and speech when one fears not being heard or understood is recommended. Excusing the one who did not return the greeting because of his being busy, and his not noticing or hearing the one who greets. Asking permission is usually before the greeting, and it may be with it.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.muslim": "«للمسلِّم» here is «the one who gives the greeting of peace» (from سلَّم), not «Muslim»; rendered «ẹni ti o salamọ»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3466:sharh",
+   "hadith": "3466",
+   "field": "sharh",
+   "ar": "في هذا الحديث الشريف كرامة ظاهرة لرجلين من أصحاب النبي صلى الله عليه وسلم ، وقد جاء في بعض طرق الحديث أنهما: عبَاد بن بشر، وأُسيد بن حضير رضي الله عنهما .\nوذلك أن هذين الصحابيين الجليلين كانا عند النبي صلى الله عليه وسلم في ليلة ذات ظلام شديد لا يستطيع الإنسان عادة السير فيها بسهولة؛ فأكرمهما الله تعالى بكرامة عجيبة؛ وهي أنه جعل أمامهما نورا يشبه ضوء لمبة الكهرباء يضيء لهما الطريق الذي يسيران فيه، فلما افترق هذان الصحابيان الجليلان أصبح مع كل واحد منهما ضوء مستقل ليصل كل واحد منهما إلى بيته بسهولة واطمئنان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3466",
+   "sentences": [
+    "Ninu hadiisi alapọnle yii ni iṣẹ iyanu ti o han gbangba fun ọkunrin meji ninu awọn Saabe Anabi ki ikẹ ati ọla Ọlọhun maa ba a; o si wa ninu awọn ọna kan ti hadiisi naa pe awọn ni: Abbaad ọmọ Bishr ati Usayd ọmọ Hudayr, ki Ọlọhun yọnu si awọn mejeeji.",
+    "Iyẹn ni pe awọn Saabe alapọnle meji yii wa lọdọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a ni oru kan ti okunkun rẹ le gan, ti eniyan ko le rin ninu rẹ ni irọrun ni deede;",
+    "Ọlọhun ti ọla Rẹ ga si fi iṣẹ iyanu kan ti o yanilẹnu pọn wọn le;",
+    "iyẹn ni pe O fi imọlẹ kan ti o jọ imọlẹ gilobu ina mọnamọna si iwaju wọn, ti o n tan imọlẹ si ọna ti wọn n rin; nigba ti awọn Saabe alapọnle meji yii pinya, ọkọọkan wọn ni imọlẹ tirẹ, ki ọkọọkan wọn le de ile rẹ ni irọrun ati ifọkanbalẹ."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Ninu hadiisi alapọnle yii ni iṣẹ iyanu ti o han gbangba fun ọkunrin meji ninu awọn Saabe Anabi ki ikẹ ati ọla Ọlọhun maa ba a; o si wa ninu awọn ọna kan ti hadiisi naa pe awọn ni: Abbaad ọmọ Bishr ati Usayd ọmọ Hudayr, ki Ọlọhun yọnu si awọn mejeeji.\n\nIyẹn ni pe awọn Saabe alapọnle meji yii wa lọdọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a ni oru kan ti okunkun rẹ le gan, ti eniyan ko le rin ninu rẹ ni irọrun ni deede; Ọlọhun ti ọla Rẹ ga si fi iṣẹ iyanu kan ti o yanilẹnu pọn wọn le; iyẹn ni pe O fi imọlẹ kan ti o jọ imọlẹ gilobu ina mọnamọna si iwaju wọn, ti o n tan imọlẹ si ọna ti wọn n rin; nigba ti awọn Saabe alapọnle meji yii pinya, ọkọọkan wọn ni imọlẹ tirẹ, ki ọkọọkan wọn le de ile rẹ ni irọrun ati ifọkanbalẹ.",
+   "backSentences": [
+    "In this noble hadith is a manifest wonder granted to two men of the companions of the Prophet, peace and blessings of Allah be upon him, and it came in some routes of the hadith that they are: Abbad ibn Bishr and Usayd ibn Hudayr, may Allah be pleased with them.",
+    "That is, these two great Companions were with the Prophet, peace and blessings of Allah be upon him, on a night of intense darkness in which a person usually cannot walk easily;",
+    "So Allah the Exalted honoured them with a wondrous favour;",
+    "which is that He placed before them a light like the light of an electric lamp, lighting for them the road they walked on; and when these two great Companions parted, each of them had a light of his own, so that each reached his house easily and in peace."
+   ],
+   "backTranslation": "In this noble hadith is a manifest wonder granted to two men of the companions of the Prophet, peace and blessings of Allah be upon him, and it came in some routes of the hadith that they are: Abbad ibn Bishr and Usayd ibn Hudayr, may Allah be pleased with them. That is, these two great Companions were with the Prophet, peace and blessings of Allah be upon him, on a night of intense darkness in which a person usually cannot walk easily; So Allah the Exalted honoured them with a wondrous favour; which is that He placed before them a light like the light of an electric lamp, lighting for them the road they walked on; and when these two great Companions parted, each of them had a light of his own, so that each reached his house easily and in peace.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3466:benefits",
+   "hadith": "3466",
+   "field": "benefits",
+   "ar": [
+    "كرامة الصحابيين عباد بن بشر وأسيد بن حضير؛ بأن الله تعالى قد أنار لهما طريقهما في ليلة مظلمة لا نور فيها.",
+    "الله سبحانه يعين كل من خرج من بيته في سبيل مرضاته سبحانه والقيام بما يحبه ويرضاه.",
+    "النور الحسي الذي أظهره الله لهذين الصحابيين يتضمن نورا معنويا، وهو أن الله يفتح على من يشاء من عباده بأنوار الهداية والاستقامة والعلم وغيرها لرضاه عنهما."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3466",
+   "sentences": [
+    "Iṣẹ iyanu awọn Saabe meji, Abbaad ọmọ Bishr ati Usayd ọmọ Hudayr;",
+    "pe Ọlọhun ti ọla Rẹ ga tan imọlẹ si ọna wọn fun wọn ni oru okunkun ti ko si imọlẹ kankan ninu rẹ.",
+    "Ọlọhun, mimọ ni fun Un, n ran gbogbo ẹni ti o ba jade kuro ni ile rẹ lati wa iyọnu Rẹ ati lati ṣe ohun ti O nifẹẹ si ti O si yọnu si lọwọ.",
+    "Imọlẹ ti a le fi oju ri ti Ọlọhun fi han awọn Saabe meji yii ni imọlẹ itumọ ninu, iyẹn ni pe Ọlọhun n ṣi imọlẹ imọna, iduroṣinṣin, imọ ati awọn miran silẹ fun ẹni ti O ba fẹ ninu awọn ẹru Rẹ, nitori iyọnu Rẹ si wọn."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "Iṣẹ iyanu awọn Saabe meji, Abbaad ọmọ Bishr ati Usayd ọmọ Hudayr; pe Ọlọhun ti ọla Rẹ ga tan imọlẹ si ọna wọn fun wọn ni oru okunkun ti ko si imọlẹ kankan ninu rẹ.",
+    "Ọlọhun, mimọ ni fun Un, n ran gbogbo ẹni ti o ba jade kuro ni ile rẹ lati wa iyọnu Rẹ ati lati ṣe ohun ti O nifẹẹ si ti O si yọnu si lọwọ.",
+    "Imọlẹ ti a le fi oju ri ti Ọlọhun fi han awọn Saabe meji yii ni imọlẹ itumọ ninu, iyẹn ni pe Ọlọhun n ṣi imọlẹ imọna, iduroṣinṣin, imọ ati awọn miran silẹ fun ẹni ti O ba fẹ ninu awọn ẹru Rẹ, nitori iyọnu Rẹ si wọn."
+   ],
+   "backSentences": [
+    "The wonder granted to the two Companions Abbad ibn Bishr and Usayd ibn Hudayr;",
+    "in that Allah the Exalted lit their road for them on a dark night with no light in it.",
+    "Allah, Glorified is He, helps everyone who leaves his house seeking His pleasure and doing what He loves and is pleased with.",
+    "The physical light that Allah showed to these two Companions contains a light of meaning, which is that Allah opens to whom He wills of His servants with the lights of guidance, uprightness, knowledge and others, because of His pleasure with them."
+   ],
+   "backTranslation": "The wonder granted to the two Companions Abbad ibn Bishr and Usayd ibn Hudayr; in that Allah the Exalted lit their road for them on a dark night with no light in it. Allah, Glorified is He, helps everyone who leaves his house seeking His pleasure and doing what He loves and is pleased with. The physical light that Allah showed to these two Companions contains a light of meaning, which is that Allah opens to whom He wills of His servants with the lights of guidance, uprightness, knowledge and others, because of His pleasure with them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -11492,6 +11939,10 @@
   {
    "id": "3387:benefits",
    "reason": "Sentence 1 quotes in parentheses two hadiths, «إن قلوب بني آدم بين أصبعين من أصابع الرحمن» and «كتب الله التوراة بيده», which stand word for word in no HadeethEnc Arabic text in our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as in am, ps, ml, ta. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3446:sharh",
+   "reason": "Sentence 8 brings, in quotation marks, the Prophet's words «الحج المبرور ليس له جزاء إلا الجنة» (the checker finds only near 65626, another wording), and sentences 28-29 «استغفروا لأخيكم، واسألوا له التثبيت؛ فإنه الآن يسأل», hadiths that stand word for word in no HadeethEnc Arabic text in our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as in ha ta am ps ml. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
