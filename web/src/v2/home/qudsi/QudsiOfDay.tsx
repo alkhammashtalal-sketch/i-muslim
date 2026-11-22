@@ -113,7 +113,7 @@ export function QudsiOfDay() {
           {item.text}
         </p>
         <p className="qd-grade" lang="ar" dir="rtl" data-testid="qudsi-grade">
-          <span className="qd-takhrij">{item.takhrij}</span> <GradeBadge h={{ grade: item.grade, class: 'sahih' }} />
+          {item.takhrij && <span className="qd-takhrij">{item.takhrij}</span>} <GradeBadge h={{ grade: item.grade, class: 'sahih' }} />
         </p>
         {item.more.map((x, k) => (
           <div className="qd-more" key={k}>
@@ -122,7 +122,7 @@ export function QudsiOfDay() {
             </p>
             {x.grade && (
               <p className="qd-grade" lang="ar" dir="rtl">
-                <span className="qd-takhrij">{x.takhrij}</span> <GradeBadge h={{ grade: x.grade, class: 'sahih' }} />
+                {x.takhrij && <span className="qd-takhrij">{x.takhrij}</span>} <GradeBadge h={{ grade: x.grade, class: 'sahih' }} />
               </p>
             )}
           </div>
@@ -231,9 +231,11 @@ function QudsiW({ day, item, tr, mode, m2 }: { day: QudsiDay; item: QudsiItem; t
               <span className="wc-foot">
                 <span className="wc-grade">
                   <Badge lang={gradeLang}>{grade}</Badge>
-                  <span className="wc-meta" lang={takhrijLang} dir={langDir(takhrijLang as never)} data-testid="qudsi-takhrij">
-                    {takhrij}
-                  </span>
+                  {takhrij && (
+                    <span className="wc-meta" lang={takhrijLang} dir={langDir(takhrijLang as never)} data-testid="qudsi-takhrij">
+                      {takhrij}
+                    </span>
+                  )}
                 </span>
                 <OpenMark />
               </span>
@@ -258,9 +260,11 @@ function QudsiW({ day, item, tr, mode, m2 }: { day: QudsiDay; item: QudsiItem; t
         </span>
         <span className="wc-grade" style={{ marginTop: 10 }} data-testid="qudsi-grade">
           <Badge>{item.grade}</Badge>
-          <span className="wc-meta" lang="ar" dir="rtl">
-            {item.takhrij}
-          </span>
+          {item.takhrij && (
+            <span className="wc-meta" lang="ar" dir="rtl">
+              {item.takhrij}
+            </span>
+          )}
         </span>
         {item.more.map((m, k) => (
           <span className="qd-more" key={k} style={{ display: 'block' }}>

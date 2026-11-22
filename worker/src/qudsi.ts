@@ -16,7 +16,7 @@ import { dayIndex, getHadith, langOf, type Hadith } from './hadith'
 import type { Env } from './index'
 import { riyadhDay } from './lib/keys'
 import { json } from './reader'
-import { narratorLine, takhrijSaid } from './qudsi-text'
+import { narratorLine, qudsiTakhrij, takhrijSaid } from './qudsi-text'
 
 export type QudsiMore = { text: string; takhrij?: string; grade?: string }
 /** `takhrij` in words where the key holds it («متفق عليه»), else as the book writes it; `narrator`: the text's opening
@@ -67,8 +67,12 @@ export async function qudsiOfDay(env: Env, lang: string, now = Date.now()): Prom
   // outside Arabic, nothing the reader cannot understand: HadeethEnc's row in the language (the config said it has
   // one; a row D1 lacks gives no card), or «معناه» that the app reads by the HadeethEnc id
   if (lang !== 'ar' && !he?.tr?.text?.trim() && !(he && M2[lang]?.includes(n))) return { day, m: QUDSI_M, n: null, item: null, he: null }
-  const more = parseMore(row.more).map((x) => (x.takhrij ? { ...x, takhrij: takhrijSaid(x.takhrij) } : x))
-  const item: QudsiItem = { n: row.n, text: row.text, grade: row.grade, takhrij: takhrijSaid(row.takhrij), narrator: narratorLine(row.text), more }
+  // the abbreviation codes are never shown (add-on 0072-add240 §2): a `more` entry keeps a takhrij only where the key has words
+  const more = parseMore(row.more).map(({ takhrij, ...x }) => {
+    const said = takhrij ? takhrijSaid(takhrij) : ''
+    return said ? { ...x, takhrij: said } : x
+  })
+  const item: QudsiItem = { n: row.n, text: row.text, grade: row.grade, takhrij: qudsiTakhrij(row.takhrij, he?.ar?.attribution), narrator: narratorLine(row.text), more }
   return { day, m: QUDSI_M, n, item, he }
 }
 
