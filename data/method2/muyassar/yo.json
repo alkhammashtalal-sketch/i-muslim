@@ -11938,6 +11938,88 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:40",
+   "ar": "إن الله تعالى لا ينقص أحدًا من جزاء عمله مقدار ذرة، وإن تكن زنة الذرة حسنة فإنه سبحانه يزيدها ويكثرها لصاحبها، ويتفضل عليه بالمزيد، فيعطيه من عنده ثوابًا كبيرًا هو الجنة.",
+   "sentences": [
+    "Dájúdájú Allāhu – Ẹni gíga – kò níí dín ẹnikẹ́ni kù nínú ẹ̀san iṣẹ́ rẹ̀ ní òdíwọ̀n ọmọ iná-igún kan; tí òdíwọ̀n ọmọ iná-igún náà bá sì jẹ́ iṣẹ́ rere, Òun – mímọ́ ni fún Un – yóò ṣe àlékún rẹ̀, yóò sì sọ ọ́ di púpọ̀ fún ẹni tí ó ṣe é, yóò sì ṣe oore àlékún fún un, yóò sì fún un ní ẹ̀san ńlá láti ọ̀dọ̀ Rẹ̀, èyí tí ó jẹ́ Ọgbà Ìdẹ̀ra."
+   ],
+   "text": "Dájúdájú Allāhu – Ẹni gíga – kò níí dín ẹnikẹ́ni kù nínú ẹ̀san iṣẹ́ rẹ̀ ní òdíwọ̀n ọmọ iná-igún kan; tí òdíwọ̀n ọmọ iná-igún náà bá sì jẹ́ iṣẹ́ rere, Òun – mímọ́ ni fún Un – yóò ṣe àlékún rẹ̀, yóò sì sọ ọ́ di púpọ̀ fún ẹni tí ó ṣe é, yóò sì ṣe oore àlékún fún un, yóò sì fún un ní ẹ̀san ńlá láti ọ̀dọ̀ Rẹ̀, èyí tí ó jẹ́ Ọgbà Ìdẹ̀ra.",
+   "backSentences": [
+    "Surely Allah – the Exalted – will not diminish anyone in the recompense of his deed by the measure of a tiny ant; and if that measure of a tiny ant is a good deed, He – glory be to Him – will add to it, and make it much for the one who did it, and will do him the favour of more, and will give him a great recompense from His presence, which is the Garden of Bliss."
+   ],
+   "backTranslation": "Surely Allah – the Exalted – will not diminish anyone in the recompense of his deed by the measure of a tiny ant; and if that measure of a tiny ant is a good deed, He – glory be to Him – will add to it, and make it much for the one who did it, and will do him the favour of more, and will give him a great recompense from His presence, which is the Garden of Bliss.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:41",
+   "ar": "فكيف يكون حال الناس يوم القيامة، إذا جاء الله من كل أمة برسولها ليشهد عليها بما عملت، وجاء بك -أيها الرسول- لتكون شهيدًا على أمتك أنك بلغتهم رسالة ربِّك.",
+   "sentences": [
+    "Báwo ni ọ̀rọ̀ àwọn ènìyàn yóò ti rí ní Ọjọ́ Àjíǹde, nígbà tí Allāhu bá mú Òjíṣẹ́ ìjọ kọ̀ọ̀kan jáde láti jẹ́rìí lé e lórí nípa ohun tí ó ṣe, tí Ó sì mú ìwọ – ìwọ Òjíṣẹ́ – jáde láti jẹ́ ẹlẹ́rìí lórí ìjọ rẹ pé o ti jẹ́ iṣẹ́ Olúwa rẹ fún wọn?"
+   ],
+   "text": "Báwo ni ọ̀rọ̀ àwọn ènìyàn yóò ti rí ní Ọjọ́ Àjíǹde, nígbà tí Allāhu bá mú Òjíṣẹ́ ìjọ kọ̀ọ̀kan jáde láti jẹ́rìí lé e lórí nípa ohun tí ó ṣe, tí Ó sì mú ìwọ – ìwọ Òjíṣẹ́ – jáde láti jẹ́ ẹlẹ́rìí lórí ìjọ rẹ pé o ti jẹ́ iṣẹ́ Olúwa rẹ fún wọn?",
+   "backSentences": [
+    "How will the matter of people be on the Day of Resurrection, when Allah brings out the Messenger of each community to bear witness against it about what it did, and brings you out – O Messenger – to be a witness over your community that you conveyed the message of your Lord to them?"
+   ],
+   "backTranslation": "How will the matter of people be on the Day of Resurrection, when Allah brings out the Messenger of each community to bear witness against it about what it did, and brings you out – O Messenger – to be a witness over your community that you conveyed the message of your Lord to them?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:42",
+   "ar": "يوم يكون ذلك، يتمنى الذين كفروا بالله تعالى وخالفوا الرسول ولم يطيعوه، لو يجعلهم الله والأرض سواء، فيصيرون ترابًا، حتى لا يبعثوا وهم لا يستطيعون أن يُخفوا عن الله شيئًا مما في أنفسهم، إذ ختم الله على أفواههم، وشَهِدَتْ عليهم جوارحهم بما كانوا يعملون.",
+   "sentences": [
+    "Ní ọjọ́ tí ìyẹn bá ṣẹlẹ̀, àwọn tó ṣàì gbàgbọ́ nínú Allāhu – Ẹni gíga –, tí wọ́n yapa Òjíṣẹ́ náà, tí wọn kò sì tẹ̀lé àṣẹ rẹ̀, yóò fẹ́ kí Allāhu ṣe wọ́n dọ́gba pẹ̀lú ilẹ̀, kí wọ́n di erùpẹ̀, kí wọ́n má baà jí wọn dìde; wọn kò sì lè fi ohunkóhun nínú ohun tí ó wà nínú ẹ̀mí wọn pamọ́ fún Allāhu, nígbà tí Allāhu ti di ẹnu wọn pa, tí àwọn oríkèéríkèé ara wọn sì jẹ́rìí lé wọn lórí nípa ohun tí wọ́n ń ṣe níṣẹ́."
+   ],
+   "text": "Ní ọjọ́ tí ìyẹn bá ṣẹlẹ̀, àwọn tó ṣàì gbàgbọ́ nínú Allāhu – Ẹni gíga –, tí wọ́n yapa Òjíṣẹ́ náà, tí wọn kò sì tẹ̀lé àṣẹ rẹ̀, yóò fẹ́ kí Allāhu ṣe wọ́n dọ́gba pẹ̀lú ilẹ̀, kí wọ́n di erùpẹ̀, kí wọ́n má baà jí wọn dìde; wọn kò sì lè fi ohunkóhun nínú ohun tí ó wà nínú ẹ̀mí wọn pamọ́ fún Allāhu, nígbà tí Allāhu ti di ẹnu wọn pa, tí àwọn oríkèéríkèé ara wọn sì jẹ́rìí lé wọn lórí nípa ohun tí wọ́n ń ṣe níṣẹ́.",
+   "backSentences": [
+    "On the day that happens, those who disbelieved in Allah – the Exalted –, who opposed the Messenger, and did not follow his command, will wish that Allah would make them level with the earth, so that they become dust, so that they would not be raised; and they cannot hide from Allah anything of what is in their souls, when Allah has shut their mouths, and their joints bear witness against them about what they used to do."
+   ],
+   "backTranslation": "On the day that happens, those who disbelieved in Allah – the Exalted –, who opposed the Messenger, and did not follow his command, will wish that Allah would make them level with the earth, so that they become dust, so that they would not be raised; and they cannot hide from Allah anything of what is in their souls, when Allah has shut their mouths, and their joints bear witness against them about what they used to do.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:45",
+   "ar": "والله سبحانه وتعالى أعلم منكم -أيها المؤمنون- بعداوة هؤلاء اليهود لكم، وكفى بالله وليًّا يتولاكم، وكفى به نصيرًا ينصركم على أعدائكم.",
+   "sentences": [
+    "Allāhu – mímọ́ ni fún Un, Ẹni gíga – nímọ̀ jùlọ ju ẹ̀yin lọ – ẹ̀yin onígbàgbọ́ òdodo – nípa ọ̀tá tí àwọn yẹhudi wọ̀nyí ní sí yín; Allāhu sì tó ní Aláàbò tí ń ṣàmójútó yín, Ó sì tó ní Alárànṣe tí ń ràn yín lọ́wọ́ lórí àwọn ọ̀tá yín."
+   ],
+   "text": "Allāhu – mímọ́ ni fún Un, Ẹni gíga – nímọ̀ jùlọ ju ẹ̀yin lọ – ẹ̀yin onígbàgbọ́ òdodo – nípa ọ̀tá tí àwọn yẹhudi wọ̀nyí ní sí yín; Allāhu sì tó ní Aláàbò tí ń ṣàmójútó yín, Ó sì tó ní Alárànṣe tí ń ràn yín lọ́wọ́ lórí àwọn ọ̀tá yín.",
+   "backSentences": [
+    "Allah – glory be to Him, the Exalted – knows better than you – O believers – about the enmity these Jews have for you; and Allah suffices as a Protector who looks after you, and He suffices as a Helper who helps you against your enemies."
+   ],
+   "backTranslation": "Allah – glory be to Him, the Exalted – knows better than you – O believers – about the enmity these Jews have for you; and Allah suffices as a Protector who looks after you, and He suffices as a Helper who helps you against your enemies.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
