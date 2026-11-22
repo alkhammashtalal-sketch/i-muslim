@@ -16759,6 +16759,344 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3753:sharh",
+   "hadith": "3753",
+   "field": "sharh",
+   "ar": "يُخبِرُ النبيُّ صلى الله عليه وسلم عن رجُلٍ كان يتعامل مع الناس بالقَرْض، أو يَبِيعُهم بالآجِل، وكان يقول لغلامه الذي يَتَقاضى الدُّيون التي عند الناس: \nإذا أتيتَ مَدِيْنًا ولم يكن عنده ما يقضي به الدَّين الذي عليه لعجزه \"فَتَجَاوَزْ عنه\"؛ إما بإمهالِه وعدم الإلحاح في المطالبة، أو بقبول ما عنده ولو مع ما فيه مِن نَقْص، وذلك رَغْبةٌ منه وطَمَعٌ في أنْ يتجاوزَ اللهُ عنه ويعفوَ عنه.\n\nفلما ماتَ عفا اللهُ عنه وتجاوزَ عن سيئاتِه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3753",
+   "sentences": [
+    "Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuxuu ka warramayaa nin dadka kula macaamili jiray amaah, ama u iibin jiray deyn, oo wuxuu ku odhan jiray wiilka u shaqeeya ee ka soo qaada deymaha dadka la yaal:",
+    "Haddii aad u timaado qof deyn lagu leeyahay oo aanu haysan wax uu ku bixiyo deynta saaran awood la'aan awgeed, «فَتَجَاوَزْ عنه»;",
+    "ama adigoo u muddeeya oo aanad ku adkaysan dalabka, ama adigoo aqbala waxa uu haysto xataa haddii ay ka yar tahay, taasina waa rabitaan iyo rajo uu ka qabo in Ilaahay ka dhaafo oo cafiyo.",
+    "Markuu dhintay Ilaahay wuu cafiyay oo wuxuu ka dhaafay xumaantiisii."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": "Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuxuu ka warramayaa nin dadka kula macaamili jiray amaah, ama u iibin jiray deyn, oo wuxuu ku odhan jiray wiilka u shaqeeya ee ka soo qaada deymaha dadka la yaal:\n\nHaddii aad u timaado qof deyn lagu leeyahay oo aanu haysan wax uu ku bixiyo deynta saaran awood la'aan awgeed, «فَتَجَاوَزْ عنه»; ama adigoo u muddeeya oo aanad ku adkaysan dalabka, ama adigoo aqbala waxa uu haysto xataa haddii ay ka yar tahay, taasina waa rabitaan iyo rajo uu ka qabo in Ilaahay ka dhaafo oo cafiyo.\n\nMarkuu dhintay Ilaahay wuu cafiyay oo wuxuu ka dhaafay xumaantiisii.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells of a man who used to deal with people by lending, or sell to them on deferred payment, and he used to say to his servant who collected the debts people owed:",
+    "If you come to someone in debt who does not have what to pay the debt he owes because he is unable, «فَتَجَاوَزْ عنه»;",
+    "either by giving him time and not insisting in the demand, or by accepting what he has even if it falls short, and that out of his wish and hope that Allah would pass over his faults and pardon him.",
+    "When he died, Allah pardoned him and passed over his bad deeds."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells of a man who used to deal with people by lending, or sell to them on deferred payment, and he used to say to his servant who collected the debts people owed: If you come to someone in debt who does not have what to pay the debt he owes because he is unable, «فَتَجَاوَزْ عنه»; either by giving him time and not insisting in the demand, or by accepting what he has even if it falls short, and that out of his wish and hope that Allah would pass over his faults and pardon him. When he died, Allah pardoned him and passed over his bad deeds.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فَتَجَاوَزْ عنه"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3753:benefits",
+   "hadith": "3753",
+   "field": "benefits",
+   "ar": [
+    "الإحسان في معاملة الناس والعفو عنهم والتجاوز عن معسرهم من أعظم أسباب نجاة العبد يوم القيامة.",
+    "الإحسان إلى الخلق والإخلاص لله والرجاء في رحمته من أسباب مغفرة الذنوب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3753",
+   "sentences": [
+    "U samafalidda macaamilka dadka, cafiskooda iyo ka dhaafidda kuwooda cidhiidhyan waxay ka mid yihiin sababaha ugu waaweyn ee addoonku ku badbaado Maalinta Qiyaamaha.",
+    "U samafalidda makhluuqa, u daacadnimada Ilaahay iyo rajaynta naxariistiisa waxay ka mid yihiin sababaha dembi dhaafka."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "U samafalidda macaamilka dadka, cafiskooda iyo ka dhaafidda kuwooda cidhiidhyan waxay ka mid yihiin sababaha ugu waaweyn ee addoonku ku badbaado Maalinta Qiyaamaha.",
+    "U samafalidda makhluuqa, u daacadnimada Ilaahay iyo rajaynta naxariistiisa waxay ka mid yihiin sababaha dembi dhaafka."
+   ],
+   "backSentences": [
+    "Doing good in dealing with people, pardoning them and letting off those of them in hardship are among the greatest causes of the servant's salvation on the Day of Resurrection.",
+    "Doing good to the creatures, sincerity to Allah and hope in His mercy are among the causes of the forgiveness of sins."
+   ],
+   "backTranslation": "Doing good in dealing with people, pardoning them and letting off those of them in hardship are among the greatest causes of the servant's salvation on the Day of Resurrection. Doing good to the creatures, sincerity to Allah and hope in His mercy are among the causes of the forgiveness of sins.",
+   "glossaryTerms": [
+    "s.qiyamah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3754:sharh",
+   "hadith": "3754",
+   "field": "sharh",
+   "ar": "يخبر صلى الله عليه وسلم في هذا الحديث أن المهنة التي كان زكريا -عليه السلام- يتكسب منها: هي مهنة النجارة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3754",
+   "sentences": [
+    "Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuxuu xadiiskan ku sheegayaa in shaqada uu Zakariye, nabadi korkiisa ha ahaatee, ku kasban jiray ay ahayd shaqada nijaarnimada."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuxuu xadiiskan ku sheegayaa in shaqada uu Zakariye, nabadi korkiisa ha ahaatee, ku kasban jiray ay ahayd shaqada nijaarnimada.",
+   "backSentences": [
+    "In this hadith, the Prophet, peace and blessings of Allah be upon him, tells that the trade by which Zakariyya -peace be upon him- earned his living was carpentry."
+   ],
+   "backTranslation": "In this hadith, the Prophet, peace and blessings of Allah be upon him, tells that the trade by which Zakariyya -peace be upon him- earned his living was carpentry.",
+   "glossaryTerms": [
+    "s.as",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3754:benefits",
+   "hadith": "3754",
+   "field": "benefits",
+   "ar": [
+    "فضل العمل والصناعات اقتداء بسلوك الأنبياء -عليهم السلام-.",
+    "جواز الصنائع وأن النجارة لا تسقط المروءة وأنها صنعة فاضلة.",
+    "فضيلة لزكريا -صلى الله عليه وسلم-، فإنه كان صانعا يأكل من كسبه.",
+    "سعي الأنبياء -عليهم الصلاة والسلام- إلى تحصيل مكاسبهم من عمل أيديهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3754",
+   "sentences": [
+    "Fadliga shaqada iyo farsamooyinka, iyadoo lagu dayanayo dhaqanka nebiyada, nabadi korkooda ha ahaatee.",
+    "Bannaanaanta farsamooyinka, iyo in nijaarnimadu aysan dhimin sharafta qofka, oo ay tahay farsamo fadli leh.",
+    "Fadli u ah Zakariye, nabadgelyo iyo naxariis Allaha siiyee, maxaa yeelay wuxuu ahaa farsamo-yaqaan wax ka cuna kasabkiisa.",
+    "Dadaalka nebiyada, naxariis iyo nabadi korkooda ha ahaatee, ee ay ku helayeen kasabkooda shaqada gacmahooda."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Fadliga shaqada iyo farsamooyinka, iyadoo lagu dayanayo dhaqanka nebiyada, nabadi korkooda ha ahaatee.",
+    "Bannaanaanta farsamooyinka, iyo in nijaarnimadu aysan dhimin sharafta qofka, oo ay tahay farsamo fadli leh.",
+    "Fadli u ah Zakariye, nabadgelyo iyo naxariis Allaha siiyee, maxaa yeelay wuxuu ahaa farsamo-yaqaan wax ka cuna kasabkiisa.",
+    "Dadaalka nebiyada, naxariis iyo nabadi korkooda ha ahaatee, ee ay ku helayeen kasabkooda shaqada gacmahooda."
+   ],
+   "backSentences": [
+    "The merit of work and crafts, following the conduct of the prophets -peace be upon them-.",
+    "Crafts are permissible, and carpentry does not lower a person's dignity; it is an excellent craft.",
+    "A merit of Zakariyya -peace and blessings of Allah be upon him-, for he was a craftsman who ate from what he worked for.",
+    "The striving of the prophets, mercy and peace be upon them, to obtain their earnings from the work of their hands."
+   ],
+   "backTranslation": "The merit of work and crafts, following the conduct of the prophets -peace be upon them-. Crafts are permissible, and carpentry does not lower a person's dignity; it is an excellent craft. A merit of Zakariyya -peace and blessings of Allah be upon him-, for he was a craftsman who ate from what he worked for. The striving of the prophets, mercy and peace be upon them, to obtain their earnings from the work of their hands.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.as": "«عليه السلام» here is the plural formula «عليهم السلام» (on the prophets, sentence 1), given in the plural «nabadi korkooda ha ahaatee», not the singular «nabadi korkiisa ha ahaatee»",
+    "s.salah": "«الصلاة» here is in the formula «عليهم الصلاة والسلام» (blessings on the prophets, sentence 4), given as the plural blessing formula «naxariis iyo nabadi korkooda ha ahaatee», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3755:sharh",
+   "hadith": "3755",
+   "field": "sharh",
+   "ar": "كَانَ النبيُّ صلى الله عليه وسلم إذا جاء العَشر الأواخر من رمضان يَجتهد فيها بالعبادة والطاعة، ويُبالِغ في أنواع الخيرات وأصناف المَبَرَّات والعبادات أكثر مما يجتهد في غيره؛ وذلك لِعِظَم وفضل تلك الليالي، وطلبًا لليلة القدر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3755",
+   "sentences": [
+    "Nabigu, nabadgelyo iyo naxariis Allaha siiyee, markay timaado tobanka dambe ee Ramadaan wuu ku dadaali jiray cibaadada iyo adeecitaanka, oo wuxuu ku badin jiray noocyada khayrka, kuwa wanaagga iyo cibaadooyinka in ka badan sida uu «يجتهد في غيره»;",
+    "taasina waa weynaanta iyo fadliga habeenadaas awgeed, iyo raadinta Laylatul-Qadri."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabigu, nabadgelyo iyo naxariis Allaha siiyee, markay timaado tobanka dambe ee Ramadaan wuu ku dadaali jiray cibaadada iyo adeecitaanka, oo wuxuu ku badin jiray noocyada khayrka, kuwa wanaagga iyo cibaadooyinka in ka badan sida uu «يجتهد في غيره»; taasina waa weynaanta iyo fadliga habeenadaas awgeed, iyo raadinta Laylatul-Qadri.",
+   "backSentences": [
+    "When the last ten days of Ramadan came, the Prophet, peace and blessings of Allah be upon him, would strive in them in worship and obedience, and he would do more of the kinds of good, of righteous deeds and of acts of worship than he «يجتهد في غيره»;",
+    "and that is because of the greatness and merit of those nights, and in quest of the Night of Decree."
+   ],
+   "backTranslation": "When the last ten days of Ramadan came, the Prophet, peace and blessings of Allah be upon him, would strive in them in worship and obedience, and he would do more of the kinds of good, of righteous deeds and of acts of worship than he «يجتهد في غيره»; and that is because of the greatness and merit of those nights, and in quest of the Night of Decree.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "يجتهد في غيره"
+   ],
+   "keptMore": [
+    {
+     "ar": "يجتهد في غيره",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3755:benefits",
+   "hadith": "3755",
+   "field": "benefits",
+   "ar": [
+    "الحث على الإكثار مِن البِرِّ ووجوه الطاعات في شهر رمضان عامة والعشر الأخيرة منه خاصة.",
+    "العشر الأواخر من رمضان تبدأ من الليلة الحادية والعشرين إلى نهاية الشهر.",
+    "استحباب اغْتِنَام الأوقات الفاضلة بالطاعات."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3755",
+   "sentences": [
+    "Ku boorrinta badinta wanaagga iyo noocyada adeecitaanka bisha Ramadaan guud ahaan iyo tobankeeda dambe si gaar ah.",
+    "Tobanka dambe ee Ramadaan waxay ka bilaabmaan habeenka kow iyo labaatanaad ilaa dhammaadka bisha.",
+    "Waxaa la jecel yahay in waqtiyada fadliga leh lagu faa'iidaysto adeecitaanno."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Ku boorrinta badinta wanaagga iyo noocyada adeecitaanka bisha Ramadaan guud ahaan iyo tobankeeda dambe si gaar ah.",
+    "Tobanka dambe ee Ramadaan waxay ka bilaabmaan habeenka kow iyo labaatanaad ilaa dhammaadka bisha.",
+    "Waxaa la jecel yahay in waqtiyada fadliga leh lagu faa'iidaysto adeecitaanno."
+   ],
+   "backSentences": [
+    "Urging to do much righteousness and many kinds of obedience in the month of Ramadan in general and in its last ten days in particular.",
+    "The last ten days of Ramadan begin from the twenty-first night until the end of the month.",
+    "It is recommended to make use of the times of merit with acts of obedience."
+   ],
+   "backTranslation": "Urging to do much righteousness and many kinds of obedience in the month of Ramadan in general and in its last ten days in particular. The last ten days of Ramadan begin from the twenty-first night until the end of the month. It is recommended to make use of the times of merit with acts of obedience.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3757:sharh",
+   "hadith": "3757",
+   "field": "sharh",
+   "ar": "كان المقداد ومن معه رضي الله عنهم بعد أن يحلبوا الشاة ويشربوا نصيبهم من اللَّبن يرفعون نصيبه صلى الله عليه وسلم ، حتى يأتي ليشربه، فكان صلى الله عليه وسلم إذا جاءهم من الليل وهم نيام سلَّم عليهم تسليمًا بصوت متوسط بين أقل الجهر وما فوقه، بحيث لا يوقظ نائما، وفي نفس الوقت يسمع اليقظان منهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3757",
+   "sentences": [
+    "Al-Miqdaad iyo kuwii la jiray, Allaha ka raali ahaado, markay ariga lisaan oo ay cabbaan qaybtooda caanaha, waxay kor u qaadi jireen qaybta Nabiga, nabadgelyo iyo naxariis Allaha siiyee, ilaa uu yimaado si uu u cabbo; markuu u yimaado habeenkii iyagoo hurda, wuxuu ku salaami jiray cod dhexdhexaad ah oo u dhexeeya kan ugu hooseeya iyo wixii ka sarreeya, si uu «لا يوقظ نائما», isla markaana «يسمع اليقظان» ka mid ah."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Al-Miqdaad iyo kuwii la jiray, Allaha ka raali ahaado, markay ariga lisaan oo ay cabbaan qaybtooda caanaha, waxay kor u qaadi jireen qaybta Nabiga, nabadgelyo iyo naxariis Allaha siiyee, ilaa uu yimaado si uu u cabbo; markuu u yimaado habeenkii iyagoo hurda, wuxuu ku salaami jiray cod dhexdhexaad ah oo u dhexeeya kan ugu hooseeya iyo wixii ka sarreeya, si uu «لا يوقظ نائما», isla markaana «يسمع اليقظان» ka mid ah.",
+   "backSentences": [
+    "After al-Miqdad and those with him, may Allah be pleased with them, had milked the sheep and drunk their share of the milk, they would set aside the share of the Prophet, peace and blessings of Allah be upon him, until he came to drink it; when he came to them at night while they were asleep, he would greet them with a middle voice between the lowest and what is above it, so that he «لا يوقظ نائما», and at the same time «يسمع اليقظان» among them."
+   ],
+   "backTranslation": "After al-Miqdad and those with him, may Allah be pleased with them, had milked the sheep and drunk their share of the milk, they would set aside the share of the Prophet, peace and blessings of Allah be upon him, until he came to drink it; when he came to them at night while they were asleep, he would greet them with a middle voice between the lowest and what is above it, so that he «لا يوقظ نائما», and at the same time «يسمع اليقظان» among them.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا يوقظ نائما",
+    "يسمع اليقظان"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يوقظ نائما",
+     "why": "sentence"
+    },
+    {
+     "ar": "يسمع اليقظان",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3757:benefits",
+   "hadith": "3757",
+   "field": "benefits",
+   "ar": [
+    "مشروعية السلام على قوم فيهم نيام، ولكن السنة ألا يرفع صوته بحيث يسمع اليقظان ولا يوقظ النائم.",
+    "مشروعية حفظ الطعام للغائب.",
+    "جواز الدخول على الأهل ليلًا إذا لم يكن في سفر.",
+    "بيان الشدة والضيق الذي كان يعيشه النبي -صلى الله عليه وسلم- وأصحابه.",
+    "بيان لعظيم خلق رسول -صلى الله عليه وسلم- وتعليمه آداب التسليم.",
+    "تواضع النبي -صلى الله عليه وسلم- لأصحابه، فإنه كان يخالط الصغير والكبير لا كما هو حال كثير من عظماء اليوم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3757",
+   "sentences": [
+    "Sharciyadda salaanta dad ay ku jiraan kuwo hurda, hase yeeshee Sunada ayaa ah inuusan codkiisa kor u qaadin wax ka badan inta uu maqli karo kan soo jeeda, oo uusan toosin kan hurda.",
+    "Sharciyadda u kaydinta cuntada qofka maqan.",
+    "Bannaanaanta in qofku habeenkii ku soo galo ehelkiisa haddii uusan safar ka imaan.",
+    "Sharaxaadda dhibta iyo cidhiidhiga uu ku noolaa Nabigu, nabadgelyo iyo naxariis Allaha siiyee, iyo asxaabtiisu.",
+    "Sharaxaadda weynaanta akhlaaqda Rasuulka, nabadgelyo iyo naxariis Allaha siiyee, iyo barashadiisa adabka salaanta.",
+    "Is-hoosaysiinta Nabiga, nabadgelyo iyo naxariis Allaha siiyee, ee asxaabtiisa, maxaa yeelay wuxuu la dhex dhaqmi jiray yar iyo weyn, sida aysan ahayn xaalka qaar badan oo ka mid ah waaweynta maanta."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Sharciyadda salaanta dad ay ku jiraan kuwo hurda, hase yeeshee Sunada ayaa ah inuusan codkiisa kor u qaadin wax ka badan inta uu maqli karo kan soo jeeda, oo uusan toosin kan hurda.",
+    "Sharciyadda u kaydinta cuntada qofka maqan.",
+    "Bannaanaanta in qofku habeenkii ku soo galo ehelkiisa haddii uusan safar ka imaan.",
+    "Sharaxaadda dhibta iyo cidhiidhiga uu ku noolaa Nabigu, nabadgelyo iyo naxariis Allaha siiyee, iyo asxaabtiisu.",
+    "Sharaxaadda weynaanta akhlaaqda Rasuulka, nabadgelyo iyo naxariis Allaha siiyee, iyo barashadiisa adabka salaanta.",
+    "Is-hoosaysiinta Nabiga, nabadgelyo iyo naxariis Allaha siiyee, ee asxaabtiisa, maxaa yeelay wuxuu la dhex dhaqmi jiray yar iyo weyn, sida aysan ahayn xaalka qaar badan oo ka mid ah waaweynta maanta."
+   ],
+   "backSentences": [
+    "It is lawful to greet people among whom there are sleepers, but the Sunnah is that he does not raise his voice beyond what the one awake will hear, and does not wake the one asleep.",
+    "It is lawful to keep food for someone who is absent.",
+    "It is permitted to come in to one's family at night, if one is not returning from a journey.",
+    "An account of the hardship and straitness in which the Prophet -peace and blessings of Allah be upon him- and his Companions lived.",
+    "An account of the greatness of the character of the Messenger -peace and blessings of Allah be upon him- and how he taught them the manners of greeting.",
+    "The humility of the Prophet -peace and blessings of Allah be upon him- towards his Companions, for he mixed with young and old, unlike the state of many of today's great people."
+   ],
+   "backTranslation": "It is lawful to greet people among whom there are sleepers, but the Sunnah is that he does not raise his voice beyond what the one awake will hear, and does not wake the one asleep. It is lawful to keep food for someone who is absent. It is permitted to come in to one's family at night, if one is not returning from a journey. An account of the hardship and straitness in which the Prophet -peace and blessings of Allah be upon him- and his Companions lived. An account of the greatness of the character of the Messenger -peace and blessings of Allah be upon him- and how he taught them the manners of greeting. The humility of the Prophet -peace and blessings of Allah be upon him- towards his Companions, for he mixed with young and old, unlike the state of many of today's great people.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
