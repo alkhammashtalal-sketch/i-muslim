@@ -6673,6 +6673,165 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "3792:sharh",
+   "hadith": "3792",
+   "field": "sharh",
+   "ar": "معنى الحديث: أي إذا أصلح العبد حاله مع سيده؛ بأن قام بما وجب عليه من طاعته فيما يأمره به بالمعروف وقام بحق الله تعالى من أداء الواجبات واجتناب المنهيات، فإن له الأجر مرتين يوم القيامة.\nالأول: أجر قيامه بحق سيده فيما وجب عليه.\nالثاني: أجر القيام بحق الله تعالى فيما افترضه الله عليه.\nو أبو هريرة رضي الله عنه بعد رواية الحديث: أقسم بالله أنه لولا الجهاد في سبيل الله والحج وبرُّ أمه، لتمنى أن يكون عبداً مملوكًا.\nإلا أن الذي يمنعه من ذلك: الجهاد في سبيل الله؛ لأن العبد ليس له الخروج للجهاد، إلا بإذن سيده وقد يمنعه لحاجته أو خوف هلاكه.\nولولا الحج لتمنى أن يكون عبداً مملوكاً؛ لأن العبد ليس له الخروج للحج إلا بإذن سيده، فقد يمنعه من الحج لحاجته إليه. \nومما يمنعه من تمني العبودية، بِرُّ أمه وطاعتها؛ فإن طاعة السيد مقدمة على طاعة والدته وحقه أوكد من حقها؛ لأن كلَّ منافعه مملوكة لسيده، فله التصرف المطلق، وهذا مما قد يمنعه من القيام على أمه وبرها وطاعتها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3792",
+   "sentences": [
+    "Ma'anar hadisin: wato idan bawa ya gyara halinsa tare da ubangidansa;",
+    "ta hanyar tsayuwa da abin da ya wajaba a kansa na yi masa biyayya a cikin abin da ya umarce shi da shi na alheri, kuma ya tsaya da haƙƙin Allah Maɗaukakin sarki na sauke wajibai da nisantar abubuwan da aka hana, to yana da lada sau biyu a ranar Alkiyama.",
+    "Na farko: ladar tsayuwarsa da haƙƙin ubangidansa a cikin abin da ya wajaba a kansa.",
+    "Na biyu: ladar tsayuwa da haƙƙin Allah Maɗaukakin sarki a cikin abin da Allah Ya farlanta masa.",
+    "Abu Huraira, Allah Ya yarda da shi, bayan ya rawaito hadisin, ya rantse da Allah cewa «لولا الجهاد في سبيل الله والحج وبرُّ» mahaifiyarsa, da ya yi burin ya zama bawa mallakakke.",
+    "Sai dai abin da ya hana shi haka: jihadi a tafarkin Allah;",
+    "domin bawa ba shi da damar fita jihadi sai da izinin ubangidansa, kuma yana iya hana shi saboda bukatarsa gare shi ko tsoron halakarsa.",
+    "Kuma ba don Hajji ba da ya yi burin ya zama bawa mallakakke;",
+    "domin bawa ba shi da damar fita Hajji sai da izinin ubangidansa, yana iya hana shi Hajji saboda bukatarsa gare shi.",
+    "Daga cikin abin da ya hana shi burin bauta akwai biyayya ga mahaifiyarsa da yi mata ɗa'a;",
+    "domin biyayya ga ubangida tana gaba da biyayya ga mahaifiya, kuma haƙƙinsa ya fi nata ƙarfi;",
+    "domin dukkan amfaninsa mallakar ubangidansa ne, yana da cikakken iko a kansa, kuma wannan yana daga cikin abin da zai iya hana shi kula da mahaifiyarsa da kyautata mata da yi mata ɗa'a."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
+   "text": "Ma'anar hadisin: wato idan bawa ya gyara halinsa tare da ubangidansa; ta hanyar tsayuwa da abin da ya wajaba a kansa na yi masa biyayya a cikin abin da ya umarce shi da shi na alheri, kuma ya tsaya da haƙƙin Allah Maɗaukakin sarki na sauke wajibai da nisantar abubuwan da aka hana, to yana da lada sau biyu a ranar Alkiyama.\n\nNa farko: ladar tsayuwarsa da haƙƙin ubangidansa a cikin abin da ya wajaba a kansa.\n\nNa biyu: ladar tsayuwa da haƙƙin Allah Maɗaukakin sarki a cikin abin da Allah Ya farlanta masa.\n\nAbu Huraira, Allah Ya yarda da shi, bayan ya rawaito hadisin, ya rantse da Allah cewa «لولا الجهاد في سبيل الله والحج وبرُّ» mahaifiyarsa, da ya yi burin ya zama bawa mallakakke.\n\nSai dai abin da ya hana shi haka: jihadi a tafarkin Allah; domin bawa ba shi da damar fita jihadi sai da izinin ubangidansa, kuma yana iya hana shi saboda bukatarsa gare shi ko tsoron halakarsa.\n\nKuma ba don Hajji ba da ya yi burin ya zama bawa mallakakke; domin bawa ba shi da damar fita Hajji sai da izinin ubangidansa, yana iya hana shi Hajji saboda bukatarsa gare shi.\n\nDaga cikin abin da ya hana shi burin bauta akwai biyayya ga mahaifiyarsa da yi mata ɗa'a; domin biyayya ga ubangida tana gaba da biyayya ga mahaifiya, kuma haƙƙinsa ya fi nata ƙarfi; domin dukkan amfaninsa mallakar ubangidansa ne, yana da cikakken iko a kansa, kuma wannan yana daga cikin abin da zai iya hana shi kula da mahaifiyarsa da kyautata mata da yi mata ɗa'a.",
+   "backSentences": [
+    "The meaning of the hadith: that is, if the slave sets his state right with his master;",
+    "by carrying out the obedience due from him in what he commands him of the good, and carrying out the right of Allah the Exalted in performing the obligations and avoiding what is forbidden; then he has the reward twice on the Day of Resurrection.",
+    "The first: the reward of his carrying out the right of his master in what is obligatory on him.",
+    "The second: the reward of carrying out the right of Allah the Exalted in what Allah has made obligatory on him.",
+    "And Abu Hurayrah, may Allah be pleased with him, after narrating the hadith, swore by Allah that «لولا الجهاد في سبيل الله والحج وبرُّ» his mother, he would have wished to be an owned slave.",
+    "Except that what prevents him from that is jihad in the path of Allah;",
+    "because the slave may not go out for jihad except with his master's permission, and he may prevent him because of his need of him or fear of his perishing.",
+    "And were it not for the Hajj, he would have wished to be an owned slave;",
+    "because the slave may not go out for the Hajj except with his master's permission, and he may prevent him from the Hajj because of his need of him.",
+    "And of what prevents him from wishing for slavery is dutifulness to his mother and obeying her;",
+    "for obeying the master comes before obeying his mother, and his right is firmer than hers;",
+    "because all his benefits are owned by his master, who has full disposal, and this is of what may prevent him from looking after his mother, being dutiful to her and obeying her."
+   ],
+   "backTranslation": "The meaning of the hadith: that is, if the slave sets his state right with his master; by carrying out the obedience due from him in what he commands him of the good, and carrying out the right of Allah the Exalted in performing the obligations and avoiding what is forbidden; then he has the reward twice on the Day of Resurrection. The first: the reward of his carrying out the right of his master in what is obligatory on him. The second: the reward of carrying out the right of Allah the Exalted in what Allah has made obligatory on him. And Abu Hurayrah, may Allah be pleased with him, after narrating the hadith, swore by Allah that «لولا الجهاد في سبيل الله والحج وبرُّ» his mother, he would have wished to be an owned slave. Except that what prevents him from that is jihad in the path of Allah; because the slave may not go out for jihad except with his master's permission, and he may prevent him because of his need of him or fear of his perishing. And were it not for the Hajj, he would have wished to be an owned slave; because the slave may not go out for the Hajj except with his master's permission, and he may prevent him from the Hajj because of his need of him. And of what prevents him from wishing for slavery is dutifulness to his mother and obeying her; for obeying the master comes before obeying his mother, and his right is firmer than hers; because all his benefits are owned by his master, who has full disposal, and this is of what may prevent him from looking after his mother, being dutiful to her and obeying her.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.hajj",
+    "s.qiyamah",
+    "s.ra",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لولا الجهاد في سبيل الله والحج وبرُّ"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3792:benefits",
+   "hadith": "3792",
+   "field": "benefits",
+   "ar": [
+    "مزيد الفضل للعبد الموصوف بتلك الصفة، لما يدخل عليه من مشقة الرق.",
+    "فضيلة الجهاد والحج وبر الوالدين، وخاصة الأم.",
+    "العبد لا جهاد عليه ولا حج، وإن صح ذلك منه.",
+    "الصلاح يشمل إحسان العبد والنصح لسيده."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3792",
+   "sentences": [
+    "Ƙarin falala ga bawan da aka siffanta da wannan siffar, saboda wahalar bauta da take samunsa.",
+    "Falalar jihadi da Hajji da biyayya ga iyaye, musamman uwa.",
+    "Bawa ba shi da wajibcin jihadi ko Hajji, ko da sun inganta daga gare shi.",
+    "Gyara ya haɗa da kyautatawar bawa da yi wa ubangidansa nasiha."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Ƙarin falala ga bawan da aka siffanta da wannan siffar, saboda wahalar bauta da take samunsa.",
+    "Falalar jihadi da Hajji da biyayya ga iyaye, musamman uwa.",
+    "Bawa ba shi da wajibcin jihadi ko Hajji, ko da sun inganta daga gare shi.",
+    "Gyara ya haɗa da kyautatawar bawa da yi wa ubangidansa nasiha."
+   ],
+   "backSentences": [
+    "Additional merit for the slave described with that quality, because of the hardship of slavery that befalls him.",
+    "The merit of jihad, the Hajj and dutifulness to parents, especially the mother.",
+    "There is no jihad and no Hajj obligatory on the slave, even if they are valid from him.",
+    "Righteousness includes the slave's excellence and sincere counsel to his master."
+   ],
+   "backTranslation": "Additional merit for the slave described with that quality, because of the hardship of slavery that befalls him. The merit of jihad, the Hajj and dutifulness to parents, especially the mother. There is no jihad and no Hajj obligatory on the slave, even if they are valid from him. Righteousness includes the slave's excellence and sincere counsel to his master.",
+   "glossaryTerms": [
+    "s.hajj"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3853:benefits",
+   "hadith": "3853",
+   "field": "benefits",
+   "ar": [
+    "الكذب حرام من حيث الأصل، وإنما أبيح على سبيل الترخيص في هذه الأمور الثلاثة، لعظم المصلحة المترتبة على ذلك.",
+    "جواز الكذب لأجل الإصلاح بين المسلمين المتخاصمين.",
+    "جواز الكذب في حال الحرب ومخادعة العدو.",
+    "جواز إخبار الرجل زوجته بخلاف ما في قلبه تجاهها، وكذا العكس.",
+    "جواز التورية والمعاريض في الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3853",
+   "sentences": [
+    "Ƙarya haramun ce a asali, kuma an halatta ta ne kawai ta hanyar sassauci a cikin waɗannan al'amura uku, saboda girman maslahar da take biyo bayan haka.",
+    "Halaccin ƙarya domin sulhu tsakanin Musulmai masu jayayya.",
+    "Halaccin ƙarya a lokacin yaƙi da yaudarar maƙiyi.",
+    "Halaccin mutum ya gaya wa matarsa saɓanin abin da ke zuciyarsa game da ita, haka ma akasin haka.",
+    "Halaccin tauriya da habaici a cikin magana."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Ƙarya haramun ce a asali, kuma an halatta ta ne kawai ta hanyar sassauci a cikin waɗannan al'amura uku, saboda girman maslahar da take biyo bayan haka.",
+    "Halaccin ƙarya domin sulhu tsakanin Musulmai masu jayayya.",
+    "Halaccin ƙarya a lokacin yaƙi da yaudarar maƙiyi.",
+    "Halaccin mutum ya gaya wa matarsa saɓanin abin da ke zuciyarsa game da ita, haka ma akasin haka.",
+    "Halaccin tauriya da habaici a cikin magana."
+   ],
+   "backSentences": [
+    "Lying is unlawful in principle, and it was permitted only by way of concession in these three matters, because of the greatness of the benefit that follows from that.",
+    "The permissibility of lying to reconcile quarrelling Muslims.",
+    "The permissibility of lying in time of war and deceiving the enemy.",
+    "The permissibility of a man telling his wife the opposite of what is in his heart towards her, and likewise the reverse.",
+    "The permissibility of equivocation and indirect expressions in speech."
+   ],
+   "backTranslation": "Lying is unlawful in principle, and it was permitted only by way of concession in these three matters, because of the greatness of the benefit that follows from that. The permissibility of lying to reconcile quarrelling Muslims. The permissibility of lying in time of war and deceiving the enemy. The permissibility of a man telling his wife the opposite of what is in his heart towards her, and likewise the reverse. The permissibility of equivocation and indirect expressions in speech.",
+   "glossaryTerms": [
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
@@ -6755,6 +6914,10 @@
   {
    "id": "3688:sharh",
    "reason": "Sentence 2 brings, in quotation marks, the Prophet's words «يا عائشة، متى عَهِدْتِنِي فَحَّاشًا، إن شَرَّ الناس عند الله منزلة يوم القيامة من تركه الناس اتقاء شره», which stand word for word in no HadeethEnc Arabic text in our data (the checker finds only near 3328, another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3853:sharh",
+   "reason": "Sentence 2 quotes in round brackets, after «لقوله صلى الله عليه وسلم», «إياكم والكذب، فإن الكذب يهدي إلى الفجور …» (رواه مسلم), a hadith that stands in no HadeethEnc Arabic text in our data other than this explanation; the checker printed no note on it (the round-bracket blind spot noted in hadith-opus4): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: the row is left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
