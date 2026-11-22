@@ -7261,105 +7261,6 @@
    "reviewer": null
   },
   {
-   "id": "3880:benefits",
-   "hadith": "3880",
-   "field": "benefits",
-   "ar": [
-    "الحث على عدم الاستهانة بالفقراء والمستورين، فرب أشعث أغبر خير من مِلء الأرض من الأثرياء وأصحاب المظاهر.",
-    "التفاضل بين الناس بالتقوى، قال -تعالى-: (إن أكرمكم عند الله أتقاكم).",
-    "الترغيب في إنكاح الصالحين والصالحات، ولو كانوا فقراء؛ لأنهم الأكفاء في الدين.",
-    "إن السيادة لمجرد حيازة الدنيا لا أثر له في المجتمع الإسلامي، ومن فاته حظه من الدنيا أمكنه الاستعاضة عنه بالأعمال الصالحة والتقوى.",
-    "جواز استفتاح العالم جلسته بسؤال تلاميذه.",
-    "الله لا ينظر إلى صور الناس وأموالهم وأحسابهم وأنسابهم.",
-    "الترغيب في إنكاح الصالحين والصالحات؛ لأنهم أكفاء في الدين والخلق.",
-    "لا قيمة للعرف السائد الذي يخالف الشرع.",
-    "التكلم على من لم يكن حاضراً ليعلم الناس أمره، أو ليحذروا شره، لا يعد من الغيبة المحرمة.",
-    "فيه أن الرجل قد يكون ذا منزلة عالية في الدنيا، ولكنه ليس له قدر عند الله، وقد يكون في الدنيا ذا مرتبة منحطة وليس له قيمة عند الناس وهو عند الله خير من كثير ممن سواه."
-   ],
-   "version": "v1.7.0",
-   "url": "https://hadeethenc.com/ar/browse/hadith/3880",
-   "sentences": [
-    "Kwaɗaitarwa a kan rashin raina talakawa da waɗanda ba a san halinsu ba, domin da yawa mai gashi barkatai, mai ƙura, shi ne «خير من مِلء الأرض» na mawadata da masu kwalliya.",
-    "Fifita juna tsakanin mutane da taƙawa ne, Maɗaukakin sarki Ya ce: (inna akramakum ʿinda Allāhi atqākum) [49:13].",
-    "Kwaɗaitarwa a kan aurar da salihai maza da mata, ko da sun kasance talakawa ne;",
-    "domin su ne masu dacewa a addini.",
-    "Shugabanci saboda kawai mallakar duniya ba shi da tasiri a cikin al'ummar Musulunci, kuma wanda rabonsa na duniya ya kuɓuce masa zai iya maye gurbinsa da ayyuka na gari da taƙawa.",
-    "Halaccin malami ya buɗe zamansa da tambayar ɗalibansa.",
-    "Allah ba Ya duba surorin mutane da dukiyoyinsu da darajojinsu da nasabobinsu.",
-    "Kwaɗaitarwa a kan aurar da salihai maza da mata;",
-    "domin su ne masu dacewa a addini da ɗabi'a.",
-    "Babu ƙima ga al'adar da ta yaɗu wadda ta saɓa wa shari'a.",
-    "Magana a kan wanda ba ya nan domin mutane su san halinsa, ko domin su kiyayi sharrinsa, ba a ƙirga shi a cikin gulma da aka haramta.",
-    "A cikinsa akwai cewa mutum yana iya kasancewa mai matsayi maɗaukaki a duniya, amma ba shi da daraja a wurin Allah, kuma yana iya kasancewa a duniya mai ƙasƙantaccen matsayi wanda ba shi da ƙima a wurin mutane, alhali shi a wurin Allah ya fi da yawa daga waɗanda ba shi ba."
-   ],
-   "breaks": [
-    0,
-    1,
-    2,
-    4,
-    5,
-    6,
-    7,
-    9,
-    10,
-    11
-   ],
-   "text": [
-    "Kwaɗaitarwa a kan rashin raina talakawa da waɗanda ba a san halinsu ba, domin da yawa mai gashi barkatai, mai ƙura, shi ne «خير من مِلء الأرض» na mawadata da masu kwalliya.",
-    "Fifita juna tsakanin mutane da taƙawa ne, Maɗaukakin sarki Ya ce: (inna akramakum ʿinda Allāhi atqākum) [49:13].",
-    "Kwaɗaitarwa a kan aurar da salihai maza da mata, ko da sun kasance talakawa ne; domin su ne masu dacewa a addini.",
-    "Shugabanci saboda kawai mallakar duniya ba shi da tasiri a cikin al'ummar Musulunci, kuma wanda rabonsa na duniya ya kuɓuce masa zai iya maye gurbinsa da ayyuka na gari da taƙawa.",
-    "Halaccin malami ya buɗe zamansa da tambayar ɗalibansa.",
-    "Allah ba Ya duba surorin mutane da dukiyoyinsu da darajojinsu da nasabobinsu.",
-    "Kwaɗaitarwa a kan aurar da salihai maza da mata; domin su ne masu dacewa a addini da ɗabi'a.",
-    "Babu ƙima ga al'adar da ta yaɗu wadda ta saɓa wa shari'a.",
-    "Magana a kan wanda ba ya nan domin mutane su san halinsa, ko domin su kiyayi sharrinsa, ba a ƙirga shi a cikin gulma da aka haramta.",
-    "A cikinsa akwai cewa mutum yana iya kasancewa mai matsayi maɗaukaki a duniya, amma ba shi da daraja a wurin Allah, kuma yana iya kasancewa a duniya mai ƙasƙantaccen matsayi wanda ba shi da ƙima a wurin mutane, alhali shi a wurin Allah ya fi da yawa daga waɗanda ba shi ba."
-   ],
-   "backSentences": [
-    "Urging not to belittle the poor and those whose state is unknown, for many a dishevelled, dusty one is «خير من مِلء الأرض» of the wealthy and the people of appearances.",
-    "Mutual preference among people is by piety; the Exalted said: (inna akramakum ʿinda Allāhi atqākum) [49:13].",
-    "Encouraging marrying off righteous men and women, even if they are poor;",
-    "because they are the suitable ones in religion.",
-    "Leadership merely for possessing worldly goods has no effect in the Islamic community, and whoever misses his share of this world can replace it with righteous deeds and piety.",
-    "The permissibility of a scholar opening his sitting by questioning his students.",
-    "Allah does not look at people's forms, their wealth, their merits and their lineages.",
-    "Encouraging marrying off righteous men and women;",
-    "because they are suitable in religion and character.",
-    "There is no value in a prevailing custom that contradicts the Shari'ah.",
-    "Speaking about someone who is not present so that people know his state, or so that they beware of his evil, is not counted among forbidden backbiting.",
-    "In it is that a man may be of high rank in this world yet have no worth with Allah, and he may be in this world of low rank with no value among people while with Allah he is better than many others."
-   ],
-   "backTranslation": "Urging not to belittle the poor and those whose state is unknown, for many a dishevelled, dusty one is «خير من مِلء الأرض» of the wealthy and the people of appearances. Mutual preference among people is by piety; the Exalted said: (inna akramakum ʿinda Allāhi atqākum) [49:13]. Encouraging marrying off righteous men and women, even if they are poor; because they are the suitable ones in religion. Leadership merely for possessing worldly goods has no effect in the Islamic community, and whoever misses his share of this world can replace it with righteous deeds and piety. The permissibility of a scholar opening his sitting by questioning his students. Allah does not look at people's forms, their wealth, their merits and their lineages. Encouraging marrying off righteous men and women; because they are suitable in religion and character. There is no value in a prevailing custom that contradicts the Shari'ah. Speaking about someone who is not present so that people know his state, or so that they beware of his evil, is not counted among forbidden backbiting. In it is that a man may be of high rank in this world yet have no worth with Allah, and he may be in this world of low rank with no value among people while with Allah he is better than many others.",
-   "glossaryTerms": [
-    "s.allah",
-    "s.dunya",
-    "s.taala"
-   ],
-   "keptArabic": [
-    "خير من مِلء الأرض"
-   ],
-   "ayahQuotes": [
-    {
-     "ar": "إن أكرمكم عند الله أتقاكم",
-     "sura": 49,
-     "aya": 13,
-     "whole": false,
-     "translit": "inna akramakum ʿinda Allāhi atqākum"
-    }
-   ],
-   "keptMore": [
-    {
-     "ar": "خير من مِلء الأرض",
-     "why": "sentence"
-    }
-   ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null
-  },
-  {
    "id": "3885:benefits",
    "hadith": "3885",
    "field": "benefits",
@@ -8576,6 +8477,10 @@
   {
    "id": "4232:benefits",
    "reason": "Benefit 3 gives, unquoted, «أن من فَرَّج على أخيه كُربة من كُرب الدنيا فرَّج الله عنه كُربة من كرب يوم القيامة», the hadith «من نفس عن مؤمن كربة من كرب الدنيا نفس الله عنه كربة من كرب يوم القيامة» (HadeethEnc 4801 in our data, Muslim) reworded (فرج for نفس, أخيه for مؤمن); the checker gives no note (under its run threshold once the words change), and no tool keeps another hadith it did not find (the blind spot of 3703:benefits and 3715:benefits, opus7): translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3880:benefits",
+   "reason": "withdrawn (decision 37, crossCheck verdicts32): point 6 translates numbered hadith 4555 («إن الله لا ينظر إلى صوركم…») quoted with changed words; like 3715 and 4232:benefits, left out"
   }
  ]
 }
