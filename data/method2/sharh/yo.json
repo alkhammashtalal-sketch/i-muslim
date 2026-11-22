@@ -16371,6 +16371,307 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3792:sharh",
+   "hadith": "3792",
+   "field": "sharh",
+   "ar": "معنى الحديث: أي إذا أصلح العبد حاله مع سيده؛ بأن قام بما وجب عليه من طاعته فيما يأمره به بالمعروف وقام بحق الله تعالى من أداء الواجبات واجتناب المنهيات، فإن له الأجر مرتين يوم القيامة.\nالأول: أجر قيامه بحق سيده فيما وجب عليه.\nالثاني: أجر القيام بحق الله تعالى فيما افترضه الله عليه.\nو أبو هريرة رضي الله عنه بعد رواية الحديث: أقسم بالله أنه لولا الجهاد في سبيل الله والحج وبرُّ أمه، لتمنى أن يكون عبداً مملوكًا.\nإلا أن الذي يمنعه من ذلك: الجهاد في سبيل الله؛ لأن العبد ليس له الخروج للجهاد، إلا بإذن سيده وقد يمنعه لحاجته أو خوف هلاكه.\nولولا الحج لتمنى أن يكون عبداً مملوكاً؛ لأن العبد ليس له الخروج للحج إلا بإذن سيده، فقد يمنعه من الحج لحاجته إليه. \nومما يمنعه من تمني العبودية، بِرُّ أمه وطاعتها؛ فإن طاعة السيد مقدمة على طاعة والدته وحقه أوكد من حقها؛ لأن كلَّ منافعه مملوكة لسيده، فله التصرف المطلق، وهذا مما قد يمنعه من القيام على أمه وبرها وطاعتها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3792",
+   "sentences": [
+    "Itumọ hadith naa: ti ẹru ba tun ipo rẹ ṣe pẹlu oluwa rẹ;",
+    "nipa pe o ṣe ohun ti o jẹ dandan fun un ninu titẹle aṣẹ oluwa rẹ ninu ohun ti o ba pa a laṣẹ ninu daadaa, ti o si ṣe ẹtọ Ọlọhun ti ọla Rẹ ga nipa ṣiṣe awọn ọranyan ati jijinna si awọn ohun ti a kọ, dajudaju ẹsan ẹẹmeji ni tirẹ ni Ọjọ igbedide.",
+    "Akọkọ: ẹsan bi o ṣe ṣe ẹtọ oluwa rẹ ninu ohun ti o jẹ dandan fun un.",
+    "Ikeji: ẹsan bi o ṣe ṣe ẹtọ Ọlọhun ti ọla Rẹ ga ninu ohun ti Ọlọhun ṣe ni ọranyan le e lori.",
+    "Abu Hurayrah -Ọlọhun yọnu si i- lẹyin ti o gba hadith naa wa, o fi Ọlọhun bura pe, ti kii ba ṣe «لولا الجهاد في سبيل الله والحج وبرُّ» iya rẹ, oun iba fẹ lati jẹ ẹru ti a ni.",
+    "Ṣugbọn ohun ti o n di i lọwọ iyẹn ni: jihad loju ọna Ọlọhun;",
+    "nitori pe ẹru ko le jade lọ si jihad ayafi pẹlu iyọnda oluwa rẹ, oluwa rẹ si le kọ fun un nitori bukaata rẹ si i tabi nitori ibẹru iparun rẹ.",
+    "Ti kii ba ṣe hajj ni, oun iba fẹ lati jẹ ẹru ti a ni;",
+    "nitori pe ẹru ko le jade lọ si hajj ayafi pẹlu iyọnda oluwa rẹ, o si le kọ fun un lati lọ si hajj nitori bukaata rẹ si i.",
+    "Ninu ohun ti o n di i lọwọ fifẹ ẹru jijẹ ni ṣiṣe daadaa si iya rẹ ati titẹle aṣẹ rẹ;",
+    "nitori pe titẹle aṣẹ oluwa ṣaaju titẹle aṣẹ iya, ẹtọ rẹ si lagbara ju ẹtọ iya lọ;",
+    "nitori pe gbogbo anfaani ẹru jẹ ti oluwa rẹ, oun lo ni aṣẹ pipe lori rẹ, eyi si le di i lọwọ ṣiṣe itọju iya rẹ, ṣiṣe daadaa si i ati titẹle aṣẹ rẹ."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
+   "text": "Itumọ hadith naa: ti ẹru ba tun ipo rẹ ṣe pẹlu oluwa rẹ; nipa pe o ṣe ohun ti o jẹ dandan fun un ninu titẹle aṣẹ oluwa rẹ ninu ohun ti o ba pa a laṣẹ ninu daadaa, ti o si ṣe ẹtọ Ọlọhun ti ọla Rẹ ga nipa ṣiṣe awọn ọranyan ati jijinna si awọn ohun ti a kọ, dajudaju ẹsan ẹẹmeji ni tirẹ ni Ọjọ igbedide.\n\nAkọkọ: ẹsan bi o ṣe ṣe ẹtọ oluwa rẹ ninu ohun ti o jẹ dandan fun un.\n\nIkeji: ẹsan bi o ṣe ṣe ẹtọ Ọlọhun ti ọla Rẹ ga ninu ohun ti Ọlọhun ṣe ni ọranyan le e lori.\n\nAbu Hurayrah -Ọlọhun yọnu si i- lẹyin ti o gba hadith naa wa, o fi Ọlọhun bura pe, ti kii ba ṣe «لولا الجهاد في سبيل الله والحج وبرُّ» iya rẹ, oun iba fẹ lati jẹ ẹru ti a ni.\n\nṢugbọn ohun ti o n di i lọwọ iyẹn ni: jihad loju ọna Ọlọhun; nitori pe ẹru ko le jade lọ si jihad ayafi pẹlu iyọnda oluwa rẹ, oluwa rẹ si le kọ fun un nitori bukaata rẹ si i tabi nitori ibẹru iparun rẹ.\n\nTi kii ba ṣe hajj ni, oun iba fẹ lati jẹ ẹru ti a ni; nitori pe ẹru ko le jade lọ si hajj ayafi pẹlu iyọnda oluwa rẹ, o si le kọ fun un lati lọ si hajj nitori bukaata rẹ si i.\n\nNinu ohun ti o n di i lọwọ fifẹ ẹru jijẹ ni ṣiṣe daadaa si iya rẹ ati titẹle aṣẹ rẹ; nitori pe titẹle aṣẹ oluwa ṣaaju titẹle aṣẹ iya, ẹtọ rẹ si lagbara ju ẹtọ iya lọ; nitori pe gbogbo anfaani ẹru jẹ ti oluwa rẹ, oun lo ni aṣẹ pipe lori rẹ, eyi si le di i lọwọ ṣiṣe itọju iya rẹ, ṣiṣe daadaa si i ati titẹle aṣẹ rẹ.",
+   "backSentences": [
+    "The meaning of the hadith: if the slave sets his state right with his master;",
+    "in that he does what is obligatory on him of obeying his master in what he commands him of good, and fulfils the right of Allah, exalted be He, by doing the obligations and keeping away from what is forbidden, then surely a reward twice is his on the Day of Resurrection.",
+    "The first: the reward for how he fulfilled his master's right in what is obligatory on him.",
+    "The second: the reward for how he fulfilled the right of Allah, exalted be He, in what Allah made obligatory on him.",
+    "Abu Hurayrah -may Allah be pleased with him-, after narrating the hadith, swore by Allah that were it not for «لولا الجهاد في سبيل الله والحج وبرُّ» his mother, he would wish to be an owned slave.",
+    "But what holds him back from that is: striving in the path of Allah;",
+    "because a slave cannot go out to striving except with his master's permission, and his master may refuse him because of his need of him or for fear of his perishing.",
+    "Were it not for the Hajj, he would wish to be an owned slave;",
+    "because a slave cannot go out to the Hajj except with his master's permission, and he may refuse him going to the Hajj because of his need of him.",
+    "Among what holds him back from wishing to be a slave is doing good to his mother and obeying her;",
+    "because obeying the master comes before obeying the mother, and his right is stronger than the mother's right;",
+    "because all the slave's benefits belong to his master, who has full authority over him, and this may hold him back from caring for his mother, doing good to her and obeying her."
+   ],
+   "backTranslation": "The meaning of the hadith: if the slave sets his state right with his master; in that he does what is obligatory on him of obeying his master in what he commands him of good, and fulfils the right of Allah, exalted be He, by doing the obligations and keeping away from what is forbidden, then surely a reward twice is his on the Day of Resurrection. The first: the reward for how he fulfilled his master's right in what is obligatory on him. The second: the reward for how he fulfilled the right of Allah, exalted be He, in what Allah made obligatory on him. Abu Hurayrah -may Allah be pleased with him-, after narrating the hadith, swore by Allah that were it not for «لولا الجهاد في سبيل الله والحج وبرُّ» his mother, he would wish to be an owned slave. But what holds him back from that is: striving in the path of Allah; because a slave cannot go out to striving except with his master's permission, and his master may refuse him because of his need of him or for fear of his perishing. Were it not for the Hajj, he would wish to be an owned slave; because a slave cannot go out to the Hajj except with his master's permission, and he may refuse him going to the Hajj because of his need of him. Among what holds him back from wishing to be a slave is doing good to his mother and obeying her; because obeying the master comes before obeying the mother, and his right is stronger than the mother's right; because all the slave's benefits belong to his master, who has full authority over him, and this may hold him back from caring for his mother, doing good to her and obeying her.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.hajj",
+    "s.qiyamah",
+    "s.ra",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لولا الجهاد في سبيل الله والحج وبرُّ"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3792:benefits",
+   "hadith": "3792",
+   "field": "benefits",
+   "ar": [
+    "مزيد الفضل للعبد الموصوف بتلك الصفة، لما يدخل عليه من مشقة الرق.",
+    "فضيلة الجهاد والحج وبر الوالدين، وخاصة الأم.",
+    "العبد لا جهاد عليه ولا حج، وإن صح ذلك منه.",
+    "الصلاح يشمل إحسان العبد والنصح لسيده."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3792",
+   "sentences": [
+    "Ọla ti o pọ fun ẹru ti a fi iroyin yii ṣe apejuwe rẹ, nitori inira ẹru jijẹ ti o n ba a.",
+    "Ọla jihad, hajj ati ṣiṣe daadaa si awọn obi, ni pataki iya.",
+    "Ko si jihad tabi hajj lori ẹru, bi o tilẹ jẹ pe o pe ti o ba ṣe e.",
+    "Atunṣe ko gbogbo ṣiṣe rere ẹru ati imọran rere rẹ fun oluwa rẹ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Ọla ti o pọ fun ẹru ti a fi iroyin yii ṣe apejuwe rẹ, nitori inira ẹru jijẹ ti o n ba a.",
+    "Ọla jihad, hajj ati ṣiṣe daadaa si awọn obi, ni pataki iya.",
+    "Ko si jihad tabi hajj lori ẹru, bi o tilẹ jẹ pe o pe ti o ba ṣe e.",
+    "Atunṣe ko gbogbo ṣiṣe rere ẹru ati imọran rere rẹ fun oluwa rẹ."
+   ],
+   "backSentences": [
+    "Greater merit for the slave described with this quality, because of the hardship of slavery that befalls him.",
+    "The merit of striving, the Hajj and doing good to parents, especially the mother.",
+    "There is no striving or Hajj due on a slave, though it is valid if he does it.",
+    "Being upright gathers the slave's doing good and his sincere advice to his master."
+   ],
+   "backTranslation": "Greater merit for the slave described with this quality, because of the hardship of slavery that befalls him. The merit of striving, the Hajj and doing good to parents, especially the mother. There is no striving or Hajj due on a slave, though it is valid if he does it. Being upright gathers the slave's doing good and his sincere advice to his master.",
+   "glossaryTerms": [
+    "s.hajj"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3795:sharh",
+   "hadith": "3795",
+   "field": "sharh",
+   "ar": "يشير النبي صلى الله عليه وسلم إلى أن الرؤيا الصالحة هي المبشرات، وهي من آثار النبوة الباقية بعد انقطاع الوحي، ولا يبقى ما يعلم منه ما سيكون إلا الرؤيا الصالحة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3795",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a n tọka si pe alá rere ni awọn iro idunnu naa, o si wa ninu awọn ipa jijẹ Anabi ti o ku lẹyin ti imisi ti dawọ duro, ko si si ohun ti o ku ti a fi n mọ ohun ti yoo ṣẹlẹ ayafi alá rere."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a n tọka si pe alá rere ni awọn iro idunnu naa, o si wa ninu awọn ipa jijẹ Anabi ti o ku lẹyin ti imisi ti dawọ duro, ko si si ohun ti o ku ti a fi n mọ ohun ti yoo ṣẹlẹ ayafi alá rere.",
+   "backSentences": [
+    "The Prophet, may Allah's mercy and honour be upon him, points out that the good dream is the glad tidings, and that it is among the traces of prophethood remaining after revelation stopped, and nothing remains by which what will happen is known except the good dream."
+   ],
+   "backTranslation": "The Prophet, may Allah's mercy and honour be upon him, points out that the good dream is the glad tidings, and that it is among the traces of prophethood remaining after revelation stopped, and nothing remains by which what will happen is known except the good dream.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3795:benefits",
+   "hadith": "3795",
+   "field": "benefits",
+   "ar": [
+    "أن من الرؤى ما هو حق يطلع بها الله المؤمن على ما سيكون من خير وشر. وذكر المبشرات خاصة خرج مخرج الأغلب أو اكتفاء بها عما يقابلها من المنذرات.",
+    "ما يراه العبد في منامه؛ فإما أن يكون رؤيا، وإما أن يكون حلمًا، والأول هو المراد هنا، والثاني من الشيطان.",
+    "الرؤيا لا يراها إلا المؤمن، وقد تُرى له، وهي في كل حال متعلقة به، وهي إكرام من الله لعبده، وهي قليلة في غيره.",
+    "الرؤيا جزء من أجزاء النبوة، بمعنى أن أول نبوة النبي صلى الله عليه وسلم كان يرى الرؤيا فتقع مثل فلق الصبح.",
+    "لا وحي لأحد بعد وفاة النبي -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3795",
+   "sentences": [
+    "Pe ninu awọn alá ni awọn ti o jẹ ododo, ti Ọlọhun fi n fi ohun ti yoo ṣẹlẹ ninu rere ati aburu han olugbagbọ.",
+    "Mimẹnuba awọn iro idunnu nikan wa ni ọna ọpọ igba, tabi lati fi wọn to dipo mimẹnuba ikilọ ti o jẹ idakeji wọn.",
+    "Ohun ti ẹru ba ri ninu oorun rẹ;",
+    "boya ki o jẹ alá rere, tabi ki o jẹ alá ti o ru eniyan loju, akọkọ ni a gbero nibi, ekeji si wa lati ọdọ Èṣù.",
+    "Olugbagbọ nikan ni o n ri alá rere, tabi ki a ri i fun un, ni gbogbo ọna o ni ibaṣepọ pẹlu rẹ, apọnle ni lati ọdọ Ọlọhun fun ẹru Rẹ, o si kere ninu awọn miiran.",
+    "Alá jẹ ipin kan ninu awọn ipin jijẹ Anabi, itumọ eyi ni pe ni ibẹrẹ jijẹ Anabi Anabi ki ikẹ ati ọla Ọlọhun maa ba a, o maa n la alá, yoo si ṣẹlẹ bi imọlẹ owurọ.",
+    "Ko si imisi fun ẹnikẹni lẹyin iku Anabi ki ikẹ ati ọla Ọlọhun maa ba a."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Pe ninu awọn alá ni awọn ti o jẹ ododo, ti Ọlọhun fi n fi ohun ti yoo ṣẹlẹ ninu rere ati aburu han olugbagbọ. Mimẹnuba awọn iro idunnu nikan wa ni ọna ọpọ igba, tabi lati fi wọn to dipo mimẹnuba ikilọ ti o jẹ idakeji wọn.",
+    "Ohun ti ẹru ba ri ninu oorun rẹ; boya ki o jẹ alá rere, tabi ki o jẹ alá ti o ru eniyan loju, akọkọ ni a gbero nibi, ekeji si wa lati ọdọ Èṣù.",
+    "Olugbagbọ nikan ni o n ri alá rere, tabi ki a ri i fun un, ni gbogbo ọna o ni ibaṣepọ pẹlu rẹ, apọnle ni lati ọdọ Ọlọhun fun ẹru Rẹ, o si kere ninu awọn miiran.",
+    "Alá jẹ ipin kan ninu awọn ipin jijẹ Anabi, itumọ eyi ni pe ni ibẹrẹ jijẹ Anabi Anabi ki ikẹ ati ọla Ọlọhun maa ba a, o maa n la alá, yoo si ṣẹlẹ bi imọlẹ owurọ.",
+    "Ko si imisi fun ẹnikẹni lẹyin iku Anabi ki ikẹ ati ọla Ọlọhun maa ba a."
+   ],
+   "backSentences": [
+    "That among dreams are true ones, by which Allah shows the believer what will happen of good and evil.",
+    "Mentioning only the glad tidings is by way of the most frequent case, or to make do with them instead of mentioning the warning that is their opposite.",
+    "What the servant sees in his sleep;",
+    "it is either a good dream or a dream that confuses a person; the first is what is meant here, and the second is from the devil.",
+    "Only the believer sees the good dream, or it is seen for him; in every way it concerns him; it is an honour from Allah to His servant, and it is rare in others.",
+    "The dream is one part of the parts of prophethood, meaning that at the beginning of the prophethood of the Prophet, may Allah's mercy and honour be upon him, he would see dreams, and they would come about like the light of morning.",
+    "There is no revelation for anyone after the death of the Prophet, may Allah's mercy and honour be upon him."
+   ],
+   "backTranslation": "That among dreams are true ones, by which Allah shows the believer what will happen of good and evil. Mentioning only the glad tidings is by way of the most frequent case, or to make do with them instead of mentioning the warning that is their opposite. What the servant sees in his sleep; it is either a good dream or a dream that confuses a person; the first is what is meant here, and the second is from the devil. Only the believer sees the good dream, or it is seen for him; in every way it concerns him; it is an honour from Allah to His servant, and it is rare in others. The dream is one part of the parts of prophethood, meaning that at the beginning of the prophethood of the Prophet, may Allah's mercy and honour be upon him, he would see dreams, and they would come about like the light of morning. There is no revelation for anyone after the death of the Prophet, may Allah's mercy and honour be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.nabi",
+    "s.saw",
+    "s.shaytan"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3850:sharh",
+   "hadith": "3850",
+   "field": "sharh",
+   "ar": "لو كنت أملك من المال مقدار جبل أحد من الذهب الخالص لأنفقته كله في سبيل الله، ولم أبق منه إلا الشيء الذي أحتاج إليه في قضاء الحقوق، وتسديد الديون التي عليّ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3850",
+   "sentences": [
+    "Itumọ ọrọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a ni pe: Ti mo ba ni dukia ti o to iwọn oke Uhud ni wura mimọ, mo ba na gbogbo rẹ loju ọna Ọlọhun, n ko si ni ṣẹku ohunkohun ninu rẹ ayafi ohun ti mo nilo lati san awọn ẹtọ, ati lati san awọn gbese ti o wa lọrun mi."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Itumọ ọrọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a ni pe: Ti mo ba ni dukia ti o to iwọn oke Uhud ni wura mimọ, mo ba na gbogbo rẹ loju ọna Ọlọhun, n ko si ni ṣẹku ohunkohun ninu rẹ ayafi ohun ti mo nilo lati san awọn ẹtọ, ati lati san awọn gbese ti o wa lọrun mi.",
+   "backSentences": [
+    "The meaning of the words of the Prophet, may Allah's mercy and honour be upon him, is: If I had wealth the size of Mount Uhud in pure gold, I would spend all of it in the path of Allah, and I would not leave anything of it except what I need to pay rights, and to pay the debts that are upon me."
+   ],
+   "backTranslation": "The meaning of the words of the Prophet, may Allah's mercy and honour be upon him, is: If I had wealth the size of Mount Uhud in pure gold, I would spend all of it in the path of Allah, and I would not leave anything of it except what I need to pay rights, and to pay the debts that are upon me.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3852:sharh",
+   "hadith": "3852",
+   "field": "sharh",
+   "ar": "بين النبي صلى الله عليه وسلم أن حقيقة الغِنى ليس بكثرة المال، وإنما الغِنى الحقيقي غِنى النفس، فإذا استغنى المرء بما أوتي وقنِع به ورضي ولم يحرص على الازدياد ولا يلحَّ في الطلب، كان من أغنى الناس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3852",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣalaye pe ododo ọrọ kii ṣe pẹlu ọpọ dukia, ọrọ ododo ni ọrọ ẹmi; ti eniyan ba fi ohun ti a fun un to ara rẹ, ti o ni itẹlọrun pẹlu rẹ, ti inu rẹ dun si i, ti ko ni ojukokoro lati fi kun un, ti ko si tẹnumọ bibeere, yoo wa ninu awọn ti o lọrọ julọ ninu eniyan."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣalaye pe ododo ọrọ kii ṣe pẹlu ọpọ dukia, ọrọ ododo ni ọrọ ẹmi; ti eniyan ba fi ohun ti a fun un to ara rẹ, ti o ni itẹlọrun pẹlu rẹ, ti inu rẹ dun si i, ti ko ni ojukokoro lati fi kun un, ti ko si tẹnumọ bibeere, yoo wa ninu awọn ti o lọrọ julọ ninu eniyan.",
+   "backSentences": [
+    "The Prophet, may Allah's mercy and honour be upon him, explained that the reality of richness is not by much wealth; true richness is the richness of the soul; if a person makes do with what he was given, is content with it, pleased with it, not greedy to add to it, and does not insist on asking, he will be among the richest of people."
+   ],
+   "backTranslation": "The Prophet, may Allah's mercy and honour be upon him, explained that the reality of richness is not by much wealth; true richness is the richness of the soul; if a person makes do with what he was given, is content with it, pleased with it, not greedy to add to it, and does not insist on asking, he will be among the richest of people.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3852:benefits",
+   "hadith": "3852",
+   "field": "benefits",
+   "ar": [
+    "فيه بيان حقيقة الغنى.",
+    "الحث على الرضا بما قسمه الله تعالى، وعدم الحرص على الازدياد لغير حاجة والتطلع لما في أيدي الآخرين.",
+    "الغنى النافع الممدوح هو غنى النفس؛ لأنها إذا استغنت عما في أيدي الناس وقنعت بما قسمه الله لها كفت عن المطامع، وحفزت صاحبها إلى معالي الأمور ومكارم الأخلاق."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3852",
+   "sentences": [
+    "Alaye ododo ọrọ wa ninu rẹ.",
+    "Ikiri si itẹlọrun pẹlu ohun ti Ọlọhun ti ọla Rẹ ga pin, ki eniyan ma ni ojukokoro lati fi kun un lai si bukaata, ki o ma si maa wo ohun ti o wa lọwọ awọn ẹlomiran.",
+    "Ọrọ ti o ni anfaani ti a n yin ni ọrọ ẹmi;",
+    "nitori pe ti ẹmi ba rọrọ kuro ninu ohun ti o wa lọwọ awọn eniyan, ti o si ni itẹlọrun pẹlu ohun ti Ọlọhun pin fun un, yoo jinna si ojukokoro, yoo si ti oluwa rẹ si awọn ọrọ giga ati awọn iwa alapọnle."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Alaye ododo ọrọ wa ninu rẹ.",
+    "Ikiri si itẹlọrun pẹlu ohun ti Ọlọhun ti ọla Rẹ ga pin, ki eniyan ma ni ojukokoro lati fi kun un lai si bukaata, ki o ma si maa wo ohun ti o wa lọwọ awọn ẹlomiran.",
+    "Ọrọ ti o ni anfaani ti a n yin ni ọrọ ẹmi; nitori pe ti ẹmi ba rọrọ kuro ninu ohun ti o wa lọwọ awọn eniyan, ti o si ni itẹlọrun pẹlu ohun ti Ọlọhun pin fun un, yoo jinna si ojukokoro, yoo si ti oluwa rẹ si awọn ọrọ giga ati awọn iwa alapọnle."
+   ],
+   "backSentences": [
+    "An explanation of the reality of richness is in it.",
+    "Urging contentment with what Allah, exalted be He, has apportioned, that a person not be greedy to add to it without need, and not keep looking at what is in the hands of others.",
+    "The beneficial, praised richness is the richness of the soul;",
+    "because when the soul is free of need of what is in people's hands and content with what Allah apportioned it, it keeps far from greed and pushes its owner to lofty matters and noble character."
+   ],
+   "backTranslation": "An explanation of the reality of richness is in it. Urging contentment with what Allah, exalted be He, has apportioned, that a person not be greedy to add to it without need, and not keep looking at what is in the hands of others. The beneficial, praised richness is the richness of the soul; because when the soul is free of need of what is in people's hands and content with what Allah apportioned it, it keeps far from greed and pushes its owner to lofty matters and noble character.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -16977,6 +17278,10 @@
   {
    "id": "3762:benefits",
    "reason": "Benefits 6 and 7 discuss the wording of other narrations of this hadith («جاء في بعض الروايات بدلًا من (أو) جاء (و)», and al-Qari on «فلا منافاة بين الروايتين»), the variant «و» given in round brackets, a reading in no HadeethEnc Arabic text of our data: words of a narration with no number here, which cannot be kept by keptMore nor translated without translating a hadith's wording (CLAUDE.md §1); decision 37: left out, as ta (opus7). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3850:benefits",
+   "reason": "Benefit 4 gives, unquoted, «فقد كان ينفق إنفاق من لا يخشى الفقر», the words of HadeethEnc 3885 («فإن محمدا يعطي عطاء من لا يخشى الفقر») with one word changed; the checker gives no note (under its run threshold), and no tool keeps another hadith it did not find (the blind spot of 3703:benefits, left out in yo and ta in opus7 for the same words; ta left this row out in opus8): translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
