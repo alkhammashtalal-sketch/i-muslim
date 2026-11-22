@@ -6200,6 +6200,358 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3177:sharh",
+   "hadith": "3177",
+   "field": "sharh",
+   "ar": "قرأ النبي صلى الله عليه وسلم بسورة التين والزيتون في الركعة الأولى في صلاة العِشاء؛ لأنه كان في سفر، والسفر يراعى فيه التخفيف والتسهيل؛ لمشقته وعنائه، ومع كون النبي صلى الله عليه وسلم مسافرًا، فإنه لم يترك ما يبعث على الخشوع وإحضار القلب عند سماع القرآن، وهو تحسين الصوت في قراءة الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3177",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் இஷா தொழுகையின் முதல் ரக்அத்தில் அத்தீன் அத்தியாயத்தை ஓதினார்கள்;",
+    "ஏனெனில் அவர்கள் பயணத்தில் இருந்தார்கள், பயணத்தில் இலகுவாக்குதலும் எளிதாக்குதலும் கவனிக்கப்படும்;",
+    "அதன் சிரமம் மற்றும் களைப்பின் காரணமாக; நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் பயணியாக இருந்தபோதிலும், குர்ஆனைக் கேட்கும்போது உள்ளச்சத்தையும் உள்ளத்தின் பிரசன்னத்தையும் ஏற்படுத்துவதை அவர்கள் விடவில்லை; அதுவே தொழுகையின் ஓதலில் குரலை அழகுபடுத்துவதாகும்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் இஷா தொழுகையின் முதல் ரக்அத்தில் அத்தீன் அத்தியாயத்தை ஓதினார்கள்; ஏனெனில் அவர்கள் பயணத்தில் இருந்தார்கள், பயணத்தில் இலகுவாக்குதலும் எளிதாக்குதலும் கவனிக்கப்படும்; அதன் சிரமம் மற்றும் களைப்பின் காரணமாக; நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் பயணியாக இருந்தபோதிலும், குர்ஆனைக் கேட்கும்போது உள்ளச்சத்தையும் உள்ளத்தின் பிரசன்னத்தையும் ஏற்படுத்துவதை அவர்கள் விடவில்லை; அதுவே தொழுகையின் ஓதலில் குரலை அழகுபடுத்துவதாகும்.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, recited Surat al-Tin in the first rak'ah of the Isha prayer;",
+    "because he was on a journey, and on a journey lightening and easing are observed;",
+    "because of its hardship and toil; and although the Prophet, peace and blessings of Allah be upon him, was travelling, he did not leave what brings about humility and presence of heart on hearing the Quran, which is beautifying the voice in the recitation of the prayer."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, recited Surat al-Tin in the first rak'ah of the Isha prayer; because he was on a journey, and on a journey lightening and easing are observed; because of its hardship and toil; and although the Prophet, peace and blessings of Allah be upon him, was travelling, he did not leave what brings about humility and presence of heart on hearing the Quran, which is beautifying the voice in the recitation of the prayer.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.quran",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3177:benefits",
+   "hadith": "3177",
+   "field": "benefits",
+   "ar": [
+    "جواز قراءة قصار المُفَصَّل في صلاة العشاء.",
+    "أن الأحسن تخفيف الصلاة في السفر، ومراعاة حال المسافرين، ولو كان عند الإمام رغبة في التطويل.",
+    "استحباب تحسين الصوت في القراءة، ومن ذلك القراءة في الصلاة؛ لأنه يبعث على الخشوع والحضور.",
+    "الجهر في صلاة العشاء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3177",
+   "sentences": [
+    "இஷா தொழுகையில் முஃபஸ்ஸலின் சிறிய அத்தியாயங்களை ஓதுவது ஆகுமானது.",
+    "பயணத்தில் தொழுகையைச் சுருக்குவதும் பயணிகளின் நிலையைக் கவனிப்பதும் சிறந்தது, இமாமுக்கு நீட்ட விருப்பம் இருந்தாலும்.",
+    "ஓதலில் குரலை அழகுபடுத்துவது விரும்பத்தக்கது, அதில் தொழுகையில் ஓதுவதும் அடங்கும்;",
+    "ஏனெனில் அது உள்ளச்சத்தையும் பிரசன்னத்தையும் ஏற்படுத்தும்.",
+    "இஷா தொழுகையில் சப்தமிட்டு ஓதுவது."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "text": [
+    "இஷா தொழுகையில் முஃபஸ்ஸலின் சிறிய அத்தியாயங்களை ஓதுவது ஆகுமானது.",
+    "பயணத்தில் தொழுகையைச் சுருக்குவதும் பயணிகளின் நிலையைக் கவனிப்பதும் சிறந்தது, இமாமுக்கு நீட்ட விருப்பம் இருந்தாலும்.",
+    "ஓதலில் குரலை அழகுபடுத்துவது விரும்பத்தக்கது, அதில் தொழுகையில் ஓதுவதும் அடங்கும்; ஏனெனில் அது உள்ளச்சத்தையும் பிரசன்னத்தையும் ஏற்படுத்தும்.",
+    "இஷா தொழுகையில் சப்தமிட்டு ஓதுவது."
+   ],
+   "backSentences": [
+    "The permissibility of reciting the short suras of the Mufassal in the Isha prayer.",
+    "That it is better to lighten the prayer on a journey and to consider the state of the travellers, even if the imam wishes to lengthen.",
+    "The recommendation of beautifying the voice in recitation, and of that is the recitation in prayer;",
+    "for it brings about humility and presence of heart.",
+    "Reciting aloud in the Isha prayer."
+   ],
+   "backTranslation": "The permissibility of reciting the short suras of the Mufassal in the Isha prayer. That it is better to lighten the prayer on a journey and to consider the state of the travellers, even if the imam wishes to lengthen. The recommendation of beautifying the voice in recitation, and of that is the recitation in prayer; for it brings about humility and presence of heart. Reciting aloud in the Isha prayer.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3180:sharh",
+   "hadith": "3180",
+   "field": "sharh",
+   "ar": "بينما كان رجل من الصحابة واقفاً في عرفة على راحلته في حجة الوداع محرمًا إذ وقع منها، فانكسرت عنقه فمات؛ فأمرهم النبي صلى الله عليه وسلم أن يغسلوه كغيره من سائر الموتى، بماء، وسدر، ويكفنوه في إزاره وردائه، اللذين أحرم بهما.\nوبما أنه محرم بالحج وآثار العبادة باقية عليه، فقد نهاهم النبي صلى الله عليه وسلم أن يُطيبوه وأن يغطوا رأسه،\nوذكر لهم الحكمة في ذلك؛ وهي أنه يبعثه الله على ما مات عليه، وهو التلبية التي هي شعار الحج.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "நபித்தோழர்களில் ஒருவர் விடைபெறும் ஹஜ்ஜில் இஹ்ராம் அணிந்தவராக அரஃபாவில் தமது வாகனத்தின் மீது நின்றுகொண்டிருந்தபோது, அதிலிருந்து விழுந்தார், அவரது கழுத்து முறிந்து இறந்தார்;",
+    "அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம், மற்ற எல்லா இறந்தவர்களைப் போலவே அவரைக் குளிப்பாட்டுமாறு அவர்களுக்குக் கட்டளையிட்டார்கள், «بماء، وسدر، ويكفنوه» அவர் இஹ்ராம் அணிந்த கீழாடையிலும் மேலாடையிலும்.",
+    "அவர் ஹஜ்ஜுக்காக இஹ்ராம் அணிந்திருந்ததாலும் வணக்கத்தின் அடையாளங்கள் அவர் மீது இருந்ததாலும், அவருக்கு நறுமணம் பூசுவதையும் அவரது தலையை மூடுவதையும் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுக்குத் தடுத்தார்கள்,",
+    "அதிலுள்ள ஞானத்தையும் அவர்களுக்குக் கூறினார்கள்;",
+    "அது, அவர் எதில் இறந்தாரோ அதிலேயே அல்லாஹ் அவரை எழுப்புவான் என்பதாகும்; அது ஹஜ்ஜின் அடையாளமான தல்பியா ஆகும்."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "நபித்தோழர்களில் ஒருவர் விடைபெறும் ஹஜ்ஜில் இஹ்ராம் அணிந்தவராக அரஃபாவில் தமது வாகனத்தின் மீது நின்றுகொண்டிருந்தபோது, அதிலிருந்து விழுந்தார், அவரது கழுத்து முறிந்து இறந்தார்; அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம், மற்ற எல்லா இறந்தவர்களைப் போலவே அவரைக் குளிப்பாட்டுமாறு அவர்களுக்குக் கட்டளையிட்டார்கள், «بماء، وسدر، ويكفنوه» அவர் இஹ்ராம் அணிந்த கீழாடையிலும் மேலாடையிலும்.\n\nஅவர் ஹஜ்ஜுக்காக இஹ்ராம் அணிந்திருந்ததாலும் வணக்கத்தின் அடையாளங்கள் அவர் மீது இருந்ததாலும், அவருக்கு நறுமணம் பூசுவதையும் அவரது தலையை மூடுவதையும் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுக்குத் தடுத்தார்கள்,\n\nஅதிலுள்ள ஞானத்தையும் அவர்களுக்குக் கூறினார்கள்; அது, அவர் எதில் இறந்தாரோ அதிலேயே அல்லாஹ் அவரை எழுப்புவான் என்பதாகும்; அது ஹஜ்ஜின் அடையாளமான தல்பியா ஆகும்.",
+   "backSentences": [
+    "While a man of the Companions was standing at Arafah on his mount in the Farewell Hajj, in ihram, he fell from it, and his neck broke and he died;",
+    "so the Prophet, peace and blessings of Allah be upon him, commanded them to wash him like all the other dead, «بماء، وسدر، ويكفنوه» in his lower and upper garments in which he had entered ihram.",
+    "And since he was in ihram for Hajj and the traces of the worship remained on him, the Prophet, peace and blessings of Allah be upon him, forbade them to perfume him and to cover his head,",
+    "And he mentioned to them the wisdom in that;",
+    "which is that Allah will raise him on what he died on, which is the Talbiyah, the emblem of Hajj."
+   ],
+   "backTranslation": "While a man of the Companions was standing at Arafah on his mount in the Farewell Hajj, in ihram, he fell from it, and his neck broke and he died; so the Prophet, peace and blessings of Allah be upon him, commanded them to wash him like all the other dead, «بماء، وسدر، ويكفنوه» in his lower and upper garments in which he had entered ihram. And since he was in ihram for Hajj and the traces of the worship remained on him, the Prophet, peace and blessings of Allah be upon him, forbade them to perfume him and to cover his head, And he mentioned to them the wisdom in that; which is that Allah will raise him on what he died on, which is the Talbiyah, the emblem of Hajj.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.hajj",
+    "s.ibadah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "بماء، وسدر، ويكفنوه"
+   ],
+   "keptMore": [
+    {
+     "ar": "بماء، وسدر، ويكفنوه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3180:benefits",
+   "hadith": "3180",
+   "field": "benefits",
+   "ar": [
+    "وجوب تغسيل الميت، وأنه فرض كفاية.",
+    "جواز اغتسال المحرم، كما ثبت ذلك في حديث أبي أيوب أيضًا.",
+    "الاعتناء بنظافة الميت وتنقيته، إذ أمرهم أن يجعلوا مع الماء سدراً.",
+    "أن تغير الماء بالطاهرات، لا يخرج الماء عن كونه مطهرا لغيره.",
+    "وجوب تكفين الميت، وأن الكفن مقدم على حق الغريم، والوصيِّ، والوارث.",
+    "مشروعية تكفين المحرم بثوبي إحرامه.",
+    "جواز الاقتصار في الكفن على الإزار والرداء، وبهذا يعلم أنه يكفي للميت لفافة واحدة.",
+    "تحريم الطيب على المحرم: حيًّا أو ميتًا، ذكرا أو أنثى.",
+    "مشروعية تحنيط الميت غير المحرم.",
+    "أن المحرم غير ممنوع من مباشرة الأشياء التي ليس فيها طيب: كالسِّدْرِ، والأشنان، والصابون غير المطيّب، ونحوها.",
+    "تحريم تغطية رأس الميت المحرم، والوجه للأنثى ما لم يكن بحضرة رجال أجانب عنها.",
+    "فضل من مات محرماً، وأن عمله لا ينقطع إلى يوم القيامة، حين يبعث عليه.",
+    "أن من شرع في عمل صالح -من طلب علم أو جهاد، أو غيرهما ومن نيته أن يكمله، فمات قبل ذلك- بلغت نيته الطيبة، وجرى عليه ثمرته إلى يوم القيامة.",
+    "المحرم إذا مات لا يكمل عنه بقية نسكه ولو كان فرضا.",
+    "حسن تعليم النبي -صلى الله عليه وسلم- حيث يقرن الحكم بعلته؛ ليزداد الاطمئنان إليه، ويعرف به سمو الشريعة، وموافقتها للحكمة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "இறந்தவரைக் குளிப்பாட்டுவது கடமை, அது ஃபர்ளு கிஃபாயா ஆகும்.",
+    "இஹ்ராம் அணிந்தவர் குளிப்பது ஆகுமானது, அபூ அய்யூபின் ஹதீஸிலும் அது உறுதிப்பட்டுள்ளது போல.",
+    "இறந்தவரின் தூய்மையிலும் சுத்தத்திலும் கவனம்; ஏனெனில் தண்ணீருடன் இலந்தை இலையைச் சேர்க்குமாறு அவர்களுக்குக் கட்டளையிட்டார்கள்.",
+    "தூய பொருட்களால் தண்ணீர் மாறுவது, மற்றவற்றைத் தூய்மைப்படுத்தும் தன்மையிலிருந்து தண்ணீரை வெளியேற்றாது.",
+    "இறந்தவருக்குக் கஃபனிடுவது கடமை, கஃபன் கடன் கொடுத்தவர், வஸிய்யத் நிறைவேற்றுபவர், வாரிசு ஆகியோரின் உரிமையை விட முற்படுத்தப்படும்.",
+    "இஹ்ராம் அணிந்தவரை அவரது இரண்டு இஹ்ராம் ஆடைகளில் கஃபனிடுவது மார்க்கமாக்கப்பட்டது.",
+    "கஃபனில் கீழாடையையும் மேலாடையையும் மட்டும் போதுமாக்குவது ஆகுமானது; இதன் மூலம் இறந்தவருக்கு ஒரு சுற்றுத்துணி போதும் என்று அறியப்படுகிறது.",
+    "இஹ்ராம் அணிந்தவருக்கு நறுமணம் ஹராம்: உயிருடன் இருந்தாலும் இறந்தாலும், ஆணாக இருந்தாலும் பெண்ணாக இருந்தாலும்.",
+    "இஹ்ராம் அணியாத இறந்தவருக்கு நறுமணம் பூசுவது மார்க்கமாக்கப்பட்டது.",
+    "நறுமணம் இல்லாத பொருட்களைத் தொடுவதிலிருந்து இஹ்ராம் அணிந்தவர் தடுக்கப்படவில்லை: இலந்தை இலை, உஷ்னான், நறுமணமற்ற சோப்பு போன்றவை.",
+    "இஹ்ராம் அணிந்த நிலையில் இறந்தவரின் தலையை மூடுவது ஹராம், பெண்ணுக்கு முகத்தையும்; அந்நிய ஆண்கள் முன்னிலையில் இல்லாதவரை.",
+    "இஹ்ராம் அணிந்த நிலையில் இறந்தவரின் சிறப்பு; மறுமை நாள் வரை அவரது செயல் துண்டிக்கப்படாது, அதன் மீது அவர் எழுப்பப்படும்போது.",
+    "ஒரு நற்செயலைத் தொடங்கியவர் -கல்வி தேடுதல் அல்லது ஜிஹாத் அல்லது வேறு ஏதாவது, அதை நிறைவு செய்யும் எண்ணத்துடன், அதற்கு முன் இறந்துவிட்டால்- அவரது நல்ல எண்ணம் இலக்கை அடையும், மறுமை நாள் வரை அதன் பலன் அவருக்குத் தொடரும்.",
+    "இஹ்ராம் அணிந்தவர் இறந்தால், அது கடமையாக இருந்தாலும், அவரது மீதமுள்ள கிரியைகள் அவருக்காக நிறைவு செய்யப்படாது.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் சிறந்த கற்பித்தல்; அவர்கள் சட்டத்தை அதன் காரணத்துடன் இணைக்கிறார்கள்;",
+    "அதன் மீதான மன அமைதி அதிகரிக்கவும், அதன் மூலம் ஷரீஆவின் உயர்வும் ஞானத்துடன் அதன் இணக்கமும் அறியப்படவும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "text": [
+    "இறந்தவரைக் குளிப்பாட்டுவது கடமை, அது ஃபர்ளு கிஃபாயா ஆகும்.",
+    "இஹ்ராம் அணிந்தவர் குளிப்பது ஆகுமானது, அபூ அய்யூபின் ஹதீஸிலும் அது உறுதிப்பட்டுள்ளது போல.",
+    "இறந்தவரின் தூய்மையிலும் சுத்தத்திலும் கவனம்; ஏனெனில் தண்ணீருடன் இலந்தை இலையைச் சேர்க்குமாறு அவர்களுக்குக் கட்டளையிட்டார்கள்.",
+    "தூய பொருட்களால் தண்ணீர் மாறுவது, மற்றவற்றைத் தூய்மைப்படுத்தும் தன்மையிலிருந்து தண்ணீரை வெளியேற்றாது.",
+    "இறந்தவருக்குக் கஃபனிடுவது கடமை, கஃபன் கடன் கொடுத்தவர், வஸிய்யத் நிறைவேற்றுபவர், வாரிசு ஆகியோரின் உரிமையை விட முற்படுத்தப்படும்.",
+    "இஹ்ராம் அணிந்தவரை அவரது இரண்டு இஹ்ராம் ஆடைகளில் கஃபனிடுவது மார்க்கமாக்கப்பட்டது.",
+    "கஃபனில் கீழாடையையும் மேலாடையையும் மட்டும் போதுமாக்குவது ஆகுமானது; இதன் மூலம் இறந்தவருக்கு ஒரு சுற்றுத்துணி போதும் என்று அறியப்படுகிறது.",
+    "இஹ்ராம் அணிந்தவருக்கு நறுமணம் ஹராம்: உயிருடன் இருந்தாலும் இறந்தாலும், ஆணாக இருந்தாலும் பெண்ணாக இருந்தாலும்.",
+    "இஹ்ராம் அணியாத இறந்தவருக்கு நறுமணம் பூசுவது மார்க்கமாக்கப்பட்டது.",
+    "நறுமணம் இல்லாத பொருட்களைத் தொடுவதிலிருந்து இஹ்ராம் அணிந்தவர் தடுக்கப்படவில்லை: இலந்தை இலை, உஷ்னான், நறுமணமற்ற சோப்பு போன்றவை.",
+    "இஹ்ராம் அணிந்த நிலையில் இறந்தவரின் தலையை மூடுவது ஹராம், பெண்ணுக்கு முகத்தையும்; அந்நிய ஆண்கள் முன்னிலையில் இல்லாதவரை.",
+    "இஹ்ராம் அணிந்த நிலையில் இறந்தவரின் சிறப்பு; மறுமை நாள் வரை அவரது செயல் துண்டிக்கப்படாது, அதன் மீது அவர் எழுப்பப்படும்போது.",
+    "ஒரு நற்செயலைத் தொடங்கியவர் -கல்வி தேடுதல் அல்லது ஜிஹாத் அல்லது வேறு ஏதாவது, அதை நிறைவு செய்யும் எண்ணத்துடன், அதற்கு முன் இறந்துவிட்டால்- அவரது நல்ல எண்ணம் இலக்கை அடையும், மறுமை நாள் வரை அதன் பலன் அவருக்குத் தொடரும்.",
+    "இஹ்ராம் அணிந்தவர் இறந்தால், அது கடமையாக இருந்தாலும், அவரது மீதமுள்ள கிரியைகள் அவருக்காக நிறைவு செய்யப்படாது.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் சிறந்த கற்பித்தல்; அவர்கள் சட்டத்தை அதன் காரணத்துடன் இணைக்கிறார்கள்; அதன் மீதான மன அமைதி அதிகரிக்கவும், அதன் மூலம் ஷரீஆவின் உயர்வும் ஞானத்துடன் அதன் இணக்கமும் அறியப்படவும்."
+   ],
+   "backSentences": [
+    "The obligation of washing the dead, and that it is a communal obligation.",
+    "The permissibility of the muhrim washing himself, as it is also established in the hadith of Abu Ayyub.",
+    "Care for the cleanliness and purification of the dead, since he commanded them to put lote-tree leaves with the water.",
+    "That the change of water by pure things does not take the water out of being purifying for other things.",
+    "The obligation of shrouding the dead, and that the shroud comes before the right of the creditor, the executor and the heir.",
+    "The legitimacy of shrouding the muhrim in his two garments of ihram.",
+    "The permissibility of limiting the shroud to the lower and upper garment, and by this it is known that one wrapping is enough for the dead.",
+    "The prohibition of perfume for the muhrim, alive or dead, male or female.",
+    "The legitimacy of perfuming the dead who is not in ihram.",
+    "That the muhrim is not forbidden from touching things in which there is no perfume, such as lote-tree leaves, potash, unscented soap and the like.",
+    "The prohibition of covering the head of the dead muhrim, and the face for the woman, as long as she is not in the presence of men who are strangers to her.",
+    "The merit of one who dies in ihram, and that his deed is not cut off until the Day of Resurrection, when he is raised upon it.",
+    "That whoever starts a righteous deed - seeking knowledge or jihad or other than these, intending to complete it, and dies before that - his good intention reaches its goal, and its fruit continues for him until the Day of Resurrection.",
+    "The muhrim, if he dies, does not have the rest of his rites completed for him, even if it was obligatory.",
+    "The good teaching of the Prophet, peace and blessings of Allah be upon him, as he joins the ruling with its reason;",
+    "so that reassurance in it increases, and by it the loftiness of the Shariah and its agreement with wisdom are known."
+   ],
+   "backTranslation": "The obligation of washing the dead, and that it is a communal obligation. The permissibility of the muhrim washing himself, as it is also established in the hadith of Abu Ayyub. Care for the cleanliness and purification of the dead, since he commanded them to put lote-tree leaves with the water. That the change of water by pure things does not take the water out of being purifying for other things. The obligation of shrouding the dead, and that the shroud comes before the right of the creditor, the executor and the heir. The legitimacy of shrouding the muhrim in his two garments of ihram. The permissibility of limiting the shroud to the lower and upper garment, and by this it is known that one wrapping is enough for the dead. The prohibition of perfume for the muhrim, alive or dead, male or female. The legitimacy of perfuming the dead who is not in ihram. That the muhrim is not forbidden from touching things in which there is no perfume, such as lote-tree leaves, potash, unscented soap and the like. The prohibition of covering the head of the dead muhrim, and the face for the woman, as long as she is not in the presence of men who are strangers to her. The merit of one who dies in ihram, and that his deed is not cut off until the Day of Resurrection, when he is raised upon it. That whoever starts a righteous deed - seeking knowledge or jihad or other than these, intending to complete it, and dies before that - his good intention reaches its goal, and its fruit continues for him until the Day of Resurrection. The muhrim, if he dies, does not have the rest of his rites completed for him, even if it was obligatory. The good teaching of the Prophet, peace and blessings of Allah be upon him, as he joins the ruling with its reason; so that reassurance in it increases, and by it the loftiness of the Shariah and its agreement with wisdom are known.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3184:sharh",
+   "hadith": "3184",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم في الحديث أنه اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ، وذلك لأن الفقراء ليس عندهم ما يطغيهم، فهم متمسكنون خاضعون، ولهذا من تأمل الآيات؛ وجد أن الذين يكذبون الرسل هم الملأ الأشراف والأغنياء، وأن المستضعفين هم الذين يتبعون الرسل، فلهذا كانوا أكثر أهل الجنة.\nوالحديث لا يوجب فضل كل فقير على كل غني، وإنما معناه الفقراء في الجنة أكثر من الأغنياء فأخبر عن ذلك، وليس الفقر أدخلهم الجنة، وإن كان خفف من حسابهم، إنما دخلوا بصلاحهم معه، فالفقير إذا لم يكن صالحاً لا يفضل.\nكما أخبر صلى الله عليه وسلم أنه اطَّلَع في النار فرأى أكثرَ أهلِها النساء؛ وذلك لقيامهن بعادات سيئة تغلب على طباعهن، وتتعلق بهن، من ذلك كُفران العشير وكثرة اللعن.\nفالواجب عليهن أن يحافظن على أمر الدين ليسلمن من النار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3184",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் இந்த ஹதீஸில் அறிவிக்கிறார்கள், அவர்கள் «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ»; அதற்குக் காரணம், ஏழைகளிடம் அவர்களை வரம்பு மீறச் செய்யும் எதுவும் இல்லை, எனவே அவர்கள் பணிவுள்ளவர்களாகவும் அடிபணிந்தவர்களாகவும் இருக்கிறார்கள்; இதனால் வசனங்களைச் சிந்திப்பவர்",
+    "தூதர்களைப் பொய்ப்பிப்பவர்கள் தலைவர்களும் பிரமுகர்களும் செல்வந்தர்களும்தான் என்பதையும், பலவீனர்களே தூதர்களைப் பின்பற்றுபவர்கள் என்பதையும் காண்பார்; எனவே அவர்கள் சுவர்க்கம் செல்வோரில் பெரும்பாலோர் ஆனார்கள்.",
+    "ஒவ்வொரு ஏழையும் ஒவ்வொரு செல்வந்தரை விடச் சிறந்தவர் என்று ஹதீஸ் கட்டாயப்படுத்தவில்லை; சுவர்க்கம் சென்ற ஏழைகள் செல்வந்தர்களை விட அதிகம் என்பதே அதன் பொருள், அதைப் பற்றி அவர்கள் அறிவித்தார்கள்; வறுமை அவர்களைச் சுவர்க்கம் நுழைவிக்கவில்லை, அது அவர்களின் விசாரணையை இலகுவாக்கியிருந்தாலும்; அதனுடன் இருந்த அவர்களின் நல்லொழுக்கத்தால் மட்டுமே நுழைந்தார்கள்; எனவே ஏழை நல்லவராக இல்லாவிட்டால் சிறப்புப் பெறமாட்டார்.",
+    "அவ்வாறே அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் அறிவித்தார்கள், அவர்கள் «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»;",
+    "அவர்களின் இயல்புகளை மிகைத்து அவர்களுடன் ஒட்டிக்கொள்ளும் தீய பழக்கங்களை அவர்கள் செய்வதே இதற்குக் காரணம்; அவற்றில் கணவனுக்கு நன்றி கெடுவதும் அதிகம் சபிப்பதும் அடங்கும்.",
+    "எனவே நரகத்திலிருந்து தப்புவதற்காக மார்க்க விஷயத்தைப் பேணுவது அவர்கள் மீது கடமை."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "text": "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் இந்த ஹதீஸில் அறிவிக்கிறார்கள், அவர்கள் «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ»; அதற்குக் காரணம், ஏழைகளிடம் அவர்களை வரம்பு மீறச் செய்யும் எதுவும் இல்லை, எனவே அவர்கள் பணிவுள்ளவர்களாகவும் அடிபணிந்தவர்களாகவும் இருக்கிறார்கள்; இதனால் வசனங்களைச் சிந்திப்பவர் தூதர்களைப் பொய்ப்பிப்பவர்கள் தலைவர்களும் பிரமுகர்களும் செல்வந்தர்களும்தான் என்பதையும், பலவீனர்களே தூதர்களைப் பின்பற்றுபவர்கள் என்பதையும் காண்பார்; எனவே அவர்கள் சுவர்க்கம் செல்வோரில் பெரும்பாலோர் ஆனார்கள்.\n\nஒவ்வொரு ஏழையும் ஒவ்வொரு செல்வந்தரை விடச் சிறந்தவர் என்று ஹதீஸ் கட்டாயப்படுத்தவில்லை; சுவர்க்கம் சென்ற ஏழைகள் செல்வந்தர்களை விட அதிகம் என்பதே அதன் பொருள், அதைப் பற்றி அவர்கள் அறிவித்தார்கள்; வறுமை அவர்களைச் சுவர்க்கம் நுழைவிக்கவில்லை, அது அவர்களின் விசாரணையை இலகுவாக்கியிருந்தாலும்; அதனுடன் இருந்த அவர்களின் நல்லொழுக்கத்தால் மட்டுமே நுழைந்தார்கள்; எனவே ஏழை நல்லவராக இல்லாவிட்டால் சிறப்புப் பெறமாட்டார்.\n\nஅவ்வாறே அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் அறிவித்தார்கள், அவர்கள் «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»; அவர்களின் இயல்புகளை மிகைத்து அவர்களுடன் ஒட்டிக்கொள்ளும் தீய பழக்கங்களை அவர்கள் செய்வதே இதற்குக் காரணம்; அவற்றில் கணவனுக்கு நன்றி கெடுவதும் அதிகம் சபிப்பதும் அடங்கும்.\n\nஎனவே நரகத்திலிருந்து தப்புவதற்காக மார்க்க விஷயத்தைப் பேணுவது அவர்கள் மீது கடமை.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells in the hadith that he «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ», and that is because the poor have nothing that makes them transgress, so they are humble and submissive; and for this, whoever reflects on the ayat",
+    "finds that those who deny the messengers are the chiefs, the nobles and the rich, and that the weak are those who follow the messengers, and for this they were most of the people of Paradise.",
+    "And the hadith does not make every poor person better than every rich person; its meaning is only that the poor in Paradise are more than the rich, so he told of that; and it is not poverty that brought them into Paradise, even if it lightened their reckoning; they entered only by their righteousness with it, so the poor person, if he is not righteous, is not preferred.",
+    "As he, peace and blessings of Allah be upon him, told that he «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»;",
+    "and that is because of their keeping to bad habits that overcome their natures and cling to them, among them ingratitude to the husband and much cursing.",
+    "So it is obligatory on them to guard the matter of the religion so that they may be safe from the Fire."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells in the hadith that he «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ», and that is because the poor have nothing that makes them transgress, so they are humble and submissive; and for this, whoever reflects on the ayat finds that those who deny the messengers are the chiefs, the nobles and the rich, and that the weak are those who follow the messengers, and for this they were most of the people of Paradise. And the hadith does not make every poor person better than every rich person; its meaning is only that the poor in Paradise are more than the rich, so he told of that; and it is not poverty that brought them into Paradise, even if it lightened their reckoning; they entered only by their righteousness with it, so the poor person, if he is not righteous, is not preferred. As he, peace and blessings of Allah be upon him, told that he «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»; and that is because of their keeping to bad habits that overcome their natures and cling to them, among them ingratitude to the husband and much cursing. So it is obligatory on them to guard the matter of the religion so that they may be safe from the Fire.",
+   "glossaryTerms": [
+    "s.jannah",
+    "s.nabi",
+    "s.nar",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ",
+    "اطَّلَع في النار فرأى أكثرَ أهلِها النساء"
+   ],
+   "keptMore": [
+    {
+     "ar": "اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ",
+     "why": "sentence"
+    },
+    {
+     "ar": "اطَّلَع في النار فرأى أكثرَ أهلِها النساء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3184:benefits",
+   "hadith": "3184",
+   "field": "benefits",
+   "ar": [
+    "أن الفقراء في الجنة أكثر من الأغنياء, والفقير لم يدخل الجنة بسبب فقره, وإنما دخلها بعمله الصالح.",
+    "التحريض على ترك التوسع في الدنيا والاستزادة من متاعها.",
+    "تحريض النساء على المحافظة على أمر الدين ليسلمن من النار, والإخبار بأنهن أكثر أهل النار.",
+    "أن الجنة والنار مخلوقتان موجودتان.",
+    "أن من أساليب الدعوة: الترهيب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3184",
+   "sentences": [
+    "சுவர்க்கம் சென்றோரில் ஏழைகள் செல்வந்தர்களை விட அதிகம்; ஏழை தன் வறுமையின் காரணமாகச் சுவர்க்கம் நுழையவில்லை, மாறாகத் தன் நற்செயலால் நுழைந்தார்.",
+    "உலக வாழ்வில் விசாலத்தையும் அதன் இன்பங்களை அதிகரிப்பதையும் விட்டுவிடத் தூண்டுதல்.",
+    "நரகத்திலிருந்து தப்புவதற்காக மார்க்க விஷயத்தைப் பேணுமாறு பெண்களைத் தூண்டுதல், நரகவாசிகளில் பெரும்பாலோர் அவர்களே என்று அறிவித்தல்.",
+    "சுவர்க்கம், நரகம் ஆகிய இரண்டும் படைக்கப்பட்டவை, இப்போது உள்ளவை.",
+    "அழைப்புப் பணியின் வழிமுறைகளில் ஒன்று: அச்சுறுத்தல்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "சுவர்க்கம் சென்றோரில் ஏழைகள் செல்வந்தர்களை விட அதிகம்; ஏழை தன் வறுமையின் காரணமாகச் சுவர்க்கம் நுழையவில்லை, மாறாகத் தன் நற்செயலால் நுழைந்தார்.",
+    "உலக வாழ்வில் விசாலத்தையும் அதன் இன்பங்களை அதிகரிப்பதையும் விட்டுவிடத் தூண்டுதல்.",
+    "நரகத்திலிருந்து தப்புவதற்காக மார்க்க விஷயத்தைப் பேணுமாறு பெண்களைத் தூண்டுதல், நரகவாசிகளில் பெரும்பாலோர் அவர்களே என்று அறிவித்தல்.",
+    "சுவர்க்கம், நரகம் ஆகிய இரண்டும் படைக்கப்பட்டவை, இப்போது உள்ளவை.",
+    "அழைப்புப் பணியின் வழிமுறைகளில் ஒன்று: அச்சுறுத்தல்."
+   ],
+   "backSentences": [
+    "That the poor in Paradise are more than the rich, and the poor person did not enter Paradise because of his poverty, but entered it by his righteous deed.",
+    "Urging to leave expanding in this world and seeking more of its enjoyment.",
+    "Urging women to guard the matter of the religion so that they may be safe from the Fire, and telling that they are most of the people of the Fire.",
+    "That Paradise and the Fire are created and exist.",
+    "That among the methods of the call is warning."
+   ],
+   "backTranslation": "That the poor in Paradise are more than the rich, and the poor person did not enter Paradise because of his poverty, but entered it by his righteous deed. Urging to leave expanding in this world and seeking more of its enjoyment. Urging women to guard the matter of the religion so that they may be safe from the Fire, and telling that they are most of the people of the Fire. That Paradise and the Fire are created and exist. That among the methods of the call is warning.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.jannah",
+    "s.nar"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
