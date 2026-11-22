@@ -6063,6 +6063,387 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:2:260",
+   "ar": "واذكر -أيها الرسول- طلب إبراهيم من ربه أن يريه كيفية البعث، فقال الله له: أَوَلم تؤمن؟ قال: بلى، ولكن أطلب ذلك لأزداد يقينًا على يقيني، قال: فخذ أربعة من الطير فاضممهن إليك واذبحهن وقطعهن، ثم اجعل على كل جبل منهن جزءًا، ثم نادِهن يأتينك مسرعات. فنادى إبراهيم عليه السلام، فإذا كل جزء يعود إلى موضعه، وإذا بها تأتي مسرعة. واعلم أن الله عزيز لا يغلبه شيء، حكيم في أقواله وأفعاله وشرعه وقدره.",
+   "sentences": [
+    "Xus – Rasuulow – markii Ibraahiim Rabbigiis ka codsaday inuu tuso sida soo nooleynta loo yeelo, markaasuu Alle ku yidhi: Miyaadan rumaysnayn?",
+    "Wuxuu yidhi: Waan rumaysnahay, laakiin waxaan taas u weydiinayaa si yaqiinkaygu u sii kordho; “Wuxuu yidhi: Soo qaado afar shimbirood, oo jarjar, markaas dhig buur walba korkeeda qayb ka mid ah (googga'a) shimbiraha, markaas u yeedh, waxay kuu imaan iyagoo duulaya” [al-Baqarah 2:260, tarjumaadda macnaha ee Yacob] – ku soo dhawee, gowrac oo jarjar, kaddibna u yeedh, waxay kuu iman doonaan iyagoo degdegaya –.",
+    "Markaasuu Ibraahiim calayhi salaam u yeedhay, oo qayb kastaa waxay ku noqotay meesheedii, oo waxay u yimaadeen iyagoo degdegaya.",
+    "Ogowna in Alle yahay Adkaade aan waxba ka adkaan karin, Xakiim ku ah hadalladiisa, falalkiisa, sharcigiisa iyo qaddarkiisa."
+   ],
+   "text": "Xus – Rasuulow – markii Ibraahiim Rabbigiis ka codsaday inuu tuso sida soo nooleynta loo yeelo, markaasuu Alle ku yidhi: Miyaadan rumaysnayn? Wuxuu yidhi: Waan rumaysnahay, laakiin waxaan taas u weydiinayaa si yaqiinkaygu u sii kordho; “Wuxuu yidhi: Soo qaado afar shimbirood, oo jarjar, markaas dhig buur walba korkeeda qayb ka mid ah (googga'a) shimbiraha, markaas u yeedh, waxay kuu imaan iyagoo duulaya” [al-Baqarah 2:260, tarjumaadda macnaha ee Yacob] – ku soo dhawee, gowrac oo jarjar, kaddibna u yeedh, waxay kuu iman doonaan iyagoo degdegaya –. Markaasuu Ibraahiim calayhi salaam u yeedhay, oo qayb kastaa waxay ku noqotay meesheedii, oo waxay u yimaadeen iyagoo degdegaya. Ogowna in Alle yahay Adkaade aan waxba ka adkaan karin, Xakiim ku ah hadalladiisa, falalkiisa, sharcigiisa iyo qaddarkiisa.",
+   "backSentences": [
+    "Remember – O Messenger – when Abraham asked his Lord to show him how the resurrection is done, and Allah said to him: Do you not believe?",
+    "He said: Yes, but I ask that so that my certainty may increase; \"He said: Take four birds and cut them up, then put on every mountain a part of the (pieces of the) birds, then call them, they will come to you flying\" [2:260, translation of the meanings by Yacob] – draw them to you, slaughter and cut them up, then call them, and they will come to you hastening –.",
+    "So Abraham, peace be upon him, called, and every part returned to its place, and they came hastening.",
+    "And know that Allah is Mighty, whom nothing overcomes, Wise in His words, His deeds, His law and His decree."
+   ],
+   "backTranslation": "Remember – O Messenger – when Abraham asked his Lord to show him how the resurrection is done, and Allah said to him: Do you not believe? He said: Yes, but I ask that so that my certainty may increase; \"He said: Take four birds and cut them up, then put on every mountain a part of the (pieces of the) birds, then call them, they will come to you flying\" [2:260, translation of the meanings by Yacob] – draw them to you, slaughter and cut them up, then call them, and they will come to you hastening –. So Abraham, peace be upon him, called, and every part returned to its place, and they came hastening. And know that Allah is Mighty, whom nothing overcomes, Wise in His words, His deeds, His law and His decree.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.bath",
+    "m.ibrahim",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:260",
+     "sura": 2,
+     "aya": 260,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Wuxuu yidhi: Soo qaado afar shimbirood, oo jarjar, markaas dhig buur walba korkeeda qayb ka mid ah (googga'a) shimbiraha, markaas u yeedh, waxay kuu imaan iyagoo duulaya",
+     "ar": "قَالَ فَخُذْ أَرْبَعَةً مِّنَ الطَّيْرِ فَصُرْهُنَّ إِلَيْكَ ثُمَّ اجْعَلْ عَلَىٰ كُلِّ جَبَلٍ مِّنْهُنَّ جُزْءًا ثُمَّ ادْعُهُنَّ يَأْتِينَكَ سَعْيًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:263",
+   "ar": "كلام طيب وعفو عما بدر مِن السائل مِن إلحافٍ في السؤال، خير من صدقة يتبعها من المتصدق أذى وإساءة. والله غني عن صدقات العباد، حليم لا يعاجلهم بالعقوبة.",
+   "sentences": [
+    "Hadal wanaagsan iyo cafis laga cafiyo waxa ka dhaca weydiiyaha oo ah ku celcelin weydiin “baa ka roon sadaqo ay raacdo waxyeello” [al-Baqarah 2:263, tarjumaadda macnaha ee Yacob] – sadaqo ay sadaqeeyaha ka raacdo waxyeello iyo xumayn –.",
+    "“Alle waa Deeqtoone, Dulqaad Badan” [al-Baqarah 2:263, tarjumaadda macnaha ee Yacob] – waa ka deeqtoon yahay sadaqooyinka addoomada, waana dulqaad badane aan ciqaabta ugu degdegin –."
+   ],
+   "text": "Hadal wanaagsan iyo cafis laga cafiyo waxa ka dhaca weydiiyaha oo ah ku celcelin weydiin “baa ka roon sadaqo ay raacdo waxyeello” [al-Baqarah 2:263, tarjumaadda macnaha ee Yacob] – sadaqo ay sadaqeeyaha ka raacdo waxyeello iyo xumayn –. “Alle waa Deeqtoone, Dulqaad Badan” [al-Baqarah 2:263, tarjumaadda macnaha ee Yacob] – waa ka deeqtoon yahay sadaqooyinka addoomada, waana dulqaad badane aan ciqaabta ugu degdegin –.",
+   "backSentences": [
+    "Kind words and pardon for what comes from the asker of insistence in asking \"are better than charity followed by harm\" [2:263, translation of the meanings by Yacob] – charity followed by harm and offence from the giver –.",
+    "\"Allah is Free of need, Most Forbearing\" [2:263, translation of the meanings by Yacob] – He is free of need of the charity of His servants, forbearing, not hastening the punishment on them –."
+   ],
+   "backTranslation": "Kind words and pardon for what comes from the asker of insistence in asking \"are better than charity followed by harm\" [2:263, translation of the meanings by Yacob] – charity followed by harm and offence from the giver –. \"Allah is Free of need, Most Forbearing\" [2:263, translation of the meanings by Yacob] – He is free of need of the charity of His servants, forbearing, not hastening the punishment on them –.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:263",
+     "sura": 2,
+     "aya": 263,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "baa ka roon sadaqo ay raacdo waxyeello",
+     "ar": "خَيْرٌ مِّن صَدَقَةٍ يَتْبَعُهَا أَذًى",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:263",
+     "sura": 2,
+     "aya": 263,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle waa Deeqtoone, Dulqaad Badan",
+     "ar": "وَاللَّهُ غَنِيٌّ حَلِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:264",
+   "ar": "يا من آمنتم بالله واليوم الآخر لا تُذْهِبُوا ثواب ما تتصدقون به بالمنِّ والأذى، فهذا شبيه بالذي يخرج ماله ليراه الناس، فيُثنوا عليه، وهو لا يؤمن بالله ولا يوقن باليوم الآخر، فمثل ذلك مثل حجر أملس عليه تراب هطل عليه مطر غزير فأزاح عنه التراب، فتركه أملس لا شيء عليه، فكذلك هؤلاء المراؤون تضمحلُّ أعمالهم عند الله، ولا يجدون شيئًا من الثواب على ما أنفقوه. والله لا يوفق الكافرين لإصابة الحق في نفقاتهم وغيرها.",
+   "sentences": [
+    "Kuwa Alle iyo Maalinta Aakhiro rumeeyow, ha burinnina ajarka waxaad sadaqaysaan adinkoo ku faana oo waxyeelleeya; tani waxay la mid tahay kan maalkiisa u bixiya si dadku u arkaan oo ay u ammaanaan, isagoo aan rumaysnayn Alle, aanna yaqiinsanayn Maalinta Aakhiro; mataalka kaasi waa sida dhagax siman oo ciid saaran tahay, oo uu ku da’ay roob culus oo ciidda ka qaaday, kaddibna uu ka tagay isagoo siman oo aan waxba saarnayn; sidaas oo kale kuwan istuska samaynaya camalladoodu way ka baaba’aan Alle agtiisa, mana helaan wax ajar ah waxay bixiyeen.",
+    "Allena uma waafajiyo gaalada inay xaqa ku gaadhaan bixintooda iyo wax kale."
+   ],
+   "text": "Kuwa Alle iyo Maalinta Aakhiro rumeeyow, ha burinnina ajarka waxaad sadaqaysaan adinkoo ku faana oo waxyeelleeya; tani waxay la mid tahay kan maalkiisa u bixiya si dadku u arkaan oo ay u ammaanaan, isagoo aan rumaysnayn Alle, aanna yaqiinsanayn Maalinta Aakhiro; mataalka kaasi waa sida dhagax siman oo ciid saaran tahay, oo uu ku da’ay roob culus oo ciidda ka qaaday, kaddibna uu ka tagay isagoo siman oo aan waxba saarnayn; sidaas oo kale kuwan istuska samaynaya camalladoodu way ka baaba’aan Alle agtiisa, mana helaan wax ajar ah waxay bixiyeen. Allena uma waafajiyo gaalada inay xaqa ku gaadhaan bixintooda iyo wax kale.",
+   "backSentences": [
+    "O you who believe in Allah and the Last Day, do not nullify the reward of what you give in charity by reminders of generosity and harm; this is like the one who spends his wealth so that people see him and praise him, while he does not believe in Allah nor is certain of the Last Day; the likeness of that is a smooth stone with soil on it, upon which heavy rain fell and swept the soil away, leaving it smooth with nothing on it; likewise the deeds of these show-offs vanish with Allah, and they find no reward for what they spent.",
+    "And Allah does not grant the disbelievers success in hitting the truth in their spending and other things."
+   ],
+   "backTranslation": "O you who believe in Allah and the Last Day, do not nullify the reward of what you give in charity by reminders of generosity and harm; this is like the one who spends his wealth so that people see him and praise him, while he does not believe in Allah nor is certain of the Last Day; the likeness of that is a smooth stone with soil on it, upon which heavy rain fell and swept the soil away, leaving it smooth with nothing on it; likewise the deeds of these show-offs vanish with Allah, and they find no reward for what they spent. And Allah does not grant the disbelievers success in hitting the truth in their spending and other things.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:265",
+   "ar": "ومثل الذين ينفقون أموالهم طلبًا لرضا الله واعتقادًا راسخًا بصدق وعده، كمثل بستان عظيم بأرض عالية طيبة هطلت عليه أمطار غزيرة، فتضاعفت ثمراته، وإن لم تسقط عليه الأمطار الغزيرة فيكفيه رذاذ المطر ليعطي الثمرة المضاعفة، وكذلك نفقات المخلصين تُقبل عند الله وتُضاعف، قلَّت أم كثُرت، فالله المُطَّلِع على السرائر، البصير بالظواهر والبواطن، يثيب كلا بحسب إخلاصه.",
+   "sentences": [
+    "Mataalka kuwa maalkooda u bixiya iyagoo doonaya raallinimada Alle, iyo iyagoo si adag u rumaysan runta ballankiisa, waa sida beer weyn oo ku taal dhul sare oo wanaagsan, oo ay ku da’een roobab culus, markaasay midhaheedu labalaabmeen; haddiise aanay roobab culus ku dhicin, waxaa ku filan roob yar oo shuux ah si ay u bixiso midho labalaaban; sidaas oo kale bixinta mukhlisiinta Alle agtiisa waa la aqbalaa waana la laablaabaa, ha yaraato ama ha badato; Alle oo ah kan og waxa la qarsado, ee arka waxa muuqda iyo waxa qarsoon, qof kasta wuxuu ugu abaal mariyaa sida ikhlaaskiisu yahay."
+   ],
+   "text": "Mataalka kuwa maalkooda u bixiya iyagoo doonaya raallinimada Alle, iyo iyagoo si adag u rumaysan runta ballankiisa, waa sida beer weyn oo ku taal dhul sare oo wanaagsan, oo ay ku da’een roobab culus, markaasay midhaheedu labalaabmeen; haddiise aanay roobab culus ku dhicin, waxaa ku filan roob yar oo shuux ah si ay u bixiso midho labalaaban; sidaas oo kale bixinta mukhlisiinta Alle agtiisa waa la aqbalaa waana la laablaabaa, ha yaraato ama ha badato; Alle oo ah kan og waxa la qarsado, ee arka waxa muuqda iyo waxa qarsoon, qof kasta wuxuu ugu abaal mariyaa sida ikhlaaskiisu yahay.",
+   "backSentences": [
+    "The likeness of those who spend their wealth seeking the pleasure of Allah and firmly believing in the truth of His promise is a great garden on high, good ground, upon which heavy rains fell, so its fruits were doubled; and if heavy rains do not fall on it, a light drizzle suffices it to give doubled fruit; likewise the spending of the sincere is accepted by Allah and multiplied, be it little or much; Allah, who knows what is hidden and sees the outward and the inward, rewards each according to his sincerity."
+   ],
+   "backTranslation": "The likeness of those who spend their wealth seeking the pleasure of Allah and firmly believing in the truth of His promise is a great garden on high, good ground, upon which heavy rains fell, so its fruits were doubled; and if heavy rains do not fall on it, a light drizzle suffices it to give doubled fruit; likewise the spending of the sincere is accepted by Allah and multiplied, be it little or much; Allah, who knows what is hidden and sees the outward and the inward, rewards each according to his sincerity.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:266",
+   "ar": "أيرغب الواحد منكم أن يكون له بستان فيه النخيل والأعناب، تجري من تحت أشجارِه المياه العذبة، وله فيه من كل ألوان الثمرات، وقد بلغ الكِبَر، ولا يستطيع أن يغرس مثل هذا الغرس، وله أولاد صغار في حاجة إلى هذا البستان وفي هذه الحالة هبَّت عليه ريح شديدة، فيها نار محرقة فأحرقته؛ وهكذا حال غير المخلصين في نفقاتهم، يأتون يوم القيامة ولا حسنة لهم. وبمثل هذا البيان يبيِّن الله لكم ما ينفعكم؛ كي تتأملوا، فتخلصوا نفقاتكم لله.",
+   "sentences": [
+    "Midkiin miyuu jeclaan lahaa inuu leeyahay beer timir iyo canab leh, oo biyo macaan ay ka socdaan geedaheeda hoostooda, oo ay ugu jiraan midho nooc kasta ah, isagoo da’ gaadhay oo aan awoodin inuu beero beer la mid ah, uuna leeyahay carruur yaryar oo u baahan beertaas, xaaladdaas oo kalena ay ku dhacdo dabayl xoog leh oo dab gubaya wadata oo gubtay?",
+    "Sidaas oo kale ayay xaaladda kuwa aan ikhlaaska ku bixin tahay: waxay yimaadaan Maalinta Qiyaamaha iyagoon lahayn wax wanaag ah.",
+    "Caddayntan oo kale ayuu Alle idiinku caddeeyaa waxa idin anfacaya;",
+    "si aad uga fikirtaan oo aad bixintiinna Alle ugu ikhlaas yeelataan."
+   ],
+   "text": "Midkiin miyuu jeclaan lahaa inuu leeyahay beer timir iyo canab leh, oo biyo macaan ay ka socdaan geedaheeda hoostooda, oo ay ugu jiraan midho nooc kasta ah, isagoo da’ gaadhay oo aan awoodin inuu beero beer la mid ah, uuna leeyahay carruur yaryar oo u baahan beertaas, xaaladdaas oo kalena ay ku dhacdo dabayl xoog leh oo dab gubaya wadata oo gubtay? Sidaas oo kale ayay xaaladda kuwa aan ikhlaaska ku bixin tahay: waxay yimaadaan Maalinta Qiyaamaha iyagoon lahayn wax wanaag ah. Caddayntan oo kale ayuu Alle idiinku caddeeyaa waxa idin anfacaya; si aad uga fikirtaan oo aad bixintiinna Alle ugu ikhlaas yeelataan.",
+   "backSentences": [
+    "Would one of you like to have a garden of palms and vines, with fresh water flowing beneath its trees, with every kind of fruit in it for him, while he has reached old age and cannot plant the like of this planting, and he has small children in need of this garden, and in this state a violent wind carrying burning fire strikes it and burns it?",
+    "Such is the state of those who are not sincere in their spending: they come on the Day of Resurrection with no good deed.",
+    "With the like of this explanation Allah makes clear to you what benefits you;",
+    "so that you reflect and make your spending sincere for Allah."
+   ],
+   "backTranslation": "Would one of you like to have a garden of palms and vines, with fresh water flowing beneath its trees, with every kind of fruit in it for him, while he has reached old age and cannot plant the like of this planting, and he has small children in need of this garden, and in this state a violent wind carrying burning fire strikes it and burns it? Such is the state of those who are not sincere in their spending: they come on the Day of Resurrection with no good deed. With the like of this explanation Allah makes clear to you what benefits you; so that you reflect and make your spending sincere for Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:268",
+   "ar": "هذا البخل واختيار الرديء للصدقة من الشيطان الذي يخوفكم الفقر، ويغريكم بالبخل، ويأمركم بالمعاصي ومخالفة الله تعالى، والله سبحانه وتعالى يعدكم على إنفاقكم غفرانًا لذنوبكم ورزقا واسعا. والله واسع الفضل، عليم بالأعمال والنيَّات.",
+   "sentences": [
+    "Bakhaylnimadan iyo doorashada waxa xun ee sadaqada waxay ka timid Shaydaanka idinku cabsiinaya faqri, idinku dhiirrigeliya bakhaylnimo, oo idin fara dembiyada iyo ka hor imaatinka Alle – Kan sarreeya –; Allena – Subxaanahu wa Tacaalaa – wuxuu bixintiinna idiinku ballan qaadaa dembi dhaaf dembiyadiinna iyo risiq ballaadhan.",
+    "Alle waa ballaadhka fadliga, Ogsoon camallada iyo niyadaha."
+   ],
+   "text": "Bakhaylnimadan iyo doorashada waxa xun ee sadaqada waxay ka timid Shaydaanka idinku cabsiinaya faqri, idinku dhiirrigeliya bakhaylnimo, oo idin fara dembiyada iyo ka hor imaatinka Alle – Kan sarreeya –; Allena – Subxaanahu wa Tacaalaa – wuxuu bixintiinna idiinku ballan qaadaa dembi dhaaf dembiyadiinna iyo risiq ballaadhan. Alle waa ballaadhka fadliga, Ogsoon camallada iyo niyadaha.",
+   "backSentences": [
+    "This miserliness and choosing the bad for charity come from Satan, who frightens you with poverty, tempts you to miserliness and commands you to sins and to going against Allah – the Exalted –; and Allah – glorified and exalted is He – promises you for your spending forgiveness of your sins and ample provision.",
+    "And Allah is vast in bounty, Knowing of deeds and intentions."
+   ],
+   "backTranslation": "This miserliness and choosing the bad for charity come from Satan, who frightens you with poverty, tempts you to miserliness and commands you to sins and to going against Allah – the Exalted –; and Allah – glorified and exalted is He – promises you for your spending forgiveness of your sins and ample provision. And Allah is vast in bounty, Knowing of deeds and intentions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:269",
+   "ar": "يؤتي الله الإصابة في القول والفعل مَن يشاء من عباده، ومن أنعم الله عليه بذلك فقد أعطاه خيرًا كثيرًا. وما يتذكر هذا وينتفع به إلا أصحاب العقول المستنيرة بنور الله وهدايته.",
+   "sentences": [
+    "Alle wuxuu siiyaa ku toosnaanta hadalka iyo falka cidduu doono oo addoomadiisa ka mid ah, qofkii Alle taas ugu deeqana wuxuu siiyey khayr badan.",
+    "Midna arrintan ma xusuusto, kamana faa’iidaysto, waxgaradka caqligoodu ku iftiimay nuurka Alle iyo hanuunkiisa mooyaane."
+   ],
+   "text": "Alle wuxuu siiyaa ku toosnaanta hadalka iyo falka cidduu doono oo addoomadiisa ka mid ah, qofkii Alle taas ugu deeqana wuxuu siiyey khayr badan. Midna arrintan ma xusuusto, kamana faa’iidaysto, waxgaradka caqligoodu ku iftiimay nuurka Alle iyo hanuunkiisa mooyaane.",
+   "backSentences": [
+    "Allah gives soundness in word and deed to whom He wills of His servants, and whoever Allah blesses with that has been given much good.",
+    "And none remembers this and benefits from it except the people of minds enlightened by the light of Allah and His guidance."
+   ],
+   "backTranslation": "Allah gives soundness in word and deed to whom He wills of His servants, and whoever Allah blesses with that has been given much good. And none remembers this and benefits from it except the people of minds enlightened by the light of Allah and His guidance.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:270",
+   "ar": "وما أعطيتم من مال أو غيره كثير أو قليل تتصدقون به ابتغاء مرضات الله أو أوجبتم على أنفسكم شيئًا من مال أو غيره، فإن الله يعلمه، وهو المُطَّلِع على نياتكم، وسوف يثيبكم على ذلك. ومَن منع حق الله فهو ظالم، والظالمون ليس لهم أنصار يمنعونهم من عذاب الله.",
+   "sentences": [
+    "Waxaad bixisaan oo maal ah ama wax kale, badan ama yar, oo aad ku sadaqaysaan idinkoo doonaya raallinimada Alle, ama aad naftiinna ku waajibisaan wax maal ah ama wax kale, Alle wuu og yahay, waana kan og niyadihiinna, wuuna idinka abaal marin doonaa arrintaas.",
+    "Qofkii xaqa Alle celiyana waa daalim, daalimiintuna ma laha gargaarayaal ka celiya cadaabta Alle."
+   ],
+   "text": "Waxaad bixisaan oo maal ah ama wax kale, badan ama yar, oo aad ku sadaqaysaan idinkoo doonaya raallinimada Alle, ama aad naftiinna ku waajibisaan wax maal ah ama wax kale, Alle wuu og yahay, waana kan og niyadihiinna, wuuna idinka abaal marin doonaa arrintaas. Qofkii xaqa Alle celiyana waa daalim, daalimiintuna ma laha gargaarayaal ka celiya cadaabta Alle.",
+   "backSentences": [
+    "Whatever you give of wealth or other, much or little, giving it in charity seeking the pleasure of Allah, or whatever you make obligatory on yourselves of wealth or other, Allah knows it, and He is the one aware of your intentions, and He will reward you for that.",
+    "And whoever withholds the right of Allah is a wrongdoer, and the wrongdoers have no helpers to protect them from the punishment of Allah."
+   ],
+   "backTranslation": "Whatever you give of wealth or other, much or little, giving it in charity seeking the pleasure of Allah, or whatever you make obligatory on yourselves of wealth or other, Allah knows it, and He is the one aware of your intentions, and He will reward you for that. And whoever withholds the right of Allah is a wrongdoer, and the wrongdoers have no helpers to protect them from the punishment of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:271",
+   "ar": "إن تظهروا ما تتصدقون به لله فنِعْمَ ما تصدقتم به، وإن تسرُّوا بها، وتعطوها الفقراء فهذا أفضل لكم؛ لأنه أبعد عن الرياء، وفي الصدقة -مع الإخلاص- محو لذنوبكم. والله الذي يعلم دقائق الأمور، لا يخفى عليه شيء من أحوالكم، وسيجازي كلا بعمله.",
+   "sentences": [
+    "Haddaad muujisaan waxaad Alle ugu sadaqaysaan, waa wax wanaagsan waxaad sadaqaysateen; haddaadse qarisaan oo aad fuqarada siisaan, taasi waa idiin roon tahay;",
+    "maxaa yeelay waxay ka fog tahay istuska, sadaqada – iyadoo ikhlaas leh – waxaa ku jira tirtirka dembiyadiinna.",
+    "Alle oo og arrimaha yaryar ee qarsoon, aanay waxba oo xaaladihiinna ka mid ah ka qarsoonayn, qof kasta wuxuu ugu abaal marin doonaa camalkiisa."
+   ],
+   "text": "Haddaad muujisaan waxaad Alle ugu sadaqaysaan, waa wax wanaagsan waxaad sadaqaysateen; haddaadse qarisaan oo aad fuqarada siisaan, taasi waa idiin roon tahay; maxaa yeelay waxay ka fog tahay istuska, sadaqada – iyadoo ikhlaas leh – waxaa ku jira tirtirka dembiyadiinna. Alle oo og arrimaha yaryar ee qarsoon, aanay waxba oo xaaladihiinna ka mid ah ka qarsoonayn, qof kasta wuxuu ugu abaal marin doonaa camalkiisa.",
+   "backSentences": [
+    "If you disclose what you give in charity for Allah, excellent is what you have given; but if you conceal it and give it to the poor, that is better for you;",
+    "because it is further from showing off, and in charity – with sincerity – is the wiping out of your sins.",
+    "And Allah, who knows the finest details of matters, from whom nothing of your states is hidden, will recompense each for his deed."
+   ],
+   "backTranslation": "If you disclose what you give in charity for Allah, excellent is what you have given; but if you conceal it and give it to the poor, that is better for you; because it is further from showing off, and in charity – with sincerity – is the wiping out of your sins. And Allah, who knows the finest details of matters, from whom nothing of your states is hidden, will recompense each for his deed.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:272",
+   "ar": "لست -أيها الرسول- مسئولا عن توفيق الكافرين للهداية، ولكن الله يشرح صدور مَن يشاء لدينه، ويوفقه له. وما تبذلوا من مال يَعُدْ عليكم نَفْعُه من الله، والمؤمنون لا ينفقون إلا طلبًا لمرضاة الله. وما تنفقوا من مال -مخلصين لله- توفوا ثوابه، ولا تُنْقَصُوا شيئا من ذلك. وفي الآية إثبات صفة الوجه لله تعالى على ما يليق به سبحانه.",
+   "sentences": [
+    "Adigu – Rasuulow – xil kuma saarna in gaalada hanuunka loo waafajiyo, laakiin Alle ayaa diintiisa u furfura laabta cidduu doono, oo u waafajiya.",
+    "Wixii maal ah oo aad bixisaan, manfaciisa Alle agtiisa ayuu idiinku soo noqdaa; mu’miniintuna wax uma bixiyaan raallinimada Alle doonistiis mooyaane.",
+    "Wixii maal ah oo aad bixisaan – idinkoo Alle ugu ikhlaas yeelanaya – ajarkiisa waa laydiin oofin, waxba idinkamana dhimi doono.",
+    "Aayaddana waxaa ku jira caddaynta sifada Wajiga ee Alle – Kan sarreeya – sida ugu habboon – Subxaanahu –."
+   ],
+   "text": "Adigu – Rasuulow – xil kuma saarna in gaalada hanuunka loo waafajiyo, laakiin Alle ayaa diintiisa u furfura laabta cidduu doono, oo u waafajiya. Wixii maal ah oo aad bixisaan, manfaciisa Alle agtiisa ayuu idiinku soo noqdaa; mu’miniintuna wax uma bixiyaan raallinimada Alle doonistiis mooyaane. Wixii maal ah oo aad bixisaan – idinkoo Alle ugu ikhlaas yeelanaya – ajarkiisa waa laydiin oofin, waxba idinkamana dhimi doono. Aayaddana waxaa ku jira caddaynta sifada Wajiga ee Alle – Kan sarreeya – sida ugu habboon – Subxaanahu –.",
+   "backSentences": [
+    "You – O Messenger – are not responsible for granting the disbelievers success in guidance, but Allah opens the breasts of whom He wills to His religion and grants him success in it.",
+    "Whatever wealth you spend, its benefit returns to you from Allah; and the believers spend only seeking the pleasure of Allah.",
+    "Whatever wealth you spend – being sincere to Allah – its reward will be paid to you in full, and nothing of it will be reduced.",
+    "And in the verse is the affirmation of the attribute of the Face for Allah – the Exalted – as befits Him – glory be to Him –."
+   ],
+   "backTranslation": "You – O Messenger – are not responsible for granting the disbelievers success in guidance, but Allah opens the breasts of whom He wills to His religion and grants him success in it. Whatever wealth you spend, its benefit returns to you from Allah; and the believers spend only seeking the pleasure of Allah. Whatever wealth you spend – being sincere to Allah – its reward will be paid to you in full, and nothing of it will be reduced. And in the verse is the affirmation of the attribute of the Face for Allah – the Exalted – as befits Him – glory be to Him –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:273",
+   "ar": "اجعلوا صدقاتكم لفقراء المسلمين الذين لا يستطيعون السفر؛ طلبًا للرزق لاشتغالهم بالجهاد في سبيل الله، يظنهم مَن لا يعرفهم غير محتاجين إلى الصدقة؛ لتعففهم عن السؤال، تعرفهم بعلاماتهم وآثار الحاجة فيهم، لا يسألون الناس بالكُليَّة، وإن سألوا اضطرارًا لم يُلِحُّوا في السؤال. وما تنفقوا مِن مال في سبيل الله فلا يخفى على الله شيء منه، وسيجزي عليه أوفر الجزاء وأتمَّه يوم القيامة.",
+   "sentences": [
+    "Sadaqooyinkiinna u yeela fuqarada Muslimiinta ah ee aan awoodin safar;",
+    "iyagoo risiq doonaya, maadaama ay ku mashquulsan yihiin jihaadka Jidka Alle; qofkii aan aqoon u lahayn wuxuu u malaynayaa inaanay u baahnayn sadaqo;",
+    "maadaama ay iska dhowraan weydiisi; waxaad ku garanaysaa calaamadahooda iyo raadadka baahida ee ka muuqda, dadka sideedaba wax ma weydiistaan, haddii ay qasab ku weydiistaanna kuma celceliyaan weydiisiga.",
+    "Wixii maal ah oo aad Jidka Alle ku bixisaan, Alle waxba kama qarsoona, wuxuuna ku abaal marin doonaa abaalmarinta ugu badan uguna dhammaystiran Maalinta Qiyaamaha."
+   ],
+   "text": "Sadaqooyinkiinna u yeela fuqarada Muslimiinta ah ee aan awoodin safar; iyagoo risiq doonaya, maadaama ay ku mashquulsan yihiin jihaadka Jidka Alle; qofkii aan aqoon u lahayn wuxuu u malaynayaa inaanay u baahnayn sadaqo; maadaama ay iska dhowraan weydiisi; waxaad ku garanaysaa calaamadahooda iyo raadadka baahida ee ka muuqda, dadka sideedaba wax ma weydiistaan, haddii ay qasab ku weydiistaanna kuma celceliyaan weydiisiga. Wixii maal ah oo aad Jidka Alle ku bixisaan, Alle waxba kama qarsoona, wuxuuna ku abaal marin doonaa abaalmarinta ugu badan uguna dhammaystiran Maalinta Qiyaamaha.",
+   "backSentences": [
+    "Make your charity for the poor Muslims who cannot travel;",
+    "seeking provision, since they are occupied with striving in the way of Allah; one who does not know them thinks they need no charity;",
+    "because they refrain from asking; you know them by their marks and the traces of need on them; they do not ask people at all, and if they ask out of necessity they do not insist in asking.",
+    "Whatever wealth you spend in the way of Allah, nothing of it is hidden from Allah, and He will reward it with the fullest and most complete reward on the Day of Resurrection."
+   ],
+   "backTranslation": "Make your charity for the poor Muslims who cannot travel; seeking provision, since they are occupied with striving in the way of Allah; one who does not know them thinks they need no charity; because they refrain from asking; you know them by their marks and the traces of need on them; they do not ask people at all, and if they ask out of necessity they do not insist in asking. Whatever wealth you spend in the way of Allah, nothing of it is hidden from Allah, and He will reward it with the fullest and most complete reward on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:274",
+   "ar": "الذين يُخْرجون أموالهم مرضاة لله ليلا ونهارًا مسرِّين ومعلنين، فلهم أجرهم عند ربهم، ولا خوف عليهم فيما يستقبلونه من أمر الآخرة، ولا هم يحزنون على ما فاتهم من حظوظ الدنيا. ذلك التشريع الإلهي الحكيم هو منهاج الإسلام في الإنفاق لما فيه مِن سدِّ حاجة الفقراء في كرامة وعزة، وتطهير مال الأغنياء، وتحقيق التعاون على البر والتقوى؛ ابتغاء وجه الله دون قهر أو إكراه.",
+   "sentences": [
+    "Kuwa maalkooda u bixiya raallinimada Alle habeen iyo maalin, iyagoo qarinaya oo muujinaya, “waxay ka heli abaalgudkooda Rabbigood agti. Cabsi ma ahaaneyso korkooda” [al-Baqarah 2:274, tarjumaadda macnaha ee Yacob] waxa ay ka soo wajahayaan arrinta Aakhiro, mana murugoonayaan waxa uga dhaafay nasiibka adduunka.",
+    "Sharcigaas ilaahiga ah ee xikmadda leh waa habka Islaamka ee bixinta, maadaama uu ku jiro buuxinta baahida fuqarada iyagoo sharaf iyo karaamo leh, daahirinta maalka hodanka, iyo xaqiijinta iskaashiga samafalka iyo dhowrsanaanta;",
+    "iyadoo la doonayo Wajiga Alle, ee aan ahayn cadaadis iyo qasab."
+   ],
+   "text": "Kuwa maalkooda u bixiya raallinimada Alle habeen iyo maalin, iyagoo qarinaya oo muujinaya, “waxay ka heli abaalgudkooda Rabbigood agti. Cabsi ma ahaaneyso korkooda” [al-Baqarah 2:274, tarjumaadda macnaha ee Yacob] waxa ay ka soo wajahayaan arrinta Aakhiro, mana murugoonayaan waxa uga dhaafay nasiibka adduunka. Sharcigaas ilaahiga ah ee xikmadda leh waa habka Islaamka ee bixinta, maadaama uu ku jiro buuxinta baahida fuqarada iyagoo sharaf iyo karaamo leh, daahirinta maalka hodanka, iyo xaqiijinta iskaashiga samafalka iyo dhowrsanaanta; iyadoo la doonayo Wajiga Alle, ee aan ahayn cadaadis iyo qasab.",
+   "backSentences": [
+    "Those who spend their wealth for the pleasure of Allah by night and day, secretly and openly, \"will find their reward with their Lord. No fear will be upon them\" [2:274, translation of the meanings by Yacob] about what they face of the matter of the Hereafter, nor will they grieve over what they missed of the fortunes of the world.",
+    "That wise divine legislation is the way of Islam in spending, because in it is meeting the need of the poor with dignity and honour, purifying the wealth of the rich, and realising cooperation in righteousness and piety;",
+    "seeking the Face of Allah, without compulsion or force."
+   ],
+   "backTranslation": "Those who spend their wealth for the pleasure of Allah by night and day, secretly and openly, \"will find their reward with their Lord. No fear will be upon them\" [2:274, translation of the meanings by Yacob] about what they face of the matter of the Hereafter, nor will they grieve over what they missed of the fortunes of the world. That wise divine legislation is the way of Islam in spending, because in it is meeting the need of the poor with dignity and honour, purifying the wealth of the rich, and realising cooperation in righteousness and piety; seeking the Face of Allah, without compulsion or force.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.islam",
+    "m.rabb",
+    "m.taqwa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:274",
+     "sura": 2,
+     "aya": 274,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "waxay ka heli abaalgudkooda Rabbigood agti. Cabsi ma ahaaneyso korkooda",
+     "ar": "فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:276",
+   "ar": "يذهب الله الربا كله أو يحرم صاحبه بركة ماله، فلا ينتفع به، وينمي الصدقات ويكثرها، ويضاعف الأجر للمتصدقين، ويبارك لهم في أموالهم. والله لا يحب كل مُصِرٍّ على كفره، مُسْتَحِلٍّ أكل الربا، متمادٍ في الإثم والحرام ومعاصي الله.",
+   "sentences": [
+    "Alle ribada oo dhan wuu baabi’iyaa, ama wuxuu kan leh ka xarrimaa barakada maalkiisa, oo kama faa’iidaysto; sadaqooyinkana wuu koriyaa oo bataa, ajarkana sadaqeeyayaasha wuu u laablaabaa, maalkoodana wuu u barakeeyaa.",
+    "Alle ma jecla qof kasta oo gaalnimadiisa ku adkaysta, cunidda ribada xalaaleysta, oo ku sii socda dembiga, xaaraanta iyo caasinimada Alle."
+   ],
+   "text": "Alle ribada oo dhan wuu baabi’iyaa, ama wuxuu kan leh ka xarrimaa barakada maalkiisa, oo kama faa’iidaysto; sadaqooyinkana wuu koriyaa oo bataa, ajarkana sadaqeeyayaasha wuu u laablaabaa, maalkoodana wuu u barakeeyaa. Alle ma jecla qof kasta oo gaalnimadiisa ku adkaysta, cunidda ribada xalaaleysta, oo ku sii socda dembiga, xaaraanta iyo caasinimada Alle.",
+   "backSentences": [
+    "Allah destroys usury entirely, or deprives its owner of the blessing of his wealth, so that he does not benefit from it; and He makes charity grow and multiply, multiplies the reward for those who give charity and blesses their wealth.",
+    "And Allah does not love anyone who persists in his disbelief, holds the consumption of usury lawful, and continues in sin, the unlawful and disobedience to Allah."
+   ],
+   "backTranslation": "Allah destroys usury entirely, or deprives its owner of the blessing of his wealth, so that he does not benefit from it; and He makes charity grow and multiply, multiplies the reward for those who give charity and blesses their wealth. And Allah does not love anyone who persists in his disbelief, holds the consumption of usury lawful, and continues in sin, the unlawful and disobedience to Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:277",
+   "ar": "إن الذين صدقوا الله ورسوله، وعملوا الأعمال الطيبة، وأدَّوا الصلاة كما أمر الله ورسوله، وأخرجوا زكاة أموالهم، لهم ثواب عظيم خاص بهم عند ربهم ورازقهم، ولا يلحقهم خوف في آخرتهم، ولا حزن على ما فاتهم من حظوظ دنياهم.",
+   "sentences": [
+    "Hubaal kuwa Alle iyo Rasuulkiisa rumeeyey, oo camallada wanaagsan falay, oo salaadda u tukaday sida Alle iyo Rasuulkiisu u amreen, oo Zakada maalkooda bixiyey, waxay leeyihiin ajar weyn oo iyaga u gaar ah Rabbigood iyo Arzaaqahooda agtiisa, cabsina ma gaadhayso Aakhiradooda, murugona kuma hayso waxa uga dhaafay nasiibka adduunyadooda."
+   ],
+   "text": "Hubaal kuwa Alle iyo Rasuulkiisa rumeeyey, oo camallada wanaagsan falay, oo salaadda u tukaday sida Alle iyo Rasuulkiisu u amreen, oo Zakada maalkooda bixiyey, waxay leeyihiin ajar weyn oo iyaga u gaar ah Rabbigood iyo Arzaaqahooda agtiisa, cabsina ma gaadhayso Aakhiradooda, murugona kuma hayso waxa uga dhaafay nasiibka adduunyadooda.",
+   "backSentences": [
+    "Indeed those who believed in Allah and His Messenger, did good deeds, performed the prayer as Allah and His Messenger commanded, and paid the zakah of their wealth, have a great reward particular to them with their Lord and Provider; no fear will reach them in their Hereafter, nor grief over what they missed of the fortunes of their world."
+   ],
+   "backTranslation": "Indeed those who believed in Allah and His Messenger, did good deeds, performed the prayer as Allah and His Messenger commanded, and paid the zakah of their wealth, have a great reward particular to them with their Lord and Provider; no fear will reach them in their Hereafter, nor grief over what they missed of the fortunes of their world.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
