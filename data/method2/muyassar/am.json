@@ -8689,6 +8689,277 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:13",
+   "ar": "قد كان لكم -أيها اليهود المتكبرون المعاندون- دلالة عظيمة في جماعتين تقابلتا في معركة \"بَدْر\": جماعة تقاتل من أجل دين الله، وهم محمد صلى الله عليه وسلم وأصحابه، وجماعة أخرى كافرة بالله، تقاتل من أجل الباطل، ترى المؤمنين في العدد مثليهم رأي العين، وقد جعل الله ذلك سببًا لنصر المسلمين عليهم. والله يؤيِّد بنصره من يشاء من عباده. إن في هذا الذي حدث لَعِظة عظيمة لأصحاب البصائر الذين يهتدون إلى حكم الله وأفعاله.",
+   "sentences": [
+    "– እናንተ ኩሩዎችና እልኸኞች አይሁዶች ሆይ – በበድር ጦርነት በተጋጠሙት ሁለት ቡድኖች ውስጥ ለእናንተ ታላቅ ማስረጃ በእርግጥ ነበራችሁ፤ አንደኛዋ ቡድን ለአላህ ሃይማኖት ስትል ትዋጋለች፤ እነርሱም ሙሐመድ ﷺ እና ባልደረቦቹ ናቸው፤ ሌላይቱም በአላህ የካዱ ከሓዲዎች ቡድን ስትሆን ለውሸት ትዋጋለች፤ ምእምናንን በቁጥር እጥፋቸው ሆነው በዓይን እይታ ታያቸዋለች፤ አላህም ያንን ሙስሊሞች በእነርሱ ላይ ለሚያገኙት ድል ምክንያት አደረገው።",
+    "“አላህም በርዳታው የሚሻውን ሰው ያበረታል፡፡",
+    "በዚህ ውስጥ” [ኣሊ ዒምራን 3:13፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከባሮቹ የሚሻውን ያበረታል፤ በዚህ በተከሰተው ውስጥ – ወደ አላህ ፍርድና ድርጊቶች ለሚመሩት የማስተዋል ባለቤቶች ታላቅ መገሰጫ በእርግጥ አለ።"
+   ],
+   "text": "– እናንተ ኩሩዎችና እልኸኞች አይሁዶች ሆይ – በበድር ጦርነት በተጋጠሙት ሁለት ቡድኖች ውስጥ ለእናንተ ታላቅ ማስረጃ በእርግጥ ነበራችሁ፤ አንደኛዋ ቡድን ለአላህ ሃይማኖት ስትል ትዋጋለች፤ እነርሱም ሙሐመድ ﷺ እና ባልደረቦቹ ናቸው፤ ሌላይቱም በአላህ የካዱ ከሓዲዎች ቡድን ስትሆን ለውሸት ትዋጋለች፤ ምእምናንን በቁጥር እጥፋቸው ሆነው በዓይን እይታ ታያቸዋለች፤ አላህም ያንን ሙስሊሞች በእነርሱ ላይ ለሚያገኙት ድል ምክንያት አደረገው። “አላህም በርዳታው የሚሻውን ሰው ያበረታል፡፡ በዚህ ውስጥ” [ኣሊ ዒምራን 3:13፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከባሮቹ የሚሻውን ያበረታል፤ በዚህ በተከሰተው ውስጥ – ወደ አላህ ፍርድና ድርጊቶች ለሚመሩት የማስተዋል ባለቤቶች ታላቅ መገሰጫ በእርግጥ አለ።",
+   "backSentences": [
+    "– O you arrogant, obstinate Jews – you indeed had a great sign in two groups who met in the battle of Badr: one group fighting for the religion of Allah, they being Muhammad ﷺ and his companions, and the other a group of disbelievers in Allah, fighting for falsehood, seeing the believers as twice their number with the sight of the eye; and Allah made that a cause of the Muslims' victory over them.",
+    "\"And Allah strengthens with His help whom He wills.",
+    "In this\" [3:13, translation of the meanings by Sadiq] – He strengthens whom He wills of His servants; in this that happened – is indeed a great lesson for the people of insight who are guided to the wisdom of Allah and His acts."
+   ],
+   "backTranslation": "– O you arrogant, obstinate Jews – you indeed had a great sign in two groups who met in the battle of Badr: one group fighting for the religion of Allah, they being Muhammad ﷺ and his companions, and the other a group of disbelievers in Allah, fighting for falsehood, seeing the believers as twice their number with the sight of the eye; and Allah made that a cause of the Muslims' victory over them. \"And Allah strengthens with His help whom He wills. In this\" [3:13, translation of the meanings by Sadiq] – He strengthens whom He wills of His servants; in this that happened – is indeed a great lesson for the people of insight who are guided to the wisdom of Allah and His acts.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:13",
+     "sura": 3,
+     "aya": 13,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህም በርዳታው የሚሻውን ሰው ያበረታል፡፡ በዚህ ውስጥ",
+     "ar": "وَاللَّهُ يُؤَيِّدُ بِنَصْرِهِ مَن يَشَاءُ ۗ إِنَّ فِي ذَٰلِكَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:14",
+   "ar": "حُسِّن للناس حبُّ الشهوات من النساء والبنين، والأموال الكثيرة من الذهب والفضة، والخيل الحسان، والأنعام من الإبل والبقر والغنم، والأرض المتَّخَذة للغراس والزراعة. ذلك زهرة الحياة الدنيا وزينتها الفانية. والله عنده حسن المرجع والثواب، وهو الجنَّة.",
+   "sentences": [
+    "“ከሴቶች፣ ከወንዶች ልጆችም፣ ከወርቅና ከብር ከተካመቹ ገንዘቦችም፣ ከተሰማሩ ፈረሶችም፣ ከግመል ከከብትና ከፍየልም፣ ከአዝመራም የኾኑ ፍላጎቶችን መውደድ ለሰዎች ተሸለመ” [ኣሊ ዒምራን 3:14፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ለሰዎች ተዋበላቸው፤ ብዙ ገንዘቦች ከወርቅና ከብር፣ ውብ ፈረሶች፣ ለመትከልና ለእርሻ የተዘጋጀ መሬትም –።",
+    "ይህ የቅርቢቱ ዓለም ሕይወት አበባና ጠፊ ጌጥ ነው።",
+    "አላህም እርሱ ዘንድ መልካም መመለሻና ምንዳ አለ፤ እርሱም ገነት ነው።"
+   ],
+   "text": "“ከሴቶች፣ ከወንዶች ልጆችም፣ ከወርቅና ከብር ከተካመቹ ገንዘቦችም፣ ከተሰማሩ ፈረሶችም፣ ከግመል ከከብትና ከፍየልም፣ ከአዝመራም የኾኑ ፍላጎቶችን መውደድ ለሰዎች ተሸለመ” [ኣሊ ዒምራን 3:14፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ለሰዎች ተዋበላቸው፤ ብዙ ገንዘቦች ከወርቅና ከብር፣ ውብ ፈረሶች፣ ለመትከልና ለእርሻ የተዘጋጀ መሬትም –። ይህ የቅርቢቱ ዓለም ሕይወት አበባና ጠፊ ጌጥ ነው። አላህም እርሱ ዘንድ መልካም መመለሻና ምንዳ አለ፤ እርሱም ገነት ነው።",
+   "backSentences": [
+    "\"The love of desires – of women, sons, heaped-up wealth of gold and silver, branded horses, camels, cattle and goats, and tilth – has been made adorned for people\" [3:14, translation of the meanings by Sadiq] – made beautiful for them; much wealth of gold and silver, fine horses, and land prepared for planting and farming –.",
+    "That is the flower of the life of this world and its passing adornment.",
+    "And with Allah is the good return and reward, which is Paradise."
+   ],
+   "backTranslation": "\"The love of desires – of women, sons, heaped-up wealth of gold and silver, branded horses, camels, cattle and goats, and tilth – has been made adorned for people\" [3:14, translation of the meanings by Sadiq] – made beautiful for them; much wealth of gold and silver, fine horses, and land prepared for planting and farming –. That is the flower of the life of this world and its passing adornment. And with Allah is the good return and reward, which is Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:14",
+     "sura": 3,
+     "aya": 14,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ከሴቶች፣ ከወንዶች ልጆችም፣ ከወርቅና ከብር ከተካመቹ ገንዘቦችም፣ ከተሰማሩ ፈረሶችም፣ ከግመል ከከብትና ከፍየልም፣ ከአዝመራም የኾኑ ፍላጎቶችን መውደድ ለሰዎች ተሸለመ",
+     "ar": "زُيِّنَ لِلنَّاسِ حُبُّ الشَّهَوَاتِ مِنَ النِّسَاءِ وَالْبَنِينَ وَالْقَنَاطِيرِ الْمُقَنطَرَةِ مِنَ الذَّهَبِ وَالْفِضَّةِ وَالْخَيْلِ الْمُسَوَّمَةِ وَالْأَنْعَامِ وَالْحَرْثِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:15",
+   "ar": "قل -أيها الرسول-: أأخبركم بخير مما زُيِّن للنَّاس في هذه الحياة الدنيا، لمن راقب الله وخاف عقابه جنات تجري من تحت قصورها وأشجارها الأنهار، خالدين فيها، ولهم فيها أزواج مطهرات من الحيض والنفاس وسوء الخلق، ولهم أعظم من ذلك: رضوان من الله. والله مطَّلِع على سرائر خلقه، عالم بأحوالهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "– መልክተኛው ሆይ – በላቸው፡- በዚህች የቅርቢቱ ዓለም ሕይወት ለሰዎች ከተሸለመው ነገር የሚበልጥን ልንገራችሁን? “ለእነዚያ ለተጠነቀቁት ሰዎች በጌታቸው ዘንድ በሥራቸው ወንዞች የሚፈሱባቸው ገነቶች (አላቸው) በውስጧ ሁልጊዜ ነዋሪዎች ሲኾኑ” [ኣሊ ዒምራን 3:15፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – አላህን ለሚጠባበቅና ቅጣቱን ለሚፈራ፤ ወንዞቹ ከቤተ መንግሥቶቻቸውና ከዛፎቻቸው ሥር ይፈሳሉ –፤ በእርሷም ውስጥ ከወር አበባ፣ ከወሊድ ደምና ከመጥፎ ጠባይ ንጹሕ የተደረጉ ሚስቶች አሏቸው፤ ከዚያም የበለጠ አላቸው፤ እርሱም ከአላህ የሆነ ውዴታ ነው።",
+    "አላህ የፍጡራኑን ምስጢሮች የሚያውቅ፣ ሁኔታዎቻቸውን ዐዋቂ ነው፤ በዚያም ላይ ይመነዳቸዋል።"
+   ],
+   "text": "– መልክተኛው ሆይ – በላቸው፡- በዚህች የቅርቢቱ ዓለም ሕይወት ለሰዎች ከተሸለመው ነገር የሚበልጥን ልንገራችሁን? “ለእነዚያ ለተጠነቀቁት ሰዎች በጌታቸው ዘንድ በሥራቸው ወንዞች የሚፈሱባቸው ገነቶች (አላቸው) በውስጧ ሁልጊዜ ነዋሪዎች ሲኾኑ” [ኣሊ ዒምራን 3:15፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – አላህን ለሚጠባበቅና ቅጣቱን ለሚፈራ፤ ወንዞቹ ከቤተ መንግሥቶቻቸውና ከዛፎቻቸው ሥር ይፈሳሉ –፤ በእርሷም ውስጥ ከወር አበባ፣ ከወሊድ ደምና ከመጥፎ ጠባይ ንጹሕ የተደረጉ ሚስቶች አሏቸው፤ ከዚያም የበለጠ አላቸው፤ እርሱም ከአላህ የሆነ ውዴታ ነው። አላህ የፍጡራኑን ምስጢሮች የሚያውቅ፣ ሁኔታዎቻቸውን ዐዋቂ ነው፤ በዚያም ላይ ይመነዳቸዋል።",
+   "backSentences": [
+    "– O Messenger – say: Shall I tell you of what is better than what has been adorned for people in this life of the world? \"For those who are mindful, with their Lord are gardens beneath which rivers flow (they have them), abiding in it forever\" [3:15, translation of the meanings by Sadiq] – for whoever watches Allah and fears His punishment; the rivers flow beneath their palaces and their trees –; and in it they have wives purified from menstruation, the bleeding of childbirth and bad character; and they have what is greater than that, which is good pleasure from Allah.",
+    "Allah knows the secrets of His creatures and is aware of their states, and He will recompense them for that."
+   ],
+   "backTranslation": "– O Messenger – say: Shall I tell you of what is better than what has been adorned for people in this life of the world? \"For those who are mindful, with their Lord are gardens beneath which rivers flow (they have them), abiding in it forever\" [3:15, translation of the meanings by Sadiq] – for whoever watches Allah and fears His punishment; the rivers flow beneath their palaces and their trees –; and in it they have wives purified from menstruation, the bleeding of childbirth and bad character; and they have what is greater than that, which is good pleasure from Allah. Allah knows the secrets of His creatures and is aware of their states, and He will recompense them for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:15",
+     "sura": 3,
+     "aya": 15,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ለእነዚያ ለተጠነቀቁት ሰዎች በጌታቸው ዘንድ በሥራቸው ወንዞች የሚፈሱባቸው ገነቶች (አላቸው) በውስጧ ሁልጊዜ ነዋሪዎች ሲኾኑ",
+     "ar": "لِلَّذِينَ اتَّقَوْا عِندَ رَبِّهِمْ جَنَّاتٌ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:16",
+   "ar": "هؤلاء العباد المتقون يقولون: إننا آمنا بك، واتبعنا رسولك محمدًا صلى الله عليه وسلم، فامْحُ عنا ما اقترفناه من ذنوب، ونجنا من عذاب النار.",
+   "sentences": [
+    "እነዚህ ጥንቃቄ ያላቸው ባሮች፡- እኛ በአንተ አመንን፤ መልክተኛህን ሙሐመድን ﷺ ተከተልን፤ የሠራነውን ኃጢአት ከእኛ አብስልን፤ ከእሳትም ቅጣት አድነን ይላሉ።"
+   ],
+   "text": "እነዚህ ጥንቃቄ ያላቸው ባሮች፡- እኛ በአንተ አመንን፤ መልክተኛህን ሙሐመድን ﷺ ተከተልን፤ የሠራነውን ኃጢአት ከእኛ አብስልን፤ ከእሳትም ቅጣት አድነን ይላሉ።",
+   "backSentences": [
+    "These mindful servants say: We have believed in You and followed Your Messenger Muhammad ﷺ, so wipe out from us the sins we committed, and save us from the punishment of the Fire."
+   ],
+   "backTranslation": "These mindful servants say: We have believed in You and followed Your Messenger Muhammad ﷺ, so wipe out from us the sins we committed, and save us from the punishment of the Fire.",
+   "glossaryTerms": [
+    "m.nar",
+    "m.saw",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:17",
+   "ar": "هم الذين اتصفوا بالصبر على الطاعات، وعن المعاصي، وعلى ما يصيبهم من أقدار الله المؤلمة، وبالصدق في الأقوال والأفعال وبالطاعة التامة، وبالإنفاق سرا وعلانية، وبالاستغفار في آخر الليل؛ لأنه مَظِنَّة القبول وإجابة الدعاء.",
+   "sentences": [
+    "እነርሱ በመታዘዞች ላይ፣ ከኃጢአቶች በመራቅና በሚደርስባቸው የአላህ አሳማሚ ውሳኔዎች ላይ በመታገስ፣ በንግግርና በድርጊት እውነተኛ በመሆን፣ ሙሉ በሙሉ በመታዘዝ፣ በድብቅና በግልጽ በመለገስ፣ በሌሊቱ መጨረሻም ምሕረትን በመለመን የተገለጹ ናቸው፤",
+    "ምክንያቱም እርሱ ተቀባይነትና የጸሎት መልስ የሚከጀልበት ጊዜ ነውና።"
+   ],
+   "text": "እነርሱ በመታዘዞች ላይ፣ ከኃጢአቶች በመራቅና በሚደርስባቸው የአላህ አሳማሚ ውሳኔዎች ላይ በመታገስ፣ በንግግርና በድርጊት እውነተኛ በመሆን፣ ሙሉ በሙሉ በመታዘዝ፣ በድብቅና በግልጽ በመለገስ፣ በሌሊቱ መጨረሻም ምሕረትን በመለመን የተገለጹ ናቸው፤ ምክንያቱም እርሱ ተቀባይነትና የጸሎት መልስ የሚከጀልበት ጊዜ ነውና።",
+   "backSentences": [
+    "They are those described by patience in acts of obedience, in keeping from sins and over the painful decrees of Allah that befall them, by truthfulness in word and deed, by complete obedience, by spending secretly and openly, and by asking forgiveness at the end of the night;",
+    "because it is a time in which acceptance and the answering of supplication are hoped for."
+   ],
+   "backTranslation": "They are those described by patience in acts of obedience, in keeping from sins and over the painful decrees of Allah that befall them, by truthfulness in word and deed, by complete obedience, by spending secretly and openly, and by asking forgiveness at the end of the night; because it is a time in which acceptance and the answering of supplication are hoped for.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:18",
+   "ar": "شهد الله أنه المتفرد بالإلهية، وقَرَنَ شهادته بشهادة الملائكة وأهل العلم، على أجلِّ مشهود عليه، وهو توحيده تعالى وقيامه بالعدل، لا إله إلا هو العزيز الذي لا يمتنع عليه شيء أراده، الحكيم في أقواله وأفعاله.",
+   "sentences": [
+    "አላህ በአምላክነት ብቸኛ መሆኑን መሰከረ፤ ምስክርነቱንም ከመላእክትና ከዕውቀት ባለቤቶች ምስክርነት ጋር አቆራኘ፤ ከሚመሰከርለት ሁሉ እጅግ በላቀው ላይ፤ እርሱም – ከፍ ያለው – አንድነቱና በፍትሕ መቆሙ ነው፤ ከእርሱ በስተቀር በእውነት መገዛት የሚገባው የለም፤ የሻውን ነገር ምንም የማይከለክለው አሸናፊ፣ በንግግሮቹና በድርጊቶቹ ጥበበኛ ነው።"
+   ],
+   "text": "አላህ በአምላክነት ብቸኛ መሆኑን መሰከረ፤ ምስክርነቱንም ከመላእክትና ከዕውቀት ባለቤቶች ምስክርነት ጋር አቆራኘ፤ ከሚመሰከርለት ሁሉ እጅግ በላቀው ላይ፤ እርሱም – ከፍ ያለው – አንድነቱና በፍትሕ መቆሙ ነው፤ ከእርሱ በስተቀር በእውነት መገዛት የሚገባው የለም፤ የሻውን ነገር ምንም የማይከለክለው አሸናፊ፣ በንግግሮቹና በድርጊቶቹ ጥበበኛ ነው።",
+   "backSentences": [
+    "Allah bore witness that He alone is God, and He joined His testimony with the testimony of the angels and the people of knowledge, on the greatest thing to which witness is borne, which is His oneness – the Exalted – and His upholding of justice; none deserves worship in truth but He, the Mighty whom nothing withholds from what He wills, the Wise in His words and His acts."
+   ],
+   "backTranslation": "Allah bore witness that He alone is God, and He joined His testimony with the testimony of the angels and the people of knowledge, on the greatest thing to which witness is borne, which is His oneness – the Exalted – and His upholding of justice; none deserves worship in truth but He, the Mighty whom nothing withholds from what He wills, the Wise in His words and His acts.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:19",
+   "ar": "إن الدين الذي ارتضاه الله لخلقه وأرسل به رسله، ولا يَقْبَل غيره هو الإسلام، وهو الانقياد لله وحده بالطاعة والاستسلام له بالعبودية، واتباع الرسل فيما بعثهم الله به في كل حين حتى خُتموا بمحمد صلى الله عليه وسلم، الذي لا يقبل الله مِن أحد بعد بعثته دينًا سوى الإسلام الذي أُرسل به. وما وقع الخلاف بين أهل الكتاب من اليهود والنصارى، فتفرقوا شيعًا وأحزابًا إلا من بعد ما قامت الحجة عليهم بإرسال الرسل وإنزال الكتب؛ بغيًا وحسدًا طلبًا للدنيا. ومن يجحد آيات الله المنزلة وآياته الدالة على ربوبيته وألوهيته، فإن الله سريع الحساب، وسيجزيهم بما كانوا يعملون.",
+   "sentences": [
+    "አላህ ለፍጡራኑ የወደደው፣ መልክተኞቹንም በእርሱ የላከው፣ ሌላውንም የማይቀበለው ሃይማኖት እስልምና ነው፤ እርሱም ለአላህ ብቻ በመታዘዝ መተናነስ፣ በባርነትም ለእርሱ እጅ መስጠት፣ አላህ በላካቸውም ነገር መልክተኞችን በየዘመኑ መከተል ነው፤ በሙሐመድ ﷺ እስኪደመደሙ ድረስ፤ እርሱ ከተላከ በኋላ አላህ ከማንም ከተላከበት እስልምና በስተቀር ሃይማኖትን አይቀበልም።",
+    "የመጽሐፉ ባለቤቶች ከሆኑት ከአይሁድና ከክርስቲያኖች መካከል ክርክር አልተፈጠረም፤ ቡድኖችና ወገኖችም አልሆኑም፤ መልክተኞችን በመላክና መጻሕፍትን በማውረድ ማስረጃ በእነርሱ ላይ ከቆመ በኋላ ቢሆን እንጂ፤",
+    "የቅርቢቱ ዓለም ጥቅምን በመፈለግ ወሰን በማለፍና በምቀኝነት።",
+    "የተወረዱትን የአላህ አንቀጾችና ጌትነቱንና አምላክነቱን የሚያመለክቱትን ምልክቶቹን የሚክድ ሰው አላህ ምርመራው ፈጣን ነው፤ ይሠሩት በነበሩትም ይመነዳቸዋል።"
+   ],
+   "text": "አላህ ለፍጡራኑ የወደደው፣ መልክተኞቹንም በእርሱ የላከው፣ ሌላውንም የማይቀበለው ሃይማኖት እስልምና ነው፤ እርሱም ለአላህ ብቻ በመታዘዝ መተናነስ፣ በባርነትም ለእርሱ እጅ መስጠት፣ አላህ በላካቸውም ነገር መልክተኞችን በየዘመኑ መከተል ነው፤ በሙሐመድ ﷺ እስኪደመደሙ ድረስ፤ እርሱ ከተላከ በኋላ አላህ ከማንም ከተላከበት እስልምና በስተቀር ሃይማኖትን አይቀበልም። የመጽሐፉ ባለቤቶች ከሆኑት ከአይሁድና ከክርስቲያኖች መካከል ክርክር አልተፈጠረም፤ ቡድኖችና ወገኖችም አልሆኑም፤ መልክተኞችን በመላክና መጻሕፍትን በማውረድ ማስረጃ በእነርሱ ላይ ከቆመ በኋላ ቢሆን እንጂ፤ የቅርቢቱ ዓለም ጥቅምን በመፈለግ ወሰን በማለፍና በምቀኝነት። የተወረዱትን የአላህ አንቀጾችና ጌትነቱንና አምላክነቱን የሚያመለክቱትን ምልክቶቹን የሚክድ ሰው አላህ ምርመራው ፈጣን ነው፤ ይሠሩት በነበሩትም ይመነዳቸዋል።",
+   "backSentences": [
+    "The religion that Allah approved for His creatures, sent His messengers with and besides which He accepts no other, is Islam: it is humbling oneself to Allah alone in obedience, yielding to Him in servitude, and following the messengers in every age in what Allah sent them with, until they were sealed with Muhammad ﷺ; after his sending Allah accepts from no one any religion but the Islam he was sent with.",
+    "Dispute did not arise among the people of the Book, the Jews and the Christians, nor did they become sects and parties, except after the proof was established against them by the sending of messengers and the sending down of Books;",
+    "out of transgression and envy, seeking the gain of this world.",
+    "Whoever rejects the sent-down ayat of Allah and His signs that point to His lordship and His divinity, Allah is swift in reckoning, and He will recompense them for what they used to do."
+   ],
+   "backTranslation": "The religion that Allah approved for His creatures, sent His messengers with and besides which He accepts no other, is Islam: it is humbling oneself to Allah alone in obedience, yielding to Him in servitude, and following the messengers in every age in what Allah sent them with, until they were sealed with Muhammad ﷺ; after his sending Allah accepts from no one any religion but the Islam he was sent with. Dispute did not arise among the people of the Book, the Jews and the Christians, nor did they become sects and parties, except after the proof was established against them by the sending of messengers and the sending down of Books; out of transgression and envy, seeking the gain of this world. Whoever rejects the sent-down ayat of Allah and His signs that point to His lordship and His divinity, Allah is swift in reckoning, and He will recompense them for what they used to do.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.hisab",
+    "m.islam",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:20",
+   "ar": "فإن جادلك -أيها الرسول- أهل الكتاب في التوحيد بعد أن أقمت الحجة عليهم فقل لهم: إنني أخلصت لله وحده فلا أشرك به أحدًا، وكذلك من اتبعني من المؤمنين، أخلصوا لله وانقادوا له. وقل لهم ولمشركي العرب وغيرهم: إن أسلمتم فأنتم على الطريق المستقيم والهدى والحق، وإن توليتم فحسابكم على الله، وليس عليَّ إلا البلاغ، وقد أبلغتكم وأقمت عليكم الحجة. والله بصير بالعباد، لا يخفى عليه من أمرهم شيء.",
+   "sentences": [
+    "– መልክተኛው ሆይ – የመጽሐፉ ባለቤቶች ማስረጃን በእነርሱ ላይ ካቆምክ በኋላ ስለ አንድነት ቢከራከሩህ፡- እኔ ለአላህ ብቻ ራሴን አጠራሁ፤ በእርሱም አንድንም አላጋራም፤ ከምእምናንም የተከተሉኝ እንደዚሁ ለአላህ አጠሩ፤ ለእርሱም ታዘዙ በላቸው።",
+    "ለእነርሱና ለዐረብ አጋሪዎችና ለሌሎችም፡- ብትሰልሙ በቀጥተኛው መንገድ፣ በመምራትና በእውነት ላይ ናችሁ፤ ብትዞሩ ግን ምርመራችሁ በአላህ ላይ ነው፤ በእኔ ላይ ማድረስ እንጂ ሌላ የለብኝም፤ አድርሻችኋለሁ፤ ማስረጃንም በእናንተ ላይ አቁሜያለሁ በላቸው።",
+    "አላህም ባሮቹን ተመልካች ነው፤ ከጉዳያቸው ምንም አይሰወርበትም።"
+   ],
+   "text": "– መልክተኛው ሆይ – የመጽሐፉ ባለቤቶች ማስረጃን በእነርሱ ላይ ካቆምክ በኋላ ስለ አንድነት ቢከራከሩህ፡- እኔ ለአላህ ብቻ ራሴን አጠራሁ፤ በእርሱም አንድንም አላጋራም፤ ከምእምናንም የተከተሉኝ እንደዚሁ ለአላህ አጠሩ፤ ለእርሱም ታዘዙ በላቸው። ለእነርሱና ለዐረብ አጋሪዎችና ለሌሎችም፡- ብትሰልሙ በቀጥተኛው መንገድ፣ በመምራትና በእውነት ላይ ናችሁ፤ ብትዞሩ ግን ምርመራችሁ በአላህ ላይ ነው፤ በእኔ ላይ ማድረስ እንጂ ሌላ የለብኝም፤ አድርሻችኋለሁ፤ ማስረጃንም በእናንተ ላይ አቁሜያለሁ በላቸው። አላህም ባሮቹን ተመልካች ነው፤ ከጉዳያቸው ምንም አይሰወርበትም።",
+   "backSentences": [
+    "– O Messenger – if the people of the Book dispute with you about the oneness after you have established the proof against them, say to them: I have made myself pure for Allah alone and associate no one with Him, and likewise those of the believers who follow me have made themselves pure for Allah and submitted to Him.",
+    "And say to them and to the polytheists of the Arabs and others: If you submit, you are on the straight path, guidance and truth; but if you turn away, your reckoning is with Allah, and nothing is on me but conveying; I have conveyed to you and established the proof against you.",
+    "And Allah is the Seer of His servants; nothing of their affair is hidden from Him."
+   ],
+   "backTranslation": "– O Messenger – if the people of the Book dispute with you about the oneness after you have established the proof against them, say to them: I have made myself pure for Allah alone and associate no one with Him, and likewise those of the believers who follow me have made themselves pure for Allah and submitted to Him. And say to them and to the polytheists of the Arabs and others: If you submit, you are on the straight path, guidance and truth; but if you turn away, your reckoning is with Allah, and nothing is on me but conveying; I have conveyed to you and established the proof against you. And Allah is the Seer of His servants; nothing of their affair is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:21",
+   "ar": "إن الذين يجحدون بالدلائل الواضحة وما جاء به المرسلون، ويقتلون أنبياء الله ظلمًا بغير حق، ويقتلون الذين يأمرون بالعدل واتباع طريق الأنبياء، فبشِّرهم بعذاب موجع.",
+   "sentences": [
+    "እነዚያ ግልጽ ማስረጃዎችንና መልክተኞቹ ያመጡትን የሚክዱ፣ የአላህንም ነቢያት ያለ አግባብ በበደል የሚገድሉ፣ በፍትሕና የነቢያትን መንገድ በመከተል የሚያዙትንም የሚገድሉ፣ በአሳማሚ ቅጣት አብስራቸው።"
+   ],
+   "text": "እነዚያ ግልጽ ማስረጃዎችንና መልክተኞቹ ያመጡትን የሚክዱ፣ የአላህንም ነቢያት ያለ አግባብ በበደል የሚገድሉ፣ በፍትሕና የነቢያትን መንገድ በመከተል የሚያዙትንም የሚገድሉ፣ በአሳማሚ ቅጣት አብስራቸው።",
+   "backSentences": [
+    "Those who reject the clear proofs and what the messengers brought, kill the Prophets of Allah unjustly without right, and kill those who command justice and following the way of the Prophets, give them tidings of a painful punishment."
+   ],
+   "backTranslation": "Those who reject the clear proofs and what the messengers brought, kill the Prophets of Allah unjustly without right, and kill those who command justice and following the way of the Prophets, give them tidings of a painful punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:22",
+   "ar": "أولئك الذين بطلت أعمالهم في الدنيا والآخرة، فلا يُقبل لهم عمل، وما لهم من ناصرٍ ينصرهم من عذاب الله.",
+   "sentences": [
+    "እነዚያ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ሥራዎቻቸው የተበላሹ ናቸው፤ ለእነርሱ ምንም ሥራ ተቀባይነት የለውም፤ ከአላህ ቅጣት የሚረዳቸው ረዳትም የላቸውም።"
+   ],
+   "text": "እነዚያ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ሥራዎቻቸው የተበላሹ ናቸው፤ ለእነርሱ ምንም ሥራ ተቀባይነት የለውም፤ ከአላህ ቅጣት የሚረዳቸው ረዳትም የላቸውም።",
+   "backSentences": [
+    "Those are the ones whose deeds have come to nothing in this world and the Hereafter; no deed of theirs is accepted, and they have no helper to help them against the punishment of Allah."
+   ],
+   "backTranslation": "Those are the ones whose deeds have come to nothing in this world and the Hereafter; no deed of theirs is accepted, and they have no helper to help them against the punishment of Allah.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
