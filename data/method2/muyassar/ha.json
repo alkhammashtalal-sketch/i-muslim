@@ -10,6 +10,147 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:7:1",
+   "ar": "سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara."
+   ],
+   "text": "Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara.",
+   "backSentences": [
+    "The discussion of the disjointed letters has gone before at the beginning of Surat al-Baqarah."
+   ],
+   "backTranslation": "The discussion of the disjointed letters has gone before at the beginning of Surat al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:2",
+   "ar": "هذا القرآن كتاب عظيم أنزله الله عليك -أيها الرسول- فلا يكن في صدرك شك منه في أنه أنزل من عند الله، ولا تتحرج في إبلاغه والإنذار به، أنزلناه إليك؛ لتخوف به الكافرين وتذكر المؤمنين.",
+   "sentences": [
+    "Wannan Alƙur'ãni Littãfi ne mai girma wanda Allah Ya saukar zuwa gare ka – ya kai Manzo –, sabõda haka kada wata shakka ta kasance a cikin ƙirjinka daga gare shi game da cewa an saukar da shi daga wurin Allah, kuma kada ka ji ƙunci a cikin iyar da shi da gargaɗi da shi; Mun saukar da shi zuwa gare ka;",
+    "dõmin ka tsoratar da kãfirai da shi, kuma ka tunatar da mũminai."
+   ],
+   "text": "Wannan Alƙur'ãni Littãfi ne mai girma wanda Allah Ya saukar zuwa gare ka – ya kai Manzo –, sabõda haka kada wata shakka ta kasance a cikin ƙirjinka daga gare shi game da cewa an saukar da shi daga wurin Allah, kuma kada ka ji ƙunci a cikin iyar da shi da gargaɗi da shi; Mun saukar da shi zuwa gare ka; dõmin ka tsoratar da kãfirai da shi, kuma ka tunatar da mũminai.",
+   "backSentences": [
+    "This Qur'an is a great Book which Allah sent down to you – O Messenger –, so let there be no doubt in your breast about it as to its having been sent down from Allah, and do not feel straitened in conveying it and warning with it; We sent it down to you;",
+    "so that you frighten the disbelievers with it, and remind the believers."
+   ],
+   "backTranslation": "This Qur'an is a great Book which Allah sent down to you – O Messenger –, so let there be no doubt in your breast about it as to its having been sent down from Allah, and do not feel straitened in conveying it and warning with it; We sent it down to you; so that you frighten the disbelievers with it, and remind the believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:3",
+   "ar": "اتبعوا -أيها الناس- ما أُنزل إليكم من ربكم من الكتاب والسنة بامتثال الأوامر واجتناب النواهي، ولا تتبعوا من دون الله أولياء كالشياطين والأحبار والرهبان. إنكم قليلا ما تتعظون، وتعتبرون، فترجعون إلى الحق.",
+   "sentences": [
+    "Ya ku mutãne, “Ku bi abin da aka saukar zuwa gare ku daga Ubangijinku” [Sũrar Al-A'raf 7:3, ma'anar Alƙur'ãni ta Gummi] na Littãfi da Sunna ta hanyar bin umurni da nisantar abin da aka hana, kuma kada ku bi wasu majiɓinta baicin Allah kamar Shaiɗanu da Ahbãr da Ruhbãnãwa.",
+    "Lalle ku, kaɗan ne kuke karɓar wa'azi, kuma kuke lura, har ku kõma zuwa ga gaskiya."
+   ],
+   "text": "Ya ku mutãne, “Ku bi abin da aka saukar zuwa gare ku daga Ubangijinku” [Sũrar Al-A'raf 7:3, ma'anar Alƙur'ãni ta Gummi] na Littãfi da Sunna ta hanyar bin umurni da nisantar abin da aka hana, kuma kada ku bi wasu majiɓinta baicin Allah kamar Shaiɗanu da Ahbãr da Ruhbãnãwa. Lalle ku, kaɗan ne kuke karɓar wa'azi, kuma kuke lura, har ku kõma zuwa ga gaskiya.",
+   "backSentences": [
+    "O people, \"go after what has been sent down to you from your Lord\" [7:3, translation of the meanings by Gummi] of the Book and the Sunnah by keeping the commands and avoiding what is forbidden, and do not follow guardians other than Allah, such as the devils and the rabbis and the monks.",
+    "Surely you, little is it that you accept admonition, and take heed, so that you return to the truth."
+   ],
+   "backTranslation": "O people, \"go after what has been sent down to you from your Lord\" [7:3, translation of the meanings by Gummi] of the Book and the Sunnah by keeping the commands and avoiding what is forbidden, and do not follow guardians other than Allah, such as the devils and the rabbis and the monks. Surely you, little is it that you accept admonition, and take heed, so that you return to the truth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.shaytan"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:3",
+     "sura": 7,
+     "aya": 3,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ku bi abin da aka saukar zuwa gare ku daga Ubangijinku",
+     "ar": "اتَّبِعُوا مَا أُنزِلَ إِلَيْكُم مِّن رَّبِّكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:4",
+   "ar": "وكثير من القرى أهلكنا أهلها بسبب مخالفة رسلنا وتكذيبهم، فأعقبهم ذلك خزي الدنيا موصولا بذلِّ الآخرة، فجاءهم عذابنا مرة وهم نائمون ليلا ومرة وهم نائمون نهارًا. وخَصَّ الله هذين الوقتين؛ لأنهما وقتان للسكون والاستراحة، فمجيء العذاب فيهما أفظع وأشد.",
+   "sentences": [
+    "Kuma da yawa daga alƙaryu Muka halaka mutãnensu sabõda sãɓa wa Manzanninmu da ƙaryata su, sai wannan ya biyo musu da wulãkancin dũniya haɗe da ƙasƙancin Lãhira, sai azãbarMu ta jẽ musu wani lõkaci alhãli sunã barci da dare, wani lõkaci kuma alhãli sunã barci da rãna.",
+    "Kuma Allah Ya keɓe waɗannan lõkuta biyu;",
+    "sabõda sũ lõkuta ne na kwanciyar hankali da hũtawa, sabõda haka zuwan azãba a cikinsu ya fi muni, kuma ya fi tsanani."
+   ],
+   "text": "Kuma da yawa daga alƙaryu Muka halaka mutãnensu sabõda sãɓa wa Manzanninmu da ƙaryata su, sai wannan ya biyo musu da wulãkancin dũniya haɗe da ƙasƙancin Lãhira, sai azãbarMu ta jẽ musu wani lõkaci alhãli sunã barci da dare, wani lõkaci kuma alhãli sunã barci da rãna. Kuma Allah Ya keɓe waɗannan lõkuta biyu; sabõda sũ lõkuta ne na kwanciyar hankali da hũtawa, sabõda haka zuwan azãba a cikinsu ya fi muni, kuma ya fi tsanani.",
+   "backSentences": [
+    "And many of the towns, We destroyed their people because of opposing Our Messengers and belying them, so that brought upon them the disgrace of this world joined to the abasement of the Hereafter, and Our punishment came to them at one time while they were sleeping by night, and at another time while they were sleeping by day.",
+    "And Allah singled out these two times;",
+    "because they are times of rest of mind and repose, so the coming of the punishment in them is more dreadful, and more severe."
+   ],
+   "backTranslation": "And many of the towns, We destroyed their people because of opposing Our Messengers and belying them, so that brought upon them the disgrace of this world joined to the abasement of the Hereafter, and Our punishment came to them at one time while they were sleeping by night, and at another time while they were sleeping by day. And Allah singled out these two times; because they are times of rest of mind and repose, so the coming of the punishment in them is more dreadful, and more severe.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:5",
+   "ar": "فما كان قولهم عند مجيء العذاب إلا الإقرار بالذنوب والإساءة، وأنهم حقيقون بالعذاب الذي نزل بهم.",
+   "sentences": [
+    "Sa'an nan maganarsu a lõkacin zuwan azãba ba ta kasance ba fãce yarda da zunubai da mũnanawa, kuma cewa lalle sũ sun cancanci azãbar da ta sauka gare su."
+   ],
+   "text": "Sa'an nan maganarsu a lõkacin zuwan azãba ba ta kasance ba fãce yarda da zunubai da mũnanawa, kuma cewa lalle sũ sun cancanci azãbar da ta sauka gare su.",
+   "backSentences": [
+    "Then their saying at the time the punishment came was nothing but admitting the sins and the evil-doing, and that they deserved the punishment that came down upon them."
+   ],
+   "backTranslation": "Then their saying at the time the punishment came was nothing but admitting the sins and the evil-doing, and that they deserved the punishment that came down upon them.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:6",
+   "ar": "فلنسألن الأمم الذي أرسل إليهم المرسلون: ماذا أجبتم رسلنا إليكم؟ ولنسْألَنَّ المرسلين عن تبليغهم لرسالات ربهم، وعمَّا أجابتهم به أممهم.",
+   "sentences": [
+    "Sa'an nan lalle Munã tambayar al'ummõmin da aka aika Manzanni zuwa gare su: Mẽne ne kuka amsa wa Manzanninmu zuwa gare ku?",
+    "Kuma lalle Munã tambayar Manzanni game da iyar da su ga sãƙonnin Ubangijinsu, da abin da al'ummõminsu suka amsa musu da shi."
+   ],
+   "text": "Sa'an nan lalle Munã tambayar al'ummõmin da aka aika Manzanni zuwa gare su: Mẽne ne kuka amsa wa Manzanninmu zuwa gare ku? Kuma lalle Munã tambayar Manzanni game da iyar da su ga sãƙonnin Ubangijinsu, da abin da al'ummõminsu suka amsa musu da shi.",
+   "backSentences": [
+    "Then We will surely ask the nations to whom Messengers were sent: What did you answer Our Messengers to you?",
+    "And We will surely ask the Messengers about their conveying of the messages of their Lord, and about what their nations answered them with."
+   ],
+   "backTranslation": "Then We will surely ask the nations to whom Messengers were sent: What did you answer Our Messengers to you? And We will surely ask the Messengers about their conveying of the messages of their Lord, and about what their nations answered them with.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:8:2",
    "ar": "إنما المؤمنون بالله حقًا هم الذين إذا ذُكِر الله فزعت قلوبهم، وإذا تليت عليهم آيات القرآن زادتهم إيمانًا مع إيمانهم، لتدبرهم لمعانيه وعلى الله تعالى يتوكلون، فلا يرجون غيره، ولا يرهبون سواه.",
    "sentences": [
