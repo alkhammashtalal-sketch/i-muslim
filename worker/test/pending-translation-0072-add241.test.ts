@@ -23,7 +23,7 @@ import { ADD241_PENDING, PENDING_TR, type PendingStrings } from '../../web/src/v
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
-const KEYS: (keyof PendingStrings)[] = ['note', 'unclear', 'unclearLabel', 'mail', 'mailLabel', 'mailBody', 'copied', 'draftTafsir', 'draftHadithSharh', 'draftHadithBenefits', 'draftNamesSharh']
+const KEYS: (keyof PendingStrings)[] = ['note', 'unclear', 'unclearLabel', 'mail', 'mailLabel', 'mailBody', 'copied', 'draftTafsir', 'draftHadithSharh', 'draftHadithBenefits', 'draftNamesSharh', 'instant', 'instantLabel', 'instantBusy', 'instantNote', 'instantHide', 'instantHideLabel', 'instantFailed']
 const DRAFTS: (keyof PendingStrings)[] = ['draftTafsir', 'draftHadithSharh', 'draftHadithBenefits', 'draftNamesSharh']
 const ARABIC_LETTERS = /[ء-يٱ-ۓ]/
 // interfaces written in the Arabic script (their own words may hold its letters, never Arabic's own text)
@@ -231,8 +231,10 @@ describe('the strings in each served interface language', () => {
     if (m.length) console.info(`add241: the button still in English in ${m.length} interface languages: ${m.join(' ')}`)
     expect(m).toEqual([...ADD241_PENDING].sort())
   })
-  it.runIf(process.env.ADD241_STRICT === '1')('strict (ADD241_STRICT=1): every served language has its own button text', () => {
-    expect(missing(), `still pending; their files: relay/w1/0072-review-queue/add241-strings.json`).toEqual([])
+  // Strict: every served language has its own button text, except Fulfulde (ff), which keeps English by Talal's ruling
+  // (no native reader has reviewed it) and the nine English-interface languages (not served with their own interface).
+  it.runIf(process.env.ADD241_STRICT === '1')('strict (ADD241_STRICT=1): every served language has its own button text, except ff by design', () => {
+    expect(missing(), `still pending; their files: relay/w1/0072-review-queue/add241-strings.json`).toEqual(['ff'])
   })
   it('a language whose button is translated has every key translated (and the same placeholders: {ref} in the drafts only)', () => {
     for (const [l, s] of strings) {

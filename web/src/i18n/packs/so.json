@@ -3039,5 +3039,25 @@
   "title": "Xadiiska Qudsiga ee maalinta",
   "of": "{n} ka mid ah {m}",
   "count": "Xadiiska {n} ee {m}"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "Turjumaadda qoraalkan luuqadaada waa socotaa",
+  "unclear": "Ma fahmin?",
+  "unclearLabel": "Ma fahmin? Weydii macnaha qoraalkan",
+  "mail": "Nala soo xiriir",
+  "mailLabel": "Nala soo xiriir, app-ka emailka ayaa furmi doona",
+  "mailBody": "Fadlan halkan ku qor su'aashaada ku saabsan macnaha qoraalkan.",
+  "copied": "Cinwaanka emailka waa la koobiyeeyey",
+  "draftTafsir": "Maxay tafsiirka aayadda {ref} ka dhigan tahay?",
+  "draftHadithSharh": "Maxay sharraxaadda hadiiska lambarkiisu yahay {ref} ka dhigan tahay?",
+  "draftHadithBenefits": "Maxay faa'iidooyinka hadiiska lambarkiisu yahay {ref} yihiin?",
+  "draftNamesSharh": "Maxay magaca Alle {ref} ka dhigan tahay?",
+  "instant": "Turjumaad degdeg ah",
+  "instantLabel": "Turjumaad degdeg ah, aaladdaadu qoraalkan way turjumaysaa",
+  "instantBusy": "Waa la turjumayaa…",
+  "instantNote": "Turjumaad mashiin degdeg ah, lama eegin",
+  "instantHide": "Qari",
+  "instantHideLabel": "Qari: turjumaad degdeg ah",
+  "instantFailed": "Hadda lama turjumi karo; qoraalka Carabiga wuxuu ku sii jiraa sidiisii"
  }
 }

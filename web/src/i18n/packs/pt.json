@@ -3155,5 +3155,25 @@
   "title": "Hadith qudsi do dia",
   "of": "{n} de {m}",
   "count": "Hadith {n} de {m}"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "A tradução deste texto para o seu idioma está em andamento",
+  "unclear": "Não ficou claro?",
+  "unclearLabel": "Não ficou claro? Pergunte sobre o significado deste texto",
+  "mail": "Escreva para nós",
+  "mailLabel": "Escreva para nós, abre o aplicativo de e-mail",
+  "mailBody": "Escreva aqui a sua pergunta sobre o significado deste texto.",
+  "copied": "E-mail copiado",
+  "draftTafsir": "O que significa o tafsir do versículo {ref}?",
+  "draftHadithSharh": "O que significa a explicação do hadith número {ref}?",
+  "draftHadithBenefits": "Quais são os ensinamentos do hadith número {ref}?",
+  "draftNamesSharh": "O que significa o nome de Allah {ref}?",
+  "instant": "Tradução instantânea",
+  "instantLabel": "Tradução instantânea, seu aparelho traduz este texto",
+  "instantBusy": "Traduzindo…",
+  "instantNote": "Tradução automática instantânea, não revisada",
+  "instantHide": "Ocultar",
+  "instantHideLabel": "Ocultar: tradução instantânea",
+  "instantFailed": "Não foi possível traduzir agora; o texto árabe permanece como está"
  }
 }

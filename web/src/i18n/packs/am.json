@@ -2994,5 +2994,25 @@
   "title": "የዕለቱ ቁድሲ ሐዲሥ",
   "of": "ከ{m} ውስጥ {n}",
   "count": "ሐዲሥ {n} ከ{m}"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "የዚህ ጽሑፍ ትርጉም ወደ ቋንቋዎ እየተዘጋጀ ነው",
+  "unclear": "አልገባዎትም?",
+  "unclearLabel": "አልገባዎትም? ስለዚህ ጽሑፍ ትርጉም ይጠይቁ",
+  "mail": "ጻፉልን",
+  "mailLabel": "ጻፉልን፣ የኢሜይል መተግበሪያ ይከፈታል",
+  "mailBody": "እባክዎ ስለዚህ ጽሑፍ ትርጉም ያለዎትን ጥያቄ እዚህ ይጻፉ።",
+  "copied": "የኢሜይል አድራሻ ተቀድቷል",
+  "draftTafsir": "የአያህ {ref} ተፍሲር ምን ማለት ነው?",
+  "draftHadithSharh": "የሐዲስ ቁጥር {ref} ማብራሪያ ምን ማለት ነው?",
+  "draftHadithBenefits": "የሐዲስ ቁጥር {ref} ጥቅሞች ምንድን ናቸው?",
+  "draftNamesSharh": "የአላህ ስም {ref} ምን ማለት ነው?",
+  "instant": "ፈጣን ትርጉም",
+  "instantLabel": "ፈጣን ትርጉም፣ መሣሪያዎ ይህን ጽሑፍ ይተረጉማል",
+  "instantBusy": "እየተረጎመ ነው…",
+  "instantNote": "ፈጣን የማሽን ትርጉም፣ ያልተገመገመ",
+  "instantHide": "ደብቅ",
+  "instantHideLabel": "ደብቅ: ፈጣን ትርጉም",
+  "instantFailed": "አሁን ትርጉሙን ማድረግ አልተቻለም፤ የዐረብኛው ጽሑፍ እንዳለ ይቆያል"
  }
 }

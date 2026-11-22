@@ -3018,5 +3018,25 @@
   "title": "Günün qüdsi hədisi",
   "of": "{m} hədisdən {n}",
   "count": "{m} hədisdən {n}-ci hədis"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "Bu mətnin sizin dilinizə tərcüməsi hazırlanır",
+  "unclear": "Aydın deyil?",
+  "unclearLabel": "Aydın deyil? Bu mətnin mənası barədə soruşun",
+  "mail": "Bizə yazın",
+  "mailLabel": "Bizə yazın, poçt tətbiqi açılacaq",
+  "mailBody": "Zəhmət olmasa, bu mətnin mənası ilə bağlı sualınızı burada yazın.",
+  "copied": "E-poçt ünvanı kopyalandı",
+  "draftTafsir": "{ref} ayəsinin təfsiri nəyi bildirir?",
+  "draftHadithSharh": "{ref} nömrəli hədisin şərhi nəyi bildirir?",
+  "draftHadithBenefits": "{ref} nömrəli hədisin faydaları nədir?",
+  "draftNamesSharh": "Allahın {ref} adının mənası nədir?",
+  "instant": "Ani tərcümə",
+  "instantLabel": "Ani tərcümə, cihazınız bu mətni tərcümə edir",
+  "instantBusy": "Tərcümə olunur…",
+  "instantNote": "Ani maşın tərcüməsi, yoxlanılmayıb",
+  "instantHide": "Gizlət",
+  "instantHideLabel": "Gizlət: ani tərcümə",
+  "instantFailed": "Tərcümə indi edilə bilmədi; ərəbcə mətn olduğu kimi qalır"
  }
 }

@@ -3047,5 +3047,25 @@
   "title": "Hadithi Qudsi ya siku",
   "of": "{n} kati ya {m}",
   "count": "Hadithi ya {n} kati ya {m}"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "Tafsiri ya maandishi haya kwa lugha yako inaendelea",
+  "unclear": "Hukuelewa?",
+  "unclearLabel": "Hukuelewa? Uliza kuhusu maana ya maandishi haya",
+  "mail": "Tuandikie",
+  "mailLabel": "Tuandikie, itafungua programu ya barua pepe",
+  "mailBody": "Tafadhali andika hapa swali lako kuhusu maana ya maandishi haya.",
+  "copied": "Anwani ya barua pepe imenakiliwa",
+  "draftTafsir": "Ufafanuzi (tafsir) wa aya {ref} unamaanisha nini?",
+  "draftHadithSharh": "Maelezo ya hadith namba {ref} yanamaanisha nini?",
+  "draftHadithBenefits": "Faida za hadith namba {ref} ni zipi?",
+  "draftNamesSharh": "Jina la Allah {ref} linamaanisha nini?",
+  "instant": "Tafsiri ya papo hapo",
+  "instantLabel": "Tafsiri ya papo hapo, kifaa chako kinatafsiri maandishi haya",
+  "instantBusy": "Inatafsiriwa…",
+  "instantNote": "Tafsiri ya mashine ya papo hapo, haijakaguliwa",
+  "instantHide": "Ficha",
+  "instantHideLabel": "Ficha: tafsiri ya papo hapo",
+  "instantFailed": "Haikuwezekana kutafsiri sasa; maandishi ya Kiarabu yanabaki yalivyo"
  }
 }

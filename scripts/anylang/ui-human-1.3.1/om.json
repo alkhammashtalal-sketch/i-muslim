@@ -3508,5 +3508,25 @@
   "c087b8e5": "Kutaalee wudu'aa",
   "18a88df1": "Xumuruu",
   "2c924e30": "Yaadannoo"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "Hiikkaan barreeffamni kun afaan keessanitti jijjiramaa jira",
+  "unclear": "Hin hubanne?",
+  "unclearLabel": "Hin hubanne? Hiikkaa barreeffama kanaa gaafadhaa",
+  "mail": "Nu barreessaa",
+  "mailLabel": "Nu barreessaa, appii imeelii ni banama",
+  "mailBody": "Maaloo gaaffii keessan hiikkaa barreeffama kanaa irratti asitti barreessaa.",
+  "copied": "Teessoon imeelii kopee ta'eera",
+  "draftTafsir": "Tafsiirri aayaa {ref} maal jechuu dha?",
+  "draftHadithSharh": "Ibsi hadiisa lakkoofsa {ref} maal jechuu dha?",
+  "draftHadithBenefits": "Faayidaaleen hadiisa lakkoofsa {ref} maali?",
+  "draftNamesSharh": "Maqaan Allaahii {ref} maal jechuu dha?",
+  "instant": "Jijjiirama saffisaa",
+  "instantLabel": "Jijjiirama saffisaa, meeshaan keessan barreeffama kana jijjiira",
+  "instantBusy": "Jijjiiramaa jira…",
+  "instantNote": "Hiika makiinaan saffisaa, hin sakatta'amne",
+  "instantHide": "Dhoksi",
+  "instantHideLabel": "Dhoksi: jijjiirama saffisaa",
+  "instantFailed": "Amma jijjiiruu hin dandeenye; barreeffamni Arabaa akkuma jiru ni turra"
  }
 }

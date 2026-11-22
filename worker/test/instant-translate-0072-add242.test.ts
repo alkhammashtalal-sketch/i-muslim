@@ -382,12 +382,12 @@ describe('the strings (Arabic and English here, the others pending with add241�
       expect(PENDING_TR.en[k], k).not.toMatch(/[ء-ي!]/)
     }
   })
-  it('the screen-reader names start with the visible words (WCAG 2.5.3); a pending language reads English', () => {
+  it('the screen-reader names start with the visible words (WCAG 2.5.3); fr reads its own words', () => {
     for (const l of ['ar', 'en', 'fr', 'ur'] as const) {
       expect(PENDING_TR[l].instantLabel.startsWith(PENDING_TR[l].instant), l).toBe(true)
       expect(PENDING_TR[l].instantHideLabel.startsWith(PENDING_TR[l].instantHide), l).toBe(true)
     }
-    expect(PENDING_TR.fr.instant).toBe(PENDING_TR.en.instant)
+    expect(PENDING_TR.fr.instant).toBe('Traduction instantanée')
   })
 })
 

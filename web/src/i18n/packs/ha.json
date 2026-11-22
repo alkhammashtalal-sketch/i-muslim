@@ -3057,5 +3057,25 @@
   "title": "Hadisin Ƙudusi na yini",
   "of": "{n} cikin {m}",
   "count": "Hadisi na {n} cikin {m}"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "Ana ci gaba da fassara wannan rubutu zuwa harshenku",
+  "unclear": "Ba ku fahimta ba?",
+  "unclearLabel": "Ba ku fahimta ba? Tambayi ma'anar wannan rubutu",
+  "mail": "Rubuto mana",
+  "mailLabel": "Rubuto mana, zai buɗe aikace-aikacen imel",
+  "mailBody": "Don Allah ku rubuta tambayarku game da ma'anar wannan rubutu a nan.",
+  "copied": "An kwafi adireshin imel",
+  "draftTafsir": "Menene ma'anar tafsirin ayar {ref}?",
+  "draftHadithSharh": "Menene ma'anar sharhin hadisi mai lamba {ref}?",
+  "draftHadithBenefits": "Menene amfanin hadisi mai lamba {ref}?",
+  "draftNamesSharh": "Menene ma'anar sunan Allah {ref}?",
+  "instant": "Fassara nan take",
+  "instantLabel": "Fassara nan take, na'urarka tana fassara wannan rubutu",
+  "instantBusy": "Ana fassarawa…",
+  "instantNote": "Fassarar na'ura nan take, ba a duba ta ba",
+  "instantHide": "Ɓoye",
+  "instantHideLabel": "Ɓoye: fassara nan take",
+  "instantFailed": "Ba a iya yin fassarar yanzu ba; rubutun Larabci zai kasance kamar yadda yake"
  }
 }

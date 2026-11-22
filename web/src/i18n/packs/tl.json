@@ -3088,5 +3088,25 @@
   "title": "Ḥadīth Qudsī ng araw",
   "of": "{n} sa {m}",
   "count": "Ḥadīth {n} sa {m}"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "Isinasalin pa ang tekstong ito sa iyong wika",
+  "unclear": "Hindi malinaw?",
+  "unclearLabel": "Hindi malinaw? Magtanong tungkol sa kahulugan ng tekstong ito",
+  "mail": "Sumulat sa amin",
+  "mailLabel": "Sumulat sa amin, magbubukas ang app ng email",
+  "mailBody": "Pakisulat dito ang iyong tanong tungkol sa kahulugan ng tekstong ito.",
+  "copied": "Kinopya ang email address",
+  "draftTafsir": "Ano ang ibig sabihin ng tafsir ng talata {ref}?",
+  "draftHadithSharh": "Ano ang ibig sabihin ng paliwanag ng hadith bilang {ref}?",
+  "draftHadithBenefits": "Ano ang mga aral ng hadith bilang {ref}?",
+  "draftNamesSharh": "Ano ang ibig sabihin ng pangalan ng Allāh na {ref}?",
+  "instant": "Agarang salin",
+  "instantLabel": "Agarang salin, isasalin ng iyong device ang tekstong ito",
+  "instantBusy": "Isinasalin…",
+  "instantNote": "Agarang salin ng makina, hindi pa nirerepaso",
+  "instantHide": "Itago",
+  "instantHideLabel": "Itago: agarang salin",
+  "instantFailed": "Hindi maisalin ngayon; mananatili ang tekstong Arabic gaya ng dati"
  }
 }
