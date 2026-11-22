@@ -5634,6 +5634,572 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3160:sharh",
+   "hadith": "3160",
+   "field": "sharh",
+   "ar": "قال ابن عباس رضي الله عنهما لعطاء بن أبي رباح: ألا أريك امرأة من أهل الجنة؟ \n\nقال عطاء: بلى، قال: هذه المرأة الحبشية السوداء، أتت النبي صلى الله عليه وسلم، قالت: \n\nإن بي مرض فأصرع وإني أتكشف ويظهر شيء من جسدي وأنا لا أشعر، فادع الله أن يعافيني، قال: \n\nإن شئت صبرت ولك الجنة، وإن شئت دعوت الله أن يعافيك، قالت: \n\nأصبر إذن، ثم قالت: \n\nفادع الله أن لا أتكشف إن صرعت، فدعا الله لها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3160",
+   "sentences": [
+    "இப்னு அப்பாஸ் ரழியல்லாஹு அன்ஹுமா கூறினார்கள் «لعطاء بن أبي رباح: ألا أريك امرأة من أهل الجنة»?",
+    "அதா கூறினார்: ஆம், அவர் கூறினார்: இந்த கறுப்பு அபிசீனியப் பெண்தான், அவர் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் வந்து கூறினார்:",
+    "எனக்கு ஒரு நோய் உள்ளது «فأصرع وإني أتكشف», நான் உணராமலேயே என் உடலில் சில பகுதி வெளிப்படுகிறது, «فادع الله أن يعافيني», அவர்கள் கூறினார்கள்:",
+    "«إن شئت صبرت ولك الجنة، وإن شئت دعوت الله أن يعافيك، قالت»:",
+    "பொறுமை காப்பேன், பின் கூறினார்:",
+    "«فادع الله أن لا أتكشف» வலிப்பு வந்தால்; அவருக்காக அல்லாஹ்விடம் துஆ செய்தார்கள்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": "இப்னு அப்பாஸ் ரழியல்லாஹு அன்ஹுமா கூறினார்கள் «لعطاء بن أبي رباح: ألا أريك امرأة من أهل الجنة»?\n\nஅதா கூறினார்: ஆம், அவர் கூறினார்: இந்த கறுப்பு அபிசீனியப் பெண்தான், அவர் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் வந்து கூறினார்:\n\nஎனக்கு ஒரு நோய் உள்ளது «فأصرع وإني أتكشف», நான் உணராமலேயே என் உடலில் சில பகுதி வெளிப்படுகிறது, «فادع الله أن يعافيني», அவர்கள் கூறினார்கள்:\n\n«إن شئت صبرت ولك الجنة، وإن شئت دعوت الله أن يعافيك، قالت»:\n\nபொறுமை காப்பேன், பின் கூறினார்:\n\n«فادع الله أن لا أتكشف» வலிப்பு வந்தால்; அவருக்காக அல்லாஹ்விடம் துஆ செய்தார்கள்.",
+   "backSentences": [
+    "Ibn Abbas, may Allah be pleased with them both, said «لعطاء بن أبي رباح: ألا أريك امرأة من أهل الجنة»?",
+    "Ata said: Yes; he said: It is this black Abyssinian woman; she came to the Prophet, peace and blessings of Allah be upon him, and said:",
+    "An illness is on me «فأصرع وإني أتكشف» and something of my body shows while I do not feel it, «فادع الله أن يعافيني»; he said:",
+    "«إن شئت صبرت ولك الجنة، وإن شئت دعوت الله أن يعافيك، قالت»:",
+    "Then I will be patient; then she said:",
+    "«فادع الله أن لا أتكشف» if I have a seizure; so he prayed to Allah for her."
+   ],
+   "backTranslation": "Ibn Abbas, may Allah be pleased with them both, said «لعطاء بن أبي رباح: ألا أريك امرأة من أهل الجنة»? Ata said: Yes; he said: It is this black Abyssinian woman; she came to the Prophet, peace and blessings of Allah be upon him, and said: An illness is on me «فأصرع وإني أتكشف» and something of my body shows while I do not feel it, «فادع الله أن يعافيني»; he said: «إن شئت صبرت ولك الجنة، وإن شئت دعوت الله أن يعافيك، قالت»: Then I will be patient; then she said: «فادع الله أن لا أتكشف» if I have a seizure; so he prayed to Allah for her.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لعطاء بن أبي رباح: ألا أريك امرأة من أهل الجنة",
+    "فأصرع وإني أتكشف",
+    "فادع الله أن يعافيني",
+    "إن شئت صبرت ولك الجنة، وإن شئت دعوت الله أن يعافيك، قالت",
+    "فادع الله أن لا أتكشف"
+   ],
+   "keptMore": [
+    {
+     "ar": "فأصرع وإني أتكشف",
+     "why": "speech"
+    },
+    {
+     "ar": "فادع الله أن يعافيني",
+     "why": "speech"
+    },
+    {
+     "ar": "فادع الله أن لا أتكشف",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3160:benefits",
+   "hadith": "3160",
+   "field": "benefits",
+   "ar": [
+    "الصبر على البلاء في الدنيا يورث الجنة.",
+    "قال النووي: وفيه دليل على أن الصرع يثاب عليه أكمل ثواب.",
+    "عفة وحياء نساء الصحابة، وحرصهن على الستر، رضي الله عنهن، فهذه المرأة كانت أكثر ما تخشاه أن ينكشف شيءٌ من جسمها.",
+    "قال ابن حجر: أن الأخذ بالشدة أفضل من الأخذ بالرخصة لمن علم من نفسه الطاقة ولم يضعف عن التزام الشدة.",
+    "قال ابن حجر: وفيه أن علاج الأمراض كلها بالدعاء والالتجاء إلى الله أنجع وأنفع من العلاج بالعقاقير، وأن تأثير ذلك وانفعال البدن عنه أعظم من تأثير الأدوية البدنية، ولكن إنما ينجع بأمرين: أحدهما من جهة العليل وهو صدق القصد، والآخر من جهة المداوي، وهو قوة توجهه وقوة قلبه بالتقوى والتوكل، والله أعلم.",
+    "قال ابن حجر: فيه دليل على جواز ترك التداوي."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3160",
+   "sentences": [
+    "உலக வாழ்வில் சோதனையின் மீது பொறுமை காப்பது சுவர்க்கம் கிடைக்கக் காரணமாகும்.",
+    "இமாம் நவவீ கூறினார்: வலிப்பு நோய்க்கு முழுமையான நன்மை வழங்கப்படும் என்பதற்கு இதில் ஆதாரம் உள்ளது.",
+    "நபித்தோழர்களின் பெண்களுடைய கற்பொழுக்கமும் நாணமும், மறைத்துக்கொள்வதில் அவர்களுக்கிருந்த ஆர்வமும், ரழியல்லாஹு அன்ஹுன்ன; இந்தப் பெண் அதிகம் அஞ்சியது தன் உடலில் ஏதேனும் வெளிப்பட்டுவிடுமோ என்பதையே.",
+    "இப்னு ஹஜர் கூறினார்: தன்னிடம் சக்தி இருப்பதை அறிந்து, கடினமானதைக் கடைப்பிடிப்பதில் பலவீனப்படாதவருக்கு, சலுகையை எடுப்பதை விட கடினமானதை எடுப்பது சிறந்தது.",
+    "இப்னு ஹஜர் கூறினார்: எல்லா நோய்களுக்கும் துஆவின் மூலமும் அல்லாஹ்விடம் அடைக்கலம் தேடுவதன் மூலமும் சிகிச்சை செய்வது மருந்துகள் மூலம் சிகிச்சை செய்வதை விட அதிகப் பலனளிக்கும், அதிகப் பயனுள்ளது என்பதும், அதன் தாக்கமும் உடல் அதற்கு எதிர்வினையாற்றுவதும் உடல் மருந்துகளின் தாக்கத்தை விடப் பெரியது என்பதும் இதில் உள்ளது; ஆனால் அது இரண்டு விஷயங்களால் மட்டுமே பலனளிக்கும்: ஒன்று நோயாளியின் பக்கத்திலிருந்து, அது நோக்கத்தின் உண்மைத்தன்மை; மற்றொன்று சிகிச்சையளிப்பவரின் பக்கத்திலிருந்து, அது இறையச்சம் மற்றும் தவக்குல் மூலம் அவரது முன்னோக்கலின் வலிமையும் உள்ளத்தின் வலிமையும்; அல்லாஹ்வே நன்கறிந்தவன்.",
+    "இப்னு ஹஜர் கூறினார்: சிகிச்சையை விட்டுவிடுவது ஆகுமானது என்பதற்கு இதில் ஆதாரம் உள்ளது."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "உலக வாழ்வில் சோதனையின் மீது பொறுமை காப்பது சுவர்க்கம் கிடைக்கக் காரணமாகும்.",
+    "இமாம் நவவீ கூறினார்: வலிப்பு நோய்க்கு முழுமையான நன்மை வழங்கப்படும் என்பதற்கு இதில் ஆதாரம் உள்ளது.",
+    "நபித்தோழர்களின் பெண்களுடைய கற்பொழுக்கமும் நாணமும், மறைத்துக்கொள்வதில் அவர்களுக்கிருந்த ஆர்வமும், ரழியல்லாஹு அன்ஹுன்ன; இந்தப் பெண் அதிகம் அஞ்சியது தன் உடலில் ஏதேனும் வெளிப்பட்டுவிடுமோ என்பதையே.",
+    "இப்னு ஹஜர் கூறினார்: தன்னிடம் சக்தி இருப்பதை அறிந்து, கடினமானதைக் கடைப்பிடிப்பதில் பலவீனப்படாதவருக்கு, சலுகையை எடுப்பதை விட கடினமானதை எடுப்பது சிறந்தது.",
+    "இப்னு ஹஜர் கூறினார்: எல்லா நோய்களுக்கும் துஆவின் மூலமும் அல்லாஹ்விடம் அடைக்கலம் தேடுவதன் மூலமும் சிகிச்சை செய்வது மருந்துகள் மூலம் சிகிச்சை செய்வதை விட அதிகப் பலனளிக்கும், அதிகப் பயனுள்ளது என்பதும், அதன் தாக்கமும் உடல் அதற்கு எதிர்வினையாற்றுவதும் உடல் மருந்துகளின் தாக்கத்தை விடப் பெரியது என்பதும் இதில் உள்ளது; ஆனால் அது இரண்டு விஷயங்களால் மட்டுமே பலனளிக்கும்: ஒன்று நோயாளியின் பக்கத்திலிருந்து, அது நோக்கத்தின் உண்மைத்தன்மை; மற்றொன்று சிகிச்சையளிப்பவரின் பக்கத்திலிருந்து, அது இறையச்சம் மற்றும் தவக்குல் மூலம் அவரது முன்னோக்கலின் வலிமையும் உள்ளத்தின் வலிமையும்; அல்லாஹ்வே நன்கறிந்தவன்.",
+    "இப்னு ஹஜர் கூறினார்: சிகிச்சையை விட்டுவிடுவது ஆகுமானது என்பதற்கு இதில் ஆதாரம் உள்ளது."
+   ],
+   "backSentences": [
+    "Patience with affliction in this world brings Paradise as inheritance.",
+    "An-Nawawi said: In it is evidence that epilepsy is rewarded with the most complete reward.",
+    "The chastity and modesty of the women of the Companions, and their eagerness for covering, may Allah be pleased with them; this woman's greatest fear was that something of her body would show.",
+    "Ibn Hajar said: Taking the stricter way is better than taking the concession for one who knows in himself the strength and does not weaken from holding to the stricter way.",
+    "Ibn Hajar said: In it is that treating all illnesses with supplication and taking refuge in Allah is more effective and more beneficial than treatment with drugs, and that the effect of that and the body's response to it is greater than the effect of bodily medicines, but it works only by two things: one on the side of the sick, which is the truthfulness of intent, and the other on the side of the healer, which is the strength of his turning and the strength of his heart through God-fearing and reliance; and Allah knows best.",
+    "Ibn Hajar said: In it is evidence that leaving medical treatment is permitted."
+   ],
+   "backTranslation": "Patience with affliction in this world brings Paradise as inheritance. An-Nawawi said: In it is evidence that epilepsy is rewarded with the most complete reward. The chastity and modesty of the women of the Companions, and their eagerness for covering, may Allah be pleased with them; this woman's greatest fear was that something of her body would show. Ibn Hajar said: Taking the stricter way is better than taking the concession for one who knows in himself the strength and does not weaken from holding to the stricter way. Ibn Hajar said: In it is that treating all illnesses with supplication and taking refuge in Allah is more effective and more beneficial than treatment with drugs, and that the effect of that and the body's response to it is greater than the effect of bodily medicines, but it works only by two things: one on the side of the sick, which is the truthfulness of intent, and the other on the side of the healer, which is the strength of his turning and the strength of his heart through God-fearing and reliance; and Allah knows best. Ibn Hajar said: In it is evidence that leaving medical treatment is permitted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.dunya",
+    "s.jannah",
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3161:benefits",
+   "hadith": "3161",
+   "field": "benefits",
+   "ar": [
+    "أصل الطاعون عذاب ورجز على الأمم السابقة.",
+    "رحمة الله بهذه الأمة الإسلامية وما خصَّها الله من خير فقد جعل الله ما كان عذاباً لغيرها رحمة بها.",
+    "الأجر على ما يصيب العبد من هم وحزن وغم وأذى خاص بأهل الإيمان دون غيرهم.",
+    "لا يقتصر أجر الشهيد على من مات في الحرب، وإنما يشمل أناسا كثيرين.",
+    "من مات بالطاعون صابرًا محتسبًا كان له أجر الشهيد.",
+    "من مات مطعونا أو مبطونا -بسبب مرض في البطن- أو غريقا أو النفساء ممن عدَّهم الإسلام في زمرة الشهداء لا يعاملون معاملة شهيد الحرب بل لهم أجر الشهداء.",
+    "إذا وقع الطاعون بأرض والعبد فيها، فلا يجوز له الخروج منها، بل عليه أن يبقى فيها محتسبا راضيا بأمر الله وقدره.",
+    "حرص الإسلام على محاصرة الأمراض الخبيثة والمعدية وعدم انتشارها، وهذا هو مبدأ \"الحَجر الصحي\"."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3161",
+   "sentences": [
+    "பிளேக் நோயின் அடிப்படை முந்தைய சமுதாயங்களின் மீதான வேதனையும் தண்டனையும் ஆகும்.",
+    "இஸ்லாத்தைச் சேர்ந்த இந்தச் சமூகத்தின் மீது அல்லாஹ்வின் கருணையும், அல்லாஹ் அதற்குத் தனித்துவமாக்கிய நன்மையும்; ஏனெனில் மற்றவர்களுக்கு வேதனையாக இருந்ததை அல்லாஹ் அதற்குக் கருணையாக ஆக்கினான்.",
+    "அடியானுக்கு ஏற்படும் கவலை, துக்கம், மனவேதனை, துன்பம் ஆகியவற்றுக்கான கூலி ஈமான் உடையவர்களுக்கு மட்டுமே உரியது, மற்றவர்களுக்கு அல்ல.",
+    "ஷஹீதின் கூலி போரில் இறந்தவருக்கு மட்டும் வரையறுக்கப்பட்டதல்ல; மாறாக அது ஏராளமான மக்களை உள்ளடக்கும்.",
+    "பொறுமையுடனும் கூலியை எதிர்பார்த்தும் பிளேக் நோயால் இறந்தவருக்கு ஷஹீதின் கூலி உண்டு.",
+    "பிளேக்கால் அல்லது வயிற்று நோயால் -வயிற்றில் ஏற்படும் ஒரு நோயின் காரணமாக- அல்லது நீரில் மூழ்கி இறந்தவரும், பிரசவத்தின் காரணமாக இறந்த பெண்ணும், இஸ்லாத்தில் ஷஹீதுகளின் கூட்டத்தில் எண்ணப்பட்டவர்களில் உள்ளவர்கள், போர்க்கள ஷஹீதைப் போல் நடத்தப்பட மாட்டார்கள்; மாறாக அவர்களுக்கு ஷஹீதுகளின் கூலி உண்டு.",
+    "அடியான் இருக்கும் ஒரு பூமியில் பிளேக் ஏற்பட்டால், அங்கிருந்து வெளியேறுவது அவருக்கு ஆகுமானதல்ல; மாறாக, கூலியை எதிர்பார்த்தும் அல்லாஹ்வின் கட்டளையையும் விதியையும் பொருந்திக்கொண்டும் அங்கேயே தங்க வேண்டும்.",
+    "கொடிய மற்றும் தொற்று நோய்களைக் கட்டுப்படுத்தி, அவை பரவாமல் தடுப்பதில் இஸ்லாத்திற்கு உள்ள அக்கறை; இதுவே \"சுகாதாரத் தனிமைப்படுத்தல்\" என்ற கொள்கை."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "பிளேக் நோயின் அடிப்படை முந்தைய சமுதாயங்களின் மீதான வேதனையும் தண்டனையும் ஆகும்.",
+    "இஸ்லாத்தைச் சேர்ந்த இந்தச் சமூகத்தின் மீது அல்லாஹ்வின் கருணையும், அல்லாஹ் அதற்குத் தனித்துவமாக்கிய நன்மையும்; ஏனெனில் மற்றவர்களுக்கு வேதனையாக இருந்ததை அல்லாஹ் அதற்குக் கருணையாக ஆக்கினான்.",
+    "அடியானுக்கு ஏற்படும் கவலை, துக்கம், மனவேதனை, துன்பம் ஆகியவற்றுக்கான கூலி ஈமான் உடையவர்களுக்கு மட்டுமே உரியது, மற்றவர்களுக்கு அல்ல.",
+    "ஷஹீதின் கூலி போரில் இறந்தவருக்கு மட்டும் வரையறுக்கப்பட்டதல்ல; மாறாக அது ஏராளமான மக்களை உள்ளடக்கும்.",
+    "பொறுமையுடனும் கூலியை எதிர்பார்த்தும் பிளேக் நோயால் இறந்தவருக்கு ஷஹீதின் கூலி உண்டு.",
+    "பிளேக்கால் அல்லது வயிற்று நோயால் -வயிற்றில் ஏற்படும் ஒரு நோயின் காரணமாக- அல்லது நீரில் மூழ்கி இறந்தவரும், பிரசவத்தின் காரணமாக இறந்த பெண்ணும், இஸ்லாத்தில் ஷஹீதுகளின் கூட்டத்தில் எண்ணப்பட்டவர்களில் உள்ளவர்கள், போர்க்கள ஷஹீதைப் போல் நடத்தப்பட மாட்டார்கள்; மாறாக அவர்களுக்கு ஷஹீதுகளின் கூலி உண்டு.",
+    "அடியான் இருக்கும் ஒரு பூமியில் பிளேக் ஏற்பட்டால், அங்கிருந்து வெளியேறுவது அவருக்கு ஆகுமானதல்ல; மாறாக, கூலியை எதிர்பார்த்தும் அல்லாஹ்வின் கட்டளையையும் விதியையும் பொருந்திக்கொண்டும் அங்கேயே தங்க வேண்டும்.",
+    "கொடிய மற்றும் தொற்று நோய்களைக் கட்டுப்படுத்தி, அவை பரவாமல் தடுப்பதில் இஸ்லாத்திற்கு உள்ள அக்கறை; இதுவே \"சுகாதாரத் தனிமைப்படுத்தல்\" என்ற கொள்கை."
+   ],
+   "backSentences": [
+    "The origin of plague is a torment and punishment upon the earlier nations.",
+    "Allah's mercy to the Islamic ummah and the good Allah singled it out with, for Allah made what was a torment for others a mercy for it.",
+    "The reward for what befalls the servant of worry, grief, sorrow and harm is particular to the people of faith and not others.",
+    "The reward of the martyr is not limited to the one who dies in war; rather it includes many people.",
+    "Whoever dies of plague, patient and hoping for the reward, has the reward of the martyr.",
+    "Whoever dies of plague or of the belly - because of an illness in the belly - or drowned, or the woman dying after childbirth, among those Islam counted in the group of martyrs, are not treated as the martyr of war, but they have the reward of martyrs.",
+    "If plague falls in a land while the servant is in it, it is not permitted for him to leave it; rather he must stay in it hoping for the reward, content with the command of Allah and His decree.",
+    "Islam's eagerness to contain malignant and contagious diseases and that they not spread, and this is the principle of \"health quarantine\"."
+   ],
+   "backTranslation": "The origin of plague is a torment and punishment upon the earlier nations. Allah's mercy to the Islamic ummah and the good Allah singled it out with, for Allah made what was a torment for others a mercy for it. The reward for what befalls the servant of worry, grief, sorrow and harm is particular to the people of faith and not others. The reward of the martyr is not limited to the one who dies in war; rather it includes many people. Whoever dies of plague, patient and hoping for the reward, has the reward of the martyr. Whoever dies of plague or of the belly - because of an illness in the belly - or drowned, or the woman dying after childbirth, among those Islam counted in the group of martyrs, are not treated as the martyr of war, but they have the reward of martyrs. If plague falls in a land while the servant is in it, it is not permitted for him to leave it; rather he must stay in it hoping for the reward, content with the command of Allah and His decree. Islam's eagerness to contain malignant and contagious diseases and that they not spread, and this is the principle of \"health quarantine\".",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.iman",
+    "s.islam",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3162:sharh",
+   "hadith": "3162",
+   "field": "sharh",
+   "ar": "يخبر النبي -عليه السلام- في هذا الحديث القدسي، أنَّ من ابتلي بفقد حبيبه من قريب ونحو ذلك إذا صبر الإنسان على قبض من يصطفيه الإنسان ويختاره ويرى أنه ذو صلة منه قوية، من ولد، أو أخ، أو عم، أو أب، أو أم، أو صديق، إذا أخذه الله عز وجل ثم احتسبه الإنسان فليس له جزاء إلا الجنة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3162",
+   "sentences": [
+    "நபி அலைஹிஸ்ஸலாம் இந்த ஹதீஸ் குத்ஸியில் அறிவிக்கிறார்கள்: நெருங்கிய உறவினர் போன்ற தனக்குப் பிரியமானவரை இழப்பதன் மூலம் சோதிக்கப்பட்டவர், தான் தேர்ந்தெடுத்து விரும்பி, தன்னுடன் வலுவான உறவு உள்ளவராகக் கருதுபவரை -மகன், அல்லது சகோதரன், அல்லது தந்தையின் சகோதரர், அல்லது தந்தை, அல்லது தாய், அல்லது நண்பர்- கைப்பற்றும்போது பொறுமையாக இருந்து, அல்லாஹ் அஸ்ஸ வஜல்ல அவரை எடுத்துக்கொண்ட பின் அந்த மனிதர் கூலியை எதிர்பார்த்தால், அவருக்கு சுவர்க்கம் தவிர வேறு பிரதிபலன் இல்லை."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "நபி அலைஹிஸ்ஸலாம் இந்த ஹதீஸ் குத்ஸியில் அறிவிக்கிறார்கள்: நெருங்கிய உறவினர் போன்ற தனக்குப் பிரியமானவரை இழப்பதன் மூலம் சோதிக்கப்பட்டவர், தான் தேர்ந்தெடுத்து விரும்பி, தன்னுடன் வலுவான உறவு உள்ளவராகக் கருதுபவரை -மகன், அல்லது சகோதரன், அல்லது தந்தையின் சகோதரர், அல்லது தந்தை, அல்லது தாய், அல்லது நண்பர்- கைப்பற்றும்போது பொறுமையாக இருந்து, அல்லாஹ் அஸ்ஸ வஜல்ல அவரை எடுத்துக்கொண்ட பின் அந்த மனிதர் கூலியை எதிர்பார்த்தால், அவருக்கு சுவர்க்கம் தவிர வேறு பிரதிபலன் இல்லை.",
+   "backSentences": [
+    "The Prophet, peace be upon him, tells in this hadith qudsi that whoever is tried with the loss of one he loves, a relative and the like: if the person is patient at the taking of the one he chooses and selects and sees as having a strong tie to him, such as a child, or a brother, or an uncle, or a father, or a mother, or a friend, if Allah, Mighty and Majestic, takes him and the person then hopes for its reward, he has no recompense but Paradise."
+   ],
+   "backTranslation": "The Prophet, peace be upon him, tells in this hadith qudsi that whoever is tried with the loss of one he loves, a relative and the like: if the person is patient at the taking of the one he chooses and selects and sees as having a strong tie to him, such as a child, or a brother, or an uncle, or a father, or a mother, or a friend, if Allah, Mighty and Majestic, takes him and the person then hopes for its reward, he has no recompense but Paradise.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.jannah",
+    "s.nabi"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3162:benefits",
+   "hadith": "3162",
+   "field": "benefits",
+   "ar": [
+    "أن من صبر على المصيبة واحتسب ثوابها عند الله -تعالى-، فإن جزاءه الجنة.",
+    "أن من أعظم المصائب التي تنزل بالإنسان فقد الأحبة.",
+    "أن الكافر مهما عمل من عمل صالح، فليس له به عند الله شيء، لعدم الإيمان.",
+    "يوفى الصابرون أجرهم بغير حساب وخاتمة ذلك دخول الجنة.",
+    "فضيلة الصبر على قبض الحبيب من الدنيا، وأن الله -عز وجل- يجازي الإنسان إذا صبر على ذلك رجاء ما عند الله الجنة.",
+    "في الحديث دليل على سعة فضل الله -سبحانه وتعالى- وكرمه على عباده، فإن الملك ملكه، والأمر أمره، ومع ذلك فإذا قبض الله صفي الإنسان واحتسب، فإن له هذا الجزاء العظيم.",
+    "الإشارة إلى أفعال الله، من قوله: \"إذا قبضت صفيه\"."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3162",
+   "sentences": [
+    "சோதனையின் மீது பொறுமையாக இருந்து, அதன் கூலியை உயர்ந்த அல்லாஹ்விடம் எதிர்பார்ப்பவருக்கு அவருடைய பிரதிபலன் சுவர்க்கம் ஆகும்.",
+    "மனிதனுக்கு ஏற்படும் மிகப்பெரிய சோதனைகளில் ஒன்று அன்புக்குரியவர்களை இழப்பது.",
+    "நிராகரிப்பாளர் எவ்வளவு நற்செயல் செய்தாலும், ஈமான் இல்லாததால் அல்லாஹ்விடம் அதற்காக அவருக்கு எதுவும் இல்லை.",
+    "(யுவஃப்பஸ் ஸாபிரூன அஜ்ரஹும் பிகைரி ஹிஸாப்) [39:10], அதன் முடிவு சுவர்க்கம் நுழைவதாகும்.",
+    "உலக வாழ்விலிருந்து அன்புக்குரியவர் எடுக்கப்படும்போது பொறுமையாக இருப்பதன் சிறப்பும், அல்லாஹ்விடம் உள்ளதை -அதாவது சுவர்க்கம்- எதிர்பார்த்து அதில் பொறுமையாக இருந்தால் அல்லாஹ் அஸ்ஸ வஜல்ல மனிதனுக்குப் பிரதிபலன் அளிப்பான் என்பதும்.",
+    "இந்த ஹதீஸில் தூயவன், உயர்ந்தவன் ஆகிய அல்லாஹ்வின் அருளின் விசாலத்திற்கும், தன் அடியார்கள் மீதான அவனது கொடைத்தன்மைக்கும் ஆதாரம் உள்ளது; ஏனெனில் ஆட்சி அவனுடைய ஆட்சி, கட்டளை அவனுடைய கட்டளை; இருந்தும் அல்லாஹ் மனிதன் தேர்ந்தெடுத்த அன்புக்குரியவரை எடுத்துக்கொண்டு அவர் கூலியை எதிர்பார்த்தால், அவருக்கு இந்த மகத்தான பிரதிபலன் உண்டு.",
+    "அல்லாஹ்வின் செயல்களைப் பற்றிய சுட்டிக்காட்டல், அவனது கூற்றிலிருந்து: «إذا قبضت صفيه»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "சோதனையின் மீது பொறுமையாக இருந்து, அதன் கூலியை உயர்ந்த அல்லாஹ்விடம் எதிர்பார்ப்பவருக்கு அவருடைய பிரதிபலன் சுவர்க்கம் ஆகும்.",
+    "மனிதனுக்கு ஏற்படும் மிகப்பெரிய சோதனைகளில் ஒன்று அன்புக்குரியவர்களை இழப்பது.",
+    "நிராகரிப்பாளர் எவ்வளவு நற்செயல் செய்தாலும், ஈமான் இல்லாததால் அல்லாஹ்விடம் அதற்காக அவருக்கு எதுவும் இல்லை.",
+    "(யுவஃப்பஸ் ஸாபிரூன அஜ்ரஹும் பிகைரி ஹிஸாப்) [39:10], அதன் முடிவு சுவர்க்கம் நுழைவதாகும்.",
+    "உலக வாழ்விலிருந்து அன்புக்குரியவர் எடுக்கப்படும்போது பொறுமையாக இருப்பதன் சிறப்பும், அல்லாஹ்விடம் உள்ளதை -அதாவது சுவர்க்கம்- எதிர்பார்த்து அதில் பொறுமையாக இருந்தால் அல்லாஹ் அஸ்ஸ வஜல்ல மனிதனுக்குப் பிரதிபலன் அளிப்பான் என்பதும்.",
+    "இந்த ஹதீஸில் தூயவன், உயர்ந்தவன் ஆகிய அல்லாஹ்வின் அருளின் விசாலத்திற்கும், தன் அடியார்கள் மீதான அவனது கொடைத்தன்மைக்கும் ஆதாரம் உள்ளது; ஏனெனில் ஆட்சி அவனுடைய ஆட்சி, கட்டளை அவனுடைய கட்டளை; இருந்தும் அல்லாஹ் மனிதன் தேர்ந்தெடுத்த அன்புக்குரியவரை எடுத்துக்கொண்டு அவர் கூலியை எதிர்பார்த்தால், அவருக்கு இந்த மகத்தான பிரதிபலன் உண்டு.",
+    "அல்லாஹ்வின் செயல்களைப் பற்றிய சுட்டிக்காட்டல், அவனது கூற்றிலிருந்து: «إذا قبضت صفيه»."
+   ],
+   "backSentences": [
+    "Whoever is patient with the calamity and hopes for its reward from Allah the Exalted, his recompense is Paradise.",
+    "Among the greatest calamities that befall a person is the loss of loved ones.",
+    "The disbeliever, whatever righteous deed he does, has nothing for it with Allah, because of the absence of faith.",
+    "(the transliteration of the part of 39:10, «the patient will be given their reward without account») [39:10], and the end of that is entering Paradise.",
+    "The merit of patience at the taking of the loved one from this world, and that Allah, Mighty and Majestic, rewards a person if he is patient at that, hoping for what is with Allah, which is Paradise.",
+    "In the hadith is evidence of the vastness of the bounty of Allah, Glorified and Exalted is He, and His generosity to His servants, for the dominion is His dominion and the command is His command, and yet if Allah takes the one the person chose and he hopes for the reward, he has this great recompense.",
+    "The indication of the acts of Allah, from His saying: «إذا قبضت صفيه»."
+   ],
+   "backTranslation": "Whoever is patient with the calamity and hopes for its reward from Allah the Exalted, his recompense is Paradise. Among the greatest calamities that befall a person is the loss of loved ones. The disbeliever, whatever righteous deed he does, has nothing for it with Allah, because of the absence of faith. (the transliteration of the part of 39:10, «the patient will be given their reward without account») [39:10], and the end of that is entering Paradise. The merit of patience at the taking of the loved one from this world, and that Allah, Mighty and Majestic, rewards a person if he is patient at that, hoping for what is with Allah, which is Paradise. In the hadith is evidence of the vastness of the bounty of Allah, Glorified and Exalted is He, and His generosity to His servants, for the dominion is His dominion and the command is His command, and yet if Allah takes the one the person chose and he hopes for the reward, he has this great recompense. The indication of the acts of Allah, from His saying: «إذا قبضت صفيه».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.dunya",
+    "s.iman",
+    "s.jannah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "إذا قبضت صفيه"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3165:sharh",
+   "hadith": "3165",
+   "field": "sharh",
+   "ar": "يسأل النبي صلى الله عليه وسلم الصحابة رضوان الله عليهم فيقول: \"أتدرون من المفلس\". فأخبروه بما هو معروف بين الناس، فقالوا: هو الفقير الذي ليس عنده نقود ولا متاع. \nفأخبرهم النبي صلى الله عليه وسلم أن المفلس من هذه الامة من يأتي يوم القيامة بحسنات عظيمة، وأعمال صالحات كثيرة من صلاة وصيام وزكاة، فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا، والناس يريدون أن يأخذوا حقهم؛ فما لا يأخذونه في الدنيا يأخذونه في الآخرة، فيقتص لهم منه؛ فيأخذ هذا من حسناته، وهذا من حسناته، وهذا من حسناته بالعدل والقصاص بالحق، فإن فنيت حسناته أخذ من سيئاتهم فطرحت عليه، ثم طرح في النار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3165",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தோழர்களிடம் -அல்லாஹ் அவர்களைப் பொருந்திக்கொள்வானாக- கேட்கிறார்கள்: «أتدرون من المفلس».",
+    "மக்களிடையே அறியப்பட்டதை அவர்கள் அவருக்குத் தெரிவித்தனர்; அவர்கள் கூறினர்: அவர் பணமோ பொருளோ இல்லாத ஏழை.",
+    "அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுக்குத் தெரிவித்தார்கள்: இந்தச் சமூகத்தில் திவாலானவர் «من يأتي يوم القيامة» மகத்தான நன்மைகளுடனும் ஏராளமான நற்செயல்களுடனும் -«صلاة وصيام وزكاة»-, «فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا», மக்கள் தங்கள் உரிமையைப் பெற விரும்புகிறார்கள்;",
+    "உலக வாழ்வில் அவர்கள் பெறாததை மறுமையில் பெறுவார்கள்; அவரிடமிருந்து அவர்களுக்காகப் பழிவாங்கப்படும்;",
+    "ஆகவே எடுக்கப்படும் «هذا من حسناته، وهذا من حسناته، وهذا من حسناته» நீதியுடனும் நியாயமான பழிவாங்கலுடனும், «فإن فنيت حسناته» அவர்களின் தீமைகளிலிருந்து எடுக்கப்பட்டு «فطرحت عليه، ثم طرح في النار»."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தோழர்களிடம் -அல்லாஹ் அவர்களைப் பொருந்திக்கொள்வானாக- கேட்கிறார்கள்: «أتدرون من المفلس». மக்களிடையே அறியப்பட்டதை அவர்கள் அவருக்குத் தெரிவித்தனர்; அவர்கள் கூறினர்: அவர் பணமோ பொருளோ இல்லாத ஏழை.\n\nஅப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுக்குத் தெரிவித்தார்கள்: இந்தச் சமூகத்தில் திவாலானவர் «من يأتي يوم القيامة» மகத்தான நன்மைகளுடனும் ஏராளமான நற்செயல்களுடனும் -«صلاة وصيام وزكاة»-, «فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا», மக்கள் தங்கள் உரிமையைப் பெற விரும்புகிறார்கள்; உலக வாழ்வில் அவர்கள் பெறாததை மறுமையில் பெறுவார்கள்; அவரிடமிருந்து அவர்களுக்காகப் பழிவாங்கப்படும்; ஆகவே எடுக்கப்படும் «هذا من حسناته، وهذا من حسناته، وهذا من حسناته» நீதியுடனும் நியாயமான பழிவாங்கலுடனும், «فإن فنيت حسناته» அவர்களின் தீமைகளிலிருந்து எடுக்கப்பட்டு «فطرحت عليه، ثم طرح في النار».",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, asks the Companions, may Allah be pleased with them, saying: «أتدرون من المفلس».",
+    "So they told him what was known among people, and they said: It is the poor man who has neither money nor goods.",
+    "So the Prophet, peace and blessings of Allah be upon him, told them that the bankrupt of the ummah is «من يأتي يوم القيامة» bringing great good deeds and many righteous works of «صلاة وصيام وزكاة», «فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا», and the people want to take their right;",
+    "What they do not take in this world they take in the Hereafter, and retribution is taken from him for them;",
+    "So there is taken «هذا من حسناته، وهذا من حسناته، وهذا من حسناته» with justice and rightful retribution, «فإن فنيت حسناته» there is taken from their bad deeds «فطرحت عليه، ثم طرح في النار»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, asks the Companions, may Allah be pleased with them, saying: «أتدرون من المفلس». So they told him what was known among people, and they said: It is the poor man who has neither money nor goods. So the Prophet, peace and blessings of Allah be upon him, told them that the bankrupt of the ummah is «من يأتي يوم القيامة» bringing great good deeds and many righteous works of «صلاة وصيام وزكاة», «فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا», and the people want to take their right; What they do not take in this world they take in the Hereafter, and retribution is taken from him for them; So there is taken «هذا من حسناته، وهذا من حسناته، وهذا من حسناته» with justice and rightful retribution, «فإن فنيت حسناته» there is taken from their bad deeds «فطرحت عليه، ثم طرح في النار».",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أتدرون من المفلس",
+    "من يأتي يوم القيامة",
+    "صلاة وصيام وزكاة",
+    "فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا",
+    "هذا من حسناته، وهذا من حسناته، وهذا من حسناته",
+    "فإن فنيت حسناته",
+    "فطرحت عليه، ثم طرح في النار"
+   ],
+   "keptMore": [
+    {
+     "ar": "من يأتي يوم القيامة",
+     "why": "sentence"
+    },
+    {
+     "ar": "صلاة وصيام وزكاة",
+     "why": "sentence"
+    },
+    {
+     "ar": "فيأتي وقد شتم هذا، وضرب هذا، وأخذ مال هذا، وقذف هذا، وسفك دم هذا",
+     "why": "sentence"
+    },
+    {
+     "ar": "هذا من حسناته، وهذا من حسناته، وهذا من حسناته",
+     "why": "sentence"
+    },
+    {
+     "ar": "فإن فنيت حسناته",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3165:benefits",
+   "hadith": "3165",
+   "field": "benefits",
+   "ar": [
+    "التحذير من الوقوع في المحرمات؛ وخاصة ما يتعلق بحقوق العباد المادية والمعنوية.",
+    "الوقوع في المحرمات؛ وخاصة ظلم الناس والاعتداء عليهم يفسد الأعمال الصالحة ويضيع على الفاعل أجرها ونفعها يوم القيامة.",
+    "استعمال طريقة المحاورة والاستجواب التي تشوق السامع وتلفت نظره وتثير اهتمامه؛ وخاصة في التربية والتوجيه.",
+    "الإفلاس الحقيقي هو خسران النفس والأهل يوم القيامة.",
+    "معاملة الله للخلق قائمة على العدل والحق."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3165",
+   "sentences": [
+    "தடுக்கப்பட்டவற்றில் விழுவதைப் பற்றிய எச்சரிக்கை;",
+    "குறிப்பாக அடியார்களின் பொருள்சார்ந்த மற்றும் மனம்சார்ந்த உரிமைகளுடன் தொடர்புடையவை.",
+    "தடுக்கப்பட்டவற்றில் விழுவது;",
+    "குறிப்பாக மக்களுக்கு அநீதி இழைப்பதும் அவர்கள் மீது அத்துமீறுவதும் நற்செயல்களைக் கெடுத்து, மறுமை நாளில் செய்தவருக்கு அவற்றின் கூலியையும் பயனையும் இழக்கச் செய்யும்.",
+    "கேட்பவருக்கு ஆர்வமூட்டி, அவரது கவனத்தை ஈர்த்து, அவரது ஈடுபாட்டைத் தூண்டும் உரையாடல் மற்றும் கேள்வி முறையைப் பயன்படுத்துதல்;",
+    "குறிப்பாக பயிற்றுவித்தலிலும் வழிகாட்டுதலிலும்.",
+    "உண்மையான திவால் என்பது மறுமை நாளில் தன்னையும் குடும்பத்தையும் இழப்பதாகும்.",
+    "படைப்புகளுடன் அல்லாஹ்வின் நடத்தை நீதியின் மீதும் உண்மையின் மீதும் அமைந்துள்ளது."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    6,
+    7
+   ],
+   "text": [
+    "தடுக்கப்பட்டவற்றில் விழுவதைப் பற்றிய எச்சரிக்கை; குறிப்பாக அடியார்களின் பொருள்சார்ந்த மற்றும் மனம்சார்ந்த உரிமைகளுடன் தொடர்புடையவை.",
+    "தடுக்கப்பட்டவற்றில் விழுவது; குறிப்பாக மக்களுக்கு அநீதி இழைப்பதும் அவர்கள் மீது அத்துமீறுவதும் நற்செயல்களைக் கெடுத்து, மறுமை நாளில் செய்தவருக்கு அவற்றின் கூலியையும் பயனையும் இழக்கச் செய்யும்.",
+    "கேட்பவருக்கு ஆர்வமூட்டி, அவரது கவனத்தை ஈர்த்து, அவரது ஈடுபாட்டைத் தூண்டும் உரையாடல் மற்றும் கேள்வி முறையைப் பயன்படுத்துதல்; குறிப்பாக பயிற்றுவித்தலிலும் வழிகாட்டுதலிலும்.",
+    "உண்மையான திவால் என்பது மறுமை நாளில் தன்னையும் குடும்பத்தையும் இழப்பதாகும்.",
+    "படைப்புகளுடன் அல்லாஹ்வின் நடத்தை நீதியின் மீதும் உண்மையின் மீதும் அமைந்துள்ளது."
+   ],
+   "backSentences": [
+    "The warning against falling into forbidden things;",
+    "especially what relates to the rights of servants, material and moral.",
+    "Falling into forbidden things;",
+    "especially wronging people and transgressing against them, spoils righteous deeds and makes the doer lose their reward and benefit on the Day of Resurrection.",
+    "Using the method of dialogue and questioning, which makes the listener eager, draws his attention and arouses his interest;",
+    "especially in upbringing and guidance.",
+    "True bankruptcy is the loss of oneself and one's family on the Day of Resurrection.",
+    "Allah's dealing with creation is founded on justice and truth."
+   ],
+   "backTranslation": "The warning against falling into forbidden things; especially what relates to the rights of servants, material and moral. Falling into forbidden things; especially wronging people and transgressing against them, spoils righteous deeds and makes the doer lose their reward and benefit on the Day of Resurrection. Using the method of dialogue and questioning, which makes the listener eager, draws his attention and arouses his interest; especially in upbringing and guidance. True bankruptcy is the loss of oneself and one's family on the Day of Resurrection. Allah's dealing with creation is founded on justice and truth.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.qiyamah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3166:sharh",
+   "hadith": "3166",
+   "field": "sharh",
+   "ar": "جلس النبي صلى الله عليه وسلم مع أصحابه في خيمة صغيرة، وكانوا قرابة أربعين رجلاً، فسألهم صلى الله عليه وسلم : هل ترضون أن تكونوا ربع أهل الجنة؟ قالوا: نعم، فقال: هل ترضون أن تكونوا ثلث أهل الجنة؟ قالوا: نعم، فأقسم النبي صلى الله عليه وسلم بربه ثم قال: إني لأرجو أن تكونوا نصف أهل الجنة، والنصف الآخر من سائر الأمم، فإن الجنة لا يدخلها إلا مسلم فلا يدخلها كافر، وما أنتم في أهل الشرك من سائر الأمم إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض، والشك من الراوي.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3166",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் தம் தோழர்களுடன் ஒரு சிறிய கூடாரத்தில் அமர்ந்திருந்தார்கள், அவர்கள் சுமார் நாற்பது ஆண்கள், அப்போது அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் கேட்டார்கள்: «ترضون أن تكونوا ربع أهل الجنة»?",
+    "அவர்கள் கூறினர்: ஆம், அப்போது அவர்கள் கேட்டார்கள்: «ترضون أن تكونوا ثلث أهل الجنة»?",
+    "அவர்கள் கூறினர்: ஆம், அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் தம் இறைவன் மீது சத்தியம் செய்து பிறகு கூறினார்கள்: «إني لأرجو أن تكونوا نصف أهل الجنة», மற்றப் பாதி மற்ற சமுதாயங்களிலிருந்து; ஏனெனில் «الجنة لا يدخلها إلا مسلم», நிராகரிப்பாளர் அதில் நுழைய மாட்டார், «وما أنتم في أهل الشرك» மற்ற சமுதாயங்களில் «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض», இந்தச் சந்தேகம் அறிவிப்பாளரிடமிருந்து வந்தது."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் தம் தோழர்களுடன் ஒரு சிறிய கூடாரத்தில் அமர்ந்திருந்தார்கள், அவர்கள் சுமார் நாற்பது ஆண்கள், அப்போது அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் கேட்டார்கள்: «ترضون أن تكونوا ربع أهل الجنة»? அவர்கள் கூறினர்: ஆம், அப்போது அவர்கள் கேட்டார்கள்: «ترضون أن تكونوا ثلث أهل الجنة»? அவர்கள் கூறினர்: ஆம், அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் தம் இறைவன் மீது சத்தியம் செய்து பிறகு கூறினார்கள்: «إني لأرجو أن تكونوا نصف أهل الجنة», மற்றப் பாதி மற்ற சமுதாயங்களிலிருந்து; ஏனெனில் «الجنة لا يدخلها إلا مسلم», நிராகரிப்பாளர் அதில் நுழைய மாட்டார், «وما أنتم في أهل الشرك» மற்ற சமுதாயங்களில் «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض», இந்தச் சந்தேகம் அறிவிப்பாளரிடமிருந்து வந்தது.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, sat with his companions inside a small tent, and they were about forty men, and he asked them, peace and blessings of Allah be upon him: Do «ترضون أن تكونوا ربع أهل الجنة»?",
+    "They said: Yes; so he said: Do «ترضون أن تكونوا ثلث أهل الجنة»?",
+    "They said: Yes; so the Prophet, peace and blessings of Allah be upon him, swore by his Lord, then said: «إني لأرجو أن تكونوا نصف أهل الجنة», and the other half from the other nations, for «الجنة لا يدخلها إلا مسلم», and a disbeliever does not enter it, «وما أنتم في أهل الشرك» of the other nations «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض», and the doubt is from the narrator."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, sat with his companions inside a small tent, and they were about forty men, and he asked them, peace and blessings of Allah be upon him: Do «ترضون أن تكونوا ربع أهل الجنة»? They said: Yes; so he said: Do «ترضون أن تكونوا ثلث أهل الجنة»? They said: Yes; so the Prophet, peace and blessings of Allah be upon him, swore by his Lord, then said: «إني لأرجو أن تكونوا نصف أهل الجنة», and the other half from the other nations, for «الجنة لا يدخلها إلا مسلم», and a disbeliever does not enter it, «وما أنتم في أهل الشرك» of the other nations «إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض», and the doubt is from the narrator.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ترضون أن تكونوا ربع أهل الجنة",
+    "ترضون أن تكونوا ثلث أهل الجنة",
+    "إني لأرجو أن تكونوا نصف أهل الجنة",
+    "الجنة لا يدخلها إلا مسلم",
+    "وما أنتم في أهل الشرك",
+    "إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض"
+   ],
+   "keptMore": [
+    {
+     "ar": "ترضون أن تكونوا ربع أهل الجنة",
+     "why": "speech"
+    },
+    {
+     "ar": "ترضون أن تكونوا ثلث أهل الجنة",
+     "why": "speech"
+    },
+    {
+     "ar": "الجنة لا يدخلها إلا مسلم",
+     "why": "sentence"
+    },
+    {
+     "ar": "وما أنتم في أهل الشرك",
+     "why": "speech"
+    },
+    {
+     "ar": "إلا كالشعرة البيضاء في الثور الأسود، أو الشعرة السوداء في الثور الأبيض",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3166:benefits",
+   "hadith": "3166",
+   "field": "benefits",
+   "ar": [
+    "جواز التدرج وتكرار البشارة مرة بعد مرة ليكون أدعى لتجديد الشكر مرة بعد مرة.",
+    "المسلمون من أمة محمد -صلى الله عليه وسلم- هم أكثر أهل الجنة، وهذا دليل على مكانة هذه الأمة.",
+    "لا يدخل الجنة إلا نفس مسلمة مؤمنة.",
+    "جواز الحلف بغير استحلاف؛ لتأكيد الحديث باليمين.",
+    "استحباب ضرب المثل لتقريب الفهم للسامعين.",
+    "قال العلماء: كل رجاء جاء عن الله تعالى أو عن النبي -صلى الله عليه وسلم- فهو كائن."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3166",
+   "sentences": [
+    "படிப்படியாகச் செல்வதும், நற்செய்தியை மீண்டும் மீண்டும் கூறுவதும் ஆகுமானது; அது நன்றியை மீண்டும் மீண்டும் புதுப்பிக்க அதிகம் தூண்டுவதற்காக.",
+    "முஹம்மது ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் சமூகத்தைச் சேர்ந்த முஸ்லிம்களே சுவர்க்கம் செல்வோரில் பெரும்பாலோர்; இது இந்தச் சமூகத்தின் அந்தஸ்துக்கு ஆதாரம்.",
+    "«لا يدخل الجنة إلا نفس مسلمة», அது முஃமினாகவும் இருக்க வேண்டும்.",
+    "கேட்கப்படாமலேயே சத்தியம் செய்வது ஆகுமானது;",
+    "பேச்சைச் சத்தியத்தின் மூலம் உறுதிப்படுத்துவதற்காக.",
+    "கேட்பவர்களுக்குப் புரிதலை எளிதாக்க உவமை கூறுவது விரும்பத்தக்கது.",
+    "அறிஞர்கள் கூறினர்: உயர்ந்த அல்லாஹ்விடமிருந்தோ நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடமிருந்தோ வந்த ஒவ்வொரு எதிர்பார்ப்பும் நிகழக்கூடியதே."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "text": [
+    "படிப்படியாகச் செல்வதும், நற்செய்தியை மீண்டும் மீண்டும் கூறுவதும் ஆகுமானது; அது நன்றியை மீண்டும் மீண்டும் புதுப்பிக்க அதிகம் தூண்டுவதற்காக.",
+    "முஹம்மது ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் சமூகத்தைச் சேர்ந்த முஸ்லிம்களே சுவர்க்கம் செல்வோரில் பெரும்பாலோர்; இது இந்தச் சமூகத்தின் அந்தஸ்துக்கு ஆதாரம்.",
+    "«لا يدخل الجنة إلا نفس مسلمة», அது முஃமினாகவும் இருக்க வேண்டும்.",
+    "கேட்கப்படாமலேயே சத்தியம் செய்வது ஆகுமானது; பேச்சைச் சத்தியத்தின் மூலம் உறுதிப்படுத்துவதற்காக.",
+    "கேட்பவர்களுக்குப் புரிதலை எளிதாக்க உவமை கூறுவது விரும்பத்தக்கது.",
+    "அறிஞர்கள் கூறினர்: உயர்ந்த அல்லாஹ்விடமிருந்தோ நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடமிருந்தோ வந்த ஒவ்வொரு எதிர்பார்ப்பும் நிகழக்கூடியதே."
+   ],
+   "backSentences": [
+    "The permissibility of going in stages and repeating the glad tidings time after time, so that it more strongly calls for renewing thanks time after time.",
+    "Most of the people of Paradise are the Muslims of the ummah of Muhammad, peace and blessings of Allah be upon him, and this is evidence of the standing of the ummah.",
+    "«لا يدخل الجنة إلا نفس مسلمة» who is a believer.",
+    "The permissibility of swearing without being asked to swear;",
+    "to strengthen the speech with the oath.",
+    "The recommendation of striking parables to bring understanding near to the listeners.",
+    "The scholars said: every hope that came from Allah the Exalted or from the Prophet, peace and blessings of Allah be upon him, will come to be."
+   ],
+   "backTranslation": "The permissibility of going in stages and repeating the glad tidings time after time, so that it more strongly calls for renewing thanks time after time. Most of the people of Paradise are the Muslims of the ummah of Muhammad, peace and blessings of Allah be upon him, and this is evidence of the standing of the ummah. «لا يدخل الجنة إلا نفس مسلمة» who is a believer. The permissibility of swearing without being asked to swear; to strengthen the speech with the oath. The recommendation of striking parables to bring understanding near to the listeners. The scholars said: every hope that came from Allah the Exalted or from the Prophet, peace and blessings of Allah be upon him, will come to be.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "لا يدخل الجنة إلا نفس مسلمة"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يدخل الجنة إلا نفس مسلمة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -6118,6 +6684,10 @@
   {
    "id": "3139:sharh",
    "reason": "Sentence 13 brings the Prophet's own words in another narration («إنَّ جبريل أخبرني أنه ليس امرأة من نساء المسلمين أعظم ذرية منك فلا تكوني أدنى امرأة منهن صبرًا»), a hadith with no number in our data: translating it would translate a hadith; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3161:sharh",
+   "reason": "Sentence 3 brings, in quotation marks, the Prophet's words in the narration of Abd al-Rahman ibn Awf («إذا سمعتم به بأرض فلا تقدموا عليه، وإذا وقع بأرض وأنتم بها فلا تخرجوا فراراً منه»), which stands word for word in no HadeethEnc Arabic text in our data (the checker finds only near 5737, Usama's narration with another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
