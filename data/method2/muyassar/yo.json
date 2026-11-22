@@ -10126,6 +10126,452 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:174",
+   "ar": "فرجعوا من \"حمراء الأسد\" إلى \"المدينة\" بنعمة من الله بالثواب الجزيل وبفضل منه بالمنزلة العالية، وقد ازدادوا إيمانًا ويقينًا، وأذلوا أعداء الله، وفازوا بالسلامة من القتل والقتال، واتبعوا رضوان الله بطاعتهم له ولرسوله. والله ذو فضل عظيم عليهم وعلى غيرهم.",
+   "sentences": [
+    "“wọ́n padà délé pẹ̀lú ìkẹ́ àti oore-àjùlọ láti ọ̀dọ̀ Allāhu” [Āl ‘Imrān 3:174, ìtumọ̀ al-Ƙur’ān ti Mikail] – láti Hamrā’u al-Asad sí Mọdīnah; ìkẹ́ Allāhu ni ẹ̀san ńlá, oore-àjùlọ Rẹ̀ sì ni ipò gíga –; ìgbàgbọ́ àti ìdánilójú wọn sì lékún, wọ́n sì rẹ àwọn ọ̀tá Allāhu sílẹ̀, wọ́n jèrè àlàáfíà kúrò níbi pípa àti ogun, àti pé “wọ́n (ṣiṣẹ́) tọ ìyọ́nú Allāhu” [Āl ‘Imrān 3:174, ìtumọ̀ al-Ƙur’ān ti Mikail] nípa títẹ̀lé àṣẹ Rẹ̀ àti ti Òjíṣẹ́ Rẹ̀.",
+    "“Allāhu sì ni Olóore ńlá” [Āl ‘Imrān 3:174, ìtumọ̀ al-Ƙur’ān ti Mikail] – lórí wọn àti lórí àwọn mìíràn –."
+   ],
+   "text": "“wọ́n padà délé pẹ̀lú ìkẹ́ àti oore-àjùlọ láti ọ̀dọ̀ Allāhu” [Āl ‘Imrān 3:174, ìtumọ̀ al-Ƙur’ān ti Mikail] – láti Hamrā’u al-Asad sí Mọdīnah; ìkẹ́ Allāhu ni ẹ̀san ńlá, oore-àjùlọ Rẹ̀ sì ni ipò gíga –; ìgbàgbọ́ àti ìdánilójú wọn sì lékún, wọ́n sì rẹ àwọn ọ̀tá Allāhu sílẹ̀, wọ́n jèrè àlàáfíà kúrò níbi pípa àti ogun, àti pé “wọ́n (ṣiṣẹ́) tọ ìyọ́nú Allāhu” [Āl ‘Imrān 3:174, ìtumọ̀ al-Ƙur’ān ti Mikail] nípa títẹ̀lé àṣẹ Rẹ̀ àti ti Òjíṣẹ́ Rẹ̀. “Allāhu sì ni Olóore ńlá” [Āl ‘Imrān 3:174, ìtumọ̀ al-Ƙur’ān ti Mikail] – lórí wọn àti lórí àwọn mìíràn –.",
+   "backSentences": [
+    "\"So they went back home with blessing and surpassing favour from Allah\" [3:174, translation of the meanings by Mikail] – from Hamra' al-Asad to Madinah; the blessing of Allah being the abundant reward, and His favour the high rank –; their faith and certainty increased, they humbled the enemies of Allah, they won safety from killing and fighting, and \"they (worked) to meet the good pleasure of Allah\" [3:174, translation of the meanings by Mikail] by obeying His command and that of His Messenger.",
+    "\"Allah, too, is the One of great goodness\" [3:174, translation of the meanings by Mikail] – upon them and upon others –."
+   ],
+   "backTranslation": "\"So they went back home with blessing and surpassing favour from Allah\" [3:174, translation of the meanings by Mikail] – from Hamra' al-Asad to Madinah; the blessing of Allah being the abundant reward, and His favour the high rank –; their faith and certainty increased, they humbled the enemies of Allah, they won safety from killing and fighting, and \"they (worked) to meet the good pleasure of Allah\" [3:174, translation of the meanings by Mikail] by obeying His command and that of His Messenger. \"Allah, too, is the One of great goodness\" [3:174, translation of the meanings by Mikail] – upon them and upon others –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:174",
+     "sura": 3,
+     "aya": 174,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wọ́n padà délé pẹ̀lú ìkẹ́ àti oore-àjùlọ láti ọ̀dọ̀ Allāhu",
+     "ar": "فَانقَلَبُوا بِنِعْمَةٍ مِّنَ اللَّهِ وَفَضْلٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:174",
+     "sura": 3,
+     "aya": 174,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wọ́n (ṣiṣẹ́) tọ ìyọ́nú Allāhu",
+     "ar": "وَاتَّبَعُوا رِضْوَانَ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:174",
+     "sura": 3,
+     "aya": 174,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu sì ni Olóore ńlá",
+     "ar": "وَاللَّهُ ذُو فَضْلٍ عَظِيمٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:175",
+   "ar": "إنَّما المثبِّط لكم في ذلك هو الشيطان جاءكم يخوِّفكم أنصاره، فلا تخافوا المشركين؛ لأنّهم ضعاف لا ناصر لهم، وخافوني بالإقبال على طاعتي إن كنتم مصدِّقين بي، ومتبعين رسولي.",
+   "sentences": [
+    "Ẹni tí ó ń mú yín rẹ̀wẹ̀sì nínú ìyẹn ni aṣ-Ṣaetọ̄n, ó wá bá yín, ó ń fi àwọn alátìlẹyìn rẹ̀ dẹ́rù bà yín; nítorí náà ẹ má ṣe páyà àwọn ọ̀ṣẹbọ;",
+    "nítorí pé aláìlágbára ni wọ́n, kò sí olùrànlọ́wọ́ kan fún wọn; ẹ páyà Mi nípa dídojú kọ ìtẹ̀lé àṣẹ Mi, tí ẹ bá gbà Mí gbọ́ ní òdodo, tí ẹ sì ń tẹ̀lé Òjíṣẹ́ Mi."
+   ],
+   "text": "Ẹni tí ó ń mú yín rẹ̀wẹ̀sì nínú ìyẹn ni aṣ-Ṣaetọ̄n, ó wá bá yín, ó ń fi àwọn alátìlẹyìn rẹ̀ dẹ́rù bà yín; nítorí náà ẹ má ṣe páyà àwọn ọ̀ṣẹbọ; nítorí pé aláìlágbára ni wọ́n, kò sí olùrànlọ́wọ́ kan fún wọn; ẹ páyà Mi nípa dídojú kọ ìtẹ̀lé àṣẹ Mi, tí ẹ bá gbà Mí gbọ́ ní òdodo, tí ẹ sì ń tẹ̀lé Òjíṣẹ́ Mi.",
+   "backSentences": [
+    "The one who discourages you in that is only Satan; he came to you, frightening you with his supporters; so do not fear the polytheists;",
+    "because they are weak and have no helper; and fear Me by turning to obedience to Me, if you truly believe in Me and follow My Messenger."
+   ],
+   "backTranslation": "The one who discourages you in that is only Satan; he came to you, frightening you with his supporters; so do not fear the polytheists; because they are weak and have no helper; and fear Me by turning to obedience to Me, if you truly believe in Me and follow My Messenger.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:176",
+   "ar": "لا يُدْخِل الحزنَ إلى قلبك -أيها الرسول- هؤلاء الكفارُ بمسارعتهم في الجحود والضلال، إنهم بذلك لن يضروا الله، إنما يضرون أنفسهم بحرمانها حلاوة الإيمان وعظيم الثواب، يريد الله ألا يجعل لهم ثوابًا في الآخرة؛ لأنهم انصرفوا عن دعوة الحق، ولهم عذاب شديد.",
+   "sentences": [
+    "Kí àwọn aláìgbàgbọ́ wọ̀nyí má ṣe mú ìbànújẹ́ wọnú ọkàn rẹ – ìwọ Òjíṣẹ́ – nípa bí wọ́n ṣe ń sáré nínú àtakò àti ìṣìnà; “Dájúdájú wọn kò lè kó ìnira kan kan bá Allāhu” [Āl ‘Imrān 3:176, ìtumọ̀ al-Ƙur’ān ti Mikail] nípa ìyẹn, ẹ̀mí ara wọn ni wọ́n ń kó ìnira bá, nípa dídí i lọ́wọ́ adùn ìgbàgbọ́ àti ẹ̀san ńlá; “Allāhu kò fẹ́ kí ìpín kan nínú oore wà fún wọn ní ọ̀run (ni)” [Āl ‘Imrān 3:176, ìtumọ̀ al-Ƙur’ān ti Mikail] – Allāhu kò fẹ́ ẹ̀san kan fún wọn ní Ọ̀run –;",
+    "nítorí pé wọ́n yí padà kúrò níbi ìpè òdodo; ìyà líle sì wà fún wọn."
+   ],
+   "text": "Kí àwọn aláìgbàgbọ́ wọ̀nyí má ṣe mú ìbànújẹ́ wọnú ọkàn rẹ – ìwọ Òjíṣẹ́ – nípa bí wọ́n ṣe ń sáré nínú àtakò àti ìṣìnà; “Dájúdájú wọn kò lè kó ìnira kan kan bá Allāhu” [Āl ‘Imrān 3:176, ìtumọ̀ al-Ƙur’ān ti Mikail] nípa ìyẹn, ẹ̀mí ara wọn ni wọ́n ń kó ìnira bá, nípa dídí i lọ́wọ́ adùn ìgbàgbọ́ àti ẹ̀san ńlá; “Allāhu kò fẹ́ kí ìpín kan nínú oore wà fún wọn ní ọ̀run (ni)” [Āl ‘Imrān 3:176, ìtumọ̀ al-Ƙur’ān ti Mikail] – Allāhu kò fẹ́ ẹ̀san kan fún wọn ní Ọ̀run –; nítorí pé wọ́n yí padà kúrò níbi ìpè òdodo; ìyà líle sì wà fún wọn.",
+   "backSentences": [
+    "Let not these disbelievers bring sorrow into your heart – O Messenger – by their hastening in denial and error; \"surely they cannot bring any hardship at all upon Allah\" [3:176, translation of the meanings by Mikail] by that; it is their own souls they bring hardship upon, by keeping them from the sweetness of faith and the great reward; \"Allah does not wish that a share of good be for them in the Hereafter\" [3:176, translation of the meanings by Mikail] – Allah does not want any reward for them in the Hereafter –;",
+    "because they turned away from the call of truth, and they will have a severe punishment."
+   ],
+   "backTranslation": "Let not these disbelievers bring sorrow into your heart – O Messenger – by their hastening in denial and error; \"surely they cannot bring any hardship at all upon Allah\" [3:176, translation of the meanings by Mikail] by that; it is their own souls they bring hardship upon, by keeping them from the sweetness of faith and the great reward; \"Allah does not wish that a share of good be for them in the Hereafter\" [3:176, translation of the meanings by Mikail] – Allah does not want any reward for them in the Hereafter –; because they turned away from the call of truth, and they will have a severe punishment.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.iman",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:176",
+     "sura": 3,
+     "aya": 176,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dájúdájú wọn kò lè kó ìnira kan kan bá Allāhu",
+     "ar": "إِنَّهُمْ لَن يَضُرُّوا اللَّهَ شَيْئًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:176",
+     "sura": 3,
+     "aya": 176,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu kò fẹ́ kí ìpín kan nínú oore wà fún wọn ní ọ̀run (ni)",
+     "ar": "يُرِيدُ اللَّهُ أَلَّا يَجْعَلَ لَهُمْ حَظًّا فِي الْآخِرَةِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:178",
+   "ar": "ولا يظننَّ الجاحدون أننا إذا أَطَلْنا أعمارهم، ومتعناهم بمُتع الدنيا، ولم تؤاخذهم بكفرهم وذنوبهم، أنهم قد نالوا بذلك خيرًا لأنفسهم، إنما نؤخر عذابهم وآجالهم؛ ليزدادوا ظلمًا وطغيانًا، ولهم عذاب يهينهم ويذلُّهم.",
+   "sentences": [
+    "Kí àwọn alátakò má ṣe lérò pé tí A bá fa ọjọ́ orí wọn gùn, tí A jẹ́ kí wọ́n gbádùn àwọn ìgbádùn ayé, tí A kò sì mú wọn nítorí àìgbàgbọ́ wọn àti àwọn ẹ̀ṣẹ̀ wọn, pé wọ́n ti tipa ìyẹn rí oore fún ẹ̀mí ara wọn; A kàn ń sún ìyà wọn àti àkókò wọn síwájú ni;",
+    "kí wọ́n lè lékún nínú àbòsí àti ìtayọ ẹnu-àlà; ìyà tí ń yẹpẹrẹ wọn, tí ń tẹ́ wọn sì wà fún wọn."
+   ],
+   "text": "Kí àwọn alátakò má ṣe lérò pé tí A bá fa ọjọ́ orí wọn gùn, tí A jẹ́ kí wọ́n gbádùn àwọn ìgbádùn ayé, tí A kò sì mú wọn nítorí àìgbàgbọ́ wọn àti àwọn ẹ̀ṣẹ̀ wọn, pé wọ́n ti tipa ìyẹn rí oore fún ẹ̀mí ara wọn; A kàn ń sún ìyà wọn àti àkókò wọn síwájú ni; kí wọ́n lè lékún nínú àbòsí àti ìtayọ ẹnu-àlà; ìyà tí ń yẹpẹrẹ wọn, tí ń tẹ́ wọn sì wà fún wọn.",
+   "backSentences": [
+    "Let not the deniers think that if We lengthen their lives, let them enjoy the pleasures of this world, and do not seize them for their disbelief and their sins, they have thereby gained good for themselves; We only put off their punishment and their terms;",
+    "so that they increase in wrongdoing and transgression; and for them is a punishment that degrades and humiliates them."
+   ],
+   "backTranslation": "Let not the deniers think that if We lengthen their lives, let them enjoy the pleasures of this world, and do not seize them for their disbelief and their sins, they have thereby gained good for themselves; We only put off their punishment and their terms; so that they increase in wrongdoing and transgression; and for them is a punishment that degrades and humiliates them.",
+   "glossaryTerms": [
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:179",
+   "ar": "ما كان الله ليَدَعَكم أيها المصدقون بالله ورسوله العاملون بشرعه على ما أنتم عليه من التباس المؤمن منكم بالمنافق حتى يَمِيزَ الخبيث من الطيب، فيُعرف المنافق من المؤمن الصادق. وما كان مِن حكمة الله أن يطلعكم -أيها المؤمنون- على الغيب الذي يعلمه من عباده، فتعرفوا المؤمن منهم من المنافق، ولكنه يميزهم بالمحن والابتلاء، غير أن الله تعالى يصطفي من رسله مَن يشاء؛ ليطلعه على بعض علم الغيب بوحي منه، فآمنوا بالله ورسوله، وإن تؤمنوا إيمانًا صادقًا وتتقوا ربكم بطاعته، فلكم أجر عظيم عند الله.",
+   "sentences": [
+    "“Allāhu kò níí gbé àwọn onígbàgbọ́ òdodo jù sílẹ̀ lórí ohun tí ẹ wà lórí rẹ̀” [Āl ‘Imrān 3:179, ìtumọ̀ al-Ƙur’ān ti Mikail] – ẹ̀yin tí ẹ gba Allāhu àti Òjíṣẹ́ Rẹ̀ gbọ́, tí ẹ ń ṣiṣẹ́ pẹ̀lú òfin Rẹ̀; ìyẹn ni bí onígbàgbọ́ òdodo nínú yín ṣe ń dàpọ̀ mọ́ ṣọ̀bẹ-ṣèlu –, “títí Ó máa fi ya ẹni burúkú sọ́tọ̀ kúrò lára ẹni dáadáa” [Āl ‘Imrān 3:179, ìtumọ̀ al-Ƙur’ān ti Mikail], kí wọ́n lè dá ṣọ̀bẹ-ṣèlu mọ̀ yàtọ̀ sí onígbàgbọ́ òdodo olódodo.",
+    "Kò sì sí nínú ọgbọ́n Allāhu pé kí Ó fi ìkọ̀kọ̀ tí Ó mọ̀ nípa àwọn ẹrú Rẹ̀ hàn yín – ẹ̀yin onígbàgbọ́ òdodo –, kí ẹ lè dá onígbàgbọ́ òdodo mọ̀ yàtọ̀ sí ṣọ̀bẹ-ṣèlu nínú wọn; ṣùgbọ́n Ó ń yà wọ́n sọ́tọ̀ pẹ̀lú àwọn ìnira àti àdánwò; àmọ́ “Allāhu yóò ṣẹ̀ṣà ẹni tí Ó bá fẹ́ nínú àwọn Òjíṣẹ́ Rẹ̀” [Āl ‘Imrān 3:179, ìtumọ̀ al-Ƙur’ān ti Mikail] – Allāhu, Ẹni gíga –;",
+    "kí Ó lè fi apá kan nínú ìmọ̀ ìkọ̀kọ̀ mọ̀ ọ́n pẹ̀lú ìmísí láti ọ̀dọ̀ Rẹ̀; nítorí náà ẹ gba Allāhu àti Òjíṣẹ́ Rẹ̀ gbọ́; “Tí ẹ bá gbàgbọ́ ní òdodo, tí ẹ sì bẹ̀rù (Allāhu), ẹ̀san ńlá yó sì wà fún yín” [Āl ‘Imrān 3:179, ìtumọ̀ al-Ƙur’ān ti Mikail] – ìgbàgbọ́ òdodo, tí ẹ sì bẹ̀rù Olúwa yín nípa títẹ̀lé àṣẹ Rẹ̀; ẹ̀san náà wà lọ́dọ̀ Allāhu –."
+   ],
+   "text": "“Allāhu kò níí gbé àwọn onígbàgbọ́ òdodo jù sílẹ̀ lórí ohun tí ẹ wà lórí rẹ̀” [Āl ‘Imrān 3:179, ìtumọ̀ al-Ƙur’ān ti Mikail] – ẹ̀yin tí ẹ gba Allāhu àti Òjíṣẹ́ Rẹ̀ gbọ́, tí ẹ ń ṣiṣẹ́ pẹ̀lú òfin Rẹ̀; ìyẹn ni bí onígbàgbọ́ òdodo nínú yín ṣe ń dàpọ̀ mọ́ ṣọ̀bẹ-ṣèlu –, “títí Ó máa fi ya ẹni burúkú sọ́tọ̀ kúrò lára ẹni dáadáa” [Āl ‘Imrān 3:179, ìtumọ̀ al-Ƙur’ān ti Mikail], kí wọ́n lè dá ṣọ̀bẹ-ṣèlu mọ̀ yàtọ̀ sí onígbàgbọ́ òdodo olódodo. Kò sì sí nínú ọgbọ́n Allāhu pé kí Ó fi ìkọ̀kọ̀ tí Ó mọ̀ nípa àwọn ẹrú Rẹ̀ hàn yín – ẹ̀yin onígbàgbọ́ òdodo –, kí ẹ lè dá onígbàgbọ́ òdodo mọ̀ yàtọ̀ sí ṣọ̀bẹ-ṣèlu nínú wọn; ṣùgbọ́n Ó ń yà wọ́n sọ́tọ̀ pẹ̀lú àwọn ìnira àti àdánwò; àmọ́ “Allāhu yóò ṣẹ̀ṣà ẹni tí Ó bá fẹ́ nínú àwọn Òjíṣẹ́ Rẹ̀” [Āl ‘Imrān 3:179, ìtumọ̀ al-Ƙur’ān ti Mikail] – Allāhu, Ẹni gíga –; kí Ó lè fi apá kan nínú ìmọ̀ ìkọ̀kọ̀ mọ̀ ọ́n pẹ̀lú ìmísí láti ọ̀dọ̀ Rẹ̀; nítorí náà ẹ gba Allāhu àti Òjíṣẹ́ Rẹ̀ gbọ́; “Tí ẹ bá gbàgbọ́ ní òdodo, tí ẹ sì bẹ̀rù (Allāhu), ẹ̀san ńlá yó sì wà fún yín” [Āl ‘Imrān 3:179, ìtumọ̀ al-Ƙur’ān ti Mikail] – ìgbàgbọ́ òdodo, tí ẹ sì bẹ̀rù Olúwa yín nípa títẹ̀lé àṣẹ Rẹ̀; ẹ̀san náà wà lọ́dọ̀ Allāhu –.",
+   "backSentences": [
+    "\"Allah will not abandon the believers upon what you are upon\" [3:179, translation of the meanings by Mikail] – O you who believe in Allah and His Messenger and act by His law; that is, the believer among you being mixed up with the hypocrite –, \"until He sets the bad apart from the good\" [3:179, translation of the meanings by Mikail], so that the hypocrite is known apart from the truthful believer.",
+    "And it is not part of the wisdom of Allah to show you – O believers – the unseen which He knows of His servants, so that you could tell the believer among them from the hypocrite; but He sets them apart by trials and testing; however \"Allah will choose whom He wills from among His Messengers\" [3:179, translation of the meanings by Mikail] – Allah, the Exalted –;",
+    "to make known to him some knowledge of the unseen by a revelation from Him; so believe in Allah and His Messenger; \"If you have faith in truth, and fear (Allah), a great reward will be yours\" [3:179, translation of the meanings by Mikail] – true faith, and fearing your Lord by obeying Him; the reward is with Allah –."
+   ],
+   "backTranslation": "\"Allah will not abandon the believers upon what you are upon\" [3:179, translation of the meanings by Mikail] – O you who believe in Allah and His Messenger and act by His law; that is, the believer among you being mixed up with the hypocrite –, \"until He sets the bad apart from the good\" [3:179, translation of the meanings by Mikail], so that the hypocrite is known apart from the truthful believer. And it is not part of the wisdom of Allah to show you – O believers – the unseen which He knows of His servants, so that you could tell the believer among them from the hypocrite; but He sets them apart by trials and testing; however \"Allah will choose whom He wills from among His Messengers\" [3:179, translation of the meanings by Mikail] – Allah, the Exalted –; to make known to him some knowledge of the unseen by a revelation from Him; so believe in Allah and His Messenger; \"If you have faith in truth, and fear (Allah), a great reward will be yours\" [3:179, translation of the meanings by Mikail] – true faith, and fearing your Lord by obeying Him; the reward is with Allah –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:179",
+     "sura": 3,
+     "aya": 179,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu kò níí gbé àwọn onígbàgbọ́ òdodo jù sílẹ̀ lórí ohun tí ẹ wà lórí rẹ̀",
+     "ar": "مَّا كَانَ اللَّهُ لِيَذَرَ الْمُؤْمِنِينَ عَلَىٰ مَا أَنتُمْ عَلَيْهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:179",
+     "sura": 3,
+     "aya": 179,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "títí Ó máa fi ya ẹni burúkú sọ́tọ̀ kúrò lára ẹni dáadáa",
+     "ar": "حَتَّىٰ يَمِيزَ الْخَبِيثَ مِنَ الطَّيِّبِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:179",
+     "sura": 3,
+     "aya": 179,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu yóò ṣẹ̀ṣà ẹni tí Ó bá fẹ́ nínú àwọn Òjíṣẹ́ Rẹ̀",
+     "ar": "وَلَٰكِنَّ اللَّهَ يَجْتَبِي مِن رُّسُلِهِ مَن يَشَاءُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:179",
+     "sura": 3,
+     "aya": 179,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Tí ẹ bá gbàgbọ́ ní òdodo, tí ẹ sì bẹ̀rù (Allāhu), ẹ̀san ńlá yó sì wà fún yín",
+     "ar": "وَإِن تُؤْمِنُوا وَتَتَّقُوا فَلَكُمْ أَجْرٌ عَظِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:180",
+   "ar": "ولا يظنن الذين يبخلون بما أنعم الله به عليهم تفضلا منه أن هذا البخل خير لهم، بل هو شرٌّ لهم؛ لأن هذا المال الذي جمعوه سيكون طوقًا من نار يوضع في أعناقهم يوم القيامة. والله سبحانه وتعالى هو مالك الملك، وهو الباقي بعد فناء جميع خلقه، وهو خبير بأعمالكم جميعها، وسيجازي كلا على قدر استحقاقه.",
+   "sentences": [
+    "“Kí àwọn tó ń ṣahun pẹ̀lú ohun tí Allāhu fún wọn nínú oore-àjùlọ Rẹ̀ má ṣe lérò pé oore ni fún wọn, bí kò ṣe pé aburú ni fún wọn” [Āl ‘Imrān 3:180, ìtumọ̀ al-Ƙur’ān ti Mikail] – ṣíṣahun yẹn –;",
+    "nítorí pé dúkìá tí wọ́n kó jọ yìí yóò di ẹ̀gbà-ọrùn iná tí wọn yóò fi sí wọn lọ́rùn ní Ọjọ́ Àjíǹde.",
+    "Allāhu – mímọ́ ni fún Un, Ẹni gíga – ni Olùní ìjọba, Òun ni Ẹni tí yóò wà lẹ́yìn tí gbogbo ẹ̀dá Rẹ̀ bá parun, Ó sì ni Alámọ̀tán nípa gbogbo iṣẹ́ yín, Ó sì máa san ẹnì kọ̀ọ̀kan ní ẹ̀san bí ó ti tọ́ sí i."
+   ],
+   "text": "“Kí àwọn tó ń ṣahun pẹ̀lú ohun tí Allāhu fún wọn nínú oore-àjùlọ Rẹ̀ má ṣe lérò pé oore ni fún wọn, bí kò ṣe pé aburú ni fún wọn” [Āl ‘Imrān 3:180, ìtumọ̀ al-Ƙur’ān ti Mikail] – ṣíṣahun yẹn –; nítorí pé dúkìá tí wọ́n kó jọ yìí yóò di ẹ̀gbà-ọrùn iná tí wọn yóò fi sí wọn lọ́rùn ní Ọjọ́ Àjíǹde. Allāhu – mímọ́ ni fún Un, Ẹni gíga – ni Olùní ìjọba, Òun ni Ẹni tí yóò wà lẹ́yìn tí gbogbo ẹ̀dá Rẹ̀ bá parun, Ó sì ni Alámọ̀tán nípa gbogbo iṣẹ́ yín, Ó sì máa san ẹnì kọ̀ọ̀kan ní ẹ̀san bí ó ti tọ́ sí i.",
+   "backSentences": [
+    "\"Let those who are stingy with what Allah gave them of His surpassing favour not think that it is good for them; rather, it is evil for them\" [3:180, translation of the meanings by Mikail] – that stinginess –;",
+    "because this wealth which they gathered will become a collar of fire put on their necks on the Day of Resurrection.",
+    "And Allah – Glorified is He, the Exalted – is the Owner of the kingdom, He is the One who remains after all His creation perishes, and He is All-Aware of all your deeds, and He will repay each according to what he deserves."
+   ],
+   "backTranslation": "\"Let those who are stingy with what Allah gave them of His surpassing favour not think that it is good for them; rather, it is evil for them\" [3:180, translation of the meanings by Mikail] – that stinginess –; because this wealth which they gathered will become a collar of fire put on their necks on the Day of Resurrection. And Allah – Glorified is He, the Exalted – is the Owner of the kingdom, He is the One who remains after all His creation perishes, and He is All-Aware of all your deeds, and He will repay each according to what he deserves.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:180",
+     "sura": 3,
+     "aya": 180,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kí àwọn tó ń ṣahun pẹ̀lú ohun tí Allāhu fún wọn nínú oore-àjùlọ Rẹ̀ má ṣe lérò pé oore ni fún wọn, bí kò ṣe pé aburú ni fún wọn",
+     "ar": "وَلَا يَحْسَبَنَّ الَّذِينَ يَبْخَلُونَ بِمَا آتَاهُمُ اللَّهُ مِن فَضْلِهِ هُوَ خَيْرًا لَّهُم ۖ بَلْ هُوَ شَرٌّ لَّهُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:181",
+   "ar": "لقد سمع الله قول اليهود الذين قالوا: إن الله فقير إلينا يطلب منا أن نقرضه أموالا ونحن أغنياء. سنكتب هذا القول الذي قالوه، وسنكتب أنهم راضون بما كان مِن قَتْل آبائهم لأنبياء الله ظلمًا وعدوانًا، وسوف نؤاخذهم بذلك في الآخرة، ونقول لهم وهم في النار يعذبون: ذوقوا عذاب النار المحرقة.",
+   "sentences": [
+    "“Allāhu kúkú ti gbọ́ ọ̀rọ̀ àwọn tó wí pé” [Āl ‘Imrān 3:181, ìtumọ̀ al-Ƙur’ān ti Mikail] – àwọn yẹhudi –: “Dájúdájú aláìní ni Allāhu” [Āl ‘Imrān 3:181, ìtumọ̀ al-Ƙur’ān ti Mikail] – Ó ń bẹ̀ wá pé kí a yá A ní dúkìá –, àwa sì jẹ́ ọlọ́rọ̀.",
+    "A máa ṣàkọsílẹ̀ ọ̀rọ̀ tí wọ́n sọ yìí, A sì máa ṣàkọsílẹ̀ pé wọ́n yọ́nú sí pípa tí àwọn bàbá wọn pa àwọn Ànábì Allāhu ní àbòsí àti ìtayọ ẹnu-àlà; A sì máa mú wọn nítorí ìyẹn ní Ọ̀run, A ó sì sọ fún wọn nígbà tí wọ́n bá wà nínú Iná tí wọ́n ń jẹ ìyà: Ẹ tọ́ ìyà Iná tí ń jóni wò."
+   ],
+   "text": "“Allāhu kúkú ti gbọ́ ọ̀rọ̀ àwọn tó wí pé” [Āl ‘Imrān 3:181, ìtumọ̀ al-Ƙur’ān ti Mikail] – àwọn yẹhudi –: “Dájúdájú aláìní ni Allāhu” [Āl ‘Imrān 3:181, ìtumọ̀ al-Ƙur’ān ti Mikail] – Ó ń bẹ̀ wá pé kí a yá A ní dúkìá –, àwa sì jẹ́ ọlọ́rọ̀. A máa ṣàkọsílẹ̀ ọ̀rọ̀ tí wọ́n sọ yìí, A sì máa ṣàkọsílẹ̀ pé wọ́n yọ́nú sí pípa tí àwọn bàbá wọn pa àwọn Ànábì Allāhu ní àbòsí àti ìtayọ ẹnu-àlà; A sì máa mú wọn nítorí ìyẹn ní Ọ̀run, A ó sì sọ fún wọn nígbà tí wọ́n bá wà nínú Iná tí wọ́n ń jẹ ìyà: Ẹ tọ́ ìyà Iná tí ń jóni wò.",
+   "backSentences": [
+    "\"Allah has indeed heard the words of those who said\" [3:181, translation of the meanings by Mikail] – the Jews –: \"Truly Allah is needy\" [3:181, translation of the meanings by Mikail] – asking us to lend Him wealth –, and we are rich.",
+    "We will record this saying they said, and We will record that they are pleased with their fathers' killing of the prophets of Allah in wrongdoing and aggression; and We will seize them for that in the Hereafter, and We will say to them while they are being punished in the Fire: Taste the punishment of the burning Fire."
+   ],
+   "backTranslation": "\"Allah has indeed heard the words of those who said\" [3:181, translation of the meanings by Mikail] – the Jews –: \"Truly Allah is needy\" [3:181, translation of the meanings by Mikail] – asking us to lend Him wealth –, and we are rich. We will record this saying they said, and We will record that they are pleased with their fathers' killing of the prophets of Allah in wrongdoing and aggression; and We will seize them for that in the Hereafter, and We will say to them while they are being punished in the Fire: Taste the punishment of the burning Fire.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:181",
+     "sura": 3,
+     "aya": 181,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu kúkú ti gbọ́ ọ̀rọ̀ àwọn tó wí pé",
+     "ar": "لَّقَدْ سَمِعَ اللَّهُ قَوْلَ الَّذِينَ قَالُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:181",
+     "sura": 3,
+     "aya": 181,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dájúdájú aláìní ni Allāhu",
+     "ar": "إِنَّ اللَّهَ فَقِيرٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:182",
+   "ar": "ذلك العذاب الشديد بسبب ما قدَّمتموه في حياتكم الدنيا من المعاصي القولية والفعلية والاعتقادية، وأن الله ليس بظلام للعببد.",
+   "sentences": [
+    "Ìyà líle yẹn rí bẹ́ẹ̀ nítorí ohun tí ẹ tì síwájú nínú ìṣẹ̀mí ayé yín nínú àwọn ẹ̀ṣẹ̀ ọ̀rọ̀, ti iṣẹ́ àti ti àdìsọ́kàn; “Àti pé dájúdájú Allāhu kò níí ṣe àbòsí fún àwọn ẹrú (Rẹ̀)” [Āl ‘Imrān 3:182, ìtumọ̀ al-Ƙur’ān ti Mikail]."
+   ],
+   "text": "Ìyà líle yẹn rí bẹ́ẹ̀ nítorí ohun tí ẹ tì síwájú nínú ìṣẹ̀mí ayé yín nínú àwọn ẹ̀ṣẹ̀ ọ̀rọ̀, ti iṣẹ́ àti ti àdìsọ́kàn; “Àti pé dájúdájú Allāhu kò níí ṣe àbòsí fún àwọn ẹrú (Rẹ̀)” [Āl ‘Imrān 3:182, ìtumọ̀ al-Ƙur’ān ti Mikail].",
+   "backSentences": [
+    "That severe punishment is because of what you sent ahead in your worldly life of sins of word, deed and belief; \"And that surely Allah does not do injustice to the servants (of His)\" [3:182, translation of the meanings by Mikail]."
+   ],
+   "backTranslation": "That severe punishment is because of what you sent ahead in your worldly life of sins of word, deed and belief; \"And that surely Allah does not do injustice to the servants (of His)\" [3:182, translation of the meanings by Mikail].",
+   "glossaryTerms": [
+    "m.dunya"
+   ],
+   "termExceptions": {
+    "m.allah": "rendered only inside Mikail's human quote of 3:182 («Allāhu», decomposed Unicode in our data)"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:182",
+     "sura": 3,
+     "aya": 182,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Àti pé dájúdájú Allāhu kò níí ṣe àbòsí fún àwọn ẹrú (Rẹ̀)",
+     "ar": "وَأَنَّ اللَّهَ لَيْسَ بِظَلَّامٍ لِّلْعَبِيدِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:183",
+   "ar": "هؤلاء اليهود حين دُعُوا إلى الإسلام قالوا: إن الله أوصانا في التوراة ألا نصدِّق مَن جاءنا يقول: إنه رسول من الله، حتى يأتينا بصدقة يتقرب بها إلى الله، فتنزل نار من السماء فتحرقها. قل لهم -أيها الرسول-: أنتم كاذبون في قولكم؛ لأنه قد جاء آباءكم رسلٌ من قِبلي بالمعجزات والدلائل على صدقهم، وبالذي قلتم من الإتيان بالقربان الذي تأكله النار، فَلِمَ قَتَل آباؤكم هؤلاء الأنبياء إن كنتم صادقين في دعواكم؟",
+   "sentences": [
+    "Àwọn yẹhudi wọ̀nyí, nígbà tí wọ́n pè wọ́n sínú Islām, wọ́n wí pé: Allāhu pa wá láṣẹ nínú at-Taorāh pé kí a má ṣe gba ẹnikẹ́ni tí ó bá wá bá wa tí ó ń sọ pé òun ni Òjíṣẹ́ láti ọ̀dọ̀ Allāhu gbọ́, títí yóò fi mú sàráà kan wá fún wa tí yóò fi súnmọ́ Allāhu, tí iná kan yóò sì sọ̀kalẹ̀ láti sánmọ̀, tí yóò jó o.",
+    "Sọ fún wọn – ìwọ Òjíṣẹ́ –: Òpùrọ́ ni yín nínú ọ̀rọ̀ yín;",
+    "nítorí pé “Dájúdájú àwọn Òjíṣẹ́ kan ti wá ba yín ṣíwájú mi” [Āl ‘Imrān 3:183, ìtumọ̀ al-Ƙur’ān ti Mikail] – wọ́n wá bá àwọn bàbá yín – pẹ̀lú àwọn iṣẹ́ ìyanu àti àwọn ẹ̀rí lórí òdodo wọn, àti pẹ̀lú èyí tí ẹ wí nínú mímú sàráà tí iná ń jẹ wá; nítorí kí ni àwọn bàbá yín fi pa àwọn Ànábì wọ̀nyí, “tí ẹ bá jẹ́ olódodo” [Āl ‘Imrān 3:183, ìtumọ̀ al-Ƙur’ān ti Mikail] nínú ohun tí ẹ ń sọ?"
+   ],
+   "text": "Àwọn yẹhudi wọ̀nyí, nígbà tí wọ́n pè wọ́n sínú Islām, wọ́n wí pé: Allāhu pa wá láṣẹ nínú at-Taorāh pé kí a má ṣe gba ẹnikẹ́ni tí ó bá wá bá wa tí ó ń sọ pé òun ni Òjíṣẹ́ láti ọ̀dọ̀ Allāhu gbọ́, títí yóò fi mú sàráà kan wá fún wa tí yóò fi súnmọ́ Allāhu, tí iná kan yóò sì sọ̀kalẹ̀ láti sánmọ̀, tí yóò jó o. Sọ fún wọn – ìwọ Òjíṣẹ́ –: Òpùrọ́ ni yín nínú ọ̀rọ̀ yín; nítorí pé “Dájúdájú àwọn Òjíṣẹ́ kan ti wá ba yín ṣíwájú mi” [Āl ‘Imrān 3:183, ìtumọ̀ al-Ƙur’ān ti Mikail] – wọ́n wá bá àwọn bàbá yín – pẹ̀lú àwọn iṣẹ́ ìyanu àti àwọn ẹ̀rí lórí òdodo wọn, àti pẹ̀lú èyí tí ẹ wí nínú mímú sàráà tí iná ń jẹ wá; nítorí kí ni àwọn bàbá yín fi pa àwọn Ànábì wọ̀nyí, “tí ẹ bá jẹ́ olódodo” [Āl ‘Imrān 3:183, ìtumọ̀ al-Ƙur’ān ti Mikail] nínú ohun tí ẹ ń sọ?",
+   "backSentences": [
+    "These Jews, when they were called to Islam, said: Allah charged us in the Torah not to believe anyone who comes to us saying that he is a Messenger from Allah, until he brings us an offering by which he draws near to Allah, and a fire comes down from the sky and burns it.",
+    "Say to them – O Messenger –: You are liars in your words;",
+    "because \"surely some Messengers came to you before me\" [3:183, translation of the meanings by Mikail] – they came to your fathers – with miracles and proofs of their truthfulness, and with what you spoke of, bringing the offering that fire consumes; so why did your fathers kill these prophets, \"if you are truthful\" [3:183, translation of the meanings by Mikail] in what you claim?"
+   ],
+   "backTranslation": "These Jews, when they were called to Islam, said: Allah charged us in the Torah not to believe anyone who comes to us saying that he is a Messenger from Allah, until he brings us an offering by which he draws near to Allah, and a fire comes down from the sky and burns it. Say to them – O Messenger –: You are liars in your words; because \"surely some Messengers came to you before me\" [3:183, translation of the meanings by Mikail] – they came to your fathers – with miracles and proofs of their truthfulness, and with what you spoke of, bringing the offering that fire consumes; so why did your fathers kill these prophets, \"if you are truthful\" [3:183, translation of the meanings by Mikail] in what you claim?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.nabi",
+    "m.nar",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:183",
+     "sura": 3,
+     "aya": 183,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dájúdájú àwọn Òjíṣẹ́ kan ti wá ba yín ṣíwájú mi",
+     "ar": "قَدْ جَاءَكُمْ رُسُلٌ مِّن قَبْلِي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:183",
+     "sura": 3,
+     "aya": 183,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "tí ẹ bá jẹ́ olódodo",
+     "ar": "إِن كُنتُمْ صَادِقِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:185",
+   "ar": "كل نفس لا بدَّ أن تذوق الموت، وبهذا يرجع جميع الخلق إلى ربهم؛ ليحاسبهم. وإنما تُوفَّون أجوركم على أعمالكم وافية غير منقوصة يوم القيامة، فمن أكرمه ربه ونجَّاه من النار وأدخله الجنة فقد نال غاية ما يطلب. وما الحياة الدنيا إلا متعة زائلة، فلا تغترُّوا بها.",
+   "sentences": [
+    "Gbogbo ẹ̀mí ni dandan kí ó tọ́ ikú wò; báyìí sì ni gbogbo ẹ̀dá yóò padà sọ́dọ̀ Olúwa wọn;",
+    "kí Ó lè ṣe ìṣírò-iṣẹ́ wọn.",
+    "“A ó sì san yín ní ẹ̀san yín ní ẹ̀kúnrẹ́rẹ́ ní Ọjọ́ Àjíǹde” [Āl ‘Imrān 3:185, ìtumọ̀ al-Ƙur’ān ti Mikail] – ẹ̀san àwọn iṣẹ́ yín, láìdín –; nítorí náà ẹni tí Olúwa rẹ̀ bá ṣe àpọ́nlé fún, tí Ó gbà á là kúrò nínú Iná, tí Ó sì mú un wọ inú Ọgbà Ìdẹ̀ra, ó ti rí òpin ohun tí ó ń wá.",
+    "“Kí sì ni ìgbésí ayé bí kò ṣe ìgbádùn ẹ̀tàn” [Āl ‘Imrān 3:185, ìtumọ̀ al-Ƙur’ān ti Mikail] – ìgbádùn tí ń kọjá lọ –; nítorí náà ẹ má ṣe jẹ́ kí ayé tàn yín jẹ."
+   ],
+   "text": "Gbogbo ẹ̀mí ni dandan kí ó tọ́ ikú wò; báyìí sì ni gbogbo ẹ̀dá yóò padà sọ́dọ̀ Olúwa wọn; kí Ó lè ṣe ìṣírò-iṣẹ́ wọn. “A ó sì san yín ní ẹ̀san yín ní ẹ̀kúnrẹ́rẹ́ ní Ọjọ́ Àjíǹde” [Āl ‘Imrān 3:185, ìtumọ̀ al-Ƙur’ān ti Mikail] – ẹ̀san àwọn iṣẹ́ yín, láìdín –; nítorí náà ẹni tí Olúwa rẹ̀ bá ṣe àpọ́nlé fún, tí Ó gbà á là kúrò nínú Iná, tí Ó sì mú un wọ inú Ọgbà Ìdẹ̀ra, ó ti rí òpin ohun tí ó ń wá. “Kí sì ni ìgbésí ayé bí kò ṣe ìgbádùn ẹ̀tàn” [Āl ‘Imrān 3:185, ìtumọ̀ al-Ƙur’ān ti Mikail] – ìgbádùn tí ń kọjá lọ –; nítorí náà ẹ má ṣe jẹ́ kí ayé tàn yín jẹ.",
+   "backSentences": [
+    "Every soul must taste death, and by this all creation returns to their Lord;",
+    "so that He may call them to account.",
+    "\"and We shall pay you your reward in completeness upon the Day of Rising\" [3:185, translation of the meanings by Mikail] – the reward of your deeds, undiminished –; so whoever his Lord honours, saves from the Fire and admits into Paradise has attained the utmost of what he seeks.",
+    "\"What else is worldly life but a delight of deception\" [3:185, translation of the meanings by Mikail] – a passing enjoyment –; so do not let the world deceive you."
+   ],
+   "backTranslation": "Every soul must taste death, and by this all creation returns to their Lord; so that He may call them to account. \"and We shall pay you your reward in completeness upon the Day of Rising\" [3:185, translation of the meanings by Mikail] – the reward of your deeds, undiminished –; so whoever his Lord honours, saves from the Fire and admits into Paradise has attained the utmost of what he seeks. \"What else is worldly life but a delight of deception\" [3:185, translation of the meanings by Mikail] – a passing enjoyment –; so do not let the world deceive you.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jannah",
+    "m.nar",
+    "m.rabb"
+   ],
+   "termExceptions": {
+    "m.qiyamah": "rendered only inside Mikail's human quote of 3:185 («Ọjọ́ Àjíǹde», decomposed Unicode in our data)"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:185",
+     "sura": 3,
+     "aya": 185,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "A ó sì san yín ní ẹ̀san yín ní ẹ̀kúnrẹ́rẹ́ ní Ọjọ́ Àjíǹde",
+     "ar": "وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ الْقِيَامَةِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:185",
+     "sura": 3,
+     "aya": 185,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kí sì ni ìgbésí ayé bí kò ṣe ìgbádùn ẹ̀tàn",
+     "ar": "وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
