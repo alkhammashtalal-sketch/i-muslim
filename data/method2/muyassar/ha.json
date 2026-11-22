@@ -1127,6 +1127,334 @@
    "reviewer": null
   },
   {
+   "id": "quran:9:50",
+   "ar": "إن يصبك -أيها النبي- سرور وغنيمة يحزن المنافقون، وإن يلحق بك مكروه من هزيمة أو شدة يقولوا: نحن أصحاب رأي وتدبير قد احتطنا لأنفسنا بتخلفنا عن محمد، وينصرفوا وهم مسرورون بما صنعوا وبما أصابك من السوء.",
+   "sentences": [
+    "Idan wani farin ciki da ganima suka same ka – ya Annabi –, munãfukai sukan yi baƙin ciki; kuma idan wani abu da ake ƙi ya same ka, na rashin nasara ko tsanani, sai su ce: Mũ ne masu ra'ayi da tsari, haƙĩƙa mun yi taka-tsantsan don kanmu da zaman bayanmu daga Muhammadu; kuma su juya alhali suna farin ciki da abin da suka aikata da kuma abin da ya same ka na cuta."
+   ],
+   "text": "Idan wani farin ciki da ganima suka same ka – ya Annabi –, munãfukai sukan yi baƙin ciki; kuma idan wani abu da ake ƙi ya same ka, na rashin nasara ko tsanani, sai su ce: Mũ ne masu ra'ayi da tsari, haƙĩƙa mun yi taka-tsantsan don kanmu da zaman bayanmu daga Muhammadu; kuma su juya alhali suna farin ciki da abin da suka aikata da kuma abin da ya same ka na cuta.",
+   "backSentences": [
+    "If joy and spoils come to you – O Prophet –, the hypocrites grieve; and if something disliked befalls you, of defeat or hardship, they say: We are the people of judgement and planning, we have indeed taken precaution for ourselves by staying behind from Muhammad; and they turn away rejoicing at what they did and at the harm that befell you."
+   ],
+   "backTranslation": "If joy and spoils come to you – O Prophet –, the hypocrites grieve; and if something disliked befalls you, of defeat or hardship, they say: We are the people of judgement and planning, we have indeed taken precaution for ourselves by staying behind from Muhammad; and they turn away rejoicing at what they did and at the harm that befell you.",
+   "glossaryTerms": [
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:51",
+   "ar": "قل -أيها النبي- لهؤلاء المتخاذلين زجرًا لهم وتوبيخًا: لن يصيبنا إلا ما قدَّره الله علينا وكتبه في اللوح المحفوظ، هو ناصرنا على أعدائنا، وعلى الله، وحده فليعتمد المؤمنون به.",
+   "sentences": [
+    "Ka ce – ya Annabi – ga waɗannan masu zaman baya, domin tsawatarwa da zargi gare su: “Bãbu abin da yake sãmun mu fãce abin da Allah Ya rubũta sahõda mu” [Sũrar At-Tawba 9:51, ma'anar Alƙur'ãni ta Gummi] – Ya ƙaddara shi a kanmu, Ya rubuta shi a cikin Allon da aka kiyaye –; Shi ne Mai taimakonmu a kan maƙiyanmu, kuma ga Allah Shi kaɗai sai mũminai da Shi su dogara."
+   ],
+   "text": "Ka ce – ya Annabi – ga waɗannan masu zaman baya, domin tsawatarwa da zargi gare su: “Bãbu abin da yake sãmun mu fãce abin da Allah Ya rubũta sahõda mu” [Sũrar At-Tawba 9:51, ma'anar Alƙur'ãni ta Gummi] – Ya ƙaddara shi a kanmu, Ya rubuta shi a cikin Allon da aka kiyaye –; Shi ne Mai taimakonmu a kan maƙiyanmu, kuma ga Allah Shi kaɗai sai mũminai da Shi su dogara.",
+   "backSentences": [
+    "Say – O Prophet – to these who stay behind, in rebuke and reproach of them: \"Nothing reaches us except what Allah has written for us\" [9:51, translation of the meanings by Gummi] – He decreed it for us and wrote it in the Preserved Tablet –; He is our Helper against our enemies, and upon Allah alone let those who believe in Him rely."
+   ],
+   "backTranslation": "Say – O Prophet – to these who stay behind, in rebuke and reproach of them: \"Nothing reaches us except what Allah has written for us\" [9:51, translation of the meanings by Gummi] – He decreed it for us and wrote it in the Preserved Tablet –; He is our Helper against our enemies, and upon Allah alone let those who believe in Him rely.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "9:51",
+     "sura": 9,
+     "aya": 51,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Bãbu abin da yake sãmun mu fãce abin da Allah Ya rubũta sahõda mu",
+     "ar": "لَّن يُصِيبَنَا إِلَّا مَا كَتَبَ اللَّهُ لَنَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:53",
+   "ar": "قل -أيها النبي- للمنافقين: أنفقوا أموالكم كيف شئتم، وعلى أي حال شئتم طائعين أو كارهين، لن يقبل الله منكم نفقاتكم؛ لأنكم قوم خارجون عن دين الله وطاعته.",
+   "sentences": [
+    "Ka ce – ya Annabi – ga munãfukai: Ku ciyar da dukiyoyinku yadda kuka so, kuma a kan kõwane hali kuka so, kuna masu yarda ko kuna masu ƙi, Allah ba zai karɓi ciyarwarku daga gare ku ba;",
+    "domin ku mutane ne masu fita daga addinin Allah da biyayyarSa."
+   ],
+   "text": "Ka ce – ya Annabi – ga munãfukai: Ku ciyar da dukiyoyinku yadda kuka so, kuma a kan kõwane hali kuka so, kuna masu yarda ko kuna masu ƙi, Allah ba zai karɓi ciyarwarku daga gare ku ba; domin ku mutane ne masu fita daga addinin Allah da biyayyarSa.",
+   "backSentences": [
+    "Say – O Prophet – to the hypocrites: Spend your wealth however you wish and in whatever state you wish, willingly or unwillingly, Allah will not accept your spending from you;",
+    "because you are a people who go out of the religion of Allah and His obedience."
+   ],
+   "backTranslation": "Say – O Prophet – to the hypocrites: Spend your wealth however you wish and in whatever state you wish, willingly or unwillingly, Allah will not accept your spending from you; because you are a people who go out of the religion of Allah and His obedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:54",
+   "ar": "وسبب عدم قَبول نفقاتهم أنهم أضمروا الكفر بالله عز وجل وتكذيب رسوله محمد صلى الله عليه وسلم، ولا يأتون الصلاة إلا وهم متثاقلون، ولا ينفقون الأموال إلا وهم كارهون، فهم لا يرجون ثواب هذه الفرائض، ولا يخشون على تركها عقابًا بسبب كفرهم.",
+   "sentences": [
+    "Kuma dalilin rashin karɓar ciyarwarsu shi ne cewa sun ɓoye kafirci da Allah – Mai girma da ɗaukaka – da ƙaryata ManzonSa Muhammadu ﷺ, “kuma bã su zuwa ga salla fãce Luma sunã mãsu kasãla, kuma bã su ciyarwa fãce sunã mãsu ƙyãma” [Sũrar At-Tawba 9:54, ma'anar Alƙur'ãni ta Gummi] – wato dukiyõyi –; saboda haka ba sa fatan ladan waɗannan farillai, kuma ba sa tsoron uƙuba a kan barinsu, saboda kafircinsu."
+   ],
+   "text": "Kuma dalilin rashin karɓar ciyarwarsu shi ne cewa sun ɓoye kafirci da Allah – Mai girma da ɗaukaka – da ƙaryata ManzonSa Muhammadu ﷺ, “kuma bã su zuwa ga salla fãce Luma sunã mãsu kasãla, kuma bã su ciyarwa fãce sunã mãsu ƙyãma” [Sũrar At-Tawba 9:54, ma'anar Alƙur'ãni ta Gummi] – wato dukiyõyi –; saboda haka ba sa fatan ladan waɗannan farillai, kuma ba sa tsoron uƙuba a kan barinsu, saboda kafircinsu.",
+   "backSentences": [
+    "And the reason their spending is not accepted is that they concealed disbelief in Allah – the Mighty and Majestic – and denial of His Messenger Muhammad ﷺ, \"and they do not come to the salla except while they are ones of laziness, and they do not spend except while they are ones of loathing\" [9:54, translation of the meanings by Gummi] – that is, wealth –; so they do not hope for the reward of these obligations, nor fear a penalty for leaving them, because of their disbelief."
+   ],
+   "backTranslation": "And the reason their spending is not accepted is that they concealed disbelief in Allah – the Mighty and Majestic – and denial of His Messenger Muhammad ﷺ, \"and they do not come to the salla except while they are ones of laziness, and they do not spend except while they are ones of loathing\" [9:54, translation of the meanings by Gummi] – that is, wealth –; so they do not hope for the reward of these obligations, nor fear a penalty for leaving them, because of their disbelief.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.salah",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "9:54",
+     "sura": 9,
+     "aya": 54,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma bã su zuwa ga salla fãce Luma sunã mãsu kasãla, kuma bã su ciyarwa fãce sunã mãsu ƙyãma",
+     "ar": "وَلَا يَأْتُونَ الصَّلَاةَ إِلَّا وَهُمْ كُسَالَىٰ وَلَا يُنفِقُونَ إِلَّا وَهُمْ كَارِهُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:55",
+   "ar": "فلا تعجبك -أيها النبي- أموال هؤلاء المنافقين ولا أولادهم، إنما يريد الله أن يعذبهم بها في الحياة الدنيا بالتعب في تحصيلها وبالمصائب التي تقع فيها، حيث لا يحتسبون ذلك عند الله، وتخرج أنفسهم، فيموتوا على كفرهم بالله ورسوله.",
+   "sentences": [
+    "To, – ya Annabi – “kada dũkiyõyinsu su bã ka sha'awa, kuma haka 'ya'yansu. Abin sani kawai, Allah Yanã nufin Ya yi musu azãba, da su a cikin rãyuwar dũniya” [Sũrar At-Tawba 9:55, ma'anar Alƙur'ãni ta Gummi] – dukiyõyi da 'ya'yan waɗannan munãfukai –, ta wahalar da ke cikin samun su, da masifun da ke aukuwa a cikinsu, alhali ba sa neman lada a wurin Allah game da haka; kuma rayukansu su fita, sai su mutu a kan kafircinsu da Allah da ManzonSa."
+   ],
+   "text": "To, – ya Annabi – “kada dũkiyõyinsu su bã ka sha'awa, kuma haka 'ya'yansu. Abin sani kawai, Allah Yanã nufin Ya yi musu azãba, da su a cikin rãyuwar dũniya” [Sũrar At-Tawba 9:55, ma'anar Alƙur'ãni ta Gummi] – dukiyõyi da 'ya'yan waɗannan munãfukai –, ta wahalar da ke cikin samun su, da masifun da ke aukuwa a cikinsu, alhali ba sa neman lada a wurin Allah game da haka; kuma rayukansu su fita, sai su mutu a kan kafircinsu da Allah da ManzonSa.",
+   "backSentences": [
+    "So, – O Prophet – \"let not their wealth give you admiration, nor likewise their children; Allah only wills to punish them with them in the life of the world\" [9:55, translation of the meanings by Gummi] – the wealth and children of these hypocrites –, through the toil of obtaining them and the calamities that occur in them, while they do not seek reward with Allah for that; and their souls depart, and they die upon their disbelief in Allah and His Messenger."
+   ],
+   "backTranslation": "So, – O Prophet – \"let not their wealth give you admiration, nor likewise their children; Allah only wills to punish them with them in the life of the world\" [9:55, translation of the meanings by Gummi] – the wealth and children of these hypocrites –, through the toil of obtaining them and the calamities that occur in them, while they do not seek reward with Allah for that; and their souls depart, and they die upon their disbelief in Allah and His Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "9:55",
+     "sura": 9,
+     "aya": 55,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kada dũkiyõyinsu su bã ka sha'awa, kuma haka 'ya'yansu. Abin sani kawai, Allah Yanã nufin Ya yi musu azãba, da su a cikin rãyuwar dũniya",
+     "ar": "فَلَا تُعْجِبْكَ أَمْوَالُهُمْ وَلَا أَوْلَادُهُمْ ۚ إِنَّمَا يُرِيدُ اللَّهُ لِيُعَذِّبَهُم بِهَا فِي الْحَيَاةِ الدُّنْيَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:56",
+   "ar": "ويحلف هؤلاء المنافقون بالله لكم أيها المؤمنون كذبًا وباطلا إنهم لمنكم، وليسوا منكم، ولكنهم قوم يخافون فيحلفون تَقِيَّة لكم.",
+   "sentences": [
+    "Kuma waɗannan munãfukai suna rantsuwa da Allah gare ku – ya ku mũminai – ƙarya da ɓarna cewa lalle su daga cikinku suke, alhali ba daga cikinku suke ba, amma su mutane ne masu tsoro, sai suke rantsuwa don kare kansu daga gare ku."
+   ],
+   "text": "Kuma waɗannan munãfukai suna rantsuwa da Allah gare ku – ya ku mũminai – ƙarya da ɓarna cewa lalle su daga cikinku suke, alhali ba daga cikinku suke ba, amma su mutane ne masu tsoro, sai suke rantsuwa don kare kansu daga gare ku.",
+   "backSentences": [
+    "And these hypocrites swear by Allah to you – O believers – falsely and vainly that they are of you, while they are not of you, but they are a people who fear, so they swear to shield themselves from you."
+   ],
+   "backTranslation": "And these hypocrites swear by Allah to you – O believers – falsely and vainly that they are of you, while they are not of you, but they are a people who fear, so they swear to shield themselves from you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:57",
+   "ar": "لو يجد هؤلاء المنافقون مأمنًا وحصنًا يحفظهم، أو كهفًا في جبل يؤويهم، أو نفقًا في الأرض ينجيهم منكم، لانصرفوا إليه وهم يسرعون.",
+   "sentences": [
+    "Dã waɗannan munãfukai suna samun mafaka da wani wuri mai ƙarfi da zai kiyaye su, ko wani kõgo a dutse da zai ba su matsuguni, ko wani rami a cikin ƙasa da zai tserar da su daga gare ku, dã sun juya zuwa gare shi alhali suna gaggawa."
+   ],
+   "text": "Dã waɗannan munãfukai suna samun mafaka da wani wuri mai ƙarfi da zai kiyaye su, ko wani kõgo a dutse da zai ba su matsuguni, ko wani rami a cikin ƙasa da zai tserar da su daga gare ku, dã sun juya zuwa gare shi alhali suna gaggawa.",
+   "backSentences": [
+    "If these hypocrites could find a refuge and a strong place to protect them, or a cave in a mountain to shelter them, or a tunnel in the earth to save them from you, they would turn to it in haste."
+   ],
+   "backTranslation": "If these hypocrites could find a refuge and a strong place to protect them, or a cave in a mountain to shelter them, or a tunnel in the earth to save them from you, they would turn to it in haste.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:58",
+   "ar": "ومن المنافقين مَن يعيبك في قسمة الصدقات، فإن نالهم نصيب منها رضوا وسكتوا، وإن لم يصبهم حظ منها سخطوا عليك وعابوك.",
+   "sentences": [
+    "Kuma daga cikin munãfukai akwai wanda yake aibata ka a cikin rabon dukiyõyin sadaka; idan sun sami rabo daga cikinta, sai su yarda su yi shiru, kuma idan wani kaso daga cikinta bai same su ba, sai su yi fushi da kai, su aibata ka."
+   ],
+   "text": "Kuma daga cikin munãfukai akwai wanda yake aibata ka a cikin rabon dukiyõyin sadaka; idan sun sami rabo daga cikinta, sai su yarda su yi shiru, kuma idan wani kaso daga cikinta bai same su ba, sai su yi fushi da kai, su aibata ka.",
+   "backSentences": [
+    "And among the hypocrites is one who faults you in the division of the charities; if they receive a share of them they are content and fall silent, and if no portion of them reaches them, they are angry with you and fault you."
+   ],
+   "backTranslation": "And among the hypocrites is one who faults you in the division of the charities; if they receive a share of them they are content and fall silent, and if no portion of them reaches them, they are angry with you and fault you.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:59",
+   "ar": "ولو أن هؤلاء الذين يعيبونك في قسمة الصدقات رضوا بما قسم الله ورسوله لهم، وقالوا: حسبنا الله، سيؤتينا الله من فضله، ويعطينا رسوله مما آتاه الله، إنا نرغب أن يوسع الله علينا، فيغنينا عن الصدقة وعن صدقات الناس. لو فعلوا ذلك لكان خيرًا لهم وأجدى.",
+   "sentences": [
+    "Kuma dã waɗannan da suke aibata ka a cikin rabon sadaka sun yarda da abin da Allah da ManzonSa suka raba musu, kuma suka ce: “Ma'ishinmu Allah ne, zai kãwo mana daga falalarSa kuma ManzõnSa (zai bã mu)” [Sũrar At-Tawba 9:59, ma'anar Alƙur'ãni ta Gummi] – daga abin da Allah Ya ba shi –, lalle mũ muna kwaɗayin Allah Ya yalwata mana, Ya wadãtar da mu daga sadaka da kuma daga sadakõkin mutane.",
+    "Dã sun aikata haka, dã ya fi zama alhẽri a gare su kuma ya fi amfani."
+   ],
+   "text": "Kuma dã waɗannan da suke aibata ka a cikin rabon sadaka sun yarda da abin da Allah da ManzonSa suka raba musu, kuma suka ce: “Ma'ishinmu Allah ne, zai kãwo mana daga falalarSa kuma ManzõnSa (zai bã mu)” [Sũrar At-Tawba 9:59, ma'anar Alƙur'ãni ta Gummi] – daga abin da Allah Ya ba shi –, lalle mũ muna kwaɗayin Allah Ya yalwata mana, Ya wadãtar da mu daga sadaka da kuma daga sadakõkin mutane. Dã sun aikata haka, dã ya fi zama alhẽri a gare su kuma ya fi amfani.",
+   "backSentences": [
+    "And if those who fault you in the division of charity had been content with what Allah and His Messenger allotted them, and had said: \"Our Sufficer is Allah; He will bring to us from His bounty, and His Messenger (will give to us)\" [9:59, translation of the meanings by Gummi] – of what Allah gave him –, we indeed desire that Allah widen things for us and make us free of need of charity and of people's charities.",
+    "Had they done that, it would have been better for them and more beneficial."
+   ],
+   "backTranslation": "And if those who fault you in the division of charity had been content with what Allah and His Messenger allotted them, and had said: \"Our Sufficer is Allah; He will bring to us from His bounty, and His Messenger (will give to us)\" [9:59, translation of the meanings by Gummi] – of what Allah gave him –, we indeed desire that Allah widen things for us and make us free of need of charity and of people's charities. Had they done that, it would have been better for them and more beneficial.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "9:59",
+     "sura": 9,
+     "aya": 59,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ma'ishinmu Allah ne, zai kãwo mana daga falalarSa kuma ManzõnSa (zai bã mu)",
+     "ar": "حَسْبُنَا اللَّهُ سَيُؤْتِينَا اللَّهُ مِن فَضْلِهِ وَرَسُولُهُ",
+     "edge": "وَقَالُوا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:60",
+   "ar": "إنما تعطى الزكوات الواجبة للمحتاجين الذين لا يملكون شيئًا، وللمساكين الذين لا يملكون كفايتهم، وللسعاة الذين يجمعونها، وللذين تؤلِّفون قلوبهم بها ممن يُرْجَى إسلامه أو قوة إيمانه أو نفعه للمسلمين، أو تدفعون بها شرَّ أحد عن المسلمين، وتعطى في عتق رقاب الأرقاء والمكاتبين، وتعطى للغارمين لإصلاح ذات البين، ولمن أثقلَتْهم الديون في غير فساد ولا تبذير فأعسروا، وللغزاة في سبيل الله، وللمسافر الذي انقطعت به النفقة، هذه القسمة فريضة فرضها الله وقدَّرها. والله عليم بمصالح عباده، حكيم في تدبيره وشرعه.",
+   "sentences": [
+    "Abin sani kawai, ana ba da zakka ta wajibi ga mabuƙata waɗanda ba su mallaki kome ba, da miskinai waɗanda ba su mallaki abin da ya isar musu ba, da ma'aikata masu tara ta, da waɗanda kuke lallashin zukatansu da ita daga wanda ake fatan Musuluncinsa ko ƙarfin ĩmãninsa ko amfaninsa ga Musulmi, ko kuke kare sharrin wani daga Musulmi da ita; kuma ana bayarwa a cikin 'yanta wuyõyin bayi da bayin da suka yi yarjejeniyar fansar kansu, kuma ana ba wa mabarta domin sasanta tsakanin mutane, da waɗanda basussuka suka yi musu nauyi ba a cikin ɓarna ko ɓarnatar da dukiya ba har suka talauce, da mayaƙa a hanyar Allah, da matafiyi wanda guzurinsa ya ƙare; wannan rabo farilla ce wadda Allah Ya farlanta, Ya ƙaddara ta.",
+    "Kuma Allah Masani ne ga maslahohin bayinSa, Mai hikima a cikin tsarinSa da shari'arSa."
+   ],
+   "text": "Abin sani kawai, ana ba da zakka ta wajibi ga mabuƙata waɗanda ba su mallaki kome ba, da miskinai waɗanda ba su mallaki abin da ya isar musu ba, da ma'aikata masu tara ta, da waɗanda kuke lallashin zukatansu da ita daga wanda ake fatan Musuluncinsa ko ƙarfin ĩmãninsa ko amfaninsa ga Musulmi, ko kuke kare sharrin wani daga Musulmi da ita; kuma ana bayarwa a cikin 'yanta wuyõyin bayi da bayin da suka yi yarjejeniyar fansar kansu, kuma ana ba wa mabarta domin sasanta tsakanin mutane, da waɗanda basussuka suka yi musu nauyi ba a cikin ɓarna ko ɓarnatar da dukiya ba har suka talauce, da mayaƙa a hanyar Allah, da matafiyi wanda guzurinsa ya ƙare; wannan rabo farilla ce wadda Allah Ya farlanta, Ya ƙaddara ta. Kuma Allah Masani ne ga maslahohin bayinSa, Mai hikima a cikin tsarinSa da shari'arSa.",
+   "backSentences": [
+    "The obligatory zakah is given only to the needy who own nothing, to the poor who do not own what suffices them, to the workers who collect it, to those whose hearts you reconcile with it among those whose Islam, or strength of faith, or benefit to the Muslims is hoped for, or by which you ward off someone's evil from the Muslims; and it is given in freeing the necks of slaves and of slaves who contracted to ransom themselves, and given to the indebted for setting things right between people, and to those whom debts weighed down not in corruption or squandering so that they became destitute, and to the fighters in the path of Allah, and to the traveller whose provision has run out; this division is an obligation that Allah made obligatory and determined.",
+    "And Allah is Knowing of the interests of His servants, Wise in His ordering and His law."
+   ],
+   "backTranslation": "The obligatory zakah is given only to the needy who own nothing, to the poor who do not own what suffices them, to the workers who collect it, to those whose hearts you reconcile with it among those whose Islam, or strength of faith, or benefit to the Muslims is hoped for, or by which you ward off someone's evil from the Muslims; and it is given in freeing the necks of slaves and of slaves who contracted to ransom themselves, and given to the indebted for setting things right between people, and to those whom debts weighed down not in corruption or squandering so that they became destitute, and to the fighters in the path of Allah, and to the traveller whose provision has run out; this division is an obligation that Allah made obligatory and determined. And Allah is Knowing of the interests of His servants, Wise in His ordering and His law.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:62",
+   "ar": "يحلف المنافقون الأيمان الكاذبة، ويقدمون الأعذار الملفقة؛ ليُرضُوا المؤمنين، والله ورسوله أحق وأولى أن يُرضُوهما بالإيمان بهما وطاعتهما، إن كانوا مؤمنين حقًا.",
+   "sentences": [
+    "Munãfukai suna rantsuwar ƙarya, kuma suna gabatar da uzurorin ƙage;",
+    "domin su yardar da mũminai, alhali “Kuma Allah da ManzonSa ne mafi cancantar su yardar da Shi” [Sũrar At-Tawba 9:62, ma'anar Alƙur'ãni ta Gummi] – ta hanyar ĩmãni da Su da biyayya gare Su –, “idan sun kasance mũminai” [Sũrar At-Tawba 9:62, ma'anar Alƙur'ãni ta Gummi] da gaske."
+   ],
+   "text": "Munãfukai suna rantsuwar ƙarya, kuma suna gabatar da uzurorin ƙage; domin su yardar da mũminai, alhali “Kuma Allah da ManzonSa ne mafi cancantar su yardar da Shi” [Sũrar At-Tawba 9:62, ma'anar Alƙur'ãni ta Gummi] – ta hanyar ĩmãni da Su da biyayya gare Su –, “idan sun kasance mũminai” [Sũrar At-Tawba 9:62, ma'anar Alƙur'ãni ta Gummi] da gaske.",
+   "backSentences": [
+    "The hypocrites swear false oaths and offer invented excuses;",
+    "to please the believers, while \"Allah and His Messenger are the most deserving that they please Him\" [9:62, translation of the meanings by Gummi] – by faith in Them and obedience to Them –, \"if they have been believers\" [9:62, translation of the meanings by Gummi] in truth."
+   ],
+   "backTranslation": "The hypocrites swear false oaths and offer invented excuses; to please the believers, while \"Allah and His Messenger are the most deserving that they please Him\" [9:62, translation of the meanings by Gummi] – by faith in Them and obedience to Them –, \"if they have been believers\" [9:62, translation of the meanings by Gummi] in truth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "9:62",
+     "sura": 9,
+     "aya": 62,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma Allah da ManzonSa ne mafi cancantar su yardar da Shi",
+     "ar": "وَاللَّهُ وَرَسُولُهُ أَحَقُّ أَن يُرْضُوهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "9:62",
+     "sura": 9,
+     "aya": 62,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "idan sun kasance mũminai",
+     "ar": "إِن كَانُوا مُؤْمِنِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:63",
+   "ar": "ألم يعلم هؤلاء المنافقون أن مصير الذين يحاربون الله ورسوله نارُ جهنم لهم العذاب الدائم فيها؟ ذلك المصير هو الهوان والذل العظيم، ومن المحاربة أذِيَّة رسول الله صلى الله عليه وسلم بسبه والقدح فيه، عياذًا بالله من ذلك.",
+   "sentences": [
+    "Shin, waɗannan munãfukai ba su sani ba cewa makomar waɗanda suke yaƙar Allah da ManzonSa ita ce wutar Jahannama, suna da azaba madawwamiya a cikinta?",
+    "Wannan makoma ita ce wulãƙanci da ƙasƙanci mai girma; kuma daga cikin yaƙar akwai cutar da Manzon Allah ﷺ ta zaginsa da sukarsa; muna neman tsarin Allah daga haka."
+   ],
+   "text": "Shin, waɗannan munãfukai ba su sani ba cewa makomar waɗanda suke yaƙar Allah da ManzonSa ita ce wutar Jahannama, suna da azaba madawwamiya a cikinta? Wannan makoma ita ce wulãƙanci da ƙasƙanci mai girma; kuma daga cikin yaƙar akwai cutar da Manzon Allah ﷺ ta zaginsa da sukarsa; muna neman tsarin Allah daga haka.",
+   "backSentences": [
+    "Do these hypocrites not know that the end of those who wage war on Allah and His Messenger is the fire of Hell, in which they have lasting punishment?",
+    "That end is the great disgrace and abasement; and part of waging war is harming the Messenger of Allah ﷺ by reviling and slandering him; we seek refuge with Allah from that."
+   ],
+   "backTranslation": "Do these hypocrites not know that the end of those who wage war on Allah and His Messenger is the fire of Hell, in which they have lasting punishment? That end is the great disgrace and abasement; and part of waging war is harming the Messenger of Allah ﷺ by reviling and slandering him; we seek refuge with Allah from that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:10:1",
    "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
