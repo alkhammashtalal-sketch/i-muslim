@@ -628,6 +628,343 @@
    "reviewer": null
   },
   {
+   "id": "quran:8:28",
+   "ar": "واعلموا -أيها المؤمنون- أن أموالكم التي استخلفكم الله فيها، وأولادكم الذين وهبهم الله لكم اختبار من الله وابتلاء لعباده؛ ليعلم أيشكرونه عليها ويطيعونه فيها، أو ينشغلون بها عنه؟ واعلموا أن الله عنده خير وثواب عظيم لمن اتقاه وأطاعه.",
+   "sentences": [
+    "Kuma ku sani – ya ku mũminai – cewa dũkiyõyinku waɗanda Allah Ya sanya ku mãsu maye a cikinsu, da 'ya'yanku waɗanda Allah Ya ba ku su, jarrabawa ne daga Allah, kuma fitina ce ga bayinSa;",
+    "domin Ya san shin za su gode Masa a kansu, kuma su yi Masa ɗã'a a cikinsu, ko kuwa za su shagala da su daga gare Shi?",
+    "Kuma ku sani cewa “kuma lalle ne Allah, a wurin Sa” [Sũrar Al-Anfal 8:28, ma'anar Alƙur'ãni ta Gummi] akwai alhẽri da ijãra mai girma ga wanda ya ji tsõronSa, kuma ya yi Masa ɗã'a."
+   ],
+   "text": "Kuma ku sani – ya ku mũminai – cewa dũkiyõyinku waɗanda Allah Ya sanya ku mãsu maye a cikinsu, da 'ya'yanku waɗanda Allah Ya ba ku su, jarrabawa ne daga Allah, kuma fitina ce ga bayinSa; domin Ya san shin za su gode Masa a kansu, kuma su yi Masa ɗã'a a cikinsu, ko kuwa za su shagala da su daga gare Shi? Kuma ku sani cewa “kuma lalle ne Allah, a wurin Sa” [Sũrar Al-Anfal 8:28, ma'anar Alƙur'ãni ta Gummi] akwai alhẽri da ijãra mai girma ga wanda ya ji tsõronSa, kuma ya yi Masa ɗã'a.",
+   "backSentences": [
+    "And know – O believers – that your wealth, in which Allah made you successors, and your children whom Allah gave you, are a test from Allah, and a trial for His servants;",
+    "so that He may know whether they will thank Him for them, and obey Him in them, or whether they will be busied by them away from Him?",
+    "And know that \"and surely Allah, with Him\" [8:28, translation of the meanings by Gummi] there is good and a great reward for whoever fears Him, and obeys Him."
+   ],
+   "backTranslation": "And know – O believers – that your wealth, in which Allah made you successors, and your children whom Allah gave you, are a test from Allah, and a trial for His servants; so that He may know whether they will thank Him for them, and obey Him in them, or whether they will be busied by them away from Him? And know that \"and surely Allah, with Him\" [8:28, translation of the meanings by Gummi] there is good and a great reward for whoever fears Him, and obeys Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "8:28",
+     "sura": 8,
+     "aya": 28,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma lalle ne Allah, a wurin Sa",
+     "ar": "وَأَنَّ اللَّهَ عِندَهُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:29",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه إن تتقوا الله بفعل أوامره واجتناب نواهيه يجعل لكم فصلا بين الحق والباطل، ويَمحُ عنكم ما سلف من ذنوبكم ويسترها عليكم، فلا يؤاخذكم بها. والله ذو الفضل العظيم.",
+   "sentences": [
+    "Ya ku waɗanda suka gaskata Allah da ManzonSa, kuma suka yi aiki da shari'arSa, “Idan kun bi Allah da taƙawa” [Sũrar Al-Anfal 8:29, ma'anar Alƙur'ãni ta Gummi] ta hanyar aikata umurninSa da nisantar haninSa, zai sanya muku rarrabẽwa tsakanin gaskiya da ƙarya, kuma Ya kankare muku abin da ya gabata na zunubanku, kuma Ya rufe su a kanku, saboda haka ba zai kãmã ku da su ba.",
+    "“Kuma Allah ne Ma'abũcin falalã Mai girma.” [Sũrar Al-Anfal 8:29, ma'anar Alƙur'ãni ta Gummi]"
+   ],
+   "text": "Ya ku waɗanda suka gaskata Allah da ManzonSa, kuma suka yi aiki da shari'arSa, “Idan kun bi Allah da taƙawa” [Sũrar Al-Anfal 8:29, ma'anar Alƙur'ãni ta Gummi] ta hanyar aikata umurninSa da nisantar haninSa, zai sanya muku rarrabẽwa tsakanin gaskiya da ƙarya, kuma Ya kankare muku abin da ya gabata na zunubanku, kuma Ya rufe su a kanku, saboda haka ba zai kãmã ku da su ba. “Kuma Allah ne Ma'abũcin falalã Mai girma.” [Sũrar Al-Anfal 8:29, ma'anar Alƙur'ãni ta Gummi]",
+   "backSentences": [
+    "O you who have believed Allah and His Messenger, and acted by His law, \"if you follow Allah with taqwa\" [8:29, translation of the meanings by Gummi] by doing His command and avoiding His prohibition, He will make for you a distinguishing between truth and falsehood, and He will scrape off from you what has passed of your sins, and cover them for you, so He will not seize you for them.",
+    "\"And Allah is the Possessor of the great bounty.\" [8:29, translation of the meanings by Gummi]"
+   ],
+   "backTranslation": "O you who have believed Allah and His Messenger, and acted by His law, \"if you follow Allah with taqwa\" [8:29, translation of the meanings by Gummi] by doing His command and avoiding His prohibition, He will make for you a distinguishing between truth and falsehood, and He will scrape off from you what has passed of your sins, and cover them for you, so He will not seize you for them. \"And Allah is the Possessor of the great bounty.\" [8:29, translation of the meanings by Gummi]",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "8:29",
+     "sura": 8,
+     "aya": 29,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Idan kun bi Allah da taƙawa",
+     "ar": "إِن تَتَّقُوا اللَّهَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "8:29",
+     "sura": 8,
+     "aya": 29,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma Allah ne Ma'abũcin falalã Mai girma.",
+     "ar": "وَاللَّهُ ذُو الْفَضْلِ الْعَظِيمِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:31",
+   "ar": "وإذا تتلى على هؤلاء الذين كفروا بالله آيات القرآن العزيز قالوا جهلا منهم وعنادًا للحق: قد سمعنا هذا من قبل، لو نشاء لقلنا مثل هذا القرآن، ما هذا القرآن الذي تتلوه علينا -يا محمد- إلا أكاذيب الأولين.",
+   "sentences": [
+    "Kuma idan ana karanta wa waɗannan da suka kãfirta da Allah ãyõyin Alƙur'ãni mabuwayi, sai su ce, saboda jahilci daga gare su da taurin kai ga gaskiya: Haƙĩƙa mun ji wannan a gabãni, “dã muna so, haƙĩƙa, da mun faɗi irin wannan” [Sũrar Al-Anfal 8:31, ma'anar Alƙur'ãni ta Gummi] Alƙur'ãni; wannan Alƙur'ãni da kake karanta mana – ya Muhammadu – bai zama ba fãce ƙaryace-ƙaryacen mutãnen farko."
+   ],
+   "text": "Kuma idan ana karanta wa waɗannan da suka kãfirta da Allah ãyõyin Alƙur'ãni mabuwayi, sai su ce, saboda jahilci daga gare su da taurin kai ga gaskiya: Haƙĩƙa mun ji wannan a gabãni, “dã muna so, haƙĩƙa, da mun faɗi irin wannan” [Sũrar Al-Anfal 8:31, ma'anar Alƙur'ãni ta Gummi] Alƙur'ãni; wannan Alƙur'ãni da kake karanta mana – ya Muhammadu – bai zama ba fãce ƙaryace-ƙaryacen mutãnen farko.",
+   "backSentences": [
+    "And when the verses of the mighty Qur'an are recited to these who disbelieved in Allah, they say, out of ignorance on their part and stubbornness against the truth: We have indeed heard this before, \"if we willed, indeed, we would have said the like of this\" [8:31, translation of the meanings by Gummi] Qur'an; this Qur'an which you recite to us – O Muhammad – is nothing but the lies of the former peoples."
+   ],
+   "backTranslation": "And when the verses of the mighty Qur'an are recited to these who disbelieved in Allah, they say, out of ignorance on their part and stubbornness against the truth: We have indeed heard this before, \"if we willed, indeed, we would have said the like of this\" [8:31, translation of the meanings by Gummi] Qur'an; this Qur'an which you recite to us – O Muhammad – is nothing but the lies of the former peoples.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "8:31",
+     "sura": 8,
+     "aya": 31,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dã muna so, haƙĩƙa, da mun faɗi irin wannan",
+     "ar": "لَوْ نَشَاءُ لَقُلْنَا مِثْلَ هَٰذَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:32",
+   "ar": "واذكر -أيها الرسول- قول المشركين من قومك داعين الله: إن كان ما جاء به محمد هو الحق مِن عندك فأمطر علينا حجارة من السماء، أو ائتنا بعذاب شديد موجع.",
+   "sentences": [
+    "Kuma ka tuna – ya kai Manzo – faɗar mushirikai daga mutanenka, suna rõƙon Allah: Idan abin da Muhammadu ya zo da shi ya kasance “shĩ ne gaskiya daga wurinKa, sai Ka yi ruwan duwãtsu, a kanmu, daga sama, kõ kuwa Kazõ mana da wata azãba” [Sũrar Al-Anfal 8:32, ma'anar Alƙur'ãni ta Gummi] mai tsanani, mai raɗaɗi."
+   ],
+   "text": "Kuma ka tuna – ya kai Manzo – faɗar mushirikai daga mutanenka, suna rõƙon Allah: Idan abin da Muhammadu ya zo da shi ya kasance “shĩ ne gaskiya daga wurinKa, sai Ka yi ruwan duwãtsu, a kanmu, daga sama, kõ kuwa Kazõ mana da wata azãba” [Sũrar Al-Anfal 8:32, ma'anar Alƙur'ãni ta Gummi] mai tsanani, mai raɗaɗi.",
+   "backSentences": [
+    "And remember – O Messenger – the saying of the associators among your people, calling upon Allah: If what Muhammad has brought is \"it, the truth from You, then rain down stones upon us from the sky, or bring us a punishment\" [8:32, translation of the meanings by Gummi] severe and painful."
+   ],
+   "backTranslation": "And remember – O Messenger – the saying of the associators among your people, calling upon Allah: If what Muhammad has brought is \"it, the truth from You, then rain down stones upon us from the sky, or bring us a punishment\" [8:32, translation of the meanings by Gummi] severe and painful.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "8:32",
+     "sura": 8,
+     "aya": 32,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "shĩ ne gaskiya daga wurinKa, sai Ka yi ruwan duwãtsu, a kanmu, daga sama, kõ kuwa Kazõ mana da wata azãba",
+     "ar": "هُوَ الْحَقَّ مِنْ عِندِكَ فَأَمْطِرْ عَلَيْنَا حِجَارَةً مِّنَ السَّمَاءِ أَوِ ائْتِنَا بِعَذَابٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:34",
+   "ar": "وكيف لا يستحقُّون عذاب الله، وهم يصدون أولياءه المؤمنين عن الطواف بالكعبة والصلاة في المسجد الحرام؟ وما كانوا أولياء الله، إنْ أولياء الله إلا الذين يتقونه بأداء فرائضه واجتناب معاصيه، ولكن أكثر الكفار لا يعلمون؛ فلذلك ادَّعوا لأنفسهم أمرًا، غيرهم أولى به.",
+   "sentences": [
+    "Kuma yãya ba za su cancanci azabar Allah ba, alhãli suna kange majiɓintanSa mũminai daga ɗawãfi ga Ka'aba da yin salla a cikin “Masallaci Mai alfarma” [Sũrar Al-Anfal 8:34, ma'anar Alƙur'ãni ta Gummi]?",
+    "Kuma ba su kasance majiɓintan Allah ba; bãbu majiɓintan Allah fãce waɗanda ke jin tsõronSa ta hanyar sauke farillanSa da nisantar saɓonSa, amma mafi yawan kãfirai ba su sani ba;",
+    "saboda haka suka riya wa kansu wani al'amari, wanda waninsu ne ya fi cancanta da shi."
+   ],
+   "text": "Kuma yãya ba za su cancanci azabar Allah ba, alhãli suna kange majiɓintanSa mũminai daga ɗawãfi ga Ka'aba da yin salla a cikin “Masallaci Mai alfarma” [Sũrar Al-Anfal 8:34, ma'anar Alƙur'ãni ta Gummi]? Kuma ba su kasance majiɓintan Allah ba; bãbu majiɓintan Allah fãce waɗanda ke jin tsõronSa ta hanyar sauke farillanSa da nisantar saɓonSa, amma mafi yawan kãfirai ba su sani ba; saboda haka suka riya wa kansu wani al'amari, wanda waninsu ne ya fi cancanta da shi.",
+   "backSentences": [
+    "And how should they not deserve the punishment of Allah, while they bar His believing allies from the circumambulation of the Ka'bah and praying in \"the Sacred Mosque\" [8:34, translation of the meanings by Gummi]?",
+    "And they were not the allies of Allah; there are no allies of Allah but those who fear Him by performing His obligations and avoiding disobedience to Him, but most of the disbelievers do not know;",
+    "therefore they claimed for themselves a matter of which others than them are more deserving."
+   ],
+   "backTranslation": "And how should they not deserve the punishment of Allah, while they bar His believing allies from the circumambulation of the Ka'bah and praying in \"the Sacred Mosque\" [8:34, translation of the meanings by Gummi]? And they were not the allies of Allah; there are no allies of Allah but those who fear Him by performing His obligations and avoiding disobedience to Him, but most of the disbelievers do not know; therefore they claimed for themselves a matter of which others than them are more deserving.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kabah",
+    "m.kuffar",
+    "m.muminun",
+    "m.salah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "8:34",
+     "sura": 8,
+     "aya": 34,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Masallaci Mai alfarma",
+     "ar": "الْمَسْجِدِ الْحَرَامِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:36",
+   "ar": "إن الذين جحدوا وحدانية الله وعصوا رسوله ينفقون أموالهم فيعطونها أمثالهم من المشركين وأهل الضلال، ليصدوا عن سبيل الله ويمنعوا المؤمنين عن الإيمان بالله ورسوله، فينفقون أموالهم في ذلك، ثم تكون عاقبة نفقتهم تلك ندامة وحسرة عليهم؛ لأن أموالهم تذهب، ولا يظفرون بما يأمُلون مِن إطفاء نور الله والصد عن سبيله، ثم يهزمهم المؤمنون آخر الأمر. والذين كفروا إلى جهنم يحشرون فيعذبون فيها.",
+   "sentences": [
+    "Lalle waɗanda suka musunta kaɗaitakar Allah, kuma suka saɓa wa ManzonSa, suna ciyar da dũkiyõyinsu, suna bayar da su ga irinsu daga mushirikai da mutanen ɓata, “dõmin su kange daga hanyar Allah” [Sũrar Al-Anfal 8:36, ma'anar Alƙur'ãni ta Gummi], kuma su hana mũminai yin ĩmãni da Allah da ManzonSa, saboda haka suna ciyar da dũkiyõyinsu a kan haka, sa'an nan ƙarshen wannan ciyarwa tasu ta zama nadãma da baƙin ciki a kansu;",
+    "domin dũkiyõyinsu suna tafiya, kuma ba sa samun abin da suke fata na bice hasken Allah da kange mutane daga hanyarSa, sa'an nan mũminai su rinjaye su a ƙarshen al'amari.",
+    "“Kuma waɗanda suka kãfirta zuwa ga Jahannama ake tãra su” [Sũrar Al-Anfal 8:36, ma'anar Alƙur'ãni ta Gummi], sai a yi musu azaba a cikinta."
+   ],
+   "text": "Lalle waɗanda suka musunta kaɗaitakar Allah, kuma suka saɓa wa ManzonSa, suna ciyar da dũkiyõyinsu, suna bayar da su ga irinsu daga mushirikai da mutanen ɓata, “dõmin su kange daga hanyar Allah” [Sũrar Al-Anfal 8:36, ma'anar Alƙur'ãni ta Gummi], kuma su hana mũminai yin ĩmãni da Allah da ManzonSa, saboda haka suna ciyar da dũkiyõyinsu a kan haka, sa'an nan ƙarshen wannan ciyarwa tasu ta zama nadãma da baƙin ciki a kansu; domin dũkiyõyinsu suna tafiya, kuma ba sa samun abin da suke fata na bice hasken Allah da kange mutane daga hanyarSa, sa'an nan mũminai su rinjaye su a ƙarshen al'amari. “Kuma waɗanda suka kãfirta zuwa ga Jahannama ake tãra su” [Sũrar Al-Anfal 8:36, ma'anar Alƙur'ãni ta Gummi], sai a yi musu azaba a cikinta.",
+   "backSentences": [
+    "Surely those who denied the oneness of Allah, and disobeyed His Messenger, spend their wealth, giving it to their like among the associators and the people of misguidance, \"in order to bar from the way of Allah\" [8:36, translation of the meanings by Gummi], and to prevent the believers from believing in Allah and His Messenger, so they spend their wealth on that, then the end of this spending of theirs becomes regret and grief upon them;",
+    "because their wealth goes, and they do not obtain what they hope for of extinguishing the light of Allah and barring people from His way, then the believers overcome them at the end of the matter.",
+    "\"And those who disbelieved, to Jahannam they are gathered\" [8:36, translation of the meanings by Gummi], and they are punished in it."
+   ],
+   "backTranslation": "Surely those who denied the oneness of Allah, and disobeyed His Messenger, spend their wealth, giving it to their like among the associators and the people of misguidance, \"in order to bar from the way of Allah\" [8:36, translation of the meanings by Gummi], and to prevent the believers from believing in Allah and His Messenger, so they spend their wealth on that, then the end of this spending of theirs becomes regret and grief upon them; because their wealth goes, and they do not obtain what they hope for of extinguishing the light of Allah and barring people from His way, then the believers overcome them at the end of the matter. \"And those who disbelieved, to Jahannam they are gathered\" [8:36, translation of the meanings by Gummi], and they are punished in it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.jahannam",
+    "m.muminun",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "8:36",
+     "sura": 8,
+     "aya": 36,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dõmin su kange daga hanyar Allah",
+     "ar": "لِيَصُدُّوا عَن سَبِيلِ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "8:36",
+     "sura": 8,
+     "aya": 36,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma waɗanda suka kãfirta zuwa ga Jahannama ake tãra su",
+     "ar": "وَالَّذِينَ كَفَرُوا إِلَىٰ جَهَنَّمَ يُحْشَرُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:37",
+   "ar": "يحشر الله ويخزي هؤلاء الذين كفروا بربهم، وأنفقوا أموالهم لمنع الناس عن الإيمان بالله والصد عن سبيله؛ ليميز الله تعالى الخبيث من الطيب، ويجعل الله المال الحرام الذي أُنفق للصدِّ عن دين الله بعضه فوق بعض متراكمًا متراكبًا، فيجعله في نار جهنم، هؤلاء الكفار هم الخاسرون في الدنيا والآخرة.",
+   "sentences": [
+    "Allah zai tãra waɗannan da suka kãfirta da Ubangijinsu, kuma suka ciyar da dũkiyõyinsu dõmin hana mutane yin ĩmãni da Allah da kange su daga hanyarSa, kuma Ya kunyatar da su;",
+    "“Dõmin Allah Ya rarrabe mummũna daga mai kyau” [Sũrar Al-Anfal 8:37, ma'anar Alƙur'ãni ta Gummi] – Allah Maɗaukaki –, kuma Allah Ya sanya dũkiya ta haram wadda aka ciyar dõmin kange mutane daga addinin Allah, sashenta a kan sashe, an shirga ta ɗaya a kan ɗaya, sa'an nan Ya sanya ta a cikin wutar Jahannama; waɗannan kãfirai sũ ne mãsu hasãra a dũniya da Lãhira."
+   ],
+   "text": "Allah zai tãra waɗannan da suka kãfirta da Ubangijinsu, kuma suka ciyar da dũkiyõyinsu dõmin hana mutane yin ĩmãni da Allah da kange su daga hanyarSa, kuma Ya kunyatar da su; “Dõmin Allah Ya rarrabe mummũna daga mai kyau” [Sũrar Al-Anfal 8:37, ma'anar Alƙur'ãni ta Gummi] – Allah Maɗaukaki –, kuma Allah Ya sanya dũkiya ta haram wadda aka ciyar dõmin kange mutane daga addinin Allah, sashenta a kan sashe, an shirga ta ɗaya a kan ɗaya, sa'an nan Ya sanya ta a cikin wutar Jahannama; waɗannan kãfirai sũ ne mãsu hasãra a dũniya da Lãhira.",
+   "backSentences": [
+    "Allah will gather these who disbelieved in their Lord, and spent their wealth to prevent people from believing in Allah and to bar them from His way, and He will disgrace them;",
+    "\"in order that Allah may separate the bad one from the good one\" [8:37, translation of the meanings by Gummi] – Allah the Exalted –, and Allah makes the forbidden wealth which was spent to bar people from the religion of Allah, some of it upon some, heaped one upon another, then He puts it in the fire of Jahannam; these disbelievers are the losers in this world and the Hereafter."
+   ],
+   "backTranslation": "Allah will gather these who disbelieved in their Lord, and spent their wealth to prevent people from believing in Allah and to bar them from His way, and He will disgrace them; \"in order that Allah may separate the bad one from the good one\" [8:37, translation of the meanings by Gummi] – Allah the Exalted –, and Allah makes the forbidden wealth which was spent to bar people from the religion of Allah, some of it upon some, heaped one upon another, then He puts it in the fire of Jahannam; these disbelievers are the losers in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.jahannam",
+    "m.kuffar",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "8:37",
+     "sura": 8,
+     "aya": 37,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dõmin Allah Ya rarrabe mummũna daga mai kyau",
+     "ar": "لِيَمِيزَ اللَّهُ الْخَبِيثَ مِنَ الطَّيِّبِ",
+     "edge": "وَيَجْعَلَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:38",
+   "ar": "قل -أيها الرسول- للذين جحدوا وحدانية الله مِن مشركي قومك: إن ينزجروا عن الكفر وعداوة النبي صلى الله عليه وسلم، ويرجعوا إلى الإيمان بالله وحده وعدم قتال الرسول والمؤمنين، يغفر الله لهم ما سبق من الذنوب، فالإسلام يجُبُّ ما قبله. وإن يَعُدْ هؤلاء المشركون لقتالك -أيها الرسول- بعد الوقعة التي أوقعتها بهم يوم \"بدر\" فقد سبقت طريقة الأولين، وهي أنهم إذا كذبوا واستمروا على عنادهم أننا نعاجلهم بالعذاب والعقوبة.",
+   "sentences": [
+    "Ka ce – ya kai Manzo – ga waɗanda suka musunta kaɗaitakar Allah daga mushirikan mutanenka: Idan sun hanu daga kãfirci da ƙiyayyar Annabi ﷺ, kuma suka koma zuwa ga ĩmãni da Allah Shi kaɗai da barin yaƙar Manzo da mũminai, Allah zai gãfarta musu abin da ya gabata na zunubai, domin Musulunci yana shafe abin da ke gabaninsa.",
+    "Kuma idan waɗannan mushirikai sun koma ga yaƙarka – ya kai Manzo – bayan bugun da ka yi musu a ranar “Badar”, to, haƙĩƙa hanyar mutãnen farko ta gabata, wato idan sun ƙaryata kuma suka dawwama a kan taurin kansu, Mu kan gaggauta musu da azaba da uƙuba."
+   ],
+   "text": "Ka ce – ya kai Manzo – ga waɗanda suka musunta kaɗaitakar Allah daga mushirikan mutanenka: Idan sun hanu daga kãfirci da ƙiyayyar Annabi ﷺ, kuma suka koma zuwa ga ĩmãni da Allah Shi kaɗai da barin yaƙar Manzo da mũminai, Allah zai gãfarta musu abin da ya gabata na zunubai, domin Musulunci yana shafe abin da ke gabaninsa. Kuma idan waɗannan mushirikai sun koma ga yaƙarka – ya kai Manzo – bayan bugun da ka yi musu a ranar “Badar”, to, haƙĩƙa hanyar mutãnen farko ta gabata, wato idan sun ƙaryata kuma suka dawwama a kan taurin kansu, Mu kan gaggauta musu da azaba da uƙuba.",
+   "backSentences": [
+    "Say – O Messenger – to those who denied the oneness of Allah among the associators of your people: If they desist from disbelief and enmity to the Prophet ﷺ, and return to faith in Allah alone and to leaving the fighting of the Messenger and the believers, Allah will forgive them what has passed of sins, for Islam wipes out what is before it.",
+    "And if these associators return to fighting you – O Messenger – after the blow you dealt them on the day of \"Badr\", then indeed the way of the former peoples has gone before, that is: when they denied and persisted in their stubbornness, We would hasten upon them punishment and retribution."
+   ],
+   "backTranslation": "Say – O Messenger – to those who denied the oneness of Allah among the associators of your people: If they desist from disbelief and enmity to the Prophet ﷺ, and return to faith in Allah alone and to leaving the fighting of the Messenger and the believers, Allah will forgive them what has passed of sins, for Islam wipes out what is before it. And if these associators return to fighting you – O Messenger – after the blow you dealt them on the day of \"Badr\", then indeed the way of the former peoples has gone before, that is: when they denied and persisted in their stubbornness, We would hasten upon them punishment and retribution.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.muminun",
+    "m.mushrikun",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:39",
+   "ar": "وقاتلوا -أيها المؤمنون- المشركين حتى لا يكون شِرْكٌ وصدٌّ عن سبيل الله؛ ولا يُعْبَدَ إلا الله وحده لا شريك له، فيرتفع البلاء عن عباد الله في الأرض، وحتى يكون الدين والطاعة والعبادة كلها لله خالصة دون غيره، فإن انزجروا عن فتنة المؤمنين وعن الشرك بالله وصاروا إلى الدين الحق معكم، فإن الله لا يخفى عليه ما يعملون مِن ترك الكفر والدخول في الإسلام.",
+   "sentences": [
+    "Kuma ku yãƙi mushirikai – ya ku mũminai – har shirki da kange mutane daga hanyar Allah ba za su kasance ba;",
+    "kuma kada a bauta wa kõwa fãce Allah Shi kaɗai, ba Shi da abokin tarayya, sai bala'i ya ɗauke daga bayin Allah a cikin ƙasa, kuma har addini da ɗã'a da bauta dukansu su zama na Allah, tsantsa, ba na waninSa ba; to, idan sun hanu daga fitinar mũminai da shirki da Allah, kuma suka koma zuwa ga addinin gaskiya tare da ku, to, lalle Allah abin da suke aikatawa ba ya ɓuya gare Shi, na barin kãfirci da shiga Musulunci."
+   ],
+   "text": "Kuma ku yãƙi mushirikai – ya ku mũminai – har shirki da kange mutane daga hanyar Allah ba za su kasance ba; kuma kada a bauta wa kõwa fãce Allah Shi kaɗai, ba Shi da abokin tarayya, sai bala'i ya ɗauke daga bayin Allah a cikin ƙasa, kuma har addini da ɗã'a da bauta dukansu su zama na Allah, tsantsa, ba na waninSa ba; to, idan sun hanu daga fitinar mũminai da shirki da Allah, kuma suka koma zuwa ga addinin gaskiya tare da ku, to, lalle Allah abin da suke aikatawa ba ya ɓuya gare Shi, na barin kãfirci da shiga Musulunci.",
+   "backSentences": [
+    "And fight the associators – O believers – until shirk and barring people from the way of Allah no longer exist;",
+    "and none is worshipped but Allah alone, He has no partner, so affliction is lifted from the servants of Allah in the land, and until religion, obedience and worship are all for Allah, pure, not for other than Him; so, if they desist from persecuting the believers and from associating partners with Allah, and come to the true religion with you, then surely what they do is not hidden from Allah, of leaving disbelief and entering Islam."
+   ],
+   "backTranslation": "And fight the associators – O believers – until shirk and barring people from the way of Allah no longer exist; and none is worshipped but Allah alone, He has no partner, so affliction is lifted from the servants of Allah in the land, and until religion, obedience and worship are all for Allah, pure, not for other than Him; so, if they desist from persecuting the believers and from associating partners with Allah, and come to the true religion with you, then surely what they do is not hidden from Allah, of leaving disbelief and entering Islam.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.islam",
+    "m.muminun",
+    "m.mushrikun",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:9:3",
    "ar": "وإعلام من الله ورسوله وإنذار إلى الناس يوم النحر أن الله بريء من المشركين، ورسوله بريء منهم كذلك. فإن رجعتم -أيها المشركون- إلى الحق وتركتم شرككم فهو خير لكم، وإن أعرضتم عن قَبول الحق وأبيتم الدخول في دين الله فاعلموا أنكم لن تُفْلِتوا من عذاب الله. وأنذر -أيها الرسول- هؤلاء المعرضين عن الإسلام عذاب الله الموجع.",
    "sentences": [
