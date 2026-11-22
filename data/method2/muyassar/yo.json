@@ -12020,6 +12020,86 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:50",
+   "ar": "انظر إليهم -أيها الرسول- متعجبًا من أمرهم، كيف يختلقون على الله الكذب، وهو المنزَّه عن كل ما لا يليق به؟ وكفى بهذا الاختلاق ذنبًا كبيرًا كاشفًا عن فساد معتقدهم.",
+   "sentences": [
+    "Wo wọ́n – ìwọ Òjíṣẹ́ – ní ẹni tí ọ̀rọ̀ wọn ń ṣe ní kàyéfì, bí wọ́n ṣe ń dá irọ́ mọ́ Allāhu, Òun tí ó mọ́ kúrò nínú gbogbo ohun tí kò yẹ fún Un?",
+    "Irọ́ dídá yìí sì tó ní ẹ̀ṣẹ̀ ńlá tí ó ń ṣípayá ìbàjẹ́ ohun tí wọ́n gbà ní ìgbàgbọ́."
+   ],
+   "text": "Wo wọ́n – ìwọ Òjíṣẹ́ – ní ẹni tí ọ̀rọ̀ wọn ń ṣe ní kàyéfì, bí wọ́n ṣe ń dá irọ́ mọ́ Allāhu, Òun tí ó mọ́ kúrò nínú gbogbo ohun tí kò yẹ fún Un? Irọ́ dídá yìí sì tó ní ẹ̀ṣẹ̀ ńlá tí ó ń ṣípayá ìbàjẹ́ ohun tí wọ́n gbà ní ìgbàgbọ́.",
+   "backSentences": [
+    "Look at them – O Messenger – as one whose matter amazes you, how they invent lies against Allah, He who is pure of all that does not befit Him?",
+    "And this inventing of lies is enough as a great sin that uncovers the corruption of what they hold as belief."
+   ],
+   "backTranslation": "Look at them – O Messenger – as one whose matter amazes you, how they invent lies against Allah, He who is pure of all that does not befit Him? And this inventing of lies is enough as a great sin that uncovers the corruption of what they hold as belief.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:52",
+   "ar": "أولئك الذين كَثُرَ فسادهم وعمَّ ضلالهم، طردهم الله تعالى من رحمته، ومَن يطرده الله من رحمته فلن تجد له من ينصره، ويدفع عنه سوء العذاب.",
+   "sentences": [
+    "Àwọn wọ̀nyẹn ni àwọn tí ìbàjẹ́ wọn pọ̀, tí ìṣìnà wọn sì kárí, Allāhu – Ẹni gíga – ti lé wọn jìnnà sí ìkẹ́ Rẹ̀; ẹnikẹ́ni tí Allāhu bá sì lé jìnnà sí ìkẹ́ Rẹ̀, o ò níí rí ẹni tí yóò ràn án lọ́wọ́, tí yóò sì dá aburú ìyà padà fún un."
+   ],
+   "text": "Àwọn wọ̀nyẹn ni àwọn tí ìbàjẹ́ wọn pọ̀, tí ìṣìnà wọn sì kárí, Allāhu – Ẹni gíga – ti lé wọn jìnnà sí ìkẹ́ Rẹ̀; ẹnikẹ́ni tí Allāhu bá sì lé jìnnà sí ìkẹ́ Rẹ̀, o ò níí rí ẹni tí yóò ràn án lọ́wọ́, tí yóò sì dá aburú ìyà padà fún un.",
+   "backSentences": [
+    "Those are the ones whose corruption is great and whose straying is widespread, Allah – the Exalted – has driven them far from His mercy; and whomever Allah drives far from His mercy, you will not find anyone who will help him, and who will turn back the evil of the punishment from him."
+   ],
+   "backTranslation": "Those are the ones whose corruption is great and whose straying is widespread, Allah – the Exalted – has driven them far from His mercy; and whomever Allah drives far from His mercy, you will not find anyone who will help him, and who will turn back the evil of the punishment from him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:53",
+   "ar": "بل ألهم حظ من الملك، ولو أوتوه لما أعطوا أحدًا منه شيئًا، ولو كان مقدار النقرة التي تكون في ظهر النَّواة؟",
+   "sentences": [
+    "Tàbí wọ́n ní ìpín kan nínú ìjọba ni, tí ó jẹ́ pé tí wọ́n bá fún wọn ní i, wọn kò níí fún ẹnikẹ́ni ní nǹkan kan nínú rẹ̀, kódà kí ó jẹ́ òdiwọ̀n àmì ẹ̀yìn kóró èso dàbínú?"
+   ],
+   "text": "Tàbí wọ́n ní ìpín kan nínú ìjọba ni, tí ó jẹ́ pé tí wọ́n bá fún wọn ní i, wọn kò níí fún ẹnikẹ́ni ní nǹkan kan nínú rẹ̀, kódà kí ó jẹ́ òdiwọ̀n àmì ẹ̀yìn kóró èso dàbínú?",
+   "backSentences": [
+    "Or do they have a share in the kingdom, such that if they were given it, they would not give anyone anything of it, even if it were the measure of the mark on the back of a date stone?"
+   ],
+   "backTranslation": "Or do they have a share in the kingdom, such that if they were given it, they would not give anyone anything of it, even if it were the measure of the mark on the back of a date stone?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:55",
+   "ar": "فمن هؤلاء الذين أوتوا حظًّا من العلم، مَن صدَّق برسالة محمد صلى الله عليه وسلم، وعمل بشرعه، ومنهم مَن أعرض ولم يستجب لدعوته، ومنع الناس من اتباعه. وحسبكم -أيها المكذبون- نار جهنم تسعَّر بكم.",
+   "sentences": [
+    "Nínú àwọn wọ̀nyí tí wọ́n fún ní ìpín nínú ìmọ̀, ẹni tí ó gba iṣẹ́ òjíṣẹ́ Muhammad ﷺ gbọ́ ń bẹ, tí ó sì ṣiṣẹ́ pẹ̀lú òfin rẹ̀; ó sì ń bẹ nínú wọn ẹni tí ó gbúnrí, tí kò jẹ́pè ìpè rẹ̀, tí ó sì ń dí àwọn ènìyàn lọ́wọ́ láti tẹ̀lé e.",
+    "Iná Jahanamọ tí wọ́n máa fi yín ṣáná rẹ̀ sì tó yín – ẹ̀yin tí ẹ pe òdodo ní irọ́ –."
+   ],
+   "text": "Nínú àwọn wọ̀nyí tí wọ́n fún ní ìpín nínú ìmọ̀, ẹni tí ó gba iṣẹ́ òjíṣẹ́ Muhammad ﷺ gbọ́ ń bẹ, tí ó sì ṣiṣẹ́ pẹ̀lú òfin rẹ̀; ó sì ń bẹ nínú wọn ẹni tí ó gbúnrí, tí kò jẹ́pè ìpè rẹ̀, tí ó sì ń dí àwọn ènìyàn lọ́wọ́ láti tẹ̀lé e. Iná Jahanamọ tí wọ́n máa fi yín ṣáná rẹ̀ sì tó yín – ẹ̀yin tí ẹ pe òdodo ní irọ́ –.",
+   "backSentences": [
+    "Among these who were given a share of knowledge there is one who believed in the message of Muhammad ﷺ, and acted by his law; and among them there is one who turned away, who did not answer his call, and who hinders people from following him.",
+    "And the Fire of Jahannam which will be lit with you is enough for you – you who called the truth a lie –."
+   ],
+   "backTranslation": "Among these who were given a share of knowledge there is one who believed in the message of Muhammad ﷺ, and acted by his law; and among them there is one who turned away, who did not answer his call, and who hinders people from following him. And the Fire of Jahannam which will be lit with you is enough for you – you who called the truth a lie –.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
