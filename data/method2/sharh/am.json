@@ -7829,6 +7829,314 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3433:sharh",
+   "hadith": "3433",
+   "field": "sharh",
+   "ar": "دل الحديث على أن المسلم إذا عطس فعليه أن يحمد الله تعالى ؛ لأن العاطس قد حصل له بالعطاس نعمة ومنفعة بخروج الأبخرة المحْتَقَنَة في دِماغِه التي لو بقيت فيه لأحدثت له أمراضًا عَسِرَة، لذا شُرع له حمد الله تعالى على هذه النعمة، ثم يجب على من يسمعه أن يشمته، بأن يقول له: يرحمك الله، ويرد عليه العاطس بقوله: يهديكم الله ويصلح بالكم، فحصل بالعطاس منفعةٌ عائدة على العاطس وعلى السامع، وهذا من عظيم فضل هذا الدين على الناس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3433",
+   "sentences": [
+    "ሐዲሡ ሙስሊም ሲያስነጥስ ከፍ ያለውን አላህ ማመስገን እንዳለበት ያመለክታል፤",
+    "ምክንያቱም ያስነጠሰው ሰው በማስነጠሱ በአንጎሉ ውስጥ የታመቁ እንፋሎቶች በመውጣታቸው ጸጋና ጥቅም አግኝቷል፤ እነርሱ በውስጡ ቢቆዩ ኖሮ አስቸጋሪ በሽታዎችን ባመጡበት ነበር፤ ስለዚህ በዚህ ጸጋ ላይ ከፍ ያለውን አላህ ማመስገን ተደነገገለት፤ ከዚያም የሰማው ሰው «يرحمك الله» በማለት መልስ ሊሰጠው ግዴታ ነው፤ ያስነጠሰውም «يهديكم الله ويصلح بالكم» በማለት ይመልስለታል፤ በማስነጠሱም ለአስነጣሹም ለሰሚውም የሚመለስ ጥቅም ተገኘ፤ ይህም ይህ ሃይማኖት በሰዎች ላይ ካለው ታላቅ ትሩፋት ነው።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ሐዲሡ ሙስሊም ሲያስነጥስ ከፍ ያለውን አላህ ማመስገን እንዳለበት ያመለክታል፤ ምክንያቱም ያስነጠሰው ሰው በማስነጠሱ በአንጎሉ ውስጥ የታመቁ እንፋሎቶች በመውጣታቸው ጸጋና ጥቅም አግኝቷል፤ እነርሱ በውስጡ ቢቆዩ ኖሮ አስቸጋሪ በሽታዎችን ባመጡበት ነበር፤ ስለዚህ በዚህ ጸጋ ላይ ከፍ ያለውን አላህ ማመስገን ተደነገገለት፤ ከዚያም የሰማው ሰው «يرحمك الله» በማለት መልስ ሊሰጠው ግዴታ ነው፤ ያስነጠሰውም «يهديكم الله ويصلح بالكم» በማለት ይመልስለታል፤ በማስነጠሱም ለአስነጣሹም ለሰሚውም የሚመለስ ጥቅም ተገኘ፤ ይህም ይህ ሃይማኖት በሰዎች ላይ ካለው ታላቅ ትሩፋት ነው።",
+   "backSentences": [
+    "The hadith shows that the Muslim, when he sneezes, should praise Allah the Exalted;",
+    "because the sneezer has gained by the sneeze a blessing and a benefit through the release of the vapours trapped in his brain, which, had they remained in it, would have caused him difficult illnesses; so praising Allah the Exalted for this blessing was prescribed for him; then it is obligatory upon whoever hears him to respond to him by saying to him: «يرحمك الله», and the sneezer answers him by saying: «يهديكم الله ويصلح بالكم»; so through the sneeze a benefit came that returns to the sneezer and to the hearer, and this is part of the great favour of this religion upon people."
+   ],
+   "backTranslation": "The hadith shows that the Muslim, when he sneezes, should praise Allah the Exalted; because the sneezer has gained by the sneeze a blessing and a benefit through the release of the vapours trapped in his brain, which, had they remained in it, would have caused him difficult illnesses; so praising Allah the Exalted for this blessing was prescribed for him; then it is obligatory upon whoever hears him to respond to him by saying to him: «يرحمك الله», and the sneezer answers him by saying: «يهديكم الله ويصلح بالكم»; so through the sneeze a benefit came that returns to the sneezer and to the hearer, and this is part of the great favour of this religion upon people.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يرحمك الله",
+    "يهديكم الله ويصلح بالكم"
+   ],
+   "keptMore": [
+    {
+     "ar": "يرحمك الله",
+     "why": "speech"
+    },
+    {
+     "ar": "يهديكم الله ويصلح بالكم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3433:benefits",
+   "hadith": "3433",
+   "field": "benefits",
+   "ar": [
+    "السنة أن يقول العاطس: الحمد لله, ويجب على من سمعه بعد حمد الله أن يقول له: يرحمك الله, ويرد العاطس بعدها بقوله: يهديكم الله ويصلح بالكم.",
+    "الزيادة على ما ورد من الأدعية في الحديث غير مشروعة والاتباع خير من الابتداع.",
+    "الحث على مقابلة الدعاء بمثله، والمكافأة على الجميل بالجميل مما يدعم الحب والإخاء.",
+    "الحديث دليل على عظيم نعمة الله على العاطس, ويؤخذ ذلك مما رتب عليه من الخير.",
+    "شرع الله هذه النعم المتواليات في زمن يسير فضلا منه وإحسانا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3433",
+   "sentences": [
+    "ሱናው ያስነጠሰ ሰው «الحمد لله» ማለቱ ነው፤ የሰማው ሰው እርሱ አላህን ካመሰገነ በኋላ «يرحمك الله» ሊለው ግዴታ ነው፤ ያስነጠሰውም ከዚያ በኋላ «يهديكم الله ويصلح بالكم» በማለት ይመልሳል።",
+    "በሐዲሡ ውስጥ በመጡት ዱዓዎች ላይ መጨመር የተደነገገ አይደለም፤ መከተልም ቢድዓ ከመፍጠር የተሻለ ነው።",
+    "ዱዓን በብጤው መመለስንና መልካምን በመልካም መመንዳትን ማበረታታት፤ ይህም ፍቅርንና ወንድማማችነትን ያጠናክራል።",
+    "ሐዲሡ አላህ በአስነጣሹ ላይ ላለው ታላቅ ጸጋ ማስረጃ ነው፤ ይህም በእርሱ ላይ ከተደረደረው መልካም ነገር ይወሰዳል።",
+    "አላህ እነዚህን ተከታታይ ጸጋዎች ከትሩፋቱና ከበጎነቱ የተነሳ በአጭር ጊዜ ውስጥ ደነገጋቸው።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "ሱናው ያስነጠሰ ሰው «الحمد لله» ማለቱ ነው፤ የሰማው ሰው እርሱ አላህን ካመሰገነ በኋላ «يرحمك الله» ሊለው ግዴታ ነው፤ ያስነጠሰውም ከዚያ በኋላ «يهديكم الله ويصلح بالكم» በማለት ይመልሳል።",
+    "በሐዲሡ ውስጥ በመጡት ዱዓዎች ላይ መጨመር የተደነገገ አይደለም፤ መከተልም ቢድዓ ከመፍጠር የተሻለ ነው።",
+    "ዱዓን በብጤው መመለስንና መልካምን በመልካም መመንዳትን ማበረታታት፤ ይህም ፍቅርንና ወንድማማችነትን ያጠናክራል።",
+    "ሐዲሡ አላህ በአስነጣሹ ላይ ላለው ታላቅ ጸጋ ማስረጃ ነው፤ ይህም በእርሱ ላይ ከተደረደረው መልካም ነገር ይወሰዳል።",
+    "አላህ እነዚህን ተከታታይ ጸጋዎች ከትሩፋቱና ከበጎነቱ የተነሳ በአጭር ጊዜ ውስጥ ደነገጋቸው።"
+   ],
+   "backSentences": [
+    "The Sunnah is that the sneezer says: «الحمد لله», and it is obligatory upon whoever hears him, after he praises Allah, to say to him: «يرحمك الله», and after that the sneezer answers by saying: «يهديكم الله ويصلح بالكم».",
+    "Adding to the supplications that came in the hadith is not prescribed, and following is better than innovating.",
+    "Urging to answer a supplication with its like and to repay kindness with kindness, which strengthens love and brotherhood.",
+    "The hadith is evidence of Allah's great blessing upon the sneezer, and this is taken from the good that is arranged upon it.",
+    "Allah prescribed these successive blessings in a short time, out of His bounty and kindness."
+   ],
+   "backTranslation": "The Sunnah is that the sneezer says: «الحمد لله», and it is obligatory upon whoever hears him, after he praises Allah, to say to him: «يرحمك الله», and after that the sneezer answers by saying: «يهديكم الله ويصلح بالكم». Adding to the supplications that came in the hadith is not prescribed, and following is better than innovating. Urging to answer a supplication with its like and to repay kindness with kindness, which strengthens love and brotherhood. The hadith is evidence of Allah's great blessing upon the sneezer, and this is taken from the good that is arranged upon it. Allah prescribed these successive blessings in a short time, out of His bounty and kindness.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "الحمد لله",
+    "يرحمك الله",
+    "يهديكم الله ويصلح بالكم"
+   ],
+   "keptMore": [
+    {
+     "ar": "الحمد لله",
+     "why": "speech"
+    },
+    {
+     "ar": "يرحمك الله",
+     "why": "speech"
+    },
+    {
+     "ar": "يهديكم الله ويصلح بالكم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3439:sharh",
+   "hadith": "3439",
+   "field": "sharh",
+   "ar": "بشر النبي صلى الله عليه وسلم خديجة رضي الله عنها بواسطة جبريل -عليه السلام-، بقصر في الجنة من لؤلؤ مجوف ليس فيه أصوات مزعجة وليس فيه تعب، وأم المؤمنين خديجة هي أوَّل امرأة تزوجها النبي صلى الله عليه وسلم ، تزوجها وهو صلى الله عليه وسلم ابن خمس وعشرين سنة، ولها أربعون سنة، وقيل ثمانية وعشرون سنة، وكانت ثيبًا، وولدت له بناته الأربع وأولاده الثلاثة أو الاثنان، ولم يتزوج عليها أحدا حتى ماتت رضي الله عنها ، وكانت امرأة عاقلة ذكية حكيمة، لها مناقب معروفة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3439",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ኸዲጃን አላህ መልካም ሥራዋን ይውደድላትና በጂብሪል ዐለይሂ ሰላም አማካኝነት በጀነት ውስጥ ከተቦረቦረ ሉል በተሠራ፣ የሚረብሹ ድምጾችም ድካምም በሌለበት ቤተ መንግሥት አበሰሯት፤ የአማኝ ሁሉ እናት ኸዲጃ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ያገቧት የመጀመሪያዋ ሴት ናት፤ እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የሃያ አምስት ዓመት ሰው ሆነው አገቧት፣ እርሷ ደግሞ የአርባ ዓመት ነበረች፤ ሃያ ስምንት ነበረች የሚልም አለ፤ ከዚህ በፊት ያገባች ነበረች፤ አራቱን ሴት ልጆቻቸውንና ሦስቱን ወይም ሁለቱን ወንድ ልጆቻቸውን ወለደችላቸው፤ እስክትሞትም ድረስ በእርሷ ላይ ሌላ ሴት አላገቡም፣ አላህ መልካም ሥራዋን ይውደድላትና፤ ብልህ፣ አስተዋይና ጥበበኛ ሴት ነበረች፤ የታወቁ መልካም ባሕርያትም ነበሯት።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ኸዲጃን አላህ መልካም ሥራዋን ይውደድላትና በጂብሪል ዐለይሂ ሰላም አማካኝነት በጀነት ውስጥ ከተቦረቦረ ሉል በተሠራ፣ የሚረብሹ ድምጾችም ድካምም በሌለበት ቤተ መንግሥት አበሰሯት፤ የአማኝ ሁሉ እናት ኸዲጃ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ያገቧት የመጀመሪያዋ ሴት ናት፤ እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የሃያ አምስት ዓመት ሰው ሆነው አገቧት፣ እርሷ ደግሞ የአርባ ዓመት ነበረች፤ ሃያ ስምንት ነበረች የሚልም አለ፤ ከዚህ በፊት ያገባች ነበረች፤ አራቱን ሴት ልጆቻቸውንና ሦስቱን ወይም ሁለቱን ወንድ ልጆቻቸውን ወለደችላቸው፤ እስክትሞትም ድረስ በእርሷ ላይ ሌላ ሴት አላገቡም፣ አላህ መልካም ሥራዋን ይውደድላትና፤ ብልህ፣ አስተዋይና ጥበበኛ ሴት ነበረች፤ የታወቁ መልካም ባሕርያትም ነበሯት።",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, gave Khadijah, may Allah be pleased with her, through Jibril, peace be upon him, the glad tidings of a palace in Paradise of hollow pearl, with no disturbing noises and no toil in it; and the Mother of the Believers Khadijah is the first woman the Prophet, peace and blessings of Allah be upon him, married; he married her when he, peace and blessings of Allah be upon him, was twenty-five years old and she was forty, and it was said twenty-eight; she had been married before, and she bore him his four daughters and his three sons, or two; and he married no one else alongside her until she died, may Allah be pleased with her; and she was a wise, intelligent and sensible woman, with well-known virtues."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, gave Khadijah, may Allah be pleased with her, through Jibril, peace be upon him, the glad tidings of a palace in Paradise of hollow pearl, with no disturbing noises and no toil in it; and the Mother of the Believers Khadijah is the first woman the Prophet, peace and blessings of Allah be upon him, married; he married her when he, peace and blessings of Allah be upon him, was twenty-five years old and she was forty, and it was said twenty-eight; she had been married before, and she bore him his four daughters and his three sons, or two; and he married no one else alongside her until she died, may Allah be pleased with her; and she was a wise, intelligent and sensible woman, with well-known virtues.",
+   "glossaryTerms": [
+    "s.as",
+    "s.jannah",
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3439:benefits",
+   "hadith": "3439",
+   "field": "benefits",
+   "ar": [
+    "فيه دلالة على حسن العهد، وحفظ الود، ورعاية حرمة الصاحب والمعاشر حيًّا وميتًا.",
+    "أن الجنة لا تعب فيها؛ لأنها منزل تشريف وإجلال لا دار تكليف وأعمال.",
+    "استحباب البشارة بالخير؛ لأن فيها تطييبًا لقلب المؤمن.",
+    "يبشر الله -عز وجل- من شاء من عباده بما له في الآخرة بعد موته.",
+    "بيان فضل خديجة بنت خويلد -رضي الله عنها-؛ فهي من السابقين للإسلام، وقد أعانت رسول الله في شِدَّته.",
+    "في الحديث دلالة على عظيم قدر خديجة في نفس رسول الله -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3439",
+   "sentences": [
+    "በውስጡ ቃል ኪዳንን በመልካም መጠበቅ፣ ፍቅርን መጠበቅ፣ የባልደረባንና አብሮ የኖረን ሰው ክብር በሕይወትም በሞትም መጠበቅ እንዳለ ማመላከቻ አለ።",
+    "ጀነት ውስጥ ድካም እንደሌለ፤",
+    "ምክንያቱም እርሷ የክብርና የልቅና መኖሪያ እንጂ የግዴታና የሥራ አገር አይደለችም።",
+    "በመልካም ነገር ማብሰር የሚወደድ መሆኑ፤",
+    "ምክንያቱም በውስጡ የአማኝን ልብ ማስደሰት አለ።",
+    "ዐዘ ወጀል የሆነው አላህ ከባሮቹ ለሻው ሰው ከሞቱ በኋላ በመጪው አለም ያለውን ያበስረዋል።",
+    "የኸዲጃ ቢንት ኹወይሊድን አላህ መልካም ሥራዋን ይውደድላትና ደረጃ ማብራራት፤",
+    "እርሷ ወደ ኢስላም ከቀደሙት ናትና፤ የአላህን መልክተኛም በችግራቸው ጊዜ ረድታለች።",
+    "በሐዲሡ ውስጥ ኸዲጃ በአላህ መልክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ነፍስ ውስጥ ያላትን ታላቅ ደረጃ የሚያመለክት አለ።"
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8
+   ],
+   "text": [
+    "በውስጡ ቃል ኪዳንን በመልካም መጠበቅ፣ ፍቅርን መጠበቅ፣ የባልደረባንና አብሮ የኖረን ሰው ክብር በሕይወትም በሞትም መጠበቅ እንዳለ ማመላከቻ አለ።",
+    "ጀነት ውስጥ ድካም እንደሌለ፤ ምክንያቱም እርሷ የክብርና የልቅና መኖሪያ እንጂ የግዴታና የሥራ አገር አይደለችም።",
+    "በመልካም ነገር ማብሰር የሚወደድ መሆኑ፤ ምክንያቱም በውስጡ የአማኝን ልብ ማስደሰት አለ።",
+    "ዐዘ ወጀል የሆነው አላህ ከባሮቹ ለሻው ሰው ከሞቱ በኋላ በመጪው አለም ያለውን ያበስረዋል።",
+    "የኸዲጃ ቢንት ኹወይሊድን አላህ መልካም ሥራዋን ይውደድላትና ደረጃ ማብራራት፤ እርሷ ወደ ኢስላም ከቀደሙት ናትና፤ የአላህን መልክተኛም በችግራቸው ጊዜ ረድታለች።",
+    "በሐዲሡ ውስጥ ኸዲጃ በአላህ መልክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ነፍስ ውስጥ ያላትን ታላቅ ደረጃ የሚያመለክት አለ።"
+   ],
+   "backSentences": [
+    "In it is an indication of good faithfulness, keeping affection, and honouring the sanctity of the companion and the one lived with, alive and dead.",
+    "That there is no toil in Paradise;",
+    "because it is an abode of honour and reverence, not an abode of obligation and deeds.",
+    "The recommendation of giving glad tidings of good;",
+    "because in it is gladdening the heart of the believer.",
+    "Allah, Mighty and Majestic, gives glad tidings to whom He wills of His servants of what he will have in the Hereafter after his death.",
+    "A statement of the merit of Khadijah bint Khuwaylid, may Allah be pleased with her;",
+    "for she is among the first to Islam, and she helped the Messenger of Allah in his hardship.",
+    "In the hadith is an indication of the great standing of Khadijah in the soul of the Messenger of Allah, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "In it is an indication of good faithfulness, keeping affection, and honouring the sanctity of the companion and the one lived with, alive and dead. That there is no toil in Paradise; because it is an abode of honour and reverence, not an abode of obligation and deeds. The recommendation of giving glad tidings of good; because in it is gladdening the heart of the believer. Allah, Mighty and Majestic, gives glad tidings to whom He wills of His servants of what he will have in the Hereafter after his death. A statement of the merit of Khadijah bint Khuwaylid, may Allah be pleased with her; for she is among the first to Islam, and she helped the Messenger of Allah in his hardship. In the hadith is an indication of the great standing of Khadijah in the soul of the Messenger of Allah, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.azza",
+    "s.islam",
+    "s.jannah",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3445:sharh",
+   "hadith": "3445",
+   "field": "sharh",
+   "ar": "يحكي هذا الحديث سبب تَحمُّل أحد ابني آدم تَبِعَات الدِّماء التي تُهدَر بعده، قيل: قابيل قتل أخاه هابيل حسدا له، فهما أول قاتل ومقتول من ولد آدم؛ فيتحمَّل قابيل نصيبًا من إثم الدماء التي تسفك من بعده؛ لأنه كان أول من سنَّ القتل؛ لأنَّ كل من فعله بعده مُقتدٍ به.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3445",
+   "sentences": [
+    "ይህ ሐዲሥ ከአደም ሁለት ልጆች አንዱ ከእርሱ በኋላ የሚፈሰውን ደም መዘዝ የሚሸከምበትን ምክንያት ይተርካል፤ ቃቢል ወንድሙን ሃቢልን በምቀኝነት ገደለው ተብሏል፤ ስለዚህ እነርሱ ከአደም ልጆች የመጀመሪያው ገዳይና ተገዳይ ናቸው፤",
+    "ስለዚህ ቃቢል ከእርሱ በኋላ ከሚፈሰው ደም ወንጀል ድርሻ ይሸከማል፤",
+    "«لأنه كان أول من سنَّ القتل»፤",
+    "ምክንያቱም ከእርሱ በኋላ ያንን የሚፈጽም ሁሉ እርሱን የተከተለ ነውና።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ይህ ሐዲሥ ከአደም ሁለት ልጆች አንዱ ከእርሱ በኋላ የሚፈሰውን ደም መዘዝ የሚሸከምበትን ምክንያት ይተርካል፤ ቃቢል ወንድሙን ሃቢልን በምቀኝነት ገደለው ተብሏል፤ ስለዚህ እነርሱ ከአደም ልጆች የመጀመሪያው ገዳይና ተገዳይ ናቸው፤ ስለዚህ ቃቢል ከእርሱ በኋላ ከሚፈሰው ደም ወንጀል ድርሻ ይሸከማል፤ «لأنه كان أول من سنَّ القتل»፤ ምክንያቱም ከእርሱ በኋላ ያንን የሚፈጽም ሁሉ እርሱን የተከተለ ነውና።",
+   "backSentences": [
+    "This hadith tells the reason why one of the two sons of Adam bears the consequences of the blood shed after him; it was said: Qabil killed his brother Habil out of envy of him, so they are the first killer and the first killed among the children of Adam;",
+    "so Qabil bears a share of the sin of the blood that is shed after him;",
+    "«لأنه كان أول من سنَّ القتل»;",
+    "because everyone who does it after him is following his example."
+   ],
+   "backTranslation": "This hadith tells the reason why one of the two sons of Adam bears the consequences of the blood shed after him; it was said: Qabil killed his brother Habil out of envy of him, so they are the first killer and the first killed among the children of Adam; so Qabil bears a share of the sin of the blood that is shed after him; «لأنه كان أول من سنَّ القتل»; because everyone who does it after him is following his example.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "لأنه كان أول من سنَّ القتل"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3445:benefits",
+   "hadith": "3445",
+   "field": "benefits",
+   "ar": [
+    "حرمة القتل بغير الحق.",
+    "الترغيب في المحافظة على الأنفس.",
+    "الترهيب من سن السنة السيئة.",
+    "أن من كان قدوة في الشر كان له مثل أوزار من اقتدى به، ومن كان قدوة في الخير كان له مثل أجور من اقتدى به.",
+    "الترهيب من الدعوة إلى الشر بالقول أو الفعل."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3445",
+   "sentences": [
+    "ያለ አግባብ መግደል የተከለከለ መሆኑ።",
+    "ነፍሶችን በመጠበቅ ላይ ማበረታታት።",
+    "መጥፎ ፈለግን ከመጀመር ማስፈራራት።",
+    "በመጥፎ ነገር አርአያ የሆነ ሰው የተከተሉትን ሰዎች ወንጀል ብጤ እንዳለበት፣ በመልካም ነገር አርአያ የሆነ ሰው ደግሞ የተከተሉትን ሰዎች ምንዳ ብጤ እንዳለው።",
+    "በንግግርም ሆነ በተግባር ወደ መጥፎ ነገር ከመጣራት ማስፈራራት።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "ያለ አግባብ መግደል የተከለከለ መሆኑ።",
+    "ነፍሶችን በመጠበቅ ላይ ማበረታታት።",
+    "መጥፎ ፈለግን ከመጀመር ማስፈራራት።",
+    "በመጥፎ ነገር አርአያ የሆነ ሰው የተከተሉትን ሰዎች ወንጀል ብጤ እንዳለበት፣ በመልካም ነገር አርአያ የሆነ ሰው ደግሞ የተከተሉትን ሰዎች ምንዳ ብጤ እንዳለው።",
+    "በንግግርም ሆነ በተግባር ወደ መጥፎ ነገር ከመጣራት ማስፈራራት።"
+   ],
+   "backSentences": [
+    "The prohibition of killing without right.",
+    "Encouraging the preservation of lives.",
+    "Warning against setting an evil practice.",
+    "That whoever is an example in evil has the like of the burdens of those who followed him, and whoever is an example in good has the like of the rewards of those who followed him.",
+    "Warning against calling to evil by word or deed."
+   ],
+   "backTranslation": "The prohibition of killing without right. Encouraging the preservation of lives. Warning against setting an evil practice. That whoever is an example in evil has the like of the burdens of those who followed him, and whoever is an example in good has the like of the rewards of those who followed him. Warning against calling to evil by word or deed.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.sunnah": "«السنة السيئة» here is «an evil practice» a person starts (from سنَّ, as «أول من سنَّ القتل»), not the Prophet's Sunnah; rendered by the word for a practice or way"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "3446:benefits",
    "hadith": "3446",
    "field": "benefits",
