@@ -12151,6 +12151,133 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3762:sharh",
+   "hadith": "3762",
+   "field": "sharh",
+   "ar": "سأل النبي صلى الله عليه وسلم أصحابه: \n\nألا يستطيع أحدكم أن يحصل في كل يوم على ألف حسنة؟! \n\nفقال أحد جُلَسَائِه: كيف يتحصل المرء على ألف حسنة في يوم بسهولة؟ \n\nقال: يقول: \"سبحان الله\" مائة مرة؛ فيُكتب له ألف حسنة؛ لأن الحسنة الواحدة بعشر أمثالها، أو تُمْحَى عنه ألف سيئة من سيئاته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3762",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தம் தோழர்களிடம் கேட்டார்கள்:",
+    "உங்களில் ஒருவர் ஒவ்வொரு நாளும் ஆயிரம் நன்மைகளைப் பெற இயலாதா?",
+    "அப்போது அவர்களுடன் அமர்ந்திருந்தவர்களில் ஒருவர் கேட்டார்: ஒரு மனிதர் ஒரு நாளில் எளிதாக ஆயிரம் நன்மைகளை எவ்வாறு பெறுவார்?",
+    "நபி அவர்கள் கூறினார்கள்: நூறு முறை சுப்ஹான் அல்லாஹ் என்று கூறுவார்;",
+    "அதனால்: «فيُكتب له ألف حسنة»;",
+    "ஏனெனில் ஒரு நன்மை அதைப் போன்ற பத்து மடங்காகும்; அல்லது அவருடைய தீமைகளில் ஆயிரம் தீமைகள் அவரை விட்டு அழிக்கப்படும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தம் தோழர்களிடம் கேட்டார்கள்:\n\nஉங்களில் ஒருவர் ஒவ்வொரு நாளும் ஆயிரம் நன்மைகளைப் பெற இயலாதா?\n\nஅப்போது அவர்களுடன் அமர்ந்திருந்தவர்களில் ஒருவர் கேட்டார்: ஒரு மனிதர் ஒரு நாளில் எளிதாக ஆயிரம் நன்மைகளை எவ்வாறு பெறுவார்?\n\nநபி அவர்கள் கூறினார்கள்: நூறு முறை சுப்ஹான் அல்லாஹ் என்று கூறுவார்; அதனால்: «فيُكتب له ألف حسنة»; ஏனெனில் ஒரு நன்மை அதைப் போன்ற பத்து மடங்காகும்; அல்லது அவருடைய தீமைகளில் ஆயிரம் தீமைகள் அவரை விட்டு அழிக்கப்படும்.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, asked his Companions:",
+    "Is any one of you unable to gain a thousand good deeds every day?",
+    "Then one of those sitting with him asked: How does a man easily gain a thousand good deeds in a day?",
+    "The Prophet said: He says subhan Allah a hundred times;",
+    "So: «فيُكتب له ألف حسنة»;",
+    "because one good deed is ten like it; or a thousand of his bad deeds are wiped away from him."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, asked his Companions: Is any one of you unable to gain a thousand good deeds every day? Then one of those sitting with him asked: How does a man easily gain a thousand good deeds in a day? The Prophet said: He says subhan Allah a hundred times; So: «فيُكتب له ألف حسنة»; because one good deed is ten like it; or a thousand of his bad deeds are wiped away from him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فيُكتب له ألف حسنة"
+   ],
+   "keptMore": [
+    {
+     "ar": "فيُكتب له ألف حسنة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3776:sharh",
+   "hadith": "3776",
+   "field": "sharh",
+   "ar": "إن الرجل العظيم صاحب البنية الضخمة المتعاظم على خلق الله في الدنيا المتجبر المتغطرس بأفعاله وأقواله، فإنه يوم القيامة لا يزن عند الله جناح بعوضة، ولا تكون له قيمة ولا منزلة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3776",
+   "sentences": [
+    "அல்லாஹ்வின் படைப்புகளுக்கு எதிராக உலகில் பெருமையடித்து, தன் செயல்களாலும் சொற்களாலும் அடக்குமுறையும் ஆணவமும் கொண்ட, பருத்த உடலமைப்புடைய பெரிய மனிதர், «يوم القيامة لا يزن عند الله جناح بعوضة», அவருக்கு எந்த மதிப்பும் அந்தஸ்தும் இருக்காது."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "அல்லாஹ்வின் படைப்புகளுக்கு எதிராக உலகில் பெருமையடித்து, தன் செயல்களாலும் சொற்களாலும் அடக்குமுறையும் ஆணவமும் கொண்ட, பருத்த உடலமைப்புடைய பெரிய மனிதர், «يوم القيامة لا يزن عند الله جناح بعوضة», அவருக்கு எந்த மதிப்பும் அந்தஸ்தும் இருக்காது.",
+   "backSentences": [
+    "The big man with a huge build, haughty towards the creation of Allah in this world, tyrannical and arrogant in his deeds and words, «يوم القيامة لا يزن عند الله جناح بعوضة», and he will have no value and no standing."
+   ],
+   "backTranslation": "The big man with a huge build, haughty towards the creation of Allah in this world, tyrannical and arrogant in his deeds and words, «يوم القيامة لا يزن عند الله جناح بعوضة», and he will have no value and no standing.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya"
+   ],
+   "keptArabic": [
+    "يوم القيامة لا يزن عند الله جناح بعوضة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3776:benefits",
+   "hadith": "3776",
+   "field": "benefits",
+   "ar": [
+    "أن قيمة الإنسان بعمله لا بشكله وجسمه يوم القيامة.",
+    "العبرة بالمقاييس الشرعية لا بالتصورات البشرية .",
+    "أنَّ ذا القَدْر والجَاه في الدنيا إذا لم يكن ذا تقوى، فليس له قَدْر عند الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3776",
+   "sentences": [
+    "மறுமை நாளில் மனிதனின் மதிப்பு அவனுடைய செயலைக் கொண்டே, அவனுடைய தோற்றத்தையும் உடலையும் கொண்டல்ல.",
+    "கருத்தில் கொள்ளப்படுவது ஷரீஆவின் அளவுகோல்களே, மனிதக் கற்பனைகள் அல்ல.",
+    "உலகில் மதிப்பும் செல்வாக்கும் உடையவர் இறையச்சம் உடையவராக இல்லாவிட்டால், உயர்ந்த அல்லாஹ்விடம் அவருக்கு எந்த மதிப்பும் இல்லை."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "மறுமை நாளில் மனிதனின் மதிப்பு அவனுடைய செயலைக் கொண்டே, அவனுடைய தோற்றத்தையும் உடலையும் கொண்டல்ல.",
+    "கருத்தில் கொள்ளப்படுவது ஷரீஆவின் அளவுகோல்களே, மனிதக் கற்பனைகள் அல்ல.",
+    "உலகில் மதிப்பும் செல்வாக்கும் உடையவர் இறையச்சம் உடையவராக இல்லாவிட்டால், உயர்ந்த அல்லாஹ்விடம் அவருக்கு எந்த மதிப்பும் இல்லை."
+   ],
+   "backSentences": [
+    "That a person's value on the Day of Resurrection is by his deeds, not by his appearance and body.",
+    "What counts is the measures of the Sharia, not human notions.",
+    "Whoever has rank and standing in this world, if he does not have fear of Allah, has no rank with Allah the Exalted."
+   ],
+   "backTranslation": "That a person's value on the Day of Resurrection is by his deeds, not by his appearance and body. What counts is the measures of the Sharia, not human notions. Whoever has rank and standing in this world, if he does not have fear of Allah, has no rank with Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.qiyamah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -12687,6 +12814,10 @@
   {
    "id": "3703:benefits",
    "reason": "Benefit 3 gives, unquoted, «وأنه يعطي عطاء من لا يخشى الفقر أبدًا»: «يعطي عطاء من لا يخشى الفقر» are the words of another hadith (HadeethEnc 3885, Anas: «فإن محمدا يعطي عطاء من لا يخشى الفقر»), six words, under the checker's run for another hadith, so it cannot be kept with its number (hadithQuotes is refused: «not another hadith quoted here») nor by keptMore (not this hadith's words), and translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as 3607:benefits (opus6). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3762:benefits",
+   "reason": "Benefits 6 and 7 discuss the wording of other narrations of this hadith («جاء في بعض الروايات بدلًا من (أو) جاء (و)», and al-Qari on «فلا منافاة بين الروايتين»), the variant «و» given in round brackets, a reading in no HadeethEnc Arabic text of our data: words of a narration with no number here, which cannot be kept by keptMore nor translated without translating a hadith's wording (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
