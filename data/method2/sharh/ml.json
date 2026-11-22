@@ -4167,6 +4167,447 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3125:sharh",
+   "hadith": "3125",
+   "field": "sharh",
+   "ar": "الخازن مبتدأ، وأحد المتصدقين خبر، يعني أن الخازن الذي جمع هذه الأوصاف الأربعة: الإسلام، والأمانة، وإنفاذ ما أُمِر بإعطائه، وأن يكون زمن البذل والعطاء منشرح الصدر ظاهر البشاشة والسرور. \nفهو مسلم احترازا من الكافر، فالخازن إذا كان كافرا وإن كان أمينا وينفذ ما أمر به ليس له أجر؛ لأن الكفار لا أجر لهم في الآخرة فيما عملوا من الخير، قال الله تعالى: (وقدمنا إلى ما عملوا من عمل فجعلناه هباء منثورا)، وقال تعالى: (ومن يرتدد منكم عن دينه فيمت وهو كافر فأولئك حبطت أعمالهم في الدنيا والآخرة وأولئك أصحاب النار هم فيها خالدون)، أما إذا عمل خيرا ثم أسلم فإنه يسلم على ما أسلف من خير ويعطى أجره.\nالوصف الثاني: الأمين يعني الذي أدى ما ائتمن عليه، فحفِظ المال، ولم يفسده، ولم يفرط فيه، ولم يعتد فيه.\nالوصف الثالث: الذي ينفذ ما أمر به يعني يفعله؛ لأن من الناس من يكون أمينا لكنه متكاسل، فهذا أمين ومنفذ يفعل ما أمر به، فيجمع بين القوة والأمانة.\nالوصف الرابع: أن تكون طيبة به نفسه، إذا نفذ وأعطى ما أمر به أعطاه وهو طيبة به نفسه، يعني لا يمن على المعطَى، أو يظهر أن له فضلا عليه بل يعطيه طيبة به نفسه، فهذا يكون أحد المتصدقين مع أنه لم يدفع من ماله فلسا واحدا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3125",
+   "sentences": [
+    "\"ഖജനാവ് സൂക്ഷിപ്പുകാരൻ\" എന്നത് ഉദ്ദേശ്യവും \"ദാനം ചെയ്യുന്നവരിൽ ഒരാൾ\" എന്നത് വിധേയവുമാണ്; അതായത് ഈ നാല് വിശേഷണങ്ങൾ ഒരുമിച്ചുകൂട്ടിയ സൂക്ഷിപ്പുകാരൻ: ഇസ്‌ലാം, വിശ്വസ്തത, നൽകാൻ കൽപിക്കപ്പെട്ടത് നടപ്പാക്കൽ, നൽകുന്ന സമയത്ത് ഹൃദയവിശാലതയും പ്രകടമായ പ്രസന്നതയും സന്തോഷവും ഉള്ളവനായിരിക്കൽ.",
+    "അവിശ്വാസിയെ ഒഴിവാക്കാനാണ് മുസ്‌ലിം എന്ന് പറഞ്ഞത്; സൂക്ഷിപ്പുകാരൻ അവിശ്വാസിയാണെങ്കിൽ, അവൻ വിശ്വസ്തനും «وينفذ ما أمر به» ആണെങ്കിലും, അവന് പ്രതിഫലമില്ല;",
+    "കാരണം അവിശ്വാസികൾ ചെയ്ത നന്മകൾക്ക് പരലോകത്ത് അവർക്ക് പ്രതിഫലമില്ല; അത്യുന്നതനായ അല്ലാഹു പറഞ്ഞു: \"അവര്‍ പ്രവര്‍ത്തിച്ച കര്‍മ്മങ്ങളുടെ നേരെ നാം തിരിയുകയും, നാമതിനെ ചിതറിയ ധൂളിപോലെ ആക്കിത്തീര്‍ക്കുകയും ചെയ്യും.\" [25:23], അത്യുന്നതൻ പറഞ്ഞു: (wa man yartadid minkum ʿan dīnihī fa-yamut wa huwa kāfirun fa-ulā'ika ḥabiṭat aʿmāluhum fid-dunyā wal-ākhirah, wa ulā'ika aṣḥābun-nār, hum fīhā khālidūn) [2:217]; എന്നാൽ നന്മ ചെയ്യുകയും പിന്നീട് ഇസ്‌ലാം സ്വീകരിക്കുകയും ചെയ്താൽ, മുമ്പ് ചെയ്ത നന്മയോടു കൂടി അവൻ ഇസ്‌ലാം സ്വീകരിക്കുന്നു, അതിന്റെ പ്രതിഫലം അവന് നൽകപ്പെടുകയും ചെയ്യും.",
+    "രണ്ടാമത്തെ വിശേഷണം: വിശ്വസ്തൻ, അതായത് തന്നെ ഏൽപിച്ചത് നിർവഹിച്ചവൻ; അവൻ സമ്പത്ത് സൂക്ഷിച്ചു, അത് നശിപ്പിച്ചില്ല, അതിൽ അലംഭാവം കാണിച്ചില്ല, അതിൽ അതിക്രമം കാണിച്ചില്ല.",
+    "മൂന്നാമത്തെ വിശേഷണം: «الذي ينفذ ما أمر به», അതായത് അത് ചെയ്യുന്നവൻ;",
+    "കാരണം ജനങ്ങളിൽ വിശ്വസ്തനും എന്നാൽ അലസനുമായവരുണ്ട്; ഇയാൾ വിശ്വസ്തനും കൽപിക്കപ്പെട്ടത് ചെയ്യുന്ന നിർവാഹകനുമാണ്; അങ്ങനെ ശക്തിയും വിശ്വസ്തതയും അവൻ ഒരുമിപ്പിക്കുന്നു.",
+    "നാലാമത്തെ വിശേഷണം: «طيبة به نفسه» ആയിരിക്കൽ; അവൻ നടപ്പാക്കുകയും «وأعطى ما أمر به» നൽകുകയും ചെയ്യുമ്പോൾ «طيبة به نفسه» ആയിക്കൊണ്ട് നൽകുന്നു; അതായത് സ്വീകരിക്കുന്നവനോട് ഔദാര്യം എടുത്തുപറയുകയോ അവന്റെ മേൽ തനിക്ക് ശ്രേഷ്ഠതയുണ്ടെന്ന് കാണിക്കുകയോ ചെയ്യില്ല, മറിച്ച് «طيبة به نفسه» ആയിക്കൊണ്ട് അവന് നൽകുന്നു; തന്റെ സമ്പത്തിൽ നിന്ന് ഒരു നാണയം പോലും നൽകിയില്ലെങ്കിലും ഇവൻ ദാനം ചെയ്യുന്നവരിൽ ഒരാളാകും."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    6
+   ],
+   "text": "\"ഖജനാവ് സൂക്ഷിപ്പുകാരൻ\" എന്നത് ഉദ്ദേശ്യവും \"ദാനം ചെയ്യുന്നവരിൽ ഒരാൾ\" എന്നത് വിധേയവുമാണ്; അതായത് ഈ നാല് വിശേഷണങ്ങൾ ഒരുമിച്ചുകൂട്ടിയ സൂക്ഷിപ്പുകാരൻ: ഇസ്‌ലാം, വിശ്വസ്തത, നൽകാൻ കൽപിക്കപ്പെട്ടത് നടപ്പാക്കൽ, നൽകുന്ന സമയത്ത് ഹൃദയവിശാലതയും പ്രകടമായ പ്രസന്നതയും സന്തോഷവും ഉള്ളവനായിരിക്കൽ.\n\nഅവിശ്വാസിയെ ഒഴിവാക്കാനാണ് മുസ്‌ലിം എന്ന് പറഞ്ഞത്; സൂക്ഷിപ്പുകാരൻ അവിശ്വാസിയാണെങ്കിൽ, അവൻ വിശ്വസ്തനും «وينفذ ما أمر به» ആണെങ്കിലും, അവന് പ്രതിഫലമില്ല; കാരണം അവിശ്വാസികൾ ചെയ്ത നന്മകൾക്ക് പരലോകത്ത് അവർക്ക് പ്രതിഫലമില്ല; അത്യുന്നതനായ അല്ലാഹു പറഞ്ഞു: \"അവര്‍ പ്രവര്‍ത്തിച്ച കര്‍മ്മങ്ങളുടെ നേരെ നാം തിരിയുകയും, നാമതിനെ ചിതറിയ ധൂളിപോലെ ആക്കിത്തീര്‍ക്കുകയും ചെയ്യും.\" [25:23], അത്യുന്നതൻ പറഞ്ഞു: (wa man yartadid minkum ʿan dīnihī fa-yamut wa huwa kāfirun fa-ulā'ika ḥabiṭat aʿmāluhum fid-dunyā wal-ākhirah, wa ulā'ika aṣḥābun-nār, hum fīhā khālidūn) [2:217]; എന്നാൽ നന്മ ചെയ്യുകയും പിന്നീട് ഇസ്‌ലാം സ്വീകരിക്കുകയും ചെയ്താൽ, മുമ്പ് ചെയ്ത നന്മയോടു കൂടി അവൻ ഇസ്‌ലാം സ്വീകരിക്കുന്നു, അതിന്റെ പ്രതിഫലം അവന് നൽകപ്പെടുകയും ചെയ്യും.\n\nരണ്ടാമത്തെ വിശേഷണം: വിശ്വസ്തൻ, അതായത് തന്നെ ഏൽപിച്ചത് നിർവഹിച്ചവൻ; അവൻ സമ്പത്ത് സൂക്ഷിച്ചു, അത് നശിപ്പിച്ചില്ല, അതിൽ അലംഭാവം കാണിച്ചില്ല, അതിൽ അതിക്രമം കാണിച്ചില്ല.\n\nമൂന്നാമത്തെ വിശേഷണം: «الذي ينفذ ما أمر به», അതായത് അത് ചെയ്യുന്നവൻ; കാരണം ജനങ്ങളിൽ വിശ്വസ്തനും എന്നാൽ അലസനുമായവരുണ്ട്; ഇയാൾ വിശ്വസ്തനും കൽപിക്കപ്പെട്ടത് ചെയ്യുന്ന നിർവാഹകനുമാണ്; അങ്ങനെ ശക്തിയും വിശ്വസ്തതയും അവൻ ഒരുമിപ്പിക്കുന്നു.\n\nനാലാമത്തെ വിശേഷണം: «طيبة به نفسه» ആയിരിക്കൽ; അവൻ നടപ്പാക്കുകയും «وأعطى ما أمر به» നൽകുകയും ചെയ്യുമ്പോൾ «طيبة به نفسه» ആയിക്കൊണ്ട് നൽകുന്നു; അതായത് സ്വീകരിക്കുന്നവനോട് ഔദാര്യം എടുത്തുപറയുകയോ അവന്റെ മേൽ തനിക്ക് ശ്രേഷ്ഠതയുണ്ടെന്ന് കാണിക്കുകയോ ചെയ്യില്ല, മറിച്ച് «طيبة به نفسه» ആയിക്കൊണ്ട് അവന് നൽകുന്നു; തന്റെ സമ്പത്തിൽ നിന്ന് ഒരു നാണയം പോലും നൽകിയില്ലെങ്കിലും ഇവൻ ദാനം ചെയ്യുന്നവരിൽ ഒരാളാകും.",
+   "backSentences": [
+    "The word \"the treasurer\" is the subject and \"one of those who give charity\" is the predicate; that is, the treasurer who combines these four qualities: Islam, trustworthiness, carrying out what he was commanded to give, and being, at the time of giving and granting, open-hearted, visibly cheerful and glad.",
+    "So he is a Muslim, to exclude the disbeliever: the treasurer, if he is a disbeliever, even if he is trustworthy and «وينفذ ما أمر به», has no reward;",
+    "because the disbelievers have no reward in the Hereafter for the good they did; Allah the Exalted said: \"And We will regard what they have done of deeds and make them as dust dispersed.\" [25:23], and the Exalted said: (wa man yartadid minkum ʿan dīnihī fa-yamut wa huwa kāfirun fa-ulā'ika ḥabiṭat aʿmāluhum fid-dunyā wal-ākhirah, wa ulā'ika aṣḥābun-nār, hum fīhā khālidūn) [2:217]; but if he did good and then became Muslim, he becomes Muslim with the good he did before and is given its reward.",
+    "The second quality: the trustworthy, meaning the one who fulfilled what he was entrusted with, so he kept the wealth, did not spoil it, did not neglect it, and did not transgress in it.",
+    "The third quality: «الذي ينفذ ما أمر به», meaning he does it;",
+    "because among people is one who is trustworthy but lazy; this one is trustworthy and an executor who does what he is commanded, so he combines strength and trustworthiness.",
+    "The fourth quality: that «طيبة به نفسه»; when he carries out and «وأعطى ما أمر به» to give, he gives it while «طيبة به نفسه», meaning he does not remind the recipient of his favour, or show that he has a favour over him, but gives it while «طيبة به نفسه»; so this one is one of those who give charity although he did not pay a single coin from his own wealth."
+   ],
+   "backTranslation": "The word \"the treasurer\" is the subject and \"one of those who give charity\" is the predicate; that is, the treasurer who combines these four qualities: Islam, trustworthiness, carrying out what he was commanded to give, and being, at the time of giving and granting, open-hearted, visibly cheerful and glad. So he is a Muslim, to exclude the disbeliever: the treasurer, if he is a disbeliever, even if he is trustworthy and «وينفذ ما أمر به», has no reward; because the disbelievers have no reward in the Hereafter for the good they did; Allah the Exalted said: \"And We will regard what they have done of deeds and make them as dust dispersed.\" [25:23], and the Exalted said: (wa man yartadid minkum ʿan dīnihī fa-yamut wa huwa kāfirun fa-ulā'ika ḥabiṭat aʿmāluhum fid-dunyā wal-ākhirah, wa ulā'ika aṣḥābun-nār, hum fīhā khālidūn) [2:217]; but if he did good and then became Muslim, he becomes Muslim with the good he did before and is given its reward. The second quality: the trustworthy, meaning the one who fulfilled what he was entrusted with, so he kept the wealth, did not spoil it, did not neglect it, and did not transgress in it. The third quality: «الذي ينفذ ما أمر به», meaning he does it; because among people is one who is trustworthy but lazy; this one is trustworthy and an executor who does what he is commanded, so he combines strength and trustworthiness. The fourth quality: that «طيبة به نفسه»; when he carries out and «وأعطى ما أمر به» to give, he gives it while «طيبة به نفسه», meaning he does not remind the recipient of his favour, or show that he has a favour over him, but gives it while «طيبة به نفسه»; so this one is one of those who give charity although he did not pay a single coin from his own wealth.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.islam",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "وينفذ ما أمر به",
+    "الذي ينفذ ما أمر به",
+    "طيبة به نفسه",
+    "وأعطى ما أمر به"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "وقدمنا إلى ما عملوا من عمل فجعلناه هباء منثورا",
+     "sura": 25,
+     "aya": 23,
+     "whole": true,
+     "sourceKey": "malayalam_kunhi",
+     "source": "QuranEnc",
+     "text": "അവര്‍ പ്രവര്‍ത്തിച്ച കര്‍മ്മങ്ങളുടെ നേരെ നാം തിരിയുകയും, നാമതിനെ ചിതറിയ ധൂളിപോലെ ആക്കിത്തീര്‍ക്കുകയും ചെയ്യും."
+    },
+    {
+     "ar": "ومن يرتدد منكم عن دينه فيمت وهو كافر فأولئك حبطت أعمالهم في الدنيا والآخرة وأولئك أصحاب النار هم فيها خالدون",
+     "sura": 2,
+     "aya": 217,
+     "whole": false,
+     "translit": "wa man yartadid minkum ʿan dīnihī fa-yamut wa huwa kāfirun fa-ulā'ika ḥabiṭat aʿmāluhum fid-dunyā wal-ākhirah, wa ulā'ika aṣḥābun-nār, hum fīhā khālidūn"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "وينفذ ما أمر به",
+     "why": "sentence"
+    },
+    {
+     "ar": "الذي ينفذ ما أمر به",
+     "why": "citation"
+    },
+    {
+     "ar": "طيبة به نفسه",
+     "why": "citation"
+    },
+    {
+     "ar": "طيبة به نفسه",
+     "why": "citation"
+    },
+    {
+     "ar": "طيبة به نفسه",
+     "why": "citation"
+    },
+    {
+     "ar": "وأعطى ما أمر به",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3125:benefits",
+   "hadith": "3125",
+   "field": "benefits",
+   "ar": [
+    "أن من وُكِّل في تحقيق عمل من أعمال الخير فقام بما وُكِّل به على خير وجه عن رغبة فيه ورضى عنه؛ كان له مثل أجر الفاعل الحقيقي الذي وَكَّله به، وكذلك كل من شارك أو ساهم في تحصيل نفع ودفع ضر ولو لم ينفق شيئا من المال في سبيله.",
+    "جواز اتخاذ خازن، وأن ذلك ليس مخيلة ولا تبذيرا.",
+    "كثرة المال الحلال ليس إثمًا.",
+    "حض لأرباب الأموال على الصدقة.",
+    "فضل الأمانة، وفضل التنفيذ فيما وكل فيه وعدم التفريط فيه، ودليل على أن التعاون على البر والتقوى يكتب لمن أعان مثل ما يكتب لمن فعل، وهذا فضل الله يؤتيه من يشاء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3125",
+   "sentences": [
+    "നന്മയുടെ പ്രവൃത്തികളിൽ ഒന്ന് നടപ്പാക്കാൻ ചുമതലപ്പെടുത്തപ്പെട്ടവൻ, തന്നെ ഏൽപിച്ചത് ഇഷ്ടത്തോടെയും തൃപ്തിയോടെയും ഏറ്റവും നല്ല രീതിയിൽ നിർവഹിച്ചാൽ;",
+    "അവനെ ചുമതലപ്പെടുത്തിയ യഥാർഥ കർത്താവിന്റെ പ്രതിഫലത്തിന് തുല്യമായ പ്രതിഫലം അവനുണ്ട്; അതുപോലെ ഉപകാരം നേടുന്നതിലും ഉപദ്രവം തടയുന്നതിലും പങ്കാളിയാവുകയോ സംഭാവന ചെയ്യുകയോ ചെയ്ത എല്ലാവർക്കും, അതിന്റെ മാർഗത്തിൽ ഒരു സമ്പത്തും ചെലവഴിച്ചില്ലെങ്കിലും.",
+    "ഖജനാവ് സൂക്ഷിപ്പുകാരനെ നിയമിക്കൽ അനുവദനീയമാണ്; അത് അഹങ്കാരമോ ധൂർത്തോ അല്ല.",
+    "അനുവദനീയമായ സമ്പത്തിന്റെ ആധിക്യം പാപമല്ല.",
+    "സമ്പത്തിന്റെ ഉടമകൾക്ക് ദാനം ചെയ്യാനുള്ള പ്രേരണ.",
+    "വിശ്വസ്തതയുടെ ശ്രേഷ്ഠതയും, ഏൽപിക്കപ്പെട്ടത് നടപ്പാക്കുന്നതിന്റെയും അതിൽ അലംഭാവം കാണിക്കാതിരിക്കുന്നതിന്റെയും ശ്രേഷ്ഠതയും; നന്മയിലും അല്ലാഹുവിനോടുള്ള ഭക്തിയിലും പരസ്പരം സഹായിക്കൽ, ചെയ്തവന് രേഖപ്പെടുത്തുന്നതുപോലെ സഹായിച്ചവനും രേഖപ്പെടുത്തപ്പെടുമെന്നതിന് തെളിവും; ഇത് (ഫദ്‌ലുല്ലാഹി യുഅ്തീഹി മൻ യശാഉ്) [5:54] [57:21] [62:4] ആണ്."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "നന്മയുടെ പ്രവൃത്തികളിൽ ഒന്ന് നടപ്പാക്കാൻ ചുമതലപ്പെടുത്തപ്പെട്ടവൻ, തന്നെ ഏൽപിച്ചത് ഇഷ്ടത്തോടെയും തൃപ്തിയോടെയും ഏറ്റവും നല്ല രീതിയിൽ നിർവഹിച്ചാൽ; അവനെ ചുമതലപ്പെടുത്തിയ യഥാർഥ കർത്താവിന്റെ പ്രതിഫലത്തിന് തുല്യമായ പ്രതിഫലം അവനുണ്ട്; അതുപോലെ ഉപകാരം നേടുന്നതിലും ഉപദ്രവം തടയുന്നതിലും പങ്കാളിയാവുകയോ സംഭാവന ചെയ്യുകയോ ചെയ്ത എല്ലാവർക്കും, അതിന്റെ മാർഗത്തിൽ ഒരു സമ്പത്തും ചെലവഴിച്ചില്ലെങ്കിലും.",
+    "ഖജനാവ് സൂക്ഷിപ്പുകാരനെ നിയമിക്കൽ അനുവദനീയമാണ്; അത് അഹങ്കാരമോ ധൂർത്തോ അല്ല.",
+    "അനുവദനീയമായ സമ്പത്തിന്റെ ആധിക്യം പാപമല്ല.",
+    "സമ്പത്തിന്റെ ഉടമകൾക്ക് ദാനം ചെയ്യാനുള്ള പ്രേരണ.",
+    "വിശ്വസ്തതയുടെ ശ്രേഷ്ഠതയും, ഏൽപിക്കപ്പെട്ടത് നടപ്പാക്കുന്നതിന്റെയും അതിൽ അലംഭാവം കാണിക്കാതിരിക്കുന്നതിന്റെയും ശ്രേഷ്ഠതയും; നന്മയിലും അല്ലാഹുവിനോടുള്ള ഭക്തിയിലും പരസ്പരം സഹായിക്കൽ, ചെയ്തവന് രേഖപ്പെടുത്തുന്നതുപോലെ സഹായിച്ചവനും രേഖപ്പെടുത്തപ്പെടുമെന്നതിന് തെളിവും; ഇത് (ഫദ്‌ലുല്ലാഹി യുഅ്തീഹി മൻ യശാഉ്) [5:54] [57:21] [62:4] ആണ്."
+   ],
+   "backSentences": [
+    "Whoever is entrusted with carrying out a work of good and does what he was entrusted with in the best way, willingly and content with it;",
+    "has the like of the reward of the real doer who entrusted him with it; and likewise everyone who took part or contributed in bringing benefit and repelling harm, even if he did not spend any wealth for it.",
+    "The permissibility of taking a treasurer, and that this is neither vanity nor extravagance.",
+    "Abundance of lawful wealth is not a sin.",
+    "Urging the owners of wealth to give charity.",
+    "The merit of trustworthiness, and the merit of carrying out what one is entrusted with and not neglecting it, and evidence that cooperation in righteousness and fear of Allah is recorded for the one who helped like what is recorded for the one who did; and this is (faḍlu llāhi yu'tīhi man yashā') [5:54] [57:21] [62:4]."
+   ],
+   "backTranslation": "Whoever is entrusted with carrying out a work of good and does what he was entrusted with in the best way, willingly and content with it; has the like of the reward of the real doer who entrusted him with it; and likewise everyone who took part or contributed in bringing benefit and repelling harm, even if he did not spend any wealth for it. The permissibility of taking a treasurer, and that this is neither vanity nor extravagance. Abundance of lawful wealth is not a sin. Urging the owners of wealth to give charity. The merit of trustworthiness, and the merit of carrying out what one is entrusted with and not neglecting it, and evidence that cooperation in righteousness and fear of Allah is recorded for the one who helped like what is recorded for the one who did; and this is (faḍlu llāhi yu'tīhi man yashā') [5:54] [57:21] [62:4].",
+   "glossaryTerms": [
+    "s.allah",
+    "s.sadaqah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3128:sharh",
+   "hadith": "3128",
+   "field": "sharh",
+   "ar": "كان صلى الله عليه وسلم يصلي النافلة فقط على ظهر راحلته حيث توجَّهت به، ولو لم تكن تجاه القبلة، ويومئ برأسه إشارة إلى الركوع والسجود، ولا يتكلف النزول إلى الأرض؛ ليركع ويسجد ويستقبل القبلة، ولا فرق بين أن تكون نفلا مطلقا، أو من الرواتب أو من الصلوات ذوات الأسباب، ولم يكن يفعل ذلك في صلوات الفريضة، وكذلك كان يوتر على بعيره.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3128",
+   "sentences": [
+    "നബി ﷺ തന്റെ വാഹനം തിരിയുന്ന ഏത് ഭാഗത്തേക്കും, ഖിബ്‌ലയുടെ നേരെയല്ലെങ്കിലും, വാഹനത്തിന്റെ മുതുകിൽ ഇരുന്ന് സുന്നത്ത് നിസ്കാരം മാത്രം നിർവഹിക്കാറുണ്ടായിരുന്നു; റുകൂഇനും സുജൂദ് ചെയ്യലിനും സൂചനയായി തല കൊണ്ട് ആംഗ്യം കാണിക്കുകയും ചെയ്യുമായിരുന്നു; നിലത്തിറങ്ങാൻ അദ്ദേഹം പ്രയാസപ്പെട്ടിരുന്നില്ല;",
+    "റുകൂഅ് ചെയ്യാനും സുജൂദ് ചെയ്യാനും ഖിബ്‌ലയെ അഭിമുഖീകരിക്കാനും വേണ്ടി; അത് നിരുപാധിക സുന്നത്തോ, റവാതിബ് സുന്നത്തുകളിൽ പെട്ടതോ, കാരണങ്ങളുള്ള നിസ്കാരങ്ങളിൽ പെട്ടതോ ആകുന്നതിൽ വ്യത്യാസമില്ല; നിർബന്ധ നിസ്കാരങ്ങളിൽ അദ്ദേഹം അങ്ങനെ ചെയ്തിരുന്നില്ല; അതുപോലെ «كان يوتر على بعيره»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "നബി ﷺ തന്റെ വാഹനം തിരിയുന്ന ഏത് ഭാഗത്തേക്കും, ഖിബ്‌ലയുടെ നേരെയല്ലെങ്കിലും, വാഹനത്തിന്റെ മുതുകിൽ ഇരുന്ന് സുന്നത്ത് നിസ്കാരം മാത്രം നിർവഹിക്കാറുണ്ടായിരുന്നു; റുകൂഇനും സുജൂദ് ചെയ്യലിനും സൂചനയായി തല കൊണ്ട് ആംഗ്യം കാണിക്കുകയും ചെയ്യുമായിരുന്നു; നിലത്തിറങ്ങാൻ അദ്ദേഹം പ്രയാസപ്പെട്ടിരുന്നില്ല; റുകൂഅ് ചെയ്യാനും സുജൂദ് ചെയ്യാനും ഖിബ്‌ലയെ അഭിമുഖീകരിക്കാനും വേണ്ടി; അത് നിരുപാധിക സുന്നത്തോ, റവാതിബ് സുന്നത്തുകളിൽ പെട്ടതോ, കാരണങ്ങളുള്ള നിസ്കാരങ്ങളിൽ പെട്ടതോ ആകുന്നതിൽ വ്യത്യാസമില്ല; നിർബന്ധ നിസ്കാരങ്ങളിൽ അദ്ദേഹം അങ്ങനെ ചെയ്തിരുന്നില്ല; അതുപോലെ «كان يوتر على بعيره».",
+   "backSentences": [
+    "He, peace and blessings of Allah be upon him, used to pray only the voluntary prayer on the back of his mount wherever it turned with him, even if it was not toward the qiblah, and he made a gesture with his head indicating bowing and prostration, and did not take the trouble of dismounting to the ground;",
+    "to bow and prostrate and face the qiblah; and there is no difference between an unrestricted voluntary prayer, one of the regular sunnah prayers, or prayers with causes; and he did not do that in the obligatory prayers; and likewise «كان يوتر على بعيره»."
+   ],
+   "backTranslation": "He, peace and blessings of Allah be upon him, used to pray only the voluntary prayer on the back of his mount wherever it turned with him, even if it was not toward the qiblah, and he made a gesture with his head indicating bowing and prostration, and did not take the trouble of dismounting to the ground; to bow and prostrate and face the qiblah; and there is no difference between an unrestricted voluntary prayer, one of the regular sunnah prayers, or prayers with causes; and he did not do that in the obligatory prayers; and likewise «كان يوتر على بعيره».",
+   "glossaryTerms": [
+    "s.ruku",
+    "s.salah",
+    "s.saw",
+    "s.sujud"
+   ],
+   "keptArabic": [
+    "كان يوتر على بعيره"
+   ],
+   "keptMore": [
+    {
+     "ar": "كان يوتر على بعيره",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3128:benefits",
+   "hadith": "3128",
+   "field": "benefits",
+   "ar": [
+    "جواز صلاة النافلة في السفر على الراحلة، وفعل ابن عمر -رضي الله عنهما- لذلك أقوى من مجرد الرواية.",
+    "عدم جواز أداء الفريضة، وهي الصلوات الخمس، على الراحلة بلا ضرورة، قال العلماء: لئلا يفوته الاستقبال، فإنه يفوته ذلك وهو راكب، أما عند الضرورة من خوف أو سيل؛ فيصح، كما صحت به الأحاديث.",
+    "جهة الطريق هي البدل عن القبلة، فلا ينحرف عنها لغير حاجة المسير.",
+    "أنَّ الإيماء هنا، يقوم مقام الركوع والسجود.",
+    "الوتر ليس بواجب، حيث صلاه -صلى الله عليه وسلم- على الراحلة.",
+    "أنَّه كلما احتِيجَ إلى شيء دخله التيسير والتسهيل، وهذا من بعض ألطاف الله -تعالى- المتوالية على عباده.",
+    "سماحة هذه الشريعة، وترغيب العباد في الازدياد من الطاعات، بتسهيل سبلها، ولله الحمد والمنة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3128",
+   "sentences": [
+    "യാത്രയിൽ വാഹനപ്പുറത്ത് സുന്നത്ത് നിസ്കാരം അനുവദനീയമാണ്; ഇബ്നു ഉമർ റദിയല്ലാഹു അൻഹുമാ അത് ചെയ്തത് കേവല റിപ്പോർട്ടിനെക്കാൾ ശക്തമാണ്.",
+    "അഞ്ച് നിസ്കാരങ്ങളായ നിർബന്ധ നിസ്കാരം നിർബന്ധിതാവസ്ഥയില്ലാതെ വാഹനപ്പുറത്ത് നിർവഹിക്കൽ അനുവദനീയമല്ല; പണ്ഡിതന്മാർ പറഞ്ഞു: ഖിബ്‌ലയെ അഭിമുഖീകരിക്കൽ നഷ്ടപ്പെടാതിരിക്കാൻ, കാരണം വാഹനത്തിലായിരിക്കെ അത് നഷ്ടപ്പെടും; എന്നാൽ ഭയമോ വെള്ളപ്പൊക്കമോ പോലുള്ള നിർബന്ധിതാവസ്ഥയിൽ;",
+    "അത് സാധുവാണ്, ഹദീസുകളിൽ സ്ഥിരപ്പെട്ടതുപോലെ.",
+    "വഴിയുടെ ദിശയാണ് ഖിബ്‌ലയ്ക്ക് പകരം; അതിനാൽ യാത്രയുടെ ആവശ്യത്തിനല്ലാതെ അതിൽ നിന്ന് തിരിയുകയില്ല.",
+    "ഇവിടെ ആംഗ്യം റുകൂഇനും സുജൂദ് ചെയ്യലിനും പകരം നിൽക്കുന്നു.",
+    "വിത്ർ നിർബന്ധമല്ല; കാരണം നബി ﷺ അത് വാഹനപ്പുറത്ത് നിസ്കരിച്ചു.",
+    "എന്തെങ്കിലും ആവശ്യമായി വരുമ്പോഴെല്ലാം അതിൽ എളുപ്പവും ലഘൂകരണവും കടന്നുവരുന്നു; അത്യുന്നതനായ അല്ലാഹു തന്റെ അടിമകൾക്ക് തുടർച്ചയായി നൽകുന്ന അനുഗ്രഹങ്ങളിൽ പെട്ടതാണ് ഇത്.",
+    "ഈ ശരീഅത്തിന്റെ ഉദാരതയും, അനുസരണത്തിന്റെ വഴികൾ എളുപ്പമാക്കി അവ വർധിപ്പിക്കാൻ അടിമകളെ പ്രോത്സാഹിപ്പിക്കലും; സ്തുതിയും ഔദാര്യവും അല്ലാഹുവിനാണ്."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "യാത്രയിൽ വാഹനപ്പുറത്ത് സുന്നത്ത് നിസ്കാരം അനുവദനീയമാണ്; ഇബ്നു ഉമർ റദിയല്ലാഹു അൻഹുമാ അത് ചെയ്തത് കേവല റിപ്പോർട്ടിനെക്കാൾ ശക്തമാണ്.",
+    "അഞ്ച് നിസ്കാരങ്ങളായ നിർബന്ധ നിസ്കാരം നിർബന്ധിതാവസ്ഥയില്ലാതെ വാഹനപ്പുറത്ത് നിർവഹിക്കൽ അനുവദനീയമല്ല; പണ്ഡിതന്മാർ പറഞ്ഞു: ഖിബ്‌ലയെ അഭിമുഖീകരിക്കൽ നഷ്ടപ്പെടാതിരിക്കാൻ, കാരണം വാഹനത്തിലായിരിക്കെ അത് നഷ്ടപ്പെടും; എന്നാൽ ഭയമോ വെള്ളപ്പൊക്കമോ പോലുള്ള നിർബന്ധിതാവസ്ഥയിൽ; അത് സാധുവാണ്, ഹദീസുകളിൽ സ്ഥിരപ്പെട്ടതുപോലെ.",
+    "വഴിയുടെ ദിശയാണ് ഖിബ്‌ലയ്ക്ക് പകരം; അതിനാൽ യാത്രയുടെ ആവശ്യത്തിനല്ലാതെ അതിൽ നിന്ന് തിരിയുകയില്ല.",
+    "ഇവിടെ ആംഗ്യം റുകൂഇനും സുജൂദ് ചെയ്യലിനും പകരം നിൽക്കുന്നു.",
+    "വിത്ർ നിർബന്ധമല്ല; കാരണം നബി ﷺ അത് വാഹനപ്പുറത്ത് നിസ്കരിച്ചു.",
+    "എന്തെങ്കിലും ആവശ്യമായി വരുമ്പോഴെല്ലാം അതിൽ എളുപ്പവും ലഘൂകരണവും കടന്നുവരുന്നു; അത്യുന്നതനായ അല്ലാഹു തന്റെ അടിമകൾക്ക് തുടർച്ചയായി നൽകുന്ന അനുഗ്രഹങ്ങളിൽ പെട്ടതാണ് ഇത്.",
+    "ഈ ശരീഅത്തിന്റെ ഉദാരതയും, അനുസരണത്തിന്റെ വഴികൾ എളുപ്പമാക്കി അവ വർധിപ്പിക്കാൻ അടിമകളെ പ്രോത്സാഹിപ്പിക്കലും; സ്തുതിയും ഔദാര്യവും അല്ലാഹുവിനാണ്."
+   ],
+   "backSentences": [
+    "The permissibility of the voluntary prayer while travelling on the mount; and Ibn Umar's doing it, may Allah be pleased with them both, is stronger than the mere narration.",
+    "It is not permissible to perform the obligatory prayer, which is the five prayers, on the mount without necessity; the scholars said: lest facing the qiblah be missed, for he misses that while riding; but in necessity, such as fear or a flood;",
+    "it is valid, as the hadiths have authentically established.",
+    "The direction of the road replaces the qiblah, so he does not turn away from it except for the need of travelling.",
+    "The gesture here takes the place of bowing and prostration.",
+    "The witr is not obligatory, since he, peace and blessings of Allah be upon him, prayed it on the mount.",
+    "Whenever something is needed, ease and facilitation enter it, and this is among the continuous kindnesses of Allah the Exalted to His servants.",
+    "The tolerance of this Sharia, and encouraging the servants to increase in acts of obedience by making their ways easy; and to Allah belong praise and favour."
+   ],
+   "backTranslation": "The permissibility of the voluntary prayer while travelling on the mount; and Ibn Umar's doing it, may Allah be pleased with them both, is stronger than the mere narration. It is not permissible to perform the obligatory prayer, which is the five prayers, on the mount without necessity; the scholars said: lest facing the qiblah be missed, for he misses that while riding; but in necessity, such as fear or a flood; it is valid, as the hadiths have authentically established. The direction of the road replaces the qiblah, so he does not turn away from it except for the need of travelling. The gesture here takes the place of bowing and prostration. The witr is not obligatory, since he, peace and blessings of Allah be upon him, prayed it on the mount. Whenever something is needed, ease and facilitation enter it, and this is among the continuous kindnesses of Allah the Exalted to His servants. The tolerance of this Sharia, and encouraging the servants to increase in acts of obedience by making their ways easy; and to Allah belong praise and favour.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.ruku",
+    "s.salah",
+    "s.saw",
+    "s.sujud",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3130:sharh",
+   "hadith": "3130",
+   "field": "sharh",
+   "ar": "يخبر سمرة بن جندب رضي الله عنه أنه كان صغير السن في زمن النبي صلى الله عليه وسلم ، وكان يحفظ بعض أقواله صلى الله عليه وسلم ، وما كان يمنعه من التحديث بها إلا أن هناك من هو أكبر منه سنا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3130",
+   "sentences": [
+    "സമുറ ബിൻ ജുൻദുബ് റദിയല്ലാഹു അൻഹു അറിയിക്കുന്നു: നബി ﷺ-യുടെ കാലത്ത് അദ്ദേഹം പ്രായം കുറഞ്ഞവനായിരുന്നു, നബി ﷺ-യുടെ ചില വാക്കുകൾ അദ്ദേഹം മനഃപാഠമാക്കിയിരുന്നു, തന്നെക്കാൾ പ്രായമുള്ളവർ അവിടെ ഉണ്ടായിരുന്നു എന്നതല്ലാതെ അവ ഉദ്ധരിക്കുന്നതിൽ നിന്ന് മറ്റൊന്നും അദ്ദേഹത്തെ തടഞ്ഞിരുന്നില്ല."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "സമുറ ബിൻ ജുൻദുബ് റദിയല്ലാഹു അൻഹു അറിയിക്കുന്നു: നബി ﷺ-യുടെ കാലത്ത് അദ്ദേഹം പ്രായം കുറഞ്ഞവനായിരുന്നു, നബി ﷺ-യുടെ ചില വാക്കുകൾ അദ്ദേഹം മനഃപാഠമാക്കിയിരുന്നു, തന്നെക്കാൾ പ്രായമുള്ളവർ അവിടെ ഉണ്ടായിരുന്നു എന്നതല്ലാതെ അവ ഉദ്ധരിക്കുന്നതിൽ നിന്ന് മറ്റൊന്നും അദ്ദേഹത്തെ തടഞ്ഞിരുന്നില്ല.",
+   "backSentences": [
+    "Samurah ibn Jundub, may Allah be pleased with him, tells that he was young in age in the time of the Prophet, peace and blessings of Allah be upon him, and he used to memorize some of his sayings, peace and blessings of Allah be upon him, and nothing kept him from narrating them except that there were those older than him in age."
+   ],
+   "backTranslation": "Samurah ibn Jundub, may Allah be pleased with him, tells that he was young in age in the time of the Prophet, peace and blessings of Allah be upon him, and he used to memorize some of his sayings, peace and blessings of Allah be upon him, and nothing kept him from narrating them except that there were those older than him in age.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3130:benefits",
+   "hadith": "3130",
+   "field": "benefits",
+   "ar": [
+    "جواز حضور الصبيان مجالس الكبار ومجالس العلم.",
+    "الغلام يَتَحَمَّل العلم في صِغَره.",
+    "معرفة صحابة رسول الله -صلى الله عليه وسلم- لشرف كبارهم؛ فهم يعلمون أنهم على خير ما دام العلم يأتيهم عن أكابرهم.",
+    "الأدب مع الكبار من أهل العلم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3130",
+   "sentences": [
+    "മുതിർന്നവരുടെ സദസ്സുകളിലും അറിവിന്റെ സദസ്സുകളിലും കുട്ടികൾ പങ്കെടുക്കൽ അനുവദനീയമാണ്.",
+    "ബാലൻ തന്റെ ചെറുപ്പത്തിൽ അറിവ് വഹിക്കുന്നു.",
+    "അല്ലാഹുവിന്റെ റസൂൽ ﷺ-യുടെ സ്വഹാബികൾ തങ്ങളിലെ മുതിർന്നവരുടെ ശ്രേഷ്ഠത മനസ്സിലാക്കിയിരുന്നു;",
+    "കാരണം മുതിർന്നവരിൽ നിന്ന് അറിവ് തങ്ങളിലേക്ക് വരുന്നിടത്തോളം തങ്ങൾ നന്മയിലാണെന്ന് അവർക്കറിയാമായിരുന്നു.",
+    "അറിവുള്ളവരിലെ മുതിർന്നവരോടുള്ള മര്യാദ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "text": [
+    "മുതിർന്നവരുടെ സദസ്സുകളിലും അറിവിന്റെ സദസ്സുകളിലും കുട്ടികൾ പങ്കെടുക്കൽ അനുവദനീയമാണ്.",
+    "ബാലൻ തന്റെ ചെറുപ്പത്തിൽ അറിവ് വഹിക്കുന്നു.",
+    "അല്ലാഹുവിന്റെ റസൂൽ ﷺ-യുടെ സ്വഹാബികൾ തങ്ങളിലെ മുതിർന്നവരുടെ ശ്രേഷ്ഠത മനസ്സിലാക്കിയിരുന്നു; കാരണം മുതിർന്നവരിൽ നിന്ന് അറിവ് തങ്ങളിലേക്ക് വരുന്നിടത്തോളം തങ്ങൾ നന്മയിലാണെന്ന് അവർക്കറിയാമായിരുന്നു.",
+    "അറിവുള്ളവരിലെ മുതിർന്നവരോടുള്ള മര്യാദ."
+   ],
+   "backSentences": [
+    "The permissibility of boys attending the gatherings of elders and the gatherings of knowledge.",
+    "The boy carries knowledge in his youth.",
+    "The Companions of the Messenger of Allah, peace and blessings of Allah be upon him, recognized the honour of their elders;",
+    "for they knew that they were upon good as long as knowledge came to them from their elders.",
+    "Good manners with the elders among the people of knowledge."
+   ],
+   "backTranslation": "The permissibility of boys attending the gatherings of elders and the gatherings of knowledge. The boy carries knowledge in his youth. The Companions of the Messenger of Allah, peace and blessings of Allah be upon him, recognized the honour of their elders; for they knew that they were upon good as long as knowledge came to them from their elders. Good manners with the elders among the people of knowledge.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3131:sharh",
+   "hadith": "3131",
+   "field": "sharh",
+   "ar": "رأى النبي صلى الله عليه وسلم في النوم أنه كان يَتَسَوَّك بسواك، فجاءه رجلان أحدهما أكبر من الآخر، فأراد أن يعطيه إلى الأصغر منهما، فقيل له: قدم الأكبر في الإعطاء، فأعطاه إلى الكبير منهما.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3131",
+   "sentences": [
+    "നബി ﷺ ഉറക്കത്തിൽ താൻ ഒരു മിസ്‌വാക് കൊണ്ട് പല്ല് തേക്കുന്നതായി കണ്ടു; അപ്പോൾ «رجلان أحدهما أكبر من الآخر» അദ്ദേഹത്തിന്റെ അടുക്കൽ വന്നു; അവരിൽ ഇളയവന് അത് നൽകാൻ അദ്ദേഹം ഉദ്ദേശിച്ചു; അപ്പോൾ അദ്ദേഹത്തോട് പറയപ്പെട്ടു: നൽകുന്നതിൽ മൂത്തവനെ മുന്തിക്കുക; അങ്ങനെ അവരിൽ മൂത്തവന് അദ്ദേഹം അത് നൽകി."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "നബി ﷺ ഉറക്കത്തിൽ താൻ ഒരു മിസ്‌വാക് കൊണ്ട് പല്ല് തേക്കുന്നതായി കണ്ടു; അപ്പോൾ «رجلان أحدهما أكبر من الآخر» അദ്ദേഹത്തിന്റെ അടുക്കൽ വന്നു; അവരിൽ ഇളയവന് അത് നൽകാൻ അദ്ദേഹം ഉദ്ദേശിച്ചു; അപ്പോൾ അദ്ദേഹത്തോട് പറയപ്പെട്ടു: നൽകുന്നതിൽ മൂത്തവനെ മുന്തിക്കുക; അങ്ങനെ അവരിൽ മൂത്തവന് അദ്ദേഹം അത് നൽകി.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, saw in sleep that he was cleaning his teeth with a siwak, and «رجلان أحدهما أكبر من الآخر» came to him, and he wanted to give it to the younger of them, so it was said to him: put the elder first in giving, so he gave it to the elder of them."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, saw in sleep that he was cleaning his teeth with a siwak, and «رجلان أحدهما أكبر من الآخر» came to him, and he wanted to give it to the younger of them, so it was said to him: put the elder first in giving, so he gave it to the elder of them.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "رجلان أحدهما أكبر من الآخر"
+   ],
+   "keptMore": [
+    {
+     "ar": "رجلان أحدهما أكبر من الآخر",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3131:benefits",
+   "hadith": "3131",
+   "field": "benefits",
+   "ar": [
+    "رؤيا الأنبياء حق؛ لأنها وحي معصوم؛ ولذلك ما يحدث فيها يدخل في التشريع.",
+    "استحباب استخدام السواك؛ لأنه سنة نبوية مؤكدة، وهو مطهرة للفم، مرضاة للرب، وبخاصة عند الوضوء والصلاة وقراءة القرآن.",
+    "أنَّ استعمال سواك الغير بإذنه غير مكروه، ويستحب غسله ثم استعماله.",
+    "فيه تقديم ذي السن في السواك، ويلتحق به الطعام والشراب والمشي والكلام.",
+    "يجوز اجتهاد رسول الله -صلى الله عليه وسلم- لكن لا يقر على خطأ بل يصوَّب مباشرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3131",
+   "sentences": [
+    "പ്രവാചകന്മാരുടെ സ്വപ്നം സത്യമാണ്;",
+    "കാരണം അത് സംരക്ഷിതമായ വഹ്‌യാണ്;",
+    "അതിനാൽ അതിൽ സംഭവിക്കുന്നത് ശരീഅത്തിൽ ഉൾപ്പെടുന്നു.",
+    "മിസ്‌വാക് ഉപയോഗിക്കൽ അഭികാമ്യമാണ്;",
+    "കാരണം അത് ഊന്നിപ്പറയപ്പെട്ട പ്രവാചകചര്യയാണ്; വായ ശുദ്ധീകരിക്കുന്നതും റബ്ബിന്റെ തൃപ്തി നേടിത്തരുന്നതുമാണ്; പ്രത്യേകിച്ച് വുദൂഅ്, നിസ്കാരം, ഖുർആൻ പാരായണം എന്നിവയുടെ സമയത്ത്.",
+    "മറ്റൊരാളുടെ മിസ്‌വാക് അയാളുടെ അനുവാദത്തോടെ ഉപയോഗിക്കൽ കറാഹത്തല്ല; കഴുകിയ ശേഷം ഉപയോഗിക്കൽ അഭികാമ്യമാണ്.",
+    "മിസ്‌വാകിൽ പ്രായമുള്ളവനെ മുന്തിക്കൽ ഇതിലുണ്ട്; ഭക്ഷണം, പാനീയം, നടത്തം, സംസാരം എന്നിവയും അതിനോട് ചേർക്കപ്പെടുന്നു.",
+    "അല്ലാഹുവിന്റെ റസൂൽ ﷺ-ക്ക് ഇജ്തിഹാദ് അനുവദനീയമാണ്; എന്നാൽ തെറ്റിൽ അദ്ദേഹത്തെ നിലനിർത്തുകയില്ല, മറിച്ച് ഉടനടി തിരുത്തപ്പെടും."
+   ],
+   "breaks": [
+    0,
+    3,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "പ്രവാചകന്മാരുടെ സ്വപ്നം സത്യമാണ്; കാരണം അത് സംരക്ഷിതമായ വഹ്‌യാണ്; അതിനാൽ അതിൽ സംഭവിക്കുന്നത് ശരീഅത്തിൽ ഉൾപ്പെടുന്നു.",
+    "മിസ്‌വാക് ഉപയോഗിക്കൽ അഭികാമ്യമാണ്; കാരണം അത് ഊന്നിപ്പറയപ്പെട്ട പ്രവാചകചര്യയാണ്; വായ ശുദ്ധീകരിക്കുന്നതും റബ്ബിന്റെ തൃപ്തി നേടിത്തരുന്നതുമാണ്; പ്രത്യേകിച്ച് വുദൂഅ്, നിസ്കാരം, ഖുർആൻ പാരായണം എന്നിവയുടെ സമയത്ത്.",
+    "മറ്റൊരാളുടെ മിസ്‌വാക് അയാളുടെ അനുവാദത്തോടെ ഉപയോഗിക്കൽ കറാഹത്തല്ല; കഴുകിയ ശേഷം ഉപയോഗിക്കൽ അഭികാമ്യമാണ്.",
+    "മിസ്‌വാകിൽ പ്രായമുള്ളവനെ മുന്തിക്കൽ ഇതിലുണ്ട്; ഭക്ഷണം, പാനീയം, നടത്തം, സംസാരം എന്നിവയും അതിനോട് ചേർക്കപ്പെടുന്നു.",
+    "അല്ലാഹുവിന്റെ റസൂൽ ﷺ-ക്ക് ഇജ്തിഹാദ് അനുവദനീയമാണ്; എന്നാൽ തെറ്റിൽ അദ്ദേഹത്തെ നിലനിർത്തുകയില്ല, മറിച്ച് ഉടനടി തിരുത്തപ്പെടും."
+   ],
+   "backSentences": [
+    "The dreams of the prophets are true;",
+    "because they are protected revelation;",
+    "and therefore what happens in them enters into legislation.",
+    "The recommendation of using the siwak;",
+    "because it is an emphasized prophetic Sunnah, and it purifies the mouth and pleases the Lord, especially at ablution, prayer and reciting the Quran.",
+    "Using another's siwak with his permission is not disliked, and it is recommended to wash it and then use it.",
+    "In it is putting the elder first with the siwak, and food, drink, walking and speaking are joined to it.",
+    "Ijtihad is permissible for the Messenger of Allah, peace and blessings of Allah be upon him, but he is not left upon an error; rather he is corrected at once."
+   ],
+   "backTranslation": "The dreams of the prophets are true; because they are protected revelation; and therefore what happens in them enters into legislation. The recommendation of using the siwak; because it is an emphasized prophetic Sunnah, and it purifies the mouth and pleases the Lord, especially at ablution, prayer and reciting the Quran. Using another's siwak with his permission is not disliked, and it is recommended to wash it and then use it. In it is putting the elder first with the siwak, and food, drink, walking and speaking are joined to it. Ijtihad is permissible for the Messenger of Allah, peace and blessings of Allah be upon him, but he is not left upon an error; rather he is corrected at once.",
+   "glossaryTerms": [
+    "s.quran",
+    "s.rasul",
+    "s.salah",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
