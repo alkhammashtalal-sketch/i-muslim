@@ -12922,6 +12922,160 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3850:sharh",
+   "hadith": "3850",
+   "field": "sharh",
+   "ar": "لو كنت أملك من المال مقدار جبل أحد من الذهب الخالص لأنفقته كله في سبيل الله، ولم أبق منه إلا الشيء الذي أحتاج إليه في قضاء الحقوق، وتسديد الديون التي عليّ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3850",
+   "sentences": [
+    "د نبي صلی الله علیه وسلم د خبرې معنا: که زما سره د اُحد غره په اندازه خالص سره زر مال وای، نو ټول به مې د الله په لاره کې لګولي وای، او له هغه به مې پرته له هغه څه چې د حقونو د ادا کولو او پر ما د پورونو د تادیې لپاره ورته اړتیا لرم، هېڅ نه وای پاتې کړي."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "د نبي صلی الله علیه وسلم د خبرې معنا: که زما سره د اُحد غره په اندازه خالص سره زر مال وای، نو ټول به مې د الله په لاره کې لګولي وای، او له هغه به مې پرته له هغه څه چې د حقونو د ادا کولو او پر ما د پورونو د تادیې لپاره ورته اړتیا لرم، هېڅ نه وای پاتې کړي.",
+   "backSentences": [
+    "The meaning of the words of the Prophet, peace and blessings of Allah be upon him: if I had wealth of pure gold the size of Mount Uhud, I would spend all of it in the path of Allah, and I would keep nothing of it except what I need to fulfil rights and to pay the debts upon me."
+   ],
+   "backTranslation": "The meaning of the words of the Prophet, peace and blessings of Allah be upon him: if I had wealth of pure gold the size of Mount Uhud, I would spend all of it in the path of Allah, and I would keep nothing of it except what I need to fulfil rights and to pay the debts upon me.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3852:sharh",
+   "hadith": "3852",
+   "field": "sharh",
+   "ar": "بين النبي صلى الله عليه وسلم أن حقيقة الغِنى ليس بكثرة المال، وإنما الغِنى الحقيقي غِنى النفس، فإذا استغنى المرء بما أوتي وقنِع به ورضي ولم يحرص على الازدياد ولا يلحَّ في الطلب، كان من أغنى الناس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3852",
+   "sentences": [
+    "نبي صلی الله علیه وسلم بیان کړه چې د بډایۍ حقیقت د مال په زیاتوالي نه دی، بلکې رښتینې بډایي د نفس بډایي ده، نو کله چې انسان په هغه څه بسنه وکړي چې ورکړل شوي، پرې قناعت وکړي او راضي شي، او په زیاتولو حرص ونه کړي او په غوښتنه کې ټینګار ونه کړي، نو د خلکو له ټولو بډایو څخه به وي."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي صلی الله علیه وسلم بیان کړه چې د بډایۍ حقیقت د مال په زیاتوالي نه دی، بلکې رښتینې بډایي د نفس بډایي ده، نو کله چې انسان په هغه څه بسنه وکړي چې ورکړل شوي، پرې قناعت وکړي او راضي شي، او په زیاتولو حرص ونه کړي او په غوښتنه کې ټینګار ونه کړي، نو د خلکو له ټولو بډایو څخه به وي.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, made clear that the reality of richness is not in much wealth, but true richness is the richness of the soul; when a person makes do with what he was given, is content and pleased with it, does not crave increase and does not insist in asking, he will be the richest of people."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, made clear that the reality of richness is not in much wealth, but true richness is the richness of the soul; when a person makes do with what he was given, is content and pleased with it, does not crave increase and does not insist in asking, he will be the richest of people.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3852:benefits",
+   "hadith": "3852",
+   "field": "benefits",
+   "ar": [
+    "فيه بيان حقيقة الغنى.",
+    "الحث على الرضا بما قسمه الله تعالى، وعدم الحرص على الازدياد لغير حاجة والتطلع لما في أيدي الآخرين.",
+    "الغنى النافع الممدوح هو غنى النفس؛ لأنها إذا استغنت عما في أيدي الناس وقنعت بما قسمه الله لها كفت عن المطامع، وحفزت صاحبها إلى معالي الأمور ومكارم الأخلاق."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3852",
+   "sentences": [
+    "په دې کې د بډایۍ د حقیقت بیان دی.",
+    "په هغه څه راضي کېدو ته هڅونه چې الله تعالی وېشلي، او پرته له اړتیا په زیاتولو حرص نه کول او د نورو په لاسونو کې څه ته نه کتل.",
+    "ګټوره او ستایل شوې بډایي د نفس بډایي ده؛",
+    "ځکه چې نفس کله د خلکو له لاسونو څخه بې نیازه شي او په هغه څه قناعت وکړي چې الله ورته وېشلي، له طمعو څخه ډډه کوي، او خپل خاوند لوړو چارو او غوره اخلاقو ته هڅوي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "په دې کې د بډایۍ د حقیقت بیان دی.",
+    "په هغه څه راضي کېدو ته هڅونه چې الله تعالی وېشلي، او پرته له اړتیا په زیاتولو حرص نه کول او د نورو په لاسونو کې څه ته نه کتل.",
+    "ګټوره او ستایل شوې بډایي د نفس بډایي ده؛ ځکه چې نفس کله د خلکو له لاسونو څخه بې نیازه شي او په هغه څه قناعت وکړي چې الله ورته وېشلي، له طمعو څخه ډډه کوي، او خپل خاوند لوړو چارو او غوره اخلاقو ته هڅوي."
+   ],
+   "backSentences": [
+    "In it is the explanation of the reality of richness.",
+    "Urging contentment with what Allah the Exalted apportioned, not craving increase without need, and not looking to what is in the hands of others.",
+    "The beneficial and praised richness is the richness of the soul;",
+    "because when the soul is free of need for what is in people's hands and content with what Allah apportioned it, it refrains from greed and spurs its owner to lofty matters and noble character."
+   ],
+   "backTranslation": "In it is the explanation of the reality of richness. Urging contentment with what Allah the Exalted apportioned, not craving increase without need, and not looking to what is in the hands of others. The beneficial and praised richness is the richness of the soul; because when the soul is free of need for what is in people's hands and content with what Allah apportioned it, it refrains from greed and spurs its owner to lofty matters and noble character.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3853:benefits",
+   "hadith": "3853",
+   "field": "benefits",
+   "ar": [
+    "الكذب حرام من حيث الأصل، وإنما أبيح على سبيل الترخيص في هذه الأمور الثلاثة، لعظم المصلحة المترتبة على ذلك.",
+    "جواز الكذب لأجل الإصلاح بين المسلمين المتخاصمين.",
+    "جواز الكذب في حال الحرب ومخادعة العدو.",
+    "جواز إخبار الرجل زوجته بخلاف ما في قلبه تجاهها، وكذا العكس.",
+    "جواز التورية والمعاريض في الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3853",
+   "sentences": [
+    "دروغ په اصل کې حرام دي، او یوازې په دې درېیو چارو کې د رخصت په توګه روا شوي، د هغې لویې ګټې له امله چې پرې مرتبېږي.",
+    "د شخړه کوونکو مسلمانانو ترمنځ د روغې جوړې لپاره د دروغو جواز.",
+    "د جګړې په حال کې او د دښمن په غولولو کې د دروغو جواز.",
+    "د دې جواز چې مېړه خپلې مېرمنې ته د هغې په اړه د خپل زړه خلاف خبر ورکړي، او همداسې برعکس.",
+    "په خبرو کې د توریې او اشارو د کارولو جواز."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "دروغ په اصل کې حرام دي، او یوازې په دې درېیو چارو کې د رخصت په توګه روا شوي، د هغې لویې ګټې له امله چې پرې مرتبېږي.",
+    "د شخړه کوونکو مسلمانانو ترمنځ د روغې جوړې لپاره د دروغو جواز.",
+    "د جګړې په حال کې او د دښمن په غولولو کې د دروغو جواز.",
+    "د دې جواز چې مېړه خپلې مېرمنې ته د هغې په اړه د خپل زړه خلاف خبر ورکړي، او همداسې برعکس.",
+    "په خبرو کې د توریې او اشارو د کارولو جواز."
+   ],
+   "backSentences": [
+    "Lying is forbidden in principle; it was allowed only as a concession in these three matters, because of the great benefit that rests on them.",
+    "The permissibility of lying to make peace between quarrelling Muslims.",
+    "The permissibility of lying in time of war and in deceiving the enemy.",
+    "The permissibility of a husband telling his wife the opposite of what is in his heart about her, and the wife likewise.",
+    "The permissibility of using words with a double meaning and hints in speech."
+   ],
+   "backTranslation": "Lying is forbidden in principle; it was allowed only as a concession in these three matters, because of the great benefit that rests on them. The permissibility of lying to make peace between quarrelling Muslims. The permissibility of lying in time of war and in deceiving the enemy. The permissibility of a husband telling his wife the opposite of what is in his heart about her, and the wife likewise. The permissibility of using words with a double meaning and hints in speech.",
+   "glossaryTerms": [
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -13484,6 +13638,14 @@
   {
    "id": "3729:sharh",
    "reason": "Sentence 6 quotes «وفي الحديث الآخر: إني لأعطي الرجل وغيره أحب إليَّ منه، خَشية أن يكب في النار على وجهه» (رواه مسلم), another hadith (Sa'd's) in no HadeethEnc Arabic text of our data; the checker reads it as this hadith's words (it shares «إني لأعطي الرجل»), but it is another hadith with no number here; translating around it or keeping it as this hadith's words would misattribute it (CLAUDE.md §1); decision 37: left out. For the coordinator: ha kept this row in opus5 (keptArabic). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3850:benefits",
+   "reason": "Benefit 4 gives, unquoted, «فقد كان ينفق إنفاق من لا يخشى الفقر», the words of HadeethEnc 3885 («فإن محمدا يعطي عطاء من لا يخشى الفقر») with one word changed; the checker gives no note (under its run threshold), and no tool keeps another hadith it did not find (the blind spot of 3703:benefits, left out in yo and ta in opus7 for the same words; ta and yo left this row out in opus8): translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3853:sharh",
+   "reason": "Sentence 2 quotes in round brackets, after «لقوله صلى الله عليه وسلم», «إياكم والكذب، فإن الكذب يهدي إلى الفجور …» (رواه مسلم), a hadith that stands in no HadeethEnc Arabic text in our data other than this explanation; the checker printed no note on it (the round-bracket blind spot noted in hadith-opus4): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus4) and ta (opus8). Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
