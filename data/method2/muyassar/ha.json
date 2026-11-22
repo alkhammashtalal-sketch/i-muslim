@@ -151,6 +151,215 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:7",
+   "ar": "فلَنقُصَّنَّ على الخلق كلهم ما عملوا بعلم منا لأعمالهم في الدنيا فيما أمرناهم به، وما نهيناهم عنه، وما كنا غائبين عنهم في حال من الأحوال.",
+   "sentences": [
+    "Sa'an nan lalle Munã bai wa dukkan halitta lãbãrin abin da suka aikata, da sani daga gare Mu ga ayyukansu a dũniya a cikin abin da Muka umurce su da shi, da abin da Muka hana su, kuma ba Mu kasance mãsu fakowa daga gare su ba a cikin wani hali daga halaye."
+   ],
+   "text": "Sa'an nan lalle Munã bai wa dukkan halitta lãbãrin abin da suka aikata, da sani daga gare Mu ga ayyukansu a dũniya a cikin abin da Muka umurce su da shi, da abin da Muka hana su, kuma ba Mu kasance mãsu fakowa daga gare su ba a cikin wani hali daga halaye.",
+   "backSentences": [
+    "Then We will surely tell all the creatures the account of what they did, with knowledge from Us of their deeds in the world in what We commanded them and what We forbade them, and We were not absent from them in any state of the states."
+   ],
+   "backTranslation": "Then We will surely tell all the creatures the account of what they did, with knowledge from Us of their deeds in the world in what We commanded them and what We forbade them, and We were not absent from them in any state of the states.",
+   "glossaryTerms": [
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:8",
+   "ar": "ووزن أعمال الناس يوم القيامة يكون بميزان حقيقي بالعدل والقسط الذي لا ظلم فيه، فمن ثقلت موازين أعماله -لكثرة حسناته- فأولئك هم الفائزون.",
+   "sentences": [
+    "Kuma auna ayyukan mutãne a Rãnar Ƙiyãma yanã kasancẽwa ne da sikẽli na haƙĩƙa, da ãdalci da daidaitawa wanda bãbu zãlunci a cikinsa; to, wanda sikẽlan ayyukansa suka yi nauyi – sabõda yawan kyawawan ayyukansa –, to, waɗannan sũ ne mãsu rabo."
+   ],
+   "text": "Kuma auna ayyukan mutãne a Rãnar Ƙiyãma yanã kasancẽwa ne da sikẽli na haƙĩƙa, da ãdalci da daidaitawa wanda bãbu zãlunci a cikinsa; to, wanda sikẽlan ayyukansa suka yi nauyi – sabõda yawan kyawawan ayyukansa –, to, waɗannan sũ ne mãsu rabo.",
+   "backSentences": [
+    "And the weighing of people's deeds on the Day of Resurrection will be with a real balance, with justice and fairness in which there is no wrong; so whoever's scales of deeds are heavy – because of the great number of his good deeds –, those are the ones who win."
+   ],
+   "backTranslation": "And the weighing of people's deeds on the Day of Resurrection will be with a real balance, with justice and fairness in which there is no wrong; so whoever's scales of deeds are heavy – because of the great number of his good deeds –, those are the ones who win.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:9",
+   "ar": "ومن خَفَّتْ موازين أعماله -لكثرة سيئاته- فأولئك هم الذين أضاعوا حظَّهم من رضوان الله تعالى، بسبب تجاوزهم الحد بجحد آيات الله تعالى وعدم الانقياد لها.",
+   "sentences": [
+    "Kuma wanda sikẽlan ayyukansa suka yi sauƙi – sabõda yawan mũnanan ayyukansa –, to, waɗannan sũ ne waɗanda suka yi hasãrar rabonsu daga yardar Allah – Maɗaukaki –, sabõda ƙetare iyakarsu da musun ãyõyin Allah – Maɗaukaki – da rashin sallamawa gare su."
+   ],
+   "text": "Kuma wanda sikẽlan ayyukansa suka yi sauƙi – sabõda yawan mũnanan ayyukansa –, to, waɗannan sũ ne waɗanda suka yi hasãrar rabonsu daga yardar Allah – Maɗaukaki –, sabõda ƙetare iyakarsu da musun ãyõyin Allah – Maɗaukaki – da rashin sallamawa gare su.",
+   "backSentences": [
+    "And whoever's scales of deeds are light – because of the great number of his evil deeds –, those are the ones who lost their share of the good pleasure of Allah – the Exalted –, because of their overstepping the bound by denying the signs of Allah – the Exalted – and not submitting to them."
+   ],
+   "backTranslation": "And whoever's scales of deeds are light – because of the great number of his evil deeds –, those are the ones who lost their share of the good pleasure of Allah – the Exalted –, because of their overstepping the bound by denying the signs of Allah – the Exalted – and not submitting to them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:10",
+   "ar": "ولقد مكَّنَّا لكم -أيها الناس- في الأرض، وجعلناها قرارًا لكم، وجعلنا لكم فيها ما تعيشون به من مطاعم ومشارب، ومع ذلك فشكركم لنعم الله قليل.",
+   "sentences": [
+    "Kuma lalle haƙĩƙa Mun tabbatar da ku – ya ku mutãne – a cikin ƙasa, kuma Muka sanya ta matabbata gare ku, kuma Muka sanya muku a cikinta abin da kuke rãyuwa da shi na abinci da abin sha, kuma tãre da haka gõdiyarku ga ni'imõmin Allah kaɗan ce."
+   ],
+   "text": "Kuma lalle haƙĩƙa Mun tabbatar da ku – ya ku mutãne – a cikin ƙasa, kuma Muka sanya ta matabbata gare ku, kuma Muka sanya muku a cikinta abin da kuke rãyuwa da shi na abinci da abin sha, kuma tãre da haka gõdiyarku ga ni'imõmin Allah kaɗan ce.",
+   "backSentences": [
+    "And indeed We established you – O people – in the land, and made it a place of settling for you, and made for you in it what you live by of food and drink, and with that your thanks for the favours of Allah is little."
+   ],
+   "backTranslation": "And indeed We established you – O people – in the land, and made it a place of settling for you, and made for you in it what you live by of food and drink, and with that your thanks for the favours of Allah is little.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:12",
+   "ar": "قال تعالى منكرًا على إبليس تَرْكَ السجود: ما منعك ألا تسجد إذ أمرتك؟ فقال إبليس: أنا أفضل منه خلقًا؛ لأني مخلوق من نار، وهو مخلوق من طين. فرأى أن النار أشرف من الطين.",
+   "sentences": [
+    "Allah – Maɗaukaki – Ya ce, yanã mai zargin Ibilĩsa a kan barin sujada: “Mẽne ne ya hana ka, ba ka yi sujada ba, alõkacin da Na umurce ka?” [Sũrar Al-A'raf 7:12, ma'anar Alƙur'ãni ta Gummi]",
+    "Sai Ibilĩsa ya ce: Nĩ ne mafĩfĩci daga gare shi a halitta;",
+    "sabõda an halitta ni daga wuta, shi kuwa an halitta shi daga lãka.",
+    "Sai ya ga cewa wuta ta fi lãka daraja."
+   ],
+   "text": "Allah – Maɗaukaki – Ya ce, yanã mai zargin Ibilĩsa a kan barin sujada: “Mẽne ne ya hana ka, ba ka yi sujada ba, alõkacin da Na umurce ka?” [Sũrar Al-A'raf 7:12, ma'anar Alƙur'ãni ta Gummi] Sai Ibilĩsa ya ce: Nĩ ne mafĩfĩci daga gare shi a halitta; sabõda an halitta ni daga wuta, shi kuwa an halitta shi daga lãka. Sai ya ga cewa wuta ta fi lãka daraja.",
+   "backSentences": [
+    "Allah – the Exalted – said, reproaching Iblis for leaving off the prostration: \"What held you back, that you did not prostrate, at the time I ordered you?\" [7:12, translation of the meanings by Gummi]",
+    "So Iblis said: I am better than him in creation;",
+    "because I was created from fire, while he was created from clay.",
+    "So he held that fire is higher in rank than clay."
+   ],
+   "backTranslation": "Allah – the Exalted – said, reproaching Iblis for leaving off the prostration: \"What held you back, that you did not prostrate, at the time I ordered you?\" [7:12, translation of the meanings by Gummi] So Iblis said: I am better than him in creation; because I was created from fire, while he was created from clay. So he held that fire is higher in rank than clay.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:12",
+     "sura": 7,
+     "aya": 12,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Mẽne ne ya hana ka, ba ka yi sujada ba, alõkacin da Na umurce ka?",
+     "ar": "مَا مَنَعَكَ أَلَّا تَسْجُدَ إِذْ أَمَرْتُكَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:13",
+   "ar": "قال الله لإبليس: فاهبط من الجنة، فما يصح لك أن تتكبر فيها، فاخرج من الجنة، إنك من الذليلين الحقيرين.",
+   "sentences": [
+    "Allah Ya ce wa Ibilĩsa: To, ka sauka daga Aljanna, dõmin bai dace ba “a gare ka ga ka yi girman kai a cikinta” [Sũrar Al-A'raf 7:13, ma'anar Alƙur'ãni ta Gummi]; “Sai ka fita” [Sũrar Al-A'raf 7:13, ma'anar Alƙur'ãni ta Gummi] daga Aljanna, “Lalle ne kanã daga mãsu ƙasƙanci” [Sũrar Al-A'raf 7:13, ma'anar Alƙur'ãni ta Gummi], wulãkantattu."
+   ],
+   "text": "Allah Ya ce wa Ibilĩsa: To, ka sauka daga Aljanna, dõmin bai dace ba “a gare ka ga ka yi girman kai a cikinta” [Sũrar Al-A'raf 7:13, ma'anar Alƙur'ãni ta Gummi]; “Sai ka fita” [Sũrar Al-A'raf 7:13, ma'anar Alƙur'ãni ta Gummi] daga Aljanna, “Lalle ne kanã daga mãsu ƙasƙanci” [Sũrar Al-A'raf 7:13, ma'anar Alƙur'ãni ta Gummi], wulãkantattu.",
+   "backSentences": [
+    "Allah said to Iblis: Then go down from the Garden, for it is not fitting \"for you that you should be proud in it\" [7:13, translation of the meanings by Gummi]; \"so go out\" [7:13, translation of the meanings by Gummi] of the Garden, \"surely you are among those of lowliness\" [7:13, translation of the meanings by Gummi], the despised."
+   ],
+   "backTranslation": "Allah said to Iblis: Then go down from the Garden, for it is not fitting \"for you that you should be proud in it\" [7:13, translation of the meanings by Gummi]; \"so go out\" [7:13, translation of the meanings by Gummi] of the Garden, \"surely you are among those of lowliness\" [7:13, translation of the meanings by Gummi], the despised.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:13",
+     "sura": 7,
+     "aya": 13,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "a gare ka ga ka yi girman kai a cikinta",
+     "ar": "لَكَ أَن تَتَكَبَّرَ فِيهَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "7:13",
+     "sura": 7,
+     "aya": 13,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai ka fita",
+     "ar": "فَاخْرُجْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "7:13",
+     "sura": 7,
+     "aya": 13,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne kanã daga mãsu ƙasƙanci",
+     "ar": "إِنَّكَ مِنَ الصَّاغِرِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:16",
+   "ar": "قال إبليس لعنه الله: فبسبب ما أضللتني لأجتهدنَّ في إغواء بني آدم عن طريقك القويم، ولأصدَّنَّهم عن الإسلام الذي فطرتهم عليه.",
+   "sentences": [
+    "Ibilĩsa – Allah Ya la'ane shi – ya ce: To, sabõda abin da Ka ɓatar da ni, lalle zan yi ƙoƙari a cikin ɓatar da ɗiyan Ãdam daga tafarkinKa madaidaici, kuma lalle zan kange su daga Musulunci wanda Ka halitta su a kansa."
+   ],
+   "text": "Ibilĩsa – Allah Ya la'ane shi – ya ce: To, sabõda abin da Ka ɓatar da ni, lalle zan yi ƙoƙari a cikin ɓatar da ɗiyan Ãdam daga tafarkinKa madaidaici, kuma lalle zan kange su daga Musulunci wanda Ka halitta su a kansa.",
+   "backSentences": [
+    "Iblis – may Allah curse him – said: Then, because You have led me astray, I will surely strive in leading the children of Adam astray from Your straight path, and I will surely bar them from Islam, upon which You created them."
+   ],
+   "backTranslation": "Iblis – may Allah curse him – said: Then, because You have led me astray, I will surely strive in leading the children of Adam astray from Your straight path, and I will surely bar them from Islam, upon which You created them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:17",
+   "ar": "ثم لآتينَّهم من جميع الجهات والجوانب، فأصدهم عن الحق، وأُحسِّن لهم الباطل، وأرغبهم في الدنيا، وأشككهم في الآخرة، ولا تجد أكثر بني آدم شاكرين لك نعمتك.",
+   "sentences": [
+    "Sa'an nan lalle zan je musu daga dukkan ɓangarori da gefuna, sai in kange su daga gaskiya, kuma in ƙawãta musu ƙarya, kuma in kwaɗaitar da su a cikin dũniya, kuma in sanya musu shakka a cikin Lãhira, kuma bã zã ka sãmi mafi yawan ɗiyan Ãdam mãsu gõdiya gare Ka a kan ni'imarKa ba."
+   ],
+   "text": "Sa'an nan lalle zan je musu daga dukkan ɓangarori da gefuna, sai in kange su daga gaskiya, kuma in ƙawãta musu ƙarya, kuma in kwaɗaitar da su a cikin dũniya, kuma in sanya musu shakka a cikin Lãhira, kuma bã zã ka sãmi mafi yawan ɗiyan Ãdam mãsu gõdiya gare Ka a kan ni'imarKa ba.",
+   "backSentences": [
+    "Then I will surely come to them from all sides and flanks, and bar them from the truth, and make falsehood fair-seeming to them, and make them covet the world, and put doubt in them about the Hereafter, and You will not find most of the children of Adam thankful to You for Your favour."
+   ],
+   "backTranslation": "Then I will surely come to them from all sides and flanks, and bar them from the truth, and make falsehood fair-seeming to them, and make them covet the world, and put doubt in them about the Hereafter, and You will not find most of the children of Adam thankful to You for Your favour.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:8:2",
    "ar": "إنما المؤمنون بالله حقًا هم الذين إذا ذُكِر الله فزعت قلوبهم، وإذا تليت عليهم آيات القرآن زادتهم إيمانًا مع إيمانهم، لتدبرهم لمعانيه وعلى الله تعالى يتوكلون، فلا يرجون غيره، ولا يرهبون سواه.",
    "sentences": [
