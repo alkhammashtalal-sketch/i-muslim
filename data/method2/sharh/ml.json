@@ -13617,6 +13617,337 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3885:benefits",
+   "hadith": "3885",
+   "field": "benefits",
+   "ar": [
+    "جواز سؤال الإمام.",
+    "مزيد كرم رسول الله -صلى الله عليه وسلم- وحسن خلقه، وأنه لا يرد سائلاً وأن عطاءه كان عطاء من لا يخشى فقراً، ولا يحرص على دنيا ثقة بالله -سبحانه وتعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3885",
+   "sentences": [
+    "ഭരണാധികാരിയോട് ചോദിക്കൽ അനുവദനീയമാണ്.",
+    "റസൂലുല്ലാഹ് ﷺ യുടെ അതിരറ്റ ഉദാരതയും സൽസ്വഭാവവും; ചോദിക്കുന്ന ആരെയും അദ്ദേഹം മടക്കിയിരുന്നില്ല എന്നതും അദ്ദേഹത്തിന്റെ ദാനം «عطاء من لا يخشى فقراً» ആയിരുന്നു എന്നതും, പരിശുദ്ധനായ, അത്യുന്നതനായ അല്ലാഹുവിലുള്ള ഭരമേൽപനത്താൽ ഇഹലോകത്തോട് ആർത്തി കാണിച്ചിരുന്നില്ല എന്നതും."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "ഭരണാധികാരിയോട് ചോദിക്കൽ അനുവദനീയമാണ്.",
+    "റസൂലുല്ലാഹ് ﷺ യുടെ അതിരറ്റ ഉദാരതയും സൽസ്വഭാവവും; ചോദിക്കുന്ന ആരെയും അദ്ദേഹം മടക്കിയിരുന്നില്ല എന്നതും അദ്ദേഹത്തിന്റെ ദാനം «عطاء من لا يخشى فقراً» ആയിരുന്നു എന്നതും, പരിശുദ്ധനായ, അത്യുന്നതനായ അല്ലാഹുവിലുള്ള ഭരമേൽപനത്താൽ ഇഹലോകത്തോട് ആർത്തി കാണിച്ചിരുന്നില്ല എന്നതും."
+   ],
+   "backSentences": [
+    "The permissibility of asking the leader.",
+    "The abundant generosity of the Messenger of Allah, peace and blessings of Allah be upon him, and his good character; that he did not turn away anyone who asked, and that his giving was «عطاء من لا يخشى فقراً», and that out of reliance on Allah, the Holy, the Exalted, he showed no greed for this world."
+   ],
+   "backTranslation": "The permissibility of asking the leader. The abundant generosity of the Messenger of Allah, peace and blessings of Allah be upon him, and his good character; that he did not turn away anyone who asked, and that his giving was «عطاء من لا يخشى فقراً», and that out of reliance on Allah, the Holy, the Exalted, he showed no greed for this world.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.rasul",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "عطاء من لا يخشى فقراً"
+   ],
+   "keptMore": [
+    {
+     "ar": "عطاء من لا يخشى فقراً",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3908:sharh",
+   "hadith": "3908",
+   "field": "sharh",
+   "ar": "هذا الحديث فيه الجمع بين الرجاء والخوف، وأن المؤمن لو علم ما أعده الله من العقوبة سواء في الدنيا أو في الآخرة، وسواء كانت العقوبة للكفار أم للعصاة فإن هذا سيجعله يخاف ويحذر ولا يتوانى في عمل الصالحات ولا يتساهل في الوقوع في المحرمات خوفًا من عقوبة الله تعالى ، ولو اقتصر علمه على العقوبة ولم يعرف رحمة الله لكان سببًا في قنوطه مع كونه مؤمنًا، وفي المقابل لو علم الكافر ما أعده الله من النعيم والثواب للمؤمنين لطمع في رحمة الله، ولو اقتصر علم المؤمن على هذه الرحمة لما قنط من رحمته، لكن عليه أن يجمع بين الرجاء والخوف، قال تعالى : (نبئ عبادي أني أنا الغفور الرحيم، وأن عذابي هو العذاب الأليم).",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3908",
+   "sentences": [
+    "ഈ ഹദീസിൽ പ്രതീക്ഷയും ഭയവും ഒരുമിച്ചുചേർക്കലുണ്ട്: അല്ലാഹു ഒരുക്കിവെച്ച ശിക്ഷ, അത് ഇഹലോകത്തായാലും പരലോകത്തായാലും, അവിശ്വാസികൾക്കുള്ളതായാലും പാപികൾക്കുള്ളതായാലും, ഒരു വിശ്വാസി അറിഞ്ഞിരുന്നെങ്കിൽ, അത്യുന്നതനായ അല്ലാഹുവിന്റെ ശിക്ഷയെ ഭയന്ന്, ഭയപ്പെടാനും സൂക്ഷ്മത പാലിക്കാനും സൽകർമങ്ങൾ ചെയ്യുന്നതിൽ അലസത കാണിക്കാതിരിക്കാനും നിഷിദ്ധങ്ങളിൽ വീഴുന്നതിൽ ഉദാസീനത കാണിക്കാതിരിക്കാനും അത് അവനെ പ്രേരിപ്പിക്കും; അവന്റെ അറിവ് ശിക്ഷയിൽ മാത്രം പരിമിതമാവുകയും അല്ലാഹുവിന്റെ കാരുണ്യം അറിയാതിരിക്കുകയും ചെയ്താൽ, അവൻ വിശ്വാസിയായിരിക്കെത്തന്നെ അവന്റെ നിരാശയ്ക്ക് അത് കാരണമാകുമായിരുന്നു; മറുവശത്ത്, «لو علم الكافر» വിശ്വാസികൾക്കായി അല്ലാഹു ഒരുക്കിവെച്ച അനുഗ്രഹം, പ്രതിഫലം എന്നിവ, അവൻ അല്ലാഹുവിന്റെ കാരുണ്യത്തിൽ ആശവെക്കുമായിരുന്നു; വിശ്വാസിയുടെ അറിവ് ഈ കാരുണ്യത്തിൽ മാത്രം പരിമിതമായാൽ അവന്റെ കാരുണ്യത്തെക്കുറിച്ച് അവൻ നിരാശനാകുമായിരുന്നില്ല; എന്നാൽ പ്രതീക്ഷയും ഭയവും അവൻ ഒരുമിച്ചുചേർക്കണം; അത്യുന്നതനായ അല്ലാഹു പറഞ്ഞു: (\"(നബിയേ,) ഞാന്‍ ഏറെ പൊറുക്കുന്നവനും കരുണ ചൊരിയുന്നവനുമാണ് എന്ന് എന്‍റെ ദാസന്‍മാരെ വിവരമറിയിക്കുക.\" \"എന്‍റെ ശിക്ഷ തന്നെയാണ് വേദനയേറിയ ശിക്ഷ എന്നും (വിവരമറിയിക്കുക.)\") [15:49-50]."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ഈ ഹദീസിൽ പ്രതീക്ഷയും ഭയവും ഒരുമിച്ചുചേർക്കലുണ്ട്: അല്ലാഹു ഒരുക്കിവെച്ച ശിക്ഷ, അത് ഇഹലോകത്തായാലും പരലോകത്തായാലും, അവിശ്വാസികൾക്കുള്ളതായാലും പാപികൾക്കുള്ളതായാലും, ഒരു വിശ്വാസി അറിഞ്ഞിരുന്നെങ്കിൽ, അത്യുന്നതനായ അല്ലാഹുവിന്റെ ശിക്ഷയെ ഭയന്ന്, ഭയപ്പെടാനും സൂക്ഷ്മത പാലിക്കാനും സൽകർമങ്ങൾ ചെയ്യുന്നതിൽ അലസത കാണിക്കാതിരിക്കാനും നിഷിദ്ധങ്ങളിൽ വീഴുന്നതിൽ ഉദാസീനത കാണിക്കാതിരിക്കാനും അത് അവനെ പ്രേരിപ്പിക്കും; അവന്റെ അറിവ് ശിക്ഷയിൽ മാത്രം പരിമിതമാവുകയും അല്ലാഹുവിന്റെ കാരുണ്യം അറിയാതിരിക്കുകയും ചെയ്താൽ, അവൻ വിശ്വാസിയായിരിക്കെത്തന്നെ അവന്റെ നിരാശയ്ക്ക് അത് കാരണമാകുമായിരുന്നു; മറുവശത്ത്, «لو علم الكافر» വിശ്വാസികൾക്കായി അല്ലാഹു ഒരുക്കിവെച്ച അനുഗ്രഹം, പ്രതിഫലം എന്നിവ, അവൻ അല്ലാഹുവിന്റെ കാരുണ്യത്തിൽ ആശവെക്കുമായിരുന്നു; വിശ്വാസിയുടെ അറിവ് ഈ കാരുണ്യത്തിൽ മാത്രം പരിമിതമായാൽ അവന്റെ കാരുണ്യത്തെക്കുറിച്ച് അവൻ നിരാശനാകുമായിരുന്നില്ല; എന്നാൽ പ്രതീക്ഷയും ഭയവും അവൻ ഒരുമിച്ചുചേർക്കണം; അത്യുന്നതനായ അല്ലാഹു പറഞ്ഞു: (\"(നബിയേ,) ഞാന്‍ ഏറെ പൊറുക്കുന്നവനും കരുണ ചൊരിയുന്നവനുമാണ് എന്ന് എന്‍റെ ദാസന്‍മാരെ വിവരമറിയിക്കുക.\" \"എന്‍റെ ശിക്ഷ തന്നെയാണ് വേദനയേറിയ ശിക്ഷ എന്നും (വിവരമറിയിക്കുക.)\") [15:49-50].",
+   "backSentences": [
+    "This hadith combines hope and fear: if the believer knew what Allah has prepared of punishment, whether in this world or in the Hereafter, and whether the punishment is for the disbelievers or for the sinners, this would make him fear and be wary, not slacken in doing righteous deeds and not be careless about falling into what is forbidden, out of fear of the punishment of Allah, the Exalted; and if his knowledge were limited to the punishment and he did not know the mercy of Allah, it would be a cause of his despair although he is a believer; on the other side, «لو علم الكافر» what Allah has prepared of bliss and reward for the believers, he would hope for the mercy of Allah; and if the believer's knowledge were limited to this mercy, he would not despair of His mercy; but he must combine hope and fear; the Exalted said: (\"Inform My servants that I am the Forgiving, the Merciful,\" \"and that My punishment is the painful punishment.\") [15:49-50]."
+   ],
+   "backTranslation": "This hadith combines hope and fear: if the believer knew what Allah has prepared of punishment, whether in this world or in the Hereafter, and whether the punishment is for the disbelievers or for the sinners, this would make him fear and be wary, not slacken in doing righteous deeds and not be careless about falling into what is forbidden, out of fear of the punishment of Allah, the Exalted; and if his knowledge were limited to the punishment and he did not know the mercy of Allah, it would be a cause of his despair although he is a believer; on the other side, «لو علم الكافر» what Allah has prepared of bliss and reward for the believers, he would hope for the mercy of Allah; and if the believer's knowledge were limited to this mercy, he would not despair of His mercy; but he must combine hope and fear; the Exalted said: (\"Inform My servants that I am the Forgiving, the Merciful,\" \"and that My punishment is the painful punishment.\") [15:49-50].",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.mumin",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لو علم الكافر"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "نبئ عبادي أني أنا الغفور الرحيم، وأن عذابي هو العذاب الأليم",
+     "sura": 15,
+     "aya": 49,
+     "ayaTo": 50,
+     "whole": true,
+     "sourceKey": "malayalam_kunhi",
+     "text": "(നബിയേ,) ഞാന്‍ ഏറെ പൊറുക്കുന്നവനും കരുണ ചൊരിയുന്നവനുമാണ് എന്ന് എന്‍റെ ദാസന്‍മാരെ വിവരമറിയിക്കുക."
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "لو علم الكافر",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3908:benefits",
+   "hadith": "3908",
+   "field": "benefits",
+   "ar": [
+    "الحث على الخوف من عقاب الله -تعالى-، والأمل في ثوابه ومغفرته ورضوانه.",
+    "لا ينبغي للعبد أن يركن لعمله ويغتر به وكذلك لا يترك العمل أملا بسعة رحمة الله ومغفرته."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3908",
+   "sentences": [
+    "അത്യുന്നതനായ അല്ലാഹുവിന്റെ ശിക്ഷയെ ഭയപ്പെടാനും അവന്റെ പ്രതിഫലത്തിലും പാപമോചനത്തിലും പ്രീതിയിലും പ്രതീക്ഷ വെക്കാനുമുള്ള പ്രേരണ.",
+    "അടിമ തന്റെ കർമത്തിൽ ആശ്രയിക്കുകയും അതിൽ വഞ്ചിതനാവുകയും ചെയ്യരുത്; അതുപോലെ അല്ലാഹുവിന്റെ കാരുണ്യത്തിന്റെയും പാപമോചനത്തിന്റെയും വിശാലതയിൽ പ്രതീക്ഷിച്ച് കർമം ഉപേക്ഷിക്കുകയും അരുത്."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "അത്യുന്നതനായ അല്ലാഹുവിന്റെ ശിക്ഷയെ ഭയപ്പെടാനും അവന്റെ പ്രതിഫലത്തിലും പാപമോചനത്തിലും പ്രീതിയിലും പ്രതീക്ഷ വെക്കാനുമുള്ള പ്രേരണ.",
+    "അടിമ തന്റെ കർമത്തിൽ ആശ്രയിക്കുകയും അതിൽ വഞ്ചിതനാവുകയും ചെയ്യരുത്; അതുപോലെ അല്ലാഹുവിന്റെ കാരുണ്യത്തിന്റെയും പാപമോചനത്തിന്റെയും വിശാലതയിൽ പ്രതീക്ഷിച്ച് കർമം ഉപേക്ഷിക്കുകയും അരുത്."
+   ],
+   "backSentences": [
+    "Urging fear of the punishment of Allah, the Exalted, and hope in His reward, His forgiveness and His good pleasure.",
+    "The servant should not rely on his deeds and be deluded by them, and likewise he should not leave off deeds hoping in the vastness of Allah's mercy and forgiveness."
+   ],
+   "backTranslation": "Urging fear of the punishment of Allah, the Exalted, and hope in His reward, His forgiveness and His good pleasure. The servant should not rely on his deeds and be deluded by them, and likewise he should not leave off deeds hoping in the vastness of Allah's mercy and forgiveness.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3915:sharh",
+   "hadith": "3915",
+   "field": "sharh",
+   "ar": "يخبر أنس رضي الله عنه أن النبي صلى الله عليه وسلم خرج مع أصحابه من المدينة ليلاقوا قافلة أبي سفيان التي جاء بها من الشام يريد بها مكة ولم يخرجوا لقتال ولكن الله جمع بينهم وبين عدوهم من غير مِيعاد ولهذا تخلف عن هذه المعركة كثير من الصحابة ولم يعاتب النبي صلى الله عليه وسلم أحداً منهم. \nثم انطلق النبي صلى الله عليه وسلم فنزلوا بدرًا قبل أن ينزل به كفار قريش، وأخذ النبي -صلى الله عليه وسلم- موضعه منه، ثم جاء كفار قريش فقال صلى الله عليه وسلم : \"لا يَقْدمَنَّ أحد منكُم إلى شيء حتَّى أكُون أنا دُونَه\".\nوالمعنى: أن النبي صلى الله عليه وسلم ينهاهم عن التقدم إلى شيء حتى يكون هو -عليه الصلاة والسلام- أقرب إليه منهم؛ لئلا يفوت شيء من المصالح التي لا يعلمونها.\nثم قال صلى الله عليه وسلم : \"قُوُموا إلى جَنَّةٍ عَرْضُهَا السَّماوات والأرض\" أي: سارعوا ولا تتأخروا عن بَذل أرواحكم في سبيل الله، فإن عاقبة ذلك جَنَّة عرضُها السماوات والأرض، وهذا من باب ترغيبهم وتحفيزهم لقتال الكفار. \nقال: يقول عُمَيْرُ بن الحُمَامِ الأنصاري رضي الله عنه : يا رسول الله، جَنَّة عَرْضُهَا السَّماواتُ والأرض؟ قال: \"نعم\" قال: بَخٍ بَخٍ؟ ومعنى ذلك تفخيم الأمر وتعظيمه. \nفقال رسول الله صلى الله عليه وسلم : \" ما يَحْمِلُكَ على قولك بَخٍ بَخٍ؟\" أي: ما هو الباعث الذي جعلك تقول هذه الكلمة، هل هو الخوف؟ \nقال: لا والله يا رسول الله إلا رَجَاء أن أكون من أهْلِها. يعني الذي جعلني أقول هذه الكلمة؛ طمعي في دخول الجَنَّة.\nقال: \"فإنَّك من أهلِها\" وهذا من تبشير النبي صلى الله عليه وسلم أصحابه بالجنَّة لتحفيزهم وبذل الوسع في العمل.\nثم لما سمع عُمَيْرُ بن الحُمَامِ رضي الله عنه ما سمعه من البشارة من الصادق المصدوق الذي لا ينطق عن الهوى، أخرج تمرات من قَرَنه، وهو ما يوضع فيه الطعام عادة ويأخذه المجاهد ثم جعل يأكل ثم اسْتَطَال الحياة رضي الله عنه وقال: \"لئِن أنا حَيِيت حتَّى آكُل تَمَرَاتي هذه إنَّها لحياة طويلة\"، فَرَمَى بما كان معه من التَّمر، ثم تقدم فقاتل وقتل رضي الله عنه .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3915",
+   "sentences": [
+    "നബി ﷺ തന്റെ സ്വഹാബികളോടൊപ്പം മദീനയിൽ നിന്ന് പുറപ്പെട്ടത് ശാമിൽ നിന്ന് മക്കയിലേക്ക് അബൂ സുഫ്യാൻ കൊണ്ടുവന്ന കച്ചവടസംഘത്തെ നേരിടാനായിരുന്നുവെന്ന് അനസ് റദിയല്ലാഹു അൻഹു അറിയിക്കുന്നു; അവർ യുദ്ധത്തിനായി പുറപ്പെട്ടിരുന്നില്ല, എന്നാൽ മുൻനിശ്ചയമില്ലാതെ അല്ലാഹു അവരെയും അവരുടെ ശത്രുവിനെയും ഒരുമിച്ചുകൂട്ടി; അതുകൊണ്ടാണ് സ്വഹാബികളിൽ പലരും ഈ യുദ്ധത്തിൽ നിന്ന് പിന്മാറിനിന്നത്, നബി ﷺ അവരിൽ ആരെയും ആക്ഷേപിച്ചില്ല.",
+    "പിന്നീട് നബി ﷺ യാത്ര തുടർന്നു, ഖുറൈശി സത്യനിഷേധികൾ ബദ്റിൽ ഇറങ്ങുന്നതിന് മുമ്പ് അവർ അവിടെ ഇറങ്ങി, നബി ﷺ അവിടെ തന്റെ സ്ഥാനം സ്വീകരിച്ചു; പിന്നീട് ഖുറൈശി സത്യനിഷേധികൾ വന്നു, അപ്പോൾ അദ്ദേഹം ﷺ പറഞ്ഞു: «لا يَقْدمَنَّ أحد منكُم إلى شيء حتَّى أكُون أنا دُونَه».",
+    "അർഥം: താൻ ﷺ അവരെക്കാൾ ആ കാര്യത്തോട് അടുത്താകുന്നത് വരെ ഒരു കാര്യത്തിലേക്കും മുന്നോട്ട് പോകുന്നതിൽ നിന്ന് നബി ﷺ അവരെ വിലക്കുന്നു;",
+    "അവർക്കറിയാത്ത നന്മകളിൽ ഒന്നും നഷ്ടപ്പെടാതിരിക്കാൻ വേണ്ടി.",
+    "പിന്നീട് അദ്ദേഹം ﷺ പറഞ്ഞു: «قُوُموا إلى جَنَّةٍ عَرْضُهَا السَّماوات والأرض», അതായത്: അല്ലാഹുവിന്റെ മാർഗത്തിൽ നിങ്ങളുടെ ജീവൻ സമർപ്പിക്കുന്നതിൽ ധൃതി കാണിക്കുക, പിന്തിരിയരുത്; കാരണം അതിന്റെ പര്യവസാനം «جَنَّة عرضُها السماوات والأرض» (\"ആകാശഭൂമികളോളം വിശാലമായ സ്വര്‍ഗവും നേടിയെടുക്കാന്‍ നിങ്ങള്‍ ധൃതിപ്പെട്ട് മുന്നേറുക.\") [3:133] ആണ്; സത്യനിഷേധികളോട് യുദ്ധം ചെയ്യാൻ അവരെ പ്രോത്സാഹിപ്പിക്കുന്നതിലും പ്രചോദിപ്പിക്കുന്നതിലും പെട്ടതാണിത്.",
+    "«قال: يقول عُمَيْرُ بن الحُمَامِ الأنصاري رضي الله عنه : يا رسول الله، جَنَّة عَرْضُهَا السَّماواتُ والأرض»?",
+    "നബി പറഞ്ഞു: «نعم»; ഉമൈർ പറഞ്ഞു: «بَخٍ بَخٍ»?",
+    "അതിന്റെ അർഥം കാര്യത്തെ മഹത്വപ്പെടുത്തലും ഉന്നതമാക്കലുമാണ്.",
+    "അപ്പോൾ റസൂലുല്ലാഹ് ﷺ പറഞ്ഞു: «ما يَحْمِلُكَ على قولك بَخٍ بَخٍ؟», അതായത്: ഈ വാക്ക് പറയാൻ നിന്നെ പ്രേരിപ്പിച്ച കാരണം എന്താണ്, ഭയമാണോ?",
+    "«قال: لا والله يا رسول الله إلا رَجَاء أن أكون من أهْلِها».",
+    "അദ്ദേഹം ഉദ്ദേശിക്കുന്നത്: ഈ വാക്ക് പറയാൻ എന്നെ പ്രേരിപ്പിച്ചത്;",
+    "സ്വർഗത്തിൽ പ്രവേശിക്കാനുള്ള എന്റെ ആഗ്രഹമാണ്.",
+    "നബി പറഞ്ഞു: «فإنَّك من أهلِها»; തന്റെ സ്വഹാബികളെ പ്രചോദിപ്പിക്കാനും കർമങ്ങളിൽ കഴിവിന്റെ പരമാവധി ചെലവഴിക്കാനും വേണ്ടി നബി ﷺ അവർക്ക് നൽകിയ സ്വർഗത്തെക്കുറിച്ചുള്ള സന്തോഷവാർത്തകളിൽ പെട്ടതാണിത്.",
+    "പിന്നീട്, «ينطق عن الهوى» (\"അദ്ദേഹം തന്നിഷ്ടപ്രകാരം സംസാരിക്കുന്നുമില്ല.\") [53:3] ആയ, സത്യവാനും സത്യപ്പെടുത്തപ്പെട്ടവനുമായ ആളിൽ നിന്ന് കേട്ട സന്തോഷവാർത്ത ഉമൈർ ബിൻ ഹുമാം റദിയല്ലാഹു അൻഹു കേട്ടപ്പോൾ, «أخرج تمرات من قَرَنه», അത് സാധാരണയായി ഭക്ഷണം വെക്കുകയും പോരാളി കൂടെ കൊണ്ടുപോവുകയും ചെയ്യുന്നതാണ്, പിന്നെ «جعل يأكل», പിന്നെ ജീവിതം ദീർഘമായി അദ്ദേഹത്തിന് തോന്നി, റദിയല്ലാഹു അൻഹു, അദ്ദേഹം പറഞ്ഞു: «لئِن أنا حَيِيت حتَّى آكُل تَمَرَاتي هذه إنَّها لحياة طويلة», «فَرَمَى بما كان معه من التَّمر، ثم» അദ്ദേഹം മുന്നേറി, യുദ്ധം ചെയ്തു, കൊല്ലപ്പെട്ടു, റദിയല്ലാഹു അൻഹു."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    8,
+    9,
+    12,
+    13
+   ],
+   "text": "നബി ﷺ തന്റെ സ്വഹാബികളോടൊപ്പം മദീനയിൽ നിന്ന് പുറപ്പെട്ടത് ശാമിൽ നിന്ന് മക്കയിലേക്ക് അബൂ സുഫ്യാൻ കൊണ്ടുവന്ന കച്ചവടസംഘത്തെ നേരിടാനായിരുന്നുവെന്ന് അനസ് റദിയല്ലാഹു അൻഹു അറിയിക്കുന്നു; അവർ യുദ്ധത്തിനായി പുറപ്പെട്ടിരുന്നില്ല, എന്നാൽ മുൻനിശ്ചയമില്ലാതെ അല്ലാഹു അവരെയും അവരുടെ ശത്രുവിനെയും ഒരുമിച്ചുകൂട്ടി; അതുകൊണ്ടാണ് സ്വഹാബികളിൽ പലരും ഈ യുദ്ധത്തിൽ നിന്ന് പിന്മാറിനിന്നത്, നബി ﷺ അവരിൽ ആരെയും ആക്ഷേപിച്ചില്ല.\n\nപിന്നീട് നബി ﷺ യാത്ര തുടർന്നു, ഖുറൈശി സത്യനിഷേധികൾ ബദ്റിൽ ഇറങ്ങുന്നതിന് മുമ്പ് അവർ അവിടെ ഇറങ്ങി, നബി ﷺ അവിടെ തന്റെ സ്ഥാനം സ്വീകരിച്ചു; പിന്നീട് ഖുറൈശി സത്യനിഷേധികൾ വന്നു, അപ്പോൾ അദ്ദേഹം ﷺ പറഞ്ഞു: «لا يَقْدمَنَّ أحد منكُم إلى شيء حتَّى أكُون أنا دُونَه».\n\nഅർഥം: താൻ ﷺ അവരെക്കാൾ ആ കാര്യത്തോട് അടുത്താകുന്നത് വരെ ഒരു കാര്യത്തിലേക്കും മുന്നോട്ട് പോകുന്നതിൽ നിന്ന് നബി ﷺ അവരെ വിലക്കുന്നു; അവർക്കറിയാത്ത നന്മകളിൽ ഒന്നും നഷ്ടപ്പെടാതിരിക്കാൻ വേണ്ടി.\n\nപിന്നീട് അദ്ദേഹം ﷺ പറഞ്ഞു: «قُوُموا إلى جَنَّةٍ عَرْضُهَا السَّماوات والأرض», അതായത്: അല്ലാഹുവിന്റെ മാർഗത്തിൽ നിങ്ങളുടെ ജീവൻ സമർപ്പിക്കുന്നതിൽ ധൃതി കാണിക്കുക, പിന്തിരിയരുത്; കാരണം അതിന്റെ പര്യവസാനം «جَنَّة عرضُها السماوات والأرض» (\"ആകാശഭൂമികളോളം വിശാലമായ സ്വര്‍ഗവും നേടിയെടുക്കാന്‍ നിങ്ങള്‍ ധൃതിപ്പെട്ട് മുന്നേറുക.\") [3:133] ആണ്; സത്യനിഷേധികളോട് യുദ്ധം ചെയ്യാൻ അവരെ പ്രോത്സാഹിപ്പിക്കുന്നതിലും പ്രചോദിപ്പിക്കുന്നതിലും പെട്ടതാണിത്.\n\n«قال: يقول عُمَيْرُ بن الحُمَامِ الأنصاري رضي الله عنه : يا رسول الله، جَنَّة عَرْضُهَا السَّماواتُ والأرض»? നബി പറഞ്ഞു: «نعم»; ഉമൈർ പറഞ്ഞു: «بَخٍ بَخٍ»? അതിന്റെ അർഥം കാര്യത്തെ മഹത്വപ്പെടുത്തലും ഉന്നതമാക്കലുമാണ്.\n\nഅപ്പോൾ റസൂലുല്ലാഹ് ﷺ പറഞ്ഞു: «ما يَحْمِلُكَ على قولك بَخٍ بَخٍ؟», അതായത്: ഈ വാക്ക് പറയാൻ നിന്നെ പ്രേരിപ്പിച്ച കാരണം എന്താണ്, ഭയമാണോ?\n\n«قال: لا والله يا رسول الله إلا رَجَاء أن أكون من أهْلِها». അദ്ദേഹം ഉദ്ദേശിക്കുന്നത്: ഈ വാക്ക് പറയാൻ എന്നെ പ്രേരിപ്പിച്ചത്; സ്വർഗത്തിൽ പ്രവേശിക്കാനുള്ള എന്റെ ആഗ്രഹമാണ്.\n\nനബി പറഞ്ഞു: «فإنَّك من أهلِها»; തന്റെ സ്വഹാബികളെ പ്രചോദിപ്പിക്കാനും കർമങ്ങളിൽ കഴിവിന്റെ പരമാവധി ചെലവഴിക്കാനും വേണ്ടി നബി ﷺ അവർക്ക് നൽകിയ സ്വർഗത്തെക്കുറിച്ചുള്ള സന്തോഷവാർത്തകളിൽ പെട്ടതാണിത്.\n\nപിന്നീട്, «ينطق عن الهوى» (\"അദ്ദേഹം തന്നിഷ്ടപ്രകാരം സംസാരിക്കുന്നുമില്ല.\") [53:3] ആയ, സത്യവാനും സത്യപ്പെടുത്തപ്പെട്ടവനുമായ ആളിൽ നിന്ന് കേട്ട സന്തോഷവാർത്ത ഉമൈർ ബിൻ ഹുമാം റദിയല്ലാഹു അൻഹു കേട്ടപ്പോൾ, «أخرج تمرات من قَرَنه», അത് സാധാരണയായി ഭക്ഷണം വെക്കുകയും പോരാളി കൂടെ കൊണ്ടുപോവുകയും ചെയ്യുന്നതാണ്, പിന്നെ «جعل يأكل», പിന്നെ ജീവിതം ദീർഘമായി അദ്ദേഹത്തിന് തോന്നി, റദിയല്ലാഹു അൻഹു, അദ്ദേഹം പറഞ്ഞു: «لئِن أنا حَيِيت حتَّى آكُل تَمَرَاتي هذه إنَّها لحياة طويلة», «فَرَمَى بما كان معه من التَّمر، ثم» അദ്ദേഹം മുന്നേറി, യുദ്ധം ചെയ്തു, കൊല്ലപ്പെട്ടു, റദിയല്ലാഹു അൻഹു.",
+   "backSentences": [
+    "Anas, may Allah be pleased with him, tells that the Prophet, peace and blessings of Allah be upon him, went out with his Companions from Madinah to meet the caravan of Abu Sufyan, which he brought from Syria heading for Makkah; they did not go out to fight, but Allah brought them together with their enemy without an appointment; for this reason many of the Companions stayed behind from this battle, and the Prophet, peace and blessings of Allah be upon him, did not blame any of them.",
+    "Then the Prophet, peace and blessings of Allah be upon him, set off, and they camped at Badr before the disbelievers of Quraysh camped there, and the Prophet, peace and blessings of Allah be upon him, took his position in it; then the disbelievers of Quraysh came, and he, peace and blessings of Allah be upon him, said: «لا يَقْدمَنَّ أحد منكُم إلى شيء حتَّى أكُون أنا دُونَه».",
+    "The meaning: the Prophet, peace and blessings of Allah be upon him, forbids them to advance to anything until he, peace and blessings of Allah be upon him, is nearer to it than they are;",
+    "so that nothing of the benefits they do not know is missed.",
+    "Then he, peace and blessings of Allah be upon him, said: «قُوُموا إلى جَنَّةٍ عَرْضُهَا السَّماوات والأرض», that is: hasten and do not hold back from giving your souls in the path of Allah, for the outcome of that is «جَنَّة عرضُها السماوات والأرض» (a Paradise whose breadth is the heavens and the earth) [3:133]; and this is to encourage them and spur them on to fight the disbelievers.",
+    "«قال: يقول عُمَيْرُ بن الحُمَامِ الأنصاري رضي الله عنه : يا رسول الله، جَنَّة عَرْضُهَا السَّماواتُ والأرض»?",
+    "The Prophet said: «نعم»; Umayr said: «بَخٍ بَخٍ»?",
+    "The meaning of that is to make the matter great and to magnify it.",
+    "Then the Messenger of Allah, peace and blessings of Allah be upon him, said: «ما يَحْمِلُكَ على قولك بَخٍ بَخٍ؟», that is: what is the motive that made you say this word, is it fear?",
+    "«قال: لا والله يا رسول الله إلا رَجَاء أن أكون من أهْلِها».",
+    "He means: what made me say this word;",
+    "is my hope to enter Paradise.",
+    "The Prophet said: «فإنَّك من أهلِها»; and this is of the glad tidings of Paradise that the Prophet, peace and blessings of Allah be upon him, gave his Companions, to spur them on and to make them spend their utmost in deeds.",
+    "Then when Umayr ibn al-Humam, may Allah be pleased with him, heard what he heard of the glad tidings from the truthful and believed one, who «ينطق عن الهوى» (does not speak from his own desire) [53:3], «أخرج تمرات من قَرَنه», which is what food is usually put in and what the fighter carries, then «جعل يأكل», then he found life too long, may Allah be pleased with him, and said: «لئِن أنا حَيِيت حتَّى آكُل تَمَرَاتي هذه إنَّها لحياة طويلة», «فَرَمَى بما كان معه من التَّمر، ثم» he advanced, fought and was killed, may Allah be pleased with him."
+   ],
+   "backTranslation": "Anas, may Allah be pleased with him, tells that the Prophet, peace and blessings of Allah be upon him, went out with his Companions from Madinah to meet the caravan of Abu Sufyan, which he brought from Syria heading for Makkah; they did not go out to fight, but Allah brought them together with their enemy without an appointment; for this reason many of the Companions stayed behind from this battle, and the Prophet, peace and blessings of Allah be upon him, did not blame any of them. Then the Prophet, peace and blessings of Allah be upon him, set off, and they camped at Badr before the disbelievers of Quraysh camped there, and the Prophet, peace and blessings of Allah be upon him, took his position in it; then the disbelievers of Quraysh came, and he, peace and blessings of Allah be upon him, said: «لا يَقْدمَنَّ أحد منكُم إلى شيء حتَّى أكُون أنا دُونَه». The meaning: the Prophet, peace and blessings of Allah be upon him, forbids them to advance to anything until he, peace and blessings of Allah be upon him, is nearer to it than they are; so that nothing of the benefits they do not know is missed. Then he, peace and blessings of Allah be upon him, said: «قُوُموا إلى جَنَّةٍ عَرْضُهَا السَّماوات والأرض», that is: hasten and do not hold back from giving your souls in the path of Allah, for the outcome of that is «جَنَّة عرضُها السماوات والأرض» (a Paradise whose breadth is the heavens and the earth) [3:133]; and this is to encourage them and spur them on to fight the disbelievers. «قال: يقول عُمَيْرُ بن الحُمَامِ الأنصاري رضي الله عنه : يا رسول الله، جَنَّة عَرْضُهَا السَّماواتُ والأرض»? The Prophet said: «نعم»; Umayr said: «بَخٍ بَخٍ»? The meaning of that is to make the matter great and to magnify it. Then the Messenger of Allah, peace and blessings of Allah be upon him, said: «ما يَحْمِلُكَ على قولك بَخٍ بَخٍ؟», that is: what is the motive that made you say this word, is it fear? «قال: لا والله يا رسول الله إلا رَجَاء أن أكون من أهْلِها». He means: what made me say this word; is my hope to enter Paradise. The Prophet said: «فإنَّك من أهلِها»; and this is of the glad tidings of Paradise that the Prophet, peace and blessings of Allah be upon him, gave his Companions, to spur them on and to make them spend their utmost in deeds. Then when Umayr ibn al-Humam, may Allah be pleased with him, heard what he heard of the glad tidings from the truthful and believed one, who «ينطق عن الهوى» (does not speak from his own desire) [53:3], «أخرج تمرات من قَرَنه», which is what food is usually put in and what the fighter carries, then «جعل يأكل», then he found life too long, may Allah be pleased with him, and said: «لئِن أنا حَيِيت حتَّى آكُل تَمَرَاتي هذه إنَّها لحياة طويلة», «فَرَمَى بما كان معه من التَّمر، ثم» he advanced, fought and was killed, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا يَقْدمَنَّ أحد منكُم إلى شيء حتَّى أكُون أنا دُونَه",
+    "قُوُموا إلى جَنَّةٍ عَرْضُهَا السَّماوات والأرض",
+    "قال: يقول عُمَيْرُ بن الحُمَامِ الأنصاري رضي الله عنه : يا رسول الله، جَنَّة عَرْضُهَا السَّماواتُ والأرض",
+    "نعم",
+    "بَخٍ بَخٍ",
+    "ما يَحْمِلُكَ على قولك بَخٍ بَخٍ؟",
+    "قال: لا والله يا رسول الله إلا رَجَاء أن أكون من أهْلِها",
+    "فإنَّك من أهلِها",
+    "أخرج تمرات من قَرَنه",
+    "جعل يأكل",
+    "لئِن أنا حَيِيت حتَّى آكُل تَمَرَاتي هذه إنَّها لحياة طويلة",
+    "فَرَمَى بما كان معه من التَّمر، ثم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "ينطق عن الهوى",
+     "sura": 53,
+     "aya": 3,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "malayalam_kunhi",
+     "text": "അദ്ദേഹം തന്നിഷ്ടപ്രകാരം സംസാരിക്കുന്നുമില്ല."
+    },
+    {
+     "ar": "جَنَّة عرضُها السماوات والأرض",
+     "sura": 3,
+     "aya": 133,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "malayalam_kunhi",
+     "text": "ആകാശഭൂമികളോളം വിശാലമായ സ്വര്‍ഗവും നേടിയെടുക്കാന്‍ നിങ്ങള്‍ ധൃതിപ്പെട്ട് മുന്നേറുക."
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "بَخٍ بَخٍ",
+     "why": "speech"
+    },
+    {
+     "ar": "أخرج تمرات من قَرَنه",
+     "why": "sentence"
+    },
+    {
+     "ar": "جعل يأكل",
+     "why": "sentence"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (sentence 3), given as the blessing formula «ﷺ», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3915:benefits",
+   "hadith": "3915",
+   "field": "benefits",
+   "ar": [
+    "الترغيب في الجهاد واستثارة همم المقاتلين بذكر أوصاف الجنة.",
+    "ما يفعله الإيمان في عَزَائم المؤمنين من حُبِّ التضحية، والإقدام على الشهادة، واستعجال الموت حُبَّا في الأجر والثواب.",
+    "ينبغي على قائد جيش المسلمين السبق إلى المراكز الحيوية ليحرم العدو من استغلالها والإفادة منها، ولذلك سبق المسلمون بقيادة رسول الله -صلى الله عليه وسلم- إلى ماء بَدْر، فحرموا المشركين من عنصر هام في المعركة.",
+    "الأمير أو القائد يكون أمام الجيش لتحريضهم على القتال.",
+    "حرص الصحابة على الخير و التسابق إليه.",
+    "جواز الدخول في صفوف الكفار والتعرض للشهادة.",
+    "امتثال الصحابة لأمر النبي -صلى الله عليه وسلم-.",
+    "أن المبَشَّرين بالجنة غير محصورين في عشرة فقط."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3915",
+   "sentences": [
+    "സ്വർഗത്തിന്റെ വിശേഷണങ്ങൾ പറഞ്ഞുകൊണ്ട് ജിഹാദിന് പ്രേരിപ്പിക്കലും പോരാളികളുടെ നിശ്ചയദാർഢ്യം ഉണർത്തലും.",
+    "ത്യാഗത്തോടുള്ള സ്നേഹം, രക്തസാക്ഷിത്വത്തിലേക്കുള്ള മുന്നേറ്റം, പ്രതിഫലം, പുണ്യം എന്നിവയോടുള്ള സ്നേഹത്താൽ മരണത്തിലേക്ക് ധൃതി കൂട്ടൽ എന്നിങ്ങനെ വിശ്വാസികളുടെ നിശ്ചയദാർഢ്യത്തിൽ ഈമാൻ ഉണ്ടാക്കുന്നത്.",
+    "ശത്രുവിന് അവ ഉപയോഗപ്പെടുത്താനും പ്രയോജനപ്പെടുത്താനും കഴിയാതിരിക്കാൻ മുസ്ലിം സൈന്യത്തിന്റെ നേതാവ് സുപ്രധാന കേന്ദ്രങ്ങളിലേക്ക് മുൻകൂട്ടി എത്തണം; അതുകൊണ്ടാണ് റസൂലുല്ലാഹ് ﷺ യുടെ നേതൃത്വത്തിൽ മുസ്ലിംകൾ ബദ്റിലെ ജലാശയത്തിലേക്ക് മുൻകൂട്ടി എത്തുകയും യുദ്ധത്തിലെ ഒരു പ്രധാന ഘടകം ബഹുദൈവവിശ്വാസികൾക്ക് നിഷേധിക്കുകയും ചെയ്തത്.",
+    "അമീർ അഥവാ നേതാവ് യുദ്ധത്തിന് പ്രേരിപ്പിക്കാനായി സൈന്യത്തിന് മുന്നിലായിരിക്കും.",
+    "നന്മയോടുള്ള സ്വഹാബികളുടെ താൽപര്യവും അതിലേക്കുള്ള അവരുടെ മത്സരവും.",
+    "സത്യനിഷേധികളുടെ അണികളിൽ പ്രവേശിക്കലും രക്തസാക്ഷിത്വത്തിന് സ്വയം വിധേയമാക്കലും അനുവദനീയമാണ്.",
+    "നബി ﷺ യുടെ കൽപന സ്വഹാബികൾ അനുസരിച്ചത്.",
+    "സ്വർഗം കൊണ്ട് സന്തോഷവാർത്ത അറിയിക്കപ്പെട്ടവർ പത്ത് പേരിൽ മാത്രം പരിമിതമല്ല."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "സ്വർഗത്തിന്റെ വിശേഷണങ്ങൾ പറഞ്ഞുകൊണ്ട് ജിഹാദിന് പ്രേരിപ്പിക്കലും പോരാളികളുടെ നിശ്ചയദാർഢ്യം ഉണർത്തലും.",
+    "ത്യാഗത്തോടുള്ള സ്നേഹം, രക്തസാക്ഷിത്വത്തിലേക്കുള്ള മുന്നേറ്റം, പ്രതിഫലം, പുണ്യം എന്നിവയോടുള്ള സ്നേഹത്താൽ മരണത്തിലേക്ക് ധൃതി കൂട്ടൽ എന്നിങ്ങനെ വിശ്വാസികളുടെ നിശ്ചയദാർഢ്യത്തിൽ ഈമാൻ ഉണ്ടാക്കുന്നത്.",
+    "ശത്രുവിന് അവ ഉപയോഗപ്പെടുത്താനും പ്രയോജനപ്പെടുത്താനും കഴിയാതിരിക്കാൻ മുസ്ലിം സൈന്യത്തിന്റെ നേതാവ് സുപ്രധാന കേന്ദ്രങ്ങളിലേക്ക് മുൻകൂട്ടി എത്തണം; അതുകൊണ്ടാണ് റസൂലുല്ലാഹ് ﷺ യുടെ നേതൃത്വത്തിൽ മുസ്ലിംകൾ ബദ്റിലെ ജലാശയത്തിലേക്ക് മുൻകൂട്ടി എത്തുകയും യുദ്ധത്തിലെ ഒരു പ്രധാന ഘടകം ബഹുദൈവവിശ്വാസികൾക്ക് നിഷേധിക്കുകയും ചെയ്തത്.",
+    "അമീർ അഥവാ നേതാവ് യുദ്ധത്തിന് പ്രേരിപ്പിക്കാനായി സൈന്യത്തിന് മുന്നിലായിരിക്കും.",
+    "നന്മയോടുള്ള സ്വഹാബികളുടെ താൽപര്യവും അതിലേക്കുള്ള അവരുടെ മത്സരവും.",
+    "സത്യനിഷേധികളുടെ അണികളിൽ പ്രവേശിക്കലും രക്തസാക്ഷിത്വത്തിന് സ്വയം വിധേയമാക്കലും അനുവദനീയമാണ്.",
+    "നബി ﷺ യുടെ കൽപന സ്വഹാബികൾ അനുസരിച്ചത്.",
+    "സ്വർഗം കൊണ്ട് സന്തോഷവാർത്ത അറിയിക്കപ്പെട്ടവർ പത്ത് പേരിൽ മാത്രം പരിമിതമല്ല."
+   ],
+   "backSentences": [
+    "Encouraging jihad and stirring the resolve of the fighters by mentioning the descriptions of Paradise.",
+    "What faith does in the resolve of the believers: love of sacrifice, going forward to martyrdom, and hastening death out of love of the reward and recompense.",
+    "The commander of the Muslims' army should go first to the vital positions to deny the enemy their use and benefit; for this reason the Muslims, led by the Messenger of Allah, peace and blessings of Allah be upon him, went first to the water of Badr and denied the polytheists an important element in the battle.",
+    "The leader or commander is at the front of the army to urge them on to fight.",
+    "The Companions' eagerness for good and their racing to it.",
+    "The permissibility of entering the ranks of the disbelievers and exposing oneself to martyrdom.",
+    "The Companions' obedience to the command of the Prophet, peace and blessings of Allah be upon him.",
+    "Those given the glad tidings of Paradise are not confined to ten only."
+   ],
+   "backTranslation": "Encouraging jihad and stirring the resolve of the fighters by mentioning the descriptions of Paradise. What faith does in the resolve of the believers: love of sacrifice, going forward to martyrdom, and hastening death out of love of the reward and recompense. The commander of the Muslims' army should go first to the vital positions to deny the enemy their use and benefit; for this reason the Muslims, led by the Messenger of Allah, peace and blessings of Allah be upon him, went first to the water of Badr and denied the polytheists an important element in the battle. The leader or commander is at the front of the army to urge them on to fight. The Companions' eagerness for good and their racing to it. The permissibility of entering the ranks of the disbelievers and exposing oneself to martyrdom. The Companions' obedience to the command of the Prophet, peace and blessings of Allah be upon him. Those given the glad tidings of Paradise are not confined to ten only.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.iman",
+    "s.jannah",
+    "s.mumin",
+    "s.muslim",
+    "s.nabi",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -14193,6 +14524,26 @@
   {
    "id": "3866:sharh",
    "reason": "Sentence 6 quotes Ibn Abbas, may Allah be pleased with him: «كنا نسمي سورة براءة: الفاضحة» and «ما زالت تنزل ومنهم ومنهم حتى خشينا», a Companion's report that stands in no HadeethEnc Arabic text in our data (the checker asks for it to be declared; its «near 2753, 2935, 2938, 2974, 3010» are loose words only); a Companion's report with no number in our data cannot be declared in otherQuotes (OTHER_KINDS: scholar, phrase, arabic), and translating it would translate a report (CLAUDE.md §1); decision 37: left out, as yo (opus9). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3880:sharh",
+   "reason": "Sentence 3 quotes, in round brackets after «وفي الحديث» and ending «رواه مسلم», «إن الله لا ينظر إلى صوركم، ولا إلى أموالكم، ولكن إنما ينظر إلى قلوبكم وإلى أعمالكم», a hadith of Muslim that stands in no HadeethEnc Arabic text in our data (the checker printed no note on it: the round-bracket blind spot); sentence 4 also carries, unquoted, «لو أقسم على الله لأبره» of HadeethEnc 65855. A hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus6). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3880:benefits",
+   "reason": "Benefit 7 gives, unquoted, «الله لا ينظر إلى صور الناس وأموالهم وأحسابهم وأنسابهم», the hadith of Muslim «إن الله لا ينظر إلى صوركم … وأموالكم» (quoted in sentence 3 of the explanation) with words changed and added, in no HadeethEnc Arabic text of our data and under the checker's threshold (no note): a hadith with no number here, reworded; translating it would translate a hadith (CLAUDE.md §1; the coordinator's ruling on a hadith quoted with changed words); decision 37: left out, as 3715:benefits (yo, opus7). ha translated this row in opus6: for the coordinator. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3885:sharh",
+   "reason": "Sentences 2-5 bring other narrations in quotation marks: al-Bukhari in al-Adab al-Mufrad «كان رحيما، فكان لا يأتيه أحد إلا وعَدَه وأَنَجَزَ له إن كان عنده», al-Bukhari's «من يَضُمُّ أو يُضِيفُ هذا», and the story of the burdah told in the narration's own words (the checker asks to declare the first two or leave the row); the first two stand in no HadeethEnc Arabic text in our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus6). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3916:sharh",
+   "reason": "Sentence 4 gives, unquoted, «فالدنيا ملعونة ملعون ما فيها إلا ذكر الله وما والاه وعالمًا ومتعلمًا»: the checker finds nine words of HadeethEnc 3788 («ألا إن الدنيا ملعونة، ملعون ما فيها، إلا ذكر الله وما والاه، وعالما أو متعلما»), but the hadith goes on in «وعالمًا ومتعلمًا» (3788: «وعالما أو متعلما», one word changed), beyond the run it finds, so those words of another hadith can be kept neither with its number nor by keptMore, and translating them would translate a hadith (CLAUDE.md §1; the coordinator's ruling on a numbered hadith quoted with changed words); decision 37: left out, as ha (opus7). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3916:benefits",
+   "reason": "Benefit 13 quotes «وعلى رغم أنف أبي ذر» «كما في بعض الروايات», the wording of another narration (al-Bukhari, Muslim), not this hadith's text in our data and in no HadeethEnc Arabic text: a narration with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus7). Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
