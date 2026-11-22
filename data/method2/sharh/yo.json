@@ -8313,6 +8313,582 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3284:benefits",
+   "hadith": "3284",
+   "field": "benefits",
+   "ar": [
+    "فضل المحافظة على الوضوء، وأنه يكفّر الذنوب.",
+    "من هدي النبي صلى الله عليه وسلم أنه يرغب الناس في الطاعات والعبادات بذكر الأجر والثواب عليها.",
+    "كل عضو من أعضاء الإنسان يقع في بعض المعاصي، ولذلك الذنوب تتبع كل جارحة اكتسبتها، وتخرج من كل جارحة تاب منها.",
+    "الوضوء فيه التطهير الحسي، ويكون عندما تغسل أعضاء الوضوء، وتطهير معنوي يكون من الذنوب التي وقعت من الأعضاء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3284",
+   "sentences": [
+    "Ọla ṣiṣọ aluwala, ati pe o maa n pa awọn ẹṣẹ rẹ.",
+    "Ninu ilana Anabi ki ikẹ ati ọla Ọlọhun maa ba a ni pe o maa n gba awọn eniyan niyanju lori awọn itẹle aṣẹ ati awọn ijọsin nipa sisọ ẹsan ati laada wọn.",
+    "Gbogbo orike ninu awọn orike eniyan ni o maa n ko sinu apakan awọn ẹṣẹ, nitori naa awọn ẹṣẹ maa n tẹle gbogbo orike ti o ṣe e, wọn si maa n jade kuro ninu gbogbo orike ti a ti ronupiwada nibẹ.",
+    "Ninu aluwala ni imọtoto ti ara wa, eyi ti o maa n waye nigba ti a ba fọ awọn orike aluwala, ati imọtoto ti ẹmi ti o maa n waye kuro ninu awọn ẹṣẹ ti awọn orike ṣe."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Ọla ṣiṣọ aluwala, ati pe o maa n pa awọn ẹṣẹ rẹ.",
+    "Ninu ilana Anabi ki ikẹ ati ọla Ọlọhun maa ba a ni pe o maa n gba awọn eniyan niyanju lori awọn itẹle aṣẹ ati awọn ijọsin nipa sisọ ẹsan ati laada wọn.",
+    "Gbogbo orike ninu awọn orike eniyan ni o maa n ko sinu apakan awọn ẹṣẹ, nitori naa awọn ẹṣẹ maa n tẹle gbogbo orike ti o ṣe e, wọn si maa n jade kuro ninu gbogbo orike ti a ti ronupiwada nibẹ.",
+    "Ninu aluwala ni imọtoto ti ara wa, eyi ti o maa n waye nigba ti a ba fọ awọn orike aluwala, ati imọtoto ti ẹmi ti o maa n waye kuro ninu awọn ẹṣẹ ti awọn orike ṣe."
+   ],
+   "backSentences": [
+    "The merit of keeping up ablution, and that it expiates sins.",
+    "Of the guidance of the Prophet, peace and blessings of Allah be upon him, is that he encourages people to acts of obedience and worship by mentioning the reward and recompense for them.",
+    "Every limb of a person falls into some sins, and so sins follow each limb that earned them, and leave each limb from which one has repented.",
+    "Ablution has a physical purification, which is when the limbs of ablution are washed, and a moral purification, which is from the sins that the limbs committed."
+   ],
+   "backTranslation": "The merit of keeping up ablution, and that it expiates sins. Of the guidance of the Prophet, peace and blessings of Allah be upon him, is that he encourages people to acts of obedience and worship by mentioning the reward and recompense for them. Every limb of a person falls into some sins, and so sins follow each limb that earned them, and leave each limb from which one has repented. Ablution has a physical purification, which is when the limbs of ablution are washed, and a moral purification, which is from the sins that the limbs committed.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.ibadah",
+    "s.nabi",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3290:sharh",
+   "hadith": "3290",
+   "field": "sharh",
+   "ar": "ذكر أسامة بن زيد رضي الله عنهما أن إحدى بنات رسول الله صلى الله عليه وسلم أرسلت إليه رسولاً، تقول له إن ابنها قد احتضر، أي: حضره الموت. وأنها تطلب من النبي صلى الله عليه وسلم أن يحضر، فبلَّغ الرسول رسول الله صلى الله عليه وسلم فقال له النبي صلى الله عليه وسلم \"مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى\".\nأمر النبي -عليه الصلاة والسلام- الرجل الذي أرسلته ابنته أن يأمر ابنته -أم هذا الصبي- بهذه الكلمات:\nقال: \"فلتصبر\" يعني على هذه المصيبة \"ولتحتسب\": أي: تحتسب الأجر على الله بصبرها؛ لأن من الناس من يصبر ولا يحتسب، لكن إذا صبر واحتسب الأجر على الله، يعني: أراد بصبره أن يثيبه الله ويأجره، فهذا هو الاحتساب.\nقوله: \"فإن لله ما أخذ وله ما أعطى\": هذه الجملة عظيمة؛ إذا كان الشيء كله لله، إن أخذ منك شيئاً فهو ملكه، وإن أعطاك شيئاً فهو ملكه، فكيف تسخط إذا أخذ منك ما يملكه هو؟\nولهذا يسن للإنسان إذا أصيب بمصيبة أن يقول \"إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ\" يعني: نحن ملك لله يفعل بنا ما يشاء، وكذلك ما نحبه إذا أخذه من بين أيدينا فهو له سبحانه له ما أخذ وله ما أعطى، حتى الذي يعطيك أنت لا تملكه، هو لله، ولهذا لا يمكن أن تتصرف فيما أعطاك الله إلا على الوجه الذي أذن لك فيه؛ وهذا دليل على أن ملكنا لما يعطينا الله ملك قاصر، ما نتصرف فيه تصرفا مطلقاً.\nولهذا قال: \"لله ما أخذ وله ما أعطى\" فإذا كان لله ما أخذ، فكيف نجزع؟ كيف نتسخط أن يأخذ المالك ما ملك سبحانه وتعالى؟ هذا خلاف المعقول وخلاف المنقول!\nقال: \"وكل شيء عنده بأجل مسمى\" كل شيء عنده بمقدار.\n\"بأجل مسمى\" أي: معين، فإذا أيقنت بهذا؛ إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى؛ اقتنعت. وهذه الجملة الأخيرة تعني أن الإنسان لا يمكن أن يغير المكتوب المؤجل لا بتقديم ولا بتأخير، كما قال الله تعالى: (لِكُلِّ أُمَّةٍ أَجَلٌ إِذَا جَاءَ أَجَلُهُمْ فَلا يَسْتَأْخِرُونَ سَاعَةً وَلا يَسْتَقْدِمُون) ، فإذا كان الشيء مقدراً لا يتقدم ولا يتأخر، فلا فائدة من الجزع والتسخط؛ لأنه وإن جزعت أو تسخطت لن تغير شيئاً من المقدور.\nثم إن الرسول أبلغ بنت النبي صلى الله عليه وسلم ما أمره أن يبلغه إياها، ولكنها أرسلت إليه تطلب أن يحضر، فقام -عليه الصلاة والسلام- هو وجماعة من أصحابه، فوصل إليها، فرفع إليه الصبي ونفسه تصعد وتنزل، فبكى الرسول -عليه الصلاة والسلام- ودمعت عيناه. فظن سعد بن عباده أن الرسول صلى الله عليه وسلم بكى جزعاً، فقال النبي -عليه الصلاة والسلام-: \"هذه رحمة\" أي بكيت رحمة بالصبي لا جزعاً بالمقدور.\nثم قال -عليه الصلاة والسلام-: \"إنما يرحم الله من عباده الرحماء\" ففي هذا دليل على جواز البكاء رحمة بالمصاب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3290",
+   "sentences": [
+    "Usaamah ọmọ Zaid, ki Ọlọhun yọnu si awọn mejeeji, sọ pe ọkan ninu awọn ọmọbinrin Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ran ojiṣẹ kan si i, o n sọ fun un pe «إن ابنها قد احتضر», iyẹn ni pe: iku ti de ba a.",
+    "O si n beere lọwọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a pe ki o wa, ojiṣẹ naa si jẹ iṣẹ naa fun Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, Anabi ki ikẹ ati ọla Ọlọhun maa ba a si sọ fun un pe: «مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى».",
+    "Anabi -ki ikẹ ati ọla Ọlọhun maa ba a- pa ọkunrin ti ọmọbinrin rẹ ran wa laṣẹ pe ki o pa ọmọbinrin rẹ -iya ọmọkunrin yii- laṣẹ pẹlu awọn gbolohun wọnyi:",
+    "O sọ pe: «فلتصبر» iyẹn ni lori adanwo yii, «ولتحتسب»: iyẹn ni ki o reti ẹsan lọdọ Ọlọhun pẹlu suuru rẹ;",
+    "Nitori pe ninu awọn eniyan ni ẹni ti n ṣe suuru ti ko si reti ẹsan, ṣugbọn ti o ba ṣe suuru ti o si reti ẹsan lọdọ Ọlọhun, iyẹn ni pe: o fẹ pẹlu suuru rẹ ki Ọlọhun san an ni ẹsan, ki O si fun un ni laada, eyi ni ireti ẹsan.",
+    "Ọrọ rẹ: «فإن لله ما أخذ وله ما أعطى»: gbolohun yii tobi;",
+    "Ti gbogbo nnkan ba jẹ ti Ọlọhun, ti O ba gba nnkan kan lọwọ rẹ, dukia Rẹ ni, ti O ba si fun ọ ni nnkan kan, dukia Rẹ ni, nigba naa bawo ni iwọ yoo ṣe binu ti O ba gba ohun ti Oun funra Rẹ ni lọwọ rẹ?",
+    "Nitori eyi ni o fi jẹ Sunnah fun eniyan ti adanwo ba ba a ki o sọ pe (Innā lillāhi wa innā ilaihi rāji'ūn) [2:156], iyẹn ni pe: dukia Ọlọhun ni wa, O n ṣe ohun ti O ba fẹ pẹlu wa, bẹẹ naa ni ohun ti a fẹran ti O ba gba a kuro lọwọ wa, tiẹ ni, «سبحانه له ما أخذ وله ما أعطى», koda ohun ti O n fun ọ, iwọ ko ni i, ti Ọlọhun ni, nitori naa o ko le lo ohun ti Ọlọhun fun ọ afi ni ọna ti O fi aaye gba ọ;",
+    "Eyi si jẹ ẹri pe nini wa fun ohun ti Ọlọhun n fun wa jẹ nini ti o ni opin, a ki i lo o ni lilo ti ko ni aala.",
+    "Nitori eyi o sọ pe: «لله ما أخذ وله ما أعطى», ti «كان لله ما أخذ», bawo ni a o ṣe kanra?",
+    "Bawo ni a o ṣe binu pe Oni-nnkan, mimọ ni fun Un, gba ohun ti O ni?",
+    "Eyi lodi si laakaye, o si lodi si ọrọ ti a gba wa.",
+    "O sọ pe: «وكل شيء عنده بأجل مسمى», «كل شيء عنده بمقدار».",
+    "«بأجل مسمى» iyẹn ni pe: eyi ti a ti sọ akoko rẹ, ti o ba ti mọ eyi daju;",
+    "«إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى»;",
+    "ọkan rẹ yoo balẹ.",
+    "Gbolohun ikẹyin yii tumọ si pe eniyan ko le yi ohun ti a kọ silẹ ti a si da akoko fun pada, ko le ṣaaju rẹ, ko si le fa a sẹyin, gẹgẹ bi Ọlọhun ti ọla Rẹ ga ti sọ: (Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn) [10:49], ti nnkan ba ti jẹ eyi ti a ti kọ ti ko ni ṣaaju ti ko si ni pẹ, ko si anfaani ninu ikanra ati ibinu;",
+    "Nitori pe ti o ba kanra tabi ti o binu, o ko ni yi nnkan kan pada ninu ohun ti a ti kọ.",
+    "Lẹyin naa ojiṣẹ naa jẹ iṣẹ ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a ran an fun ọmọbinrin rẹ, ṣugbọn o tun ranṣẹ si i pe ki o wa, nigba naa o dide -ki ikẹ ati ọla Ọlọhun maa ba a- oun ati ijọ kan ninu awọn alabaarin rẹ, o si de ọdọ rẹ, a gbe ọmọ naa soke fun un ti ẹmi rẹ n gòkè ti o n sọkalẹ, Ojiṣẹ naa -ki ikẹ ati ọla Ọlọhun maa ba a- si sunkun, oju rẹ si da omije.",
+    "Sa'd ọmọ Ubaadah ro pe Ojiṣẹ naa ki ikẹ ati ọla Ọlọhun maa ba a sunkun nitori ikanra, Anabi -ki ikẹ ati ọla Ọlọhun maa ba a- si sọ pe: «هذه رحمة», iyẹn ni pe mo sunkun nitori aanu fun ọmọ naa, kii ṣe nitori ikanra si ohun ti a ti kọ.",
+    "Lẹyin naa o sọ -ki ikẹ ati ọla Ọlọhun maa ba a-: «إنما يرحم الله من عباده الرحماء», ẹri si wa ninu eyi lori ẹtọ ẹkun nitori aanu fun ẹni ti adanwo ba."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    9,
+    12,
+    13,
+    18,
+    20
+   ],
+   "text": "Usaamah ọmọ Zaid, ki Ọlọhun yọnu si awọn mejeeji, sọ pe ọkan ninu awọn ọmọbinrin Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ran ojiṣẹ kan si i, o n sọ fun un pe «إن ابنها قد احتضر», iyẹn ni pe: iku ti de ba a. O si n beere lọwọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a pe ki o wa, ojiṣẹ naa si jẹ iṣẹ naa fun Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, Anabi ki ikẹ ati ọla Ọlọhun maa ba a si sọ fun un pe: «مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى».\n\nAnabi -ki ikẹ ati ọla Ọlọhun maa ba a- pa ọkunrin ti ọmọbinrin rẹ ran wa laṣẹ pe ki o pa ọmọbinrin rẹ -iya ọmọkunrin yii- laṣẹ pẹlu awọn gbolohun wọnyi:\n\nO sọ pe: «فلتصبر» iyẹn ni lori adanwo yii, «ولتحتسب»: iyẹn ni ki o reti ẹsan lọdọ Ọlọhun pẹlu suuru rẹ; Nitori pe ninu awọn eniyan ni ẹni ti n ṣe suuru ti ko si reti ẹsan, ṣugbọn ti o ba ṣe suuru ti o si reti ẹsan lọdọ Ọlọhun, iyẹn ni pe: o fẹ pẹlu suuru rẹ ki Ọlọhun san an ni ẹsan, ki O si fun un ni laada, eyi ni ireti ẹsan.\n\nỌrọ rẹ: «فإن لله ما أخذ وله ما أعطى»: gbolohun yii tobi; Ti gbogbo nnkan ba jẹ ti Ọlọhun, ti O ba gba nnkan kan lọwọ rẹ, dukia Rẹ ni, ti O ba si fun ọ ni nnkan kan, dukia Rẹ ni, nigba naa bawo ni iwọ yoo ṣe binu ti O ba gba ohun ti Oun funra Rẹ ni lọwọ rẹ?\n\nNitori eyi ni o fi jẹ Sunnah fun eniyan ti adanwo ba ba a ki o sọ pe (Innā lillāhi wa innā ilaihi rāji'ūn) [2:156], iyẹn ni pe: dukia Ọlọhun ni wa, O n ṣe ohun ti O ba fẹ pẹlu wa, bẹẹ naa ni ohun ti a fẹran ti O ba gba a kuro lọwọ wa, tiẹ ni, «سبحانه له ما أخذ وله ما أعطى», koda ohun ti O n fun ọ, iwọ ko ni i, ti Ọlọhun ni, nitori naa o ko le lo ohun ti Ọlọhun fun ọ afi ni ọna ti O fi aaye gba ọ; Eyi si jẹ ẹri pe nini wa fun ohun ti Ọlọhun n fun wa jẹ nini ti o ni opin, a ki i lo o ni lilo ti ko ni aala.\n\nNitori eyi o sọ pe: «لله ما أخذ وله ما أعطى», ti «كان لله ما أخذ», bawo ni a o ṣe kanra? Bawo ni a o ṣe binu pe Oni-nnkan, mimọ ni fun Un, gba ohun ti O ni? Eyi lodi si laakaye, o si lodi si ọrọ ti a gba wa.\n\nO sọ pe: «وكل شيء عنده بأجل مسمى», «كل شيء عنده بمقدار».\n\n«بأجل مسمى» iyẹn ni pe: eyi ti a ti sọ akoko rẹ, ti o ba ti mọ eyi daju; «إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى»; ọkan rẹ yoo balẹ. Gbolohun ikẹyin yii tumọ si pe eniyan ko le yi ohun ti a kọ silẹ ti a si da akoko fun pada, ko le ṣaaju rẹ, ko si le fa a sẹyin, gẹgẹ bi Ọlọhun ti ọla Rẹ ga ti sọ: (Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn) [10:49], ti nnkan ba ti jẹ eyi ti a ti kọ ti ko ni ṣaaju ti ko si ni pẹ, ko si anfaani ninu ikanra ati ibinu; Nitori pe ti o ba kanra tabi ti o binu, o ko ni yi nnkan kan pada ninu ohun ti a ti kọ.\n\nLẹyin naa ojiṣẹ naa jẹ iṣẹ ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a ran an fun ọmọbinrin rẹ, ṣugbọn o tun ranṣẹ si i pe ki o wa, nigba naa o dide -ki ikẹ ati ọla Ọlọhun maa ba a- oun ati ijọ kan ninu awọn alabaarin rẹ, o si de ọdọ rẹ, a gbe ọmọ naa soke fun un ti ẹmi rẹ n gòkè ti o n sọkalẹ, Ojiṣẹ naa -ki ikẹ ati ọla Ọlọhun maa ba a- si sunkun, oju rẹ si da omije. Sa'd ọmọ Ubaadah ro pe Ojiṣẹ naa ki ikẹ ati ọla Ọlọhun maa ba a sunkun nitori ikanra, Anabi -ki ikẹ ati ọla Ọlọhun maa ba a- si sọ pe: «هذه رحمة», iyẹn ni pe mo sunkun nitori aanu fun ọmọ naa, kii ṣe nitori ikanra si ohun ti a ti kọ.\n\nLẹyin naa o sọ -ki ikẹ ati ọla Ọlọhun maa ba a-: «إنما يرحم الله من عباده الرحماء», ẹri si wa ninu eyi lori ẹtọ ẹkun nitori aanu fun ẹni ti adanwo ba.",
+   "backSentences": [
+    "Usama ibn Zayd, may Allah be pleased with them, mentioned that one of the daughters of the Messenger of Allah, peace and blessings of Allah be upon him, sent him a messenger, saying to him «إن ابنها قد احتضر», that is: death had come to him.",
+    "And that she asks the Prophet, peace and blessings of Allah be upon him, to come, so the messenger conveyed it to the Messenger of Allah, peace and blessings of Allah be upon him, and the Prophet, peace and blessings of Allah be upon him, said to him «مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى».",
+    "The Prophet, peace and blessings of Allah be upon him, commanded the man whom his daughter had sent to command his daughter - the mother of this boy - with these words:",
+    "He said: «فلتصبر», meaning over this calamity, «ولتحتسب»: that is, let her seek the reward from Allah by her patience;",
+    "For among people is one who is patient and does not seek the reward, but if he is patient and seeks the reward from Allah, that is: he intends by his patience that Allah repay and reward him, then this is seeking the reward.",
+    "His saying: «فإن لله ما أخذ وله ما أعطى»: this sentence is great;",
+    "If everything belongs to Allah, if He takes something from you it is His property, and if He gives you something it is His property, so how can you be angry if He takes from you what He Himself owns?",
+    "For this it is Sunnah for a person, when a calamity strikes him, to say (Innā lillāhi wa innā ilaihi rāji'ūn) [2:156], meaning: we are the property of Allah, He does with us what He wills, and likewise what we love, if He takes it from our hands, it is His «سبحانه له ما أخذ وله ما أعطى», even what He gives you, you do not own it, it is Allah's, and for this you cannot dispose of what Allah has given you except in the way He has permitted you;",
+    "And this is evidence that our ownership of what Allah gives us is a limited ownership; we do not dispose of it absolutely.",
+    "For this he said: «لله ما أخذ وله ما أعطى»; so if «كان لله ما أخذ», how can we be impatient?",
+    "How can we be angry that the Owner takes what He owns, Glorified and Exalted is He?",
+    "This is against reason and against the transmitted texts.",
+    "He said: «وكل شيء عنده بأجل مسمى», «كل شيء عنده بمقدار».",
+    "«بأجل مسمى», that is: appointed; so if you are certain of this;",
+    "«إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى»;",
+    "you will be content.",
+    "This last sentence means that a person cannot change what is written and appointed, neither by bringing it forward nor by putting it back, as Allah the Exalted said: (Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn) [10:49]; so if the thing is decreed and does not come earlier or later, there is no benefit in impatience and anger;",
+    "For even if you are impatient or angry, you will not change anything of what is decreed.",
+    "Then the messenger conveyed to the daughter of the Prophet, peace and blessings of Allah be upon him, what he had commanded him to convey to her, but she sent to him asking him to come, so he rose, peace and blessings of Allah be upon him, he and a group of his companions, and reached her, and the boy was lifted to him with his breath rising and falling, so the Messenger, peace and blessings of Allah be upon him, wept and his eyes shed tears.",
+    "So Sa'd ibn Ubada thought that the Messenger, peace and blessings of Allah be upon him, wept out of impatience, so the Prophet, peace and blessings of Allah be upon him, said: «هذه رحمة», meaning I wept out of mercy for the boy, not out of impatience with what was decreed.",
+    "Then he said, peace and blessings of Allah be upon him: «إنما يرحم الله من عباده الرحماء»; in this is evidence that weeping out of mercy for the afflicted is permitted."
+   ],
+   "backTranslation": "Usama ibn Zayd, may Allah be pleased with them, mentioned that one of the daughters of the Messenger of Allah, peace and blessings of Allah be upon him, sent him a messenger, saying to him «إن ابنها قد احتضر», that is: death had come to him. And that she asks the Prophet, peace and blessings of Allah be upon him, to come, so the messenger conveyed it to the Messenger of Allah, peace and blessings of Allah be upon him, and the Prophet, peace and blessings of Allah be upon him, said to him «مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى». The Prophet, peace and blessings of Allah be upon him, commanded the man whom his daughter had sent to command his daughter - the mother of this boy - with these words: He said: «فلتصبر», meaning over this calamity, «ولتحتسب»: that is, let her seek the reward from Allah by her patience; For among people is one who is patient and does not seek the reward, but if he is patient and seeks the reward from Allah, that is: he intends by his patience that Allah repay and reward him, then this is seeking the reward. His saying: «فإن لله ما أخذ وله ما أعطى»: this sentence is great; If everything belongs to Allah, if He takes something from you it is His property, and if He gives you something it is His property, so how can you be angry if He takes from you what He Himself owns? For this it is Sunnah for a person, when a calamity strikes him, to say (Innā lillāhi wa innā ilaihi rāji'ūn) [2:156], meaning: we are the property of Allah, He does with us what He wills, and likewise what we love, if He takes it from our hands, it is His «سبحانه له ما أخذ وله ما أعطى», even what He gives you, you do not own it, it is Allah's, and for this you cannot dispose of what Allah has given you except in the way He has permitted you; And this is evidence that our ownership of what Allah gives us is a limited ownership; we do not dispose of it absolutely. For this he said: «لله ما أخذ وله ما أعطى»; so if «كان لله ما أخذ», how can we be impatient? How can we be angry that the Owner takes what He owns, Glorified and Exalted is He? This is against reason and against the transmitted texts. He said: «وكل شيء عنده بأجل مسمى», «كل شيء عنده بمقدار». «بأجل مسمى», that is: appointed; so if you are certain of this; «إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى»; you will be content. This last sentence means that a person cannot change what is written and appointed, neither by bringing it forward nor by putting it back, as Allah the Exalted said: (Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn) [10:49]; so if the thing is decreed and does not come earlier or later, there is no benefit in impatience and anger; For even if you are impatient or angry, you will not change anything of what is decreed. Then the messenger conveyed to the daughter of the Prophet, peace and blessings of Allah be upon him, what he had commanded him to convey to her, but she sent to him asking him to come, so he rose, peace and blessings of Allah be upon him, he and a group of his companions, and reached her, and the boy was lifted to him with his breath rising and falling, so the Messenger, peace and blessings of Allah be upon him, wept and his eyes shed tears. So Sa'd ibn Ubada thought that the Messenger, peace and blessings of Allah be upon him, wept out of impatience, so the Prophet, peace and blessings of Allah be upon him, said: «هذه رحمة», meaning I wept out of mercy for the boy, not out of impatience with what was decreed. Then he said, peace and blessings of Allah be upon him: «إنما يرحم الله من عباده الرحماء»; in this is evidence that weeping out of mercy for the afflicted is permitted.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "إن ابنها قد احتضر",
+    "مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى",
+    "فلتصبر",
+    "ولتحتسب",
+    "فإن لله ما أخذ وله ما أعطى",
+    "سبحانه له ما أخذ وله ما أعطى",
+    "لله ما أخذ وله ما أعطى",
+    "كان لله ما أخذ",
+    "وكل شيء عنده بأجل مسمى",
+    "كل شيء عنده بمقدار",
+    "بأجل مسمى",
+    "إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى",
+    "هذه رحمة",
+    "إنما يرحم الله من عباده الرحماء"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
+     "sura": 2,
+     "aya": 156,
+     "whole": false,
+     "translit": "Innā lillāhi wa innā ilaihi rāji'ūn"
+    },
+    {
+     "ar": "لِكُلِّ أُمَّةٍ أَجَلٌ إِذَا جَاءَ أَجَلُهُمْ فَلا يَسْتَأْخِرُونَ سَاعَةً وَلا يَسْتَقْدِمُون",
+     "sura": 10,
+     "aya": 49,
+     "whole": false,
+     "translit": "Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "إن ابنها قد احتضر",
+     "why": "speech"
+    },
+    {
+     "ar": "سبحانه له ما أخذ وله ما أعطى",
+     "why": "speech"
+    },
+    {
+     "ar": "كان لله ما أخذ",
+     "why": "speech"
+    },
+    {
+     "ar": "كل شيء عنده بمقدار",
+     "why": "speech"
+    },
+    {
+     "ar": "إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3290:benefits",
+   "hadith": "3290",
+   "field": "benefits",
+   "ar": [
+    "الحديث دليل على وجوب الصبر؛ لأن الرسول -صلى الله عليه وسلم- قال: \"مرها فلتصبر ولتحتسب\".",
+    "جواز طلب الحضور من ذوي الفضل للمحتضر، والدعاء للميت.",
+    "استحباب إبرار المقسم إذا اقسم عليك في فعل أمر جائز.",
+    "الترغيب في الشفقة على خلق الله والرحمة لهم.",
+    "الرهبة من قسوة القلب وجمود العين.",
+    "جواز البكاء من غير نوح.",
+    "تسلية من نزلت به المصيبة بما يخفف من ألم مُصابه.",
+    "جواز المشي مع الشخص المدعو إلى التعزية وإلى عيادة المريض من غير إذن الداعي، بخلاف الوليمة؛ لأنه قد لا يكون الطعام كافيًا.",
+    "استحباب أمر صاحب المصيبة بالصبر قبل وقوع الموت؛ ليقع وهو راض بقدر الله.",
+    "إخبار من يستدعى لأمر بالأمر الذي يستدعى من أجله.",
+    "جواز تكرار الدعوة.",
+    "وجوب تقديم السلام على الكلام.",
+    "عيادة المريض ولو كان مفضولا أو صبيا صغيرا من مكارم الأخلاق، ولذلك ينبغي على أهل الفضل ألا يقطعوا الناس عن فضلهم.",
+    "جواز استفهام التابع من إمامه وشيخه عما يشكل عليه.",
+    "تقديم حسن الأدب على السؤال ظاهر في قول سعد بن عبادة: يا رسول الله ما هذا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3290",
+   "sentences": [
+    "Hadiisi naa jẹ ẹri lori dandan suuru;",
+    "nitori pe Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a sọ pe: «مرها فلتصبر ولتحتسب».",
+    "Ẹtọ bibeere pe ki awọn ẹni ọla wa si ọdọ ẹni ti iku n de ba, ati ṣiṣe adua fun oku.",
+    "Ohun ti a fẹ ni mimu ibura ẹni ti o bura le ọ lori ṣẹ, nipa ṣiṣe ohun ti o lẹtọọ.",
+    "Igbaniyanju lori ṣiṣe aanu ati iyọnu si awọn ẹda Ọlọhun.",
+    "Idẹruba nipa lile ọkan ati gbigbẹ oju.",
+    "Ẹtọ ẹkun laisi ipohunrere.",
+    "Titu ẹni ti adanwo ba ninu pẹlu ohun ti yoo dinku irora adanwo rẹ.",
+    "Ẹtọ rinrin pẹlu ẹni ti a pe si ibi itunu ọfọ ati ibẹwo alaisan laisi iyọnda ẹni ti o pe, yatọ si ase igbeyawo;",
+    "nitori pe ounjẹ le ma to.",
+    "Ohun ti a fẹ ni pipa ẹni ti adanwo ba laṣẹ pẹlu suuru ṣaaju ki iku to ṣẹlẹ;",
+    "ki o le ṣẹlẹ nigba ti o yọnu si kadara Ọlọhun.",
+    "Sisọ fun ẹni ti a n pe fun ọrọ kan nipa ọrọ ti a n pe e fun.",
+    "Ẹtọ atunpe.",
+    "Dandan siṣaaju salamọ ṣaaju ọrọ.",
+    "Ibẹwo alaisan koda ti o ba kere ni ọla tabi ọmọde kekere wa ninu awọn iwa alapọnle, nitori naa ko yẹ ki awọn ẹni ọla ge awọn eniyan kuro ninu ọla wọn.",
+    "Ẹtọ ki ọmọlẹyin bi imaamu rẹ ati olukọ rẹ leere nipa ohun ti o ru u loju.",
+    "Siṣaaju iwa ọmọluabi ṣaaju ibeere han gbangba ninu ọrọ Sa'd ọmọ Ubaadah: «يا رسول الله ما هذا»."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "text": [
+    "Hadiisi naa jẹ ẹri lori dandan suuru; nitori pe Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a sọ pe: «مرها فلتصبر ولتحتسب».",
+    "Ẹtọ bibeere pe ki awọn ẹni ọla wa si ọdọ ẹni ti iku n de ba, ati ṣiṣe adua fun oku.",
+    "Ohun ti a fẹ ni mimu ibura ẹni ti o bura le ọ lori ṣẹ, nipa ṣiṣe ohun ti o lẹtọọ.",
+    "Igbaniyanju lori ṣiṣe aanu ati iyọnu si awọn ẹda Ọlọhun.",
+    "Idẹruba nipa lile ọkan ati gbigbẹ oju.",
+    "Ẹtọ ẹkun laisi ipohunrere.",
+    "Titu ẹni ti adanwo ba ninu pẹlu ohun ti yoo dinku irora adanwo rẹ.",
+    "Ẹtọ rinrin pẹlu ẹni ti a pe si ibi itunu ọfọ ati ibẹwo alaisan laisi iyọnda ẹni ti o pe, yatọ si ase igbeyawo; nitori pe ounjẹ le ma to.",
+    "Ohun ti a fẹ ni pipa ẹni ti adanwo ba laṣẹ pẹlu suuru ṣaaju ki iku to ṣẹlẹ; ki o le ṣẹlẹ nigba ti o yọnu si kadara Ọlọhun.",
+    "Sisọ fun ẹni ti a n pe fun ọrọ kan nipa ọrọ ti a n pe e fun.",
+    "Ẹtọ atunpe.",
+    "Dandan siṣaaju salamọ ṣaaju ọrọ.",
+    "Ibẹwo alaisan koda ti o ba kere ni ọla tabi ọmọde kekere wa ninu awọn iwa alapọnle, nitori naa ko yẹ ki awọn ẹni ọla ge awọn eniyan kuro ninu ọla wọn.",
+    "Ẹtọ ki ọmọlẹyin bi imaamu rẹ ati olukọ rẹ leere nipa ohun ti o ru u loju.",
+    "Siṣaaju iwa ọmọluabi ṣaaju ibeere han gbangba ninu ọrọ Sa'd ọmọ Ubaadah: «يا رسول الله ما هذا»."
+   ],
+   "backSentences": [
+    "The hadith is evidence that patience is obligatory;",
+    "because the Messenger, peace and blessings of Allah be upon him, said: «مرها فلتصبر ولتحتسب».",
+    "The permissibility of asking people of virtue to come to the dying, and supplicating for the dead.",
+    "The recommendation of fulfilling the oath of one who swears, if he swears to you about doing a permissible thing.",
+    "Encouragement to compassion for Allah's creatures and mercy to them.",
+    "Fear of hardness of heart and dryness of the eye.",
+    "The permissibility of weeping without wailing.",
+    "Consoling the one upon whom calamity has descended with what lightens the pain of his calamity.",
+    "The permissibility of walking with the person invited to a condolence and to visiting the sick without the inviter's permission, unlike a wedding feast;",
+    "because the food may not be enough.",
+    "The recommendation of commanding the afflicted to be patient before death occurs;",
+    "so that it occurs while she is content with Allah's decree.",
+    "Telling the one who is called for a matter about the matter he is called for.",
+    "The permissibility of repeating the invitation.",
+    "The obligation of giving the greeting of peace before speech.",
+    "Visiting the sick, even if he is lower in virtue or a small boy, is among noble manners, and so people of virtue should not cut people off from their virtue.",
+    "The permissibility of a follower asking his leader and teacher about what is unclear to him.",
+    "Putting good manners before the question is plain in the saying of Sa'd ibn Ubada: «يا رسول الله ما هذا»."
+   ],
+   "backTranslation": "The hadith is evidence that patience is obligatory; because the Messenger, peace and blessings of Allah be upon him, said: «مرها فلتصبر ولتحتسب». The permissibility of asking people of virtue to come to the dying, and supplicating for the dead. The recommendation of fulfilling the oath of one who swears, if he swears to you about doing a permissible thing. Encouragement to compassion for Allah's creatures and mercy to them. Fear of hardness of heart and dryness of the eye. The permissibility of weeping without wailing. Consoling the one upon whom calamity has descended with what lightens the pain of his calamity. The permissibility of walking with the person invited to a condolence and to visiting the sick without the inviter's permission, unlike a wedding feast; because the food may not be enough. The recommendation of commanding the afflicted to be patient before death occurs; so that it occurs while she is content with Allah's decree. Telling the one who is called for a matter about the matter he is called for. The permissibility of repeating the invitation. The obligation of giving the greeting of peace before speech. Visiting the sick, even if he is lower in virtue or a small boy, is among noble manners, and so people of virtue should not cut people off from their virtue. The permissibility of a follower asking his leader and teacher about what is unclear to him. Putting good manners before the question is plain in the saying of Sa'd ibn Ubada: «يا رسول الله ما هذا».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "مرها فلتصبر ولتحتسب",
+    "يا رسول الله ما هذا"
+   ],
+   "keptMore": [
+    {
+     "ar": "مرها فلتصبر ولتحتسب",
+     "why": "speech"
+    },
+    {
+     "ar": "يا رسول الله ما هذا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3293:sharh",
+   "hadith": "3293",
+   "field": "sharh",
+   "ar": "إِذا أراد المسلمُ فعلَ أمرٍ مما لا يَعلمُ وجهَ الصواب فيه، فإنه يُشرع له أن يصليَ صلاةَ الاستخارة حيث كان النبي صلى الله عليه وسلم يُعلِّم أصحابَه رضي الله عنهم هذه الصلاة كما يُعلّمهم السورة من القرآن، فيصلي ركعتين من غير صلاة الفريضة، ثم يدعو الله قائلًا: \n\n«اللهم إني أستخيرك» بطلب التوفيق لخير الأمرين، وأسألك «بعلمك» الواسع الذي أحاط بكل شيء، «وأستقدرك» أن تجعلني قادرًا حيث لا حول لي ولا قوة إلا بك «بقدرتك» النافذة فأنت لا يعجزك شيء، «وأسألك من فضلك» وإحسانك «العظيم» الواسع؛ حيث عطاؤك فضل منك، وليس لأحد عليك حق في نعمة؛ «فإنك تقدر» على كل شيء، وأنا ضعيف عاجز «ولا أقدر» على شيءٍ إلا بإعانة منك، «و» أنت «تعلم» بعلمك الشَّامل المحيط بالظَّواهر والبواطن، وبالخير والشَّر، «و» أنا «لا أعلم» شيئًا إلا بتوفيقك وهدايتك، «وأنت علام الغيوب» فلك العلم المطلق، والقدرة النافذة، وليس لغيرك من ذلك إلا ما قدرت له وما أقدرته عليه. \n\nثم يدعو المسلم ربَّه، ويسمّي حاجتَه فيقول: «اللهم» إني فوّضت أمري إليك فـ «إن كنت تعلم» في علمك أنَّ هذا الأمرَ «ويسمي حاجته» كشراء هذه الدَّار، أو في شراء هذه السَّيارة، أو في نكاح هذه المرأة أو غير ذلك... \n\nفإن كان هذا الأمر قد سَبق في علمك أنه فيه «خير لي في ديني» الذي هو عصمة أمري، «ومعاشي» في دنياي «وعاقبة أمري» وما يؤول إليه أمري، أو قال: «في عاجل أمري وآجله» في الدنيا والآخرة؛ «فاقدره» وهيِّئه ونجِّزه «لي»، وسهله «ويسّره لي»، «ثم بارك» وكثّر الخير «لي فيه»، «وإن كنت تعلم» يا الله «أن هذا الأمر» الذي استخرت عليه «شر لي في ديني ومعاشي وعاقبة أمري -أو قال: في عاجل أمري وآجله- فاصرفه عني واصرفني عنه، واقدر لي الخير حيث كان، ثم أرضني به» وبجميع قضائك مما أحب ومما أكره.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3293",
+   "sentences": [
+    "Ti Musulumi ba fẹ ṣe ọrọ kan ti ko mọ ọna ti o tọ ninu rẹ, a ṣe e ni ofin fun un lati ki irun istikhaarah, nitori pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a maa n kọ awọn alabaarin rẹ, ki Ọlọhun yọnu si wọn, ni irun yii «كما يُعلّمهم السورة من القرآن», nigba naa yoo ki «ركعتين من غير» irun ọranyan, lẹyin naa yoo ṣe adua si Ọlọhun pe:",
+    "«اللهم إني أستخيرك», nipa bibeere aṣeyọri ninu eyi ti o dara ju ninu ọrọ mejeeji, mo si n beere lọwọ Rẹ «بعلمك» ti o gbooro ti o yi gbogbo nnkan ka, «وأستقدرك», ki O sọ mi di alagbara nitori ko si ọgbọn tabi agbara fun mi afi pẹlu Rẹ, «بقدرتك» ti o n ṣẹ, nitori ko si ohun ti o le ka Ọ lara, «وأسألك من فضلك» ati oore Rẹ «العظيم» ti o gbooro;",
+    "nitori pe ẹbun Rẹ jẹ ọla lati ọdọ Rẹ, ko si si ẹnikan ti o ni ẹtọ lori Rẹ ninu idẹra kan;",
+    "«فإنك تقدر» lori gbogbo nnkan, emi si jẹ alailera alaini-agbara, «ولا أقدر» lori nnkan kan afi pẹlu iranlọwọ lati ọdọ Rẹ, Iwọ si «تعلم» pẹlu imọ Rẹ ti o kari ohun ti o han ati ohun ti o pamọ, oore ati aburu, emi si «لا أعلم» nnkan kan afi pẹlu aṣeyọri ati imọna Rẹ, «وأنت علام الغيوب», Tirẹ ni imọ ti ko ni aala ati agbara ti o n ṣẹ, ko si si ẹlomiran ti o ni nnkan kan ninu iyẹn afi ohun ti O kọ fun un ti O si fun un ni agbara lori rẹ.",
+    "Lẹyin naa Musulumi yoo pe Oluwa rẹ, yoo si darukọ bukaata rẹ, yoo sọ pe: «اللهم», mo fi ọrọ mi le Ọ lọwọ, «إن كنت تعلم» ninu imọ Rẹ pe ọrọ yii «ويسمي حاجته», gẹgẹ bii rira ile yii, tabi rira ọkọ yii, tabi fifẹ obinrin yii tabi omiran...",
+    "Ti o ba ti ṣaaju ninu imọ Rẹ pe ọrọ yii ni «خير لي في ديني» ti o jẹ aabo ọrọ mi, «ومعاشي» ninu ayé mi, «وعاقبة أمري» ati ibi ti ọrọ mi yoo yọri si, tabi o sọ pe: «في عاجل أمري وآجله», ni ayé ati ni ọrun;",
+    "«فاقدره», pese rẹ ki O si mu u ṣẹ «لي», ki O si rọrun rẹ, «ويسّره لي», «ثم بارك», ki O si pọ oore rẹ «لي فيه», «وإن كنت تعلم» Ọlọhun, «أن هذا الأمر» ti mo wa itọsọna nipa rẹ «شر لي في ديني ومعاشي وعاقبة أمري -أو قال: في عاجل أمري وآجله- فاصرفه عني واصرفني عنه، واقدر لي الخير حيث كان، ثم أرضني به» ati pẹlu gbogbo idajọ Rẹ, ninu ohun ti mo fẹran ati ohun ti mo korira."
+   ],
+   "breaks": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "text": "Ti Musulumi ba fẹ ṣe ọrọ kan ti ko mọ ọna ti o tọ ninu rẹ, a ṣe e ni ofin fun un lati ki irun istikhaarah, nitori pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a maa n kọ awọn alabaarin rẹ, ki Ọlọhun yọnu si wọn, ni irun yii «كما يُعلّمهم السورة من القرآن», nigba naa yoo ki «ركعتين من غير» irun ọranyan, lẹyin naa yoo ṣe adua si Ọlọhun pe:\n\n«اللهم إني أستخيرك», nipa bibeere aṣeyọri ninu eyi ti o dara ju ninu ọrọ mejeeji, mo si n beere lọwọ Rẹ «بعلمك» ti o gbooro ti o yi gbogbo nnkan ka, «وأستقدرك», ki O sọ mi di alagbara nitori ko si ọgbọn tabi agbara fun mi afi pẹlu Rẹ, «بقدرتك» ti o n ṣẹ, nitori ko si ohun ti o le ka Ọ lara, «وأسألك من فضلك» ati oore Rẹ «العظيم» ti o gbooro; nitori pe ẹbun Rẹ jẹ ọla lati ọdọ Rẹ, ko si si ẹnikan ti o ni ẹtọ lori Rẹ ninu idẹra kan; «فإنك تقدر» lori gbogbo nnkan, emi si jẹ alailera alaini-agbara, «ولا أقدر» lori nnkan kan afi pẹlu iranlọwọ lati ọdọ Rẹ, Iwọ si «تعلم» pẹlu imọ Rẹ ti o kari ohun ti o han ati ohun ti o pamọ, oore ati aburu, emi si «لا أعلم» nnkan kan afi pẹlu aṣeyọri ati imọna Rẹ, «وأنت علام الغيوب», Tirẹ ni imọ ti ko ni aala ati agbara ti o n ṣẹ, ko si si ẹlomiran ti o ni nnkan kan ninu iyẹn afi ohun ti O kọ fun un ti O si fun un ni agbara lori rẹ.\n\nLẹyin naa Musulumi yoo pe Oluwa rẹ, yoo si darukọ bukaata rẹ, yoo sọ pe: «اللهم», mo fi ọrọ mi le Ọ lọwọ, «إن كنت تعلم» ninu imọ Rẹ pe ọrọ yii «ويسمي حاجته», gẹgẹ bii rira ile yii, tabi rira ọkọ yii, tabi fifẹ obinrin yii tabi omiran...\n\nTi o ba ti ṣaaju ninu imọ Rẹ pe ọrọ yii ni «خير لي في ديني» ti o jẹ aabo ọrọ mi, «ومعاشي» ninu ayé mi, «وعاقبة أمري» ati ibi ti ọrọ mi yoo yọri si, tabi o sọ pe: «في عاجل أمري وآجله», ni ayé ati ni ọrun; «فاقدره», pese rẹ ki O si mu u ṣẹ «لي», ki O si rọrun rẹ, «ويسّره لي», «ثم بارك», ki O si pọ oore rẹ «لي فيه», «وإن كنت تعلم» Ọlọhun, «أن هذا الأمر» ti mo wa itọsọna nipa rẹ «شر لي في ديني ومعاشي وعاقبة أمري -أو قال: في عاجل أمري وآجله- فاصرفه عني واصرفني عنه، واقدر لي الخير حيث كان، ثم أرضني به» ati pẹlu gbogbo idajọ Rẹ, ninu ohun ti mo fẹran ati ohun ti mo korira.",
+   "backSentences": [
+    "If the Muslim wants to do a matter in which he does not know the right course, it is legislated for him to pray the prayer of Istikharah, as the Prophet, peace and blessings of Allah be upon him, used to teach his companions, may Allah be pleased with them, this prayer «كما يُعلّمهم السورة من القرآن», so he prays «ركعتين من غير» an obligatory prayer, then supplicates to Allah saying:",
+    "«اللهم إني أستخيرك», by asking for success in the better of the two matters, and I ask You «بعلمك», vast, which encompasses everything, «وأستقدرك», that You make me able, as I have no power nor strength except through You, «بقدرتك», effective, for nothing is beyond You, «وأسألك من فضلك» and Your kindness, «العظيم», vast;",
+    "since Your giving is a bounty from You, and no one has a right over You in a blessing;",
+    "«فإنك تقدر» over everything, and I am weak and helpless, «ولا أقدر» over anything except with help from You, and You «تعلم» with Your knowledge that encompasses the outward and the inward, good and evil, and I «لا أعلم» anything except with Your granting success and Your guidance, «وأنت علام الغيوب», for Yours is absolute knowledge and effective power, and others have none of that except what You decreed for them and enabled them to do.",
+    "Then the Muslim supplicates to his Lord and names his need, saying: «اللهم», I have entrusted my matter to You, so «إن كنت تعلم» in Your knowledge that this matter «ويسمي حاجته», such as buying this house, or buying this car, or marrying this woman, or other than that...",
+    "If it has preceded in Your knowledge that this matter has in it «خير لي في ديني», which is the safeguard of my affair, «ومعاشي» in my world, «وعاقبة أمري» and what my affair comes to, or he said: «في عاجل أمري وآجله», in this world and the Hereafter;",
+    "«فاقدره», prepare it and accomplish it «لي», and make it easy, «ويسّره لي», «ثم بارك», and increase the good «لي فيه», «وإن كنت تعلم», O Allah, «أن هذا الأمر» about which I sought guidance «شر لي في ديني ومعاشي وعاقبة أمري -أو قال: في عاجل أمري وآجله- فاصرفه عني واصرفني عنه، واقدر لي الخير حيث كان، ثم أرضني به» and with all Your decree, of what I love and what I dislike."
+   ],
+   "backTranslation": "If the Muslim wants to do a matter in which he does not know the right course, it is legislated for him to pray the prayer of Istikharah, as the Prophet, peace and blessings of Allah be upon him, used to teach his companions, may Allah be pleased with them, this prayer «كما يُعلّمهم السورة من القرآن», so he prays «ركعتين من غير» an obligatory prayer, then supplicates to Allah saying: «اللهم إني أستخيرك», by asking for success in the better of the two matters, and I ask You «بعلمك», vast, which encompasses everything, «وأستقدرك», that You make me able, as I have no power nor strength except through You, «بقدرتك», effective, for nothing is beyond You, «وأسألك من فضلك» and Your kindness, «العظيم», vast; since Your giving is a bounty from You, and no one has a right over You in a blessing; «فإنك تقدر» over everything, and I am weak and helpless, «ولا أقدر» over anything except with help from You, and You «تعلم» with Your knowledge that encompasses the outward and the inward, good and evil, and I «لا أعلم» anything except with Your granting success and Your guidance, «وأنت علام الغيوب», for Yours is absolute knowledge and effective power, and others have none of that except what You decreed for them and enabled them to do. Then the Muslim supplicates to his Lord and names his need, saying: «اللهم», I have entrusted my matter to You, so «إن كنت تعلم» in Your knowledge that this matter «ويسمي حاجته», such as buying this house, or buying this car, or marrying this woman, or other than that... If it has preceded in Your knowledge that this matter has in it «خير لي في ديني», which is the safeguard of my affair, «ومعاشي» in my world, «وعاقبة أمري» and what my affair comes to, or he said: «في عاجل أمري وآجله», in this world and the Hereafter; «فاقدره», prepare it and accomplish it «لي», and make it easy, «ويسّره لي», «ثم بارك», and increase the good «لي فيه», «وإن كنت تعلم», O Allah, «أن هذا الأمر» about which I sought guidance «شر لي في ديني ومعاشي وعاقبة أمري -أو قال: في عاجل أمري وآجله- فاصرفه عني واصرفني عنه، واقدر لي الخير حيث كان، ثم أرضني به» and with all Your decree, of what I love and what I dislike.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.muslim",
+    "s.nabi",
+    "s.ra",
+    "s.salah"
+   ],
+   "keptArabic": [
+    "كما يُعلّمهم السورة من القرآن",
+    "ركعتين من غير",
+    "اللهم إني أستخيرك",
+    "بعلمك",
+    "وأستقدرك",
+    "بقدرتك",
+    "وأسألك من فضلك",
+    "العظيم",
+    "فإنك تقدر",
+    "ولا أقدر",
+    "تعلم",
+    "لا أعلم",
+    "وأنت علام الغيوب",
+    "اللهم",
+    "إن كنت تعلم",
+    "ويسمي حاجته",
+    "خير لي في ديني",
+    "ومعاشي",
+    "وعاقبة أمري",
+    "في عاجل أمري وآجله",
+    "فاقدره",
+    "لي",
+    "ويسّره لي",
+    "ثم بارك",
+    "لي فيه",
+    "وإن كنت تعلم",
+    "أن هذا الأمر",
+    "شر لي في ديني ومعاشي وعاقبة أمري -أو قال: في عاجل أمري وآجله- فاصرفه عني واصرفني عنه، واقدر لي الخير حيث كان، ثم أرضني به"
+   ],
+   "keptMore": [
+    {
+     "ar": "كما يُعلّمهم السورة من القرآن",
+     "why": "speech"
+    },
+    {
+     "ar": "ركعتين من غير",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3293:benefits",
+   "hadith": "3293",
+   "field": "benefits",
+   "ar": [
+    "شدة حرص النبي صلى الله عليه وسلم على تعليم أصحابه رضي الله عنهم هذه الصلاة؛ لما فيها من منفعة وخير عظيم.",
+    "استحباب الاستخارة والدعاء المأثور بعدها.",
+    "الاستخارة تستحب في الأمور المباحة التي يحصل فيها التردد، ولا تكون في الأمر الواجب أو المستحب؛ لأن الأصل فعلهما، لكن يمكن أن يستخير فيما يتعلق بها، كاختيار الرفقة في العمرة أو الحج.",
+    "الواجب والمستحب لا يُستخار في فعلِهما، والحرام والمكروه لا يُستخار في تركهما.",
+    "يؤخر الدعاء عن الصلاة؛ لقوله صلى الله عليه وسلم: \"ثم ليقل...\"، وإن قيل قبل السلام فلا بأس.",
+    "يجب على العبد أن يرد الأمور كلها إلى الله، ويجب عليه التَّبَرِّي من حوله وقوته؛ لأنه لا حول له ولا قوة إلا بالله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3293",
+   "sentences": [
+    "Itara nla Anabi ki ikẹ ati ọla Ọlọhun maa ba a lati kọ awọn alabaarin rẹ, ki Ọlọhun yọnu si wọn, ni irun yii;",
+    "nitori anfaani ati oore nla ti o wa ninu rẹ.",
+    "Ohun ti a fẹ ni istikhaarah ati adua ti a gba wa lẹyin rẹ.",
+    "Istikhaarah jẹ ohun ti a fẹ ninu awọn ọrọ ti o lẹtọọ ti iyemeji maa n waye ninu wọn, ki i si i ṣe ninu ọrọ ọranyan tabi eyi ti a fẹ;",
+    "nitori pe ipilẹ ni ṣiṣe wọn, ṣugbọn o le wa itọsọna ninu ohun ti o jẹ mọ wọn, gẹgẹ bii yiyan awọn alabaarin ninu umrah tabi hajj.",
+    "Ọranyan ati eyi ti a fẹ, a ki i wa itọsọna nipa ṣiṣe wọn, eewọ ati eyi ti a korira, a ki i wa itọsọna nipa fifi wọn silẹ.",
+    "Adua maa n wa lẹyin irun;",
+    "nitori ọrọ rẹ ki ikẹ ati ọla Ọlọhun maa ba a: «ثم ليقل»..., ti a ba si sọ ọ ṣaaju salamọ, ko si laifi.",
+    "O jẹ dandan fun ẹru lati da gbogbo ọrọ pada si ọdọ Ọlọhun, o si jẹ dandan fun un lati bọ kuro ninu ọgbọn ati agbara rẹ;",
+    "nitori pe ko si ọgbọn tabi agbara fun un afi pẹlu Ọlọhun."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    8
+   ],
+   "text": [
+    "Itara nla Anabi ki ikẹ ati ọla Ọlọhun maa ba a lati kọ awọn alabaarin rẹ, ki Ọlọhun yọnu si wọn, ni irun yii; nitori anfaani ati oore nla ti o wa ninu rẹ.",
+    "Ohun ti a fẹ ni istikhaarah ati adua ti a gba wa lẹyin rẹ.",
+    "Istikhaarah jẹ ohun ti a fẹ ninu awọn ọrọ ti o lẹtọọ ti iyemeji maa n waye ninu wọn, ki i si i ṣe ninu ọrọ ọranyan tabi eyi ti a fẹ; nitori pe ipilẹ ni ṣiṣe wọn, ṣugbọn o le wa itọsọna ninu ohun ti o jẹ mọ wọn, gẹgẹ bii yiyan awọn alabaarin ninu umrah tabi hajj.",
+    "Ọranyan ati eyi ti a fẹ, a ki i wa itọsọna nipa ṣiṣe wọn, eewọ ati eyi ti a korira, a ki i wa itọsọna nipa fifi wọn silẹ.",
+    "Adua maa n wa lẹyin irun; nitori ọrọ rẹ ki ikẹ ati ọla Ọlọhun maa ba a: «ثم ليقل»..., ti a ba si sọ ọ ṣaaju salamọ, ko si laifi.",
+    "O jẹ dandan fun ẹru lati da gbogbo ọrọ pada si ọdọ Ọlọhun, o si jẹ dandan fun un lati bọ kuro ninu ọgbọn ati agbara rẹ; nitori pe ko si ọgbọn tabi agbara fun un afi pẹlu Ọlọhun."
+   ],
+   "backSentences": [
+    "The Prophet's great eagerness, peace and blessings of Allah be upon him, to teach his companions, may Allah be pleased with them, this prayer;",
+    "for what is in it of benefit and great good.",
+    "The recommendation of Istikharah and the reported supplication after it.",
+    "Istikharah is recommended in permissible matters in which hesitation occurs, and it is not in an obligatory or recommended matter;",
+    "because the basis is to do them; but one may seek guidance in what relates to them, such as choosing companions in Umrah or Hajj.",
+    "The obligatory and the recommended are not the subject of Istikharah for doing them, and the forbidden and the disliked are not the subject of Istikharah for leaving them.",
+    "The supplication is delayed until after the prayer;",
+    "because of his saying, peace and blessings of Allah be upon him: «ثم ليقل»..., and if it is said before the salam there is no harm.",
+    "The servant must refer all matters to Allah, and must disown his own power and strength;",
+    "because he has no power nor strength except through Allah."
+   ],
+   "backTranslation": "The Prophet's great eagerness, peace and blessings of Allah be upon him, to teach his companions, may Allah be pleased with them, this prayer; for what is in it of benefit and great good. The recommendation of Istikharah and the reported supplication after it. Istikharah is recommended in permissible matters in which hesitation occurs, and it is not in an obligatory or recommended matter; because the basis is to do them; but one may seek guidance in what relates to them, such as choosing companions in Umrah or Hajj. The obligatory and the recommended are not the subject of Istikharah for doing them, and the forbidden and the disliked are not the subject of Istikharah for leaving them. The supplication is delayed until after the prayer; because of his saying, peace and blessings of Allah be upon him: «ثم ليقل»..., and if it is said before the salam there is no harm. The servant must refer all matters to Allah, and must disown his own power and strength; because he has no power nor strength except through Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.hajj",
+    "s.nabi",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.umrah"
+   ],
+   "keptArabic": [
+    "ثم ليقل"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3305:sharh",
+   "hadith": "3305",
+   "field": "sharh",
+   "ar": "جاء رجل ٌ إلى النبي صلى الله عليه وسلم وطلب منه أن يجعله عاملاً على منصب من المناصب كبقية الذين ولاهم، فإنّه أخبره النبي -عليه السلام- بأمر وهو أنه عليه وعلى أصحابه أن يصبروا على ما يلقونه من ظلم وجور في المستقبل من حكام ينفردون بالمال والخيرات دون رعيتهم، فأمرهم بالصبر حتى يردوا عليه حوضه -عليه السلام-.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3305",
+   "sentences": [
+    "Ọkunrin kan wa ba Anabi ki ikẹ ati ọla Ọlọhun maa ba a, o si beere lọwọ rẹ ki o fi i ṣe oṣiṣẹ lori ipo kan ninu awọn ipo gẹgẹ bii awọn yooku ti o fi jẹ, Anabi ki ọla maa ba a si sọ ọrọ kan fun un, oun ni pe o jẹ dandan fun oun ati awọn alabaarin rẹ lati ṣe suuru lori ohun ti wọn yoo ba pade ninu abosi ati iwa ika ni ọjọ iwaju lati ọdọ awọn adari ti yoo maa ya dukia ati awọn oore sọtọ fun ara wọn laisi awọn ara ilu wọn, nitori naa o pa wọn laṣẹ suuru titi wọn yoo fi ba a ni adagun rẹ, ki ọla maa ba a."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ọkunrin kan wa ba Anabi ki ikẹ ati ọla Ọlọhun maa ba a, o si beere lọwọ rẹ ki o fi i ṣe oṣiṣẹ lori ipo kan ninu awọn ipo gẹgẹ bii awọn yooku ti o fi jẹ, Anabi ki ọla maa ba a si sọ ọrọ kan fun un, oun ni pe o jẹ dandan fun oun ati awọn alabaarin rẹ lati ṣe suuru lori ohun ti wọn yoo ba pade ninu abosi ati iwa ika ni ọjọ iwaju lati ọdọ awọn adari ti yoo maa ya dukia ati awọn oore sọtọ fun ara wọn laisi awọn ara ilu wọn, nitori naa o pa wọn laṣẹ suuru titi wọn yoo fi ba a ni adagun rẹ, ki ọla maa ba a.",
+   "backSentences": [
+    "A man came to the Prophet, peace and blessings of Allah be upon him, and asked him to appoint him as an official over one of the posts like the rest whom he had appointed, so the Prophet, peace be upon him, told him of a matter, which is that he and his companions must be patient with the injustice and oppression they will meet in the future from rulers who keep wealth and good things to themselves without their subjects, so he commanded them to be patient until they come to him at his Pond, peace be upon him."
+   ],
+   "backTranslation": "A man came to the Prophet, peace and blessings of Allah be upon him, and asked him to appoint him as an official over one of the posts like the rest whom he had appointed, so the Prophet, peace be upon him, told him of a matter, which is that he and his companions must be patient with the injustice and oppression they will meet in the future from rulers who keep wealth and good things to themselves without their subjects, so he commanded them to be patient until they come to him at his Pond, peace be upon him.",
+   "glossaryTerms": [
+    "s.as",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3305:benefits",
+   "hadith": "3305",
+   "field": "benefits",
+   "ar": [
+    "معجزة النبي -صلى الله عليه وسلم- في الإخبار عما سيقع في المستقبل.",
+    "الأفضل عدم طلب الولاية إلا إذا كان أهلا لها وليس من أحد ينافسه عليها.",
+    "بُعد نظره -صلى الله عليه وسلم- وعدم ترشيحه أحدًا لولاية لا يكون كفؤًا لها.",
+    "الصبر عند فساد الأمور، وعدم تولية أصحاب الكفاءة.",
+    "أفاد قوله \"سَتَلقَون بَعدِي أَثَرَة\" نفي ظن السائل أن رسول الله -صلى الله عليه وسلم- آثر الذي ولاَّه عليه؛ فبيَّن -صلى الله عليه وسلم- أن ذلك لا يقع في زمانه، وأنه لم يخصه بذلك لذاته وإنما لمصلحة المسلمين وإن الاستئثار للحظ الدنيوي إنما يقع بعده.",
+    "الصبر على ظلم الحاكم إذا استأثر بدنيا، وعدم الخروج عليه ما لم يأت بكفر بَوَاح.",
+    "فيه بيان منقبة للأنصار وأنهم ممن يرد الحوض على رسول الله -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3305",
+   "sentences": [
+    "Iṣẹ iyanu Anabi ki ikẹ ati ọla Ọlọhun maa ba a nipa sisọ ohun ti yoo ṣẹlẹ ni ọjọ iwaju.",
+    "Ohun ti o dara ju ni ki eniyan ma beere ipo aṣẹ afi ti o ba tọ si i ti ko si si ẹnikan ti n ba a du u.",
+    "Iriran jinna rẹ ki ikẹ ati ọla Ọlọhun maa ba a ati pe ko yan ẹnikẹni si ipo ti ko tọ si.",
+    "Suuru nigba ti awọn ọrọ ba bajẹ, ti a ko si yan awọn ti o tọ si ipo.",
+    "Ọrọ rẹ «سَتَلقَون بَعدِي أَثَرَة» ṣe anfaani lati le erongba onibeere lọ pe Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ṣe ojuṣaaju fun ẹni ti o fi jẹ lori rẹ;",
+    "O si ṣalaye ki ikẹ ati ọla Ọlọhun maa ba a pe iyẹn ko ni ṣẹlẹ ni asiko rẹ, ati pe ko ṣe ẹni naa lẹsa nitori ara rẹ, bi ko ṣe nitori anfaani awọn Musulumi, ati pe yiya nnkan sọtọ fun ipin ayé yoo ṣẹlẹ lẹyin rẹ nikan.",
+    "Suuru lori abosi adari ti o ba ya ayé sọtọ fun ara rẹ, ati aijade lodi si i niwọn igba ti ko ba mu aigbagbọ ti o han gbangba wa.",
+    "Alaye ọla kan fun awọn Ansaar wa ninu rẹ, ati pe wọn wa ninu awọn ti yoo ba Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ni adagun naa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "text": [
+    "Iṣẹ iyanu Anabi ki ikẹ ati ọla Ọlọhun maa ba a nipa sisọ ohun ti yoo ṣẹlẹ ni ọjọ iwaju.",
+    "Ohun ti o dara ju ni ki eniyan ma beere ipo aṣẹ afi ti o ba tọ si i ti ko si si ẹnikan ti n ba a du u.",
+    "Iriran jinna rẹ ki ikẹ ati ọla Ọlọhun maa ba a ati pe ko yan ẹnikẹni si ipo ti ko tọ si.",
+    "Suuru nigba ti awọn ọrọ ba bajẹ, ti a ko si yan awọn ti o tọ si ipo.",
+    "Ọrọ rẹ «سَتَلقَون بَعدِي أَثَرَة» ṣe anfaani lati le erongba onibeere lọ pe Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ṣe ojuṣaaju fun ẹni ti o fi jẹ lori rẹ; O si ṣalaye ki ikẹ ati ọla Ọlọhun maa ba a pe iyẹn ko ni ṣẹlẹ ni asiko rẹ, ati pe ko ṣe ẹni naa lẹsa nitori ara rẹ, bi ko ṣe nitori anfaani awọn Musulumi, ati pe yiya nnkan sọtọ fun ipin ayé yoo ṣẹlẹ lẹyin rẹ nikan.",
+    "Suuru lori abosi adari ti o ba ya ayé sọtọ fun ara rẹ, ati aijade lodi si i niwọn igba ti ko ba mu aigbagbọ ti o han gbangba wa.",
+    "Alaye ọla kan fun awọn Ansaar wa ninu rẹ, ati pe wọn wa ninu awọn ti yoo ba Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ni adagun naa."
+   ],
+   "backSentences": [
+    "The miracle of the Prophet, peace and blessings of Allah be upon him, in telling what will happen in the future.",
+    "Best is not asking for authority unless one is fit for it and there is no one competing with him for it.",
+    "His far sight, peace and blessings of Allah be upon him, and his not putting anyone forward for an authority he is not fit for.",
+    "Patience when affairs are corrupted and the competent are not appointed.",
+    "His saying «سَتَلقَون بَعدِي أَثَرَة» served to remove the questioner's thought that the Messenger of Allah, peace and blessings of Allah be upon him, had preferred the one he appointed over him;",
+    "So he made clear, peace and blessings of Allah be upon him, that this does not happen in his time, and that he did not single him out with it for his own sake but for the welfare of the Muslims, and that keeping things to oneself for a worldly share will only happen after him.",
+    "Patience with the ruler's injustice if he keeps the world to himself, and not rebelling against him as long as he does not bring open disbelief.",
+    "In it is the statement of a merit of the Ansar, and that they are among those who will come to the Pond to the Messenger of Allah, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "The miracle of the Prophet, peace and blessings of Allah be upon him, in telling what will happen in the future. Best is not asking for authority unless one is fit for it and there is no one competing with him for it. His far sight, peace and blessings of Allah be upon him, and his not putting anyone forward for an authority he is not fit for. Patience when affairs are corrupted and the competent are not appointed. His saying «سَتَلقَون بَعدِي أَثَرَة» served to remove the questioner's thought that the Messenger of Allah, peace and blessings of Allah be upon him, had preferred the one he appointed over him; So he made clear, peace and blessings of Allah be upon him, that this does not happen in his time, and that he did not single him out with it for his own sake but for the welfare of the Muslims, and that keeping things to oneself for a worldly share will only happen after him. Patience with the ruler's injustice if he keeps the world to himself, and not rebelling against him as long as he does not bring open disbelief. In it is the statement of a merit of the Ansar, and that they are among those who will come to the Pond to the Messenger of Allah, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "سَتَلقَون بَعدِي أَثَرَة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -8827,6 +9403,10 @@
   {
    "id": "3261:sharh",
    "reason": "Sentence 2 quotes in parentheses the Prophet's words on pride «إنه بطر الحق وغمط الناس», and sentence 12 brings unquoted another narration («فيضع الله عليها رجله … وتقول: قط قط»), hadiths with no number in our data: decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3284:sharh",
+   "reason": "The explanation retells the hadith in its own words: the checker's own three spans already keep 0.52 of its Arabic words in Arabic, and with the other runs of the hadith's words kept as decision 114 asks («إذا توضأ المسلم أو المؤمن فغسل وجهه», «خرج من وجهه كل خطيئة», «نظر إليها بعينيه مع الماء», «حتى يخرج نقيًّا من الذنوب») kept_share is 0.86; decision 79 («الشرح يعيد الحديث بلفظه»): left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
