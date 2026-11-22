@@ -7687,6 +7687,310 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:45",
+   "ar": "وما كنت - يا نبي الله - هناك حين قالت الملائكة: يا مريم إن الله يُبَشِّرْكِ بولد يكون وجوده بكلمة من الله، أي يقول له: \"كن\"، فيكون، اسمه المسيح عيسى ابن مريم، له الجاه العظيم في الدنيا والآخرة، ومن المقربين عند الله يوم القيامة.",
+   "sentences": [
+    "Adigu – Nabiga Alloow – halkaas ma aadan joogin “markay malaa’igtu tidhi: Maryameey! Alle wuxuu kuugu bishaaraynayaa” [Aal Cimraan 3:45, tarjumaadda macnaha ee Yacob] – ilmo uu jiritaankiisu ku yimaado erey Alle ka yimid, taasoo ah inuu ku yidhaahdo: Ahow, oo uu noqdo –, “magaciisuna yahay Al-Masiix, Ciisaa, ibnu Maryam” [Aal Cimraan 3:45, tarjumaadda macnaha ee Yacob], oo leh sharaf weyn adduunka iyo Aakhiro, kana mid ah kuwa Alle u dhow Maalinta Qiyaamaha."
+   ],
+   "text": "Adigu – Nabiga Alloow – halkaas ma aadan joogin “markay malaa’igtu tidhi: Maryameey! Alle wuxuu kuugu bishaaraynayaa” [Aal Cimraan 3:45, tarjumaadda macnaha ee Yacob] – ilmo uu jiritaankiisu ku yimaado erey Alle ka yimid, taasoo ah inuu ku yidhaahdo: Ahow, oo uu noqdo –, “magaciisuna yahay Al-Masiix, Ciisaa, ibnu Maryam” [Aal Cimraan 3:45, tarjumaadda macnaha ee Yacob], oo leh sharaf weyn adduunka iyo Aakhiro, kana mid ah kuwa Alle u dhow Maalinta Qiyaamaha.",
+   "backSentences": [
+    "You – O Prophet of Allah – were not there \"when the angels said: O Maryam, Allah gives you glad tidings\" [3:45, translation of the meanings by Yacob] – of a child whose existence comes by a word from Allah, that is, He says to him: Be, and he is –, \"whose name is the Messiah, Isa, son of Maryam\" [3:45, translation of the meanings by Yacob], having great standing in this world and the Hereafter, and among those near to Allah on the Day of Resurrection."
+   ],
+   "backTranslation": "You – O Prophet of Allah – were not there \"when the angels said: O Maryam, Allah gives you glad tidings\" [3:45, translation of the meanings by Yacob] – of a child whose existence comes by a word from Allah, that is, He says to him: Be, and he is –, \"whose name is the Messiah, Isa, son of Maryam\" [3:45, translation of the meanings by Yacob], having great standing in this world and the Hereafter, and among those near to Allah on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.malaikah",
+    "m.qiyamah"
+   ],
+   "termExceptions": {
+    "m.isa": "rendered inside Yacob's quote «magaciisuna yahay Al-Masiix, Ciisaa, ibnu Maryam», which spells the name «Ciisaa»"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:45",
+     "sura": 3,
+     "aya": 45,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "markay malaa’igtu tidhi: Maryameey! Alle wuxuu kuugu bishaaraynayaa",
+     "ar": "إِذْ قَالَتِ الْمَلَائِكَةُ يَا مَرْيَمُ إِنَّ اللَّهَ يُبَشِّرُكِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:45",
+     "sura": 3,
+     "aya": 45,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "magaciisuna yahay Al-Masiix, Ciisaa, ibnu Maryam",
+     "ar": "اسْمُهُ الْمَسِيحُ عِيسَى ابْنُ مَرْيَمَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:46",
+   "ar": "ويكلم الناس في المهد بعد ولادته، وكذلك يكلمهم في حال كهولته بما أوحاه الله إليه. وهذا تكليم النبوَّة والدعوة والإرشاد، وهو معدود من أهل الصلاح والفضل في قوله وعمله.",
+   "sentences": [
+    "Wuxuuna la hadlayaa dadka isagoo ku jira sariirta ilmaha dhalashadiisa ka dib, sidoo kalena wuu la hadlayaa markuu da’ dhexe gaadho, isagoo ku hadlaya waxa Alle u waxyooday.",
+    "Hadalkanina waa hadalka Nabinimada, dacwada iyo hagidda, wuxuuna ka mid yahay ehelka wanaagga iyo fadliga hadalkiisa iyo camalkiisaba."
+   ],
+   "text": "Wuxuuna la hadlayaa dadka isagoo ku jira sariirta ilmaha dhalashadiisa ka dib, sidoo kalena wuu la hadlayaa markuu da’ dhexe gaadho, isagoo ku hadlaya waxa Alle u waxyooday. Hadalkanina waa hadalka Nabinimada, dacwada iyo hagidda, wuxuuna ka mid yahay ehelka wanaagga iyo fadliga hadalkiisa iyo camalkiisaba.",
+   "backSentences": [
+    "And he speaks to people in the cradle after his birth, and likewise he speaks to them when he reaches middle age, speaking with what Allah revealed to him.",
+    "And this is the speech of prophethood, of calling and of guiding, and he is counted among the people of righteousness and virtue in his speech and his deeds."
+   ],
+   "backTranslation": "And he speaks to people in the cradle after his birth, and likewise he speaks to them when he reaches middle age, speaking with what Allah revealed to him. And this is the speech of prophethood, of calling and of guiding, and he is counted among the people of righteousness and virtue in his speech and his deeds.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:47",
+   "ar": "قالت مريم متعجبة من هذا الأمر: أنَّى يكون لي ولد وأنا لست بذات زوج ولا بَغِيٍّ؟ قال لها المَلَك: هذا الذي يحدث لكِ ليس بمستبعد على الإله القادر، الذي يوجِد ما يشاء من العدم، فإذا أراد إيجاد شيء فإنما يقول له: \"كُن\" فيكون.",
+   "sentences": [
+    "Maryam waxay tidhi iyadoo la yaaban arrintan: Sidee baan ilmo u yeelan anigoo aan nin qabin, oo aanan dhillo ahayn?",
+    "Malaggii wuxuu ku yidhi: Waxan kugu dhacaya kama fogaan karo Ilaaha awoodda leh, ee wuxuu doono ka abuura meel aan waxba ahayn; markuu doono inuu shay abuuro wuxuu uun ku yidhaahdaa: Ahow, waana noqdaa."
+   ],
+   "text": "Maryam waxay tidhi iyadoo la yaaban arrintan: Sidee baan ilmo u yeelan anigoo aan nin qabin, oo aanan dhillo ahayn? Malaggii wuxuu ku yidhi: Waxan kugu dhacaya kama fogaan karo Ilaaha awoodda leh, ee wuxuu doono ka abuura meel aan waxba ahayn; markuu doono inuu shay abuuro wuxuu uun ku yidhaahdaa: Ahow, waana noqdaa.",
+   "backSentences": [
+    "Maryam said, wondering at this matter: How can I have a child when I have no husband and I am not unchaste?",
+    "The angel said to her: What is happening to you is not far-fetched for the All-Powerful God, who brings into being what He wills from nothing; when He wills to bring a thing into being He only says to it: Be, and it is."
+   ],
+   "backTranslation": "Maryam said, wondering at this matter: How can I have a child when I have no husband and I am not unchaste? The angel said to her: What is happening to you is not far-fetched for the All-Powerful God, who brings into being what He wills from nothing; when He wills to bring a thing into being He only says to it: Be, and it is.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:48",
+   "ar": "ويعلمه الكتابة، والسداد في القول والفعل، والتوراة التي أوحاها الله إلى موسى عليه السلام، والإنجيل الذي أنزل الله عليه.",
+   "sentences": [
+    "Wuxuuna bari doonaa qoraalka, toosnaanta hadalka iyo falka, Towraadda uu Alle u waxyooday Muuse calayhi salaam, iyo Injiilka uu Alle ku soo dejiyey isaga."
+   ],
+   "text": "Wuxuuna bari doonaa qoraalka, toosnaanta hadalka iyo falka, Towraadda uu Alle u waxyooday Muuse calayhi salaam, iyo Injiilka uu Alle ku soo dejiyey isaga.",
+   "backSentences": [
+    "And He will teach him writing, being right in word and deed, the Torah which Allah revealed to Musa, peace be upon him, and the Gospel which Allah sent down upon him."
+   ],
+   "backTranslation": "And He will teach him writing, being right in word and deed, the Torah which Allah revealed to Musa, peace be upon him, and the Gospel which Allah sent down upon him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:49",
+   "ar": "ويجعله رسولا إلى بني إسرائيل، ويقول لهم: إني قد جئتكم بعلامة من ربكم تدلُّ على أني مرسل من الله، وهي أني أصنع لكم من الطين مثل شكل الطير، فأنفخ فيه فيكون طيرًا حقيقيا بإذن الله، وأَشفي مَن وُلِد أعمى، ومَن به برص، وأُحيي من كان ميتًا بإذن الله، وأخبركم بما تأكلون وتدَّخرون في بيوتكم من طعامكم. إن في هذه الأمور العظيمة التي ليست في قدرة البشر لدليلا على أني نبي الله ورسوله، إن كنتم مصدِّقين حجج الله وآياته، مقرِّين بتوحيده.",
+   "sentences": [
+    "Wuxuuna ka dhigayaa Rasuul loo diray ilmaha Israa’iil, oo wuxuu ku odhanayaa: Waxaan idiin la imid calaamo xagga Rabbigiin ah oo tusinaysa inaan ahay mid Alle soo diray, taasoo ah inaan dhoobo idiinka sameeyo “wax sida muuqaal shimbir leh, markaasaan afuufi oo ay noqon shimibir Idanka Alle” [Aal Cimraan 3:49, tarjumaadda macnaha ee Yacob] – shimbir dhab ah –, oo aan bogsiiyo kii indhoole ku dhashay iyo kii baras qaba, oo aan soo nooleeyo kii dhintay Idanka Alle, oo aan idiinka warramo waxaad cuntaan iyo waxaad guryihiinna ku kaydsataan oo cuntadiinna ah.",
+    "Arrimahan waaweyn ee aan awoodda bini’aadamka ku jirin waxaa ku sugan caddayn inaan ahay Nabiga Alle iyo Rasuulkiisa, haddaad rumaynaysaan xujooyinka Alle iyo aayadihiisa, oo aad qiraysaan Tawxiidkiisa."
+   ],
+   "text": "Wuxuuna ka dhigayaa Rasuul loo diray ilmaha Israa’iil, oo wuxuu ku odhanayaa: Waxaan idiin la imid calaamo xagga Rabbigiin ah oo tusinaysa inaan ahay mid Alle soo diray, taasoo ah inaan dhoobo idiinka sameeyo “wax sida muuqaal shimbir leh, markaasaan afuufi oo ay noqon shimibir Idanka Alle” [Aal Cimraan 3:49, tarjumaadda macnaha ee Yacob] – shimbir dhab ah –, oo aan bogsiiyo kii indhoole ku dhashay iyo kii baras qaba, oo aan soo nooleeyo kii dhintay Idanka Alle, oo aan idiinka warramo waxaad cuntaan iyo waxaad guryihiinna ku kaydsataan oo cuntadiinna ah. Arrimahan waaweyn ee aan awoodda bini’aadamka ku jirin waxaa ku sugan caddayn inaan ahay Nabiga Alle iyo Rasuulkiisa, haddaad rumaynaysaan xujooyinka Alle iyo aayadihiisa, oo aad qiraysaan Tawxiidkiisa.",
+   "backSentences": [
+    "And He makes him a Messenger to the Children of Israel, and he says to them: I have come to you with a sign from your Lord showing that I am sent by Allah, which is that I make for you from clay \"something like the shape of a bird, then I blow into it and it becomes a bird by the permission of Allah\" [3:49, translation of the meanings by Yacob] – a real bird –, and I heal the one born blind and the one who has leprosy, and I bring to life the one who was dead by the permission of Allah, and I tell you what you eat and what you store in your houses of your food.",
+    "In these great matters, which are not within the power of human beings, is proof that I am the Prophet of Allah and His Messenger, if you believe the proofs of Allah and His signs and affirm His oneness."
+   ],
+   "backTranslation": "And He makes him a Messenger to the Children of Israel, and he says to them: I have come to you with a sign from your Lord showing that I am sent by Allah, which is that I make for you from clay \"something like the shape of a bird, then I blow into it and it becomes a bird by the permission of Allah\" [3:49, translation of the meanings by Yacob] – a real bird –, and I heal the one born blind and the one who has leprosy, and I bring to life the one who was dead by the permission of Allah, and I tell you what you eat and what you store in your houses of your food. In these great matters, which are not within the power of human beings, is proof that I am the Prophet of Allah and His Messenger, if you believe the proofs of Allah and His signs and affirm His oneness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:49",
+     "sura": 3,
+     "aya": 49,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wax sida muuqaal shimbir leh, markaasaan afuufi oo ay noqon shimibir Idanka Alle",
+     "ar": "كَهَيْئَةِ الطَّيْرِ فَأَنفُخُ فِيهِ فَيَكُونُ طَيْرًا بِإِذْنِ اللَّهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:50",
+   "ar": "وجئتكم مصدقًا بما في التوراة، ولأحلَّ لكم بوحي من الله بعض ما حرَّمه الله عليكم تخفيفًا من الله ورحمة، وجئتكم بحجة من ربكم على صدق ما أقول لكم، فاتقوا الله ولا تخالفوا أمره، وأطيعوني فيما أبلغكم به عن الله.",
+   "sentences": [
+    "Waxaan idiin la imid aniga oo rumaynaya waxa ku jira Towraadda, iyo inaan waxyi Alle ka yimid ku idiin xalaaleeyo qaar ka mid ah waxa Alle idinka xaaraameeyey, fudeyd iyo naxariis Alle ka timid; waxaana idiin la imid xujo xagga Rabbigiin ah oo ku saabsan runta waxaan idiin sheegayo, ee Alle ka dhowrsanaada oo ha khilaafina amarkiisa, oo i adeeca waxaan Alle kaga idiin gudbinayo."
+   ],
+   "text": "Waxaan idiin la imid aniga oo rumaynaya waxa ku jira Towraadda, iyo inaan waxyi Alle ka yimid ku idiin xalaaleeyo qaar ka mid ah waxa Alle idinka xaaraameeyey, fudeyd iyo naxariis Alle ka timid; waxaana idiin la imid xujo xagga Rabbigiin ah oo ku saabsan runta waxaan idiin sheegayo, ee Alle ka dhowrsanaada oo ha khilaafina amarkiisa, oo i adeeca waxaan Alle kaga idiin gudbinayo.",
+   "backSentences": [
+    "I have come to you confirming what is in the Torah, and to make lawful for you, by revelation from Allah, some of what Allah made unlawful for you, as a lightening and a mercy from Allah; and I have come to you with a proof from your Lord of the truth of what I tell you, so be mindful of Allah and do not oppose His command, and obey me in what I convey to you from Allah."
+   ],
+   "backTranslation": "I have come to you confirming what is in the Torah, and to make lawful for you, by revelation from Allah, some of what Allah made unlawful for you, as a lightening and a mercy from Allah; and I have come to you with a proof from your Lord of the truth of what I tell you, so be mindful of Allah and do not oppose His command, and obey me in what I convey to you from Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:51",
+   "ar": "إن الله الذي أدعوكم إليه هو وحده ربي وربكم فاعبدوه، فأنا وأنتم سواء في العبودية والخضوع له، وهذا هو الطريق الذي لا اعوجاج فيه.",
+   "sentences": [
+    "Alle aan idiinku yeedhayo, Isaga oo keliya ayaa ah Rabbigay iyo Rabbigiin, ee caabuda; aniga iyo idinkuba waxaan ku siman nahay addoonnimada iyo u hoggaansanaanta Isaga, kanina waa jidka aan qallooc lahayn."
+   ],
+   "text": "Alle aan idiinku yeedhayo, Isaga oo keliya ayaa ah Rabbigay iyo Rabbigiin, ee caabuda; aniga iyo idinkuba waxaan ku siman nahay addoonnimada iyo u hoggaansanaanta Isaga, kanina waa jidka aan qallooc lahayn.",
+   "backSentences": [
+    "Allah, to whom I call you, He alone is my Lord and your Lord, so worship Him; I and you are equal in servitude and submission to Him, and this is the path that has no crookedness."
+   ],
+   "backTranslation": "Allah, to whom I call you, He alone is my Lord and your Lord, so worship Him; I and you are equal in servitude and submission to Him, and this is the path that has no crookedness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:52",
+   "ar": "فلما استشعر عيسى منهم التصميم على الكفر نادى في أصحابه الخُلَّص: مَن يكون معي في نصرة دين الله؟ قال أصفياء عيسى: نحن أنصار دين الله والداعون إليه، صدَّقنا بالله واتبعناك، واشهد أنت يا عيسى بأنا مستسلمون لله بالتوحيد والطاعة.",
+   "sentences": [
+    "Markii Ciise ka dareemay iyaga go’aanka ay ku adkaysteen inay gaalo ahaadaan, wuxuu u dhawaaqay asxaabtiisii daacadda ahaa: Yaa ila jiri doona gargaarka diinta Alle?",
+    "Saaxiibbadii Ciise ee la doortay waxay yidhaahdeen: Annaga ayaa ah gargaarayaasha diinta Alle oo ugu yeedha, waxaan rumaynay Alle oo ku raacnay, ee adigu – Ciisow – marag ka ahow inaan nahay kuwo Alle u hoggaansan Tawxiidka iyo adeecidda."
+   ],
+   "text": "Markii Ciise ka dareemay iyaga go’aanka ay ku adkaysteen inay gaalo ahaadaan, wuxuu u dhawaaqay asxaabtiisii daacadda ahaa: Yaa ila jiri doona gargaarka diinta Alle? Saaxiibbadii Ciise ee la doortay waxay yidhaahdeen: Annaga ayaa ah gargaarayaasha diinta Alle oo ugu yeedha, waxaan rumaynay Alle oo ku raacnay, ee adigu – Ciisow – marag ka ahow inaan nahay kuwo Alle u hoggaansan Tawxiidka iyo adeecidda.",
+   "backSentences": [
+    "When Isa sensed from them the resolve to remain disbelievers, he called out to his sincere companions: Who will be with me in supporting the religion of Allah?",
+    "The chosen companions of Isa said: We are the supporters of the religion of Allah and those who call to it; we believe in Allah and have followed you, so you – O Isa – bear witness that we submit to Allah in His oneness and in obedience."
+   ],
+   "backTranslation": "When Isa sensed from them the resolve to remain disbelievers, he called out to his sincere companions: Who will be with me in supporting the religion of Allah? The chosen companions of Isa said: We are the supporters of the religion of Allah and those who call to it; we believe in Allah and have followed you, so you – O Isa – bear witness that we submit to Allah in His oneness and in obedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.isa",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:53",
+   "ar": "ربنا صدَّقنا بما أنزلت من الإنجيل، واتبعنا رسولك عيسى عليه السلام، فاجعلنا ممن شهدوا لك بالوحدانية ولأنبيائك بالرسالة، وهم أمة محمد صلى الله عليه وسلم الذين يشهدون للرسل بأنهم بلَّغوا أممهم.",
+   "sentences": [
+    "Rabbigayow, waxaan rumaynay Injiilka aad soo dejisay, oo raacnay Rasuulkaaga Ciise calayhi salaam, ee naga dhig kuwa kuu markhaati furay inaad keli tahay, Nabiyadaadana u markhaati furay inay risaalada gaarsiiyeen, kuwaasoo ah ummadda Muxammad ﷺ oo u markhaati furta Rasuullada inay ummadahoodii gaarsiiyeen."
+   ],
+   "text": "Rabbigayow, waxaan rumaynay Injiilka aad soo dejisay, oo raacnay Rasuulkaaga Ciise calayhi salaam, ee naga dhig kuwa kuu markhaati furay inaad keli tahay, Nabiyadaadana u markhaati furay inay risaalada gaarsiiyeen, kuwaasoo ah ummadda Muxammad ﷺ oo u markhaati furta Rasuullada inay ummadahoodii gaarsiiyeen.",
+   "backSentences": [
+    "Our Lord, we believe in the Gospel You sent down, and we have followed Your Messenger Isa, peace be upon him, so make us among those who bore witness to Your oneness and to Your Prophets' conveying the message, who are the nation of Muhammad ﷺ, who bear witness for the Messengers that they conveyed to their nations."
+   ],
+   "backTranslation": "Our Lord, we believe in the Gospel You sent down, and we have followed Your Messenger Isa, peace be upon him, so make us among those who bore witness to Your oneness and to Your Prophets' conveying the message, who are the nation of Muhammad ﷺ, who bear witness for the Messengers that they conveyed to their nations.",
+   "glossaryTerms": [
+    "m.as",
+    "m.isa",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:54",
+   "ar": "ومكر الذين كفروا من بني إسرائيل بعيسى عليه السلام، بأن وكَّلوا به من يقتله غِيْلة، فألقى الله شَبَه عيسى على رجل دلَّهم عليه فأمسكوا به، وقتلوه وصلبوه ظناً منهم أنه عيسى عليه السلام، والله خير الماكرين. وفي هذا إثبات صفة المكر لله -تعالى- على ما يليق بجلاله وكماله؛ لأنه مكر بحق، وفي مقابلة مكر الماكرين.",
+   "sentences": [
+    "Kuwii gaaloobay ee ilmaha Israa’iil waxay tab u dhigeen Ciise calayhi salaam, iyagoo u wakiishay qof si qarsoodi ah u dila, markaasaa Alle ekaanshaha Ciise saaray nin isaga u tilmaamay, markaasay qabteen, dileen oo iskutallaabeeyeen iyagoo u malaynaya inuu yahay Ciise calayhi salaam; Allena waa kan ugu khayr badan kuwa tabaha dhiga.",
+    "Tanina waxay caddaynaysaa sifada tab-dhigidda ee Alle – Kan sarreeya – sida ku habboon haybaddiisa iyo kaamilnimadiisa;",
+    "maxaa yeelay waa tab xaq ah, oo ka jawaab celin ah tabta kuwa tabaha dhiga."
+   ],
+   "text": "Kuwii gaaloobay ee ilmaha Israa’iil waxay tab u dhigeen Ciise calayhi salaam, iyagoo u wakiishay qof si qarsoodi ah u dila, markaasaa Alle ekaanshaha Ciise saaray nin isaga u tilmaamay, markaasay qabteen, dileen oo iskutallaabeeyeen iyagoo u malaynaya inuu yahay Ciise calayhi salaam; Allena waa kan ugu khayr badan kuwa tabaha dhiga. Tanina waxay caddaynaysaa sifada tab-dhigidda ee Alle – Kan sarreeya – sida ku habboon haybaddiisa iyo kaamilnimadiisa; maxaa yeelay waa tab xaq ah, oo ka jawaab celin ah tabta kuwa tabaha dhiga.",
+   "backSentences": [
+    "Those of the Children of Israel who disbelieved plotted against Isa, peace be upon him, by appointing someone to kill him in secret; then Allah cast the likeness of Isa upon a man who had pointed him out to them, so they seized him, killed him and crucified him, thinking that he was Isa, peace be upon him; and Allah is the best of those who plot.",
+    "And this affirms the attribute of plotting for Allah – the Exalted – as befits His majesty and perfection;",
+    "because it is a plotting by right, in return for the plotting of the plotters."
+   ],
+   "backTranslation": "Those of the Children of Israel who disbelieved plotted against Isa, peace be upon him, by appointing someone to kill him in secret; then Allah cast the likeness of Isa upon a man who had pointed him out to them, so they seized him, killed him and crucified him, thinking that he was Isa, peace be upon him; and Allah is the best of those who plot. And this affirms the attribute of plotting for Allah – the Exalted – as befits His majesty and perfection; because it is a plotting by right, in return for the plotting of the plotters.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:55",
+   "ar": "ومكر الله بهم حين قال الله لعيسى: إني قابضك من الأرض من غير أن ينالك سوء، ورافعك إليَّ ببدنك وروحك، ومخلصك من الذين كفروا بك، وجاعل الذين اتبعوك أي على دينك وما جئت به عن الله من الدين والبشارة بمحمد صلى الله عليه وسلم وآمَنوا بمحمد صلى الله عليه وسلم، بعد بعثته، والتزموا شريعته ظاهرين على الذين جحدوا نبوتك إلى يوم القيامة، ثم إليّ مصيركم جميعًا يوم الحساب، فأفصِل بينكم فيما كنتم فيه تختلفون من أمر عيسى عليه السلام.",
+   "sentences": [
+    "Allena tab ayuu u dhigay markuu Alle Ciise ku yidhi: Waan kaa qaadayaa dhulka adigoo aan wax xumi ku gaadhin, oo kuu soo kor yeelayaa Xaggeyga jidhkaaga iyo ruuxaagaba, oo kaa badbaadinayaa kuwa kugu gaaloobay, oo ka dhigayaa kuwa ku raacay – taasoo ah kuwa ku sugan diintaada iyo waxaad Alle kaga keentay oo diin ah iyo bishaaradii Muxammad ﷺ, oo rumeeyey Muxammad ﷺ markii la soo diray ka dib, oo ku dhegay shareecadiisa – kuwa ka sarreeya kuwa diiday Nabinimadaada tan iyo Maalinta Qiyaamaha, markaas Xaggeyga ayaa noqodkiinnu wada yahay maalinta xisaabta, markaasaan idinku kala xukumi waxaad isku khilaafsanaydeen ee arrinta Ciise calayhi salaam."
+   ],
+   "text": "Allena tab ayuu u dhigay markuu Alle Ciise ku yidhi: Waan kaa qaadayaa dhulka adigoo aan wax xumi ku gaadhin, oo kuu soo kor yeelayaa Xaggeyga jidhkaaga iyo ruuxaagaba, oo kaa badbaadinayaa kuwa kugu gaaloobay, oo ka dhigayaa kuwa ku raacay – taasoo ah kuwa ku sugan diintaada iyo waxaad Alle kaga keentay oo diin ah iyo bishaaradii Muxammad ﷺ, oo rumeeyey Muxammad ﷺ markii la soo diray ka dib, oo ku dhegay shareecadiisa – kuwa ka sarreeya kuwa diiday Nabinimadaada tan iyo Maalinta Qiyaamaha, markaas Xaggeyga ayaa noqodkiinnu wada yahay maalinta xisaabta, markaasaan idinku kala xukumi waxaad isku khilaafsanaydeen ee arrinta Ciise calayhi salaam.",
+   "backSentences": [
+    "And Allah plotted against them when Allah said to Isa: I am taking you from the earth without any harm reaching you, and raising you to Myself with your body and your soul, and rescuing you from those who disbelieved in you, and making those who followed you – that is, those upon your religion and what you brought from Allah of religion and of the glad tidings of Muhammad ﷺ, and who believed in Muhammad ﷺ after he was sent and held to his law – above those who denied your prophethood until the Day of Resurrection; then to Me is the return of you all on the day of the reckoning, and I will judge between you in what you used to differ about in the matter of Isa, peace be upon him."
+   ],
+   "backTranslation": "And Allah plotted against them when Allah said to Isa: I am taking you from the earth without any harm reaching you, and raising you to Myself with your body and your soul, and rescuing you from those who disbelieved in you, and making those who followed you – that is, those upon your religion and what you brought from Allah of religion and of the glad tidings of Muhammad ﷺ, and who believed in Muhammad ﷺ after he was sent and held to his law – above those who denied your prophethood until the Day of Resurrection; then to Me is the return of you all on the day of the reckoning, and I will judge between you in what you used to differ about in the matter of Isa, peace be upon him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.hisab",
+    "m.isa",
+    "m.qiyamah",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:56",
+   "ar": "فأمَّا الذين كفروا بالمسيح من اليهود أو غَلَوا فيه من النصارى، فأعذبهم عذابًا شديدًا في الدنيا: بالقتل وسلْبِ الأموال وإزالة الملك، وفي الآخرة بالنار، وما لهم مِن ناصر ينصرهم ويدفع عنهم عذاب الله.",
+   "sentences": [
+    "Kuwa ku gaaloobay Al-Masiixa ee Yuhuudda ah ama ku xad-gudbay ee Nasaarada ah, waxaan ku cadaabi doonaa cadaab daran adduunka: dil, hanti ka dhac iyo xukun ka qaadis, Aakhirona Naarta, mana leh gargaare u gargaara oo cadaabka Alle ka celiya."
+   ],
+   "text": "Kuwa ku gaaloobay Al-Masiixa ee Yuhuudda ah ama ku xad-gudbay ee Nasaarada ah, waxaan ku cadaabi doonaa cadaab daran adduunka: dil, hanti ka dhac iyo xukun ka qaadis, Aakhirona Naarta, mana leh gargaare u gargaara oo cadaabka Alle ka celiya.",
+   "backSentences": [
+    "As for those of the Jews who disbelieved in the Messiah, or those of the Christians who went to excess about him, I will punish them with a severe punishment in this world: by killing, the seizing of wealth and the removal of rule, and in the Hereafter with the Fire, and they have no helper to help them and ward off from them the punishment of Allah."
+   ],
+   "backTranslation": "As for those of the Jews who disbelieved in the Messiah, or those of the Christians who went to excess about him, I will punish them with a severe punishment in this world: by killing, the seizing of wealth and the removal of rule, and in the Hereafter with the Fire, and they have no helper to help them and ward off from them the punishment of Allah.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
