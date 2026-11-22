@@ -11278,6 +11278,352 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:4",
+   "ar": "وأعطوا النساء مهورهن، عطية واجبة وفريضة لازمة عن طيب نفس منكم. فإن طابت أنفسهن لكم عن شيء من المهر فوهَبْنه لكم فخذوه، وتصرَّفوا فيه، فهو حلال طيب.",
+   "sentences": [
+    "Siiya haweenka meherradooda, iyagoo ah hibo waajib ah iyo faral lagu khasban yahay, idinkoo naf wanaag ku bixinaya.",
+    "Haddii ay naftoodu idiinku raalli noqoto wax ka mid ah meherka oo ay idiin hibeeyaan, qaata oo ku tasarrufa, waana xalaal wanaagsan."
+   ],
+   "text": "Siiya haweenka meherradooda, iyagoo ah hibo waajib ah iyo faral lagu khasban yahay, idinkoo naf wanaag ku bixinaya. Haddii ay naftoodu idiinku raalli noqoto wax ka mid ah meherka oo ay idiin hibeeyaan, qaata oo ku tasarrufa, waana xalaal wanaagsan.",
+   "backSentences": [
+    "Give the women their dowries, as an obligatory gift and a binding duty, giving with good will from yourselves.",
+    "And if they are pleased to give you something of the dowry and grant it to you, take it and dispose of it, for it is lawful and wholesome."
+   ],
+   "backTranslation": "Give the women their dowries, as an obligatory gift and a binding duty, giving with good will from yourselves. And if they are pleased to give you something of the dowry and grant it to you, take it and dispose of it, for it is lawful and wholesome.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:6",
+   "ar": "واختبروا مَن تحت أيديكم من اليتامى لمعرفة قدرتهم على حسن التصرف في أموالهم، حتى إذا وصلوا إلى سن البلوغ، وعَلمتم منهم صلاحًا في دينهم، وقدرة على حفظ أموالهم، فسلِّموها لهم، ولا تعتدوا عليها بإنفاقها في غير موضعها إسرافًا ومبادرة لأكلها قبل أن يأخذوها منكم. ومَن كان صاحب مال منكم فليستعفف بغناه، ولا يأخذ من مال اليتيم شيئًا، ومن كان فقيرًا فليأخذ بقدر حاجته عند الضرورة. فإذا علمتم أنهم قادرون على حفظ أموالهم بعد بلوغهم الحُلُم وسلمتموها إليهم، فأَشْهِدوا عليهم؛ ضمانًا لوصول حقهم كاملا إليهم؛ لئلا ينكروا ذلك. ويكفيكم أن الله شاهد عليكم، ومحاسب لكم على ما فعلتم.",
+   "sentences": [
+    "Imtixaama agoomaha gacantiinna ku jira si aad u ogaataan awoodda ay u leeyihiin maaraynta wanaagsan ee maalkooda, ilaa markay gaadhaan da’da qaan-gaadhka oo aad ka ogaataan wanaag xagga diintooda ah iyo awood ay maalkooda ku ilaaliyaan, u dhiiba maalkooda; hana ku xadgudbina idinkoo meel aan ahayn ku bixinaya, si xad-dhaaf ah iyo degdeg ah oo aad ku cunaysaan intaanay idinka qaadan.",
+    "Qofkii idinka mid ah ee maal leh ha ku dhowrsado hodantinimadiisa, hana ka qaadan waxba maalka agoonta, qofkii faqiir ahna ha ka qaato inta baahidiisu le’eg tahay marka loo baahdo.",
+    "Markaad ogaataan inay awood u leeyihiin ilaalinta maalkooda kaddib markay qaan-gaadheen oo aad u dhiibteen, markhaati ka dhiga dhiibiddaas;",
+    "si loo hubiyo in xaqoodu u gaadho iyagoo dhammaystiran;",
+    "si aanay u inkirin taas.",
+    "Waxaana idinku filan in Alle yahay markhaati idinka dul ah, oo idinla xisaabtama wixii aad fasheen."
+   ],
+   "text": "Imtixaama agoomaha gacantiinna ku jira si aad u ogaataan awoodda ay u leeyihiin maaraynta wanaagsan ee maalkooda, ilaa markay gaadhaan da’da qaan-gaadhka oo aad ka ogaataan wanaag xagga diintooda ah iyo awood ay maalkooda ku ilaaliyaan, u dhiiba maalkooda; hana ku xadgudbina idinkoo meel aan ahayn ku bixinaya, si xad-dhaaf ah iyo degdeg ah oo aad ku cunaysaan intaanay idinka qaadan. Qofkii idinka mid ah ee maal leh ha ku dhowrsado hodantinimadiisa, hana ka qaadan waxba maalka agoonta, qofkii faqiir ahna ha ka qaato inta baahidiisu le’eg tahay marka loo baahdo. Markaad ogaataan inay awood u leeyihiin ilaalinta maalkooda kaddib markay qaan-gaadheen oo aad u dhiibteen, markhaati ka dhiga dhiibiddaas; si loo hubiyo in xaqoodu u gaadho iyagoo dhammaystiran; si aanay u inkirin taas. Waxaana idinku filan in Alle yahay markhaati idinka dul ah, oo idinla xisaabtama wixii aad fasheen.",
+   "backSentences": [
+    "Test the orphans in your care to know their ability to manage their wealth well, until when they reach the age of puberty and you know of them soundness in their religion and the ability to look after their wealth, hand it over to them; and do not transgress against it by spending it where it does not belong, wastefully and hastily to consume it before they take it from you.",
+    "Whoever of you has wealth, let him abstain by his sufficiency and take nothing of the orphan's wealth, and whoever is poor, let him take as much as his need at the time of necessity.",
+    "When you know that they are able to look after their wealth after they reach puberty and you hand it over to them, take witnesses to that handing over;",
+    "to make sure that their right reaches them in full;",
+    "so that they do not deny that.",
+    "And it suffices you that Allah is a witness over you, and calls you to account for what you did."
+   ],
+   "backTranslation": "Test the orphans in your care to know their ability to manage their wealth well, until when they reach the age of puberty and you know of them soundness in their religion and the ability to look after their wealth, hand it over to them; and do not transgress against it by spending it where it does not belong, wastefully and hastily to consume it before they take it from you. Whoever of you has wealth, let him abstain by his sufficiency and take nothing of the orphan's wealth, and whoever is poor, let him take as much as his need at the time of necessity. When you know that they are able to look after their wealth after they reach puberty and you hand it over to them, take witnesses to that handing over; to make sure that their right reaches them in full; so that they do not deny that. And it suffices you that Allah is a witness over you, and calls you to account for what you did.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:7",
+   "ar": "للذكور -صغارًا أو كبارًا- نصيب شرعه الله فيما تركه الوالدان والأقربون من المال، قليلا كان أو كثيرًا، في أنصبة محددة واضحة فرضها الله عز وجل لهؤلاء، وللنساء كذلك.",
+   "sentences": [
+    "Ragga – yar iyo weynba – waxay leeyihiin saami Alle sharciyeeyey oo ka mid ah maalka ay ka tageen waalidiintu iyo qaraabadu, ha yaraado ama ha badnaado, iyagoo ah qaybo xaddidan oo cad oo Alle – Kan sharafta iyo haybadda leh – u faray kuwaas, haweenkuna sidoo kale."
+   ],
+   "text": "Ragga – yar iyo weynba – waxay leeyihiin saami Alle sharciyeeyey oo ka mid ah maalka ay ka tageen waalidiintu iyo qaraabadu, ha yaraado ama ha badnaado, iyagoo ah qaybo xaddidan oo cad oo Alle – Kan sharafta iyo haybadda leh – u faray kuwaas, haweenkuna sidoo kale.",
+   "backSentences": [
+    "Males – young or old – have a share that Allah legislated of the wealth the parents and relatives leave, be it little or much, in fixed, clear shares that Allah – the Mighty and Majestic – made obligatory for them, and women likewise."
+   ],
+   "backTranslation": "Males – young or old – have a share that Allah legislated of the wealth the parents and relatives leave, be it little or much, in fixed, clear shares that Allah – the Mighty and Majestic – made obligatory for them, and women likewise.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:9",
+   "ar": "ولْيَخَفِ الذين لو ماتوا وتركوا من خلفهم أبناء صغارًا ضعافًا خافوا عليهم الظلم والضياع، فليراقبوا الله فيمن تحت أيديهم من اليتامى وغيرهم، وذلك بحفظ أموالهم، وحسن تربيتهم، ودَفْع الأذى عنهم، وليقولوا لهم قولا موافقا للعدل والمعروف.",
+   "sentences": [
+    "Ha ka cabsadeen kuwa haddii ay dhiman lahaayeen oo ay gadaashooda kaga tagi lahaayeen carruur yaryar oo taag daran, ay uga baqi lahaayeen dulmi iyo lumis; ha ka digtoonaadeen Alle xagga agoomaha iyo kuwa kale ee gacantooda ku jira, taasna waa ilaalinta maalkooda, barbaarintooda wanaagsan, iyo in dhibka laga celiyo; hana kula hadleen hadal waafaqsan caddaaladda iyo wanaagga."
+   ],
+   "text": "Ha ka cabsadeen kuwa haddii ay dhiman lahaayeen oo ay gadaashooda kaga tagi lahaayeen carruur yaryar oo taag daran, ay uga baqi lahaayeen dulmi iyo lumis; ha ka digtoonaadeen Alle xagga agoomaha iyo kuwa kale ee gacantooda ku jira, taasna waa ilaalinta maalkooda, barbaarintooda wanaagsan, iyo in dhibka laga celiyo; hana kula hadleen hadal waafaqsan caddaaladda iyo wanaagga.",
+   "backSentences": [
+    "Let those fear who, if they died and left behind them small, weak children, would fear wrong and ruin for them; let them be watchful of Allah concerning the orphans and others in their care, and that is by guarding their wealth, raising them well, and keeping harm away from them; and let them speak to them words in keeping with justice and kindness."
+   ],
+   "backTranslation": "Let those fear who, if they died and left behind them small, weak children, would fear wrong and ruin for them; let them be watchful of Allah concerning the orphans and others in their care, and that is by guarding their wealth, raising them well, and keeping harm away from them; and let them speak to them words in keeping with justice and kindness.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:10",
+   "ar": "إن الذين يعْتَدون على أموال اليتامى، فيأخذونها بغير حق، إنما يأكلون نارًا تتأجّج في بطونهم يوم القيامة، وسيدخلون نارا يقاسون حرَّها.",
+   "sentences": [
+    "Kuwa ku xadgudba maalka agoomaha oo qaata xaq darro, waxay uun cunayaan dab ka holcaya calooshooda Maalinta Qiyaamaha, waxayna geli doonaan Naar ay dhibsadaan kulaylkeeda."
+   ],
+   "text": "Kuwa ku xadgudba maalka agoomaha oo qaata xaq darro, waxay uun cunayaan dab ka holcaya calooshooda Maalinta Qiyaamaha, waxayna geli doonaan Naar ay dhibsadaan kulaylkeeda.",
+   "backSentences": [
+    "Those who transgress against the wealth of orphans and take it without right, only eat fire blazing in their bellies on the Day of Resurrection, and they will enter a Fire whose heat they will suffer."
+   ],
+   "backTranslation": "Those who transgress against the wealth of orphans and take it without right, only eat fire blazing in their bellies on the Day of Resurrection, and they will enter a Fire whose heat they will suffer.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:13",
+   "ar": "تلك الأحكام الإلهية التي شرعها الله في اليتامى والنساء والمواريث، شرائعه الدالة على أنها مِن عند الله العليم الحكيم. ومَن يطع الله ورسوله فيما شرع لعباده من هذه الأحكام وغيرها، يدخله جنات كثيرة الأشجار والقصور، تجري من تحتها الأنهار بمياهها العذبة، وهم باقون في هذا النعيم، لا يخرجون منه، وذلك الثواب هو الفلاح العظيم.",
+   "sentences": [
+    "Xukummadaas rabbaaniga ah ee Alle u sharciyeeyey agoomaha, haweenka iyo dhaxalka, waa sharciyadiisa tusinaya inay ka yimaadeen Alle, Kan wax walba Og, ee Xakiimka ah.",
+    "“qofkii adeecaa Alle iyo Rasuulkiisa” [An-Nisaa 4:13, tarjumaadda macnaha ee Yacob] wixii uu addoomihiisa u sharciyeeyey oo ah xukummadan iyo kuwa kale, wuxuu gelin doonaa Jannooyin geedo iyo qasriyo badan leh, oo “ay qulqulaan hoostoodu webiyo” [An-Nisaa 4:13, tarjumaadda macnaha ee Yacob] – biyahooda macaan –, iyaguna waxay ku waari doonaan nicmadan, kamana bixi doonaan; abaal-gudkaasina waa liibaanta weyn."
+   ],
+   "text": "Xukummadaas rabbaaniga ah ee Alle u sharciyeeyey agoomaha, haweenka iyo dhaxalka, waa sharciyadiisa tusinaya inay ka yimaadeen Alle, Kan wax walba Og, ee Xakiimka ah. “qofkii adeecaa Alle iyo Rasuulkiisa” [An-Nisaa 4:13, tarjumaadda macnaha ee Yacob] wixii uu addoomihiisa u sharciyeeyey oo ah xukummadan iyo kuwa kale, wuxuu gelin doonaa Jannooyin geedo iyo qasriyo badan leh, oo “ay qulqulaan hoostoodu webiyo” [An-Nisaa 4:13, tarjumaadda macnaha ee Yacob] – biyahooda macaan –, iyaguna waxay ku waari doonaan nicmadan, kamana bixi doonaan; abaal-gudkaasina waa liibaanta weyn.",
+   "backSentences": [
+    "Those divine rulings that Allah legislated for orphans, women and inheritance are His laws, showing that they come from Allah, the All-Knowing, the Wise.",
+    "\"the one who is obedient to Allah and to His Messenger\" [4:13, translation of the meanings by Yacob] in what He legislated for His servants of these rulings and others, He will admit him into Gardens with many trees and palaces, where \"beneath them rivers stream\" [4:13, translation of the meanings by Yacob] – with their sweet water –, and they will remain in this bliss and not leave it; and that reward is the great success."
+   ],
+   "backTranslation": "Those divine rulings that Allah legislated for orphans, women and inheritance are His laws, showing that they come from Allah, the All-Knowing, the Wise. \"the one who is obedient to Allah and to His Messenger\" [4:13, translation of the meanings by Yacob] in what He legislated for His servants of these rulings and others, He will admit him into Gardens with many trees and palaces, where \"beneath them rivers stream\" [4:13, translation of the meanings by Yacob] – with their sweet water –, and they will remain in this bliss and not leave it; and that reward is the great success.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:13",
+     "sura": 4,
+     "aya": 13,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "qofkii adeecaa Alle iyo Rasuulkiisa",
+     "ar": "وَمَن يُطِعِ اللَّهَ وَرَسُولَهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:13",
+     "sura": 4,
+     "aya": 13,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ay qulqulaan hoostoodu webiyo",
+     "ar": "تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:14",
+   "ar": "ومَن يَعْصِ الله ورسوله، بإنكاره لأحكام الله، وتجاوزه ما شرعه الله لعباده بتغييرها، أو تعطيل العمل بها، يدخله نارًا ماكثًا فيها، وله عذاب يخزيه ويهينه.",
+   "sentences": [
+    "“Qofkiise ku caasiya Alle iyo Rasuulkiisa” [An-Nisaa 4:14, tarjumaadda macnaha ee Yacob], isagoo inkira xukummada Alle, oo ka tallaaba wixii Alle addoomihiisa u sharciyeeyey isagoo beddelaya ama ka hor istaagaya ku dhaqankooda, wuxuu gelin doonaa Naar uu ku dhex waarayo, wuxuuna leeyahay cadaab dullaysa oo hoos u dhigta."
+   ],
+   "text": "“Qofkiise ku caasiya Alle iyo Rasuulkiisa” [An-Nisaa 4:14, tarjumaadda macnaha ee Yacob], isagoo inkira xukummada Alle, oo ka tallaaba wixii Alle addoomihiisa u sharciyeeyey isagoo beddelaya ama ka hor istaagaya ku dhaqankooda, wuxuu gelin doonaa Naar uu ku dhex waarayo, wuxuuna leeyahay cadaab dullaysa oo hoos u dhigta.",
+   "backSentences": [
+    "\"but the one who rebels against Allah and against His Messenger\" [4:14, translation of the meanings by Yacob], denying the rulings of Allah, and overstepping what Allah legislated for His servants by changing them or stopping their practice, He will put him into a Fire, staying in it, and he will have a punishment that disgraces and humbles him."
+   ],
+   "backTranslation": "\"but the one who rebels against Allah and against His Messenger\" [4:14, translation of the meanings by Yacob], denying the rulings of Allah, and overstepping what Allah legislated for His servants by changing them or stopping their practice, He will put him into a Fire, staying in it, and he will have a punishment that disgraces and humbles him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:14",
+     "sura": 4,
+     "aya": 14,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Qofkiise ku caasiya Alle iyo Rasuulkiisa",
+     "ar": "وَمَن يَعْصِ اللَّهَ وَرَسُولَهُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:18",
+   "ar": "وليس قَبول التوبة للذين يُصِرُّون على ارتكاب المعاصي، ولا يرجعون إلى ربهم إلى أن تأتيهم سكرات الموت، فيقول أحدهم: إني تبت الآن، كما لا تُقبل توبة الذين يموتون وهم جاحدون، منكرون لوحدانية الله ورسالة رسوله محمد صلى الله عليه وسلم. أولئك المصرُّون على المعاصي إلى أن ماتوا، والجاحدون الذين يموتون وهم كفار، أعتدنا لهم عذابًا موجعًا.",
+   "sentences": [
+    "Tawbad aqbalkeedu uma aha kuwa ku adkaysta galitaanka macaasida, oo aan Rabbigood u noqon ilaa ay u yimaadaan suuxdinta geerida, markaas midkood yidhaahdo: “Hadda ayaan tawbad keen ahay” [An-Nisaa 4:18, tarjumaadda macnaha ee Yacob]; sidoo kale lagama aqbalo tawbadda kuwa dhinta iyagoo diidan, oo inkiraya kelinimada Alle iyo risaaladda Rasuulkiisa Muxammad ﷺ.",
+    "Kuwaas ku adkaystay macaasida ilaa ay dhinteen, iyo kuwa diidan ee dhinta iyagoo gaalo ah, “waxaan u diyaarinnay cadaab xanuun badan” [An-Nisaa 4:18, tarjumaadda macnaha ee Yacob]."
+   ],
+   "text": "Tawbad aqbalkeedu uma aha kuwa ku adkaysta galitaanka macaasida, oo aan Rabbigood u noqon ilaa ay u yimaadaan suuxdinta geerida, markaas midkood yidhaahdo: “Hadda ayaan tawbad keen ahay” [An-Nisaa 4:18, tarjumaadda macnaha ee Yacob]; sidoo kale lagama aqbalo tawbadda kuwa dhinta iyagoo diidan, oo inkiraya kelinimada Alle iyo risaaladda Rasuulkiisa Muxammad ﷺ. Kuwaas ku adkaystay macaasida ilaa ay dhinteen, iyo kuwa diidan ee dhinta iyagoo gaalo ah, “waxaan u diyaarinnay cadaab xanuun badan” [An-Nisaa 4:18, tarjumaadda macnaha ee Yacob].",
+   "backSentences": [
+    "The acceptance of repentance is not for those who persist in committing sins, and do not return to their Lord until the throes of death come to them, and then one of them says: \"Now I have repented\" [4:18, translation of the meanings by Yacob]; likewise the repentance of those who die as deniers, rejecting the oneness of Allah and the message of His Messenger Muhammad ﷺ, is not accepted.",
+    "Those who persisted in sins until they died, and the deniers who die as disbelievers, \"We have prepared for them a painful punishment\" [4:18, translation of the meanings by Yacob]."
+   ],
+   "backTranslation": "The acceptance of repentance is not for those who persist in committing sins, and do not return to their Lord until the throes of death come to them, and then one of them says: \"Now I have repented\" [4:18, translation of the meanings by Yacob]; likewise the repentance of those who die as deniers, rejecting the oneness of Allah and the message of His Messenger Muhammad ﷺ, is not accepted. Those who persisted in sins until they died, and the deniers who die as disbelievers, \"We have prepared for them a painful punishment\" [4:18, translation of the meanings by Yacob].",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:18",
+     "sura": 4,
+     "aya": 18,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Hadda ayaan tawbad keen ahay",
+     "ar": "إِنِّي تُبْتُ الْآنَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:18",
+     "sura": 4,
+     "aya": 18,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "waxaan u diyaarinnay cadaab xanuun badan",
+     "ar": "أَعْتَدْنَا لَهُمْ عَذَابًا أَلِيمًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:20",
+   "ar": "وإن أردتم استبدال زوجة مكان أخرى، وكنتم قد أعطيتم مَن تريدون طلاقها مالا كثيرًا مهرًا لها، فلا يحل لكم أن تأخذوا منه شيئًا، أتأخذونه كذبًا وافتراءً واضحًا؟",
+   "sentences": [
+    "Haddaad doonaysaan inaad naag meel kale ka beddelataan, oo aad siiseen tii aad doonaysaan inaad furtaan maal badan oo meher u ah, idiinma bannaana, “ha ka qaadannina waxba haba yaraatee oo ka mid ah” [An-Nisaa 4:20, tarjumaadda macnaha ee Yacob]; ma waxaad ku qaadanaysaan been abuur iyo masabbid cad?"
+   ],
+   "text": "Haddaad doonaysaan inaad naag meel kale ka beddelataan, oo aad siiseen tii aad doonaysaan inaad furtaan maal badan oo meher u ah, idiinma bannaana, “ha ka qaadannina waxba haba yaraatee oo ka mid ah” [An-Nisaa 4:20, tarjumaadda macnaha ee Yacob]; ma waxaad ku qaadanaysaan been abuur iyo masabbid cad?",
+   "backSentences": [
+    "If you want to take one wife in place of another, and you have given the one you want to divorce much wealth as her dowry, it is not lawful for you, \"do not take anything of it, however little\" [4:20, translation of the meanings by Yacob]; would you take it by lying and plain slander?"
+   ],
+   "backTranslation": "If you want to take one wife in place of another, and you have given the one you want to divorce much wealth as her dowry, it is not lawful for you, \"do not take anything of it, however little\" [4:20, translation of the meanings by Yacob]; would you take it by lying and plain slander?",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:20",
+     "sura": 4,
+     "aya": 20,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ha ka qaadannina waxba haba yaraatee oo ka mid ah",
+     "ar": "فَلَا تَأْخُذُوا مِنْهُ شَيْئًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:21",
+   "ar": "وكيف يحلُّ لكم أن تأخذوا ما أعطيتموهن من مهر، وقد استمتع كل منكما بالآخر بالجماع، وأخَذْنَ منكم ميثاقًا غليظًا من إمساكهن بمعروف أو تسريحهن بإحسان؟",
+   "sentences": [
+    "Sidee bay idiinku bannaan tahay inaad qaadataan meherkii aad siiseen, idinkoo midkiin walba ku raaxaystay kan kale galmo, “oo ay idinka qaadeen axdi adag” [An-Nisaa 4:21, tarjumaadda macnaha ee Yacob] – oo ah inaad si wanaagsan ula noolaataan ama si wanaag leh u sii daysaan –?"
+   ],
+   "text": "Sidee bay idiinku bannaan tahay inaad qaadataan meherkii aad siiseen, idinkoo midkiin walba ku raaxaystay kan kale galmo, “oo ay idinka qaadeen axdi adag” [An-Nisaa 4:21, tarjumaadda macnaha ee Yacob] – oo ah inaad si wanaagsan ula noolaataan ama si wanaag leh u sii daysaan –?",
+   "backSentences": [
+    "How can it be lawful for you to take the dowry you gave them, when each of you has enjoyed the other in intercourse, \"and they have taken from you a firm covenant\" [4:21, translation of the meanings by Yacob] – that you keep them in kindness or release them with goodness –?"
+   ],
+   "backTranslation": "How can it be lawful for you to take the dowry you gave them, when each of you has enjoyed the other in intercourse, \"and they have taken from you a firm covenant\" [4:21, translation of the meanings by Yacob] – that you keep them in kindness or release them with goodness –?",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:21",
+     "sura": 4,
+     "aya": 21,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "oo ay idinka qaadeen axdi adag",
+     "ar": "وَأَخَذْنَ مِنكُم مِّيثَاقًا غَلِيظًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:22",
+   "ar": "ولا تتزوجوا مَن تزوجه آباؤكم من النساء إلا ما قد سلف منكم ومضى في الجاهلية فلا مؤاخذة فيه. إن زواج الأبناء من زوجات آبائهم أمر قبيح يفحش ويعظم قبحه، وبغيض يمقت الله فاعله، وبئس طريقًا ومنهجًا ما كنتم تفعلونه في جاهليتكم.",
+   "sentences": [
+    "“Ha guursannina haween ay aabbayaashiin guursadeen wixii horay u tegay ma’ahee” [An-Nisaa 4:22, tarjumaadda macnaha ee Yacob] – oo idinka dhacay jaahiliyaddii, laguma qabanayo –.",
+    "Guurka wiilasha ay guursadaan xaasaskii aabbayaashood waa arrin fool xun oo xumaantiisu aad u weyn tahay, iyo wax la neceb yahay oo Alle neceb yahay cidda sameysa; waxaana jid iyo hab xun ah waxa aad ku samayn jirteen jaahiliyaddiinnii."
+   ],
+   "text": "“Ha guursannina haween ay aabbayaashiin guursadeen wixii horay u tegay ma’ahee” [An-Nisaa 4:22, tarjumaadda macnaha ee Yacob] – oo idinka dhacay jaahiliyaddii, laguma qabanayo –. Guurka wiilasha ay guursadaan xaasaskii aabbayaashood waa arrin fool xun oo xumaantiisu aad u weyn tahay, iyo wax la neceb yahay oo Alle neceb yahay cidda sameysa; waxaana jid iyo hab xun ah waxa aad ku samayn jirteen jaahiliyaddiinnii.",
+   "backSentences": [
+    "\"Do not marry women whom your fathers married, except what has passed before\" [4:22, translation of the meanings by Yacob] – which happened among you in the Jahiliyyah, there is no blame for it –.",
+    "The marriage of sons to the wives of their fathers is an ugly matter whose ugliness is very great, and a hateful thing whose doer Allah hates; and an evil path and way is what you used to do in your Jahiliyyah."
+   ],
+   "backTranslation": "\"Do not marry women whom your fathers married, except what has passed before\" [4:22, translation of the meanings by Yacob] – which happened among you in the Jahiliyyah, there is no blame for it –. The marriage of sons to the wives of their fathers is an ugly matter whose ugliness is very great, and a hateful thing whose doer Allah hates; and an evil path and way is what you used to do in your Jahiliyyah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:22",
+     "sura": 4,
+     "aya": 22,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ha guursannina haween ay aabbayaashiin guursadeen wixii horay u tegay ma’ahee",
+     "ar": "وَلَا تَنكِحُوا مَا نَكَحَ آبَاؤُكُم مِّنَ النِّسَاءِ إِلَّا مَا قَدْ سَلَفَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:26",
+   "ar": "يريد الله تعالى بهذه التشريعات، أن يوضح لكم معالم دينه القويم، وشرعه الحكيم، ويدلكم على طرق الأنبياء والصالحين من قبلكم في الحلال والحرام، ويتوب عليكم بالرجوع بكم إلى الطاعات، وهو سبحانه عليم بما يصلح شأن عباده، حكيم فيما شرعه لكم.",
+   "sentences": [
+    "Alle Sarreeyaha ah wuxuu sharciyadan ku doonayaa inuu idiin caddeeyo calaamadaha diinkiisa toosan iyo sharcigiisa xikmadda leh, oo uu idin tuso jidadka Nabiyada iyo kuwii suubbanaa ee idinka horreeyey xagga xalaasha iyo xaaraanta, oo uu idinka tawbad aqbalo isagoo idinku celinaya adeecidda; isaga – Subxaanahu – wuxuu ogyahay waxa toosiya xaalka addoomihiisa, wuxuuna ku Xakiim yahay wixii uu idiin sharciyeeyey."
+   ],
+   "text": "Alle Sarreeyaha ah wuxuu sharciyadan ku doonayaa inuu idiin caddeeyo calaamadaha diinkiisa toosan iyo sharcigiisa xikmadda leh, oo uu idin tuso jidadka Nabiyada iyo kuwii suubbanaa ee idinka horreeyey xagga xalaasha iyo xaaraanta, oo uu idinka tawbad aqbalo isagoo idinku celinaya adeecidda; isaga – Subxaanahu – wuxuu ogyahay waxa toosiya xaalka addoomihiisa, wuxuuna ku Xakiim yahay wixii uu idiin sharciyeeyey.",
+   "backSentences": [
+    "Allah the Exalted wants by these laws to make clear to you the landmarks of His upright religion and His wise law, and to show you the ways of the prophets and the righteous before you in the lawful and the unlawful, and to accept your repentance by bringing you back to obedience; He – Glorified is He – knows what sets right the state of His servants, and He is Wise in what He has legislated for you."
+   ],
+   "backTranslation": "Allah the Exalted wants by these laws to make clear to you the landmarks of His upright religion and His wise law, and to show you the ways of the prophets and the righteous before you in the lawful and the unlawful, and to accept your repentance by bringing you back to obedience; He – Glorified is He – knows what sets right the state of His servants, and He is Wise in what He has legislated for you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
