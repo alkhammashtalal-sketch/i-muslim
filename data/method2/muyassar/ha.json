@@ -415,6 +415,389 @@
    "reviewer": null
   },
   {
+   "id": "quran:11:21",
+   "ar": "أولئك الذين خسروا أنفسهم بافترائهم على الله، وذهب عنهم ما كانوا يفترون من الآلهة التي يدَّعون أنها تشفع لهم.",
+   "sentences": [
+    "Waɗannan su ne waɗanda suka yi hasarar rayukansu saboda ƙirƙirar ƙarya da suka yi wa Allah, kuma abin da suka kasance suna ƙirƙirawa na gumakan da suke da'awar cewa suna yi musu ceto ya ɓace musu."
+   ],
+   "text": "Waɗannan su ne waɗanda suka yi hasarar rayukansu saboda ƙirƙirar ƙarya da suka yi wa Allah, kuma abin da suka kasance suna ƙirƙirawa na gumakan da suke da'awar cewa suna yi musu ceto ya ɓace musu.",
+   "backSentences": [
+    "Those are the ones who lost themselves by their fabricating against Allah, and what they used to fabricate of the gods they claimed would intercede for them has gone from them."
+   ],
+   "backTranslation": "Those are the ones who lost themselves by their fabricating against Allah, and what they used to fabricate of the gods they claimed would intercede for them has gone from them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:22",
+   "ar": "حقًا أنهم في الآخرة أخسر الناس صفقة؛ لأنهم استبدلوا الدركات بالدرجات، فكانوا في جهنم، وذلك هو الخسران المبين.",
+   "sentences": [
+    "Haƙiƙa su a Lãhira su ne mafiya hasarar ciniki a cikin mutane;",
+    "domin sun musanya darajoji masu ɗaukaka da matakai masu ƙasƙanci, sai suka kasance a cikin Jahannama, kuma wannan ita ce hasara bayyananniya."
+   ],
+   "text": "Haƙiƙa su a Lãhira su ne mafiya hasarar ciniki a cikin mutane; domin sun musanya darajoji masu ɗaukaka da matakai masu ƙasƙanci, sai suka kasance a cikin Jahannama, kuma wannan ita ce hasara bayyananniya.",
+   "backSentences": [
+    "Truly in the Hereafter they are the greatest losers in their bargain among people;",
+    "because they exchanged the raised ranks for the low levels, so they were in Hell, and that is the clear loss."
+   ],
+   "backTranslation": "Truly in the Hereafter they are the greatest losers in their bargain among people; because they exchanged the raised ranks for the low levels, so they were in Hell, and that is the clear loss.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:23",
+   "ar": "إن الذين صدَّقوا الله ورسوله وعملوا الأعمال الصالحة، وخضعوا لله في كل ما أُمروا به ونُهوا عنه، أولئك هم أهل الجنة، لا يموتون فيها، ولا يَخْرجون منها أبدًا.",
+   "sentences": [
+    "Lalle waɗanda suka gaskata Allah da ManzonSa, kuma suka aikata ayyuka na ƙwarai, kuma suka ƙasƙantar da kai ga Allah a cikin dukkan abin da aka umarce su da shi da abin da aka hana su, waɗannan su ne ma'abuta Aljanna, ba sa mutuwa a cikinta, kuma ba za a fitar da su daga cikinta ba har abada."
+   ],
+   "text": "Lalle waɗanda suka gaskata Allah da ManzonSa, kuma suka aikata ayyuka na ƙwarai, kuma suka ƙasƙantar da kai ga Allah a cikin dukkan abin da aka umarce su da shi da abin da aka hana su, waɗannan su ne ma'abuta Aljanna, ba sa mutuwa a cikinta, kuma ba za a fitar da su daga cikinta ba har abada.",
+   "backSentences": [
+    "Indeed those who believed Allah and His Messenger, did righteous deeds, and humbled themselves to Allah in all that they were commanded and forbidden, those are the people of Paradise; they do not die in it, and they will never be taken out of it."
+   ],
+   "backTranslation": "Indeed those who believed Allah and His Messenger, did righteous deeds, and humbled themselves to Allah in all that they were commanded and forbidden, those are the people of Paradise; they do not die in it, and they will never be taken out of it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:24",
+   "ar": "مثل فريقَي الكفر والإيمان كمثل الأعمى الذي لا يرى والأصم الذي لا يسمع والبصير والسميع: ففريق الكفر لا يبصر الحق فيتبعه، ولا يسمع داعي الله فيهتدي به، أما فريق الإيمان فقد أبصر حجج الله وسمع داعي الله فأجابه، هل يستوي هذان الفريقان؟ أفلا تعتبرون وتتفكرون؟",
+   "sentences": [
+    "Misalin ƙungiyoyi biyu na kafirci da ĩmãni kamar misalin makaho wanda ba ya gani, da kurma wanda ba ya ji, da mai gani da mai ji ne: ƙungiyar kafirci ba ta ganin gaskiya har ta bi ta, kuma ba ta jin mai kira zuwa ga Allah har ta shiryu da shi; amma ƙungiyar ĩmãni ta ga hujjojin Allah, ta ji mai kira zuwa ga Allah, sai ta amsa masa; shin, waɗannan ƙungiyoyi biyu suna daidaita?",
+    "Shin, ba za ku yi izina ku yi tunani ba?"
+   ],
+   "text": "Misalin ƙungiyoyi biyu na kafirci da ĩmãni kamar misalin makaho wanda ba ya gani, da kurma wanda ba ya ji, da mai gani da mai ji ne: ƙungiyar kafirci ba ta ganin gaskiya har ta bi ta, kuma ba ta jin mai kira zuwa ga Allah har ta shiryu da shi; amma ƙungiyar ĩmãni ta ga hujjojin Allah, ta ji mai kira zuwa ga Allah, sai ta amsa masa; shin, waɗannan ƙungiyoyi biyu suna daidaita? Shin, ba za ku yi izina ku yi tunani ba?",
+   "backSentences": [
+    "The likeness of the two groups of disbelief and faith is like that of the blind who does not see and the deaf who does not hear, and the seeing and the hearing: the group of disbelief does not see the truth so as to follow it, nor hear the caller to Allah so as to be guided by him; but the group of faith has seen the proofs of Allah and heard the caller to Allah and answered him; are these two groups equal?",
+    "Will you not take a lesson and reflect?"
+   ],
+   "backTranslation": "The likeness of the two groups of disbelief and faith is like that of the blind who does not see and the deaf who does not hear, and the seeing and the hearing: the group of disbelief does not see the truth so as to follow it, nor hear the caller to Allah so as to be guided by him; but the group of faith has seen the proofs of Allah and heard the caller to Allah and answered him; are these two groups equal? Will you not take a lesson and reflect?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:25",
+   "ar": "ولقد أرسلنا نوحًا إلى قومه فقال لهم: إني نذير لكم من عذاب الله، مبيِّن لكم ما أُرسلت به إليكم من أمر الله ونهيه.",
+   "sentences": [
+    "Kuma haƙiƙa Mun aika Nũhu zuwa ga mutanensa, sai ya ce musu: Lalle ni mai gargaɗi ne a gare ku daga azabar Allah, mai bayyana muku abin da aka aiko ni da shi zuwa gare ku na umurnin Allah da haninSa."
+   ],
+   "text": "Kuma haƙiƙa Mun aika Nũhu zuwa ga mutanensa, sai ya ce musu: Lalle ni mai gargaɗi ne a gare ku daga azabar Allah, mai bayyana muku abin da aka aiko ni da shi zuwa gare ku na umurnin Allah da haninSa.",
+   "backSentences": [
+    "And We indeed sent Nuh to his people, and he said to them: I am a warner to you of the punishment of Allah, making clear to you what I was sent with to you of the command of Allah and His prohibition."
+   ],
+   "backTranslation": "And We indeed sent Nuh to his people, and he said to them: I am a warner to you of the punishment of Allah, making clear to you what I was sent with to you of the command of Allah and His prohibition.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:26",
+   "ar": "آمركم ألا تعبدوا إلا الله، إني أخاف عليكم -إن لم تفردوا الله وحده بالعبادة- عذاب يوم موجع.",
+   "sentences": [
+    "Ina umartar ku: “Kada ku bautã wa kõwa fãce Allah. Lalle nĩ, inã jin tsõron azãbar yini mai raɗaɗi a kanku” [Sũrar Hũd 11:26, ma'anar Alƙur'ãni ta Gummi] – idan ba ku kaɗaita Allah shi kaɗai da bauta ba –."
+   ],
+   "text": "Ina umartar ku: “Kada ku bautã wa kõwa fãce Allah. Lalle nĩ, inã jin tsõron azãbar yini mai raɗaɗi a kanku” [Sũrar Hũd 11:26, ma'anar Alƙur'ãni ta Gummi] – idan ba ku kaɗaita Allah shi kaɗai da bauta ba –.",
+   "backSentences": [
+    "I command you: \"Do not worship anyone but Allah. Indeed I fear for you the punishment of a painful day\" [11:26, translation of the meanings by Gummi] – if you do not single out Allah alone in worship –."
+   ],
+   "backTranslation": "I command you: \"Do not worship anyone but Allah. Indeed I fear for you the punishment of a painful day\" [11:26, translation of the meanings by Gummi] – if you do not single out Allah alone in worship –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:26",
+     "sura": 11,
+     "aya": 26,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kada ku bautã wa kõwa fãce Allah. Lalle nĩ, inã jin tsõron azãbar yini mai raɗaɗi a kanku",
+     "ar": "أَن لَّا تَعْبُدُوا إِلَّا اللَّهَ ۖ إِنِّي أَخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍ أَلِيمٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:27",
+   "ar": "فقال رؤساء الكفر من قومه: إنك لست بمَلَك ولكنك بشر، فكيف أُوحي إليك مِن دوننا؟ وما نراك اتبعك إلا الذين هم أسافلنا وإنما اتبعوك من غير تفكر ولا رويَّة، وما نرى لكم علينا من فضل في رزق ولا مال لـمَّا دخلتم في دينكم هذا، بل نعتقد أنكم كاذبون فيما تدَّعون.",
+   "sentences": [
+    "Sai shugabannin kafirci daga mutanensa suka ce: Kai ba mala'ika ba ne, amma kai mutum ne, to, yaya aka yi maka wahayi ba mu ba?",
+    "“kuma ba mu ganin wani ya bĩ ka fãce waɗan da suke sũ ƙasƙantattun mu ne marasa tunani” [Sũrar Hũd 11:27, ma'anar Alƙur'ãni ta Gummi] – sun bi ka ne kawai ba tare da tunani ko nazari ba –, “Kuma bã mu ganin wata falalã agare ka a kanmu” [Sũrar Hũd 11:27, ma'anar Alƙur'ãni ta Gummi] – a arziki ko dukiya tun da kuka shiga wannan addini naku –; a'a, muna ganin ku maƙaryata ne a cikin abin da kuke da'awa."
+   ],
+   "text": "Sai shugabannin kafirci daga mutanensa suka ce: Kai ba mala'ika ba ne, amma kai mutum ne, to, yaya aka yi maka wahayi ba mu ba? “kuma ba mu ganin wani ya bĩ ka fãce waɗan da suke sũ ƙasƙantattun mu ne marasa tunani” [Sũrar Hũd 11:27, ma'anar Alƙur'ãni ta Gummi] – sun bi ka ne kawai ba tare da tunani ko nazari ba –, “Kuma bã mu ganin wata falalã agare ka a kanmu” [Sũrar Hũd 11:27, ma'anar Alƙur'ãni ta Gummi] – a arziki ko dukiya tun da kuka shiga wannan addini naku –; a'a, muna ganin ku maƙaryata ne a cikin abin da kuke da'awa.",
+   "backSentences": [
+    "Then the chiefs of disbelief among his people said: You are not an angel, but you are a human, so how was revelation given to you rather than to us?",
+    "\"and we do not see anyone following you except those who are our lowliest, without thought\" [11:27, translation of the meanings by Gummi] – they followed you only without thought or reflection –, \"And we do not see any merit in you over us\" [11:27, translation of the meanings by Gummi] – in provision or wealth since you entered this religion of yours –; rather, we think you are liars in what you claim."
+   ],
+   "backTranslation": "Then the chiefs of disbelief among his people said: You are not an angel, but you are a human, so how was revelation given to you rather than to us? \"and we do not see anyone following you except those who are our lowliest, without thought\" [11:27, translation of the meanings by Gummi] – they followed you only without thought or reflection –, \"And we do not see any merit in you over us\" [11:27, translation of the meanings by Gummi] – in provision or wealth since you entered this religion of yours –; rather, we think you are liars in what you claim.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:27",
+     "sura": 11,
+     "aya": 27,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma ba mu ganin wani ya bĩ ka fãce waɗan da suke sũ ƙasƙantattun mu ne marasa tunani",
+     "ar": "وَمَا نَرَاكَ اتَّبَعَكَ إِلَّا الَّذِينَ هُمْ أَرَاذِلُنَا بَادِيَ الرَّأْيِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "11:27",
+     "sura": 11,
+     "aya": 27,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma bã mu ganin wata falalã agare ka a kanmu",
+     "ar": "وَمَا نَرَىٰ لَكُمْ عَلَيْنَا مِن فَضْلٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:28",
+   "ar": "قال نوح: يا قومي أرأيتم إن كنتُ على حجة ظاهرة من ربي فيما جئتكم به تبيِّن لكم أنني على الحق من عنده، وآتاني رحمة من عنده، وهي النبوة والرسالة فأخفاها عليكم بسبب جهلكم وغروركم، فهل يصح أن نُلْزمكم إياها بالإكراه وأنتم جاحدون بها؟ لا نفعل ذلك، ولكن نَكِل أمركم إلى الله حتى يقضي في أمركم ما يشاء.",
+   "sentences": [
+    "Nũhu ya ce: “Ya mutãnena! Shin, kun gani idan na kasance a kan wata hujja bayyananna daga Ubangiji na, kuma Yã bã ni wata Rahama daga wurinSa” [Sũrar Hũd 11:28, ma'anar Alƙur'ãni ta Gummi] – hujja a cikin abin da na zo muku da shi, mai bayyana muku cewa ina kan gaskiya daga wurinSa; rahamar kuwa ita ce annabci da manzanci –, sai aka ɓoye ta gare ku saboda jahilcinku da ruɗinku, shin, ya dace mu tilasta muku ita alhali kuna masu musunta?",
+    "Ba za mu yi haka ba, amma muna danƙa al'amarinku ga Allah har Ya hukunta abin da Ya so a cikin al'amarinku."
+   ],
+   "text": "Nũhu ya ce: “Ya mutãnena! Shin, kun gani idan na kasance a kan wata hujja bayyananna daga Ubangiji na, kuma Yã bã ni wata Rahama daga wurinSa” [Sũrar Hũd 11:28, ma'anar Alƙur'ãni ta Gummi] – hujja a cikin abin da na zo muku da shi, mai bayyana muku cewa ina kan gaskiya daga wurinSa; rahamar kuwa ita ce annabci da manzanci –, sai aka ɓoye ta gare ku saboda jahilcinku da ruɗinku, shin, ya dace mu tilasta muku ita alhali kuna masu musunta? Ba za mu yi haka ba, amma muna danƙa al'amarinku ga Allah har Ya hukunta abin da Ya so a cikin al'amarinku.",
+   "backSentences": [
+    "Nuh said: \"O my people, have you considered: if I am upon a clear proof from my Lord, and He has given me a mercy from Himself\" [11:28, translation of the meanings by Gummi] – a proof in what I brought you, showing you that I am upon the truth from Him; and the mercy is prophethood and the message –, and it was hidden from you because of your ignorance and delusion, is it right that we force it on you while you deny it?",
+    "We will not do that, but we leave your affair to Allah until He decides in your affair what He wills."
+   ],
+   "backTranslation": "Nuh said: \"O my people, have you considered: if I am upon a clear proof from my Lord, and He has given me a mercy from Himself\" [11:28, translation of the meanings by Gummi] – a proof in what I brought you, showing you that I am upon the truth from Him; and the mercy is prophethood and the message –, and it was hidden from you because of your ignorance and delusion, is it right that we force it on you while you deny it? We will not do that, but we leave your affair to Allah until He decides in your affair what He wills.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:28",
+     "sura": 11,
+     "aya": 28,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ya mutãnena! Shin, kun gani idan na kasance a kan wata hujja bayyananna daga Ubangiji na, kuma Yã bã ni wata Rahama daga wurinSa",
+     "ar": "يَا قَوْمِ أَرَأَيْتُمْ إِن كُنتُ عَلَىٰ بَيِّنَةٍ مِّن رَّبِّي وَآتَانِي رَحْمَةً مِّنْ عِندِهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:29",
+   "ar": "قال نوح عليه السلام لقومه: يا قوم لا أسألكم على دعوتكم لتوحيد الله وإخلاص العبادة له مالاً تؤدونه إليَّ بعد إيمانكم، ولكن ثواب نصحي لكم على الله وحده، وليس من شأني أن أطرد المؤمنين، فإنهم ملاقو ربهم يوم القيامة، ولكني أراكم قومًا تجهلون؛ إذ تأمرونني بطرد أولياء الله وإبعادهم عني.",
+   "sentences": [
+    "Nũhu – amincin Allah ya tabbata a gare shi – ya ce wa mutanensa: Ya mutanena, ba na tambayar ku wata dukiya da za ku ba ni bayan ĩmãninku a kan kiran da nake yi muku zuwa ga tauhidin Allah da tsarkake bauta gare Shi, amma ladar nasihata gare ku tana kan Allah shi kaɗai, kuma ba sha'anina ba ne in kori mũminai, domin “Haƙĩƙa sũ, mãsu haɗuwa da Ubangijinsu ne, kuma amma ni, inã ganin ku mutãne ne jãhilai” [Sũrar Hũd 11:29, ma'anar Alƙur'ãni ta Gummi] – za su haɗu da Shi a Ranar Ƙiyãma –;",
+    "domin kuna umartata da korar waliyyan Allah da nisantar da su daga gare ni."
+   ],
+   "text": "Nũhu – amincin Allah ya tabbata a gare shi – ya ce wa mutanensa: Ya mutanena, ba na tambayar ku wata dukiya da za ku ba ni bayan ĩmãninku a kan kiran da nake yi muku zuwa ga tauhidin Allah da tsarkake bauta gare Shi, amma ladar nasihata gare ku tana kan Allah shi kaɗai, kuma ba sha'anina ba ne in kori mũminai, domin “Haƙĩƙa sũ, mãsu haɗuwa da Ubangijinsu ne, kuma amma ni, inã ganin ku mutãne ne jãhilai” [Sũrar Hũd 11:29, ma'anar Alƙur'ãni ta Gummi] – za su haɗu da Shi a Ranar Ƙiyãma –; domin kuna umartata da korar waliyyan Allah da nisantar da su daga gare ni.",
+   "backSentences": [
+    "Nuh – peace be upon him – said to his people: O my people, I do not ask you for any wealth to give me after your faith for my calling you to the oneness of Allah and to making worship pure for Him; the reward of my advice to you is with Allah alone, and it is not my affair to drive away the believers, for \"they are meeting their Lord, but I see you are an ignorant people\" [11:29, translation of the meanings by Gummi] – they will meet Him on the Day of Resurrection –;",
+    "since you command me to drive away the friends of Allah and keep them far from me."
+   ],
+   "backTranslation": "Nuh – peace be upon him – said to his people: O my people, I do not ask you for any wealth to give me after your faith for my calling you to the oneness of Allah and to making worship pure for Him; the reward of my advice to you is with Allah alone, and it is not my affair to drive away the believers, for \"they are meeting their Lord, but I see you are an ignorant people\" [11:29, translation of the meanings by Gummi] – they will meet Him on the Day of Resurrection –; since you command me to drive away the friends of Allah and keep them far from me.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.ibadah",
+    "m.muminun",
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:29",
+     "sura": 11,
+     "aya": 29,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Haƙĩƙa sũ, mãsu haɗuwa da Ubangijinsu ne, kuma amma ni, inã ganin ku mutãne ne jãhilai",
+     "ar": "إِنَّهُم مُّلَاقُو رَبِّهِمْ وَلَٰكِنِّي أَرَاكُمْ قَوْمًا تَجْهَلُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:30",
+   "ar": "ويا قوم مَن يمنعني من الله إن عاقبني على طردي المؤمنين؟ أفلا تتدبرون الأمور فتعلموا ما هو الأنفع لكم والأصلح؟",
+   "sentences": [
+    "Kuma ya mutanena, wane ne zai kare ni daga Allah idan Ya yi mini uƙuba a kan korar mũminai?",
+    "Shin, ba za ku yi tunani a kan al'amura ba, ku san abin da ya fi amfani da gyara gare ku?"
+   ],
+   "text": "Kuma ya mutanena, wane ne zai kare ni daga Allah idan Ya yi mini uƙuba a kan korar mũminai? Shin, ba za ku yi tunani a kan al'amura ba, ku san abin da ya fi amfani da gyara gare ku?",
+   "backSentences": [
+    "And O my people, who would protect me from Allah if He punished me for driving away the believers?",
+    "Will you not reflect on matters, so that you know what is most beneficial and best for you?"
+   ],
+   "backTranslation": "And O my people, who would protect me from Allah if He punished me for driving away the believers? Will you not reflect on matters, so that you know what is most beneficial and best for you?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:31",
+   "ar": "ولا أقول لكم: إني أملك التصرف في خزائن الله، ولا أعلم الغيب، ولست بمَلَك من الملائكة، ولا أقول لهؤلاء الذين تحتقرون من ضعفاء المؤمنين: لن يؤتيكم الله ثوابًا على أعمالكم، فالله وحده أعلم بما في صدورهم وقلوبهم، ولئن فعلتُ ذلك إني إذًا لمن الظالمين لأنفسهم ولغيرهم.",
+   "sentences": [
+    "Kuma ba na ce muku: Ina mallakar taskokin Allah ina sarrafa su ba, kuma ba na sanin gaibi, kuma ni ba mala'ika ba ne daga cikin mala'iku, kuma ba na ce wa waɗannan da kuke wulakantawa daga raunanan mũminai: Allah ba zai ba ku lada a kan ayyukanku ba; Allah shi kaɗai ne mafi sanin abin da ke cikin ƙirazansu da zukatansu, kuma idan na yi haka, to, lalle a lokacin zan zama daga cikin masu zaluntar kansu da waninsu."
+   ],
+   "text": "Kuma ba na ce muku: Ina mallakar taskokin Allah ina sarrafa su ba, kuma ba na sanin gaibi, kuma ni ba mala'ika ba ne daga cikin mala'iku, kuma ba na ce wa waɗannan da kuke wulakantawa daga raunanan mũminai: Allah ba zai ba ku lada a kan ayyukanku ba; Allah shi kaɗai ne mafi sanin abin da ke cikin ƙirazansu da zukatansu, kuma idan na yi haka, to, lalle a lokacin zan zama daga cikin masu zaluntar kansu da waninsu.",
+   "backSentences": [
+    "And I do not say to you: I own the treasuries of Allah and dispose of them, nor do I know the unseen, nor am I an angel among the angels, nor do I say to these whom you despise among the weak believers: Allah will not give you reward for your deeds; Allah alone knows best what is in their breasts and hearts, and if I did that, I would then be among those who wrong themselves and others."
+   ],
+   "backTranslation": "And I do not say to you: I own the treasuries of Allah and dispose of them, nor do I know the unseen, nor am I an angel among the angels, nor do I say to these whom you despise among the weak believers: Allah will not give you reward for your deeds; Allah alone knows best what is in their breasts and hearts, and if I did that, I would then be among those who wrong themselves and others.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:32",
+   "ar": "قالوا: يا نوح قد حاججتنا فأكثرت جدالنا، فأتنا بما تعدنا من العذاب إن كنت من الصادقين في دعواك.",
+   "sentences": [
+    "Suka ce: “Yã Nũhu, lalle ne kã yi jayayya da mu, sa'an nan kã yawaita yi mana jidãli, to, ka zõ mana da abin da kake yi mana wa'adi idan kã kasance daga mãsu gaskiya” [Sũrar Hũd 11:32, ma'anar Alƙur'ãni ta Gummi] – abin da kake yi mana wa'adi na azaba, idan kana daga masu gaskiya a cikin da'awarka –."
+   ],
+   "text": "Suka ce: “Yã Nũhu, lalle ne kã yi jayayya da mu, sa'an nan kã yawaita yi mana jidãli, to, ka zõ mana da abin da kake yi mana wa'adi idan kã kasance daga mãsu gaskiya” [Sũrar Hũd 11:32, ma'anar Alƙur'ãni ta Gummi] – abin da kake yi mana wa'adi na azaba, idan kana daga masu gaskiya a cikin da'awarka –.",
+   "backSentences": [
+    "They said: \"O Nuh, you have disputed with us and multiplied argument with us, so bring us what you promise us if you are of the truthful\" [11:32, translation of the meanings by Gummi] – what you promise us of punishment, if you are of the truthful in your claim –."
+   ],
+   "backTranslation": "They said: \"O Nuh, you have disputed with us and multiplied argument with us, so bring us what you promise us if you are of the truthful\" [11:32, translation of the meanings by Gummi] – what you promise us of punishment, if you are of the truthful in your claim –.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:32",
+     "sura": 11,
+     "aya": 32,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Yã Nũhu, lalle ne kã yi jayayya da mu, sa'an nan kã yawaita yi mana jidãli, to, ka zõ mana da abin da kake yi mana wa'adi idan kã kasance daga mãsu gaskiya",
+     "ar": "يَا نُوحُ قَدْ جَادَلْتَنَا فَأَكْثَرْتَ جِدَالَنَا فَأْتِنَا بِمَا تَعِدُنَا إِن كُنتَ مِنَ الصَّادِقِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:33",
+   "ar": "قال نوح لقومه: إن الله وحده هو الذي يأتيكم بالعذاب إذا شاء، ولستم بفائتيه إذا أراد أن يعذبكم؛ لأنه سبحانه لا يعجزه شيء في الأرض ولا في السماء.",
+   "sentences": [
+    "Nũhu ya ce wa mutanensa: Allah shi kaɗai ne Yake zo muku da azaba idan Ya so, kuma ba za ku kuɓuce masa ba idan Ya yi nufin Ya azabtar da ku;",
+    "domin Shi – Mai tsarki ne Shi – babu wani abu da yake gagararSa “a cikin ƙasa, kuma bãbu a cikin sama” [Sũrar Al Imran 3:5, ma'anar Alƙur'ãni ta Gummi]."
+   ],
+   "text": "Nũhu ya ce wa mutanensa: Allah shi kaɗai ne Yake zo muku da azaba idan Ya so, kuma ba za ku kuɓuce masa ba idan Ya yi nufin Ya azabtar da ku; domin Shi – Mai tsarki ne Shi – babu wani abu da yake gagararSa “a cikin ƙasa, kuma bãbu a cikin sama” [Sũrar Al Imran 3:5, ma'anar Alƙur'ãni ta Gummi].",
+   "backSentences": [
+    "Nuh said to his people: Allah alone is the One who brings you the punishment if He wills, and you cannot escape Him if He means to punish you;",
+    "because He – glory be to Him – nothing is beyond His power \"in the land, and none in the sky\" [3:5, translation of the meanings by Gummi]."
+   ],
+   "backTranslation": "Nuh said to his people: Allah alone is the One who brings you the punishment if He wills, and you cannot escape Him if He means to punish you; because He – glory be to Him – nothing is beyond His power \"in the land, and none in the sky\" [3:5, translation of the meanings by Gummi].",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:5",
+     "sura": 3,
+     "aya": 5,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "a cikin ƙasa, kuma bãbu a cikin sama",
+     "ar": "فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
+     "edge": "شيء",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:34",
+   "ar": "ولا ينفعكم نصحي واجتهادي في دعوتكم للإيمان، إن كان الله يريد أن يضلَّكم ويهلككم، هو سبحانه مالككم، وإليه تُرجَعون في الآخرة للحساب والجزاء.",
+   "sentences": [
+    "Kuma nasihata da ƙoƙarina a cikin kiran ku zuwa ga ĩmãni ba za su amfane ku ba, idan Allah Yana nufin Ya ɓatar da ku Ya halaka ku; Shi – Mai tsarki ne Shi – ne Mamallakinku, kuma zuwa gare Shi ake mayar da ku a Lãhira domin lissafi da sakamako."
+   ],
+   "text": "Kuma nasihata da ƙoƙarina a cikin kiran ku zuwa ga ĩmãni ba za su amfane ku ba, idan Allah Yana nufin Ya ɓatar da ku Ya halaka ku; Shi – Mai tsarki ne Shi – ne Mamallakinku, kuma zuwa gare Shi ake mayar da ku a Lãhira domin lissafi da sakamako.",
+   "backSentences": [
+    "And my advice and my effort in calling you to faith will not benefit you if Allah means to lead you astray and destroy you; He – glory be to Him – is your Owner, and to Him you will be returned in the Hereafter for the reckoning and the recompense."
+   ],
+   "backTranslation": "And my advice and my effort in calling you to faith will not benefit you if Allah means to lead you astray and destroy you; He – glory be to Him – is your Owner, and to Him you will be returned in the Hereafter for the reckoning and the recompense.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.hisab",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:12:1",
    "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
