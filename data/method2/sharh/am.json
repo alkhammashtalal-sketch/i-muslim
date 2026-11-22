@@ -6020,6 +6020,278 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3227:sharh",
+   "hadith": "3227",
+   "field": "sharh",
+   "ar": "كان أنس رضي الله عنه يقول إني سأجتهد فلا أقَصر أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا، لتقتدوا به، فتصلوا مثله.\nقال ثابت البناني: فكان أنس يصنع شيئا من تمام الصلاة وحسنها، لا أراكم تصنعون مثله،كان يطيل القيَام بعد الركوع، والجلوس بعد السجود، فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل -من طول قيامه- قد نَسيَ أنه في القيام الذي بين الركوع والسجود، وإذا رفع رأسه من السجدة مكث حتى يقول القائل -من طول جلوسه-: قد نسي أيضا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3227",
+   "sentences": [
+    "አነስ አላህ መልካም ሥራቸውን ይውደድላቸውና እንዲህ ይሉ ነበር፡ እታገላለሁ፣ አላጓድልም «أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا»፤ በእርሳቸው እንድትከተሉና እንደ እርሳቸው እንድትሰግዱ።",
+    "ሣቢት አል-ቡናኒ እንዲህ አሉ፡ «فكان أنس يصنع شيئا» ከሶላት ሙሉነትና ውበት፣ «لا أراكم تصنعون» መሰሉን፤ ከሩኩዕ በኋላ መቆምን፣ ከሱጁድ በኋላም መቀመጥን ያረዝሙ ነበር፤ «فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل» -ከቁመታቸው ርዝመት የተነሳ- በሩኩዕና በሱጁድ መካከል ባለው ቁመት ውስጥ መሆናቸውን ረሱ፣ «وإذا رفع رأسه من السجدة مكث حتى يقول القائل» -ከአቀማመጣቸው ርዝመት የተነሳ-፡ ደግሞ ረሱ።"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "አነስ አላህ መልካም ሥራቸውን ይውደድላቸውና እንዲህ ይሉ ነበር፡ እታገላለሁ፣ አላጓድልም «أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا»፤ በእርሳቸው እንድትከተሉና እንደ እርሳቸው እንድትሰግዱ።\n\nሣቢት አል-ቡናኒ እንዲህ አሉ፡ «فكان أنس يصنع شيئا» ከሶላት ሙሉነትና ውበት፣ «لا أراكم تصنعون» መሰሉን፤ ከሩኩዕ በኋላ መቆምን፣ ከሱጁድ በኋላም መቀመጥን ያረዝሙ ነበር፤ «فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل» -ከቁመታቸው ርዝመት የተነሳ- በሩኩዕና በሱጁድ መካከል ባለው ቁመት ውስጥ መሆናቸውን ረሱ፣ «وإذا رفع رأسه من السجدة مكث حتى يقول القائل» -ከአቀማመጣቸው ርዝመት የተነሳ-፡ ደግሞ ረሱ።",
+   "backSentences": [
+    "Anas, may Allah be pleased with him, used to say: I will strive and not fall short «أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا», so that you follow him and pray like him.",
+    "Thabit al-Bunani said: «فكان أنس يصنع شيئا» of the completeness and excellence of the prayer, «لا أراكم تصنعون» the like of it; he used to lengthen the standing after the bowing and the sitting after the prostration; «فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل» -from the length of his standing- he has forgotten that he is in the standing between the bowing and the prostration, «وإذا رفع رأسه من السجدة مكث حتى يقول القائل» -from the length of his sitting-: he has forgotten too."
+   ],
+   "backTranslation": "Anas, may Allah be pleased with him, used to say: I will strive and not fall short «أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا», so that you follow him and pray like him. Thabit al-Bunani said: «فكان أنس يصنع شيئا» of the completeness and excellence of the prayer, «لا أراكم تصنعون» the like of it; he used to lengthen the standing after the bowing and the sitting after the prostration; «فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل» -from the length of his standing- he has forgotten that he is in the standing between the bowing and the prostration, «وإذا رفع رأسه من السجدة مكث حتى يقول القائل» -from the length of his sitting-: he has forgotten too.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.ruku",
+    "s.salah",
+    "s.sujud"
+   ],
+   "keptArabic": [
+    "أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا",
+    "فكان أنس يصنع شيئا",
+    "لا أراكم تصنعون",
+    "فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل",
+    "وإذا رفع رأسه من السجدة مكث حتى يقول القائل"
+   ],
+   "keptMore": [
+    {
+     "ar": "فكان أنس يصنع شيئا",
+     "why": "speech"
+    },
+    {
+     "ar": "لا أراكم تصنعون",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3227:benefits",
+   "hadith": "3227",
+   "field": "benefits",
+   "ar": [
+    "مشروعية تطويل القيام بعد الركوع، وتطويل الجلوس بعد السجود، وأنه فعل النبي -صلى الله عليه وسلم-.",
+    "حرص الصحابة على التمسك بالسنة، وحث الناس عليها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3227",
+   "sentences": [
+    "ከሩኩዕ በኋላ መቆምን ማርዘምና ከሱጁድ በኋላ መቀመጥን ማርዘም የተደነገገ መሆኑና የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ተግባር መሆኑ።",
+    "ሶሐቦች ሱናን አጥብቆ ለመያዝና ሰዎችን በእርሷ ላይ ለማነሳሳት ያላቸው ጉጉት።"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "ከሩኩዕ በኋላ መቆምን ማርዘምና ከሱጁድ በኋላ መቀመጥን ማርዘም የተደነገገ መሆኑና የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ተግባር መሆኑ።",
+    "ሶሐቦች ሱናን አጥብቆ ለመያዝና ሰዎችን በእርሷ ላይ ለማነሳሳት ያላቸው ጉጉት።"
+   ],
+   "backSentences": [
+    "The legitimacy of lengthening the standing after the bowing and lengthening the sitting after the prostration, and that it is the practice of the Prophet, peace and blessings of Allah be upon him.",
+    "The Companions' eagerness to hold to the Sunnah and to urge people to it."
+   ],
+   "backTranslation": "The legitimacy of lengthening the standing after the bowing and lengthening the sitting after the prostration, and that it is the practice of the Prophet, peace and blessings of Allah be upon him. The Companions' eagerness to hold to the Sunnah and to urge people to it.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ruku",
+    "s.sahabah",
+    "s.saw",
+    "s.sujud",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3229:sharh",
+   "hadith": "3229",
+   "field": "sharh",
+   "ar": "لهذا البيت الشريف تعظيم وتكريم؛ فهو رمز لعبادة الله والخضوع والخشوع بين يديه، فكان له في الصدور مهابة، وفِى القلوب إجلال، وتعلق، ومودة.\nولذا أمر النبي صلى الله عليه وسلم الحاج قبل السفر أن يكون آخر عهده به، وهذا الطواف الأخير هو طواف الوداع، إلا المرأة الحائض؛ فلكونها تلوث المسجد بدخولها سقط عنها الطواف بلا فداء، وهذا النص في الحج فلا يتناول العمرة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3229",
+   "sentences": [
+    "ለዚህ የተከበረ ቤት ልቅና እና ክብር አለው፤",
+    "ምክንያቱም የአላህ አምልኮ፣ በፊቱ የመተናነስና የተመስጦ ምልክት ነው፤ ስለዚህ በደረቶች ውስጥ ግርማ፣ በልቦች ውስጥም ክብር፣ ትስስርና ፍቅር አለው።",
+    "ስለዚህ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ሐጀኛውን ከጉዞ በፊት «أن يكون آخر عهده به» ብለው አዘዙ፤ ይህ የመጨረሻው ጠዋፍ የስንብት ጠዋፍ ነው፤ የወር አበባ ላይ ያለችው ሴት ስትቀር፤",
+    "ምክንያቱም በመግባቷ መስጂድን ስለምታረክስ ጠዋፉ ያለ ቤዛ ተነሳላት፤ ይህ ጽሑፍ ስለ ሐጅ ነው፤ ዑምራን አያካትትም።"
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "ለዚህ የተከበረ ቤት ልቅና እና ክብር አለው፤ ምክንያቱም የአላህ አምልኮ፣ በፊቱ የመተናነስና የተመስጦ ምልክት ነው፤ ስለዚህ በደረቶች ውስጥ ግርማ፣ በልቦች ውስጥም ክብር፣ ትስስርና ፍቅር አለው።\n\nስለዚህ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ሐጀኛውን ከጉዞ በፊት «أن يكون آخر عهده به» ብለው አዘዙ፤ ይህ የመጨረሻው ጠዋፍ የስንብት ጠዋፍ ነው፤ የወር አበባ ላይ ያለችው ሴት ስትቀር፤ ምክንያቱም በመግባቷ መስጂድን ስለምታረክስ ጠዋፉ ያለ ቤዛ ተነሳላት፤ ይህ ጽሑፍ ስለ ሐጅ ነው፤ ዑምራን አያካትትም።",
+   "backSentences": [
+    "This noble House has veneration and honour;",
+    "for it is a symbol of the worship of Allah and of submission and humility before Him, so it has awe in the breasts, and reverence, attachment and love in the hearts.",
+    "And so the Prophet, peace and blessings of Allah be upon him, commanded the pilgrim, before travelling, «أن يكون آخر عهده به», and this last circling is the farewell circling, except the menstruating woman;",
+    "for since she would soil the mosque by entering it, the circling falls from her without compensation; and this text is about Hajj, so it does not cover Umrah."
+   ],
+   "backTranslation": "This noble House has veneration and honour; for it is a symbol of the worship of Allah and of submission and humility before Him, so it has awe in the breasts, and reverence, attachment and love in the hearts. And so the Prophet, peace and blessings of Allah be upon him, commanded the pilgrim, before travelling, «أن يكون آخر عهده به», and this last circling is the farewell circling, except the menstruating woman; for since she would soil the mosque by entering it, the circling falls from her without compensation; and this text is about Hajj, so it does not cover Umrah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.hajj",
+    "s.masjid",
+    "s.nabi",
+    "s.saw",
+    "s.umrah"
+   ],
+   "keptArabic": [
+    "أن يكون آخر عهده به"
+   ],
+   "keptMore": [
+    {
+     "ar": "أن يكون آخر عهده به",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3229:benefits",
+   "hadith": "3229",
+   "field": "benefits",
+   "ar": [
+    "أن طواف الوداع يكون آخر شئون الحاج؛ لأن هذا معنى الوداع، وشراء بعض الأشياء في طريقه إلى السفر، أو انتظار الرفقة، أو نحو ذلك من التأخر اليسير لا يضر.",
+    "عظم حُرْمة الكعبة.",
+    "أن الحائض ليس عليها طواف للوداع، ولا دم بتركه.",
+    "تيسير الشريعة الإسلامية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3229",
+   "sentences": [
+    "የስንብት ጠዋፍ የሐጀኛው የመጨረሻ ጉዳይ መሆኑ፤",
+    "ምክንያቱም ይህ የስንብት ትርጉም ነው፤ ወደ ጉዞው በሚሄድበት መንገድ ላይ አንዳንድ ነገሮችን መግዛት፣ ወይም ጓደኞችን መጠበቅ፣ ወይም መሰል ትንሽ መዘግየት ጉዳት የለውም።",
+    "የካዕባ ክብር ታላቅነት።",
+    "የወር አበባ ላይ ያለች ሴት የስንብት ጠዋፍ እንደሌለባት፣ በመተዉም የእርድ ቤዛ እንደሌለባት።",
+    "የኢስላማዊ ሸሪዓ ቀላልነት።"
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "የስንብት ጠዋፍ የሐጀኛው የመጨረሻ ጉዳይ መሆኑ፤ ምክንያቱም ይህ የስንብት ትርጉም ነው፤ ወደ ጉዞው በሚሄድበት መንገድ ላይ አንዳንድ ነገሮችን መግዛት፣ ወይም ጓደኞችን መጠበቅ፣ ወይም መሰል ትንሽ መዘግየት ጉዳት የለውም።",
+    "የካዕባ ክብር ታላቅነት።",
+    "የወር አበባ ላይ ያለች ሴት የስንብት ጠዋፍ እንደሌለባት፣ በመተዉም የእርድ ቤዛ እንደሌለባት።",
+    "የኢስላማዊ ሸሪዓ ቀላልነት።"
+   ],
+   "backSentences": [
+    "That the farewell circling is the last of the pilgrim's affairs;",
+    "because this is the meaning of farewell; and buying some things on his way to travel, or waiting for companions, or the like of a slight delay, does no harm.",
+    "The great sanctity of the Ka'bah.",
+    "That the menstruating woman has no farewell circling, and no blood sacrifice for leaving it.",
+    "The ease of the Islamic Shariah."
+   ],
+   "backTranslation": "That the farewell circling is the last of the pilgrim's affairs; because this is the meaning of farewell; and buying some things on his way to travel, or waiting for companions, or the like of a slight delay, does no harm. The great sanctity of the Ka'bah. That the menstruating woman has no farewell circling, and no blood sacrifice for leaving it. The ease of the Islamic Shariah.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3230:sharh",
+   "hadith": "3230",
+   "field": "sharh",
+   "ar": "أمر الله تعالى نبيه محمدًا صلى الله عليه وسلم أن يسجد له على سبعة أعضاء، هي أشرف أعضاء البدن وأفضلها؛ ليكون ذله وعبادته لله، وقد أجملها النبي صلى الله عليه وسلم ، ثم فصلها ليكون أبلغ في حفظها وأشوق في تلقيها:\nالأولى منها: الجبهة مع الأنف.\nوالثاني والثالث: اليدان، يباشر الأرض منهما بطونهما.\nوالرابع والخامس: الركبتان.\nوالسادس والسابع: أطراف القدمين، موجهًا أصابعهما نحو القبلة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3230",
+   "sentences": [
+    "አላህ ተዓላ ነቢያቸውን ሙሐመድን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በሰባት አካላት ላይ ለእርሱ እንዲሰግዱ አዘዛቸው፤ እነርሱም ከአካል ክፍሎች ሁሉ የተከበሩትና የተሻሉት ናቸው፤",
+    "ትሕትናቸውና አምልኮአቸው ለአላህ እንዲሆን፤ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በጥቅሉ ጠቀሷቸው፤ ከዚያም ለማስታወስ ይበልጥ ውጤታማ፣ ለመቀበልም ይበልጥ አጓጊ እንዲሆን ዘረዘሯቸው፡",
+    "የመጀመሪያው፡ ግንባር ከአፍንጫ ጋር።",
+    "ሁለተኛውና ሦስተኛው፡ ሁለቱ እጆች፤ መዳፎቻቸው መሬትን ይነካሉ።",
+    "አራተኛውና አምስተኛው፡ ሁለቱ ጉልበቶች።",
+    "ስድስተኛውና ሰባተኛው፡ የእግሮች ጫፎች፤ ጣቶቻቸውን ወደ ቂብላ በማዞር።"
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": "አላህ ተዓላ ነቢያቸውን ሙሐመድን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በሰባት አካላት ላይ ለእርሱ እንዲሰግዱ አዘዛቸው፤ እነርሱም ከአካል ክፍሎች ሁሉ የተከበሩትና የተሻሉት ናቸው፤ ትሕትናቸውና አምልኮአቸው ለአላህ እንዲሆን፤ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በጥቅሉ ጠቀሷቸው፤ ከዚያም ለማስታወስ ይበልጥ ውጤታማ፣ ለመቀበልም ይበልጥ አጓጊ እንዲሆን ዘረዘሯቸው፡\n\nየመጀመሪያው፡ ግንባር ከአፍንጫ ጋር።\n\nሁለተኛውና ሦስተኛው፡ ሁለቱ እጆች፤ መዳፎቻቸው መሬትን ይነካሉ።\n\nአራተኛውና አምስተኛው፡ ሁለቱ ጉልበቶች።\n\nስድስተኛውና ሰባተኛው፡ የእግሮች ጫፎች፤ ጣቶቻቸውን ወደ ቂብላ በማዞር።",
+   "backSentences": [
+    "Allah the Exalted commanded His Prophet Muhammad, peace and blessings of Allah be upon him, to prostrate to Him on seven members, which are the noblest and best members of the body;",
+    "so that his humility and worship are for Allah; and the Prophet, peace and blessings of Allah be upon him, summed them up, then detailed them, so that it is more effective in memorising them and more eager in receiving them:",
+    "The first of them: the forehead with the nose.",
+    "The second and third: the two hands, whose palms touch the ground.",
+    "The fourth and fifth: the two knees.",
+    "The sixth and seventh: the ends of the feet, with their toes directed toward the Qiblah."
+   ],
+   "backTranslation": "Allah the Exalted commanded His Prophet Muhammad, peace and blessings of Allah be upon him, to prostrate to Him on seven members, which are the noblest and best members of the body; so that his humility and worship are for Allah; and the Prophet, peace and blessings of Allah be upon him, summed them up, then detailed them, so that it is more effective in memorising them and more eager in receiving them: The first of them: the forehead with the nose. The second and third: the two hands, whose palms touch the ground. The fourth and fifth: the two knees. The sixth and seventh: the ends of the feet, with their toes directed toward the Qiblah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3230:benefits",
+   "hadith": "3230",
+   "field": "benefits",
+   "ar": [
+    "وجوب السجود على هذه الأعضاء السبعة جميعها، وفي السجود على هذه الأعضاء أداء لواجب السجود، وتعظيم لله -تعالى- وإظهار للذل والمسكنة بين يديه.",
+    "أن الأنف تابع للجبهة، وهو متمم للسجود؛ وعليه فلا تكفي الجبهة بدونه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3230",
+   "sentences": [
+    "በእነዚህ ሰባት አካላት በሙሉ ላይ መስገድ ግዴታ መሆኑ፤ በእነዚህ አካላት ላይ መስገድ የሱጁድን ግዴታ መፈጸም፣ አላህ ተዓላን ማላቅና በፊቱ ትሕትናንና ድህነትን ማሳየት ነው።",
+    "አፍንጫ ግንባርን ተከታይ መሆኑና ሱጁድን የሚያሟላ መሆኑ፤",
+    "ስለዚህ ግንባር ያለ እርሱ በቂ አይደለም።"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "በእነዚህ ሰባት አካላት በሙሉ ላይ መስገድ ግዴታ መሆኑ፤ በእነዚህ አካላት ላይ መስገድ የሱጁድን ግዴታ መፈጸም፣ አላህ ተዓላን ማላቅና በፊቱ ትሕትናንና ድህነትን ማሳየት ነው።",
+    "አፍንጫ ግንባርን ተከታይ መሆኑና ሱጁድን የሚያሟላ መሆኑ፤ ስለዚህ ግንባር ያለ እርሱ በቂ አይደለም።"
+   ],
+   "backSentences": [
+    "The obligation of prostrating on all these seven members; and prostrating on these members fulfils the obligation of prostration, magnifies Allah the Exalted, and shows humility and lowliness before Him.",
+    "That the nose follows the forehead, and it completes the prostration;",
+    "and so the forehead without it does not suffice."
+   ],
+   "backTranslation": "The obligation of prostrating on all these seven members; and prostrating on these members fulfils the obligation of prostration, magnifies Allah the Exalted, and shows humility and lowliness before Him. That the nose follows the forehead, and it completes the prostration; and so the forehead without it does not suffice.",
+   "glossaryTerms": [
+    "s.sujud",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
