@@ -8461,6 +8461,386 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:117",
+   "ar": "مَثَلُ ما ينفق الكافرون في وجوه الخير في هذه الحياة الدنيا وما يؤملونه من ثواب، كمثل ريح فيها برد شديد هَبَّتْ على زرع قوم كانوا يرجون خيره، وبسبب ذنوبهم لم تُبْقِ الريح منه شيئًا. وهؤلاء الكافرون لا يجدون في الآخرة ثوابًا، وما ظلمهم الله بذلك، ولكنهم ظلموا أنفسهم بكفرهم وعصيانهم.",
+   "sentences": [
+    "Àpèjúwe ohun tí àwọn aláìgbàgbọ́ ń ná nínú àwọn ọ̀nà rere ní ìṣẹ̀mí ayé yìí, àti ẹ̀san tí wọ́n ń retí, dà bí àpèjúwe atẹ́gùn tí òtútù líle wà nínú rẹ̀, tí ó fẹ́ lu oko àwọn ènìyàn kan tí wọ́n ń retí oore rẹ̀; nítorí àwọn ẹ̀ṣẹ̀ wọn, atẹ́gùn náà kò ṣẹ́ kiní kan kù nínú rẹ̀.",
+    "Àwọn aláìgbàgbọ́ wọ̀nyí kò níí rí ẹ̀san kankan ní Ọ̀run; Allāhu kò sì ṣe àbòsí sí wọn pẹ̀lú ìyẹn, ṣùgbọ́n àwọn ni wọ́n ṣe àbòsí sí ẹ̀mí ara wọn pẹ̀lú àìgbàgbọ́ wọn àti ìṣàìgbọràn wọn."
+   ],
+   "text": "Àpèjúwe ohun tí àwọn aláìgbàgbọ́ ń ná nínú àwọn ọ̀nà rere ní ìṣẹ̀mí ayé yìí, àti ẹ̀san tí wọ́n ń retí, dà bí àpèjúwe atẹ́gùn tí òtútù líle wà nínú rẹ̀, tí ó fẹ́ lu oko àwọn ènìyàn kan tí wọ́n ń retí oore rẹ̀; nítorí àwọn ẹ̀ṣẹ̀ wọn, atẹ́gùn náà kò ṣẹ́ kiní kan kù nínú rẹ̀. Àwọn aláìgbàgbọ́ wọ̀nyí kò níí rí ẹ̀san kankan ní Ọ̀run; Allāhu kò sì ṣe àbòsí sí wọn pẹ̀lú ìyẹn, ṣùgbọ́n àwọn ni wọ́n ṣe àbòsí sí ẹ̀mí ara wọn pẹ̀lú àìgbàgbọ́ wọn àti ìṣàìgbọràn wọn.",
+   "backSentences": [
+    "The likeness of what the disbelievers spend in the ways of good in this life of the world, and the reward they hope for, is like the likeness of a wind in which there is severe cold, which blew upon the crops of a people who hoped for their yield; because of their sins, the wind left nothing of it.",
+    "These disbelievers will find no reward in the Hereafter; and Allah did not wrong them by that, but it is they who wronged themselves by their disbelief and their disobedience."
+   ],
+   "backTranslation": "The likeness of what the disbelievers spend in the ways of good in this life of the world, and the reward they hope for, is like the likeness of a wind in which there is severe cold, which blew upon the crops of a people who hoped for their yield; because of their sins, the wind left nothing of it. These disbelievers will find no reward in the Hereafter; and Allah did not wrong them by that, but it is they who wronged themselves by their disbelief and their disobedience.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:119",
+   "ar": "ها هوذا الدليل على خطئكم في محبتهم، فأنتم تحبونهم وتحسنون إليهم، وهم لا يحبونكم ويحملون لكم العداوة والبغضاء، وأنتم تؤمنون بالكتب المنزلة كلها ومنها كتابهم، وهم لا يؤمنون بكتابكم، فكيف تحبونهم؟ وإذا لقوكم قالوا -نفاقًا-: آمنَّا وصدَّقْنا، وإذا خلا بعضهم إلى بعض بدا عليهم الغم والحزن، فعَضُّوا أطراف أصابعهم من شدة الغضب، لما يرون من ألفة المسلمين واجتماع كلمتهم، وإعزاز الإسلام، وإذلالهم به. قل لهم -أيها الرسول-: موتوا بشدة غضبكم. إن الله مطَّلِع على ما تخفي الصدور، وسيجازي كلا على ما قدَّم مِن خير أو شر.",
+   "sentences": [
+    "Èyí ni ẹ̀rí àṣìṣe yín nínú fífẹ́ràn wọn: ẹ̀yin ń fẹ́ràn wọn, ẹ sì ń ṣe dáadáa sí wọn, àwọn kò sì fẹ́ràn yín, wọ́n sì ń ní ọ̀tá àti ìkórìíra sí yín; ẹ̀yin gbàgbọ́ nínú gbogbo àwọn tírà tí a sọ̀kalẹ̀, tírà wọn sì wà nínú wọn, àwọn kò sì gbàgbọ́ nínú tírà yín; báwo ni ẹ ṣe ń fẹ́ràn wọn?",
+    "Nígbà tí wọ́n bá pàdé yín, wọ́n á wí pé – ní ti ṣọ̀bẹ-ṣèlu –: A gbàgbọ́, a sì fi òdodo sí i; nígbà tí ó bá sì ku àwọn nìkan, ìbànújẹ́ àti ìdààmú á hàn lára wọn, wọ́n á sì gé orí ìka wọn jẹ nítorí ìbínú líle, nítorí ohun tí wọ́n ń rí nínú ìrẹ́pọ̀ àwọn mùsùlùmí àti ìṣọ̀kan ọ̀rọ̀ wọn, àti bí a ṣe gbé ’Islām ga, tí a sì fi rẹ àwọn nílẹ̀.",
+    "Sọ fún wọn – ìwọ Òjíṣẹ́ –: Ẹ kú pẹ̀lú ìbínú líle yín.",
+    "Dájúdájú Allāhu ní ìmọ̀ kíkún nípa ohun tí àwọn igbá-àyà ń fi pamọ́, Yóò sì san olúkúlùkù ní ẹ̀san ohun tí ó tì ṣíwájú, ní rere tàbí aburú."
+   ],
+   "text": "Èyí ni ẹ̀rí àṣìṣe yín nínú fífẹ́ràn wọn: ẹ̀yin ń fẹ́ràn wọn, ẹ sì ń ṣe dáadáa sí wọn, àwọn kò sì fẹ́ràn yín, wọ́n sì ń ní ọ̀tá àti ìkórìíra sí yín; ẹ̀yin gbàgbọ́ nínú gbogbo àwọn tírà tí a sọ̀kalẹ̀, tírà wọn sì wà nínú wọn, àwọn kò sì gbàgbọ́ nínú tírà yín; báwo ni ẹ ṣe ń fẹ́ràn wọn? Nígbà tí wọ́n bá pàdé yín, wọ́n á wí pé – ní ti ṣọ̀bẹ-ṣèlu –: A gbàgbọ́, a sì fi òdodo sí i; nígbà tí ó bá sì ku àwọn nìkan, ìbànújẹ́ àti ìdààmú á hàn lára wọn, wọ́n á sì gé orí ìka wọn jẹ nítorí ìbínú líle, nítorí ohun tí wọ́n ń rí nínú ìrẹ́pọ̀ àwọn mùsùlùmí àti ìṣọ̀kan ọ̀rọ̀ wọn, àti bí a ṣe gbé ’Islām ga, tí a sì fi rẹ àwọn nílẹ̀. Sọ fún wọn – ìwọ Òjíṣẹ́ –: Ẹ kú pẹ̀lú ìbínú líle yín. Dájúdájú Allāhu ní ìmọ̀ kíkún nípa ohun tí àwọn igbá-àyà ń fi pamọ́, Yóò sì san olúkúlùkù ní ẹ̀san ohun tí ó tì ṣíwájú, ní rere tàbí aburú.",
+   "backSentences": [
+    "This is the proof of your error in loving them: you love them and do good to them, while they do not love you, and they bear enmity and hatred towards you; you believe in all the Books sent down, their Book among them, while they do not believe in your Book; how then do you love them?",
+    "When they meet you, they say – out of hypocrisy –: We believe, and we affirm it as true; and when they are alone, grief and distress appear on them, and they bite the tips of their fingers out of intense rage, at what they see of the harmony of the Muslims and the unity of their word, and of how Islam has been raised high and they have been abased by it.",
+    "Say to them – O Messenger –: Die in your intense rage.",
+    "Indeed Allah has full knowledge of what the breasts conceal, and He will requite each one for what he sent ahead, of good or evil."
+   ],
+   "backTranslation": "This is the proof of your error in loving them: you love them and do good to them, while they do not love you, and they bear enmity and hatred towards you; you believe in all the Books sent down, their Book among them, while they do not believe in your Book; how then do you love them? When they meet you, they say – out of hypocrisy –: We believe, and we affirm it as true; and when they are alone, grief and distress appear on them, and they bite the tips of their fingers out of intense rage, at what they see of the harmony of the Muslims and the unity of their word, and of how Islam has been raised high and they have been abased by it. Say to them – O Messenger –: Die in your intense rage. Indeed Allah has full knowledge of what the breasts conceal, and He will requite each one for what he sent ahead, of good or evil.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:120",
+   "ar": "ومن عداوة هؤلاء أنكم -أيها المؤمنون- إن نزل بكم أمرٌ حسن مِن نصر وغنيمة ظهرت عليهم الكآبة والحزن، وإن وقع بكم مكروه من هزيمة أو نقص في الأموال والأنفس والثمرات فرحوا بذلك، وإن تصبروا على ما أصابكم، وتتقوا الله فيما أمركم به ونهاكم عنه، لا يضركم أذى مكرهم. والله بجميع ما يعمل هؤلاء الكفار من الفساد محيط، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Nínú ọ̀tá àwọn wọ̀nyí ni pé, ẹ̀yin – ẹ̀yin onígbàgbọ́ òdodo –, tí ọ̀rọ̀ dáadáa kan bá ṣẹlẹ̀ sí yín, gẹ́gẹ́ bí ìṣẹ́gun àti ọrọ̀-ogun, ìbànújẹ́ àti ìdààmú á hàn lára wọn; tí ohun tí ẹ kórìíra bá sì ṣẹlẹ̀ sí yín, gẹ́gẹ́ bí kí wọ́n ṣẹ́gun yín tàbí àdínkù nínú dúkìá, ẹ̀mí àti èso, wọ́n á dunnú sí i; tí ẹ bá sì ṣe sùúrù lórí ohun tí ó ṣẹlẹ̀ sí yín, tí ẹ sì bẹ̀rù Allāhu nínú ohun tí Ó pa láṣẹ fún yín àti ohun tí Ó kọ̀ fún yín, ìnira ète wọn kò níí kó ìpalára bá yín.",
+    "Allāhu sì ni Alámọ̀tán nípa gbogbo ohun tí àwọn aláìgbàgbọ́ wọ̀nyí ń ṣe nínú ìbàjẹ́, Yóò sì san wọ́n ní ẹ̀san rẹ̀."
+   ],
+   "text": "Nínú ọ̀tá àwọn wọ̀nyí ni pé, ẹ̀yin – ẹ̀yin onígbàgbọ́ òdodo –, tí ọ̀rọ̀ dáadáa kan bá ṣẹlẹ̀ sí yín, gẹ́gẹ́ bí ìṣẹ́gun àti ọrọ̀-ogun, ìbànújẹ́ àti ìdààmú á hàn lára wọn; tí ohun tí ẹ kórìíra bá sì ṣẹlẹ̀ sí yín, gẹ́gẹ́ bí kí wọ́n ṣẹ́gun yín tàbí àdínkù nínú dúkìá, ẹ̀mí àti èso, wọ́n á dunnú sí i; tí ẹ bá sì ṣe sùúrù lórí ohun tí ó ṣẹlẹ̀ sí yín, tí ẹ sì bẹ̀rù Allāhu nínú ohun tí Ó pa láṣẹ fún yín àti ohun tí Ó kọ̀ fún yín, ìnira ète wọn kò níí kó ìpalára bá yín. Allāhu sì ni Alámọ̀tán nípa gbogbo ohun tí àwọn aláìgbàgbọ́ wọ̀nyí ń ṣe nínú ìbàjẹ́, Yóò sì san wọ́n ní ẹ̀san rẹ̀.",
+   "backSentences": [
+    "Part of the enmity of these is that, when something good comes to you – O believers –, such as victory and spoils, grief and distress appear on them; and when something you dislike befalls you, such as their defeating you or a loss in wealth, lives and fruits, they rejoice at it; and if you are patient over what befalls you, and fear Allah in what He commanded you and what He forbade you, the harm of their scheming will not hurt you.",
+    "And Allah is the All-Encompassing in knowledge of all that these disbelievers do of corruption, and He will requite them for it."
+   ],
+   "backTranslation": "Part of the enmity of these is that, when something good comes to you – O believers –, such as victory and spoils, grief and distress appear on them; and when something you dislike befalls you, such as their defeating you or a loss in wealth, lives and fruits, they rejoice at it; and if you are patient over what befalls you, and fear Allah in what He commanded you and what He forbade you, the harm of their scheming will not hurt you. And Allah is the All-Encompassing in knowledge of all that these disbelievers do of corruption, and He will requite them for it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:121",
+   "ar": "واذكر -أيها الرسول- حين خَرَجْتَ من بيتك لابسًا عُدَّة الحرب، تنظم صفوف أصحابك، وتُنْزِل كل واحد في منزله للقاء المشركين في غزوة \"أُحُد\". والله سميع لأقوالكم، عليم بأفعالكم.",
+   "sentences": [
+    "Rántí – ìwọ Òjíṣẹ́ – nígbà tí o jáde kúrò nínú ilé rẹ ní wíwọ ohun ìjagun, tí ò ń tò àwọn ìlà àwọn alábàárìn rẹ, tí ò sì ń fi olúkúlùkù sí àyè rẹ̀ láti pàdé àwọn ọ̀ṣẹbọ ní ogun Uhud.",
+    "Allāhu ni Olùgbọ́ àwọn ọ̀rọ̀ yín, Onímọ̀ nípa àwọn ìṣe yín."
+   ],
+   "text": "Rántí – ìwọ Òjíṣẹ́ – nígbà tí o jáde kúrò nínú ilé rẹ ní wíwọ ohun ìjagun, tí ò ń tò àwọn ìlà àwọn alábàárìn rẹ, tí ò sì ń fi olúkúlùkù sí àyè rẹ̀ láti pàdé àwọn ọ̀ṣẹbọ ní ogun Uhud. Allāhu ni Olùgbọ́ àwọn ọ̀rọ̀ yín, Onímọ̀ nípa àwọn ìṣe yín.",
+   "backSentences": [
+    "Remember – O Messenger – when you went out of your house wearing the gear of war, arranging the ranks of your companions, and putting each one in his place to meet the polytheists at the battle of Uhud.",
+    "And Allah is the Hearer of your words, the Knower of your deeds."
+   ],
+   "backTranslation": "Remember – O Messenger – when you went out of your house wearing the gear of war, arranging the ranks of your companions, and putting each one in his place to meet the polytheists at the battle of Uhud. And Allah is the Hearer of your words, the Knower of your deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:122",
+   "ar": "اذكر -أيها الرسول- ما كان من أمر بني سَلِمة وبني حارثة حين حدثتهم أنفسهم بالرجوع مع زعيمهم المنافق عبد الله بن أُبيٍّ؛ خوفًا من لقاء العدو، ولكن الله عصمهم وحفظهم، فساروا معك متوكلين على الله. وعلى الله وحده فليتوكل المؤمنون.",
+   "sentences": [
+    "Rántí – ìwọ Òjíṣẹ́ – ohun tí ó ṣẹlẹ̀ nípa ọ̀rọ̀ Banū Salimah àti Banū Hārithah nígbà tí wọ́n rò nínú ọkàn wọn láti padà pẹ̀lú olórí wọn, ṣọ̀bẹ-ṣèlu náà, ‘Abdullāh ọmọ Ubayy;",
+    "nítorí ìbẹ̀rù pípàdé ọ̀tá; ṣùgbọ́n Allāhu ṣọ́ wọn, Ó sì pa wọ́n mọ́, wọ́n sì bá ọ rìn ní gbígbáralé Allāhu.",
+    "“Allāhu sì ni kí àwọn onígbàgbọ́ òdodo gbáralé” [Āl ‘Imrān 3:122, ìtumọ̀ al-Ƙur’ān ti Mikail] – Òun nìkan –."
+   ],
+   "text": "Rántí – ìwọ Òjíṣẹ́ – ohun tí ó ṣẹlẹ̀ nípa ọ̀rọ̀ Banū Salimah àti Banū Hārithah nígbà tí wọ́n rò nínú ọkàn wọn láti padà pẹ̀lú olórí wọn, ṣọ̀bẹ-ṣèlu náà, ‘Abdullāh ọmọ Ubayy; nítorí ìbẹ̀rù pípàdé ọ̀tá; ṣùgbọ́n Allāhu ṣọ́ wọn, Ó sì pa wọ́n mọ́, wọ́n sì bá ọ rìn ní gbígbáralé Allāhu. “Allāhu sì ni kí àwọn onígbàgbọ́ òdodo gbáralé” [Āl ‘Imrān 3:122, ìtumọ̀ al-Ƙur’ān ti Mikail] – Òun nìkan –.",
+   "backSentences": [
+    "Remember – O Messenger – what happened in the matter of Banu Salimah and Banu Harithah when they thought in their hearts of going back with their leader, the hypocrite 'Abdullah son of Ubayy;",
+    "out of fear of meeting the enemy; but Allah protected them and kept them, and they went with you relying on Allah.",
+    "\"And it is upon Allah that the believers should rely\" [3:122, translation of the meanings by Mikail] – upon Him alone –."
+   ],
+   "backTranslation": "Remember – O Messenger – what happened in the matter of Banu Salimah and Banu Harithah when they thought in their hearts of going back with their leader, the hypocrite 'Abdullah son of Ubayy; out of fear of meeting the enemy; but Allah protected them and kept them, and they went with you relying on Allah. \"And it is upon Allah that the believers should rely\" [3:122, translation of the meanings by Mikail] – upon Him alone –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "termExceptions": {
+    "m.muminun": "rendered only inside Mikail's human quote of 3:122 («àwọn onígbàgbọ́ òdodo», decomposed Unicode in our data)"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:122",
+     "sura": 3,
+     "aya": 122,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu sì ni kí àwọn onígbàgbọ́ òdodo gbáralé",
+     "ar": "وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:123",
+   "ar": "ولقد نصركم الله -أيها المؤمنون- بـ \"بدر\" على أعدائكم المشركين مع قلة عَدَدكم وعُدَدكم، فخافوا الله بفعل أوامره واجتناب نواهيه؛ لعلكم تشكرون له نعمه.",
+   "sentences": [
+    "Allāhu kúkú ti fún yín ní ìṣẹ́gun – ẹ̀yin onígbàgbọ́ òdodo – ní Badr lórí àwọn ọ̀tá yín, àwọn ọ̀ṣẹbọ, pẹ̀lú bí iye yín àti ohun ìjà yín ṣe kéré; nítorí náà ẹ bẹ̀rù Allāhu nípa ṣíṣe àwọn àṣẹ Rẹ̀ àti jíjìnnà sí àwọn ohun tí Ó kọ̀;",
+    "kí ẹ lè dúpẹ́ fún Un nítorí àwọn ìdẹ̀ra Rẹ̀."
+   ],
+   "text": "Allāhu kúkú ti fún yín ní ìṣẹ́gun – ẹ̀yin onígbàgbọ́ òdodo – ní Badr lórí àwọn ọ̀tá yín, àwọn ọ̀ṣẹbọ, pẹ̀lú bí iye yín àti ohun ìjà yín ṣe kéré; nítorí náà ẹ bẹ̀rù Allāhu nípa ṣíṣe àwọn àṣẹ Rẹ̀ àti jíjìnnà sí àwọn ohun tí Ó kọ̀; kí ẹ lè dúpẹ́ fún Un nítorí àwọn ìdẹ̀ra Rẹ̀.",
+   "backSentences": [
+    "Allah indeed gave you victory – O believers – at Badr over your enemies, the polytheists, despite how few were your numbers and your arms; so fear Allah by doing His commands and keeping away from what He has forbidden;",
+    "so that you may thank Him for His favours."
+   ],
+   "backTranslation": "Allah indeed gave you victory – O believers – at Badr over your enemies, the polytheists, despite how few were your numbers and your arms; so fear Allah by doing His commands and keeping away from what He has forbidden; so that you may thank Him for His favours.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:124",
+   "ar": "اذكر -أيها الرسول- ما كان من أمر أصحابك في \"بدر\" حين شقَّ عليهم أن يأتي مَدَد للمشركين، فأوحينا إليك أن تقول لهم: ألن تكفيكم معونة ربكم بأن يمدكم بثلاثة آلاف من الملائكة مُنْزَلين من السماء إلى أرض المعركة، يثبتونكم، ويقاتلون معكم؟",
+   "sentences": [
+    "Rántí – ìwọ Òjíṣẹ́ – ohun tí ó ṣẹlẹ̀ nípa àwọn alábàárìn rẹ ní Badr nígbà tí ó nira fún wọn pé àfikún ọmọ-ogun yóò wá bá àwọn ọ̀ṣẹbọ, A sì fi ìmísí ránṣẹ́ sí ọ pé kí o sọ fún wọn pé: “Ṣé kò níí to yín tí Olúwa yín bá ṣe ìrànlọ́wọ́ fún yín pẹ̀lú ẹgbẹ̀rún mẹ́ta nínú àwọn mọlāika, tí Wọ́n máa sọ̀kalẹ̀?” [Āl ‘Imrān 3:124, ìtumọ̀ al-Ƙur’ān ti Mikail] – ìyẹn ni ìrànlọ́wọ́ Olúwa yín, pé àwọn mọlāika náà ni a ó sọ̀kalẹ̀ láti sánmọ̀ sí ilẹ̀ ogun, tí wọn yóò mú yín dúró ṣinṣin, tí wọn yóò sì bá yín jà –."
+   ],
+   "text": "Rántí – ìwọ Òjíṣẹ́ – ohun tí ó ṣẹlẹ̀ nípa àwọn alábàárìn rẹ ní Badr nígbà tí ó nira fún wọn pé àfikún ọmọ-ogun yóò wá bá àwọn ọ̀ṣẹbọ, A sì fi ìmísí ránṣẹ́ sí ọ pé kí o sọ fún wọn pé: “Ṣé kò níí to yín tí Olúwa yín bá ṣe ìrànlọ́wọ́ fún yín pẹ̀lú ẹgbẹ̀rún mẹ́ta nínú àwọn mọlāika, tí Wọ́n máa sọ̀kalẹ̀?” [Āl ‘Imrān 3:124, ìtumọ̀ al-Ƙur’ān ti Mikail] – ìyẹn ni ìrànlọ́wọ́ Olúwa yín, pé àwọn mọlāika náà ni a ó sọ̀kalẹ̀ láti sánmọ̀ sí ilẹ̀ ogun, tí wọn yóò mú yín dúró ṣinṣin, tí wọn yóò sì bá yín jà –.",
+   "backSentences": [
+    "Remember – O Messenger – what happened with your companions at Badr when it was hard on them that reinforcements would come to the polytheists, and We revealed to you that you should say to them: \"Will it not suffice you that your Lord helps you with three thousand of the angels, who will come down?\" [3:124, translation of the meanings by Mikail] – that is the help of your Lord, that the angels would be sent down from the sky to the battlefield, making you stand firm and fighting with you –."
+   ],
+   "backTranslation": "Remember – O Messenger – what happened with your companions at Badr when it was hard on them that reinforcements would come to the polytheists, and We revealed to you that you should say to them: \"Will it not suffice you that your Lord helps you with three thousand of the angels, who will come down?\" [3:124, translation of the meanings by Mikail] – that is the help of your Lord, that the angels would be sent down from the sky to the battlefield, making you stand firm and fighting with you –.",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.mushrikun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:124",
+     "sura": 3,
+     "aya": 124,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ṣé kò níí to yín tí Olúwa yín bá ṣe ìrànlọ́wọ́ fún yín pẹ̀lú ẹgbẹ̀rún mẹ́ta nínú àwọn mọlāika, tí Wọ́n máa sọ̀kalẹ̀?",
+     "ar": "أَلَن يَكْفِيَكُمْ أَن يُمِدَّكُمْ رَبُّكُم بِثَلَاثَةِ آلَافٍ مِّنَ الْمَلَائِكَةِ مُنزَلِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:125",
+   "ar": "بلى يكفيكم هذا المَدَد. وبشارة أخرى لكم: إن تصبروا على لقاء العدو وتتقوا الله بفِعْل ما أمركم به واجتناب ما نهاكم عنه، ويأت كفار \"مكة\" على الفور مسرعين لقتالكم، يظنون أنهم يستأصلونكم، فإن الله يمدكم بخمسة آلاف من الملائكة مسوِّمين أي: قد أعلموا أنفسهم وخيولهم بعلامات واضحات.",
+   "sentences": [
+    "Bẹ́ẹ̀ ni, àfikún yìí tó yín.",
+    "Ìró ìdùnnú mìíràn tún wà fún yín: tí ẹ bá ṣe sùúrù nígbà pípàdé ọ̀tá, tí ẹ sì bẹ̀rù Allāhu nípa ṣíṣe ohun tí Ó pa láṣẹ fún yín àti jíjìnnà sí ohun tí Ó kọ̀ fún yín, tí àwọn aláìgbàgbọ́ Mọkkah sì dé lójú ẹsẹ̀ ní kíákíá láti bá yín jà, tí wọ́n ń rò pé àwọn yóò pa yín run tefetefe, dájúdájú Allāhu yóò fi “ẹgbẹ̀rún máàrún nínú àwọn mọlāika pẹ̀lú àmì ìdánimọ̀ lára wọn” [Āl ‘Imrān 3:125, ìtumọ̀ al-Ƙur’ān ti Mikail] ràn yín lọ́wọ́, ìyẹn ni pé: àwọn mọlāika náà ti fi àwọn àmì tí ó hàn kedere sí ara wọn àti ara àwọn ẹṣin wọn."
+   ],
+   "text": "Bẹ́ẹ̀ ni, àfikún yìí tó yín. Ìró ìdùnnú mìíràn tún wà fún yín: tí ẹ bá ṣe sùúrù nígbà pípàdé ọ̀tá, tí ẹ sì bẹ̀rù Allāhu nípa ṣíṣe ohun tí Ó pa láṣẹ fún yín àti jíjìnnà sí ohun tí Ó kọ̀ fún yín, tí àwọn aláìgbàgbọ́ Mọkkah sì dé lójú ẹsẹ̀ ní kíákíá láti bá yín jà, tí wọ́n ń rò pé àwọn yóò pa yín run tefetefe, dájúdájú Allāhu yóò fi “ẹgbẹ̀rún máàrún nínú àwọn mọlāika pẹ̀lú àmì ìdánimọ̀ lára wọn” [Āl ‘Imrān 3:125, ìtumọ̀ al-Ƙur’ān ti Mikail] ràn yín lọ́wọ́, ìyẹn ni pé: àwọn mọlāika náà ti fi àwọn àmì tí ó hàn kedere sí ara wọn àti ara àwọn ẹṣin wọn.",
+   "backSentences": [
+    "Yes, this reinforcement suffices you.",
+    "And there is another glad tiding for you: if you are patient in meeting the enemy, and fear Allah by doing what He commanded you and keeping away from what He forbade you, and the disbelievers of Makkah come at once in haste to fight you, thinking that they will root you out, then Allah will help you with \"five thousand of the angels with marks of identification on them\" [3:125, translation of the meanings by Mikail], that is: the angels have marked themselves and their horses with clear marks."
+   ],
+   "backTranslation": "Yes, this reinforcement suffices you. And there is another glad tiding for you: if you are patient in meeting the enemy, and fear Allah by doing what He commanded you and keeping away from what He forbade you, and the disbelievers of Makkah come at once in haste to fight you, thinking that they will root you out, then Allah will help you with \"five thousand of the angels with marks of identification on them\" [3:125, translation of the meanings by Mikail], that is: the angels have marked themselves and their horses with clear marks.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.makkah",
+    "m.malaikah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:125",
+     "sura": 3,
+     "aya": 125,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ẹgbẹ̀rún máàrún nínú àwọn mọlāika pẹ̀lú àmì ìdánimọ̀ lára wọn",
+     "ar": "بِخَمْسَةِ آلَافٍ مِّنَ الْمَلَائِكَةِ مُسَوِّمِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:126",
+   "ar": "وما جعل الله هذا الإمداد بالملائكة إلا بشرى لكم يبشركم بها ولتطمئن قلوبكم، وتطيب بوعد الله لكم. وما النصر إلا من عند الله العزيز الذي لا يغالَب، الحكيم في تدبيره وفعله.",
+   "sentences": [
+    "Allāhu kò ṣe ìrànlọ́wọ́ yìí pẹ̀lú àwọn mọlāika bí kò ṣe ìró ìdùnnú fún yín, tí Ó fi ń fún yín ní ìró ìdùnnú, àti nítorí kí ọkàn yín lè balẹ̀, kí ó sì yọ̀ pẹ̀lú àdéhùn Allāhu fún yín.",
+    "“Kò sí àrànṣe lórí ọ̀tá (láti ibì kan kan) bí kò ṣe láti ọ̀dọ̀ Allāhu, Alágbára, Ọlọ́gbọ́n” [Āl ‘Imrān 3:126, ìtumọ̀ al-Ƙur’ān ti Mikail] – Alágbára tí a kò lè borí, Ọlọ́gbọ́n nínú ìṣètò Rẹ̀ àti ìṣe Rẹ̀ –."
+   ],
+   "text": "Allāhu kò ṣe ìrànlọ́wọ́ yìí pẹ̀lú àwọn mọlāika bí kò ṣe ìró ìdùnnú fún yín, tí Ó fi ń fún yín ní ìró ìdùnnú, àti nítorí kí ọkàn yín lè balẹ̀, kí ó sì yọ̀ pẹ̀lú àdéhùn Allāhu fún yín. “Kò sí àrànṣe lórí ọ̀tá (láti ibì kan kan) bí kò ṣe láti ọ̀dọ̀ Allāhu, Alágbára, Ọlọ́gbọ́n” [Āl ‘Imrān 3:126, ìtumọ̀ al-Ƙur’ān ti Mikail] – Alágbára tí a kò lè borí, Ọlọ́gbọ́n nínú ìṣètò Rẹ̀ àti ìṣe Rẹ̀ –.",
+   "backSentences": [
+    "Allah did not make this help with the angels except as glad tidings for you, by which He gives you glad tidings, and so that your hearts may be at rest and be glad with the promise of Allah to you.",
+    "\"There is no help against the enemy (from anywhere) except from Allah, the Mighty, the Wise\" [3:126, translation of the meanings by Mikail] – the Mighty who is not overcome, the Wise in His disposing and His doing –."
+   ],
+   "backTranslation": "Allah did not make this help with the angels except as glad tidings for you, by which He gives you glad tidings, and so that your hearts may be at rest and be glad with the promise of Allah to you. \"There is no help against the enemy (from anywhere) except from Allah, the Mighty, the Wise\" [3:126, translation of the meanings by Mikail] – the Mighty who is not overcome, the Wise in His disposing and His doing –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:126",
+     "sura": 3,
+     "aya": 126,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kò sí àrànṣe lórí ọ̀tá (láti ibì kan kan) bí kò ṣe láti ọ̀dọ̀ Allāhu, Alágbára, Ọlọ́gbọ́n",
+     "ar": "وَمَا جَعَلَهُ اللَّهُ إِلَّا بُشْرَىٰ لَكُمْ وَلِتَطْمَئِنَّ قُلُوبُكُم بِهِ ۗ وَمَا النَّصْرُ إِلَّا مِنْ عِندِ اللَّهِ الْعَزِيزِ الْحَكِيمِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:127",
+   "ar": "وكان نصر الله لكم بـ \"بدْر\" ليهلك فريقًا من الكفار بالقتل، ومن نجا منهم من القتل رجع حزينًا قد ضاقت عليه نفسه، يَظْهر عليه الخزي والعار.",
+   "sentences": [
+    "Ìṣẹ́gun tí Allāhu fún yín ní Badr jẹ́ láti pa apá kan nínú àwọn aláìgbàgbọ́ run nípa pípa wọ́n, ẹni tí ó bá sì là nínú wọn kúrò lọ́wọ́ ikú yóò padà ní ìbànújẹ́, tí ọkàn rẹ̀ ti há a, tí àbùkù àti ìtìjú ń hàn lára rẹ̀."
+   ],
+   "text": "Ìṣẹ́gun tí Allāhu fún yín ní Badr jẹ́ láti pa apá kan nínú àwọn aláìgbàgbọ́ run nípa pípa wọ́n, ẹni tí ó bá sì là nínú wọn kúrò lọ́wọ́ ikú yóò padà ní ìbànújẹ́, tí ọkàn rẹ̀ ti há a, tí àbùkù àti ìtìjú ń hàn lára rẹ̀.",
+   "backSentences": [
+    "The victory Allah gave you at Badr was to destroy a part of the disbelievers by killing, and whoever of them escaped death would go back grieving, his soul constricted, with disgrace and shame showing on him."
+   ],
+   "backTranslation": "The victory Allah gave you at Badr was to destroy a part of the disbelievers by killing, and whoever of them escaped death would go back grieving, his soul constricted, with disgrace and shame showing on him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:129",
+   "ar": "ولله وحده ما في السموات وما في الأرض، يغفر لمن يشاء من عباده برحمته، ويعذب من يشاء بعدله. والله غفور لذنوب عباده، رحيم بهم.",
+   "sentences": [
+    "“Ti Allāhu ni ohunkóhun tó wà nínú àwọn sánmọ̀ àti ohunkóhun tó wà nínú ilẹ̀” [Āl ‘Imrān 3:129, ìtumọ̀ al-Ƙur’ān ti Mikail] – Òun nìkan –; “Ó ń foríjin ẹni tí Ó bá fẹ́” [Āl ‘Imrān 3:129, ìtumọ̀ al-Ƙur’ān ti Mikail] nínú àwọn ẹrú Rẹ̀ pẹ̀lú àánú Rẹ̀, “Ó sì ń jẹ ẹni tí Ó bá fẹ́ níyà” [Āl ‘Imrān 3:129, ìtumọ̀ al-Ƙur’ān ti Mikail] pẹ̀lú ìdájọ́ òdodo Rẹ̀.",
+    "“Allāhu sì ni Aláforíjìn, Aláàánú” [Āl ‘Imrān 3:129, ìtumọ̀ al-Ƙur’ān ti Mikail] – fún ẹ̀ṣẹ̀ àwọn ẹrú Rẹ̀, Ó ń ṣàánú wọn –."
+   ],
+   "text": "“Ti Allāhu ni ohunkóhun tó wà nínú àwọn sánmọ̀ àti ohunkóhun tó wà nínú ilẹ̀” [Āl ‘Imrān 3:129, ìtumọ̀ al-Ƙur’ān ti Mikail] – Òun nìkan –; “Ó ń foríjin ẹni tí Ó bá fẹ́” [Āl ‘Imrān 3:129, ìtumọ̀ al-Ƙur’ān ti Mikail] nínú àwọn ẹrú Rẹ̀ pẹ̀lú àánú Rẹ̀, “Ó sì ń jẹ ẹni tí Ó bá fẹ́ níyà” [Āl ‘Imrān 3:129, ìtumọ̀ al-Ƙur’ān ti Mikail] pẹ̀lú ìdájọ́ òdodo Rẹ̀. “Allāhu sì ni Aláforíjìn, Aláàánú” [Āl ‘Imrān 3:129, ìtumọ̀ al-Ƙur’ān ti Mikail] – fún ẹ̀ṣẹ̀ àwọn ẹrú Rẹ̀, Ó ń ṣàánú wọn –.",
+   "backSentences": [
+    "\"Allah's is everything that is in the heavens and everything that is in the earth\" [3:129, translation of the meanings by Mikail] – to Him alone –; \"He forgives the one He wants\" [3:129, translation of the meanings by Mikail] of His servants by His mercy, \"and He punishes the one He wants\" [3:129, translation of the meanings by Mikail] by His justice.",
+    "\"And Allah is the Forgiving, the Merciful\" [3:129, translation of the meanings by Mikail] – for the sins of His servants, He is merciful to them –."
+   ],
+   "backTranslation": "\"Allah's is everything that is in the heavens and everything that is in the earth\" [3:129, translation of the meanings by Mikail] – to Him alone –; \"He forgives the one He wants\" [3:129, translation of the meanings by Mikail] of His servants by His mercy, \"and He punishes the one He wants\" [3:129, translation of the meanings by Mikail] by His justice. \"And Allah is the Forgiving, the Merciful\" [3:129, translation of the meanings by Mikail] – for the sins of His servants, He is merciful to them –.",
+   "glossaryTerms": [],
+   "termExceptions": {
+    "m.allah": "rendered only inside Mikail's human quotes of 3:129 («Allāhu», decomposed Unicode in our data)"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:129",
+     "sura": 3,
+     "aya": 129,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ti Allāhu ni ohunkóhun tó wà nínú àwọn sánmọ̀ àti ohunkóhun tó wà nínú ilẹ̀",
+     "ar": "وَلِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:129",
+     "sura": 3,
+     "aya": 129,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ó ń foríjin ẹni tí Ó bá fẹ́",
+     "ar": "يَغْفِرُ لِمَن يَشَاءُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:129",
+     "sura": 3,
+     "aya": 129,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ó sì ń jẹ ẹni tí Ó bá fẹ́ níyà",
+     "ar": "وَيُعَذِّبُ مَن يَشَاءُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:129",
+     "sura": 3,
+     "aya": 129,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu sì ni Aláforíjìn, Aláàánú",
+     "ar": "وَاللَّهُ غَفُورٌ رَّحِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:130",
+   "ar": "يا أيها الذين صدّقوا الله ورسوله وعملوا بشرعه احذروا الربا بجميع أنواعه، ولا تأخذوا في القرض زيادة على رؤوس أموالكم وإن قلَّت، فكيف إذا كانت هذه الزيادة تتضاعف كلما حان موعد سداد الدين؟ واتقوا الله بالتزام شرعه؛ لتفوزوا في الدنيا والآخرة.",
+   "sentences": [
+    "Ẹ̀yin tí ẹ gbàgbọ́ nínú Allāhu àti Òjíṣẹ́ Rẹ̀, tí ẹ sì ń ṣiṣẹ́ pẹ̀lú òfin Rẹ̀, ẹ ṣọ́ra fún èlé ní gbogbo oríṣiríṣi rẹ̀, ẹ má sì gba àlékún lórí ojú-owó yín nínú gbèsè, bí ó tilẹ̀ kéré; báwo wá ni yóò ti rí tí àlékún yìí bá ń di ìlọ́po-ìlọ́po nígbàkígbà tí àkókò sísan gbèsè bá tó?",
+    "Ẹ sì bẹ̀rù Allāhu nípa dídìmọ́ òfin Rẹ̀;",
+    "kí ẹ lè jèrè ní ayé àti ní Ọ̀run."
+   ],
+   "text": "Ẹ̀yin tí ẹ gbàgbọ́ nínú Allāhu àti Òjíṣẹ́ Rẹ̀, tí ẹ sì ń ṣiṣẹ́ pẹ̀lú òfin Rẹ̀, ẹ ṣọ́ra fún èlé ní gbogbo oríṣiríṣi rẹ̀, ẹ má sì gba àlékún lórí ojú-owó yín nínú gbèsè, bí ó tilẹ̀ kéré; báwo wá ni yóò ti rí tí àlékún yìí bá ń di ìlọ́po-ìlọ́po nígbàkígbà tí àkókò sísan gbèsè bá tó? Ẹ sì bẹ̀rù Allāhu nípa dídìmọ́ òfin Rẹ̀; kí ẹ lè jèrè ní ayé àti ní Ọ̀run.",
+   "backSentences": [
+    "O you who believed in Allah and His Messenger and act by His law, beware of usury in all its kinds, and do not take an increase over your capital in a loan, even if it is small; so how then if this increase is multiplied every time the date of paying the debt comes?",
+    "And fear Allah by holding to His law;",
+    "so that you may succeed in this world and the Hereafter."
+   ],
+   "backTranslation": "O you who believed in Allah and His Messenger and act by His law, beware of usury in all its kinds, and do not take an increase over your capital in a loan, even if it is small; so how then if this increase is multiplied every time the date of paying the debt comes? And fear Allah by holding to His law; so that you may succeed in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
