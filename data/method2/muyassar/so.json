@@ -5163,6 +5163,435 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:2:222",
+   "ar": "ويسألونك عن الحيض- وهو الدم الذي يسيل من أرحام النساء جِبِلَّة في أوقات مخصوصة-، قل لهم -أيها النبي-: هو أذى مستقذر يضر من يَقْرَبُه، فاجتنبوا جماع النساء مدة الحيض حتى ينقطع الدم، فإذا انقطع الدم، واغتسلن، فجامعوهن في الموضع الذي أحلَّه الله لكم، وهو القبل لا الدبر. إن الله يحب عباده المكثرين من الاستغفار والتوبة، ويحب عباده المتطهرين الذين يبتعدون عن الفواحش والأقذار.",
+   "sentences": [
+    "Waxay ku weydiinayaan xaylka – waana dhiigga si dabiici ah uga soo daadanaya ilma-galeennada haweenka waqtiyo gaar ah –, dheh – Nabiyow –: Waa wax wasakh ah oo waxyeello u geysta qofkii u dhowaada, ee ka fogaada galmada haweenka muddada xaylka ilaa dhiiggu ka joogsado; markuu dhiiggu joogsado oo ay qubaystaan, la galmooda meesha Alle idiin banneeyey, oo ah xubinta hore ee taranka, ee ma aha dabada.",
+    "Hubaal Alle wuxuu jecel yahay addoomadiisa badiya dembi dhaaf weydiisiga iyo toobadda, wuxuuna jecel yahay addoomadiisa isdaahiriya ee ka fogaada xumaanta iyo wasakhda."
+   ],
+   "text": "Waxay ku weydiinayaan xaylka – waana dhiigga si dabiici ah uga soo daadanaya ilma-galeennada haweenka waqtiyo gaar ah –, dheh – Nabiyow –: Waa wax wasakh ah oo waxyeello u geysta qofkii u dhowaada, ee ka fogaada galmada haweenka muddada xaylka ilaa dhiiggu ka joogsado; markuu dhiiggu joogsado oo ay qubaystaan, la galmooda meesha Alle idiin banneeyey, oo ah xubinta hore ee taranka, ee ma aha dabada. Hubaal Alle wuxuu jecel yahay addoomadiisa badiya dembi dhaaf weydiisiga iyo toobadda, wuxuuna jecel yahay addoomadiisa isdaahiriya ee ka fogaada xumaanta iyo wasakhda.",
+   "backSentences": [
+    "They ask you about menstruation – it is the blood that flows naturally from women's wombs at particular times –; say – O Prophet –: It is a filthy harm that hurts whoever approaches it, so avoid intercourse with women during menstruation until the blood stops; when the blood has stopped and they have bathed, have intercourse with them in the place Allah has made lawful for you, which is the front organ, not the rear.",
+    "Indeed Allah loves His servants who often seek forgiveness and repent, and He loves His servants who purify themselves, who keep away from indecencies and filth."
+   ],
+   "backTranslation": "They ask you about menstruation – it is the blood that flows naturally from women's wombs at particular times –; say – O Prophet –: It is a filthy harm that hurts whoever approaches it, so avoid intercourse with women during menstruation until the blood stops; when the blood has stopped and they have bathed, have intercourse with them in the place Allah has made lawful for you, which is the front organ, not the rear. Indeed Allah loves His servants who often seek forgiveness and repent, and He loves His servants who purify themselves, who keep away from indecencies and filth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:223",
+   "ar": "نساؤكم موضع زرع لكم، تضعون النطفة في أرحامهن، فَيَخْرج منها الأولاد بمشيئة الله، فجامعوهن في محل الجماع فقط، وهو القبل بأي كيفية شئتم، وقَدِّموا لأنفسكم أعمالا صالحة بمراعاة أوامر الله، وخافوا الله، واعلموا أنكم ملاقوه للحساب يوم القيامة. وبشِّر المؤمنين -أيها النبي- بما يفرحهم ويسرُّهم من حسن الجزاء في الآخرة.",
+   "sentences": [
+    "Haweenkiinnu waa meel beereed oo aad leedihiin: waxaad manida dhex dhigtaan ilma-galeennadooda, carruurtuna way ka soo baxaan idinka Alle; ee kula galmooda meesha galmada oo keliya, oo ah xubinta hore, qaab kastoo aad doontaan; naftiinnana u hormarsada camallo wanaagsan idinkoo ilaalinaya amarrada Alle, Alle ka cabsada, oo ogaada inaad la kulmi doontaan si uu idiinku xisaabiyo Maalinta Qiyaamaha.",
+    "U bishaaree mu’miniinta – Nabiyow – waxa ka farxinaya oo ka raynrayninaya oo ah abaalmarinta wanaagsan ee Aakhiro."
+   ],
+   "text": "Haweenkiinnu waa meel beereed oo aad leedihiin: waxaad manida dhex dhigtaan ilma-galeennadooda, carruurtuna way ka soo baxaan idinka Alle; ee kula galmooda meesha galmada oo keliya, oo ah xubinta hore, qaab kastoo aad doontaan; naftiinnana u hormarsada camallo wanaagsan idinkoo ilaalinaya amarrada Alle, Alle ka cabsada, oo ogaada inaad la kulmi doontaan si uu idiinku xisaabiyo Maalinta Qiyaamaha. U bishaaree mu’miniinta – Nabiyow – waxa ka farxinaya oo ka raynrayninaya oo ah abaalmarinta wanaagsan ee Aakhiro.",
+   "backSentences": [
+    "Your women are a place of sowing for you: you place the seed in their wombs, and children come out of them by the will of Allah; so have intercourse with them only in the place of intercourse, which is the front, in whatever manner you wish; and send ahead righteous deeds for yourselves by heeding the commands of Allah, fear Allah, and know that you will meet Him for the reckoning on the Day of Resurrection.",
+    "And give good tidings to the believers – O Prophet – of what will gladden and delight them: the good recompense in the Hereafter."
+   ],
+   "backTranslation": "Your women are a place of sowing for you: you place the seed in their wombs, and children come out of them by the will of Allah; so have intercourse with them only in the place of intercourse, which is the front, in whatever manner you wish; and send ahead righteous deeds for yourselves by heeding the commands of Allah, fear Allah, and know that you will meet Him for the reckoning on the Day of Resurrection. And give good tidings to the believers – O Prophet – of what will gladden and delight them: the good recompense in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.hisab",
+    "m.muminun",
+    "m.nabi",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:224",
+   "ar": "ولا تجعلوا -أيها المسلمون- حلفكم بالله مانعًا لكم من البر وصلة الرحم والتقوى والإصلاح بين الناس: بأن تُدْعَوا إلى فعل شيء منها، فتحتجوا بأنكم أقسمتم بالله ألا تفعلوه، بل على الحالف أن يعدل عن حلفه، ويفعل أعمال البر، ويكفر عن يمينه، ولا يعتاد ذلك. والله سميع لأقوالكم، عليم بجميع أحوالكم.",
+   "sentences": [
+    "Ha ka dhiginina – Muslimiintow – ku dhaarashadiinna Alle wax idinka celiya samafalka, xiriirinta qaraabada, dhowrsanaanta iyo heshiisiinta dadka dhexdooda: in laydiin ugu yeedho samaynta wax ka mid ah, oo aad marmarsiinyo ka dhigataan inaad Alle ku dhaarateen inaydaan samayn; balse kan dhaartay waa inuu dhaartiisa ka noqdo, oo uu sameeyo camallada samafalka, oo uu kafaaraysto dhaartiisa, hana ka dhigan caado.",
+    "Alle waa Maqle hadalladiinna, waana Ogsoon xaaladihiinna oo dhan."
+   ],
+   "text": "Ha ka dhiginina – Muslimiintow – ku dhaarashadiinna Alle wax idinka celiya samafalka, xiriirinta qaraabada, dhowrsanaanta iyo heshiisiinta dadka dhexdooda: in laydiin ugu yeedho samaynta wax ka mid ah, oo aad marmarsiinyo ka dhigataan inaad Alle ku dhaarateen inaydaan samayn; balse kan dhaartay waa inuu dhaartiisa ka noqdo, oo uu sameeyo camallada samafalka, oo uu kafaaraysto dhaartiisa, hana ka dhigan caado. Alle waa Maqle hadalladiinna, waana Ogsoon xaaladihiinna oo dhan.",
+   "backSentences": [
+    "Do not make – O Muslims – your swearing by Allah a bar keeping you from righteousness, keeping ties of kinship, fearing Allah and making peace between people: that you are called to do some of these and you plead that you swore by Allah not to do it; rather, the one who swore should turn from his oath, do the deeds of righteousness and expiate his oath, and not make a habit of it.",
+    "And Allah is Hearing of your words, Knowing of all your states."
+   ],
+   "backTranslation": "Do not make – O Muslims – your swearing by Allah a bar keeping you from righteousness, keeping ties of kinship, fearing Allah and making peace between people: that you are called to do some of these and you plead that you swore by Allah not to do it; rather, the one who swore should turn from his oath, do the deeds of righteousness and expiate his oath, and not make a habit of it. And Allah is Hearing of your words, Knowing of all your states.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:225",
+   "ar": "لا يعاقبكم الله بسبب أيمانكم التي تحلفونها بغير قصد، ولكن يعاقبكم بما قصدَتْه قلوبكم. والله غفور لمن تاب إليه، حليم بمن عصاه حيث لم يعاجله بالعقوبة.",
+   "sentences": [
+    "Alle idiinma ciqaabayo dhaarihiinna aad ku dhaaratiin ujeeddo la'aan, laakiin wuxuu idiin ciqaabayaa waxay quluubtiinnu ula kaceen.",
+    "Alle waa Dembi Dhaafe u ah qofkii u toobad keena, waana Dulqaad badane u ah qofkii caasiya, maadaama uusan ciqaabta ugu degdegin."
+   ],
+   "text": "Alle idiinma ciqaabayo dhaarihiinna aad ku dhaaratiin ujeeddo la'aan, laakiin wuxuu idiin ciqaabayaa waxay quluubtiinnu ula kaceen. Alle waa Dembi Dhaafe u ah qofkii u toobad keena, waana Dulqaad badane u ah qofkii caasiya, maadaama uusan ciqaabta ugu degdegin.",
+   "backSentences": [
+    "Allah will not punish you for your oaths that you swear without intention, but He will punish you for what your hearts intended.",
+    "And Allah is Forgiving to whoever repents to Him, Forbearing with whoever disobeys Him, since He does not hasten the punishment on him."
+   ],
+   "backTranslation": "Allah will not punish you for your oaths that you swear without intention, but He will punish you for what your hearts intended. And Allah is Forgiving to whoever repents to Him, Forbearing with whoever disobeys Him, since He does not hasten the punishment on him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:227",
+   "ar": "وإن عقدوا عزمهم على الطلاق، باستمرارهم في اليمين، وترك الجماع، فإن الله سميع لأقوالهم، عليم بمقاصدهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Haddiise ay go’aansadaan furitaan, iyagoo ku sii adkaysanaya dhaarta oo ka tagaya galmada, Alle waa Maqle hadalladooda, waana Ogsoon ujeeddooyinkooda, wuuna uga abaal marin doonaa arrintaas."
+   ],
+   "text": "Haddiise ay go’aansadaan furitaan, iyagoo ku sii adkaysanaya dhaarta oo ka tagaya galmada, Alle waa Maqle hadalladooda, waana Ogsoon ujeeddooyinkooda, wuuna uga abaal marin doonaa arrintaas.",
+   "backSentences": [
+    "And if they resolve on divorce, by persisting in the oath and abstaining from intercourse, then Allah is Hearing of their words, Knowing of their intentions, and He will recompense them for that."
+   ],
+   "backTranslation": "And if they resolve on divorce, by persisting in the oath and abstaining from intercourse, then Allah is Hearing of their words, Knowing of their intentions, and He will recompense them for that.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:228",
+   "ar": "والمطلقات ذوات الحيض، يجب أن ينتظرن دون نكاح بعد الطلاق مدة ثلاثة أطهار أو ثلاث حيضات على سبيل العدة؛ ليتأكدن من فراغ الرحم من الحمل. ولا يجوز لهن تزوج رجل آخر في أثناء هذه العدة حتى تنتهي. ولا يحل لهن أن يخفين ما خلق الله في أرحامهن من الحمل أو الحيض، إن كانت المطلقات مؤمنات حقًا بالله واليوم الآخر. وأزواج المطلقات أحق بمراجعتهن في العدة. وينبغي أن يكون ذلك بقصد الإصلاح والخير، وليس بقصد الإضرار تعذيبًا لهن بتطويل العدة. وللنساء حقوق على الأزواج، مثل التي عليهن، على الوجه المعروف، وللرجال على النساء منزلة زائدة من حسن الصحبة والعشرة بالمعروف والقِوامة على البيت وملك الطلاق. والله عزيز له العزة القاهرة، حكيم يضع كل شيء في موضعه المناسب.",
+   "sentences": [
+    "Haweenka la furay ee xaylka arka waxaa waajib ku ah inay sugaan iyagoon guursan furitaanka kaddib muddo saddex daahir ah ama saddex xayl ah, iyagoo ciddo ku jira;",
+    "si ay u hubsadaan in ilma-galeenku ka bannaan yahay uur.",
+    "Umana bannaana inay guursadaan nin kale inta ay ciddadan ku jiraan ilaa ay dhammaato.",
+    "Umana bannaana inay qariyaan waxa Alle ku abuuray ilma-galeennadooda oo ah uur ama xayl, haddii haweenka la furay ay si dhab ah u rumaysan yihiin Alle iyo Maalinta Aakhiro.",
+    "Nimanka haweenka la furay ayaa xaq u leh inay dib u celiyaan inta ay ciddada ku jiraan.",
+    "Taasna waa inay ahaato ujeeddo heshiis iyo khayr ah, ee aanay ahaan ujeeddo dhibaateyn ah oo iyaga lagu cadaabo iyadoo ciddada loo dheereynayo.",
+    "Haweenku waxay xuquuq ku leeyihiin nimankooda sida xuquuqda iyaga lagu leeyahay oo kale, si la yaqaan; raggana waxay haweenka ku dheer yihiin darajo dheeraad ah oo ah wehelnimo wanaagsan iyo la noolaansho si fiican, mas’uuliyadda guriga iyo lahaanshaha furitaanka.",
+    "Alle waa Adkaade, wuxuu leeyahay awood wax walba ka adag, waana Xakiim wax walba meeshooda ku habboon dhiga."
+   ],
+   "text": "Haweenka la furay ee xaylka arka waxaa waajib ku ah inay sugaan iyagoon guursan furitaanka kaddib muddo saddex daahir ah ama saddex xayl ah, iyagoo ciddo ku jira; si ay u hubsadaan in ilma-galeenku ka bannaan yahay uur. Umana bannaana inay guursadaan nin kale inta ay ciddadan ku jiraan ilaa ay dhammaato. Umana bannaana inay qariyaan waxa Alle ku abuuray ilma-galeennadooda oo ah uur ama xayl, haddii haweenka la furay ay si dhab ah u rumaysan yihiin Alle iyo Maalinta Aakhiro. Nimanka haweenka la furay ayaa xaq u leh inay dib u celiyaan inta ay ciddada ku jiraan. Taasna waa inay ahaato ujeeddo heshiis iyo khayr ah, ee aanay ahaan ujeeddo dhibaateyn ah oo iyaga lagu cadaabo iyadoo ciddada loo dheereynayo. Haweenku waxay xuquuq ku leeyihiin nimankooda sida xuquuqda iyaga lagu leeyahay oo kale, si la yaqaan; raggana waxay haweenka ku dheer yihiin darajo dheeraad ah oo ah wehelnimo wanaagsan iyo la noolaansho si fiican, mas’uuliyadda guriga iyo lahaanshaha furitaanka. Alle waa Adkaade, wuxuu leeyahay awood wax walba ka adag, waana Xakiim wax walba meeshooda ku habboon dhiga.",
+   "backSentences": [
+    "Divorced women who menstruate must wait without marrying after the divorce for a period of three purities or three menstruations, as a waiting period;",
+    "so that they make sure the womb is free of pregnancy.",
+    "And it is not lawful for them to marry another man during this waiting period until it ends.",
+    "And it is not lawful for them to conceal what Allah has created in their wombs of pregnancy or menstruation, if the divorced women truly believe in Allah and the Last Day.",
+    "And the husbands of the divorced women have more right to take them back during the waiting period.",
+    "And that should be with the intention of reconciliation and good, not with the intention of harm, tormenting them by prolonging the waiting period.",
+    "And women have rights over their husbands like those they owe, in the recognised manner; and men have over women an extra degree of good companionship and fair living together, responsibility for the home and the right of divorce.",
+    "And Allah is Mighty, His is the overpowering might, Wise, placing everything in its fitting place."
+   ],
+   "backTranslation": "Divorced women who menstruate must wait without marrying after the divorce for a period of three purities or three menstruations, as a waiting period; so that they make sure the womb is free of pregnancy. And it is not lawful for them to marry another man during this waiting period until it ends. And it is not lawful for them to conceal what Allah has created in their wombs of pregnancy or menstruation, if the divorced women truly believe in Allah and the Last Day. And the husbands of the divorced women have more right to take them back during the waiting period. And that should be with the intention of reconciliation and good, not with the intention of harm, tormenting them by prolonging the waiting period. And women have rights over their husbands like those they owe, in the recognised manner; and men have over women an extra degree of good companionship and fair living together, responsibility for the home and the right of divorce. And Allah is Mighty, His is the overpowering might, Wise, placing everything in its fitting place.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:229",
+   "ar": "الطلاق الذي تحصل به الرجعة مرتان، واحدة بعد الأخرى، فحكم الله بعد كل طلقة هو إمساك المرأة بالمعروف، وحسن العشرة بعد مراجعتها، أو تخلية سبيلها مع حسن معاملتها بأداء حقوقها، وألا يذكرها مطلقها بسوء. ولا يحل لكم- أيها الأزواج- أن تأخذوا شيئًا مما أعطيتموهن من المهر ونحوه، إلا أن يخاف الزوجان ألا يقوما بالحقوق الزوجية، فحينئذ يعرضان أمرهما على الأولياء، فإن خاف الأولياء عدم إقامة الزوجين حدود الله، فلا حرج على الزوجين فيما تدفعه المرأة للزوج مقابل طلاقها. تلك الأحكام هي حدود الله الفاصلة بين الحلال والحرام، فلا تتجاوزوها، ومن يتجاوز حدود الله تعالى فأولئك هم الظالمون أنفسهم بتعريضها لعذاب الله.",
+   "sentences": [
+    "Furitaanka laga noqon karo waa laba jeer, mid mid ka dambeeya; xukunka Alle furitaan kasta kaddib waa in haweeneyda lagu hayo si wanaagsan oo lala noolaado si fiican marka dib loo celiyo, ama in la sii daayo iyadoo si wanaagsan loola dhaqmayo oo xuquuqdeeda la siinayo, oo aanu kii furay ku xusin xumaan.",
+    "“Idiinmana bannaana (raggow) inaad dib uga qaadataan wax ka mid ah waxaad siiseen” [al-Baqarah 2:229, tarjumaadda macnaha ee Yacob] oo meher iyo wax la mid ah, inay labada isqabta ka cabsadaan inaysan gudan xuquuqda lammaanaha mooyaane; markaas waxay arrintooda u bandhigayaan waliyada, haddii waliyadu ka cabsadaan in labada isqabtaa aysan oogin xuduudaha Alle, ma jiro dhib saaran labada isqabta waxa haweeneydu ninka siiso si uu u furo.",
+    "Xukunnadaasi waa xuduudaha Alle ee kala saara xalaasha iyo xaaraanta, ee ha dhaafina; qofkii dhaafa xuduudaha Alle – Kan sarreeya –, kuwaasi waa kuwa naftooda dulmiyey iyagoo u bandhigay cadaabta Alle."
+   ],
+   "text": "Furitaanka laga noqon karo waa laba jeer, mid mid ka dambeeya; xukunka Alle furitaan kasta kaddib waa in haweeneyda lagu hayo si wanaagsan oo lala noolaado si fiican marka dib loo celiyo, ama in la sii daayo iyadoo si wanaagsan loola dhaqmayo oo xuquuqdeeda la siinayo, oo aanu kii furay ku xusin xumaan. “Idiinmana bannaana (raggow) inaad dib uga qaadataan wax ka mid ah waxaad siiseen” [al-Baqarah 2:229, tarjumaadda macnaha ee Yacob] oo meher iyo wax la mid ah, inay labada isqabta ka cabsadaan inaysan gudan xuquuqda lammaanaha mooyaane; markaas waxay arrintooda u bandhigayaan waliyada, haddii waliyadu ka cabsadaan in labada isqabtaa aysan oogin xuduudaha Alle, ma jiro dhib saaran labada isqabta waxa haweeneydu ninka siiso si uu u furo. Xukunnadaasi waa xuduudaha Alle ee kala saara xalaasha iyo xaaraanta, ee ha dhaafina; qofkii dhaafa xuduudaha Alle – Kan sarreeya –, kuwaasi waa kuwa naftooda dulmiyey iyagoo u bandhigay cadaabta Alle.",
+   "backSentences": [
+    "The divorce after which taking back is possible is twice, one after the other; the ruling of Allah after each divorce is keeping the woman in a fair way and living with her well after taking her back, or letting her go while treating her well and giving her her rights, and the one who divorced her should not mention her with evil.",
+    "\"And it is not lawful for you (O men) to take back anything of what you gave\" [2:229, translation of the meanings by Yacob] of dowry and the like, unless the two spouses fear that they will not fulfil the marital rights; then they put their matter before the guardians, and if the guardians fear that the spouses will not keep the limits of Allah, there is no blame on the two spouses in what the woman pays the husband in return for her divorce.",
+    "Those rulings are the limits of Allah that separate the lawful from the unlawful, so do not overstep them; whoever oversteps the limits of Allah – the Exalted –, those are the ones who wrong themselves by exposing them to the punishment of Allah."
+   ],
+   "backTranslation": "The divorce after which taking back is possible is twice, one after the other; the ruling of Allah after each divorce is keeping the woman in a fair way and living with her well after taking her back, or letting her go while treating her well and giving her her rights, and the one who divorced her should not mention her with evil. \"And it is not lawful for you (O men) to take back anything of what you gave\" [2:229, translation of the meanings by Yacob] of dowry and the like, unless the two spouses fear that they will not fulfil the marital rights; then they put their matter before the guardians, and if the guardians fear that the spouses will not keep the limits of Allah, there is no blame on the two spouses in what the woman pays the husband in return for her divorce. Those rulings are the limits of Allah that separate the lawful from the unlawful, so do not overstep them; whoever oversteps the limits of Allah – the Exalted –, those are the ones who wrong themselves by exposing them to the punishment of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:229",
+     "sura": 2,
+     "aya": 229,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Idiinmana bannaana (raggow) inaad dib uga qaadataan wax ka mid ah waxaad siiseen",
+     "ar": "وَلَا يَحِلُّ لَكُمْ أَن تَأْخُذُوا مِمَّا آتَيْتُمُوهُنَّ شَيْئًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:230",
+   "ar": "فإن طلَّق الرجل زوجته الطلقة الثالثة، فلا تحلُّ له إلا إذا تزوجت رجلا غيره زواجًا صحيحًا وجامعها فيه ويكون الزواج عن رغبة، لا بنية تحليل المرأة لزوجها الأول، فإن طلقها الزوج الآخر أو مات عنها وانقضت عدتها، فلا إثم على المرأة وزوجها الأول أن يتزوجا بعقد جديد، ومهر جديد، إن غلب على ظنهما أن يقيما أحكام الله التي شرعها للزوجين. وتلك أحكام الله المحددة يبينها لقوم يعلمون أحكامه وحدوده؛ لأنهم المنتفعون بها.",
+   "sentences": [
+    "Haddii ninku naagtiisa furo furitaanka saddexaad, uma bannaana ilaa ay guursato nin kale guur sax ah oo uu la galmoodo, guurkuna ka yimaado rabitaan, ee aanu ahayn niyad ah in haweeneyda loogu xalaaleeyo ninkeedii hore; haddii ninka dambe furo ama uu ka dhinto oo ciddadeedu dhammaato, ma jiro dembi saaran haweeneyda iyo ninkeedii hore inay isguursadaan heshiis nikaax cusub iyo meher cusub, haddii ay u badan tahay inay oogi doonaan xukunnada Alle ee uu u dejiyey lammaanaha.",
+    "Kuwaasi waa xukunnada Alle ee la xadeeyey, wuxuuna u caddeeyaa dad yaqaan xukunnadiisa iyo xuduudihiisa;",
+    "maxaa yeelay iyaga ayaa ka faa’iideysta."
+   ],
+   "text": "Haddii ninku naagtiisa furo furitaanka saddexaad, uma bannaana ilaa ay guursato nin kale guur sax ah oo uu la galmoodo, guurkuna ka yimaado rabitaan, ee aanu ahayn niyad ah in haweeneyda loogu xalaaleeyo ninkeedii hore; haddii ninka dambe furo ama uu ka dhinto oo ciddadeedu dhammaato, ma jiro dembi saaran haweeneyda iyo ninkeedii hore inay isguursadaan heshiis nikaax cusub iyo meher cusub, haddii ay u badan tahay inay oogi doonaan xukunnada Alle ee uu u dejiyey lammaanaha. Kuwaasi waa xukunnada Alle ee la xadeeyey, wuxuuna u caddeeyaa dad yaqaan xukunnadiisa iyo xuduudihiisa; maxaa yeelay iyaga ayaa ka faa’iideysta.",
+   "backSentences": [
+    "If the man divorces his wife the third divorce, she is not lawful for him unless she marries another man in a valid marriage in which he has intercourse with her, and the marriage comes from desire, not with the intention of making the woman lawful for her first husband; if the other husband divorces her or dies and her waiting period ends, there is no sin on the woman and her first husband in marrying each other with a new contract and a new dowry, if they think it most likely that they will keep the rulings of Allah which He laid down for spouses.",
+    "And those are the defined rulings of Allah; He makes them clear to a people who know His rulings and limits;",
+    "because they are the ones who benefit from them."
+   ],
+   "backTranslation": "If the man divorces his wife the third divorce, she is not lawful for him unless she marries another man in a valid marriage in which he has intercourse with her, and the marriage comes from desire, not with the intention of making the woman lawful for her first husband; if the other husband divorces her or dies and her waiting period ends, there is no sin on the woman and her first husband in marrying each other with a new contract and a new dowry, if they think it most likely that they will keep the rulings of Allah which He laid down for spouses. And those are the defined rulings of Allah; He makes them clear to a people who know His rulings and limits; because they are the ones who benefit from them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:231",
+   "ar": "وإذا طَلَّقتم النساء فقاربن انتهاء عدتهن، فراجعوهن، ونيتكم القيام بحقوقهن على الوجه المستحسن شرعًا وعرفًا، أو اتركوهن حتى تنقضي عدتهن. واحذروا أن تكون مراجعتهن بقصد الإضرار بهن لأجل الاعتداء على حقوقهن. ومن يفعل ذلك فقد ظلم نفسه باستحقاقه العقوبة، ولا تتخذوا آيات الله وأحكامه لعبًا ولهوًا. واذكروا نعمة الله عليكم بالإسلام وتفصيل الأحكام. واذكروا ما أنزل الله عليكم من القرآن والسنة، واشكروا له سبحانه على هذه النعم الجليلة، يُذكِّركم الله بهذا، ويخوفكم من المخالفة، فخافوا الله وراقبوه، واعلموا أن الله عليم بكل شيء، لا يخفى عليه شيء، وسيجازي كلا بما يستحق.",
+   "sentences": [
+    "Markaad furtaan haweenka oo ay ku dhowaadaan dhammaadka ciddadooda, dib u celiya iyadoo niyaddiinnu tahay inaad gudataan xuquuqdooda si sharciga iyo caadadu u wanaajiyaan, ama iska daaya ilaa ciddadoodu dhammaato.",
+    "Ka digtoonaada inaad dib u celintooda ula jeeddaan dhibaateyntooda, si aad ugu xadgudubtaan xuquuqdooda.",
+    "Oo “qofkii sidaas fala, wuxuu dulmiyey naftiisa” [al-Baqarah 2:231, tarjumaadda macnaha ee Yacob] isagoo mutaystay ciqaab; “Ha ka dhigannina Aayadaha Alle” [al-Baqarah 2:231, tarjumaadda macnaha ee Yacob] iyo xukunnadiisa ciyaar iyo madadaalo.",
+    "Xusuustana nicmadda Alle ee korkiinna ah oo ah Islaamka iyo faahfaahinta xukunnada.",
+    "Xusuusta waxa Alle idiin soo dejiyey oo ah Qur’aanka iyo Sunnada, oo ugu mahad naqa Isaga – Subxaanahu – nicmooyinkan waaweyn; Alle wuxuu idinku xusuusinayaa tan, wuxuuna idinka digayaa ka hor imaatinka amarkiisa, ee Alle ka cabsada oo ilaaliya, oo “ogaadana in Alle wax walba Og yahay” [al-Baqarah 2:231, tarjumaadda macnaha ee Yacob], aanay waxba ka qarsoonayn, uuna qof walba ka abaal marin doono waxa uu mutaystay."
+   ],
+   "text": "Markaad furtaan haweenka oo ay ku dhowaadaan dhammaadka ciddadooda, dib u celiya iyadoo niyaddiinnu tahay inaad gudataan xuquuqdooda si sharciga iyo caadadu u wanaajiyaan, ama iska daaya ilaa ciddadoodu dhammaato. Ka digtoonaada inaad dib u celintooda ula jeeddaan dhibaateyntooda, si aad ugu xadgudubtaan xuquuqdooda. Oo “qofkii sidaas fala, wuxuu dulmiyey naftiisa” [al-Baqarah 2:231, tarjumaadda macnaha ee Yacob] isagoo mutaystay ciqaab; “Ha ka dhigannina Aayadaha Alle” [al-Baqarah 2:231, tarjumaadda macnaha ee Yacob] iyo xukunnadiisa ciyaar iyo madadaalo. Xusuustana nicmadda Alle ee korkiinna ah oo ah Islaamka iyo faahfaahinta xukunnada. Xusuusta waxa Alle idiin soo dejiyey oo ah Qur’aanka iyo Sunnada, oo ugu mahad naqa Isaga – Subxaanahu – nicmooyinkan waaweyn; Alle wuxuu idinku xusuusinayaa tan, wuxuuna idinka digayaa ka hor imaatinka amarkiisa, ee Alle ka cabsada oo ilaaliya, oo “ogaadana in Alle wax walba Og yahay” [al-Baqarah 2:231, tarjumaadda macnaha ee Yacob], aanay waxba ka qarsoonayn, uuna qof walba ka abaal marin doono waxa uu mutaystay.",
+   "backSentences": [
+    "When you divorce women and they draw near the end of their waiting period, take them back with the intention of fulfilling their rights in the way the law and custom approve, or leave them until their waiting period ends.",
+    "Beware of taking them back with the intention of harming them, so as to transgress against their rights.",
+    "And \"whoever does that has wronged himself\" [2:231, translation of the meanings by Yacob] by deserving the punishment; \"do not make the verses of Allah\" [2:231, translation of the meanings by Yacob] and His rulings as play and amusement.",
+    "And remember the favour of Allah upon you through Islam and the detailing of the rulings.",
+    "Remember what Allah sent down to you of the Qur'an and the Sunnah, and thank Him – glory be to Him – for these great favours; Allah reminds you of this and warns you against going against His command, so fear Allah and be watchful of Him, and \"know that Allah knows everything\" [2:231, translation of the meanings by Yacob], nothing is hidden from Him, and He will recompense each according to what he deserves."
+   ],
+   "backTranslation": "When you divorce women and they draw near the end of their waiting period, take them back with the intention of fulfilling their rights in the way the law and custom approve, or leave them until their waiting period ends. Beware of taking them back with the intention of harming them, so as to transgress against their rights. And \"whoever does that has wronged himself\" [2:231, translation of the meanings by Yacob] by deserving the punishment; \"do not make the verses of Allah\" [2:231, translation of the meanings by Yacob] and His rulings as play and amusement. And remember the favour of Allah upon you through Islam and the detailing of the rulings. Remember what Allah sent down to you of the Qur'an and the Sunnah, and thank Him – glory be to Him – for these great favours; Allah reminds you of this and warns you against going against His command, so fear Allah and be watchful of Him, and \"know that Allah knows everything\" [2:231, translation of the meanings by Yacob], nothing is hidden from Him, and He will recompense each according to what he deserves.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.quran"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:231",
+     "sura": 2,
+     "aya": 231,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "qofkii sidaas fala, wuxuu dulmiyey naftiisa",
+     "ar": "وَمَن يَفْعَلْ ذَٰلِكَ فَقَدْ ظَلَمَ نَفْسَهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:231",
+     "sura": 2,
+     "aya": 231,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ha ka dhigannina Aayadaha Alle",
+     "ar": "وَلَا تَتَّخِذُوا آيَاتِ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:231",
+     "sura": 2,
+     "aya": 231,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ogaadana in Alle wax walba Og yahay",
+     "ar": "وَاعْلَمُوا أَنَّ اللَّهَ بِكُلِّ شَيْءٍ عَلِيمٌ",
+     "edge": "الله",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:232",
+   "ar": "واذا طلَّقتم نساءكم دون الثلاث وانتهت عدتهن من غير مراجعة لهن، فلا تضيقوا -أيها الأولياء- على المطلقات بمنعهن من العودة إلى أزواجهن بعقد جديد إذا أردن ذلك، وحدث التراضي شرعًا وعرفًا. ذلك يوعظ به من كان منكم صادق الإيمان بالله واليوم الآخر. إن تَرْكَ العضل وتمكين الأزواج من نكاح زوجاتهم أكثر نماء وطهارة لأعراضكم، وأعظم منفعة وثوابًا لكم. والله يعلم ما فيه صلاحكم وأنتم لا تعلمون ذلك.",
+   "sentences": [
+    "Markaad furtaan haweenkiinna furitaan ka yar saddex oo ciddadoodu dhammaato idinkoo aan dib u celin, ha ku cidhiidhyina – waliyayaashow – haweenka la furay idinkoo ka celinaya inay ku noqdaan nimankoodii heshiis nikaax cusub haddii ay taas doonaan, oo ay raalli isaga noqdaan si sharciga iyo caadadu ogol yihiin.",
+    "Taas “waa mid lagu waaniyo qofkii idinka mid ah” [al-Baqarah 2:232, tarjumaadda macnaha ee Yacob] ee iimaankiisa Alle iyo Maalinta Aakhiro ku run yahay.",
+    "Ka tagidda celinta iyo u oggolaanshaha nimanka inay guursadaan xaasaskoodii waa koboc badan iyo daahirnimo u ah sharaftiinna, waana manfac iyo ajar weyn idiin ah.",
+    "Alle ayaa og waxa wanaaggiinnu ku jiro, idinkuse taas ma ogidin."
+   ],
+   "text": "Markaad furtaan haweenkiinna furitaan ka yar saddex oo ciddadoodu dhammaato idinkoo aan dib u celin, ha ku cidhiidhyina – waliyayaashow – haweenka la furay idinkoo ka celinaya inay ku noqdaan nimankoodii heshiis nikaax cusub haddii ay taas doonaan, oo ay raalli isaga noqdaan si sharciga iyo caadadu ogol yihiin. Taas “waa mid lagu waaniyo qofkii idinka mid ah” [al-Baqarah 2:232, tarjumaadda macnaha ee Yacob] ee iimaankiisa Alle iyo Maalinta Aakhiro ku run yahay. Ka tagidda celinta iyo u oggolaanshaha nimanka inay guursadaan xaasaskoodii waa koboc badan iyo daahirnimo u ah sharaftiinna, waana manfac iyo ajar weyn idiin ah. Alle ayaa og waxa wanaaggiinnu ku jiro, idinkuse taas ma ogidin.",
+   "backSentences": [
+    "When you divorce your women with less than three divorces and their waiting period ends without your taking them back, do not obstruct – O guardians – the divorced women by preventing them from returning to their husbands with a new contract if they wish it and mutual consent comes about in the way the law and custom accept.",
+    "That \"is something by which is admonished whoever among you\" [2:232, translation of the meanings by Yacob] is true in his faith in Allah and the Last Day.",
+    "Leaving the obstruction and letting husbands marry their wives is more growth and purity for your honour, and greater benefit and reward for you.",
+    "And Allah knows wherein your good lies, and you do not know that."
+   ],
+   "backTranslation": "When you divorce your women with less than three divorces and their waiting period ends without your taking them back, do not obstruct – O guardians – the divorced women by preventing them from returning to their husbands with a new contract if they wish it and mutual consent comes about in the way the law and custom accept. That \"is something by which is admonished whoever among you\" [2:232, translation of the meanings by Yacob] is true in his faith in Allah and the Last Day. Leaving the obstruction and letting husbands marry their wives is more growth and purity for your honour, and greater benefit and reward for you. And Allah knows wherein your good lies, and you do not know that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:232",
+     "sura": 2,
+     "aya": 232,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "waa mid lagu waaniyo qofkii idinka mid ah",
+     "ar": "ذَٰلِكَ يُوعَظُ بِهِ مَن كَانَ مِنكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:233",
+   "ar": "وعلى الوالدات إرضاع أولادهن مدة سنتين كاملتين لمن أراد إتمام الرضاعة، ويجب على الآباء أن يكفُلوا للمرضعات المطلقات طعامهن وكسوتهن، على الوجه المستحسن شرعًا وعرفًا؛ لأن الله لا يكلف نفسًا إلا قدر طاقتها، ولا يحل للوالدين أن يجعلوا المولود وسيلة للمضارة بينهما، ويجب على الوارث عند موت الوالد مثل ما يجب على الوالد قبل موته من النفقة والكسوة. فإن أراد الوالدان فطام المولود قبل انتهاء السنتين فلا حرج عليهما إذا تراضيا وتشاورا في ذلك؛ ليصلا إلى ما فيه مصلحة المولود. وإن اتفق الوالدان على إرضاع المولود من مرضعة أخرى غير والدته فلا حرج عليهما، إذا سلَّم الوالد للأم حقَّها، وسلَّم للمرضعة أجرها بما يتعارفه الناس. وخافوا الله في جميع أحوالكم، واعلموا أن الله بما تعملون بصير، وسيجازيكم على ذلك.",
+   "sentences": [
+    "Hooyooyinka waxaa ku waajib ah inay nuujiyaan carruurtooda muddo laba sano oo dhammaystiran, qofkii doona inuu dhammaystiro nuujinta; aabbayaashana waxaa waajib ku ah inay u qaataan hooyooyinka nuujinaya ee la furay cuntadooda iyo dharkooda, si sharciga iyo caadadu u wanaajiyaan;",
+    "maxaa yeelay Alle naf uma saaro wax aan ahayn inta ay awooddo, umana bannaana waalidka inay ilmaha ka dhigtaan wasiilad ay isku dhibaan; dhaxlahana marka aabbuhu dhinto waxaa waajib ku ah wixii aabbaha waajibka ku ahaa intuusan dhiman oo ah masruufka iyo dharka.",
+    "Haddii labada waalid doonaan inay ilmaha naaska ka gooyaan ka hor dhammaadka labada sano, ma jiro dhib saaran haddii ay raalli isaga noqdaan oo ay arrintaas ka wada tashadaan;",
+    "si ay u gaaraan waxa danta ilmuhu ku jirto.",
+    "Haddii labada waalid ku heshiiyaan in ilmaha nuujiso naag kale oo aan hooyadiis ahayn, ma jiro dhib saaran, haddii aabbuhu hooyada siiyo xaqeeda, nuujisadana siiyo ujradeeda si dadku yaqaanaan.",
+    "Alle ka cabsada xaaladihiinna oo dhan, oo “ogaadana in Alle uu Arko waxaad fashaan” [al-Baqarah 2:233, tarjumaadda macnaha ee Yacob], wuuna idinka abaal marin doonaa arrintaas."
+   ],
+   "text": "Hooyooyinka waxaa ku waajib ah inay nuujiyaan carruurtooda muddo laba sano oo dhammaystiran, qofkii doona inuu dhammaystiro nuujinta; aabbayaashana waxaa waajib ku ah inay u qaataan hooyooyinka nuujinaya ee la furay cuntadooda iyo dharkooda, si sharciga iyo caadadu u wanaajiyaan; maxaa yeelay Alle naf uma saaro wax aan ahayn inta ay awooddo, umana bannaana waalidka inay ilmaha ka dhigtaan wasiilad ay isku dhibaan; dhaxlahana marka aabbuhu dhinto waxaa waajib ku ah wixii aabbaha waajibka ku ahaa intuusan dhiman oo ah masruufka iyo dharka. Haddii labada waalid doonaan inay ilmaha naaska ka gooyaan ka hor dhammaadka labada sano, ma jiro dhib saaran haddii ay raalli isaga noqdaan oo ay arrintaas ka wada tashadaan; si ay u gaaraan waxa danta ilmuhu ku jirto. Haddii labada waalid ku heshiiyaan in ilmaha nuujiso naag kale oo aan hooyadiis ahayn, ma jiro dhib saaran, haddii aabbuhu hooyada siiyo xaqeeda, nuujisadana siiyo ujradeeda si dadku yaqaanaan. Alle ka cabsada xaaladihiinna oo dhan, oo “ogaadana in Alle uu Arko waxaad fashaan” [al-Baqarah 2:233, tarjumaadda macnaha ee Yacob], wuuna idinka abaal marin doonaa arrintaas.",
+   "backSentences": [
+    "Mothers must nurse their children for two full years, for whoever wishes to complete the nursing; and fathers must provide for divorced nursing mothers their food and clothing, in the way the law and custom approve;",
+    "because Allah does not burden a soul beyond its capacity, and it is not lawful for the parents to make the child a means of harming each other; and upon the heir, when the father dies, is the like of what was due from the father before his death of maintenance and clothing.",
+    "If the parents wish to wean the child before the end of the two years, there is no blame on them if they agree and consult each other about it;",
+    "so that they reach what is in the child's interest.",
+    "If the parents agree to have the child nursed by a wet nurse other than his mother, there is no blame on them, if the father gives the mother her right and gives the nurse her wage as people recognise.",
+    "Fear Allah in all your states, and \"know that Allah sees what you do\" [2:233, translation of the meanings by Yacob], and He will recompense you for it."
+   ],
+   "backTranslation": "Mothers must nurse their children for two full years, for whoever wishes to complete the nursing; and fathers must provide for divorced nursing mothers their food and clothing, in the way the law and custom approve; because Allah does not burden a soul beyond its capacity, and it is not lawful for the parents to make the child a means of harming each other; and upon the heir, when the father dies, is the like of what was due from the father before his death of maintenance and clothing. If the parents wish to wean the child before the end of the two years, there is no blame on them if they agree and consult each other about it; so that they reach what is in the child's interest. If the parents agree to have the child nursed by a wet nurse other than his mother, there is no blame on them, if the father gives the mother her right and gives the nurse her wage as people recognise. Fear Allah in all your states, and \"know that Allah sees what you do\" [2:233, translation of the meanings by Yacob], and He will recompense you for it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:233",
+     "sura": 2,
+     "aya": 233,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ogaadana in Alle uu Arko waxaad fashaan",
+     "ar": "وَاعْلَمُوا أَنَّ اللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:234",
+   "ar": "والذين يموتون منكم، ويتركون زوجات بعدهم، يجب عليهن الانتظار بأنفسهن مدة أربعة أشهر وعشرة أيام، لا يخرجن من منزل الزوجية، ولا يتزيَّنَّ، ولا يتزوجن، فإذا انتهت المدة المذكورة فلا إثم عليكم يا أولياء النساء فيما يفعلن في أنفسهن من الخروج، والتزين، والزواج على الوجه المقرر شرعًا. والله سبحانه وتعالى خبير بأعمالكم ظاهرها وباطنها، وسيجازيكم عليها.",
+   "sentences": [
+    "Kuwiinna dhinta oo xaasas ka taga, waxaa waajib ku ah xaasaskaas inay sugaan muddo afar bilood iyo toban maalmood ah, iyagoon ka bixin guriga lammaanaha, oo aan isqurxin, oo aan guursan; markay muddadaas la xusay dhammaato, ma jiro dembi idin saaran – waliyayaasha haweenkow – waxay nafahooda ku sameeyaan oo ah bixitaan, isqurxin iyo guur si sharcigu u qeexay.",
+    "Alle – Subxaanahu wa Tacaalaa – waa u Xog-ogaal camalladiinna, kuwa muuqda iyo kuwa qarsoonba, wuuna idinka abaal marin doonaa."
+   ],
+   "text": "Kuwiinna dhinta oo xaasas ka taga, waxaa waajib ku ah xaasaskaas inay sugaan muddo afar bilood iyo toban maalmood ah, iyagoon ka bixin guriga lammaanaha, oo aan isqurxin, oo aan guursan; markay muddadaas la xusay dhammaato, ma jiro dembi idin saaran – waliyayaasha haweenkow – waxay nafahooda ku sameeyaan oo ah bixitaan, isqurxin iyo guur si sharcigu u qeexay. Alle – Subxaanahu wa Tacaalaa – waa u Xog-ogaal camalladiinna, kuwa muuqda iyo kuwa qarsoonba, wuuna idinka abaal marin doonaa.",
+   "backSentences": [
+    "Those of you who die and leave wives behind, those wives must wait for a period of four months and ten days, not leaving the marital home, not adorning themselves and not marrying; when the said period ends, there is no sin on you – O guardians of the women – in what they do with themselves of going out, adorning and marrying in the way the law has laid down.",
+    "And Allah – glorified and exalted is He – is Acquainted with your deeds, the outward and the hidden, and He will recompense you for them."
+   ],
+   "backTranslation": "Those of you who die and leave wives behind, those wives must wait for a period of four months and ten days, not leaving the marital home, not adorning themselves and not marrying; when the said period ends, there is no sin on you – O guardians of the women – in what they do with themselves of going out, adorning and marrying in the way the law has laid down. And Allah – glorified and exalted is He – is Acquainted with your deeds, the outward and the hidden, and He will recompense you for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:236",
+   "ar": "لا إثم عليكم -أيها الأزواج- إن طلقتم النساء بعد العقد عليهن، وقبل أن تجامعوهن، أو تحددوا مهرًا لهن، ومتِّعوهن بشيء ينتفعن به جبرًا لهن، ودفعًا لوحشة الطلاق، وإزالة للأحقاد. وهذه المتعة تجب بحسب حال الرجل المطلِّق: على الغني قَدْر سَعَة رزقه، وعلى الفقير قَدْر ما يملكه، متاعًا على الوجه المعروف شرعًا، وهو حق ثابت على الذين يحسنون إلى المطلقات وإلى أنفسهم بطاعة الله.",
+   "sentences": [
+    "Dembi idin saaran ma jiro – nimanyahow – haddaad furtaan haweenka nikaaxa kaddib, ka hor intaydaan la galmoon ama aydaan u goyn meher; siiya wax ay ku intifaacaan si qalbigooda loo qaboojiyo, murugada furitaankana looga dhimo, cadaawaddana loo tirtiro.",
+    "Sahaydani waxay waajib ku tahay sida xaaladda ninka wax furay: hodanka inta ballaadhka risqiisu le’eg yahay, faqiirkana inta uu haysto, sahay si sharcigu yaqaan, waana xaq go’an oo saaran kuwa u samafala haweenka la furay iyo naftooda iyagoo Alle adeeca."
+   ],
+   "text": "Dembi idin saaran ma jiro – nimanyahow – haddaad furtaan haweenka nikaaxa kaddib, ka hor intaydaan la galmoon ama aydaan u goyn meher; siiya wax ay ku intifaacaan si qalbigooda loo qaboojiyo, murugada furitaankana looga dhimo, cadaawaddana loo tirtiro. Sahaydani waxay waajib ku tahay sida xaaladda ninka wax furay: hodanka inta ballaadhka risqiisu le’eg yahay, faqiirkana inta uu haysto, sahay si sharcigu yaqaan, waana xaq go’an oo saaran kuwa u samafala haweenka la furay iyo naftooda iyagoo Alle adeeca.",
+   "backSentences": [
+    "There is no sin on you – O husbands – if you divorce women after the contract, before you have had intercourse with them or fixed a dowry for them; and give them something they can benefit from, to console them, ease the loneliness of divorce and remove rancour.",
+    "This provision is due according to the state of the divorcing man: the rich according to the breadth of his provision, and the poor according to what he owns, a provision in the way the law recognises, and it is a fixed right upon those who do good to divorced women and to themselves by obeying Allah."
+   ],
+   "backTranslation": "There is no sin on you – O husbands – if you divorce women after the contract, before you have had intercourse with them or fixed a dowry for them; and give them something they can benefit from, to console them, ease the loneliness of divorce and remove rancour. This provision is due according to the state of the divorcing man: the rich according to the breadth of his provision, and the poor according to what he owns, a provision in the way the law recognises, and it is a fixed right upon those who do good to divorced women and to themselves by obeying Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:239",
+   "ar": "فإن خفتم من عدو لكم فصلوا صلاة الخوف ماشين، أو راكبين، على أي هيئة تستطيعونها ولو بالإيماء، أو إلى غير جهة القبلة، فإذا زال خوفكم فصلُّوا صلاة الأمن، واذكروا الله فيها، ولا تنقصوها عن هيئتها الأصلية، واشكروا له على ما علَّمكم من أمور العبادات والأحكام ما لم تكونوا على علم به.",
+   "sentences": [
+    "Haddaad ka cabsataan cadow, tukada salaadda cabsida idinkoo lugaynaya ama fuushan, qaab kastoo aad awooddaan xataa haddii ay tahay tilmaan, ama jiho aan qiblada ahayn; markay cabsidiinnu tagto tukada salaadda nabadda, Allena ku xusa dhexdeeda, hana ka dhimina qaabkeeda asalka ah, oo ugu mahad naqa waxa uu idin baray oo ah arrimaha cibaadooyinka iyo xukunnada ee aydaan aqoon u lahayn."
+   ],
+   "text": "Haddaad ka cabsataan cadow, tukada salaadda cabsida idinkoo lugaynaya ama fuushan, qaab kastoo aad awooddaan xataa haddii ay tahay tilmaan, ama jiho aan qiblada ahayn; markay cabsidiinnu tagto tukada salaadda nabadda, Allena ku xusa dhexdeeda, hana ka dhimina qaabkeeda asalka ah, oo ugu mahad naqa waxa uu idin baray oo ah arrimaha cibaadooyinka iyo xukunnada ee aydaan aqoon u lahayn.",
+   "backSentences": [
+    "If you fear an enemy, pray the prayer of fear walking or riding, in whatever form you are able, even by gesture, or towards a direction other than the qiblah; when your fear has gone, pray the prayer of security, remember Allah in it and do not reduce it from its original form, and thank Him for what He taught you of the matters of worship and rulings that you did not know."
+   ],
+   "backTranslation": "If you fear an enemy, pray the prayer of fear walking or riding, in whatever form you are able, even by gesture, or towards a direction other than the qiblah; when your fear has gone, pray the prayer of security, remember Allah in it and do not reduce it from its original form, and thank Him for what He taught you of the matters of worship and rulings that you did not know.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:241",
+   "ar": "وللمطلقات متاع من كسوة ونفقة على الوجه المعروف المستحسن شرعًا، حقًا على الذين يخافون الله ويتقونه في أمره ونهيه.",
+   "sentences": [
+    "Haweenka la furay waxay leeyihiin sahay dhar iyo masruuf ah si la yaqaan oo sharcigu wanaajiyo, waana xaq saaran kuwa Alle ka cabsada oo ka dhowrsada amarkiisa iyo reebitaankiisa."
+   ],
+   "text": "Haweenka la furay waxay leeyihiin sahay dhar iyo masruuf ah si la yaqaan oo sharcigu wanaajiyo, waana xaq saaran kuwa Alle ka cabsada oo ka dhowrsada amarkiisa iyo reebitaankiisa.",
+   "backSentences": [
+    "Divorced women have a provision of clothing and maintenance in the recognised way the law approves, a right upon those who fear Allah and are mindful of Him in His command and prohibition."
+   ],
+   "backTranslation": "Divorced women have a provision of clothing and maintenance in the recognised way the law approves, a right upon those who fear Allah and are mindful of Him in His command and prohibition.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
