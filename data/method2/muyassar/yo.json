@@ -3444,6 +3444,355 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:2:161",
+   "ar": "إن الذين جحدوا الإيمان وكتموا الحق، واستمروا على ذلك حتى ماتوا، أولئك عليهم لعنة الله والملائكة والناس أجمعين بالطرد من رحمته.",
+   "sentences": [
+    "Dájúdájú àwọn tí wọ́n tako ìgbàgbọ́, tí wọ́n fi òdodo pamọ́, tí wọ́n sì tẹ̀síwájú lórí ìyẹn títí wọ́n fi kú, “àwọn wọ̀nyẹn ni ègún Allāhu, àti (ègún) àwọn mọlāika àti (ègún) ènìyàn pátápátá ń bẹ lórí wọn” [al-Baƙarah 2:161, ìtumọ̀ al-Ƙur’ān ti Mikail], pẹ̀lú lílé wọn jìnnà sí ìkẹ́ Rẹ̀."
+   ],
+   "text": "Dájúdájú àwọn tí wọ́n tako ìgbàgbọ́, tí wọ́n fi òdodo pamọ́, tí wọ́n sì tẹ̀síwájú lórí ìyẹn títí wọ́n fi kú, “àwọn wọ̀nyẹn ni ègún Allāhu, àti (ègún) àwọn mọlāika àti (ègún) ènìyàn pátápátá ń bẹ lórí wọn” [al-Baƙarah 2:161, ìtumọ̀ al-Ƙur’ān ti Mikail], pẹ̀lú lílé wọn jìnnà sí ìkẹ́ Rẹ̀.",
+   "backSentences": [
+    "Indeed those who rejected faith, concealed the truth and persisted in that until they died, \"those, the curse of Allah, and (the curse) of the angels and (the curse) of all people is upon them\" [2:161, translation of the meanings by Mikail], by driving them away from His mercy."
+   ],
+   "backTranslation": "Indeed those who rejected faith, concealed the truth and persisted in that until they died, \"those, the curse of Allah, and (the curse) of the angels and (the curse) of all people is upon them\" [2:161, translation of the meanings by Mikail], by driving them away from His mercy.",
+   "glossaryTerms": [
+    "m.iman"
+   ],
+   "termExceptions": {
+    "m.malaikah": "rendered inside Mikail's quote «àwọn mọlāika», which our data writes in decomposed Unicode (NFD), so the byte match misses the render",
+    "m.allah": "rendered inside Mikail's quote «ègún Allāhu», which our data writes in decomposed Unicode (NFD), so the byte match misses the render"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:161",
+     "sura": 2,
+     "aya": 161,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "àwọn wọ̀nyẹn ni ègún Allāhu, àti (ègún) àwọn mọlāika àti (ègún) ènìyàn pátápátá ń bẹ lórí wọn",
+     "ar": "أُولَٰئِكَ عَلَيْهِمْ لَعْنَةُ اللَّهِ وَالْمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:162",
+   "ar": "دائمين في اللعنة والنار، لا يخفف عنهم العذاب، ولا هم يمهلون بمعذرة يعتذرون بها.",
+   "sentences": [
+    "Wọn yóò máa wà nínú ègún náà àti nínú Iná títí láéláé; “A ò níí ṣe ìyà náà ní fífúyẹ́ fún wọn A ò sì níí fún wọn ní ìsinmi” [al-Baƙarah 2:162, ìtumọ̀ al-Ƙur’ān ti Mikail] láti mú àwáwí kan wá tí wọn ìbá fi ṣàwáwí."
+   ],
+   "text": "Wọn yóò máa wà nínú ègún náà àti nínú Iná títí láéláé; “A ò níí ṣe ìyà náà ní fífúyẹ́ fún wọn A ò sì níí fún wọn ní ìsinmi” [al-Baƙarah 2:162, ìtumọ̀ al-Ƙur’ān ti Mikail] láti mú àwáwí kan wá tí wọn ìbá fi ṣàwáwí.",
+   "backSentences": [
+    "They will remain in the curse and in the Fire for ever; \"We will not lighten the punishment for them, nor will We give them respite\" [2:162, translation of the meanings by Mikail] to bring an excuse with which they might excuse themselves."
+   ],
+   "backTranslation": "They will remain in the curse and in the Fire for ever; \"We will not lighten the punishment for them, nor will We give them respite\" [2:162, translation of the meanings by Mikail] to bring an excuse with which they might excuse themselves.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:162",
+     "sura": 2,
+     "aya": 162,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "A ò níí ṣe ìyà náà ní fífúyẹ́ fún wọn A ò sì níí fún wọn ní ìsinmi",
+     "ar": "لَا يُخَفَّفُ عَنْهُمُ الْعَذَابُ وَلَا هُمْ يُنظَرُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:163",
+   "ar": "وإلهكم -أيها الناس- إله واحد متفرد في ذاته وأسمائه وصفاته وأفعاله وعبودية خلقه له، لا معبود بحق إلا هو، الرحمن المتصف بالرحمة في ذاته وأفعاله لجميع الخلق، الرحيم بالمؤمنين.",
+   "sentences": [
+    "Ọlọ́hun yín – ẹ̀yin ènìyàn – Ọlọ́hun Ọ̀kan ṣoṣo ni, Ó dá wà nínú Ẹ̀dá Rẹ̀, àwọn Orúkọ Rẹ̀, àwọn Ìròyìn Rẹ̀, àwọn Iṣẹ́ Rẹ̀ àti nínú jíjẹ́ tí àwọn ẹ̀dá Rẹ̀ ń jẹ́ ẹrú fún Un; kò sí ẹni tí wọ́n ń jọ́sìn fún ní òdodo àfi Òun, Àjọkẹ́-ayé tí ìkẹ́ jẹ́ ìròyìn Rẹ̀ nínú Ẹ̀dá Rẹ̀ àti nínú àwọn Iṣẹ́ Rẹ̀ fún gbogbo ẹ̀dá, Àṣàkẹ́ àwọn onígbàgbọ́ òdodo."
+   ],
+   "text": "Ọlọ́hun yín – ẹ̀yin ènìyàn – Ọlọ́hun Ọ̀kan ṣoṣo ni, Ó dá wà nínú Ẹ̀dá Rẹ̀, àwọn Orúkọ Rẹ̀, àwọn Ìròyìn Rẹ̀, àwọn Iṣẹ́ Rẹ̀ àti nínú jíjẹ́ tí àwọn ẹ̀dá Rẹ̀ ń jẹ́ ẹrú fún Un; kò sí ẹni tí wọ́n ń jọ́sìn fún ní òdodo àfi Òun, Àjọkẹ́-ayé tí ìkẹ́ jẹ́ ìròyìn Rẹ̀ nínú Ẹ̀dá Rẹ̀ àti nínú àwọn Iṣẹ́ Rẹ̀ fún gbogbo ẹ̀dá, Àṣàkẹ́ àwọn onígbàgbọ́ òdodo.",
+   "backSentences": [
+    "Your God – O people – is One God, alone in His Self, His Names, His Attributes, His Actions and in His creatures' being servants to Him; there is none worshipped in truth but He, the Most Merciful, whose attribute is mercy in His Self and His Actions towards all creation, the Especially Merciful to the believers."
+   ],
+   "backTranslation": "Your God – O people – is One God, alone in His Self, His Names, His Attributes, His Actions and in His creatures' being servants to Him; there is none worshipped in truth but He, the Most Merciful, whose attribute is mercy in His Self and His Actions towards all creation, the Especially Merciful to the believers.",
+   "glossaryTerms": [
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:165",
+   "ar": "ومع هذه البراهين القاطعة يتخذ فريق من الناس من دون الله أصنامًا وأوثانًا وأولياء يجعلونهم نظراء لله تعالى، ويعطونهم من المحبة والتعظيم والطاعة، ما لا يليق إلا بالله وحده. والمؤمنون أعظم حبا لله من حب هؤلاء الكفار لله ولآلهتهم؛ لأن المؤمنين أخلصوا المحبة كلها لله، وأولئك أشركوا في المحبة. ولو يعلم الذين ظلموا أنفسهم بالشرك في الحياة الدنيا، حين يشاهدون عذاب الآخرة، أن الله هو المتفرد بالقوة جميعًا، وأن الله شديد العذاب، لما اتخذوا من دون الله آلهة يعبدونهم من دونه، ويتقربون بهم إليه.",
+   "sentences": [
+    "Pẹ̀lú àwọn ẹ̀rí tó dájú wọ̀nyí, apá kan nínú àwọn ènìyàn ń mú àwọn òrìṣà, àwọn ère àti àwọn alátìlẹ́yìn lẹ́yìn Allāhu, wọ́n ń sọ wọ́n di akẹgbẹ́ fún Allāhu – Ẹni gíga –, wọ́n sì ń fún wọn ní ìfẹ́, àgbéga àti ìtẹ̀lé tí kò yẹ fún ẹnì kan àyàfi Allāhu nìkan ṣoṣo.",
+    "Ìfẹ́ tí àwọn onígbàgbọ́ òdodo ní sí Allāhu sì tóbi ju ìfẹ́ tí àwọn aláìgbàgbọ́ wọ̀nyí ní sí Allāhu àti sí àwọn òrìṣà wọn lọ;",
+    "nítorí pé àwọn onígbàgbọ́ òdodo ṣe gbogbo ìfẹ́ ní mímọ́ fún Allāhu, àwọn wọ̀nyẹn sì ṣẹbọ nínú ìfẹ́.",
+    "Tí ó bá jẹ́ pé àwọn tí wọ́n ṣàbòsí sí ẹ̀mí ara wọn pẹ̀lú ẹbọ ṣíṣe nínú ìgbésí ayé yìí mọ̀ – nígbà tí wọ́n bá fojú rí ìyà Ọjọ́ Ìkẹ́yìn – pé Allāhu nìkan ni Ó ni gbogbo agbára pátápátá, àti pé Allāhu le níbi ìyà, wọn kì bá tí mú àwọn ọlọ́hun kan lẹ́yìn Allāhu tí wọ́n ń jọ́sìn fún lẹ́yìn Rẹ̀, tí wọ́n sì ń fi wọ́n wá ìsúnmọ́ Ọ."
+   ],
+   "text": "Pẹ̀lú àwọn ẹ̀rí tó dájú wọ̀nyí, apá kan nínú àwọn ènìyàn ń mú àwọn òrìṣà, àwọn ère àti àwọn alátìlẹ́yìn lẹ́yìn Allāhu, wọ́n ń sọ wọ́n di akẹgbẹ́ fún Allāhu – Ẹni gíga –, wọ́n sì ń fún wọn ní ìfẹ́, àgbéga àti ìtẹ̀lé tí kò yẹ fún ẹnì kan àyàfi Allāhu nìkan ṣoṣo. Ìfẹ́ tí àwọn onígbàgbọ́ òdodo ní sí Allāhu sì tóbi ju ìfẹ́ tí àwọn aláìgbàgbọ́ wọ̀nyí ní sí Allāhu àti sí àwọn òrìṣà wọn lọ; nítorí pé àwọn onígbàgbọ́ òdodo ṣe gbogbo ìfẹ́ ní mímọ́ fún Allāhu, àwọn wọ̀nyẹn sì ṣẹbọ nínú ìfẹ́. Tí ó bá jẹ́ pé àwọn tí wọ́n ṣàbòsí sí ẹ̀mí ara wọn pẹ̀lú ẹbọ ṣíṣe nínú ìgbésí ayé yìí mọ̀ – nígbà tí wọ́n bá fojú rí ìyà Ọjọ́ Ìkẹ́yìn – pé Allāhu nìkan ni Ó ni gbogbo agbára pátápátá, àti pé Allāhu le níbi ìyà, wọn kì bá tí mú àwọn ọlọ́hun kan lẹ́yìn Allāhu tí wọ́n ń jọ́sìn fún lẹ́yìn Rẹ̀, tí wọ́n sì ń fi wọ́n wá ìsúnmọ́ Ọ.",
+   "backSentences": [
+    "Despite these decisive proofs, a group of people take idols, images and patrons besides Allah, making them equals to Allah – the Exalted –, and give them love, veneration and obedience that befit none but Allah alone.",
+    "And the believers' love for Allah is greater than the love these disbelievers have for Allah and for their gods;",
+    "because the believers made all love sincere for Allah, and those associated partners in love.",
+    "If those who wronged themselves by associating partners in the life of this world knew – when they behold the punishment of the Hereafter – that Allah alone has all power, and that Allah is severe in punishment, they would not have taken gods besides Allah whom they worship besides Him and through whom they seek nearness to Him."
+   ],
+   "backTranslation": "Despite these decisive proofs, a group of people take idols, images and patrons besides Allah, making them equals to Allah – the Exalted –, and give them love, veneration and obedience that befit none but Allah alone. And the believers' love for Allah is greater than the love these disbelievers have for Allah and for their gods; because the believers made all love sincere for Allah, and those associated partners in love. If those who wronged themselves by associating partners in the life of this world knew – when they behold the punishment of the Hereafter – that Allah alone has all power, and that Allah is severe in punishment, they would not have taken gods besides Allah whom they worship besides Him and through whom they seek nearness to Him.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.kuffar",
+    "m.muminun",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:166",
+   "ar": "عند معاينتهم عذاب الآخرة يتبرأ الرؤساء المتبوعون ممن اتبعهم على الشرك، وتنقطع بينهم كل الصلات التي ارتبطوا بها في الدنيا: من القرابة، والاتِّباع، والدين، وغير ذلك.",
+   "sentences": [
+    "Nígbà tí wọ́n bá fojú rí ìyà Ọjọ́ Ìkẹ́yìn, àwọn aṣíwájú tí wọ́n ń tẹ̀lé yóò yọwọ́ kúrò lọ́dọ̀ àwọn tí wọ́n tẹ̀lé wọn lórí ẹbọ ṣíṣe, gbogbo okùn tí ó so wọ́n pọ̀ ní ayé yóò sì já: ìbátan, títẹ̀lé, ẹ̀sìn àti èyí tí ó yàtọ̀ sí ìyẹn."
+   ],
+   "text": "Nígbà tí wọ́n bá fojú rí ìyà Ọjọ́ Ìkẹ́yìn, àwọn aṣíwájú tí wọ́n ń tẹ̀lé yóò yọwọ́ kúrò lọ́dọ̀ àwọn tí wọ́n tẹ̀lé wọn lórí ẹbọ ṣíṣe, gbogbo okùn tí ó so wọ́n pọ̀ ní ayé yóò sì já: ìbátan, títẹ̀lé, ẹ̀sìn àti èyí tí ó yàtọ̀ sí ìyẹn.",
+   "backSentences": [
+    "When they behold the punishment of the Hereafter, the leaders who were followed will disown those who followed them in associating partners, and every tie that bound them in the world will be cut: kinship, following, religion and other than that."
+   ],
+   "backTranslation": "When they behold the punishment of the Hereafter, the leaders who were followed will disown those who followed them in associating partners, and every tie that bound them in the world will be cut: kinship, following, religion and other than that.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:167",
+   "ar": "وقال التابعون: يا ليت لنا عودة إلى الدنيا، فنعلن براءتنا من هؤلاء الرؤساء، كما أعلنوا براءتهم مِنَّا. وكما أراهم الله شدة عذابه يوم القيامة يريهم أعمالهم الباطلة ندامات عليهم، وليسوا بخارجين من النار أبدًا.",
+   "sentences": [
+    "Àwọn olùtẹ̀lé yóò sì wí pé: Ìbá jẹ́ pé a lè padà sí ayé, kí a lè kéde yíyọwọ́ wa kúrò lọ́dọ̀ àwọn aṣíwájú wọ̀nyí, gẹ́gẹ́ bí wọ́n ṣe kéde yíyọwọ́ wọn kúrò lọ́dọ̀ wa.",
+    "Gẹ́gẹ́ bí Allāhu ṣe fi líle ìyà Rẹ̀ hàn wọ́n ní Ọjọ́ Àjíǹde, bẹ́ẹ̀ ni Ó máa fi àwọn iṣẹ́ asán wọn hàn wọ́n gẹ́gẹ́ bí àbámọ̀ lórí wọn, wọn kò sì níí jáde kúrò nínú Iná láéláé."
+   ],
+   "text": "Àwọn olùtẹ̀lé yóò sì wí pé: Ìbá jẹ́ pé a lè padà sí ayé, kí a lè kéde yíyọwọ́ wa kúrò lọ́dọ̀ àwọn aṣíwájú wọ̀nyí, gẹ́gẹ́ bí wọ́n ṣe kéde yíyọwọ́ wọn kúrò lọ́dọ̀ wa. Gẹ́gẹ́ bí Allāhu ṣe fi líle ìyà Rẹ̀ hàn wọ́n ní Ọjọ́ Àjíǹde, bẹ́ẹ̀ ni Ó máa fi àwọn iṣẹ́ asán wọn hàn wọ́n gẹ́gẹ́ bí àbámọ̀ lórí wọn, wọn kò sì níí jáde kúrò nínú Iná láéláé.",
+   "backSentences": [
+    "And the followers will say: Would that we could return to the world, so that we might declare our disowning of these leaders, as they declared their disowning of us.",
+    "Just as Allah showed them the severity of His punishment on the Day of Resurrection, so He will show them their vain deeds as regrets upon them, and they will never come out of the Fire."
+   ],
+   "backTranslation": "And the followers will say: Would that we could return to the world, so that we might declare our disowning of these leaders, as they declared their disowning of us. Just as Allah showed them the severity of His punishment on the Day of Resurrection, so He will show them their vain deeds as regrets upon them, and they will never come out of the Fire.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:168",
+   "ar": "يا أيها الناس كلوا من رزق الله الذي أباحه لكم في الأرض، وهو الطاهر غير النجس، النافع غير الضار، ولا تتبعوا طرق الشيطان في التحليل والتحريم، والبدع والمعاصي. إنه عدو لكم ظاهر العداوة.",
+   "sentences": [
+    "Ẹ̀yin ènìyàn, ẹ jẹ nínú arísìkí Allāhu tí Ó ṣe ní ẹ̀tọ́ fún yín lórí ilẹ̀, èyí tí ó mọ́ tí kì í ṣe ẹ̀gbin, tí ó ṣàǹfààní tí kì í ṣe ìnira, ẹ má sì ṣe tẹ̀lé àwọn ọ̀nà aṣ-Ṣaetọ̄n nínú ṣíṣe ẹ̀tọ́ àti ṣíṣe èèwọ̀, àti nínú àdádáálẹ̀ àti ẹ̀ṣẹ̀.",
+    "Dájúdájú ọ̀tá ni fún yín, tí ọ̀tá rẹ̀ hàn gbangba."
+   ],
+   "text": "Ẹ̀yin ènìyàn, ẹ jẹ nínú arísìkí Allāhu tí Ó ṣe ní ẹ̀tọ́ fún yín lórí ilẹ̀, èyí tí ó mọ́ tí kì í ṣe ẹ̀gbin, tí ó ṣàǹfààní tí kì í ṣe ìnira, ẹ má sì ṣe tẹ̀lé àwọn ọ̀nà aṣ-Ṣaetọ̄n nínú ṣíṣe ẹ̀tọ́ àti ṣíṣe èèwọ̀, àti nínú àdádáálẹ̀ àti ẹ̀ṣẹ̀. Dájúdájú ọ̀tá ni fún yín, tí ọ̀tá rẹ̀ hàn gbangba.",
+   "backSentences": [
+    "O people, eat of the provision of Allah that He has made lawful for you on the earth, which is pure, not filthy, beneficial, not harmful, and do not follow the ways of Satan in making lawful and making unlawful, and in innovations and sins.",
+    "Indeed he is an enemy to you whose enmity is plain."
+   ],
+   "backTranslation": "O people, eat of the provision of Allah that He has made lawful for you on the earth, which is pure, not filthy, beneficial, not harmful, and do not follow the ways of Satan in making lawful and making unlawful, and in innovations and sins. Indeed he is an enemy to you whose enmity is plain.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:169",
+   "ar": "إنما يأمركم الشيطان بكل ذنب قبيح يسوءُكم، وبكل معصية بالغة القبح، وبأن تفتروا على الله الكذب من تحريم الحلال وغيره بدون علم.",
+   "sentences": [
+    "aṣ-Ṣaetọ̄n kàn ń pa yín ní àṣẹ gbogbo ẹ̀ṣẹ̀ burúkú tí ó ń kó ìbànújẹ́ bá yín, àti gbogbo ìyapa àṣẹ tí ìbàjẹ́ rẹ̀ ga jùlọ, àti pé kí ẹ máa dá irọ́ mọ́ Allāhu – bíi ṣíṣe èèwọ̀ ohun tí ó jẹ́ ẹ̀tọ́ àti èyí tí ó jọ ọ́ – láìsí ìmọ̀."
+   ],
+   "text": "aṣ-Ṣaetọ̄n kàn ń pa yín ní àṣẹ gbogbo ẹ̀ṣẹ̀ burúkú tí ó ń kó ìbànújẹ́ bá yín, àti gbogbo ìyapa àṣẹ tí ìbàjẹ́ rẹ̀ ga jùlọ, àti pé kí ẹ máa dá irọ́ mọ́ Allāhu – bíi ṣíṣe èèwọ̀ ohun tí ó jẹ́ ẹ̀tọ́ àti èyí tí ó jọ ọ́ – láìsí ìmọ̀.",
+   "backSentences": [
+    "Satan only commands you to every ugly sin that harms you, and to every act of disobedience extreme in its ugliness, and that you invent lies against Allah – such as making unlawful what is lawful and the like – without knowledge."
+   ],
+   "backTranslation": "Satan only commands you to every ugly sin that harms you, and to every act of disobedience extreme in its ugliness, and that you invent lies against Allah – such as making unlawful what is lawful and the like – without knowledge.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:170",
+   "ar": "وإذا قال المؤمنون ناصحين أهل الضلال: اتبعوا ما أنزل الله من القرآن والهدى، أصرُّوا على تقليد أسلافهم المشركين قائلين: لا نتبع دينكم، بل نتبع ما وجدنا عليه آباءنا. أيتبعون آباءهم ولو كانوا لا يعقلون عن الله شيئًا، ولا يدركون رشدًا؟",
+   "sentences": [
+    "Nígbà tí àwọn onígbàgbọ́ òdodo bá sọ fún àwọn olùṣìnà ní ìṣítí pé: Ẹ tẹ̀lé ohun tí Allāhu sọ̀kalẹ̀ nínú al-Ƙur’ān àti ìmọ̀nà, wọ́n á tẹpẹlẹ mọ́ títẹ̀lé àwọn baba ńlá wọn ọ̀ṣẹbọ, wọ́n á wí pé: A kò níí tẹ̀lé ẹ̀sìn yín, ṣùgbọ́n ohun tí a bá àwọn bàbá wa lórí rẹ̀ ni a máa tẹ̀lé.",
+    "Ṣé wọn yóò máa tẹ̀lé àwọn bàbá wọn bí ó tilẹ̀ jẹ́ pé wọn kò ní òye kankan nípa Allāhu, tí wọn kò sì mọ ọ̀nà ìmọ̀nà?"
+   ],
+   "text": "Nígbà tí àwọn onígbàgbọ́ òdodo bá sọ fún àwọn olùṣìnà ní ìṣítí pé: Ẹ tẹ̀lé ohun tí Allāhu sọ̀kalẹ̀ nínú al-Ƙur’ān àti ìmọ̀nà, wọ́n á tẹpẹlẹ mọ́ títẹ̀lé àwọn baba ńlá wọn ọ̀ṣẹbọ, wọ́n á wí pé: A kò níí tẹ̀lé ẹ̀sìn yín, ṣùgbọ́n ohun tí a bá àwọn bàbá wa lórí rẹ̀ ni a máa tẹ̀lé. Ṣé wọn yóò máa tẹ̀lé àwọn bàbá wọn bí ó tilẹ̀ jẹ́ pé wọn kò ní òye kankan nípa Allāhu, tí wọn kò sì mọ ọ̀nà ìmọ̀nà?",
+   "backSentences": [
+    "When the believers say to the people of misguidance, advising them: Follow what Allah has sent down of the Qur'an and guidance, they insist on imitating their polytheist forefathers, saying: We will not follow your religion; rather we follow what we found our fathers upon.",
+    "Will they follow their fathers even though they understood nothing about Allah and did not find the right way?"
+   ],
+   "backTranslation": "When the believers say to the people of misguidance, advising them: Follow what Allah has sent down of the Qur'an and guidance, they insist on imitating their polytheist forefathers, saying: We will not follow your religion; rather we follow what we found our fathers upon. Will they follow their fathers even though they understood nothing about Allah and did not find the right way?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.muminun",
+    "m.mushrikun",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:171",
+   "ar": "وصفة الذين كفروا وداعيهم إلى الهدى والإيمان كصفة الراعي الذي يصيح بالبهائم ويزجرها، وهي لا تفهم معاني كلامه، وإنما تسمع النداء ودَوِيَّ الصوت فقط. هؤلاء الكفار صُمٌّ سدُّوا أسماعهم عن الحق، بُكْم أخرسوا ألسنتهم عن النطق به، عُمْي لا ترى أعينهم براهينه الباهرة، فهم لا يعملون عقولهم فيما ينفعهم.",
+   "sentences": [
+    "Àpèjúwe àwọn tí wọ́n ṣàì gbàgbọ́ àti ẹni tí ó ń pè wọ́n sí ìmọ̀nà àti ìgbàgbọ́ dà bí àpèjúwe darandaran tí ó ń kígbe mọ́ àwọn ẹran ọ̀sìn, tí ó sì ń lé wọn, nígbà tí wọn kò mọ ìtumọ̀ ọ̀rọ̀ rẹ̀, ìpè àti ariwo ohùn nìkan ni wọ́n ń gbọ́.",
+    "Àwọn aláìgbàgbọ́ wọ̀nyí jẹ́ adití tí wọ́n ti di etí wọn sí òdodo, ayaya tí wọ́n ti pa ahọ́n wọn mọ́ kúrò níbi sísọ ọ́, afọ́jú tí ojú wọn kò rí àwọn ẹ̀rí rẹ̀ tí ó tàn yanranyanran; nítorí náà wọn kò lo làákàyè wọn nínú ohun tí ó máa ṣe wọ́n ní àǹfààní."
+   ],
+   "text": "Àpèjúwe àwọn tí wọ́n ṣàì gbàgbọ́ àti ẹni tí ó ń pè wọ́n sí ìmọ̀nà àti ìgbàgbọ́ dà bí àpèjúwe darandaran tí ó ń kígbe mọ́ àwọn ẹran ọ̀sìn, tí ó sì ń lé wọn, nígbà tí wọn kò mọ ìtumọ̀ ọ̀rọ̀ rẹ̀, ìpè àti ariwo ohùn nìkan ni wọ́n ń gbọ́. Àwọn aláìgbàgbọ́ wọ̀nyí jẹ́ adití tí wọ́n ti di etí wọn sí òdodo, ayaya tí wọ́n ti pa ahọ́n wọn mọ́ kúrò níbi sísọ ọ́, afọ́jú tí ojú wọn kò rí àwọn ẹ̀rí rẹ̀ tí ó tàn yanranyanran; nítorí náà wọn kò lo làákàyè wọn nínú ohun tí ó máa ṣe wọ́n ní àǹfààní.",
+   "backSentences": [
+    "The likeness of those who disbelieved and of the one who calls them to guidance and faith is like the likeness of the herdsman who shouts at the cattle and drives them, while they do not understand the meaning of his words; they hear only the call and the noise of the voice.",
+    "These disbelievers are deaf, having stopped their ears to the truth, dumb, having bound their tongues from uttering it, blind, their eyes not seeing its dazzling proofs; so they do not use their reason in what would benefit them."
+   ],
+   "backTranslation": "The likeness of those who disbelieved and of the one who calls them to guidance and faith is like the likeness of the herdsman who shouts at the cattle and drives them, while they do not understand the meaning of his words; they hear only the call and the noise of the voice. These disbelievers are deaf, having stopped their ears to the truth, dumb, having bound their tongues from uttering it, blind, their eyes not seeing its dazzling proofs; so they do not use their reason in what would benefit them.",
+   "glossaryTerms": [
+    "m.huda",
+    "m.iman",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:172",
+   "ar": "يا أيها المؤمنون كلوا من الأطعمة المستلَذَّة الحلال التي رزقناكم، ولا تكونوا كالكفار الذين يحرمون الطيبات، ويستحِلُّون الخبائث، واشكروا لله نعمه العظيمة عليكم بقلوبكم وألسنتكم وجوارحكم، إن كنتم حقًا منقادين لأمره، سامعين مطيعين له، تعبدونه وحده لا شريك له.",
+   "sentences": [
+    "Ẹ̀yin onígbàgbọ́ òdodo, ẹ jẹ nínú àwọn oúnjẹ aládùn tí ó jẹ́ ẹ̀tọ́, èyí tí A pèsè fún yín, ẹ má sì ṣe dà bí àwọn aláìgbàgbọ́ tí wọ́n ń ṣe àwọn n̄ǹkan dáadáa ní èèwọ̀, tí wọ́n sì ń ṣe àwọn n̄ǹkan ẹ̀gbin ní ẹ̀tọ́; ẹ dúpẹ́ fún Allāhu nítorí àwọn ìdẹ̀ra Rẹ̀ ńlá lórí yín pẹ̀lú ọkàn yín, ahọ́n yín àti àwọn oríkèé ara yín, tí ó bá jẹ́ pé ní òdodo ẹ̀ ń tẹ̀lé àṣẹ Rẹ̀, ẹ̀ ń gbọ́, ẹ sì ń tẹ̀lé E, tí ẹ̀ ń jọ́sìn fún Un nìkan ṣoṣo, tí kò ní akẹgbẹ́."
+   ],
+   "text": "Ẹ̀yin onígbàgbọ́ òdodo, ẹ jẹ nínú àwọn oúnjẹ aládùn tí ó jẹ́ ẹ̀tọ́, èyí tí A pèsè fún yín, ẹ má sì ṣe dà bí àwọn aláìgbàgbọ́ tí wọ́n ń ṣe àwọn n̄ǹkan dáadáa ní èèwọ̀, tí wọ́n sì ń ṣe àwọn n̄ǹkan ẹ̀gbin ní ẹ̀tọ́; ẹ dúpẹ́ fún Allāhu nítorí àwọn ìdẹ̀ra Rẹ̀ ńlá lórí yín pẹ̀lú ọkàn yín, ahọ́n yín àti àwọn oríkèé ara yín, tí ó bá jẹ́ pé ní òdodo ẹ̀ ń tẹ̀lé àṣẹ Rẹ̀, ẹ̀ ń gbọ́, ẹ sì ń tẹ̀lé E, tí ẹ̀ ń jọ́sìn fún Un nìkan ṣoṣo, tí kò ní akẹgbẹ́.",
+   "backSentences": [
+    "O believers, eat of the delicious lawful foods that We have provided for you, and do not be like the disbelievers who make the good things unlawful and make the filthy things lawful; and thank Allah for His great favours upon you with your hearts, your tongues and your limbs, if you truly submit to His command, hearing and obeying Him, worshipping Him alone, who has no partner."
+   ],
+   "backTranslation": "O believers, eat of the delicious lawful foods that We have provided for you, and do not be like the disbelievers who make the good things unlawful and make the filthy things lawful; and thank Allah for His great favours upon you with your hearts, your tongues and your limbs, if you truly submit to His command, hearing and obeying Him, worshipping Him alone, who has no partner.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:174",
+   "ar": "إن الذين يُخْفون ما أنزل الله في كتبه من صفة محمد صلى الله عليه وسلم وغير ذلك من الحق، ويحرصون على أخذ عوض قليل من عرض الحياة الدنيا مقابل هذا الإخفاء، هؤلاء ما يأكلون في مقابلة كتمان الحق إلا نار جهنم تتأجج في بطونهم، ولا يكلمهم الله يوم القيامة لغضبه وسخطه عليهم، ولا يطهرهم من دنس ذنوبهم وكفرهم، ولهم عذاب موجع.",
+   "sentences": [
+    "Dájúdájú àwọn tí wọ́n ń fi ohun tí Allāhu sọ̀kalẹ̀ nínú àwọn Tírà Rẹ̀ pamọ́ – nínú ìròyìn Muhammad ﷺ àti èyí tí ó yàtọ̀ sí ìyẹn nínú òdodo –, tí wọ́n sì ń làkàkà láti gba ẹ̀san díẹ̀ nínú n̄ǹkan ìgbésí ayé yìí ní pàṣípààrọ̀ fífi pamọ́ yìí, àwọn wọ̀nyí kò jẹ n̄ǹkan kan ní pàṣípààrọ̀ fífi òdodo pamọ́ bí kò ṣe iná Jahanamọ tí ó ń jó bùlàbùlà nínú ikùn wọn; Allāhu kò sì níí bá wọn sọ̀rọ̀ ní Ọjọ́ Àjíǹde nítorí ìbínú àti ìkórìíra Rẹ̀ sí wọn, kò sì níí fọ̀ wọ́n mọ́ kúrò nínú ẹ̀gbin ẹ̀ṣẹ̀ wọn àti àìgbàgbọ́ wọn, ìyà ẹlẹ́ta-eléro sì wà fún wọn."
+   ],
+   "text": "Dájúdájú àwọn tí wọ́n ń fi ohun tí Allāhu sọ̀kalẹ̀ nínú àwọn Tírà Rẹ̀ pamọ́ – nínú ìròyìn Muhammad ﷺ àti èyí tí ó yàtọ̀ sí ìyẹn nínú òdodo –, tí wọ́n sì ń làkàkà láti gba ẹ̀san díẹ̀ nínú n̄ǹkan ìgbésí ayé yìí ní pàṣípààrọ̀ fífi pamọ́ yìí, àwọn wọ̀nyí kò jẹ n̄ǹkan kan ní pàṣípààrọ̀ fífi òdodo pamọ́ bí kò ṣe iná Jahanamọ tí ó ń jó bùlàbùlà nínú ikùn wọn; Allāhu kò sì níí bá wọn sọ̀rọ̀ ní Ọjọ́ Àjíǹde nítorí ìbínú àti ìkórìíra Rẹ̀ sí wọn, kò sì níí fọ̀ wọ́n mọ́ kúrò nínú ẹ̀gbin ẹ̀ṣẹ̀ wọn àti àìgbàgbọ́ wọn, ìyà ẹlẹ́ta-eléro sì wà fún wọn.",
+   "backSentences": [
+    "Indeed those who conceal what Allah sent down in His Books – of the description of Muhammad ﷺ and other truth besides –, and are eager to take a small price of the goods of this worldly life in exchange for this concealment, these eat nothing in exchange for concealing the truth but the fire of Hell blazing in their bellies; and Allah will not speak to them on the Day of Resurrection because of His anger and displeasure with them, nor will He purify them from the filth of their sins and their disbelief, and they will have a painful punishment."
+   ],
+   "backTranslation": "Indeed those who conceal what Allah sent down in His Books – of the description of Muhammad ﷺ and other truth besides –, and are eager to take a small price of the goods of this worldly life in exchange for this concealment, these eat nothing in exchange for concealing the truth but the fire of Hell blazing in their bellies; and Allah will not speak to them on the Day of Resurrection because of His anger and displeasure with them, nor will He purify them from the filth of their sins and their disbelief, and they will have a painful punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jahannam",
+    "m.qiyamah",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:176",
+   "ar": "ذلك العذاب الذي استحقوه بسبب أن الله تعالى نزَّل كتبه على رسله مشتملة على الحق المبين، فكفروا به. وإن الذين اختلفوا في الكتاب فأمنوا ببعضه وكفروا ببعضه، لفي منازعة ومفارقة بعيدة عن الرشد والصواب.",
+   "sentences": [
+    "Ìyà tí wọ́n lẹ́tọ̀ọ́ sí yẹn rí bẹ́ẹ̀ nítorí pé Allāhu – Ẹni gíga – sọ àwọn Tírà Rẹ̀ kalẹ̀ fún àwọn òjíṣẹ́ Rẹ̀, tí wọ́n kó òdodo tí ó hàn gbangba sínú, wọ́n sì ṣàì gbàgbọ́ nínú rẹ̀.",
+    "Dájúdájú àwọn tí wọ́n yapa nínú Tírà náà, tí wọ́n gbàgbọ́ nínú apá kan rẹ̀, tí wọ́n sì ṣàì gbàgbọ́ nínú apá kan rẹ̀, kúkú wà nínú àríyànjiyàn àti ìyapa tí ó jìnnà sí ọ̀nà tààrà àti òdodo."
+   ],
+   "text": "Ìyà tí wọ́n lẹ́tọ̀ọ́ sí yẹn rí bẹ́ẹ̀ nítorí pé Allāhu – Ẹni gíga – sọ àwọn Tírà Rẹ̀ kalẹ̀ fún àwọn òjíṣẹ́ Rẹ̀, tí wọ́n kó òdodo tí ó hàn gbangba sínú, wọ́n sì ṣàì gbàgbọ́ nínú rẹ̀. Dájúdájú àwọn tí wọ́n yapa nínú Tírà náà, tí wọ́n gbàgbọ́ nínú apá kan rẹ̀, tí wọ́n sì ṣàì gbàgbọ́ nínú apá kan rẹ̀, kúkú wà nínú àríyànjiyàn àti ìyapa tí ó jìnnà sí ọ̀nà tààrà àti òdodo.",
+   "backSentences": [
+    "That punishment which they deserved is because Allah – the Exalted – sent down His Books to His messengers containing the clear truth, and they disbelieved in it.",
+    "And indeed those who differed over the Book, believing in part of it and disbelieving in part of it, are in a dispute and a division far from right guidance and correctness."
+   ],
+   "backTranslation": "That punishment which they deserved is because Allah – the Exalted – sent down His Books to His messengers containing the clear truth, and they disbelieved in it. And indeed those who differed over the Book, believing in part of it and disbelieving in part of it, are in a dispute and a division far from right guidance and correctness.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:178",
+   "ar": "يا أيها الذين صدقوا الله ورسوله وعملوا بشرعه فرض الله عليكم أن تقتصوا من القاتل عمدا بقتله، بشرط المساواة والمماثلة: يُقتل الحر بمثله، والعبد بمثله، والأنثى بمثلها. فمن سامحه ولي المقتول بالعفو عن الاقتصاص منه والاكتفاء بأخذ الدية -وهي قدر مالي محدد يدفعه الجاني مقابل العفو عنه- فليلتزم الطرفان بحسن الخلق، فيطالب الولي بالدية من غير عنف، ويدفع القاتل إليه حقه بإحسان، مِن غير تأخير ولا نقص. ذلك العفو مع أخذ الدية تخفيف من ربكم ورحمة بكم؛ لما فيه من التسهيل والانتفاع. فمَن قتل القاتل بعد العفو عنه وأَخْذِ الدية فله عذاب أليم بقتله قصاصًا في الدنيا، أو بالنار في الآخرة.",
+   "sentences": [
+    "Ẹ̀yin tí ẹ gba Allāhu àti Òjíṣẹ́ Rẹ̀ gbọ́, tí ẹ sì ń ṣiṣẹ́ pẹ̀lú òfin Rẹ̀, Allāhu ṣe é ní ọ̀ran-anyàn fún yín láti gba ẹ̀san lára ẹni tí ó mọ̀ọ́mọ̀ pànìyàn nípa pípa á, pẹ̀lú májẹ̀mú ìdọ́gba àti ìjọra: wọn yóò pa olómìnira fún olómìnira bí i rẹ̀, ẹrú fún ẹrú bí i rẹ̀, obìnrin fún obìnrin bí i rẹ̀.",
+    "Ẹni tí aláṣẹ ẹni tí wọ́n pa bá ṣàmójú kúrò fún – nípa ṣíṣe àforíjìn ẹ̀san ẹ̀mí, tí ó sì yọ̀ǹda láti gba owó ẹ̀mí, ìyẹn ni iye owó kan tí a ti pinnu tí ọ̀daràn náà máa san ní pàṣípààrọ̀ àforíjìn tí wọ́n ṣe fún un –, kí àwọn méjèèjì rọ̀ mọ́ ìwà rere: kí aláṣẹ náà béèrè owó ẹ̀mí láìsí ìlòkulò, kí apànìyàn náà sì san ẹ̀tọ́ rẹ̀ fún un ní ọ̀nà rere, láìsí ìfàsẹ́yìn tàbí àdínkù.",
+    "Àforíjìn yẹn pẹ̀lú gbígba owó ẹ̀mí jẹ́ ìgbéfúyẹ́ láti ọ̀dọ̀ Olúwa yín àti àánú fún yín;",
+    "nítorí ìrọ̀rùn àti àǹfààní tí ó wà nínú rẹ̀.",
+    "Ẹni tí ó bá pa apànìyàn náà lẹ́yìn àforíjìn àti gbígba owó ẹ̀mí, ìyà ẹlẹ́ta-eléro ń bẹ fún un: pípa á ní ẹ̀san ní ayé, tàbí Iná ní Ọjọ́ Ìkẹ́yìn."
+   ],
+   "text": "Ẹ̀yin tí ẹ gba Allāhu àti Òjíṣẹ́ Rẹ̀ gbọ́, tí ẹ sì ń ṣiṣẹ́ pẹ̀lú òfin Rẹ̀, Allāhu ṣe é ní ọ̀ran-anyàn fún yín láti gba ẹ̀san lára ẹni tí ó mọ̀ọ́mọ̀ pànìyàn nípa pípa á, pẹ̀lú májẹ̀mú ìdọ́gba àti ìjọra: wọn yóò pa olómìnira fún olómìnira bí i rẹ̀, ẹrú fún ẹrú bí i rẹ̀, obìnrin fún obìnrin bí i rẹ̀. Ẹni tí aláṣẹ ẹni tí wọ́n pa bá ṣàmójú kúrò fún – nípa ṣíṣe àforíjìn ẹ̀san ẹ̀mí, tí ó sì yọ̀ǹda láti gba owó ẹ̀mí, ìyẹn ni iye owó kan tí a ti pinnu tí ọ̀daràn náà máa san ní pàṣípààrọ̀ àforíjìn tí wọ́n ṣe fún un –, kí àwọn méjèèjì rọ̀ mọ́ ìwà rere: kí aláṣẹ náà béèrè owó ẹ̀mí láìsí ìlòkulò, kí apànìyàn náà sì san ẹ̀tọ́ rẹ̀ fún un ní ọ̀nà rere, láìsí ìfàsẹ́yìn tàbí àdínkù. Àforíjìn yẹn pẹ̀lú gbígba owó ẹ̀mí jẹ́ ìgbéfúyẹ́ láti ọ̀dọ̀ Olúwa yín àti àánú fún yín; nítorí ìrọ̀rùn àti àǹfààní tí ó wà nínú rẹ̀. Ẹni tí ó bá pa apànìyàn náà lẹ́yìn àforíjìn àti gbígba owó ẹ̀mí, ìyà ẹlẹ́ta-eléro ń bẹ fún un: pípa á ní ẹ̀san ní ayé, tàbí Iná ní Ọjọ́ Ìkẹ́yìn.",
+   "backSentences": [
+    "O you who believe in Allah and His Messenger and act by His law, Allah has made it obligatory on you to take retribution from one who kills deliberately by killing him, on condition of equality and likeness: the free is killed for the free like him, the slave for the slave like him, the female for the female like her.",
+    "Whoever the guardian of the slain pardons – by forgoing retribution and being content with taking the blood money, which is a fixed amount of money the offender pays in return for being pardoned –, let both sides keep to good conduct: the guardian should claim the blood money without harshness, and the killer should pay him his right in a good way, without delay or reduction.",
+    "That pardon with taking blood money is a lightening from your Lord and a mercy to you;",
+    "because of the ease and benefit in it.",
+    "Whoever kills the killer after pardoning him and taking the blood money, for him is a painful punishment: being killed in retribution in this world, or the Fire in the Hereafter."
+   ],
+   "backTranslation": "O you who believe in Allah and His Messenger and act by His law, Allah has made it obligatory on you to take retribution from one who kills deliberately by killing him, on condition of equality and likeness: the free is killed for the free like him, the slave for the slave like him, the female for the female like her. Whoever the guardian of the slain pardons – by forgoing retribution and being content with taking the blood money, which is a fixed amount of money the offender pays in return for being pardoned –, let both sides keep to good conduct: the guardian should claim the blood money without harshness, and the killer should pay him his right in a good way, without delay or reduction. That pardon with taking blood money is a lightening from your Lord and a mercy to you; because of the ease and benefit in it. Whoever kills the killer after pardoning him and taking the blood money, for him is a painful punishment: being killed in retribution in this world, or the Fire in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
