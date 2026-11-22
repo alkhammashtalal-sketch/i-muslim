@@ -7196,6 +7196,358 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3177:sharh",
+   "hadith": "3177",
+   "field": "sharh",
+   "ar": "قرأ النبي صلى الله عليه وسلم بسورة التين والزيتون في الركعة الأولى في صلاة العِشاء؛ لأنه كان في سفر، والسفر يراعى فيه التخفيف والتسهيل؛ لمشقته وعنائه، ومع كون النبي صلى الله عليه وسلم مسافرًا، فإنه لم يترك ما يبعث على الخشوع وإحضار القلب عند سماع القرآن، وهو تحسين الصوت في قراءة الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3177",
+   "sentences": [
+    "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu rakcadda koowaad ee salaadda Cishaha ku akhriyay Suuratu At-Tiin;",
+    "maxaa yeelay wuxuu ku jiray safar, safarkana waxaa lagu ilaaliyaa fududaynta iyo sahlidda;",
+    "dhibkiisa iyo daalkiisa darteed; iyadoo Nabiga nabadgelyo iyo naxariis Allaha siiyee uu safar ahaa, kama tagin waxa keena khushuuca iyo joogitaanka qalbiga marka la maqlayo Qur'aanka, kaas oo ah in codka lagu qurxiyo akhriska salaadda."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu rakcadda koowaad ee salaadda Cishaha ku akhriyay Suuratu At-Tiin; maxaa yeelay wuxuu ku jiray safar, safarkana waxaa lagu ilaaliyaa fududaynta iyo sahlidda; dhibkiisa iyo daalkiisa darteed; iyadoo Nabiga nabadgelyo iyo naxariis Allaha siiyee uu safar ahaa, kama tagin waxa keena khushuuca iyo joogitaanka qalbiga marka la maqlayo Qur'aanka, kaas oo ah in codka lagu qurxiyo akhriska salaadda.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, recited Surat al-Tin in the first rak'ah of the Isha prayer;",
+    "because he was on a journey, and on a journey lightening and easing are observed;",
+    "because of its hardship and toil; and although the Prophet, peace and blessings of Allah be upon him, was travelling, he did not leave what brings about humility and presence of heart on hearing the Quran, which is beautifying the voice in the recitation of the prayer."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, recited Surat al-Tin in the first rak'ah of the Isha prayer; because he was on a journey, and on a journey lightening and easing are observed; because of its hardship and toil; and although the Prophet, peace and blessings of Allah be upon him, was travelling, he did not leave what brings about humility and presence of heart on hearing the Quran, which is beautifying the voice in the recitation of the prayer.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.quran",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3177:benefits",
+   "hadith": "3177",
+   "field": "benefits",
+   "ar": [
+    "جواز قراءة قصار المُفَصَّل في صلاة العشاء.",
+    "أن الأحسن تخفيف الصلاة في السفر، ومراعاة حال المسافرين، ولو كان عند الإمام رغبة في التطويل.",
+    "استحباب تحسين الصوت في القراءة، ومن ذلك القراءة في الصلاة؛ لأنه يبعث على الخشوع والحضور.",
+    "الجهر في صلاة العشاء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3177",
+   "sentences": [
+    "Bannaanaanta akhrinta suuradaha gaagaaban ee Mufassalka salaadda Cishaha.",
+    "In ay wanaagsan tahay in salaadda safarka la fududeeyo, oo la tixgeliyo xaalka musaafiriinta, xitaa haddii imaamku jecel yahay inuu dheereeyo.",
+    "Mustaxabnimada in codka lagu qurxiyo akhriska, waxaana ka mid ah akhriska salaadda;",
+    "waayo wuxuu keenaa khushuuc iyo joogitaan qalbi.",
+    "Kor u qaadista codka akhriska salaadda Cishaha."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "text": [
+    "Bannaanaanta akhrinta suuradaha gaagaaban ee Mufassalka salaadda Cishaha.",
+    "In ay wanaagsan tahay in salaadda safarka la fududeeyo, oo la tixgeliyo xaalka musaafiriinta, xitaa haddii imaamku jecel yahay inuu dheereeyo.",
+    "Mustaxabnimada in codka lagu qurxiyo akhriska, waxaana ka mid ah akhriska salaadda; waayo wuxuu keenaa khushuuc iyo joogitaan qalbi.",
+    "Kor u qaadista codka akhriska salaadda Cishaha."
+   ],
+   "backSentences": [
+    "The permissibility of reciting the short suras of the Mufassal in the Isha prayer.",
+    "That it is better to lighten the prayer on a journey and to consider the state of the travellers, even if the imam wishes to lengthen.",
+    "The recommendation of beautifying the voice in recitation, and of that is the recitation in prayer;",
+    "for it brings about humility and presence of heart.",
+    "Reciting aloud in the Isha prayer."
+   ],
+   "backTranslation": "The permissibility of reciting the short suras of the Mufassal in the Isha prayer. That it is better to lighten the prayer on a journey and to consider the state of the travellers, even if the imam wishes to lengthen. The recommendation of beautifying the voice in recitation, and of that is the recitation in prayer; for it brings about humility and presence of heart. Reciting aloud in the Isha prayer.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3180:sharh",
+   "hadith": "3180",
+   "field": "sharh",
+   "ar": "بينما كان رجل من الصحابة واقفاً في عرفة على راحلته في حجة الوداع محرمًا إذ وقع منها، فانكسرت عنقه فمات؛ فأمرهم النبي صلى الله عليه وسلم أن يغسلوه كغيره من سائر الموتى، بماء، وسدر، ويكفنوه في إزاره وردائه، اللذين أحرم بهما.\nوبما أنه محرم بالحج وآثار العبادة باقية عليه، فقد نهاهم النبي صلى الله عليه وسلم أن يُطيبوه وأن يغطوا رأسه،\nوذكر لهم الحكمة في ذلك؛ وهي أنه يبعثه الله على ما مات عليه، وهو التلبية التي هي شعار الحج.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "Intii nin ka mid ah asaxaabta uu taagnaa Carafo isagoo saaran gaadiidkiisa xajkii Wadaaca isagoo ihraaman, ayuu ka dhacay, qoortiisii way jabtay wuuna dhintay;",
+    "markaasaa Nabiga nabadgelyo iyo naxariis Allaha siiyee faray inay u maydhaan sida meydadka kale oo dhan, «بماء، وسدر، ويكفنوه» goyntiisa iyo go'iisa uu ku ihraamay.",
+    "Maadaama uu isagoo xajka u ihraamsanaa raadadka cibaadada ay weli ku sugan yihiin, Nabiga nabadgelyo iyo naxariis Allaha siiyee wuu ka reebay inay barafuun mariyaan iyo inay madaxiisa daboolaan,",
+    "Wuxuuna u sheegay xikmadda ku jirta taas;",
+    "taas oo ah in Ilaahay ku soo bixin doono wixii uu ku dhintay, oo ah talbiyadda oo ah calaamadda xajka."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Intii nin ka mid ah asaxaabta uu taagnaa Carafo isagoo saaran gaadiidkiisa xajkii Wadaaca isagoo ihraaman, ayuu ka dhacay, qoortiisii way jabtay wuuna dhintay; markaasaa Nabiga nabadgelyo iyo naxariis Allaha siiyee faray inay u maydhaan sida meydadka kale oo dhan, «بماء، وسدر، ويكفنوه» goyntiisa iyo go'iisa uu ku ihraamay.\n\nMaadaama uu isagoo xajka u ihraamsanaa raadadka cibaadada ay weli ku sugan yihiin, Nabiga nabadgelyo iyo naxariis Allaha siiyee wuu ka reebay inay barafuun mariyaan iyo inay madaxiisa daboolaan,\n\nWuxuuna u sheegay xikmadda ku jirta taas; taas oo ah in Ilaahay ku soo bixin doono wixii uu ku dhintay, oo ah talbiyadda oo ah calaamadda xajka.",
+   "backSentences": [
+    "While a man of the Companions was standing at Arafah on his mount in the Farewell Hajj, in ihram, he fell from it, and his neck broke and he died;",
+    "so the Prophet, peace and blessings of Allah be upon him, commanded them to wash him like all the other dead, «بماء، وسدر، ويكفنوه» in his lower and upper garments in which he had entered ihram.",
+    "And since he was in ihram for Hajj and the traces of the worship remained on him, the Prophet, peace and blessings of Allah be upon him, forbade them to perfume him and to cover his head,",
+    "And he mentioned to them the wisdom in that;",
+    "which is that Allah will raise him on what he died on, which is the Talbiyah, the emblem of Hajj."
+   ],
+   "backTranslation": "While a man of the Companions was standing at Arafah on his mount in the Farewell Hajj, in ihram, he fell from it, and his neck broke and he died; so the Prophet, peace and blessings of Allah be upon him, commanded them to wash him like all the other dead, «بماء، وسدر، ويكفنوه» in his lower and upper garments in which he had entered ihram. And since he was in ihram for Hajj and the traces of the worship remained on him, the Prophet, peace and blessings of Allah be upon him, forbade them to perfume him and to cover his head, And he mentioned to them the wisdom in that; which is that Allah will raise him on what he died on, which is the Talbiyah, the emblem of Hajj.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.hajj",
+    "s.ibadah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "بماء، وسدر، ويكفنوه"
+   ],
+   "keptMore": [
+    {
+     "ar": "بماء، وسدر، ويكفنوه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3180:benefits",
+   "hadith": "3180",
+   "field": "benefits",
+   "ar": [
+    "وجوب تغسيل الميت، وأنه فرض كفاية.",
+    "جواز اغتسال المحرم، كما ثبت ذلك في حديث أبي أيوب أيضًا.",
+    "الاعتناء بنظافة الميت وتنقيته، إذ أمرهم أن يجعلوا مع الماء سدراً.",
+    "أن تغير الماء بالطاهرات، لا يخرج الماء عن كونه مطهرا لغيره.",
+    "وجوب تكفين الميت، وأن الكفن مقدم على حق الغريم، والوصيِّ، والوارث.",
+    "مشروعية تكفين المحرم بثوبي إحرامه.",
+    "جواز الاقتصار في الكفن على الإزار والرداء، وبهذا يعلم أنه يكفي للميت لفافة واحدة.",
+    "تحريم الطيب على المحرم: حيًّا أو ميتًا، ذكرا أو أنثى.",
+    "مشروعية تحنيط الميت غير المحرم.",
+    "أن المحرم غير ممنوع من مباشرة الأشياء التي ليس فيها طيب: كالسِّدْرِ، والأشنان، والصابون غير المطيّب، ونحوها.",
+    "تحريم تغطية رأس الميت المحرم، والوجه للأنثى ما لم يكن بحضرة رجال أجانب عنها.",
+    "فضل من مات محرماً، وأن عمله لا ينقطع إلى يوم القيامة، حين يبعث عليه.",
+    "أن من شرع في عمل صالح -من طلب علم أو جهاد، أو غيرهما ومن نيته أن يكمله، فمات قبل ذلك- بلغت نيته الطيبة، وجرى عليه ثمرته إلى يوم القيامة.",
+    "المحرم إذا مات لا يكمل عنه بقية نسكه ولو كان فرضا.",
+    "حسن تعليم النبي -صلى الله عليه وسلم- حيث يقرن الحكم بعلته؛ ليزداد الاطمئنان إليه، ويعرف به سمو الشريعة، وموافقتها للحكمة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "Waajibnimada maydhista meydka, iyo inay tahay fardi kifaayo.",
+    "Bannaanaanta maydhashada qofka ihraamsan, sida ay taas ugu sugantay xadiiska Abuu Ayuub sidoo kale.",
+    "Daryeelka nadaafadda meydka iyo nadiifintiisa, maadaama uu faray inay biyaha la geliyaan sidir.",
+    "In biyaha oo wax daahir ah ku isbeddelaan aysan biyaha ka saarayn inay yihiin kuwo wax kale daahiriya.",
+    "Waajibnimada kafaninta meydka, iyo in kafanku ka horreeyo xaqa deyn-lahaha, wasiyka, iyo dhaxlaha.",
+    "Sharcinimada in qofka ihraamsan lagu kafaniyo labadiisa maro ee ihraamka.",
+    "Bannaanaanta in kafanka lagu soo koobo goyn iyo go', taasna waxaa lagu ogaanayaa in meydka ku filan tahay hal duub.",
+    "Xaaraantinimada barafuunka qofka ihraamsan: nool ama meyd, lab ama dhaddig.",
+    "Sharcinimada barafuun marinta meydka aan ihraamsanayn.",
+    "In qofka ihraamsan aan laga reebin taabashada waxyaabaha aan barafuun ku jirin: sida sidirta, ushnaanka, saabuunta aan udgoonayn, iyo wax la mid ah.",
+    "Xaaraantinimada daboolidda madaxa meydka ihraamsan, iyo wejiga haweeneyda inta aysan joogin rag ajnabi ah.",
+    "Fadliga qofka isagoo ihraamsan dhinta, iyo in camalkiisu aanu go'ayn ilaa Maalinta Qiyaamaha, marka lagu soo bixiyo isagoo ku sugan.",
+    "In qofkii bilaaba camal wanaagsan -sida raadinta cilmi ama jihaad, ama wax kale, isagoo niyaysan inuu dhammaystiro, kadibna ka hor intaanu dhammayn dhinto- niyaddiisa wanaagsani ay gaarto, midhihiisuna ay u socdaan ilaa Maalinta Qiyaamaha.",
+    "Qofka ihraamsan haddii uu dhinto looma dhammaystiro inta ka hartay manaasikiisa, xitaa haddii ay fardi ahayd.",
+    "Waxbaridda wanaagsan ee Nabiga nabadgelyo iyo naxariis Allaha siiyee, isagoo xukunka la socodsiiya sababtiisa;",
+    "si loogu kordho kalsoonida, oo lagu ogaado sarreynta shareecada iyo inay waafaqsan tahay xikmadda."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "text": [
+    "Waajibnimada maydhista meydka, iyo inay tahay fardi kifaayo.",
+    "Bannaanaanta maydhashada qofka ihraamsan, sida ay taas ugu sugantay xadiiska Abuu Ayuub sidoo kale.",
+    "Daryeelka nadaafadda meydka iyo nadiifintiisa, maadaama uu faray inay biyaha la geliyaan sidir.",
+    "In biyaha oo wax daahir ah ku isbeddelaan aysan biyaha ka saarayn inay yihiin kuwo wax kale daahiriya.",
+    "Waajibnimada kafaninta meydka, iyo in kafanku ka horreeyo xaqa deyn-lahaha, wasiyka, iyo dhaxlaha.",
+    "Sharcinimada in qofka ihraamsan lagu kafaniyo labadiisa maro ee ihraamka.",
+    "Bannaanaanta in kafanka lagu soo koobo goyn iyo go', taasna waxaa lagu ogaanayaa in meydka ku filan tahay hal duub.",
+    "Xaaraantinimada barafuunka qofka ihraamsan: nool ama meyd, lab ama dhaddig.",
+    "Sharcinimada barafuun marinta meydka aan ihraamsanayn.",
+    "In qofka ihraamsan aan laga reebin taabashada waxyaabaha aan barafuun ku jirin: sida sidirta, ushnaanka, saabuunta aan udgoonayn, iyo wax la mid ah.",
+    "Xaaraantinimada daboolidda madaxa meydka ihraamsan, iyo wejiga haweeneyda inta aysan joogin rag ajnabi ah.",
+    "Fadliga qofka isagoo ihraamsan dhinta, iyo in camalkiisu aanu go'ayn ilaa Maalinta Qiyaamaha, marka lagu soo bixiyo isagoo ku sugan.",
+    "In qofkii bilaaba camal wanaagsan -sida raadinta cilmi ama jihaad, ama wax kale, isagoo niyaysan inuu dhammaystiro, kadibna ka hor intaanu dhammayn dhinto- niyaddiisa wanaagsani ay gaarto, midhihiisuna ay u socdaan ilaa Maalinta Qiyaamaha.",
+    "Qofka ihraamsan haddii uu dhinto looma dhammaystiro inta ka hartay manaasikiisa, xitaa haddii ay fardi ahayd.",
+    "Waxbaridda wanaagsan ee Nabiga nabadgelyo iyo naxariis Allaha siiyee, isagoo xukunka la socodsiiya sababtiisa; si loogu kordho kalsoonida, oo lagu ogaado sarreynta shareecada iyo inay waafaqsan tahay xikmadda."
+   ],
+   "backSentences": [
+    "The obligation of washing the dead, and that it is a communal obligation.",
+    "The permissibility of the muhrim washing himself, as it is also established in the hadith of Abu Ayyub.",
+    "Care for the cleanliness and purification of the dead, since he commanded them to put lote-tree leaves with the water.",
+    "That the change of water by pure things does not take the water out of being purifying for other things.",
+    "The obligation of shrouding the dead, and that the shroud comes before the right of the creditor, the executor and the heir.",
+    "The legitimacy of shrouding the muhrim in his two garments of ihram.",
+    "The permissibility of limiting the shroud to the lower and upper garment, and by this it is known that one wrapping is enough for the dead.",
+    "The prohibition of perfume for the muhrim, alive or dead, male or female.",
+    "The legitimacy of perfuming the dead who is not in ihram.",
+    "That the muhrim is not forbidden from touching things in which there is no perfume, such as lote-tree leaves, potash, unscented soap and the like.",
+    "The prohibition of covering the head of the dead muhrim, and the face for the woman, as long as she is not in the presence of men who are strangers to her.",
+    "The merit of one who dies in ihram, and that his deed is not cut off until the Day of Resurrection, when he is raised upon it.",
+    "That whoever starts a righteous deed - seeking knowledge or jihad or other than these, intending to complete it, and dies before that - his good intention reaches its goal, and its fruit continues for him until the Day of Resurrection.",
+    "The muhrim, if he dies, does not have the rest of his rites completed for him, even if it was obligatory.",
+    "The good teaching of the Prophet, peace and blessings of Allah be upon him, as he joins the ruling with its reason;",
+    "so that reassurance in it increases, and by it the loftiness of the Shariah and its agreement with wisdom are known."
+   ],
+   "backTranslation": "The obligation of washing the dead, and that it is a communal obligation. The permissibility of the muhrim washing himself, as it is also established in the hadith of Abu Ayyub. Care for the cleanliness and purification of the dead, since he commanded them to put lote-tree leaves with the water. That the change of water by pure things does not take the water out of being purifying for other things. The obligation of shrouding the dead, and that the shroud comes before the right of the creditor, the executor and the heir. The legitimacy of shrouding the muhrim in his two garments of ihram. The permissibility of limiting the shroud to the lower and upper garment, and by this it is known that one wrapping is enough for the dead. The prohibition of perfume for the muhrim, alive or dead, male or female. The legitimacy of perfuming the dead who is not in ihram. That the muhrim is not forbidden from touching things in which there is no perfume, such as lote-tree leaves, potash, unscented soap and the like. The prohibition of covering the head of the dead muhrim, and the face for the woman, as long as she is not in the presence of men who are strangers to her. The merit of one who dies in ihram, and that his deed is not cut off until the Day of Resurrection, when he is raised upon it. That whoever starts a righteous deed - seeking knowledge or jihad or other than these, intending to complete it, and dies before that - his good intention reaches its goal, and its fruit continues for him until the Day of Resurrection. The muhrim, if he dies, does not have the rest of his rites completed for him, even if it was obligatory. The good teaching of the Prophet, peace and blessings of Allah be upon him, as he joins the ruling with its reason; so that reassurance in it increases, and by it the loftiness of the Shariah and its agreement with wisdom are known.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3184:sharh",
+   "hadith": "3184",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم في الحديث أنه اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ، وذلك لأن الفقراء ليس عندهم ما يطغيهم، فهم متمسكنون خاضعون، ولهذا من تأمل الآيات؛ وجد أن الذين يكذبون الرسل هم الملأ الأشراف والأغنياء، وأن المستضعفين هم الذين يتبعون الرسل، فلهذا كانوا أكثر أهل الجنة.\nوالحديث لا يوجب فضل كل فقير على كل غني، وإنما معناه الفقراء في الجنة أكثر من الأغنياء فأخبر عن ذلك، وليس الفقر أدخلهم الجنة، وإن كان خفف من حسابهم، إنما دخلوا بصلاحهم معه، فالفقير إذا لم يكن صالحاً لا يفضل.\nكما أخبر صلى الله عليه وسلم أنه اطَّلَع في النار فرأى أكثرَ أهلِها النساء؛ وذلك لقيامهن بعادات سيئة تغلب على طباعهن، وتتعلق بهن، من ذلك كُفران العشير وكثرة اللعن.\nفالواجب عليهن أن يحافظن على أمر الدين ليسلمن من النار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3184",
+   "sentences": [
+    "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu xadiiska ku sheegayaa inuu «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ», taasna waxaa sabab u ah in faqiirradu aysan haysan wax ka dhiga kuwo xadgudba, sidaas darteed waa kuwo is-hoosaysiiya oo khushuucsan, sidaas darteedna qofkii ka fikira aayadaha",
+    "wuxuu ogaanayaa in kuwa beeniya rusushu ay yihiin madaxda, sharafta iyo hodmada, iyo in kuwa daciifka ah ay yihiin kuwa raaca rusushu, sidaas darteed waxay noqdeen inta ugu badan ee ehlu Janada.",
+    "Xadiiskuna ma waajibinayo in faqiir kasta uu ka fadli badan yahay hodan kasta, balse macnihiisu waa in faqiirrada Janada ku jira ay ka badan yihiin hodmada, markaasuu taas ka warramay; mana aha faqriga waxa geliyay Janada, xitaa haddii uu xisaabtooda fududeeyay, waxay ku galeen oo keliya wanaaggooda oo la socda, faqiirka haddii uusan wanaagsanayn lama fadilo.",
+    "Sidoo kale wuxuu nabadgelyo iyo naxariis Allaha siiyee ka warramay inuu «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»;",
+    "taasna waxaa sabab u ah inay ku dhaqmaan caadooyin xun oo ka adkaada dabeecadahooda oo ku dhegga, waxaana ka mid ah abaal-dhaca ninkeeda iyo habaarka badan.",
+    "Sidaas darteed waxaa waajib ku ah inay ilaaliyaan arrinta diinta si ay naarta uga badbaadaan."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "text": "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu xadiiska ku sheegayaa inuu «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ», taasna waxaa sabab u ah in faqiirradu aysan haysan wax ka dhiga kuwo xadgudba, sidaas darteed waa kuwo is-hoosaysiiya oo khushuucsan, sidaas darteedna qofkii ka fikira aayadaha wuxuu ogaanayaa in kuwa beeniya rusushu ay yihiin madaxda, sharafta iyo hodmada, iyo in kuwa daciifka ah ay yihiin kuwa raaca rusushu, sidaas darteed waxay noqdeen inta ugu badan ee ehlu Janada.\n\nXadiiskuna ma waajibinayo in faqiir kasta uu ka fadli badan yahay hodan kasta, balse macnihiisu waa in faqiirrada Janada ku jira ay ka badan yihiin hodmada, markaasuu taas ka warramay; mana aha faqriga waxa geliyay Janada, xitaa haddii uu xisaabtooda fududeeyay, waxay ku galeen oo keliya wanaaggooda oo la socda, faqiirka haddii uusan wanaagsanayn lama fadilo.\n\nSidoo kale wuxuu nabadgelyo iyo naxariis Allaha siiyee ka warramay inuu «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»; taasna waxaa sabab u ah inay ku dhaqmaan caadooyin xun oo ka adkaada dabeecadahooda oo ku dhegga, waxaana ka mid ah abaal-dhaca ninkeeda iyo habaarka badan.\n\nSidaas darteed waxaa waajib ku ah inay ilaaliyaan arrinta diinta si ay naarta uga badbaadaan.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells in the hadith that he «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ», and that is because the poor have nothing that makes them transgress, so they are humble and submissive; and for this, whoever reflects on the ayat",
+    "finds that those who deny the messengers are the chiefs, the nobles and the rich, and that the weak are those who follow the messengers, and for this they were most of the people of Paradise.",
+    "And the hadith does not make every poor person better than every rich person; its meaning is only that the poor in Paradise are more than the rich, so he told of that; and it is not poverty that brought them into Paradise, even if it lightened their reckoning; they entered only by their righteousness with it, so the poor person, if he is not righteous, is not preferred.",
+    "As he, peace and blessings of Allah be upon him, told that he «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»;",
+    "and that is because of their keeping to bad habits that overcome their natures and cling to them, among them ingratitude to the husband and much cursing.",
+    "So it is obligatory on them to guard the matter of the religion so that they may be safe from the Fire."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells in the hadith that he «اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ», and that is because the poor have nothing that makes them transgress, so they are humble and submissive; and for this, whoever reflects on the ayat finds that those who deny the messengers are the chiefs, the nobles and the rich, and that the weak are those who follow the messengers, and for this they were most of the people of Paradise. And the hadith does not make every poor person better than every rich person; its meaning is only that the poor in Paradise are more than the rich, so he told of that; and it is not poverty that brought them into Paradise, even if it lightened their reckoning; they entered only by their righteousness with it, so the poor person, if he is not righteous, is not preferred. As he, peace and blessings of Allah be upon him, told that he «اطَّلَع في النار فرأى أكثرَ أهلِها النساء»; and that is because of their keeping to bad habits that overcome their natures and cling to them, among them ingratitude to the husband and much cursing. So it is obligatory on them to guard the matter of the religion so that they may be safe from the Fire.",
+   "glossaryTerms": [
+    "s.jannah",
+    "s.nabi",
+    "s.nar",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ",
+    "اطَّلَع في النار فرأى أكثرَ أهلِها النساء"
+   ],
+   "keptMore": [
+    {
+     "ar": "اطَّلَع في الجنة فرأى أكثرَ أهلِها الفقراءَ",
+     "why": "sentence"
+    },
+    {
+     "ar": "اطَّلَع في النار فرأى أكثرَ أهلِها النساء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3184:benefits",
+   "hadith": "3184",
+   "field": "benefits",
+   "ar": [
+    "أن الفقراء في الجنة أكثر من الأغنياء, والفقير لم يدخل الجنة بسبب فقره, وإنما دخلها بعمله الصالح.",
+    "التحريض على ترك التوسع في الدنيا والاستزادة من متاعها.",
+    "تحريض النساء على المحافظة على أمر الدين ليسلمن من النار, والإخبار بأنهن أكثر أهل النار.",
+    "أن الجنة والنار مخلوقتان موجودتان.",
+    "أن من أساليب الدعوة: الترهيب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3184",
+   "sentences": [
+    "In faqiirrada Janada ku jira ay ka badan yihiin hodmada, faqiirkuna Janada uma galin faqrigiisa darteed, balse wuxuu ku galay camalkiisa wanaagsan.",
+    "Ku dhiirrigelinta ka tagista ballaarsiga aduunka iyo ka kordhinta raaxadiisa.",
+    "Ku dhiirrigelinta haweenka inay ilaaliyaan arrinta diinta si ay naarta uga badbaadaan, iyo ka warramidda inay yihiin inta ugu badan ee ehlu naarta.",
+    "In Janada iyo naartu ay yihiin kuwo la abuuray oo jira.",
+    "In qaababka dacwada waxaa ka mid ah: cabsi gelinta."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "In faqiirrada Janada ku jira ay ka badan yihiin hodmada, faqiirkuna Janada uma galin faqrigiisa darteed, balse wuxuu ku galay camalkiisa wanaagsan.",
+    "Ku dhiirrigelinta ka tagista ballaarsiga aduunka iyo ka kordhinta raaxadiisa.",
+    "Ku dhiirrigelinta haweenka inay ilaaliyaan arrinta diinta si ay naarta uga badbaadaan, iyo ka warramidda inay yihiin inta ugu badan ee ehlu naarta.",
+    "In Janada iyo naartu ay yihiin kuwo la abuuray oo jira.",
+    "In qaababka dacwada waxaa ka mid ah: cabsi gelinta."
+   ],
+   "backSentences": [
+    "That the poor in Paradise are more than the rich, and the poor person did not enter Paradise because of his poverty, but entered it by his righteous deed.",
+    "Urging to leave expanding in this world and seeking more of its enjoyment.",
+    "Urging women to guard the matter of the religion so that they may be safe from the Fire, and telling that they are most of the people of the Fire.",
+    "That Paradise and the Fire are created and exist.",
+    "That among the methods of the call is warning."
+   ],
+   "backTranslation": "That the poor in Paradise are more than the rich, and the poor person did not enter Paradise because of his poverty, but entered it by his righteous deed. Urging to leave expanding in this world and seeking more of its enjoyment. Urging women to guard the matter of the religion so that they may be safe from the Fire, and telling that they are most of the people of the Fire. That Paradise and the Fire are created and exist. That among the methods of the call is warning.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.jannah",
+    "s.nar"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
