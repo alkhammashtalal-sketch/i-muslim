@@ -7548,6 +7548,448 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3185:benefits",
+   "hadith": "3185",
+   "field": "benefits",
+   "ar": [
+    "هذه الأركان للصلاة، لا تسقط لا سهوًا ولا جهلًا، بدليل أمر المصلي بالإعادة، ولم يَكتفِ النبي عليه الصلاة والسلام بتعليمه.",
+    "الطمأنينة ركن من أركان الصلاة.",
+    "قال النووي: وفيه أن من أخلَّ ببعض واجبات الصلاة لا تصح صلاته.",
+    "قال النووي: وفيه الرفق بالمتعلم والجاهل وملاطفته، وإيضاح المسألة له وتلخيص المقاصد، والاقتصار في حقه على المهم دون المكملات التي لا يحتمل حاله حفظها والقيام بها.",
+    "قال النووي: وفيه أن المفتي إذا سئل عن شيء وكان هناك شيء آخر يحتاج إليه السائل ولم يسأله عنه يستحب له أن يذكره له، ويكون هذا من النصيحة لا من الكلام فيما لا يعني.",
+    "فضيلة الاعتراف بالتقصير لقوله: \"لا أحسن غيره فعلمني\".",
+    "قال ابن حجر: وفيه الأمر بالمعروف والنهي عن المنكر، وطلب المتعلم من العالم أن يعلمه.",
+    "استحباب السلام عند اللقاء، ووجوب رده، وأنه يستحب تكراره إذا تكرر اللقاء وإنْ قرُب العهد، وأنه يجب رده في كل مرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3185",
+   "sentences": [
+    "Kuwani waa rukunnada salaadda, kama dhacaan hilmaan iyo jahli midna, waxaana caddayn u ah in tukadaha lagu amray inuu ku celiyo, Nabiguna nabadgelyo iyo naxariis Allaha siiyee kuma ekaan barashadiisa oo keliya.",
+    "Xasilloonidu waa rukun ka mid ah rukunnada salaadda.",
+    "An-Nawawi wuxuu yiri: Waxaa ku jira in qofkii ka dhimma qaar ka mid ah waajibaadka salaadda aysan salaaddiisu saxsanayn.",
+    "An-Nawawi wuxuu yiri: Waxaa ku jira u naxariisashada bartaha iyo jaahilka iyo u debecsanaantiisa, u caddaynta arrinta iyo soo koobidda ujeeddooyinka, iyo in xaqiisa lagu ekaado waxa muhiimka ah oo aan la raacin dhammaystirayaasha uusan xaalkiisu qaadi karin xifdintooda iyo fulintooda.",
+    "An-Nawawi wuxuu yiri: Waxaa ku jira in muftiga haddii wax la weydiiyo, oo ay jirto wax kale oo uu weydiiyuhu u baahan yahay oo uusan weydiin, ay mustaxab u tahay inuu u sheego, taasina waa naseexo ee ma aha ka hadalka wax aan quseyn.",
+    "Fadliga qirashada gaabiska, hadalkiisa darteed: «لا أحسن غيره فعلمني».",
+    "Ibnu Xajar wuxuu yiri: Waxaa ku jira amarka wanaagga iyo ka reebista xumaanta, iyo in bartuhu ka codsado caalimka inuu wax baro.",
+    "Mustaxabnimada salaanta marka la kulmo, waajibnimada ka jawaabisteeda, iyo inay mustaxab tahay in lagu celceliyo haddii kulanku soo noqnoqdo xitaa haddii waqtigu dhow yahay, iyo inay waajib tahay ka jawaabisteeda mar kasta."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Kuwani waa rukunnada salaadda, kama dhacaan hilmaan iyo jahli midna, waxaana caddayn u ah in tukadaha lagu amray inuu ku celiyo, Nabiguna nabadgelyo iyo naxariis Allaha siiyee kuma ekaan barashadiisa oo keliya.",
+    "Xasilloonidu waa rukun ka mid ah rukunnada salaadda.",
+    "An-Nawawi wuxuu yiri: Waxaa ku jira in qofkii ka dhimma qaar ka mid ah waajibaadka salaadda aysan salaaddiisu saxsanayn.",
+    "An-Nawawi wuxuu yiri: Waxaa ku jira u naxariisashada bartaha iyo jaahilka iyo u debecsanaantiisa, u caddaynta arrinta iyo soo koobidda ujeeddooyinka, iyo in xaqiisa lagu ekaado waxa muhiimka ah oo aan la raacin dhammaystirayaasha uusan xaalkiisu qaadi karin xifdintooda iyo fulintooda.",
+    "An-Nawawi wuxuu yiri: Waxaa ku jira in muftiga haddii wax la weydiiyo, oo ay jirto wax kale oo uu weydiiyuhu u baahan yahay oo uusan weydiin, ay mustaxab u tahay inuu u sheego, taasina waa naseexo ee ma aha ka hadalka wax aan quseyn.",
+    "Fadliga qirashada gaabiska, hadalkiisa darteed: «لا أحسن غيره فعلمني».",
+    "Ibnu Xajar wuxuu yiri: Waxaa ku jira amarka wanaagga iyo ka reebista xumaanta, iyo in bartuhu ka codsado caalimka inuu wax baro.",
+    "Mustaxabnimada salaanta marka la kulmo, waajibnimada ka jawaabisteeda, iyo inay mustaxab tahay in lagu celceliyo haddii kulanku soo noqnoqdo xitaa haddii waqtigu dhow yahay, iyo inay waajib tahay ka jawaabisteeda mar kasta."
+   ],
+   "backSentences": [
+    "These are pillars of the prayer; they do not fall away by forgetfulness or ignorance, as shown by the command to the one praying to repeat it, and the Prophet, peace and blessings be upon him, did not suffice with teaching him.",
+    "Tranquillity is one of the pillars of the prayer.",
+    "An-Nawawi said: In it is that whoever omits some of the obligatory parts of the prayer, his prayer is not valid.",
+    "An-Nawawi said: In it is gentleness with the learner and the ignorant and kindness to him, making the matter clear to him and summing up the aims, and limiting, in his case, to what is important, without the complements that his state cannot bear to memorise and carry out.",
+    "An-Nawawi said: In it is that the mufti, if asked about something while there is something else the questioner needs and did not ask about, is recommended to mention it to him, and this is sincere advice, not speaking about what does not concern him.",
+    "The merit of admitting shortcoming, because of his saying: «لا أحسن غيره فعلمني».",
+    "Ibn Hajar said: In it is enjoining good and forbidding evil, and the learner asking the scholar to teach him.",
+    "The recommendation of the greeting of peace on meeting, the obligation of returning it, that it is recommended to repeat it if the meeting is repeated even if the time between is short, and that returning it is obligatory each time."
+   ],
+   "backTranslation": "These are pillars of the prayer; they do not fall away by forgetfulness or ignorance, as shown by the command to the one praying to repeat it, and the Prophet, peace and blessings be upon him, did not suffice with teaching him. Tranquillity is one of the pillars of the prayer. An-Nawawi said: In it is that whoever omits some of the obligatory parts of the prayer, his prayer is not valid. An-Nawawi said: In it is gentleness with the learner and the ignorant and kindness to him, making the matter clear to him and summing up the aims, and limiting, in his case, to what is important, without the complements that his state cannot bear to memorise and carry out. An-Nawawi said: In it is that the mufti, if asked about something while there is something else the questioner needs and did not ask about, is recommended to mention it to him, and this is sincere advice, not speaking about what does not concern him. The merit of admitting shortcoming, because of his saying: «لا أحسن غيره فعلمني». Ibn Hajar said: In it is enjoining good and forbidding evil, and the learner asking the scholar to teach him. The recommendation of the greeting of peace on meeting, the obligation of returning it, that it is recommended to repeat it if the meeting is repeated even if the time between is short, and that returning it is obligatory each time.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.salah"
+   ],
+   "keptArabic": [
+    "لا أحسن غيره فعلمني"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3219:sharh",
+   "hadith": "3219",
+   "field": "sharh",
+   "ar": "أخبر النبي صلى الله عليه وسلم أن دعاء المسلم لأخيه المسلم في غيبة المدعو له مستجابة؛ لأنه أبلغ في الإخلاص، وأن عند رأس الداعي ملك موكل، كلما دعا لأخيه بخير، قال الملك الموكل به: آمين ولك بمثل ما دعوت.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3219",
+   "sentences": [
+    "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in ducada muslimku u baryo walaalkiis muslimka ah isagoo uusan joogin qofka loo baryayo ay tahay mid la aqbalo;",
+    "maxaa yeelay waxay ku dhow dahay daacadnimada, iyo in madaxa qofka baryaya ay joogto «ملك موكل، كلما دعا لأخيه بخير، قال الملك الموكل به: آمين ولك بمثل» waxa aad baryootantay."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in ducada muslimku u baryo walaalkiis muslimka ah isagoo uusan joogin qofka loo baryayo ay tahay mid la aqbalo; maxaa yeelay waxay ku dhow dahay daacadnimada, iyo in madaxa qofka baryaya ay joogto «ملك موكل، كلما دعا لأخيه بخير، قال الملك الموكل به: آمين ولك بمثل» waxa aad baryootantay.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that the supplication of a Muslim for his Muslim brother in the absence of the one supplicated for is answered;",
+    "for it is more complete in sincerity, and that at the head of the one supplicating is «ملك موكل، كلما دعا لأخيه بخير، قال الملك الموكل به: آمين ولك بمثل» what you supplicated for."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that the supplication of a Muslim for his Muslim brother in the absence of the one supplicated for is answered; for it is more complete in sincerity, and that at the head of the one supplicating is «ملك موكل، كلما دعا لأخيه بخير، قال الملك الموكل به: آمين ولك بمثل» what you supplicated for.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ملك موكل، كلما دعا لأخيه بخير، قال الملك الموكل به: آمين ولك بمثل"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3219:benefits",
+   "hadith": "3219",
+   "field": "benefits",
+   "ar": [
+    "الحث على إحسان المؤمنين بعضهم إلى بعض ولو بالدعاء.",
+    "الدعاء بظهر الغيب يدل دلالة واضحة على صدق الإيمان والأخوة.",
+    "تقييد الدعوة بالغيب؛ لأن ذلك أبلغ في الإخلاص وحضور القلب.",
+    "من أسباب الإجابة أن يدعو المسلم لأخيه في الغيب.",
+    "قال النووي: فضل الدعاء لأخيه المسلم بظهر الغيب، ولو دعا لجماعة من المسلمين حصلت هذه الفضيلة، ولو دعا لجملة المسلمين فالظاهر حصولها أيضًا، وكان بعض السلف إذا أراد أن يدعو لنفسه يدعو لأخيه المسلم بتلك الدعوة؛ لأنها تستجاب، ويحصل له مثلها.",
+    "بيان بعض أعمال الملائكة، وأن منهم من وكله الله لهذا العمل."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3219",
+   "sentences": [
+    "Ku dhiirrigelinta muuminiinta inay midba midka kale u wanaag falo, xitaa haddii ay tahay ducada.",
+    "Ducada qofka maqan loo baryo waxay si cad u tilmaamaysaa run ahaanshaha iimaanka iyo walaaltinimada.",
+    "In ducada lagu xiro maqnaanshaha;",
+    "waayo taasi waxay ku dhow dahay daacadnimada iyo joogitaanka qalbiga.",
+    "Waxaa ka mid ah sababaha aqbalaadda in muslimku u baryo walaalkiis isagoo maqan.",
+    "An-Nawawi wuxuu yiri: fadliga ducada walaalkaa muslimka ah loogu baryo isagoo maqan, haddii uu u baryo koox muslimiin ah fadligan waa la helayaa, haddii uu u baryo muslimiinta oo dhanna waxa muuqda waa in la helayo sidoo kale, qaar ka mid ah salafkuna markay doonayeen inay naftooda u baryaan waxay walaalkood muslimka ah ugu baryi jireen ducadaas;",
+    "waayo waa la aqbalaa, wuxuuna helayaa wax la mid ah.",
+    "Caddaynta qaar ka mid ah camallada malaa'igta, iyo in qaarkood Ilaahay u wakiishay camalkan."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7
+   ],
+   "text": [
+    "Ku dhiirrigelinta muuminiinta inay midba midka kale u wanaag falo, xitaa haddii ay tahay ducada.",
+    "Ducada qofka maqan loo baryo waxay si cad u tilmaamaysaa run ahaanshaha iimaanka iyo walaaltinimada.",
+    "In ducada lagu xiro maqnaanshaha; waayo taasi waxay ku dhow dahay daacadnimada iyo joogitaanka qalbiga.",
+    "Waxaa ka mid ah sababaha aqbalaadda in muslimku u baryo walaalkiis isagoo maqan.",
+    "An-Nawawi wuxuu yiri: fadliga ducada walaalkaa muslimka ah loogu baryo isagoo maqan, haddii uu u baryo koox muslimiin ah fadligan waa la helayaa, haddii uu u baryo muslimiinta oo dhanna waxa muuqda waa in la helayo sidoo kale, qaar ka mid ah salafkuna markay doonayeen inay naftooda u baryaan waxay walaalkood muslimka ah ugu baryi jireen ducadaas; waayo waa la aqbalaa, wuxuuna helayaa wax la mid ah.",
+    "Caddaynta qaar ka mid ah camallada malaa'igta, iyo in qaarkood Ilaahay u wakiishay camalkan."
+   ],
+   "backSentences": [
+    "Encouragement for the believers to do good to one another, even if by supplication.",
+    "Supplication in absence shows clearly the truthfulness of faith and brotherhood.",
+    "Restricting the supplication to absence;",
+    "because that is more complete in sincerity and presence of heart.",
+    "Among the causes of an answer is that the Muslim supplicates for his brother in his absence.",
+    "An-Nawawi said: the merit of supplicating for one's Muslim brother in his absence; and if he supplicates for a group of Muslims this merit is attained, and if he supplicates for the Muslims as a whole, it appears that it is attained too; and some of the predecessors, when they wanted to supplicate for themselves, would supplicate for their Muslim brother with that supplication;",
+    "because it is answered, and he gets the like of it.",
+    "A statement of some of the works of the angels, and that among them is one whom Allah has entrusted with this work."
+   ],
+   "backTranslation": "Encouragement for the believers to do good to one another, even if by supplication. Supplication in absence shows clearly the truthfulness of faith and brotherhood. Restricting the supplication to absence; because that is more complete in sincerity and presence of heart. Among the causes of an answer is that the Muslim supplicates for his brother in his absence. An-Nawawi said: the merit of supplicating for one's Muslim brother in his absence; and if he supplicates for a group of Muslims this merit is attained, and if he supplicates for the Muslims as a whole, it appears that it is attained too; and some of the predecessors, when they wanted to supplicate for themselves, would supplicate for their Muslim brother with that supplication; because it is answered, and he gets the like of it. A statement of some of the works of the angels, and that among them is one whom Allah has entrusted with this work.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.iman",
+    "s.malaikah",
+    "s.mumin",
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3227:sharh",
+   "hadith": "3227",
+   "field": "sharh",
+   "ar": "كان أنس رضي الله عنه يقول إني سأجتهد فلا أقَصر أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا، لتقتدوا به، فتصلوا مثله.\nقال ثابت البناني: فكان أنس يصنع شيئا من تمام الصلاة وحسنها، لا أراكم تصنعون مثله،كان يطيل القيَام بعد الركوع، والجلوس بعد السجود، فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل -من طول قيامه- قد نَسيَ أنه في القيام الذي بين الركوع والسجود، وإذا رفع رأسه من السجدة مكث حتى يقول القائل -من طول جلوسه-: قد نسي أيضا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3227",
+   "sentences": [
+    "Anas, Allaha ka raali ahaade, wuxuu oran jiray: Waan dadaali doonaa oo kama gaabin doono «أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا», si aad ugu dayataan oo aad u tukataan sidiisa.",
+    "Thaabit Al-Bunaani wuxuu yiri: «فكان أنس يصنع شيئا» oo ka mid ah dhammaystirka salaadda iyo wanaaggeeda, «لا أراكم تصنعون» wax la mid ah, wuxuu dheerayn jiray istaagga rukuucda kadib, iyo fadhiga sujuudda kadib; «فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل» -dheeraanta istaaggiisa darteed- wuu hilmaamay inuu ku jiro istaagga u dhexeeya rukuucda iyo sujuudda, «وإذا رفع رأسه من السجدة مكث حتى يقول القائل» -dheeraanta fadhigiisa darteed-: wuu hilmaamay sidoo kale."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Anas, Allaha ka raali ahaade, wuxuu oran jiray: Waan dadaali doonaa oo kama gaabin doono «أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا», si aad ugu dayataan oo aad u tukataan sidiisa.\n\nThaabit Al-Bunaani wuxuu yiri: «فكان أنس يصنع شيئا» oo ka mid ah dhammaystirka salaadda iyo wanaaggeeda, «لا أراكم تصنعون» wax la mid ah, wuxuu dheerayn jiray istaagga rukuucda kadib, iyo fadhiga sujuudda kadib; «فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل» -dheeraanta istaaggiisa darteed- wuu hilmaamay inuu ku jiro istaagga u dhexeeya rukuucda iyo sujuudda, «وإذا رفع رأسه من السجدة مكث حتى يقول القائل» -dheeraanta fadhigiisa darteed-: wuu hilmaamay sidoo kale.",
+   "backSentences": [
+    "Anas, may Allah be pleased with him, used to say: I will strive and not fall short «أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا», so that you follow him and pray like him.",
+    "Thabit al-Bunani said: «فكان أنس يصنع شيئا» of the completeness and excellence of the prayer, «لا أراكم تصنعون» the like of it; he used to lengthen the standing after the bowing and the sitting after the prostration; «فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل» -from the length of his standing- he has forgotten that he is in the standing between the bowing and the prostration, «وإذا رفع رأسه من السجدة مكث حتى يقول القائل» -from the length of his sitting-: he has forgotten too."
+   ],
+   "backTranslation": "Anas, may Allah be pleased with him, used to say: I will strive and not fall short «أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا», so that you follow him and pray like him. Thabit al-Bunani said: «فكان أنس يصنع شيئا» of the completeness and excellence of the prayer, «لا أراكم تصنعون» the like of it; he used to lengthen the standing after the bowing and the sitting after the prostration; «فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل» -from the length of his standing- he has forgotten that he is in the standing between the bowing and the prostration, «وإذا رفع رأسه من السجدة مكث حتى يقول القائل» -from the length of his sitting-: he has forgotten too.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.ruku",
+    "s.salah",
+    "s.sujud"
+   ],
+   "keptArabic": [
+    "أن أصلي بكم كما كان رسول الله صلى الله عليه وسلم يصلى بنا",
+    "فكان أنس يصنع شيئا",
+    "لا أراكم تصنعون",
+    "فكان إذا رفع رأسه من الركوع انتصب قائما حتى يقول القائل",
+    "وإذا رفع رأسه من السجدة مكث حتى يقول القائل"
+   ],
+   "keptMore": [
+    {
+     "ar": "فكان أنس يصنع شيئا",
+     "why": "speech"
+    },
+    {
+     "ar": "لا أراكم تصنعون",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3227:benefits",
+   "hadith": "3227",
+   "field": "benefits",
+   "ar": [
+    "مشروعية تطويل القيام بعد الركوع، وتطويل الجلوس بعد السجود، وأنه فعل النبي -صلى الله عليه وسلم-.",
+    "حرص الصحابة على التمسك بالسنة، وحث الناس عليها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3227",
+   "sentences": [
+    "Sharcinimada dheereynta istaagga rukuucda kadib, iyo dheereynta fadhiga sujuudda kadib, iyo inay tahay ficilka Nabiga nabadgelyo iyo naxariis Allaha siiyee.",
+    "Dadaalka asaxaabta ee ku dhegganaanta Sunada, iyo ku boorrinta dadka."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Sharcinimada dheereynta istaagga rukuucda kadib, iyo dheereynta fadhiga sujuudda kadib, iyo inay tahay ficilka Nabiga nabadgelyo iyo naxariis Allaha siiyee.",
+    "Dadaalka asaxaabta ee ku dhegganaanta Sunada, iyo ku boorrinta dadka."
+   ],
+   "backSentences": [
+    "The legitimacy of lengthening the standing after the bowing and lengthening the sitting after the prostration, and that it is the practice of the Prophet, peace and blessings of Allah be upon him.",
+    "The Companions' eagerness to hold to the Sunnah and to urge people to it."
+   ],
+   "backTranslation": "The legitimacy of lengthening the standing after the bowing and lengthening the sitting after the prostration, and that it is the practice of the Prophet, peace and blessings of Allah be upon him. The Companions' eagerness to hold to the Sunnah and to urge people to it.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ruku",
+    "s.sahabah",
+    "s.saw",
+    "s.sujud",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3229:sharh",
+   "hadith": "3229",
+   "field": "sharh",
+   "ar": "لهذا البيت الشريف تعظيم وتكريم؛ فهو رمز لعبادة الله والخضوع والخشوع بين يديه، فكان له في الصدور مهابة، وفِى القلوب إجلال، وتعلق، ومودة.\nولذا أمر النبي صلى الله عليه وسلم الحاج قبل السفر أن يكون آخر عهده به، وهذا الطواف الأخير هو طواف الوداع، إلا المرأة الحائض؛ فلكونها تلوث المسجد بدخولها سقط عنها الطواف بلا فداء، وهذا النص في الحج فلا يتناول العمرة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3229",
+   "sentences": [
+    "Baytkan sharafta leh wuxuu leeyahay weyneyn iyo karaamayn;",
+    "waayo waa astaanta cibaadada Ilaahay iyo is-hoosaysiinta iyo khushuuca hortiisa, sidaas darteed wuxuu laabaha ku leeyahay haybad, qalbiyadana weyneyn, ku xirnaan, iyo jacayl.",
+    "Sidaas darteed Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu xujeyda ku amray safarka ka hor «أن يكون آخر عهده به», dawaafkan ugu dambeeyana waa dawaafka sagootinta, marka laga reebo haweeneyda xayska qabta;",
+    "waayo maadaama ay masjidka ku wasakhaynayso galitaankeeda, dawaafku wuu ka dhacay iyadoo aan fidyo lahayn, nasskanina wuxuu ku saabsan yahay xajka ee ma koobo cumrada."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "Baytkan sharafta leh wuxuu leeyahay weyneyn iyo karaamayn; waayo waa astaanta cibaadada Ilaahay iyo is-hoosaysiinta iyo khushuuca hortiisa, sidaas darteed wuxuu laabaha ku leeyahay haybad, qalbiyadana weyneyn, ku xirnaan, iyo jacayl.\n\nSidaas darteed Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu xujeyda ku amray safarka ka hor «أن يكون آخر عهده به», dawaafkan ugu dambeeyana waa dawaafka sagootinta, marka laga reebo haweeneyda xayska qabta; waayo maadaama ay masjidka ku wasakhaynayso galitaankeeda, dawaafku wuu ka dhacay iyadoo aan fidyo lahayn, nasskanina wuxuu ku saabsan yahay xajka ee ma koobo cumrada.",
+   "backSentences": [
+    "This noble House has veneration and honour;",
+    "for it is a symbol of the worship of Allah and of submission and humility before Him, so it has awe in the breasts, and reverence, attachment and love in the hearts.",
+    "And so the Prophet, peace and blessings of Allah be upon him, commanded the pilgrim, before travelling, «أن يكون آخر عهده به», and this last circling is the farewell circling, except the menstruating woman;",
+    "for since she would soil the mosque by entering it, the circling falls from her without compensation; and this text is about Hajj, so it does not cover Umrah."
+   ],
+   "backTranslation": "This noble House has veneration and honour; for it is a symbol of the worship of Allah and of submission and humility before Him, so it has awe in the breasts, and reverence, attachment and love in the hearts. And so the Prophet, peace and blessings of Allah be upon him, commanded the pilgrim, before travelling, «أن يكون آخر عهده به», and this last circling is the farewell circling, except the menstruating woman; for since she would soil the mosque by entering it, the circling falls from her without compensation; and this text is about Hajj, so it does not cover Umrah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.hajj",
+    "s.masjid",
+    "s.nabi",
+    "s.saw",
+    "s.umrah"
+   ],
+   "keptArabic": [
+    "أن يكون آخر عهده به"
+   ],
+   "keptMore": [
+    {
+     "ar": "أن يكون آخر عهده به",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3229:benefits",
+   "hadith": "3229",
+   "field": "benefits",
+   "ar": [
+    "أن طواف الوداع يكون آخر شئون الحاج؛ لأن هذا معنى الوداع، وشراء بعض الأشياء في طريقه إلى السفر، أو انتظار الرفقة، أو نحو ذلك من التأخر اليسير لا يضر.",
+    "عظم حُرْمة الكعبة.",
+    "أن الحائض ليس عليها طواف للوداع، ولا دم بتركه.",
+    "تيسير الشريعة الإسلامية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3229",
+   "sentences": [
+    "In dawaafka sagootintu yahay arrimaha xujeyda kan ugu dambeeya;",
+    "waayo taasi waa macnaha sagootinta, iibsashada waxyaabo qaar jidkiisa safarka, ama sugidda saaxiibbada, ama wax la mid ah oo dib u dhac yar ah dhib ma leh.",
+    "Weynaanta xurmada Kacbada.",
+    "In haweeneyda xayska qabta aysan saarnayn dawaaf sagootin, iyo dhiig lagu bixiyo ka tagistiisa.",
+    "Fududaanta shareecada Islaamka."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "In dawaafka sagootintu yahay arrimaha xujeyda kan ugu dambeeya; waayo taasi waa macnaha sagootinta, iibsashada waxyaabo qaar jidkiisa safarka, ama sugidda saaxiibbada, ama wax la mid ah oo dib u dhac yar ah dhib ma leh.",
+    "Weynaanta xurmada Kacbada.",
+    "In haweeneyda xayska qabta aysan saarnayn dawaaf sagootin, iyo dhiig lagu bixiyo ka tagistiisa.",
+    "Fududaanta shareecada Islaamka."
+   ],
+   "backSentences": [
+    "That the farewell circling is the last of the pilgrim's affairs;",
+    "because this is the meaning of farewell; and buying some things on his way to travel, or waiting for companions, or the like of a slight delay, does no harm.",
+    "The great sanctity of the Ka'bah.",
+    "That the menstruating woman has no farewell circling, and no blood sacrifice for leaving it.",
+    "The ease of the Islamic Shariah."
+   ],
+   "backTranslation": "That the farewell circling is the last of the pilgrim's affairs; because this is the meaning of farewell; and buying some things on his way to travel, or waiting for companions, or the like of a slight delay, does no harm. The great sanctity of the Ka'bah. That the menstruating woman has no farewell circling, and no blood sacrifice for leaving it. The ease of the Islamic Shariah.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3230:sharh",
+   "hadith": "3230",
+   "field": "sharh",
+   "ar": "أمر الله تعالى نبيه محمدًا صلى الله عليه وسلم أن يسجد له على سبعة أعضاء، هي أشرف أعضاء البدن وأفضلها؛ ليكون ذله وعبادته لله، وقد أجملها النبي صلى الله عليه وسلم ، ثم فصلها ليكون أبلغ في حفظها وأشوق في تلقيها:\nالأولى منها: الجبهة مع الأنف.\nوالثاني والثالث: اليدان، يباشر الأرض منهما بطونهما.\nوالرابع والخامس: الركبتان.\nوالسادس والسابع: أطراف القدمين، موجهًا أصابعهما نحو القبلة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3230",
+   "sentences": [
+    "Ilaahay ee sarreeya wuxuu Nabigiisa Muxammad nabadgelyo iyo naxariis Allaha siiyee faray inuu u sujuudo toddoba xubnood, kuwaas oo ah xubnaha jidhka kuwa ugu sharafta badan uguna fadliga badan;",
+    "si is-hoosaysiintiisa iyo cibaadadiisu Ilaahay u ahaato, Nabiguna nabadgelyo iyo naxariis Allaha siiyee wuu soo koobay, kadibna wuu faahfaahiyay si ay ugu dhow ahaato xifdintooda uguna xiise badnaato qaadashadooda:",
+    "Tan koowaad: foodda iyo sanka.",
+    "Tan labaad iyo saddexaad: labada gacmood, oo calaacalahoodu dhulka taabanayaan.",
+    "Tan afraad iyo shanaad: labada jilib.",
+    "Tan lixaad iyo toddobaad: cidhifyada cagaha, iyadoo farahooda loo jeedinayo xagga qiblada."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": "Ilaahay ee sarreeya wuxuu Nabigiisa Muxammad nabadgelyo iyo naxariis Allaha siiyee faray inuu u sujuudo toddoba xubnood, kuwaas oo ah xubnaha jidhka kuwa ugu sharafta badan uguna fadliga badan; si is-hoosaysiintiisa iyo cibaadadiisu Ilaahay u ahaato, Nabiguna nabadgelyo iyo naxariis Allaha siiyee wuu soo koobay, kadibna wuu faahfaahiyay si ay ugu dhow ahaato xifdintooda uguna xiise badnaato qaadashadooda:\n\nTan koowaad: foodda iyo sanka.\n\nTan labaad iyo saddexaad: labada gacmood, oo calaacalahoodu dhulka taabanayaan.\n\nTan afraad iyo shanaad: labada jilib.\n\nTan lixaad iyo toddobaad: cidhifyada cagaha, iyadoo farahooda loo jeedinayo xagga qiblada.",
+   "backSentences": [
+    "Allah the Exalted commanded His Prophet Muhammad, peace and blessings of Allah be upon him, to prostrate to Him on seven members, which are the noblest and best members of the body;",
+    "so that his humility and worship are for Allah; and the Prophet, peace and blessings of Allah be upon him, summed them up, then detailed them, so that it is more effective in memorising them and more eager in receiving them:",
+    "The first of them: the forehead with the nose.",
+    "The second and third: the two hands, whose palms touch the ground.",
+    "The fourth and fifth: the two knees.",
+    "The sixth and seventh: the ends of the feet, with their toes directed toward the Qiblah."
+   ],
+   "backTranslation": "Allah the Exalted commanded His Prophet Muhammad, peace and blessings of Allah be upon him, to prostrate to Him on seven members, which are the noblest and best members of the body; so that his humility and worship are for Allah; and the Prophet, peace and blessings of Allah be upon him, summed them up, then detailed them, so that it is more effective in memorising them and more eager in receiving them: The first of them: the forehead with the nose. The second and third: the two hands, whose palms touch the ground. The fourth and fifth: the two knees. The sixth and seventh: the ends of the feet, with their toes directed toward the Qiblah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3230:benefits",
+   "hadith": "3230",
+   "field": "benefits",
+   "ar": [
+    "وجوب السجود على هذه الأعضاء السبعة جميعها، وفي السجود على هذه الأعضاء أداء لواجب السجود، وتعظيم لله -تعالى- وإظهار للذل والمسكنة بين يديه.",
+    "أن الأنف تابع للجبهة، وهو متمم للسجود؛ وعليه فلا تكفي الجبهة بدونه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3230",
+   "sentences": [
+    "Waajibnimada in lagu sujuudo toddobadan xubnood oo dhan, ku sujuudidda xubnahan waxaa ku jira gudashada waajibka sujuudda, weyneynta Ilaahay ee sarreeya, iyo muujinta is-hoosaysiinta iyo masaakiinnimada hortiisa.",
+    "In sanku raacsan yahay foodda, oo uu dhammaystiro sujuudda;",
+    "sidaas darteed foodda keligeed iyadoo aan isaga lahayn kuma filna."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Waajibnimada in lagu sujuudo toddobadan xubnood oo dhan, ku sujuudidda xubnahan waxaa ku jira gudashada waajibka sujuudda, weyneynta Ilaahay ee sarreeya, iyo muujinta is-hoosaysiinta iyo masaakiinnimada hortiisa.",
+    "In sanku raacsan yahay foodda, oo uu dhammaystiro sujuudda; sidaas darteed foodda keligeed iyadoo aan isaga lahayn kuma filna."
+   ],
+   "backSentences": [
+    "The obligation of prostrating on all these seven members; and prostrating on these members fulfils the obligation of prostration, magnifies Allah the Exalted, and shows humility and lowliness before Him.",
+    "That the nose follows the forehead, and it completes the prostration;",
+    "and so the forehead without it does not suffice."
+   ],
+   "backTranslation": "The obligation of prostrating on all these seven members; and prostrating on these members fulfils the obligation of prostration, magnifies Allah the Exalted, and shows humility and lowliness before Him. That the nose follows the forehead, and it completes the prostration; and so the forehead without it does not suffice.",
+   "glossaryTerms": [
+    "s.sujud",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -8044,6 +8486,10 @@
   {
    "id": "3161:sharh",
    "reason": "Sentence 3 brings, in quotation marks, the Prophet's words in the narration of Abd al-Rahman ibn Awf («إذا سمعتم به بأرض فلا تقدموا عليه، وإذا وقع بأرض وأنتم بها فلا تخرجوا فراراً منه»), which stands word for word in no HadeethEnc Arabic text in our data (the checker finds only near 5737, Usama's narration with another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3185:sharh",
+   "reason": "Sentence 8 weaves, unquoted, the Prophet's words from other narrations of this hadith into the explanation («ثم اقرأ بأم القرآن وبما شاء الله أن تقرأ», «وامدد ظهرك وتمكَّن لركوعك», «حتى ترجع العظام إلى مفاصلها»): parts of them stand in HadeethEnc 10901 (Rifa'a's narration) and «وبما شاء الله أن تقرأ» in no HadeethEnc text in our data, so they are not one run that can be kept with its number (decision 116, as 3114:benefits), and translating them would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
