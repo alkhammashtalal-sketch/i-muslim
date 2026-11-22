@@ -6434,6 +6434,429 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:2:221",
+   "ar": "ولا تتزوجوا -أيها المسلمون- المشركات عابدات الأوثان، حتى يدخلن في الإسلام. واعلموا أن امرأة مملوكة لا مال لها ولا حسب، مؤمنةً بالله، خير من امرأة مشركة، وإن أعجبتكم المشركة الحرة. ولا تُزَوِّجوا نساءكم المؤمنات -إماء أو حرائر- للمشركين حتى يؤمنوا بالله ورسوله. واعلموا أن عبدًا مؤمنًا مع فقره، خير من مشرك، وإن أعجبكم المشرك. أولئك المتصفون بالشرك رجالا ونساءً يدعون كل مَن يعاشرهم إلى ما يؤدي به إلى النار، والله سبحانه يدعو عباده إلى دينه الحق المؤدي بهم إلى الجنة ومغفرة ذنوبهم بإذنه، ويبين آياته وأحكامه للناس؛ لكي يتذكروا، فيعتبروا.",
+   "sentences": [
+    "ሙስሊሞች ሆይ፣ ጣዖታትን የሚገዙ አጋሪዎች ሴቶችን ወደ እስልምና እስኪገቡ ድረስ አታግቡ።",
+    "ገንዘብም ሆነ ክብር የሌላት፣ በአላህ ያመነች የተያዘች ሴት ከአጋሪ ሴት እንደምትበልጥ ዕወቁ፤ ነጻዋ አጋሪ ሴት ብትደንቃችሁም እንኳ።",
+    "ባሪያዎችም ሆኑ ነጻዎች ምእምናን ሴቶቻችሁን በአላህና በመልክተኛው እስኪያምኑ ድረስ ለአጋሪዎች አትዳሩ።",
+    "ምእምን ባሪያ ከድህነቱ ጋር ከአጋሪ እንደሚበልጥ ዕወቁ፤ አጋሪው ቢደንቃችሁም እንኳ።",
+    "እነዚያ ወንዶችም ሴቶችም በማጋራት የተገለጹት አብሯቸው የሚኖረውን ሁሉ ወደ እሳት ወደሚያደርሰው ይጠራሉ፤ አላህ – ጥራት ይገባውና – ግን ባሮቹን ወደ ገነትና በፈቃዱ ወደ ኃጢአቶቻቸው ምሕረት ወደሚያደርሳቸው ወደ እውነተኛው ሃይማኖቱ ይጠራል፤ አንቀጾቹንና ድንጋጌዎቹንም ለሰዎች ያብራራል፤",
+    "እንዲገሰጹና እንዲማሩ።"
+   ],
+   "text": "ሙስሊሞች ሆይ፣ ጣዖታትን የሚገዙ አጋሪዎች ሴቶችን ወደ እስልምና እስኪገቡ ድረስ አታግቡ። ገንዘብም ሆነ ክብር የሌላት፣ በአላህ ያመነች የተያዘች ሴት ከአጋሪ ሴት እንደምትበልጥ ዕወቁ፤ ነጻዋ አጋሪ ሴት ብትደንቃችሁም እንኳ። ባሪያዎችም ሆኑ ነጻዎች ምእምናን ሴቶቻችሁን በአላህና በመልክተኛው እስኪያምኑ ድረስ ለአጋሪዎች አትዳሩ። ምእምን ባሪያ ከድህነቱ ጋር ከአጋሪ እንደሚበልጥ ዕወቁ፤ አጋሪው ቢደንቃችሁም እንኳ። እነዚያ ወንዶችም ሴቶችም በማጋራት የተገለጹት አብሯቸው የሚኖረውን ሁሉ ወደ እሳት ወደሚያደርሰው ይጠራሉ፤ አላህ – ጥራት ይገባውና – ግን ባሮቹን ወደ ገነትና በፈቃዱ ወደ ኃጢአቶቻቸው ምሕረት ወደሚያደርሳቸው ወደ እውነተኛው ሃይማኖቱ ይጠራል፤ አንቀጾቹንና ድንጋጌዎቹንም ለሰዎች ያብራራል፤ እንዲገሰጹና እንዲማሩ።",
+   "backSentences": [
+    "O Muslims, do not marry polytheist women who worship idols until they enter Islam.",
+    "And know that a slave woman with no wealth or lineage who believes in Allah is better than a polytheist woman, even if the free polytheist woman pleases you.",
+    "And do not marry your believing women – slaves or free – to polytheists until they believe in Allah and His Messenger.",
+    "And know that a believing slave, with his poverty, is better than a polytheist, even if the polytheist pleases you.",
+    "Those described by associating partners, men and women, call everyone who lives with them to what leads him to the Fire; and Allah – glory be to Him – calls His servants to His true religion which leads them to Paradise and to the forgiveness of their sins by His permission, and makes clear His verses and rulings to people;",
+    "so that they may remember and take heed."
+   ],
+   "backTranslation": "O Muslims, do not marry polytheist women who worship idols until they enter Islam. And know that a slave woman with no wealth or lineage who believes in Allah is better than a polytheist woman, even if the free polytheist woman pleases you. And do not marry your believing women – slaves or free – to polytheists until they believe in Allah and His Messenger. And know that a believing slave, with his poverty, is better than a polytheist, even if the polytheist pleases you. Those described by associating partners, men and women, call everyone who lives with them to what leads him to the Fire; and Allah – glory be to Him – calls His servants to His true religion which leads them to Paradise and to the forgiveness of their sins by His permission, and makes clear His verses and rulings to people; so that they may remember and take heed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.jannah",
+    "m.mushrikun",
+    "m.nar",
+    "m.rasul",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:222",
+   "ar": "ويسألونك عن الحيض- وهو الدم الذي يسيل من أرحام النساء جِبِلَّة في أوقات مخصوصة-، قل لهم -أيها النبي-: هو أذى مستقذر يضر من يَقْرَبُه، فاجتنبوا جماع النساء مدة الحيض حتى ينقطع الدم، فإذا انقطع الدم، واغتسلن، فجامعوهن في الموضع الذي أحلَّه الله لكم، وهو القبل لا الدبر. إن الله يحب عباده المكثرين من الاستغفار والتوبة، ويحب عباده المتطهرين الذين يبتعدون عن الفواحش والأقذار.",
+   "sentences": [
+    "ስለ ወር አበባ ይጠይቁሃል – እርሱም በተወሰኑ ጊዜያት በተፈጥሮ ከሴቶች ማሕፀኖች የሚፈስ ደም ነው –፤ ነቢዩ ሆይ፣ እንዲህ በላቸው፡- እርሱ ለሚቀርበው የሚጎዳ አስጠያፊ ጉዳት ነው፤ ስለዚህ ደሙ እስኪቋረጥ ድረስ በወር አበባ ጊዜ ከሴቶች ጋር ግንኙነትን ራቁ፤ ደሙ በተቋረጠና በታጠቡ ጊዜ አላህ ለእናንተ በፈቀደላችሁ ስፍራ ተገናኙዋቸው፤ እርሱም የፊቱ አካል እንጂ የኋላው አይደለም።",
+    "አላህ ምሕረትን መለመንንና ንስሐን የሚያበዙ ባሮቹን ይወዳል፤ ከጸያፍ ነገሮችና ከርኩሰቶች የሚርቁትን የሚጥራሩ ባሮቹንም ይወዳል።"
+   ],
+   "text": "ስለ ወር አበባ ይጠይቁሃል – እርሱም በተወሰኑ ጊዜያት በተፈጥሮ ከሴቶች ማሕፀኖች የሚፈስ ደም ነው –፤ ነቢዩ ሆይ፣ እንዲህ በላቸው፡- እርሱ ለሚቀርበው የሚጎዳ አስጠያፊ ጉዳት ነው፤ ስለዚህ ደሙ እስኪቋረጥ ድረስ በወር አበባ ጊዜ ከሴቶች ጋር ግንኙነትን ራቁ፤ ደሙ በተቋረጠና በታጠቡ ጊዜ አላህ ለእናንተ በፈቀደላችሁ ስፍራ ተገናኙዋቸው፤ እርሱም የፊቱ አካል እንጂ የኋላው አይደለም። አላህ ምሕረትን መለመንንና ንስሐን የሚያበዙ ባሮቹን ይወዳል፤ ከጸያፍ ነገሮችና ከርኩሰቶች የሚርቁትን የሚጥራሩ ባሮቹንም ይወዳል።",
+   "backSentences": [
+    "They ask you about menstruation – it is the blood that flows naturally from women's wombs at particular times –; say, O Prophet: It is a filthy harm that hurts whoever approaches it, so avoid intercourse with women during menstruation until the blood stops; when the blood has stopped and they have bathed, have intercourse with them in the place Allah has permitted you, which is the front organ, not the rear.",
+    "Allah loves His servants who often seek forgiveness and repent, and He loves His servants who purify themselves and keep away from indecencies and filth."
+   ],
+   "backTranslation": "They ask you about menstruation – it is the blood that flows naturally from women's wombs at particular times –; say, O Prophet: It is a filthy harm that hurts whoever approaches it, so avoid intercourse with women during menstruation until the blood stops; when the blood has stopped and they have bathed, have intercourse with them in the place Allah has permitted you, which is the front organ, not the rear. Allah loves His servants who often seek forgiveness and repent, and He loves His servants who purify themselves and keep away from indecencies and filth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:223",
+   "ar": "نساؤكم موضع زرع لكم، تضعون النطفة في أرحامهن، فَيَخْرج منها الأولاد بمشيئة الله، فجامعوهن في محل الجماع فقط، وهو القبل بأي كيفية شئتم، وقَدِّموا لأنفسكم أعمالا صالحة بمراعاة أوامر الله، وخافوا الله، واعلموا أنكم ملاقوه للحساب يوم القيامة. وبشِّر المؤمنين -أيها النبي- بما يفرحهم ويسرُّهم من حسن الجزاء في الآخرة.",
+   "sentences": [
+    "ሴቶቻችሁ ለእናንተ የመዝሪያ ስፍራ ናቸው፤ የዘር ፈሳሹን በማሕፀኖቻቸው ውስጥ ታኖራላችሁ፤ ልጆችም በአላህ ፈቃድ ከእርሷ ይወጣሉ፤ ስለዚህ በመገናኛው ስፍራ ብቻ – እርሱም የፊቱ አካል ነው – በፈለጋችሁት ሁኔታ ተገናኙዋቸው፤ የአላህን ትእዛዛት በመጠበቅም ለነፍሶቻችሁ መልካም ሥራዎችን አስቀድሙ፤ አላህን ፍሩ፤ በትንሣኤ ቀንም ለምርመራ ተገናኞቹ መሆናችሁን ዕወቁ።",
+    "ነቢዩ ሆይ፣ ምእምናንን በመጨረሻይቱ ዓለም ካለው መልካም ምንዳ የሚያስደስታቸውንና የሚያስፈነድቃቸውን አብስር።"
+   ],
+   "text": "ሴቶቻችሁ ለእናንተ የመዝሪያ ስፍራ ናቸው፤ የዘር ፈሳሹን በማሕፀኖቻቸው ውስጥ ታኖራላችሁ፤ ልጆችም በአላህ ፈቃድ ከእርሷ ይወጣሉ፤ ስለዚህ በመገናኛው ስፍራ ብቻ – እርሱም የፊቱ አካል ነው – በፈለጋችሁት ሁኔታ ተገናኙዋቸው፤ የአላህን ትእዛዛት በመጠበቅም ለነፍሶቻችሁ መልካም ሥራዎችን አስቀድሙ፤ አላህን ፍሩ፤ በትንሣኤ ቀንም ለምርመራ ተገናኞቹ መሆናችሁን ዕወቁ። ነቢዩ ሆይ፣ ምእምናንን በመጨረሻይቱ ዓለም ካለው መልካም ምንዳ የሚያስደስታቸውንና የሚያስፈነድቃቸውን አብስር።",
+   "backSentences": [
+    "Your women are a place of sowing for you: you place the seed in their wombs, and children come out of it by the permission of Allah; so have intercourse with them only in the place of intercourse – which is the front – in whatever manner you wish; and send ahead good deeds for yourselves by keeping the commands of Allah; fear Allah, and know that you will meet Him for the reckoning on the Day of Resurrection.",
+    "And give the believers – O Prophet – glad tidings of what will gladden and delight them of good recompense in the Hereafter."
+   ],
+   "backTranslation": "Your women are a place of sowing for you: you place the seed in their wombs, and children come out of it by the permission of Allah; so have intercourse with them only in the place of intercourse – which is the front – in whatever manner you wish; and send ahead good deeds for yourselves by keeping the commands of Allah; fear Allah, and know that you will meet Him for the reckoning on the Day of Resurrection. And give the believers – O Prophet – glad tidings of what will gladden and delight them of good recompense in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.hisab",
+    "m.muminun",
+    "m.nabi",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:224",
+   "ar": "ولا تجعلوا -أيها المسلمون- حلفكم بالله مانعًا لكم من البر وصلة الرحم والتقوى والإصلاح بين الناس: بأن تُدْعَوا إلى فعل شيء منها، فتحتجوا بأنكم أقسمتم بالله ألا تفعلوه، بل على الحالف أن يعدل عن حلفه، ويفعل أعمال البر، ويكفر عن يمينه، ولا يعتاد ذلك. والله سميع لأقوالكم، عليم بجميع أحوالكم.",
+   "sentences": [
+    "ሙስሊሞች ሆይ፣ በአላህ መማላችሁን ከመልካም ሥራ፣ ዝምድናን ከመቀጠል፣ አላህን ከመፍራትና በሰዎች መካከል ከማስታረቅ የሚከለክላችሁ አታድርጉት፤ ከእነርሱ አንዱን እንድትሠሩ በተጠራችሁ ጊዜ ላንሠራው በአላህ ምለናል ብላችሁ ምክንያት አድርጋችሁ፤ ይልቁንም የማለ ሰው ከመሐላው ተመልሶ የመልካም ሥራዎችን መሥራትና ለመሐላው ማካካሻ መስጠት አለበት፤ ልማድም አያድርገው።",
+    "አላህም ንግግሮቻችሁን ሰሚ፣ ሁኔታዎቻችሁን ሁሉ ዐዋቂ ነው።"
+   ],
+   "text": "ሙስሊሞች ሆይ፣ በአላህ መማላችሁን ከመልካም ሥራ፣ ዝምድናን ከመቀጠል፣ አላህን ከመፍራትና በሰዎች መካከል ከማስታረቅ የሚከለክላችሁ አታድርጉት፤ ከእነርሱ አንዱን እንድትሠሩ በተጠራችሁ ጊዜ ላንሠራው በአላህ ምለናል ብላችሁ ምክንያት አድርጋችሁ፤ ይልቁንም የማለ ሰው ከመሐላው ተመልሶ የመልካም ሥራዎችን መሥራትና ለመሐላው ማካካሻ መስጠት አለበት፤ ልማድም አያድርገው። አላህም ንግግሮቻችሁን ሰሚ፣ ሁኔታዎቻችሁን ሁሉ ዐዋቂ ነው።",
+   "backSentences": [
+    "O Muslims, do not make your swearing by Allah something that keeps you from righteousness, keeping ties of kinship, fearing Allah and making peace between people: that when you are called to do one of them you plead that you swore by Allah not to do it; rather the one who swore must turn back from his oath, do the good deeds and expiate his oath; and let him not make it a habit.",
+    "And Allah is Hearing of your words, Knowing of all your states."
+   ],
+   "backTranslation": "O Muslims, do not make your swearing by Allah something that keeps you from righteousness, keeping ties of kinship, fearing Allah and making peace between people: that when you are called to do one of them you plead that you swore by Allah not to do it; rather the one who swore must turn back from his oath, do the good deeds and expiate his oath; and let him not make it a habit. And Allah is Hearing of your words, Knowing of all your states.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:225",
+   "ar": "لا يعاقبكم الله بسبب أيمانكم التي تحلفونها بغير قصد، ولكن يعاقبكم بما قصدَتْه قلوبكم. والله غفور لمن تاب إليه، حليم بمن عصاه حيث لم يعاجله بالعقوبة.",
+   "sentences": [
+    "አላህ ሳታስቡ በምትምሏቸው መሐላዎቻችሁ አይቀጣችሁም፤ ግን ልቦቻችሁ ባሰቡት ይቀጣችኋል።",
+    "አላህም ወደ እርሱ ለተመለሰ መሓሪ፣ ቅጣቱን ስላላቻኮለበት ላመጸው ታጋሽ ነው።"
+   ],
+   "text": "አላህ ሳታስቡ በምትምሏቸው መሐላዎቻችሁ አይቀጣችሁም፤ ግን ልቦቻችሁ ባሰቡት ይቀጣችኋል። አላህም ወደ እርሱ ለተመለሰ መሓሪ፣ ቅጣቱን ስላላቻኮለበት ላመጸው ታጋሽ ነው።",
+   "backSentences": [
+    "Allah does not punish you for the oaths you swear without intending them, but He punishes you for what your hearts intended.",
+    "And Allah is Forgiving to whoever turns back to Him, Forbearing with whoever disobeys Him, since He does not hasten his punishment."
+   ],
+   "backTranslation": "Allah does not punish you for the oaths you swear without intending them, but He punishes you for what your hearts intended. And Allah is Forgiving to whoever turns back to Him, Forbearing with whoever disobeys Him, since He does not hasten his punishment.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:226",
+   "ar": "للذين يحلفون بالله أن لا يجامعوا نساءهم، انتظار أربعة أشهر، فإن رجعوا قبل فوات الأشهر الأربعة، فإن الله غفور لما وقع منهم من الحلف بسبب رجوعهم، رحيم بهم.",
+   "sentences": [
+    "ለእነዚያ ከሴቶቻቸው ጋር ላይገናኙ በአላህ ለሚምሉት አራት ወሮች መጠበቅ አላቸው፤ አራቱ ወሮች ከማለፋቸው በፊት ቢመለሱ፣ ስለ መመለሳቸው አላህ ከእነርሱ በተፈጸመው መሐላ ላይ መሓሪ፣ ለእነርሱ አዛኝ ነው።"
+   ],
+   "text": "ለእነዚያ ከሴቶቻቸው ጋር ላይገናኙ በአላህ ለሚምሉት አራት ወሮች መጠበቅ አላቸው፤ አራቱ ወሮች ከማለፋቸው በፊት ቢመለሱ፣ ስለ መመለሳቸው አላህ ከእነርሱ በተፈጸመው መሐላ ላይ መሓሪ፣ ለእነርሱ አዛኝ ነው።",
+   "backSentences": [
+    "For those who swear by Allah not to have intercourse with their wives there is a waiting of four months; if they return before the four months pass, then Allah, because of their return, is Forgiving of the oath that came from them, Merciful to them."
+   ],
+   "backTranslation": "For those who swear by Allah not to have intercourse with their wives there is a waiting of four months; if they return before the four months pass, then Allah, because of their return, is Forgiving of the oath that came from them, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:227",
+   "ar": "وإن عقدوا عزمهم على الطلاق، باستمرارهم في اليمين، وترك الجماع، فإن الله سميع لأقوالهم، عليم بمقاصدهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "በመሐላው በመቀጠልና ግንኙነትን በመተው ፍቺን ቁርጥ አሳብ ቢያደርጉ፣ አላህ ንግግሮቻቸውን ሰሚ፣ ዓላማዎቻቸውን ዐዋቂ ነው፤ በዚያም ይመነዳቸዋል።"
+   ],
+   "text": "በመሐላው በመቀጠልና ግንኙነትን በመተው ፍቺን ቁርጥ አሳብ ቢያደርጉ፣ አላህ ንግግሮቻቸውን ሰሚ፣ ዓላማዎቻቸውን ዐዋቂ ነው፤ በዚያም ይመነዳቸዋል።",
+   "backSentences": [
+    "And if they resolve on divorce by persisting in the oath and abandoning intercourse, then Allah is Hearing of their words, Knowing of their intentions, and He will recompense them for that."
+   ],
+   "backTranslation": "And if they resolve on divorce by persisting in the oath and abandoning intercourse, then Allah is Hearing of their words, Knowing of their intentions, and He will recompense them for that.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:228",
+   "ar": "والمطلقات ذوات الحيض، يجب أن ينتظرن دون نكاح بعد الطلاق مدة ثلاثة أطهار أو ثلاث حيضات على سبيل العدة؛ ليتأكدن من فراغ الرحم من الحمل. ولا يجوز لهن تزوج رجل آخر في أثناء هذه العدة حتى تنتهي. ولا يحل لهن أن يخفين ما خلق الله في أرحامهن من الحمل أو الحيض، إن كانت المطلقات مؤمنات حقًا بالله واليوم الآخر. وأزواج المطلقات أحق بمراجعتهن في العدة. وينبغي أن يكون ذلك بقصد الإصلاح والخير، وليس بقصد الإضرار تعذيبًا لهن بتطويل العدة. وللنساء حقوق على الأزواج، مثل التي عليهن، على الوجه المعروف، وللرجال على النساء منزلة زائدة من حسن الصحبة والعشرة بالمعروف والقِوامة على البيت وملك الطلاق. والله عزيز له العزة القاهرة، حكيم يضع كل شيء في موضعه المناسب.",
+   "sentences": [
+    "የወር አበባ የሚያዩ የተፈቱ ሴቶች ከፍቺው በኋላ ሳያገቡ ዒዳ ሆኖ ሦስት ንጽሕናዎችን ወይም ሦስት የወር አበባዎችን መጠበቅ አለባቸው፤",
+    "ማሕፀኑ ከእርግዝና ነጻ መሆኑን ያረጋግጡ ዘንድ።",
+    "በዚህ ዒዳ ውስጥም እስኪያልቅ ድረስ ሌላ ወንድ ማግባት አይፈቀድላቸውም።",
+    "የተፈቱት ሴቶች በእውነት በአላህና በመጨረሻው ቀን የሚያምኑ ከሆኑ፣ አላህ በማሕፀኖቻቸው ውስጥ የፈጠረውን እርግዝና ወይም የወር አበባ ሊደብቁ አይፈቀድላቸውም።",
+    "የተፈቱት ሴቶች ባሎች በዒዳው ውስጥ እነርሱን በመመለስ ይበልጥ ተገቢዎች ናቸው።",
+    "ይህም በማስታረቅና በበጎነት ዓላማ እንጂ ዒዳውን በማርዘም እነርሱን ለማሰቃየት በመጉዳት ዓላማ ሊሆን አይገባም።",
+    "ለሴቶችም በእነርሱ ላይ እንዳለው ብጤ በታወቀው መንገድ በባሎች ላይ መብቶች አሏቸው፤ ለወንዶችም በሴቶች ላይ በመልካም አብሮ መኖር፣ በቤት ኃላፊነትና የፍቺ ባለቤትነት ተጨማሪ ደረጃ አላቸው።",
+    "አላህም አሸናፊ፣ አሸናፊነት የእርሱ የሆነ፣ ነገሩን ሁሉ በሚገባው ቦታ የሚያኖር ጥበበኛ ነው።"
+   ],
+   "text": "የወር አበባ የሚያዩ የተፈቱ ሴቶች ከፍቺው በኋላ ሳያገቡ ዒዳ ሆኖ ሦስት ንጽሕናዎችን ወይም ሦስት የወር አበባዎችን መጠበቅ አለባቸው፤ ማሕፀኑ ከእርግዝና ነጻ መሆኑን ያረጋግጡ ዘንድ። በዚህ ዒዳ ውስጥም እስኪያልቅ ድረስ ሌላ ወንድ ማግባት አይፈቀድላቸውም። የተፈቱት ሴቶች በእውነት በአላህና በመጨረሻው ቀን የሚያምኑ ከሆኑ፣ አላህ በማሕፀኖቻቸው ውስጥ የፈጠረውን እርግዝና ወይም የወር አበባ ሊደብቁ አይፈቀድላቸውም። የተፈቱት ሴቶች ባሎች በዒዳው ውስጥ እነርሱን በመመለስ ይበልጥ ተገቢዎች ናቸው። ይህም በማስታረቅና በበጎነት ዓላማ እንጂ ዒዳውን በማርዘም እነርሱን ለማሰቃየት በመጉዳት ዓላማ ሊሆን አይገባም። ለሴቶችም በእነርሱ ላይ እንዳለው ብጤ በታወቀው መንገድ በባሎች ላይ መብቶች አሏቸው፤ ለወንዶችም በሴቶች ላይ በመልካም አብሮ መኖር፣ በቤት ኃላፊነትና የፍቺ ባለቤትነት ተጨማሪ ደረጃ አላቸው። አላህም አሸናፊ፣ አሸናፊነት የእርሱ የሆነ፣ ነገሩን ሁሉ በሚገባው ቦታ የሚያኖር ጥበበኛ ነው።",
+   "backSentences": [
+    "Divorced women who menstruate must wait without marrying after the divorce, as a waiting period, for three purities or three menstruations;",
+    "so that they make sure the womb is free of pregnancy.",
+    "And it is not lawful for them to marry another man during this waiting period until it ends.",
+    "And it is not lawful for them to conceal what Allah created in their wombs of pregnancy or menstruation, if the divorced women truly believe in Allah and the Last Day.",
+    "And the husbands of divorced women have more right to take them back during the waiting period.",
+    "And that should be with the aim of reconciliation and good, not with the aim of harm, tormenting them by prolonging the waiting period.",
+    "And women have rights over their husbands like those they owe, in the recognised way; and men have over women an extra degree in good companionship, responsibility for the home and ownership of divorce.",
+    "And Allah is Mighty, His is the might, Wise, placing everything in its fitting place."
+   ],
+   "backTranslation": "Divorced women who menstruate must wait without marrying after the divorce, as a waiting period, for three purities or three menstruations; so that they make sure the womb is free of pregnancy. And it is not lawful for them to marry another man during this waiting period until it ends. And it is not lawful for them to conceal what Allah created in their wombs of pregnancy or menstruation, if the divorced women truly believe in Allah and the Last Day. And the husbands of divorced women have more right to take them back during the waiting period. And that should be with the aim of reconciliation and good, not with the aim of harm, tormenting them by prolonging the waiting period. And women have rights over their husbands like those they owe, in the recognised way; and men have over women an extra degree in good companionship, responsibility for the home and ownership of divorce. And Allah is Mighty, His is the might, Wise, placing everything in its fitting place.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:229",
+   "ar": "الطلاق الذي تحصل به الرجعة مرتان، واحدة بعد الأخرى، فحكم الله بعد كل طلقة هو إمساك المرأة بالمعروف، وحسن العشرة بعد مراجعتها، أو تخلية سبيلها مع حسن معاملتها بأداء حقوقها، وألا يذكرها مطلقها بسوء. ولا يحل لكم- أيها الأزواج- أن تأخذوا شيئًا مما أعطيتموهن من المهر ونحوه، إلا أن يخاف الزوجان ألا يقوما بالحقوق الزوجية، فحينئذ يعرضان أمرهما على الأولياء، فإن خاف الأولياء عدم إقامة الزوجين حدود الله، فلا حرج على الزوجين فيما تدفعه المرأة للزوج مقابل طلاقها. تلك الأحكام هي حدود الله الفاصلة بين الحلال والحرام، فلا تتجاوزوها، ومن يتجاوز حدود الله تعالى فأولئك هم الظالمون أنفسهم بتعريضها لعذاب الله.",
+   "sentences": [
+    "መመለስ የሚቻልበት ፍቺ ሁለት ጊዜ ነው፤ አንዱ ከሌላው በኋላ፤ ከእያንዳንዱ ፍቺ በኋላ የአላህ ብይን ሴቲቱን በመልካም መያዝና ከተመለሰች በኋላ በመልካም አብሮ መኖር፣ ወይም መብቶቿን በመስጠት በመልካም አያያዝ መንገዷን መልቀቅና ፈቺዋ በክፉ እንዳያነሳት ነው።",
+    "ባሎች ሆይ፣ ሁለቱ ተጋቢዎች የትዳር መብቶችን እንደማይፈጽሙ ካልፈሩ በስተቀር፣ “ከሰጣችኃቸው ነገር ምንንም ልትወስዱ ለእናንተ (ለባሎች) አይፈቀድላችሁም” [አል-በቀራ 2:229፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከመህርና ከመሰሉ –፤ ያን ጊዜ ጉዳያቸውን ለአሳዳጊዎች ያቀርባሉ፤ አሳዳጊዎቹ ሁለቱ ተጋቢዎች የአላህን ድንበሮች እንደማይጠብቁ ከፈሩ፣ ሴቲቱ ለፍቺዋ ምትክ ለባሏ በምትሰጠው ነገር በሁለቱ ተጋቢዎች ላይ ችግር የለም።",
+    "እነዚያ ድንጋጌዎች በተፈቀደውና እርም በሆነው መካከል የሚለዩ የአላህ ድንበሮች ናቸው፤ አትለፏቸው፤ የአላህን – ከፍ ያለውን – ድንበሮች የሚያልፍ ሰው፣ እነዚያ ነፍሶቻቸውን ለአላህ ቅጣት በማጋለጥ የበደሉት እነርሱ ናቸው።"
+   ],
+   "text": "መመለስ የሚቻልበት ፍቺ ሁለት ጊዜ ነው፤ አንዱ ከሌላው በኋላ፤ ከእያንዳንዱ ፍቺ በኋላ የአላህ ብይን ሴቲቱን በመልካም መያዝና ከተመለሰች በኋላ በመልካም አብሮ መኖር፣ ወይም መብቶቿን በመስጠት በመልካም አያያዝ መንገዷን መልቀቅና ፈቺዋ በክፉ እንዳያነሳት ነው። ባሎች ሆይ፣ ሁለቱ ተጋቢዎች የትዳር መብቶችን እንደማይፈጽሙ ካልፈሩ በስተቀር፣ “ከሰጣችኃቸው ነገር ምንንም ልትወስዱ ለእናንተ (ለባሎች) አይፈቀድላችሁም” [አል-በቀራ 2:229፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከመህርና ከመሰሉ –፤ ያን ጊዜ ጉዳያቸውን ለአሳዳጊዎች ያቀርባሉ፤ አሳዳጊዎቹ ሁለቱ ተጋቢዎች የአላህን ድንበሮች እንደማይጠብቁ ከፈሩ፣ ሴቲቱ ለፍቺዋ ምትክ ለባሏ በምትሰጠው ነገር በሁለቱ ተጋቢዎች ላይ ችግር የለም። እነዚያ ድንጋጌዎች በተፈቀደውና እርም በሆነው መካከል የሚለዩ የአላህ ድንበሮች ናቸው፤ አትለፏቸው፤ የአላህን – ከፍ ያለውን – ድንበሮች የሚያልፍ ሰው፣ እነዚያ ነፍሶቻቸውን ለአላህ ቅጣት በማጋለጥ የበደሉት እነርሱ ናቸው።",
+   "backSentences": [
+    "The divorce after which return is possible is twice, one after the other; after each divorce the ruling of Allah is to keep the woman in a fair way and live with her well after she is taken back, or to let her go her way with good treatment, giving her her rights, and her divorcer should not mention her with evil.",
+    "O husbands, unless the two spouses fear that they will not fulfil the marital rights, \"it is not lawful for you (husbands) to take anything of what you gave them\" [2:229, translation of the meanings by Sadiq] – of dowry and the like –; then they put their matter before the guardians; if the guardians fear that the two spouses will not keep the limits of Allah, there is no blame on the two spouses in what the woman gives her husband in return for her divorce.",
+    "Those rulings are the limits of Allah that separate the lawful from the unlawful; do not overstep them; whoever oversteps the limits of Allah – the Exalted –, those are the ones who wrong themselves by exposing them to the punishment of Allah."
+   ],
+   "backTranslation": "The divorce after which return is possible is twice, one after the other; after each divorce the ruling of Allah is to keep the woman in a fair way and live with her well after she is taken back, or to let her go her way with good treatment, giving her her rights, and her divorcer should not mention her with evil. O husbands, unless the two spouses fear that they will not fulfil the marital rights, \"it is not lawful for you (husbands) to take anything of what you gave them\" [2:229, translation of the meanings by Sadiq] – of dowry and the like –; then they put their matter before the guardians; if the guardians fear that the two spouses will not keep the limits of Allah, there is no blame on the two spouses in what the woman gives her husband in return for her divorce. Those rulings are the limits of Allah that separate the lawful from the unlawful; do not overstep them; whoever oversteps the limits of Allah – the Exalted –, those are the ones who wrong themselves by exposing them to the punishment of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:229",
+     "sura": 2,
+     "aya": 229,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ከሰጣችኃቸው ነገር ምንንም ልትወስዱ ለእናንተ (ለባሎች) አይፈቀድላችሁም",
+     "ar": "وَلَا يَحِلُّ لَكُمْ أَن تَأْخُذُوا مِمَّا آتَيْتُمُوهُنَّ شَيْئًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:230",
+   "ar": "فإن طلَّق الرجل زوجته الطلقة الثالثة، فلا تحلُّ له إلا إذا تزوجت رجلا غيره زواجًا صحيحًا وجامعها فيه ويكون الزواج عن رغبة، لا بنية تحليل المرأة لزوجها الأول، فإن طلقها الزوج الآخر أو مات عنها وانقضت عدتها، فلا إثم على المرأة وزوجها الأول أن يتزوجا بعقد جديد، ومهر جديد، إن غلب على ظنهما أن يقيما أحكام الله التي شرعها للزوجين. وتلك أحكام الله المحددة يبينها لقوم يعلمون أحكامه وحدوده؛ لأنهم المنتفعون بها.",
+   "sentences": [
+    "ባል ሚስቱን ሦስተኛውን ፍቺ ከፈታት፣ በትክክለኛ ጋብቻ ሌላ ወንድ አግብታ በእርሱ ውስጥ ካልተገናኛት በስተቀር ለእርሱ አትፈቀድለትም፤ ጋብቻውም ሴቲቱን ለመጀመሪያው ባሏ ለማፍቀድ በማሰብ ሳይሆን በፍላጎት የሆነ ይሁን፤ ሌላው ባል ቢፈታት ወይም ቢሞትባትና ዒዳዋ ቢያልቅ፣ አላህ ለተጋቢዎች የደነገጋቸውን ድንጋጌዎች እንደሚጠብቁ ካመዘኑ፣ ሴቲቱና የመጀመሪያው ባሏ በአዲስ ውልና በአዲስ መህር ቢጋቡ ኃጢአት የለባቸውም።",
+    "እነዚያ የተወሰኑ የአላህ ድንጋጌዎች ናቸው፤ ድንጋጌዎቹንና ድንበሮቹን ለሚያውቁ ሕዝቦች ያብራራቸዋል፤",
+    "ምክንያቱም የሚጠቀሙባቸው እነርሱ ናቸውና።"
+   ],
+   "text": "ባል ሚስቱን ሦስተኛውን ፍቺ ከፈታት፣ በትክክለኛ ጋብቻ ሌላ ወንድ አግብታ በእርሱ ውስጥ ካልተገናኛት በስተቀር ለእርሱ አትፈቀድለትም፤ ጋብቻውም ሴቲቱን ለመጀመሪያው ባሏ ለማፍቀድ በማሰብ ሳይሆን በፍላጎት የሆነ ይሁን፤ ሌላው ባል ቢፈታት ወይም ቢሞትባትና ዒዳዋ ቢያልቅ፣ አላህ ለተጋቢዎች የደነገጋቸውን ድንጋጌዎች እንደሚጠብቁ ካመዘኑ፣ ሴቲቱና የመጀመሪያው ባሏ በአዲስ ውልና በአዲስ መህር ቢጋቡ ኃጢአት የለባቸውም። እነዚያ የተወሰኑ የአላህ ድንጋጌዎች ናቸው፤ ድንጋጌዎቹንና ድንበሮቹን ለሚያውቁ ሕዝቦች ያብራራቸዋል፤ ምክንያቱም የሚጠቀሙባቸው እነርሱ ናቸውና።",
+   "backSentences": [
+    "If the husband divorces his wife the third divorce, she is not lawful for him unless she marries another man in a valid marriage in which he has intercourse with her, and the marriage is from desire, not with the intention of making the woman lawful for her first husband; if the other husband divorces her or dies and her waiting period ends, there is no sin on the woman and her first husband in marrying each other with a new contract and a new dowry, if they think it likely that they will keep the rulings Allah laid down for spouses.",
+    "Those are the defined rulings of Allah; He makes them clear to a people who know His rulings and His limits;",
+    "because they are the ones who benefit from them."
+   ],
+   "backTranslation": "If the husband divorces his wife the third divorce, she is not lawful for him unless she marries another man in a valid marriage in which he has intercourse with her, and the marriage is from desire, not with the intention of making the woman lawful for her first husband; if the other husband divorces her or dies and her waiting period ends, there is no sin on the woman and her first husband in marrying each other with a new contract and a new dowry, if they think it likely that they will keep the rulings Allah laid down for spouses. Those are the defined rulings of Allah; He makes them clear to a people who know His rulings and His limits; because they are the ones who benefit from them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:231",
+   "ar": "وإذا طَلَّقتم النساء فقاربن انتهاء عدتهن، فراجعوهن، ونيتكم القيام بحقوقهن على الوجه المستحسن شرعًا وعرفًا، أو اتركوهن حتى تنقضي عدتهن. واحذروا أن تكون مراجعتهن بقصد الإضرار بهن لأجل الاعتداء على حقوقهن. ومن يفعل ذلك فقد ظلم نفسه باستحقاقه العقوبة، ولا تتخذوا آيات الله وأحكامه لعبًا ولهوًا. واذكروا نعمة الله عليكم بالإسلام وتفصيل الأحكام. واذكروا ما أنزل الله عليكم من القرآن والسنة، واشكروا له سبحانه على هذه النعم الجليلة، يُذكِّركم الله بهذا، ويخوفكم من المخالفة، فخافوا الله وراقبوه، واعلموا أن الله عليم بكل شيء، لا يخفى عليه شيء، وسيجازي كلا بما يستحق.",
+   "sentences": [
+    "ሴቶችን በፈታችሁና የዒዳቸው ፍጻሜ በተቃረበ ጊዜ፣ በሸሪዓም በልማድም በተወደደው መንገድ መብቶቻቸውን ለመፈጸም አስባችሁ መልሷቸው፣ ወይም ዒዳቸው እስኪያልቅ ድረስ ተዋቸው።",
+    "መብቶቻቸውን ለመተላለፍ እነርሱን በመጉዳት ዓላማ መመለሳችሁን ተጠንቀቁ።",
+    "“ይህንንም የሚሠራ ሰው ነፍሱን በእርግጥ በደለ” [አል-በቀራ 2:231፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ቅጣትን በመገባቱ –፤ “የአላህንም አንቀጾች ማላገጫ አድርጋችሁ አትያዙ” [አል-በቀራ 2:231፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – አንቀጾቹንና ድንጋጌዎቹን ጨዋታና መዝናኛ –።",
+    "በእስልምናና በድንጋጌዎች ዝርዝር በእናንተ ላይ ያለውን የአላህን ጸጋ አስታውሱ።",
+    "አላህ በእናንተ ላይ ያወረደውን ቁርኣንንና ሱንናን አስታውሱ፤ ስለነዚህ ታላላቅ ጸጋዎችም እርሱን – ጥራት ይገባውና – አመስግኑ፤ አላህ በዚህ ይገስጻችኋል፤ ከትእዛዙ መውጣትንም ያስፈራራችኋል፤ ስለዚህ አላህን ፍሩ፣ ተጠንቀቁትም፤ “አላህም ነገሩን ሁሉ ዐዋቂ መኾኑን ዕወቁ” [አል-በቀራ 2:231፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ አንዳችም ነገር አይደበቀውም፤ ሁሉንም የሚገባውን ይመነዳዋል።"
+   ],
+   "text": "ሴቶችን በፈታችሁና የዒዳቸው ፍጻሜ በተቃረበ ጊዜ፣ በሸሪዓም በልማድም በተወደደው መንገድ መብቶቻቸውን ለመፈጸም አስባችሁ መልሷቸው፣ ወይም ዒዳቸው እስኪያልቅ ድረስ ተዋቸው። መብቶቻቸውን ለመተላለፍ እነርሱን በመጉዳት ዓላማ መመለሳችሁን ተጠንቀቁ። “ይህንንም የሚሠራ ሰው ነፍሱን በእርግጥ በደለ” [አል-በቀራ 2:231፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ቅጣትን በመገባቱ –፤ “የአላህንም አንቀጾች ማላገጫ አድርጋችሁ አትያዙ” [አል-በቀራ 2:231፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – አንቀጾቹንና ድንጋጌዎቹን ጨዋታና መዝናኛ –። በእስልምናና በድንጋጌዎች ዝርዝር በእናንተ ላይ ያለውን የአላህን ጸጋ አስታውሱ። አላህ በእናንተ ላይ ያወረደውን ቁርኣንንና ሱንናን አስታውሱ፤ ስለነዚህ ታላላቅ ጸጋዎችም እርሱን – ጥራት ይገባውና – አመስግኑ፤ አላህ በዚህ ይገስጻችኋል፤ ከትእዛዙ መውጣትንም ያስፈራራችኋል፤ ስለዚህ አላህን ፍሩ፣ ተጠንቀቁትም፤ “አላህም ነገሩን ሁሉ ዐዋቂ መኾኑን ዕወቁ” [አል-በቀራ 2:231፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ አንዳችም ነገር አይደበቀውም፤ ሁሉንም የሚገባውን ይመነዳዋል።",
+   "backSentences": [
+    "When you divorce women and the end of their waiting period draws near, take them back intending to fulfil their rights in the way approved by the law and by custom, or leave them until their waiting period ends.",
+    "Beware of taking them back with the aim of harming them, so as to transgress against their rights.",
+    "\"And whoever does this has certainly wronged himself\" [2:231, translation of the meanings by Sadiq] – by deserving punishment –; \"and do not take the verses of Allah as a mockery\" [2:231, translation of the meanings by Sadiq] – His verses and rulings as play and amusement –.",
+    "Remember the favour of Allah upon you through Islam and the detailing of the rulings.",
+    "Remember what Allah sent down to you of the Qur'an and the Sunnah, and thank Him – glory be to Him – for these great favours; Allah admonishes you by this and warns you against leaving His command; so fear Allah and be watchful of Him; \"and know that Allah is the Knower of everything\" [2:231, translation of the meanings by Sadiq]; nothing is hidden from Him, and He will recompense each as he deserves."
+   ],
+   "backTranslation": "When you divorce women and the end of their waiting period draws near, take them back intending to fulfil their rights in the way approved by the law and by custom, or leave them until their waiting period ends. Beware of taking them back with the aim of harming them, so as to transgress against their rights. \"And whoever does this has certainly wronged himself\" [2:231, translation of the meanings by Sadiq] – by deserving punishment –; \"and do not take the verses of Allah as a mockery\" [2:231, translation of the meanings by Sadiq] – His verses and rulings as play and amusement –. Remember the favour of Allah upon you through Islam and the detailing of the rulings. Remember what Allah sent down to you of the Qur'an and the Sunnah, and thank Him – glory be to Him – for these great favours; Allah admonishes you by this and warns you against leaving His command; so fear Allah and be watchful of Him; \"and know that Allah is the Knower of everything\" [2:231, translation of the meanings by Sadiq]; nothing is hidden from Him, and He will recompense each as he deserves.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.quran"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:231",
+     "sura": 2,
+     "aya": 231,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ይህንንም የሚሠራ ሰው ነፍሱን በእርግጥ በደለ",
+     "ar": "وَمَن يَفْعَلْ ذَٰلِكَ فَقَدْ ظَلَمَ نَفْسَهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:231",
+     "sura": 2,
+     "aya": 231,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "የአላህንም አንቀጾች ማላገጫ አድርጋችሁ አትያዙ",
+     "ar": "وَلَا تَتَّخِذُوا آيَاتِ اللَّهِ هُزُوًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:231",
+     "sura": 2,
+     "aya": 231,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህም ነገሩን ሁሉ ዐዋቂ መኾኑን ዕወቁ",
+     "ar": "وَاعْلَمُوا أَنَّ اللَّهَ بِكُلِّ شَيْءٍ عَلِيمٌ",
+     "edge": "الله",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:232",
+   "ar": "واذا طلَّقتم نساءكم دون الثلاث وانتهت عدتهن من غير مراجعة لهن، فلا تضيقوا -أيها الأولياء- على المطلقات بمنعهن من العودة إلى أزواجهن بعقد جديد إذا أردن ذلك، وحدث التراضي شرعًا وعرفًا. ذلك يوعظ به من كان منكم صادق الإيمان بالله واليوم الآخر. إن تَرْكَ العضل وتمكين الأزواج من نكاح زوجاتهم أكثر نماء وطهارة لأعراضكم، وأعظم منفعة وثوابًا لكم. والله يعلم ما فيه صلاحكم وأنتم لا تعلمون ذلك.",
+   "sentences": [
+    "ሴቶቻችሁን ከሦስት ባነሰ ፍቺ በፈታችሁና ሳትመልሷቸው ዒዳቸው ባለቀ ጊዜ፣ አሳዳጊዎች ሆይ፣ ከፈለጉና በሸሪዓም በልማድም መዋደድ ከተፈጠረ በአዲስ ውል ወደ ባሎቻቸው ከመመለስ በመከልከል የተፈቱትን ሴቶች አታጥብቡባቸው።",
+    "“ይህ (መከልከል) ከእናንተ በአላህና በመጨረሻው ቀን የሚያምን ሰው በርሱ ይገሰጽበታል” [አል-በቀራ 2:232፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በእውነተኛ እምነት –።",
+    "መከልከልን መተውና ባሎችን ሚስቶቻቸውን እንዲያገቡ ማስቻል ለክብራችሁ ይበልጥ የሚያፋፋና የሚያጠራ፣ ለእናንተም ይበልጥ ጥቅምና ምንዳ ያለው ነው።",
+    "አላህም መልካምነታችሁ ያለበትን ያውቃል፤ እናንተ ግን ያንን አታውቁም።"
+   ],
+   "text": "ሴቶቻችሁን ከሦስት ባነሰ ፍቺ በፈታችሁና ሳትመልሷቸው ዒዳቸው ባለቀ ጊዜ፣ አሳዳጊዎች ሆይ፣ ከፈለጉና በሸሪዓም በልማድም መዋደድ ከተፈጠረ በአዲስ ውል ወደ ባሎቻቸው ከመመለስ በመከልከል የተፈቱትን ሴቶች አታጥብቡባቸው። “ይህ (መከልከል) ከእናንተ በአላህና በመጨረሻው ቀን የሚያምን ሰው በርሱ ይገሰጽበታል” [አል-በቀራ 2:232፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በእውነተኛ እምነት –። መከልከልን መተውና ባሎችን ሚስቶቻቸውን እንዲያገቡ ማስቻል ለክብራችሁ ይበልጥ የሚያፋፋና የሚያጠራ፣ ለእናንተም ይበልጥ ጥቅምና ምንዳ ያለው ነው። አላህም መልካምነታችሁ ያለበትን ያውቃል፤ እናንተ ግን ያንን አታውቁም።",
+   "backSentences": [
+    "When you divorce your women with fewer than three divorces and their waiting period ends without your taking them back, do not – O guardians – obstruct the divorced women by preventing them from returning to their husbands with a new contract, if they wish it and mutual consent has come about in the way of the law and custom.",
+    "\"This (prohibition) is an admonition for whoever among you believes in Allah and the Last Day\" [2:232, translation of the meanings by Sadiq] – whose faith is true –.",
+    "Leaving the obstruction and enabling husbands to marry their wives is more growth and purity for your honour, and of greater benefit and reward for you.",
+    "And Allah knows wherein your good lies, and you do not know that."
+   ],
+   "backTranslation": "When you divorce your women with fewer than three divorces and their waiting period ends without your taking them back, do not – O guardians – obstruct the divorced women by preventing them from returning to their husbands with a new contract, if they wish it and mutual consent has come about in the way of the law and custom. \"This (prohibition) is an admonition for whoever among you believes in Allah and the Last Day\" [2:232, translation of the meanings by Sadiq] – whose faith is true –. Leaving the obstruction and enabling husbands to marry their wives is more growth and purity for your honour, and of greater benefit and reward for you. And Allah knows wherein your good lies, and you do not know that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:232",
+     "sura": 2,
+     "aya": 232,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ይህ (መከልከል) ከእናንተ በአላህና በመጨረሻው ቀን የሚያምን ሰው በርሱ ይገሰጽበታል",
+     "ar": "ذَٰلِكَ يُوعَظُ بِهِ مَن كَانَ مِنكُمْ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:233",
+   "ar": "وعلى الوالدات إرضاع أولادهن مدة سنتين كاملتين لمن أراد إتمام الرضاعة، ويجب على الآباء أن يكفُلوا للمرضعات المطلقات طعامهن وكسوتهن، على الوجه المستحسن شرعًا وعرفًا؛ لأن الله لا يكلف نفسًا إلا قدر طاقتها، ولا يحل للوالدين أن يجعلوا المولود وسيلة للمضارة بينهما، ويجب على الوارث عند موت الوالد مثل ما يجب على الوالد قبل موته من النفقة والكسوة. فإن أراد الوالدان فطام المولود قبل انتهاء السنتين فلا حرج عليهما إذا تراضيا وتشاورا في ذلك؛ ليصلا إلى ما فيه مصلحة المولود. وإن اتفق الوالدان على إرضاع المولود من مرضعة أخرى غير والدته فلا حرج عليهما، إذا سلَّم الوالد للأم حقَّها، وسلَّم للمرضعة أجرها بما يتعارفه الناس. وخافوا الله في جميع أحوالكم، واعلموا أن الله بما تعملون بصير، وسيجازيكم على ذلك.",
+   "sentences": [
+    "እናቶች ማጥባትን ለመሙላት ለሻ ሰው ልጆቻቸውን ሙሉ ሁለት ዓመታት ማጥባት አለባቸው፤ አባቶችም ለተፈቱ አጥቢ እናቶች ምግባቸውንና ልብሳቸውን በሸሪዓም በልማድም በተወደደው መንገድ መቻል አለባቸው፤",
+    "ምክንያቱም አላህ ነፍስን ከችሎታዋ በላይ አያስገድድም፤ ወላጆችም ልጁን እርስ በርሳቸው የሚጎዳዱበት መሣሪያ ሊያደርጉት አይፈቀድላቸውም፤ ወራሹም አባቱ ሲሞት አባቱ ከመሞቱ በፊት በእርሱ ላይ ግዴታ የነበረው ቀለብና ልብስ ብጤ ግዴታ አለበት።",
+    "ወላጆቹ ሁለቱ ዓመታት ሳያልቁ ልጁን ከጡት መነጠል ቢፈልጉ፣ ቢዋደዱና በዚያ ቢመካከሩ በእነርሱ ላይ ችግር የለም፤",
+    "የልጁ ጥቅም ያለበትን ያገኙ ዘንድ።",
+    "ወላጆቹ ልጁን ከእናቱ ሌላ በሆነች አጥቢ ለማስጠባት ቢስማሙ፣ አባቱ ለእናቲቱ መብቷን፣ ለአጥቢዋም ሰዎች በሚያውቁት መንገድ ደሞዟን ከሰጠ በእነርሱ ላይ ችግር የለም።",
+    "በሁኔታዎቻችሁ ሁሉ አላህን ፍሩ፤ “አላህም የምትሠሩትን ሁሉ ተመልካች መኾኑን ዕወቁ” [አል-በቀራ 2:233፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ በዚያም ይመነዳችኋል።"
+   ],
+   "text": "እናቶች ማጥባትን ለመሙላት ለሻ ሰው ልጆቻቸውን ሙሉ ሁለት ዓመታት ማጥባት አለባቸው፤ አባቶችም ለተፈቱ አጥቢ እናቶች ምግባቸውንና ልብሳቸውን በሸሪዓም በልማድም በተወደደው መንገድ መቻል አለባቸው፤ ምክንያቱም አላህ ነፍስን ከችሎታዋ በላይ አያስገድድም፤ ወላጆችም ልጁን እርስ በርሳቸው የሚጎዳዱበት መሣሪያ ሊያደርጉት አይፈቀድላቸውም፤ ወራሹም አባቱ ሲሞት አባቱ ከመሞቱ በፊት በእርሱ ላይ ግዴታ የነበረው ቀለብና ልብስ ብጤ ግዴታ አለበት። ወላጆቹ ሁለቱ ዓመታት ሳያልቁ ልጁን ከጡት መነጠል ቢፈልጉ፣ ቢዋደዱና በዚያ ቢመካከሩ በእነርሱ ላይ ችግር የለም፤ የልጁ ጥቅም ያለበትን ያገኙ ዘንድ። ወላጆቹ ልጁን ከእናቱ ሌላ በሆነች አጥቢ ለማስጠባት ቢስማሙ፣ አባቱ ለእናቲቱ መብቷን፣ ለአጥቢዋም ሰዎች በሚያውቁት መንገድ ደሞዟን ከሰጠ በእነርሱ ላይ ችግር የለም። በሁኔታዎቻችሁ ሁሉ አላህን ፍሩ፤ “አላህም የምትሠሩትን ሁሉ ተመልካች መኾኑን ዕወቁ” [አል-በቀራ 2:233፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ በዚያም ይመነዳችኋል።",
+   "backSentences": [
+    "Mothers must nurse their children for two full years, for whoever wishes to complete the nursing; and fathers must provide for divorced nursing mothers their food and clothing in the way approved by the law and custom;",
+    "because Allah does not burden a soul beyond its capacity; and it is not lawful for the parents to make the child a means of harming each other; and upon the heir, when the father dies, is the like of the maintenance and clothing that was due from the father before his death.",
+    "If the parents wish to wean the child before the two years end, there is no blame on them if they agree and consult about it;",
+    "so that they reach what is in the child's interest.",
+    "If the parents agree to have the child nursed by a wet nurse other than his mother, there is no blame on them if the father gives the mother her right and the nurse her wage in the way people know.",
+    "Fear Allah in all your states, \"and know that Allah sees all that you do\" [2:233, translation of the meanings by Sadiq]; and He will recompense you for it."
+   ],
+   "backTranslation": "Mothers must nurse their children for two full years, for whoever wishes to complete the nursing; and fathers must provide for divorced nursing mothers their food and clothing in the way approved by the law and custom; because Allah does not burden a soul beyond its capacity; and it is not lawful for the parents to make the child a means of harming each other; and upon the heir, when the father dies, is the like of the maintenance and clothing that was due from the father before his death. If the parents wish to wean the child before the two years end, there is no blame on them if they agree and consult about it; so that they reach what is in the child's interest. If the parents agree to have the child nursed by a wet nurse other than his mother, there is no blame on them if the father gives the mother her right and the nurse her wage in the way people know. Fear Allah in all your states, \"and know that Allah sees all that you do\" [2:233, translation of the meanings by Sadiq]; and He will recompense you for it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:233",
+     "sura": 2,
+     "aya": 233,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህም የምትሠሩትን ሁሉ ተመልካች መኾኑን ዕወቁ",
+     "ar": "وَاعْلَمُوا أَنَّ اللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:234",
+   "ar": "والذين يموتون منكم، ويتركون زوجات بعدهم، يجب عليهن الانتظار بأنفسهن مدة أربعة أشهر وعشرة أيام، لا يخرجن من منزل الزوجية، ولا يتزيَّنَّ، ولا يتزوجن، فإذا انتهت المدة المذكورة فلا إثم عليكم يا أولياء النساء فيما يفعلن في أنفسهن من الخروج، والتزين، والزواج على الوجه المقرر شرعًا. والله سبحانه وتعالى خبير بأعمالكم ظاهرها وباطنها، وسيجازيكم عليها.",
+   "sentences": [
+    "ከእናንተ የሚሞቱና ሚስቶችን ትተው የሚሄዱ፣ ሚስቶቻቸው አራት ወሮችና ዐሥር ቀናት መጠበቅ አለባቸው፤ ከትዳር ቤት አይወጡም፣ አያጌጡም፣ አያገቡምም፤ የተጠቀሰው ጊዜ ሲያልቅ፣ የሴቶቹ አሳዳጊዎች ሆይ፣ በሸሪዓ በተደነገገው መንገድ በነፍሶቻቸው በሚሠሩት መውጣት፣ ማጌጥና ማግባት በእናንተ ላይ ኃጢአት የለባችሁም።",
+    "አላህ – ጥራት ይገባውና ከፍ ያለው – የሚታየውንም የተደበቀውንም ሥራችሁን ውስጠ ዐዋቂ ነው፤ በእርሱም ይመነዳችኋል።"
+   ],
+   "text": "ከእናንተ የሚሞቱና ሚስቶችን ትተው የሚሄዱ፣ ሚስቶቻቸው አራት ወሮችና ዐሥር ቀናት መጠበቅ አለባቸው፤ ከትዳር ቤት አይወጡም፣ አያጌጡም፣ አያገቡምም፤ የተጠቀሰው ጊዜ ሲያልቅ፣ የሴቶቹ አሳዳጊዎች ሆይ፣ በሸሪዓ በተደነገገው መንገድ በነፍሶቻቸው በሚሠሩት መውጣት፣ ማጌጥና ማግባት በእናንተ ላይ ኃጢአት የለባችሁም። አላህ – ጥራት ይገባውና ከፍ ያለው – የሚታየውንም የተደበቀውንም ሥራችሁን ውስጠ ዐዋቂ ነው፤ በእርሱም ይመነዳችኋል።",
+   "backSentences": [
+    "Those of you who die leaving wives behind, their wives must wait four months and ten days; they do not leave the marital home, do not adorn themselves and do not marry; when the said period ends, there is no sin on you – O guardians of the women – in what they do with themselves of going out, adorning and marrying in the way the law has laid down.",
+    "Allah – glorified and exalted is He – is Acquainted with your deeds, the visible and the hidden, and He will recompense you for them."
+   ],
+   "backTranslation": "Those of you who die leaving wives behind, their wives must wait four months and ten days; they do not leave the marital home, do not adorn themselves and do not marry; when the said period ends, there is no sin on you – O guardians of the women – in what they do with themselves of going out, adorning and marrying in the way the law has laid down. Allah – glorified and exalted is He – is Acquainted with your deeds, the visible and the hidden, and He will recompense you for them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
