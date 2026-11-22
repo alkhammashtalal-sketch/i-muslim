@@ -360,6 +360,104 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:18",
+   "ar": "قال الله تعالى لإبليس: اخرج من الجنة ممقوتًا مطرودًا، لأملأنَّ جهنم منك وممن تبعك من بني آدم أجمعين.",
+   "sentences": [
+    "Allah – Maɗaukaki – Ya ce wa Ibilĩsa: Ka fita daga Aljanna kanã abin ƙyãma, kõrarre; lalle zan cika Jahannama daga gare ka da kuma waɗanda suka bĩ ka daga ɗiyan Ãdam gabã ɗaya."
+   ],
+   "text": "Allah – Maɗaukaki – Ya ce wa Ibilĩsa: Ka fita daga Aljanna kanã abin ƙyãma, kõrarre; lalle zan cika Jahannama daga gare ka da kuma waɗanda suka bĩ ka daga ɗiyan Ãdam gabã ɗaya.",
+   "backSentences": [
+    "Allah – the Exalted – said to Iblis: Go out of the Garden as one loathed, driven away; I will surely fill Jahannam with you and with those of the children of Adam who follow you, all together."
+   ],
+   "backTranslation": "Allah – the Exalted – said to Iblis: Go out of the Garden as one loathed, driven away; I will surely fill Jahannam with you and with those of the children of Adam who follow you, all together.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:20",
+   "ar": "فألقى الشيطان لآدم وحواء وسوسة لإيقاعهما في معصية الله تعالى بالأكل من تلك الشجرة التي نهاهما الله عنها؛ لتكون عاقبتهما انكشاف ما سُتر من عوراتهما، وقال لهما في محاولة المكر بهما: إنما نهاكما ربكما عن الأكل مِن ثمر هذه الشجرة مِن أجل أن لا تكونا ملَكين، ومِن أجل أن لا تكونا من الخالدين في الحياة.",
+   "sentences": [
+    "Sai Shaiɗan ya jẽfa wa Ãdamu da Hawwã'u waswãsi dõmin ya jẽfa su a cikin sãɓa wa Allah – Maɗaukaki – ta hanyar cin wannan itãciya wadda Allah Ya hana su ita;",
+    "dõmin ƙarshensu ya zama bayyanar abin da aka rufe daga al'aurarsu, kuma ya ce musu, yanã ƙoƙarin yi musu makirci: Ubangijinku Ya hana ku cin 'ya'yan wannan itãciya ne kawai dõmin kada ku zama malã'iku biyu, kuma dõmin kada ku kasance daga mãsu dawwama a cikin rãyuwa."
+   ],
+   "text": "Sai Shaiɗan ya jẽfa wa Ãdamu da Hawwã'u waswãsi dõmin ya jẽfa su a cikin sãɓa wa Allah – Maɗaukaki – ta hanyar cin wannan itãciya wadda Allah Ya hana su ita; dõmin ƙarshensu ya zama bayyanar abin da aka rufe daga al'aurarsu, kuma ya ce musu, yanã ƙoƙarin yi musu makirci: Ubangijinku Ya hana ku cin 'ya'yan wannan itãciya ne kawai dõmin kada ku zama malã'iku biyu, kuma dõmin kada ku kasance daga mãsu dawwama a cikin rãyuwa.",
+   "backSentences": [
+    "Then the devil cast whispering to Adam and Eve to make them fall into disobeying Allah – the Exalted – by eating from that tree which Allah had forbidden them;",
+    "so that their end would be the uncovering of what had been covered of their nakedness, and he said to them, trying to plot against them: Your Lord forbade you to eat the fruit of this tree only so that you would not become two angels, and so that you would not be among those who live forever."
+   ],
+   "backTranslation": "Then the devil cast whispering to Adam and Eve to make them fall into disobeying Allah – the Exalted – by eating from that tree which Allah had forbidden them; so that their end would be the uncovering of what had been covered of their nakedness, and he said to them, trying to plot against them: Your Lord forbade you to eat the fruit of this tree only so that you would not become two angels, and so that you would not be among those who live forever.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:21",
+   "ar": "وأقسم الشيطان لآدم وحواء بالله إنه ممن ينصح لهما في مشورته عليهما بالأكل من الشجرة، وهو كاذب في ذلك.",
+   "sentences": [
+    "Kuma Shaiɗan ya yi wa Ãdamu da Hawwã'u rantsuwa da Allah cewa lalle shi yanã daga mãsu yi musu nasĩha a cikin abin da ya nũna musu na cin itãciyar, alhãli kuwa shi maƙaryaci ne a cikin haka."
+   ],
+   "text": "Kuma Shaiɗan ya yi wa Ãdamu da Hawwã'u rantsuwa da Allah cewa lalle shi yanã daga mãsu yi musu nasĩha a cikin abin da ya nũna musu na cin itãciyar, alhãli kuwa shi maƙaryaci ne a cikin haka.",
+   "backSentences": [
+    "And the devil swore to Adam and Eve by Allah that he was among those who gave them sincere advice in what he pointed out to them of eating from the tree, while he was a liar in that."
+   ],
+   "backTranslation": "And the devil swore to Adam and Eve by Allah that he was among those who gave them sincere advice in what he pointed out to them of eating from the tree, while he was a liar in that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:23",
+   "ar": "قال آدم وحواء: ربنا ظلمنا أنفسنا بالأكل من الشجرة، وإن لم تغفر لنا وترحمنا لنكونن ممن أضاعوا حظَّهم في دنياهم وأخراهم. (وهذه الكلمات هي التي تلقاها آدم من ربه، فدعا بها فتاب الله عليه).",
+   "sentences": [
+    "Ãdamu da Hawwã'u suka ce: Ubangijinmu, mun zãlunci kanmu da cin itãciyar, “Kuma idan ba Ka gãfarta mana ba, kuma Ka yi mana rahama, haƙĩƙa, Munã kasancẽwa” [Sũrar Al-A'raf 7:23, ma'anar Alƙur'ãni ta Gummi] daga waɗanda suka yi hasãrar rabonsu a dũniyarsu da Lãhirarsu.",
+    "(Kuma waɗannan kalmõmi sũ ne waɗanda Ãdamu ya karɓa daga Ubangijinsa, sai ya yi addu'a da su, sai Allah Ya karɓi tũbarsa)."
+   ],
+   "text": "Ãdamu da Hawwã'u suka ce: Ubangijinmu, mun zãlunci kanmu da cin itãciyar, “Kuma idan ba Ka gãfarta mana ba, kuma Ka yi mana rahama, haƙĩƙa, Munã kasancẽwa” [Sũrar Al-A'raf 7:23, ma'anar Alƙur'ãni ta Gummi] daga waɗanda suka yi hasãrar rabonsu a dũniyarsu da Lãhirarsu. (Kuma waɗannan kalmõmi sũ ne waɗanda Ãdamu ya karɓa daga Ubangijinsa, sai ya yi addu'a da su, sai Allah Ya karɓi tũbarsa).",
+   "backSentences": [
+    "Adam and Eve said: Our Lord, we have wronged ourselves by eating from the tree, \"and if You do not pardon us, and do not show us mercy, truly, we shall be\" [7:23, translation of the meanings by Gummi] among those who lost their share in their world and their Hereafter.",
+    "(And these are the words that Adam received from his Lord, so he supplicated with them, and Allah accepted his repentance)."
+   ],
+   "backTranslation": "Adam and Eve said: Our Lord, we have wronged ourselves by eating from the tree, \"and if You do not pardon us, and do not show us mercy, truly, we shall be\" [7:23, translation of the meanings by Gummi] among those who lost their share in their world and their Hereafter. (And these are the words that Adam received from his Lord, so he supplicated with them, and Allah accepted his repentance).",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:23",
+     "sura": 7,
+     "aya": 23,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma idan ba Ka gãfarta mana ba, kuma Ka yi mana rahama, haƙĩƙa, Munã kasancẽwa",
+     "ar": "وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:8:2",
    "ar": "إنما المؤمنون بالله حقًا هم الذين إذا ذُكِر الله فزعت قلوبهم، وإذا تليت عليهم آيات القرآن زادتهم إيمانًا مع إيمانهم، لتدبرهم لمعانيه وعلى الله تعالى يتوكلون، فلا يرجون غيره، ولا يرهبون سواه.",
    "sentences": [
