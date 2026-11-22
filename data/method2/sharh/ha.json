@@ -6115,6 +6115,723 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "3727:sharh",
+   "hadith": "3727",
+   "field": "sharh",
+   "ar": "قام حذيفة مع النبي صلى الله عليه وسلم في قيام الليل فأطال الصلاة، قرأ في ركعة واحدة البقرة ثم النساء ثم آل عمران، وكان إذا مر بآية سؤال سأل وإذا مر بآية تسبيح سبح وإذا مر بآية تعوذ تعوذ، في أثناء قراءته، وكانت صلاته متناسقة في الطول، الركوع قريبا من القيام، والسجود قريبا من الركوع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3727",
+   "sentences": [
+    "Huzaifa ya tsaya tare da Annabi tsira da amincin Allah su tabbata agare shi a sallar dare, sai ya tsawaita salla, ya karanta a raka'a ɗaya Suratul Baƙara sannan Nisa'i sannan Ali Imran, kuma ya kasance idan ya wuce wata aya ta tambaya sai ya roƙa, idan ya wuce ayar tasbihi sai ya yi tasbihi, idan kuma ya wuce ayar neman tsari sai ya nemi tsari, a cikin karatunsa, kuma sallarsa ta kasance daidaitacciya a tsawo, ruku'u ya kusa da tsayuwa, sujjada kuma ta kusa da ruku'u."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Huzaifa ya tsaya tare da Annabi tsira da amincin Allah su tabbata agare shi a sallar dare, sai ya tsawaita salla, ya karanta a raka'a ɗaya Suratul Baƙara sannan Nisa'i sannan Ali Imran, kuma ya kasance idan ya wuce wata aya ta tambaya sai ya roƙa, idan ya wuce ayar tasbihi sai ya yi tasbihi, idan kuma ya wuce ayar neman tsari sai ya nemi tsari, a cikin karatunsa, kuma sallarsa ta kasance daidaitacciya a tsawo, ruku'u ya kusa da tsayuwa, sujjada kuma ta kusa da ruku'u.",
+   "backSentences": [
+    "Hudhayfah stood with the Prophet, peace and blessings of Allah be upon him, in the night prayer, and he lengthened the prayer; he recited in one rak'ah al-Baqarah, then al-Nisa', then Al Imran; and when he passed a verse of asking he asked, when he passed a verse of glorification he glorified, and when he passed a verse of seeking refuge he sought refuge, during his recitation; and his prayer was balanced in length: the bowing close to the standing, and the prostration close to the bowing."
+   ],
+   "backTranslation": "Hudhayfah stood with the Prophet, peace and blessings of Allah be upon him, in the night prayer, and he lengthened the prayer; he recited in one rak'ah al-Baqarah, then al-Nisa', then Al Imran; and when he passed a verse of asking he asked, when he passed a verse of glorification he glorified, and when he passed a verse of seeking refuge he sought refuge, during his recitation; and his prayer was balanced in length: the bowing close to the standing, and the prostration close to the bowing.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ruku",
+    "s.salah",
+    "s.saw",
+    "s.sujud"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3727:benefits",
+   "hadith": "3727",
+   "field": "benefits",
+   "ar": [
+    "جواز صلاة الليل في جماعة، لا على وجه المداومة.",
+    "يستحب تطويل القيام في صلاة الليل.",
+    "استحباب تطويل الركوع والاعتدال والسجود وجعله نحوا من القيام.",
+    "جواز القراءة في صلاة الليل على غير ترتيب سور المصحف.",
+    "استحباب تكرار التسبيح في الركوع والسجود ولا حصر له في صلاة الليل.",
+    "قراءة القرآن تكون بتدبر لآياته وفهم لمعانيه.",
+    "يستحب تسبيح الله -تعالى- إذا مر بآية فيها تسبيح.",
+    "يستحب أن يكون القيام والركوع والاعتدال والسجود قريبا من السواء.",
+    "جواز إطلاق البقرة وآل عمران دون إضافة سورة كذا.",
+    "اجتهاد النبي -صلى الله عليه وسلم- في العبادة، ومجاهدته لنفسه في طاعة الله.",
+    "فيه فضيلة حذيفة بن اليمان -رضي الله عنهما- حيث قام مع رسول الله -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3727",
+   "sentences": [
+    "Halaccin sallar dare a cikin jam'i, ba a matsayin dawwama ba.",
+    "Ana son tsawaita tsayuwa a sallar dare.",
+    "Son tsawaita ruku'u da miƙewa daga gare shi da sujjada, da sanya su kusa da tsayuwa.",
+    "Halaccin karatu a sallar dare ba bisa jerin surorin Mus'hafi ba.",
+    "Son maimaita tasbihi a ruku'u da sujjada, kuma babu iyaka gare shi a sallar dare.",
+    "Karatun Alƙur'ani yana kasancewa ne da tadabburin ayoyinsa da fahimtar ma'anoninsa.",
+    "Ana son yin tasbihin Allah Maɗaukakin sarki idan mutum ya wuce wata aya da tasbihi yake cikinta.",
+    "Ana son tsayuwa da ruku'u da miƙewa da sujjada su kasance kusan daidai.",
+    "Halaccin faɗin Baƙara da Ali Imran ba tare da ƙara kalmar Suratu ba.",
+    "Ƙoƙarin Annabi tsira da amincin Allah su tabbata agare shi a cikin ibada, da yaƙar ransa wajen biyayya ga Allah.",
+    "A cikinsa akwai falalar Huzaifa ɗan Yaman, Allah ya yarda da su, inda ya tsaya tare da Manzon Allah tsira da amincin Allah su tabbata agare shi."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": [
+    "Halaccin sallar dare a cikin jam'i, ba a matsayin dawwama ba.",
+    "Ana son tsawaita tsayuwa a sallar dare.",
+    "Son tsawaita ruku'u da miƙewa daga gare shi da sujjada, da sanya su kusa da tsayuwa.",
+    "Halaccin karatu a sallar dare ba bisa jerin surorin Mus'hafi ba.",
+    "Son maimaita tasbihi a ruku'u da sujjada, kuma babu iyaka gare shi a sallar dare.",
+    "Karatun Alƙur'ani yana kasancewa ne da tadabburin ayoyinsa da fahimtar ma'anoninsa.",
+    "Ana son yin tasbihin Allah Maɗaukakin sarki idan mutum ya wuce wata aya da tasbihi yake cikinta.",
+    "Ana son tsayuwa da ruku'u da miƙewa da sujjada su kasance kusan daidai.",
+    "Halaccin faɗin Baƙara da Ali Imran ba tare da ƙara kalmar Suratu ba.",
+    "Ƙoƙarin Annabi tsira da amincin Allah su tabbata agare shi a cikin ibada, da yaƙar ransa wajen biyayya ga Allah.",
+    "A cikinsa akwai falalar Huzaifa ɗan Yaman, Allah ya yarda da su, inda ya tsaya tare da Manzon Allah tsira da amincin Allah su tabbata agare shi."
+   ],
+   "backSentences": [
+    "The permissibility of the night prayer in congregation, not as a constant practice.",
+    "Lengthening the standing in the night prayer is recommended.",
+    "The recommendation of lengthening the bowing, the straightening up and the prostration, and making them close to the standing.",
+    "The permissibility of reciting in the night prayer not in the order of the surahs of the Mushaf.",
+    "The recommendation of repeating the glorification in the bowing and the prostration, with no limit to it in the night prayer.",
+    "Reciting the Quran is with reflection on its verses and understanding of its meanings.",
+    "Glorifying Allah the Exalted is recommended when one passes a verse in which there is glorification.",
+    "It is recommended that the standing, the bowing, the straightening up and the prostration be nearly equal.",
+    "The permissibility of saying al-Baqarah and Al Imran without adding the word surah.",
+    "The striving of the Prophet, peace and blessings of Allah be upon him, in worship, and his struggling with himself in obedience to Allah.",
+    "In it is the merit of Hudhayfah ibn al-Yaman, may Allah be pleased with them both, in that he stood with the Messenger of Allah, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "The permissibility of the night prayer in congregation, not as a constant practice. Lengthening the standing in the night prayer is recommended. The recommendation of lengthening the bowing, the straightening up and the prostration, and making them close to the standing. The permissibility of reciting in the night prayer not in the order of the surahs of the Mushaf. The recommendation of repeating the glorification in the bowing and the prostration, with no limit to it in the night prayer. Reciting the Quran is with reflection on its verses and understanding of its meanings. Glorifying Allah the Exalted is recommended when one passes a verse in which there is glorification. It is recommended that the standing, the bowing, the straightening up and the prostration be nearly equal. The permissibility of saying al-Baqarah and Al Imran without adding the word surah. The striving of the Prophet, peace and blessings of Allah be upon him, in worship, and his struggling with himself in obedience to Allah. In it is the merit of Hudhayfah ibn al-Yaman, may Allah be pleased with them both, in that he stood with the Messenger of Allah, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.ruku",
+    "s.saw",
+    "s.sujud",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3729:sharh",
+   "hadith": "3729",
+   "field": "sharh",
+   "ar": "يحدثنا عَمْرُو بن تَغْلِبَ رضي الله عنه: \"أن النبي صلى الله عليه وسلم أُتِيَ بمال أو بسَبْيٍ\" وهو ما يُؤخذ من العدو في الحرب من الأسرى عبيدا أو إماء \"فقسمه، فأعطى رجالًا، وترك رجالًا\" أي: أعطى بعض الناس تأليفا لقلوبهم، وترك البعض الآخر ثقة بهم، لما مَنَحَهُم الله من قوة الإيمان واليقين، \" فبَلغه أن الذين ترك عَتَبُوا \" أي: لامُوا عليه فيما بينهم ، ظنًا منهم ـرضي الله عنهم- أنه صلى الله عليه وسلم : إنما أعطى أولئك لمزِية في دينهم. \n فجمعهم النبي صلى الله عليه وسلم وقام فيهم خطيبا، فحمد الله ثم أثنى عليه بما هو أهله ، ثم قال: أما بعد ، فوالله إني لأعطي الرجل وأدع الرجل، والذي أدعْ أحب إلي من الذي أعطي \" \nأي: ليس المعنى: أنني إذا أعطيت بعضهم ولم أعط الآخر دليل على محبتي لهم دون الآخرين، بل إن الذين أدعهم ولا أعطيهم هُم أحبُّ إلي ممن أعطيهم. \nثم بَيَّنَ لهم سبب إعطاء بعضهم دون بعض فقال: \" ولكني إنما أعطي أقواما لما أرى في قلوبهم من الجَزَعِ والهَلَع \" أي: من شدة الألم والضَّجَر الذي يُصيب نفوسهم لو لم يعطوا من الغنيمة، فأعطيهم تأليفا لقلوبهم، وتطييبا لنفوسهم.\n\"وأَكِلُ أقواما إلى ما جعل الله في قلوبهم من الغِنى\" أي: وأترك أقواما فلا أعطيهم لأني أكِلهم إلى ما وضع الله في قلوبهم من القناعة وغنى النفس، \"والخير\" أي وقوة الإيمان واليقين \"منهم عمرو بن تغلب\" أي: من الناس الَّذين أمنع عنهم العطاء اتكالا على ما عندهم من الإيمان \"عَمْرُو بن تَغْلِبَ\". \nوفي الحديث الآخر: \"إني لأعطي الرجل وغيره أحب إليَّ منه، خَشية أن يكب في النار على وجهه\" رواه مسلم \n قال عَمْرُو ـرضي الله عنه- عندما سمع النبي صلى الله عليه وسلم يثني عليه: \"فوالله ما أحب أن لي بكلمة رسول الله صلى الله عليه وسلم حُمْر النَّعَم\" أي: أقسم بالله لا أرضى بهذا الثناء الذي كرمني به النبي صلى الله عليه وسلم بديلا ولو أعطيت أنفس أموال العرب التي هي الجمال الحُمر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3729",
+   "sentences": [
+    "Amr ɗan Taghlib, Allah Ya yarda da shi, yana ba mu labari: «أن النبي صلى الله عليه وسلم أُتِيَ بمال أو بسَبْيٍ», shi ne abin da ake kamawa daga maƙiya a yaƙi na fursunoni, bayi maza ko mata, «فقسمه، فأعطى رجالًا، وترك رجالًا», wato: ya ba wasu mutane don ya lallashi zukatansu, ya bar wasu don amincewa da su, saboda abin da Allah Ya ba su na ƙarfin imani da yaƙini, «فبَلغه أن الذين ترك عَتَبُوا», wato: sun zarge shi a tsakaninsu, suna zaton, Allah ya yarda da su, cewa shi tsira da amincin Allah su tabbata agare shi ya ba waɗancan ne saboda wata fifiko a addininsu.",
+    "Sai Annabi tsira da amincin Allah su tabbata agare shi ya tara su ya tsaya a cikinsu yana huɗuba, ya gode wa Allah sannan ya yabe Shi da abin da Ya cancanta, «ثم قال: أما بعد ، فوالله إني لأعطي الرجل وأدع الرجل، والذي أدعْ أحب إلي من الذي أعطي».",
+    "Wato: ma'anar ba ita ce: idan na ba wasu daga cikinsu ban ba wani ba, hakan dalili ne a kan cewa ina son su fiye da waɗansu ba, a'a, waɗanda nake barin su ban ba su ba sun fi soyuwa a gare ni fiye da waɗanda nake ba su.",
+    "Sannan ya bayyana musu dalilin ba wasu banda wasu, sai ya ce: «ولكني إنما أعطي أقواما لما أرى في قلوبهم من الجَزَعِ والهَلَع», wato: na tsananin raɗaɗi da ƙosawa da ke samun rayukansu idan ba a ba su daga ganima ba, sai nake ba su don lallashin zukatansu da faranta rayukansu.",
+    "«وأَكِلُ أقواما إلى ما جعل الله في قلوبهم من الغِنى», wato: ina barin wasu mutane ban ba su ba domin ina dogara da su ga abin da Allah Ya sanya a zukatansu na wadatar zuci da wadatar rai, «والخير», wato da ƙarfin imani da yaƙini, «منهم عمرو بن تغلب», wato: «عمرو بن تغلب» yana daga cikin mutanen da nake hana su kyauta saboda dogaro da abin da yake tare da su na imani: «عَمْرُو بن تَغْلِبَ».",
+    "A cikin wani hadisin kuma: «إني لأعطي الرجل وغيره أحب إليَّ منه، خَشية أن يكب في النار على وجهه», Muslim ne ya rawaito shi.",
+    "Amr, Allah Ya yarda da shi, ya ce lokacin da ya ji Annabi tsira da amincin Allah su tabbata agare shi yana yabonsa: «فوالله ما أحب أن لي بكلمة رسول الله صلى الله عليه وسلم حُمْر النَّعَم», wato: na rantse da Allah ba zan yarda da wani abu a madadin wannan yabon da Annabi tsira da amincin Allah su tabbata agare shi ya karrama ni da shi ba, ko da an ba ni mafi darajar dukiyar Larabawa, wato jajayen raƙuma."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": "Amr ɗan Taghlib, Allah Ya yarda da shi, yana ba mu labari: «أن النبي صلى الله عليه وسلم أُتِيَ بمال أو بسَبْيٍ», shi ne abin da ake kamawa daga maƙiya a yaƙi na fursunoni, bayi maza ko mata, «فقسمه، فأعطى رجالًا، وترك رجالًا», wato: ya ba wasu mutane don ya lallashi zukatansu, ya bar wasu don amincewa da su, saboda abin da Allah Ya ba su na ƙarfin imani da yaƙini, «فبَلغه أن الذين ترك عَتَبُوا», wato: sun zarge shi a tsakaninsu, suna zaton, Allah ya yarda da su, cewa shi tsira da amincin Allah su tabbata agare shi ya ba waɗancan ne saboda wata fifiko a addininsu.\n\nSai Annabi tsira da amincin Allah su tabbata agare shi ya tara su ya tsaya a cikinsu yana huɗuba, ya gode wa Allah sannan ya yabe Shi da abin da Ya cancanta, «ثم قال: أما بعد ، فوالله إني لأعطي الرجل وأدع الرجل، والذي أدعْ أحب إلي من الذي أعطي».\n\nWato: ma'anar ba ita ce: idan na ba wasu daga cikinsu ban ba wani ba, hakan dalili ne a kan cewa ina son su fiye da waɗansu ba, a'a, waɗanda nake barin su ban ba su ba sun fi soyuwa a gare ni fiye da waɗanda nake ba su.\n\nSannan ya bayyana musu dalilin ba wasu banda wasu, sai ya ce: «ولكني إنما أعطي أقواما لما أرى في قلوبهم من الجَزَعِ والهَلَع», wato: na tsananin raɗaɗi da ƙosawa da ke samun rayukansu idan ba a ba su daga ganima ba, sai nake ba su don lallashin zukatansu da faranta rayukansu.\n\n«وأَكِلُ أقواما إلى ما جعل الله في قلوبهم من الغِنى», wato: ina barin wasu mutane ban ba su ba domin ina dogara da su ga abin da Allah Ya sanya a zukatansu na wadatar zuci da wadatar rai, «والخير», wato da ƙarfin imani da yaƙini, «منهم عمرو بن تغلب», wato: «عمرو بن تغلب» yana daga cikin mutanen da nake hana su kyauta saboda dogaro da abin da yake tare da su na imani: «عَمْرُو بن تَغْلِبَ».\n\nA cikin wani hadisin kuma: «إني لأعطي الرجل وغيره أحب إليَّ منه، خَشية أن يكب في النار على وجهه», Muslim ne ya rawaito shi.\n\nAmr, Allah Ya yarda da shi, ya ce lokacin da ya ji Annabi tsira da amincin Allah su tabbata agare shi yana yabonsa: «فوالله ما أحب أن لي بكلمة رسول الله صلى الله عليه وسلم حُمْر النَّعَم», wato: na rantse da Allah ba zan yarda da wani abu a madadin wannan yabon da Annabi tsira da amincin Allah su tabbata agare shi ya karrama ni da shi ba, ko da an ba ni mafi darajar dukiyar Larabawa, wato jajayen raƙuma.",
+   "backSentences": [
+    "Amr ibn Taghlib, may Allah be pleased with him, tells us: «أن النبي صلى الله عليه وسلم أُتِيَ بمال أو بسَبْيٍ», which is what is taken from the enemy in war of captives, male or female slaves, «فقسمه، فأعطى رجالًا، وترك رجالًا», that is: he gave some people to reconcile their hearts and left the others out of trust in them, because of the strength of faith and certainty Allah had given them, «فبَلغه أن الذين ترك عَتَبُوا», that is: they blamed him among themselves, thinking, may Allah be pleased with them, that he, peace and blessings of Allah be upon him, had given those only for some merit in their religion.",
+    "So the Prophet, peace and blessings of Allah be upon him, gathered them and stood among them delivering a sermon; he praised Allah, then extolled Him as He deserves, «ثم قال: أما بعد ، فوالله إني لأعطي الرجل وأدع الرجل، والذي أدعْ أحب إلي من الذي أعطي».",
+    "That is: the meaning is not that if I give some of them and do not give the other, it is a proof of my love for them over the others; rather, those whom I leave and do not give are dearer to me than those whom I give.",
+    "Then he explained to them the reason for giving some and not others, and said: «ولكني إنما أعطي أقواما لما أرى في قلوبهم من الجَزَعِ والهَلَع», that is: of the severe pain and distress that would afflict their souls if they were not given from the spoils, so I give them to reconcile their hearts and to please their souls.",
+    "«وأَكِلُ أقواما إلى ما جعل الله في قلوبهم من الغِنى», that is: I leave some people and do not give them, because I entrust them to what Allah has placed in their hearts of contentment and richness of soul, «والخير», that is, and the strength of faith and certainty, «منهم عمرو بن تغلب», that is: «عمرو بن تغلب» is of the people from whom I withhold the gift, relying on the faith they have: «عَمْرُو بن تَغْلِبَ».",
+    "And in the other hadith: «إني لأعطي الرجل وغيره أحب إليَّ منه، خَشية أن يكب في النار على وجهه», narrated by Muslim.",
+    "Amr, may Allah be pleased with him, said when he heard the Prophet, peace and blessings of Allah be upon him, praising him: «فوالله ما أحب أن لي بكلمة رسول الله صلى الله عليه وسلم حُمْر النَّعَم», that is: I swear by Allah, I would not accept anything in place of this praise with which the Prophet, peace and blessings of Allah be upon him, honoured me, even if I were given the most precious wealth of the Arabs, which is the red camels."
+   ],
+   "backTranslation": "Amr ibn Taghlib, may Allah be pleased with him, tells us: «أن النبي صلى الله عليه وسلم أُتِيَ بمال أو بسَبْيٍ», which is what is taken from the enemy in war of captives, male or female slaves, «فقسمه، فأعطى رجالًا، وترك رجالًا», that is: he gave some people to reconcile their hearts and left the others out of trust in them, because of the strength of faith and certainty Allah had given them, «فبَلغه أن الذين ترك عَتَبُوا», that is: they blamed him among themselves, thinking, may Allah be pleased with them, that he, peace and blessings of Allah be upon him, had given those only for some merit in their religion. So the Prophet, peace and blessings of Allah be upon him, gathered them and stood among them delivering a sermon; he praised Allah, then extolled Him as He deserves, «ثم قال: أما بعد ، فوالله إني لأعطي الرجل وأدع الرجل، والذي أدعْ أحب إلي من الذي أعطي». That is: the meaning is not that if I give some of them and do not give the other, it is a proof of my love for them over the others; rather, those whom I leave and do not give are dearer to me than those whom I give. Then he explained to them the reason for giving some and not others, and said: «ولكني إنما أعطي أقواما لما أرى في قلوبهم من الجَزَعِ والهَلَع», that is: of the severe pain and distress that would afflict their souls if they were not given from the spoils, so I give them to reconcile their hearts and to please their souls. «وأَكِلُ أقواما إلى ما جعل الله في قلوبهم من الغِنى», that is: I leave some people and do not give them, because I entrust them to what Allah has placed in their hearts of contentment and richness of soul, «والخير», that is, and the strength of faith and certainty, «منهم عمرو بن تغلب», that is: «عمرو بن تغلب» is of the people from whom I withhold the gift, relying on the faith they have: «عَمْرُو بن تَغْلِبَ». And in the other hadith: «إني لأعطي الرجل وغيره أحب إليَّ منه، خَشية أن يكب في النار على وجهه», narrated by Muslim. Amr, may Allah be pleased with him, said when he heard the Prophet, peace and blessings of Allah be upon him, praising him: «فوالله ما أحب أن لي بكلمة رسول الله صلى الله عليه وسلم حُمْر النَّعَم», that is: I swear by Allah, I would not accept anything in place of this praise with which the Prophet, peace and blessings of Allah be upon him, honoured me, even if I were given the most precious wealth of the Arabs, which is the red camels.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أن النبي صلى الله عليه وسلم أُتِيَ بمال أو بسَبْيٍ",
+    "فقسمه، فأعطى رجالًا، وترك رجالًا",
+    "فبَلغه أن الذين ترك عَتَبُوا",
+    "ثم قال: أما بعد ، فوالله إني لأعطي الرجل وأدع الرجل، والذي أدعْ أحب إلي من الذي أعطي",
+    "ولكني إنما أعطي أقواما لما أرى في قلوبهم من الجَزَعِ والهَلَع",
+    "وأَكِلُ أقواما إلى ما جعل الله في قلوبهم من الغِنى",
+    "والخير",
+    "منهم عمرو بن تغلب",
+    "عمرو بن تغلب",
+    "عَمْرُو بن تَغْلِبَ",
+    "إني لأعطي الرجل وغيره أحب إليَّ منه، خَشية أن يكب في النار على وجهه",
+    "فوالله ما أحب أن لي بكلمة رسول الله صلى الله عليه وسلم حُمْر النَّعَم"
+   ],
+   "keptMore": [
+    {
+     "ar": "عمرو بن تغلب",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3729:benefits",
+   "hadith": "3729",
+   "field": "benefits",
+   "ar": [
+    "السنة في الخُطبة البدء بالحمد والثناء على الله بما هو أهله.",
+    "المال والمتاع ليس مقياس كرامة الإنسان ومكانته.",
+    "حكمة رسول الله صلى الله عليه وسلم في تأليف القلوب وإنقاذها من الهلاك.",
+    "تصرف الإمام في المال والعطاء حسب المصلحة العامة.",
+    "الحث على الرضا بما يأتي المسلم من رزق دون سؤال أو إلحاح.",
+    "سرور المؤمن وفرحه بما يبدو منه من خير.",
+    "فضيلة عَمَرِو بن تَغْلِبْ رضي الله عنه.",
+    "جواز الحلف من غير استحلاف.",
+    "تأليف القلوب بالمال ."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3729",
+   "sentences": [
+    "Sunna a huɗuba ita ce farawa da godiya da yabon Allah da abin da Ya cancanta.",
+    "Dukiya da kayan duniya ba su ne ma'aunin darajar mutum da matsayinsa ba.",
+    "Hikimar Manzon Allah tsira da amincin Allah su tabbata agare shi wajen lallashin zukata da tseratar da su daga halaka.",
+    "Yadda shugaba yake sarrafa dukiya da kyauta gwargwadon maslaha ta gama gari.",
+    "Kwaɗaitarwa a kan yarda da abin da Musulmi yake samu na arziki ba tare da roƙo ko naci ba.",
+    "Farin cikin mumini da murnarsa da abin da ya bayyana daga gare shi na alheri.",
+    "Falalar Amr ɗan Taghlib, Allah Ya yarda da shi.",
+    "Halaccin yin rantsuwa ba tare da an nemi mutum ya rantse ba.",
+    "Lallashin zukata da dukiya."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Sunna a huɗuba ita ce farawa da godiya da yabon Allah da abin da Ya cancanta.",
+    "Dukiya da kayan duniya ba su ne ma'aunin darajar mutum da matsayinsa ba.",
+    "Hikimar Manzon Allah tsira da amincin Allah su tabbata agare shi wajen lallashin zukata da tseratar da su daga halaka.",
+    "Yadda shugaba yake sarrafa dukiya da kyauta gwargwadon maslaha ta gama gari.",
+    "Kwaɗaitarwa a kan yarda da abin da Musulmi yake samu na arziki ba tare da roƙo ko naci ba.",
+    "Farin cikin mumini da murnarsa da abin da ya bayyana daga gare shi na alheri.",
+    "Falalar Amr ɗan Taghlib, Allah Ya yarda da shi.",
+    "Halaccin yin rantsuwa ba tare da an nemi mutum ya rantse ba.",
+    "Lallashin zukata da dukiya."
+   ],
+   "backSentences": [
+    "The Sunnah in the sermon is to begin with praise and extolling Allah as He deserves.",
+    "Wealth and goods are not the measure of a person's honour and standing.",
+    "The wisdom of the Messenger of Allah, peace and blessings of Allah be upon him, in reconciling hearts and saving them from ruin.",
+    "The ruler's handling of wealth and gifts according to the general interest.",
+    "Urging contentment with the provision that comes to the Muslim without asking or insistence.",
+    "The believer's happiness and joy at the good that appears from him.",
+    "The merit of Amr ibn Taghlib, may Allah be pleased with him.",
+    "The permissibility of swearing without being asked to swear.",
+    "Reconciling hearts with wealth."
+   ],
+   "backTranslation": "The Sunnah in the sermon is to begin with praise and extolling Allah as He deserves. Wealth and goods are not the measure of a person's honour and standing. The wisdom of the Messenger of Allah, peace and blessings of Allah be upon him, in reconciling hearts and saving them from ruin. The ruler's handling of wealth and gifts according to the general interest. Urging contentment with the provision that comes to the Muslim without asking or insistence. The believer's happiness and joy at the good that appears from him. The merit of Amr ibn Taghlib, may Allah be pleased with him. The permissibility of swearing without being asked to swear. Reconciling hearts with wealth.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3743:sharh",
+   "hadith": "3743",
+   "field": "sharh",
+   "ar": "يخبر عبد الله بن مسعود رضي الله عنه أنهم كانوا في غزوة حنين، وهي: غزوة الطائف التي كانت بعد فتح مكة، غزاهم الرسول صلى الله عليه وسلم وغنم منهم غنائم كثيرة جدا: من إبل، وغنم، ودراهم، ودنانير، ثم إن النبي صلى الله عليه وسلم نزل بالجعرانة، وهي محل عند منتهى الحرم من جهة الطائف، نزل بها وقسم صلى الله عليه وسلم الغنائم بين من حضر هذه الغزوة، فأعطى الأقرع بن حابس مائة من الإبل، وأعطى عيينة بن حصن مائة من الإبل، وأعطى ناسًا من أشراف العرب؛ يتألفهم على الإسلام؛ فإذا حسن إسلام هؤلاء بسبب العطايا والمال أسلم من وراءهم ممن يتبعهم، وكان في ذلك قوة وعزة للإسلام، وأما أقوياء الإيمان فقد تركهم صلى الله عليه وسلم اعتمادًا على ما عندهم من الإيمان. \nفقال رجل بعد أن رأى حال النبي صلى الله عليه وسلم في تقسيم الغنائم على رؤساء القبائل وأشراف القوم، وترك بعض القوم: والله إن هذه قسمة ما عُدل فيها وما أريد فيها وجه الله.\nفلما سمع ابن مسعود رضي الله عنه هذه الكلمة ذهب مسرعا إلى النبي صلى الله عليه وسلم وأقسم قبل لأن يأتيه أنه سيخبره بها، ولما أخبره بالخبر، اشتد غضبه -عليه الصلاة والسلام-، وتغير وجه حتى كان كالصبغ الأحمر الخالص، ثم قال: فمن يعدل إذا لم يعدل الله ورسوله؟ يستنكر قوله.\nثم قال -عليه الصلاة والسلام-: يرحم الله موسى، لقد أوذي بأكثر من هذا فصبر.\nولما رأى ابن مسعود رضي الله عنه من حال النبي -صلى الله عليه وسلم-، قال رضي الله عنه : إذا سمعتُ قولا من أولئك القوم، من الأقوال المنكرة، فلن أخبر بها النبي صلى الله عليه وسلم بذلك؛ لما رآه من شدة غضبه صلى الله عليه وسلم ، ما دام أنه لا يعود على النبي صلى الله عليه وسلم ولا على الإسلام بضرر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3743",
+   "sentences": [
+    "Abdullahi ɗan Mas'ud, Allah Ya yarda da shi, yana ba da labari cewa sun kasance a yaƙin Hunain, shi ne: yaƙin Ɗa'if wanda ya kasance bayan buɗe Makka, Manzo tsira da amincin Allah su tabbata agare shi ya yaƙe su ya kuma samu ganima mai yawan gaske daga gare su: na raƙuma, da tumaki, da dirhamomi, da dinarai, sannan Annabi tsira da amincin Allah su tabbata agare shi ya sauka a Ji'irrana, wato wani wuri ne a ƙarshen Harami ta ɓangaren Ɗa'if, ya sauka a can ya kuma raba, tsira da amincin Allah su tabbata agare shi, ganimar tsakanin waɗanda suka halarci wannan yaƙin: «فأعطى الأقرع بن حابس مائة من الإبل، وأعطى عيينة بن حصن مائة من الإبل، وأعطى ناسًا من أشراف العرب»;",
+    "yana lallashinsu a kan Musulunci;",
+    "idan Musuluncin waɗannan ya kyautata saboda kyaututtuka da dukiya, waɗanda suke bayansu daga mabiyansu za su musulunta, kuma a cikin hakan akwai ƙarfi da ɗaukaka ga Musulunci, amma masu ƙarfin imani, ya bar su, tsira da amincin Allah su tabbata agare shi, saboda dogaro da abin da ke tare da su na imani.",
+    "Sai wani mutum ya ce bayan ya ga yadda Annabi tsira da amincin Allah su tabbata agare shi ya raba ganima ga shugabannin kabilu da manyan mutane, ya kuma bar wasu mutane: «والله إن هذه قسمة ما عُدل فيها وما أريد فيها وجه الله».",
+    "Lokacin da Ibnu Mas'ud, Allah Ya yarda da shi, ya ji wannan kalmar, sai ya tafi da sauri zuwa ga Annabi tsira da amincin Allah su tabbata agare shi, ya kuma rantse kafin ya zo masa cewa zai ba shi labarinta, lokacin da ya ba shi labarin, fushinsa, tsira da aminci su tabbata agare shi, ya tsananta, fuskarsa ta canza har ta zama kamar rini ja zalla, «ثم قال: فمن يعدل إذا لم يعدل الله ورسوله»?",
+    "Yana ƙin maganarsa.",
+    "Sannan ya ce, tsira da aminci su tabbata agare shi: «يرحم الله موسى، لقد أوذي بأكثر من هذا فصبر».",
+    "Lokacin da Ibnu Mas'ud, Allah Ya yarda da shi, ya ga halin Annabi tsira da amincin Allah su tabbata agare shi, sai ya ce, Allah Ya yarda da shi: Idan na ji wata magana daga waɗancan mutanen, daga cikin maganganu munana, ba zan sake ba Annabi tsira da amincin Allah su tabbata agare shi labarin haka ba;",
+    "saboda abin da ya gani na tsananin fushinsa tsira da amincin Allah su tabbata agare shi, matuƙar hakan ba zai jawo cuta ga Annabi tsira da amincin Allah su tabbata agare shi ko ga Musulunci ba."
+   ],
+   "breaks": [
+    0,
+    3,
+    4,
+    6,
+    7
+   ],
+   "text": "Abdullahi ɗan Mas'ud, Allah Ya yarda da shi, yana ba da labari cewa sun kasance a yaƙin Hunain, shi ne: yaƙin Ɗa'if wanda ya kasance bayan buɗe Makka, Manzo tsira da amincin Allah su tabbata agare shi ya yaƙe su ya kuma samu ganima mai yawan gaske daga gare su: na raƙuma, da tumaki, da dirhamomi, da dinarai, sannan Annabi tsira da amincin Allah su tabbata agare shi ya sauka a Ji'irrana, wato wani wuri ne a ƙarshen Harami ta ɓangaren Ɗa'if, ya sauka a can ya kuma raba, tsira da amincin Allah su tabbata agare shi, ganimar tsakanin waɗanda suka halarci wannan yaƙin: «فأعطى الأقرع بن حابس مائة من الإبل، وأعطى عيينة بن حصن مائة من الإبل، وأعطى ناسًا من أشراف العرب»; yana lallashinsu a kan Musulunci; idan Musuluncin waɗannan ya kyautata saboda kyaututtuka da dukiya, waɗanda suke bayansu daga mabiyansu za su musulunta, kuma a cikin hakan akwai ƙarfi da ɗaukaka ga Musulunci, amma masu ƙarfin imani, ya bar su, tsira da amincin Allah su tabbata agare shi, saboda dogaro da abin da ke tare da su na imani.\n\nSai wani mutum ya ce bayan ya ga yadda Annabi tsira da amincin Allah su tabbata agare shi ya raba ganima ga shugabannin kabilu da manyan mutane, ya kuma bar wasu mutane: «والله إن هذه قسمة ما عُدل فيها وما أريد فيها وجه الله».\n\nLokacin da Ibnu Mas'ud, Allah Ya yarda da shi, ya ji wannan kalmar, sai ya tafi da sauri zuwa ga Annabi tsira da amincin Allah su tabbata agare shi, ya kuma rantse kafin ya zo masa cewa zai ba shi labarinta, lokacin da ya ba shi labarin, fushinsa, tsira da aminci su tabbata agare shi, ya tsananta, fuskarsa ta canza har ta zama kamar rini ja zalla, «ثم قال: فمن يعدل إذا لم يعدل الله ورسوله»? Yana ƙin maganarsa.\n\nSannan ya ce, tsira da aminci su tabbata agare shi: «يرحم الله موسى، لقد أوذي بأكثر من هذا فصبر».\n\nLokacin da Ibnu Mas'ud, Allah Ya yarda da shi, ya ga halin Annabi tsira da amincin Allah su tabbata agare shi, sai ya ce, Allah Ya yarda da shi: Idan na ji wata magana daga waɗancan mutanen, daga cikin maganganu munana, ba zan sake ba Annabi tsira da amincin Allah su tabbata agare shi labarin haka ba; saboda abin da ya gani na tsananin fushinsa tsira da amincin Allah su tabbata agare shi, matuƙar hakan ba zai jawo cuta ga Annabi tsira da amincin Allah su tabbata agare shi ko ga Musulunci ba.",
+   "backSentences": [
+    "Abdullah ibn Mas'ud, may Allah be pleased with him, tells that they were in the battle of Hunayn, which is the battle of Ta'if that came after the conquest of Makkah; the Messenger, peace and blessings of Allah be upon him, fought them and took very many spoils from them: camels, sheep, dirhams and dinars; then the Prophet, peace and blessings of Allah be upon him, stopped at al-Ji'ranah, a place at the end of the Haram on the side of Ta'if; he stopped there and divided, peace and blessings of Allah be upon him, the spoils among those who attended this battle: «فأعطى الأقرع بن حابس مائة من الإبل، وأعطى عيينة بن حصن مائة من الإبل، وأعطى ناسًا من أشراف العرب»;",
+    "reconciling them to Islam;",
+    "so if the Islam of these became good because of the gifts and wealth, those behind them who follow them would become Muslim, and in that was strength and might for Islam; as for those strong in faith, he, peace and blessings of Allah be upon him, left them, relying on the faith they had.",
+    "Then a man said, after he saw how the Prophet, peace and blessings of Allah be upon him, divided the spoils among the chiefs of the tribes and the nobles of the people, and left some people out: «والله إن هذه قسمة ما عُدل فيها وما أريد فيها وجه الله».",
+    "When Ibn Mas'ud, may Allah be pleased with him, heard this word, he went quickly to the Prophet, peace and blessings of Allah be upon him, and swore before coming to him that he would tell him of it; and when he told him the news, his anger, peace and blessings be upon him, grew intense, and his face changed until it was like pure red dye, «ثم قال: فمن يعدل إذا لم يعدل الله ورسوله»?",
+    "Disapproving of his words.",
+    "Then he said, peace and blessings be upon him: «يرحم الله موسى، لقد أوذي بأكثر من هذا فصبر».",
+    "And when Ibn Mas'ud, may Allah be pleased with him, saw the state of the Prophet, peace and blessings of Allah be upon him, he said, may Allah be pleased with him: If I hear a saying from those people, of the objectionable sayings, I will not tell the Prophet, peace and blessings of Allah be upon him, of it;",
+    "because of the intensity of his anger he had seen, peace and blessings of Allah be upon him, as long as it brings no harm to the Prophet, peace and blessings of Allah be upon him, or to Islam."
+   ],
+   "backTranslation": "Abdullah ibn Mas'ud, may Allah be pleased with him, tells that they were in the battle of Hunayn, which is the battle of Ta'if that came after the conquest of Makkah; the Messenger, peace and blessings of Allah be upon him, fought them and took very many spoils from them: camels, sheep, dirhams and dinars; then the Prophet, peace and blessings of Allah be upon him, stopped at al-Ji'ranah, a place at the end of the Haram on the side of Ta'if; he stopped there and divided, peace and blessings of Allah be upon him, the spoils among those who attended this battle: «فأعطى الأقرع بن حابس مائة من الإبل، وأعطى عيينة بن حصن مائة من الإبل، وأعطى ناسًا من أشراف العرب»; reconciling them to Islam; so if the Islam of these became good because of the gifts and wealth, those behind them who follow them would become Muslim, and in that was strength and might for Islam; as for those strong in faith, he, peace and blessings of Allah be upon him, left them, relying on the faith they had. Then a man said, after he saw how the Prophet, peace and blessings of Allah be upon him, divided the spoils among the chiefs of the tribes and the nobles of the people, and left some people out: «والله إن هذه قسمة ما عُدل فيها وما أريد فيها وجه الله». When Ibn Mas'ud, may Allah be pleased with him, heard this word, he went quickly to the Prophet, peace and blessings of Allah be upon him, and swore before coming to him that he would tell him of it; and when he told him the news, his anger, peace and blessings be upon him, grew intense, and his face changed until it was like pure red dye, «ثم قال: فمن يعدل إذا لم يعدل الله ورسوله»? Disapproving of his words. Then he said, peace and blessings be upon him: «يرحم الله موسى، لقد أوذي بأكثر من هذا فصبر». And when Ibn Mas'ud, may Allah be pleased with him, saw the state of the Prophet, peace and blessings of Allah be upon him, he said, may Allah be pleased with him: If I hear a saying from those people, of the objectionable sayings, I will not tell the Prophet, peace and blessings of Allah be upon him, of it; because of the intensity of his anger he had seen, peace and blessings of Allah be upon him, as long as it brings no harm to the Prophet, peace and blessings of Allah be upon him, or to Islam.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.islam",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فأعطى الأقرع بن حابس مائة من الإبل، وأعطى عيينة بن حصن مائة من الإبل، وأعطى ناسًا من أشراف العرب",
+    "والله إن هذه قسمة ما عُدل فيها وما أريد فيها وجه الله",
+    "ثم قال: فمن يعدل إذا لم يعدل الله ورسوله",
+    "يرحم الله موسى، لقد أوذي بأكثر من هذا فصبر"
+   ],
+   "keptMore": [
+    {
+     "ar": "فأعطى الأقرع بن حابس مائة من الإبل، وأعطى عيينة بن حصن مائة من الإبل، وأعطى ناسًا من أشراف العرب",
+     "why": "sentence"
+    },
+    {
+     "ar": "يرحم الله موسى، لقد أوذي بأكثر من هذا فصبر",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (sentences 5 and 7), given as «tsira da aminci su tabbata agare shi», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3743:benefits",
+   "hadith": "3743",
+   "field": "benefits",
+   "ar": [
+    "حكمة النبي -صلى الله عليه وسلم- في تأليف القلوب.",
+    "فعل هذا الرجل لما تكلم بهذا الكلام على الملأ من باب نشر الفوضى بين المسلمين.",
+    "عداوة المنافقين للنبي -صلى الله عليه وسلم-.",
+    "تأكيد الفعل بالقسم.",
+    "جواز نقل الخبر على غير وجه الإفساد، لبيان حال القائل والتحذير منه.",
+    "الرسول -صلى الله عليه وسلم- بشرٌ، يتأثر بما يتأثر به البشر، من غضب ونحو ذلك.",
+    "أعظم الناس عدلا وأشدهم خوفا من الله -تعالى- وأكثرهم علما به هم أنبياء الله ورسله.",
+    "سعة حلمه -صلى الله عليه وسلم-، وكذلك الأنبياء من قبله.",
+    "تأسي النبي -صلى الله عليه وسلم- بإخوانه الأنبياء؛ تحقيقا لقوله -تعالى-: (فبهداهم اقتده).",
+    "استحباب الإِعراض عن الجاهلين.",
+    "حرص ابن مسعود -رضي الله عنه- على عدم إغضاب النبي -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3743",
+   "sentences": [
+    "Hikimar Annabi tsira da amincin Allah su tabbata agare shi wajen lallashin zukata.",
+    "Aikin wannan mutumin lokacin da ya faɗi wannan maganar a bainar jama'a yana daga cikin yaɗa hargitsi tsakanin Musulmai.",
+    "Ƙiyayyar munafukai ga Annabi tsira da amincin Allah su tabbata agare shi.",
+    "Ƙarfafa aiki da rantsuwa.",
+    "Halaccin isar da labari ba ta hanyar ɓarna ba, domin bayyana halin wanda ya faɗa da kuma gargaɗi daga gare shi.",
+    "Manzo tsira da amincin Allah su tabbata agare shi mutum ne, yana jin abin da mutane suke ji, na fushi da makamancin haka.",
+    "Mafi girman mutane a adalci, kuma mafi tsananinsu a tsoron Allah Maɗaukakin sarki, kuma mafi yawansu a sanin Sa, su ne Annabawan Allah da Manzanninsa.",
+    "Yalwar haƙurinsa tsira da amincin Allah su tabbata agare shi, haka ma Annabawan da suka gabace shi.",
+    "Koyin Annabi tsira da amincin Allah su tabbata agare shi da 'yan'uwansa Annabawa;",
+    "domin tabbatar da faɗin Allah Maɗaukakin sarki: (fa-bihudāhumu iqtadih) [6:90].",
+    "Son kau da kai daga jahilai.",
+    "Kwaɗayin Ibnu Mas'ud, Allah Ya yarda da shi, a kan rashin fusata Annabi tsira da amincin Allah su tabbata agare shi."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11
+   ],
+   "text": [
+    "Hikimar Annabi tsira da amincin Allah su tabbata agare shi wajen lallashin zukata.",
+    "Aikin wannan mutumin lokacin da ya faɗi wannan maganar a bainar jama'a yana daga cikin yaɗa hargitsi tsakanin Musulmai.",
+    "Ƙiyayyar munafukai ga Annabi tsira da amincin Allah su tabbata agare shi.",
+    "Ƙarfafa aiki da rantsuwa.",
+    "Halaccin isar da labari ba ta hanyar ɓarna ba, domin bayyana halin wanda ya faɗa da kuma gargaɗi daga gare shi.",
+    "Manzo tsira da amincin Allah su tabbata agare shi mutum ne, yana jin abin da mutane suke ji, na fushi da makamancin haka.",
+    "Mafi girman mutane a adalci, kuma mafi tsananinsu a tsoron Allah Maɗaukakin sarki, kuma mafi yawansu a sanin Sa, su ne Annabawan Allah da Manzanninsa.",
+    "Yalwar haƙurinsa tsira da amincin Allah su tabbata agare shi, haka ma Annabawan da suka gabace shi.",
+    "Koyin Annabi tsira da amincin Allah su tabbata agare shi da 'yan'uwansa Annabawa; domin tabbatar da faɗin Allah Maɗaukakin sarki: (fa-bihudāhumu iqtadih) [6:90].",
+    "Son kau da kai daga jahilai.",
+    "Kwaɗayin Ibnu Mas'ud, Allah Ya yarda da shi, a kan rashin fusata Annabi tsira da amincin Allah su tabbata agare shi."
+   ],
+   "backSentences": [
+    "The wisdom of the Prophet, peace and blessings of Allah be upon him, in reconciling hearts.",
+    "What this man did when he said these words in public is a kind of spreading disorder among the Muslims.",
+    "The enmity of the hypocrites towards the Prophet, peace and blessings of Allah be upon him.",
+    "Strengthening an act with an oath.",
+    "The permissibility of passing on news not by way of corruption, to show the state of the speaker and to warn against him.",
+    "The Messenger, peace and blessings of Allah be upon him, is a human being, affected by what humans are affected by, such as anger and the like.",
+    "The greatest of people in justice, the most intense of them in fear of Allah the Exalted and the most knowledgeable of Him are the prophets of Allah and His messengers.",
+    "The breadth of his forbearance, peace and blessings of Allah be upon him, and likewise the prophets before him.",
+    "The Prophet's following, peace and blessings of Allah be upon him, of the example of his brothers the prophets;",
+    "in fulfilment of the saying of Allah the Exalted: (fa-bihudāhumu iqtadih) [6:90].",
+    "The recommendation of turning away from the ignorant.",
+    "Ibn Mas'ud's eagerness, may Allah be pleased with him, not to anger the Prophet, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "The wisdom of the Prophet, peace and blessings of Allah be upon him, in reconciling hearts. What this man did when he said these words in public is a kind of spreading disorder among the Muslims. The enmity of the hypocrites towards the Prophet, peace and blessings of Allah be upon him. Strengthening an act with an oath. The permissibility of passing on news not by way of corruption, to show the state of the speaker and to warn against him. The Messenger, peace and blessings of Allah be upon him, is a human being, affected by what humans are affected by, such as anger and the like. The greatest of people in justice, the most intense of them in fear of Allah the Exalted and the most knowledgeable of Him are the prophets of Allah and His messengers. The breadth of his forbearance, peace and blessings of Allah be upon him, and likewise the prophets before him. The Prophet's following, peace and blessings of Allah be upon him, of the example of his brothers the prophets; in fulfilment of the saying of Allah the Exalted: (fa-bihudāhumu iqtadih) [6:90]. The recommendation of turning away from the ignorant. Ibn Mas'ud's eagerness, may Allah be pleased with him, not to anger the Prophet, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3768:sharh",
+   "hadith": "3768",
+   "field": "sharh",
+   "ar": "بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين ليأخذ منهم الجزية، فلما قدم أبو عبيدة رضي الله عنه المدينة، وسمع الأنصار بذلك، جاءوا إلى النبي صلى الله عليه وسلم فاجتمعوا عنده صلى الله عليه وسلم في صلاة الفجر، فلما انصرف من الصلاة تعرضوا له فتبسم عليه الصلاة والسلام؛ لأنهم جاءوا متشوفين للمال.\nفقال لهم: لعلكم سمعتم بقدوم أبي عبيدة من البحرين؟ قالوا: أجل يا رسول الله. سمعنا بذلك يعني وجئنا لننال نصيبنا.\nفبشرهم النبي صلى الله عليه وسلم بما يسرهم.\nوأخبرهم عليه الصلاة والسلام أنه لا يخاف عليهم من الفقر؛ لأن الفقير في الغالب أقرب إلى الحق من الغني، ولكنه يخشى أن تفتح عليهم الدنيا؛ فيقعون في التنافس فيها، ولا يكفي المرء حينئذ ما يأتيه، بل يريد أكثر وأكثر، بأي طريق يحصل منه على المال، لا يبالي بحلال ولا حرام، ولا شك أن هذا من التنافس المذموم المؤدي إلى الإقبال على الدنيا والبعد عن الآخرة، فيهلك كما هلك من كان قبلهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3768",
+   "sentences": [
+    "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» domin ya karɓi jizya daga gare su, lokacin da Abu Ubaida, Allah Ya yarda da shi, ya iso Madina, Ansar kuma suka ji labarin haka, sai suka zo wurin Annabi tsira da amincin Allah su tabbata agare shi suka taru a wurinsa tsira da amincin Allah su tabbata agare shi a sallar Asuba, lokacin da ya juya daga sallar sai suka bijiro masa, sai ya yi murmushi, tsira da aminci su tabbata agare shi;",
+    "Saboda sun zo ne suna ɗokin dukiya.",
+    "Sai ya ce musu: Wataƙila kun ji labarin zuwan Abu Ubaida daga Bahrain?",
+    "Suka ce: «أجل يا رسول الله».",
+    "Mun ji haka, wato mun zo ne domin mu samu rabonmu.",
+    "Sai Annabi tsira da amincin Allah su tabbata agare shi ya yi musu albishir da abin da zai faranta musu rai.",
+    "Ya kuma ba su labari, tsira da aminci su tabbata agare shi, cewa ba ya jin tsoron talauci a kansu;",
+    "domin talaka a mafi yawan lokuta ya fi kusa da gaskiya fiye da mawadaci, amma yana tsoron a buɗe musu duniya;",
+    "sai su faɗa cikin gasa a kanta, kuma a lokacin abin da ya zo wa mutum ba zai ishe shi ba, sai dai yana son ƙari da ƙari, ta kowace hanya da zai samu dukiya, ba ya damuwa da halal ko haram, kuma babu shakka wannan yana daga cikin gasa abar zargi wadda take kai wa ga fuskantar duniya da nisantar Lahira, sai ya halaka kamar yadda waɗanda suka gabace su suka halaka."
+   ],
+   "breaks": [
+    0,
+    2,
+    5,
+    6
+   ],
+   "text": "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» domin ya karɓi jizya daga gare su, lokacin da Abu Ubaida, Allah Ya yarda da shi, ya iso Madina, Ansar kuma suka ji labarin haka, sai suka zo wurin Annabi tsira da amincin Allah su tabbata agare shi suka taru a wurinsa tsira da amincin Allah su tabbata agare shi a sallar Asuba, lokacin da ya juya daga sallar sai suka bijiro masa, sai ya yi murmushi, tsira da aminci su tabbata agare shi; Saboda sun zo ne suna ɗokin dukiya.\n\nSai ya ce musu: Wataƙila kun ji labarin zuwan Abu Ubaida daga Bahrain? Suka ce: «أجل يا رسول الله». Mun ji haka, wato mun zo ne domin mu samu rabonmu.\n\nSai Annabi tsira da amincin Allah su tabbata agare shi ya yi musu albishir da abin da zai faranta musu rai.\n\nYa kuma ba su labari, tsira da aminci su tabbata agare shi, cewa ba ya jin tsoron talauci a kansu; domin talaka a mafi yawan lokuta ya fi kusa da gaskiya fiye da mawadaci, amma yana tsoron a buɗe musu duniya; sai su faɗa cikin gasa a kanta, kuma a lokacin abin da ya zo wa mutum ba zai ishe shi ba, sai dai yana son ƙari da ƙari, ta kowace hanya da zai samu dukiya, ba ya damuwa da halal ko haram, kuma babu shakka wannan yana daga cikin gasa abar zargi wadda take kai wa ga fuskantar duniya da nisantar Lahira, sai ya halaka kamar yadda waɗanda suka gabace su suka halaka.",
+   "backSentences": [
+    "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» to take the jizyah from them; and when Abu Ubaydah, may Allah be pleased with him, came to Madinah and the Ansar heard of it, they came to the Prophet, peace and blessings of Allah be upon him, and gathered with him, peace and blessings of Allah be upon him, at the dawn prayer; and when he turned away from the prayer they presented themselves to him, and he smiled, peace and blessings be upon him;",
+    "Because they came eager for the wealth.",
+    "So he said to them: Perhaps you have heard of the coming of Abu Ubaydah from Bahrain?",
+    "They said: «أجل يا رسول الله».",
+    "We heard of that, meaning: and we came to get our share.",
+    "So the Prophet, peace and blessings of Allah be upon him, gave them glad tidings of what would please them.",
+    "And he told them, peace and blessings be upon him, that he does not fear poverty for them;",
+    "because the poor man is usually nearer to the truth than the rich, but he fears that the world will be opened to them;",
+    "so they fall into competing over it, and then what comes to a person does not suffice him, but he wants more and more, by whatever way he gets wealth, not caring about lawful or unlawful; and no doubt this is of the blameworthy competition that leads to turning to the world and away from the Hereafter, so he perishes as those before them perished."
+   ],
+   "backTranslation": "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» to take the jizyah from them; and when Abu Ubaydah, may Allah be pleased with him, came to Madinah and the Ansar heard of it, they came to the Prophet, peace and blessings of Allah be upon him, and gathered with him, peace and blessings of Allah be upon him, at the dawn prayer; and when he turned away from the prayer they presented themselves to him, and he smiled, peace and blessings be upon him; Because they came eager for the wealth. So he said to them: Perhaps you have heard of the coming of Abu Ubaydah from Bahrain? They said: «أجل يا رسول الله». We heard of that, meaning: and we came to get our share. So the Prophet, peace and blessings of Allah be upon him, gave them glad tidings of what would please them. And he told them, peace and blessings be upon him, that he does not fear poverty for them; because the poor man is usually nearer to the truth than the rich, but he fears that the world will be opened to them; so they fall into competing over it, and then what comes to a person does not suffice him, but he wants more and more, by whatever way he gets wealth, not caring about lawful or unlawful; and no doubt this is of the blameworthy competition that leads to turning to the world and away from the Hereafter, so he perishes as those before them perished.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.nabi",
+    "s.ra",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين",
+    "أجل يا رسول الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين",
+     "why": "sentence"
+    },
+    {
+     "ar": "أجل يا رسول الله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3768:benefits",
+   "hadith": "3768",
+   "field": "benefits",
+   "ar": [
+    "تحذير من فتحت عليه الدنيا من سوء عاقبتها وشر فتنتها.",
+    "التنافس في الدنيا قد يجر الإنسان إلى فساد في الدين؛ لأن المال مرغوب فيه فترتاح النفس لطلبه فتمنع منه فتقع العداوة المقتضية للمقاتلة المفضية إلى الهلاك.",
+    "عدم الاطمئنان إلى زخارف الحياة الدنيا وشهواتها وعدم التنافس فيها.",
+    "جواز مصالحة أهل الكتاب على الجزية والمجوس يُسن فيهم سنة أهل الكتاب.",
+    "ينبغي على العامل أن يأتي بالمال جميعه إلى إمام المسلمين ليصرفه كما أمر الله تعالى.",
+    "رسوخ رسول الله صلى الله عليه وسلم في معالجة النفوس البشرية بما يصلحها، فقد عرف ما يريد الأنصار فبشرهم وأملهم لتطمئن نفوسهم وتسكن قلوبهم لما أرادت، فلا يضطرب إيمانها ولا يخالجها شك وقلق.",
+    "جواز الحلف من غير استحلاف."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3768",
+   "sentences": [
+    "Gargaɗin wanda aka buɗe masa duniya daga mummunan ƙarshenta da sharrin fitinarta.",
+    "Gasa a duniya tana iya jan mutum zuwa ɓarna a addini;",
+    "domin dukiya ana son ta, sai rai ya natsu da nemanta, sai a hana shi ita, sai ƙiyayya ta auku wadda take kawo faɗa da ke kai wa ga halaka.",
+    "Rashin natsuwa da adon rayuwar duniya da sha'awoyinta, da rashin gasa a cikinta.",
+    "Halaccin yin sulhu da Ma'abota Littafi a kan jizya, kuma Majusawa ana bin hanyar Ma'abota Littafi a kansu.",
+    "Ya kamata ma'aikaci ya kawo dukiyar gaba ɗaya ga shugaban Musulmai domin ya kashe ta kamar yadda Allah Maɗaukakin sarki Ya umarta.",
+    "Ƙwarewar Manzon Allah tsira da amincin Allah su tabbata agare shi wajen kula da rayukan mutane da abin da zai gyara su, domin ya san abin da Ansar suke so, sai ya yi musu albishir ya ba su fata domin rayukansu su natsu kuma zukatansu su kwanta ga abin da suke so, don kada imaninsu ya girgiza, kuma kada shakka da damuwa su shige shi.",
+    "Halaccin yin rantsuwa ba tare da an nemi mutum ya rantse ba."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Gargaɗin wanda aka buɗe masa duniya daga mummunan ƙarshenta da sharrin fitinarta.",
+    "Gasa a duniya tana iya jan mutum zuwa ɓarna a addini; domin dukiya ana son ta, sai rai ya natsu da nemanta, sai a hana shi ita, sai ƙiyayya ta auku wadda take kawo faɗa da ke kai wa ga halaka.",
+    "Rashin natsuwa da adon rayuwar duniya da sha'awoyinta, da rashin gasa a cikinta.",
+    "Halaccin yin sulhu da Ma'abota Littafi a kan jizya, kuma Majusawa ana bin hanyar Ma'abota Littafi a kansu.",
+    "Ya kamata ma'aikaci ya kawo dukiyar gaba ɗaya ga shugaban Musulmai domin ya kashe ta kamar yadda Allah Maɗaukakin sarki Ya umarta.",
+    "Ƙwarewar Manzon Allah tsira da amincin Allah su tabbata agare shi wajen kula da rayukan mutane da abin da zai gyara su, domin ya san abin da Ansar suke so, sai ya yi musu albishir ya ba su fata domin rayukansu su natsu kuma zukatansu su kwanta ga abin da suke so, don kada imaninsu ya girgiza, kuma kada shakka da damuwa su shige shi.",
+    "Halaccin yin rantsuwa ba tare da an nemi mutum ya rantse ba."
+   ],
+   "backSentences": [
+    "Warning the one to whom the world has been opened of its evil end and the evil of its trial.",
+    "Competing in the world may drag a person to corruption in religion;",
+    "because wealth is desired, so the soul is at ease in seeking it, then it is withheld from it, so enmity occurs, which calls for fighting that leads to ruin.",
+    "Not being at ease with the adornments of the life of this world and its desires, and not competing in it.",
+    "The permissibility of making peace with the People of the Book on the jizyah, and the Magians are treated in the way of the People of the Book.",
+    "The worker should bring all the wealth to the leader of the Muslims so that he spends it as Allah the Exalted commanded.",
+    "The firmness of the Messenger of Allah, peace and blessings of Allah be upon him, in treating human souls with what sets them right, for he knew what the Ansar wanted, so he gave them glad tidings and hope so that their souls would be at ease and their hearts settle on what they wanted, so that their faith would not be shaken nor doubt and anxiety enter it.",
+    "The permissibility of swearing without being asked to swear."
+   ],
+   "backTranslation": "Warning the one to whom the world has been opened of its evil end and the evil of its trial. Competing in the world may drag a person to corruption in religion; because wealth is desired, so the soul is at ease in seeking it, then it is withheld from it, so enmity occurs, which calls for fighting that leads to ruin. Not being at ease with the adornments of the life of this world and its desires, and not competing in it. The permissibility of making peace with the People of the Book on the jizyah, and the Magians are treated in the way of the People of the Book. The worker should bring all the wealth to the leader of the Muslims so that he spends it as Allah the Exalted commanded. The firmness of the Messenger of Allah, peace and blessings of Allah be upon him, in treating human souls with what sets them right, for he knew what the Ansar wanted, so he gave them glad tidings and hope so that their souls would be at ease and their hearts settle on what they wanted, so that their faith would not be shaken nor doubt and anxiety enter it. The permissibility of swearing without being asked to swear.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.muslim",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3792:sharh",
+   "hadith": "3792",
+   "field": "sharh",
+   "ar": "معنى الحديث: أي إذا أصلح العبد حاله مع سيده؛ بأن قام بما وجب عليه من طاعته فيما يأمره به بالمعروف وقام بحق الله تعالى من أداء الواجبات واجتناب المنهيات، فإن له الأجر مرتين يوم القيامة.\nالأول: أجر قيامه بحق سيده فيما وجب عليه.\nالثاني: أجر القيام بحق الله تعالى فيما افترضه الله عليه.\nو أبو هريرة رضي الله عنه بعد رواية الحديث: أقسم بالله أنه لولا الجهاد في سبيل الله والحج وبرُّ أمه، لتمنى أن يكون عبداً مملوكًا.\nإلا أن الذي يمنعه من ذلك: الجهاد في سبيل الله؛ لأن العبد ليس له الخروج للجهاد، إلا بإذن سيده وقد يمنعه لحاجته أو خوف هلاكه.\nولولا الحج لتمنى أن يكون عبداً مملوكاً؛ لأن العبد ليس له الخروج للحج إلا بإذن سيده، فقد يمنعه من الحج لحاجته إليه. \nومما يمنعه من تمني العبودية، بِرُّ أمه وطاعتها؛ فإن طاعة السيد مقدمة على طاعة والدته وحقه أوكد من حقها؛ لأن كلَّ منافعه مملوكة لسيده، فله التصرف المطلق، وهذا مما قد يمنعه من القيام على أمه وبرها وطاعتها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3792",
+   "sentences": [
+    "Ma'anar hadisin: wato idan bawa ya gyara halinsa tare da ubangidansa;",
+    "ta hanyar tsayuwa da abin da ya wajaba a kansa na yi masa biyayya a cikin abin da ya umarce shi da shi na alheri, kuma ya tsaya da haƙƙin Allah Maɗaukakin sarki na sauke wajibai da nisantar abubuwan da aka hana, to yana da lada sau biyu a ranar Alkiyama.",
+    "Na farko: ladar tsayuwarsa da haƙƙin ubangidansa a cikin abin da ya wajaba a kansa.",
+    "Na biyu: ladar tsayuwa da haƙƙin Allah Maɗaukakin sarki a cikin abin da Allah Ya farlanta masa.",
+    "Abu Huraira, Allah Ya yarda da shi, bayan ya rawaito hadisin, ya rantse da Allah cewa «لولا الجهاد في سبيل الله والحج وبرُّ» mahaifiyarsa, da ya yi burin ya zama bawa mallakakke.",
+    "Sai dai abin da ya hana shi haka: jihadi a tafarkin Allah;",
+    "domin bawa ba shi da damar fita jihadi sai da izinin ubangidansa, kuma yana iya hana shi saboda bukatarsa gare shi ko tsoron halakarsa.",
+    "Kuma ba don Hajji ba da ya yi burin ya zama bawa mallakakke;",
+    "domin bawa ba shi da damar fita Hajji sai da izinin ubangidansa, yana iya hana shi Hajji saboda bukatarsa gare shi.",
+    "Daga cikin abin da ya hana shi burin bauta akwai biyayya ga mahaifiyarsa da yi mata ɗa'a;",
+    "domin biyayya ga ubangida tana gaba da biyayya ga mahaifiya, kuma haƙƙinsa ya fi nata ƙarfi;",
+    "domin dukkan amfaninsa mallakar ubangidansa ne, yana da cikakken iko a kansa, kuma wannan yana daga cikin abin da zai iya hana shi kula da mahaifiyarsa da kyautata mata da yi mata ɗa'a."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
+   "text": "Ma'anar hadisin: wato idan bawa ya gyara halinsa tare da ubangidansa; ta hanyar tsayuwa da abin da ya wajaba a kansa na yi masa biyayya a cikin abin da ya umarce shi da shi na alheri, kuma ya tsaya da haƙƙin Allah Maɗaukakin sarki na sauke wajibai da nisantar abubuwan da aka hana, to yana da lada sau biyu a ranar Alkiyama.\n\nNa farko: ladar tsayuwarsa da haƙƙin ubangidansa a cikin abin da ya wajaba a kansa.\n\nNa biyu: ladar tsayuwa da haƙƙin Allah Maɗaukakin sarki a cikin abin da Allah Ya farlanta masa.\n\nAbu Huraira, Allah Ya yarda da shi, bayan ya rawaito hadisin, ya rantse da Allah cewa «لولا الجهاد في سبيل الله والحج وبرُّ» mahaifiyarsa, da ya yi burin ya zama bawa mallakakke.\n\nSai dai abin da ya hana shi haka: jihadi a tafarkin Allah; domin bawa ba shi da damar fita jihadi sai da izinin ubangidansa, kuma yana iya hana shi saboda bukatarsa gare shi ko tsoron halakarsa.\n\nKuma ba don Hajji ba da ya yi burin ya zama bawa mallakakke; domin bawa ba shi da damar fita Hajji sai da izinin ubangidansa, yana iya hana shi Hajji saboda bukatarsa gare shi.\n\nDaga cikin abin da ya hana shi burin bauta akwai biyayya ga mahaifiyarsa da yi mata ɗa'a; domin biyayya ga ubangida tana gaba da biyayya ga mahaifiya, kuma haƙƙinsa ya fi nata ƙarfi; domin dukkan amfaninsa mallakar ubangidansa ne, yana da cikakken iko a kansa, kuma wannan yana daga cikin abin da zai iya hana shi kula da mahaifiyarsa da kyautata mata da yi mata ɗa'a.",
+   "backSentences": [
+    "The meaning of the hadith: that is, if the slave sets his state right with his master;",
+    "by carrying out the obedience due from him in what he commands him of the good, and carrying out the right of Allah the Exalted in performing the obligations and avoiding what is forbidden; then he has the reward twice on the Day of Resurrection.",
+    "The first: the reward of his carrying out the right of his master in what is obligatory on him.",
+    "The second: the reward of carrying out the right of Allah the Exalted in what Allah has made obligatory on him.",
+    "And Abu Hurayrah, may Allah be pleased with him, after narrating the hadith, swore by Allah that «لولا الجهاد في سبيل الله والحج وبرُّ» his mother, he would have wished to be an owned slave.",
+    "Except that what prevents him from that is jihad in the path of Allah;",
+    "because the slave may not go out for jihad except with his master's permission, and he may prevent him because of his need of him or fear of his perishing.",
+    "And were it not for the Hajj, he would have wished to be an owned slave;",
+    "because the slave may not go out for the Hajj except with his master's permission, and he may prevent him from the Hajj because of his need of him.",
+    "And of what prevents him from wishing for slavery is dutifulness to his mother and obeying her;",
+    "for obeying the master comes before obeying his mother, and his right is firmer than hers;",
+    "because all his benefits are owned by his master, who has full disposal, and this is of what may prevent him from looking after his mother, being dutiful to her and obeying her."
+   ],
+   "backTranslation": "The meaning of the hadith: that is, if the slave sets his state right with his master; by carrying out the obedience due from him in what he commands him of the good, and carrying out the right of Allah the Exalted in performing the obligations and avoiding what is forbidden; then he has the reward twice on the Day of Resurrection. The first: the reward of his carrying out the right of his master in what is obligatory on him. The second: the reward of carrying out the right of Allah the Exalted in what Allah has made obligatory on him. And Abu Hurayrah, may Allah be pleased with him, after narrating the hadith, swore by Allah that «لولا الجهاد في سبيل الله والحج وبرُّ» his mother, he would have wished to be an owned slave. Except that what prevents him from that is jihad in the path of Allah; because the slave may not go out for jihad except with his master's permission, and he may prevent him because of his need of him or fear of his perishing. And were it not for the Hajj, he would have wished to be an owned slave; because the slave may not go out for the Hajj except with his master's permission, and he may prevent him from the Hajj because of his need of him. And of what prevents him from wishing for slavery is dutifulness to his mother and obeying her; for obeying the master comes before obeying his mother, and his right is firmer than hers; because all his benefits are owned by his master, who has full disposal, and this is of what may prevent him from looking after his mother, being dutiful to her and obeying her.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.hajj",
+    "s.qiyamah",
+    "s.ra",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لولا الجهاد في سبيل الله والحج وبرُّ"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3792:benefits",
+   "hadith": "3792",
+   "field": "benefits",
+   "ar": [
+    "مزيد الفضل للعبد الموصوف بتلك الصفة، لما يدخل عليه من مشقة الرق.",
+    "فضيلة الجهاد والحج وبر الوالدين، وخاصة الأم.",
+    "العبد لا جهاد عليه ولا حج، وإن صح ذلك منه.",
+    "الصلاح يشمل إحسان العبد والنصح لسيده."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3792",
+   "sentences": [
+    "Ƙarin falala ga bawan da aka siffanta da wannan siffar, saboda wahalar bauta da take samunsa.",
+    "Falalar jihadi da Hajji da biyayya ga iyaye, musamman uwa.",
+    "Bawa ba shi da wajibcin jihadi ko Hajji, ko da sun inganta daga gare shi.",
+    "Gyara ya haɗa da kyautatawar bawa da yi wa ubangidansa nasiha."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Ƙarin falala ga bawan da aka siffanta da wannan siffar, saboda wahalar bauta da take samunsa.",
+    "Falalar jihadi da Hajji da biyayya ga iyaye, musamman uwa.",
+    "Bawa ba shi da wajibcin jihadi ko Hajji, ko da sun inganta daga gare shi.",
+    "Gyara ya haɗa da kyautatawar bawa da yi wa ubangidansa nasiha."
+   ],
+   "backSentences": [
+    "Additional merit for the slave described with that quality, because of the hardship of slavery that befalls him.",
+    "The merit of jihad, the Hajj and dutifulness to parents, especially the mother.",
+    "There is no jihad and no Hajj obligatory on the slave, even if they are valid from him.",
+    "Righteousness includes the slave's excellence and sincere counsel to his master."
+   ],
+   "backTranslation": "Additional merit for the slave described with that quality, because of the hardship of slavery that befalls him. The merit of jihad, the Hajj and dutifulness to parents, especially the mother. There is no jihad and no Hajj obligatory on the slave, even if they are valid from him. Righteousness includes the slave's excellence and sincere counsel to his master.",
+   "glossaryTerms": [
+    "s.hajj"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3853:benefits",
+   "hadith": "3853",
+   "field": "benefits",
+   "ar": [
+    "الكذب حرام من حيث الأصل، وإنما أبيح على سبيل الترخيص في هذه الأمور الثلاثة، لعظم المصلحة المترتبة على ذلك.",
+    "جواز الكذب لأجل الإصلاح بين المسلمين المتخاصمين.",
+    "جواز الكذب في حال الحرب ومخادعة العدو.",
+    "جواز إخبار الرجل زوجته بخلاف ما في قلبه تجاهها، وكذا العكس.",
+    "جواز التورية والمعاريض في الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3853",
+   "sentences": [
+    "Ƙarya haramun ce a asali, kuma an halatta ta ne kawai ta hanyar sassauci a cikin waɗannan al'amura uku, saboda girman maslahar da take biyo bayan haka.",
+    "Halaccin ƙarya domin sulhu tsakanin Musulmai masu jayayya.",
+    "Halaccin ƙarya a lokacin yaƙi da yaudarar maƙiyi.",
+    "Halaccin mutum ya gaya wa matarsa saɓanin abin da ke zuciyarsa game da ita, haka ma akasin haka.",
+    "Halaccin tauriya da habaici a cikin magana."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Ƙarya haramun ce a asali, kuma an halatta ta ne kawai ta hanyar sassauci a cikin waɗannan al'amura uku, saboda girman maslahar da take biyo bayan haka.",
+    "Halaccin ƙarya domin sulhu tsakanin Musulmai masu jayayya.",
+    "Halaccin ƙarya a lokacin yaƙi da yaudarar maƙiyi.",
+    "Halaccin mutum ya gaya wa matarsa saɓanin abin da ke zuciyarsa game da ita, haka ma akasin haka.",
+    "Halaccin tauriya da habaici a cikin magana."
+   ],
+   "backSentences": [
+    "Lying is unlawful in principle, and it was permitted only by way of concession in these three matters, because of the greatness of the benefit that follows from that.",
+    "The permissibility of lying to reconcile quarrelling Muslims.",
+    "The permissibility of lying in time of war and deceiving the enemy.",
+    "The permissibility of a man telling his wife the opposite of what is in his heart towards her, and likewise the reverse.",
+    "The permissibility of equivocation and indirect expressions in speech."
+   ],
+   "backTranslation": "Lying is unlawful in principle, and it was permitted only by way of concession in these three matters, because of the greatness of the benefit that follows from that. The permissibility of lying to reconcile quarrelling Muslims. The permissibility of lying in time of war and deceiving the enemy. The permissibility of a man telling his wife the opposite of what is in his heart towards her, and likewise the reverse. The permissibility of equivocation and indirect expressions in speech.",
+   "glossaryTerms": [
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
@@ -6197,6 +6914,10 @@
   {
    "id": "3688:sharh",
    "reason": "Sentence 2 brings, in quotation marks, the Prophet's words «يا عائشة، متى عَهِدْتِنِي فَحَّاشًا، إن شَرَّ الناس عند الله منزلة يوم القيامة من تركه الناس اتقاء شره», which stand word for word in no HadeethEnc Arabic text in our data (the checker finds only near 3328, another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3853:sharh",
+   "reason": "Sentence 2 quotes in round brackets, after «لقوله صلى الله عليه وسلم», «إياكم والكذب، فإن الكذب يهدي إلى الفجور …» (رواه مسلم), a hadith that stands in no HadeethEnc Arabic text in our data other than this explanation; the checker printed no note on it (the round-bracket blind spot noted in hadith-opus4): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: the row is left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }

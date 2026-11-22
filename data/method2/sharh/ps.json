@@ -9818,6 +9818,839 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3556:sharh",
+   "hadith": "3556",
+   "field": "sharh",
+   "ar": "معنى الحديث: لما خلق الله آدم أمره الله أن يذهب إلى نَفَرٍ من الملائكة، والنفر ما بين الثلاثة والتسعة، فيحييهم بالسلام، ويستمع إلى إجابتهم عليه، فتكون تلك التحية المتبادلة بينه وبينهم هي التحية المشروعة له ولذريته من بعده ممن هم على دين الرسل، ويتبعون سنتهم.\nفقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه : \"ورحمة الله\"، فكانت هذه الصيغة هي المشروعة عند إلقاء السلام والرد عليه، وجاءت الأحاديث الأخرى بزيادة: \"ورحمة الله وبركاته\" سواء في إلقاء السلام أو رده.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3556",
+   "sentences": [
+    "د حدیث معنا: «لما خلق الله آدم» الله هغه ته امر وکړ چې «نَفَرٍ من الملائكة» ته ورشي، او دا شمېر له دریو تر نهو پورې دی، او په سلام سره هغوی ته ښه راغلاست ووايي، او هغه ځواب ته غوږ ونیسي چې هغوی یې ورکوي، نو هغه سلام چې د ده او د هغوی ترمنځ تبادله شو، د ده او د ده وروسته د هغه د اولادې لپاره چې د پیغمبرانو په دین وي او د هغوی لار تعقیبوي، مشروع سلام وګرځېد.",
+    "«فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه»: «ورحمة الله»، نو دا صیغه د سلام اچولو او د هغه د ځواب ورکولو پر مهال مشروع شوه، او نورو احادیثو د «ورحمة الله» وروسته د «او د هغه برکتونه» زیاتوالی راوړی دی، که د سلام په اچولو کې وي یا د هغه په ځواب کې."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "د حدیث معنا: «لما خلق الله آدم» الله هغه ته امر وکړ چې «نَفَرٍ من الملائكة» ته ورشي، او دا شمېر له دریو تر نهو پورې دی، او په سلام سره هغوی ته ښه راغلاست ووايي، او هغه ځواب ته غوږ ونیسي چې هغوی یې ورکوي، نو هغه سلام چې د ده او د هغوی ترمنځ تبادله شو، د ده او د ده وروسته د هغه د اولادې لپاره چې د پیغمبرانو په دین وي او د هغوی لار تعقیبوي، مشروع سلام وګرځېد.\n\n«فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه»: «ورحمة الله»، نو دا صیغه د سلام اچولو او د هغه د ځواب ورکولو پر مهال مشروع شوه، او نورو احادیثو د «ورحمة الله» وروسته د «او د هغه برکتونه» زیاتوالی راوړی دی، که د سلام په اچولو کې وي یا د هغه په ځواب کې.",
+   "backSentences": [
+    "The meaning of the hadith: «لما خلق الله آدم» Allah commanded him to go to «نَفَرٍ من الملائكة», and this number is between three and nine, to greet them with the salam and listen to their reply to him; so that greeting exchanged between him and them became the prescribed greeting for him and for his offspring after him who are on the religion of the messengers and follow their way.",
+    "«فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه»: «ورحمة الله»; so this formula became the prescribed one when giving the salam and replying to it; and other hadiths came with a further addition, 'and His blessings', after «ورحمة الله», whether in giving the salam or in replying to it."
+   ],
+   "backTranslation": "The meaning of the hadith: «لما خلق الله آدم» Allah commanded him to go to «نَفَرٍ من الملائكة», and this number is between three and nine, to greet them with the salam and listen to their reply to him; so that greeting exchanged between him and them became the prescribed greeting for him and for his offspring after him who are on the religion of the messengers and follow their way. «فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه»: «ورحمة الله»; so this formula became the prescribed one when giving the salam and replying to it; and other hadiths came with a further addition, 'and His blessings', after «ورحمة الله», whether in giving the salam or in replying to it.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [
+    "لما خلق الله آدم",
+    "نَفَرٍ من الملائكة",
+    "ورحمة الله",
+    "فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه"
+   ],
+   "keptMore": [
+    {
+     "ar": "لما خلق الله آدم",
+     "why": "sentence"
+    },
+    {
+     "ar": "نَفَرٍ من الملائكة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3556:benefits",
+   "hadith": "3556",
+   "field": "benefits",
+   "ar": [
+    "فيه إشعار أن الملائكة المذكورين كانوا على بعد من آدم -عليه السلام-.",
+    "بيان أن الله -تعالى- علمه كيفية السلام.",
+    "بيان كيفية السلام المشروعة عند الابتداء والرد.",
+    "مشروعية الزيادة على المبتدئ في رد السلام وذلك كما قال تعالى: (فحيوا بأحسن منها أو ردوها) (النساء:86).",
+    "الأمر بتعليم العلم وأخذه عن أهله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3556",
+   "sentences": [
+    "په دې کې دې ته اشاره ده چې یاد شوې ملاېکې له آدم علیه السلام څخه لرې وې.",
+    "د دې بیان چې الله تعالی هغه ته د سلام طریقه ور وښوده.",
+    "د پیل او ځواب پر مهال د سلام د مشروع طریقې بیان.",
+    "د سلام په ځواب کې د پیل کوونکي پر خبره د زیاتوالي مشروعیت، لکه څنګه چې تعالی فرمایلي: (fa-ḥayyū bi-aḥsana minhā aw ruddūhā) [4:86].",
+    "د علم د ښوولو او له اهل یې د اخیستلو امر."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "په دې کې دې ته اشاره ده چې یاد شوې ملاېکې له آدم علیه السلام څخه لرې وې.",
+    "د دې بیان چې الله تعالی هغه ته د سلام طریقه ور وښوده.",
+    "د پیل او ځواب پر مهال د سلام د مشروع طریقې بیان.",
+    "د سلام په ځواب کې د پیل کوونکي پر خبره د زیاتوالي مشروعیت، لکه څنګه چې تعالی فرمایلي: (fa-ḥayyū bi-aḥsana minhā aw ruddūhā) [4:86].",
+    "د علم د ښوولو او له اهل یې د اخیستلو امر."
+   ],
+   "backSentences": [
+    "In it is an indication that the angels mentioned were at a distance from Adam, peace be upon him.",
+    "Explanation that Allah the Exalted taught him how to give the salam.",
+    "Explanation of the prescribed manner of the salam when beginning it and when replying.",
+    "The legitimacy of adding to what the one who began said when returning the salam, as the Exalted said: (fa-ḥayyū bi-aḥsana minhā aw ruddūhā) [4:86].",
+    "The command to teach knowledge and to take it from its people."
+   ],
+   "backTranslation": "In it is an indication that the angels mentioned were at a distance from Adam, peace be upon him. Explanation that Allah the Exalted taught him how to give the salam. Explanation of the prescribed manner of the salam when beginning it and when replying. The legitimacy of adding to what the one who began said when returning the salam, as the Exalted said: (fa-ḥayyū bi-aḥsana minhā aw ruddūhā) [4:86]. The command to teach knowledge and to take it from its people.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.malaikah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "فحيوا بأحسن منها أو ردوها",
+     "sura": 4,
+     "aya": 86,
+     "whole": false,
+     "translit": "fa-ḥayyū bi-aḥsana minhā aw ruddūhā"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3558:sharh",
+   "hadith": "3558",
+   "field": "sharh",
+   "ar": "رغَّب النبي صلى الله عليه وسلم أمته ببذل المعروف وذكر العدد وأنه أربعون خصلة، وأبهم النوع غير خصلة واحدة هي أعلاها، وهي: أن يكون عند الإنسان غنم فيمنح أنثاها لفقير لينتفع بحليبها، فإذا قضى حاجته منها أرجعها إلى صاحبها.\nليفهم أن هذه الأعمال يسيرة وكثيرة، ليتنافس الناس في عمل الخير.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3558",
+   "sentences": [
+    "نبي صلی الله علیه وسلم خپل امت د نېکۍ په ورکولو وهڅاوه، او شمېر یې یاد کړ چې څلوېښت خصلتونه دي، او د هغو ډول یې مبهم پرېښود پرته له یوه خصلت چې تر ټولو لوړ دی، او هغه دا دی: چې د انسان سره پسونه وي او ښځینه یې یوه فقیر ته ورکړي چې له شیدو یې ګټه واخلي، او کله چې یې خپله اړتیا ترې پوره کړه، خاوند ته یې بېرته ورکړي.",
+    "تر څو وپوهېږي چې دا عملونه اسانه او ډېر دي، او خلک د خیر په کار کې سره سیالي وکړي."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "نبي صلی الله علیه وسلم خپل امت د نېکۍ په ورکولو وهڅاوه، او شمېر یې یاد کړ چې څلوېښت خصلتونه دي، او د هغو ډول یې مبهم پرېښود پرته له یوه خصلت چې تر ټولو لوړ دی، او هغه دا دی: چې د انسان سره پسونه وي او ښځینه یې یوه فقیر ته ورکړي چې له شیدو یې ګټه واخلي، او کله چې یې خپله اړتیا ترې پوره کړه، خاوند ته یې بېرته ورکړي.\n\nتر څو وپوهېږي چې دا عملونه اسانه او ډېر دي، او خلک د خیر په کار کې سره سیالي وکړي.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, encouraged his ummah to offer kindness, and mentioned the number, that it is forty traits, and left their kinds unstated except one trait, the highest of them, namely: that a person has sheep and lends a female of them to a poor man so that he benefits from its milk, and when he has had his need of it he returns it to its owner.",
+    "So that it is understood that these deeds are easy and many, so that people compete in doing good."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, encouraged his ummah to offer kindness, and mentioned the number, that it is forty traits, and left their kinds unstated except one trait, the highest of them, namely: that a person has sheep and lends a female of them to a poor man so that he benefits from its milk, and when he has had his need of it he returns it to its owner. So that it is understood that these deeds are easy and many, so that people compete in doing good.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3563:sharh",
+   "hadith": "3563",
+   "field": "sharh",
+   "ar": "هذا الحديث متضمن لأصل كبير وفائدة عظيمة، وهو أنه ينبغي للعبد أن يسعى في أمور الخير، سواء أثمرت مقاصدها ونتائجها أو حصل بعضها، أو لم يتم منها شيء. وذلك كالشفاعة لأصحاب الحاجات عند الملوك والكبراء، ومن تعلقت حاجاتهم بهم ، فإن كثيراً من الناس يمتنع من السعي فيها إذا لم يعلم قبول شفاعته. فيفوّت على نفسه خيراً كثيراً من الله، ومعروفاً عند أخيه المسلم. فلهذا أمر النبي صلّى الله عليه وسلم أصحابه أن يساعدوا أصحاب الحاجة بالشفاعة لهم عنده ليتعجلوا الأجر عند الله، لقوله: (اشفعوا تؤجروا) فإن الشفاعة الحسنة محبوبة لله، ومرضية له، قال تعالى: (من يَشْفَعْ شَفَاعَةً حَسَنَةً يَكُن لَّهُ نَصِيبٌ مِّنْهَا) ، ومع تعجله للأجر الحاضر، فإنه أيضاً يتعجل الإحسان وفعل المعروف مع أخيه، ويكون له بذلك عنده يد.\nوأيضاً، فلعل شفاعته تكون سبباً لتحصيل مراده من المشفوع له أو لبعضه.\nفالسعي في أمور الخير والمعروف التي يحتمل أن تحصل أو لا تحصل خير عاجل، وتعويد للنفوس على الإعانة على الخير، وتمهيد للقيام بالشفاعات التي يتحقق أو يُظن قبولها. \nقوله: \"ويقضي الله على لسان نبيه ما شاء\"، أي ما أراد مما سبق في علمه من وقوع الأمر وحصوله أو عدمه، فالمطلوب: الشفاعة. والثواب مرتب عليها، سواء حصل المشفوع به أو قام مانع من حصوله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3563",
+   "sentences": [
+    "دا حدیث یو لوی اصل او ستره ګټه رانغاړي، او هغه دا چې بنده ته ښايي د خیر په چارو کې هڅه وکړي، که د هغو موخې او پایلې ثمر ورکړي، یا یې ځینې ترلاسه شي، یا یې هېڅ شی پوره نه شي.",
+    "او دا لکه د اړمنو لپاره د پاچاهانو او مشرانو او هغو کسانو په وړاندې شفاعت چې د خلکو اړتیاوې پرې تړلې وي، ځکه ډېر خلک په دې کې له هڅې ډډه کوي کله چې د خپل شفاعت د منل کېدو پوهه ونه لري.",
+    "نو له ځانه د الله له لوري ډېر خیر او له خپل مسلمان ورور سره نېکي له لاسه ورکوي.",
+    "له همدې امله نبي صلی الله علیه وسلم خپلو ملګرو ته امر وکړ چې له اړمنو سره د هغه په وړاندې د هغوی لپاره په شفاعت مرسته وکړي، تر څو د الله په وړاندې ثواب ژر ترلاسه کړي، د هغه د دې وینا له امله: «اشفعوا تؤجروا»، ځکه ښه شفاعت الله ته محبوب او د هغه د خوښې وړ دی، تعالی فرمایلي: (man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā) [4:85]، او د حاضر ثواب له ژر ترلاسه کولو سره، هغه د خپل ورور سره احسان او نېکي هم ژر کوي، او په دې سره یې د هغه په وړاندې احسان پاتې کېږي.",
+    "همدارنګه، کېدای شي د هغه شفاعت له هغه چا څخه چې ورته شفاعت شوی د هغه د مطلب یا د هغه د یوې برخې د ترلاسه کېدو سبب شي.",
+    "نو د خیر او نېکۍ په هغو چارو کې هڅه چې کېدای شي ترلاسه شي یا نه شي، یو ژر خیر دی، او نفسونه په خیر کې مرستې ته روږدي کوي، او د هغو شفاعتونو لپاره چې منل یې یقیني یا ګومان شوي وي، زمینه برابروي.",
+    "د هغه وینا: «ويقضي الله على لسان نبيه ما شاء»، یعنې هغه څه چې ده اراده کړې وي، له هغه څه چې د هغه په علم کې د کار د پېښېدو او ترلاسه کېدو یا نه کېدو په اړه مخکې وو، نو مطلوب شفاعت دی.",
+    "او ثواب پرې مرتب دی، که هغه څه چې شفاعت پرې شوی ترلاسه شي یا د هغه د ترلاسه کېدو مخه ونیول شي."
+   ],
+   "breaks": [
+    0,
+    4,
+    5,
+    6
+   ],
+   "text": "دا حدیث یو لوی اصل او ستره ګټه رانغاړي، او هغه دا چې بنده ته ښايي د خیر په چارو کې هڅه وکړي، که د هغو موخې او پایلې ثمر ورکړي، یا یې ځینې ترلاسه شي، یا یې هېڅ شی پوره نه شي. او دا لکه د اړمنو لپاره د پاچاهانو او مشرانو او هغو کسانو په وړاندې شفاعت چې د خلکو اړتیاوې پرې تړلې وي، ځکه ډېر خلک په دې کې له هڅې ډډه کوي کله چې د خپل شفاعت د منل کېدو پوهه ونه لري. نو له ځانه د الله له لوري ډېر خیر او له خپل مسلمان ورور سره نېکي له لاسه ورکوي. له همدې امله نبي صلی الله علیه وسلم خپلو ملګرو ته امر وکړ چې له اړمنو سره د هغه په وړاندې د هغوی لپاره په شفاعت مرسته وکړي، تر څو د الله په وړاندې ثواب ژر ترلاسه کړي، د هغه د دې وینا له امله: «اشفعوا تؤجروا»، ځکه ښه شفاعت الله ته محبوب او د هغه د خوښې وړ دی، تعالی فرمایلي: (man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā) [4:85]، او د حاضر ثواب له ژر ترلاسه کولو سره، هغه د خپل ورور سره احسان او نېکي هم ژر کوي، او په دې سره یې د هغه په وړاندې احسان پاتې کېږي.\n\nهمدارنګه، کېدای شي د هغه شفاعت له هغه چا څخه چې ورته شفاعت شوی د هغه د مطلب یا د هغه د یوې برخې د ترلاسه کېدو سبب شي.\n\nنو د خیر او نېکۍ په هغو چارو کې هڅه چې کېدای شي ترلاسه شي یا نه شي، یو ژر خیر دی، او نفسونه په خیر کې مرستې ته روږدي کوي، او د هغو شفاعتونو لپاره چې منل یې یقیني یا ګومان شوي وي، زمینه برابروي.\n\nد هغه وینا: «ويقضي الله على لسان نبيه ما شاء»، یعنې هغه څه چې ده اراده کړې وي، له هغه څه چې د هغه په علم کې د کار د پېښېدو او ترلاسه کېدو یا نه کېدو په اړه مخکې وو، نو مطلوب شفاعت دی. او ثواب پرې مرتب دی، که هغه څه چې شفاعت پرې شوی ترلاسه شي یا د هغه د ترلاسه کېدو مخه ونیول شي.",
+   "backSentences": [
+    "This hadith contains a great principle and a great benefit, namely that the servant should strive in matters of good, whether their aims and results bear fruit, or some of them are achieved, or nothing of them is completed.",
+    "That is like interceding for people with needs before kings and the great, and those on whom people's needs depend; for many people refrain from striving in it when they do not know that their intercession will be accepted.",
+    "So he misses for himself much good from Allah, and a kindness with his Muslim brother.",
+    "For this reason the Prophet, peace and blessings of Allah be upon him, commanded his companions to help the people in need by interceding for them with him, so that they hasten the reward with Allah, because of his saying: «اشفعوا تؤجروا»; for good intercession is loved by Allah and pleasing to Him; the Exalted said: (man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā) [4:85]; and besides hastening the present reward, he also hastens doing good and kindness to his brother, and by that he has a favour with him.",
+    "Also, perhaps his intercession will be a cause of obtaining his aim, or part of it, from the one interceded with.",
+    "So striving in matters of good and kindness, which may or may not be achieved, is a present good, a training of souls to help in good, and a preparation for undertaking intercessions whose acceptance is certain or thought likely.",
+    "His saying: «ويقضي الله على لسان نبيه ما شاء», that is, what He willed of what preceded in His knowledge of the matter happening and being achieved or not; so what is asked is the intercession.",
+    "And the reward is tied to it, whether what was interceded for is achieved or something prevents it."
+   ],
+   "backTranslation": "This hadith contains a great principle and a great benefit, namely that the servant should strive in matters of good, whether their aims and results bear fruit, or some of them are achieved, or nothing of them is completed. That is like interceding for people with needs before kings and the great, and those on whom people's needs depend; for many people refrain from striving in it when they do not know that their intercession will be accepted. So he misses for himself much good from Allah, and a kindness with his Muslim brother. For this reason the Prophet, peace and blessings of Allah be upon him, commanded his companions to help the people in need by interceding for them with him, so that they hasten the reward with Allah, because of his saying: «اشفعوا تؤجروا»; for good intercession is loved by Allah and pleasing to Him; the Exalted said: (man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā) [4:85]; and besides hastening the present reward, he also hastens doing good and kindness to his brother, and by that he has a favour with him. Also, perhaps his intercession will be a cause of obtaining his aim, or part of it, from the one interceded with. So striving in matters of good and kindness, which may or may not be achieved, is a present good, a training of souls to help in good, and a preparation for undertaking intercessions whose acceptance is certain or thought likely. His saying: «ويقضي الله على لسان نبيه ما شاء», that is, what He willed of what preceded in His knowledge of the matter happening and being achieved or not; so what is asked is the intercession. And the reward is tied to it, whether what was interceded for is achieved or something prevents it.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "اشفعوا تؤجروا",
+    "ويقضي الله على لسان نبيه ما شاء"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "من يَشْفَعْ شَفَاعَةً حَسَنَةً يَكُن لَّهُ نَصِيبٌ مِّنْهَا",
+     "sura": 4,
+     "aya": 85,
+     "whole": false,
+     "translit": "man yashfaʿ shafāʿatan ḥasanatan yakun lahu naṣībun minhā"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3563:benefits",
+   "hadith": "3563",
+   "field": "benefits",
+   "ar": [
+    "الترغيب في الشفاعة لما فيها من الأجر سواء أقضيت الحاجة أم لا.",
+    "لا شفاعة في حدود الله -تعالى-، إذا وصل أمرها إلى الحاكم.",
+    "رحمة النبي -صلّى الله عليه وسلم- في حصول الخير لأمته بكل طريق.",
+    "حصول الأجر للشافع، سواء قُضيت حاجة المشفوع أو لم تقض.",
+    "لا يقع إلا ما أراد الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3563",
+   "sentences": [
+    "په شفاعت هڅول، د هغه ثواب له امله چې په کې دی، که اړتیا پوره شي یا نه.",
+    "د الله تعالی په حدودو کې شفاعت نشته کله چې یې چاره حاکم ته ورسېږي.",
+    "د خپل امت لپاره له هرې لارې د خیر په رسېدو کې د نبي صلی الله علیه وسلم رحمت.",
+    "شفاعت کوونکي ته د ثواب ترلاسه کېدل، که د هغه چا اړتیا چې شفاعت ورته شوی پوره شي یا نه.",
+    "پرته له هغه څه چې الله تعالی اراده کړې وي، بل څه نه پېښېږي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "په شفاعت هڅول، د هغه ثواب له امله چې په کې دی، که اړتیا پوره شي یا نه.",
+    "د الله تعالی په حدودو کې شفاعت نشته کله چې یې چاره حاکم ته ورسېږي.",
+    "د خپل امت لپاره له هرې لارې د خیر په رسېدو کې د نبي صلی الله علیه وسلم رحمت.",
+    "شفاعت کوونکي ته د ثواب ترلاسه کېدل، که د هغه چا اړتیا چې شفاعت ورته شوی پوره شي یا نه.",
+    "پرته له هغه څه چې الله تعالی اراده کړې وي، بل څه نه پېښېږي."
+   ],
+   "backSentences": [
+    "Encouraging intercession, for the reward in it, whether the need is fulfilled or not.",
+    "There is no intercession in the prescribed punishments of Allah the Exalted once their matter has reached the ruler.",
+    "The mercy of the Prophet, peace and blessings of Allah be upon him, in good reaching his ummah by every way.",
+    "The intercessor obtains the reward, whether the need of the one interceded for is fulfilled or not.",
+    "Nothing happens except what Allah the Exalted wills."
+   ],
+   "backTranslation": "Encouraging intercession, for the reward in it, whether the need is fulfilled or not. There is no intercession in the prescribed punishments of Allah the Exalted once their matter has reached the ruler. The mercy of the Prophet, peace and blessings of Allah be upon him, in good reaching his ummah by every way. The intercessor obtains the reward, whether the need of the one interceded for is fulfilled or not. Nothing happens except what Allah the Exalted wills.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3564:benefits",
+   "hadith": "3564",
+   "field": "benefits",
+   "ar": [
+    "الصادق في حديثه لا يرى إلا صدقاً، بخلاف الكاذب والمخلط فإنه يفسد قلبه ويظلم فلا يرى إلا تخليطاً أو أضغاثاً.",
+    "الرؤيا الصادقة جزء من النبوة، وهذا لا يكون إلا للمؤمن، فأما الكافر والمنافق والمُخَلِّط إذا صدقت رؤياهم في بعض الأوقات، فإنها لا تكون من الوحي ولا من النبوة، إذ ليس كل من صدق في شيء يكون خبره ذلك نبوة؛ فقد يقول الكاهن كلمة حق، وقد يحدث المنجم فيصيب، لكن كل ذلك على النُدْرَةِ والقِلِّة.",
+    "الحكمة في اختصاص ذلك بآخر الزمان: أن المؤمن يكون غريباً في ذلك الوقت؛ فيقل أنيس المؤمن ومعينه في ذلك الوقت؛ فيكرم بالرؤيا الصادقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3564",
+   "sentences": [
+    "څوک چې په خپلو خبرو کې رښتینی وي، پرته له رښتیا بل څه نه ویني، د درواغجن او ګډوډوونکي پر خلاف، ځکه د هغه زړه خرابېږي او تیاره کېږي، نو پرته له ګډوډۍ یا ګډو وډو خوبونو بل څه نه ویني.",
+    "رښتینی خوب د نبوت یوه برخه ده، او دا یوازې د مؤمن لپاره وي، خو کافر، منافق او ګډوډوونکی که په ځینو وختونو کې یې خوبونه رښتیا شي، هغه نه له وحې څخه دي او نه له نبوت څخه، ځکه هر هغه څوک چې په یو شي کې رښتیا ووايي، د هغه دا خبر نبوت نه وي؛",
+    "ځکه کاهن کله کله د حق یوه کلمه وايي، او ستورپېژندونکی خبره کوي او سمه یې راځي، خو دا ټول په ډېر کم او لږ ډول وي.",
+    "د دې په آخر زمان پورې د ځانګړتیا حکمت: دا دی چې مؤمن به په هغه وخت کې پردی وي؛",
+    "نو په هغه وخت کې به د مؤمن ملګری او مرستندوی لږ وي؛",
+    "نو په رښتیني خوب سره عزتمن کېږي."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "څوک چې په خپلو خبرو کې رښتینی وي، پرته له رښتیا بل څه نه ویني، د درواغجن او ګډوډوونکي پر خلاف، ځکه د هغه زړه خرابېږي او تیاره کېږي، نو پرته له ګډوډۍ یا ګډو وډو خوبونو بل څه نه ویني.",
+    "رښتینی خوب د نبوت یوه برخه ده، او دا یوازې د مؤمن لپاره وي، خو کافر، منافق او ګډوډوونکی که په ځینو وختونو کې یې خوبونه رښتیا شي، هغه نه له وحې څخه دي او نه له نبوت څخه، ځکه هر هغه څوک چې په یو شي کې رښتیا ووايي، د هغه دا خبر نبوت نه وي؛ ځکه کاهن کله کله د حق یوه کلمه وايي، او ستورپېژندونکی خبره کوي او سمه یې راځي، خو دا ټول په ډېر کم او لږ ډول وي.",
+    "د دې په آخر زمان پورې د ځانګړتیا حکمت: دا دی چې مؤمن به په هغه وخت کې پردی وي؛ نو په هغه وخت کې به د مؤمن ملګری او مرستندوی لږ وي؛ نو په رښتیني خوب سره عزتمن کېږي."
+   ],
+   "backSentences": [
+    "The one truthful in his speech sees only truth, unlike the liar and the one who mixes, for his heart becomes corrupt and dark, so he sees only confusion or jumbled dreams.",
+    "The true dream is a part of prophethood, and this is only for the believer; as for the disbeliever, the hypocrite and the one who mixes, if their dreams come true at some times, they are not from revelation nor from prophethood, since not everyone who is truthful in something has his report be prophethood;",
+    "for the soothsayer may say a word of truth, and the astrologer may speak and be right, but all of that is rare and little.",
+    "The wisdom in this being particular to the end of time: that the believer will be a stranger at that time;",
+    "so the believer's companion and helper will be few at that time;",
+    "so he is honoured with the true dream."
+   ],
+   "backTranslation": "The one truthful in his speech sees only truth, unlike the liar and the one who mixes, for his heart becomes corrupt and dark, so he sees only confusion or jumbled dreams. The true dream is a part of prophethood, and this is only for the believer; as for the disbeliever, the hypocrite and the one who mixes, if their dreams come true at some times, they are not from revelation nor from prophethood, since not everyone who is truthful in something has his report be prophethood; for the soothsayer may say a word of truth, and the astrologer may speak and be right, but all of that is rare and little. The wisdom in this being particular to the end of time: that the believer will be a stranger at that time; so the believer's companion and helper will be few at that time; so he is honoured with the true dream.",
+   "glossaryTerms": [
+    "s.mumin"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3570:sharh",
+   "hadith": "3570",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم يريد الجهاد معه وهو لابس للحديد وقد غطاه ولم يكن قد أسلم، فقال: يا رسول الله أُجَاهد ثم أسلم أم أسْلم ثم أجَاهد؟ فقال له :\" أسلم ثم جاهد \"، فأسلم الرَجُل ثم جاهد، فقاتل حتى قُتل، فقال رسول الله صلى الله عليه وسلم : \"عَمِل قليلاً وأُجر كثيرًا\"؛ أي: بالنسبة إلى زمان إسلامه، فالمدة بين إسلامه إلى مقتله مدة يسيرة، ومع ذلك أجر كثيراً؛ لأن الجهاد في سبيل الله تعالى لإعلاء كلمته من أفضل الأعمال وأعظمها أجرًا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3570",
+   "sentences": [
+    "یو سړی نبي صلی الله علیه وسلم ته راغی چې د هغه سره جهاد وکړي، او اوسپنه یې اغوستې وه چې هغه یې پټ کړی و، او لا مسلمان شوی نه و، نو ویې ویل: ای د الله رسوله، جهاد وکړم بیا مسلمان شم که مسلمان شم بیا جهاد وکړم؟",
+    "هغه ورته وویل: مسلمان شه بیا جهاد وکړه، نو سړی مسلمان شو بیا یې جهاد وکړ، او وجنګېد تر دې چې ووژل شو، نو رسول الله صلی الله علیه وسلم وویل: «عَمِل قليلاً وأُجر كثيرًا»؛",
+    "یعنې د هغه د اسلام د وخت په پرتله، ځکه د هغه د مسلمانېدو او وژل کېدو ترمنځ موده لږه وه، او سره له دې یې ډېر ثواب ترلاسه کړ؛",
+    "ځکه د الله تعالی په لار کې د هغه د کلمې د لوړولو لپاره جهاد له غوره او په ثواب کې له سترو عملونو څخه دی."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "یو سړی نبي صلی الله علیه وسلم ته راغی چې د هغه سره جهاد وکړي، او اوسپنه یې اغوستې وه چې هغه یې پټ کړی و، او لا مسلمان شوی نه و، نو ویې ویل: ای د الله رسوله، جهاد وکړم بیا مسلمان شم که مسلمان شم بیا جهاد وکړم؟ هغه ورته وویل: مسلمان شه بیا جهاد وکړه، نو سړی مسلمان شو بیا یې جهاد وکړ، او وجنګېد تر دې چې ووژل شو، نو رسول الله صلی الله علیه وسلم وویل: «عَمِل قليلاً وأُجر كثيرًا»؛ یعنې د هغه د اسلام د وخت په پرتله، ځکه د هغه د مسلمانېدو او وژل کېدو ترمنځ موده لږه وه، او سره له دې یې ډېر ثواب ترلاسه کړ؛ ځکه د الله تعالی په لار کې د هغه د کلمې د لوړولو لپاره جهاد له غوره او په ثواب کې له سترو عملونو څخه دی.",
+   "backSentences": [
+    "A man came to the Prophet, peace and blessings of Allah be upon him, wanting to fight in jihad with him, wearing iron that covered him, and he had not yet become Muslim; he said: O Messenger of Allah, shall I fight in jihad and then become Muslim, or become Muslim and then fight in jihad?",
+    "He said to him: Become Muslim, then fight in jihad; so the man became Muslim, then fought in jihad, and fought until he was killed; and the Messenger of Allah, peace and blessings of Allah be upon him, said: «عَمِل قليلاً وأُجر كثيرًا»;",
+    "that is: in relation to the time of his Islam, for the period between his becoming Muslim and his being killed was short, and yet he was rewarded much;",
+    "because jihad in the path of Allah the Exalted, to raise His word high, is among the best of deeds and the greatest of them in reward."
+   ],
+   "backTranslation": "A man came to the Prophet, peace and blessings of Allah be upon him, wanting to fight in jihad with him, wearing iron that covered him, and he had not yet become Muslim; he said: O Messenger of Allah, shall I fight in jihad and then become Muslim, or become Muslim and then fight in jihad? He said to him: Become Muslim, then fight in jihad; so the man became Muslim, then fought in jihad, and fought until he was killed; and the Messenger of Allah, peace and blessings of Allah be upon him, said: «عَمِل قليلاً وأُجر كثيرًا»; that is: in relation to the time of his Islam, for the period between his becoming Muslim and his being killed was short, and yet he was rewarded much; because jihad in the path of Allah the Exalted, to raise His word high, is among the best of deeds and the greatest of them in reward.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "عَمِل قليلاً وأُجر كثيرًا"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3570:benefits",
+   "hadith": "3570",
+   "field": "benefits",
+   "ar": [
+    "أن الأعمال الصالحة لا يُعْتَدُّ بها إلا بعد الإسلام، وأن الإسلام يَهدم ما كان قبله.",
+    "فضل الشهادة في سبيل الله وكبير أجرها عند الله.",
+    "فيه جواز لبس الحديد وما يمنع من سهولة وصول الأعداء إليه، وأنه غير مناف لحب الشهادة.",
+    "من عَمِل عملاً ظاهره الصلاح قَبْل إسلامه ومات لم يُكتب له الأجر.",
+    "الإسلام مُقدم على نُصرة المسلمين.",
+    "عدم جواز الاستعانة بالمشركين في القتال.",
+    "الله سبحانه ينظر إلى قلوب عباده وصدقهم معه لا إلى صورهم.",
+    "العمل القليل قد يُغني عن عمل كثير."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3570",
+   "sentences": [
+    "نېک عملونه یوازې له اسلام وروسته حسابېږي، او اسلام هغه څه ړنګوي چې له هغه مخکې وو.",
+    "د الله په لار کې د شهادت فضیلت او د الله په وړاندې د هغه د ثواب لویوالی.",
+    "په دې کې د اوسپنې او هغه څه د اغوستلو جواز دی چې دښمنانو ته یې په اسانۍ رسېدو مخه نیسي، او دا چې دا د شهادت له مینې سره په ټکر کې نه دی.",
+    "چا چې د خپل اسلام نه مخکې داسې عمل وکړ چې ظاهر یې نېک و او مړ شو، ثواب ورته نه لیکل کېږي.",
+    "اسلام د مسلمانانو له مرستې مخکې دی.",
+    "په جګړه کې له مشرکانو مرسته غوښتل روا نه دي.",
+    "الله سبحانه د خپلو بندګانو زړونو او له هغه سره د هغوی رښتینولۍ ته ګوري، نه د هغوی بڼو ته.",
+    "لږ عمل کله کله د ډېر عمل ځای نیسي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "نېک عملونه یوازې له اسلام وروسته حسابېږي، او اسلام هغه څه ړنګوي چې له هغه مخکې وو.",
+    "د الله په لار کې د شهادت فضیلت او د الله په وړاندې د هغه د ثواب لویوالی.",
+    "په دې کې د اوسپنې او هغه څه د اغوستلو جواز دی چې دښمنانو ته یې په اسانۍ رسېدو مخه نیسي، او دا چې دا د شهادت له مینې سره په ټکر کې نه دی.",
+    "چا چې د خپل اسلام نه مخکې داسې عمل وکړ چې ظاهر یې نېک و او مړ شو، ثواب ورته نه لیکل کېږي.",
+    "اسلام د مسلمانانو له مرستې مخکې دی.",
+    "په جګړه کې له مشرکانو مرسته غوښتل روا نه دي.",
+    "الله سبحانه د خپلو بندګانو زړونو او له هغه سره د هغوی رښتینولۍ ته ګوري، نه د هغوی بڼو ته.",
+    "لږ عمل کله کله د ډېر عمل ځای نیسي."
+   ],
+   "backSentences": [
+    "Righteous deeds are counted only after Islam, and Islam wipes out what came before it.",
+    "The merit of martyrdom in the path of Allah and the greatness of its reward with Allah.",
+    "In it is the permissibility of wearing iron and what prevents enemies from reaching one easily, and that it does not contradict loving martyrdom.",
+    "Whoever did a deed outwardly righteous before his Islam and died, the reward is not written for him.",
+    "Islam comes before supporting the Muslims.",
+    "It is not permitted to seek the help of the polytheists in fighting.",
+    "Allah, glorified is He, looks at the hearts of His servants and their sincerity with Him, not at their forms.",
+    "A little deed may suffice in place of much deed."
+   ],
+   "backTranslation": "Righteous deeds are counted only after Islam, and Islam wipes out what came before it. The merit of martyrdom in the path of Allah and the greatness of its reward with Allah. In it is the permissibility of wearing iron and what prevents enemies from reaching one easily, and that it does not contradict loving martyrdom. Whoever did a deed outwardly righteous before his Islam and died, the reward is not written for him. Islam comes before supporting the Muslims. It is not permitted to seek the help of the polytheists in fighting. Allah, glorified is He, looks at the hearts of His servants and their sincerity with Him, not at their forms. A little deed may suffice in place of much deed.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.islam",
+    "s.muslim",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3576:benefits",
+   "hadith": "3576",
+   "field": "benefits",
+   "ar": [
+    "كل من خرج في سبيل الله فقتل فهو شهيد.",
+    "معرفة ما أعد الله للمتقين تهوِّن مصائب الدنيا عند المؤمنين.",
+    "جواز البكاء عند المصيبة.",
+    "أن الجَنَّة فيها جِنَان ومنازل، وأن الشهداء في أعلاها.",
+    "فضيلة حارثة بن النعمان -رضي الله عنه- وأنه أصاب الفردوس الأعلى.",
+    "الجنة درجات أعلاها الفردوس.",
+    "من صفات الداعية التبشير والتلطف بمن أصيب بمصيبة.",
+    "جواز البكاء على الميت وإن كان قتيل المعركة يظن له الشهادة.",
+    "إذا رأى المسلم أمراً لا يخالف الشريعة عند أهل الميت لم ينكره ويسكت عنه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3576",
+   "sentences": [
+    "هر هغه څوک چې د الله په لار کې ووځي او ووژل شي، هغه شهید دی.",
+    "د هغه څه پېژندل چې الله د پرهېزګارانو لپاره چمتو کړي، د مؤمنانو په نزد د دنیا مصیبتونه اسانه کوي.",
+    "د مصیبت پر مهال د ژړا جواز.",
+    "په جنت کې باغونه او منزلونه دي، او شهیدان د هغو په تر ټولو لوړ کې دي.",
+    "د حارثه بن نعمان رضی الله عنه فضیلت، او دا چې هغه «أصاب الفردوس الأعلى».",
+    "جنت درجې دي، تر ټولو لوړه یې فردوس دی.",
+    "د داعي له صفاتو څخه زېری ورکول او له هغه چا سره نرمي ده چې مصیبت ورته رسېدلی وي.",
+    "پر مړي د ژړا جواز، که څه هم هغه د جګړې وژل شوی وي چې د هغه لپاره د شهادت ګومان کېږي.",
+    "که مسلمان د مړي د کورنۍ په نزد داسې کار وویني چې له شریعت سره مخالف نه وي، هغه نه ردوي او پرې چوپ پاتې کېږي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "هر هغه څوک چې د الله په لار کې ووځي او ووژل شي، هغه شهید دی.",
+    "د هغه څه پېژندل چې الله د پرهېزګارانو لپاره چمتو کړي، د مؤمنانو په نزد د دنیا مصیبتونه اسانه کوي.",
+    "د مصیبت پر مهال د ژړا جواز.",
+    "په جنت کې باغونه او منزلونه دي، او شهیدان د هغو په تر ټولو لوړ کې دي.",
+    "د حارثه بن نعمان رضی الله عنه فضیلت، او دا چې هغه «أصاب الفردوس الأعلى».",
+    "جنت درجې دي، تر ټولو لوړه یې فردوس دی.",
+    "د داعي له صفاتو څخه زېری ورکول او له هغه چا سره نرمي ده چې مصیبت ورته رسېدلی وي.",
+    "پر مړي د ژړا جواز، که څه هم هغه د جګړې وژل شوی وي چې د هغه لپاره د شهادت ګومان کېږي.",
+    "که مسلمان د مړي د کورنۍ په نزد داسې کار وویني چې له شریعت سره مخالف نه وي، هغه نه ردوي او پرې چوپ پاتې کېږي."
+   ],
+   "backSentences": [
+    "Everyone who goes out in the path of Allah and is killed is a martyr.",
+    "Knowing what Allah has prepared for the pious makes the calamities of this world light for the believers.",
+    "The permissibility of weeping at a calamity.",
+    "Paradise has gardens and ranks in it, and the martyrs are in the highest of them.",
+    "The merit of Harithah ibn al-Nu'man, may Allah be pleased with him, and that he «أصاب الفردوس الأعلى».",
+    "Paradise is levels, the highest of them al-Firdaws.",
+    "Among the qualities of the caller to Allah are giving glad tidings and gentleness with one struck by a calamity.",
+    "The permissibility of weeping over the dead, even if he is one killed in battle who is thought to have martyrdom.",
+    "If the Muslim sees a matter at the family of the deceased that does not contradict the Sharia, he does not object to it and keeps silent about it."
+   ],
+   "backTranslation": "Everyone who goes out in the path of Allah and is killed is a martyr. Knowing what Allah has prepared for the pious makes the calamities of this world light for the believers. The permissibility of weeping at a calamity. Paradise has gardens and ranks in it, and the martyrs are in the highest of them. The merit of Harithah ibn al-Nu'man, may Allah be pleased with him, and that he «أصاب الفردوس الأعلى». Paradise is levels, the highest of them al-Firdaws. Among the qualities of the caller to Allah are giving glad tidings and gentleness with one struck by a calamity. The permissibility of weeping over the dead, even if he is one killed in battle who is thought to have martyrdom. If the Muslim sees a matter at the family of the deceased that does not contradict the Sharia, he does not object to it and keeps silent about it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.jannah",
+    "s.mumin",
+    "s.muslim",
+    "s.ra"
+   ],
+   "keptArabic": [
+    "أصاب الفردوس الأعلى"
+   ],
+   "keptMore": [
+    {
+     "ar": "أصاب الفردوس الأعلى",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3592:sharh",
+   "hadith": "3592",
+   "field": "sharh",
+   "ar": "معنى الحديث: أن المتمسك بالعبادة في زمن كثرة الفتن واختلاط الأمور والاقتتال فضله كفضل من هاجر إلى النبي صلى الله عليه وسلم قبل فتح مكة؛ لأنه وافقه من حيث أن المهاجر فَرَّ بدينه ممن يَصُدُّه عنه للاعتصام بالنبي صلى الله عليه وسلم وكذا المنقطع في عبادة الله تعالى فَرَّ من الناس بِدِينه إلى الاعتصام بعبادة ربِّه، فهو في الحقيقة قد هاجر إلى ربِّه، وفرَّ من جميع خلقه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3592",
+   "sentences": [
+    "د حدیث معنا: څوک چې د فتنو د زیاتوالي، د چارو د ګډوډۍ او د جګړو په زمانه کې په عبادت ټینګ شي، د هغه فضیلت د هغه چا د فضیلت په څېر دی چې د مکې له فتحې مخکې یې نبي صلی الله علیه وسلم ته هجرت کړی وي؛",
+    "ځکه چې له هغه سره په دې کې سمون لري چې مهاجر د خپل دین سره له هغه چا وتښتېد چې له دین څخه یې منع کوي، تر څو په نبي صلی الله علیه وسلم پناه یوسي، او همدارنګه هغه څوک چې د الله تعالی په عبادت کې ګوښه شوی، د خپل دین سره له خلکو تښتي تر څو د خپل رب په عبادت پناه یوسي، نو هغه په حقیقت کې خپل رب ته هجرت کړی، او له ټول مخلوق یې تښتېدلی دی."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "د حدیث معنا: څوک چې د فتنو د زیاتوالي، د چارو د ګډوډۍ او د جګړو په زمانه کې په عبادت ټینګ شي، د هغه فضیلت د هغه چا د فضیلت په څېر دی چې د مکې له فتحې مخکې یې نبي صلی الله علیه وسلم ته هجرت کړی وي؛ ځکه چې له هغه سره په دې کې سمون لري چې مهاجر د خپل دین سره له هغه چا وتښتېد چې له دین څخه یې منع کوي، تر څو په نبي صلی الله علیه وسلم پناه یوسي، او همدارنګه هغه څوک چې د الله تعالی په عبادت کې ګوښه شوی، د خپل دین سره له خلکو تښتي تر څو د خپل رب په عبادت پناه یوسي، نو هغه په حقیقت کې خپل رب ته هجرت کړی، او له ټول مخلوق یې تښتېدلی دی.",
+   "backSentences": [
+    "The meaning of the hadith: the one who holds fast to worship in a time of many trials, confusion of matters and fighting, his merit is like the merit of one who emigrated to the Prophet, peace and blessings of Allah be upon him, before the conquest of Makkah;",
+    "because he resembles him in that the emigrant fled with his religion from those who would turn him from it, to hold fast to the Prophet, peace and blessings of Allah be upon him; and likewise the one devoted to the worship of Allah the Exalted flees from people with his religion to hold fast to the worship of his Lord, so in reality he has emigrated to his Lord and fled from all His creation."
+   ],
+   "backTranslation": "The meaning of the hadith: the one who holds fast to worship in a time of many trials, confusion of matters and fighting, his merit is like the merit of one who emigrated to the Prophet, peace and blessings of Allah be upon him, before the conquest of Makkah; because he resembles him in that the emigrant fled with his religion from those who would turn him from it, to hold fast to the Prophet, peace and blessings of Allah be upon him; and likewise the one devoted to the worship of Allah the Exalted flees from people with his religion to hold fast to the worship of his Lord, so in reality he has emigrated to his Lord and fled from all His creation.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3592:benefits",
+   "hadith": "3592",
+   "field": "benefits",
+   "ar": [
+    "الحث على العبادة والإقبال على الله تعالى أيام الفتن.",
+    "فضل العبادة زمن الفتن.",
+    "ينبغي للمسلم اعتزال مواطن الفتن والغفلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3592",
+   "sentences": [
+    "د فتنو په ورځو کې په عبادت او الله تعالی ته په مخ اړولو هڅول.",
+    "د فتنو په زمانه کې د عبادت فضیلت.",
+    "مسلمان ته ښايي چې د فتنو او غفلت له ځایونو ګوښه شي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "د فتنو په ورځو کې په عبادت او الله تعالی ته په مخ اړولو هڅول.",
+    "د فتنو په زمانه کې د عبادت فضیلت.",
+    "مسلمان ته ښايي چې د فتنو او غفلت له ځایونو ګوښه شي."
+   ],
+   "backSentences": [
+    "Urging worship and turning to Allah the Exalted in days of trials.",
+    "The merit of worship in a time of trials.",
+    "The Muslim should withdraw from places of trials and heedlessness."
+   ],
+   "backTranslation": "Urging worship and turning to Allah the Exalted in days of trials. The merit of worship in a time of trials. The Muslim should withdraw from places of trials and heedlessness.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.muslim",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3594:sharh",
+   "hadith": "3594",
+   "field": "sharh",
+   "ar": "حكى نبيُّنا صلى الله عليه وسلم عن نبيٍّ من الأنبياء: أن قومه ضربوه؛ فجعل يمسح الدم عن وجهه، وهو يدعو لهم بالمغفرة، وهذا غاية ما يكون من الصبر والحلم، ولم يقتصر على الدعاء لهم بل واعتذر عنهم من باب الإشفاق عليهم؛ لجهلهم بحقائق الأمور.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3594",
+   "sentences": [
+    "زموږ نبي صلی الله علیه وسلم له پیغمبرانو څخه د یوه پیغمبر په اړه حکایت وکړ: چې قوم یې هغه ووهه؛",
+    "نو هغه پیل وکړ چې «يمسح الدم عن وجهه»، او د هغوی لپاره یې د بخښنې دعا کوله، او دا د صبر او زغم وروستی حد دی، او یوازې د هغوی لپاره په دعا یې بسنه ونه کړه بلکې پر هغوی د زړه سوي له امله یې د هغوی عذر هم وړاندې کړ؛",
+    "د چارو د حقیقتونو په اړه د هغوی د ناپوهۍ له امله."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "زموږ نبي صلی الله علیه وسلم له پیغمبرانو څخه د یوه پیغمبر په اړه حکایت وکړ: چې قوم یې هغه ووهه؛ نو هغه پیل وکړ چې «يمسح الدم عن وجهه»، او د هغوی لپاره یې د بخښنې دعا کوله، او دا د صبر او زغم وروستی حد دی، او یوازې د هغوی لپاره په دعا یې بسنه ونه کړه بلکې پر هغوی د زړه سوي له امله یې د هغوی عذر هم وړاندې کړ؛ د چارو د حقیقتونو په اړه د هغوی د ناپوهۍ له امله.",
+   "backSentences": [
+    "Our Prophet, peace and blessings of Allah be upon him, told of one of the prophets: that his people struck him;",
+    "so he began «يمسح الدم عن وجهه» while supplicating for forgiveness for them; and this is the utmost of patience and forbearance; and he did not stop at supplicating for them but also excused them, out of compassion for them;",
+    "because of their ignorance of the realities of things."
+   ],
+   "backTranslation": "Our Prophet, peace and blessings of Allah be upon him, told of one of the prophets: that his people struck him; so he began «يمسح الدم عن وجهه» while supplicating for forgiveness for them; and this is the utmost of patience and forbearance; and he did not stop at supplicating for them but also excused them, out of compassion for them; because of their ignorance of the realities of things.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "يمسح الدم عن وجهه"
+   ],
+   "keptMore": [
+    {
+     "ar": "يمسح الدم عن وجهه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3594:benefits",
+   "hadith": "3594",
+   "field": "benefits",
+   "ar": [
+    "أن المحُدِّث أو المُخبِر يُخبر بما يؤيد ضبطه للخبَر والحديث \"كأني أنظر..\".",
+    "التأسي بأخلاق النبي -صلى الله عليه وسلم- في تحمل الأذى؛ فقد شج وجهه وسال دمه يوم أحد، ولم يزد على أن قال: \"اللهم اغفر لقومي؛ فإنهم لا يعلمون\".",
+    "صبر الأنبياء، وتحملهم الأذى في سبيل تبليغ دعوتهم للناس.",
+    "من أخلاق الأنبياء: مقابلة الجهل بالغفران والمسامحة.",
+    "فضل الصبر على الأذى.",
+    "عدم معاملة الجاهلين بمثل أعمالهم، ولا بالدعاء عليهم، بل بطلب الهداية لهم والحرص عليهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3594",
+   "sentences": [
+    "روایت کوونکی یا خبر ورکوونکی هغه څه وايي چې د خبر او حدیث د هغه ساتنه تاییدوي: «كأني أنظر».",
+    "د ازار په زغملو کې د نبي صلی الله علیه وسلم په اخلاقو اقتدا کول؛",
+    "ځکه د احد په ورځ د هغه مخ ټپي شو او وینه یې روانه شوه، او له دې پرته یې څه ونه ویل چې: «اللهم اغفر لقومي»؛",
+    "«فإنهم لا يعلمون».",
+    "د پیغمبرانو صبر، او خلکو ته د خپلې بلنې د رسولو په لار کې د ازار زغمل.",
+    "د پیغمبرانو له اخلاقو څخه: د ناپوهۍ ځواب په بخښنه او تېرېدنه ورکول.",
+    "پر ازار د صبر فضیلت.",
+    "له ناپوهانو سره د هغوی د عملونو په څېر چلند نه کول، او نه پر هغوی دعا کول، بلکې د هغوی لپاره د هدایت غوښتل او پر هغوی زړه سوی."
+   ],
+   "breaks": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "روایت کوونکی یا خبر ورکوونکی هغه څه وايي چې د خبر او حدیث د هغه ساتنه تاییدوي: «كأني أنظر».",
+    "د ازار په زغملو کې د نبي صلی الله علیه وسلم په اخلاقو اقتدا کول؛ ځکه د احد په ورځ د هغه مخ ټپي شو او وینه یې روانه شوه، او له دې پرته یې څه ونه ویل چې: «اللهم اغفر لقومي»؛ «فإنهم لا يعلمون».",
+    "د پیغمبرانو صبر، او خلکو ته د خپلې بلنې د رسولو په لار کې د ازار زغمل.",
+    "د پیغمبرانو له اخلاقو څخه: د ناپوهۍ ځواب په بخښنه او تېرېدنه ورکول.",
+    "پر ازار د صبر فضیلت.",
+    "له ناپوهانو سره د هغوی د عملونو په څېر چلند نه کول، او نه پر هغوی دعا کول، بلکې د هغوی لپاره د هدایت غوښتل او پر هغوی زړه سوی."
+   ],
+   "backSentences": [
+    "The narrator or reporter tells what supports his precise retention of the report and the hadith: «كأني أنظر».",
+    "Following the example of the character of the Prophet, peace and blessings of Allah be upon him, in bearing harm;",
+    "for his face was wounded and his blood flowed on the day of Uhud, and he did no more than say: «اللهم اغفر لقومي»;",
+    "«فإنهم لا يعلمون».",
+    "The patience of the prophets and their bearing harm in the way of conveying their call to people.",
+    "Of the character of the prophets: meeting ignorance with forgiveness and pardon.",
+    "The merit of patience with harm.",
+    "Not treating the ignorant like their deeds, nor by supplicating against them, but by asking guidance for them and caring for them."
+   ],
+   "backTranslation": "The narrator or reporter tells what supports his precise retention of the report and the hadith: «كأني أنظر». Following the example of the character of the Prophet, peace and blessings of Allah be upon him, in bearing harm; for his face was wounded and his blood flowed on the day of Uhud, and he did no more than say: «اللهم اغفر لقومي»; «فإنهم لا يعلمون». The patience of the prophets and their bearing harm in the way of conveying their call to people. Of the character of the prophets: meeting ignorance with forgiveness and pardon. The merit of patience with harm. Not treating the ignorant like their deeds, nor by supplicating against them, but by asking guidance for them and caring for them.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "كأني أنظر",
+    "اللهم اغفر لقومي",
+    "فإنهم لا يعلمون"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3597:benefits",
+   "hadith": "3597",
+   "field": "benefits",
+   "ar": [
+    "إقبال الصحابة على قراءة القرآن وطلب العلم.",
+    "تمسك الصحابة بدينهم مع شدة فقرهم.",
+    "جواز وضع الطعام والشراب في المسجد.",
+    "جواز الأكل والشرب في المسجد إذا دعت الحاجة إلى ذلك وكان الطعام  يسيراً.",
+    "مشروعية الصدقة وفضيلة الاكتساب من الحلال لها.",
+    "بذل الجهد في العبادة لا يمنع من التكسب.",
+    "جواز عمل صُفَّة  في المسجد، وهو الموضع المظلَّل.",
+    "جواز المبيت في المسجد.",
+    "تواضع الصحابة وعدم تكلفهم -رضي الله عنهم-.",
+    "ينبغي على الإمام بعث العلماء لتعليم الناس.",
+    "أهل الكفر قوم غادرون ينبغي على المسلمين أخذ الحذر منهم.",
+    "فيه جواز الحلف برب الكعبة.",
+    "إثبات صفة السمع والرؤيا والرضا وغير ذلك لله -تبارك وتعالى-.",
+    "أهل الإسلام على يقين في حياتهم وبعد موتهم بما أخبر به النبي -صلى الله عليه وسلم- من الفوز والفلاح.",
+    "تكريم الله لهم بتسخير الوحي للإخبار عنهم.",
+    "فيه فضيلة ظاهرة للشهداء وثبوت الرضا منهم ولهم وهو موافق؛ لقوله -تعالى-: (رضي الله عنهم ورضوا عنه).",
+    "أن النبي -صلى الله عليه وسلم- لا يَعْلم الغَيْب ولو كان يعلم الغيب لعلم بمقتل أصحابه -رضي الله عنهم- بل ولعلم بمكر أولئك القوم.",
+    "إثبات الكرامات لأولياء الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3597",
+   "sentences": [
+    "د صحابه وو د قرآن لوستلو او علم غوښتلو ته مخه کول.",
+    "د صحابه وو له سخت فقر سره سره په خپل دین ټینګ پاتې کېدل.",
+    "په جومات کې د خوړو او څښاک د اېښودلو جواز.",
+    "په جومات کې د خوړلو او څښلو جواز کله چې اړتیا وي او خواړه لږ وي.",
+    "د صدقه ورکولو مشروعیت او د هغې لپاره له حلالو څخه د ګټلو فضیلت.",
+    "په عبادت کې هڅه کول له کسب څخه نه منع کوي.",
+    "په جومات کې د صُفې د جوړولو جواز، او هغه سیوري لرونکی ځای دی.",
+    "په جومات کې د شپې تېرولو جواز.",
+    "د صحابه وو رضی الله عنهم تواضع او تکلف نه کول.",
+    "امام ته ښايي چې د خلکو د ښوولو لپاره علماء ولېږي.",
+    "د کفر خلک غدار قوم دی، مسلمانانو ته ښايي چې له هغوی څخه احتیاط وکړي.",
+    "په دې کې د کعبې په رب د قسم خوړلو جواز دی.",
+    "الله تبارک وتعالی ته د اورېدلو، لیدلو، رضا او نورو صفتونو ثابتول.",
+    "د اسلام خلک په خپل ژوند کې او له مرګ وروسته په هغه بریا او کامیابۍ یقین لري چې نبي صلی الله علیه وسلم ترې خبر ورکړی دی.",
+    "د هغوی په اړه د خبر ورکولو لپاره د وحې په تسخیر سره د الله له لوري د هغوی عزت.",
+    "په دې کې د شهیدانو لپاره څرګند فضیلت دی، او له هغوی څخه او د هغوی لپاره د رضا ثبوت، او دا موافق دی؛",
+    "د تعالی له دې وینا سره: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "دا چې نبي صلی الله علیه وسلم په غیب نه پوهېږي، او که په غیب پوهېدای نو د خپلو ملګرو رضی الله عنهم په وژل کېدو به پوهېده، بلکې د هغو خلکو په چل به هم پوهېده.",
+    "د الله تعالی دوستانو ته د کراماتو ثابتول."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18
+   ],
+   "text": [
+    "د صحابه وو د قرآن لوستلو او علم غوښتلو ته مخه کول.",
+    "د صحابه وو له سخت فقر سره سره په خپل دین ټینګ پاتې کېدل.",
+    "په جومات کې د خوړو او څښاک د اېښودلو جواز.",
+    "په جومات کې د خوړلو او څښلو جواز کله چې اړتیا وي او خواړه لږ وي.",
+    "د صدقه ورکولو مشروعیت او د هغې لپاره له حلالو څخه د ګټلو فضیلت.",
+    "په عبادت کې هڅه کول له کسب څخه نه منع کوي.",
+    "په جومات کې د صُفې د جوړولو جواز، او هغه سیوري لرونکی ځای دی.",
+    "په جومات کې د شپې تېرولو جواز.",
+    "د صحابه وو رضی الله عنهم تواضع او تکلف نه کول.",
+    "امام ته ښايي چې د خلکو د ښوولو لپاره علماء ولېږي.",
+    "د کفر خلک غدار قوم دی، مسلمانانو ته ښايي چې له هغوی څخه احتیاط وکړي.",
+    "په دې کې د کعبې په رب د قسم خوړلو جواز دی.",
+    "الله تبارک وتعالی ته د اورېدلو، لیدلو، رضا او نورو صفتونو ثابتول.",
+    "د اسلام خلک په خپل ژوند کې او له مرګ وروسته په هغه بریا او کامیابۍ یقین لري چې نبي صلی الله علیه وسلم ترې خبر ورکړی دی.",
+    "د هغوی په اړه د خبر ورکولو لپاره د وحې په تسخیر سره د الله له لوري د هغوی عزت.",
+    "په دې کې د شهیدانو لپاره څرګند فضیلت دی، او له هغوی څخه او د هغوی لپاره د رضا ثبوت، او دا موافق دی؛ د تعالی له دې وینا سره: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "دا چې نبي صلی الله علیه وسلم په غیب نه پوهېږي، او که په غیب پوهېدای نو د خپلو ملګرو رضی الله عنهم په وژل کېدو به پوهېده، بلکې د هغو خلکو په چل به هم پوهېده.",
+    "د الله تعالی دوستانو ته د کراماتو ثابتول."
+   ],
+   "backSentences": [
+    "The Companions' devotion to reciting the Qur'an and seeking knowledge.",
+    "The Companions' holding fast to their religion despite their severe poverty.",
+    "The permissibility of placing food and drink in the mosque.",
+    "The permissibility of eating and drinking in the mosque if need calls for it and the food is little.",
+    "The legitimacy of charity, and the merit of earning from the lawful for it.",
+    "Exerting effort in worship does not prevent earning.",
+    "The permissibility of making a shaded place (suffah) in the mosque, that is, the shaded spot.",
+    "The permissibility of spending the night in the mosque.",
+    "The humility of the Companions and their lack of affectation, may Allah be pleased with them.",
+    "The leader should send scholars to teach people.",
+    "The people of disbelief are a treacherous people; the Muslims should be wary of them.",
+    "In it is the permissibility of swearing by the Lord of the Ka'bah.",
+    "Affirming the attribute of hearing, seeing, pleasure and others for Allah, Blessed and Exalted is He.",
+    "The people of Islam are certain, in their life and after their death, of what the Prophet, peace and blessings of Allah be upon him, told of success and prosperity.",
+    "Allah's honouring them by employing revelation to tell about them.",
+    "In it is a manifest merit for the martyrs and the affirmation of pleasure from them and for them, and it agrees;",
+    "with His saying, the Exalted: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "That the Prophet, peace and blessings of Allah be upon him, does not know the unseen; had he known the unseen, he would have known of the killing of his Companions, may Allah be pleased with them, and even of the plotting of those people.",
+    "Affirming the miracles of honour for the friends of Allah the Exalted."
+   ],
+   "backTranslation": "The Companions' devotion to reciting the Qur'an and seeking knowledge. The Companions' holding fast to their religion despite their severe poverty. The permissibility of placing food and drink in the mosque. The permissibility of eating and drinking in the mosque if need calls for it and the food is little. The legitimacy of charity, and the merit of earning from the lawful for it. Exerting effort in worship does not prevent earning. The permissibility of making a shaded place (suffah) in the mosque, that is, the shaded spot. The permissibility of spending the night in the mosque. The humility of the Companions and their lack of affectation, may Allah be pleased with them. The leader should send scholars to teach people. The people of disbelief are a treacherous people; the Muslims should be wary of them. In it is the permissibility of swearing by the Lord of the Ka'bah. Affirming the attribute of hearing, seeing, pleasure and others for Allah, Blessed and Exalted is He. The people of Islam are certain, in their life and after their death, of what the Prophet, peace and blessings of Allah be upon him, told of success and prosperity. Allah's honouring them by employing revelation to tell about them. In it is a manifest merit for the martyrs and the affirmation of pleasure from them and for them, and it agrees; with His saying, the Exalted: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119]. That the Prophet, peace and blessings of Allah be upon him, does not know the unseen; had he known the unseen, he would have known of the killing of his Companions, may Allah be pleased with them, and even of the plotting of those people. Affirming the miracles of honour for the friends of Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.islam",
+    "s.masjid",
+    "s.muslim",
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.sadaqah",
+    "s.sahabah",
+    "s.saw",
+    "s.taala",
+    "s.tabaraka"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "رضي الله عنهم ورضوا عنه",
+     "sura": 5,
+     "aya": 119,
+     "whole": false,
+     "translit": "Raḍiya Allāhu ʿanhum wa raḍū ʿanh"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -10332,6 +11165,22 @@
   {
    "id": "3446:sharh",
    "reason": "Sentence 8 brings, in quotation marks, the Prophet's words «الحج المبرور ليس له جزاء إلا الجنة» (the checker finds only near 65626, another wording), and sentences 28-29 «استغفروا لأخيكم، واسألوا له التثبيت؛ فإنه الآن يسأل», hadiths that stand word for word in no HadeethEnc Arabic text in our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as in ha. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3558:benefits",
+   "reason": "Benefit 4 (sentence 5) quotes «بيت لا تمر فيه جياع أهله» in quotation marks after «حديث», a hadith with no number in our data (the checker finds it in no HadeethEnc Arabic text and names no near id; ha left the same row out in hadith-opus3): decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3564:sharh",
+   "reason": "Sentence 7 quotes, in quotation marks after «ولهذا قيده في حديث البخاري», «الرُّؤْيَا الحَسَنَةُ، مِنَ الرَّجُلِ الصالح», a hadith of al-Bukhari that stands in no HadeethEnc Arabic text in our data (the checker names no near id): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: the row is left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3576:sharh",
+   "reason": "Sentence 3 quotes a narration of Ahmad and al-Nasa'i, «أن حارثة خَرَج نَظَّارا …», and sentences 7-8 one of al-Bukhari, «أجنة واحدة هي؟ إنها جِنَان كثيرة …», in quotation marks; neither stands in a HadeethEnc Arabic text in our data (the checker asks to declare them or leave the row): hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: the row is left out, as ha left it out in hadith-opus3. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3597:sharh",
+   "reason": "Sentence 5 brings two other narrations in quotation marks, «ألا بَلِّغوا عنَّا قوْمَنا أنا قد لقِيْنَا ربَّنا فَرَضِي عنَّا وأرضَانا» and, from al-Bukhari, «أنهم قد لقوا ربهم، فرَضِى عنهم وأرضاهم», which stand word for word in no HadeethEnc Arabic text in our data: reports with no number here; decision 37: left out. As ha left it out in hadith-opus3. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
