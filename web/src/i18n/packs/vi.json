@@ -3094,5 +3094,25 @@
   "title": "Hadith Qudsi trong ngày",
   "of": "{n} trên {m}",
   "count": "Hadith {n} trên {m}"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "Bản dịch đoạn văn này sang ngôn ngữ của bạn đang được thực hiện",
+  "unclear": "Chưa rõ?",
+  "unclearLabel": "Chưa rõ? Hỏi về ý nghĩa của đoạn văn này",
+  "mail": "Liên hệ với chúng tôi",
+  "mailLabel": "Liên hệ với chúng tôi, mở ứng dụng thư",
+  "mailBody": "Vui lòng viết câu hỏi của bạn về ý nghĩa của đoạn văn này tại đây.",
+  "copied": "Đã sao chép địa chỉ email",
+  "draftTafsir": "Tafsir của câu {ref} có nghĩa là gì?",
+  "draftHadithSharh": "Phần giải thích hadith số {ref} có nghĩa là gì?",
+  "draftHadithBenefits": "Những bài học của hadith số {ref} là gì?",
+  "draftNamesSharh": "Tên Allah {ref} có nghĩa là gì?",
+  "instant": "Bản dịch tức thì",
+  "instantLabel": "Bản dịch tức thì, thiết bị của bạn dịch đoạn văn này",
+  "instantBusy": "Đang dịch…",
+  "instantNote": "Bản dịch máy tức thì, chưa được duyệt",
+  "instantHide": "Ẩn",
+  "instantHideLabel": "Ẩn: bản dịch tức thì",
+  "instantFailed": "Hiện chưa thể dịch; đoạn văn tiếng Ả Rập vẫn giữ nguyên"
  }
 }

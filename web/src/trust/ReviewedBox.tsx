@@ -15,27 +15,14 @@ import { TOOLS, fill } from '../v2/daily/strings-tools'
 import './trust.css'
 import { numberLocale } from '../i18n/digits'
 
-/** «اشرح لي بلغتي» outside Arabic, for an ayah (command 21): shown only when a reviewed translation of al-Muyassar was
- *  published for it in this language (the button appears once the file has answered, so it never flickers). The text
- *  is the translation as published, labelled machine translation that passed an independent review, with its source.
- *  Al-Mukhtasar in the reader's language comes first when the server has it: from QuranEnc under its published terms
- *  (reply 0031-add14 §3), credited «المختصر في تفسير القرآن الكريم · مركز تفسير للدراسات القرآنية · موسوعة القرآن
- *  الكريم، الإصدار X» with its link, not labelled machine translation (the publisher's own translation); otherwise
- *  the reviewed translation of al-Muyassar.
- *  Since add-on 0072-add160 §أ1 (Talal's order: al-Mukhtasar, else a QuranEnc translation's human footnotes, else
- *  al-Muyassar translated): where the language has no al-Mukhtasar, the footnotes of its QuranEnc meaning on this ayah
- *  (`meaning`, as the panel received it) come first, verbatim, credited «الحواشي · <translator>» with the
- *  encyclopedia's version and the translation's link; the reviewed translation of al-Muyassar follows where there is
- *  one (quran/tafsir-place.ts).
- *  Decision 10 (decisions-1.3): al-Saʿdi's tafsir in the reader's language where QuranEnc publishes a human
- *  translation of it, verbatim, titled «تفسير السعدي» with the badge «ترجمة بشرية» (never «ترجمة آلية»), QuranEnc's
- *  version and the translation's link: after al-Mukhtasar, else first. */
-export function ReviewedBox({ id, sourceUrl, meaning }: { id: string; sourceUrl?: string; meaning?: Meaning | null }) {
+/** What the panel shows in the tafsir's place in the reader's language, once every source has answered (`resolved`).
+ *  Shared by ReviewedBox and the ayah panel's «الترجمة قيد التنفيذ» line (add-on 0072-add241 §1): the getters keep their
+ *  answers, so asking twice reads nothing twice. */
+export function useTafsirPlace(id: string, meaning?: Meaning | null) {
   // Al-Mukhtasar in the content language (reply 0033 §أ1); the reviewed translation of al-Muyassar in the interface's.
-  const { t, lang, content } = useI18n()
+  const { lang, content } = useI18n()
   const key = `${id}|${lang}|${content}`
   const [found, setFound] = useState<{ key: string; r: Reviewed | null; mx: Mukhtasar | null; other: Footnotes | null; sx: SaadiTranslation | null } | null>(null)
-  const [openKey, setOpenKey] = useState<string | null>(null)
 
   useEffect(() => {
     let alive = true
@@ -55,6 +42,28 @@ export function ReviewedBox({ id, sourceUrl, meaning }: { id: string; sourceUrl?
   // another translation's footnotes (decision 11: Swahili, Al-Barwani's), never the same as the shown one's
   const other = found?.key === key && found.other && found.other.source_key !== fn?.source_key ? found.other : null
   const shown = tafsirPlace({ mukhtasar: !!mx, saadi: !!sx, footnotes: !!fn, otherNotes: !!other, reviewed: !!r })
+  return { key, resolved: found?.key === key, r, mx, sx, fn, other, shown }
+}
+
+/** «اشرح لي بلغتي» outside Arabic, for an ayah (command 21): shown only when a reviewed translation of al-Muyassar was
+ *  published for it in this language (the button appears once the file has answered, so it never flickers). The text
+ *  is the translation as published, labelled machine translation that passed an independent review, with its source.
+ *  Al-Mukhtasar in the reader's language comes first when the server has it: from QuranEnc under its published terms
+ *  (reply 0031-add14 §3), credited «المختصر في تفسير القرآن الكريم · مركز تفسير للدراسات القرآنية · موسوعة القرآن
+ *  الكريم، الإصدار X» with its link, not labelled machine translation (the publisher's own translation); otherwise
+ *  the reviewed translation of al-Muyassar.
+ *  Since add-on 0072-add160 §أ1 (Talal's order: al-Mukhtasar, else a QuranEnc translation's human footnotes, else
+ *  al-Muyassar translated): where the language has no al-Mukhtasar, the footnotes of its QuranEnc meaning on this ayah
+ *  (`meaning`, as the panel received it) come first, verbatim, credited «الحواشي · <translator>» with the
+ *  encyclopedia's version and the translation's link; the reviewed translation of al-Muyassar follows where there is
+ *  one (quran/tafsir-place.ts).
+ *  Decision 10 (decisions-1.3): al-Saʿdi's tafsir in the reader's language where QuranEnc publishes a human
+ *  translation of it, verbatim, titled «تفسير السعدي» with the badge «ترجمة بشرية» (never «ترجمة آلية»), QuranEnc's
+ *  version and the translation's link: after al-Mukhtasar, else first. */
+export function ReviewedBox({ id, sourceUrl, meaning }: { id: string; sourceUrl?: string; meaning?: Meaning | null }) {
+  const { t, lang } = useI18n()
+  const { key, r, mx, sx, fn, other, shown } = useTafsirPlace(id, meaning)
+  const [openKey, setOpenKey] = useState<string | null>(null)
   if (!shown.length) return null
   if (openKey !== key)
     return (

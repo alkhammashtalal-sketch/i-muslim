@@ -100,3 +100,5 @@ export function loadNamesSharh(lang: string): Promise<NamesSharhFile | null> {
   return p
 }
 export const peekNamesSharh = (lang: string): NamesSharhFile | null => LOADED.get(lang) ?? null
+/** Whether the language's file is known (read, or none to read): before that, nothing is said about a missing item. */
+export const namesSharhKnown = (lang: string): boolean => lang === 'ar' || !NAMES_SHARH_LANGS.has(lang) || LOADED.has(lang)

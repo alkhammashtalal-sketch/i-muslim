@@ -2966,5 +2966,25 @@
   "title": "每日神圣圣训",
   "of": "第{n}则（共{m}则）",
   "count": "第{n}则圣训（共{m}则）"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "本段文字的译文正在准备中",
+  "unclear": "没看懂？",
+  "unclearLabel": "没看懂？就这段文字的含义提问",
+  "mail": "联系我们",
+  "mailLabel": "联系我们，将打开邮件应用",
+  "mailBody": "请在此写下您对这段文字含义的问题。",
+  "copied": "邮箱地址已复制",
+  "draftTafsir": "{ref} 节经文的注释是什么意思？",
+  "draftHadithSharh": "第 {ref} 条圣训的解释是什么意思？",
+  "draftHadithBenefits": "第 {ref} 条圣训的益处是什么？",
+  "draftNamesSharh": "安拉的尊名 {ref} 是什么意思？",
+  "instant": "即时翻译",
+  "instantLabel": "即时翻译，您的设备翻译这段文字",
+  "instantBusy": "正在翻译…",
+  "instantNote": "即时机器翻译，未经审核",
+  "instantHide": "隐藏",
+  "instantHideLabel": "隐藏：即时翻译",
+  "instantFailed": "现在无法翻译；阿拉伯文原文保持不变"
  }
 }

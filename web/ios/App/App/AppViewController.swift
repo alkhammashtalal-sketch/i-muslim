@@ -63,5 +63,8 @@ class AppViewController: CAPBridgeViewController {
         bridge?.registerPluginInstance(PrayerCountdownPlugin())
         // And «الأذان كاملًا» for the five prayers (iOS 26, AlarmKit; add-on 0072-add163 §٣.1, AdhanAlarmPlugin.swift).
         bridge?.registerPluginInstance(AdhanAlarmPlugin())
+        // And «ترجمة فورية», Apple's on-device translation (iOS 18; add-ons 0072-add242 §2, add243 §2;
+        // OnDeviceTranslationPlugin.swift).
+        bridge?.registerPluginInstance(OnDeviceTranslationPlugin())
     }
 }

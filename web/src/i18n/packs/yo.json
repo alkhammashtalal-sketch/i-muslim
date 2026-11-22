@@ -3070,5 +3070,25 @@
   "title": "Hadiisi Qudsi ti oni",
   "of": "{n} nínú {m}",
   "count": "Hadiisi {n} nínú {m}"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "Ìtumọ̀ ọ̀rọ̀ yìí sí èdè yín ń lọ lọ́wọ́",
+  "unclear": "Kò yé yín?",
+  "unclearLabel": "Kò yé yín? Ẹ beere nípa ìtumọ̀ ọ̀rọ̀ yìí",
+  "mail": "Ẹ kọ sí wa",
+  "mailLabel": "Ẹ kọ sí wa, ohun èlò ímeèlì yóò ṣí",
+  "mailBody": "Jọ̀wọ́ ẹ kọ ìbéèrè yín nípa ìtumọ̀ ọ̀rọ̀ yìí síbí.",
+  "copied": "A ti daakọ àdírẹ́sì ímeèlì",
+  "draftTafsir": "Kí ni ìtumọ̀ tafsir ẹsẹ {ref}?",
+  "draftHadithSharh": "Kí ni ìtumọ̀ àlàyé hadith nọ́mbà {ref}?",
+  "draftHadithBenefits": "Kí ni àwọn àǹfààní hadith nọ́mbà {ref}?",
+  "draftNamesSharh": "Kí ni ìtumọ̀ orúkọ Allāhu {ref}?",
+  "instant": "Ìtumọ̀ lẹsẹkẹsẹ",
+  "instantLabel": "Ìtumọ̀ lẹsẹkẹsẹ, ẹ̀rọ yín ń túmọ̀ ọ̀rọ̀ yìí",
+  "instantBusy": "Ń túmọ̀…",
+  "instantNote": "Ìtumọ̀ ẹ̀rọ lẹsẹkẹsẹ, a kò tíì ṣe àtúnyẹ̀wò rẹ̀",
+  "instantHide": "Fi pamọ́",
+  "instantHideLabel": "Fi pamọ́: ìtumọ̀ lẹsẹkẹsẹ",
+  "instantFailed": "A kò lè túmọ̀ rẹ̀ nisinsinyi; ọ̀rọ̀ Lárúbáwá wà bí ó ti wà"
  }
 }

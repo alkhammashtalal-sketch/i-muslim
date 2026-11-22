@@ -3039,5 +3039,25 @@
   "title": "Hadis kudsi dana",
   "of": "{n} od {m}",
   "count": "Hadis {n} od {m}"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "Prijevod ovog teksta na vaš jezik je u toku",
+  "unclear": "Niste razumjeli?",
+  "unclearLabel": "Niste razumjeli? Pitajte o značenju ovog teksta",
+  "mail": "Pišite nam",
+  "mailLabel": "Pišite nam, otvara se aplikacija za e-poštu",
+  "mailBody": "Molimo napišite ovdje svoje pitanje o značenju ovog teksta.",
+  "copied": "E-adresa kopirana",
+  "draftTafsir": "Šta znači tefsir ajeta {ref}?",
+  "draftHadithSharh": "Šta znači objašnjenje hadisa broj {ref}?",
+  "draftHadithBenefits": "Koje su pouke hadisa broj {ref}?",
+  "draftNamesSharh": "Šta znači Allahovo ime {ref}?",
+  "instant": "Trenutni prijevod",
+  "instantLabel": "Trenutni prijevod, vaš uređaj prevodi ovaj tekst",
+  "instantBusy": "Prevodi se…",
+  "instantNote": "Trenutni mašinski prijevod, nije pregledan",
+  "instantHide": "Sakrij",
+  "instantHideLabel": "Sakrij: trenutni prijevod",
+  "instantFailed": "Prijevod sada nije moguć; arapski tekst ostaje kakav jeste"
  }
 }

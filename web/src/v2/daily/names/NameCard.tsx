@@ -57,6 +57,10 @@ import { NAME_CARD } from './strings-name-card'
 import { NAME_DAY } from './strings-name-day'
 import { NameGloss, useNamesI18n } from './NameGloss'
 import { SharhTr, useNamesSharh } from './NameSharh'
+import { PendingTranslation } from '../../pending/PendingTranslation'
+import { InstantResult } from '../../pending/InstantResult'
+import { namesPartStandsIn } from '../../pending/pending-model'
+import { isPaidWorldLang } from '../../../../../shared/world-langs'
 import { AnyRich } from '../../../anylang/AnyRich'
 import { sharhOf, type NamesSharhFile } from './name-sharh'
 import { glossOf } from './name-i18n'
@@ -442,17 +446,27 @@ function PairLine({ pair, home }: { pair: NamePair; home: boolean }) {
   )
 }
 
+/** The part's Arabic sentences that have no translation, one per line (the «ترجمة فورية» slot's text, add243 §1). */
+const untranslatedText = (items: QuotedItem[], translated: (i: number) => boolean) =>
+  items
+    .flatMap((it, i) => (translated(i) ? [] : it.kind === 'quote' ? it.quotes.map((q) => q.text) : it.kind === 'simple' ? [it.text] : []))
+    .join('\n')
+
 /** One part of the quoted readings («المعنى», «قراءة ميسرة», «قراءة أعمق», add-on 0072-add157 §1.2): each sentence a
  *  scholar's words with their source, or a plain sentence of ours with the words it simplifies beside it. */
-function QuotedPart({ label, items, part, n, sharh }: { label: string; items: QuotedItem[]; part: string; n: number; sharh: { file: NamesSharhFile | null; lang: string } }) {
+function QuotedPart({ label, items, part, n, name, sharh }: { label: string; items: QuotedItem[]; part: string; n: number; name: string; sharh: { file: NamesSharhFile | null; lang: string; ready: boolean } }) {
   // The translation of each item in the reader's language, under the Arabic that stays as it is (add-on 0072-add178 §3.4);
   // an item the reviewed file has no entry for keeps the Arabic alone. `i` is the item's place in its part, the file's key.
   const tr = (i: number) => sharhOf(sharh.file, sharh.lang, n, part, i)
+  // Add-on 0072-add241 §1: an item of the part stands in Arabic: «الترجمة قيد التنفيذ» once, under the part's label.
+  const { world } = useI18n()
+  const pending = namesPartStandsIn({ lang: sharh.lang, ready: sharh.ready, paidWorld: isPaidWorldLang(world), kinds: items.map((it) => it.kind), translated: (i) => !!tr(i) })
   return (
     <div className="nc-qpart" data-part={`quoted-${part}`} data-testid={`name-quoted-${part}`}>
       {/* The label is in the reader's language (NAME_DAY[lang]), so it takes the page's direction: forced RTL put
           English's colon first («:Meaning», shots-12). The quoted words under it keep their own lang="ar". */}
       <p className="nd-label nc-label">{label}</p>
+      {pending && <PendingTranslation type="names-sharh" id={`${n}.${part}`} askRef={name} text={untranslatedText(items, (i) => !!tr(i))} />}
       {items.map((it, i) =>
         it.kind === 'quote' ? (
           it.quotes.map((q, k) => (
@@ -481,6 +495,8 @@ function QuotedPart({ label, items, part, n, sharh }: { label: string; items: Qu
           <QuotedRef key={`${it.kind}${it.id}${i}`} it={it} />
         ),
       )}
+      {/* «ترجمة فورية»'s result under the part's Arabic (add-on 0072-add242 §2.4). */}
+      {pending && <InstantResult type="names-sharh" id={`${n}.${part}`} />}
     </div>
   )
 }
@@ -808,7 +824,7 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
                   <HadithBlock h={x.h} sep={eastern ? '✦' : '·'} />
                 </div>
               ) : x.kind === 'qpart' ? (
-                <QuotedPart key={`q${x.part}`} part={x.part} items={x.items} n={e.n} sharh={sharh} label={x.part === 'meaning' ? d.meaningLabel : x.part === 'easy' ? d.easyLabel : d.deepLabel} />
+                <QuotedPart key={`q${x.part}`} part={x.part} items={x.items} n={e.n} name={e.name} sharh={sharh} label={x.part === 'meaning' ? d.meaningLabel : x.part === 'easy' ? d.easyLabel : d.deepLabel} />
               ) : (
                 <Quote key={i} q={x.q} />
               ),

@@ -2979,5 +2979,25 @@
   "title": "今日のハディース・クドスィー",
   "of": "{m}のうち{n}",
   "count": "ハディース {n}（全{m}）"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "このテキストの翻訳を準備中です",
+  "unclear": "わかりにくいですか？",
+  "unclearLabel": "わかりにくいですか？このテキストの意味について質問する",
+  "mail": "お問い合わせ",
+  "mailLabel": "お問い合わせ、メールアプリが開きます",
+  "mailBody": "このテキストの意味について、ご質問をここにご記入ください。",
+  "copied": "メールアドレスをコピーしました",
+  "draftTafsir": "アーヤ {ref} のタフシールとはどういう意味ですか？",
+  "draftHadithSharh": "ハディース番号 {ref} の解説とはどういう意味ですか？",
+  "draftHadithBenefits": "ハディース番号 {ref} の教訓は何ですか？",
+  "draftNamesSharh": "アッラーの御名 {ref} とはどういう意味ですか？",
+  "instant": "即時翻訳",
+  "instantLabel": "即時翻訳、お使いの端末がこの文章を翻訳します",
+  "instantBusy": "翻訳中…",
+  "instantNote": "即時機械翻訳、未校閲",
+  "instantHide": "非表示",
+  "instantHideLabel": "非表示：即時翻訳",
+  "instantFailed": "今は翻訳できませんでした。アラビア語の原文はそのまま表示されます"
  }
 }

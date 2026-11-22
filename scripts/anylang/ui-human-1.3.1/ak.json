@@ -3,7 +3,7 @@
   "lang": "ak",
   "name": "Akan (Asante Twi)",
   "source": "AI translation (Claude Opus 5.5) 1.3.1, add238 §2 / add239 §3; no ready human UI found (translation-search-ak-ui.md)",
-  "version": "fa574c3e3738",
+  "version": "b94d3bb10588",
   "status": "opus-reviewed + Sonnet 5.5 crossCheck (add239 §3, 22 Nov 2026): 22 lines fixed in the pack, 5 non-ruling lines unsure (nail word, sneeze words); not native-checked",
   "glossary": "quranenc asante_harun + HadeethEnc ak",
   "mark": "machine",
@@ -3524,5 +3524,25 @@
   "c087b8e5": "Wudu afa no",
   "18a88df1": "Awieeɛ",
   "2c924e30": "Nkaeɛ"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "Yɛreyɛ saa nkyerɛwee yi nkyerɛaseɛ wɔ wo kasa mu",
+  "unclear": "Wunte ase?",
+  "unclearLabel": "Wunte ase? Bisa saa nkyerɛwee yi ntease ho",
+  "mail": "Kyerɛw yɛn",
+  "mailLabel": "Kyerɛw yɛn, email application no bɛbue",
+  "mailBody": "Mesrɛ, kyerɛw wo bisa wɔ saa nkyerɛwee yi ntease ho ha.",
+  "copied": "Email address no akopiɛ",
+  "draftTafsir": "Dɛn na aya {ref} tafsir kyerɛ?",
+  "draftHadithSharh": "Dɛn na hadith nɔma {ref} nkyerɛkyerɛmu kyerɛ?",
+  "draftHadithBenefits": "Dɛn ne hadith nɔma {ref} mfaso?",
+  "draftNamesSharh": "Allah din {ref} kyerɛ dɛn?",
+  "instant": "Nkyerɛaseɛ ntɛm",
+  "instantLabel": "Nkyerɛaseɛ ntɛm, wo mfiri no kyerɛase saa nkyerɛwee yi",
+  "instantBusy": "Yɛrekyerɛase…",
+  "instantNote": "Mfiri nkyerɛaseɛ ntɛm, wɔannhwɛ mu",
+  "instantHide": "Yi fi hɔ",
+  "instantHideLabel": "Yi fi hɔ: nkyerɛaseɛ ntɛm",
+  "instantFailed": "Yɛantumi ankyerɛase seesei; Arabik nkyerɛwee no gyina hɔ sɛnea ɛte"
  }
 }

@@ -26,6 +26,9 @@ import { HADITH } from '../v2/hadith/strings'
 import { bookTitle, sourceOfQuote, type SourceKey } from '../v2/answer/sources'
 import { ANSWER } from '../v2/answer/strings'
 import { TafsirBox } from '../v2/answer/TafsirBox'
+import { TafsirPending } from '../v2/pending/TafsirPending'
+import { InstantResult } from '../v2/pending/InstantResult'
+import { ayahRef } from '../v2/pending/pending-model'
 import { placeOfQuote, type ReportLoc } from '../v2/sources/place'
 import '../v2/answer/answer.css'
 import './witness.css'
@@ -333,7 +336,11 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
                   </div>
                 )}
                 {isShurutPassage(q.id) && <ShurutNote />}
+                {/* Add-on 0072-add241 §1: nothing in the reader's language in the tafsir's place yet (ReviewedBox's own answer). */}
+                {q.kind === 'ayah' && lang !== 'ar' && <TafsirPending id={q.id} text={q.tafsirExcerpt} />}
                 {q.kind === 'ayah' && <TafsirBox q={q} answerId={anchor} onSource={(s, n, u) => openSource(s, n, u, q)} />}
+                {/* «ترجمة فورية»'s result under al-Muyassar's Arabic (add-on 0072-add242 §2.4). */}
+                {q.kind === 'ayah' && lang !== 'ar' && <InstantResult type="tafsir" id={ayahRef(q.id)} />}
                 {/* No «بسّط لي» on a hadith: HadeethEnc's explanation, as stored, is in its box (reply 0048). */}
                 {res.explain_mode === 'on_demand' && !q.hadith && (
                   <ExplainBox

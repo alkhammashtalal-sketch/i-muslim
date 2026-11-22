@@ -7,21 +7,23 @@ import { Fragment, useEffect, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { M2Mark } from '../../method2/M2Mark'
 import { fill } from '../strings-tools'
-import { loadNamesSharh, peekNamesSharh, sharhDir, sharhPieces, sharhSource, type NamesSharhFile, type SharhUnit } from './name-sharh'
+import { loadNamesSharh, namesSharhKnown, peekNamesSharh, sharhDir, sharhPieces, sharhSource, type NamesSharhFile, type SharhUnit } from './name-sharh'
 import { NAME_CARD } from './strings-name-card'
 
 /** The reader's file: the language of the sources' translations (`content`), as the name's meaning is. */
-export function useNamesSharh(): { lang: string; file: NamesSharhFile | null } {
+/** `ready`: the file is known (add-on 0072-add241 §1: «الترجمة قيد التنفيذ» waits for it, so it never flickers). */
+export function useNamesSharh(): { lang: string; file: NamesSharhFile | null; ready: boolean } {
   const { content } = useI18n()
-  const [file, setFile] = useState<NamesSharhFile | null>(() => peekNamesSharh(content))
+  const [got, setGot] = useState<{ lang: string; file: NamesSharhFile | null } | null>(() => (namesSharhKnown(content) ? { lang: content, file: peekNamesSharh(content) } : null))
   useEffect(() => {
     let alive = true
-    loadNamesSharh(content).then((f) => alive && setFile(f))
+    loadNamesSharh(content).then((f) => alive && setGot({ lang: content, file: f }))
     return () => {
       alive = false
     }
   }, [content])
-  return { lang: content, file: file?.lang === content ? file : null }
+  const file = got?.file?.lang === content ? got.file : null
+  return { lang: content, file, ready: got?.lang === content || namesSharhKnown(content) }
 }
 
 export function SharhTr({ unit, file, lang, q }: { unit: SharhUnit | null; file: NamesSharhFile | null; lang: string; q?: { author?: string; by?: string; book?: string } }) {
