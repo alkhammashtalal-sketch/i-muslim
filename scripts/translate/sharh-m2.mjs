@@ -83,8 +83,9 @@ export function buildRow(hadith, field, a, entry, A, gl) {
   const keptArabic = A.flatMap((x) => x.kept)
   const aq = entry.q ?? []
   const hq = entry.h ?? []
-  const humanTexts = aq.filter((q) => q.whole && q.text).map((q) => q.text)
-  const notTranslated = [...keptArabic, ...A.flatMap((x) => [...x.ayah.map((y) => y.ar), ...x.hadith.map((y) => y.ar)])]
+  const humanTexts = aq.filter((q) => (q.whole || q.declared === true) && q.text).map((q) => q.text)
+  const declaredAr = aq.filter((q) => q.declared === true && !q.whole && q.ar).map((q) => q.ar) // sharh-check.mjs 6c
+  const notTranslated = [...keptArabic, ...A.flatMap((x) => [...x.ayah.map((y) => y.ar), ...x.hadith.map((y) => y.ar)]), ...declaredAr]
   const textAll = sentences.join(' ')
   return {
     id: `${hadith}:${field}`,
@@ -98,7 +99,7 @@ export function buildRow(hadith, field, a, entry, A, gl) {
     text: rebuildText(field, sentences, breaks),
     backSentences,
     backTranslation: backSentences.join(' '),
-    glossaryTerms: sharhGlossaryTerms(without(arS.join(' '), notTranslated), without(textAll, [...keptArabic, ...hq.map((q) => q.ar), ...humanTexts]), sharhEntries(gl)),
+    glossaryTerms: sharhGlossaryTerms(without(arS.join(' '), notTranslated), without(textAll, [...keptArabic, ...hq.map((q) => q.ar), ...declaredAr, ...humanTexts]), sharhEntries(gl)),
     keptArabic,
     ...(aq.length ? { ayahQuotes: aq } : {}),
     ...(hq.length ? { hadithQuotes: hq } : {}),

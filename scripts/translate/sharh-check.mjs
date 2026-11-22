@@ -572,6 +572,25 @@ function ayahWords(q) {
   }
   return out.length ? out : null
 }
+/** 6c: are the words of a declared part the words of the ayat it names, in order, with one word at most left out? */
+export function declaredInAyah(q) {
+  const range = ayahWords(q)
+  const ws = tokens(q?.ar ?? '').map((t) => t.w)
+  if (!range || ws.length < 2) return false
+  const same = (a, b) => a === b || conjunctionForms(a).includes(b) || conjunctionForms(b).includes(a)
+  for (let st = 0; st < range.length; st++) {
+    let j = st
+    let skipped = 0
+    let k = 0
+    while (k < ws.length && j < range.length) {
+      if (same(ws[k], range[j])) (k++, j++)
+      else if (!skipped && k > 0) (skipped++, j++)
+      else break
+    }
+    if (k === ws.length) return true
+  }
+  return false
+}
 const refOf = (q) => (q.ayaTo && (q.suraTo ?? q.sura) === q.sura ? `${q.sura}:${q.aya}-${q.ayaTo}` : q.suraTo ? `${q.sura}:${q.aya}-${q.suraTo}:${q.ayaTo}` : `${q.sura}:${q.aya}`)
 export { refOf as ayahRef }
 
@@ -822,7 +841,13 @@ export async function checkSharhRow(row, lang, ctx) {
   const hq = Array.isArray(row.hadithQuotes) ? row.hadithQuotes : []
   const aq = Array.isArray(row.ayahQuotes) ? row.ayahQuotes : []
   const oq = Array.isArray(row.otherQuotes) ? row.otherQuotes : []
-  const humanTexts = aq.filter((q) => q.whole && typeof q.text === 'string').map((q) => q.text)
+  // 6c. a part of an ayah the checker does not find (under its run threshold, or with a word left out: 3232 «قد جعل لكل شيء
+  // قدراً» for 65:3 «قد جعل الله لكل شيء قدرا»), declared { ar, sura, aya, whole: false, declared: true, sourceKey, text }:
+  // its Arabic kept in quotation marks, beside the part of the language's human translation it answers (the Sonnet
+  // crossCheck, 22 Nov 2026)
+  const declared = aq.filter((q) => q?.declared === true && !q.whole && typeof q.ar === 'string' && q.ar.trim())
+  const declaredAr = declared.map((q) => q.ar)
+  const humanTexts = aq.filter((q) => (q.whole || q.declared === true) && typeof q.text === 'string').map((q) => q.text)
   const translits = aq.filter((q) => !q.whole && typeof q.translit === 'string').map((q) => q.translit)
   // 5c. what the row declares is not the hadith's words though near them (review 14): { ar, why }, in a sentence
   const no = row.notOwn ?? []
@@ -870,6 +895,23 @@ export async function checkSharhRow(row, lang, ctx) {
         else if (!(ctx.meaning ?? humanMeaning)(lang, { kind: 'ayah', sura: q.sura, aya: q.aya, sourceKey: q.sourceKey }).includes(q.text)) err(`sentence ${i + 1}: «${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
       } else if (!q.translit || !quotedIn(t, q.translit, true)) err(`sentence ${i + 1}: the part of ${refOf(q)} is not given by its transliteration in brackets or quotation marks`)
     }
+    // 6b. an ayah the explained hadith itself quotes, kept in Arabic as its words (3506: 4:1, 59:18), may carry its human
+    // translation beside the kept Arabic (the Sonnet crossCheck, 22 Nov 2026): ayahQuotes { ar: the kept span byte for
+    // byte, sura, aya, whole: true, kept: true, sourceKey, text }, the whole ayah, its reference and the text verbatim
+    for (const q of aq.filter((q) => q?.kept === true && x.kept.includes(q.ar))) {
+      const range = ayahWords(q)
+      if (!q.whole || !range || range.join(' ') !== tokens(q.ar).map((t) => t.w).join(' ')) err(`sentence ${i + 1}: the kept ayah «${String(q.ar).slice(0, 30)}» is not ${refOf(q)} whole`)
+      if (!t.includes(refOf(q))) err(`sentence ${i + 1}: no reference ${refOf(q)} for the kept ayah`)
+      if (!q.text || !q.sourceKey || !t.includes(q.text)) err(`sentence ${i + 1}: the human translation of ${refOf(q)} is not in the sentence verbatim`)
+      else if (!(ctx.meaning ?? humanMeaning)(lang, { kind: 'ayah', sura: q.sura, aya: q.aya, sourceKey: q.sourceKey }).includes(q.text)) err(`sentence ${i + 1}: «${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
+    }
+    for (const q of declared.filter((q) => x.ar.includes(q.ar) && !x.ayah.some((y) => y.ar === q.ar))) {
+      if (!declaredInAyah(q)) err(`sentence ${i + 1}: the declared part «${q.ar.slice(0, 30)}» is not the words of ${refOf(q)} in order (one word at most left out)`)
+      if (!quotedIn(t, q.ar)) err(`sentence ${i + 1}: the declared part of ${refOf(q)} is not kept in Arabic, byte for byte, inside quotation marks`)
+      if (!t.includes(refOf(q))) err(`sentence ${i + 1}: no reference ${refOf(q)} for the declared part`)
+      if (!q.text || !q.sourceKey || !t.includes(q.text)) err(`sentence ${i + 1}: the human translation of the part of ${refOf(q)} is not in the sentence verbatim`)
+      else if (!(ctx.meaning ?? humanMeaning)(lang, { kind: 'ayah', sura: q.sura, aya: q.aya, sourceKey: q.sourceKey }).includes(q.text)) err(`sentence ${i + 1}: «${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
+    }
     // 7. another hadith, and the other quotes
     for (const y of x.hadith) {
       const q = hq.find((q) => q.ar === y.ar)
@@ -902,11 +944,11 @@ export async function checkSharhRow(row, lang, ctx) {
       if (arOut.length >= 12 && (trOut.length > rhi * arOut.length || trOut.length < rlo * arOut.length)) err(`length_ratio: sentence ${i + 1} (${trOut.length} for ${arOut.length})`)
     }
   }
-  for (const q of aq) if (!A.some((x) => x.ayah.some((y) => y.ar === q.ar))) err(`ayahQuotes names «${String(q.ar).slice(0, 30)}», which the Arabic does not quote`)
+  for (const q of aq) if (!A.some((x) => x.ayah.some((y) => y.ar === q.ar) || (q?.kept === true && x.kept.includes(q.ar)) || (q?.declared === true && !q.whole && x.ar.includes(q.ar)))) err(`ayahQuotes names «${String(q.ar).slice(0, 30)}», which the Arabic does not quote`)
   for (const q of hq) if (!A.some((x) => x.hadith.some((y) => y.ar === q.ar))) err(`hadithQuotes names «${String(q.ar).slice(0, 30)}», which is not another hadith quoted here`)
   for (const q of oq) if (!A.some((x) => x.other.some((y) => y.ar === q.ar))) err(`otherQuotes names «${String(q.ar).slice(0, 30)}», which the checker does not ask for`)
   // the whole
-  const keptAll = [...kept, ...hq.map((q) => q.ar)]
+  const keptAll = [...kept, ...hq.map((q) => q.ar), ...declaredAr]
   const textAll = list.map((s) => s.trim()).join(' ')
   const arAll = sentencesOf(row.ar ?? '').sentences.join(' ')
   const [lo, hi] = SHARH_RATIO[lang] ?? RATIO_DEFAULT
@@ -931,8 +973,8 @@ export async function checkSharhRow(row, lang, ctx) {
     // decision 78: in a language not written in Latin letters, the letters of a part of an ayah declared in ayahQuotes
     // (decision 62), when they stand in that ayah's words, are not a carried-over sentence
     const ayahLetters = NON_LATIN.has(lang) ? aq.filter((q) => !q.whole && typeof q.translit === 'string' && /[ء-ي]/.test(q.translit) && inAyah(q)).map((q) => q.translit) : []
-    const xs = tokens(without(A[i].ar, [...A[i].kept, ...A[i].hadith.map((y) => y.ar)])).map((t) => t.w)
-    const ts = padded(tokens(without(list[i], [...A[i].kept, ...A[i].hadith.map((y) => y.ar), ...ayahLetters])).map((t) => t.w))
+    const xs = tokens(without(A[i].ar, [...A[i].kept, ...A[i].hadith.map((y) => y.ar), ...declaredAr])).map((t) => t.w)
+    const ts = padded(tokens(without(list[i], [...A[i].kept, ...A[i].hadith.map((y) => y.ar), ...ayahLetters, ...declaredAr])).map((t) => t.w))
     for (let k = 0; k + 4 <= xs.length; k++)
       if (ts.includes(padded(xs.slice(k, k + 4)))) {
         err(`sentence ${i + 1}: four words of the Arabic carried over untranslated outside the kept Arabic: «${xs.slice(k, k + 4).join(' ')}»`)
@@ -942,7 +984,7 @@ export async function checkSharhRow(row, lang, ctx) {
   // 4. the glossary
   const entries = sharhEntries(ctx.gl)
   if (!entries.length) err(`the glossary of ${lang} has no sharh section`)
-  const notTranslated = [...kept, ...A.flatMap((x) => [...x.ayah.map((y) => y.ar), ...x.hadith.map((y) => y.ar)])]
+  const notTranslated = [...kept, ...A.flatMap((x) => [...x.ayah.map((y) => y.ar), ...x.hadith.map((y) => y.ar)]), ...declaredAr]
   const arOut = without(arS.join(' '), notTranslated)
   const textOut = without(textAll, [...keptAll, ...humanTexts])
   const exc = row.termExceptions ?? {}

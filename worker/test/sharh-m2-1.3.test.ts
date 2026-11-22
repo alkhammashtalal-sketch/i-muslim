@@ -527,6 +527,33 @@ describe.skipIf(!DATA)('A2: what the row declares it keeps, ayah letters, and th
   })
 })
 
+describe.skipIf(!DATA)('A2: an ayah kept as the hadith’s words, and a declared part of an ayah, beside their human translation (the Sonnet crossCheck, 1.3.1)', () => {
+  const H2 = 'عن رجل قال: قرأ النبي صلى الله عليه وسلم: {قُلْ هُوَ اللَّهُ أَحَدٌ} ثم سكت.'
+  const build = async (ar: string, s: string[], extra: Any, ctx: Any) => buildRow(ID, 'sharh', ctx.ar(ID), { s, b: s, ...extra }, await analyse(ar, ID, ctx.ar(ID).hadeeth), ctx.gl) as Any
+  it('6b: lets an ayah the hadith itself quotes, kept in Arabic, carry its human translation and reference', { timeout: T }, async () => {
+    const ar = 'ثم قرأ في ذلك المجلس سورة قصيرة، فقال: (قُلْ هُوَ اللَّهُ أَحَدٌ).'
+    const ctx = ctxFor('en', { explanation: ar, hadeeth: H2 })
+    expect((await analyse(ar, ID, H2))[0].kept).toEqual(['قُلْ هُوَ اللَّهُ أَحَدٌ'])
+    const q = { ar: 'قُلْ هُوَ اللَّهُ أَحَدٌ', sura: 112, aya: 1, whole: true, kept: true, sourceKey: 'sahih_international', text: HUMAN }
+    const s = [`Then he recited a short surah in that gathering, and said: «قُلْ هُوَ اللَّهُ أَحَدٌ» (“${HUMAN}” [112:1]).`]
+    expect(await errorsOf(await build(ar, s, { q: [q] }, ctx), 'en', ctx)).toEqual([])
+    expect(await joined(await build(ar, ['Then he recited a short surah in that gathering, and said: «قُلْ هُوَ اللَّهُ أَحَدٌ» [112:1].'], { q: [q] }, ctx), 'en', ctx)).toMatch(/not in the sentence verbatim/)
+    expect(await joined(await build(ar, s, { q: [{ ...q, kept: undefined }] }, ctx), 'en', ctx)).toMatch(/which the Arabic does not quote/)
+    expect(await joined(await build(ar, s, { q: [{ ...q, sura: 113 }] }, ctx), 'en', ctx)).toMatch(/is not 113:1 whole/)
+  })
+  it('6c: lets a part of an ayah the checker does not find be declared, kept in Arabic beside the part of its human translation', { timeout: T }, async () => {
+    const ar = 'والأمر بيد الله، وقد جعل لكل شيء قدراً.'
+    const TX = 'Allah has set for everything a decreed extent'
+    const ctx = ctxFor('en', { explanation: ar }, { '65:3': `Indeed, ${TX}.` })
+    const q = { ar: 'قد جعل لكل شيء قدراً', sura: 65, aya: 3, whole: false, declared: true, sourceKey: 'sahih_international', text: TX }
+    const s = [`The matter is in the hand of Allah, and «قد جعل لكل شيء قدراً» (${TX}) [65:3].`]
+    expect(await errorsOf(await build(ar, s, { q: [q] }, ctx), 'en', ctx)).toEqual([])
+    expect(await joined(await build(ar, ['The matter is in the hand of Allah, and قد جعل لكل شيء قدراً (' + TX + ') [65:3].'], { q: [q] }, ctx), 'en', ctx)).toMatch(/not kept in Arabic, byte for byte/)
+    expect(await joined(await build(ar, s, { q: [{ ...q, text: 'Allah has set a measure' }] }, ctx), 'en', ctx)).toMatch(/not in the sentence verbatim|not in sahih_international/)
+    expect(await joined(await build(ar, s, { q: [{ ...q, sura: 1, aya: 2 }] }, ctx), 'en', ctx)).toMatch(/is not the words of 1:2 in order/)
+  })
+})
+
 describe.skipIf(!DATA)('A2: the file and the real data', () => {
   it('checks a file: order, duplicates, and a row left out only with a reason', { timeout: T }, async () => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sharh-'))
