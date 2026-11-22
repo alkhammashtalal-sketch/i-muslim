@@ -8857,6 +8857,450 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3473:sharh",
+   "hadith": "3473",
+   "field": "sharh",
+   "ar": "كان الصحابة يرون عمر يحكم على أمور لا تكون ظاهرة واضحة لغيره من الناس، ثم لما تتضح تلك الأمور يظهر أنَّ حكم عمر عليها قبل ظهورها كان موافقا لما وقعت وظهرت في الواقع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3473",
+   "sentences": [
+    "صحابه وو به عمر لیده چې پر داسې چارو یې حکم کاوه چې د نورو خلکو لپاره ښکاره او روښانه نه وې، بیا چې کله به هغه چارې روښانه شوې، نو څرګنده به شوه چې د هغو له څرګندېدو مخکې پر هغو د عمر حکم په واقعیت کې له هغه څه سره سم و چې پېښ او څرګند شوي وو."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "صحابه وو به عمر لیده چې پر داسې چارو یې حکم کاوه چې د نورو خلکو لپاره ښکاره او روښانه نه وې، بیا چې کله به هغه چارې روښانه شوې، نو څرګنده به شوه چې د هغو له څرګندېدو مخکې پر هغو د عمر حکم په واقعیت کې له هغه څه سره سم و چې پېښ او څرګند شوي وو.",
+   "backSentences": [
+    "The Companions used to see Umar judge matters that were not apparent and clear to other people; then, when those matters became clear, it appeared that Umar's judgement on them before they appeared agreed with how they happened and appeared in reality."
+   ],
+   "backTranslation": "The Companions used to see Umar judge matters that were not apparent and clear to other people; then, when those matters became clear, it appeared that Umar's judgement on them before they appeared agreed with how they happened and appeared in reality.",
+   "glossaryTerms": [
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3473:benefits",
+   "hadith": "3473",
+   "field": "benefits",
+   "ar": [
+    "فضل عمر -رضي الله عنه- وفراسته وبيان قوة توقعه وشدة ذكائه، وهذا من فضل الله عليه؛ فإن الله -تعالى- يمنح عبده الصالح مثل ذلك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3473",
+   "sentences": [
+    "د عمر فضیلت رضی الله عنه او فراست، او د هغه د اټکل د ځواک او د هوښیارۍ د شدت بیان، او دا پر هغه د الله له فضله دي؛",
+    "ځکه چې الله تعالی خپل نېک بنده ته د دې په شان ورکوي."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "د عمر فضیلت رضی الله عنه او فراست، او د هغه د اټکل د ځواک او د هوښیارۍ د شدت بیان، او دا پر هغه د الله له فضله دي؛ ځکه چې الله تعالی خپل نېک بنده ته د دې په شان ورکوي."
+   ],
+   "backSentences": [
+    "The merit of Umar, may Allah be pleased with him, and his insight, and a statement of the strength of his foresight and the sharpness of his intelligence; and this is of Allah's favour upon him;",
+    "for Allah the Exalted grants His righteous servant the like of that."
+   ],
+   "backTranslation": "The merit of Umar, may Allah be pleased with him, and his insight, and a statement of the strength of his foresight and the sharpness of his intelligence; and this is of Allah's favour upon him; for Allah the Exalted grants His righteous servant the like of that.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3479:sharh",
+   "hadith": "3479",
+   "field": "sharh",
+   "ar": "يخبرنا صلى الله عليه وسلم أن هناك من الناس من لا يفكر عند إرادته الكلام هل هذا الكلام الذي سيقوله خير أم لا؟.\nوالنتيجة تكون أن هذا المتكلم يقع بسبب عدم هذا التفكير في المحظور، ويعرض نفسه لعذاب الله في نار جهنم – عياذاً بالله- وربما يسقط في النار لمسافة هي أبعد مما بين المشرق والمغرب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3479",
+   "sentences": [
+    "هغه صلی الله علیه وسلم موږ ته خبر راکوي چې په خلکو کې داسې څوک شته چې د خبرو کولو په وخت کې نه فکر کوي چې آیا دا خبره چې ویل یې غواړي خیر ده که نه؟",
+    "او پایله دا وي چې دا ویونکی د دې فکر نه کولو له امله په منع شوي کار کې پرېوځي، او ځان د جهنم په اور کې د الله عذاب ته وړاندې کوي، الله دې مو وساتي، او کېدای شي چې په اور کې دومره واټن ولوېږي چې «أبعد مما بين المشرق والمغرب» وي."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "هغه صلی الله علیه وسلم موږ ته خبر راکوي چې په خلکو کې داسې څوک شته چې د خبرو کولو په وخت کې نه فکر کوي چې آیا دا خبره چې ویل یې غواړي خیر ده که نه؟\n\nاو پایله دا وي چې دا ویونکی د دې فکر نه کولو له امله په منع شوي کار کې پرېوځي، او ځان د جهنم په اور کې د الله عذاب ته وړاندې کوي، الله دې مو وساتي، او کېدای شي چې په اور کې دومره واټن ولوېږي چې «أبعد مما بين المشرق والمغرب» وي.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells us that among people is one who does not think, when he wants to speak, whether this speech he will say is good or not?",
+    "And the result is that this speaker falls, because of this lack of thought, into the forbidden, and exposes himself to the punishment of Allah in the fire of Hell - Allah protect us - and he may fall into the Fire a distance that is «أبعد مما بين المشرق والمغرب»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells us that among people is one who does not think, when he wants to speak, whether this speech he will say is good or not? And the result is that this speaker falls, because of this lack of thought, into the forbidden, and exposes himself to the punishment of Allah in the fire of Hell - Allah protect us - and he may fall into the Fire a distance that is «أبعد مما بين المشرق والمغرب».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nar",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أبعد مما بين المشرق والمغرب"
+   ],
+   "keptMore": [
+    {
+     "ar": "أبعد مما بين المشرق والمغرب",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3479:benefits",
+   "hadith": "3479",
+   "field": "benefits",
+   "ar": [
+    "ينبغي للإنسان أن لا يكثر الكلام.",
+    "يجب على الإنسان أن يحفظ لسانه في كل أحواله، كالغضب والرضا، وألا يتكلم فيما لا يعنيه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3479",
+   "sentences": [
+    "انسان ته ښايي چې ډېرې خبرې ونه کړي.",
+    "پر انسان واجب دي چې په ټولو حالاتو کې، لکه غوسه او رضا، خپله ژبه وساتي، او په هغه څه کې خبرې ونه کړي چې ورپورې اړه نه لري."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "انسان ته ښايي چې ډېرې خبرې ونه کړي.",
+    "پر انسان واجب دي چې په ټولو حالاتو کې، لکه غوسه او رضا، خپله ژبه وساتي، او په هغه څه کې خبرې ونه کړي چې ورپورې اړه نه لري."
+   ],
+   "backSentences": [
+    "A person should not speak much.",
+    "A person must guard his tongue in all his states, such as anger and contentment, and not speak about what does not concern him."
+   ],
+   "backTranslation": "A person should not speak much. A person must guard his tongue in all his states, such as anger and contentment, and not speak about what does not concern him.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3492:sharh",
+   "hadith": "3492",
+   "field": "sharh",
+   "ar": "عن أنس بن مالك رضي الله عنه أن رجلًا جاء النبي صلى الله عليه وسلم يريد السفر، فجاء مستأذنًا للسفر طالبًا الزاد؛ فدعا له النبي صلى الله عليه وسلم دعاءً يكون نفعه كالزاد، أن يكون زاده امتثال الأوامر واجتناب النواهي. \nثم كرَّر طلب الزيادة؛ رجاء الخير وبركة الدعاء، فأجابه صلى الله عليه وسلم في طلبه الزيادة؛ تطييبا لقلبه، فقال: وغفر ذنبك.\nثم كرَّر طلب الزيادة رجاء الخير وبركة الدعاء؛ فما كان من المصطفى صلى الله عليه وسلم إلاَّ أن ختم له بخاتمة جميلة جامعة للبر والفلاح، فدعا له أن يسهَّل له خير الدارين في أي مكان حل، وفي أيِّ زمان نزل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3492",
+   "sentences": [
+    "له انس بن مالک څخه، رضی الله عنه، روایت دی چې یو سړی نبي صلی الله علیه وسلم ته راغی چې سفر یې غوښت، نو د سفر لپاره د اجازې غوښتو او د توښې غوښتو لپاره راغی؛",
+    "نو نبي صلی الله علیه وسلم ورته داسې دعا وکړه چې ګټه یې د توښې په شان وي، چې توښه یې د امرونو منل او له منع شویو څخه ډډه وي.",
+    "بیا یې د زیاتوالي غوښتنه تکرار کړه؛",
+    "د خیر او د دعا د برکت په هیله، نو هغه صلی الله علیه وسلم د زیاتوالي په غوښتنه کې ځواب ورکړ؛",
+    "د هغه د زړه د خوشالولو لپاره، او وې ویل: «وغفر ذنبك».",
+    "بیا یې د خیر او د دعا د برکت په هیله د زیاتوالي غوښتنه تکرار کړه؛",
+    "نو غوره شوي پیغمبر صلی الله علیه وسلم یوازې دا وکړل چې د نېکۍ او بریا راټولوونکي ښکلي پای سره یې ورته خبره پای ته ورسوله، او دعا یې ورته وکړه چې په هر ځای کې چې ورکوز شي او په هر وخت کې چې راشي د دواړو کورونو خیر ورته اسانه شي."
+   ],
+   "breaks": [
+    0,
+    2,
+    5
+   ],
+   "text": "له انس بن مالک څخه، رضی الله عنه، روایت دی چې یو سړی نبي صلی الله علیه وسلم ته راغی چې سفر یې غوښت، نو د سفر لپاره د اجازې غوښتو او د توښې غوښتو لپاره راغی؛ نو نبي صلی الله علیه وسلم ورته داسې دعا وکړه چې ګټه یې د توښې په شان وي، چې توښه یې د امرونو منل او له منع شویو څخه ډډه وي.\n\nبیا یې د زیاتوالي غوښتنه تکرار کړه؛ د خیر او د دعا د برکت په هیله، نو هغه صلی الله علیه وسلم د زیاتوالي په غوښتنه کې ځواب ورکړ؛ د هغه د زړه د خوشالولو لپاره، او وې ویل: «وغفر ذنبك».\n\nبیا یې د خیر او د دعا د برکت په هیله د زیاتوالي غوښتنه تکرار کړه؛ نو غوره شوي پیغمبر صلی الله علیه وسلم یوازې دا وکړل چې د نېکۍ او بریا راټولوونکي ښکلي پای سره یې ورته خبره پای ته ورسوله، او دعا یې ورته وکړه چې په هر ځای کې چې ورکوز شي او په هر وخت کې چې راشي د دواړو کورونو خیر ورته اسانه شي.",
+   "backSentences": [
+    "From Anas ibn Malik, may Allah be pleased with him, that a man came to the Prophet, peace and blessings of Allah be upon him, wanting to travel, so he came asking permission for travel and asking for provision;",
+    "so the Prophet, peace and blessings of Allah be upon him, made for him a supplication whose benefit would be like provision: that his provision be obeying the commands and avoiding what is forbidden.",
+    "Then he repeated the request for more;",
+    "hoping for good and the blessing of supplication, so the Prophet, peace and blessings of Allah be upon him, answered him in his request for more;",
+    "to comfort his heart, and he said: «وغفر ذنبك».",
+    "Then he repeated the request for more, hoping for good and the blessing of supplication;",
+    "and the Chosen One, peace and blessings of Allah be upon him, did nothing but close for him with a beautiful close gathering righteousness and success, and supplicated for him that the good of the two abodes be made easy for him wherever he stopped and at whatever time he came."
+   ],
+   "backTranslation": "From Anas ibn Malik, may Allah be pleased with him, that a man came to the Prophet, peace and blessings of Allah be upon him, wanting to travel, so he came asking permission for travel and asking for provision; so the Prophet, peace and blessings of Allah be upon him, made for him a supplication whose benefit would be like provision: that his provision be obeying the commands and avoiding what is forbidden. Then he repeated the request for more; hoping for good and the blessing of supplication, so the Prophet, peace and blessings of Allah be upon him, answered him in his request for more; to comfort his heart, and he said: «وغفر ذنبك». Then he repeated the request for more, hoping for good and the blessing of supplication; and the Chosen One, peace and blessings of Allah be upon him, did nothing but close for him with a beautiful close gathering righteousness and success, and supplicated for him that the good of the two abodes be made easy for him wherever he stopped and at whatever time he came.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "وغفر ذنبك"
+   ],
+   "keptMore": [
+    {
+     "ar": "وغفر ذنبك",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3492:benefits",
+   "hadith": "3492",
+   "field": "benefits",
+   "ar": [
+    "استحباب أن يدعو الإخوة لأخيهم المسافر بما ورد في هذا الحديث أو بجوامع الخير، وأن يزيدوه متى طلب منهم ذلك تطييبا لقلبه.",
+    "أعظم ما يوصي به العبد أخاه المسلم تقوى الله.",
+    "استحباب الاستزادة من الدعاء.",
+    "استحباب زيادة الخير باستكثار الدعاء من أهل الصلاح.",
+    "استحباب استئذان الرسول -صلى الله عليه وسلم- في السفر وإعلامه بذلك .",
+    "حرص الصحابة - رضي الله عنهم- على دعاء الرسول -صلى الله عليه وسلم لهم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3492",
+   "sentences": [
+    "دا مستحب دي چې ورونه د خپل مسافر ورور لپاره په هغه څه دعا وکړي چې په دې حدیث کې راغلي، یا د خیر په جامع کلماتو، او چې کله یې ترې وغوښتل نو ورته زیات کړي، د هغه د زړه د خوشالولو لپاره.",
+    "تر ټولو لوی شی چې بنده یې خپل مسلمان ورور ته وصیت کوي د الله تقوا ده.",
+    "د ډېرې دعا غوښتل مستحب دي.",
+    "له نېکانو څخه د ډېرې دعا په غوښتلو سره د خیر زیاتول مستحب دي.",
+    "له رسول صلی الله علیه وسلم څخه د سفر لپاره اجازه غوښتل او هغه ته خبر ورکول مستحب دي.",
+    "د صحابه وو حرص رضی الله عنهم پر دې چې رسول صلی الله علیه وسلم ورته دعا وکړي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "دا مستحب دي چې ورونه د خپل مسافر ورور لپاره په هغه څه دعا وکړي چې په دې حدیث کې راغلي، یا د خیر په جامع کلماتو، او چې کله یې ترې وغوښتل نو ورته زیات کړي، د هغه د زړه د خوشالولو لپاره.",
+    "تر ټولو لوی شی چې بنده یې خپل مسلمان ورور ته وصیت کوي د الله تقوا ده.",
+    "د ډېرې دعا غوښتل مستحب دي.",
+    "له نېکانو څخه د ډېرې دعا په غوښتلو سره د خیر زیاتول مستحب دي.",
+    "له رسول صلی الله علیه وسلم څخه د سفر لپاره اجازه غوښتل او هغه ته خبر ورکول مستحب دي.",
+    "د صحابه وو حرص رضی الله عنهم پر دې چې رسول صلی الله علیه وسلم ورته دعا وکړي."
+   ],
+   "backSentences": [
+    "The recommendation that brothers supplicate for their travelling brother with what came in this hadith or with comprehensive words of good, and that they give him more whenever he asks them for that, to comfort his heart.",
+    "The greatest thing a servant enjoins on his Muslim brother is the fear of Allah.",
+    "The recommendation of asking for more supplication.",
+    "The recommendation of increasing good by asking much for supplication from the righteous.",
+    "The recommendation of asking the Messenger, peace and blessings of Allah be upon him, for permission to travel and informing him of it.",
+    "The eagerness of the Companions, may Allah be pleased with them, for the supplication of the Messenger, peace and blessings of Allah be upon him, for them."
+   ],
+   "backTranslation": "The recommendation that brothers supplicate for their travelling brother with what came in this hadith or with comprehensive words of good, and that they give him more whenever he asks them for that, to comfort his heart. The greatest thing a servant enjoins on his Muslim brother is the fear of Allah. The recommendation of asking for more supplication. The recommendation of increasing good by asking much for supplication from the righteous. The recommendation of asking the Messenger, peace and blessings of Allah be upon him, for permission to travel and informing him of it. The eagerness of the Companions, may Allah be pleased with them, for the supplication of the Messenger, peace and blessings of Allah be upon him, for them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3493:sharh",
+   "hadith": "3493",
+   "field": "sharh",
+   "ar": "كان ابن عمر رضي الله عنهما إذا خرج إلى مكة حاجا يكون معه حمار يَتروَّح عليه إذا مل الركوب على الراحلة -أي البعير- فيستريح على هذا الحمار ثم يركب الراحلة.\nوفي يوم من الأيام لقيه أعرابي فسأله ابن عمر: أنت فلان ابن فلان؟ قال: نعم، فنزل عن الحمار وقال: خذ هذا اركب عليه، وأعطاه عمامة كان قد شد بها رأسه، وقال لهذا الأعرابي: اشدد رأسك بهذا.\nفقيل لعبد الله بن عمر: أصلحك الله أو غفر الله لك! إنهم الأعراب، والأعراب يرضون بدون ذلك، يعنون: كيف تنزل أنت عن الحمار تمشي على قدميك، وتعطيه عمامتك التي تشد بها رأسك، وهو أعرابي يرضى بأقل من ذلك.\nفقال: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: يعني أن أبر البر إذا مات أبو الرجل أو أمه أو أحد من أقاربه أن تَبُرَّ أهل وُدِّهِ، يعني ليس صديقه فقط بل حتى أقارب صديقه.\nوقوله:7و \"إِنَّ أبا هذا كان صديقا لعمر\" أي: لعمر بن الخطاب أبيه، فلما كان صديقا لأبيه؛ أكرمه برًّا بأبيه عمر رضي الله عنه .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3493",
+   "sentences": [
+    "ابن عمر به رضی الله عنهما چې کله د حج لپاره «خرج إلى مكة»، نو ورسره به یو «حمار يَتروَّح عليه إذا مل الركوب» وو، یعنې پر سورلۍ یعنې اوښ، نو پر دې خره به یې دمه کوله او بیا به پر سورلۍ سپرېده.",
+    "په یوه ورځ یو بانډچي عرب ورسره مخ شو، نو ابن عمر ترې وپوښتل: «أنت فلان ابن فلان»؟",
+    "هغه وویل: هو، نو له خره کوز شو او وې ویل: «خذ هذا اركب عليه»، او یوه پګړۍ یې ورکړه چې سر یې پرې تړلی و، او دې بانډچي ته یې وویل: «اشدد رأسك بهذا».",
+    "عبدالله بن عمر ته وویل شول: «أصلحك الله أو غفر الله لك».",
+    "«إنهم الأعراب»، او بانډچیان له دې څخه په کم هم راضي کېږي، مطلب یې دا و: ته څنګه له خره کوزېږې او په پښو ځې، او هغه ته خپله پګړۍ ورکوې چې سر پرې تړې، په داسې حال کې چې هغه بانډچی دی او له دې څخه په کم راضي کېږي.",
+    "نو هغه وویل: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: یعنې تر ټولو لویه نېکي دا ده چې کله د سړي پلار یا مور یا له خپلوانو څخه کوم یو مړ شي، د هغه له دوستانو سره نېکي وکړې، یعنې یوازې د هغه دوست نه بلکې حتی د هغه د دوست خپلوان.",
+    "او د هغه وینا «إِنَّ أبا هذا كان صديقا لعمر» یعنې: د خپل پلار عمر بن خطاب دوست و، نو کله چې د هغه د پلار دوست و؛",
+    "نو د خپل پلار عمر سره د نېکۍ لپاره یې عزت ورکړ رضی الله عنه."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5,
+    6
+   ],
+   "text": "ابن عمر به رضی الله عنهما چې کله د حج لپاره «خرج إلى مكة»، نو ورسره به یو «حمار يَتروَّح عليه إذا مل الركوب» وو، یعنې پر سورلۍ یعنې اوښ، نو پر دې خره به یې دمه کوله او بیا به پر سورلۍ سپرېده.\n\nپه یوه ورځ یو بانډچي عرب ورسره مخ شو، نو ابن عمر ترې وپوښتل: «أنت فلان ابن فلان»؟ هغه وویل: هو، نو له خره کوز شو او وې ویل: «خذ هذا اركب عليه»، او یوه پګړۍ یې ورکړه چې سر یې پرې تړلی و، او دې بانډچي ته یې وویل: «اشدد رأسك بهذا».\n\nعبدالله بن عمر ته وویل شول: «أصلحك الله أو غفر الله لك». «إنهم الأعراب»، او بانډچیان له دې څخه په کم هم راضي کېږي، مطلب یې دا و: ته څنګه له خره کوزېږې او په پښو ځې، او هغه ته خپله پګړۍ ورکوې چې سر پرې تړې، په داسې حال کې چې هغه بانډچی دی او له دې څخه په کم راضي کېږي.\n\nنو هغه وویل: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: یعنې تر ټولو لویه نېکي دا ده چې کله د سړي پلار یا مور یا له خپلوانو څخه کوم یو مړ شي، د هغه له دوستانو سره نېکي وکړې، یعنې یوازې د هغه دوست نه بلکې حتی د هغه د دوست خپلوان.\n\nاو د هغه وینا «إِنَّ أبا هذا كان صديقا لعمر» یعنې: د خپل پلار عمر بن خطاب دوست و، نو کله چې د هغه د پلار دوست و؛ نو د خپل پلار عمر سره د نېکۍ لپاره یې عزت ورکړ رضی الله عنه.",
+   "backSentences": [
+    "Ibn Umar, may Allah be pleased with them both, when he «خرج إلى مكة» for Hajj, would have with him a «حمار يَتروَّح عليه إذا مل الركوب», i.e. riding the mount, the camel; so he would rest on this donkey and then ride the mount again.",
+    "One day a Bedouin met him, and Ibn Umar asked him: «أنت فلان ابن فلان»?",
+    "He said: Yes; so he got down from the donkey and said: «خذ هذا اركب عليه», and gave him a turban with which he had tied his head, and said to this Bedouin: «اشدد رأسك بهذا».",
+    "It was said to Abdullah ibn Umar: «أصلحك الله أو غفر الله لك».",
+    "«إنهم الأعراب», and the Bedouins are content with less than that; they mean: how do you get down from the donkey and walk on your feet, and give him your turban with which you tie your head, while he is a Bedouin content with less than that.",
+    "So he said: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: meaning that the highest piety, when a man's father or mother or one of his relatives dies, is to be dutiful to the people he loved; meaning not only his friend but even his friend's relatives.",
+    "And his words «إِنَّ أبا هذا كان صديقا لعمر», i.e. to Umar ibn al-Khattab, his father; so since he was a friend of his father;",
+    "he honoured him out of dutifulness to his father Umar, may Allah be pleased with him."
+   ],
+   "backTranslation": "Ibn Umar, may Allah be pleased with them both, when he «خرج إلى مكة» for Hajj, would have with him a «حمار يَتروَّح عليه إذا مل الركوب», i.e. riding the mount, the camel; so he would rest on this donkey and then ride the mount again. One day a Bedouin met him, and Ibn Umar asked him: «أنت فلان ابن فلان»? He said: Yes; so he got down from the donkey and said: «خذ هذا اركب عليه», and gave him a turban with which he had tied his head, and said to this Bedouin: «اشدد رأسك بهذا». It was said to Abdullah ibn Umar: «أصلحك الله أو غفر الله لك». «إنهم الأعراب», and the Bedouins are content with less than that; they mean: how do you get down from the donkey and walk on your feet, and give him your turban with which you tie your head, while he is a Bedouin content with less than that. So he said: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: meaning that the highest piety, when a man's father or mother or one of his relatives dies, is to be dutiful to the people he loved; meaning not only his friend but even his friend's relatives. And his words «إِنَّ أبا هذا كان صديقا لعمر», i.e. to Umar ibn al-Khattab, his father; so since he was a friend of his father; he honoured him out of dutifulness to his father Umar, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra"
+   ],
+   "keptArabic": [
+    "خرج إلى مكة",
+    "حمار يَتروَّح عليه إذا مل الركوب",
+    "أنت فلان ابن فلان",
+    "خذ هذا اركب عليه",
+    "اشدد رأسك بهذا",
+    "أصلحك الله أو غفر الله لك",
+    "إنهم الأعراب",
+    "إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه",
+    "إِنَّ أبا هذا كان صديقا لعمر"
+   ],
+   "keptMore": [
+    {
+     "ar": "خرج إلى مكة",
+     "why": "sentence"
+    },
+    {
+     "ar": "حمار يَتروَّح عليه إذا مل الركوب",
+     "why": "sentence"
+    },
+    {
+     "ar": "أنت فلان ابن فلان",
+     "why": "speech"
+    },
+    {
+     "ar": "خذ هذا اركب عليه",
+     "why": "speech"
+    },
+    {
+     "ar": "اشدد رأسك بهذا",
+     "why": "speech"
+    },
+    {
+     "ar": "أصلحك الله أو غفر الله لك",
+     "why": "speech"
+    },
+    {
+     "ar": "إنهم الأعراب",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3493:benefits",
+   "hadith": "3493",
+   "field": "benefits",
+   "ar": [
+    "من بر الرجل بوالده أن يحب أصحابه بعد موته ويحسن إليهم.",
+    "تعليم أدب الدعاء المتضمن اللطف في العتاب في قولهم: غفر الله لك، وأصلحك الله، وهذا أدب القرآن المستفاد من قوله تعالى: (عَفَا اللَّهُ عَنْكَ لِمَ أَذِنْتَ لَهُمْ حَتَّى يَتَبَيَّنَ لَكَ الَّذِينَ صَدَقُوا وَتَعْلَمَ الْكَاذِبِينَ)، التوبة: (43).",
+    "في وصف أصحاب ابن عمر للأعراب بأنهم يرضون باليسير؛ دلالة على تأثر الإنسان ببيئته؛ فالأعراب أهل كفاف فلذلك يقنعون باليسير.",
+    "كثرة فضائل عبد الله بن عمر، فمنها شدة وفائه وحبه لأبيه، ووَصْلِ أحبائه بعد موته، واستجابته لسنة رسول الله -صلى الله عليه وسلم-، وإنفاقه من طِيب ماله، وإيثاره غيره على نفسه.",
+    "امتثال الصحابة -رضي الله عنهم-، ورغبتهم في الخير ومسارعتهم إليه.",
+    "من تمام بر الوالدين صِلة أصدقائهما بعد موتهما، وصورة ذلك: أنَّه إذا كان لأبيك أو أمك أحد بينهم وبينه وُدٌّ فأكرمه، كذلك إذا كان هناك نسوة صديقات لأمك؛ فأكرم هؤلاء النسوة، وإذا كان رجال أصدقاء لأبيك؛ فأكرم هؤلاء الرجال، فإن هذا من البر بهما، ويحصل بالقليل، فمن لم يجد فبالزيارة أو الكلمة الطيبة.",
+    "سعة رحمة الله -عز وجل-، حيث إنَّ البِرَّ بابه واسع لا يختص بالوالد والأم فقط؛ بل حتى أصدقاء الوالد وأصدقاء الأم، إذا أحسنت إليهم فإِنَّما بررت والديك فتثاب ثواب البار بوالديه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3493",
+   "sentences": [
+    "د سړي له خپل پلار سره له نېکۍ څخه دا ده چې د هغه له مرګ وروسته د هغه ملګري خوښ کړي او ورسره ښېګڼه وکړي.",
+    "د دعا د ادب ښوونه چې په ملامتۍ کې نرمي لري، د هغوی په دې وینا کې: «غفر الله لك، وأصلحك الله»، او دا د قرآن ادب دی چې د الله تعالی له دې وینا څخه اخیستل شوی: \"الله دې معافي درته وكړي، ولې دې (د پاتې كېدلو) اجازه وركړه؟ ترڅو رښتيني خلک هم درته څرګند شوي واى او دروغجن دې هم معلوم كړي واى.\" [9:43].",
+    "د ابن عمر د ملګرو لخوا د بانډچیانو په دې توصیف کې چې په لږ راضي کېږي؛",
+    "د خپل چاپېریال څخه د انسان د اغېزمنېدو دلیل دی؛",
+    "ځکه بانډچیان د کفاف خلک دي، له همدې امله په لږ قناعت کوي.",
+    "د عبدالله بن عمر د فضیلتونو ډېروالی، له هغو څخه: له خپل پلار سره د هغه ډېره وفاداري او مینه، د هغه له مرګ وروسته د هغه د خوښو کسانو سره پالنه، د رسول الله صلی الله علیه وسلم سنت ته د هغه لبیک، له خپل پاک مال څخه د هغه لګښت، او پر ځان د نورو غوره ګڼل.",
+    "د صحابه وو اطاعت رضی الله عنهم، او خیر ته د هغوی رغبت او هغه ته بېړه کول.",
+    "د مور او پلار سره د نېکۍ له بشپړتیا څخه دا ده چې د هغوی له مرګ وروسته د هغوی له دوستانو سره پالنه وشي، او د دې بڼه دا ده: که ستا پلار یا مور داسې څوک درلود چې د هغوی او د هغه ترمنځ مینه وه، نو هغه ته عزت ورکړه، همداسې که داسې ښځې وې چې ستا د مور دوستانې وې؛",
+    "نو دغو ښځو ته عزت ورکړه، او که داسې سړي وو چې ستا د پلار دوستان وو؛",
+    "نو دغو سړيو ته عزت ورکړه، ځکه دا له هغوی سره نېکي ده، او په لږ هم ترلاسه کېږي، او څوک چې څه ونه مومي، نو په لیدنه یا ښې خبرې سره.",
+    "د الله عزوجل د رحمت پراخوالی، ځکه د نېکۍ دروازه پراخه ده او یوازې په پلار او مور پورې ځانګړې نه ده؛",
+    "بلکې حتی د پلار دوستان او د مور دوستانې، که له هغوی سره دې ښېګڼه وکړه نو په حقیقت کې دې له خپل مور او پلار سره نېکي کړې، نو د هغه چا ثواب درکول کېږي چې له مور او پلار سره نېکي کوي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": [
+    "د سړي له خپل پلار سره له نېکۍ څخه دا ده چې د هغه له مرګ وروسته د هغه ملګري خوښ کړي او ورسره ښېګڼه وکړي.",
+    "د دعا د ادب ښوونه چې په ملامتۍ کې نرمي لري، د هغوی په دې وینا کې: «غفر الله لك، وأصلحك الله»، او دا د قرآن ادب دی چې د الله تعالی له دې وینا څخه اخیستل شوی: \"الله دې معافي درته وكړي، ولې دې (د پاتې كېدلو) اجازه وركړه؟ ترڅو رښتيني خلک هم درته څرګند شوي واى او دروغجن دې هم معلوم كړي واى.\" [9:43].",
+    "د ابن عمر د ملګرو لخوا د بانډچیانو په دې توصیف کې چې په لږ راضي کېږي؛ د خپل چاپېریال څخه د انسان د اغېزمنېدو دلیل دی؛ ځکه بانډچیان د کفاف خلک دي، له همدې امله په لږ قناعت کوي.",
+    "د عبدالله بن عمر د فضیلتونو ډېروالی، له هغو څخه: له خپل پلار سره د هغه ډېره وفاداري او مینه، د هغه له مرګ وروسته د هغه د خوښو کسانو سره پالنه، د رسول الله صلی الله علیه وسلم سنت ته د هغه لبیک، له خپل پاک مال څخه د هغه لګښت، او پر ځان د نورو غوره ګڼل.",
+    "د صحابه وو اطاعت رضی الله عنهم، او خیر ته د هغوی رغبت او هغه ته بېړه کول.",
+    "د مور او پلار سره د نېکۍ له بشپړتیا څخه دا ده چې د هغوی له مرګ وروسته د هغوی له دوستانو سره پالنه وشي، او د دې بڼه دا ده: که ستا پلار یا مور داسې څوک درلود چې د هغوی او د هغه ترمنځ مینه وه، نو هغه ته عزت ورکړه، همداسې که داسې ښځې وې چې ستا د مور دوستانې وې؛ نو دغو ښځو ته عزت ورکړه، او که داسې سړي وو چې ستا د پلار دوستان وو؛ نو دغو سړيو ته عزت ورکړه، ځکه دا له هغوی سره نېکي ده، او په لږ هم ترلاسه کېږي، او څوک چې څه ونه مومي، نو په لیدنه یا ښې خبرې سره.",
+    "د الله عزوجل د رحمت پراخوالی، ځکه د نېکۍ دروازه پراخه ده او یوازې په پلار او مور پورې ځانګړې نه ده؛ بلکې حتی د پلار دوستان او د مور دوستانې، که له هغوی سره دې ښېګڼه وکړه نو په حقیقت کې دې له خپل مور او پلار سره نېکي کړې، نو د هغه چا ثواب درکول کېږي چې له مور او پلار سره نېکي کوي."
+   ],
+   "backSentences": [
+    "Of a man's dutifulness to his father is that he loves his companions after his death and does good to them.",
+    "Teaching the manners of supplication that contain gentleness in reproach, in their saying: «غفر الله لك، وأصلحك الله»; and this is the manners of the Quran taken from the saying of Allah the Exalted: \"Allah has pardoned you; why did you give them leave until it became clear to you who were truthful and you knew the liars?\" [9:43].",
+    "In the description by Ibn Umar's companions of the Bedouins as content with little;",
+    "is an indication that a person is affected by his environment;",
+    "for the Bedouins are people of bare sufficiency, so they are content with little.",
+    "The many merits of Abdullah ibn Umar, among them his great loyalty and love for his father, his keeping ties with those his father loved after his death, his response to the Sunnah of the Messenger of Allah, peace and blessings of Allah be upon him, his spending from the best of his wealth, and his preferring others over himself.",
+    "The Companions' obedience, may Allah be pleased with them, and their desire for good and hastening to it.",
+    "Of the completeness of dutifulness to parents is keeping ties with their friends after their death; and its form: if your father or mother had someone with whom there was affection, honour him; likewise if there are women who were friends of your mother;",
+    "honour these women; and if there are men who were friends of your father;",
+    "honour these men, for this is part of dutifulness to them, and it is achieved with little; whoever finds nothing, then by a visit or a good word.",
+    "The vastness of the mercy of Allah, Mighty and Majestic, in that the door of dutifulness is wide and not limited to the father and the mother only;",
+    "but even the father's friends and the mother's friends: if you do good to them, you have been dutiful to your parents, and you are rewarded with the reward of one dutiful to his parents."
+   ],
+   "backTranslation": "Of a man's dutifulness to his father is that he loves his companions after his death and does good to them. Teaching the manners of supplication that contain gentleness in reproach, in their saying: «غفر الله لك، وأصلحك الله»; and this is the manners of the Quran taken from the saying of Allah the Exalted: \"Allah has pardoned you; why did you give them leave until it became clear to you who were truthful and you knew the liars?\" [9:43]. In the description by Ibn Umar's companions of the Bedouins as content with little; is an indication that a person is affected by his environment; for the Bedouins are people of bare sufficiency, so they are content with little. The many merits of Abdullah ibn Umar, among them his great loyalty and love for his father, his keeping ties with those his father loved after his death, his response to the Sunnah of the Messenger of Allah, peace and blessings of Allah be upon him, his spending from the best of his wealth, and his preferring others over himself. The Companions' obedience, may Allah be pleased with them, and their desire for good and hastening to it. Of the completeness of dutifulness to parents is keeping ties with their friends after their death; and its form: if your father or mother had someone with whom there was affection, honour him; likewise if there are women who were friends of your mother; honour these women; and if there are men who were friends of your father; honour these men, for this is part of dutifulness to them, and it is achieved with little; whoever finds nothing, then by a visit or a good word. The vastness of the mercy of Allah, Mighty and Majestic, in that the door of dutifulness is wide and not limited to the father and the mother only; but even the father's friends and the mother's friends: if you do good to them, you have been dutiful to your parents, and you are rewarded with the reward of one dutiful to his parents.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.dua",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "غفر الله لك، وأصلحك الله"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "عَفَا اللَّهُ عَنْكَ لِمَ أَذِنْتَ لَهُمْ حَتَّى يَتَبَيَّنَ لَكَ الَّذِينَ صَدَقُوا وَتَعْلَمَ الْكَاذِبِينَ",
+     "sura": 9,
+     "aya": 43,
+     "whole": true,
+     "sourceKey": "pashto_rwwad",
+     "text": "الله دې معافي درته وكړي، ولې دې (د پاتې كېدلو) اجازه وركړه؟ ترڅو رښتيني خلک هم درته څرګند شوي واى او دروغجن دې هم معلوم كړي واى."
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "غفر الله لك، وأصلحك الله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.tawbah": "«التوبة» here is the name of the surah (al-Tawbah, 9), given by its reference [9:43], not repentance"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
