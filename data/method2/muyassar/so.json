@@ -9834,6 +9834,306 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:143",
+   "ar": "ولقد كنتم -أيها المؤمنون- قبل غزوة \"أُحد\" تتمنون لقاء العدو؛ لتنالوا شرف الجهاد والاستشهاد في سبيل الله الذي حَظِي به إخوانكم في غزوة \"بدر\"، فها هو ذا قد حصل لكم الذي تمنيتموه وطلبتموه، فدونكم فقاتلوا وصابروا.",
+   "sentences": [
+    "Waxaad – mu’miniintow – duullaankii Uxud ka hor jeclaan jirteen inaad la kulantaan cadawga;",
+    "si aad u gaartaan sharafta jihaadka iyo shahiidnimada jidka Alle, ee ay walaalihiin ku guuleysteen duullaankii Badar; haddana waa kan wixii aad jeclaateen oo aad dalbateen idiin yimid, ee qaata oo dagaallama oo ku adkaysta."
+   ],
+   "text": "Waxaad – mu’miniintow – duullaankii Uxud ka hor jeclaan jirteen inaad la kulantaan cadawga; si aad u gaartaan sharafta jihaadka iyo shahiidnimada jidka Alle, ee ay walaalihiin ku guuleysteen duullaankii Badar; haddana waa kan wixii aad jeclaateen oo aad dalbateen idiin yimid, ee qaata oo dagaallama oo ku adkaysta.",
+   "backSentences": [
+    "You – O believers – used to wish, before the battle of Uhud, to meet the enemy;",
+    "so that you might attain the honour of jihad and of martyrdom in the way of Allah, which your brothers won at the battle of Badr; and now here is what you wished for and sought, come to you, so take it, fight and hold firm."
+   ],
+   "backTranslation": "You – O believers – used to wish, before the battle of Uhud, to meet the enemy; so that you might attain the honour of jihad and of martyrdom in the way of Allah, which your brothers won at the battle of Badr; and now here is what you wished for and sought, come to you, so take it, fight and hold firm.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:145",
+   "ar": "لن يموت أحد إلا بإذن الله وقدره وحتى يستوفي المدة التي قدرها الله له كتابًا مؤجَّلا. ومن يطلب بعمله عَرَض الدنيا، نعطه ما قسمناه له من رزق، ولا حظَّ له في الآخرة، ومن يطلب بعمله الجزاء من الله في الآخرة نمنحه ما طلبه، ونؤته جزاءه وافرًا مع ما لَه في الدنيا من رزق مقسوم، فهذا قد شَكَرَنا بطاعته وجهاده، وسنجزي الشاكرين خيرًا.",
+   "sentences": [
+    "Qofna ma dhimanayo idanka iyo qaddarka Alle mooyaane, iyo ilaa uu dhammaysto muddada Alle u qaddaray, qoraal muddaysan.",
+    "Qofkii camalkiisa ku doona waxa adduunka, waxaan siinaynaa wixii aan u qaybinay oo risiq ah, Aakhirana nasiib kuma laha; qofkii camalkiisa ku doona abaalka Alle ee Aakhirada, waxaan siinaynaa wuxuu dalbaday, oo waxaan siinaynaa abaalkiisa oo buuxa, iyo weliba wixii loo qaybiyey oo risiq ah adduunka; kani wuu noogu mahadnaqay adeecaaddiisa iyo jihaadkiisa, waxaana ku abaalmarin doonnaa kuwa mahadnaqa khayr."
+   ],
+   "text": "Qofna ma dhimanayo idanka iyo qaddarka Alle mooyaane, iyo ilaa uu dhammaysto muddada Alle u qaddaray, qoraal muddaysan. Qofkii camalkiisa ku doona waxa adduunka, waxaan siinaynaa wixii aan u qaybinay oo risiq ah, Aakhirana nasiib kuma laha; qofkii camalkiisa ku doona abaalka Alle ee Aakhirada, waxaan siinaynaa wuxuu dalbaday, oo waxaan siinaynaa abaalkiisa oo buuxa, iyo weliba wixii loo qaybiyey oo risiq ah adduunka; kani wuu noogu mahadnaqay adeecaaddiisa iyo jihaadkiisa, waxaana ku abaalmarin doonnaa kuwa mahadnaqa khayr.",
+   "backSentences": [
+    "No one will die except by the permission and decree of Allah, and until he completes the term that Allah decreed for him, a writing with a fixed term.",
+    "Whoever seeks by his deed the goods of this world, We give him what We have allotted him of provision, and he has no share in the Hereafter; and whoever seeks by his deed the reward from Allah in the Hereafter, We grant him what he sought, and We give him his reward in full, along with what he has of provision allotted in this world; this one has thanked Us by his obedience and his jihad, and We will reward the thankful with good."
+   ],
+   "backTranslation": "No one will die except by the permission and decree of Allah, and until he completes the term that Allah decreed for him, a writing with a fixed term. Whoever seeks by his deed the goods of this world, We give him what We have allotted him of provision, and he has no share in the Hereafter; and whoever seeks by his deed the reward from Allah in the Hereafter, We grant him what he sought, and We give him his reward in full, along with what he has of provision allotted in this world; this one has thanked Us by his obedience and his jihad, and We will reward the thankful with good.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:146",
+   "ar": "كثير من الأنبياء السابقين قاتل معهم جموع كثيرة من أصحابهم، فما ضعفوا لِمَا نزل بهم من جروح أو قتل؛ لأن ذلك في سبيل ربهم، وما عَجَزوا، ولا خضعوا لعدوهم، إنما صبروا على ما أصابهم. والله يحب الصابرين.",
+   "sentences": [
+    "Nabiyo badan oo hore waxaa la dagaallamay jamaacooyin badan oo asxaabtooda ka mid ah, mana ay itaal darnaan wixii ku dhacay oo dhaawac ama dil ah;",
+    "maxaa yeelay taasi waxay ahayd jidka Rabbigood, mana ay tabar beelin, umana ay is-dhiibin cadawgooda, ee waxay ku samreen wixii ku dhacay.",
+    "Allena wuu jecel yahay kuwa samra."
+   ],
+   "text": "Nabiyo badan oo hore waxaa la dagaallamay jamaacooyin badan oo asxaabtooda ka mid ah, mana ay itaal darnaan wixii ku dhacay oo dhaawac ama dil ah; maxaa yeelay taasi waxay ahayd jidka Rabbigood, mana ay tabar beelin, umana ay is-dhiibin cadawgooda, ee waxay ku samreen wixii ku dhacay. Allena wuu jecel yahay kuwa samra.",
+   "backSentences": [
+    "Many prophets of old had great multitudes of their companions fight alongside them, and they did not grow weak for what came upon them of wounds or killing;",
+    "because that was in the way of their Lord, and they did not lose strength, nor give in to their enemy, but they were patient over what struck them.",
+    "And Allah loves those who are patient."
+   ],
+   "backTranslation": "Many prophets of old had great multitudes of their companions fight alongside them, and they did not grow weak for what came upon them of wounds or killing; because that was in the way of their Lord, and they did not lose strength, nor give in to their enemy, but they were patient over what struck them. And Allah loves those who are patient.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:147",
+   "ar": "وما كان قول هؤلاء الصابرين إلا أن قالوا: ربنا اغفر لنا ذنوبنا، وما وقع منا مِن تجاوزٍ في أمر ديننا، وثبِّت أقدامنا حتى لا نفرَّ من قتال عدونا، وانصرنا على مَن جحد وحدانيتك ونبوة أنبيائك.",
+   "sentences": [
+    "“Ma ahayn qowlkoodu waxaan aheyn inay yidhaahdeen: Rabbigayow! Noo dhaaf denbiyadayada” [Aal Cimraan 3:147, tarjumaadda macnaha ee Yacob] – kuwan samray Rabbigood ayay sidaas ku baryeen –, iyo wixii naga dhacay oo xad-gudub ah arrinka diinteenna, cagahayagana noo adkee si aynaan uga cararin la dagaallanka cadawgayaga, noogana gargaar kuwa diiday kelinimadaada iyo nabinimada nabiyadaada."
+   ],
+   "text": "“Ma ahayn qowlkoodu waxaan aheyn inay yidhaahdeen: Rabbigayow! Noo dhaaf denbiyadayada” [Aal Cimraan 3:147, tarjumaadda macnaha ee Yacob] – kuwan samray Rabbigood ayay sidaas ku baryeen –, iyo wixii naga dhacay oo xad-gudub ah arrinka diinteenna, cagahayagana noo adkee si aynaan uga cararin la dagaallanka cadawgayaga, noogana gargaar kuwa diiday kelinimadaada iyo nabinimada nabiyadaada.",
+   "backSentences": [
+    "\"Their speech was nothing but that they said: Our Lord, pardon us our sins\" [3:147, translation of the meanings by Yacob] – these patient ones called on their Lord thus –, and what came from us of excess in the matter of our religion, and make our feet firm so that we do not flee from fighting our enemy, and give us victory over those who denied Your Oneness and the prophethood of Your prophets."
+   ],
+   "backTranslation": "\"Their speech was nothing but that they said: Our Lord, pardon us our sins\" [3:147, translation of the meanings by Yacob] – these patient ones called on their Lord thus –, and what came from us of excess in the matter of our religion, and make our feet firm so that we do not flee from fighting our enemy, and give us victory over those who denied Your Oneness and the prophethood of Your prophets.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:147",
+     "sura": 3,
+     "aya": 147,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ma ahayn qowlkoodu waxaan aheyn inay yidhaahdeen: Rabbigayow! Noo dhaaf denbiyadayada",
+     "ar": "وَمَا كَانَ قَوْلَهُمْ إِلَّا أَن قَالُوا رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:148",
+   "ar": "فأعطى الله أولئك الصابرين جزاءهم في الدنيا بالنصر على أعدائهم، وبالتمكين لهم في الأرض، وبالجزاء الحسن العظيم في الآخرة، وهو جنات النعيم. والله يحب كلَّ مَن أحسن عبادته لربه ومعاملته لخلقه.",
+   "sentences": [
+    "Alle wuxuu siiyey kuwaas samray abaalkoodii adduunka, isagoo ugu gargaaray cadawgooda oo dhulka ku sugay, iyo abaal wanaagsan oo weyn Aakhirada, kaasoo ah Jannooyinka nicmada.",
+    "Allena wuu jecel yahay qof kasta oo cibaadada Rabbigiis u wanaajiya, oo khalqigana si wanaagsan ula dhaqma."
+   ],
+   "text": "Alle wuxuu siiyey kuwaas samray abaalkoodii adduunka, isagoo ugu gargaaray cadawgooda oo dhulka ku sugay, iyo abaal wanaagsan oo weyn Aakhirada, kaasoo ah Jannooyinka nicmada. Allena wuu jecel yahay qof kasta oo cibaadada Rabbigiis u wanaajiya, oo khalqigana si wanaagsan ula dhaqma.",
+   "backSentences": [
+    "Allah gave those patient ones their reward in this world, by giving them victory over their enemies and establishing them in the land, and a great, good reward in the Hereafter, which is the Gardens of Bliss.",
+    "And Allah loves everyone who does well in his worship of his Lord and deals well with the creatures."
+   ],
+   "backTranslation": "Allah gave those patient ones their reward in this world, by giving them victory over their enemies and establishing them in the land, and a great, good reward in the Hereafter, which is the Gardens of Bliss. And Allah loves everyone who does well in his worship of his Lord and deals well with the creatures.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:150",
+   "ar": "إنهم لن ينصروكم، بل الله ناصركم، وهو خير ناصر، فلا يحتاج معه إلى نصرة أحد.",
+   "sentences": [
+    "Iyagu idiinma gargaari doonaan, ee Alle ayaa ah gargaarihiinna, isagaana ah gargaaraha ugu khayr badan, markaa isaga la jirkiisa looma baahna gargaarka cid kale."
+   ],
+   "text": "Iyagu idiinma gargaari doonaan, ee Alle ayaa ah gargaarihiinna, isagaana ah gargaaraha ugu khayr badan, markaa isaga la jirkiisa looma baahna gargaarka cid kale.",
+   "backSentences": [
+    "They will not help you; rather Allah is your helper, and He is the best helper, so with Him there is no need of anyone's help."
+   ],
+   "backTranslation": "They will not help you; rather Allah is your helper, and He is the best helper, so with Him there is no need of anyone's help.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:151",
+   "ar": "سنقذف في قلوب الذين كفروا أشدَّ الفزع والخوف بسبب إشراكهم بالله آلهة مزعومة، ليس لهم دليل أو برهان على استحقاقها للعبادة مع الله، فحالتهم في الدنيا: رعب وهلع من المؤمنين، أما مكانهم في الآخرة الذي يأوون إليه فهو النار؛ وذلك بسبب ظلمهم وعدوانهم، وساء هذا المقام مقامًا لهم.",
+   "sentences": [
+    "Waxaan ku tuuri doonnaa quluubta kuwa gaaloobay cabsida iyo argagaxa ugu daran, sababta ah inay Alle la wadaajiyeen ilaahyo la sheegto oo aanay u haynin daliil ama caddayn ay ku mudan yihiin cibaadada Alle la jirkiisa; xaaladdoodu adduunka waa argagax iyo baqdin ay ka qabaan mu’miniinta, meesha ay Aakhirada ku hoyanayaanna waa Naarta;",
+    "taasna waa dulmigooda iyo xadgudubkooda dartiis, meeshaasina waxay u tahay meel xun."
+   ],
+   "text": "Waxaan ku tuuri doonnaa quluubta kuwa gaaloobay cabsida iyo argagaxa ugu daran, sababta ah inay Alle la wadaajiyeen ilaahyo la sheegto oo aanay u haynin daliil ama caddayn ay ku mudan yihiin cibaadada Alle la jirkiisa; xaaladdoodu adduunka waa argagax iyo baqdin ay ka qabaan mu’miniinta, meesha ay Aakhirada ku hoyanayaanna waa Naarta; taasna waa dulmigooda iyo xadgudubkooda dartiis, meeshaasina waxay u tahay meel xun.",
+   "backSentences": [
+    "We will cast into the hearts of those who disbelieved the most severe fright and fear, because they associated with Allah alleged gods for which they have no evidence or proof that they deserve worship alongside Allah; their state in this world is terror and dread of the believers, and the place where they will shelter in the Hereafter is the Fire;",
+    "and that is because of their wrongdoing and their aggression, and evil is that abode for them."
+   ],
+   "backTranslation": "We will cast into the hearts of those who disbelieved the most severe fright and fear, because they associated with Allah alleged gods for which they have no evidence or proof that they deserve worship alongside Allah; their state in this world is terror and dread of the believers, and the place where they will shelter in the Hereafter is the Fire; and that is because of their wrongdoing and their aggression, and evil is that abode for them.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.ibadah",
+    "m.muminun",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:155",
+   "ar": "إن الذين فرُّوا منكم -يا أصحاب- محمد عن القتال يوم التقى المؤمنون والمشركون في غزوة \"أُحد\"، إنما أوقعهم الشيطان في هذا الذنب ببعض ما عملوا من الذنوب، ولقد تجاوز الله عنهم فلم يعاقبهم. إن الله غفور للمذنبين التائبين، حليم لا يعاجل من عصاه بالعقوبة.",
+   "sentences": [
+    "Kuwii idinka mid ahaa – asxaabta Muxammadow – ee ka cararay dagaalka maalintii ay mu’miniinta iyo mushrikiintu ku kulmeen duullaankii Uxud, Shaydaan ayaa ku riday denbigan, qaar ka mid ah denbiyadii ay faleen dartood; Allena waa ka cafiyey oo ma ciqaabin.",
+    "Alle waa Denbi Dhaaf u ah denbiilayaasha toobad keena, waana Dulqaad Badane aan ku degdegin ciqaabta qofkii caasiya."
+   ],
+   "text": "Kuwii idinka mid ahaa – asxaabta Muxammadow – ee ka cararay dagaalka maalintii ay mu’miniinta iyo mushrikiintu ku kulmeen duullaankii Uxud, Shaydaan ayaa ku riday denbigan, qaar ka mid ah denbiyadii ay faleen dartood; Allena waa ka cafiyey oo ma ciqaabin. Alle waa Denbi Dhaaf u ah denbiilayaasha toobad keena, waana Dulqaad Badane aan ku degdegin ciqaabta qofkii caasiya.",
+   "backSentences": [
+    "Those of you – O companions of Muhammad – who fled from the fighting on the day the believers and the polytheists met at the battle of Uhud, Satan made them fall into this sin because of some of the sins they had done; and Allah has pardoned them and did not punish them.",
+    "Allah is Forgiving to the sinners who repent, Forbearing, not hastening the punishment of one who disobeys Him."
+   ],
+   "backTranslation": "Those of you – O companions of Muhammad – who fled from the fighting on the day the believers and the polytheists met at the battle of Uhud, Satan made them fall into this sin because of some of the sins they had done; and Allah has pardoned them and did not punish them. Allah is Forgiving to the sinners who repent, Forbearing, not hastening the punishment of one who disobeys Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:156",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، لا تُشابهوا الكافرين الذين لا يؤمنون بربهم، فهم يقولون لإخوانهم من أهل الكفر إذا خرجوا يبحثون في أرض الله عن معاشهم أو كانوا مع الغزاة المقاتلين فماتوا أو قُتِلوا: لو لم يخرج هؤلاء ولم يقاتلوا وأقاموا معنا ما ماتوا وما قُتلوا. وهذا القول يزيدهم ألمًا وحزنًا وحسرة تستقر في قلوبهم، أما المؤمنون فإنهم يعلمون أن ذلك بقدر الله فيهدي الله قلوبهم، ويخفف عنهم المصيبة، والله يحيي مَن قدَّر له الحياة -وإن كان مسافرًا أو غازيًا- ويميت مَنِ انتهى أجله -وإن كان مقيمًا- والله بكل ما تعملونه بصير، فيجازيكم به.",
+   "sentences": [
+    "Kuwa rumeeyow Alle iyo Rasuulkiisa oo ku camal falay sharcigiisa, ha u ekaanina gaalada aan rumaysnayn Rabbigood, ee waxay ku yidhaahdaan walaalahood oo ah ehlu kufriga, markay u baxaan dhulka Alle iyagoo raadinaya noloshooda, ama ay la jiraan duullaanka dagaalamaya oo ay dhintaan ama la dilo: haddii kuwani aanay bixi lahayn oo aanay dagaallami lahayn oo ay nala joogi lahaayeen, ma dhiman lahayn, lamana dili lahayn.",
+    "Hadalkani wuxuu u kordhiyaa xanuun iyo murugo iyo qoomamo quluubtooda ku dhex degta; mu’miniintuse waxay og yihiin in taasi tahay qaddarka Alle, markaas Alle wuu hanuuniyaa quluubtooda, wuuna u fududeeyaa musiibada; Alle ayaa noolaynaya qofkii uu nolol u qaddaray – xataa haddii uu socdaal ama duullaan ku jiro –, wuxuuna oofsadaa qofkii ajalkiisu dhammaaday – xataa haddii uu degan yahay –; Alle wax kasta oo aad samaysaan wuu arkaa, wuuna idinku abaalmarin doonaa."
+   ],
+   "text": "Kuwa rumeeyow Alle iyo Rasuulkiisa oo ku camal falay sharcigiisa, ha u ekaanina gaalada aan rumaysnayn Rabbigood, ee waxay ku yidhaahdaan walaalahood oo ah ehlu kufriga, markay u baxaan dhulka Alle iyagoo raadinaya noloshooda, ama ay la jiraan duullaanka dagaalamaya oo ay dhintaan ama la dilo: haddii kuwani aanay bixi lahayn oo aanay dagaallami lahayn oo ay nala joogi lahaayeen, ma dhiman lahayn, lamana dili lahayn. Hadalkani wuxuu u kordhiyaa xanuun iyo murugo iyo qoomamo quluubtooda ku dhex degta; mu’miniintuse waxay og yihiin in taasi tahay qaddarka Alle, markaas Alle wuu hanuuniyaa quluubtooda, wuuna u fududeeyaa musiibada; Alle ayaa noolaynaya qofkii uu nolol u qaddaray – xataa haddii uu socdaal ama duullaan ku jiro –, wuxuuna oofsadaa qofkii ajalkiisu dhammaaday – xataa haddii uu degan yahay –; Alle wax kasta oo aad samaysaan wuu arkaa, wuuna idinku abaalmarin doonaa.",
+   "backSentences": [
+    "O you who have believed in Allah and His Messenger and acted by His law, do not be like the disbelievers who do not believe in their Lord, for they say to their brothers of the people of disbelief, when they go out in the land of Allah seeking their living, or are with the fighting raiders, and die or are killed: had these not gone out and not fought and stayed with us, they would not have died and would not have been killed.",
+    "And this saying increases them in pain, grief and regret that settles in their hearts; but the believers know that this is by the decree of Allah, so Allah guides their hearts and lightens the calamity for them; and Allah gives life to whom He decreed life – even if he is travelling or raiding –, and takes the soul of the one whose term has ended – even if he is staying at home –; and Allah sees all that you do, and He will requite you for it."
+   ],
+   "backTranslation": "O you who have believed in Allah and His Messenger and acted by His law, do not be like the disbelievers who do not believe in their Lord, for they say to their brothers of the people of disbelief, when they go out in the land of Allah seeking their living, or are with the fighting raiders, and die or are killed: had these not gone out and not fought and stayed with us, they would not have died and would not have been killed. And this saying increases them in pain, grief and regret that settles in their hearts; but the believers know that this is by the decree of Allah, so Allah guides their hearts and lightens the calamity for them; and Allah gives life to whom He decreed life – even if he is travelling or raiding –, and takes the soul of the one whose term has ended – even if he is staying at home –; and Allah sees all that you do, and He will requite you for it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:157",
+   "ar": "ولئن قُتِلتم -أيها المؤمنون- وأنتم تجاهدون في سبيل الله أو متم في أثناء القتال، ليغفرن الله لكم ذنوبكم، وليرحمنكم رحمة من عنده، فتفوزون بجنات النعيم، وذلك خير من الدنيا وما يجمعه أهلها.",
+   "sentences": [
+    "“Haddii la idinku dilona Jidka Alle ama aad dhimataan” [Aal Cimraan 3:157, tarjumaadda macnaha ee Yacob] – mu’miniintow, idinkoo jihaad ku jira, ama aad dhimataan inta dagaalku socdo –, hubaal Alle wuu idiin dhaafi doonaa denbiyadiinna, wuuna idiinku naxariisan doonaa naxariis xaggiisa ah, markaasaad ku guulaysan doontaan Jannooyinka nicmada; taasina waa ka khayr badan tahay adduunka iyo waxa ehelkiisu urursadaan."
+   ],
+   "text": "“Haddii la idinku dilona Jidka Alle ama aad dhimataan” [Aal Cimraan 3:157, tarjumaadda macnaha ee Yacob] – mu’miniintow, idinkoo jihaad ku jira, ama aad dhimataan inta dagaalku socdo –, hubaal Alle wuu idiin dhaafi doonaa denbiyadiinna, wuuna idiinku naxariisan doonaa naxariis xaggiisa ah, markaasaad ku guulaysan doontaan Jannooyinka nicmada; taasina waa ka khayr badan tahay adduunka iyo waxa ehelkiisu urursadaan.",
+   "backSentences": [
+    "\"And if you are slain on the Path of Allah or you die\" [3:157, translation of the meanings by Yacob] – O believers, while you are in jihad, or you die during the fighting –, Allah will surely pardon you your sins, and have mercy on you with a mercy from Himself, and you will win the Gardens of Bliss; and that is better than this world and what its people gather."
+   ],
+   "backTranslation": "\"And if you are slain on the Path of Allah or you die\" [3:157, translation of the meanings by Yacob] – O believers, while you are in jihad, or you die during the fighting –, Allah will surely pardon you your sins, and have mercy on you with a mercy from Himself, and you will win the Gardens of Bliss; and that is better than this world and what its people gather.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:157",
+     "sura": 3,
+     "aya": 157,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Haddii la idinku dilona Jidka Alle ama aad dhimataan",
+     "ar": "وَلَئِن قُتِلْتُمْ فِي سَبِيلِ اللَّهِ أَوْ مُتُّمْ",
+     "span": true
+    }
+   ],
+   "hadithExceptions": [
+    {
+     "run": "خير من الدنيا وما",
+     "reason": "the Muyassar's own words «وذلك خير من الدنيا وما يجمعه أهلها», restating the end of ayah 3:157 (خير مما يجمعون); HadeethEnc 2967, 2973 and 66400 have «خير من الدنيا وما عليها/فيها» in sayings on a day of guarding the frontier, a going out at morning or evening for Allah's sake, and the two rak'ahs of Fajr, none of which this sentence quotes (as ms, de, pt 3:157)"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:158",
+   "ar": "ولئن انقضت آجالكم في هذه الحياة الدنيا، فمتم على فُرُشكم، أو قتلتم في ساحة القتال، لإلى الله وحده تُحشرون، فيجازيكم بأعمالكم.",
+   "sentences": [
+    "Haddii ajalladiinnu ku dhammaadaan noloshan adduunka oo aad ku dhimataan sariirahiinna, ama laydinku dilo goobta dagaalka, Alle keligiis ayaa laydiin soo kulmin doonaa xaggiisa, wuuna idinku abaalmarin doonaa camalladiinna."
+   ],
+   "text": "Haddii ajalladiinnu ku dhammaadaan noloshan adduunka oo aad ku dhimataan sariirahiinna, ama laydinku dilo goobta dagaalka, Alle keligiis ayaa laydiin soo kulmin doonaa xaggiisa, wuuna idinku abaalmarin doonaa camalladiinna.",
+   "backSentences": [
+    "If your terms come to an end in this worldly life and you die on your beds, or you are killed on the field of battle, to Allah alone you will be gathered, and He will requite you for your deeds."
+   ],
+   "backTranslation": "If your terms come to an end in this worldly life and you die on your beds, or you are killed on the field of battle, to Allah alone you will be gathered, and He will requite you for your deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:159",
+   "ar": "فبرحمة من الله لك ولأصحابك -أيها النبي- منَّ الله عليك فكنت رفيقًا بهم، ولو كنت سيِّئ الخُلق قاسي القلب، لانْصَرَفَ أصحابك من حولك، فلا تؤاخذهم بما كان منهم في غزوة \"أُحد\"، واسأل الله -أيها النبي- أن يغفر لهم، وشاورهم في الأمور التي تحتاج إلى مشورة، فإذا عزمت على أمر من الأمور -بعد الاستشارة- فأَمْضِه معتمدًا على الله وحده، إن الله يحب المتوكلين عليه.",
+   "sentences": [
+    "– Nabiyow – naxariis xagga Alle ah oo uu adiga iyo asxaabtaadaba idiin hayo ayuu Alle kugu mannaystay, markaasaad u noqotay mid u naxariista oo la jilicsan; haddaad ahaan lahayd mid akhlaaq xun oo qalbi adag, asxaabtaadu way kaa kala tegi lahaayeen hareerahaaga; ee ha ku qaban wixii ka dhacay duullaankii Uxud, Allena – Nabiyow – ka bari inuu u denbi dhaafo, lana tasho arrimaha u baahan tashiga; markaad go’aansato arrin ka mid ah arrimaha – tashiga kaddib – fuli adigoo isku hallaynaya Alle keligiis; Alle wuu jecel yahay kuwa isku halleeya."
+   ],
+   "text": "– Nabiyow – naxariis xagga Alle ah oo uu adiga iyo asxaabtaadaba idiin hayo ayuu Alle kugu mannaystay, markaasaad u noqotay mid u naxariista oo la jilicsan; haddaad ahaan lahayd mid akhlaaq xun oo qalbi adag, asxaabtaadu way kaa kala tegi lahaayeen hareerahaaga; ee ha ku qaban wixii ka dhacay duullaankii Uxud, Allena – Nabiyow – ka bari inuu u denbi dhaafo, lana tasho arrimaha u baahan tashiga; markaad go’aansato arrin ka mid ah arrimaha – tashiga kaddib – fuli adigoo isku hallaynaya Alle keligiis; Alle wuu jecel yahay kuwa isku halleeya.",
+   "backSentences": [
+    "– O Prophet – by a mercy from Allah to you and your companions, Allah favoured you, and you became gentle and kind with them; and had you been of bad character and hard of heart, your companions would have dispersed from around you; so do not hold against them what happened at the battle of Uhud, and ask Allah – O Prophet – to forgive them, and consult them in the matters that need consultation; and when you resolve upon a matter – after the consultation – carry it out relying on Allah alone; indeed Allah loves those who rely on Him."
+   ],
+   "backTranslation": "– O Prophet – by a mercy from Allah to you and your companions, Allah favoured you, and you became gentle and kind with them; and had you been of bad character and hard of heart, your companions would have dispersed from around you; so do not hold against them what happened at the battle of Uhud, and ask Allah – O Prophet – to forgive them, and consult them in the matters that need consultation; and when you resolve upon a matter – after the consultation – carry it out relying on Allah alone; indeed Allah loves those who rely on Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
