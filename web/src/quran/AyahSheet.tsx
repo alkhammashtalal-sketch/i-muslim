@@ -9,6 +9,7 @@ import { ExplainBox } from '../trust/ExplainBox'
 import { AnyText, SacredLine } from '../anylang/AnyText'
 import { nativeName } from '../v2/lang/served'
 import { ReviewedBox } from '../trust/ReviewedBox'
+import { TafsirPending } from '../v2/pending/TafsirPending'
 import { getAyah, getKatheer, getKatheerEn, type QfTafsir } from './api'
 import { arabicBlockLang, arabicDigits, ayahOf, displayRef, fmt, numFmt } from './format'
 import { quranPath } from './route'
@@ -564,6 +565,8 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
                   ) : (
                     muyassar && (
                       <div id="muyassar-h">
+                        {/* Add-on 0072-add241 §1: nothing in the reader's language in the tafsir's place yet. */}
+                        {lang !== 'ar' && <TafsirPending id={id} meaning={p?.meaning} text={muyassar.text} />}
                         <TafsirBody key={`${id}-m`} tafsir={muyassar} id="muyassar-text" />
                         {listenTafsir(muyassar)}
                         {sourceOf(muyassar)}

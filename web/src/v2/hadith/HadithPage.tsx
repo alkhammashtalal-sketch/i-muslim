@@ -24,6 +24,8 @@ import { Understand } from './Understand'
 import { getSharhM2, type SharhFile } from './sharh-m2'
 import { sharhShown } from './sharh-m2-model'
 import { SharhM2 } from './SharhM2'
+import { PendingTranslation } from '../pending/PendingTranslation'
+import { hadithStandsIn } from '../pending/pending-model'
 import { splitTranslated, UntranslatedFold } from './Untranslated'
 import './hadith.css'
 import { shareLink } from '../../native/share'
@@ -278,6 +280,11 @@ export function HadithPage({ id }: { id: string }) {
   const benefitsShown = !!quiz && !quizOn && ex.hints.length > 0
   const m2Sharh = sharhShown(content, ex === ar && !!ex.explanation, sharhFile, 'sharh')
   const m2Benefits = sharhShown(content, ex === ar && benefitsShown, sharhFile, 'benefits')
+  // Add-on 0072-add241 §1: where the Arabic stands in (no row of the language, no reviewed «معناه» for the part, once its
+  // file has answered), «الترجمة قيد التنفيذ» above it and «اسأل عن معناه»; never where a translation is shown.
+  const sharhKnown = sharhRes?.key === key
+  const pendingSharh = hadithStandsIn({ content, arabicShown: ex === ar && !!ex.explanation, resolved: sharhKnown, translated: !!m2Sharh })
+  const pendingBenefits = hadithStandsIn({ content, arabicShown: ex === ar && benefitsShown, resolved: sharhKnown, translated: !!m2Benefits })
   const reread = () => {
     setMore(true)
     requestAnimationFrame(() => {
@@ -434,6 +441,7 @@ export function HadithPage({ id }: { id: string }) {
 
         {(ex.explanation || (!quizOn && ex.hints.length > 0) || ar.words.length > 0) && (
           <Part id="hd-sharh" title={s.explanation} source={<SourceLine name={s.sourceName} detail={sourceDetail} label={sourceLabel} onOpen={() => setSheet(true)} />}>
+            {pendingSharh && <PendingTranslation type="hadith-sharh" id={ar.id} text={ex.explanation ?? undefined} />}
             {ex.explanation && (
               <div
                 ref={exRef}
@@ -456,6 +464,7 @@ export function HadithPage({ id }: { id: string }) {
             {benefitsShown && (
               <>
                 <p className="hd-part-sub">{s.benefits}</p>
+                {pendingBenefits && <PendingTranslation type="hadith-benefits" id={ar.id} text={ex.hints.join('\n')} />}
                 <ol className="hd-hints" lang={exLang} dir={RTL.has(exLang) ? 'rtl' : 'ltr'}>
                   {ex.hints.map((h, k) => (
                     <li key={k}>
