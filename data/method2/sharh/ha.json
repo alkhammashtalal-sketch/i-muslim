@@ -5160,7 +5160,7 @@
     "Sanin abin da Allah Ya tanadar wa masu taƙawa yana sauƙaƙa musibun duniya a wurin muminai.",
     "Halaccin kuka a lokacin musiba.",
     "Cewa Aljanna tana da gidajen Aljanna da matsayoyi, kuma shahidai suna a mafi ɗaukakarsu.",
-    "Falalar Harisa ɗan Nu'uman Allah Ya yarda da shi, kuma cewa ya samu Firdausi mafi ɗaukaka.",
+    "Falalar Harisa ɗan Nu'uman Allah Ya yarda da shi, kuma cewa shi «أصاب الفردوس الأعلى».",
     "Aljanna darajoji ce, mafi ɗaukakarsu ita ce Firdausi.",
     "Daga cikin siffofin mai kira zuwa ga addini akwai yin albishir da tausasawa ga wanda musiba ta same shi.",
     "Halaccin kuka a kan mamaci ko da ya kasance wanda aka kashe a fagen yaƙi ne da ake zaton shahada gare shi.",
@@ -5182,7 +5182,7 @@
     "Sanin abin da Allah Ya tanadar wa masu taƙawa yana sauƙaƙa musibun duniya a wurin muminai.",
     "Halaccin kuka a lokacin musiba.",
     "Cewa Aljanna tana da gidajen Aljanna da matsayoyi, kuma shahidai suna a mafi ɗaukakarsu.",
-    "Falalar Harisa ɗan Nu'uman Allah Ya yarda da shi, kuma cewa ya samu Firdausi mafi ɗaukaka.",
+    "Falalar Harisa ɗan Nu'uman Allah Ya yarda da shi, kuma cewa shi «أصاب الفردوس الأعلى».",
     "Aljanna darajoji ce, mafi ɗaukakarsu ita ce Firdausi.",
     "Daga cikin siffofin mai kira zuwa ga addini akwai yin albishir da tausasawa ga wanda musiba ta same shi.",
     "Halaccin kuka a kan mamaci ko da ya kasance wanda aka kashe a fagen yaƙi ne da ake zaton shahada gare shi.",
@@ -5193,13 +5193,13 @@
     "Knowing what Allah has prepared for the God-fearing makes the calamities of this world light for the believers.",
     "The permissibility of weeping at a calamity.",
     "That Paradise has gardens and ranks, and that the martyrs are in the highest of them.",
-    "The merit of Harithah ibn al-Nu'man, may Allah be pleased with him, and that he attained the highest Firdaws.",
+    "The merit of Harithah ibn al-Nu'man, may Allah be pleased with him, and that he «أصاب الفردوس الأعلى».",
     "Paradise is ranks; the highest of them is Firdaws.",
     "Among the qualities of the caller to religion is giving glad tidings and gentleness to one struck by a calamity.",
     "The permissibility of weeping over the dead even if he was killed in battle and martyrdom is thought for him.",
     "If the Muslim sees with the family of the dead a matter that does not contradict the law, he does not object to it, but keeps silent about it."
    ],
-   "backTranslation": "Everyone who goes out in the way of Allah and is killed is a martyr. Knowing what Allah has prepared for the God-fearing makes the calamities of this world light for the believers. The permissibility of weeping at a calamity. That Paradise has gardens and ranks, and that the martyrs are in the highest of them. The merit of Harithah ibn al-Nu'man, may Allah be pleased with him, and that he attained the highest Firdaws. Paradise is ranks; the highest of them is Firdaws. Among the qualities of the caller to religion is giving glad tidings and gentleness to one struck by a calamity. The permissibility of weeping over the dead even if he was killed in battle and martyrdom is thought for him. If the Muslim sees with the family of the dead a matter that does not contradict the law, he does not object to it, but keeps silent about it.",
+   "backTranslation": "Everyone who goes out in the way of Allah and is killed is a martyr. Knowing what Allah has prepared for the God-fearing makes the calamities of this world light for the believers. The permissibility of weeping at a calamity. That Paradise has gardens and ranks, and that the martyrs are in the highest of them. The merit of Harithah ibn al-Nu'man, may Allah be pleased with him, and that he «أصاب الفردوس الأعلى». Paradise is ranks; the highest of them is Firdaws. Among the qualities of the caller to religion is giving glad tidings and gentleness to one struck by a calamity. The permissibility of weeping over the dead even if he was killed in battle and martyrdom is thought for him. If the Muslim sees with the family of the dead a matter that does not contradict the law, he does not object to it, but keeps silent about it.",
    "glossaryTerms": [
     "s.allah",
     "s.dunya",
@@ -5208,7 +5208,15 @@
     "s.muslim",
     "s.ra"
    ],
-   "keptArabic": [],
+   "keptArabic": [
+    "أصاب الفردوس الأعلى"
+   ],
+   "keptMore": [
+    {
+     "ar": "أصاب الفردوس الأعلى",
+     "why": "sentence"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
