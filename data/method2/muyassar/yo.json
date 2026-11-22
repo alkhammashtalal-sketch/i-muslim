@@ -7176,6 +7176,315 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:56",
+   "ar": "فأمَّا الذين كفروا بالمسيح من اليهود أو غَلَوا فيه من النصارى، فأعذبهم عذابًا شديدًا في الدنيا: بالقتل وسلْبِ الأموال وإزالة الملك، وفي الآخرة بالنار، وما لهم مِن ناصر ينصرهم ويدفع عنهم عذاب الله.",
+   "sentences": [
+    "Ní ti àwọn yẹhudi tí wọ́n ṣàì gbàgbọ́ nínú al-Masīh, tàbí àwọn nasọ̄rọ̄ tí wọ́n tayọ ẹnu-ààlà nípa rẹ̀, Èmi yóò jẹ wọ́n níyà líle nílé ayé: pẹ̀lú pípa, gbígba dúkìá àti yíyọ ìjọba kúrò lọ́wọ́ wọn, àti ní Ọjọ́ Ìkẹ́yìn pẹ̀lú Iná; kò sì sí olùrànlọ́wọ́ kan fún wọn tí yóò ràn wọ́n lọ́wọ́, tí yóò sì dá ìyà Allāhu padà kúrò lọ́dọ̀ wọn."
+   ],
+   "text": "Ní ti àwọn yẹhudi tí wọ́n ṣàì gbàgbọ́ nínú al-Masīh, tàbí àwọn nasọ̄rọ̄ tí wọ́n tayọ ẹnu-ààlà nípa rẹ̀, Èmi yóò jẹ wọ́n níyà líle nílé ayé: pẹ̀lú pípa, gbígba dúkìá àti yíyọ ìjọba kúrò lọ́wọ́ wọn, àti ní Ọjọ́ Ìkẹ́yìn pẹ̀lú Iná; kò sì sí olùrànlọ́wọ́ kan fún wọn tí yóò ràn wọ́n lọ́wọ́, tí yóò sì dá ìyà Allāhu padà kúrò lọ́dọ̀ wọn.",
+   "backSentences": [
+    "As for those of the Jews who disbelieved in the Messiah, or of the Christians who went beyond bounds about him, I will punish them with a severe punishment in this world: by killing, the seizing of wealth and the removal of rule from them, and in the Hereafter with the Fire; and there is no helper for them who will help them and turn the punishment of Allah away from them."
+   ],
+   "backTranslation": "As for those of the Jews who disbelieved in the Messiah, or of the Christians who went beyond bounds about him, I will punish them with a severe punishment in this world: by killing, the seizing of wealth and the removal of rule from them, and in the Hereafter with the Fire; and there is no helper for them who will help them and turn the punishment of Allah away from them.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:57",
+   "ar": "وأما الذين آمنوا بالله ورسله وعملوا الأعمال الصالحة، فيعطيهم الله ثواب أعمالهم كاملا غير منقوص. والله لا يحب الظالمين بالشرك والكفر.",
+   "sentences": [
+    "Ní ti àwọn tí wọ́n gba Allāhu àti àwọn Òjíṣẹ́ Rẹ̀ gbọ́, tí wọ́n sì ṣe àwọn iṣẹ́ rere, Allāhu yóò fún wọn ní ẹ̀san àwọn iṣẹ́ wọn ní pípé láìdín kù.",
+    "Allāhu kò sì nífẹ̀ẹ́ àwọn tí ń ṣàbòsí pẹ̀lú ẹbọ ṣíṣe àti àìgbàgbọ́."
+   ],
+   "text": "Ní ti àwọn tí wọ́n gba Allāhu àti àwọn Òjíṣẹ́ Rẹ̀ gbọ́, tí wọ́n sì ṣe àwọn iṣẹ́ rere, Allāhu yóò fún wọn ní ẹ̀san àwọn iṣẹ́ wọn ní pípé láìdín kù. Allāhu kò sì nífẹ̀ẹ́ àwọn tí ń ṣàbòsí pẹ̀lú ẹbọ ṣíṣe àti àìgbàgbọ́.",
+   "backSentences": [
+    "As for those who believed in Allah and His Messengers and did righteous deeds, Allah will give them the reward of their deeds complete, undiminished.",
+    "And Allah does not love those who do wrong by associating partners and disbelief."
+   ],
+   "backTranslation": "As for those who believed in Allah and His Messengers and did righteous deeds, Allah will give them the reward of their deeds complete, undiminished. And Allah does not love those who do wrong by associating partners and disbelief.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:58",
+   "ar": "ذلك الذي نقصُّه عليك في شأن عيسى، من الدلائل الواضحة على صحة رسالتك، وصحة القرآن الحكيم الذي يفصل بين الحق والباطل، فلا شك فيه ولا امتراء.",
+   "sentences": [
+    "Ìyẹn tí À ń sọ ìtàn rẹ̀ fún ọ nípa ọ̀rọ̀ ‘Īsā wà lára àwọn ẹ̀rí tí ó hàn kedere lórí òdodo iṣẹ́ jíjẹ́ rẹ, àti òdodo al-Ƙur’ān ọlọ́gbọ́n tí ó ń ya òdodo sọ́tọ̀ kúrò lára irọ́; kò sí iyèméjì kankan nínú rẹ̀, kò sì sí àríyànjiyàn."
+   ],
+   "text": "Ìyẹn tí À ń sọ ìtàn rẹ̀ fún ọ nípa ọ̀rọ̀ ‘Īsā wà lára àwọn ẹ̀rí tí ó hàn kedere lórí òdodo iṣẹ́ jíjẹ́ rẹ, àti òdodo al-Ƙur’ān ọlọ́gbọ́n tí ó ń ya òdodo sọ́tọ̀ kúrò lára irọ́; kò sí iyèméjì kankan nínú rẹ̀, kò sì sí àríyànjiyàn.",
+   "backSentences": [
+    "That which We relate to you about the matter of 'Isa is among the clear proofs of the truth of your message, and of the truth of the wise Quran which separates truth from falsehood; there is no doubt at all in it, and no dispute."
+   ],
+   "backTranslation": "That which We relate to you about the matter of 'Isa is among the clear proofs of the truth of your message, and of the truth of the wise Quran which separates truth from falsehood; there is no doubt at all in it, and no dispute.",
+   "glossaryTerms": [
+    "m.isa",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:60",
+   "ar": "الحق الذي لا شك فيه في أمر عيسى هو الذي جاءك -أيها الرسول- من ربك، فدل على يقينك، وعلى ما أنت عليه من ترك الافتراء، ولا تكن من الشاكِّين، وفي هذا تثبيت وطمأنة لرسول الله صلى الله عليه وسلم.",
+   "sentences": [
+    "Òdodo tí kò sí iyèméjì nínú rẹ̀ nípa ọ̀rọ̀ ‘Īsā ni èyí tí ó dé bá ọ – ìwọ Òjíṣẹ́ – láti ọ̀dọ̀ Olúwa rẹ, ó tọ́ka sí ìdánilójú rẹ àti ohun tí o wà lórí rẹ̀ ní ti fífi irọ́-dídá sílẹ̀; nítorí náà má ṣe jẹ́ ọ̀kan nínú àwọn tí ń ṣiyèméjì; nínú èyí ni ìfẹsẹ̀múlẹ̀ àti ìfọ̀kànbalẹ̀ wà fún Òjíṣẹ́ Allāhu ﷺ."
+   ],
+   "text": "Òdodo tí kò sí iyèméjì nínú rẹ̀ nípa ọ̀rọ̀ ‘Īsā ni èyí tí ó dé bá ọ – ìwọ Òjíṣẹ́ – láti ọ̀dọ̀ Olúwa rẹ, ó tọ́ka sí ìdánilójú rẹ àti ohun tí o wà lórí rẹ̀ ní ti fífi irọ́-dídá sílẹ̀; nítorí náà má ṣe jẹ́ ọ̀kan nínú àwọn tí ń ṣiyèméjì; nínú èyí ni ìfẹsẹ̀múlẹ̀ àti ìfọ̀kànbalẹ̀ wà fún Òjíṣẹ́ Allāhu ﷺ.",
+   "backSentences": [
+    "The truth in which there is no doubt about the matter of 'Isa is what has come to you – O Messenger – from your Lord; it shows your certainty and what you are upon of leaving off fabrication; so do not be one of those who doubt; in this is strengthening and reassurance for the Messenger of Allah ﷺ."
+   ],
+   "backTranslation": "The truth in which there is no doubt about the matter of 'Isa is what has come to you – O Messenger – from your Lord; it shows your certainty and what you are upon of leaving off fabrication; so do not be one of those who doubt; in this is strengthening and reassurance for the Messenger of Allah ﷺ.",
+   "glossaryTerms": [
+    "m.isa",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:62",
+   "ar": "إن هذا الذي أنبأتك به من أمر عيسى لهو النبأ الحق الذي لا شك فيه، وما من معبود يستحق العبادة إلا الله وحده، وإن الله لهو العزيز في ملكه، الحكيم في تدبيره وفعله.",
+   "sentences": [
+    "Dájúdájú èyí tí A fún ọ ní ìró rẹ̀ nípa ọ̀rọ̀ ‘Īsā, òun ni ìró òdodo tí kò sí iyèméjì nínú rẹ̀; “Àti pé kò sí ọlọ́hun kan tí a gbọ́dọ̀ jọ́sìn fún ní ọ̀nà òdodo àyàfi Allāhu. Dájúdájú Allāhu, Òun ni Alágbára, Ọlọ́gbọ́n” [Āl ‘Imrān 3:62, ìtumọ̀ al-Ƙur’ān ti Mikail] – Allāhu nìkan ló lẹ́tọ̀ọ́ sí ìjọ́sìn; Alágbára nínú ìjọba Rẹ̀, Ọlọ́gbọ́n nínú ìṣètò àti ìṣe Rẹ̀ –."
+   ],
+   "text": "Dájúdájú èyí tí A fún ọ ní ìró rẹ̀ nípa ọ̀rọ̀ ‘Īsā, òun ni ìró òdodo tí kò sí iyèméjì nínú rẹ̀; “Àti pé kò sí ọlọ́hun kan tí a gbọ́dọ̀ jọ́sìn fún ní ọ̀nà òdodo àyàfi Allāhu. Dájúdájú Allāhu, Òun ni Alágbára, Ọlọ́gbọ́n” [Āl ‘Imrān 3:62, ìtumọ̀ al-Ƙur’ān ti Mikail] – Allāhu nìkan ló lẹ́tọ̀ọ́ sí ìjọ́sìn; Alágbára nínú ìjọba Rẹ̀, Ọlọ́gbọ́n nínú ìṣètò àti ìṣe Rẹ̀ –.",
+   "backSentences": [
+    "Indeed this, of which We have informed you about the matter of 'Isa, is the true news in which there is no doubt; \"Also, no god exists who must rightly be worshipped but Allah. Truly Allah, He alone is the Mighty, the Wise\" [3:62, translation of the meanings by Mikail] – Allah alone deserves worship; Mighty in His dominion, Wise in His governing and His doing –."
+   ],
+   "backTranslation": "Indeed this, of which We have informed you about the matter of 'Isa, is the true news in which there is no doubt; \"Also, no god exists who must rightly be worshipped but Allah. Truly Allah, He alone is the Mighty, the Wise\" [3:62, translation of the meanings by Mikail] – Allah alone deserves worship; Mighty in His dominion, Wise in His governing and His doing –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.isa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:62",
+     "sura": 3,
+     "aya": 62,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Àti pé kò sí ọlọ́hun kan tí a gbọ́dọ̀ jọ́sìn fún ní ọ̀nà òdodo àyàfi Allāhu. Dájúdájú Allāhu, Òun ni Alágbára, Ọlọ́gbọ́n",
+     "ar": "وَمَا مِنْ إِلَٰهٍ إِلَّا اللَّهُ ۚ وَإِنَّ اللَّهَ لَهُوَ الْعَزِيزُ الْحَكِيمُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:63",
+   "ar": "فإن أعرضوا عن تصديقك واتباعك فهم المفسدون، والله عليم بهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Tí wọ́n bá gbúnrí kúrò níbi gbígbà ọ́ gbọ́ àti títẹ̀lé ọ, àwọn ni òbìlẹ̀jẹ́, Allāhu sì mọ̀ wọ́n, Ó sì máa san wọ́n lẹ́san lórí ìyẹn."
+   ],
+   "text": "Tí wọ́n bá gbúnrí kúrò níbi gbígbà ọ́ gbọ́ àti títẹ̀lé ọ, àwọn ni òbìlẹ̀jẹ́, Allāhu sì mọ̀ wọ́n, Ó sì máa san wọ́n lẹ́san lórí ìyẹn.",
+   "backSentences": [
+    "If they turn away from believing you and following you, they are the corrupters, and Allah knows them, and He will recompense them for that."
+   ],
+   "backTranslation": "If they turn away from believing you and following you, they are the corrupters, and Allah knows them, and He will recompense them for that.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:65",
+   "ar": "يا أصحاب الكتب المنزلة من اليهود والنصارى، كيف يجادل كل منكم في أن إبراهيم عليه السلام كان على ملَّته، وما أُنزلت التوراة والإنجيل إلا من بعده؟ أفلا تفقهون خطأ قولكم: إن إبراهيم كان يهودياً أو نصرانياً، وقد علمتم أن اليهودية والنصرانية حدثت بعد وفاته بحين؟",
+   "sentences": [
+    "Ẹ̀yin tí ẹ ní àwọn tírà tí a sọ̀kalẹ̀, nínú àwọn yẹhudi àti àwọn nasọ̄rọ̄, báwo ni ẹnì kọ̀ọ̀kan nínú yín ṣe ń jiyàn pé ’Ibrọ̄hīm kí ìkẹ́ Ọlọ́hun máa bá a wà lórí ẹ̀sìn tirẹ̀, “A kò sì sọ at-Taorāh àti al-’Injīl kalẹ̀ bí kò ṣe lẹ́yìn rẹ̀” [Āl ‘Imrān 3:65, ìtumọ̀ al-Ƙur’ān ti Mikail]?",
+    "Ṣé ẹ kò mọ àṣìṣe ọ̀rọ̀ yín pé: ’Ibrọ̄hīm jẹ́ yẹhudi tàbí nasọ̄rọ̄, nígbà tí ẹ ti mọ̀ pé ẹ̀sìn yẹhudi àti ẹ̀sìn nasọ̄rọ̄ ṣẹlẹ̀ ní ìgbà pípẹ́ lẹ́yìn ikú rẹ̀?"
+   ],
+   "text": "Ẹ̀yin tí ẹ ní àwọn tírà tí a sọ̀kalẹ̀, nínú àwọn yẹhudi àti àwọn nasọ̄rọ̄, báwo ni ẹnì kọ̀ọ̀kan nínú yín ṣe ń jiyàn pé ’Ibrọ̄hīm kí ìkẹ́ Ọlọ́hun máa bá a wà lórí ẹ̀sìn tirẹ̀, “A kò sì sọ at-Taorāh àti al-’Injīl kalẹ̀ bí kò ṣe lẹ́yìn rẹ̀” [Āl ‘Imrān 3:65, ìtumọ̀ al-Ƙur’ān ti Mikail]? Ṣé ẹ kò mọ àṣìṣe ọ̀rọ̀ yín pé: ’Ibrọ̄hīm jẹ́ yẹhudi tàbí nasọ̄rọ̄, nígbà tí ẹ ti mọ̀ pé ẹ̀sìn yẹhudi àti ẹ̀sìn nasọ̄rọ̄ ṣẹlẹ̀ ní ìgbà pípẹ́ lẹ́yìn ikú rẹ̀?",
+   "backSentences": [
+    "You who have the revealed books, of the Jews and the Christians, how does each of you argue that Ibrahim, peace be upon him, was upon his own religion, \"And We sent down Taurah and Injil only after him\" [3:65, translation of the meanings by Mikail]?",
+    "Do you not understand the error of your saying: Ibrahim was a Jew or a Christian, when you know that Judaism and Christianity arose a long time after his death?"
+   ],
+   "backTranslation": "You who have the revealed books, of the Jews and the Christians, how does each of you argue that Ibrahim, peace be upon him, was upon his own religion, \"And We sent down Taurah and Injil only after him\" [3:65, translation of the meanings by Mikail]? Do you not understand the error of your saying: Ibrahim was a Jew or a Christian, when you know that Judaism and Christianity arose a long time after his death?",
+   "glossaryTerms": [
+    "m.as",
+    "m.ibrahim"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:65",
+     "sura": 3,
+     "aya": 65,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "A kò sì sọ at-Taorāh àti al-’Injīl kalẹ̀ bí kò ṣe lẹ́yìn rẹ̀",
+     "ar": "وَمَا أُنزِلَتِ التَّوْرَاةُ وَالْإِنجِيلُ إِلَّا مِن بَعْدِهِ",
+     "edge": "أَفَلَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:67",
+   "ar": "ما كان إبراهيم يهودياً ولا نصرانياً، فلم تكن اليهودية ولا النصرانية إلا من بعده، ولكن كان متبعًا لأمر الله وطاعته، مستسلمًا لربه، وما كان من المشركين.",
+   "sentences": [
+    "“(Ànábì) ’Ibrọ̄hīm kì í ṣe yẹhudi, kì í ṣe nasọ̄rọ̄” [Āl ‘Imrān 3:67, ìtumọ̀ al-Ƙur’ān ti Mikail] – ’Ibrọ̄hīm wà ṣáájú; ẹ̀sìn yẹhudi àti ẹ̀sìn nasọ̄rọ̄ kò sí àyàfi lẹ́yìn rẹ̀ –, ṣùgbọ́n ó jẹ́ ẹni tí ń tẹ̀lé àṣẹ Allāhu àti ìtẹ̀lé Rẹ̀, ẹni tí ó jọ̀wọ́ ara rẹ̀ fún Olúwa rẹ̀, kò sì jẹ́ ọ̀kan nínú àwọn ọ̀ṣẹbọ."
+   ],
+   "text": "“(Ànábì) ’Ibrọ̄hīm kì í ṣe yẹhudi, kì í ṣe nasọ̄rọ̄” [Āl ‘Imrān 3:67, ìtumọ̀ al-Ƙur’ān ti Mikail] – ’Ibrọ̄hīm wà ṣáájú; ẹ̀sìn yẹhudi àti ẹ̀sìn nasọ̄rọ̄ kò sí àyàfi lẹ́yìn rẹ̀ –, ṣùgbọ́n ó jẹ́ ẹni tí ń tẹ̀lé àṣẹ Allāhu àti ìtẹ̀lé Rẹ̀, ẹni tí ó jọ̀wọ́ ara rẹ̀ fún Olúwa rẹ̀, kò sì jẹ́ ọ̀kan nínú àwọn ọ̀ṣẹbọ.",
+   "backSentences": [
+    "\"(Prophet) Ibrahim is not a Jew, he is not a Christian\" [3:67, translation of the meanings by Mikail] – Ibrahim came before; Judaism and Christianity were only after him –, but he was one who followed the command of Allah and obedience to Him, one who submitted himself to his Lord, and he was not one of the polytheists."
+   ],
+   "backTranslation": "\"(Prophet) Ibrahim is not a Jew, he is not a Christian\" [3:67, translation of the meanings by Mikail] – Ibrahim came before; Judaism and Christianity were only after him –, but he was one who followed the command of Allah and obedience to Him, one who submitted himself to his Lord, and he was not one of the polytheists.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.mushrikun",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:67",
+     "sura": 3,
+     "aya": 67,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "(Ànábì) ’Ibrọ̄hīm kì í ṣe yẹhudi, kì í ṣe nasọ̄rọ̄",
+     "ar": "مَا كَانَ إِبْرَاهِيمُ يَهُودِيًّا وَلَا نَصْرَانِيًّا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:68",
+   "ar": "إنَّ أحق الناس بإبراهيم وأخصهم به، الذين آمنوا به وصدقوا برسالته واتبعوه على دينه، وهذا النبي محمد صلى الله عليه وسلم والذين آمنوا به. والله وليُّ المؤمنين به المتبعين شرعه.",
+   "sentences": [
+    "Dájúdájú àwọn ènìyàn tí wọ́n lẹ́tọ̀ọ́ jùlọ sí ’Ibrọ̄hīm, tí wọ́n sì súnmọ́ ọn jùlọ, ni àwọn tí wọ́n gbà á gbọ́, tí wọ́n gba iṣẹ́ rẹ̀ gbọ́, tí wọ́n sì tẹ̀lé e lórí ẹ̀sìn rẹ̀, àti Ànábì yìí Muhammad ﷺ àti àwọn tí wọ́n gbà á gbọ́.",
+    "Allāhu ni Olùfẹ́ àti Olùrànlọ́wọ́ àwọn onígbàgbọ́ òdodo tí wọ́n gbà Á gbọ́, tí wọ́n ń tẹ̀lé òfin Rẹ̀."
+   ],
+   "text": "Dájúdájú àwọn ènìyàn tí wọ́n lẹ́tọ̀ọ́ jùlọ sí ’Ibrọ̄hīm, tí wọ́n sì súnmọ́ ọn jùlọ, ni àwọn tí wọ́n gbà á gbọ́, tí wọ́n gba iṣẹ́ rẹ̀ gbọ́, tí wọ́n sì tẹ̀lé e lórí ẹ̀sìn rẹ̀, àti Ànábì yìí Muhammad ﷺ àti àwọn tí wọ́n gbà á gbọ́. Allāhu ni Olùfẹ́ àti Olùrànlọ́wọ́ àwọn onígbàgbọ́ òdodo tí wọ́n gbà Á gbọ́, tí wọ́n ń tẹ̀lé òfin Rẹ̀.",
+   "backSentences": [
+    "Indeed the people most entitled to Ibrahim, and closest to him, are those who believed in him, believed in his message and followed him in his religion, and this Prophet Muhammad ﷺ and those who believed in him.",
+    "Allah is the Friend and Helper of the believers who believe in Him and follow His law."
+   ],
+   "backTranslation": "Indeed the people most entitled to Ibrahim, and closest to him, are those who believed in him, believed in his message and followed him in his religion, and this Prophet Muhammad ﷺ and those who believed in him. Allah is the Friend and Helper of the believers who believe in Him and follow His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.muminun",
+    "m.nabi",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:69",
+   "ar": "تمنَّت جماعة من اليهود والنصارى لو يضلونكم - أيها المسلمون - عن الإسلام، وما يضلون إلا أنفسهم وأتباعهم، وما يدرون ذلك ولا يعلمونه.",
+   "sentences": [
+    "Ìjọ kan nínú àwọn yẹhudi àti àwọn nasọ̄rọ̄ “fẹ́ láti ṣì yín lọ́nà. Wọn kò lè ṣi ẹnikẹ́ni lọ́nà àfi ara wọn, wọn kò sì fura” [Āl ‘Imrān 3:69, ìtumọ̀ al-Ƙur’ān ti Mikail] – ẹ̀yin mùsùlùmí, wọ́n fẹ́ ṣì yín lọ́nà kúrò nínú Islām; wọn kò ṣì ẹnì kan lọ́nà bí kò ṣe ara wọn àti àwọn tí ń tẹ̀lé wọn, wọn kò sì mọ ìyẹn –."
+   ],
+   "text": "Ìjọ kan nínú àwọn yẹhudi àti àwọn nasọ̄rọ̄ “fẹ́ láti ṣì yín lọ́nà. Wọn kò lè ṣi ẹnikẹ́ni lọ́nà àfi ara wọn, wọn kò sì fura” [Āl ‘Imrān 3:69, ìtumọ̀ al-Ƙur’ān ti Mikail] – ẹ̀yin mùsùlùmí, wọ́n fẹ́ ṣì yín lọ́nà kúrò nínú Islām; wọn kò ṣì ẹnì kan lọ́nà bí kò ṣe ara wọn àti àwọn tí ń tẹ̀lé wọn, wọn kò sì mọ ìyẹn –.",
+   "backSentences": [
+    "A group of the Jews and the Christians \"want to lead you astray. They cannot lead anyone astray but themselves, and they do not notice\" [3:69, translation of the meanings by Mikail] – O Muslims, they wish to lead you astray from Islam; they lead no one astray but themselves and those who follow them, and they do not know that –."
+   ],
+   "backTranslation": "A group of the Jews and the Christians \"want to lead you astray. They cannot lead anyone astray but themselves, and they do not notice\" [3:69, translation of the meanings by Mikail] – O Muslims, they wish to lead you astray from Islam; they lead no one astray but themselves and those who follow them, and they do not know that –.",
+   "glossaryTerms": [
+    "m.islam"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:69",
+     "sura": 3,
+     "aya": 69,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "fẹ́ láti ṣì yín lọ́nà. Wọn kò lè ṣi ẹnikẹ́ni lọ́nà àfi ara wọn, wọn kò sì fura",
+     "ar": "لَوْ يُضِلُّونَكُمْ وَمَا يُضِلُّونَ إِلَّا أَنفُسَهُمْ وَمَا يَشْعُرُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:70",
+   "ar": "يا أهل التوراة والإنجيل لم تجحدون آيات الله التي أنزلها على رسله في كتبكم، وفيها أن محمدًا صلى الله عليه وسلم هو الرسول المنتظر، وأن ما جاءكم به هو الحق، وأنتم تشهدون بذلك؟ ولكنكم تنكرونه.",
+   "sentences": [
+    "Ẹ̀yin ará at-Taorāh àti al-’Injīl, nítorí kí ni ẹ fi ń tako àwọn āyah Allāhu tí Ó sọ̀kalẹ̀ fún àwọn Òjíṣẹ́ Rẹ̀ nínú àwọn tírà yín, tí ó wà nínú wọn pé Muhammad ﷺ ni Òjíṣẹ́ tí a ń retí, àti pé ohun tí ó mú wá fún yín ni òdodo, nígbà tí ẹ̀yin ń jẹ́rìí sí ìyẹn?",
+    "Ṣùgbọ́n ẹ̀yin ń takò ó."
+   ],
+   "text": "Ẹ̀yin ará at-Taorāh àti al-’Injīl, nítorí kí ni ẹ fi ń tako àwọn āyah Allāhu tí Ó sọ̀kalẹ̀ fún àwọn Òjíṣẹ́ Rẹ̀ nínú àwọn tírà yín, tí ó wà nínú wọn pé Muhammad ﷺ ni Òjíṣẹ́ tí a ń retí, àti pé ohun tí ó mú wá fún yín ni òdodo, nígbà tí ẹ̀yin ń jẹ́rìí sí ìyẹn? Ṣùgbọ́n ẹ̀yin ń takò ó.",
+   "backSentences": [
+    "O people of the Torah and the Gospel, why do you deny the verses of Allah which He sent down to His Messengers in your books, in which it is that Muhammad ﷺ is the awaited Messenger, and that what he has brought you is the truth, while you bear witness to that?",
+    "But you deny it."
+   ],
+   "backTranslation": "O people of the Torah and the Gospel, why do you deny the verses of Allah which He sent down to His Messengers in your books, in which it is that Muhammad ﷺ is the awaited Messenger, and that what he has brought you is the truth, while you bear witness to that? But you deny it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:71",
+   "ar": "يا أهل التوراة والإنجيل لِمَ تخلطون الحق في كتبكم بما حرفتموه وكتبتموه من الباطل بأيديكم، وتُخْفون ما فيهما من صفة محمد صلى الله عليه وسلم، وأن دينه هو الحق، وأنتم تعلمون ذلك؟",
+   "sentences": [
+    "Ẹ̀yin ará at-Taorāh àti al-’Injīl, nítorí kí ni ẹ fi ń da òdodo inú àwọn tírà yín pọ̀ mọ́ irọ́ tí ẹ yí padà, tí ẹ sì fi ọwọ́ ara yín kọ, tí ẹ sì ń fi ìròyìn Muhammad ﷺ tí ó wà nínú méjèèjì pamọ́, àti pé ẹ̀sìn rẹ̀ ni òdodo, nígbà tí ẹ mọ ìyẹn?"
+   ],
+   "text": "Ẹ̀yin ará at-Taorāh àti al-’Injīl, nítorí kí ni ẹ fi ń da òdodo inú àwọn tírà yín pọ̀ mọ́ irọ́ tí ẹ yí padà, tí ẹ sì fi ọwọ́ ara yín kọ, tí ẹ sì ń fi ìròyìn Muhammad ﷺ tí ó wà nínú méjèèjì pamọ́, àti pé ẹ̀sìn rẹ̀ ni òdodo, nígbà tí ẹ mọ ìyẹn?",
+   "backSentences": [
+    "O people of the Torah and the Gospel, why do you mix the truth in your books with the falsehood you have altered and written with your own hands, and hide the description of Muhammad ﷺ that is in the two of them, and that his religion is the truth, while you know that?"
+   ],
+   "backTranslation": "O people of the Torah and the Gospel, why do you mix the truth in your books with the falsehood you have altered and written with your own hands, and hide the description of Muhammad ﷺ that is in the two of them, and that his religion is the truth, while you know that?",
+   "glossaryTerms": [
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
