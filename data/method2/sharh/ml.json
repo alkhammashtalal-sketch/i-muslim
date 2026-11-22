@@ -10406,6 +10406,254 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3594:sharh",
+   "hadith": "3594",
+   "field": "sharh",
+   "ar": "حكى نبيُّنا صلى الله عليه وسلم عن نبيٍّ من الأنبياء: أن قومه ضربوه؛ فجعل يمسح الدم عن وجهه، وهو يدعو لهم بالمغفرة، وهذا غاية ما يكون من الصبر والحلم، ولم يقتصر على الدعاء لهم بل واعتذر عنهم من باب الإشفاق عليهم؛ لجهلهم بحقائق الأمور.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3594",
+   "sentences": [
+    "നമ്മുടെ നബി ﷺ പ്രവാചകന്മാരിൽ ഒരു പ്രവാചകനെക്കുറിച്ച് വിവരിച്ചു: അദ്ദേഹത്തിന്റെ ജനത അദ്ദേഹത്തെ അടിച്ചു;",
+    "അപ്പോൾ അദ്ദേഹം «يمسح الدم عن وجهه» തുടങ്ങി, അവർക്ക് പാപമോചനത്തിനായി പ്രാർത്ഥിച്ചുകൊണ്ടിരിക്കെ; ഇത് ക്ഷമയുടെയും സഹനത്തിന്റെയും അങ്ങേയറ്റമാണ്; അവർക്കുവേണ്ടിയുള്ള പ്രാർത്ഥനയിൽ മാത്രം അദ്ദേഹം ഒതുങ്ങിയില്ല, മറിച്ച് അവരോടുള്ള കനിവ് കാരണം അവർക്കുവേണ്ടി ഒഴികഴിവും പറഞ്ഞു;",
+    "കാര്യങ്ങളുടെ യാഥാർത്ഥ്യങ്ങളെക്കുറിച്ചുള്ള അവരുടെ അജ്ഞത കാരണം."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "നമ്മുടെ നബി ﷺ പ്രവാചകന്മാരിൽ ഒരു പ്രവാചകനെക്കുറിച്ച് വിവരിച്ചു: അദ്ദേഹത്തിന്റെ ജനത അദ്ദേഹത്തെ അടിച്ചു; അപ്പോൾ അദ്ദേഹം «يمسح الدم عن وجهه» തുടങ്ങി, അവർക്ക് പാപമോചനത്തിനായി പ്രാർത്ഥിച്ചുകൊണ്ടിരിക്കെ; ഇത് ക്ഷമയുടെയും സഹനത്തിന്റെയും അങ്ങേയറ്റമാണ്; അവർക്കുവേണ്ടിയുള്ള പ്രാർത്ഥനയിൽ മാത്രം അദ്ദേഹം ഒതുങ്ങിയില്ല, മറിച്ച് അവരോടുള്ള കനിവ് കാരണം അവർക്കുവേണ്ടി ഒഴികഴിവും പറഞ്ഞു; കാര്യങ്ങളുടെ യാഥാർത്ഥ്യങ്ങളെക്കുറിച്ചുള്ള അവരുടെ അജ്ഞത കാരണം.",
+   "backSentences": [
+    "Our Prophet, peace and blessings of Allah be upon him, told of one of the prophets: that his people struck him;",
+    "so he began «يمسح الدم عن وجهه» while supplicating for forgiveness for them; and this is the utmost of patience and forbearance; and he did not stop at supplicating for them but also excused them, out of compassion for them;",
+    "because of their ignorance of the realities of things."
+   ],
+   "backTranslation": "Our Prophet, peace and blessings of Allah be upon him, told of one of the prophets: that his people struck him; so he began «يمسح الدم عن وجهه» while supplicating for forgiveness for them; and this is the utmost of patience and forbearance; and he did not stop at supplicating for them but also excused them, out of compassion for them; because of their ignorance of the realities of things.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "يمسح الدم عن وجهه"
+   ],
+   "keptMore": [
+    {
+     "ar": "يمسح الدم عن وجهه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3594:benefits",
+   "hadith": "3594",
+   "field": "benefits",
+   "ar": [
+    "أن المحُدِّث أو المُخبِر يُخبر بما يؤيد ضبطه للخبَر والحديث \"كأني أنظر..\".",
+    "التأسي بأخلاق النبي -صلى الله عليه وسلم- في تحمل الأذى؛ فقد شج وجهه وسال دمه يوم أحد، ولم يزد على أن قال: \"اللهم اغفر لقومي؛ فإنهم لا يعلمون\".",
+    "صبر الأنبياء، وتحملهم الأذى في سبيل تبليغ دعوتهم للناس.",
+    "من أخلاق الأنبياء: مقابلة الجهل بالغفران والمسامحة.",
+    "فضل الصبر على الأذى.",
+    "عدم معاملة الجاهلين بمثل أعمالهم، ولا بالدعاء عليهم، بل بطلب الهداية لهم والحرص عليهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3594",
+   "sentences": [
+    "വിവരണം നൽകുന്നയാൾ വാർത്തയും ഹദീസും താൻ കൃത്യമായി ഓർക്കുന്നുവെന്ന് ബലപ്പെടുത്തുന്ന കാര്യം പറയുന്നു: «كأني أنظر».",
+    "ഉപദ്രവം സഹിക്കുന്നതിൽ നബി ﷺ യുടെ സ്വഭാവം മാതൃകയാക്കൽ;",
+    "ഉഹുദ് ദിനത്തിൽ അവിടുത്തെ മുഖം മുറിവേൽക്കുകയും രക്തം ഒഴുകുകയും ചെയ്തു; എന്നിട്ടും «اللهم اغفر لقومي» എന്ന് പറഞ്ഞതിൽ കൂടുതലൊന്നും അവിടുന്ന് ചെയ്തില്ല;",
+    "«فإنهم لا يعلمون».",
+    "പ്രവാചകന്മാരുടെ ക്ഷമയും, ജനങ്ങൾക്ക് തങ്ങളുടെ പ്രബോധനം എത്തിക്കുന്ന മാർഗത്തിൽ അവർ ഉപദ്രവം സഹിച്ചതും.",
+    "പ്രവാചകന്മാരുടെ സ്വഭാവത്തിൽ പെട്ടതാണ്: അജ്ഞതയെ പാപമോചനം കൊണ്ടും വിട്ടുവീഴ്ച കൊണ്ടും നേരിടൽ.",
+    "ഉപദ്രവത്തിൽ ക്ഷമിക്കുന്നതിന്റെ ശ്രേഷ്ഠത.",
+    "അജ്ഞരോട് അവരുടെ പ്രവൃത്തികൾക്ക് സമാനമായോ അവർക്കെതിരെയുള്ള പ്രാർത്ഥന കൊണ്ടോ പെരുമാറാതിരിക്കൽ; മറിച്ച് അവർക്ക് സന്മാർഗം തേടുകയും അവരുടെ കാര്യത്തിൽ താൽപര്യം കാണിക്കുകയും ചെയ്യൽ."
+   ],
+   "breaks": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "വിവരണം നൽകുന്നയാൾ വാർത്തയും ഹദീസും താൻ കൃത്യമായി ഓർക്കുന്നുവെന്ന് ബലപ്പെടുത്തുന്ന കാര്യം പറയുന്നു: «كأني أنظر».",
+    "ഉപദ്രവം സഹിക്കുന്നതിൽ നബി ﷺ യുടെ സ്വഭാവം മാതൃകയാക്കൽ; ഉഹുദ് ദിനത്തിൽ അവിടുത്തെ മുഖം മുറിവേൽക്കുകയും രക്തം ഒഴുകുകയും ചെയ്തു; എന്നിട്ടും «اللهم اغفر لقومي» എന്ന് പറഞ്ഞതിൽ കൂടുതലൊന്നും അവിടുന്ന് ചെയ്തില്ല; «فإنهم لا يعلمون».",
+    "പ്രവാചകന്മാരുടെ ക്ഷമയും, ജനങ്ങൾക്ക് തങ്ങളുടെ പ്രബോധനം എത്തിക്കുന്ന മാർഗത്തിൽ അവർ ഉപദ്രവം സഹിച്ചതും.",
+    "പ്രവാചകന്മാരുടെ സ്വഭാവത്തിൽ പെട്ടതാണ്: അജ്ഞതയെ പാപമോചനം കൊണ്ടും വിട്ടുവീഴ്ച കൊണ്ടും നേരിടൽ.",
+    "ഉപദ്രവത്തിൽ ക്ഷമിക്കുന്നതിന്റെ ശ്രേഷ്ഠത.",
+    "അജ്ഞരോട് അവരുടെ പ്രവൃത്തികൾക്ക് സമാനമായോ അവർക്കെതിരെയുള്ള പ്രാർത്ഥന കൊണ്ടോ പെരുമാറാതിരിക്കൽ; മറിച്ച് അവർക്ക് സന്മാർഗം തേടുകയും അവരുടെ കാര്യത്തിൽ താൽപര്യം കാണിക്കുകയും ചെയ്യൽ."
+   ],
+   "backSentences": [
+    "The narrator or reporter tells what supports his precise retention of the report and the hadith: «كأني أنظر».",
+    "Following the example of the character of the Prophet, peace and blessings of Allah be upon him, in bearing harm;",
+    "for his face was wounded and his blood flowed on the day of Uhud, and he did no more than say: «اللهم اغفر لقومي»;",
+    "«فإنهم لا يعلمون».",
+    "The patience of the prophets and their bearing harm in the way of conveying their call to people.",
+    "Of the character of the prophets: meeting ignorance with forgiveness and pardon.",
+    "The merit of patience with harm.",
+    "Not treating the ignorant like their deeds, nor by supplicating against them, but by asking guidance for them and caring for them."
+   ],
+   "backTranslation": "The narrator or reporter tells what supports his precise retention of the report and the hadith: «كأني أنظر». Following the example of the character of the Prophet, peace and blessings of Allah be upon him, in bearing harm; for his face was wounded and his blood flowed on the day of Uhud, and he did no more than say: «اللهم اغفر لقومي»; «فإنهم لا يعلمون». The patience of the prophets and their bearing harm in the way of conveying their call to people. Of the character of the prophets: meeting ignorance with forgiveness and pardon. The merit of patience with harm. Not treating the ignorant like their deeds, nor by supplicating against them, but by asking guidance for them and caring for them.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "كأني أنظر",
+    "اللهم اغفر لقومي",
+    "فإنهم لا يعلمون"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3597:benefits",
+   "hadith": "3597",
+   "field": "benefits",
+   "ar": [
+    "إقبال الصحابة على قراءة القرآن وطلب العلم.",
+    "تمسك الصحابة بدينهم مع شدة فقرهم.",
+    "جواز وضع الطعام والشراب في المسجد.",
+    "جواز الأكل والشرب في المسجد إذا دعت الحاجة إلى ذلك وكان الطعام  يسيراً.",
+    "مشروعية الصدقة وفضيلة الاكتساب من الحلال لها.",
+    "بذل الجهد في العبادة لا يمنع من التكسب.",
+    "جواز عمل صُفَّة  في المسجد، وهو الموضع المظلَّل.",
+    "جواز المبيت في المسجد.",
+    "تواضع الصحابة وعدم تكلفهم -رضي الله عنهم-.",
+    "ينبغي على الإمام بعث العلماء لتعليم الناس.",
+    "أهل الكفر قوم غادرون ينبغي على المسلمين أخذ الحذر منهم.",
+    "فيه جواز الحلف برب الكعبة.",
+    "إثبات صفة السمع والرؤيا والرضا وغير ذلك لله -تبارك وتعالى-.",
+    "أهل الإسلام على يقين في حياتهم وبعد موتهم بما أخبر به النبي -صلى الله عليه وسلم- من الفوز والفلاح.",
+    "تكريم الله لهم بتسخير الوحي للإخبار عنهم.",
+    "فيه فضيلة ظاهرة للشهداء وثبوت الرضا منهم ولهم وهو موافق؛ لقوله -تعالى-: (رضي الله عنهم ورضوا عنه).",
+    "أن النبي -صلى الله عليه وسلم- لا يَعْلم الغَيْب ولو كان يعلم الغيب لعلم بمقتل أصحابه -رضي الله عنهم- بل ولعلم بمكر أولئك القوم.",
+    "إثبات الكرامات لأولياء الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3597",
+   "sentences": [
+    "ഖുർആൻ പാരായണത്തിലേക്കും അറിവ് തേടുന്നതിലേക്കുമുള്ള സ്വഹാബികളുടെ ശ്രദ്ധ.",
+    "കടുത്ത ദാരിദ്ര്യം ഉണ്ടായിരുന്നിട്ടും സ്വഹാബികൾ തങ്ങളുടെ മതം മുറുകെപ്പിടിച്ചത്.",
+    "മസ്ജിദിൽ ഭക്ഷണവും പാനീയവും വെക്കൽ അനുവദനീയമാണ്.",
+    "ആവശ്യം വരികയും ഭക്ഷണം കുറവായിരിക്കുകയും ചെയ്താൽ മസ്ജിദിൽ വെച്ച് തിന്നലും കുടിക്കലും അനുവദനീയമാണ്.",
+    "ദാനം നിയമമാണെന്നതും അതിനുവേണ്ടി ഹലാലിൽ നിന്ന് സമ്പാദിക്കുന്നതിന്റെ ശ്രേഷ്ഠതയും.",
+    "ആരാധനയിൽ പരിശ്രമിക്കുന്നത് സമ്പാദിക്കുന്നതിന് തടസ്സമല്ല.",
+    "മസ്ജിദിൽ ഒരു സുഫ്ഫ ഉണ്ടാക്കൽ അനുവദനീയമാണ്; അത് തണലുള്ള സ്ഥലമാണ്.",
+    "മസ്ജിദിൽ രാത്രി കഴിച്ചുകൂട്ടൽ അനുവദനീയമാണ്.",
+    "സ്വഹാബികളുടെ റദിയല്ലാഹു അൻഹും വിനയവും കൃത്രിമത്വമില്ലായ്മയും.",
+    "ജനങ്ങളെ പഠിപ്പിക്കാൻ പണ്ഡിതന്മാരെ അയക്കേണ്ടത് ഭരണാധികാരിയുടെ ബാധ്യതയാണ്.",
+    "നിഷേധികൾ വഞ്ചകരായ ജനതയാണ്; മുസ്‌ലിം സമൂഹം അവരിൽ നിന്ന് ജാഗ്രത പാലിക്കേണ്ടതാണ്.",
+    "കഅ്ബയുടെ രക്ഷിതാവിനെക്കൊണ്ട് സത്യം ചെയ്യൽ അനുവദനീയമാണെന്ന് ഇതിലുണ്ട്.",
+    "കേൾവി, കാഴ്ച, തൃപ്തി മുതലായ ഗുണങ്ങൾ തബാറക വ തആലാ ആയ അല്ലാഹുവിന് സ്ഥിരപ്പെടുത്തൽ.",
+    "നബി ﷺ അറിയിച്ച വിജയത്തെയും സൗഭാഗ്യത്തെയും കുറിച്ച് ഇസ്‌ലാം മതക്കാർ തങ്ങളുടെ ജീവിതത്തിലും മരണശേഷവും ഉറപ്പുള്ളവരാണ്.",
+    "അവരെക്കുറിച്ച് അറിയിക്കാൻ ദിവ്യബോധനത്തെ ഉപയോഗിച്ചുകൊണ്ട് അല്ലാഹു അവരെ ആദരിച്ചത്.",
+    "രക്തസാക്ഷികൾക്ക് വ്യക്തമായ ശ്രേഷ്ഠതയും, അവരിൽ നിന്നും അവർക്കുമുള്ള തൃപ്തി സ്ഥിരപ്പെടുന്നതും ഇതിലുണ്ട്; അത് യോജിക്കുന്നു;",
+    "തആലായുടെ ഈ വചനത്തോട്: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "നബി ﷺ അദൃശ്യം അറിയുന്നില്ല; അദൃശ്യം അറിഞ്ഞിരുന്നെങ്കിൽ തന്റെ അനുചരന്മാരുടെ റദിയല്ലാഹു അൻഹും കൊലപാതകത്തെക്കുറിച്ചും, ആ ജനതയുടെ ചതിയെക്കുറിച്ചും അവിടുന്ന് അറിയുമായിരുന്നു.",
+    "അല്ലാഹു തആലായുടെ ഇഷ്ടദാസന്മാർക്ക് കറാമത്തുകൾ സ്ഥിരപ്പെടുത്തൽ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18
+   ],
+   "text": [
+    "ഖുർആൻ പാരായണത്തിലേക്കും അറിവ് തേടുന്നതിലേക്കുമുള്ള സ്വഹാബികളുടെ ശ്രദ്ധ.",
+    "കടുത്ത ദാരിദ്ര്യം ഉണ്ടായിരുന്നിട്ടും സ്വഹാബികൾ തങ്ങളുടെ മതം മുറുകെപ്പിടിച്ചത്.",
+    "മസ്ജിദിൽ ഭക്ഷണവും പാനീയവും വെക്കൽ അനുവദനീയമാണ്.",
+    "ആവശ്യം വരികയും ഭക്ഷണം കുറവായിരിക്കുകയും ചെയ്താൽ മസ്ജിദിൽ വെച്ച് തിന്നലും കുടിക്കലും അനുവദനീയമാണ്.",
+    "ദാനം നിയമമാണെന്നതും അതിനുവേണ്ടി ഹലാലിൽ നിന്ന് സമ്പാദിക്കുന്നതിന്റെ ശ്രേഷ്ഠതയും.",
+    "ആരാധനയിൽ പരിശ്രമിക്കുന്നത് സമ്പാദിക്കുന്നതിന് തടസ്സമല്ല.",
+    "മസ്ജിദിൽ ഒരു സുഫ്ഫ ഉണ്ടാക്കൽ അനുവദനീയമാണ്; അത് തണലുള്ള സ്ഥലമാണ്.",
+    "മസ്ജിദിൽ രാത്രി കഴിച്ചുകൂട്ടൽ അനുവദനീയമാണ്.",
+    "സ്വഹാബികളുടെ റദിയല്ലാഹു അൻഹും വിനയവും കൃത്രിമത്വമില്ലായ്മയും.",
+    "ജനങ്ങളെ പഠിപ്പിക്കാൻ പണ്ഡിതന്മാരെ അയക്കേണ്ടത് ഭരണാധികാരിയുടെ ബാധ്യതയാണ്.",
+    "നിഷേധികൾ വഞ്ചകരായ ജനതയാണ്; മുസ്‌ലിം സമൂഹം അവരിൽ നിന്ന് ജാഗ്രത പാലിക്കേണ്ടതാണ്.",
+    "കഅ്ബയുടെ രക്ഷിതാവിനെക്കൊണ്ട് സത്യം ചെയ്യൽ അനുവദനീയമാണെന്ന് ഇതിലുണ്ട്.",
+    "കേൾവി, കാഴ്ച, തൃപ്തി മുതലായ ഗുണങ്ങൾ തബാറക വ തആലാ ആയ അല്ലാഹുവിന് സ്ഥിരപ്പെടുത്തൽ.",
+    "നബി ﷺ അറിയിച്ച വിജയത്തെയും സൗഭാഗ്യത്തെയും കുറിച്ച് ഇസ്‌ലാം മതക്കാർ തങ്ങളുടെ ജീവിതത്തിലും മരണശേഷവും ഉറപ്പുള്ളവരാണ്.",
+    "അവരെക്കുറിച്ച് അറിയിക്കാൻ ദിവ്യബോധനത്തെ ഉപയോഗിച്ചുകൊണ്ട് അല്ലാഹു അവരെ ആദരിച്ചത്.",
+    "രക്തസാക്ഷികൾക്ക് വ്യക്തമായ ശ്രേഷ്ഠതയും, അവരിൽ നിന്നും അവർക്കുമുള്ള തൃപ്തി സ്ഥിരപ്പെടുന്നതും ഇതിലുണ്ട്; അത് യോജിക്കുന്നു; തആലായുടെ ഈ വചനത്തോട്: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "നബി ﷺ അദൃശ്യം അറിയുന്നില്ല; അദൃശ്യം അറിഞ്ഞിരുന്നെങ്കിൽ തന്റെ അനുചരന്മാരുടെ റദിയല്ലാഹു അൻഹും കൊലപാതകത്തെക്കുറിച്ചും, ആ ജനതയുടെ ചതിയെക്കുറിച്ചും അവിടുന്ന് അറിയുമായിരുന്നു.",
+    "അല്ലാഹു തആലായുടെ ഇഷ്ടദാസന്മാർക്ക് കറാമത്തുകൾ സ്ഥിരപ്പെടുത്തൽ."
+   ],
+   "backSentences": [
+    "The Companions' devotion to reciting the Qur'an and seeking knowledge.",
+    "The Companions' holding fast to their religion despite their severe poverty.",
+    "The permissibility of placing food and drink in the mosque.",
+    "The permissibility of eating and drinking in the mosque if need calls for it and the food is little.",
+    "The legitimacy of charity, and the merit of earning from the lawful for it.",
+    "Exerting effort in worship does not prevent earning.",
+    "The permissibility of making a shaded place (suffah) in the mosque, that is, the shaded spot.",
+    "The permissibility of spending the night in the mosque.",
+    "The humility of the Companions and their lack of affectation, may Allah be pleased with them.",
+    "The leader should send scholars to teach people.",
+    "The people of disbelief are a treacherous people; the Muslims should be wary of them.",
+    "In it is the permissibility of swearing by the Lord of the Ka'bah.",
+    "Affirming the attribute of hearing, seeing, pleasure and others for Allah, Blessed and Exalted is He.",
+    "The people of Islam are certain, in their life and after their death, of what the Prophet, peace and blessings of Allah be upon him, told of success and prosperity.",
+    "Allah's honouring them by employing revelation to tell about them.",
+    "In it is a manifest merit for the martyrs and the affirmation of pleasure from them and for them, and it agrees;",
+    "with His saying, the Exalted: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "That the Prophet, peace and blessings of Allah be upon him, does not know the unseen; had he known the unseen, he would have known of the killing of his Companions, may Allah be pleased with them, and even of the plotting of those people.",
+    "Affirming the miracles of honour for the friends of Allah the Exalted."
+   ],
+   "backTranslation": "The Companions' devotion to reciting the Qur'an and seeking knowledge. The Companions' holding fast to their religion despite their severe poverty. The permissibility of placing food and drink in the mosque. The permissibility of eating and drinking in the mosque if need calls for it and the food is little. The legitimacy of charity, and the merit of earning from the lawful for it. Exerting effort in worship does not prevent earning. The permissibility of making a shaded place (suffah) in the mosque, that is, the shaded spot. The permissibility of spending the night in the mosque. The humility of the Companions and their lack of affectation, may Allah be pleased with them. The leader should send scholars to teach people. The people of disbelief are a treacherous people; the Muslims should be wary of them. In it is the permissibility of swearing by the Lord of the Ka'bah. Affirming the attribute of hearing, seeing, pleasure and others for Allah, Blessed and Exalted is He. The people of Islam are certain, in their life and after their death, of what the Prophet, peace and blessings of Allah be upon him, told of success and prosperity. Allah's honouring them by employing revelation to tell about them. In it is a manifest merit for the martyrs and the affirmation of pleasure from them and for them, and it agrees; with His saying, the Exalted: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119]. That the Prophet, peace and blessings of Allah be upon him, does not know the unseen; had he known the unseen, he would have known of the killing of his Companions, may Allah be pleased with them, and even of the plotting of those people. Affirming the miracles of honour for the friends of Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.islam",
+    "s.masjid",
+    "s.muslim",
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.sadaqah",
+    "s.sahabah",
+    "s.saw",
+    "s.taala",
+    "s.tabaraka"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "رضي الله عنهم ورضوا عنه",
+     "sura": 5,
+     "aya": 119,
+     "whole": false,
+     "translit": "Raḍiya Allāhu ʿanhum wa raḍū ʿanh"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -10934,6 +11182,10 @@
   {
    "id": "3576:sharh",
    "reason": "Sentence 3 quotes a narration of Ahmad and al-Nasa'i, «أن حارثة خَرَج نَظَّارا …», and sentences 7-8 one of al-Bukhari, «أجنة واحدة هي؟ إنها جِنَان كثيرة …», in quotation marks; neither stands in a HadeethEnc Arabic text in our data (the checker asks to declare them or leave the row): hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: the row is left out, as ha left it out in hadith-opus3. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3597:sharh",
+   "reason": "Sentence 5 brings two other narrations in quotation marks, «ألا بَلِّغوا عنَّا قوْمَنا أنا قد لقِيْنَا ربَّنا فَرَضِي عنَّا وأرضَانا» and, from al-Bukhari, «أنهم قد لقوا ربهم، فرَضِى عنهم وأرضاهم», which stand word for word in no HadeethEnc Arabic text in our data: reports with no number here; decision 37: left out. As ha left it out in hadith-opus3. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
