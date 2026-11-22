@@ -7807,6 +7807,347 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3446:benefits",
+   "hadith": "3446",
+   "field": "benefits",
+   "ar": [
+    "جواز البكاء عند الاحتضار، رجاء عفو الله، واتعاظ الأحياء الحاضرين.",
+    "في هذا الحديث: أن المؤمن لا تفارقه خشية الله ولو عمل من الصالحات ما عمل، كما قال -تعالى-: (والذين يؤتون ما آتوا وقلوبهم وجلة أنهم إلى ربهم راجعون).",
+    "استحباب ذكر أحسن أعمال المحتضر عنده؛ ليحسن ظنه بالله -تعالى- ويموت عليه.",
+    "تطييب نفس المحتضر وتبشيره برحمة الله وعفوه.",
+    "استحباب تنبيه المحتضر على إحسان ظنه بالله -سبحانه وتعالى-، وذكر آيات الرجاء، وأحاديث العفو عنده، وتبشيره بما أعده الله -تعالى- للمسلمين.",
+    "أن الكافر إذا أسلم لا يسأل عما مضى من الذنوب.",
+    "عِظَم موقع الإسلام والهجرة والحج، وأن كل واحد منها يهدم ما قبله من المعاصي.",
+    "أن الهجرة والحج والصلاة تكفر الصغائر من الذنوب، وأن الكبائر تكفرها التوبة بشروطها.",
+    "إجلال الصحابة -رضي الله عنهم- لرسول الله -صلى الله عليه وسلم- وحبهم له.",
+    "حرمة النياحة على الميت، واتباع جنازته بنار.",
+    "امتثال نهي رسول الله -صلى الله عليه وسلم- من عدم اتباعه بنائحة ولا نار.",
+    "استحباب الوصية قبل الموت.",
+    "استئناس الميت بدعاء إخوانه وأهله له عند قبره.",
+    "إثبات فتنة القبر، وسؤال الملكين.",
+    "استحباب المكث عند القبر مدة قصيرة؛ للدعاء والاستغفار للميت."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3446",
+   "sentences": [
+    "ሞት በቀረበ ጊዜ የአላህን ይቅርታ በመከጀልና የተገኙት ሕያዋን እንዲገሰጹ ማልቀስ የተፈቀደ መሆኑ።",
+    "በዚህ ሐዲሥ ውስጥ፡ አማኝ የቱንም ያህል መልካም ሥራ ቢሠራ የአላህ ፍራቻ ከእርሱ እንደማይለይ አለ፤ የላቀው አላህ እንዳለው፡ \"እነዚያም የሚሰጡትን ነገር እነርሱ ወደ ጌታቸው ተመላሾች መኾናቸውን ልቦቻቸው የሚፈሩ ኾነው የሚሰጡት፡፡\" [23:60]።",
+    "በሞት አፋፍ ላይ ያለን ሰው ምርጥ ሥራዎቹን በአጠገቡ ማውሳት የሚወደድ መሆኑ፤",
+    "የላቀውን አላህ በመልካም እንዲጠረጥርና በዚያው ላይ እንዲሞት።",
+    "በሞት አፋፍ ላይ ያለውን ሰው ነፍስ ማረጋጋትና በአላህ እዝነትና ይቅርታ ማብሰር።",
+    "በሞት አፋፍ ላይ ያለውን ሰው ጥራት የተገባውንና የላቀውን አላህ በመልካም እንዲጠረጥር ማስታወስ፣ የተስፋ አንቀጾችንና የይቅርታ ሐዲሦችን በአጠገቡ ማውሳት፣ የላቀው አላህ ሙስሊም ለሆኑት ባዘጋጀው ነገርም ማብሰር የሚወደድ መሆኑ።",
+    "ከሃዲ በሰለመ ጊዜ ስላለፉት ኃጢአቶች እንደማይጠየቅ።",
+    "የኢስላም፣ የሂጅራና የሐጅ ታላቅ ደረጃ፤ እያንዳንዳቸውም ከበፊታቸው የነበረውን ወንጀል እንደሚያፈርሱ።",
+    "ሂጅራ፣ ሐጅና ሶላት ትናንሽ ኃጢአቶችን እንደሚያብሱ፣ ታላላቅ ኃጢአቶችን ግን በመስፈርቶቿ የተሟላች ተውበት እንደምታብሳቸው።",
+    "የሶሐቦች አላህ መልካም ሥራቸውን ይውደድላቸውና ለአላህ መልክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ያላቸው ክብርና ፍቅር።",
+    "በሟች ላይ ዋይታ ማሰማትና ጀናዛውን በእሳት መከተል የተከለከለ መሆኑ።",
+    "የአላህ መልክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ዋይታ የምታሰማ ሴትም ሆነ እሳት እንዳይከተላቸው ያደረጉትን ክልከላ መታዘዝ።",
+    "ከሞት በፊት ኑዛዜ ማድረግ የሚወደድ መሆኑ።",
+    "ሟች በቀብሩ አጠገብ ወንድሞቹና ቤተሰቦቹ ለእርሱ በሚያደርጉት ዱዓ መጽናናቱ።",
+    "የቀብርን ፈተናና የሁለቱን መላእክት ጥያቄ ማረጋገጥ።",
+    "በቀብሩ አጠገብ ለአጭር ጊዜ መቆየት የሚወደድ መሆኑ፤",
+    "ለሟቹ ዱዓ ለማድረግና ምሕረት ለመለመን።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "text": [
+    "ሞት በቀረበ ጊዜ የአላህን ይቅርታ በመከጀልና የተገኙት ሕያዋን እንዲገሰጹ ማልቀስ የተፈቀደ መሆኑ።",
+    "በዚህ ሐዲሥ ውስጥ፡ አማኝ የቱንም ያህል መልካም ሥራ ቢሠራ የአላህ ፍራቻ ከእርሱ እንደማይለይ አለ፤ የላቀው አላህ እንዳለው፡ \"እነዚያም የሚሰጡትን ነገር እነርሱ ወደ ጌታቸው ተመላሾች መኾናቸውን ልቦቻቸው የሚፈሩ ኾነው የሚሰጡት፡፡\" [23:60]።",
+    "በሞት አፋፍ ላይ ያለን ሰው ምርጥ ሥራዎቹን በአጠገቡ ማውሳት የሚወደድ መሆኑ፤ የላቀውን አላህ በመልካም እንዲጠረጥርና በዚያው ላይ እንዲሞት።",
+    "በሞት አፋፍ ላይ ያለውን ሰው ነፍስ ማረጋጋትና በአላህ እዝነትና ይቅርታ ማብሰር።",
+    "በሞት አፋፍ ላይ ያለውን ሰው ጥራት የተገባውንና የላቀውን አላህ በመልካም እንዲጠረጥር ማስታወስ፣ የተስፋ አንቀጾችንና የይቅርታ ሐዲሦችን በአጠገቡ ማውሳት፣ የላቀው አላህ ሙስሊም ለሆኑት ባዘጋጀው ነገርም ማብሰር የሚወደድ መሆኑ።",
+    "ከሃዲ በሰለመ ጊዜ ስላለፉት ኃጢአቶች እንደማይጠየቅ።",
+    "የኢስላም፣ የሂጅራና የሐጅ ታላቅ ደረጃ፤ እያንዳንዳቸውም ከበፊታቸው የነበረውን ወንጀል እንደሚያፈርሱ።",
+    "ሂጅራ፣ ሐጅና ሶላት ትናንሽ ኃጢአቶችን እንደሚያብሱ፣ ታላላቅ ኃጢአቶችን ግን በመስፈርቶቿ የተሟላች ተውበት እንደምታብሳቸው።",
+    "የሶሐቦች አላህ መልካም ሥራቸውን ይውደድላቸውና ለአላህ መልክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ያላቸው ክብርና ፍቅር።",
+    "በሟች ላይ ዋይታ ማሰማትና ጀናዛውን በእሳት መከተል የተከለከለ መሆኑ።",
+    "የአላህ መልክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ዋይታ የምታሰማ ሴትም ሆነ እሳት እንዳይከተላቸው ያደረጉትን ክልከላ መታዘዝ።",
+    "ከሞት በፊት ኑዛዜ ማድረግ የሚወደድ መሆኑ።",
+    "ሟች በቀብሩ አጠገብ ወንድሞቹና ቤተሰቦቹ ለእርሱ በሚያደርጉት ዱዓ መጽናናቱ።",
+    "የቀብርን ፈተናና የሁለቱን መላእክት ጥያቄ ማረጋገጥ።",
+    "በቀብሩ አጠገብ ለአጭር ጊዜ መቆየት የሚወደድ መሆኑ፤ ለሟቹ ዱዓ ለማድረግና ምሕረት ለመለመን።"
+   ],
+   "backSentences": [
+    "The permissibility of weeping when death approaches, hoping for Allah's pardon, and for the admonition of the living who are present.",
+    "In this hadith: that the fear of Allah does not leave the believer however many righteous deeds he does, as Allah the Exalted said: \"And those who give what they give while their hearts fear that they are returning to their Lord.\" [23:60].",
+    "The recommendation of mentioning the best deeds of the dying person in his presence;",
+    "so that he thinks well of Allah the Exalted and dies upon that.",
+    "Comforting the dying person and giving him glad tidings of Allah's mercy and His pardon.",
+    "The recommendation of reminding the dying person to think well of Allah, Glorified and Exalted is He, mentioning the ayat of hope and the hadiths of pardon in his presence, and giving him glad tidings of what Allah the Exalted has prepared for the Muslims.",
+    "That the disbeliever, when he becomes Muslim, is not asked about the sins that have passed.",
+    "The great standing of Islam, the Hijrah and Hajj, and that each of them demolishes the sins before it.",
+    "That the Hijrah, Hajj and prayer expiate the minor sins, and the major sins are expiated by repentance with its conditions.",
+    "The Companions' reverence, may Allah be pleased with them, for the Messenger of Allah, peace and blessings of Allah be upon him, and their love for him.",
+    "The prohibition of wailing over the dead, and of following his funeral with fire.",
+    "Obeying the prohibition of the Messenger of Allah, peace and blessings of Allah be upon him, that he be followed by neither a wailing woman nor fire.",
+    "The recommendation of the will before death.",
+    "The dead person's comfort in the supplication of his brothers and family for him at his grave.",
+    "Affirming the trial of the grave and the questioning of the two angels.",
+    "The recommendation of staying at the grave for a short while;",
+    "for supplication and seeking forgiveness for the dead."
+   ],
+   "backTranslation": "The permissibility of weeping when death approaches, hoping for Allah's pardon, and for the admonition of the living who are present. In this hadith: that the fear of Allah does not leave the believer however many righteous deeds he does, as Allah the Exalted said: \"And those who give what they give while their hearts fear that they are returning to their Lord.\" [23:60]. The recommendation of mentioning the best deeds of the dying person in his presence; so that he thinks well of Allah the Exalted and dies upon that. Comforting the dying person and giving him glad tidings of Allah's mercy and His pardon. The recommendation of reminding the dying person to think well of Allah, Glorified and Exalted is He, mentioning the ayat of hope and the hadiths of pardon in his presence, and giving him glad tidings of what Allah the Exalted has prepared for the Muslims. That the disbeliever, when he becomes Muslim, is not asked about the sins that have passed. The great standing of Islam, the Hijrah and Hajj, and that each of them demolishes the sins before it. That the Hijrah, Hajj and prayer expiate the minor sins, and the major sins are expiated by repentance with its conditions. The Companions' reverence, may Allah be pleased with them, for the Messenger of Allah, peace and blessings of Allah be upon him, and their love for him. The prohibition of wailing over the dead, and of following his funeral with fire. Obeying the prohibition of the Messenger of Allah, peace and blessings of Allah be upon him, that he be followed by neither a wailing woman nor fire. The recommendation of the will before death. The dead person's comfort in the supplication of his brothers and family for him at his grave. Affirming the trial of the grave and the questioning of the two angels. The recommendation of staying at the grave for a short while; for supplication and seeking forgiveness for the dead.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.hajj",
+    "s.islam",
+    "s.mumin",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.salah",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "والذين يؤتون ما آتوا وقلوبهم وجلة أنهم إلى ربهم راجعون",
+     "sura": 23,
+     "aya": 60,
+     "whole": true,
+     "sourceKey": "amharic_sadiq",
+     "text": "እነዚያም የሚሰጡትን ነገር እነርሱ ወደ ጌታቸው ተመላሾች መኾናቸውን ልቦቻቸው የሚፈሩ ኾነው የሚሰጡት፡፡"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3463:sharh",
+   "hadith": "3463",
+   "field": "sharh",
+   "ar": "في حديث أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم بالكلمة أعادها ثلاثا حتى تفهم عنه.\nفقوله: \"حتى تفهم عنه\" يدل على أنها إذا فهمت بدون تكرار فإنه لا يكررها.\nلكن إذا لم يفهم الإنسان؛ بأن كان لا يعرف المعنى جيدا فكرر عليه حتى يفهم، أو كان سمعه ثقيلا لا يسمع، أو كان هناك ضجة، فهنا يستحب أن تكرر له حتى يفهم عنك.\nوكان صلى الله عليه وسلم إذا سلم على قوم \"سلم عليهم ثلاثا\" يعني: أنه كان لا يكرر أكثر من ثلاث: يسلم مرة فإذا لم يجب سلم الثانية، فإذا لم يجب سلم الثالثة، فإذا لم يجب تركه.\nوكذلك في الاستئذان كان صلى الله عليه وسلم يستأذن ثلاثا، يعني إذا جاء للإنسان يستأذن في الدخول على بيته، يدق عليه الباب ثلاث مرات، فإذا لم يُجب انصرف، فهذه سنته -عليه الصلاة والسلام- أن يكرر الأمور ثلاثا ثم ينتهي.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3463",
+   "sentences": [
+    "በዚህ ሐዲሥ ውስጥ፡ «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه»።",
+    "«حتى تفهم عنه» ማለታቸው ያለ መደጋገም ከተገባች እንደማይደጋግሟት ያመለክታል።",
+    "ነገር ግን ሰውየው ካልተረዳ፤",
+    "ትርጉሙን በደንብ የማያውቅ ሆኖ እስኪረዳ ድረስ ቢደጋገምለት፣ ወይም መስማቱ ከብዶት የማይሰማ ቢሆን፣ ወይም ጫጫታ ቢኖር፣ እዚህ ላይ እስኪረዳህ ድረስ ልትደጋግምለት ይወደዳል።",
+    "እርሳቸውም የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ሰዎችን ሰላም ሲሉ «سلم عليهم ثلاثا»፤ ማለትም ከሦስት በላይ አይደጋግሙም ነበር፡ አንድ ጊዜ ሰላም ይላሉ፣ መልስ ካልተሰጣቸው ሁለተኛ ጊዜ ሰላም ይላሉ፣ መልስ ካልተሰጣቸው ሦስተኛ ጊዜ ሰላም ይላሉ፣ መልስ ካልተሰጣቸው ይተዉታል።",
+    "በፈቃድ መጠየቅም እንዲሁ፣ እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ሦስት ጊዜ ፈቃድ ይጠይቁ ነበር፤ ማለትም ወደ አንድ ሰው ቤት ለመግባት ፈቃድ ሊጠይቁ ሲመጡ በሩን ሦስት ጊዜ ያንኳኳሉ፣ መልስ ካልተሰጣቸው ይመለሳሉ፤ ይህ የእርሳቸው ሱና ነው፣ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና፡ ነገሮችን ሦስት ጊዜ መደጋገምና ከዚያም ማቆም።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": "በዚህ ሐዲሥ ውስጥ፡ «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه»።\n\n«حتى تفهم عنه» ማለታቸው ያለ መደጋገም ከተገባች እንደማይደጋግሟት ያመለክታል።\n\nነገር ግን ሰውየው ካልተረዳ፤ ትርጉሙን በደንብ የማያውቅ ሆኖ እስኪረዳ ድረስ ቢደጋገምለት፣ ወይም መስማቱ ከብዶት የማይሰማ ቢሆን፣ ወይም ጫጫታ ቢኖር፣ እዚህ ላይ እስኪረዳህ ድረስ ልትደጋግምለት ይወደዳል።\n\nእርሳቸውም የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ሰዎችን ሰላም ሲሉ «سلم عليهم ثلاثا»፤ ማለትም ከሦስት በላይ አይደጋግሙም ነበር፡ አንድ ጊዜ ሰላም ይላሉ፣ መልስ ካልተሰጣቸው ሁለተኛ ጊዜ ሰላም ይላሉ፣ መልስ ካልተሰጣቸው ሦስተኛ ጊዜ ሰላም ይላሉ፣ መልስ ካልተሰጣቸው ይተዉታል።\n\nበፈቃድ መጠየቅም እንዲሁ፣ እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ሦስት ጊዜ ፈቃድ ይጠይቁ ነበር፤ ማለትም ወደ አንድ ሰው ቤት ለመግባት ፈቃድ ሊጠይቁ ሲመጡ በሩን ሦስት ጊዜ ያንኳኳሉ፣ መልስ ካልተሰጣቸው ይመለሳሉ፤ ይህ የእርሳቸው ሱና ነው፣ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና፡ ነገሮችን ሦስት ጊዜ መደጋገምና ከዚያም ማቆም።",
+   "backSentences": [
+    "In this hadith: «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه».",
+    "His saying «حتى تفهم عنه» shows that if it is understood without repetition, he does not repeat it.",
+    "But if the person does not understand;",
+    "as when he does not know the meaning well, so it is repeated to him until he understands, or his hearing is heavy and he does not hear, or there is noise; here it is recommended that you repeat it to him until he understands you.",
+    "And he, peace and blessings of Allah be upon him, when he greeted people «سلم عليهم ثلاثا»; that is, he did not repeat more than three times: he greets once, and if he is not answered he greets a second time, and if he is not answered he greets a third time, and if he is not answered he leaves him.",
+    "Likewise in asking permission, he, peace and blessings of Allah be upon him, used to ask permission three times; that is, when he came to a person asking permission to enter his house, he knocked on his door three times, and if he was not answered he turned away; this is his Sunnah, peace and blessings of Allah be upon him: to repeat matters three times and then stop."
+   ],
+   "backTranslation": "In this hadith: «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه». His saying «حتى تفهم عنه» shows that if it is understood without repetition, he does not repeat it. But if the person does not understand; as when he does not know the meaning well, so it is repeated to him until he understands, or his hearing is heavy and he does not hear, or there is noise; here it is recommended that you repeat it to him until he understands you. And he, peace and blessings of Allah be upon him, when he greeted people «سلم عليهم ثلاثا»; that is, he did not repeat more than three times: he greets once, and if he is not answered he greets a second time, and if he is not answered he greets a third time, and if he is not answered he leaves him. Likewise in asking permission, he, peace and blessings of Allah be upon him, used to ask permission three times; that is, when he came to a person asking permission to enter his house, he knocked on his door three times, and if he was not answered he turned away; this is his Sunnah, peace and blessings of Allah be upon him: to repeat matters three times and then stop.",
+   "glossaryTerms": [
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم",
+    "بالكلمة أعادها ثلاثا حتى تفهم عنه",
+    "حتى تفهم عنه",
+    "سلم عليهم ثلاثا"
+   ],
+   "keptMore": [
+    {
+     "ar": "بالكلمة أعادها ثلاثا حتى تفهم عنه",
+     "why": "sentence"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3463:benefits",
+   "hadith": "3463",
+   "field": "benefits",
+   "ar": [
+    "التكرار ثلاث مرات غاية ما يقع به البيان.",
+    "الاقتصار على الثلاث إشعار بأن مراتب الفهم كذلك، أعلى وأوسط وأدنى.",
+    "بيان لحسن خلقه -صلى الله عليه وسلم- ومزيد شفقته ورحمته بالعباد.",
+    "توجيه المعلمين إلى أسلوب الخطاب والكلام.",
+    "بيان أسلوب الخطاب والكلام في التعليم والوعظ.",
+    "تكرار السلام والكلام عند خشية عدم السماع أو الفهم أمر مستحب.",
+    "إعطاء العذر لمن لم يرد السلام بانشغاله، وعدم انتباهه وسماعه للمسلِّم.",
+    "الاستئذان عادة يكون قبل السلام، وقد يكون معه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3463",
+   "sentences": [
+    "ሦስት ጊዜ መደጋገም ግልጽነት የሚገኝበት የመጨረሻው ገደብ ነው።",
+    "በሦስት መወሰኑ የመረዳት ደረጃዎችም እንዲሁ መሆናቸውን ያመለክታል፡ ከፍተኛ፣ መካከለኛና ዝቅተኛ።",
+    "የእርሳቸውን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መልካም ሥነ ምግባርና ለባሮች ያላቸውን ከፍተኛ ርኅራኄና እዝነት ማብራራት።",
+    "አስተማሪዎችን ወደ አነጋገርና የንግግር ዘይቤ መምራት።",
+    "በትምህርትና በምክር ውስጥ የአነጋገርና የንግግር ዘይቤን ማብራራት።",
+    "አለመሰማትን ወይም አለመገባትን በመፍራት ጊዜ ሰላምታንና ንግግርን መደጋገም የሚወደድ ተግባር ነው።",
+    "ሰላምታ ያልመለሰውን ሰው በመጠመዱ፣ ሰላም ባዩን ባለማስተዋሉና ባለመስማቱ ምክንያት ይቅርታ መስጠት።",
+    "ፈቃድ መጠየቅ በአብዛኛው ከሰላምታ በፊት ይሆናል፣ ከእርሱ ጋርም ሊሆን ይችላል።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "ሦስት ጊዜ መደጋገም ግልጽነት የሚገኝበት የመጨረሻው ገደብ ነው።",
+    "በሦስት መወሰኑ የመረዳት ደረጃዎችም እንዲሁ መሆናቸውን ያመለክታል፡ ከፍተኛ፣ መካከለኛና ዝቅተኛ።",
+    "የእርሳቸውን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መልካም ሥነ ምግባርና ለባሮች ያላቸውን ከፍተኛ ርኅራኄና እዝነት ማብራራት።",
+    "አስተማሪዎችን ወደ አነጋገርና የንግግር ዘይቤ መምራት።",
+    "በትምህርትና በምክር ውስጥ የአነጋገርና የንግግር ዘይቤን ማብራራት።",
+    "አለመሰማትን ወይም አለመገባትን በመፍራት ጊዜ ሰላምታንና ንግግርን መደጋገም የሚወደድ ተግባር ነው።",
+    "ሰላምታ ያልመለሰውን ሰው በመጠመዱ፣ ሰላም ባዩን ባለማስተዋሉና ባለመስማቱ ምክንያት ይቅርታ መስጠት።",
+    "ፈቃድ መጠየቅ በአብዛኛው ከሰላምታ በፊት ይሆናል፣ ከእርሱ ጋርም ሊሆን ይችላል።"
+   ],
+   "backSentences": [
+    "Repeating three times is the utmost by which clarity is reached.",
+    "Limiting it to three indicates that the levels of understanding are likewise: high, middle and low.",
+    "A statement of his good character, peace and blessings of Allah be upon him, and his great compassion and mercy to the servants.",
+    "Directing teachers to the manner of address and speech.",
+    "A statement of the manner of address and speech in teaching and admonition.",
+    "Repeating the greeting and speech when one fears not being heard or understood is a recommended matter.",
+    "Excusing the one who did not return the greeting because he was busy, and because he did not notice or hear the one who greets.",
+    "Asking permission is usually before the greeting, and it may be with it."
+   ],
+   "backTranslation": "Repeating three times is the utmost by which clarity is reached. Limiting it to three indicates that the levels of understanding are likewise: high, middle and low. A statement of his good character, peace and blessings of Allah be upon him, and his great compassion and mercy to the servants. Directing teachers to the manner of address and speech. A statement of the manner of address and speech in teaching and admonition. Repeating the greeting and speech when one fears not being heard or understood is a recommended matter. Excusing the one who did not return the greeting because he was busy, and because he did not notice or hear the one who greets. Asking permission is usually before the greeting, and it may be with it.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.muslim": "«للمسلِّم» here is «the one who gives the greeting of peace» (from سلَّم), not «Muslim»; rendered «ሰላም ባዩ»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3466:sharh",
+   "hadith": "3466",
+   "field": "sharh",
+   "ar": "في هذا الحديث الشريف كرامة ظاهرة لرجلين من أصحاب النبي صلى الله عليه وسلم ، وقد جاء في بعض طرق الحديث أنهما: عبَاد بن بشر، وأُسيد بن حضير رضي الله عنهما .\nوذلك أن هذين الصحابيين الجليلين كانا عند النبي صلى الله عليه وسلم في ليلة ذات ظلام شديد لا يستطيع الإنسان عادة السير فيها بسهولة؛ فأكرمهما الله تعالى بكرامة عجيبة؛ وهي أنه جعل أمامهما نورا يشبه ضوء لمبة الكهرباء يضيء لهما الطريق الذي يسيران فيه، فلما افترق هذان الصحابيان الجليلان أصبح مع كل واحد منهما ضوء مستقل ليصل كل واحد منهما إلى بيته بسهولة واطمئنان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3466",
+   "sentences": [
+    "በዚህ የተከበረ ሐዲሥ ውስጥ ከነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ሶሐቦች ለሆኑ ለሁለት ሰዎች የተሰጠ ግልጽ ከራማ አለ፤ በአንዳንድ የሐዲሡ ዘገባዎችም እነርሱ ዐባድ ኢብኑ ቢሽርና ኡሰይድ ኢብኑ ሑደይር እንደሆኑ መጥቷል፣ አላህ መልካም ሥራቸውን ይውደድላቸውና።",
+    "ይህም እነዚህ ሁለት የተከበሩ ሶሐቦች ሰው በአብዛኛው በቀላሉ መሄድ በማይችልበት ከባድ ጨለማ ባለበት ሌሊት ከነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ዘንድ ነበሩ፤",
+    "ስለዚህ የላቀው አላህ በሚደንቅ ከራማ አከበራቸው፤",
+    "እርሱም በፊታቸው የኤሌክትሪክ አምፖልን ብርሃን የሚመስል ብርሃን አደረገ፤ የሚሄዱበትን መንገድ ያበራላቸው ነበር፤ እነዚህ ሁለት የተከበሩ ሶሐቦች በተለያዩ ጊዜም እያንዳንዳቸው ወደ ቤቱ በቀላሉና በእርጋታ እንዲደርስ ከእያንዳንዳቸው ጋር የራሱ ብርሃን ሆነ።"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "በዚህ የተከበረ ሐዲሥ ውስጥ ከነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ሶሐቦች ለሆኑ ለሁለት ሰዎች የተሰጠ ግልጽ ከራማ አለ፤ በአንዳንድ የሐዲሡ ዘገባዎችም እነርሱ ዐባድ ኢብኑ ቢሽርና ኡሰይድ ኢብኑ ሑደይር እንደሆኑ መጥቷል፣ አላህ መልካም ሥራቸውን ይውደድላቸውና።\n\nይህም እነዚህ ሁለት የተከበሩ ሶሐቦች ሰው በአብዛኛው በቀላሉ መሄድ በማይችልበት ከባድ ጨለማ ባለበት ሌሊት ከነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ዘንድ ነበሩ፤ ስለዚህ የላቀው አላህ በሚደንቅ ከራማ አከበራቸው፤ እርሱም በፊታቸው የኤሌክትሪክ አምፖልን ብርሃን የሚመስል ብርሃን አደረገ፤ የሚሄዱበትን መንገድ ያበራላቸው ነበር፤ እነዚህ ሁለት የተከበሩ ሶሐቦች በተለያዩ ጊዜም እያንዳንዳቸው ወደ ቤቱ በቀላሉና በእርጋታ እንዲደርስ ከእያንዳንዳቸው ጋር የራሱ ብርሃን ሆነ።",
+   "backSentences": [
+    "In this noble hadith is a manifest wonder granted to two men of the Companions of the Prophet, peace and blessings of Allah be upon him; and it came in some routes of the hadith that they are Abbad ibn Bishr and Usayd ibn Hudayr, may Allah be pleased with them.",
+    "That is, these two great Companions were with the Prophet, peace and blessings of Allah be upon him, on a night of intense darkness in which a person usually cannot walk easily;",
+    "so Allah the Exalted honoured them with a wondrous favour;",
+    "which is that He placed before them a light resembling the light of an electric lamp, lighting for them the road they walked on; and when these two great Companions parted, with each of them was a light of his own, so that each reached his house easily and in peace."
+   ],
+   "backTranslation": "In this noble hadith is a manifest wonder granted to two men of the Companions of the Prophet, peace and blessings of Allah be upon him; and it came in some routes of the hadith that they are Abbad ibn Bishr and Usayd ibn Hudayr, may Allah be pleased with them. That is, these two great Companions were with the Prophet, peace and blessings of Allah be upon him, on a night of intense darkness in which a person usually cannot walk easily; so Allah the Exalted honoured them with a wondrous favour; which is that He placed before them a light resembling the light of an electric lamp, lighting for them the road they walked on; and when these two great Companions parted, with each of them was a light of his own, so that each reached his house easily and in peace.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3466:benefits",
+   "hadith": "3466",
+   "field": "benefits",
+   "ar": [
+    "كرامة الصحابيين عباد بن بشر وأسيد بن حضير؛ بأن الله تعالى قد أنار لهما طريقهما في ليلة مظلمة لا نور فيها.",
+    "الله سبحانه يعين كل من خرج من بيته في سبيل مرضاته سبحانه والقيام بما يحبه ويرضاه.",
+    "النور الحسي الذي أظهره الله لهذين الصحابيين يتضمن نورا معنويا، وهو أن الله يفتح على من يشاء من عباده بأنوار الهداية والاستقامة والعلم وغيرها لرضاه عنهما."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3466",
+   "sentences": [
+    "የሁለቱ ሶሐቦች የዐባድ ኢብኑ ቢሽርና የኡሰይድ ኢብኑ ሑደይር ከራማ፤",
+    "የላቀው አላህ ብርሃን በሌለበት ጨለማ ሌሊት መንገዳቸውን ስላበራላቸው።",
+    "ጥራት የተገባው አላህ ውዴታውን ፈልጎ የሚወደውንና የሚደሰትበትን ለመፈጸም ከቤቱ የወጣን ሁሉ ይረዳል።",
+    "አላህ ለእነዚህ ሁለት ሶሐቦች የገለጸው የሚታይ ብርሃን መንፈሳዊ ብርሃንንም ያቀፈ ነው፤ ይኸውም አላህ ከባሮቹ ለሚሻው ሰው በእርሱ በመደሰቱ ምክንያት የቅኑ መንገድን፣ የጽናትን፣ የዕውቀትንና የሌሎችንም ብርሃናት ይከፍትለታል።"
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "የሁለቱ ሶሐቦች የዐባድ ኢብኑ ቢሽርና የኡሰይድ ኢብኑ ሑደይር ከራማ፤ የላቀው አላህ ብርሃን በሌለበት ጨለማ ሌሊት መንገዳቸውን ስላበራላቸው።",
+    "ጥራት የተገባው አላህ ውዴታውን ፈልጎ የሚወደውንና የሚደሰትበትን ለመፈጸም ከቤቱ የወጣን ሁሉ ይረዳል።",
+    "አላህ ለእነዚህ ሁለት ሶሐቦች የገለጸው የሚታይ ብርሃን መንፈሳዊ ብርሃንንም ያቀፈ ነው፤ ይኸውም አላህ ከባሮቹ ለሚሻው ሰው በእርሱ በመደሰቱ ምክንያት የቅኑ መንገድን፣ የጽናትን፣ የዕውቀትንና የሌሎችንም ብርሃናት ይከፍትለታል።"
+   ],
+   "backSentences": [
+    "The wonder granted to the two Companions Abbad ibn Bishr and Usayd ibn Hudayr;",
+    "in that Allah the Exalted lit their road for them on a dark night with no light in it.",
+    "Allah, Glorified is He, helps everyone who leaves his house seeking His pleasure and doing what He loves and is pleased with.",
+    "The physical light that Allah showed to these two Companions contains a light of meaning, which is that Allah opens to whom He wills of His servants the lights of guidance, uprightness, knowledge and others, because of His pleasure with them."
+   ],
+   "backTranslation": "The wonder granted to the two Companions Abbad ibn Bishr and Usayd ibn Hudayr; in that Allah the Exalted lit their road for them on a dark night with no light in it. Allah, Glorified is He, helps everyone who leaves his house seeking His pleasure and doing what He loves and is pleased with. The physical light that Allah showed to these two Companions contains a light of meaning, which is that Allah opens to whom He wills of His servants the lights of guidance, uprightness, knowledge and others, because of His pleasure with them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -8317,6 +8658,10 @@
   {
    "id": "3387:benefits",
    "reason": "Sentence 1 quotes in parentheses two hadiths, «إن قلوب بني آدم بين أصبعين من أصابع الرحمن» and «كتب الله التوراة بيده», which stand word for word in no HadeethEnc Arabic text in our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3446:sharh",
+   "reason": "Sentence 8 brings, in quotation marks, the Prophet's words «الحج المبرور ليس له جزاء إلا الجنة» (the checker finds only near 65626, another wording), and sentences 28-29 «استغفروا لأخيكم، واسألوا له التثبيت؛ فإنه الآن يسأل», hadiths that stand word for word in no HadeethEnc Arabic text in our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as in ha. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
