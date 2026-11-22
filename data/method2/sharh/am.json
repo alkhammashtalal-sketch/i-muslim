@@ -12256,6 +12256,311 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3745:sharh",
+   "hadith": "3745",
+   "field": "sharh",
+   "ar": "الفقراء والمساكين يدخلون الجنة قبل الأغنياء؛ وذلك لأنهم فقراء لا مال لهم يحاسبون عليه، وإكرامًا من الله تعالى لهم، وتعويضًا لهم على ما فاتهم من نعيم الدنيا وزينتها، أما أصحاب الحظ الفاني من أرباب الأموال والمناصب فهم محبوسون في عرصات القيامة لطول حسابهم في المتاعب بسبب كثرة أموالهم، وتوسيع جاههم، وتلذذهم بهما في الدنيا، وتمتعهم على وفق شهوات النفس والهوى، فإن حلال الدنيا حساب وحرامها عقاب، والفقراء من هذا براء، وأكثر من يدخل النار النساء؛ لأنهن يكثرن الشكاية وينكرن جميل الأزواج.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3745",
+   "sentences": [
+    "ድሆችና ምስኪኖች ከሀብታሞች በፊት ጀነት ይገባሉ፤",
+    "ይህም የሆነው ድሆች በመሆናቸውና የሚተሳሰቡበት ገንዘብ ስለሌላቸው፣ ከአላህ ተዓላ ዘንድ ለእነርሱ የተሰጠ ክብር በመሆኑና ካመለጣቸው የዱንያ ጸጋና ጌጥ ካሳ በመሆኑ ነው፤ የጠፊው እድል ባለቤቶች የሆኑት የገንዘብና የሥልጣን ባለቤቶች ግን በገንዘባቸው ብዛት፣ በክብራቸው ስፋት፣ በዱንያ በሁለቱም በመደሰታቸውና የነፍስንና የዝንባሌን ስሜት ተከትለው በመጠቀማቸው ምክንያት በችግር ውስጥ ሒሳባቸው ስለሚረዝም በትንሳኤ ቀን አደባባዮች ይታገዳሉ፤ የዱንያ የተፈቀደው ሒሳብ፣ የተከለከለውም ቅጣት ነውና፤ ድሆች ደግሞ ከዚህ ነጻ ናቸው፤ እሳት ከሚገቡት ሰዎች አብዛኞቹ ሴቶች ናቸው፤",
+    "ምክንያቱም ብዙ ጊዜ ያማርራሉ፣ የባሎቻቸውንም ውለታ ይክዳሉ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ድሆችና ምስኪኖች ከሀብታሞች በፊት ጀነት ይገባሉ፤ ይህም የሆነው ድሆች በመሆናቸውና የሚተሳሰቡበት ገንዘብ ስለሌላቸው፣ ከአላህ ተዓላ ዘንድ ለእነርሱ የተሰጠ ክብር በመሆኑና ካመለጣቸው የዱንያ ጸጋና ጌጥ ካሳ በመሆኑ ነው፤ የጠፊው እድል ባለቤቶች የሆኑት የገንዘብና የሥልጣን ባለቤቶች ግን በገንዘባቸው ብዛት፣ በክብራቸው ስፋት፣ በዱንያ በሁለቱም በመደሰታቸውና የነፍስንና የዝንባሌን ስሜት ተከትለው በመጠቀማቸው ምክንያት በችግር ውስጥ ሒሳባቸው ስለሚረዝም በትንሳኤ ቀን አደባባዮች ይታገዳሉ፤ የዱንያ የተፈቀደው ሒሳብ፣ የተከለከለውም ቅጣት ነውና፤ ድሆች ደግሞ ከዚህ ነጻ ናቸው፤ እሳት ከሚገቡት ሰዎች አብዛኞቹ ሴቶች ናቸው፤ ምክንያቱም ብዙ ጊዜ ያማርራሉ፣ የባሎቻቸውንም ውለታ ይክዳሉ።",
+   "backSentences": [
+    "The poor and the needy enter Paradise before the rich;",
+    "That is because they are poor and have no wealth to be reckoned for, because it is an honour given to them from Allah, exalted be He, and a compensation for the delights and adornment of this world they missed; but the owners of the passing fortune, the owners of wealth and authority, are held back in the plains of the Day of Resurrection, because their reckoning grows long in hardship owing to the abundance of their wealth, the breadth of their standing, their enjoying both in this world and their using them following the passion of the self and inclination; for what is permitted of this world is reckoning, and what is forbidden is punishment; and the poor are free of this; most of the people who enter the Fire are women;",
+    "because they often complain and deny their husbands' kindness."
+   ],
+   "backTranslation": "The poor and the needy enter Paradise before the rich; That is because they are poor and have no wealth to be reckoned for, because it is an honour given to them from Allah, exalted be He, and a compensation for the delights and adornment of this world they missed; but the owners of the passing fortune, the owners of wealth and authority, are held back in the plains of the Day of Resurrection, because their reckoning grows long in hardship owing to the abundance of their wealth, the breadth of their standing, their enjoying both in this world and their using them following the passion of the self and inclination; for what is permitted of this world is reckoning, and what is forbidden is punishment; and the poor are free of this; most of the people who enter the Fire are women; because they often complain and deny their husbands' kindness.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.jannah",
+    "s.nar",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3745:benefits",
+   "hadith": "3745",
+   "field": "benefits",
+   "ar": [
+    "إخبار النبي صلى الله عليه وسلم بالمغيبات بأحوال أهل الجنة والنار.",
+    "أول من يدخل الجنة المساكين والفقراء، إكرامًا لهم على ما فاتهم من نعيم الدنيا.",
+    "لا ينفع مال ولا بنون يوم القيامة إلا من أتى الله بقلب سليم.",
+    "النساء اللاتي يعصين ربهن وينكرن الجميل ويكفرن العشير يدخلن النار.",
+    "المال مسؤولية كبيرة عند الله تعالى، فينبغي على مالكه أن يضعه حيث أمر الله ليكون حسابه يوم القيامة يسيرا.",
+    "فضل الفقراء الصابرين على الضراء.",
+    "أن الذين يؤدون حقوق المال، ويسلمون من فتنته هم الأقلون، وأن الكفار يدخلون النار ولا يحبسون عنها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3745",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ስለ ሩቅ ሚስጥሮች፣ ስለ ጀነትና ስለ እሳት ሰዎች ሁኔታ መናገራቸው።",
+    "ጀነት ቀድመው የሚገቡት ምስኪኖችና ድሆች ናቸው፣ ይህም ካመለጣቸው የዱንያ ጸጋ አንጻር ለእነርሱ የተሰጠ ክብር ነው።",
+    "በትንሳኤ ቀን «لا ينفع مال ولا بنون»፣ \"ገንዘብም ልጆችም በማይጠቅሙበት\" [26:88]፣ \"ወደ አላህ በንጹህ ልብ የመጣ ሰው ቢኾን እንጅ፡፡\" [26:89]።",
+    "ጌታቸውን የሚያምፁ፣ ውለታን የሚክዱና የባሎቻቸውን መልካምነት የሚክዱ ሴቶች እሳት ይገባሉ።",
+    "ገንዘብ በአላህ ተዓላ ዘንድ ትልቅ ኃላፊነት ነው፣ ስለዚህ ባለቤቱ በትንሳኤ ቀን ሒሳቡ ቀላል እንዲሆን አላህ ባዘዘው ቦታ ሊያውለው ይገባል።",
+    "በችግር ላይ የሚታገሱ ድሆች ያላቸው ብልጫ።",
+    "የገንዘብን መብቶች የሚወጡና ከፈተናው የሚድኑ ሰዎች ጥቂቶች መሆናቸው፣ ከሓዲያንም እሳት እንደሚገቡና ወደርሷ ከመሄድ እንደማይታገዱ።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ስለ ሩቅ ሚስጥሮች፣ ስለ ጀነትና ስለ እሳት ሰዎች ሁኔታ መናገራቸው።",
+    "ጀነት ቀድመው የሚገቡት ምስኪኖችና ድሆች ናቸው፣ ይህም ካመለጣቸው የዱንያ ጸጋ አንጻር ለእነርሱ የተሰጠ ክብር ነው።",
+    "በትንሳኤ ቀን «لا ينفع مال ولا بنون»፣ \"ገንዘብም ልጆችም በማይጠቅሙበት\" [26:88]፣ \"ወደ አላህ በንጹህ ልብ የመጣ ሰው ቢኾን እንጅ፡፡\" [26:89]።",
+    "ጌታቸውን የሚያምፁ፣ ውለታን የሚክዱና የባሎቻቸውን መልካምነት የሚክዱ ሴቶች እሳት ይገባሉ።",
+    "ገንዘብ በአላህ ተዓላ ዘንድ ትልቅ ኃላፊነት ነው፣ ስለዚህ ባለቤቱ በትንሳኤ ቀን ሒሳቡ ቀላል እንዲሆን አላህ ባዘዘው ቦታ ሊያውለው ይገባል።",
+    "በችግር ላይ የሚታገሱ ድሆች ያላቸው ብልጫ።",
+    "የገንዘብን መብቶች የሚወጡና ከፈተናው የሚድኑ ሰዎች ጥቂቶች መሆናቸው፣ ከሓዲያንም እሳት እንደሚገቡና ወደርሷ ከመሄድ እንደማይታገዱ።"
+   ],
+   "backSentences": [
+    "The Prophet, may Allah's blessing and peace be upon him, telling of hidden secrets, of the state of the people of Paradise and of the Fire.",
+    "Those who enter Paradise first are the needy and the poor; this is an honour given to them for the delights of this world they missed.",
+    "On the Day of Resurrection «لا ينفع مال ولا بنون», \"on which wealth and children do not benefit\" [26:88], \"Except whoever comes to Allah with a pure heart.\" [26:89].",
+    "Women who disobey their Lord, deny kindness and deny the goodness of their husbands enter the Fire.",
+    "Wealth is a great responsibility before Allah, exalted be He; so its owner should spend it where Allah commanded, so that his reckoning may be easy on the Day of Resurrection.",
+    "The merit of the poor who are patient in hardship.",
+    "That those who fulfil the dues of wealth and are saved from its trial are few, and that the unbelievers enter the Fire and are not held back from going to it."
+   ],
+   "backTranslation": "The Prophet, may Allah's blessing and peace be upon him, telling of hidden secrets, of the state of the people of Paradise and of the Fire. Those who enter Paradise first are the needy and the poor; this is an honour given to them for the delights of this world they missed. On the Day of Resurrection «لا ينفع مال ولا بنون», \"on which wealth and children do not benefit\" [26:88], \"Except whoever comes to Allah with a pure heart.\" [26:89]. Women who disobey their Lord, deny kindness and deny the goodness of their husbands enter the Fire. Wealth is a great responsibility before Allah, exalted be He; so its owner should spend it where Allah commanded, so that his reckoning may be easy on the Day of Resurrection. The merit of the poor who are patient in hardship. That those who fulfil the dues of wealth and are saved from its trial are few, and that the unbelievers enter the Fire and are not held back from going to it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.jannah",
+    "s.nabi",
+    "s.nar",
+    "s.qiyamah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "لا ينفع مال ولا بنون",
+     "sura": 26,
+     "aya": 88,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "amharic_sadiq",
+     "text": "ገንዘብም ልጆችም በማይጠቅሙበት"
+    },
+    {
+     "ar": "إلا من أتى الله بقلب سليم",
+     "sura": 26,
+     "aya": 89,
+     "whole": true,
+     "sourceKey": "amharic_sadiq",
+     "text": "ወደ አላህ በንጹህ ልብ የመጣ ሰው ቢኾን እንጅ፡፡"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3754:sharh",
+   "hadith": "3754",
+   "field": "sharh",
+   "ar": "يخبر صلى الله عليه وسلم في هذا الحديث أن المهنة التي كان زكريا -عليه السلام- يتكسب منها: هي مهنة النجارة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3754",
+   "sentences": [
+    "በዚህ ሐዲስ ውስጥ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ዘከሪያ ዐለይሂ ሰላም ኑሮውን ያገኝበት የነበረው ሙያ የአናጺነት ሙያ እንደነበረ ይናገራሉ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "በዚህ ሐዲስ ውስጥ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ዘከሪያ ዐለይሂ ሰላም ኑሮውን ያገኝበት የነበረው ሙያ የአናጺነት ሙያ እንደነበረ ይናገራሉ።",
+   "backSentences": [
+    "In this hadith the Prophet, may Allah's blessing and peace be upon him, tells that the trade by which Zakariyya, peace be upon him, earned his living was the trade of carpentry."
+   ],
+   "backTranslation": "In this hadith the Prophet, may Allah's blessing and peace be upon him, tells that the trade by which Zakariyya, peace be upon him, earned his living was the trade of carpentry.",
+   "glossaryTerms": [
+    "s.as",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3754:benefits",
+   "hadith": "3754",
+   "field": "benefits",
+   "ar": [
+    "فضل العمل والصناعات اقتداء بسلوك الأنبياء -عليهم السلام-.",
+    "جواز الصنائع وأن النجارة لا تسقط المروءة وأنها صنعة فاضلة.",
+    "فضيلة لزكريا -صلى الله عليه وسلم-، فإنه كان صانعا يأكل من كسبه.",
+    "سعي الأنبياء -عليهم الصلاة والسلام- إلى تحصيل مكاسبهم من عمل أيديهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3754",
+   "sentences": [
+    "የነቢያትን ዐለይሂሙ ሰላም ፈለግ በመከተል የሥራና የሙያ ብልጫ።",
+    "ሙያዎች የተፈቀዱ መሆናቸው፣ አናጺነት የሰውን ክብር እንደማያጎድልና የተከበረች ሙያ እንደሆነች።",
+    "ለዘከሪያ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ያለው ብልጫ፣ እርሱ ከድካሙ የሚበላ ባለሙያ ነበርና።",
+    "ነቢያት የአላህ ሶላትና ሰላም በእነርሱ ላይ ይስፈን ገቢያቸውን ከእጃቸው ሥራ ለማግኘት መጣራቸው።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "የነቢያትን ዐለይሂሙ ሰላም ፈለግ በመከተል የሥራና የሙያ ብልጫ።",
+    "ሙያዎች የተፈቀዱ መሆናቸው፣ አናጺነት የሰውን ክብር እንደማያጎድልና የተከበረች ሙያ እንደሆነች።",
+    "ለዘከሪያ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ያለው ብልጫ፣ እርሱ ከድካሙ የሚበላ ባለሙያ ነበርና።",
+    "ነቢያት የአላህ ሶላትና ሰላም በእነርሱ ላይ ይስፈን ገቢያቸውን ከእጃቸው ሥራ ለማግኘት መጣራቸው።"
+   ],
+   "backSentences": [
+    "The merit of work and crafts, following the way of the prophets, peace be upon them.",
+    "That crafts are permitted, that carpentry does not lessen a person's dignity and is an honoured craft.",
+    "A merit belonging to Zakariyya, may Allah's blessing and peace be upon him, for he was a craftsman who ate from his toil.",
+    "The prophets, may Allah's blessing and peace be upon them, striving to obtain their earnings from the work of their hands."
+   ],
+   "backTranslation": "The merit of work and crafts, following the way of the prophets, peace be upon them. That crafts are permitted, that carpentry does not lessen a person's dignity and is an honoured craft. A merit belonging to Zakariyya, may Allah's blessing and peace be upon him, for he was a craftsman who ate from his toil. The prophets, may Allah's blessing and peace be upon them, striving to obtain their earnings from the work of their hands.",
+   "glossaryTerms": [
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.as": "«عليه السلام» here is the plural formula «عليهم السلام» (on the prophets, sentence 1), given in the plural «ዐለይሂሙ ሰላም», not the singular «ዐለይሂ ሰላም»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3757:sharh",
+   "hadith": "3757",
+   "field": "sharh",
+   "ar": "كان المقداد ومن معه رضي الله عنهم بعد أن يحلبوا الشاة ويشربوا نصيبهم من اللَّبن يرفعون نصيبه صلى الله عليه وسلم ، حتى يأتي ليشربه، فكان صلى الله عليه وسلم إذا جاءهم من الليل وهم نيام سلَّم عليهم تسليمًا بصوت متوسط بين أقل الجهر وما فوقه، بحيث لا يوقظ نائما، وفي نفس الوقت يسمع اليقظان منهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3757",
+   "sentences": [
+    "ሚቅዳድና አብረውት የነበሩት አላህ መልካም ሥራቸውን ይውደድላቸውና በጓን አልበው የራሳቸውን የወተት ድርሻ ከጠጡ በኋላ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መጥተው እስኪጠጡት ድረስ የእርሳቸውን ድርሻ ያስቀምጡላቸው ነበር፤ እርሳቸውም እነርሱ ተኝተው ሳሉ በሌሊት ወደ እነርሱ በመጡ ጊዜ ከዝቅተኛው ድምፅና ከዚያ በላይ ባለው መካከል በሆነ መካከለኛ ድምፅ ሰላምታ ያቀርቡላቸው ነበር፤ በዚህም «لا يوقظ نائما»፣ በዚያው ጊዜም ከእነርሱ መካከል «يسمع اليقظان»።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ሚቅዳድና አብረውት የነበሩት አላህ መልካም ሥራቸውን ይውደድላቸውና በጓን አልበው የራሳቸውን የወተት ድርሻ ከጠጡ በኋላ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መጥተው እስኪጠጡት ድረስ የእርሳቸውን ድርሻ ያስቀምጡላቸው ነበር፤ እርሳቸውም እነርሱ ተኝተው ሳሉ በሌሊት ወደ እነርሱ በመጡ ጊዜ ከዝቅተኛው ድምፅና ከዚያ በላይ ባለው መካከል በሆነ መካከለኛ ድምፅ ሰላምታ ያቀርቡላቸው ነበር፤ በዚህም «لا يوقظ نائما»፣ በዚያው ጊዜም ከእነርሱ መካከል «يسمع اليقظان»።",
+   "backSentences": [
+    "After al-Miqdad and those who were with him, may Allah be pleased with their good deeds, milked the sheep and drank their own share of the milk, they would set aside the share of the Prophet, may Allah's blessing and peace be upon him, until he came and drank it; and when he came to them at night while they were asleep, he would greet them with a middle voice between the lowest voice and what is above it; thus «لا يوقظ نائما», and at the same time, among them, «يسمع اليقظان»."
+   ],
+   "backTranslation": "After al-Miqdad and those who were with him, may Allah be pleased with their good deeds, milked the sheep and drank their own share of the milk, they would set aside the share of the Prophet, may Allah's blessing and peace be upon him, until he came and drank it; and when he came to them at night while they were asleep, he would greet them with a middle voice between the lowest voice and what is above it; thus «لا يوقظ نائما», and at the same time, among them, «يسمع اليقظان».",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا يوقظ نائما",
+    "يسمع اليقظان"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يوقظ نائما",
+     "why": "sentence"
+    },
+    {
+     "ar": "يسمع اليقظان",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3757:benefits",
+   "hadith": "3757",
+   "field": "benefits",
+   "ar": [
+    "مشروعية السلام على قوم فيهم نيام، ولكن السنة ألا يرفع صوته بحيث يسمع اليقظان ولا يوقظ النائم.",
+    "مشروعية حفظ الطعام للغائب.",
+    "جواز الدخول على الأهل ليلًا إذا لم يكن في سفر.",
+    "بيان الشدة والضيق الذي كان يعيشه النبي -صلى الله عليه وسلم- وأصحابه.",
+    "بيان لعظيم خلق رسول -صلى الله عليه وسلم- وتعليمه آداب التسليم.",
+    "تواضع النبي -صلى الله عليه وسلم- لأصحابه، فإنه كان يخالط الصغير والكبير لا كما هو حال كثير من عظماء اليوم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3757",
+   "sentences": [
+    "ተኝተው ያሉ ሰዎች ባሉበት ሕዝብ ላይ ሰላምታ ማቅረብ የተደነገገ መሆኑ፣ ነገር ግን ሱናው ነቅቶ ያለው እንዲሰማ፣ የተኛውንም እንዳይቀሰቅስ አድርጎ ድምፁን ከፍ አለማድረግ ነው።",
+    "ለሌለ ሰው ምግብን ማስቀመጥ የተደነገገ መሆኑ።",
+    "ከጉዞ የሚመለስ ካልሆነ በሌሊት ወደ ቤተሰብ መግባት የተፈቀደ መሆኑ።",
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ባልደረቦቻቸውም ይኖሩበት የነበረውን ችግርና ጥበት መግለጹ።",
+    "የመልክተኛው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የሥነ ምግባራቸውን ታላቅነትና የሰላምታ አሰጣጥ ሥርዓትን ማስተማራቸውን መግለጹ።",
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ለባልደረቦቻቸው የነበራቸው ትሕትና፣ ትንሹንም ትልቁንም ይቀላቀሉ ነበርና፣ እንደ ብዙዎቹ የዛሬዎቹ ታላላቅ ሰዎች ሁኔታ አይደለም።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "ተኝተው ያሉ ሰዎች ባሉበት ሕዝብ ላይ ሰላምታ ማቅረብ የተደነገገ መሆኑ፣ ነገር ግን ሱናው ነቅቶ ያለው እንዲሰማ፣ የተኛውንም እንዳይቀሰቅስ አድርጎ ድምፁን ከፍ አለማድረግ ነው።",
+    "ለሌለ ሰው ምግብን ማስቀመጥ የተደነገገ መሆኑ።",
+    "ከጉዞ የሚመለስ ካልሆነ በሌሊት ወደ ቤተሰብ መግባት የተፈቀደ መሆኑ።",
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ባልደረቦቻቸውም ይኖሩበት የነበረውን ችግርና ጥበት መግለጹ።",
+    "የመልክተኛው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የሥነ ምግባራቸውን ታላቅነትና የሰላምታ አሰጣጥ ሥርዓትን ማስተማራቸውን መግለጹ።",
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ለባልደረቦቻቸው የነበራቸው ትሕትና፣ ትንሹንም ትልቁንም ይቀላቀሉ ነበርና፣ እንደ ብዙዎቹ የዛሬዎቹ ታላላቅ ሰዎች ሁኔታ አይደለም።"
+   ],
+   "backSentences": [
+    "That greeting people among whom there are sleepers is legislated, but the Sunnah is not to raise one's voice, so that the one awake hears and the one asleep is not woken.",
+    "That keeping food for someone who is absent is legislated.",
+    "That entering upon the family at night is permitted if one is not returning from a journey.",
+    "It shows the hardship and straitness in which the Prophet, may Allah's blessing and peace be upon him, and his companions lived.",
+    "It shows the greatness of the character of the Messenger, may Allah's blessing and peace be upon him, and his teaching the manners of greeting.",
+    "The humility of the Prophet, may Allah's blessing and peace be upon him, towards his companions, for he mixed with young and old, unlike the state of many of today's great people."
+   ],
+   "backTranslation": "That greeting people among whom there are sleepers is legislated, but the Sunnah is not to raise one's voice, so that the one awake hears and the one asleep is not woken. That keeping food for someone who is absent is legislated. That entering upon the family at night is permitted if one is not returning from a journey. It shows the hardship and straitness in which the Prophet, may Allah's blessing and peace be upon him, and his companions lived. It shows the greatness of the character of the Messenger, may Allah's blessing and peace be upon him, and his teaching the manners of greeting. The humility of the Prophet, may Allah's blessing and peace be upon him, towards his companions, for he mixed with young and old, unlike the state of many of today's great people.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
