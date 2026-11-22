@@ -12125,6 +12125,311 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3745:sharh",
+   "hadith": "3745",
+   "field": "sharh",
+   "ar": "الفقراء والمساكين يدخلون الجنة قبل الأغنياء؛ وذلك لأنهم فقراء لا مال لهم يحاسبون عليه، وإكرامًا من الله تعالى لهم، وتعويضًا لهم على ما فاتهم من نعيم الدنيا وزينتها، أما أصحاب الحظ الفاني من أرباب الأموال والمناصب فهم محبوسون في عرصات القيامة لطول حسابهم في المتاعب بسبب كثرة أموالهم، وتوسيع جاههم، وتلذذهم بهما في الدنيا، وتمتعهم على وفق شهوات النفس والهوى، فإن حلال الدنيا حساب وحرامها عقاب، والفقراء من هذا براء، وأكثر من يدخل النار النساء؛ لأنهن يكثرن الشكاية وينكرن جميل الأزواج.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3745",
+   "sentences": [
+    "فقیران او مسکینان له شتمنو مخکې جنت ته ننوځي؛",
+    "دا ځکه چې دوی فقیران دي، داسې مال نه لري چې حساب پرې ورسره وشي، او دا د الله تعالی له لوري د دوی لپاره درناوی دی، او د هغو نعمتونو او ښکلا بدله ده چې د دنیا څخه ترې پاتې شوي دي؛ خو د فاني برخې خاوندان، یعنې د مالونو او منصبونو خاوندان، د قیامت په میدانونو کې بند ساتل کېږي، ځکه چې د خپلو مالونو د زیاتوالي، د خپل مقام د پراخوالي، په دنیا کې له دواړو څخه د خوند اخیستو، او د نفس د غوښتنو او هوا سره سم د ګټې اخیستو له امله په ستونزو کې یې حساب اوږدېږي؛ ځکه چې د دنیا روا شیان حساب لري او ناروا یې عذاب، او فقیران له دې څخه پاک دي؛ او ډېری هغه کسان چې اور ته ننوځي ښځې دي؛",
+    "ځکه چې دوی ډېر شکایت کوي او د خپلو مېړونو د ښېګڼې انکار کوي."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "فقیران او مسکینان له شتمنو مخکې جنت ته ننوځي؛ دا ځکه چې دوی فقیران دي، داسې مال نه لري چې حساب پرې ورسره وشي، او دا د الله تعالی له لوري د دوی لپاره درناوی دی، او د هغو نعمتونو او ښکلا بدله ده چې د دنیا څخه ترې پاتې شوي دي؛ خو د فاني برخې خاوندان، یعنې د مالونو او منصبونو خاوندان، د قیامت په میدانونو کې بند ساتل کېږي، ځکه چې د خپلو مالونو د زیاتوالي، د خپل مقام د پراخوالي، په دنیا کې له دواړو څخه د خوند اخیستو، او د نفس د غوښتنو او هوا سره سم د ګټې اخیستو له امله په ستونزو کې یې حساب اوږدېږي؛ ځکه چې د دنیا روا شیان حساب لري او ناروا یې عذاب، او فقیران له دې څخه پاک دي؛ او ډېری هغه کسان چې اور ته ننوځي ښځې دي؛ ځکه چې دوی ډېر شکایت کوي او د خپلو مېړونو د ښېګڼې انکار کوي.",
+   "backSentences": [
+    "The poor and the needy enter Paradise before the rich;",
+    "That is because they are poor and have no wealth for which they would be reckoned, and this is an honour for them from Allah the Exalted, and a compensation for the delights and adornment of this world that they missed; but the owners of the passing share, that is, the owners of wealth and positions, are held back in the plains of the Resurrection, because their reckoning grows long in hardship owing to the abundance of their wealth, the breadth of their standing, their enjoying both in this world, and their profiting in keeping with the desires of the self and whim; for the lawful things of this world carry reckoning and its unlawful things punishment, and the poor are free of this; and most of those who enter the Fire are women;",
+    "because they complain a great deal and deny the kindness of their husbands."
+   ],
+   "backTranslation": "The poor and the needy enter Paradise before the rich; That is because they are poor and have no wealth for which they would be reckoned, and this is an honour for them from Allah the Exalted, and a compensation for the delights and adornment of this world that they missed; but the owners of the passing share, that is, the owners of wealth and positions, are held back in the plains of the Resurrection, because their reckoning grows long in hardship owing to the abundance of their wealth, the breadth of their standing, their enjoying both in this world, and their profiting in keeping with the desires of the self and whim; for the lawful things of this world carry reckoning and its unlawful things punishment, and the poor are free of this; and most of those who enter the Fire are women; because they complain a great deal and deny the kindness of their husbands.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.jannah",
+    "s.nar",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3745:benefits",
+   "hadith": "3745",
+   "field": "benefits",
+   "ar": [
+    "إخبار النبي صلى الله عليه وسلم بالمغيبات بأحوال أهل الجنة والنار.",
+    "أول من يدخل الجنة المساكين والفقراء، إكرامًا لهم على ما فاتهم من نعيم الدنيا.",
+    "لا ينفع مال ولا بنون يوم القيامة إلا من أتى الله بقلب سليم.",
+    "النساء اللاتي يعصين ربهن وينكرن الجميل ويكفرن العشير يدخلن النار.",
+    "المال مسؤولية كبيرة عند الله تعالى، فينبغي على مالكه أن يضعه حيث أمر الله ليكون حسابه يوم القيامة يسيرا.",
+    "فضل الفقراء الصابرين على الضراء.",
+    "أن الذين يؤدون حقوق المال، ويسلمون من فتنته هم الأقلون، وأن الكفار يدخلون النار ولا يحبسون عنها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3745",
+   "sentences": [
+    "د نبي صلی الله علیه وسلم له خوا د غیبو خبر ورکول، د جنت او اور د خلکو د حالاتو په اړه.",
+    "لومړي کسان چې جنت ته ننوځي مسکینان او فقیران دي، د هغو د دنیا د نعمتونو په بدل کې چې ترې پاتې شوي، د دوی د درناوي لپاره.",
+    "د قیامت په ورځ «لا ينفع مال ولا بنون»، \"نه مال ګټه رسوي او نه زامن\" [26:88]، \"پرته له دې چې څوك په روغ زړه الله ته ورغلى وي.\" [26:89].",
+    "هغه ښځې چې د خپل رب نافرماني کوي، د ښېګڼې انکار کوي او د خپل مېړه ناشکري کوي، اور ته ننوځي.",
+    "مال د الله تعالی په وړاندې لوی مسؤلیت دی، نو د هغه په خاوند لازمه ده چې هغه هلته ولګوي چې الله امر کړی، ترڅو د قیامت په ورځ یې حساب اسانه شي.",
+    "په سختیو صبر کوونکو فقیرانو فضیلت.",
+    "دا چې هغه کسان چې د مال حقونه ادا کوي او د هغه له فتنې خلاص پاتې کېږي ډېر لږ دي، او دا چې کافران اور ته ننوځي او هلته له تګ څخه نه ایسارېږي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "د نبي صلی الله علیه وسلم له خوا د غیبو خبر ورکول، د جنت او اور د خلکو د حالاتو په اړه.",
+    "لومړي کسان چې جنت ته ننوځي مسکینان او فقیران دي، د هغو د دنیا د نعمتونو په بدل کې چې ترې پاتې شوي، د دوی د درناوي لپاره.",
+    "د قیامت په ورځ «لا ينفع مال ولا بنون»، \"نه مال ګټه رسوي او نه زامن\" [26:88]، \"پرته له دې چې څوك په روغ زړه الله ته ورغلى وي.\" [26:89].",
+    "هغه ښځې چې د خپل رب نافرماني کوي، د ښېګڼې انکار کوي او د خپل مېړه ناشکري کوي، اور ته ننوځي.",
+    "مال د الله تعالی په وړاندې لوی مسؤلیت دی، نو د هغه په خاوند لازمه ده چې هغه هلته ولګوي چې الله امر کړی، ترڅو د قیامت په ورځ یې حساب اسانه شي.",
+    "په سختیو صبر کوونکو فقیرانو فضیلت.",
+    "دا چې هغه کسان چې د مال حقونه ادا کوي او د هغه له فتنې خلاص پاتې کېږي ډېر لږ دي، او دا چې کافران اور ته ننوځي او هلته له تګ څخه نه ایسارېږي."
+   ],
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, telling of the unseen, about the states of the people of Paradise and the Fire.",
+    "The first to enter Paradise are the needy and the poor, as an honour for them in return for the delights of this world they missed.",
+    "On the Day of Resurrection «لا ينفع مال ولا بنون», \"neither wealth brings benefit nor sons\" [26:88], \"except whoever comes to Allah with a sound heart.\" [26:89].",
+    "Women who disobey their Lord, deny kindness and are ungrateful to their husbands enter the Fire.",
+    "Wealth is a great responsibility before Allah the Exalted, so its owner must spend it where Allah commanded, so that his reckoning becomes easy on the Day of Resurrection.",
+    "The merit of the poor who are patient in hardships.",
+    "That those who pay the dues of wealth and stay safe from its trial are very few, and that the unbelievers enter the Fire and are not held back from going there."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, telling of the unseen, about the states of the people of Paradise and the Fire. The first to enter Paradise are the needy and the poor, as an honour for them in return for the delights of this world they missed. On the Day of Resurrection «لا ينفع مال ولا بنون», \"neither wealth brings benefit nor sons\" [26:88], \"except whoever comes to Allah with a sound heart.\" [26:89]. Women who disobey their Lord, deny kindness and are ungrateful to their husbands enter the Fire. Wealth is a great responsibility before Allah the Exalted, so its owner must spend it where Allah commanded, so that his reckoning becomes easy on the Day of Resurrection. The merit of the poor who are patient in hardships. That those who pay the dues of wealth and stay safe from its trial are very few, and that the unbelievers enter the Fire and are not held back from going there.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.jannah",
+    "s.nabi",
+    "s.nar",
+    "s.qiyamah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "لا ينفع مال ولا بنون",
+     "sura": 26,
+     "aya": 88,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "pashto_rwwad",
+     "text": "نه مال ګټه رسوي او نه زامن"
+    },
+    {
+     "ar": "إلا من أتى الله بقلب سليم",
+     "sura": 26,
+     "aya": 89,
+     "whole": true,
+     "sourceKey": "pashto_rwwad",
+     "text": "پرته له دې چې څوك په روغ زړه الله ته ورغلى وي."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3754:sharh",
+   "hadith": "3754",
+   "field": "sharh",
+   "ar": "يخبر صلى الله عليه وسلم في هذا الحديث أن المهنة التي كان زكريا -عليه السلام- يتكسب منها: هي مهنة النجارة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3754",
+   "sentences": [
+    "نبي صلی الله علیه وسلم په دې حدیث کې خبر ورکوي چې هغه کسب چې زکریا علیه السلام به ترې روزي ګټله، د ترکاڼۍ کسب و."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي صلی الله علیه وسلم په دې حدیث کې خبر ورکوي چې هغه کسب چې زکریا علیه السلام به ترې روزي ګټله، د ترکاڼۍ کسب و.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells in this hadith that the trade from which Zakariyya, peace be upon him, earned his living was the trade of carpentry."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells in this hadith that the trade from which Zakariyya, peace be upon him, earned his living was the trade of carpentry.",
+   "glossaryTerms": [
+    "s.as",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3754:benefits",
+   "hadith": "3754",
+   "field": "benefits",
+   "ar": [
+    "فضل العمل والصناعات اقتداء بسلوك الأنبياء -عليهم السلام-.",
+    "جواز الصنائع وأن النجارة لا تسقط المروءة وأنها صنعة فاضلة.",
+    "فضيلة لزكريا -صلى الله عليه وسلم-، فإنه كان صانعا يأكل من كسبه.",
+    "سعي الأنبياء -عليهم الصلاة والسلام- إلى تحصيل مكاسبهم من عمل أيديهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3754",
+   "sentences": [
+    "د انبیاوو علیهم السلام د سلوک په پیروۍ کې د کار او صنعتونو فضیلت.",
+    "د صنعتونو جواز، او دا چې ترکاڼي د انسان عزت نه کموي او یو غوره صنعت دی.",
+    "د زکریا صلی الله علیه وسلم فضیلت، ځکه چې هغه صنعتګر و او له خپلې ګټې یې خوړل.",
+    "د انبیاوو علیهم السلام هڅه چې خپله روزي د خپلو لاسونو له کار څخه ترلاسه کړي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "د انبیاوو علیهم السلام د سلوک په پیروۍ کې د کار او صنعتونو فضیلت.",
+    "د صنعتونو جواز، او دا چې ترکاڼي د انسان عزت نه کموي او یو غوره صنعت دی.",
+    "د زکریا صلی الله علیه وسلم فضیلت، ځکه چې هغه صنعتګر و او له خپلې ګټې یې خوړل.",
+    "د انبیاوو علیهم السلام هڅه چې خپله روزي د خپلو لاسونو له کار څخه ترلاسه کړي."
+   ],
+   "backSentences": [
+    "The merit of work and crafts in following the conduct of the prophets, peace be upon them.",
+    "The permissibility of crafts, and that carpentry does not lessen a person's dignity and is an excellent craft.",
+    "The merit of Zakariyya, peace and blessings of Allah be upon him, for he was a craftsman and ate from his own earnings.",
+    "The striving of the prophets, peace be upon them, to obtain their livelihood from the work of their own hands."
+   ],
+   "backTranslation": "The merit of work and crafts in following the conduct of the prophets, peace be upon them. The permissibility of crafts, and that carpentry does not lessen a person's dignity and is an excellent craft. The merit of Zakariyya, peace and blessings of Allah be upon him, for he was a craftsman and ate from his own earnings. The striving of the prophets, peace be upon them, to obtain their livelihood from the work of their own hands.",
+   "glossaryTerms": [
+    "s.as",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليهم الصلاة والسلام» (on the prophets, sentence 4), given as the blessing formula «علیهم السلام», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3757:sharh",
+   "hadith": "3757",
+   "field": "sharh",
+   "ar": "كان المقداد ومن معه رضي الله عنهم بعد أن يحلبوا الشاة ويشربوا نصيبهم من اللَّبن يرفعون نصيبه صلى الله عليه وسلم ، حتى يأتي ليشربه، فكان صلى الله عليه وسلم إذا جاءهم من الليل وهم نيام سلَّم عليهم تسليمًا بصوت متوسط بين أقل الجهر وما فوقه، بحيث لا يوقظ نائما، وفي نفس الوقت يسمع اليقظان منهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3757",
+   "sentences": [
+    "مقداد او هغه کسان چې ورسره وو رضي الله عنهم به چې کله پسه ولوشه او د شیدو خپله برخه به یې وڅښله، نو د نبي صلی الله علیه وسلم برخه به یې ساتله ترڅو راشي او ویې څښي، او کله به چې هغه صلی الله علیه وسلم د شپې ورته راغی او دوی به ویده وو، نو په داسې منځني غږ به یې سلام پرې اچاوه چې د ټیټ ترین غږ او له هغه پورته غږ ترمنځ و، داسې چې «لا يوقظ نائما»، او په عین وخت کې له دوی څخه «يسمع اليقظان»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "مقداد او هغه کسان چې ورسره وو رضي الله عنهم به چې کله پسه ولوشه او د شیدو خپله برخه به یې وڅښله، نو د نبي صلی الله علیه وسلم برخه به یې ساتله ترڅو راشي او ویې څښي، او کله به چې هغه صلی الله علیه وسلم د شپې ورته راغی او دوی به ویده وو، نو په داسې منځني غږ به یې سلام پرې اچاوه چې د ټیټ ترین غږ او له هغه پورته غږ ترمنځ و، داسې چې «لا يوقظ نائما»، او په عین وخت کې له دوی څخه «يسمع اليقظان».",
+   "backSentences": [
+    "When al-Miqdad and those who were with him, may Allah be pleased with them, had milked the sheep and drunk their own share of the milk, they would keep the share of the Prophet, peace and blessings of Allah be upon him, until he came and drank it; and when he, peace and blessings of Allah be upon him, came to them at night while they were asleep, he would greet them with a middle voice between the lowest voice and the one above it, such that «لا يوقظ نائما», and at the same time, of them, «يسمع اليقظان»."
+   ],
+   "backTranslation": "When al-Miqdad and those who were with him, may Allah be pleased with them, had milked the sheep and drunk their own share of the milk, they would keep the share of the Prophet, peace and blessings of Allah be upon him, until he came and drank it; and when he, peace and blessings of Allah be upon him, came to them at night while they were asleep, he would greet them with a middle voice between the lowest voice and the one above it, such that «لا يوقظ نائما», and at the same time, of them, «يسمع اليقظان».",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا يوقظ نائما",
+    "يسمع اليقظان"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يوقظ نائما",
+     "why": "sentence"
+    },
+    {
+     "ar": "يسمع اليقظان",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3757:benefits",
+   "hadith": "3757",
+   "field": "benefits",
+   "ar": [
+    "مشروعية السلام على قوم فيهم نيام، ولكن السنة ألا يرفع صوته بحيث يسمع اليقظان ولا يوقظ النائم.",
+    "مشروعية حفظ الطعام للغائب.",
+    "جواز الدخول على الأهل ليلًا إذا لم يكن في سفر.",
+    "بيان الشدة والضيق الذي كان يعيشه النبي -صلى الله عليه وسلم- وأصحابه.",
+    "بيان لعظيم خلق رسول -صلى الله عليه وسلم- وتعليمه آداب التسليم.",
+    "تواضع النبي -صلى الله عليه وسلم- لأصحابه، فإنه كان يخالط الصغير والكبير لا كما هو حال كثير من عظماء اليوم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3757",
+   "sentences": [
+    "په داسې خلکو سلام اچول مشروع دي چې په هغوی کې ویده کسان وي، خو سنت دا دی چې خپل غږ دومره پورته نه کړي، داسې چې ویښ یې واوري او ویده نه راویښوي.",
+    "د غائب کس لپاره د خوړو ساتل مشروع دي.",
+    "د شپې له خوا کور ته ننوتل جائز دي که له سفر څخه نه وي راستون شوی.",
+    "د هغه سختۍ او تنګسې بیان چې نبي صلی الله علیه وسلم او د هغه صحابه پکې ژوند کاوه.",
+    "د رسول صلی الله علیه وسلم د لوی اخلاق بیان او د سلام د آدابو ښوونه یې.",
+    "د نبي صلی الله علیه وسلم تواضع له خپلو صحابه وو سره، ځکه چې هغه به له کوچني او لوی سره ګډ و، نه لکه د نن ورځې د ډېرو لویانو حال."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "په داسې خلکو سلام اچول مشروع دي چې په هغوی کې ویده کسان وي، خو سنت دا دی چې خپل غږ دومره پورته نه کړي، داسې چې ویښ یې واوري او ویده نه راویښوي.",
+    "د غائب کس لپاره د خوړو ساتل مشروع دي.",
+    "د شپې له خوا کور ته ننوتل جائز دي که له سفر څخه نه وي راستون شوی.",
+    "د هغه سختۍ او تنګسې بیان چې نبي صلی الله علیه وسلم او د هغه صحابه پکې ژوند کاوه.",
+    "د رسول صلی الله علیه وسلم د لوی اخلاق بیان او د سلام د آدابو ښوونه یې.",
+    "د نبي صلی الله علیه وسلم تواضع له خپلو صحابه وو سره، ځکه چې هغه به له کوچني او لوی سره ګډ و، نه لکه د نن ورځې د ډېرو لویانو حال."
+   ],
+   "backSentences": [
+    "Greeting people among whom there are sleepers is legislated, but the Sunnah is that one does not raise one's voice so much, such that the one awake hears and the one asleep is not woken.",
+    "Keeping food for an absent person is legislated.",
+    "Entering one's home at night is permitted if one has not returned from a journey.",
+    "An account of the hardship and straitness in which the Prophet, peace and blessings of Allah be upon him, and his Companions lived.",
+    "An account of the great character of the Messenger, peace and blessings of Allah be upon him, and his teaching of the manners of greeting.",
+    "The humility of the Prophet, peace and blessings of Allah be upon him, with his Companions, for he mixed with young and old, unlike the state of many of today's great people."
+   ],
+   "backTranslation": "Greeting people among whom there are sleepers is legislated, but the Sunnah is that one does not raise one's voice so much, such that the one awake hears and the one asleep is not woken. Keeping food for an absent person is legislated. Entering one's home at night is permitted if one has not returned from a journey. An account of the hardship and straitness in which the Prophet, peace and blessings of Allah be upon him, and his Companions lived. An account of the great character of the Messenger, peace and blessings of Allah be upon him, and his teaching of the manners of greeting. The humility of the Prophet, peace and blessings of Allah be upon him, with his Companions, for he mixed with young and old, unlike the state of many of today's great people.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
