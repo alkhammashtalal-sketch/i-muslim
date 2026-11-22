@@ -8352,6 +8352,343 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:1",
+   "ar": "سبق الكلام عليها في أول سورة البقرة.",
+   "sentences": [
+    "ስለእርሷ በአል-በቀራ ሱራ መጀመሪያ ላይ ንግግሩ አልፏል።"
+   ],
+   "text": "ስለእርሷ በአል-በቀራ ሱራ መጀመሪያ ላይ ንግግሩ አልፏል።",
+   "backSentences": [
+    "Its discussion has already passed at the beginning of Surat al-Baqarah."
+   ],
+   "backTranslation": "Its discussion has already passed at the beginning of Surat al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:2",
+   "ar": "هو الله، لا معبود بحق إلا هو، المتصف بالحياة الكاملة كما يليق بجلاله، القائم على كل شيء.",
+   "sentences": [
+    "እርሱ አላህ ነው፤ ከእርሱ በስተቀር በእውነት መገዛት የሚገባው የለም፤ ለልቅናው በሚገባው መልኩ በሙሉ ሕይወት የተገለጸ፣ በነገሩ ሁሉ ላይ ቋሚ አስተናባሪ ነው።"
+   ],
+   "text": "እርሱ አላህ ነው፤ ከእርሱ በስተቀር በእውነት መገዛት የሚገባው የለም፤ ለልቅናው በሚገባው መልኩ በሙሉ ሕይወት የተገለጸ፣ በነገሩ ሁሉ ላይ ቋሚ አስተናባሪ ነው።",
+   "backSentences": [
+    "He is Allah; none deserves worship in truth but He, described by perfect life as befits His majesty, the One who sustains and governs all things."
+   ],
+   "backTranslation": "He is Allah; none deserves worship in truth but He, described by perfect life as befits His majesty, the One who sustains and governs all things.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:3",
+   "ar": "نَزَّل عليك القرآن بالحق الذي لا ريب فيه، مصدِّقًا لما قبله من كتب ورسل، وأنزل التوراة على موسى علبه السلام، والإنجيل على عيسى عليه السلام من قبل نزول القرآن؛ لإرشاد المتقين إلى الإيمان، وصلاح دينهم ودنياهم، وأنزل ما يفرق بين الحق والباطل. والذين كفروا بآيات الله المنزلة، لهم عذاب عظيم. والله عزيز لا يُغَالَب، ذو انتقام بمن جحد حججه وأدلته، وتفرُّده بالألوهية.",
+   "sentences": [
+    "ቁርኣንን ጥርጥር በሌለበት እውነት በአንተ ላይ አወረደ፤ ከእርሱ በፊት የነበሩትን መጻሕፍትና መልክተኞች የሚያረጋግጥ ሆኖ፤ ተውራትንም በሙሳ – ዐለይሂ ሰላም – ላይ፣ ኢንጂልንም በዒሳ – ዐለይሂ ሰላም – ላይ ቁርኣን ከመውረዱ በፊት አወረደ፤",
+    "ጥንቃቄ ያላቸውን ወደ እምነት ለመምራትና ሃይማኖታቸውንና ቅርቢቱ ዓለም ኑሯቸውን ለማስተካከል፤ እውነትንና ውሸትን የሚለየውንም አወረደ።",
+    "“እነዚያ በአላህ ተዓምራቶች የካዱ ለእነርሱ ብርቱ ቅጣት አላቸው” [ኣሊ ዒምራን 3:4፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በተወረዱት የአላህ አንቀጾች የካዱ፤ ታላቅ ቅጣት ነው –።",
+    "አላህ የማይሸነፍ አሸናፊ ነው፤ ማስረጃዎቹንና አስረጂዎቹን፣ በአምላክነትም ብቸኛ መሆኑን በካደ ላይ የመበቀል ባለቤት ነው።"
+   ],
+   "text": "ቁርኣንን ጥርጥር በሌለበት እውነት በአንተ ላይ አወረደ፤ ከእርሱ በፊት የነበሩትን መጻሕፍትና መልክተኞች የሚያረጋግጥ ሆኖ፤ ተውራትንም በሙሳ – ዐለይሂ ሰላም – ላይ፣ ኢንጂልንም በዒሳ – ዐለይሂ ሰላም – ላይ ቁርኣን ከመውረዱ በፊት አወረደ፤ ጥንቃቄ ያላቸውን ወደ እምነት ለመምራትና ሃይማኖታቸውንና ቅርቢቱ ዓለም ኑሯቸውን ለማስተካከል፤ እውነትንና ውሸትን የሚለየውንም አወረደ። “እነዚያ በአላህ ተዓምራቶች የካዱ ለእነርሱ ብርቱ ቅጣት አላቸው” [ኣሊ ዒምራን 3:4፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በተወረዱት የአላህ አንቀጾች የካዱ፤ ታላቅ ቅጣት ነው –። አላህ የማይሸነፍ አሸናፊ ነው፤ ማስረጃዎቹንና አስረጂዎቹን፣ በአምላክነትም ብቸኛ መሆኑን በካደ ላይ የመበቀል ባለቤት ነው።",
+   "backSentences": [
+    "He sent down the Qur'an upon you with the truth in which there is no doubt, confirming the Books and messengers before it; and He sent down the Torah upon Musa – peace be upon him – and the Gospel upon Isa – peace be upon him – before the sending down of the Qur'an;",
+    "to guide the mindful to faith and to set right their religion and their worldly life; and He sent down what distinguishes truth from falsehood.",
+    "\"Those who disbelieved in the signs of Allah, for them is a severe punishment\" [3:4, translation of the meanings by Sadiq] – who disbelieved in the sent-down ayat of Allah; a great punishment –.",
+    "Allah is the Mighty who is not overcome, Owner of retribution on whoever denies His proofs and evidences and His being alone in divinity."
+   ],
+   "backTranslation": "He sent down the Qur'an upon you with the truth in which there is no doubt, confirming the Books and messengers before it; and He sent down the Torah upon Musa – peace be upon him – and the Gospel upon Isa – peace be upon him – before the sending down of the Qur'an; to guide the mindful to faith and to set right their religion and their worldly life; and He sent down what distinguishes truth from falsehood. \"Those who disbelieved in the signs of Allah, for them is a severe punishment\" [3:4, translation of the meanings by Sadiq] – who disbelieved in the sent-down ayat of Allah; a great punishment –. Allah is the Mighty who is not overcome, Owner of retribution on whoever denies His proofs and evidences and His being alone in divinity.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.iman",
+    "m.isa",
+    "m.musa",
+    "m.quran",
+    "m.taqwa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:4",
+     "sura": 3,
+     "aya": 4,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እነዚያ በአላህ ተዓምራቶች የካዱ ለእነርሱ ብርቱ ቅጣት አላቸው",
+     "ar": "إِنَّ الَّذِينَ كَفَرُوا بِآيَاتِ اللَّهِ لَهُمْ عَذَابٌ شَدِيدٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:4",
+   "ar": "نَزَّل عليك القرآن بالحق الذي لا ريب فيه، مصدِّقًا لما قبله من كتب ورسل، وأنزل التوراة على موسى عليه السلام، والإنجيل على عيسى عليه السلام من قبل نزول القرآن؛ لإرشاد المتقين إلى الإيمان، وصلاح دينهم ودنياهم، وأنزل ما يفرق بين الحق والباطل. والذين كفروا بآيات الله المنزلة، لهم عذاب عظيم. والله عزيز لا يُغَالَب، ذو انتقام بمن جحد حججه وأدلته، وتفرُّده بالألوهية.",
+   "sentences": [
+    "ቁርኣንን ጥርጥር በሌለበት እውነት በአንተ ላይ አወረደ፤ ከእርሱ በፊት የነበሩትን መጻሕፍትና መልክተኞች የሚያረጋግጥ ሆኖ፤ ተውራትንም በሙሳ – ዐለይሂ ሰላም – ላይ፣ ኢንጂልንም በዒሳ – ዐለይሂ ሰላም – ላይ ቁርኣን ከመውረዱ በፊት አወረደ፤",
+    "ጥንቃቄ ያላቸውን ወደ እምነት ለመምራትና ሃይማኖታቸውንና ቅርቢቱ ዓለም ኑሯቸውን ለማስተካከል፤ እውነትንና ውሸትን የሚለየውንም አወረደ።",
+    "“እነዚያ በአላህ ተዓምራቶች የካዱ ለእነርሱ ብርቱ ቅጣት አላቸው” [ኣሊ ዒምራን 3:4፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በተወረዱት የአላህ አንቀጾች የካዱ፤ ታላቅ ቅጣት ነው –።",
+    "አላህ የማይሸነፍ አሸናፊ ነው፤ ማስረጃዎቹንና አስረጂዎቹን፣ በአምላክነትም ብቸኛ መሆኑን በካደ ላይ የመበቀል ባለቤት ነው።"
+   ],
+   "text": "ቁርኣንን ጥርጥር በሌለበት እውነት በአንተ ላይ አወረደ፤ ከእርሱ በፊት የነበሩትን መጻሕፍትና መልክተኞች የሚያረጋግጥ ሆኖ፤ ተውራትንም በሙሳ – ዐለይሂ ሰላም – ላይ፣ ኢንጂልንም በዒሳ – ዐለይሂ ሰላም – ላይ ቁርኣን ከመውረዱ በፊት አወረደ፤ ጥንቃቄ ያላቸውን ወደ እምነት ለመምራትና ሃይማኖታቸውንና ቅርቢቱ ዓለም ኑሯቸውን ለማስተካከል፤ እውነትንና ውሸትን የሚለየውንም አወረደ። “እነዚያ በአላህ ተዓምራቶች የካዱ ለእነርሱ ብርቱ ቅጣት አላቸው” [ኣሊ ዒምራን 3:4፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በተወረዱት የአላህ አንቀጾች የካዱ፤ ታላቅ ቅጣት ነው –። አላህ የማይሸነፍ አሸናፊ ነው፤ ማስረጃዎቹንና አስረጂዎቹን፣ በአምላክነትም ብቸኛ መሆኑን በካደ ላይ የመበቀል ባለቤት ነው።",
+   "backSentences": [
+    "He sent down the Qur'an upon you with the truth in which there is no doubt, confirming the Books and messengers before it; and He sent down the Torah upon Musa – peace be upon him – and the Gospel upon Isa – peace be upon him – before the sending down of the Qur'an;",
+    "to guide the mindful to faith and to set right their religion and their worldly life; and He sent down what distinguishes truth from falsehood.",
+    "\"Those who disbelieved in the signs of Allah, for them is a severe punishment\" [3:4, translation of the meanings by Sadiq] – who disbelieved in the sent-down ayat of Allah; a great punishment –.",
+    "Allah is the Mighty who is not overcome, Owner of retribution on whoever denies His proofs and evidences and His being alone in divinity."
+   ],
+   "backTranslation": "He sent down the Qur'an upon you with the truth in which there is no doubt, confirming the Books and messengers before it; and He sent down the Torah upon Musa – peace be upon him – and the Gospel upon Isa – peace be upon him – before the sending down of the Qur'an; to guide the mindful to faith and to set right their religion and their worldly life; and He sent down what distinguishes truth from falsehood. \"Those who disbelieved in the signs of Allah, for them is a severe punishment\" [3:4, translation of the meanings by Sadiq] – who disbelieved in the sent-down ayat of Allah; a great punishment –. Allah is the Mighty who is not overcome, Owner of retribution on whoever denies His proofs and evidences and His being alone in divinity.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.iman",
+    "m.isa",
+    "m.musa",
+    "m.quran",
+    "m.taqwa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:4",
+     "sura": 3,
+     "aya": 4,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እነዚያ በአላህ ተዓምራቶች የካዱ ለእነርሱ ብርቱ ቅጣት አላቸው",
+     "ar": "إِنَّ الَّذِينَ كَفَرُوا بِآيَاتِ اللَّهِ لَهُمْ عَذَابٌ شَدِيدٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:5",
+   "ar": "إن الله محيط علمه بالخلائق، لا يخفى عليه شيء في الأرض ولا في السماء، قلَّ أو كثر.",
+   "sentences": [
+    "አላህ ዕውቀቱ ፍጡራንን የከበበ ነው፤ “በምድርም በሰማይም ምንም ነገር በርሱ ላይ አይሰወርም” [ኣሊ ዒምራን 3:5፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፣ ጥቂትም ይሁን ብዙ።"
+   ],
+   "text": "አላህ ዕውቀቱ ፍጡራንን የከበበ ነው፤ “በምድርም በሰማይም ምንም ነገር በርሱ ላይ አይሰወርም” [ኣሊ ዒምራን 3:5፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፣ ጥቂትም ይሁን ብዙ።",
+   "backSentences": [
+    "Allah's knowledge encompasses the creatures; \"in the earth and in the heaven nothing is hidden from Him\" [3:5, translation of the meanings by Sadiq], be it little or much."
+   ],
+   "backTranslation": "Allah's knowledge encompasses the creatures; \"in the earth and in the heaven nothing is hidden from Him\" [3:5, translation of the meanings by Sadiq], be it little or much.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:5",
+     "sura": 3,
+     "aya": 5,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "በምድርም በሰማይም ምንም ነገር በርሱ ላይ አይሰወርም",
+     "ar": "لَا يَخْفَىٰ عَلَيْهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:6",
+   "ar": "هو وحده الذي يخلقكم في أرحام أمهاتكم كما يشاء، من ذكر وأنثى، وحسن وقبيح، وشقي وسعيد، لا معبود بحق سواه، العزيز الذي لا يُغالَب، الحكيم في أمره وتدبيره.",
+   "sentences": [
+    "እርሱ ብቻ ነው በእናቶቻችሁ ማሕጸኖች ውስጥ እንደሚሻው የሚፈጥራችሁ፤ ወንድና ሴት፣ መልከ መልካምና መልከ ጥፉ፣ ዕድለ ቢስና ዕድለኛ አድርጎ፤ ከእርሱ በስተቀር በእውነት መገዛት የሚገባው የለም፤ የማይሸነፍ አሸናፊ፣ በትእዛዙና በአስተናባሪነቱ ጥበበኛ ነው።"
+   ],
+   "text": "እርሱ ብቻ ነው በእናቶቻችሁ ማሕጸኖች ውስጥ እንደሚሻው የሚፈጥራችሁ፤ ወንድና ሴት፣ መልከ መልካምና መልከ ጥፉ፣ ዕድለ ቢስና ዕድለኛ አድርጎ፤ ከእርሱ በስተቀር በእውነት መገዛት የሚገባው የለም፤ የማይሸነፍ አሸናፊ፣ በትእዛዙና በአስተናባሪነቱ ጥበበኛ ነው።",
+   "backSentences": [
+    "He alone is the One who creates you in the wombs of your mothers as He wills, male and female, handsome and ugly, wretched and fortunate; none deserves worship in truth but He, the Mighty who is not overcome, Wise in His command and His governance."
+   ],
+   "backTranslation": "He alone is the One who creates you in the wombs of your mothers as He wills, male and female, handsome and ugly, wretched and fortunate; none deserves worship in truth but He, the Mighty who is not overcome, Wise in His command and His governance.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:7",
+   "ar": "هو وحده الذي أنزل عليك القرآن: منه آيات واضحات الدلالة، هن أصل الكتاب الذي يُرجع إليه عند الاشتباه، ويُرَدُّ ما خالفه إليه، ومنه آيات أخر متشابهات تحتمل بعض المعاني، لا يتعيَّن المراد منها إلا بضمها إلى المحكم، فأصحاب القلوب المريضة الزائغة، لسوء قصدهم يتبعون هذه الآيات المتشابهات وحدها؛ ليثيروا الشبهات عند الناس، كي يضلوهم، ولتأويلهم لها على مذاهبهم الباطلة. ولا يعلم حقيقة معاني هذه الآيات إلا الله. والمتمكنون في العلم يقولون: آمنا بهذا القرآن، كله قد جاءنا من عند ربنا على لسان رسوله محمد صلى الله عليه وسلم، ويردُّون متشابهه إلى محكمه، وإنما يفهم ويعقل ويتدبر المعاني على وجهها الصحيح أولو العقول السليمة.",
+   "sentences": [
+    "እርሱ ብቻ ነው ቁርኣንን በአንተ ላይ ያወረደ፤ ከእርሱ ውስጥ ትርጉማቸው ግልጽ የሆኑ አንቀጾች አሉ፤ እነርሱ መመሳሰል በሚከሰትበት ጊዜ የሚመለስባቸውና የተቃረናቸው ወደ እነርሱ የሚመለስባቸው የመጽሐፉ መሠረት ናቸው፤ ከእርሱም ውስጥ ከፊል ትርጉሞችን የሚችሉ ሌሎች ተመሳሳይ አንቀጾች አሉ፤ የተፈለገው ትርጉማቸው ወደ ግልጹ ካልተቀላቀሉ በስተቀር አይወሰንም፤ የታመሙና የተዘነበሉ ልቦች ባለቤቶች በመጥፎ ዓላማቸው እነዚህን ተመሳሳይ አንቀጾች ብቻ ይከተላሉ፤",
+    "በሰዎች ዘንድ ብዥታዎችን ሊቀሰቅሱና ሊያሳስቷቸው፣ በከንቱ መንገዶቻቸውም ላይ ሊተረጉሟቸው።",
+    "የእነዚህን አንቀጾች ትርጉሞች እውነታ ከአላህ በስተቀር ማንም አያውቅም።",
+    "“በዕውቀትም የጠለቁት «በርሱ አምነናል፤ ሁሉም ከጌታችን ዘንድ ነው» ይላሉ” [ኣሊ ዒምራን 3:7፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በዚህ ቁርኣን አመንን፤ ሁሉም በመልክተኛው ሙሐመድ ﷺ አንደበት ከጌታችን ዘንድ መጥቶልናል ይላሉ –፤ ተመሳሳዩንም ወደ ግልጹ ይመልሳሉ፤ ትርጉሞቹን በትክክለኛው መልኩ የሚረዱት፣ የሚያውቁትና የሚያስተነትኑት ጤናማ አእምሮዎች ባለቤቶች ብቻ ናቸው።"
+   ],
+   "text": "እርሱ ብቻ ነው ቁርኣንን በአንተ ላይ ያወረደ፤ ከእርሱ ውስጥ ትርጉማቸው ግልጽ የሆኑ አንቀጾች አሉ፤ እነርሱ መመሳሰል በሚከሰትበት ጊዜ የሚመለስባቸውና የተቃረናቸው ወደ እነርሱ የሚመለስባቸው የመጽሐፉ መሠረት ናቸው፤ ከእርሱም ውስጥ ከፊል ትርጉሞችን የሚችሉ ሌሎች ተመሳሳይ አንቀጾች አሉ፤ የተፈለገው ትርጉማቸው ወደ ግልጹ ካልተቀላቀሉ በስተቀር አይወሰንም፤ የታመሙና የተዘነበሉ ልቦች ባለቤቶች በመጥፎ ዓላማቸው እነዚህን ተመሳሳይ አንቀጾች ብቻ ይከተላሉ፤ በሰዎች ዘንድ ብዥታዎችን ሊቀሰቅሱና ሊያሳስቷቸው፣ በከንቱ መንገዶቻቸውም ላይ ሊተረጉሟቸው። የእነዚህን አንቀጾች ትርጉሞች እውነታ ከአላህ በስተቀር ማንም አያውቅም። “በዕውቀትም የጠለቁት «በርሱ አምነናል፤ ሁሉም ከጌታችን ዘንድ ነው» ይላሉ” [ኣሊ ዒምራን 3:7፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በዚህ ቁርኣን አመንን፤ ሁሉም በመልክተኛው ሙሐመድ ﷺ አንደበት ከጌታችን ዘንድ መጥቶልናል ይላሉ –፤ ተመሳሳዩንም ወደ ግልጹ ይመልሳሉ፤ ትርጉሞቹን በትክክለኛው መልኩ የሚረዱት፣ የሚያውቁትና የሚያስተነትኑት ጤናማ አእምሮዎች ባለቤቶች ብቻ ናቸው።",
+   "backSentences": [
+    "He alone sent down the Qur'an upon you; in it are ayat clear in meaning, which are the foundation of the Book, to which one returns when there is ambiguity and to which what differs from them is referred back; and in it are other, ambiguous ayat that bear some meanings, whose intended meaning is not determined except by joining them to the clear; the owners of sick, deviating hearts, by their bad intent, follow these ambiguous ayat alone;",
+    "to stir up doubts among people so as to mislead them, and to interpret them by their false ways.",
+    "None knows the reality of the meanings of these ayat except Allah.",
+    "\"And those firmly grounded in knowledge say: «We believe in it; all is from our Lord»\" [3:7, translation of the meanings by Sadiq] – we believe in this Qur'an; all of it came to us from our Lord on the tongue of His Messenger Muhammad ﷺ, they say –; and they refer the ambiguous back to the clear; and none understands, knows and ponders the meanings in their right way except the owners of sound minds."
+   ],
+   "backTranslation": "He alone sent down the Qur'an upon you; in it are ayat clear in meaning, which are the foundation of the Book, to which one returns when there is ambiguity and to which what differs from them is referred back; and in it are other, ambiguous ayat that bear some meanings, whose intended meaning is not determined except by joining them to the clear; the owners of sick, deviating hearts, by their bad intent, follow these ambiguous ayat alone; to stir up doubts among people so as to mislead them, and to interpret them by their false ways. None knows the reality of the meanings of these ayat except Allah. \"And those firmly grounded in knowledge say: «We believe in it; all is from our Lord»\" [3:7, translation of the meanings by Sadiq] – we believe in this Qur'an; all of it came to us from our Lord on the tongue of His Messenger Muhammad ﷺ, they say –; and they refer the ambiguous back to the clear; and none understands, knows and ponders the meanings in their right way except the owners of sound minds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:7",
+     "sura": 3,
+     "aya": 7,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "በዕውቀትም የጠለቁት «በርሱ አምነናል፤ ሁሉም ከጌታችን ዘንድ ነው» ይላሉ",
+     "ar": "وَالرَّاسِخُونَ فِي الْعِلْمِ يَقُولُونَ آمَنَّا بِهِ كُلٌّ مِّنْ عِندِ رَبِّنَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:8",
+   "ar": "ويقولون: يا ربنا لا تَصْرِف قلوبنا عن الإيمان بك بعد أن مننت علينا بالهداية لدينك، وامنحنا من فضلك رحمة واسعة، إنك أنت الوهاب: كثير الفضل والعطاء، تعطي مَن تشاء بغير حساب.",
+   "sentences": [
+    "ደግሞም፡- ጌታችን ሆይ፣ ወደ ሃይማኖትህ በመምራት ከለገስከን በኋላ ልቦቻችንን በአንተ ላይ ካለው እምነት አታዙርብን፤ ከችሮታህም ሰፊ እዝነትን ስጠን፤ አንተ በጣም ለጋሽ ነህና፡ ችሮታውና ስጦታው የበዛ፣ ለሚሻው ያለ ምርመራ የሚሰጥ ይላሉ።"
+   ],
+   "text": "ደግሞም፡- ጌታችን ሆይ፣ ወደ ሃይማኖትህ በመምራት ከለገስከን በኋላ ልቦቻችንን በአንተ ላይ ካለው እምነት አታዙርብን፤ ከችሮታህም ሰፊ እዝነትን ስጠን፤ አንተ በጣም ለጋሽ ነህና፡ ችሮታውና ስጦታው የበዛ፣ ለሚሻው ያለ ምርመራ የሚሰጥ ይላሉ።",
+   "backSentences": [
+    "And they say: Our Lord, do not turn our hearts away from faith in You after You favoured us with guidance to Your religion, and give us wide mercy from Your bounty; for You are the Most Generous: of much bounty and giving, giving to whom You will without reckoning."
+   ],
+   "backTranslation": "And they say: Our Lord, do not turn our hearts away from faith in You after You favoured us with guidance to Your religion, and give us wide mercy from Your bounty; for You are the Most Generous: of much bounty and giving, giving to whom You will without reckoning.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:9",
+   "ar": "يا ربنا إنا نُقِرُّ ونشهد بأنك ستجمع الناس في يوم لا شَكَّ فيه، وهو يوم القيامة، إنَّك لا تُخلف ما وعَدْتَ به عبادك.",
+   "sentences": [
+    "ጌታችን ሆይ፣ እኛ ሰዎችን ጥርጥር በሌለበት ቀን እንደምትሰበስብ እናረጋግጣለን፤ እንመሰክራለንም፤ እርሱም የትንሣኤ ቀን ነው፤ አንተ ለባሮችህ የቀጠርከውን አታፈርስምና።"
+   ],
+   "text": "ጌታችን ሆይ፣ እኛ ሰዎችን ጥርጥር በሌለበት ቀን እንደምትሰበስብ እናረጋግጣለን፤ እንመሰክራለንም፤ እርሱም የትንሣኤ ቀን ነው፤ አንተ ለባሮችህ የቀጠርከውን አታፈርስምና።",
+   "backSentences": [
+    "Our Lord, we affirm and bear witness that You will gather mankind on a day in which there is no doubt, which is the Day of Resurrection; for You do not break what You promised Your servants."
+   ],
+   "backTranslation": "Our Lord, we affirm and bear witness that You will gather mankind on a day in which there is no doubt, which is the Day of Resurrection; for You do not break what You promised Your servants.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:10",
+   "ar": "إن الذين جحدوا الدين الحق وأنكروه، لن تنفعهم أموالهم ولا أولادهم من عذاب الله شيئًا إن وقع بهم في الدنيا، ولن تدفعه عنهم في الآخرة، وهؤلاء هم حطب النار يوم القيامة.",
+   "sentences": [
+    "እነዚያ እውነተኛውን ሃይማኖት የካዱና ያስተባበሉ፣ በቅርቢቱ ዓለም ቢወርድባቸው “ገንዘቦቻቸውና ልጆቻቸው ከአላህ (ቅጣት) ምንም አያስጥሉዋቸውም” [ኣሊ ዒምራን 3:10፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ በመጨረሻይቱ ዓለምም ከእነርሱ አይከላከሉላቸውም፤ እነዚህም የትንሣኤ ቀን የእሳት ማገዶዎች ናቸው።"
+   ],
+   "text": "እነዚያ እውነተኛውን ሃይማኖት የካዱና ያስተባበሉ፣ በቅርቢቱ ዓለም ቢወርድባቸው “ገንዘቦቻቸውና ልጆቻቸው ከአላህ (ቅጣት) ምንም አያስጥሉዋቸውም” [ኣሊ ዒምራን 3:10፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ በመጨረሻይቱ ዓለምም ከእነርሱ አይከላከሉላቸውም፤ እነዚህም የትንሣኤ ቀን የእሳት ማገዶዎች ናቸው።",
+   "backSentences": [
+    "Those who rejected and denied the true religion, if it falls on them in this world, \"their wealth and their children will not avail them anything against (the punishment of) Allah\" [3:10, translation of the meanings by Sadiq], nor will they ward it off from them in the Hereafter; and these are the fuel of the Fire on the Day of Resurrection."
+   ],
+   "backTranslation": "Those who rejected and denied the true religion, if it falls on them in this world, \"their wealth and their children will not avail them anything against (the punishment of) Allah\" [3:10, translation of the meanings by Sadiq], nor will they ward it off from them in the Hereafter; and these are the fuel of the Fire on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:10",
+     "sura": 3,
+     "aya": 10,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ገንዘቦቻቸውና ልጆቻቸው ከአላህ (ቅጣት) ምንም አያስጥሉዋቸውም",
+     "ar": "لَن تُغْنِيَ عَنْهُمْ أَمْوَالُهُمْ وَلَا أَوْلَادُهُم مِّنَ اللَّهِ شَيْئًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:11",
+   "ar": "شأن الكافرين في تكذيبهم وما ينزل بهم، شأن آل فرعون والذين من قبلهم من الكافرين، أنكروا آيات الله الواضحة، فعاجلهم بالعقوبة بسبب تكذيبهم وعنادهم. والله شديد العقاب لمن كفر به وكذَّب رسله.",
+   "sentences": [
+    "ከሓዲዎች በማስተባበላቸውና በእነርሱ ላይ በሚወርደው ነገር ያላቸው ሁኔታ እንደ ፈርዖን ቤተሰብና ከእነርሱ በፊት እንደነበሩት ከሓዲዎች ሁኔታ ነው፤ የአላህን ግልጽ አንቀጾች ካዱ፤ በማስተባበላቸውና በእልኸኝነታቸው ምክንያት በቅጣት አቻኮላቸው።",
+    "አላህም በእርሱ ለካደና መልክተኞቹን ላስተባበለ ቅጣተ ብርቱ ነው።"
+   ],
+   "text": "ከሓዲዎች በማስተባበላቸውና በእነርሱ ላይ በሚወርደው ነገር ያላቸው ሁኔታ እንደ ፈርዖን ቤተሰብና ከእነርሱ በፊት እንደነበሩት ከሓዲዎች ሁኔታ ነው፤ የአላህን ግልጽ አንቀጾች ካዱ፤ በማስተባበላቸውና በእልኸኝነታቸው ምክንያት በቅጣት አቻኮላቸው። አላህም በእርሱ ለካደና መልክተኞቹን ላስተባበለ ቅጣተ ብርቱ ነው።",
+   "backSentences": [
+    "The state of the disbelievers in their denial and in what befalls them is like the state of Pharaoh's people and the disbelievers before them; they rejected the clear signs of Allah, so He hastened punishment on them because of their denial and obstinacy.",
+    "And Allah is severe in punishment for whoever disbelieves in Him and denies His messengers."
+   ],
+   "backTranslation": "The state of the disbelievers in their denial and in what befalls them is like the state of Pharaoh's people and the disbelievers before them; they rejected the clear signs of Allah, so He hastened punishment on them because of their denial and obstinacy. And Allah is severe in punishment for whoever disbelieves in Him and denies His messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:12",
+   "ar": "قل -أيها الرسول-، للذين كفروا من اليهود وغيرهم والذين استهانوا بنصرك في \"بَدْر\": إنكم ستُهْزَمون في الدنيا وستموتون على الكفر، وتحشرون إلى نار جهنم؛ لتكون فراشًا دائمًا لكم، وبئس الفراش.",
+   "sentences": [
+    "– መልክተኛው ሆይ – ከአይሁድና ከሌሎችም ለካዱትና በበድር ድልህን ላቃለሉት በላቸው፡- በቅርቢቱ ዓለም ትሸነፋላችሁ፤ በክህደትም ላይ ትሞታላችሁ፤ ወደ ገሀነም እሳትም ትሰበሰባላችሁ፤",
+    "ለእናንተ ዘላቂ ምንጣፍ እንድትሆን፤ ምንጣፊቱም ምን ትከፋ።"
+   ],
+   "text": "– መልክተኛው ሆይ – ከአይሁድና ከሌሎችም ለካዱትና በበድር ድልህን ላቃለሉት በላቸው፡- በቅርቢቱ ዓለም ትሸነፋላችሁ፤ በክህደትም ላይ ትሞታላችሁ፤ ወደ ገሀነም እሳትም ትሰበሰባላችሁ፤ ለእናንተ ዘላቂ ምንጣፍ እንድትሆን፤ ምንጣፊቱም ምን ትከፋ።",
+   "backSentences": [
+    "– O Messenger – say to those who disbelieved among the Jews and others, and those who made light of your victory at Badr: You will be defeated in this world, you will die in disbelief, and you will be gathered to the fire of Hell;",
+    "to be a lasting bed for you; and how evil a bed it is."
+   ],
+   "backTranslation": "– O Messenger – say to those who disbelieved among the Jews and others, and those who made light of your victory at Badr: You will be defeated in this world, you will die in disbelief, and you will be gathered to the fire of Hell; to be a lasting bed for you; and how evil a bed it is.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jahannam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
