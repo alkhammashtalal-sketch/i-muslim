@@ -15909,6 +15909,468 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3762:sharh",
+   "hadith": "3762",
+   "field": "sharh",
+   "ar": "سأل النبي صلى الله عليه وسلم أصحابه: \n\nألا يستطيع أحدكم أن يحصل في كل يوم على ألف حسنة؟! \n\nفقال أحد جُلَسَائِه: كيف يتحصل المرء على ألف حسنة في يوم بسهولة؟ \n\nقال: يقول: \"سبحان الله\" مائة مرة؛ فيُكتب له ألف حسنة؛ لأن الحسنة الواحدة بعشر أمثالها، أو تُمْحَى عنه ألف سيئة من سيئاته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3762",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a bi awọn Saabe rẹ leere pe:",
+    "Ṣe ẹnikan ninu yin ko le ri ẹgbẹrun daadaa gba lojoojumọ?",
+    "Ọkan ninu awọn ti o jokoo pẹlu rẹ wa beere pe: Bawo ni eniyan ṣe le ri ẹgbẹrun daadaa gba ni ọjọ kan pẹlu irọrun?",
+    "Anabi sọ pe: Yoo maa sọ pe: \"Subḥāna Allāh\" ni ọgọrun-un igba;",
+    "Nitori naa: «فيُكتب له ألف حسنة»;",
+    "nitori pe daadaa kan jẹ ilọpo mẹwaa iru rẹ, tabi ki a pa ẹgbẹrun ninu awọn aburu rẹ rẹ fun un."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a bi awọn Saabe rẹ leere pe:\n\nṢe ẹnikan ninu yin ko le ri ẹgbẹrun daadaa gba lojoojumọ?\n\nỌkan ninu awọn ti o jokoo pẹlu rẹ wa beere pe: Bawo ni eniyan ṣe le ri ẹgbẹrun daadaa gba ni ọjọ kan pẹlu irọrun?\n\nAnabi sọ pe: Yoo maa sọ pe: \"Subḥāna Allāh\" ni ọgọrun-un igba; Nitori naa: «فيُكتب له ألف حسنة»; nitori pe daadaa kan jẹ ilọpo mẹwaa iru rẹ, tabi ki a pa ẹgbẹrun ninu awọn aburu rẹ rẹ fun un.",
+   "backSentences": [
+    "The Prophet, may Allah's mercy and honour be upon him, asked his Companions:",
+    "Is anyone of you unable to gain a thousand good deeds every day?",
+    "One of those sitting with him asked: How can a person gain a thousand good deeds in a day with ease?",
+    "The Prophet said: He says \"Subhan Allah\" a hundred times;",
+    "So: «فيُكتب له ألف حسنة»;",
+    "because one good deed is ten times its like, or a thousand of his bad deeds are wiped out for him."
+   ],
+   "backTranslation": "The Prophet, may Allah's mercy and honour be upon him, asked his Companions: Is anyone of you unable to gain a thousand good deeds every day? One of those sitting with him asked: How can a person gain a thousand good deeds in a day with ease? The Prophet said: He says \"Subhan Allah\" a hundred times; So: «فيُكتب له ألف حسنة»; because one good deed is ten times its like, or a thousand of his bad deeds are wiped out for him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فيُكتب له ألف حسنة"
+   ],
+   "keptMore": [
+    {
+     "ar": "فيُكتب له ألف حسنة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3768:sharh",
+   "hadith": "3768",
+   "field": "sharh",
+   "ar": "بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين ليأخذ منهم الجزية، فلما قدم أبو عبيدة رضي الله عنه المدينة، وسمع الأنصار بذلك، جاءوا إلى النبي صلى الله عليه وسلم فاجتمعوا عنده صلى الله عليه وسلم في صلاة الفجر، فلما انصرف من الصلاة تعرضوا له فتبسم عليه الصلاة والسلام؛ لأنهم جاءوا متشوفين للمال.\nفقال لهم: لعلكم سمعتم بقدوم أبي عبيدة من البحرين؟ قالوا: أجل يا رسول الله. سمعنا بذلك يعني وجئنا لننال نصيبنا.\nفبشرهم النبي صلى الله عليه وسلم بما يسرهم.\nوأخبرهم عليه الصلاة والسلام أنه لا يخاف عليهم من الفقر؛ لأن الفقير في الغالب أقرب إلى الحق من الغني، ولكنه يخشى أن تفتح عليهم الدنيا؛ فيقعون في التنافس فيها، ولا يكفي المرء حينئذ ما يأتيه، بل يريد أكثر وأكثر، بأي طريق يحصل منه على المال، لا يبالي بحلال ولا حرام، ولا شك أن هذا من التنافس المذموم المؤدي إلى الإقبال على الدنيا والبعد عن الآخرة، فيهلك كما هلك من كان قبلهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3768",
+   "sentences": [
+    "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» ki o lọ gba owo-ori jizyah lọwọ wọn; nigba ti Abu Ubaydah -Ọlọhun yọnu si i- de si Madina, ti awọn Ansar si gbọ nipa rẹ, wọn wa ba Anabi ki ikẹ ati ọla Ọlọhun maa ba a, wọn si pejọ si ọdọ rẹ ki ikẹ ati ọla Ọlọhun maa ba a nibi irun Fajr; nigba ti o pari irun, wọn farahan niwaju rẹ, o si rẹrin musẹ -ki ikẹ ati ọla Ọlọhun maa ba a-;",
+    "nitori pe wọn wa ni ẹni ti o n reti owo naa.",
+    "Anabi sọ fun wọn pe: Boya ẹ ti gbọ nipa didé Abu Ubaydah lati Bahrain?",
+    "Wọn ni: «أجل يا رسول الله».",
+    "A ti gbọ nipa rẹ, iyẹn ni pe: a si wa lati gba ipin tiwa.",
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a si fun wọn ni iro idunnu nipa ohun ti yoo dun mọ wọn.",
+    "O si sọ fun wọn -ki ikẹ ati ọla Ọlọhun maa ba a- pe oun ko bẹru osi fun wọn;",
+    "nitori pe ọpọ igba ni talaka maa n sunmọ ododo ju ọlọrọ lọ, ṣugbọn o n bẹru pe a o ṣi ayé silẹ fun wọn;",
+    "ti wọn yoo si maa ba ara wọn du u, nigba naa ohun ti o ba de ba eniyan ko ni to o, ṣugbọn yoo maa fẹ sii ati sii, ni ọna yoowu ti o ba ti le ri owo, ko ni bikita boya o tọ tabi eewọ ni; ko si iyemeji pe eyi wa ninu idije ti a bu ẹnu atẹ lu, eyi ti o n ṣamọna si titẹ si ayé ati jijinna si ọrun, yoo si parun gẹgẹ bi awọn ti o ṣaaju wọn ti parun."
+   ],
+   "breaks": [
+    0,
+    2,
+    5,
+    6
+   ],
+   "text": "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» ki o lọ gba owo-ori jizyah lọwọ wọn; nigba ti Abu Ubaydah -Ọlọhun yọnu si i- de si Madina, ti awọn Ansar si gbọ nipa rẹ, wọn wa ba Anabi ki ikẹ ati ọla Ọlọhun maa ba a, wọn si pejọ si ọdọ rẹ ki ikẹ ati ọla Ọlọhun maa ba a nibi irun Fajr; nigba ti o pari irun, wọn farahan niwaju rẹ, o si rẹrin musẹ -ki ikẹ ati ọla Ọlọhun maa ba a-; nitori pe wọn wa ni ẹni ti o n reti owo naa.\n\nAnabi sọ fun wọn pe: Boya ẹ ti gbọ nipa didé Abu Ubaydah lati Bahrain? Wọn ni: «أجل يا رسول الله». A ti gbọ nipa rẹ, iyẹn ni pe: a si wa lati gba ipin tiwa.\n\nAnabi ki ikẹ ati ọla Ọlọhun maa ba a si fun wọn ni iro idunnu nipa ohun ti yoo dun mọ wọn.\n\nO si sọ fun wọn -ki ikẹ ati ọla Ọlọhun maa ba a- pe oun ko bẹru osi fun wọn; nitori pe ọpọ igba ni talaka maa n sunmọ ododo ju ọlọrọ lọ, ṣugbọn o n bẹru pe a o ṣi ayé silẹ fun wọn; ti wọn yoo si maa ba ara wọn du u, nigba naa ohun ti o ba de ba eniyan ko ni to o, ṣugbọn yoo maa fẹ sii ati sii, ni ọna yoowu ti o ba ti le ri owo, ko ni bikita boya o tọ tabi eewọ ni; ko si iyemeji pe eyi wa ninu idije ti a bu ẹnu atẹ lu, eyi ti o n ṣamọna si titẹ si ayé ati jijinna si ọrun, yoo si parun gẹgẹ bi awọn ti o ṣaaju wọn ti parun.",
+   "backSentences": [
+    "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» to take the jizyah tax from them; when Abu Ubaydah -may Allah be pleased with him- arrived in Madinah and the Ansar heard of it, they came to the Prophet, may Allah's mercy and honour be upon him, and gathered with him, may Allah's mercy and honour be upon him, at the Fajr prayer; when he finished the prayer, they presented themselves before him, and he smiled -may Allah's mercy and honour be upon him-;",
+    "because they had come expecting the wealth.",
+    "The Prophet said to them: Perhaps you have heard of Abu Ubaydah's arrival from Bahrain?",
+    "They said: «أجل يا رسول الله».",
+    "We have heard of it, that is: and we have come to take our share.",
+    "And the Prophet, may Allah's mercy and honour be upon him, gave them glad tidings of what would please them.",
+    "And he told them -may Allah's mercy and honour be upon him- that he did not fear poverty for them;",
+    "because the poor man is often nearer to the truth than the rich, but he feared that the world would be opened to them;",
+    "and they would compete with one another for it; then what comes to a person would not suffice him, but he would want more and more, by whatever way he can get wealth, not caring whether it is lawful or forbidden; no doubt this is of the blameworthy competition that leads to turning to this world and being far from the Hereafter, and he would perish as those before them perished."
+   ],
+   "backTranslation": "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» to take the jizyah tax from them; when Abu Ubaydah -may Allah be pleased with him- arrived in Madinah and the Ansar heard of it, they came to the Prophet, may Allah's mercy and honour be upon him, and gathered with him, may Allah's mercy and honour be upon him, at the Fajr prayer; when he finished the prayer, they presented themselves before him, and he smiled -may Allah's mercy and honour be upon him-; because they had come expecting the wealth. The Prophet said to them: Perhaps you have heard of Abu Ubaydah's arrival from Bahrain? They said: «أجل يا رسول الله». We have heard of it, that is: and we have come to take our share. And the Prophet, may Allah's mercy and honour be upon him, gave them glad tidings of what would please them. And he told them -may Allah's mercy and honour be upon him- that he did not fear poverty for them; because the poor man is often nearer to the truth than the rich, but he feared that the world would be opened to them; and they would compete with one another for it; then what comes to a person would not suffice him, but he would want more and more, by whatever way he can get wealth, not caring whether it is lawful or forbidden; no doubt this is of the blameworthy competition that leads to turning to this world and being far from the Hereafter, and he would perish as those before them perished.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.nabi",
+    "s.ra",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين",
+    "أجل يا رسول الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين",
+     "why": "sentence"
+    },
+    {
+     "ar": "أجل يا رسول الله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is also in the formula «عليه الصلاة والسلام» (sentences 1 and 7), given as the blessing formula «ki ikẹ ati ọla Ọlọhun maa ba a»; the prayer itself is «irun» (sentence 1)"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3768:benefits",
+   "hadith": "3768",
+   "field": "benefits",
+   "ar": [
+    "تحذير من فتحت عليه الدنيا من سوء عاقبتها وشر فتنتها.",
+    "التنافس في الدنيا قد يجر الإنسان إلى فساد في الدين؛ لأن المال مرغوب فيه فترتاح النفس لطلبه فتمنع منه فتقع العداوة المقتضية للمقاتلة المفضية إلى الهلاك.",
+    "عدم الاطمئنان إلى زخارف الحياة الدنيا وشهواتها وعدم التنافس فيها.",
+    "جواز مصالحة أهل الكتاب على الجزية والمجوس يُسن فيهم سنة أهل الكتاب.",
+    "ينبغي على العامل أن يأتي بالمال جميعه إلى إمام المسلمين ليصرفه كما أمر الله تعالى.",
+    "رسوخ رسول الله صلى الله عليه وسلم في معالجة النفوس البشرية بما يصلحها، فقد عرف ما يريد الأنصار فبشرهم وأملهم لتطمئن نفوسهم وتسكن قلوبهم لما أرادت، فلا يضطرب إيمانها ولا يخالجها شك وقلق.",
+    "جواز الحلف من غير استحلاف."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3768",
+   "sentences": [
+    "Ikilọ fun ẹni ti a ṣi ayé silẹ fun nipa aburu atubọtan rẹ ati aburu ifooro rẹ.",
+    "Idije ninu ayé le fa eniyan lọ sinu ibajẹ ninu ẹsin;",
+    "nitori pe owo jẹ ohun ti a n fẹ, ẹmi yoo si balẹ lati wa a, ti a ba si ko o lọwọ rẹ, ọta yoo ṣẹlẹ, eyi ti yoo yọri si ija ti o n ṣamọna si iparun.",
+    "Ki eniyan ma balẹ si ọṣọ igbesi aye ayé yii ati awọn adun rẹ, ki o ma si ba ẹnikẹni du u.",
+    "O lẹtọ lati ba awọn oni Tira ṣe adehun lori owo-ori jizyah, a si maa n ba awọn Majusi lo ilana awọn oni Tira.",
+    "O yẹ ki oṣiṣẹ mu gbogbo owo naa wa fun olori awọn Musulumi ki o le na an gẹgẹ bi Ọlọhun ti ọla Rẹ ga ti pa laṣẹ.",
+    "Ijinlẹ Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ninu itọju ẹmi ọmọniyan pẹlu ohun ti yoo tun un ṣe; o mọ ohun ti awọn Ansar fẹ, o si fun wọn ni iro idunnu ati ireti ki ẹmi wọn le balẹ, ki ọkan wọn si le farabalẹ si ohun ti wọn fẹ, ki igbagbọ wọn ma baa mì, ki iyemeji ati aibalẹ ma si wọ inu rẹ.",
+    "O lẹtọ lati bura lai jẹ pe a ni ki eniyan bura."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Ikilọ fun ẹni ti a ṣi ayé silẹ fun nipa aburu atubọtan rẹ ati aburu ifooro rẹ.",
+    "Idije ninu ayé le fa eniyan lọ sinu ibajẹ ninu ẹsin; nitori pe owo jẹ ohun ti a n fẹ, ẹmi yoo si balẹ lati wa a, ti a ba si ko o lọwọ rẹ, ọta yoo ṣẹlẹ, eyi ti yoo yọri si ija ti o n ṣamọna si iparun.",
+    "Ki eniyan ma balẹ si ọṣọ igbesi aye ayé yii ati awọn adun rẹ, ki o ma si ba ẹnikẹni du u.",
+    "O lẹtọ lati ba awọn oni Tira ṣe adehun lori owo-ori jizyah, a si maa n ba awọn Majusi lo ilana awọn oni Tira.",
+    "O yẹ ki oṣiṣẹ mu gbogbo owo naa wa fun olori awọn Musulumi ki o le na an gẹgẹ bi Ọlọhun ti ọla Rẹ ga ti pa laṣẹ.",
+    "Ijinlẹ Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ninu itọju ẹmi ọmọniyan pẹlu ohun ti yoo tun un ṣe; o mọ ohun ti awọn Ansar fẹ, o si fun wọn ni iro idunnu ati ireti ki ẹmi wọn le balẹ, ki ọkan wọn si le farabalẹ si ohun ti wọn fẹ, ki igbagbọ wọn ma baa mì, ki iyemeji ati aibalẹ ma si wọ inu rẹ.",
+    "O lẹtọ lati bura lai jẹ pe a ni ki eniyan bura."
+   ],
+   "backSentences": [
+    "A warning to the one to whom the world is opened of the evil of its outcome and the evil of its trial.",
+    "Competing in the world may drag a person into corruption in religion;",
+    "because wealth is something desired, and the soul is at ease in seeking it; if it is withheld from it, enmity arises, which leads to fighting that brings ruin.",
+    "That a person should not be at ease with the adornment of the life of this world and its pleasures, and should not compete with anyone for it.",
+    "It is permitted to make a treaty with the People of the Book on the jizyah tax, and the Magians are treated in the way of the People of the Book.",
+    "The worker should bring all the wealth to the leader of the Muslims so that he spends it as Allah, exalted be He, commanded.",
+    "The depth of the Messenger of Allah, may Allah's mercy and honour be upon him, in treating human souls with what sets them right; he knew what the Ansar wanted, and gave them glad tidings and hope so that their souls would be at ease and their hearts settle on what they wanted, so that their faith would not be shaken and doubt and unease would not enter it.",
+    "It is permitted to swear without being asked to swear."
+   ],
+   "backTranslation": "A warning to the one to whom the world is opened of the evil of its outcome and the evil of its trial. Competing in the world may drag a person into corruption in religion; because wealth is something desired, and the soul is at ease in seeking it; if it is withheld from it, enmity arises, which leads to fighting that brings ruin. That a person should not be at ease with the adornment of the life of this world and its pleasures, and should not compete with anyone for it. It is permitted to make a treaty with the People of the Book on the jizyah tax, and the Magians are treated in the way of the People of the Book. The worker should bring all the wealth to the leader of the Muslims so that he spends it as Allah, exalted be He, commanded. The depth of the Messenger of Allah, may Allah's mercy and honour be upon him, in treating human souls with what sets them right; he knew what the Ansar wanted, and gave them glad tidings and hope so that their souls would be at ease and their hearts settle on what they wanted, so that their faith would not be shaken and doubt and unease would not enter it. It is permitted to swear without being asked to swear.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.muslim",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3773:sharh",
+   "hadith": "3773",
+   "field": "sharh",
+   "ar": "أخبر النبي صلى الله عليه وسلم أنه لا عيش حقيقي إلا العيش في الآخرة في رضوان الله ورحمته وجنته؛ لأن عيش الدنيا زائل، وعيش الآخرة هو الدائم الباقي، ثم دعا صلى الله عليه وسلم بالمغفرة والإكرام والصلاح للأنصار الذين آووا النبي صلى الله عليه وسلم والمهاجرين، ونصروهم، وقاسموهم أموالهم، وأيضًا للمهاجرين الذين تركوا ديارهم وأموالهم يبتغون فضلًا من الله ورضوانًا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3773",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a sọ pe ko si igbesi aye ododo kan ayafi igbesi aye ọrun ninu iyọnu Ọlọhun, ikẹ Rẹ ati Alujanna Rẹ;",
+    "nitori pe igbesi aye ayé yoo parẹ, igbesi aye ọrun ni eyi ti yoo wa titi lai; lẹyin naa Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣe adua aforijin, apọnle ati atunṣe fun awọn Ansar ti wọn gba Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati awọn Muhajirun sọdọ, ti wọn ran wọn lọwọ, ti wọn si pin dukia wọn pẹlu wọn, ati fun awọn Muhajirun pẹlu, awọn ti wọn fi silẹ (diyārihim wa amwālihim yabtaghūna faḍlan mina Allāhi wa riḍwānā) [59:8]."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a sọ pe ko si igbesi aye ododo kan ayafi igbesi aye ọrun ninu iyọnu Ọlọhun, ikẹ Rẹ ati Alujanna Rẹ; nitori pe igbesi aye ayé yoo parẹ, igbesi aye ọrun ni eyi ti yoo wa titi lai; lẹyin naa Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣe adua aforijin, apọnle ati atunṣe fun awọn Ansar ti wọn gba Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati awọn Muhajirun sọdọ, ti wọn ran wọn lọwọ, ti wọn si pin dukia wọn pẹlu wọn, ati fun awọn Muhajirun pẹlu, awọn ti wọn fi silẹ (diyārihim wa amwālihim yabtaghūna faḍlan mina Allāhi wa riḍwānā) [59:8].",
+   "backSentences": [
+    "The Prophet, may Allah's mercy and honour be upon him, said that there is no true life except the life of the Hereafter, in the good pleasure of Allah, His mercy and His Paradise;",
+    "because the life of this world will pass away, and the life of the Hereafter is the one that lasts forever; then the Prophet, may Allah's mercy and honour be upon him, prayed for forgiveness, honour and righteousness for the Ansar, who sheltered the Prophet, may Allah's mercy and honour be upon him, and the Muhajirun, helped them and shared their wealth with them, and also for the Muhajirun, who left (diyārihim wa amwālihim yabtaghūna faḍlan mina Allāhi wa riḍwānā) [59:8]."
+   ],
+   "backTranslation": "The Prophet, may Allah's mercy and honour be upon him, said that there is no true life except the life of the Hereafter, in the good pleasure of Allah, His mercy and His Paradise; because the life of this world will pass away, and the life of the Hereafter is the one that lasts forever; then the Prophet, may Allah's mercy and honour be upon him, prayed for forgiveness, honour and righteousness for the Ansar, who sheltered the Prophet, may Allah's mercy and honour be upon him, and the Muhajirun, helped them and shared their wealth with them, and also for the Muhajirun, who left (diyārihim wa amwālihim yabtaghūna faḍlan mina Allāhi wa riḍwānā) [59:8].",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "ديارهم وأموالهم يبتغون فضلًا من الله ورضوانًا",
+     "sura": 59,
+     "aya": 8,
+     "whole": false,
+     "translit": "diyārihim wa amwālihim yabtaghūna faḍlan mina Allāhi wa riḍwānā"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3773:benefits",
+   "hadith": "3773",
+   "field": "benefits",
+   "ar": [
+    "المهاجرون هم الذي أسلموا قبل فتح مكة وهاجروا إلى الرسول صلى الله عليه وسلم في المدينة واستوطنوها، وتركوا بلادهم وأموالهم وأهليهم، رغبة فيما عند الله، وابتغاء مرضاته، ونصرة لهذا الدين.",
+    "الأنصار هم أهل المدينة النبوية الذي استقبلوا الرسول صلى الله عليه وسلم وأصحابه المهاجرين، وآووهم في المدينة وقاسموهم أموالهم ولم يبخلوا عليهم بشيء، وجاهدوا في سبيل الله بأموالهم وأنفسهم.",
+    "زهده صلى الله عليه وسلم في الدنيا وإقباله على الآخرة.",
+    "تزهيد النبي صلى الله عليه وسلم  أمته في متاع الدنيا الزائل.",
+    "بيان منقبة المهاجرين والأنصار، حيث فازوا بدعوة النبي صلى الله عليه وسلم لهم بالمغفرة.",
+    "لا يفرح العبد بما يناله من الدنيا فهي سريعة الزوال مع ما فيها من التكدير، وإنما دار القرار والمستقر هي الآخرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3773",
+   "sentences": [
+    "Awọn Muhajirun ni awọn ti wọn gba Isilaamu ṣaaju ṣiṣi Makkah, ti wọn ṣi lọ ba Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ni Madina, ti wọn si fi ibẹ ṣe ibugbe, ti wọn fi ilu wọn, dukia wọn ati awọn ara ile wọn silẹ, nitori ifẹ si ohun ti o wa lọdọ Ọlọhun, ati wiwa iyọnu Rẹ, ati iranlọwọ fun ẹsin yii.",
+    "Awọn Ansar ni awọn ara ilu Madina ti Anabi, awọn ti wọn gba Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ati awọn Saabe rẹ ti wọn jẹ Muhajirun, ti wọn fun wọn ni ibugbe ni Madina, ti wọn pin dukia wọn pẹlu wọn, ti wọn ko si ṣahun ohunkohun fun wọn, (wa jāhadū fī sabīli Allāhi bi-amwālihim wa anfusihim) [9:20].",
+    "Bi Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣe kọ ẹyin si ayé ti o si dojukọ ọrun.",
+    "Bi Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣe kọ ijọ rẹ lati kọ ẹyin si igbadun ayé ti yoo parẹ.",
+    "Alaye ọla awọn Muhajirun ati awọn Ansar, nigba ti wọn jere adua Anabi ki ikẹ ati ọla Ọlọhun maa ba a fun wọn pẹlu aforijin.",
+    "Ki ẹru ma ṣe yọ ayọ ju si ohun ti o ba ri ninu ayé, nitori pe yoo tete parẹ, pẹlu wahala ti o wa ninu rẹ; ile iduroṣinṣin ati ibugbe ni ọrun nikan."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Awọn Muhajirun ni awọn ti wọn gba Isilaamu ṣaaju ṣiṣi Makkah, ti wọn ṣi lọ ba Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ni Madina, ti wọn si fi ibẹ ṣe ibugbe, ti wọn fi ilu wọn, dukia wọn ati awọn ara ile wọn silẹ, nitori ifẹ si ohun ti o wa lọdọ Ọlọhun, ati wiwa iyọnu Rẹ, ati iranlọwọ fun ẹsin yii.",
+    "Awọn Ansar ni awọn ara ilu Madina ti Anabi, awọn ti wọn gba Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a ati awọn Saabe rẹ ti wọn jẹ Muhajirun, ti wọn fun wọn ni ibugbe ni Madina, ti wọn pin dukia wọn pẹlu wọn, ti wọn ko si ṣahun ohunkohun fun wọn, (wa jāhadū fī sabīli Allāhi bi-amwālihim wa anfusihim) [9:20].",
+    "Bi Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣe kọ ẹyin si ayé ti o si dojukọ ọrun.",
+    "Bi Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣe kọ ijọ rẹ lati kọ ẹyin si igbadun ayé ti yoo parẹ.",
+    "Alaye ọla awọn Muhajirun ati awọn Ansar, nigba ti wọn jere adua Anabi ki ikẹ ati ọla Ọlọhun maa ba a fun wọn pẹlu aforijin.",
+    "Ki ẹru ma ṣe yọ ayọ ju si ohun ti o ba ri ninu ayé, nitori pe yoo tete parẹ, pẹlu wahala ti o wa ninu rẹ; ile iduroṣinṣin ati ibugbe ni ọrun nikan."
+   ],
+   "backSentences": [
+    "The Muhajirun are those who accepted Islam before the opening of Makkah, emigrated to the Messenger, may Allah's mercy and honour be upon him, in Madinah and settled there, leaving their land, their wealth and their families, out of desire for what is with Allah, seeking His good pleasure, and in support of this religion.",
+    "The Ansar are the people of the Prophet's city of Madinah, who received the Messenger, may Allah's mercy and honour be upon him, and his Companions who were Muhajirun, gave them shelter in Madinah, shared their wealth with them, withheld nothing from them, (wa jāhadū fī sabīli Allāhi bi-amwālihim wa anfusihim) [9:20].",
+    "How the Prophet, may Allah's mercy and honour be upon him, turned his back on this world and turned to the Hereafter.",
+    "How the Prophet, may Allah's mercy and honour be upon him, taught his community to turn away from the passing enjoyment of this world.",
+    "An account of the merit of the Muhajirun and the Ansar, as they won the Prophet's prayer for them, may Allah's mercy and honour be upon him, for forgiveness.",
+    "The servant should not rejoice greatly in what he gets of this world, for it soon passes away, with the trouble in it; the abode of permanence and settlement is the Hereafter alone."
+   ],
+   "backTranslation": "The Muhajirun are those who accepted Islam before the opening of Makkah, emigrated to the Messenger, may Allah's mercy and honour be upon him, in Madinah and settled there, leaving their land, their wealth and their families, out of desire for what is with Allah, seeking His good pleasure, and in support of this religion. The Ansar are the people of the Prophet's city of Madinah, who received the Messenger, may Allah's mercy and honour be upon him, and his Companions who were Muhajirun, gave them shelter in Madinah, shared their wealth with them, withheld nothing from them, (wa jāhadū fī sabīli Allāhi bi-amwālihim wa anfusihim) [9:20]. How the Prophet, may Allah's mercy and honour be upon him, turned his back on this world and turned to the Hereafter. How the Prophet, may Allah's mercy and honour be upon him, taught his community to turn away from the passing enjoyment of this world. An account of the merit of the Muhajirun and the Ansar, as they won the Prophet's prayer for them, may Allah's mercy and honour be upon him, for forgiveness. The servant should not rejoice greatly in what he gets of this world, for it soon passes away, with the trouble in it; the abode of permanence and settlement is the Hereafter alone.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.rasul",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "وجاهدوا في سبيل الله بأموالهم وأنفسهم",
+     "sura": 9,
+     "aya": 20,
+     "whole": false,
+     "translit": "wa jāhadū fī sabīli Allāhi bi-amwālihim wa anfusihim"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3775:sharh",
+   "hadith": "3775",
+   "field": "sharh",
+   "ar": "لا يقوم ولد بما لأبيه عليه من حق ولا يكافئه بإحسانه به إلا أن يجده مملوكًا فيشتريه ويعتقه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3775",
+   "sentences": [
+    "Ọmọ ko le san ẹtọ ti baba rẹ ni lori rẹ, ko si le san oore rẹ pada, «إلا أن يجده مملوكًا فيشتريه», ti o si sọ ọ di ominira."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ọmọ ko le san ẹtọ ti baba rẹ ni lori rẹ, ko si le san oore rẹ pada, «إلا أن يجده مملوكًا فيشتريه», ti o si sọ ọ di ominira.",
+   "backSentences": [
+    "A child cannot fulfil the right his father has over him, nor repay his kindness, «إلا أن يجده مملوكًا فيشتريه», and sets him free."
+   ],
+   "backTranslation": "A child cannot fulfil the right his father has over him, nor repay his kindness, «إلا أن يجده مملوكًا فيشتريه», and sets him free.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "إلا أن يجده مملوكًا فيشتريه"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا أن يجده مملوكًا فيشتريه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3775:benefits",
+   "hadith": "3775",
+   "field": "benefits",
+   "ar": [
+    "عظيم حق الوالدين في الإسلام.",
+    "ظاهر الحديث: أنه لا بد من التصريح بالعتق، ولكن هذا الظاهر غير مراد بل يُعتق الأب على الابن بمجرد الشراء، ولا يحتاج إلى تصريح بالعتق.",
+    "إذا اشترى الولد أمه المملوكة عُتقت عليه بمجرد الشراء ولا يحتاج إلى تصريح بالعتق.",
+    "لا يجوز للولد أن يسترق أبويه أو أحدهما، فإن حدث ذلك؛ فهو من أمارات الساعة، ودلائل تغيير الزمان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3775",
+   "sentences": [
+    "Titobi ẹtọ awọn obi ninu Isilaamu.",
+    "Itumọ hadith naa bi o ti han si oju ni pe dandan ni ki o sọ ni gbangba pe oun sọ ọ di ominira, ṣugbọn itumọ ti o han yii kọ ni a gbero, kaka bẹẹ baba yoo di ominira lori ọmọ rẹ nipa rira nikan, ko si nilo sisọ ni gbangba pe o di ominira.",
+    "Ti ọmọ ba ra iya rẹ ti o jẹ ẹru, yoo di ominira lori rẹ nipa rira nikan, ko si nilo sisọ ni gbangba pe o di ominira.",
+    "Ko lẹtọ fun ọmọ lati sọ awọn obi rẹ mejeeji tabi ọkan ninu wọn di ẹru; ti iyẹn ba ṣẹlẹ;",
+    "o wa ninu awọn ami Wakati naa, ati awọn ẹri iyipada asiko."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Titobi ẹtọ awọn obi ninu Isilaamu.",
+    "Itumọ hadith naa bi o ti han si oju ni pe dandan ni ki o sọ ni gbangba pe oun sọ ọ di ominira, ṣugbọn itumọ ti o han yii kọ ni a gbero, kaka bẹẹ baba yoo di ominira lori ọmọ rẹ nipa rira nikan, ko si nilo sisọ ni gbangba pe o di ominira.",
+    "Ti ọmọ ba ra iya rẹ ti o jẹ ẹru, yoo di ominira lori rẹ nipa rira nikan, ko si nilo sisọ ni gbangba pe o di ominira.",
+    "Ko lẹtọ fun ọmọ lati sọ awọn obi rẹ mejeeji tabi ọkan ninu wọn di ẹru; ti iyẹn ba ṣẹlẹ; o wa ninu awọn ami Wakati naa, ati awọn ẹri iyipada asiko."
+   ],
+   "backSentences": [
+    "The greatness of the right of parents in Islam.",
+    "The apparent meaning of the hadith is that he must state openly that he sets him free, but this apparent meaning is not intended; rather the father becomes free upon his son by the purchase alone, and no open statement of freeing is needed.",
+    "If a child buys his mother who is a slave, she becomes free upon him by the purchase alone, and no open statement of freeing is needed.",
+    "It is not permitted for a child to enslave both his parents or one of them; if that happens;",
+    "it is among the signs of the Hour, and the proofs of the changing of the times."
+   ],
+   "backTranslation": "The greatness of the right of parents in Islam. The apparent meaning of the hadith is that he must state openly that he sets him free, but this apparent meaning is not intended; rather the father becomes free upon his son by the purchase alone, and no open statement of freeing is needed. If a child buys his mother who is a slave, she becomes free upon him by the purchase alone, and no open statement of freeing is needed. It is not permitted for a child to enslave both his parents or one of them; if that happens; it is among the signs of the Hour, and the proofs of the changing of the times.",
+   "glossaryTerms": [
+    "s.islam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3776:sharh",
+   "hadith": "3776",
+   "field": "sharh",
+   "ar": "إن الرجل العظيم صاحب البنية الضخمة المتعاظم على خلق الله في الدنيا المتجبر المتغطرس بأفعاله وأقواله، فإنه يوم القيامة لا يزن عند الله جناح بعوضة، ولا تكون له قيمة ولا منزلة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3776",
+   "sentences": [
+    "Ọkunrin nla, oni ara titobi, ti o n ṣe igberaga si ẹda Ọlọhun ni ayé, ti o jẹ alagbara onirera ninu iṣẹ ati ọrọ rẹ, «يوم القيامة لا يزن عند الله جناح بعوضة», ko si ni ni iye tabi ipo kankan."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ọkunrin nla, oni ara titobi, ti o n ṣe igberaga si ẹda Ọlọhun ni ayé, ti o jẹ alagbara onirera ninu iṣẹ ati ọrọ rẹ, «يوم القيامة لا يزن عند الله جناح بعوضة», ko si ni ni iye tabi ipo kankan.",
+   "backSentences": [
+    "The big man, with a huge body, who is arrogant towards the creation of Allah in this world, tyrannical and haughty in his deeds and words, «يوم القيامة لا يزن عند الله جناح بعوضة», and he will have no value or standing at all."
+   ],
+   "backTranslation": "The big man, with a huge body, who is arrogant towards the creation of Allah in this world, tyrannical and haughty in his deeds and words, «يوم القيامة لا يزن عند الله جناح بعوضة», and he will have no value or standing at all.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya"
+   ],
+   "keptArabic": [
+    "يوم القيامة لا يزن عند الله جناح بعوضة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3776:benefits",
+   "hadith": "3776",
+   "field": "benefits",
+   "ar": [
+    "أن قيمة الإنسان بعمله لا بشكله وجسمه يوم القيامة.",
+    "العبرة بالمقاييس الشرعية لا بالتصورات البشرية .",
+    "أنَّ ذا القَدْر والجَاه في الدنيا إذا لم يكن ذا تقوى، فليس له قَدْر عند الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3776",
+   "sentences": [
+    "Pe iye eniyan ni Ọjọ igbedide wa pẹlu iṣẹ rẹ, kii ṣe pẹlu irisi ati ara rẹ.",
+    "Ohun ti a n wo ni awọn osunwọn ti Sharia, kii ṣe ero ọmọniyan.",
+    "Pe oni ipo ati iyi ni ayé, ti ko ba jẹ oni ibẹru Ọlọhun, ko ni ipo kankan ni ọdọ Ọlọhun ti ọla Rẹ ga."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Pe iye eniyan ni Ọjọ igbedide wa pẹlu iṣẹ rẹ, kii ṣe pẹlu irisi ati ara rẹ.",
+    "Ohun ti a n wo ni awọn osunwọn ti Sharia, kii ṣe ero ọmọniyan.",
+    "Pe oni ipo ati iyi ni ayé, ti ko ba jẹ oni ibẹru Ọlọhun, ko ni ipo kankan ni ọdọ Ọlọhun ti ọla Rẹ ga."
+   ],
+   "backSentences": [
+    "That a person's value on the Day of Resurrection is by his deeds, not by his appearance and body.",
+    "What is looked at is the measures of the Sharia, not human notions.",
+    "That the one with rank and standing in this world, if he is not one who fears Allah, has no rank at all with Allah, exalted be He."
+   ],
+   "backTranslation": "That a person's value on the Day of Resurrection is by his deeds, not by his appearance and body. What is looked at is the measures of the Sharia, not human notions. That the one with rank and standing in this world, if he is not one who fears Allah, has no rank at all with Allah, exalted be He.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.qiyamah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -16511,6 +16973,10 @@
   {
    "id": "3731:benefits",
    "reason": "Benefit 10, sentence 11, gives Ibn Hajar quoting, in round brackets, the hadith «من تعار من الليل فقال: (لا إله إلا الله وحده لا شريك له … فإن توضأ قُبلت صلاته) رواه البخاري», which is HadeethEnc 65725 in our data, but with words changed («أو دعا استجيب له، فإن توضأ قُبلت» for 65725's «أو دعا، استجيب له، فإن توضأ وصلى قبلت»), so the checker does not find it and `hadithQuotes` refuses it («not another hadith quoted here»), and keptMore refuses it (not this hadith's words): a hadith that can be neither kept nor translated (the blind spot of 3703:benefits, opus7); translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3762:benefits",
+   "reason": "Benefits 6 and 7 discuss the wording of other narrations of this hadith («جاء في بعض الروايات بدلًا من (أو) جاء (و)», and al-Qari on «فلا منافاة بين الروايتين»), the variant «و» given in round brackets, a reading in no HadeethEnc Arabic text of our data: words of a narration with no number here, which cannot be kept by keptMore nor translated without translating a hadith's wording (CLAUDE.md §1); decision 37: left out, as ta (opus7). Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
