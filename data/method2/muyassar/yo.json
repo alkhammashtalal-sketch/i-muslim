@@ -7485,6 +7485,982 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:73",
+   "ar": "ولا تصدِّقوا تصديقًا صحيحًا إلا لمَن تبع دينكم فكان يهودياً، قل لهم -أيها الرسول-: إن الهدى والتوفيق هدى الله وتوفيقه للإيمان الصحيح. وقالوا: لا تظهروا ما عندكم من العلم للمسلمين فيتعلمون منكم فيساووكم في العلم به، وتكون لهم الأفضلية عليكم، أو أن يتخذوه حجة عند ربكم يغلبونكم بها. قل لهم -أيها الرسول-: إن الفضل والعطاء والأمور كلها بيد الله وتحت تصرفه، يؤتيها من يشاء ممن آمن به وبرسوله. والله واسع عليم، يَسَعُ بعلمه وعطائه جميع مخلوقاته، ممن يستحق فضله ونعمه.",
+   "sentences": [
+    "Ẹ má sì gba ẹnikẹ́ni gbọ́ ní ìgbàgbọ́ tòótọ́ àyàfi ẹni tí ó bá tẹ̀lé ẹ̀sìn yín, tí ó sì jẹ́ yẹhudi; sọ fún wọn – ìwọ Òjíṣẹ́ –: dájúdájú ìmọ̀nà àti ìrànlọ́wọ́ sí rere ni ìmọ̀nà Allāhu àti ìrànlọ́wọ́ Rẹ̀ sí ìgbàgbọ́ tòótọ́.",
+    "Wọ́n sì wí pé: ẹ má ṣe fi ìmọ̀ tí ó wà lọ́dọ̀ yín han àwọn mùsùlùmí, kí wọ́n má baà kọ́ ọ lọ́dọ̀ yín, kí wọ́n sì dọ́gba pẹ̀lú yín nínú ìmọ̀ rẹ̀, kí ọlá sì jẹ́ tiwọn lórí yín, tàbí kí wọ́n fi ṣe ẹ̀rí lọ́dọ̀ Olúwa yín, tí wọn yóò fi borí yín.",
+    "Sọ fún wọn – ìwọ Òjíṣẹ́ –: dájúdájú oore àjùlọ àti ẹ̀bùn àti gbogbo ọ̀rọ̀ pátápátá ń bẹ ní ọwọ́ Allāhu, lábẹ́ àkóso Rẹ̀; Ó ń fún ẹni tí Ó bá fẹ́ nínú àwọn tí wọ́n gbàgbọ́ nínú Rẹ̀ àti nínú Òjíṣẹ́ Rẹ̀.",
+    "Allāhu ni Olùgbòòrò, Onímọ̀: ìmọ̀ Rẹ̀ àti ẹ̀bùn Rẹ̀ gba gbogbo ẹ̀dá Rẹ̀ kan, nínú àwọn tí ó yẹ fún oore àjùlọ àti ìdẹ̀ra Rẹ̀."
+   ],
+   "text": "Ẹ má sì gba ẹnikẹ́ni gbọ́ ní ìgbàgbọ́ tòótọ́ àyàfi ẹni tí ó bá tẹ̀lé ẹ̀sìn yín, tí ó sì jẹ́ yẹhudi; sọ fún wọn – ìwọ Òjíṣẹ́ –: dájúdájú ìmọ̀nà àti ìrànlọ́wọ́ sí rere ni ìmọ̀nà Allāhu àti ìrànlọ́wọ́ Rẹ̀ sí ìgbàgbọ́ tòótọ́. Wọ́n sì wí pé: ẹ má ṣe fi ìmọ̀ tí ó wà lọ́dọ̀ yín han àwọn mùsùlùmí, kí wọ́n má baà kọ́ ọ lọ́dọ̀ yín, kí wọ́n sì dọ́gba pẹ̀lú yín nínú ìmọ̀ rẹ̀, kí ọlá sì jẹ́ tiwọn lórí yín, tàbí kí wọ́n fi ṣe ẹ̀rí lọ́dọ̀ Olúwa yín, tí wọn yóò fi borí yín. Sọ fún wọn – ìwọ Òjíṣẹ́ –: dájúdájú oore àjùlọ àti ẹ̀bùn àti gbogbo ọ̀rọ̀ pátápátá ń bẹ ní ọwọ́ Allāhu, lábẹ́ àkóso Rẹ̀; Ó ń fún ẹni tí Ó bá fẹ́ nínú àwọn tí wọ́n gbàgbọ́ nínú Rẹ̀ àti nínú Òjíṣẹ́ Rẹ̀. Allāhu ni Olùgbòòrò, Onímọ̀: ìmọ̀ Rẹ̀ àti ẹ̀bùn Rẹ̀ gba gbogbo ẹ̀dá Rẹ̀ kan, nínú àwọn tí ó yẹ fún oore àjùlọ àti ìdẹ̀ra Rẹ̀.",
+   "backSentences": [
+    "And do not truly believe anyone except the one who follows your religion and is a Jew; say to them – O Messenger –: truly guidance and help to good are the guidance of Allah and His help to true faith.",
+    "And they said: Do not show the knowledge you have to the Muslims, lest they learn it from you and become equal with you in knowing it, and the preference be theirs over you, or lest they make it a proof before your Lord by which they overcome you.",
+    "Say to them – O Messenger –: truly the bounty and the giving and all matters altogether are in the hand of Allah, under His disposal; He gives to whom He wills among those who believe in Him and in His Messenger.",
+    "Allah is the All-Encompassing, the All-Knowing: His knowledge and His giving encompass all His creatures, among those who deserve His bounty and His favours."
+   ],
+   "backTranslation": "And do not truly believe anyone except the one who follows your religion and is a Jew; say to them – O Messenger –: truly guidance and help to good are the guidance of Allah and His help to true faith. And they said: Do not show the knowledge you have to the Muslims, lest they learn it from you and become equal with you in knowing it, and the preference be theirs over you, or lest they make it a proof before your Lord by which they overcome you. Say to them – O Messenger –: truly the bounty and the giving and all matters altogether are in the hand of Allah, under His disposal; He gives to whom He wills among those who believe in Him and in His Messenger. Allah is the All-Encompassing, the All-Knowing: His knowledge and His giving encompass all His creatures, among those who deserve His bounty and His favours.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.iman",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:75",
+   "ar": "ومن أهل الكتاب من اليهود مَن إنْ تأمنه على كثير من المال يؤدِّه إليك من غير خيانة، ومنهم مَن إنْ تأمنه على دينار واحد لا يؤدِّه اليك، إلا إذا بذلت غاية الجهد في مطالبته. وسبب ذلك عقيدة فاسدة تجعلهم يستحلُّون أموال العرب بالباطل، ويقولون: ليس علينا في أكل أموالهم إثم ولا حرج؛ لأن الله أحلَّها لنا. وهذا كذب على الله، يقولونه بألسنتهم، وهم يعلمون أنهم كاذبون.",
+   "sentences": [
+    "Ó ń bẹ nínú àwọn onítírà, nínú àwọn yẹhudi, ẹni tí ó jẹ́ pé tí o bá fi ọ̀pọ̀lọpọ̀ dúkìá sí ìkáwọ́ rẹ̀, yóò dá a padà fún ọ láìṣe ọ̀dàlẹ̀; ó sì ń bẹ nínú wọn ẹni tí ó jẹ́ pé tí o bá fi dinar kan ṣoṣo sí ìkáwọ́ rẹ̀, kò níí dá a padà fún ọ, àyàfi tí o bá ṣe akitiyan tó ga jùlọ nínú bíbéèrè rẹ̀.",
+    "Ìdí ìyẹn ni àdìsọ́kàn ìbàjẹ́ kan tí ó mú kí wọ́n ka dúkìá àwọn Lárúbáwá sí ẹ̀tọ́ fún wọn lọ́nà èrú, tí wọ́n sì ń wí pé: kò sí ẹ̀ṣẹ̀ tàbí ìbáwí kankan fún wa nínú jíjẹ dúkìá wọn;",
+    "nítorí pé Allāhu ti ṣe é ní ẹ̀tọ́ fún wa.",
+    "Èyí sì jẹ́ irọ́ tí wọ́n ń pa mọ́ Allāhu, tí wọ́n ń fi ahọ́n wọn sọ, wọ́n sì mọ̀ pé òpùrọ́ ni wọ́n."
+   ],
+   "text": "Ó ń bẹ nínú àwọn onítírà, nínú àwọn yẹhudi, ẹni tí ó jẹ́ pé tí o bá fi ọ̀pọ̀lọpọ̀ dúkìá sí ìkáwọ́ rẹ̀, yóò dá a padà fún ọ láìṣe ọ̀dàlẹ̀; ó sì ń bẹ nínú wọn ẹni tí ó jẹ́ pé tí o bá fi dinar kan ṣoṣo sí ìkáwọ́ rẹ̀, kò níí dá a padà fún ọ, àyàfi tí o bá ṣe akitiyan tó ga jùlọ nínú bíbéèrè rẹ̀. Ìdí ìyẹn ni àdìsọ́kàn ìbàjẹ́ kan tí ó mú kí wọ́n ka dúkìá àwọn Lárúbáwá sí ẹ̀tọ́ fún wọn lọ́nà èrú, tí wọ́n sì ń wí pé: kò sí ẹ̀ṣẹ̀ tàbí ìbáwí kankan fún wa nínú jíjẹ dúkìá wọn; nítorí pé Allāhu ti ṣe é ní ẹ̀tọ́ fún wa. Èyí sì jẹ́ irọ́ tí wọ́n ń pa mọ́ Allāhu, tí wọ́n ń fi ahọ́n wọn sọ, wọ́n sì mọ̀ pé òpùrọ́ ni wọ́n.",
+   "backSentences": [
+    "Among the people of the Book, of the Jews, is he who, if you put much wealth into his keeping, will return it to you without treachery; and among them is he who, if you put a single dinar into his keeping, will not return it to you unless you make the utmost effort in demanding it.",
+    "And the cause of that is a corrupt creed that makes them count the wealth of the Arabs lawful for them by falsehood, and they say: there is no sin or blame on us in consuming their wealth;",
+    "because Allah has made it lawful for us.",
+    "And this is a lie that they tell against Allah, which they say with their tongues, and they know that they are liars."
+   ],
+   "backTranslation": "Among the people of the Book, of the Jews, is he who, if you put much wealth into his keeping, will return it to you without treachery; and among them is he who, if you put a single dinar into his keeping, will not return it to you unless you make the utmost effort in demanding it. And the cause of that is a corrupt creed that makes them count the wealth of the Arabs lawful for them by falsehood, and they say: there is no sin or blame on us in consuming their wealth; because Allah has made it lawful for us. And this is a lie that they tell against Allah, which they say with their tongues, and they know that they are liars.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:76",
+   "ar": "ليس الأمر كما زعم هؤلاء الكاذبون، فإن المتقي حقاً هو من أوفى بما عاهد الله عليه من أداء الأمانة والإيمان به وبرسله والتزم هديه وشرعه، وخاف الله عز وجل فامتثل أمره وانتهى عما نهى عنه. والله يحب المتقين الذين يتقون الشرك والمعاصي.",
+   "sentences": [
+    "Ọ̀rọ̀ kò rí bí àwọn òpùrọ́ wọ̀nyí ti sọ; nítorí pé olùbẹ̀rù Allāhu ní òdodo ni ẹni tí ó mú ohun tí ó bá Allāhu ṣe àdéhùn lé lórí ṣẹ, ní ti dídá àgbàfipamọ́ padà àti níní ìgbàgbọ́ nínú Rẹ̀ àti nínú àwọn Òjíṣẹ́ Rẹ̀, tí ó sì dúró ṣinṣin ti ìmọ̀nà Rẹ̀ àti òfin Rẹ̀, tí ó sì bẹ̀rù Allāhu – Ọba tí ọlá Rẹ̀ ga –, tí ó tẹ̀lé àṣẹ Rẹ̀, tí ó sì jìnnà sí ohun tí Ó kọ̀.",
+    "Allāhu sì fẹ́ràn àwọn olùbẹ̀rù Rẹ̀, àwọn tí wọ́n ń ṣọ́ra fún ẹbọ ṣíṣe àti ẹ̀ṣẹ̀."
+   ],
+   "text": "Ọ̀rọ̀ kò rí bí àwọn òpùrọ́ wọ̀nyí ti sọ; nítorí pé olùbẹ̀rù Allāhu ní òdodo ni ẹni tí ó mú ohun tí ó bá Allāhu ṣe àdéhùn lé lórí ṣẹ, ní ti dídá àgbàfipamọ́ padà àti níní ìgbàgbọ́ nínú Rẹ̀ àti nínú àwọn Òjíṣẹ́ Rẹ̀, tí ó sì dúró ṣinṣin ti ìmọ̀nà Rẹ̀ àti òfin Rẹ̀, tí ó sì bẹ̀rù Allāhu – Ọba tí ọlá Rẹ̀ ga –, tí ó tẹ̀lé àṣẹ Rẹ̀, tí ó sì jìnnà sí ohun tí Ó kọ̀. Allāhu sì fẹ́ràn àwọn olùbẹ̀rù Rẹ̀, àwọn tí wọ́n ń ṣọ́ra fún ẹbọ ṣíṣe àti ẹ̀ṣẹ̀.",
+   "backSentences": [
+    "The matter is not as these liars claimed; for the one who truly fears Allah is he who fulfils what he covenanted with Allah, of returning the trust and of believing in Him and in His messengers, and holds firmly to His guidance and His law, and fears Allah – the King whose glory is high –, follows His command and keeps away from what He forbade.",
+    "And Allah loves those who fear Him, those who guard themselves against associating partners and against sins."
+   ],
+   "backTranslation": "The matter is not as these liars claimed; for the one who truly fears Allah is he who fulfils what he covenanted with Allah, of returning the trust and of believing in Him and in His messengers, and holds firmly to His guidance and His law, and fears Allah – the King whose glory is high –, follows His command and keeps away from what He forbade. And Allah loves those who fear Him, those who guard themselves against associating partners and against sins.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.shirk",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:78",
+   "ar": "وإن مِن اليهود لَجماعةً يحرفون الكلام عن مواضعه، ويبدلون كلام الله؛ ليوهموا غيرهم أن هذا من الكلام المنزل، وهو التوراة، وما هو منها في شيء، ويقولون: هذا من عند الله أوحاه الله إلى نبيه موسى، وما هو من عند الله، وهم لأجل دنياهم يقولون على الله الكذب وهم يعلمون أنهم كاذبون.",
+   "sentences": [
+    "Dájúdájú ìjọ kan ń bẹ nínú àwọn yẹhudi tí wọ́n ń yí ọ̀rọ̀ kúrò ní àyè rẹ̀, tí wọ́n sì ń pààrọ̀ ọ̀rọ̀ Allāhu;",
+    "kí wọ́n lè mú àwọn mìíràn lérò pé èyí wà lára ọ̀rọ̀ tí a sọ̀kalẹ̀, èyíinì ni at-Taorāh, bẹ́ẹ̀ kò sí lára rẹ̀ rárá; wọ́n sì ń wí pé: èyí wá láti ọ̀dọ̀ Allāhu, Allāhu ló fi ṣe ìmísí sí Ànábì Rẹ̀ Mūsā, bẹ́ẹ̀ kò wá láti ọ̀dọ̀ Allāhu; nítorí ayé wọn, “Wọ́n ń parọ́ mọ́ Allāhu, wọ́n sì mọ̀” [Āl ‘Imrān 3:78, ìtumọ̀ al-Ƙur’ān ti Mikail] – wọ́n mọ̀ pé òpùrọ́ ni wọ́n –."
+   ],
+   "text": "Dájúdájú ìjọ kan ń bẹ nínú àwọn yẹhudi tí wọ́n ń yí ọ̀rọ̀ kúrò ní àyè rẹ̀, tí wọ́n sì ń pààrọ̀ ọ̀rọ̀ Allāhu; kí wọ́n lè mú àwọn mìíràn lérò pé èyí wà lára ọ̀rọ̀ tí a sọ̀kalẹ̀, èyíinì ni at-Taorāh, bẹ́ẹ̀ kò sí lára rẹ̀ rárá; wọ́n sì ń wí pé: èyí wá láti ọ̀dọ̀ Allāhu, Allāhu ló fi ṣe ìmísí sí Ànábì Rẹ̀ Mūsā, bẹ́ẹ̀ kò wá láti ọ̀dọ̀ Allāhu; nítorí ayé wọn, “Wọ́n ń parọ́ mọ́ Allāhu, wọ́n sì mọ̀” [Āl ‘Imrān 3:78, ìtumọ̀ al-Ƙur’ān ti Mikail] – wọ́n mọ̀ pé òpùrọ́ ni wọ́n –.",
+   "backSentences": [
+    "Truly there is a group among the Jews who twist words from their places and change the word of Allah;",
+    "so that they may make others think that this is of the revealed word, that is the Tawrah, while it is not of it at all; and they say: this is from Allah, Allah revealed it to His Prophet Musa, while it is not from Allah; for the sake of their world, \"they forge a lie upon Allah, and they know\" [3:78, translation of the meanings by Mikail] – they know that they are liars –."
+   ],
+   "backTranslation": "Truly there is a group among the Jews who twist words from their places and change the word of Allah; so that they may make others think that this is of the revealed word, that is the Tawrah, while it is not of it at all; and they say: this is from Allah, Allah revealed it to His Prophet Musa, while it is not from Allah; for the sake of their world, \"they forge a lie upon Allah, and they know\" [3:78, translation of the meanings by Mikail] – they know that they are liars –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:78",
+     "sura": 3,
+     "aya": 78,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Wọ́n ń parọ́ mọ́ Allāhu, wọ́n sì mọ̀",
+     "ar": "وَيَقُولُونَ عَلَى اللَّهِ الْكَذِبَ وَهُمْ يَعْلَمُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:79",
+   "ar": "ما ينبغي لأحد من البشر أن يُنزِّل الله عليه كتابه ويجعله حكمًا بين خلقه ويختاره نبياً، ثم يقول للناس: اعبدوني من دون الله، ولكن يقول: كونوا حكماء فقهاء علماء بما كنتم تُعَلِّمونه غيركم من وحي الله تعالى، وبما تدرسونه منه حفظًا وعلمًا وفقهًا.",
+   "sentences": [
+    "Kò tọ́ fún ẹnikẹ́ni nínú àwọn ènìyàn tí Allāhu sọ tírà Rẹ̀ kalẹ̀ fún, tí Ó fi í ṣe olùdájọ́ láàrin àwọn ẹ̀dá Rẹ̀, tí Ó sì yàn án ní Ànábì, lẹ́yìn náà kí ó máa sọ fún àwọn ènìyàn pé: ẹ jọ́sìn fún mi lẹ́yìn Allāhu; ṣùgbọ́n ó máa sọ pé: ẹ jẹ́ ọlọ́gbọ́n, olóye ẹ̀sìn, onímọ̀, nípa ohun tí ẹ ti ń kọ́ àwọn ẹlòmíràn nínú ìmísí Allāhu – Ọba tí ọlá Rẹ̀ ga –, àti nípa ohun tí ẹ ń kà nínú rẹ̀ ní àkọ́sórí, ní ìmọ̀ àti ní òye."
+   ],
+   "text": "Kò tọ́ fún ẹnikẹ́ni nínú àwọn ènìyàn tí Allāhu sọ tírà Rẹ̀ kalẹ̀ fún, tí Ó fi í ṣe olùdájọ́ láàrin àwọn ẹ̀dá Rẹ̀, tí Ó sì yàn án ní Ànábì, lẹ́yìn náà kí ó máa sọ fún àwọn ènìyàn pé: ẹ jọ́sìn fún mi lẹ́yìn Allāhu; ṣùgbọ́n ó máa sọ pé: ẹ jẹ́ ọlọ́gbọ́n, olóye ẹ̀sìn, onímọ̀, nípa ohun tí ẹ ti ń kọ́ àwọn ẹlòmíràn nínú ìmísí Allāhu – Ọba tí ọlá Rẹ̀ ga –, àti nípa ohun tí ẹ ń kà nínú rẹ̀ ní àkọ́sórí, ní ìmọ̀ àti ní òye.",
+   "backSentences": [
+    "It is not fitting for anyone among humans to whom Allah sends down His Book, makes him a judge among His creatures and chooses him as a prophet, that he should then say to the people: worship me besides Allah; but he will say: be wise, understanding in religion, knowledgeable, by what you have been teaching others of the revelation of Allah – the King whose glory is high –, and by what you study of it in memorising, knowledge and understanding."
+   ],
+   "backTranslation": "It is not fitting for anyone among humans to whom Allah sends down His Book, makes him a judge among His creatures and chooses him as a prophet, that he should then say to the people: worship me besides Allah; but he will say: be wise, understanding in religion, knowledgeable, by what you have been teaching others of the revelation of Allah – the King whose glory is high –, and by what you study of it in memorising, knowledge and understanding.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:80",
+   "ar": "وما كان لأحد منهم أن يأمركم باتخاذ الملائكة والنبيين أربابًا تعبدونهم من دون الله. أَيُعْقَلُ -أيها الناس- أن يأمركم بالكفر بالله بعد انقيادكم لأمره؟",
+   "sentences": [
+    "Kò sì yẹ fún ẹnikẹ́ni nínú wọn láti pa yín láṣẹ pé kí ẹ mú àwọn mọlāika àti àwọn Ànábì ní olúwa tí ẹ̀ ó máa jọ́sìn fún lẹ́yìn Allāhu.",
+    "Ṣé ó ṣeé gbà lọ́kàn – ẹ̀yin ènìyàn – pé kí ó pa yín láṣẹ láti ṣàì gbàgbọ́ nínú Allāhu lẹ́yìn tí ẹ ti tẹríba fún àṣẹ Rẹ̀?"
+   ],
+   "text": "Kò sì yẹ fún ẹnikẹ́ni nínú wọn láti pa yín láṣẹ pé kí ẹ mú àwọn mọlāika àti àwọn Ànábì ní olúwa tí ẹ̀ ó máa jọ́sìn fún lẹ́yìn Allāhu. Ṣé ó ṣeé gbà lọ́kàn – ẹ̀yin ènìyàn – pé kí ó pa yín láṣẹ láti ṣàì gbàgbọ́ nínú Allāhu lẹ́yìn tí ẹ ti tẹríba fún àṣẹ Rẹ̀?",
+   "backSentences": [
+    "And it is not for any of them to command you to take the angels and the prophets as lords whom you would worship besides Allah.",
+    "Is it conceivable – O people – that he would command you to disbelieve in Allah after you have yielded to His command?"
+   ],
+   "backTranslation": "And it is not for any of them to command you to take the angels and the prophets as lords whom you would worship besides Allah. Is it conceivable – O people – that he would command you to disbelieve in Allah after you have yielded to His command?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:82",
+   "ar": "فمن أعرض عن دعوة الإسلام بعد هذا البيان وهذا العهد الذي أخذه الله على أنبيائه، فأولئك هم الخارجون عن دين الله وطاعة ربهم.",
+   "sentences": [
+    "Ẹnikẹ́ni tí ó bá kẹ̀yìn sí ìpè ’Islām lẹ́yìn àlàyé yìí àti àdéhùn yìí tí Allāhu gbà lọ́wọ́ àwọn Ànábì Rẹ̀, àwọn wọ̀nyẹn ni àwọn tí wọ́n jáde kúrò nínú ẹ̀sìn Allāhu àti ìtẹ̀lé àṣẹ Olúwa wọn."
+   ],
+   "text": "Ẹnikẹ́ni tí ó bá kẹ̀yìn sí ìpè ’Islām lẹ́yìn àlàyé yìí àti àdéhùn yìí tí Allāhu gbà lọ́wọ́ àwọn Ànábì Rẹ̀, àwọn wọ̀nyẹn ni àwọn tí wọ́n jáde kúrò nínú ẹ̀sìn Allāhu àti ìtẹ̀lé àṣẹ Olúwa wọn.",
+   "backSentences": [
+    "Whoever turns away from the call of Islam after this clarification and this covenant that Allah took from His prophets, those are the ones who have gone out of the religion of Allah and of obedience to their Lord."
+   ],
+   "backTranslation": "Whoever turns away from the call of Islam after this clarification and this covenant that Allah took from His prophets, those are the ones who have gone out of the religion of Allah and of obedience to their Lord.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:83",
+   "ar": "أيريد هؤلاء الفاسقون من أهل الكتاب غير دين الله -وهو الإسلام الذي بعث الله به محمدا صلى الله عليه وسلم-، مع أن كل مَن في السموات والأرض استسلم وانقاد وخضع لله طواعية -كالمؤمنين- ورغمًا عنهم عند الشدائد، حين لا ينفعهم ذلك وهم الكفار، كما خضع له سائر الكائنات، وإليه يُرجَعون يوم المعاد، فيجازي كلا بعمله. وهذا تحذير من الله تعالى لخلقه أن يرجع إليه أحد منهم على غير ملة الإسلام.",
+   "sentences": [
+    "Ṣé ẹ̀sìn mìíràn yàtọ̀ sí ẹ̀sìn Allāhu ni àwọn òbìlẹ̀jẹ́ wọ̀nyí nínú àwọn onítírà ń fẹ́ – òun ni ’Islām tí Allāhu fi rán Muhammad ﷺ –, nígbà tí ó jẹ́ pé gbogbo ẹni tí ń bẹ nínú àwọn sánmọ̀ àti ilẹ̀ ti juwọ́sílẹ̀, wọ́n tẹríba, wọ́n sì rẹ ara wọn sílẹ̀ fún Allāhu, tinútinú – gẹ́gẹ́ bí àwọn onígbàgbọ́ òdodo –, àti tipátipá nígbà ìnira, nígbà tí ìyẹn kò ní ṣe wọ́n ní àǹfààní – àwọn ni àwọn aláìgbàgbọ́ –, gẹ́gẹ́ bí gbogbo ẹ̀dá ṣe tẹríba fún Un; ọ̀dọ̀ Rẹ̀ sì ni a óò dá wọn padà sí ní Ọjọ́ Àjíǹde, Ó sì máa san ẹnì kọ̀ọ̀kan ní ẹ̀san iṣẹ́ rẹ̀.",
+    "Èyí jẹ́ ìkìlọ̀ láti ọ̀dọ̀ Allāhu – Ọba tí ọlá Rẹ̀ ga – fún àwọn ẹ̀dá Rẹ̀, kí ẹnikẹ́ni nínú wọn má ṣe padà sọ́dọ̀ Rẹ̀ lórí ẹ̀sìn mìíràn yàtọ̀ sí ’Islām."
+   ],
+   "text": "Ṣé ẹ̀sìn mìíràn yàtọ̀ sí ẹ̀sìn Allāhu ni àwọn òbìlẹ̀jẹ́ wọ̀nyí nínú àwọn onítírà ń fẹ́ – òun ni ’Islām tí Allāhu fi rán Muhammad ﷺ –, nígbà tí ó jẹ́ pé gbogbo ẹni tí ń bẹ nínú àwọn sánmọ̀ àti ilẹ̀ ti juwọ́sílẹ̀, wọ́n tẹríba, wọ́n sì rẹ ara wọn sílẹ̀ fún Allāhu, tinútinú – gẹ́gẹ́ bí àwọn onígbàgbọ́ òdodo –, àti tipátipá nígbà ìnira, nígbà tí ìyẹn kò ní ṣe wọ́n ní àǹfààní – àwọn ni àwọn aláìgbàgbọ́ –, gẹ́gẹ́ bí gbogbo ẹ̀dá ṣe tẹríba fún Un; ọ̀dọ̀ Rẹ̀ sì ni a óò dá wọn padà sí ní Ọjọ́ Àjíǹde, Ó sì máa san ẹnì kọ̀ọ̀kan ní ẹ̀san iṣẹ́ rẹ̀. Èyí jẹ́ ìkìlọ̀ láti ọ̀dọ̀ Allāhu – Ọba tí ọlá Rẹ̀ ga – fún àwọn ẹ̀dá Rẹ̀, kí ẹnikẹ́ni nínú wọn má ṣe padà sọ́dọ̀ Rẹ̀ lórí ẹ̀sìn mìíràn yàtọ̀ sí ’Islām.",
+   "backSentences": [
+    "Do these defiantly disobedient ones among the people of the Book seek a religion other than the religion of Allah – which is Islam, with which Allah sent Muhammad ﷺ –, while all who are in the heavens and the earth have submitted, yielded and humbled themselves to Allah, willingly – like the believers –, and unwillingly in times of hardship, when that will not benefit them – they are the disbelievers –, just as all beings have yielded to Him; and to Him they will be returned on the Day of Resurrection, and He will requite each one for his deeds.",
+    "And this is a warning from Allah – the King whose glory is high – to His creatures, that none of them should return to Him upon a religion other than Islam."
+   ],
+   "backTranslation": "Do these defiantly disobedient ones among the people of the Book seek a religion other than the religion of Allah – which is Islam, with which Allah sent Muhammad ﷺ –, while all who are in the heavens and the earth have submitted, yielded and humbled themselves to Allah, willingly – like the believers –, and unwillingly in times of hardship, when that will not benefit them – they are the disbelievers –, just as all beings have yielded to Him; and to Him they will be returned on the Day of Resurrection, and He will requite each one for his deeds. And this is a warning from Allah – the King whose glory is high – to His creatures, that none of them should return to Him upon a religion other than Islam.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.kuffar",
+    "m.muminun",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:84",
+   "ar": "قل لهم -أيها الرسول-: صدَّقنا بالله وأطعنا، فلا رب لنا غيره، ولا معبود لنا سواه، وآمنَّا بالوحي الذي أنزله الله علينا، والذي أنزله على إبراهيم خليل الله، وابنيه إسماعبل وإسحاق، وابن ابنه يعقوب بن إسحاق، والذي أنزله على الأسباط -وهم الأنبياء الذين كانوا في قبائل بني إسرائيل الاثنتي عشرة مِن ولد يعقوب- وما أوتي موسى وعيسى من التوراة والإنجيل، وما أنزله الله على أنبيائه، نؤمن بذلك كله، ولا نفرق بين أحد منهم، ونحن لله وحده منقادون بالطاعة، مُقِرُّون له بالربوبية والألوهية والعبادة.",
+   "sentences": [
+    "Sọ fún wọn – ìwọ Òjíṣẹ́ –: a gba Allāhu gbọ́, a sì tẹ̀lé àṣẹ Rẹ̀, kò sí olúwa kan fún wa yàtọ̀ sí I, kò sì sí ẹni tí a ń jọ́sìn fún yàtọ̀ sí I; a sì gbàgbọ́ nínú ìmísí tí Allāhu sọ̀kalẹ̀ fún wa, àti èyí tí Ó sọ̀kalẹ̀ fún ’Ibrọ̄hīm, olùfẹ́ tímọ́tímọ́ Allāhu, àti fún àwọn ọmọ rẹ̀ méjèèjì ’Ismọ̄‘īl àti ’Ishāƙ, àti fún ọmọ ọmọ rẹ̀ Ya‘ƙūb ọmọ ’Ishāƙ, àti èyí tí Ó sọ̀kalẹ̀ fún al-Asbāt – àwọn ni àwọn Ànábì tí wọ́n wà nínú ẹ̀yà méjìlá ti àwọn ọmọ ’Isrọ̄’īl, nínú àrọ́mọdọ́mọ Ya‘ƙūb –, àti ohun tí a fún Mūsā àti ‘Īsā nínú at-Taorāh àti al-’Injīl, àti ohun tí Allāhu sọ̀kalẹ̀ fún àwọn Ànábì Rẹ̀; a gbàgbọ́ nínú gbogbo ìyẹn, a kò sì ya ẹnì kan sọ́tọ̀ nínú wọn; àwa sì ń tẹríba fún Allāhu nìkan pẹ̀lú ìtẹ̀lé àṣẹ Rẹ̀, a sì ń jẹ́rìí pé Òun ni Olúwa, Òun ni Ọlọ́hun, Òun nìkan sì ni ìjọ́sìn tọ́ sí."
+   ],
+   "text": "Sọ fún wọn – ìwọ Òjíṣẹ́ –: a gba Allāhu gbọ́, a sì tẹ̀lé àṣẹ Rẹ̀, kò sí olúwa kan fún wa yàtọ̀ sí I, kò sì sí ẹni tí a ń jọ́sìn fún yàtọ̀ sí I; a sì gbàgbọ́ nínú ìmísí tí Allāhu sọ̀kalẹ̀ fún wa, àti èyí tí Ó sọ̀kalẹ̀ fún ’Ibrọ̄hīm, olùfẹ́ tímọ́tímọ́ Allāhu, àti fún àwọn ọmọ rẹ̀ méjèèjì ’Ismọ̄‘īl àti ’Ishāƙ, àti fún ọmọ ọmọ rẹ̀ Ya‘ƙūb ọmọ ’Ishāƙ, àti èyí tí Ó sọ̀kalẹ̀ fún al-Asbāt – àwọn ni àwọn Ànábì tí wọ́n wà nínú ẹ̀yà méjìlá ti àwọn ọmọ ’Isrọ̄’īl, nínú àrọ́mọdọ́mọ Ya‘ƙūb –, àti ohun tí a fún Mūsā àti ‘Īsā nínú at-Taorāh àti al-’Injīl, àti ohun tí Allāhu sọ̀kalẹ̀ fún àwọn Ànábì Rẹ̀; a gbàgbọ́ nínú gbogbo ìyẹn, a kò sì ya ẹnì kan sọ́tọ̀ nínú wọn; àwa sì ń tẹríba fún Allāhu nìkan pẹ̀lú ìtẹ̀lé àṣẹ Rẹ̀, a sì ń jẹ́rìí pé Òun ni Olúwa, Òun ni Ọlọ́hun, Òun nìkan sì ni ìjọ́sìn tọ́ sí.",
+   "backSentences": [
+    "Say to them – O Messenger –: we have believed in Allah and obeyed Him, we have no lord other than Him and none we worship other than Him; and we have believed in the revelation that Allah sent down to us, and what He sent down to Ibrahim, the intimate friend of Allah, and to his two sons Isma'il and Ishaq, and to his grandson Ya'qub son of Ishaq, and what He sent down to the Asbat – they are the prophets who were in the twelve tribes of the Children of Israel, of the offspring of Ya'qub –, and what Musa and 'Isa were given of the Tawrah and the Injil, and what Allah sent down to His prophets; we believe in all of that, and we make no distinction between any of them; and we yield to Allah alone in obedience to Him, and we bear witness that He is the Lord, He is God, and to Him alone worship is due."
+   ],
+   "backTranslation": "Say to them – O Messenger –: we have believed in Allah and obeyed Him, we have no lord other than Him and none we worship other than Him; and we have believed in the revelation that Allah sent down to us, and what He sent down to Ibrahim, the intimate friend of Allah, and to his two sons Isma'il and Ishaq, and to his grandson Ya'qub son of Ishaq, and what He sent down to the Asbat – they are the prophets who were in the twelve tribes of the Children of Israel, of the offspring of Ya'qub –, and what Musa and 'Isa were given of the Tawrah and the Injil, and what Allah sent down to His prophets; we believe in all of that, and we make no distinction between any of them; and we yield to Allah alone in obedience to Him, and we bear witness that He is the Lord, He is God, and to Him alone worship is due.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.isa",
+    "m.musa",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:85",
+   "ar": "ومن يطلب دينًا غير دين الإسلام الذي هو الاستسلام لله بالتوحيد والانقياد له بالطاعة، والعبودية، ولرسوله النبي الخاتم محمد صلى الله عليه وسلم بالإيمان به وبمتابعته ومحبته ظاهرًا وباطنًا، فلن يُقبل منه ذلك، وهو في الآخرة من الخاسرين الذين بخسوا أنفسهم حظوظها.",
+   "sentences": [
+    "Ẹnikẹ́ni tí ó bá ń wá ẹ̀sìn kan yàtọ̀ sí ẹ̀sìn ’Islām – èyíinì ni jíjuwọ́sílẹ̀ fún Allāhu pẹ̀lú ìgbàgbọ́ nínú ìṣọ̀kan Rẹ̀, àti títẹríba fún Un pẹ̀lú ìtẹ̀lé àṣẹ àti ìjọ́sìn, àti fún Òjíṣẹ́ Rẹ̀, Ànábì ìkẹyìn, Muhammad ﷺ, pẹ̀lú ìgbàgbọ́ nínú rẹ̀, títẹ̀lé e àti ìfẹ́ rẹ̀ ní gbangba àti ní ìkọ̀kọ̀ –, “A ò níí gbà á lọ́wọ́ rẹ̀. Ní Ọjọ́ Ìkẹ́yìn, ó sì máa wà nínú àwọn ẹni òfò” [Āl ‘Imrān 3:85, ìtumọ̀ al-Ƙur’ān ti Mikail] – àwọn ẹni òfò ní Ọjọ́ Ìkẹ́yìn ni àwọn tí wọ́n du ẹ̀mí ara wọn ní ìpín rere rẹ̀ –."
+   ],
+   "text": "Ẹnikẹ́ni tí ó bá ń wá ẹ̀sìn kan yàtọ̀ sí ẹ̀sìn ’Islām – èyíinì ni jíjuwọ́sílẹ̀ fún Allāhu pẹ̀lú ìgbàgbọ́ nínú ìṣọ̀kan Rẹ̀, àti títẹríba fún Un pẹ̀lú ìtẹ̀lé àṣẹ àti ìjọ́sìn, àti fún Òjíṣẹ́ Rẹ̀, Ànábì ìkẹyìn, Muhammad ﷺ, pẹ̀lú ìgbàgbọ́ nínú rẹ̀, títẹ̀lé e àti ìfẹ́ rẹ̀ ní gbangba àti ní ìkọ̀kọ̀ –, “A ò níí gbà á lọ́wọ́ rẹ̀. Ní Ọjọ́ Ìkẹ́yìn, ó sì máa wà nínú àwọn ẹni òfò” [Āl ‘Imrān 3:85, ìtumọ̀ al-Ƙur’ān ti Mikail] – àwọn ẹni òfò ní Ọjọ́ Ìkẹ́yìn ni àwọn tí wọ́n du ẹ̀mí ara wọn ní ìpín rere rẹ̀ –.",
+   "backSentences": [
+    "Whoever seeks a religion other than the religion of Islam – which is yielding to Allah by believing in His Oneness, and submitting to Him in obedience and worship, and to His Messenger, the final Prophet, Muhammad ﷺ, by believing in him, following him and loving him outwardly and inwardly –, \"We will not take it from him. On the Last Day, he will be among the people of loss\" [3:85, translation of the meanings by Mikail] – the people of loss on the Last Day are those who deprived their own souls of their good share –."
+   ],
+   "backTranslation": "Whoever seeks a religion other than the religion of Islam – which is yielding to Allah by believing in His Oneness, and submitting to Him in obedience and worship, and to His Messenger, the final Prophet, Muhammad ﷺ, by believing in him, following him and loving him outwardly and inwardly –, \"We will not take it from him. On the Last Day, he will be among the people of loss\" [3:85, translation of the meanings by Mikail] – the people of loss on the Last Day are those who deprived their own souls of their good share –.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:85",
+     "sura": 3,
+     "aya": 85,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "A ò níí gbà á lọ́wọ́ rẹ̀. Ní Ọjọ́ Ìkẹ́yìn, ó sì máa wà nínú àwọn ẹni òfò",
+     "ar": "فَلَن يُقْبَلَ مِنْهُ وَهُوَ فِي الْآخِرَةِ مِنَ الْخَاسِرِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:86",
+   "ar": "كيف يوفق الله للإيمان به وبرسوله قومًا جحدوا نبوة محمد صلى الله عليه وسلم بعد إيمانهم به، وشهدوا أن محمدًا صلى الله عليه وسلم حق وما جاء به هو الحق، وجاءهم الحجج من عند الله والدلائل بصحة ذلك؟ والله لا يوفق للحق والصواب الجماعة الظلمة، وهم الذين عدلوا عن الحق إلى الباطل، فاختاروا الكفر على الإيمان.",
+   "sentences": [
+    "Báwo ni Allāhu yóò ṣe ran ìjọ kan lọ́wọ́ sí ìgbàgbọ́ nínú Rẹ̀ àti nínú Òjíṣẹ́ Rẹ̀, àwọn tí wọ́n tako jíjẹ́ Ànábì Muhammad ﷺ lẹ́yìn tí wọ́n ti gbà á gbọ́, tí wọ́n sì jẹ́rìí pé Muhammad ﷺ jẹ́ òdodo àti pé ohun tí ó mú wá ni òdodo, tí àwọn ẹ̀rí àti àmì láti ọ̀dọ̀ Allāhu sì ti dé bá wọn lórí jíjẹ́ òótọ́ ìyẹn?",
+    "Allāhu kì í ran ìjọ alábòsí lọ́wọ́ sí òdodo àti ohun tí ó tọ́; àwọn ni àwọn tí wọ́n yà kúrò nínú òdodo lọ sí ibi irọ́, tí wọ́n sì yan àìgbàgbọ́ ju ìgbàgbọ́ lọ."
+   ],
+   "text": "Báwo ni Allāhu yóò ṣe ran ìjọ kan lọ́wọ́ sí ìgbàgbọ́ nínú Rẹ̀ àti nínú Òjíṣẹ́ Rẹ̀, àwọn tí wọ́n tako jíjẹ́ Ànábì Muhammad ﷺ lẹ́yìn tí wọ́n ti gbà á gbọ́, tí wọ́n sì jẹ́rìí pé Muhammad ﷺ jẹ́ òdodo àti pé ohun tí ó mú wá ni òdodo, tí àwọn ẹ̀rí àti àmì láti ọ̀dọ̀ Allāhu sì ti dé bá wọn lórí jíjẹ́ òótọ́ ìyẹn? Allāhu kì í ran ìjọ alábòsí lọ́wọ́ sí òdodo àti ohun tí ó tọ́; àwọn ni àwọn tí wọ́n yà kúrò nínú òdodo lọ sí ibi irọ́, tí wọ́n sì yan àìgbàgbọ́ ju ìgbàgbọ́ lọ.",
+   "backSentences": [
+    "How will Allah help to faith in Him and in His Messenger a people who denied the prophethood of Muhammad ﷺ after they had believed in him, and bore witness that Muhammad ﷺ is true and that what he brought is the truth, and the proofs and signs from Allah of the truth of that had come to them?",
+    "Allah does not help the wrongdoing people to the truth and what is right; they are those who turned from the truth to falsehood, and chose disbelief over faith."
+   ],
+   "backTranslation": "How will Allah help to faith in Him and in His Messenger a people who denied the prophethood of Muhammad ﷺ after they had believed in him, and bore witness that Muhammad ﷺ is true and that what he brought is the truth, and the proofs and signs from Allah of the truth of that had come to them? Allah does not help the wrongdoing people to the truth and what is right; they are those who turned from the truth to falsehood, and chose disbelief over faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:87",
+   "ar": "أولئك الظالمون جزاؤهم أنَّ عليهم لعنة الله والملائكة والناسِ أجمعين، فهم مطرودون من رحمة الله.",
+   "sentences": [
+    "“Àwọn wọ̀nyẹn, ẹ̀san wọn ni pé, dájúdájú ègún Allāhu àti (ègún) àwọn mọlāika àti (ègún) gbogbo àwọn ènìyàn ń bẹ lórí wọn.” [Āl ‘Imrān 3:87, ìtumọ̀ al-Ƙur’ān ti Mikail] – àwọn alábòsí wọ̀nyẹn –; nítorí náà wọ́n jẹ́ ẹni tí a lé jìnnà sí ìkẹ́ Allāhu."
+   ],
+   "text": "“Àwọn wọ̀nyẹn, ẹ̀san wọn ni pé, dájúdájú ègún Allāhu àti (ègún) àwọn mọlāika àti (ègún) gbogbo àwọn ènìyàn ń bẹ lórí wọn.” [Āl ‘Imrān 3:87, ìtumọ̀ al-Ƙur’ān ti Mikail] – àwọn alábòsí wọ̀nyẹn –; nítorí náà wọ́n jẹ́ ẹni tí a lé jìnnà sí ìkẹ́ Allāhu.",
+   "backSentences": [
+    "\"Those - their recompense will be that upon them is the curse of Allah and the angels and the people, all together,\" [3:87, in the Sahih International translation] – those wrongdoers –; so they are driven far from the mercy of Allah."
+   ],
+   "backTranslation": "\"Those - their recompense will be that upon them is the curse of Allah and the angels and the people, all together,\" [3:87, in the Sahih International translation] – those wrongdoers –; so they are driven far from the mercy of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "termExceptions": {
+    "m.malaikah": "the angels are named only inside Mikail's whole-ayah quote, whose NFD spelling the glossary match does not read"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:87",
+     "sura": 3,
+     "aya": 87,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Àwọn wọ̀nyẹn, ẹ̀san wọn ni pé, dájúdájú ègún Allāhu àti (ègún) àwọn mọlāika àti (ègún) gbogbo àwọn ènìyàn ń bẹ lórí wọn.",
+     "ar": "أُولَٰئِكَ جَزَاؤُهُمْ أَنَّ عَلَيْهِمْ لَعْنَةَ اللَّهِ وَالْمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:88",
+   "ar": "ماكثين في النار، لا يُرفع عنهم العذاب قليلا ليستريحوا، ولا يُؤخر عنهم لمعذرة يعتذرون بها.",
+   "sentences": [
+    "Wọn yóò máa gbé nínú Iná, a kò níí gbé ìyà kúrò fún wọn díẹ̀ kí wọ́n lè sinmi, a kò sì níí sún un síwájú fún wọn nítorí àwáwí kan tí wọ́n bá fẹ́ ṣe."
+   ],
+   "text": "Wọn yóò máa gbé nínú Iná, a kò níí gbé ìyà kúrò fún wọn díẹ̀ kí wọ́n lè sinmi, a kò sì níí sún un síwájú fún wọn nítorí àwáwí kan tí wọ́n bá fẹ́ ṣe.",
+   "backSentences": [
+    "They will stay in the Fire, the punishment will not be lifted from them a little so that they may rest, nor will it be delayed for them for an excuse they would offer."
+   ],
+   "backTranslation": "They will stay in the Fire, the punishment will not be lifted from them a little so that they may rest, nor will it be delayed for them for an excuse they would offer.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:89",
+   "ar": "إلا الذين رجعوا إلى ربهم بالتوبة النصوح من بعد كفرهم وظلمهم، وأصلحوا ما أفسدوه بتوبتهم فإن الله يقبلها، فهو غفور لذنوب عباده، رحيم بهم.",
+   "sentences": [
+    "Àyàfi àwọn tí wọ́n padà sọ́dọ̀ Olúwa wọn pẹ̀lú ìronúpìwàdà òdodo lẹ́yìn àìgbàgbọ́ wọn àti àbòsí wọn, tí wọ́n sì tún ohun tí wọ́n bàjẹ́ ṣe pẹ̀lú ìronúpìwàdà wọn; nítorí pé Allāhu máa gbà á, Òun ni Aláforíjìn fún ẹ̀ṣẹ̀ àwọn ẹrúsìn Rẹ̀, Aláàánú fún wọn."
+   ],
+   "text": "Àyàfi àwọn tí wọ́n padà sọ́dọ̀ Olúwa wọn pẹ̀lú ìronúpìwàdà òdodo lẹ́yìn àìgbàgbọ́ wọn àti àbòsí wọn, tí wọ́n sì tún ohun tí wọ́n bàjẹ́ ṣe pẹ̀lú ìronúpìwàdà wọn; nítorí pé Allāhu máa gbà á, Òun ni Aláforíjìn fún ẹ̀ṣẹ̀ àwọn ẹrúsìn Rẹ̀, Aláàánú fún wọn.",
+   "backSentences": [
+    "Except those who returned to their Lord with sincere repentance after their disbelief and their wrongdoing, and set right by their repentance what they had spoiled; for Allah accepts it, He is the Forgiver of the sins of His servants, Merciful to them."
+   ],
+   "backTranslation": "Except those who returned to their Lord with sincere repentance after their disbelief and their wrongdoing, and set right by their repentance what they had spoiled; for Allah accepts it, He is the Forgiver of the sins of His servants, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:90",
+   "ar": "إن الذين كفروا بعد إيمانهم واستمروا على الكفر إلى الممات لن تُقبل لهم توبة عند حضور الموت، وأولئك هم الذين ضلُّوا السبيل، فأخطَؤُوا منهجه.",
+   "sentences": [
+    "“Dájúdájú àwọn tó ṣàì gbàgbọ́ lẹ́yìn ìgbàgbọ́ wọn” [Āl ‘Imrān 3:90, ìtumọ̀ al-Ƙur’ān ti Mikail], tí wọ́n sì tẹ̀síwájú lórí àìgbàgbọ́ títí di ikú, a kò níí gba ìronúpìwàdà wọn nígbà tí ikú bá dé; àwọn wọ̀nyẹn ni àwọn tí wọ́n ṣìnà ojú ọ̀nà, tí wọ́n sì ṣàṣìṣe ìlànà rẹ̀."
+   ],
+   "text": "“Dájúdájú àwọn tó ṣàì gbàgbọ́ lẹ́yìn ìgbàgbọ́ wọn” [Āl ‘Imrān 3:90, ìtumọ̀ al-Ƙur’ān ti Mikail], tí wọ́n sì tẹ̀síwájú lórí àìgbàgbọ́ títí di ikú, a kò níí gba ìronúpìwàdà wọn nígbà tí ikú bá dé; àwọn wọ̀nyẹn ni àwọn tí wọ́n ṣìnà ojú ọ̀nà, tí wọ́n sì ṣàṣìṣe ìlànà rẹ̀.",
+   "backSentences": [
+    "\"Surely those who disbelieved after their faith\" [3:90, translation of the meanings by Mikail], and continued in disbelief until death, their repentance will not be accepted when death comes; those are the ones who strayed from the way and missed its course."
+   ],
+   "backTranslation": "\"Surely those who disbelieved after their faith\" [3:90, translation of the meanings by Mikail], and continued in disbelief until death, their repentance will not be accepted when death comes; those are the ones who strayed from the way and missed its course.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:90",
+     "sura": 3,
+     "aya": 90,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dájúdájú àwọn tó ṣàì gbàgbọ́ lẹ́yìn ìgbàgbọ́ wọn",
+     "ar": "إِنَّ الَّذِينَ كَفَرُوا بَعْدَ إِيمَانِهِمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:91",
+   "ar": "إن الذين جحدوا نبوة محمد صلى الله عليه وسلم، وماتوا على الكفر بالله ورسوله، فلن يُقبل من أحدهم يوم القيامة ملء الأرض ذهبًا؛ ليفتدي به نفسه من عذاب الله، ولو افتدى به نفسه فِعْلا. أولئك لهم عذاب موجع، وما لهم من أحد ينقذهم من عذاب الله.",
+   "sentences": [
+    "Dájúdájú àwọn tí wọ́n tako jíjẹ́ Ànábì Muhammad ﷺ, tí wọ́n sì kú lórí àìgbàgbọ́ nínú Allāhu àti Òjíṣẹ́ Rẹ̀, “A ò níí gba ẹ̀kún ilẹ̀ wúrà lọ́wọ́ ẹnikẹ́ni nínú wọn” [Āl ‘Imrān 3:91, ìtumọ̀ al-Ƙur’ān ti Mikail] ní Ọjọ́ Àjíǹde;",
+    "kí ó fi ra ẹ̀mí ara rẹ̀ padà kúrò nínú ìyà Allāhu, “ìbáà fi ṣèràpadà (fún ẹ̀mí ara rẹ̀ níbi Iná)” [Āl ‘Imrān 3:91, ìtumọ̀ al-Ƙur’ān ti Mikail] ní ti gidi.",
+    "“Àwọn wọ̀nyẹn ni ìyà ẹlẹ́ta-eléro ń bẹ fún” [Āl ‘Imrān 3:91, ìtumọ̀ al-Ƙur’ān ti Mikail]; kò sì sí ẹnikẹ́ni tí ó máa gbà wọ́n là kúrò nínú ìyà Allāhu."
+   ],
+   "text": "Dájúdájú àwọn tí wọ́n tako jíjẹ́ Ànábì Muhammad ﷺ, tí wọ́n sì kú lórí àìgbàgbọ́ nínú Allāhu àti Òjíṣẹ́ Rẹ̀, “A ò níí gba ẹ̀kún ilẹ̀ wúrà lọ́wọ́ ẹnikẹ́ni nínú wọn” [Āl ‘Imrān 3:91, ìtumọ̀ al-Ƙur’ān ti Mikail] ní Ọjọ́ Àjíǹde; kí ó fi ra ẹ̀mí ara rẹ̀ padà kúrò nínú ìyà Allāhu, “ìbáà fi ṣèràpadà (fún ẹ̀mí ara rẹ̀ níbi Iná)” [Āl ‘Imrān 3:91, ìtumọ̀ al-Ƙur’ān ti Mikail] ní ti gidi. “Àwọn wọ̀nyẹn ni ìyà ẹlẹ́ta-eléro ń bẹ fún” [Āl ‘Imrān 3:91, ìtumọ̀ al-Ƙur’ān ti Mikail]; kò sì sí ẹnikẹ́ni tí ó máa gbà wọ́n là kúrò nínú ìyà Allāhu.",
+   "backSentences": [
+    "Truly those who denied the prophethood of Muhammad ﷺ, and died in disbelief in Allah and His Messenger, \"We will not take the earth's fill of gold from any one of them\" [3:91, translation of the meanings by Mikail] on the Day of Resurrection;",
+    "that he might ransom himself with it from the punishment of Allah, \"even if he offered it as ransom (for his own soul from the Fire)\" [3:91, translation of the meanings by Mikail] in fact.",
+    "\"Those are the ones for whom a grievous torment is in store\" [3:91, translation of the meanings by Mikail]; and there is no one who will rescue them from the punishment of Allah."
+   ],
+   "backTranslation": "Truly those who denied the prophethood of Muhammad ﷺ, and died in disbelief in Allah and His Messenger, \"We will not take the earth's fill of gold from any one of them\" [3:91, translation of the meanings by Mikail] on the Day of Resurrection; that he might ransom himself with it from the punishment of Allah, \"even if he offered it as ransom (for his own soul from the Fire)\" [3:91, translation of the meanings by Mikail] in fact. \"Those are the ones for whom a grievous torment is in store\" [3:91, translation of the meanings by Mikail]; and there is no one who will rescue them from the punishment of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:91",
+     "sura": 3,
+     "aya": 91,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "A ò níí gba ẹ̀kún ilẹ̀ wúrà lọ́wọ́ ẹnikẹ́ni nínú wọn",
+     "ar": "فَلَن يُقْبَلَ مِنْ أَحَدِهِم مِّلْءُ الْأَرْضِ ذَهَبًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:91",
+     "sura": 3,
+     "aya": 91,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ìbáà fi ṣèràpadà (fún ẹ̀mí ara rẹ̀ níbi Iná)",
+     "ar": "وَلَوِ افْتَدَىٰ بِهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:91",
+     "sura": 3,
+     "aya": 91,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Àwọn wọ̀nyẹn ni ìyà ẹlẹ́ta-eléro ń bẹ fún",
+     "ar": "أُولَٰئِكَ لَهُمْ عَذَابٌ أَلِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:92",
+   "ar": "لن تدركوا الجنة حتى تتصدقوا مما تحبون، وأي شيء تتصدقوا به مهما كان قليلا أو كثيرًا فإن الله به عليم، وسيجازي كل منفق بحسب عمله.",
+   "sentences": [
+    "Ọwọ́ yín kò lè tẹ Ọgbà Ìdẹ̀ra títí ẹ ó fi ṣe sàráà nínú ohun tí ẹ nífẹ̀ẹ́ sí; ohunkóhun tí ẹ bá sì fi ṣe sàráà, ìbáà kéré tàbí kí ó pọ̀, “dájúdájú Allāhu ni Onímọ̀ nípa rẹ̀” [Āl ‘Imrān 3:92, ìtumọ̀ al-Ƙur’ān ti Mikail], Allāhu sì máa san olùnáwó kọ̀ọ̀kan ní ẹ̀san gẹ́gẹ́ bí iṣẹ́ rẹ̀."
+   ],
+   "text": "Ọwọ́ yín kò lè tẹ Ọgbà Ìdẹ̀ra títí ẹ ó fi ṣe sàráà nínú ohun tí ẹ nífẹ̀ẹ́ sí; ohunkóhun tí ẹ bá sì fi ṣe sàráà, ìbáà kéré tàbí kí ó pọ̀, “dájúdájú Allāhu ni Onímọ̀ nípa rẹ̀” [Āl ‘Imrān 3:92, ìtumọ̀ al-Ƙur’ān ti Mikail], Allāhu sì máa san olùnáwó kọ̀ọ̀kan ní ẹ̀san gẹ́gẹ́ bí iṣẹ́ rẹ̀.",
+   "backSentences": [
+    "You will not reach the Garden of Bliss until you give in charity from what you love; and whatever you give in charity, whether little or much, \"surely Allah is the All-Knowing about it\" [3:92, translation of the meanings by Mikail], and Allah will requite every spender according to his deed."
+   ],
+   "backTranslation": "You will not reach the Garden of Bliss until you give in charity from what you love; and whatever you give in charity, whether little or much, \"surely Allah is the All-Knowing about it\" [3:92, translation of the meanings by Mikail], and Allah will requite every spender according to his deed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:92",
+     "sura": 3,
+     "aya": 92,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dájúdájú Allāhu ni Onímọ̀ nípa rẹ̀",
+     "ar": "فَإِنَّ اللَّهَ بِهِ عَلِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:93",
+   "ar": "كل الأطعمة الطيِّبة كانت حلالا لأبناء يعقوب عليه السلام إلا ما حرَّم يعقوب على نفسه لمرض نزل به، وذلك مِن قبل أن تُنَزَّل التوراة. فلما نُزِّلت التوراة حرَّم الله على بني إسرائيل بعض الأطعمة التي كانت حلالا لهم؛ وذلك لظلمهم وبغيهم. قل لهم -أيها الرسول-: هاتوا التوراة، واقرؤوا ما فيها إن كنتم محقين في دعواكم أن الله أنزل فيها تحريم ما حرَّمه يعقوب على نفسه، حتى تعلموا صدق ما جاء في القرآن من أن الله لم يحرم على بني إسرائيل شيئًا من قبل نزول التوراة، إلا ما حرَّمه يعقوب على نفسه.",
+   "sentences": [
+    "Gbogbo oúnjẹ tí ó dára ni ó jẹ́ ẹ̀tọ́ fún àwọn ọmọ Ya‘ƙūb – kí ìkẹ́ Ọlọ́hun máa bá a – àyàfi èyí tí Ya‘ƙūb ṣe ní èèwọ̀ fún ara rẹ̀ nítorí àìsàn kan tí ó ṣe é, ìyẹn sì jẹ́ ṣíwájú kí a tó sọ at-Taorāh kalẹ̀.",
+    "Nígbà tí a sọ at-Taorāh kalẹ̀, Allāhu ṣe àwọn oúnjẹ kan tí ó jẹ́ ẹ̀tọ́ fún wọn tẹ́lẹ̀ ní èèwọ̀ fún àwọn ọmọ ’Isrọ̄’īl;",
+    "ìyẹn sì jẹ́ nítorí àbòsí wọn àti ìtayọ ẹnu-àlà wọn.",
+    "Sọ fún wọn – ìwọ Òjíṣẹ́ –: ẹ mú at-Taorāh wá, kí ẹ sì ka ohun tí ó wà nínú rẹ̀, tí ẹ bá jẹ́ olódodo nínú ohun tí ẹ̀ ń sọ pé Allāhu sọ̀kalẹ̀ nínú rẹ̀ èèwọ̀ ohun tí Ya‘ƙūb ṣe ní èèwọ̀ fún ara rẹ̀, kí ẹ lè mọ òtítọ́ ohun tí ó wà nínú al-Ƙur’ān, pé Allāhu kò ṣe ohunkóhun ní èèwọ̀ fún àwọn ọmọ ’Isrọ̄’īl ṣíwájú sísọ̀kalẹ̀ at-Taorāh, àyàfi ohun tí Ya‘ƙūb ṣe ní èèwọ̀ fún ara rẹ̀."
+   ],
+   "text": "Gbogbo oúnjẹ tí ó dára ni ó jẹ́ ẹ̀tọ́ fún àwọn ọmọ Ya‘ƙūb – kí ìkẹ́ Ọlọ́hun máa bá a – àyàfi èyí tí Ya‘ƙūb ṣe ní èèwọ̀ fún ara rẹ̀ nítorí àìsàn kan tí ó ṣe é, ìyẹn sì jẹ́ ṣíwájú kí a tó sọ at-Taorāh kalẹ̀. Nígbà tí a sọ at-Taorāh kalẹ̀, Allāhu ṣe àwọn oúnjẹ kan tí ó jẹ́ ẹ̀tọ́ fún wọn tẹ́lẹ̀ ní èèwọ̀ fún àwọn ọmọ ’Isrọ̄’īl; ìyẹn sì jẹ́ nítorí àbòsí wọn àti ìtayọ ẹnu-àlà wọn. Sọ fún wọn – ìwọ Òjíṣẹ́ –: ẹ mú at-Taorāh wá, kí ẹ sì ka ohun tí ó wà nínú rẹ̀, tí ẹ bá jẹ́ olódodo nínú ohun tí ẹ̀ ń sọ pé Allāhu sọ̀kalẹ̀ nínú rẹ̀ èèwọ̀ ohun tí Ya‘ƙūb ṣe ní èèwọ̀ fún ara rẹ̀, kí ẹ lè mọ òtítọ́ ohun tí ó wà nínú al-Ƙur’ān, pé Allāhu kò ṣe ohunkóhun ní èèwọ̀ fún àwọn ọmọ ’Isrọ̄’īl ṣíwájú sísọ̀kalẹ̀ at-Taorāh, àyàfi ohun tí Ya‘ƙūb ṣe ní èèwọ̀ fún ara rẹ̀.",
+   "backSentences": [
+    "All good foods were lawful for the children of Ya'qub – peace be upon him – except what Ya'qub made unlawful for himself because of an illness that struck him, and that was before the Tawrah was sent down.",
+    "When the Tawrah was sent down, Allah made unlawful for the Children of Israel some foods that had been lawful for them;",
+    "and that was because of their wrongdoing and their transgression.",
+    "Say to them – O Messenger –: bring the Tawrah and read what is in it, if you are truthful in what you say, that Allah sent down in it the prohibition of what Ya'qub made unlawful for himself, so that you may know the truth of what is in the Qur'an, that Allah made nothing unlawful for the Children of Israel before the sending down of the Tawrah, except what Ya'qub made unlawful for himself."
+   ],
+   "backTranslation": "All good foods were lawful for the children of Ya'qub – peace be upon him – except what Ya'qub made unlawful for himself because of an illness that struck him, and that was before the Tawrah was sent down. When the Tawrah was sent down, Allah made unlawful for the Children of Israel some foods that had been lawful for them; and that was because of their wrongdoing and their transgression. Say to them – O Messenger –: bring the Tawrah and read what is in it, if you are truthful in what you say, that Allah sent down in it the prohibition of what Ya'qub made unlawful for himself, so that you may know the truth of what is in the Qur'an, that Allah made nothing unlawful for the Children of Israel before the sending down of the Tawrah, except what Ya'qub made unlawful for himself.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:94",
+   "ar": "فمَن كذب على الله من بعد قراءة التوراة ووضوح الحقيقة، فأولئك هم الظالمون القائلون على الله بالباطل.",
+   "sentences": [
+    "Ẹnikẹ́ni tí ó bá parọ́ mọ́ Allāhu lẹ́yìn kíka at-Taorāh àti lẹ́yìn tí òtítọ́ ti hàn kedere, àwọn wọ̀nyẹn ni alábòsí tí ń sọ ọ̀rọ̀ irọ́ nípa Allāhu."
+   ],
+   "text": "Ẹnikẹ́ni tí ó bá parọ́ mọ́ Allāhu lẹ́yìn kíka at-Taorāh àti lẹ́yìn tí òtítọ́ ti hàn kedere, àwọn wọ̀nyẹn ni alábòsí tí ń sọ ọ̀rọ̀ irọ́ nípa Allāhu.",
+   "backSentences": [
+    "Whoever lies against Allah after the reading of the Tawrah and after the truth has become clear, those are the wrongdoers who say falsehood about Allah."
+   ],
+   "backTranslation": "Whoever lies against Allah after the reading of the Tawrah and after the truth has become clear, those are the wrongdoers who say falsehood about Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:95",
+   "ar": "قل لهم -أيها الرسول- صَدَق الله فيما أخبر به وفيما شرعه. فإن كنتم صادقين في محبتكم وانتسابكم لخليل الله إبراهيم عليه السلام فاتبعوا ملَّته التي شرعها الله على لسان محمد صلى الله عليه وسلم، فإنها الحق الذي لا شك فيه. وما كان إبراهيم عليه السلام من المشركين بالله في توحيده وعبادته أحدًا.",
+   "sentences": [
+    "Sọ fún wọn – ìwọ Òjíṣẹ́ –: Allāhu sọ òdodo nínú ohun tí Ó sọ fún ni àti nínú ohun tí Ó fi lélẹ̀ ní òfin.",
+    "Tí ẹ bá jẹ́ olódodo nínú ìfẹ́ yín sí ’Ibrọ̄hīm, olùfẹ́ tímọ́tímọ́ Allāhu – kí ìkẹ́ Ọlọ́hun máa bá a –, àti nínú bí ẹ ṣe ń fi ara yín tì í, ẹ tẹ̀lé ẹ̀sìn rẹ̀ tí Allāhu fi lélẹ̀ lórí ahọ́n Muhammad ﷺ, nítorí pé òun ni òdodo tí kò sí iyèméjì nínú rẹ̀.",
+    "’Ibrọ̄hīm – kí ìkẹ́ Ọlọ́hun máa bá a – kò sì sí nínú àwọn ọ̀ṣẹbọ tí wọ́n ń da ẹnikẹ́ni pọ̀ mọ́ Allāhu nínú ìṣọ̀kan Rẹ̀ àti ìjọ́sìn Rẹ̀."
+   ],
+   "text": "Sọ fún wọn – ìwọ Òjíṣẹ́ –: Allāhu sọ òdodo nínú ohun tí Ó sọ fún ni àti nínú ohun tí Ó fi lélẹ̀ ní òfin. Tí ẹ bá jẹ́ olódodo nínú ìfẹ́ yín sí ’Ibrọ̄hīm, olùfẹ́ tímọ́tímọ́ Allāhu – kí ìkẹ́ Ọlọ́hun máa bá a –, àti nínú bí ẹ ṣe ń fi ara yín tì í, ẹ tẹ̀lé ẹ̀sìn rẹ̀ tí Allāhu fi lélẹ̀ lórí ahọ́n Muhammad ﷺ, nítorí pé òun ni òdodo tí kò sí iyèméjì nínú rẹ̀. ’Ibrọ̄hīm – kí ìkẹ́ Ọlọ́hun máa bá a – kò sì sí nínú àwọn ọ̀ṣẹbọ tí wọ́n ń da ẹnikẹ́ni pọ̀ mọ́ Allāhu nínú ìṣọ̀kan Rẹ̀ àti ìjọ́sìn Rẹ̀.",
+   "backSentences": [
+    "Say to them – O Messenger –: Allah has spoken the truth in what He has told and in what He has laid down as law.",
+    "If you are truthful in your love for Ibrahim, the intimate friend of Allah – peace be upon him –, and in your tracing yourselves back to him, follow his religion which Allah laid down on the tongue of Muhammad ﷺ, for it is the truth in which there is no doubt.",
+    "And Ibrahim – peace be upon him – was not of the polytheists who associate anyone with Allah in His Oneness and His worship."
+   ],
+   "backTranslation": "Say to them – O Messenger –: Allah has spoken the truth in what He has told and in what He has laid down as law. If you are truthful in your love for Ibrahim, the intimate friend of Allah – peace be upon him –, and in your tracing yourselves back to him, follow his religion which Allah laid down on the tongue of Muhammad ﷺ, for it is the truth in which there is no doubt. And Ibrahim – peace be upon him – was not of the polytheists who associate anyone with Allah in His Oneness and His worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.ibrahim",
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:97",
+   "ar": "في هذا البيت دلالات ظاهرات أنه من بناء إبراهيم، وأن الله عظَّمه وشرَّفه، منها: مقام إبراهيم عليه السلام، وهو الحَجَر الذي كان يقف عليه حين كان يرفع القواعد من البيت هو وابنه إسماعيل، ومن دخل هذا البيت أَمِنَ على نفسه فلا يناله أحد بسوء. وقد أوجب الله على المستطيع من الناس في أي مكان قَصْدَ هذا البيت لأداء مناسك الحج. ومن جحد فريضة الحج فقد كفر، والله غني عنه وعن حجِّه وعمله، وعن سائر خَلْقه.",
+   "sentences": [
+    "Àwọn àmì tí ó hàn kedere wà nínú Ilé yìí pé ’Ibrọ̄hīm ló kọ́ ọ, àti pé Allāhu gbé e ga, Ó sì fi ọlá fún un; nínú wọn ni ibùdúró ’Ibrọ̄hīm – kí ìkẹ́ Ọlọ́hun máa bá a –, òun ni òkúta tí ó máa ń dúró lé lórí nígbà tí òun àti ọmọ rẹ̀ ’Ismọ̄‘īl ń gbé àwọn ìpìlẹ̀ Ilé náà sókè; ẹnikẹ́ni tí ó bá wọ Ilé yìí, ẹ̀mí rẹ̀ yóò wà ní ààbò, ẹnikẹ́ni kò sì níí fi aburú kàn án.",
+    "Allāhu sì ti ṣe é ní ọ̀ranyàn fún ẹni tí ó lágbára nínú àwọn ènìyàn, ní ibikíbi tí ó wà, láti gbèrò lọ sí Ilé yìí láti ṣe àwọn ìlànà iṣẹ́ Hajj.",
+    "Ẹnikẹ́ni tí ó bá tako ọ̀ranyàn Hajj, dájúdájú ó ti ṣàì gbàgbọ́; Allāhu sì rọrọ̀, kò bùkátà sí i, tàbí sí Hajj rẹ̀ àti iṣẹ́ rẹ̀, tàbí sí gbogbo ẹ̀dá Rẹ̀ yòókù."
+   ],
+   "text": "Àwọn àmì tí ó hàn kedere wà nínú Ilé yìí pé ’Ibrọ̄hīm ló kọ́ ọ, àti pé Allāhu gbé e ga, Ó sì fi ọlá fún un; nínú wọn ni ibùdúró ’Ibrọ̄hīm – kí ìkẹ́ Ọlọ́hun máa bá a –, òun ni òkúta tí ó máa ń dúró lé lórí nígbà tí òun àti ọmọ rẹ̀ ’Ismọ̄‘īl ń gbé àwọn ìpìlẹ̀ Ilé náà sókè; ẹnikẹ́ni tí ó bá wọ Ilé yìí, ẹ̀mí rẹ̀ yóò wà ní ààbò, ẹnikẹ́ni kò sì níí fi aburú kàn án. Allāhu sì ti ṣe é ní ọ̀ranyàn fún ẹni tí ó lágbára nínú àwọn ènìyàn, ní ibikíbi tí ó wà, láti gbèrò lọ sí Ilé yìí láti ṣe àwọn ìlànà iṣẹ́ Hajj. Ẹnikẹ́ni tí ó bá tako ọ̀ranyàn Hajj, dájúdájú ó ti ṣàì gbàgbọ́; Allāhu sì rọrọ̀, kò bùkátà sí i, tàbí sí Hajj rẹ̀ àti iṣẹ́ rẹ̀, tàbí sí gbogbo ẹ̀dá Rẹ̀ yòókù.",
+   "backSentences": [
+    "In this House there are clear signs that Ibrahim built it, and that Allah exalted it and honoured it; among them is the standing place of Ibrahim – peace be upon him –, which is the stone he used to stand upon when he and his son Isma'il were raising the foundations of the House; whoever enters this House is safe in his person, and no one will touch him with harm.",
+    "And Allah has made it obligatory on whoever is able among the people, wherever he is, to go to this House to perform the rites of Hajj.",
+    "Whoever denies the obligation of Hajj has disbelieved; and Allah is rich, free of need of him, of his Hajj and his deeds, and of all the rest of His creatures."
+   ],
+   "backTranslation": "In this House there are clear signs that Ibrahim built it, and that Allah exalted it and honoured it; among them is the standing place of Ibrahim – peace be upon him –, which is the stone he used to stand upon when he and his son Isma'il were raising the foundations of the House; whoever enters this House is safe in his person, and no one will touch him with harm. And Allah has made it obligatory on whoever is able among the people, wherever he is, to go to this House to perform the rites of Hajj. Whoever denies the obligation of Hajj has disbelieved; and Allah is rich, free of need of him, of his Hajj and his deeds, and of all the rest of His creatures.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.hajj",
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:98",
+   "ar": "قل -أيها الرسول- لأهل الكتاب من اليهود والنصارى: لِمَ تجحدون حجج الله التي دلَّتْ على أن دين الله هو الإسلام، وتنكرون ما في كتبهم من دلائل وبراهين على ذلك، وأنتم تعلمون؟ والله شهيد على صنيعكم. وفي ذلك تهديد ووعيد لهم.",
+   "sentences": [
+    "Sọ – ìwọ Òjíṣẹ́ – fún àwọn onítírà nínú àwọn yẹhudi àti nasọ̄rọ̄: nítorí kí ni ẹ fi ń tako àwọn ẹ̀rí Allāhu tí ó tọ́ka sí pé ẹ̀sìn Allāhu ni ’Islām, tí ẹ sì ń tako ohun tí ó wà nínú àwọn tírà wọn nínú àwọn àmì àti ẹ̀rí lórí ìyẹn, nígbà tí ẹ̀yin mọ̀?",
+    "Allāhu sì ni Ẹlẹ́rìí lórí ohun tí ẹ̀ ń ṣe.",
+    "Èyí sì jẹ́ ìhàlẹ̀ àti ìkìlọ̀ ìyà fún wọn."
+   ],
+   "text": "Sọ – ìwọ Òjíṣẹ́ – fún àwọn onítírà nínú àwọn yẹhudi àti nasọ̄rọ̄: nítorí kí ni ẹ fi ń tako àwọn ẹ̀rí Allāhu tí ó tọ́ka sí pé ẹ̀sìn Allāhu ni ’Islām, tí ẹ sì ń tako ohun tí ó wà nínú àwọn tírà wọn nínú àwọn àmì àti ẹ̀rí lórí ìyẹn, nígbà tí ẹ̀yin mọ̀? Allāhu sì ni Ẹlẹ́rìí lórí ohun tí ẹ̀ ń ṣe. Èyí sì jẹ́ ìhàlẹ̀ àti ìkìlọ̀ ìyà fún wọn.",
+   "backSentences": [
+    "Say – O Messenger – to the people of the Book, of the Jews and the Christians: why do you deny the proofs of Allah that showed that the religion of Allah is Islam, and reject what is in their books of signs and evidences of that, while you know?",
+    "And Allah is Witness over what you do.",
+    "And this is a threat and a warning of punishment for them."
+   ],
+   "backTranslation": "Say – O Messenger – to the people of the Book, of the Jews and the Christians: why do you deny the proofs of Allah that showed that the religion of Allah is Islam, and reject what is in their books of signs and evidences of that, while you know? And Allah is Witness over what you do. And this is a threat and a warning of punishment for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:100",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، إن تطيعوا جماعة من اليهود والنصارى ممن آتاهم الله التوراة والإنجيل، يضلوكم، ويلقوا إليكم الشُّبَه في دينكم؛ لترجعوا جاحدين للحق بعد أن كنتم مؤمنين به، فلا تأمنوهم على دينكم، ولا تقبلوا لهم رأيًا أو مشورة.",
+   "sentences": [
+    "Ẹ̀yin tí ẹ gba Allāhu àti Òjíṣẹ́ Rẹ̀ gbọ́, tí ẹ sì ṣiṣẹ́ pẹ̀lú òfin Rẹ̀, tí ẹ bá tẹ̀lé àṣẹ ìjọ kan nínú àwọn yẹhudi àti nasọ̄rọ̄, àwọn tí Allāhu fún ní at-Taorāh àti al-’Injīl, wọn yóò ṣì yín lọ́nà, wọn yóò sì máa ju àwọn iyèméjì sí yín nínú ẹ̀sìn yín;",
+    "kí ẹ lè padà di olùtako òdodo lẹ́yìn tí ẹ ti jẹ́ onígbàgbọ́ nínú rẹ̀; nítorí náà ẹ má ṣe fi ọkàn tán wọn lórí ẹ̀sìn yín, ẹ má sì ṣe gba èrò tàbí ìmọ̀ràn kankan lọ́wọ́ wọn."
+   ],
+   "text": "Ẹ̀yin tí ẹ gba Allāhu àti Òjíṣẹ́ Rẹ̀ gbọ́, tí ẹ sì ṣiṣẹ́ pẹ̀lú òfin Rẹ̀, tí ẹ bá tẹ̀lé àṣẹ ìjọ kan nínú àwọn yẹhudi àti nasọ̄rọ̄, àwọn tí Allāhu fún ní at-Taorāh àti al-’Injīl, wọn yóò ṣì yín lọ́nà, wọn yóò sì máa ju àwọn iyèméjì sí yín nínú ẹ̀sìn yín; kí ẹ lè padà di olùtako òdodo lẹ́yìn tí ẹ ti jẹ́ onígbàgbọ́ nínú rẹ̀; nítorí náà ẹ má ṣe fi ọkàn tán wọn lórí ẹ̀sìn yín, ẹ má sì ṣe gba èrò tàbí ìmọ̀ràn kankan lọ́wọ́ wọn.",
+   "backSentences": [
+    "O you who believed Allah and His Messenger and acted by His law, if you obey a group of the Jews and the Christians, those to whom Allah gave the Tawrah and the Injil, they will lead you astray and cast doubts to you about your religion;",
+    "so that you turn back denying the truth after you had believed in it; so do not trust them with your religion, and do not accept any opinion or counsel from them."
+   ],
+   "backTranslation": "O you who believed Allah and His Messenger and acted by His law, if you obey a group of the Jews and the Christians, those to whom Allah gave the Tawrah and the Injil, they will lead you astray and cast doubts to you about your religion; so that you turn back denying the truth after you had believed in it; so do not trust them with your religion, and do not accept any opinion or counsel from them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:102",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله، وعملوا بشرعه، خافوا الله حق خوفه: وذلك بأن يطاع فلا يُعصى، ويُشكَر فلا يكفر، ويُذكَر فلا ينسى، وداوموا على تمسككم بإسلامكم إلى آخر حياتكم؛ لتلقوا الله وأنتم عليه.",
+   "sentences": [
+    "Ẹ̀yin tí ẹ gba Allāhu àti Òjíṣẹ́ Rẹ̀ gbọ́, tí ẹ sì ṣiṣẹ́ pẹ̀lú òfin Rẹ̀, ẹ bẹ̀rù Allāhu ní ìbẹ̀rù tí ó tọ́ sí I: ìyẹn ni pé kí a tẹ̀lé àṣẹ Rẹ̀, kí a má ṣe ṣẹ̀ Ẹ́, kí a dúpẹ́ fún Un, kí a má ṣe ṣàìmoore sí I, kí a rántí Rẹ̀, kí a má ṣe gbàgbé Rẹ̀; kí ẹ sì máa dúró ṣinṣin lórí ’Islām yín títí di òpin ẹ̀mí yín;",
+    "kí ẹ lè pàdé Allāhu nígbà tí ẹ wà lórí rẹ̀."
+   ],
+   "text": "Ẹ̀yin tí ẹ gba Allāhu àti Òjíṣẹ́ Rẹ̀ gbọ́, tí ẹ sì ṣiṣẹ́ pẹ̀lú òfin Rẹ̀, ẹ bẹ̀rù Allāhu ní ìbẹ̀rù tí ó tọ́ sí I: ìyẹn ni pé kí a tẹ̀lé àṣẹ Rẹ̀, kí a má ṣe ṣẹ̀ Ẹ́, kí a dúpẹ́ fún Un, kí a má ṣe ṣàìmoore sí I, kí a rántí Rẹ̀, kí a má ṣe gbàgbé Rẹ̀; kí ẹ sì máa dúró ṣinṣin lórí ’Islām yín títí di òpin ẹ̀mí yín; kí ẹ lè pàdé Allāhu nígbà tí ẹ wà lórí rẹ̀.",
+   "backSentences": [
+    "O you who believed Allah and His Messenger and acted by His law, fear Allah with the fear due to Him: that is, that He be obeyed and not disobeyed, thanked and not shown ingratitude, remembered and not forgotten; and keep holding to your Islam until the end of your lives;",
+    "so that you meet Allah while you are upon it."
+   ],
+   "backTranslation": "O you who believed Allah and His Messenger and acted by His law, fear Allah with the fear due to Him: that is, that He be obeyed and not disobeyed, thanked and not shown ingratitude, remembered and not forgotten; and keep holding to your Islam until the end of your lives; so that you meet Allah while you are upon it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:103",
+   "ar": "وتمسَّكوا جميعًا بكتاب ربكم وهدي نبيكم، ولا تفعلوا ما يؤدي إلى فرقتكم. واذكروا نعمة جليلة أنعم الله بها عليكم: إذ كنتم -أيها المؤمنون- قبل الإسلام أعداء، فجمع الله قلوبكم على محبته ومحبة رسوله، وألقى في قلوبكم محبة بعضكم لبعض، فأصبحتم -بفضله- إخوانا متحابين، وكنتم على حافة نار جهنم، فهداكم الله بالإسلام ونجَّاكم من النار. وكما بيَّن الله لكم معالم الإيمان الصحيح فكذلك يبيِّن لكم كل ما فيه صلاحكم؛ لتهتدوا إلى سبيل الرشاد، وتسلكوها، فلا تضلوا عنها.",
+   "sentences": [
+    "Ẹ dìmọ́ Tírà Olúwa yín àti ìmọ̀nà Ànábì yín ní àpapọ̀, ẹ má sì ṣe ohun tí yóò yọrí sí ìpínyà yín.",
+    "Ẹ sì rántí ìdẹ̀ra ńlá kan tí Allāhu ṣe fún yín: nígbà tí ẹ̀yin – ẹ̀yin onígbàgbọ́ òdodo – jẹ́ ọ̀tá ara yín ṣíwájú ’Islām, Allāhu kó ọkàn yín jọ lórí ìfẹ́ Rẹ̀ àti ìfẹ́ Òjíṣẹ́ Rẹ̀, Ó sì fi ìfẹ́ ara yín sí ọkàn yín, ẹ sì di ọmọ ìyá tí ń fẹ́ràn ara wọn – pẹ̀lú oore àjùlọ Rẹ̀ –; ẹ sì wà létí iná Jahannam, Allāhu sì fi ’Islām tọ́ yín sọ́nà, Ó sì gbà yín là kúrò nínú Iná.",
+    "Gẹ́gẹ́ bí Allāhu ṣe ṣàlàyé àwọn àmì ìgbàgbọ́ tòótọ́ fún yín, bẹ́ẹ̀ náà ni Ó ń ṣàlàyé gbogbo ohun tí oore yín wà nínú rẹ̀ fún yín;",
+    "kí ẹ lè mọ ojú ọ̀nà rere, kí ẹ sì máa tọ̀ ọ́, kí ẹ má sì ṣìnà kúrò níbẹ̀."
+   ],
+   "text": "Ẹ dìmọ́ Tírà Olúwa yín àti ìmọ̀nà Ànábì yín ní àpapọ̀, ẹ má sì ṣe ohun tí yóò yọrí sí ìpínyà yín. Ẹ sì rántí ìdẹ̀ra ńlá kan tí Allāhu ṣe fún yín: nígbà tí ẹ̀yin – ẹ̀yin onígbàgbọ́ òdodo – jẹ́ ọ̀tá ara yín ṣíwájú ’Islām, Allāhu kó ọkàn yín jọ lórí ìfẹ́ Rẹ̀ àti ìfẹ́ Òjíṣẹ́ Rẹ̀, Ó sì fi ìfẹ́ ara yín sí ọkàn yín, ẹ sì di ọmọ ìyá tí ń fẹ́ràn ara wọn – pẹ̀lú oore àjùlọ Rẹ̀ –; ẹ sì wà létí iná Jahannam, Allāhu sì fi ’Islām tọ́ yín sọ́nà, Ó sì gbà yín là kúrò nínú Iná. Gẹ́gẹ́ bí Allāhu ṣe ṣàlàyé àwọn àmì ìgbàgbọ́ tòótọ́ fún yín, bẹ́ẹ̀ náà ni Ó ń ṣàlàyé gbogbo ohun tí oore yín wà nínú rẹ̀ fún yín; kí ẹ lè mọ ojú ọ̀nà rere, kí ẹ sì máa tọ̀ ọ́, kí ẹ má sì ṣìnà kúrò níbẹ̀.",
+   "backSentences": [
+    "Hold fast all together to the Book of your Lord and the guidance of your Prophet, and do not do what leads to your division.",
+    "And remember a great favour that Allah bestowed on you: when you – O believers – were enemies before Islam, Allah gathered your hearts upon love of Him and love of His Messenger, and put love of one another in your hearts, and you became brothers loving one another – by His bounty –; and you were on the brink of the fire of Jahannam, and Allah guided you by Islam and saved you from the Fire.",
+    "As Allah has made clear to you the signs of true faith, so He makes clear to you all that is for your good;",
+    "so that you may be guided to the path of right conduct, and walk it, and not stray from it."
+   ],
+   "backTranslation": "Hold fast all together to the Book of your Lord and the guidance of your Prophet, and do not do what leads to your division. And remember a great favour that Allah bestowed on you: when you – O believers – were enemies before Islam, Allah gathered your hearts upon love of Him and love of His Messenger, and put love of one another in your hearts, and you became brothers loving one another – by His bounty –; and you were on the brink of the fire of Jahannam, and Allah guided you by Islam and saved you from the Fire. As Allah has made clear to you the signs of true faith, so He makes clear to you all that is for your good; so that you may be guided to the path of right conduct, and walk it, and not stray from it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.jahannam",
+    "m.muminun",
+    "m.nar",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:104",
+   "ar": "ولتكن منكم -أيها المؤمنون- جماعة تدعو إلى الخير وتأمر بالمعروف، وهو ما عُرف حسنه شرعًا وعقلا وتنهى عن المنكر، وهو ما عُرف قبحه شرعًا وعقلا وأولئك هم الفائزون بجنات النعيم.",
+   "sentences": [
+    "Kí ìjọ kan máa wà nínú yín – ẹ̀yin onígbàgbọ́ òdodo – tí yóò máa pe àwọn ènìyàn sí oore, tí yóò máa pàṣẹ ohun tí ó dára – òun ni ohun tí a mọ̀ dáradára rẹ̀ nípa òfin àti làákàyè –, tí yóò sì máa kọ̀ fún ohun tí ó burú – òun ni ohun tí a mọ̀ ìbàjẹ́ rẹ̀ nípa òfin àti làákàyè –; àwọn wọ̀nyẹn ni àwọn tí yóò jèrè àwọn Ọgbà Ìdẹ̀ra."
+   ],
+   "text": "Kí ìjọ kan máa wà nínú yín – ẹ̀yin onígbàgbọ́ òdodo – tí yóò máa pe àwọn ènìyàn sí oore, tí yóò máa pàṣẹ ohun tí ó dára – òun ni ohun tí a mọ̀ dáradára rẹ̀ nípa òfin àti làákàyè –, tí yóò sì máa kọ̀ fún ohun tí ó burú – òun ni ohun tí a mọ̀ ìbàjẹ́ rẹ̀ nípa òfin àti làákàyè –; àwọn wọ̀nyẹn ni àwọn tí yóò jèrè àwọn Ọgbà Ìdẹ̀ra.",
+   "backSentences": [
+    "Let there be among you – O believers – a group calling people to good, commanding what is right – that is, what is known to be good by the law and by reason –, and forbidding what is wrong – that is, what is known to be bad by the law and by reason –; those are the ones who will win the Gardens of Bliss."
+   ],
+   "backTranslation": "Let there be among you – O believers – a group calling people to good, commanding what is right – that is, what is known to be good by the law and by reason –, and forbidding what is wrong – that is, what is known to be bad by the law and by reason –; those are the ones who will win the Gardens of Bliss.",
+   "glossaryTerms": [
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:105",
+   "ar": "ولا تكونوا -أيها المؤمنون- كأهل الكتاب الذين وقعت بينهم العداوة والبغضاء فتفرَّقوا شيعًا وأحزابًا، واختلفوا في أصول دينهم من بعد أن اتضح لهم الحق، وأولئك مستحقون لعذابٍ عظيم موجع.",
+   "sentences": [
+    "Ẹ má ṣe dà – ẹ̀yin onígbàgbọ́ òdodo – bí àwọn onítírà tí ọ̀tá àti ìkórìíra ṣẹlẹ̀ láàrin wọn, tí wọ́n sì pín sí ẹgbẹ́-ẹgbẹ́ àti ìjọ-ìjọ, tí wọ́n sì yapa ẹnu nínú àwọn ìpìlẹ̀ ẹ̀sìn wọn lẹ́yìn tí òdodo ti hàn kedere sí wọn; àwọn wọ̀nyẹn ni ó tọ́ sí ìyà ńlá tí ó ní ìrora."
+   ],
+   "text": "Ẹ má ṣe dà – ẹ̀yin onígbàgbọ́ òdodo – bí àwọn onítírà tí ọ̀tá àti ìkórìíra ṣẹlẹ̀ láàrin wọn, tí wọ́n sì pín sí ẹgbẹ́-ẹgbẹ́ àti ìjọ-ìjọ, tí wọ́n sì yapa ẹnu nínú àwọn ìpìlẹ̀ ẹ̀sìn wọn lẹ́yìn tí òdodo ti hàn kedere sí wọn; àwọn wọ̀nyẹn ni ó tọ́ sí ìyà ńlá tí ó ní ìrora.",
+   "backSentences": [
+    "Do not be – O believers – like the people of the Book between whom enmity and hatred arose, so they split into sects and parties, and differed in the foundations of their religion after the truth had become clear to them; those deserve a great, painful punishment."
+   ],
+   "backTranslation": "Do not be – O believers – like the people of the Book between whom enmity and hatred arose, so they split into sects and parties, and differed in the foundations of their religion after the truth had become clear to them; those deserve a great, painful punishment.",
+   "glossaryTerms": [
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:106",
+   "ar": "يوم القيامة تَبْيَضُّ وجوه أهل السعادة الذين آمنوا بالله ورسوله، وامتثلوا أمره، وتَسْوَدُّ وجوه أهل الشقاوة ممن كذبوا رسوله، وعصوا أمره. فأما الذين اسودَّت وجوههم، فيقال لهم توبيخًا: أكفرتم بعد إيمانكم، فاخترتم الكفر على الإيمان؟ فذوقوا العذاب بسبب كفركم.",
+   "sentences": [
+    "Ní Ọjọ́ Àjíǹde, ojú àwọn olóríire tí wọ́n gba Allāhu àti Òjíṣẹ́ Rẹ̀ gbọ́, tí wọ́n sì tẹ̀lé àṣẹ Rẹ̀, yóò funfun, ojú àwọn olóríburúkú tí wọ́n pe Òjíṣẹ́ Rẹ̀ ní òpùrọ́, tí wọ́n sì ṣẹ̀ sí àṣẹ Rẹ̀, yó sì dúdú.",
+    "“Ní ti àwọn tí ojú wọn dúdú, (A ó bi wọ́n pé:) \"Ṣé ẹ ṣàì gbàgbọ́ lẹ́yìn ìgbàgbọ́ yín ni?\"” [Āl ‘Imrān 3:106, ìtumọ̀ al-Ƙur’ān ti Mikail] – a óò sọ èyí fún wọn ní ìbáwí: ṣé ẹ yan àìgbàgbọ́ ju ìgbàgbọ́ lọ –.",
+    "Nítorí náà ẹ tọ́ ìyà wò nítorí àìgbàgbọ́ yín."
+   ],
+   "text": "Ní Ọjọ́ Àjíǹde, ojú àwọn olóríire tí wọ́n gba Allāhu àti Òjíṣẹ́ Rẹ̀ gbọ́, tí wọ́n sì tẹ̀lé àṣẹ Rẹ̀, yóò funfun, ojú àwọn olóríburúkú tí wọ́n pe Òjíṣẹ́ Rẹ̀ ní òpùrọ́, tí wọ́n sì ṣẹ̀ sí àṣẹ Rẹ̀, yó sì dúdú. “Ní ti àwọn tí ojú wọn dúdú, (A ó bi wọ́n pé:) \"Ṣé ẹ ṣàì gbàgbọ́ lẹ́yìn ìgbàgbọ́ yín ni?\"” [Āl ‘Imrān 3:106, ìtumọ̀ al-Ƙur’ān ti Mikail] – a óò sọ èyí fún wọn ní ìbáwí: ṣé ẹ yan àìgbàgbọ́ ju ìgbàgbọ́ lọ –. Nítorí náà ẹ tọ́ ìyà wò nítorí àìgbàgbọ́ yín.",
+   "backSentences": [
+    "On the Day of Resurrection, the faces of the people of happiness, who believed Allah and His Messenger and obeyed His command, will be white, and the faces of the people of misery, who called His Messenger a liar and disobeyed His command, will be black.",
+    "\"As for those whose faces become black, (We will ask them:) 'Did you disbelieve after your faith?'\" [3:106, translation of the meanings by Mikail] – this will be said to them in rebuke: did you choose disbelief over faith –.",
+    "So taste the punishment because of your disbelief."
+   ],
+   "backTranslation": "On the Day of Resurrection, the faces of the people of happiness, who believed Allah and His Messenger and obeyed His command, will be white, and the faces of the people of misery, who called His Messenger a liar and disobeyed His command, will be black. \"As for those whose faces become black, (We will ask them:) 'Did you disbelieve after your faith?'\" [3:106, translation of the meanings by Mikail] – this will be said to them in rebuke: did you choose disbelief over faith –. So taste the punishment because of your disbelief.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:106",
+     "sura": 3,
+     "aya": 106,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ní ti àwọn tí ojú wọn dúdú, (A ó bi wọ́n pé:) \"Ṣé ẹ ṣàì gbàgbọ́ lẹ́yìn ìgbàgbọ́ yín ni?\"",
+     "ar": "فَأَمَّا الَّذِينَ اسْوَدَّتْ وُجُوهُهُمْ أَكَفَرْتُم بَعْدَ إِيمَانِكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:107",
+   "ar": "وأما الذين ابيضَّتْ وجوهم بنضرة النعيم، وما بُشِّروا به من الخير، فهم في جنة الله ونعيمها، وهم باقون فيها، لا يخرجون منها أبدًا.",
+   "sentences": [
+    "“Ní ti àwọn tí ojú wọn funfun (fún ìmọ́lẹ̀)” [Āl ‘Imrān 3:107, ìtumọ̀ al-Ƙur’ān ti Mikail] – pẹ̀lú ìtànná ìdẹ̀ra àti ohun rere tí a fi ṣe ìró ìdùnnú fún wọn –, wọn yóò wà nínú Ọgbà Allāhu àti ìdẹ̀ra rẹ̀, wọn yóò máa gbé inú rẹ̀, wọn kò níí jáde kúrò níbẹ̀ láéláé."
+   ],
+   "text": "“Ní ti àwọn tí ojú wọn funfun (fún ìmọ́lẹ̀)” [Āl ‘Imrān 3:107, ìtumọ̀ al-Ƙur’ān ti Mikail] – pẹ̀lú ìtànná ìdẹ̀ra àti ohun rere tí a fi ṣe ìró ìdùnnú fún wọn –, wọn yóò wà nínú Ọgbà Allāhu àti ìdẹ̀ra rẹ̀, wọn yóò máa gbé inú rẹ̀, wọn kò níí jáde kúrò níbẹ̀ láéláé.",
+   "backSentences": [
+    "\"As for those whose faces become white (with light)\" [3:107, translation of the meanings by Mikail] – with the radiance of bliss and the good of which they were given glad tidings –, they will be in the Garden of Allah and its bliss, they will remain in it, they will never leave it."
+   ],
+   "backTranslation": "\"As for those whose faces become white (with light)\" [3:107, translation of the meanings by Mikail] – with the radiance of bliss and the good of which they were given glad tidings –, they will be in the Garden of Allah and its bliss, they will remain in it, they will never leave it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:107",
+     "sura": 3,
+     "aya": 107,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ní ti àwọn tí ojú wọn funfun (fún ìmọ́lẹ̀)",
+     "ar": "وَأَمَّا الَّذِينَ ابْيَضَّتْ وُجُوهُهُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:108",
+   "ar": "هذه آيات الله وبراهينه الساطعة، نتلوها ونقصُّها عليك -أيها الرسول- بالصدق واليقين. وما الله بظالم أحدًا من خلقه، ولا بمنقص شيئًا من أعمالهم؛ لأنه الحاكم العدل الذي لا يجور.",
+   "sentences": [
+    "Ìwọ̀nyí ni àwọn āyah Allāhu àti àwọn ẹ̀rí Rẹ̀ tí ó mọ́lẹ̀ kedere, tí À ń ké, tí À sì ń sọ ìtàn rẹ̀ fún ọ – ìwọ Òjíṣẹ́ – pẹ̀lú òdodo àti àmọ̀dájú.",
+    "Allāhu kò sì níí ṣe àbòsí sí ẹnikẹ́ni nínú ẹ̀dá Rẹ̀, kò sì níí dín kiní kan kù nínú iṣẹ́ wọn;",
+    "nítorí pé Òun ni Olùdájọ́ olódodo tí kì í ṣe àbòsí."
+   ],
+   "text": "Ìwọ̀nyí ni àwọn āyah Allāhu àti àwọn ẹ̀rí Rẹ̀ tí ó mọ́lẹ̀ kedere, tí À ń ké, tí À sì ń sọ ìtàn rẹ̀ fún ọ – ìwọ Òjíṣẹ́ – pẹ̀lú òdodo àti àmọ̀dájú. Allāhu kò sì níí ṣe àbòsí sí ẹnikẹ́ni nínú ẹ̀dá Rẹ̀, kò sì níí dín kiní kan kù nínú iṣẹ́ wọn; nítorí pé Òun ni Olùdájọ́ olódodo tí kì í ṣe àbòsí.",
+   "backSentences": [
+    "These are the ayat of Allah and His shining proofs, which We recite and relate to you – O Messenger – with truth and certainty.",
+    "And Allah does not wrong anyone of His creatures, nor diminish anything of their deeds;",
+    "because He is the just Judge who does not oppress."
+   ],
+   "backTranslation": "These are the ayat of Allah and His shining proofs, which We recite and relate to you – O Messenger – with truth and certainty. And Allah does not wrong anyone of His creatures, nor diminish anything of their deeds; because He is the just Judge who does not oppress.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:109",
+   "ar": "ولله ما في السموات وما في الأرض، ملكٌ له وحده خلقًا وتدبيرًا، ومصير جميع الخلائق إليه وحده، فيجازي كلا على قدر استحقاقه.",
+   "sentences": [
+    "“Ti Allāhu ni ohunkóhun tó wà nínú àwọn sánmọ̀ àti ohunkóhun tó wà nínú ilẹ̀” [Āl ‘Imrān 3:109, ìtumọ̀ al-Ƙur’ān ti Mikail] – ìjọba Allāhu nìkan ni, ní ìṣẹ̀dá àti ní ìṣàkóso –; ìkángun gbogbo ẹ̀dá sì wà lọ́dọ̀ Rẹ̀ nìkan, Ó sì máa san ẹnì kọ̀ọ̀kan ní ẹ̀san gẹ́gẹ́ bí ó ṣe tọ́ sí i."
+   ],
+   "text": "“Ti Allāhu ni ohunkóhun tó wà nínú àwọn sánmọ̀ àti ohunkóhun tó wà nínú ilẹ̀” [Āl ‘Imrān 3:109, ìtumọ̀ al-Ƙur’ān ti Mikail] – ìjọba Allāhu nìkan ni, ní ìṣẹ̀dá àti ní ìṣàkóso –; ìkángun gbogbo ẹ̀dá sì wà lọ́dọ̀ Rẹ̀ nìkan, Ó sì máa san ẹnì kọ̀ọ̀kan ní ẹ̀san gẹ́gẹ́ bí ó ṣe tọ́ sí i.",
+   "backSentences": [
+    "\"To Allah belongs everything that is in the heavens and everything that is in the earth\" [3:109, translation of the meanings by Mikail] – a dominion of Allah alone, in creating and in governing –; and the end of all creatures is with Him alone, and He will requite each as he deserves."
+   ],
+   "backTranslation": "\"To Allah belongs everything that is in the heavens and everything that is in the earth\" [3:109, translation of the meanings by Mikail] – a dominion of Allah alone, in creating and in governing –; and the end of all creatures is with Him alone, and He will requite each as he deserves.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:109",
+     "sura": 3,
+     "aya": 109,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ti Allāhu ni ohunkóhun tó wà nínú àwọn sánmọ̀ àti ohunkóhun tó wà nínú ilẹ̀",
+     "ar": "وَلِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:111",
+   "ar": "لن يضركم هؤلاء الفاسقون من أهل الكتاب إلا ما يؤذي أسماعكم من ألفاظ الشرك والكفر وغير ذلك، فإن يقاتلوكم يُهْزَموا، ويهربوا مولِّين الأدبار، ثم لا ينصرون عليكم بأي حال.",
+   "sentences": [
+    "Àwọn òbìlẹ̀jẹ́ wọ̀nyí nínú àwọn onítírà kò níí kó ìnira kankan ba yín àyàfi ohun tí ó ń dun etí yín nínú àwọn ọ̀rọ̀ ẹbọ àti àìgbàgbọ́ àti bẹ́ẹ̀ bẹ́ẹ̀ lọ; tí wọ́n bá bá yín jà, a ó ṣẹ́gun wọn, wọn yóò sì sá, wọn yóò kẹ̀yìn sí yín, lẹ́yìn náà a kò níí ràn wọ́n lọ́wọ́ lórí yín ní ọ̀nàkọnà."
+   ],
+   "text": "Àwọn òbìlẹ̀jẹ́ wọ̀nyí nínú àwọn onítírà kò níí kó ìnira kankan ba yín àyàfi ohun tí ó ń dun etí yín nínú àwọn ọ̀rọ̀ ẹbọ àti àìgbàgbọ́ àti bẹ́ẹ̀ bẹ́ẹ̀ lọ; tí wọ́n bá bá yín jà, a ó ṣẹ́gun wọn, wọn yóò sì sá, wọn yóò kẹ̀yìn sí yín, lẹ́yìn náà a kò níí ràn wọ́n lọ́wọ́ lórí yín ní ọ̀nàkọnà.",
+   "backSentences": [
+    "These defiantly disobedient ones of the people of the Book will not harm you except by what hurts your ears of words of associating partners and disbelief and the like; if they fight you, they will be defeated, and flee, turning their backs on you, then they will not be helped against you in any way."
+   ],
+   "backTranslation": "These defiantly disobedient ones of the people of the Book will not harm you except by what hurts your ears of words of associating partners and disbelief and the like; if they fight you, they will be defeated, and flee, turning their backs on you, then they will not be helped against you in any way.",
+   "glossaryTerms": [
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:112",
+   "ar": "جعل الله الهوان والصغار أمرًا لازمًا لا يفارق اليهود، فهم أذلاء محتقرون أينما وُجِدوا، إلا بعهد من الله وعهد من الناس يأمنون به على أنفسهم وأموالهم، وذلك هو عقد الذمة لهم وإلزامهم أحكام الإسلام، ورجعوا بغضب من الله مستحقين له، وضُربت عليهم الذلَّة والمسكنة، فلا ترى اليهوديَّ إلا وعليه الخوف والرعب من أهل الإيمان؛ ذلك الذي جعله الله عليهم بسبب كفرهم بالله، وتجاوزهم حدوده، وقَتْلهم الأنبياء ظلمًا واعتداء، وما جرَّأهم على هذا إلا ارتكابهم للمعاصي، وتجاوزهم حدود الله.",
+   "sentences": [
+    "Allāhu ti ṣe ìyẹpẹrẹ àti ìrẹ̀sílẹ̀ ní ohun tí ó dì mọ́ àwọn yẹhudi tí kì í kúrò lára wọn, nítorí náà wọ́n jẹ́ ẹni yẹpẹrẹ, ẹni ẹ̀gàn níbikíbi tí a bá ti rí wọn, àyàfi pẹ̀lú àdéhùn láti ọ̀dọ̀ Allāhu àti àdéhùn láti ọ̀dọ̀ àwọn ènìyàn tí wọ́n fi ń wà ní ààbò lórí ẹ̀mí wọn àti dúkìá wọn – ìyẹn ni àdéhùn ààbò fún wọn àti mímú wọn tẹ̀lé àwọn ìdájọ́ ’Islām –; wọ́n padà pẹ̀lú ìbínú láti ọ̀dọ̀ Allāhu tí ó tọ́ sí wọn, a sì kan ìyẹpẹrẹ àti òṣì mọ́ wọn, nítorí náà o kò níí rí yẹhudi kan àyàfi kí ẹ̀rù àti ìbẹ̀rù àwọn oníìgbàgbọ́ wà lára rẹ̀;",
+    "Ìyẹn tí Allāhu ṣe lé wọn lórí jẹ́ nítorí àìgbàgbọ́ wọn nínú Allāhu, ìtayọ ààlà Rẹ̀, àti pípa tí wọ́n pa àwọn Ànábì ní àbòsí àti ní ìtayọ; kò sì sí ohun tí ó mú wọn láyà sí èyí bí kò ṣe dídá tí wọ́n ń dá ẹ̀ṣẹ̀, àti ìtayọ wọn ní ààlà Allāhu."
+   ],
+   "text": "Allāhu ti ṣe ìyẹpẹrẹ àti ìrẹ̀sílẹ̀ ní ohun tí ó dì mọ́ àwọn yẹhudi tí kì í kúrò lára wọn, nítorí náà wọ́n jẹ́ ẹni yẹpẹrẹ, ẹni ẹ̀gàn níbikíbi tí a bá ti rí wọn, àyàfi pẹ̀lú àdéhùn láti ọ̀dọ̀ Allāhu àti àdéhùn láti ọ̀dọ̀ àwọn ènìyàn tí wọ́n fi ń wà ní ààbò lórí ẹ̀mí wọn àti dúkìá wọn – ìyẹn ni àdéhùn ààbò fún wọn àti mímú wọn tẹ̀lé àwọn ìdájọ́ ’Islām –; wọ́n padà pẹ̀lú ìbínú láti ọ̀dọ̀ Allāhu tí ó tọ́ sí wọn, a sì kan ìyẹpẹrẹ àti òṣì mọ́ wọn, nítorí náà o kò níí rí yẹhudi kan àyàfi kí ẹ̀rù àti ìbẹ̀rù àwọn oníìgbàgbọ́ wà lára rẹ̀; Ìyẹn tí Allāhu ṣe lé wọn lórí jẹ́ nítorí àìgbàgbọ́ wọn nínú Allāhu, ìtayọ ààlà Rẹ̀, àti pípa tí wọ́n pa àwọn Ànábì ní àbòsí àti ní ìtayọ; kò sì sí ohun tí ó mú wọn láyà sí èyí bí kò ṣe dídá tí wọ́n ń dá ẹ̀ṣẹ̀, àti ìtayọ wọn ní ààlà Allāhu.",
+   "backSentences": [
+    "Allah has made humiliation and abasement a thing bound to the Jews that does not leave them, so they are humiliated and despised wherever they are found, except with a covenant from Allah and a covenant from the people by which they are safe in their persons and wealth – that is the covenant of protection for them and binding them to the rulings of Islam –; and they returned with anger from Allah, deserving it, and humiliation and wretchedness were struck upon them, so you do not see a Jew but that fear and dread of the people of faith are upon him;",
+    "That which Allah laid upon them is because of their disbelief in Allah, their overstepping His bounds, and their killing the prophets wrongfully and in aggression; and nothing emboldened them to this but their committing sins and their overstepping the bounds of Allah."
+   ],
+   "backTranslation": "Allah has made humiliation and abasement a thing bound to the Jews that does not leave them, so they are humiliated and despised wherever they are found, except with a covenant from Allah and a covenant from the people by which they are safe in their persons and wealth – that is the covenant of protection for them and binding them to the rulings of Islam –; and they returned with anger from Allah, deserving it, and humiliation and wretchedness were struck upon them, so you do not see a Jew but that fear and dread of the people of faith are upon him; That which Allah laid upon them is because of their disbelief in Allah, their overstepping His bounds, and their killing the prophets wrongfully and in aggression; and nothing emboldened them to this but their committing sins and their overstepping the bounds of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:113",
+   "ar": "ليس أهل الكتاب متساوين: فمنهم جماعة مستقيمة على أمر الله مؤمنة برسوله محمد صلى الله عليه وسلم، يقومون الليل مرتلين آيات القرآن الكريم، مقبلين على مناجاة الله في صلواتهم.",
+   "sentences": [
+    "Àwọn onítírà kò dọ́gba: ìjọ kan wà nínú wọn tí ó dúró ṣinṣin lórí àṣẹ Allāhu, tí ó gba Òjíṣẹ́ Rẹ̀ Muhammad ﷺ gbọ́; wọ́n ń dìde ní òru, wọ́n ń fi ìfarabalẹ̀ ké àwọn āyah al-Ƙur’ān alápọ̀n-ọlá, wọ́n sì ń kọjú sí bíbá Allāhu sọ̀rọ̀ ní kọ̀rọ̀ nínú àwọn ìrun wọn."
+   ],
+   "text": "Àwọn onítírà kò dọ́gba: ìjọ kan wà nínú wọn tí ó dúró ṣinṣin lórí àṣẹ Allāhu, tí ó gba Òjíṣẹ́ Rẹ̀ Muhammad ﷺ gbọ́; wọ́n ń dìde ní òru, wọ́n ń fi ìfarabalẹ̀ ké àwọn āyah al-Ƙur’ān alápọ̀n-ọlá, wọ́n sì ń kọjú sí bíbá Allāhu sọ̀rọ̀ ní kọ̀rọ̀ nínú àwọn ìrun wọn.",
+   "backSentences": [
+    "The people of the Book are not equal: among them is a group upright on the command of Allah, believing in His Messenger Muhammad ﷺ; they stand at night reciting with measured calm the ayat of the noble Qur'an, and turning to intimate converse with Allah in their prayers."
+   ],
+   "backTranslation": "The people of the Book are not equal: among them is a group upright on the command of Allah, believing in His Messenger Muhammad ﷺ; they stand at night reciting with measured calm the ayat of the noble Qur'an, and turning to intimate converse with Allah in their prayers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:115",
+   "ar": "وأيُّ عمل قلَّ أو كَثُر من أعمال الخير تعمله هذه الطائفة المؤمنة فلن يضيع عند الله، بل يُشكر لهم، ويجازون عليه. والله عليم بالمتقين الذين فعلوا الخيرات وابتعدوا عن المحرمات؛ ابتغاء رضوان الله، وطلبًا لثوابه.",
+   "sentences": [
+    "Iṣẹ́ rere èyíkéyìí, ìbáà kéré tàbí kí ó pọ̀, tí ìjọ onígbàgbọ́ yìí bá ṣe, kò níí sọnù lọ́dọ̀ Allāhu, ṣùgbọ́n a óò mọrírì rẹ̀ fún wọn, a ó sì san wọ́n ní ẹ̀san rẹ̀.",
+    "“Allāhu sì ni Onímọ̀ nípa àwọn olùbẹ̀rù (Rẹ̀)” [Āl ‘Imrān 3:115, ìtumọ̀ al-Ƙur’ān ti Mikail] – àwọn olùbẹ̀rù tí wọ́n ṣe àwọn iṣẹ́ rere, tí wọ́n sì jìnnà sí àwọn ohun èèwọ̀ –;",
+    "ní wíwá ìyọ́nú Allāhu àti ẹ̀san Rẹ̀."
+   ],
+   "text": "Iṣẹ́ rere èyíkéyìí, ìbáà kéré tàbí kí ó pọ̀, tí ìjọ onígbàgbọ́ yìí bá ṣe, kò níí sọnù lọ́dọ̀ Allāhu, ṣùgbọ́n a óò mọrírì rẹ̀ fún wọn, a ó sì san wọ́n ní ẹ̀san rẹ̀. “Allāhu sì ni Onímọ̀ nípa àwọn olùbẹ̀rù (Rẹ̀)” [Āl ‘Imrān 3:115, ìtumọ̀ al-Ƙur’ān ti Mikail] – àwọn olùbẹ̀rù tí wọ́n ṣe àwọn iṣẹ́ rere, tí wọ́n sì jìnnà sí àwọn ohun èèwọ̀ –; ní wíwá ìyọ́nú Allāhu àti ẹ̀san Rẹ̀.",
+   "backSentences": [
+    "Any good deed, little or much, that this believing group does will not be lost with Allah, but it will be appreciated for them, and they will be rewarded for it.",
+    "\"And Allah is the All-Knowing about those who fear (Him)\" [3:115, translation of the meanings by Mikail] – the God-fearing who did good deeds and kept away from forbidden things –;",
+    "seeking the good pleasure of Allah and His reward."
+   ],
+   "backTranslation": "Any good deed, little or much, that this believing group does will not be lost with Allah, but it will be appreciated for them, and they will be rewarded for it. \"And Allah is the All-Knowing about those who fear (Him)\" [3:115, translation of the meanings by Mikail] – the God-fearing who did good deeds and kept away from forbidden things –; seeking the good pleasure of Allah and His reward.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.taqwa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:115",
+     "sura": 3,
+     "aya": 115,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu sì ni Onímọ̀ nípa àwọn olùbẹ̀rù (Rẹ̀)",
+     "ar": "وَاللَّهُ عَلِيمٌ بِالْمُتَّقِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:116",
+   "ar": "إن الذين كفروا بآيات الله، وكذبوا رسله، لن تدفع عنهم أموالهم ولا أولادهم شيئًا من عذاب الله في الدنيا ولا في الآخرة، وأولئك أصحاب النار الملازمون لها، لا يخرجون منها.",
+   "sentences": [
+    "Dájúdájú àwọn tí wọ́n ṣàì gbàgbọ́ nínú àwọn āyah Allāhu, tí wọ́n sì pe àwọn Òjíṣẹ́ Rẹ̀ ní òpùrọ́, dúkìá wọn àti àwọn ọmọ wọn kò níí dí kiní kan nínú ìyà Allāhu lọ́wọ́ wọn ní ayé tàbí ní Ọ̀run; àwọn wọ̀nyẹn ni ará Iná tí wọn kò níí kúrò níbẹ̀, wọn kò níí jáde kúrò nínú rẹ̀."
+   ],
+   "text": "Dájúdájú àwọn tí wọ́n ṣàì gbàgbọ́ nínú àwọn āyah Allāhu, tí wọ́n sì pe àwọn Òjíṣẹ́ Rẹ̀ ní òpùrọ́, dúkìá wọn àti àwọn ọmọ wọn kò níí dí kiní kan nínú ìyà Allāhu lọ́wọ́ wọn ní ayé tàbí ní Ọ̀run; àwọn wọ̀nyẹn ni ará Iná tí wọn kò níí kúrò níbẹ̀, wọn kò níí jáde kúrò nínú rẹ̀.",
+   "backSentences": [
+    "Truly those who disbelieved in the ayat of Allah and called His Messengers liars, their wealth and their children will not ward off from them anything of the punishment of Allah in this world or in the Hereafter; those are the people of the Fire who keep to it, they will not leave it."
+   ],
+   "backTranslation": "Truly those who disbelieved in the ayat of Allah and called His Messengers liars, their wealth and their children will not ward off from them anything of the punishment of Allah in this world or in the Hereafter; those are the people of the Fire who keep to it, they will not leave it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
