@@ -2553,6 +2553,489 @@
    "reviewer": null
   },
   {
+   "id": "quran:10:86",
+   "ar": "ونجِّنا برحمتك من القوم الكافرين فرعون وملئه؛ لأنهم كانوا يأخذونهم بالأعمال الشاقة.",
+   "sentences": [
+    "“Kuma Ka kuɓutar da mu dõmin RahamarKa, daga mutãne kãfirai” [Sũrar Yũnus 10:86, ma'anar Alƙur'ãni ta Gummi] – Fir'auna da manyan mutanensa –;",
+    "dõmin sun kasance suna ɗora musu ayyuka masu wahala."
+   ],
+   "text": "“Kuma Ka kuɓutar da mu dõmin RahamarKa, daga mutãne kãfirai” [Sũrar Yũnus 10:86, ma'anar Alƙur'ãni ta Gummi] – Fir'auna da manyan mutanensa –; dõmin sun kasance suna ɗora musu ayyuka masu wahala.",
+   "backSentences": [
+    "\"And rescue us, through Your Mercy, from people who are disbelievers\" [10:86, translation of the meanings by Gummi] – Pharaoh and his chiefs –;",
+    "because they used to load hard labours on them."
+   ],
+   "backTranslation": "\"And rescue us, through Your Mercy, from people who are disbelievers\" [10:86, translation of the meanings by Gummi] – Pharaoh and his chiefs –; because they used to load hard labours on them.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.kuffar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:86",
+     "sura": 10,
+     "aya": 86,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma Ka kuɓutar da mu dõmin RahamarKa, daga mutãne kãfirai",
+     "ar": "وَنَجِّنَا بِرَحْمَتِكَ مِنَ الْقَوْمِ الْكَافِرِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:89",
+   "ar": "قال الله تعالى لهما: قد أجيبت دعوتكما في فرعون وملئه وأموالهم -وكان موسى يدعو، وهارون يؤمِّن على دعائه، فمن هنا نسبت الدعوة إلى الاثنين- فاستقيما على دينكما، واستمرَّا على دعوتكما فرعون وقومه إلى توحيد الله وطاعته، ولا تسلكا طريق مَن لا يعلم حقيقة وعدي ووعيدي.",
+   "sentences": [
+    "Allah – Maɗaukaki – Ya ce musu: “Lalle ne an karɓi addu'arku” [Sũrar Yũnus 10:89, ma'anar Alƙur'ãni ta Gummi] game da Fir'auna da manyan mutanensa da dukiyoyinsu – Mũsã ne yake addu'a, Hãrũna kuma yana cewa amin a kan addu'arsa, shi ya sa aka danganta addu'ar ga su biyun –; to, ku tsayu a kan addininku, ku ci gaba da kiran Fir'auna da mutanensa zuwa ga kaɗaita Allah da yi masa biyayya, kuma kada ku bi hanyar wanda bai san haƙiƙanin alkawarina da narkona ba."
+   ],
+   "text": "Allah – Maɗaukaki – Ya ce musu: “Lalle ne an karɓi addu'arku” [Sũrar Yũnus 10:89, ma'anar Alƙur'ãni ta Gummi] game da Fir'auna da manyan mutanensa da dukiyoyinsu – Mũsã ne yake addu'a, Hãrũna kuma yana cewa amin a kan addu'arsa, shi ya sa aka danganta addu'ar ga su biyun –; to, ku tsayu a kan addininku, ku ci gaba da kiran Fir'auna da mutanensa zuwa ga kaɗaita Allah da yi masa biyayya, kuma kada ku bi hanyar wanda bai san haƙiƙanin alkawarina da narkona ba.",
+   "backSentences": [
+    "Allah – the Exalted – said to them: \"Your supplication has surely been accepted\" [10:89, translation of the meanings by Gummi] concerning Pharaoh, his chiefs and their wealth – Musa was the one supplicating and Harun was saying amen to his supplication, which is why the supplication was ascribed to the two –; so be upright upon your religion, and continue calling Pharaoh and his people to the oneness of Allah and obedience to Him, and do not follow the way of whoever does not know the reality of My promise and My threat."
+   ],
+   "backTranslation": "Allah – the Exalted – said to them: \"Your supplication has surely been accepted\" [10:89, translation of the meanings by Gummi] concerning Pharaoh, his chiefs and their wealth – Musa was the one supplicating and Harun was saying amen to his supplication, which is why the supplication was ascribed to the two –; so be upright upon your religion, and continue calling Pharaoh and his people to the oneness of Allah and obedience to Him, and do not follow the way of whoever does not know the reality of My promise and My threat.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:89",
+     "sura": 10,
+     "aya": 89,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne an karɓi addu'arku",
+     "ar": "قَدْ أُجِيبَت دَّعْوَتُكُمَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:91",
+   "ar": "آلآن يا فرعون، وقد نزل بك الموت تقرُّ لله بالعبودية، وقد عصيته قبل نزول عذابه بك، وكنت من المفسدين الصادين عن سبيله!! فلا تنفعك التوبة ساعة الاحتضار ومشاهدة الموت والعذاب.",
+   "sentences": [
+    "Yanzu ne, ya Fir'auna, alhali mutuwa ta sauka a kanka, kake yarda cewa kai bawan Allah ne, “Alhãli kuwa, haƙĩƙa ka sãɓa a gabãni” [Sũrar Yũnus 10:91, ma'anar Alƙur'ãni ta Gummi] – kafin azabarSa ta sauka a kanka –, “kuma ka kasance daga mãsu ɓarna” [Sũrar Yũnus 10:91, ma'anar Alƙur'ãni ta Gummi] – masu kange mutane daga hanyarSa –?",
+    "Saboda haka tuba ba za ta amfane ka ba a lokacin gargarar mutuwa da ganin mutuwa da azaba."
+   ],
+   "text": "Yanzu ne, ya Fir'auna, alhali mutuwa ta sauka a kanka, kake yarda cewa kai bawan Allah ne, “Alhãli kuwa, haƙĩƙa ka sãɓa a gabãni” [Sũrar Yũnus 10:91, ma'anar Alƙur'ãni ta Gummi] – kafin azabarSa ta sauka a kanka –, “kuma ka kasance daga mãsu ɓarna” [Sũrar Yũnus 10:91, ma'anar Alƙur'ãni ta Gummi] – masu kange mutane daga hanyarSa –? Saboda haka tuba ba za ta amfane ka ba a lokacin gargarar mutuwa da ganin mutuwa da azaba.",
+   "backSentences": [
+    "Is it now, O Pharaoh, while death has come down upon you, that you acknowledge that you are a servant of Allah, \"while truly you rebelled before\" [10:91, translation of the meanings by Gummi] – before His punishment came down on you –, \"and you were among the doers of mischief\" [10:91, translation of the meanings by Gummi] – who turn people away from His path –?",
+    "So repentance will not benefit you at the hour of the death throes and of seeing death and the punishment."
+   ],
+   "backTranslation": "Is it now, O Pharaoh, while death has come down upon you, that you acknowledge that you are a servant of Allah, \"while truly you rebelled before\" [10:91, translation of the meanings by Gummi] – before His punishment came down on you –, \"and you were among the doers of mischief\" [10:91, translation of the meanings by Gummi] – who turn people away from His path –? So repentance will not benefit you at the hour of the death throes and of seeing death and the punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:91",
+     "sura": 10,
+     "aya": 91,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alhãli kuwa, haƙĩƙa ka sãɓa a gabãni",
+     "ar": "وَقَدْ عَصَيْتَ قَبْلُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:91",
+     "sura": 10,
+     "aya": 91,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma ka kasance daga mãsu ɓarna",
+     "ar": "وَكُنتَ مِنَ الْمُفْسِدِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:94",
+   "ar": "فإن كنت -أيها الرسول- في ريب من حقيقة ما أخبرناك به فاسأل الذين يقرؤون الكتاب من قبلك من أهل التوراة والإنجيل، فإن ذلك ثابت في كتبهم، لقد جاءك الحق اليقين من ربك بأنك رسول الله، وأن هؤلاء اليهود والنصارى يعلمون صحة ذلك، ويجدون صفتك في كتبهم، ولكنهم ينكرون ذلك مع علمهم به، فلا تكوننَّ من الشاكِّين في صحة ذلك وحقيقته.",
+   "sentences": [
+    "“To, idan ka kasance a cikin shakka” [Sũrar Yũnus 10:94, ma'anar Alƙur'ãni ta Gummi] – ya Manzo – game da haƙiƙanin abin da Muka ba ka labari da shi, “sai ka tambayi waɗanda suke karatun Littãfi daga gabaninka” [Sũrar Yũnus 10:94, ma'anar Alƙur'ãni ta Gummi] daga mabiya Attaura da Linjĩla, domin wannan tabbatacce ne a cikin littattafansu; “Lalle ne, haƙĩƙa, gaskiya tã jẽ maka daga Ubangijinka” [Sũrar Yũnus 10:94, ma'anar Alƙur'ãni ta Gummi] – gaskiya tabbatacciya – cewa kai Manzon Allah ne, kuma waɗannan Yahũdãwa da Nasãra sun san ingancin haka, suna samun siffarka a cikin littattafansu, amma suna musun haka duk da saninsu; “kada ka kasance daga mãsu kõkanto” [Sũrar Yũnus 10:94, ma'anar Alƙur'ãni ta Gummi] game da ingancin haka da haƙiƙaninsa."
+   ],
+   "text": "“To, idan ka kasance a cikin shakka” [Sũrar Yũnus 10:94, ma'anar Alƙur'ãni ta Gummi] – ya Manzo – game da haƙiƙanin abin da Muka ba ka labari da shi, “sai ka tambayi waɗanda suke karatun Littãfi daga gabaninka” [Sũrar Yũnus 10:94, ma'anar Alƙur'ãni ta Gummi] daga mabiya Attaura da Linjĩla, domin wannan tabbatacce ne a cikin littattafansu; “Lalle ne, haƙĩƙa, gaskiya tã jẽ maka daga Ubangijinka” [Sũrar Yũnus 10:94, ma'anar Alƙur'ãni ta Gummi] – gaskiya tabbatacciya – cewa kai Manzon Allah ne, kuma waɗannan Yahũdãwa da Nasãra sun san ingancin haka, suna samun siffarka a cikin littattafansu, amma suna musun haka duk da saninsu; “kada ka kasance daga mãsu kõkanto” [Sũrar Yũnus 10:94, ma'anar Alƙur'ãni ta Gummi] game da ingancin haka da haƙiƙaninsa.",
+   "backSentences": [
+    "\"Then, if you happen to be in uncertainty\" [10:94, translation of the meanings by Gummi] – O Messenger – about the reality of what We told you, \"you should question the ones who recite the Book from ahead of you\" [10:94, translation of the meanings by Gummi] of the followers of the Torah and the Gospel, for that is established in their books; \"Surely, indeed, the truth has reached you, from the side of your Lord\" [10:94, translation of the meanings by Gummi] – the certain truth – that you are the Messenger of Allah, and that these Jews and Christians know the soundness of that, and find your description in their books, but they deny it despite their knowledge; \"do not be among those who waver\" [10:94, translation of the meanings by Gummi] about the soundness of that and its reality."
+   ],
+   "backTranslation": "\"Then, if you happen to be in uncertainty\" [10:94, translation of the meanings by Gummi] – O Messenger – about the reality of what We told you, \"you should question the ones who recite the Book from ahead of you\" [10:94, translation of the meanings by Gummi] of the followers of the Torah and the Gospel, for that is established in their books; \"Surely, indeed, the truth has reached you, from the side of your Lord\" [10:94, translation of the meanings by Gummi] – the certain truth – that you are the Messenger of Allah, and that these Jews and Christians know the soundness of that, and find your description in their books, but they deny it despite their knowledge; \"do not be among those who waver\" [10:94, translation of the meanings by Gummi] about the soundness of that and its reality.",
+   "glossaryTerms": [
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:94",
+     "sura": 10,
+     "aya": 94,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "To, idan ka kasance a cikin shakka",
+     "ar": "فَإِن كُنتَ فِي شَكٍّ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:94",
+     "sura": 10,
+     "aya": 94,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sai ka tambayi waɗanda suke karatun Littãfi daga gabaninka",
+     "ar": "فَاسْأَلِ الَّذِينَ يَقْرَءُونَ الْكِتَابَ مِن قَبْلِكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:94",
+     "sura": 10,
+     "aya": 94,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne, haƙĩƙa, gaskiya tã jẽ maka daga Ubangijinka",
+     "ar": "لَقَدْ جَاءَكَ الْحَقُّ مِن رَّبِّكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:94",
+     "sura": 10,
+     "aya": 94,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kada ka kasance daga mãsu kõkanto",
+     "ar": "فَلَا تَكُونَنَّ مِنَ الْمُمْتَرِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:95",
+   "ar": "ولا تكونن -أيها الرسول- من الذين كذَّبوا بحجج الله وأدلته فتكون من الخاسرين الذين سخِطَ الله عليهم ونالوا عقابه.",
+   "sentences": [
+    "“Kuma kada ka kasance daga waɗanda suke ƙaryatãwa” [Sũrar Yũnus 10:95, ma'anar Alƙur'ãni ta Gummi] – ya Manzo – game da hujjojin Allah da dalilanSa, “har ka kasance daga mãsu hasãra” [Sũrar Yũnus 10:95, ma'anar Alƙur'ãni ta Gummi] – waɗanda Allah Ya yi fushi da su, kuma uƙubarSa ta same su –."
+   ],
+   "text": "“Kuma kada ka kasance daga waɗanda suke ƙaryatãwa” [Sũrar Yũnus 10:95, ma'anar Alƙur'ãni ta Gummi] – ya Manzo – game da hujjojin Allah da dalilanSa, “har ka kasance daga mãsu hasãra” [Sũrar Yũnus 10:95, ma'anar Alƙur'ãni ta Gummi] – waɗanda Allah Ya yi fushi da su, kuma uƙubarSa ta same su –.",
+   "backSentences": [
+    "\"And do not become one of those who keep denying\" [10:95, translation of the meanings by Gummi] – O Messenger – the proofs of Allah and His evidences, \"until you become one of the losers\" [10:95, translation of the meanings by Gummi] – those with whom Allah is angry and whom His punishment has reached –."
+   ],
+   "backTranslation": "\"And do not become one of those who keep denying\" [10:95, translation of the meanings by Gummi] – O Messenger – the proofs of Allah and His evidences, \"until you become one of the losers\" [10:95, translation of the meanings by Gummi] – those with whom Allah is angry and whom His punishment has reached –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:95",
+     "sura": 10,
+     "aya": 95,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma kada ka kasance daga waɗanda suke ƙaryatãwa",
+     "ar": "وَلَا تَكُونَنَّ مِنَ الَّذِينَ كَذَّبُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:95",
+     "sura": 10,
+     "aya": 95,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "har ka kasance daga mãsu hasãra",
+     "ar": "فَتَكُونَ مِنَ الْخَاسِرِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:96",
+   "ar": "إن الذين حقَّت عليهم كلمة ربك -أيها الرسول- بطردهم من رحمته وعذابه لهم، لا يؤمنون بحجج الله، ولا يقرُّون بوحدانيته، ولا يعملون بشرعه.",
+   "sentences": [
+    "“Lalle ne waɗan da kalmar Ubangijinka ta wajaba a kansu, bã zã su yi ĩmãni ba” [Sũrar Yũnus 10:96, ma'anar Alƙur'ãni ta Gummi] – ya Manzo, kalmar korarsu daga rahamarSa da azabtar da su –: ba sa yin ĩmãni da hujjojin Allah, ba sa yarda da kaɗaitakarSa, kuma ba sa aiki da shari'arSa."
+   ],
+   "text": "“Lalle ne waɗan da kalmar Ubangijinka ta wajaba a kansu, bã zã su yi ĩmãni ba” [Sũrar Yũnus 10:96, ma'anar Alƙur'ãni ta Gummi] – ya Manzo, kalmar korarsu daga rahamarSa da azabtar da su –: ba sa yin ĩmãni da hujjojin Allah, ba sa yarda da kaɗaitakarSa, kuma ba sa aiki da shari'arSa.",
+   "backSentences": [
+    "\"Truly those on whom your Lord's word has become binding will not believe\" [10:96, translation of the meanings by Gummi] – O Messenger, the word of their expulsion from His mercy and of punishing them –: they do not believe in the proofs of Allah, nor acknowledge His oneness, nor act by His law."
+   ],
+   "backTranslation": "\"Truly those on whom your Lord's word has become binding will not believe\" [10:96, translation of the meanings by Gummi] – O Messenger, the word of their expulsion from His mercy and of punishing them –: they do not believe in the proofs of Allah, nor acknowledge His oneness, nor act by His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:96",
+     "sura": 10,
+     "aya": 96,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne waɗan da kalmar Ubangijinka ta wajaba a kansu, bã zã su yi ĩmãni ba",
+     "ar": "إِنَّ الَّذِينَ حَقَّتْ عَلَيْهِمْ كَلِمَتُ رَبِّكَ لَا يُؤْمِنُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:97",
+   "ar": "ولو جاءتهم كل موعظة وعبرة حتى يعاينوا العذاب الموجع، فحينئذ يؤمنون، ولا ينفعهم إيمانهم.",
+   "sentences": [
+    "“Kuma kõ dã kõwace ãyã ta jẽ musu” [Sũrar Yũnus 10:97, ma'anar Alƙur'ãni ta Gummi] – kowane wa'azi da izina –, har su ga azaba mai zafi ido da ido, a lokacin ne za su yi ĩmãni, kuma ĩmãninsu ba zai amfane su ba."
+   ],
+   "text": "“Kuma kõ dã kõwace ãyã ta jẽ musu” [Sũrar Yũnus 10:97, ma'anar Alƙur'ãni ta Gummi] – kowane wa'azi da izina –, har su ga azaba mai zafi ido da ido, a lokacin ne za su yi ĩmãni, kuma ĩmãninsu ba zai amfane su ba.",
+   "backSentences": [
+    "\"And though each and every sign had come to them\" [10:97, translation of the meanings by Gummi] – every admonition and lesson –, until they see the painful punishment eye to eye, at that time they will believe, and their belief will not benefit them."
+   ],
+   "backTranslation": "\"And though each and every sign had come to them\" [10:97, translation of the meanings by Gummi] – every admonition and lesson –, until they see the painful punishment eye to eye, at that time they will believe, and their belief will not benefit them.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:97",
+     "sura": 10,
+     "aya": 97,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma kõ dã kõwace ãyã ta jẽ musu",
+     "ar": "وَلَوْ جَاءَتْهُمْ كُلُّ آيَةٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:99",
+   "ar": "ولو شاء ربك -أيها الرسول- الإيمان لأهل الأرض كلهم لآمنوا جميعًا بما جئتهم به، ولكن له حكمة في ذلك؛ فإنه يهدي من يشاء ويضل من يشاء وَفْق حكمته، وليس في استطاعتك أن تُكْره الناس على الإيمان.",
+   "sentences": [
+    "“Kuma dã Ubangijinka Ya so, dã waɗanda suke a cikin ƙasa sun yi ĩmãni dukansu gabã ɗaya” [Sũrar Yũnus 10:99, ma'anar Alƙur'ãni ta Gummi] – ya Manzo – da abin da ka zo musu da shi; amma Yana da hikima a cikin haka;",
+    "domin Yana shiryar da wanda Ya so, Yana ɓatar da wanda Ya so bisa ga hikimarSa, kuma ba ya cikin ikonka ka tilasta mutane su yi ĩmãni."
+   ],
+   "text": "“Kuma dã Ubangijinka Ya so, dã waɗanda suke a cikin ƙasa sun yi ĩmãni dukansu gabã ɗaya” [Sũrar Yũnus 10:99, ma'anar Alƙur'ãni ta Gummi] – ya Manzo – da abin da ka zo musu da shi; amma Yana da hikima a cikin haka; domin Yana shiryar da wanda Ya so, Yana ɓatar da wanda Ya so bisa ga hikimarSa, kuma ba ya cikin ikonka ka tilasta mutane su yi ĩmãni.",
+   "backSentences": [
+    "\"And if your Lord had willed, those who are in the earth would have had faith, every one of them together\" [10:99, translation of the meanings by Gummi] – O Messenger – in what you brought them; but He has wisdom in that;",
+    "for He guides whom He wills and leaves astray whom He wills according to His wisdom, and it is not in your power to force people to believe."
+   ],
+   "backTranslation": "\"And if your Lord had willed, those who are in the earth would have had faith, every one of them together\" [10:99, translation of the meanings by Gummi] – O Messenger – in what you brought them; but He has wisdom in that; for He guides whom He wills and leaves astray whom He wills according to His wisdom, and it is not in your power to force people to believe.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:99",
+     "sura": 10,
+     "aya": 99,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma dã Ubangijinka Ya so, dã waɗanda suke a cikin ƙasa sun yi ĩmãni dukansu gabã ɗaya",
+     "ar": "وَلَوْ شَاءَ رَبُّكَ لَآمَنَ مَن فِي الْأَرْضِ كُلُّهُمْ جَمِيعًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:100",
+   "ar": "وما كان لنفس أن تؤمن بالله إلا بإذنه وتوفيقه، فلا تُجهد نفسك في ذلك، فإن أمرهم إلى الله. ويجعل الله العذاب والخزي على الذين لا يعقلون أمره ونهيه.",
+   "sentences": [
+    "“Kuma ba ya kasancẽwa ga wani rai ya yi ĩmãni fãce da iznin Allah” [Sũrar Yũnus 10:100, ma'anar Alƙur'ãni ta Gummi] – da taimakonSa –; saboda haka kada ka wahalar da kanka a kan haka, domin al'amarinsu yana ga Allah.",
+    "“kuma (Allah) Yanã sanya ƙazanta a kan waɗan da bã su yin hankali” [Sũrar Yũnus 10:100, ma'anar Alƙur'ãni ta Gummi] – Allah Yana sanya azaba da wulaƙanci a kan waɗanda ba sa hankaltar umurninSa da haninSa –."
+   ],
+   "text": "“Kuma ba ya kasancẽwa ga wani rai ya yi ĩmãni fãce da iznin Allah” [Sũrar Yũnus 10:100, ma'anar Alƙur'ãni ta Gummi] – da taimakonSa –; saboda haka kada ka wahalar da kanka a kan haka, domin al'amarinsu yana ga Allah. “kuma (Allah) Yanã sanya ƙazanta a kan waɗan da bã su yin hankali” [Sũrar Yũnus 10:100, ma'anar Alƙur'ãni ta Gummi] – Allah Yana sanya azaba da wulaƙanci a kan waɗanda ba sa hankaltar umurninSa da haninSa –.",
+   "backSentences": [
+    "\"And it does not happen for any soul that it believes, save by the leave of Allah\" [10:100, translation of the meanings by Gummi] – and by His granting of success –; so do not exhaust yourself over that, for their affair is with Allah.",
+    "\"and (Allah) puts filth upon those who do not use reason\" [10:100, translation of the meanings by Gummi] – Allah puts punishment and disgrace on those who do not understand His command and His prohibition –."
+   ],
+   "backTranslation": "\"And it does not happen for any soul that it believes, save by the leave of Allah\" [10:100, translation of the meanings by Gummi] – and by His granting of success –; so do not exhaust yourself over that, for their affair is with Allah. \"and (Allah) puts filth upon those who do not use reason\" [10:100, translation of the meanings by Gummi] – Allah puts punishment and disgrace on those who do not understand His command and His prohibition –.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:100",
+     "sura": 10,
+     "aya": 100,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma ba ya kasancẽwa ga wani rai ya yi ĩmãni fãce da iznin Allah",
+     "ar": "وَمَا كَانَ لِنَفْسٍ أَن تُؤْمِنَ إِلَّا بِإِذْنِ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:100",
+     "sura": 10,
+     "aya": 100,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma (Allah) Yanã sanya ƙazanta a kan waɗan da bã su yin hankali",
+     "ar": "وَيَجْعَلُ الرِّجْسَ عَلَى الَّذِينَ لَا يَعْقِلُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:101",
+   "ar": "قل -أيها الرسول- لقومك: تفكروا واعتبروا بما في السموات والأرض من آيات الله البينات، ولكن الآيات والعبر والرسل المنذرة عباد الله عقابه، لا تنفع قومًا لا يؤمنون بشيء من ذلك؛ لإعراضهم وعنادهم.",
+   "sentences": [
+    "Ka ce – ya Manzo – ga mutanenka: “Ku dũbi abin da yake cikin sammai da ƙasa” [Sũrar Yũnus 10:101, ma'anar Alƙur'ãni ta Gummi] – ku yi tunani, ku yi izina da ãyoyin Allah bayyanannu da ke cikinsu –; amma ãyoyi da izina da Manzanni masu gargaɗin bayin Allah game da uƙubarSa, ba sa amfanar “mutãne waɗanda bã su yin ĩmãni” [Sũrar Yũnus 10:101, ma'anar Alƙur'ãni ta Gummi] da kome daga cikin haka;",
+    "saboda bijirewarsu da taurin kansu."
+   ],
+   "text": "Ka ce – ya Manzo – ga mutanenka: “Ku dũbi abin da yake cikin sammai da ƙasa” [Sũrar Yũnus 10:101, ma'anar Alƙur'ãni ta Gummi] – ku yi tunani, ku yi izina da ãyoyin Allah bayyanannu da ke cikinsu –; amma ãyoyi da izina da Manzanni masu gargaɗin bayin Allah game da uƙubarSa, ba sa amfanar “mutãne waɗanda bã su yin ĩmãni” [Sũrar Yũnus 10:101, ma'anar Alƙur'ãni ta Gummi] da kome daga cikin haka; saboda bijirewarsu da taurin kansu.",
+   "backSentences": [
+    "Say – O Messenger – to your people: \"Look at what is within the heavens and the earth\" [10:101, translation of the meanings by Gummi] – reflect and take a lesson from the clear signs of Allah within them –; but the signs, the lessons and the Messengers who warn the servants of Allah of His punishment do not benefit \"folk who are not believing\" [10:101, translation of the meanings by Gummi] in anything of that;",
+    "because of their turning away and their obstinacy."
+   ],
+   "backTranslation": "Say – O Messenger – to your people: \"Look at what is within the heavens and the earth\" [10:101, translation of the meanings by Gummi] – reflect and take a lesson from the clear signs of Allah within them –; but the signs, the lessons and the Messengers who warn the servants of Allah of His punishment do not benefit \"folk who are not believing\" [10:101, translation of the meanings by Gummi] in anything of that; because of their turning away and their obstinacy.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:101",
+     "sura": 10,
+     "aya": 101,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ku dũbi abin da yake cikin sammai da ƙasa",
+     "ar": "انظُرُوا مَاذَا فِي السَّمَاوَاتِ وَالْأَرْضِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "10:101",
+     "sura": 10,
+     "aya": 101,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "mutãne waɗanda bã su yin ĩmãni",
+     "ar": "قَوْمٍ لَّا يُؤْمِنُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:102",
+   "ar": "فهل ينتظر هؤلاء إلا يومًا يعاينون فيه عذاب الله مثل أيام أسلافهم المكذبين الذين مَضَوا قبلهم؟ قل لهم -أيها الرسول-: فانتظروا عقاب الله إني معكم من المنتظرين عقابكم.",
+   "sentences": [
+    "Shin waɗannan suna jiran wani abu ne fãce ranar da za su ga azabar Allah da idanunsu, kamar kwanakin magabatansu masu ƙaryatawa waɗanda suka shuɗe kafin su?",
+    "Ka ce musu – ya Manzo –: To, ku jira uƙubar Allah, “Lalle nĩ tãre da ku, inã daga mãsu jira” [Sũrar Yũnus 10:102, ma'anar Alƙur'ãni ta Gummi] – masu jiran uƙubarku –."
+   ],
+   "text": "Shin waɗannan suna jiran wani abu ne fãce ranar da za su ga azabar Allah da idanunsu, kamar kwanakin magabatansu masu ƙaryatawa waɗanda suka shuɗe kafin su? Ka ce musu – ya Manzo –: To, ku jira uƙubar Allah, “Lalle nĩ tãre da ku, inã daga mãsu jira” [Sũrar Yũnus 10:102, ma'anar Alƙur'ãni ta Gummi] – masu jiran uƙubarku –.",
+   "backSentences": [
+    "Are these waiting for anything but a day in which they see with their eyes the punishment of Allah, like the days of their predecessors, the deniers who passed away before them?",
+    "Say to them – O Messenger –: Then wait for the punishment of Allah; \"Surely I, along with you, am of those who wait\" [10:102, translation of the meanings by Gummi] – waiting for your punishment –."
+   ],
+   "backTranslation": "Are these waiting for anything but a day in which they see with their eyes the punishment of Allah, like the days of their predecessors, the deniers who passed away before them? Say to them – O Messenger –: Then wait for the punishment of Allah; \"Surely I, along with you, am of those who wait\" [10:102, translation of the meanings by Gummi] – waiting for your punishment –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:102",
+     "sura": 10,
+     "aya": 102,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle nĩ tãre da ku, inã daga mãsu jira",
+     "ar": "إِنِّي مَعَكُم مِّنَ الْمُنتَظِرِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:103",
+   "ar": "ثم ننجِّي رسلنا والذين آمنوا معهم، وكما نجينا أولئك ننجِّيك -أيها الرسول- ومن آمن بك تفضلا منَّا ورحمة.",
+   "sentences": [
+    "“Sa'an nan kuma Munã kuɓutar da manzanninMu da waɗanda suka yi ĩmãni” [Sũrar Yũnus 10:103, ma'anar Alƙur'ãni ta Gummi] tare da su; kuma kamar yadda Muka kuɓutar da waɗancan, haka nan Muke kuɓutar da kai – ya Manzo – da waɗanda suka yi ĩmãni da kai, a matsayin falala da rahama daga gare Mu."
+   ],
+   "text": "“Sa'an nan kuma Munã kuɓutar da manzanninMu da waɗanda suka yi ĩmãni” [Sũrar Yũnus 10:103, ma'anar Alƙur'ãni ta Gummi] tare da su; kuma kamar yadda Muka kuɓutar da waɗancan, haka nan Muke kuɓutar da kai – ya Manzo – da waɗanda suka yi ĩmãni da kai, a matsayin falala da rahama daga gare Mu.",
+   "backSentences": [
+    "\"After that We keep rescuing Our Messengers as well as those who believed\" [10:103, translation of the meanings by Gummi] along with them; and just as We rescued those, so We rescue you – O Messenger – and those who believed in you, as a bounty and mercy from Us."
+   ],
+   "backTranslation": "\"After that We keep rescuing Our Messengers as well as those who believed\" [10:103, translation of the meanings by Gummi] along with them; and just as We rescued those, so We rescue you – O Messenger – and those who believed in you, as a bounty and mercy from Us.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:103",
+     "sura": 10,
+     "aya": 103,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sa'an nan kuma Munã kuɓutar da manzanninMu da waɗanda suka yi ĩmãni",
+     "ar": "ثُمَّ نُنَجِّي رُسُلَنَا وَالَّذِينَ آمَنُوا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:11:1",
    "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
