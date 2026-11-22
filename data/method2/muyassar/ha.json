@@ -1395,6 +1395,375 @@
    "reviewer": null
   },
   {
+   "id": "quran:11:62",
+   "ar": "قالت ثمود لنبيِّهم صالح: لقد كنا نرجو أن تكون فينا سيدًا مطاعًا قبل هذا القول الذي قلته لنا، أتنهانا أن نعبد الآلهة التي كان يعبدها آباؤنا؟ وإننا لفي شكٍّ مريب مِن دعوتك لنا إلى عبادة الله وحده.",
+   "sentences": [
+    "Samũdãwa suka ce wa Annabinsu Sãlihu: Haƙĩƙa mun kasance muna fatan ka zama shugaba abin bi a cikinmu kafin wannan magana da ka faɗa mana; “Shin kana hana mu bauta wa abin da ubanninmu suke bauta wa?” [Sũrar Hũd 11:62, ma'anar Alƙur'ãni ta Gummi] – na alloli –.",
+    "“Kuma haƙĩƙa mũ, munã cikin shakka daga abin da kake kiran mu gare shi, mai sanya kõkanto” [Sũrar Hũd 11:62, ma'anar Alƙur'ãni ta Gummi] – wato kiran da kake yi mana zuwa ga bauta wa Allah shi kaɗai –."
+   ],
+   "text": "Samũdãwa suka ce wa Annabinsu Sãlihu: Haƙĩƙa mun kasance muna fatan ka zama shugaba abin bi a cikinmu kafin wannan magana da ka faɗa mana; “Shin kana hana mu bauta wa abin da ubanninmu suke bauta wa?” [Sũrar Hũd 11:62, ma'anar Alƙur'ãni ta Gummi] – na alloli –. “Kuma haƙĩƙa mũ, munã cikin shakka daga abin da kake kiran mu gare shi, mai sanya kõkanto” [Sũrar Hũd 11:62, ma'anar Alƙur'ãni ta Gummi] – wato kiran da kake yi mana zuwa ga bauta wa Allah shi kaɗai –.",
+   "backSentences": [
+    "Thamud said to their Prophet Salih: We had been hoping that you would be an obeyed leader among us before this word you have said to us; \"Do you forbid us worshipping what our fathers worship?\" [11:62, translation of the meanings by Gummi] – of gods –.",
+    "\"And truly we, we are in doubt about that to which you call us, one that brings misgiving\" [11:62, translation of the meanings by Gummi] – that is, your calling us to the worship of Allah alone –."
+   ],
+   "backTranslation": "Thamud said to their Prophet Salih: We had been hoping that you would be an obeyed leader among us before this word you have said to us; \"Do you forbid us worshipping what our fathers worship?\" [11:62, translation of the meanings by Gummi] – of gods –. \"And truly we, we are in doubt about that to which you call us, one that brings misgiving\" [11:62, translation of the meanings by Gummi] – that is, your calling us to the worship of Allah alone –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.thamud"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:62",
+     "sura": 11,
+     "aya": 62,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Shin kana hana mu bauta wa abin da ubanninmu suke bauta wa?",
+     "ar": "أَتَنْهَانَا أَن نَّعْبُدَ مَا يَعْبُدُ آبَاؤُنَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "11:62",
+     "sura": 11,
+     "aya": 62,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma haƙĩƙa mũ, munã cikin shakka daga abin da kake kiran mu gare shi, mai sanya kõkanto",
+     "ar": "وَإِنَّنَا لَفِي شَكٍّ مِّمَّا تَدْعُونَا إِلَيْهِ مُرِيبٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:63",
+   "ar": "قال صالح لقومه: يا قوم أخبروني إن كنت على برهان من الله وآتاني منه النبوة والحكمة، فمن الذي يدفع عني عقاب الله تعالى إن عصيته فلم أبلِّغ الرسالة وأنصحْ لكم؟ فما تزيدونني غير تضليل وإبعاد عن الخير.",
+   "sentences": [
+    "Sãlihu ya ce wa mutanensa: Ya mutanena, ku ba ni labari: idan na kasance a kan hujja daga Allah, kuma Ya ba ni annabci da hikima daga gare Shi, to wane ne zai kare mini azabar Allah Maɗaukaki idan na saɓa Masa, ban isar da saƙo ba, ban kuma yi muku nasiha ba?",
+    "Ba za ku ƙara mini kõme ba sai ɓatarwa da nisantarwa daga alheri."
+   ],
+   "text": "Sãlihu ya ce wa mutanensa: Ya mutanena, ku ba ni labari: idan na kasance a kan hujja daga Allah, kuma Ya ba ni annabci da hikima daga gare Shi, to wane ne zai kare mini azabar Allah Maɗaukaki idan na saɓa Masa, ban isar da saƙo ba, ban kuma yi muku nasiha ba? Ba za ku ƙara mini kõme ba sai ɓatarwa da nisantarwa daga alheri.",
+   "backSentences": [
+    "Salih said to his people: O my people, tell me: if I am upon a proof from Allah, and He has given me prophethood and wisdom from Himself, then who will ward off from me the punishment of Allah the Exalted if I disobey Him, and do not convey the message and give you sincere counsel?",
+    "You would add nothing to me but leading astray and keeping far from good."
+   ],
+   "backTranslation": "Salih said to his people: O my people, tell me: if I am upon a proof from Allah, and He has given me prophethood and wisdom from Himself, then who will ward off from me the punishment of Allah the Exalted if I disobey Him, and do not convey the message and give you sincere counsel? You would add nothing to me but leading astray and keeping far from good.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:64",
+   "ar": "ويا قوم هذه ناقة الله جعلها لكم حجة وعلامة تدلُّ على صدقي فيما أدعوكم إليه، فاتركوها تأكل في أرض الله فليس عليكم رزقها، ولا تمسُّوها بعَقْر، فإنكم إن فعلتم ذلك يأخذكم من الله عذاب قريب من عَقْرها.",
+   "sentences": [
+    "“Kuma ya mutãnena! wannan rãƙumar Allah ce, tanã ãyã a gare ku” [Sũrar Hũd 11:64, ma'anar Alƙur'ãni ta Gummi] – Ya sanya ta hujja da alama a gare ku, mai nuna gaskiyata a cikin abin da nake kiran ku zuwa gare shi –; to ku ƙyale ta tana kiwo a ƙasar Allah, ciyar da ita ba nauyinku ba ne, kuma kada ku taɓa ta da soke ta; domin idan kun yi haka, azaba daga Allah, makusanciya ga soke ta, za ta kama ku."
+   ],
+   "text": "“Kuma ya mutãnena! wannan rãƙumar Allah ce, tanã ãyã a gare ku” [Sũrar Hũd 11:64, ma'anar Alƙur'ãni ta Gummi] – Ya sanya ta hujja da alama a gare ku, mai nuna gaskiyata a cikin abin da nake kiran ku zuwa gare shi –; to ku ƙyale ta tana kiwo a ƙasar Allah, ciyar da ita ba nauyinku ba ne, kuma kada ku taɓa ta da soke ta; domin idan kun yi haka, azaba daga Allah, makusanciya ga soke ta, za ta kama ku.",
+   "backSentences": [
+    "\"And my people, here is Allah's she-camel, it being a sign for you\" [11:64, translation of the meanings by Gummi] – He has made it a proof and a mark for you, showing my truthfulness in what I call you to –; so leave her grazing in Allah's land, feeding her is not your burden, and do not touch her by hamstringing her; for if you do that, a punishment from Allah, near to her hamstringing, will seize you."
+   ],
+   "backTranslation": "\"And my people, here is Allah's she-camel, it being a sign for you\" [11:64, translation of the meanings by Gummi] – He has made it a proof and a mark for you, showing my truthfulness in what I call you to –; so leave her grazing in Allah's land, feeding her is not your burden, and do not touch her by hamstringing her; for if you do that, a punishment from Allah, near to her hamstringing, will seize you.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:64",
+     "sura": 11,
+     "aya": 64,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma ya mutãnena! wannan rãƙumar Allah ce, tanã ãyã a gare ku",
+     "ar": "وَيَا قَوْمِ هَٰذِهِ نَاقَةُ اللَّهِ لَكُمْ آيَةً",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:65",
+   "ar": "فكذَّبوه ونحروا الناقة، فقال لهم صالح: استمتعوا بحياتكم في بلدكم ثلاثة أيام، فإن العذاب نازل بكم بعدها، وذلك وَعْدٌ من الله غير مكذوب، لا بد من وقوعه.",
+   "sentences": [
+    "Sai suka ƙaryata shi, suka soke rãƙumar, sai Sãlihu ya ce musu: Ku ji daɗin rayuwarku a garinku kwana uku, domin azaba mai sauka ce a kanku bayansu; kuma wannan alkawari ne daga Allah wanda ba na ƙarya ba, dole ne ya auku."
+   ],
+   "text": "Sai suka ƙaryata shi, suka soke rãƙumar, sai Sãlihu ya ce musu: Ku ji daɗin rayuwarku a garinku kwana uku, domin azaba mai sauka ce a kanku bayansu; kuma wannan alkawari ne daga Allah wanda ba na ƙarya ba, dole ne ya auku.",
+   "backSentences": [
+    "So they denied him and slaughtered the she-camel, and Salih said to them: Enjoy your lives in your town for three days, for the punishment is coming down upon you after them; and that is a promise from Allah that is not false, it must come to pass."
+   ],
+   "backTranslation": "So they denied him and slaughtered the she-camel, and Salih said to them: Enjoy your lives in your town for three days, for the punishment is coming down upon you after them; and that is a promise from Allah that is not false, it must come to pass.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:66",
+   "ar": "فلما جاء أمرنا بهلاك ثمود نجينا صالحًا والذين آمنوا معه من الهلاك برحمة منا، ونجيناهم من هوان ذلك اليوم وذلَّته. إن ربك -أيها الرسول- هو القوي العزيز، ومِن قوته وعزته أن أهلك الأمم الطاغية، ونجَّى الرسل وأتباعهم.",
+   "sentences": [
+    "Sa'an nan a lokacin da umurninMu na halaka Samũdãwa ya zo, Muka tseratar da Sãlihu da waɗanda suka yi ĩmãni tare da shi daga halaka, saboda rahama daga gare Mu, kuma Muka tseratar da su daga wulaƙanci da ƙasƙancin wannan rana.",
+    "Lalle Ubangijinka – ya Manzo – Shi ne Mai ƙarfi, Mai rinjaye; kuma daga ƙarfinSa da buwayarSa ne Ya halaka al'ummomi masu ɗagawa, Ya kuma tseratar da Manzanni da mabiyansu."
+   ],
+   "text": "Sa'an nan a lokacin da umurninMu na halaka Samũdãwa ya zo, Muka tseratar da Sãlihu da waɗanda suka yi ĩmãni tare da shi daga halaka, saboda rahama daga gare Mu, kuma Muka tseratar da su daga wulaƙanci da ƙasƙancin wannan rana. Lalle Ubangijinka – ya Manzo – Shi ne Mai ƙarfi, Mai rinjaye; kuma daga ƙarfinSa da buwayarSa ne Ya halaka al'ummomi masu ɗagawa, Ya kuma tseratar da Manzanni da mabiyansu.",
+   "backSentences": [
+    "Then when Our command of destroying Thamud came, We saved Salih and those who believed with him from destruction, by mercy from Us, and We saved them from the disgrace and humiliation of that day.",
+    "Indeed your Lord – O Messenger – is the Strong, the Mighty; and of His strength and His might is that He destroyed the tyrannical nations, and saved the Messengers and their followers."
+   ],
+   "backTranslation": "Then when Our command of destroying Thamud came, We saved Salih and those who believed with him from destruction, by mercy from Us, and We saved them from the disgrace and humiliation of that day. Indeed your Lord – O Messenger – is the Strong, the Mighty; and of His strength and His might is that He destroyed the tyrannical nations, and saved the Messengers and their followers.",
+   "glossaryTerms": [
+    "m.rabb",
+    "m.rasul",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:67",
+   "ar": "وأخذت الصيحة القوية ثمود الظالمين، فأصبحوا في ديارهم موتى هامدين ساقطين على وجوههم لا حِرَاك لهم.",
+   "sentences": [
+    "Kuma tsawa mai ƙarfi ta kama Samũdãwa azzalumai, sai suka wayi gari a cikin gidajensu matattu, shiru, faɗaɗɗu a kan fuskokinsu, ba motsi a tare da su."
+   ],
+   "text": "Kuma tsawa mai ƙarfi ta kama Samũdãwa azzalumai, sai suka wayi gari a cikin gidajensu matattu, shiru, faɗaɗɗu a kan fuskokinsu, ba motsi a tare da su.",
+   "backSentences": [
+    "And the mighty shout seized wrongdoing Thamud, and they became in their homes dead, still, fallen on their faces, with no movement in them."
+   ],
+   "backTranslation": "And the mighty shout seized wrongdoing Thamud, and they became in their homes dead, still, fallen on their faces, with no movement in them.",
+   "glossaryTerms": [
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:68",
+   "ar": "كأنهم في سرعة زوالهم وفنائهم لم يعيشوا فيها. ألا إن ثمود جحدوا بآيات ربهم وحججه. ألا بُعْدًا لثمود وطردًا لهم من رحمة الله، فما أشقاهم وأذلَّهم!!",
+   "sentences": [
+    "Kamar ba su taɓa rayuwa a cikinta ba, saboda saurin gushewarsu da ƙarewarsu.",
+    "Ku saurara, lalle Samũdãwa sun yi musun ayoyin Ubangijinsu da hujjojinSa.",
+    "Ku saurara, halaka da nisa ga Samũdãwa, da korarsu daga rahamar Allah; wane irin tsiya da ƙasƙanci ne nasu."
+   ],
+   "text": "Kamar ba su taɓa rayuwa a cikinta ba, saboda saurin gushewarsu da ƙarewarsu. Ku saurara, lalle Samũdãwa sun yi musun ayoyin Ubangijinsu da hujjojinSa. Ku saurara, halaka da nisa ga Samũdãwa, da korarsu daga rahamar Allah; wane irin tsiya da ƙasƙanci ne nasu.",
+   "backSentences": [
+    "As if they had never lived in it, because of how fast they vanished and perished.",
+    "Listen, indeed Thamud denied the signs of their Lord and His proofs.",
+    "Listen, destruction and distance be for Thamud, and their driving away from the mercy of Allah; what misery and humiliation is theirs."
+   ],
+   "backTranslation": "As if they had never lived in it, because of how fast they vanished and perished. Listen, indeed Thamud denied the signs of their Lord and His proofs. Listen, destruction and distance be for Thamud, and their driving away from the mercy of Allah; what misery and humiliation is theirs.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:69",
+   "ar": "ولقد جاءت الملائكة إبراهيم يبشرونه هو وزوجته بإسحاق، ويعقوبَ بعده، فقالوا: سلامًا، قال ردًّا على تحيتهم: سلام، فذهب سريعًا وجاءهم بعجل سمين مشويٍّ ليأكلوا منه.",
+   "sentences": [
+    "Kuma haƙĩƙa mala'iku sun zo wa Ibrãhĩm suna yi masa bushara, shi da matarsa, da Is'hãƙa, da Ya'aƙubu a bayansa, suka ce: Aminci, ya ce, yana mayar da gaisuwarsu: Aminci; sai ya tafi da sauri ya zo musu da ɗan maraƙi mai ƙiba gasasshe don su ci daga gare shi."
+   ],
+   "text": "Kuma haƙĩƙa mala'iku sun zo wa Ibrãhĩm suna yi masa bushara, shi da matarsa, da Is'hãƙa, da Ya'aƙubu a bayansa, suka ce: Aminci, ya ce, yana mayar da gaisuwarsu: Aminci; sai ya tafi da sauri ya zo musu da ɗan maraƙi mai ƙiba gasasshe don su ci daga gare shi.",
+   "backSentences": [
+    "And indeed the angels came to Ibrahim giving him glad tidings, him and his wife, of Ishaq, and of Ya'qub after him, and they said: Peace; he said, returning their greeting: Peace; and he went quickly and brought them a fat roasted calf for them to eat from."
+   ],
+   "backTranslation": "And indeed the angels came to Ibrahim giving him glad tidings, him and his wife, of Ishaq, and of Ya'qub after him, and they said: Peace; he said, returning their greeting: Peace; and he went quickly and brought them a fat roasted calf for them to eat from.",
+   "glossaryTerms": [
+    "m.ibrahim",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:70",
+   "ar": "فلما رأى إبراهيم أيديهم لا تَصِل إلى العجل الذي أتاهم به ولا يأكلون منه، أنكر ذلك منهم، وأحس في نفسه خيفة وأضمرها، قالت الملائكة -لما رأت ما بإبراهيم من الخوف-: لا تَخَفْ إنا ملائكة ربك أُرسلنا إلى قوم لوط لإهلاكهم.",
+   "sentences": [
+    "Sa'an nan a lokacin da Ibrãhĩm ya ga hannayensu ba sa kaiwa ga ɗan maraƙin da ya kawo musu, ba sa ci daga gare shi, sai ya ƙi wannan daga gare su, “kuma ya ji tsõronsu. Suka ce, \"Kada kaji tsõro lalle ne mũ, an aiko mu ne zuwa ga mutãnen Lũɗu\"” [Sũrar Hũd 11:70, ma'anar Alƙur'ãni ta Gummi] – ya ɓoye tsoron a cikin ransa; mala'iku ne suka faɗi haka lokacin da suka ga tsoron da ke tare da Ibrãhĩm: mu mala'ikun Ubangijinka ne, an aiko mu domin mu halaka su –."
+   ],
+   "text": "Sa'an nan a lokacin da Ibrãhĩm ya ga hannayensu ba sa kaiwa ga ɗan maraƙin da ya kawo musu, ba sa ci daga gare shi, sai ya ƙi wannan daga gare su, “kuma ya ji tsõronsu. Suka ce, \"Kada kaji tsõro lalle ne mũ, an aiko mu ne zuwa ga mutãnen Lũɗu\"” [Sũrar Hũd 11:70, ma'anar Alƙur'ãni ta Gummi] – ya ɓoye tsoron a cikin ransa; mala'iku ne suka faɗi haka lokacin da suka ga tsoron da ke tare da Ibrãhĩm: mu mala'ikun Ubangijinka ne, an aiko mu domin mu halaka su –.",
+   "backSentences": [
+    "Then when Ibrahim saw their hands not reaching the calf he had brought them, and they did not eat from it, he found that strange in them, \"and he felt fear of them. They said, 'Do not be afraid; indeed we, it is to Lut's people that we were sent'\" [11:70, translation of the meanings by Gummi] – he hid the fear in himself; it was the angels who said that when they saw the fear that was in Ibrahim: we are the angels of your Lord, sent to destroy them –."
+   ],
+   "backTranslation": "Then when Ibrahim saw their hands not reaching the calf he had brought them, and they did not eat from it, he found that strange in them, \"and he felt fear of them. They said, 'Do not be afraid; indeed we, it is to Lut's people that we were sent'\" [11:70, translation of the meanings by Gummi] – he hid the fear in himself; it was the angels who said that when they saw the fear that was in Ibrahim: we are the angels of your Lord, sent to destroy them –.",
+   "glossaryTerms": [
+    "m.ibrahim",
+    "m.malaikah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:70",
+     "sura": 11,
+     "aya": 70,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma ya ji tsõronsu. Suka ce, \"Kada kaji tsõro lalle ne mũ, an aiko mu ne zuwa ga mutãnen Lũɗu\"",
+     "ar": "وَأَوْجَسَ مِنْهُمْ خِيفَةً ۚ قَالُوا لَا تَخَفْ إِنَّا أُرْسِلْنَا إِلَىٰ قَوْمِ لُوطٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:72",
+   "ar": "قالت سارة لما بُشِّرت بإسحاق متعجبة: يا ويلتا كيف يكون لي ولد وأنا عجوز، وهذا زوجي في حال الشيخوخة والكبر؟ إن إنجاب الولد مِن مثلي ومثل زوجي مع كبر السن لَشيء عجيب.",
+   "sentences": [
+    "Sãratu ta ce, lokacin da aka yi mata bushara da Is'hãƙa, tana mamaki: Kaitona, yaya zan sami ɗa alhali ni tsohuwa ce, kuma ga mijina a halin tsufa da girma?",
+    "Lalle haihuwar ɗa daga irina da irin mijina tare da girman shekaru, abin mamaki ne ƙwarai."
+   ],
+   "text": "Sãratu ta ce, lokacin da aka yi mata bushara da Is'hãƙa, tana mamaki: Kaitona, yaya zan sami ɗa alhali ni tsohuwa ce, kuma ga mijina a halin tsufa da girma? Lalle haihuwar ɗa daga irina da irin mijina tare da girman shekaru, abin mamaki ne ƙwarai.",
+   "backSentences": [
+    "Sarah said, when she was given the glad tidings of Ishaq, in wonder: Woe is me, how shall I have a child when I am an old woman, and here is my husband in a state of old age and great years?",
+    "Indeed the bearing of a child by one like me and one like my husband, with great age, is a thing of great wonder."
+   ],
+   "backTranslation": "Sarah said, when she was given the glad tidings of Ishaq, in wonder: Woe is me, how shall I have a child when I am an old woman, and here is my husband in a state of old age and great years? Indeed the bearing of a child by one like me and one like my husband, with great age, is a thing of great wonder.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:73",
+   "ar": "قالت الرسل لها: أتعجبين من أمر الله وقضائه؟ رحمة الله وبركاته عليكم معشر أهل بيت النبوة. إنه سبحانه وتعالى حميد الصفات والأفعال، ذو مَجْد وعظمة فيها.",
+   "sentences": [
+    "Manzannin suka ce mata: “Shin kinã mãmaki ne daga al'amarin Allah?” [Sũrar Hũd 11:73, ma'anar Alƙur'ãni ta Gummi] – da hukuncinSa –.",
+    "“Rahamar Allah da albarkarSa su tabbata a kanku, ya mutãnen babban gida!” [Sũrar Hũd 11:73, ma'anar Alƙur'ãni ta Gummi] – ku mutanen gidan annabci –.",
+    "Lalle Shi – Mai tsarki, Maɗaukaki – abin yabo ne a siffofinSa da ayyukanSa, Ma'abucin ɗaukaka da girma a cikinsu."
+   ],
+   "text": "Manzannin suka ce mata: “Shin kinã mãmaki ne daga al'amarin Allah?” [Sũrar Hũd 11:73, ma'anar Alƙur'ãni ta Gummi] – da hukuncinSa –. “Rahamar Allah da albarkarSa su tabbata a kanku, ya mutãnen babban gida!” [Sũrar Hũd 11:73, ma'anar Alƙur'ãni ta Gummi] – ku mutanen gidan annabci –. Lalle Shi – Mai tsarki, Maɗaukaki – abin yabo ne a siffofinSa da ayyukanSa, Ma'abucin ɗaukaka da girma a cikinsu.",
+   "backSentences": [
+    "The messengers said to her: \"Do you marvel at Allah's affair?\" [11:73, translation of the meanings by Gummi] – and His decree –.",
+    "\"Allah's mercy and His blessing be upon you, O people of the great house\" [11:73, translation of the meanings by Gummi] – you people of the house of prophethood –.",
+    "Indeed He – Holy, Exalted – is praiseworthy in His attributes and His actions, Possessor of glory and greatness in them."
+   ],
+   "backTranslation": "The messengers said to her: \"Do you marvel at Allah's affair?\" [11:73, translation of the meanings by Gummi] – and His decree –. \"Allah's mercy and His blessing be upon you, O people of the great house\" [11:73, translation of the meanings by Gummi] – you people of the house of prophethood –. Indeed He – Holy, Exalted – is praiseworthy in His attributes and His actions, Possessor of glory and greatness in them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.subhanahu"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:73",
+     "sura": 11,
+     "aya": 73,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Shin kinã mãmaki ne daga al'amarin Allah?",
+     "ar": "أَتَعْجَبِينَ مِنْ أَمْرِ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "11:73",
+     "sura": 11,
+     "aya": 73,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Rahamar Allah da albarkarSa su tabbata a kanku, ya mutãnen babban gida!",
+     "ar": "رَحْمَتُ اللَّهِ وَبَرَكَاتُهُ عَلَيْكُمْ أَهْلَ الْبَيْتِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:74",
+   "ar": "فلما ذهب عن إبراهيم الخوف الذي انتابه لعدم أكل الضيوف الطعام، وجاءته البشرى بإسحاق ويعقوب، ظلَّ يجادل رسلنا فيما أرسلناهم به من عقاب قوم لوط وإهلاكهم.",
+   "sentences": [
+    "Sa'an nan a lokacin da tsoron da ya kama Ibrãhĩm saboda baƙi ba su ci abinci ba ya tafi daga gare shi, kuma bushara da Is'hãƙa da Ya'aƙubu ta zo masa, sai ya ci gaba da jayayya da ManzanninMu game da abin da Muka aiko su da shi na azabtar da mutanen Lũɗu da halaka su."
+   ],
+   "text": "Sa'an nan a lokacin da tsoron da ya kama Ibrãhĩm saboda baƙi ba su ci abinci ba ya tafi daga gare shi, kuma bushara da Is'hãƙa da Ya'aƙubu ta zo masa, sai ya ci gaba da jayayya da ManzanninMu game da abin da Muka aiko su da shi na azabtar da mutanen Lũɗu da halaka su.",
+   "backSentences": [
+    "Then when the fear that had come over Ibrahim because the guests did not eat the food left him, and the glad tidings of Ishaq and Ya'qub came to him, he kept on disputing with Our messengers about what We had sent them with of punishing the people of Lut and destroying them."
+   ],
+   "backTranslation": "Then when the fear that had come over Ibrahim because the guests did not eat the food left him, and the glad tidings of Ishaq and Ya'qub came to him, he kept on disputing with Our messengers about what We had sent them with of punishing the people of Lut and destroying them.",
+   "glossaryTerms": [
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:75",
+   "ar": "إن إبراهيم كثير الحلم لا يحب المعاجلة بالعقاب، كثير التضرع إلى الله والدعاء له، تائب يرجع إلى الله في أموره كلها.",
+   "sentences": [
+    "Lalle Ibrãhĩm mai yawan haƙuri ne, ba ya son gaggauta azaba, mai yawan ƙanƙan da kai ne ga Allah da roƙonSa, mai tuba ne wanda yake komawa ga Allah a cikin dukkan al'amuransa."
+   ],
+   "text": "Lalle Ibrãhĩm mai yawan haƙuri ne, ba ya son gaggauta azaba, mai yawan ƙanƙan da kai ne ga Allah da roƙonSa, mai tuba ne wanda yake komawa ga Allah a cikin dukkan al'amuransa.",
+   "backSentences": [
+    "Indeed Ibrahim was much forbearing, not liking to hasten punishment, much humbling himself before Allah and supplicating Him, repentant, returning to Allah in all his affairs."
+   ],
+   "backTranslation": "Indeed Ibrahim was much forbearing, not liking to hasten punishment, much humbling himself before Allah and supplicating Him, repentant, returning to Allah in all his affairs.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:76",
+   "ar": "قالت رسل الله: يا إبراهيم أعرض عن هذا الجدال في أمر قوم لوط والتماس الرحمة لهم؛ فإنه قد حق عليهم العذاب، وجاء أمر ربك الذي قدَّره عليهم بهلاكهم، وإنهم نازل بهم عذاب من الله غير مصروف عنهم ولا مدفوع.",
+   "sentences": [
+    "Manzannin Allah suka ce: Ya Ibrãhĩm, ka bar wannan jayayya game da al'amarin mutanen Lũɗu da neman musu rahama;",
+    "domin azaba ta wajaba a kansu, kuma umurnin Ubangijinka wanda Ya ƙaddara musu na halakarsu ya zo, kuma lalle su, azaba daga Allah mai sauka ce a kansu, wadda ba za a kawar da ita daga gare su ba, ba kuma za a ture ta ba."
+   ],
+   "text": "Manzannin Allah suka ce: Ya Ibrãhĩm, ka bar wannan jayayya game da al'amarin mutanen Lũɗu da neman musu rahama; domin azaba ta wajaba a kansu, kuma umurnin Ubangijinka wanda Ya ƙaddara musu na halakarsu ya zo, kuma lalle su, azaba daga Allah mai sauka ce a kansu, wadda ba za a kawar da ita daga gare su ba, ba kuma za a ture ta ba.",
+   "backSentences": [
+    "The messengers of Allah said: O Ibrahim, leave this disputing about the matter of the people of Lut and seeking mercy for them;",
+    "for the punishment has become due upon them, and the command of your Lord which He decreed for them, of their destruction, has come, and as for them, a punishment from Allah is coming down upon them which will not be turned away from them nor pushed back."
+   ],
+   "backTranslation": "The messengers of Allah said: O Ibrahim, leave this disputing about the matter of the people of Lut and seeking mercy for them; for the punishment has become due upon them, and the command of your Lord which He decreed for them, of their destruction, has come, and as for them, a punishment from Allah is coming down upon them which will not be turned away from them nor pushed back.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:12:1",
    "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
