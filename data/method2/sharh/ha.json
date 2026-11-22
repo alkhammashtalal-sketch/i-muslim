@@ -7220,6 +7220,203 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "3876:sharh",
+   "hadith": "3876",
+   "field": "sharh",
+   "ar": "معنى هذا الحديث: أنك إذا أردت أن تعرف حقيقة الدنيا بالنسبة للآخرة، فضع إصبعك في البحر، ثم ارفعها، ثم انظر بماذا ترجع؟!\nلا ترجع بشيء، مقارنة بالبحر، وهذا معنى الدنيا بالنسبة إلى الآخرة في قصر مدتها وفناء لذاتها ودوام الآخرة ودوام لذاتها ونعيمها إلا كنسبة الماء الذي يعلق بالأصبع إلى باقي البحر.\nوقال تعالى: (فما متاع الحياة الدنيا في الآخرة إلا قليل).\nفجميع ما أوتيه الخلق من نعيم الدنيا وملاذها، يتمتع بها العبد وقتاً قصيراً، محشواً بالمنغصات، ممزوجاً بالمكدرات، ويتزين به الإنسان زماناً يسيرا للفخر والرياء، ثم يزول ذلك سريعا، ويعقب الحسرة والندامة: (وما أوتيتم من شيء فمتاع الحياة الدنيا وزينتها وما عند الله خير وأبقى أفلا تعقلون).\nفما عند الله من النعيم المقيم، والعيش الهني، والقصور والسرور خير وأبقى في صفته وكميته، وهو دائم أبدًا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3876",
+   "sentences": [
+    "Ma'anar wannan hadisi: idan kana so ka san haƙiƙanin duniya idan aka kwatanta ta da Lahira, to ka sa yatsanka a cikin teku, sannan ka ɗago shi, sannan ka duba da me zai dawo?",
+    "Ba zai dawo da komai ba idan aka kwatanta da teku; wannan shi ne ma'anar duniya idan aka kwatanta ta da Lahira, a gajartar lokacinta da ƙarewar jin daɗinta, da dawwamar Lahira da dawwamar jin daɗinta da ni'imarta, ba komai ba ne face kamar gwargwadon ruwan da ke manne wa yatsa idan aka kwatanta da sauran teku.",
+    "Kuma Maɗaukakin sarki Ya ce: «فما متاع الحياة الدنيا في الآخرة إلا قليل» [9:38].",
+    "Dukkan abin da aka bai wa halitta na ni'imar duniya da abubuwan jin daɗinta, bawa yana jin daɗinsu na ɗan lokaci kaɗan, cike da abubuwan ɓacin rai, gauraye da abubuwan da ke ɓata zuciya, mutum kuma yana ado da su na ɗan zamani kaɗan don alfahari da riya, sannan hakan ya gushe da sauri, ya bar baƙin ciki da nadama: \"Kuma abin da aka bã su daga kõme, to, jin dãɗin rayuwar dũniya ne da ƙawarta. Kuma abin da ke wurin Allah, shĩ ne mafi alhẽri, knma mafi wanzuwa. Shin bã ku hankalta?\" [28:60].",
+    "Abin da ke wurin Allah na ni'ima madawwamiya, da rayuwa mai daɗi, da manyan gidaje da farin ciki, shi ne mafi alheri kuma mafi wanzuwa a siffarsa da yawansa, kuma yana dawwama har abada."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "Ma'anar wannan hadisi: idan kana so ka san haƙiƙanin duniya idan aka kwatanta ta da Lahira, to ka sa yatsanka a cikin teku, sannan ka ɗago shi, sannan ka duba da me zai dawo?\n\nBa zai dawo da komai ba idan aka kwatanta da teku; wannan shi ne ma'anar duniya idan aka kwatanta ta da Lahira, a gajartar lokacinta da ƙarewar jin daɗinta, da dawwamar Lahira da dawwamar jin daɗinta da ni'imarta, ba komai ba ne face kamar gwargwadon ruwan da ke manne wa yatsa idan aka kwatanta da sauran teku.\n\nKuma Maɗaukakin sarki Ya ce: «فما متاع الحياة الدنيا في الآخرة إلا قليل» [9:38].\n\nDukkan abin da aka bai wa halitta na ni'imar duniya da abubuwan jin daɗinta, bawa yana jin daɗinsu na ɗan lokaci kaɗan, cike da abubuwan ɓacin rai, gauraye da abubuwan da ke ɓata zuciya, mutum kuma yana ado da su na ɗan zamani kaɗan don alfahari da riya, sannan hakan ya gushe da sauri, ya bar baƙin ciki da nadama: \"Kuma abin da aka bã su daga kõme, to, jin dãɗin rayuwar dũniya ne da ƙawarta. Kuma abin da ke wurin Allah, shĩ ne mafi alhẽri, knma mafi wanzuwa. Shin bã ku hankalta?\" [28:60].\n\nAbin da ke wurin Allah na ni'ima madawwamiya, da rayuwa mai daɗi, da manyan gidaje da farin ciki, shi ne mafi alheri kuma mafi wanzuwa a siffarsa da yawansa, kuma yana dawwama har abada.",
+   "backSentences": [
+    "The meaning of this hadith: if you want to know the reality of this world compared with the Hereafter, put your finger in the sea, then lift it, then look at what it comes back with?",
+    "It comes back with nothing compared with the sea; this is the meaning of this world compared with the Hereafter, in the shortness of its time and the passing of its pleasure, and the permanence of the Hereafter and the permanence of its pleasure and bliss: it is nothing but like the proportion of the water that clings to the finger compared with the rest of the sea.",
+    "And the Exalted said: «فما متاع الحياة الدنيا في الآخرة إلا قليل» [9:38].",
+    "All that the creatures have been given of the bliss of this world and its pleasures, the servant enjoys them a short time, stuffed with vexations, mixed with troubles, and man adorns himself with it for a little time for boasting and showing off, then that passes away quickly and leaves behind regret and remorse: \"Kuma abin da aka bã su daga kõme, to, jin dãɗin rayuwar dũniya ne da ƙawarta. Kuma abin da ke wurin Allah, shĩ ne mafi alhẽri, knma mafi wanzuwa. Shin bã ku hankalta?\" [28:60].",
+    "What is with Allah of lasting bliss, pleasant life, palaces and joy is better and more lasting in its quality and its quantity, and it lasts for ever."
+   ],
+   "backTranslation": "The meaning of this hadith: if you want to know the reality of this world compared with the Hereafter, put your finger in the sea, then lift it, then look at what it comes back with? It comes back with nothing compared with the sea; this is the meaning of this world compared with the Hereafter, in the shortness of its time and the passing of its pleasure, and the permanence of the Hereafter and the permanence of its pleasure and bliss: it is nothing but like the proportion of the water that clings to the finger compared with the rest of the sea. And the Exalted said: «فما متاع الحياة الدنيا في الآخرة إلا قليل» [9:38]. All that the creatures have been given of the bliss of this world and its pleasures, the servant enjoys them a short time, stuffed with vexations, mixed with troubles, and man adorns himself with it for a little time for boasting and showing off, then that passes away quickly and leaves behind regret and remorse: \"Kuma abin da aka bã su daga kõme, to, jin dãɗin rayuwar dũniya ne da ƙawarta. Kuma abin da ke wurin Allah, shĩ ne mafi alhẽri, knma mafi wanzuwa. Shin bã ku hankalta?\" [28:60]. What is with Allah of lasting bliss, pleasant life, palaces and joy is better and more lasting in its quality and its quantity, and it lasts for ever.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "فما متاع الحياة الدنيا في الآخرة إلا قليل"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "وما أوتيتم من شيء فمتاع الحياة الدنيا وزينتها وما عند الله خير وأبقى أفلا تعقلون",
+     "sura": 28,
+     "aya": 60,
+     "whole": true,
+     "sourceKey": "hausa_gummi",
+     "text": "Kuma abin da aka bã su daga kõme, to, jin dãɗin rayuwar dũniya ne da ƙawarta. Kuma abin da ke wurin Allah, shĩ ne mafi alhẽri, knma mafi wanzuwa. Shin bã ku hankalta?"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3876:benefits",
+   "hadith": "3876",
+   "field": "benefits",
+   "ar": [
+    "بيان حقيقة الدنيا أمام نعيم الآخرة، وأن نسبة نعيم الدنيا وزمانها إلى نعيم الآخرة ليس إلا مثل نسبة الماء اللاصق بإصبع أحدكم إذا غمسها في البحر.",
+    "الدنيا لا تخدع عاقلاً وإنما تغر من كان جاهلاً، فمتاعها في الآخرة قليل.",
+    "حسن تعليم النبي -صلى الله عليه وسلم- أصحابه وذلك بضرب الأمثال المقربة للمقصود."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3876",
+   "sentences": [
+    "Bayanin haƙiƙanin duniya a gaban ni'imar Lahira, kuma gwargwadon ni'imar duniya da lokacinta idan aka kwatanta da ni'imar Lahira ba komai ba ne face kamar gwargwadon ruwan da ke manne wa yatsan ɗayanku idan ya tsoma shi a cikin teku.",
+    "Duniya ba ta yaudarar mai hankali, kawai tana ruɗar wanda ya kasance jahili ne, domin jin daɗinta a Lahira kaɗan ne.",
+    "Kyawun koyarwar Annabi tsira da amincin Allah su tabbata agare shi ga Sahabbansa, ta hanyar buga misalai masu kusantar da manufa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Bayanin haƙiƙanin duniya a gaban ni'imar Lahira, kuma gwargwadon ni'imar duniya da lokacinta idan aka kwatanta da ni'imar Lahira ba komai ba ne face kamar gwargwadon ruwan da ke manne wa yatsan ɗayanku idan ya tsoma shi a cikin teku.",
+    "Duniya ba ta yaudarar mai hankali, kawai tana ruɗar wanda ya kasance jahili ne, domin jin daɗinta a Lahira kaɗan ne.",
+    "Kyawun koyarwar Annabi tsira da amincin Allah su tabbata agare shi ga Sahabbansa, ta hanyar buga misalai masu kusantar da manufa."
+   ],
+   "backSentences": [
+    "Explaining the reality of this world before the bliss of the Hereafter, and that the proportion of the bliss of this world and its time to the bliss of the Hereafter is nothing but like the proportion of the water that clings to the finger of one of you when he dips it into the sea.",
+    "This world does not deceive the intelligent; it only deludes the one who is ignorant, for its enjoyment in the Hereafter is little.",
+    "The excellence of the Prophet's teaching, peace and blessings of Allah be upon him, to his Companions, by striking parables that bring the aim near."
+   ],
+   "backTranslation": "Explaining the reality of this world before the bliss of the Hereafter, and that the proportion of the bliss of this world and its time to the bliss of the Hereafter is nothing but like the proportion of the water that clings to the finger of one of you when he dips it into the sea. This world does not deceive the intelligent; it only deludes the one who is ignorant, for its enjoyment in the Hereafter is little. The excellence of the Prophet's teaching, peace and blessings of Allah be upon him, to his Companions, by striking parables that bring the aim near.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3880:benefits",
+   "hadith": "3880",
+   "field": "benefits",
+   "ar": [
+    "الحث على عدم الاستهانة بالفقراء والمستورين، فرب أشعث أغبر خير من مِلء الأرض من الأثرياء وأصحاب المظاهر.",
+    "التفاضل بين الناس بالتقوى، قال -تعالى-: (إن أكرمكم عند الله أتقاكم).",
+    "الترغيب في إنكاح الصالحين والصالحات، ولو كانوا فقراء؛ لأنهم الأكفاء في الدين.",
+    "إن السيادة لمجرد حيازة الدنيا لا أثر له في المجتمع الإسلامي، ومن فاته حظه من الدنيا أمكنه الاستعاضة عنه بالأعمال الصالحة والتقوى.",
+    "جواز استفتاح العالم جلسته بسؤال تلاميذه.",
+    "الله لا ينظر إلى صور الناس وأموالهم وأحسابهم وأنسابهم.",
+    "الترغيب في إنكاح الصالحين والصالحات؛ لأنهم أكفاء في الدين والخلق.",
+    "لا قيمة للعرف السائد الذي يخالف الشرع.",
+    "التكلم على من لم يكن حاضراً ليعلم الناس أمره، أو ليحذروا شره، لا يعد من الغيبة المحرمة.",
+    "فيه أن الرجل قد يكون ذا منزلة عالية في الدنيا، ولكنه ليس له قدر عند الله، وقد يكون في الدنيا ذا مرتبة منحطة وليس له قيمة عند الناس وهو عند الله خير من كثير ممن سواه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3880",
+   "sentences": [
+    "Kwaɗaitarwa a kan rashin raina talakawa da waɗanda ba a san halinsu ba, domin da yawa mai gashi barkatai, mai ƙura, shi ne «خير من مِلء الأرض» na mawadata da masu kwalliya.",
+    "Fifita juna tsakanin mutane da taƙawa ne, Maɗaukakin sarki Ya ce: (inna akramakum ʿinda Allāhi atqākum) [49:13].",
+    "Kwaɗaitarwa a kan aurar da salihai maza da mata, ko da sun kasance talakawa ne;",
+    "domin su ne masu dacewa a addini.",
+    "Shugabanci saboda kawai mallakar duniya ba shi da tasiri a cikin al'ummar Musulunci, kuma wanda rabonsa na duniya ya kuɓuce masa zai iya maye gurbinsa da ayyuka na gari da taƙawa.",
+    "Halaccin malami ya buɗe zamansa da tambayar ɗalibansa.",
+    "Allah ba Ya duba surorin mutane da dukiyoyinsu da darajojinsu da nasabobinsu.",
+    "Kwaɗaitarwa a kan aurar da salihai maza da mata;",
+    "domin su ne masu dacewa a addini da ɗabi'a.",
+    "Babu ƙima ga al'adar da ta yaɗu wadda ta saɓa wa shari'a.",
+    "Magana a kan wanda ba ya nan domin mutane su san halinsa, ko domin su kiyayi sharrinsa, ba a ƙirga shi a cikin gulma da aka haramta.",
+    "A cikinsa akwai cewa mutum yana iya kasancewa mai matsayi maɗaukaki a duniya, amma ba shi da daraja a wurin Allah, kuma yana iya kasancewa a duniya mai ƙasƙantaccen matsayi wanda ba shi da ƙima a wurin mutane, alhali shi a wurin Allah ya fi da yawa daga waɗanda ba shi ba."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "text": [
+    "Kwaɗaitarwa a kan rashin raina talakawa da waɗanda ba a san halinsu ba, domin da yawa mai gashi barkatai, mai ƙura, shi ne «خير من مِلء الأرض» na mawadata da masu kwalliya.",
+    "Fifita juna tsakanin mutane da taƙawa ne, Maɗaukakin sarki Ya ce: (inna akramakum ʿinda Allāhi atqākum) [49:13].",
+    "Kwaɗaitarwa a kan aurar da salihai maza da mata, ko da sun kasance talakawa ne; domin su ne masu dacewa a addini.",
+    "Shugabanci saboda kawai mallakar duniya ba shi da tasiri a cikin al'ummar Musulunci, kuma wanda rabonsa na duniya ya kuɓuce masa zai iya maye gurbinsa da ayyuka na gari da taƙawa.",
+    "Halaccin malami ya buɗe zamansa da tambayar ɗalibansa.",
+    "Allah ba Ya duba surorin mutane da dukiyoyinsu da darajojinsu da nasabobinsu.",
+    "Kwaɗaitarwa a kan aurar da salihai maza da mata; domin su ne masu dacewa a addini da ɗabi'a.",
+    "Babu ƙima ga al'adar da ta yaɗu wadda ta saɓa wa shari'a.",
+    "Magana a kan wanda ba ya nan domin mutane su san halinsa, ko domin su kiyayi sharrinsa, ba a ƙirga shi a cikin gulma da aka haramta.",
+    "A cikinsa akwai cewa mutum yana iya kasancewa mai matsayi maɗaukaki a duniya, amma ba shi da daraja a wurin Allah, kuma yana iya kasancewa a duniya mai ƙasƙantaccen matsayi wanda ba shi da ƙima a wurin mutane, alhali shi a wurin Allah ya fi da yawa daga waɗanda ba shi ba."
+   ],
+   "backSentences": [
+    "Urging not to belittle the poor and those whose state is unknown, for many a dishevelled, dusty one is «خير من مِلء الأرض» of the wealthy and the people of appearances.",
+    "Mutual preference among people is by piety; the Exalted said: (inna akramakum ʿinda Allāhi atqākum) [49:13].",
+    "Encouraging marrying off righteous men and women, even if they are poor;",
+    "because they are the suitable ones in religion.",
+    "Leadership merely for possessing worldly goods has no effect in the Islamic community, and whoever misses his share of this world can replace it with righteous deeds and piety.",
+    "The permissibility of a scholar opening his sitting by questioning his students.",
+    "Allah does not look at people's forms, their wealth, their merits and their lineages.",
+    "Encouraging marrying off righteous men and women;",
+    "because they are suitable in religion and character.",
+    "There is no value in a prevailing custom that contradicts the Shari'ah.",
+    "Speaking about someone who is not present so that people know his state, or so that they beware of his evil, is not counted among forbidden backbiting.",
+    "In it is that a man may be of high rank in this world yet have no worth with Allah, and he may be in this world of low rank with no value among people while with Allah he is better than many others."
+   ],
+   "backTranslation": "Urging not to belittle the poor and those whose state is unknown, for many a dishevelled, dusty one is «خير من مِلء الأرض» of the wealthy and the people of appearances. Mutual preference among people is by piety; the Exalted said: (inna akramakum ʿinda Allāhi atqākum) [49:13]. Encouraging marrying off righteous men and women, even if they are poor; because they are the suitable ones in religion. Leadership merely for possessing worldly goods has no effect in the Islamic community, and whoever misses his share of this world can replace it with righteous deeds and piety. The permissibility of a scholar opening his sitting by questioning his students. Allah does not look at people's forms, their wealth, their merits and their lineages. Encouraging marrying off righteous men and women; because they are suitable in religion and character. There is no value in a prevailing custom that contradicts the Shari'ah. Speaking about someone who is not present so that people know his state, or so that they beware of his evil, is not counted among forbidden backbiting. In it is that a man may be of high rank in this world yet have no worth with Allah, and he may be in this world of low rank with no value among people while with Allah he is better than many others.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "خير من مِلء الأرض"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إن أكرمكم عند الله أتقاكم",
+     "sura": 49,
+     "aya": 13,
+     "whole": false,
+     "translit": "inna akramakum ʿinda Allāhi atqākum"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "خير من مِلء الأرض",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
@@ -7306,6 +7503,10 @@
   {
    "id": "3853:sharh",
    "reason": "Sentence 2 quotes in round brackets, after «لقوله صلى الله عليه وسلم», «إياكم والكذب، فإن الكذب يهدي إلى الفجور …» (رواه مسلم), a hadith that stands in no HadeethEnc Arabic text in our data other than this explanation; the checker printed no note on it (the round-bracket blind spot noted in hadith-opus4): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: the row is left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3880:sharh",
+   "reason": "Sentence 3 quotes, in round brackets after «وفي الحديث» and ending «رواه مسلم», «إن الله لا ينظر إلى صوركم، ولا إلى أموالكم، ولكن إنما ينظر إلى قلوبكم وإلى أعمالكم», a hadith of Muslim that stands in no HadeethEnc Arabic text in our data (the checker printed no note on it: the round-bracket blind spot); sentence 4 also carries, unquoted, «لو أقسم على الله لأبره» of HadeethEnc 65855. A hadith with no number here; translating it would translate a hadith (CLAUDE.md §1): decision 37, the row is left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
