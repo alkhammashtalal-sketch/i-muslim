@@ -6882,6 +6882,332 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3305:sharh",
+   "hadith": "3305",
+   "field": "sharh",
+   "ar": "جاء رجل ٌ إلى النبي صلى الله عليه وسلم وطلب منه أن يجعله عاملاً على منصب من المناصب كبقية الذين ولاهم، فإنّه أخبره النبي -عليه السلام- بأمر وهو أنه عليه وعلى أصحابه أن يصبروا على ما يلقونه من ظلم وجور في المستقبل من حكام ينفردون بالمال والخيرات دون رعيتهم، فأمرهم بالصبر حتى يردوا عليه حوضه -عليه السلام-.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3305",
+   "sentences": [
+    "ഒരാൾ നബി ﷺ യുടെ അടുക്കൽ വന്ന്, അദ്ദേഹം നിയമിച്ച മറ്റുള്ളവരെപ്പോലെ തന്നെയും ഏതെങ്കിലും ഒരു പദവിയിൽ ഉദ്യോഗസ്ഥനാക്കണമെന്ന് ആവശ്യപ്പെട്ടു; അപ്പോൾ നബി അലൈഹിസ്സലാം അയാളെ ഒരു കാര്യം അറിയിച്ചു: ഭാവിയിൽ പ്രജകളെ ഒഴിവാക്കി സമ്പത്തും നന്മകളും തങ്ങൾക്ക് മാത്രമാക്കുന്ന ഭരണാധികാരികളിൽ നിന്ന് തനിക്കും തന്റെ അനുചരന്മാർക്കും നേരിടേണ്ടിവരുന്ന അനീതിയിലും അക്രമത്തിലും അവർ ക്ഷമിക്കണം; അതിനാൽ അദ്ദേഹത്തിന്റെ -അലൈഹിസ്സലാം- ഹൗദിൽ അദ്ദേഹത്തെ കണ്ടുമുട്ടുന്നതുവരെ ക്ഷമിക്കാൻ അദ്ദേഹം അവരോട് കൽപിച്ചു."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ഒരാൾ നബി ﷺ യുടെ അടുക്കൽ വന്ന്, അദ്ദേഹം നിയമിച്ച മറ്റുള്ളവരെപ്പോലെ തന്നെയും ഏതെങ്കിലും ഒരു പദവിയിൽ ഉദ്യോഗസ്ഥനാക്കണമെന്ന് ആവശ്യപ്പെട്ടു; അപ്പോൾ നബി അലൈഹിസ്സലാം അയാളെ ഒരു കാര്യം അറിയിച്ചു: ഭാവിയിൽ പ്രജകളെ ഒഴിവാക്കി സമ്പത്തും നന്മകളും തങ്ങൾക്ക് മാത്രമാക്കുന്ന ഭരണാധികാരികളിൽ നിന്ന് തനിക്കും തന്റെ അനുചരന്മാർക്കും നേരിടേണ്ടിവരുന്ന അനീതിയിലും അക്രമത്തിലും അവർ ക്ഷമിക്കണം; അതിനാൽ അദ്ദേഹത്തിന്റെ -അലൈഹിസ്സലാം- ഹൗദിൽ അദ്ദേഹത്തെ കണ്ടുമുട്ടുന്നതുവരെ ക്ഷമിക്കാൻ അദ്ദേഹം അവരോട് കൽപിച്ചു.",
+   "backSentences": [
+    "A man came to the Prophet, peace and blessings of Allah be upon him, and asked him to appoint him as an official over one of the posts like the rest whom he had appointed, so the Prophet, peace be upon him, told him of a matter, which is that he and his companions must be patient with the injustice and oppression they will meet in the future from rulers who keep wealth and good things to themselves without their subjects, so he commanded them to be patient until they come to him at his Pond, peace be upon him."
+   ],
+   "backTranslation": "A man came to the Prophet, peace and blessings of Allah be upon him, and asked him to appoint him as an official over one of the posts like the rest whom he had appointed, so the Prophet, peace be upon him, told him of a matter, which is that he and his companions must be patient with the injustice and oppression they will meet in the future from rulers who keep wealth and good things to themselves without their subjects, so he commanded them to be patient until they come to him at his Pond, peace be upon him.",
+   "glossaryTerms": [
+    "s.as",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3305:benefits",
+   "hadith": "3305",
+   "field": "benefits",
+   "ar": [
+    "معجزة النبي -صلى الله عليه وسلم- في الإخبار عما سيقع في المستقبل.",
+    "الأفضل عدم طلب الولاية إلا إذا كان أهلا لها وليس من أحد ينافسه عليها.",
+    "بُعد نظره -صلى الله عليه وسلم- وعدم ترشيحه أحدًا لولاية لا يكون كفؤًا لها.",
+    "الصبر عند فساد الأمور، وعدم تولية أصحاب الكفاءة.",
+    "أفاد قوله \"سَتَلقَون بَعدِي أَثَرَة\" نفي ظن السائل أن رسول الله -صلى الله عليه وسلم- آثر الذي ولاَّه عليه؛ فبيَّن -صلى الله عليه وسلم- أن ذلك لا يقع في زمانه، وأنه لم يخصه بذلك لذاته وإنما لمصلحة المسلمين وإن الاستئثار للحظ الدنيوي إنما يقع بعده.",
+    "الصبر على ظلم الحاكم إذا استأثر بدنيا، وعدم الخروج عليه ما لم يأت بكفر بَوَاح.",
+    "فيه بيان منقبة للأنصار وأنهم ممن يرد الحوض على رسول الله -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3305",
+   "sentences": [
+    "ഭാവിയിൽ സംഭവിക്കാനിരിക്കുന്നത് അറിയിച്ചതിൽ നബി ﷺ യുടെ അമാനുഷിക ദൃഷ്ടാന്തം.",
+    "അതിന് യോഗ്യനാവുകയും അതിൽ തന്നോട് മത്സരിക്കുന്ന ആരുമില്ലാതിരിക്കുകയും ചെയ്താലല്ലാതെ അധികാരം ചോദിക്കാതിരിക്കലാണ് ഉത്തമം.",
+    "അദ്ദേഹത്തിന്റെ ﷺ ദീർഘവീക്ഷണവും, യോഗ്യനല്ലാത്ത ഒരു അധികാരത്തിലേക്ക് ആരെയും നിർദേശിക്കാതിരുന്നതും.",
+    "കാര്യങ്ങൾ വഷളാകുമ്പോഴും യോഗ്യരായവർ നിയമിക്കപ്പെടാതിരിക്കുമ്പോഴും ക്ഷമ.",
+    "അദ്ദേഹത്തിന്റെ «سَتَلقَون بَعدِي أَثَرَة» എന്ന വാക്ക്, താൻ നിയമിച്ചവന് റസൂൽ ﷺ തന്നേക്കാൾ മുൻഗണന നൽകി എന്ന ചോദ്യകർത്താവിന്റെ ധാരണ നീക്കി;",
+    "അത് തന്റെ കാലത്ത് സംഭവിക്കുകയില്ലെന്നും, അയാളെ സ്വന്തം നിലയ്ക്കല്ല, മുസ്‌ലിം സമൂഹത്തിന്റെ നന്മയ്ക്കുവേണ്ടിയാണ് പ്രത്യേകമാക്കിയതെന്നും, ഭൗതിക വിഹിതത്തിനായി സ്വന്തമാക്കൽ തനിക്ക് ശേഷം മാത്രമേ സംഭവിക്കൂ എന്നും അദ്ദേഹം ﷺ വ്യക്തമാക്കി.",
+    "ഭരണാധികാരി ഇഹലോകം സ്വന്തമാക്കുമ്പോൾ അവന്റെ അനീതിയിൽ ക്ഷമിക്കലും, വ്യക്തമായ കുഫ്റുമായി അവൻ വരാത്തിടത്തോളം അവനെതിരെ കലാപം ചെയ്യാതിരിക്കലും.",
+    "അൻസ്വാറുകളുടെ ഒരു ശ്രേഷ്ഠതയുടെ വിവരണം ഇതിലുണ്ട്; റസൂൽ ﷺ യുടെ അടുക്കൽ ഹൗദിൽ എത്തുന്നവരിൽ അവരും ഉണ്ട് എന്നതും."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "text": [
+    "ഭാവിയിൽ സംഭവിക്കാനിരിക്കുന്നത് അറിയിച്ചതിൽ നബി ﷺ യുടെ അമാനുഷിക ദൃഷ്ടാന്തം.",
+    "അതിന് യോഗ്യനാവുകയും അതിൽ തന്നോട് മത്സരിക്കുന്ന ആരുമില്ലാതിരിക്കുകയും ചെയ്താലല്ലാതെ അധികാരം ചോദിക്കാതിരിക്കലാണ് ഉത്തമം.",
+    "അദ്ദേഹത്തിന്റെ ﷺ ദീർഘവീക്ഷണവും, യോഗ്യനല്ലാത്ത ഒരു അധികാരത്തിലേക്ക് ആരെയും നിർദേശിക്കാതിരുന്നതും.",
+    "കാര്യങ്ങൾ വഷളാകുമ്പോഴും യോഗ്യരായവർ നിയമിക്കപ്പെടാതിരിക്കുമ്പോഴും ക്ഷമ.",
+    "അദ്ദേഹത്തിന്റെ «سَتَلقَون بَعدِي أَثَرَة» എന്ന വാക്ക്, താൻ നിയമിച്ചവന് റസൂൽ ﷺ തന്നേക്കാൾ മുൻഗണന നൽകി എന്ന ചോദ്യകർത്താവിന്റെ ധാരണ നീക്കി; അത് തന്റെ കാലത്ത് സംഭവിക്കുകയില്ലെന്നും, അയാളെ സ്വന്തം നിലയ്ക്കല്ല, മുസ്‌ലിം സമൂഹത്തിന്റെ നന്മയ്ക്കുവേണ്ടിയാണ് പ്രത്യേകമാക്കിയതെന്നും, ഭൗതിക വിഹിതത്തിനായി സ്വന്തമാക്കൽ തനിക്ക് ശേഷം മാത്രമേ സംഭവിക്കൂ എന്നും അദ്ദേഹം ﷺ വ്യക്തമാക്കി.",
+    "ഭരണാധികാരി ഇഹലോകം സ്വന്തമാക്കുമ്പോൾ അവന്റെ അനീതിയിൽ ക്ഷമിക്കലും, വ്യക്തമായ കുഫ്റുമായി അവൻ വരാത്തിടത്തോളം അവനെതിരെ കലാപം ചെയ്യാതിരിക്കലും.",
+    "അൻസ്വാറുകളുടെ ഒരു ശ്രേഷ്ഠതയുടെ വിവരണം ഇതിലുണ്ട്; റസൂൽ ﷺ യുടെ അടുക്കൽ ഹൗദിൽ എത്തുന്നവരിൽ അവരും ഉണ്ട് എന്നതും."
+   ],
+   "backSentences": [
+    "The miracle of the Prophet, peace and blessings of Allah be upon him, in telling what will happen in the future.",
+    "Best is not asking for authority unless one is fit for it and there is no one competing with him for it.",
+    "His far sight, peace and blessings of Allah be upon him, and his not putting anyone forward for an authority he is not fit for.",
+    "Patience when affairs are corrupted and the competent are not appointed.",
+    "His saying «سَتَلقَون بَعدِي أَثَرَة» served to remove the questioner's thought that the Messenger of Allah, peace and blessings of Allah be upon him, had preferred the one he appointed over him;",
+    "So he made clear, peace and blessings of Allah be upon him, that this does not happen in his time, and that he did not single him out with it for his own sake but for the welfare of the Muslims, and that keeping things to oneself for a worldly share will only happen after him.",
+    "Patience with the ruler's injustice if he keeps the world to himself, and not rebelling against him as long as he does not bring open disbelief.",
+    "In it is the statement of a merit of the Ansar, and that they are among those who will come to the Pond to the Messenger of Allah, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "The miracle of the Prophet, peace and blessings of Allah be upon him, in telling what will happen in the future. Best is not asking for authority unless one is fit for it and there is no one competing with him for it. His far sight, peace and blessings of Allah be upon him, and his not putting anyone forward for an authority he is not fit for. Patience when affairs are corrupted and the competent are not appointed. His saying «سَتَلقَون بَعدِي أَثَرَة» served to remove the questioner's thought that the Messenger of Allah, peace and blessings of Allah be upon him, had preferred the one he appointed over him; So he made clear, peace and blessings of Allah be upon him, that this does not happen in his time, and that he did not single him out with it for his own sake but for the welfare of the Muslims, and that keeping things to oneself for a worldly share will only happen after him. Patience with the ruler's injustice if he keeps the world to himself, and not rebelling against him as long as he does not bring open disbelief. In it is the statement of a merit of the Ansar, and that they are among those who will come to the Pond to the Messenger of Allah, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "سَتَلقَون بَعدِي أَثَرَة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3309:sharh",
+   "hadith": "3309",
+   "field": "sharh",
+   "ar": "لما خرج النبي صلى الله عليه وسلم إلى ذي الحليفة \"ميقات أهل المدينة\" ليحج حجته التي ودع فيها البيت ومناسك الحج، وودع فيها الناس، وبلغهم برسالته وأشهدهم على ذلك، أحرم صلى الله عليه وسلم بالعمرة والحج، فكان قارنا، والقران تمتع، فتمتع الناس مع رسول الله صلى الله عليه وسلم ، فبعضهم أحرم بالنسكين جميعا، وبعضهم أحرم بالعمرة، ناويا الحج بعد فراغه منها، وبعضهم أفرد الحج فقط، فقد خيرهم النبي صلى الله عليه وسلم بين الأنساك الثلاثة، وساق صلى الله عليه وسلم وبعض أصحابه الهدي معهم من ذي الحليفة، وبعضهم لم يسقه، فلما اقتربوا من مكة حَضَّ من لم يسق الهدي من المفردين والقارنين إلى فسخ الحج وجعلها عمرة، فلما طافوا وسعوا، أكد عليهم أن يقصروا من شعورهم، ويتحللوا من عمرتهم ثم يحرموا بالحج ويهدوا، لإتيانهم بنسكين بسفر واحد، فمن لم يجد الهدي، فعليه صيام عشرة أيام، ثلاثة في أيام الحج، يدخل وقتها بإحرامه بالعمرة، وسبعة إذا رجع إلى أهله.\nفلما قدم النبي صلى الله عليه وسلم مكة استلم الركن، وطاف سبعة، خب ثلاثة، لكونه الطواف الذي بعد القدوم، ومشى أربعة، ثم صلى ركعتين عند مقام إبراهيم، ثم أتى إلى الصفا، فطاف بينه وبين المروة سبعا، يسعى بين العلمين، ويمشي فيما عداهما، ثم لم يحل من إحرامه حتى قضى حجه، ونحر هديه يوم النحر، فلمَّا خلص من حجه ورمى جمرة العقبة، ونحر هديه وحلق رأسه يوم النحر، وهذا هو التحلل الأول، أفاض في ضحوته إلى البيت، فطاف به، ثم حل من كل شيء حرم عليه حتى النساء، وفعل مثله من ساق الهدي من أصحابه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3309",
+   "sentences": [
+    "മദീനക്കാരുടെ മീഖാത്തായ ദുൽഹുലൈഫയിലേക്ക് നബി ﷺ പുറപ്പെട്ടപ്പോൾ -കഅ്ബയോടും ഹജ്ജ് കർമങ്ങളോടും വിടവാങ്ങുകയും ജനങ്ങളോട് വിടപറയുകയും തന്റെ ദൗത്യം അവർക്ക് എത്തിച്ചുകൊടുക്കുകയും അതിന് അവരെ സാക്ഷികളാക്കുകയും ചെയ്ത തന്റെ ഹജ്ജ് നിർവഹിക്കാൻ- അദ്ദേഹം ﷺ ഉംറയ്ക്കും ഹജ്ജിനുമായി ഇഹ്റാം ചെയ്തു; അങ്ങനെ അദ്ദേഹം ഖാരിൻ ആയിരുന്നു, ഖിറാൻ തമത്തുഅ് ആണ്; «فتمتع الناس مع رسول الله صلى الله عليه وسلم»: അവരിൽ ചിലർ രണ്ട് കർമങ്ങൾക്കും ഒരുമിച്ച് ഇഹ്റാം ചെയ്തു, ചിലർ ഉംറ കഴിഞ്ഞ് ഹജ്ജ് ചെയ്യാൻ ഉദ്ദേശിച്ച് ഉംറയ്ക്ക് ഇഹ്റാം ചെയ്തു, ചിലർ ഹജ്ജ് മാത്രം ചെയ്തു; കാരണം മൂന്ന് രീതികൾക്കിടയിൽ നബി ﷺ അവർക്ക് തിരഞ്ഞെടുപ്പ് നൽകിയിരുന്നു; അദ്ദേഹവും ﷺ ചില അനുചരന്മാരും ദുൽഹുലൈഫയിൽ നിന്ന് ബലിമൃഗങ്ങളെ കൂടെ കൊണ്ടുപോയി, ചിലർ കൊണ്ടുപോയില്ല; മക്കയോട് അടുത്തപ്പോൾ ബലിമൃഗത്തെ കൊണ്ടുവരാത്ത ഇഫ്‌റാദ് ചെയ്യുന്നവരെയും ഖിറാൻ ചെയ്യുന്നവരെയും ഹജ്ജ് റദ്ദാക്കി അതിനെ ഉംറയാക്കാൻ അദ്ദേഹം പ്രേരിപ്പിച്ചു; അവർ ത്വവാഫും സഅ്‌യും ചെയ്തപ്പോൾ, മുടി വെട്ടി ചെറുതാക്കാനും ഉംറയുടെ ഇഹ്റാമിൽ നിന്ന് ഒഴിവാകാനും പിന്നീട് ഹജ്ജിന് ഇഹ്റാം ചെയ്യാനും ബലിയറുക്കാനും അദ്ദേഹം അവരോട് ശക്തമായി നിർദേശിച്ചു; കാരണം ഒരു യാത്രയിൽ അവർ രണ്ട് കർമങ്ങൾ ചെയ്തു; ആർക്കെങ്കിലും «يجد الهدي» സാധിച്ചില്ലെങ്കിൽ അവൻ പത്ത് ദിവസം നോമ്പെടുക്കണം, മൂന്നെണ്ണം ഹജ്ജിന്റെ ദിവസങ്ങളിൽ, ഉംറയ്ക്ക് ഇഹ്റാം ചെയ്യുന്നതോടെ അതിന്റെ സമയം ആരംഭിക്കുന്നു, «وسبعة إذا رجع إلى أهله».",
+    "അപ്പോൾ «قدم النبي صلى الله عليه وسلم مكة استلم الركن», ഏഴ് തവണ ത്വവാഫ് ചെയ്തു; ആഗമനത്തിന് ശേഷമുള്ള ത്വവാഫ് ആയതിനാൽ മൂന്നെണ്ണം വേഗത്തിലും നാലെണ്ണം സാധാരണ നടത്തത്തിലും; പിന്നീട് മഖാമു ഇബ്റാഹീമിന്റെ അടുക്കൽ രണ്ട് റക്അത്ത് നിസ്കരിച്ചു; പിന്നീട് സ്വഫയിൽ വന്നു, അതിനും മർവയ്ക്കുമിടയിൽ ഏഴ് തവണ സഅ്‌യ് ചെയ്തു, രണ്ട് അടയാളങ്ങൾക്കിടയിൽ ഓടുകയും മറ്റിടങ്ങളിൽ നടക്കുകയും ചെയ്തു; പിന്നീട് «حتى قضى حجه، ونحر هديه يوم النحر» ഇഹ്റാമിൽ നിന്ന് ഒഴിവായില്ല; ഹജ്ജ് പൂർത്തിയാക്കി ജംറത്തുൽ അഖബയിൽ എറിയുകയും ബലിമൃഗത്തെ അറുക്കുകയും ബലിദിനത്തിൽ തല മുണ്ഡനം ചെയ്യുകയും ചെയ്തപ്പോൾ -ഇതാണ് ഒന്നാം തഹല്ലുൽ- പൂർവാഹ്നത്തിൽ കഅ്ബയിലേക്ക് പോയി ത്വവാഫ് ചെയ്തു; «ثم حل من كل شيء حرم» -സ്ത്രീകൾ ഉൾപ്പെടെ- അദ്ദേഹത്തിന്; അദ്ദേഹത്തിന്റെ അനുചരന്മാരിൽ «ساق الهدي من» അതുപോലെ ചെയ്തു."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "മദീനക്കാരുടെ മീഖാത്തായ ദുൽഹുലൈഫയിലേക്ക് നബി ﷺ പുറപ്പെട്ടപ്പോൾ -കഅ്ബയോടും ഹജ്ജ് കർമങ്ങളോടും വിടവാങ്ങുകയും ജനങ്ങളോട് വിടപറയുകയും തന്റെ ദൗത്യം അവർക്ക് എത്തിച്ചുകൊടുക്കുകയും അതിന് അവരെ സാക്ഷികളാക്കുകയും ചെയ്ത തന്റെ ഹജ്ജ് നിർവഹിക്കാൻ- അദ്ദേഹം ﷺ ഉംറയ്ക്കും ഹജ്ജിനുമായി ഇഹ്റാം ചെയ്തു; അങ്ങനെ അദ്ദേഹം ഖാരിൻ ആയിരുന്നു, ഖിറാൻ തമത്തുഅ് ആണ്; «فتمتع الناس مع رسول الله صلى الله عليه وسلم»: അവരിൽ ചിലർ രണ്ട് കർമങ്ങൾക്കും ഒരുമിച്ച് ഇഹ്റാം ചെയ്തു, ചിലർ ഉംറ കഴിഞ്ഞ് ഹജ്ജ് ചെയ്യാൻ ഉദ്ദേശിച്ച് ഉംറയ്ക്ക് ഇഹ്റാം ചെയ്തു, ചിലർ ഹജ്ജ് മാത്രം ചെയ്തു; കാരണം മൂന്ന് രീതികൾക്കിടയിൽ നബി ﷺ അവർക്ക് തിരഞ്ഞെടുപ്പ് നൽകിയിരുന്നു; അദ്ദേഹവും ﷺ ചില അനുചരന്മാരും ദുൽഹുലൈഫയിൽ നിന്ന് ബലിമൃഗങ്ങളെ കൂടെ കൊണ്ടുപോയി, ചിലർ കൊണ്ടുപോയില്ല; മക്കയോട് അടുത്തപ്പോൾ ബലിമൃഗത്തെ കൊണ്ടുവരാത്ത ഇഫ്‌റാദ് ചെയ്യുന്നവരെയും ഖിറാൻ ചെയ്യുന്നവരെയും ഹജ്ജ് റദ്ദാക്കി അതിനെ ഉംറയാക്കാൻ അദ്ദേഹം പ്രേരിപ്പിച്ചു; അവർ ത്വവാഫും സഅ്‌യും ചെയ്തപ്പോൾ, മുടി വെട്ടി ചെറുതാക്കാനും ഉംറയുടെ ഇഹ്റാമിൽ നിന്ന് ഒഴിവാകാനും പിന്നീട് ഹജ്ജിന് ഇഹ്റാം ചെയ്യാനും ബലിയറുക്കാനും അദ്ദേഹം അവരോട് ശക്തമായി നിർദേശിച്ചു; കാരണം ഒരു യാത്രയിൽ അവർ രണ്ട് കർമങ്ങൾ ചെയ്തു; ആർക്കെങ്കിലും «يجد الهدي» സാധിച്ചില്ലെങ്കിൽ അവൻ പത്ത് ദിവസം നോമ്പെടുക്കണം, മൂന്നെണ്ണം ഹജ്ജിന്റെ ദിവസങ്ങളിൽ, ഉംറയ്ക്ക് ഇഹ്റാം ചെയ്യുന്നതോടെ അതിന്റെ സമയം ആരംഭിക്കുന്നു, «وسبعة إذا رجع إلى أهله».\n\nഅപ്പോൾ «قدم النبي صلى الله عليه وسلم مكة استلم الركن», ഏഴ് തവണ ത്വവാഫ് ചെയ്തു; ആഗമനത്തിന് ശേഷമുള്ള ത്വവാഫ് ആയതിനാൽ മൂന്നെണ്ണം വേഗത്തിലും നാലെണ്ണം സാധാരണ നടത്തത്തിലും; പിന്നീട് മഖാമു ഇബ്റാഹീമിന്റെ അടുക്കൽ രണ്ട് റക്അത്ത് നിസ്കരിച്ചു; പിന്നീട് സ്വഫയിൽ വന്നു, അതിനും മർവയ്ക്കുമിടയിൽ ഏഴ് തവണ സഅ്‌യ് ചെയ്തു, രണ്ട് അടയാളങ്ങൾക്കിടയിൽ ഓടുകയും മറ്റിടങ്ങളിൽ നടക്കുകയും ചെയ്തു; പിന്നീട് «حتى قضى حجه، ونحر هديه يوم النحر» ഇഹ്റാമിൽ നിന്ന് ഒഴിവായില്ല; ഹജ്ജ് പൂർത്തിയാക്കി ജംറത്തുൽ അഖബയിൽ എറിയുകയും ബലിമൃഗത്തെ അറുക്കുകയും ബലിദിനത്തിൽ തല മുണ്ഡനം ചെയ്യുകയും ചെയ്തപ്പോൾ -ഇതാണ് ഒന്നാം തഹല്ലുൽ- പൂർവാഹ്നത്തിൽ കഅ്ബയിലേക്ക് പോയി ത്വവാഫ് ചെയ്തു; «ثم حل من كل شيء حرم» -സ്ത്രീകൾ ഉൾപ്പെടെ- അദ്ദേഹത്തിന്; അദ്ദേഹത്തിന്റെ അനുചരന്മാരിൽ «ساق الهدي من» അതുപോലെ ചെയ്തു.",
+   "backSentences": [
+    "When the Prophet, peace and blessings of Allah be upon him, went out to Dhul-Hulayfah, the miqat of the people of Madinah, to perform his Hajj in which he bade farewell to the House and the rites of Hajj, bade farewell to the people, conveyed his message to them and made them witnesses to that, he, peace and blessings of Allah be upon him, entered ihram for Umrah and Hajj, so he was a qarin, and qiran is a tamattu'; «فتمتع الناس مع رسول الله صلى الله عليه وسلم»: some of them entered ihram for both rites together, some entered ihram for Umrah intending Hajj after finishing it, and some did Hajj alone, for the Prophet, peace and blessings of Allah be upon him, gave them the choice between the three rites; and he, peace and blessings of Allah be upon him, and some of his companions drove the sacrificial animals with them from Dhul-Hulayfah, and some did not drive them; when they drew near to Makkah he urged those doing ifrad and qiran who had not driven sacrificial animals to change the Hajj and make it Umrah; and when they had circled and done the sa'y, he insisted that they shorten their hair and leave the ihram of their Umrah, then enter ihram for Hajj and offer a sacrifice, since they came with two rites in one journey; whoever does not «يجد الهدي», must fast ten days, three in the days of Hajj, whose time begins with his ihram for Umrah, «وسبعة إذا رجع إلى أهله».",
+    "When the Prophet, peace and blessings of Allah be upon him, «قدم النبي صلى الله عليه وسلم مكة استلم الركن», circled seven times, trotting three, since it was the circling after arrival, and walking four, then prayed two rak'ahs at the Station of Ibrahim, then came to Safa and went between it and Marwah seven times, hastening between the two markers and walking elsewhere; then he did not leave his ihram «حتى قضى حجه، ونحر هديه يوم النحر»; and when he had finished his Hajj, stoned Jamrat al-Aqabah, slaughtered his sacrifice and shaved his head on the Day of Sacrifice, which is the first release, he went in the forenoon to the House and circled it, «ثم حل من كل شيء حرم» to him, even women, and those «ساق الهدي من» his companions did the like of it."
+   ],
+   "backTranslation": "When the Prophet, peace and blessings of Allah be upon him, went out to Dhul-Hulayfah, the miqat of the people of Madinah, to perform his Hajj in which he bade farewell to the House and the rites of Hajj, bade farewell to the people, conveyed his message to them and made them witnesses to that, he, peace and blessings of Allah be upon him, entered ihram for Umrah and Hajj, so he was a qarin, and qiran is a tamattu'; «فتمتع الناس مع رسول الله صلى الله عليه وسلم»: some of them entered ihram for both rites together, some entered ihram for Umrah intending Hajj after finishing it, and some did Hajj alone, for the Prophet, peace and blessings of Allah be upon him, gave them the choice between the three rites; and he, peace and blessings of Allah be upon him, and some of his companions drove the sacrificial animals with them from Dhul-Hulayfah, and some did not drive them; when they drew near to Makkah he urged those doing ifrad and qiran who had not driven sacrificial animals to change the Hajj and make it Umrah; and when they had circled and done the sa'y, he insisted that they shorten their hair and leave the ihram of their Umrah, then enter ihram for Hajj and offer a sacrifice, since they came with two rites in one journey; whoever does not «يجد الهدي», must fast ten days, three in the days of Hajj, whose time begins with his ihram for Umrah, «وسبعة إذا رجع إلى أهله». When the Prophet, peace and blessings of Allah be upon him, «قدم النبي صلى الله عليه وسلم مكة استلم الركن», circled seven times, trotting three, since it was the circling after arrival, and walking four, then prayed two rak'ahs at the Station of Ibrahim, then came to Safa and went between it and Marwah seven times, hastening between the two markers and walking elsewhere; then he did not leave his ihram «حتى قضى حجه، ونحر هديه يوم النحر»; and when he had finished his Hajj, stoned Jamrat al-Aqabah, slaughtered his sacrifice and shaved his head on the Day of Sacrifice, which is the first release, he went in the forenoon to the House and circled it, «ثم حل من كل شيء حرم» to him, even women, and those «ساق الهدي من» his companions did the like of it.",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.nabi",
+    "s.saw",
+    "s.umrah"
+   ],
+   "keptArabic": [
+    "فتمتع الناس مع رسول الله صلى الله عليه وسلم",
+    "يجد الهدي",
+    "وسبعة إذا رجع إلى أهله",
+    "قدم النبي صلى الله عليه وسلم مكة استلم الركن",
+    "حتى قضى حجه، ونحر هديه يوم النحر",
+    "ثم حل من كل شيء حرم",
+    "ساق الهدي من"
+   ],
+   "keptMore": [
+    {
+     "ar": "يجد الهدي",
+     "why": "sentence"
+    },
+    {
+     "ar": "فتمتع الناس مع رسول الله صلى الله عليه وسلم",
+     "why": "speech"
+    },
+    {
+     "ar": "وسبعة إذا رجع إلى أهله",
+     "why": "speech"
+    },
+    {
+     "ar": "قدم النبي صلى الله عليه وسلم مكة استلم الركن",
+     "why": "sentence"
+    },
+    {
+     "ar": "ساق الهدي من",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3368:benefits",
+   "hadith": "3368",
+   "field": "benefits",
+   "ar": [
+    "الجزاء على الوضوء بالغرة والتحجيل يوم القيامة، وبأن حلية المؤمن في الجنة تبلغ حيث يبلغ الوضوء.",
+    "لما كان الوضوء مشتقًّا من الوضاءة، وهو النور، كان بذلك نورا للمؤمنين يوم القيامة في وجوههم و أيديهم و أرجلهم، ويعرفون بهذه الخصيصة من بين الأمم يوم القيامة.",
+    "فِي رواية لمسلم: سَمِعْتُ خَلِيلِي -صلى الله عليه وسلم- يقولُ: (تَبلُغُ الحِليَة من المُؤمِن حيث يَبلُغُ الوُضُوءُ) فيه دليل أن الوضوء كما كان زينة في الدنيا، فهو كذلك في الآخرة.",
+    "الحلي في الجنة للرجال والنساء.",
+    "الحديث إثبات يوم القيامة، وما فيه من حساب وجزاء.",
+    "فضيلة هذه الأمة، وفضيلة الوضوء، وأنه خاص بهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3368",
+   "sentences": [
+    "വുദൂഅ് എന്ന കർമത്തിന് അന്ത്യനാളിൽ മുഖത്തെ പ്രകാശവും കൈകാലുകളിലെ വെണ്മയും കൊണ്ടുള്ള പ്രതിഫലം; സ്വർഗത്തിൽ വിശ്വാസിയുടെ ആഭരണം «حيث يبلغ الوضوء» എത്തുമെന്നതും.",
+    "വുദൂഅ് എന്ന പദം പ്രകാശം എന്നർത്ഥമുള്ള വദാഅത്തിൽ നിന്ന് നിഷ്പന്നമായതിനാൽ, അന്ത്യനാളിൽ വിശ്വാസികൾക്ക് അവരുടെ മുഖങ്ങളിലും കൈകളിലും കാലുകളിലും അത് പ്രകാശമായി; അന്ത്യനാളിൽ സമുദായങ്ങൾക്കിടയിൽ ഈ പ്രത്യേകത കൊണ്ട് അവർ തിരിച്ചറിയപ്പെടുകയും ചെയ്യും.",
+    "മുസ്‌ലിമിന്റെ ഒരു റിപ്പോർട്ടിൽ: എന്റെ ഉറ്റമിത്രം ﷺ ഇങ്ങനെ പറയുന്നത് ഞാൻ കേട്ടു: «تَبلُغُ الحِليَة من المُؤمِن حيث يَبلُغُ الوُضُوءُ»; വുദൂഅ് ഇഹലോകത്ത് അലങ്കാരമായിരുന്നതുപോലെ പരലോകത്തും അങ്ങനെത്തന്നെയാണ് എന്നതിന് ഇതിൽ തെളിവുണ്ട്.",
+    "സ്വർഗത്തിലെ ആഭരണങ്ങൾ പുരുഷന്മാർക്കും സ്ത്രീകൾക്കുമുള്ളതാണ്.",
+    "അന്ത്യനാളിൽ ഉണ്ടാകുന്ന വിചാരണയും പ്രതിഫലവും ഉൾപ്പെടെ അന്ത്യദിനത്തെ ഹദീസ് സ്ഥിരപ്പെടുത്തുന്നു.",
+    "ഈ ഉമ്മത്തിന്റെ ശ്രേഷ്ഠതയും വുദൂഅ് എന്ന കർമത്തിന്റെ ശ്രേഷ്ഠതയും, അത് അവർക്ക് പ്രത്യേകമാണെന്നതും."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "വുദൂഅ് എന്ന കർമത്തിന് അന്ത്യനാളിൽ മുഖത്തെ പ്രകാശവും കൈകാലുകളിലെ വെണ്മയും കൊണ്ടുള്ള പ്രതിഫലം; സ്വർഗത്തിൽ വിശ്വാസിയുടെ ആഭരണം «حيث يبلغ الوضوء» എത്തുമെന്നതും.",
+    "വുദൂഅ് എന്ന പദം പ്രകാശം എന്നർത്ഥമുള്ള വദാഅത്തിൽ നിന്ന് നിഷ്പന്നമായതിനാൽ, അന്ത്യനാളിൽ വിശ്വാസികൾക്ക് അവരുടെ മുഖങ്ങളിലും കൈകളിലും കാലുകളിലും അത് പ്രകാശമായി; അന്ത്യനാളിൽ സമുദായങ്ങൾക്കിടയിൽ ഈ പ്രത്യേകത കൊണ്ട് അവർ തിരിച്ചറിയപ്പെടുകയും ചെയ്യും.",
+    "മുസ്‌ലിമിന്റെ ഒരു റിപ്പോർട്ടിൽ: എന്റെ ഉറ്റമിത്രം ﷺ ഇങ്ങനെ പറയുന്നത് ഞാൻ കേട്ടു: «تَبلُغُ الحِليَة من المُؤمِن حيث يَبلُغُ الوُضُوءُ»; വുദൂഅ് ഇഹലോകത്ത് അലങ്കാരമായിരുന്നതുപോലെ പരലോകത്തും അങ്ങനെത്തന്നെയാണ് എന്നതിന് ഇതിൽ തെളിവുണ്ട്.",
+    "സ്വർഗത്തിലെ ആഭരണങ്ങൾ പുരുഷന്മാർക്കും സ്ത്രീകൾക്കുമുള്ളതാണ്.",
+    "അന്ത്യനാളിൽ ഉണ്ടാകുന്ന വിചാരണയും പ്രതിഫലവും ഉൾപ്പെടെ അന്ത്യദിനത്തെ ഹദീസ് സ്ഥിരപ്പെടുത്തുന്നു.",
+    "ഈ ഉമ്മത്തിന്റെ ശ്രേഷ്ഠതയും വുദൂഅ് എന്ന കർമത്തിന്റെ ശ്രേഷ്ഠതയും, അത് അവർക്ക് പ്രത്യേകമാണെന്നതും."
+   ],
+   "backSentences": [
+    "The reward for ablution with the radiance and the white marks on the Day of Resurrection, and that the ornament of the believer in Paradise reaches «حيث يبلغ الوضوء».",
+    "Since ablution is derived from wada'ah, which is light, it is thus a light for the believers on the Day of Resurrection on their faces, hands and feet, and they are known by this feature among the nations on the Day of Resurrection.",
+    "In a narration of Muslim: I heard my beloved friend, peace and blessings of Allah be upon him, say: «تَبلُغُ الحِليَة من المُؤمِن حيث يَبلُغُ الوُضُوءُ»; in it is evidence that ablution, as it was an adornment in this world, is so in the Hereafter too.",
+    "Ornaments in Paradise are for men and women.",
+    "The hadith affirms the Day of Resurrection and what is in it of reckoning and recompense.",
+    "The merit of this ummah and the merit of ablution, and that it is particular to them."
+   ],
+   "backTranslation": "The reward for ablution with the radiance and the white marks on the Day of Resurrection, and that the ornament of the believer in Paradise reaches «حيث يبلغ الوضوء». Since ablution is derived from wada'ah, which is light, it is thus a light for the believers on the Day of Resurrection on their faces, hands and feet, and they are known by this feature among the nations on the Day of Resurrection. In a narration of Muslim: I heard my beloved friend, peace and blessings of Allah be upon him, say: «تَبلُغُ الحِليَة من المُؤمِن حيث يَبلُغُ الوُضُوءُ»; in it is evidence that ablution, as it was an adornment in this world, is so in the Hereafter too. Ornaments in Paradise are for men and women. The hadith affirms the Day of Resurrection and what is in it of reckoning and recompense. The merit of this ummah and the merit of ablution, and that it is particular to them.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.jannah",
+    "s.mumin",
+    "s.qiyamah",
+    "s.saw",
+    "s.ummah",
+    "s.wudu"
+   ],
+   "keptArabic": [
+    "حيث يبلغ الوضوء",
+    "تَبلُغُ الحِليَة من المُؤمِن حيث يَبلُغُ الوُضُوءُ"
+   ],
+   "keptMore": [
+    {
+     "ar": "حيث يبلغ الوضوء",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3369:sharh",
+   "hadith": "3369",
+   "field": "sharh",
+   "ar": "ينادي الله -جل في علاه- يوم القيامة في أهل الموقف فيقول: (أين المتحابون بجلالي؟) والسؤال عنهم مع علمه بمكانهم وغيره من أحوالهم؛ لينادي بفضلهم في ذلك الموقف، ويُصرِّح به؛ لبيان عظمته، والمعنى: أين الذين تحابوا لجلالي وعظمتي لا لغرض سوى ذلك من دنيا أو نحوها، ثم يقول تعالى : (اليوم أظلهم في ظلي) وإضافة الظل إليه تعالى إضافة تشريف، والمراد ظل العرش، وجاء في غير رواية مسلم: \"ظل عرشي\" (يوم لا ظل إلا ظلي) أي لا يكون في ذلك اليوم ظِلٌّ إلا ظِلُّ عرش الرحمن.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3369",
+   "sentences": [
+    "അല്ലാഹു -അവന്റെ ഔന്നത്യം മഹത്തരമായിരിക്കുന്നു- അന്ത്യനാളിൽ മഹ്ശറിലുള്ളവരോട് വിളിച്ചുചോദിക്കും: «أين المتحابون بجلالي؟»; അവരുടെ സ്ഥാനവും മറ്റ് അവസ്ഥകളും അറിയാമായിരുന്നിട്ടും അവരെക്കുറിച്ചുള്ള ചോദ്യം;",
+    "ആ നിലയിൽ അവരുടെ ശ്രേഷ്ഠത വിളംബരം ചെയ്യാനും വ്യക്തമാക്കാനും വേണ്ടി;",
+    "അതിന്റെ മഹത്വം വ്യക്തമാക്കാൻ; അർത്ഥം: ഭൗതികമോ മറ്റോ ആയ ലക്ഷ്യങ്ങൾക്കല്ലാതെ എന്റെ മഹത്വത്തിനും ഗാംഭീര്യത്തിനും വേണ്ടി പരസ്പരം സ്നേഹിച്ചവർ എവിടെ? പിന്നീട് അല്ലാഹു തആലാ പറയും: «اليوم أظلهم في ظلي»; തണലിനെ തആലാ ആയ അവനിലേക്ക് ചേർത്തുപറഞ്ഞത് ആദരവിന്റെ ചേർക്കലാണ്; ഉദ്ദേശ്യം അർശിന്റെ തണലാണ്; മുസ്‌ലിമിന്റെ റിപ്പോർട്ടിലല്ലാത്തതിൽ «ظل عرشي» എന്ന് വന്നിട്ടുണ്ട്; «يوم لا ظل إلا ظلي», അതായത് ആ ദിവസം റഹ്മാന്റെ അർശിന്റെ തണലല്ലാതെ മറ്റൊരു തണലുമുണ്ടാകില്ല."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "അല്ലാഹു -അവന്റെ ഔന്നത്യം മഹത്തരമായിരിക്കുന്നു- അന്ത്യനാളിൽ മഹ്ശറിലുള്ളവരോട് വിളിച്ചുചോദിക്കും: «أين المتحابون بجلالي؟»; അവരുടെ സ്ഥാനവും മറ്റ് അവസ്ഥകളും അറിയാമായിരുന്നിട്ടും അവരെക്കുറിച്ചുള്ള ചോദ്യം; ആ നിലയിൽ അവരുടെ ശ്രേഷ്ഠത വിളംബരം ചെയ്യാനും വ്യക്തമാക്കാനും വേണ്ടി; അതിന്റെ മഹത്വം വ്യക്തമാക്കാൻ; അർത്ഥം: ഭൗതികമോ മറ്റോ ആയ ലക്ഷ്യങ്ങൾക്കല്ലാതെ എന്റെ മഹത്വത്തിനും ഗാംഭീര്യത്തിനും വേണ്ടി പരസ്പരം സ്നേഹിച്ചവർ എവിടെ? പിന്നീട് അല്ലാഹു തആലാ പറയും: «اليوم أظلهم في ظلي»; തണലിനെ തആലാ ആയ അവനിലേക്ക് ചേർത്തുപറഞ്ഞത് ആദരവിന്റെ ചേർക്കലാണ്; ഉദ്ദേശ്യം അർശിന്റെ തണലാണ്; മുസ്‌ലിമിന്റെ റിപ്പോർട്ടിലല്ലാത്തതിൽ «ظل عرشي» എന്ന് വന്നിട്ടുണ്ട്; «يوم لا ظل إلا ظلي», അതായത് ആ ദിവസം റഹ്മാന്റെ അർശിന്റെ തണലല്ലാതെ മറ്റൊരു തണലുമുണ്ടാകില്ല.",
+   "backSentences": [
+    "Allah, exalted in His height, calls on the Day of Resurrection among the people of the standing, saying: «أين المتحابون بجلالي؟», asking about them while He knows their place and others of their states;",
+    "to proclaim their merit in that standing and declare it;",
+    "to show its greatness; and the meaning: where are those who loved one another for My majesty and greatness, not for any aim besides that, of worldly gain or the like; then He the Exalted says: «اليوم أظلهم في ظلي», and the attribution of the shade to Him the Exalted is an attribution of honour, and what is meant is the shade of the Throne; and it came in other than Muslim's narration: «ظل عرشي»; «يوم لا ظل إلا ظلي», that is, there will be no shade on that day except the shade of the Throne of the Most Merciful."
+   ],
+   "backTranslation": "Allah, exalted in His height, calls on the Day of Resurrection among the people of the standing, saying: «أين المتحابون بجلالي؟», asking about them while He knows their place and others of their states; to proclaim their merit in that standing and declare it; to show its greatness; and the meaning: where are those who loved one another for My majesty and greatness, not for any aim besides that, of worldly gain or the like; then He the Exalted says: «اليوم أظلهم في ظلي», and the attribution of the shade to Him the Exalted is an attribution of honour, and what is meant is the shade of the Throne; and it came in other than Muslim's narration: «ظل عرشي»; «يوم لا ظل إلا ظلي», that is, there will be no shade on that day except the shade of the Throne of the Most Merciful.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.qiyamah",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "أين المتحابون بجلالي؟",
+    "اليوم أظلهم في ظلي",
+    "ظل عرشي",
+    "يوم لا ظل إلا ظلي"
+   ],
+   "keptMore": [
+    {
+     "ar": "ظل عرشي",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3369:benefits",
+   "hadith": "3369",
+   "field": "benefits",
+   "ar": [
+    "إثبات صفة الكلام لله تعالى، وأنه يتكلم بمشيئته بصوت وحرف يُسمع.",
+    "الإشادة بمن يفعل الخير، وإبراز مكانتهم في المحافل؛ تشجيعا لغيرهم، هذا إذا لم يترتب على ذلك ضرر.",
+    "فضل الحب في الله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3369",
+   "sentences": [
+    "അല്ലാഹു തആലായ്ക്ക് സംസാരം എന്ന ഗുണം സ്ഥിരപ്പെടുത്തൽ; അവൻ തന്റെ ഇച്ഛ പ്രകാരം കേൾക്കപ്പെടുന്ന ശബ്ദത്തോടെയും അക്ഷരത്തോടെയും സംസാരിക്കുന്നു.",
+    "നന്മ ചെയ്യുന്നവരെ പ്രശംസിക്കലും സദസ്സുകളിൽ അവരുടെ സ്ഥാനം എടുത്തുകാണിക്കലും;",
+    "മറ്റുള്ളവർക്ക് പ്രോത്സാഹനമായി, അതിൽ നിന്ന് ദോഷം ഉണ്ടാകുന്നില്ലെങ്കിൽ.",
+    "അല്ലാഹുവിന് വേണ്ടിയുള്ള സ്നേഹത്തിന്റെ ശ്രേഷ്ഠത."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "അല്ലാഹു തആലായ്ക്ക് സംസാരം എന്ന ഗുണം സ്ഥിരപ്പെടുത്തൽ; അവൻ തന്റെ ഇച്ഛ പ്രകാരം കേൾക്കപ്പെടുന്ന ശബ്ദത്തോടെയും അക്ഷരത്തോടെയും സംസാരിക്കുന്നു.",
+    "നന്മ ചെയ്യുന്നവരെ പ്രശംസിക്കലും സദസ്സുകളിൽ അവരുടെ സ്ഥാനം എടുത്തുകാണിക്കലും; മറ്റുള്ളവർക്ക് പ്രോത്സാഹനമായി, അതിൽ നിന്ന് ദോഷം ഉണ്ടാകുന്നില്ലെങ്കിൽ.",
+    "അല്ലാഹുവിന് വേണ്ടിയുള്ള സ്നേഹത്തിന്റെ ശ്രേഷ്ഠത."
+   ],
+   "backSentences": [
+    "Affirming the attribute of speech for Allah the Exalted, and that He speaks by His will with a voice and letters that are heard.",
+    "Praising those who do good and making their standing prominent in gatherings;",
+    "to encourage others, provided no harm results from that.",
+    "The merit of love for the sake of Allah."
+   ],
+   "backTranslation": "Affirming the attribute of speech for Allah the Exalted, and that He speaks by His will with a voice and letters that are heard. Praising those who do good and making their standing prominent in gatherings; to encourage others, provided no harm results from that. The merit of love for the sake of Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -7382,6 +7708,14 @@
   {
    "id": "3261:sharh",
    "reason": "Sentence 2 quotes in parentheses the Prophet's words on pride «إنه بطر الحق وغمط الناس», and sentence 12 brings unquoted another narration («فيضع الله عليها رجله … وتقول: قط قط»), hadiths with no number in our data: decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3309:benefits",
+   "reason": "Sentence 17 quotes «خذوا عني مناسككم» as a hadith («لحديث»), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3368:sharh",
+   "reason": "Sentence 2 quotes Abu Hurayrah's own words «من قدر على إطالة هذه الغرّة فليفعل», a Companion's report in a wording that stands in no HadeethEnc text in our data (the hadith's own text has «فمن استطاع منكم أن يطيل غرته وتحجيله فليفعل»): decision 37 (a report with no number in our data): left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
