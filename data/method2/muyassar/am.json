@@ -5971,6 +5971,469 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:2:208",
+   "ar": "يا أيها الذين آمنوا بالله ربًا وبمحمد نبيًا ورسولا وبالإسلام دينًا، ادخلوا في جميع شرائع الإسلام، عاملين بجميع أحكامه، ولا تتركوا منها شيئًا، ولا تتبعوا طرق الشيطان فيما يدعوكم إليه من المعاصي. إنه لكم عدو ظاهر العداوة فاحذروه.",
+   "sentences": [
+    "እናንተ በአላህ ጌታነት፣ በሙሐመድ ነቢይነትና መልክተኛነት፣ በእስልምናም ሃይማኖትነት ያመናችሁ ሆይ፣ ወደ እስልምና ሕግጋት ሁሉ ግቡ፤ በድንጋጌዎቹ ሁሉ ሠሪዎች ሆናችሁ፤ ከእነርሱም አንዳችን አትተዉ፤ ወደ እርሱ በሚጠራችሁ ወንጀሎች የሰይጣንን መንገዶች አትከተሉ።",
+    "እርሱ ለእናንተ ጠላትነቱ ግልጽ የሆነ ጠላት ነውና ተጠንቀቁት።"
+   ],
+   "text": "እናንተ በአላህ ጌታነት፣ በሙሐመድ ነቢይነትና መልክተኛነት፣ በእስልምናም ሃይማኖትነት ያመናችሁ ሆይ፣ ወደ እስልምና ሕግጋት ሁሉ ግቡ፤ በድንጋጌዎቹ ሁሉ ሠሪዎች ሆናችሁ፤ ከእነርሱም አንዳችን አትተዉ፤ ወደ እርሱ በሚጠራችሁ ወንጀሎች የሰይጣንን መንገዶች አትከተሉ። እርሱ ለእናንተ ጠላትነቱ ግልጽ የሆነ ጠላት ነውና ተጠንቀቁት።",
+   "backSentences": [
+    "O you who believe in Allah as Lord, in Muhammad as Prophet and Messenger, and in Islam as religion, enter into all the laws of Islam, acting by all its rulings, and do not leave anything of them; and do not follow the ways of Satan in the sins he calls you to.",
+    "He is an enemy to you whose enmity is plain, so beware of him."
+   ],
+   "backTranslation": "O you who believe in Allah as Lord, in Muhammad as Prophet and Messenger, and in Islam as religion, enter into all the laws of Islam, acting by all its rulings, and do not leave anything of them; and do not follow the ways of Satan in the sins he calls you to. He is an enemy to you whose enmity is plain, so beware of him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:209",
+   "ar": "فإن انحرفتم عن طريق الحق، من بعد ما جاءتكم الحجج الواضحة من القرآن والسنة، فاعلموا أن الله عزيز في ملكه لا يفوته شيء، حكيم في أمره ونهيه، يضع كل شيء في موضعه المناسب له.",
+   "sentences": [
+    "ከቁርኣንና ከሱንና ግልጽ ማስረጃዎች ከመጡላችሁ በኋላ ከእውነት መንገድ ብትዘነበሉ፣ አላህ በንግሥናው አሸናፊ፣ ምንም የማያመልጠው፣ በትእዛዙና በክልከላው ጥበበኛ፣ ሁሉንም ነገር በሚገባው ቦታ የሚያኖር መሆኑን ዕወቁ።"
+   ],
+   "text": "ከቁርኣንና ከሱንና ግልጽ ማስረጃዎች ከመጡላችሁ በኋላ ከእውነት መንገድ ብትዘነበሉ፣ አላህ በንግሥናው አሸናፊ፣ ምንም የማያመልጠው፣ በትእዛዙና በክልከላው ጥበበኛ፣ ሁሉንም ነገር በሚገባው ቦታ የሚያኖር መሆኑን ዕወቁ።",
+   "backSentences": [
+    "If you deviate from the path of truth after the clear proofs from the Qur'an and the Sunnah have come to you, know that Allah is Mighty in His dominion, nothing escapes Him, Wise in His command and prohibition, placing everything in its fitting place."
+   ],
+   "backTranslation": "If you deviate from the path of truth after the clear proofs from the Qur'an and the Sunnah have come to you, know that Allah is Mighty in His dominion, nothing escapes Him, Wise in His command and prohibition, placing everything in its fitting place.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:210",
+   "ar": "ما ينتظر هؤلاء المعاندون الكافرون بعد قيام الأدلة البينة إلا أن يأتيهم الله عز وجل على الوجه اللائق به سبحانه في ظُلَل من السحاب يوم القيامة؛ ليفصل بينهم بالقضاء العادل، وأن تأتي الملائكة، وحينئذ يقضي الله تعالى فيهم قضاءه. وإليه وحده ترجع أمور الخلائق جميعها.",
+   "sentences": [
+    "እነዚህ እምቢተኛ ከሓዲዎች ግልጽ ማስረጃዎች ከቆሙ በኋላ፣ አላህ – ልቅና የተገባውና ኃያል የሆነው – ለእርሱ – ጥራት ይገባውና – በሚገባው ሁኔታ በትንሣኤ ቀን ከደመና በሆኑ ጥላዎች ውስጥ ሊመጣቸው እንጂ ምንን ይጠባበቃሉ?",
+    "በመካከላቸው በፍትሐዊ ፍርድ ሊለይ፣ መላእክትም ሊመጡ፤ በዚያን ጊዜም አላህ – ከፍ ያለው – በእነርሱ ላይ ፍርዱን ይፈርዳል።",
+    "የፍጡራን ጉዳዮች ሁሉ ወደ እርሱ ብቻ ይመለሳሉ።"
+   ],
+   "text": "እነዚህ እምቢተኛ ከሓዲዎች ግልጽ ማስረጃዎች ከቆሙ በኋላ፣ አላህ – ልቅና የተገባውና ኃያል የሆነው – ለእርሱ – ጥራት ይገባውና – በሚገባው ሁኔታ በትንሣኤ ቀን ከደመና በሆኑ ጥላዎች ውስጥ ሊመጣቸው እንጂ ምንን ይጠባበቃሉ? በመካከላቸው በፍትሐዊ ፍርድ ሊለይ፣ መላእክትም ሊመጡ፤ በዚያን ጊዜም አላህ – ከፍ ያለው – በእነርሱ ላይ ፍርዱን ይፈርዳል። የፍጡራን ጉዳዮች ሁሉ ወደ እርሱ ብቻ ይመለሳሉ።",
+   "backSentences": [
+    "What do these obstinate disbelievers wait for, after the clear proofs have been established, but that Allah – Mighty and Majestic – comes to them in the manner befitting Him – glory be to Him – in shadows of clouds on the Day of Resurrection?",
+    "To judge between them with a just judgement, and that the angels come; and then Allah – the Exalted – passes His judgement on them.",
+    "And to Him alone return all the affairs of creation."
+   ],
+   "backTranslation": "What do these obstinate disbelievers wait for, after the clear proofs have been established, but that Allah – Mighty and Majestic – comes to them in the manner befitting Him – glory be to Him – in shadows of clouds on the Day of Resurrection? To judge between them with a just judgement, and that the angels come; and then Allah – the Exalted – passes His judgement on them. And to Him alone return all the affairs of creation.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.malaikah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:211",
+   "ar": "سل -أيها الرسول- بني إسرائيل المعاندين لك: كم أعطيناهم من آيات واضحات في كتبهم تهديهم إلى الحق، فكفروا بها كلها، وأعرضوا عنها، وحَرَّفوها عن مواضعها. ومن يبدل نعمة الله -وهي دينه- ويكفر بها من بعد معرفتها، وقيام الحجة عليه بها، فإن الله تعالى شديد العقاب له.",
+   "sentences": [
+    "መልክተኛው ሆይ፣ አንተን የሚቃወሙትን የእስራኤልን ልጆች ጠይቃቸው፤ ወደ እውነት የሚመሩአቸውን ስንት ግልጽ አንቀጾችን በመጻሕፍቶቻቸው ውስጥ ሰጠናቸው፤ በሁሉም ካዱ፣ ከእነርሱም ዞሩ፣ ከቦታዎቻቸውም አጣመሟቸው።",
+    "“የአላህንም ጸጋ ከመጣችለት በኋላ የሚለውጥ ሰው” [አል-በቀራ 2:211፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ጸጋው ሃይማኖቱ ነው –፣ ካወቃትና ማስረጃውም በእርሱ ላይ ከቆመበት በኋላ የካዳት፣ አላህ – ከፍ ያለው – ለእርሱ ቅጣተ ብርቱ ነው።"
+   ],
+   "text": "መልክተኛው ሆይ፣ አንተን የሚቃወሙትን የእስራኤልን ልጆች ጠይቃቸው፤ ወደ እውነት የሚመሩአቸውን ስንት ግልጽ አንቀጾችን በመጻሕፍቶቻቸው ውስጥ ሰጠናቸው፤ በሁሉም ካዱ፣ ከእነርሱም ዞሩ፣ ከቦታዎቻቸውም አጣመሟቸው። “የአላህንም ጸጋ ከመጣችለት በኋላ የሚለውጥ ሰው” [አል-በቀራ 2:211፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ጸጋው ሃይማኖቱ ነው –፣ ካወቃትና ማስረጃውም በእርሱ ላይ ከቆመበት በኋላ የካዳት፣ አላህ – ከፍ ያለው – ለእርሱ ቅጣተ ብርቱ ነው።",
+   "backSentences": [
+    "O Messenger, ask the Children of Israel who oppose you how many clear signs We gave them in their books guiding them to the truth; they disbelieved in all of them, turned away from them and distorted them from their places.",
+    "\"And whoever changes the favour of Allah after it has come to him\" [2:211, translation of the meanings by Sadiq] – the favour is His religion –, and disbelieves in it after knowing it and after the proof has been established against him, then Allah – the Exalted – is severe in punishment to him."
+   ],
+   "backTranslation": "O Messenger, ask the Children of Israel who oppose you how many clear signs We gave them in their books guiding them to the truth; they disbelieved in all of them, turned away from them and distorted them from their places. \"And whoever changes the favour of Allah after it has come to him\" [2:211, translation of the meanings by Sadiq] – the favour is His religion –, and disbelieves in it after knowing it and after the proof has been established against him, then Allah – the Exalted – is severe in punishment to him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:211",
+     "sura": 2,
+     "aya": 211,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "የአላህንም ጸጋ ከመጣችለት በኋላ የሚለውጥ ሰው",
+     "ar": "وَمَن يُبَدِّلْ نِعْمَةَ اللَّهِ مِن بَعْدِ مَا جَاءَتْهُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:212",
+   "ar": "حُسِّن للذين جحدوا وحدانية الله الحياةُ الدنيا وما فيها من الشهوات والملذات، وهم يستهزئون بالمؤمنين. وهؤلاء الذين يخشون ربهم فوق جميع الكفار يوم القيامة؛ حيث يدخلهم الله أعلى درجات الجنة، وينزل الكافرين أسفل دركات النار. والله يرزق مَن يشاء مِن خلقه بغير حساب.",
+   "sentences": [
+    "ለእነዚያ የአላህን አንድነት ለካዱት ቅርቢቱ ዓለም ሕይወትና በውስጧ ያሉ ፍላጎቶችና ተድላዎች ተሸለሙላቸው፤ እነርሱም በምእምናን ይሳለቃሉ።",
+    "እነዚህ ጌታቸውን የሚፈሩት በትንሣኤ ቀን ከከሓዲዎች ሁሉ በላይ ናቸው፤",
+    "አላህ ከገነት ደረጃዎች ከፍተኛውን ያስገባቸዋልና፣ ከሓዲዎችንም ከእሳት ደረጃዎች ዝቅተኛው ውስጥ ያወርዳቸዋልና።",
+    "“አላህም ለሚሻው ሰው ያለ ግምት ይሰጣል” [አል-በቀራ 2:212፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከፍጡራኑ ለሚሻው ይለግሳል –።"
+   ],
+   "text": "ለእነዚያ የአላህን አንድነት ለካዱት ቅርቢቱ ዓለም ሕይወትና በውስጧ ያሉ ፍላጎቶችና ተድላዎች ተሸለሙላቸው፤ እነርሱም በምእምናን ይሳለቃሉ። እነዚህ ጌታቸውን የሚፈሩት በትንሣኤ ቀን ከከሓዲዎች ሁሉ በላይ ናቸው፤ አላህ ከገነት ደረጃዎች ከፍተኛውን ያስገባቸዋልና፣ ከሓዲዎችንም ከእሳት ደረጃዎች ዝቅተኛው ውስጥ ያወርዳቸዋልና። “አላህም ለሚሻው ሰው ያለ ግምት ይሰጣል” [አል-በቀራ 2:212፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከፍጡራኑ ለሚሻው ይለግሳል –።",
+   "backSentences": [
+    "For those who denied the oneness of Allah, the life of this world and what is in it of desires and pleasures have been made attractive, and they mock the believers.",
+    "These who fear their Lord are above all the disbelievers on the Day of Resurrection;",
+    "since Allah admits them to the highest ranks of Paradise and sends the disbelievers down to the lowest depths of the Fire.",
+    "\"And Allah gives to whom He wills without measure\" [2:212, translation of the meanings by Sadiq] – He provides for whom He wills of His creation –."
+   ],
+   "backTranslation": "For those who denied the oneness of Allah, the life of this world and what is in it of desires and pleasures have been made attractive, and they mock the believers. These who fear their Lord are above all the disbelievers on the Day of Resurrection; since Allah admits them to the highest ranks of Paradise and sends the disbelievers down to the lowest depths of the Fire. \"And Allah gives to whom He wills without measure\" [2:212, translation of the meanings by Sadiq] – He provides for whom He wills of His creation –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jannah",
+    "m.kuffar",
+    "m.muminun",
+    "m.nar",
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:212",
+     "sura": 2,
+     "aya": 212,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህም ለሚሻው ሰው ያለ ግምት ይሰጣል",
+     "ar": "وَاللَّهُ يَرْزُقُ مَن يَشَاءُ بِغَيْرِ حِسَابٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:213",
+   "ar": "كان الناس جماعة واحدة، متفقين على الإيمان بالله ثم اختلفوا في دينهم، فبعث الله النبيين دعاة لدين الله، مبشرين مَن أطاع الله بالجنة، ومحذرين من كفر به وعصاه النار، وأنزل معهم الكتب السماوية بالحق الذي اشتملت عليه؛ ليحكموا بما فيها بين الناس فيما اختلفوا فيه، وما اخْتَلَف في أمر محمد صلى الله عليه وسلم وكتابه ظلمًا وحسدًا إلا الذين أعطاهم الله التوراة، وعرفوا ما فيها من الحجج والأحكام، فوفَّق الله المؤمنين بفضله إلى تمييز الحق من الباطل، ومعرفة ما اختلفوا فيه. والله يوفِّق من يشاء من عباده إلى طريق مستقيم.",
+   "sentences": [
+    "ሰዎች በአላህ በማመን ላይ የተስማሙ አንድ ቡድን ነበሩ፤ ከዚያም በሃይማኖታቸው ተለያዩ፤ አላህም ነቢያትን ወደ አላህ ሃይማኖት ጠሪዎች፣ አላህን የታዘዘን በገነት አብሳሪዎች፣ በእርሱ የካደንና ያመጸውንም ከእሳት አስፈራሪዎች አድርጎ ላከ፤ ከእነርሱም ጋር ሰማያዊ መጻሕፍትን በያዙት እውነት አወረደ፤",
+    "“ከእነርሱም ጋር መጻሕፍትን በሰዎቹ መካከል በዚያ በርሱ በተለያዩበት ነገር ይፈርድ ዘንድ በእውነት አወረደ፡፡ በእርሱም (በሃይማኖት) ግልጽ አስረጂዎች ከመጡላቸው በኋላ በመካከላቸው ለኾነው ምቀኝነት እነዚያው የተሰጡት እንጂ አልተለያዩበትም” [አል-በቀራ 2:213፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በውስጣቸው ባለው እንዲፈርዱ፤ በሙሐመድ ﷺ ጉዳይና በመጽሐፉም በበደልና በምቀኝነት የተለያዩት አላህ ተውራትን የሰጣቸውና በውስጧ ያሉትን ማስረጃዎችና ድንጋጌዎች ያወቁት ብቻ ናቸው –፤ አላህም ምእምናንን በችሮታው እውነትን ከውሸት ለመለየትና የተለያዩበትን ለማወቅ አገጣጠማቸው።",
+    "አላህም ከባሮቹ የሚሻውን ወደ ቀጥተኛ መንገድ ያገጥማል።"
+   ],
+   "text": "ሰዎች በአላህ በማመን ላይ የተስማሙ አንድ ቡድን ነበሩ፤ ከዚያም በሃይማኖታቸው ተለያዩ፤ አላህም ነቢያትን ወደ አላህ ሃይማኖት ጠሪዎች፣ አላህን የታዘዘን በገነት አብሳሪዎች፣ በእርሱ የካደንና ያመጸውንም ከእሳት አስፈራሪዎች አድርጎ ላከ፤ ከእነርሱም ጋር ሰማያዊ መጻሕፍትን በያዙት እውነት አወረደ፤ “ከእነርሱም ጋር መጻሕፍትን በሰዎቹ መካከል በዚያ በርሱ በተለያዩበት ነገር ይፈርድ ዘንድ በእውነት አወረደ፡፡ በእርሱም (በሃይማኖት) ግልጽ አስረጂዎች ከመጡላቸው በኋላ በመካከላቸው ለኾነው ምቀኝነት እነዚያው የተሰጡት እንጂ አልተለያዩበትም” [አል-በቀራ 2:213፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በውስጣቸው ባለው እንዲፈርዱ፤ በሙሐመድ ﷺ ጉዳይና በመጽሐፉም በበደልና በምቀኝነት የተለያዩት አላህ ተውራትን የሰጣቸውና በውስጧ ያሉትን ማስረጃዎችና ድንጋጌዎች ያወቁት ብቻ ናቸው –፤ አላህም ምእምናንን በችሮታው እውነትን ከውሸት ለመለየትና የተለያዩበትን ለማወቅ አገጣጠማቸው። አላህም ከባሮቹ የሚሻውን ወደ ቀጥተኛ መንገድ ያገጥማል።",
+   "backSentences": [
+    "People were one group, agreed on faith in Allah; then they differed in their religion, and Allah sent the Prophets as callers to the religion of Allah, giving glad tidings of Paradise to whoever obeyed Allah and warning of the Fire whoever disbelieved in Him and disobeyed Him; and He sent down with them the heavenly Books with the truth they contained;",
+    "\"and He sent down with them the Books in truth, to judge between the people in that wherein they differed. And none differed over it, out of envy among themselves, except those who were given it, after clear proofs had come to them\" [2:213, translation of the meanings by Sadiq] – so that they judge by what is in them; and none differed over the matter of Muhammad ﷺ and his Book, out of wrongdoing and envy, except those to whom Allah gave the Torah and who knew its proofs and rulings –; and Allah, by His bounty, guided the believers to distinguish truth from falsehood and to know what they had differed over.",
+    "And Allah guides whom He wills of His servants to a straight path."
+   ],
+   "backTranslation": "People were one group, agreed on faith in Allah; then they differed in their religion, and Allah sent the Prophets as callers to the religion of Allah, giving glad tidings of Paradise to whoever obeyed Allah and warning of the Fire whoever disbelieved in Him and disobeyed Him; and He sent down with them the heavenly Books with the truth they contained; \"and He sent down with them the Books in truth, to judge between the people in that wherein they differed. And none differed over it, out of envy among themselves, except those who were given it, after clear proofs had come to them\" [2:213, translation of the meanings by Sadiq] – so that they judge by what is in them; and none differed over the matter of Muhammad ﷺ and his Book, out of wrongdoing and envy, except those to whom Allah gave the Torah and who knew its proofs and rulings –; and Allah, by His bounty, guided the believers to distinguish truth from falsehood and to know what they had differed over. And Allah guides whom He wills of His servants to a straight path.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.jannah",
+    "m.muminun",
+    "m.nar",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:213",
+     "sura": 2,
+     "aya": 213,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ከእነርሱም ጋር መጻሕፍትን በሰዎቹ መካከል በዚያ በርሱ በተለያዩበት ነገር ይፈርድ ዘንድ በእውነት አወረደ፡፡ በእርሱም (በሃይማኖት) ግልጽ አስረጂዎች ከመጡላቸው በኋላ በመካከላቸው ለኾነው ምቀኝነት እነዚያው የተሰጡት እንጂ አልተለያዩበትም",
+     "ar": "وَأَنزَلَ مَعَهُمُ الْكِتَابَ بِالْحَقِّ لِيَحْكُمَ بَيْنَ النَّاسِ فِيمَا اخْتَلَفُوا فِيهِ وَمَا اخْتَلَفَ فِيهِ إِلَّا الَّذِينَ أُوتُوهُ مِن بَعْدِ مَا جَاءَتْهُمُ الْبَيِّنَاتُ بَغْيًا بَيْنَهُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:214",
+   "ar": "بل أظننتم -أيها المؤمنون- أن تدخلوا الجنة، ولمَّا يصبكم من الابتلاء مثل ما أصاب المؤمنين الذين مضوا من قبلكم: من الفقر والأمراض والخوف والرعب، وزُلزلوا بأنواع المخاوف، حتى قال رسولهم والمؤمنون معه -على سبيل الاستعجال للنصر من الله تعالى-: متى نصر الله؟ ألا إن نصر الله قريب من المؤمنين.",
+   "sentences": [
+    "ምእምናን ሆይ፣ ከእናንተ በፊት ያለፉትን ምእምናን ያገኛቸው የመሰለ ፈተና ሳያገኛችሁ ገነትን የምትገቡ መሰላችሁን? ድህነት፣ በሽታ፣ ፍርሃትና ሽብር፤ በልዩ ልዩ አስፈሪ ነገሮችም ተናወጡ፤ “መልክተኛውና እነዚያ ከርሱ ጋር ያመኑት «የአላህ እርዳታ መቼ ነው?»” [አል-በቀራ 2:214፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] እስከሚሉ ድረስ – ከአላህ – ከፍ ያለው – እርዳታን ለማቻኮል መንገድ –።",
+    "“ንቁ! የአላህ እርዳታ በእርግጥ ቅርብ ነው” [አል-በቀራ 2:214፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ለምእምናን –።"
+   ],
+   "text": "ምእምናን ሆይ፣ ከእናንተ በፊት ያለፉትን ምእምናን ያገኛቸው የመሰለ ፈተና ሳያገኛችሁ ገነትን የምትገቡ መሰላችሁን? ድህነት፣ በሽታ፣ ፍርሃትና ሽብር፤ በልዩ ልዩ አስፈሪ ነገሮችም ተናወጡ፤ “መልክተኛውና እነዚያ ከርሱ ጋር ያመኑት «የአላህ እርዳታ መቼ ነው?»” [አል-በቀራ 2:214፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] እስከሚሉ ድረስ – ከአላህ – ከፍ ያለው – እርዳታን ለማቻኮል መንገድ –። “ንቁ! የአላህ እርዳታ በእርግጥ ቅርብ ነው” [አል-በቀራ 2:214፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ለምእምናን –።",
+   "backSentences": [
+    "O believers, did you think that you would enter Paradise while there has not yet come upon you the like of the trial that befell the believers who passed before you: poverty, illness, fear and terror; and they were shaken by all kinds of fears, until \"the Messenger and those who believed with him said: When is the help of Allah\" [2:214, translation of the meanings by Sadiq] – by way of seeking to hasten the help of Allah – the Exalted –?",
+    "\"Behold, the help of Allah is indeed near\" [2:214, translation of the meanings by Sadiq] – to the believers –."
+   ],
+   "backTranslation": "O believers, did you think that you would enter Paradise while there has not yet come upon you the like of the trial that befell the believers who passed before you: poverty, illness, fear and terror; and they were shaken by all kinds of fears, until \"the Messenger and those who believed with him said: When is the help of Allah\" [2:214, translation of the meanings by Sadiq] – by way of seeking to hasten the help of Allah – the Exalted –? \"Behold, the help of Allah is indeed near\" [2:214, translation of the meanings by Sadiq] – to the believers –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:214",
+     "sura": 2,
+     "aya": 214,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "መልክተኛውና እነዚያ ከርሱ ጋር ያመኑት «የአላህ እርዳታ መቼ ነው?»",
+     "ar": "الرَّسُولُ وَالَّذِينَ آمَنُوا مَعَهُ مَتَىٰ نَصْرُ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:214",
+     "sura": 2,
+     "aya": 214,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ንቁ! የአላህ እርዳታ በእርግጥ ቅርብ ነው",
+     "ar": "أَلَا إِنَّ نَصْرَ اللَّهِ قَرِيبٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:215",
+   "ar": "يسألك أصحابك -أيها النبي- أي شيء ينفقون من أصناف أموالهم تقربًا إلى الله تعالى، وعلى مَن ينفقون؟ قل لهم: أنفقوا أيَّ خير يتيسر لكم من أصناف المال الحلال الطيب، واجعلوا نفقتكم للوالدين، والأقربين من أهلكم وذوي أرحامكم، واليتامى، والفقراء، والمسافر المحتاج الذي بَعُدَ عن أهله وماله. وما تفعلوا من خير فإن الله تعالى به عليم.",
+   "sentences": [
+    "ነቢዩ ሆይ፣ ባልደረቦችህ ወደ አላህ – ከፍ ያለው – ለመቃረብ ከገንዘቦቻቸው ዓይነቶች ምንን እንደሚለግሱና ለማን እንደሚለግሱ ይጠይቁሃል።",
+    "እንዲህ በላቸው፡- ከተፈቀደው ንጹሕ የገንዘብ ዓይነቶች የተገራላችሁን ማንኛውንም መልካም ነገር ለግሱ፤ ልግስናችሁንም ለወላጆች፣ ከቤተሰቦቻችሁና ከዝምድና ባለቤቶቻችሁ ለቅርብ ዘመዶች፣ ለየቲሞች፣ ለድሆችና ከቤተሰቡና ከገንዘቡ ለራቀ ችግረኛ መንገደኛ አድርጉ።",
+    "“ከበጎ ነገርም ማንኛውንም ብትሠሩ አላህ እርሱን ዐዋቂ ነው” [አል-በቀራ 2:215፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – አላህ – ከፍ ያለው – ያውቀዋል –።"
+   ],
+   "text": "ነቢዩ ሆይ፣ ባልደረቦችህ ወደ አላህ – ከፍ ያለው – ለመቃረብ ከገንዘቦቻቸው ዓይነቶች ምንን እንደሚለግሱና ለማን እንደሚለግሱ ይጠይቁሃል። እንዲህ በላቸው፡- ከተፈቀደው ንጹሕ የገንዘብ ዓይነቶች የተገራላችሁን ማንኛውንም መልካም ነገር ለግሱ፤ ልግስናችሁንም ለወላጆች፣ ከቤተሰቦቻችሁና ከዝምድና ባለቤቶቻችሁ ለቅርብ ዘመዶች፣ ለየቲሞች፣ ለድሆችና ከቤተሰቡና ከገንዘቡ ለራቀ ችግረኛ መንገደኛ አድርጉ። “ከበጎ ነገርም ማንኛውንም ብትሠሩ አላህ እርሱን ዐዋቂ ነው” [አል-በቀራ 2:215፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – አላህ – ከፍ ያለው – ያውቀዋል –።",
+   "backSentences": [
+    "O Prophet, your companions ask you what they should spend of their kinds of wealth, seeking nearness to Allah – the Exalted –, and on whom they should spend.",
+    "Say to them: Spend whatever good is easy for you of the kinds of lawful, pure wealth, and make your spending for parents, for near relatives of your families and kin, for orphans, for the poor, and for the needy traveller who is far from his family and wealth.",
+    "\"And whatever good thing you do, Allah knows it\" [2:215, translation of the meanings by Sadiq] – Allah – the Exalted – knows it –."
+   ],
+   "backTranslation": "O Prophet, your companions ask you what they should spend of their kinds of wealth, seeking nearness to Allah – the Exalted –, and on whom they should spend. Say to them: Spend whatever good is easy for you of the kinds of lawful, pure wealth, and make your spending for parents, for near relatives of your families and kin, for orphans, for the poor, and for the needy traveller who is far from his family and wealth. \"And whatever good thing you do, Allah knows it\" [2:215, translation of the meanings by Sadiq] – Allah – the Exalted – knows it –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:215",
+     "sura": 2,
+     "aya": 215,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ከበጎ ነገርም ማንኛውንም ብትሠሩ አላህ እርሱን ዐዋቂ ነው",
+     "ar": "وَمَا تَفْعَلُوا مِنْ خَيْرٍ فَإِنَّ اللَّهَ بِهِ عَلِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:216",
+   "ar": "فرض الله عليكم -أيها المؤمنون- قتال الكفار، والقتال مكروه لكم من جهة الطبع؛ لمشقته وكثرة مخاطره، وقد تكرهون شيئًا وهو في حقيقته خير لكم، وقد تحبون شيئًا لما فيه من الراحة أو اللذة العاجلة، وهو شر لكم. والله تعالى يعلم ما هو خير لكم، وأنتم لا تعلمون ذلك. فبادروا إلى الجهاد في سبيله.",
+   "sentences": [
+    "ምእምናን ሆይ፣ አላህ በእናንተ ላይ ከሓዲዎችን መጋደልን ግዴታ አደረገ፤ መጋደልም በተፈጥሮ በኩል ለእናንተ የተጠላ ነው፤",
+    "በችግሩና በአደጋዎቹ ብዛት የተነሳ፤ አንድን ነገር ትጠሉት ይሆናል፤ እርሱ ግን በእውነቱ ለእናንተ የተሻለ ነው፤ አንድንም ነገር በውስጡ ባለው እረፍት ወይም ፈጣን ተድላ የተነሳ ትወዱት ይሆናል፤ እርሱ ግን ለእናንተ መጥፎ ነው።",
+    "አላህ – ከፍ ያለው – ለእናንተ የተሻለውን ያውቃል፤ እናንተ ግን ያንን አታውቁም።",
+    "ስለዚህ በመንገዱ ወደ መታገል ተሽቀዳደሙ።"
+   ],
+   "text": "ምእምናን ሆይ፣ አላህ በእናንተ ላይ ከሓዲዎችን መጋደልን ግዴታ አደረገ፤ መጋደልም በተፈጥሮ በኩል ለእናንተ የተጠላ ነው፤ በችግሩና በአደጋዎቹ ብዛት የተነሳ፤ አንድን ነገር ትጠሉት ይሆናል፤ እርሱ ግን በእውነቱ ለእናንተ የተሻለ ነው፤ አንድንም ነገር በውስጡ ባለው እረፍት ወይም ፈጣን ተድላ የተነሳ ትወዱት ይሆናል፤ እርሱ ግን ለእናንተ መጥፎ ነው። አላህ – ከፍ ያለው – ለእናንተ የተሻለውን ያውቃል፤ እናንተ ግን ያንን አታውቁም። ስለዚህ በመንገዱ ወደ መታገል ተሽቀዳደሙ።",
+   "backSentences": [
+    "O believers, Allah has made fighting the disbelievers obligatory on you, and fighting is disliked by you by nature;",
+    "because of its hardship and its many dangers; you may dislike a thing while in reality it is better for you, and you may love a thing for the rest or quick pleasure in it while it is bad for you.",
+    "Allah – the Exalted – knows what is better for you, and you do not know that.",
+    "So hasten to strive in His way."
+   ],
+   "backTranslation": "O believers, Allah has made fighting the disbelievers obligatory on you, and fighting is disliked by you by nature; because of its hardship and its many dangers; you may dislike a thing while in reality it is better for you, and you may love a thing for the rest or quick pleasure in it while it is bad for you. Allah – the Exalted – knows what is better for you, and you do not know that. So hasten to strive in His way.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:217",
+   "ar": "يسألك المشركون -أيها الرسول- عن الشهر الحرام: هل يحل فيه القتال؟ قل لهم: القتال في الشهر الحرام عظيم عند الله استحلاله وسفك الدماء فيه، ومَنْعكم الناس من دخول الإسلام بالتعذيب والتخويف، وجحودكم بالله وبرسوله وبدينه، ومَنْع المسلمين من دخول المسجد الحرام، وإخراج النبي والمهاجرين منه وهم أهله وأولياؤه، ذلك أكبر ذنبًا، وأعظم جرمًا عند الله من القتال في الشهر الحرام. والشرك الذي أنتم فيه أكبر وأشد من القتل في الشهر الحرام. وهؤلاء الكفار لم يرتدعوا عن جرائمهم، بل هم مستمرون عليها، ولا يزالون يقاتلونكم حتى يردوكم عن الإسلام إلى الكفر إن استطاعوا تحقيق ذلك. ومن أطاعهم منكم -أيها المسلمون- وارتدَّ عن دينه فمات على الكفر، فقد ذهب عمله في الدنيا والآخرة، وصار من الملازمين لنار جهنم لا يخرج منها أبدًا.",
+   "sentences": [
+    "መልክተኛው ሆይ፣ አጋሪዎች ስለ ተከበረው ወር፡- በእርሱ ውስጥ መጋደል ይፈቀዳልን? ብለው ይጠይቁሃል።",
+    "እንዲህ በላቸው፡- በተከበረው ወር መጋደል፣ እርሱን መፍቀድና በውስጡ ደም ማፍሰስ በአላህ ዘንድ ታላቅ ነው፤ ሰዎችን በማሰቃየትና በማስፈራራት ወደ እስልምና ከመግባት ማገዳችሁ፣ በአላህ፣ በመልክተኛውና በሃይማኖቱ መካዳችሁ፣ ሙስሊሞችን ወደ ተከበረው መስጊድ ከመግባት ማገዳችሁ፣ ነቢዩንና ስደተኞቹን – እነርሱ ባለቤቶቹና ወዳጆቹ ሲሆኑ – ከእርሱ ማውጣታችሁ ግን በአላህ ዘንድ በተከበረው ወር ከመጋደል ይበልጥ ታላቅ ኃጢአትና ይበልጥ ከባድ ወንጀል ነው።",
+    "እናንተ ያላችሁበት ማጋራትም በተከበረው ወር ከመግደል ይበልጥ ታላቅና ብርቱ ነው።",
+    "እነዚህ ከሓዲዎች ከወንጀሎቻቸው አልተገቱም፤ ይልቁንም በእነርሱ ላይ የቀጠሉ ናቸው፤ “ቢችሉ ከሃይማኖታችሁ እስከሚመልሳችሁ ድረስ የሚዋጉዋችሁ ከመሆን አይቦዝኑም” [አል-በቀራ 2:217፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከእስልምና ወደ ክህደት –።",
+    "ሙስሊሞች ሆይ፣ ከእናንተ የታዘዛቸውና ከሃይማኖቱ የተመለሰ፣ በክህደትም ላይ የሞተ ሰው ሥራው በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ጠፍቷል፤ ከገሀነም እሳት ከማይለዩት ሆኗል፤ ከእርሷ ፈጽሞ አይወጣም።"
+   ],
+   "text": "መልክተኛው ሆይ፣ አጋሪዎች ስለ ተከበረው ወር፡- በእርሱ ውስጥ መጋደል ይፈቀዳልን? ብለው ይጠይቁሃል። እንዲህ በላቸው፡- በተከበረው ወር መጋደል፣ እርሱን መፍቀድና በውስጡ ደም ማፍሰስ በአላህ ዘንድ ታላቅ ነው፤ ሰዎችን በማሰቃየትና በማስፈራራት ወደ እስልምና ከመግባት ማገዳችሁ፣ በአላህ፣ በመልክተኛውና በሃይማኖቱ መካዳችሁ፣ ሙስሊሞችን ወደ ተከበረው መስጊድ ከመግባት ማገዳችሁ፣ ነቢዩንና ስደተኞቹን – እነርሱ ባለቤቶቹና ወዳጆቹ ሲሆኑ – ከእርሱ ማውጣታችሁ ግን በአላህ ዘንድ በተከበረው ወር ከመጋደል ይበልጥ ታላቅ ኃጢአትና ይበልጥ ከባድ ወንጀል ነው። እናንተ ያላችሁበት ማጋራትም በተከበረው ወር ከመግደል ይበልጥ ታላቅና ብርቱ ነው። እነዚህ ከሓዲዎች ከወንጀሎቻቸው አልተገቱም፤ ይልቁንም በእነርሱ ላይ የቀጠሉ ናቸው፤ “ቢችሉ ከሃይማኖታችሁ እስከሚመልሳችሁ ድረስ የሚዋጉዋችሁ ከመሆን አይቦዝኑም” [አል-በቀራ 2:217፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከእስልምና ወደ ክህደት –። ሙስሊሞች ሆይ፣ ከእናንተ የታዘዛቸውና ከሃይማኖቱ የተመለሰ፣ በክህደትም ላይ የሞተ ሰው ሥራው በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ጠፍቷል፤ ከገሀነም እሳት ከማይለዩት ሆኗል፤ ከእርሷ ፈጽሞ አይወጣም።",
+   "backSentences": [
+    "O Messenger, the polytheists ask you about the sacred month: Is fighting in it lawful?",
+    "Say to them: Fighting in the sacred month, making it lawful and shedding blood in it, is grave with Allah; but your barring people from entering Islam by torture and intimidation, your disbelief in Allah, His Messenger and His religion, your barring the Muslims from entering the Sacred Mosque, and your expelling the Prophet and the Emigrants from it – while they are its people and its friends –, that is a greater sin and a graver crime with Allah than fighting in the sacred month.",
+    "And the association of partners in which you are is greater and more severe than killing in the sacred month.",
+    "These disbelievers have not been deterred from their crimes; rather they persist in them; \"they will not cease fighting you until they turn you back from your religion, if they are able\" [2:217, translation of the meanings by Sadiq] – from Islam to disbelief –.",
+    "O Muslims, whoever of you obeys them, turns back from his religion and dies in disbelief, his work in this world and the Hereafter has been lost, and he has become of those who never leave the fire of Hell; he will never come out of it."
+   ],
+   "backTranslation": "O Messenger, the polytheists ask you about the sacred month: Is fighting in it lawful? Say to them: Fighting in the sacred month, making it lawful and shedding blood in it, is grave with Allah; but your barring people from entering Islam by torture and intimidation, your disbelief in Allah, His Messenger and His religion, your barring the Muslims from entering the Sacred Mosque, and your expelling the Prophet and the Emigrants from it – while they are its people and its friends –, that is a greater sin and a graver crime with Allah than fighting in the sacred month. And the association of partners in which you are is greater and more severe than killing in the sacred month. These disbelievers have not been deterred from their crimes; rather they persist in them; \"they will not cease fighting you until they turn you back from your religion, if they are able\" [2:217, translation of the meanings by Sadiq] – from Islam to disbelief –. O Muslims, whoever of you obeys them, turns back from his religion and dies in disbelief, his work in this world and the Hereafter has been lost, and he has become of those who never leave the fire of Hell; he will never come out of it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.islam",
+    "m.jahannam",
+    "m.kuffar",
+    "m.mushrikun",
+    "m.nabi",
+    "m.rasul",
+    "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:217",
+     "sura": 2,
+     "aya": 217,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ቢችሉ ከሃይማኖታችሁ እስከሚመልሳችሁ ድረስ የሚዋጉዋችሁ ከመሆን አይቦዝኑም",
+     "ar": "وَلَا يَزَالُونَ يُقَاتِلُونَكُمْ حَتَّىٰ يَرُدُّوكُمْ عَن دِينِكُمْ إِنِ اسْتَطَاعُوا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:218",
+   "ar": "إن الذين صَدَّقوا بالله ورسوله وعملوا بشرعه والذين تركوا ديارهم، وجاهدوا في سبيل الله، أولئك يطمعون في فضل الله وثوابه. والله غفور لذنوب عباده المؤمنين، رحيم بهم رحمة واسعة.",
+   "sentences": [
+    "እነዚያ በአላህና በመልክተኛው ያመኑ፣ በሕጉም የሠሩ፣ እነዚያም አገሮቻቸውን የተዉና በአላህ መንገድ የታገሉ፣ እነዚያ የአላህን ችሮታና ምንዳ ይከጅላሉ።",
+    "አላህም ለምእምናን ባሮቹ ኃጢአቶች መሓሪ፣ ለእነርሱ ሰፊ እዝነት አዛኝ ነው።"
+   ],
+   "text": "እነዚያ በአላህና በመልክተኛው ያመኑ፣ በሕጉም የሠሩ፣ እነዚያም አገሮቻቸውን የተዉና በአላህ መንገድ የታገሉ፣ እነዚያ የአላህን ችሮታና ምንዳ ይከጅላሉ። አላህም ለምእምናን ባሮቹ ኃጢአቶች መሓሪ፣ ለእነርሱ ሰፊ እዝነት አዛኝ ነው።",
+   "backSentences": [
+    "Those who believed in Allah and His Messenger and acted by His law, and those who left their homes and strove in the way of Allah, those hope for the bounty of Allah and His reward.",
+    "And Allah is Forgiving of the sins of His believing servants, Merciful to them with vast mercy."
+   ],
+   "backTranslation": "Those who believed in Allah and His Messenger and acted by His law, and those who left their homes and strove in the way of Allah, those hope for the bounty of Allah and His reward. And Allah is Forgiving of the sins of His believing servants, Merciful to them with vast mercy.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:219",
+   "ar": "يسألك المسلمون -أيها النبي- عن حكم تعاطي الخمر شربًا وبيعًا وشراءً، والخمر كل مسكر خامر العقل وغطاه مشروبًا كان أو مأكولا ويسألونك عن حكم القمار -وهو أَخْذُ المال أو إعطاؤه بالمقامرة وهي المغالبات التي فيها عوض من الطرفين-، قل لهم: في ذلك أضرار ومفاسد كثيرة في الدين والدنيا، والعقول والأموال، وفيهما منافع للناس من جهة كسب الأموال وغيرها، وإثمهما أكبر من نفعهما؛ إذ يصدَّان عن ذكر الله وعن الصلاة، ويوقعان العداوة والبغضاء بين الناس، ويتلفان المال. وكان هذا تمهيدًا لتحريمهما. ويسألونك عن القَدْر الذي ينفقونه من أموالهم تبرعًا وصدقة، قل لهم: أنفقوا القَدْر الذي يزيد على حاجتكم. مثل ذلك البيان الواضح يبيِّن الله لكم الآيات وأحكام الشريعة؛ لكي تتفكروا فيما ينفعكم في الدنيا والآخرة. ويسألونك -أيها النبي- عن اليتامى كيف يتصرفون معهم في معاشهم وأموالهم؟ قل لهم: إصلاحكم لهم خير، فافعلوا الأنفع لهم دائمًا، وإن تخالطوهم في سائر شؤون المعاش فهم إخوانكم في الدين. وعلى الأخ أن يرعى مصلحة أخيه. والله يعلم المضيع لأموال اليتامى من الحريص على إصلاحها. ولو شاء الله لضيَّق وشقَّ عليكم بتحريم المخالطة. إن الله عزيز في ملكه، حكيم في خلقه وتدبيره وتشريعه.",
+   "sentences": [
+    "ነቢዩ ሆይ፣ ሙስሊሞች መጠጥን በመጠጣትም፣ በመሸጥና በመግዛትም ስለ መያዝ ብይን ይጠይቁሃል፤ መጠጥ ማለት አእምሮን የሚቀላቅልና የሚሸፍን ማንኛውም አስካሪ ነው፤ የሚጠጣም ይሁን የሚበላ፤ ስለ ቁማር ብይንም ይጠይቁሃል – እርሱም በውርርድ ገንዘብን መውሰድ ወይም መስጠት ነው፤ ውርርድ ማለት ከሁለቱም ወገኖች ምትክ ያለበት የመበላለጥ ውድድር ነው –፤ እንዲህ በላቸው፡- በዚያ ውስጥ በሃይማኖትና በቅርቢቱ ዓለም፣ በአእምሮዎችና በገንዘቦች ብዙ ጉዳቶችና ብልሹነቶች አሉ፤ በሁለቱም ውስጥ ገንዘብን ከማግኘትና ከሌላውም በኩል ለሰዎች ጥቅሞች አሉ፤ ኃጢአታቸውም ከጥቅማቸው ይበልጣል፤",
+    "ከአላህ ማውሳትና ከሶላት ስለሚያግዱ፣ በሰዎች መካከል ጠላትነትንና ጥላቻን ስለሚጥሉ፣ ገንዘብንም ስለሚያጠፉ።",
+    "ይህም እርም ለማድረጋቸው መንደርደሪያ ነበር።",
+    "ከገንዘቦቻቸው በበጎ ፈቃድና በምጽዋት ስለሚለግሱት መጠን ይጠይቁሃል፤ እንዲህ በላቸው፡- ከፍላጎታችሁ የሚተርፈውን መጠን ለግሱ።",
+    "እንደዚያ ግልጽ ማብራሪያ አላህ ለእናንተ አንቀጾችንና የሸሪዓ ድንጋጌዎችን ያብራራል፤",
+    "በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም በሚጠቅማችሁ ነገር እንድታስተነትኑ።",
+    "ነቢዩ ሆይ፣ በኑሮአቸውና በገንዘቦቻቸው እንዴት እንደሚይዟቸው ስለ የቲሞች ይጠይቁሃል።",
+    "እንዲህ በላቸው፡- እነርሱን ማሳመራችሁ የተሻለ ነው፤ ሁልጊዜም ይበልጥ የሚጠቅማቸውን ሥሩ፤ በቀሪው የኑሮ ጉዳዮች ብትቀላቀሏቸውም በሃይማኖት ወንድሞቻችሁ ናቸው።",
+    "ወንድምም የወንድሙን ጥቅም መጠበቅ አለበት።",
+    "አላህም የየቲሞችን ገንዘቦች የሚያጠፋውን እነርሱን ለማሳመር ከሚጓጓው ለይቶ ያውቃል።",
+    "አላህም በሻ ኖሮ መቀላቀልን እርም በማድረግ ባጠበባችሁና ባስቸገራችሁ ነበር።",
+    "አላህ በንግሥናው አሸናፊ፣ በፍጥረቱ፣ በአስተዳደሩና በሕግ ደንጋጊነቱ ጥበበኛ ነውና።"
+   ],
+   "text": "ነቢዩ ሆይ፣ ሙስሊሞች መጠጥን በመጠጣትም፣ በመሸጥና በመግዛትም ስለ መያዝ ብይን ይጠይቁሃል፤ መጠጥ ማለት አእምሮን የሚቀላቅልና የሚሸፍን ማንኛውም አስካሪ ነው፤ የሚጠጣም ይሁን የሚበላ፤ ስለ ቁማር ብይንም ይጠይቁሃል – እርሱም በውርርድ ገንዘብን መውሰድ ወይም መስጠት ነው፤ ውርርድ ማለት ከሁለቱም ወገኖች ምትክ ያለበት የመበላለጥ ውድድር ነው –፤ እንዲህ በላቸው፡- በዚያ ውስጥ በሃይማኖትና በቅርቢቱ ዓለም፣ በአእምሮዎችና በገንዘቦች ብዙ ጉዳቶችና ብልሹነቶች አሉ፤ በሁለቱም ውስጥ ገንዘብን ከማግኘትና ከሌላውም በኩል ለሰዎች ጥቅሞች አሉ፤ ኃጢአታቸውም ከጥቅማቸው ይበልጣል፤ ከአላህ ማውሳትና ከሶላት ስለሚያግዱ፣ በሰዎች መካከል ጠላትነትንና ጥላቻን ስለሚጥሉ፣ ገንዘብንም ስለሚያጠፉ። ይህም እርም ለማድረጋቸው መንደርደሪያ ነበር። ከገንዘቦቻቸው በበጎ ፈቃድና በምጽዋት ስለሚለግሱት መጠን ይጠይቁሃል፤ እንዲህ በላቸው፡- ከፍላጎታችሁ የሚተርፈውን መጠን ለግሱ። እንደዚያ ግልጽ ማብራሪያ አላህ ለእናንተ አንቀጾችንና የሸሪዓ ድንጋጌዎችን ያብራራል፤ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም በሚጠቅማችሁ ነገር እንድታስተነትኑ። ነቢዩ ሆይ፣ በኑሮአቸውና በገንዘቦቻቸው እንዴት እንደሚይዟቸው ስለ የቲሞች ይጠይቁሃል። እንዲህ በላቸው፡- እነርሱን ማሳመራችሁ የተሻለ ነው፤ ሁልጊዜም ይበልጥ የሚጠቅማቸውን ሥሩ፤ በቀሪው የኑሮ ጉዳዮች ብትቀላቀሏቸውም በሃይማኖት ወንድሞቻችሁ ናቸው። ወንድምም የወንድሙን ጥቅም መጠበቅ አለበት። አላህም የየቲሞችን ገንዘቦች የሚያጠፋውን እነርሱን ለማሳመር ከሚጓጓው ለይቶ ያውቃል። አላህም በሻ ኖሮ መቀላቀልን እርም በማድረግ ባጠበባችሁና ባስቸገራችሁ ነበር። አላህ በንግሥናው አሸናፊ፣ በፍጥረቱ፣ በአስተዳደሩና በሕግ ደንጋጊነቱ ጥበበኛ ነውና።",
+   "backSentences": [
+    "O Prophet, the Muslims ask you about the ruling on dealing in wine, by drinking, selling and buying it; wine is every intoxicant that confuses and covers the mind, whether drunk or eaten; and they ask you about the ruling on gambling – which is taking or giving money by wagering, wagering being contests with a stake from both sides –; say to them: In that are many harms and corruptions in religion and the world, in minds and wealth, and in both are benefits for people by way of gaining wealth and the like; and their sin is greater than their benefit;",
+    "since they bar from the remembrance of Allah and from prayer, cast enmity and hatred among people, and destroy wealth.",
+    "And this was a preparation for forbidding them.",
+    "And they ask you about the amount they should spend of their wealth voluntarily and in charity; say to them: Spend the amount beyond your need.",
+    "Like that clear explanation, Allah makes clear to you the verses and the rulings of the law;",
+    "so that you reflect on what benefits you in this world and the Hereafter.",
+    "And they ask you – O Prophet – about orphans, how they should deal with them in their living and their wealth?",
+    "Say to them: Your setting them right is best, so always do what is most beneficial for them; and if you mix with them in all matters of living, they are your brothers in religion.",
+    "And a brother must look after his brother's interest.",
+    "And Allah knows the one who wastes the wealth of orphans from the one keen to set it right.",
+    "And had Allah willed, He would have made it narrow and hard for you by forbidding mixing.",
+    "Indeed Allah is Mighty in His dominion, Wise in His creation, His management and His legislation."
+   ],
+   "backTranslation": "O Prophet, the Muslims ask you about the ruling on dealing in wine, by drinking, selling and buying it; wine is every intoxicant that confuses and covers the mind, whether drunk or eaten; and they ask you about the ruling on gambling – which is taking or giving money by wagering, wagering being contests with a stake from both sides –; say to them: In that are many harms and corruptions in religion and the world, in minds and wealth, and in both are benefits for people by way of gaining wealth and the like; and their sin is greater than their benefit; since they bar from the remembrance of Allah and from prayer, cast enmity and hatred among people, and destroy wealth. And this was a preparation for forbidding them. And they ask you about the amount they should spend of their wealth voluntarily and in charity; say to them: Spend the amount beyond your need. Like that clear explanation, Allah makes clear to you the verses and the rulings of the law; so that you reflect on what benefits you in this world and the Hereafter. And they ask you – O Prophet – about orphans, how they should deal with them in their living and their wealth? Say to them: Your setting them right is best, so always do what is most beneficial for them; and if you mix with them in all matters of living, they are your brothers in religion. And a brother must look after his brother's interest. And Allah knows the one who wastes the wealth of orphans from the one keen to set it right. And had Allah willed, He would have made it narrow and hard for you by forbidding mixing. Indeed Allah is Mighty in His dominion, Wise in His creation, His management and His legislation.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nabi",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:220",
+   "ar": "يسألك المسلمون -أيها النبي- عن حكم تعاطي الخمر شربًا وبيعًا وشراءً، والخمر كل مسكر خامر العقل وغطاه مشروبًا كان أو مأكولا ويسألونك عن حكم القمار -وهو أَخْذُ المال أو إعطاؤه بالمقامرة وهي المغالبات التي فيها عوض من الطرفين-، قل لهم: في ذلك أضرار ومفاسد كثيرة في الدين والدنيا، والعقول والأموال، وفيهما منافع للناس من جهة كسب الأموال وغيرها، وإثمهما أكبر من نفعهما؛ إذ يصدَّان عن ذكر الله وعن الصلاة، ويوقعان العداوة والبغضاء بين الناس، ويتلفان المال. وكان هذا تمهيدًا لتحريمهما. ويسألونك عن القَدْر الذي ينفقونه من أموالهم تبرعًا وصدقة، قل لهم: أنفقوا القَدْر الذي يزيد على حاجتكم. مثل ذلك البيان الواضح يبيِّن الله لكم الآيات وأحكام الشريعة؛ لكي تتفكروا فيما ينفعكم في الدنيا والآخرة. ويسألونك -أيها النبي- عن اليتامى كيف يتصرفون معهم في معاشهم وأموالهم؟ قل لهم: إصلاحكم لهم خير، فافعلوا الأنفع لهم دائمًا، وإن تخالطوهم في سائر شؤون المعاش فهم إخوانكم في الدين. وعلى الأخ أن يرعى مصلحة أخيه. والله يعلم المضيع لأموال اليتامى من الحريص على إصلاحها. ولو شاء الله لضيَّق وشقَّ عليكم بتحريم المخالطة. إن الله عزيز في ملكه، حكيم في خلقه وتدبيره وتشريعه.",
+   "sentences": [
+    "ነቢዩ ሆይ፣ ሙስሊሞች መጠጥን በመጠጣትም፣ በመሸጥና በመግዛትም ስለ መያዝ ብይን ይጠይቁሃል፤ መጠጥ ማለት አእምሮን የሚቀላቅልና የሚሸፍን ማንኛውም አስካሪ ነው፤ የሚጠጣም ይሁን የሚበላ፤ ስለ ቁማር ብይንም ይጠይቁሃል – እርሱም በውርርድ ገንዘብን መውሰድ ወይም መስጠት ነው፤ ውርርድ ማለት ከሁለቱም ወገኖች ምትክ ያለበት የመበላለጥ ውድድር ነው –፤ እንዲህ በላቸው፡- በዚያ ውስጥ በሃይማኖትና በቅርቢቱ ዓለም፣ በአእምሮዎችና በገንዘቦች ብዙ ጉዳቶችና ብልሹነቶች አሉ፤ በሁለቱም ውስጥ ገንዘብን ከማግኘትና ከሌላውም በኩል ለሰዎች ጥቅሞች አሉ፤ ኃጢአታቸውም ከጥቅማቸው ይበልጣል፤",
+    "ከአላህ ማውሳትና ከሶላት ስለሚያግዱ፣ በሰዎች መካከል ጠላትነትንና ጥላቻን ስለሚጥሉ፣ ገንዘብንም ስለሚያጠፉ።",
+    "ይህም እርም ለማድረጋቸው መንደርደሪያ ነበር።",
+    "ከገንዘቦቻቸው በበጎ ፈቃድና በምጽዋት ስለሚለግሱት መጠን ይጠይቁሃል፤ እንዲህ በላቸው፡- ከፍላጎታችሁ የሚተርፈውን መጠን ለግሱ።",
+    "እንደዚያ ግልጽ ማብራሪያ አላህ ለእናንተ አንቀጾችንና የሸሪዓ ድንጋጌዎችን ያብራራል፤",
+    "በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም በሚጠቅማችሁ ነገር እንድታስተነትኑ።",
+    "ነቢዩ ሆይ፣ በኑሮአቸውና በገንዘቦቻቸው እንዴት እንደሚይዟቸው ስለ የቲሞች ይጠይቁሃል።",
+    "እንዲህ በላቸው፡- እነርሱን ማሳመራችሁ የተሻለ ነው፤ ሁልጊዜም ይበልጥ የሚጠቅማቸውን ሥሩ፤ በቀሪው የኑሮ ጉዳዮች ብትቀላቀሏቸውም በሃይማኖት ወንድሞቻችሁ ናቸው።",
+    "ወንድምም የወንድሙን ጥቅም መጠበቅ አለበት።",
+    "አላህም የየቲሞችን ገንዘቦች የሚያጠፋውን እነርሱን ለማሳመር ከሚጓጓው ለይቶ ያውቃል።",
+    "አላህም በሻ ኖሮ መቀላቀልን እርም በማድረግ ባጠበባችሁና ባስቸገራችሁ ነበር።",
+    "አላህ በንግሥናው አሸናፊ፣ በፍጥረቱ፣ በአስተዳደሩና በሕግ ደንጋጊነቱ ጥበበኛ ነውና።"
+   ],
+   "text": "ነቢዩ ሆይ፣ ሙስሊሞች መጠጥን በመጠጣትም፣ በመሸጥና በመግዛትም ስለ መያዝ ብይን ይጠይቁሃል፤ መጠጥ ማለት አእምሮን የሚቀላቅልና የሚሸፍን ማንኛውም አስካሪ ነው፤ የሚጠጣም ይሁን የሚበላ፤ ስለ ቁማር ብይንም ይጠይቁሃል – እርሱም በውርርድ ገንዘብን መውሰድ ወይም መስጠት ነው፤ ውርርድ ማለት ከሁለቱም ወገኖች ምትክ ያለበት የመበላለጥ ውድድር ነው –፤ እንዲህ በላቸው፡- በዚያ ውስጥ በሃይማኖትና በቅርቢቱ ዓለም፣ በአእምሮዎችና በገንዘቦች ብዙ ጉዳቶችና ብልሹነቶች አሉ፤ በሁለቱም ውስጥ ገንዘብን ከማግኘትና ከሌላውም በኩል ለሰዎች ጥቅሞች አሉ፤ ኃጢአታቸውም ከጥቅማቸው ይበልጣል፤ ከአላህ ማውሳትና ከሶላት ስለሚያግዱ፣ በሰዎች መካከል ጠላትነትንና ጥላቻን ስለሚጥሉ፣ ገንዘብንም ስለሚያጠፉ። ይህም እርም ለማድረጋቸው መንደርደሪያ ነበር። ከገንዘቦቻቸው በበጎ ፈቃድና በምጽዋት ስለሚለግሱት መጠን ይጠይቁሃል፤ እንዲህ በላቸው፡- ከፍላጎታችሁ የሚተርፈውን መጠን ለግሱ። እንደዚያ ግልጽ ማብራሪያ አላህ ለእናንተ አንቀጾችንና የሸሪዓ ድንጋጌዎችን ያብራራል፤ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም በሚጠቅማችሁ ነገር እንድታስተነትኑ። ነቢዩ ሆይ፣ በኑሮአቸውና በገንዘቦቻቸው እንዴት እንደሚይዟቸው ስለ የቲሞች ይጠይቁሃል። እንዲህ በላቸው፡- እነርሱን ማሳመራችሁ የተሻለ ነው፤ ሁልጊዜም ይበልጥ የሚጠቅማቸውን ሥሩ፤ በቀሪው የኑሮ ጉዳዮች ብትቀላቀሏቸውም በሃይማኖት ወንድሞቻችሁ ናቸው። ወንድምም የወንድሙን ጥቅም መጠበቅ አለበት። አላህም የየቲሞችን ገንዘቦች የሚያጠፋውን እነርሱን ለማሳመር ከሚጓጓው ለይቶ ያውቃል። አላህም በሻ ኖሮ መቀላቀልን እርም በማድረግ ባጠበባችሁና ባስቸገራችሁ ነበር። አላህ በንግሥናው አሸናፊ፣ በፍጥረቱ፣ በአስተዳደሩና በሕግ ደንጋጊነቱ ጥበበኛ ነውና።",
+   "backSentences": [
+    "O Prophet, the Muslims ask you about the ruling on dealing in wine, by drinking, selling and buying it; wine is every intoxicant that confuses and covers the mind, whether drunk or eaten; and they ask you about the ruling on gambling – which is taking or giving money by wagering, wagering being contests with a stake from both sides –; say to them: In that are many harms and corruptions in religion and the world, in minds and wealth, and in both are benefits for people by way of gaining wealth and the like; and their sin is greater than their benefit;",
+    "since they bar from the remembrance of Allah and from prayer, cast enmity and hatred among people, and destroy wealth.",
+    "And this was a preparation for forbidding them.",
+    "And they ask you about the amount they should spend of their wealth voluntarily and in charity; say to them: Spend the amount beyond your need.",
+    "Like that clear explanation, Allah makes clear to you the verses and the rulings of the law;",
+    "so that you reflect on what benefits you in this world and the Hereafter.",
+    "And they ask you – O Prophet – about orphans, how they should deal with them in their living and their wealth?",
+    "Say to them: Your setting them right is best, so always do what is most beneficial for them; and if you mix with them in all matters of living, they are your brothers in religion.",
+    "And a brother must look after his brother's interest.",
+    "And Allah knows the one who wastes the wealth of orphans from the one keen to set it right.",
+    "And had Allah willed, He would have made it narrow and hard for you by forbidding mixing.",
+    "Indeed Allah is Mighty in His dominion, Wise in His creation, His management and His legislation."
+   ],
+   "backTranslation": "O Prophet, the Muslims ask you about the ruling on dealing in wine, by drinking, selling and buying it; wine is every intoxicant that confuses and covers the mind, whether drunk or eaten; and they ask you about the ruling on gambling – which is taking or giving money by wagering, wagering being contests with a stake from both sides –; say to them: In that are many harms and corruptions in religion and the world, in minds and wealth, and in both are benefits for people by way of gaining wealth and the like; and their sin is greater than their benefit; since they bar from the remembrance of Allah and from prayer, cast enmity and hatred among people, and destroy wealth. And this was a preparation for forbidding them. And they ask you about the amount they should spend of their wealth voluntarily and in charity; say to them: Spend the amount beyond your need. Like that clear explanation, Allah makes clear to you the verses and the rulings of the law; so that you reflect on what benefits you in this world and the Hereafter. And they ask you – O Prophet – about orphans, how they should deal with them in their living and their wealth? Say to them: Your setting them right is best, so always do what is most beneficial for them; and if you mix with them in all matters of living, they are your brothers in religion. And a brother must look after his brother's interest. And Allah knows the one who wastes the wealth of orphans from the one keen to set it right. And had Allah willed, He would have made it narrow and hard for you by forbidding mixing. Indeed Allah is Mighty in His dominion, Wise in His creation, His management and His legislation.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nabi",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
