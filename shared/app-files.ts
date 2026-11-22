@@ -9,9 +9,9 @@
 // themselves, served without the Worker. One definition for both sides.
 
 /** The languages the reviewed translations are published in: the nine interface languages besides Arabic, German and
- *  Portuguese (A1 batch 1), and Hausa (add-on 0072-add178 §3.3, decision 146). Add a language here when its first reviewed
+ *  Portuguese (A1 batch 1), Hausa (add-on 0072-add178 §3.3, decision 146), and Somali, Amharic and Yoruba (add239 §1: their first reviewed files, the independent crossCheck of decision 169). Add a language here when its first reviewed
  *  file is published; native-app-0037 checks every published file is served. */
-export const REVIEWED_LANGS: readonly string[] = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'de', 'pt', 'ha']
+export const REVIEWED_LANGS: readonly string[] = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'de', 'pt', 'ha', 'so', 'am', 'yo']
 
 /** The languages «معناه» is published in (item A2 of 1.3): the 23 reviewed languages of method 2 (shared/langs.ts
  *  EXPLAIN_LANGS) but Arabic. Written out: this file is read by the Worker and the app alike, with no import. */
