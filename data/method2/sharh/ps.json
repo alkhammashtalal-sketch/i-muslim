@@ -11298,6 +11298,370 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3667:sharh",
+   "hadith": "3667",
+   "field": "sharh",
+   "ar": "معنى هذا الحديث: أن الله تعالى إذا أراد خيرًا بأمة من الأمم قبض نبيها، وبقيت أمته بعده فيكون فرطها في الجنة، ويكون هو الشفيع لهذه الأمة.\nوأصل الفرط: هو الذي يتقدم الواردين ليهيئ لهم ما يحتاجون إليه عند نزولهم في منازلهم ثم استعمل للشفيع فيمن خلفه.\nوفي الحديث الآخر: قال صلى الله عليه وسلم : \"أنا فرطكم على الحوض\". أي: سابقكم لأرتاد لكم الماء.\n\"وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر\" كما وقع لنوح -عليه الصلاة والسلام- مع قومه وغيره من الأنبياء.\nفهنا النبي صلى الله عليه وسلم كأنه يخبرهم عن رحمة رب العالمين بهذه الأمة، وهو رحمة مهداة إلى هذه الأمة -صلوات الله وسلامه عليه-، فالله عز وجل قال: (وما أرسلناك إلا رحمة للعالمين)، وقد وعَدَ الله هذه الأمة ألا يعذبهم وهو فيهم صلى الله عليه وسلم ، وزادهم من فضله وكرمه، فقال تعالى : (وما كان الله ليعذبهم وأنت فيهم وما كان الله معذبهم وهم يستغفرون).",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3667",
+   "sentences": [
+    "د دې حدیث معنی دا ده: کله چې الله تعالی د امتونو له منځه د یوه امت خیر وغواړي، د هغه پېغمبر وفات کړي، او امت یې له هغه وروسته پاتې شي، نو هغه یې په جنت کې مخکښ شي، او د دې امت شفاعت کوونکی به هم هغه وي.",
+    "د فرط اصلي معنی: هغه څوک دی چې له راتلونکو مخکې ځي، ترڅو د هغوی لپاره هغه څه چمتو کړي چې خپلو استوګنځایونو ته د رسېدو پر مهال ورته اړتیا لري؛ بیا د هغه شفاعت کوونکي لپاره وکارول شو چې څوک یې شاته پرېښي وي.",
+    "په بل حدیث کې یې صلی الله علیه وسلم وفرمایل: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171).",
+    "یعنې: ستاسو مخکښ، ترڅو ستاسو لپاره اوبه ولټوم.",
+    "«وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر»، لکه څنګه چې له نوح علیه السلام سره د هغه د قوم په اړه او له نورو پېغمبرانو سره پېښ شول.",
+    "دلته نبي صلی الله علیه وسلم داسې دی لکه دوی ته چې پر دې امت د ټولو نړیو د رب د رحمت خبر ورکوي، او هغه پخپله دې امت ته ډالۍ شوی رحمت دی، د الله درود او سلام دې پر هغه وي؛ الله عزوجل فرمایلي: \"او نه یې لېږلی مونږ ته؛ مګر رحمت د ټولو خلکو لپاره.\" [21:107]، او الله دې امت ته ژمنه کړې چې تر هغه وخته به یې عذاب نه کړي چې هغه صلی الله علیه وسلم پکې وي، او له خپل فضل او کرم یې ور زیات کړل، نو الله تعالی وفرمایل: \"او حال دا چې الله يې عذابوونكى نه و تر څو چې ته پكې موجود وې او نه يې الله په  هغه وخت كې عذابوونكى و چې دوى بخښنه غوښته.\" [8:33]."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": "د دې حدیث معنی دا ده: کله چې الله تعالی د امتونو له منځه د یوه امت خیر وغواړي، د هغه پېغمبر وفات کړي، او امت یې له هغه وروسته پاتې شي، نو هغه یې په جنت کې مخکښ شي، او د دې امت شفاعت کوونکی به هم هغه وي.\n\nد فرط اصلي معنی: هغه څوک دی چې له راتلونکو مخکې ځي، ترڅو د هغوی لپاره هغه څه چمتو کړي چې خپلو استوګنځایونو ته د رسېدو پر مهال ورته اړتیا لري؛ بیا د هغه شفاعت کوونکي لپاره وکارول شو چې څوک یې شاته پرېښي وي.\n\nپه بل حدیث کې یې صلی الله علیه وسلم وفرمایل: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171). یعنې: ستاسو مخکښ، ترڅو ستاسو لپاره اوبه ولټوم.\n\n«وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر»، لکه څنګه چې له نوح علیه السلام سره د هغه د قوم په اړه او له نورو پېغمبرانو سره پېښ شول.\n\nدلته نبي صلی الله علیه وسلم داسې دی لکه دوی ته چې پر دې امت د ټولو نړیو د رب د رحمت خبر ورکوي، او هغه پخپله دې امت ته ډالۍ شوی رحمت دی، د الله درود او سلام دې پر هغه وي؛ الله عزوجل فرمایلي: \"او نه یې لېږلی مونږ ته؛ مګر رحمت د ټولو خلکو لپاره.\" [21:107]، او الله دې امت ته ژمنه کړې چې تر هغه وخته به یې عذاب نه کړي چې هغه صلی الله علیه وسلم پکې وي، او له خپل فضل او کرم یې ور زیات کړل، نو الله تعالی وفرمایل: \"او حال دا چې الله يې عذابوونكى نه و تر څو چې ته پكې موجود وې او نه يې الله په  هغه وخت كې عذابوونكى و چې دوى بخښنه غوښته.\" [8:33].",
+   "backSentences": [
+    "The meaning of this hadith: when Allah the Exalted wills good for a nation among the nations, He takes its prophet, and his nation remains after him, and he is its forerunner in Paradise, and he is the intercessor for this nation.",
+    "The origin of the word farat is the one who goes ahead of those coming to prepare for them what they need when they reach their halting places; then it was used for the intercessor for those he left behind.",
+    "In another hadith the Prophet, peace and blessings of Allah be upon him, said: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171).",
+    "That is: your forerunner, to seek out water for you.",
+    "«وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر», as happened to Nuh, peace be upon him, with his people, and to others of the prophets.",
+    "Here the Prophet, peace and blessings of Allah be upon him, is as if telling them of the mercy of the Lord of all creatures to this nation, and he is the mercy gifted to this nation, the mercy and honour of Allah be upon him; Allah, Mighty and Majestic, said: \"And We have not sent you except as a mercy to all creatures\" [21:107]; and Allah promised this nation that He would not punish them while he is among them, peace and blessings of Allah be upon him, and gave them more of His bounty and generosity, and Allah the Exalted said: \"Allah would not punish them while you are among them, and Allah would not punish them while they seek forgiveness\" [8:33]."
+   ],
+   "backTranslation": "The meaning of this hadith: when Allah the Exalted wills good for a nation among the nations, He takes its prophet, and his nation remains after him, and he is its forerunner in Paradise, and he is the intercessor for this nation. The origin of the word farat is the one who goes ahead of those coming to prepare for them what they need when they reach their halting places; then it was used for the intercessor for those he left behind. In another hadith the Prophet, peace and blessings of Allah be upon him, said: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171). That is: your forerunner, to seek out water for you. «وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر», as happened to Nuh, peace be upon him, with his people, and to others of the prophets. Here the Prophet, peace and blessings of Allah be upon him, is as if telling them of the mercy of the Lord of all creatures to this nation, and he is the mercy gifted to this nation, the mercy and honour of Allah be upon him; Allah, Mighty and Majestic, said: \"And We have not sent you except as a mercy to all creatures\" [21:107]; and Allah promised this nation that He would not punish them while he is among them, peace and blessings of Allah be upon him, and gave them more of His bounty and generosity, and Allah the Exalted said: \"Allah would not punish them while you are among them, and Allah would not punish them while they seek forgiveness\" [8:33].",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.jannah",
+    "s.nabi",
+    "s.saw",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "وما أرسلناك إلا رحمة للعالمين",
+     "sura": 21,
+     "aya": 107,
+     "whole": true,
+     "sourceKey": "pashto_rwwad",
+     "text": "او نه یې لېږلی مونږ ته؛ مګر رحمت د ټولو خلکو لپاره."
+    },
+    {
+     "ar": "وما كان الله ليعذبهم وأنت فيهم وما كان الله معذبهم وهم يستغفرون",
+     "sura": 8,
+     "aya": 33,
+     "whole": true,
+     "sourceKey": "pashto_rwwad",
+     "text": "او حال دا چې الله يې عذابوونكى نه و تر څو چې ته پكې موجود وې او نه يې الله په  هغه وخت كې عذابوونكى و چې دوى بخښنه غوښته."
+    }
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "أنا فرطكم على الحوض",
+     "source": "HadeethEnc",
+     "hadith": "65171",
+     "url": "https://hadeethenc.com/ar/browse/hadith/65171"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet Nuh), rendered by the blessing formula, not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3667:benefits",
+   "hadith": "3667",
+   "field": "benefits",
+   "ar": [
+    "رحمة الله بهذه الأمة المحمدية زادها الله شرفًا؛ فإنها أمة مرحومة، حيث قبض نبيها قبلها.",
+    "اهتمام الأنبياء بأقوامهم وحرصهم على رعايتهم وإصلاح شؤونهم.",
+    "تعذيب الكفار وإهلاكهم فيه إقرار عين الأنبياء وأتباعهم.",
+    "فيه تطييب لقلب الرسول -صلى الله عليه  وسلم- الذي دعا قومه إلى الخير، فقابلوه بالكفر.",
+    "هلاك من كذب رسل الله ولم يتبع ما جاءوا به من الحق.",
+    "نصرة الله تعالى للمظلوم ولو بعد حين، (حتى إذا استيأس الرسل وظنوا أنهم قد كذبوا جاءهم نصرنا) الآية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3667",
+   "sentences": [
+    "پر دې محمدي امت د الله رحمت، الله دې یې شرف زیات کړي؛",
+    "ځکه چې دا رحم شوی امت دی، چې پېغمبر یې تر دې مخکې وفات شو.",
+    "پېغمبرانو ته د خپلو قومونو پروا او د هغوی د ساتنې او د چارو د سمون لېوالتیا.",
+    "د کافرانو په عذاب او هلاکت کې د پېغمبرانو او د هغوی د پیروانو د سترګو یخوالی دی.",
+    "په دې کې د رسول الله صلی الله علیه وسلم د زړه ډاډ دی، چا چې خپل قوم خیر ته راوباله، او هغوی ورسره په کفر مخ شول.",
+    "د هغه چا هلاکت چې د الله رسولان یې دروغجن وګڼل او د هغه حق پیروي یې ونه کړه چې دوی راوړی و.",
+    "د مظلوم لپاره د الله تعالی مرسته که څه هم له یوې مودې وروسته وي: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110]، تر پایه پورې آیت."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "پر دې محمدي امت د الله رحمت، الله دې یې شرف زیات کړي؛ ځکه چې دا رحم شوی امت دی، چې پېغمبر یې تر دې مخکې وفات شو.",
+    "پېغمبرانو ته د خپلو قومونو پروا او د هغوی د ساتنې او د چارو د سمون لېوالتیا.",
+    "د کافرانو په عذاب او هلاکت کې د پېغمبرانو او د هغوی د پیروانو د سترګو یخوالی دی.",
+    "په دې کې د رسول الله صلی الله علیه وسلم د زړه ډاډ دی، چا چې خپل قوم خیر ته راوباله، او هغوی ورسره په کفر مخ شول.",
+    "د هغه چا هلاکت چې د الله رسولان یې دروغجن وګڼل او د هغه حق پیروي یې ونه کړه چې دوی راوړی و.",
+    "د مظلوم لپاره د الله تعالی مرسته که څه هم له یوې مودې وروسته وي: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110]، تر پایه پورې آیت."
+   ],
+   "backSentences": [
+    "Allah's mercy to this nation of Muhammad, may Allah increase its honour;",
+    "for it is a nation shown mercy, in that its prophet was taken before it.",
+    "The prophets' care for their peoples and their eagerness to look after them and set their affairs right.",
+    "In the punishment and destruction of the disbelievers is the comfort of the eyes of the prophets and their followers.",
+    "In it is comfort for the heart of the Messenger of Allah, peace and blessings of Allah be upon him, who called his people to good and they met him with disbelief.",
+    "The destruction of whoever called the messengers of Allah liars and did not follow the truth they brought.",
+    "Allah the Exalted's help for the wronged, even after a while: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110], to the end of the ayah."
+   ],
+   "backTranslation": "Allah's mercy to this nation of Muhammad, may Allah increase its honour; for it is a nation shown mercy, in that its prophet was taken before it. The prophets' care for their peoples and their eagerness to look after them and set their affairs right. In the punishment and destruction of the disbelievers is the comfort of the eyes of the prophets and their followers. In it is comfort for the heart of the Messenger of Allah, peace and blessings of Allah be upon him, who called his people to good and they met him with disbelief. The destruction of whoever called the messengers of Allah liars and did not follow the truth they brought. Allah the Exalted's help for the wronged, even after a while: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110], to the end of the ayah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.rasul",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "حتى إذا استيأس الرسل وظنوا أنهم قد كذبوا جاءهم نصرنا",
+     "sura": 12,
+     "aya": 110,
+     "whole": false,
+     "translit": "ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3688:benefits",
+   "hadith": "3688",
+   "field": "benefits",
+   "ar": [
+    "جواز غِيْبَة أهل الفساد وأهل الرِّيب؛ تحذيرًا من الاغترار بظواهرهم.",
+    "قول النبي -صلى الله عليه وسلم- في أمته بالأمور التي يسميهم بها، ويضيفها إليهم من الأمور المكروهة، ليست من الغيبة.",
+    "من عَلم فُشْحًا في غيره ورأى أن ثالثا سيَغْتَر بهذا الفاحش، فعليه أن ينصحه ويعظه، ويحذره منه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3688",
+   "sentences": [
+    "د فساد او شک خاوندانو په شا یې یادول روا دي؛",
+    "د دې لپاره چې د هغوی په ظاهري بڼه له غولېدو څخه خبرداری ورکړل شي.",
+    "د نبي صلی الله علیه وسلم هغه خبرې چې د خپل امت د ځینو په اړه یې کړې، چې په ناخوښو شیانو یې نومولي او هغه یې ورپورې تړلي، غیبت نه دي.",
+    "څوک چې په بل چا کې بدکاري وپېژني او وویني چې درېیم کس به په دې بدکار وغولېږي، نو پر هغه لازمه ده چې هغه ته نصیحت وکړي، پند ورکړي او له هغه څخه یې خبر کړي."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "د فساد او شک خاوندانو په شا یې یادول روا دي؛ د دې لپاره چې د هغوی په ظاهري بڼه له غولېدو څخه خبرداری ورکړل شي.",
+    "د نبي صلی الله علیه وسلم هغه خبرې چې د خپل امت د ځینو په اړه یې کړې، چې په ناخوښو شیانو یې نومولي او هغه یې ورپورې تړلي، غیبت نه دي.",
+    "څوک چې په بل چا کې بدکاري وپېژني او وویني چې درېیم کس به په دې بدکار وغولېږي، نو پر هغه لازمه ده چې هغه ته نصیحت وکړي، پند ورکړي او له هغه څخه یې خبر کړي."
+   ],
+   "backSentences": [
+    "It is permitted to speak about the people of corruption and those under suspicion in their absence;",
+    "to warn against being deceived by their outward appearance.",
+    "The Prophet's saying, peace and blessings of Allah be upon him, about some of his community, calling them by disliked things and attaching those to them, is not backbiting.",
+    "Whoever knows of corruption in someone else and sees that a third person will be deceived by this corrupt one must advise him, admonish him and warn him about him."
+   ],
+   "backTranslation": "It is permitted to speak about the people of corruption and those under suspicion in their absence; to warn against being deceived by their outward appearance. The Prophet's saying, peace and blessings of Allah be upon him, about some of his community, calling them by disliked things and attaching those to them, is not backbiting. Whoever knows of corruption in someone else and sees that a third person will be deceived by this corrupt one must advise him, admonish him and warn him about him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3698:sharh",
+   "hadith": "3698",
+   "field": "sharh",
+   "ar": "معنى هذا الحديث: أن عبد الرحمن بن عوف رضي الله عنه كان في يوم من الأيام صائمًا، ولما حان وقت الإفطار جيء له بالطعام، والصائم يشتهي الطعام عادة، ولكنه رضي الله عنه تذكر ما كان عليه الصحابة الأولون، وهو رضي الله عنه من الصحابة الأولين من المهاجرين رضي الله عنهم، لكنه قال احتقارًا لنفسه قال: إن مصعب بن عمير رضي الله عنه كان خيرا ًمني تواضعاً وهضما لنفسه، أو من حيثية اختيار الفقر والصبر، وإلا فقد صرح العلماء بأن العشرة المبشرة أفضل من بقية الصحابة.\nومصعب رضي الله عنه كان قبل الإسلام عند والديه بمكة وكان والداه أغنياء، وأمه وأبوه يلبسانه من خير اللباس: لباس الشباب والفتيان، وقد دللاه دلالاً عظيماً، فلما أسلم هجراه وأبعداه، وهاجر مع النبي صلى الله عليه وسلم، فكان مع المهاجرين، وكان عليه ثوب مرقع بعدما كان في مكة عند أبويه يلبس أحسن الثياب، لكنه ترك ذلك كله مهاجراً إلى الله ورسوله.\nوأعطاه النبي صلى الله عليه وسلم الراية يوم أحد، فاستشهد رضي الله عنه، وكان معه بردة- أي ثوب- إذا غطوا به رأسه بدت رجلاه- وذلك لقصر الثوب- وإن غطوا رجليه بدا رأسه، فأمر النبي صلى الله عليه وسلم أن يستر به رأسه وأن تستر رجلاه بالإذخر؛ نبات معروف.\nفكان عبد الرحمن بن عوف يذكر حال هذا الرجل، ثم يقول: إنهم قد مضوا وسلموا مما فتح الله به من الدنيا على من بعدهم من المغانم الكثيرة، كما قال تعالى: ( ومغانم كثيرة يأخذونها ).\nثم قال عبد الرحمن بن عوف رضي الله عنه: \"قد خشينا أن تكون حسناتنا عجلت لنا\" أي: خفنا أن ندخل في زمرة من قيل فيه: (من كان يريد العاجلة عجلنا له فيها ما نشاء لمن نريد ثم جعلنا له جهنم يصلاها مذمومًا مدحورًا) أو قوله تعالى: (أذهبتم طيباتكم في حياتكم الدنيا واستمتعتم بها). كما جاء عن عمر رضي الله عنه، وهذا لما كان الخوف غالباً عليهم فخشي رضي الله عنه أن تكون حسناتهم قد عجلت لهم في هذه الدنيا، فبكى خوفاً وخشية أن لا يلحق بمن تقدمه من الصالحين، ثم ترك الطعام رضي الله عنه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3698",
+   "sentences": [
+    "د دې حدیث معنی دا ده: عبدالرحمن بن عوف رضی الله عنه یوه ورځ روژه دار و، او کله چې د افطار وخت راورسېد، ډوډۍ ورته راوړل شوه، او روژه دار عموماً ډوډۍ ته زړه ښه کوي؛ خو هغه رضی الله عنه هغه حال را په یاد کړ چې لومړني صحابه پرې وو، او هغه پخپله له مهاجرینو څخه د لومړنیو صحابه وو څخه دی، رضی الله عنهم؛ خو هغه د ځان د کمولو لپاره وویل: مصعب بن عمیر رضی الله عنه «كان خيرا ًمني»، د تواضع او ځان ټیټولو له مخې، یا د فقر او صبر د غوره کولو له اړخه؛ ګنې علماوو څرګنده کړې چې هغه لس کسان چې زیری ورته ورکړل شوی، له نورو صحابه وو غوره دي.",
+    "مصعب رضی الله عنه له اسلام مخکې په مکه کې له خپل مور او پلار سره و، او مور او پلار یې شتمن وو؛ مور او پلار به یې تر ټولو ښې جامې ورته اغوستې، د ځوانانو جامې، او ډېر یې ناز ورکړی و؛ کله چې مسلمان شو، دوی ترې لاس واخیست او له ځانه یې لرې کړ، او هغه له نبي صلی الله علیه وسلم سره هجرت وکړ، او له مهاجرینو سره و، او په مکه کې له مور او پلار سره د غوره جامو له اغوستو وروسته یې پینه شوې جامه اغوستې وه؛ خو هغه دا ټول پرېښودل او الله او د هغه رسول ته یې هجرت وکړ.",
+    "او نبي صلی الله علیه وسلم د احد په ورځ بیرغ ورکړ، او هغه رضی الله عنه شهید شو، او له هغه سره یوه برده وه، یعنې یوه جامه: که به یې پرې سر پټ کړ «بدت رجلاه»، د جامې د لنډوالي له امله، او که به یې پښې پټې کړې «بدا رأسه»؛ نو نبي صلی الله علیه وسلم امر وکړ چې سر یې پرې پټ کړي او پښې یې په اذخر پټې کړي؛",
+    "یو پېژندل شوی بوټی دی.",
+    "او عبدالرحمن بن عوف به د دې سړي حال یادولو، بیا به یې ویل: هغوی تېر شول او له هغه څه وژغورل شول چې الله له هغوی وروسته خلکو ته د دنیا له ډېرو غنیمتونو پرانیستل، لکه څنګه چې الله تعالی فرمایلي: (wa maghānima kathīratan yaʾkhudhūnahā) [48:19].",
+    "بیا عبدالرحمن بن عوف رضی الله عنه وویل: «قد خشينا أن تكون حسناتنا عجلت لنا»، یعنې: ووېرېدو چې د هغو کسانو په ډله کې ونه شمېرل شو چې د هغوی په اړه ویل شوي: \"څوک چې د سملاسې ګټې غوښتنه كوي نو چاته چې د څه وركول وغواړو (په دې دنیا يې) زر وركوو، بيا جهنم ورته (برخه) ګرځوو، چې رټلى ديكه شوى به ورننوځي.\" [17:18]، یا د الله تعالی وینا: (adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā) [46:20].",
+    "لکه څنګه چې له عمر رضی الله عنه څخه راغلي؛ او دا ځکه چې پر هغوی وېره غالبه وه، نو هغه رضی الله عنه ووېرېد چې د هغوی نېکۍ به په دې دنیا کې ورته ژر ورکړل شوې وي، نو د وېرې او اندېښنې له امله یې وژړل چې له هغو صالحانو سره به یو ځای نه شي چې ترې مخکې تللي، بیا یې رضی الله عنه ډوډۍ پرېښوده."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": "د دې حدیث معنی دا ده: عبدالرحمن بن عوف رضی الله عنه یوه ورځ روژه دار و، او کله چې د افطار وخت راورسېد، ډوډۍ ورته راوړل شوه، او روژه دار عموماً ډوډۍ ته زړه ښه کوي؛ خو هغه رضی الله عنه هغه حال را په یاد کړ چې لومړني صحابه پرې وو، او هغه پخپله له مهاجرینو څخه د لومړنیو صحابه وو څخه دی، رضی الله عنهم؛ خو هغه د ځان د کمولو لپاره وویل: مصعب بن عمیر رضی الله عنه «كان خيرا ًمني»، د تواضع او ځان ټیټولو له مخې، یا د فقر او صبر د غوره کولو له اړخه؛ ګنې علماوو څرګنده کړې چې هغه لس کسان چې زیری ورته ورکړل شوی، له نورو صحابه وو غوره دي.\n\nمصعب رضی الله عنه له اسلام مخکې په مکه کې له خپل مور او پلار سره و، او مور او پلار یې شتمن وو؛ مور او پلار به یې تر ټولو ښې جامې ورته اغوستې، د ځوانانو جامې، او ډېر یې ناز ورکړی و؛ کله چې مسلمان شو، دوی ترې لاس واخیست او له ځانه یې لرې کړ، او هغه له نبي صلی الله علیه وسلم سره هجرت وکړ، او له مهاجرینو سره و، او په مکه کې له مور او پلار سره د غوره جامو له اغوستو وروسته یې پینه شوې جامه اغوستې وه؛ خو هغه دا ټول پرېښودل او الله او د هغه رسول ته یې هجرت وکړ.\n\nاو نبي صلی الله علیه وسلم د احد په ورځ بیرغ ورکړ، او هغه رضی الله عنه شهید شو، او له هغه سره یوه برده وه، یعنې یوه جامه: که به یې پرې سر پټ کړ «بدت رجلاه»، د جامې د لنډوالي له امله، او که به یې پښې پټې کړې «بدا رأسه»؛ نو نبي صلی الله علیه وسلم امر وکړ چې سر یې پرې پټ کړي او پښې یې په اذخر پټې کړي؛ یو پېژندل شوی بوټی دی.\n\nاو عبدالرحمن بن عوف به د دې سړي حال یادولو، بیا به یې ویل: هغوی تېر شول او له هغه څه وژغورل شول چې الله له هغوی وروسته خلکو ته د دنیا له ډېرو غنیمتونو پرانیستل، لکه څنګه چې الله تعالی فرمایلي: (wa maghānima kathīratan yaʾkhudhūnahā) [48:19].\n\nبیا عبدالرحمن بن عوف رضی الله عنه وویل: «قد خشينا أن تكون حسناتنا عجلت لنا»، یعنې: ووېرېدو چې د هغو کسانو په ډله کې ونه شمېرل شو چې د هغوی په اړه ویل شوي: \"څوک چې د سملاسې ګټې غوښتنه كوي نو چاته چې د څه وركول وغواړو (په دې دنیا يې) زر وركوو، بيا جهنم ورته (برخه) ګرځوو، چې رټلى ديكه شوى به ورننوځي.\" [17:18]، یا د الله تعالی وینا: (adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā) [46:20]. لکه څنګه چې له عمر رضی الله عنه څخه راغلي؛ او دا ځکه چې پر هغوی وېره غالبه وه، نو هغه رضی الله عنه ووېرېد چې د هغوی نېکۍ به په دې دنیا کې ورته ژر ورکړل شوې وي، نو د وېرې او اندېښنې له امله یې وژړل چې له هغو صالحانو سره به یو ځای نه شي چې ترې مخکې تللي، بیا یې رضی الله عنه ډوډۍ پرېښوده.",
+   "backSentences": [
+    "The meaning of this hadith: Abd al-Rahman ibn Awf, may Allah be pleased with him, was fasting one day, and when the time of breaking the fast came, food was brought to him, and the fasting person usually desires food; but he, may Allah be pleased with him, remembered what the first Companions were upon, and he too is among the first Companions of the Emigrants, may Allah be pleased with them; but he said, belittling himself: Mus'ab ibn Umair, may Allah be pleased with him, «كان خيرا ًمني», out of humility and self-effacement, or in respect of choosing poverty and patience; otherwise the scholars have stated plainly that the ten given glad tidings are better than the rest of the Companions.",
+    "Mus'ab, may Allah be pleased with him, before Islam was with his parents in Makkah, and his parents were rich; his mother and father dressed him in the best clothing, the clothing of youths, and they pampered him greatly; when he accepted Islam they deserted him and sent him away, and he emigrated with the Prophet, peace and blessings of Allah be upon him, and was with the Emigrants, and a patched garment was on him after he used to wear the best clothes with his parents in Makkah; but he left all that, emigrating to Allah and the Messenger of Allah.",
+    "The Prophet, peace and blessings of Allah be upon him, gave him the banner on the day of Uhud, and he died a martyr, may Allah be pleased with him, and he had a burdah, that is a garment: if they covered his head with it «بدت رجلاه», because of the shortness of the garment, and if they covered his feet «بدا رأسه»; so the Prophet, peace and blessings of Allah be upon him, ordered that they cover his head with it and cover his feet with idhkhir;",
+    "a known plant.",
+    "And Abd al-Rahman ibn Awf would remember the state of this man, then say: they have gone, and were safe from what Allah opened of this world to those who came after them of many spoils, as Allah the Exalted said: (wa maghānima kathīratan yaʾkhudhūnahā) [48:19].",
+    "Then Abd al-Rahman ibn Awf, may Allah be pleased with him, said: «قد خشينا أن تكون حسناتنا عجلت لنا», that is: we feared entering the group of those about whom it was said: \"Whoever intends (the good of) this world (only), We hasten to him in it what We will, for whom We will; then We make Hell for him, he will enter it blamed and rejected\" [17:18], or the saying of Allah the Exalted: (adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā) [46:20].",
+    "As came from Umar, may Allah be pleased with him; and this was so because fear prevailed over them, and he feared, may Allah be pleased with him, that their good deeds had been hastened for them in this world, so he wept out of fear and dread that he would not reach the righteous who went before him; then he left the food, may Allah be pleased with him."
+   ],
+   "backTranslation": "The meaning of this hadith: Abd al-Rahman ibn Awf, may Allah be pleased with him, was fasting one day, and when the time of breaking the fast came, food was brought to him, and the fasting person usually desires food; but he, may Allah be pleased with him, remembered what the first Companions were upon, and he too is among the first Companions of the Emigrants, may Allah be pleased with them; but he said, belittling himself: Mus'ab ibn Umair, may Allah be pleased with him, «كان خيرا ًمني», out of humility and self-effacement, or in respect of choosing poverty and patience; otherwise the scholars have stated plainly that the ten given glad tidings are better than the rest of the Companions. Mus'ab, may Allah be pleased with him, before Islam was with his parents in Makkah, and his parents were rich; his mother and father dressed him in the best clothing, the clothing of youths, and they pampered him greatly; when he accepted Islam they deserted him and sent him away, and he emigrated with the Prophet, peace and blessings of Allah be upon him, and was with the Emigrants, and a patched garment was on him after he used to wear the best clothes with his parents in Makkah; but he left all that, emigrating to Allah and the Messenger of Allah. The Prophet, peace and blessings of Allah be upon him, gave him the banner on the day of Uhud, and he died a martyr, may Allah be pleased with him, and he had a burdah, that is a garment: if they covered his head with it «بدت رجلاه», because of the shortness of the garment, and if they covered his feet «بدا رأسه»; so the Prophet, peace and blessings of Allah be upon him, ordered that they cover his head with it and cover his feet with idhkhir; a known plant. And Abd al-Rahman ibn Awf would remember the state of this man, then say: they have gone, and were safe from what Allah opened of this world to those who came after them of many spoils, as Allah the Exalted said: (wa maghānima kathīratan yaʾkhudhūnahā) [48:19]. Then Abd al-Rahman ibn Awf, may Allah be pleased with him, said: «قد خشينا أن تكون حسناتنا عجلت لنا», that is: we feared entering the group of those about whom it was said: \"Whoever intends (the good of) this world (only), We hasten to him in it what We will, for whom We will; then We make Hell for him, he will enter it blamed and rejected\" [17:18], or the saying of Allah the Exalted: (adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā) [46:20]. As came from Umar, may Allah be pleased with him; and this was so because fear prevailed over them, and he feared, may Allah be pleased with him, that their good deeds had been hastened for them in this world, so he wept out of fear and dread that he would not reach the righteous who went before him; then he left the food, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.islam",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "كان خيرا ًمني",
+    "بدت رجلاه",
+    "بدا رأسه",
+    "قد خشينا أن تكون حسناتنا عجلت لنا"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "ومغانم كثيرة يأخذونها",
+     "sura": 48,
+     "aya": 19,
+     "whole": false,
+     "translit": "wa maghānima kathīratan yaʾkhudhūnahā"
+    },
+    {
+     "ar": "من كان يريد العاجلة عجلنا له فيها ما نشاء لمن نريد ثم جعلنا له جهنم يصلاها مذمومًا مدحورًا",
+     "sura": 17,
+     "aya": 18,
+     "whole": true,
+     "sourceKey": "pashto_rwwad",
+     "text": "څوک چې د سملاسې ګټې غوښتنه كوي نو چاته چې د څه وركول وغواړو (په دې دنیا يې) زر وركوو، بيا جهنم ورته (برخه) ګرځوو، چې رټلى ديكه شوى به ورننوځي."
+    },
+    {
+     "ar": "أذهبتم طيباتكم في حياتكم الدنيا واستمتعتم بها",
+     "sura": 46,
+     "aya": 20,
+     "whole": false,
+     "translit": "adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "كان خيرا ًمني",
+     "why": "speech"
+    },
+    {
+     "ar": "بدت رجلاه",
+     "why": "sentence"
+    },
+    {
+     "ar": "بدا رأسه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3698:benefits",
+   "hadith": "3698",
+   "field": "benefits",
+   "ar": [
+    "تواضع الصحابة -رضي الله عنهم- وكمال فضلهم حيث كان أحدهم يرى نفسه آخر الناس، وإلا فعبد الرحمن بن عوف من المشرين بالجنة، وهو أفضل من مصعب لا سيما أن غناه كان وسيلة لنفع المسلمين -رضي الله عنهم أجمعين-.",
+    "الحث على التقلل من الدنيا وزينتها والحذر من التوسع في الدنيا من الاشتغال بها والتقصير عن الواجبات بسببها، وعدم شكر المنعم عليها بترك أداء ما وجب فيها من حقوق.",
+    "استحباب تذكر سِيَر الصالحين والزهاد ليقلل الإنسان من تمسكه بالدنيا.",
+    "بيان فضل السابقين الأولين كمصعب بن عمير وحمزة بن عبد المطلب وغيرهما ممن قتل في سبيل الله في أول الأمر.",
+    "ينبغي على المرء أن يذكر أصحابه وإخوانه بجميل فعالهم وحسن مناقبهم وأن يستغفر لهم وأن يتجنب ذكر ما يسوؤهم أو يتنقصهم.",
+    "شدة خوف الصحابة -رضي الله عنهم-، فهذا عبد الرحمن بن عوف وهو أحد المبشرين بالجنة كان صائما، وها هو يتذكر إخوانه من السابقين، وهو يخشى على نفسه ألا يتقبل منه، وأن تكون حسناته قد عجلت له في الدنيا.",
+    "ينبغي على المرء أن ينظر في الطاعة إلى من فوقه، وفي أمور الدنيا بمن دونه ليبقى حريصا على الاستكثار من الطاعة شاكرا لأنعم الله وجزيل فضله.",
+    "فيه ما كان عليه بعض الصحابة -رضي الله عنهم- من الفقر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3698",
+   "sentences": [
+    "د صحابه وو رضی الله عنهم تواضع او د هغوی د فضیلت بشپړتیا، چې یو به یې ځان تر ټولو خلکو وروستی ګاڼه؛ ګنې عبدالرحمن بن عوف له هغو کسانو دی چې د جنت زیری ورته ورکړل شوی، او له مصعب غوره دی، په ځانګړې توګه چې شتمني یې د مسلمانانو د ګټې وسیله وه، رضی الله عنهم اجمعین.",
+    "له دنیا او د هغې له ښکلا څخه د لږ اخیستو هڅونه، او په دنیا کې له پراختیا، په هغې د بوختیا او د هغې له امله په واجباتو کې د کمښت څخه ځان ساتل، او په هغې کې د واجبو حقونو د نه ادا کولو له لارې د ورکوونکي نه شکر کول.",
+    "د صالحانو او زاهدانو د ژوند یادول مستحب دي، ترڅو انسان له دنیا سره خپله تړاو کم کړي.",
+    "د لومړنیو مخکښانو فضیلت بیانول لکه مصعب بن عمیر او حمزه بن عبدالمطلب او نور هغه کسان چې د کار په پیل کې د الله په لاره کې ووژل شول.",
+    "انسان ته پکار ده چې خپل ملګري او وروڼه د هغوی په ښو کړنو او ښو ځانګړنو یاد کړي، د هغوی لپاره بخښنه وغواړي، او د هغه څه له یادولو ډډه وکړي چې هغوی خفه کوي یا یې کموي.",
+    "د صحابه وو رضی الله عنهم د وېرې شدت: دا عبدالرحمن بن عوف دی چې یو له هغو کسانو دی چې د جنت زیری ورته ورکړل شوی، روژه دار و، خپل مخکښ وروڼه یې یادول، او پر ځان وېرېده چې ترې ونه منل شي، او دا چې نېکۍ یې په دنیا کې ورته ژر ورکړل شوې وي.",
+    "انسان ته پکار ده چې په طاعت کې هغه چا ته وګوري چې تر ده پورته دی، او د دنیا په چارو کې هغه چا ته چې تر ده لاندې دی، ترڅو د طاعت د زیاتولو لېواله پاتې شي، د الله د نعمتونو او د هغه د ډېر فضل شکر ګزار.",
+    "په دې کې هغه فقر دی چې ځینې صحابه رضی الله عنهم پکې وو."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "د صحابه وو رضی الله عنهم تواضع او د هغوی د فضیلت بشپړتیا، چې یو به یې ځان تر ټولو خلکو وروستی ګاڼه؛ ګنې عبدالرحمن بن عوف له هغو کسانو دی چې د جنت زیری ورته ورکړل شوی، او له مصعب غوره دی، په ځانګړې توګه چې شتمني یې د مسلمانانو د ګټې وسیله وه، رضی الله عنهم اجمعین.",
+    "له دنیا او د هغې له ښکلا څخه د لږ اخیستو هڅونه، او په دنیا کې له پراختیا، په هغې د بوختیا او د هغې له امله په واجباتو کې د کمښت څخه ځان ساتل، او په هغې کې د واجبو حقونو د نه ادا کولو له لارې د ورکوونکي نه شکر کول.",
+    "د صالحانو او زاهدانو د ژوند یادول مستحب دي، ترڅو انسان له دنیا سره خپله تړاو کم کړي.",
+    "د لومړنیو مخکښانو فضیلت بیانول لکه مصعب بن عمیر او حمزه بن عبدالمطلب او نور هغه کسان چې د کار په پیل کې د الله په لاره کې ووژل شول.",
+    "انسان ته پکار ده چې خپل ملګري او وروڼه د هغوی په ښو کړنو او ښو ځانګړنو یاد کړي، د هغوی لپاره بخښنه وغواړي، او د هغه څه له یادولو ډډه وکړي چې هغوی خفه کوي یا یې کموي.",
+    "د صحابه وو رضی الله عنهم د وېرې شدت: دا عبدالرحمن بن عوف دی چې یو له هغو کسانو دی چې د جنت زیری ورته ورکړل شوی، روژه دار و، خپل مخکښ وروڼه یې یادول، او پر ځان وېرېده چې ترې ونه منل شي، او دا چې نېکۍ یې په دنیا کې ورته ژر ورکړل شوې وي.",
+    "انسان ته پکار ده چې په طاعت کې هغه چا ته وګوري چې تر ده پورته دی، او د دنیا په چارو کې هغه چا ته چې تر ده لاندې دی، ترڅو د طاعت د زیاتولو لېواله پاتې شي، د الله د نعمتونو او د هغه د ډېر فضل شکر ګزار.",
+    "په دې کې هغه فقر دی چې ځینې صحابه رضی الله عنهم پکې وو."
+   ],
+   "backSentences": [
+    "The humility of the Companions, may Allah be pleased with them, and the perfection of their merit, in that one of them would see himself as the last of people; otherwise Abd al-Rahman ibn Awf is among those given the glad tidings of Paradise, and he is better than Mus'ab, especially because his wealth was a means of benefit to the Muslims, may Allah be pleased with them all.",
+    "Urging to take little of this world and its adornment, and caution against expanding in this world, clinging to it and falling short in duties because of it, and not thanking the Giver by leaving the rights due in it.",
+    "It is good to remember the life stories of the righteous and of those who turned away from this world, so that a person lessens his attachment to this world.",
+    "A statement of the merit of the first forerunners such as Mus'ab ibn Umair and Hamzah ibn Abd al-Muttalib and others who were killed in the path of Allah at the beginning of the matter.",
+    "A person should remind his companions and brothers of their good deeds and noble traits, seek forgiveness for them, and avoid mentioning what would hurt them or belittle them.",
+    "How intense the fear of the Companions was, may Allah be pleased with them: here is Abd al-Rahman ibn Awf, one of those given the glad tidings of Paradise, fasting, remembering his brothers among the forerunners, and fearing for himself that it would not be accepted from him, and that his good deeds had been hastened for him in this world.",
+    "A person should look at those above him in obedience to Allah, and at those below him in worldly matters, so that he stays eager to do much obedience, grateful for the blessings of Allah and His abundant bounty.",
+    "In it is the poverty some of the Companions, may Allah be pleased with them, were in."
+   ],
+   "backTranslation": "The humility of the Companions, may Allah be pleased with them, and the perfection of their merit, in that one of them would see himself as the last of people; otherwise Abd al-Rahman ibn Awf is among those given the glad tidings of Paradise, and he is better than Mus'ab, especially because his wealth was a means of benefit to the Muslims, may Allah be pleased with them all. Urging to take little of this world and its adornment, and caution against expanding in this world, clinging to it and falling short in duties because of it, and not thanking the Giver by leaving the rights due in it. It is good to remember the life stories of the righteous and of those who turned away from this world, so that a person lessens his attachment to this world. A statement of the merit of the first forerunners such as Mus'ab ibn Umair and Hamzah ibn Abd al-Muttalib and others who were killed in the path of Allah at the beginning of the matter. A person should remind his companions and brothers of their good deeds and noble traits, seek forgiveness for them, and avoid mentioning what would hurt them or belittle them. How intense the fear of the Companions was, may Allah be pleased with them: here is Abd al-Rahman ibn Awf, one of those given the glad tidings of Paradise, fasting, remembering his brothers among the forerunners, and fearing for himself that it would not be accepted from him, and that his good deeds had been hastened for him in this world. A person should look at those above him in obedience to Allah, and at those below him in worldly matters, so that he stays eager to do much obedience, grateful for the blessings of Allah and His abundant bounty. In it is the poverty some of the Companions, may Allah be pleased with them, were in.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.jannah",
+    "s.muslim",
+    "s.ra",
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -11832,6 +12196,26 @@
   {
    "id": "3607:benefits",
    "reason": "Benefit 2 (sentence 3) gives, unquoted, «لأن العبد رَاعٍ في مال سيده، وهو مسؤول عن رعيته», the words of the hadith «كلكم راع… والعبد راع في مال سيده وهو مسؤول عن رعيته» (al-Bukhari and Muslim), which stands in no HadeethEnc Arabic text in our data (the checker does not flag it: unquoted and under its run threshold); translating it would translate a hadith with no number here (CLAUDE.md §1): decision 37, the row is left out (as ta and yo in this branch). Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3656:sharh",
+   "reason": "Sentence 2 quotes «ما من مسلم يذنب ذنبًا ثم يتوضأ فيصلي ركعتين ثم يستغفر الله تعالى لذلك الذنب إلا غفر له» as «الحديث الآخر» (our data has only 65063, another wording: «ما من رجل يذنب ذنبا، ثم يقوم فيتطهر…»; the checker gives no note on it), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus4). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3656:benefits",
+   "reason": "Benefit 4 gives, unquoted, the hadith «ما خلا رجل بامرأة إلا والشيطان ثالثهما» (the narration «لا يخلون رجل بامرأة إلا كان ثالثهما الشيطان»), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus4). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3658:sharh",
+   "reason": "Sentence 2 quotes in brackets Anas's words «ولم يسأله عنه» from another narration of the story (not in the hadith's text in our data, nor in 65316), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus4). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3658:benefits",
+   "reason": "Benefit 6 quotes in brackets «لم يكن الرفق في شيء إلا زانه وما نُزع من شيء إلا شانه» (our data has only 5796, another wording: «إن الرفق لا يكون في شيء إلا زانه، ولا ينزع من شيء إلا شانه»; the checker gives no note on it), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus4). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3688:sharh",
+   "reason": "Sentence 2 brings, in quotation marks, the Prophet's words «يا عائشة، متى عَهِدْتِنِي فَحَّاشًا، إن شَرَّ الناس عند الله منزلة يوم القيامة من تركه الناس اتقاء شره», which stand word for word in no HadeethEnc Arabic text in our data (the checker finds only near 3328, another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus4) and ta (opus6). Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
