@@ -1888,6 +1888,441 @@
    "reviewer": null
   },
   {
+   "id": "quran:9:79",
+   "ar": "ومع بخل المنافقين لا يَسْلَم المتصدقون من أذاهم؛ فإذا تصدق الأغنياء بالمال الكثير عابوهم واتهموهم بالرياء، وإذا تصدق الفقراء بما في طاقتهم استهزؤوا بهم، وقالوا سخرية منهم: ماذا تجدي صدقتهم هذه؟ سخر الله من هؤلاء المنافقين، ولهم عذاب مؤلم موجع.",
+   "sentences": [
+    "Tare da rowar munãfukai, mãsu yin sadaka ba sa tsira daga cutarwarsu;",
+    "idan mawadata suka yi sadaka da dukiya mai yawa, sai su aibata su, su tuhume su da riya; kuma idan matalauta suka yi sadaka da abin da yake cikin ikonsu, sai su yi musu izgili, kuma su ce don yi musu ba'a: Me wannan sadakar tasu za ta amfanar?",
+    "Allah Ya yi izgili ga waɗannan munãfukai, kuma suna da azaba mai raɗaɗi mai zafi."
+   ],
+   "text": "Tare da rowar munãfukai, mãsu yin sadaka ba sa tsira daga cutarwarsu; idan mawadata suka yi sadaka da dukiya mai yawa, sai su aibata su, su tuhume su da riya; kuma idan matalauta suka yi sadaka da abin da yake cikin ikonsu, sai su yi musu izgili, kuma su ce don yi musu ba'a: Me wannan sadakar tasu za ta amfanar? Allah Ya yi izgili ga waɗannan munãfukai, kuma suna da azaba mai raɗaɗi mai zafi.",
+   "backSentences": [
+    "Along with the hypocrites' stinginess, those who give charity are not safe from their harm;",
+    "when the rich give much wealth in charity, they fault them and accuse them of showing off; and when the poor give in charity what is within their means, they mock them and say, ridiculing them: What will this charity of theirs avail?",
+    "Allah has mocked these hypocrites, and they have a painful, aching punishment."
+   ],
+   "backTranslation": "Along with the hypocrites' stinginess, those who give charity are not safe from their harm; when the rich give much wealth in charity, they fault them and accuse them of showing off; and when the poor give in charity what is within their means, they mock them and say, ridiculing them: What will this charity of theirs avail? Allah has mocked these hypocrites, and they have a painful, aching punishment.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:80",
+   "ar": "استغفر -أيها الرسول- للمنافقين أو لا تستغفر لهم، فلن يغفر الله لهم، مهما كثر استغفارك لهم وتكرر؛ لأنهم كفروا بالله ورسوله. والله سبحانه وتعالى لا يوفق للهدى الخارجين عن طاعته.",
+   "sentences": [
+    "“Kõ kã nẽma musu gãfara ko ba ka nẽma musu ba” [Sũrar At-Tawba 9:80, ma'anar Alƙur'ãni ta Gummi] – ya Manzo –, wato ga munãfukai, Allah ba zai gafarta musu ba, ko da nẽman gafararka a gare su ya yawaita ya maimaitu;",
+    "domin sun kãfirta da Allah da ManzonSa.",
+    "Kuma Allah – Mai tsarki, Maɗaukaki – ba Ya datar da masu fita daga biyayyarSa zuwa ga shiriya."
+   ],
+   "text": "“Kõ kã nẽma musu gãfara ko ba ka nẽma musu ba” [Sũrar At-Tawba 9:80, ma'anar Alƙur'ãni ta Gummi] – ya Manzo –, wato ga munãfukai, Allah ba zai gafarta musu ba, ko da nẽman gafararka a gare su ya yawaita ya maimaitu; domin sun kãfirta da Allah da ManzonSa. Kuma Allah – Mai tsarki, Maɗaukaki – ba Ya datar da masu fita daga biyayyarSa zuwa ga shiriya.",
+   "backSentences": [
+    "\"Whether you ask forgiveness for them or do not ask forgiveness for them\" [9:80, translation of the meanings by Gummi] – O Messenger –, that is for the hypocrites, Allah will not forgive them, however much your asking forgiveness for them grows and is repeated;",
+    "for they have disbelieved in Allah and His Messenger.",
+    "And Allah – the Pure, the Exalted – does not grant success to guidance to those who go out of His obedience."
+   ],
+   "backTranslation": "\"Whether you ask forgiveness for them or do not ask forgiveness for them\" [9:80, translation of the meanings by Gummi] – O Messenger –, that is for the hypocrites, Allah will not forgive them, however much your asking forgiveness for them grows and is repeated; for they have disbelieved in Allah and His Messenger. And Allah – the Pure, the Exalted – does not grant success to guidance to those who go out of His obedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.rasul",
+    "m.subhanahu"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "9:80",
+     "sura": 9,
+     "aya": 80,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kõ kã nẽma musu gãfara ko ba ka nẽma musu ba",
+     "ar": "اسْتَغْفِرْ لَهُمْ أَوْ لَا تَسْتَغْفِرْ لَهُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:81",
+   "ar": "فرح المخلفون الذين تخلفوا عن رسول الله صلى الله عليه وسلم بقعودهم في (المدينة) مخالفين لرسول الله صلى الله عليه وسلم، وكرهوا أن يجاهدوا معه بأموالهم وأنفسهم في سبيل الله، وقال بعضهم لبعض: لا تنفروا في الحرِّ، وكانت غزوة (تبوك) في وقت شدة الحرِّ. قل لهم -أيها الرسول-: نار جهنم أشد حرًا، لو كانوا يعلمون ذلك.",
+   "sentences": [
+    "Waɗanda aka bari, waɗanda suka zauna a bãyan Manzon Allah ﷺ, sun yi farin ciki da zamansu a “Madina” suna saɓa wa Manzon Allah ﷺ, “kuma suka ƙi su yi jihãdi da dũkiyõyinsu da rãyukansu a cikin hanyar Allah” [Sũrar At-Tawba 9:81, ma'anar Alƙur'ãni ta Gummi] – tãre da shi –, kuma sashensu ya ce wa sashe: “Kada ku fita zuwa yãƙi a cikin zãfi” [Sũrar At-Tawba 9:81, ma'anar Alƙur'ãni ta Gummi]; yaƙin “Tabuk” kuwa ya kasance a lokacin tsananin zafi.",
+    "Ka ce musu – ya Manzo –: “Wutar Jahannama ce mafi tsanlnin zãfi” [Sũrar At-Tawba 9:81, ma'anar Alƙur'ãni ta Gummi], “Dã sun kasance” [Sũrar At-Tawba 9:81, ma'anar Alƙur'ãni ta Gummi] suna sanin haka."
+   ],
+   "text": "Waɗanda aka bari, waɗanda suka zauna a bãyan Manzon Allah ﷺ, sun yi farin ciki da zamansu a “Madina” suna saɓa wa Manzon Allah ﷺ, “kuma suka ƙi su yi jihãdi da dũkiyõyinsu da rãyukansu a cikin hanyar Allah” [Sũrar At-Tawba 9:81, ma'anar Alƙur'ãni ta Gummi] – tãre da shi –, kuma sashensu ya ce wa sashe: “Kada ku fita zuwa yãƙi a cikin zãfi” [Sũrar At-Tawba 9:81, ma'anar Alƙur'ãni ta Gummi]; yaƙin “Tabuk” kuwa ya kasance a lokacin tsananin zafi. Ka ce musu – ya Manzo –: “Wutar Jahannama ce mafi tsanlnin zãfi” [Sũrar At-Tawba 9:81, ma'anar Alƙur'ãni ta Gummi], “Dã sun kasance” [Sũrar At-Tawba 9:81, ma'anar Alƙur'ãni ta Gummi] suna sanin haka.",
+   "backSentences": [
+    "Those left behind, who stayed back from the Messenger of Allah ﷺ, rejoiced in their staying in \"Madina\", opposing the Messenger of Allah ﷺ, \"and they disliked to wage jihad with their wealth and their lives in the way of Allah\" [9:81, translation of the meanings by Gummi] – with him –, and some of them said to others: \"Do not go out to battle in the heat\" [9:81, translation of the meanings by Gummi]; and the battle of \"Tabuk\" was at a time of intense heat.",
+    "Say to them – O Messenger –: \"The fire of Jahannama is more intense in heat\" [9:81, translation of the meanings by Gummi], \"if they were\" [9:81, translation of the meanings by Gummi] knowing that."
+   ],
+   "backTranslation": "Those left behind, who stayed back from the Messenger of Allah ﷺ, rejoiced in their staying in \"Madina\", opposing the Messenger of Allah ﷺ, \"and they disliked to wage jihad with their wealth and their lives in the way of Allah\" [9:81, translation of the meanings by Gummi] – with him –, and some of them said to others: \"Do not go out to battle in the heat\" [9:81, translation of the meanings by Gummi]; and the battle of \"Tabuk\" was at a time of intense heat. Say to them – O Messenger –: \"The fire of Jahannama is more intense in heat\" [9:81, translation of the meanings by Gummi], \"if they were\" [9:81, translation of the meanings by Gummi] knowing that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "9:81",
+     "sura": 9,
+     "aya": 81,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma suka ƙi su yi jihãdi da dũkiyõyinsu da rãyukansu a cikin hanyar Allah",
+     "ar": "وَكَرِهُوا أَن يُجَاهِدُوا بِأَمْوَالِهِمْ وَأَنفُسِهِمْ فِي سَبِيلِ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "9:81",
+     "sura": 9,
+     "aya": 81,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kada ku fita zuwa yãƙi a cikin zãfi",
+     "ar": "لَا تَنفِرُوا فِي الْحَرِّ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "9:81",
+     "sura": 9,
+     "aya": 81,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Wutar Jahannama ce mafi tsanlnin zãfi",
+     "ar": "نَارُ جَهَنَّمَ أَشَدُّ حَرًّا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "9:81",
+     "sura": 9,
+     "aya": 81,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dã sun kasance",
+     "ar": "لَّوْ كَانُوا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:82",
+   "ar": "فليضحك هؤلاء المنافقون الذين تخلفوا عن رسول الله في غزوة (تبوك) قليلا في حياتهم الدنيا الفانية، وليبكوا كثيرًا في نار جهنم؛ جزاءً بما كانوا يكسبون في الدنيا من النفاق والكفر.",
+   "sentences": [
+    "Waɗannan munãfukai waɗanda suka zauna a bãyan Manzon Allah a yaƙin “Tabuk” su yi dariya kaɗan a rayuwarsu ta dũniya mai ƙarewa, kuma su yi kuka da yawa a cikin wutar Jahannama;",
+    "a matsayin sakamako ga abin da suka kasance suna tsirfatãwa a dũniya na munãfunci da kafirci."
+   ],
+   "text": "Waɗannan munãfukai waɗanda suka zauna a bãyan Manzon Allah a yaƙin “Tabuk” su yi dariya kaɗan a rayuwarsu ta dũniya mai ƙarewa, kuma su yi kuka da yawa a cikin wutar Jahannama; a matsayin sakamako ga abin da suka kasance suna tsirfatãwa a dũniya na munãfunci da kafirci.",
+   "backSentences": [
+    "Let these hypocrites who stayed back from the Messenger of Allah in the battle of \"Tabuk\" laugh a little in their passing worldly life, and let them weep much in the fire of Jahannama;",
+    "as a recompense for the hypocrisy and disbelief they used to earn in the world."
+   ],
+   "backTranslation": "Let these hypocrites who stayed back from the Messenger of Allah in the battle of \"Tabuk\" laugh a little in their passing worldly life, and let them weep much in the fire of Jahannama; as a recompense for the hypocrisy and disbelief they used to earn in the world.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jahannam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:83",
+   "ar": "فإنْ رَدَّك الله -أيها الرسول- مِن غزوتك إلى جماعة من المنافقين الثابتين على النفاق، فاستأذنوك للخروج معك إلى غزوة أخرى بعد غزوة (تبوك) فقل لهم: لن تخرجوا معي أبدًا في غزوة من الغزوات، ولن تقاتلوا معي عدوًا من الأعداء؛ إنكم رضيتم بالقعود أول مرة، فاقعدوا مع الذين تخلفوا عن الجهاد مع رسول الله صلى الله عليه وسلم.",
+   "sentences": [
+    "To, idan Allah – ya Manzo – Ya mayar da kai daga yaƙinka zuwa ga wata ƙungiya ta munãfukai masu dawwama a kan munãfunci, sa'an nan suka nemi izininka domin fita tare da kai zuwa wani yaƙi bayan yaƙin “Tabuk”, to, ka ce musu: “Bã zã ku fita tãre da nĩ ba har abada” [Sũrar At-Tawba 9:83, ma'anar Alƙur'ãni ta Gummi] a cikin wani yaƙi daga cikin yaƙe-yaƙe, “kuma bã zã ku yi yãƙi tãre da nĩ ba a kan wani maƙiyi” [Sũrar At-Tawba 9:83, ma'anar Alƙur'ãni ta Gummi] daga cikin maƙiya;",
+    "“Lalle ne kũ, kun yarda da zama a farkon lõkaci, sai ku zauna tãre da” [Sũrar At-Tawba 9:83, ma'anar Alƙur'ãni ta Gummi] waɗanda suka zauna daga jihadi tare da Manzon Allah ﷺ."
+   ],
+   "text": "To, idan Allah – ya Manzo – Ya mayar da kai daga yaƙinka zuwa ga wata ƙungiya ta munãfukai masu dawwama a kan munãfunci, sa'an nan suka nemi izininka domin fita tare da kai zuwa wani yaƙi bayan yaƙin “Tabuk”, to, ka ce musu: “Bã zã ku fita tãre da nĩ ba har abada” [Sũrar At-Tawba 9:83, ma'anar Alƙur'ãni ta Gummi] a cikin wani yaƙi daga cikin yaƙe-yaƙe, “kuma bã zã ku yi yãƙi tãre da nĩ ba a kan wani maƙiyi” [Sũrar At-Tawba 9:83, ma'anar Alƙur'ãni ta Gummi] daga cikin maƙiya; “Lalle ne kũ, kun yarda da zama a farkon lõkaci, sai ku zauna tãre da” [Sũrar At-Tawba 9:83, ma'anar Alƙur'ãni ta Gummi] waɗanda suka zauna daga jihadi tare da Manzon Allah ﷺ.",
+   "backSentences": [
+    "So if Allah – O Messenger – returns you from your battle to a group of the hypocrites who persist in hypocrisy, and they ask your permission to go out with you to another battle after the battle of \"Tabuk\", then say to them: \"You shall not go out together with me forever\" [9:83, translation of the meanings by Gummi] in any battle of the battles, \"and you will not fight alongside me against any enemy\" [9:83, translation of the meanings by Gummi] of the enemies;",
+    "\"Surely you were content with sitting the first time, so sit with\" [9:83, translation of the meanings by Gummi] those who stayed back from jihad with the Messenger of Allah ﷺ."
+   ],
+   "backTranslation": "So if Allah – O Messenger – returns you from your battle to a group of the hypocrites who persist in hypocrisy, and they ask your permission to go out with you to another battle after the battle of \"Tabuk\", then say to them: \"You shall not go out together with me forever\" [9:83, translation of the meanings by Gummi] in any battle of the battles, \"and you will not fight alongside me against any enemy\" [9:83, translation of the meanings by Gummi] of the enemies; \"Surely you were content with sitting the first time, so sit with\" [9:83, translation of the meanings by Gummi] those who stayed back from jihad with the Messenger of Allah ﷺ.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "9:83",
+     "sura": 9,
+     "aya": 83,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Bã zã ku fita tãre da nĩ ba har abada",
+     "ar": "لَّن تَخْرُجُوا مَعِيَ أَبَدًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "9:83",
+     "sura": 9,
+     "aya": 83,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma bã zã ku yi yãƙi tãre da nĩ ba a kan wani maƙiyi",
+     "ar": "وَلَن تُقَاتِلُوا مَعِيَ عَدُوًّا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "9:83",
+     "sura": 9,
+     "aya": 83,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne kũ, kun yarda da zama a farkon lõkaci, sai ku zauna tãre da",
+     "ar": "إِنَّكُمْ رَضِيتُم بِالْقُعُودِ أَوَّلَ مَرَّةٍ فَاقْعُدُوا مَعَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:84",
+   "ar": "ولا تصلِّ -أيها الرسول- أبدًا على أحد مات من المنافقين، ولا تقم على قبره لتدعو له؛ لأنهم كفروا بالله تعالى وبرسوله صلى الله عليه وسلم وماتوا وهم فاسقون. وهذا حكم عام في كل من عُلِمَ نفاقه.",
+   "sentences": [
+    "Kuma kada ka yi salla – ya Manzo – har abada a kan wani wanda ya mutu daga munãfukai, kuma kada ka tsaya a kan kabarinsa domin ka yi masa addu'a;",
+    "domin sun kãfirta da Allah – Maɗaukaki – da ManzonSa ﷺ, kuma sun mutu alhali suna fãsiƙai.",
+    "Kuma wannan hukunci ne gamamme ga duk wanda aka san munãfuncinsa."
+   ],
+   "text": "Kuma kada ka yi salla – ya Manzo – har abada a kan wani wanda ya mutu daga munãfukai, kuma kada ka tsaya a kan kabarinsa domin ka yi masa addu'a; domin sun kãfirta da Allah – Maɗaukaki – da ManzonSa ﷺ, kuma sun mutu alhali suna fãsiƙai. Kuma wannan hukunci ne gamamme ga duk wanda aka san munãfuncinsa.",
+   "backSentences": [
+    "And do not pray – O Messenger – ever over anyone of the hypocrites who has died, and do not stand at his grave to supplicate for him;",
+    "for they disbelieved in Allah – the Exalted – and in His Messenger ﷺ, and they died as transgressors.",
+    "And this is a general ruling for everyone whose hypocrisy is known."
+   ],
+   "backTranslation": "And do not pray – O Messenger – ever over anyone of the hypocrites who has died, and do not stand at his grave to supplicate for him; for they disbelieved in Allah – the Exalted – and in His Messenger ﷺ, and they died as transgressors. And this is a general ruling for everyone whose hypocrisy is known.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:85",
+   "ar": "ولا تعجبك -أيها الرسول- أموال هؤلاء المنافقين وأولادهم، إنما يريد الله أن يعذبهم بها في الدنيا بمكابدتهم الشدائد في شأنها، وبموتهم على كفرهم بالله ورسوله.",
+   "sentences": [
+    "“Kuma kada dũkiyõyinsu da ɗiyansu su bã ka sha'awa” [Sũrar At-Tawba 9:85, ma'anar Alƙur'ãni ta Gummi] – ya Manzo –, wato dũkiyõyin waɗannan munãfukai da 'ya'yansu; “Abin sani kawai, Allah Yanã nufin Ya yi musu azãba da su a cikin dũniya” [Sũrar At-Tawba 9:85, ma'anar Alƙur'ãni ta Gummi] ta wahalhalun da suke sha a sha'aninsu, da kuma mutuwarsu a kan kafircinsu da Allah da ManzonSa."
+   ],
+   "text": "“Kuma kada dũkiyõyinsu da ɗiyansu su bã ka sha'awa” [Sũrar At-Tawba 9:85, ma'anar Alƙur'ãni ta Gummi] – ya Manzo –, wato dũkiyõyin waɗannan munãfukai da 'ya'yansu; “Abin sani kawai, Allah Yanã nufin Ya yi musu azãba da su a cikin dũniya” [Sũrar At-Tawba 9:85, ma'anar Alƙur'ãni ta Gummi] ta wahalhalun da suke sha a sha'aninsu, da kuma mutuwarsu a kan kafircinsu da Allah da ManzonSa.",
+   "backSentences": [
+    "\"And let not their wealth and their children please you\" [9:85, translation of the meanings by Gummi] – O Messenger –, that is the wealth and children of these hypocrites; \"Allah only wants to punish them with them in the world\" [9:85, translation of the meanings by Gummi] by the hardships they suffer over them, and by their dying upon their disbelief in Allah and His Messenger."
+   ],
+   "backTranslation": "\"And let not their wealth and their children please you\" [9:85, translation of the meanings by Gummi] – O Messenger –, that is the wealth and children of these hypocrites; \"Allah only wants to punish them with them in the world\" [9:85, translation of the meanings by Gummi] by the hardships they suffer over them, and by their dying upon their disbelief in Allah and His Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "9:85",
+     "sura": 9,
+     "aya": 85,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma kada dũkiyõyinsu da ɗiyansu su bã ka sha'awa",
+     "ar": "وَلَا تُعْجِبْكَ أَمْوَالُهُمْ وَأَوْلَادُهُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "9:85",
+     "sura": 9,
+     "aya": 85,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Abin sani kawai, Allah Yanã nufin Ya yi musu azãba da su a cikin dũniya",
+     "ar": "إِنَّمَا يُرِيدُ اللَّهُ أَن يُعَذِّبَهُم بِهَا فِي الدُّنْيَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:86",
+   "ar": "وإذا أنزلت سورة على محمد صلى الله عليه تأمر بالإيمان بالله والإخلاص له والجهاد مع رسول الله، طلب الإذن منك -أيها الرسول- أولو اليسار من المنافقين، وقالوا: اتركنا مع القاعدين العاجزين عن الخروج.",
+   "sentences": [
+    "Kuma idan aka saukar da wata sũra a kan Muhammadu ﷺ wadda take umurni da ĩmãni da Allah da tsarkake aiki gare Shi da jihãdi tãre da Manzon Allah, sai mawadata daga munãfukai su nemi izini daga gare ka – ya Manzo –, kuma su ce: Ka bar mu tare da mazauna waɗanda suka gajiya daga fita."
+   ],
+   "text": "Kuma idan aka saukar da wata sũra a kan Muhammadu ﷺ wadda take umurni da ĩmãni da Allah da tsarkake aiki gare Shi da jihãdi tãre da Manzon Allah, sai mawadata daga munãfukai su nemi izini daga gare ka – ya Manzo –, kuma su ce: Ka bar mu tare da mazauna waɗanda suka gajiya daga fita.",
+   "backSentences": [
+    "And when a sura is sent down upon Muhammad ﷺ commanding faith in Allah, sincerity to Him, and jihad with the Messenger of Allah, the wealthy among the hypocrites ask permission of you – O Messenger –, and say: Leave us with those who sit, who are unable to go out."
+   ],
+   "backTranslation": "And when a sura is sent down upon Muhammad ﷺ commanding faith in Allah, sincerity to Him, and jihad with the Messenger of Allah, the wealthy among the hypocrites ask permission of you – O Messenger –, and say: Leave us with those who sit, who are unable to go out.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:87",
+   "ar": "رضي هؤلاء المنافقون لأنفسهم بالعار، وهو أن يقعدوا في البيوت مع النساء والصبيان وأصحاب الأعذار، وختم الله على قلوبهم؛ بسبب نفاقهم وتخلفهم عن الجهاد والخروج مع رسول الله صلى الله عليه وسلم في سبيل الله، فهم لا يفقهون ما فيه صلاحهم ورشادهم.",
+   "sentences": [
+    "Waɗannan munãfukai sun yarda wa kansu da kunya, wato su zauna a gidaje tare da mata da yara da masu uzuri, kuma Allah Ya rufe a kan zukatansu;",
+    "saboda munãfuncinsu da zamansu daga jihadi da fita tare da Manzon Allah ﷺ a hanyar Allah, saboda haka su ba sa fahimtar abin da gyaruwarsu da daidaituwarsu suke a cikinsa."
+   ],
+   "text": "Waɗannan munãfukai sun yarda wa kansu da kunya, wato su zauna a gidaje tare da mata da yara da masu uzuri, kuma Allah Ya rufe a kan zukatansu; saboda munãfuncinsu da zamansu daga jihadi da fita tare da Manzon Allah ﷺ a hanyar Allah, saboda haka su ba sa fahimtar abin da gyaruwarsu da daidaituwarsu suke a cikinsa.",
+   "backSentences": [
+    "These hypocrites accepted disgrace for themselves, namely that they sit in the houses with the women, the children and those with excuses, and Allah sealed their hearts;",
+    "because of their hypocrisy and their staying back from jihad and from going out with the Messenger of Allah ﷺ in the way of Allah, so they do not understand that in which their good and their right guidance lie."
+   ],
+   "backTranslation": "These hypocrites accepted disgrace for themselves, namely that they sit in the houses with the women, the children and those with excuses, and Allah sealed their hearts; because of their hypocrisy and their staying back from jihad and from going out with the Messenger of Allah ﷺ in the way of Allah, so they do not understand that in which their good and their right guidance lie.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:88",
+   "ar": "إنْ تخلَّف هؤلاء المنافقون عن الغزو، فقد جاهد رسول الله صلى الله عليه وسلم والمؤمنون معه بأموالهم وأنفسهم، وأولئك لهم النصر والغنيمة في الدنيا، والجنة والكرامة في الآخرة، وأولئك هم الفائزون.",
+   "sentences": [
+    "Idan waɗannan munãfukai sun zauna daga yaƙi, to, haƙĩƙa Manzon Allah ﷺ da mũminai tare da shi sun yi jihãdi da dũkiyõyinsu da rãyukansu; kuma waɗannan suna da nasara da ganĩma a dũniya, da Aljanna da karamci a Lãhira, kuma waɗannan sũ ne mãsu sãmun babban rabo."
+   ],
+   "text": "Idan waɗannan munãfukai sun zauna daga yaƙi, to, haƙĩƙa Manzon Allah ﷺ da mũminai tare da shi sun yi jihãdi da dũkiyõyinsu da rãyukansu; kuma waɗannan suna da nasara da ganĩma a dũniya, da Aljanna da karamci a Lãhira, kuma waɗannan sũ ne mãsu sãmun babban rabo.",
+   "backSentences": [
+    "If these hypocrites stayed back from the battle, then the Messenger of Allah ﷺ and the believers with him have waged jihad with their wealth and their lives; and those have victory and spoils in the world, and Paradise and honour in the Hereafter, and those are the ones who attain the great prize."
+   ],
+   "backTranslation": "If these hypocrites stayed back from the battle, then the Messenger of Allah ﷺ and the believers with him have waged jihad with their wealth and their lives; and those have victory and spoils in the world, and Paradise and honour in the Hereafter, and those are the ones who attain the great prize.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.jannah",
+    "m.muminun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:89",
+   "ar": "أعدَّ الله لهم يوم القيامة جنات تجري مِن تحت أشجارها الأنهار ماكثين فيها أبدًا. وذلك هو الفلاح العظيم.",
+   "sentences": [
+    "“Allah yã yi musu tattalin gidãjen Aljanna” [Sũrar At-Tawba 9:89, ma'anar Alƙur'ãni ta Gummi] a Ranar Ƙiyãma, “ƙõramu sunã gudãna daga ƙarƙashinsu” [Sũrar At-Tawba 9:89, ma'anar Alƙur'ãni ta Gummi] – wato ƙarƙashin bishiyoyinsu –, suna zaune a cikinsu har abada.",
+    "Kuma wannan shi ne babban cin nasara."
+   ],
+   "text": "“Allah yã yi musu tattalin gidãjen Aljanna” [Sũrar At-Tawba 9:89, ma'anar Alƙur'ãni ta Gummi] a Ranar Ƙiyãma, “ƙõramu sunã gudãna daga ƙarƙashinsu” [Sũrar At-Tawba 9:89, ma'anar Alƙur'ãni ta Gummi] – wato ƙarƙashin bishiyoyinsu –, suna zaune a cikinsu har abada. Kuma wannan shi ne babban cin nasara.",
+   "backSentences": [
+    "\"Allah has prepared for them gardens of Aljanna\" [9:89, translation of the meanings by Gummi] on the Day of Resurrection, \"rivers flowing from beneath them\" [9:89, translation of the meanings by Gummi] – that is, beneath their trees –, remaining in them for ever.",
+    "And that is the great success."
+   ],
+   "backTranslation": "\"Allah has prepared for them gardens of Aljanna\" [9:89, translation of the meanings by Gummi] on the Day of Resurrection, \"rivers flowing from beneath them\" [9:89, translation of the meanings by Gummi] – that is, beneath their trees –, remaining in them for ever. And that is the great success.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "9:89",
+     "sura": 9,
+     "aya": 89,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allah yã yi musu tattalin gidãjen Aljanna",
+     "ar": "أَعَدَّ اللَّهُ لَهُمْ جَنَّاتٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "9:89",
+     "sura": 9,
+     "aya": 89,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ƙõramu sunã gudãna daga ƙarƙashinsu",
+     "ar": "تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:90",
+   "ar": "وجاء جماعة من أحياء العرب حول (المدينة) يعتذرون إلى رسول الله صلى الله عليه وسلم، ويبينون له ما هم فيه من الضعف وعدم القدرة على الخروج للغزو، وقعد قوم بغير عذر أظهروه جرأة على رسول الله صلى الله عليه وسلم. سيصيب الذين كفروا من هؤلاء عذاب أليم في الدنيا بالقتل وغيره، وفي الآخرة بالنار.",
+   "sentences": [
+    "Kuma wata jama'a daga ƙabilun Larabawa da ke kewayen “Madina” sun zo suna kawo uzuri ga Manzon Allah ﷺ, suna bayyana masa abin da suke ciki na rauni da rashin iko a kan fita zuwa yaƙi; kuma wasu mutane suka zauna ba tare da wani uzuri da suka bayyana ba, suna masu tsaurin kai a kan Manzon Allah ﷺ.",
+    "“wata azãba mai raɗaɗi zã ta sãmi waɗanda suka kãfirta daga gare su” [Sũrar At-Tawba 9:90, ma'anar Alƙur'ãni ta Gummi] a dũniya ta hanyar kisa da waninsa, kuma a Lãhira da wuta."
+   ],
+   "text": "Kuma wata jama'a daga ƙabilun Larabawa da ke kewayen “Madina” sun zo suna kawo uzuri ga Manzon Allah ﷺ, suna bayyana masa abin da suke ciki na rauni da rashin iko a kan fita zuwa yaƙi; kuma wasu mutane suka zauna ba tare da wani uzuri da suka bayyana ba, suna masu tsaurin kai a kan Manzon Allah ﷺ. “wata azãba mai raɗaɗi zã ta sãmi waɗanda suka kãfirta daga gare su” [Sũrar At-Tawba 9:90, ma'anar Alƙur'ãni ta Gummi] a dũniya ta hanyar kisa da waninsa, kuma a Lãhira da wuta.",
+   "backSentences": [
+    "And a group of the Arab tribes around \"Madina\" came offering excuses to the Messenger of Allah ﷺ, explaining to him the weakness and inability to go out to battle that they were in; and some people stayed back without any excuse they showed, being bold against the Messenger of Allah ﷺ.",
+    "\"A painful punishment will strike those who disbelieved among them\" [9:90, translation of the meanings by Gummi] in the world by killing and other things, and in the Hereafter by the fire."
+   ],
+   "backTranslation": "And a group of the Arab tribes around \"Madina\" came offering excuses to the Messenger of Allah ﷺ, explaining to him the weakness and inability to go out to battle that they were in; and some people stayed back without any excuse they showed, being bold against the Messenger of Allah ﷺ. \"A painful punishment will strike those who disbelieved among them\" [9:90, translation of the meanings by Gummi] in the world by killing and other things, and in the Hereafter by the fire.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.nar",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "9:90",
+     "sura": 9,
+     "aya": 90,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wata azãba mai raɗaɗi zã ta sãmi waɗanda suka kãfirta daga gare su",
+     "ar": "سَيُصِيبُ الَّذِينَ كَفَرُوا مِنْهُمْ عَذَابٌ أَلِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:10:1",
    "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
