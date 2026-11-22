@@ -3296,6 +3296,392 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3102:sharh",
+   "hadith": "3102",
+   "field": "sharh",
+   "ar": "لما ذهب ضوء الشمس أو شيء منه في عهد النبي صلى الله عليه وسلم قام فزعًا، لأن معرفته الكاملة بربه تعالى أوجبت له أن يصير كثير الخوف وشديد المراقبة؛ لضلال أكثر أهل الأرض وطغيانهم أو أن ساعة النفخ في الصور حضرت فدخل المسجد، فصلى بالناس صلاة الكسوف، فأطال إطالة لم تعهد من قبلُ إظهارا للتوبة والإنابة، فلما فرغ المصطفى من مناشدته ربه ومناجاته، توجه إلى الناس يعظهم، ويبين لهم أن هذه الآيات يرسلها الله عبرة لعباده، وتذكيرا وتخويفا، ليبادروا إلى الدعاء والاستغفار والذكر والصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3102",
+   "sentences": [
+    "کله چې د نبي صلی الله علیه وسلم په زمانه کې د لمر رڼا یا یوه برخه یې لاړه، هغه په وېره ودرېد، ځکه د خپل رب تعالی په اړه د هغه بشپړې پېژندګلوۍ پرې لازمه کړې وه چې ډېر وېرېدونکی او سخت څارونکی شي؛",
+    "د ځمکې د ډېرو خلکو د ګمراهۍ او سرکشۍ له امله، یا دا چې په شپېلۍ کې د پوکولو وخت راغلی وي؛ نو جومات ته ننوت، او خلکو ته یې د لمر تندرلګېدو لمونځ ورکړ، او داسې یې اوږد کړ چې مخکې نه و لیدل شوی، د توبې او الله ته د ورګرځېدو د ښکاره کولو لپاره؛ او کله چې غوره شوي نبي د خپل رب له زارۍ او پټو خبرو فارغ شو، خلکو ته مخ شو چې نصیحت ورته وکړي، او ورته یې بیان کړل چې دا نښې الله د خپلو بندګانو لپاره د عبرت، یادونې او وېرولو په توګه رالېږي، تر څو دعا، بخښنې غوښتلو، ذکر او لمانځه ته بیړه وکړي."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "کله چې د نبي صلی الله علیه وسلم په زمانه کې د لمر رڼا یا یوه برخه یې لاړه، هغه په وېره ودرېد، ځکه د خپل رب تعالی په اړه د هغه بشپړې پېژندګلوۍ پرې لازمه کړې وه چې ډېر وېرېدونکی او سخت څارونکی شي؛ د ځمکې د ډېرو خلکو د ګمراهۍ او سرکشۍ له امله، یا دا چې په شپېلۍ کې د پوکولو وخت راغلی وي؛ نو جومات ته ننوت، او خلکو ته یې د لمر تندرلګېدو لمونځ ورکړ، او داسې یې اوږد کړ چې مخکې نه و لیدل شوی، د توبې او الله ته د ورګرځېدو د ښکاره کولو لپاره؛ او کله چې غوره شوي نبي د خپل رب له زارۍ او پټو خبرو فارغ شو، خلکو ته مخ شو چې نصیحت ورته وکړي، او ورته یې بیان کړل چې دا نښې الله د خپلو بندګانو لپاره د عبرت، یادونې او وېرولو په توګه رالېږي، تر څو دعا، بخښنې غوښتلو، ذکر او لمانځه ته بیړه وکړي.",
+   "backSentences": [
+    "When the light of the sun, or some of it, went in the time of the Prophet, peace and blessings of Allah be upon him, he stood up alarmed, because his complete knowledge of his Lord, the Exalted, made him greatly fearful and intensely watchful;",
+    "because of the misguidance of most of the people of the earth and their transgression, or lest the hour of the blowing of the Trumpet had come; so he entered the mosque and led the people in the eclipse prayer, and lengthened it as had never been known before, showing repentance and turning back to Allah; and when the Chosen One finished imploring his Lord and speaking privately to Him, he turned to the people to exhort them, and explained to them that these signs Allah sends as a lesson for His servants, a reminder and a warning, so that they hasten to supplication, seeking forgiveness, remembrance and prayer."
+   ],
+   "backTranslation": "When the light of the sun, or some of it, went in the time of the Prophet, peace and blessings of Allah be upon him, he stood up alarmed, because his complete knowledge of his Lord, the Exalted, made him greatly fearful and intensely watchful; because of the misguidance of most of the people of the earth and their transgression, or lest the hour of the blowing of the Trumpet had come; so he entered the mosque and led the people in the eclipse prayer, and lengthened it as had never been known before, showing repentance and turning back to Allah; and when the Chosen One finished imploring his Lord and speaking privately to Him, he turned to the people to exhort them, and explained to them that these signs Allah sends as a lesson for His servants, a reminder and a warning, so that they hasten to supplication, seeking forgiveness, remembrance and prayer.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.dua",
+    "s.masjid",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3102:benefits",
+   "hadith": "3102",
+   "field": "benefits",
+   "ar": [
+    "شدة خوف النبي -صلى الله عليه وسلم- من الله تعالى لكمال علمه بالله وبعظمته.",
+    "مشروعية صلاة الكسوف في المسجد والإطالة فيها.",
+    "جواز الإخبار بما يوجب الظن من شاهد الحال؛ لأن النبي -صلى الله عليه وسلم- لم يبين سبب خوفه.",
+    "دوام المراقبة لفعل الله تعالى.",
+    "مشروعية الخطبة بعدها وبيان الحكمة من الكسوف.",
+    "أن الحكمة من الآيات تخويف الناس لا موت أحد أو حياته.",
+    "مشروعية الفزع إلى ذكر الله تعالى ودعائه واستغفاره عند رؤية الكسوف وآيات التخويف.",
+    "الذنوب سبب للعقوبات."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3102",
+   "sentences": [
+    "د الله تعالی څخه د نبي صلی الله علیه وسلم سخته وېره، په الله او د هغه په عظمت د هغه د بشپړ علم له امله.",
+    "په جومات کې د لمر تندرلګېدو د لمانځه او په هغه کې د اوږدوالي مشروعیت.",
+    "د هغه څه د خبر ورکولو جواز چې د حال شاهد یې ګومان پیدا کوي؛",
+    "ځکه نبي صلی الله علیه وسلم د خپلې وېرې لامل بیان نه کړ.",
+    "د الله تعالی پر کړنو تل څارنه.",
+    "له هغه وروسته د خطبې مشروعیت او د لمر تندرلګېدو د حکمت بیانول.",
+    "دا چې د نښو حکمت د خلکو وېرول دي، نه د چا مرګ یا ژوند.",
+    "د لمر تندرلګېدو او د وېرولو د نښو د لیدو پر مهال د «الفزع إلى ذكر الله» تعالی، د هغه څخه د دعا او بخښنې غوښتلو مشروعیت.",
+    "ګناهونه د سزاوو لامل دي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "د الله تعالی څخه د نبي صلی الله علیه وسلم سخته وېره، په الله او د هغه په عظمت د هغه د بشپړ علم له امله.",
+    "په جومات کې د لمر تندرلګېدو د لمانځه او په هغه کې د اوږدوالي مشروعیت.",
+    "د هغه څه د خبر ورکولو جواز چې د حال شاهد یې ګومان پیدا کوي؛ ځکه نبي صلی الله علیه وسلم د خپلې وېرې لامل بیان نه کړ.",
+    "د الله تعالی پر کړنو تل څارنه.",
+    "له هغه وروسته د خطبې مشروعیت او د لمر تندرلګېدو د حکمت بیانول.",
+    "دا چې د نښو حکمت د خلکو وېرول دي، نه د چا مرګ یا ژوند.",
+    "د لمر تندرلګېدو او د وېرولو د نښو د لیدو پر مهال د «الفزع إلى ذكر الله» تعالی، د هغه څخه د دعا او بخښنې غوښتلو مشروعیت.",
+    "ګناهونه د سزاوو لامل دي."
+   ],
+   "backSentences": [
+    "The intensity of the Prophet's fear, peace and blessings of Allah be upon him, of Allah the Exalted, because of the perfection of his knowledge of Allah and His greatness.",
+    "The legitimacy of the eclipse prayer in the mosque and of lengthening it.",
+    "The permissibility of telling what the circumstances one sees lead one to suppose;",
+    "because the Prophet, peace and blessings of Allah be upon him, did not state the cause of his fear.",
+    "Constant watchfulness over the acts of Allah the Exalted.",
+    "The legitimacy of the sermon after it, and of explaining the wisdom of the eclipse.",
+    "The wisdom of the signs is to make people fear, not the death or life of anyone.",
+    "The legitimacy of «الفزع إلى ذكر الله», the Exalted, and of supplicating Him and seeking His forgiveness, on seeing the eclipse and the signs of warning.",
+    "Sins are a cause of punishments."
+   ],
+   "backTranslation": "The intensity of the Prophet's fear, peace and blessings of Allah be upon him, of Allah the Exalted, because of the perfection of his knowledge of Allah and His greatness. The legitimacy of the eclipse prayer in the mosque and of lengthening it. The permissibility of telling what the circumstances one sees lead one to suppose; because the Prophet, peace and blessings of Allah be upon him, did not state the cause of his fear. Constant watchfulness over the acts of Allah the Exalted. The legitimacy of the sermon after it, and of explaining the wisdom of the eclipse. The wisdom of the signs is to make people fear, not the death or life of anyone. The legitimacy of «الفزع إلى ذكر الله», the Exalted, and of supplicating Him and seeking His forgiveness, on seeing the eclipse and the signs of warning. Sins are a cause of punishments.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.masjid",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "الفزع إلى ذكر الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "الفزع إلى ذكر الله",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3105:sharh",
+   "hadith": "3105",
+   "field": "sharh",
+   "ar": "الصلاة كلها تعظيم لله بالقول والفعل، في هذا الحديث الشريف بيان شعار الصلاة، وهو إثبات الكبرياء لله سبحانه وتعالى والعظمة، فما جعل هذا شعارها وسمتها، إلا لأنها شرعت لتعظيم الله وتمجيده.\nفحين يدخل فيها، يكبر تكبيرة الإحرام، وهو واقف معتدل القامة.\nوبعد أن يفرغ من القراءة ويهوى للركوع يكبر.\nفإذا رفع من الركوع، قال: \"سمع الله لمن حمده\" واستتم قائماً، ثم حمد الله وأثنى عليه في القيام.\nثم يكبر في هُوِيه إلى السجود، ثم يكبر حين يرفع رأسه من السجود، ثم يفعل ذلك في صلاته كلها، حتى يفرغ منها، وإذا قام من التشهد الأول في الصلاة ذات التشهدين، كبر في حال قيامه، فخص الشارع كل انتقال بالتكبير إلا الرفع من الركوع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3105",
+   "sentences": [
+    "ټول لمونځ په خبره او عمل د الله تعظیم دی؛ په دې شریف حدیث کې د لمانځه د شعار بیان دی، چې هغه د الله سبحانه وتعالی لپاره د لویی او عظمت ثابتول دي؛ دا یې ځکه شعار او نښه وګرځول شوه چې د الله د تعظیم او ستاینې لپاره مشروع شوی.",
+    "کله چې پکې ننوځي، د احرام تکبیر وايي، په داسې حال کې چې سم ولاړ وي.",
+    "او کله چې له قرائت فارغ شي او رکوع ته ټیټېږي، تکبیر وايي.",
+    "او کله چې له رکوع پورته شي، وایي: «سمع الله لمن حمده»، او بشپړ سم ودرېږي، بیا په ولاړه کې د الله حمد او ثنا وايي.",
+    "«ثم يكبر في هُوِيه إلى السجود، ثم يكبر حين يرفع رأسه من السجود، ثم يفعل ذلك في صلاته كلها، حتى» ترې فارغ شي؛ او کله چې په هغه لمانځه کې چې دوه تشهده لري له لومړي تشهد څخه پورته شي، د پورته کېدو په حال کې تکبیر وايي؛ نو شارع هر انتقال په تکبیر ځانګړی کړ، پرته له رکوع څخه د پورته کېدو."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "ټول لمونځ په خبره او عمل د الله تعظیم دی؛ په دې شریف حدیث کې د لمانځه د شعار بیان دی، چې هغه د الله سبحانه وتعالی لپاره د لویی او عظمت ثابتول دي؛ دا یې ځکه شعار او نښه وګرځول شوه چې د الله د تعظیم او ستاینې لپاره مشروع شوی.\n\nکله چې پکې ننوځي، د احرام تکبیر وايي، په داسې حال کې چې سم ولاړ وي.\n\nاو کله چې له قرائت فارغ شي او رکوع ته ټیټېږي، تکبیر وايي.\n\nاو کله چې له رکوع پورته شي، وایي: «سمع الله لمن حمده»، او بشپړ سم ودرېږي، بیا په ولاړه کې د الله حمد او ثنا وايي.\n\n«ثم يكبر في هُوِيه إلى السجود، ثم يكبر حين يرفع رأسه من السجود، ثم يفعل ذلك في صلاته كلها، حتى» ترې فارغ شي؛ او کله چې په هغه لمانځه کې چې دوه تشهده لري له لومړي تشهد څخه پورته شي، د پورته کېدو په حال کې تکبیر وايي؛ نو شارع هر انتقال په تکبیر ځانګړی کړ، پرته له رکوع څخه د پورته کېدو.",
+   "backSentences": [
+    "The whole prayer is glorification of Allah in word and deed; in this noble hadith is the explanation of the emblem of the prayer, which is affirming majesty and greatness for Allah, Glorified and Exalted is He; it was made its emblem and mark only because it was legislated to glorify and extol Allah.",
+    "So when he enters it, he says the opening takbir, standing upright.",
+    "And after he finishes the recitation and goes down to bowing, he says takbir.",
+    "And when he rises from bowing, he says: «سمع الله لمن حمده», and stands fully upright, then praises Allah and extols Him while standing.",
+    "«ثم يكبر في هُوِيه إلى السجود، ثم يكبر حين يرفع رأسه من السجود، ثم يفعل ذلك في صلاته كلها، حتى» he finishes it; and when he stands from the first tashahhud in a prayer that has two tashahhuds, he says takbir as he stands; so the Lawgiver singled out every movement with takbir except rising from bowing."
+   ],
+   "backTranslation": "The whole prayer is glorification of Allah in word and deed; in this noble hadith is the explanation of the emblem of the prayer, which is affirming majesty and greatness for Allah, Glorified and Exalted is He; it was made its emblem and mark only because it was legislated to glorify and extol Allah. So when he enters it, he says the opening takbir, standing upright. And after he finishes the recitation and goes down to bowing, he says takbir. And when he rises from bowing, he says: «سمع الله لمن حمده», and stands fully upright, then praises Allah and extols Him while standing. «ثم يكبر في هُوِيه إلى السجود، ثم يكبر حين يرفع رأسه من السجود، ثم يفعل ذلك في صلاته كلها، حتى» he finishes it; and when he stands from the first tashahhud in a prayer that has two tashahhuds, he says takbir as he stands; so the Lawgiver singled out every movement with takbir except rising from bowing.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ruku",
+    "s.salah",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "سمع الله لمن حمده",
+    "ثم يكبر في هُوِيه إلى السجود، ثم يكبر حين يرفع رأسه من السجود، ثم يفعل ذلك في صلاته كلها، حتى"
+   ],
+   "keptMore": [
+    {
+     "ar": "ثم يكبر في هُوِيه إلى السجود، ثم يكبر حين يرفع رأسه من السجود، ثم يفعل ذلك في صلاته كلها، حتى",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3105:benefits",
+   "hadith": "3105",
+   "field": "benefits",
+   "ar": [
+    "مشروعية تكبيرة الإحرام، وأن تكون في حال القيام.",
+    "مشروعية تكبيرة الركوع، وأن يكون في حال الانتقال من القيام إلى الركوع.",
+    "التسميع للإمام والمنفرد، ويكون في حال الرفع من الركوع.",
+    "التحميد لكل من الإمام والمأموم والمنفرد في حال القيام.",
+    "الطمأنينة بعد الرفع من الركوع.",
+    "التكبير حال الرفع من السجود إلى الجلوس بين السجدتين .",
+    "أن يفعل ما تقدم- عدا تكبيرة الإحرام- في جميع الركعات.",
+    "التكبير عند القيام من التشهد الأول إلى القيام في الصلاة ذات التشهدين.",
+    "المفهوم من لفظ (حين) أن التكبير يقارن الانتقال، فلا يتقدمه، ولا يتأخر عنه، وهذا هو المشروع.",
+    "أن تجديد التكبير في كل ركعة وحركة بمثابة تجديد النية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3105",
+   "sentences": [
+    "د احرام د تکبیر مشروعیت، او دا چې د ولاړې په حال کې وي.",
+    "د رکوع د تکبیر مشروعیت، او دا چې له ولاړې څخه رکوع ته د انتقال په حال کې وي.",
+    "تسمیع (هغه کلمه چې د پورته کېدو پر مهال ویل کېږي) د امام او یوازې لمونځ کوونکي لپاره، او دا له رکوع څخه د پورته کېدو په حال کې وي.",
+    "تحمید (د الله ستاینه) د امام، مقتدي او یوازې لمونځ کوونکي هر یوه لپاره د ولاړې په حال کې.",
+    "له رکوع څخه له پورته کېدو وروسته ارامتیا.",
+    "له سجدې څخه د دوو سجدو ترمنځ ناستې ته د پورته کېدو پر مهال تکبیر.",
+    "دا چې پرته د احرام له تکبیر، هغه څه چې تېر شول په ټولو رکعتونو کې وکړي.",
+    "په هغه لمانځه کې چې دوه تشهده لري، له لومړي تشهد څخه ولاړې ته د پورته کېدو پر مهال تکبیر.",
+    "د («حين») له کلمې څخه دا مفهوم اخیستل کېږي چې تکبیر له انتقال سره یوځای وي، نه ترې مخکې کېږي او نه ترې وروسته، او همدا مشروع دی.",
+    "دا چې په هر رکعت او حرکت کې د تکبیر نوي کول د نیت د نوي کولو په څېر دي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "text": [
+    "د احرام د تکبیر مشروعیت، او دا چې د ولاړې په حال کې وي.",
+    "د رکوع د تکبیر مشروعیت، او دا چې له ولاړې څخه رکوع ته د انتقال په حال کې وي.",
+    "تسمیع (هغه کلمه چې د پورته کېدو پر مهال ویل کېږي) د امام او یوازې لمونځ کوونکي لپاره، او دا له رکوع څخه د پورته کېدو په حال کې وي.",
+    "تحمید (د الله ستاینه) د امام، مقتدي او یوازې لمونځ کوونکي هر یوه لپاره د ولاړې په حال کې.",
+    "له رکوع څخه له پورته کېدو وروسته ارامتیا.",
+    "له سجدې څخه د دوو سجدو ترمنځ ناستې ته د پورته کېدو پر مهال تکبیر.",
+    "دا چې پرته د احرام له تکبیر، هغه څه چې تېر شول په ټولو رکعتونو کې وکړي.",
+    "په هغه لمانځه کې چې دوه تشهده لري، له لومړي تشهد څخه ولاړې ته د پورته کېدو پر مهال تکبیر.",
+    "د («حين») له کلمې څخه دا مفهوم اخیستل کېږي چې تکبیر له انتقال سره یوځای وي، نه ترې مخکې کېږي او نه ترې وروسته، او همدا مشروع دی.",
+    "دا چې په هر رکعت او حرکت کې د تکبیر نوي کول د نیت د نوي کولو په څېر دي."
+   ],
+   "backSentences": [
+    "The legitimacy of the opening takbir, and that it is while standing.",
+    "The legitimacy of the takbir of bowing, and that it is while moving from standing to bowing.",
+    "The tasmi' (the words said on rising) for the imam and the one praying alone, and it is while rising from bowing.",
+    "The tahmid (praising Allah) for each of the imam, the follower and the one praying alone, while standing.",
+    "Calmness after rising from bowing.",
+    "The takbir while rising from prostration to the sitting between the two prostrations.",
+    "That he does what preceded, except the opening takbir, in all the rak'ahs.",
+    "The takbir on rising from the first tashahhud to standing in a prayer that has two tashahhuds.",
+    "What is understood from the word («حين») is that the takbir accompanies the movement, neither preceding it nor coming after it, and this is what is legislated.",
+    "Renewing the takbir in every rak'ah and movement is like renewing the intention."
+   ],
+   "backTranslation": "The legitimacy of the opening takbir, and that it is while standing. The legitimacy of the takbir of bowing, and that it is while moving from standing to bowing. The tasmi' (the words said on rising) for the imam and the one praying alone, and it is while rising from bowing. The tahmid (praising Allah) for each of the imam, the follower and the one praying alone, while standing. Calmness after rising from bowing. The takbir while rising from prostration to the sitting between the two prostrations. That he does what preceded, except the opening takbir, in all the rak'ahs. The takbir on rising from the first tashahhud to standing in a prayer that has two tashahhuds. What is understood from the word («حين») is that the takbir accompanies the movement, neither preceding it nor coming after it, and this is what is legislated. Renewing the takbir in every rak'ah and movement is like renewing the intention.",
+   "glossaryTerms": [
+    "s.ruku",
+    "s.salah",
+    "s.sujud"
+   ],
+   "keptArabic": [
+    "حين"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3108:sharh",
+   "hadith": "3108",
+   "field": "sharh",
+   "ar": "المبيت بمِنى ليالي التشريق أحد واجبات الحج التي فعلها النبي صلى الله عليه وسلم ، فإن الإقامة بـ\"منى\" تلك الليالي والأيام من الطاعة لله تعالى ومن شعائر الحج.\nولما كانت سِقاية الحجيج من القُرَبِ المفضلة، لأنها خدمة لحجاج بيته وأضيافه، رخص صلى الله عليه وسلم لعمه العباس في ترك المبيت بـمِنى؛ لكونه قائماً على السقاية، فيقوم بِسَقْي الحجاج، وهي مصلحة عامة، مما دلَّ على أن غيره، ممن لا يعمل مثل عمله وليس له عذر ليس له هذه الرخصة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3108",
+   "sentences": [
+    "د تشریق په شپو کې په منا کې شپه تېرول د حج له هغو واجباتو څخه دي چې نبي صلی الله علیه وسلم ترسره کړل، ځکه په هغو شپو او ورځو کې په «منى» کې اوسېدل د الله تعالی اطاعت او د حج له شعائرو څخه دي.",
+    "او څرنګه چې حاجیانو ته اوبه ورکول له غوره نېکیو څخه دي، ځکه دا د هغه د کور د حاجیانو او مېلمنو خدمت دی، نو هغه صلی الله علیه وسلم خپل تره عباس ته په منا کې د شپې تېرولو د پرېښودو اجازه ورکړه؛",
+    "ځکه هغه د اوبو ورکولو مسؤل و، حاجیانو ته یې اوبه ورکولې، او دا عامه ګټه ده؛ او دا په دې دلالت کوي چې نور هغه کسان چې د هغه په څېر کار نه کوي او عذر نه لري، دا اجازه نه لري."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "د تشریق په شپو کې په منا کې شپه تېرول د حج له هغو واجباتو څخه دي چې نبي صلی الله علیه وسلم ترسره کړل، ځکه په هغو شپو او ورځو کې په «منى» کې اوسېدل د الله تعالی اطاعت او د حج له شعائرو څخه دي.\n\nاو څرنګه چې حاجیانو ته اوبه ورکول له غوره نېکیو څخه دي، ځکه دا د هغه د کور د حاجیانو او مېلمنو خدمت دی، نو هغه صلی الله علیه وسلم خپل تره عباس ته په منا کې د شپې تېرولو د پرېښودو اجازه ورکړه؛ ځکه هغه د اوبو ورکولو مسؤل و، حاجیانو ته یې اوبه ورکولې، او دا عامه ګټه ده؛ او دا په دې دلالت کوي چې نور هغه کسان چې د هغه په څېر کار نه کوي او عذر نه لري، دا اجازه نه لري.",
+   "backSentences": [
+    "Spending the nights at Mina in the nights of Tashriq is one of the obligatory acts of Hajj that the Prophet, peace and blessings of Allah be upon him, did, for staying at «منى» on those nights and days is obedience to Allah the Exalted and among the rites of Hajj.",
+    "And since giving water to the pilgrims is among the most excellent acts of drawing near, because it is service to the pilgrims of His House and His guests, he, peace and blessings of Allah be upon him, gave his uncle al-Abbas a concession to leave spending the nights at Mina;",
+    "because he was in charge of the water-giving, giving water to the pilgrims, which is a public interest; which shows that others, who do no work like his and have no excuse, do not have this concession."
+   ],
+   "backTranslation": "Spending the nights at Mina in the nights of Tashriq is one of the obligatory acts of Hajj that the Prophet, peace and blessings of Allah be upon him, did, for staying at «منى» on those nights and days is obedience to Allah the Exalted and among the rites of Hajj. And since giving water to the pilgrims is among the most excellent acts of drawing near, because it is service to the pilgrims of His House and His guests, he, peace and blessings of Allah be upon him, gave his uncle al-Abbas a concession to leave spending the nights at Mina; because he was in charge of the water-giving, giving water to the pilgrims, which is a public interest; which shows that others, who do no work like his and have no excuse, do not have this concession.",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "منى"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3108:benefits",
+   "hadith": "3108",
+   "field": "benefits",
+   "ar": [
+    "وجوب المبيت بـ\"منى\" ليالي أيام التشريق.",
+    "المراد بالمبيت، الإقامة بـ\"منى\" أكثر الليل.",
+    "الرُّخصة في ترك المبيت لسقاة الحاج، وألحقوا بهم الرعاة وأصحاب الحاجات الضرورية، كمن له مال يخاف ضياعه، أو مريض ليس عنده من يمرضه، ومن له حاجة تتعلق بمصلحة الحج أو الحجاج كالعاملين في المستشفيات وأصحاب الحافلات الذين لو توقفوا لأضر ذلك بمصلحة الحجاج والحج وما إلى ذلك من هذه الأمور .",
+    "ما كان عليه أهل مكة في جاهليتهم من إكرام الحجاج والقيام بخدمتهم وتسهيل أمورهم، ويعتبرون هذا من المفاخر الجليلة فجاء الإسلام فزاد من إكرامهم.",
+    "فضيلة العَبَّاس بْن عَبْدِ الْمُطَّلِب -رضي الله عنه-.",
+    "فضل العِناية بمصالح المسلمين."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3108",
+   "sentences": [
+    "د تشریق د ورځو په شپو کې په «منى» کې د شپې تېرولو وجوب.",
+    "له شپې تېرولو څخه مراد د شپې په ډېره برخه کې په «منى» کې اوسېدل دي.",
+    "د حاجیانو اوبه ورکوونکو لپاره د شپې تېرولو د پرېښودو اجازه؛ او له دوی سره شپانه او د اړینو اړتیاوو خاوندان هم یوځای کړل شول، لکه هغه څوک چې مال لري او د ضایع کېدو وېره یې لري، یا هغه ناروغ چې څوک یې پالنه نه کوي، او هغه څوک چې اړتیا یې د حج یا حاجیانو له ګټې سره تړلې وي، لکه په روغتونونو کې کارکوونکي او د بسونو خاوندان چې که ودرېږي د حاجیانو او حج ګټې ته به زیان ورسوي، او داسې نور.",
+    "هغه څه چې د مکې خلک پرې په خپل جاهلیت کې وو، لکه د حاجیانو درناوی، د هغوی خدمت او د هغوی د چارو اسانول، او دا یې له لویو ویاړونو ګڼل؛ بیا اسلام راغی او د هغوی درناوی یې نور هم زیات کړ.",
+    "د عباس بن عبدالمطلب رضی الله عنه فضیلت.",
+    "د مسلمانانو د ګټو د پاملرنې فضیلت."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "د تشریق د ورځو په شپو کې په «منى» کې د شپې تېرولو وجوب.",
+    "له شپې تېرولو څخه مراد د شپې په ډېره برخه کې په «منى» کې اوسېدل دي.",
+    "د حاجیانو اوبه ورکوونکو لپاره د شپې تېرولو د پرېښودو اجازه؛ او له دوی سره شپانه او د اړینو اړتیاوو خاوندان هم یوځای کړل شول، لکه هغه څوک چې مال لري او د ضایع کېدو وېره یې لري، یا هغه ناروغ چې څوک یې پالنه نه کوي، او هغه څوک چې اړتیا یې د حج یا حاجیانو له ګټې سره تړلې وي، لکه په روغتونونو کې کارکوونکي او د بسونو خاوندان چې که ودرېږي د حاجیانو او حج ګټې ته به زیان ورسوي، او داسې نور.",
+    "هغه څه چې د مکې خلک پرې په خپل جاهلیت کې وو، لکه د حاجیانو درناوی، د هغوی خدمت او د هغوی د چارو اسانول، او دا یې له لویو ویاړونو ګڼل؛ بیا اسلام راغی او د هغوی درناوی یې نور هم زیات کړ.",
+    "د عباس بن عبدالمطلب رضی الله عنه فضیلت.",
+    "د مسلمانانو د ګټو د پاملرنې فضیلت."
+   ],
+   "backSentences": [
+    "The obligation of spending the nights at «منى» in the nights of the days of Tashriq.",
+    "What is meant by spending the night is staying at «منى» for most of the night.",
+    "The concession to leave spending the nights for those giving water to the pilgrims; and joined to them were the herders and people with necessary needs, such as one who has property he fears losing, or a sick person with no one to nurse him, and one whose need relates to the interest of the Hajj or the pilgrims, like workers in hospitals and bus owners who, if they stopped, would harm the interest of the pilgrims and the Hajj, and similar matters.",
+    "What the people of Makkah were upon in their Jahiliyyah of honouring the pilgrims, serving them and easing their affairs, and they counted this among the great glories; then Islam came and increased their honouring.",
+    "The merit of al-Abbas ibn Abd al-Muttalib, may Allah be pleased with him.",
+    "The merit of caring for the interests of the Muslims."
+   ],
+   "backTranslation": "The obligation of spending the nights at «منى» in the nights of the days of Tashriq. What is meant by spending the night is staying at «منى» for most of the night. The concession to leave spending the nights for those giving water to the pilgrims; and joined to them were the herders and people with necessary needs, such as one who has property he fears losing, or a sick person with no one to nurse him, and one whose need relates to the interest of the Hajj or the pilgrims, like workers in hospitals and bus owners who, if they stopped, would harm the interest of the pilgrims and the Hajj, and similar matters. What the people of Makkah were upon in their Jahiliyyah of honouring the pilgrims, serving them and easing their affairs, and they counted this among the great glories; then Islam came and increased their honouring. The merit of al-Abbas ibn Abd al-Muttalib, may Allah be pleased with him. The merit of caring for the interests of the Muslims.",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.islam",
+    "s.muslim",
+    "s.ra"
+   ],
+   "keptArabic": [
+    "منى",
+    "منى"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3114:sharh",
+   "hadith": "3114",
+   "field": "sharh",
+   "ar": "يخبرنا النبي الكريم صلى الله عليه وسلم أنه في آخر الزمان يمر الرجل بقبر الرجل فيتقلب في التراب يريد أن يكون مكانه مما أصابه من الأنكاد الدنيوية وكثرة الفتن والمحن، وذلك لاستراحة الميت من نصب الدنيا وعنائها.\nوليس في الحديث تمني الموت وإنما هو إخبار عما سيقع في آخر الزمان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3114",
+   "sentences": [
+    "شریف نبي صلی الله علیه وسلم موږ ته خبر راکوي چې په اخري زمانه کې به یو سړی د بل سړي پر قبر تېرېږي او په خاورو کې به اوړي راوړي، او غواړي چې د هغه په ځای وي، د هغو دنیوي ستونزو، او د ډېرو فتنو او ازمېښتونو له امله چې ورته رسېدلي، او دا ځکه چې مړی د دنیا له ستړیا او زحمت څخه آرام شوی.",
+    "او په حدیث کې د مرګ هیله نشته، بلکې دا د هغه څه خبر دی چې په اخري زمانه کې به پېښ شي."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "شریف نبي صلی الله علیه وسلم موږ ته خبر راکوي چې په اخري زمانه کې به یو سړی د بل سړي پر قبر تېرېږي او په خاورو کې به اوړي راوړي، او غواړي چې د هغه په ځای وي، د هغو دنیوي ستونزو، او د ډېرو فتنو او ازمېښتونو له امله چې ورته رسېدلي، او دا ځکه چې مړی د دنیا له ستړیا او زحمت څخه آرام شوی.\n\nاو په حدیث کې د مرګ هیله نشته، بلکې دا د هغه څه خبر دی چې په اخري زمانه کې به پېښ شي.",
+   "backSentences": [
+    "The noble Prophet, peace and blessings of Allah be upon him, tells us that at the end of time a man will pass by the grave of a man and roll in the dust, wishing to be in his place, because of the worldly hardships and the many trials and tribulations that have befallen him, and that is because the dead man has rest from the toil and trouble of this world.",
+    "And there is no wishing for death in the hadith; rather it is a report of what will happen at the end of time."
+   ],
+   "backTranslation": "The noble Prophet, peace and blessings of Allah be upon him, tells us that at the end of time a man will pass by the grave of a man and roll in the dust, wishing to be in his place, because of the worldly hardships and the many trials and tribulations that have befallen him, and that is because the dead man has rest from the toil and trouble of this world. And there is no wishing for death in the hadith; rather it is a report of what will happen at the end of time.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -3766,6 +4152,10 @@
   {
    "id": "3073:sharh",
    "reason": "Sentence 14 brings, unquoted, the Prophet's own words «ذهبت أنا وأبو بكر وعمر، وجئت أنا وأبو بكر وعمر», a hadith with no number in our data: translating it would translate a hadith (CLAUDE.md §1); decision 37, as 2935:sharh. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3114:benefits",
+   "reason": "Sentence 4 brings, unquoted, the supplication «فليقل: اللهم أحيني ما كانت الحياة خيرا ًلي وأمتني إذا كان الموت خيراً لي»: its first eight words are the text of HadeethEnc 66069, and its end («وأمتني إذا كان الموت خيراً لي») is another wording that stands in no HadeethEnc text in our data, so it is not one run that can be kept with its number (decision 116), and translating it would translate a hadith; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
