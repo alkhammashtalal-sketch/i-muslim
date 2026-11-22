@@ -13,12 +13,14 @@
 // With iCloud's copy on (the iPhone), the same erase is written to it first, through the one list of keys CLOUD_KEYS
 // (./erase-cloud.ts eraseCloud); a key that could not be written there stops everything before the phone is touched. The
 // layer's own stamps for iCloud are replaced (or removed when there is no iCloud), so no erased item's id stays behind.
-// The weather of the place (a cache outside the user keys) goes with the city. No network call: iCloud is the person's
+// The weather of the place (a cache outside the user keys) goes with the city; the instant translations kept on the
+// device (v2/pending/instant-cache.ts, also outside the user keys) go always. No network call: iCloud is the person's
 // own account through the system, and nothing reaches our server.
 import { CLOUD_KEYS, type CloudKey } from './cloud'
 import { eraseCloud } from './erase-cloud'
 import { cacheStorage, deviceStorage, flushStorage, isUserKey, STAMPS_KEY, storageEntries, type KeyValue } from './device'
 import { WEATHER_KEY } from '../v2/home/sky/weather'
+import { clearInstant } from '../v2/pending/instant-cache'
 
 /** Activity, erased whole. */
 export const ACTIVITY_KEYS: readonly string[] = [
@@ -180,6 +182,8 @@ export async function eraseActivity(o: EraseOptions, deps: EraseDeps = defaults(
   if (stamps === null) deps.storage.removeItem(STAMPS_KEY)
   else deps.storage.setItem(STAMPS_KEY, stamps)
   if (o.withLangPlace) deps.cache.removeItem(WEATHER_KEY)
+  // «ترجمة فورية»'s kept translations (add-on 0072-add243 §5.1): what the person had translated is activity.
+  clearInstant(deps.cache)
   await deps.flush()
   return plan
 }

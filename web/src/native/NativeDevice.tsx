@@ -15,6 +15,7 @@
 //     shows on the lock screen through the app's media session (reply 0067, android/media.ts), and the app icon's
 //     shortcuts open «سبّح»، «اسأل»، «القبلة»، «أذكار الوقت» in the interface language (android/shortcuts.ts, add-on
 //     0072-add30 §3; on iOS the app's own quick actions, QuickActions.swift).
+//   - «ترجمة فورية» (add-on 0072-add242 §2): registered in the iPhone app on iOS 18+ (v2/pending/instant-boot.ts).
 //   - «بأي صوت ينبّهك وقت الصلاة؟» (add-on 0072-add172 §٣, adhan-sheet.ts): once, when a prayer's alert is first switched
 //     on (the times page's event), or at the first open after the update for a person whose alerts were on, never over
 //     the welcome page; read from the storage layer alone, so nothing at start waits for it.
@@ -40,6 +41,7 @@ import { focusAskSoon } from '../v2/home/focus-ask'
 import { loadPushPrefs } from '../v2/daily/push'
 import { markSoundSheetAsked, soundSheetAsked } from './alert-sounds'
 import { SHEET_EVENT, shouldAsk } from './adhan-sheet'
+import { bootInstantTranslation } from '../v2/pending/instant-boot'
 
 const AdhanSoundSheet = lazy(() => import('./AdhanSoundSheet').then((m) => ({ default: m.AdhanSoundSheet })))
 
@@ -91,6 +93,10 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
 
   // iOS's «Reduce Transparency» for the date card's sky (add-on 0071-add16, a11y-prefs.ts).
   useEffect(() => void watchAccessibilityPrefs(), [])
+
+  // «ترجمة فورية»: the iPhone's on-device translation in the row of «الترجمة قيد التنفيذ», iOS 18+ only (add-on
+  // 0072-add242 §2; v2/pending/instant-boot.ts). Elsewhere nothing is registered.
+  useEffect(() => void bootInstantTranslation(), [])
 
   // Android's back button: one step inside the app (reply 0066, android/back.ts).
   useEffect(() => (isAndroid() ? installAndroidBack() : undefined), [])
