@@ -6840,6 +6840,821 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "3855:sharh",
+   "hadith": "3855",
+   "field": "sharh",
+   "ar": "يحكي أنس بن مالك أن أنس بن النَّضْرِ -عمه- لم يكن مع الرسول صلى الله عليه وسلم في بدر، وذلك لأن غزوة بدر خرج إليها النبي صلى الله عليه وسلم وهو لا يريد القتال، وإنما يريد عِير قريش وليس معه إلا ثلاثمائة وبضعة عشر رجلًا، معهم سبعون بعيرا وفرسان يتعاقبون عليها، قال أنس بن النضر للنبي -عليه الصلاة والسلام- يبين له أنه لم يكن معه في أول قتال قاتل فيه المشركين، وقال: \"لئن أدركت قتالًا ليُرينَّ الله ما أصنع\".\nفلما كانت غزوة أحد، وهي بعد غزوة بدر بسنة وشهر، خرج الناس وقاتلوا مع النبي صلى الله عليه وسلم ، وصارت الدائرة في أول النهار للمسلمين، ولكن ترك الرماة منازلهم التي أنزلهم النبي صلى الله عليه وسلم فيها حال لقاء العدو ونهاهم عن التحول عنها ، فلما انكسر المشركون وانهزموا نزل بعض أولئك القوم عن تلك المنازل ، فهجم فرسان المشركين على المسلمين من تلك الناحية ، واختلطوا بهم، انكشف المسلمون وفرَّ من فرَّ منهم، إلا أن أنسا رضي الله عنه تقدم إلى جهة الكفار وقال: (اللهم إني أعتذر إليك مما صنع هؤلاء) يعني أصحابه الذين فروا ، (وأبرأ إليك مما صنع هؤلاء)، يعني المشركين من قتال النبي ومن معه من المؤمنين. \nوعندما تقدم رضي الله عنه استقبله سعد بن معاذ، فسأله إلى أين؟\nقال: يا سعد، إني لأجد ريح الجنة دون أحد، وهذا وجدان حقيقي، ليس تخيلا أو توهما، ولكن من كرامة الله لهذا الرجل شم رائحة الجنة قبل أن يستشهد رضي الله عنه من أجل أن يقدم ولا يحجم، فتقدم فقاتل ، حتى قتل رضي الله عنه.\nقال سعد رضي الله عنه : فما استطعت يا رسول الله ما صنع! أي: أنه رضي الله عنه بذل مجهودا لا أقدر على مثله. \nووجد فيه بضع وثمانون، ما بين ضربة بسيف، أو برمح، أو بسهم، حتى إنه قد تمزق جلده، فلم يعرفه أحد إلا أخته، لم تعرفه إلا ببنانه أي إصبعه ـ رضي الله عنه. \nفكان المسلمون يرون أن الله قد أنزل فيه وفي أشباهه هذه الآية: (من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا) (الأحزاب: 23)، ولا شك أن هذا وأمثاله رضي الله عنهم يدخلون دخولا أوليا في هذه الآية، فإنهم صدقوا ما عاهدوا الله عليه، حيث قال أنس رضي الله عنه : والله ليُرينَّ الله ما أصنع، ففعل، فصنع صنعا لا يصنعه أحد إلا من مَنَّ الله عليه بمثله حتى استشهد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3855",
+   "sentences": [
+    "Anas ɗan Malik yana ba da labarin cewa Anas ɗan al-Nadr, baffansa, bai kasance tare da Manzo tsira da amincin Allah su tabbata agare shi a Badar ba, saboda yaƙin Badar Annabi tsira da amincin Allah su tabbata agare shi ya fita zuwa gare shi ba da nufin yaƙi ba, yana nufin ayarin Kuraishawa ne kawai, kuma babu tare da shi sai mutum ɗari uku da goma sha wani abu, tare da su raƙuma saba'in da dawakai biyu suna bi da bi a kansu; Anas ɗan al-Nadr ya ce wa Annabi, tsira da aminci su tabbata agare shi, yana bayyana masa cewa bai kasance tare da shi ba a yaƙin farko da ya yaƙi mushrikai a cikinsa, ya ce: «لئن أدركت قتالًا ليُرينَّ الله ما أصنع».",
+    "Lokacin da yaƙin Uhudu ya zo, wanda yake bayan yaƙin Badar da shekara ɗaya da wata ɗaya, mutane suka fita suka yi yaƙi tare da Annabi tsira da amincin Allah su tabbata agare shi, kuma a farkon rana nasara ta kasance ga Musulmai, amma maharba suka bar wuraren da Annabi tsira da amincin Allah su tabbata agare shi ya sanya su a lokacin haɗuwa da maƙiya, ya kuma hana su barin su; lokacin da mushrikai suka karye suka gudu, wasu daga cikin waɗannan mutane suka sauka daga waɗannan wurare, sai mahayan dawakan mushrikai suka kai wa Musulmai hari ta wannan ɓangare, suka cakuɗu da su, Musulmai suka watse, waɗanda suka gudu daga cikinsu suka gudu, sai dai Anas Allah Ya yarda da shi ya gaba zuwa wajen kafirai ya ce: «اللهم إني أعتذر إليك مما صنع هؤلاء», yana nufin abokansa da suka gudu, «وأبرأ إليك مما صنع هؤلاء», yana nufin mushrikai, daga yaƙar Annabi da muminai da ke tare da shi.",
+    "Lokacin da ya gaba, Allah Ya yarda da shi, Sa'ad ɗan Mu'az ya tarbe shi, ya tambaye shi: Ina za ka?",
+    "Anas ya ce: Ya Sa'ad, «إني لأجد ريح الجنة دون أحد»; wannan ji ne na gaskiya, ba tunani ko ruɗi ba, amma daga karamar Allah ga wannan mutumin ne ya ji ƙamshin Aljanna kafin ya yi shahada, Allah Ya yarda da shi, domin ya gaba kada ya ja da baya; sai ya gaba ya yi yaƙi har aka kashe shi, Allah Ya yarda da shi.",
+    "Sa'ad Allah Ya yarda da shi ya ce: «فما استطعت يا رسول الله ما صنع».",
+    "Ma'ana: shi, Allah Ya yarda da shi, ya yi ƙoƙarin da ba zan iya yin irinsa ba.",
+    "Aka samu a jikinsa raunuka tamanin da wani abu, tsakanin bugun takobi, ko na mashi, ko na kibiya, har fatarsa ta yayyage, «فلم يعرفه أحد إلا أخته», ita ma ba ta gane shi ba sai «ببنانه», wato yatsansa, Allah Ya yarda da shi.",
+    "Musulmai sun kasance suna ganin cewa Allah Ya saukar da wannan aya game da shi da irinsa: «من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا» (\"Daga mũminai akwai waɗansu mazãje da suka gaskata abin da suka yi wa Allah alkwari a kansa, sa'an nan a cikinsu, akwai wanda ya biya bukãtarsa,[1] kuma daga cikinsu akwai wanda ke jira. Kuma ba su musanya ba, musanyawa.\" [33:23]) («الأحزاب: 23»); kuma babu shakka shi da irinsa, Allah Ya yarda da su, su ne na farko da suke shiga cikin wannan aya, domin sun gaskata abin da suka yi wa Allah alkawari a kansa, inda Anas Allah Ya yarda da shi ya ce: «والله ليُرينَّ الله ما أصنع», kuma ya aikata, ya yi aikin da babu wanda zai yi irinsa sai wanda Allah Ya yi masa baiwa da irinsa, har ya yi shahada."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "text": "Anas ɗan Malik yana ba da labarin cewa Anas ɗan al-Nadr, baffansa, bai kasance tare da Manzo tsira da amincin Allah su tabbata agare shi a Badar ba, saboda yaƙin Badar Annabi tsira da amincin Allah su tabbata agare shi ya fita zuwa gare shi ba da nufin yaƙi ba, yana nufin ayarin Kuraishawa ne kawai, kuma babu tare da shi sai mutum ɗari uku da goma sha wani abu, tare da su raƙuma saba'in da dawakai biyu suna bi da bi a kansu; Anas ɗan al-Nadr ya ce wa Annabi, tsira da aminci su tabbata agare shi, yana bayyana masa cewa bai kasance tare da shi ba a yaƙin farko da ya yaƙi mushrikai a cikinsa, ya ce: «لئن أدركت قتالًا ليُرينَّ الله ما أصنع».\n\nLokacin da yaƙin Uhudu ya zo, wanda yake bayan yaƙin Badar da shekara ɗaya da wata ɗaya, mutane suka fita suka yi yaƙi tare da Annabi tsira da amincin Allah su tabbata agare shi, kuma a farkon rana nasara ta kasance ga Musulmai, amma maharba suka bar wuraren da Annabi tsira da amincin Allah su tabbata agare shi ya sanya su a lokacin haɗuwa da maƙiya, ya kuma hana su barin su; lokacin da mushrikai suka karye suka gudu, wasu daga cikin waɗannan mutane suka sauka daga waɗannan wurare, sai mahayan dawakan mushrikai suka kai wa Musulmai hari ta wannan ɓangare, suka cakuɗu da su, Musulmai suka watse, waɗanda suka gudu daga cikinsu suka gudu, sai dai Anas Allah Ya yarda da shi ya gaba zuwa wajen kafirai ya ce: «اللهم إني أعتذر إليك مما صنع هؤلاء», yana nufin abokansa da suka gudu, «وأبرأ إليك مما صنع هؤلاء», yana nufin mushrikai, daga yaƙar Annabi da muminai da ke tare da shi.\n\nLokacin da ya gaba, Allah Ya yarda da shi, Sa'ad ɗan Mu'az ya tarbe shi, ya tambaye shi: Ina za ka?\n\nAnas ya ce: Ya Sa'ad, «إني لأجد ريح الجنة دون أحد»; wannan ji ne na gaskiya, ba tunani ko ruɗi ba, amma daga karamar Allah ga wannan mutumin ne ya ji ƙamshin Aljanna kafin ya yi shahada, Allah Ya yarda da shi, domin ya gaba kada ya ja da baya; sai ya gaba ya yi yaƙi har aka kashe shi, Allah Ya yarda da shi.\n\nSa'ad Allah Ya yarda da shi ya ce: «فما استطعت يا رسول الله ما صنع». Ma'ana: shi, Allah Ya yarda da shi, ya yi ƙoƙarin da ba zan iya yin irinsa ba.\n\nAka samu a jikinsa raunuka tamanin da wani abu, tsakanin bugun takobi, ko na mashi, ko na kibiya, har fatarsa ta yayyage, «فلم يعرفه أحد إلا أخته», ita ma ba ta gane shi ba sai «ببنانه», wato yatsansa, Allah Ya yarda da shi.\n\nMusulmai sun kasance suna ganin cewa Allah Ya saukar da wannan aya game da shi da irinsa: «من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا» (\"Daga mũminai akwai waɗansu mazãje da suka gaskata abin da suka yi wa Allah alkwari a kansa, sa'an nan a cikinsu, akwai wanda ya biya bukãtarsa,[1] kuma daga cikinsu akwai wanda ke jira. Kuma ba su musanya ba, musanyawa.\" [33:23]) («الأحزاب: 23»); kuma babu shakka shi da irinsa, Allah Ya yarda da su, su ne na farko da suke shiga cikin wannan aya, domin sun gaskata abin da suka yi wa Allah alkawari a kansa, inda Anas Allah Ya yarda da shi ya ce: «والله ليُرينَّ الله ما أصنع», kuma ya aikata, ya yi aikin da babu wanda zai yi irinsa sai wanda Allah Ya yi masa baiwa da irinsa, har ya yi shahada.",
+   "backSentences": [
+    "Anas ibn Malik relates that Anas ibn al-Nadr, his paternal uncle, was not with the Messenger, peace and blessings of Allah be upon him, at Badr, because the Prophet, peace and blessings of Allah be upon him, went out to Badr not intending battle, intending only the caravan of Quraysh, and there were with him only three hundred and ten-odd men, with seventy camels and two horses which they rode in turns; Anas ibn al-Nadr said to the Prophet, blessings and peace be upon him, making clear to him that he had not been with him in the first battle in which he fought the polytheists, and said: «لئن أدركت قتالًا ليُرينَّ الله ما أصنع».",
+    "When the battle of Uhud came, a year and a month after the battle of Badr, the people went out and fought with the Prophet, peace and blessings of Allah be upon him, and early in the day victory was for the Muslims, but the archers left the positions in which the Prophet, peace and blessings of Allah be upon him, had placed them when meeting the enemy, and he had forbidden them to leave them; when the polytheists broke and fled, some of those people came down from those positions, so the polytheists' horsemen attacked the Muslims from that side and mixed with them; the Muslims were exposed, and those of them who fled fled, except that Anas, may Allah be pleased with him, advanced toward the disbelievers and said: «اللهم إني أعتذر إليك مما صنع هؤلاء», meaning his companions who fled, «وأبرأ إليك مما صنع هؤلاء», meaning the polytheists, from fighting the Prophet and the believers with him.",
+    "When he advanced, may Allah be pleased with him, Sa'd ibn Mu'adh met him and asked him: Where are you going?",
+    "Anas said: O Sa'd, «إني لأجد ريح الجنة دون أحد»; this is a real perception, not imagination or illusion, but it is of Allah's honouring of this man that he smelled the scent of Paradise before he was martyred, may Allah be pleased with him, so that he would advance and not hold back; so he advanced and fought until he was killed, may Allah be pleased with him.",
+    "Sa'd, may Allah be pleased with him, said: «فما استطعت يا رسول الله ما صنع».",
+    "Meaning: he, may Allah be pleased with him, made an effort the like of which I am not able to make.",
+    "Eighty-odd wounds were found on his body, between strikes of the sword, the spear and the arrow, until his skin was torn apart, «فلم يعرفه أحد إلا أخته», and she recognised him only «ببنانه», that is his finger, may Allah be pleased with him.",
+    "The Muslims used to think that Allah had revealed this ayah about him and those like him: «من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا» (\"Daga mũminai akwai waɗansu mazãje da suka gaskata abin da suka yi wa Allah alkwari a kansa, sa'an nan a cikinsu, akwai wanda ya biya bukãtarsa,[1] kuma daga cikinsu akwai wanda ke jira. Kuma ba su musanya ba, musanyawa.\" [33:23]) («الأحزاب: 23»); and no doubt he and those like him, may Allah be pleased with them, are the first to enter into this ayah, for they were true to what they had promised Allah, as Anas, may Allah be pleased with him, said: «والله ليُرينَّ الله ما أصنع», and he did it; he did a deed nobody does except one whom Allah graces with the like of it, until he was martyred."
+   ],
+   "backTranslation": "Anas ibn Malik relates that Anas ibn al-Nadr, his paternal uncle, was not with the Messenger, peace and blessings of Allah be upon him, at Badr, because the Prophet, peace and blessings of Allah be upon him, went out to Badr not intending battle, intending only the caravan of Quraysh, and there were with him only three hundred and ten-odd men, with seventy camels and two horses which they rode in turns; Anas ibn al-Nadr said to the Prophet, blessings and peace be upon him, making clear to him that he had not been with him in the first battle in which he fought the polytheists, and said: «لئن أدركت قتالًا ليُرينَّ الله ما أصنع». When the battle of Uhud came, a year and a month after the battle of Badr, the people went out and fought with the Prophet, peace and blessings of Allah be upon him, and early in the day victory was for the Muslims, but the archers left the positions in which the Prophet, peace and blessings of Allah be upon him, had placed them when meeting the enemy, and he had forbidden them to leave them; when the polytheists broke and fled, some of those people came down from those positions, so the polytheists' horsemen attacked the Muslims from that side and mixed with them; the Muslims were exposed, and those of them who fled fled, except that Anas, may Allah be pleased with him, advanced toward the disbelievers and said: «اللهم إني أعتذر إليك مما صنع هؤلاء», meaning his companions who fled, «وأبرأ إليك مما صنع هؤلاء», meaning the polytheists, from fighting the Prophet and the believers with him. When he advanced, may Allah be pleased with him, Sa'd ibn Mu'adh met him and asked him: Where are you going? Anas said: O Sa'd, «إني لأجد ريح الجنة دون أحد»; this is a real perception, not imagination or illusion, but it is of Allah's honouring of this man that he smelled the scent of Paradise before he was martyred, may Allah be pleased with him, so that he would advance and not hold back; so he advanced and fought until he was killed, may Allah be pleased with him. Sa'd, may Allah be pleased with him, said: «فما استطعت يا رسول الله ما صنع». Meaning: he, may Allah be pleased with him, made an effort the like of which I am not able to make. Eighty-odd wounds were found on his body, between strikes of the sword, the spear and the arrow, until his skin was torn apart, «فلم يعرفه أحد إلا أخته», and she recognised him only «ببنانه», that is his finger, may Allah be pleased with him. The Muslims used to think that Allah had revealed this ayah about him and those like him: «من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا» (\"Daga mũminai akwai waɗansu mazãje da suka gaskata abin da suka yi wa Allah alkwari a kansa, sa'an nan a cikinsu, akwai wanda ya biya bukãtarsa,[1] kuma daga cikinsu akwai wanda ke jira. Kuma ba su musanya ba, musanyawa.\" [33:23]) («الأحزاب: 23»); and no doubt he and those like him, may Allah be pleased with them, are the first to enter into this ayah, for they were true to what they had promised Allah, as Anas, may Allah be pleased with him, said: «والله ليُرينَّ الله ما أصنع», and he did it; he did a deed nobody does except one whom Allah graces with the like of it, until he was martyred.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.mumin",
+    "s.muslim",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لئن أدركت قتالًا ليُرينَّ الله ما أصنع",
+    "اللهم إني أعتذر إليك مما صنع هؤلاء",
+    "وأبرأ إليك مما صنع هؤلاء",
+    "إني لأجد ريح الجنة دون أحد",
+    "فما استطعت يا رسول الله ما صنع",
+    "فلم يعرفه أحد إلا أخته",
+    "ببنانه",
+    "من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا",
+    "الأحزاب: 23",
+    "والله ليُرينَّ الله ما أصنع"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا",
+     "sura": 33,
+     "aya": 23,
+     "whole": true,
+     "kept": true,
+     "sourceKey": "hausa_gummi",
+     "text": "Daga mũminai akwai waɗansu mazãje da suka gaskata abin da suka yi wa Allah alkwari a kansa, sa'an nan a cikinsu, akwai wanda ya biya bukãtarsa,[1] kuma daga cikinsu akwai wanda ke jira. Kuma ba su musanya ba, musanyawa."
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "إني لأجد ريح الجنة دون أحد",
+     "why": "speech"
+    },
+    {
+     "ar": "فلم يعرفه أحد إلا أخته",
+     "why": "sentence"
+    },
+    {
+     "ar": "ببنانه",
+     "why": "sentence"
+    },
+    {
+     "ar": "والله ليُرينَّ الله ما أصنع",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (sentence 1), given as «tsira da aminci su tabbata agare shi», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3855:benefits",
+   "hadith": "3855",
+   "field": "benefits",
+   "ar": [
+    "جواز الوعد الحسن، وإلزام النفس بما هو خير.",
+    "صدق أصحاب رسول الله -صلى الله عليه وسلم- في طلب الشهادة وتشوقهم إلى الجنة.",
+    "استحباب بذل النفس في الجهاد في سبيل الله وإشهاد الله على ذلك.",
+    "شدة يقين أنس بن النضر وكمال إيمانه.",
+    "المجاهد الصادق المقبل على الله الحريص على بلوغ منازل الشهداء، قد يشم رائحة الجنة؛ فيكون أدعى لمواصلة الجهاد، وهذا تثبيت من الله لعباده المخلصين.",
+    "جواز الحكم بالقرائن، وهذا تجده في تعرف أخت أنس بن النضر عليه ببنانه.",
+    "فضيلة أنس بن النضر -رضي الله عنه-.",
+    "جواز الأخذ بالشدة في الجهاد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3855",
+   "sentences": [
+    "Halaccin alkawari mai kyau, da lazimta wa kai abin da yake alheri.",
+    "Gaskiyar abokan Manzon Allah tsira da amincin Allah su tabbata agare shi wajen neman shahada, da ƙosuwarsu zuwa Aljanna.",
+    "Kyawun sadaukar da rai a jihadi saboda Allah, da shaida Allah a kan haka.",
+    "Tsananin yaƙinin Anas ɗan al-Nadr da cikar imaninsa.",
+    "Mujahidi mai gaskiya, mai fuskantar Allah, mai kwaɗayin kaiwa matsayin shahidai, yana iya jin ƙamshin Aljanna;",
+    "sai hakan ya fi kira ga ci gaba da jihadi, kuma wannan tabbatarwa ce daga Allah ga bayinSa masu ikhlasi.",
+    "Halaccin hukunci da alamomi, kuma za ka sami haka a yadda 'yar'uwar Anas ɗan al-Nadr ta gane shi da yatsansa.",
+    "Falalar Anas ɗan al-Nadr, Allah Ya yarda da shi.",
+    "Halaccin riƙo da tsanani a jihadi."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Halaccin alkawari mai kyau, da lazimta wa kai abin da yake alheri.",
+    "Gaskiyar abokan Manzon Allah tsira da amincin Allah su tabbata agare shi wajen neman shahada, da ƙosuwarsu zuwa Aljanna.",
+    "Kyawun sadaukar da rai a jihadi saboda Allah, da shaida Allah a kan haka.",
+    "Tsananin yaƙinin Anas ɗan al-Nadr da cikar imaninsa.",
+    "Mujahidi mai gaskiya, mai fuskantar Allah, mai kwaɗayin kaiwa matsayin shahidai, yana iya jin ƙamshin Aljanna; sai hakan ya fi kira ga ci gaba da jihadi, kuma wannan tabbatarwa ce daga Allah ga bayinSa masu ikhlasi.",
+    "Halaccin hukunci da alamomi, kuma za ka sami haka a yadda 'yar'uwar Anas ɗan al-Nadr ta gane shi da yatsansa.",
+    "Falalar Anas ɗan al-Nadr, Allah Ya yarda da shi.",
+    "Halaccin riƙo da tsanani a jihadi."
+   ],
+   "backSentences": [
+    "The permissibility of a good promise, and of binding oneself to what is good.",
+    "The truthfulness of the companions of the Messenger of Allah, peace and blessings of Allah be upon him, in seeking martyrdom, and their longing for Paradise.",
+    "The recommendation of giving one's life in jihad for the sake of Allah, and of calling Allah to witness that.",
+    "The strength of the certainty of Anas ibn al-Nadr and the completeness of his faith.",
+    "The truthful fighter in jihad, turning to Allah, eager to reach the ranks of the martyrs, may smell the scent of Paradise;",
+    "so that is a greater spur to continue jihad, and this is a making-firm from Allah for His sincere servants.",
+    "The permissibility of judging by indications, and you find that in how the sister of Anas ibn al-Nadr recognised him by his finger.",
+    "The merit of Anas ibn al-Nadr, may Allah be pleased with him.",
+    "The permissibility of taking hardship upon oneself in jihad."
+   ],
+   "backTranslation": "The permissibility of a good promise, and of binding oneself to what is good. The truthfulness of the companions of the Messenger of Allah, peace and blessings of Allah be upon him, in seeking martyrdom, and their longing for Paradise. The recommendation of giving one's life in jihad for the sake of Allah, and of calling Allah to witness that. The strength of the certainty of Anas ibn al-Nadr and the completeness of his faith. The truthful fighter in jihad, turning to Allah, eager to reach the ranks of the martyrs, may smell the scent of Paradise; so that is a greater spur to continue jihad, and this is a making-firm from Allah for His sincere servants. The permissibility of judging by indications, and you find that in how the sister of Anas ibn al-Nadr recognised him by his finger. The merit of Anas ibn al-Nadr, may Allah be pleased with him. The permissibility of taking hardship upon oneself in jihad.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3861:sharh",
+   "hadith": "3861",
+   "field": "sharh",
+   "ar": "يذكر زيد بن الأرْقَم رضي الله عنه أنه كان مع النبي صلى الله عليه وسلم في سفر وكان معه المؤمنون والمنافقون فأصاب الناس ضِيق وشدة لقلة ما عندهم من الزاد، فتكلم عبد الله بن أُبي بن سَلول -رأس الكفر والنفاق-، فقال: (لاَ تُنْفِقُوا على مَنْ عند رسول الله حتى يَنْفَضُّوا) [المنافقون: 7] يعني: لا تعطوهم شيئاً من النفقة، حتى يجوعوا ويتفرقوا ويتركوا النبي صلى الله عليه وسلم .\nوقال أيضًا : (لَئِنْ رجعنا إلى المدينة لَيُخْرِجَنَّ الأَعَزُّ منها الأَذَلَّ) [المنافقون: 8] ويعني بالأعَزِّ نفسه وقومه، وبالأذَلِّ رسول الله صلى الله عليه وسلم فسمع ذلك زيد بن الأرْقَم رضي الله عنه فأتى إلى النبي صلى الله عليه وسلم فأخبره؛ بأن عبد الله بن أبي بن سلول يقول كذا وكذا، يحذره منه، فأرسل إليه النبي صلى الله عليه وسلم ، فحلف واشتد في الحلف أنه لم يَقْل ذلك، وهذا هو دأب المنافقين، يحلفون على الكذب وهم يعلمون فأقسم أنه ما قال ذلك، وكان النبي صلى الله عليه وسلم يَقبل علانيتهم ويترك سريرتهم إلى الله، فلما بَلَغ ذلك زيد بن الأرْقَم اشتد عليه الأمر؛ لأن الرجل حَلَف وأقسم عند الرسول الله صلى الله عليه وسلم واجتهد يمينه في ذلك ، فقالوا: كَذَب زيد بن الأرْقَم رسول الله صلى الله عليه وسلم يعني أخبر زيدٌ بن الأرقَم رسول الله صلى الله عليه وسلم بخبر كَذَب، فاشتد ذلك على زيد بن الأرْقَم حتى أنزل الله تصديق وبينه بقوله : \"إذا جاءك المنافقون\" أي: سورة المنافقين ثم دعا النبي صلى الله عليه وسلم : المنافقين وعلى رأسهم عبد الله بن أبي؛ ليستغفر لهم عمَّا صدر منهم من فُحش القول، فاعرضوا عن ذلك استكبارا، واحتقارا للنبي صلى الله عليه وسلم ، في كونه يَسْتَغِفر لهم عند الله تعالى .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3861",
+   "sentences": [
+    "Zaid ɗan Arƙam Allah Ya yarda da shi yana ambaton cewa ya kasance tare da Annabi tsira da amincin Allah su tabbata agare shi a wata tafiya, kuma muminai da munafukai suna tare da shi, sai ƙunci da wahala suka sami mutane saboda ƙarancin guzurin da ke tare da su; sai Abdullahi ɗan Ubayy ɗan Salul, shugaban kafirci da munafunci, ya yi magana, ya ce: «لاَ تُنْفِقُوا على مَنْ عند رسول الله حتى يَنْفَضُّوا» [63:7], yana nufin: kada ku ba su komai na ciyarwa, har su ji yunwa su watse su bar Annabi tsira da amincin Allah su tabbata agare shi.",
+    "Ya kuma ce: «لَئِنْ رجعنا إلى المدينة لَيُخْرِجَنَّ الأَعَزُّ منها الأَذَلَّ» [63:8], yana nufin da mafi rinjaya kansa da mutanensa, da mafi ƙasƙanci kuma Manzon Allah tsira da amincin Allah su tabbata agare shi; sai Zaid ɗan Arƙam Allah Ya yarda da shi ya ji haka, ya zo wurin Annabi tsira da amincin Allah su tabbata agare shi ya ba shi labari;",
+    "cewa Abdullahi ɗan Ubayy ɗan Salul yana faɗin kaza da kaza, yana gargaɗinsa game da shi; sai Annabi tsira da amincin Allah su tabbata agare shi ya aika masa, sai ya rantse ya tsananta a rantsuwa cewa bai faɗi haka ba; wannan kuwa ita ce al'adar munafukai, «يحلفون على الكذب وهم يعلمون» (sunã rantsuwa a kan ƙarya, alhãli kuwa sunã sane) [58:14], sai ya yi rantsuwa cewa bai faɗi haka ba; kuma Annabi tsira da amincin Allah su tabbata agare shi yana karɓar zahirinsu yana barin abin da ke cikin zukatansu ga Allah; lokacin da hakan ya kai ga Zaid ɗan Arƙam, al'amarin ya yi masa tsanani;",
+    "saboda mutumin ya rantse ya yi alƙawari a wurin Manzon Allah tsira da amincin Allah su tabbata agare shi, «واجتهد يمينه» a kan haka; sai suka ce: «كَذَب زيد بن الأرْقَم رسول الله صلى الله عليه وسلم», ma'ana Zaid ɗan Arƙam ya ba Manzon Allah tsira da amincin Allah su tabbata agare shi labarin ƙarya; sai hakan ya yi tsanani ga Zaid ɗan Arƙam «حتى أنزل الله تصديق», Ya kuma bayyana shi da faɗinSa: «إذا جاءك المنافقون», wato Suratul Munafiƙun; sannan Annabi tsira da amincin Allah su tabbata agare shi ya kira munafukai, a kansu Abdullahi ɗan Ubayy;",
+    "«ليستغفر لهم» daga munanan maganganun da suka fito daga gare su, sai suka kau da kai daga haka saboda girman kai, da wulakanta Annabi tsira da amincin Allah su tabbata agare shi, a kan cewa zai nema musu gafara a wurin Allah Maɗaukakin sarki."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Zaid ɗan Arƙam Allah Ya yarda da shi yana ambaton cewa ya kasance tare da Annabi tsira da amincin Allah su tabbata agare shi a wata tafiya, kuma muminai da munafukai suna tare da shi, sai ƙunci da wahala suka sami mutane saboda ƙarancin guzurin da ke tare da su; sai Abdullahi ɗan Ubayy ɗan Salul, shugaban kafirci da munafunci, ya yi magana, ya ce: «لاَ تُنْفِقُوا على مَنْ عند رسول الله حتى يَنْفَضُّوا» [63:7], yana nufin: kada ku ba su komai na ciyarwa, har su ji yunwa su watse su bar Annabi tsira da amincin Allah su tabbata agare shi.\n\nYa kuma ce: «لَئِنْ رجعنا إلى المدينة لَيُخْرِجَنَّ الأَعَزُّ منها الأَذَلَّ» [63:8], yana nufin da mafi rinjaya kansa da mutanensa, da mafi ƙasƙanci kuma Manzon Allah tsira da amincin Allah su tabbata agare shi; sai Zaid ɗan Arƙam Allah Ya yarda da shi ya ji haka, ya zo wurin Annabi tsira da amincin Allah su tabbata agare shi ya ba shi labari; cewa Abdullahi ɗan Ubayy ɗan Salul yana faɗin kaza da kaza, yana gargaɗinsa game da shi; sai Annabi tsira da amincin Allah su tabbata agare shi ya aika masa, sai ya rantse ya tsananta a rantsuwa cewa bai faɗi haka ba; wannan kuwa ita ce al'adar munafukai, «يحلفون على الكذب وهم يعلمون» (sunã rantsuwa a kan ƙarya, alhãli kuwa sunã sane) [58:14], sai ya yi rantsuwa cewa bai faɗi haka ba; kuma Annabi tsira da amincin Allah su tabbata agare shi yana karɓar zahirinsu yana barin abin da ke cikin zukatansu ga Allah; lokacin da hakan ya kai ga Zaid ɗan Arƙam, al'amarin ya yi masa tsanani; saboda mutumin ya rantse ya yi alƙawari a wurin Manzon Allah tsira da amincin Allah su tabbata agare shi, «واجتهد يمينه» a kan haka; sai suka ce: «كَذَب زيد بن الأرْقَم رسول الله صلى الله عليه وسلم», ma'ana Zaid ɗan Arƙam ya ba Manzon Allah tsira da amincin Allah su tabbata agare shi labarin ƙarya; sai hakan ya yi tsanani ga Zaid ɗan Arƙam «حتى أنزل الله تصديق», Ya kuma bayyana shi da faɗinSa: «إذا جاءك المنافقون», wato Suratul Munafiƙun; sannan Annabi tsira da amincin Allah su tabbata agare shi ya kira munafukai, a kansu Abdullahi ɗan Ubayy; «ليستغفر لهم» daga munanan maganganun da suka fito daga gare su, sai suka kau da kai daga haka saboda girman kai, da wulakanta Annabi tsira da amincin Allah su tabbata agare shi, a kan cewa zai nema musu gafara a wurin Allah Maɗaukakin sarki.",
+   "backSentences": [
+    "Zayd ibn Arqam, may Allah be pleased with him, mentions that he was with the Prophet, peace and blessings of Allah be upon him, on a journey, with believers and hypocrites with him, and hardship and distress befell the people because of the little provision they had; so Abdullah ibn Ubayy ibn Salul, the head of disbelief and hypocrisy, spoke and said: «لاَ تُنْفِقُوا على مَنْ عند رسول الله حتى يَنْفَضُّوا» [63:7], meaning: do not give them anything of spending, until they go hungry, disperse and leave the Prophet, peace and blessings of Allah be upon him.",
+    "He also said: «لَئِنْ رجعنا إلى المدينة لَيُخْرِجَنَّ الأَعَزُّ منها الأَذَلَّ» [63:8], meaning by the more honoured himself and his people, and by the more humble the Messenger of Allah, peace and blessings of Allah be upon him; Zayd ibn Arqam, may Allah be pleased with him, heard that, came to the Prophet, peace and blessings of Allah be upon him, and told him;",
+    "that Abdullah ibn Ubayy ibn Salul was saying such and such, warning him about him; so the Prophet, peace and blessings of Allah be upon him, sent for him, and he swore and was emphatic in swearing that he had not said that; and this is the habit of the hypocrites, «يحلفون على الكذب وهم يعلمون» (they swear upon a lie while they know) [58:14], so he swore that he had not said it; and the Prophet, peace and blessings of Allah be upon him, used to accept their outward and leave their inner secrets to Allah; when that reached Zayd ibn Arqam, the matter weighed heavily on him;",
+    "because the man swore and gave his word before the Messenger of Allah, peace and blessings of Allah be upon him, «واجتهد يمينه» in it; so they said: «كَذَب زيد بن الأرْقَم رسول الله صلى الله عليه وسلم», meaning Zayd ibn Arqam told the Messenger of Allah, peace and blessings of Allah be upon him, a false report; that weighed on Zayd ibn Arqam «حتى أنزل الله تصديق», and He made it clear by His saying: «إذا جاءك المنافقون», that is Surat al-Munafiqun; then the Prophet, peace and blessings of Allah be upon him, called the hypocrites, at their head Abdullah ibn Ubayy;",
+    "«ليستغفر لهم» for the obscene words that had come from them, but they turned away from it out of arrogance and contempt for the Prophet, peace and blessings of Allah be upon him, that he would seek forgiveness for them with Allah the Exalted."
+   ],
+   "backTranslation": "Zayd ibn Arqam, may Allah be pleased with him, mentions that he was with the Prophet, peace and blessings of Allah be upon him, on a journey, with believers and hypocrites with him, and hardship and distress befell the people because of the little provision they had; so Abdullah ibn Ubayy ibn Salul, the head of disbelief and hypocrisy, spoke and said: «لاَ تُنْفِقُوا على مَنْ عند رسول الله حتى يَنْفَضُّوا» [63:7], meaning: do not give them anything of spending, until they go hungry, disperse and leave the Prophet, peace and blessings of Allah be upon him. He also said: «لَئِنْ رجعنا إلى المدينة لَيُخْرِجَنَّ الأَعَزُّ منها الأَذَلَّ» [63:8], meaning by the more honoured himself and his people, and by the more humble the Messenger of Allah, peace and blessings of Allah be upon him; Zayd ibn Arqam, may Allah be pleased with him, heard that, came to the Prophet, peace and blessings of Allah be upon him, and told him; that Abdullah ibn Ubayy ibn Salul was saying such and such, warning him about him; so the Prophet, peace and blessings of Allah be upon him, sent for him, and he swore and was emphatic in swearing that he had not said that; and this is the habit of the hypocrites, «يحلفون على الكذب وهم يعلمون» (they swear upon a lie while they know) [58:14], so he swore that he had not said it; and the Prophet, peace and blessings of Allah be upon him, used to accept their outward and leave their inner secrets to Allah; when that reached Zayd ibn Arqam, the matter weighed heavily on him; because the man swore and gave his word before the Messenger of Allah, peace and blessings of Allah be upon him, «واجتهد يمينه» in it; so they said: «كَذَب زيد بن الأرْقَم رسول الله صلى الله عليه وسلم», meaning Zayd ibn Arqam told the Messenger of Allah, peace and blessings of Allah be upon him, a false report; that weighed on Zayd ibn Arqam «حتى أنزل الله تصديق», and He made it clear by His saying: «إذا جاءك المنافقون», that is Surat al-Munafiqun; then the Prophet, peace and blessings of Allah be upon him, called the hypocrites, at their head Abdullah ibn Ubayy; «ليستغفر لهم» for the obscene words that had come from them, but they turned away from it out of arrogance and contempt for the Prophet, peace and blessings of Allah be upon him, that he would seek forgiveness for them with Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لاَ تُنْفِقُوا على مَنْ عند رسول الله حتى يَنْفَضُّوا",
+    "لَئِنْ رجعنا إلى المدينة لَيُخْرِجَنَّ الأَعَزُّ منها الأَذَلَّ",
+    "واجتهد يمينه",
+    "كَذَب زيد بن الأرْقَم رسول الله صلى الله عليه وسلم",
+    "حتى أنزل الله تصديق",
+    "إذا جاءك المنافقون",
+    "ليستغفر لهم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "يحلفون على الكذب وهم يعلمون",
+     "sura": 58,
+     "aya": 14,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "hausa_gummi",
+     "text": "sunã rantsuwa a kan ƙarya, alhãli kuwa sunã sane"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "واجتهد يمينه",
+     "why": "sentence"
+    },
+    {
+     "ar": "كَذَب زيد بن الأرْقَم رسول الله صلى الله عليه وسلم",
+     "why": "speech"
+    },
+    {
+     "ar": "حتى أنزل الله تصديق",
+     "why": "sentence"
+    },
+    {
+     "ar": "ليستغفر لهم",
+     "why": "sentence"
+    }
+   ],
+   "notOwn": [
+    {
+     "ar": "مع النبي صلى الله عليه وسلم في سفر",
+     "why": "the explainer's own report of the setting («النبي» for the hadith's «رسول الله», «كان معه» for «خرجنا»), a retelling in his words, not a quotation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3861:benefits",
+   "hadith": "3861",
+   "field": "benefits",
+   "ar": [
+    "تحمل النبي -صلى الله عليه وسلم- وأصحابه -رضي الله عنهم- ما يلاقونه من ضنك العيش في سبيل الله -تعالى-.",
+    "عدم الاغترار بمن خرج للقتال في سبيل الله تعالى، فقد كان المنافقون يخرجون مع النبي -صلى الله وعليه وسلم- وهم في الدرك الأسفل من النار.",
+    "جواز إفشاء أسرار المنافقين، والخائنين، ولا يعتبر ذلك من الغِيبَة.",
+    "في الحديث: إحدى وسائل أهل النفاق في محاربة الدِّين وأهله [لا تنفقوا..] لأجل تفريقهم بعد اجتماعهم على النبي -صلى الله عليه وسلم-.",
+    "من صدق مع الله لم يَكِله إلى نفسه، بل قَوَّاه وبَرَّأه وجعل له شأنا.",
+    "فيه إقرار أهل الكفر والنفاق برسالة النبي -صلى الله عليه وسلم- ولولا إقرارهم لقالوا: (لا تنفقوا على من عند محمد).",
+    "فيه فضيلة زيد بن أرْقَم -رضي الله عنه- وأن الله تعالى صَدَّقه من فوق سبع سماوات.",
+    "في الحديث التثبت من الأخبار ولو كان ناقل الخبر من العدول.",
+    "رحمة النبي -صلى الله عليه وسلم- وشفقته بالمنافقين؛ فقد دعاهم ليستغفر لهم مع ما صدر منهم.",
+    "فيه حُلم النبي -صلى الله عليه وسلم- وصبره على أهل النفاق.",
+    "فيه تكذيب الله -تعالى- للمنافقين والرِّد عليهم.",
+    "فيه كذب المنافقين واتخاذهم آيات الله هزوا، فقد حلفوا أيمانا فاجرة، أنهم لم يقولوا، فكذبهم الله تعالى."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3861",
+   "sentences": [
+    "Yadda Annabi tsira da amincin Allah su tabbata agare shi da abokansa, Allah Ya yarda da su, suke jure ƙuncin rayuwar da suke haɗuwa da shi saboda Allah Maɗaukakin sarki.",
+    "Rashin ruɗuwa da wanda ya fita yaƙi saboda Allah Maɗaukakin sarki, domin munafukai sun kasance suna fita tare da Annabi tsira da amincin Allah su tabbata agare shi alhali suna «في الدرك الأسفل من النار» (a magangara mafi ƙasƙanci daga wuta) [4:145].",
+    "Halaccin tona asirin munafukai da maciya amana, kuma ba a ɗaukar hakan a matsayin gulma.",
+    "A cikin hadisin akwai ɗaya daga cikin hanyoyin munafukai wajen yaƙar addini da mabiyansa, [«لا تنفقوا»], domin raba su bayan haɗuwarsu a kan Annabi tsira da amincin Allah su tabbata agare shi.",
+    "Wanda ya yi gaskiya da Allah, Allah ba Ya barin sa ga kansa, a'a, Yana ƙarfafa shi, Yana wanke shi, Yana sanya masa matsayi.",
+    "A cikinsa akwai yadda kafirai da munafukai suka tabbatar da manzancin Annabi tsira da amincin Allah su tabbata agare shi; da ba don sun tabbatar ba, da sun ce: «لا تنفقوا على من عند محمد».",
+    "A cikinsa akwai falalar Zaid ɗan Arƙam, Allah Ya yarda da shi, kuma cewa Allah Maɗaukakin sarki Ya gaskata shi daga saman sammai bakwai.",
+    "A cikin hadisin akwai tabbatar da labarai, ko da mai isar da labarin yana cikin adalai.",
+    "Rahamar Annabi tsira da amincin Allah su tabbata agare shi da tausayinsa ga munafukai;",
+    "domin «دعاهم ليستغفر لهم» duk da abin da ya fito daga gare su.",
+    "A cikinsa akwai haƙurin Annabi tsira da amincin Allah su tabbata agare shi da juriyarsa a kan munafukai.",
+    "A cikinsa akwai yadda Allah Maɗaukakin sarki Ya ƙaryata munafukai Ya mayar musu da martani.",
+    "A cikinsa akwai ƙaryar munafukai da yadda suka riƙi «آيات الله هزوا» (ãyõyin Allah da izgili) [2:231], domin sun yi rantsuwoyi na ƙarya cewa ba su faɗa ba, sai Allah Maɗaukakin sarki Ya ƙaryata su."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "text": [
+    "Yadda Annabi tsira da amincin Allah su tabbata agare shi da abokansa, Allah Ya yarda da su, suke jure ƙuncin rayuwar da suke haɗuwa da shi saboda Allah Maɗaukakin sarki.",
+    "Rashin ruɗuwa da wanda ya fita yaƙi saboda Allah Maɗaukakin sarki, domin munafukai sun kasance suna fita tare da Annabi tsira da amincin Allah su tabbata agare shi alhali suna «في الدرك الأسفل من النار» (a magangara mafi ƙasƙanci daga wuta) [4:145].",
+    "Halaccin tona asirin munafukai da maciya amana, kuma ba a ɗaukar hakan a matsayin gulma.",
+    "A cikin hadisin akwai ɗaya daga cikin hanyoyin munafukai wajen yaƙar addini da mabiyansa, [«لا تنفقوا»], domin raba su bayan haɗuwarsu a kan Annabi tsira da amincin Allah su tabbata agare shi.",
+    "Wanda ya yi gaskiya da Allah, Allah ba Ya barin sa ga kansa, a'a, Yana ƙarfafa shi, Yana wanke shi, Yana sanya masa matsayi.",
+    "A cikinsa akwai yadda kafirai da munafukai suka tabbatar da manzancin Annabi tsira da amincin Allah su tabbata agare shi; da ba don sun tabbatar ba, da sun ce: «لا تنفقوا على من عند محمد».",
+    "A cikinsa akwai falalar Zaid ɗan Arƙam, Allah Ya yarda da shi, kuma cewa Allah Maɗaukakin sarki Ya gaskata shi daga saman sammai bakwai.",
+    "A cikin hadisin akwai tabbatar da labarai, ko da mai isar da labarin yana cikin adalai.",
+    "Rahamar Annabi tsira da amincin Allah su tabbata agare shi da tausayinsa ga munafukai; domin «دعاهم ليستغفر لهم» duk da abin da ya fito daga gare su.",
+    "A cikinsa akwai haƙurin Annabi tsira da amincin Allah su tabbata agare shi da juriyarsa a kan munafukai.",
+    "A cikinsa akwai yadda Allah Maɗaukakin sarki Ya ƙaryata munafukai Ya mayar musu da martani.",
+    "A cikinsa akwai ƙaryar munafukai da yadda suka riƙi «آيات الله هزوا» (ãyõyin Allah da izgili) [2:231], domin sun yi rantsuwoyi na ƙarya cewa ba su faɗa ba, sai Allah Maɗaukakin sarki Ya ƙaryata su."
+   ],
+   "backSentences": [
+    "How the Prophet, peace and blessings of Allah be upon him, and his companions, may Allah be pleased with them, bore the hardship of living they met for the sake of Allah the Exalted.",
+    "Not being deceived by whoever goes out to fight for the sake of Allah the Exalted, for the hypocrites used to go out with the Prophet, peace and blessings of Allah be upon him, while they are «في الدرك الأسفل من النار» (in the lowest depth of the Fire) [4:145].",
+    "The permissibility of exposing the secrets of the hypocrites and the treacherous, and that is not counted as backbiting.",
+    "In the hadith is one of the means of the hypocrites in fighting the religion and its people, [«لا تنفقوا»], to divide them after they had gathered around the Prophet, peace and blessings of Allah be upon him.",
+    "Whoever is true with Allah, Allah does not leave him to himself; rather He strengthens him, clears him and gives him standing.",
+    "In it is the acknowledgement by the people of disbelief and hypocrisy of the messengership of the Prophet, peace and blessings of Allah be upon him; were it not for their acknowledgement they would have said: «لا تنفقوا على من عند محمد».",
+    "In it is the merit of Zayd ibn Arqam, may Allah be pleased with him, and that Allah the Exalted confirmed him from above seven heavens.",
+    "In the hadith is verifying reports, even if the one who conveys the report is among the upright.",
+    "The mercy of the Prophet, peace and blessings of Allah be upon him, and his compassion toward the hypocrites;",
+    "for «دعاهم ليستغفر لهم» despite what had come from them.",
+    "In it is the forbearance of the Prophet, peace and blessings of Allah be upon him, and his patience with the hypocrites.",
+    "In it is Allah the Exalted declaring the hypocrites liars and answering them.",
+    "In it is the lying of the hypocrites and their taking «آيات الله هزوا» (the ayat of Allah in mockery) [2:231], for they swore false oaths that they had not said it, so Allah the Exalted declared them liars."
+   ],
+   "backTranslation": "How the Prophet, peace and blessings of Allah be upon him, and his companions, may Allah be pleased with them, bore the hardship of living they met for the sake of Allah the Exalted. Not being deceived by whoever goes out to fight for the sake of Allah the Exalted, for the hypocrites used to go out with the Prophet, peace and blessings of Allah be upon him, while they are «في الدرك الأسفل من النار» (in the lowest depth of the Fire) [4:145]. The permissibility of exposing the secrets of the hypocrites and the treacherous, and that is not counted as backbiting. In the hadith is one of the means of the hypocrites in fighting the religion and its people, [«لا تنفقوا»], to divide them after they had gathered around the Prophet, peace and blessings of Allah be upon him. Whoever is true with Allah, Allah does not leave him to himself; rather He strengthens him, clears him and gives him standing. In it is the acknowledgement by the people of disbelief and hypocrisy of the messengership of the Prophet, peace and blessings of Allah be upon him; were it not for their acknowledgement they would have said: «لا تنفقوا على من عند محمد». In it is the merit of Zayd ibn Arqam, may Allah be pleased with him, and that Allah the Exalted confirmed him from above seven heavens. In the hadith is verifying reports, even if the one who conveys the report is among the upright. The mercy of the Prophet, peace and blessings of Allah be upon him, and his compassion toward the hypocrites; for «دعاهم ليستغفر لهم» despite what had come from them. In it is the forbearance of the Prophet, peace and blessings of Allah be upon him, and his patience with the hypocrites. In it is Allah the Exalted declaring the hypocrites liars and answering them. In it is the lying of the hypocrites and their taking «آيات الله هزوا» (the ayat of Allah in mockery) [2:231], for they swore false oaths that they had not said it, so Allah the Exalted declared them liars.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لا تنفقوا",
+    "لا تنفقوا على من عند محمد",
+    "دعاهم ليستغفر لهم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "في الدرك الأسفل من النار",
+     "sura": 4,
+     "aya": 145,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "hausa_gummi",
+     "text": "a magangara mafi ƙasƙanci daga wuta"
+    },
+    {
+     "ar": "آيات الله هزوا",
+     "sura": 2,
+     "aya": 231,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "hausa_gummi",
+     "text": "ãyõyin Allah da izgili"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "لا تنفقوا",
+     "why": "citation"
+    },
+    {
+     "ar": "دعاهم ليستغفر لهم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3876:sharh",
+   "hadith": "3876",
+   "field": "sharh",
+   "ar": "معنى هذا الحديث: أنك إذا أردت أن تعرف حقيقة الدنيا بالنسبة للآخرة، فضع إصبعك في البحر، ثم ارفعها، ثم انظر بماذا ترجع؟!\nلا ترجع بشيء، مقارنة بالبحر، وهذا معنى الدنيا بالنسبة إلى الآخرة في قصر مدتها وفناء لذاتها ودوام الآخرة ودوام لذاتها ونعيمها إلا كنسبة الماء الذي يعلق بالأصبع إلى باقي البحر.\nوقال تعالى: (فما متاع الحياة الدنيا في الآخرة إلا قليل).\nفجميع ما أوتيه الخلق من نعيم الدنيا وملاذها، يتمتع بها العبد وقتاً قصيراً، محشواً بالمنغصات، ممزوجاً بالمكدرات، ويتزين به الإنسان زماناً يسيرا للفخر والرياء، ثم يزول ذلك سريعا، ويعقب الحسرة والندامة: (وما أوتيتم من شيء فمتاع الحياة الدنيا وزينتها وما عند الله خير وأبقى أفلا تعقلون).\nفما عند الله من النعيم المقيم، والعيش الهني، والقصور والسرور خير وأبقى في صفته وكميته، وهو دائم أبدًا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3876",
+   "sentences": [
+    "Ma'anar wannan hadisi: idan kana so ka san haƙiƙanin duniya idan aka kwatanta ta da Lahira, to ka sa yatsanka a cikin teku, sannan ka ɗago shi, sannan ka duba da me zai dawo?",
+    "Ba zai dawo da komai ba idan aka kwatanta da teku; wannan shi ne ma'anar duniya idan aka kwatanta ta da Lahira, a gajartar lokacinta da ƙarewar jin daɗinta, da dawwamar Lahira da dawwamar jin daɗinta da ni'imarta, ba komai ba ne face kamar gwargwadon ruwan da ke manne wa yatsa idan aka kwatanta da sauran teku.",
+    "Kuma Maɗaukakin sarki Ya ce: «فما متاع الحياة الدنيا في الآخرة إلا قليل» [9:38].",
+    "Dukkan abin da aka bai wa halitta na ni'imar duniya da abubuwan jin daɗinta, bawa yana jin daɗinsu na ɗan lokaci kaɗan, cike da abubuwan ɓacin rai, gauraye da abubuwan da ke ɓata zuciya, mutum kuma yana ado da su na ɗan zamani kaɗan don alfahari da riya, sannan hakan ya gushe da sauri, ya bar baƙin ciki da nadama: \"Kuma abin da aka bã su daga kõme, to, jin dãɗin rayuwar dũniya ne da ƙawarta. Kuma abin da ke wurin Allah, shĩ ne mafi alhẽri, knma mafi wanzuwa. Shin bã ku hankalta?\" [28:60].",
+    "Abin da ke wurin Allah na ni'ima madawwamiya, da rayuwa mai daɗi, da manyan gidaje da farin ciki, shi ne mafi alheri kuma mafi wanzuwa a siffarsa da yawansa, kuma yana dawwama har abada."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "Ma'anar wannan hadisi: idan kana so ka san haƙiƙanin duniya idan aka kwatanta ta da Lahira, to ka sa yatsanka a cikin teku, sannan ka ɗago shi, sannan ka duba da me zai dawo?\n\nBa zai dawo da komai ba idan aka kwatanta da teku; wannan shi ne ma'anar duniya idan aka kwatanta ta da Lahira, a gajartar lokacinta da ƙarewar jin daɗinta, da dawwamar Lahira da dawwamar jin daɗinta da ni'imarta, ba komai ba ne face kamar gwargwadon ruwan da ke manne wa yatsa idan aka kwatanta da sauran teku.\n\nKuma Maɗaukakin sarki Ya ce: «فما متاع الحياة الدنيا في الآخرة إلا قليل» [9:38].\n\nDukkan abin da aka bai wa halitta na ni'imar duniya da abubuwan jin daɗinta, bawa yana jin daɗinsu na ɗan lokaci kaɗan, cike da abubuwan ɓacin rai, gauraye da abubuwan da ke ɓata zuciya, mutum kuma yana ado da su na ɗan zamani kaɗan don alfahari da riya, sannan hakan ya gushe da sauri, ya bar baƙin ciki da nadama: \"Kuma abin da aka bã su daga kõme, to, jin dãɗin rayuwar dũniya ne da ƙawarta. Kuma abin da ke wurin Allah, shĩ ne mafi alhẽri, knma mafi wanzuwa. Shin bã ku hankalta?\" [28:60].\n\nAbin da ke wurin Allah na ni'ima madawwamiya, da rayuwa mai daɗi, da manyan gidaje da farin ciki, shi ne mafi alheri kuma mafi wanzuwa a siffarsa da yawansa, kuma yana dawwama har abada.",
+   "backSentences": [
+    "The meaning of this hadith: if you want to know the reality of this world compared with the Hereafter, put your finger in the sea, then lift it, then look at what it comes back with?",
+    "It comes back with nothing compared with the sea; this is the meaning of this world compared with the Hereafter, in the shortness of its time and the passing of its pleasure, and the permanence of the Hereafter and the permanence of its pleasure and bliss: it is nothing but like the proportion of the water that clings to the finger compared with the rest of the sea.",
+    "And the Exalted said: «فما متاع الحياة الدنيا في الآخرة إلا قليل» [9:38].",
+    "All that the creatures have been given of the bliss of this world and its pleasures, the servant enjoys them a short time, stuffed with vexations, mixed with troubles, and man adorns himself with it for a little time for boasting and showing off, then that passes away quickly and leaves behind regret and remorse: \"Kuma abin da aka bã su daga kõme, to, jin dãɗin rayuwar dũniya ne da ƙawarta. Kuma abin da ke wurin Allah, shĩ ne mafi alhẽri, knma mafi wanzuwa. Shin bã ku hankalta?\" [28:60].",
+    "What is with Allah of lasting bliss, pleasant life, palaces and joy is better and more lasting in its quality and its quantity, and it lasts for ever."
+   ],
+   "backTranslation": "The meaning of this hadith: if you want to know the reality of this world compared with the Hereafter, put your finger in the sea, then lift it, then look at what it comes back with? It comes back with nothing compared with the sea; this is the meaning of this world compared with the Hereafter, in the shortness of its time and the passing of its pleasure, and the permanence of the Hereafter and the permanence of its pleasure and bliss: it is nothing but like the proportion of the water that clings to the finger compared with the rest of the sea. And the Exalted said: «فما متاع الحياة الدنيا في الآخرة إلا قليل» [9:38]. All that the creatures have been given of the bliss of this world and its pleasures, the servant enjoys them a short time, stuffed with vexations, mixed with troubles, and man adorns himself with it for a little time for boasting and showing off, then that passes away quickly and leaves behind regret and remorse: \"Kuma abin da aka bã su daga kõme, to, jin dãɗin rayuwar dũniya ne da ƙawarta. Kuma abin da ke wurin Allah, shĩ ne mafi alhẽri, knma mafi wanzuwa. Shin bã ku hankalta?\" [28:60]. What is with Allah of lasting bliss, pleasant life, palaces and joy is better and more lasting in its quality and its quantity, and it lasts for ever.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "فما متاع الحياة الدنيا في الآخرة إلا قليل"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "وما أوتيتم من شيء فمتاع الحياة الدنيا وزينتها وما عند الله خير وأبقى أفلا تعقلون",
+     "sura": 28,
+     "aya": 60,
+     "whole": true,
+     "sourceKey": "hausa_gummi",
+     "text": "Kuma abin da aka bã su daga kõme, to, jin dãɗin rayuwar dũniya ne da ƙawarta. Kuma abin da ke wurin Allah, shĩ ne mafi alhẽri, knma mafi wanzuwa. Shin bã ku hankalta?"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3876:benefits",
+   "hadith": "3876",
+   "field": "benefits",
+   "ar": [
+    "بيان حقيقة الدنيا أمام نعيم الآخرة، وأن نسبة نعيم الدنيا وزمانها إلى نعيم الآخرة ليس إلا مثل نسبة الماء اللاصق بإصبع أحدكم إذا غمسها في البحر.",
+    "الدنيا لا تخدع عاقلاً وإنما تغر من كان جاهلاً، فمتاعها في الآخرة قليل.",
+    "حسن تعليم النبي -صلى الله عليه وسلم- أصحابه وذلك بضرب الأمثال المقربة للمقصود."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3876",
+   "sentences": [
+    "Bayanin haƙiƙanin duniya a gaban ni'imar Lahira, kuma gwargwadon ni'imar duniya da lokacinta idan aka kwatanta da ni'imar Lahira ba komai ba ne face kamar gwargwadon ruwan da ke manne wa yatsan ɗayanku idan ya tsoma shi a cikin teku.",
+    "Duniya ba ta yaudarar mai hankali, kawai tana ruɗar wanda ya kasance jahili ne, domin jin daɗinta a Lahira kaɗan ne.",
+    "Kyawun koyarwar Annabi tsira da amincin Allah su tabbata agare shi ga Sahabbansa, ta hanyar buga misalai masu kusantar da manufa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Bayanin haƙiƙanin duniya a gaban ni'imar Lahira, kuma gwargwadon ni'imar duniya da lokacinta idan aka kwatanta da ni'imar Lahira ba komai ba ne face kamar gwargwadon ruwan da ke manne wa yatsan ɗayanku idan ya tsoma shi a cikin teku.",
+    "Duniya ba ta yaudarar mai hankali, kawai tana ruɗar wanda ya kasance jahili ne, domin jin daɗinta a Lahira kaɗan ne.",
+    "Kyawun koyarwar Annabi tsira da amincin Allah su tabbata agare shi ga Sahabbansa, ta hanyar buga misalai masu kusantar da manufa."
+   ],
+   "backSentences": [
+    "Explaining the reality of this world before the bliss of the Hereafter, and that the proportion of the bliss of this world and its time to the bliss of the Hereafter is nothing but like the proportion of the water that clings to the finger of one of you when he dips it into the sea.",
+    "This world does not deceive the intelligent; it only deludes the one who is ignorant, for its enjoyment in the Hereafter is little.",
+    "The excellence of the Prophet's teaching, peace and blessings of Allah be upon him, to his Companions, by striking parables that bring the aim near."
+   ],
+   "backTranslation": "Explaining the reality of this world before the bliss of the Hereafter, and that the proportion of the bliss of this world and its time to the bliss of the Hereafter is nothing but like the proportion of the water that clings to the finger of one of you when he dips it into the sea. This world does not deceive the intelligent; it only deludes the one who is ignorant, for its enjoyment in the Hereafter is little. The excellence of the Prophet's teaching, peace and blessings of Allah be upon him, to his Companions, by striking parables that bring the aim near.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3880:benefits",
+   "hadith": "3880",
+   "field": "benefits",
+   "ar": [
+    "الحث على عدم الاستهانة بالفقراء والمستورين، فرب أشعث أغبر خير من مِلء الأرض من الأثرياء وأصحاب المظاهر.",
+    "التفاضل بين الناس بالتقوى، قال -تعالى-: (إن أكرمكم عند الله أتقاكم).",
+    "الترغيب في إنكاح الصالحين والصالحات، ولو كانوا فقراء؛ لأنهم الأكفاء في الدين.",
+    "إن السيادة لمجرد حيازة الدنيا لا أثر له في المجتمع الإسلامي، ومن فاته حظه من الدنيا أمكنه الاستعاضة عنه بالأعمال الصالحة والتقوى.",
+    "جواز استفتاح العالم جلسته بسؤال تلاميذه.",
+    "الله لا ينظر إلى صور الناس وأموالهم وأحسابهم وأنسابهم.",
+    "الترغيب في إنكاح الصالحين والصالحات؛ لأنهم أكفاء في الدين والخلق.",
+    "لا قيمة للعرف السائد الذي يخالف الشرع.",
+    "التكلم على من لم يكن حاضراً ليعلم الناس أمره، أو ليحذروا شره، لا يعد من الغيبة المحرمة.",
+    "فيه أن الرجل قد يكون ذا منزلة عالية في الدنيا، ولكنه ليس له قدر عند الله، وقد يكون في الدنيا ذا مرتبة منحطة وليس له قيمة عند الناس وهو عند الله خير من كثير ممن سواه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3880",
+   "sentences": [
+    "Kwaɗaitarwa a kan rashin raina talakawa da waɗanda ba a san halinsu ba, domin da yawa mai gashi barkatai, mai ƙura, shi ne «خير من مِلء الأرض» na mawadata da masu kwalliya.",
+    "Fifita juna tsakanin mutane da taƙawa ne, Maɗaukakin sarki Ya ce: (inna akramakum ʿinda Allāhi atqākum) [49:13].",
+    "Kwaɗaitarwa a kan aurar da salihai maza da mata, ko da sun kasance talakawa ne;",
+    "domin su ne masu dacewa a addini.",
+    "Shugabanci saboda kawai mallakar duniya ba shi da tasiri a cikin al'ummar Musulunci, kuma wanda rabonsa na duniya ya kuɓuce masa zai iya maye gurbinsa da ayyuka na gari da taƙawa.",
+    "Halaccin malami ya buɗe zamansa da tambayar ɗalibansa.",
+    "Allah ba Ya duba surorin mutane da dukiyoyinsu da darajojinsu da nasabobinsu.",
+    "Kwaɗaitarwa a kan aurar da salihai maza da mata;",
+    "domin su ne masu dacewa a addini da ɗabi'a.",
+    "Babu ƙima ga al'adar da ta yaɗu wadda ta saɓa wa shari'a.",
+    "Magana a kan wanda ba ya nan domin mutane su san halinsa, ko domin su kiyayi sharrinsa, ba a ƙirga shi a cikin gulma da aka haramta.",
+    "A cikinsa akwai cewa mutum yana iya kasancewa mai matsayi maɗaukaki a duniya, amma ba shi da daraja a wurin Allah, kuma yana iya kasancewa a duniya mai ƙasƙantaccen matsayi wanda ba shi da ƙima a wurin mutane, alhali shi a wurin Allah ya fi da yawa daga waɗanda ba shi ba."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "text": [
+    "Kwaɗaitarwa a kan rashin raina talakawa da waɗanda ba a san halinsu ba, domin da yawa mai gashi barkatai, mai ƙura, shi ne «خير من مِلء الأرض» na mawadata da masu kwalliya.",
+    "Fifita juna tsakanin mutane da taƙawa ne, Maɗaukakin sarki Ya ce: (inna akramakum ʿinda Allāhi atqākum) [49:13].",
+    "Kwaɗaitarwa a kan aurar da salihai maza da mata, ko da sun kasance talakawa ne; domin su ne masu dacewa a addini.",
+    "Shugabanci saboda kawai mallakar duniya ba shi da tasiri a cikin al'ummar Musulunci, kuma wanda rabonsa na duniya ya kuɓuce masa zai iya maye gurbinsa da ayyuka na gari da taƙawa.",
+    "Halaccin malami ya buɗe zamansa da tambayar ɗalibansa.",
+    "Allah ba Ya duba surorin mutane da dukiyoyinsu da darajojinsu da nasabobinsu.",
+    "Kwaɗaitarwa a kan aurar da salihai maza da mata; domin su ne masu dacewa a addini da ɗabi'a.",
+    "Babu ƙima ga al'adar da ta yaɗu wadda ta saɓa wa shari'a.",
+    "Magana a kan wanda ba ya nan domin mutane su san halinsa, ko domin su kiyayi sharrinsa, ba a ƙirga shi a cikin gulma da aka haramta.",
+    "A cikinsa akwai cewa mutum yana iya kasancewa mai matsayi maɗaukaki a duniya, amma ba shi da daraja a wurin Allah, kuma yana iya kasancewa a duniya mai ƙasƙantaccen matsayi wanda ba shi da ƙima a wurin mutane, alhali shi a wurin Allah ya fi da yawa daga waɗanda ba shi ba."
+   ],
+   "backSentences": [
+    "Urging not to belittle the poor and those whose state is unknown, for many a dishevelled, dusty one is «خير من مِلء الأرض» of the wealthy and the people of appearances.",
+    "Mutual preference among people is by piety; the Exalted said: (inna akramakum ʿinda Allāhi atqākum) [49:13].",
+    "Encouraging marrying off righteous men and women, even if they are poor;",
+    "because they are the suitable ones in religion.",
+    "Leadership merely for possessing worldly goods has no effect in the Islamic community, and whoever misses his share of this world can replace it with righteous deeds and piety.",
+    "The permissibility of a scholar opening his sitting by questioning his students.",
+    "Allah does not look at people's forms, their wealth, their merits and their lineages.",
+    "Encouraging marrying off righteous men and women;",
+    "because they are suitable in religion and character.",
+    "There is no value in a prevailing custom that contradicts the Shari'ah.",
+    "Speaking about someone who is not present so that people know his state, or so that they beware of his evil, is not counted among forbidden backbiting.",
+    "In it is that a man may be of high rank in this world yet have no worth with Allah, and he may be in this world of low rank with no value among people while with Allah he is better than many others."
+   ],
+   "backTranslation": "Urging not to belittle the poor and those whose state is unknown, for many a dishevelled, dusty one is «خير من مِلء الأرض» of the wealthy and the people of appearances. Mutual preference among people is by piety; the Exalted said: (inna akramakum ʿinda Allāhi atqākum) [49:13]. Encouraging marrying off righteous men and women, even if they are poor; because they are the suitable ones in religion. Leadership merely for possessing worldly goods has no effect in the Islamic community, and whoever misses his share of this world can replace it with righteous deeds and piety. The permissibility of a scholar opening his sitting by questioning his students. Allah does not look at people's forms, their wealth, their merits and their lineages. Encouraging marrying off righteous men and women; because they are suitable in religion and character. There is no value in a prevailing custom that contradicts the Shari'ah. Speaking about someone who is not present so that people know his state, or so that they beware of his evil, is not counted among forbidden backbiting. In it is that a man may be of high rank in this world yet have no worth with Allah, and he may be in this world of low rank with no value among people while with Allah he is better than many others.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "خير من مِلء الأرض"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إن أكرمكم عند الله أتقاكم",
+     "sura": 49,
+     "aya": 13,
+     "whole": false,
+     "translit": "inna akramakum ʿinda Allāhi atqākum"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "خير من مِلء الأرض",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3885:benefits",
+   "hadith": "3885",
+   "field": "benefits",
+   "ar": [
+    "جواز سؤال الإمام.",
+    "مزيد كرم رسول الله -صلى الله عليه وسلم- وحسن خلقه، وأنه لا يرد سائلاً وأن عطاءه كان عطاء من لا يخشى فقراً، ولا يحرص على دنيا ثقة بالله -سبحانه وتعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3885",
+   "sentences": [
+    "Halaccin roƙon shugaba.",
+    "Ƙarin karamcin Manzon Allah tsira da amincin Allah su tabbata agare shi da kyawun ɗabi'arsa, kuma shi ba ya mayar da mai roƙo, kuma kyautarsa ta kasance «عطاء من لا يخشى فقراً», ba ya kwaɗayin duniya, saboda dogara ga Allah, tsarki ya tabbata a gare Shi, Maɗaukakin sarki."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Halaccin roƙon shugaba.",
+    "Ƙarin karamcin Manzon Allah tsira da amincin Allah su tabbata agare shi da kyawun ɗabi'arsa, kuma shi ba ya mayar da mai roƙo, kuma kyautarsa ta kasance «عطاء من لا يخشى فقراً», ba ya kwaɗayin duniya, saboda dogara ga Allah, tsarki ya tabbata a gare Shi, Maɗaukakin sarki."
+   ],
+   "backSentences": [
+    "The permissibility of asking the leader.",
+    "The abundant generosity of the Messenger of Allah, peace and blessings of Allah be upon him, and his good character, and that he does not turn away one who asks, and that his giving was «عطاء من لا يخشى فقراً», not eager for this world, out of trust in Allah, glory be to Him, the Exalted."
+   ],
+   "backTranslation": "The permissibility of asking the leader. The abundant generosity of the Messenger of Allah, peace and blessings of Allah be upon him, and his good character, and that he does not turn away one who asks, and that his giving was «عطاء من لا يخشى فقراً», not eager for this world, out of trust in Allah, glory be to Him, the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.rasul",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "عطاء من لا يخشى فقراً"
+   ],
+   "keptMore": [
+    {
+     "ar": "عطاء من لا يخشى فقراً",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3915:sharh",
+   "hadith": "3915",
+   "field": "sharh",
+   "ar": "يخبر أنس رضي الله عنه أن النبي صلى الله عليه وسلم خرج مع أصحابه من المدينة ليلاقوا قافلة أبي سفيان التي جاء بها من الشام يريد بها مكة ولم يخرجوا لقتال ولكن الله جمع بينهم وبين عدوهم من غير مِيعاد ولهذا تخلف عن هذه المعركة كثير من الصحابة ولم يعاتب النبي صلى الله عليه وسلم أحداً منهم. \nثم انطلق النبي صلى الله عليه وسلم فنزلوا بدرًا قبل أن ينزل به كفار قريش، وأخذ النبي -صلى الله عليه وسلم- موضعه منه، ثم جاء كفار قريش فقال صلى الله عليه وسلم : \"لا يَقْدمَنَّ أحد منكُم إلى شيء حتَّى أكُون أنا دُونَه\".\nوالمعنى: أن النبي صلى الله عليه وسلم ينهاهم عن التقدم إلى شيء حتى يكون هو -عليه الصلاة والسلام- أقرب إليه منهم؛ لئلا يفوت شيء من المصالح التي لا يعلمونها.\nثم قال صلى الله عليه وسلم : \"قُوُموا إلى جَنَّةٍ عَرْضُهَا السَّماوات والأرض\" أي: سارعوا ولا تتأخروا عن بَذل أرواحكم في سبيل الله، فإن عاقبة ذلك جَنَّة عرضُها السماوات والأرض، وهذا من باب ترغيبهم وتحفيزهم لقتال الكفار. \nقال: يقول عُمَيْرُ بن الحُمَامِ الأنصاري رضي الله عنه : يا رسول الله، جَنَّة عَرْضُهَا السَّماواتُ والأرض؟ قال: \"نعم\" قال: بَخٍ بَخٍ؟ ومعنى ذلك تفخيم الأمر وتعظيمه. \nفقال رسول الله صلى الله عليه وسلم : \" ما يَحْمِلُكَ على قولك بَخٍ بَخٍ؟\" أي: ما هو الباعث الذي جعلك تقول هذه الكلمة، هل هو الخوف؟ \nقال: لا والله يا رسول الله إلا رَجَاء أن أكون من أهْلِها. يعني الذي جعلني أقول هذه الكلمة؛ طمعي في دخول الجَنَّة.\nقال: \"فإنَّك من أهلِها\" وهذا من تبشير النبي صلى الله عليه وسلم أصحابه بالجنَّة لتحفيزهم وبذل الوسع في العمل.\nثم لما سمع عُمَيْرُ بن الحُمَامِ رضي الله عنه ما سمعه من البشارة من الصادق المصدوق الذي لا ينطق عن الهوى، أخرج تمرات من قَرَنه، وهو ما يوضع فيه الطعام عادة ويأخذه المجاهد ثم جعل يأكل ثم اسْتَطَال الحياة رضي الله عنه وقال: \"لئِن أنا حَيِيت حتَّى آكُل تَمَرَاتي هذه إنَّها لحياة طويلة\"، فَرَمَى بما كان معه من التَّمر، ثم تقدم فقاتل وقتل رضي الله عنه .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3915",
+   "sentences": [
+    "Anas Allah Ya yarda da shi yana ba da labarin cewa Annabi tsira da amincin Allah su tabbata agare shi ya fita tare da abokansa daga Madina domin su tari ayarin Abu Sufyan wanda ya zo da shi daga Sham yana nufin Makka da shi, ba su fita don yaƙi ba, amma Allah Ya haɗa su da maƙiyansu ba tare da alƙawari ba; saboda haka da yawa daga cikin Sahabbai sun yi baya daga wannan yaƙi, kuma Annabi tsira da amincin Allah su tabbata agare shi bai zargi kowa daga cikinsu ba.",
+    "Sannan Annabi tsira da amincin Allah su tabbata agare shi ya tafi, suka sauka a Badar kafin kafiran Kuraishawa su sauka a can, Annabi tsira da amincin Allah su tabbata agare shi ya ɗauki wurinsa a cikinsa, sannan kafiran Kuraishawa suka zo, sai ya ce, tsira da amincin Allah su tabbata agare shi: «لا يَقْدمَنَّ أحد منكُم إلى شيء حتَّى أكُون أنا دُونَه».",
+    "Ma'anar: Annabi tsira da amincin Allah su tabbata agare shi yana hana su gabatuwa zuwa ga wani abu har sai shi, tsira da aminci su tabbata agare shi, ya kasance mafi kusa da shi fiye da su;",
+    "domin kada wani abu daga cikin maslahohin da ba su sani ba ya kuɓuce.",
+    "Sannan ya ce, tsira da amincin Allah su tabbata agare shi: «قُوُموا إلى جَنَّةٍ عَرْضُهَا السَّماوات والأرض», wato: ku yi gaggawa kada ku jinkirta wajen ba da rayukanku saboda Allah, domin ƙarshen hakan «جَنَّة عرضُها السماوات والأرض» (wata Aljanna wadda fãɗinta (dai dai da) sammai da ƙasa ne) [3:133]; wannan kuwa yana daga kwaɗaitar da su da ƙarfafa su don yaƙar kafirai.",
+    "«قال: يقول عُمَيْرُ بن الحُمَامِ الأنصاري رضي الله عنه : يا رسول الله، جَنَّة عَرْضُهَا السَّماواتُ والأرض»?",
+    "Annabi ya ce: «نعم»; Umair ya ce: «بَخٍ بَخٍ»?",
+    "Ma'anar hakan ita ce girmama al'amarin da ɗaukaka shi.",
+    "Sai Manzon Allah tsira da amincin Allah su tabbata agare shi ya ce: «ما يَحْمِلُكَ على قولك بَخٍ بَخٍ؟», wato: mene ne dalilin da ya sa ka faɗi wannan kalma, shin tsoro ne?",
+    "«قال: لا والله يا رسول الله إلا رَجَاء أن أكون من أهْلِها».",
+    "Yana nufin abin da ya sa na faɗi wannan kalma;",
+    "shi ne kwaɗayina na shiga Aljanna.",
+    "Annabi ya ce: «فإنَّك من أهلِها»; wannan kuwa yana daga albishir ɗin da Annabi tsira da amincin Allah su tabbata agare shi yake yi wa abokansa da Aljanna don ƙarfafa su da ba da iyakar ƙoƙari a aiki.",
+    "Sannan lokacin da Umair ɗan al-Humam Allah Ya yarda da shi ya ji abin da ya ji na albishir daga mai gaskiya wanda ake gaskatawa, wanda «ينطق عن الهوى» (bã ya yin magana daga son zuciyarsa) [53:3], «أخرج تمرات من قَرَنه», wato abin da ake sa abinci a cikinsa yawanci, mujahidi kuma yake ɗauka, sannan «جعل يأكل», sannan ya ga rayuwa ta yi tsawo, Allah Ya yarda da shi, ya ce: «لئِن أنا حَيِيت حتَّى آكُل تَمَرَاتي هذه إنَّها لحياة طويلة», «فَرَمَى بما كان معه من التَّمر، ثم» ya gaba ya yi yaƙi aka kashe shi, Allah Ya yarda da shi."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    8,
+    9,
+    12,
+    13
+   ],
+   "text": "Anas Allah Ya yarda da shi yana ba da labarin cewa Annabi tsira da amincin Allah su tabbata agare shi ya fita tare da abokansa daga Madina domin su tari ayarin Abu Sufyan wanda ya zo da shi daga Sham yana nufin Makka da shi, ba su fita don yaƙi ba, amma Allah Ya haɗa su da maƙiyansu ba tare da alƙawari ba; saboda haka da yawa daga cikin Sahabbai sun yi baya daga wannan yaƙi, kuma Annabi tsira da amincin Allah su tabbata agare shi bai zargi kowa daga cikinsu ba.\n\nSannan Annabi tsira da amincin Allah su tabbata agare shi ya tafi, suka sauka a Badar kafin kafiran Kuraishawa su sauka a can, Annabi tsira da amincin Allah su tabbata agare shi ya ɗauki wurinsa a cikinsa, sannan kafiran Kuraishawa suka zo, sai ya ce, tsira da amincin Allah su tabbata agare shi: «لا يَقْدمَنَّ أحد منكُم إلى شيء حتَّى أكُون أنا دُونَه».\n\nMa'anar: Annabi tsira da amincin Allah su tabbata agare shi yana hana su gabatuwa zuwa ga wani abu har sai shi, tsira da aminci su tabbata agare shi, ya kasance mafi kusa da shi fiye da su; domin kada wani abu daga cikin maslahohin da ba su sani ba ya kuɓuce.\n\nSannan ya ce, tsira da amincin Allah su tabbata agare shi: «قُوُموا إلى جَنَّةٍ عَرْضُهَا السَّماوات والأرض», wato: ku yi gaggawa kada ku jinkirta wajen ba da rayukanku saboda Allah, domin ƙarshen hakan «جَنَّة عرضُها السماوات والأرض» (wata Aljanna wadda fãɗinta (dai dai da) sammai da ƙasa ne) [3:133]; wannan kuwa yana daga kwaɗaitar da su da ƙarfafa su don yaƙar kafirai.\n\n«قال: يقول عُمَيْرُ بن الحُمَامِ الأنصاري رضي الله عنه : يا رسول الله، جَنَّة عَرْضُهَا السَّماواتُ والأرض»? Annabi ya ce: «نعم»; Umair ya ce: «بَخٍ بَخٍ»? Ma'anar hakan ita ce girmama al'amarin da ɗaukaka shi.\n\nSai Manzon Allah tsira da amincin Allah su tabbata agare shi ya ce: «ما يَحْمِلُكَ على قولك بَخٍ بَخٍ؟», wato: mene ne dalilin da ya sa ka faɗi wannan kalma, shin tsoro ne?\n\n«قال: لا والله يا رسول الله إلا رَجَاء أن أكون من أهْلِها». Yana nufin abin da ya sa na faɗi wannan kalma; shi ne kwaɗayina na shiga Aljanna.\n\nAnnabi ya ce: «فإنَّك من أهلِها»; wannan kuwa yana daga albishir ɗin da Annabi tsira da amincin Allah su tabbata agare shi yake yi wa abokansa da Aljanna don ƙarfafa su da ba da iyakar ƙoƙari a aiki.\n\nSannan lokacin da Umair ɗan al-Humam Allah Ya yarda da shi ya ji abin da ya ji na albishir daga mai gaskiya wanda ake gaskatawa, wanda «ينطق عن الهوى» (bã ya yin magana daga son zuciyarsa) [53:3], «أخرج تمرات من قَرَنه», wato abin da ake sa abinci a cikinsa yawanci, mujahidi kuma yake ɗauka, sannan «جعل يأكل», sannan ya ga rayuwa ta yi tsawo, Allah Ya yarda da shi, ya ce: «لئِن أنا حَيِيت حتَّى آكُل تَمَرَاتي هذه إنَّها لحياة طويلة», «فَرَمَى بما كان معه من التَّمر، ثم» ya gaba ya yi yaƙi aka kashe shi, Allah Ya yarda da shi.",
+   "backSentences": [
+    "Anas, may Allah be pleased with him, relates that the Prophet, peace and blessings of Allah be upon him, went out with his companions from Madinah to meet the caravan of Abu Sufyan which he brought from Syria heading for Makkah; they did not go out to fight, but Allah brought them together with their enemy without appointment; therefore many of the Companions stayed behind from this battle, and the Prophet, peace and blessings of Allah be upon him, did not blame any of them.",
+    "Then the Prophet, peace and blessings of Allah be upon him, set off, and they camped at Badr before the disbelievers of Quraysh camped there; the Prophet, peace and blessings of Allah be upon him, took his position in it; then the disbelievers of Quraysh came, and he said, peace and blessings of Allah be upon him: «لا يَقْدمَنَّ أحد منكُم إلى شيء حتَّى أكُون أنا دُونَه».",
+    "The meaning: the Prophet, peace and blessings of Allah be upon him, forbids them to advance to anything until he, blessings and peace be upon him, is nearer to it than they are;",
+    "so that nothing of the interests they do not know is missed.",
+    "Then he said, peace and blessings of Allah be upon him: «قُوُموا إلى جَنَّةٍ عَرْضُهَا السَّماوات والأرض», that is: hasten and do not delay in giving your souls for the sake of Allah, for the outcome of that is «جَنَّة عرضُها السماوات والأرض» (a Paradise whose breadth is like the heavens and the earth) [3:133]; and this is of encouraging them and urging them to fight the disbelievers.",
+    "«قال: يقول عُمَيْرُ بن الحُمَامِ الأنصاري رضي الله عنه : يا رسول الله، جَنَّة عَرْضُهَا السَّماواتُ والأرض»?",
+    "The Prophet said: «نعم»; Umayr said: «بَخٍ بَخٍ»?",
+    "The meaning of that is magnifying the matter and exalting it.",
+    "Then the Messenger of Allah, peace and blessings of Allah be upon him, said: «ما يَحْمِلُكَ على قولك بَخٍ بَخٍ؟», that is: what is the motive that made you say this word, is it fear?",
+    "«قال: لا والله يا رسول الله إلا رَجَاء أن أكون من أهْلِها».",
+    "He means what made me say this word;",
+    "is my longing to enter Paradise.",
+    "The Prophet said: «فإنَّك من أهلِها»; and this is of the glad tidings of Paradise that the Prophet, peace and blessings of Allah be upon him, gave his companions to urge them and to spend their utmost in deeds.",
+    "Then when Umayr ibn al-Humam, may Allah be pleased with him, heard what he heard of the glad tidings from the truthful one who is believed, who «ينطق عن الهوى» (does not speak from his own desire) [53:3], «أخرج تمرات من قَرَنه», that is what food is usually put in and the fighter carries, then «جعل يأكل», then he found life too long, may Allah be pleased with him, and said: «لئِن أنا حَيِيت حتَّى آكُل تَمَرَاتي هذه إنَّها لحياة طويلة», «فَرَمَى بما كان معه من التَّمر، ثم» he advanced, fought and was killed, may Allah be pleased with him."
+   ],
+   "backTranslation": "Anas, may Allah be pleased with him, relates that the Prophet, peace and blessings of Allah be upon him, went out with his companions from Madinah to meet the caravan of Abu Sufyan which he brought from Syria heading for Makkah; they did not go out to fight, but Allah brought them together with their enemy without appointment; therefore many of the Companions stayed behind from this battle, and the Prophet, peace and blessings of Allah be upon him, did not blame any of them. Then the Prophet, peace and blessings of Allah be upon him, set off, and they camped at Badr before the disbelievers of Quraysh camped there; the Prophet, peace and blessings of Allah be upon him, took his position in it; then the disbelievers of Quraysh came, and he said, peace and blessings of Allah be upon him: «لا يَقْدمَنَّ أحد منكُم إلى شيء حتَّى أكُون أنا دُونَه». The meaning: the Prophet, peace and blessings of Allah be upon him, forbids them to advance to anything until he, blessings and peace be upon him, is nearer to it than they are; so that nothing of the interests they do not know is missed. Then he said, peace and blessings of Allah be upon him: «قُوُموا إلى جَنَّةٍ عَرْضُهَا السَّماوات والأرض», that is: hasten and do not delay in giving your souls for the sake of Allah, for the outcome of that is «جَنَّة عرضُها السماوات والأرض» (a Paradise whose breadth is like the heavens and the earth) [3:133]; and this is of encouraging them and urging them to fight the disbelievers. «قال: يقول عُمَيْرُ بن الحُمَامِ الأنصاري رضي الله عنه : يا رسول الله، جَنَّة عَرْضُهَا السَّماواتُ والأرض»? The Prophet said: «نعم»; Umayr said: «بَخٍ بَخٍ»? The meaning of that is magnifying the matter and exalting it. Then the Messenger of Allah, peace and blessings of Allah be upon him, said: «ما يَحْمِلُكَ على قولك بَخٍ بَخٍ؟», that is: what is the motive that made you say this word, is it fear? «قال: لا والله يا رسول الله إلا رَجَاء أن أكون من أهْلِها». He means what made me say this word; is my longing to enter Paradise. The Prophet said: «فإنَّك من أهلِها»; and this is of the glad tidings of Paradise that the Prophet, peace and blessings of Allah be upon him, gave his companions to urge them and to spend their utmost in deeds. Then when Umayr ibn al-Humam, may Allah be pleased with him, heard what he heard of the glad tidings from the truthful one who is believed, who «ينطق عن الهوى» (does not speak from his own desire) [53:3], «أخرج تمرات من قَرَنه», that is what food is usually put in and the fighter carries, then «جعل يأكل», then he found life too long, may Allah be pleased with him, and said: «لئِن أنا حَيِيت حتَّى آكُل تَمَرَاتي هذه إنَّها لحياة طويلة», «فَرَمَى بما كان معه من التَّمر، ثم» he advanced, fought and was killed, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا يَقْدمَنَّ أحد منكُم إلى شيء حتَّى أكُون أنا دُونَه",
+    "قُوُموا إلى جَنَّةٍ عَرْضُهَا السَّماوات والأرض",
+    "قال: يقول عُمَيْرُ بن الحُمَامِ الأنصاري رضي الله عنه : يا رسول الله، جَنَّة عَرْضُهَا السَّماواتُ والأرض",
+    "نعم",
+    "بَخٍ بَخٍ",
+    "ما يَحْمِلُكَ على قولك بَخٍ بَخٍ؟",
+    "قال: لا والله يا رسول الله إلا رَجَاء أن أكون من أهْلِها",
+    "فإنَّك من أهلِها",
+    "أخرج تمرات من قَرَنه",
+    "جعل يأكل",
+    "لئِن أنا حَيِيت حتَّى آكُل تَمَرَاتي هذه إنَّها لحياة طويلة",
+    "فَرَمَى بما كان معه من التَّمر، ثم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "ينطق عن الهوى",
+     "sura": 53,
+     "aya": 3,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "hausa_gummi",
+     "text": "bã ya yin magana daga son zuciyarsa"
+    },
+    {
+     "ar": "جَنَّة عرضُها السماوات والأرض",
+     "sura": 3,
+     "aya": 133,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "hausa_gummi",
+     "text": "wata Aljanna wadda fãɗinta (dai dai da) sammai da ƙasa ne"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "بَخٍ بَخٍ",
+     "why": "speech"
+    },
+    {
+     "ar": "أخرج تمرات من قَرَنه",
+     "why": "sentence"
+    },
+    {
+     "ar": "جعل يأكل",
+     "why": "sentence"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (sentence 3), given as «tsira da aminci su tabbata agare shi», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3915:benefits",
+   "hadith": "3915",
+   "field": "benefits",
+   "ar": [
+    "الترغيب في الجهاد واستثارة همم المقاتلين بذكر أوصاف الجنة.",
+    "ما يفعله الإيمان في عَزَائم المؤمنين من حُبِّ التضحية، والإقدام على الشهادة، واستعجال الموت حُبَّا في الأجر والثواب.",
+    "ينبغي على قائد جيش المسلمين السبق إلى المراكز الحيوية ليحرم العدو من استغلالها والإفادة منها، ولذلك سبق المسلمون بقيادة رسول الله -صلى الله عليه وسلم- إلى ماء بَدْر، فحرموا المشركين من عنصر هام في المعركة.",
+    "الأمير أو القائد يكون أمام الجيش لتحريضهم على القتال.",
+    "حرص الصحابة على الخير و التسابق إليه.",
+    "جواز الدخول في صفوف الكفار والتعرض للشهادة.",
+    "امتثال الصحابة لأمر النبي -صلى الله عليه وسلم-.",
+    "أن المبَشَّرين بالجنة غير محصورين في عشرة فقط."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3915",
+   "sentences": [
+    "Kwaɗaitarwa a kan jihadi da motsa himmar mayaƙa ta hanyar ambaton siffofin Aljanna.",
+    "Abin da imani yake yi a cikin ƙudurin muminai na son sadaukarwa, da gaggawar neman shahada, da gaggauta mutuwa saboda son lada da sakamako.",
+    "Ya kamata ga shugaban rundunar Musulmai ya riga zuwa wurare masu muhimmanci domin ya hana maƙiya amfani da su da cin moriyarsu; saboda haka Musulmai ƙarƙashin jagorancin Manzon Allah tsira da amincin Allah su tabbata agare shi suka riga zuwa ruwan Badar, suka hana mushrikai wani muhimmin abu a yaƙin.",
+    "Shugaba ko jagora yana kasancewa a gaban runduna domin ya zuga su a kan yaƙi.",
+    "Kwaɗayin Sahabbai ga alheri da rige-rige zuwa gare shi.",
+    "Halaccin shiga sahun kafirai da fuskantar shahada.",
+    "Biyayyar Sahabbai ga umarnin Annabi tsira da amincin Allah su tabbata agare shi.",
+    "Waɗanda aka yi wa albishir da Aljanna ba a taƙaita su ga goma kaɗai ba."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Kwaɗaitarwa a kan jihadi da motsa himmar mayaƙa ta hanyar ambaton siffofin Aljanna.",
+    "Abin da imani yake yi a cikin ƙudurin muminai na son sadaukarwa, da gaggawar neman shahada, da gaggauta mutuwa saboda son lada da sakamako.",
+    "Ya kamata ga shugaban rundunar Musulmai ya riga zuwa wurare masu muhimmanci domin ya hana maƙiya amfani da su da cin moriyarsu; saboda haka Musulmai ƙarƙashin jagorancin Manzon Allah tsira da amincin Allah su tabbata agare shi suka riga zuwa ruwan Badar, suka hana mushrikai wani muhimmin abu a yaƙin.",
+    "Shugaba ko jagora yana kasancewa a gaban runduna domin ya zuga su a kan yaƙi.",
+    "Kwaɗayin Sahabbai ga alheri da rige-rige zuwa gare shi.",
+    "Halaccin shiga sahun kafirai da fuskantar shahada.",
+    "Biyayyar Sahabbai ga umarnin Annabi tsira da amincin Allah su tabbata agare shi.",
+    "Waɗanda aka yi wa albishir da Aljanna ba a taƙaita su ga goma kaɗai ba."
+   ],
+   "backSentences": [
+    "Encouraging jihad and stirring the resolve of the fighters by mentioning the descriptions of Paradise.",
+    "What faith does in the resolve of the believers: love of sacrifice, hastening to martyrdom, and hastening death out of love of the reward and recompense.",
+    "The commander of the Muslim army should go first to the vital positions so as to deny the enemy their use and benefit; therefore the Muslims under the leadership of the Messenger of Allah, peace and blessings of Allah be upon him, went first to the water of Badr and denied the polytheists an important element in the battle.",
+    "The leader or commander is in front of the army to urge them to fight.",
+    "The Companions' eagerness for good and racing to it.",
+    "The permissibility of entering the ranks of the disbelievers and exposing oneself to martyrdom.",
+    "The Companions' obedience to the command of the Prophet, peace and blessings of Allah be upon him.",
+    "Those given the glad tidings of Paradise are not confined to ten only."
+   ],
+   "backTranslation": "Encouraging jihad and stirring the resolve of the fighters by mentioning the descriptions of Paradise. What faith does in the resolve of the believers: love of sacrifice, hastening to martyrdom, and hastening death out of love of the reward and recompense. The commander of the Muslim army should go first to the vital positions so as to deny the enemy their use and benefit; therefore the Muslims under the leadership of the Messenger of Allah, peace and blessings of Allah be upon him, went first to the water of Badr and denied the polytheists an important element in the battle. The leader or commander is in front of the army to urge them to fight. The Companions' eagerness for good and racing to it. The permissibility of entering the ranks of the disbelievers and exposing oneself to martyrdom. The Companions' obedience to the command of the Prophet, peace and blessings of Allah be upon him. Those given the glad tidings of Paradise are not confined to ten only.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.iman",
+    "s.jannah",
+    "s.mumin",
+    "s.muslim",
+    "s.nabi",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
@@ -6926,6 +7741,14 @@
   {
    "id": "3853:sharh",
    "reason": "Sentence 2 quotes in round brackets, after «لقوله صلى الله عليه وسلم», «إياكم والكذب، فإن الكذب يهدي إلى الفجور …» (رواه مسلم), a hadith that stands in no HadeethEnc Arabic text in our data other than this explanation; the checker printed no note on it (the round-bracket blind spot noted in hadith-opus4): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: the row is left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3880:sharh",
+   "reason": "Sentence 3 quotes, in round brackets after «وفي الحديث» and ending «رواه مسلم», «إن الله لا ينظر إلى صوركم، ولا إلى أموالكم، ولكن إنما ينظر إلى قلوبكم وإلى أعمالكم», a hadith of Muslim that stands in no HadeethEnc Arabic text in our data (the checker printed no note on it: the round-bracket blind spot); sentence 4 also carries, unquoted, «لو أقسم على الله لأبره» of HadeethEnc 65855. A hadith with no number here; translating it would translate a hadith (CLAUDE.md §1): decision 37, the row is left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3885:sharh",
+   "reason": "Sentences 2-5 bring other narrations in quotation marks: al-Bukhari in al-Adab al-Mufrad «كان رحيما، فكان لا يأتيه أحد إلا وعَدَه وأَنَجَزَ له إن كان عنده», al-Bukhari's «من يَضُمُّ أو يُضِيفُ هذا», and the story of the burdah told in the narration's own words (the checker asks to declare the first two or leave the row); the first two stand in no HadeethEnc Arabic text in our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }

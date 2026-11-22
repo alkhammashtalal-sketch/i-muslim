@@ -10651,6 +10651,653 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3598:sharh",
+   "hadith": "3598",
+   "field": "sharh",
+   "ar": "عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول: (اللهم لك أسلمت) أي: انقيادا ظاهرا لا لغيرك، (وبك آمنت) أي: تصديقا باطنا، (وعليك توكلت) أي: أسلمت جميع أموري لتدبرها، فإني لا أملك نفعها ولا ضرها، (وإليك أنبت) أي: رجعت من المعصية إلى الطاعة أو من الغفلة إلى الذكر، (وبك) بإعانتك (خاصمت) أي: حاربت أعداءك، (اللهم إني أعوذ بعزتك) أي: بغلبتك فإن العزة لله جميعا. (لا إله إلا أنت) لا معبود بحق سواك ولا سؤال إلا منك ولا استعاذة إلا بك. \n(أن تضلني) أي: أعوذ من أن تضلني بعد إذ هديتني ووفقتني للانقياد الظاهر والباطن في حكمك وقضائك وللإنابة إلى جنابك والمخاصمة مع أعدائك والالتجاء في كل حال إلى عزتك ونصرتك، (أنت الحي الذي لا يموت والجن والإنس يموتون).",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3598",
+   "sentences": [
+    "«عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول»: «اللهم لك أسلمت» یعنې: یوازې تا ته ښکاره غاړه ایښودل، نه بل چا ته؛ «وبك آمنت» یعنې: په زړه کې تصدیق؛ «وعليك توكلت» یعنې: خپل ټول کارونه مې تا ته وسپارل چې ته یې تدبیر وکړې، ځکه زه د هغو د ګټې او زیان واک نه لرم؛ «وإليك أنبت» یعنې: له ګناه نه فرمانبردارۍ ته، یا له غفلت نه ذکر ته راوګرځېدم؛ «وبك» ستا په مرسته «خاصمت» یعنې: ستا له دښمنانو سره مې جګړه وکړه؛ «اللهم إني أعوذ بعزتك» (HadeethEnc 3056, https://hadeethenc.com/ar/browse/hadith/3056) یعنې: ستا په غلبه، ځکه «فإن العزة لله جميعا» (عزت خو ټول الله سره دى) [4:139].",
+    "«لا إله إلا أنت»: له تا پرته په حقه هېڅ معبود نشته، له تا پرته له بل چا غوښتنه نشته، او له تا پرته په بل چا پناه نه غوښتل کېږي.",
+    "«أن تضلني» یعنې: پناه غواړم له دې چې ما ګمراه کړې، وروسته له دې چې دې لارښوونه راته وکړه او توفیق دې راکړ چې ستا په حکم او پرېکړه کې ښکاره او پټه غاړه کېږدم، تا ته رجوع وکړم، ستا له دښمنانو سره مقابله وکړم او په هر حال کې ستا عزت او مرستې ته پناه یوسم؛ «أنت الحي الذي لا يموت والجن والإنس يموتون»."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "«عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول»: «اللهم لك أسلمت» یعنې: یوازې تا ته ښکاره غاړه ایښودل، نه بل چا ته؛ «وبك آمنت» یعنې: په زړه کې تصدیق؛ «وعليك توكلت» یعنې: خپل ټول کارونه مې تا ته وسپارل چې ته یې تدبیر وکړې، ځکه زه د هغو د ګټې او زیان واک نه لرم؛ «وإليك أنبت» یعنې: له ګناه نه فرمانبردارۍ ته، یا له غفلت نه ذکر ته راوګرځېدم؛ «وبك» ستا په مرسته «خاصمت» یعنې: ستا له دښمنانو سره مې جګړه وکړه؛ «اللهم إني أعوذ بعزتك» (HadeethEnc 3056, https://hadeethenc.com/ar/browse/hadith/3056) یعنې: ستا په غلبه، ځکه «فإن العزة لله جميعا» (عزت خو ټول الله سره دى) [4:139]. «لا إله إلا أنت»: له تا پرته په حقه هېڅ معبود نشته، له تا پرته له بل چا غوښتنه نشته، او له تا پرته په بل چا پناه نه غوښتل کېږي.\n\n«أن تضلني» یعنې: پناه غواړم له دې چې ما ګمراه کړې، وروسته له دې چې دې لارښوونه راته وکړه او توفیق دې راکړ چې ستا په حکم او پرېکړه کې ښکاره او پټه غاړه کېږدم، تا ته رجوع وکړم، ستا له دښمنانو سره مقابله وکړم او په هر حال کې ستا عزت او مرستې ته پناه یوسم؛ «أنت الحي الذي لا يموت والجن والإنس يموتون».",
+   "backSentences": [
+    "«عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول»: «اللهم لك أسلمت», that is: outward submission to You alone, not to anyone else; «وبك آمنت», that is: confirmation in the heart; «وعليك توكلت», that is: I have handed all my affairs to You for You to manage them, for I have no power over their benefit or harm; «وإليك أنبت», that is: I have returned from sin to obedience, or from heedlessness to remembrance; «وبك», by Your help, «خاصمت», that is: I have fought Your enemies; «اللهم إني أعوذ بعزتك» (HadeethEnc 3056, https://hadeethenc.com/ar/browse/hadith/3056), that is: by Your dominance, because «فإن العزة لله جميعا» (all might is with Allah) [4:139].",
+    "«لا إله إلا أنت»: there is no deity in truth but You, no asking of anyone but You, and no refuge sought in anyone but You.",
+    "«أن تضلني», that is: I seek refuge from Your leading me astray, after You guided me and enabled me to submit outwardly and inwardly to Your ruling and decision, to return to You, to face Your enemies, and in every state to take refuge in Your might and help; «أنت الحي الذي لا يموت والجن والإنس يموتون»."
+   ],
+   "backTranslation": "«عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول»: «اللهم لك أسلمت», that is: outward submission to You alone, not to anyone else; «وبك آمنت», that is: confirmation in the heart; «وعليك توكلت», that is: I have handed all my affairs to You for You to manage them, for I have no power over their benefit or harm; «وإليك أنبت», that is: I have returned from sin to obedience, or from heedlessness to remembrance; «وبك», by Your help, «خاصمت», that is: I have fought Your enemies; «اللهم إني أعوذ بعزتك» (HadeethEnc 3056, https://hadeethenc.com/ar/browse/hadith/3056), that is: by Your dominance, because «فإن العزة لله جميعا» (all might is with Allah) [4:139]. «لا إله إلا أنت»: there is no deity in truth but You, no asking of anyone but You, and no refuge sought in anyone but You. «أن تضلني», that is: I seek refuge from Your leading me astray, after You guided me and enabled me to submit outwardly and inwardly to Your ruling and decision, to return to You, to face Your enemies, and in every state to take refuge in Your might and help; «أنت الحي الذي لا يموت والجن والإنس يموتون».",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [
+    "اللهم لك أسلمت",
+    "وبك آمنت",
+    "وعليك توكلت",
+    "وإليك أنبت",
+    "وبك",
+    "خاصمت",
+    "عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول",
+    "لا إله إلا أنت",
+    "أن تضلني",
+    "أنت الحي الذي لا يموت والجن والإنس يموتون"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "فإن العزة لله جميعا",
+     "sura": 4,
+     "aya": 139,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "pashto_rwwad",
+     "text": "عزت خو ټول الله سره دى"
+    }
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "source": "HadeethEnc",
+     "hadith": "3056",
+     "ar": "اللهم إني أعوذ بعزتك",
+     "url": "https://hadeethenc.com/ar/browse/hadith/3056"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3598:benefits",
+   "hadith": "3598",
+   "field": "benefits",
+   "ar": [
+    "وجوب التوكل على الله -تعالى- وحده وطلب الحفظ منه؛ لأنه متصف بصفات الكمال، فهو وحده الذي يعتمد عليه، والخلق كلهم عاجزون ومنتهون إلى الموت، فهم ليسوا أهلاً للاعتماد عليهم.",
+    "كل ما سوى الله هالك، فلا يعتمد عليهم.",
+    "التأسي بالنبي -صلى الله عليه وسلم- بهذه الكلمات الجامعة لمعاني الخير، التي تعبر عن صدق الإيمان وغاية اليقين.",
+    "كمال الرجوع إلى الله تعالى والركون إليه في الأحوال كلها، والاعتصام بحبله، والتوكل عليه.",
+    "الالتجاء إلى الله والاعتصام به، فمن اعتزَّ بغير الله ذلّ، ومن اهتدى بغير هدايته ضلّ، ومن اعتصم بالله -تعالى- وتوكَّل عليه عظُم وجلّ.",
+    "إظهار النبي -صلى الله عليه وسلم- افتقاره لربه .",
+    "فناء كل المخلوقات إلا ما شاء الله -تعالى-.",
+    "الإشارة إلى الفرق بين الإسلام والإيمان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3598",
+   "sentences": [
+    "یوازې پر الله تعالی توکل کول او له هغه نه د ساتنې غوښتل واجب دي؛",
+    "ځکه چې هغه د کمال په صفتونو ستایل شوی، نو یوازې هغه دی چې تکیه پرې کېږي، او ټول مخلوقات عاجز دي او پای یې مرګ دی، نو د دې وړ نه دي چې تکیه پرې وشي.",
+    "له الله پرته هر څه فنا کېدونکي دي، نو تکیه پرې نه کېږي.",
+    "په دې جامع کلماتو کې چې د خیر معناوې رانغاړي او د ایمان رښتینولي او د یقین وروستۍ کچه څرګندوي، د نبي صلی الله علیه وسلم پیروي کول.",
+    "په ټولو حالاتو کې الله تعالی ته بشپړ ورګرځېدل او پر هغه ډډه لګول، د هغه رسۍ ټینګه نیول او پر هغه توکل کول.",
+    "الله ته پناه وړل او هغه ټینګ نیول؛ څوک چې له الله پرته په بل چا عزت غواړي سپک شي، څوک چې د هغه له لارښوونې پرته په بله لارښوونه لاره ومومي ګمراه شي، او څوک چې الله تعالی ټینګ ونیسي او پر هغه توکل وکړي لوی او عزتمن شي.",
+    "د نبي صلی الله علیه وسلم خپل رب ته د خپلې اړتیا څرګندول.",
+    "د ټولو مخلوقاتو فنا کېدل، پرته له هغه چې الله تعالی یې وغواړي.",
+    "د اسلام او ایمان ترمنځ توپیر ته اشاره."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "یوازې پر الله تعالی توکل کول او له هغه نه د ساتنې غوښتل واجب دي؛ ځکه چې هغه د کمال په صفتونو ستایل شوی، نو یوازې هغه دی چې تکیه پرې کېږي، او ټول مخلوقات عاجز دي او پای یې مرګ دی، نو د دې وړ نه دي چې تکیه پرې وشي.",
+    "له الله پرته هر څه فنا کېدونکي دي، نو تکیه پرې نه کېږي.",
+    "په دې جامع کلماتو کې چې د خیر معناوې رانغاړي او د ایمان رښتینولي او د یقین وروستۍ کچه څرګندوي، د نبي صلی الله علیه وسلم پیروي کول.",
+    "په ټولو حالاتو کې الله تعالی ته بشپړ ورګرځېدل او پر هغه ډډه لګول، د هغه رسۍ ټینګه نیول او پر هغه توکل کول.",
+    "الله ته پناه وړل او هغه ټینګ نیول؛ څوک چې له الله پرته په بل چا عزت غواړي سپک شي، څوک چې د هغه له لارښوونې پرته په بله لارښوونه لاره ومومي ګمراه شي، او څوک چې الله تعالی ټینګ ونیسي او پر هغه توکل وکړي لوی او عزتمن شي.",
+    "د نبي صلی الله علیه وسلم خپل رب ته د خپلې اړتیا څرګندول.",
+    "د ټولو مخلوقاتو فنا کېدل، پرته له هغه چې الله تعالی یې وغواړي.",
+    "د اسلام او ایمان ترمنځ توپیر ته اشاره."
+   ],
+   "backSentences": [
+    "The obligation of relying on Allah the Exalted alone and seeking protection from Him;",
+    "because He is praised with the attributes of perfection, so He alone is the One relied upon, and all creatures are powerless and their end is death, so they are not fit to be relied upon.",
+    "Everything besides Allah perishes, so it is not relied upon.",
+    "Following the Prophet, peace and blessings of Allah be upon him, in these comprehensive words that gather the meanings of good and express the truthfulness of faith and the utmost degree of certainty.",
+    "Returning wholly to Allah the Exalted in all states and leaning on Him, holding fast to His rope and relying on Him.",
+    "Taking refuge in Allah and holding fast to Him; whoever seeks honour in other than Allah is abased, whoever seeks guidance in other than His guidance goes astray, and whoever holds fast to Allah the Exalted and relies on Him becomes great and honoured.",
+    "The Prophet, peace and blessings of Allah be upon him, showing his need before his Lord.",
+    "The perishing of all creatures, except what Allah the Exalted wills.",
+    "Pointing to the difference between Islam and faith."
+   ],
+   "backTranslation": "The obligation of relying on Allah the Exalted alone and seeking protection from Him; because He is praised with the attributes of perfection, so He alone is the One relied upon, and all creatures are powerless and their end is death, so they are not fit to be relied upon. Everything besides Allah perishes, so it is not relied upon. Following the Prophet, peace and blessings of Allah be upon him, in these comprehensive words that gather the meanings of good and express the truthfulness of faith and the utmost degree of certainty. Returning wholly to Allah the Exalted in all states and leaning on Him, holding fast to His rope and relying on Him. Taking refuge in Allah and holding fast to Him; whoever seeks honour in other than Allah is abased, whoever seeks guidance in other than His guidance goes astray, and whoever holds fast to Allah the Exalted and relies on Him becomes great and honoured. The Prophet, peace and blessings of Allah be upon him, showing his need before his Lord. The perishing of all creatures, except what Allah the Exalted wills. Pointing to the difference between Islam and faith.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.islam",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3601:sharh",
+   "hadith": "3601",
+   "field": "sharh",
+   "ar": "في هذا الحديث أن النبي صلى الله عليه وسلم يخبر أبيًّا رضي الله عنه بأن الله تعالى أمره أن يقرأ عليه سورة البينة، فتعجب أُبي رضي الله عنه كيف يكون هذا؟! لأن الأصل أن يقرأ المفضول على الفاضل لا الفاضل على المفضول، فلما تحقق أُبي من النبي صلى الله عليه وسلم، وتأكد منه بأن الله ذكر اسمه بكى رضي الله عنه عند ذلك فرحًا وسرورًا بتسمية الله تعالى إياه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3601",
+   "sentences": [
+    "په دې حدیث کې دا دي چې نبي صلی الله علیه وسلم ابي رضی الله عنه ته خبر ورکوي چې الله تعالی هغه ته امر کړی چې پر ده باندې سورة البینه ولولي، نو ابي رضی الله عنه حیران شو چې دا به څنګه وي؛",
+    "ځکه اصل دا دی چې ټیټ په غوره باندې لولي، نه غوره په ټیټ باندې، نو کله چې ابي له نبي صلی الله علیه وسلم نه ډاډ ترلاسه کړ او ورته جوته شوه چې الله د هغه نوم اخیستی، نو رضی الله عنه هغه مهال د الله تعالی له خوا د خپل نوم اخیستو په خوښۍ او سرور وژړل."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "په دې حدیث کې دا دي چې نبي صلی الله علیه وسلم ابي رضی الله عنه ته خبر ورکوي چې الله تعالی هغه ته امر کړی چې پر ده باندې سورة البینه ولولي، نو ابي رضی الله عنه حیران شو چې دا به څنګه وي؛ ځکه اصل دا دی چې ټیټ په غوره باندې لولي، نه غوره په ټیټ باندې، نو کله چې ابي له نبي صلی الله علیه وسلم نه ډاډ ترلاسه کړ او ورته جوته شوه چې الله د هغه نوم اخیستی، نو رضی الله عنه هغه مهال د الله تعالی له خوا د خپل نوم اخیستو په خوښۍ او سرور وژړل.",
+   "backSentences": [
+    "In this hadith the Prophet, peace and blessings of Allah be upon him, tells Ubayy, may Allah be pleased with him, that Allah the Exalted commanded him to recite Surat al-Bayyinah to him; so Ubayy, may Allah be pleased with him, was amazed how this could be;",
+    "because the rule is that the lesser recites to the more excellent, not the more excellent to the lesser; so when Ubayy was assured by the Prophet, peace and blessings of Allah be upon him, and it became clear to him that Allah had taken his name, he, may Allah be pleased with him, wept at that moment out of joy and happiness at Allah the Exalted naming him."
+   ],
+   "backTranslation": "In this hadith the Prophet, peace and blessings of Allah be upon him, tells Ubayy, may Allah be pleased with him, that Allah the Exalted commanded him to recite Surat al-Bayyinah to him; so Ubayy, may Allah be pleased with him, was amazed how this could be; because the rule is that the lesser recites to the more excellent, not the more excellent to the lesser; so when Ubayy was assured by the Prophet, peace and blessings of Allah be upon him, and it became clear to him that Allah had taken his name, he, may Allah be pleased with him, wept at that moment out of joy and happiness at Allah the Exalted naming him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3601:benefits",
+   "hadith": "3601",
+   "field": "benefits",
+   "ar": [
+    "جواز البكاء فرحا وسرورا عند حصول النعمة وخشية من التقصير في شكر المنعم سبحانه.",
+    "فضيلة أُبي بن كعب -رضي الله عنه- ومكانته في حفظ القرآن وقراءته.",
+    "استحباب عرض القرآن على الآخرين وأنه سنة.",
+    "فيه إشارة إلى أن أبي بن كعب رضي الله عنه أقرأ الصحابة فإذا قرأ عليه النبي -صلى الله عليه وسلم- مع عظيم منزلته كان غيره بطريق التبع له.",
+    "امتثال النبي -صلى الله عليه وسلم- لأمر ربه -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3601",
+   "sentences": [
+    "د نعمت د ترلاسه کېدو پر مهال له خوښۍ او سرور نه ژړا جائز ده، او د نعمت ورکوونکي سبحانه په شکر کې د کمښت له وېرې هم.",
+    "د ابي بن کعب رضی الله عنه فضیلت او د قرآن په حفظ او لوست کې د هغه مقام.",
+    "پر نورو باندې د قرآن وړاندې کول مستحب دي او دا سنت دی.",
+    "په دې کې اشاره ده چې ابي بن کعب رضی الله عنه د صحابه وو تر ټولو ښه قاري و، نو کله چې نبي صلی الله علیه وسلم سره له خپل لوی مقام نه پر هغه ولوستل، نور خو په لومړي سر کې د هغه تابع دي.",
+    "د خپل رب تعالی امر ته د نبي صلی الله علیه وسلم غاړه ایښودل."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "د نعمت د ترلاسه کېدو پر مهال له خوښۍ او سرور نه ژړا جائز ده، او د نعمت ورکوونکي سبحانه په شکر کې د کمښت له وېرې هم.",
+    "د ابي بن کعب رضی الله عنه فضیلت او د قرآن په حفظ او لوست کې د هغه مقام.",
+    "پر نورو باندې د قرآن وړاندې کول مستحب دي او دا سنت دی.",
+    "په دې کې اشاره ده چې ابي بن کعب رضی الله عنه د صحابه وو تر ټولو ښه قاري و، نو کله چې نبي صلی الله علیه وسلم سره له خپل لوی مقام نه پر هغه ولوستل، نور خو په لومړي سر کې د هغه تابع دي.",
+    "د خپل رب تعالی امر ته د نبي صلی الله علیه وسلم غاړه ایښودل."
+   ],
+   "backSentences": [
+    "Weeping out of joy and happiness when a blessing is received is permissible, and also out of fear of falling short in thanking the Giver of blessings, Glorified is He.",
+    "The merit of Ubayy ibn Ka'b, may Allah be pleased with him, and his standing in memorising and reciting the Qur'an.",
+    "Presenting the Qur'an to others is recommended, and it is a Sunnah.",
+    "In it is an indication that Ubayy ibn Ka'b, may Allah be pleased with him, was the best reciter of the Companions; so when the Prophet, peace and blessings of Allah be upon him, with his great standing recited to him, the others are all the more his followers.",
+    "The Prophet, peace and blessings of Allah be upon him, submitting to the command of his Lord, the Exalted."
+   ],
+   "backTranslation": "Weeping out of joy and happiness when a blessing is received is permissible, and also out of fear of falling short in thanking the Giver of blessings, Glorified is He. The merit of Ubayy ibn Ka'b, may Allah be pleased with him, and his standing in memorising and reciting the Qur'an. Presenting the Qur'an to others is recommended, and it is a Sunnah. In it is an indication that Ubayy ibn Ka'b, may Allah be pleased with him, was the best reciter of the Companions; so when the Prophet, peace and blessings of Allah be upon him, with his great standing recited to him, the others are all the more his followers. The Prophet, peace and blessings of Allah be upon him, submitting to the command of his Lord, the Exalted.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3607:sharh",
+   "hadith": "3607",
+   "field": "sharh",
+   "ar": "إذا قام العبد بما وجب عليه لسيده من خدمته وطاعته بالمعروف وبذل النصيحة له وقام بحق الله تعالى من أداء ما افترضه الله عليه واجتنب ما نهاه عنه، كان له الأجر مرتين يوم القيامة؛ لأنه مُكَلَّف بأمرين:\nالأول: حق السيد، فإذا قام بحق سيده كان له أجر.\nوالثاني: أجر طاعة ربِّه، فإذا أطاع العبد ربَّه كان له أجر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3607",
+   "sentences": [
+    "که غلام د خپل بادار هغه حق ادا کړي چې پر ده واجب دی، له خدمت او په نېکۍ کې له اطاعت نه، او د هغه خیر وغواړي، او د الله تعالی حق هم ادا کړي، په دې چې څه یې الله پرې فرض کړي ادا یې کړي او له څه نه یې چې منع کړی ځان وساتي، نو د قیامت په ورځ به ده ته دوه ځله ثواب وي؛",
+    "ځکه چې هغه په دوو کارونو مکلف دی:",
+    "لومړی: د بادار حق؛ که د خپل بادار حق ادا کړي، ثواب لري.",
+    "دویم: د خپل رب د اطاعت ثواب؛ که غلام د خپل رب اطاعت وکړي، ثواب لري."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "که غلام د خپل بادار هغه حق ادا کړي چې پر ده واجب دی، له خدمت او په نېکۍ کې له اطاعت نه، او د هغه خیر وغواړي، او د الله تعالی حق هم ادا کړي، په دې چې څه یې الله پرې فرض کړي ادا یې کړي او له څه نه یې چې منع کړی ځان وساتي، نو د قیامت په ورځ به ده ته دوه ځله ثواب وي؛ ځکه چې هغه په دوو کارونو مکلف دی:\n\nلومړی: د بادار حق؛ که د خپل بادار حق ادا کړي، ثواب لري.\n\nدویم: د خپل رب د اطاعت ثواب؛ که غلام د خپل رب اطاعت وکړي، ثواب لري.",
+   "backSentences": [
+    "If the slave fulfils the service due from him to his master and obedience in what is good, gives him sincere counsel, and fulfils the right of Allah the Exalted by doing what Allah made obligatory on him and avoiding what He forbade, he has the reward twice on the Day of Resurrection;",
+    "because he is charged with two matters:",
+    "The first: the master's right; if he fulfils his master's right he has a reward.",
+    "The second: the reward of obeying his Lord; if the slave obeys his Lord he has a reward."
+   ],
+   "backTranslation": "If the slave fulfils the service due from him to his master and obedience in what is good, gives him sincere counsel, and fulfils the right of Allah the Exalted by doing what Allah made obligatory on him and avoiding what He forbade, he has the reward twice on the Day of Resurrection; because he is charged with two matters: The first: the master's right; if he fulfils his master's right he has a reward. The second: the reward of obeying his Lord; if the slave obeys his Lord he has a reward.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.qiyamah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3624:sharh",
+   "hadith": "3624",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم في هذا الحديث عن فضل المجاهدين في سبيله وأن الله تعالى قد أعَدَّ لهم في الجنة مائة درجة ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3624",
+   "sentences": [
+    "نبي صلی الله علیه وسلم په دې حدیث کې د هغو کسانو د فضیلت خبر ورکوي چې د هغه په لار کې جهاد کوي، او دا چې الله تعالی ورته «في الجنة مائة درجة» چمتو کړې دي: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي صلی الله علیه وسلم په دې حدیث کې د هغو کسانو د فضیلت خبر ورکوي چې د هغه په لار کې جهاد کوي، او دا چې الله تعالی ورته «في الجنة مائة درجة» چمتو کړې دي: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض».",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells in this hadith of the merit of those who strive in His path, and that Allah the Exalted has prepared for them «في الجنة مائة درجة»: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells in this hadith of the merit of those who strive in His path, and that Allah the Exalted has prepared for them «في الجنة مائة درجة»: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "في الجنة مائة درجة",
+    "ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض"
+   ],
+   "keptMore": [
+    {
+     "ar": "في الجنة مائة درجة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3624:benefits",
+   "hadith": "3624",
+   "field": "benefits",
+   "ar": [
+    "عظيم ما أعد الله للمجاهدين من جزيل الثواب ورفيع المقامات في الجنة.",
+    "بيان لعظم الجنة، وما فيها من نعيم أعد للمجاهدين في سبيله.",
+    "بيان منازل الجنة وأنها درجات، كل امرئ يأخذ مكانه فيها على قدر عمله.",
+    "في الحديث إشارة إلى أن هذه الدرجة قد يحصل عليها غير المجاهد، وذلك إما بالنية أو بالأعمال الصالحة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3624",
+   "sentences": [
+    "د هغه څه لویوالی چې الله مجاهدینو ته چمتو کړي، له ډېر ثواب او په جنت کې له لوړو مقامونو نه.",
+    "د جنت د لویوالي بیان، او د هغو نعمتونو چې په هغه کې د هغه په لار کې مجاهدینو ته چمتو شوي.",
+    "د جنت د منزلونو بیان او دا چې هغه درجې دي، هر سړی پکې د خپل عمل په اندازه خپل ځای نیسي.",
+    "په حدیث کې اشاره ده چې دا درجه کېدای شي له مجاهد پرته بل څوک هم ترلاسه کړي، یا په نیت یا په نېکو عملونو."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "د هغه څه لویوالی چې الله مجاهدینو ته چمتو کړي، له ډېر ثواب او په جنت کې له لوړو مقامونو نه.",
+    "د جنت د لویوالي بیان، او د هغو نعمتونو چې په هغه کې د هغه په لار کې مجاهدینو ته چمتو شوي.",
+    "د جنت د منزلونو بیان او دا چې هغه درجې دي، هر سړی پکې د خپل عمل په اندازه خپل ځای نیسي.",
+    "په حدیث کې اشاره ده چې دا درجه کېدای شي له مجاهد پرته بل څوک هم ترلاسه کړي، یا په نیت یا په نېکو عملونو."
+   ],
+   "backSentences": [
+    "The greatness of the abundant reward and lofty stations in Paradise that Allah has prepared for those who strive.",
+    "An explanation of the greatness of Paradise, and of the bliss in it prepared for those who strive in His path.",
+    "An explanation of the stations of Paradise, that they are degrees, and each person takes his place in it according to his deeds.",
+    "In the hadith is an indication that this degree may be attained by one who does not fight, either by intention or by righteous deeds."
+   ],
+   "backTranslation": "The greatness of the abundant reward and lofty stations in Paradise that Allah has prepared for those who strive. An explanation of the greatness of Paradise, and of the bliss in it prepared for those who strive in His path. An explanation of the stations of Paradise, that they are degrees, and each person takes his place in it according to his deeds. In the hadith is an indication that this degree may be attained by one who does not fight, either by intention or by righteous deeds.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.jannah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3625:sharh",
+   "hadith": "3625",
+   "field": "sharh",
+   "ar": "في كل ليلة ساعة يُستجاب فيها الدعاء، فلا يصادفها عبد مسلم لا يدعو فيها بمحرم إلا استجاب الله دعاءه، وهي ثلث الليل الآخر، كما في النصوص الصحيحة الأخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3625",
+   "sentences": [
+    "په هره شپه کې یو ساعت دی چې په هغه کې دعا قبلېږي، هېڅ مسلمان بنده چې په هغه کې د حرام شي دعا نه کوي ورسره برابر نشي مګر دا چې الله یې دعا قبوله کړي، او هغه د شپې وروستۍ دریمه برخه ده، لکه څنګه چې په نورو صحیحو نصوصو کې راغلي."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "په هره شپه کې یو ساعت دی چې په هغه کې دعا قبلېږي، هېڅ مسلمان بنده چې په هغه کې د حرام شي دعا نه کوي ورسره برابر نشي مګر دا چې الله یې دعا قبوله کړي، او هغه د شپې وروستۍ دریمه برخه ده، لکه څنګه چې په نورو صحیحو نصوصو کې راغلي.",
+   "backSentences": [
+    "Every night there is an hour in which supplication is answered; no Muslim servant who does not supplicate in it for something forbidden meets it without Allah answering his supplication; it is the last third of the night, as in the other sound texts."
+   ],
+   "backTranslation": "Every night there is an hour in which supplication is answered; no Muslim servant who does not supplicate in it for something forbidden meets it without Allah answering his supplication; it is the last third of the night, as in the other sound texts.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3625:benefits",
+   "hadith": "3625",
+   "field": "benefits",
+   "ar": [
+    "الحث على القيام في الليل، أي ساعة من ساعاته.",
+    "إثبات ساعة الإجابة في كل ليلة، وذلك في الثلث الأخير منها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3625",
+   "sentences": [
+    "د شپې په هر ساعت کې د لمانځه لپاره د درېدو هڅونه.",
+    "په هره شپه کې د قبولیت د ساعت ثابتول، او هغه د شپې په وروستۍ دریمه برخه کې دی."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "د شپې په هر ساعت کې د لمانځه لپاره د درېدو هڅونه.",
+    "په هره شپه کې د قبولیت د ساعت ثابتول، او هغه د شپې په وروستۍ دریمه برخه کې دی."
+   ],
+   "backSentences": [
+    "Urging to stand in prayer at night, at any of its hours.",
+    "Affirming the hour of answering in every night, which is in its last third."
+   ],
+   "backTranslation": "Urging to stand in prayer at night, at any of its hours. Affirming the hour of answering in every night, which is in its last third.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3633:sharh",
+   "hadith": "3633",
+   "field": "sharh",
+   "ar": "إن من أشدِّ الكذبِ على الله تعالى : أن يَنْسبَ الرجل نفسه إلى غير أبيه الحقيقي أو يَنْسِبَه أحدٌ إلى غير أبيه فيُقِرَّه على ذلك. فهذا من أشدِّ أنواع الكذب، وإن من أعظم الكذب وأشده عند الله تعالى كذلك أن يدعي المرء أنه رأى في المنام شيئًا ولم يره أصلًا، وإن من أعظم الكذب وأشده عند الله تعالى أيضًا أن ينسب للنبي صلى الله عليه وسلم قولًا أو فعلًا أو تقريرًا ولم يوجد منه صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3633",
+   "sentences": [
+    "پر الله تعالی باندې تر ټولو سخت دروغ دا دي چې سړی ځان له خپل رښتیني پلار پرته بل چا ته منسوب کړي، یا یو څوک یې له پلار پرته بل چا ته منسوب کړي او هغه پرې ومني.",
+    "دا د دروغو تر ټولو سخت ډول دی؛ همداراز د الله تعالی په وړاندې تر ټولو لوی او سخت دروغ دا دي چې سړی ادعا وکړي چې په خوب کې یې یو شی لیدلی او هغه یې هېڅ نه وي لیدلی؛ او د الله تعالی په وړاندې تر ټولو لوی او سخت دروغ دا هم دي چې نبي صلی الله علیه وسلم ته داسې خبره، کار یا تایید منسوب کړي چې له هغه صلی الله علیه وسلم نه نه وي شوی."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "پر الله تعالی باندې تر ټولو سخت دروغ دا دي چې سړی ځان له خپل رښتیني پلار پرته بل چا ته منسوب کړي، یا یو څوک یې له پلار پرته بل چا ته منسوب کړي او هغه پرې ومني. دا د دروغو تر ټولو سخت ډول دی؛ همداراز د الله تعالی په وړاندې تر ټولو لوی او سخت دروغ دا دي چې سړی ادعا وکړي چې په خوب کې یې یو شی لیدلی او هغه یې هېڅ نه وي لیدلی؛ او د الله تعالی په وړاندې تر ټولو لوی او سخت دروغ دا هم دي چې نبي صلی الله علیه وسلم ته داسې خبره، کار یا تایید منسوب کړي چې له هغه صلی الله علیه وسلم نه نه وي شوی.",
+   "backSentences": [
+    "Among the gravest lying against Allah the Exalted: that a man ascribes himself to other than his real father, or someone ascribes him to other than his father and he accepts it.",
+    "This is among the gravest kinds of lying; likewise, among the greatest and gravest lying before Allah the Exalted is that a person claims he saw something in a dream when he did not see it at all; and among the greatest and gravest lying before Allah the Exalted also is that he ascribes to the Prophet, peace and blessings of Allah be upon him, a saying, a deed or an approval that did not come from him, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "Among the gravest lying against Allah the Exalted: that a man ascribes himself to other than his real father, or someone ascribes him to other than his father and he accepts it. This is among the gravest kinds of lying; likewise, among the greatest and gravest lying before Allah the Exalted is that a person claims he saw something in a dream when he did not see it at all; and among the greatest and gravest lying before Allah the Exalted also is that he ascribes to the Prophet, peace and blessings of Allah be upon him, a saying, a deed or an approval that did not come from him, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3633:benefits",
+   "hadith": "3633",
+   "field": "benefits",
+   "ar": [
+    "أن الانتساب إلى غير أبيه كبيرة؛لأن فيها تضييعًا للأنساب، وإدخال على الأسر ما ليس منه، ويترتب على ذلك محاذير شرعية كثيرة.",
+    "الكذب في الرؤيا كبيرة؛ لأنه كذِبٌ على الله -تعالى-.",
+    "الكذب على رسول الله -صلى الله عليه وسلم- كبيرة من كبائر الذنوب.",
+    "حرص الإسلام على تربية أتباعه على الصدق في كل الأحوال في النوم واليقظة، ومع الله -تعالى- ومع رسوله -صلى الله عليه وسلم- ومع النفس؛ فالصدق منجاة وطمأنينة وسكينة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3633",
+   "sentences": [
+    "له خپل پلار پرته بل چا ته ځان منسوبول کبیره ګناه ده؛ ځکه په دې کې د نسبونو ضایع کول او کورنیو ته د هغه څه ننوتل دي چې له هغوی نه نه دي، او له دې نه ډېر شرعي ممنوعات راولاړېږي.",
+    "په خوب کې دروغ ویل کبیره ګناه ده؛",
+    "ځکه چې دا پر الله تعالی دروغ دي.",
+    "پر رسول الله صلی الله علیه وسلم دروغ ویل له لویو ګناهونو څخه یوه ده.",
+    "د اسلام هڅه چې خپل پیروان په ټولو حالاتو کې پر رښتیا وروزي، په خوب او ویښه کې، له الله تعالی سره، له هغه له رسول صلی الله علیه وسلم سره او له ځان سره؛",
+    "ځکه رښتیا ژغورنه، ډاډ او سکون دی."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": [
+    "له خپل پلار پرته بل چا ته ځان منسوبول کبیره ګناه ده؛ ځکه په دې کې د نسبونو ضایع کول او کورنیو ته د هغه څه ننوتل دي چې له هغوی نه نه دي، او له دې نه ډېر شرعي ممنوعات راولاړېږي.",
+    "په خوب کې دروغ ویل کبیره ګناه ده؛ ځکه چې دا پر الله تعالی دروغ دي.",
+    "پر رسول الله صلی الله علیه وسلم دروغ ویل له لویو ګناهونو څخه یوه ده.",
+    "د اسلام هڅه چې خپل پیروان په ټولو حالاتو کې پر رښتیا وروزي، په خوب او ویښه کې، له الله تعالی سره، له هغه له رسول صلی الله علیه وسلم سره او له ځان سره؛ ځکه رښتیا ژغورنه، ډاډ او سکون دی."
+   ],
+   "backSentences": [
+    "Ascribing oneself to other than one's father is a major sin, because in it is the loss of lineages and bringing into families what is not of them, and many prohibitions of the Shari'ah follow from that.",
+    "Lying about a dream is a major sin;",
+    "because it is lying against Allah the Exalted.",
+    "Lying against the Messenger of Allah, peace and blessings of Allah be upon him, is one of the major sins.",
+    "Islam's care to raise its followers on truthfulness in all states, in sleep and waking, with Allah the Exalted, with His Messenger, peace and blessings of Allah be upon him, and with oneself;",
+    "for truthfulness is salvation, reassurance and tranquillity."
+   ],
+   "backTranslation": "Ascribing oneself to other than one's father is a major sin, because in it is the loss of lineages and bringing into families what is not of them, and many prohibitions of the Shari'ah follow from that. Lying about a dream is a major sin; because it is lying against Allah the Exalted. Lying against the Messenger of Allah, peace and blessings of Allah be upon him, is one of the major sins. Islam's care to raise its followers on truthfulness in all states, in sleep and waking, with Allah the Exalted, with His Messenger, peace and blessings of Allah be upon him, and with oneself; for truthfulness is salvation, reassurance and tranquillity.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3645:sharh",
+   "hadith": "3645",
+   "field": "sharh",
+   "ar": "أهل الصفة هم أصحاب النبي صلى الله عليه وسلم من المهاجرين الفقراء الذين تركوا ديارهم وأموالهم في مكة وهاجروا منها إلى المدينة بعد أن كانت أحب البلاد إليهم.\nوكان أهل الصفة أكثر من سبعين رجلاً، والصفة سقيفة مظللة كانت موجودة في آخر مسجد النبي صلى الله عليه وسلم ينام تحتها هؤلاء الفقراء من المهاجرين.\nأما ثيابهم التي كانوا يرتدونها في الصيف وفي الشتاء فيخبرنا عنها أبو هريرة رضي الله عنه وقد كان أحد أصحاب الصفة فيقول: (ما منهم رجل عليه رداء إما إزار وإما كساء)، إذ إنه من أجل أن يلبس أحدهم رداء لا بد أن يلبس تحته إزارا فالرداء يقال عنه اليوم البدلة وكانت تسمى أيضا حُلة، وأبو هريرة يذكر أن أحدهم ما كان يلقى هذا الشيء، بل هو ثوب واحد يستر به نفسه من أعلى إلى أسفل يشبه ما يسمى اليوم الملاية القصيرة.\nقال أبو هريرة: (قد ربطوا في أعناقهم) أي: يربطها أحدهم في رقبته كما يربط الصبي ثوبه في رقبته؛ لأنه لا يكفيه الثوب الذي عليه أن يفصله ويلبسه، وإنما طرفه في رقبته رضي الله عنهم. \nثم قال أبو هريرة: (فمنها ما يبلغ نصف الساقين) أي: أن الطول لهذا الثوب من المنكب إلى نصف الساقين، فلا يصل إلى الكعبين.\nثم قال: (ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته) أي: أنه في أثناء الصلاة يلمه على نفسه حتى لا ترى عورته وهو راكع أو ساجد رضي الله تبارك وتعالى عنهم أجمعين.\nوهذا هو حال كثير من الصحابة رضي الله عنهم، فقد عاشوا على الفقر والحاجة ولم يركنوا إلى الدنيا وزينتها، حتى لما فتحت عليهم الدنيا لم ينشغلوا بها ، وظلوا على قناعتهم وزهدهم، حتى توفاهم الله تعالى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3645",
+   "sentences": [
+    "د صُفې خلک د نبي صلی الله علیه وسلم هغه ملګري دي چې له بې وزلو مهاجرینو څخه وو، چې خپل کورونه او مالونه یې په مکه کې پرېښودل او له هغې نه یې مدینې ته هجرت وکړ، وروسته له دې چې هغه ورته تر ټولو ګرانه سیمه وه.",
+    "د صُفې خلک له اویا سړیو زیات وو، او صُفه یوه سیوري لرونکې چتره وه چې د نبي صلی الله علیه وسلم د جومات په پای کې وه، او دا بې وزلي مهاجرین به یې لاندې ویده کېدل.",
+    "خو د هغوی جامې چې په اوړي او ژمي کې یې اغوستې، ابو هریره رضی الله عنه چې پخپله د صُفې له خلکو و، موږ ته یې خبر راکوي او وايي: «ما منهم رجل عليه رداء إما إزار وإما كساء»، ځکه چې د یو تن لپاره چې پورتنی څادر (رداء) واغوندي اړینه ده چې لاندې یې لنګ (ازار) واغوندي؛ نن ورځ رداء ته دریشي ویل کېږي، او هغه وخت یې حُله هم بلله، او ابو هریره یادوي چې یو هم دا شی نه موندل، بلکې یوازې یو ټوکر و چې له پورته تر ښکته به یې پرې ځان پټاوه، هغه ته ورته چې نن ورځ ورته لنډ څادر وايي.",
+    "ابو هریره وویل: «قد ربطوا في أعناقهم» یعنې: یو تن به یې په خپله غاړه کې داسې تړله لکه ماشوم چې خپله جامه په غاړه کې تړي؛",
+    "ځکه چې هغه ټوکر چې پر ده دی دومره نه دی چې پرې یې کړي او ویې اغوندي، بلکې یوازې یې یو سر د هغه په غاړه کې دی، رضی الله عنهم.",
+    "بیا ابو هریره وویل: «فمنها ما يبلغ نصف الساقين» یعنې: د دې ټوکر اوږدوالی له اوږې تر نیمو پنډیو پورې دی او تر ګیټو نه رسېږي.",
+    "بیا یې وویل: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته» یعنې: د لمانځه پر مهال به یې پر ځان راټولاوه چې کله په رکوع یا سجده کې وي عورت یې ونه لیدل شي، الله تبارک وتعالی دې له ټولو نه راضي وي.",
+    "دا د ډېرو صحابه وو حال و، رضی الله عنهم، په فقر او اړتیا کې یې ژوند وکړ او دنیا او د هغې ښکلا ته یې ډډه ونه لګوله، حتی کله چې دنیا ورته پرانیستل شوه په هغې بوخت نه شول، او پر خپل قناعت او زهد ودرېدل تر هغه چې الله تعالی وفات کړل."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "text": "د صُفې خلک د نبي صلی الله علیه وسلم هغه ملګري دي چې له بې وزلو مهاجرینو څخه وو، چې خپل کورونه او مالونه یې په مکه کې پرېښودل او له هغې نه یې مدینې ته هجرت وکړ، وروسته له دې چې هغه ورته تر ټولو ګرانه سیمه وه.\n\nد صُفې خلک له اویا سړیو زیات وو، او صُفه یوه سیوري لرونکې چتره وه چې د نبي صلی الله علیه وسلم د جومات په پای کې وه، او دا بې وزلي مهاجرین به یې لاندې ویده کېدل.\n\nخو د هغوی جامې چې په اوړي او ژمي کې یې اغوستې، ابو هریره رضی الله عنه چې پخپله د صُفې له خلکو و، موږ ته یې خبر راکوي او وايي: «ما منهم رجل عليه رداء إما إزار وإما كساء»، ځکه چې د یو تن لپاره چې پورتنی څادر (رداء) واغوندي اړینه ده چې لاندې یې لنګ (ازار) واغوندي؛ نن ورځ رداء ته دریشي ویل کېږي، او هغه وخت یې حُله هم بلله، او ابو هریره یادوي چې یو هم دا شی نه موندل، بلکې یوازې یو ټوکر و چې له پورته تر ښکته به یې پرې ځان پټاوه، هغه ته ورته چې نن ورځ ورته لنډ څادر وايي.\n\nابو هریره وویل: «قد ربطوا في أعناقهم» یعنې: یو تن به یې په خپله غاړه کې داسې تړله لکه ماشوم چې خپله جامه په غاړه کې تړي؛ ځکه چې هغه ټوکر چې پر ده دی دومره نه دی چې پرې یې کړي او ویې اغوندي، بلکې یوازې یې یو سر د هغه په غاړه کې دی، رضی الله عنهم.\n\nبیا ابو هریره وویل: «فمنها ما يبلغ نصف الساقين» یعنې: د دې ټوکر اوږدوالی له اوږې تر نیمو پنډیو پورې دی او تر ګیټو نه رسېږي.\n\nبیا یې وویل: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته» یعنې: د لمانځه پر مهال به یې پر ځان راټولاوه چې کله په رکوع یا سجده کې وي عورت یې ونه لیدل شي، الله تبارک وتعالی دې له ټولو نه راضي وي.\n\nدا د ډېرو صحابه وو حال و، رضی الله عنهم، په فقر او اړتیا کې یې ژوند وکړ او دنیا او د هغې ښکلا ته یې ډډه ونه لګوله، حتی کله چې دنیا ورته پرانیستل شوه په هغې بوخت نه شول، او پر خپل قناعت او زهد ودرېدل تر هغه چې الله تعالی وفات کړل.",
+   "backSentences": [
+    "The people of the Suffah are companions of the Prophet, peace and blessings of Allah be upon him, from the poor Emigrants who left their homes and wealth in Makkah and emigrated from it to Madinah, after it had been the dearest of lands to them.",
+    "The people of the Suffah were more than seventy men; the Suffah was a shaded roofed place at the back of the mosque of the Prophet, peace and blessings of Allah be upon him, under which these poor Emigrants slept.",
+    "As for the clothes they wore in summer and winter, Abu Hurayrah, may Allah be pleased with him, who was one of the people of the Suffah, tells us of them, saying: «ما منهم رجل عليه رداء إما إزار وإما كساء»; for one of them to wear an upper garment (rida') he must wear a lower garment (izar) beneath it; the rida' is today called a suit, and it was also called a hullah; Abu Hurayrah mentions that none of them could find this; rather it was a single garment with which he covered himself from top to bottom, resembling what is today called a short sheet.",
+    "Abu Hurayrah said: «قد ربطوا في أعناقهم», that is: one of them ties it at his neck as a child ties his garment at his neck;",
+    "because the garment on him is not enough for him to cut and wear; only its end is at his neck, may Allah be pleased with them.",
+    "Then Abu Hurayrah said: «فمنها ما يبلغ نصف الساقين», that is: the length of this garment is from the shoulder to the middle of the shins, and it does not reach the ankles.",
+    "Then he said: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», that is: during the prayer he gathers it around himself so that his private parts are not seen while he bows or prostrates, may Allah, Blessed and Exalted, be pleased with them all.",
+    "This was the state of many of the Companions, may Allah be pleased with them: they lived in poverty and need and did not incline to this world and its adornment; even when this world was opened to them they were not occupied with it, and they remained in their contentment and abstinence until Allah the Exalted took them."
+   ],
+   "backTranslation": "The people of the Suffah are companions of the Prophet, peace and blessings of Allah be upon him, from the poor Emigrants who left their homes and wealth in Makkah and emigrated from it to Madinah, after it had been the dearest of lands to them. The people of the Suffah were more than seventy men; the Suffah was a shaded roofed place at the back of the mosque of the Prophet, peace and blessings of Allah be upon him, under which these poor Emigrants slept. As for the clothes they wore in summer and winter, Abu Hurayrah, may Allah be pleased with him, who was one of the people of the Suffah, tells us of them, saying: «ما منهم رجل عليه رداء إما إزار وإما كساء»; for one of them to wear an upper garment (rida') he must wear a lower garment (izar) beneath it; the rida' is today called a suit, and it was also called a hullah; Abu Hurayrah mentions that none of them could find this; rather it was a single garment with which he covered himself from top to bottom, resembling what is today called a short sheet. Abu Hurayrah said: «قد ربطوا في أعناقهم», that is: one of them ties it at his neck as a child ties his garment at his neck; because the garment on him is not enough for him to cut and wear; only its end is at his neck, may Allah be pleased with them. Then Abu Hurayrah said: «فمنها ما يبلغ نصف الساقين», that is: the length of this garment is from the shoulder to the middle of the shins, and it does not reach the ankles. Then he said: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», that is: during the prayer he gathers it around himself so that his private parts are not seen while he bows or prostrates, may Allah, Blessed and Exalted, be pleased with them all. This was the state of many of the Companions, may Allah be pleased with them: they lived in poverty and need and did not incline to this world and its adornment; even when this world was opened to them they were not occupied with it, and they remained in their contentment and abstinence until Allah the Exalted took them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.salah",
+    "s.saw",
+    "s.taala",
+    "s.tabaraka"
+   ],
+   "keptArabic": [
+    "ما منهم رجل عليه رداء إما إزار وإما كساء",
+    "قد ربطوا في أعناقهم",
+    "فمنها ما يبلغ نصف الساقين",
+    "ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3645:benefits",
+   "hadith": "3645",
+   "field": "benefits",
+   "ar": [
+    "جواز لبس الثوب الواحد.",
+    "جواز المبيت في المسجد.",
+    "زهد أهل الصفة وانقطاعهم للعلم والجهاد في سبيل الله.",
+    "فيه دليل على أنه ليس من شرط صحة الصلاة ستر العاتقين.",
+    "حرص المؤمن على ستر عورته.",
+    "فضيلة الصحابة رضي الله عنهم، وصبرهم على الفقر، وضيق الحال، والاجتزاء من اللباس على ما يستر العورة، وقد أثابهم الله على ذلك فاستخلفهم في الأرض، ومكن لهم دينهم وبدلهم من بعد فقرهم غنى، ومن بعد خوفهم أمنا مع ما أعد الله لهم في الآخرة من الثواب في الجنة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3645",
+   "sentences": [
+    "د یوه ټوکر اغوستل جائز دي.",
+    "په جومات کې شپه تېرول جائز دي.",
+    "د صُفې د خلکو زهد او د علم او د الله په لار کې جهاد ته ځان ځانګړی کول.",
+    "په دې کې دلیل دی چې د اوږو پټول د لمانځه د صحت شرط نه دی.",
+    "د مؤمن هڅه چې خپل عورت پټ کړي.",
+    "د صحابه وو فضیلت، رضی الله عنهم، پر فقر او د حال پر تنګۍ د هغوی صبر، او پر هغه جامه بسنه چې عورت پټوي؛ او الله ورته پر دې ثواب ورکړ، په ځمکه کې یې خلیفه ګان کړل، دین یې ورته ټینګ کړ، له فقر وروسته یې ورته شتمني ورکړه، او «من بعد خوفهم أمنا» (له وېرې وروسته به يې حالت په امن بدل كړي) [24:55]، سره له هغه څه چې الله ورته په آخرت کې په جنت کې له ثواب نه چمتو کړي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "د یوه ټوکر اغوستل جائز دي.",
+    "په جومات کې شپه تېرول جائز دي.",
+    "د صُفې د خلکو زهد او د علم او د الله په لار کې جهاد ته ځان ځانګړی کول.",
+    "په دې کې دلیل دی چې د اوږو پټول د لمانځه د صحت شرط نه دی.",
+    "د مؤمن هڅه چې خپل عورت پټ کړي.",
+    "د صحابه وو فضیلت، رضی الله عنهم، پر فقر او د حال پر تنګۍ د هغوی صبر، او پر هغه جامه بسنه چې عورت پټوي؛ او الله ورته پر دې ثواب ورکړ، په ځمکه کې یې خلیفه ګان کړل، دین یې ورته ټینګ کړ، له فقر وروسته یې ورته شتمني ورکړه، او «من بعد خوفهم أمنا» (له وېرې وروسته به يې حالت په امن بدل كړي) [24:55]، سره له هغه څه چې الله ورته په آخرت کې په جنت کې له ثواب نه چمتو کړي."
+   ],
+   "backSentences": [
+    "The permissibility of wearing a single garment.",
+    "The permissibility of spending the night in the mosque.",
+    "The abstinence of the people of the Suffah and their devoting themselves to knowledge and to jihad in the path of Allah.",
+    "In it is a proof that covering the shoulders is not a condition of the validity of the prayer.",
+    "The believer's care to cover his private parts.",
+    "The merit of the Companions, may Allah be pleased with them, their patience with poverty and straitened circumstances, and their being content with clothing that covers the private parts; Allah rewarded them for that: He made them successors in the land, established their religion for them, replaced their poverty with wealth, and «من بعد خوفهم أمنا» (after fear He will change their state into security) [24:55], besides the reward Allah has prepared for them in the Hereafter in Paradise."
+   ],
+   "backTranslation": "The permissibility of wearing a single garment. The permissibility of spending the night in the mosque. The abstinence of the people of the Suffah and their devoting themselves to knowledge and to jihad in the path of Allah. In it is a proof that covering the shoulders is not a condition of the validity of the prayer. The believer's care to cover his private parts. The merit of the Companions, may Allah be pleased with them, their patience with poverty and straitened circumstances, and their being content with clothing that covers the private parts; Allah rewarded them for that: He made them successors in the land, established their religion for them, replaced their poverty with wealth, and «من بعد خوفهم أمنا» (after fear He will change their state into security) [24:55], besides the reward Allah has prepared for them in the Hereafter in Paradise.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.akhirah",
+    "s.allah",
+    "s.jannah",
+    "s.masjid",
+    "s.mumin",
+    "s.ra",
+    "s.sahabah",
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "من بعد خوفهم أمنا",
+     "sura": 24,
+     "aya": 55,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "pashto_rwwad",
+     "text": "له وېرې وروسته به يې حالت په امن بدل كړي"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -11181,6 +11828,10 @@
   {
    "id": "3597:sharh",
    "reason": "Sentence 5 brings two other narrations in quotation marks, «ألا بَلِّغوا عنَّا قوْمَنا أنا قد لقِيْنَا ربَّنا فَرَضِي عنَّا وأرضَانا» and, from al-Bukhari, «أنهم قد لقوا ربهم، فرَضِى عنهم وأرضاهم», which stand word for word in no HadeethEnc Arabic text in our data: reports with no number here; decision 37: left out. As ha left it out in hadith-opus3. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3607:benefits",
+   "reason": "Benefit 2 (sentence 3) gives, unquoted, «لأن العبد رَاعٍ في مال سيده، وهو مسؤول عن رعيته», the words of the hadith «كلكم راع… والعبد راع في مال سيده وهو مسؤول عن رعيته» (al-Bukhari and Muslim), which stands in no HadeethEnc Arabic text in our data (the checker does not flag it: unquoted and under its run threshold); translating it would translate a hadith with no number here (CLAUDE.md §1): decision 37, the row is left out (as ta and yo in this branch). Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }

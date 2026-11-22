@@ -13619,6 +13619,981 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3594:sharh",
+   "hadith": "3594",
+   "field": "sharh",
+   "ar": "حكى نبيُّنا صلى الله عليه وسلم عن نبيٍّ من الأنبياء: أن قومه ضربوه؛ فجعل يمسح الدم عن وجهه، وهو يدعو لهم بالمغفرة، وهذا غاية ما يكون من الصبر والحلم، ولم يقتصر على الدعاء لهم بل واعتذر عنهم من باب الإشفاق عليهم؛ لجهلهم بحقائق الأمور.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3594",
+   "sentences": [
+    "Anabi wa ki ikẹ ati ọla Ọlọhun maa ba a sọ itan Anabi kan ninu awọn Anabi: pe awọn eniyan rẹ lu u;",
+    "nitori naa Anabi naa bẹrẹ si «يمسح الدم عن وجهه», ti o si n ṣe adua aforijin fun wọn; eyi si ni opin suuru ati ifarada; ko si duro lori adua fun wọn nikan, bi ko ṣe pe o tun ṣe awawi fun wọn nitori aanu ti o ni si wọn;",
+    "nitori aimọ ti wọn ko mọ ododo awọn ọrọ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi wa ki ikẹ ati ọla Ọlọhun maa ba a sọ itan Anabi kan ninu awọn Anabi: pe awọn eniyan rẹ lu u; nitori naa Anabi naa bẹrẹ si «يمسح الدم عن وجهه», ti o si n ṣe adua aforijin fun wọn; eyi si ni opin suuru ati ifarada; ko si duro lori adua fun wọn nikan, bi ko ṣe pe o tun ṣe awawi fun wọn nitori aanu ti o ni si wọn; nitori aimọ ti wọn ko mọ ododo awọn ọrọ.",
+   "backSentences": [
+    "Our Prophet, peace and blessings of Allah be upon him, told the story of one of the prophets: that his people struck him;",
+    "so that prophet began «يمسح الدم عن وجهه» while supplicating for forgiveness for them; and this is the utmost of patience and forbearance; and he did not stop at supplicating for them but also excused them, out of the compassion he had for them;",
+    "because of their ignorance, not knowing the realities of matters."
+   ],
+   "backTranslation": "Our Prophet, peace and blessings of Allah be upon him, told the story of one of the prophets: that his people struck him; so that prophet began «يمسح الدم عن وجهه» while supplicating for forgiveness for them; and this is the utmost of patience and forbearance; and he did not stop at supplicating for them but also excused them, out of the compassion he had for them; because of their ignorance, not knowing the realities of matters.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "يمسح الدم عن وجهه"
+   ],
+   "keptMore": [
+    {
+     "ar": "يمسح الدم عن وجهه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3594:benefits",
+   "hadith": "3594",
+   "field": "benefits",
+   "ar": [
+    "أن المحُدِّث أو المُخبِر يُخبر بما يؤيد ضبطه للخبَر والحديث \"كأني أنظر..\".",
+    "التأسي بأخلاق النبي -صلى الله عليه وسلم- في تحمل الأذى؛ فقد شج وجهه وسال دمه يوم أحد، ولم يزد على أن قال: \"اللهم اغفر لقومي؛ فإنهم لا يعلمون\".",
+    "صبر الأنبياء، وتحملهم الأذى في سبيل تبليغ دعوتهم للناس.",
+    "من أخلاق الأنبياء: مقابلة الجهل بالغفران والمسامحة.",
+    "فضل الصبر على الأذى.",
+    "عدم معاملة الجاهلين بمثل أعمالهم، ولا بالدعاء عليهم، بل بطلب الهداية لهم والحرص عليهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3594",
+   "sentences": [
+    "Ẹni ti o n sọ hadith tabi ti o n jabọ iroyin maa n sọ ohun ti o fi idi rẹ mulẹ pe o mọ iroyin ati hadith naa daradara: «كأني أنظر».",
+    "Titẹle iwa Anabi ki ikẹ ati ọla Ọlọhun maa ba a nibi ifarada inira;",
+    "nitori pe wọn ṣe e ni ọgbẹ ni oju, ẹjẹ rẹ si ṣan ni ọjọ Uhud, Anabi ko si ṣe ju ki o sọ pe: «اللهم اغفر لقومي»",
+    "«فإنهم لا يعلمون».",
+    "Suuru awọn Anabi ati ifarada wọn fun inira nitori jijẹ ipe wọn fun awọn eniyan.",
+    "Ninu iwa awọn Anabi ni: kikoju aimọkan pẹlu aforijin ati amojukuro.",
+    "Ọla suuru lori inira.",
+    "Ki a ma ṣe ṣe si awọn alaimọkan bi iṣe wọn, tabi ki a ṣe adua aburu le wọn lori, bi ko ṣe ki a beere imọna fun wọn ki a si kun fun ifẹ rere si wọn."
+   ],
+   "breaks": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Ẹni ti o n sọ hadith tabi ti o n jabọ iroyin maa n sọ ohun ti o fi idi rẹ mulẹ pe o mọ iroyin ati hadith naa daradara: «كأني أنظر».",
+    "Titẹle iwa Anabi ki ikẹ ati ọla Ọlọhun maa ba a nibi ifarada inira; nitori pe wọn ṣe e ni ọgbẹ ni oju, ẹjẹ rẹ si ṣan ni ọjọ Uhud, Anabi ko si ṣe ju ki o sọ pe: «اللهم اغفر لقومي» «فإنهم لا يعلمون».",
+    "Suuru awọn Anabi ati ifarada wọn fun inira nitori jijẹ ipe wọn fun awọn eniyan.",
+    "Ninu iwa awọn Anabi ni: kikoju aimọkan pẹlu aforijin ati amojukuro.",
+    "Ọla suuru lori inira.",
+    "Ki a ma ṣe ṣe si awọn alaimọkan bi iṣe wọn, tabi ki a ṣe adua aburu le wọn lori, bi ko ṣe ki a beere imọna fun wọn ki a si kun fun ifẹ rere si wọn."
+   ],
+   "backSentences": [
+    "The one who narrates a hadith or reports news tells what confirms that he knows the report and the hadith well: «كأني أنظر».",
+    "Following the character of the Prophet, peace and blessings of Allah be upon him, in bearing harm;",
+    "for they wounded him in the face and his blood flowed on the day of Uhud, and the Prophet did no more than say: «اللهم اغفر لقومي»",
+    "«فإنهم لا يعلمون».",
+    "The patience of the prophets and their bearing harm for the sake of conveying their call to people.",
+    "Of the character of the prophets is: meeting ignorance with forgiveness and pardon.",
+    "The merit of patience with harm.",
+    "Not treating the ignorant like their deeds, nor supplicating evil against them, but asking guidance for them and being full of goodwill toward them."
+   ],
+   "backTranslation": "The one who narrates a hadith or reports news tells what confirms that he knows the report and the hadith well: «كأني أنظر». Following the character of the Prophet, peace and blessings of Allah be upon him, in bearing harm; for they wounded him in the face and his blood flowed on the day of Uhud, and the Prophet did no more than say: «اللهم اغفر لقومي» «فإنهم لا يعلمون». The patience of the prophets and their bearing harm for the sake of conveying their call to people. Of the character of the prophets is: meeting ignorance with forgiveness and pardon. The merit of patience with harm. Not treating the ignorant like their deeds, nor supplicating evil against them, but asking guidance for them and being full of goodwill toward them.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "كأني أنظر",
+    "اللهم اغفر لقومي",
+    "فإنهم لا يعلمون"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3596:sharh",
+   "hadith": "3596",
+   "field": "sharh",
+   "ar": "كان من دعاء النبي صلى الله عليه وسلم: «اللهم إني أسألك الهدى» الطريق المستقيم من معرفة الحق والعمل به، «والتقى»، امتثال الأوامر واجتناب النواهي، «والعفاف» الكفّ عمّا لا يحل ولا يجمل من قول أو فعل، «والغنى» عن الخلق، بحيث لا يفتقر إلى أحد سوى ربِّه عز وجل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3596",
+   "sentences": [
+    "Ninu adua Anabi ki ikẹ ati ọla Ọlọhun maa ba a ni: «اللهم إني أسألك الهدى», iyẹn ni oju ọna ti o tọ, ninu mimọ ododo ati ṣiṣe iṣẹ pẹlu rẹ; «والتقى», iyẹn ni titẹle awọn aṣẹ ati jijinna si awọn ohun ti a kọ; «والعفاف», iyẹn ni didẹkun kuro nibi ohun ti ko tọ ati ti ko dara ninu ọrọ tabi iṣe; «والغنى» kuro lọdọ awọn ẹda, ti ko fi ni bukaata si ẹnikẹni yatọ si Oluwa rẹ ti O gbọnngbọn."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ninu adua Anabi ki ikẹ ati ọla Ọlọhun maa ba a ni: «اللهم إني أسألك الهدى», iyẹn ni oju ọna ti o tọ, ninu mimọ ododo ati ṣiṣe iṣẹ pẹlu rẹ; «والتقى», iyẹn ni titẹle awọn aṣẹ ati jijinna si awọn ohun ti a kọ; «والعفاف», iyẹn ni didẹkun kuro nibi ohun ti ko tọ ati ti ko dara ninu ọrọ tabi iṣe; «والغنى» kuro lọdọ awọn ẹda, ti ko fi ni bukaata si ẹnikẹni yatọ si Oluwa rẹ ti O gbọnngbọn.",
+   "backSentences": [
+    "Of the supplication of the Prophet, peace and blessings of Allah be upon him, is: «اللهم إني أسألك الهدى», that is the straight path, in knowing the truth and acting upon it; «والتقى», that is obeying the commands and keeping away from the prohibitions; «والعفاف», that is holding back from what is not lawful and not seemly in word or deed; «والغنى» from the creatures, so that he is in need of no one besides his Lord, Mighty and Majestic."
+   ],
+   "backTranslation": "Of the supplication of the Prophet, peace and blessings of Allah be upon him, is: «اللهم إني أسألك الهدى», that is the straight path, in knowing the truth and acting upon it; «والتقى», that is obeying the commands and keeping away from the prohibitions; «والعفاف», that is holding back from what is not lawful and not seemly in word or deed; «والغنى» from the creatures, so that he is in need of no one besides his Lord, Mighty and Majestic.",
+   "glossaryTerms": [
+    "s.azza",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "اللهم إني أسألك الهدى",
+    "والتقى",
+    "والعفاف",
+    "والغنى"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3596:benefits",
+   "hadith": "3596",
+   "field": "benefits",
+   "ar": [
+    "شرف هذه الخصال: الهدى والتقى والعفاف والغنى، والحث على التخلق بها.",
+    "النبي صلى الله عليه وسلم لا يملك لنفسه نفعًا ولا ضرًّا، وأن الذي يملك ذلك هو الله تعالى.",
+    "الذي يملك النفع والضر والهداية للخلق هو الله وحده، لا ملك مُقرّب ولا نبي مرسل ولا غيرهما."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3596",
+   "sentences": [
+    "Iyi awọn iwa wọnyi: imọna, ibẹru Ọlọhun, iwa mimọ ati ọrọ ọkan, ati ṣiṣe koriya lati ni wọn.",
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a ko ni agbara anfaani tabi inira lori ara rẹ, Ẹni ti O ni agbara iyẹn ni Ọlọhun ti ọla Rẹ ga.",
+    "Ẹni ti O ni agbara anfaani, inira ati imọna fun awọn ẹda ni Ọlọhun nikan, kii ṣe Malaika kan ti a sunmọ, tabi Anabi kan ti a ran niṣẹ, tabi ẹlomiran yatọ si awọn mejeeji."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Iyi awọn iwa wọnyi: imọna, ibẹru Ọlọhun, iwa mimọ ati ọrọ ọkan, ati ṣiṣe koriya lati ni wọn.",
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a ko ni agbara anfaani tabi inira lori ara rẹ, Ẹni ti O ni agbara iyẹn ni Ọlọhun ti ọla Rẹ ga.",
+    "Ẹni ti O ni agbara anfaani, inira ati imọna fun awọn ẹda ni Ọlọhun nikan, kii ṣe Malaika kan ti a sunmọ, tabi Anabi kan ti a ran niṣẹ, tabi ẹlomiran yatọ si awọn mejeeji."
+   ],
+   "backSentences": [
+    "The nobility of these traits: guidance, fear of Allah, chastity and self-sufficiency, and urging to acquire them.",
+    "The Prophet, peace and blessings of Allah be upon him, has no power of benefit or harm over himself; the One who has power over that is Allah the Exalted.",
+    "The One who has power over benefit, harm and guidance for the creatures is Allah alone, not a near angel, nor a sent prophet, nor anyone besides these two."
+   ],
+   "backTranslation": "The nobility of these traits: guidance, fear of Allah, chastity and self-sufficiency, and urging to acquire them. The Prophet, peace and blessings of Allah be upon him, has no power of benefit or harm over himself; the One who has power over that is Allah the Exalted. The One who has power over benefit, harm and guidance for the creatures is Allah alone, not a near angel, nor a sent prophet, nor anyone besides these two.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3597:benefits",
+   "hadith": "3597",
+   "field": "benefits",
+   "ar": [
+    "إقبال الصحابة على قراءة القرآن وطلب العلم.",
+    "تمسك الصحابة بدينهم مع شدة فقرهم.",
+    "جواز وضع الطعام والشراب في المسجد.",
+    "جواز الأكل والشرب في المسجد إذا دعت الحاجة إلى ذلك وكان الطعام  يسيراً.",
+    "مشروعية الصدقة وفضيلة الاكتساب من الحلال لها.",
+    "بذل الجهد في العبادة لا يمنع من التكسب.",
+    "جواز عمل صُفَّة  في المسجد، وهو الموضع المظلَّل.",
+    "جواز المبيت في المسجد.",
+    "تواضع الصحابة وعدم تكلفهم -رضي الله عنهم-.",
+    "ينبغي على الإمام بعث العلماء لتعليم الناس.",
+    "أهل الكفر قوم غادرون ينبغي على المسلمين أخذ الحذر منهم.",
+    "فيه جواز الحلف برب الكعبة.",
+    "إثبات صفة السمع والرؤيا والرضا وغير ذلك لله -تبارك وتعالى-.",
+    "أهل الإسلام على يقين في حياتهم وبعد موتهم بما أخبر به النبي -صلى الله عليه وسلم- من الفوز والفلاح.",
+    "تكريم الله لهم بتسخير الوحي للإخبار عنهم.",
+    "فيه فضيلة ظاهرة للشهداء وثبوت الرضا منهم ولهم وهو موافق؛ لقوله -تعالى-: (رضي الله عنهم ورضوا عنه).",
+    "أن النبي -صلى الله عليه وسلم- لا يَعْلم الغَيْب ولو كان يعلم الغيب لعلم بمقتل أصحابه -رضي الله عنهم- بل ولعلم بمكر أولئك القوم.",
+    "إثبات الكرامات لأولياء الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3597",
+   "sentences": [
+    "Bi awọn Saabe ṣe dojukọ kika Kuraani ati wiwa imọ.",
+    "Bi awọn Saabe ṣe di ẹsin wọn mu ṣinṣin pẹlu bi osi wọn ti le to.",
+    "Ẹtọ ni lati gbe ounjẹ ati ohun mimu si inu mọsalasi.",
+    "Ẹtọ ni lati jẹ ati lati mu ninu mọsalasi ti bukaata ba pe fun un ti ounjẹ naa si kere.",
+    "Ofin saara ati ọla ṣiṣe iṣẹ ti o lẹtọ lati ri owo fun un.",
+    "Gbigbiyanju nibi ijọsin ko di eniyan lọwọ ṣiṣe iṣẹ oojọ.",
+    "Ẹtọ ni lati ṣe ibi iboji kan (suffah) sinu mọsalasi, oun ni aaye ti a ṣe iboji le lori.",
+    "Ẹtọ ni lati sun moju ninu mọsalasi.",
+    "Irẹlẹ awọn Saabe ati aini fifi ara ni inira wọn, ki Ọlọhun yọnu si wọn.",
+    "O yẹ ki olori ran awọn onimọ lati kọ awọn eniyan.",
+    "Awọn alaigbagbọ jẹ ijọ ẹlẹtan, o yẹ ki awọn Musulumi ṣọra fun wọn.",
+    "Ninu rẹ ni ẹtọ lati fi Oluwa Kaaba bura.",
+    "Fifi idi iroyin gbigbọ, riri, iyọnu ati awọn miran mulẹ fun Ọlọhun, ẹni ìbùkún ti ọla Rẹ ga.",
+    "Awọn ara Isilaamu ni amọdaju ni igbesi aye wọn ati lẹyin iku wọn nipa ohun ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a sọ ninu ere ati aṣeyọri.",
+    "Bi Ọlọhun ṣe pọn wọn le nipa lilo imisi lati fi jabọ nipa wọn.",
+    "Ninu rẹ ni ọla ti o han fun awọn ajẹriku, ati fifi idi iyọnu mulẹ lati ọdọ wọn ati fun wọn, eyi si ba a mu;",
+    "pẹlu ọrọ Ẹni ti ọla Rẹ ga: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "Pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a ko mọ ikọkọ; ti o ba jẹ pe o mọ ikọkọ ni, iba mọ nipa pipa awọn Saabe rẹ, ki Ọlọhun yọnu si wọn, ati pe iba tun mọ ete awọn eniyan wọnyẹn.",
+    "Fifi idi awọn ẹbun iyanu mulẹ fun awọn ọrẹ Ọlọhun ti ọla Rẹ ga."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18
+   ],
+   "text": [
+    "Bi awọn Saabe ṣe dojukọ kika Kuraani ati wiwa imọ.",
+    "Bi awọn Saabe ṣe di ẹsin wọn mu ṣinṣin pẹlu bi osi wọn ti le to.",
+    "Ẹtọ ni lati gbe ounjẹ ati ohun mimu si inu mọsalasi.",
+    "Ẹtọ ni lati jẹ ati lati mu ninu mọsalasi ti bukaata ba pe fun un ti ounjẹ naa si kere.",
+    "Ofin saara ati ọla ṣiṣe iṣẹ ti o lẹtọ lati ri owo fun un.",
+    "Gbigbiyanju nibi ijọsin ko di eniyan lọwọ ṣiṣe iṣẹ oojọ.",
+    "Ẹtọ ni lati ṣe ibi iboji kan (suffah) sinu mọsalasi, oun ni aaye ti a ṣe iboji le lori.",
+    "Ẹtọ ni lati sun moju ninu mọsalasi.",
+    "Irẹlẹ awọn Saabe ati aini fifi ara ni inira wọn, ki Ọlọhun yọnu si wọn.",
+    "O yẹ ki olori ran awọn onimọ lati kọ awọn eniyan.",
+    "Awọn alaigbagbọ jẹ ijọ ẹlẹtan, o yẹ ki awọn Musulumi ṣọra fun wọn.",
+    "Ninu rẹ ni ẹtọ lati fi Oluwa Kaaba bura.",
+    "Fifi idi iroyin gbigbọ, riri, iyọnu ati awọn miran mulẹ fun Ọlọhun, ẹni ìbùkún ti ọla Rẹ ga.",
+    "Awọn ara Isilaamu ni amọdaju ni igbesi aye wọn ati lẹyin iku wọn nipa ohun ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a sọ ninu ere ati aṣeyọri.",
+    "Bi Ọlọhun ṣe pọn wọn le nipa lilo imisi lati fi jabọ nipa wọn.",
+    "Ninu rẹ ni ọla ti o han fun awọn ajẹriku, ati fifi idi iyọnu mulẹ lati ọdọ wọn ati fun wọn, eyi si ba a mu; pẹlu ọrọ Ẹni ti ọla Rẹ ga: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "Pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a ko mọ ikọkọ; ti o ba jẹ pe o mọ ikọkọ ni, iba mọ nipa pipa awọn Saabe rẹ, ki Ọlọhun yọnu si wọn, ati pe iba tun mọ ete awọn eniyan wọnyẹn.",
+    "Fifi idi awọn ẹbun iyanu mulẹ fun awọn ọrẹ Ọlọhun ti ọla Rẹ ga."
+   ],
+   "backSentences": [
+    "How the Companions turned to reciting the Qur'an and seeking knowledge.",
+    "How the Companions held fast to their religion despite how severe their poverty was.",
+    "It is permissible to place food and drink in the mosque.",
+    "It is permissible to eat and drink in the mosque if need calls for it and the food is little.",
+    "The legitimacy of charity and the merit of lawful work to earn for it.",
+    "Striving in worship does not keep a person from working for a living.",
+    "It is permissible to make a shaded place (suffah) in the mosque, that is the spot over which shade is made.",
+    "It is permissible to spend the night in the mosque.",
+    "The humility of the Companions and their lack of affectation, may Allah be pleased with them.",
+    "The leader should send scholars to teach people.",
+    "The disbelievers are a treacherous people; the Muslims should beware of them.",
+    "In it is the permissibility of swearing by the Lord of the Ka'bah.",
+    "Affirming the attribute of hearing, seeing, pleasure and others for Allah, the Blessed, the Exalted.",
+    "The people of Islam have certainty in their life and after their death of what the Prophet, peace and blessings of Allah be upon him, told of reward and success.",
+    "How Allah honoured them by using revelation to tell about them.",
+    "In it is a manifest merit for the martyrs, and the affirmation of pleasure from them and for them, and this agrees;",
+    "with the saying of the Exalted One: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "That the Prophet, peace and blessings of Allah be upon him, does not know the unseen; had he known the unseen, he would have known of the killing of his Companions, may Allah be pleased with them, and would also have known the plot of those people.",
+    "Affirming wondrous gifts of honour for the friends of Allah the Exalted."
+   ],
+   "backTranslation": "How the Companions turned to reciting the Qur'an and seeking knowledge. How the Companions held fast to their religion despite how severe their poverty was. It is permissible to place food and drink in the mosque. It is permissible to eat and drink in the mosque if need calls for it and the food is little. The legitimacy of charity and the merit of lawful work to earn for it. Striving in worship does not keep a person from working for a living. It is permissible to make a shaded place (suffah) in the mosque, that is the spot over which shade is made. It is permissible to spend the night in the mosque. The humility of the Companions and their lack of affectation, may Allah be pleased with them. The leader should send scholars to teach people. The disbelievers are a treacherous people; the Muslims should beware of them. In it is the permissibility of swearing by the Lord of the Ka'bah. Affirming the attribute of hearing, seeing, pleasure and others for Allah, the Blessed, the Exalted. The people of Islam have certainty in their life and after their death of what the Prophet, peace and blessings of Allah be upon him, told of reward and success. How Allah honoured them by using revelation to tell about them. In it is a manifest merit for the martyrs, and the affirmation of pleasure from them and for them, and this agrees; with the saying of the Exalted One: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119]. That the Prophet, peace and blessings of Allah be upon him, does not know the unseen; had he known the unseen, he would have known of the killing of his Companions, may Allah be pleased with them, and would also have known the plot of those people. Affirming wondrous gifts of honour for the friends of Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.islam",
+    "s.masjid",
+    "s.muslim",
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.sadaqah",
+    "s.sahabah",
+    "s.saw",
+    "s.taala",
+    "s.tabaraka"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "رضي الله عنهم ورضوا عنه",
+     "sura": 5,
+     "aya": 119,
+     "whole": false,
+     "translit": "Raḍiya Allāhu ʿanhum wa raḍū ʿanh"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3598:sharh",
+   "hadith": "3598",
+   "field": "sharh",
+   "ar": "عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول: (اللهم لك أسلمت) أي: انقيادا ظاهرا لا لغيرك، (وبك آمنت) أي: تصديقا باطنا، (وعليك توكلت) أي: أسلمت جميع أموري لتدبرها، فإني لا أملك نفعها ولا ضرها، (وإليك أنبت) أي: رجعت من المعصية إلى الطاعة أو من الغفلة إلى الذكر، (وبك) بإعانتك (خاصمت) أي: حاربت أعداءك، (اللهم إني أعوذ بعزتك) أي: بغلبتك فإن العزة لله جميعا. (لا إله إلا أنت) لا معبود بحق سواك ولا سؤال إلا منك ولا استعاذة إلا بك. \n(أن تضلني) أي: أعوذ من أن تضلني بعد إذ هديتني ووفقتني للانقياد الظاهر والباطن في حكمك وقضائك وللإنابة إلى جنابك والمخاصمة مع أعدائك والالتجاء في كل حال إلى عزتك ونصرتك، (أنت الحي الذي لا يموت والجن والإنس يموتون).",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3598",
+   "sentences": [
+    "«عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول»: «اللهم لك أسلمت», iyẹn ni: itẹriba ni gbangba fun Ọ nikan, kii ṣe fun ẹlomiran; «وبك آمنت», iyẹn ni: gbigba ododo ninu ọkan; «وعليك توكلت», iyẹn ni: mo ti fa gbogbo ọrọ mi le Ọ lọwọ ki O le ṣe eto rẹ, nitori emi ko ni agbara anfaani rẹ tabi inira rẹ; «وإليك أنبت», iyẹn ni: mo ti pada kuro nibi ẹṣẹ si itẹle aṣẹ, tabi kuro nibi igbagbe si iranti; «وبك» pẹlu iranlọwọ Rẹ «خاصمت», iyẹn ni: mo ba awọn ọta Rẹ ja; «اللهم إني أعوذ بعزتك» (HadeethEnc 3056, https://hadeethenc.com/ar/browse/hadith/3056) iyẹn ni: pẹlu agbara bori Rẹ, nitori «فإن العزة لله جميعا» (ti Allāhu ni gbogbo agbára pátápátá) [4:139].",
+    "«لا إله إلا أنت»: ko si ẹni ti a n jọsin fun ni ododo yatọ si Ọ, ko si ibeere ayafi lọdọ Rẹ, ko si si wiwa aabo ayafi lọdọ Rẹ.",
+    "«أن تضلني», iyẹn ni: mo n wa aabo kuro nibi ki O ṣi mi lọna lẹyin ti O ti fi mi mọna, ti O si ṣe kongẹ fun mi lati tẹriba ni gbangba ati ni ikọkọ fun idajọ ati akọsilẹ Rẹ, lati pada si ọdọ Rẹ, lati koju awọn ọta Rẹ, ati lati sa di agbara ati iranlọwọ Rẹ ni gbogbo ipo; «أنت الحي الذي لا يموت والجن والإنس يموتون»."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "«عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول»: «اللهم لك أسلمت», iyẹn ni: itẹriba ni gbangba fun Ọ nikan, kii ṣe fun ẹlomiran; «وبك آمنت», iyẹn ni: gbigba ododo ninu ọkan; «وعليك توكلت», iyẹn ni: mo ti fa gbogbo ọrọ mi le Ọ lọwọ ki O le ṣe eto rẹ, nitori emi ko ni agbara anfaani rẹ tabi inira rẹ; «وإليك أنبت», iyẹn ni: mo ti pada kuro nibi ẹṣẹ si itẹle aṣẹ, tabi kuro nibi igbagbe si iranti; «وبك» pẹlu iranlọwọ Rẹ «خاصمت», iyẹn ni: mo ba awọn ọta Rẹ ja; «اللهم إني أعوذ بعزتك» (HadeethEnc 3056, https://hadeethenc.com/ar/browse/hadith/3056) iyẹn ni: pẹlu agbara bori Rẹ, nitori «فإن العزة لله جميعا» (ti Allāhu ni gbogbo agbára pátápátá) [4:139]. «لا إله إلا أنت»: ko si ẹni ti a n jọsin fun ni ododo yatọ si Ọ, ko si ibeere ayafi lọdọ Rẹ, ko si si wiwa aabo ayafi lọdọ Rẹ.\n\n«أن تضلني», iyẹn ni: mo n wa aabo kuro nibi ki O ṣi mi lọna lẹyin ti O ti fi mi mọna, ti O si ṣe kongẹ fun mi lati tẹriba ni gbangba ati ni ikọkọ fun idajọ ati akọsilẹ Rẹ, lati pada si ọdọ Rẹ, lati koju awọn ọta Rẹ, ati lati sa di agbara ati iranlọwọ Rẹ ni gbogbo ipo; «أنت الحي الذي لا يموت والجن والإنس يموتون».",
+   "backSentences": [
+    "«عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول»: «اللهم لك أسلمت», that is: outward submission to You alone, not to another; «وبك آمنت», that is: accepting the truth in the heart; «وعليك توكلت», that is: I have handed all my affairs to You so that You manage them, for I have no power over their benefit or their harm; «وإليك أنبت», that is: I have returned from sin to obedience, or from heedlessness to remembrance; «وبك», with Your help, «خاصمت», that is: I have fought Your enemies; «اللهم إني أعوذ بعزتك» (HadeethEnc 3056, https://hadeethenc.com/ar/browse/hadith/3056), that is: by Your overpowering might, because «فإن العزة لله جميعا» (to Allah belongs all might entirely) [4:139].",
+    "«لا إله إلا أنت»: there is none worshipped in truth but You, no asking except of You, and no seeking protection except with You.",
+    "«أن تضلني», that is: I seek protection from Your leading me astray after You guided me and enabled me to submit outwardly and inwardly to Your judgement and decree, to return to You, to face Your enemies, and to take refuge in Your might and help in every state; «أنت الحي الذي لا يموت والجن والإنس يموتون»."
+   ],
+   "backTranslation": "«عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول»: «اللهم لك أسلمت», that is: outward submission to You alone, not to another; «وبك آمنت», that is: accepting the truth in the heart; «وعليك توكلت», that is: I have handed all my affairs to You so that You manage them, for I have no power over their benefit or their harm; «وإليك أنبت», that is: I have returned from sin to obedience, or from heedlessness to remembrance; «وبك», with Your help, «خاصمت», that is: I have fought Your enemies; «اللهم إني أعوذ بعزتك» (HadeethEnc 3056, https://hadeethenc.com/ar/browse/hadith/3056), that is: by Your overpowering might, because «فإن العزة لله جميعا» (to Allah belongs all might entirely) [4:139]. «لا إله إلا أنت»: there is none worshipped in truth but You, no asking except of You, and no seeking protection except with You. «أن تضلني», that is: I seek protection from Your leading me astray after You guided me and enabled me to submit outwardly and inwardly to Your judgement and decree, to return to You, to face Your enemies, and to take refuge in Your might and help in every state; «أنت الحي الذي لا يموت والجن والإنس يموتون».",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [
+    "اللهم لك أسلمت",
+    "وبك آمنت",
+    "وعليك توكلت",
+    "وإليك أنبت",
+    "وبك",
+    "خاصمت",
+    "عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول",
+    "لا إله إلا أنت",
+    "أن تضلني",
+    "أنت الحي الذي لا يموت والجن والإنس يموتون"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "فإن العزة لله جميعا",
+     "sura": 4,
+     "aya": 139,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "ti Allāhu ni gbogbo agbára pátápátá"
+    }
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "source": "HadeethEnc",
+     "hadith": "3056",
+     "ar": "اللهم إني أعوذ بعزتك",
+     "url": "https://hadeethenc.com/ar/browse/hadith/3056"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3598:benefits",
+   "hadith": "3598",
+   "field": "benefits",
+   "ar": [
+    "وجوب التوكل على الله -تعالى- وحده وطلب الحفظ منه؛ لأنه متصف بصفات الكمال، فهو وحده الذي يعتمد عليه، والخلق كلهم عاجزون ومنتهون إلى الموت، فهم ليسوا أهلاً للاعتماد عليهم.",
+    "كل ما سوى الله هالك، فلا يعتمد عليهم.",
+    "التأسي بالنبي -صلى الله عليه وسلم- بهذه الكلمات الجامعة لمعاني الخير، التي تعبر عن صدق الإيمان وغاية اليقين.",
+    "كمال الرجوع إلى الله تعالى والركون إليه في الأحوال كلها، والاعتصام بحبله، والتوكل عليه.",
+    "الالتجاء إلى الله والاعتصام به، فمن اعتزَّ بغير الله ذلّ، ومن اهتدى بغير هدايته ضلّ، ومن اعتصم بالله -تعالى- وتوكَّل عليه عظُم وجلّ.",
+    "إظهار النبي -صلى الله عليه وسلم- افتقاره لربه .",
+    "فناء كل المخلوقات إلا ما شاء الله -تعالى-.",
+    "الإشارة إلى الفرق بين الإسلام والإيمان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3598",
+   "sentences": [
+    "Ọranyan ni lati gbẹkẹle Ọlọhun ti ọla Rẹ ga nikan, ki a si maa beere aabo lọdọ Rẹ;",
+    "nitori pe a fi awọn iroyin pipe ṣe apejuwe Rẹ, nitori naa Oun nikan ni a n gbẹkẹle, gbogbo ẹda si jẹ alailagbara ti opin wọn jẹ iku, nitori naa wọn ko yẹ lati gbẹkẹle.",
+    "Gbogbo ohun ti o yatọ si Ọlọhun ni yoo parun, nitori naa a ko gbọdọ gbẹkẹle wọn.",
+    "Titẹle Anabi ki ikẹ ati ọla Ọlọhun maa ba a pẹlu awọn gbolohun wọnyi ti o ko itumọ oore jọ, ti o si n fi ododo ìgbàgbọ́ ati opin amọdaju han.",
+    "Pipada patapata si ọdọ Ọlọhun ti ọla Rẹ ga ati gbigbara le E ni gbogbo ipo, didi okun Rẹ mu ṣinṣin ati gbigbẹkẹle E.",
+    "Sisa di Ọlọhun ati didi I mu ṣinṣin; ẹnikẹni ti o ba wa iyi lọdọ ẹlomiran yatọ si Ọlọhun yoo yẹpẹrẹ, ẹnikẹni ti o ba wa imọna lọdọ ohun ti kii ṣe imọna Rẹ yoo ṣina, ẹnikẹni ti o ba si di Ọlọhun ti ọla Rẹ ga mu ṣinṣin ti o gbẹkẹle E yoo tobi yoo si niyi.",
+    "Bi Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣe fi bukaata rẹ si Oluwa rẹ han.",
+    "Iparun gbogbo ẹda ayafi ohun ti Ọlọhun ti ọla Rẹ ga ba fẹ.",
+    "Itọka si iyatọ ti o wa laarin Isilaamu ati ìgbàgbọ́."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Ọranyan ni lati gbẹkẹle Ọlọhun ti ọla Rẹ ga nikan, ki a si maa beere aabo lọdọ Rẹ; nitori pe a fi awọn iroyin pipe ṣe apejuwe Rẹ, nitori naa Oun nikan ni a n gbẹkẹle, gbogbo ẹda si jẹ alailagbara ti opin wọn jẹ iku, nitori naa wọn ko yẹ lati gbẹkẹle.",
+    "Gbogbo ohun ti o yatọ si Ọlọhun ni yoo parun, nitori naa a ko gbọdọ gbẹkẹle wọn.",
+    "Titẹle Anabi ki ikẹ ati ọla Ọlọhun maa ba a pẹlu awọn gbolohun wọnyi ti o ko itumọ oore jọ, ti o si n fi ododo ìgbàgbọ́ ati opin amọdaju han.",
+    "Pipada patapata si ọdọ Ọlọhun ti ọla Rẹ ga ati gbigbara le E ni gbogbo ipo, didi okun Rẹ mu ṣinṣin ati gbigbẹkẹle E.",
+    "Sisa di Ọlọhun ati didi I mu ṣinṣin; ẹnikẹni ti o ba wa iyi lọdọ ẹlomiran yatọ si Ọlọhun yoo yẹpẹrẹ, ẹnikẹni ti o ba wa imọna lọdọ ohun ti kii ṣe imọna Rẹ yoo ṣina, ẹnikẹni ti o ba si di Ọlọhun ti ọla Rẹ ga mu ṣinṣin ti o gbẹkẹle E yoo tobi yoo si niyi.",
+    "Bi Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣe fi bukaata rẹ si Oluwa rẹ han.",
+    "Iparun gbogbo ẹda ayafi ohun ti Ọlọhun ti ọla Rẹ ga ba fẹ.",
+    "Itọka si iyatọ ti o wa laarin Isilaamu ati ìgbàgbọ́."
+   ],
+   "backSentences": [
+    "It is obligatory to rely on Allah the Exalted alone, and to ask protection from Him;",
+    "because He is described with the attributes of perfection, so He alone is relied upon, and all creatures are weak and their end is death, so they are not fit to be relied upon.",
+    "Everything besides Allah will perish, so we must not rely on them.",
+    "Following the Prophet, peace and blessings of Allah be upon him, with these words which gather the meanings of good and show the truthfulness of faith and the utmost of certainty.",
+    "Returning wholly to Allah the Exalted and leaning on Him in every state, holding fast to His rope and relying on Him.",
+    "Taking refuge in Allah and holding fast to Him; whoever seeks honour with other than Allah will be abased, whoever seeks guidance in what is not His guidance will go astray, and whoever holds fast to Allah the Exalted and relies on Him will become great and honoured.",
+    "How the Prophet, peace and blessings of Allah be upon him, showed his need before his Lord.",
+    "The perishing of all creatures except what Allah the Exalted wills.",
+    "Pointing to the difference between Islam and faith."
+   ],
+   "backTranslation": "It is obligatory to rely on Allah the Exalted alone, and to ask protection from Him; because He is described with the attributes of perfection, so He alone is relied upon, and all creatures are weak and their end is death, so they are not fit to be relied upon. Everything besides Allah will perish, so we must not rely on them. Following the Prophet, peace and blessings of Allah be upon him, with these words which gather the meanings of good and show the truthfulness of faith and the utmost of certainty. Returning wholly to Allah the Exalted and leaning on Him in every state, holding fast to His rope and relying on Him. Taking refuge in Allah and holding fast to Him; whoever seeks honour with other than Allah will be abased, whoever seeks guidance in what is not His guidance will go astray, and whoever holds fast to Allah the Exalted and relies on Him will become great and honoured. How the Prophet, peace and blessings of Allah be upon him, showed his need before his Lord. The perishing of all creatures except what Allah the Exalted wills. Pointing to the difference between Islam and faith.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.islam",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3601:sharh",
+   "hadith": "3601",
+   "field": "sharh",
+   "ar": "في هذا الحديث أن النبي صلى الله عليه وسلم يخبر أبيًّا رضي الله عنه بأن الله تعالى أمره أن يقرأ عليه سورة البينة، فتعجب أُبي رضي الله عنه كيف يكون هذا؟! لأن الأصل أن يقرأ المفضول على الفاضل لا الفاضل على المفضول، فلما تحقق أُبي من النبي صلى الله عليه وسلم، وتأكد منه بأن الله ذكر اسمه بكى رضي الله عنه عند ذلك فرحًا وسرورًا بتسمية الله تعالى إياه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3601",
+   "sentences": [
+    "Ninu hadith yii ni pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a n sọ fun Ubayy, ki Ọlọhun yọnu si i, pe Ọlọhun ti ọla Rẹ ga pa Anabi laṣẹ lati ka Suuratul Bayyinah fun un; nitori naa Ubayy, ki Ọlọhun yọnu si i, ṣe eemọ bawo ni eyi ṣe le ri;",
+    "nitori pe ipilẹ ni ki ẹni ti o kere ni ọla ka fun ẹni ti o ni ọla ju, kii ṣe ki ẹni ti o ni ọla ju ka fun ẹni ti o kere; nigba ti Ubayy fi idi rẹ mulẹ lọdọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a, ti o si da a loju lati ọdọ rẹ pe Ọlọhun darukọ orukọ oun, Ubayy, ki Ọlọhun yọnu si i, sunkun nigba naa nitori idunnu ati ayọ pe Ọlọhun ti ọla Rẹ ga darukọ oun."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ninu hadith yii ni pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a n sọ fun Ubayy, ki Ọlọhun yọnu si i, pe Ọlọhun ti ọla Rẹ ga pa Anabi laṣẹ lati ka Suuratul Bayyinah fun un; nitori naa Ubayy, ki Ọlọhun yọnu si i, ṣe eemọ bawo ni eyi ṣe le ri; nitori pe ipilẹ ni ki ẹni ti o kere ni ọla ka fun ẹni ti o ni ọla ju, kii ṣe ki ẹni ti o ni ọla ju ka fun ẹni ti o kere; nigba ti Ubayy fi idi rẹ mulẹ lọdọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a, ti o si da a loju lati ọdọ rẹ pe Ọlọhun darukọ orukọ oun, Ubayy, ki Ọlọhun yọnu si i, sunkun nigba naa nitori idunnu ati ayọ pe Ọlọhun ti ọla Rẹ ga darukọ oun.",
+   "backSentences": [
+    "In this hadith the Prophet, peace and blessings of Allah be upon him, tells Ubayy, may Allah be pleased with him, that Allah the Exalted commanded the Prophet to recite Surat al-Bayyinah to him; so Ubayy, may Allah be pleased with him, wondered how this could be;",
+    "because the rule is that the one lesser in merit recites to the one of greater merit, not the one of greater merit to the lesser; when Ubayy confirmed it with the Prophet, peace and blessings of Allah be upon him, and was assured by him that Allah had mentioned his name, Ubayy, may Allah be pleased with him, wept then out of joy and happiness that Allah the Exalted had mentioned him."
+   ],
+   "backTranslation": "In this hadith the Prophet, peace and blessings of Allah be upon him, tells Ubayy, may Allah be pleased with him, that Allah the Exalted commanded the Prophet to recite Surat al-Bayyinah to him; so Ubayy, may Allah be pleased with him, wondered how this could be; because the rule is that the one lesser in merit recites to the one of greater merit, not the one of greater merit to the lesser; when Ubayy confirmed it with the Prophet, peace and blessings of Allah be upon him, and was assured by him that Allah had mentioned his name, Ubayy, may Allah be pleased with him, wept then out of joy and happiness that Allah the Exalted had mentioned him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3601:benefits",
+   "hadith": "3601",
+   "field": "benefits",
+   "ar": [
+    "جواز البكاء فرحا وسرورا عند حصول النعمة وخشية من التقصير في شكر المنعم سبحانه.",
+    "فضيلة أُبي بن كعب -رضي الله عنه- ومكانته في حفظ القرآن وقراءته.",
+    "استحباب عرض القرآن على الآخرين وأنه سنة.",
+    "فيه إشارة إلى أن أبي بن كعب رضي الله عنه أقرأ الصحابة فإذا قرأ عليه النبي -صلى الله عليه وسلم- مع عظيم منزلته كان غيره بطريق التبع له.",
+    "امتثال النبي -صلى الله عليه وسلم- لأمر ربه -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3601",
+   "sentences": [
+    "Ẹtọ ni lati sunkun nitori idunnu ati ayọ nigba ti idẹra ba de, ati nitori ibẹru aito ninu didupẹ fun Ẹni ti O n ṣe idẹra, mimọ ni fun Un.",
+    "Ọla Ubayy ọmọ Ka'b, ki Ọlọhun yọnu si i, ati ipo rẹ ninu hiha Kuraani sori ati kika rẹ.",
+    "Ohun ti a fẹ ni lati ka Kuraani fun awọn ẹlomiran, Sunnah si ni.",
+    "Itọka wa ninu rẹ pe Ubayy ọmọ Ka'b, ki Ọlọhun yọnu si i, ni o mọ Kuraani ka ju ninu awọn Saabe; nigba ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a pẹlu ipo nla rẹ ba ka fun un, awọn yoku jẹ atẹle rẹ.",
+    "Bi Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣe tẹle aṣẹ Oluwa rẹ ti ọla Rẹ ga."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Ẹtọ ni lati sunkun nitori idunnu ati ayọ nigba ti idẹra ba de, ati nitori ibẹru aito ninu didupẹ fun Ẹni ti O n ṣe idẹra, mimọ ni fun Un.",
+    "Ọla Ubayy ọmọ Ka'b, ki Ọlọhun yọnu si i, ati ipo rẹ ninu hiha Kuraani sori ati kika rẹ.",
+    "Ohun ti a fẹ ni lati ka Kuraani fun awọn ẹlomiran, Sunnah si ni.",
+    "Itọka wa ninu rẹ pe Ubayy ọmọ Ka'b, ki Ọlọhun yọnu si i, ni o mọ Kuraani ka ju ninu awọn Saabe; nigba ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a pẹlu ipo nla rẹ ba ka fun un, awọn yoku jẹ atẹle rẹ.",
+    "Bi Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣe tẹle aṣẹ Oluwa rẹ ti ọla Rẹ ga."
+   ],
+   "backSentences": [
+    "It is permissible to weep out of joy and happiness when a blessing comes, and out of fear of falling short in thanking the One who bestows blessings, Glorified is He.",
+    "The merit of Ubayy ibn Ka'b, may Allah be pleased with him, and his standing in memorising the Qur'an and reciting it.",
+    "It is recommended to recite the Qur'an to others, and it is a Sunnah.",
+    "In it is an indication that Ubayy ibn Ka'b, may Allah be pleased with him, was the best at reciting the Qur'an among the Companions; when the Prophet, peace and blessings of Allah be upon him, with his great rank recited to him, the rest are his followers.",
+    "How the Prophet, peace and blessings of Allah be upon him, followed the command of his Lord, the Exalted."
+   ],
+   "backTranslation": "It is permissible to weep out of joy and happiness when a blessing comes, and out of fear of falling short in thanking the One who bestows blessings, Glorified is He. The merit of Ubayy ibn Ka'b, may Allah be pleased with him, and his standing in memorising the Qur'an and reciting it. It is recommended to recite the Qur'an to others, and it is a Sunnah. In it is an indication that Ubayy ibn Ka'b, may Allah be pleased with him, was the best at reciting the Qur'an among the Companions; when the Prophet, peace and blessings of Allah be upon him, with his great rank recited to him, the rest are his followers. How the Prophet, peace and blessings of Allah be upon him, followed the command of his Lord, the Exalted.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3607:sharh",
+   "hadith": "3607",
+   "field": "sharh",
+   "ar": "إذا قام العبد بما وجب عليه لسيده من خدمته وطاعته بالمعروف وبذل النصيحة له وقام بحق الله تعالى من أداء ما افترضه الله عليه واجتنب ما نهاه عنه، كان له الأجر مرتين يوم القيامة؛ لأنه مُكَلَّف بأمرين:\nالأول: حق السيد، فإذا قام بحق سيده كان له أجر.\nوالثاني: أجر طاعة ربِّه، فإذا أطاع العبد ربَّه كان له أجر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3607",
+   "sentences": [
+    "Ti ẹru ba ṣe ohun ti o jẹ dandan fun un si olowo rẹ, ninu iṣẹ sise fun un ati titẹle e ninu ohun ti o dara, ti o si n fun un ni imọran ododo, ti o si tun ṣe ẹtọ Ọlọhun ti ọla Rẹ ga nipa ṣiṣe ohun ti Ọlọhun ṣe ni ọranyan le e lori ati jijinna si ohun ti O kọ fun un, yoo ni ẹsan lẹẹmeji ni Ọjọ igbedide;",
+    "nitori pe a la ọrọ meji bọ ọ lọrun:",
+    "Akọkọ: ẹtọ olowo; ti o ba ṣe ẹtọ olowo rẹ, yoo ni ẹsan.",
+    "Ekeji: ẹsan itẹle aṣẹ Oluwa rẹ; ti ẹru ba tẹle aṣẹ Oluwa rẹ, yoo ni ẹsan."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Ti ẹru ba ṣe ohun ti o jẹ dandan fun un si olowo rẹ, ninu iṣẹ sise fun un ati titẹle e ninu ohun ti o dara, ti o si n fun un ni imọran ododo, ti o si tun ṣe ẹtọ Ọlọhun ti ọla Rẹ ga nipa ṣiṣe ohun ti Ọlọhun ṣe ni ọranyan le e lori ati jijinna si ohun ti O kọ fun un, yoo ni ẹsan lẹẹmeji ni Ọjọ igbedide; nitori pe a la ọrọ meji bọ ọ lọrun:\n\nAkọkọ: ẹtọ olowo; ti o ba ṣe ẹtọ olowo rẹ, yoo ni ẹsan.\n\nEkeji: ẹsan itẹle aṣẹ Oluwa rẹ; ti ẹru ba tẹle aṣẹ Oluwa rẹ, yoo ni ẹsan.",
+   "backSentences": [
+    "If the slave does what is due from him to his master, in serving him and obeying him in what is good, and gives him sincere counsel, and also fulfils the right of Allah the Exalted by doing what Allah has made obligatory on him and keeping away from what He has forbidden him, he will have the reward twice on the Day of Resurrection;",
+    "because two matters have been made his duty:",
+    "The first: the master's right; if he fulfils his master's right, he will have a reward.",
+    "The second: the reward of obeying his Lord; if the slave obeys his Lord, he will have a reward."
+   ],
+   "backTranslation": "If the slave does what is due from him to his master, in serving him and obeying him in what is good, and gives him sincere counsel, and also fulfils the right of Allah the Exalted by doing what Allah has made obligatory on him and keeping away from what He has forbidden him, he will have the reward twice on the Day of Resurrection; because two matters have been made his duty: The first: the master's right; if he fulfils his master's right, he will have a reward. The second: the reward of obeying his Lord; if the slave obeys his Lord, he will have a reward.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.qiyamah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3624:sharh",
+   "hadith": "3624",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم في هذا الحديث عن فضل المجاهدين في سبيله وأن الله تعالى قد أعَدَّ لهم في الجنة مائة درجة ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3624",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a n sọ ninu hadith yii nipa ọla awọn ti n jagun ẹsin loju ọna Rẹ, ati pe Ọlọhun ti ọla Rẹ ga ti pese silẹ fun wọn «في الجنة مائة درجة»: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a n sọ ninu hadith yii nipa ọla awọn ti n jagun ẹsin loju ọna Rẹ, ati pe Ọlọhun ti ọla Rẹ ga ti pese silẹ fun wọn «في الجنة مائة درجة»: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض».",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells in this hadith of the merit of those who fight in His path, and that Allah the Exalted has prepared for them «في الجنة مائة درجة»: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells in this hadith of the merit of those who fight in His path, and that Allah the Exalted has prepared for them «في الجنة مائة درجة»: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "في الجنة مائة درجة",
+    "ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض"
+   ],
+   "keptMore": [
+    {
+     "ar": "في الجنة مائة درجة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3624:benefits",
+   "hadith": "3624",
+   "field": "benefits",
+   "ar": [
+    "عظيم ما أعد الله للمجاهدين من جزيل الثواب ورفيع المقامات في الجنة.",
+    "بيان لعظم الجنة، وما فيها من نعيم أعد للمجاهدين في سبيله.",
+    "بيان منازل الجنة وأنها درجات، كل امرئ يأخذ مكانه فيها على قدر عمله.",
+    "في الحديث إشارة إلى أن هذه الدرجة قد يحصل عليها غير المجاهد، وذلك إما بالنية أو بالأعمال الصالحة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3624",
+   "sentences": [
+    "Titobi ohun ti Ọlọhun pese silẹ fun awọn ti n jagun ẹsin loju ọna Rẹ ninu ẹsan ti o pọ ati awọn ipo giga ninu Alujanna.",
+    "Alaye titobi Alujanna, ati idẹra ti o wa ninu rẹ ti a pese silẹ fun awọn ti n jagun ẹsin loju ọna Rẹ.",
+    "Alaye awọn ibugbe Alujanna ati pe ipo-ipo ni wọn, ti olukuluku yoo si gba aaye rẹ ninu rẹ gẹgẹ bi iṣẹ rẹ ti to.",
+    "Itọka wa ninu hadith naa pe ẹni ti kii ṣe olujagun le ri ipo yii, yala nipasẹ aniyan tabi nipasẹ awọn iṣẹ rere."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Titobi ohun ti Ọlọhun pese silẹ fun awọn ti n jagun ẹsin loju ọna Rẹ ninu ẹsan ti o pọ ati awọn ipo giga ninu Alujanna.",
+    "Alaye titobi Alujanna, ati idẹra ti o wa ninu rẹ ti a pese silẹ fun awọn ti n jagun ẹsin loju ọna Rẹ.",
+    "Alaye awọn ibugbe Alujanna ati pe ipo-ipo ni wọn, ti olukuluku yoo si gba aaye rẹ ninu rẹ gẹgẹ bi iṣẹ rẹ ti to.",
+    "Itọka wa ninu hadith naa pe ẹni ti kii ṣe olujagun le ri ipo yii, yala nipasẹ aniyan tabi nipasẹ awọn iṣẹ rere."
+   ],
+   "backSentences": [
+    "The greatness of what Allah has prepared for those who fight in His path of abundant reward and high ranks in Paradise.",
+    "Explaining the greatness of Paradise, and the bliss in it prepared for those who fight in His path.",
+    "Explaining the dwellings of Paradise and that they are ranks, and each one will take his place in it according to his deeds.",
+    "There is an indication in the hadith that one who is not a fighter may attain this rank, either through intention or through righteous deeds."
+   ],
+   "backTranslation": "The greatness of what Allah has prepared for those who fight in His path of abundant reward and high ranks in Paradise. Explaining the greatness of Paradise, and the bliss in it prepared for those who fight in His path. Explaining the dwellings of Paradise and that they are ranks, and each one will take his place in it according to his deeds. There is an indication in the hadith that one who is not a fighter may attain this rank, either through intention or through righteous deeds.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.jannah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3625:sharh",
+   "hadith": "3625",
+   "field": "sharh",
+   "ar": "في كل ليلة ساعة يُستجاب فيها الدعاء، فلا يصادفها عبد مسلم لا يدعو فيها بمحرم إلا استجاب الله دعاءه، وهي ثلث الليل الآخر، كما في النصوص الصحيحة الأخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3625",
+   "sentences": [
+    "Ni gbogbo oru ni wakati kan wa ti a maa n gba adua ninu rẹ; ko si ẹru Musulumi kan ti ko ṣe adua ohun eewọ ninu rẹ ti o ba a pade ayafi ki Ọlọhun gba adua rẹ; oun ni idamẹta ti o kẹyin ninu oru, gẹgẹ bi o ti wa ninu awọn ẹri ti o ni alaafia miran."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ni gbogbo oru ni wakati kan wa ti a maa n gba adua ninu rẹ; ko si ẹru Musulumi kan ti ko ṣe adua ohun eewọ ninu rẹ ti o ba a pade ayafi ki Ọlọhun gba adua rẹ; oun ni idamẹta ti o kẹyin ninu oru, gẹgẹ bi o ti wa ninu awọn ẹri ti o ni alaafia miran.",
+   "backSentences": [
+    "In every night there is an hour in which supplication is accepted; no Muslim servant who does not supplicate in it for something forbidden meets it without Allah accepting his supplication; it is the last third of the night, as it is in the other sound proofs."
+   ],
+   "backTranslation": "In every night there is an hour in which supplication is accepted; no Muslim servant who does not supplicate in it for something forbidden meets it without Allah accepting his supplication; it is the last third of the night, as it is in the other sound proofs.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3625:benefits",
+   "hadith": "3625",
+   "field": "benefits",
+   "ar": [
+    "الحث على القيام في الليل، أي ساعة من ساعاته.",
+    "إثبات ساعة الإجابة في كل ليلة، وذلك في الثلث الأخير منها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3625",
+   "sentences": [
+    "Ṣiṣe koriya lati dide kirun ni oru, ni wakati yoowu ninu awọn wakati rẹ.",
+    "Fifi idi wakati gbigba adua mulẹ ni gbogbo oru, iyẹn si wa ni idamẹta ti o kẹyin ninu rẹ."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Ṣiṣe koriya lati dide kirun ni oru, ni wakati yoowu ninu awọn wakati rẹ.",
+    "Fifi idi wakati gbigba adua mulẹ ni gbogbo oru, iyẹn si wa ni idamẹta ti o kẹyin ninu rẹ."
+   ],
+   "backSentences": [
+    "Urging to rise to pray at night, at whichever of its hours.",
+    "Affirming the hour of acceptance of supplication in every night, and it is in its last third."
+   ],
+   "backTranslation": "Urging to rise to pray at night, at whichever of its hours. Affirming the hour of acceptance of supplication in every night, and it is in its last third.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3633:sharh",
+   "hadith": "3633",
+   "field": "sharh",
+   "ar": "إن من أشدِّ الكذبِ على الله تعالى : أن يَنْسبَ الرجل نفسه إلى غير أبيه الحقيقي أو يَنْسِبَه أحدٌ إلى غير أبيه فيُقِرَّه على ذلك. فهذا من أشدِّ أنواع الكذب، وإن من أعظم الكذب وأشده عند الله تعالى كذلك أن يدعي المرء أنه رأى في المنام شيئًا ولم يره أصلًا، وإن من أعظم الكذب وأشده عند الله تعالى أيضًا أن ينسب للنبي صلى الله عليه وسلم قولًا أو فعلًا أو تقريرًا ولم يوجد منه صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3633",
+   "sentences": [
+    "Ninu irọ ti o le julọ ti a pa mọ Ọlọhun ti ọla Rẹ ga ni: ki eniyan fi ara rẹ ti si ẹlomiran yatọ si baba rẹ gan-an, tabi ki ẹnikan fi i ti si ẹlomiran yatọ si baba rẹ ki o si gba bẹẹ.",
+    "Eyi wa ninu awọn iru irọ ti o le julọ; bakan naa, ninu irọ ti o tobi julọ ti o si le julọ lọdọ Ọlọhun ti ọla Rẹ ga ni ki eniyan sọ pe oun ri nkan loju ala nigba ti ko ri i rara; ati pe ninu irọ ti o tobi julọ ti o si le julọ lọdọ Ọlọhun ti ọla Rẹ ga pẹlu ni ki o fi ọrọ, iṣe tabi ifọwọsi kan ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a nigba ti ko wa lati ọdọ rẹ, ki ikẹ ati ọla Ọlọhun maa ba a."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ninu irọ ti o le julọ ti a pa mọ Ọlọhun ti ọla Rẹ ga ni: ki eniyan fi ara rẹ ti si ẹlomiran yatọ si baba rẹ gan-an, tabi ki ẹnikan fi i ti si ẹlomiran yatọ si baba rẹ ki o si gba bẹẹ. Eyi wa ninu awọn iru irọ ti o le julọ; bakan naa, ninu irọ ti o tobi julọ ti o si le julọ lọdọ Ọlọhun ti ọla Rẹ ga ni ki eniyan sọ pe oun ri nkan loju ala nigba ti ko ri i rara; ati pe ninu irọ ti o tobi julọ ti o si le julọ lọdọ Ọlọhun ti ọla Rẹ ga pẹlu ni ki o fi ọrọ, iṣe tabi ifọwọsi kan ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a nigba ti ko wa lati ọdọ rẹ, ki ikẹ ati ọla Ọlọhun maa ba a.",
+   "backSentences": [
+    "Among the gravest lying against Allah the Exalted: that a man ascribes himself to other than his real father, or someone ascribes him to other than his father and he accepts it.",
+    "This is among the gravest kinds of lying; likewise, among the greatest and gravest lying before Allah the Exalted is that a person claims he saw something in a dream when he did not see it at all; and among the greatest and gravest lying before Allah the Exalted also is that he ascribes to the Prophet, peace and blessings of Allah be upon him, a saying, a deed or an approval that did not come from him, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "Among the gravest lying against Allah the Exalted: that a man ascribes himself to other than his real father, or someone ascribes him to other than his father and he accepts it. This is among the gravest kinds of lying; likewise, among the greatest and gravest lying before Allah the Exalted is that a person claims he saw something in a dream when he did not see it at all; and among the greatest and gravest lying before Allah the Exalted also is that he ascribes to the Prophet, peace and blessings of Allah be upon him, a saying, a deed or an approval that did not come from him, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3633:benefits",
+   "hadith": "3633",
+   "field": "benefits",
+   "ar": [
+    "أن الانتساب إلى غير أبيه كبيرة؛لأن فيها تضييعًا للأنساب، وإدخال على الأسر ما ليس منه، ويترتب على ذلك محاذير شرعية كثيرة.",
+    "الكذب في الرؤيا كبيرة؛ لأنه كذِبٌ على الله -تعالى-.",
+    "الكذب على رسول الله -صلى الله عليه وسلم- كبيرة من كبائر الذنوب.",
+    "حرص الإسلام على تربية أتباعه على الصدق في كل الأحوال في النوم واليقظة، ومع الله -تعالى- ومع رسوله -صلى الله عليه وسلم- ومع النفس؛ فالصدق منجاة وطمأنينة وسكينة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3633",
+   "sentences": [
+    "Fifi ara ẹni ti si ẹlomiran yatọ si baba ẹni jẹ ẹṣẹ nla; nitori pe ifi iran ṣofo wa ninu rẹ, ati fifi ohun ti kii ṣe ti idile kun un, ọpọlọpọ ohun ti ofin kọ si n tẹle e.",
+    "Irọ nipa ala jẹ ẹṣẹ nla;",
+    "nitori pe irọ ni lori Ọlọhun ti ọla Rẹ ga.",
+    "Irọ lori Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a jẹ ọkan ninu awọn ẹṣẹ nla.",
+    "Bi Isilaamu ṣe ni itara lati tọ awọn ọmọlẹyin rẹ lori ododo ni gbogbo ipo, ni oorun ati ni ijiji, pẹlu Ọlọhun ti ọla Rẹ ga, pẹlu Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, ati pẹlu ẹmi ẹni;",
+    "nitori ododo ni igbala, ifọkanbalẹ ati iserọ."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": [
+    "Fifi ara ẹni ti si ẹlomiran yatọ si baba ẹni jẹ ẹṣẹ nla; nitori pe ifi iran ṣofo wa ninu rẹ, ati fifi ohun ti kii ṣe ti idile kun un, ọpọlọpọ ohun ti ofin kọ si n tẹle e.",
+    "Irọ nipa ala jẹ ẹṣẹ nla; nitori pe irọ ni lori Ọlọhun ti ọla Rẹ ga.",
+    "Irọ lori Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a jẹ ọkan ninu awọn ẹṣẹ nla.",
+    "Bi Isilaamu ṣe ni itara lati tọ awọn ọmọlẹyin rẹ lori ododo ni gbogbo ipo, ni oorun ati ni ijiji, pẹlu Ọlọhun ti ọla Rẹ ga, pẹlu Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a, ati pẹlu ẹmi ẹni; nitori ododo ni igbala, ifọkanbalẹ ati iserọ."
+   ],
+   "backSentences": [
+    "Ascribing oneself to other than one's father is a major sin, because in it is the loss of lineages and bringing into families what is not of them, and many prohibitions of the Shari'ah follow from that.",
+    "Lying about a dream is a major sin;",
+    "because it is lying against Allah the Exalted.",
+    "Lying against the Messenger of Allah, peace and blessings of Allah be upon him, is one of the major sins.",
+    "Islam's care to raise its followers on truthfulness in all states, in sleep and waking, with Allah the Exalted, with His Messenger, peace and blessings of Allah be upon him, and with oneself;",
+    "for truthfulness is salvation, reassurance and tranquillity."
+   ],
+   "backTranslation": "Ascribing oneself to other than one's father is a major sin, because in it is the loss of lineages and bringing into families what is not of them, and many prohibitions of the Shari'ah follow from that. Lying about a dream is a major sin; because it is lying against Allah the Exalted. Lying against the Messenger of Allah, peace and blessings of Allah be upon him, is one of the major sins. Islam's care to raise its followers on truthfulness in all states, in sleep and waking, with Allah the Exalted, with His Messenger, peace and blessings of Allah be upon him, and with oneself; for truthfulness is salvation, reassurance and tranquillity.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3645:sharh",
+   "hadith": "3645",
+   "field": "sharh",
+   "ar": "أهل الصفة هم أصحاب النبي صلى الله عليه وسلم من المهاجرين الفقراء الذين تركوا ديارهم وأموالهم في مكة وهاجروا منها إلى المدينة بعد أن كانت أحب البلاد إليهم.\nوكان أهل الصفة أكثر من سبعين رجلاً، والصفة سقيفة مظللة كانت موجودة في آخر مسجد النبي صلى الله عليه وسلم ينام تحتها هؤلاء الفقراء من المهاجرين.\nأما ثيابهم التي كانوا يرتدونها في الصيف وفي الشتاء فيخبرنا عنها أبو هريرة رضي الله عنه وقد كان أحد أصحاب الصفة فيقول: (ما منهم رجل عليه رداء إما إزار وإما كساء)، إذ إنه من أجل أن يلبس أحدهم رداء لا بد أن يلبس تحته إزارا فالرداء يقال عنه اليوم البدلة وكانت تسمى أيضا حُلة، وأبو هريرة يذكر أن أحدهم ما كان يلقى هذا الشيء، بل هو ثوب واحد يستر به نفسه من أعلى إلى أسفل يشبه ما يسمى اليوم الملاية القصيرة.\nقال أبو هريرة: (قد ربطوا في أعناقهم) أي: يربطها أحدهم في رقبته كما يربط الصبي ثوبه في رقبته؛ لأنه لا يكفيه الثوب الذي عليه أن يفصله ويلبسه، وإنما طرفه في رقبته رضي الله عنهم. \nثم قال أبو هريرة: (فمنها ما يبلغ نصف الساقين) أي: أن الطول لهذا الثوب من المنكب إلى نصف الساقين، فلا يصل إلى الكعبين.\nثم قال: (ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته) أي: أنه في أثناء الصلاة يلمه على نفسه حتى لا ترى عورته وهو راكع أو ساجد رضي الله تبارك وتعالى عنهم أجمعين.\nوهذا هو حال كثير من الصحابة رضي الله عنهم، فقد عاشوا على الفقر والحاجة ولم يركنوا إلى الدنيا وزينتها، حتى لما فتحت عليهم الدنيا لم ينشغلوا بها ، وظلوا على قناعتهم وزهدهم، حتى توفاهم الله تعالى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3645",
+   "sentences": [
+    "Awọn ara Suffah ni awọn Saabe Anabi ki ikẹ ati ọla Ọlọhun maa ba a ninu awọn Muhajirun alaini ti wọn fi ile ati dukia wọn silẹ ni Makkah, ti wọn si ṣe hijra kuro nibẹ lọ si Madinah lẹyin ti o ti jẹ ilu ti o wu wọn julọ.",
+    "Awọn ara Suffah ju ọkunrin aadọrin lọ; Suffah si jẹ ibi ti a bo lori ti o ni iboji ni opin mọsalasi Anabi ki ikẹ ati ọla Ọlọhun maa ba a, ti awọn alaini wọnyi ninu awọn Muhajirun maa n sun labẹ rẹ.",
+    "Ni ti aṣọ wọn ti wọn maa n wọ ni igba ooru ati igba otutu, Abu Hurairah, ki Ọlọhun yọnu si i, ti o jẹ ọkan ninu awọn ara Suffah, n sọ fun wa nipa rẹ, o ni: «ما منهم رجل عليه رداء إما إزار وإما كساء»; nitori pe ki ẹnikan ninu wọn to le wọ aṣọ oke (rida'), dandan ni ki o wọ aṣọ isalẹ (izar) labẹ rẹ; rida' ni a n pe ni suit loni, wọn si tun maa n pe e ni hullah; Abu Hurairah si sọ pe ẹnikan ninu wọn ki i ri nkan yii, bi ko ṣe aṣọ kan ṣoṣo ti o fi n bo ara rẹ lati oke de isalẹ, ti o jọ ohun ti a n pe ni aṣọ iborun kukuru loni.",
+    "Abu Hurairah sọ pe: «قد ربطوا في أعناقهم», iyẹn ni: ẹnikan ninu wọn a so o mọ ọrun rẹ gẹgẹ bi ọmọde ṣe n so aṣọ rẹ mọ ọrun rẹ;",
+    "nitori pe aṣọ ti o wa lara rẹ ko to fun un lati ge e ki o si wọ ọ, bi ko ṣe pe eti rẹ wa ni ọrun rẹ, ki Ọlọhun yọnu si wọn.",
+    "Lẹyin naa Abu Hurairah sọ pe: «فمنها ما يبلغ نصف الساقين», iyẹn ni: gigun aṣọ yii jẹ lati ejika de idaji ojugun, ko si de kokosẹ.",
+    "Lẹyin naa Abu Hurairah sọ pe: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», iyẹn ni: lasiko irun yoo ko o jọ mọ ara rẹ ki a ma baa ri ihoho rẹ nigba ti o ba n rukuu tabi ti o n forikanlẹ, ki Ọlọhun ẹni ìbùkún ti ọla Rẹ ga yọnu si gbogbo wọn.",
+    "Eyi ni ipo ọpọlọpọ ninu awọn Saabe, ki Ọlọhun yọnu si wọn; wọn gbe igbesi aye osi ati bukaata, wọn ko si fi ara ti ayé ati ọṣọ rẹ, koda nigba ti a ṣi ayé silẹ fun wọn, ko di wọn lọwọ, wọn si duro lori itẹlọrun ati ijinna si ayé wọn titi Ọlọhun ti ọla Rẹ ga fi pa wọn."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "text": "Awọn ara Suffah ni awọn Saabe Anabi ki ikẹ ati ọla Ọlọhun maa ba a ninu awọn Muhajirun alaini ti wọn fi ile ati dukia wọn silẹ ni Makkah, ti wọn si ṣe hijra kuro nibẹ lọ si Madinah lẹyin ti o ti jẹ ilu ti o wu wọn julọ.\n\nAwọn ara Suffah ju ọkunrin aadọrin lọ; Suffah si jẹ ibi ti a bo lori ti o ni iboji ni opin mọsalasi Anabi ki ikẹ ati ọla Ọlọhun maa ba a, ti awọn alaini wọnyi ninu awọn Muhajirun maa n sun labẹ rẹ.\n\nNi ti aṣọ wọn ti wọn maa n wọ ni igba ooru ati igba otutu, Abu Hurairah, ki Ọlọhun yọnu si i, ti o jẹ ọkan ninu awọn ara Suffah, n sọ fun wa nipa rẹ, o ni: «ما منهم رجل عليه رداء إما إزار وإما كساء»; nitori pe ki ẹnikan ninu wọn to le wọ aṣọ oke (rida'), dandan ni ki o wọ aṣọ isalẹ (izar) labẹ rẹ; rida' ni a n pe ni suit loni, wọn si tun maa n pe e ni hullah; Abu Hurairah si sọ pe ẹnikan ninu wọn ki i ri nkan yii, bi ko ṣe aṣọ kan ṣoṣo ti o fi n bo ara rẹ lati oke de isalẹ, ti o jọ ohun ti a n pe ni aṣọ iborun kukuru loni.\n\nAbu Hurairah sọ pe: «قد ربطوا في أعناقهم», iyẹn ni: ẹnikan ninu wọn a so o mọ ọrun rẹ gẹgẹ bi ọmọde ṣe n so aṣọ rẹ mọ ọrun rẹ; nitori pe aṣọ ti o wa lara rẹ ko to fun un lati ge e ki o si wọ ọ, bi ko ṣe pe eti rẹ wa ni ọrun rẹ, ki Ọlọhun yọnu si wọn.\n\nLẹyin naa Abu Hurairah sọ pe: «فمنها ما يبلغ نصف الساقين», iyẹn ni: gigun aṣọ yii jẹ lati ejika de idaji ojugun, ko si de kokosẹ.\n\nLẹyin naa Abu Hurairah sọ pe: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», iyẹn ni: lasiko irun yoo ko o jọ mọ ara rẹ ki a ma baa ri ihoho rẹ nigba ti o ba n rukuu tabi ti o n forikanlẹ, ki Ọlọhun ẹni ìbùkún ti ọla Rẹ ga yọnu si gbogbo wọn.\n\nEyi ni ipo ọpọlọpọ ninu awọn Saabe, ki Ọlọhun yọnu si wọn; wọn gbe igbesi aye osi ati bukaata, wọn ko si fi ara ti ayé ati ọṣọ rẹ, koda nigba ti a ṣi ayé silẹ fun wọn, ko di wọn lọwọ, wọn si duro lori itẹlọrun ati ijinna si ayé wọn titi Ọlọhun ti ọla Rẹ ga fi pa wọn.",
+   "backSentences": [
+    "The people of the Suffah are companions of the Prophet, peace and blessings of Allah be upon him, from the poor Emigrants who left their homes and wealth in Makkah and emigrated from it to Madinah, after it had been the dearest of lands to them.",
+    "The people of the Suffah were more than seventy men; the Suffah was a shaded roofed place at the back of the mosque of the Prophet, peace and blessings of Allah be upon him, under which these poor Emigrants slept.",
+    "As for the clothes they wore in summer and winter, Abu Hurayrah, may Allah be pleased with him, who was one of the people of the Suffah, tells us of them, saying: «ما منهم رجل عليه رداء إما إزار وإما كساء»; for one of them to wear an upper garment (rida') he must wear a lower garment (izar) beneath it; the rida' is today called a suit, and it was also called a hullah; Abu Hurayrah mentions that none of them could find this; rather it was a single garment with which he covered himself from top to bottom, resembling what is today called a short sheet.",
+    "Abu Hurayrah said: «قد ربطوا في أعناقهم», that is: one of them ties it at his neck as a child ties his garment at his neck;",
+    "because the garment on him is not enough for him to cut and wear; only its end is at his neck, may Allah be pleased with them.",
+    "Then Abu Hurayrah said: «فمنها ما يبلغ نصف الساقين», that is: the length of this garment is from the shoulder to the middle of the shins, and it does not reach the ankles.",
+    "Then he said: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», that is: during the prayer he gathers it around himself so that his private parts are not seen while he bows or prostrates, may Allah, Blessed and Exalted, be pleased with them all.",
+    "This was the state of many of the Companions, may Allah be pleased with them: they lived in poverty and need and did not incline to this world and its adornment; even when this world was opened to them they were not occupied with it, and they remained in their contentment and abstinence until Allah the Exalted took them."
+   ],
+   "backTranslation": "The people of the Suffah are companions of the Prophet, peace and blessings of Allah be upon him, from the poor Emigrants who left their homes and wealth in Makkah and emigrated from it to Madinah, after it had been the dearest of lands to them. The people of the Suffah were more than seventy men; the Suffah was a shaded roofed place at the back of the mosque of the Prophet, peace and blessings of Allah be upon him, under which these poor Emigrants slept. As for the clothes they wore in summer and winter, Abu Hurayrah, may Allah be pleased with him, who was one of the people of the Suffah, tells us of them, saying: «ما منهم رجل عليه رداء إما إزار وإما كساء»; for one of them to wear an upper garment (rida') he must wear a lower garment (izar) beneath it; the rida' is today called a suit, and it was also called a hullah; Abu Hurayrah mentions that none of them could find this; rather it was a single garment with which he covered himself from top to bottom, resembling what is today called a short sheet. Abu Hurayrah said: «قد ربطوا في أعناقهم», that is: one of them ties it at his neck as a child ties his garment at his neck; because the garment on him is not enough for him to cut and wear; only its end is at his neck, may Allah be pleased with them. Then Abu Hurayrah said: «فمنها ما يبلغ نصف الساقين», that is: the length of this garment is from the shoulder to the middle of the shins, and it does not reach the ankles. Then he said: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», that is: during the prayer he gathers it around himself so that his private parts are not seen while he bows or prostrates, may Allah, Blessed and Exalted, be pleased with them all. This was the state of many of the Companions, may Allah be pleased with them: they lived in poverty and need and did not incline to this world and its adornment; even when this world was opened to them they were not occupied with it, and they remained in their contentment and abstinence until Allah the Exalted took them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.salah",
+    "s.saw",
+    "s.taala",
+    "s.tabaraka"
+   ],
+   "keptArabic": [
+    "ما منهم رجل عليه رداء إما إزار وإما كساء",
+    "قد ربطوا في أعناقهم",
+    "فمنها ما يبلغ نصف الساقين",
+    "ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3645:benefits",
+   "hadith": "3645",
+   "field": "benefits",
+   "ar": [
+    "جواز لبس الثوب الواحد.",
+    "جواز المبيت في المسجد.",
+    "زهد أهل الصفة وانقطاعهم للعلم والجهاد في سبيل الله.",
+    "فيه دليل على أنه ليس من شرط صحة الصلاة ستر العاتقين.",
+    "حرص المؤمن على ستر عورته.",
+    "فضيلة الصحابة رضي الله عنهم، وصبرهم على الفقر، وضيق الحال، والاجتزاء من اللباس على ما يستر العورة، وقد أثابهم الله على ذلك فاستخلفهم في الأرض، ومكن لهم دينهم وبدلهم من بعد فقرهم غنى، ومن بعد خوفهم أمنا مع ما أعد الله لهم في الآخرة من الثواب في الجنة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3645",
+   "sentences": [
+    "Ẹtọ ni lati wọ aṣọ kan ṣoṣo.",
+    "Ẹtọ ni lati sun moju ninu mọsalasi.",
+    "Ijinna awọn ara Suffah si ayé ati bi wọn ṣe ya ara wọn sọtọ fun imọ ati jihad loju ọna Ọlọhun.",
+    "Ẹri wa ninu rẹ pe bibo ejika mejeeji kii ṣe majẹmu fun ẹtọ irun.",
+    "Itara olugbagbọ lati bo ihoho rẹ.",
+    "Ọla awọn Saabe, ki Ọlọhun yọnu si wọn, ati suuru wọn lori osi ati inira ipo, ati itẹlọrun wọn pẹlu aṣọ ti o bo ihoho; Ọlọhun si san wọn lẹsan fun iyẹn, O fi wọn ṣe arole lori ilẹ, O fi ẹsin wọn rinlẹ fun wọn, O si fi ọrọ rọpo osi wọn, ati «من بعد خوفهم أمنا» (Lẹ́yìn ìbẹ̀rù wọn, dájúdájú Ó máa fi ìfàyàbalẹ̀ dípò rẹ̀ fún wọn) [24:55], pẹlu ohun ti Ọlọhun pese silẹ fun wọn ni ọrun ninu ẹsan ni Alujanna."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Ẹtọ ni lati wọ aṣọ kan ṣoṣo.",
+    "Ẹtọ ni lati sun moju ninu mọsalasi.",
+    "Ijinna awọn ara Suffah si ayé ati bi wọn ṣe ya ara wọn sọtọ fun imọ ati jihad loju ọna Ọlọhun.",
+    "Ẹri wa ninu rẹ pe bibo ejika mejeeji kii ṣe majẹmu fun ẹtọ irun.",
+    "Itara olugbagbọ lati bo ihoho rẹ.",
+    "Ọla awọn Saabe, ki Ọlọhun yọnu si wọn, ati suuru wọn lori osi ati inira ipo, ati itẹlọrun wọn pẹlu aṣọ ti o bo ihoho; Ọlọhun si san wọn lẹsan fun iyẹn, O fi wọn ṣe arole lori ilẹ, O fi ẹsin wọn rinlẹ fun wọn, O si fi ọrọ rọpo osi wọn, ati «من بعد خوفهم أمنا» (Lẹ́yìn ìbẹ̀rù wọn, dájúdájú Ó máa fi ìfàyàbalẹ̀ dípò rẹ̀ fún wọn) [24:55], pẹlu ohun ti Ọlọhun pese silẹ fun wọn ni ọrun ninu ẹsan ni Alujanna."
+   ],
+   "backSentences": [
+    "The permissibility of wearing a single garment.",
+    "The permissibility of spending the night in the mosque.",
+    "The abstinence of the people of the Suffah and their devoting themselves to knowledge and to jihad in the path of Allah.",
+    "In it is a proof that covering the shoulders is not a condition of the validity of the prayer.",
+    "The believer's care to cover his private parts.",
+    "The merit of the Companions, may Allah be pleased with them, their patience with poverty and straitened circumstances, and their being content with clothing that covers the private parts; Allah rewarded them for that: He made them successors in the land, established their religion for them, replaced their poverty with wealth, and «من بعد خوفهم أمنا» (after their fear, He will surely give them security in its place) [24:55], besides the reward Allah has prepared for them in the Hereafter in Paradise."
+   ],
+   "backTranslation": "The permissibility of wearing a single garment. The permissibility of spending the night in the mosque. The abstinence of the people of the Suffah and their devoting themselves to knowledge and to jihad in the path of Allah. In it is a proof that covering the shoulders is not a condition of the validity of the prayer. The believer's care to cover his private parts. The merit of the Companions, may Allah be pleased with them, their patience with poverty and straitened circumstances, and their being content with clothing that covers the private parts; Allah rewarded them for that: He made them successors in the land, established their religion for them, replaced their poverty with wealth, and «من بعد خوفهم أمنا» (after their fear, He will surely give them security in its place) [24:55], besides the reward Allah has prepared for them in the Hereafter in Paradise.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.akhirah",
+    "s.allah",
+    "s.jannah",
+    "s.masjid",
+    "s.mumin",
+    "s.ra",
+    "s.sahabah",
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "من بعد خوفهم أمنا",
+     "sura": 24,
+     "aya": 55,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "Lẹ́yìn ìbẹ̀rù wọn, dájúdájú Ó máa fi ìfàyàbalẹ̀ dípò rẹ̀ fún wọn"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -14173,6 +15148,14 @@
   {
    "id": "3576:sharh",
    "reason": "Sentence 3 quotes a narration of Ahmad and al-Nasa'i, «أن حارثة خَرَج نَظَّارا …», and sentences 7-8 one of al-Bukhari, «أجنة واحدة هي؟ إنها جِنَان كثيرة …», in quotation marks; neither stands in a HadeethEnc Arabic text in our data (the checker asks to declare them or leave the row): hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: the row is left out, as ha left it out in hadith-opus3. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3597:sharh",
+   "reason": "Sentence 5 brings two other narrations in quotation marks, «ألا بَلِّغوا عنَّا قوْمَنا أنا قد لقِيْنَا ربَّنا فَرَضِي عنَّا وأرضَانا» and, from al-Bukhari, «أنهم قد لقوا ربهم، فرَضِى عنهم وأرضاهم», which stand word for word in no HadeethEnc Arabic text in our data (the checker asks to declare them or leave the row): reports with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus3) and am ps ml ta (opus5) left it out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3607:benefits",
+   "reason": "Benefit 2 (sentence 3) gives, unquoted, «لأن العبد رَاعٍ في مال سيده، وهو مسؤول عن رعيته», the words of the hadith «كلكم راع… والعبد راع في مال سيده وهو مسؤول عن رعيته» (al-Bukhari and Muslim), which stands in no HadeethEnc Arabic text in our data (the checker does not flag it: unquoted and under its run threshold); translating it would translate a hadith with no number here (CLAUDE.md §1): decision 37, the row is left out (as ta in this branch). Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
