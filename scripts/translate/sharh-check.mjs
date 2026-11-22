@@ -572,24 +572,80 @@ function ayahWords(q) {
   }
   return out.length ? out : null
 }
-/** 6c: are the words of a declared part the words of the ayat it names, in order, with one word at most left out? */
-export function declaredInAyah(q) {
+/** 6c (the independent review of 710d237d2): a declared part has DECLARED_MIN words or more (or two words that are half
+ *  the ayah or more), DECLARED_MAX at most; the gloss's share of the translation is within GLOSS_RATIO of the part's
+ *  share of the ayah, and it stands where the part stands (centres within GLOSS_SHIFT of the text's length). */
+export const DECLARED_MIN = 3
+export const DECLARED_MAX = 8
+export const DECLARED_SHARE_MIN = 0.5
+export const GLOSS_RATIO = [0.5, 2.2]
+export const GLOSS_SHIFT = 0.2
+/**
+ * 6c: where the words of a declared part stand in the ayat it names, in order, with one word at most left out:
+ * { st, end, skipped, n, N } (token indexes in the ayah, end exclusive; the word left out or null; the part's words and
+ * the ayah's), the first such place, or null.
+ */
+export function declaredMatch(q) {
   const range = ayahWords(q)
   const ws = tokens(q?.ar ?? '').map((t) => t.w)
-  if (!range || ws.length < 2) return false
+  if (!range || ws.length < 2) return null
   const same = (a, b) => a === b || conjunctionForms(a).includes(b) || conjunctionForms(b).includes(a)
   for (let st = 0; st < range.length; st++) {
     let j = st
-    let skipped = 0
+    let skipped = null
     let k = 0
     while (k < ws.length && j < range.length) {
       if (same(ws[k], range[j])) (k++, j++)
-      else if (!skipped && k > 0) (skipped++, j++)
+      else if (skipped === null && k > 0) ((skipped = range[j]), j++)
       else break
     }
-    if (k === ws.length) return true
+    if (k === ws.length) return { st, end: j, skipped, n: ws.length, N: range.length }
   }
-  return false
+  return null
+}
+/** 6c: are the words of a declared part the words of the ayat it names, in order, with one word at most left out? */
+export const declaredInAyah = (q) => declaredMatch(q) !== null
+/** The single Arabic words of a glossary (its terms and its sharh terms), normalised: a word a declared part may leave out. */
+export function glossaryWords(gl) {
+  const out = new Set()
+  for (const t of [...Object.values(gl?.terms ?? {}), ...Object.values(gl?.sharh?.terms ?? {})])
+    for (const f of [t?.ar, ...(t?.arForms ?? [])]) {
+      const ws = tokens(f ?? '').map((x) => x.w)
+      if (ws.length === 1) out.add(ws[0])
+    }
+  return out
+}
+/**
+ * 6c, the review's tightening: the problems of a declared part `q` whose human translation of its ayah is `meaning`, as
+ * messages ([] when it is sound): its size, the word it leaves out (الله or a glossary word), and whether its gloss
+ * `q.text` covers it (whole words of the translation, a share of it near the part's share of the ayah, where it stands).
+ */
+export function declaredProblems(q, meaning, glWords = new Set()) {
+  const m = declaredMatch(q)
+  if (!m) return [`is not the words of ${refOf(q)} in order (one word at most left out)`]
+  const out = []
+  const covered = m.end - m.st
+  if (m.n > DECLARED_MAX) out.push(`has ${m.n} words: a declared part is ${DECLARED_MAX} words at most`)
+  if (m.n < DECLARED_MIN && !(m.n >= 2 && covered / m.N >= DECLARED_SHARE_MIN)) out.push(`has ${m.n} words: a declared part is ${DECLARED_MIN} words or more (or half the ayah)`)
+  if (m.skipped !== null) {
+    const base = conjunctionForms(m.skipped)
+    if (!base.some((w) => w === 'الله' || glWords.has(w))) out.push(`leaves out «${m.skipped}», which is neither الله nor a glossary word`)
+  }
+  const text = typeof q.text === 'string' ? q.text.trim() : ''
+  if (!text || !meaning) return out
+  const lead = /^\s*(\d+\.\s*)?/.exec(meaning)[0].length
+  const L = Math.max(1, meaning.length - lead)
+  const word = (c) => c !== undefined && /[\p{L}\p{M}\p{N}‌‍]/u.test(c)
+  const at = []
+  for (let p = meaning.indexOf(text); p >= 0; p = meaning.indexOf(text, p + 1)) if (!word(meaning[p - 1]) && !word(meaning[p + text.length])) at.push(p)
+  if (!at.length) return [...out, `its gloss «${text.slice(0, 40)}» is not whole words of the translation of ${refOf(q)}`]
+  const ra = covered / m.N
+  const rt = text.length / L
+  if (rt / ra < GLOSS_RATIO[0] || rt / ra > GLOSS_RATIO[1]) out.push(`its gloss «${text.slice(0, 40)}» is ${(rt * 100).toFixed(0)}% of the translation for ${(ra * 100).toFixed(0)}% of the ayah: the gloss answers the part, no less and no more`)
+  const ca = (m.st + m.end) / 2 / m.N
+  const shift = Math.min(...at.map((p) => Math.abs((p - lead + text.length / 2) / L - ca)))
+  if (shift > GLOSS_SHIFT) out.push(`its gloss «${text.slice(0, 40)}» does not stand in the translation where the part stands in ${refOf(q)}`)
+  return out
 }
 const refOf = (q) => (q.ayaTo && (q.suraTo ?? q.sura) === q.sura ? `${q.sura}:${q.aya}-${q.ayaTo}` : q.suraTo ? `${q.sura}:${q.aya}-${q.suraTo}:${q.ayaTo}` : `${q.sura}:${q.aya}`)
 export { refOf as ayahRef }
@@ -844,9 +900,12 @@ export async function checkSharhRow(row, lang, ctx) {
   // 6c. a part of an ayah the checker does not find (under its run threshold, or with a word left out: 3232 «قد جعل لكل شيء
   // قدراً» for 65:3 «قد جعل الله لكل شيء قدرا»), declared { ar, sura, aya, whole: false, declared: true, sourceKey, text }:
   // its Arabic kept in quotation marks, beside the part of the language's human translation it answers (the Sonnet
-  // crossCheck, 22 Nov 2026)
+  // crossCheck, 22 Nov 2026). Tightened by the independent review of 710d237d2 (declaredProblems): DECLARED_MIN to
+  // DECLARED_MAX words, the word left out only الله or a glossary word, the gloss covering the part (its share of the
+  // translation near the part's share of the ayah, where the part stands), one declared part a sentence (a warning beyond)
   const declared = aq.filter((q) => q?.declared === true && !q.whole && typeof q.ar === 'string' && q.ar.trim())
   const declaredAr = declared.map((q) => q.ar)
+  const glWords = glossaryWords(ctx.gl)
   const humanTexts = aq.filter((q) => (q.whole || q.declared === true) && typeof q.text === 'string').map((q) => q.text)
   const translits = aq.filter((q) => !q.whole && typeof q.translit === 'string').map((q) => q.translit)
   // 5c. what the row declares is not the hadith's words though near them (review 14): { ar, why }, in a sentence
@@ -897,20 +956,25 @@ export async function checkSharhRow(row, lang, ctx) {
     }
     // 6b. an ayah the explained hadith itself quotes, kept in Arabic as its words (3506: 4:1, 59:18), may carry its human
     // translation beside the kept Arabic (the Sonnet crossCheck, 22 Nov 2026): ayahQuotes { ar: the kept span byte for
-    // byte, sura, aya, whole: true, kept: true, sourceKey, text }, the whole ayah, its reference and the text verbatim
+    // byte, sura, aya, whole: true, kept: true, sourceKey, text }, the whole ayah, its reference and the text verbatim, the text
+    // the WHOLE of the language's human translation of the ayah, not a piece of it (the review of 710d237d2)
     for (const q of aq.filter((q) => q?.kept === true && x.kept.includes(q.ar))) {
       const range = ayahWords(q)
       if (!q.whole || !range || range.join(' ') !== tokens(q.ar).map((t) => t.w).join(' ')) err(`sentence ${i + 1}: the kept ayah «${String(q.ar).slice(0, 30)}» is not ${refOf(q)} whole`)
       if (!t.includes(refOf(q))) err(`sentence ${i + 1}: no reference ${refOf(q)} for the kept ayah`)
       if (!q.text || !q.sourceKey || !t.includes(q.text)) err(`sentence ${i + 1}: the human translation of ${refOf(q)} is not in the sentence verbatim`)
-      else if (!(ctx.meaning ?? humanMeaning)(lang, { kind: 'ayah', sura: q.sura, aya: q.aya, sourceKey: q.sourceKey }).includes(q.text)) err(`sentence ${i + 1}: «${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
+      else if ((ctx.meaning ?? humanMeaning)(lang, { kind: 'ayah', sura: q.sura, aya: q.aya, sourceKey: q.sourceKey }) !== q.text) err(`sentence ${i + 1}: «${q.text.slice(0, 40)}» is not the whole of ${q.sourceKey} ${q.sura}:${q.aya} in our data (the kept ayah is whole: so is its translation)`)
     }
-    for (const q of declared.filter((q) => x.ar.includes(q.ar) && !x.ayah.some((y) => y.ar === q.ar))) {
-      if (!declaredInAyah(q)) err(`sentence ${i + 1}: the declared part «${q.ar.slice(0, 30)}» is not the words of ${refOf(q)} in order (one word at most left out)`)
+    const declaredHere = declared.filter((q) => x.ar.includes(q.ar) && !x.ayah.some((y) => y.ar === q.ar))
+    // the review of 710d237d2: one declared part a sentence; more are shown to the reviewer
+    if (declaredHere.length > 1) warnings.push(`${where}: sentence ${i + 1}: ${declaredHere.length} declared parts of ayat in one sentence (rule 6c): the reviewer reads each`)
+    for (const q of declaredHere) {
+      const meaning = q.sourceKey ? (ctx.meaning ?? humanMeaning)(lang, { kind: 'ayah', sura: q.sura, aya: q.aya, sourceKey: q.sourceKey }) : ''
+      for (const p of declaredProblems(q, meaning, glWords)) err(`sentence ${i + 1}: the declared part «${q.ar.slice(0, 30)}» ${p}`)
       if (!quotedIn(t, q.ar)) err(`sentence ${i + 1}: the declared part of ${refOf(q)} is not kept in Arabic, byte for byte, inside quotation marks`)
       if (!t.includes(refOf(q))) err(`sentence ${i + 1}: no reference ${refOf(q)} for the declared part`)
       if (!q.text || !q.sourceKey || !t.includes(q.text)) err(`sentence ${i + 1}: the human translation of the part of ${refOf(q)} is not in the sentence verbatim`)
-      else if (!(ctx.meaning ?? humanMeaning)(lang, { kind: 'ayah', sura: q.sura, aya: q.aya, sourceKey: q.sourceKey }).includes(q.text)) err(`sentence ${i + 1}: «${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
+      else if (!meaning.includes(q.text)) err(`sentence ${i + 1}: «${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
     }
     // 7. another hadith, and the other quotes
     for (const y of x.hadith) {

@@ -17,7 +17,7 @@ import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
 import { withoutHumanQuotes } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
-import { analyse, applyKeptMore, conjunctionForms, holdsRun, checkSharh, checkSharhRow, keptShare, KEPT_SHARE_MAX, NEAR_STRICT, OTHER_MIN, QUOTED_RUN, rebuildText, sentencesOf, sharhEntries, sharhGlossaryTerms, skeleton, UNQUOTED_RUN } from '../../scripts/translate/sharh-check.mjs'
+import { analyse, applyKeptMore, conjunctionForms, declaredProblems, DECLARED_MAX, DECLARED_MIN, glossaryWords, holdsRun, checkSharh, checkSharhRow, keptShare, KEPT_SHARE_MAX, NEAR_STRICT, OTHER_MIN, QUOTED_RUN, rebuildText, sentencesOf, sharhEntries, sharhGlossaryTerms, skeleton, UNQUOTED_RUN } from '../../scripts/translate/sharh-check.mjs'
 // @ts-expect-error a plain .mjs script
 import { hadithRows, scopeOf, scopeSets, sharhLangs } from '../../scripts/translate/sharh-scope.mjs'
 // @ts-expect-error a plain .mjs script
@@ -529,10 +529,14 @@ describe.skipIf(!DATA)('A2: what the row declares it keeps, ayah letters, and th
 
 describe.skipIf(!DATA)('A2: an ayah kept as the hadith’s words, and a declared part of an ayah, beside their human translation (the Sonnet crossCheck, 1.3.1)', () => {
   const H2 = 'عن رجل قال: قرأ النبي صلى الله عليه وسلم: {قُلْ هُوَ اللَّهُ أَحَدٌ} ثم سكت.'
+  // the human translations of 65:3 and 39:10 in our data (Sahih International; hausa_gummi, QuranEnc)
+  const S65_3 = 'And will provide for him from where he does not expect. And whoever relies upon Allah - then He is sufficient for him. Indeed, Allah will accomplish His purpose. Allah has already set for everything a [decreed] extent.'
+  const S39_10 = 'Say, "O My servants who have believed, fear your Lord. For those who do good in this world is good, and the earth of Allah is spacious. Indeed, the patient will be given their reward without account."'
+  const HA65_3 = "Kuma Ya arzũta shi daga inda bã ya zato. Kuma wanda ya dõgara ga Allah, to, Allah ne Ma'ishinsa. Lalle Allah Mai iyar da umurninSa ne. Haƙĩƙa Allah Ya sanyama'auni ga dukan kõme."
   const build = async (ar: string, s: string[], extra: Any, ctx: Any) => buildRow(ID, 'sharh', ctx.ar(ID), { s, b: s, ...extra }, await analyse(ar, ID, ctx.ar(ID).hadeeth), ctx.gl) as Any
   it('6b: lets an ayah the hadith itself quotes, kept in Arabic, carry its human translation and reference', { timeout: T }, async () => {
     const ar = 'ثم قرأ في ذلك المجلس سورة قصيرة، فقال: (قُلْ هُوَ اللَّهُ أَحَدٌ).'
-    const ctx = ctxFor('en', { explanation: ar, hadeeth: H2 })
+    const ctx = ctxFor('en', { explanation: ar, hadeeth: H2 }, { '112:1': HUMAN })
     expect((await analyse(ar, ID, H2))[0].kept).toEqual(['قُلْ هُوَ اللَّهُ أَحَدٌ'])
     const q = { ar: 'قُلْ هُوَ اللَّهُ أَحَدٌ', sura: 112, aya: 1, whole: true, kept: true, sourceKey: 'sahih_international', text: HUMAN }
     const s = [`Then he recited a short surah in that gathering, and said: «قُلْ هُوَ اللَّهُ أَحَدٌ» (“${HUMAN}” [112:1]).`]
@@ -540,17 +544,71 @@ describe.skipIf(!DATA)('A2: an ayah kept as the hadith’s words, and a declared
     expect(await joined(await build(ar, ['Then he recited a short surah in that gathering, and said: «قُلْ هُوَ اللَّهُ أَحَدٌ» [112:1].'], { q: [q] }, ctx), 'en', ctx)).toMatch(/not in the sentence verbatim/)
     expect(await joined(await build(ar, s, { q: [{ ...q, kept: undefined }] }, ctx), 'en', ctx)).toMatch(/which the Arabic does not quote/)
     expect(await joined(await build(ar, s, { q: [{ ...q, sura: 113 }] }, ctx), 'en', ctx)).toMatch(/is not 113:1 whole/)
+    // the review of 710d237d2: the text is the WHOLE human translation of the ayah, not a piece of a longer one
+    const longer = ctxFor('en', { explanation: ar, hadeeth: H2 }, { '112:1': `${HUMAN} And …` })
+    expect(await joined(await build(ar, s, { q: [q] }, longer), 'en', longer)).toMatch(/is not the whole of sahih_international 112:1 in our data/)
   })
   it('6c: lets a part of an ayah the checker does not find be declared, kept in Arabic beside the part of its human translation', { timeout: T }, async () => {
     const ar = 'والأمر بيد الله، وقد جعل لكل شيء قدراً.'
-    const TX = 'Allah has set for everything a decreed extent'
-    const ctx = ctxFor('en', { explanation: ar }, { '65:3': `Indeed, ${TX}.` })
+    const TX = 'Allah has already set for everything a [decreed] extent'
+    const ctx = ctxFor('en', { explanation: ar }, { '65:3': S65_3 })
     const q = { ar: 'قد جعل لكل شيء قدراً', sura: 65, aya: 3, whole: false, declared: true, sourceKey: 'sahih_international', text: TX }
     const s = [`The matter is in the hand of Allah, and «قد جعل لكل شيء قدراً» (${TX}) [65:3].`]
     expect(await errorsOf(await build(ar, s, { q: [q] }, ctx), 'en', ctx)).toEqual([])
     expect(await joined(await build(ar, ['The matter is in the hand of Allah, and قد جعل لكل شيء قدراً (' + TX + ') [65:3].'], { q: [q] }, ctx), 'en', ctx)).toMatch(/not kept in Arabic, byte for byte/)
     expect(await joined(await build(ar, s, { q: [{ ...q, text: 'Allah has set a measure' }] }, ctx), 'en', ctx)).toMatch(/not in the sentence verbatim|not in sahih_international/)
     expect(await joined(await build(ar, s, { q: [{ ...q, sura: 1, aya: 2 }] }, ctx), 'en', ctx)).toMatch(/is not the words of 1:2 in order/)
+  })
+  // the independent review of 710d237d2: 6c let any phrase that also stands in some ayah go untranslated by citing it
+  it('6c, tightened: refuses a two-word part with a one-word gloss (the review’s first row)', { timeout: T }, async () => {
+    const ar = 'والصبر عظيم الأجر، فهو بغير حساب.'
+    const ctx = ctxFor('en', { explanation: ar }, { '39:10': S39_10 })
+    const q = { ar: 'بغير حساب', sura: 39, aya: 10, whole: false, declared: true, sourceKey: 'sahih_international', text: 'account' }
+    const s = ['Patience has a great reward, and it is «بغير حساب» (account) [39:10].']
+    expect(await joined(await build(ar, s, { q: [q] }, ctx), 'en', ctx)).toMatch(/has 2 words: a declared part is 3 words or more/)
+  })
+  it('6c, tightened: refuses a gloss that does not answer the part, «Haƙĩƙa» for «جعل لكل شيء» (the review’s second row)', { timeout: T }, async () => {
+    const ar = 'والأمر بيد الله، وقد جعل لكل شيء قدراً.'
+    const ctx = ctxFor('ha', { explanation: ar }, { '65:3': HA65_3 })
+    const q = { ar: 'جعل لكل شيء', sura: 65, aya: 3, whole: false, declared: true, sourceKey: 'hausa_gummi', text: 'Haƙĩƙa' }
+    const s = ["Al'amari gaba ɗaya yana hannun Allah, kuma «جعل لكل شيء» (Haƙĩƙa) qadari [65:3]."]
+    expect(await joined(await build(ar, s, { q: [q] }, ctx), 'ha', ctx)).toMatch(/its gloss «Haƙĩƙa» is \d+% of the translation for \d+% of the ayah/)
+    // the gloss the published row gives (ha 3232:benefits) answers the part
+    const good = { ...q, ar: 'قد جعل لكل شيء قدراً', text: "Haƙĩƙa Allah Ya sanyama'auni ga dukan kõme" }
+    expect(declaredProblems(good, HA65_3, glossaryWords(ctx.gl))).toEqual([])
+  })
+  it('6c, tightened: refuses a long part, even with a fitting gloss (the review’s third row)', { timeout: T }, async () => {
+    const span = 'يا عباد الذين آمنوا اتقوا للذين أحسنوا في هذه الدنيا'
+    const ar = `وقد قال تعالى: ${span}.`
+    const ctx = ctxFor('en', { explanation: ar }, { '39:10': S39_10 })
+    const tx = 'O My servants who have believed, fear your Lord. For those who do good in this world is good'
+    const q = { ar: span, sura: 39, aya: 10, whole: false, declared: true, sourceKey: 'sahih_international', text: tx }
+    const s = [`The Almighty said: «${span}» (${tx}) [39:10].`]
+    const e = await joined(await build(ar, s, { q: [q] }, ctx), 'en', ctx)
+    expect(e).toMatch(/has 10 words: a declared part is 8 words at most/)
+    expect(e).toMatch(/leaves out «ربكم», which is neither الله nor a glossary word/)
+  })
+  it('6c, tightened: the word left out, the gloss’s place, and one declared part a sentence', { timeout: T }, async () => {
+    const gw = glossaryWords(read('scripts/translate/glossary/en.json'))
+    const q65 = { ar: 'قد جعل لكل شيء قدراً', sura: 65, aya: 3, whole: false, declared: true, sourceKey: 'sahih_international', text: 'Allah has already set for everything a [decreed] extent' }
+    expect(declaredProblems(q65, S65_3, gw)).toEqual([])
+    // a gloss from another place of the ayah, near the part's length
+    expect(declaredProblems({ ...q65, text: 'And will provide for him from where he does not expect' }, S65_3, gw).join('\n')).toMatch(/does not stand in the translation where the part stands/)
+    // a gloss cut inside a word
+    expect(declaredProblems({ ...q65, text: 'already set for everything a [decreed] exten' }, S65_3, gw).join('\n')).toMatch(/is not whole words of the translation/)
+    // a word left out that is neither الله nor a glossary word
+    const q39 = { ar: 'إنما يوفى أجرهم بغير حساب', sura: 39, aya: 10, whole: false, declared: true, sourceKey: 'sahih_international', text: 'Indeed, the patient will be given their reward without account' }
+    expect(declaredProblems(q39, S39_10, gw).join('\n')).toMatch(/leaves out «الصابرون»/)
+    expect(DECLARED_MIN).toBe(3)
+    expect(DECLARED_MAX).toBe(8)
+    // two declared parts in one sentence: shown to the reviewer
+    const ar = 'وقد جعل لكل شيء قدراً، ويوفى الصابرون أجرهم بغير حساب.'
+    const ctx = ctxFor('en', { explanation: ar }, { '65:3': S65_3, '39:10': S39_10 })
+    const q39b = { ar: 'يوفى الصابرون أجرهم بغير حساب', sura: 39, aya: 10, whole: false, declared: true, sourceKey: 'sahih_international', text: 'the patient will be given their reward without account' }
+    const s = [`And «قد جعل لكل شيء قدراً» (${q65.text}) [65:3], and «يوفى الصابرون أجرهم بغير حساب» (${q39b.text}) [39:10].`]
+    const r = (await checkSharhRow(await build(ar, s, { q: [q65, q39b] }, ctx), 'en', ctx)) as { errors: string[]; warnings: string[] }
+    expect(r.errors.join('\n')).not.toMatch(/declared part/)
+    expect(r.warnings.join('\n')).toMatch(/2 declared parts of ayat in one sentence/)
   })
 })
 
