@@ -14360,6 +14360,38 @@
    "reviewer": null
   },
   {
+   "id": "quran:4:3",
+   "ar": "وإن خفتم ألا تعدلوا في يتامى النساء اللاتي تحت أيديكم بأن لا تعطوهن مهورهن كغيرهن، فاتركوهن وانكحوا ما طاب لكم من النساء من غيرهن: اثنتين أو ثلاثًا أو أربعًا، فإن خشيتم ألا تعدلوا بينهن فاكتفوا بواحدة، أو بما عندكم من الإماء. ذلك الذي شرعته لكم في اليتيمات والزواج من واحدة إلى أربع، أو الاقتصار على واحدة أو ملك اليمين، أقرب إلى عدم الجَوْرِ والتعدي.",
+   "sentences": [
+    "በእጃችሁ ሥር ባሉት የቲም ሴቶች ጉዳይ እንደሌሎቹ መህሮቻቸውን ባለመስጠት አለማስተካከላችሁን ብትፈሩ እነርሱን ተዉ፤ ከእነርሱም ሌላ “ከሴቶች ለእናንተ የተዋበላችሁን ሁለት ሁለት ሦስት ሦስትም አራት አራትም አግቡ” [አን-ኒሳእ 4:3፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ በመካከላቸው አለማስተካከልንም ብትፈሩ በአንዲት ብቻ ወይም ባሏችሁ ሴት ባሪያዎች ተወሰኑ።",
+    "ይህ በየቲም ሴቶችና ከአንድ እስከ አራት በማግባት፣ ወይም በአንዲት ወይም እጆቻችሁ በያዟቸው ላይ በመወሰን ለእናንተ የደነገግኩት ከበደልና ወሰን ከማለፍ ለመራቅ በጣም የቀረበ ነው።"
+   ],
+   "text": "በእጃችሁ ሥር ባሉት የቲም ሴቶች ጉዳይ እንደሌሎቹ መህሮቻቸውን ባለመስጠት አለማስተካከላችሁን ብትፈሩ እነርሱን ተዉ፤ ከእነርሱም ሌላ “ከሴቶች ለእናንተ የተዋበላችሁን ሁለት ሁለት ሦስት ሦስትም አራት አራትም አግቡ” [አን-ኒሳእ 4:3፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ በመካከላቸው አለማስተካከልንም ብትፈሩ በአንዲት ብቻ ወይም ባሏችሁ ሴት ባሪያዎች ተወሰኑ። ይህ በየቲም ሴቶችና ከአንድ እስከ አራት በማግባት፣ ወይም በአንዲት ወይም እጆቻችሁ በያዟቸው ላይ በመወሰን ለእናንተ የደነገግኩት ከበደልና ወሰን ከማለፍ ለመራቅ በጣም የቀረበ ነው።",
+   "backSentences": [
+    "If you fear that you will not be fair concerning the orphan girls under your hands by not giving them their dowries as others are given, then leave them; and other than them \"marry of the women what has pleased you, two by two, three by three, and four by four\" [4:3, translation of the meanings by Sadiq]; and if you fear that you will not be fair among them, limit yourselves to one only or to the slave women you have.",
+    "This that I have laid down for you concerning the orphan girls and marrying from one to four, or limiting yourselves to one or to those your hands possess, is nearer to keeping away from injustice and overstepping."
+   ],
+   "backTranslation": "If you fear that you will not be fair concerning the orphan girls under your hands by not giving them their dowries as others are given, then leave them; and other than them \"marry of the women what has pleased you, two by two, three by three, and four by four\" [4:3, translation of the meanings by Sadiq]; and if you fear that you will not be fair among them, limit yourselves to one only or to the slave women you have. This that I have laid down for you concerning the orphan girls and marrying from one to four, or limiting yourselves to one or to those your hands possess, is nearer to keeping away from injustice and overstepping.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:3",
+     "sura": 4,
+     "aya": 3,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ከሴቶች ለእናንተ የተዋበላችሁን ሁለት ሁለት ሦስት ሦስትም አራት አራትም አግቡ",
+     "ar": "فَانكِحُوا مَا طَابَ لَكُم مِّنَ النِّسَاءِ مَثْنَىٰ وَثُلَاثَ وَرُبَاعَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:4:4",
    "ar": "وأعطوا النساء مهورهن، عطية واجبة وفريضة لازمة عن طيب نفس منكم. فإن طابت أنفسهن لكم عن شيء من المهر فوهَبْنه لكم فخذوه، وتصرَّفوا فيه، فهو حلال طيب.",
    "sentences": [
@@ -14418,6 +14450,80 @@
    "backTranslation": "And test the orphans under your hands to know their ability to manage their wealth well; when they reach the age of maturity, if you know from them soundness in their religion and the ability to keep their wealth, give it to them; and do not wrong them in the wealth by spending it where it does not belong, by squandering and by hastening to eat it before they take it from you. And whoever among you is a man of wealth, let him hold back by his riches; let him take nothing from the orphan's wealth; and whoever is poor, let him take according to his need at a time of necessity. When you know that they are able to keep their wealth after they reach the age of maturity and you give it to them, call witnesses over them; to make sure that their right reaches them in full; so that they do not deny that. It suffices you that Allah is witness over you, and is the One who examines you for what you did.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:7",
+   "ar": "للذكور -صغارًا أو كبارًا- نصيب شرعه الله فيما تركه الوالدان والأقربون من المال، قليلا كان أو كثيرًا، في أنصبة محددة واضحة فرضها الله عز وجل لهؤلاء، وللنساء كذلك.",
+   "sentences": [
+    "ለወንዶች – ትንንሾችም ይኹኑ ታላላቆች – ወላጆችና የቅርብ ዘመዶች ከተዉት ገንዘብ፣ ጥቂትም ይኹን ብዙ፣ አላህ የደነገገው ድርሻ አላቸው፤ ይህም አላህ – ልቅና የተገባውና ኃያል የሆነው – ለእነዚህ የወሰናቸው የተወሰኑና ግልጽ ድርሻዎች ናቸው፤ ለሴቶችም እንደዚሁ።"
+   ],
+   "text": "ለወንዶች – ትንንሾችም ይኹኑ ታላላቆች – ወላጆችና የቅርብ ዘመዶች ከተዉት ገንዘብ፣ ጥቂትም ይኹን ብዙ፣ አላህ የደነገገው ድርሻ አላቸው፤ ይህም አላህ – ልቅና የተገባውና ኃያል የሆነው – ለእነዚህ የወሰናቸው የተወሰኑና ግልጽ ድርሻዎች ናቸው፤ ለሴቶችም እንደዚሁ።",
+   "backSentences": [
+    "For males – be they young or old – there is a share that Allah has laid down of the wealth that the parents and the close relatives left, be it little or much; and these are fixed and clear shares that Allah – the Glorious and Mighty – has decreed for these; and for women likewise."
+   ],
+   "backTranslation": "For males – be they young or old – there is a share that Allah has laid down of the wealth that the parents and the close relatives left, be it little or much; and these are fixed and clear shares that Allah – the Glorious and Mighty – has decreed for these; and for women likewise.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:8",
+   "ar": "وإذا حضر قسمةَ الميراث أقاربُ الميت ممن لا حقَّ لهم في التركة، أو حضرها من مات آباؤهم وهم صغار، أو مَن لا مال لهم فأعطوهم شيئًا من المال على وجه الاستحباب قبل تقسيم التركة على أصحابها، وقولوا لهم قولا حسنًا غير فاحش ولا قبيح.",
+   "sentences": [
+    "ከውርሱ ድርሻ የሌላቸው የሟቹ ዘመዶች፣ ወይም ልጆች ሳሉ ወላጆቻቸው የሞቱባቸው፣ ወይም ገንዘብ የሌላቸው የውርሱን ክፍፍል በተገኙበት ጊዜ ውርሱ ለባለቤቶቹ ከመከፋፈሉ በፊት ተወዳጅ በኾነ መንገድ ከገንዘቡ አንዳች ነገር ስጧቸው፤ ጸያፍም መጥፎም ያልኾነን መልካም ንግግር ተናገሯቸው።"
+   ],
+   "text": "ከውርሱ ድርሻ የሌላቸው የሟቹ ዘመዶች፣ ወይም ልጆች ሳሉ ወላጆቻቸው የሞቱባቸው፣ ወይም ገንዘብ የሌላቸው የውርሱን ክፍፍል በተገኙበት ጊዜ ውርሱ ለባለቤቶቹ ከመከፋፈሉ በፊት ተወዳጅ በኾነ መንገድ ከገንዘቡ አንዳች ነገር ስጧቸው፤ ጸያፍም መጥፎም ያልኾነን መልካም ንግግር ተናገሯቸው።",
+   "backSentences": [
+    "And when relatives of the deceased who have no share in the estate, or those whose parents died while they were children, or those who have no wealth, are present at the division of the inheritance, give them something of the wealth, as a recommended act, before the estate is divided among its owners; and speak to them good words that are neither obscene nor ugly."
+   ],
+   "backTranslation": "And when relatives of the deceased who have no share in the estate, or those whose parents died while they were children, or those who have no wealth, are present at the division of the inheritance, give them something of the wealth, as a recommended act, before the estate is divided among its owners; and speak to them good words that are neither obscene nor ugly.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:9",
+   "ar": "ولْيَخَفِ الذين لو ماتوا وتركوا من خلفهم أبناء صغارًا ضعافًا خافوا عليهم الظلم والضياع، فليراقبوا الله فيمن تحت أيديهم من اليتامى وغيرهم، وذلك بحفظ أموالهم، وحسن تربيتهم، ودَفْع الأذى عنهم، وليقولوا لهم قولا موافقا للعدل والمعروف.",
+   "sentences": [
+    "እነዚያ ቢሞቱና ከኋላቸው ደካማ ትንንሽ ልጆችን ቢተዉ በእነርሱ ላይ በደልንና መጥፋትን የሚፈሩ ሰዎች ይፍሩ፤ በእጃቸው ሥር ባሉት የቲሞችና በሌሎችም ጉዳይ አላህን ይጠንቀቁ፤ ይህም ገንዘቦቻቸውን በመጠበቅ፣ በመልካም በማሳደግና ጉዳትን ከእነርሱ በመከላከል ነው፤ ፍትሕንና መልካምን የሚስማማ ቃልም ይናገሯቸው።"
+   ],
+   "text": "እነዚያ ቢሞቱና ከኋላቸው ደካማ ትንንሽ ልጆችን ቢተዉ በእነርሱ ላይ በደልንና መጥፋትን የሚፈሩ ሰዎች ይፍሩ፤ በእጃቸው ሥር ባሉት የቲሞችና በሌሎችም ጉዳይ አላህን ይጠንቀቁ፤ ይህም ገንዘቦቻቸውን በመጠበቅ፣ በመልካም በማሳደግና ጉዳትን ከእነርሱ በመከላከል ነው፤ ፍትሕንና መልካምን የሚስማማ ቃልም ይናገሯቸው።",
+   "backSentences": [
+    "Let those fear who, if they died and left behind them weak young children, would fear wrong and ruin for them; let them be mindful of Allah concerning the orphans and others under their hands; and that is by guarding their wealth, raising them well and warding off harm from them; and let them speak to them words that agree with justice and what is right."
+   ],
+   "backTranslation": "Let those fear who, if they died and left behind them weak young children, would fear wrong and ruin for them; let them be mindful of Allah concerning the orphans and others under their hands; and that is by guarding their wealth, raising them well and warding off harm from them; and let them speak to them words that agree with justice and what is right.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:10",
+   "ar": "إن الذين يعْتَدون على أموال اليتامى، فيأخذونها بغير حق، إنما يأكلون نارًا تتأجّج في بطونهم يوم القيامة، وسيدخلون نارا يقاسون حرَّها.",
+   "sentences": [
+    "እነዚያ በየቲሞች ገንዘብ ላይ ወሰን የሚያልፉ፣ ያለ አግባብም የሚወስዷት በትንሣኤ ቀን በሆዶቻቸው ውስጥ የሚቃጠልን እሳት ብቻ ይበላሉ፤ ሙቀቷንም የሚቀምሱባትን እሳት በእርግጥ ይገባሉ።"
+   ],
+   "text": "እነዚያ በየቲሞች ገንዘብ ላይ ወሰን የሚያልፉ፣ ያለ አግባብም የሚወስዷት በትንሣኤ ቀን በሆዶቻቸው ውስጥ የሚቃጠልን እሳት ብቻ ይበላሉ፤ ሙቀቷንም የሚቀምሱባትን እሳት በእርግጥ ይገባሉ።",
+   "backSentences": [
+    "Those who transgress against the wealth of orphans and take it without right eat only a fire that will blaze in their bellies on the Day of Resurrection; and they will surely enter a fire whose heat they will suffer."
+   ],
+   "backTranslation": "Those who transgress against the wealth of orphans and take it without right eat only a fire that will blaze in their bellies on the Day of Resurrection; and they will surely enter a fire whose heat they will suffer.",
+   "glossaryTerms": [
+    "m.qiyamah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
