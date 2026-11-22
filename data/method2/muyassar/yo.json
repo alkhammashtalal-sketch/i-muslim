@@ -9174,6 +9174,446 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:146",
+   "ar": "كثير من الأنبياء السابقين قاتل معهم جموع كثيرة من أصحابهم، فما ضعفوا لِمَا نزل بهم من جروح أو قتل؛ لأن ذلك في سبيل ربهم، وما عَجَزوا، ولا خضعوا لعدوهم، إنما صبروا على ما أصابهم. والله يحب الصابرين.",
+   "sentences": [
+    "Ọ̀pọ̀lọpọ̀ nínú àwọn Ànábì àtijọ́ ni ọ̀pọ̀ ìjọ nínú àwọn alábàárìn wọn bá wọn jagun, wọn kò sì rẹ̀wẹ̀sì nítorí ohun tí ó ṣẹlẹ̀ sí wọn nínú ọgbẹ́ tàbí ikú;",
+    "nítorí pé ìyẹn wà ní ojú ọ̀nà Olúwa wọn; wọn kò sì kọ́lẹ, wọn kò sì tẹríba fún ọ̀tá wọn, ṣùgbọ́n wọ́n ṣe sùúrù lórí ohun tí ó ṣẹlẹ̀ sí wọn.",
+    "“Allāhu sì nífẹ̀ẹ́ àwọn onísùúrù” [Āl ‘Imrān 3:146, ìtumọ̀ al-Ƙur’ān ti Mikail]."
+   ],
+   "text": "Ọ̀pọ̀lọpọ̀ nínú àwọn Ànábì àtijọ́ ni ọ̀pọ̀ ìjọ nínú àwọn alábàárìn wọn bá wọn jagun, wọn kò sì rẹ̀wẹ̀sì nítorí ohun tí ó ṣẹlẹ̀ sí wọn nínú ọgbẹ́ tàbí ikú; nítorí pé ìyẹn wà ní ojú ọ̀nà Olúwa wọn; wọn kò sì kọ́lẹ, wọn kò sì tẹríba fún ọ̀tá wọn, ṣùgbọ́n wọ́n ṣe sùúrù lórí ohun tí ó ṣẹlẹ̀ sí wọn. “Allāhu sì nífẹ̀ẹ́ àwọn onísùúrù” [Āl ‘Imrān 3:146, ìtumọ̀ al-Ƙur’ān ti Mikail].",
+   "backSentences": [
+    "Many of the earlier prophets had many bands of their companions fighting with them, and they did not weaken because of what befell them of wounds or killing;",
+    "because that was in the way of their Lord; and they did not give up, nor did they submit to their enemy, but they were patient over what befell them.",
+    "\"And Allah loves the patient ones\" [3:146, translation of the meanings by Mikail]."
+   ],
+   "backTranslation": "Many of the earlier prophets had many bands of their companions fighting with them, and they did not weaken because of what befell them of wounds or killing; because that was in the way of their Lord; and they did not give up, nor did they submit to their enemy, but they were patient over what befell them. \"And Allah loves the patient ones\" [3:146, translation of the meanings by Mikail].",
+   "glossaryTerms": [
+    "m.nabi",
+    "m.rabb"
+   ],
+   "termExceptions": {
+    "m.allah": "rendered only inside Mikail's human quote of 3:146 («Allāhu», decomposed Unicode in our data)"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:146",
+     "sura": 3,
+     "aya": 146,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu sì nífẹ̀ẹ́ àwọn onísùúrù",
+     "ar": "وَاللَّهُ يُحِبُّ الصَّابِرِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:147",
+   "ar": "وما كان قول هؤلاء الصابرين إلا أن قالوا: ربنا اغفر لنا ذنوبنا، وما وقع منا مِن تجاوزٍ في أمر ديننا، وثبِّت أقدامنا حتى لا نفرَّ من قتال عدونا، وانصرنا على مَن جحد وحدانيتك ونبوة أنبيائك.",
+   "sentences": [
+    "“Kò sì sí ohun kan tí wọ́n sọ tayọ pé wọ́n sọ pé” [Āl ‘Imrān 3:147, ìtumọ̀ al-Ƙur’ān ti Mikail] – àwọn onísùúrù wọ̀nyí –: “Olúwa wa forí àwọn ẹ̀ṣẹ̀ wa àti àṣejù wa nínú ọ̀rọ̀ (àwọn àṣìṣe) wa jìn wá” [Āl ‘Imrān 3:147, ìtumọ̀ al-Ƙur’ān ti Mikail] – ìyẹn ni ìtayọ ààlà tí ó ṣẹlẹ̀ láti ọ̀dọ̀ wa nínú ọ̀rọ̀ ẹ̀sìn wa –, kí O sì fi ẹsẹ̀ wa rinlẹ̀ kí a má baà sá kúrò níbi bíbá ọ̀tá wa jagun, kí O sì ràn wá lọ́wọ́ lórí àwọn tí wọ́n tako jíjẹ́ ọ̀kan Rẹ àti jíjẹ́ Ànábì àwọn Ànábì Rẹ."
+   ],
+   "text": "“Kò sì sí ohun kan tí wọ́n sọ tayọ pé wọ́n sọ pé” [Āl ‘Imrān 3:147, ìtumọ̀ al-Ƙur’ān ti Mikail] – àwọn onísùúrù wọ̀nyí –: “Olúwa wa forí àwọn ẹ̀ṣẹ̀ wa àti àṣejù wa nínú ọ̀rọ̀ (àwọn àṣìṣe) wa jìn wá” [Āl ‘Imrān 3:147, ìtumọ̀ al-Ƙur’ān ti Mikail] – ìyẹn ni ìtayọ ààlà tí ó ṣẹlẹ̀ láti ọ̀dọ̀ wa nínú ọ̀rọ̀ ẹ̀sìn wa –, kí O sì fi ẹsẹ̀ wa rinlẹ̀ kí a má baà sá kúrò níbi bíbá ọ̀tá wa jagun, kí O sì ràn wá lọ́wọ́ lórí àwọn tí wọ́n tako jíjẹ́ ọ̀kan Rẹ àti jíjẹ́ Ànábì àwọn Ànábì Rẹ.",
+   "backSentences": [
+    "\"And there was nothing they said beyond saying\" [3:147, translation of the meanings by Mikail] – these patient ones –: \"O our Lord, pardon our sins and our going too far in our matter (our errors) for us\" [3:147, translation of the meanings by Mikail] – that is, the overstepping that happened from us in the matter of our religion –, and make our feet firm so that we do not flee from fighting our enemy, and help us against those who deny Your oneness and the prophethood of Your prophets."
+   ],
+   "backTranslation": "\"And there was nothing they said beyond saying\" [3:147, translation of the meanings by Mikail] – these patient ones –: \"O our Lord, pardon our sins and our going too far in our matter (our errors) for us\" [3:147, translation of the meanings by Mikail] – that is, the overstepping that happened from us in the matter of our religion –, and make our feet firm so that we do not flee from fighting our enemy, and help us against those who deny Your oneness and the prophethood of Your prophets.",
+   "glossaryTerms": [],
+   "termExceptions": {
+    "m.rabb": "rendered only inside Mikail's human quote of 3:147 («Olúwa wa», decomposed Unicode in our data)"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:147",
+     "sura": 3,
+     "aya": 147,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kò sì sí ohun kan tí wọ́n sọ tayọ pé wọ́n sọ pé",
+     "ar": "وَمَا كَانَ قَوْلَهُمْ إِلَّا أَن قَالُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:147",
+     "sura": 3,
+     "aya": 147,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Olúwa wa forí àwọn ẹ̀ṣẹ̀ wa àti àṣejù wa nínú ọ̀rọ̀ (àwọn àṣìṣe) wa jìn wá",
+     "ar": "رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:148",
+   "ar": "فأعطى الله أولئك الصابرين جزاءهم في الدنيا بالنصر على أعدائهم، وبالتمكين لهم في الأرض، وبالجزاء الحسن العظيم في الآخرة، وهو جنات النعيم. والله يحب كلَّ مَن أحسن عبادته لربه ومعاملته لخلقه.",
+   "sentences": [
+    "Allāhu sì fún àwọn onísùúrù wọ̀nyẹn ní ẹ̀san wọn ní ayé pẹ̀lú ìṣẹ́gun lórí àwọn ọ̀tá wọn, àti fífi ẹsẹ̀ wọn rinlẹ̀ lórí ilẹ̀, àti pẹ̀lú ẹ̀san rere ńlá ní Ọ̀run, èyí ni àwọn Ọgbà Ìdẹ̀ra.",
+    "Allāhu sì nífẹ̀ẹ́ gbogbo ẹni tí ó ṣe ìjọ́sìn rẹ̀ fún Olúwa rẹ̀ dáadáa, tí ó sì ṣe dáadáa nínú ìbálò rẹ̀ pẹ̀lú àwọn ẹ̀dá Rẹ̀."
+   ],
+   "text": "Allāhu sì fún àwọn onísùúrù wọ̀nyẹn ní ẹ̀san wọn ní ayé pẹ̀lú ìṣẹ́gun lórí àwọn ọ̀tá wọn, àti fífi ẹsẹ̀ wọn rinlẹ̀ lórí ilẹ̀, àti pẹ̀lú ẹ̀san rere ńlá ní Ọ̀run, èyí ni àwọn Ọgbà Ìdẹ̀ra. Allāhu sì nífẹ̀ẹ́ gbogbo ẹni tí ó ṣe ìjọ́sìn rẹ̀ fún Olúwa rẹ̀ dáadáa, tí ó sì ṣe dáadáa nínú ìbálò rẹ̀ pẹ̀lú àwọn ẹ̀dá Rẹ̀.",
+   "backSentences": [
+    "And Allah gave those patient ones their reward in this world with victory over their enemies, and establishing them in the land, and with a great good reward in the Hereafter, which is the Gardens of bliss.",
+    "And Allah loves everyone who makes his worship of his Lord excellent, and does well in his dealing with His creatures."
+   ],
+   "backTranslation": "And Allah gave those patient ones their reward in this world with victory over their enemies, and establishing them in the land, and with a great good reward in the Hereafter, which is the Gardens of bliss. And Allah loves everyone who makes his worship of his Lord excellent, and does well in his dealing with His creatures.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:149",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، إن تطيعوا الذين جحدوا ألوهيتي، ولم يؤمنوا برسلي من اليهود والنصارى والمنافقين والمشركين فيما يأمرونكم به وينهونكم عنه، يضلوكم عن طريق الحق، وترتدُّوا عن دينكم، فتعودوا بالخسران المبين والهلاك المحقق.",
+   "sentences": [
+    "Ẹ̀yin tí ẹ gbàgbọ́ nínú Allāhu àti Òjíṣẹ́ Rẹ̀, tí ẹ sì ń ṣiṣẹ́ pẹ̀lú òfin Rẹ̀, tí ẹ bá tẹ̀lé àwọn tí wọ́n tako pé Èmi nìkan ni Ọlọ́hun, tí wọn kò sì gbàgbọ́ nínú àwọn Òjíṣẹ́ Mi, nínú àwọn yẹhudi, àwọn Kristẹni, àwọn ṣọ̀bẹ-ṣèlu àti àwọn ọ̀ṣẹbọ, nínú ohun tí wọ́n ń pa yín láṣẹ àti ohun tí wọ́n ń kọ̀ fún yín, wọn yóò ṣì yín lọ́nà kúrò ní ọ̀nà òdodo, ẹ ó sì padà kúrò nínú ẹ̀sìn yín, ẹ ó sì padà pẹ̀lú òfò tí ó hàn kedere àti ìparun tí ó dájú."
+   ],
+   "text": "Ẹ̀yin tí ẹ gbàgbọ́ nínú Allāhu àti Òjíṣẹ́ Rẹ̀, tí ẹ sì ń ṣiṣẹ́ pẹ̀lú òfin Rẹ̀, tí ẹ bá tẹ̀lé àwọn tí wọ́n tako pé Èmi nìkan ni Ọlọ́hun, tí wọn kò sì gbàgbọ́ nínú àwọn Òjíṣẹ́ Mi, nínú àwọn yẹhudi, àwọn Kristẹni, àwọn ṣọ̀bẹ-ṣèlu àti àwọn ọ̀ṣẹbọ, nínú ohun tí wọ́n ń pa yín láṣẹ àti ohun tí wọ́n ń kọ̀ fún yín, wọn yóò ṣì yín lọ́nà kúrò ní ọ̀nà òdodo, ẹ ó sì padà kúrò nínú ẹ̀sìn yín, ẹ ó sì padà pẹ̀lú òfò tí ó hàn kedere àti ìparun tí ó dájú.",
+   "backSentences": [
+    "O you who believed in Allah and His Messenger and act by His law, if you obey those who deny that I alone am God, and do not believe in My messengers, of the Jews, the Christians, the hypocrites and the polytheists, in what they command you and what they forbid you, they will lead you astray from the path of truth, and you will turn back from your religion, and return with clear loss and certain ruin."
+   ],
+   "backTranslation": "O you who believed in Allah and His Messenger and act by His law, if you obey those who deny that I alone am God, and do not believe in My messengers, of the Jews, the Christians, the hypocrites and the polytheists, in what they command you and what they forbid you, they will lead you astray from the path of truth, and you will turn back from your religion, and return with clear loss and certain ruin.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:151",
+   "ar": "سنقذف في قلوب الذين كفروا أشدَّ الفزع والخوف بسبب إشراكهم بالله آلهة مزعومة، ليس لهم دليل أو برهان على استحقاقها للعبادة مع الله، فحالتهم في الدنيا: رعب وهلع من المؤمنين، أما مكانهم في الآخرة الذي يأوون إليه فهو النار؛ وذلك بسبب ظلمهم وعدوانهم، وساء هذا المقام مقامًا لهم.",
+   "sentences": [
+    "A ó ju ìbẹ̀rù àti ìpáyà tí ó le jùlọ “sínú ọkàn àwọn tó ṣàì gbàgbọ́” [Āl ‘Imrān 3:151, ìtumọ̀ al-Ƙur’ān ti Mikail], nítorí pé wọ́n bá Allāhu wá àwọn ọlọ́hun àfẹnujẹ́, tí wọn kò ní ẹ̀rí tàbí àrídájú kankan pé wọ́n lẹ́tọ̀ọ́ sí ìjọ́sìn pẹ̀lú Allāhu; ipò wọn ní ayé ni ìbẹ̀rù àti ìpáyà àwọn onígbàgbọ́ òdodo, ní ti àyè wọn ní Ọ̀run tí wọn yóò máa padà sí, Iná ni;",
+    "Ìyẹn sì jẹ́ nítorí àbòsí wọn àti ìtayọ wọn; ibùgbé yìí sì burú ní ibùgbé fún wọn."
+   ],
+   "text": "A ó ju ìbẹ̀rù àti ìpáyà tí ó le jùlọ “sínú ọkàn àwọn tó ṣàì gbàgbọ́” [Āl ‘Imrān 3:151, ìtumọ̀ al-Ƙur’ān ti Mikail], nítorí pé wọ́n bá Allāhu wá àwọn ọlọ́hun àfẹnujẹ́, tí wọn kò ní ẹ̀rí tàbí àrídájú kankan pé wọ́n lẹ́tọ̀ọ́ sí ìjọ́sìn pẹ̀lú Allāhu; ipò wọn ní ayé ni ìbẹ̀rù àti ìpáyà àwọn onígbàgbọ́ òdodo, ní ti àyè wọn ní Ọ̀run tí wọn yóò máa padà sí, Iná ni; Ìyẹn sì jẹ́ nítorí àbòsí wọn àti ìtayọ wọn; ibùgbé yìí sì burú ní ibùgbé fún wọn.",
+   "backSentences": [
+    "We will cast the most intense fright and fear \"into the hearts of those who disbelieved\" [3:151, translation of the meanings by Mikail], because they associated with Allah alleged gods, for whom they have no proof or evidence that they deserve worship alongside Allah; their state in this world is fright and terror of the believers, and as for their place in the Hereafter to which they will go, it is the Fire;",
+    "and that is because of their wrongdoing and their transgression; and evil is this abode as an abode for them."
+   ],
+   "backTranslation": "We will cast the most intense fright and fear \"into the hearts of those who disbelieved\" [3:151, translation of the meanings by Mikail], because they associated with Allah alleged gods, for whom they have no proof or evidence that they deserve worship alongside Allah; their state in this world is fright and terror of the believers, and as for their place in the Hereafter to which they will go, it is the Fire; and that is because of their wrongdoing and their transgression; and evil is this abode as an abode for them.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.ibadah",
+    "m.muminun",
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:151",
+     "sura": 3,
+     "aya": 151,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sínú ọkàn àwọn tó ṣàì gbàgbọ́",
+     "ar": "فِي قُلُوبِ الَّذِينَ كَفَرُوا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:152",
+   "ar": "ولقد حقق الله لكم ما وعدكم به من نصر، حين كنتم تقتلون الكفار في غزوة \"أُحد\" بإذنه تعالى، حتى إذا جَبُنتم وضعفتم عن القتال واختلفتم: هل تبقون في مواقعكم أو تتركونها لجمع الغنانم مع مَن يجمعها؟ وعصيتم أمر رسولكم حين أمركم ألا تفارفوا أماكنكم بأي حال، حلَّت بكم الهزيمة من بعد ما أراكم ما تحبون من النصر، وتبيَّن أن منكم مَن يريد الغنائم، وأن منكم مَن يطلب الآخرة وثوابها، ثم صرف الله وجوهكم عن عدوكم؛ ليختبركم، وقد علم الله ندمكم وتوبتكم فعفا عنكم، والله ذو فضل عظيم على المؤمنين.",
+   "sentences": [
+    "Dájúdájú Allāhu ti mú ohun tí Ó ṣe ní àdéhùn fún yín nínú ìṣẹ́gun ṣẹ, nígbà tí ẹ̀ ń pa àwọn aláìgbàgbọ́ ní ogun Uhud pẹ̀lú ìyọ̀ǹda Rẹ̀ – Ẹni gíga –, títí di ìgbà tí ẹ fi ṣojo, tí ẹ sì kọ́lẹ níbi ogun, tí ẹ sì yapa ẹnu: ṣé kí ẹ dúró sí àyè yín ni, tàbí kí ẹ fi wọ́n sílẹ̀ láti kó ọrọ̀-ogun pẹ̀lú àwọn tí ń kó o?",
+    "Ẹ sì yapa àṣẹ Òjíṣẹ́ yín nígbà tí ó pa yín láṣẹ pé kí ẹ má ṣe kúrò ní àyè yín ní ọ̀nàkọnà, àwọn ọ̀tá sì ṣẹ́gun yín “lẹ́yìn tí Allāhu fi ohun tí ẹ nífẹ̀ẹ́ sí hàn yín” [Āl ‘Imrān 3:152, ìtumọ̀ al-Ƙur’ān ti Mikail] – nínú ìṣẹ́gun –, ó sì hàn gbangba pé ẹni tí ń fẹ́ ọrọ̀-ogun wà nínú yín, ẹni tí ń wá Ọ̀run àti ẹ̀san rẹ̀ sì wà nínú yín; lẹ́yìn náà Allāhu yí ojú yín kúrò níbi ọ̀tá yín;",
+    "kí Ó lè dán yín wò; Allāhu sì ti mọ àbámọ̀ yín àti ìronúpìwàdà yín, “Ó sì ti ṣàmójú kúrò fún yín; Allāhu ni Olóore àjùlọ lórí àwọn onígbàgbọ́ òdodo” [Āl ‘Imrān 3:152, ìtumọ̀ al-Ƙur’ān ti Mikail]."
+   ],
+   "text": "Dájúdájú Allāhu ti mú ohun tí Ó ṣe ní àdéhùn fún yín nínú ìṣẹ́gun ṣẹ, nígbà tí ẹ̀ ń pa àwọn aláìgbàgbọ́ ní ogun Uhud pẹ̀lú ìyọ̀ǹda Rẹ̀ – Ẹni gíga –, títí di ìgbà tí ẹ fi ṣojo, tí ẹ sì kọ́lẹ níbi ogun, tí ẹ sì yapa ẹnu: ṣé kí ẹ dúró sí àyè yín ni, tàbí kí ẹ fi wọ́n sílẹ̀ láti kó ọrọ̀-ogun pẹ̀lú àwọn tí ń kó o? Ẹ sì yapa àṣẹ Òjíṣẹ́ yín nígbà tí ó pa yín láṣẹ pé kí ẹ má ṣe kúrò ní àyè yín ní ọ̀nàkọnà, àwọn ọ̀tá sì ṣẹ́gun yín “lẹ́yìn tí Allāhu fi ohun tí ẹ nífẹ̀ẹ́ sí hàn yín” [Āl ‘Imrān 3:152, ìtumọ̀ al-Ƙur’ān ti Mikail] – nínú ìṣẹ́gun –, ó sì hàn gbangba pé ẹni tí ń fẹ́ ọrọ̀-ogun wà nínú yín, ẹni tí ń wá Ọ̀run àti ẹ̀san rẹ̀ sì wà nínú yín; lẹ́yìn náà Allāhu yí ojú yín kúrò níbi ọ̀tá yín; kí Ó lè dán yín wò; Allāhu sì ti mọ àbámọ̀ yín àti ìronúpìwàdà yín, “Ó sì ti ṣàmójú kúrò fún yín; Allāhu ni Olóore àjùlọ lórí àwọn onígbàgbọ́ òdodo” [Āl ‘Imrān 3:152, ìtumọ̀ al-Ƙur’ān ti Mikail].",
+   "backSentences": [
+    "Indeed Allah fulfilled for you what He promised you of victory, when you were killing the disbelievers at the battle of Uhud by His leave – the Exalted –, until when you lost courage and weakened in fighting and disputed: should you stay in your positions or leave them to gather spoils with those gathering them?",
+    "And you disobeyed the command of your Messenger when he commanded you not to leave your places in any case, and the enemy defeated you \"after Allah had shown you what you love\" [3:152, translation of the meanings by Mikail] – of victory –, and it became clear that among you is one who wants spoils, and among you is one who seeks the Hereafter and its reward; then Allah turned your faces away from your enemy;",
+    "so that He might test you; and Allah knew your regret and your repentance, \"and He has pardoned you; Allah is the One of surpassing favour upon the believers\" [3:152, translation of the meanings by Mikail]."
+   ],
+   "backTranslation": "Indeed Allah fulfilled for you what He promised you of victory, when you were killing the disbelievers at the battle of Uhud by His leave – the Exalted –, until when you lost courage and weakened in fighting and disputed: should you stay in your positions or leave them to gather spoils with those gathering them? And you disobeyed the command of your Messenger when he commanded you not to leave your places in any case, and the enemy defeated you \"after Allah had shown you what you love\" [3:152, translation of the meanings by Mikail] – of victory –, and it became clear that among you is one who wants spoils, and among you is one who seeks the Hereafter and its reward; then Allah turned your faces away from your enemy; so that He might test you; and Allah knew your regret and your repentance, \"and He has pardoned you; Allah is the One of surpassing favour upon the believers\" [3:152, translation of the meanings by Mikail].",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.kuffar"
+   ],
+   "termExceptions": {
+    "m.muminun": "rendered only inside Mikail's human quote of 3:152 («àwọn onígbàgbọ́ òdodo», decomposed Unicode in our data)"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:152",
+     "sura": 3,
+     "aya": 152,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "lẹ́yìn tí Allāhu fi ohun tí ẹ nífẹ̀ẹ́ sí hàn yín",
+     "ar": "مِّن بَعْدِ مَا أَرَاكُم مَّا تُحِبُّونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:152",
+     "sura": 3,
+     "aya": 152,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ó sì ti ṣàmójú kúrò fún yín; Allāhu ni Olóore àjùlọ lórí àwọn onígbàgbọ́ òdodo",
+     "ar": "وَلَقَدْ عَفَا عَنكُمْ ۗ وَاللَّهُ ذُو فَضْلٍ عَلَى الْمُؤْمِنِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:153",
+   "ar": "اذكروا -يا أصحاب محمد- ما كان مِن أمركم حين أخذتم تصعدون الجبل هاربين من أعدائكم، ولا تلتفتون إلى أحد لِمَا اعتراكم من الدهشة والخوف والرعب، ورسول الله صلى الله عليه وسلم ثابت في الميدان يناديكم من خلفكم قائلا إليَّ عبادَ الله، وأنتم لا تسمعون ولا تنظرون، فكان جزاؤكم أن أنزل الله بكم ألمًا وضيقًا وغمًّا؛ لكي لا تحزنوا على ما فاتكم من نصر وغنيمة، ولا ما حلَّ بكم من خوف وهزيمة. والله خبير بجميع أعمالكم، لا يخفى عليه منها شيء.",
+   "sentences": [
+    "Ẹ rántí – ẹ̀yin alábàárìn Muhammad – ohun tí ó ṣẹlẹ̀ nípa ọ̀rọ̀ yín nígbà tí ẹ bẹ̀rẹ̀ sí í gun àpáta ní sísá fún àwọn ọ̀tá yín, tí ẹ kò sì bojú wo ẹnikẹ́ni nítorí ìyàlẹ́nu, ẹ̀rù àti ìpáyà tí ó bá yín, nígbà tí Òjíṣẹ́ Allāhu ﷺ dúró ṣinṣin ní ojú ogun, tí ó ń pè yín láti ẹ̀yìn yín pé: Ẹ wá sọ́dọ̀ mi, ẹ̀yin ẹrú Allāhu, tí ẹ̀yin kò sì gbọ́, tí ẹ kò sì wò; ẹ̀san yín sì jẹ́ pé Allāhu sọ ìrora, ìnira àti ìbànújẹ́ kalẹ̀ lé yín lórí;",
+    "“nítorí kí ẹ má baà banújẹ́ lórí ohun tí ó bọ́ fún yín” [Āl ‘Imrān 3:153, ìtumọ̀ al-Ƙur’ān ti Mikail] – nínú ìṣẹ́gun àti ọrọ̀-ogun –, tàbí lórí ohun tí ó ṣẹlẹ̀ sí yín nínú ẹ̀rù àti ìṣẹ́gun lórí yín.",
+    "Allāhu ni Alámọ̀tán nípa gbogbo iṣẹ́ yín, kiní kan kò pamọ́ fún Un nínú rẹ̀."
+   ],
+   "text": "Ẹ rántí – ẹ̀yin alábàárìn Muhammad – ohun tí ó ṣẹlẹ̀ nípa ọ̀rọ̀ yín nígbà tí ẹ bẹ̀rẹ̀ sí í gun àpáta ní sísá fún àwọn ọ̀tá yín, tí ẹ kò sì bojú wo ẹnikẹ́ni nítorí ìyàlẹ́nu, ẹ̀rù àti ìpáyà tí ó bá yín, nígbà tí Òjíṣẹ́ Allāhu ﷺ dúró ṣinṣin ní ojú ogun, tí ó ń pè yín láti ẹ̀yìn yín pé: Ẹ wá sọ́dọ̀ mi, ẹ̀yin ẹrú Allāhu, tí ẹ̀yin kò sì gbọ́, tí ẹ kò sì wò; ẹ̀san yín sì jẹ́ pé Allāhu sọ ìrora, ìnira àti ìbànújẹ́ kalẹ̀ lé yín lórí; “nítorí kí ẹ má baà banújẹ́ lórí ohun tí ó bọ́ fún yín” [Āl ‘Imrān 3:153, ìtumọ̀ al-Ƙur’ān ti Mikail] – nínú ìṣẹ́gun àti ọrọ̀-ogun –, tàbí lórí ohun tí ó ṣẹlẹ̀ sí yín nínú ẹ̀rù àti ìṣẹ́gun lórí yín. Allāhu ni Alámọ̀tán nípa gbogbo iṣẹ́ yín, kiní kan kò pamọ́ fún Un nínú rẹ̀.",
+   "backSentences": [
+    "Remember – O companions of Muhammad – what happened in your affair when you began climbing the mountain fleeing from your enemies, not turning towards anyone because of the bewilderment, fear and terror that seized you, while the Messenger of Allah ﷺ stood firm on the field, calling you from behind you: Come to me, O servants of Allah, and you did not hear and did not look; and your recompense was that Allah sent down upon you pain, distress and grief;",
+    "\"so that you would not grieve over what slipped from you\" [3:153, translation of the meanings by Mikail] – of victory and spoils –, nor over what befell you of fear and defeat.",
+    "Allah is the All-Aware of all your deeds; nothing of them is hidden from Him."
+   ],
+   "backTranslation": "Remember – O companions of Muhammad – what happened in your affair when you began climbing the mountain fleeing from your enemies, not turning towards anyone because of the bewilderment, fear and terror that seized you, while the Messenger of Allah ﷺ stood firm on the field, calling you from behind you: Come to me, O servants of Allah, and you did not hear and did not look; and your recompense was that Allah sent down upon you pain, distress and grief; \"so that you would not grieve over what slipped from you\" [3:153, translation of the meanings by Mikail] – of victory and spoils –, nor over what befell you of fear and defeat. Allah is the All-Aware of all your deeds; nothing of them is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:153",
+     "sura": 3,
+     "aya": 153,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "nítorí kí ẹ má baà banújẹ́ lórí ohun tí ó bọ́ fún yín",
+     "ar": "لِّكَيْلَا تَحْزَنُوا عَلَىٰ مَا فَاتَكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:155",
+   "ar": "إن الذين فرُّوا منكم -يا أصحاب- محمد عن القتال يوم التقى المؤمنون والمشركون في غزوة \"أُحد\"، إنما أوقعهم الشيطان في هذا الذنب ببعض ما عملوا من الذنوب، ولقد تجاوز الله عنهم فلم يعاقبهم. إن الله غفور للمذنبين التائبين، حليم لا يعاجل من عصاه بالعقوبة.",
+   "sentences": [
+    "Dájúdájú àwọn tí wọ́n sá kúrò níbi ogun nínú yín – ẹ̀yin alábàárìn Muhammad – ní ọjọ́ tí àwọn onígbàgbọ́ òdodo àti àwọn ọ̀ṣẹbọ pàdé ní ogun Uhud, aṣ-Ṣaetọ̄n ló kó wọn sínú ẹ̀ṣẹ̀ yìí nítorí apá kan nínú àwọn ẹ̀ṣẹ̀ tí wọ́n ṣe; Allāhu sì ti ṣàmójúkúrò fún wọn, kò sì jẹ wọ́n níyà.",
+    "“Dájúdájú Allāhu ni Aláforíjìn, Aláfaradà” [Āl ‘Imrān 3:155, ìtumọ̀ al-Ƙur’ān ti Mikail] – Aláforíjìn fún àwọn ẹlẹ́ṣẹ̀ tí wọ́n ronú pìwàdà, Aláfaradà tí kì í kánjú fi ìyà jẹ ẹni tí ó ṣẹ̀ Ẹ́ –."
+   ],
+   "text": "Dájúdájú àwọn tí wọ́n sá kúrò níbi ogun nínú yín – ẹ̀yin alábàárìn Muhammad – ní ọjọ́ tí àwọn onígbàgbọ́ òdodo àti àwọn ọ̀ṣẹbọ pàdé ní ogun Uhud, aṣ-Ṣaetọ̄n ló kó wọn sínú ẹ̀ṣẹ̀ yìí nítorí apá kan nínú àwọn ẹ̀ṣẹ̀ tí wọ́n ṣe; Allāhu sì ti ṣàmójúkúrò fún wọn, kò sì jẹ wọ́n níyà. “Dájúdájú Allāhu ni Aláforíjìn, Aláfaradà” [Āl ‘Imrān 3:155, ìtumọ̀ al-Ƙur’ān ti Mikail] – Aláforíjìn fún àwọn ẹlẹ́ṣẹ̀ tí wọ́n ronú pìwàdà, Aláfaradà tí kì í kánjú fi ìyà jẹ ẹni tí ó ṣẹ̀ Ẹ́ –.",
+   "backSentences": [
+    "Truly those of you who fled from the fighting – O companions of Muhammad – on the day the believers and the polytheists met at the battle of Uhud, it was Satan who made them fall into this sin because of some of the sins they had done; and Allah has pardoned them and did not punish them.",
+    "\"Surely Allah is the Oft-Forgiving, the Forbearing\" [3:155, translation of the meanings by Mikail] – forgiving the sinners who repent, forbearing, not hastening to punish whoever disobeys Him –."
+   ],
+   "backTranslation": "Truly those of you who fled from the fighting – O companions of Muhammad – on the day the believers and the polytheists met at the battle of Uhud, it was Satan who made them fall into this sin because of some of the sins they had done; and Allah has pardoned them and did not punish them. \"Surely Allah is the Oft-Forgiving, the Forbearing\" [3:155, translation of the meanings by Mikail] – forgiving the sinners who repent, forbearing, not hastening to punish whoever disobeys Him –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun",
+    "m.shaytan"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:155",
+     "sura": 3,
+     "aya": 155,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dájúdájú Allāhu ni Aláforíjìn, Aláfaradà",
+     "ar": "إِنَّ اللَّهَ غَفُورٌ حَلِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:157",
+   "ar": "ولئن قُتِلتم -أيها المؤمنون- وأنتم تجاهدون في سبيل الله أو متم في أثناء القتال، ليغفرن الله لكم ذنوبكم، وليرحمنكم رحمة من عنده، فتفوزون بجنات النعيم، وذلك خير من الدنيا وما يجمعه أهلها.",
+   "sentences": [
+    "“Dájúdájú tí wọ́n bá pa yín sí ojú-ọ̀nà Allāhu tàbí ẹ kú” [Āl ‘Imrān 3:157, ìtumọ̀ al-Ƙur’ān ti Mikail] – ẹ̀yin onígbàgbọ́ òdodo, nígbà tí ẹ̀ ń jagun ẹ̀sìn, tàbí tí ẹ kú láàrin ogun –, dájúdájú Allāhu yóò forí àwọn ẹ̀ṣẹ̀ yín jìn yín, Yóò sì kẹ yín pẹ̀lú ìkẹ́ láti ọ̀dọ̀ Rẹ̀, ẹ ó sì jèrè àwọn Ọgbà Ìdẹ̀ra; ìyẹn sì lóore ju ayé àti ohun tí àwọn ará rẹ̀ ń kójọ."
+   ],
+   "text": "“Dájúdájú tí wọ́n bá pa yín sí ojú-ọ̀nà Allāhu tàbí ẹ kú” [Āl ‘Imrān 3:157, ìtumọ̀ al-Ƙur’ān ti Mikail] – ẹ̀yin onígbàgbọ́ òdodo, nígbà tí ẹ̀ ń jagun ẹ̀sìn, tàbí tí ẹ kú láàrin ogun –, dájúdájú Allāhu yóò forí àwọn ẹ̀ṣẹ̀ yín jìn yín, Yóò sì kẹ yín pẹ̀lú ìkẹ́ láti ọ̀dọ̀ Rẹ̀, ẹ ó sì jèrè àwọn Ọgbà Ìdẹ̀ra; ìyẹn sì lóore ju ayé àti ohun tí àwọn ará rẹ̀ ń kójọ.",
+   "backSentences": [
+    "\"Surely if you are killed in the way of Allah or you die\" [3:157, translation of the meanings by Mikail] – O believers, while you strive, or you die in the midst of the fighting –, Allah will surely forgive you your sins, and have mercy on you with a mercy from Him, and you will win the Gardens of bliss; and that is better than this world and what its people gather."
+   ],
+   "backTranslation": "\"Surely if you are killed in the way of Allah or you die\" [3:157, translation of the meanings by Mikail] – O believers, while you strive, or you die in the midst of the fighting –, Allah will surely forgive you your sins, and have mercy on you with a mercy from Him, and you will win the Gardens of bliss; and that is better than this world and what its people gather.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:157",
+     "sura": 3,
+     "aya": 157,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dájúdájú tí wọ́n bá pa yín sí ojú-ọ̀nà Allāhu tàbí ẹ kú",
+     "ar": "وَلَئِن قُتِلْتُمْ فِي سَبِيلِ اللَّهِ أَوْ مُتُّمْ",
+     "span": true
+    }
+   ],
+   "hadithExceptions": [
+    {
+     "run": "خير من الدنيا وما",
+     "reason": "the Muyassar's own words «وذلك خير من الدنيا وما يجمعه أهلها», restating the end of ayah 3:157 (خير مما يجمعون); HadeethEnc 2967, 2973 and 66400 have «خير من الدنيا وما عليها/فيها» in sayings on a day of guarding the frontier, a going out at morning or evening for Allah's sake, and the two rak'ahs of Fajr, none of which this sentence quotes (as so, ms, de, pt 3:157)"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:158",
+   "ar": "ولئن انقضت آجالكم في هذه الحياة الدنيا، فمتم على فُرُشكم، أو قتلتم في ساحة القتال، لإلى الله وحده تُحشرون، فيجازيكم بأعمالكم.",
+   "sentences": [
+    "Tí àwọn àkókò yín bá parí nínú ìṣẹ̀mí ayé yìí, tí ẹ kú sórí ibùsùn yín, tàbí tí wọ́n pa yín ní ojú ogun, “dájúdájú ọ̀dọ̀ Allāhu ni wọn máa ko yín jọ sí” [Āl ‘Imrān 3:158, ìtumọ̀ al-Ƙur’ān ti Mikail] – Òun nìkan –, Yóò sì san yín ní ẹ̀san àwọn iṣẹ́ yín."
+   ],
+   "text": "Tí àwọn àkókò yín bá parí nínú ìṣẹ̀mí ayé yìí, tí ẹ kú sórí ibùsùn yín, tàbí tí wọ́n pa yín ní ojú ogun, “dájúdájú ọ̀dọ̀ Allāhu ni wọn máa ko yín jọ sí” [Āl ‘Imrān 3:158, ìtumọ̀ al-Ƙur’ān ti Mikail] – Òun nìkan –, Yóò sì san yín ní ẹ̀san àwọn iṣẹ́ yín.",
+   "backSentences": [
+    "If your terms in this life of the world come to an end, and you die on your beds, or you are killed on the battlefield, \"surely it is to Allah that you will be gathered\" [3:158, translation of the meanings by Mikail] – to Him alone –, and He will requite you for your deeds."
+   ],
+   "backTranslation": "If your terms in this life of the world come to an end, and you die on your beds, or you are killed on the battlefield, \"surely it is to Allah that you will be gathered\" [3:158, translation of the meanings by Mikail] – to Him alone –, and He will requite you for your deeds.",
+   "glossaryTerms": [
+    "m.dunya"
+   ],
+   "termExceptions": {
+    "m.allah": "rendered only inside Mikail's human quote of 3:158 («Allāhu», decomposed Unicode in our data)"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:158",
+     "sura": 3,
+     "aya": 158,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dájúdájú ọ̀dọ̀ Allāhu ni wọn máa ko yín jọ sí",
+     "ar": "لَإِلَى اللَّهِ تُحْشَرُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:159",
+   "ar": "فبرحمة من الله لك ولأصحابك -أيها النبي- منَّ الله عليك فكنت رفيقًا بهم، ولو كنت سيِّئ الخُلق قاسي القلب، لانْصَرَفَ أصحابك من حولك، فلا تؤاخذهم بما كان منهم في غزوة \"أُحد\"، واسأل الله -أيها النبي- أن يغفر لهم، وشاورهم في الأمور التي تحتاج إلى مشورة، فإذا عزمت على أمر من الأمور -بعد الاستشارة- فأَمْضِه معتمدًا على الله وحده، إن الله يحب المتوكلين عليه.",
+   "sentences": [
+    "Nítorí ìkẹ́ láti ọ̀dọ̀ Allāhu fún ìwọ àti àwọn alábàárìn rẹ – ìwọ Ànábì – ni Allāhu fi ṣoore fún ọ, tí o fi jẹ́ onírẹ̀lẹ̀ sí wọn; tí ó bá jẹ́ pé o jẹ́ oníwà burúkú, ọlọ́kàn líle ni, àwọn alábàárìn rẹ ìbá ti túká kúrò ní àyíká rẹ; nítorí náà má ṣe mú wọn nítorí ohun tí ó ṣẹlẹ̀ láti ọ̀dọ̀ wọn ní ogun Uhud, kí o sì tọrọ lọ́wọ́ Allāhu – ìwọ Ànábì – pé kí Ó forí jìn wọ́n, kí o sì bá wọn jíròrò nínú àwọn ọ̀rọ̀ tí ó nílò ìjíròrò; tí o bá sì pinnu lórí ọ̀rọ̀ kan – lẹ́yìn ìjíròrò –, mú un ṣẹ ní gbígbáralé Allāhu nìkan; “Dájúdájú Allāhu nífẹ̀ẹ́ àwọn olùgbáralé E” [Āl ‘Imrān 3:159, ìtumọ̀ al-Ƙur’ān ti Mikail]."
+   ],
+   "text": "Nítorí ìkẹ́ láti ọ̀dọ̀ Allāhu fún ìwọ àti àwọn alábàárìn rẹ – ìwọ Ànábì – ni Allāhu fi ṣoore fún ọ, tí o fi jẹ́ onírẹ̀lẹ̀ sí wọn; tí ó bá jẹ́ pé o jẹ́ oníwà burúkú, ọlọ́kàn líle ni, àwọn alábàárìn rẹ ìbá ti túká kúrò ní àyíká rẹ; nítorí náà má ṣe mú wọn nítorí ohun tí ó ṣẹlẹ̀ láti ọ̀dọ̀ wọn ní ogun Uhud, kí o sì tọrọ lọ́wọ́ Allāhu – ìwọ Ànábì – pé kí Ó forí jìn wọ́n, kí o sì bá wọn jíròrò nínú àwọn ọ̀rọ̀ tí ó nílò ìjíròrò; tí o bá sì pinnu lórí ọ̀rọ̀ kan – lẹ́yìn ìjíròrò –, mú un ṣẹ ní gbígbáralé Allāhu nìkan; “Dájúdájú Allāhu nífẹ̀ẹ́ àwọn olùgbáralé E” [Āl ‘Imrān 3:159, ìtumọ̀ al-Ƙur’ān ti Mikail].",
+   "backSentences": [
+    "Because of a mercy from Allah to you and your companions – O Prophet – Allah favoured you, so that you were gentle with them; had you been of bad character, hard of heart, your companions would have scattered from around you; so do not hold against them what happened from them at the battle of Uhud, and ask Allah – O Prophet – to forgive them, and consult them in the matters that need consultation; and when you have resolved on a matter – after consultation –, carry it out relying on Allah alone; \"surely Allah loves those who rely on Him\" [3:159, translation of the meanings by Mikail]."
+   ],
+   "backTranslation": "Because of a mercy from Allah to you and your companions – O Prophet – Allah favoured you, so that you were gentle with them; had you been of bad character, hard of heart, your companions would have scattered from around you; so do not hold against them what happened from them at the battle of Uhud, and ask Allah – O Prophet – to forgive them, and consult them in the matters that need consultation; and when you have resolved on a matter – after consultation –, carry it out relying on Allah alone; \"surely Allah loves those who rely on Him\" [3:159, translation of the meanings by Mikail].",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:159",
+     "sura": 3,
+     "aya": 159,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dájúdájú Allāhu nífẹ̀ẹ́ àwọn olùgbáralé E",
+     "ar": "إِنَّ اللَّهَ يُحِبُّ الْمُتَوَكِّلِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:160",
+   "ar": "إن يمددكم الله بنصره ومعونته فلا أحد يستطيع أن يغلبكم، وإن يخذلكم فمن هذا الذي يستطيع أن ينصركم من بعد خذلانه لكم؟ وعلى الله وحده فليتوكل المؤمنون.",
+   "sentences": [
+    "Tí Allāhu bá fi ìṣẹ́gun Rẹ̀ àti ìrànlọ́wọ́ Rẹ̀ kún yín lọ́wọ́, kò sí ẹnikẹ́ni tí ó lè borí yín; tí Ó bá sì já yín kulẹ̀, ta ni ẹni tí ó lè ràn yín lọ́wọ́ lẹ́yìn tí Ó ti já yín kulẹ̀?",
+    "“Allāhu ni kí àwọn onígbàgbọ́ òdodo gbáralé” [Āl ‘Imrān 3:160, ìtumọ̀ al-Ƙur’ān ti Mikail] – Òun nìkan –."
+   ],
+   "text": "Tí Allāhu bá fi ìṣẹ́gun Rẹ̀ àti ìrànlọ́wọ́ Rẹ̀ kún yín lọ́wọ́, kò sí ẹnikẹ́ni tí ó lè borí yín; tí Ó bá sì já yín kulẹ̀, ta ni ẹni tí ó lè ràn yín lọ́wọ́ lẹ́yìn tí Ó ti já yín kulẹ̀? “Allāhu ni kí àwọn onígbàgbọ́ òdodo gbáralé” [Āl ‘Imrān 3:160, ìtumọ̀ al-Ƙur’ān ti Mikail] – Òun nìkan –.",
+   "backSentences": [
+    "If Allah supplies you with His victory and His help, no one can overcome you; and if He forsakes you, who is there that can help you after He has forsaken you?",
+    "\"And it is Allah that the believers should rely upon\" [3:160, translation of the meanings by Mikail] – Him alone –."
+   ],
+   "backTranslation": "If Allah supplies you with His victory and His help, no one can overcome you; and if He forsakes you, who is there that can help you after He has forsaken you? \"And it is Allah that the believers should rely upon\" [3:160, translation of the meanings by Mikail] – Him alone –.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "termExceptions": {
+    "m.muminun": "rendered only inside Mikail's human quote of 3:160 («àwọn onígbàgbọ́ òdodo», decomposed Unicode in our data)"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:160",
+     "sura": 3,
+     "aya": 160,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu ni kí àwọn onígbàgbọ́ òdodo gbáralé",
+     "ar": "وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
