@@ -5539,6 +5539,235 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "3624:sharh",
+   "hadith": "3624",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم في هذا الحديث عن فضل المجاهدين في سبيله وأن الله تعالى قد أعَدَّ لهم في الجنة مائة درجة ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3624",
+   "sentences": [
+    "Annabi tsira da amincin Allah su tabbata agare shi yana ba da labari a cikin wannan hadisin game da falalar mayaƙa a tafarkinSa, kuma cewa Allah Maɗaukakin Sarki Ya tanadar musu a cikin Aljanna darajoji ɗari «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Annabi tsira da amincin Allah su tabbata agare shi yana ba da labari a cikin wannan hadisin game da falalar mayaƙa a tafarkinSa, kuma cewa Allah Maɗaukakin Sarki Ya tanadar musu a cikin Aljanna darajoji ɗari «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض».",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells in this hadith of the merit of those who strive in His path, and that Allah the Exalted has prepared for them in Paradise a hundred ranks «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells in this hadith of the merit of those who strive in His path, and that Allah the Exalted has prepared for them in Paradise a hundred ranks «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3624:benefits",
+   "hadith": "3624",
+   "field": "benefits",
+   "ar": [
+    "عظيم ما أعد الله للمجاهدين من جزيل الثواب ورفيع المقامات في الجنة.",
+    "بيان لعظم الجنة، وما فيها من نعيم أعد للمجاهدين في سبيله.",
+    "بيان منازل الجنة وأنها درجات، كل امرئ يأخذ مكانه فيها على قدر عمله.",
+    "في الحديث إشارة إلى أن هذه الدرجة قد يحصل عليها غير المجاهد، وذلك إما بالنية أو بالأعمال الصالحة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3624",
+   "sentences": [
+    "Girman abin da Allah Ya tanadar wa mayaƙa na lada mai yawa da manyan matsayi a cikin Aljanna.",
+    "Bayani game da girman Aljanna, da abin da ke cikinta na ni'ima da aka tanadar wa mayaƙa a tafarkinSa.",
+    "Bayanin matsayoyin Aljanna da cewa su darajoji ne, kowane mutum yana ɗaukar matsayinsa a cikinta gwargwadon aikinsa.",
+    "A cikin hadisin akwai nuni cewa wanda ba mayaƙi ba yana iya samun wannan darajar, ko dai ta hanyar niyya ko ta hanyar ayyuka nagari."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Girman abin da Allah Ya tanadar wa mayaƙa na lada mai yawa da manyan matsayi a cikin Aljanna.",
+    "Bayani game da girman Aljanna, da abin da ke cikinta na ni'ima da aka tanadar wa mayaƙa a tafarkinSa.",
+    "Bayanin matsayoyin Aljanna da cewa su darajoji ne, kowane mutum yana ɗaukar matsayinsa a cikinta gwargwadon aikinsa.",
+    "A cikin hadisin akwai nuni cewa wanda ba mayaƙi ba yana iya samun wannan darajar, ko dai ta hanyar niyya ko ta hanyar ayyuka nagari."
+   ],
+   "backSentences": [
+    "The greatness of what Allah has prepared for the strivers of abundant reward and lofty stations in Paradise.",
+    "A statement of the greatness of Paradise and of the bliss in it prepared for those who strive in His path.",
+    "A statement of the levels of Paradise and that they are ranks; every person takes his place in it according to his deeds.",
+    "In the hadith is an indication that one who is not a striver may attain this rank, either by intention or by righteous deeds."
+   ],
+   "backTranslation": "The greatness of what Allah has prepared for the strivers of abundant reward and lofty stations in Paradise. A statement of the greatness of Paradise and of the bliss in it prepared for those who strive in His path. A statement of the levels of Paradise and that they are ranks; every person takes his place in it according to his deeds. In the hadith is an indication that one who is not a striver may attain this rank, either by intention or by righteous deeds.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.jannah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3625:sharh",
+   "hadith": "3625",
+   "field": "sharh",
+   "ar": "في كل ليلة ساعة يُستجاب فيها الدعاء، فلا يصادفها عبد مسلم لا يدعو فيها بمحرم إلا استجاب الله دعاءه، وهي ثلث الليل الآخر، كما في النصوص الصحيحة الأخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3625",
+   "sentences": [
+    "A kowane dare akwai wata sa'a da ake amsa addu'a a cikinta, babu wani bawa Musulmi da zai dace da ita, ba ya addu'a a cikinta da abin da yake haramun, face Allah Ya amsa addu'arsa, kuma ita ce sulusin ƙarshe na dare, kamar yadda yake a cikin sauran nassoshi ingantattu."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "A kowane dare akwai wata sa'a da ake amsa addu'a a cikinta, babu wani bawa Musulmi da zai dace da ita, ba ya addu'a a cikinta da abin da yake haramun, face Allah Ya amsa addu'arsa, kuma ita ce sulusin ƙarshe na dare, kamar yadda yake a cikin sauran nassoshi ingantattu.",
+   "backSentences": [
+    "In every night is an hour in which supplication is answered; no Muslim servant meets it, not supplicating in it for anything forbidden, but Allah answers his supplication; and it is the last third of the night, as in the other authentic texts."
+   ],
+   "backTranslation": "In every night is an hour in which supplication is answered; no Muslim servant meets it, not supplicating in it for anything forbidden, but Allah answers his supplication; and it is the last third of the night, as in the other authentic texts.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3625:benefits",
+   "hadith": "3625",
+   "field": "benefits",
+   "ar": [
+    "الحث على القيام في الليل، أي ساعة من ساعاته.",
+    "إثبات ساعة الإجابة في كل ليلة، وذلك في الثلث الأخير منها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3625",
+   "sentences": [
+    "Kwaɗaitarwa a kan tsayuwar dare, a kowace sa'a daga cikin sa'o'insa.",
+    "Tabbatar da sa'ar amsawa a kowane dare, kuma hakan yana cikin sulusin ƙarshe nasa."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Kwaɗaitarwa a kan tsayuwar dare, a kowace sa'a daga cikin sa'o'insa.",
+    "Tabbatar da sa'ar amsawa a kowane dare, kuma hakan yana cikin sulusin ƙarshe nasa."
+   ],
+   "backSentences": [
+    "Urging to stand in prayer at night, at any of its hours.",
+    "Affirming the hour of answering in every night, and that is in its last third."
+   ],
+   "backTranslation": "Urging to stand in prayer at night, at any of its hours. Affirming the hour of answering in every night, and that is in its last third.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3633:sharh",
+   "hadith": "3633",
+   "field": "sharh",
+   "ar": "إن من أشدِّ الكذبِ على الله تعالى : أن يَنْسبَ الرجل نفسه إلى غير أبيه الحقيقي أو يَنْسِبَه أحدٌ إلى غير أبيه فيُقِرَّه على ذلك. فهذا من أشدِّ أنواع الكذب، وإن من أعظم الكذب وأشده عند الله تعالى كذلك أن يدعي المرء أنه رأى في المنام شيئًا ولم يره أصلًا، وإن من أعظم الكذب وأشده عند الله تعالى أيضًا أن ينسب للنبي صلى الله عليه وسلم قولًا أو فعلًا أو تقريرًا ولم يوجد منه صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3633",
+   "sentences": [
+    "Lalle daga cikin mafi tsananin ƙarya a kan Allah Maɗaukakin Sarki: mutum ya danganta kansa ga wanda ba mahaifinsa na haƙiƙa ba, ko wani ya danganta shi ga wanda ba mahaifinsa ba sai ya tabbatar masa da hakan.",
+    "Wannan yana daga cikin mafi tsananin nau'o'in ƙarya, kuma lalle daga cikin mafi girman ƙarya kuma mafi tsanani a wurin Allah Maɗaukakin Sarki haka nan, mutum ya yi da'awar cewa ya ga wani abu a mafarki alhali bai gan shi ba ko kaɗan, kuma lalle daga cikin mafi girman ƙarya kuma mafi tsanani a wurin Allah Maɗaukakin Sarki har ila yau, ya danganta wa Annabi tsira da amincin Allah su tabbata agare shi wata magana ko wani aiki ko wata amincewa alhali hakan bai samu daga gare shi tsira da amincin Allah su tabbata agare shi ba."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Lalle daga cikin mafi tsananin ƙarya a kan Allah Maɗaukakin Sarki: mutum ya danganta kansa ga wanda ba mahaifinsa na haƙiƙa ba, ko wani ya danganta shi ga wanda ba mahaifinsa ba sai ya tabbatar masa da hakan. Wannan yana daga cikin mafi tsananin nau'o'in ƙarya, kuma lalle daga cikin mafi girman ƙarya kuma mafi tsanani a wurin Allah Maɗaukakin Sarki haka nan, mutum ya yi da'awar cewa ya ga wani abu a mafarki alhali bai gan shi ba ko kaɗan, kuma lalle daga cikin mafi girman ƙarya kuma mafi tsanani a wurin Allah Maɗaukakin Sarki har ila yau, ya danganta wa Annabi tsira da amincin Allah su tabbata agare shi wata magana ko wani aiki ko wata amincewa alhali hakan bai samu daga gare shi tsira da amincin Allah su tabbata agare shi ba.",
+   "backSentences": [
+    "Among the gravest lies against Allah the Exalted: that a man attributes himself to other than his real father, or someone attributes him to other than his father and he confirms him in that.",
+    "This is among the gravest kinds of lying; and among the greatest and gravest lies with Allah the Exalted likewise is that a person claims he saw something in a dream when he did not see it at all; and among the greatest and gravest lies with Allah the Exalted also is that he attributes to the Prophet, peace and blessings of Allah be upon him, a saying, a deed or an approval that did not come from him, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "Among the gravest lies against Allah the Exalted: that a man attributes himself to other than his real father, or someone attributes him to other than his father and he confirms him in that. This is among the gravest kinds of lying; and among the greatest and gravest lies with Allah the Exalted likewise is that a person claims he saw something in a dream when he did not see it at all; and among the greatest and gravest lies with Allah the Exalted also is that he attributes to the Prophet, peace and blessings of Allah be upon him, a saying, a deed or an approval that did not come from him, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3633:benefits",
+   "hadith": "3633",
+   "field": "benefits",
+   "ar": [
+    "أن الانتساب إلى غير أبيه كبيرة؛لأن فيها تضييعًا للأنساب، وإدخال على الأسر ما ليس منه، ويترتب على ذلك محاذير شرعية كثيرة.",
+    "الكذب في الرؤيا كبيرة؛ لأنه كذِبٌ على الله -تعالى-.",
+    "الكذب على رسول الله -صلى الله عليه وسلم- كبيرة من كبائر الذنوب.",
+    "حرص الإسلام على تربية أتباعه على الصدق في كل الأحوال في النوم واليقظة، ومع الله -تعالى- ومع رسوله -صلى الله عليه وسلم- ومع النفس؛ فالصدق منجاة وطمأنينة وسكينة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3633",
+   "sentences": [
+    "Cewa danganta kai ga wanda ba mahaifinsa ba babban zunubi ne; domin a cikinsa akwai ɓata nasaba, da shigar da wanda ba nasu ba cikin iyalai, kuma hakan yana haifar da abubuwa masu yawa da shari'a ta hana.",
+    "Ƙarya a cikin mafarki babban zunubi ne;",
+    "domin ƙarya ce a kan Allah Maɗaukakin Sarki.",
+    "Ƙarya a kan Manzon Allah tsira da amincin Allah su tabbata agare shi babban zunubi ne daga cikin manyan zunubai.",
+    "Kwaɗayin Musulunci wajen tarbiyyar mabiyansa a kan gaskiya a kowane hali, a barci da farke, da kuma tare da Allah Maɗaukakin Sarki da Manzonsa tsira da amincin Allah su tabbata agare shi da kuma kai;",
+    "domin gaskiya tsira ce da natsuwa da kwanciyar hankali."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": [
+    "Cewa danganta kai ga wanda ba mahaifinsa ba babban zunubi ne; domin a cikinsa akwai ɓata nasaba, da shigar da wanda ba nasu ba cikin iyalai, kuma hakan yana haifar da abubuwa masu yawa da shari'a ta hana.",
+    "Ƙarya a cikin mafarki babban zunubi ne; domin ƙarya ce a kan Allah Maɗaukakin Sarki.",
+    "Ƙarya a kan Manzon Allah tsira da amincin Allah su tabbata agare shi babban zunubi ne daga cikin manyan zunubai.",
+    "Kwaɗayin Musulunci wajen tarbiyyar mabiyansa a kan gaskiya a kowane hali, a barci da farke, da kuma tare da Allah Maɗaukakin Sarki da Manzonsa tsira da amincin Allah su tabbata agare shi da kuma kai; domin gaskiya tsira ce da natsuwa da kwanciyar hankali."
+   ],
+   "backSentences": [
+    "That attributing oneself to other than one's father is a major sin, because in it is the loss of lineages and bringing into families one who is not of them, and many things forbidden by the law follow from it.",
+    "Lying about a dream is a major sin;",
+    "because it is a lie against Allah the Exalted.",
+    "Lying about the Messenger of Allah, peace and blessings of Allah be upon him, is a major sin among the major sins.",
+    "Islam's care to raise its followers on truthfulness in every state, in sleep and wakefulness, with Allah the Exalted, with His Messenger, peace and blessings of Allah be upon him, and with oneself;",
+    "for truthfulness is salvation, reassurance and tranquillity."
+   ],
+   "backTranslation": "That attributing oneself to other than one's father is a major sin, because in it is the loss of lineages and bringing into families one who is not of them, and many things forbidden by the law follow from it. Lying about a dream is a major sin; because it is a lie against Allah the Exalted. Lying about the Messenger of Allah, peace and blessings of Allah be upon him, is a major sin among the major sins. Islam's care to raise its followers on truthfulness in every state, in sleep and wakefulness, with Allah the Exalted, with His Messenger, peace and blessings of Allah be upon him, and with oneself; for truthfulness is salvation, reassurance and tranquillity.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
