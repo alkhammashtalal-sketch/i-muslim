@@ -25,8 +25,9 @@ describe('the takhrij in words, by the key alone', () => {
     for (const t of ['(خ، م)', '(خ, م)', '(م, خ)', '( خ ، م )']) expect(takhrijSaid(t), t).toBe('متفق عليه')
     expect(takhrijSaid('(خ)')).toBe('رواه البخاري')
   })
-  it('a takhrij the key does not hold whole stays as the book writes it (never guessed)', () => {
-    for (const t of ['(م)', '(خ, م, ن)', '(حم)', '(أبو نعيم)', 'صحيح']) expect(takhrijSaid(t)).toBe(t)
+  it('a takhrij the key does not hold whole is not shown at all: no symbol code, nothing guessed (add240 §2)', () => {
+    for (const t of ['(م)', '(خ, م, ن)', '(حم)', '(أبو نعيم)']) expect(takhrijSaid(t)).toBe('')
+    expect(takhrijSaid('صحيح')).toBe('صحيح') // words already in the data are kept
   })
   it('the key says where each entry comes from, and that the book states none', () => {
     expect(key.book_key).toMatch(/^none: /)
@@ -34,7 +35,7 @@ describe('the takhrij in words, by the key alone', () => {
   })
   it('`left` holds exactly the symbols of the takhrijs that stay as written (the list for Talal)', () => {
     const syms = (t: string) => t.replace(/^\(|\)$/g, '').split(/[,،]/).map((s) => s.trim())
-    const left = new Set(list.rows.filter((r) => takhrijSaid(r.takhrij) === r.takhrij).flatMap((r) => syms(r.takhrij)))
+    const left = new Set(list.rows.filter((r) => takhrijSaid(r.takhrij) === '').flatMap((r) => syms(r.takhrij)))
     expect([...key.left].sort()).toEqual([...left].sort())
   })
 })

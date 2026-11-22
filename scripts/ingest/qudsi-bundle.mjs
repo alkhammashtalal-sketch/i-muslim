@@ -34,7 +34,7 @@ if (process.argv.includes('--if-data') && !(fs.existsSync(path.join(DATA, 'proce
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'qudsi-text-'))
 fs.copyFileSync(path.join(ROOT, 'worker/src/qudsi-takhrij.ts'), path.join(tmp, 'qudsi-takhrij.ts'))
 fs.writeFileSync(path.join(tmp, 'qudsi-text.ts'), fs.readFileSync(path.join(ROOT, 'worker/src/qudsi-text.ts'), 'utf8').replace("'./qudsi-takhrij'", "'./qudsi-takhrij.ts'"))
-const { takhrijSaid, narratorLine } = await import(path.join(tmp, 'qudsi-text.ts'))
+const { takhrijSaid, qudsiTakhrij, narratorLine } = await import(path.join(tmp, 'qudsi-text.ts'))
 fs.rmSync(tmp, { recursive: true, force: true })
 
 const book = JSON.parse(fs.readFileSync(path.join(DATA, 'processed/qudsi-1.3.json'), 'utf8'))
@@ -79,20 +79,25 @@ for await (const line of rl) {
 
 // the items as the Worker sends them (worker/src/qudsi.ts qudsiOfDay)
 const parseMore = (s) => (Array.isArray(s) ? s : [])
-const items = book.rows.map((r) => ({
-  n: r.n,
-  text: r.text,
-  grade: r.grade,
-  takhrij: takhrijSaid(r.takhrij),
-  narrator: narratorLine(r.text),
-  more: parseMore(r.more).filter((x) => x && typeof x.text === 'string').map((x) => (x.takhrij ? { ...x, takhrij: takhrijSaid(x.takhrij) } : x)),
-}))
 const he = {}
 for (const r of book.rows) {
   const id = idOf.get(r.n)
   const ar = id && rows.get(`${id}:ar`)
   if (ar) he[r.n] = ar
 }
+// no abbreviation codes (add-on 0072-add240 §2): HadeethEnc's attribution of the matched hadith, else the key's words, else ''
+const saidMore = ({ takhrij, ...x }) => {
+  const said = takhrij ? takhrijSaid(takhrij) : ''
+  return said ? { ...x, takhrij: said } : x
+}
+const items = book.rows.map((r) => ({
+  n: r.n,
+  text: r.text,
+  grade: r.grade,
+  takhrij: qudsiTakhrij(r.takhrij, he[r.n]?.attribution),
+  narrator: narratorLine(r.text),
+  more: parseMore(r.more).filter((x) => x && typeof x.text === 'string').map(saidMore),
+}))
 
 const source = {
   name: 'HadeethEnc',

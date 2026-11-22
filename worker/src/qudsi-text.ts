@@ -1,7 +1,11 @@
 // «الحديث القدسي لليوم» (add-on 0072-add225 §1, decision 251(أ)): what the card shows of a stored row, made from it by
 // rule, never written by a model.
 //   takhrijSaid  the takhrij in words by the key (./qudsi-takhrij.ts): «(خ، م)» → «متفق عليه», «(خ)» → «رواه
-//                البخاري»; a takhrij the key does not hold whole stays as the book writes it.
+//                البخاري»; a takhrij the key does not hold is NOT shown: the abbreviation codes never reach the card
+//                (add-on 0072-add240 §2), the data keeps them; the result is '' then.
+//   qudsiTakhrij what the card shows as takhrij (add240 §2): HadeethEnc's own attribution of the same hadith where the
+//                review matched one, else the key's words, else '' (narrator and grade alone). No book name is written
+//                from memory.
 //   narratorLine the opening of the hadith up to its narrator («عَنْ أَبِي هُرَيْرَةَ رضي الله عنه»): the text's own
 //                words, up to the first word that begins the report («قال», «أن», «يقول», «عن النبي» …), a stray «(»
 //                (where the book's honorific stood, add-on 0072-add224), or after the honorific written out; the dashes
@@ -19,7 +23,13 @@ export function takhrijSaid(takhrij: string): string {
   if (!syms) return takhrij
   const set = new Set(syms)
   const hit = key.said.find((e) => e.symbols.length === set.size && e.symbols.every((s) => set.has(s)))
-  return hit ? hit.words : takhrij
+  return hit ? hit.words : ''
+}
+
+/** The takhrij shown for a hadith (add240 §2): HadeethEnc's attribution (a fixed source, matched by text) first, then
+ *  Talal's two examples by the key, else ''. Never the symbols. */
+export function qudsiTakhrij(takhrij: string, heAttribution?: string | null): string {
+  return heAttribution?.trim() || takhrijSaid(takhrij)
 }
 
 const DIAC = /[ؐ-ًؚ-ٰٟۖ-ۭـ]/g
