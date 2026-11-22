@@ -8339,6 +8339,314 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3433:sharh",
+   "hadith": "3433",
+   "field": "sharh",
+   "ar": "دل الحديث على أن المسلم إذا عطس فعليه أن يحمد الله تعالى ؛ لأن العاطس قد حصل له بالعطاس نعمة ومنفعة بخروج الأبخرة المحْتَقَنَة في دِماغِه التي لو بقيت فيه لأحدثت له أمراضًا عَسِرَة، لذا شُرع له حمد الله تعالى على هذه النعمة، ثم يجب على من يسمعه أن يشمته، بأن يقول له: يرحمك الله، ويرد عليه العاطس بقوله: يهديكم الله ويصلح بالكم، فحصل بالعطاس منفعةٌ عائدة على العاطس وعلى السامع، وهذا من عظيم فضل هذا الدين على الناس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3433",
+   "sentences": [
+    "முஸ்லிம் தும்மினால் உயர்ந்தவனான அல்லாஹ்வைப் புகழ வேண்டும் என்பதை இந்த ஹதீஸ் காட்டுகிறது;",
+    "ஏனெனில், தும்மியவருக்குத் தும்மலின் மூலம் அவரது மூளையில் தேங்கியிருந்த ஆவிகள் வெளியேறுவதால் ஓர் அருட்கொடையும் பயனும் கிடைத்துள்ளது; அவை அதில் தங்கியிருந்தால் அவருக்குக் கடுமையான நோய்களை ஏற்படுத்தியிருக்கும்; எனவே இந்த அருட்கொடைக்காக உயர்ந்தவனான அல்லாஹ்வைப் புகழ்வது அவருக்கு மார்க்கமாக்கப்பட்டது; பின்னர் அதைக் கேட்பவர் அவருக்கு «يرحمك الله» என்று கூறிப் பதிலளிப்பது கடமையாகும்; தும்மியவர் «يهديكم الله ويصلح بالكم» என்று கூறி அவருக்குப் பதிலளிப்பார்; இவ்வாறு தும்மலின் மூலம் தும்மியவருக்கும் கேட்பவருக்கும் திரும்பும் ஒரு பயன் கிடைத்தது; இது மக்கள் மீது இந்த மார்க்கத்தின் மகத்தான சிறப்பில் உள்ளதாகும்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "முஸ்லிம் தும்மினால் உயர்ந்தவனான அல்லாஹ்வைப் புகழ வேண்டும் என்பதை இந்த ஹதீஸ் காட்டுகிறது; ஏனெனில், தும்மியவருக்குத் தும்மலின் மூலம் அவரது மூளையில் தேங்கியிருந்த ஆவிகள் வெளியேறுவதால் ஓர் அருட்கொடையும் பயனும் கிடைத்துள்ளது; அவை அதில் தங்கியிருந்தால் அவருக்குக் கடுமையான நோய்களை ஏற்படுத்தியிருக்கும்; எனவே இந்த அருட்கொடைக்காக உயர்ந்தவனான அல்லாஹ்வைப் புகழ்வது அவருக்கு மார்க்கமாக்கப்பட்டது; பின்னர் அதைக் கேட்பவர் அவருக்கு «يرحمك الله» என்று கூறிப் பதிலளிப்பது கடமையாகும்; தும்மியவர் «يهديكم الله ويصلح بالكم» என்று கூறி அவருக்குப் பதிலளிப்பார்; இவ்வாறு தும்மலின் மூலம் தும்மியவருக்கும் கேட்பவருக்கும் திரும்பும் ஒரு பயன் கிடைத்தது; இது மக்கள் மீது இந்த மார்க்கத்தின் மகத்தான சிறப்பில் உள்ளதாகும்.",
+   "backSentences": [
+    "The hadith shows that the Muslim, when he sneezes, should praise Allah the Exalted;",
+    "because the sneezer has gained by the sneeze a blessing and a benefit through the release of the vapours trapped in his brain, which, had they remained in it, would have caused him difficult illnesses; so praising Allah the Exalted for this blessing was prescribed for him; then it is obligatory upon whoever hears him to respond to him by saying to him: «يرحمك الله», and the sneezer answers him by saying: «يهديكم الله ويصلح بالكم»; so through the sneeze a benefit came that returns to the sneezer and to the hearer, and this is part of the great favour of this religion upon people."
+   ],
+   "backTranslation": "The hadith shows that the Muslim, when he sneezes, should praise Allah the Exalted; because the sneezer has gained by the sneeze a blessing and a benefit through the release of the vapours trapped in his brain, which, had they remained in it, would have caused him difficult illnesses; so praising Allah the Exalted for this blessing was prescribed for him; then it is obligatory upon whoever hears him to respond to him by saying to him: «يرحمك الله», and the sneezer answers him by saying: «يهديكم الله ويصلح بالكم»; so through the sneeze a benefit came that returns to the sneezer and to the hearer, and this is part of the great favour of this religion upon people.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يرحمك الله",
+    "يهديكم الله ويصلح بالكم"
+   ],
+   "keptMore": [
+    {
+     "ar": "يرحمك الله",
+     "why": "speech"
+    },
+    {
+     "ar": "يهديكم الله ويصلح بالكم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3433:benefits",
+   "hadith": "3433",
+   "field": "benefits",
+   "ar": [
+    "السنة أن يقول العاطس: الحمد لله, ويجب على من سمعه بعد حمد الله أن يقول له: يرحمك الله, ويرد العاطس بعدها بقوله: يهديكم الله ويصلح بالكم.",
+    "الزيادة على ما ورد من الأدعية في الحديث غير مشروعة والاتباع خير من الابتداع.",
+    "الحث على مقابلة الدعاء بمثله، والمكافأة على الجميل بالجميل مما يدعم الحب والإخاء.",
+    "الحديث دليل على عظيم نعمة الله على العاطس, ويؤخذ ذلك مما رتب عليه من الخير.",
+    "شرع الله هذه النعم المتواليات في زمن يسير فضلا منه وإحسانا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3433",
+   "sentences": [
+    "தும்மியவர் «الحمد لله» என்று கூறுவது சுன்னா ஆகும்; அதைக் கேட்டவர், அவர் அல்லாஹ்வைப் புகழ்ந்த பின்னர், அவருக்கு «يرحمك الله» என்று கூறுவது கடமையாகும்; அதன் பின்னர் தும்மியவர் «يهديكم الله ويصلح بالكم» என்று கூறிப் பதிலளிப்பார்.",
+    "ஹதீஸில் வந்துள்ள பிரார்த்தனைகளை விட அதிகப்படுத்துவது மார்க்கமாக்கப்படவில்லை; பின்பற்றுவதே புதுமை புகுத்துவதை விடச் சிறந்தது.",
+    "பிரார்த்தனைக்கு அது போன்றதைக் கொண்டு பதிலளிக்கவும், நன்மைக்கு நன்மையைக் கொண்டு கைம்மாறு செய்யவும் தூண்டுதல்; இது அன்பையும் சகோதரத்துவத்தையும் வலுப்படுத்துகிறது.",
+    "தும்மியவர் மீது அல்லாஹ்வின் மகத்தான அருட்கொடைக்கு இந்த ஹதீஸ் சான்றாகும்; அதன் மீது ஏற்படுத்தப்பட்ட நன்மையிலிருந்து இது பெறப்படுகிறது.",
+    "அல்லாஹ் தனது அருளாலும் உபகாரத்தாலும் தொடர்ச்சியான இந்த அருட்கொடைகளைக் குறுகிய நேரத்தில் மார்க்கமாக்கினான்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "தும்மியவர் «الحمد لله» என்று கூறுவது சுன்னா ஆகும்; அதைக் கேட்டவர், அவர் அல்லாஹ்வைப் புகழ்ந்த பின்னர், அவருக்கு «يرحمك الله» என்று கூறுவது கடமையாகும்; அதன் பின்னர் தும்மியவர் «يهديكم الله ويصلح بالكم» என்று கூறிப் பதிலளிப்பார்.",
+    "ஹதீஸில் வந்துள்ள பிரார்த்தனைகளை விட அதிகப்படுத்துவது மார்க்கமாக்கப்படவில்லை; பின்பற்றுவதே புதுமை புகுத்துவதை விடச் சிறந்தது.",
+    "பிரார்த்தனைக்கு அது போன்றதைக் கொண்டு பதிலளிக்கவும், நன்மைக்கு நன்மையைக் கொண்டு கைம்மாறு செய்யவும் தூண்டுதல்; இது அன்பையும் சகோதரத்துவத்தையும் வலுப்படுத்துகிறது.",
+    "தும்மியவர் மீது அல்லாஹ்வின் மகத்தான அருட்கொடைக்கு இந்த ஹதீஸ் சான்றாகும்; அதன் மீது ஏற்படுத்தப்பட்ட நன்மையிலிருந்து இது பெறப்படுகிறது.",
+    "அல்லாஹ் தனது அருளாலும் உபகாரத்தாலும் தொடர்ச்சியான இந்த அருட்கொடைகளைக் குறுகிய நேரத்தில் மார்க்கமாக்கினான்."
+   ],
+   "backSentences": [
+    "The Sunnah is that the sneezer says: «الحمد لله», and it is obligatory upon whoever hears him, after he praises Allah, to say to him: «يرحمك الله», and after that the sneezer answers by saying: «يهديكم الله ويصلح بالكم».",
+    "Adding to the supplications that came in the hadith is not prescribed, and following is better than innovating.",
+    "Urging to answer a supplication with its like and to repay kindness with kindness, which strengthens love and brotherhood.",
+    "The hadith is evidence of Allah's great blessing upon the sneezer, and this is taken from the good that is arranged upon it.",
+    "Allah prescribed these successive blessings in a short time, out of His bounty and kindness."
+   ],
+   "backTranslation": "The Sunnah is that the sneezer says: «الحمد لله», and it is obligatory upon whoever hears him, after he praises Allah, to say to him: «يرحمك الله», and after that the sneezer answers by saying: «يهديكم الله ويصلح بالكم». Adding to the supplications that came in the hadith is not prescribed, and following is better than innovating. Urging to answer a supplication with its like and to repay kindness with kindness, which strengthens love and brotherhood. The hadith is evidence of Allah's great blessing upon the sneezer, and this is taken from the good that is arranged upon it. Allah prescribed these successive blessings in a short time, out of His bounty and kindness.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "الحمد لله",
+    "يرحمك الله",
+    "يهديكم الله ويصلح بالكم"
+   ],
+   "keptMore": [
+    {
+     "ar": "الحمد لله",
+     "why": "speech"
+    },
+    {
+     "ar": "يرحمك الله",
+     "why": "speech"
+    },
+    {
+     "ar": "يهديكم الله ويصلح بالكم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3439:sharh",
+   "hadith": "3439",
+   "field": "sharh",
+   "ar": "بشر النبي صلى الله عليه وسلم خديجة رضي الله عنها بواسطة جبريل -عليه السلام-، بقصر في الجنة من لؤلؤ مجوف ليس فيه أصوات مزعجة وليس فيه تعب، وأم المؤمنين خديجة هي أوَّل امرأة تزوجها النبي صلى الله عليه وسلم ، تزوجها وهو صلى الله عليه وسلم ابن خمس وعشرين سنة، ولها أربعون سنة، وقيل ثمانية وعشرون سنة، وكانت ثيبًا، وولدت له بناته الأربع وأولاده الثلاثة أو الاثنان، ولم يتزوج عليها أحدا حتى ماتت رضي الله عنها ، وكانت امرأة عاقلة ذكية حكيمة، لها مناقب معروفة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3439",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் கதீஜா ரழியல்லாஹு அன்ஹா அவர்களுக்கு ஜிப்ரீல் அலைஹிஸ்ஸலாம் மூலம், குடையப்பட்ட முத்தினாலான, தொந்தரவு தரும் சத்தங்களோ களைப்போ இல்லாத சொர்க்கத்திலுள்ள ஒரு மாளிகை பற்றி நற்செய்தி கூறினார்கள்; நம்பிக்கையாளர்களின் அன்னை கதீஜா அவர்களே நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மணமுடித்த முதல் பெண் ஆவார்; அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் இருபத்தைந்து வயதுடையவர்களாக இருந்தபோது அவரை மணமுடித்தார்கள், அவருக்கு நாற்பது வயது, இருபத்தெட்டு என்றும் கூறப்பட்டுள்ளது; அவர் முன்பு திருமணமானவராக இருந்தார்; அவர்களின் நான்கு பெண் மக்களையும் மூன்று அல்லது இரண்டு ஆண் மக்களையும் அவர் பெற்றெடுத்தார்; அவர் ரழியல்லாஹு அன்ஹா மரணிக்கும் வரை அவர்கள் அவருடன் வேறு யாரையும் மணமுடிக்கவில்லை; அவர் அறிவும் கூர்மையும் ஞானமும் உடைய பெண்ணாக இருந்தார், அவருக்கு அறியப்பட்ட சிறப்புகள் உண்டு."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் கதீஜா ரழியல்லாஹு அன்ஹா அவர்களுக்கு ஜிப்ரீல் அலைஹிஸ்ஸலாம் மூலம், குடையப்பட்ட முத்தினாலான, தொந்தரவு தரும் சத்தங்களோ களைப்போ இல்லாத சொர்க்கத்திலுள்ள ஒரு மாளிகை பற்றி நற்செய்தி கூறினார்கள்; நம்பிக்கையாளர்களின் அன்னை கதீஜா அவர்களே நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மணமுடித்த முதல் பெண் ஆவார்; அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் இருபத்தைந்து வயதுடையவர்களாக இருந்தபோது அவரை மணமுடித்தார்கள், அவருக்கு நாற்பது வயது, இருபத்தெட்டு என்றும் கூறப்பட்டுள்ளது; அவர் முன்பு திருமணமானவராக இருந்தார்; அவர்களின் நான்கு பெண் மக்களையும் மூன்று அல்லது இரண்டு ஆண் மக்களையும் அவர் பெற்றெடுத்தார்; அவர் ரழியல்லாஹு அன்ஹா மரணிக்கும் வரை அவர்கள் அவருடன் வேறு யாரையும் மணமுடிக்கவில்லை; அவர் அறிவும் கூர்மையும் ஞானமும் உடைய பெண்ணாக இருந்தார், அவருக்கு அறியப்பட்ட சிறப்புகள் உண்டு.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, gave Khadijah, may Allah be pleased with her, through Jibril, peace be upon him, the glad tidings of a palace in Paradise of hollow pearl, with no disturbing noises and no toil in it; and the Mother of the Believers Khadijah is the first woman the Prophet, peace and blessings of Allah be upon him, married; he married her when he, peace and blessings of Allah be upon him, was twenty-five years old and she was forty, and it was said twenty-eight; she had been married before, and she bore him his four daughters and his three sons, or two; and he married no one else alongside her until she died, may Allah be pleased with her; and she was a wise, intelligent and sensible woman, with well-known virtues."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, gave Khadijah, may Allah be pleased with her, through Jibril, peace be upon him, the glad tidings of a palace in Paradise of hollow pearl, with no disturbing noises and no toil in it; and the Mother of the Believers Khadijah is the first woman the Prophet, peace and blessings of Allah be upon him, married; he married her when he, peace and blessings of Allah be upon him, was twenty-five years old and she was forty, and it was said twenty-eight; she had been married before, and she bore him his four daughters and his three sons, or two; and he married no one else alongside her until she died, may Allah be pleased with her; and she was a wise, intelligent and sensible woman, with well-known virtues.",
+   "glossaryTerms": [
+    "s.as",
+    "s.jannah",
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3439:benefits",
+   "hadith": "3439",
+   "field": "benefits",
+   "ar": [
+    "فيه دلالة على حسن العهد، وحفظ الود، ورعاية حرمة الصاحب والمعاشر حيًّا وميتًا.",
+    "أن الجنة لا تعب فيها؛ لأنها منزل تشريف وإجلال لا دار تكليف وأعمال.",
+    "استحباب البشارة بالخير؛ لأن فيها تطييبًا لقلب المؤمن.",
+    "يبشر الله -عز وجل- من شاء من عباده بما له في الآخرة بعد موته.",
+    "بيان فضل خديجة بنت خويلد -رضي الله عنها-؛ فهي من السابقين للإسلام، وقد أعانت رسول الله في شِدَّته.",
+    "في الحديث دلالة على عظيم قدر خديجة في نفس رسول الله -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3439",
+   "sentences": [
+    "இதில் நல்ல விசுவாசம், அன்பைப் பேணுதல், தோழர் மற்றும் உடன் வாழ்ந்தவரின் புனிதத்தை உயிருடன் இருக்கும்போதும் இறந்த பின்னரும் கவனித்தல் ஆகியவற்றுக்கான அறிகுறி உள்ளது.",
+    "சொர்க்கத்தில் களைப்பு இல்லை என்பது;",
+    "ஏனெனில் அது கண்ணியமும் மரியாதையும் அளிக்கப்படும் இல்லமாகும், கடமைகளும் செயல்களும் உடைய வீடு அல்ல.",
+    "நன்மையைக் கொண்டு நற்செய்தி கூறுவது விரும்பத்தக்கது;",
+    "ஏனெனில் அதில் முஃமின் ஒருவரின் உள்ளத்திற்கு மகிழ்ச்சி அளித்தல் உள்ளது.",
+    "அல்லாஹ் -அஸ்ஸ வஜல்ல- தனது அடியார்களில் தான் நாடியவருக்கு, அவரது மரணத்திற்குப் பின் மறுமையில் அவருக்கு உள்ளதைப் பற்றி நற்செய்தி கூறுகிறான்.",
+    "கதீஜா பின்த் குவைலித் ரழியல்லாஹு அன்ஹா அவர்களின் சிறப்பைத் தெளிவுபடுத்துதல்;",
+    "ஏனெனில் அவர் இஸ்லாத்தை முதலில் ஏற்றவர்களில் ஒருவர், அல்லாஹ்வின் தூதருக்கு அவர்களின் கடினமான நேரத்தில் உதவினார்.",
+    "அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் உள்ளத்தில் கதீஜா அவர்களுக்கு இருந்த மகத்தான அந்தஸ்துக்கு இந்த ஹதீஸில் அறிகுறி உள்ளது."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8
+   ],
+   "text": [
+    "இதில் நல்ல விசுவாசம், அன்பைப் பேணுதல், தோழர் மற்றும் உடன் வாழ்ந்தவரின் புனிதத்தை உயிருடன் இருக்கும்போதும் இறந்த பின்னரும் கவனித்தல் ஆகியவற்றுக்கான அறிகுறி உள்ளது.",
+    "சொர்க்கத்தில் களைப்பு இல்லை என்பது; ஏனெனில் அது கண்ணியமும் மரியாதையும் அளிக்கப்படும் இல்லமாகும், கடமைகளும் செயல்களும் உடைய வீடு அல்ல.",
+    "நன்மையைக் கொண்டு நற்செய்தி கூறுவது விரும்பத்தக்கது; ஏனெனில் அதில் முஃமின் ஒருவரின் உள்ளத்திற்கு மகிழ்ச்சி அளித்தல் உள்ளது.",
+    "அல்லாஹ் -அஸ்ஸ வஜல்ல- தனது அடியார்களில் தான் நாடியவருக்கு, அவரது மரணத்திற்குப் பின் மறுமையில் அவருக்கு உள்ளதைப் பற்றி நற்செய்தி கூறுகிறான்.",
+    "கதீஜா பின்த் குவைலித் ரழியல்லாஹு அன்ஹா அவர்களின் சிறப்பைத் தெளிவுபடுத்துதல்; ஏனெனில் அவர் இஸ்லாத்தை முதலில் ஏற்றவர்களில் ஒருவர், அல்லாஹ்வின் தூதருக்கு அவர்களின் கடினமான நேரத்தில் உதவினார்.",
+    "அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் உள்ளத்தில் கதீஜா அவர்களுக்கு இருந்த மகத்தான அந்தஸ்துக்கு இந்த ஹதீஸில் அறிகுறி உள்ளது."
+   ],
+   "backSentences": [
+    "In it is an indication of good faithfulness, keeping affection, and honouring the sanctity of the companion and the one lived with, alive and dead.",
+    "That there is no toil in Paradise;",
+    "because it is an abode of honour and reverence, not an abode of obligation and deeds.",
+    "The recommendation of giving glad tidings of good;",
+    "because in it is gladdening the heart of the believer.",
+    "Allah, Mighty and Majestic, gives glad tidings to whom He wills of His servants of what he will have in the Hereafter after his death.",
+    "A statement of the merit of Khadijah bint Khuwaylid, may Allah be pleased with her;",
+    "for she is among the first to Islam, and she helped the Messenger of Allah in his hardship.",
+    "In the hadith is an indication of the great standing of Khadijah in the soul of the Messenger of Allah, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "In it is an indication of good faithfulness, keeping affection, and honouring the sanctity of the companion and the one lived with, alive and dead. That there is no toil in Paradise; because it is an abode of honour and reverence, not an abode of obligation and deeds. The recommendation of giving glad tidings of good; because in it is gladdening the heart of the believer. Allah, Mighty and Majestic, gives glad tidings to whom He wills of His servants of what he will have in the Hereafter after his death. A statement of the merit of Khadijah bint Khuwaylid, may Allah be pleased with her; for she is among the first to Islam, and she helped the Messenger of Allah in his hardship. In the hadith is an indication of the great standing of Khadijah in the soul of the Messenger of Allah, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.azza",
+    "s.islam",
+    "s.jannah",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3445:sharh",
+   "hadith": "3445",
+   "field": "sharh",
+   "ar": "يحكي هذا الحديث سبب تَحمُّل أحد ابني آدم تَبِعَات الدِّماء التي تُهدَر بعده، قيل: قابيل قتل أخاه هابيل حسدا له، فهما أول قاتل ومقتول من ولد آدم؛ فيتحمَّل قابيل نصيبًا من إثم الدماء التي تسفك من بعده؛ لأنه كان أول من سنَّ القتل؛ لأنَّ كل من فعله بعده مُقتدٍ به.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3445",
+   "sentences": [
+    "ஆதமின் இரு மகன்களில் ஒருவர் தமக்குப் பின் சிந்தப்படும் இரத்தத்தின் விளைவுகளைச் சுமப்பதற்கான காரணத்தை இந்த ஹதீஸ் கூறுகிறது; காபீல் தனது சகோதரர் ஹாபீலைப் பொறாமையால் கொன்றார் என்று கூறப்படுகிறது; எனவே ஆதமின் மக்களில் முதல் கொலையாளியும் கொல்லப்பட்டவரும் அவர்கள் இருவரே;",
+    "எனவே தமக்குப் பின் சிந்தப்படும் இரத்தத்தின் பாவத்தில் ஒரு பங்கை காபீல் சுமப்பார்;",
+    "«لأنه كان أول من سنَّ القتل»;",
+    "ஏனெனில் அவருக்குப் பின் அதைச் செய்யும் ஒவ்வொருவரும் அவரைப் பின்பற்றுபவரே."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ஆதமின் இரு மகன்களில் ஒருவர் தமக்குப் பின் சிந்தப்படும் இரத்தத்தின் விளைவுகளைச் சுமப்பதற்கான காரணத்தை இந்த ஹதீஸ் கூறுகிறது; காபீல் தனது சகோதரர் ஹாபீலைப் பொறாமையால் கொன்றார் என்று கூறப்படுகிறது; எனவே ஆதமின் மக்களில் முதல் கொலையாளியும் கொல்லப்பட்டவரும் அவர்கள் இருவரே; எனவே தமக்குப் பின் சிந்தப்படும் இரத்தத்தின் பாவத்தில் ஒரு பங்கை காபீல் சுமப்பார்; «لأنه كان أول من سنَّ القتل»; ஏனெனில் அவருக்குப் பின் அதைச் செய்யும் ஒவ்வொருவரும் அவரைப் பின்பற்றுபவரே.",
+   "backSentences": [
+    "This hadith tells the reason why one of the two sons of Adam bears the consequences of the blood shed after him; it was said: Qabil killed his brother Habil out of envy of him, so they are the first killer and the first killed among the children of Adam;",
+    "so Qabil bears a share of the sin of the blood that is shed after him;",
+    "«لأنه كان أول من سنَّ القتل»;",
+    "because everyone who does it after him is following his example."
+   ],
+   "backTranslation": "This hadith tells the reason why one of the two sons of Adam bears the consequences of the blood shed after him; it was said: Qabil killed his brother Habil out of envy of him, so they are the first killer and the first killed among the children of Adam; so Qabil bears a share of the sin of the blood that is shed after him; «لأنه كان أول من سنَّ القتل»; because everyone who does it after him is following his example.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "لأنه كان أول من سنَّ القتل"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3445:benefits",
+   "hadith": "3445",
+   "field": "benefits",
+   "ar": [
+    "حرمة القتل بغير الحق.",
+    "الترغيب في المحافظة على الأنفس.",
+    "الترهيب من سن السنة السيئة.",
+    "أن من كان قدوة في الشر كان له مثل أوزار من اقتدى به، ومن كان قدوة في الخير كان له مثل أجور من اقتدى به.",
+    "الترهيب من الدعوة إلى الشر بالقول أو الفعل."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3445",
+   "sentences": [
+    "அநியாயமாகக் கொலை செய்வது தடுக்கப்பட்டதாகும்.",
+    "உயிர்களைப் பாதுகாக்க ஆர்வமூட்டுதல்.",
+    "தீய வழிமுறையை ஏற்படுத்துவது குறித்து அச்சமூட்டுதல்.",
+    "தீமையில் முன்மாதிரியாக இருந்தவருக்கு அவரைப் பின்பற்றியவர்களின் பாவச்சுமைகள் போன்றது உண்டு; நன்மையில் முன்மாதிரியாக இருந்தவருக்கு அவரைப் பின்பற்றியவர்களின் கூலிகள் போன்றது உண்டு.",
+    "சொல்லாலோ செயலாலோ தீமையின் பால் அழைப்பது குறித்து அச்சமூட்டுதல்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "அநியாயமாகக் கொலை செய்வது தடுக்கப்பட்டதாகும்.",
+    "உயிர்களைப் பாதுகாக்க ஆர்வமூட்டுதல்.",
+    "தீய வழிமுறையை ஏற்படுத்துவது குறித்து அச்சமூட்டுதல்.",
+    "தீமையில் முன்மாதிரியாக இருந்தவருக்கு அவரைப் பின்பற்றியவர்களின் பாவச்சுமைகள் போன்றது உண்டு; நன்மையில் முன்மாதிரியாக இருந்தவருக்கு அவரைப் பின்பற்றியவர்களின் கூலிகள் போன்றது உண்டு.",
+    "சொல்லாலோ செயலாலோ தீமையின் பால் அழைப்பது குறித்து அச்சமூட்டுதல்."
+   ],
+   "backSentences": [
+    "The prohibition of killing without right.",
+    "Encouraging the preservation of lives.",
+    "Warning against setting an evil practice.",
+    "That whoever is an example in evil has the like of the burdens of those who followed him, and whoever is an example in good has the like of the rewards of those who followed him.",
+    "Warning against calling to evil by word or deed."
+   ],
+   "backTranslation": "The prohibition of killing without right. Encouraging the preservation of lives. Warning against setting an evil practice. That whoever is an example in evil has the like of the burdens of those who followed him, and whoever is an example in good has the like of the rewards of those who followed him. Warning against calling to evil by word or deed.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.sunnah": "«السنة السيئة» here is «an evil practice» a person starts (from سنَّ, as «أول من سنَّ القتل»), not the Prophet's Sunnah; rendered by the word for a practice or way"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "3446:benefits",
    "hadith": "3446",
    "field": "benefits",
