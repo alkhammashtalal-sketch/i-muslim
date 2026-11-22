@@ -12063,6 +12063,441 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:44",
+   "ar": "ألم تعلم -أيها الرسول- أمر اليهود الذين أُعطوا حظًّا من العلم مما جاءهم من التوراة، يستبدلون الضلالة بالهدى، ويتركون ما لديهم من الحجج والبراهين، الدالة على صدق رسالة الرسول محمد صلى الله عليه وسلم، ويتمنون لكم -أيها المؤمنون المهتدون- أن تنحرفوا عن الطريق المستقيم؛ لتكونوا ضالين مثلهم.",
+   "sentences": [
+    "Miyaadan ogeyn – Rasuulow – arrinka Yuhuudda la siiyey qayb cilmi ah oo ka mid ah wixii uga yimid Towraadda? Waxay qaataan habowga iyagoo ka tagaya hanuunka, waxayna ka tagaan xujooyinka iyo caddaymaha ay haystaan ee tilmaamaya runta risaaladda Rasuulka Muxammad ﷺ, waxayna idiin jecel yihiin – mu’miniinta hanuunsanow – inaad ka leexataan jidka toosan;",
+    "si aad u noqotaan kuwo habowsan sidooda oo kale."
+   ],
+   "text": "Miyaadan ogeyn – Rasuulow – arrinka Yuhuudda la siiyey qayb cilmi ah oo ka mid ah wixii uga yimid Towraadda? Waxay qaataan habowga iyagoo ka tagaya hanuunka, waxayna ka tagaan xujooyinka iyo caddaymaha ay haystaan ee tilmaamaya runta risaaladda Rasuulka Muxammad ﷺ, waxayna idiin jecel yihiin – mu’miniinta hanuunsanow – inaad ka leexataan jidka toosan; si aad u noqotaan kuwo habowsan sidooda oo kale.",
+   "backSentences": [
+    "Do you not know – O Messenger – the matter of the Jews who were given a share of knowledge from what came to them of the Torah? They take error, leaving guidance, and they leave the proofs and evidences they have that point to the truth of the message of the Messenger Muhammad ﷺ, and they wish for you – O rightly guided believers – that you turn away from the straight path;",
+    "so that you become astray like them."
+   ],
+   "backTranslation": "Do you not know – O Messenger – the matter of the Jews who were given a share of knowledge from what came to them of the Torah? They take error, leaving guidance, and they leave the proofs and evidences they have that point to the truth of the message of the Messenger Muhammad ﷺ, and they wish for you – O rightly guided believers – that you turn away from the straight path; so that you become astray like them.",
+   "glossaryTerms": [
+    "m.huda",
+    "m.muminun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:45",
+   "ar": "والله سبحانه وتعالى أعلم منكم -أيها المؤمنون- بعداوة هؤلاء اليهود لكم، وكفى بالله وليًّا يتولاكم، وكفى به نصيرًا ينصركم على أعدائكم.",
+   "sentences": [
+    "Alle – Subxaanahu wa Tacaalaa – ayaa idinka ogsoon – mu’miniintow – cadaawadda Yuhuuddan ay idiin qabaan; “Alle ku filan Wali (Xafide) ahaan” [An-Nisaa 4:45, tarjumaadda macnaha ee Yacob] oo idin xannaaneeya, wuxuuna idinku filan yahay gargaare idinka gargaara cadowyadiinna."
+   ],
+   "text": "Alle – Subxaanahu wa Tacaalaa – ayaa idinka ogsoon – mu’miniintow – cadaawadda Yuhuuddan ay idiin qabaan; “Alle ku filan Wali (Xafide) ahaan” [An-Nisaa 4:45, tarjumaadda macnaha ee Yacob] oo idin xannaaneeya, wuxuuna idinku filan yahay gargaare idinka gargaara cadowyadiinna.",
+   "backSentences": [
+    "Allah – Glorified and Exalted is He – knows better than you – O believers – the enmity of these Jews towards you; \"Allah suffices as a Protector (Guardian)\" [4:45, translation of the meanings by Yacob] who takes care of you, and He suffices you as a helper who helps you against your enemies."
+   ],
+   "backTranslation": "Allah – Glorified and Exalted is He – knows better than you – O believers – the enmity of these Jews towards you; \"Allah suffices as a Protector (Guardian)\" [4:45, translation of the meanings by Yacob] who takes care of you, and He suffices you as a helper who helps you against your enemies.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.subhanahu"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:45",
+     "sura": 4,
+     "aya": 45,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle ku filan Wali (Xafide) ahaan",
+     "ar": "وَكَفَىٰ بِاللَّهِ وَلِيًّا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:46",
+   "ar": "من اليهود فريق دأبوا على تبديل كلام الله وتغييره عمَّا هو عليه افتراء على الله، ويقولون للرسول صلى الله عليه وسلم: سمعنا قولك وعصينا أمرك واسمع منَّا لا سمعت، ويقولون: راعنا سمعك أي: افهم عنا وأفهمنا، يلوون ألسنتهم بذلك، وهم يريدون الدعاء عليه بالرعونة حسب لغتهم، والطعن في دين الإسلام. ولو أنهم قالوا: سمعنا وأطعنا، بدل و\"عصينا\"، واسمع دون \"غير مسمع\"، وانظرنا بدل \"راعنا\" لكان ذلك خيرًا لهم عند الله وأعدل قولا ولكن الله طردهم من رحمته؛ بسبب كفرهم وجحودهم نبوة محمد صلى الله عليه وسلم، فلا يصدقون بالحق إلا تصديقًا قليلا لا ينفعهم.",
+   "sentences": [
+    "Yuhuudda waxaa ka mid ah koox caado ka dhigatay beddelidda hadalka Alle iyo ka leexinta sidii uu ahaa, iyagoo been ku abuuraya Alle, waxayna Rasuulka ﷺ ku dhahaan: Waan maqalnay hadalkaaga, waana caasinnay amarkaaga, nagana maqal, yaadan maqlin; waxayna dhahaan: Raacinaa – oo ah: maqalkaaga noo yeel, naga fahan oo na fahansii –, iyagoo carrabkooda ku qalloocinaya, waxayna ula jeedaan inay ku habaaraan doqonnimo sida luqaddooda ku jirta, iyo inay ku duraan diinta Islaamka.",
+    "Hadday “odhan lahaayeen (taa beddelkeed): Waan maqallay waana adeecnay” [An-Nisaa 4:46, tarjumaadda macnaha ee Yacob] – halkii ay odhan lahaayeen 'waana caasinnay' –, iyo 'maqal' halkii 'yaadan maqlin', iyo 'na eeg' halkii 'Raacinaa', taasi “baa u khayr badnaan lahayd oo u toosnaan lahayd” [An-Nisaa 4:46, tarjumaadda macnaha ee Yacob] – Alle agtiisa, hadal ahaanna u cadaalad badnaan lahayd –; laakiin Alle wuu ka fogeeyey naxariistiisa;",
+    "gaalnimadooda iyo diidmadooda nabinimada Muxammad ﷺ darteed; marka ma rumeeyaan xaqa, rumayn yar oo aan waxba u tarayn mooyee."
+   ],
+   "text": "Yuhuudda waxaa ka mid ah koox caado ka dhigatay beddelidda hadalka Alle iyo ka leexinta sidii uu ahaa, iyagoo been ku abuuraya Alle, waxayna Rasuulka ﷺ ku dhahaan: Waan maqalnay hadalkaaga, waana caasinnay amarkaaga, nagana maqal, yaadan maqlin; waxayna dhahaan: Raacinaa – oo ah: maqalkaaga noo yeel, naga fahan oo na fahansii –, iyagoo carrabkooda ku qalloocinaya, waxayna ula jeedaan inay ku habaaraan doqonnimo sida luqaddooda ku jirta, iyo inay ku duraan diinta Islaamka. Hadday “odhan lahaayeen (taa beddelkeed): Waan maqallay waana adeecnay” [An-Nisaa 4:46, tarjumaadda macnaha ee Yacob] – halkii ay odhan lahaayeen 'waana caasinnay' –, iyo 'maqal' halkii 'yaadan maqlin', iyo 'na eeg' halkii 'Raacinaa', taasi “baa u khayr badnaan lahayd oo u toosnaan lahayd” [An-Nisaa 4:46, tarjumaadda macnaha ee Yacob] – Alle agtiisa, hadal ahaanna u cadaalad badnaan lahayd –; laakiin Alle wuu ka fogeeyey naxariistiisa; gaalnimadooda iyo diidmadooda nabinimada Muxammad ﷺ darteed; marka ma rumeeyaan xaqa, rumayn yar oo aan waxba u tarayn mooyee.",
+   "backSentences": [
+    "Among the Jews is a group who made it their habit to alter the speech of Allah and change it from what it is, inventing lies against Allah, and they say to the Messenger ﷺ: We have heard your words and disobeyed your command, and hear from us, may you not hear; and they say: Ra'ina – meaning: lend us your hearing, understand us and make us understand –, twisting their tongues with it, intending to invoke folly upon him according to their language, and to attack the religion of Islam.",
+    "If \"they had said (instead of that): We heard and we obeyed\" [4:46, translation of the meanings by Yacob] – instead of saying 'and we disobeyed' –, and 'hear' instead of 'may you not hear', and 'look at us' instead of 'Ra'ina', that \"it was going to be more good for them and straighter\" [4:46, translation of the meanings by Yacob] – with Allah, and more just in speech –; but Allah drove them away from His mercy;",
+    "because of their disbelief and their denial of the prophethood of Muhammad ﷺ; so they do not believe in the truth, except with a little belief that does not benefit them."
+   ],
+   "backTranslation": "Among the Jews is a group who made it their habit to alter the speech of Allah and change it from what it is, inventing lies against Allah, and they say to the Messenger ﷺ: We have heard your words and disobeyed your command, and hear from us, may you not hear; and they say: Ra'ina – meaning: lend us your hearing, understand us and make us understand –, twisting their tongues with it, intending to invoke folly upon him according to their language, and to attack the religion of Islam. If \"they had said (instead of that): We heard and we obeyed\" [4:46, translation of the meanings by Yacob] – instead of saying 'and we disobeyed' –, and 'hear' instead of 'may you not hear', and 'look at us' instead of 'Ra'ina', that \"it was going to be more good for them and straighter\" [4:46, translation of the meanings by Yacob] – with Allah, and more just in speech –; but Allah drove them away from His mercy; because of their disbelief and their denial of the prophethood of Muhammad ﷺ; so they do not believe in the truth, except with a little belief that does not benefit them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:46",
+     "sura": 4,
+     "aya": 46,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "odhan lahaayeen (taa beddelkeed): Waan maqallay waana adeecnay",
+     "ar": "وَلَوْ أَنَّهُمْ قَالُوا سَمِعْنَا وَأَطَعْنَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:46",
+     "sura": 4,
+     "aya": 46,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "baa u khayr badnaan lahayd oo u toosnaan lahayd",
+     "ar": "لَكَانَ خَيْرًا لَّهُمْ وَأَقْوَمَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:47",
+   "ar": "يا أهل الكتاب، صدِّقوا واعملوا بما نزَّلنا من القرآن، مصدقًا لما معكم من الكتب من قبل أن نأخذكم بسوء صنيعكم، فنمحو الوجوه ونحولها قِبَلَ الظهور، أو نلعن هؤلاء المفسدين بمسخهم قردة وخنازير، كما لعنَّا اليهود مِن أصحاب السبت، الذين نُهوا عن الصيد فيه فلم ينتهوا، فغضب الله عليهم، وطردهم من رحمته، وكان أمر الله نافذًا في كل حال.",
+   "sentences": [
+    "Ehlul Kitaabow, “Rumeeya waxaan soo dejinnay (Qur’aanka) ee xaqiijin waxaad haysataan (Towraadda iyo Injiilka)” [An-Nisaa 4:47, tarjumaadda macnaha ee Yacob] – rumeeya oo ku camal fala Qur’aanka aan soo dejinnay, ee xaqiijinaya kutubta aad haysataan –, “ka hor inta aanaan malaasin wajiyo markaas aan u celin dhabarradooda dushoood” [An-Nisaa 4:47, tarjumaadda macnaha ee Yacob] – inaan idinku qabanno falkiinna xun, oo aan wejiyada tirtirno oo aan u wareejinno xagga dhabarrada –, “ama aan u nacladin sidaan u nacladnay Sabti-jabiyayaashii” [An-Nisaa 4:47, tarjumaadda macnaha ee Yacob] – inaan kuwan fasaadiyey ku nacladno inaan u beddelno daanyeerro iyo doofaarro, sidaan u nacladnay Yuhuuddii Sabtida, ee laga reebay ugaarsiga maalintaas oo aan joojin, markaas Alle u cadhooday oo ka fogeeyey naxariistiisa –; “Amarka Alle waa mid abad fula” [An-Nisaa 4:47, tarjumaadda macnaha ee Yacob] – xaal kasta –."
+   ],
+   "text": "Ehlul Kitaabow, “Rumeeya waxaan soo dejinnay (Qur’aanka) ee xaqiijin waxaad haysataan (Towraadda iyo Injiilka)” [An-Nisaa 4:47, tarjumaadda macnaha ee Yacob] – rumeeya oo ku camal fala Qur’aanka aan soo dejinnay, ee xaqiijinaya kutubta aad haysataan –, “ka hor inta aanaan malaasin wajiyo markaas aan u celin dhabarradooda dushoood” [An-Nisaa 4:47, tarjumaadda macnaha ee Yacob] – inaan idinku qabanno falkiinna xun, oo aan wejiyada tirtirno oo aan u wareejinno xagga dhabarrada –, “ama aan u nacladin sidaan u nacladnay Sabti-jabiyayaashii” [An-Nisaa 4:47, tarjumaadda macnaha ee Yacob] – inaan kuwan fasaadiyey ku nacladno inaan u beddelno daanyeerro iyo doofaarro, sidaan u nacladnay Yuhuuddii Sabtida, ee laga reebay ugaarsiga maalintaas oo aan joojin, markaas Alle u cadhooday oo ka fogeeyey naxariistiisa –; “Amarka Alle waa mid abad fula” [An-Nisaa 4:47, tarjumaadda macnaha ee Yacob] – xaal kasta –.",
+   "backSentences": [
+    "O people of the Book, \"Have faith in that which We sent down (the Qur'an), as a confirmation of what you hold (the Torah and the Injil)\" [4:47, translation of the meanings by Yacob] – believe and act upon the Qur'an We sent down, confirming the books you have –, \"before We wipe out faces and then turn them back over their backs\" [4:47, translation of the meanings by Yacob] – before We seize you for your evil doing, and erase the faces and turn them towards the backs –, \"or We put a curse on them the way We put a curse on the breakers of the Sabbath\" [4:47, translation of the meanings by Yacob] – that We curse these corrupters by changing them into apes and swine, as We cursed the Jews of the Sabbath, who were forbidden from fishing on it and did not desist, so Allah became angry with them and drove them away from His mercy –; \"the command of Allah is one ever carried out\" [4:47, translation of the meanings by Yacob] – in every case –."
+   ],
+   "backTranslation": "O people of the Book, \"Have faith in that which We sent down (the Qur'an), as a confirmation of what you hold (the Torah and the Injil)\" [4:47, translation of the meanings by Yacob] – believe and act upon the Qur'an We sent down, confirming the books you have –, \"before We wipe out faces and then turn them back over their backs\" [4:47, translation of the meanings by Yacob] – before We seize you for your evil doing, and erase the faces and turn them towards the backs –, \"or We put a curse on them the way We put a curse on the breakers of the Sabbath\" [4:47, translation of the meanings by Yacob] – that We curse these corrupters by changing them into apes and swine, as We cursed the Jews of the Sabbath, who were forbidden from fishing on it and did not desist, so Allah became angry with them and drove them away from His mercy –; \"the command of Allah is one ever carried out\" [4:47, translation of the meanings by Yacob] – in every case –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:47",
+     "sura": 4,
+     "aya": 47,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Rumeeya waxaan soo dejinnay (Qur’aanka) ee xaqiijin waxaad haysataan (Towraadda iyo Injiilka)",
+     "ar": "آمِنُوا بِمَا نَزَّلْنَا مُصَدِّقًا لِّمَا مَعَكُم",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:47",
+     "sura": 4,
+     "aya": 47,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ka hor inta aanaan malaasin wajiyo markaas aan u celin dhabarradooda dushoood",
+     "ar": "مِّن قَبْلِ أَن نَّطْمِسَ وُجُوهًا فَنَرُدَّهَا عَلَىٰ أَدْبَارِهَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:47",
+     "sura": 4,
+     "aya": 47,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ama aan u nacladin sidaan u nacladnay Sabti-jabiyayaashii",
+     "ar": "أَوْ نَلْعَنَهُمْ كَمَا لَعَنَّا أَصْحَابَ السَّبْتِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:47",
+     "sura": 4,
+     "aya": 47,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Amarka Alle waa mid abad fula",
+     "ar": "وَكَانَ أَمْرُ اللَّهِ مَفْعُولًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:50",
+   "ar": "انظر إليهم -أيها الرسول- متعجبًا من أمرهم، كيف يختلقون على الله الكذب، وهو المنزَّه عن كل ما لا يليق به؟ وكفى بهذا الاختلاق ذنبًا كبيرًا كاشفًا عن فساد معتقدهم.",
+   "sentences": [
+    "Fiiri iyaga – Rasuulow – adigoo la yaabban arrinkooda, “siday uga been sheegaan Alle” [An-Nisaa 4:50, tarjumaadda macnaha ee Yacob], isagoo ah Kan ka sarreeya oo ka hufan wax kasta oo aan u qalmin?",
+    "Beenabuurkaas ayaa ku filan denbi weyn oo daaha ka qaadaya fasaadka caqiidadooda."
+   ],
+   "text": "Fiiri iyaga – Rasuulow – adigoo la yaabban arrinkooda, “siday uga been sheegaan Alle” [An-Nisaa 4:50, tarjumaadda macnaha ee Yacob], isagoo ah Kan ka sarreeya oo ka hufan wax kasta oo aan u qalmin? Beenabuurkaas ayaa ku filan denbi weyn oo daaha ka qaadaya fasaadka caqiidadooda.",
+   "backSentences": [
+    "Look at them – O Messenger – wondering at their affair, \"how they invent lies about Allah\" [4:50, translation of the meanings by Yacob], while He is the One exalted above and free from everything that does not befit Him?",
+    "And this fabrication is enough as a great sin that uncovers the corruption of their creed."
+   ],
+   "backTranslation": "Look at them – O Messenger – wondering at their affair, \"how they invent lies about Allah\" [4:50, translation of the meanings by Yacob], while He is the One exalted above and free from everything that does not befit Him? And this fabrication is enough as a great sin that uncovers the corruption of their creed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:50",
+     "sura": 4,
+     "aya": 50,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "siday uga been sheegaan Alle",
+     "ar": "كَيْفَ يَفْتَرُونَ عَلَى اللَّهِ الْكَذِبَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:51",
+   "ar": "ألم تعلم -أيها الرسول- أمر أولئك اليهود الذين أُعطوا حظًّا من العلم يصدقون بكل ما يُعبد من دون الله من الأصنام وشياطين الإنس والجن تصديقا يحملهم على التحاكم إلى غير شرع الله، ويقولون للذين كفروا بالله تعالى وبرسوله محمد صلى الله عليه وسلم: هؤلاء الكافرون أقْومُ، وأعدلُ طريقًا من أولئك الذين آمنوا؟",
+   "sentences": [
+    "Miyaadan ogeyn – Rasuulow – arrinka Yuhuuddaas la siiyey qayb cilmi ah, ee rumeeya wax kasta oo la caabudo Alle ka sokow, sida sanamyada iyo shayaadiinta dadka iyo jinniga, rumayn u horseedda inay u xukuntamaan wax aan ahayn sharciga Alle, “oo ka yidhaahdaan kuwa gaalooba 'mushrikiinta'” [An-Nisaa 4:51, tarjumaadda macnaha ee Yacob] – ee ka gaaloobay Alle Sarreeyaha ah iyo Rasuulkiisa Muxammad ﷺ –: gaaladani waa ka toosan yihiin, jidna ahaan waa ka cadaalad badan yihiin kuwaas rumeeyey?"
+   ],
+   "text": "Miyaadan ogeyn – Rasuulow – arrinka Yuhuuddaas la siiyey qayb cilmi ah, ee rumeeya wax kasta oo la caabudo Alle ka sokow, sida sanamyada iyo shayaadiinta dadka iyo jinniga, rumayn u horseedda inay u xukuntamaan wax aan ahayn sharciga Alle, “oo ka yidhaahdaan kuwa gaalooba 'mushrikiinta'” [An-Nisaa 4:51, tarjumaadda macnaha ee Yacob] – ee ka gaaloobay Alle Sarreeyaha ah iyo Rasuulkiisa Muxammad ﷺ –: gaaladani waa ka toosan yihiin, jidna ahaan waa ka cadaalad badan yihiin kuwaas rumeeyey?",
+   "backSentences": [
+    "Do you not know – O Messenger – the matter of those Jews who were given a share of knowledge, who believe in everything worshipped besides Allah, such as idols and the devils of mankind and jinn, a belief that leads them to seek judgement from other than the law of Allah, \"and say of those who disbelieve, 'the polytheists'\" [4:51, translation of the meanings by Yacob] – who disbelieved in Allah the Exalted and in His Messenger Muhammad ﷺ –: these disbelievers are more upright, and more just in way, than those who believed?"
+   ],
+   "backTranslation": "Do you not know – O Messenger – the matter of those Jews who were given a share of knowledge, who believe in everything worshipped besides Allah, such as idols and the devils of mankind and jinn, a belief that leads them to seek judgement from other than the law of Allah, \"and say of those who disbelieve, 'the polytheists'\" [4:51, translation of the meanings by Yacob] – who disbelieved in Allah the Exalted and in His Messenger Muhammad ﷺ –: these disbelievers are more upright, and more just in way, than those who believed?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:51",
+     "sura": 4,
+     "aya": 51,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "oo ka yidhaahdaan kuwa gaalooba 'mushrikiinta'",
+     "ar": "وَيَقُولُونَ لِلَّذِينَ كَفَرُوا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:52",
+   "ar": "أولئك الذين كَثُرَ فسادهم وعمَّ ضلالهم، طردهم الله تعالى من رحمته، ومَن يطرده الله من رحمته فلن تجد له من ينصره، ويدفع عنه سوء العذاب.",
+   "sentences": [
+    "Kuwaas oo fasaadkoodu batay oo habowgoodu baahay, Alle Sarreeyaha ah ayaa ka fogeeyey naxariistiisa; qofkii Alle ka fogeeyo naxariistiisa, “weligii uma heleysid gargaare” [An-Nisaa 4:52, tarjumaadda macnaha ee Yacob] – cid u gargaarta oo ka celisa cadaabka xun –."
+   ],
+   "text": "Kuwaas oo fasaadkoodu batay oo habowgoodu baahay, Alle Sarreeyaha ah ayaa ka fogeeyey naxariistiisa; qofkii Alle ka fogeeyo naxariistiisa, “weligii uma heleysid gargaare” [An-Nisaa 4:52, tarjumaadda macnaha ee Yacob] – cid u gargaarta oo ka celisa cadaabka xun –.",
+   "backSentences": [
+    "Those whose corruption grew great and whose error spread, Allah the Exalted has driven them away from His mercy; and whoever Allah drives away from His mercy, \"never ever will you get a helper for him\" [4:52, translation of the meanings by Yacob] – one who helps him and wards off from him the evil punishment –."
+   ],
+   "backTranslation": "Those whose corruption grew great and whose error spread, Allah the Exalted has driven them away from His mercy; and whoever Allah drives away from His mercy, \"never ever will you get a helper for him\" [4:52, translation of the meanings by Yacob] – one who helps him and wards off from him the evil punishment –.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:52",
+     "sura": 4,
+     "aya": 52,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "weligii uma heleysid gargaare",
+     "ar": "فَلَن تَجِدَ لَهُ نَصِيرًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:53",
+   "ar": "بل ألهم حظ من الملك، ولو أوتوه لما أعطوا أحدًا منه شيئًا، ولو كان مقدار النقرة التي تكون في ظهر النَّواة؟",
+   "sentences": [
+    "Mise waxay qayb ku leeyihiin boqortooyada? Haddii la siin lahaa, ma ay siin lahaayeen qofna waxba oo ka mid ah, xitaa haddii uu le’eg yahay godka yar ee ku yaal dhabarka lafta timirta?"
+   ],
+   "text": "Mise waxay qayb ku leeyihiin boqortooyada? Haddii la siin lahaa, ma ay siin lahaayeen qofna waxba oo ka mid ah, xitaa haddii uu le’eg yahay godka yar ee ku yaal dhabarka lafta timirta?",
+   "backSentences": [
+    "Or do they have a share of the kingdom? If they were given it, they would not give anyone anything of it, even if it were the measure of the small groove on the back of a date stone?"
+   ],
+   "backTranslation": "Or do they have a share of the kingdom? If they were given it, they would not give anyone anything of it, even if it were the measure of the small groove on the back of a date stone?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:54",
+   "ar": "بل أيحسدون محمدًا صلى الله عليه وسلم على ما أعطاه الله من نعمة النبوة والرسالة، ويحسدون أصحابه على نعمة التوفيق إلى الإيمان، والتصديق بالرسالة، واتباع الرسول، والتمكين في الأرض، ويتمنون زوال هذا الفضل عنهم؟ فقد أعطينا ذرية إبراهيم عليه السلام -من قَبْلُ- الكتب، التي أنزلها الله عليهم وما أوحي إليهم مما لم يكن كتابا مقروءا، وأعطيناهم مع ذلك ملكا واسعا.",
+   "sentences": [
+    "Mise waxay ka xaasidayaan Muxammad ﷺ waxa Alle siiyey ee ah nicmada nabinimada iyo risaaladda, oo ay ka xaasidayaan asxaabtiisa nicmada ku guulaynta iimaanka, rumaynta risaaladda, raacidda Rasuulka iyo ku xoogaysiga dhulka, oo ay jecel yihiin in fadligan laga qaado?",
+    "Waxaan horay u siinnay faracii Ibraahiim calayhi salaam kutubta Alle ku soo dejiyey iyo wixii loo waxyooday ee aan ahayn kitaab la akhriyo, waxaana weliba siinnay boqortooyo ballaaran."
+   ],
+   "text": "Mise waxay ka xaasidayaan Muxammad ﷺ waxa Alle siiyey ee ah nicmada nabinimada iyo risaaladda, oo ay ka xaasidayaan asxaabtiisa nicmada ku guulaynta iimaanka, rumaynta risaaladda, raacidda Rasuulka iyo ku xoogaysiga dhulka, oo ay jecel yihiin in fadligan laga qaado? Waxaan horay u siinnay faracii Ibraahiim calayhi salaam kutubta Alle ku soo dejiyey iyo wixii loo waxyooday ee aan ahayn kitaab la akhriyo, waxaana weliba siinnay boqortooyo ballaaran.",
+   "backSentences": [
+    "Or do they envy Muhammad ﷺ for what Allah gave him of the blessing of prophethood and messengership, and envy his companions for the blessing of being granted success to faith, belief in the message, following the Messenger and establishment in the land, and wish that this favour be removed from them?",
+    "We had given the descendants of Ibrahim, peace be upon him, before, the books which Allah sent down to them and what was revealed to them that was not a book to be read, and We gave them besides a vast kingdom."
+   ],
+   "backTranslation": "Or do they envy Muhammad ﷺ for what Allah gave him of the blessing of prophethood and messengership, and envy his companions for the blessing of being granted success to faith, belief in the message, following the Messenger and establishment in the land, and wish that this favour be removed from them? We had given the descendants of Ibrahim, peace be upon him, before, the books which Allah sent down to them and what was revealed to them that was not a book to be read, and We gave them besides a vast kingdom.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.ibrahim",
+    "m.iman",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:55",
+   "ar": "فمن هؤلاء الذين أوتوا حظًّا من العلم، مَن صدَّق برسالة محمد صلى الله عليه وسلم، وعمل بشرعه، ومنهم مَن أعرض ولم يستجب لدعوته، ومنع الناس من اتباعه. وحسبكم -أيها المكذبون- نار جهنم تسعَّر بكم.",
+   "sentences": [
+    "Kuwan la siiyey qayb cilmi ah qaar baa rumeeyey risaaladda Muxammad ﷺ oo ku camal falay sharcigiisa, qaarna way ka jeesteen oo kama jawaabin dacwadiisa, dadkana way ka celiyeen raacitaankiisa.",
+    "Waxaa idinku filan – beenfiyayaashow – Naarta Jahannam ee laydinku shidi doono."
+   ],
+   "text": "Kuwan la siiyey qayb cilmi ah qaar baa rumeeyey risaaladda Muxammad ﷺ oo ku camal falay sharcigiisa, qaarna way ka jeesteen oo kama jawaabin dacwadiisa, dadkana way ka celiyeen raacitaankiisa. Waxaa idinku filan – beenfiyayaashow – Naarta Jahannam ee laydinku shidi doono.",
+   "backSentences": [
+    "Among these who were given a share of knowledge, some believed in the message of Muhammad ﷺ and acted by his law, and some turned away and did not answer his call, and kept people from following him.",
+    "And enough for you – O deniers – is the Fire of Jahannam that will be kindled with you."
+   ],
+   "backTranslation": "Among these who were given a share of knowledge, some believed in the message of Muhammad ﷺ and acted by his law, and some turned away and did not answer his call, and kept people from following him. And enough for you – O deniers – is the Fire of Jahannam that will be kindled with you.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:56",
+   "ar": "إن الذين جحدوا ما أنزل الله من آياته ووحي كتابه ودلائله وحججه، سوف ندخلهم نارًا يقاسون حرَّها، كلما احترقت جلودهم بدَّلْناهم جلودًا أخرى؛ ليستمر عذابهم وألمهم. إن الله تعالى كان عزيزًا لا يمتنع عليه شيء، حكيمًا في تدبيره وقضائه.",
+   "sentences": [
+    "Kuwa diiday waxa Alle soo dejiyey oo ah aayadihiisa, waxyiga kitaabkiisa, caddaymihiisa iyo xujooyinkiisa, waxaan gelin doonnaa naar ay kulaylkeeda dhibaato kala kulmaan; “Mar kasta oo ay gebi ahaan ku gubtaan hargahoodu, waxaan ugu beddeli haragyo kale” [An-Nisaa 4:56, tarjumaadda macnaha ee Yacob];",
+    "si cadaabkooda iyo xanuunkoodu u sii socdo.",
+    "“Hubaal, Alle waa Adkaade, Xakiim ah” [An-Nisaa 4:56, tarjumaadda macnaha ee Yacob] – Adkaade aan waxba ka diidi karin, Xakiim ah xagga maaraynta iyo go’aankiisa –."
+   ],
+   "text": "Kuwa diiday waxa Alle soo dejiyey oo ah aayadihiisa, waxyiga kitaabkiisa, caddaymihiisa iyo xujooyinkiisa, waxaan gelin doonnaa naar ay kulaylkeeda dhibaato kala kulmaan; “Mar kasta oo ay gebi ahaan ku gubtaan hargahoodu, waxaan ugu beddeli haragyo kale” [An-Nisaa 4:56, tarjumaadda macnaha ee Yacob]; si cadaabkooda iyo xanuunkoodu u sii socdo. “Hubaal, Alle waa Adkaade, Xakiim ah” [An-Nisaa 4:56, tarjumaadda macnaha ee Yacob] – Adkaade aan waxba ka diidi karin, Xakiim ah xagga maaraynta iyo go’aankiisa –.",
+   "backSentences": [
+    "Those who rejected what Allah sent down of His signs, the revelation of His Book, His evidences and His proofs, We will admit them into a fire whose heat they meet hardship from; \"Each time that their hides burn completely, We shall exchange them for other hides\" [4:56, translation of the meanings by Yacob];",
+    "so that their punishment and their pain continue.",
+    "\"Truly, Allah is Mighty, Wise\" [4:56, translation of the meanings by Yacob] – Mighty, nothing can resist Him, Wise in His disposing and His decree –."
+   ],
+   "backTranslation": "Those who rejected what Allah sent down of His signs, the revelation of His Book, His evidences and His proofs, We will admit them into a fire whose heat they meet hardship from; \"Each time that their hides burn completely, We shall exchange them for other hides\" [4:56, translation of the meanings by Yacob]; so that their punishment and their pain continue. \"Truly, Allah is Mighty, Wise\" [4:56, translation of the meanings by Yacob] – Mighty, nothing can resist Him, Wise in His disposing and His decree –.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:56",
+     "sura": 4,
+     "aya": 56,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Mar kasta oo ay gebi ahaan ku gubtaan hargahoodu, waxaan ugu beddeli haragyo kale",
+     "ar": "كُلَّمَا نَضِجَتْ جُلُودُهُم بَدَّلْنَاهُمْ جُلُودًا غَيْرَهَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:56",
+     "sura": 4,
+     "aya": 56,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Hubaal, Alle waa Adkaade, Xakiim ah",
+     "ar": "إِنَّ اللَّهَ كَانَ عَزِيزًا حَكِيمًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:57",
+   "ar": "والذين اطمأنت قلوبهم بالإيمان بالله تعالى والتصديق برسالة رسوله محمد صلى الله عليه وسلم، واستقاموا على الطاعة، سندخلهم جنات تجري من تحتها الأنهار، ينعمون فيها أبدًا ولا يخرجون منها، ولهم فيها أزواج طهرها الله مِن كل أذى، وندخلهم ظلا كثيفًا ممتدًا في الجنة.",
+   "sentences": [
+    "Kuwa quluubtoodu ku degtay iimaanka Alle Sarreeyaha ah iyo rumaynta risaaladda Rasuulkiisa Muxammad ﷺ, oo ku toosnaaday adeecidda, “waxaanu galin Beero (Jannooyin) ay hoostoodu qul-qulaan webiyo” [An-Nisaa 4:57, tarjumaadda macnaha ee Yacob], weligood ayay ku nicmaysan doonaan, kamana bixi doonaan; “Waxay leeyihiin gudaheeda xaasas daahir ah” [An-Nisaa 4:57, tarjumaadda macnaha ee Yacob] – Alle ka daahiriyey dhib kasta –, waxaana gelin doonnaa hoos cufan oo fidsan oo Jannada ku dhex jira."
+   ],
+   "text": "Kuwa quluubtoodu ku degtay iimaanka Alle Sarreeyaha ah iyo rumaynta risaaladda Rasuulkiisa Muxammad ﷺ, oo ku toosnaaday adeecidda, “waxaanu galin Beero (Jannooyin) ay hoostoodu qul-qulaan webiyo” [An-Nisaa 4:57, tarjumaadda macnaha ee Yacob], weligood ayay ku nicmaysan doonaan, kamana bixi doonaan; “Waxay leeyihiin gudaheeda xaasas daahir ah” [An-Nisaa 4:57, tarjumaadda macnaha ee Yacob] – Alle ka daahiriyey dhib kasta –, waxaana gelin doonnaa hoos cufan oo fidsan oo Jannada ku dhex jira.",
+   "backSentences": [
+    "Those whose hearts are at rest with faith in Allah the Exalted and belief in the message of His Messenger Muhammad ﷺ, and who are upright in obedience, \"We shall make them enter Gardens (Paradises) whose undersides rivers stream through\" [4:57, translation of the meanings by Yacob], they will enjoy bliss in them forever and not leave them; \"They have within it pure spouses\" [4:57, translation of the meanings by Yacob] – Allah has purified them of every harm –, and We will admit them into a thick, extended shade in Paradise."
+   ],
+   "backTranslation": "Those whose hearts are at rest with faith in Allah the Exalted and belief in the message of His Messenger Muhammad ﷺ, and who are upright in obedience, \"We shall make them enter Gardens (Paradises) whose undersides rivers stream through\" [4:57, translation of the meanings by Yacob], they will enjoy bliss in them forever and not leave them; \"They have within it pure spouses\" [4:57, translation of the meanings by Yacob] – Allah has purified them of every harm –, and We will admit them into a thick, extended shade in Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.jannah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:57",
+     "sura": 4,
+     "aya": 57,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "waxaanu galin Beero (Jannooyin) ay hoostoodu qul-qulaan webiyo",
+     "ar": "سَنُدْخِلُهُمْ جَنَّاتٍ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:57",
+     "sura": 4,
+     "aya": 57,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Waxay leeyihiin gudaheeda xaasas daahir ah",
+     "ar": "لَّهُمْ فِيهَا أَزْوَاجٌ مُّطَهَّرَةٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
