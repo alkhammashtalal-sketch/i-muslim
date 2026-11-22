@@ -4487,6 +4487,476 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "3479:sharh",
+   "hadith": "3479",
+   "field": "sharh",
+   "ar": "يخبرنا صلى الله عليه وسلم أن هناك من الناس من لا يفكر عند إرادته الكلام هل هذا الكلام الذي سيقوله خير أم لا؟.\nوالنتيجة تكون أن هذا المتكلم يقع بسبب عدم هذا التفكير في المحظور، ويعرض نفسه لعذاب الله في نار جهنم – عياذاً بالله- وربما يسقط في النار لمسافة هي أبعد مما بين المشرق والمغرب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3479",
+   "sentences": [
+    "Annabi tsira da amincin Allah su tabbata agare shi yana ba mu labari cewa akwai daga cikin mutane wanda ba ya tunani lokacin da yake son magana: shin wannan maganar da zai faɗa alheri ce ko ba haka ba?",
+    "Sakamakon kuma shi ne wannan mai magana yana faɗawa cikin abin da aka haramta saboda rashin wannan tunani, yana kuma jefa kansa ga azabar Allah a wutar Jahannama -Allah Ya tsare mu- kuma ƙila ya faɗa cikin wuta a nisan da yake «أبعد مما بين المشرق والمغرب»."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Annabi tsira da amincin Allah su tabbata agare shi yana ba mu labari cewa akwai daga cikin mutane wanda ba ya tunani lokacin da yake son magana: shin wannan maganar da zai faɗa alheri ce ko ba haka ba?\n\nSakamakon kuma shi ne wannan mai magana yana faɗawa cikin abin da aka haramta saboda rashin wannan tunani, yana kuma jefa kansa ga azabar Allah a wutar Jahannama -Allah Ya tsare mu- kuma ƙila ya faɗa cikin wuta a nisan da yake «أبعد مما بين المشرق والمغرب».",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells us that among people is one who does not think, when he wants to speak, whether this speech he will say is good or not?",
+    "And the result is that this speaker falls, because of this lack of thought, into the forbidden, and exposes himself to the punishment of Allah in the fire of Hell - Allah protect us - and he may fall into the Fire a distance that is «أبعد مما بين المشرق والمغرب»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells us that among people is one who does not think, when he wants to speak, whether this speech he will say is good or not? And the result is that this speaker falls, because of this lack of thought, into the forbidden, and exposes himself to the punishment of Allah in the fire of Hell - Allah protect us - and he may fall into the Fire a distance that is «أبعد مما بين المشرق والمغرب».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nar",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أبعد مما بين المشرق والمغرب"
+   ],
+   "keptMore": [
+    {
+     "ar": "أبعد مما بين المشرق والمغرب",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3479:benefits",
+   "hadith": "3479",
+   "field": "benefits",
+   "ar": [
+    "ينبغي للإنسان أن لا يكثر الكلام.",
+    "يجب على الإنسان أن يحفظ لسانه في كل أحواله، كالغضب والرضا، وألا يتكلم فيما لا يعنيه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3479",
+   "sentences": [
+    "Ya kamata mutum kada ya yawaita magana.",
+    "Wajibi ne mutum ya kiyaye harshensa a dukkan halayensa, kamar fushi da yarda, kuma kada ya yi magana a kan abin da bai shafe shi ba."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Ya kamata mutum kada ya yawaita magana.",
+    "Wajibi ne mutum ya kiyaye harshensa a dukkan halayensa, kamar fushi da yarda, kuma kada ya yi magana a kan abin da bai shafe shi ba."
+   ],
+   "backSentences": [
+    "A person should not speak much.",
+    "A person must guard his tongue in all his states, such as anger and contentment, and not speak about what does not concern him."
+   ],
+   "backTranslation": "A person should not speak much. A person must guard his tongue in all his states, such as anger and contentment, and not speak about what does not concern him.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3492:sharh",
+   "hadith": "3492",
+   "field": "sharh",
+   "ar": "عن أنس بن مالك رضي الله عنه أن رجلًا جاء النبي صلى الله عليه وسلم يريد السفر، فجاء مستأذنًا للسفر طالبًا الزاد؛ فدعا له النبي صلى الله عليه وسلم دعاءً يكون نفعه كالزاد، أن يكون زاده امتثال الأوامر واجتناب النواهي. \nثم كرَّر طلب الزيادة؛ رجاء الخير وبركة الدعاء، فأجابه صلى الله عليه وسلم في طلبه الزيادة؛ تطييبا لقلبه، فقال: وغفر ذنبك.\nثم كرَّر طلب الزيادة رجاء الخير وبركة الدعاء؛ فما كان من المصطفى صلى الله عليه وسلم إلاَّ أن ختم له بخاتمة جميلة جامعة للبر والفلاح، فدعا له أن يسهَّل له خير الدارين في أي مكان حل، وفي أيِّ زمان نزل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3492",
+   "sentences": [
+    "Daga Anas ɗan Malik Allah Ya yarda da shi cewa wani mutum ya zo wurin Annabi tsira da amincin Allah su tabbata agare shi yana son tafiya, sai ya zo yana neman izinin tafiya yana neman guzuri;",
+    "Sai Annabi tsira da amincin Allah su tabbata agare shi ya yi masa addu'a wadda amfaninta zai zama kamar guzuri, cewa guzurinsa ya zama bin umarni da nisantar abubuwan da aka hana.",
+    "Sannan ya maimaita neman ƙari;",
+    "don fatan alheri da albarkar addu'a, sai Annabi tsira da amincin Allah su tabbata agare shi ya amsa masa a neman ƙarinsa;",
+    "don kwantar da zuciyarsa, sai ya ce: Ya gafarta maka zunubinka.",
+    "Sannan ya maimaita neman ƙari don fatan alheri da albarkar addu'a;",
+    "Sai zaɓaɓɓe tsira da amincin Allah su tabbata agare shi bai yi komai ba sai ya rufe masa da kyakkyawar rufewa mai tattara biyayya da rabauta, sai ya yi masa addu'a a sauƙaƙa masa alherin gidaje biyu a duk wurin da ya sauka, kuma a duk lokacin da ya zo."
+   ],
+   "breaks": [
+    0,
+    2,
+    5
+   ],
+   "text": "Daga Anas ɗan Malik Allah Ya yarda da shi cewa wani mutum ya zo wurin Annabi tsira da amincin Allah su tabbata agare shi yana son tafiya, sai ya zo yana neman izinin tafiya yana neman guzuri; Sai Annabi tsira da amincin Allah su tabbata agare shi ya yi masa addu'a wadda amfaninta zai zama kamar guzuri, cewa guzurinsa ya zama bin umarni da nisantar abubuwan da aka hana.\n\nSannan ya maimaita neman ƙari; don fatan alheri da albarkar addu'a, sai Annabi tsira da amincin Allah su tabbata agare shi ya amsa masa a neman ƙarinsa; don kwantar da zuciyarsa, sai ya ce: Ya gafarta maka zunubinka.\n\nSannan ya maimaita neman ƙari don fatan alheri da albarkar addu'a; Sai zaɓaɓɓe tsira da amincin Allah su tabbata agare shi bai yi komai ba sai ya rufe masa da kyakkyawar rufewa mai tattara biyayya da rabauta, sai ya yi masa addu'a a sauƙaƙa masa alherin gidaje biyu a duk wurin da ya sauka, kuma a duk lokacin da ya zo.",
+   "backSentences": [
+    "From Anas ibn Malik, may Allah be pleased with him, that a man came to the Prophet, peace and blessings of Allah be upon him, wanting to travel, so he came asking permission for travel and asking for provision;",
+    "so the Prophet, peace and blessings of Allah be upon him, made for him a supplication whose benefit would be like provision: that his provision be obeying the commands and avoiding what is forbidden.",
+    "Then he repeated the request for more;",
+    "hoping for good and the blessing of supplication, so the Prophet, peace and blessings of Allah be upon him, answered him in his request for more;",
+    "to comfort his heart, and he said: And may He forgive your sin.",
+    "Then he repeated the request for more, hoping for good and the blessing of supplication;",
+    "and the Chosen One, peace and blessings of Allah be upon him, did nothing but close for him with a beautiful close gathering righteousness and success, and supplicated for him that the good of the two abodes be made easy for him wherever he stopped and at whatever time he came."
+   ],
+   "backTranslation": "From Anas ibn Malik, may Allah be pleased with him, that a man came to the Prophet, peace and blessings of Allah be upon him, wanting to travel, so he came asking permission for travel and asking for provision; so the Prophet, peace and blessings of Allah be upon him, made for him a supplication whose benefit would be like provision: that his provision be obeying the commands and avoiding what is forbidden. Then he repeated the request for more; hoping for good and the blessing of supplication, so the Prophet, peace and blessings of Allah be upon him, answered him in his request for more; to comfort his heart, and he said: And may He forgive your sin. Then he repeated the request for more, hoping for good and the blessing of supplication; and the Chosen One, peace and blessings of Allah be upon him, did nothing but close for him with a beautiful close gathering righteousness and success, and supplicated for him that the good of the two abodes be made easy for him wherever he stopped and at whatever time he came.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3492:benefits",
+   "hadith": "3492",
+   "field": "benefits",
+   "ar": [
+    "استحباب أن يدعو الإخوة لأخيهم المسافر بما ورد في هذا الحديث أو بجوامع الخير، وأن يزيدوه متى طلب منهم ذلك تطييبا لقلبه.",
+    "أعظم ما يوصي به العبد أخاه المسلم تقوى الله.",
+    "استحباب الاستزادة من الدعاء.",
+    "استحباب زيادة الخير باستكثار الدعاء من أهل الصلاح.",
+    "استحباب استئذان الرسول -صلى الله عليه وسلم- في السفر وإعلامه بذلك .",
+    "حرص الصحابة - رضي الله عنهم- على دعاء الرسول -صلى الله عليه وسلم لهم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3492",
+   "sentences": [
+    "Mustahabbancin 'yan'uwa su yi wa ɗan'uwansu matafiyi addu'a da abin da ya zo a wannan hadisi ko da kalmomin alheri masu tattarawa, kuma su ƙara masa duk lokacin da ya nemi hakan daga gare su don kwantar da zuciyarsa.",
+    "Mafi girman abin da bawa zai yi wa ɗan'uwansa Musulmi wasiyya da shi shi ne tsoron Allah.",
+    "Mustahabbancin neman ƙari na addu'a.",
+    "Mustahabbancin neman ƙarin alheri ta hanyar yawaita neman addu'a daga mutanen kirki.",
+    "Mustahabbancin neman izinin Manzo tsira da amincin Allah su tabbata agare shi a tafiya da sanar da shi hakan.",
+    "Kwaɗayin Sahabbai Allah Ya yarda da su ga addu'ar Manzo tsira da amincin Allah su tabbata agare shi gare su."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Mustahabbancin 'yan'uwa su yi wa ɗan'uwansu matafiyi addu'a da abin da ya zo a wannan hadisi ko da kalmomin alheri masu tattarawa, kuma su ƙara masa duk lokacin da ya nemi hakan daga gare su don kwantar da zuciyarsa.",
+    "Mafi girman abin da bawa zai yi wa ɗan'uwansa Musulmi wasiyya da shi shi ne tsoron Allah.",
+    "Mustahabbancin neman ƙari na addu'a.",
+    "Mustahabbancin neman ƙarin alheri ta hanyar yawaita neman addu'a daga mutanen kirki.",
+    "Mustahabbancin neman izinin Manzo tsira da amincin Allah su tabbata agare shi a tafiya da sanar da shi hakan.",
+    "Kwaɗayin Sahabbai Allah Ya yarda da su ga addu'ar Manzo tsira da amincin Allah su tabbata agare shi gare su."
+   ],
+   "backSentences": [
+    "The recommendation that brothers supplicate for their travelling brother with what came in this hadith or with comprehensive words of good, and that they give him more whenever he asks them for that, to comfort his heart.",
+    "The greatest thing a servant enjoins on his Muslim brother is the fear of Allah.",
+    "The recommendation of asking for more supplication.",
+    "The recommendation of increasing good by asking much for supplication from the righteous.",
+    "The recommendation of asking the Messenger, peace and blessings of Allah be upon him, for permission to travel and informing him of it.",
+    "The eagerness of the Companions, may Allah be pleased with them, for the supplication of the Messenger, peace and blessings of Allah be upon him, for them."
+   ],
+   "backTranslation": "The recommendation that brothers supplicate for their travelling brother with what came in this hadith or with comprehensive words of good, and that they give him more whenever he asks them for that, to comfort his heart. The greatest thing a servant enjoins on his Muslim brother is the fear of Allah. The recommendation of asking for more supplication. The recommendation of increasing good by asking much for supplication from the righteous. The recommendation of asking the Messenger, peace and blessings of Allah be upon him, for permission to travel and informing him of it. The eagerness of the Companions, may Allah be pleased with them, for the supplication of the Messenger, peace and blessings of Allah be upon him, for them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3502:sharh",
+   "hadith": "3502",
+   "field": "sharh",
+   "ar": "عن ثابت عن أنس خادم رسول الله صلى الله عليه وسلم : \nأن النبي صلى الله عليه وسلم مر به وهو يلعب مع الصبيان؛ لأن أنسًا كان صبيًّا صغيرًا، فسلم على الصبيان وهم يلعبون، ثم دعا أنس بن مالك رضي الله عنه وأرسله في حاجة، فتأخر على أمه، فلما جاء إليها سألته: ما الذي أبطأ بك؟ قال: أرسلني النبي صلى الله عليه وسلم في حاجة، قالت: ما حاجته؟ قال: ما كنت لأخبر بسر رسول الله صلى الله عليه وسلم ، يعني لا أخبر بهذا السر أحدا، فقالت: لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم ؛ تأييدًا له وتثبيتًا له وإقامةً للعذر له؛ لأنه أبى أن يخبرها بسر رسول الله صلى الله عليه وسلم ، ثم قال أنس لتلميذه ثابت البناني وكان ملازمًا له: لو كنت مخبرًا أحدًا بالحاجة التي أرسلني النبي صلى الله عليه وسلم بها لأخبرتك بها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3502",
+   "sentences": [
+    "Daga Thabit daga Anas mai yi wa Manzon Allah tsira da amincin Allah su tabbata agare shi hidima:",
+    "Cewa Annabi tsira da amincin Allah su tabbata agare shi ya wuce ta wurinsa alhali yana wasa tare da yara;",
+    "Domin Anas yaro ne ƙarami, sai ya yi wa yaran sallama alhali suna wasa, sannan ya kira Anas ɗan Malik Allah Ya yarda da shi ya aike shi wata buƙata, sai ya yi jinkiri wurin mahaifiyarsa, lokacin da ya zo wurinta sai ta tambaye shi: Me ya jinkirta ka?",
+    "Ya ce: Annabi tsira da amincin Allah su tabbata agare shi ya aike ni wata buƙata, ta ce: Mece ce buƙatarsa?",
+    "Ya ce: Ba zan ba da labarin sirrin Manzon Allah tsira da amincin Allah su tabbata agare shi ba, wato ba zan gaya wa kowa wannan sirri ba, sai ta ce: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»;",
+    "Don goyon bayansa da tabbatar da shi da ba shi uzuri;",
+    "Domin ya ƙi ya gaya mata sirrin Manzon Allah tsira da amincin Allah su tabbata agare shi, sannan Anas ya ce wa ɗalibinsa Thabit al-Bunani wanda yake lazimtarsa: Da zan gaya wa wani buƙatar da Annabi tsira da amincin Allah su tabbata agare shi ya aike ni da ita, da na gaya maka ita."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Daga Thabit daga Anas mai yi wa Manzon Allah tsira da amincin Allah su tabbata agare shi hidima:\n\nCewa Annabi tsira da amincin Allah su tabbata agare shi ya wuce ta wurinsa alhali yana wasa tare da yara; Domin Anas yaro ne ƙarami, sai ya yi wa yaran sallama alhali suna wasa, sannan ya kira Anas ɗan Malik Allah Ya yarda da shi ya aike shi wata buƙata, sai ya yi jinkiri wurin mahaifiyarsa, lokacin da ya zo wurinta sai ta tambaye shi: Me ya jinkirta ka? Ya ce: Annabi tsira da amincin Allah su tabbata agare shi ya aike ni wata buƙata, ta ce: Mece ce buƙatarsa? Ya ce: Ba zan ba da labarin sirrin Manzon Allah tsira da amincin Allah su tabbata agare shi ba, wato ba zan gaya wa kowa wannan sirri ba, sai ta ce: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»; Don goyon bayansa da tabbatar da shi da ba shi uzuri; Domin ya ƙi ya gaya mata sirrin Manzon Allah tsira da amincin Allah su tabbata agare shi, sannan Anas ya ce wa ɗalibinsa Thabit al-Bunani wanda yake lazimtarsa: Da zan gaya wa wani buƙatar da Annabi tsira da amincin Allah su tabbata agare shi ya aike ni da ita, da na gaya maka ita.",
+   "backSentences": [
+    "From Thabit from Anas, the servant of the Messenger of Allah, peace and blessings of Allah be upon him:",
+    "That the Prophet, peace and blessings of Allah be upon him, passed by him while he was playing with the boys;",
+    "because Anas was a small boy; and he greeted the boys while they were playing, then called Anas ibn Malik, may Allah be pleased with him, and sent him on an errand, and he was late to his mother, and when he came to her she asked him: What delayed you?",
+    "He said: The Prophet, peace and blessings of Allah be upon him, sent me on an errand; she said: What was his errand?",
+    "He said: I would not tell the secret of the Messenger of Allah, peace and blessings of Allah be upon him, that is, I will not tell anyone this secret; so she said: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»;",
+    "supporting him, making him firm and excusing him;",
+    "because he refused to tell her the secret of the Messenger of Allah, peace and blessings of Allah be upon him; then Anas said to his student Thabit al-Bunani, who kept close to him: If I were to tell anyone the errand on which the Prophet, peace and blessings of Allah be upon him, sent me, I would have told you."
+   ],
+   "backTranslation": "From Thabit from Anas, the servant of the Messenger of Allah, peace and blessings of Allah be upon him: That the Prophet, peace and blessings of Allah be upon him, passed by him while he was playing with the boys; because Anas was a small boy; and he greeted the boys while they were playing, then called Anas ibn Malik, may Allah be pleased with him, and sent him on an errand, and he was late to his mother, and when he came to her she asked him: What delayed you? He said: The Prophet, peace and blessings of Allah be upon him, sent me on an errand; she said: What was his errand? He said: I would not tell the secret of the Messenger of Allah, peace and blessings of Allah be upon him, that is, I will not tell anyone this secret; so she said: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»; supporting him, making him firm and excusing him; because he refused to tell her the secret of the Messenger of Allah, peace and blessings of Allah be upon him; then Anas said to his student Thabit al-Bunani, who kept close to him: If I were to tell anyone the errand on which the Prophet, peace and blessings of Allah be upon him, sent me, I would have told you.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3502:benefits",
+   "hadith": "3502",
+   "field": "benefits",
+   "ar": [
+    "مشروعية السلام على الصبيان.",
+    "فضل أنس بن مالك -رضي الله عنه-، وعظيم لطفه، وصدق أمانته ووفائه، وكتمان سر رسول الله -صلى الله عليه وسلم- حيًّا وميتًا.",
+    "حسن تربية أم أنس لابنها؛ فإنها أوصته بعدم التحدث بسر رسول الله -صلى الله عليه وسلم-.",
+    "كتم سر الإخوان وعدم إفشائه من كرم الأخلاق والآداب الإسلامية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3502",
+   "sentences": [
+    "Shari'ancin yin sallama ga yara.",
+    "Falalar Anas ɗan Malik Allah Ya yarda da shi, da girman tausasawarsa, da gaskiyar amanarsa da cika alkawarinsa, da ɓoye sirrin Manzon Allah tsira da amincin Allah su tabbata agare shi a lokacin rayuwarsa da bayan mutuwarsa.",
+    "Kyakkyawar tarbiyyar mahaifiyar Anas ga ɗanta;",
+    "domin ta yi masa wasiyya da kada ya faɗi sirrin Manzon Allah tsira da amincin Allah su tabbata agare shi.",
+    "Ɓoye sirrin 'yan'uwa da rashin yaɗa shi yana cikin karamcin ɗabi'u da ladubban Musulunci."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "text": [
+    "Shari'ancin yin sallama ga yara.",
+    "Falalar Anas ɗan Malik Allah Ya yarda da shi, da girman tausasawarsa, da gaskiyar amanarsa da cika alkawarinsa, da ɓoye sirrin Manzon Allah tsira da amincin Allah su tabbata agare shi a lokacin rayuwarsa da bayan mutuwarsa.",
+    "Kyakkyawar tarbiyyar mahaifiyar Anas ga ɗanta; domin ta yi masa wasiyya da kada ya faɗi sirrin Manzon Allah tsira da amincin Allah su tabbata agare shi.",
+    "Ɓoye sirrin 'yan'uwa da rashin yaɗa shi yana cikin karamcin ɗabi'u da ladubban Musulunci."
+   ],
+   "backSentences": [
+    "The legitimacy of greeting boys.",
+    "The merit of Anas ibn Malik, may Allah be pleased with him, his great gentleness, the truth of his trustworthiness and his loyalty, and keeping the secret of the Messenger of Allah, peace and blessings of Allah be upon him, in his life and after his death.",
+    "The good upbringing by Anas's mother of her son;",
+    "for she enjoined him not to speak of the secret of the Messenger of Allah, peace and blessings of Allah be upon him.",
+    "Keeping the secret of brothers and not spreading it is among noble manners and Islamic etiquette."
+   ],
+   "backTranslation": "The legitimacy of greeting boys. The merit of Anas ibn Malik, may Allah be pleased with him, his great gentleness, the truth of his trustworthiness and his loyalty, and keeping the secret of the Messenger of Allah, peace and blessings of Allah be upon him, in his life and after his death. The good upbringing by Anas's mother of her son; for she enjoined him not to speak of the secret of the Messenger of Allah, peace and blessings of Allah be upon him. Keeping the secret of brothers and not spreading it is among noble manners and Islamic etiquette.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3506:sharh",
+   "hadith": "3506",
+   "field": "sharh",
+   "ar": "حديث جرير بن عبد الله البجلي رضي الله عنه حديث عظيم يتبين منه حرص النبي صلى الله عليه وسلم وشفقته على أمته -صلوات الله وسلامه عليه-، فبينما هم مع رسول الله صلى الله عليه وسلم في أول النهار إذا جاء قوم عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف رضي الله عنهم ، يعني أن الإنسان ليس عليه إلا ثوبه قد اجتباه يستر به عورته، وقد ربطه على رقبته، ومعهم السيوف؛ استعداداً لما يؤمرون به من الجهاد رضي الله عنهم .\nفتغيَّر وجه النبي صلى الله عليه وسلم وتلون؛ لما رأى فيهم من الحاجة، وهم من مضر، من أشرف قبائل العرب، وقد بلغت بهم الحاجة إلى هذا الحال، ثم دخل بيته -عليه الصلاة والسلام-، ثم خرج، ثم أمر بلالاً فأذن، ثم صلى، ثم خطب الناس -عليه الصلاة والسلام-، فحمد الله صلى الله عليه وسلم كما هي عادته، ثم قرأ قول الله تعالى : (يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً) ، وقوله تعالى : (يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ).\nثم حث على الصدقة، فقال: (تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة) وكان الصحابة رضي الله عنهم أحرص الناس على الخير، وأسرعهم إليه، وأشدهم مسابقة، فخرجوا إلى بيوتهم فجاءوا بالصدقات، حتى جاء رجل بصرة معه في يده كادت تعجز يده عن حملها، بل قد عجزت من فضة ثم وضعها بين يدي الرسول -عليه الصلاة والسلام-.\nثم رأى جرير كومين من الطعام والثياب وغيرها قد جُمِع في المسجد، فصار وجه النبي -عليه الصلاة والسلام- بعد أن تغيَّر يتهلل كأنه مذهبة؛ يعني من شدة بريقه ولمعانه وسروره -عليه الصلاة والسلام- لما حصل من هذه المسابقة التي فيها سد حاجة هؤلاء الفقراء، ثم قال صلى الله عليه وسلم : (من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء).\nوالمراد بالسنة في قوله صلى الله عليه وسلم : (من سن في الإسلام سنة حسنة) ابتدأ العمل بسنة، وليس من أحدث؛ لأن من أحدث في الإسلام ما ليس منه فهو رد وليس بحسن، لكن المراد بمن سنها، أي: صار أول من عمل بها، كهذا الرجل الذي جاء بالصرة رضي الله عنه .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3506",
+   "sentences": [
+    "Hadisin Jarir ɗan Abdullahi al-Bajali Allah Ya yarda da shi hadisi ne mai girma wanda kwaɗayin Annabi tsira da amincin Allah su tabbata agare shi da tausayinsa ga al'ummarsa -salati da amincin Allah su tabbata agare shi- suke bayyana daga gare shi, a lokacin da suke tare da Manzon Allah tsira da amincin Allah su tabbata agare shi a farkon yini sai wasu mutane suka zo «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف» Allah Ya yarda da su, wato mutum ba shi da komai sai tufarsa da ya huda ya sanya yana rufe al'aurarsa da ita, kuma ya ɗaure ta a wuyansa, kuma takubba suna tare da su;",
+    "Don shirin abin da za a umarce su da shi na jihadi, Allah Ya yarda da su.",
+    "Sai fuskar Annabi tsira da amincin Allah su tabbata agare shi ta canza ta yi launi;",
+    "Saboda abin da ya gani a tare da su na buƙata, alhali su daga Mudar ne, daga cikin mafiya daraja na ƙabilun Larabawa, kuma buƙata ta kai su zuwa wannan hali, sannan ya shiga gidansa -tsira da amincin Allah su tabbata agare shi-, sannan ya fito, sannan «أمر بلالاً فأذن», sannan «صلى، ثم خطب» ga mutane -tsira da amincin Allah su tabbata agare shi-, sai ya gode wa Allah tsira da amincin Allah su tabbata agare shi kamar yadda al'adarsa take, sannan ya karanta faɗin Allah Maɗaukakin sarki: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً», da faɗinSa Maɗaukakin sarki: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ».",
+    "Sannan ya kwaɗaitar a kan sadaka, sai ya ce: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة») kuma Sahabbai Allah Ya yarda da su sun kasance mafiya kwaɗayin mutane ga alheri, kuma mafi saurinsu zuwa gare shi, kuma mafiya tsananin gasa, sai suka fita zuwa gidajensu suka zo da sadakoki, har wani mutum ya zo da wani ƙulli a hannunsa hannunsa ya kusa kasa ɗaukarsa, «بل قد عجزت» na azurfa, sannan ya ajiye shi a gaban Manzo -tsira da amincin Allah su tabbata agare shi-.",
+    "Sannan Jarir ya ga «كومين من الطعام والثياب» da waninsu an tara a masallaci, sai fuskar Annabi -tsira da amincin Allah su tabbata agare shi- bayan ta canza ta zama «يتهلل كأنه مذهبة»;",
+    "Wato saboda tsananin haskensa da walƙiyarsa da farin cikinsa -tsira da amincin Allah su tabbata agare shi- saboda abin da ya faru na wannan gasa wadda a cikinta akwai biyan buƙatar waɗannan talakawa, sannan ya ce tsira da amincin Allah su tabbata agare shi: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»).",
+    "Abin da ake nufi da Sunna a faɗinsa tsira da amincin Allah su tabbata agare shi: («من سن في الإسلام سنة حسنة») shi ne fara aiki da Sunna, ba wanda ya ƙirƙiro ba;",
+    "Domin wanda ya ƙirƙiro a cikin Musulunci abin da ba ya cikinsa to an mayar masa, kuma ba kyakkyawa ba ne, amma abin nufi da wanda ya sunnanta ta, wato: ya zama na farko da ya yi aiki da ita, kamar wannan mutum da ya zo da ƙullin Allah Ya yarda da shi."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5,
+    7
+   ],
+   "text": "Hadisin Jarir ɗan Abdullahi al-Bajali Allah Ya yarda da shi hadisi ne mai girma wanda kwaɗayin Annabi tsira da amincin Allah su tabbata agare shi da tausayinsa ga al'ummarsa -salati da amincin Allah su tabbata agare shi- suke bayyana daga gare shi, a lokacin da suke tare da Manzon Allah tsira da amincin Allah su tabbata agare shi a farkon yini sai wasu mutane suka zo «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف» Allah Ya yarda da su, wato mutum ba shi da komai sai tufarsa da ya huda ya sanya yana rufe al'aurarsa da ita, kuma ya ɗaure ta a wuyansa, kuma takubba suna tare da su; Don shirin abin da za a umarce su da shi na jihadi, Allah Ya yarda da su.\n\nSai fuskar Annabi tsira da amincin Allah su tabbata agare shi ta canza ta yi launi; Saboda abin da ya gani a tare da su na buƙata, alhali su daga Mudar ne, daga cikin mafiya daraja na ƙabilun Larabawa, kuma buƙata ta kai su zuwa wannan hali, sannan ya shiga gidansa -tsira da amincin Allah su tabbata agare shi-, sannan ya fito, sannan «أمر بلالاً فأذن», sannan «صلى، ثم خطب» ga mutane -tsira da amincin Allah su tabbata agare shi-, sai ya gode wa Allah tsira da amincin Allah su tabbata agare shi kamar yadda al'adarsa take, sannan ya karanta faɗin Allah Maɗaukakin sarki: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً», da faɗinSa Maɗaukakin sarki: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ».\n\nSannan ya kwaɗaitar a kan sadaka, sai ya ce: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة») kuma Sahabbai Allah Ya yarda da su sun kasance mafiya kwaɗayin mutane ga alheri, kuma mafi saurinsu zuwa gare shi, kuma mafiya tsananin gasa, sai suka fita zuwa gidajensu suka zo da sadakoki, har wani mutum ya zo da wani ƙulli a hannunsa hannunsa ya kusa kasa ɗaukarsa, «بل قد عجزت» na azurfa, sannan ya ajiye shi a gaban Manzo -tsira da amincin Allah su tabbata agare shi-.\n\nSannan Jarir ya ga «كومين من الطعام والثياب» da waninsu an tara a masallaci, sai fuskar Annabi -tsira da amincin Allah su tabbata agare shi- bayan ta canza ta zama «يتهلل كأنه مذهبة»; Wato saboda tsananin haskensa da walƙiyarsa da farin cikinsa -tsira da amincin Allah su tabbata agare shi- saboda abin da ya faru na wannan gasa wadda a cikinta akwai biyan buƙatar waɗannan talakawa, sannan ya ce tsira da amincin Allah su tabbata agare shi: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»).\n\nAbin da ake nufi da Sunna a faɗinsa tsira da amincin Allah su tabbata agare shi: («من سن في الإسلام سنة حسنة») shi ne fara aiki da Sunna, ba wanda ya ƙirƙiro ba; Domin wanda ya ƙirƙiro a cikin Musulunci abin da ba ya cikinsa to an mayar masa, kuma ba kyakkyawa ba ne, amma abin nufi da wanda ya sunnanta ta, wato: ya zama na farko da ya yi aiki da ita, kamar wannan mutum da ya zo da ƙullin Allah Ya yarda da shi.",
+   "backSentences": [
+    "The hadith of Jarir ibn Abdullah al-Bajali, may Allah be pleased with him, is a great hadith from which the eagerness of the Prophet, peace and blessings of Allah be upon him, and his compassion for his ummah - the blessings and peace of Allah be upon him - become clear; while they were with the Messenger of Allah, peace and blessings of Allah be upon him, at the beginning of the day, some people came «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف», may Allah be pleased with them, meaning a man had nothing but his garment which he had pierced and put on to cover his nakedness, and had tied it at his neck, and the swords were with them;",
+    "in readiness for the jihad they would be commanded to, may Allah be pleased with them.",
+    "So the face of the Prophet, peace and blessings of Allah be upon him, changed and coloured;",
+    "because of the need he saw in them, while they were of Mudar, of the noblest tribes of the Arabs, and need had brought them to this state; then he entered his house, peace and blessings of Allah be upon him, then came out, then «أمر بلالاً فأذن», then «صلى، ثم خطب» the people, peace and blessings of Allah be upon him, and praised Allah, peace and blessings of Allah be upon him, as was his custom, then recited the saying of Allah the Exalted: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً», and His saying, the Exalted: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ».",
+    "Then he urged charity, saying: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة»); and the Companions, may Allah be pleased with them, were the most eager of people for good, the quickest to it and the most intense in competing, so they went out to their houses and came with charities, until a man came with a bundle in his hand that his hand almost could not carry, «بل قد عجزت», of silver, then put it before the Messenger, peace and blessings of Allah be upon him.",
+    "Then Jarir saw «كومين من الطعام والثياب» and other things gathered in the mosque, and the face of the Prophet, peace and blessings of Allah be upon him, after it had changed, became «يتهلل كأنه مذهبة»;",
+    "meaning from the intensity of its brightness, its shining and his joy, peace and blessings of Allah be upon him, at what happened of this competition in which the need of these poor was met; then he said, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»).",
+    "What is meant by the Sunnah in his saying, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة») is beginning to act on a Sunnah, not one who innovated;",
+    "because whoever innovates in Islam what is not of it, it is rejected and not good; but what is meant by the one who began it is: he became the first to act on it, like this man who came with the bundle, may Allah be pleased with him."
+   ],
+   "backTranslation": "The hadith of Jarir ibn Abdullah al-Bajali, may Allah be pleased with him, is a great hadith from which the eagerness of the Prophet, peace and blessings of Allah be upon him, and his compassion for his ummah - the blessings and peace of Allah be upon him - become clear; while they were with the Messenger of Allah, peace and blessings of Allah be upon him, at the beginning of the day, some people came «عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف», may Allah be pleased with them, meaning a man had nothing but his garment which he had pierced and put on to cover his nakedness, and had tied it at his neck, and the swords were with them; in readiness for the jihad they would be commanded to, may Allah be pleased with them. So the face of the Prophet, peace and blessings of Allah be upon him, changed and coloured; because of the need he saw in them, while they were of Mudar, of the noblest tribes of the Arabs, and need had brought them to this state; then he entered his house, peace and blessings of Allah be upon him, then came out, then «أمر بلالاً فأذن», then «صلى، ثم خطب» the people, peace and blessings of Allah be upon him, and praised Allah, peace and blessings of Allah be upon him, as was his custom, then recited the saying of Allah the Exalted: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً», and His saying, the Exalted: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ». Then he urged charity, saying: («تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة»); and the Companions, may Allah be pleased with them, were the most eager of people for good, the quickest to it and the most intense in competing, so they went out to their houses and came with charities, until a man came with a bundle in his hand that his hand almost could not carry, «بل قد عجزت», of silver, then put it before the Messenger, peace and blessings of Allah be upon him. Then Jarir saw «كومين من الطعام والثياب» and other things gathered in the mosque, and the face of the Prophet, peace and blessings of Allah be upon him, after it had changed, became «يتهلل كأنه مذهبة»; meaning from the intensity of its brightness, its shining and his joy, peace and blessings of Allah be upon him, at what happened of this competition in which the need of these poor was met; then he said, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء»). What is meant by the Sunnah in his saying, peace and blessings of Allah be upon him: («من سن في الإسلام سنة حسنة») is beginning to act on a Sunnah, not one who innovated; because whoever innovates in Islam what is not of it, it is rejected and not good; but what is meant by the one who began it is: he became the first to act on it, like this man who came with the bundle, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.masjid",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.sahabah",
+    "s.salah",
+    "s.saw",
+    "s.sunnah",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف",
+    "أمر بلالاً فأذن",
+    "صلى، ثم خطب",
+    "يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيراً وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيباً",
+    "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ",
+    "تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة",
+    "بل قد عجزت",
+    "كومين من الطعام والثياب",
+    "يتهلل كأنه مذهبة",
+    "من سن في الإسلام سنة حسنة فله أجرها، وأجر من عمل بها من غير أن ينقص من أجورهم شيء، ومن سن في الإسلام سنة سيئة فعليه وزرها ووزر من عمل بها من غير أن ينقص من أوزارهم شيء",
+    "من سن في الإسلام سنة حسنة"
+   ],
+   "keptMore": [
+    {
+     "ar": "عامتهم من مضر، أو كلهم من مضر مجتابي النمار، متقلدي السيوف",
+     "why": "speech"
+    },
+    {
+     "ar": "أمر بلالاً فأذن",
+     "why": "speech"
+    },
+    {
+     "ar": "صلى، ثم خطب",
+     "why": "speech"
+    },
+    {
+     "ar": "تصدق رجل بديناره، وتصدق بدرهمه، تصدق بثوبه، تصدق بصاع بره، تصدق بصاع تمره، حتى ذكر ولو شق تمرة",
+     "why": "speech"
+    },
+    {
+     "ar": "بل قد عجزت",
+     "why": "speech"
+    },
+    {
+     "ar": "كومين من الطعام والثياب",
+     "why": "speech"
+    },
+    {
+     "ar": "يتهلل كأنه مذهبة",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula, not «prayer»; the Prophet's prayer itself («صلى») stands inside the kept Arabic"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3506:benefits",
+   "hadith": "3506",
+   "field": "benefits",
+   "ar": [
+    "إشفاق النبي -صلى الله عليه وسلم-، وتألمه على الفقراء والمحتاجين.",
+    "من واجب أهل الدثور واليسار أن يتفقدوا أصحاب الحاجة، ويبادروا إلى دفع الضرر عنهم.",
+    "الحث على الصدقة والإنفاق ولو كان بشيء يسير؛ فإنَّ الكثير يكون من القليل.",
+    "حسن توجيه النبي -صلى الله عليه وسلم- وحكمته في توثيق عرى الأخوة والمحبة بين المسلمين، ولفت النظر إلى ضرورة التعاون.",
+    "أثر الإيمان بالله -تعالى- واليوم الآخر في سلوك المسلم والمبادرة إلى فعل الخير.",
+    "سُرعة استجابة المسلمين لهدي الرسول -صلى الله عليه وسلم-، وتسابقهم إلى فعل الخيرات.",
+    "سرور النبي -صلى الله عليه وسلم- لسرور الفقراء، وسعيه لجلب النفع لهم ومساعدتهم.",
+    "الترغيب في فعل السنن التي تركت وهجرت.",
+    "الحض على أن يكون المسلم قدوة صالحة في الخير والبر والإحسان، والتحذير من أن يكون قدوة سيئة في الباطل والمنكر.",
+    "من سعى إلى خير كان له مثل أجر فاعله، ومن سعى في شر كان عليه مثل إثم مرتكبه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3506",
+   "sentences": [
+    "Tausayin Annabi tsira da amincin Allah su tabbata agare shi, da jin zafinsa a kan talakawa da mabuƙata.",
+    "Daga cikin wajibin ma'abota dukiya da wadata shi ne su riƙa duba ma'abota buƙata, kuma su yi gaggawar kawar da cuta daga gare su.",
+    "Kwaɗaitarwa a kan sadaka da ciyarwa ko da da ɗan abu kaɗan ne;",
+    "Domin mai yawa yana samuwa ne daga kaɗan.",
+    "Kyakkyawar shiryarwar Annabi tsira da amincin Allah su tabbata agare shi da hikimarsa wajen ƙarfafa igiyoyin 'yan'uwantaka da soyayya tsakanin al'ummar Musulmi, da jan hankali zuwa ga muhimmancin taimakon juna.",
+    "Tasirin imani da Allah Maɗaukakin sarki da Ranar Lahira a halayen Musulmi da gaggawar aikata alheri.",
+    "Saurin amsawar Musulmi ga shiriyar Manzo tsira da amincin Allah su tabbata agare shi, da gasarsu zuwa aikata alherai.",
+    "Farin cikin Annabi tsira da amincin Allah su tabbata agare shi da farin cikin talakawa, da ƙoƙarinsa na jawo amfani gare su da taimakonsu.",
+    "Kwaɗaitarwa a kan aikata sunnoni waɗanda aka bari aka ƙauracewa.",
+    "Kwaɗaitarwa a kan Musulmi ya zama abin koyi nagari a alheri da biyayya da kyautatawa, da gargaɗi daga ya zama mummunan abin koyi a ɓarna da abin ƙi.",
+    "Wanda ya yi ƙoƙari zuwa ga alheri yana da kamar ladan mai aikata shi, wanda kuma ya yi ƙoƙari a sharri a kansa akwai kamar zunubin mai aikata shi."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": [
+    "Tausayin Annabi tsira da amincin Allah su tabbata agare shi, da jin zafinsa a kan talakawa da mabuƙata.",
+    "Daga cikin wajibin ma'abota dukiya da wadata shi ne su riƙa duba ma'abota buƙata, kuma su yi gaggawar kawar da cuta daga gare su.",
+    "Kwaɗaitarwa a kan sadaka da ciyarwa ko da da ɗan abu kaɗan ne; Domin mai yawa yana samuwa ne daga kaɗan.",
+    "Kyakkyawar shiryarwar Annabi tsira da amincin Allah su tabbata agare shi da hikimarsa wajen ƙarfafa igiyoyin 'yan'uwantaka da soyayya tsakanin al'ummar Musulmi, da jan hankali zuwa ga muhimmancin taimakon juna.",
+    "Tasirin imani da Allah Maɗaukakin sarki da Ranar Lahira a halayen Musulmi da gaggawar aikata alheri.",
+    "Saurin amsawar Musulmi ga shiriyar Manzo tsira da amincin Allah su tabbata agare shi, da gasarsu zuwa aikata alherai.",
+    "Farin cikin Annabi tsira da amincin Allah su tabbata agare shi da farin cikin talakawa, da ƙoƙarinsa na jawo amfani gare su da taimakonsu.",
+    "Kwaɗaitarwa a kan aikata sunnoni waɗanda aka bari aka ƙauracewa.",
+    "Kwaɗaitarwa a kan Musulmi ya zama abin koyi nagari a alheri da biyayya da kyautatawa, da gargaɗi daga ya zama mummunan abin koyi a ɓarna da abin ƙi.",
+    "Wanda ya yi ƙoƙari zuwa ga alheri yana da kamar ladan mai aikata shi, wanda kuma ya yi ƙoƙari a sharri a kansa akwai kamar zunubin mai aikata shi."
+   ],
+   "backSentences": [
+    "The compassion of the Prophet, peace and blessings of Allah be upon him, and his pain for the poor and the needy.",
+    "Among the duties of the people of wealth and ease is to look after those in need and hasten to remove harm from them.",
+    "Urging charity and spending even with a little thing;",
+    "for much comes from little.",
+    "The good guidance of the Prophet, peace and blessings of Allah be upon him, and his wisdom in strengthening the bonds of brotherhood and love among the Muslims, and drawing attention to the necessity of cooperation.",
+    "The effect of faith in Allah the Exalted and the Last Day on the conduct of the Muslim and hastening to do good.",
+    "The quick response of the Muslims to the guidance of the Messenger, peace and blessings of Allah be upon him, and their competing to do good deeds.",
+    "The joy of the Prophet, peace and blessings of Allah be upon him, at the joy of the poor, and his striving to bring them benefit and help them.",
+    "Encouragement to do the Sunnahs that have been left and abandoned.",
+    "Urging that the Muslim be a good example in good, righteousness and kindness, and warning against being a bad example in falsehood and evil.",
+    "Whoever strives toward good has the like of the reward of its doer, and whoever strives in evil bears the like of the sin of its perpetrator."
+   ],
+   "backTranslation": "The compassion of the Prophet, peace and blessings of Allah be upon him, and his pain for the poor and the needy. Among the duties of the people of wealth and ease is to look after those in need and hasten to remove harm from them. Urging charity and spending even with a little thing; for much comes from little. The good guidance of the Prophet, peace and blessings of Allah be upon him, and his wisdom in strengthening the bonds of brotherhood and love among the Muslims, and drawing attention to the necessity of cooperation. The effect of faith in Allah the Exalted and the Last Day on the conduct of the Muslim and hastening to do good. The quick response of the Muslims to the guidance of the Messenger, peace and blessings of Allah be upon him, and their competing to do good deeds. The joy of the Prophet, peace and blessings of Allah be upon him, at the joy of the poor, and his striving to bring them benefit and help them. Encouragement to do the Sunnahs that have been left and abandoned. Urging that the Muslim be a good example in good, righteousness and kindness, and warning against being a bad example in falsehood and evil. Whoever strives toward good has the like of the reward of its doer, and whoever strives in evil bears the like of the sin of its perpetrator.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.muslim",
+    "s.nabi",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
