@@ -10633,6 +10633,349 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:83",
+   "ar": "أيريد هؤلاء الفاسقون من أهل الكتاب غير دين الله -وهو الإسلام الذي بعث الله به محمدا صلى الله عليه وسلم-، مع أن كل مَن في السموات والأرض استسلم وانقاد وخضع لله طواعية -كالمؤمنين- ورغمًا عنهم عند الشدائد، حين لا ينفعهم ذلك وهم الكفار، كما خضع له سائر الكائنات، وإليه يُرجَعون يوم المعاد، فيجازي كلا بعمله. وهذا تحذير من الله تعالى لخلقه أن يرجع إليه أحد منهم على غير ملة الإسلام.",
+   "sentences": [
+    "እነዚህ ከመጽሐፉ ባለቤቶች የሆኑ አመጸኞች ከአላህ ሃይማኖት ሌላ ይፈልጋሉን – እርሱም አላህ ሙሐመድን ﷺ በእርሱ የላከበት ኢስላም ነው –? በሰማያትና በምድር ያለ ሁሉ ለአላህ እጅ የሰጠ፣ የታዘዘና ያደረ ሲሆን፤ በውዴታ – እንደ ምእምናን –፣ በችግር ጊዜም በግድ – ያ በማይጠቅማቸው ጊዜ፤ እነርሱም ከሓዲዎች ናቸው –፣ ፍጥረታት ሁሉ ለእርሱ እንደታዘዙ፤ በመመለሻውም ቀን ወደ እርሱ ይመለሳሉ፤ እያንዳንዱንም በሥራው ይመነዳል።",
+    "ይህም ከአላህ – ከፍ ያለው – ለፍጥረቱ ከእነርሱ አንዱም ከኢስላም ሃይማኖት ውጭ ሆኖ ወደ እርሱ እንዳይመለስ የሚሰጥ ማስጠንቀቂያ ነው።"
+   ],
+   "text": "እነዚህ ከመጽሐፉ ባለቤቶች የሆኑ አመጸኞች ከአላህ ሃይማኖት ሌላ ይፈልጋሉን – እርሱም አላህ ሙሐመድን ﷺ በእርሱ የላከበት ኢስላም ነው –? በሰማያትና በምድር ያለ ሁሉ ለአላህ እጅ የሰጠ፣ የታዘዘና ያደረ ሲሆን፤ በውዴታ – እንደ ምእምናን –፣ በችግር ጊዜም በግድ – ያ በማይጠቅማቸው ጊዜ፤ እነርሱም ከሓዲዎች ናቸው –፣ ፍጥረታት ሁሉ ለእርሱ እንደታዘዙ፤ በመመለሻውም ቀን ወደ እርሱ ይመለሳሉ፤ እያንዳንዱንም በሥራው ይመነዳል። ይህም ከአላህ – ከፍ ያለው – ለፍጥረቱ ከእነርሱ አንዱም ከኢስላም ሃይማኖት ውጭ ሆኖ ወደ እርሱ እንዳይመለስ የሚሰጥ ማስጠንቀቂያ ነው።",
+   "backSentences": [
+    "Do these defiantly disobedient ones of the People of the Book seek other than the religion of Allah – which is Islam, with which Allah sent Muhammad ﷺ –? While all who are in the heavens and the earth have yielded, submitted and humbled themselves to Allah; willingly – like the believers –, and by force in times of hardship – when that does not benefit them; and they are the disbelievers –, just as all creatures have submitted to Him; and on the Day of Return they will be returned to Him; and He will requite each for his deed.",
+    "And this is a warning from Allah – the Exalted – to His creatures, that none of them should return to Him outside the religion of Islam."
+   ],
+   "backTranslation": "Do these defiantly disobedient ones of the People of the Book seek other than the religion of Allah – which is Islam, with which Allah sent Muhammad ﷺ –? While all who are in the heavens and the earth have yielded, submitted and humbled themselves to Allah; willingly – like the believers –, and by force in times of hardship – when that does not benefit them; and they are the disbelievers –, just as all creatures have submitted to Him; and on the Day of Return they will be returned to Him; and He will requite each for his deed. And this is a warning from Allah – the Exalted – to His creatures, that none of them should return to Him outside the religion of Islam.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.kuffar",
+    "m.muminun",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:84",
+   "ar": "قل لهم -أيها الرسول-: صدَّقنا بالله وأطعنا، فلا رب لنا غيره، ولا معبود لنا سواه، وآمنَّا بالوحي الذي أنزله الله علينا، والذي أنزله على إبراهيم خليل الله، وابنيه إسماعبل وإسحاق، وابن ابنه يعقوب بن إسحاق، والذي أنزله على الأسباط -وهم الأنبياء الذين كانوا في قبائل بني إسرائيل الاثنتي عشرة مِن ولد يعقوب- وما أوتي موسى وعيسى من التوراة والإنجيل، وما أنزله الله على أنبيائه، نؤمن بذلك كله، ولا نفرق بين أحد منهم، ونحن لله وحده منقادون بالطاعة، مُقِرُّون له بالربوبية والألوهية والعبادة.",
+   "sentences": [
+    "– መልክተኛው ሆይ – በላቸው፡- በአላህ አመንን፣ ታዘዝንም፤ ከእርሱ ሌላ ጌታ የለንም፤ ከእርሱም ሌላ የምናመልከው የለንም፤ አላህ በእኛ ላይ ባወረደው ወሕይ፣ በአላህ ወዳጅ በኢብራሂም፣ በሁለቱ ልጆቹ በኢስማዒልና በኢስሓቅ፣ በልጅ ልጁም በያዕቆብ ብን ኢስሓቅ ላይ ባወረደው፣ በአስባጥም ላይ ባወረደው – እነርሱም ከያዕቆብ ዘሮች በሆኑት በአሥራ ሁለቱ የእስራኤል ልጆች ነገዶች ውስጥ የነበሩት ነቢያት ናቸው –፣ ለሙሳና ለዒሳ ከተውራትና ከኢንጂል በተሰጠው፣ አላህም በነቢያቱ ላይ ባወረደው አመንን፤ በዚያ ሁሉ እናምናለን፤ ከእነርሱም መካከል አንድንም አንለይም፤ እኛም ለአላህ ብቻ በመታዘዝ እጅ የሰጠን፣ ለእርሱ ጌትነትን፣ አምላክነትንና አምልኮን የምናረጋግጥ ነን።"
+   ],
+   "text": "– መልክተኛው ሆይ – በላቸው፡- በአላህ አመንን፣ ታዘዝንም፤ ከእርሱ ሌላ ጌታ የለንም፤ ከእርሱም ሌላ የምናመልከው የለንም፤ አላህ በእኛ ላይ ባወረደው ወሕይ፣ በአላህ ወዳጅ በኢብራሂም፣ በሁለቱ ልጆቹ በኢስማዒልና በኢስሓቅ፣ በልጅ ልጁም በያዕቆብ ብን ኢስሓቅ ላይ ባወረደው፣ በአስባጥም ላይ ባወረደው – እነርሱም ከያዕቆብ ዘሮች በሆኑት በአሥራ ሁለቱ የእስራኤል ልጆች ነገዶች ውስጥ የነበሩት ነቢያት ናቸው –፣ ለሙሳና ለዒሳ ከተውራትና ከኢንጂል በተሰጠው፣ አላህም በነቢያቱ ላይ ባወረደው አመንን፤ በዚያ ሁሉ እናምናለን፤ ከእነርሱም መካከል አንድንም አንለይም፤ እኛም ለአላህ ብቻ በመታዘዝ እጅ የሰጠን፣ ለእርሱ ጌትነትን፣ አምላክነትንና አምልኮን የምናረጋግጥ ነን።",
+   "backSentences": [
+    "– O Messenger – say: we have believed in Allah and obeyed; we have no lord other than Him; and none we worship other than Him; and we have believed in the revelation Allah sent down upon us, and what He sent down upon Ibrahim, the friend of Allah, his two sons Isma'il and Ishaq, and his grandson Ya'qub son of Ishaq, and what He sent down upon the Asbat – they are the prophets who were in the twelve tribes of the Children of Israel, of the offspring of Ya'qub –, and in what was given to Musa and 'Isa of the Tawrat and the Injil, and what Allah sent down upon His prophets; we believe in all of that; we make no distinction between any of them; and we yield to Allah alone in obedience, affirming for Him lordship, godhood and worship."
+   ],
+   "backTranslation": "– O Messenger – say: we have believed in Allah and obeyed; we have no lord other than Him; and none we worship other than Him; and we have believed in the revelation Allah sent down upon us, and what He sent down upon Ibrahim, the friend of Allah, his two sons Isma'il and Ishaq, and his grandson Ya'qub son of Ishaq, and what He sent down upon the Asbat – they are the prophets who were in the twelve tribes of the Children of Israel, of the offspring of Ya'qub –, and in what was given to Musa and 'Isa of the Tawrat and the Injil, and what Allah sent down upon His prophets; we believe in all of that; we make no distinction between any of them; and we yield to Allah alone in obedience, affirming for Him lordship, godhood and worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.isa",
+    "m.musa",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:85",
+   "ar": "ومن يطلب دينًا غير دين الإسلام الذي هو الاستسلام لله بالتوحيد والانقياد له بالطاعة، والعبودية، ولرسوله النبي الخاتم محمد صلى الله عليه وسلم بالإيمان به وبمتابعته ومحبته ظاهرًا وباطنًا، فلن يُقبل منه ذلك، وهو في الآخرة من الخاسرين الذين بخسوا أنفسهم حظوظها.",
+   "sentences": [
+    "ከኢስላም ሃይማኖት ሌላ ሃይማኖትን የሚፈልግ ሰው – ኢስላም ማለት ለአላህ በአንድነቱ እጅ መስጠት፣ በመታዘዝና በባርነት ለእርሱ መገዛት፣ ለመልክተኛውም – ለመጨረሻው ነቢይ ሙሐመድ ﷺ – በእርሱ በማመን፣ እርሱን በመከተልና በመውደድ በግልጽም በስውርም መታዘዝ ነው –፣ “ፈጽሞ ከርሱ ተቀባይ የለውም፡፡ እርሱም በመጨረሻይቱ ዓለም ከከሳሪዎቹ ነው” [ኣሊ ዒምራን 3:85፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በመጨረሻይቱ ዓለም ከከሳሪዎቹ የሆኑት ነፍሶቻቸውን ዕድሎቿን ያጎደሉ ናቸው –።"
+   ],
+   "text": "ከኢስላም ሃይማኖት ሌላ ሃይማኖትን የሚፈልግ ሰው – ኢስላም ማለት ለአላህ በአንድነቱ እጅ መስጠት፣ በመታዘዝና በባርነት ለእርሱ መገዛት፣ ለመልክተኛውም – ለመጨረሻው ነቢይ ሙሐመድ ﷺ – በእርሱ በማመን፣ እርሱን በመከተልና በመውደድ በግልጽም በስውርም መታዘዝ ነው –፣ “ፈጽሞ ከርሱ ተቀባይ የለውም፡፡ እርሱም በመጨረሻይቱ ዓለም ከከሳሪዎቹ ነው” [ኣሊ ዒምራን 3:85፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በመጨረሻይቱ ዓለም ከከሳሪዎቹ የሆኑት ነፍሶቻቸውን ዕድሎቿን ያጎደሉ ናቸው –።",
+   "backSentences": [
+    "Whoever seeks a religion other than the religion of Islam – Islam being yielding to Allah in His Oneness, submitting to Him in obedience and servitude, and obeying His Messenger – the final Prophet Muhammad ﷺ – by believing in him, following him and loving him outwardly and inwardly –, \"there is never an accepting of it from him. And he, in the last world, is among the losers\" [3:85, translation of the meanings by Sadiq] – those among the losers in the Hereafter are the ones who cheated their souls of their shares –."
+   ],
+   "backTranslation": "Whoever seeks a religion other than the religion of Islam – Islam being yielding to Allah in His Oneness, submitting to Him in obedience and servitude, and obeying His Messenger – the final Prophet Muhammad ﷺ – by believing in him, following him and loving him outwardly and inwardly –, \"there is never an accepting of it from him. And he, in the last world, is among the losers\" [3:85, translation of the meanings by Sadiq] – those among the losers in the Hereafter are the ones who cheated their souls of their shares –.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:85",
+     "sura": 3,
+     "aya": 85,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ፈጽሞ ከርሱ ተቀባይ የለውም፡፡ እርሱም በመጨረሻይቱ ዓለም ከከሳሪዎቹ ነው",
+     "ar": "فَلَن يُقْبَلَ مِنْهُ وَهُوَ فِي الْآخِرَةِ مِنَ الْخَاسِرِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:86",
+   "ar": "كيف يوفق الله للإيمان به وبرسوله قومًا جحدوا نبوة محمد صلى الله عليه وسلم بعد إيمانهم به، وشهدوا أن محمدًا صلى الله عليه وسلم حق وما جاء به هو الحق، وجاءهم الحجج من عند الله والدلائل بصحة ذلك؟ والله لا يوفق للحق والصواب الجماعة الظلمة، وهم الذين عدلوا عن الحق إلى الباطل، فاختاروا الكفر على الإيمان.",
+   "sentences": [
+    "የሙሐመድን ﷺ ነቢይነት በእርሱ ካመኑ በኋላ የካዱትን፣ ሙሐመድ ﷺ እውነት መሆኑንና ያመጣውም እውነት መሆኑን የመሰከሩትን፣ የዚያንም ትክክለኛነት የሚያሳዩ ማስረጃዎችና ምልክቶች ከአላህ ዘንድ የመጡላቸውን ሕዝቦች አላህ በእርሱና በመልክተኛው ወደ ማመን እንዴት ያበቃቸዋል?",
+    "አላህም በዳዮቹን ሕዝቦች ወደ እውነትና ወደ ትክክለኛው አያበቃም፤ እነርሱም ከእውነት ወደ ውሸት የዞሩ፣ ክህደትንም ከእምነት አስበልጠው የመረጡ ናቸው።"
+   ],
+   "text": "የሙሐመድን ﷺ ነቢይነት በእርሱ ካመኑ በኋላ የካዱትን፣ ሙሐመድ ﷺ እውነት መሆኑንና ያመጣውም እውነት መሆኑን የመሰከሩትን፣ የዚያንም ትክክለኛነት የሚያሳዩ ማስረጃዎችና ምልክቶች ከአላህ ዘንድ የመጡላቸውን ሕዝቦች አላህ በእርሱና በመልክተኛው ወደ ማመን እንዴት ያበቃቸዋል? አላህም በዳዮቹን ሕዝቦች ወደ እውነትና ወደ ትክክለኛው አያበቃም፤ እነርሱም ከእውነት ወደ ውሸት የዞሩ፣ ክህደትንም ከእምነት አስበልጠው የመረጡ ናቸው።",
+   "backSentences": [
+    "How will Allah enable to believing in Him and His Messenger a people who denied the prophethood of Muhammad ﷺ after they had believed in him, who bore witness that Muhammad ﷺ is true and that what he brought is the truth, and to whom proofs and signs showing the soundness of that came from Allah?",
+    "And Allah does not enable the wrongdoing people to the truth and what is right; and they are those who turned from truth to falsehood, and chose disbelief, preferring it over faith."
+   ],
+   "backTranslation": "How will Allah enable to believing in Him and His Messenger a people who denied the prophethood of Muhammad ﷺ after they had believed in him, who bore witness that Muhammad ﷺ is true and that what he brought is the truth, and to whom proofs and signs showing the soundness of that came from Allah? And Allah does not enable the wrongdoing people to the truth and what is right; and they are those who turned from truth to falsehood, and chose disbelief, preferring it over faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:87",
+   "ar": "أولئك الظالمون جزاؤهم أنَّ عليهم لعنة الله والملائكة والناسِ أجمعين، فهم مطرودون من رحمة الله.",
+   "sentences": [
+    "“እነዚያ ቅጣታቸው የአላህና የመላእክት የሰዎችም ሁሉ ርግማን በእነሱ ላይ መኾን ነው፡፡” [ኣሊ ዒምራን 3:87፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – እነዚያ በዳዮች –፤ ስለዚህ ከአላህ እዝነት የተባረሩ ናቸው።"
+   ],
+   "text": "“እነዚያ ቅጣታቸው የአላህና የመላእክት የሰዎችም ሁሉ ርግማን በእነሱ ላይ መኾን ነው፡፡” [ኣሊ ዒምራን 3:87፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – እነዚያ በዳዮች –፤ ስለዚህ ከአላህ እዝነት የተባረሩ ናቸው።",
+   "backSentences": [
+    "\"Those - their recompense will be that upon them is the curse of Allah and the angels and the people, all together,\" [3:87, in the Sahih International translation] – those wrongdoers –; so they are driven away from the mercy of Allah."
+   ],
+   "backTranslation": "\"Those - their recompense will be that upon them is the curse of Allah and the angels and the people, all together,\" [3:87, in the Sahih International translation] – those wrongdoers –; so they are driven away from the mercy of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:87",
+     "sura": 3,
+     "aya": 87,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እነዚያ ቅጣታቸው የአላህና የመላእክት የሰዎችም ሁሉ ርግማን በእነሱ ላይ መኾን ነው፡፡",
+     "ar": "أُولَٰئِكَ جَزَاؤُهُمْ أَنَّ عَلَيْهِمْ لَعْنَةَ اللَّهِ وَالْمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:88",
+   "ar": "ماكثين في النار، لا يُرفع عنهم العذاب قليلا ليستريحوا، ولا يُؤخر عنهم لمعذرة يعتذرون بها.",
+   "sentences": [
+    "በእሳት ውስጥ ነዋሪዎች ሆነው፣ እንዲያርፉ ቅጣቱ ከእነርሱ ጥቂት እንኳ አይነሳላቸውም፤ በሚያቀርቡትም ምክንያት አይዘገይላቸውም።"
+   ],
+   "text": "በእሳት ውስጥ ነዋሪዎች ሆነው፣ እንዲያርፉ ቅጣቱ ከእነርሱ ጥቂት እንኳ አይነሳላቸውም፤ በሚያቀርቡትም ምክንያት አይዘገይላቸውም።",
+   "backSentences": [
+    "Staying in the Fire, the punishment will not be lifted from them even a little so that they may rest; nor will it be delayed for them for an excuse they offer."
+   ],
+   "backTranslation": "Staying in the Fire, the punishment will not be lifted from them even a little so that they may rest; nor will it be delayed for them for an excuse they offer.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:89",
+   "ar": "إلا الذين رجعوا إلى ربهم بالتوبة النصوح من بعد كفرهم وظلمهم، وأصلحوا ما أفسدوه بتوبتهم فإن الله يقبلها، فهو غفور لذنوب عباده، رحيم بهم.",
+   "sentences": [
+    "እነዚያ ከክህደታቸውና ከበደላቸው በኋላ በእውነተኛ ንስሓ ወደ ጌታቸው የተመለሱና በንስሓቸው ያበላሹትን ያስተካከሉ ሲቀሩ፤ አላህ ይቀበለዋልና፤ እርሱ ለባሮቹ ኃጢአቶች መሓሪ፣ ለእነርሱም አዛኝ ነው።"
+   ],
+   "text": "እነዚያ ከክህደታቸውና ከበደላቸው በኋላ በእውነተኛ ንስሓ ወደ ጌታቸው የተመለሱና በንስሓቸው ያበላሹትን ያስተካከሉ ሲቀሩ፤ አላህ ይቀበለዋልና፤ እርሱ ለባሮቹ ኃጢአቶች መሓሪ፣ ለእነርሱም አዛኝ ነው።",
+   "backSentences": [
+    "Except those who returned to their Lord with sincere repentance after their disbelief and their wrongdoing, and by their repentance set right what they had spoiled; for Allah accepts it; He is Forgiving of the sins of His servants, and Merciful to them."
+   ],
+   "backTranslation": "Except those who returned to their Lord with sincere repentance after their disbelief and their wrongdoing, and by their repentance set right what they had spoiled; for Allah accepts it; He is Forgiving of the sins of His servants, and Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:90",
+   "ar": "إن الذين كفروا بعد إيمانهم واستمروا على الكفر إلى الممات لن تُقبل لهم توبة عند حضور الموت، وأولئك هم الذين ضلُّوا السبيل، فأخطَؤُوا منهجه.",
+   "sentences": [
+    "“እነዚያ ከእምነታቸው በኋላ የካዱ” [ኣሊ ዒምራን 3:90፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፣ እስከ ሞትም ድረስ በክህደት ላይ የዘለቁ፣ ሞት በተገኘ ጊዜ ንስሓቸው ፈጽሞ ተቀባይነት አይኖረውም፤ እነዚያም መንገዱን የሳቱ፣ ጎዳናውንም የተሳሳቱ እነርሱ ናቸው።"
+   ],
+   "text": "“እነዚያ ከእምነታቸው በኋላ የካዱ” [ኣሊ ዒምራን 3:90፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፣ እስከ ሞትም ድረስ በክህደት ላይ የዘለቁ፣ ሞት በተገኘ ጊዜ ንስሓቸው ፈጽሞ ተቀባይነት አይኖረውም፤ እነዚያም መንገዱን የሳቱ፣ ጎዳናውንም የተሳሳቱ እነርሱ ናቸው።",
+   "backSentences": [
+    "\"Those who disbelieved after their faith\" [3:90, translation of the meanings by Sadiq], and persisted in disbelief until death, their repentance will never be accepted when death comes; and those are the ones who strayed from the way and missed its path."
+   ],
+   "backTranslation": "\"Those who disbelieved after their faith\" [3:90, translation of the meanings by Sadiq], and persisted in disbelief until death, their repentance will never be accepted when death comes; and those are the ones who strayed from the way and missed its path.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:90",
+     "sura": 3,
+     "aya": 90,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እነዚያ ከእምነታቸው በኋላ የካዱ",
+     "ar": "إِنَّ الَّذِينَ كَفَرُوا بَعْدَ إِيمَانِهِمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:91",
+   "ar": "إن الذين جحدوا نبوة محمد صلى الله عليه وسلم، وماتوا على الكفر بالله ورسوله، فلن يُقبل من أحدهم يوم القيامة ملء الأرض ذهبًا؛ ليفتدي به نفسه من عذاب الله، ولو افتدى به نفسه فِعْلا. أولئك لهم عذاب موجع، وما لهم من أحد ينقذهم من عذاب الله.",
+   "sentences": [
+    "እነዚያ የሙሐመድን ﷺ ነቢይነት የካዱና በአላህና በመልክተኛው ክህደት ላይ የሞቱ፣ “ከእነሱ ከአንዳቸው በምድር ሙሉ የኾነ ወርቅ (ቢኖረውና) በርሱ ቢበዥበትም እንኳ ፈጽሞ ተቀባይን አያገኝም” [ኣሊ ዒምራን 3:91፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] በትንሣኤ ቀን፤",
+    "ራሱን ከአላህ ቅጣት ለማዳን፣ በእርግጥ ቢዋጅበትም እንኳ።",
+    "“እነዚያ ለእነርሱ የሚያሰቃይ ቅጣት አላቸው” [ኣሊ ዒምራን 3:91፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ ከአላህ ቅጣትም የሚያድናቸው አንድም የላቸውም።"
+   ],
+   "text": "እነዚያ የሙሐመድን ﷺ ነቢይነት የካዱና በአላህና በመልክተኛው ክህደት ላይ የሞቱ፣ “ከእነሱ ከአንዳቸው በምድር ሙሉ የኾነ ወርቅ (ቢኖረውና) በርሱ ቢበዥበትም እንኳ ፈጽሞ ተቀባይን አያገኝም” [ኣሊ ዒምራን 3:91፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] በትንሣኤ ቀን፤ ራሱን ከአላህ ቅጣት ለማዳን፣ በእርግጥ ቢዋጅበትም እንኳ። “እነዚያ ለእነርሱ የሚያሰቃይ ቅጣት አላቸው” [ኣሊ ዒምራን 3:91፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ ከአላህ ቅጣትም የሚያድናቸው አንድም የላቸውም።",
+   "backSentences": [
+    "Those who denied the prophethood of Muhammad ﷺ and died in disbelief in Allah and His Messenger, \"from any one of them, gold the fill of the earth (if he had it), even if he ransomed himself with it, will never find acceptance\" [3:91, translation of the meanings by Sadiq] on the Day of Resurrection;",
+    "to save himself from the punishment of Allah, even if he actually ransomed himself with it.",
+    "\"Those, for them is a tormenting punishment\" [3:91, translation of the meanings by Sadiq]; and they have no one who will save them from the punishment of Allah."
+   ],
+   "backTranslation": "Those who denied the prophethood of Muhammad ﷺ and died in disbelief in Allah and His Messenger, \"from any one of them, gold the fill of the earth (if he had it), even if he ransomed himself with it, will never find acceptance\" [3:91, translation of the meanings by Sadiq] on the Day of Resurrection; to save himself from the punishment of Allah, even if he actually ransomed himself with it. \"Those, for them is a tormenting punishment\" [3:91, translation of the meanings by Sadiq]; and they have no one who will save them from the punishment of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:91",
+     "sura": 3,
+     "aya": 91,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ከእነሱ ከአንዳቸው በምድር ሙሉ የኾነ ወርቅ (ቢኖረውና) በርሱ ቢበዥበትም እንኳ ፈጽሞ ተቀባይን አያገኝም",
+     "ar": "فَلَن يُقْبَلَ مِنْ أَحَدِهِم مِّلْءُ الْأَرْضِ ذَهَبًا وَلَوِ افْتَدَىٰ بِهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:91",
+     "sura": 3,
+     "aya": 91,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እነዚያ ለእነርሱ የሚያሰቃይ ቅጣት አላቸው",
+     "ar": "أُولَٰئِكَ لَهُمْ عَذَابٌ أَلِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:92",
+   "ar": "لن تدركوا الجنة حتى تتصدقوا مما تحبون، وأي شيء تتصدقوا به مهما كان قليلا أو كثيرًا فإن الله به عليم، وسيجازي كل منفق بحسب عمله.",
+   "sentences": [
+    "የምትወዱትን እስክትመጸውቱ ድረስ ገነትን አታገኙም፤ ትንሽም ይሁን ብዙ የምትመጸውቱት ማንኛውም ነገር “አላህ ያውቀዋል” [ኣሊ ዒምራን 3:92፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ አላህም እያንዳንዱን ለጋሽ እንደ ሥራው ይመነዳዋል።"
+   ],
+   "text": "የምትወዱትን እስክትመጸውቱ ድረስ ገነትን አታገኙም፤ ትንሽም ይሁን ብዙ የምትመጸውቱት ማንኛውም ነገር “አላህ ያውቀዋል” [ኣሊ ዒምራን 3:92፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ አላህም እያንዳንዱን ለጋሽ እንደ ሥራው ይመነዳዋል።",
+   "backSentences": [
+    "You will not attain Paradise until you give in charity from what you love; whatever thing you give in charity, little or much, \"Allah knows it\" [3:92, translation of the meanings by Sadiq]; and Allah will requite every giver according to his deed."
+   ],
+   "backTranslation": "You will not attain Paradise until you give in charity from what you love; whatever thing you give in charity, little or much, \"Allah knows it\" [3:92, translation of the meanings by Sadiq]; and Allah will requite every giver according to his deed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:92",
+     "sura": 3,
+     "aya": 92,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህ ያውቀዋል",
+     "ar": "فَإِنَّ اللَّهَ بِهِ عَلِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:93",
+   "ar": "كل الأطعمة الطيِّبة كانت حلالا لأبناء يعقوب عليه السلام إلا ما حرَّم يعقوب على نفسه لمرض نزل به، وذلك مِن قبل أن تُنَزَّل التوراة. فلما نُزِّلت التوراة حرَّم الله على بني إسرائيل بعض الأطعمة التي كانت حلالا لهم؛ وذلك لظلمهم وبغيهم. قل لهم -أيها الرسول-: هاتوا التوراة، واقرؤوا ما فيها إن كنتم محقين في دعواكم أن الله أنزل فيها تحريم ما حرَّمه يعقوب على نفسه، حتى تعلموا صدق ما جاء في القرآن من أن الله لم يحرم على بني إسرائيل شيئًا من قبل نزول التوراة، إلا ما حرَّمه يعقوب على نفسه.",
+   "sentences": [
+    "መልካም ምግቦች ሁሉ ለያዕቆብ ዐለይሂ ሰላም ልጆች የተፈቀዱ ነበሩ፤ ያዕቆብ ባገኘው በሽታ ምክንያት በራሱ ላይ እርም ካደረገው በስተቀር፤ ይህም ተውራት ከመውረዱ በፊት ነበር።",
+    "ተውራት በተወረደ ጊዜ አላህ ለእስራኤል ልጆች የተፈቀዱላቸው የነበሩትን አንዳንድ ምግቦች እርም አደረገባቸው፤",
+    "ይህም በበደላቸውና ወሰን በማለፋቸው ምክንያት ነው።",
+    "– መልክተኛው ሆይ – በላቸው፡- አላህ ያዕቆብ በራሱ ላይ እርም ያደረገውን መከልከል በእርሱ ውስጥ አውርዷል በሚለው ሙግታችሁ እውነተኞች ከሆናችሁ ተውራትን አምጡ፤ በውስጡ ያለውንም አንብቡ፤ ይህም አላህ ተውራት ከመውረዱ በፊት ያዕቆብ በራሱ ላይ እርም ካደረገው በስተቀር በእስራኤል ልጆች ላይ ምንም እርም እንዳላደረገ በቁርኣን የመጣው እውነት መሆኑን እንድታውቁ ነው።"
+   ],
+   "text": "መልካም ምግቦች ሁሉ ለያዕቆብ ዐለይሂ ሰላም ልጆች የተፈቀዱ ነበሩ፤ ያዕቆብ ባገኘው በሽታ ምክንያት በራሱ ላይ እርም ካደረገው በስተቀር፤ ይህም ተውራት ከመውረዱ በፊት ነበር። ተውራት በተወረደ ጊዜ አላህ ለእስራኤል ልጆች የተፈቀዱላቸው የነበሩትን አንዳንድ ምግቦች እርም አደረገባቸው፤ ይህም በበደላቸውና ወሰን በማለፋቸው ምክንያት ነው። – መልክተኛው ሆይ – በላቸው፡- አላህ ያዕቆብ በራሱ ላይ እርም ያደረገውን መከልከል በእርሱ ውስጥ አውርዷል በሚለው ሙግታችሁ እውነተኞች ከሆናችሁ ተውራትን አምጡ፤ በውስጡ ያለውንም አንብቡ፤ ይህም አላህ ተውራት ከመውረዱ በፊት ያዕቆብ በራሱ ላይ እርም ካደረገው በስተቀር በእስራኤል ልጆች ላይ ምንም እርም እንዳላደረገ በቁርኣን የመጣው እውነት መሆኑን እንድታውቁ ነው።",
+   "backSentences": [
+    "All good foods were lawful to the children of Ya'qub, peace be upon him; except what Ya'qub made unlawful for himself because of an illness that struck him; and that was before the Tawrat was sent down.",
+    "When the Tawrat was sent down, Allah made unlawful for the Children of Israel some foods that had been lawful for them;",
+    "and that is because of their wrongdoing and their overstepping the bounds.",
+    "– O Messenger – say: if you are truthful in your claim that Allah sent down in it the prohibition of what Ya'qub made unlawful for himself, bring the Tawrat; and read what is in it; this is so that you may know that what came in the Qur'an is true: that Allah made nothing unlawful for the Children of Israel before the Tawrat came down, except what Ya'qub made unlawful for himself."
+   ],
+   "backTranslation": "All good foods were lawful to the children of Ya'qub, peace be upon him; except what Ya'qub made unlawful for himself because of an illness that struck him; and that was before the Tawrat was sent down. When the Tawrat was sent down, Allah made unlawful for the Children of Israel some foods that had been lawful for them; and that is because of their wrongdoing and their overstepping the bounds. – O Messenger – say: if you are truthful in your claim that Allah sent down in it the prohibition of what Ya'qub made unlawful for himself, bring the Tawrat; and read what is in it; this is so that you may know that what came in the Qur'an is true: that Allah made nothing unlawful for the Children of Israel before the Tawrat came down, except what Ya'qub made unlawful for himself.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:94",
+   "ar": "فمَن كذب على الله من بعد قراءة التوراة ووضوح الحقيقة، فأولئك هم الظالمون القائلون على الله بالباطل.",
+   "sentences": [
+    "ተውራት ከተነበበና እውነታው ከተገለጸ በኋላ በአላህ ላይ የዋሸ ሰው፣ እነዚያ በአላህ ላይ ውሸትን የሚናገሩ በዳዮች እነርሱ ናቸው።"
+   ],
+   "text": "ተውራት ከተነበበና እውነታው ከተገለጸ በኋላ በአላህ ላይ የዋሸ ሰው፣ እነዚያ በአላህ ላይ ውሸትን የሚናገሩ በዳዮች እነርሱ ናቸው።",
+   "backSentences": [
+    "Whoever lies against Allah after the Tawrat has been read and the truth has become clear, those are the wrongdoers who speak falsehood against Allah."
+   ],
+   "backTranslation": "Whoever lies against Allah after the Tawrat has been read and the truth has become clear, those are the wrongdoers who speak falsehood against Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
