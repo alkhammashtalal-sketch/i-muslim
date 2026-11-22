@@ -9625,6 +9625,344 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3367:sharh",
+   "hadith": "3367",
+   "field": "sharh",
+   "ar": "ظن سعد بن أبي وقاص رضي الله عنه أن له فضلًا على من دونه من الضعفاء بسبب شجاعته ونحو ذلك! \n\nفقال صلى الله عليه وسلم: هل تنصرون وترزقون إلا بضعفائكم بدعواتهم وصلاتهم وإخلاصهم؛ فهم غالبًا أشد إخلاصًا في الدعاء، وأكثر خشوعًا في العبادة لخلاء قلوبهم عن التعلق بزخرف الدنيا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3367",
+   "sentences": [
+    "Sacad ibn Abii Waqaas Allaha ka raali ahaade wuxuu u maleeyay «أن له فضلًا على من دونه» oo ah kuwa daciifka ah, geesinimadiisa iyo wax la mid ah awgeed.",
+    "Markaas ayuu nabadgelyo iyo naxariis Allaha siiyee yiri: «هل تنصرون وترزقون إلا بضعفائكم», ducooyinkooda, salaaddooda iyo daacadnimadooda awgood;",
+    "waayo badanaa iyagu waa kuwa ugu daacadsan ducada, uguna khushuuc badan cibaadada, maadaama quluubtoodu ka madhan tahay ku xirnaanta qurxinta aduunka."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Sacad ibn Abii Waqaas Allaha ka raali ahaade wuxuu u maleeyay «أن له فضلًا على من دونه» oo ah kuwa daciifka ah, geesinimadiisa iyo wax la mid ah awgeed.\n\nMarkaas ayuu nabadgelyo iyo naxariis Allaha siiyee yiri: «هل تنصرون وترزقون إلا بضعفائكم», ducooyinkooda, salaaddooda iyo daacadnimadooda awgood; waayo badanaa iyagu waa kuwa ugu daacadsan ducada, uguna khushuuc badan cibaadada, maadaama quluubtoodu ka madhan tahay ku xirnaanta qurxinta aduunka.",
+   "backSentences": [
+    "Sa'd ibn Abi Waqqas, may Allah be pleased with him, thought «أن له فضلًا على من دونه» of the weak, because of his courage and the like.",
+    "So he, peace and blessings of Allah be upon him, said: «هل تنصرون وترزقون إلا بضعفائكم», by their supplications, their prayer and their sincerity;",
+    "for they are mostly the most sincere in supplication and the most humble in worship, since their hearts are empty of attachment to the adornment of the world."
+   ],
+   "backTranslation": "Sa'd ibn Abi Waqqas, may Allah be pleased with him, thought «أن له فضلًا على من دونه» of the weak, because of his courage and the like. So he, peace and blessings of Allah be upon him, said: «هل تنصرون وترزقون إلا بضعفائكم», by their supplications, their prayer and their sincerity; for they are mostly the most sincere in supplication and the most humble in worship, since their hearts are empty of attachment to the adornment of the world.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.dunya",
+    "s.ibadah",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أن له فضلًا على من دونه",
+    "هل تنصرون وترزقون إلا بضعفائكم"
+   ],
+   "keptMore": [
+    {
+     "ar": "هل تنصرون وترزقون إلا بضعفائكم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3367:benefits",
+   "hadith": "3367",
+   "field": "benefits",
+   "ar": [
+    "الحض على التواضع ومنع الترفُّع على الآخرين.",
+    "قال ابن حجر: إن كان القوي يترجح بفضل شجاعته، فإن الضعيف يترجح بفضل دعائه وإخلاصه.",
+    "الحث على الإحسان إلى الفقراء وإعطائهم حقوقهم، فإن ذلك من أسباب رحمة الله لك ونصره."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3367",
+   "sentences": [
+    "Ku boorinta is-hoosaysiinta iyo diidmada iska-weynaynta dadka kale.",
+    "Ibnu Xajar wuxuu yiri: Haddii kan xoogga leh lagu doorbido fadliga geesinimadiisa, kan daciifka ah waxaa lagu doorbidaa fadliga ducadiisa iyo daacadnimadiisa.",
+    "Ku dhiirrigelinta u samafalka fuqarada iyo siinta xuquuqdooda, maxaa yeelay taasi waxay ka mid tahay sababaha naxariista Ilaahay iyo gargaarkiisa ee adiga kuu yimaada."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Ku boorinta is-hoosaysiinta iyo diidmada iska-weynaynta dadka kale.",
+    "Ibnu Xajar wuxuu yiri: Haddii kan xoogga leh lagu doorbido fadliga geesinimadiisa, kan daciifka ah waxaa lagu doorbidaa fadliga ducadiisa iyo daacadnimadiisa.",
+    "Ku dhiirrigelinta u samafalka fuqarada iyo siinta xuquuqdooda, maxaa yeelay taasi waxay ka mid tahay sababaha naxariista Ilaahay iyo gargaarkiisa ee adiga kuu yimaada."
+   ],
+   "backSentences": [
+    "Urging humility and forbidding haughtiness over others.",
+    "Ibn Hajar said: If the strong one is preferred for the merit of his courage, the weak one is preferred for the merit of his supplication and his sincerity.",
+    "Encouraging kindness to the poor and giving them their rights, for that is among the causes of Allah's mercy and His help that come to you."
+   ],
+   "backTranslation": "Urging humility and forbidding haughtiness over others. Ibn Hajar said: If the strong one is preferred for the merit of his courage, the weak one is preferred for the merit of his supplication and his sincerity. Encouraging kindness to the poor and giving them their rights, for that is among the causes of Allah's mercy and His help that come to you.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3368:benefits",
+   "hadith": "3368",
+   "field": "benefits",
+   "ar": [
+    "الجزاء على الوضوء بالغرة والتحجيل يوم القيامة، وبأن حلية المؤمن في الجنة تبلغ حيث يبلغ الوضوء.",
+    "لما كان الوضوء مشتقًّا من الوضاءة، وهو النور، كان بذلك نورا للمؤمنين يوم القيامة في وجوههم و أيديهم و أرجلهم، ويعرفون بهذه الخصيصة من بين الأمم يوم القيامة.",
+    "فِي رواية لمسلم: سَمِعْتُ خَلِيلِي -صلى الله عليه وسلم- يقولُ: (تَبلُغُ الحِليَة من المُؤمِن حيث يَبلُغُ الوُضُوءُ) فيه دليل أن الوضوء كما كان زينة في الدنيا، فهو كذلك في الآخرة.",
+    "الحلي في الجنة للرجال والنساء.",
+    "الحديث إثبات يوم القيامة، وما فيه من حساب وجزاء.",
+    "فضيلة هذه الأمة، وفضيلة الوضوء، وأنه خاص بهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3368",
+   "sentences": [
+    "Abaalmarinta waysada oo ah iftiinka wejiga iyo cadaanka addimada Maalinta Qiyaamaha, iyo in qurxinta muuminka ee Janada ay gaarayso «حيث يبلغ الوضوء».",
+    "Maadaama ereyga waysada laga soo dheegay «wadaa'ah» oo ah iftiin, wuxuu sidaas ugu noqday iftiin muuminiinta Maalinta Qiyaamaha wejiyadooda, gacmahooda iyo cagahooda, waxaana lagu aqoonsadaa astaantan gaarka ah ummadaha dhexdooda Maalinta Qiyaamaha.",
+    "Riwaayad Muslim: Waxaan maqlay saaxiibkayga gaarka ah nabadgelyo iyo naxariis Allaha siiyee oo leh: «تَبلُغُ الحِليَة من المُؤمِن حيث يَبلُغُ الوُضُوءُ»; waxaa ku jira daliil in waysadu, sida ay qurxin ugu ahayd aduunka, ay sidoo kale qurxin u tahay aakhiro.",
+    "Qurxinta Janada waa u rag iyo dumarba.",
+    "Xadiisku wuxuu caddaynayaa Maalinta Qiyaamaha iyo xisaabta iyo abaalmarinta ku jirta.",
+    "Fadliga ummaddan iyo fadliga waysada, iyo inay iyaga u gaar tahay."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Abaalmarinta waysada oo ah iftiinka wejiga iyo cadaanka addimada Maalinta Qiyaamaha, iyo in qurxinta muuminka ee Janada ay gaarayso «حيث يبلغ الوضوء».",
+    "Maadaama ereyga waysada laga soo dheegay «wadaa'ah» oo ah iftiin, wuxuu sidaas ugu noqday iftiin muuminiinta Maalinta Qiyaamaha wejiyadooda, gacmahooda iyo cagahooda, waxaana lagu aqoonsadaa astaantan gaarka ah ummadaha dhexdooda Maalinta Qiyaamaha.",
+    "Riwaayad Muslim: Waxaan maqlay saaxiibkayga gaarka ah nabadgelyo iyo naxariis Allaha siiyee oo leh: «تَبلُغُ الحِليَة من المُؤمِن حيث يَبلُغُ الوُضُوءُ»; waxaa ku jira daliil in waysadu, sida ay qurxin ugu ahayd aduunka, ay sidoo kale qurxin u tahay aakhiro.",
+    "Qurxinta Janada waa u rag iyo dumarba.",
+    "Xadiisku wuxuu caddaynayaa Maalinta Qiyaamaha iyo xisaabta iyo abaalmarinta ku jirta.",
+    "Fadliga ummaddan iyo fadliga waysada, iyo inay iyaga u gaar tahay."
+   ],
+   "backSentences": [
+    "The reward for ablution with the radiance of the face and the whiteness of the limbs on the Day of Resurrection, and that the ornament of the believer in Paradise reaches «حيث يبلغ الوضوء».",
+    "Since the word ablution is derived from wada'ah, which is light, it is thus a light for the believers on the Day of Resurrection on their faces, their hands and their feet, and they are known by this particular feature among the nations on the Day of Resurrection.",
+    "A narration of Muslim: I heard my close friend, peace and blessings of Allah be upon him, say: «تَبلُغُ الحِليَة من المُؤمِن حيث يَبلُغُ الوُضُوءُ»; in it is evidence that ablution, as it was an adornment in this world, is likewise an adornment in the Hereafter.",
+    "The ornaments of Paradise are for men and women alike.",
+    "The hadith affirms the Day of Resurrection and the reckoning and recompense in it.",
+    "The merit of this ummah and the merit of ablution, and that it is particular to them."
+   ],
+   "backTranslation": "The reward for ablution with the radiance of the face and the whiteness of the limbs on the Day of Resurrection, and that the ornament of the believer in Paradise reaches «حيث يبلغ الوضوء». Since the word ablution is derived from wada'ah, which is light, it is thus a light for the believers on the Day of Resurrection on their faces, their hands and their feet, and they are known by this particular feature among the nations on the Day of Resurrection. A narration of Muslim: I heard my close friend, peace and blessings of Allah be upon him, say: «تَبلُغُ الحِليَة من المُؤمِن حيث يَبلُغُ الوُضُوءُ»; in it is evidence that ablution, as it was an adornment in this world, is likewise an adornment in the Hereafter. The ornaments of Paradise are for men and women alike. The hadith affirms the Day of Resurrection and the reckoning and recompense in it. The merit of this ummah and the merit of ablution, and that it is particular to them.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.jannah",
+    "s.mumin",
+    "s.qiyamah",
+    "s.saw",
+    "s.ummah",
+    "s.wudu"
+   ],
+   "keptArabic": [
+    "حيث يبلغ الوضوء",
+    "تَبلُغُ الحِليَة من المُؤمِن حيث يَبلُغُ الوُضُوءُ"
+   ],
+   "keptMore": [
+    {
+     "ar": "حيث يبلغ الوضوء",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3369:sharh",
+   "hadith": "3369",
+   "field": "sharh",
+   "ar": "ينادي الله -جل في علاه- يوم القيامة في أهل الموقف فيقول: (أين المتحابون بجلالي؟) والسؤال عنهم مع علمه بمكانهم وغيره من أحوالهم؛ لينادي بفضلهم في ذلك الموقف، ويُصرِّح به؛ لبيان عظمته، والمعنى: أين الذين تحابوا لجلالي وعظمتي لا لغرض سوى ذلك من دنيا أو نحوها، ثم يقول تعالى : (اليوم أظلهم في ظلي) وإضافة الظل إليه تعالى إضافة تشريف، والمراد ظل العرش، وجاء في غير رواية مسلم: \"ظل عرشي\" (يوم لا ظل إلا ظلي) أي لا يكون في ذلك اليوم ظِلٌّ إلا ظِلُّ عرش الرحمن.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3369",
+   "sentences": [
+    "Ilaahay, sarreyntiisu weynaatay, Maalinta Qiyaamaha wuxuu u dhawaaqayaa dadka goobta taagan, wuxuuna leeyahay: «أين المتحابون بجلالي؟»; weydiintiisa ay iyaga ka weydiinayo isagoo og meeshooda iyo xaaladahooda kale;",
+    "si uu goobtaas ugu dhawaaqo fadligooda oo uu u caddeeyo;",
+    "si loo muujiyo weynaantiisa; macnuhu waa: xaggee bay joogaan kuwii isu jeclaaday sharaftayda iyo weynaantayda aawadeed, ee aan ujeeddo kale u lahayn sida aduun ama wax la mid ah; kadibna Ilaahay ee sarreeya wuxuu leeyahay: «اليوم أظلهم في ظلي»; hooska oo Isaga ee sarreeya loo nisbeeyay waa nisbo sharaf, waxaana loola jeedaa hooska Carshiga; waxaana riwaayad aan ahayn tan Muslim ku yimid: «ظل عرشي»; «يوم لا ظل إلا ظلي», taas oo ah in maalintaas aanu jiri doonin hoos aan ahayn hooska Carshiga Raxmaanka."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ilaahay, sarreyntiisu weynaatay, Maalinta Qiyaamaha wuxuu u dhawaaqayaa dadka goobta taagan, wuxuuna leeyahay: «أين المتحابون بجلالي؟»; weydiintiisa ay iyaga ka weydiinayo isagoo og meeshooda iyo xaaladahooda kale; si uu goobtaas ugu dhawaaqo fadligooda oo uu u caddeeyo; si loo muujiyo weynaantiisa; macnuhu waa: xaggee bay joogaan kuwii isu jeclaaday sharaftayda iyo weynaantayda aawadeed, ee aan ujeeddo kale u lahayn sida aduun ama wax la mid ah; kadibna Ilaahay ee sarreeya wuxuu leeyahay: «اليوم أظلهم في ظلي»; hooska oo Isaga ee sarreeya loo nisbeeyay waa nisbo sharaf, waxaana loola jeedaa hooska Carshiga; waxaana riwaayad aan ahayn tan Muslim ku yimid: «ظل عرشي»; «يوم لا ظل إلا ظلي», taas oo ah in maalintaas aanu jiri doonin hoos aan ahayn hooska Carshiga Raxmaanka.",
+   "backSentences": [
+    "Allah, exalted in His height, calls on the Day of Resurrection to the people of the standing, saying: «أين المتحابون بجلالي؟»; His asking about them while He knows their place and their other states;",
+    "to proclaim their merit in that standing and declare it;",
+    "to show His greatness; and the meaning is: where are those who loved one another for My majesty and greatness, with no other aim such as worldly gain or the like; then Allah the Exalted says: «اليوم أظلهم في ظلي»; the attribution of the shade to Him the Exalted is an attribution of honour, and what is meant is the shade of the Throne; and it came in a narration other than Muslim's: «ظل عرشي»; «يوم لا ظل إلا ظلي», that is, on that day there will be no shade except the shade of the Throne of the Most Merciful."
+   ],
+   "backTranslation": "Allah, exalted in His height, calls on the Day of Resurrection to the people of the standing, saying: «أين المتحابون بجلالي؟»; His asking about them while He knows their place and their other states; to proclaim their merit in that standing and declare it; to show His greatness; and the meaning is: where are those who loved one another for My majesty and greatness, with no other aim such as worldly gain or the like; then Allah the Exalted says: «اليوم أظلهم في ظلي»; the attribution of the shade to Him the Exalted is an attribution of honour, and what is meant is the shade of the Throne; and it came in a narration other than Muslim's: «ظل عرشي»; «يوم لا ظل إلا ظلي», that is, on that day there will be no shade except the shade of the Throne of the Most Merciful.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.qiyamah",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "أين المتحابون بجلالي؟",
+    "اليوم أظلهم في ظلي",
+    "ظل عرشي",
+    "يوم لا ظل إلا ظلي"
+   ],
+   "keptMore": [
+    {
+     "ar": "ظل عرشي",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3369:benefits",
+   "hadith": "3369",
+   "field": "benefits",
+   "ar": [
+    "إثبات صفة الكلام لله تعالى، وأنه يتكلم بمشيئته بصوت وحرف يُسمع.",
+    "الإشادة بمن يفعل الخير، وإبراز مكانتهم في المحافل؛ تشجيعا لغيرهم، هذا إذا لم يترتب على ذلك ضرر.",
+    "فضل الحب في الله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3369",
+   "sentences": [
+    "Caddaynta sifada hadalka ee Ilaahay ee sarreeya, iyo inuu ku hadlo doonistiisa, cod iyo xaraf la maqlo.",
+    "Ammaanidda kuwa khayrka fala iyo muujinta darajadooda shirarka dhexdooda;",
+    "si loo dhiirrigeliyo kuwa kale, taasna haddii aanay dhib ka dhalan.",
+    "Fadliga jacaylka Ilaahay dartiis."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "Caddaynta sifada hadalka ee Ilaahay ee sarreeya, iyo inuu ku hadlo doonistiisa, cod iyo xaraf la maqlo.",
+    "Ammaanidda kuwa khayrka fala iyo muujinta darajadooda shirarka dhexdooda; si loo dhiirrigeliyo kuwa kale, taasna haddii aanay dhib ka dhalan.",
+    "Fadliga jacaylka Ilaahay dartiis."
+   ],
+   "backSentences": [
+    "Affirming the attribute of speech for Allah the Exalted, and that He speaks by His will, with a voice and letters that are heard.",
+    "Praising those who do good and showing their standing in gatherings;",
+    "to encourage others, this if no harm results from it.",
+    "The merit of love for the sake of Allah."
+   ],
+   "backTranslation": "Affirming the attribute of speech for Allah the Exalted, and that He speaks by His will, with a voice and letters that are heard. Praising those who do good and showing their standing in gatherings; to encourage others, this if no harm results from it. The merit of love for the sake of Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3370:sharh",
+   "hadith": "3370",
+   "field": "sharh",
+   "ar": "سَمِعَ النبيُّ صلى الله عليه وسلم صوتًا مُزْعِجًا كسقوطِ جسمٍ من الأجسام، فسأل مَن عنده من الصحابة رضي الله عنهم عن ذلك الصوت، فقالوا: الله ورسوله أعلم.\n\nفقال لهم صلى الله عليه وسلم: إنَّ هذا الصوت الذي سمعتموه هو لحَجَرٍ رُمي به من شَفِيْر جهنم منذ سبعين عامًا، فهو يهوي ويسقط فيها، حتى انتهى إلى قَعرِها الآن حين سمعتم الصوت.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3370",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu maqlay cod argagax leh oo u eg dhicitaanka jir ka mid ah jirarka, markaasuu asaxaabta Allaha ka raali ahaade ee agtiisa joogay ka weydiiyay codkaas, waxayna yiraahdeen: «الله ورسوله أعلم».",
+    "Markaasuu nabadgelyo iyo naxariis Allaha siiyee ku yiri: Codkan aad maqasheen waa dhagax laga soo tuuray darafka Jahannamo toddobaatan sano ka hor, wuuna ku dhex dhacayay oo hoos ugu sii degayay, ilaa uu hadda gaaray salkeeda markii aad codka maqasheen."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu maqlay cod argagax leh oo u eg dhicitaanka jir ka mid ah jirarka, markaasuu asaxaabta Allaha ka raali ahaade ee agtiisa joogay ka weydiiyay codkaas, waxayna yiraahdeen: «الله ورسوله أعلم».\n\nMarkaasuu nabadgelyo iyo naxariis Allaha siiyee ku yiri: Codkan aad maqasheen waa dhagax laga soo tuuray darafka Jahannamo toddobaatan sano ka hor, wuuna ku dhex dhacayay oo hoos ugu sii degayay, ilaa uu hadda gaaray salkeeda markii aad codka maqasheen.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, heard an alarming sound like the fall of one of the bodies, so he asked the Companions, may Allah be pleased with them, who were with him about that sound, and they said: «الله ورسوله أعلم».",
+    "So he, peace and blessings of Allah be upon him, said to them: This sound you heard is of a stone thrown from the edge of Hell seventy years ago, and it kept falling and descending in it, until it has now reached its bottom, when you heard the sound."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, heard an alarming sound like the fall of one of the bodies, so he asked the Companions, may Allah be pleased with them, who were with him about that sound, and they said: «الله ورسوله أعلم». So he, peace and blessings of Allah be upon him, said to them: This sound you heard is of a stone thrown from the edge of Hell seventy years ago, and it kept falling and descending in it, until it has now reached its bottom, when you heard the sound.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "الله ورسوله أعلم"
+   ],
+   "keptMore": [
+    {
+     "ar": "الله ورسوله أعلم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3370:benefits",
+   "hadith": "3370",
+   "field": "benefits",
+   "ar": [
+    "الحث على الاستعداد لليوم الآخر بالعمل الصالح، والتحذير من جهنم.",
+    "استحباب إسناد العلم إلى الله تعالى فيما لا علم للإنسان به.",
+    "إثارة المعلّم الاهتمام والانتباه قبل البيان؛ ليكون أدعى إلى الإفهام."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3370",
+   "sentences": [
+    "Ku boorinta isu diyaarinta Maalinta Aakhiro camal wanaagsan, iyo ka digidda Jahannamo.",
+    "Waxaa la jecel yahay in cilmiga loo celiyo Ilaahay ee sarreeya waxa aanu qofku cilmi u lahayn.",
+    "Macallinka oo kiciya xiisaha iyo feejignaanta ka hor sharraxaadda;",
+    "si ay ugu dhowaato fahamsiinta."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Ku boorinta isu diyaarinta Maalinta Aakhiro camal wanaagsan, iyo ka digidda Jahannamo.",
+    "Waxaa la jecel yahay in cilmiga loo celiyo Ilaahay ee sarreeya waxa aanu qofku cilmi u lahayn.",
+    "Macallinka oo kiciya xiisaha iyo feejignaanta ka hor sharraxaadda; si ay ugu dhowaato fahamsiinta."
+   ],
+   "backSentences": [
+    "Urging preparation for the Last Day with righteous deeds, and warning against Hell.",
+    "It is recommended to refer knowledge to Allah the Exalted in what a person has no knowledge of.",
+    "The teacher arousing interest and attention before the explanation;",
+    "so that it is more conducive to understanding."
+   ],
+   "backTranslation": "Urging preparation for the Last Day with righteous deeds, and warning against Hell. It is recommended to refer knowledge to Allah the Exalted in what a person has no knowledge of. The teacher arousing interest and attention before the explanation; so that it is more conducive to understanding.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -10149,6 +10487,10 @@
   {
    "id": "3309:benefits",
    "reason": "Sentence 17 quotes «خذوا عني مناسككم» as a hadith («لحديث»), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3368:sharh",
+   "reason": "Sentence 2 quotes Abu Hurayrah's own words «من قدر على إطالة هذه الغرّة فليفعل», a Companion's report in a wording that stands in no HadeethEnc text in our data (the hadith's own text has «فمن استطاع منكم أن يطيل غرته وتحجيله فليفعل»): decision 37 (a report with no number in our data): left out, as in yo, am, ps, ml, ta. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
