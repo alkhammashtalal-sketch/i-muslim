@@ -58,6 +58,7 @@ import { NAME_DAY } from './strings-name-day'
 import { NameGloss, useNamesI18n } from './NameGloss'
 import { SharhTr, useNamesSharh } from './NameSharh'
 import { PendingTranslation } from '../../pending/PendingTranslation'
+import { InstantResult } from '../../pending/InstantResult'
 import { namesPartStandsIn } from '../../pending/pending-model'
 import { isPaidWorldLang } from '../../../../../shared/world-langs'
 import { AnyRich } from '../../../anylang/AnyRich'
@@ -494,6 +495,8 @@ function QuotedPart({ label, items, part, n, name, sharh }: { label: string; ite
           <QuotedRef key={`${it.kind}${it.id}${i}`} it={it} />
         ),
       )}
+      {/* «ترجمة فورية»'s result under the part's Arabic (add-on 0072-add242 §2.4). */}
+      {pending && <InstantResult type="names-sharh" id={`${n}.${part}`} />}
     </div>
   )
 }

@@ -26,6 +26,7 @@ import { sharhShown } from './sharh-m2-model'
 import { SharhM2 } from './SharhM2'
 import { PendingTranslation } from '../pending/PendingTranslation'
 import { hadithStandsIn } from '../pending/pending-model'
+import { InstantResult } from '../pending/InstantResult'
 import { splitTranslated, UntranslatedFold } from './Untranslated'
 import './hadith.css'
 import { shareLink } from '../../native/share'
@@ -459,6 +460,8 @@ export function HadithPage({ id }: { id: string }) {
                 <IconChevronOpen open={more} />
               </button>
             )}
+            {/* «ترجمة فورية»'s result under the Arabic explanation, never in its place (add-on 0072-add242 §2.4). */}
+            {pendingSharh && <InstantResult type="hadith-sharh" id={ar.id} />}
             {sharhFile && m2Sharh && <SharhM2 file={sharhFile} row={m2Sharh} field="sharh" withSource={!m2Benefits} />}
             {/* With the quiz, the benefits have their own part after it (folded until an answer); while it loads, none. */}
             {benefitsShown && (
@@ -475,6 +478,7 @@ export function HadithPage({ id }: { id: string }) {
                     </li>
                   ))}
                 </ol>
+                {pendingBenefits && <InstantResult type="hadith-benefits" id={ar.id} />}
                 {sharhFile && m2Benefits && <SharhM2 file={sharhFile} row={m2Benefits} field="benefits" withSource />}
               </>
             )}

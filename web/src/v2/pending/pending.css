@@ -32,6 +32,10 @@
   font: inherit;
   font-size: 0.875rem;
   box-sizing: border-box;
+  cursor: pointer;
+}
+.pt-instant[aria-busy='true'] {
+  cursor: progress;
 }
 .pt-unclear {
   display: inline-flex;
@@ -76,4 +80,56 @@
 }
 .pt-toast:empty {
   margin: 0;
+}
+
+/* «ترجمة فورية»'s result (add-ons 0072-add242 §2.4, add243 §5.2): under the Arabic, never in its place, in the card's
+ * calm style; its fixed label in --muted (AA as the note above), the text in --text, a hairline on the start side that
+ * ties it to the Arabic above, and «إخفاء» as a small text link with a 44 px target. */
+.pt-instant-result {
+  margin: 10px 0;
+  padding-block: 8px;
+  padding-inline: 12px 8px;
+  border-inline-start: 2px solid var(--gold);
+  background: var(--soft-box);
+  border-radius: 10px;
+}
+.pt-instant-note {
+  margin: 0 0 4px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.pt-instant-text {
+  color: var(--text);
+  line-height: 1.8;
+}
+.pt-instant-text p {
+  margin: 0 0 6px;
+}
+.pt-instant-hide {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding-block: 0;
+  padding-inline: 8px;
+  border: 0;
+  background: none;
+  color: var(--gold-dark);
+  font: inherit;
+  font-size: 0.8125rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+.pt-instant-hide:focus-visible {
+  outline: 2px solid var(--gold-dark);
+  outline-offset: 2px;
+  border-radius: 14px;
+}
+.pt-instant-failed {
+  margin: 6px 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
 }

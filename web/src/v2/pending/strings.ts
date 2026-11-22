@@ -3,6 +3,8 @@
 // is on the way, and a button that opens the device's mail app to the support address. Every string is in the reader's
 // interface language, never Arabic unless the interface is Arabic; «اسأل عن معناه» is the button's meaning, not its text
 // in every language.
+// Add-ons 0072-add242 §2 and add243 §1, §5: the «ترجمة فورية» keys (instant…), Arabic and English here, the rest pending
+// with add241's keys under the same rules (relay/w1/0072-review-queue/add241-strings.json, appended).
 // Add-on 0072-add243 §1 (over add241 where it touches): the line, then one quiet row: [«ترجمة فورية», another agent's slot,
 // instant-slot.ts] [«ما فهمت؟», which drafts the question in «اسأل»] [«راسلنا», a small text link to the mail].
 //
@@ -38,6 +40,21 @@ export type PendingStrings = {
   draftHadithSharh: string
   draftHadithBenefits: string
   draftNamesSharh: string
+  /** «ترجمة فورية» (add-ons 0072-add242 §2, add243 §1): the row's main button, shown only where the iPhone can translate
+   *  the pair on the device. */
+  instant: string
+  /** Its name for a screen reader: its visible words first, then that the device translates the text. */
+  instantLabel: string
+  /** The button's words while the device translates. */
+  instantBusy: string
+  /** The fixed label above the instant translation, under the Arabic (add242 §2.4). */
+  instantNote: string
+  /** «إخفاء»: the small link that hides the instant translation (add243 §5.2). */
+  instantHide: string
+  /** Its name for a screen reader: its visible word first, then what it hides. */
+  instantHideLabel: string
+  /** The quiet line when the device could not translate now (the Arabic stays as it is). */
+  instantFailed: string
 }
 
 const AR: PendingStrings = {
@@ -52,6 +69,13 @@ const AR: PendingStrings = {
   draftHadithSharh: 'ما معنى شرح الحديث رقم {ref}؟',
   draftHadithBenefits: 'ما فوائد الحديث رقم {ref}؟',
   draftNamesSharh: 'ما معنى اسم الله {ref}؟',
+  instant: 'ترجمة فورية',
+  instantLabel: 'ترجمة فورية، يترجم جهازك هذا النص',
+  instantBusy: 'جارٍ الترجمة…',
+  instantNote: 'ترجمة آلية فورية، غير مراجعة',
+  instantHide: 'إخفاء',
+  instantHideLabel: 'إخفاء الترجمة الفورية',
+  instantFailed: 'تعذّرت الترجمة الآن، والنص العربي كما هو',
 }
 const EN: PendingStrings = {
   note: 'The translation of this text into your language is in progress',
@@ -65,6 +89,13 @@ const EN: PendingStrings = {
   draftHadithSharh: 'What does the explanation of hadith number {ref} mean?',
   draftHadithBenefits: 'What are the benefits of hadith number {ref}?',
   draftNamesSharh: 'What does the name of Allah {ref} mean?',
+  instant: 'Instant translation',
+  instantLabel: 'Instant translation, your device translates this text',
+  instantBusy: 'Translating…',
+  instantNote: 'Instant machine translation, not reviewed',
+  instantHide: 'Hide',
+  instantHideLabel: 'Hide the instant translation',
+  instantFailed: 'The translation could not be made now; the Arabic text stays as it is',
 }
 
 // PENDING TRANSLATION (add241 §1.3): English's text until each language's own is written. Replace `EN` by the

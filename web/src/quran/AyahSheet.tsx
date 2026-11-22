@@ -10,6 +10,8 @@ import { AnyText, SacredLine } from '../anylang/AnyText'
 import { nativeName } from '../v2/lang/served'
 import { ReviewedBox } from '../trust/ReviewedBox'
 import { TafsirPending } from '../v2/pending/TafsirPending'
+import { InstantResult } from '../v2/pending/InstantResult'
+import { ayahRef } from '../v2/pending/pending-model'
 import { getAyah, getKatheer, getKatheerEn, type QfTafsir } from './api'
 import { arabicBlockLang, arabicDigits, ayahOf, displayRef, fmt, numFmt } from './format'
 import { quranPath } from './route'
@@ -568,6 +570,8 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
                         {/* Add-on 0072-add241 §1: nothing in the reader's language in the tafsir's place yet. */}
                         {lang !== 'ar' && <TafsirPending id={id} meaning={p?.meaning} text={muyassar.text} />}
                         <TafsirBody key={`${id}-m`} tafsir={muyassar} id="muyassar-text" />
+                        {/* «ترجمة فورية»'s result under the Arabic, never in its place (add-on 0072-add242 §2.4). */}
+                        {lang !== 'ar' && <InstantResult type="tafsir" id={ayahRef(id)} />}
                         {listenTafsir(muyassar)}
                         {sourceOf(muyassar)}
                         {/* In a world language (add-on 0072-add179 §1): al-Muyassar in it by method 2, on request, marked;
