@@ -14594,6 +14594,450 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3667:sharh",
+   "hadith": "3667",
+   "field": "sharh",
+   "ar": "معنى هذا الحديث: أن الله تعالى إذا أراد خيرًا بأمة من الأمم قبض نبيها، وبقيت أمته بعده فيكون فرطها في الجنة، ويكون هو الشفيع لهذه الأمة.\nوأصل الفرط: هو الذي يتقدم الواردين ليهيئ لهم ما يحتاجون إليه عند نزولهم في منازلهم ثم استعمل للشفيع فيمن خلفه.\nوفي الحديث الآخر: قال صلى الله عليه وسلم : \"أنا فرطكم على الحوض\". أي: سابقكم لأرتاد لكم الماء.\n\"وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر\" كما وقع لنوح -عليه الصلاة والسلام- مع قومه وغيره من الأنبياء.\nفهنا النبي صلى الله عليه وسلم كأنه يخبرهم عن رحمة رب العالمين بهذه الأمة، وهو رحمة مهداة إلى هذه الأمة -صلوات الله وسلامه عليه-، فالله عز وجل قال: (وما أرسلناك إلا رحمة للعالمين)، وقد وعَدَ الله هذه الأمة ألا يعذبهم وهو فيهم صلى الله عليه وسلم ، وزادهم من فضله وكرمه، فقال تعالى : (وما كان الله ليعذبهم وأنت فيهم وما كان الله معذبهم وهم يستغفرون).",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3667",
+   "sentences": [
+    "Ìtumọ̀ hadiisi yìí ni pé: nígbà tí Ọlọhun ti ọla Rẹ ga bá fẹ́ oore fún ìjọ kan nínú àwọn ìjọ, Yóò gba ẹ̀mí Anabi rẹ̀, ìjọ rẹ̀ yóò sì ṣẹ́kù lẹ́yìn rẹ̀, yóò sì jẹ́ aṣíwájú wọn ní Alujanna, òun ni yóò sì jẹ́ olùṣìpẹ̀ fún ìjọ yìí.",
+    "Ìpilẹ̀ṣẹ̀ ọ̀rọ̀ farat ni ẹni tí ó máa ń ṣáájú àwọn tí ń bọ̀ láti pèsè ohun tí wọ́n nílò fún wọn nígbà tí wọ́n bá dé ibùdó wọn; lẹ́yìn náà a lò ó fún olùṣìpẹ̀ fún àwọn tí ó fi sílẹ̀ sẹ́yìn.",
+    "Nínú hadiisi mìíràn, Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ pé: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171).",
+    "Ìyẹn ni pé: aṣíwájú yín, kí n lè wá omi fún yín.",
+    "«وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر», gẹ́gẹ́ bí ó ti ṣẹlẹ̀ sí Nuh, ki ọla maa ba a, pẹ̀lú àwọn ènìyàn rẹ̀, àti sí àwọn mìíràn nínú àwọn Anabi.",
+    "Níbí, ó dà bí ẹni pé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ń sọ fún wọn nípa ìkẹ́ Olúwa gbogbo ẹ̀dá sí ìjọ yìí, òun sì ni ìkẹ́ tí a fi ta ìjọ yìí lọ́rẹ, kí ìkẹ́ àti ọla Ọlọhun máa bá a; Ọlọhun ti O gbọnngbọn sọ pé: \"A kò sì fi iṣẹ́ ìmísí rán ọ bí kò ṣe pé kí o lè jẹ́ ìkẹ́ fún gbogbo ẹ̀dá.\" [21:107], Ọlọhun sì ṣe àdéhùn fún ìjọ yìí pé Òun kò níí jẹ wọ́n níyà nígbà tí ó wà láàrin wọn, ki ikẹ ati ọla Ọlọhun maa ba a, Ó sì ṣe àlékún fún wọn nínú ọlá àti ọ̀làwọ́ Rẹ̀, Ọlọhun ti ọla Rẹ ga sì sọ pé: \"Allāhu kò níí jẹ wọ́n níyà nígbà tí ìwọ sì ń bẹ láààrin wọn. Allāhu kò sì níí jẹ wọ́n níyà nígbà tí wọ́n sì ń tọrọ àforíjìn.\" [8:33]."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": "Ìtumọ̀ hadiisi yìí ni pé: nígbà tí Ọlọhun ti ọla Rẹ ga bá fẹ́ oore fún ìjọ kan nínú àwọn ìjọ, Yóò gba ẹ̀mí Anabi rẹ̀, ìjọ rẹ̀ yóò sì ṣẹ́kù lẹ́yìn rẹ̀, yóò sì jẹ́ aṣíwájú wọn ní Alujanna, òun ni yóò sì jẹ́ olùṣìpẹ̀ fún ìjọ yìí.\n\nÌpilẹ̀ṣẹ̀ ọ̀rọ̀ farat ni ẹni tí ó máa ń ṣáájú àwọn tí ń bọ̀ láti pèsè ohun tí wọ́n nílò fún wọn nígbà tí wọ́n bá dé ibùdó wọn; lẹ́yìn náà a lò ó fún olùṣìpẹ̀ fún àwọn tí ó fi sílẹ̀ sẹ́yìn.\n\nNínú hadiisi mìíràn, Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ pé: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171). Ìyẹn ni pé: aṣíwájú yín, kí n lè wá omi fún yín.\n\n«وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر», gẹ́gẹ́ bí ó ti ṣẹlẹ̀ sí Nuh, ki ọla maa ba a, pẹ̀lú àwọn ènìyàn rẹ̀, àti sí àwọn mìíràn nínú àwọn Anabi.\n\nNíbí, ó dà bí ẹni pé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ń sọ fún wọn nípa ìkẹ́ Olúwa gbogbo ẹ̀dá sí ìjọ yìí, òun sì ni ìkẹ́ tí a fi ta ìjọ yìí lọ́rẹ, kí ìkẹ́ àti ọla Ọlọhun máa bá a; Ọlọhun ti O gbọnngbọn sọ pé: \"A kò sì fi iṣẹ́ ìmísí rán ọ bí kò ṣe pé kí o lè jẹ́ ìkẹ́ fún gbogbo ẹ̀dá.\" [21:107], Ọlọhun sì ṣe àdéhùn fún ìjọ yìí pé Òun kò níí jẹ wọ́n níyà nígbà tí ó wà láàrin wọn, ki ikẹ ati ọla Ọlọhun maa ba a, Ó sì ṣe àlékún fún wọn nínú ọlá àti ọ̀làwọ́ Rẹ̀, Ọlọhun ti ọla Rẹ ga sì sọ pé: \"Allāhu kò níí jẹ wọ́n níyà nígbà tí ìwọ sì ń bẹ láààrin wọn. Allāhu kò sì níí jẹ wọ́n níyà nígbà tí wọ́n sì ń tọrọ àforíjìn.\" [8:33].",
+   "backSentences": [
+    "The meaning of this hadith: when Allah the Exalted wills good for a nation among the nations, He takes its prophet, and his nation remains after him, and he is its forerunner in Paradise, and he is the intercessor for this nation.",
+    "The origin of the word farat is the one who goes ahead of those coming to prepare for them what they need when they reach their halting places; then it was used for the intercessor for those he left behind.",
+    "In another hadith the Prophet, peace and blessings of Allah be upon him, said: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171).",
+    "That is: your forerunner, to seek out water for you.",
+    "«وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر», as happened to Nuh, peace be upon him, with his people, and to others of the prophets.",
+    "Here the Prophet, peace and blessings of Allah be upon him, is as if telling them of the mercy of the Lord of all creatures to this nation, and he is the mercy gifted to this nation, the mercy and honour of Allah be upon him; Allah, Mighty and Majestic, said: \"And We have not sent you except as a mercy to all creatures\" [21:107]; and Allah promised this nation that He would not punish them while he is among them, peace and blessings of Allah be upon him, and gave them more of His bounty and generosity, and Allah the Exalted said: \"Allah would not punish them while you are among them, and Allah would not punish them while they seek forgiveness\" [8:33]."
+   ],
+   "backTranslation": "The meaning of this hadith: when Allah the Exalted wills good for a nation among the nations, He takes its prophet, and his nation remains after him, and he is its forerunner in Paradise, and he is the intercessor for this nation. The origin of the word farat is the one who goes ahead of those coming to prepare for them what they need when they reach their halting places; then it was used for the intercessor for those he left behind. In another hadith the Prophet, peace and blessings of Allah be upon him, said: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171). That is: your forerunner, to seek out water for you. «وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر», as happened to Nuh, peace be upon him, with his people, and to others of the prophets. Here the Prophet, peace and blessings of Allah be upon him, is as if telling them of the mercy of the Lord of all creatures to this nation, and he is the mercy gifted to this nation, the mercy and honour of Allah be upon him; Allah, Mighty and Majestic, said: \"And We have not sent you except as a mercy to all creatures\" [21:107]; and Allah promised this nation that He would not punish them while he is among them, peace and blessings of Allah be upon him, and gave them more of His bounty and generosity, and Allah the Exalted said: \"Allah would not punish them while you are among them, and Allah would not punish them while they seek forgiveness\" [8:33].",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.jannah",
+    "s.nabi",
+    "s.saw",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "وما أرسلناك إلا رحمة للعالمين",
+     "sura": 21,
+     "aya": 107,
+     "whole": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "A kò sì fi iṣẹ́ ìmísí rán ọ bí kò ṣe pé kí o lè jẹ́ ìkẹ́ fún gbogbo ẹ̀dá."
+    },
+    {
+     "ar": "وما كان الله ليعذبهم وأنت فيهم وما كان الله معذبهم وهم يستغفرون",
+     "sura": 8,
+     "aya": 33,
+     "whole": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "Allāhu kò níí jẹ wọ́n níyà nígbà tí ìwọ sì ń bẹ láààrin wọn. Allāhu kò sì níí jẹ wọ́n níyà nígbà tí wọ́n sì ń tọrọ àforíjìn."
+    }
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "أنا فرطكم على الحوض",
+     "source": "HadeethEnc",
+     "hadith": "65171",
+     "url": "https://hadeethenc.com/ar/browse/hadith/65171"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet Nuh), rendered by the blessing formula, not «irun»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3667:benefits",
+   "hadith": "3667",
+   "field": "benefits",
+   "ar": [
+    "رحمة الله بهذه الأمة المحمدية زادها الله شرفًا؛ فإنها أمة مرحومة، حيث قبض نبيها قبلها.",
+    "اهتمام الأنبياء بأقوامهم وحرصهم على رعايتهم وإصلاح شؤونهم.",
+    "تعذيب الكفار وإهلاكهم فيه إقرار عين الأنبياء وأتباعهم.",
+    "فيه تطييب لقلب الرسول -صلى الله عليه  وسلم- الذي دعا قومه إلى الخير، فقابلوه بالكفر.",
+    "هلاك من كذب رسل الله ولم يتبع ما جاءوا به من الحق.",
+    "نصرة الله تعالى للمظلوم ولو بعد حين، (حتى إذا استيأس الرسل وظنوا أنهم قد كذبوا جاءهم نصرنا) الآية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3667",
+   "sentences": [
+    "Ìkẹ́ Ọlọhun sí ìjọ Muhammad yìí, kí Ọlọhun ṣe àlékún iyì rẹ̀;",
+    "nítorí pé ìjọ tí a kẹ́ ni, níwọ̀n bí a ti gba ẹ̀mí Anabi rẹ̀ ṣáájú rẹ̀.",
+    "Ìtara àwọn Anabi fún àwọn ènìyàn wọn àti ìfẹ́ wọn láti máa bójú tó wọn àti láti tún ọ̀rọ̀ wọn ṣe.",
+    "Nínú ìjẹníyà àwọn aláìgbàgbọ́ àti ìparun wọn ni ìtutù ojú àwọn Anabi àti àwọn tí ó tẹ̀lé wọn wà.",
+    "Ìtùnú wà nínú rẹ̀ fún ọkàn Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ẹni tí ó pe àwọn ènìyàn rẹ̀ sí oore, tí wọ́n sì fi àìgbàgbọ́ kò ó.",
+    "Ìparun ẹni tí ó pe àwọn Ojiṣẹ Ọlọhun ní òpùrọ́ tí kò sì tẹ̀lé òdodo tí wọ́n mú wá.",
+    "Ìrànlọ́wọ́ Ọlọhun ti ọla Rẹ ga fún ẹni tí a ṣe àbòsí sí, kódà lẹ́yìn ìgbà díẹ̀: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110], títí dé òpin āyah náà."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Ìkẹ́ Ọlọhun sí ìjọ Muhammad yìí, kí Ọlọhun ṣe àlékún iyì rẹ̀; nítorí pé ìjọ tí a kẹ́ ni, níwọ̀n bí a ti gba ẹ̀mí Anabi rẹ̀ ṣáájú rẹ̀.",
+    "Ìtara àwọn Anabi fún àwọn ènìyàn wọn àti ìfẹ́ wọn láti máa bójú tó wọn àti láti tún ọ̀rọ̀ wọn ṣe.",
+    "Nínú ìjẹníyà àwọn aláìgbàgbọ́ àti ìparun wọn ni ìtutù ojú àwọn Anabi àti àwọn tí ó tẹ̀lé wọn wà.",
+    "Ìtùnú wà nínú rẹ̀ fún ọkàn Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ẹni tí ó pe àwọn ènìyàn rẹ̀ sí oore, tí wọ́n sì fi àìgbàgbọ́ kò ó.",
+    "Ìparun ẹni tí ó pe àwọn Ojiṣẹ Ọlọhun ní òpùrọ́ tí kò sì tẹ̀lé òdodo tí wọ́n mú wá.",
+    "Ìrànlọ́wọ́ Ọlọhun ti ọla Rẹ ga fún ẹni tí a ṣe àbòsí sí, kódà lẹ́yìn ìgbà díẹ̀: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110], títí dé òpin āyah náà."
+   ],
+   "backSentences": [
+    "Allah's mercy to this nation of Muhammad, may Allah increase its honour;",
+    "for it is a nation shown mercy, in that its prophet was taken before it.",
+    "The prophets' care for their peoples and their eagerness to look after them and set their affairs right.",
+    "In the punishment and destruction of the disbelievers is the comfort of the eyes of the prophets and their followers.",
+    "In it is comfort for the heart of the Messenger of Allah, peace and blessings of Allah be upon him, who called his people to good and they met him with disbelief.",
+    "The destruction of whoever called the messengers of Allah liars and did not follow the truth they brought.",
+    "Allah the Exalted's help for the wronged, even after a while: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110], to the end of the ayah."
+   ],
+   "backTranslation": "Allah's mercy to this nation of Muhammad, may Allah increase its honour; for it is a nation shown mercy, in that its prophet was taken before it. The prophets' care for their peoples and their eagerness to look after them and set their affairs right. In the punishment and destruction of the disbelievers is the comfort of the eyes of the prophets and their followers. In it is comfort for the heart of the Messenger of Allah, peace and blessings of Allah be upon him, who called his people to good and they met him with disbelief. The destruction of whoever called the messengers of Allah liars and did not follow the truth they brought. Allah the Exalted's help for the wronged, even after a while: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110], to the end of the ayah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.rasul",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "حتى إذا استيأس الرسل وظنوا أنهم قد كذبوا جاءهم نصرنا",
+     "sura": 12,
+     "aya": 110,
+     "whole": false,
+     "translit": "ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3688:benefits",
+   "hadith": "3688",
+   "field": "benefits",
+   "ar": [
+    "جواز غِيْبَة أهل الفساد وأهل الرِّيب؛ تحذيرًا من الاغترار بظواهرهم.",
+    "قول النبي -صلى الله عليه وسلم- في أمته بالأمور التي يسميهم بها، ويضيفها إليهم من الأمور المكروهة، ليست من الغيبة.",
+    "من عَلم فُشْحًا في غيره ورأى أن ثالثا سيَغْتَر بهذا الفاحش، فعليه أن ينصحه ويعظه، ويحذره منه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3688",
+   "sentences": [
+    "Ó lẹ́tọ̀ọ́ láti sọ̀rọ̀ àwọn oníbàjẹ́ àti àwọn tí a fura sí lẹ́yìn wọn;",
+    "láti kìlọ̀ kúrò nínú títànjẹ nípa ìrísí òde wọn.",
+    "Ọ̀rọ̀ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, nípa àwọn kan nínú ìjọ rẹ̀, tí ó fi àwọn nǹkan tí a kórìíra pè wọ́n, tí ó sì so wọ́n mọ́ wọn, kì í ṣe ìsọ̀rọ̀ ẹni lẹ́yìn rẹ̀.",
+    "Ẹni tí ó bá mọ ìwà ìbàjẹ́ kan nínú ẹlòmíràn, tí ó sì rí i pé ẹnìkẹta yóò tàn jẹ nípasẹ̀ oníwà ìbàjẹ́ yìí, ó di dandan fún un láti gbà á nímọ̀ràn, kí ó ṣe ìṣítí fún un, kí ó sì kìlọ̀ fún un nípa rẹ̀."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "Ó lẹ́tọ̀ọ́ láti sọ̀rọ̀ àwọn oníbàjẹ́ àti àwọn tí a fura sí lẹ́yìn wọn; láti kìlọ̀ kúrò nínú títànjẹ nípa ìrísí òde wọn.",
+    "Ọ̀rọ̀ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, nípa àwọn kan nínú ìjọ rẹ̀, tí ó fi àwọn nǹkan tí a kórìíra pè wọ́n, tí ó sì so wọ́n mọ́ wọn, kì í ṣe ìsọ̀rọ̀ ẹni lẹ́yìn rẹ̀.",
+    "Ẹni tí ó bá mọ ìwà ìbàjẹ́ kan nínú ẹlòmíràn, tí ó sì rí i pé ẹnìkẹta yóò tàn jẹ nípasẹ̀ oníwà ìbàjẹ́ yìí, ó di dandan fún un láti gbà á nímọ̀ràn, kí ó ṣe ìṣítí fún un, kí ó sì kìlọ̀ fún un nípa rẹ̀."
+   ],
+   "backSentences": [
+    "It is permitted to speak about the people of corruption and those under suspicion in their absence;",
+    "to warn against being deceived by their outward appearance.",
+    "The Prophet's saying, peace and blessings of Allah be upon him, about some of his community, calling them by disliked things and attaching those to them, is not backbiting.",
+    "Whoever knows of corruption in someone else and sees that a third person will be deceived by this corrupt one must advise him, admonish him and warn him about him."
+   ],
+   "backTranslation": "It is permitted to speak about the people of corruption and those under suspicion in their absence; to warn against being deceived by their outward appearance. The Prophet's saying, peace and blessings of Allah be upon him, about some of his community, calling them by disliked things and attaching those to them, is not backbiting. Whoever knows of corruption in someone else and sees that a third person will be deceived by this corrupt one must advise him, admonish him and warn him about him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3698:sharh",
+   "hadith": "3698",
+   "field": "sharh",
+   "ar": "معنى هذا الحديث: أن عبد الرحمن بن عوف رضي الله عنه كان في يوم من الأيام صائمًا، ولما حان وقت الإفطار جيء له بالطعام، والصائم يشتهي الطعام عادة، ولكنه رضي الله عنه تذكر ما كان عليه الصحابة الأولون، وهو رضي الله عنه من الصحابة الأولين من المهاجرين رضي الله عنهم، لكنه قال احتقارًا لنفسه قال: إن مصعب بن عمير رضي الله عنه كان خيرا ًمني تواضعاً وهضما لنفسه، أو من حيثية اختيار الفقر والصبر، وإلا فقد صرح العلماء بأن العشرة المبشرة أفضل من بقية الصحابة.\nومصعب رضي الله عنه كان قبل الإسلام عند والديه بمكة وكان والداه أغنياء، وأمه وأبوه يلبسانه من خير اللباس: لباس الشباب والفتيان، وقد دللاه دلالاً عظيماً، فلما أسلم هجراه وأبعداه، وهاجر مع النبي صلى الله عليه وسلم، فكان مع المهاجرين، وكان عليه ثوب مرقع بعدما كان في مكة عند أبويه يلبس أحسن الثياب، لكنه ترك ذلك كله مهاجراً إلى الله ورسوله.\nوأعطاه النبي صلى الله عليه وسلم الراية يوم أحد، فاستشهد رضي الله عنه، وكان معه بردة- أي ثوب- إذا غطوا به رأسه بدت رجلاه- وذلك لقصر الثوب- وإن غطوا رجليه بدا رأسه، فأمر النبي صلى الله عليه وسلم أن يستر به رأسه وأن تستر رجلاه بالإذخر؛ نبات معروف.\nفكان عبد الرحمن بن عوف يذكر حال هذا الرجل، ثم يقول: إنهم قد مضوا وسلموا مما فتح الله به من الدنيا على من بعدهم من المغانم الكثيرة، كما قال تعالى: ( ومغانم كثيرة يأخذونها ).\nثم قال عبد الرحمن بن عوف رضي الله عنه: \"قد خشينا أن تكون حسناتنا عجلت لنا\" أي: خفنا أن ندخل في زمرة من قيل فيه: (من كان يريد العاجلة عجلنا له فيها ما نشاء لمن نريد ثم جعلنا له جهنم يصلاها مذمومًا مدحورًا) أو قوله تعالى: (أذهبتم طيباتكم في حياتكم الدنيا واستمتعتم بها). كما جاء عن عمر رضي الله عنه، وهذا لما كان الخوف غالباً عليهم فخشي رضي الله عنه أن تكون حسناتهم قد عجلت لهم في هذه الدنيا، فبكى خوفاً وخشية أن لا يلحق بمن تقدمه من الصالحين، ثم ترك الطعام رضي الله عنه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3698",
+   "sentences": [
+    "Ìtumọ̀ hadiisi yìí ni pé: Abdur-Rahman ọmọ Awf, Ọlọhun yọnu si, gba aawẹ ní ọjọ́ kan, nígbà tí àkókò ìṣínu sì tó, wọ́n gbé oúnjẹ wá fún un, ẹni tí ó gba aawẹ sì máa ń fẹ́ oúnjẹ ní àṣà; ṣùgbọ́n òun, Ọlọhun yọnu si, rántí ohun tí àwọn Saabe àkọ́kọ́ wà lórí rẹ̀, òun náà sì wà lára àwọn Saabe àkọ́kọ́ nínú àwọn Muhajirun, Ọlọhun yọnu si wọn; ṣùgbọ́n ó sọ ní ti rírẹ ara rẹ̀ sílẹ̀ pé: Mus'ab ọmọ Umair, Ọlọhun yọnu si, «كان خيرا ًمني», ní ti ìrẹ̀lẹ̀ àti ìtẹríba ẹ̀mí rẹ̀, tàbí ní ti yíyàn òṣì àti sùúrù; bí bẹ́ẹ̀ kọ́, àwọn onímọ̀ ti sọ ní gbangba pé àwọn mẹ́wàá tí a fún ní ìró ìdùnnú lọ́lá ju àwọn Saabe yòókù lọ.",
+    "Mus'ab, Ọlọhun yọnu si, ṣáájú Isilaamu wà lọ́dọ̀ àwọn òbí rẹ̀ ní Makkah, àwọn òbí rẹ̀ sì jẹ́ ọlọ́rọ̀; ìyá rẹ̀ àti bàbá rẹ̀ máa ń wọ̀ ọ́ ní aṣọ tí ó dára jùlọ, aṣọ àwọn ọ̀dọ́, wọ́n sì kẹ́ ẹ gidigidi; nígbà tí ó gba Isilaamu, wọ́n pa á tì, wọ́n sì lé e jìnnà, ó sì ṣe hijra pẹ̀lú Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ó sì wà pẹ̀lú àwọn Muhajirun, aṣọ tí a lẹ̀ ní àlẹ̀mọ́ ló sì wà lára rẹ̀ lẹ́yìn tí ó ti máa ń wọ aṣọ tí ó dára jùlọ lọ́dọ̀ àwọn òbí rẹ̀ ní Makkah; ṣùgbọ́n ó fi gbogbo ìyẹn sílẹ̀, ó ń ṣe hijra lọ sọ́dọ̀ Ọlọhun àti Ojiṣẹ Ọlọhun.",
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, fún un ní àsíá ní ọjọ́ Uhud, ó sì kú ní ṣahidi, Ọlọhun yọnu si, ó sì ní burdah kan, ìyẹn aṣọ kan: bí wọ́n bá fi bo orí rẹ̀ «بدت رجلاه», nítorí kíkúrú aṣọ náà, bí wọ́n bá sì fi bo ẹsẹ̀ rẹ̀ «بدا رأسه»; Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì pàṣẹ pé kí wọ́n fi bo orí rẹ̀, kí wọ́n sì fi idhkhir bo ẹsẹ̀ rẹ̀;",
+    "ewéko kan tí a mọ̀.",
+    "Abdur-Rahman ọmọ Awf sì máa ń rántí ipò ọkùnrin yìí, lẹ́yìn náà yóò sọ pé: wọ́n ti lọ, wọ́n sì là kúrò nínú ohun tí Ọlọhun ṣí sílẹ̀ nínú ayé fún àwọn tí ó wá lẹ́yìn wọn nínú ọ̀pọ̀lọpọ̀ ìkógun, gẹ́gẹ́ bí Ọlọhun ti ọla Rẹ ga ti sọ pé: (wa maghānima kathīratan yaʾkhudhūnahā) [48:19].",
+    "Lẹ́yìn náà Abdur-Rahman ọmọ Awf, Ọlọhun yọnu si, sọ pé: «قد خشينا أن تكون حسناتنا عجلت لنا», ìyẹn ni pé: a bẹ̀rù pé kí a má wọ inú ẹgbẹ́ àwọn tí a sọ nípa wọn pé: \"Ẹni tí ó bá ń gbèrò (oore) ayé yìí (nìkan), A máa taari ohun tí A bá fẹ́ sí i nínú rẹ̀ ní kíákíá fún ẹni tí A bá fẹ́. Lẹ́yìn náà, A máa ṣe iná Jahanamọ fún un; ó máa wọ inú rẹ̀ ní ẹni èébú, ẹni ẹ̀kọ̀.\" [17:18], tàbí ọ̀rọ̀ Ọlọhun ti ọla Rẹ ga: (adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā) [46:20].",
+    "Gẹ́gẹ́ bí ó ti wá láti ọ̀dọ̀ Umar, Ọlọhun yọnu si; èyí sì rí bẹ́ẹ̀ nítorí pé ìbẹ̀rù ló borí wọn, ó sì bẹ̀rù, Ọlọhun yọnu si, pé kí ó má jẹ́ pé a ti yára fún wọn ní àwọn iṣẹ́ rere wọn nínú ayé yìí, ó sì sunkún ní ti ìbẹ̀rù àti ìpáyà pé kí ó má lè dé ọ̀dọ̀ àwọn ẹni rere tí ó ṣáájú rẹ̀; lẹ́yìn náà ó fi oúnjẹ náà sílẹ̀, Ọlọhun yọnu si."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": "Ìtumọ̀ hadiisi yìí ni pé: Abdur-Rahman ọmọ Awf, Ọlọhun yọnu si, gba aawẹ ní ọjọ́ kan, nígbà tí àkókò ìṣínu sì tó, wọ́n gbé oúnjẹ wá fún un, ẹni tí ó gba aawẹ sì máa ń fẹ́ oúnjẹ ní àṣà; ṣùgbọ́n òun, Ọlọhun yọnu si, rántí ohun tí àwọn Saabe àkọ́kọ́ wà lórí rẹ̀, òun náà sì wà lára àwọn Saabe àkọ́kọ́ nínú àwọn Muhajirun, Ọlọhun yọnu si wọn; ṣùgbọ́n ó sọ ní ti rírẹ ara rẹ̀ sílẹ̀ pé: Mus'ab ọmọ Umair, Ọlọhun yọnu si, «كان خيرا ًمني», ní ti ìrẹ̀lẹ̀ àti ìtẹríba ẹ̀mí rẹ̀, tàbí ní ti yíyàn òṣì àti sùúrù; bí bẹ́ẹ̀ kọ́, àwọn onímọ̀ ti sọ ní gbangba pé àwọn mẹ́wàá tí a fún ní ìró ìdùnnú lọ́lá ju àwọn Saabe yòókù lọ.\n\nMus'ab, Ọlọhun yọnu si, ṣáájú Isilaamu wà lọ́dọ̀ àwọn òbí rẹ̀ ní Makkah, àwọn òbí rẹ̀ sì jẹ́ ọlọ́rọ̀; ìyá rẹ̀ àti bàbá rẹ̀ máa ń wọ̀ ọ́ ní aṣọ tí ó dára jùlọ, aṣọ àwọn ọ̀dọ́, wọ́n sì kẹ́ ẹ gidigidi; nígbà tí ó gba Isilaamu, wọ́n pa á tì, wọ́n sì lé e jìnnà, ó sì ṣe hijra pẹ̀lú Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ó sì wà pẹ̀lú àwọn Muhajirun, aṣọ tí a lẹ̀ ní àlẹ̀mọ́ ló sì wà lára rẹ̀ lẹ́yìn tí ó ti máa ń wọ aṣọ tí ó dára jùlọ lọ́dọ̀ àwọn òbí rẹ̀ ní Makkah; ṣùgbọ́n ó fi gbogbo ìyẹn sílẹ̀, ó ń ṣe hijra lọ sọ́dọ̀ Ọlọhun àti Ojiṣẹ Ọlọhun.\n\nAnabi, ki ikẹ ati ọla Ọlọhun maa ba a, fún un ní àsíá ní ọjọ́ Uhud, ó sì kú ní ṣahidi, Ọlọhun yọnu si, ó sì ní burdah kan, ìyẹn aṣọ kan: bí wọ́n bá fi bo orí rẹ̀ «بدت رجلاه», nítorí kíkúrú aṣọ náà, bí wọ́n bá sì fi bo ẹsẹ̀ rẹ̀ «بدا رأسه»; Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì pàṣẹ pé kí wọ́n fi bo orí rẹ̀, kí wọ́n sì fi idhkhir bo ẹsẹ̀ rẹ̀; ewéko kan tí a mọ̀.\n\nAbdur-Rahman ọmọ Awf sì máa ń rántí ipò ọkùnrin yìí, lẹ́yìn náà yóò sọ pé: wọ́n ti lọ, wọ́n sì là kúrò nínú ohun tí Ọlọhun ṣí sílẹ̀ nínú ayé fún àwọn tí ó wá lẹ́yìn wọn nínú ọ̀pọ̀lọpọ̀ ìkógun, gẹ́gẹ́ bí Ọlọhun ti ọla Rẹ ga ti sọ pé: (wa maghānima kathīratan yaʾkhudhūnahā) [48:19].\n\nLẹ́yìn náà Abdur-Rahman ọmọ Awf, Ọlọhun yọnu si, sọ pé: «قد خشينا أن تكون حسناتنا عجلت لنا», ìyẹn ni pé: a bẹ̀rù pé kí a má wọ inú ẹgbẹ́ àwọn tí a sọ nípa wọn pé: \"Ẹni tí ó bá ń gbèrò (oore) ayé yìí (nìkan), A máa taari ohun tí A bá fẹ́ sí i nínú rẹ̀ ní kíákíá fún ẹni tí A bá fẹ́. Lẹ́yìn náà, A máa ṣe iná Jahanamọ fún un; ó máa wọ inú rẹ̀ ní ẹni èébú, ẹni ẹ̀kọ̀.\" [17:18], tàbí ọ̀rọ̀ Ọlọhun ti ọla Rẹ ga: (adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā) [46:20]. Gẹ́gẹ́ bí ó ti wá láti ọ̀dọ̀ Umar, Ọlọhun yọnu si; èyí sì rí bẹ́ẹ̀ nítorí pé ìbẹ̀rù ló borí wọn, ó sì bẹ̀rù, Ọlọhun yọnu si, pé kí ó má jẹ́ pé a ti yára fún wọn ní àwọn iṣẹ́ rere wọn nínú ayé yìí, ó sì sunkún ní ti ìbẹ̀rù àti ìpáyà pé kí ó má lè dé ọ̀dọ̀ àwọn ẹni rere tí ó ṣáájú rẹ̀; lẹ́yìn náà ó fi oúnjẹ náà sílẹ̀, Ọlọhun yọnu si.",
+   "backSentences": [
+    "The meaning of this hadith: Abd al-Rahman ibn Awf, may Allah be pleased with him, was fasting one day, and when the time of breaking the fast came, food was brought to him, and the fasting person usually desires food; but he, may Allah be pleased with him, remembered what the first Companions were upon, and he too is among the first Companions of the Emigrants, may Allah be pleased with them; but he said, belittling himself: Mus'ab ibn Umair, may Allah be pleased with him, «كان خيرا ًمني», out of humility and self-effacement, or in respect of choosing poverty and patience; otherwise the scholars have stated plainly that the ten given glad tidings are better than the rest of the Companions.",
+    "Mus'ab, may Allah be pleased with him, before Islam was with his parents in Makkah, and his parents were rich; his mother and father dressed him in the best clothing, the clothing of youths, and they pampered him greatly; when he accepted Islam they deserted him and sent him away, and he emigrated with the Prophet, peace and blessings of Allah be upon him, and was with the Emigrants, and a patched garment was on him after he used to wear the best clothes with his parents in Makkah; but he left all that, emigrating to Allah and the Messenger of Allah.",
+    "The Prophet, peace and blessings of Allah be upon him, gave him the banner on the day of Uhud, and he died a martyr, may Allah be pleased with him, and he had a burdah, that is a garment: if they covered his head with it «بدت رجلاه», because of the shortness of the garment, and if they covered his feet «بدا رأسه»; so the Prophet, peace and blessings of Allah be upon him, ordered that they cover his head with it and cover his feet with idhkhir;",
+    "a known plant.",
+    "And Abd al-Rahman ibn Awf would remember the state of this man, then say: they have gone, and were safe from what Allah opened of this world to those who came after them of many spoils, as Allah the Exalted said: (wa maghānima kathīratan yaʾkhudhūnahā) [48:19].",
+    "Then Abd al-Rahman ibn Awf, may Allah be pleased with him, said: «قد خشينا أن تكون حسناتنا عجلت لنا», that is: we feared entering the group of those about whom it was said: \"Whoever intends (the good of) this world (only), We hasten to him in it what We will, for whom We will; then We make Hell for him, he will enter it blamed and rejected\" [17:18], or the saying of Allah the Exalted: (adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā) [46:20].",
+    "As came from Umar, may Allah be pleased with him; and this was so because fear prevailed over them, and he feared, may Allah be pleased with him, that their good deeds had been hastened for them in this world, so he wept out of fear and dread that he would not reach the righteous who went before him; then he left the food, may Allah be pleased with him."
+   ],
+   "backTranslation": "The meaning of this hadith: Abd al-Rahman ibn Awf, may Allah be pleased with him, was fasting one day, and when the time of breaking the fast came, food was brought to him, and the fasting person usually desires food; but he, may Allah be pleased with him, remembered what the first Companions were upon, and he too is among the first Companions of the Emigrants, may Allah be pleased with them; but he said, belittling himself: Mus'ab ibn Umair, may Allah be pleased with him, «كان خيرا ًمني», out of humility and self-effacement, or in respect of choosing poverty and patience; otherwise the scholars have stated plainly that the ten given glad tidings are better than the rest of the Companions. Mus'ab, may Allah be pleased with him, before Islam was with his parents in Makkah, and his parents were rich; his mother and father dressed him in the best clothing, the clothing of youths, and they pampered him greatly; when he accepted Islam they deserted him and sent him away, and he emigrated with the Prophet, peace and blessings of Allah be upon him, and was with the Emigrants, and a patched garment was on him after he used to wear the best clothes with his parents in Makkah; but he left all that, emigrating to Allah and the Messenger of Allah. The Prophet, peace and blessings of Allah be upon him, gave him the banner on the day of Uhud, and he died a martyr, may Allah be pleased with him, and he had a burdah, that is a garment: if they covered his head with it «بدت رجلاه», because of the shortness of the garment, and if they covered his feet «بدا رأسه»; so the Prophet, peace and blessings of Allah be upon him, ordered that they cover his head with it and cover his feet with idhkhir; a known plant. And Abd al-Rahman ibn Awf would remember the state of this man, then say: they have gone, and were safe from what Allah opened of this world to those who came after them of many spoils, as Allah the Exalted said: (wa maghānima kathīratan yaʾkhudhūnahā) [48:19]. Then Abd al-Rahman ibn Awf, may Allah be pleased with him, said: «قد خشينا أن تكون حسناتنا عجلت لنا», that is: we feared entering the group of those about whom it was said: \"Whoever intends (the good of) this world (only), We hasten to him in it what We will, for whom We will; then We make Hell for him, he will enter it blamed and rejected\" [17:18], or the saying of Allah the Exalted: (adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā) [46:20]. As came from Umar, may Allah be pleased with him; and this was so because fear prevailed over them, and he feared, may Allah be pleased with him, that their good deeds had been hastened for them in this world, so he wept out of fear and dread that he would not reach the righteous who went before him; then he left the food, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.islam",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "كان خيرا ًمني",
+    "بدت رجلاه",
+    "بدا رأسه",
+    "قد خشينا أن تكون حسناتنا عجلت لنا"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "ومغانم كثيرة يأخذونها",
+     "sura": 48,
+     "aya": 19,
+     "whole": false,
+     "translit": "wa maghānima kathīratan yaʾkhudhūnahā"
+    },
+    {
+     "ar": "من كان يريد العاجلة عجلنا له فيها ما نشاء لمن نريد ثم جعلنا له جهنم يصلاها مذمومًا مدحورًا",
+     "sura": 17,
+     "aya": 18,
+     "whole": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "Ẹni tí ó bá ń gbèrò (oore) ayé yìí (nìkan), A máa taari ohun tí A bá fẹ́ sí i nínú rẹ̀ ní kíákíá fún ẹni tí A bá fẹ́. Lẹ́yìn náà, A máa ṣe iná Jahanamọ fún un; ó máa wọ inú rẹ̀ ní ẹni èébú, ẹni ẹ̀kọ̀."
+    },
+    {
+     "ar": "أذهبتم طيباتكم في حياتكم الدنيا واستمتعتم بها",
+     "sura": 46,
+     "aya": 20,
+     "whole": false,
+     "translit": "adhhabtum ṭayyibātikum fī ḥayātikumu ad-dunyā wa-stamtaʿtum bihā"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "كان خيرا ًمني",
+     "why": "speech"
+    },
+    {
+     "ar": "بدت رجلاه",
+     "why": "sentence"
+    },
+    {
+     "ar": "بدا رأسه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3698:benefits",
+   "hadith": "3698",
+   "field": "benefits",
+   "ar": [
+    "تواضع الصحابة -رضي الله عنهم- وكمال فضلهم حيث كان أحدهم يرى نفسه آخر الناس، وإلا فعبد الرحمن بن عوف من المشرين بالجنة، وهو أفضل من مصعب لا سيما أن غناه كان وسيلة لنفع المسلمين -رضي الله عنهم أجمعين-.",
+    "الحث على التقلل من الدنيا وزينتها والحذر من التوسع في الدنيا من الاشتغال بها والتقصير عن الواجبات بسببها، وعدم شكر المنعم عليها بترك أداء ما وجب فيها من حقوق.",
+    "استحباب تذكر سِيَر الصالحين والزهاد ليقلل الإنسان من تمسكه بالدنيا.",
+    "بيان فضل السابقين الأولين كمصعب بن عمير وحمزة بن عبد المطلب وغيرهما ممن قتل في سبيل الله في أول الأمر.",
+    "ينبغي على المرء أن يذكر أصحابه وإخوانه بجميل فعالهم وحسن مناقبهم وأن يستغفر لهم وأن يتجنب ذكر ما يسوؤهم أو يتنقصهم.",
+    "شدة خوف الصحابة -رضي الله عنهم-، فهذا عبد الرحمن بن عوف وهو أحد المبشرين بالجنة كان صائما، وها هو يتذكر إخوانه من السابقين، وهو يخشى على نفسه ألا يتقبل منه، وأن تكون حسناته قد عجلت له في الدنيا.",
+    "ينبغي على المرء أن ينظر في الطاعة إلى من فوقه، وفي أمور الدنيا بمن دونه ليبقى حريصا على الاستكثار من الطاعة شاكرا لأنعم الله وجزيل فضله.",
+    "فيه ما كان عليه بعض الصحابة -رضي الله عنهم- من الفقر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3698",
+   "sentences": [
+    "Ìrẹ̀lẹ̀ àwọn Saabe, Ọlọhun yọnu si wọn, àti pípé ọlá wọn, níwọ̀n bí ẹnìkan nínú wọn ti máa ń rí ara rẹ̀ bí ẹni tí ó kẹ́yìn nínú àwọn ènìyàn; bí bẹ́ẹ̀ kọ́, Abdur-Rahman ọmọ Awf wà lára àwọn tí a fún ní ìró ìdùnnú Alujanna, ó sì lọ́lá ju Mus'ab lọ, pàápàá jùlọ nítorí pé ọrọ̀ rẹ̀ jẹ́ ọ̀nà àǹfààní fún àwọn Musulumi, Ọlọhun yọnu si gbogbo wọn.",
+    "Ìṣítí láti mú díẹ̀ nínú ayé àti ọ̀ṣọ́ rẹ̀, àti ìṣọ́ra kúrò nínú fífẹ̀ nínú ayé, kíkọ́ra mọ́ ọn àti àìpé nínú àwọn ọ̀ranyàn nítorí rẹ̀, àti àìdúpẹ́ fún Olùfúnni nípa fífi àwọn ẹ̀tọ́ tí ó jẹ́ dandan nínú rẹ̀ sílẹ̀.",
+    "Ó dára láti máa rántí ìtàn ìgbésí ayé àwọn ẹni rere àti àwọn olùfẹ̀yìntì kúrò nínú ayé, kí ènìyàn lè dín ìsomọ́ rẹ̀ mọ́ ayé kù.",
+    "Àlàyé ọlá àwọn aṣíwájú àkọ́kọ́ bí Mus'ab ọmọ Umair àti Hamzah ọmọ Abdul-Muttalib àti àwọn mìíràn tí wọ́n pa ní ojú ọ̀nà Ọlọhun ní ìbẹ̀rẹ̀ ọ̀rọ̀ náà.",
+    "Ó yẹ kí ènìyàn máa rán àwọn ẹgbẹ́ rẹ̀ àti àwọn arákùnrin rẹ̀ létí àwọn iṣẹ́ rere wọn àti àwọn ìwà ọlá wọn, kí ó máa tọrọ àforíjìn fún wọn, kí ó sì yàgò fún sísọ ohun tí yóò dùn wọ́n tàbí tí yóò tàbùkù wọn.",
+    "Bí ìbẹ̀rù àwọn Saabe, Ọlọhun yọnu si wọn, ti le tó: Abdur-Rahman ọmọ Awf nìyí, ẹnìkan nínú àwọn tí a fún ní ìró ìdùnnú Alujanna, ó gba aawẹ, ó ń rántí àwọn arákùnrin rẹ̀ nínú àwọn aṣíwájú, ó sì ń bẹ̀rù fún ara rẹ̀ pé kí wọ́n má gbà á lọ́wọ́ rẹ̀, àti pé kí ó má jẹ́ pé a ti yára fún un ní àwọn iṣẹ́ rere rẹ̀ nínú ayé.",
+    "Ó yẹ kí ènìyàn máa wo ẹni tí ó wà lókè rẹ̀ nínú ìtẹ̀lé àṣẹ Ọlọhun, kí ó sì máa wo ẹni tí ó wà nísàlẹ̀ rẹ̀ nínú àwọn ọ̀rọ̀ ayé, kí ó lè máa ní ìtara láti ṣe púpọ̀ nínú ìtẹ̀lé àṣẹ, kí ó máa dúpẹ́ fún àwọn ìdẹ̀ra Ọlọhun àti ọlá Rẹ̀ tí ó pọ̀.",
+    "Nínú rẹ̀ ni òṣì tí àwọn Saabe kan, Ọlọhun yọnu si wọn, wà nínú rẹ̀."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Ìrẹ̀lẹ̀ àwọn Saabe, Ọlọhun yọnu si wọn, àti pípé ọlá wọn, níwọ̀n bí ẹnìkan nínú wọn ti máa ń rí ara rẹ̀ bí ẹni tí ó kẹ́yìn nínú àwọn ènìyàn; bí bẹ́ẹ̀ kọ́, Abdur-Rahman ọmọ Awf wà lára àwọn tí a fún ní ìró ìdùnnú Alujanna, ó sì lọ́lá ju Mus'ab lọ, pàápàá jùlọ nítorí pé ọrọ̀ rẹ̀ jẹ́ ọ̀nà àǹfààní fún àwọn Musulumi, Ọlọhun yọnu si gbogbo wọn.",
+    "Ìṣítí láti mú díẹ̀ nínú ayé àti ọ̀ṣọ́ rẹ̀, àti ìṣọ́ra kúrò nínú fífẹ̀ nínú ayé, kíkọ́ra mọ́ ọn àti àìpé nínú àwọn ọ̀ranyàn nítorí rẹ̀, àti àìdúpẹ́ fún Olùfúnni nípa fífi àwọn ẹ̀tọ́ tí ó jẹ́ dandan nínú rẹ̀ sílẹ̀.",
+    "Ó dára láti máa rántí ìtàn ìgbésí ayé àwọn ẹni rere àti àwọn olùfẹ̀yìntì kúrò nínú ayé, kí ènìyàn lè dín ìsomọ́ rẹ̀ mọ́ ayé kù.",
+    "Àlàyé ọlá àwọn aṣíwájú àkọ́kọ́ bí Mus'ab ọmọ Umair àti Hamzah ọmọ Abdul-Muttalib àti àwọn mìíràn tí wọ́n pa ní ojú ọ̀nà Ọlọhun ní ìbẹ̀rẹ̀ ọ̀rọ̀ náà.",
+    "Ó yẹ kí ènìyàn máa rán àwọn ẹgbẹ́ rẹ̀ àti àwọn arákùnrin rẹ̀ létí àwọn iṣẹ́ rere wọn àti àwọn ìwà ọlá wọn, kí ó máa tọrọ àforíjìn fún wọn, kí ó sì yàgò fún sísọ ohun tí yóò dùn wọ́n tàbí tí yóò tàbùkù wọn.",
+    "Bí ìbẹ̀rù àwọn Saabe, Ọlọhun yọnu si wọn, ti le tó: Abdur-Rahman ọmọ Awf nìyí, ẹnìkan nínú àwọn tí a fún ní ìró ìdùnnú Alujanna, ó gba aawẹ, ó ń rántí àwọn arákùnrin rẹ̀ nínú àwọn aṣíwájú, ó sì ń bẹ̀rù fún ara rẹ̀ pé kí wọ́n má gbà á lọ́wọ́ rẹ̀, àti pé kí ó má jẹ́ pé a ti yára fún un ní àwọn iṣẹ́ rere rẹ̀ nínú ayé.",
+    "Ó yẹ kí ènìyàn máa wo ẹni tí ó wà lókè rẹ̀ nínú ìtẹ̀lé àṣẹ Ọlọhun, kí ó sì máa wo ẹni tí ó wà nísàlẹ̀ rẹ̀ nínú àwọn ọ̀rọ̀ ayé, kí ó lè máa ní ìtara láti ṣe púpọ̀ nínú ìtẹ̀lé àṣẹ, kí ó máa dúpẹ́ fún àwọn ìdẹ̀ra Ọlọhun àti ọlá Rẹ̀ tí ó pọ̀.",
+    "Nínú rẹ̀ ni òṣì tí àwọn Saabe kan, Ọlọhun yọnu si wọn, wà nínú rẹ̀."
+   ],
+   "backSentences": [
+    "The humility of the Companions, may Allah be pleased with them, and the perfection of their merit, in that one of them would see himself as the last of people; otherwise Abd al-Rahman ibn Awf is among those given the glad tidings of Paradise, and he is better than Mus'ab, especially because his wealth was a means of benefit to the Muslims, may Allah be pleased with them all.",
+    "Urging to take little of this world and its adornment, and caution against expanding in this world, clinging to it and falling short in duties because of it, and not thanking the Giver by leaving the rights due in it.",
+    "It is good to remember the life stories of the righteous and of those who turned away from this world, so that a person lessens his attachment to this world.",
+    "A statement of the merit of the first forerunners such as Mus'ab ibn Umair and Hamzah ibn Abd al-Muttalib and others who were killed in the path of Allah at the beginning of the matter.",
+    "A person should remind his companions and brothers of their good deeds and noble traits, seek forgiveness for them, and avoid mentioning what would hurt them or belittle them.",
+    "How intense the fear of the Companions was, may Allah be pleased with them: here is Abd al-Rahman ibn Awf, one of those given the glad tidings of Paradise, fasting, remembering his brothers among the forerunners, and fearing for himself that it would not be accepted from him, and that his good deeds had been hastened for him in this world.",
+    "A person should look at those above him in obedience to Allah, and at those below him in worldly matters, so that he stays eager to do much obedience, grateful for the blessings of Allah and His abundant bounty.",
+    "In it is the poverty some of the Companions, may Allah be pleased with them, were in."
+   ],
+   "backTranslation": "The humility of the Companions, may Allah be pleased with them, and the perfection of their merit, in that one of them would see himself as the last of people; otherwise Abd al-Rahman ibn Awf is among those given the glad tidings of Paradise, and he is better than Mus'ab, especially because his wealth was a means of benefit to the Muslims, may Allah be pleased with them all. Urging to take little of this world and its adornment, and caution against expanding in this world, clinging to it and falling short in duties because of it, and not thanking the Giver by leaving the rights due in it. It is good to remember the life stories of the righteous and of those who turned away from this world, so that a person lessens his attachment to this world. A statement of the merit of the first forerunners such as Mus'ab ibn Umair and Hamzah ibn Abd al-Muttalib and others who were killed in the path of Allah at the beginning of the matter. A person should remind his companions and brothers of their good deeds and noble traits, seek forgiveness for them, and avoid mentioning what would hurt them or belittle them. How intense the fear of the Companions was, may Allah be pleased with them: here is Abd al-Rahman ibn Awf, one of those given the glad tidings of Paradise, fasting, remembering his brothers among the forerunners, and fearing for himself that it would not be accepted from him, and that his good deeds had been hastened for him in this world. A person should look at those above him in obedience to Allah, and at those below him in worldly matters, so that he stays eager to do much obedience, grateful for the blessings of Allah and His abundant bounty. In it is the poverty some of the Companions, may Allah be pleased with them, were in.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.jannah",
+    "s.muslim",
+    "s.ra",
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3703:sharh",
+   "hadith": "3703",
+   "field": "sharh",
+   "ar": "سأل حكيم بن حزام رضي الله عنه النبي صلى الله عليه وسلم من متاع الدنيا فأعطاه، ثم سأله أخرى فأعطاه، ثم قال له النبي صلى الله عليه وسلم: \n\nيا حكيم، إن هذا المال مُشتهى مرغوب فيه، فمن جاءه بغير مسألة وأخذه بغير شَرَهِ نَفْسٍ وإلحاح، بورك له فيه، ومن أخذه بتطلع نفس وطمع لم يبارك له فيه، وكان كالذي يأكل ولا يشبع، واليد العليا المنفقة خير عند الله من اليد السفلى السائلة، قال حكيم: \n\nفقلت: يا رسول الله، والذي بعثك بالحق لا أنقص مال أحدٍ بالطلب منه بعدك حتى أفارق الدنيا. \n\nفكان خليفة رسول الله أبو بكر رضي الله عنه يدعو حكيمًا ليعطيه العطاء، فيأبى أن يقبل منه شيئًا، ثم إن أمير المؤمنين عمر رضي الله عنه دعاه ليعطيه، فيأبى أن يقبله، فقال عمر: \n\nيا معشر المسلمين، إني أعرض عليه حقه الذي قسم الله له من مال الفيء الذي حصل للمسلمين من الكفار من غير حرب ولا جهاد، فيأبى أن يأخذه، فلم ينقص حكيم مال أحدٍ بالطلب منه بعد النبي صلى الله عليه وسلم حتى توفي رضي الله عنه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3703",
+   "sentences": [
+    "Hakim ọmọ Hizam, Ọlọhun yọnu si, bèèrè nínú ọrọ̀ ayé lọ́wọ́ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ó sì fún un, lẹ́yìn náà ó tún bèèrè lọ́wọ́ rẹ̀, ó sì fún un, lẹ́yìn náà Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ fún un pé:",
+    "«يا حكيم، إن هذا المال» jẹ́ ohun tí ẹ̀mí ń fẹ́ tí ó sì ń wù ú, ẹni tí ó bá dé bá a láìbèèrè, tí ó sì gbà á láìsí ojúkòkòrò ẹ̀mí àti ìtẹnumọ́ ìbèèrè, «بورك له فيه», ẹni tí ó bá sì gbà á pẹ̀lú ìfojúsọ́nà ẹ̀mí àti ìrètí ọrọ̀, «لم يبارك له فيه، وكان كالذي يأكل ولا يشبع، واليد العليا», tí ó ń náwó, dára jù lọ́dọ̀ Ọlọhun «من اليد السفلى», tí ó ń bèèrè; Hakim sọ pé:",
+    "«فقلت: يا رسول الله، والذي بعثك بالحق لا» dín dúkìá ẹnikẹ́ni kù nípa bíbèèrè lọ́wọ́ rẹ̀ lẹ́yìn rẹ «حتى أفارق الدنيا».",
+    "Kalifa Ojiṣẹ Ọlọhun, Abu Bakr, Ọlọhun yọnu si, máa ń «يدعو حكيمًا ليعطيه العطاء، فيأبى أن يقبل منه شيئًا، ثم إن» Olórí àwọn olugbagbọ, Umar, Ọlọhun yọnu si, «دعاه ليعطيه، فيأبى أن يقبله، فقال» Umar:",
+    "«يا معشر المسلمين، إني أعرض عليه حقه الذي قسم الله له من» dúkìá fay', èyí tí ó tẹ àwọn Musulumi lọ́wọ́ láti ọ̀dọ̀ àwọn aláìgbàgbọ́ láìsí ogun tàbí jihad, «فيأبى أن يأخذه»; Hakim kò sì dín dúkìá ẹnikẹ́ni kù nípa bíbèèrè lọ́wọ́ rẹ̀ lẹ́yìn Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, títí ó fi kú, Ọlọhun yọnu si."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "Hakim ọmọ Hizam, Ọlọhun yọnu si, bèèrè nínú ọrọ̀ ayé lọ́wọ́ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ó sì fún un, lẹ́yìn náà ó tún bèèrè lọ́wọ́ rẹ̀, ó sì fún un, lẹ́yìn náà Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ fún un pé:\n\n«يا حكيم، إن هذا المال» jẹ́ ohun tí ẹ̀mí ń fẹ́ tí ó sì ń wù ú, ẹni tí ó bá dé bá a láìbèèrè, tí ó sì gbà á láìsí ojúkòkòrò ẹ̀mí àti ìtẹnumọ́ ìbèèrè, «بورك له فيه», ẹni tí ó bá sì gbà á pẹ̀lú ìfojúsọ́nà ẹ̀mí àti ìrètí ọrọ̀, «لم يبارك له فيه، وكان كالذي يأكل ولا يشبع، واليد العليا», tí ó ń náwó, dára jù lọ́dọ̀ Ọlọhun «من اليد السفلى», tí ó ń bèèrè; Hakim sọ pé:\n\n«فقلت: يا رسول الله، والذي بعثك بالحق لا» dín dúkìá ẹnikẹ́ni kù nípa bíbèèrè lọ́wọ́ rẹ̀ lẹ́yìn rẹ «حتى أفارق الدنيا».\n\nKalifa Ojiṣẹ Ọlọhun, Abu Bakr, Ọlọhun yọnu si, máa ń «يدعو حكيمًا ليعطيه العطاء، فيأبى أن يقبل منه شيئًا، ثم إن» Olórí àwọn olugbagbọ, Umar, Ọlọhun yọnu si, «دعاه ليعطيه، فيأبى أن يقبله، فقال» Umar:\n\n«يا معشر المسلمين، إني أعرض عليه حقه الذي قسم الله له من» dúkìá fay', èyí tí ó tẹ àwọn Musulumi lọ́wọ́ láti ọ̀dọ̀ àwọn aláìgbàgbọ́ láìsí ogun tàbí jihad, «فيأبى أن يأخذه»; Hakim kò sì dín dúkìá ẹnikẹ́ni kù nípa bíbèèrè lọ́wọ́ rẹ̀ lẹ́yìn Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, títí ó fi kú, Ọlọhun yọnu si.",
+   "backSentences": [
+    "Hakim ibn Hizam, may Allah be pleased with him, asked the Prophet, peace and blessings of Allah be upon him, for some of the goods of this world, and he gave him; then he asked him again, and he gave him; then the Prophet, peace and blessings of Allah be upon him, said to him:",
+    "«يا حكيم، إن هذا المال» is something the soul desires and longs for; whoever it comes to without asking and takes it without greed of soul or insistence in asking, «بورك له فيه»; and whoever takes it with the soul's craving and hope for wealth, «لم يبارك له فيه، وكان كالذي يأكل ولا يشبع، واليد العليا», the one that spends, is better with Allah «من اليد السفلى», the one that asks; Hakim said:",
+    "«فقلت: يا رسول الله، والذي بعثك بالحق لا» diminish anyone's wealth by asking of him after you «حتى أفارق الدنيا».",
+    "The caliph of the Messenger of Allah, Abu Bakr, may Allah be pleased with him, would «يدعو حكيمًا ليعطيه العطاء، فيأبى أن يقبل منه شيئًا، ثم إن» the Commander of the Believers, Umar, may Allah be pleased with him, «دعاه ليعطيه، فيأبى أن يقبله، فقال» Umar:",
+    "«يا معشر المسلمين، إني أعرض عليه حقه الذي قسم الله له من» the fay' wealth, which came to the Muslims from the disbelievers without war or fighting, «فيأبى أن يأخذه»; and Hakim did not diminish anyone's wealth by asking of him after the Prophet, peace and blessings of Allah be upon him, until he died, may Allah be pleased with him."
+   ],
+   "backTranslation": "Hakim ibn Hizam, may Allah be pleased with him, asked the Prophet, peace and blessings of Allah be upon him, for some of the goods of this world, and he gave him; then he asked him again, and he gave him; then the Prophet, peace and blessings of Allah be upon him, said to him: «يا حكيم، إن هذا المال» is something the soul desires and longs for; whoever it comes to without asking and takes it without greed of soul or insistence in asking, «بورك له فيه»; and whoever takes it with the soul's craving and hope for wealth, «لم يبارك له فيه، وكان كالذي يأكل ولا يشبع، واليد العليا», the one that spends, is better with Allah «من اليد السفلى», the one that asks; Hakim said: «فقلت: يا رسول الله، والذي بعثك بالحق لا» diminish anyone's wealth by asking of him after you «حتى أفارق الدنيا». The caliph of the Messenger of Allah, Abu Bakr, may Allah be pleased with him, would «يدعو حكيمًا ليعطيه العطاء، فيأبى أن يقبل منه شيئًا، ثم إن» the Commander of the Believers, Umar, may Allah be pleased with him, «دعاه ليعطيه، فيأبى أن يقبله، فقال» Umar: «يا معشر المسلمين، إني أعرض عليه حقه الذي قسم الله له من» the fay' wealth, which came to the Muslims from the disbelievers without war or fighting, «فيأبى أن يأخذه»; and Hakim did not diminish anyone's wealth by asking of him after the Prophet, peace and blessings of Allah be upon him, until he died, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.mumin",
+    "s.muslim",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "يا حكيم، إن هذا المال",
+    "بورك له فيه",
+    "لم يبارك له فيه، وكان كالذي يأكل ولا يشبع، واليد العليا",
+    "من اليد السفلى",
+    "فقلت: يا رسول الله، والذي بعثك بالحق لا",
+    "حتى أفارق الدنيا",
+    "يدعو حكيمًا ليعطيه العطاء، فيأبى أن يقبل منه شيئًا، ثم إن",
+    "دعاه ليعطيه، فيأبى أن يقبله، فقال",
+    "يا معشر المسلمين، إني أعرض عليه حقه الذي قسم الله له من",
+    "فيأبى أن يأخذه"
+   ],
+   "keptMore": [
+    {
+     "ar": "يا حكيم، إن هذا المال",
+     "why": "speech"
+    },
+    {
+     "ar": "بورك له فيه",
+     "why": "speech"
+    },
+    {
+     "ar": "من اليد السفلى",
+     "why": "speech"
+    },
+    {
+     "ar": "حتى أفارق الدنيا",
+     "why": "speech"
+    },
+    {
+     "ar": "فيأبى أن يأخذه",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -15156,6 +15600,30 @@
   {
    "id": "3607:benefits",
    "reason": "Benefit 2 (sentence 3) gives, unquoted, «لأن العبد رَاعٍ في مال سيده، وهو مسؤول عن رعيته», the words of the hadith «كلكم راع… والعبد راع في مال سيده وهو مسؤول عن رعيته» (al-Bukhari and Muslim), which stands in no HadeethEnc Arabic text in our data (the checker does not flag it: unquoted and under its run threshold); translating it would translate a hadith with no number here (CLAUDE.md §1): decision 37, the row is left out (as ta in this branch). Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3656:sharh",
+   "reason": "Sentence 2 quotes «ما من مسلم يذنب ذنبًا ثم يتوضأ فيصلي ركعتين ثم يستغفر الله تعالى لذلك الذنب إلا غفر له» as «الحديث الآخر» (our data has only 65063, another wording: «ما من رجل يذنب ذنبا، ثم يقوم فيتطهر…»; the checker gives no note on it), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus4). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3656:benefits",
+   "reason": "Benefit 4 gives, unquoted, the hadith «ما خلا رجل بامرأة إلا والشيطان ثالثهما» (the narration «لا يخلون رجل بامرأة إلا كان ثالثهما الشيطان»), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus4). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3658:sharh",
+   "reason": "Sentence 2 quotes in brackets Anas's words «ولم يسأله عنه» from another narration of the story (not in the hadith's text in our data, nor in 65316), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus4). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3658:benefits",
+   "reason": "Benefit 6 quotes in brackets «لم يكن الرفق في شيء إلا زانه وما نُزع من شيء إلا شانه» (our data has only 5796, another wording: «إن الرفق لا يكون في شيء إلا زانه، ولا ينزع من شيء إلا شانه»; the checker gives no note on it), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus4). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3688:sharh",
+   "reason": "Sentence 2 brings, in quotation marks, the Prophet's words «يا عائشة، متى عَهِدْتِنِي فَحَّاشًا، إن شَرَّ الناس عند الله منزلة يوم القيامة من تركه الناس اتقاء شره», which stand word for word in no HadeethEnc Arabic text in our data (the checker finds only near 3328, another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus4) and ta (opus6). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3703:benefits",
+   "reason": "Benefit 3 gives, unquoted, «وأنه يعطي عطاء من لا يخشى الفقر أبدًا»: «يعطي عطاء من لا يخشى الفقر» are the words of another hadith (HadeethEnc 3885, Anas: «فإن محمدا يعطي عطاء من لا يخشى الفقر»), six words, under the checker's run for another hadith, so it cannot be kept with its number (hadithQuotes is refused: «not another hadith quoted here») nor by keptMore (not this hadith's words), and translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as 3607:benefits (opus6). Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
