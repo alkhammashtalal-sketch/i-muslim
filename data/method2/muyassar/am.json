@@ -8104,6 +8104,254 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:2:277",
+   "ar": "إن الذين صدقوا الله ورسوله، وعملوا الأعمال الطيبة، وأدَّوا الصلاة كما أمر الله ورسوله، وأخرجوا زكاة أموالهم، لهم ثواب عظيم خاص بهم عند ربهم ورازقهم، ولا يلحقهم خوف في آخرتهم، ولا حزن على ما فاتهم من حظوظ دنياهم.",
+   "sentences": [
+    "እነዚያ አላህንና መልክተኛውን እውነት ብለው የተቀበሉ፣ መልካም ሥራዎችን የሠሩ፣ አላህና መልክተኛው ባዘዙት መሠረት ሶላትን የሰገዱ፣ የገንዘቦቻቸውንም ዘካ ያወጡ፣ ለእነርሱ በጌታቸውና በሲሳይ ሰጪያቸው ዘንድ ለእነርሱ ብቻ የሆነ ታላቅ ምንዳ አላቸው፤ በመጨረሻይቱ ዓለም ኑሯቸው ፍርሃት አያገኛቸውም፤ ከቅርቢቱ ዓለም ዕድሎቻቸው ባመለጣቸውም ነገር ሐዘን የለባቸውም።"
+   ],
+   "text": "እነዚያ አላህንና መልክተኛውን እውነት ብለው የተቀበሉ፣ መልካም ሥራዎችን የሠሩ፣ አላህና መልክተኛው ባዘዙት መሠረት ሶላትን የሰገዱ፣ የገንዘቦቻቸውንም ዘካ ያወጡ፣ ለእነርሱ በጌታቸውና በሲሳይ ሰጪያቸው ዘንድ ለእነርሱ ብቻ የሆነ ታላቅ ምንዳ አላቸው፤ በመጨረሻይቱ ዓለም ኑሯቸው ፍርሃት አያገኛቸውም፤ ከቅርቢቱ ዓለም ዕድሎቻቸው ባመለጣቸውም ነገር ሐዘን የለባቸውም።",
+   "backSentences": [
+    "Those who believed Allah and His Messenger, did good deeds, performed the prayer as Allah and His Messenger commanded, and paid the zakah of their wealth, have a great reward belonging to them alone with their Lord and Provider; no fear will reach them in their life of the Hereafter, nor grief over what they missed of their shares of this world."
+   ],
+   "backTranslation": "Those who believed Allah and His Messenger, did good deeds, performed the prayer as Allah and His Messenger commanded, and paid the zakah of their wealth, have a great reward belonging to them alone with their Lord and Provider; no fear will reach them in their life of the Hereafter, nor grief over what they missed of their shares of this world.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:278",
+   "ar": "يا من آمنتم بالله واتبعتم رسوله خافوا الله، واتركوا طلب ما بقي لكم من زيادة على رؤوس أموالكم التي كانت لكم قبل تحريم الربا، إن كنتم محققين إيمانكم قولا وعملا.",
+   "sentences": [
+    "እናንተ በአላህ ያመናችሁና መልክተኛውን የተከተላችሁ ሆይ፣ አላህን ፍሩ፤ አራጣ እርም ከመደረጉ በፊት የእናንተ በነበሩት በዋና ገንዘቦቻችሁ ላይ ከጭማሪ የቀረላችሁን መጠየቅ ተዉ፤ እምነታችሁን በቃልም በሥራም ያረጋገጣችሁ እንደሆናችሁ።"
+   ],
+   "text": "እናንተ በአላህ ያመናችሁና መልክተኛውን የተከተላችሁ ሆይ፣ አላህን ፍሩ፤ አራጣ እርም ከመደረጉ በፊት የእናንተ በነበሩት በዋና ገንዘቦቻችሁ ላይ ከጭማሪ የቀረላችሁን መጠየቅ ተዉ፤ እምነታችሁን በቃልም በሥራም ያረጋገጣችሁ እንደሆናችሁ።",
+   "backSentences": [
+    "O you who believe in Allah and follow His Messenger, fear Allah, and give up claiming what remains due to you of increase over your capital, which was yours before usury was made unlawful, if you are those who make your faith true in word and deed."
+   ],
+   "backTranslation": "O you who believe in Allah and follow His Messenger, fear Allah, and give up claiming what remains due to you of increase over your capital, which was yours before usury was made unlawful, if you are those who make your faith true in word and deed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:279",
+   "ar": "فإن لم ترتدعوا عما نهاكم الله عنه فاستيقنوا بحرب من الله ورسوله، وإن رجعتم إلى ربكم وتركتم أَكْلَ الربا فلكم أَخْذُ ما لكم من ديون دون زيادة، لا تَظْلمون أحدًا بأخذ ما زاد على رؤوس أموالكم، ولا يظلمكم أحد بنقص ما أقرضتم.",
+   "sentences": [
+    "አላህ ከከለከላችሁ ነገር ካልተቆጠባችሁ ከአላህና ከመልክተኛው ጦርነት እንደሚመጣባችሁ እርግጠኛ ሁኑ፤ ወደ ጌታችሁ ብትመለሱና አራጣን መብላት ብትተዉ ያለ ጭማሪ ከዕዳዎች የእናንተ የሆነውን መውሰድ ለእናንተ አላችሁ፤ ከዋና ገንዘቦቻችሁ በላይ የሆነውን በመውሰድ ማንንም አትበድሉም፤ ያበደራችሁትንም በማጉደል ማንም አይበድላችሁም።"
+   ],
+   "text": "አላህ ከከለከላችሁ ነገር ካልተቆጠባችሁ ከአላህና ከመልክተኛው ጦርነት እንደሚመጣባችሁ እርግጠኛ ሁኑ፤ ወደ ጌታችሁ ብትመለሱና አራጣን መብላት ብትተዉ ያለ ጭማሪ ከዕዳዎች የእናንተ የሆነውን መውሰድ ለእናንተ አላችሁ፤ ከዋና ገንዘቦቻችሁ በላይ የሆነውን በመውሰድ ማንንም አትበድሉም፤ ያበደራችሁትንም በማጉደል ማንም አይበድላችሁም።",
+   "backSentences": [
+    "If you do not refrain from what Allah has forbidden you, be certain that war from Allah and His Messenger will come upon you; and if you return to your Lord and give up eating usury, you have the right to take what is yours of debts without increase; you wrong no one by taking what is above your capital, and no one wrongs you by reducing what you lent."
+   ],
+   "backTranslation": "If you do not refrain from what Allah has forbidden you, be certain that war from Allah and His Messenger will come upon you; and if you return to your Lord and give up eating usury, you have the right to take what is yours of debts without increase; you wrong no one by taking what is above your capital, and no one wrongs you by reducing what you lent.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:280",
+   "ar": "وإن كان المدين غير قادر على السداد فأمهلوه إلى أن ييسِّر الله له رزقًا فيدفع إليكم مالكم، وإن تتركوا رأس المال كله أو بعضه وتضعوه عن المدين فهو أفضل لكم، إن كنتم تعلمون فَضْلَ ذلك، وأنَّه خير لكم في الدنيا والآخرة.",
+   "sentences": [
+    "ባለዕዳው መክፈል የማይችል ቢሆን አላህ ሲሳይን አቅልሎለት ገንዘባችሁን እስኪሰጣችሁ ድረስ አቆዩት፤ ዋናውን ገንዘብ በሙሉ ወይም ከፊሉን ብትተዉና ከባለዕዳው ላይ ብታነሱለት እርሱ ለእናንተ በላጭ ነው፤ የዚህን ብልጫ፣ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ለእናንተ የተሻለ መሆኑንም የምታውቁ ብትሆኑ።"
+   ],
+   "text": "ባለዕዳው መክፈል የማይችል ቢሆን አላህ ሲሳይን አቅልሎለት ገንዘባችሁን እስኪሰጣችሁ ድረስ አቆዩት፤ ዋናውን ገንዘብ በሙሉ ወይም ከፊሉን ብትተዉና ከባለዕዳው ላይ ብታነሱለት እርሱ ለእናንተ በላጭ ነው፤ የዚህን ብልጫ፣ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ለእናንተ የተሻለ መሆኑንም የምታውቁ ብትሆኑ።",
+   "backSentences": [
+    "If the debtor is unable to pay, give him time until Allah eases provision for him and he pays you your money; and if you give up the capital, all or part of it, and remove it from the debtor, that is better for you, if you know the merit of that and that it is better for you in this world and the Hereafter."
+   ],
+   "backTranslation": "If the debtor is unable to pay, give him time until Allah eases provision for him and he pays you your money; and if you give up the capital, all or part of it, and remove it from the debtor, that is better for you, if you know the merit of that and that it is better for you in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:281",
+   "ar": "واحذروا -أيها الناس- يومًا ترجعون فيه إلى الله، وهو يوم القيامة، حيث تعرضون على الله ليحاسبكم، فيجازي كل واحد منكم بما عمل من خير أو شر دون أن يناله ظلم. وفي الآية إشارة إلى أن اجتناب ما حرم الله من المكاسب الربوية، تكميل للإيمان وحقوقه من إقام الصلاة وإيتاء الزكاة وعمل الصالحات.",
+   "sentences": [
+    "– ሰዎች ሆይ – ወደ አላህ የምትመለሱበትን ቀን ተጠንቀቁ፤ እርሱም የትንሣኤ ቀን ነው፤ አላህ ለምርመራ በእርሱ ላይ የምትቀርቡበት፤ ከእናንተም እያንዳንዱን ከደግም ሆነ ከክፉ በሠራው ነገር በደል ሳይደርስበት ይመነዳዋል።",
+    "በአንቀጹም ውስጥ አላህ እርም ካደረገው የአራጣ ገቢዎች መራቅ የእምነትና የመብቶቹ ማሟያ መሆኑን የሚጠቁም አለ፤ ከእነርሱም ሶላትን ማቋቋም፣ ዘካን መስጠትና መልካም ሥራዎችን መሥራት ናቸው።"
+   ],
+   "text": "– ሰዎች ሆይ – ወደ አላህ የምትመለሱበትን ቀን ተጠንቀቁ፤ እርሱም የትንሣኤ ቀን ነው፤ አላህ ለምርመራ በእርሱ ላይ የምትቀርቡበት፤ ከእናንተም እያንዳንዱን ከደግም ሆነ ከክፉ በሠራው ነገር በደል ሳይደርስበት ይመነዳዋል። በአንቀጹም ውስጥ አላህ እርም ካደረገው የአራጣ ገቢዎች መራቅ የእምነትና የመብቶቹ ማሟያ መሆኑን የሚጠቁም አለ፤ ከእነርሱም ሶላትን ማቋቋም፣ ዘካን መስጠትና መልካም ሥራዎችን መሥራት ናቸው።",
+   "backSentences": [
+    "– O people – beware of a day in which you will be returned to Allah, which is the Day of Resurrection, on which you will be presented to Allah for the reckoning; and He will recompense each one of you for what he did of good or evil without any wrong reaching him.",
+    "And in the ayah is a pointer that avoiding the usurious earnings Allah made unlawful completes faith and its rights, among which are establishing the prayer, giving the zakah and doing righteous deeds."
+   ],
+   "backTranslation": "– O people – beware of a day in which you will be returned to Allah, which is the Day of Resurrection, on which you will be presented to Allah for the reckoning; and He will recompense each one of you for what he did of good or evil without any wrong reaching him. And in the ayah is a pointer that avoiding the usurious earnings Allah made unlawful completes faith and its rights, among which are establishing the prayer, giving the zakah and doing righteous deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.qiyamah",
+    "m.salah",
+    "m.zakah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:282",
+   "ar": "يا من آمنتم بالله واتبعتم رسوله محمدًا صلى الله عليه وسلم إذا تعاملتم بدَيْن إلى وقت معلوم فاكتبوه؛ حفظًا للمال ودفعًا للنزاع. ولْيقُم بالكتابة رجل أمين ضابط، ولا يمتنع مَن علَّمه الله الكتابة عن ذلك، ولْيقم المدين بإملاء ما عليه من الدَّيْن، وليراقب ربه، ولا ينقص من دينه شيئا. فإن كان المدين محجورًا عليه لتبذيره وإسرافه، أو كان صغيرًا أو مجنونًا، أو لا يستطيع النطق لخرس به أو عدم قدرة كاملة على الكلام، فليتولَّ الإملاء عن المدين القائم بأمره، واطلبوا شهادة رجلين مسلمَيْن بالِغَيْن عاقلَيْن من أهل العدالة. فإن لم يوجد رجلان، فاطلبوا شهادة رجل وامرأتين ترضون شهادتهم، حتى إذا نَسِيَتْ إحداهما ذكَّرتها الأخرى، وعلى الشهداء أن يجيبوا مَن دعاهم إلى الشهادة، وعليهم أداؤها إذا ما دعوا إليها، ولا تَمَلُّوا من كتابة الدَّين قليلا أو كثيرًا إلى وقته المعلوم. ذلكم أعدل في شرع الله وهديه، وأعظم عونًا على إقامة الشهادة وأدائها، وأقرب إلى نفي الشك في جنس الدَّين وقدره وأجله. لكن إن كانت المسألة مسألة بيع وشراء، بأخذ سلعة ودفع ثمنها في الحال، فلا حاجة إلى الكتابة، ويستحب الإشهاد على ذلك منعًا للنزاع والشقاق، ومن الواجب على الشاهد والكاتب أداء الشهادة على وجهها والكتابة كما أمر الله. ولا يجوز لصاحب الحق ومَن عليه الحق الإضرار بالكُتَّاب والشهود، وكذلك لا يجوز للكُتَّاب والشهود أن يضارُّوا بمن احتاج إلى كتابتهم أو شهادتهم، وإن تفعلوا ما نهيتم عنه فإنه خروج عن طاعة الله، وعاقبة ذلك حالَّة بكم. وخافوا الله في جميع ما أمركم به، ونهاكم عنه، ويعلمكم الله جميع ما يصلح دنياكم وأخراكم. والله بكل شيء عليم، فلا يخفى عليه شيء من أموركم، وسيجازيكم على ذلك.",
+   "sentences": [
+    "እናንተ በአላህ ያመናችሁና መልክተኛውን ሙሐመድን ﷺ የተከተላችሁ ሆይ፣ እስከ ታወቀ ጊዜ ድረስ በዕዳ በተገበያያችሁ ጊዜ ጻፉት፤",
+    "ገንዘብን ለመጠበቅና ክርክርን ለመከላከል።",
+    "መጻፉንም ታማኝና ትክክለኛ ሰው ያከናውን፤ አላህ መጻፍን ያሳወቀውም ሰው ከዚያ እንቢ አይበል፤ ባለዕዳውም በእርሱ ላይ ያለውን ዕዳ ያስጽፍ፤ ጌታውንም ይፍራ፤ ከዕዳውም ምንም አያጉድል።",
+    "ባለዕዳው ገንዘብን በማባከኑና ገደብ በማለፉ ምክንያት እገዳ የተደረገበት፣ ወይም ልጅ ወይም እብድ፣ ወይም በዲዳነት ወይም ሙሉ በሙሉ መናገር ባለመቻሉ መናገር የማይችል ቢሆን፣ ጉዳዩን የሚያስተዳድርለት ሰው በባለዕዳው ፈንታ ያስጽፍ፤ ከፍትሕ ባለቤቶች የሆኑ፣ ለአካለ መጠን የደረሱና አእምሮ ያላቸው የሁለት ሙስሊም ወንዶችን ምስክርነት ጠይቁ።",
+    "ሁለት ወንዶች ካልተገኙ ምስክርነታቸውን የምትወዱትን የአንድ ወንድና የሁለት ሴቶችን ምስክርነት ጠይቁ፤ አንደኛዋ ብትረሳ ሌላዋ እንድታስታውሳት፤ ምስክሮችም ወደ ምስክርነት የጠራቸውን ሰው መቀበል አለባቸው፤ በተጠሩም ጊዜ ምስክርነቱን መፈጸም አለባቸው፤ ዕዳውን ትንሽም ይሁን ብዙ እስከ ታወቀው ጊዜው ድረስ ከመጻፍ አትሰልቹ።",
+    "ይህ በአላህ ሕግና በመምራቱ ይበልጥ ፍትሐዊ፣ ምስክርነትን ለማቋቋምና ለመፈጸም ይበልጥ ረዳት፣ በዕዳው ዓይነት፣ መጠንና ጊዜ ጥርጣሬን ለማስወገድም ይበልጥ ቅርብ ነው።",
+    "ነገር ግን ጉዳዩ ዕቃን በመውሰድና ዋጋውን ወዲያውኑ በመክፈል የመሸጥና የመግዛት ጉዳይ ከሆነ መጻፍ አያስፈልግም፤ ክርክርንና አለመግባባትን ለመከላከል በዚህ ላይ ማስመስከር ይወደዳል፤ በምስክሩና በጸሐፊው ላይ ምስክርነትን በትክክለኛው መንገድ መፈጸምና አላህ ባዘዘው መሠረት መጻፍ ግዴታ ነው።",
+    "ለባለመብቱም ሆነ መብቱ በእርሱ ላይ ላለበት ሰው ጸሐፊዎችንና ምስክሮችን መጉዳት አይፈቀድም፤ እንደዚሁም ጸሐፊዎችና ምስክሮች መጻፋቸውን ወይም ምስክርነታቸውን የፈለገውን ሰው መጉዳት አይፈቀድላቸውም፤ የተከለከላችሁትን ብትሠሩ እርሱ ከአላህ መታዘዝ መውጣት ነው፤ የዚያም መጨረሻ በእናንተ ላይ የሚወርድ ነው።",
+    "ባዘዛችሁና በከለከላችሁ ነገር ሁሉ አላህን ፍሩ፤ አላህም የቅርቢቱ ዓለም ኑሯችሁንና የመጨረሻይቱ ዓለም ኑሯችሁን የሚያበጀውን ሁሉ ያሳውቃችኋል።",
+    "አላህም ነገሩን ሁሉ ዐዋቂ ነው፤ ከጉዳዮቻችሁ ምንም አይሰወርበትም፤ በዚህም ላይ ይመነዳችኋል።"
+   ],
+   "text": "እናንተ በአላህ ያመናችሁና መልክተኛውን ሙሐመድን ﷺ የተከተላችሁ ሆይ፣ እስከ ታወቀ ጊዜ ድረስ በዕዳ በተገበያያችሁ ጊዜ ጻፉት፤ ገንዘብን ለመጠበቅና ክርክርን ለመከላከል። መጻፉንም ታማኝና ትክክለኛ ሰው ያከናውን፤ አላህ መጻፍን ያሳወቀውም ሰው ከዚያ እንቢ አይበል፤ ባለዕዳውም በእርሱ ላይ ያለውን ዕዳ ያስጽፍ፤ ጌታውንም ይፍራ፤ ከዕዳውም ምንም አያጉድል። ባለዕዳው ገንዘብን በማባከኑና ገደብ በማለፉ ምክንያት እገዳ የተደረገበት፣ ወይም ልጅ ወይም እብድ፣ ወይም በዲዳነት ወይም ሙሉ በሙሉ መናገር ባለመቻሉ መናገር የማይችል ቢሆን፣ ጉዳዩን የሚያስተዳድርለት ሰው በባለዕዳው ፈንታ ያስጽፍ፤ ከፍትሕ ባለቤቶች የሆኑ፣ ለአካለ መጠን የደረሱና አእምሮ ያላቸው የሁለት ሙስሊም ወንዶችን ምስክርነት ጠይቁ። ሁለት ወንዶች ካልተገኙ ምስክርነታቸውን የምትወዱትን የአንድ ወንድና የሁለት ሴቶችን ምስክርነት ጠይቁ፤ አንደኛዋ ብትረሳ ሌላዋ እንድታስታውሳት፤ ምስክሮችም ወደ ምስክርነት የጠራቸውን ሰው መቀበል አለባቸው፤ በተጠሩም ጊዜ ምስክርነቱን መፈጸም አለባቸው፤ ዕዳውን ትንሽም ይሁን ብዙ እስከ ታወቀው ጊዜው ድረስ ከመጻፍ አትሰልቹ። ይህ በአላህ ሕግና በመምራቱ ይበልጥ ፍትሐዊ፣ ምስክርነትን ለማቋቋምና ለመፈጸም ይበልጥ ረዳት፣ በዕዳው ዓይነት፣ መጠንና ጊዜ ጥርጣሬን ለማስወገድም ይበልጥ ቅርብ ነው። ነገር ግን ጉዳዩ ዕቃን በመውሰድና ዋጋውን ወዲያውኑ በመክፈል የመሸጥና የመግዛት ጉዳይ ከሆነ መጻፍ አያስፈልግም፤ ክርክርንና አለመግባባትን ለመከላከል በዚህ ላይ ማስመስከር ይወደዳል፤ በምስክሩና በጸሐፊው ላይ ምስክርነትን በትክክለኛው መንገድ መፈጸምና አላህ ባዘዘው መሠረት መጻፍ ግዴታ ነው። ለባለመብቱም ሆነ መብቱ በእርሱ ላይ ላለበት ሰው ጸሐፊዎችንና ምስክሮችን መጉዳት አይፈቀድም፤ እንደዚሁም ጸሐፊዎችና ምስክሮች መጻፋቸውን ወይም ምስክርነታቸውን የፈለገውን ሰው መጉዳት አይፈቀድላቸውም፤ የተከለከላችሁትን ብትሠሩ እርሱ ከአላህ መታዘዝ መውጣት ነው፤ የዚያም መጨረሻ በእናንተ ላይ የሚወርድ ነው። ባዘዛችሁና በከለከላችሁ ነገር ሁሉ አላህን ፍሩ፤ አላህም የቅርቢቱ ዓለም ኑሯችሁንና የመጨረሻይቱ ዓለም ኑሯችሁን የሚያበጀውን ሁሉ ያሳውቃችኋል። አላህም ነገሩን ሁሉ ዐዋቂ ነው፤ ከጉዳዮቻችሁ ምንም አይሰወርበትም፤ በዚህም ላይ ይመነዳችኋል።",
+   "backSentences": [
+    "O you who believe in Allah and follow His Messenger Muhammad ﷺ, when you deal in a debt for a known term, write it down;",
+    "to protect wealth and to prevent dispute.",
+    "And let a trustworthy and accurate man do the writing, and let the one whom Allah taught writing not refuse that; and let the debtor dictate the debt that is on him, be mindful of his Lord, and not reduce anything of his debt.",
+    "If the debtor is under restriction for wasting wealth and going beyond bounds, or is a child or insane, or cannot speak through muteness or lack of full ability to speak, let the one who manages his affairs dictate on behalf of the debtor; and ask for the testimony of two Muslim men, of age and of sound mind, of the people of justice.",
+    "If two men are not found, ask for the testimony of one man and two women whose testimony you accept, so that if one of them forgets the other reminds her; and the witnesses must answer whoever calls them to testify, and must give it when they are called; and do not weary of writing the debt, small or large, up to its known term.",
+    "This is more just in the law of Allah and His guidance, a greater help in establishing and giving testimony, and nearer to removing doubt about the kind, amount and term of the debt.",
+    "But if the matter is one of selling and buying, taking goods and paying their price at once, there is no need of writing, and having witnesses to it is recommended to prevent dispute and discord; and it is obligatory on the witness and the writer to give the testimony as it is and to write as Allah commanded.",
+    "It is not permitted for the owner of the right or for the one on whom the right is to harm the writers and witnesses, and likewise the writers and witnesses may not harm the one who needs their writing or testimony; and if you do what you were forbidden, it is going out of obedience to Allah, and its consequence will befall you.",
+    "Fear Allah in all He commanded you and forbade you; and Allah teaches you all that sets right your life of this world and your life of the Hereafter.",
+    "And Allah knows everything; nothing of your affairs is hidden from Him, and He will recompense you for it."
+   ],
+   "backTranslation": "O you who believe in Allah and follow His Messenger Muhammad ﷺ, when you deal in a debt for a known term, write it down; to protect wealth and to prevent dispute. And let a trustworthy and accurate man do the writing, and let the one whom Allah taught writing not refuse that; and let the debtor dictate the debt that is on him, be mindful of his Lord, and not reduce anything of his debt. If the debtor is under restriction for wasting wealth and going beyond bounds, or is a child or insane, or cannot speak through muteness or lack of full ability to speak, let the one who manages his affairs dictate on behalf of the debtor; and ask for the testimony of two Muslim men, of age and of sound mind, of the people of justice. If two men are not found, ask for the testimony of one man and two women whose testimony you accept, so that if one of them forgets the other reminds her; and the witnesses must answer whoever calls them to testify, and must give it when they are called; and do not weary of writing the debt, small or large, up to its known term. This is more just in the law of Allah and His guidance, a greater help in establishing and giving testimony, and nearer to removing doubt about the kind, amount and term of the debt. But if the matter is one of selling and buying, taking goods and paying their price at once, there is no need of writing, and having witnesses to it is recommended to prevent dispute and discord; and it is obligatory on the witness and the writer to give the testimony as it is and to write as Allah commanded. It is not permitted for the owner of the right or for the one on whom the right is to harm the writers and witnesses, and likewise the writers and witnesses may not harm the one who needs their writing or testimony; and if you do what you were forbidden, it is going out of obedience to Allah, and its consequence will befall you. Fear Allah in all He commanded you and forbade you; and Allah teaches you all that sets right your life of this world and your life of the Hereafter. And Allah knows everything; nothing of your affairs is hidden from Him, and He will recompense you for it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:283",
+   "ar": "وإن كنتم مسافرين ولم تجدوا مَن يكتب لكم فادفعوا إلى صاحب الحق شيئًا يكون عنده ضمانًا لحقِّه إلى أن يردَّ المدينُ ما عليه من دين، فإن وثق بعضكم ببعض فلا حرج في ترك الكتابة والإشهاد والرهن، ويبقى الدَّين أمانة في ذمَّة المدين، عليه أداؤه، وعليه أن يراقب الله فلا يخون صاحبه. فإن أنكر المدين ما عليه من دين، وكان هناك مَن حضر وشهد، فعليه أن يظهر شهادته، ومن أخفى هذه الشهادة فهو صاحب قلب غادر فاجر. والله المُطَّلِع على السرائر، المحيط علمه بكل أموركم، سيحاسبكم على ذلك.",
+   "sentences": [
+    "በጉዞ ላይ ብትሆኑና የሚጽፍላችሁን ባታገኙ፣ ባለዕዳው በእርሱ ላይ ያለውን ዕዳ እስኪመልስ ድረስ ለመብቱ ዋስትና ሆኖ በእርሱ ዘንድ የሚቆይን ነገር ለባለመብቱ ስጡ፤ ከፊላችሁ ከፊሉን ቢያምን መጻፍን፣ ማስመስከርንና መያዣን መተው ችግር የለበትም፤ ዕዳውም በባለዕዳው ኃላፊነት ላይ አደራ ሆኖ ይቆያል፤ እርሱን መክፈል በእርሱ ላይ ግዴታ ነው፤ አላህንም መጠንቀቅና ባልደረባውን አለመካድ አለበት።",
+    "ባለዕዳው በእርሱ ላይ ያለውን ዕዳ ቢክድና በዚያ የተገኘና የመሰከረ ሰው ቢኖር ምስክርነቱን መግለጽ አለበት፤ ይህን ምስክርነት የደበቀ ሰው እርሱ የከዳተኛና የአመጸኛ ልብ ባለቤት ነው።",
+    "ምስጢሮችን የሚያውቀው፣ ዕውቀቱ ጉዳዮቻችሁን ሁሉ የከበበው አላህ በዚያ ላይ ምርመራ ያደርግባችኋል።"
+   ],
+   "text": "በጉዞ ላይ ብትሆኑና የሚጽፍላችሁን ባታገኙ፣ ባለዕዳው በእርሱ ላይ ያለውን ዕዳ እስኪመልስ ድረስ ለመብቱ ዋስትና ሆኖ በእርሱ ዘንድ የሚቆይን ነገር ለባለመብቱ ስጡ፤ ከፊላችሁ ከፊሉን ቢያምን መጻፍን፣ ማስመስከርንና መያዣን መተው ችግር የለበትም፤ ዕዳውም በባለዕዳው ኃላፊነት ላይ አደራ ሆኖ ይቆያል፤ እርሱን መክፈል በእርሱ ላይ ግዴታ ነው፤ አላህንም መጠንቀቅና ባልደረባውን አለመካድ አለበት። ባለዕዳው በእርሱ ላይ ያለውን ዕዳ ቢክድና በዚያ የተገኘና የመሰከረ ሰው ቢኖር ምስክርነቱን መግለጽ አለበት፤ ይህን ምስክርነት የደበቀ ሰው እርሱ የከዳተኛና የአመጸኛ ልብ ባለቤት ነው። ምስጢሮችን የሚያውቀው፣ ዕውቀቱ ጉዳዮቻችሁን ሁሉ የከበበው አላህ በዚያ ላይ ምርመራ ያደርግባችኋል።",
+   "backSentences": [
+    "If you are on a journey and do not find someone to write for you, give the owner of the right something that stays with him as a security for his right until the debtor returns the debt that is on him; and if some of you trust others, there is no harm in leaving the writing, the witnesses and the pledge, and the debt remains a trust in the debtor's charge which he must pay, and he must be mindful of Allah and not betray his fellow.",
+    "If the debtor denies the debt that is on him and there is someone who was present and witnessed, he must make his testimony known; and whoever conceals this testimony is the owner of a treacherous, sinful heart.",
+    "Allah, who knows the secrets and whose knowledge encompasses all your affairs, will hold you to account for that."
+   ],
+   "backTranslation": "If you are on a journey and do not find someone to write for you, give the owner of the right something that stays with him as a security for his right until the debtor returns the debt that is on him; and if some of you trust others, there is no harm in leaving the writing, the witnesses and the pledge, and the debt remains a trust in the debtor's charge which he must pay, and he must be mindful of Allah and not betray his fellow. If the debtor denies the debt that is on him and there is someone who was present and witnessed, he must make his testimony known; and whoever conceals this testimony is the owner of a treacherous, sinful heart. Allah, who knows the secrets and whose knowledge encompasses all your affairs, will hold you to account for that.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:284",
+   "ar": "لله ملك السماوات والأرض وما فيهما ملكًا وتدبيرًا وإحاطة، لا يخفى عليه شيء. وما تظهروه مما في أنفسكم أو تخفوه فإن الله يعلمه، وسيحاسبكم به، فيعفو عمن يشاء، ويؤاخذ من يشاء. والله قادر على كل شيء، وقد أكرم الله المسلمين بعد ذلك فعفا عن حديث النفس وخطرات القلب ما لم يتبعها كلام أو عمل، كما ثبت ذلك عن رسول الله صلى الله عليه وسلم.",
+   "sentences": [
+    "የሰማያትና የምድር ንግሥናና በውስጣቸው ያለው ሁሉ በባለቤትነት፣ በማስተናበርና በመክበብ የአላህ ነው፤ ምንም አይሰወርበትም።",
+    "በነፍሶቻችሁ ውስጥ ካለው የምትገልጹትንም ሆነ የምትደብቁትን አላህ ያውቀዋል፤ በእርሱም ምርመራ ያደርግባችኋል፤ ለሚሻውም ይቅር ይላል፤ የሚሻውንም ይቀጣል።",
+    "አላህ በነገሩ ሁሉ ላይ ቻይ ነው፤ ከዚያም በኋላ አላህ ሙስሊሞችን አከበራቸው፤ ንግግር ወይም ሥራ እስካልተከተለው ድረስ የነፍስን ወሬና የልብን ሐሳቦች ይቅር አለ፤ ይህም ከአላህ መልክተኛ ﷺ እንደተረጋገጠው ነው።"
+   ],
+   "text": "የሰማያትና የምድር ንግሥናና በውስጣቸው ያለው ሁሉ በባለቤትነት፣ በማስተናበርና በመክበብ የአላህ ነው፤ ምንም አይሰወርበትም። በነፍሶቻችሁ ውስጥ ካለው የምትገልጹትንም ሆነ የምትደብቁትን አላህ ያውቀዋል፤ በእርሱም ምርመራ ያደርግባችኋል፤ ለሚሻውም ይቅር ይላል፤ የሚሻውንም ይቀጣል። አላህ በነገሩ ሁሉ ላይ ቻይ ነው፤ ከዚያም በኋላ አላህ ሙስሊሞችን አከበራቸው፤ ንግግር ወይም ሥራ እስካልተከተለው ድረስ የነፍስን ወሬና የልብን ሐሳቦች ይቅር አለ፤ ይህም ከአላህ መልክተኛ ﷺ እንደተረጋገጠው ነው።",
+   "backSentences": [
+    "To Allah belongs the dominion of the heavens and the earth and all that is in them, in ownership, governance and encompassing; nothing is hidden from Him.",
+    "Whatever you show of what is in yourselves or conceal, Allah knows it and will hold you to account for it; He pardons whom He wills and takes to task whom He wills.",
+    "And Allah is able to do all things; and after that Allah honoured the Muslims and pardoned the talk of the soul and the passing thoughts of the heart so long as no word or deed follows them, as that is established from the Messenger of Allah ﷺ."
+   ],
+   "backTranslation": "To Allah belongs the dominion of the heavens and the earth and all that is in them, in ownership, governance and encompassing; nothing is hidden from Him. Whatever you show of what is in yourselves or conceal, Allah knows it and will hold you to account for it; He pardons whom He wills and takes to task whom He wills. And Allah is able to do all things; and after that Allah honoured the Muslims and pardoned the talk of the soul and the passing thoughts of the heart so long as no word or deed follows them, as that is established from the Messenger of Allah ﷺ.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:285",
+   "ar": "صدَّق وأيقن رسول الله محمد صلى الله عليه وسلم بما أوحي إليه من ربه وحُقَّ له أن يُوقن، والمؤمنون كذلك صدقوا وعملوا بالقرآن العظيم، كل منهم صدَّق بالله رباً وإلهًا متصفًا بصفات الجلال والكمال، وأن لله ملائكة كرامًا، وأنه أنزل كتبًا، وأرسل إلى خلقه رسلا لا نؤمن -نحن المؤمنين- ببعضهم وننكر بعضهم، بل نؤمن بهم جميعًا. وقال الرسول والمؤمنون: سمعنا يا ربنا ما أوحيت به، وأطعنا في كل ذلك، نرجو أن تغفر -بفضلك- ذنوبنا، فأنت الذي ربَّيتنا بما أنعمت به علينا، وإليك -وحدك- مرجعنا ومصيرنا.",
+   "sentences": [
+    "የአላህ መልክተኛ ሙሐመድ ﷺ ከጌታው ወደ እርሱ በተወረደው አረጋገጠ፤ እርግጠኛም ሆነ፤ እርግጠኛ መሆንም ለእርሱ ይገባዋል፤ ምእምናንም እንደዚሁ አረጋገጡ፤ በታላቁ ቁርኣንም ሠሩ፤ ሁሉም አላህን በልቅናና በምሉእነት ባሕርያት የተገለጸ ጌታና አምላክ አድርገው፣ ለአላህም የተከበሩ መላእክት እንዳሉት፣ መጻሕፍትንም እንዳወረደ፣ ወደ ፍጡራኑም መልክተኞችን እንደላከ አረጋገጡ፤ – እኛ ምእምናን – በከፊላቸው አምነን ከፊላቸውን አንክድም፤ ይልቁንም በሁሉም እናምናለን።",
+    "መልክተኛውና ምእምናንም፡- ጌታችን ሆይ፣ ያወረድከውን ሰማን፤ በዚያም ሁሉ ታዘዝን፤ – በችሮታህ – ኃጢአቶቻችንን እንድትምር እንከጅላለን፤ አንተ በዋልክልን ጸጋ ያሳደግኸን ነህና፤ መመለሻችንና መድረሻችንም – ወደ አንተ ብቻ – ነው አሉ።"
+   ],
+   "text": "የአላህ መልክተኛ ሙሐመድ ﷺ ከጌታው ወደ እርሱ በተወረደው አረጋገጠ፤ እርግጠኛም ሆነ፤ እርግጠኛ መሆንም ለእርሱ ይገባዋል፤ ምእምናንም እንደዚሁ አረጋገጡ፤ በታላቁ ቁርኣንም ሠሩ፤ ሁሉም አላህን በልቅናና በምሉእነት ባሕርያት የተገለጸ ጌታና አምላክ አድርገው፣ ለአላህም የተከበሩ መላእክት እንዳሉት፣ መጻሕፍትንም እንዳወረደ፣ ወደ ፍጡራኑም መልክተኞችን እንደላከ አረጋገጡ፤ – እኛ ምእምናን – በከፊላቸው አምነን ከፊላቸውን አንክድም፤ ይልቁንም በሁሉም እናምናለን። መልክተኛውና ምእምናንም፡- ጌታችን ሆይ፣ ያወረድከውን ሰማን፤ በዚያም ሁሉ ታዘዝን፤ – በችሮታህ – ኃጢአቶቻችንን እንድትምር እንከጅላለን፤ አንተ በዋልክልን ጸጋ ያሳደግኸን ነህና፤ መመለሻችንና መድረሻችንም – ወደ አንተ ብቻ – ነው አሉ።",
+   "backSentences": [
+    "The Messenger of Allah, Muhammad ﷺ, believed and was certain of what was revealed to him from his Lord, and it is fitting for him to be certain; and the believers likewise believed and acted on the great Qur'an; each of them believed in Allah as Lord and God described by the attributes of majesty and perfection, and that Allah has honoured angels, that He sent down Books, and that He sent messengers to His creation; – we believers – do not believe in some of them and deny others, rather we believe in them all.",
+    "And the Messenger and the believers said: Our Lord, we have heard what You revealed and obeyed in all of that; we hope that You forgive – by Your bounty – our sins, for You are the One who nurtured us by what You bestowed on us, and to You – alone – is our return and destination."
+   ],
+   "backTranslation": "The Messenger of Allah, Muhammad ﷺ, believed and was certain of what was revealed to him from his Lord, and it is fitting for him to be certain; and the believers likewise believed and acted on the great Qur'an; each of them believed in Allah as Lord and God described by the attributes of majesty and perfection, and that Allah has honoured angels, that He sent down Books, and that He sent messengers to His creation; – we believers – do not believe in some of them and deny others, rather we believe in them all. And the Messenger and the believers said: Our Lord, we have heard what You revealed and obeyed in all of that; we hope that You forgive – by Your bounty – our sins, for You are the One who nurtured us by what You bestowed on us, and to You – alone – is our return and destination.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.quran",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:286",
+   "ar": "دين الله يسر لا مشقة فيه، فلا يطلب الله مِن عباده ما لا يطيقونه، فمن فعل خيرًا نال خيرًا، ومن فعل شرّاً نال شرّاً. ربنا لا تعاقبنا إن نسينا شيئًا مما افترضته علينا، أو أخطأنا في فِعْل شيء نهيتنا عن فعله، ربَّنا ولا تكلفنا من الأعمال الشاقة ما كلفته مَن قبلنا من العصاة عقوبة لهم، ربنا ولا تُحَمِّلْنَا ما لا نستطيعه من التكاليف والمصائب، وامح ذنوبنا، واستر عيوبنا، وأحسن إلينا، أنت مالك أمرنا ومدبره، فانصرنا على مَن جحدوا دينك وأنكروا وحدانيتك، وكذَّبوا نبيك محمدًا صلى الله عليه وسلم، واجعل العاقبة لنا عليهم في الدنيا والآخرة.",
+   "sentences": [
+    "የአላህ ሃይማኖት ችግር የሌለበት ገር ነው፤ አላህ ከባሮቹ የማይችሉትን አይጠይቅም፤ መልካምን የሠራ መልካምን ያገኛል፤ ክፉንም የሠራ ክፉን ያገኛል።",
+    "ጌታችን ሆይ፣ በእኛ ላይ ግዴታ ካደረግከው ነገር አንዳች ብንረሳ ወይም እንዳንሠራው የከለከልከንን ነገር በመሥራት ብንሳሳት አትቅጣን፤ ጌታችን ሆይ፣ ከእኛ በፊት በነበሩት አመጸኞች ላይ ለእነርሱ ቅጣት አድርገህ ያስገደድካቸውን ከባድ ሥራዎች አታስገድደን፤ ጌታችን ሆይ፣ ከግዴታዎችና ከመከራዎች የማንችለውን አታሸክመን፤ ኃጢአቶቻችንን አብስልን፤ ነውሮቻችንንም ሸፍንልን፤ ለእኛም መልካም አድርግልን፤ አንተ የጉዳያችን ባለቤትና አስተናባሪው ነህ፤ ሃይማኖትህን በካዱት፣ አንድነትህን ባስተባበሉትና ነቢይህን ሙሐመድን ﷺ ባስተባበሉት ላይ እርዳን፤ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም መልካሙን ፍጻሜ በእነርሱ ላይ ለእኛ አድርግ።"
+   ],
+   "text": "የአላህ ሃይማኖት ችግር የሌለበት ገር ነው፤ አላህ ከባሮቹ የማይችሉትን አይጠይቅም፤ መልካምን የሠራ መልካምን ያገኛል፤ ክፉንም የሠራ ክፉን ያገኛል። ጌታችን ሆይ፣ በእኛ ላይ ግዴታ ካደረግከው ነገር አንዳች ብንረሳ ወይም እንዳንሠራው የከለከልከንን ነገር በመሥራት ብንሳሳት አትቅጣን፤ ጌታችን ሆይ፣ ከእኛ በፊት በነበሩት አመጸኞች ላይ ለእነርሱ ቅጣት አድርገህ ያስገደድካቸውን ከባድ ሥራዎች አታስገድደን፤ ጌታችን ሆይ፣ ከግዴታዎችና ከመከራዎች የማንችለውን አታሸክመን፤ ኃጢአቶቻችንን አብስልን፤ ነውሮቻችንንም ሸፍንልን፤ ለእኛም መልካም አድርግልን፤ አንተ የጉዳያችን ባለቤትና አስተናባሪው ነህ፤ ሃይማኖትህን በካዱት፣ አንድነትህን ባስተባበሉትና ነቢይህን ሙሐመድን ﷺ ባስተባበሉት ላይ እርዳን፤ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም መልካሙን ፍጻሜ በእነርሱ ላይ ለእኛ አድርግ።",
+   "backSentences": [
+    "The religion of Allah is ease without hardship; Allah does not ask of His servants what they cannot bear; whoever does good attains good, and whoever does evil attains evil.",
+    "Our Lord, do not punish us if we forget something You made obligatory on us, or err in doing something You forbade us to do; our Lord, do not burden us with the hard works You imposed on the disobedient before us as a punishment for them; our Lord, do not make us carry of duties and afflictions what we cannot bear; wipe out our sins, cover our faults and be good to us; You are the owner and disposer of our affair, so help us against those who rejected Your religion, denied Your oneness and belied Your Prophet Muhammad ﷺ, and make the good outcome ours over them in this world and the Hereafter."
+   ],
+   "backTranslation": "The religion of Allah is ease without hardship; Allah does not ask of His servants what they cannot bear; whoever does good attains good, and whoever does evil attains evil. Our Lord, do not punish us if we forget something You made obligatory on us, or err in doing something You forbade us to do; our Lord, do not burden us with the hard works You imposed on the disobedient before us as a punishment for them; our Lord, do not make us carry of duties and afflictions what we cannot bear; wipe out our sins, cover our faults and be good to us; You are the owner and disposer of our affair, so help us against those who rejected Your religion, denied Your oneness and belied Your Prophet Muhammad ﷺ, and make the good outcome ours over them in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rabb",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
