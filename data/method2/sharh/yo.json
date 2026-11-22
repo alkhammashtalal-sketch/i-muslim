@@ -12791,6 +12791,292 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3556:sharh",
+   "hadith": "3556",
+   "field": "sharh",
+   "ar": "معنى الحديث: لما خلق الله آدم أمره الله أن يذهب إلى نَفَرٍ من الملائكة، والنفر ما بين الثلاثة والتسعة، فيحييهم بالسلام، ويستمع إلى إجابتهم عليه، فتكون تلك التحية المتبادلة بينه وبينهم هي التحية المشروعة له ولذريته من بعده ممن هم على دين الرسل، ويتبعون سنتهم.\nفقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه : \"ورحمة الله\"، فكانت هذه الصيغة هي المشروعة عند إلقاء السلام والرد عليه، وجاءت الأحاديث الأخرى بزيادة: \"ورحمة الله وبركاته\" سواء في إلقاء السلام أو رده.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3556",
+   "sentences": [
+    "Itumọ hadith naa: «لما خلق الله آدم» Ọlọhun pa a laṣẹ pe ki o lọ si ọdọ «نَفَرٍ من الملائكة», iye yii si wa laarin mẹta si mẹsan-an, ki o ki wọn pẹlu salam, ki o si tẹti si esi wọn si i; bayii ni kiki ti wọn paarọ laarin oun ati awọn naa di kiki ti a ṣe ni ofin fun oun ati fun awọn aromọdọmọ rẹ lẹyin rẹ ti wọn wa lori ẹsin awọn ojiṣẹ ti wọn si n tẹle ọna wọn.",
+    "«فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه»: «ورحمة الله»; bayii ni gbolohun yii di eyi ti a ṣe ni ofin nigba fifi salam lelẹ ati didahun rẹ; awọn hadith miran si wa pẹlu afikun 'ati awọn ibukun Rẹ' lẹyin «ورحمة الله», yala ni fifi salam lelẹ tabi ni didahun rẹ."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Itumọ hadith naa: «لما خلق الله آدم» Ọlọhun pa a laṣẹ pe ki o lọ si ọdọ «نَفَرٍ من الملائكة», iye yii si wa laarin mẹta si mẹsan-an, ki o ki wọn pẹlu salam, ki o si tẹti si esi wọn si i; bayii ni kiki ti wọn paarọ laarin oun ati awọn naa di kiki ti a ṣe ni ofin fun oun ati fun awọn aromọdọmọ rẹ lẹyin rẹ ti wọn wa lori ẹsin awọn ojiṣẹ ti wọn si n tẹle ọna wọn.\n\n«فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه»: «ورحمة الله»; bayii ni gbolohun yii di eyi ti a ṣe ni ofin nigba fifi salam lelẹ ati didahun rẹ; awọn hadith miran si wa pẹlu afikun 'ati awọn ibukun Rẹ' lẹyin «ورحمة الله», yala ni fifi salam lelẹ tabi ni didahun rẹ.",
+   "backSentences": [
+    "The meaning of the hadith: «لما خلق الله آدم» Allah commanded him to go to «نَفَرٍ من الملائكة», and this number is between three and nine, to greet them with the salam and listen to their reply to him; so that greeting exchanged between him and them became the prescribed greeting for him and for his offspring after him who are on the religion of the messengers and follow their way.",
+    "«فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه»: «ورحمة الله»; so this formula became the prescribed one when giving the salam and replying to it; and other hadiths came with a further addition, 'and His blessings', after «ورحمة الله», whether in giving the salam or in replying to it."
+   ],
+   "backTranslation": "The meaning of the hadith: «لما خلق الله آدم» Allah commanded him to go to «نَفَرٍ من الملائكة», and this number is between three and nine, to greet them with the salam and listen to their reply to him; so that greeting exchanged between him and them became the prescribed greeting for him and for his offspring after him who are on the religion of the messengers and follow their way. «فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه»: «ورحمة الله»; so this formula became the prescribed one when giving the salam and replying to it; and other hadiths came with a further addition, 'and His blessings', after «ورحمة الله», whether in giving the salam or in replying to it.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [
+    "لما خلق الله آدم",
+    "نَفَرٍ من الملائكة",
+    "ورحمة الله",
+    "فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله ، فزادوه"
+   ],
+   "keptMore": [
+    {
+     "ar": "لما خلق الله آدم",
+     "why": "sentence"
+    },
+    {
+     "ar": "نَفَرٍ من الملائكة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3556:benefits",
+   "hadith": "3556",
+   "field": "benefits",
+   "ar": [
+    "فيه إشعار أن الملائكة المذكورين كانوا على بعد من آدم -عليه السلام-.",
+    "بيان أن الله -تعالى- علمه كيفية السلام.",
+    "بيان كيفية السلام المشروعة عند الابتداء والرد.",
+    "مشروعية الزيادة على المبتدئ في رد السلام وذلك كما قال تعالى: (فحيوا بأحسن منها أو ردوها) (النساء:86).",
+    "الأمر بتعليم العلم وأخذه عن أهله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3556",
+   "sentences": [
+    "Itọka wa ninu rẹ pe awọn Malaika ti a darukọ wa ni ọna jijin si Adam, ki ọla maa ba a.",
+    "Alaye pe Ọlọhun ti ọla Rẹ ga ni O kọ ọ ni bi a ṣe n fi salam lelẹ.",
+    "Alaye ọna salam ti a ṣe ni ofin nigba ibẹrẹ ati nigba idahun.",
+    "Ẹtọ ni lati fi kun ohun ti ẹni ti o bẹrẹ sọ nigba didahun salam, gẹgẹ bi Ẹni ti ọla Rẹ ga ti sọ: (fa-ḥayyū bi-aḥsana minhā aw ruddūhā) [4:86].",
+    "Aṣẹ lati kọ ni ni imọ ati lati gba a lọdọ awọn ti o ni i."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Itọka wa ninu rẹ pe awọn Malaika ti a darukọ wa ni ọna jijin si Adam, ki ọla maa ba a.",
+    "Alaye pe Ọlọhun ti ọla Rẹ ga ni O kọ ọ ni bi a ṣe n fi salam lelẹ.",
+    "Alaye ọna salam ti a ṣe ni ofin nigba ibẹrẹ ati nigba idahun.",
+    "Ẹtọ ni lati fi kun ohun ti ẹni ti o bẹrẹ sọ nigba didahun salam, gẹgẹ bi Ẹni ti ọla Rẹ ga ti sọ: (fa-ḥayyū bi-aḥsana minhā aw ruddūhā) [4:86].",
+    "Aṣẹ lati kọ ni ni imọ ati lati gba a lọdọ awọn ti o ni i."
+   ],
+   "backSentences": [
+    "In it is an indication that the angels mentioned were at a distance from Adam, peace be upon him.",
+    "Explanation that Allah the Exalted taught him how to give the salam.",
+    "Explanation of the prescribed manner of the salam when beginning it and when replying.",
+    "The legitimacy of adding to what the one who began said when returning the salam, as the Exalted said: (fa-ḥayyū bi-aḥsana minhā aw ruddūhā) [4:86].",
+    "The command to teach knowledge and to take it from its people."
+   ],
+   "backTranslation": "In it is an indication that the angels mentioned were at a distance from Adam, peace be upon him. Explanation that Allah the Exalted taught him how to give the salam. Explanation of the prescribed manner of the salam when beginning it and when replying. The legitimacy of adding to what the one who began said when returning the salam, as the Exalted said: (fa-ḥayyū bi-aḥsana minhā aw ruddūhā) [4:86]. The command to teach knowledge and to take it from its people.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.malaikah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "فحيوا بأحسن منها أو ردوها",
+     "sura": 4,
+     "aya": 86,
+     "whole": false,
+     "translit": "fa-ḥayyū bi-aḥsana minhā aw ruddūhā"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3557:sharh",
+   "hadith": "3557",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم، فقال: \n\nيا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي؟\n\nقال: فلا يلزمك أن تستسلم له وتعطيَه مالَك، قال: \n\nأرأيت إن قاتلني؟ \n\nقال: يجوز لك مقاتلته، قال: \n\nأرأيت إن قتلني؟ \n\nقال: فأنت شهيد، قال: \n\nأرأيت إن قتلته؟ \n\nقال: هو مستحق أن يعاقب في النار يوم القيامة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3557",
+   "sentences": [
+    "«جاء رجل» si ọdọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a, o si sọ pe:",
+    "«يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي»?",
+    "O sọ pe: Ko di dandan fun ọ lati jọwọ ara rẹ fun un ki o si fun un ni owo rẹ; o sọ pe:",
+    "«أرأيت إن قاتلني»?",
+    "O sọ pe: O lẹtọọ fun ọ lati ba a ja; o sọ pe:",
+    "«أرأيت إن قتلني»?",
+    "O sọ pe: «فأنت شهيد»; o sọ pe:",
+    "«أرأيت إن قتلته»?",
+    "O sọ pe: O tọ si pe ki a jẹ ẹ niya ninu Ina ni Ọjọ igbedide."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": "«جاء رجل» si ọdọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a, o si sọ pe:\n\n«يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي»?\n\nO sọ pe: Ko di dandan fun ọ lati jọwọ ara rẹ fun un ki o si fun un ni owo rẹ; o sọ pe:\n\n«أرأيت إن قاتلني»?\n\nO sọ pe: O lẹtọọ fun ọ lati ba a ja; o sọ pe:\n\n«أرأيت إن قتلني»?\n\nO sọ pe: «فأنت شهيد»; o sọ pe:\n\n«أرأيت إن قتلته»?\n\nO sọ pe: O tọ si pe ki a jẹ ẹ niya ninu Ina ni Ọjọ igbedide.",
+   "backSentences": [
+    "«جاء رجل» to the Prophet, peace and blessings of Allah be upon him, and said:",
+    "«يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي»?",
+    "He said: Then you are not obliged to surrender to him and give him your wealth; he said:",
+    "«أرأيت إن قاتلني»?",
+    "He said: It is permitted for you to fight him; he said:",
+    "«أرأيت إن قتلني»?",
+    "He said: «فأنت شهيد»; he said:",
+    "«أرأيت إن قتلته»?",
+    "He said: He deserves to be punished in the Fire on the Day of Resurrection."
+   ],
+   "backTranslation": "«جاء رجل» to the Prophet, peace and blessings of Allah be upon him, and said: «يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي»? He said: Then you are not obliged to surrender to him and give him your wealth; he said: «أرأيت إن قاتلني»? He said: It is permitted for you to fight him; he said: «أرأيت إن قتلني»? He said: «فأنت شهيد»; he said: «أرأيت إن قتلته»? He said: He deserves to be punished in the Fire on the Day of Resurrection.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.nar",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "جاء رجل",
+    "يا رسول الله، أرأيت إن جاء رجل يريد أخذ مالي",
+    "أرأيت إن قاتلني",
+    "أرأيت إن قتلني",
+    "فأنت شهيد",
+    "أرأيت إن قتلته"
+   ],
+   "keptMore": [
+    {
+     "ar": "جاء رجل",
+     "why": "sentence"
+    },
+    {
+     "ar": "أرأيت إن قاتلني",
+     "why": "speech"
+    },
+    {
+     "ar": "أرأيت إن قتلني",
+     "why": "speech"
+    },
+    {
+     "ar": "فأنت شهيد",
+     "why": "speech"
+    },
+    {
+     "ar": "أرأيت إن قتلته",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3557:benefits",
+   "hadith": "3557",
+   "field": "benefits",
+   "ar": [
+    "قال النووي: المدافعة عن الحريم فواجبة بلا خلاف، وفي المدافعة عن النفس بالقتل خلاف في مذهبنا ومذهب غيرنا، والمدافعة عن المال جائزة غير واجبة.",
+    "الحديث دليل على أن العلم قبل العمل، حيث سأل هذا الصحابي رسول الله صلى الله عليه وسلم عما يجب عليه قبل عمله.",
+    "ينبغي التدرج في دفع الصائل بالوعظ أو الاستغاثة قبل الشروع في قتاله، فإن شرع في قتاله فليكن همه دفعه لا قتله.",
+    "دَمُ المسلم وماله وعرضه حرام.",
+    "قال النووي: اعلم أن الشهيد ثلاثة أقسام؛ أحدها المقتول في حرب الكفار بسبب من أسباب القتال، فهذا له حكم الشهداء في ثواب الآخرة وفي أحكام الدنيا، وهو أنه لا يغسل ولا يصلى عليه، والثاني شهيد في الثواب دون أحكام الدنيا وهو المبطون، والمطعون، وصاحب الهدم، ومن قتل دون ماله، وغيرهم ممن جاءت الأحاديث الصحيحة بتسميته شهيدًا، فهذا يغسل ويصلى عليه وله في الآخرة ثواب الشهداء، ولا يلزم أن يكون مثل ثواب الأول، والثالث من غل في الغنيمة وشبهه من وردت الآثار بنفي تسميته شهيدًا إذا قتل في حرب الكفار، فهذا له حكم الشهداء في الدنيا فلا يغسل، ولا يصلى عليه، وليس له ثوابهم الكامل في الآخرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3557",
+   "sentences": [
+    "An-Nawawi sọ pe: gbigbeja awọn obinrin ẹni jẹ dandan laisi iyapa-ẹnu; nipa gbigbeja ẹmi ẹni nipa pipa, iyapa-ẹnu wa ninu mathhab wa ati mathhab awọn miran; gbigbeja owo si lẹtọọ, ko jẹ dandan.",
+    "Hadith naa jẹ ẹri pe imọ ṣaaju iṣẹ, nigba ti Saabe yii bi Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a leere nipa ohun ti o jẹ dandan fun un ṣaaju iṣẹ rẹ.",
+    "O yẹ ki eniyan maa lọ diẹdiẹ ninu titi ẹni ti o kọlu ni kuro, pẹlu iwaasu tabi kikigbe fun iranlọwọ ṣaaju bibẹrẹ ija pẹlu rẹ; ti o ba si bẹrẹ ija pẹlu rẹ, ki erongba rẹ jẹ titi i kuro, kii ṣe pipa a.",
+    "Ẹjẹ Musulumi, owo rẹ ati ọla rẹ jẹ eewọ.",
+    "An-Nawawi sọ pe: mọ pe ajẹriku pin si ọna mẹta;",
+    "ekinni ni ẹni ti a pa ninu ogun pẹlu awọn alaigbagbọ nitori ọkan ninu awọn idi ija; oun ni idajọ awọn ajẹriku ninu ẹsan ọrun ati ninu awọn idajọ ayé, iyẹn ni pe a ki i wẹ ẹ, a ki i si i kirun si i lara; ekeji ni ajẹriku ninu ẹsan laisi awọn idajọ ayé, oun ni ẹni ti aisan inu pa, ẹni ti ajakalẹ-arun pa, ẹni ti ile wo pa, ẹni ti a pa nibi ti o ti n gbeja owo rẹ, ati awọn miran ti awọn hadith ti o ni alaafia pe ni ajẹriku; a maa n wẹ ẹ, a si maa n kirun si i lara, o si ni ẹsan awọn ajẹriku ni ọrun, ko si di dandan ki o dabi ẹsan ekinni; ẹkẹta ni ẹni ti o ji ninu ẹru ogun ati awọn ti o jọ ọ, ti awọn ẹgbawa ti wa pe a ko gbọdọ pe e ni ajẹriku ti a ba pa a ninu ogun pẹlu awọn alaigbagbọ; oun ni idajọ awọn ajẹriku ni ayé, nitori naa a ki i wẹ ẹ, a ki i si i kirun si i lara, ko si ni ẹsan wọn ti o pe ni ọrun."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "An-Nawawi sọ pe: gbigbeja awọn obinrin ẹni jẹ dandan laisi iyapa-ẹnu; nipa gbigbeja ẹmi ẹni nipa pipa, iyapa-ẹnu wa ninu mathhab wa ati mathhab awọn miran; gbigbeja owo si lẹtọọ, ko jẹ dandan.",
+    "Hadith naa jẹ ẹri pe imọ ṣaaju iṣẹ, nigba ti Saabe yii bi Ojiṣẹ Ọlọhun ki ikẹ ati ọla Ọlọhun maa ba a leere nipa ohun ti o jẹ dandan fun un ṣaaju iṣẹ rẹ.",
+    "O yẹ ki eniyan maa lọ diẹdiẹ ninu titi ẹni ti o kọlu ni kuro, pẹlu iwaasu tabi kikigbe fun iranlọwọ ṣaaju bibẹrẹ ija pẹlu rẹ; ti o ba si bẹrẹ ija pẹlu rẹ, ki erongba rẹ jẹ titi i kuro, kii ṣe pipa a.",
+    "Ẹjẹ Musulumi, owo rẹ ati ọla rẹ jẹ eewọ.",
+    "An-Nawawi sọ pe: mọ pe ajẹriku pin si ọna mẹta; ekinni ni ẹni ti a pa ninu ogun pẹlu awọn alaigbagbọ nitori ọkan ninu awọn idi ija; oun ni idajọ awọn ajẹriku ninu ẹsan ọrun ati ninu awọn idajọ ayé, iyẹn ni pe a ki i wẹ ẹ, a ki i si i kirun si i lara; ekeji ni ajẹriku ninu ẹsan laisi awọn idajọ ayé, oun ni ẹni ti aisan inu pa, ẹni ti ajakalẹ-arun pa, ẹni ti ile wo pa, ẹni ti a pa nibi ti o ti n gbeja owo rẹ, ati awọn miran ti awọn hadith ti o ni alaafia pe ni ajẹriku; a maa n wẹ ẹ, a si maa n kirun si i lara, o si ni ẹsan awọn ajẹriku ni ọrun, ko si di dandan ki o dabi ẹsan ekinni; ẹkẹta ni ẹni ti o ji ninu ẹru ogun ati awọn ti o jọ ọ, ti awọn ẹgbawa ti wa pe a ko gbọdọ pe e ni ajẹriku ti a ba pa a ninu ogun pẹlu awọn alaigbagbọ; oun ni idajọ awọn ajẹriku ni ayé, nitori naa a ki i wẹ ẹ, a ki i si i kirun si i lara, ko si ni ẹsan wọn ti o pe ni ọrun."
+   ],
+   "backSentences": [
+    "Al-Nawawi said: defending one's womenfolk is obligatory without disagreement; on defending oneself by killing there is disagreement in our school and in others'; and defending wealth is permitted, not obligatory.",
+    "The hadith is a proof that knowledge comes before action, since this Companion asked the Messenger of Allah, peace and blessings of Allah be upon him, about what was obligatory on him before acting.",
+    "One should proceed gradually in repelling an attacker, by admonition or calling for help before starting to fight him; and if he starts to fight him, let his aim be to repel him, not to kill him.",
+    "The blood of the Muslim, his wealth and his honour are inviolable.",
+    "Al-Nawawi said: know that the martyr is of three kinds;",
+    "the first is the one killed in war against the disbelievers by one of the causes of fighting; he has the ruling of the martyrs in the reward of the Hereafter and in the rulings of this world, which is that he is not washed and not prayed over; the second is a martyr in reward but not in the rulings of this world: the one who dies of a stomach illness, of plague, under a collapsed building, the one killed defending his wealth, and others whom the sound hadiths named martyrs; he is washed and prayed over and has in the Hereafter the reward of the martyrs, and it need not be like the reward of the first; the third is one who stole from the spoils and the like, of whom reports deny calling him a martyr if he is killed in war against the disbelievers; he has the ruling of the martyrs in this world, so he is not washed and not prayed over, and he does not have their full reward in the Hereafter."
+   ],
+   "backTranslation": "Al-Nawawi said: defending one's womenfolk is obligatory without disagreement; on defending oneself by killing there is disagreement in our school and in others'; and defending wealth is permitted, not obligatory. The hadith is a proof that knowledge comes before action, since this Companion asked the Messenger of Allah, peace and blessings of Allah be upon him, about what was obligatory on him before acting. One should proceed gradually in repelling an attacker, by admonition or calling for help before starting to fight him; and if he starts to fight him, let his aim be to repel him, not to kill him. The blood of the Muslim, his wealth and his honour are inviolable. Al-Nawawi said: know that the martyr is of three kinds; the first is the one killed in war against the disbelievers by one of the causes of fighting; he has the ruling of the martyrs in the reward of the Hereafter and in the rulings of this world, which is that he is not washed and not prayed over; the second is a martyr in reward but not in the rulings of this world: the one who dies of a stomach illness, of plague, under a collapsed building, the one killed defending his wealth, and others whom the sound hadiths named martyrs; he is washed and prayed over and has in the Hereafter the reward of the martyrs, and it need not be like the reward of the first; the third is one who stole from the spoils and the like, of whom reports deny calling him a martyr if he is killed in war against the disbelievers; he has the ruling of the martyrs in this world, so he is not washed and not prayed over, and he does not have their full reward in the Hereafter.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.akhirah",
+    "s.dunya",
+    "s.muslim",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3558:sharh",
+   "hadith": "3558",
+   "field": "sharh",
+   "ar": "رغَّب النبي صلى الله عليه وسلم أمته ببذل المعروف وذكر العدد وأنه أربعون خصلة، وأبهم النوع غير خصلة واحدة هي أعلاها، وهي: أن يكون عند الإنسان غنم فيمنح أنثاها لفقير لينتفع بحليبها، فإذا قضى حاجته منها أرجعها إلى صاحبها.\nليفهم أن هذه الأعمال يسيرة وكثيرة، ليتنافس الناس في عمل الخير.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3558",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a gba ijọ rẹ niyanju lati maa ṣe daadaa, o si darukọ iye naa, pe iwa ogoji ni, o si fi iru wọn pamọ ayafi iwa kan, eyi ti o ga julọ ninu wọn, oun naa ni: ki eniyan ni awọn ewurẹ, ki o si fi abo kan ninu wọn ya talaka kan ki o le jẹ anfaani wara rẹ, nigba ti o ba si ti lo o tan, ki o da a pada fun olowo rẹ.",
+    "Ki a le mọ pe awọn iṣẹ wọnyi rọrun wọn si pọ, ki awọn eniyan le maa dije ninu ṣiṣe daadaa."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a gba ijọ rẹ niyanju lati maa ṣe daadaa, o si darukọ iye naa, pe iwa ogoji ni, o si fi iru wọn pamọ ayafi iwa kan, eyi ti o ga julọ ninu wọn, oun naa ni: ki eniyan ni awọn ewurẹ, ki o si fi abo kan ninu wọn ya talaka kan ki o le jẹ anfaani wara rẹ, nigba ti o ba si ti lo o tan, ki o da a pada fun olowo rẹ.\n\nKi a le mọ pe awọn iṣẹ wọnyi rọrun wọn si pọ, ki awọn eniyan le maa dije ninu ṣiṣe daadaa.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, encouraged his ummah to offer kindness, and mentioned the number, that it is forty traits, and left their kinds unstated except one trait, the highest of them, namely: that a person has sheep and lends a female of them to a poor man so that he benefits from its milk, and when he has had his need of it he returns it to its owner.",
+    "So that it is understood that these deeds are easy and many, so that people compete in doing good."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, encouraged his ummah to offer kindness, and mentioned the number, that it is forty traits, and left their kinds unstated except one trait, the highest of them, namely: that a person has sheep and lends a female of them to a poor man so that he benefits from its milk, and when he has had his need of it he returns it to its owner. So that it is understood that these deeds are easy and many, so that people compete in doing good.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -13333,6 +13619,10 @@
   {
    "id": "3507:benefits",
    "reason": "Benefit 15 quotes, in quotation marks after «لقوله صلى الله عليه وسلم», «إذا أكل أحدكم فليذكر اسم الله، فإن نسي أن يذكر الله في أوله فليقل: بسم الله أوله وآخره», which stands word for word in no HadeethEnc Arabic text in our data (the checker finds only near 65997, another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3558:benefits",
+   "reason": "Benefit 4 (sentence 5) quotes «بيت لا تمر فيه جياع أهله» in quotation marks after «حديث», a hadith with no number in our data (the checker finds it in no HadeethEnc Arabic text and names no near id; ha left the same row out in hadith-opus3): decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
