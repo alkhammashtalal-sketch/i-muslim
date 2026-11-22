@@ -6289,6 +6289,597 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3231:sharh",
+   "hadith": "3231",
+   "field": "sharh",
+   "ar": "يحذر الرسول صلى الله عليه وسلم في هذا الحديث وينهى عن الدعاء على النفس والأولاد والأموال؛ لأن الدعاء شأنه عظيم، قد يمضيه الله على العباد، لو وافق ساعة إجابة فيكون ضرره على صاحبه وما يتعلق به من أولاده وماله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3231",
+   "sentences": [
+    "رسول الله صلی الله علیه وسلم په دې حدیث کې پر ځان، اولاد او مال د بدې دعا کولو څخه خبرداری ورکوي او منع کوي یې؛",
+    "ځکه چې د دعا شان لوی دی، کېدای شي الله یې پر بندګانو پلي کړي، که د قبولیت له ساعت سره برابره شي، نو زیان یې پر خپل خاوند او د هغه پر اولاد او مال چې ورپورې تړلي دي وي."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "رسول الله صلی الله علیه وسلم په دې حدیث کې پر ځان، اولاد او مال د بدې دعا کولو څخه خبرداری ورکوي او منع کوي یې؛ ځکه چې د دعا شان لوی دی، کېدای شي الله یې پر بندګانو پلي کړي، که د قبولیت له ساعت سره برابره شي، نو زیان یې پر خپل خاوند او د هغه پر اولاد او مال چې ورپورې تړلي دي وي.",
+   "backSentences": [
+    "The Messenger, peace and blessings of Allah be upon him, warns in this hadith and forbids supplicating against oneself, one's children and one's wealth;",
+    "for supplication is a great matter; Allah may carry it out on the servants if it coincides with an hour of answering, and then its harm falls on its owner and on what belongs to him of his children and wealth."
+   ],
+   "backTranslation": "The Messenger, peace and blessings of Allah be upon him, warns in this hadith and forbids supplicating against oneself, one's children and one's wealth; for supplication is a great matter; Allah may carry it out on the servants if it coincides with an hour of answering, and then its harm falls on its owner and on what belongs to him of his children and wealth.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3231:benefits",
+   "hadith": "3231",
+   "field": "benefits",
+   "ar": [
+    "النهي عن الدعاء على النفس أو الأولاد أو المال بشيء من الضرر لئلا يصادف هذا الدعاء القبول.",
+    "أن للأزمنة خواصاً يتقبل الله فيها الدعاء، فيتحرى المؤمن الساعات المباركة بالدعاء.",
+    "يكون دعاء المسلم دعاء خير ورحمة وعافية، لا دعاء عذاب وهلاك.",
+    "ينبغي على العبد أن يحرص على كلامه وعباراته، ويزنها قبل أن يخرجها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3231",
+   "sentences": [
+    "پر ځان یا اولاد یا مال د کوم زیان د دعا کولو منع، تر څو دا دعا له قبولیت سره برابره نه شي.",
+    "دا چې وختونه ځانګړتیاوې لري چې الله په کې دعا قبلوي، نو مؤمن د دعا لپاره مبارک ساعتونه لټوي.",
+    "د مسلمان دعا باید د خیر، رحمت او روغتیا دعا وي، نه د عذاب او هلاکت دعا.",
+    "پر بنده لازم دي چې خپلو خبرو او عبارتونو ته پام وکړي، او مخکې له دې چې یې وباسي وې تلي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "پر ځان یا اولاد یا مال د کوم زیان د دعا کولو منع، تر څو دا دعا له قبولیت سره برابره نه شي.",
+    "دا چې وختونه ځانګړتیاوې لري چې الله په کې دعا قبلوي، نو مؤمن د دعا لپاره مبارک ساعتونه لټوي.",
+    "د مسلمان دعا باید د خیر، رحمت او روغتیا دعا وي، نه د عذاب او هلاکت دعا.",
+    "پر بنده لازم دي چې خپلو خبرو او عبارتونو ته پام وکړي، او مخکې له دې چې یې وباسي وې تلي."
+   ],
+   "backSentences": [
+    "The prohibition of supplicating against oneself, one's children or one's wealth with some harm, lest this supplication meet with acceptance.",
+    "That times have properties in which Allah accepts supplication, so the believer seeks out the blessed hours for supplication.",
+    "The supplication of the Muslim is a supplication of good, mercy and wellbeing, not a supplication of punishment and destruction.",
+    "The servant should take care over his words and expressions and weigh them before he lets them out."
+   ],
+   "backTranslation": "The prohibition of supplicating against oneself, one's children or one's wealth with some harm, lest this supplication meet with acceptance. That times have properties in which Allah accepts supplication, so the believer seeks out the blessed hours for supplication. The supplication of the Muslim is a supplication of good, mercy and wellbeing, not a supplication of punishment and destruction. The servant should take care over his words and expressions and weigh them before he lets them out.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.mumin",
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3232:benefits",
+   "hadith": "3232",
+   "field": "benefits",
+   "ar": [
+    "الحث على الدعاء؛ فإنه لب العبادة.",
+    "من موانع إجابة الدعاء الاستعجال والضجر وترك الدعاء، وكذلك الدعاء بإثم وقطيعة رحم.",
+    "تكفل الله بإجابة دعاء المسلم.",
+    "الاستعجال يؤدي إلى الفتور والانقطاع عن عبادة الدعاء.",
+    "الأمر كله بيد الله، وقد جعل لكل شيء قدراً."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3232",
+   "sentences": [
+    "پر دعا هڅونه؛",
+    "ځکه چې دا د عبادت مغز دی.",
+    "د دعا د قبولیت له خنډونو څخه تلوار، ستړیا او د دعا پرېښودل دي، همدارنګه په ګناه او د خپلوۍ پرې کولو دعا کول.",
+    "د مسلمان د دعا د قبلولو لپاره د الله ضمانت.",
+    "تلوار سستۍ او د دعا له عبادت څخه پرې کېدو ته لار هواروي.",
+    "ټول کار د الله په لاس کې دی، او (قد جعل لکل شیء قدرا) [65:3]."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "پر دعا هڅونه؛ ځکه چې دا د عبادت مغز دی.",
+    "د دعا د قبولیت له خنډونو څخه تلوار، ستړیا او د دعا پرېښودل دي، همدارنګه په ګناه او د خپلوۍ پرې کولو دعا کول.",
+    "د مسلمان د دعا د قبلولو لپاره د الله ضمانت.",
+    "تلوار سستۍ او د دعا له عبادت څخه پرې کېدو ته لار هواروي.",
+    "ټول کار د الله په لاس کې دی، او (قد جعل لکل شیء قدرا) [65:3]."
+   ],
+   "backSentences": [
+    "Urging to supplicate;",
+    "for it is the core of worship.",
+    "Among the obstacles to the answering of supplication are hastiness, weariness and leaving supplication, and likewise supplicating for a sin or the cutting of family ties.",
+    "Allah's guarantee to answer the supplication of the Muslim.",
+    "Hastiness leads to slackness and cutting off from the worship of supplication.",
+    "The whole matter is in the hand of Allah, and (qad jaʿala likulli shay'in qadrā) [65:3]."
+   ],
+   "backTranslation": "Urging to supplicate; for it is the core of worship. Among the obstacles to the answering of supplication are hastiness, weariness and leaving supplication, and likewise supplicating for a sin or the cutting of family ties. Allah's guarantee to answer the supplication of the Muslim. Hastiness leads to slackness and cutting off from the worship of supplication. The whole matter is in the hand of Allah, and (qad jaʿala likulli shay'in qadrā) [65:3].",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.ibadah",
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3261:benefits",
+   "hadith": "3261",
+   "field": "benefits",
+   "ar": [
+    "بشارة المؤمنين المستضعفين بالجنة، ووعيد المتكبرين والجبارين بالنار.",
+    "أن الله تعالى شاء أن يترك الناس أحراراً يختار كل واحد منهم العمل الذي يريده بعد أن يبين لهم طريق الحق من الباطل، وقد علم سبحانه أن فريقاً سيختار طريق الشر ويكون مصيره النار فيملؤها ، وأن فريقاً سيختار بإرادته طريق الخير فيكون مصيره الجنة فيملؤها .",
+    "هذا الحديث على ظاهره، فقد جعل الله في الجنة والنار تمييزاً تدركان به؛ فتحاجتا وكان لهما قولاً.",
+    "التواضع لله وخفض الجناح للمؤمنين سبب في رحمة الله ودخول الجنة.",
+    "الجنة دار رحمة الله يرحم بها من يشاء من أوليائه، والنار دار عذابه يعذب بها من يشاء من أعدائه.",
+    "جواز المناظرة، وأنها مشروعة لإظهار الحق وإزهاق الباطل.",
+    "أن الفقراء والضعفاء هم أهل الجنة؛ لأنهم في الغالب هم الذين ينقادون للحق، وأن الجبارين المتكبرين هم أهل النار والعياذ بالله؛ لأنهم مستكبرون على الحق ."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3261",
+   "sentences": [
+    "کمزورو مؤمنانو ته د جنت زېری، او متکبرانو او ظالمانو ته د اور ګواښ.",
+    "دا چې الله تعالی وغوښتل چې خلک ازاد پرېږدي، هر یو یې هغه عمل غوره کړي چې غواړي یې وروسته له دې چې ورته یې د حق او باطل لار روښانه کړي، او هغه سبحانه پوهېده چې یوه ډله به د شر لار غوره کړي او برخلیک به یې اور وي او ډکوي به یې، او یوه ډله به په خپله اراده د خیر لار غوره کړي او برخلیک به یې جنت وي او ډکوي به یې.",
+    "دا حدیث په خپل ظاهر دی: الله په جنت او اور کې داسې تمییز ایښی چې پرې پوهېږي؛",
+    "نو سره یې شخړه وکړه او خبرې یې درلودې.",
+    "الله ته تواضع او مؤمنانو ته د وزر ټیټول د الله د رحمت او جنت ته د ننوتلو سبب دی.",
+    "جنت د الله د رحمت کور دی، «يرحم بها من يشاء» له خپلو دوستانو، او اور د هغه د عذاب کور دی، «يعذب بها من يشاء» له خپلو دښمنانو.",
+    "د مناظرې جواز، او دا چې د حق د ښکاره کولو او د باطل د له منځه وړلو لپاره مشروع ده.",
+    "دا چې فقیران او کمزوري د جنت اهل دي؛",
+    "ځکه چې اکثره همدوی دي چې حق ته غاړه ږدي، او دا چې متکبر ظالمان د اور اهل دي، په الله پناه؛",
+    "ځکه چې دوی پر حق تکبر کوي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "کمزورو مؤمنانو ته د جنت زېری، او متکبرانو او ظالمانو ته د اور ګواښ.",
+    "دا چې الله تعالی وغوښتل چې خلک ازاد پرېږدي، هر یو یې هغه عمل غوره کړي چې غواړي یې وروسته له دې چې ورته یې د حق او باطل لار روښانه کړي، او هغه سبحانه پوهېده چې یوه ډله به د شر لار غوره کړي او برخلیک به یې اور وي او ډکوي به یې، او یوه ډله به په خپله اراده د خیر لار غوره کړي او برخلیک به یې جنت وي او ډکوي به یې.",
+    "دا حدیث په خپل ظاهر دی: الله په جنت او اور کې داسې تمییز ایښی چې پرې پوهېږي؛ نو سره یې شخړه وکړه او خبرې یې درلودې.",
+    "الله ته تواضع او مؤمنانو ته د وزر ټیټول د الله د رحمت او جنت ته د ننوتلو سبب دی.",
+    "جنت د الله د رحمت کور دی، «يرحم بها من يشاء» له خپلو دوستانو، او اور د هغه د عذاب کور دی، «يعذب بها من يشاء» له خپلو دښمنانو.",
+    "د مناظرې جواز، او دا چې د حق د ښکاره کولو او د باطل د له منځه وړلو لپاره مشروع ده.",
+    "دا چې فقیران او کمزوري د جنت اهل دي؛ ځکه چې اکثره همدوی دي چې حق ته غاړه ږدي، او دا چې متکبر ظالمان د اور اهل دي، په الله پناه؛ ځکه چې دوی پر حق تکبر کوي."
+   ],
+   "backSentences": [
+    "Glad tidings of Paradise to the weak believers, and the threat of the Fire to the arrogant and the tyrants.",
+    "Allah the Exalted willed to leave people free, each of them choosing the deed he wants after He has made clear to them the way of truth from falsehood; and He, Glorified is He, knew that a group would choose the way of evil and its end would be the Fire and fill it, and that a group would choose by its will the way of good and its end would be Paradise and fill it.",
+    "This hadith is on its apparent meaning: Allah placed in Paradise and the Fire a discernment by which they perceive;",
+    "so they disputed and had speech.",
+    "Humility to Allah and lowering the wing to the believers is a cause of Allah's mercy and of entering Paradise.",
+    "Paradise is the abode of Allah's mercy, «يرحم بها من يشاء» of His allies, and the Fire is the abode of His punishment, «يعذب بها من يشاء» of His enemies.",
+    "The permissibility of debate, and that it is legislated to make the truth appear and to defeat falsehood.",
+    "The poor and the weak are the people of Paradise;",
+    "because they are mostly the ones who submit to the truth, and that the arrogant tyrants are the people of the Fire, refuge is with Allah;",
+    "because they are arrogant against the truth."
+   ],
+   "backTranslation": "Glad tidings of Paradise to the weak believers, and the threat of the Fire to the arrogant and the tyrants. Allah the Exalted willed to leave people free, each of them choosing the deed he wants after He has made clear to them the way of truth from falsehood; and He, Glorified is He, knew that a group would choose the way of evil and its end would be the Fire and fill it, and that a group would choose by its will the way of good and its end would be Paradise and fill it. This hadith is on its apparent meaning: Allah placed in Paradise and the Fire a discernment by which they perceive; so they disputed and had speech. Humility to Allah and lowering the wing to the believers is a cause of Allah's mercy and of entering Paradise. Paradise is the abode of Allah's mercy, «يرحم بها من يشاء» of His allies, and the Fire is the abode of His punishment, «يعذب بها من يشاء» of His enemies. The permissibility of debate, and that it is legislated to make the truth appear and to defeat falsehood. The poor and the weak are the people of Paradise; because they are mostly the ones who submit to the truth, and that the arrogant tyrants are the people of the Fire, refuge is with Allah; because they are arrogant against the truth.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.mumin",
+    "s.nar",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يرحم بها من يشاء",
+    "يعذب بها من يشاء"
+   ],
+   "keptMore": [
+    {
+     "ar": "يرحم بها من يشاء",
+     "why": "sentence"
+    },
+    {
+     "ar": "يعذب بها من يشاء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3276:sharh",
+   "hadith": "3276",
+   "field": "sharh",
+   "ar": "الإيمان ليس خصلة واحدة، أو شعبة واحدة، ولكنه شعب كثيرة، بضع وسبعون، أو بضع وستون شعبة، ولكن أفضها كلمة واحدة: وهي لا إله إلا الله، وأيسرها إزالة كل ما يؤذي المارين، من حجر، أو شوك، أو غير ذلك من الطريق، والحياء شعبة من الإيمان، فالأعمال من الإيمان عند أهل السنة والجماعة، وهو الحق الذي دلت عليه الأدلة الشرعية وهذه منها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3276",
+   "sentences": [
+    "ایمان یوه خصلت یا یوه څانګه نه ده، بلکې ډېرې څانګې دي، «بضع وسبعون، أو بضع وستون شعبة»، خو غوره یې یوه کلمه ده: هغه «لا إله إلا الله» ده، او اسانه یې له لارې د هر هغه څه لرې کول دي چې تېرېدونکو ته ضرر رسوي، لکه ډبره، یا ازغی، یا بل څه، «والحياء شعبة من الإيمان»، نو د اهل سنت والجماعت په نزد عملونه د ایمان برخه دي، او دا هغه حق دی چې شرعي دلیلونو پرې دلالت کړی، او دا یو له هغو څخه دی."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ایمان یوه خصلت یا یوه څانګه نه ده، بلکې ډېرې څانګې دي، «بضع وسبعون، أو بضع وستون شعبة»، خو غوره یې یوه کلمه ده: هغه «لا إله إلا الله» ده، او اسانه یې له لارې د هر هغه څه لرې کول دي چې تېرېدونکو ته ضرر رسوي، لکه ډبره، یا ازغی، یا بل څه، «والحياء شعبة من الإيمان»، نو د اهل سنت والجماعت په نزد عملونه د ایمان برخه دي، او دا هغه حق دی چې شرعي دلیلونو پرې دلالت کړی، او دا یو له هغو څخه دی.",
+   "backSentences": [
+    "Faith is not a single trait, or a single branch, but many branches, «بضع وسبعون، أو بضع وستون شعبة», but the best of them is one word: it is «لا إله إلا الله», and the easiest of them is removing everything that harms passers-by, such as a stone, or thorns, or other than that, from the road, «والحياء شعبة من الإيمان», so deeds are part of faith with Ahl al-Sunnah wal-Jama'ah, and it is the truth that the legal proofs have shown, and this is one of them."
+   ],
+   "backTranslation": "Faith is not a single trait, or a single branch, but many branches, «بضع وسبعون، أو بضع وستون شعبة», but the best of them is one word: it is «لا إله إلا الله», and the easiest of them is removing everything that harms passers-by, such as a stone, or thorns, or other than that, from the road, «والحياء شعبة من الإيمان», so deeds are part of faith with Ahl al-Sunnah wal-Jama'ah, and it is the truth that the legal proofs have shown, and this is one of them.",
+   "glossaryTerms": [
+    "s.iman",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "بضع وسبعون، أو بضع وستون شعبة",
+    "لا إله إلا الله",
+    "والحياء شعبة من الإيمان"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا إله إلا الله",
+     "why": "sentence"
+    },
+    {
+     "ar": "والحياء شعبة من الإيمان",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3276:benefits",
+   "hadith": "3276",
+   "field": "benefits",
+   "ar": [
+    "الإيمان مراتب بعضها فوق بعض في الأهمية.",
+    "الإيمان عند أهل السنة قول وعمل.",
+    "الإيمان دافع للعمل الصالح.",
+    "الإيمان يتجزأ ولذلك فهو يزيد وينقص.",
+    "الإيمان أمر مكتسب.",
+    "فضيلة الحياء والحث على التخلق به."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3276",
+   "sentences": [
+    "ایمان درجې لري، ځینې یې په اهمیت کې له ځینو پورته دي.",
+    "د اهل سنت په نزد ایمان قول او عمل دی.",
+    "ایمان د نېک عمل هڅوونکی دی.",
+    "ایمان ویشل کېږي، نو له همدې امله زیاتېږي او کمېږي.",
+    "ایمان کسبي شی دی.",
+    "د حیا فضیلت او د هغې د خوی ګرځولو هڅونه."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "ایمان درجې لري، ځینې یې په اهمیت کې له ځینو پورته دي.",
+    "د اهل سنت په نزد ایمان قول او عمل دی.",
+    "ایمان د نېک عمل هڅوونکی دی.",
+    "ایمان ویشل کېږي، نو له همدې امله زیاتېږي او کمېږي.",
+    "ایمان کسبي شی دی.",
+    "د حیا فضیلت او د هغې د خوی ګرځولو هڅونه."
+   ],
+   "backSentences": [
+    "Faith is in ranks, some above others in importance.",
+    "Faith with Ahl al-Sunnah is word and deed.",
+    "Faith is a motive to righteous deeds.",
+    "Faith is divisible, and so it increases and decreases.",
+    "Faith is something a person acquires.",
+    "The merit of modesty and the encouragement to take it as one's character."
+   ],
+   "backTranslation": "Faith is in ranks, some above others in importance. Faith with Ahl al-Sunnah is word and deed. Faith is a motive to righteous deeds. Faith is divisible, and so it increases and decreases. Faith is something a person acquires. The merit of modesty and the encouragement to take it as one's character.",
+   "glossaryTerms": [
+    "s.iman",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3290:sharh",
+   "hadith": "3290",
+   "field": "sharh",
+   "ar": "ذكر أسامة بن زيد رضي الله عنهما أن إحدى بنات رسول الله صلى الله عليه وسلم أرسلت إليه رسولاً، تقول له إن ابنها قد احتضر، أي: حضره الموت. وأنها تطلب من النبي صلى الله عليه وسلم أن يحضر، فبلَّغ الرسول رسول الله صلى الله عليه وسلم فقال له النبي صلى الله عليه وسلم \"مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى\".\nأمر النبي -عليه الصلاة والسلام- الرجل الذي أرسلته ابنته أن يأمر ابنته -أم هذا الصبي- بهذه الكلمات:\nقال: \"فلتصبر\" يعني على هذه المصيبة \"ولتحتسب\": أي: تحتسب الأجر على الله بصبرها؛ لأن من الناس من يصبر ولا يحتسب، لكن إذا صبر واحتسب الأجر على الله، يعني: أراد بصبره أن يثيبه الله ويأجره، فهذا هو الاحتساب.\nقوله: \"فإن لله ما أخذ وله ما أعطى\": هذه الجملة عظيمة؛ إذا كان الشيء كله لله، إن أخذ منك شيئاً فهو ملكه، وإن أعطاك شيئاً فهو ملكه، فكيف تسخط إذا أخذ منك ما يملكه هو؟\nولهذا يسن للإنسان إذا أصيب بمصيبة أن يقول \"إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ\" يعني: نحن ملك لله يفعل بنا ما يشاء، وكذلك ما نحبه إذا أخذه من بين أيدينا فهو له سبحانه له ما أخذ وله ما أعطى، حتى الذي يعطيك أنت لا تملكه، هو لله، ولهذا لا يمكن أن تتصرف فيما أعطاك الله إلا على الوجه الذي أذن لك فيه؛ وهذا دليل على أن ملكنا لما يعطينا الله ملك قاصر، ما نتصرف فيه تصرفا مطلقاً.\nولهذا قال: \"لله ما أخذ وله ما أعطى\" فإذا كان لله ما أخذ، فكيف نجزع؟ كيف نتسخط أن يأخذ المالك ما ملك سبحانه وتعالى؟ هذا خلاف المعقول وخلاف المنقول!\nقال: \"وكل شيء عنده بأجل مسمى\" كل شيء عنده بمقدار.\n\"بأجل مسمى\" أي: معين، فإذا أيقنت بهذا؛ إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى؛ اقتنعت. وهذه الجملة الأخيرة تعني أن الإنسان لا يمكن أن يغير المكتوب المؤجل لا بتقديم ولا بتأخير، كما قال الله تعالى: (لِكُلِّ أُمَّةٍ أَجَلٌ إِذَا جَاءَ أَجَلُهُمْ فَلا يَسْتَأْخِرُونَ سَاعَةً وَلا يَسْتَقْدِمُون) ، فإذا كان الشيء مقدراً لا يتقدم ولا يتأخر، فلا فائدة من الجزع والتسخط؛ لأنه وإن جزعت أو تسخطت لن تغير شيئاً من المقدور.\nثم إن الرسول أبلغ بنت النبي صلى الله عليه وسلم ما أمره أن يبلغه إياها، ولكنها أرسلت إليه تطلب أن يحضر، فقام -عليه الصلاة والسلام- هو وجماعة من أصحابه، فوصل إليها، فرفع إليه الصبي ونفسه تصعد وتنزل، فبكى الرسول -عليه الصلاة والسلام- ودمعت عيناه. فظن سعد بن عباده أن الرسول صلى الله عليه وسلم بكى جزعاً، فقال النبي -عليه الصلاة والسلام-: \"هذه رحمة\" أي بكيت رحمة بالصبي لا جزعاً بالمقدور.\nثم قال -عليه الصلاة والسلام-: \"إنما يرحم الله من عباده الرحماء\" ففي هذا دليل على جواز البكاء رحمة بالمصاب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3290",
+   "sentences": [
+    "اسامه بن زید یادونه وکړه، رضي الله عنهما، چې د رسول الله صلی الله علیه وسلم یوې لور ورته یو استازی ولېږه، ورته یې ویل «إن ابنها قد احتضر»، یعنې: مرګ ورته حاضر شوی.",
+    "او هغې له نبي صلی الله علیه وسلم غوښتل چې حاضر شي، نو استازي رسول الله صلی الله علیه وسلم ته ورساوه، او نبي صلی الله علیه وسلم ورته وویل: «مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى».",
+    "نبي -صلی الله علیه وسلم- هغه سړي ته چې لور یې استولی و امر وکړ چې خپلې لور -د دې ماشوم مور- ته په دې کلماتو امر وکړي:",
+    "وې ویل: «فلتصبر» یعنې پر دې مصیبت «ولتحتسب»: یعنې د خپل صبر په بدل کې له الله څخه ثواب وغواړي؛",
+    "ځکه چې ځینې خلک صبر کوي خو د ثواب هیله نه کوي، خو که صبر وکړي او له الله څخه د ثواب هیله وکړي، یعنې: په خپل صبر سره یې اراده وي چې الله یې بدله ورکړي او ثواب ورکړي، نو همدا احتساب دی.",
+    "د هغه وینا: «فإن لله ما أخذ وله ما أعطى»: دا یوه لویه جمله ده؛",
+    "که هر څه د الله وي، که له تا څخه یو څه واخلي نو د هغه ملکیت دی، او که یو څه درکړي نو د هغه ملکیت دی، نو څنګه به په غوسه شې چې هغه څه له تا واخلي چې خپله یې مالک دی؟",
+    "له همدې امله انسان ته سنت دي چې کله مصیبت ورته ورسېږي ووايي (Innā lillāhi wa innā ilaihi rāji'ūn) [2:156] یعنې: موږ د الله ملکیت یو، له موږ سره چې څه وغواړي کوي یې، او همدارنګه هغه څه چې موږ یې خوښوو کله یې چې زموږ له لاسه واخلي نو د هغه دي، «سبحانه له ما أخذ وله ما أعطى»، حتی هغه څه چې تا ته یې درکوي ته یې مالک نه یې، د الله دي، له همدې امله ته نه شې کولای په هغه څه کې چې الله درکړي تصرف وکړې پرته له هغې لارې چې درته یې اجازه درکړې؛",
+    "او دا دلیل دی چې زموږ ملکیت په هغه څه چې الله یې موږ ته راکوي محدود ملکیت دی، په هغه کې مطلق تصرف نه کوو.",
+    "له همدې امله یې وویل: «لله ما أخذ وله ما أعطى»، نو که «كان لله ما أخذ»، څنګه به بې صبري وکړو؟",
+    "څنګه به په غوسه شو چې مالک سبحانه هغه څه واخلي چې د هغه ملکیت دی؟",
+    "دا د عقل او د نقل خلاف دی.",
+    "وې ویل: «وكل شيء عنده بأجل مسمى»، «كل شيء عنده بمقدار».",
+    "«بأجل مسمى» یعنې: ټاکلی، نو که په دې باور وکړې؛",
+    "«إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى»؛",
+    "قانع به شې.",
+    "دا وروستۍ جمله دا معنی لري چې انسان نه شي کولای لیکل شوی او ټاکلی شی بدل کړي، نه په مخکې کولو او نه په وروسته کولو، لکه څنګه چې الله تعالی فرمایلي: (Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn) [10:49]، نو که شی ټاکل شوی وي، نه مخکې کېږي او نه وروسته، نو د بې صبرۍ او غوسې هېڅ ګټه نشته؛",
+    "ځکه چې که بې صبري وکړې یا په غوسه شې، له ټاکل شوي څخه هېڅ نه بدلوې.",
+    "بیا استازي د نبي صلی الله علیه وسلم لور ته هغه څه ورسول چې ورته یې امر کړی و، خو هغې ورپسې ولېږل او غوښتل یې چې حاضر شي، نو هغه -صلی الله علیه وسلم- له خپلو ملګرو یوې ډلې سره پاڅېد، هغې ته ورسېد، ماشوم ورته پورته کړل شو او ساه یې پورته او ښکته کېده، نو رسول -صلی الله علیه وسلم- وژړل او سترګو یې اوښکې توی کړې.",
+    "سعد بن عباده ګمان وکړ چې رسول صلی الله علیه وسلم له بې صبرۍ ژړلي، نو نبي -صلی الله علیه وسلم- وویل: «هذه رحمة» یعنې ما پر ماشوم د زړه سوي له امله ژړلي، نه د تقدیر پر وړاندې د بې صبرۍ له امله.",
+    "بیا یې -صلی الله علیه وسلم- وویل: «إنما يرحم الله من عباده الرحماء»، په دې کې دلیل دی چې پر مصیبت ځپلي د زړه سوي له امله ژړل روا دي."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    9,
+    12,
+    13,
+    18,
+    20
+   ],
+   "text": "اسامه بن زید یادونه وکړه، رضي الله عنهما، چې د رسول الله صلی الله علیه وسلم یوې لور ورته یو استازی ولېږه، ورته یې ویل «إن ابنها قد احتضر»، یعنې: مرګ ورته حاضر شوی. او هغې له نبي صلی الله علیه وسلم غوښتل چې حاضر شي، نو استازي رسول الله صلی الله علیه وسلم ته ورساوه، او نبي صلی الله علیه وسلم ورته وویل: «مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى».\n\nنبي -صلی الله علیه وسلم- هغه سړي ته چې لور یې استولی و امر وکړ چې خپلې لور -د دې ماشوم مور- ته په دې کلماتو امر وکړي:\n\nوې ویل: «فلتصبر» یعنې پر دې مصیبت «ولتحتسب»: یعنې د خپل صبر په بدل کې له الله څخه ثواب وغواړي؛ ځکه چې ځینې خلک صبر کوي خو د ثواب هیله نه کوي، خو که صبر وکړي او له الله څخه د ثواب هیله وکړي، یعنې: په خپل صبر سره یې اراده وي چې الله یې بدله ورکړي او ثواب ورکړي، نو همدا احتساب دی.\n\nد هغه وینا: «فإن لله ما أخذ وله ما أعطى»: دا یوه لویه جمله ده؛ که هر څه د الله وي، که له تا څخه یو څه واخلي نو د هغه ملکیت دی، او که یو څه درکړي نو د هغه ملکیت دی، نو څنګه به په غوسه شې چې هغه څه له تا واخلي چې خپله یې مالک دی؟\n\nله همدې امله انسان ته سنت دي چې کله مصیبت ورته ورسېږي ووايي (Innā lillāhi wa innā ilaihi rāji'ūn) [2:156] یعنې: موږ د الله ملکیت یو، له موږ سره چې څه وغواړي کوي یې، او همدارنګه هغه څه چې موږ یې خوښوو کله یې چې زموږ له لاسه واخلي نو د هغه دي، «سبحانه له ما أخذ وله ما أعطى»، حتی هغه څه چې تا ته یې درکوي ته یې مالک نه یې، د الله دي، له همدې امله ته نه شې کولای په هغه څه کې چې الله درکړي تصرف وکړې پرته له هغې لارې چې درته یې اجازه درکړې؛ او دا دلیل دی چې زموږ ملکیت په هغه څه چې الله یې موږ ته راکوي محدود ملکیت دی، په هغه کې مطلق تصرف نه کوو.\n\nله همدې امله یې وویل: «لله ما أخذ وله ما أعطى»، نو که «كان لله ما أخذ»، څنګه به بې صبري وکړو؟ څنګه به په غوسه شو چې مالک سبحانه هغه څه واخلي چې د هغه ملکیت دی؟ دا د عقل او د نقل خلاف دی.\n\nوې ویل: «وكل شيء عنده بأجل مسمى»، «كل شيء عنده بمقدار».\n\n«بأجل مسمى» یعنې: ټاکلی، نو که په دې باور وکړې؛ «إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى»؛ قانع به شې. دا وروستۍ جمله دا معنی لري چې انسان نه شي کولای لیکل شوی او ټاکلی شی بدل کړي، نه په مخکې کولو او نه په وروسته کولو، لکه څنګه چې الله تعالی فرمایلي: (Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn) [10:49]، نو که شی ټاکل شوی وي، نه مخکې کېږي او نه وروسته، نو د بې صبرۍ او غوسې هېڅ ګټه نشته؛ ځکه چې که بې صبري وکړې یا په غوسه شې، له ټاکل شوي څخه هېڅ نه بدلوې.\n\nبیا استازي د نبي صلی الله علیه وسلم لور ته هغه څه ورسول چې ورته یې امر کړی و، خو هغې ورپسې ولېږل او غوښتل یې چې حاضر شي، نو هغه -صلی الله علیه وسلم- له خپلو ملګرو یوې ډلې سره پاڅېد، هغې ته ورسېد، ماشوم ورته پورته کړل شو او ساه یې پورته او ښکته کېده، نو رسول -صلی الله علیه وسلم- وژړل او سترګو یې اوښکې توی کړې. سعد بن عباده ګمان وکړ چې رسول صلی الله علیه وسلم له بې صبرۍ ژړلي، نو نبي -صلی الله علیه وسلم- وویل: «هذه رحمة» یعنې ما پر ماشوم د زړه سوي له امله ژړلي، نه د تقدیر پر وړاندې د بې صبرۍ له امله.\n\nبیا یې -صلی الله علیه وسلم- وویل: «إنما يرحم الله من عباده الرحماء»، په دې کې دلیل دی چې پر مصیبت ځپلي د زړه سوي له امله ژړل روا دي.",
+   "backSentences": [
+    "Usama ibn Zayd, may Allah be pleased with them, mentioned that one of the daughters of the Messenger of Allah, peace and blessings of Allah be upon him, sent him a messenger, saying to him «إن ابنها قد احتضر», that is: death had come to him.",
+    "And that she asks the Prophet, peace and blessings of Allah be upon him, to come, so the messenger conveyed it to the Messenger of Allah, peace and blessings of Allah be upon him, and the Prophet, peace and blessings of Allah be upon him, said to him «مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى».",
+    "The Prophet, peace and blessings of Allah be upon him, commanded the man whom his daughter had sent to command his daughter - the mother of this boy - with these words:",
+    "He said: «فلتصبر», meaning over this calamity, «ولتحتسب»: that is, let her seek the reward from Allah by her patience;",
+    "For among people is one who is patient and does not seek the reward, but if he is patient and seeks the reward from Allah, that is: he intends by his patience that Allah repay and reward him, then this is seeking the reward.",
+    "His saying: «فإن لله ما أخذ وله ما أعطى»: this sentence is great;",
+    "If everything belongs to Allah, if He takes something from you it is His property, and if He gives you something it is His property, so how can you be angry if He takes from you what He Himself owns?",
+    "For this it is Sunnah for a person, when a calamity strikes him, to say (Innā lillāhi wa innā ilaihi rāji'ūn) [2:156], meaning: we are the property of Allah, He does with us what He wills, and likewise what we love, if He takes it from our hands, it is His «سبحانه له ما أخذ وله ما أعطى», even what He gives you, you do not own it, it is Allah's, and for this you cannot dispose of what Allah has given you except in the way He has permitted you;",
+    "And this is evidence that our ownership of what Allah gives us is a limited ownership; we do not dispose of it absolutely.",
+    "For this he said: «لله ما أخذ وله ما أعطى»; so if «كان لله ما أخذ», how can we be impatient?",
+    "How can we be angry that the Owner takes what He owns, Glorified and Exalted is He?",
+    "This is against reason and against the transmitted texts.",
+    "He said: «وكل شيء عنده بأجل مسمى», «كل شيء عنده بمقدار».",
+    "«بأجل مسمى», that is: appointed; so if you are certain of this;",
+    "«إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى»;",
+    "you will be content.",
+    "This last sentence means that a person cannot change what is written and appointed, neither by bringing it forward nor by putting it back, as Allah the Exalted said: (Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn) [10:49]; so if the thing is decreed and does not come earlier or later, there is no benefit in impatience and anger;",
+    "For even if you are impatient or angry, you will not change anything of what is decreed.",
+    "Then the messenger conveyed to the daughter of the Prophet, peace and blessings of Allah be upon him, what he had commanded him to convey to her, but she sent to him asking him to come, so he rose, peace and blessings of Allah be upon him, he and a group of his companions, and reached her, and the boy was lifted to him with his breath rising and falling, so the Messenger, peace and blessings of Allah be upon him, wept and his eyes shed tears.",
+    "So Sa'd ibn Ubada thought that the Messenger, peace and blessings of Allah be upon him, wept out of impatience, so the Prophet, peace and blessings of Allah be upon him, said: «هذه رحمة», meaning I wept out of mercy for the boy, not out of impatience with what was decreed.",
+    "Then he said, peace and blessings of Allah be upon him: «إنما يرحم الله من عباده الرحماء»; in this is evidence that weeping out of mercy for the afflicted is permitted."
+   ],
+   "backTranslation": "Usama ibn Zayd, may Allah be pleased with them, mentioned that one of the daughters of the Messenger of Allah, peace and blessings of Allah be upon him, sent him a messenger, saying to him «إن ابنها قد احتضر», that is: death had come to him. And that she asks the Prophet, peace and blessings of Allah be upon him, to come, so the messenger conveyed it to the Messenger of Allah, peace and blessings of Allah be upon him, and the Prophet, peace and blessings of Allah be upon him, said to him «مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى». The Prophet, peace and blessings of Allah be upon him, commanded the man whom his daughter had sent to command his daughter - the mother of this boy - with these words: He said: «فلتصبر», meaning over this calamity, «ولتحتسب»: that is, let her seek the reward from Allah by her patience; For among people is one who is patient and does not seek the reward, but if he is patient and seeks the reward from Allah, that is: he intends by his patience that Allah repay and reward him, then this is seeking the reward. His saying: «فإن لله ما أخذ وله ما أعطى»: this sentence is great; If everything belongs to Allah, if He takes something from you it is His property, and if He gives you something it is His property, so how can you be angry if He takes from you what He Himself owns? For this it is Sunnah for a person, when a calamity strikes him, to say (Innā lillāhi wa innā ilaihi rāji'ūn) [2:156], meaning: we are the property of Allah, He does with us what He wills, and likewise what we love, if He takes it from our hands, it is His «سبحانه له ما أخذ وله ما أعطى», even what He gives you, you do not own it, it is Allah's, and for this you cannot dispose of what Allah has given you except in the way He has permitted you; And this is evidence that our ownership of what Allah gives us is a limited ownership; we do not dispose of it absolutely. For this he said: «لله ما أخذ وله ما أعطى»; so if «كان لله ما أخذ», how can we be impatient? How can we be angry that the Owner takes what He owns, Glorified and Exalted is He? This is against reason and against the transmitted texts. He said: «وكل شيء عنده بأجل مسمى», «كل شيء عنده بمقدار». «بأجل مسمى», that is: appointed; so if you are certain of this; «إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى»; you will be content. This last sentence means that a person cannot change what is written and appointed, neither by bringing it forward nor by putting it back, as Allah the Exalted said: (Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn) [10:49]; so if the thing is decreed and does not come earlier or later, there is no benefit in impatience and anger; For even if you are impatient or angry, you will not change anything of what is decreed. Then the messenger conveyed to the daughter of the Prophet, peace and blessings of Allah be upon him, what he had commanded him to convey to her, but she sent to him asking him to come, so he rose, peace and blessings of Allah be upon him, he and a group of his companions, and reached her, and the boy was lifted to him with his breath rising and falling, so the Messenger, peace and blessings of Allah be upon him, wept and his eyes shed tears. So Sa'd ibn Ubada thought that the Messenger, peace and blessings of Allah be upon him, wept out of impatience, so the Prophet, peace and blessings of Allah be upon him, said: «هذه رحمة», meaning I wept out of mercy for the boy, not out of impatience with what was decreed. Then he said, peace and blessings of Allah be upon him: «إنما يرحم الله من عباده الرحماء»; in this is evidence that weeping out of mercy for the afflicted is permitted.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "إن ابنها قد احتضر",
+    "مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى",
+    "فلتصبر",
+    "ولتحتسب",
+    "فإن لله ما أخذ وله ما أعطى",
+    "سبحانه له ما أخذ وله ما أعطى",
+    "لله ما أخذ وله ما أعطى",
+    "كان لله ما أخذ",
+    "وكل شيء عنده بأجل مسمى",
+    "كل شيء عنده بمقدار",
+    "بأجل مسمى",
+    "إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى",
+    "هذه رحمة",
+    "إنما يرحم الله من عباده الرحماء"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
+     "sura": 2,
+     "aya": 156,
+     "whole": false,
+     "translit": "Innā lillāhi wa innā ilaihi rāji'ūn"
+    },
+    {
+     "ar": "لِكُلِّ أُمَّةٍ أَجَلٌ إِذَا جَاءَ أَجَلُهُمْ فَلا يَسْتَأْخِرُونَ سَاعَةً وَلا يَسْتَقْدِمُون",
+     "sura": 10,
+     "aya": 49,
+     "whole": false,
+     "translit": "Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "إن ابنها قد احتضر",
+     "why": "speech"
+    },
+    {
+     "ar": "سبحانه له ما أخذ وله ما أعطى",
+     "why": "speech"
+    },
+    {
+     "ar": "كان لله ما أخذ",
+     "why": "speech"
+    },
+    {
+     "ar": "كل شيء عنده بمقدار",
+     "why": "speech"
+    },
+    {
+     "ar": "إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula «صلی الله علیه وسلم», not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3290:benefits",
+   "hadith": "3290",
+   "field": "benefits",
+   "ar": [
+    "الحديث دليل على وجوب الصبر؛ لأن الرسول -صلى الله عليه وسلم- قال: \"مرها فلتصبر ولتحتسب\".",
+    "جواز طلب الحضور من ذوي الفضل للمحتضر، والدعاء للميت.",
+    "استحباب إبرار المقسم إذا اقسم عليك في فعل أمر جائز.",
+    "الترغيب في الشفقة على خلق الله والرحمة لهم.",
+    "الرهبة من قسوة القلب وجمود العين.",
+    "جواز البكاء من غير نوح.",
+    "تسلية من نزلت به المصيبة بما يخفف من ألم مُصابه.",
+    "جواز المشي مع الشخص المدعو إلى التعزية وإلى عيادة المريض من غير إذن الداعي، بخلاف الوليمة؛ لأنه قد لا يكون الطعام كافيًا.",
+    "استحباب أمر صاحب المصيبة بالصبر قبل وقوع الموت؛ ليقع وهو راض بقدر الله.",
+    "إخبار من يستدعى لأمر بالأمر الذي يستدعى من أجله.",
+    "جواز تكرار الدعوة.",
+    "وجوب تقديم السلام على الكلام.",
+    "عيادة المريض ولو كان مفضولا أو صبيا صغيرا من مكارم الأخلاق، ولذلك ينبغي على أهل الفضل ألا يقطعوا الناس عن فضلهم.",
+    "جواز استفهام التابع من إمامه وشيخه عما يشكل عليه.",
+    "تقديم حسن الأدب على السؤال ظاهر في قول سعد بن عبادة: يا رسول الله ما هذا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3290",
+   "sentences": [
+    "حدیث د صبر پر واجب والي دلیل دی؛",
+    "ځکه چې رسول صلی الله علیه وسلم وفرمایل: «مرها فلتصبر ولتحتسب».",
+    "د مرګ پر حال د فضیلت والو د حاضرېدو غوښتنه، او مړي ته دعا کول روا دي.",
+    "د قسم کوونکي د قسم پوره کول مستحب دي که چېرې د یو روا کار پر کولو درباندې قسم وکړي.",
+    "د الله پر مخلوق د زړه سوي او رحم هڅونه.",
+    "د زړه له سختۍ او د سترګې له وچوالي ډارول.",
+    "پرته له وېر څخه د ژړا جواز.",
+    "د هغه چا تسلي ورکول چې مصیبت پرې نازل شوی په هغه څه چې د هغه د مصیبت درد سپکوي.",
+    "له هغه چا سره د تګ جواز چې تعزیې او د ناروغ پوښتنې ته رابلل شوی وي، پرته د رابلونکي له اجازې، د ولیمې برعکس؛",
+    "ځکه چې ښايي خواړه بس نه وي.",
+    "د مرګ له پېښېدو مخکې مصیبت ځپلي ته د صبر امر کول مستحب دي؛",
+    "تر څو په داسې حال کې پېښ شي چې د الله پر تقدیر راضي وي.",
+    "هغه چا ته چې د کوم کار لپاره رابلل کېږي د هغه کار خبر ورکول چې د هغه لپاره رابلل کېږي.",
+    "د بلنې د تکرار جواز.",
+    "له خبرو مخکې د سلام د وړاندې کولو وجوب.",
+    "د ناروغ پوښتنه که څه هم په فضیلت کې ټیټ وي یا کوچنی ماشوم وي له غوره اخلاقو څخه ده، له همدې امله پر فضیلت والو لازم دي چې خلک له خپل فضیلت څخه بې برخې نه کړي.",
+    "د پیرو جواز چې له خپل امام او استاذ څخه د هغه څه پوښتنه وکړي چې پرې ګډوډ دي.",
+    "له پوښتنې مخکې د ښه ادب وړاندې کول د سعد بن عباده په دې وینا کې ښکاره دي: «يا رسول الله ما هذا»."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "text": [
+    "حدیث د صبر پر واجب والي دلیل دی؛ ځکه چې رسول صلی الله علیه وسلم وفرمایل: «مرها فلتصبر ولتحتسب».",
+    "د مرګ پر حال د فضیلت والو د حاضرېدو غوښتنه، او مړي ته دعا کول روا دي.",
+    "د قسم کوونکي د قسم پوره کول مستحب دي که چېرې د یو روا کار پر کولو درباندې قسم وکړي.",
+    "د الله پر مخلوق د زړه سوي او رحم هڅونه.",
+    "د زړه له سختۍ او د سترګې له وچوالي ډارول.",
+    "پرته له وېر څخه د ژړا جواز.",
+    "د هغه چا تسلي ورکول چې مصیبت پرې نازل شوی په هغه څه چې د هغه د مصیبت درد سپکوي.",
+    "له هغه چا سره د تګ جواز چې تعزیې او د ناروغ پوښتنې ته رابلل شوی وي، پرته د رابلونکي له اجازې، د ولیمې برعکس؛ ځکه چې ښايي خواړه بس نه وي.",
+    "د مرګ له پېښېدو مخکې مصیبت ځپلي ته د صبر امر کول مستحب دي؛ تر څو په داسې حال کې پېښ شي چې د الله پر تقدیر راضي وي.",
+    "هغه چا ته چې د کوم کار لپاره رابلل کېږي د هغه کار خبر ورکول چې د هغه لپاره رابلل کېږي.",
+    "د بلنې د تکرار جواز.",
+    "له خبرو مخکې د سلام د وړاندې کولو وجوب.",
+    "د ناروغ پوښتنه که څه هم په فضیلت کې ټیټ وي یا کوچنی ماشوم وي له غوره اخلاقو څخه ده، له همدې امله پر فضیلت والو لازم دي چې خلک له خپل فضیلت څخه بې برخې نه کړي.",
+    "د پیرو جواز چې له خپل امام او استاذ څخه د هغه څه پوښتنه وکړي چې پرې ګډوډ دي.",
+    "له پوښتنې مخکې د ښه ادب وړاندې کول د سعد بن عباده په دې وینا کې ښکاره دي: «يا رسول الله ما هذا»."
+   ],
+   "backSentences": [
+    "The hadith is evidence that patience is obligatory;",
+    "because the Messenger, peace and blessings of Allah be upon him, said: «مرها فلتصبر ولتحتسب».",
+    "The permissibility of asking people of virtue to come to the dying, and supplicating for the dead.",
+    "The recommendation of fulfilling the oath of one who swears, if he swears to you about doing a permissible thing.",
+    "Encouragement to compassion for Allah's creatures and mercy to them.",
+    "Fear of hardness of heart and dryness of the eye.",
+    "The permissibility of weeping without wailing.",
+    "Consoling the one upon whom calamity has descended with what lightens the pain of his calamity.",
+    "The permissibility of walking with the person invited to a condolence and to visiting the sick without the inviter's permission, unlike a wedding feast;",
+    "because the food may not be enough.",
+    "The recommendation of commanding the afflicted to be patient before death occurs;",
+    "so that it occurs while she is content with Allah's decree.",
+    "Telling the one who is called for a matter about the matter he is called for.",
+    "The permissibility of repeating the invitation.",
+    "The obligation of giving the greeting of peace before speech.",
+    "Visiting the sick, even if he is lower in virtue or a small boy, is among noble manners, and so people of virtue should not cut people off from their virtue.",
+    "The permissibility of a follower asking his leader and teacher about what is unclear to him.",
+    "Putting good manners before the question is plain in the saying of Sa'd ibn Ubada: «يا رسول الله ما هذا»."
+   ],
+   "backTranslation": "The hadith is evidence that patience is obligatory; because the Messenger, peace and blessings of Allah be upon him, said: «مرها فلتصبر ولتحتسب». The permissibility of asking people of virtue to come to the dying, and supplicating for the dead. The recommendation of fulfilling the oath of one who swears, if he swears to you about doing a permissible thing. Encouragement to compassion for Allah's creatures and mercy to them. Fear of hardness of heart and dryness of the eye. The permissibility of weeping without wailing. Consoling the one upon whom calamity has descended with what lightens the pain of his calamity. The permissibility of walking with the person invited to a condolence and to visiting the sick without the inviter's permission, unlike a wedding feast; because the food may not be enough. The recommendation of commanding the afflicted to be patient before death occurs; so that it occurs while she is content with Allah's decree. Telling the one who is called for a matter about the matter he is called for. The permissibility of repeating the invitation. The obligation of giving the greeting of peace before speech. Visiting the sick, even if he is lower in virtue or a small boy, is among noble manners, and so people of virtue should not cut people off from their virtue. The permissibility of a follower asking his leader and teacher about what is unclear to him. Putting good manners before the question is plain in the saying of Sa'd ibn Ubada: «يا رسول الله ما هذا».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "مرها فلتصبر ولتحتسب",
+    "يا رسول الله ما هذا"
+   ],
+   "keptMore": [
+    {
+     "ar": "مرها فلتصبر ولتحتسب",
+     "why": "speech"
+    },
+    {
+     "ar": "يا رسول الله ما هذا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -6771,6 +7362,22 @@
   {
    "id": "3161:sharh",
    "reason": "Sentence 3 brings, in quotation marks, the Prophet's words in the narration of Abd al-Rahman ibn Awf («إذا سمعتم به بأرض فلا تقدموا عليه، وإذا وقع بأرض وأنتم بها فلا تخرجوا فراراً منه»), which stands word for word in no HadeethEnc Arabic text in our data (the checker finds only near 5737, Usama's narration with another wording): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3232:sharh",
+   "reason": "The explanation retells Muslim's narration in its words («يستجاب للعبد … ما لم يدع … أو قطيعة رحم، وما لم يستعجل … فلم يستجب لي» beside the checker's two quoted spans): kept in Arabic as decision 114 asks, more than half of its Arabic words stay in Arabic; decision 79 («الشرح يعيد الحديث بلفظه»): left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3260:sharh",
+   "reason": "Sentence 1 quotes «ارجع عليهما فأضحكهما كما أبكيتهما» (Abu Dawud's narration) and sentence 3 another hadith («برك بوالديك خير», Ibn Hibban), with no number in our data: decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3260:benefits",
+   "reason": "Sentence 4 quotes «ارجع فاستأذنهما، فإن أذنا لك فجاهد، وإلا فبرهما» (Abu Dawud's narration; the checker finds only the near id 64599), a hadith with no number in our data: decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3261:sharh",
+   "reason": "Sentence 2 quotes in parentheses the Prophet's words on pride «إنه بطر الحق وغمط الناس», and sentence 12 brings unquoted another narration («فيضع الله عليها رجله … وتقول: قط قط»), hadiths with no number in our data: decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
