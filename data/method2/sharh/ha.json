@@ -3926,6 +3926,567 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "3436:sharh",
+   "hadith": "3436",
+   "field": "sharh",
+   "ar": "كان عمر بن الخطاب إذا أتى عليه جماعات الغزاة من أهل اليمن الذين يمدون جيوش الإسلام في الغزو، سألهم: أفيكم أويس بن عامر، فما زال كذلك حتى جاء أويس رحمه الله فقال له عمر: هل أنت أويس بن عامر؟ قال: نعم، قال عمر: هل أنت من قبيلة مراد ثم من قرن؟ قال: نعم، ثم قال له عمر: وهل كان بك برص فشُفيت منه إلا موضع درهم؟ قال: نعم، قال عمر: هل لك والدة؟ قال: نعم، فقال عمر: فإني سمعت رسول الله صلى الله عليه وسلم يقول: إنه سيأتي عليكم أويس بن عامر، مع جماعات الغزاة من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص فشفاه الله منه إلا موضع درهم، له والدة هو بار بها، لو أقسم على الله بحصول أمر لأبرّه الله بحصول ذلك المقسم على حصوله فإن استطعت يا عمر أن يستغفر لك فافعل،\nولا يفهم من هذا أفضليته على عمر، ولا أن عمر غير مغفور له للإجماع على أن عمر أفضل منه لأنه تابعي والصحابي أفضل منه، إنما مضمون ذلك الإخبار بأن أويساً ممن يستجاب له الدعاء، وإرشاد عمر إلى الازدياد من الخير واغتنام دعاء من تُرجى إجابته، وهذا نحو مما أمرنا النبي به من الدعاء له، والصلاة عليه وسؤال الوسيلة له وإن كان النبي أفضل ولد آدم.\nثم سأله عمر أن يستغفر له فاستغفر له، ثم قال له عمر: ما هو المكان الذي سوف تذهب إليه؟ فقال: الكوفة، قال عمر: هل أكتب لك إلى أميرها ليعطيك من بيت مال المسلمين ما يكفيك؟ قال أويس: لأن أكون في عوام الناس وفقرائهم أحبّ إلي، فلما كان من العام المقبل، حج رجل من أشراف أهل الكوفة فقابل عمر فسأله عمر عن أويس فقال: تركته وبيته متواضع وأثاث بيته قليل قال عمر سمعت رسول الله صلى الله عليه وسلم يقول: إنه سيأتي عليكم أويس بن عامر، مع جماعات الغزاة من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص فشفاه الله منه إلا موضع درهم، له والدة هو بار بها، لو أقسم على الله بحصول أمر لأبرّه الله بحصول ذلك المقسم على حصوله فإن استطعت يا عمر أن يستغفر لك فافعل.\nفأتى ذلك الرجل أويساً فقال له: استغفر لي، فقال: أويس أنت أقرب عهداً بسفر صالح فاستغفر لي، فتنبه أويس أنه لعله لقي عمر، فقال له: هل لقيت عمر؟ قال: نعم، فاستغفر أويس له فتنبه الناس لهذا الأمر فأقبلوا عليه، فخرج من الكوفة وذهب إلى مكان آخر لا يعرفه فيه الناس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3436",
+   "sentences": [
+    "Umar ɗan Khaddabi idan ƙungiyoyin mayaƙa daga mutanen Yaman waɗanda suke ƙarfafa rundunonin Musulunci a yaƙi suka zo masa, yakan tambaye su: «أفيكم أويس بن عامر», haka ya ci gaba har Uwais Allah Ya jiƙansa ya zo, sai Umar ya ce masa: Shin «أنت أويس بن عامر»?",
+    "Ya ce: E, Umar ya ce: Shin kai daga ƙabilar «مراد ثم من قرن» ne?",
+    "Ya ce: E, sannan Umar ya ce masa: Shin «كان بك برص» sai ka warke «منه إلا موضع درهم»?",
+    "Ya ce: E, Umar ya ce: Shin kana da mahaifiya?",
+    "Ya ce: E, sai Umar ya ce: To ni na ji Manzon Allah tsira da amincin Allah su tabbata agare shi yana cewa: Lalle «سيأتي عليكم أويس بن عامر», tare da ƙungiyoyin mayaƙa «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», sai Allah Ya warkar da shi «منه إلا موضع درهم، له والدة هو» mai biyayya gare ta, «لو أقسم على الله» a kan faruwar wani abu da Allah Ya cika masa rantsuwarsa da faruwar abin da ya rantse a kansa, «فإن استطعت يا عمر أن يستغفر لك فافعل»,",
+    "Ba za a fahimci fifikonsa a kan Umar daga wannan ba, ko kuma cewa ba a gafarta wa Umar ba, saboda ijma'i a kan cewa Umar ya fi shi falala domin shi Tabi'i ne, Sahabi kuma ya fi shi falala, abin da wannan ya ƙunsa kawai shi ne ba da labari cewa Uwais yana cikin waɗanda ake amsa musu addu'a, da shiryar da Umar zuwa ga ƙara alheri da amfani da addu'ar wanda ake fatan amsawarsa, kuma wannan kamar abin da Annabi ya umarce mu da shi ne na yi masa addu'a, da salati a gare shi da roƙon wasila gare shi ko da yake Annabi ne mafificin 'ya'yan Adam.",
+    "Sannan Umar ya roƙe shi ya nema masa gafara sai ya nema masa gafara, sannan Umar ya ce masa: Ina ne wurin da za ka tafi?",
+    "Sai ya ce: Kufa, Umar ya ce: Shin «أكتب لك إلى» shugabanta ya ba ka daga baitul malin Musulmi abin da zai ishe ka?",
+    "Uwais ya ce: Kasancewata cikin talakawan mutane da matalautansu «أحبّ إلي، فلما كان من العام المقبل، حج رجل من» manyan mutanen Kufa, sai ya haɗu da Umar sai Umar ya tambaye shi game da Uwais sai ya ce: Na bar shi gidansa mai sauƙi ne kuma kayan gidansa kaɗan ne, Umar ya ce na ji Manzon Allah tsira da amincin Allah su tabbata agare shi yana cewa: Lalle «سيأتي عليكم أويس بن عامر», tare da ƙungiyoyin mayaƙa «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», sai Allah Ya warkar da shi «منه إلا موضع درهم، له والدة هو» mai biyayya gare ta, «لو أقسم على الله» a kan faruwar wani abu da Allah Ya cika masa rantsuwarsa da faruwar abin da ya rantse a kansa, «فإن استطعت يا عمر أن يستغفر لك فافعل».",
+    "Sai wannan mutumin ya zo wurin Uwais ya ce masa: Ka nema mini gafara, sai Uwais ya ce: Kai ne ka fi kusa «عهداً بسفر صالح فاستغفر لي», sai Uwais ya gane cewa ƙila ya haɗu da Umar, sai ya ce masa: Shin ka haɗu da Umar?",
+    "Ya ce: E, sai Uwais ya nema masa gafara, sai mutane suka gane wannan al'amari suka fuskance shi, sai ya fita daga Kufa ya tafi wani wuri inda mutane ba su san shi ba."
+   ],
+   "breaks": [
+    0,
+    5,
+    6,
+    9
+   ],
+   "text": "Umar ɗan Khaddabi idan ƙungiyoyin mayaƙa daga mutanen Yaman waɗanda suke ƙarfafa rundunonin Musulunci a yaƙi suka zo masa, yakan tambaye su: «أفيكم أويس بن عامر», haka ya ci gaba har Uwais Allah Ya jiƙansa ya zo, sai Umar ya ce masa: Shin «أنت أويس بن عامر»? Ya ce: E, Umar ya ce: Shin kai daga ƙabilar «مراد ثم من قرن» ne? Ya ce: E, sannan Umar ya ce masa: Shin «كان بك برص» sai ka warke «منه إلا موضع درهم»? Ya ce: E, Umar ya ce: Shin kana da mahaifiya? Ya ce: E, sai Umar ya ce: To ni na ji Manzon Allah tsira da amincin Allah su tabbata agare shi yana cewa: Lalle «سيأتي عليكم أويس بن عامر», tare da ƙungiyoyin mayaƙa «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», sai Allah Ya warkar da shi «منه إلا موضع درهم، له والدة هو» mai biyayya gare ta, «لو أقسم على الله» a kan faruwar wani abu da Allah Ya cika masa rantsuwarsa da faruwar abin da ya rantse a kansa, «فإن استطعت يا عمر أن يستغفر لك فافعل»,\n\nBa za a fahimci fifikonsa a kan Umar daga wannan ba, ko kuma cewa ba a gafarta wa Umar ba, saboda ijma'i a kan cewa Umar ya fi shi falala domin shi Tabi'i ne, Sahabi kuma ya fi shi falala, abin da wannan ya ƙunsa kawai shi ne ba da labari cewa Uwais yana cikin waɗanda ake amsa musu addu'a, da shiryar da Umar zuwa ga ƙara alheri da amfani da addu'ar wanda ake fatan amsawarsa, kuma wannan kamar abin da Annabi ya umarce mu da shi ne na yi masa addu'a, da salati a gare shi da roƙon wasila gare shi ko da yake Annabi ne mafificin 'ya'yan Adam.\n\nSannan Umar ya roƙe shi ya nema masa gafara sai ya nema masa gafara, sannan Umar ya ce masa: Ina ne wurin da za ka tafi? Sai ya ce: Kufa, Umar ya ce: Shin «أكتب لك إلى» shugabanta ya ba ka daga baitul malin Musulmi abin da zai ishe ka? Uwais ya ce: Kasancewata cikin talakawan mutane da matalautansu «أحبّ إلي، فلما كان من العام المقبل، حج رجل من» manyan mutanen Kufa, sai ya haɗu da Umar sai Umar ya tambaye shi game da Uwais sai ya ce: Na bar shi gidansa mai sauƙi ne kuma kayan gidansa kaɗan ne, Umar ya ce na ji Manzon Allah tsira da amincin Allah su tabbata agare shi yana cewa: Lalle «سيأتي عليكم أويس بن عامر», tare da ƙungiyoyin mayaƙa «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», sai Allah Ya warkar da shi «منه إلا موضع درهم، له والدة هو» mai biyayya gare ta, «لو أقسم على الله» a kan faruwar wani abu da Allah Ya cika masa rantsuwarsa da faruwar abin da ya rantse a kansa, «فإن استطعت يا عمر أن يستغفر لك فافعل».\n\nSai wannan mutumin ya zo wurin Uwais ya ce masa: Ka nema mini gafara, sai Uwais ya ce: Kai ne ka fi kusa «عهداً بسفر صالح فاستغفر لي», sai Uwais ya gane cewa ƙila ya haɗu da Umar, sai ya ce masa: Shin ka haɗu da Umar? Ya ce: E, sai Uwais ya nema masa gafara, sai mutane suka gane wannan al'amari suka fuskance shi, sai ya fita daga Kufa ya tafi wani wuri inda mutane ba su san shi ba.",
+   "backSentences": [
+    "Umar ibn al-Khattab, when the groups of fighters from the people of Yemen who reinforced the armies of Islam in battle came to him, used to ask them: «أفيكم أويس بن عامر», and so he went on until Uways, may Allah have mercy on him, came, and Umar said to him: Are «أنت أويس بن عامر»?",
+    "He said: Yes; Umar said: Are you from the tribe of «مراد ثم من قرن»?",
+    "He said: Yes; then Umar said to him: Did «كان بك برص» and you were cured «منه إلا موضع درهم»?",
+    "He said: Yes; Umar said: Do you have a mother?",
+    "He said: Yes; so Umar said: I heard the Messenger of Allah, peace and blessings of Allah be upon him, say: «سيأتي عليكم أويس بن عامر», with the groups of fighters «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», and Allah cured him «منه إلا موضع درهم، له والدة هو» dutiful to her, «لو أقسم على الله» for something to happen, Allah would fulfil his oath with the happening of what he swore on, «فإن استطعت يا عمر أن يستغفر لك فافعل»,",
+    "And one does not understand from this his superiority over Umar, nor that Umar is not forgiven, because of the consensus that Umar is better than him, since he is a Tabi'i and the Companion is better than him; what it contains is only the news that Uways is among those whose supplication is answered, and guiding Umar to increase in good and to seize the supplication of one whose answer is hoped for; and this is like what the Prophet commanded us of supplicating for him, sending blessings on him and asking the Wasilah for him, even though the Prophet is the best of the children of Adam.",
+    "Then Umar asked him to seek forgiveness for him, and he sought forgiveness for him; then Umar said to him: What is the place you will go to?",
+    "He said: Kufa; Umar said: Shall «أكتب لك إلى» its governor to give you from the treasury of the Muslims what suffices you?",
+    "Uways said: That I be among the common people and their poor «أحبّ إلي، فلما كان من العام المقبل، حج رجل من» the nobles of Kufa, and he met Umar, and Umar asked him about Uways, and he said: I left him with a humble house and little furniture; Umar said: I heard the Messenger of Allah, peace and blessings of Allah be upon him, say: «سيأتي عليكم أويس بن عامر», with the groups of fighters «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», and Allah cured him «منه إلا موضع درهم، له والدة هو» dutiful to her, «لو أقسم على الله» for something to happen, Allah would fulfil his oath with the happening of what he swore on, «فإن استطعت يا عمر أن يستغفر لك فافعل».",
+    "So that man came to Uways and said to him: Seek forgiveness for me; Uways said: You are nearer «عهداً بسفر صالح فاستغفر لي»; and Uways realised that perhaps he had met Umar, so he said to him: Did you meet Umar?",
+    "He said: Yes; so Uways sought forgiveness for him, and people became aware of this matter and turned to him, so he left Kufa and went to another place where people did not know him."
+   ],
+   "backTranslation": "Umar ibn al-Khattab, when the groups of fighters from the people of Yemen who reinforced the armies of Islam in battle came to him, used to ask them: «أفيكم أويس بن عامر», and so he went on until Uways, may Allah have mercy on him, came, and Umar said to him: Are «أنت أويس بن عامر»? He said: Yes; Umar said: Are you from the tribe of «مراد ثم من قرن»? He said: Yes; then Umar said to him: Did «كان بك برص» and you were cured «منه إلا موضع درهم»? He said: Yes; Umar said: Do you have a mother? He said: Yes; so Umar said: I heard the Messenger of Allah, peace and blessings of Allah be upon him, say: «سيأتي عليكم أويس بن عامر», with the groups of fighters «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», and Allah cured him «منه إلا موضع درهم، له والدة هو» dutiful to her, «لو أقسم على الله» for something to happen, Allah would fulfil his oath with the happening of what he swore on, «فإن استطعت يا عمر أن يستغفر لك فافعل», And one does not understand from this his superiority over Umar, nor that Umar is not forgiven, because of the consensus that Umar is better than him, since he is a Tabi'i and the Companion is better than him; what it contains is only the news that Uways is among those whose supplication is answered, and guiding Umar to increase in good and to seize the supplication of one whose answer is hoped for; and this is like what the Prophet commanded us of supplicating for him, sending blessings on him and asking the Wasilah for him, even though the Prophet is the best of the children of Adam. Then Umar asked him to seek forgiveness for him, and he sought forgiveness for him; then Umar said to him: What is the place you will go to? He said: Kufa; Umar said: Shall «أكتب لك إلى» its governor to give you from the treasury of the Muslims what suffices you? Uways said: That I be among the common people and their poor «أحبّ إلي، فلما كان من العام المقبل، حج رجل من» the nobles of Kufa, and he met Umar, and Umar asked him about Uways, and he said: I left him with a humble house and little furniture; Umar said: I heard the Messenger of Allah, peace and blessings of Allah be upon him, say: «سيأتي عليكم أويس بن عامر», with the groups of fighters «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», and Allah cured him «منه إلا موضع درهم، له والدة هو» dutiful to her, «لو أقسم على الله» for something to happen, Allah would fulfil his oath with the happening of what he swore on, «فإن استطعت يا عمر أن يستغفر لك فافعل». So that man came to Uways and said to him: Seek forgiveness for me; Uways said: You are nearer «عهداً بسفر صالح فاستغفر لي»; and Uways realised that perhaps he had met Umar, so he said to him: Did you meet Umar? He said: Yes; so Uways sought forgiveness for him, and people became aware of this matter and turned to him, so he left Kufa and went to another place where people did not know him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.islam",
+    "s.muslim",
+    "s.nabi",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أفيكم أويس بن عامر",
+    "أنت أويس بن عامر",
+    "مراد ثم من قرن",
+    "كان بك برص",
+    "منه إلا موضع درهم",
+    "سيأتي عليكم أويس بن عامر",
+    "من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص",
+    "منه إلا موضع درهم، له والدة هو",
+    "لو أقسم على الله",
+    "فإن استطعت يا عمر أن يستغفر لك فافعل",
+    "أكتب لك إلى",
+    "أحبّ إلي، فلما كان من العام المقبل، حج رجل من",
+    "سيأتي عليكم أويس بن عامر",
+    "من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص",
+    "منه إلا موضع درهم، له والدة هو",
+    "لو أقسم على الله",
+    "فإن استطعت يا عمر أن يستغفر لك فافعل",
+    "عهداً بسفر صالح فاستغفر لي"
+   ],
+   "keptMore": [
+    {
+     "ar": "أفيكم أويس بن عامر",
+     "why": "speech"
+    },
+    {
+     "ar": "أنت أويس بن عامر",
+     "why": "speech"
+    },
+    {
+     "ar": "مراد ثم من قرن",
+     "why": "speech"
+    },
+    {
+     "ar": "كان بك برص",
+     "why": "speech"
+    },
+    {
+     "ar": "منه إلا موضع درهم",
+     "why": "speech"
+    },
+    {
+     "ar": "سيأتي عليكم أويس بن عامر",
+     "why": "speech"
+    },
+    {
+     "ar": "من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص",
+     "why": "speech"
+    },
+    {
+     "ar": "لو أقسم على الله",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن استطعت يا عمر أن يستغفر لك فافعل",
+     "why": "speech"
+    },
+    {
+     "ar": "سيأتي عليكم أويس بن عامر",
+     "why": "speech"
+    },
+    {
+     "ar": "من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص",
+     "why": "speech"
+    },
+    {
+     "ar": "لو أقسم على الله",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن استطعت يا عمر أن يستغفر لك فافعل",
+     "why": "speech"
+    },
+    {
+     "ar": "أكتب لك إلى",
+     "why": "speech"
+    },
+    {
+     "ar": "عهداً بسفر صالح فاستغفر لي",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is «الصلاة عليه», sending blessings on the Prophet, rendered «salati», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3436:benefits",
+   "hadith": "3436",
+   "field": "benefits",
+   "ar": [
+    "فضل أويس بن عامر وأنه خير التابعين.",
+    "معجزة للنبي -صلى الله عليه وسلم- لما فيه من الإخبار بالأمر قبل وقوعه، وذكر أويسا باسمه، وصفته، وعلامته، واجتماعه بعمر، وإنما يعلم النبي ما أطلعه الله عليه من الغيب فقط.",
+    "ما فعله عمر -رضي الله عنه- تبليغ الشريعة ونشر السنة، والإقرار بالفضل لأهله، والثناء على من لا يُخشى عليه عجب بذلك.",
+    "تواضع عمر -رضي الله عنه- وحرصه على الخير، وهو يومئذ خليفة المسلمين.",
+    "جواز اعتزال الناس إذا خشي المرء على نفسه الفتنة.",
+    "الإنسان بجوهره وليس بمظهره، ولذلك؛ فإن مقياس العباد للناس غير مقياس الحق -تبارك وتعالى-؛ فالناس ينظرون إلى مظاهر الدنيا وزينتها ولذلك يسخرون من المؤمنين، والحق سبحانه ينظر إلى قلوب عباده وأعمالهم.",
+    "الإقرار بالفضل لأهله.",
+    "فضل بر الوالدة وأنه من أفضل القربات.",
+    "طلب الدعاء من الصالحين وإن كان الطالب أفضل، بشرط ألا يدع الطالب الدعاء بنفسه وأن يأمن من حصول فتنة للمطلوب منه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3436",
+   "sentences": [
+    "Falalar Uwais ɗan Amir kuma shi ne mafificin Tabi'ai.",
+    "Mu'ujiza ce ga Annabi tsira da amincin Allah su tabbata agare shi saboda abin da ke cikinsa na ba da labarin al'amari kafin faruwarsa, da ambaton Uwais da sunansa, da siffarsa, da alamarsa, da haɗuwarsa da Umar, kuma Annabi yana sanin abin da Allah Ya sanar da shi na gaibu kawai.",
+    "Abin da Umar Allah Ya yarda da shi ya aikata isar da shari'a ne da yaɗa Sunna, da tabbatar da falala ga ma'abotanta, da yabon wanda ba a jin tsoron girman kai a kansa saboda hakan.",
+    "Tawali'un Umar Allah Ya yarda da shi da kwaɗayinsa ga alheri, alhali a wannan lokacin shi ne halifan Musulmi.",
+    "Halaccin keɓewa daga mutane idan mutum ya ji tsoron fitina a kan kansa.",
+    "Mutum yana da ƙima ne da ainihinsa ba da kamanninsa ba, saboda haka;",
+    "ma'aunin bayi ga mutane ba shi ne ma'aunin Allah Mai gaskiya Mai albarka Maɗaukakin sarki ba;",
+    "mutane suna duban kyawawan abubuwan duniya da adonta saboda haka suke yi wa muminai izgili, Mai gaskiya kuwa tsarki ya tabbata a gare Shi Yana duban zukatan bayinSa da ayyukansu.",
+    "Tabbatar da falala ga ma'abotanta.",
+    "Falalar biyayya ga mahaifiya kuma tana daga cikin mafifitan ayyukan kusanci.",
+    "Neman addu'a daga mutanen kirki ko da mai nema ya fi su falala, da sharaɗin kada mai nema ya bar yin addu'a da kansa kuma ya amintu daga faruwar fitina ga wanda aka nema daga gare shi."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10
+   ],
+   "text": [
+    "Falalar Uwais ɗan Amir kuma shi ne mafificin Tabi'ai.",
+    "Mu'ujiza ce ga Annabi tsira da amincin Allah su tabbata agare shi saboda abin da ke cikinsa na ba da labarin al'amari kafin faruwarsa, da ambaton Uwais da sunansa, da siffarsa, da alamarsa, da haɗuwarsa da Umar, kuma Annabi yana sanin abin da Allah Ya sanar da shi na gaibu kawai.",
+    "Abin da Umar Allah Ya yarda da shi ya aikata isar da shari'a ne da yaɗa Sunna, da tabbatar da falala ga ma'abotanta, da yabon wanda ba a jin tsoron girman kai a kansa saboda hakan.",
+    "Tawali'un Umar Allah Ya yarda da shi da kwaɗayinsa ga alheri, alhali a wannan lokacin shi ne halifan Musulmi.",
+    "Halaccin keɓewa daga mutane idan mutum ya ji tsoron fitina a kan kansa.",
+    "Mutum yana da ƙima ne da ainihinsa ba da kamanninsa ba, saboda haka; ma'aunin bayi ga mutane ba shi ne ma'aunin Allah Mai gaskiya Mai albarka Maɗaukakin sarki ba; mutane suna duban kyawawan abubuwan duniya da adonta saboda haka suke yi wa muminai izgili, Mai gaskiya kuwa tsarki ya tabbata a gare Shi Yana duban zukatan bayinSa da ayyukansu.",
+    "Tabbatar da falala ga ma'abotanta.",
+    "Falalar biyayya ga mahaifiya kuma tana daga cikin mafifitan ayyukan kusanci.",
+    "Neman addu'a daga mutanen kirki ko da mai nema ya fi su falala, da sharaɗin kada mai nema ya bar yin addu'a da kansa kuma ya amintu daga faruwar fitina ga wanda aka nema daga gare shi."
+   ],
+   "backSentences": [
+    "The merit of Uways ibn Amir, and that he is the best of the Tabi'un.",
+    "A miracle of the Prophet, peace and blessings of Allah be upon him, for what is in it of telling the matter before it happened, and mentioning Uways by his name, his description, his sign and his meeting with Umar; and the Prophet knows only what Allah has shown him of the unseen.",
+    "What Umar, may Allah be pleased with him, did is conveying the law and spreading the Sunnah, acknowledging merit to its people, and praising one for whom vanity is not feared because of that.",
+    "The humility of Umar, may Allah be pleased with him, and his eagerness for good, while he was at that time the caliph of the Muslims.",
+    "The permissibility of withdrawing from people if a person fears trial for himself.",
+    "A person is worth his essence and not his appearance, and so;",
+    "the measure of the servants for people is not the measure of Allah, the Truth, Blessed and Exalted is He;",
+    "people look at the appearances of this world and its adornment and so mock the believers, while the Truth, Glorified is He, looks at the hearts of His servants and their deeds.",
+    "Acknowledging merit to its people.",
+    "The merit of dutifulness to the mother, and that it is among the best acts that bring one near.",
+    "Asking the righteous for supplication even if the one asking is better, on condition that the one asking does not leave supplicating himself and that he is safe from trial befalling the one asked."
+   ],
+   "backTranslation": "The merit of Uways ibn Amir, and that he is the best of the Tabi'un. A miracle of the Prophet, peace and blessings of Allah be upon him, for what is in it of telling the matter before it happened, and mentioning Uways by his name, his description, his sign and his meeting with Umar; and the Prophet knows only what Allah has shown him of the unseen. What Umar, may Allah be pleased with him, did is conveying the law and spreading the Sunnah, acknowledging merit to its people, and praising one for whom vanity is not feared because of that. The humility of Umar, may Allah be pleased with him, and his eagerness for good, while he was at that time the caliph of the Muslims. The permissibility of withdrawing from people if a person fears trial for himself. A person is worth his essence and not his appearance, and so; the measure of the servants for people is not the measure of Allah, the Truth, Blessed and Exalted is He; people look at the appearances of this world and its adornment and so mock the believers, while the Truth, Glorified is He, looks at the hearts of His servants and their deeds. Acknowledging merit to its people. The merit of dutifulness to the mother, and that it is among the best acts that bring one near. Asking the righteous for supplication even if the one asking is better, on condition that the one asking does not leave supplicating himself and that he is safe from trial befalling the one asked.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.dunya",
+    "s.mumin",
+    "s.muslim",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.subhanahu",
+    "s.sunnah",
+    "s.tabaraka"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3446:benefits",
+   "hadith": "3446",
+   "field": "benefits",
+   "ar": [
+    "جواز البكاء عند الاحتضار، رجاء عفو الله، واتعاظ الأحياء الحاضرين.",
+    "في هذا الحديث: أن المؤمن لا تفارقه خشية الله ولو عمل من الصالحات ما عمل، كما قال -تعالى-: (والذين يؤتون ما آتوا وقلوبهم وجلة أنهم إلى ربهم راجعون).",
+    "استحباب ذكر أحسن أعمال المحتضر عنده؛ ليحسن ظنه بالله -تعالى- ويموت عليه.",
+    "تطييب نفس المحتضر وتبشيره برحمة الله وعفوه.",
+    "استحباب تنبيه المحتضر على إحسان ظنه بالله -سبحانه وتعالى-، وذكر آيات الرجاء، وأحاديث العفو عنده، وتبشيره بما أعده الله -تعالى- للمسلمين.",
+    "أن الكافر إذا أسلم لا يسأل عما مضى من الذنوب.",
+    "عِظَم موقع الإسلام والهجرة والحج، وأن كل واحد منها يهدم ما قبله من المعاصي.",
+    "أن الهجرة والحج والصلاة تكفر الصغائر من الذنوب، وأن الكبائر تكفرها التوبة بشروطها.",
+    "إجلال الصحابة -رضي الله عنهم- لرسول الله -صلى الله عليه وسلم- وحبهم له.",
+    "حرمة النياحة على الميت، واتباع جنازته بنار.",
+    "امتثال نهي رسول الله -صلى الله عليه وسلم- من عدم اتباعه بنائحة ولا نار.",
+    "استحباب الوصية قبل الموت.",
+    "استئناس الميت بدعاء إخوانه وأهله له عند قبره.",
+    "إثبات فتنة القبر، وسؤال الملكين.",
+    "استحباب المكث عند القبر مدة قصيرة؛ للدعاء والاستغفار للميت."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3446",
+   "sentences": [
+    "Halaccin kuka lokacin gab da mutuwa, don fatan afuwar Allah, da wa'azantuwar rayayyun da suke halarta.",
+    "A cikin wannan hadisi: cewa muminai tsoron Allah ba ya rabuwa da su ko da sun aikata ayyukan kirki kowane irin aiki, kamar yadda Allah Maɗaukakin sarki Ya ce: \"Da waɗanda ke bãyar da abin da suka bãyar, alhãli kuwa zukãtansu sunã tsõrace dõmin sunã kõmãwa zuwa ga Ubangijinsu,\" [23:60].",
+    "Mustahabbancin ambaton mafi kyawun ayyukan mai gab da mutuwa a wurinsa;",
+    "don ya kyautata zatonsa ga Allah Maɗaukakin sarki ya kuma mutu a kan hakan.",
+    "Kwantar da hankalin mai gab da mutuwa da yi masa albishir da rahamar Allah da afuwarSa.",
+    "Mustahabbancin tunatar da mai gab da mutuwa a kan kyautata zatonsa ga Allah tsarki ya tabbata a gare Shi, da ambaton ayoyin fata, da hadisan afuwa a wurinsa, da yi masa albishir da abin da Allah Maɗaukakin sarki Ya tanadar wa Musulmai.",
+    "Cewa kafiri idan ya musulunta ba za a tambaye shi game da zunuban da suka gabata ba.",
+    "Girman matsayin Musulunci da hijira da Hajji, kuma kowanne daga cikinsu yana rushe saɓon da ya gabace shi.",
+    "Cewa hijira da Hajji da salla suna kankare ƙananan zunubai, manya kuma tuba ce ke kankare su da sharuɗɗanta.",
+    "Girmamawar Sahabbai Allah Ya yarda da su ga Manzon Allah tsira da amincin Allah su tabbata agare shi da son su gare shi.",
+    "Haramcin kururuwa a kan mamaci, da bin jana'izarsa da wuta.",
+    "Bin hanin Manzon Allah tsira da amincin Allah su tabbata agare shi na rashin bin sa da mai kururuwa ko wuta.",
+    "Mustahabbancin wasiyya kafin mutuwa.",
+    "Debewar kewar mamaci da addu'ar 'yan'uwansa da iyalinsa gare shi a kabarinsa.",
+    "Tabbatar da fitinar kabari, da tambayar mala'iku biyu.",
+    "Mustahabbancin zama a wurin kabari na ɗan lokaci kaɗan;",
+    "don addu'a da neman gafara ga mamaci."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "text": [
+    "Halaccin kuka lokacin gab da mutuwa, don fatan afuwar Allah, da wa'azantuwar rayayyun da suke halarta.",
+    "A cikin wannan hadisi: cewa muminai tsoron Allah ba ya rabuwa da su ko da sun aikata ayyukan kirki kowane irin aiki, kamar yadda Allah Maɗaukakin sarki Ya ce: \"Da waɗanda ke bãyar da abin da suka bãyar, alhãli kuwa zukãtansu sunã tsõrace dõmin sunã kõmãwa zuwa ga Ubangijinsu,\" [23:60].",
+    "Mustahabbancin ambaton mafi kyawun ayyukan mai gab da mutuwa a wurinsa; don ya kyautata zatonsa ga Allah Maɗaukakin sarki ya kuma mutu a kan hakan.",
+    "Kwantar da hankalin mai gab da mutuwa da yi masa albishir da rahamar Allah da afuwarSa.",
+    "Mustahabbancin tunatar da mai gab da mutuwa a kan kyautata zatonsa ga Allah tsarki ya tabbata a gare Shi, da ambaton ayoyin fata, da hadisan afuwa a wurinsa, da yi masa albishir da abin da Allah Maɗaukakin sarki Ya tanadar wa Musulmai.",
+    "Cewa kafiri idan ya musulunta ba za a tambaye shi game da zunuban da suka gabata ba.",
+    "Girman matsayin Musulunci da hijira da Hajji, kuma kowanne daga cikinsu yana rushe saɓon da ya gabace shi.",
+    "Cewa hijira da Hajji da salla suna kankare ƙananan zunubai, manya kuma tuba ce ke kankare su da sharuɗɗanta.",
+    "Girmamawar Sahabbai Allah Ya yarda da su ga Manzon Allah tsira da amincin Allah su tabbata agare shi da son su gare shi.",
+    "Haramcin kururuwa a kan mamaci, da bin jana'izarsa da wuta.",
+    "Bin hanin Manzon Allah tsira da amincin Allah su tabbata agare shi na rashin bin sa da mai kururuwa ko wuta.",
+    "Mustahabbancin wasiyya kafin mutuwa.",
+    "Debewar kewar mamaci da addu'ar 'yan'uwansa da iyalinsa gare shi a kabarinsa.",
+    "Tabbatar da fitinar kabari, da tambayar mala'iku biyu.",
+    "Mustahabbancin zama a wurin kabari na ɗan lokaci kaɗan; don addu'a da neman gafara ga mamaci."
+   ],
+   "backSentences": [
+    "The permissibility of weeping at the approach of death, hoping for Allah's pardon, and the admonition of the living who are present.",
+    "In this hadith: that the fear of Allah does not leave the believers even if they have done whatever righteous deeds, as Allah the Exalted said: \"And they who give what they give while their hearts are fearful because they will be returning to their Lord,\" [23:60].",
+    "The recommendation of mentioning the best deeds of the dying person to him;",
+    "so that he thinks well of Allah the Exalted and dies upon that.",
+    "Comforting the dying person and giving him glad tidings of Allah's mercy and His pardon.",
+    "The recommendation of reminding the dying person to think well of Allah, Glorified and Exalted is He, mentioning the ayat of hope and the hadiths of pardon to him, and giving him glad tidings of what Allah the Exalted has prepared for the Muslims.",
+    "That the disbeliever, when he becomes Muslim, is not asked about the sins that have passed.",
+    "The great standing of Islam, the Hijrah and Hajj, and that each of them demolishes the sins before it.",
+    "That the Hijrah, Hajj and prayer expiate the minor sins, and the major ones are expiated by repentance with its conditions.",
+    "The Companions' reverence, may Allah be pleased with them, for the Messenger of Allah, peace and blessings of Allah be upon him, and their love for him.",
+    "The prohibition of wailing over the dead, and following his funeral with fire.",
+    "Obeying the prohibition of the Messenger of Allah, peace and blessings of Allah be upon him, by not following him with a wailing woman or fire.",
+    "The recommendation of the will before death.",
+    "The dead person's comfort in the supplication of his brothers and family for him at his grave.",
+    "Affirming the trial of the grave and the questioning of the two angels.",
+    "The recommendation of staying at the grave for a short while;",
+    "for supplication and seeking forgiveness for the dead."
+   ],
+   "backTranslation": "The permissibility of weeping at the approach of death, hoping for Allah's pardon, and the admonition of the living who are present. In this hadith: that the fear of Allah does not leave the believers even if they have done whatever righteous deeds, as Allah the Exalted said: \"And they who give what they give while their hearts are fearful because they will be returning to their Lord,\" [23:60]. The recommendation of mentioning the best deeds of the dying person to him; so that he thinks well of Allah the Exalted and dies upon that. Comforting the dying person and giving him glad tidings of Allah's mercy and His pardon. The recommendation of reminding the dying person to think well of Allah, Glorified and Exalted is He, mentioning the ayat of hope and the hadiths of pardon to him, and giving him glad tidings of what Allah the Exalted has prepared for the Muslims. That the disbeliever, when he becomes Muslim, is not asked about the sins that have passed. The great standing of Islam, the Hijrah and Hajj, and that each of them demolishes the sins before it. That the Hijrah, Hajj and prayer expiate the minor sins, and the major ones are expiated by repentance with its conditions. The Companions' reverence, may Allah be pleased with them, for the Messenger of Allah, peace and blessings of Allah be upon him, and their love for him. The prohibition of wailing over the dead, and following his funeral with fire. Obeying the prohibition of the Messenger of Allah, peace and blessings of Allah be upon him, by not following him with a wailing woman or fire. The recommendation of the will before death. The dead person's comfort in the supplication of his brothers and family for him at his grave. Affirming the trial of the grave and the questioning of the two angels. The recommendation of staying at the grave for a short while; for supplication and seeking forgiveness for the dead.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.hajj",
+    "s.islam",
+    "s.mumin",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.salah",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "والذين يؤتون ما آتوا وقلوبهم وجلة أنهم إلى ربهم راجعون",
+     "sura": 23,
+     "aya": 60,
+     "whole": true,
+     "sourceKey": "hausa_gummi",
+     "text": "Da waɗanda ke bãyar da abin da suka bãyar, alhãli kuwa zukãtansu sunã tsõrace dõmin sunã kõmãwa zuwa ga Ubangijinsu,"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3463:sharh",
+   "hadith": "3463",
+   "field": "sharh",
+   "ar": "في حديث أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم بالكلمة أعادها ثلاثا حتى تفهم عنه.\nفقوله: \"حتى تفهم عنه\" يدل على أنها إذا فهمت بدون تكرار فإنه لا يكررها.\nلكن إذا لم يفهم الإنسان؛ بأن كان لا يعرف المعنى جيدا فكرر عليه حتى يفهم، أو كان سمعه ثقيلا لا يسمع، أو كان هناك ضجة، فهنا يستحب أن تكرر له حتى يفهم عنك.\nوكان صلى الله عليه وسلم إذا سلم على قوم \"سلم عليهم ثلاثا\" يعني: أنه كان لا يكرر أكثر من ثلاث: يسلم مرة فإذا لم يجب سلم الثانية، فإذا لم يجب سلم الثالثة، فإذا لم يجب تركه.\nوكذلك في الاستئذان كان صلى الله عليه وسلم يستأذن ثلاثا، يعني إذا جاء للإنسان يستأذن في الدخول على بيته، يدق عليه الباب ثلاث مرات، فإذا لم يُجب انصرف، فهذه سنته -عليه الصلاة والسلام- أن يكرر الأمور ثلاثا ثم ينتهي.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3463",
+   "sentences": [
+    "A cikin hadisin «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه».",
+    "Faɗinsa: «حتى تفهم عنه» yana nuna cewa idan an fahimce ta ba tare da maimaitawa ba to ba ya maimaita ta.",
+    "Amma idan mutum bai fahimta ba;",
+    "kamar ya kasance ba ya sanin ma'anar sosai sai ya maimaita masa har ya fahimta, ko kunnensa yana da nauyi ba ya ji, ko akwai hayaniya, to a nan ana so a maimaita masa har ya fahimce ka.",
+    "Kuma Annabi tsira da amincin Allah su tabbata agare shi idan ya yi sallama ga mutane «سلم عليهم ثلاثا» wato: ba ya maimaitawa fiye da sau uku: yakan yi sallama sau ɗaya, idan ba a amsa ba sai ya yi ta biyu, idan ba a amsa ba sai ya yi ta uku, idan ba a amsa ba sai ya bar shi.",
+    "Haka nan a neman izini Annabi tsira da amincin Allah su tabbata agare shi yana neman izini sau uku, wato idan ya zo wurin mutum yana neman izinin shiga gidansa, yakan ƙwanƙwasa masa ƙofa sau uku, idan ba a amsa ba sai ya juya, wannan ita ce hanyarsa -tsira da amincin Allah su tabbata agare shi- ya maimaita al'amura sau uku sannan ya tsaya."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": "A cikin hadisin «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه».\n\nFaɗinsa: «حتى تفهم عنه» yana nuna cewa idan an fahimce ta ba tare da maimaitawa ba to ba ya maimaita ta.\n\nAmma idan mutum bai fahimta ba; kamar ya kasance ba ya sanin ma'anar sosai sai ya maimaita masa har ya fahimta, ko kunnensa yana da nauyi ba ya ji, ko akwai hayaniya, to a nan ana so a maimaita masa har ya fahimce ka.\n\nKuma Annabi tsira da amincin Allah su tabbata agare shi idan ya yi sallama ga mutane «سلم عليهم ثلاثا» wato: ba ya maimaitawa fiye da sau uku: yakan yi sallama sau ɗaya, idan ba a amsa ba sai ya yi ta biyu, idan ba a amsa ba sai ya yi ta uku, idan ba a amsa ba sai ya bar shi.\n\nHaka nan a neman izini Annabi tsira da amincin Allah su tabbata agare shi yana neman izini sau uku, wato idan ya zo wurin mutum yana neman izinin shiga gidansa, yakan ƙwanƙwasa masa ƙofa sau uku, idan ba a amsa ba sai ya juya, wannan ita ce hanyarsa -tsira da amincin Allah su tabbata agare shi- ya maimaita al'amura sau uku sannan ya tsaya.",
+   "backSentences": [
+    "In the hadith of «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه».",
+    "His saying: «حتى تفهم عنه» shows that if it is understood without repetition, he does not repeat it.",
+    "But if the person does not understand;",
+    "as when he does not know the meaning well, so he repeats it to him until he understands, or his hearing is heavy and he does not hear, or there is noise, then here it is recommended to repeat it to him until he understands you.",
+    "And the Prophet, peace and blessings of Allah be upon him, when he greeted people «سلم عليهم ثلاثا», meaning: he did not repeat more than three times: he greets once, and if he is not answered he greets the second time, and if he is not answered he greets the third, and if he is not answered he leaves him.",
+    "Likewise in asking permission, the Prophet, peace and blessings of Allah be upon him, asked permission three times, that is, if he came to a person asking permission to enter his house, he knocks on his door three times, and if he is not answered he turns away; this is his way, peace and blessings of Allah be upon him, to repeat matters three times and then stop."
+   ],
+   "backTranslation": "In the hadith of «أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم» «بالكلمة أعادها ثلاثا حتى تفهم عنه». His saying: «حتى تفهم عنه» shows that if it is understood without repetition, he does not repeat it. But if the person does not understand; as when he does not know the meaning well, so he repeats it to him until he understands, or his hearing is heavy and he does not hear, or there is noise, then here it is recommended to repeat it to him until he understands you. And the Prophet, peace and blessings of Allah be upon him, when he greeted people «سلم عليهم ثلاثا», meaning: he did not repeat more than three times: he greets once, and if he is not answered he greets the second time, and if he is not answered he greets the third, and if he is not answered he leaves him. Likewise in asking permission, the Prophet, peace and blessings of Allah be upon him, asked permission three times, that is, if he came to a person asking permission to enter his house, he knocks on his door three times, and if he is not answered he turns away; this is his way, peace and blessings of Allah be upon him, to repeat matters three times and then stop.",
+   "glossaryTerms": [
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنس بن مالك رضي الله عنه أنَّ النبي صلى الله عليه وسلم كان إذا تكلم",
+    "بالكلمة أعادها ثلاثا حتى تفهم عنه",
+    "حتى تفهم عنه",
+    "سلم عليهم ثلاثا"
+   ],
+   "keptMore": [
+    {
+     "ar": "بالكلمة أعادها ثلاثا حتى تفهم عنه",
+     "why": "sentence"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3463:benefits",
+   "hadith": "3463",
+   "field": "benefits",
+   "ar": [
+    "التكرار ثلاث مرات غاية ما يقع به البيان.",
+    "الاقتصار على الثلاث إشعار بأن مراتب الفهم كذلك، أعلى وأوسط وأدنى.",
+    "بيان لحسن خلقه -صلى الله عليه وسلم- ومزيد شفقته ورحمته بالعباد.",
+    "توجيه المعلمين إلى أسلوب الخطاب والكلام.",
+    "بيان أسلوب الخطاب والكلام في التعليم والوعظ.",
+    "تكرار السلام والكلام عند خشية عدم السماع أو الفهم أمر مستحب.",
+    "إعطاء العذر لمن لم يرد السلام بانشغاله، وعدم انتباهه وسماعه للمسلِّم.",
+    "الاستئذان عادة يكون قبل السلام، وقد يكون معه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3463",
+   "sentences": [
+    "Maimaitawa sau uku shi ne iyakar abin da bayani ke tabbata da shi.",
+    "Taƙaitawa a kan uku nuni ne cewa matakan fahimta haka suke, maɗaukaki da matsakaici da mafi ƙasƙanci.",
+    "Bayanin kyawun ɗabi'arsa tsira da amincin Allah su tabbata agare shi da ƙarin tausayinsa da jin ƙansa ga bayi.",
+    "Shiryar da malamai zuwa ga salon jawabi da magana.",
+    "Bayanin salon jawabi da magana a koyarwa da wa'azi.",
+    "Maimaita sallama da magana lokacin tsoron rashin ji ko fahimta abu ne da ake so.",
+    "Ba da uzuri ga wanda bai amsa sallama ba saboda shagaltuwarsa, da rashin lura da jin sa ga mai sallama.",
+    "Neman izini galibi yana kasancewa kafin sallama, kuma yana iya kasancewa tare da ita."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Maimaitawa sau uku shi ne iyakar abin da bayani ke tabbata da shi.",
+    "Taƙaitawa a kan uku nuni ne cewa matakan fahimta haka suke, maɗaukaki da matsakaici da mafi ƙasƙanci.",
+    "Bayanin kyawun ɗabi'arsa tsira da amincin Allah su tabbata agare shi da ƙarin tausayinsa da jin ƙansa ga bayi.",
+    "Shiryar da malamai zuwa ga salon jawabi da magana.",
+    "Bayanin salon jawabi da magana a koyarwa da wa'azi.",
+    "Maimaita sallama da magana lokacin tsoron rashin ji ko fahimta abu ne da ake so.",
+    "Ba da uzuri ga wanda bai amsa sallama ba saboda shagaltuwarsa, da rashin lura da jin sa ga mai sallama.",
+    "Neman izini galibi yana kasancewa kafin sallama, kuma yana iya kasancewa tare da ita."
+   ],
+   "backSentences": [
+    "Repeating three times is the utmost by which clarity is reached.",
+    "Limiting it to three is a sign that the levels of understanding are likewise: high, middle and low.",
+    "A statement of his good character, peace and blessings of Allah be upon him, and his great compassion and mercy to the servants.",
+    "Directing teachers to the manner of address and speech.",
+    "A statement of the manner of address and speech in teaching and admonition.",
+    "Repeating the greeting and speech when one fears not being heard or understood is recommended.",
+    "Excusing the one who did not return the greeting because of his being busy, and his not noticing or hearing the one who greets.",
+    "Asking permission is usually before the greeting, and it may be with it."
+   ],
+   "backTranslation": "Repeating three times is the utmost by which clarity is reached. Limiting it to three is a sign that the levels of understanding are likewise: high, middle and low. A statement of his good character, peace and blessings of Allah be upon him, and his great compassion and mercy to the servants. Directing teachers to the manner of address and speech. A statement of the manner of address and speech in teaching and admonition. Repeating the greeting and speech when one fears not being heard or understood is recommended. Excusing the one who did not return the greeting because of his being busy, and his not noticing or hearing the one who greets. Asking permission is usually before the greeting, and it may be with it.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.muslim": "«للمسلِّم» here is «the one who gives the greeting of peace» (from سلَّم), not «Muslim»; rendered «mai sallama»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3466:sharh",
+   "hadith": "3466",
+   "field": "sharh",
+   "ar": "في هذا الحديث الشريف كرامة ظاهرة لرجلين من أصحاب النبي صلى الله عليه وسلم ، وقد جاء في بعض طرق الحديث أنهما: عبَاد بن بشر، وأُسيد بن حضير رضي الله عنهما .\nوذلك أن هذين الصحابيين الجليلين كانا عند النبي صلى الله عليه وسلم في ليلة ذات ظلام شديد لا يستطيع الإنسان عادة السير فيها بسهولة؛ فأكرمهما الله تعالى بكرامة عجيبة؛ وهي أنه جعل أمامهما نورا يشبه ضوء لمبة الكهرباء يضيء لهما الطريق الذي يسيران فيه، فلما افترق هذان الصحابيان الجليلان أصبح مع كل واحد منهما ضوء مستقل ليصل كل واحد منهما إلى بيته بسهولة واطمئنان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3466",
+   "sentences": [
+    "A cikin wannan hadisi mai daraja akwai karama bayyananniya ga wasu mutum biyu daga cikin sahabban Annabi tsira da amincin Allah su tabbata agare shi, kuma ya zo a wasu hanyoyin hadisin cewa su ne: Abbad ɗan Bishr, da Usaid ɗan Hudair Allah Ya yarda da su.",
+    "Wato waɗannan Sahabbai biyu masu girma sun kasance a wurin Annabi tsira da amincin Allah su tabbata agare shi a cikin wani dare mai tsananin duhu wanda mutum a al'ada ba ya iya tafiya a cikinsa cikin sauƙi;",
+    "Sai Allah Maɗaukakin sarki Ya girmama su da wata karama mai ban mamaki;",
+    "Ita ce Ya sanya wani haske a gabansu mai kama da hasken fitilar lantarki yana haskaka musu hanyar da suke bi, lokacin da waɗannan Sahabbai biyu masu girma suka rabu kowanne daga cikinsu ya samu haske na kansa don kowanne ya isa gidansa cikin sauƙi da kwanciyar hankali."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "A cikin wannan hadisi mai daraja akwai karama bayyananniya ga wasu mutum biyu daga cikin sahabban Annabi tsira da amincin Allah su tabbata agare shi, kuma ya zo a wasu hanyoyin hadisin cewa su ne: Abbad ɗan Bishr, da Usaid ɗan Hudair Allah Ya yarda da su.\n\nWato waɗannan Sahabbai biyu masu girma sun kasance a wurin Annabi tsira da amincin Allah su tabbata agare shi a cikin wani dare mai tsananin duhu wanda mutum a al'ada ba ya iya tafiya a cikinsa cikin sauƙi; Sai Allah Maɗaukakin sarki Ya girmama su da wata karama mai ban mamaki; Ita ce Ya sanya wani haske a gabansu mai kama da hasken fitilar lantarki yana haskaka musu hanyar da suke bi, lokacin da waɗannan Sahabbai biyu masu girma suka rabu kowanne daga cikinsu ya samu haske na kansa don kowanne ya isa gidansa cikin sauƙi da kwanciyar hankali.",
+   "backSentences": [
+    "In this noble hadith is a manifest wonder granted to two men of the companions of the Prophet, peace and blessings of Allah be upon him, and it came in some routes of the hadith that they are: Abbad ibn Bishr and Usayd ibn Hudayr, may Allah be pleased with them.",
+    "That is, these two great Companions were with the Prophet, peace and blessings of Allah be upon him, on a night of intense darkness in which a person usually cannot walk easily;",
+    "So Allah the Exalted honoured them with a wondrous favour;",
+    "which is that He placed before them a light like the light of an electric lamp, lighting for them the road they walked on; and when these two great Companions parted, each of them had a light of his own, so that each reached his house easily and in peace."
+   ],
+   "backTranslation": "In this noble hadith is a manifest wonder granted to two men of the companions of the Prophet, peace and blessings of Allah be upon him, and it came in some routes of the hadith that they are: Abbad ibn Bishr and Usayd ibn Hudayr, may Allah be pleased with them. That is, these two great Companions were with the Prophet, peace and blessings of Allah be upon him, on a night of intense darkness in which a person usually cannot walk easily; So Allah the Exalted honoured them with a wondrous favour; which is that He placed before them a light like the light of an electric lamp, lighting for them the road they walked on; and when these two great Companions parted, each of them had a light of his own, so that each reached his house easily and in peace.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3466:benefits",
+   "hadith": "3466",
+   "field": "benefits",
+   "ar": [
+    "كرامة الصحابيين عباد بن بشر وأسيد بن حضير؛ بأن الله تعالى قد أنار لهما طريقهما في ليلة مظلمة لا نور فيها.",
+    "الله سبحانه يعين كل من خرج من بيته في سبيل مرضاته سبحانه والقيام بما يحبه ويرضاه.",
+    "النور الحسي الذي أظهره الله لهذين الصحابيين يتضمن نورا معنويا، وهو أن الله يفتح على من يشاء من عباده بأنوار الهداية والاستقامة والعلم وغيرها لرضاه عنهما."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3466",
+   "sentences": [
+    "Karamar Sahabbai biyu Abbad ɗan Bishr da Usaid ɗan Hudair;",
+    "cewa Allah Maɗaukakin sarki Ya haskaka musu hanyarsu a cikin wani dare mai duhu da babu haske a cikinsa.",
+    "Allah tsarki ya tabbata a gare Shi Yana taimakon duk wanda ya fita daga gidansa don neman yardarSa da tsayuwa da abin da Yake so kuma Yake yarda da shi.",
+    "Hasken zahiri da Allah Ya bayyana wa waɗannan Sahabbai biyu ya ƙunshi wani haske na ma'ana, shi ne cewa Allah Yana buɗe wa wanda Ya so daga bayinSa da hasken shiriya da tsayuwa daidai da ilimi da waninsu saboda yardarSa da su."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "Karamar Sahabbai biyu Abbad ɗan Bishr da Usaid ɗan Hudair; cewa Allah Maɗaukakin sarki Ya haskaka musu hanyarsu a cikin wani dare mai duhu da babu haske a cikinsa.",
+    "Allah tsarki ya tabbata a gare Shi Yana taimakon duk wanda ya fita daga gidansa don neman yardarSa da tsayuwa da abin da Yake so kuma Yake yarda da shi.",
+    "Hasken zahiri da Allah Ya bayyana wa waɗannan Sahabbai biyu ya ƙunshi wani haske na ma'ana, shi ne cewa Allah Yana buɗe wa wanda Ya so daga bayinSa da hasken shiriya da tsayuwa daidai da ilimi da waninsu saboda yardarSa da su."
+   ],
+   "backSentences": [
+    "The wonder granted to the two Companions Abbad ibn Bishr and Usayd ibn Hudayr;",
+    "in that Allah the Exalted lit their road for them on a dark night with no light in it.",
+    "Allah, Glorified is He, helps everyone who leaves his house seeking His pleasure and doing what He loves and is pleased with.",
+    "The physical light that Allah showed to these two Companions contains a light of meaning, which is that Allah opens to whom He wills of His servants with the lights of guidance, uprightness, knowledge and others, because of His pleasure with them."
+   ],
+   "backTranslation": "The wonder granted to the two Companions Abbad ibn Bishr and Usayd ibn Hudayr; in that Allah the Exalted lit their road for them on a dark night with no light in it. Allah, Glorified is He, helps everyone who leaves his house seeking His pleasure and doing what He loves and is pleased with. The physical light that Allah showed to these two Companions contains a light of meaning, which is that Allah opens to whom He wills of His servants with the lights of guidance, uprightness, knowledge and others, because of His pleasure with them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
@@ -3972,6 +4533,10 @@
   {
    "id": "3261:sharh",
    "reason": "Sentence 2 quotes in parentheses the Prophet's words on pride «إنه بطر الحق وغمط الناس», and sentence 12 brings unquoted another narration («فيضع الله عليها رجله … وتقول: قط قط»), hadiths with no number in our data: decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3446:sharh",
+   "reason": "Sentence 8 brings, in quotation marks, the Prophet's words «الحج المبرور ليس له جزاء إلا الجنة» (the checker finds only near 65626, another wording), and sentences 28-29 «استغفروا لأخيكم، واسألوا له التثبيت؛ فإنه الآن يسأل», hadiths that stand word for word in no HadeethEnc Arabic text in our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
