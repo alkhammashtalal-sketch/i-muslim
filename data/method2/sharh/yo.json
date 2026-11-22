@@ -5242,6 +5242,447 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3125:sharh",
+   "hadith": "3125",
+   "field": "sharh",
+   "ar": "الخازن مبتدأ، وأحد المتصدقين خبر، يعني أن الخازن الذي جمع هذه الأوصاف الأربعة: الإسلام، والأمانة، وإنفاذ ما أُمِر بإعطائه، وأن يكون زمن البذل والعطاء منشرح الصدر ظاهر البشاشة والسرور. \nفهو مسلم احترازا من الكافر، فالخازن إذا كان كافرا وإن كان أمينا وينفذ ما أمر به ليس له أجر؛ لأن الكفار لا أجر لهم في الآخرة فيما عملوا من الخير، قال الله تعالى: (وقدمنا إلى ما عملوا من عمل فجعلناه هباء منثورا)، وقال تعالى: (ومن يرتدد منكم عن دينه فيمت وهو كافر فأولئك حبطت أعمالهم في الدنيا والآخرة وأولئك أصحاب النار هم فيها خالدون)، أما إذا عمل خيرا ثم أسلم فإنه يسلم على ما أسلف من خير ويعطى أجره.\nالوصف الثاني: الأمين يعني الذي أدى ما ائتمن عليه، فحفِظ المال، ولم يفسده، ولم يفرط فيه، ولم يعتد فيه.\nالوصف الثالث: الذي ينفذ ما أمر به يعني يفعله؛ لأن من الناس من يكون أمينا لكنه متكاسل، فهذا أمين ومنفذ يفعل ما أمر به، فيجمع بين القوة والأمانة.\nالوصف الرابع: أن تكون طيبة به نفسه، إذا نفذ وأعطى ما أمر به أعطاه وهو طيبة به نفسه، يعني لا يمن على المعطَى، أو يظهر أن له فضلا عليه بل يعطيه طيبة به نفسه، فهذا يكون أحد المتصدقين مع أنه لم يدفع من ماله فلسا واحدا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3125",
+   "sentences": [
+    "Ọ̀rọ̀ náà \"olùtọ́jú ìṣúra\" ni olùwà, \"ọ̀kan nínú àwọn olùtọrẹ\" sì ni àsọtẹ́lẹ̀ rẹ̀; ìtumọ̀ ni pé olùtọ́jú ìṣúra tí ó kó àwọn ìròyìn mẹ́rin wọ̀nyí jọ: Isilaamu, ìfọkàntán, mímú ohun tí a pa á láṣẹ láti fún ni ṣẹ, àti kí ó jẹ́ ẹni tí ọkàn rẹ̀ gbòòrò, tí ayọ̀ àti ìdùnnú hàn lára rẹ̀ nígbà fífúnni.",
+    "Ó jẹ́ Musulumi láti yọ kèfèrí kúrò; olùtọ́jú ìṣúra tí ó bá jẹ́ kèfèrí, bí ó tilẹ̀ jẹ́ olùfọkàntán tí «وينفذ ما أمر به», kò ní ẹ̀san;",
+    "nítorí pé àwọn kèfèrí kò ní ẹ̀san ní ọ̀run fún rere tí wọ́n ṣe; Ọlọhun ti ọla Rẹ ga sọ pé: \"Àti pé A máa wá ṣíbi ohun tí wọ́n ṣe níṣẹ́, A sì máa sọ ọ́ di eruku tí wọ́n fẹ́ dànù.\" [25:23], Ó sì sọ pé: (wa man yartadid minkum ʿan dīnihī fa-yamut wa huwa kāfirun fa-ulā'ika ḥabiṭat aʿmāluhum fid-dunyā wal-ākhirah, wa ulā'ika aṣḥābun-nār, hum fīhā khālidūn) [2:217]; ṣùgbọ́n bí ó bá ṣe rere lẹ́yìn náà tí ó gba Isilaamu, ó gba Isilaamu pẹ̀lú rere tí ó ti ṣe ṣáájú, a ó sì fún un ní ẹ̀san rẹ̀.",
+    "Ìròyìn kejì: olùfọkàntán, ìyẹn ni ẹni tí ó san ohun tí a fi lé e lọ́wọ́, tí ó ṣọ́ owó náà, tí kò bà á jẹ́, tí kò fi ìfàsẹ́yìn hàn nínú rẹ̀, tí kò sì tayọ ẹnu-ààlà nínú rẹ̀.",
+    "Ìròyìn kẹta: «الذي ينفذ ما أمر به», ìyẹn ni pé ó ń ṣe é;",
+    "nítorí pé nínú àwọn ènìyàn ni ẹni tí ó jẹ́ olùfọkàntán ṣùgbọ́n tí ó jẹ́ ọ̀lẹ; èyí jẹ́ olùfọkàntán àti olùmúṣẹ tí ó ń ṣe ohun tí a pa á láṣẹ, ó sì kó agbára àti ìfọkàntán pọ̀.",
+    "Ìròyìn kẹrin: pé kí «طيبة به نفسه»; nígbà tí ó bá múṣẹ tí «وأعطى ما أمر به» láti fún ni, ó fún un ní ipò tí «طيبة به نفسه», ìyẹn ni pé kò ní fi ọrẹ rẹ̀ gún ẹni tí a fún lára, tàbí kí ó fi hàn pé òun ní oore lórí rẹ̀, ṣùgbọ́n ó fún un ní ipò tí «طيبة به نفسه»; èyí ni yóò jẹ́ ọ̀kan nínú àwọn olùtọrẹ bí kò tilẹ̀ san kọ́bọ̀ kan nínú owó ara rẹ̀."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    6
+   ],
+   "text": "Ọ̀rọ̀ náà \"olùtọ́jú ìṣúra\" ni olùwà, \"ọ̀kan nínú àwọn olùtọrẹ\" sì ni àsọtẹ́lẹ̀ rẹ̀; ìtumọ̀ ni pé olùtọ́jú ìṣúra tí ó kó àwọn ìròyìn mẹ́rin wọ̀nyí jọ: Isilaamu, ìfọkàntán, mímú ohun tí a pa á láṣẹ láti fún ni ṣẹ, àti kí ó jẹ́ ẹni tí ọkàn rẹ̀ gbòòrò, tí ayọ̀ àti ìdùnnú hàn lára rẹ̀ nígbà fífúnni.\n\nÓ jẹ́ Musulumi láti yọ kèfèrí kúrò; olùtọ́jú ìṣúra tí ó bá jẹ́ kèfèrí, bí ó tilẹ̀ jẹ́ olùfọkàntán tí «وينفذ ما أمر به», kò ní ẹ̀san; nítorí pé àwọn kèfèrí kò ní ẹ̀san ní ọ̀run fún rere tí wọ́n ṣe; Ọlọhun ti ọla Rẹ ga sọ pé: \"Àti pé A máa wá ṣíbi ohun tí wọ́n ṣe níṣẹ́, A sì máa sọ ọ́ di eruku tí wọ́n fẹ́ dànù.\" [25:23], Ó sì sọ pé: (wa man yartadid minkum ʿan dīnihī fa-yamut wa huwa kāfirun fa-ulā'ika ḥabiṭat aʿmāluhum fid-dunyā wal-ākhirah, wa ulā'ika aṣḥābun-nār, hum fīhā khālidūn) [2:217]; ṣùgbọ́n bí ó bá ṣe rere lẹ́yìn náà tí ó gba Isilaamu, ó gba Isilaamu pẹ̀lú rere tí ó ti ṣe ṣáájú, a ó sì fún un ní ẹ̀san rẹ̀.\n\nÌròyìn kejì: olùfọkàntán, ìyẹn ni ẹni tí ó san ohun tí a fi lé e lọ́wọ́, tí ó ṣọ́ owó náà, tí kò bà á jẹ́, tí kò fi ìfàsẹ́yìn hàn nínú rẹ̀, tí kò sì tayọ ẹnu-ààlà nínú rẹ̀.\n\nÌròyìn kẹta: «الذي ينفذ ما أمر به», ìyẹn ni pé ó ń ṣe é; nítorí pé nínú àwọn ènìyàn ni ẹni tí ó jẹ́ olùfọkàntán ṣùgbọ́n tí ó jẹ́ ọ̀lẹ; èyí jẹ́ olùfọkàntán àti olùmúṣẹ tí ó ń ṣe ohun tí a pa á láṣẹ, ó sì kó agbára àti ìfọkàntán pọ̀.\n\nÌròyìn kẹrin: pé kí «طيبة به نفسه»; nígbà tí ó bá múṣẹ tí «وأعطى ما أمر به» láti fún ni, ó fún un ní ipò tí «طيبة به نفسه», ìyẹn ni pé kò ní fi ọrẹ rẹ̀ gún ẹni tí a fún lára, tàbí kí ó fi hàn pé òun ní oore lórí rẹ̀, ṣùgbọ́n ó fún un ní ipò tí «طيبة به نفسه»; èyí ni yóò jẹ́ ọ̀kan nínú àwọn olùtọrẹ bí kò tilẹ̀ san kọ́bọ̀ kan nínú owó ara rẹ̀.",
+   "backSentences": [
+    "The word \"the treasurer\" is the subject and \"one of those who give charity\" is the predicate; that is, the treasurer who combines these four qualities: Islam, trustworthiness, carrying out what he was commanded to give, and being, at the time of giving and granting, open-hearted, visibly cheerful and glad.",
+    "So he is a Muslim, to exclude the disbeliever: the treasurer, if he is a disbeliever, even if he is trustworthy and «وينفذ ما أمر به», has no reward;",
+    "because the disbelievers have no reward in the Hereafter for the good they did; Allah the Exalted said: \"And We will regard what they have done of deeds and make them as dust dispersed.\" [25:23], and the Exalted said: (wa man yartadid minkum ʿan dīnihī fa-yamut wa huwa kāfirun fa-ulā'ika ḥabiṭat aʿmāluhum fid-dunyā wal-ākhirah, wa ulā'ika aṣḥābun-nār, hum fīhā khālidūn) [2:217]; but if he did good and then became Muslim, he becomes Muslim with the good he did before and is given its reward.",
+    "The second quality: the trustworthy, meaning the one who fulfilled what he was entrusted with, so he kept the wealth, did not spoil it, did not neglect it, and did not transgress in it.",
+    "The third quality: «الذي ينفذ ما أمر به», meaning he does it;",
+    "because among people is one who is trustworthy but lazy; this one is trustworthy and an executor who does what he is commanded, so he combines strength and trustworthiness.",
+    "The fourth quality: that «طيبة به نفسه»; when he carries out and «وأعطى ما أمر به» to give, he gives it while «طيبة به نفسه», meaning he does not remind the recipient of his favour, or show that he has a favour over him, but gives it while «طيبة به نفسه»; so this one is one of those who give charity although he did not pay a single coin from his own wealth."
+   ],
+   "backTranslation": "The word \"the treasurer\" is the subject and \"one of those who give charity\" is the predicate; that is, the treasurer who combines these four qualities: Islam, trustworthiness, carrying out what he was commanded to give, and being, at the time of giving and granting, open-hearted, visibly cheerful and glad. So he is a Muslim, to exclude the disbeliever: the treasurer, if he is a disbeliever, even if he is trustworthy and «وينفذ ما أمر به», has no reward; because the disbelievers have no reward in the Hereafter for the good they did; Allah the Exalted said: \"And We will regard what they have done of deeds and make them as dust dispersed.\" [25:23], and the Exalted said: (wa man yartadid minkum ʿan dīnihī fa-yamut wa huwa kāfirun fa-ulā'ika ḥabiṭat aʿmāluhum fid-dunyā wal-ākhirah, wa ulā'ika aṣḥābun-nār, hum fīhā khālidūn) [2:217]; but if he did good and then became Muslim, he becomes Muslim with the good he did before and is given its reward. The second quality: the trustworthy, meaning the one who fulfilled what he was entrusted with, so he kept the wealth, did not spoil it, did not neglect it, and did not transgress in it. The third quality: «الذي ينفذ ما أمر به», meaning he does it; because among people is one who is trustworthy but lazy; this one is trustworthy and an executor who does what he is commanded, so he combines strength and trustworthiness. The fourth quality: that «طيبة به نفسه»; when he carries out and «وأعطى ما أمر به» to give, he gives it while «طيبة به نفسه», meaning he does not remind the recipient of his favour, or show that he has a favour over him, but gives it while «طيبة به نفسه»; so this one is one of those who give charity although he did not pay a single coin from his own wealth.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.islam",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "وينفذ ما أمر به",
+    "الذي ينفذ ما أمر به",
+    "طيبة به نفسه",
+    "وأعطى ما أمر به"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "وقدمنا إلى ما عملوا من عمل فجعلناه هباء منثورا",
+     "sura": 25,
+     "aya": 23,
+     "whole": true,
+     "sourceKey": "yoruba_mikail",
+     "source": "QuranEnc",
+     "text": "Àti pé A máa wá ṣíbi ohun tí wọ́n ṣe níṣẹ́, A sì máa sọ ọ́ di eruku tí wọ́n fẹ́ dànù."
+    },
+    {
+     "ar": "ومن يرتدد منكم عن دينه فيمت وهو كافر فأولئك حبطت أعمالهم في الدنيا والآخرة وأولئك أصحاب النار هم فيها خالدون",
+     "sura": 2,
+     "aya": 217,
+     "whole": false,
+     "translit": "wa man yartadid minkum ʿan dīnihī fa-yamut wa huwa kāfirun fa-ulā'ika ḥabiṭat aʿmāluhum fid-dunyā wal-ākhirah, wa ulā'ika aṣḥābun-nār, hum fīhā khālidūn"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "وينفذ ما أمر به",
+     "why": "sentence"
+    },
+    {
+     "ar": "الذي ينفذ ما أمر به",
+     "why": "citation"
+    },
+    {
+     "ar": "طيبة به نفسه",
+     "why": "citation"
+    },
+    {
+     "ar": "طيبة به نفسه",
+     "why": "citation"
+    },
+    {
+     "ar": "طيبة به نفسه",
+     "why": "citation"
+    },
+    {
+     "ar": "وأعطى ما أمر به",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3125:benefits",
+   "hadith": "3125",
+   "field": "benefits",
+   "ar": [
+    "أن من وُكِّل في تحقيق عمل من أعمال الخير فقام بما وُكِّل به على خير وجه عن رغبة فيه ورضى عنه؛ كان له مثل أجر الفاعل الحقيقي الذي وَكَّله به، وكذلك كل من شارك أو ساهم في تحصيل نفع ودفع ضر ولو لم ينفق شيئا من المال في سبيله.",
+    "جواز اتخاذ خازن، وأن ذلك ليس مخيلة ولا تبذيرا.",
+    "كثرة المال الحلال ليس إثمًا.",
+    "حض لأرباب الأموال على الصدقة.",
+    "فضل الأمانة، وفضل التنفيذ فيما وكل فيه وعدم التفريط فيه، ودليل على أن التعاون على البر والتقوى يكتب لمن أعان مثل ما يكتب لمن فعل، وهذا فضل الله يؤتيه من يشاء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3125",
+   "sentences": [
+    "Pé ẹni tí a yàn láti ṣe iṣẹ́ kan nínú àwọn iṣẹ́ rere, tí ó sì ṣe ohun tí a yàn án fún ní ọ̀nà tí ó dára jùlọ pẹ̀lú ìfẹ́ sí i àti ìtẹ́lọ́rùn;",
+    "yóò ní irú ẹ̀san olùṣe òtítọ́ tí ó yàn án, bẹ́ẹ̀ náà ni gbogbo ẹni tí ó kópa tàbí tí ó dá sí mímú àǹfààní wá àti lílé ìnira lọ, bí kò tilẹ̀ ná owó kankan sí i.",
+    "Ìyọ̀ǹda mímú olùtọ́jú ìṣúra, àti pé ìyẹn kì í ṣe ìgbéraga tàbí ìnákúnàá.",
+    "Ọ̀pọ̀ owó ẹ̀tọ́ kì í ṣe ẹ̀ṣẹ̀.",
+    "Ìgbaniníyànjú fún àwọn olówó láti ṣe saara.",
+    "Ọlá ìfọkàntán, àti ọlá mímú ohun tí a yàn án fún ṣẹ láìfi ìfàsẹ́yìn hàn, àti ẹ̀rí pé ìfọwọ́sowọ́pọ̀ lórí rere àti ìbẹ̀rù Ọlọhun ni a ń kọ fún ẹni tí ó ṣèrànwọ́ irú ohun tí a ń kọ fún ẹni tí ó ṣe; èyí sì ni (faḍlu llāhi yu'tīhi man yashā') [5:54] [57:21] [62:4]."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Pé ẹni tí a yàn láti ṣe iṣẹ́ kan nínú àwọn iṣẹ́ rere, tí ó sì ṣe ohun tí a yàn án fún ní ọ̀nà tí ó dára jùlọ pẹ̀lú ìfẹ́ sí i àti ìtẹ́lọ́rùn; yóò ní irú ẹ̀san olùṣe òtítọ́ tí ó yàn án, bẹ́ẹ̀ náà ni gbogbo ẹni tí ó kópa tàbí tí ó dá sí mímú àǹfààní wá àti lílé ìnira lọ, bí kò tilẹ̀ ná owó kankan sí i.",
+    "Ìyọ̀ǹda mímú olùtọ́jú ìṣúra, àti pé ìyẹn kì í ṣe ìgbéraga tàbí ìnákúnàá.",
+    "Ọ̀pọ̀ owó ẹ̀tọ́ kì í ṣe ẹ̀ṣẹ̀.",
+    "Ìgbaniníyànjú fún àwọn olówó láti ṣe saara.",
+    "Ọlá ìfọkàntán, àti ọlá mímú ohun tí a yàn án fún ṣẹ láìfi ìfàsẹ́yìn hàn, àti ẹ̀rí pé ìfọwọ́sowọ́pọ̀ lórí rere àti ìbẹ̀rù Ọlọhun ni a ń kọ fún ẹni tí ó ṣèrànwọ́ irú ohun tí a ń kọ fún ẹni tí ó ṣe; èyí sì ni (faḍlu llāhi yu'tīhi man yashā') [5:54] [57:21] [62:4]."
+   ],
+   "backSentences": [
+    "Whoever is entrusted with carrying out a work of good and does what he was entrusted with in the best way, willingly and content with it;",
+    "has the like of the reward of the real doer who entrusted him with it; and likewise everyone who took part or contributed in bringing benefit and repelling harm, even if he did not spend any wealth for it.",
+    "The permissibility of taking a treasurer, and that this is neither vanity nor extravagance.",
+    "Abundance of lawful wealth is not a sin.",
+    "Urging the owners of wealth to give charity.",
+    "The merit of trustworthiness, and the merit of carrying out what one is entrusted with and not neglecting it, and evidence that cooperation in righteousness and fear of Allah is recorded for the one who helped like what is recorded for the one who did; and this is (faḍlu llāhi yu'tīhi man yashā') [5:54] [57:21] [62:4]."
+   ],
+   "backTranslation": "Whoever is entrusted with carrying out a work of good and does what he was entrusted with in the best way, willingly and content with it; has the like of the reward of the real doer who entrusted him with it; and likewise everyone who took part or contributed in bringing benefit and repelling harm, even if he did not spend any wealth for it. The permissibility of taking a treasurer, and that this is neither vanity nor extravagance. Abundance of lawful wealth is not a sin. Urging the owners of wealth to give charity. The merit of trustworthiness, and the merit of carrying out what one is entrusted with and not neglecting it, and evidence that cooperation in righteousness and fear of Allah is recorded for the one who helped like what is recorded for the one who did; and this is (faḍlu llāhi yu'tīhi man yashā') [5:54] [57:21] [62:4].",
+   "glossaryTerms": [
+    "s.allah",
+    "s.sadaqah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3128:sharh",
+   "hadith": "3128",
+   "field": "sharh",
+   "ar": "كان صلى الله عليه وسلم يصلي النافلة فقط على ظهر راحلته حيث توجَّهت به، ولو لم تكن تجاه القبلة، ويومئ برأسه إشارة إلى الركوع والسجود، ولا يتكلف النزول إلى الأرض؛ ليركع ويسجد ويستقبل القبلة، ولا فرق بين أن تكون نفلا مطلقا، أو من الرواتب أو من الصلوات ذوات الأسباب، ولم يكن يفعل ذلك في صلوات الفريضة، وكذلك كان يوتر على بعيره.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3128",
+   "sentences": [
+    "Ó, ki ikẹ ati ọla Ọlọhun maa ba a, máa ń kí irun nāfilah nìkan lórí ẹ̀yìn ẹranko ìgùn rẹ̀ níbikíbi tí ó bá dojú kọ, bí kò tilẹ̀ dojú kọ Qiblah, ó sì máa ń fi orí rẹ̀ ṣe àmì rukuu àti iforikanlẹ, kò sì ní fi ara ni láti sọ̀kalẹ̀ sí ilẹ̀;",
+    "láti rukuu, láti forí kanlẹ̀ àti láti kọjú sí Qiblah; kò sì sí ìyàtọ̀ láàárín kí ó jẹ́ nāfilah lásán, tàbí lára àwọn sunnah tí a mọ̀, tàbí lára àwọn irun tí ó ní ìdí; kò sì ṣe ìyẹn nínú àwọn irun ọ̀ranyàn, bẹ́ẹ̀ náà ni «كان يوتر على بعيره»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ó, ki ikẹ ati ọla Ọlọhun maa ba a, máa ń kí irun nāfilah nìkan lórí ẹ̀yìn ẹranko ìgùn rẹ̀ níbikíbi tí ó bá dojú kọ, bí kò tilẹ̀ dojú kọ Qiblah, ó sì máa ń fi orí rẹ̀ ṣe àmì rukuu àti iforikanlẹ, kò sì ní fi ara ni láti sọ̀kalẹ̀ sí ilẹ̀; láti rukuu, láti forí kanlẹ̀ àti láti kọjú sí Qiblah; kò sì sí ìyàtọ̀ láàárín kí ó jẹ́ nāfilah lásán, tàbí lára àwọn sunnah tí a mọ̀, tàbí lára àwọn irun tí ó ní ìdí; kò sì ṣe ìyẹn nínú àwọn irun ọ̀ranyàn, bẹ́ẹ̀ náà ni «كان يوتر على بعيره».",
+   "backSentences": [
+    "He, peace and blessings of Allah be upon him, used to pray only the voluntary prayer on the back of his mount wherever it turned with him, even if it was not toward the qiblah, and he made a gesture with his head indicating bowing and prostration, and did not take the trouble of dismounting to the ground;",
+    "to bow and prostrate and face the qiblah; and there is no difference between an unrestricted voluntary prayer, one of the regular sunnah prayers, or prayers with causes; and he did not do that in the obligatory prayers; and likewise «كان يوتر على بعيره»."
+   ],
+   "backTranslation": "He, peace and blessings of Allah be upon him, used to pray only the voluntary prayer on the back of his mount wherever it turned with him, even if it was not toward the qiblah, and he made a gesture with his head indicating bowing and prostration, and did not take the trouble of dismounting to the ground; to bow and prostrate and face the qiblah; and there is no difference between an unrestricted voluntary prayer, one of the regular sunnah prayers, or prayers with causes; and he did not do that in the obligatory prayers; and likewise «كان يوتر على بعيره».",
+   "glossaryTerms": [
+    "s.ruku",
+    "s.salah",
+    "s.saw",
+    "s.sujud"
+   ],
+   "keptArabic": [
+    "كان يوتر على بعيره"
+   ],
+   "keptMore": [
+    {
+     "ar": "كان يوتر على بعيره",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3128:benefits",
+   "hadith": "3128",
+   "field": "benefits",
+   "ar": [
+    "جواز صلاة النافلة في السفر على الراحلة، وفعل ابن عمر -رضي الله عنهما- لذلك أقوى من مجرد الرواية.",
+    "عدم جواز أداء الفريضة، وهي الصلوات الخمس، على الراحلة بلا ضرورة، قال العلماء: لئلا يفوته الاستقبال، فإنه يفوته ذلك وهو راكب، أما عند الضرورة من خوف أو سيل؛ فيصح، كما صحت به الأحاديث.",
+    "جهة الطريق هي البدل عن القبلة، فلا ينحرف عنها لغير حاجة المسير.",
+    "أنَّ الإيماء هنا، يقوم مقام الركوع والسجود.",
+    "الوتر ليس بواجب، حيث صلاه -صلى الله عليه وسلم- على الراحلة.",
+    "أنَّه كلما احتِيجَ إلى شيء دخله التيسير والتسهيل، وهذا من بعض ألطاف الله -تعالى- المتوالية على عباده.",
+    "سماحة هذه الشريعة، وترغيب العباد في الازدياد من الطاعات، بتسهيل سبلها، ولله الحمد والمنة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3128",
+   "sentences": [
+    "Ìyọ̀ǹda irun nāfilah nínú ìrìn àjò lórí ẹranko ìgùn, àti pé ṣíṣe tí Ibn Umar, Ọlọhun yọnu si àwọn méjèèjì, ṣe é lágbára ju ìròyìn lásán lọ.",
+    "Àìlẹ́tọ̀ọ́ kíkí irun ọ̀ranyàn, èyí tí í ṣe irun márààrún, lórí ẹranko ìgùn láìsí dandan; àwọn onímọ̀ sọ pé: kí kíkọjú sí Qiblah má baà bọ́ lọ́wọ́ rẹ̀, nítorí pé ìyẹn yóò bọ́ lọ́wọ́ rẹ̀ nígbà tí ó bá ń gùn ún; ṣùgbọ́n nígbà dandan, bí ìbẹ̀rù tàbí àgbàrá;",
+    "ó tọ́, gẹ́gẹ́ bí àwọn hadith ti fi rinlẹ̀.",
+    "Ìhà ọ̀nà ni ó rọ́pò Qiblah, nítorí náà kò ní yà kúrò níbẹ̀ àyàfi fún àìní ìrìn.",
+    "Pé àmì níhìn-ín dúró ní ipò rukuu àti iforikanlẹ.",
+    "Witr kì í ṣe ọ̀ranyàn, nítorí pé ó, ki ikẹ ati ọla Ọlọhun maa ba a, kí i lórí ẹranko ìgùn.",
+    "Pé nígbàkígbà tí a bá nílò nǹkan kan, ìrọ̀rùn àti ìdẹ̀rọ̀ máa ń wọ inú rẹ̀, èyí sì wà lára àwọn àánú Ọlọhun ti ọla Rẹ ga tí ó ń tẹ̀lé ara wọn lórí àwọn ẹrú Rẹ̀.",
+    "Ìrọ̀rùn Sharīʿah yìí, àti ìgbaniníyànjú fún àwọn ẹrú láti ṣe àlékún nínú àwọn ìtẹ̀lé àṣẹ nípa mímú ọ̀nà wọn rọrùn; ọpẹ́ àti oore ni ti Ọlọhun."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Ìyọ̀ǹda irun nāfilah nínú ìrìn àjò lórí ẹranko ìgùn, àti pé ṣíṣe tí Ibn Umar, Ọlọhun yọnu si àwọn méjèèjì, ṣe é lágbára ju ìròyìn lásán lọ.",
+    "Àìlẹ́tọ̀ọ́ kíkí irun ọ̀ranyàn, èyí tí í ṣe irun márààrún, lórí ẹranko ìgùn láìsí dandan; àwọn onímọ̀ sọ pé: kí kíkọjú sí Qiblah má baà bọ́ lọ́wọ́ rẹ̀, nítorí pé ìyẹn yóò bọ́ lọ́wọ́ rẹ̀ nígbà tí ó bá ń gùn ún; ṣùgbọ́n nígbà dandan, bí ìbẹ̀rù tàbí àgbàrá; ó tọ́, gẹ́gẹ́ bí àwọn hadith ti fi rinlẹ̀.",
+    "Ìhà ọ̀nà ni ó rọ́pò Qiblah, nítorí náà kò ní yà kúrò níbẹ̀ àyàfi fún àìní ìrìn.",
+    "Pé àmì níhìn-ín dúró ní ipò rukuu àti iforikanlẹ.",
+    "Witr kì í ṣe ọ̀ranyàn, nítorí pé ó, ki ikẹ ati ọla Ọlọhun maa ba a, kí i lórí ẹranko ìgùn.",
+    "Pé nígbàkígbà tí a bá nílò nǹkan kan, ìrọ̀rùn àti ìdẹ̀rọ̀ máa ń wọ inú rẹ̀, èyí sì wà lára àwọn àánú Ọlọhun ti ọla Rẹ ga tí ó ń tẹ̀lé ara wọn lórí àwọn ẹrú Rẹ̀.",
+    "Ìrọ̀rùn Sharīʿah yìí, àti ìgbaniníyànjú fún àwọn ẹrú láti ṣe àlékún nínú àwọn ìtẹ̀lé àṣẹ nípa mímú ọ̀nà wọn rọrùn; ọpẹ́ àti oore ni ti Ọlọhun."
+   ],
+   "backSentences": [
+    "The permissibility of the voluntary prayer while travelling on the mount; and Ibn Umar's doing it, may Allah be pleased with them both, is stronger than the mere narration.",
+    "It is not permissible to perform the obligatory prayer, which is the five prayers, on the mount without necessity; the scholars said: lest facing the qiblah be missed, for he misses that while riding; but in necessity, such as fear or a flood;",
+    "it is valid, as the hadiths have authentically established.",
+    "The direction of the road replaces the qiblah, so he does not turn away from it except for the need of travelling.",
+    "The gesture here takes the place of bowing and prostration.",
+    "The witr is not obligatory, since he, peace and blessings of Allah be upon him, prayed it on the mount.",
+    "Whenever something is needed, ease and facilitation enter it, and this is among the continuous kindnesses of Allah the Exalted to His servants.",
+    "The tolerance of this Sharia, and encouraging the servants to increase in acts of obedience by making their ways easy; and to Allah belong praise and favour."
+   ],
+   "backTranslation": "The permissibility of the voluntary prayer while travelling on the mount; and Ibn Umar's doing it, may Allah be pleased with them both, is stronger than the mere narration. It is not permissible to perform the obligatory prayer, which is the five prayers, on the mount without necessity; the scholars said: lest facing the qiblah be missed, for he misses that while riding; but in necessity, such as fear or a flood; it is valid, as the hadiths have authentically established. The direction of the road replaces the qiblah, so he does not turn away from it except for the need of travelling. The gesture here takes the place of bowing and prostration. The witr is not obligatory, since he, peace and blessings of Allah be upon him, prayed it on the mount. Whenever something is needed, ease and facilitation enter it, and this is among the continuous kindnesses of Allah the Exalted to His servants. The tolerance of this Sharia, and encouraging the servants to increase in acts of obedience by making their ways easy; and to Allah belong praise and favour.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.ruku",
+    "s.salah",
+    "s.saw",
+    "s.sujud",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3130:sharh",
+   "hadith": "3130",
+   "field": "sharh",
+   "ar": "يخبر سمرة بن جندب رضي الله عنه أنه كان صغير السن في زمن النبي صلى الله عليه وسلم ، وكان يحفظ بعض أقواله صلى الله عليه وسلم ، وما كان يمنعه من التحديث بها إلا أن هناك من هو أكبر منه سنا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3130",
+   "sentences": [
+    "Samurah ọmọ Jundub, Ọlọhun yọnu si i, sọ pé òun jẹ́ ọmọdé ní ìgbà Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, òun sì máa ń há díẹ̀ nínú àwọn ọ̀rọ̀ rẹ̀ sórí, ki ikẹ ati ọla Ọlọhun maa ba a, kò sì sí ohun tí ó dí òun lọ́wọ́ láti sọ wọ́n àyàfi pé àwọn tí wọ́n jù òun lọ ní ọjọ́ orí wà níbẹ̀."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Samurah ọmọ Jundub, Ọlọhun yọnu si i, sọ pé òun jẹ́ ọmọdé ní ìgbà Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, òun sì máa ń há díẹ̀ nínú àwọn ọ̀rọ̀ rẹ̀ sórí, ki ikẹ ati ọla Ọlọhun maa ba a, kò sì sí ohun tí ó dí òun lọ́wọ́ láti sọ wọ́n àyàfi pé àwọn tí wọ́n jù òun lọ ní ọjọ́ orí wà níbẹ̀.",
+   "backSentences": [
+    "Samurah ibn Jundub, may Allah be pleased with him, tells that he was young in age in the time of the Prophet, peace and blessings of Allah be upon him, and he used to memorize some of his sayings, peace and blessings of Allah be upon him, and nothing kept him from narrating them except that there were those older than him in age."
+   ],
+   "backTranslation": "Samurah ibn Jundub, may Allah be pleased with him, tells that he was young in age in the time of the Prophet, peace and blessings of Allah be upon him, and he used to memorize some of his sayings, peace and blessings of Allah be upon him, and nothing kept him from narrating them except that there were those older than him in age.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3130:benefits",
+   "hadith": "3130",
+   "field": "benefits",
+   "ar": [
+    "جواز حضور الصبيان مجالس الكبار ومجالس العلم.",
+    "الغلام يَتَحَمَّل العلم في صِغَره.",
+    "معرفة صحابة رسول الله -صلى الله عليه وسلم- لشرف كبارهم؛ فهم يعلمون أنهم على خير ما دام العلم يأتيهم عن أكابرهم.",
+    "الأدب مع الكبار من أهل العلم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3130",
+   "sentences": [
+    "Ìyọ̀ǹda kí àwọn ọmọdé wá sí ìjókòó àwọn àgbà àti ìjókòó ìmọ̀.",
+    "Ọmọdékùnrin lè gbé ìmọ̀ ní ìgbà èwe rẹ̀.",
+    "Àwọn alábàárìn Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, mọ ọlá àwọn àgbà wọn;",
+    "nítorí pé wọ́n mọ̀ pé àwọn wà lórí rere níwọ̀n ìgbà tí ìmọ̀ bá ń wá bá wọn láti ọ̀dọ̀ àwọn àgbà wọn.",
+    "Ìwà ọmọlúàbí pẹ̀lú àwọn àgbà nínú àwọn onímọ̀."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "text": [
+    "Ìyọ̀ǹda kí àwọn ọmọdé wá sí ìjókòó àwọn àgbà àti ìjókòó ìmọ̀.",
+    "Ọmọdékùnrin lè gbé ìmọ̀ ní ìgbà èwe rẹ̀.",
+    "Àwọn alábàárìn Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, mọ ọlá àwọn àgbà wọn; nítorí pé wọ́n mọ̀ pé àwọn wà lórí rere níwọ̀n ìgbà tí ìmọ̀ bá ń wá bá wọn láti ọ̀dọ̀ àwọn àgbà wọn.",
+    "Ìwà ọmọlúàbí pẹ̀lú àwọn àgbà nínú àwọn onímọ̀."
+   ],
+   "backSentences": [
+    "The permissibility of boys attending the gatherings of elders and the gatherings of knowledge.",
+    "The boy carries knowledge in his youth.",
+    "The Companions of the Messenger of Allah, peace and blessings of Allah be upon him, recognized the honour of their elders;",
+    "for they knew that they were upon good as long as knowledge came to them from their elders.",
+    "Good manners with the elders among the people of knowledge."
+   ],
+   "backTranslation": "The permissibility of boys attending the gatherings of elders and the gatherings of knowledge. The boy carries knowledge in his youth. The Companions of the Messenger of Allah, peace and blessings of Allah be upon him, recognized the honour of their elders; for they knew that they were upon good as long as knowledge came to them from their elders. Good manners with the elders among the people of knowledge.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3131:sharh",
+   "hadith": "3131",
+   "field": "sharh",
+   "ar": "رأى النبي صلى الله عليه وسلم في النوم أنه كان يَتَسَوَّك بسواك، فجاءه رجلان أحدهما أكبر من الآخر، فأراد أن يعطيه إلى الأصغر منهما، فقيل له: قدم الأكبر في الإعطاء، فأعطاه إلى الكبير منهما.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3131",
+   "sentences": [
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, rí i lójú oorun pé òun ń fi pákò fọ ẹnu, nígbà náà ni «رجلان أحدهما أكبر من الآخر» wá bá a, ó sì fẹ́ fún èyí tí ó kéré jù nínú wọn, nígbà náà ni a sọ fún un pé: ṣáájú àgbà nínú fífúnni, ó sì fún èyí tí ó dàgbà jù nínú wọn."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, rí i lójú oorun pé òun ń fi pákò fọ ẹnu, nígbà náà ni «رجلان أحدهما أكبر من الآخر» wá bá a, ó sì fẹ́ fún èyí tí ó kéré jù nínú wọn, nígbà náà ni a sọ fún un pé: ṣáájú àgbà nínú fífúnni, ó sì fún èyí tí ó dàgbà jù nínú wọn.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, saw in sleep that he was cleaning his teeth with a siwak, and «رجلان أحدهما أكبر من الآخر» came to him, and he wanted to give it to the younger of them, so it was said to him: put the elder first in giving, so he gave it to the elder of them."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, saw in sleep that he was cleaning his teeth with a siwak, and «رجلان أحدهما أكبر من الآخر» came to him, and he wanted to give it to the younger of them, so it was said to him: put the elder first in giving, so he gave it to the elder of them.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "رجلان أحدهما أكبر من الآخر"
+   ],
+   "keptMore": [
+    {
+     "ar": "رجلان أحدهما أكبر من الآخر",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3131:benefits",
+   "hadith": "3131",
+   "field": "benefits",
+   "ar": [
+    "رؤيا الأنبياء حق؛ لأنها وحي معصوم؛ ولذلك ما يحدث فيها يدخل في التشريع.",
+    "استحباب استخدام السواك؛ لأنه سنة نبوية مؤكدة، وهو مطهرة للفم، مرضاة للرب، وبخاصة عند الوضوء والصلاة وقراءة القرآن.",
+    "أنَّ استعمال سواك الغير بإذنه غير مكروه، ويستحب غسله ثم استعماله.",
+    "فيه تقديم ذي السن في السواك، ويلتحق به الطعام والشراب والمشي والكلام.",
+    "يجوز اجتهاد رسول الله -صلى الله عليه وسلم- لكن لا يقر على خطأ بل يصوَّب مباشرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3131",
+   "sentences": [
+    "Àlá àwọn Anabi jẹ́ òdodo;",
+    "nítorí pé ìmísí tí a ṣọ́ ni;",
+    "nítorí náà ohun tí ó bá ṣẹlẹ̀ nínú rẹ̀ wọ inú òfin.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti lo pákò;",
+    "nítorí pé Sunnah Anabi tí a tẹnu mọ́ ni, ó ń fọ ẹnu mọ́, ó sì ń mú inú Olúwa dùn, pàápàá nígbà aluwala, irun àti kíka Kuraani.",
+    "Pé lílo pákò ẹlòmíràn pẹ̀lú ìyọ̀ǹda rẹ̀ kì í ṣe ohun tí a kórìíra, a sì fẹ́ràn kí a fọ̀ ọ́ kí a tó lò ó.",
+    "Nínú rẹ̀ ni ṣíṣáájú àgbà nínú pákò, a sì so oúnjẹ, ohun mímu, ìrìn àti ọ̀rọ̀ mọ́ ọn.",
+    "Ijtihād jẹ́ ẹ̀tọ́ fún Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ṣùgbọ́n a kì í fi í sílẹ̀ lórí àṣìṣe, ṣùgbọ́n a máa ń tún un ṣe lẹ́sẹ̀kẹsẹ̀."
+   ],
+   "breaks": [
+    0,
+    3,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Àlá àwọn Anabi jẹ́ òdodo; nítorí pé ìmísí tí a ṣọ́ ni; nítorí náà ohun tí ó bá ṣẹlẹ̀ nínú rẹ̀ wọ inú òfin.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti lo pákò; nítorí pé Sunnah Anabi tí a tẹnu mọ́ ni, ó ń fọ ẹnu mọ́, ó sì ń mú inú Olúwa dùn, pàápàá nígbà aluwala, irun àti kíka Kuraani.",
+    "Pé lílo pákò ẹlòmíràn pẹ̀lú ìyọ̀ǹda rẹ̀ kì í ṣe ohun tí a kórìíra, a sì fẹ́ràn kí a fọ̀ ọ́ kí a tó lò ó.",
+    "Nínú rẹ̀ ni ṣíṣáájú àgbà nínú pákò, a sì so oúnjẹ, ohun mímu, ìrìn àti ọ̀rọ̀ mọ́ ọn.",
+    "Ijtihād jẹ́ ẹ̀tọ́ fún Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ṣùgbọ́n a kì í fi í sílẹ̀ lórí àṣìṣe, ṣùgbọ́n a máa ń tún un ṣe lẹ́sẹ̀kẹsẹ̀."
+   ],
+   "backSentences": [
+    "The dreams of the prophets are true;",
+    "because they are protected revelation;",
+    "and therefore what happens in them enters into legislation.",
+    "The recommendation of using the siwak;",
+    "because it is an emphasized prophetic Sunnah, and it purifies the mouth and pleases the Lord, especially at ablution, prayer and reciting the Quran.",
+    "Using another's siwak with his permission is not disliked, and it is recommended to wash it and then use it.",
+    "In it is putting the elder first with the siwak, and food, drink, walking and speaking are joined to it.",
+    "Ijtihad is permissible for the Messenger of Allah, peace and blessings of Allah be upon him, but he is not left upon an error; rather he is corrected at once."
+   ],
+   "backTranslation": "The dreams of the prophets are true; because they are protected revelation; and therefore what happens in them enters into legislation. The recommendation of using the siwak; because it is an emphasized prophetic Sunnah, and it purifies the mouth and pleases the Lord, especially at ablution, prayer and reciting the Quran. Using another's siwak with his permission is not disliked, and it is recommended to wash it and then use it. In it is putting the elder first with the siwak, and food, drink, walking and speaking are joined to it. Ijtihad is permissible for the Messenger of Allah, peace and blessings of Allah be upon him, but he is not left upon an error; rather he is corrected at once.",
+   "glossaryTerms": [
+    "s.quran",
+    "s.rasul",
+    "s.salah",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
