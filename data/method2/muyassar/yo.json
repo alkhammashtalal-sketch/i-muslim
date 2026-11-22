@@ -6856,6 +6856,326 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:35",
+   "ar": "اذكر -أيها الرسول- ما كان من أمر مريم وأمها وابنها عيسى عليه السلام؛ لتردَّ بذلك على من ادعوا أُلوهية عيسى أو بنوَّته لله سبحانه، إذ قالت امرأة عمران حين حملت: يا ربِّ إني جعلت لك ما في بطني خالصا لك، لخدمة \"بيت المقدس\"، فتقبَّل مني؛ إنك أنت وحدك السميع لدعائي، العليم بنيتي.",
+   "sentences": [
+    "Rántí – ìwọ Òjíṣẹ́ – ọ̀rọ̀ Mọryam, ìyá rẹ̀ àti ọmọ rẹ̀ ‘Īsā kí ìkẹ́ Ọlọ́hun máa bá a;",
+    "kí o lè fi èyí dá àwọn tí wọ́n sọ pé ‘Īsā jẹ́ ọlọ́hun tàbí ọmọ Allāhu – mímọ́ ni fún Un – lóhùn; nígbà tí aya ‘Imrọ̄n sọ, nígbà tí ó lóyún, pé: Olúwa mi, mo ti ya oyún inú mi sọ́tọ̀ fún Ọ nìkan, fún iṣẹ́ ìsìn Baetul-Maƙdis, “Nítorí náà, gbà á lọ́wọ́ mi” [Āl ‘Imrān 3:35, ìtumọ̀ al-Ƙur’ān ti Mikail];",
+    "“dájúdájú Ìwọ ni Olùgbọ́, Onímọ̀” [Āl ‘Imrān 3:35, ìtumọ̀ al-Ƙur’ān ti Mikail] – Ìwọ nìkan ni Olùgbọ́ àdúà mi, Onímọ̀ nípa èròǹgbà mi –."
+   ],
+   "text": "Rántí – ìwọ Òjíṣẹ́ – ọ̀rọ̀ Mọryam, ìyá rẹ̀ àti ọmọ rẹ̀ ‘Īsā kí ìkẹ́ Ọlọ́hun máa bá a; kí o lè fi èyí dá àwọn tí wọ́n sọ pé ‘Īsā jẹ́ ọlọ́hun tàbí ọmọ Allāhu – mímọ́ ni fún Un – lóhùn; nígbà tí aya ‘Imrọ̄n sọ, nígbà tí ó lóyún, pé: Olúwa mi, mo ti ya oyún inú mi sọ́tọ̀ fún Ọ nìkan, fún iṣẹ́ ìsìn Baetul-Maƙdis, “Nítorí náà, gbà á lọ́wọ́ mi” [Āl ‘Imrān 3:35, ìtumọ̀ al-Ƙur’ān ti Mikail]; “dájúdájú Ìwọ ni Olùgbọ́, Onímọ̀” [Āl ‘Imrān 3:35, ìtumọ̀ al-Ƙur’ān ti Mikail] – Ìwọ nìkan ni Olùgbọ́ àdúà mi, Onímọ̀ nípa èròǹgbà mi –.",
+   "backSentences": [
+    "Remember – O Messenger – the affair of Maryam, her mother and her son 'Isa, peace be upon him;",
+    "so that by it you answer those who said that 'Isa is a god or the son of Allah – glory be to Him –; when the wife of 'Imran said, when she conceived: My Lord, I have set apart what is in my womb for You alone, for the service of Bayt al-Maqdis, \"So, take it from me\" [3:35, translation of the meanings by Mikail];",
+    "\"truly You are the Hearer, the Knower\" [3:35, translation of the meanings by Mikail] – You alone are the Hearer of my supplication, the Knower of my intention –."
+   ],
+   "backTranslation": "Remember – O Messenger – the affair of Maryam, her mother and her son 'Isa, peace be upon him; so that by it you answer those who said that 'Isa is a god or the son of Allah – glory be to Him –; when the wife of 'Imran said, when she conceived: My Lord, I have set apart what is in my womb for You alone, for the service of Bayt al-Maqdis, \"So, take it from me\" [3:35, translation of the meanings by Mikail]; \"truly You are the Hearer, the Knower\" [3:35, translation of the meanings by Mikail] – You alone are the Hearer of my supplication, the Knower of my intention –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:35",
+     "sura": 3,
+     "aya": 35,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Nítorí náà, gbà á lọ́wọ́ mi",
+     "ar": "فَتَقَبَّلْ مِنِّي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:35",
+     "sura": 3,
+     "aya": 35,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dájúdájú Ìwọ ni Olùgbọ́, Onímọ̀",
+     "ar": "إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:36",
+   "ar": "فلما تمَّ حملها ووضعت مولودها قالت: ربِّ إني وضعتها أنثى لا تصلح للخدمة في \"بيت المقدس\" -والله أعلم بما وضَعَتْ، وسوف يجعل الله لها شأنًا- وقالت: وليس الذكر الذي أردت للخدمة كالأنثى في ذلك؛ لأن الذكر أقوى على الخدمة وأقْوَم بها، وإني سمَّيتها مريم، وإني حصَّنتها بك هي وذريَّتها من الشيطان المطرود من رحمتك.",
+   "sentences": [
+    "“Nígbà tí ó bí i, ó sọ pé: “Olúwa mi, dájúdájú mo bí i ní obìnrin” [Āl ‘Imrān 3:36, ìtumọ̀ al-Ƙur’ān ti Mikail] – nígbà tí oyún rẹ̀ pé tí ó sì bí ọmọ rẹ̀; obìnrin kò lè ṣiṣẹ́ ìsìn ní Baetul-Maƙdis –, – Allāhu ló mọ ohun tí ó bí jùlọ, Allāhu yóò sì fún un ní ipò ńlá –, ó sì sọ pé: Ọkùnrin tí mo fẹ́ fún iṣẹ́ ìsìn kò dà bí obìnrin nínú ìyẹn;",
+    "nítorí pé ọkùnrin lágbára jù fún iṣẹ́ náà, ó sì dúró déédé jù nínú rẹ̀; mo sì sọ ọ́ ní Mọryam, mo sì fi Ọ́ ṣe ààbò fún òun àti àrọ́mọdọ́mọ rẹ̀ kúrò lọ́dọ̀ aṣ-Ṣaetọ̄n tí a lé jìnnà sí àánú Rẹ."
+   ],
+   "text": "“Nígbà tí ó bí i, ó sọ pé: “Olúwa mi, dájúdájú mo bí i ní obìnrin” [Āl ‘Imrān 3:36, ìtumọ̀ al-Ƙur’ān ti Mikail] – nígbà tí oyún rẹ̀ pé tí ó sì bí ọmọ rẹ̀; obìnrin kò lè ṣiṣẹ́ ìsìn ní Baetul-Maƙdis –, – Allāhu ló mọ ohun tí ó bí jùlọ, Allāhu yóò sì fún un ní ipò ńlá –, ó sì sọ pé: Ọkùnrin tí mo fẹ́ fún iṣẹ́ ìsìn kò dà bí obìnrin nínú ìyẹn; nítorí pé ọkùnrin lágbára jù fún iṣẹ́ náà, ó sì dúró déédé jù nínú rẹ̀; mo sì sọ ọ́ ní Mọryam, mo sì fi Ọ́ ṣe ààbò fún òun àti àrọ́mọdọ́mọ rẹ̀ kúrò lọ́dọ̀ aṣ-Ṣaetọ̄n tí a lé jìnnà sí àánú Rẹ.",
+   "backSentences": [
+    "\"At the time she bore her, she spoke: 'O Lord of mine, surely I bore her as a woman\" [3:36, translation of the meanings by Mikail] – when her pregnancy was complete and she gave birth to her child; a woman cannot do the service in Bayt al-Maqdis –, – Allah knows best what she bore, and Allah will give her a great standing –, and she said: The male I wanted for the service is not like the female in that;",
+    "for the male is stronger for that work and more upright in it; and I have named her Maryam, and I have made You a refuge for her and her offspring from Satan, driven far from Your mercy."
+   ],
+   "backTranslation": "\"At the time she bore her, she spoke: 'O Lord of mine, surely I bore her as a woman\" [3:36, translation of the meanings by Mikail] – when her pregnancy was complete and she gave birth to her child; a woman cannot do the service in Bayt al-Maqdis –, – Allah knows best what she bore, and Allah will give her a great standing –, and she said: The male I wanted for the service is not like the female in that; for the male is stronger for that work and more upright in it; and I have named her Maryam, and I have made You a refuge for her and her offspring from Satan, driven far from Your mercy.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:36",
+     "sura": 3,
+     "aya": 36,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Nígbà tí ó bí i, ó sọ pé: “Olúwa mi, dájúdájú mo bí i ní obìnrin",
+     "ar": "فَلَمَّا وَضَعَتْهَا قَالَتْ رَبِّ إِنِّي وَضَعْتُهَا أُنثَىٰ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:38",
+   "ar": "عندما رأى زكريا ما أكرم الله به مريم مِن رزقه وفضله توجه إلى ربه قائلا يا ربِّ أعطني من عندك ولدًا صالحًا مباركًا، إنك سميع الدعاء لمن دعاك.",
+   "sentences": [
+    "Nígbà tí Zakariyyā rí ohun tí Allāhu fi ṣe àpọ́nlé fún Mọryam nínú arísìkí Rẹ̀ àti oore-àjùlọ Rẹ̀, ó dojú kọ Olúwa rẹ̀, ó ń sọ pé: Olúwa mi, fún mi ní ọmọ rere alábùkún láti ọ̀dọ̀ Rẹ, nítorí pé Ìwọ ń gbọ́ àdúà ẹni tí ó bá pè Ọ́."
+   ],
+   "text": "Nígbà tí Zakariyyā rí ohun tí Allāhu fi ṣe àpọ́nlé fún Mọryam nínú arísìkí Rẹ̀ àti oore-àjùlọ Rẹ̀, ó dojú kọ Olúwa rẹ̀, ó ń sọ pé: Olúwa mi, fún mi ní ọmọ rere alábùkún láti ọ̀dọ̀ Rẹ, nítorí pé Ìwọ ń gbọ́ àdúà ẹni tí ó bá pè Ọ́.",
+   "backSentences": [
+    "When Zakariyya saw how Allah had honoured Maryam with His provision and His grace, he turned to his Lord, saying: My Lord, give me a good, blessed child from Yourself, for You hear the supplication of whoever calls on You."
+   ],
+   "backTranslation": "When Zakariyya saw how Allah had honoured Maryam with His provision and His grace, he turned to his Lord, saying: My Lord, give me a good, blessed child from Yourself, for You hear the supplication of whoever calls on You.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:40",
+   "ar": "قال زكريا فرحًا متعجبًا: ربِّ أنَّى يكون لي غلام مع أن الشيخوخة قد بلغت مني مبلغها، وامرأتي عقيم لا تلد؟ قال: كذلك يفعل الله ما يشاء من الأفعال العجيبة المخالفة للعادة.",
+   "sentences": [
+    "Zakariyyā sọ pẹ̀lú ìdùnnú àti ìyanu: “Olúwa mi, báwo ni èmi yóò ṣe ní ọmọkùnrin; mo mà ti dàgbàlágbà, àgàn sì ni obìnrin mi?” [Āl ‘Imrān 3:40, ìtumọ̀ al-Ƙur’ān ti Mikail] – ọjọ́ ogbó ti dé òpin rẹ̀ lára mi, obìnrin mi sì yàgàn, kò bímọ –.",
+    "Ó sọ pé: “Báyẹn ni Allāhu ṣe ń ṣe ohun tí Ó bá fẹ́” [Āl ‘Imrān 3:40, ìtumọ̀ al-Ƙur’ān ti Mikail] – Allāhu ń ṣe àwọn iṣẹ́ ìyanu tí ó yàtọ̀ sí àṣà –."
+   ],
+   "text": "Zakariyyā sọ pẹ̀lú ìdùnnú àti ìyanu: “Olúwa mi, báwo ni èmi yóò ṣe ní ọmọkùnrin; mo mà ti dàgbàlágbà, àgàn sì ni obìnrin mi?” [Āl ‘Imrān 3:40, ìtumọ̀ al-Ƙur’ān ti Mikail] – ọjọ́ ogbó ti dé òpin rẹ̀ lára mi, obìnrin mi sì yàgàn, kò bímọ –. Ó sọ pé: “Báyẹn ni Allāhu ṣe ń ṣe ohun tí Ó bá fẹ́” [Āl ‘Imrān 3:40, ìtumọ̀ al-Ƙur’ān ti Mikail] – Allāhu ń ṣe àwọn iṣẹ́ ìyanu tí ó yàtọ̀ sí àṣà –.",
+   "backSentences": [
+    "Zakariyya said with joy and wonder: \"O my Lord, how am I going to have a boy; I have indeed grown very old, and my woman is barren?\" [3:40, translation of the meanings by Mikail] – old age has reached its limit in me, and my wife is barren, she does not give birth –.",
+    "He said: \"That is how Allah does whatever He wants\" [3:40, translation of the meanings by Mikail] – Allah does wondrous deeds that differ from the usual –."
+   ],
+   "backTranslation": "Zakariyya said with joy and wonder: \"O my Lord, how am I going to have a boy; I have indeed grown very old, and my woman is barren?\" [3:40, translation of the meanings by Mikail] – old age has reached its limit in me, and my wife is barren, she does not give birth –. He said: \"That is how Allah does whatever He wants\" [3:40, translation of the meanings by Mikail] – Allah does wondrous deeds that differ from the usual –.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:40",
+     "sura": 3,
+     "aya": 40,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Olúwa mi, báwo ni èmi yóò ṣe ní ọmọkùnrin; mo mà ti dàgbàlágbà, àgàn sì ni obìnrin mi?",
+     "ar": "رَبِّ أَنَّىٰ يَكُونُ لِي غُلَامٌ وَقَدْ بَلَغَنِيَ الْكِبَرُ وَامْرَأَتِي عَاقِرٌ",
+     "edge": "قَالَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:40",
+     "sura": 3,
+     "aya": 40,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Báyẹn ni Allāhu ṣe ń ṣe ohun tí Ó bá fẹ́",
+     "ar": "كَذَٰلِكَ اللَّهُ يَفْعَلُ مَا يَشَاءُ",
+     "edge": "قَالَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:41",
+   "ar": "قال زكريَّا: رب اجعل لي علامةً أستدلُّ بها على وجود الولد مني؛ ليحصل لي السرور والاستبشار، قال: علامتك التي طلبتها: ألا تستطيع التحدث إلى الناس ثلاثة أيام إلا بإشارة إليهم، مع أنك سويٌّ صحيح، وفي هذه المدة أكثِرْ من ذكر ربك، وصلِّ له أواخر النهار وأوائله.",
+   "sentences": [
+    "Zakariyyā sọ pé: Olúwa mi, ṣe àmì kan fún mi tí màá fi mọ̀ pé ọmọ máa wá láti ọ̀dọ̀ mi;",
+    "kí ìdùnnú àti ìró ayọ̀ lè bá mi; Ó sọ pé: Àmì rẹ tí o béèrè ni pé o kò níí lè bá àwọn ènìyàn sọ̀rọ̀ fún ọjọ́ mẹ́ta àyàfi pẹ̀lú títọ́ka sí wọn, bẹ́ẹ̀ sì ni ara rẹ pé, o sì ní àlàáfíà; nínú àsìkò yìí, máa ṣe ìrántí Olúwa rẹ ní ọ̀pọ̀lọpọ̀, kí o sì máa kírun fún Un ní ìparí ọ̀sán àti ní ìbẹ̀rẹ̀ rẹ̀."
+   ],
+   "text": "Zakariyyā sọ pé: Olúwa mi, ṣe àmì kan fún mi tí màá fi mọ̀ pé ọmọ máa wá láti ọ̀dọ̀ mi; kí ìdùnnú àti ìró ayọ̀ lè bá mi; Ó sọ pé: Àmì rẹ tí o béèrè ni pé o kò níí lè bá àwọn ènìyàn sọ̀rọ̀ fún ọjọ́ mẹ́ta àyàfi pẹ̀lú títọ́ka sí wọn, bẹ́ẹ̀ sì ni ara rẹ pé, o sì ní àlàáfíà; nínú àsìkò yìí, máa ṣe ìrántí Olúwa rẹ ní ọ̀pọ̀lọpọ̀, kí o sì máa kírun fún Un ní ìparí ọ̀sán àti ní ìbẹ̀rẹ̀ rẹ̀.",
+   "backSentences": [
+    "Zakariyya said: My Lord, make a sign for me by which I will know that a child will come from me;",
+    "so that joy and good tidings may come to me; He said: Your sign that you asked for is that you will not be able to speak to people for three days except by pointing to them, while your body is sound and you are well; in this time remember your Lord much, and pray to Him at the end of the day and at its beginning."
+   ],
+   "backTranslation": "Zakariyya said: My Lord, make a sign for me by which I will know that a child will come from me; so that joy and good tidings may come to me; He said: Your sign that you asked for is that you will not be able to speak to people for three days except by pointing to them, while your body is sound and you are well; in this time remember your Lord much, and pray to Him at the end of the day and at its beginning.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:43",
+   "ar": "يا مريم داومي على الطاعة لربك، وقومي في خشوع وتواضع، واسجدي واركعي مع الراكعين؛ شكرًا لله على ما أولاكِ من نعمه.",
+   "sentences": [
+    "Mọryam, máa tẹpẹlẹ mọ́ títẹ̀lé àṣẹ Olúwa rẹ, dìde dúró pẹ̀lú ìtẹríba àti ìrẹ̀lẹ̀, forí kanlẹ̀, kí o sì tẹ orúnkún pẹ̀lú àwọn tí ń tẹ orúnkún;",
+    "ní ìdúpẹ́ fún Allāhu lórí àwọn ìdẹ̀ra Rẹ̀ tí Ó fi ta ọ́ lọ́rẹ."
+   ],
+   "text": "Mọryam, máa tẹpẹlẹ mọ́ títẹ̀lé àṣẹ Olúwa rẹ, dìde dúró pẹ̀lú ìtẹríba àti ìrẹ̀lẹ̀, forí kanlẹ̀, kí o sì tẹ orúnkún pẹ̀lú àwọn tí ń tẹ orúnkún; ní ìdúpẹ́ fún Allāhu lórí àwọn ìdẹ̀ra Rẹ̀ tí Ó fi ta ọ́ lọ́rẹ.",
+   "backSentences": [
+    "Maryam, persist in obeying the command of your Lord, stand in humility and lowliness, prostrate, and bow with those who bow;",
+    "in thanks to Allah for His blessings which He has given you."
+   ],
+   "backTranslation": "Maryam, persist in obeying the command of your Lord, stand in humility and lowliness, prostrate, and bow with those who bow; in thanks to Allah for His blessings which He has given you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:47",
+   "ar": "قالت مريم متعجبة من هذا الأمر: أنَّى يكون لي ولد وأنا لست بذات زوج ولا بَغِيٍّ؟ قال لها المَلَك: هذا الذي يحدث لكِ ليس بمستبعد على الإله القادر، الذي يوجِد ما يشاء من العدم، فإذا أراد إيجاد شيء فإنما يقول له: \"كُن\" فيكون.",
+   "sentences": [
+    "Mọryam sọ pẹ̀lú ìyanu nípa ọ̀rọ̀ yìí: Báwo ni èmi yóò ṣe ní ọmọ, nígbà tí n kò ní ọkọ, tí n kì í sì í ṣe aṣẹ́wó?",
+    "Mọlāika náà sọ fún un pé: Ohun tí ń ṣẹlẹ̀ sí ọ yìí kò jìnnà fún Ọlọ́hun Alágbára, Ẹni tí ń mú ohun tí Ó bá fẹ́ wá láti inú òfo; nígbà tí Ó bá fẹ́ mú nǹkan kan wá, Ó kàn máa sọ fún un pé: Jẹ́ bẹ́ẹ̀, ó sì máa jẹ́ bẹ́ẹ̀."
+   ],
+   "text": "Mọryam sọ pẹ̀lú ìyanu nípa ọ̀rọ̀ yìí: Báwo ni èmi yóò ṣe ní ọmọ, nígbà tí n kò ní ọkọ, tí n kì í sì í ṣe aṣẹ́wó? Mọlāika náà sọ fún un pé: Ohun tí ń ṣẹlẹ̀ sí ọ yìí kò jìnnà fún Ọlọ́hun Alágbára, Ẹni tí ń mú ohun tí Ó bá fẹ́ wá láti inú òfo; nígbà tí Ó bá fẹ́ mú nǹkan kan wá, Ó kàn máa sọ fún un pé: Jẹ́ bẹ́ẹ̀, ó sì máa jẹ́ bẹ́ẹ̀.",
+   "backSentences": [
+    "Maryam said in wonder at this matter: How shall I have a child, when I have no husband, and I am not unchaste?",
+    "The angel said to her: What is happening to you is not far for the Powerful God, who brings what He wills into being out of nothing; when He wants to bring a thing into being, He only says to it: Be, and it is."
+   ],
+   "backTranslation": "Maryam said in wonder at this matter: How shall I have a child, when I have no husband, and I am not unchaste? The angel said to her: What is happening to you is not far for the Powerful God, who brings what He wills into being out of nothing; when He wants to bring a thing into being, He only says to it: Be, and it is.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:48",
+   "ar": "ويعلمه الكتابة، والسداد في القول والفعل، والتوراة التي أوحاها الله إلى موسى عليه السلام، والإنجيل الذي أنزل الله عليه.",
+   "sentences": [
+    "Yóò sì kọ́ ọ ní ìkọ̀wé, ìtọ́sọ́nà nínú ọ̀rọ̀ àti ìṣe, at-Taorāh tí Allāhu fi ránṣẹ́ sí Mūsā kí ìkẹ́ Ọlọ́hun máa bá a, àti al-’Injīl tí Allāhu sọ̀kalẹ̀ fún un."
+   ],
+   "text": "Yóò sì kọ́ ọ ní ìkọ̀wé, ìtọ́sọ́nà nínú ọ̀rọ̀ àti ìṣe, at-Taorāh tí Allāhu fi ránṣẹ́ sí Mūsā kí ìkẹ́ Ọlọ́hun máa bá a, àti al-’Injīl tí Allāhu sọ̀kalẹ̀ fún un.",
+   "backSentences": [
+    "And He will teach him writing, rightness in word and deed, the Torah which Allah revealed to Musa, peace be upon him, and the Gospel which Allah sent down to him."
+   ],
+   "backTranslation": "And He will teach him writing, rightness in word and deed, the Torah which Allah revealed to Musa, peace be upon him, and the Gospel which Allah sent down to him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:50",
+   "ar": "وجئتكم مصدقًا بما في التوراة، ولأحلَّ لكم بوحي من الله بعض ما حرَّمه الله عليكم تخفيفًا من الله ورحمة، وجئتكم بحجة من ربكم على صدق ما أقول لكم، فاتقوا الله ولا تخالفوا أمره، وأطيعوني فيما أبلغكم به عن الله.",
+   "sentences": [
+    "Mo wá bá yín ní ẹni tí ń fi òdodo ohun tí ó wà nínú at-Taorāh rinlẹ̀, àti kí n sì lè ṣe ẹ̀tọ́ fún yín ní apá kan nínú ohun tí Allāhu ṣe ní èèwọ̀ fún yín, pẹ̀lú ìmísí láti ọ̀dọ̀ Allāhu, ní ìmúfúyẹ́ àti àánú láti ọ̀dọ̀ Allāhu; mo sì mú ẹ̀rí kan wá fún yín láti ọ̀dọ̀ Olúwa yín lórí òdodo ohun tí mò ń sọ fún yín; nítorí náà, ẹ bẹ̀rù Allāhu, ẹ má ṣe yapa àṣẹ Rẹ̀, kí ẹ sì tẹ̀lé mi nínú ohun tí mò ń jẹ́ fún yín láti ọ̀dọ̀ Allāhu."
+   ],
+   "text": "Mo wá bá yín ní ẹni tí ń fi òdodo ohun tí ó wà nínú at-Taorāh rinlẹ̀, àti kí n sì lè ṣe ẹ̀tọ́ fún yín ní apá kan nínú ohun tí Allāhu ṣe ní èèwọ̀ fún yín, pẹ̀lú ìmísí láti ọ̀dọ̀ Allāhu, ní ìmúfúyẹ́ àti àánú láti ọ̀dọ̀ Allāhu; mo sì mú ẹ̀rí kan wá fún yín láti ọ̀dọ̀ Olúwa yín lórí òdodo ohun tí mò ń sọ fún yín; nítorí náà, ẹ bẹ̀rù Allāhu, ẹ má ṣe yapa àṣẹ Rẹ̀, kí ẹ sì tẹ̀lé mi nínú ohun tí mò ń jẹ́ fún yín láti ọ̀dọ̀ Allāhu.",
+   "backSentences": [
+    "I have come to you confirming what is in the Torah, and to make lawful for you, by revelation from Allah, part of what Allah made unlawful for you, as a lightening and a mercy from Allah; and I have brought you a proof from your Lord of the truth of what I tell you; so fear Allah, do not go against His command, and obey me in what I convey to you from Allah."
+   ],
+   "backTranslation": "I have come to you confirming what is in the Torah, and to make lawful for you, by revelation from Allah, part of what Allah made unlawful for you, as a lightening and a mercy from Allah; and I have brought you a proof from your Lord of the truth of what I tell you; so fear Allah, do not go against His command, and obey me in what I convey to you from Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:51",
+   "ar": "إن الله الذي أدعوكم إليه هو وحده ربي وربكم فاعبدوه، فأنا وأنتم سواء في العبودية والخضوع له، وهذا هو الطريق الذي لا اعوجاج فيه.",
+   "sentences": [
+    "Dájúdájú Allāhu tí mò ń pè yín sí, Òun nìkan ni Olúwa mi àti Olúwa yín, nítorí náà ẹ jọ́sìn fún Un; èmi àti ẹ̀yin dọ́gba nínú jíjẹ́ ẹrú àti ìtẹríba fún Un; èyí ni ọ̀nà tí kò sí wíwọ́ kankan nínú rẹ̀."
+   ],
+   "text": "Dájúdájú Allāhu tí mò ń pè yín sí, Òun nìkan ni Olúwa mi àti Olúwa yín, nítorí náà ẹ jọ́sìn fún Un; èmi àti ẹ̀yin dọ́gba nínú jíjẹ́ ẹrú àti ìtẹríba fún Un; èyí ni ọ̀nà tí kò sí wíwọ́ kankan nínú rẹ̀.",
+   "backSentences": [
+    "Indeed Allah, to whom I call you, He alone is my Lord and your Lord, so worship Him; I and you are equal in servitude and submission to Him; this is the path in which there is no crookedness."
+   ],
+   "backTranslation": "Indeed Allah, to whom I call you, He alone is my Lord and your Lord, so worship Him; I and you are equal in servitude and submission to Him; this is the path in which there is no crookedness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:52",
+   "ar": "فلما استشعر عيسى منهم التصميم على الكفر نادى في أصحابه الخُلَّص: مَن يكون معي في نصرة دين الله؟ قال أصفياء عيسى: نحن أنصار دين الله والداعون إليه، صدَّقنا بالله واتبعناك، واشهد أنت يا عيسى بأنا مستسلمون لله بالتوحيد والطاعة.",
+   "sentences": [
+    "Nígbà tí ‘Īsā fura sí ìpinnu wọn lórí àìgbàgbọ́, ó ké sí àwọn sàábé rẹ̀ olóòótọ́: Ta ni yóò wà pẹ̀lú mi nínú ríran ẹ̀sìn Allāhu lọ́wọ́?",
+    "Àwọn ẹni àṣàyàn ‘Īsā sọ pé: Àwa ni alátìlẹ́yìn ẹ̀sìn Allāhu àti olùpèpè sí i; a ti gbàgbọ́ nínú Allāhu, a sì tẹ̀lé ọ; ìwọ ‘Īsā, jẹ́rìí pé dájúdájú àwa jọ̀wọ́ ara wa fún Allāhu pẹ̀lú ìṣọ̀kan Rẹ̀ àti ìtẹ̀lé àṣẹ Rẹ̀."
+   ],
+   "text": "Nígbà tí ‘Īsā fura sí ìpinnu wọn lórí àìgbàgbọ́, ó ké sí àwọn sàábé rẹ̀ olóòótọ́: Ta ni yóò wà pẹ̀lú mi nínú ríran ẹ̀sìn Allāhu lọ́wọ́? Àwọn ẹni àṣàyàn ‘Īsā sọ pé: Àwa ni alátìlẹ́yìn ẹ̀sìn Allāhu àti olùpèpè sí i; a ti gbàgbọ́ nínú Allāhu, a sì tẹ̀lé ọ; ìwọ ‘Īsā, jẹ́rìí pé dájúdájú àwa jọ̀wọ́ ara wa fún Allāhu pẹ̀lú ìṣọ̀kan Rẹ̀ àti ìtẹ̀lé àṣẹ Rẹ̀.",
+   "backSentences": [
+    "When 'Isa sensed their resolve on disbelief, he called to his sincere companions: Who will be with me in supporting the religion of Allah?",
+    "The chosen ones of 'Isa said: We are the supporters of the religion of Allah and those who call to it; we have believed in Allah and followed you; you, 'Isa, bear witness that we have submitted ourselves to Allah with His oneness and obedience to His command."
+   ],
+   "backTranslation": "When 'Isa sensed their resolve on disbelief, he called to his sincere companions: Who will be with me in supporting the religion of Allah? The chosen ones of 'Isa said: We are the supporters of the religion of Allah and those who call to it; we have believed in Allah and followed you; you, 'Isa, bear witness that we have submitted ourselves to Allah with His oneness and obedience to His command.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.isa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:53",
+   "ar": "ربنا صدَّقنا بما أنزلت من الإنجيل، واتبعنا رسولك عيسى عليه السلام، فاجعلنا ممن شهدوا لك بالوحدانية ولأنبيائك بالرسالة، وهم أمة محمد صلى الله عليه وسلم الذين يشهدون للرسل بأنهم بلَّغوا أممهم.",
+   "sentences": [
+    "Olúwa wa, a gba ohun tí O sọ̀kalẹ̀ nínú al-’Injīl gbọ́, a sì tẹ̀lé Òjíṣẹ́ Rẹ ‘Īsā kí ìkẹ́ Ọlọ́hun máa bá a; nítorí náà kọ wá mọ́ àwọn tí wọ́n jẹ́rìí fún Ọ pé Ìwọ nìkan ni, tí wọ́n sì jẹ́rìí fún àwọn Ànábì Rẹ pé wọ́n jẹ́ òjíṣẹ́, àwọn ni ìjọ Muhammad ﷺ tí ń jẹ́rìí fún àwọn Òjíṣẹ́ pé wọ́n ti jíṣẹ́ fún àwọn ìjọ wọn."
+   ],
+   "text": "Olúwa wa, a gba ohun tí O sọ̀kalẹ̀ nínú al-’Injīl gbọ́, a sì tẹ̀lé Òjíṣẹ́ Rẹ ‘Īsā kí ìkẹ́ Ọlọ́hun máa bá a; nítorí náà kọ wá mọ́ àwọn tí wọ́n jẹ́rìí fún Ọ pé Ìwọ nìkan ni, tí wọ́n sì jẹ́rìí fún àwọn Ànábì Rẹ pé wọ́n jẹ́ òjíṣẹ́, àwọn ni ìjọ Muhammad ﷺ tí ń jẹ́rìí fún àwọn Òjíṣẹ́ pé wọ́n ti jíṣẹ́ fún àwọn ìjọ wọn.",
+   "backSentences": [
+    "Our Lord, we have believed in what You sent down of the Gospel, and we have followed Your Messenger 'Isa, peace be upon him; so count us among those who bore witness to You that You alone are God, and bore witness to Your Prophets that they were messengers, who are the nation of Muhammad ﷺ who bear witness for the Messengers that they conveyed the message to their nations."
+   ],
+   "backTranslation": "Our Lord, we have believed in what You sent down of the Gospel, and we have followed Your Messenger 'Isa, peace be upon him; so count us among those who bore witness to You that You alone are God, and bore witness to Your Prophets that they were messengers, who are the nation of Muhammad ﷺ who bear witness for the Messengers that they conveyed the message to their nations.",
+   "glossaryTerms": [
+    "m.as",
+    "m.isa",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
