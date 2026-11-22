@@ -7828,6 +7828,314 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3433:sharh",
+   "hadith": "3433",
+   "field": "sharh",
+   "ar": "دل الحديث على أن المسلم إذا عطس فعليه أن يحمد الله تعالى ؛ لأن العاطس قد حصل له بالعطاس نعمة ومنفعة بخروج الأبخرة المحْتَقَنَة في دِماغِه التي لو بقيت فيه لأحدثت له أمراضًا عَسِرَة، لذا شُرع له حمد الله تعالى على هذه النعمة، ثم يجب على من يسمعه أن يشمته، بأن يقول له: يرحمك الله، ويرد عليه العاطس بقوله: يهديكم الله ويصلح بالكم، فحصل بالعطاس منفعةٌ عائدة على العاطس وعلى السامع، وهذا من عظيم فضل هذا الدين على الناس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3433",
+   "sentences": [
+    "حدیث دې ته اشاره کوي چې مسلمان کله پرنجی وکړي، نو پر هغه لازم دي چې د الله تعالی ستاینه وکړي؛",
+    "ځکه چې پرنجی کوونکي ته د پرنجي په واسطه نعمت او ګټه ورسېده، په دې چې په دماغ کې یې بند شوي بخارات ووتل، چې که پکې پاتې شوي وای، سختې ناروغۍ به یې ورته پیدا کړې وای، نو ځکه ورته په دې نعمت د الله تعالی ستاینه مشروع شوه، بیا پر هغه چا واجب دي چې دی اوري چې ځواب یې ورکړي، په دې چې ورته ووايي: «يرحمك الله»، او پرنجی کوونکی یې په دې وینا ځواب ورکوي: «يهديكم الله ويصلح بالكم»، نو د پرنجي په واسطه داسې ګټه ترلاسه شوه چې پرنجی کوونکي او اورېدونکي دواړو ته ورګرځي، او دا پر خلکو د دې دین له لوی فضل څخه ده."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "حدیث دې ته اشاره کوي چې مسلمان کله پرنجی وکړي، نو پر هغه لازم دي چې د الله تعالی ستاینه وکړي؛ ځکه چې پرنجی کوونکي ته د پرنجي په واسطه نعمت او ګټه ورسېده، په دې چې په دماغ کې یې بند شوي بخارات ووتل، چې که پکې پاتې شوي وای، سختې ناروغۍ به یې ورته پیدا کړې وای، نو ځکه ورته په دې نعمت د الله تعالی ستاینه مشروع شوه، بیا پر هغه چا واجب دي چې دی اوري چې ځواب یې ورکړي، په دې چې ورته ووايي: «يرحمك الله»، او پرنجی کوونکی یې په دې وینا ځواب ورکوي: «يهديكم الله ويصلح بالكم»، نو د پرنجي په واسطه داسې ګټه ترلاسه شوه چې پرنجی کوونکي او اورېدونکي دواړو ته ورګرځي، او دا پر خلکو د دې دین له لوی فضل څخه ده.",
+   "backSentences": [
+    "The hadith shows that the Muslim, when he sneezes, should praise Allah the Exalted;",
+    "because the sneezer has gained by the sneeze a blessing and a benefit through the release of the vapours trapped in his brain, which, had they remained in it, would have caused him difficult illnesses; so praising Allah the Exalted for this blessing was prescribed for him; then it is obligatory upon whoever hears him to respond to him by saying to him: «يرحمك الله», and the sneezer answers him by saying: «يهديكم الله ويصلح بالكم»; so through the sneeze a benefit came that returns to the sneezer and to the hearer, and this is part of the great favour of this religion upon people."
+   ],
+   "backTranslation": "The hadith shows that the Muslim, when he sneezes, should praise Allah the Exalted; because the sneezer has gained by the sneeze a blessing and a benefit through the release of the vapours trapped in his brain, which, had they remained in it, would have caused him difficult illnesses; so praising Allah the Exalted for this blessing was prescribed for him; then it is obligatory upon whoever hears him to respond to him by saying to him: «يرحمك الله», and the sneezer answers him by saying: «يهديكم الله ويصلح بالكم»; so through the sneeze a benefit came that returns to the sneezer and to the hearer, and this is part of the great favour of this religion upon people.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يرحمك الله",
+    "يهديكم الله ويصلح بالكم"
+   ],
+   "keptMore": [
+    {
+     "ar": "يرحمك الله",
+     "why": "speech"
+    },
+    {
+     "ar": "يهديكم الله ويصلح بالكم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3433:benefits",
+   "hadith": "3433",
+   "field": "benefits",
+   "ar": [
+    "السنة أن يقول العاطس: الحمد لله, ويجب على من سمعه بعد حمد الله أن يقول له: يرحمك الله, ويرد العاطس بعدها بقوله: يهديكم الله ويصلح بالكم.",
+    "الزيادة على ما ورد من الأدعية في الحديث غير مشروعة والاتباع خير من الابتداع.",
+    "الحث على مقابلة الدعاء بمثله، والمكافأة على الجميل بالجميل مما يدعم الحب والإخاء.",
+    "الحديث دليل على عظيم نعمة الله على العاطس, ويؤخذ ذلك مما رتب عليه من الخير.",
+    "شرع الله هذه النعم المتواليات في زمن يسير فضلا منه وإحسانا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3433",
+   "sentences": [
+    "سنت دا دی چې پرنجی کوونکی ووايي: «الحمد لله»، او پر هغه چا واجب دي چې دی یې اورېدلی، د الله له ستاینې وروسته ورته ووايي: «يرحمك الله»، او پرنجی کوونکی له هغه وروسته په دې وینا ځواب ورکوي: «يهديكم الله ويصلح بالكم».",
+    "په حدیث کې پر راغلو دعاګانو زیاتوالی مشروع نه دی، او پیروي له بدعت جوړولو غوره ده.",
+    "دې ته هڅونه چې دعا په خپل مثل ځواب شي، او د ښېګڼې بدله په ښېګڼه ورکړل شي، چې دا مینه او ورورولي پیاوړې کوي.",
+    "حدیث پر پرنجی کوونکي د الله د لوی نعمت دلیل دی، او دا له هغه خیر څخه اخیستل کېږي چې پرې مرتب شوی.",
+    "الله دا پرله پسې نعمتونه په لنډ وخت کې د خپل فضل او احسان له مخې مشروع کړل."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "سنت دا دی چې پرنجی کوونکی ووايي: «الحمد لله»، او پر هغه چا واجب دي چې دی یې اورېدلی، د الله له ستاینې وروسته ورته ووايي: «يرحمك الله»، او پرنجی کوونکی له هغه وروسته په دې وینا ځواب ورکوي: «يهديكم الله ويصلح بالكم».",
+    "په حدیث کې پر راغلو دعاګانو زیاتوالی مشروع نه دی، او پیروي له بدعت جوړولو غوره ده.",
+    "دې ته هڅونه چې دعا په خپل مثل ځواب شي، او د ښېګڼې بدله په ښېګڼه ورکړل شي، چې دا مینه او ورورولي پیاوړې کوي.",
+    "حدیث پر پرنجی کوونکي د الله د لوی نعمت دلیل دی، او دا له هغه خیر څخه اخیستل کېږي چې پرې مرتب شوی.",
+    "الله دا پرله پسې نعمتونه په لنډ وخت کې د خپل فضل او احسان له مخې مشروع کړل."
+   ],
+   "backSentences": [
+    "The Sunnah is that the sneezer says: «الحمد لله», and it is obligatory upon whoever hears him, after he praises Allah, to say to him: «يرحمك الله», and after that the sneezer answers by saying: «يهديكم الله ويصلح بالكم».",
+    "Adding to the supplications that came in the hadith is not prescribed, and following is better than innovating.",
+    "Urging to answer a supplication with its like and to repay kindness with kindness, which strengthens love and brotherhood.",
+    "The hadith is evidence of Allah's great blessing upon the sneezer, and this is taken from the good that is arranged upon it.",
+    "Allah prescribed these successive blessings in a short time, out of His bounty and kindness."
+   ],
+   "backTranslation": "The Sunnah is that the sneezer says: «الحمد لله», and it is obligatory upon whoever hears him, after he praises Allah, to say to him: «يرحمك الله», and after that the sneezer answers by saying: «يهديكم الله ويصلح بالكم». Adding to the supplications that came in the hadith is not prescribed, and following is better than innovating. Urging to answer a supplication with its like and to repay kindness with kindness, which strengthens love and brotherhood. The hadith is evidence of Allah's great blessing upon the sneezer, and this is taken from the good that is arranged upon it. Allah prescribed these successive blessings in a short time, out of His bounty and kindness.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "الحمد لله",
+    "يرحمك الله",
+    "يهديكم الله ويصلح بالكم"
+   ],
+   "keptMore": [
+    {
+     "ar": "الحمد لله",
+     "why": "speech"
+    },
+    {
+     "ar": "يرحمك الله",
+     "why": "speech"
+    },
+    {
+     "ar": "يهديكم الله ويصلح بالكم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3439:sharh",
+   "hadith": "3439",
+   "field": "sharh",
+   "ar": "بشر النبي صلى الله عليه وسلم خديجة رضي الله عنها بواسطة جبريل -عليه السلام-، بقصر في الجنة من لؤلؤ مجوف ليس فيه أصوات مزعجة وليس فيه تعب، وأم المؤمنين خديجة هي أوَّل امرأة تزوجها النبي صلى الله عليه وسلم ، تزوجها وهو صلى الله عليه وسلم ابن خمس وعشرين سنة، ولها أربعون سنة، وقيل ثمانية وعشرون سنة، وكانت ثيبًا، وولدت له بناته الأربع وأولاده الثلاثة أو الاثنان، ولم يتزوج عليها أحدا حتى ماتت رضي الله عنها ، وكانت امرأة عاقلة ذكية حكيمة، لها مناقب معروفة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3439",
+   "sentences": [
+    "نبي صلی الله علیه وسلم خدیجې رضی الله عنها ته د جبرئیل علیه السلام په واسطه په جنت کې د تش مرغلري د یوې ماڼۍ زېری ورکړ، چې نه پکې ځوروونکي غږونه شته او نه ستړیا، او د مؤمنانو مور خدیجه لومړۍ ښځه ده چې نبي صلی الله علیه وسلم ورسره نکاح وکړه، هغه صلی الله علیه وسلم پنځه ویشت کلن و چې ورسره یې نکاح وکړه، او هغه څلوېښت کلنه وه، او ویل شوي اته ویشت کلنه، او مخکې واده شوې وه، او د هغه څلور لوڼې او درې یا دوه زامن یې ورته وزېږول، او تر مرګه یې پرې بله ښځه ونه کړه، رضی الله عنها، او هغه هوښیاره، زیرکه او حکیمه ښځه وه، چې مشهور فضیلتونه یې درلودل."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي صلی الله علیه وسلم خدیجې رضی الله عنها ته د جبرئیل علیه السلام په واسطه په جنت کې د تش مرغلري د یوې ماڼۍ زېری ورکړ، چې نه پکې ځوروونکي غږونه شته او نه ستړیا، او د مؤمنانو مور خدیجه لومړۍ ښځه ده چې نبي صلی الله علیه وسلم ورسره نکاح وکړه، هغه صلی الله علیه وسلم پنځه ویشت کلن و چې ورسره یې نکاح وکړه، او هغه څلوېښت کلنه وه، او ویل شوي اته ویشت کلنه، او مخکې واده شوې وه، او د هغه څلور لوڼې او درې یا دوه زامن یې ورته وزېږول، او تر مرګه یې پرې بله ښځه ونه کړه، رضی الله عنها، او هغه هوښیاره، زیرکه او حکیمه ښځه وه، چې مشهور فضیلتونه یې درلودل.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, gave Khadijah, may Allah be pleased with her, through Jibril, peace be upon him, the glad tidings of a palace in Paradise of hollow pearl, with no disturbing noises and no toil in it; and the Mother of the Believers Khadijah is the first woman the Prophet, peace and blessings of Allah be upon him, married; he married her when he, peace and blessings of Allah be upon him, was twenty-five years old and she was forty, and it was said twenty-eight; she had been married before, and she bore him his four daughters and his three sons, or two; and he married no one else alongside her until she died, may Allah be pleased with her; and she was a wise, intelligent and sensible woman, with well-known virtues."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, gave Khadijah, may Allah be pleased with her, through Jibril, peace be upon him, the glad tidings of a palace in Paradise of hollow pearl, with no disturbing noises and no toil in it; and the Mother of the Believers Khadijah is the first woman the Prophet, peace and blessings of Allah be upon him, married; he married her when he, peace and blessings of Allah be upon him, was twenty-five years old and she was forty, and it was said twenty-eight; she had been married before, and she bore him his four daughters and his three sons, or two; and he married no one else alongside her until she died, may Allah be pleased with her; and she was a wise, intelligent and sensible woman, with well-known virtues.",
+   "glossaryTerms": [
+    "s.as",
+    "s.jannah",
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3439:benefits",
+   "hadith": "3439",
+   "field": "benefits",
+   "ar": [
+    "فيه دلالة على حسن العهد، وحفظ الود، ورعاية حرمة الصاحب والمعاشر حيًّا وميتًا.",
+    "أن الجنة لا تعب فيها؛ لأنها منزل تشريف وإجلال لا دار تكليف وأعمال.",
+    "استحباب البشارة بالخير؛ لأن فيها تطييبًا لقلب المؤمن.",
+    "يبشر الله -عز وجل- من شاء من عباده بما له في الآخرة بعد موته.",
+    "بيان فضل خديجة بنت خويلد -رضي الله عنها-؛ فهي من السابقين للإسلام، وقد أعانت رسول الله في شِدَّته.",
+    "في الحديث دلالة على عظيم قدر خديجة في نفس رسول الله -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3439",
+   "sentences": [
+    "په دې کې د ښه وفادارۍ، د مینې ساتلو، او د ملګري او ګډ ژوند کوونکي د حرمت پالنې ته اشاره ده، ژوندی وي که مړ.",
+    "دا چې په جنت کې ستړیا نشته؛",
+    "ځکه چې هغه د عزت او درناوي استوګنځی دی، نه د مکلفیت او عملونو کور.",
+    "په خیر زېری ورکول مستحب دي؛",
+    "ځکه چې په هغه کې د مؤمن زړه خوشحالول دي.",
+    "الله عزوجل خپلو بندګانو ته چې چا ته وغواړي د هغه څه زېری ورکوي چې د مرګ وروسته به یې په آخرت کې لري.",
+    "د خدیجې بنت خویلد رضی الله عنها د فضیلت بیان؛",
+    "ځکه چې هغه اسلام ته له مخکې راتلونکو څخه ده، او په سختۍ کې یې د رسول الله مرسته وکړه.",
+    "په حدیث کې د رسول الله صلی الله علیه وسلم په نفس کې د خدیجې لوی قدر ته اشاره ده."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8
+   ],
+   "text": [
+    "په دې کې د ښه وفادارۍ، د مینې ساتلو، او د ملګري او ګډ ژوند کوونکي د حرمت پالنې ته اشاره ده، ژوندی وي که مړ.",
+    "دا چې په جنت کې ستړیا نشته؛ ځکه چې هغه د عزت او درناوي استوګنځی دی، نه د مکلفیت او عملونو کور.",
+    "په خیر زېری ورکول مستحب دي؛ ځکه چې په هغه کې د مؤمن زړه خوشحالول دي.",
+    "الله عزوجل خپلو بندګانو ته چې چا ته وغواړي د هغه څه زېری ورکوي چې د مرګ وروسته به یې په آخرت کې لري.",
+    "د خدیجې بنت خویلد رضی الله عنها د فضیلت بیان؛ ځکه چې هغه اسلام ته له مخکې راتلونکو څخه ده، او په سختۍ کې یې د رسول الله مرسته وکړه.",
+    "په حدیث کې د رسول الله صلی الله علیه وسلم په نفس کې د خدیجې لوی قدر ته اشاره ده."
+   ],
+   "backSentences": [
+    "In it is an indication of good faithfulness, keeping affection, and honouring the sanctity of the companion and the one lived with, alive and dead.",
+    "That there is no toil in Paradise;",
+    "because it is an abode of honour and reverence, not an abode of obligation and deeds.",
+    "The recommendation of giving glad tidings of good;",
+    "because in it is gladdening the heart of the believer.",
+    "Allah, Mighty and Majestic, gives glad tidings to whom He wills of His servants of what he will have in the Hereafter after his death.",
+    "A statement of the merit of Khadijah bint Khuwaylid, may Allah be pleased with her;",
+    "for she is among the first to Islam, and she helped the Messenger of Allah in his hardship.",
+    "In the hadith is an indication of the great standing of Khadijah in the soul of the Messenger of Allah, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "In it is an indication of good faithfulness, keeping affection, and honouring the sanctity of the companion and the one lived with, alive and dead. That there is no toil in Paradise; because it is an abode of honour and reverence, not an abode of obligation and deeds. The recommendation of giving glad tidings of good; because in it is gladdening the heart of the believer. Allah, Mighty and Majestic, gives glad tidings to whom He wills of His servants of what he will have in the Hereafter after his death. A statement of the merit of Khadijah bint Khuwaylid, may Allah be pleased with her; for she is among the first to Islam, and she helped the Messenger of Allah in his hardship. In the hadith is an indication of the great standing of Khadijah in the soul of the Messenger of Allah, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.azza",
+    "s.islam",
+    "s.jannah",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3445:sharh",
+   "hadith": "3445",
+   "field": "sharh",
+   "ar": "يحكي هذا الحديث سبب تَحمُّل أحد ابني آدم تَبِعَات الدِّماء التي تُهدَر بعده، قيل: قابيل قتل أخاه هابيل حسدا له، فهما أول قاتل ومقتول من ولد آدم؛ فيتحمَّل قابيل نصيبًا من إثم الدماء التي تسفك من بعده؛ لأنه كان أول من سنَّ القتل؛ لأنَّ كل من فعله بعده مُقتدٍ به.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3445",
+   "sentences": [
+    "دا حدیث د دې لامل بیانوي چې د آدم د دوو زامنو یو د هغو وینو پېټی وړي چې له هغه وروسته تویېږي، ویل شوي: قابیل خپل ورور هابیل د حسد له امله ووژه، نو دوی د آدم له اولادې لومړنی قاتل او مقتول دي؛",
+    "نو قابیل د هغو وینو د ګناه برخه وړي چې له هغه وروسته تویېږي؛",
+    "«لأنه كان أول من سنَّ القتل»؛",
+    "ځکه چې هر څوک چې له هغه وروسته دا کار کوي، د هغه پیروي کوي."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "دا حدیث د دې لامل بیانوي چې د آدم د دوو زامنو یو د هغو وینو پېټی وړي چې له هغه وروسته تویېږي، ویل شوي: قابیل خپل ورور هابیل د حسد له امله ووژه، نو دوی د آدم له اولادې لومړنی قاتل او مقتول دي؛ نو قابیل د هغو وینو د ګناه برخه وړي چې له هغه وروسته تویېږي؛ «لأنه كان أول من سنَّ القتل»؛ ځکه چې هر څوک چې له هغه وروسته دا کار کوي، د هغه پیروي کوي.",
+   "backSentences": [
+    "This hadith tells the reason why one of the two sons of Adam bears the consequences of the blood shed after him; it was said: Qabil killed his brother Habil out of envy of him, so they are the first killer and the first killed among the children of Adam;",
+    "so Qabil bears a share of the sin of the blood that is shed after him;",
+    "«لأنه كان أول من سنَّ القتل»;",
+    "because everyone who does it after him is following his example."
+   ],
+   "backTranslation": "This hadith tells the reason why one of the two sons of Adam bears the consequences of the blood shed after him; it was said: Qabil killed his brother Habil out of envy of him, so they are the first killer and the first killed among the children of Adam; so Qabil bears a share of the sin of the blood that is shed after him; «لأنه كان أول من سنَّ القتل»; because everyone who does it after him is following his example.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "لأنه كان أول من سنَّ القتل"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3445:benefits",
+   "hadith": "3445",
+   "field": "benefits",
+   "ar": [
+    "حرمة القتل بغير الحق.",
+    "الترغيب في المحافظة على الأنفس.",
+    "الترهيب من سن السنة السيئة.",
+    "أن من كان قدوة في الشر كان له مثل أوزار من اقتدى به، ومن كان قدوة في الخير كان له مثل أجور من اقتدى به.",
+    "الترهيب من الدعوة إلى الشر بالقول أو الفعل."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3445",
+   "sentences": [
+    "په ناحقه د وژلو حراموالی.",
+    "د نفسونو ساتنې ته هڅونه.",
+    "د بدې طریقې له پیل کولو وېرول.",
+    "دا چې څوک په بدۍ کې بېلګه وي، د هغو کسانو د ګناهونو په څېر به پرې وي چې د هغه پیروي یې کړې، او څوک چې په خیر کې بېلګه وي، د هغو کسانو د اجرونو په څېر به یې وي چې د هغه پیروي یې کړې.",
+    "په وینا یا عمل سره بدۍ ته له بلنې وېرول."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "په ناحقه د وژلو حراموالی.",
+    "د نفسونو ساتنې ته هڅونه.",
+    "د بدې طریقې له پیل کولو وېرول.",
+    "دا چې څوک په بدۍ کې بېلګه وي، د هغو کسانو د ګناهونو په څېر به پرې وي چې د هغه پیروي یې کړې، او څوک چې په خیر کې بېلګه وي، د هغو کسانو د اجرونو په څېر به یې وي چې د هغه پیروي یې کړې.",
+    "په وینا یا عمل سره بدۍ ته له بلنې وېرول."
+   ],
+   "backSentences": [
+    "The prohibition of killing without right.",
+    "Encouraging the preservation of lives.",
+    "Warning against setting an evil practice.",
+    "That whoever is an example in evil has the like of the burdens of those who followed him, and whoever is an example in good has the like of the rewards of those who followed him.",
+    "Warning against calling to evil by word or deed."
+   ],
+   "backTranslation": "The prohibition of killing without right. Encouraging the preservation of lives. Warning against setting an evil practice. That whoever is an example in evil has the like of the burdens of those who followed him, and whoever is an example in good has the like of the rewards of those who followed him. Warning against calling to evil by word or deed.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.sunnah": "«السنة السيئة» here is «an evil practice» a person starts (from سنَّ, as «أول من سنَّ القتل»), not the Prophet's Sunnah; rendered by the word for a practice or way"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "3446:benefits",
    "hadith": "3446",
    "field": "benefits",
