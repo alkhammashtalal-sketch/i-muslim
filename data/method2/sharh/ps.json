@@ -4606,6 +4606,193 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3136:sharh",
+   "hadith": "3136",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم عن رجل من الأمم السابقة زار أخا له في قرية أخرى؛ فهيأ الله له ملكا في طريقه يحفظه ويراقبه، فسأله الملك أين هو ذاهب؟ فأخبره أنه ذاهب لزيارة أخ له في الله في هذه القرية، فسأله الملك هل هو مملوكك، أو ولدك، أو غيرهما ممن تلزمهم نفقتك وشفقتك، أو لك عنده مصلحة؟ فأخبره أن لا، ولكني أحبه في الله، وأبتغي بزيارتي مرضاة الله، فأخبره الملك بأنه رسول من الله؛ ليخبره أن الله يحبه كما أحب أخاه في الله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3136",
+   "sentences": [
+    "نبي صلی الله علیه وسلم د پخوانیو امتونو له یوه سړي څخه خبر ورکوي چې «زار أخا له في قرية أخرى»؛",
+    "نو الله ورته د هغه په لاره کې یوه پرښته وګمارله چې ساتنه او څارنه یې کوله، نو پرښتې ترې وپوښتل چې چېرته ځي؟",
+    "نو هغه ورته وویل چې په دې کلي کې د الله لپاره د خپل یوه ورور لیدو ته ځي، نو پرښتې ترې وپوښتل: ایا هغه ستا مریی دی، یا ستا زوی، یا له هغو نورو څخه چې نفقه او مهرباني یې پر تا لازمه ده، یا ستا ورسره څه ګټه ده؟",
+    "نو هغه ورته وویل چې نه، خو زه یې د الله لپاره خوښوم، او په خپل لیدو سره د الله رضا غواړم، نو پرښتې ورته وویل چې هغه د الله له لوري استازی دی؛",
+    "تر څو ورته ووایي چې الله هغه خوښوي لکه څنګه چې هغه خپل ورور د الله لپاره خوښ کړ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي صلی الله علیه وسلم د پخوانیو امتونو له یوه سړي څخه خبر ورکوي چې «زار أخا له في قرية أخرى»؛ نو الله ورته د هغه په لاره کې یوه پرښته وګمارله چې ساتنه او څارنه یې کوله، نو پرښتې ترې وپوښتل چې چېرته ځي؟ نو هغه ورته وویل چې په دې کلي کې د الله لپاره د خپل یوه ورور لیدو ته ځي، نو پرښتې ترې وپوښتل: ایا هغه ستا مریی دی، یا ستا زوی، یا له هغو نورو څخه چې نفقه او مهرباني یې پر تا لازمه ده، یا ستا ورسره څه ګټه ده؟ نو هغه ورته وویل چې نه، خو زه یې د الله لپاره خوښوم، او په خپل لیدو سره د الله رضا غواړم، نو پرښتې ورته وویل چې هغه د الله له لوري استازی دی؛ تر څو ورته ووایي چې الله هغه خوښوي لکه څنګه چې هغه خپل ورور د الله لپاره خوښ کړ.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells of a man of the earlier nations who «زار أخا له في قرية أخرى»;",
+    "So Allah prepared for him an angel on his way, guarding and watching him, and the angel asked him where he was going?",
+    "So he told him that he was going to visit a brother of his for the sake of Allah in this village; so the angel asked him: is he your slave, or your child, or someone else whose maintenance and care are binding on you, or do you have some interest with him?",
+    "So he told him no, but I love him for the sake of Allah, and by my visit I seek the pleasure of Allah; so the angel told him that he was a messenger from Allah;",
+    "to tell him that Allah loves him as he loved his brother for the sake of Allah."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells of a man of the earlier nations who «زار أخا له في قرية أخرى»; So Allah prepared for him an angel on his way, guarding and watching him, and the angel asked him where he was going? So he told him that he was going to visit a brother of his for the sake of Allah in this village; so the angel asked him: is he your slave, or your child, or someone else whose maintenance and care are binding on you, or do you have some interest with him? So he told him no, but I love him for the sake of Allah, and by my visit I seek the pleasure of Allah; so the angel told him that he was a messenger from Allah; to tell him that Allah loves him as he loved his brother for the sake of Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "زار أخا له في قرية أخرى"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3136:benefits",
+   "hadith": "3136",
+   "field": "benefits",
+   "ar": [
+    "استحباب زيارة الإخوان في الله.",
+    "الأخُوَّة في الله فوق روابط الدم والنسب والمصالح.",
+    "من أحب في الله فقد أحبه الله.",
+    "دليل على عظم فضل الحب في الله والتزاور فيه.",
+    "إثبات محبة الله لعباده من أهل طاعته."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3136",
+   "sentences": [
+    "د الله لپاره د وروڼو د لیدو استحباب.",
+    "د الله لپاره ورورولي د وینې، نسب او ګټو له اړیکو پورته ده.",
+    "څوک چې د الله لپاره مینه وکړي، الله ورسره مینه کوي.",
+    "د الله لپاره د مینې او د هغه لپاره د یو بل د لیدو د فضیلت پر لویوالي دلیل.",
+    "له خپلو هغو بندګانو سره چې د هغه اطاعت کوي د الله د مینې ثابتول."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "د الله لپاره د وروڼو د لیدو استحباب.",
+    "د الله لپاره ورورولي د وینې، نسب او ګټو له اړیکو پورته ده.",
+    "څوک چې د الله لپاره مینه وکړي، الله ورسره مینه کوي.",
+    "د الله لپاره د مینې او د هغه لپاره د یو بل د لیدو د فضیلت پر لویوالي دلیل.",
+    "له خپلو هغو بندګانو سره چې د هغه اطاعت کوي د الله د مینې ثابتول."
+   ],
+   "backSentences": [
+    "The recommendation of visiting brothers for the sake of Allah.",
+    "Brotherhood for the sake of Allah is above the ties of blood, lineage and interests.",
+    "Whoever loves for the sake of Allah, Allah loves him.",
+    "An evidence of the greatness of the merit of love for the sake of Allah and of visiting one another for His sake.",
+    "Affirming Allah's love for His servants who obey Him."
+   ],
+   "backTranslation": "The recommendation of visiting brothers for the sake of Allah. Brotherhood for the sake of Allah is above the ties of blood, lineage and interests. Whoever loves for the sake of Allah, Allah loves him. An evidence of the greatness of the merit of love for the sake of Allah and of visiting one another for His sake. Affirming Allah's love for His servants who obey Him.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3139:benefits",
+   "hadith": "3139",
+   "field": "benefits",
+   "ar": [
+    "فضل فاطمة -رضي الله عنها-.",
+    "الحديث من دلائل النبوة؛ فقد أخبر الرسول -صلى الله عليه وسلم- ابنته بقرب أجله، وأعلمها بأنها أول أهله لحوقا به؛ فكان ما أخبر به رسول الله -صلى الله عليه وسلم-.",
+    "استحباب كتم السر وعدم إفشائه حتى يزول المانع من ذلك.",
+    "عرض القرآن على الحفاظ ومدارستهم له من طرق حفظه وتثبيته؛ فهي سنة متبعة بين أهل القرآن وحفاظه، ولذلك ينبغي على الحافظ أن يتعاهد حفظه.",
+    "جواز الاستدلال بالقرائن؛ فإن رسول الله -صلى الله عليه وسلم- استدل بمعارضة جبريل له القرآن مرتين- وقد كان يعارضه في كل سنة مرة- على قرب الأجل ودنو يوم الرحيل.",
+    "تقديم المؤانسة قبل الإخبار بالأمر.",
+    "جواز البكاء الخالي من الصراخ والعويل والنياحة ولطم الخدود وشق الجيوب؛ لأنه رحمة جعلها الله في قلب عبده المؤمن.",
+    "حال المؤمن الصبر عند المصيبة، والبعد عن الفخر والعجب بالنفس عند النعمة.",
+    "أن جزاء الصبر على قدر عظم المصيبة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3139",
+   "sentences": [
+    "د فاطمې رضی الله عنها فضیلت.",
+    "دا حدیث د نبوت له دلیلونو څخه دی؛",
+    "ځکه رسول صلی الله علیه وسلم خپلې لور ته د خپل اجل د نږدېوالي خبر ورکړ، او ورته یې وښودل چې هغه به د هغه له کورنۍ څخه لومړنۍ وي چې ورسره یوځای کېږي؛",
+    "نو هغه څه وشول چې رسول الله صلی الله علیه وسلم خبر ورکړی و.",
+    "د راز د پټولو او نه خپرولو استحباب تر هغه چې خنډ یې لرې شي.",
+    "پر حافظانو د قرآن وړاندې کول او له هغوی سره د هغه تکرارول د هغه د ساتلو او ټینګولو له لارو څخه دي؛",
+    "ځکه دا د قرآن د خاوندانو او حافظانو ترمنځ یو پیروي شوی دود دی، او له همدې امله حافظ ته ښایي چې خپل حفظ وساتي.",
+    "په نښو د استدلال جواز؛",
+    "ځکه رسول الله صلی الله علیه وسلم د جبرئیل له خوا د قرآن له دوه ځله تکرار څخه، «وقد كان يعارضه في كل سنة مرة»، د اجل پر نږدېوالي او د تګ د ورځې پر رارسېدو استدلال وکړ.",
+    "د خبرې له کولو مخکې د انس او ارامتیا وړاندې کول.",
+    "د هغه ژړا جواز چې له چیغو، کوکو، وېر، پر مخ د وهلو او د ګرېوان له څیرولو خالي وي؛",
+    "ځکه دا هغه رحمت دی چې الله د خپل مؤمن بنده په زړه کې ایښی.",
+    "د مؤمن حال په مصیبت کې صبر، او په نعمت کې له فخر او ځان غوښتنې څخه لرې والی دی.",
+    "دا چې د صبر بدله د مصیبت د لویوالي په اندازه ده."
+   ],
+   "breaks": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    9,
+    10,
+    12,
+    13
+   ],
+   "text": [
+    "د فاطمې رضی الله عنها فضیلت.",
+    "دا حدیث د نبوت له دلیلونو څخه دی؛ ځکه رسول صلی الله علیه وسلم خپلې لور ته د خپل اجل د نږدېوالي خبر ورکړ، او ورته یې وښودل چې هغه به د هغه له کورنۍ څخه لومړنۍ وي چې ورسره یوځای کېږي؛ نو هغه څه وشول چې رسول الله صلی الله علیه وسلم خبر ورکړی و.",
+    "د راز د پټولو او نه خپرولو استحباب تر هغه چې خنډ یې لرې شي.",
+    "پر حافظانو د قرآن وړاندې کول او له هغوی سره د هغه تکرارول د هغه د ساتلو او ټینګولو له لارو څخه دي؛ ځکه دا د قرآن د خاوندانو او حافظانو ترمنځ یو پیروي شوی دود دی، او له همدې امله حافظ ته ښایي چې خپل حفظ وساتي.",
+    "په نښو د استدلال جواز؛ ځکه رسول الله صلی الله علیه وسلم د جبرئیل له خوا د قرآن له دوه ځله تکرار څخه، «وقد كان يعارضه في كل سنة مرة»، د اجل پر نږدېوالي او د تګ د ورځې پر رارسېدو استدلال وکړ.",
+    "د خبرې له کولو مخکې د انس او ارامتیا وړاندې کول.",
+    "د هغه ژړا جواز چې له چیغو، کوکو، وېر، پر مخ د وهلو او د ګرېوان له څیرولو خالي وي؛ ځکه دا هغه رحمت دی چې الله د خپل مؤمن بنده په زړه کې ایښی.",
+    "د مؤمن حال په مصیبت کې صبر، او په نعمت کې له فخر او ځان غوښتنې څخه لرې والی دی.",
+    "دا چې د صبر بدله د مصیبت د لویوالي په اندازه ده."
+   ],
+   "backSentences": [
+    "The merit of Fatimah, may Allah be pleased with her.",
+    "The hadith is among the proofs of prophethood;",
+    "for the Messenger, peace and blessings of Allah be upon him, told his daughter of the nearness of his appointed time, and informed her that she would be the first of his family to join him;",
+    "and what the Messenger of Allah, peace and blessings of Allah be upon him, told came to be.",
+    "The recommendation of keeping a secret and not divulging it until what prevents that ends.",
+    "Reciting the Quran to the memorizers and studying it with them is among the ways of preserving and fixing it;",
+    "for it is a followed Sunnah among the people of the Quran and its memorizers, and therefore the memorizer should keep up his memorization.",
+    "The permissibility of inferring from indications;",
+    "for the Messenger of Allah, peace and blessings of Allah be upon him, inferred from Jibril reviewing the Quran with him twice, «وقد كان يعارضه في كل سنة مرة», the nearness of his appointed time and the closeness of the day of departure.",
+    "Offering friendliness before telling the matter.",
+    "The permissibility of weeping free of screaming, wailing, lamentation, slapping the cheeks and tearing the garments;",
+    "because it is a mercy Allah placed in the heart of His believing servant.",
+    "The state of the believer is patience at calamity, and keeping away from boasting and self-admiration at blessing.",
+    "The reward of patience is according to the greatness of the calamity."
+   ],
+   "backTranslation": "The merit of Fatimah, may Allah be pleased with her. The hadith is among the proofs of prophethood; for the Messenger, peace and blessings of Allah be upon him, told his daughter of the nearness of his appointed time, and informed her that she would be the first of his family to join him; and what the Messenger of Allah, peace and blessings of Allah be upon him, told came to be. The recommendation of keeping a secret and not divulging it until what prevents that ends. Reciting the Quran to the memorizers and studying it with them is among the ways of preserving and fixing it; for it is a followed Sunnah among the people of the Quran and its memorizers, and therefore the memorizer should keep up his memorization. The permissibility of inferring from indications; for the Messenger of Allah, peace and blessings of Allah be upon him, inferred from Jibril reviewing the Quran with him twice, «وقد كان يعارضه في كل سنة مرة», the nearness of his appointed time and the closeness of the day of departure. Offering friendliness before telling the matter. The permissibility of weeping free of screaming, wailing, lamentation, slapping the cheeks and tearing the garments; because it is a mercy Allah placed in the heart of His believing servant. The state of the believer is patience at calamity, and keeping away from boasting and self-admiration at blessing. The reward of patience is according to the greatness of the calamity.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "وقد كان يعارضه في كل سنة مرة"
+   ],
+   "keptMore": [
+    {
+     "ar": "وقد كان يعارضه في كل سنة مرة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -5080,6 +5267,10 @@
   {
    "id": "3114:benefits",
    "reason": "Sentence 4 brings, unquoted, the supplication «فليقل: اللهم أحيني ما كانت الحياة خيرا ًلي وأمتني إذا كان الموت خيراً لي»: its first eight words are the text of HadeethEnc 66069, and its end («وأمتني إذا كان الموت خيراً لي») is another wording that stands in no HadeethEnc text in our data, so it is not one run that can be kept with its number (decision 116), and translating it would translate a hadith; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3139:sharh",
+   "reason": "Sentence 13 brings the Prophet's own words in another narration («إنَّ جبريل أخبرني أنه ليس امرأة من نساء المسلمين أعظم ذرية منك فلا تكوني أدنى امرأة منهن صبرًا»), a hadith with no number in our data: translating it would translate a hadith; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
