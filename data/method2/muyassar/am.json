@@ -4594,6 +4594,344 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:2:156",
+   "ar": "من صفة هؤلاء الصابرين أنهم إذا أصابهم شيء يكرهونه قالوا: إنَّا عبيد مملوكون لله، مدبَّرون بأمره وتصريفه، يفعل بنا ما يشاء، وإنا إليه راجعون بالموت، ثم بالبعث للحساب والجزاء.",
+   "sentences": [
+    "የእነዚህ ታጋሾች ባሕርይ፣ የሚጠሉት ነገር ባገኛቸው ጊዜ፡- «እኛ ለአላህ የተያዝን ባሮች ነን፤ በትእዛዙና በአስተዳደሩ የምንተዳደር ነን፤ የሚሻውን በእኛ ላይ ይሠራል፤ እኛም በሞት፣ ከዚያም ለምርመራና ለምንዳ በትንሣኤ ወደ እርሱ ተመላሾች ነን» ማለታቸው ነው።"
+   ],
+   "text": "የእነዚህ ታጋሾች ባሕርይ፣ የሚጠሉት ነገር ባገኛቸው ጊዜ፡- «እኛ ለአላህ የተያዝን ባሮች ነን፤ በትእዛዙና በአስተዳደሩ የምንተዳደር ነን፤ የሚሻውን በእኛ ላይ ይሠራል፤ እኛም በሞት፣ ከዚያም ለምርመራና ለምንዳ በትንሣኤ ወደ እርሱ ተመላሾች ነን» ማለታቸው ነው።",
+   "backSentences": [
+    "Of the description of these patient ones is that, when something they dislike befalls them, they say: We are servants owned by Allah, governed by His command and disposal; He does with us what He wills; and to Him we return by death, then by the resurrection for the reckoning and the recompense."
+   ],
+   "backTranslation": "Of the description of these patient ones is that, when something they dislike befalls them, they say: We are servants owned by Allah, governed by His command and disposal; He does with us what He wills; and to Him we return by death, then by the resurrection for the reckoning and the recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.hisab"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:157",
+   "ar": "أولئك الصابرون لهم ثناء من ربهم ورحمة عظيمة منه سبحانه، وأولئك هم المهتدون إلى الرشاد.",
+   "sentences": [
+    "እነዚያ ታጋሾች ከጌታቸው ዘንድ ውዳሴ፣ ከእርሱም – ጥራት ይገባውና – ታላቅ እዝነት አላቸው፤ እነዚያም ወደ ቅን መንገድ የተመሩት እነርሱ ናቸው።"
+   ],
+   "text": "እነዚያ ታጋሾች ከጌታቸው ዘንድ ውዳሴ፣ ከእርሱም – ጥራት ይገባውና – ታላቅ እዝነት አላቸው፤ እነዚያም ወደ ቅን መንገድ የተመሩት እነርሱ ናቸው።",
+   "backSentences": [
+    "Those patient ones have praise from their Lord and great mercy from Him – glory be to Him –; and those, they are the ones guided to the right way."
+   ],
+   "backTranslation": "Those patient ones have praise from their Lord and great mercy from Him – glory be to Him –; and those, they are the ones guided to the right way.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:158",
+   "ar": "إن الصفا والمروة- وهما جبلان صغيران قرب الكعبة من جهة الشرق- من معالم دين الله الظاهرة التي تعبَّد الله عباده بالسعي بينهما. فمَن قصد الكعبة حاجًّا أو معتمرًا، فلا إثم عليه ولا حرج في أن يسعى بينهما، بل يجب عليه ذلك، ومن فعل الطاعات طواعية من نفسه مخلصًا بها لله تعالى، فإن الله تعالى شاكر يثيب على القليل بالكثير، عليم بأعمال عباده فلا يضعها، ولا يبخس أحدًا مثقال ذرة.",
+   "sentences": [
+    "ሶፋና መርዋ – እነርሱም ከካዕባ አጠገብ በምሥራቅ በኩል ያሉ ሁለት ትናንሽ ተራሮች ናቸው – አላህ ባሮቹን በመካከላቸው በመመላለስ እንዲገዙት ካደረገባቸው የአላህ ሃይማኖት ግልጽ ምልክቶች ውስጥ ናቸው።",
+    "ስለዚህ ሐጅ ወይም ዑምራ አድራጊ ሆኖ ወደ ካዕባ ያቀና ሰው በመካከላቸው ቢመላለስ በእርሱ ላይ ኃጢአትም ችግርም የለበትም፤ ይልቁንም ይህ ግዴታው ነው፤ ታዛዥ ሥራዎችንም በራሱ ፈቃድ ለአላህ – ከፍ ያለው – አጥርቶ የሠራ ሰው፣ አላህ – ከፍ ያለው – አመስጋኝ ነው፤ በጥቂቱ ብዙ ይመነዳል፤ የባሮቹን ሥራዎች ዐዋቂ ነው፤ አያጠፋቸውም፤ ማንንም የብናኝ ክብደት ያህል አይበድልም።"
+   ],
+   "text": "ሶፋና መርዋ – እነርሱም ከካዕባ አጠገብ በምሥራቅ በኩል ያሉ ሁለት ትናንሽ ተራሮች ናቸው – አላህ ባሮቹን በመካከላቸው በመመላለስ እንዲገዙት ካደረገባቸው የአላህ ሃይማኖት ግልጽ ምልክቶች ውስጥ ናቸው። ስለዚህ ሐጅ ወይም ዑምራ አድራጊ ሆኖ ወደ ካዕባ ያቀና ሰው በመካከላቸው ቢመላለስ በእርሱ ላይ ኃጢአትም ችግርም የለበትም፤ ይልቁንም ይህ ግዴታው ነው፤ ታዛዥ ሥራዎችንም በራሱ ፈቃድ ለአላህ – ከፍ ያለው – አጥርቶ የሠራ ሰው፣ አላህ – ከፍ ያለው – አመስጋኝ ነው፤ በጥቂቱ ብዙ ይመነዳል፤ የባሮቹን ሥራዎች ዐዋቂ ነው፤ አያጠፋቸውም፤ ማንንም የብናኝ ክብደት ያህል አይበድልም።",
+   "backSentences": [
+    "Al-Safa and al-Marwah – they are two small hills near the Ka'bah on the east side – are among the manifest signs of the religion of Allah by which Allah made His servants worship Him through going between them.",
+    "So whoever heads for the Ka'bah performing Hajj or 'Umrah, there is no sin and no blame on him in going between them; rather it is obligatory on him; and whoever does acts of obedience of his own free will, making them sincere for Allah – the Exalted –, then Allah – the Exalted – is Appreciative, rewarding a little with much, Knowing of the deeds of His servants, so He does not let them be lost, and He does not wrong anyone the weight of an atom."
+   ],
+   "backTranslation": "Al-Safa and al-Marwah – they are two small hills near the Ka'bah on the east side – are among the manifest signs of the religion of Allah by which Allah made His servants worship Him through going between them. So whoever heads for the Ka'bah performing Hajj or 'Umrah, there is no sin and no blame on him in going between them; rather it is obligatory on him; and whoever does acts of obedience of his own free will, making them sincere for Allah – the Exalted –, then Allah – the Exalted – is Appreciative, rewarding a little with much, Knowing of the deeds of His servants, so He does not let them be lost, and He does not wrong anyone the weight of an atom.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kabah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:159",
+   "ar": "إن الذين يُخْفون ما أنزلنا من الآيات الواضحات الدالة على نبوة محمد صلى الله عليه وسلم وما جاء به، وهم أحبار اليهود وعلماء النصارى وغيرهم ممن يكتم ما أنزل الله من بعد ما أظهرناه للناس في التوراة والإنجيل، أولئك يطردهم الله من رحمته، ويدعو عليهم باللعنة جميع الخليقة.",
+   "sentences": [
+    "እነዚያ በተውራትና በኢንጂል ለሰዎች ከገለጽነው በኋላ የሙሐመድን ﷺ ነቢይነትና ያመጣውን የሚያመለክቱ ከግልጽ አንቀጾች ያወረድነውን የሚደብቁ – እነርሱም የአይሁድ ሊቃውንትና የክርስቲያን ዐዋቂዎች፣ አላህ ያወረደውን ከሚደብቁ ሌሎችም ናቸው –፣ እነዚያ አላህ ከእዝነቱ ያባርራቸዋል፤ ፍጡራን ሁሉም በእርግማን ይለምኑባቸዋል።"
+   ],
+   "text": "እነዚያ በተውራትና በኢንጂል ለሰዎች ከገለጽነው በኋላ የሙሐመድን ﷺ ነቢይነትና ያመጣውን የሚያመለክቱ ከግልጽ አንቀጾች ያወረድነውን የሚደብቁ – እነርሱም የአይሁድ ሊቃውንትና የክርስቲያን ዐዋቂዎች፣ አላህ ያወረደውን ከሚደብቁ ሌሎችም ናቸው –፣ እነዚያ አላህ ከእዝነቱ ያባርራቸዋል፤ ፍጡራን ሁሉም በእርግማን ይለምኑባቸዋል።",
+   "backSentences": [
+    "Those who conceal what We sent down of the clear verses that point to the prophethood of Muhammad ﷺ and what he brought, after We had made it clear to people in the Torah and the Gospel – they are the rabbis of the Jews and the scholars of the Christians, and others of those who conceal what Allah sent down –, those, Allah drives them away from His mercy, and all creation invokes curses upon them."
+   ],
+   "backTranslation": "Those who conceal what We sent down of the clear verses that point to the prophethood of Muhammad ﷺ and what he brought, after We had made it clear to people in the Torah and the Gospel – they are the rabbis of the Jews and the scholars of the Christians, and others of those who conceal what Allah sent down –, those, Allah drives them away from His mercy, and all creation invokes curses upon them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:160",
+   "ar": "إلا الذين رجعوا مستغفرين الله من خطاياهم، وأصلحوا ما أفسدوه، وبَيَّنوا ما كتموه، فأولئك أقبل توبتهم وأجازيهم بالمغفرة، وأنا التواب على من تاب من عبادي، الرحيم بهم؛ إذ وفقتُهم للتوبة وقبلتها منهم.",
+   "sentences": [
+    "ከኃጢአቶቻቸው አላህን ምሕረት እየለመኑ የተመለሱ፣ ያበላሹትንም ያስተካከሉ፣ የደበቁትንም የገለጹ ብቻ ሲቀሩ፤ እነዚያ ንስሐቸውን እቀበላለሁ፤ በምሕረትም እመነዳቸዋለሁ፤ እኔም ከባሮቼ ለተመለሰ ሰው ንስሐን በጣም ተቀባይ፣ ለእነርሱ አዛኝ ነኝ፤",
+    "ለንስሐ ስላገጠምኳቸውና ከእነርሱም ስለተቀበልኩት።"
+   ],
+   "text": "ከኃጢአቶቻቸው አላህን ምሕረት እየለመኑ የተመለሱ፣ ያበላሹትንም ያስተካከሉ፣ የደበቁትንም የገለጹ ብቻ ሲቀሩ፤ እነዚያ ንስሐቸውን እቀበላለሁ፤ በምሕረትም እመነዳቸዋለሁ፤ እኔም ከባሮቼ ለተመለሰ ሰው ንስሐን በጣም ተቀባይ፣ ለእነርሱ አዛኝ ነኝ፤ ለንስሐ ስላገጠምኳቸውና ከእነርሱም ስለተቀበልኩት።",
+   "backSentences": [
+    "Except those who returned, asking Allah's forgiveness for their sins, set right what they had corrupted and made clear what they had concealed; those, I accept their repentance and reward them with forgiveness; and I am the Accepter of repentance from whoever of My servants repents, the Merciful to them;",
+    "since I enabled them to repent and accepted it from them."
+   ],
+   "backTranslation": "Except those who returned, asking Allah's forgiveness for their sins, set right what they had corrupted and made clear what they had concealed; those, I accept their repentance and reward them with forgiveness; and I am the Accepter of repentance from whoever of My servants repents, the Merciful to them; since I enabled them to repent and accepted it from them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:161",
+   "ar": "إن الذين جحدوا الإيمان وكتموا الحق، واستمروا على ذلك حتى ماتوا، أولئك عليهم لعنة الله والملائكة والناس أجمعين بالطرد من رحمته.",
+   "sentences": [
+    "እነዚያ እምነትን የካዱ፣ እውነትንም የደበቁ፣ በዚያም ላይ እስከሞቱ ድረስ የዘወተሩ፣ “እነዚያ በነርሱ ላይ የአላህና የመላእክት የሰዎችም ሁሉ እርግማን አለባቸው” [አል-በቀራ 2:161፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ ከእዝነቱ በመባረር።"
+   ],
+   "text": "እነዚያ እምነትን የካዱ፣ እውነትንም የደበቁ፣ በዚያም ላይ እስከሞቱ ድረስ የዘወተሩ፣ “እነዚያ በነርሱ ላይ የአላህና የመላእክት የሰዎችም ሁሉ እርግማን አለባቸው” [አል-በቀራ 2:161፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ ከእዝነቱ በመባረር።",
+   "backSentences": [
+    "Those who rejected faith, concealed the truth and persisted in that until they died, \"those, upon them is the curse of Allah and of the angels and of all people\" [2:161, translation of the meanings by Sadiq]; by being driven away from His mercy."
+   ],
+   "backTranslation": "Those who rejected faith, concealed the truth and persisted in that until they died, \"those, upon them is the curse of Allah and of the angels and of all people\" [2:161, translation of the meanings by Sadiq]; by being driven away from His mercy.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.malaikah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:161",
+     "sura": 2,
+     "aya": 161,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እነዚያ በነርሱ ላይ የአላህና የመላእክት የሰዎችም ሁሉ እርግማን አለባቸው",
+     "ar": "أُولَٰئِكَ عَلَيْهِمْ لَعْنَةُ اللَّهِ وَالْمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:162",
+   "ar": "دائمين في اللعنة والنار، لا يخفف عنهم العذاب، ولا هم يمهلون بمعذرة يعتذرون بها.",
+   "sentences": [
+    "በእርግማኑና በእሳት ውስጥ ዘውታሪዎች ሲሆኑ፣ “ቅጣቱ ከነሱ አይቀለልም እነርሱም አይቅቆዩም” [አል-በቀራ 2:162፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] በሚያመካኙበት ምክንያት።"
+   ],
+   "text": "በእርግማኑና በእሳት ውስጥ ዘውታሪዎች ሲሆኑ፣ “ቅጣቱ ከነሱ አይቀለልም እነርሱም አይቅቆዩም” [አል-በቀራ 2:162፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] በሚያመካኙበት ምክንያት።",
+   "backSentences": [
+    "Abiding for ever in the curse and in the Fire, \"the punishment will not be lightened for them, nor will they be given respite\" [2:162, translation of the meanings by Sadiq] for an excuse with which they might excuse themselves."
+   ],
+   "backTranslation": "Abiding for ever in the curse and in the Fire, \"the punishment will not be lightened for them, nor will they be given respite\" [2:162, translation of the meanings by Sadiq] for an excuse with which they might excuse themselves.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:162",
+     "sura": 2,
+     "aya": 162,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ቅጣቱ ከነሱ አይቀለልም እነርሱም አይቅቆዩም",
+     "ar": "لَا يُخَفَّفُ عَنْهُمُ الْعَذَابُ وَلَا هُمْ يُنظَرُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:163",
+   "ar": "وإلهكم -أيها الناس- إله واحد متفرد في ذاته وأسمائه وصفاته وأفعاله وعبودية خلقه له، لا معبود بحق إلا هو، الرحمن المتصف بالرحمة في ذاته وأفعاله لجميع الخلق، الرحيم بالمؤمنين.",
+   "sentences": [
+    "ሰዎች ሆይ፣ አምላካችሁ በራሱ፣ በስሞቹ፣ በባሕርያቱና በሥራዎቹ እንዲሁም ፍጡራኑ ለእርሱ በመገዛታቸው ብቸኛ የሆነ አንድ አምላክ ነው፤ ከእርሱ በቀር በእውነት የሚመለክ የለም፤ እርሱ በራሱም በሥራዎቹም ለፍጡራን ሁሉ በእዝነት የሚገለጽ እጅግ በጣም ርኅሩህ፣ ለምእምናን አዛኝ ነው።"
+   ],
+   "text": "ሰዎች ሆይ፣ አምላካችሁ በራሱ፣ በስሞቹ፣ በባሕርያቱና በሥራዎቹ እንዲሁም ፍጡራኑ ለእርሱ በመገዛታቸው ብቸኛ የሆነ አንድ አምላክ ነው፤ ከእርሱ በቀር በእውነት የሚመለክ የለም፤ እርሱ በራሱም በሥራዎቹም ለፍጡራን ሁሉ በእዝነት የሚገለጽ እጅግ በጣም ርኅሩህ፣ ለምእምናን አዛኝ ነው።",
+   "backSentences": [
+    "O people, your God is One God, alone in His Self, His Names, His Attributes and His Actions, and in His creatures' worship of Him; there is none worshipped in truth but He; He is the Most Merciful, described by mercy in His Self and in His Actions towards all creatures, the Especially Merciful to the believers."
+   ],
+   "backTranslation": "O people, your God is One God, alone in His Self, His Names, His Attributes and His Actions, and in His creatures' worship of Him; there is none worshipped in truth but He; He is the Most Merciful, described by mercy in His Self and in His Actions towards all creatures, the Especially Merciful to the believers.",
+   "glossaryTerms": [
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:164",
+   "ar": "إن في خلق السماوات بارتفاعها واتساعها، والأرض بجبالها وسهولها وبحارها، وفي اختلاف الليل والنهار من الطول والقصر، والظلمة والنور، وتعاقبهما بأن يخلف كل منهما الآخر، وفي السفن الجارية في البحار، التي تحمل ما ينفع الناس، وما أنزل الله من السماء من ماء المطر، فأحيا به الأرض، فصارت مخضرَّة ذات بهجة بعد أن كانت يابسة لا نبات فيها، وما نشره الله فيها من كل ما دبَّ على وجه الأرض، وما أنعم به عليكم من تقليب الرياح وتوجيهها، والسحاب المسيَّر بين السماء والأرض -إن في كل الدلائل السابقة لآياتٍ على وحدانية الله، وجليل نعمه، لقوم يعقلون مواضع الحجج، ويفهمون أدلته سبحانه على وحدانيته، واستحقاقه وحده للعبادة.",
+   "sentences": [
+    "ሰማያትን በከፍታቸውና በስፋታቸው፣ ምድርንም በተራሮቿ፣ በሜዳዎቿና በባሕሮቿ በመፍጠር፤ ሌሊትና ቀን በርዝመትና በአጭርነት፣ በጨለማና በብርሃን በመለያየታቸውና አንዱ ሌላውን እየተካ በመፈራረቃቸው፤ “ሰዎችን በሚጠቅም ነገር (ተጭና) በባህር ላይ በምትንሻለለው ታንኳ፣ አላህም ከሰማይ ባወረደው ውሃና በርሱም ምድርን ከሞተች በኋላ ሕያው በማድረጉ” [አል-በቀራ 2:164፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ታንኳዋ በባሕሮች ውስጥ የምትንሻለለው መርከብ ስትሆን ውሃውም የዝናብ ውሃ ነው –፣ ምንም ተክል የሌለባት ደረቅ ከነበረች በኋላ ለምለምና ውብ ሆነች፤ አላህ በእርሷ ላይ ከተንቀሳቃሽ ሁሉ በበተነው፤ ነፋሶችን በማገለባበጡና በማቅናቱ በእናንተ ላይ በዋለው ጸጋ፤ በሰማይና በምድር መካከል በሚገራውም ደመና – በእነዚህ ሁሉ ቀደምት ማስረጃዎች ውስጥ፣ የማስረጃዎችን ቦታ ለሚያውቁና አላህ – ጥራት ይገባውና – በአንድነቱና እርሱ ብቻ መገዛት የሚገባው መሆኑ ላይ ያቀረባቸውን ማስረጃዎች ለሚገነዘቡ ሕዝቦች፣ በአላህ አንድነትና በታላላቅ ጸጋዎቹ ላይ ምልክቶች አሉ።"
+   ],
+   "text": "ሰማያትን በከፍታቸውና በስፋታቸው፣ ምድርንም በተራሮቿ፣ በሜዳዎቿና በባሕሮቿ በመፍጠር፤ ሌሊትና ቀን በርዝመትና በአጭርነት፣ በጨለማና በብርሃን በመለያየታቸውና አንዱ ሌላውን እየተካ በመፈራረቃቸው፤ “ሰዎችን በሚጠቅም ነገር (ተጭና) በባህር ላይ በምትንሻለለው ታንኳ፣ አላህም ከሰማይ ባወረደው ውሃና በርሱም ምድርን ከሞተች በኋላ ሕያው በማድረጉ” [አል-በቀራ 2:164፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ታንኳዋ በባሕሮች ውስጥ የምትንሻለለው መርከብ ስትሆን ውሃውም የዝናብ ውሃ ነው –፣ ምንም ተክል የሌለባት ደረቅ ከነበረች በኋላ ለምለምና ውብ ሆነች፤ አላህ በእርሷ ላይ ከተንቀሳቃሽ ሁሉ በበተነው፤ ነፋሶችን በማገለባበጡና በማቅናቱ በእናንተ ላይ በዋለው ጸጋ፤ በሰማይና በምድር መካከል በሚገራውም ደመና – በእነዚህ ሁሉ ቀደምት ማስረጃዎች ውስጥ፣ የማስረጃዎችን ቦታ ለሚያውቁና አላህ – ጥራት ይገባውና – በአንድነቱና እርሱ ብቻ መገዛት የሚገባው መሆኑ ላይ ያቀረባቸውን ማስረጃዎች ለሚገነዘቡ ሕዝቦች፣ በአላህ አንድነትና በታላላቅ ጸጋዎቹ ላይ ምልክቶች አሉ።",
+   "backSentences": [
+    "In the creation of the heavens with their height and breadth, and of the earth with its mountains, plains and seas; in the difference of night and day in length and shortness, darkness and light, and their alternation, each succeeding the other; \"in the boat that glides on the sea (laden) with what benefits people, and in the water that Allah sent down from the sky and in His reviving the earth with it after its death\" [2:164, translation of the meanings by Sadiq] – the boat being the ship that sails on the seas, and the water the rain water –, and it became green and lovely after it had been dry with no plant in it; in what Allah spread in it of every moving creature; in the favour He did you by turning and directing the winds; and in the clouds driven between the sky and the earth – in all these proofs mentioned are signs of the oneness of Allah and of His great favours, for a people who know the places of the proofs and understand His proofs – glory be to Him – of His oneness and that He alone deserves worship."
+   ],
+   "backTranslation": "In the creation of the heavens with their height and breadth, and of the earth with its mountains, plains and seas; in the difference of night and day in length and shortness, darkness and light, and their alternation, each succeeding the other; \"in the boat that glides on the sea (laden) with what benefits people, and in the water that Allah sent down from the sky and in His reviving the earth with it after its death\" [2:164, translation of the meanings by Sadiq] – the boat being the ship that sails on the seas, and the water the rain water –, and it became green and lovely after it had been dry with no plant in it; in what Allah spread in it of every moving creature; in the favour He did you by turning and directing the winds; and in the clouds driven between the sky and the earth – in all these proofs mentioned are signs of the oneness of Allah and of His great favours, for a people who know the places of the proofs and understand His proofs – glory be to Him – of His oneness and that He alone deserves worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:164",
+     "sura": 2,
+     "aya": 164,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ሰዎችን በሚጠቅም ነገር (ተጭና) በባህር ላይ በምትንሻለለው ታንኳ፣ አላህም ከሰማይ ባወረደው ውሃና በርሱም ምድርን ከሞተች በኋላ ሕያው በማድረጉ",
+     "ar": "وَالْفُلْكِ الَّتِي تَجْرِي فِي الْبَحْرِ بِمَا يَنفَعُ النَّاسَ وَمَا أَنزَلَ اللَّهُ مِنَ السَّمَاءِ مِن مَّاءٍ فَأَحْيَا بِهِ الْأَرْضَ بَعْدَ مَوْتِهَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:165",
+   "ar": "ومع هذه البراهين القاطعة يتخذ فريق من الناس من دون الله أصنامًا وأوثانًا وأولياء يجعلونهم نظراء لله تعالى، ويعطونهم من المحبة والتعظيم والطاعة، ما لا يليق إلا بالله وحده. والمؤمنون أعظم حبا لله من حب هؤلاء الكفار لله ولآلهتهم؛ لأن المؤمنين أخلصوا المحبة كلها لله، وأولئك أشركوا في المحبة. ولو يعلم الذين ظلموا أنفسهم بالشرك في الحياة الدنيا، حين يشاهدون عذاب الآخرة، أن الله هو المتفرد بالقوة جميعًا، وأن الله شديد العذاب، لما اتخذوا من دون الله آلهة يعبدونهم من دونه، ويتقربون بهم إليه.",
+   "sentences": [
+    "እነዚህ ቁርጥ ማስረጃዎች እያሉም ከሰዎች ከፊሎቹ ከአላህ ሌላ ጣዖታትን፣ ምስሎችንና ረዳቶችን ይይዛሉ፤ ለአላህ – ከፍ ያለው – አምሳያዎች ያደርጓቸዋል፤ ለአላህ ብቻ እንጂ የማይገባውን ውዴታ፣ ማላቅና መታዘዝ ይሰጧቸዋል።",
+    "ምእምናንም እነዚህ ከሓዲዎች ለአላህና ለአማልክቶቻቸው ካላቸው ውዴታ ይልቅ አላህን በመውደድ የበለጡ ናቸው፤",
+    "ምክንያቱም ምእምናን ውዴታን በሙሉ ለአላህ አጥርተዋል፤ እነዚያ ግን በውዴታ አጋርተዋል።",
+    "እነዚያ በቅርቢቱ ዓለም ሕይወት ነፍሶቻቸውን በማጋራት የበደሉት የመጨረሻይቱ ዓለምን ቅጣት በሚያዩ ጊዜ ኀይል ሁሉ ለአላህ ብቻ እንደሆነና አላህም ቅጣቱ ብርቱ እንደሆነ ቢያውቁ ኖሮ፣ ከእርሱ ሌላ የሚገዟቸውንና በእነርሱም ወደ እርሱ የሚቃረቡባቸውን አማልክት ከአላህ ሌላ ባልያዙ ነበር።"
+   ],
+   "text": "እነዚህ ቁርጥ ማስረጃዎች እያሉም ከሰዎች ከፊሎቹ ከአላህ ሌላ ጣዖታትን፣ ምስሎችንና ረዳቶችን ይይዛሉ፤ ለአላህ – ከፍ ያለው – አምሳያዎች ያደርጓቸዋል፤ ለአላህ ብቻ እንጂ የማይገባውን ውዴታ፣ ማላቅና መታዘዝ ይሰጧቸዋል። ምእምናንም እነዚህ ከሓዲዎች ለአላህና ለአማልክቶቻቸው ካላቸው ውዴታ ይልቅ አላህን በመውደድ የበለጡ ናቸው፤ ምክንያቱም ምእምናን ውዴታን በሙሉ ለአላህ አጥርተዋል፤ እነዚያ ግን በውዴታ አጋርተዋል። እነዚያ በቅርቢቱ ዓለም ሕይወት ነፍሶቻቸውን በማጋራት የበደሉት የመጨረሻይቱ ዓለምን ቅጣት በሚያዩ ጊዜ ኀይል ሁሉ ለአላህ ብቻ እንደሆነና አላህም ቅጣቱ ብርቱ እንደሆነ ቢያውቁ ኖሮ፣ ከእርሱ ሌላ የሚገዟቸውንና በእነርሱም ወደ እርሱ የሚቃረቡባቸውን አማልክት ከአላህ ሌላ ባልያዙ ነበር።",
+   "backSentences": [
+    "Despite these decisive proofs, some people take idols, images and patrons besides Allah; they make them equals to Allah – the Exalted – and give them love, veneration and obedience that befit none but Allah alone.",
+    "And the believers are greater in love for Allah than the love these disbelievers have for Allah and for their gods;",
+    "because the believers made all love sincere for Allah, while those associated partners in love.",
+    "If those who wronged themselves by associating partners in the life of this world knew, when they see the punishment of the Hereafter, that all power belongs to Allah alone and that Allah is severe in punishment, they would not have taken besides Allah gods whom they worship besides Him and through whom they seek nearness to Him."
+   ],
+   "backTranslation": "Despite these decisive proofs, some people take idols, images and patrons besides Allah; they make them equals to Allah – the Exalted – and give them love, veneration and obedience that befit none but Allah alone. And the believers are greater in love for Allah than the love these disbelievers have for Allah and for their gods; because the believers made all love sincere for Allah, while those associated partners in love. If those who wronged themselves by associating partners in the life of this world knew, when they see the punishment of the Hereafter, that all power belongs to Allah alone and that Allah is severe in punishment, they would not have taken besides Allah gods whom they worship besides Him and through whom they seek nearness to Him.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.kuffar",
+    "m.muminun",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:166",
+   "ar": "عند معاينتهم عذاب الآخرة يتبرأ الرؤساء المتبوعون ممن اتبعهم على الشرك، وتنقطع بينهم كل الصلات التي ارتبطوا بها في الدنيا: من القرابة، والاتِّباع، والدين، وغير ذلك.",
+   "sentences": [
+    "የመጨረሻይቱ ዓለምን ቅጣት በሚያዩ ጊዜ የሚከተሏቸው አለቆች በማጋራት ላይ ከተከተሏቸው ይጥራራሉ፤ በቅርቢቱ ዓለም የተሳሰሩባቸው ግንኙነቶች ሁሉ በመካከላቸው ይቆረጣሉ፤ ከዝምድና፣ ከመከተል፣ ከሃይማኖትና ከሌላም።"
+   ],
+   "text": "የመጨረሻይቱ ዓለምን ቅጣት በሚያዩ ጊዜ የሚከተሏቸው አለቆች በማጋራት ላይ ከተከተሏቸው ይጥራራሉ፤ በቅርቢቱ ዓለም የተሳሰሩባቸው ግንኙነቶች ሁሉ በመካከላቸው ይቆረጣሉ፤ ከዝምድና፣ ከመከተል፣ ከሃይማኖትና ከሌላም።",
+   "backSentences": [
+    "When they see the punishment of the Hereafter, the leaders who were followed disown those who followed them in associating partners, and all the ties by which they were bound in the world are cut between them: of kinship, following, religion and other."
+   ],
+   "backTranslation": "When they see the punishment of the Hereafter, the leaders who were followed disown those who followed them in associating partners, and all the ties by which they were bound in the world are cut between them: of kinship, following, religion and other.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:167",
+   "ar": "وقال التابعون: يا ليت لنا عودة إلى الدنيا، فنعلن براءتنا من هؤلاء الرؤساء، كما أعلنوا براءتهم مِنَّا. وكما أراهم الله شدة عذابه يوم القيامة يريهم أعمالهم الباطلة ندامات عليهم، وليسوا بخارجين من النار أبدًا.",
+   "sentences": [
+    "ተከታዮቹም፡- «ወደ ቅርቢቱ ዓለም አንዲት መመለስ ብትኖረን ኖሮ፣ ከእኛ መጥራራታቸውን እንዳወጁ ከእነዚህ አለቆች መጥራራታችንን ባወጅን ነበር» ይላሉ።",
+    "አላህ በትንሣኤ ቀን የቅጣቱን ብርታት እንዳሳያቸው እንደዚሁ ከንቱ ሥራዎቻቸውን በእነርሱ ላይ ጸጸቶች አድርጎ ያሳያቸዋል፤ እነርሱም ከእሳት ፈጽሞ ወጪዎች አይደሉም።"
+   ],
+   "text": "ተከታዮቹም፡- «ወደ ቅርቢቱ ዓለም አንዲት መመለስ ብትኖረን ኖሮ፣ ከእኛ መጥራራታቸውን እንዳወጁ ከእነዚህ አለቆች መጥራራታችንን ባወጅን ነበር» ይላሉ። አላህ በትንሣኤ ቀን የቅጣቱን ብርታት እንዳሳያቸው እንደዚሁ ከንቱ ሥራዎቻቸውን በእነርሱ ላይ ጸጸቶች አድርጎ ያሳያቸዋል፤ እነርሱም ከእሳት ፈጽሞ ወጪዎች አይደሉም።",
+   "backSentences": [
+    "And the followers say: If only we had one return to the world, we would declare our disowning of these leaders as they declared their disowning of us.",
+    "Just as Allah showed them the severity of His punishment on the Day of Resurrection, so He shows them their vain deeds as regrets upon them; and they will never come out of the Fire."
+   ],
+   "backTranslation": "And the followers say: If only we had one return to the world, we would declare our disowning of these leaders as they declared their disowning of us. Just as Allah showed them the severity of His punishment on the Day of Resurrection, so He shows them their vain deeds as regrets upon them; and they will never come out of the Fire.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:168",
+   "ar": "يا أيها الناس كلوا من رزق الله الذي أباحه لكم في الأرض، وهو الطاهر غير النجس، النافع غير الضار، ولا تتبعوا طرق الشيطان في التحليل والتحريم، والبدع والمعاصي. إنه عدو لكم ظاهر العداوة.",
+   "sentences": [
+    "እናንተ ሰዎች ሆይ፣ አላህ በምድር ላይ ለእናንተ ከፈቀደው ሲሳይ ብሉ፤ እርሱም ርኩስ ያልሆነው ንጹሑ፣ የማይጎዳው ጠቃሚው ነው፤ በመፍቀድና በመከልከል፣ በፈጠራዎችና በኃጢአቶችም የሰይጣንን መንገዶች አትከተሉ።",
+    "እርሱ ለእናንተ ጠላትነቱ ግልጽ የሆነ ጠላት ነውና።"
+   ],
+   "text": "እናንተ ሰዎች ሆይ፣ አላህ በምድር ላይ ለእናንተ ከፈቀደው ሲሳይ ብሉ፤ እርሱም ርኩስ ያልሆነው ንጹሑ፣ የማይጎዳው ጠቃሚው ነው፤ በመፍቀድና በመከልከል፣ በፈጠራዎችና በኃጢአቶችም የሰይጣንን መንገዶች አትከተሉ። እርሱ ለእናንተ ጠላትነቱ ግልጽ የሆነ ጠላት ነውና።",
+   "backSentences": [
+    "O people, eat of the provision that Allah has made lawful for you on the earth; it is the pure, not the filthy, the beneficial, not the harmful; and do not follow the ways of Satan in making lawful and unlawful, and in innovations and sins.",
+    "For he is to you an enemy whose enmity is plain."
+   ],
+   "backTranslation": "O people, eat of the provision that Allah has made lawful for you on the earth; it is the pure, not the filthy, the beneficial, not the harmful; and do not follow the ways of Satan in making lawful and unlawful, and in innovations and sins. For he is to you an enemy whose enmity is plain.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:169",
+   "ar": "إنما يأمركم الشيطان بكل ذنب قبيح يسوءُكم، وبكل معصية بالغة القبح، وبأن تفتروا على الله الكذب من تحريم الحلال وغيره بدون علم.",
+   "sentences": [
+    "ሰይጣን የሚያዛችሁ በሚያስከፋችሁ መጥፎ ኃጢአት ሁሉ፣ አስቀያሚነቱ በጠነከረ ወንጀል ሁሉ፣ እንዲሁም የተፈቀደውን እርም በማድረግና በሌላውም ያለ ዕውቀት በአላህ ላይ ውሸትን እንድትቀጣጥፉ ብቻ ነው።"
+   ],
+   "text": "ሰይጣን የሚያዛችሁ በሚያስከፋችሁ መጥፎ ኃጢአት ሁሉ፣ አስቀያሚነቱ በጠነከረ ወንጀል ሁሉ፣ እንዲሁም የተፈቀደውን እርም በማድረግና በሌላውም ያለ ዕውቀት በአላህ ላይ ውሸትን እንድትቀጣጥፉ ብቻ ነው።",
+   "backSentences": [
+    "Satan commands you only to every ugly sin that grieves you, to every act of disobedience extreme in ugliness, and that you fabricate lies against Allah, by making the lawful unlawful and otherwise, without knowledge."
+   ],
+   "backTranslation": "Satan commands you only to every ugly sin that grieves you, to every act of disobedience extreme in ugliness, and that you fabricate lies against Allah, by making the lawful unlawful and otherwise, without knowledge.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
