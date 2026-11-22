@@ -8070,6 +8070,388 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3435:sharh",
+   "hadith": "3435",
+   "field": "sharh",
+   "ar": "أخبر النبي صلى الله عليه وسلم بأن صلاة الرجل في جماعة تزيد أجرًا وثوابًا على صلاته في بيته وفي سوقه، أي: منفرداً كما يومىء إليه مقابلته بصلاة الجماعة؛ ولأن الغالب في فعلها في البيت والسوق الانفراد، ومقدار الزيادة خمسٌ وعشرون ضعفاً، وقوله: (وذلك) إن كان المشار إليه فضل صلاة الجماعة على صلاة الفذ اقتضى اختصاص ذلك بجماعة المسجد، وقوله: (أنه) أي الشأن أو الرجل إذا توضأ فأحسن الوضوء أي أسبغه مع الإتيان بالسنن والآداب ثم خرج إلى المسجد متوجهاً إليه لا يخرجه إلا الصلاة -فإن أخرجه إليه غيرها، أو هي مع غيرها فاته ما يأتي-: لم يخط خطوة إلا رفعت له بها درجة وحط عنه بها خطيئة، أي من الصغائر المتعلقة بحق الله تعالى ، فإذا صلى لم تزل الملائكة تصلي عليه تترحم وتستغفر له ما دام في مصلاه أي جالساً فيه، ويحتمل أن يراد ما دام مستمراً فيه ولو مضطجعاً، ما لم يحدث قول: (اللهم صل عليه اللهم ارحمه)، ولا يزال المصلي في صلاة ما انتظر الصلاة، أي: مدة انتظاره إياها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3435",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና አንድ ሰው በጀማዓ የሚሰግደው ሶላት በምንዳና በትሩፋት «على صلاته في بيته وفي سوقه» እንደሚበልጥ ተናገሩ፤ ይህም ማለት ብቻውን ሲሰግድ ነው፤ ከጀማዓ ሶላት ጋር መነጻጸሩ ይህንን ያመለክታልና፤",
+    "ደግሞም በቤትና በገበያ ሲሰገድ አብዛኛው ብቻን ስለሆነ ነው፤ የብልጫው መጠንም ሃያ አምስት እጥፍ ነው፤ «وذلك» ያሉት ንግግራቸው፣ የተጠቆመው የጀማዓ ሶላት ብቻውን በሚሰግድ ሰው ሶላት ላይ ያለው ብልጫ ከሆነ ይህ በመስጂድ ጀማዓ ብቻ የተወሰነ መሆኑን ያስገድዳል፤ «أنه» ያሉት ንግግራቸው ማለትም ጉዳዩ ወይም ሰውየው፣ «إذا توضأ فأحسن الوضوء» ማለትም ሱናዎቹንና ሥርዓቶቹን አሟልቶ ካሟላው፣ «ثم خرج إلى المسجد» ወደርሱ እያቀና፣ «لا يخرجه إلا الصلاة» (ከእርሷ ውጭ ሌላ ነገር ወደርሱ ቢያስወጣው ወይም እርሷ ከሌላ ነገር ጋር ብታስወጣው የሚመጣው ያመልጠዋል)፦ «لم يخط خطوة إلا رفعت له بها درجة وحط عنه بها خطيئة» ማለትም ከየላቀው አላህ ሐቅ ጋር ከተያያዙ ትናንሽ ኃጢአቶች፤ «فإذا صلى لم تزل الملائكة تصلي عليه» እዝነትንና ምሕረትን እየለመኑለት፣ «ما دام في مصلاه» ማለትም በእርሱ ተቀምጦ ሳለ፣ ጋደም ብሎም ቢሆን በእርሱ እስካለ ድረስ ማለትም ሊሆን ይችላል፣ ውዱእ እስካላፈረሰ ድረስ «اللهم صل عليه اللهم ارحمه» እያሉ፤ የሚሰግደውም ሰው «في صلاة ما انتظر الصلاة» ይቆያል፤ ማለትም እርሷን የሚጠብቅበትን ጊዜ ሁሉ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና አንድ ሰው በጀማዓ የሚሰግደው ሶላት በምንዳና በትሩፋት «على صلاته في بيته وفي سوقه» እንደሚበልጥ ተናገሩ፤ ይህም ማለት ብቻውን ሲሰግድ ነው፤ ከጀማዓ ሶላት ጋር መነጻጸሩ ይህንን ያመለክታልና፤ ደግሞም በቤትና በገበያ ሲሰገድ አብዛኛው ብቻን ስለሆነ ነው፤ የብልጫው መጠንም ሃያ አምስት እጥፍ ነው፤ «وذلك» ያሉት ንግግራቸው፣ የተጠቆመው የጀማዓ ሶላት ብቻውን በሚሰግድ ሰው ሶላት ላይ ያለው ብልጫ ከሆነ ይህ በመስጂድ ጀማዓ ብቻ የተወሰነ መሆኑን ያስገድዳል፤ «أنه» ያሉት ንግግራቸው ማለትም ጉዳዩ ወይም ሰውየው፣ «إذا توضأ فأحسن الوضوء» ማለትም ሱናዎቹንና ሥርዓቶቹን አሟልቶ ካሟላው፣ «ثم خرج إلى المسجد» ወደርሱ እያቀና፣ «لا يخرجه إلا الصلاة» (ከእርሷ ውጭ ሌላ ነገር ወደርሱ ቢያስወጣው ወይም እርሷ ከሌላ ነገር ጋር ብታስወጣው የሚመጣው ያመልጠዋል)፦ «لم يخط خطوة إلا رفعت له بها درجة وحط عنه بها خطيئة» ማለትም ከየላቀው አላህ ሐቅ ጋር ከተያያዙ ትናንሽ ኃጢአቶች፤ «فإذا صلى لم تزل الملائكة تصلي عليه» እዝነትንና ምሕረትን እየለመኑለት፣ «ما دام في مصلاه» ማለትም በእርሱ ተቀምጦ ሳለ፣ ጋደም ብሎም ቢሆን በእርሱ እስካለ ድረስ ማለትም ሊሆን ይችላል፣ ውዱእ እስካላፈረሰ ድረስ «اللهم صل عليه اللهم ارحمه» እያሉ፤ የሚሰግደውም ሰው «في صلاة ما انتظر الصلاة» ይቆያል፤ ማለትም እርሷን የሚጠብቅበትን ጊዜ ሁሉ።",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that a man's prayer in congregation exceeds in reward and recompense «على صلاته في بيته وفي سوقه», that is: alone, as its being set against congregational prayer indicates;",
+    "and because doing it at home and in the market is mostly alone; and the amount of the increase is twenty-five times; and his words «وذلك»: if what is pointed to is the merit of congregational prayer over the prayer of one alone, it requires that this be particular to the congregation of the mosque; and his words «أنه», i.e. the matter or the man, «إذا توضأ فأحسن الوضوء», i.e. completed it, bringing the sunnah acts and manners, «ثم خرج إلى المسجد» heading for it, «لا يخرجه إلا الصلاة» (if something else brought him out to it, or the prayer together with something else, he misses what follows): «لم يخط خطوة إلا رفعت له بها درجة وحط عنه بها خطيئة», i.e. of the minor sins connected with the right of Allah the Exalted; «فإذا صلى لم تزل الملائكة تصلي عليه», asking mercy and forgiveness for him, «ما دام في مصلاه», i.e. sitting in it, and it may mean as long as he stays in it even lying down, as long as he does not break his ablution, saying: «اللهم صل عليه اللهم ارحمه»; and the one praying remains «في صلاة ما انتظر الصلاة», i.e. for the time he waits for it."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that a man's prayer in congregation exceeds in reward and recompense «على صلاته في بيته وفي سوقه», that is: alone, as its being set against congregational prayer indicates; and because doing it at home and in the market is mostly alone; and the amount of the increase is twenty-five times; and his words «وذلك»: if what is pointed to is the merit of congregational prayer over the prayer of one alone, it requires that this be particular to the congregation of the mosque; and his words «أنه», i.e. the matter or the man, «إذا توضأ فأحسن الوضوء», i.e. completed it, bringing the sunnah acts and manners, «ثم خرج إلى المسجد» heading for it, «لا يخرجه إلا الصلاة» (if something else brought him out to it, or the prayer together with something else, he misses what follows): «لم يخط خطوة إلا رفعت له بها درجة وحط عنه بها خطيئة», i.e. of the minor sins connected with the right of Allah the Exalted; «فإذا صلى لم تزل الملائكة تصلي عليه», asking mercy and forgiveness for him, «ما دام في مصلاه», i.e. sitting in it, and it may mean as long as he stays in it even lying down, as long as he does not break his ablution, saying: «اللهم صل عليه اللهم ارحمه»; and the one praying remains «في صلاة ما انتظر الصلاة», i.e. for the time he waits for it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.masjid",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "على صلاته في بيته وفي سوقه",
+    "وذلك",
+    "أنه",
+    "إذا توضأ فأحسن الوضوء",
+    "ثم خرج إلى المسجد",
+    "لا يخرجه إلا الصلاة",
+    "لم يخط خطوة إلا رفعت له بها درجة وحط عنه بها خطيئة",
+    "فإذا صلى لم تزل الملائكة تصلي عليه",
+    "ما دام في مصلاه",
+    "اللهم صل عليه اللهم ارحمه",
+    "في صلاة ما انتظر الصلاة"
+   ],
+   "keptMore": [
+    {
+     "ar": "إذا توضأ فأحسن الوضوء",
+     "why": "sentence"
+    },
+    {
+     "ar": "ثم خرج إلى المسجد",
+     "why": "sentence"
+    },
+    {
+     "ar": "لا يخرجه إلا الصلاة",
+     "why": "sentence"
+    },
+    {
+     "ar": "ما دام في مصلاه",
+     "why": "sentence"
+    },
+    {
+     "ar": "في صلاة ما انتظر الصلاة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3435:benefits",
+   "hadith": "3435",
+   "field": "benefits",
+   "ar": [
+    "فضيلة صلاة الجماعة في المسجد ومضاعفتها، وفضيلة الجماعة تحصل بأي عدد يصدق عليه معنى الجماعة، على أن كثرة العدد أدعى لحصول الزيادة في الثواب.",
+    "النقص في صلاة المنفرد وتأخرها في الفضل عن صلاة الجماعة.",
+    "كل هذا الفضل، من: رفعة الدرجات، وحَطِّ الخطايا، واستغفار الملائكة؛ مرتب على إحسان الوضوء، والخروج من البيت إلى المسجد؛ لقصد الصلاة بِنِيَّة خالصة، فالثواب المذكور مرتب على مجموع الأعمال، فلو خلا منه جزء لم يترتب عليه ما ذكر من الأجر.",
+    "فضيلة الوضوء والإخلاص.",
+    "أن ثواب من خرج متطهرًا للصلاة لا ينوي إلا الصلاة أن لا يخطو خطوة إلا رفعه الله بها درجة، وحط عنه بها خطيئة حتى يدخل إلى المسجد.",
+    "إثبات وجود الملائكة -عليهم الصلاة والسلام-.",
+    "دعاء الملائكة بالصلاة والمغفرة والرحمة لمن صلى في المسجد، ثم جلس ينتظر الصلاة.",
+    "أفضلية الصلاة على غيرها من الأعمال بعد الإيمان؛ لأن فيها صلاة الملائكة على فاعلها ودعاءهم له بالرحمة والمغفرة.",
+    "إن المنتظر الصلاة ثواب من هو في الصلاة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3435",
+   "sentences": [
+    "በመስጂድ የሚሰገደው የጀማዓ ሶላት ትሩፋትና መባዛቱ፤ የጀማዓ ትሩፋትም የጀማዓ ትርጉም በሚገልጸው በማንኛውም ቁጥር ይገኛል፤ ይሁን እንጂ የቁጥሩ ብዛት በምንዳ ላይ ጭማሪ እንዲገኝ ይበልጥ ምክንያት ነው።",
+    "ብቻውን የሚሰግድ ሰው ሶላት ጉድለትና በትሩፋት ከጀማዓ ሶላት ወደኋላ መቅረቱ።",
+    "ይህ ትሩፋት ሁሉ፣ ማለትም ደረጃዎችን ከፍ ማድረግ፣ ኃጢአቶችን ማራገፍና የመላእክት ምሕረት መለመን፤",
+    "ውዱእን በማሳመርና ከቤት ወደ መስጂድ በመውጣት ላይ የተመሠረተ ነው፤",
+    "በንጹሕ ኒያ ሶላትን በማሰብ፤ የተጠቀሰው ምንዳ በሥራዎቹ ድምር ላይ የተመሠረተ ነው፤ ከእርሱ አንድ ክፍል ቢጎድል የተጠቀሰው ምንዳ በእርሱ ላይ አይገኝም።",
+    "የውዱእና የኢኽላስ ትሩፋት።",
+    "ለሶላት ብቻ አስቦ ጸድቶ የወጣ ሰው ምንዳ፣ ወደ መስጂድ እስኪገባ ድረስ አላህ «بها درجة، وحط عنه بها خطيئة» ከፍ ያደረገው ቢሆን እንጂ አንዲትም እርምጃ አለመራመዱ ነው።",
+    "የመላእክትን መኖር ማረጋገጥ፣ ሶላትና ሰላም በእነርሱ ላይ ይሁን።",
+    "በመስጂድ ሰግዶ ከዚያም ሶላትን እየጠበቀ ለተቀመጠ ሰው መላእክት በሶላት፣ በምሕረትና በእዝነት የሚያደርጉት ዱዓ።",
+    "ከኢማን በኋላ ሶላት ከሌሎች ሥራዎች መብለጡ፤",
+    "ምክንያቱም በእርሷ ውስጥ መላእክት በሠሪዋ ላይ የሚያደርጉት ሶላትና በእዝነትና በምሕረት የሚያደርጉለት ዱዓ አለና።",
+    "ሶላትን የሚጠብቅ ሰው በሶላት ውስጥ እንዳለ ሰው ምንዳ አለው።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "text": [
+    "በመስጂድ የሚሰገደው የጀማዓ ሶላት ትሩፋትና መባዛቱ፤ የጀማዓ ትሩፋትም የጀማዓ ትርጉም በሚገልጸው በማንኛውም ቁጥር ይገኛል፤ ይሁን እንጂ የቁጥሩ ብዛት በምንዳ ላይ ጭማሪ እንዲገኝ ይበልጥ ምክንያት ነው።",
+    "ብቻውን የሚሰግድ ሰው ሶላት ጉድለትና በትሩፋት ከጀማዓ ሶላት ወደኋላ መቅረቱ።",
+    "ይህ ትሩፋት ሁሉ፣ ማለትም ደረጃዎችን ከፍ ማድረግ፣ ኃጢአቶችን ማራገፍና የመላእክት ምሕረት መለመን፤ ውዱእን በማሳመርና ከቤት ወደ መስጂድ በመውጣት ላይ የተመሠረተ ነው፤ በንጹሕ ኒያ ሶላትን በማሰብ፤ የተጠቀሰው ምንዳ በሥራዎቹ ድምር ላይ የተመሠረተ ነው፤ ከእርሱ አንድ ክፍል ቢጎድል የተጠቀሰው ምንዳ በእርሱ ላይ አይገኝም።",
+    "የውዱእና የኢኽላስ ትሩፋት።",
+    "ለሶላት ብቻ አስቦ ጸድቶ የወጣ ሰው ምንዳ፣ ወደ መስጂድ እስኪገባ ድረስ አላህ «بها درجة، وحط عنه بها خطيئة» ከፍ ያደረገው ቢሆን እንጂ አንዲትም እርምጃ አለመራመዱ ነው።",
+    "የመላእክትን መኖር ማረጋገጥ፣ ሶላትና ሰላም በእነርሱ ላይ ይሁን።",
+    "በመስጂድ ሰግዶ ከዚያም ሶላትን እየጠበቀ ለተቀመጠ ሰው መላእክት በሶላት፣ በምሕረትና በእዝነት የሚያደርጉት ዱዓ።",
+    "ከኢማን በኋላ ሶላት ከሌሎች ሥራዎች መብለጡ፤ ምክንያቱም በእርሷ ውስጥ መላእክት በሠሪዋ ላይ የሚያደርጉት ሶላትና በእዝነትና በምሕረት የሚያደርጉለት ዱዓ አለና።",
+    "ሶላትን የሚጠብቅ ሰው በሶላት ውስጥ እንዳለ ሰው ምንዳ አለው።"
+   ],
+   "backSentences": [
+    "The merit of congregational prayer in the mosque and its multiplication; and the merit of congregation is gained by any number to which the meaning of congregation applies, though a larger number is more likely to bring an increase in reward.",
+    "The deficiency of the prayer of one praying alone and its falling behind congregational prayer in merit.",
+    "All this merit, namely the raising of ranks, the removal of sins and the angels' asking forgiveness;",
+    "is tied to performing ablution well, and going out from the house to the mosque;",
+    "intending the prayer with a sincere intention; so the reward mentioned is tied to all the deeds together, and if a part of it were missing, the reward mentioned would not follow.",
+    "The merit of ablution and of sincerity.",
+    "That the reward of one who goes out purified for the prayer, intending nothing but the prayer, is that he takes no step but that Allah raises him «بها درجة، وحط عنه بها خطيئة» until he enters the mosque.",
+    "Affirming the existence of the angels, blessings and peace be upon them.",
+    "The angels' supplication with blessing, forgiveness and mercy for one who prays in the mosque and then sits waiting for the prayer.",
+    "The superiority of prayer over other deeds after faith;",
+    "because in it is the angels' blessing on the one who does it and their supplication for him with mercy and forgiveness.",
+    "That the one waiting for the prayer has the reward of one who is in prayer."
+   ],
+   "backTranslation": "The merit of congregational prayer in the mosque and its multiplication; and the merit of congregation is gained by any number to which the meaning of congregation applies, though a larger number is more likely to bring an increase in reward. The deficiency of the prayer of one praying alone and its falling behind congregational prayer in merit. All this merit, namely the raising of ranks, the removal of sins and the angels' asking forgiveness; is tied to performing ablution well, and going out from the house to the mosque; intending the prayer with a sincere intention; so the reward mentioned is tied to all the deeds together, and if a part of it were missing, the reward mentioned would not follow. The merit of ablution and of sincerity. That the reward of one who goes out purified for the prayer, intending nothing but the prayer, is that he takes no step but that Allah raises him «بها درجة، وحط عنه بها خطيئة» until he enters the mosque. Affirming the existence of the angels, blessings and peace be upon them. The angels' supplication with blessing, forgiveness and mercy for one who prays in the mosque and then sits waiting for the prayer. The superiority of prayer over other deeds after faith; because in it is the angels' blessing on the one who does it and their supplication for him with mercy and forgiveness. That the one waiting for the prayer has the reward of one who is in prayer.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.iman",
+    "s.malaikah",
+    "s.masjid",
+    "s.salah",
+    "s.wudu"
+   ],
+   "keptArabic": [
+    "بها درجة، وحط عنه بها خطيئة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3436:sharh",
+   "hadith": "3436",
+   "field": "sharh",
+   "ar": "كان عمر بن الخطاب إذا أتى عليه جماعات الغزاة من أهل اليمن الذين يمدون جيوش الإسلام في الغزو، سألهم: أفيكم أويس بن عامر، فما زال كذلك حتى جاء أويس رحمه الله فقال له عمر: هل أنت أويس بن عامر؟ قال: نعم، قال عمر: هل أنت من قبيلة مراد ثم من قرن؟ قال: نعم، ثم قال له عمر: وهل كان بك برص فشُفيت منه إلا موضع درهم؟ قال: نعم، قال عمر: هل لك والدة؟ قال: نعم، فقال عمر: فإني سمعت رسول الله صلى الله عليه وسلم يقول: إنه سيأتي عليكم أويس بن عامر، مع جماعات الغزاة من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص فشفاه الله منه إلا موضع درهم، له والدة هو بار بها، لو أقسم على الله بحصول أمر لأبرّه الله بحصول ذلك المقسم على حصوله فإن استطعت يا عمر أن يستغفر لك فافعل،\nولا يفهم من هذا أفضليته على عمر، ولا أن عمر غير مغفور له للإجماع على أن عمر أفضل منه لأنه تابعي والصحابي أفضل منه، إنما مضمون ذلك الإخبار بأن أويساً ممن يستجاب له الدعاء، وإرشاد عمر إلى الازدياد من الخير واغتنام دعاء من تُرجى إجابته، وهذا نحو مما أمرنا النبي به من الدعاء له، والصلاة عليه وسؤال الوسيلة له وإن كان النبي أفضل ولد آدم.\nثم سأله عمر أن يستغفر له فاستغفر له، ثم قال له عمر: ما هو المكان الذي سوف تذهب إليه؟ فقال: الكوفة، قال عمر: هل أكتب لك إلى أميرها ليعطيك من بيت مال المسلمين ما يكفيك؟ قال أويس: لأن أكون في عوام الناس وفقرائهم أحبّ إلي، فلما كان من العام المقبل، حج رجل من أشراف أهل الكوفة فقابل عمر فسأله عمر عن أويس فقال: تركته وبيته متواضع وأثاث بيته قليل قال عمر سمعت رسول الله صلى الله عليه وسلم يقول: إنه سيأتي عليكم أويس بن عامر، مع جماعات الغزاة من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص فشفاه الله منه إلا موضع درهم، له والدة هو بار بها، لو أقسم على الله بحصول أمر لأبرّه الله بحصول ذلك المقسم على حصوله فإن استطعت يا عمر أن يستغفر لك فافعل.\nفأتى ذلك الرجل أويساً فقال له: استغفر لي، فقال: أويس أنت أقرب عهداً بسفر صالح فاستغفر لي، فتنبه أويس أنه لعله لقي عمر، فقال له: هل لقيت عمر؟ قال: نعم، فاستغفر أويس له فتنبه الناس لهذا الأمر فأقبلوا عليه، فخرج من الكوفة وذهب إلى مكان آخر لا يعرفه فيه الناس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3436",
+   "sentences": [
+    "ዑመር ኢብኑል ኸጣብ በዘመቻ የኢስላምን ሠራዊት የሚያግዙ ከየመን ሰዎች የሆኑ የተዋጊዎች ቡድኖች ወደርሱ በመጡ ጊዜ «أفيكم أويس بن عامر» ብሎ ይጠይቃቸው ነበር፤ ኡወይስ አላህ ይዘንለትና እስኪመጣ ድረስ እንዲሁ ቀጠለ፤ ዑመርም፦ «أنت أويس بن عامر»? አለው።",
+    "እርሱም፦ አዎ አለ፤ ዑመርም፦ ከጎሳው «مراد ثم من قرن» ነህ? አለው።",
+    "አዎ አለ፤ ከዚያም ዑመር፦ «كان بك برص» ከዚያም «منه إلا موضع درهم» ተፈወስክ? አለው።",
+    "አዎ አለ፤ ዑመር፦ እናት አለችህ? አለው።",
+    "አዎ አለ፤ ዑመርም አለ፦ እኔ የአላህ መልዕክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እንዲህ ሲሉ ሰምቻለሁ፦ «سيأتي عليكم أويس بن عامر»፣ ከተዋጊዎች ቡድኖች ጋር «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص»፣ አላህም ፈወሰው «منه إلا موضع درهم، له والدة هو» ለእርሷ በጎ የሚውል፣ «لو أقسم على الله» አንድ ነገር እንዲከሰት፣ አላህ የማለበትን ነገር በማስከሰት መሐላውን ይፈጽምለታል፤ «فإن استطعت يا عمر أن يستغفر لك فافعل»፣",
+    "ከዚህም ኡወይስ ከዑመር መብለጡ ወይም ዑመር ምሕረት ያልተደረገለት መሆኑ አይገባም፤ ምክንያቱም ዑመር ከእርሱ እንደሚበልጥ የሊቃውንት ስምምነት አለና፤ እርሱ ታቢዒይ ነውና ሶሐቢይ ደግሞ ከእርሱ ይበልጣል፤ የዚህ ይዘት ኡወይስ ዱዓው ተቀባይነት ከሚያገኝላቸው መካከል መሆኑን መንገርና ዑመርን መልካምን ወደ ማብዛትና ዱዓው ተቀባይነት እንዲያገኝ የሚከጀልን ሰው ዱዓ ወደ መጠቀም መምራት ብቻ ነው፤ ይህም ነቢዩ ለእርሳቸው ዱዓ እንድናደርግ፣ ሰለዋት እንድናወርድባቸውና ወሲላን እንድንለምንላቸው ካዘዙን ጋር ይመሳሰላል፤ ነቢዩ የአደም ልጆች ሁሉ በላጭ ቢሆኑም።",
+    "ከዚያም ዑመር ምሕረት እንዲለምንለት ጠየቀው፤ ምሕረትም ለመነለት፤ ከዚያም ዑመር፦ የምትሄድበት ቦታ የትኛው ነው? አለው።",
+    "እርሱም፦ ኩፋ አለ፤ ዑመርም፦ ከሙስሊም ማኅበረሰብ ግምጃ ቤት የሚበቃህን እንዲሰጥህ «أكتب لك إلى» አስተዳዳሪዋ? አለው።",
+    "ኡወይስም አለ፦ በተራው ሕዝብና በድሆቻቸው መካከል መሆኔ «أحبّ إلي، فلما كان من العام المقبل، حج رجل من» የኩፋ መኳንንት፤ ዑመርንም አገኘው፤ ዑመርም ስለ ኡወይስ ጠየቀው፤ እርሱም፦ ቤቱ ትሑት፣ የቤቱ እቃም ጥቂት ሆኖ ተውኩት አለ፤ ዑመርም አለ፦ የአላህ መልዕክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እንዲህ ሲሉ ሰምቻለሁ፦ «سيأتي عليكم أويس بن عامر»፣ ከተዋጊዎች ቡድኖች ጋር «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص»፣ አላህም ፈወሰው «منه إلا موضع درهم، له والدة هو» ለእርሷ በጎ የሚውል፣ «لو أقسم على الله» አንድ ነገር እንዲከሰት፣ አላህ የማለበትን ነገር በማስከሰት መሐላውን ይፈጽምለታል፤ «فإن استطعت يا عمر أن يستغفر لك فافعل»።",
+    "ያም ሰው ወደ ኡወይስ መጥቶ፦ ምሕረት ለምንልኝ አለው፤ ኡወይስም፦ አንተ የቀረብክ ነህ «عهداً بسفر صالح فاستغفر لي» አለ፤ ኡወይስም ምናልባት ዑመርን አግኝቶ ሊሆን እንደሚችል ተገነዘበና፦ ዑመርን አገኘኸውን? አለው።",
+    "አዎ አለ፤ ኡወይስም ምሕረት ለመነለት፤ ሰዎችም ይህንን ጉዳይ ተገንዝበው ወደርሱ ተሰበሰቡ፤ እርሱም ከኩፋ ወጥቶ ሰዎች ወደማያውቁት ሌላ ቦታ ሄደ።"
+   ],
+   "breaks": [
+    0,
+    5,
+    6,
+    9
+   ],
+   "text": "ዑመር ኢብኑል ኸጣብ በዘመቻ የኢስላምን ሠራዊት የሚያግዙ ከየመን ሰዎች የሆኑ የተዋጊዎች ቡድኖች ወደርሱ በመጡ ጊዜ «أفيكم أويس بن عامر» ብሎ ይጠይቃቸው ነበር፤ ኡወይስ አላህ ይዘንለትና እስኪመጣ ድረስ እንዲሁ ቀጠለ፤ ዑመርም፦ «أنت أويس بن عامر»? አለው። እርሱም፦ አዎ አለ፤ ዑመርም፦ ከጎሳው «مراد ثم من قرن» ነህ? አለው። አዎ አለ፤ ከዚያም ዑመር፦ «كان بك برص» ከዚያም «منه إلا موضع درهم» ተፈወስክ? አለው። አዎ አለ፤ ዑመር፦ እናት አለችህ? አለው። አዎ አለ፤ ዑመርም አለ፦ እኔ የአላህ መልዕክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እንዲህ ሲሉ ሰምቻለሁ፦ «سيأتي عليكم أويس بن عامر»፣ ከተዋጊዎች ቡድኖች ጋር «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص»፣ አላህም ፈወሰው «منه إلا موضع درهم، له والدة هو» ለእርሷ በጎ የሚውል፣ «لو أقسم على الله» አንድ ነገር እንዲከሰት፣ አላህ የማለበትን ነገር በማስከሰት መሐላውን ይፈጽምለታል፤ «فإن استطعت يا عمر أن يستغفر لك فافعل»፣\n\nከዚህም ኡወይስ ከዑመር መብለጡ ወይም ዑመር ምሕረት ያልተደረገለት መሆኑ አይገባም፤ ምክንያቱም ዑመር ከእርሱ እንደሚበልጥ የሊቃውንት ስምምነት አለና፤ እርሱ ታቢዒይ ነውና ሶሐቢይ ደግሞ ከእርሱ ይበልጣል፤ የዚህ ይዘት ኡወይስ ዱዓው ተቀባይነት ከሚያገኝላቸው መካከል መሆኑን መንገርና ዑመርን መልካምን ወደ ማብዛትና ዱዓው ተቀባይነት እንዲያገኝ የሚከጀልን ሰው ዱዓ ወደ መጠቀም መምራት ብቻ ነው፤ ይህም ነቢዩ ለእርሳቸው ዱዓ እንድናደርግ፣ ሰለዋት እንድናወርድባቸውና ወሲላን እንድንለምንላቸው ካዘዙን ጋር ይመሳሰላል፤ ነቢዩ የአደም ልጆች ሁሉ በላጭ ቢሆኑም።\n\nከዚያም ዑመር ምሕረት እንዲለምንለት ጠየቀው፤ ምሕረትም ለመነለት፤ ከዚያም ዑመር፦ የምትሄድበት ቦታ የትኛው ነው? አለው። እርሱም፦ ኩፋ አለ፤ ዑመርም፦ ከሙስሊም ማኅበረሰብ ግምጃ ቤት የሚበቃህን እንዲሰጥህ «أكتب لك إلى» አስተዳዳሪዋ? አለው። ኡወይስም አለ፦ በተራው ሕዝብና በድሆቻቸው መካከል መሆኔ «أحبّ إلي، فلما كان من العام المقبل، حج رجل من» የኩፋ መኳንንት፤ ዑመርንም አገኘው፤ ዑመርም ስለ ኡወይስ ጠየቀው፤ እርሱም፦ ቤቱ ትሑት፣ የቤቱ እቃም ጥቂት ሆኖ ተውኩት አለ፤ ዑመርም አለ፦ የአላህ መልዕክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እንዲህ ሲሉ ሰምቻለሁ፦ «سيأتي عليكم أويس بن عامر»፣ ከተዋጊዎች ቡድኖች ጋር «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص»፣ አላህም ፈወሰው «منه إلا موضع درهم، له والدة هو» ለእርሷ በጎ የሚውል፣ «لو أقسم على الله» አንድ ነገር እንዲከሰት፣ አላህ የማለበትን ነገር በማስከሰት መሐላውን ይፈጽምለታል፤ «فإن استطعت يا عمر أن يستغفر لك فافعل»።\n\nያም ሰው ወደ ኡወይስ መጥቶ፦ ምሕረት ለምንልኝ አለው፤ ኡወይስም፦ አንተ የቀረብክ ነህ «عهداً بسفر صالح فاستغفر لي» አለ፤ ኡወይስም ምናልባት ዑመርን አግኝቶ ሊሆን እንደሚችል ተገነዘበና፦ ዑመርን አገኘኸውን? አለው። አዎ አለ፤ ኡወይስም ምሕረት ለመነለት፤ ሰዎችም ይህንን ጉዳይ ተገንዝበው ወደርሱ ተሰበሰቡ፤ እርሱም ከኩፋ ወጥቶ ሰዎች ወደማያውቁት ሌላ ቦታ ሄደ።",
+   "backSentences": [
+    "Umar ibn al-Khattab, when the groups of fighters from the people of Yemen who reinforced the armies of Islam in battle came to him, used to ask them: «أفيكم أويس بن عامر», and so he went on until Uways, may Allah have mercy on him, came, and Umar said to him: Are «أنت أويس بن عامر»?",
+    "He said: Yes; Umar said: Are you from the tribe of «مراد ثم من قرن»?",
+    "He said: Yes; then Umar said to him: Did «كان بك برص» and you were cured «منه إلا موضع درهم»?",
+    "He said: Yes; Umar said: Do you have a mother?",
+    "He said: Yes; so Umar said: I heard the Messenger of Allah, peace and blessings of Allah be upon him, say: «سيأتي عليكم أويس بن عامر», with the groups of fighters «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», and Allah cured him «منه إلا موضع درهم، له والدة هو» dutiful to her, «لو أقسم على الله» for something to happen, Allah would fulfil his oath with the happening of what he swore on, «فإن استطعت يا عمر أن يستغفر لك فافعل»,",
+    "And one does not understand from this his superiority over Umar, nor that Umar is not forgiven, because of the consensus that Umar is better than him, since he is a Tabi'i and the Companion is better than him; what it contains is only the news that Uways is among those whose supplication is answered, and guiding Umar to increase in good and to seize the supplication of one whose answer is hoped for; and this is like what the Prophet commanded us of supplicating for him, sending blessings on him and asking the Wasilah for him, even though the Prophet is the best of the children of Adam.",
+    "Then Umar asked him to seek forgiveness for him, and he sought forgiveness for him; then Umar said to him: What is the place you will go to?",
+    "He said: Kufa; Umar said: Shall «أكتب لك إلى» its governor to give you from the treasury of the Muslims what suffices you?",
+    "Uways said: That I be among the common people and their poor «أحبّ إلي، فلما كان من العام المقبل، حج رجل من» the nobles of Kufa, and he met Umar, and Umar asked him about Uways, and he said: I left him with a humble house and little furniture; Umar said: I heard the Messenger of Allah, peace and blessings of Allah be upon him, say: «سيأتي عليكم أويس بن عامر», with the groups of fighters «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», and Allah cured him «منه إلا موضع درهم، له والدة هو» dutiful to her, «لو أقسم على الله» for something to happen, Allah would fulfil his oath with the happening of what he swore on, «فإن استطعت يا عمر أن يستغفر لك فافعل».",
+    "So that man came to Uways and said to him: Seek forgiveness for me; Uways said: You are nearer «عهداً بسفر صالح فاستغفر لي»; and Uways realised that perhaps he had met Umar, so he said to him: Did you meet Umar?",
+    "He said: Yes; so Uways sought forgiveness for him, and people became aware of this matter and turned to him, so he left Kufa and went to another place where people did not know him."
+   ],
+   "backTranslation": "Umar ibn al-Khattab, when the groups of fighters from the people of Yemen who reinforced the armies of Islam in battle came to him, used to ask them: «أفيكم أويس بن عامر», and so he went on until Uways, may Allah have mercy on him, came, and Umar said to him: Are «أنت أويس بن عامر»? He said: Yes; Umar said: Are you from the tribe of «مراد ثم من قرن»? He said: Yes; then Umar said to him: Did «كان بك برص» and you were cured «منه إلا موضع درهم»? He said: Yes; Umar said: Do you have a mother? He said: Yes; so Umar said: I heard the Messenger of Allah, peace and blessings of Allah be upon him, say: «سيأتي عليكم أويس بن عامر», with the groups of fighters «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», and Allah cured him «منه إلا موضع درهم، له والدة هو» dutiful to her, «لو أقسم على الله» for something to happen, Allah would fulfil his oath with the happening of what he swore on, «فإن استطعت يا عمر أن يستغفر لك فافعل», And one does not understand from this his superiority over Umar, nor that Umar is not forgiven, because of the consensus that Umar is better than him, since he is a Tabi'i and the Companion is better than him; what it contains is only the news that Uways is among those whose supplication is answered, and guiding Umar to increase in good and to seize the supplication of one whose answer is hoped for; and this is like what the Prophet commanded us of supplicating for him, sending blessings on him and asking the Wasilah for him, even though the Prophet is the best of the children of Adam. Then Umar asked him to seek forgiveness for him, and he sought forgiveness for him; then Umar said to him: What is the place you will go to? He said: Kufa; Umar said: Shall «أكتب لك إلى» its governor to give you from the treasury of the Muslims what suffices you? Uways said: That I be among the common people and their poor «أحبّ إلي، فلما كان من العام المقبل، حج رجل من» the nobles of Kufa, and he met Umar, and Umar asked him about Uways, and he said: I left him with a humble house and little furniture; Umar said: I heard the Messenger of Allah, peace and blessings of Allah be upon him, say: «سيأتي عليكم أويس بن عامر», with the groups of fighters «من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص», and Allah cured him «منه إلا موضع درهم، له والدة هو» dutiful to her, «لو أقسم على الله» for something to happen, Allah would fulfil his oath with the happening of what he swore on, «فإن استطعت يا عمر أن يستغفر لك فافعل». So that man came to Uways and said to him: Seek forgiveness for me; Uways said: You are nearer «عهداً بسفر صالح فاستغفر لي»; and Uways realised that perhaps he had met Umar, so he said to him: Did you meet Umar? He said: Yes; so Uways sought forgiveness for him, and people became aware of this matter and turned to him, so he left Kufa and went to another place where people did not know him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.islam",
+    "s.muslim",
+    "s.nabi",
+    "s.rasul",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أفيكم أويس بن عامر",
+    "أنت أويس بن عامر",
+    "مراد ثم من قرن",
+    "كان بك برص",
+    "منه إلا موضع درهم",
+    "سيأتي عليكم أويس بن عامر",
+    "من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص",
+    "منه إلا موضع درهم، له والدة هو",
+    "لو أقسم على الله",
+    "فإن استطعت يا عمر أن يستغفر لك فافعل",
+    "أكتب لك إلى",
+    "أحبّ إلي، فلما كان من العام المقبل، حج رجل من",
+    "سيأتي عليكم أويس بن عامر",
+    "من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص",
+    "منه إلا موضع درهم، له والدة هو",
+    "لو أقسم على الله",
+    "فإن استطعت يا عمر أن يستغفر لك فافعل",
+    "عهداً بسفر صالح فاستغفر لي"
+   ],
+   "keptMore": [
+    {
+     "ar": "أفيكم أويس بن عامر",
+     "why": "speech"
+    },
+    {
+     "ar": "أنت أويس بن عامر",
+     "why": "speech"
+    },
+    {
+     "ar": "مراد ثم من قرن",
+     "why": "speech"
+    },
+    {
+     "ar": "كان بك برص",
+     "why": "speech"
+    },
+    {
+     "ar": "منه إلا موضع درهم",
+     "why": "speech"
+    },
+    {
+     "ar": "سيأتي عليكم أويس بن عامر",
+     "why": "speech"
+    },
+    {
+     "ar": "من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص",
+     "why": "speech"
+    },
+    {
+     "ar": "لو أقسم على الله",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن استطعت يا عمر أن يستغفر لك فافعل",
+     "why": "speech"
+    },
+    {
+     "ar": "سيأتي عليكم أويس بن عامر",
+     "why": "speech"
+    },
+    {
+     "ar": "من أهل اليمن من قبيلة مراد ثم من قرن وكان به برص",
+     "why": "speech"
+    },
+    {
+     "ar": "لو أقسم على الله",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن استطعت يا عمر أن يستغفر لك فافعل",
+     "why": "speech"
+    },
+    {
+     "ar": "أكتب لك إلى",
+     "why": "speech"
+    },
+    {
+     "ar": "عهداً بسفر صالح فاستغفر لي",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is «الصلاة عليه», sending blessings on the Prophet, rendered ሰለዋት, not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3436:benefits",
+   "hadith": "3436",
+   "field": "benefits",
+   "ar": [
+    "فضل أويس بن عامر وأنه خير التابعين.",
+    "معجزة للنبي -صلى الله عليه وسلم- لما فيه من الإخبار بالأمر قبل وقوعه، وذكر أويسا باسمه، وصفته، وعلامته، واجتماعه بعمر، وإنما يعلم النبي ما أطلعه الله عليه من الغيب فقط.",
+    "ما فعله عمر -رضي الله عنه- تبليغ الشريعة ونشر السنة، والإقرار بالفضل لأهله، والثناء على من لا يُخشى عليه عجب بذلك.",
+    "تواضع عمر -رضي الله عنه- وحرصه على الخير، وهو يومئذ خليفة المسلمين.",
+    "جواز اعتزال الناس إذا خشي المرء على نفسه الفتنة.",
+    "الإنسان بجوهره وليس بمظهره، ولذلك؛ فإن مقياس العباد للناس غير مقياس الحق -تبارك وتعالى-؛ فالناس ينظرون إلى مظاهر الدنيا وزينتها ولذلك يسخرون من المؤمنين، والحق سبحانه ينظر إلى قلوب عباده وأعمالهم.",
+    "الإقرار بالفضل لأهله.",
+    "فضل بر الوالدة وأنه من أفضل القربات.",
+    "طلب الدعاء من الصالحين وإن كان الطالب أفضل، بشرط ألا يدع الطالب الدعاء بنفسه وأن يأمن من حصول فتنة للمطلوب منه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3436",
+   "sentences": [
+    "የኡወይስ ኢብኑ ዓሚር ትሩፋትና እርሱ ከታቢዒዮች ሁሉ በላጭ መሆኑ።",
+    "ለነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ተአምር ነው፤ ጉዳዩ ከመከሰቱ በፊት በመናገራቸው፣ ኡወይስን በስሙ፣ በባሕርዩ፣ በምልክቱና ከዑመር ጋር በመገናኘቱ በመጥቀሳቸው፤ ነቢዩ ከሩቅ ሚስጥር የሚያውቁት አላህ ያሳወቃቸውን ብቻ ነው።",
+    "ዑመር አላህ መልካም ሥራውን ይውደድለትና የሠራው ሸሪዓን ማድረስና ሱናን ማሰራጨት፣ ትሩፋትን ለባለቤቱ ማመን፣ በዚህም ኩራት የማይፈራበትን ሰው ማወደስ ነው።",
+    "የዑመር አላህ መልካም ሥራውን ይውደድለትና ትሕትናና ለመልካም ነገር ያለው ጉጉት፤ እርሱ በዚያን ጊዜ የሙስሊም ሕዝብ ኸሊፋ ሆኖ ሳለ።",
+    "አንድ ሰው በራሱ ላይ ፈተና ከፈራ ከሰዎች መራቅ የተፈቀደ መሆኑ።",
+    "ሰው በውስጣዊ ማንነቱ እንጂ በውጫዊ ገጽታው አይደለም፤ ስለዚህም፤",
+    "ባሮች ለሰዎች ያላቸው መለኪያ የእውነተኛው ጌታ ተባረከ ወተዓላ መለኪያ አይደለም፤",
+    "ሰዎች የዱንያን ገጽታዎችና ጌጧን ይመለከታሉ፤ ስለዚህም በአማኝ ሰዎች ላይ ያሾፋሉ፤ እውነተኛው ጌታ ጥራት የተገባው ግን የባሮቹን ልቦችና ሥራዎቻቸውን ይመለከታል።",
+    "ትሩፋትን ለባለቤቱ ማመን።",
+    "እናትን በበጎ የመዋል ትሩፋትና እርሱ ከበላጭ የቅርበት ሥራዎች መሆኑ።",
+    "የሚጠይቀው ሰው የበለጠ ቢሆንም ከመልካም ሰዎች ዱዓ መጠየቅ፤ ጠያቂው ራሱ ዱዓ ማድረግን እንዳይተው፣ በተጠየቀውም ሰው ላይ ፈተና ከመከሰት እንዲጠበቅ በሚል መስፈርት።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10
+   ],
+   "text": [
+    "የኡወይስ ኢብኑ ዓሚር ትሩፋትና እርሱ ከታቢዒዮች ሁሉ በላጭ መሆኑ።",
+    "ለነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ተአምር ነው፤ ጉዳዩ ከመከሰቱ በፊት በመናገራቸው፣ ኡወይስን በስሙ፣ በባሕርዩ፣ በምልክቱና ከዑመር ጋር በመገናኘቱ በመጥቀሳቸው፤ ነቢዩ ከሩቅ ሚስጥር የሚያውቁት አላህ ያሳወቃቸውን ብቻ ነው።",
+    "ዑመር አላህ መልካም ሥራውን ይውደድለትና የሠራው ሸሪዓን ማድረስና ሱናን ማሰራጨት፣ ትሩፋትን ለባለቤቱ ማመን፣ በዚህም ኩራት የማይፈራበትን ሰው ማወደስ ነው።",
+    "የዑመር አላህ መልካም ሥራውን ይውደድለትና ትሕትናና ለመልካም ነገር ያለው ጉጉት፤ እርሱ በዚያን ጊዜ የሙስሊም ሕዝብ ኸሊፋ ሆኖ ሳለ።",
+    "አንድ ሰው በራሱ ላይ ፈተና ከፈራ ከሰዎች መራቅ የተፈቀደ መሆኑ።",
+    "ሰው በውስጣዊ ማንነቱ እንጂ በውጫዊ ገጽታው አይደለም፤ ስለዚህም፤ ባሮች ለሰዎች ያላቸው መለኪያ የእውነተኛው ጌታ ተባረከ ወተዓላ መለኪያ አይደለም፤ ሰዎች የዱንያን ገጽታዎችና ጌጧን ይመለከታሉ፤ ስለዚህም በአማኝ ሰዎች ላይ ያሾፋሉ፤ እውነተኛው ጌታ ጥራት የተገባው ግን የባሮቹን ልቦችና ሥራዎቻቸውን ይመለከታል።",
+    "ትሩፋትን ለባለቤቱ ማመን።",
+    "እናትን በበጎ የመዋል ትሩፋትና እርሱ ከበላጭ የቅርበት ሥራዎች መሆኑ።",
+    "የሚጠይቀው ሰው የበለጠ ቢሆንም ከመልካም ሰዎች ዱዓ መጠየቅ፤ ጠያቂው ራሱ ዱዓ ማድረግን እንዳይተው፣ በተጠየቀውም ሰው ላይ ፈተና ከመከሰት እንዲጠበቅ በሚል መስፈርት።"
+   ],
+   "backSentences": [
+    "The merit of Uways ibn Amir, and that he is the best of the Tabi'un.",
+    "A miracle of the Prophet, peace and blessings of Allah be upon him, for what is in it of telling the matter before it happened, and mentioning Uways by his name, his description, his sign and his meeting with Umar; and the Prophet knows only what Allah has shown him of the unseen.",
+    "What Umar, may Allah be pleased with him, did is conveying the law and spreading the Sunnah, acknowledging merit to its people, and praising one for whom vanity is not feared because of that.",
+    "The humility of Umar, may Allah be pleased with him, and his eagerness for good, while he was at that time the caliph of the Muslims.",
+    "The permissibility of withdrawing from people if a person fears trial for himself.",
+    "A person is worth his essence and not his appearance, and so;",
+    "the measure of the servants for people is not the measure of Allah, the Truth, Blessed and Exalted is He;",
+    "people look at the appearances of this world and its adornment and so mock the believers, while the Truth, Glorified is He, looks at the hearts of His servants and their deeds.",
+    "Acknowledging merit to its people.",
+    "The merit of dutifulness to the mother, and that it is among the best acts that bring one near.",
+    "Asking the righteous for supplication even if the one asking is better, on condition that the one asking does not leave supplicating himself and that he is safe from trial befalling the one asked."
+   ],
+   "backTranslation": "The merit of Uways ibn Amir, and that he is the best of the Tabi'un. A miracle of the Prophet, peace and blessings of Allah be upon him, for what is in it of telling the matter before it happened, and mentioning Uways by his name, his description, his sign and his meeting with Umar; and the Prophet knows only what Allah has shown him of the unseen. What Umar, may Allah be pleased with him, did is conveying the law and spreading the Sunnah, acknowledging merit to its people, and praising one for whom vanity is not feared because of that. The humility of Umar, may Allah be pleased with him, and his eagerness for good, while he was at that time the caliph of the Muslims. The permissibility of withdrawing from people if a person fears trial for himself. A person is worth his essence and not his appearance, and so; the measure of the servants for people is not the measure of Allah, the Truth, Blessed and Exalted is He; people look at the appearances of this world and its adornment and so mock the believers, while the Truth, Glorified is He, looks at the hearts of His servants and their deeds. Acknowledging merit to its people. The merit of dutifulness to the mother, and that it is among the best acts that bring one near. Asking the righteous for supplication even if the one asking is better, on condition that the one asking does not leave supplicating himself and that he is safe from trial befalling the one asked.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.dunya",
+    "s.mumin",
+    "s.muslim",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.subhanahu",
+    "s.sunnah",
+    "s.tabaraka"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "3439:sharh",
    "hadith": "3439",
    "field": "sharh",
