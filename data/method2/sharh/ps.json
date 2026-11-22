@@ -10128,6 +10128,281 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3570:sharh",
+   "hadith": "3570",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم يريد الجهاد معه وهو لابس للحديد وقد غطاه ولم يكن قد أسلم، فقال: يا رسول الله أُجَاهد ثم أسلم أم أسْلم ثم أجَاهد؟ فقال له :\" أسلم ثم جاهد \"، فأسلم الرَجُل ثم جاهد، فقاتل حتى قُتل، فقال رسول الله صلى الله عليه وسلم : \"عَمِل قليلاً وأُجر كثيرًا\"؛ أي: بالنسبة إلى زمان إسلامه، فالمدة بين إسلامه إلى مقتله مدة يسيرة، ومع ذلك أجر كثيراً؛ لأن الجهاد في سبيل الله تعالى لإعلاء كلمته من أفضل الأعمال وأعظمها أجرًا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3570",
+   "sentences": [
+    "یو سړی نبي صلی الله علیه وسلم ته راغی چې د هغه سره جهاد وکړي، او اوسپنه یې اغوستې وه چې هغه یې پټ کړی و، او لا مسلمان شوی نه و، نو ویې ویل: ای د الله رسوله، جهاد وکړم بیا مسلمان شم که مسلمان شم بیا جهاد وکړم؟",
+    "هغه ورته وویل: مسلمان شه بیا جهاد وکړه، نو سړی مسلمان شو بیا یې جهاد وکړ، او وجنګېد تر دې چې ووژل شو، نو رسول الله صلی الله علیه وسلم وویل: «عَمِل قليلاً وأُجر كثيرًا»؛",
+    "یعنې د هغه د اسلام د وخت په پرتله، ځکه د هغه د مسلمانېدو او وژل کېدو ترمنځ موده لږه وه، او سره له دې یې ډېر ثواب ترلاسه کړ؛",
+    "ځکه د الله تعالی په لار کې د هغه د کلمې د لوړولو لپاره جهاد له غوره او په ثواب کې له سترو عملونو څخه دی."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "یو سړی نبي صلی الله علیه وسلم ته راغی چې د هغه سره جهاد وکړي، او اوسپنه یې اغوستې وه چې هغه یې پټ کړی و، او لا مسلمان شوی نه و، نو ویې ویل: ای د الله رسوله، جهاد وکړم بیا مسلمان شم که مسلمان شم بیا جهاد وکړم؟ هغه ورته وویل: مسلمان شه بیا جهاد وکړه، نو سړی مسلمان شو بیا یې جهاد وکړ، او وجنګېد تر دې چې ووژل شو، نو رسول الله صلی الله علیه وسلم وویل: «عَمِل قليلاً وأُجر كثيرًا»؛ یعنې د هغه د اسلام د وخت په پرتله، ځکه د هغه د مسلمانېدو او وژل کېدو ترمنځ موده لږه وه، او سره له دې یې ډېر ثواب ترلاسه کړ؛ ځکه د الله تعالی په لار کې د هغه د کلمې د لوړولو لپاره جهاد له غوره او په ثواب کې له سترو عملونو څخه دی.",
+   "backSentences": [
+    "A man came to the Prophet, peace and blessings of Allah be upon him, wanting to fight in jihad with him, wearing iron that covered him, and he had not yet become Muslim; he said: O Messenger of Allah, shall I fight in jihad and then become Muslim, or become Muslim and then fight in jihad?",
+    "He said to him: Become Muslim, then fight in jihad; so the man became Muslim, then fought in jihad, and fought until he was killed; and the Messenger of Allah, peace and blessings of Allah be upon him, said: «عَمِل قليلاً وأُجر كثيرًا»;",
+    "that is: in relation to the time of his Islam, for the period between his becoming Muslim and his being killed was short, and yet he was rewarded much;",
+    "because jihad in the path of Allah the Exalted, to raise His word high, is among the best of deeds and the greatest of them in reward."
+   ],
+   "backTranslation": "A man came to the Prophet, peace and blessings of Allah be upon him, wanting to fight in jihad with him, wearing iron that covered him, and he had not yet become Muslim; he said: O Messenger of Allah, shall I fight in jihad and then become Muslim, or become Muslim and then fight in jihad? He said to him: Become Muslim, then fight in jihad; so the man became Muslim, then fought in jihad, and fought until he was killed; and the Messenger of Allah, peace and blessings of Allah be upon him, said: «عَمِل قليلاً وأُجر كثيرًا»; that is: in relation to the time of his Islam, for the period between his becoming Muslim and his being killed was short, and yet he was rewarded much; because jihad in the path of Allah the Exalted, to raise His word high, is among the best of deeds and the greatest of them in reward.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "عَمِل قليلاً وأُجر كثيرًا"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3570:benefits",
+   "hadith": "3570",
+   "field": "benefits",
+   "ar": [
+    "أن الأعمال الصالحة لا يُعْتَدُّ بها إلا بعد الإسلام، وأن الإسلام يَهدم ما كان قبله.",
+    "فضل الشهادة في سبيل الله وكبير أجرها عند الله.",
+    "فيه جواز لبس الحديد وما يمنع من سهولة وصول الأعداء إليه، وأنه غير مناف لحب الشهادة.",
+    "من عَمِل عملاً ظاهره الصلاح قَبْل إسلامه ومات لم يُكتب له الأجر.",
+    "الإسلام مُقدم على نُصرة المسلمين.",
+    "عدم جواز الاستعانة بالمشركين في القتال.",
+    "الله سبحانه ينظر إلى قلوب عباده وصدقهم معه لا إلى صورهم.",
+    "العمل القليل قد يُغني عن عمل كثير."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3570",
+   "sentences": [
+    "نېک عملونه یوازې له اسلام وروسته حسابېږي، او اسلام هغه څه ړنګوي چې له هغه مخکې وو.",
+    "د الله په لار کې د شهادت فضیلت او د الله په وړاندې د هغه د ثواب لویوالی.",
+    "په دې کې د اوسپنې او هغه څه د اغوستلو جواز دی چې دښمنانو ته یې په اسانۍ رسېدو مخه نیسي، او دا چې دا د شهادت له مینې سره په ټکر کې نه دی.",
+    "چا چې د خپل اسلام نه مخکې داسې عمل وکړ چې ظاهر یې نېک و او مړ شو، ثواب ورته نه لیکل کېږي.",
+    "اسلام د مسلمانانو له مرستې مخکې دی.",
+    "په جګړه کې له مشرکانو مرسته غوښتل روا نه دي.",
+    "الله سبحانه د خپلو بندګانو زړونو او له هغه سره د هغوی رښتینولۍ ته ګوري، نه د هغوی بڼو ته.",
+    "لږ عمل کله کله د ډېر عمل ځای نیسي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "نېک عملونه یوازې له اسلام وروسته حسابېږي، او اسلام هغه څه ړنګوي چې له هغه مخکې وو.",
+    "د الله په لار کې د شهادت فضیلت او د الله په وړاندې د هغه د ثواب لویوالی.",
+    "په دې کې د اوسپنې او هغه څه د اغوستلو جواز دی چې دښمنانو ته یې په اسانۍ رسېدو مخه نیسي، او دا چې دا د شهادت له مینې سره په ټکر کې نه دی.",
+    "چا چې د خپل اسلام نه مخکې داسې عمل وکړ چې ظاهر یې نېک و او مړ شو، ثواب ورته نه لیکل کېږي.",
+    "اسلام د مسلمانانو له مرستې مخکې دی.",
+    "په جګړه کې له مشرکانو مرسته غوښتل روا نه دي.",
+    "الله سبحانه د خپلو بندګانو زړونو او له هغه سره د هغوی رښتینولۍ ته ګوري، نه د هغوی بڼو ته.",
+    "لږ عمل کله کله د ډېر عمل ځای نیسي."
+   ],
+   "backSentences": [
+    "Righteous deeds are counted only after Islam, and Islam wipes out what came before it.",
+    "The merit of martyrdom in the path of Allah and the greatness of its reward with Allah.",
+    "In it is the permissibility of wearing iron and what prevents enemies from reaching one easily, and that it does not contradict loving martyrdom.",
+    "Whoever did a deed outwardly righteous before his Islam and died, the reward is not written for him.",
+    "Islam comes before supporting the Muslims.",
+    "It is not permitted to seek the help of the polytheists in fighting.",
+    "Allah, glorified is He, looks at the hearts of His servants and their sincerity with Him, not at their forms.",
+    "A little deed may suffice in place of much deed."
+   ],
+   "backTranslation": "Righteous deeds are counted only after Islam, and Islam wipes out what came before it. The merit of martyrdom in the path of Allah and the greatness of its reward with Allah. In it is the permissibility of wearing iron and what prevents enemies from reaching one easily, and that it does not contradict loving martyrdom. Whoever did a deed outwardly righteous before his Islam and died, the reward is not written for him. Islam comes before supporting the Muslims. It is not permitted to seek the help of the polytheists in fighting. Allah, glorified is He, looks at the hearts of His servants and their sincerity with Him, not at their forms. A little deed may suffice in place of much deed.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.islam",
+    "s.muslim",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3576:benefits",
+   "hadith": "3576",
+   "field": "benefits",
+   "ar": [
+    "كل من خرج في سبيل الله فقتل فهو شهيد.",
+    "معرفة ما أعد الله للمتقين تهوِّن مصائب الدنيا عند المؤمنين.",
+    "جواز البكاء عند المصيبة.",
+    "أن الجَنَّة فيها جِنَان ومنازل، وأن الشهداء في أعلاها.",
+    "فضيلة حارثة بن النعمان -رضي الله عنه- وأنه أصاب الفردوس الأعلى.",
+    "الجنة درجات أعلاها الفردوس.",
+    "من صفات الداعية التبشير والتلطف بمن أصيب بمصيبة.",
+    "جواز البكاء على الميت وإن كان قتيل المعركة يظن له الشهادة.",
+    "إذا رأى المسلم أمراً لا يخالف الشريعة عند أهل الميت لم ينكره ويسكت عنه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3576",
+   "sentences": [
+    "هر هغه څوک چې د الله په لار کې ووځي او ووژل شي، هغه شهید دی.",
+    "د هغه څه پېژندل چې الله د پرهېزګارانو لپاره چمتو کړي، د مؤمنانو په نزد د دنیا مصیبتونه اسانه کوي.",
+    "د مصیبت پر مهال د ژړا جواز.",
+    "په جنت کې باغونه او منزلونه دي، او شهیدان د هغو په تر ټولو لوړ کې دي.",
+    "د حارثه بن نعمان رضی الله عنه فضیلت، او دا چې هغه «أصاب الفردوس الأعلى».",
+    "جنت درجې دي، تر ټولو لوړه یې فردوس دی.",
+    "د داعي له صفاتو څخه زېری ورکول او له هغه چا سره نرمي ده چې مصیبت ورته رسېدلی وي.",
+    "پر مړي د ژړا جواز، که څه هم هغه د جګړې وژل شوی وي چې د هغه لپاره د شهادت ګومان کېږي.",
+    "که مسلمان د مړي د کورنۍ په نزد داسې کار وویني چې له شریعت سره مخالف نه وي، هغه نه ردوي او پرې چوپ پاتې کېږي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "هر هغه څوک چې د الله په لار کې ووځي او ووژل شي، هغه شهید دی.",
+    "د هغه څه پېژندل چې الله د پرهېزګارانو لپاره چمتو کړي، د مؤمنانو په نزد د دنیا مصیبتونه اسانه کوي.",
+    "د مصیبت پر مهال د ژړا جواز.",
+    "په جنت کې باغونه او منزلونه دي، او شهیدان د هغو په تر ټولو لوړ کې دي.",
+    "د حارثه بن نعمان رضی الله عنه فضیلت، او دا چې هغه «أصاب الفردوس الأعلى».",
+    "جنت درجې دي، تر ټولو لوړه یې فردوس دی.",
+    "د داعي له صفاتو څخه زېری ورکول او له هغه چا سره نرمي ده چې مصیبت ورته رسېدلی وي.",
+    "پر مړي د ژړا جواز، که څه هم هغه د جګړې وژل شوی وي چې د هغه لپاره د شهادت ګومان کېږي.",
+    "که مسلمان د مړي د کورنۍ په نزد داسې کار وویني چې له شریعت سره مخالف نه وي، هغه نه ردوي او پرې چوپ پاتې کېږي."
+   ],
+   "backSentences": [
+    "Everyone who goes out in the path of Allah and is killed is a martyr.",
+    "Knowing what Allah has prepared for the pious makes the calamities of this world light for the believers.",
+    "The permissibility of weeping at a calamity.",
+    "Paradise has gardens and ranks in it, and the martyrs are in the highest of them.",
+    "The merit of Harithah ibn al-Nu'man, may Allah be pleased with him, and that he «أصاب الفردوس الأعلى».",
+    "Paradise is levels, the highest of them al-Firdaws.",
+    "Among the qualities of the caller to Allah are giving glad tidings and gentleness with one struck by a calamity.",
+    "The permissibility of weeping over the dead, even if he is one killed in battle who is thought to have martyrdom.",
+    "If the Muslim sees a matter at the family of the deceased that does not contradict the Sharia, he does not object to it and keeps silent about it."
+   ],
+   "backTranslation": "Everyone who goes out in the path of Allah and is killed is a martyr. Knowing what Allah has prepared for the pious makes the calamities of this world light for the believers. The permissibility of weeping at a calamity. Paradise has gardens and ranks in it, and the martyrs are in the highest of them. The merit of Harithah ibn al-Nu'man, may Allah be pleased with him, and that he «أصاب الفردوس الأعلى». Paradise is levels, the highest of them al-Firdaws. Among the qualities of the caller to Allah are giving glad tidings and gentleness with one struck by a calamity. The permissibility of weeping over the dead, even if he is one killed in battle who is thought to have martyrdom. If the Muslim sees a matter at the family of the deceased that does not contradict the Sharia, he does not object to it and keeps silent about it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.jannah",
+    "s.mumin",
+    "s.muslim",
+    "s.ra"
+   ],
+   "keptArabic": [
+    "أصاب الفردوس الأعلى"
+   ],
+   "keptMore": [
+    {
+     "ar": "أصاب الفردوس الأعلى",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3592:sharh",
+   "hadith": "3592",
+   "field": "sharh",
+   "ar": "معنى الحديث: أن المتمسك بالعبادة في زمن كثرة الفتن واختلاط الأمور والاقتتال فضله كفضل من هاجر إلى النبي صلى الله عليه وسلم قبل فتح مكة؛ لأنه وافقه من حيث أن المهاجر فَرَّ بدينه ممن يَصُدُّه عنه للاعتصام بالنبي صلى الله عليه وسلم وكذا المنقطع في عبادة الله تعالى فَرَّ من الناس بِدِينه إلى الاعتصام بعبادة ربِّه، فهو في الحقيقة قد هاجر إلى ربِّه، وفرَّ من جميع خلقه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3592",
+   "sentences": [
+    "د حدیث معنا: څوک چې د فتنو د زیاتوالي، د چارو د ګډوډۍ او د جګړو په زمانه کې په عبادت ټینګ شي، د هغه فضیلت د هغه چا د فضیلت په څېر دی چې د مکې له فتحې مخکې یې نبي صلی الله علیه وسلم ته هجرت کړی وي؛",
+    "ځکه چې له هغه سره په دې کې سمون لري چې مهاجر د خپل دین سره له هغه چا وتښتېد چې له دین څخه یې منع کوي، تر څو په نبي صلی الله علیه وسلم پناه یوسي، او همدارنګه هغه څوک چې د الله تعالی په عبادت کې ګوښه شوی، د خپل دین سره له خلکو تښتي تر څو د خپل رب په عبادت پناه یوسي، نو هغه په حقیقت کې خپل رب ته هجرت کړی، او له ټول مخلوق یې تښتېدلی دی."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "د حدیث معنا: څوک چې د فتنو د زیاتوالي، د چارو د ګډوډۍ او د جګړو په زمانه کې په عبادت ټینګ شي، د هغه فضیلت د هغه چا د فضیلت په څېر دی چې د مکې له فتحې مخکې یې نبي صلی الله علیه وسلم ته هجرت کړی وي؛ ځکه چې له هغه سره په دې کې سمون لري چې مهاجر د خپل دین سره له هغه چا وتښتېد چې له دین څخه یې منع کوي، تر څو په نبي صلی الله علیه وسلم پناه یوسي، او همدارنګه هغه څوک چې د الله تعالی په عبادت کې ګوښه شوی، د خپل دین سره له خلکو تښتي تر څو د خپل رب په عبادت پناه یوسي، نو هغه په حقیقت کې خپل رب ته هجرت کړی، او له ټول مخلوق یې تښتېدلی دی.",
+   "backSentences": [
+    "The meaning of the hadith: the one who holds fast to worship in a time of many trials, confusion of matters and fighting, his merit is like the merit of one who emigrated to the Prophet, peace and blessings of Allah be upon him, before the conquest of Makkah;",
+    "because he resembles him in that the emigrant fled with his religion from those who would turn him from it, to hold fast to the Prophet, peace and blessings of Allah be upon him; and likewise the one devoted to the worship of Allah the Exalted flees from people with his religion to hold fast to the worship of his Lord, so in reality he has emigrated to his Lord and fled from all His creation."
+   ],
+   "backTranslation": "The meaning of the hadith: the one who holds fast to worship in a time of many trials, confusion of matters and fighting, his merit is like the merit of one who emigrated to the Prophet, peace and blessings of Allah be upon him, before the conquest of Makkah; because he resembles him in that the emigrant fled with his religion from those who would turn him from it, to hold fast to the Prophet, peace and blessings of Allah be upon him; and likewise the one devoted to the worship of Allah the Exalted flees from people with his religion to hold fast to the worship of his Lord, so in reality he has emigrated to his Lord and fled from all His creation.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3592:benefits",
+   "hadith": "3592",
+   "field": "benefits",
+   "ar": [
+    "الحث على العبادة والإقبال على الله تعالى أيام الفتن.",
+    "فضل العبادة زمن الفتن.",
+    "ينبغي للمسلم اعتزال مواطن الفتن والغفلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3592",
+   "sentences": [
+    "د فتنو په ورځو کې په عبادت او الله تعالی ته په مخ اړولو هڅول.",
+    "د فتنو په زمانه کې د عبادت فضیلت.",
+    "مسلمان ته ښايي چې د فتنو او غفلت له ځایونو ګوښه شي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "د فتنو په ورځو کې په عبادت او الله تعالی ته په مخ اړولو هڅول.",
+    "د فتنو په زمانه کې د عبادت فضیلت.",
+    "مسلمان ته ښايي چې د فتنو او غفلت له ځایونو ګوښه شي."
+   ],
+   "backSentences": [
+    "Urging worship and turning to Allah the Exalted in days of trials.",
+    "The merit of worship in a time of trials.",
+    "The Muslim should withdraw from places of trials and heedlessness."
+   ],
+   "backTranslation": "Urging worship and turning to Allah the Exalted in days of trials. The merit of worship in a time of trials. The Muslim should withdraw from places of trials and heedlessness.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.muslim",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -10650,6 +10925,10 @@
   {
    "id": "3564:sharh",
    "reason": "Sentence 7 quotes, in quotation marks after «ولهذا قيده في حديث البخاري», «الرُّؤْيَا الحَسَنَةُ، مِنَ الرَّجُلِ الصالح», a hadith of al-Bukhari that stands in no HadeethEnc Arabic text in our data (the checker names no near id): a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: the row is left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3576:sharh",
+   "reason": "Sentence 3 quotes a narration of Ahmad and al-Nasa'i, «أن حارثة خَرَج نَظَّارا …», and sentences 7-8 one of al-Bukhari, «أجنة واحدة هي؟ إنها جِنَان كثيرة …», in quotation marks; neither stands in a HadeethEnc Arabic text in our data (the checker asks to declare them or leave the row): hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: the row is left out, as ha left it out in hadith-opus3. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
