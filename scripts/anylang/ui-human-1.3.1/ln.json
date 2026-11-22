@@ -3508,5 +3508,25 @@
   "c087b8e5": "Biteni ya wudu",
   "18a88df1": "Kosilisa",
   "2c924e30": "Likebisi"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "Ndimbola ya maloba oyo na lokota na yo ezali kosalema",
+  "unclear": "Oyébi te?",
+  "unclearLabel": "Oyébi te? Tuna ntina ya maloba oyo",
+  "mail": "Tindela biso mail",
+  "mailLabel": "Tindela biso mail, application ya mail ekofungola",
+  "mailBody": "Nabondeli yo, koma awa motuna na yo mpo na ntina ya maloba oyo.",
+  "copied": "Adrese ya mail ekopiema",
+  "draftTafsir": "Tafsiri ya verset {ref} elingi koloba nini?",
+  "draftHadithSharh": "Ndimbola ya hadith nomero {ref} elingi koloba nini?",
+  "draftHadithBenefits": "Matomba ya hadith nomero {ref} ezali nini?",
+  "draftNamesSharh": "Kombo ya Allah {ref} elingi koloba nini?",
+  "instant": "Bobongoli ya noki",
+  "instantLabel": "Bobongoli ya noki, esaleli na yo ezali kobongola maloba oyo",
+  "instantBusy": "Ezali kobongolama…",
+  "instantNote": "Bobongoli na masini ya noki, etalamaki te",
+  "instantHide": "Kobomba",
+  "instantHideLabel": "Kobomba: bobongoli ya noki",
+  "instantFailed": "Bobongoli ekoki kosalema te sikoyo; maloba ya Arabe ekotika lokola ezali"
  }
 }

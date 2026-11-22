@@ -3107,5 +3107,25 @@
   "title": "Hadith Qudsi des Tages",
   "of": "{n} von {m}",
   "count": "Hadith {n} von {m}"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "Die Übersetzung dieses Textes in Ihre Sprache ist in Arbeit",
+  "unclear": "Nicht verstanden?",
+  "unclearLabel": "Nicht verstanden? Fragen Sie nach der Bedeutung dieses Textes",
+  "mail": "Schreiben Sie uns",
+  "mailLabel": "Schreiben Sie uns, öffnet die Mail-App",
+  "mailBody": "Bitte schreiben Sie hier Ihre Frage zur Bedeutung dieses Textes.",
+  "copied": "E-Mail-Adresse kopiert",
+  "draftTafsir": "Was bedeutet der Tafsir des Verses {ref}?",
+  "draftHadithSharh": "Was bedeutet die Erklärung des Hadiths Nummer {ref}?",
+  "draftHadithBenefits": "Was sind die Lehren des Hadiths Nummer {ref}?",
+  "draftNamesSharh": "Was bedeutet der Name Allahs {ref}?",
+  "instant": "Sofortübersetzung",
+  "instantLabel": "Sofortübersetzung, Ihr Gerät übersetzt diesen Text",
+  "instantBusy": "Wird übersetzt…",
+  "instantNote": "Sofortige maschinelle Übersetzung, nicht geprüft",
+  "instantHide": "Ausblenden",
+  "instantHideLabel": "Ausblenden der Sofortübersetzung",
+  "instantFailed": "Die Übersetzung konnte jetzt nicht erstellt werden; der arabische Text bleibt, wie er ist"
  }
 }

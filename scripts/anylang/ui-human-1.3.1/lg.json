@@ -3508,5 +3508,25 @@
   "c087b8e5": "Ebitundu bya wudu",
   "18a88df1": "Okumaliriza",
   "2c924e30": "Weetegereze"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "Okuvvuunulwa kw'ekitundu kino mu lulimi lwo kukyagenda mu maaso",
+  "unclear": "Tategeeredde?",
+  "unclearLabel": "Tategeeredde? Buuza ku makulu g'ekitundu kino",
+  "mail": "Tuwandiikire",
+  "mailLabel": "Tuwandiikire, app ya email egenda kuggulwa",
+  "mailBody": "Osaba owandiike wano ekibuuzo kyo ku makulu g'ekitundu kino.",
+  "copied": "Endagiriro ya email ekoperiddwa",
+  "draftTafsir": "Tafsiir y'olunyiriri {ref} kitegeeza ki?",
+  "draftHadithSharh": "Ennyiritira ya hadith namba {ref} kitegeeza ki?",
+  "draftHadithBenefits": "Biki ebirungi ebiri mu hadith namba {ref}?",
+  "draftNamesSharh": "Erinnya lya Allah {ref} litegeeza ki?",
+  "instant": "Okuvvuunula mangu",
+  "instantLabel": "Okuvvuunula mangu, ekyuma kyo kivvuunula ekitundu kino",
+  "instantBusy": "Kuvvuunulwa…",
+  "instantNote": "Okuvvuunula kwa kompyuta mangu, tekunnakeberebwa",
+  "instantHide": "Kweka",
+  "instantHideLabel": "Kweka: okuvvuunula mangu",
+  "instantFailed": "Tekisoboka kuvvuunula kati; ekiwandiiko ky'Oluwarabu kisigala nga bwe kiri"
  }
 }

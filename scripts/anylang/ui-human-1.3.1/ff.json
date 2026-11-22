@@ -3,7 +3,7 @@
   "lang": "ff",
   "name": "Fula (Pulaar/Fulfulde)",
   "source": "AI translation (Claude Opus 5.5) 1.3.1, add238 §2 / add239 §3; no ready human UI found (translation-search-ff-ui.md)",
-  "version": "fa574c3e3738",
+  "version": "b94d3bb10588",
   "status": "opus-reviewed + Sonnet 5.5 crossCheck (add239 §3, 22 Nov 2026): 937 ruling/belief lines and 297 sampled lines read, 0 definite errors, 0 fixes; Sonnet reading of Fula is non-native; native check advised",
   "glossary": "quranenc fulani_rwwad + HadeethEnc ff",
   "mark": "machine",
@@ -3518,5 +3518,25 @@
   "c087b8e5": "Terɗe wuɗu",
   "18a88df1": "Gasnude",
   "2c924e30": "Tinndinol"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "The translation of this text into your language is in progress",
+  "unclear": "Not clear?",
+  "unclearLabel": "Not clear? Ask about the meaning of this text",
+  "mail": "Write to us",
+  "mailLabel": "Write to us, opens your mail app",
+  "mailBody": "Please write your question about the meaning of this text here.",
+  "copied": "Email address copied",
+  "draftTafsir": "What does the tafsir of ayah {ref} mean?",
+  "draftHadithSharh": "What does the explanation of hadith number {ref} mean?",
+  "draftHadithBenefits": "What are the benefits of hadith number {ref}?",
+  "draftNamesSharh": "What does the name of Allah {ref} mean?",
+  "instant": "Instant translation",
+  "instantLabel": "Instant translation, your device translates this text",
+  "instantBusy": "Translating…",
+  "instantNote": "Instant machine translation, not reviewed",
+  "instantHide": "Hide",
+  "instantHideLabel": "Hide the instant translation",
+  "instantFailed": "The translation could not be made now; the Arabic text stays as it is"
  }
 }

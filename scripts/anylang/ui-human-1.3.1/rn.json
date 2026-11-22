@@ -3508,5 +3508,25 @@
   "c087b8e5": "Ibice vya wudu",
   "18a88df1": "Kurangiza",
   "2c924e30": "Icitonderwa"
+ },
+ "web/src/v2/pending/strings.ts#PENDING_TR": {
+  "note": "Ubuhinduzi bw'iyi nyandiko mu rurimi rwawe buri gukorwa",
+  "unclear": "Ntiwasobanukiwe?",
+  "unclearLabel": "Ntiwasobanukiwe? Baza ku busobanuro bw'iyi nyandiko",
+  "mail": "Twandikire",
+  "mailLabel": "Twandikire, porogaramu y'imeri izofungurwa",
+  "mailBody": "Ndakwinginga wandikeko hano ikibazo cawe ku busobanuro bw'iyi nyandiko.",
+  "copied": "Aderesi y'imeri yakoperwa",
+  "draftTafsir": "Tafsiri y'umurongo {ref} bisobanura iki?",
+  "draftHadithSharh": "Igisobanuro c'hadisi nimero {ref} bisobanura iki?",
+  "draftHadithBenefits": "Inyigisho z'hadisi nimero {ref} ni izihe?",
+  "draftNamesSharh": "Izina rya Allah {ref} risobanura iki?",
+  "instant": "Ubuhinduzi bwihuse",
+  "instantLabel": "Ubuhinduzi bwihuse, igikoresho cawe kirahindura iyi nyandiko",
+  "instantBusy": "Biriko birahindurwa…",
+  "instantNote": "Ubuhinduzi bwa mashini bwihuse, ntibwasuzumwe",
+  "instantHide": "Hisha",
+  "instantHideLabel": "Hisha: ubuhinduzi bwihuse",
+  "instantFailed": "Ntivyashobotse guhindura ubu; inyandiko y'Icarabu iguma uko iri"
  }
 }

@@ -2,7 +2,7 @@
 "_meta": {
 "lang": "ko",
 "language": "Korean",
-"version": "fa574c3e3738",
+"version": "b94d3bb10588",
 "status": "machine translation by Claude Sonnet 5.5 (release 1.3.1, add-on 0072-add231 §2); no ready human UI translation found (relay/w1/0072-review-queue/translation-search-ko-ui.md); glossary: QuranEnc korean_hamid and korean_rwwad (Allah = 하나님 as both write it); crossCheck and Opus review pending",
 "no_sacred_text": "Interface strings only."
 },
@@ -3505,5 +3505,25 @@
 "c087b8e5": "우두의 부위",
 "18a88df1": "마무리",
 "2c924e30": "참고"
+},
+"web/src/v2/pending/strings.ts#PENDING_TR": {
+"note": "이 글의 번역이 귀하의 언어로 진행 중입니다",
+"unclear": "이해가 안 되시나요?",
+"unclearLabel": "이해가 안 되시나요? 이 글의 뜻을 질문하기",
+"mail": "메일로 문의하기",
+"mailLabel": "메일로 문의하기, 메일 앱이 열립니다",
+"mailBody": "이 글의 뜻에 대한 질문을 아래에 적어 주십시오.",
+"copied": "이메일 주소를 복사했습니다",
+"draftTafsir": "{ref} 절의 타프시르는 무슨 뜻입니까?",
+"draftHadithSharh": "{ref}번 하디스의 해설은 무슨 뜻입니까?",
+"draftHadithBenefits": "{ref}번 하디스의 교훈은 무엇입니까?",
+"draftNamesSharh": "하나님의 이름 {ref}의 뜻은 무엇입니까?",
+"instant": "즉시 번역",
+"instantLabel": "즉시 번역, 기기가 이 글을 번역합니다",
+"instantBusy": "번역 중…",
+"instantNote": "즉시 기계 번역, 검토되지 않음",
+"instantHide": "숨기기",
+"instantHideLabel": "숨기기: 즉시 번역",
+"instantFailed": "지금은 번역할 수 없습니다. 아랍어 본문은 그대로 있습니다"
 }
 }
