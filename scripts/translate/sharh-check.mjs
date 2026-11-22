@@ -414,7 +414,7 @@ export async function analyse(ar, hadithId, ownText = null) {
  *  skipped on either side of a near run (never at its ends). */
 const PERSON = new Set(['النبي', 'رسول', 'الرسول', 'لرسول', 'برسول', 'ورسول', 'صلي', 'عليه', 'وسلم', 'رضي', 'عنه', 'عنها', 'عنهما', 'عنهم', 'ابن', 'ابو', 'ابي', 'ام', 'بن', 'بنت', 'السلام', 'عز', 'وجل', 'تعالي'])
 /** Short words that do not make a run on their own. */
-const LIGHT = new Set(['في', 'من', 'علي', 'الي', 'عن', 'ما', 'لا', 'ان', 'او', 'ثم', 'قد', 'لم', 'لن', 'هو', 'هي', 'وهو', 'وهي', 'به', 'له', 'لها', 'فيه', 'فيها', 'الا', 'اذا', 'كان', 'كانت', 'يكن', 'و', 'ف', 'ب', 'ل', 'ك', 'هذا', 'هذه', 'ذلك', 'التي', 'الذي', 'قال', 'قالت'])
+const LIGHT = new Set(['في', 'من', 'علي', 'الي', 'عن', 'ما', 'لا', 'ان', 'او', 'ثم', 'قد', 'لم', 'لن', 'هو', 'هي', 'وهو', 'وهي', 'به', 'له', 'لها', 'فيه', 'فيها', 'الا', 'اذا', 'كان', 'كانت', 'يكن', 'كنا', 'كنت', 'كنتم', 'كنتما', 'كانوا', 'كانا', 'كانتا', 'كن', 'كونوا', 'يكون', 'تكون', 'نكون', 'اكون', 'يكونوا', 'يكونون', 'تكونون', 'و', 'ف', 'ب', 'ل', 'ك', 'هذا', 'هذه', 'ذلك', 'التي', 'الذي', 'قال', 'قالت'])
 /** A word's skeleton for a change of tense or person: no leading و/ف, no article, no verb prefix, no long vowels
  *  (أدار and يدير → «در», 8383). Two letters at least, or none. */
 export function skeleton(w) {
@@ -445,7 +445,15 @@ export const NEAR_FULL = 2
  */
 const KIN = new Set(['بن', 'ابن', 'ابو', 'ابي', 'ابا', 'ام', 'بنت'])
 /** Which of the words ws are a person's name: PERSON, or next to بن/أبو/أم…, or before «رضي» or «عليه السلام». */
+/** The five prayers' names (a list of them is a list of names, 10622: «الظهر، والعصر، والمغرب، والعشاء، وفجر»). */
+const PRAYERS = new Set(['الظهر', 'العصر', 'المغرب', 'العشاء', 'الفجر', 'فجر'])
 export function nameMask(ws) {
+  const m = nameMask0(ws)
+  // rule 5c, refinement 1.3.1: «عبد» before a name is a part of it (عبد الله بن رواحة, 4505), and a prayer's name is a name
+  for (let k = ws.length - 2; k >= 0; k--) if (!m[k] && /^و?عبد$/.test(ws[k]) && m[k + 1]) m[k] = true
+  return m.map((x, k) => x || PRAYERS.has(ws[k]) || (/^[وف]/.test(ws[k]) && PRAYERS.has(ws[k].slice(1))))
+}
+function nameMask0(ws) {
   return ws.map((w, k) => PERSON.has(w) || (w === 'الله' && ['رسول', 'لرسول', 'برسول', 'ورسول', 'صلي', 'رضي'].includes(ws[k - 1])) || KIN.has(ws[k - 1]) || (KIN.has(ws[k + 1]) && !LIGHT.has(w)) || ws[k + 1] === 'رضي' || (ws[k + 1] === 'عليه' && ws[k + 2] === 'السلام'))
 }
 export function nearRuns(seg, H) {
