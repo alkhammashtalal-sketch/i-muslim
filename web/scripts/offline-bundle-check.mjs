@@ -26,8 +26,11 @@ if (h && !Array.isArray(h.langs)) bad.push('hadith-day/ar.json has no `langs` (t
 const dayDir = path.join(dist, 'hadith-day')
 const extra = fs.existsSync(dayDir) ? fs.readdirSync(dayDir).filter((f) => f !== 'ar.json') : []
 if (extra.length) bad.push(`hadith-day language files must not ship in the app (they come with the language packs): ${extra.slice(0, 5).join(', ')}`)
+// al-Fatiha's recitation in «علّمني الصلاة» (go.md 18:02, add236 §2): mp3quran's file in the app, so it plays offline
+const fatiha = path.join(dist, 'lessons/fatiha/abdulrahman-sudais-r1-001.mp3')
+if (!fs.existsSync(fatiha) || fs.statSync(fatiha).size < 100_000) bad.push('lessons/fatiha/abdulrahman-sudais-r1-001.mp3 is missing or truncated (web/public/lessons/fatiha)')
 if (bad.length) {
   console.error(`offline-bundle-check FAILED in ${dist}:\n - ${bad.join('\n - ')}\nGenerate them: DATA_DIR=<main checkout>/data node ../scripts/ingest/qudsi-bundle.mjs && node ../scripts/ingest/hadith-day-bundle.mjs, then build again.`)
   process.exit(1)
 }
-console.log(`offline-bundle-check ok: qudsi ${q.m} items, hadith-day ${Object.keys(h.items).length} Arabic rows, no language file in the app`)
+console.log(`offline-bundle-check ok: qudsi ${q.m} items, hadith-day ${Object.keys(h.items).length} Arabic rows, no language file in the app, al-Fatiha's audio in the app`)

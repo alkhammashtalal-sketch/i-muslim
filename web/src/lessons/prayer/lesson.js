@@ -23,6 +23,7 @@ import { attachSwipe } from '../../paging/swipe.js'
 import { buildSteps, isFatwa, practiceBeats } from './prayers.js'
 import { viewsBlock, viewsFor } from '../views.js'
 import { excerptId } from '../../anylang/rich-ids'
+import { fatihaSources } from './fatiha-audio.js'
 // Add-on 0072-add13 §1 (each prayer, step by step): the lesson opens with «أي صلاة تريد أن تتعلم؟», a card for each
 // prayer of the definitions it is given (opts.prayers: prayers.js), with its rakahs, its recitation and today's time
 // from the prayer-times screen (opts.times). A chosen prayer's steps are the approved steps, every rakah written out
@@ -622,8 +623,18 @@ function listenBlock() {
   const btn = h('button', { class: 'btn', type: 'button', 'aria-pressed': 'false' }, icon, label)
   btn.addEventListener('click', () => {
     if (!audio) {
-      audio = new Audio(R.audio)
+      const srcs = fatihaSources(R)
+      audio = new Audio(srcs[0])
       audio.preload = 'none'
+      // the bundled file missing or unreadable: mp3quran's URL, once, and play on
+      if (srcs[1]) {
+        const a = audio
+        a.addEventListener('error', () => {
+          if (audio !== a || a.src.endsWith(srcs[1])) return
+          a.src = srcs[1]
+          a.play().catch(() => {})
+        })
+      }
       audio.addEventListener('ended', () => { stopAudio(); btn.setAttribute('aria-pressed', 'false'); icon.replaceChildren(svg(ICON.play)); label.textContent = t.listen })
     }
     if (audio.paused) {
@@ -1190,7 +1201,7 @@ function footer() {
   const srcs = sec('sources', L === 'ar' ? 'المصادر' : 'Sources', h('ul', {},
     h('li', { text: L === 'ar' ? 'القرآن الكريم والتفسير الميسر وترجمة Sahih International: المصحف الإلكتروني بجامعة الملك سعود (quran.ksu.edu.sa)، كما في بياناتنا.' : 'The Quran, al-Muyassar and the Sahih International translation: quran.ksu.edu.sa, as in our data.' }),
     h('li', { text: L === 'ar' ? 'الأحاديث ودرجاتها ومخرّجوها وشرحها: موسوعة الأحاديث النبوية المترجمة (hadeethenc.com)، العربية v1.7.0 والإنجليزية v1.25.0، بلا تعديل.' : 'The hadith, their grades, attributions and explanation: HadeethEnc (hadeethenc.com), Arabic v1.7.0 and English v1.25.0, unmodified.' }),
-    h('li', { text: L === 'ar' ? 'تلاوة الفاتحة: mp3quran.net، تُشغَّل من خوادمهم عند الضغط فقط. والأذكار بلا صوت.' : 'The recitation of al-Fatiha: mp3quran.net, played from their servers only when pressed. The adhkar have no audio.' }),
+    h('li', { text: L === 'ar' ? 'تلاوة الفاتحة: mp3quran.net، ملفهم نفسه داخل التطبيق فتعمل بلا إنترنت، وتُشغَّل عند الضغط فقط. والأذكار بلا صوت.' : 'The recitation of al-Fatiha: mp3quran.net, their own file inside the app so it plays with no internet, only when pressed. The adhkar have no audio.' }),
     h('li', { text: L === 'ar' ? 'الأحكام في خانة «حكمه»: من صفحات فتاوى ابن باز على binbaz.org.sa، بنصها ورابطها، قُرئت للقراءة فقط. وما لم نجد له صفحة تبقى خانته فارغة. وكلامه في «ماذا تقول» و«الدليل» عليه «من كلام ابن باز، لا من حديث».' : 'The rulings under «Its ruling»: from Ibn Baz’s fatwa pages on binbaz.org.sa, in their words and with their links, read only. Where we found no page, the field stays empty. His words under «What to say» and «The evidence» are marked as his words, not a hadith.' }),
     // batch 2 (add-on 0072-add160 §ب6): Ibn Uthaymeen's lessons beside Ibn Baz's fatwas, both from our index
     SET?.prayers.some((p) => (p.batch ?? 1) >= 2) ? h('li', { text: L === 'ar' ? 'في الصلوات الأخرى: كلام ابن باز (binbaz.org.sa) وابن عثيمين (binothaimeen.net) من فتاواهما في فهرسنا، بنصه ورابطه، وعليه اسم قائله، لا من حديث. وما فيه أكثر من قول يُعرض بأقواله ومن قالها، بلا ترجيح منا.' : 'In the other prayers: the words of Ibn Baz (binbaz.org.sa) and Ibn Uthaymeen (binothaimeen.net) from their fatwas in our index, as they are and with their links, marked with who said them, not a hadith. Where a matter has more than one view, the views are shown with who held them, with no preference of ours.' }) : null,
