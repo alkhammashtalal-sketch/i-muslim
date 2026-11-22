@@ -10881,6 +10881,198 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3607:sharh",
+   "hadith": "3607",
+   "field": "sharh",
+   "ar": "إذا قام العبد بما وجب عليه لسيده من خدمته وطاعته بالمعروف وبذل النصيحة له وقام بحق الله تعالى من أداء ما افترضه الله عليه واجتنب ما نهاه عنه، كان له الأجر مرتين يوم القيامة؛ لأنه مُكَلَّف بأمرين:\nالأول: حق السيد، فإذا قام بحق سيده كان له أجر.\nوالثاني: أجر طاعة ربِّه، فإذا أطاع العبد ربَّه كان له أجر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3607",
+   "sentences": [
+    "که غلام د خپل بادار هغه حق ادا کړي چې پر ده واجب دی، له خدمت او په نېکۍ کې له اطاعت نه، او د هغه خیر وغواړي، او د الله تعالی حق هم ادا کړي، په دې چې څه یې الله پرې فرض کړي ادا یې کړي او له څه نه یې چې منع کړی ځان وساتي، نو د قیامت په ورځ به ده ته دوه ځله ثواب وي؛",
+    "ځکه چې هغه په دوو کارونو مکلف دی:",
+    "لومړی: د بادار حق؛ که د خپل بادار حق ادا کړي، ثواب لري.",
+    "دویم: د خپل رب د اطاعت ثواب؛ که غلام د خپل رب اطاعت وکړي، ثواب لري."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "که غلام د خپل بادار هغه حق ادا کړي چې پر ده واجب دی، له خدمت او په نېکۍ کې له اطاعت نه، او د هغه خیر وغواړي، او د الله تعالی حق هم ادا کړي، په دې چې څه یې الله پرې فرض کړي ادا یې کړي او له څه نه یې چې منع کړی ځان وساتي، نو د قیامت په ورځ به ده ته دوه ځله ثواب وي؛ ځکه چې هغه په دوو کارونو مکلف دی:\n\nلومړی: د بادار حق؛ که د خپل بادار حق ادا کړي، ثواب لري.\n\nدویم: د خپل رب د اطاعت ثواب؛ که غلام د خپل رب اطاعت وکړي، ثواب لري.",
+   "backSentences": [
+    "If the slave fulfils the service due from him to his master and obedience in what is good, gives him sincere counsel, and fulfils the right of Allah the Exalted by doing what Allah made obligatory on him and avoiding what He forbade, he has the reward twice on the Day of Resurrection;",
+    "because he is charged with two matters:",
+    "The first: the master's right; if he fulfils his master's right he has a reward.",
+    "The second: the reward of obeying his Lord; if the slave obeys his Lord he has a reward."
+   ],
+   "backTranslation": "If the slave fulfils the service due from him to his master and obedience in what is good, gives him sincere counsel, and fulfils the right of Allah the Exalted by doing what Allah made obligatory on him and avoiding what He forbade, he has the reward twice on the Day of Resurrection; because he is charged with two matters: The first: the master's right; if he fulfils his master's right he has a reward. The second: the reward of obeying his Lord; if the slave obeys his Lord he has a reward.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.qiyamah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3624:sharh",
+   "hadith": "3624",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم في هذا الحديث عن فضل المجاهدين في سبيله وأن الله تعالى قد أعَدَّ لهم في الجنة مائة درجة ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3624",
+   "sentences": [
+    "نبي صلی الله علیه وسلم په دې حدیث کې د هغو کسانو د فضیلت خبر ورکوي چې د هغه په لار کې جهاد کوي، او دا چې الله تعالی ورته «في الجنة مائة درجة» چمتو کړې دي: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي صلی الله علیه وسلم په دې حدیث کې د هغو کسانو د فضیلت خبر ورکوي چې د هغه په لار کې جهاد کوي، او دا چې الله تعالی ورته «في الجنة مائة درجة» چمتو کړې دي: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض».",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells in this hadith of the merit of those who strive in His path, and that Allah the Exalted has prepared for them «في الجنة مائة درجة»: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells in this hadith of the merit of those who strive in His path, and that Allah the Exalted has prepared for them «في الجنة مائة درجة»: «ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "في الجنة مائة درجة",
+    "ما بَيْنَ الدَّرَجَتَيْنِ كما بين السماء والأرض"
+   ],
+   "keptMore": [
+    {
+     "ar": "في الجنة مائة درجة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3624:benefits",
+   "hadith": "3624",
+   "field": "benefits",
+   "ar": [
+    "عظيم ما أعد الله للمجاهدين من جزيل الثواب ورفيع المقامات في الجنة.",
+    "بيان لعظم الجنة، وما فيها من نعيم أعد للمجاهدين في سبيله.",
+    "بيان منازل الجنة وأنها درجات، كل امرئ يأخذ مكانه فيها على قدر عمله.",
+    "في الحديث إشارة إلى أن هذه الدرجة قد يحصل عليها غير المجاهد، وذلك إما بالنية أو بالأعمال الصالحة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3624",
+   "sentences": [
+    "د هغه څه لویوالی چې الله مجاهدینو ته چمتو کړي، له ډېر ثواب او په جنت کې له لوړو مقامونو نه.",
+    "د جنت د لویوالي بیان، او د هغو نعمتونو چې په هغه کې د هغه په لار کې مجاهدینو ته چمتو شوي.",
+    "د جنت د منزلونو بیان او دا چې هغه درجې دي، هر سړی پکې د خپل عمل په اندازه خپل ځای نیسي.",
+    "په حدیث کې اشاره ده چې دا درجه کېدای شي له مجاهد پرته بل څوک هم ترلاسه کړي، یا په نیت یا په نېکو عملونو."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "د هغه څه لویوالی چې الله مجاهدینو ته چمتو کړي، له ډېر ثواب او په جنت کې له لوړو مقامونو نه.",
+    "د جنت د لویوالي بیان، او د هغو نعمتونو چې په هغه کې د هغه په لار کې مجاهدینو ته چمتو شوي.",
+    "د جنت د منزلونو بیان او دا چې هغه درجې دي، هر سړی پکې د خپل عمل په اندازه خپل ځای نیسي.",
+    "په حدیث کې اشاره ده چې دا درجه کېدای شي له مجاهد پرته بل څوک هم ترلاسه کړي، یا په نیت یا په نېکو عملونو."
+   ],
+   "backSentences": [
+    "The greatness of the abundant reward and lofty stations in Paradise that Allah has prepared for those who strive.",
+    "An explanation of the greatness of Paradise, and of the bliss in it prepared for those who strive in His path.",
+    "An explanation of the stations of Paradise, that they are degrees, and each person takes his place in it according to his deeds.",
+    "In the hadith is an indication that this degree may be attained by one who does not fight, either by intention or by righteous deeds."
+   ],
+   "backTranslation": "The greatness of the abundant reward and lofty stations in Paradise that Allah has prepared for those who strive. An explanation of the greatness of Paradise, and of the bliss in it prepared for those who strive in His path. An explanation of the stations of Paradise, that they are degrees, and each person takes his place in it according to his deeds. In the hadith is an indication that this degree may be attained by one who does not fight, either by intention or by righteous deeds.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.jannah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3625:sharh",
+   "hadith": "3625",
+   "field": "sharh",
+   "ar": "في كل ليلة ساعة يُستجاب فيها الدعاء، فلا يصادفها عبد مسلم لا يدعو فيها بمحرم إلا استجاب الله دعاءه، وهي ثلث الليل الآخر، كما في النصوص الصحيحة الأخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3625",
+   "sentences": [
+    "په هره شپه کې یو ساعت دی چې په هغه کې دعا قبلېږي، هېڅ مسلمان بنده چې په هغه کې د حرام شي دعا نه کوي ورسره برابر نشي مګر دا چې الله یې دعا قبوله کړي، او هغه د شپې وروستۍ دریمه برخه ده، لکه څنګه چې په نورو صحیحو نصوصو کې راغلي."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "په هره شپه کې یو ساعت دی چې په هغه کې دعا قبلېږي، هېڅ مسلمان بنده چې په هغه کې د حرام شي دعا نه کوي ورسره برابر نشي مګر دا چې الله یې دعا قبوله کړي، او هغه د شپې وروستۍ دریمه برخه ده، لکه څنګه چې په نورو صحیحو نصوصو کې راغلي.",
+   "backSentences": [
+    "Every night there is an hour in which supplication is answered; no Muslim servant who does not supplicate in it for something forbidden meets it without Allah answering his supplication; it is the last third of the night, as in the other sound texts."
+   ],
+   "backTranslation": "Every night there is an hour in which supplication is answered; no Muslim servant who does not supplicate in it for something forbidden meets it without Allah answering his supplication; it is the last third of the night, as in the other sound texts.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3625:benefits",
+   "hadith": "3625",
+   "field": "benefits",
+   "ar": [
+    "الحث على القيام في الليل، أي ساعة من ساعاته.",
+    "إثبات ساعة الإجابة في كل ليلة، وذلك في الثلث الأخير منها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3625",
+   "sentences": [
+    "د شپې په هر ساعت کې د لمانځه لپاره د درېدو هڅونه.",
+    "په هره شپه کې د قبولیت د ساعت ثابتول، او هغه د شپې په وروستۍ دریمه برخه کې دی."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "د شپې په هر ساعت کې د لمانځه لپاره د درېدو هڅونه.",
+    "په هره شپه کې د قبولیت د ساعت ثابتول، او هغه د شپې په وروستۍ دریمه برخه کې دی."
+   ],
+   "backSentences": [
+    "Urging to stand in prayer at night, at any of its hours.",
+    "Affirming the hour of answering in every night, which is in its last third."
+   ],
+   "backTranslation": "Urging to stand in prayer at night, at any of its hours. Affirming the hour of answering in every night, which is in its last third.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -11411,6 +11603,10 @@
   {
    "id": "3597:sharh",
    "reason": "Sentence 5 brings two other narrations in quotation marks, «ألا بَلِّغوا عنَّا قوْمَنا أنا قد لقِيْنَا ربَّنا فَرَضِي عنَّا وأرضَانا» and, from al-Bukhari, «أنهم قد لقوا ربهم، فرَضِى عنهم وأرضاهم», which stand word for word in no HadeethEnc Arabic text in our data: reports with no number here; decision 37: left out. As ha left it out in hadith-opus3. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3607:benefits",
+   "reason": "Benefit 2 (sentence 3) gives, unquoted, «لأن العبد رَاعٍ في مال سيده، وهو مسؤول عن رعيته», the words of the hadith «كلكم راع… والعبد راع في مال سيده وهو مسؤول عن رعيته» (al-Bukhari and Muslim), which stands in no HadeethEnc Arabic text in our data (the checker does not flag it: unquoted and under its run threshold); translating it would translate a hadith with no number here (CLAUDE.md §1): decision 37, the row is left out (as ta and yo in this branch). Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
