@@ -13440,6 +13440,185 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3584:sharh",
+   "hadith": "3584",
+   "field": "sharh",
+   "ar": "أخبر النبي صلى الله عليه وسلم أن الحياة الدنيا للمؤمن كالسجن لالتزامه بالتكاليف الشرعية من فعل المأمور وترك المحذور، فإذا مات استراح من هذا وانقلب إلى ما أعد الله تعالى له من النعيم الدائم، وهي للكافر كالجنة؛ لأنه يفعل فيها كل ما تشتهيه نفسه ويأمره به هواه، فإذا مات انقلب إلى ما أعد الله تعالى له يوم القيامة من العذاب المقيم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3584",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a sọ fun wa pe igbesi aye ayé yii fun olugbagbọ dabi ẹwọn, nitori pe o fi ara rẹ mọ awọn ojuṣe ti Sharia, ṣiṣe ohun ti a pa laṣẹ ati fifi ohun ti a kọ silẹ; nigba ti o ba ku, yoo sinmi kuro nibi eyi, yoo si pada si ohun ti Ọlọhun ti ọla Rẹ ga pa lese silẹ fun un ninu idẹra ti ko ni opin; fun alaigbagbọ, o dabi Alujanna;",
+    "nitori pe o n ṣe ohun gbogbo ti ẹmi rẹ fẹ ninu rẹ ati ohun ti ifẹ-inu rẹ pa a laṣẹ; nigba ti o ba ku, yoo pada si ohun ti Ọlọhun ti ọla Rẹ ga pa lese silẹ fun un ni Ọjọ igbedide ninu iya ti ko ni kuro."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a sọ fun wa pe igbesi aye ayé yii fun olugbagbọ dabi ẹwọn, nitori pe o fi ara rẹ mọ awọn ojuṣe ti Sharia, ṣiṣe ohun ti a pa laṣẹ ati fifi ohun ti a kọ silẹ; nigba ti o ba ku, yoo sinmi kuro nibi eyi, yoo si pada si ohun ti Ọlọhun ti ọla Rẹ ga pa lese silẹ fun un ninu idẹra ti ko ni opin; fun alaigbagbọ, o dabi Alujanna; nitori pe o n ṣe ohun gbogbo ti ẹmi rẹ fẹ ninu rẹ ati ohun ti ifẹ-inu rẹ pa a laṣẹ; nigba ti o ba ku, yoo pada si ohun ti Ọlọhun ti ọla Rẹ ga pa lese silẹ fun un ni Ọjọ igbedide ninu iya ti ko ni kuro.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that the life of this world is for the believer like a prison, because of his commitment to the duties of the Sharia, doing what is commanded and leaving what is forbidden; so when he dies he rests from this and turns to what Allah the Exalted has prepared for him of lasting bliss; and for the disbeliever it is like a paradise;",
+    "because he does in it all that his soul desires and his whim commands him; so when he dies he turns to what Allah the Exalted has prepared for him on the Day of Resurrection of lasting punishment."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that the life of this world is for the believer like a prison, because of his commitment to the duties of the Sharia, doing what is commanded and leaving what is forbidden; so when he dies he rests from this and turns to what Allah the Exalted has prepared for him of lasting bliss; and for the disbeliever it is like a paradise; because he does in it all that his soul desires and his whim commands him; so when he dies he turns to what Allah the Exalted has prepared for him on the Day of Resurrection of lasting punishment.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.jannah",
+    "s.mumin",
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3584:benefits",
+   "hadith": "3584",
+   "field": "benefits",
+   "ar": [
+    "قال النووي: كل مؤمن مسجون ممنوع في الدنيا من الشهوات المحرمة والمكروهة، مكلف بفعل الطاعات الشاقة، فإذا مات استراح من هذا، وانقلب إلى ما أعد الله تعالى له من النعيم الدائم، والراحة الخالصة من النقصان، وأما الكافر فإنما له من ذلك ما حصل في الدنيا مع قلته وتكديره بالمنغصات، فإذا مات صار إلى العذاب الدائم، وشقاء الأبد.",
+    "قال السندي: قوله (سجن المؤمن) فإنه وإن كان في نعمة فالجنة خير له منها، (وجنة الكافر) فإنه وإن كان في مقيتة فالنار شر له منها.",
+    "هوان الدنيا على الله تعالى.",
+    "الدنيا دار ابتلاء وامتحان لأهل الإيمان.",
+    "الكافر استعجل جنته في دنياه؛ فعوقب بحرمان جنة الآخرة ونعيمها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3584",
+   "sentences": [
+    "An-Nawawi sọ pe: gbogbo olugbagbọ ni o wa ni ẹwọn, ti a kọ fun ni ayé nibi awọn adun eewọ ati eyi ti a korira, ti a la ṣiṣe awọn itẹle aṣẹ ti o le bọ ọ lọrun; nigba ti o ba ku, yoo sinmi kuro nibi eyi, yoo si pada si ohun ti Ọlọhun ti ọla Rẹ ga pa lese silẹ fun un ninu idẹra ti ko ni opin ati isinmi ti o mọ kuro nibi aipe; ṣugbọn alaigbagbọ, ko ni nkankan ninu iyẹn ayafi ohun ti o ri ni ayé, pẹlu bi o ti kere to ati bi awọn wahala ti n ba a jẹ; nigba ti o ba ku, yoo lọ si iya ti ko ni opin ati oriburuku titi laelae.",
+    "As-Sindi sọ pe: ọrọ rẹ «سجن المؤمن», nitori pe bi o tilẹ wa ninu idẹra, Alujanna loore fun un ju u lọ; «وجنة الكافر», nitori pe bi o tilẹ wa ninu inira, Ina buru fun un ju u lọ.",
+    "Iyẹpẹrẹ ayé lọdọ Ọlọhun ti ọla Rẹ ga.",
+    "Ayé jẹ ile adanwo ati idanwo fun awọn oni ìgbàgbọ́.",
+    "Alaigbagbọ ti tete gba ọgba idẹra rẹ ni ayé rẹ;",
+    "nitori naa a jẹ ẹ niya nipa didi i lọwọ Alujanna ọrun ati idẹra rẹ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "An-Nawawi sọ pe: gbogbo olugbagbọ ni o wa ni ẹwọn, ti a kọ fun ni ayé nibi awọn adun eewọ ati eyi ti a korira, ti a la ṣiṣe awọn itẹle aṣẹ ti o le bọ ọ lọrun; nigba ti o ba ku, yoo sinmi kuro nibi eyi, yoo si pada si ohun ti Ọlọhun ti ọla Rẹ ga pa lese silẹ fun un ninu idẹra ti ko ni opin ati isinmi ti o mọ kuro nibi aipe; ṣugbọn alaigbagbọ, ko ni nkankan ninu iyẹn ayafi ohun ti o ri ni ayé, pẹlu bi o ti kere to ati bi awọn wahala ti n ba a jẹ; nigba ti o ba ku, yoo lọ si iya ti ko ni opin ati oriburuku titi laelae.",
+    "As-Sindi sọ pe: ọrọ rẹ «سجن المؤمن», nitori pe bi o tilẹ wa ninu idẹra, Alujanna loore fun un ju u lọ; «وجنة الكافر», nitori pe bi o tilẹ wa ninu inira, Ina buru fun un ju u lọ.",
+    "Iyẹpẹrẹ ayé lọdọ Ọlọhun ti ọla Rẹ ga.",
+    "Ayé jẹ ile adanwo ati idanwo fun awọn oni ìgbàgbọ́.",
+    "Alaigbagbọ ti tete gba ọgba idẹra rẹ ni ayé rẹ; nitori naa a jẹ ẹ niya nipa didi i lọwọ Alujanna ọrun ati idẹra rẹ."
+   ],
+   "backSentences": [
+    "Al-Nawawi said: every believer is imprisoned, prevented in this world from forbidden and disliked desires, charged with doing hard acts of obedience; so when he dies he rests from this and turns to what Allah the Exalted has prepared for him of lasting bliss and rest free of deficiency; as for the disbeliever, he has of that only what he obtained in this world, with its littleness and its being spoiled by troubles; so when he dies he goes to lasting punishment and eternal misery.",
+    "Al-Sindi said: his saying «سجن المؤمن», for even if he is in blessing, Paradise is better for him than it; «وجنة الكافر», for even if he is in hardship, the Fire is worse for him than it.",
+    "The lowliness of this world before Allah the Exalted.",
+    "This world is an abode of trial and testing for the people of faith.",
+    "The disbeliever hastened his paradise in his world;",
+    "so he was punished by being deprived of the Paradise of the Hereafter and its bliss."
+   ],
+   "backTranslation": "Al-Nawawi said: every believer is imprisoned, prevented in this world from forbidden and disliked desires, charged with doing hard acts of obedience; so when he dies he rests from this and turns to what Allah the Exalted has prepared for him of lasting bliss and rest free of deficiency; as for the disbeliever, he has of that only what he obtained in this world, with its littleness and its being spoiled by troubles; so when he dies he goes to lasting punishment and eternal misery. Al-Sindi said: his saying «سجن المؤمن», for even if he is in blessing, Paradise is better for him than it; «وجنة الكافر», for even if he is in hardship, the Fire is worse for him than it. The lowliness of this world before Allah the Exalted. This world is an abode of trial and testing for the people of faith. The disbeliever hastened his paradise in his world; so he was punished by being deprived of the Paradise of the Hereafter and its bliss.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.iman",
+    "s.jannah",
+    "s.nar",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "سجن المؤمن",
+    "وجنة الكافر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3592:sharh",
+   "hadith": "3592",
+   "field": "sharh",
+   "ar": "معنى الحديث: أن المتمسك بالعبادة في زمن كثرة الفتن واختلاط الأمور والاقتتال فضله كفضل من هاجر إلى النبي صلى الله عليه وسلم قبل فتح مكة؛ لأنه وافقه من حيث أن المهاجر فَرَّ بدينه ممن يَصُدُّه عنه للاعتصام بالنبي صلى الله عليه وسلم وكذا المنقطع في عبادة الله تعالى فَرَّ من الناس بِدِينه إلى الاعتصام بعبادة ربِّه، فهو في الحقيقة قد هاجر إلى ربِّه، وفرَّ من جميع خلقه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3592",
+   "sentences": [
+    "Itumọ hadith naa: ẹni ti o di ijọsin mu ṣinṣin ni asiko ti awọn fitina pọ, ti awọn ọrọ dapọ mọ ara wọn ti ija si wa, ọla rẹ dabi ọla ẹni ti o ṣe hijra lọ si ọdọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣaaju ṣiṣi ilu Makkah;",
+    "nitori pe o jọ ọ ni ti pe ẹni ti o ṣe hijra sa pẹlu ẹsin rẹ kuro lọdọ ẹni ti o n di i lọwọ kuro nibẹ, lati fi ara ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a; bakan naa ẹni ti o ya ara rẹ sọtọ fun ijọsin Ọlọhun ti ọla Rẹ ga sa pẹlu ẹsin rẹ kuro lọdọ awọn eniyan lati fi ara ti ijọsin Oluwa rẹ, nitori naa ni otitọ o ti ṣe hijra lọ si ọdọ Oluwa rẹ, o si ti sa kuro lọdọ gbogbo ẹda Rẹ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Itumọ hadith naa: ẹni ti o di ijọsin mu ṣinṣin ni asiko ti awọn fitina pọ, ti awọn ọrọ dapọ mọ ara wọn ti ija si wa, ọla rẹ dabi ọla ẹni ti o ṣe hijra lọ si ọdọ Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣaaju ṣiṣi ilu Makkah; nitori pe o jọ ọ ni ti pe ẹni ti o ṣe hijra sa pẹlu ẹsin rẹ kuro lọdọ ẹni ti o n di i lọwọ kuro nibẹ, lati fi ara ti Anabi ki ikẹ ati ọla Ọlọhun maa ba a; bakan naa ẹni ti o ya ara rẹ sọtọ fun ijọsin Ọlọhun ti ọla Rẹ ga sa pẹlu ẹsin rẹ kuro lọdọ awọn eniyan lati fi ara ti ijọsin Oluwa rẹ, nitori naa ni otitọ o ti ṣe hijra lọ si ọdọ Oluwa rẹ, o si ti sa kuro lọdọ gbogbo ẹda Rẹ.",
+   "backSentences": [
+    "The meaning of the hadith: the one who holds fast to worship in a time of many trials, confusion of matters and fighting, his merit is like the merit of one who emigrated to the Prophet, peace and blessings of Allah be upon him, before the conquest of Makkah;",
+    "because he resembles him in that the emigrant fled with his religion from those who would turn him from it, to hold fast to the Prophet, peace and blessings of Allah be upon him; and likewise the one devoted to the worship of Allah the Exalted flees from people with his religion to hold fast to the worship of his Lord, so in reality he has emigrated to his Lord and fled from all His creation."
+   ],
+   "backTranslation": "The meaning of the hadith: the one who holds fast to worship in a time of many trials, confusion of matters and fighting, his merit is like the merit of one who emigrated to the Prophet, peace and blessings of Allah be upon him, before the conquest of Makkah; because he resembles him in that the emigrant fled with his religion from those who would turn him from it, to hold fast to the Prophet, peace and blessings of Allah be upon him; and likewise the one devoted to the worship of Allah the Exalted flees from people with his religion to hold fast to the worship of his Lord, so in reality he has emigrated to his Lord and fled from all His creation.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3592:benefits",
+   "hadith": "3592",
+   "field": "benefits",
+   "ar": [
+    "الحث على العبادة والإقبال على الله تعالى أيام الفتن.",
+    "فضل العبادة زمن الفتن.",
+    "ينبغي للمسلم اعتزال مواطن الفتن والغفلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3592",
+   "sentences": [
+    "Igbaniniyanju lori ijọsin ati yiyipada si ọdọ Ọlọhun ti ọla Rẹ ga ni awọn ọjọ fitina.",
+    "Ọla ijọsin ni asiko fitina.",
+    "O yẹ ki Musulumi jinna si awọn aaye fitina ati igbagbera."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Igbaniniyanju lori ijọsin ati yiyipada si ọdọ Ọlọhun ti ọla Rẹ ga ni awọn ọjọ fitina.",
+    "Ọla ijọsin ni asiko fitina.",
+    "O yẹ ki Musulumi jinna si awọn aaye fitina ati igbagbera."
+   ],
+   "backSentences": [
+    "Urging worship and turning to Allah the Exalted in days of trials.",
+    "The merit of worship in a time of trials.",
+    "The Muslim should withdraw from places of trials and heedlessness."
+   ],
+   "backTranslation": "Urging worship and turning to Allah the Exalted in days of trials. The merit of worship in a time of trials. The Muslim should withdraw from places of trials and heedlessness.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.muslim",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
