@@ -2120,6 +2120,379 @@
    "reviewer": null
   },
   {
+   "id": "quran:11:94",
+   "ar": "ولما جاء أمرنا بإهلاك قوم شعيب نجَّينا رسولنا شعيبًا والذين آمنوا معه برحمة منا، وأخذت الذين ظلموا الصيحة من السماء، فأهلكتهم، فأصبحوا في ديارهم باركين على رُكَبهم ميتين لا حِرَاك بهم.",
+   "sentences": [
+    "Kuma a lokacin da umurninMu na halaka mutanen Shu'aibu ya zo, “Muka kuɓutar da Shu'aibu da waɗanda suka yi ĩmãni tãre da shi, sabõda wata rahama daga gare, Mu. Kuma tsãwa ta kama waɗanda suka yi zãlunci” [Sũrar Hũd 11:94, ma'anar Alƙur'ãni ta Gummi] – Manzonmu Shu'aibu; tsawa daga sama –, sai ta halaka su, suka wayi gari a cikin gidajensu durƙushe a kan gwiwoyinsu, matattu, ba motsi a tare da su."
+   ],
+   "text": "Kuma a lokacin da umurninMu na halaka mutanen Shu'aibu ya zo, “Muka kuɓutar da Shu'aibu da waɗanda suka yi ĩmãni tãre da shi, sabõda wata rahama daga gare, Mu. Kuma tsãwa ta kama waɗanda suka yi zãlunci” [Sũrar Hũd 11:94, ma'anar Alƙur'ãni ta Gummi] – Manzonmu Shu'aibu; tsawa daga sama –, sai ta halaka su, suka wayi gari a cikin gidajensu durƙushe a kan gwiwoyinsu, matattu, ba motsi a tare da su.",
+   "backSentences": [
+    "And when Our command of destroying the people of Shu'ayb came, \"We rescued Shu'aib together with the ones that had faith alongside him, for the sake of a mercy from Us. And a shout took hold of the wrongdoers\" [11:94, translation of the meanings by Gummi] – Our Messenger Shu'ayb; a shout from the sky –, and it destroyed them, and they became in their homes kneeling on their knees, dead, with no movement in them."
+   ],
+   "backTranslation": "And when Our command of destroying the people of Shu'ayb came, \"We rescued Shu'aib together with the ones that had faith alongside him, for the sake of a mercy from Us. And a shout took hold of the wrongdoers\" [11:94, translation of the meanings by Gummi] – Our Messenger Shu'ayb; a shout from the sky –, and it destroyed them, and they became in their homes kneeling on their knees, dead, with no movement in them.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:94",
+     "sura": 11,
+     "aya": 94,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Muka kuɓutar da Shu'aibu da waɗanda suka yi ĩmãni tãre da shi, sabõda wata rahama daga gare, Mu. Kuma tsãwa ta kama waɗanda suka yi zãlunci",
+     "ar": "نَجَّيْنَا شُعَيْبًا وَالَّذِينَ آمَنُوا مَعَهُ بِرَحْمَةٍ مِّنَّا وَأَخَذَتِ الَّذِينَ ظَلَمُوا الصَّيْحَةُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:95",
+   "ar": "كأن لم يقيموا في ديارهم وقتًا من الأوقات. ألا بُعدًا لـ \"مدين\" -إذ أهلكها الله وأخزاها- كما بَعِدت ثمود، فقد اشتركت هاتان القبيلتان في البعد والهلاك.",
+   "sentences": [
+    "Kamar ba su taɓa zama a cikin gidajensu ba a wani lokaci daga lokuta.",
+    "Ku saurara, nisa ga Madyana – domin Allah Ya halaka ta, Ya kunyata ta – kamar yadda Samũdãwa suka yi nisa; waɗannan ƙabilu biyu sun yi tarayya a cikin nisa da halaka."
+   ],
+   "text": "Kamar ba su taɓa zama a cikin gidajensu ba a wani lokaci daga lokuta. Ku saurara, nisa ga Madyana – domin Allah Ya halaka ta, Ya kunyata ta – kamar yadda Samũdãwa suka yi nisa; waɗannan ƙabilu biyu sun yi tarayya a cikin nisa da halaka.",
+   "backSentences": [
+    "As if they had never stayed in their homes at any time at all.",
+    "Listen, away with Madyan – for Allah destroyed it and disgraced it – as Thamud went far away; these two tribes shared in being sent far and in destruction."
+   ],
+   "backTranslation": "As if they had never stayed in their homes at any time at all. Listen, away with Madyan – for Allah destroyed it and disgraced it – as Thamud went far away; these two tribes shared in being sent far and in destruction.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:96",
+   "ar": "ولقد أرسلنا موسى بأدلتنا على توحيدنا وحجة تبين لمن عاينها وتأملها -بقلب صحيح- أنها تدل على وحدانية الله، وكَذِبِ كلِّ من ادَّعى الربوبية دونه سبحانه وتعالى.",
+   "sentences": [
+    "Kuma haƙĩƙa Mun aiko Mũsã da dalilanMu a kan kaɗaitakarMu, da hujja wadda take bayyana wa wanda ya gan ta, ya yi tunani a kanta – da zuciya sahihiya –, cewa tana nuna kaɗaitakar Allah, da ƙaryar duk wanda ya yi da'awar Ubangijintaka baicinSa – Mai tsarki, Maɗaukaki –."
+   ],
+   "text": "Kuma haƙĩƙa Mun aiko Mũsã da dalilanMu a kan kaɗaitakarMu, da hujja wadda take bayyana wa wanda ya gan ta, ya yi tunani a kanta – da zuciya sahihiya –, cewa tana nuna kaɗaitakar Allah, da ƙaryar duk wanda ya yi da'awar Ubangijintaka baicinSa – Mai tsarki, Maɗaukaki –.",
+   "backSentences": [
+    "And indeed We sent Musa with Our evidences of Our oneness, and a proof that makes clear to whoever sees it and reflects on it – with a sound heart – that it shows the oneness of Allah, and the lie of everyone who claimed lordship besides Him – Holy, Exalted –."
+   ],
+   "backTranslation": "And indeed We sent Musa with Our evidences of Our oneness, and a proof that makes clear to whoever sees it and reflects on it – with a sound heart – that it shows the oneness of Allah, and the lie of everyone who claimed lordship besides Him – Holy, Exalted –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:97",
+   "ar": "أرسلنا موسى إلى فرعون وأكابر أتباعه وأشراف قومه، فكفر فرعون وأمر قومه أن يتبعوه، فأطاعوه، وخالفوا أمر موسى، وليس في أمر فرعون رشد ولا هدى، وإنما هو جهل وضلال وكفر وعناد.",
+   "sentences": [
+    "Mun aiko Mũsã zuwa ga Fir'auna da manyan mabiyansa da shugabannin mutanensa; sai Fir'auna ya kafirta, ya umurci mutanensa su bi shi, suka yi masa biyayya, suka saɓa wa umurnin Mũsã; kuma babu shiriya ko hankali a cikin al'amarin Fir'auna, abin sai jahilci da ɓata da kafirci da taurin kai."
+   ],
+   "text": "Mun aiko Mũsã zuwa ga Fir'auna da manyan mabiyansa da shugabannin mutanensa; sai Fir'auna ya kafirta, ya umurci mutanensa su bi shi, suka yi masa biyayya, suka saɓa wa umurnin Mũsã; kuma babu shiriya ko hankali a cikin al'amarin Fir'auna, abin sai jahilci da ɓata da kafirci da taurin kai.",
+   "backSentences": [
+    "We sent Musa to Pharaoh and the great ones of his followers and the nobles of his people; and Pharaoh disbelieved and commanded his people to follow him, and they obeyed him and went against the command of Musa; and there is no right guidance or good sense in the affair of Pharaoh, it is only ignorance, error, disbelief and obstinacy."
+   ],
+   "backTranslation": "We sent Musa to Pharaoh and the great ones of his followers and the nobles of his people; and Pharaoh disbelieved and commanded his people to follow him, and they obeyed him and went against the command of Musa; and there is no right guidance or good sense in the affair of Pharaoh, it is only ignorance, error, disbelief and obstinacy.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:98",
+   "ar": "يَقْدُم فرعون قومه يوم القيامة حتى يدخلهم النار، وقبُح المدخل الذي يدخلونه.",
+   "sentences": [
+    "Fir'auna zai yi gaba da mutanensa a Ranar Ƙiyãma har ya shigar da su wuta; kuma mummunan wurin shiga ne wanda za su shiga."
+   ],
+   "text": "Fir'auna zai yi gaba da mutanensa a Ranar Ƙiyãma har ya shigar da su wuta; kuma mummunan wurin shiga ne wanda za su shiga.",
+   "backSentences": [
+    "Pharaoh will go ahead of his people on the Day of Resurrection until he brings them into the Fire; and evil is the place of entry they will enter."
+   ],
+   "backTranslation": "Pharaoh will go ahead of his people on the Day of Resurrection until he brings them into the Fire; and evil is the place of entry they will enter.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:101",
+   "ar": "وما كان إهلاكهم بغير سبب وذنب يستحقونه، ولكن ظلموا أنفسهم بشركهم وإفسادهم في الأرض، فما نفعتهم آلهتهم التي كانوا يدعُونها ويطلبون منها أن تدفع عنهم الضر لـمَّا جاء أمر ربك بعذابهم، وما زادتهم آلهتهم غير تدمير وإهلاك وخسران.",
+   "sentences": [
+    "Halakarsu ba ta kasance ba tare da wani dalili da laifi da suka cancanta ba, sai dai sun zalunci kansu da shirkinsu da ɓarnarsu a cikin ƙasa; allolinsu waɗanda suke kira, suke roƙon su su kawar musu da cuta, ba su amfane su da kõme ba a lokacin da umurnin Ubangijinka na azabtar da su ya zo, kuma allolinsu ba su ƙara musu kõme ba sai rugujewa da halaka da hasara."
+   ],
+   "text": "Halakarsu ba ta kasance ba tare da wani dalili da laifi da suka cancanta ba, sai dai sun zalunci kansu da shirkinsu da ɓarnarsu a cikin ƙasa; allolinsu waɗanda suke kira, suke roƙon su su kawar musu da cuta, ba su amfane su da kõme ba a lokacin da umurnin Ubangijinka na azabtar da su ya zo, kuma allolinsu ba su ƙara musu kõme ba sai rugujewa da halaka da hasara.",
+   "backSentences": [
+    "Their destruction was not without a cause and a sin they deserved, but they wronged themselves by their associating partners and their corruption in the land; their gods whom they called on and asked to ward off harm from them did not benefit them at all when the command of your Lord to punish them came, and their gods added nothing to them but ruin, destruction and loss."
+   ],
+   "backTranslation": "Their destruction was not without a cause and a sin they deserved, but they wronged themselves by their associating partners and their corruption in the land; their gods whom they called on and asked to ward off harm from them did not benefit them at all when the command of your Lord to punish them came, and their gods added nothing to them but ruin, destruction and loss.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:102",
+   "ar": "وكما أخذتُ أهل القرى الظالمة بالعذاب لمخالفتهم أمري وتكذيبهم برسلي، آخذ غيرهم مِن أهل القرى إذا ظلموا أنفسهم بكفرهم بالله ومعصيتهم له وتكذيبهم لرسله. إنَّ أَخْذه بالعقوبة لأليم موجع شديد.",
+   "sentences": [
+    "Kamar yadda Na kama mutanen alƙaryu azzalumai da azaba saboda saɓa wa umurnina da ƙaryata ManzanniNa, haka nake kama waninsu daga mutanen alƙaryu idan sun zalunci kansu da kafircinsu da Allah, da saɓonsu gare Shi, da ƙaryata ManzanninSa.",
+    "Lalle kamun da Yake yi da uƙuba mai zafi ne, mai ciwo, mai tsanani."
+   ],
+   "text": "Kamar yadda Na kama mutanen alƙaryu azzalumai da azaba saboda saɓa wa umurnina da ƙaryata ManzanniNa, haka nake kama waninsu daga mutanen alƙaryu idan sun zalunci kansu da kafircinsu da Allah, da saɓonsu gare Shi, da ƙaryata ManzanninSa. Lalle kamun da Yake yi da uƙuba mai zafi ne, mai ciwo, mai tsanani.",
+   "backSentences": [
+    "As I seized the people of the wrongdoing towns with punishment for going against My command and belying My messengers, so I seize others of the people of the towns when they wrong themselves by their disbelief in Allah, their disobedience to Him, and their belying His messengers.",
+    "Indeed His seizing with punishment is painful, aching, severe."
+   ],
+   "backTranslation": "As I seized the people of the wrongdoing towns with punishment for going against My command and belying My messengers, so I seize others of the people of the towns when they wrong themselves by their disbelief in Allah, their disobedience to Him, and their belying His messengers. Indeed His seizing with punishment is painful, aching, severe.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:103",
+   "ar": "إن في أخذنا لأهل القرى السابقة الظالمة لعبرةً وعظة لمن خاف عقاب الله وعذابه في الآخرة، ذلك اليوم الذي يُجمع له الناس جميعًا للمحاسبة والجزاء، ويشهده الخلائق كلهم.",
+   "sentences": [
+    "Lalle a cikin kamun da Muka yi wa mutanen alƙaryu na farko azzalumai akwai abin lura da wa'azi ga wanda ya ji tsoron uƙubar Allah da azabarSa a Lãhira; a wannan rana ce za a tattara mutane baki ɗaya domin lissafi da sakamako, kuma dukkan halittu suna halartarsa."
+   ],
+   "text": "Lalle a cikin kamun da Muka yi wa mutanen alƙaryu na farko azzalumai akwai abin lura da wa'azi ga wanda ya ji tsoron uƙubar Allah da azabarSa a Lãhira; a wannan rana ce za a tattara mutane baki ɗaya domin lissafi da sakamako, kuma dukkan halittu suna halartarsa.",
+   "backSentences": [
+    "Indeed in Our seizing the people of the former wrongdoing towns is a lesson and an admonition for whoever fears the punishment of Allah and His torment in the Hereafter; on that day all people will be gathered for the reckoning and the recompense, and all creatures will witness it."
+   ],
+   "backTranslation": "Indeed in Our seizing the people of the former wrongdoing towns is a lesson and an admonition for whoever fears the punishment of Allah and His torment in the Hereafter; on that day all people will be gathered for the reckoning and the recompense, and all creatures will witness it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:104",
+   "ar": "وما نؤخر يوم القيامة عنكم إلا لانتهاء مدة معدودة في علمنا، لا تزيد ولا تنقص عن تقديرنا لها بحكمتنا.",
+   "sentences": [
+    "Kuma ba Mu jinkirta muku Ranar Ƙiyãma ba sai domin ƙarewar wani lokaci ƙididdigagge a cikin ilminMu, wanda ba ya ƙaruwa, ba ya kuma raguwa daga ƙaddarawarMu gare shi da hikimarMu."
+   ],
+   "text": "Kuma ba Mu jinkirta muku Ranar Ƙiyãma ba sai domin ƙarewar wani lokaci ƙididdigagge a cikin ilminMu, wanda ba ya ƙaruwa, ba ya kuma raguwa daga ƙaddarawarMu gare shi da hikimarMu.",
+   "backSentences": [
+    "And We do not delay the Day of Resurrection for you except for the ending of a term counted in Our knowledge, which neither increases nor decreases from Our decreeing of it by Our wisdom."
+   ],
+   "backTranslation": "And We do not delay the Day of Resurrection for you except for the ending of a term counted in Our knowledge, which neither increases nor decreases from Our decreeing of it by Our wisdom.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:105",
+   "ar": "يوم يأتي يوم القيامة، لا تتكلم نفس إلا بإذن ربها، فمنهم شقي مستحق للعذاب، وسعيد متفضَّل عليه بالنعيم.",
+   "sentences": [
+    "“Rãnar da za ta zo wani rai ba ya iya magana fãce da izninSa. Sa'an nan daga cikinsu akwai shaƙiyyi da mai Arziki” [Sũrar Hũd 11:105, ma'anar Alƙur'ãni ta Gummi] – ranar da Ranar Ƙiyãma za ta zo, wani rai ba zai yi magana ba sai da izinin Ubangijinsa; daga cikinsu akwai shaƙiyyi wanda ya cancanci azaba, da mai arziki wanda aka yi masa falala da ni'ima –."
+   ],
+   "text": "“Rãnar da za ta zo wani rai ba ya iya magana fãce da izninSa. Sa'an nan daga cikinsu akwai shaƙiyyi da mai Arziki” [Sũrar Hũd 11:105, ma'anar Alƙur'ãni ta Gummi] – ranar da Ranar Ƙiyãma za ta zo, wani rai ba zai yi magana ba sai da izinin Ubangijinsa; daga cikinsu akwai shaƙiyyi wanda ya cancanci azaba, da mai arziki wanda aka yi masa falala da ni'ima –.",
+   "backSentences": [
+    "\"At the time when it arrives, a soul cannot talk save by His leave. Then of them some are wretched and some blessed\" [11:105, translation of the meanings by Gummi] – on the day the Day of Resurrection comes, no soul will speak except by the permission of its Lord; among them is a wretched one who deserves the punishment, and a happy one favoured with bliss –."
+   ],
+   "backTranslation": "\"At the time when it arrives, a soul cannot talk save by His leave. Then of them some are wretched and some blessed\" [11:105, translation of the meanings by Gummi] – on the day the Day of Resurrection comes, no soul will speak except by the permission of its Lord; among them is a wretched one who deserves the punishment, and a happy one favoured with bliss –.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:105",
+     "sura": 11,
+     "aya": 105,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Rãnar da za ta zo wani rai ba ya iya magana fãce da izninSa. Sa'an nan daga cikinsu akwai shaƙiyyi da mai Arziki",
+     "ar": "يَوْمَ يَأْتِ لَا تَكَلَّمُ نَفْسٌ إِلَّا بِإِذْنِهِ ۚ فَمِنْهُمْ شَقِيٌّ وَسَعِيدٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:106",
+   "ar": "فأما الذين شَقُوا في الدنيا لفساد عقيدتهم وسوء أعمالهم، فالنار مستقرهم، لهم فيها من شدة ما هم فيه من العذاب زفير وشهيق، وهما أشنع الأصوات وأقبحها، ماكثين في النار أبدًا ما دامت السموات والأرض، فلا ينقطع عذابهم ولا ينتهي، بل هو دائم مؤكَّد، إلا ما شاء ربك من إخراج عصاة الموحدين بعد مدَّة من مكثهم في النار. إن ربك -أيها الرسول- فعَّال لما يريد.",
+   "sentences": [
+    "Amma waɗanda suka yi shaƙawa a dũniya saboda ɓacin aƙidarsu da munanan ayyukansu, to wuta ce matabbatarsu; suna da ƙara da shesheƙa a cikinta saboda tsananin azabar da suke ciki – su ne mafi munin sautuka kuma mafi ƙazanta –, suna zaune a cikin wuta har abada, “matuƙar sammai da ƙasa sun dawwama, fãce abin da Ubangijinka Ya so” [Sũrar Hũd 11:107, ma'anar Alƙur'ãni ta Gummi] – azabarsu ba ta yankewa, ba ta kuma ƙarewa, dawwamammiya ce tabbatacciya; abin da Ubangijinka Ya so kuwa shi ne fitar da masu saɓo daga masu tauhidi bayan wani lokaci na zamansu a cikin wuta –.",
+    "Lalle Ubangijinka – ya Manzo – Yana aikata duk abin da Ya nufa."
+   ],
+   "text": "Amma waɗanda suka yi shaƙawa a dũniya saboda ɓacin aƙidarsu da munanan ayyukansu, to wuta ce matabbatarsu; suna da ƙara da shesheƙa a cikinta saboda tsananin azabar da suke ciki – su ne mafi munin sautuka kuma mafi ƙazanta –, suna zaune a cikin wuta har abada, “matuƙar sammai da ƙasa sun dawwama, fãce abin da Ubangijinka Ya so” [Sũrar Hũd 11:107, ma'anar Alƙur'ãni ta Gummi] – azabarsu ba ta yankewa, ba ta kuma ƙarewa, dawwamammiya ce tabbatacciya; abin da Ubangijinka Ya so kuwa shi ne fitar da masu saɓo daga masu tauhidi bayan wani lokaci na zamansu a cikin wuta –. Lalle Ubangijinka – ya Manzo – Yana aikata duk abin da Ya nufa.",
+   "backSentences": [
+    "As for those who were wretched in this world because of the corruption of their creed and the evil of their deeds, the Fire is their abode; they have in it groaning and gasping from the severity of the punishment they are in – the most hideous and ugliest of sounds –, staying in the Fire forever, \"for so long as skies and land last, save what your Lord has willed\" [11:107, translation of the meanings by Gummi] – their punishment is not cut off and does not end, it is lasting and certain; and what your Lord wills is taking out the disobedient among those who affirmed His oneness after a period of their stay in the Fire –.",
+    "Indeed your Lord – O Messenger – does whatever He intends."
+   ],
+   "backTranslation": "As for those who were wretched in this world because of the corruption of their creed and the evil of their deeds, the Fire is their abode; they have in it groaning and gasping from the severity of the punishment they are in – the most hideous and ugliest of sounds –, staying in the Fire forever, \"for so long as skies and land last, save what your Lord has willed\" [11:107, translation of the meanings by Gummi] – their punishment is not cut off and does not end, it is lasting and certain; and what your Lord wills is taking out the disobedient among those who affirmed His oneness after a period of their stay in the Fire –. Indeed your Lord – O Messenger – does whatever He intends.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.nar",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:107",
+     "sura": 11,
+     "aya": 107,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "matuƙar sammai da ƙasa sun dawwama, fãce abin da Ubangijinka Ya so",
+     "ar": "مَا دَامَتِ السَّمَاوَاتُ وَالْأَرْضُ إِلَّا مَا شَاءَ رَبُّكَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:107",
+   "ar": "فأما الذين شَقُوا في الدنيا لفساد عقيدتهم وسوء أعمالهم، فالنار مستقرهم، لهم فيها من شدة ما هم فيه من العذاب زفير وشهيق، وهما أشنع الأصوات وأقبحها، ماكثين في النار أبدًا ما دامت السموات والأرض، فلا ينقطع عذابهم ولا ينتهي، بل هو دائم مؤكَّد، إلا ما شاء ربك من إخراج عصاة الموحدين بعد مدَّة من مكثهم في النار. إن ربك -أيها الرسول- فعَّال لما يريد.",
+   "sentences": [
+    "Amma waɗanda suka yi shaƙawa a dũniya saboda ɓacin aƙidarsu da munanan ayyukansu, to wuta ce matabbatarsu; suna da ƙara da shesheƙa a cikinta saboda tsananin azabar da suke ciki – su ne mafi munin sautuka kuma mafi ƙazanta –, suna zaune a cikin wuta har abada, “matuƙar sammai da ƙasa sun dawwama, fãce abin da Ubangijinka Ya so” [Sũrar Hũd 11:107, ma'anar Alƙur'ãni ta Gummi] – azabarsu ba ta yankewa, ba ta kuma ƙarewa, dawwamammiya ce tabbatacciya; abin da Ubangijinka Ya so kuwa shi ne fitar da masu saɓo daga masu tauhidi bayan wani lokaci na zamansu a cikin wuta –.",
+    "Lalle Ubangijinka – ya Manzo – Yana aikata duk abin da Ya nufa."
+   ],
+   "text": "Amma waɗanda suka yi shaƙawa a dũniya saboda ɓacin aƙidarsu da munanan ayyukansu, to wuta ce matabbatarsu; suna da ƙara da shesheƙa a cikinta saboda tsananin azabar da suke ciki – su ne mafi munin sautuka kuma mafi ƙazanta –, suna zaune a cikin wuta har abada, “matuƙar sammai da ƙasa sun dawwama, fãce abin da Ubangijinka Ya so” [Sũrar Hũd 11:107, ma'anar Alƙur'ãni ta Gummi] – azabarsu ba ta yankewa, ba ta kuma ƙarewa, dawwamammiya ce tabbatacciya; abin da Ubangijinka Ya so kuwa shi ne fitar da masu saɓo daga masu tauhidi bayan wani lokaci na zamansu a cikin wuta –. Lalle Ubangijinka – ya Manzo – Yana aikata duk abin da Ya nufa.",
+   "backSentences": [
+    "As for those who were wretched in this world because of the corruption of their creed and the evil of their deeds, the Fire is their abode; they have in it groaning and gasping from the severity of the punishment they are in – the most hideous and ugliest of sounds –, staying in the Fire forever, \"for so long as skies and land last, save what your Lord has willed\" [11:107, translation of the meanings by Gummi] – their punishment is not cut off and does not end, it is lasting and certain; and what your Lord wills is taking out the disobedient among those who affirmed His oneness after a period of their stay in the Fire –.",
+    "Indeed your Lord – O Messenger – does whatever He intends."
+   ],
+   "backTranslation": "As for those who were wretched in this world because of the corruption of their creed and the evil of their deeds, the Fire is their abode; they have in it groaning and gasping from the severity of the punishment they are in – the most hideous and ugliest of sounds –, staying in the Fire forever, \"for so long as skies and land last, save what your Lord has willed\" [11:107, translation of the meanings by Gummi] – their punishment is not cut off and does not end, it is lasting and certain; and what your Lord wills is taking out the disobedient among those who affirmed His oneness after a period of their stay in the Fire –. Indeed your Lord – O Messenger – does whatever He intends.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.nar",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:107",
+     "sura": 11,
+     "aya": 107,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "matuƙar sammai da ƙasa sun dawwama, fãce abin da Ubangijinka Ya so",
+     "ar": "مَا دَامَتِ السَّمَاوَاتُ وَالْأَرْضُ إِلَّا مَا شَاءَ رَبُّكَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:108",
+   "ar": "وأما الذين رزقهم الله السعادة فيدخلون الجنة خالدين فيها ما دامت السموات والأرض، إلا الفريق الذي شاء الله تأخيره، وهم عصاة الموحدين، فإنهم يبقون في النار فترة من الزمن، ثم يخرجون منها إلى الجنة بمشيئة الله ورحمته، ويعطي ربك هؤلاء السعداء في الجنة عطاء غير مقطوع عنهم.",
+   "sentences": [
+    "Amma waɗanda Allah Ya azurta su da arziki, za su shiga Aljanna: “sunã a cikin Aljanna sunã madawwama, a cikinta, matuƙar sammai da ƙasa sun dawwama, fãce abin da Ubangijinka Ya so” [Sũrar Hũd 11:108, ma'anar Alƙur'ãni ta Gummi] – togewar ita ce ƙungiyar da Allah Ya so jinkirta ta, su ne masu saɓo daga masu tauhidi, suna zama a cikin wuta na wani lokaci, sa'an nan su fito daga cikinta zuwa Aljanna da nufin Allah da rahamarSa –; kuma Ubangijinka Yana ba waɗannan masu arziki kyauta a cikin Aljanna wadda ba a yanke ta daga gare su."
+   ],
+   "text": "Amma waɗanda Allah Ya azurta su da arziki, za su shiga Aljanna: “sunã a cikin Aljanna sunã madawwama, a cikinta, matuƙar sammai da ƙasa sun dawwama, fãce abin da Ubangijinka Ya so” [Sũrar Hũd 11:108, ma'anar Alƙur'ãni ta Gummi] – togewar ita ce ƙungiyar da Allah Ya so jinkirta ta, su ne masu saɓo daga masu tauhidi, suna zama a cikin wuta na wani lokaci, sa'an nan su fito daga cikinta zuwa Aljanna da nufin Allah da rahamarSa –; kuma Ubangijinka Yana ba waɗannan masu arziki kyauta a cikin Aljanna wadda ba a yanke ta daga gare su.",
+   "backSentences": [
+    "As for those whom Allah has granted happiness, they will enter Paradise: \"they are in Paradise, abiding in it, for so long as skies and land last, save what your Lord has willed\" [11:108, translation of the meanings by Gummi] – the exception is the group whom Allah willed to delay, who are the disobedient among those who affirmed His oneness; they stay in the Fire for a time, then come out of it into Paradise by the will of Allah and His mercy –; and your Lord gives these happy ones in Paradise a gift that is not cut off from them."
+   ],
+   "backTranslation": "As for those whom Allah has granted happiness, they will enter Paradise: \"they are in Paradise, abiding in it, for so long as skies and land last, save what your Lord has willed\" [11:108, translation of the meanings by Gummi] – the exception is the group whom Allah willed to delay, who are the disobedient among those who affirmed His oneness; they stay in the Fire for a time, then come out of it into Paradise by the will of Allah and His mercy –; and your Lord gives these happy ones in Paradise a gift that is not cut off from them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.nar",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:108",
+     "sura": 11,
+     "aya": 108,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sunã a cikin Aljanna sunã madawwama, a cikinta, matuƙar sammai da ƙasa sun dawwama, fãce abin da Ubangijinka Ya so",
+     "ar": "فَفِي الْجَنَّةِ خَالِدِينَ فِيهَا مَا دَامَتِ السَّمَاوَاتُ وَالْأَرْضُ إِلَّا مَا شَاءَ رَبُّكَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:109",
+   "ar": "فلا تكن -أيها الرسول- في شك من بطلان ما يعبد هؤلاء المشركون من قومك، ما يعبدون من الأوثان إلا مثل ما يعبد آباؤهم من قبل، وإنا لموفوهم ما وعدناهم تاما غير منقوص. وهذا توجيه لجميع الأمة، وإن كان لفظه موجهًا إلى الرسول صلى الله عليه وسلَّم.",
+   "sentences": [
+    "To kada ka kasance – ya Manzo – a cikin shakka game da ɓacin abin da waɗannan mushirikai na mutanenka suke bauta wa; “Bã su wata ibãda fãce kamar yadda ubanninsu ke aikatãwa a gabani. Kuma haƙĩƙa Mũ, Mãsu cika musu rabon su ne” [Sũrar Hũd 11:109, ma'anar Alƙur'ãni ta Gummi] – na gumaka; kuma lalle Mu za Mu cika musu abin da Muka yi musu alkawari cikakke ba tare da tauyewa ba –.",
+    "Wannan kuwa umarni ne ga dukkan al'umma, ko da yake an fuskantar da lafazinsa ga Manzo ﷺ."
+   ],
+   "text": "To kada ka kasance – ya Manzo – a cikin shakka game da ɓacin abin da waɗannan mushirikai na mutanenka suke bauta wa; “Bã su wata ibãda fãce kamar yadda ubanninsu ke aikatãwa a gabani. Kuma haƙĩƙa Mũ, Mãsu cika musu rabon su ne” [Sũrar Hũd 11:109, ma'anar Alƙur'ãni ta Gummi] – na gumaka; kuma lalle Mu za Mu cika musu abin da Muka yi musu alkawari cikakke ba tare da tauyewa ba –. Wannan kuwa umarni ne ga dukkan al'umma, ko da yake an fuskantar da lafazinsa ga Manzo ﷺ.",
+   "backSentences": [
+    "So do not be – O Messenger – in doubt about the falsehood of what these polytheists of your people worship; \"They have no worship but the like of what their forefathers did earlier. And truly We, We are the ones who will make full their portion\" [11:109, translation of the meanings by Gummi] – of idols; and indeed We will pay them in full what We promised them, complete, undiminished –.",
+    "And this is a direction to the whole nation, even though its wording is addressed to the Messenger ﷺ."
+   ],
+   "backTranslation": "So do not be – O Messenger – in doubt about the falsehood of what these polytheists of your people worship; \"They have no worship but the like of what their forefathers did earlier. And truly We, We are the ones who will make full their portion\" [11:109, translation of the meanings by Gummi] – of idols; and indeed We will pay them in full what We promised them, complete, undiminished –. And this is a direction to the whole nation, even though its wording is addressed to the Messenger ﷺ.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:109",
+     "sura": 11,
+     "aya": 109,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Bã su wata ibãda fãce kamar yadda ubanninsu ke aikatãwa a gabani. Kuma haƙĩƙa Mũ, Mãsu cika musu rabon su ne",
+     "ar": "مَا يَعْبُدُونَ إِلَّا كَمَا يَعْبُدُ آبَاؤُهُم مِّن قَبْلُ ۚ وَإِنَّا لَمُوَفُّوهُمْ نَصِيبَهُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:12:1",
    "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
