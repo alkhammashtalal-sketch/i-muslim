@@ -5768,6 +5768,155 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "3667:sharh",
+   "hadith": "3667",
+   "field": "sharh",
+   "ar": "معنى هذا الحديث: أن الله تعالى إذا أراد خيرًا بأمة من الأمم قبض نبيها، وبقيت أمته بعده فيكون فرطها في الجنة، ويكون هو الشفيع لهذه الأمة.\nوأصل الفرط: هو الذي يتقدم الواردين ليهيئ لهم ما يحتاجون إليه عند نزولهم في منازلهم ثم استعمل للشفيع فيمن خلفه.\nوفي الحديث الآخر: قال صلى الله عليه وسلم : \"أنا فرطكم على الحوض\". أي: سابقكم لأرتاد لكم الماء.\n\"وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر\" كما وقع لنوح -عليه الصلاة والسلام- مع قومه وغيره من الأنبياء.\nفهنا النبي صلى الله عليه وسلم كأنه يخبرهم عن رحمة رب العالمين بهذه الأمة، وهو رحمة مهداة إلى هذه الأمة -صلوات الله وسلامه عليه-، فالله عز وجل قال: (وما أرسلناك إلا رحمة للعالمين)، وقد وعَدَ الله هذه الأمة ألا يعذبهم وهو فيهم صلى الله عليه وسلم ، وزادهم من فضله وكرمه، فقال تعالى : (وما كان الله ليعذبهم وأنت فيهم وما كان الله معذبهم وهم يستغفرون).",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3667",
+   "sentences": [
+    "Ma'anar wannan hadisin: cewa Allah Maɗaukakin Sarki idan Ya nufi alheri ga wata al'umma daga cikin al'ummai, sai Ya karɓi ran Annabinta, al'ummarsa ta wanzu bayansa, sai ya zama mai gabatar musu a Aljanna, kuma shi ne mai ceto ga wannan al'umma.",
+    "Asalin kalmar farad kuwa: shi ne wanda yake gabatar da masu zuwa domin ya shirya musu abin da suke buƙata lokacin saukarsu a masaukansu, sannan aka yi amfani da shi ga mai ceto a kan waɗanda ya bari a bayansa.",
+    "A cikin wani hadisin kuma, ya ce tsira da amincin Allah su tabbata agare shi: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171).",
+    "Wato: wanda zai riga ku domin ya nemo muku ruwa.",
+    "«وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر», kamar yadda ya faru ga Nuhu, tsira da aminci su tabbata agare shi, tare da mutanensa, da waninsa daga cikin annabawa.",
+    "Anan Annabi tsira da amincin Allah su tabbata agare shi kamar yana ba su labari ne game da rahamar Ubangijin talikai ga wannan al'umma, kuma shi rahama ce da aka yi kyautarta ga wannan al'umma, tsira da amincin Allah su tabbata agare shi; Allah Mai girma da ɗaukaka Ya ce: \"Kuma ba Mu aike ka ba fãce dõmin wata rahama ga talikai.\" [21:107], kuma Allah Ya yi wa wannan al'umma alkawarin ba zai azabtar da su ba alhali shi yana cikinsu tsira da amincin Allah su tabbata agare shi, kuma Ya ƙara musu daga falalarsa da karamcinsa, sai Maɗaukakin Sarki Ya ce: \"Kuma Allah bai kasance Yanã yi musu azãba ba alhãli kuwa kai kanã cikinsu,[1] kuma Allah bai kasance Mai yi musu azãba ba alhãli kuwa sunã yin istigfãri.\" [8:33]."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": "Ma'anar wannan hadisin: cewa Allah Maɗaukakin Sarki idan Ya nufi alheri ga wata al'umma daga cikin al'ummai, sai Ya karɓi ran Annabinta, al'ummarsa ta wanzu bayansa, sai ya zama mai gabatar musu a Aljanna, kuma shi ne mai ceto ga wannan al'umma.\n\nAsalin kalmar farad kuwa: shi ne wanda yake gabatar da masu zuwa domin ya shirya musu abin da suke buƙata lokacin saukarsu a masaukansu, sannan aka yi amfani da shi ga mai ceto a kan waɗanda ya bari a bayansa.\n\nA cikin wani hadisin kuma, ya ce tsira da amincin Allah su tabbata agare shi: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171). Wato: wanda zai riga ku domin ya nemo muku ruwa.\n\n«وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر», kamar yadda ya faru ga Nuhu, tsira da aminci su tabbata agare shi, tare da mutanensa, da waninsa daga cikin annabawa.\n\nAnan Annabi tsira da amincin Allah su tabbata agare shi kamar yana ba su labari ne game da rahamar Ubangijin talikai ga wannan al'umma, kuma shi rahama ce da aka yi kyautarta ga wannan al'umma, tsira da amincin Allah su tabbata agare shi; Allah Mai girma da ɗaukaka Ya ce: \"Kuma ba Mu aike ka ba fãce dõmin wata rahama ga talikai.\" [21:107], kuma Allah Ya yi wa wannan al'umma alkawarin ba zai azabtar da su ba alhali shi yana cikinsu tsira da amincin Allah su tabbata agare shi, kuma Ya ƙara musu daga falalarsa da karamcinsa, sai Maɗaukakin Sarki Ya ce: \"Kuma Allah bai kasance Yanã yi musu azãba ba alhãli kuwa kai kanã cikinsu,[1] kuma Allah bai kasance Mai yi musu azãba ba alhãli kuwa sunã yin istigfãri.\" [8:33].",
+   "backSentences": [
+    "The meaning of this hadith: that Allah the Exalted, when He wills good for a nation among the nations, takes its prophet, and his nation remains after him, so he is its forerunner in Paradise, and he is the intercessor for this nation.",
+    "The origin of farat: he is the one who goes ahead of those arriving to prepare for them what they need when they stop at their halting places; then it was used for the intercessor for those he left behind.",
+    "And in the other hadith he said, peace and blessings of Allah be upon him: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171).",
+    "That is: your forerunner, to seek out water for you.",
+    "«وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر», as happened to Nuh, blessings and peace be upon him, with his people, and to others of the prophets.",
+    "Here the Prophet, peace and blessings of Allah be upon him, is as if telling them of the mercy of the Lord of the worlds to this nation, and he is a mercy gifted to this nation, the blessings and peace of Allah be upon him; Allah, Mighty and Majestic, said: \"And We have not sent you except as a mercy to the worlds\" [21:107]; and Allah promised this nation not to punish them while he is among them, peace and blessings of Allah be upon him, and gave them more of His bounty and generosity, so the Exalted said: \"And Allah would not punish them while you are among them, and Allah would not punish them while they seek forgiveness\" [8:33]."
+   ],
+   "backTranslation": "The meaning of this hadith: that Allah the Exalted, when He wills good for a nation among the nations, takes its prophet, and his nation remains after him, so he is its forerunner in Paradise, and he is the intercessor for this nation. The origin of farat: he is the one who goes ahead of those arriving to prepare for them what they need when they stop at their halting places; then it was used for the intercessor for those he left behind. And in the other hadith he said, peace and blessings of Allah be upon him: «أنا فرطكم على الحوض» (HadeethEnc 65171, https://hadeethenc.com/ar/browse/hadith/65171). That is: your forerunner, to seek out water for you. «وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر», as happened to Nuh, blessings and peace be upon him, with his people, and to others of the prophets. Here the Prophet, peace and blessings of Allah be upon him, is as if telling them of the mercy of the Lord of the worlds to this nation, and he is a mercy gifted to this nation, the blessings and peace of Allah be upon him; Allah, Mighty and Majestic, said: \"And We have not sent you except as a mercy to the worlds\" [21:107]; and Allah promised this nation not to punish them while he is among them, peace and blessings of Allah be upon him, and gave them more of His bounty and generosity, so the Exalted said: \"And Allah would not punish them while you are among them, and Allah would not punish them while they seek forgiveness\" [8:33].",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.jannah",
+    "s.nabi",
+    "s.saw",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "وإذا أراد هلاك أمة عذبها ونبيها حي، فأهلكها وهو حي ينظر"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "وما أرسلناك إلا رحمة للعالمين",
+     "sura": 21,
+     "aya": 107,
+     "whole": true,
+     "sourceKey": "hausa_gummi",
+     "text": "Kuma ba Mu aike ka ba fãce dõmin wata rahama ga talikai."
+    },
+    {
+     "ar": "وما كان الله ليعذبهم وأنت فيهم وما كان الله معذبهم وهم يستغفرون",
+     "sura": 8,
+     "aya": 33,
+     "whole": true,
+     "sourceKey": "hausa_gummi",
+     "text": "Kuma Allah bai kasance Yanã yi musu azãba ba alhãli kuwa kai kanã cikinsu,[1] kuma Allah bai kasance Mai yi musu azãba ba alhãli kuwa sunã yin istigfãri."
+    }
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "source": "HadeethEnc",
+     "hadith": "65171",
+     "ar": "أنا فرطكم على الحوض",
+     "url": "https://hadeethenc.com/ar/browse/hadith/65171"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet Nuh), rendered by the blessing formula, not «salla»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3667:benefits",
+   "hadith": "3667",
+   "field": "benefits",
+   "ar": [
+    "رحمة الله بهذه الأمة المحمدية زادها الله شرفًا؛ فإنها أمة مرحومة، حيث قبض نبيها قبلها.",
+    "اهتمام الأنبياء بأقوامهم وحرصهم على رعايتهم وإصلاح شؤونهم.",
+    "تعذيب الكفار وإهلاكهم فيه إقرار عين الأنبياء وأتباعهم.",
+    "فيه تطييب لقلب الرسول -صلى الله عليه  وسلم- الذي دعا قومه إلى الخير، فقابلوه بالكفر.",
+    "هلاك من كذب رسل الله ولم يتبع ما جاءوا به من الحق.",
+    "نصرة الله تعالى للمظلوم ولو بعد حين، (حتى إذا استيأس الرسل وظنوا أنهم قد كذبوا جاءهم نصرنا) الآية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3667",
+   "sentences": [
+    "Rahamar Allah ga wannan al'umma ta Muhammadu, Allah Ya ƙara mata daraja;",
+    "domin ita al'umma ce da aka yi wa rahama, inda aka karɓi ran Annabinta kafin ita.",
+    "Kulawar annabawa da mutanensu da kwaɗayinsu wajen kula da su da gyara al'amuransu.",
+    "Azabtar da kafirai da halaka su akwai sanyaya idanun annabawa da mabiyansu a cikinsa.",
+    "A cikinsa akwai faranta zuciyar Manzo tsira da amincin Allah su tabbata agare shi, wanda ya kira mutanensa zuwa ga alheri, sai suka tarbe shi da kafirci.",
+    "Halakar wanda ya ƙaryata manzannin Allah bai bi abin da suka zo da shi na gaskiya ba.",
+    "Taimakon Allah Maɗaukakin Sarki ga wanda aka zalunta ko da bayan wani lokaci ne: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110], har zuwa ƙarshen ayar."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Rahamar Allah ga wannan al'umma ta Muhammadu, Allah Ya ƙara mata daraja; domin ita al'umma ce da aka yi wa rahama, inda aka karɓi ran Annabinta kafin ita.",
+    "Kulawar annabawa da mutanensu da kwaɗayinsu wajen kula da su da gyara al'amuransu.",
+    "Azabtar da kafirai da halaka su akwai sanyaya idanun annabawa da mabiyansu a cikinsa.",
+    "A cikinsa akwai faranta zuciyar Manzo tsira da amincin Allah su tabbata agare shi, wanda ya kira mutanensa zuwa ga alheri, sai suka tarbe shi da kafirci.",
+    "Halakar wanda ya ƙaryata manzannin Allah bai bi abin da suka zo da shi na gaskiya ba.",
+    "Taimakon Allah Maɗaukakin Sarki ga wanda aka zalunta ko da bayan wani lokaci ne: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110], har zuwa ƙarshen ayar."
+   ],
+   "backSentences": [
+    "Allah's mercy to this nation of Muhammad, may Allah increase it in honour;",
+    "for it is a nation shown mercy, in that its prophet was taken before it.",
+    "The prophets' concern for their peoples and their eagerness to look after them and set their affairs right.",
+    "In the punishment and destruction of the disbelievers is the comfort of the eyes of the prophets and their followers.",
+    "In it is comforting the heart of the Messenger, peace and blessings of Allah be upon him, who called his people to good and they met him with disbelief.",
+    "The destruction of whoever denied the messengers of Allah and did not follow the truth they brought.",
+    "Allah the Exalted's help for the wronged even after a while: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110], to the end of the ayah."
+   ],
+   "backTranslation": "Allah's mercy to this nation of Muhammad, may Allah increase it in honour; for it is a nation shown mercy, in that its prophet was taken before it. The prophets' concern for their peoples and their eagerness to look after them and set their affairs right. In the punishment and destruction of the disbelievers is the comfort of the eyes of the prophets and their followers. In it is comforting the heart of the Messenger, peace and blessings of Allah be upon him, who called his people to good and they met him with disbelief. The destruction of whoever denied the messengers of Allah and did not follow the truth they brought. Allah the Exalted's help for the wronged even after a while: (ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā) [12:110], to the end of the ayah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.rasul",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "حتى إذا استيأس الرسل وظنوا أنهم قد كذبوا جاءهم نصرنا",
+     "sura": 12,
+     "aya": 110,
+     "whole": false,
+     "translit": "ḥattā idhā istay'asa ar-rusulu wa ẓannū annahum qad kudhibū jā'ahum naṣrunā"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
@@ -5830,6 +5979,22 @@
   {
    "id": "3597:sharh",
    "reason": "Sentence 5 brings two other narrations in quotation marks, «ألا بَلِّغوا عنَّا قوْمَنا أنا قد لقِيْنَا ربَّنا فَرَضِي عنَّا وأرضَانا» and, from al-Bukhari, «أنهم قد لقوا ربهم، فرَضِى عنهم وأرضاهم», which stand word for word in no HadeethEnc Arabic text in our data: reports with no number here; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3656:sharh",
+   "reason": "Sentence 2 quotes «ما من مسلم يذنب ذنبًا ثم يتوضأ فيصلي ركعتين ثم يستغفر الله تعالى لذلك الذنب إلا غفر له» as «الحديث الآخر» (our data has only 65063, another wording: «ما من رجل يذنب ذنبا، ثم يقوم فيتطهر…»; the checker gives no note on it), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3656:benefits",
+   "reason": "Benefit 4 gives, unquoted, the hadith «ما خلا رجل بامرأة إلا والشيطان ثالثهما» (the narration «لا يخلون رجل بامرأة إلا كان ثالثهما الشيطان»), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3658:sharh",
+   "reason": "Sentence 2 quotes in brackets Anas's words «ولم يسأله عنه» from another narration of the story (not in the hadith's text in our data, nor in 65316), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3658:benefits",
+   "reason": "Benefit 6 quotes in brackets «لم يكن الرفق في شيء إلا زانه وما نُزع من شيء إلا شانه» (our data has only 5796, another wording: «إن الرفق لا يكون في شيء إلا زانه، ولا ينزع من شيء إلا شانه»; the checker gives no note on it), which stands word for word in no HadeethEnc Arabic text in our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
