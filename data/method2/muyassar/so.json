@@ -13373,14 +13373,14 @@
    "ar": "وإذا سلَّم عليكم المسلم فردُّوا عليه بأفضل مما سلَّم لفظًا وبشاشةً، أو ردوا عليه بمثل ما سلَّم، ولكل ثوابه وجزاؤه. إن الله تعالى كان على كل شيء مجازيًا.",
    "sentences": [
     "Marka Muslimku idin salaamo, ugu jawaaba mid ka wanaagsan wuxuu idiin salaamay xagga erayga iyo wejiga furan, ama ugu jawaaba wixii la mid ah wuxuu idiin salaamay; mid kastaana wuxuu leeyahay ajarkiisa iyo abaalkiisa.",
-    "“Hubaal, Alle waa wax kasta” [An-Nisaa 4:86, tarjumaadda macnaha ee Yacob] – Sarreeyaha ah – Abaalmariye."
+    "“Hubaal, Alle waa wax kasta Xisaabiye (Kaafiye)” [An-Nisaa 4:86, tarjumaadda macnaha ee Yacob]: Alle – Sarreeyaha ah – wax kasta wuu ka abaal marin doonaa."
    ],
-   "text": "Marka Muslimku idin salaamo, ugu jawaaba mid ka wanaagsan wuxuu idiin salaamay xagga erayga iyo wejiga furan, ama ugu jawaaba wixii la mid ah wuxuu idiin salaamay; mid kastaana wuxuu leeyahay ajarkiisa iyo abaalkiisa. “Hubaal, Alle waa wax kasta” [An-Nisaa 4:86, tarjumaadda macnaha ee Yacob] – Sarreeyaha ah – Abaalmariye.",
+   "text": "Marka Muslimku idin salaamo, ugu jawaaba mid ka wanaagsan wuxuu idiin salaamay xagga erayga iyo wejiga furan, ama ugu jawaaba wixii la mid ah wuxuu idiin salaamay; mid kastaana wuxuu leeyahay ajarkiisa iyo abaalkiisa. “Hubaal, Alle waa wax kasta Xisaabiye (Kaafiye)” [An-Nisaa 4:86, tarjumaadda macnaha ee Yacob]: Alle – Sarreeyaha ah – wax kasta wuu ka abaal marin doonaa.",
    "backSentences": [
     "When the Muslim greets you, respond to him with better than what he greeted you with, in wording and a cheerful face, or respond to him with the like of what he greeted you with; and each has his reward and his recompense.",
-    "\"Surely, Allah is to everything\" [4:86, translation of the meanings by Yacob] – the Exalted – a Recompenser."
+    "\"Surely, Allah is over every thing a Reckoner (Sufficient)\" [4:86, translation of the meanings by Yacob]: Allah – the Exalted – will recompense every thing."
    ],
-   "backTranslation": "When the Muslim greets you, respond to him with better than what he greeted you with, in wording and a cheerful face, or respond to him with the like of what he greeted you with; and each has his reward and his recompense. \"Surely, Allah is to everything\" [4:86, translation of the meanings by Yacob] – the Exalted – a Recompenser.",
+   "backTranslation": "When the Muslim greets you, respond to him with better than what he greeted you with, in wording and a cheerful face, or respond to him with the like of what he greeted you with; and each has his reward and his recompense. \"Surely, Allah is over every thing a Reckoner (Sufficient)\" [4:86, translation of the meanings by Yacob]: Allah – the Exalted – will recompense every thing.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -13392,8 +13392,8 @@
      "aya": 86,
      "sourceKey": "somali_yacob",
      "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Hubaal, Alle waa wax kasta",
-     "ar": "إِنَّ اللَّهَ كَانَ عَلَىٰ كُلِّ شَيْءٍ",
+     "text": "Hubaal, Alle waa wax kasta Xisaabiye (Kaafiye)",
+     "ar": "إِنَّ اللَّهَ كَانَ عَلَىٰ كُلِّ شَيْءٍ حَسِيبًا",
      "span": true
     }
    ],
@@ -13494,6 +13494,236 @@
    "glossaryTerms": [
     "m.iman",
     "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:94",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه إذا خرجتم في الأرض مجاهدين في سبيل الله فكونوا على بينة مما تأتون وتتركون، ولا تنفوا الإيمان عمن بدا منه شيء من علامات الإسلام ولم يقاتلكم؛ لاحتمال أن يكون مؤمنًا يخفي إيمانه، طالبين بذلك متاع الحياة الدنيا، والله تعالى عنده من الفضل والعطاء ما يغنيكم به، كذلك كنتم في بدء الإسلام تخفون إيمانكم عن قومكم من المشركين فمَنَّ الله عليكم، وأعزَّكم بالإيمان والقوة، فكونوا على بيِّنة ومعرفة في أموركم. إن الله تعالى عليم بكل أعمالكم، مطَّلع على دقائق أموركم، وسيجازيكم عليها.",
+   "sentences": [
+    "Kuwa rumeeyow Alle iyo Rasuulkiisa oo ku camal falay sharcigiisa, markaad dhulka u baxdaan idinkoo jihaad ku jira Jidka Alle, caddeyn ku yeesha waxaad fashaan iyo waxaad ka tagtaan, hana ka diidina iimaanka qofkii ay ka muuqato calaamad ka mid ah calaamadaha Islaamka oo aan idin la dagaallamin;",
+    "maadaama laga yaabo inuu yahay mu’min qarinaya iimaankiisa, idinkoo arrintaas ku doonaya raaxada nolosha adduunka; Alle – Sarreeyaha ah – agtiisa waxaa yaal fadli iyo deeq idinku filan; sidaas oo kale ayaad ahaydeen bilowgii Islaamka, idinkoo iimaankiinna ka qarinaya qoomkiinna mushrikiinta ah, markaasuu Alle idinku manneystay, oo idinku sharfay iimaan iyo xoog; ee caddeyn iyo aqoon ku yeesha arrimihiinna.",
+    "Hubaal Alle – Sarreeyaha ah – wuu og yahay camalladiinna oo dhan, wuu la socdaa faahfaahinta arrimihiinna, wuuna idinka abaal marin doonaa."
+   ],
+   "text": "Kuwa rumeeyow Alle iyo Rasuulkiisa oo ku camal falay sharcigiisa, markaad dhulka u baxdaan idinkoo jihaad ku jira Jidka Alle, caddeyn ku yeesha waxaad fashaan iyo waxaad ka tagtaan, hana ka diidina iimaanka qofkii ay ka muuqato calaamad ka mid ah calaamadaha Islaamka oo aan idin la dagaallamin; maadaama laga yaabo inuu yahay mu’min qarinaya iimaankiisa, idinkoo arrintaas ku doonaya raaxada nolosha adduunka; Alle – Sarreeyaha ah – agtiisa waxaa yaal fadli iyo deeq idinku filan; sidaas oo kale ayaad ahaydeen bilowgii Islaamka, idinkoo iimaankiinna ka qarinaya qoomkiinna mushrikiinta ah, markaasuu Alle idinku manneystay, oo idinku sharfay iimaan iyo xoog; ee caddeyn iyo aqoon ku yeesha arrimihiinna. Hubaal Alle – Sarreeyaha ah – wuu og yahay camalladiinna oo dhan, wuu la socdaa faahfaahinta arrimihiinna, wuuna idinka abaal marin doonaa.",
+   "backSentences": [
+    "O you who have believed Allah and His Messenger and acted by His law, when you go out in the land waging jihad in the way of Allah, have clear proof in what you do and what you leave, and do not deny faith to one from whom a sign of the signs of Islam appears and who does not fight you;",
+    "since he may be a believer hiding his faith, while you seek by that the enjoyment of the life of this world; with Allah – the Exalted – there is favour and giving sufficient for you; so were you at the beginning of Islam, hiding your faith from your people the associators, then Allah bestowed favour upon you, and honoured you with faith and strength; so have clear proof and knowledge in your affairs.",
+    "Surely Allah – the Exalted – knows all your deeds, He follows the details of your affairs, and He will recompense you for them."
+   ],
+   "backTranslation": "O you who have believed Allah and His Messenger and acted by His law, when you go out in the land waging jihad in the way of Allah, have clear proof in what you do and what you leave, and do not deny faith to one from whom a sign of the signs of Islam appears and who does not fight you; since he may be a believer hiding his faith, while you seek by that the enjoyment of the life of this world; with Allah – the Exalted – there is favour and giving sufficient for you; so were you at the beginning of Islam, hiding your faith from your people the associators, then Allah bestowed favour upon you, and honoured you with faith and strength; so have clear proof and knowledge in your affairs. Surely Allah – the Exalted – knows all your deeds, He follows the details of your affairs, and He will recompense you for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.islam",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:95",
+   "ar": "لا يتساوى المتخلفون عن الجهاد في سبيل الله -غير أصحاب الأعذار منهم- والمجاهدون في سبيل الله، بأموالهم وأنفسهم، فضَّل الله تعالى المجاهدين على القاعدين، ورفع منزلتهم درجة عالية في الجنة، وقد وعد الله كلا من المجاهدين بأموالهم وأنفسهم والقاعدين من أهل الأعذار الجنة لِما بذلوا وضحَّوا في سبيل الحق، وفضَّل الله تعالى المجاهدين على القاعدين ثوابًا جزيلا.",
+   "sentences": [
+    "Ma sinna kuwa ka fadhiya jihaadka Jidka Alle – marka laga reebo kuwa cudurdaarka leh oo ka mid ah – “iyo kuwa kula jihaad gala Jidka Alle maalkooda iyo nafahoodaba” [An-Nisaa 4:95, tarjumaadda macnaha ee Yacob]; “Alle wuxuu ka yeelay kuwa kula jihaad gala” [An-Nisaa 4:95, tarjumaadda macnaha ee Yacob] inay dheeraadaan kuwa fadhiya, oo wuxuu darajadooda kor ugu qaaday daraja sare oo Jannada ah; Alle wuxuu u ballan qaaday mid kasta oo ka mid ah kuwa ku jihaada maalkooda iyo nafahooda iyo kuwa fadhiya ee cudurdaarka leh Jannada, waxay bixiyeen oo ay u hureen Jidka xaqa darteed; Alle – Sarreeyaha ah – wuxuu kuwa jihaada uga fadilay kuwa fadhiya ajar aad u badan."
+   ],
+   "text": "Ma sinna kuwa ka fadhiya jihaadka Jidka Alle – marka laga reebo kuwa cudurdaarka leh oo ka mid ah – “iyo kuwa kula jihaad gala Jidka Alle maalkooda iyo nafahoodaba” [An-Nisaa 4:95, tarjumaadda macnaha ee Yacob]; “Alle wuxuu ka yeelay kuwa kula jihaad gala” [An-Nisaa 4:95, tarjumaadda macnaha ee Yacob] inay dheeraadaan kuwa fadhiya, oo wuxuu darajadooda kor ugu qaaday daraja sare oo Jannada ah; Alle wuxuu u ballan qaaday mid kasta oo ka mid ah kuwa ku jihaada maalkooda iyo nafahooda iyo kuwa fadhiya ee cudurdaarka leh Jannada, waxay bixiyeen oo ay u hureen Jidka xaqa darteed; Alle – Sarreeyaha ah – wuxuu kuwa jihaada uga fadilay kuwa fadhiya ajar aad u badan.",
+   "backSentences": [
+    "Not equal are those who stay back from jihad in the way of Allah – except those of them who have excuses – \"and those who go to jihad in the Path of Allah with their property and their selves both\" [4:95, translation of the meanings by Yacob]; \"Allah made those who go to jihad\" [4:95, translation of the meanings by Yacob] exceed those who stay, and raised their rank a high degree in the Garden; Allah has promised each of those who wage jihad with their wealth and selves and those who stay who have excuses the Garden, for what they gave and sacrificed for the way of the truth; and Allah – the Exalted – has preferred those who wage jihad over those who stay with a very abundant reward."
+   ],
+   "backTranslation": "Not equal are those who stay back from jihad in the way of Allah – except those of them who have excuses – \"and those who go to jihad in the Path of Allah with their property and their selves both\" [4:95, translation of the meanings by Yacob]; \"Allah made those who go to jihad\" [4:95, translation of the meanings by Yacob] exceed those who stay, and raised their rank a high degree in the Garden; Allah has promised each of those who wage jihad with their wealth and selves and those who stay who have excuses the Garden, for what they gave and sacrificed for the way of the truth; and Allah – the Exalted – has preferred those who wage jihad over those who stay with a very abundant reward.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:95",
+     "sura": 4,
+     "aya": 95,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "iyo kuwa kula jihaad gala Jidka Alle maalkooda iyo nafahoodaba",
+     "ar": "وَالْمُجَاهِدُونَ فِي سَبِيلِ اللَّهِ بِأَمْوَالِهِمْ وَأَنفُسِهِمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:95",
+     "sura": 4,
+     "aya": 95,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle wuxuu ka yeelay kuwa kula jihaad gala",
+     "ar": "فَضَّلَ اللَّهُ الْمُجَاهِدِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:96",
+   "ar": "هذا الثواب الجزيل منازل عالية في الجنات من الله تعالى لخاصة عباده المجاهدين في سبيله، ومغفرة لذنوبهم ورحمة واسعة ينعمون فيها. وكان الله غفورًا لمن تاب إليه وأناب، رحيمًا بأهل طاعته، المجاهدين في سبيله.",
+   "sentences": [
+    "Abaalkan weyn waa darajooyin sare oo Jannooyinka ah oo ka yimid Alle – Sarreeyaha ah –, oo u gaar ah addoomadiisa ku jihaada Jidkiisa, iyo denbi dhaaf denbiyadooda, iyo naxariis ballaaran oo ay ku nicmaysan yihiin.",
+    "Alle waa Denbi Dhaaf Badane qofkii u toobad keena oo u soo noqda, waana Naxariis Badan u ah kuwa adeeca ee ku jihaada Jidkiisa."
+   ],
+   "text": "Abaalkan weyn waa darajooyin sare oo Jannooyinka ah oo ka yimid Alle – Sarreeyaha ah –, oo u gaar ah addoomadiisa ku jihaada Jidkiisa, iyo denbi dhaaf denbiyadooda, iyo naxariis ballaaran oo ay ku nicmaysan yihiin. Alle waa Denbi Dhaaf Badane qofkii u toobad keena oo u soo noqda, waana Naxariis Badan u ah kuwa adeeca ee ku jihaada Jidkiisa.",
+   "backSentences": [
+    "This abundant reward is high degrees in the Gardens from Allah – the Exalted –, special to His servants who wage jihad in His way, and forgiveness of their sins, and a wide mercy in which they enjoy bliss.",
+    "And Allah is Much-Forgiving to whoever repents to Him and turns back, and He is Most Merciful to those who obey, who wage jihad in His way."
+   ],
+   "backTranslation": "This abundant reward is high degrees in the Gardens from Allah – the Exalted –, special to His servants who wage jihad in His way, and forgiveness of their sins, and a wide mercy in which they enjoy bliss. And Allah is Much-Forgiving to whoever repents to Him and turns back, and He is Most Merciful to those who obey, who wage jihad in His way.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:98",
+   "ar": "ويعذر من ذاك المصير العجزة من الرجال والنساء والصغار الذين لا يقدرون على دفع القهر والظلم عنهم، ولا يعرفون طريقًا يخلصهم مما هم فيه من المعاناة.",
+   "sentences": [
+    "Hoygaas waxaa laga cudurdaaray kuwa tabarta daran ee ka mid ah ragga iyo dumarka iyo carruurta, ee aan awoodin inay iska celiyaan cadaadiska iyo dulmiga, oo aan aqoon jid ka samatabixiya dhibta ay ku sugan yihiin."
+   ],
+   "text": "Hoygaas waxaa laga cudurdaaray kuwa tabarta daran ee ka mid ah ragga iyo dumarka iyo carruurta, ee aan awoodin inay iska celiyaan cadaadiska iyo dulmiga, oo aan aqoon jid ka samatabixiya dhibta ay ku sugan yihiin.",
+   "backSentences": [
+    "Excused from that destination are the weak among the men, the women and the children, who are not able to push away oppression and injustice from themselves, and do not know a way that would save them from the hardship they are in."
+   ],
+   "backTranslation": "Excused from that destination are the weak among the men, the women and the children, who are not able to push away oppression and injustice from themselves, and do not know a way that would save them from the hardship they are in.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:99",
+   "ar": "فهؤلاء الضعفاء هم الذين يُرجى لهم من الله تعالى العفو؛ لعلمه تعالى بحقيقة أمرهم. وكان الله عفوًا غفورًا.",
+   "sentences": [
+    "Kuwan tabarta daran ayaa ah kuwa laga rajeynayo cafiska Alle – Sarreeyaha ah –;",
+    "maadaama uu – Sarreeyaha ah – og yahay xaqiiqada arrintooda.",
+    "Alle wuxuu ahaa Cafis Badane, Denbi Dhaaf Badan."
+   ],
+   "text": "Kuwan tabarta daran ayaa ah kuwa laga rajeynayo cafiska Alle – Sarreeyaha ah –; maadaama uu – Sarreeyaha ah – og yahay xaqiiqada arrintooda. Alle wuxuu ahaa Cafis Badane, Denbi Dhaaf Badan.",
+   "backSentences": [
+    "These weak ones are those for whom pardon is hoped from Allah – the Exalted –;",
+    "since He – the Exalted – knows the truth of their matter.",
+    "And Allah has been Much-Pardoning, Much-Forgiving."
+   ],
+   "backTranslation": "These weak ones are those for whom pardon is hoped from Allah – the Exalted –; since He – the Exalted – knows the truth of their matter. And Allah has been Much-Pardoning, Much-Forgiving.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:100",
+   "ar": "ومَن يخرج من أرض الشرك إلى أرض الإسلام فرارًا بدينه، راجيًا فضل ربه، قاصدًا نصرة دينه، يجد في الأرض مكانًا ومتحولا ينعم فيه بما يكون سببًا في قوته وذلة أعدائه، مع السعة في رزقه وعيشه، ومن يخرج من بيته قاصدًا نصرة دين الله ورسوله صلى الله عليه وسلم، وإعلاء كلمة الله، ثم يدركه الموت قبل بلوغه مقصده، فقد ثبت له جزاء عمله على الله، فضلا منه وإحسانًا. وكان الله غفورًا رحيمًا بعباده.",
+   "sentences": [
+    "Qofkii ka soo guura dhulka shirkiga una guura dhulka Islaamka isagoo diintiisa la cararaya, rajaynaya fadliga Rabbigiis, ulajeedana gargaarka diintiisa, wuxuu dhulka ka heli meel iyo goob uu u guuro oo uu ku helo waxa sabab u noqda xooggiisa iyo dullinimada cadawgiisa, iyo ballaadhinta risiqiisa iyo noloshiisa; qofkii ka soo baxa gurigiisa isagoo ulajeeda gargaarka diinta Alle iyo Rasuulkiisa ﷺ, iyo kor u qaadidda kalimadda Alle, oo markaas uu mowdku gaadho intaanu gaadhin ujeeddadiisa, abaalka camalkiisa wuxuu ku sugnaaday Alle, fadli iyo samafal xaggiisa ah.",
+    "Alle waa Denbi Dhaaf Badane, Naxariis Badan u ah addoomadiisa."
+   ],
+   "text": "Qofkii ka soo guura dhulka shirkiga una guura dhulka Islaamka isagoo diintiisa la cararaya, rajaynaya fadliga Rabbigiis, ulajeedana gargaarka diintiisa, wuxuu dhulka ka heli meel iyo goob uu u guuro oo uu ku helo waxa sabab u noqda xooggiisa iyo dullinimada cadawgiisa, iyo ballaadhinta risiqiisa iyo noloshiisa; qofkii ka soo baxa gurigiisa isagoo ulajeeda gargaarka diinta Alle iyo Rasuulkiisa ﷺ, iyo kor u qaadidda kalimadda Alle, oo markaas uu mowdku gaadho intaanu gaadhin ujeeddadiisa, abaalka camalkiisa wuxuu ku sugnaaday Alle, fadli iyo samafal xaggiisa ah. Alle waa Denbi Dhaaf Badane, Naxariis Badan u ah addoomadiisa.",
+   "backSentences": [
+    "Whoever moves out of the land of shirk to the land of Islam fleeing with his religion, hoping for the favour of his Lord, intending to support his religion, will find in the land a place and a spot to move to in which he finds what becomes a cause of his strength and of the humiliation of his enemy, with breadth in his provision and his living; and whoever goes out of his house intending to support the religion of Allah and His Messenger ﷺ, and to raise high the word of Allah, and then death reaches him before he reaches his aim, the reward of his deed has become established with Allah, as a favour and kindness from Him.",
+    "And Allah is Much-Forgiving, Most Merciful to His servants."
+   ],
+   "backTranslation": "Whoever moves out of the land of shirk to the land of Islam fleeing with his religion, hoping for the favour of his Lord, intending to support his religion, will find in the land a place and a spot to move to in which he finds what becomes a cause of his strength and of the humiliation of his enemy, with breadth in his provision and his living; and whoever goes out of his house intending to support the religion of Allah and His Messenger ﷺ, and to raise high the word of Allah, and then death reaches him before he reaches his aim, the reward of his deed has become established with Allah, as a favour and kindness from Him. And Allah is Much-Forgiving, Most Merciful to His servants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rabb",
+    "m.rasul",
+    "m.saw",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:102",
+   "ar": "وإذا كنت -أيها النبي- في ساحة القتال، فأردت أن تصلي بهم، فلتقم جماعة منهم معك للصلاة، وليأخذوا سلاحهم، فإذا سجد هؤلاء فلتكن الجماعة الأخرى من خلفكم في مواجهة عدوكم، وتتم الجماعة الأولى ركعتهم الثانية ويُسلِّمون، ثم تأتي الجماعة الأخرى التي لم تبدأ الصلاة فليأتموا بك في ركعتهم الأولى، ثم يكملوا بأنفسهم ركعتهم الثانية، وليحذروا مِن عدوهم وليأخذوا أسلحتهم. ودَّ الجاحدون لدين الله أن تغفُلوا عن سلاحكم وزادكم؛ ليحملوا عليكم حملة واحدة فيقضوا عليكم، ولا إثم عليكم حينئذ إن كان بكم أذى من مطر، أو كنتم في حال مرض، أن تتركوا أسلحتكم، مع أخذ الحذر. إن الله تعالى أعدَّ للجاحدين لدينه عذابًا يهينهم، ويخزيهم.",
+   "sentences": [
+    "Markaad – Nabiyow – joogto goobta dagaalka, oo aad doonto inaad la tukato, koox ka mid ah ha kula istaagto salaadda, oo ha sitaan hubkooda; markay kuwani sujuudaan, kooxda kale ha joogto gadaashiinna iyagoo ka soo horjeeda cadawgiinna, kooxda koowaadna ha dhammaystiraan rakcadooda labaad oo ha salaameen; dabadeed kooxda kale ee aan bilaabin salaadda ha timaaddo oo ha kula tukadeen adigoo hoggaaminaya rakcadooda koowaad, dabadeedna iyagu ha dhammaystiraan rakcadooda labaad, hana ka digtoonaadeen cadawgooda, oo ha sitaan hubkooda.",
+    "Kuwa diinta Alle diida waxay jeclaadeen inaad moogaataan hubkiinna iyo sahaydiinna;",
+    "si ay idiinku soo qaadaan weerar keliya oo ay idin baabi’iyaan; “Ma aha korkiinna wax eed ah” [An-Nisaa 4:102, tarjumaadda macnaha ee Yacob] markaas, “hadday idin haysato dhib roob ama aad tihiin kuwa buka” [An-Nisaa 4:102, tarjumaadda macnaha ee Yacob], inaad ka tagtaan hubkiinna, idinkoo digtoon.",
+    "Hubaal Alle – Sarreeyaha ah – wuxuu u diyaariyey kuwa diintiisa diida cadaab dulleysa oo ceebaysa."
+   ],
+   "text": "Markaad – Nabiyow – joogto goobta dagaalka, oo aad doonto inaad la tukato, koox ka mid ah ha kula istaagto salaadda, oo ha sitaan hubkooda; markay kuwani sujuudaan, kooxda kale ha joogto gadaashiinna iyagoo ka soo horjeeda cadawgiinna, kooxda koowaadna ha dhammaystiraan rakcadooda labaad oo ha salaameen; dabadeed kooxda kale ee aan bilaabin salaadda ha timaaddo oo ha kula tukadeen adigoo hoggaaminaya rakcadooda koowaad, dabadeedna iyagu ha dhammaystiraan rakcadooda labaad, hana ka digtoonaadeen cadawgooda, oo ha sitaan hubkooda. Kuwa diinta Alle diida waxay jeclaadeen inaad moogaataan hubkiinna iyo sahaydiinna; si ay idiinku soo qaadaan weerar keliya oo ay idin baabi’iyaan; “Ma aha korkiinna wax eed ah” [An-Nisaa 4:102, tarjumaadda macnaha ee Yacob] markaas, “hadday idin haysato dhib roob ama aad tihiin kuwa buka” [An-Nisaa 4:102, tarjumaadda macnaha ee Yacob], inaad ka tagtaan hubkiinna, idinkoo digtoon. Hubaal Alle – Sarreeyaha ah – wuxuu u diyaariyey kuwa diintiisa diida cadaab dulleysa oo ceebaysa.",
+   "backSentences": [
+    "When you – O Prophet – are on the field of battle, and you want to pray with them, let a group of them stand with you for the prayer, and let them carry their weapons; when these prostrate, let the other group be behind you, facing your enemy, and let the first group complete their second rak'ah and give the salam; then let the other group that has not begun the prayer come and pray with you while you lead their first rak'ah, then let them complete their second rak'ah by themselves, and let them be wary of their enemy, and carry their weapons.",
+    "Those who deny the religion of Allah would like you to be heedless of your weapons and your provisions;",
+    "so that they may launch on you a single attack and destroy you; \"And there is not upon you any blame\" [4:102, translation of the meanings by Yacob] then, \"if trouble from rain afflicts you or you are those who are sick\" [4:102, translation of the meanings by Yacob], that you leave your weapons, while being wary.",
+    "Surely Allah – the Exalted – has prepared for those who deny His religion a punishment that humiliates and disgraces."
+   ],
+   "backTranslation": "When you – O Prophet – are on the field of battle, and you want to pray with them, let a group of them stand with you for the prayer, and let them carry their weapons; when these prostrate, let the other group be behind you, facing your enemy, and let the first group complete their second rak'ah and give the salam; then let the other group that has not begun the prayer come and pray with you while you lead their first rak'ah, then let them complete their second rak'ah by themselves, and let them be wary of their enemy, and carry their weapons. Those who deny the religion of Allah would like you to be heedless of your weapons and your provisions; so that they may launch on you a single attack and destroy you; \"And there is not upon you any blame\" [4:102, translation of the meanings by Yacob] then, \"if trouble from rain afflicts you or you are those who are sick\" [4:102, translation of the meanings by Yacob], that you leave your weapons, while being wary. Surely Allah – the Exalted – has prepared for those who deny His religion a punishment that humiliates and disgraces.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.salah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:102",
+     "sura": 4,
+     "aya": 102,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ma aha korkiinna wax eed ah",
+     "ar": "وَلَا جُنَاحَ عَلَيْكُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:102",
+     "sura": 4,
+     "aya": 102,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "hadday idin haysato dhib roob ama aad tihiin kuwa buka",
+     "ar": "إِن كَانَ بِكُمْ أَذًى مِّن مَّطَرٍ أَوْ كُنتُم مَّرْضَىٰ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:103",
+   "ar": "فإذا أدَّيتم الصلاة، فأديموا ذكر الله في جميع أحوالكم، فإذا زال الخوف فأدُّوا الصلاة كاملة، ولا تفرِّطوا فيها فإنها واجبة في أوقات معلومة في الشرع.",
+   "sentences": [
+    "Markaad gudataan salaadda, ku joogteeya xuska Alle xaaladihiinna oo dhan; markay cabsidu tagto, salaadda u tukada si dhammaystiran, hana ka gaabinina, waayo waa waajib leh waqtiyo sharciga lagu yaqaan."
+   ],
+   "text": "Markaad gudataan salaadda, ku joogteeya xuska Alle xaaladihiinna oo dhan; markay cabsidu tagto, salaadda u tukada si dhammaystiran, hana ka gaabinina, waayo waa waajib leh waqtiyo sharciga lagu yaqaan.",
+   "backSentences": [
+    "When you have performed the prayer, keep up the remembrance of Allah in all your states; when the fear goes, pray the prayer completely, and do not fall short in it, for it is an obligation with times known in the law."
+   ],
+   "backTranslation": "When you have performed the prayer, keep up the remembrance of Allah in all your states; when the fear goes, pray the prayer completely, and do not fall short in it, for it is an obligation with times known in the law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.salah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
