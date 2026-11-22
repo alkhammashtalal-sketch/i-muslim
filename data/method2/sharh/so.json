@@ -12098,6 +12098,416 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3492:sharh",
+   "hadith": "3492",
+   "field": "sharh",
+   "ar": "عن أنس بن مالك رضي الله عنه أن رجلًا جاء النبي صلى الله عليه وسلم يريد السفر، فجاء مستأذنًا للسفر طالبًا الزاد؛ فدعا له النبي صلى الله عليه وسلم دعاءً يكون نفعه كالزاد، أن يكون زاده امتثال الأوامر واجتناب النواهي. \nثم كرَّر طلب الزيادة؛ رجاء الخير وبركة الدعاء، فأجابه صلى الله عليه وسلم في طلبه الزيادة؛ تطييبا لقلبه، فقال: وغفر ذنبك.\nثم كرَّر طلب الزيادة رجاء الخير وبركة الدعاء؛ فما كان من المصطفى صلى الله عليه وسلم إلاَّ أن ختم له بخاتمة جميلة جامعة للبر والفلاح، فدعا له أن يسهَّل له خير الدارين في أي مكان حل، وفي أيِّ زمان نزل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3492",
+   "sentences": [
+    "Anas ibnu Maalik, Allaha ka raali ahaade, wuxuu sheegay in nin u yimid Nabiga nabadgelyo iyo naxariis Allaha siiyee isagoo safar doonaya, wuxuuna u yimid isagoo safarka idan ka codsanaya oo sahay dalbanaya;",
+    "markaasaa Nabigu nabadgelyo iyo naxariis Allaha siiyee u ducaystay duco ay faa'iidadeedu u egtahay sahayda: in sahaydiisu noqoto fulinta amarrada iyo ka fogaanshaha waxyaabaha la reebay.",
+    "Kaddib wuxuu ku celiyey codsiga kordhinta;",
+    "isagoo rajaynaya khayr iyo barakada ducada, markaasuu nabadgelyo iyo naxariis Allaha siiyee ka aqbalay codsigiisa kordhinta;",
+    "si uu qalbigiisa u qanciyo, wuxuuna yiri: «وغفر ذنبك».",
+    "Kaddib wuxuu mar kale ku celiyey codsiga kordhinta isagoo rajaynaya khayr iyo barakada ducada;",
+    "Al-Mustafana nabadgelyo iyo naxariis Allaha siiyee wax kale ma uusan samayn ee wuxuu ugu soo gabagabeeyey gabagabo qurux badan oo isku duubaysa samaanta iyo liibaanta, wuxuuna u ducaystay in loo fududeeyo khayrka labada aqal meel kasta oo uu dego iyo waqti kasta oo uu yimaado."
+   ],
+   "breaks": [
+    0,
+    2,
+    5
+   ],
+   "text": "Anas ibnu Maalik, Allaha ka raali ahaade, wuxuu sheegay in nin u yimid Nabiga nabadgelyo iyo naxariis Allaha siiyee isagoo safar doonaya, wuxuuna u yimid isagoo safarka idan ka codsanaya oo sahay dalbanaya; markaasaa Nabigu nabadgelyo iyo naxariis Allaha siiyee u ducaystay duco ay faa'iidadeedu u egtahay sahayda: in sahaydiisu noqoto fulinta amarrada iyo ka fogaanshaha waxyaabaha la reebay.\n\nKaddib wuxuu ku celiyey codsiga kordhinta; isagoo rajaynaya khayr iyo barakada ducada, markaasuu nabadgelyo iyo naxariis Allaha siiyee ka aqbalay codsigiisa kordhinta; si uu qalbigiisa u qanciyo, wuxuuna yiri: «وغفر ذنبك».\n\nKaddib wuxuu mar kale ku celiyey codsiga kordhinta isagoo rajaynaya khayr iyo barakada ducada; Al-Mustafana nabadgelyo iyo naxariis Allaha siiyee wax kale ma uusan samayn ee wuxuu ugu soo gabagabeeyey gabagabo qurux badan oo isku duubaysa samaanta iyo liibaanta, wuxuuna u ducaystay in loo fududeeyo khayrka labada aqal meel kasta oo uu dego iyo waqti kasta oo uu yimaado.",
+   "backSentences": [
+    "From Anas ibn Malik, may Allah be pleased with him, that a man came to the Prophet, peace and blessings of Allah be upon him, wanting to travel, so he came asking permission for travel and asking for provision;",
+    "so the Prophet, peace and blessings of Allah be upon him, made for him a supplication whose benefit would be like provision: that his provision be obeying the commands and avoiding what is forbidden.",
+    "Then he repeated the request for more;",
+    "hoping for good and the blessing of supplication, so the Prophet, peace and blessings of Allah be upon him, answered him in his request for more;",
+    "to comfort his heart, and he said: «وغفر ذنبك».",
+    "Then he repeated the request for more, hoping for good and the blessing of supplication;",
+    "and the Chosen One, peace and blessings of Allah be upon him, did nothing but close for him with a beautiful close gathering righteousness and success, and supplicated for him that the good of the two abodes be made easy for him wherever he stopped and at whatever time he came."
+   ],
+   "backTranslation": "From Anas ibn Malik, may Allah be pleased with him, that a man came to the Prophet, peace and blessings of Allah be upon him, wanting to travel, so he came asking permission for travel and asking for provision; so the Prophet, peace and blessings of Allah be upon him, made for him a supplication whose benefit would be like provision: that his provision be obeying the commands and avoiding what is forbidden. Then he repeated the request for more; hoping for good and the blessing of supplication, so the Prophet, peace and blessings of Allah be upon him, answered him in his request for more; to comfort his heart, and he said: «وغفر ذنبك». Then he repeated the request for more, hoping for good and the blessing of supplication; and the Chosen One, peace and blessings of Allah be upon him, did nothing but close for him with a beautiful close gathering righteousness and success, and supplicated for him that the good of the two abodes be made easy for him wherever he stopped and at whatever time he came.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "وغفر ذنبك"
+   ],
+   "keptMore": [
+    {
+     "ar": "وغفر ذنبك",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3492:benefits",
+   "hadith": "3492",
+   "field": "benefits",
+   "ar": [
+    "استحباب أن يدعو الإخوة لأخيهم المسافر بما ورد في هذا الحديث أو بجوامع الخير، وأن يزيدوه متى طلب منهم ذلك تطييبا لقلبه.",
+    "أعظم ما يوصي به العبد أخاه المسلم تقوى الله.",
+    "استحباب الاستزادة من الدعاء.",
+    "استحباب زيادة الخير باستكثار الدعاء من أهل الصلاح.",
+    "استحباب استئذان الرسول -صلى الله عليه وسلم- في السفر وإعلامه بذلك .",
+    "حرص الصحابة - رضي الله عنهم- على دعاء الرسول -صلى الله عليه وسلم لهم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3492",
+   "sentences": [
+    "Waxaa la jecel yahay in walaaluhu u ducaystaan walaalkood safarka ah wixii ku yimid xadiiskan ama erayo khayr oo dhan isugu jira, oo ay u kordhiyaan mar kasta oo uu taas ka codsado si qalbigiisa loo qanciyo.",
+    "Waxa ugu weyn ee addoonku ugu dardaarmo walaalkiis muslimka ah waa ka cabsiga Ilaahay.",
+    "Waxaa la jecel yahay in la weydiisto kordhinta ducada.",
+    "Waxaa la jecel yahay in khayrka la kordhiyo iyadoo duco badan laga codsado dadka wanaagsan.",
+    "Waxaa la jecel yahay in Rasuulka nabadgelyo iyo naxariis Allaha siiyee laga idan qaato safarka oo loo sheego.",
+    "Dadaalka asaxaabta, Allaha ka raali ahaado, ee ay u lahaayeen ducada Rasuulka nabadgelyo iyo naxariis Allaha siiyee ee uu u ducaynayo iyaga."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Waxaa la jecel yahay in walaaluhu u ducaystaan walaalkood safarka ah wixii ku yimid xadiiskan ama erayo khayr oo dhan isugu jira, oo ay u kordhiyaan mar kasta oo uu taas ka codsado si qalbigiisa loo qanciyo.",
+    "Waxa ugu weyn ee addoonku ugu dardaarmo walaalkiis muslimka ah waa ka cabsiga Ilaahay.",
+    "Waxaa la jecel yahay in la weydiisto kordhinta ducada.",
+    "Waxaa la jecel yahay in khayrka la kordhiyo iyadoo duco badan laga codsado dadka wanaagsan.",
+    "Waxaa la jecel yahay in Rasuulka nabadgelyo iyo naxariis Allaha siiyee laga idan qaato safarka oo loo sheego.",
+    "Dadaalka asaxaabta, Allaha ka raali ahaado, ee ay u lahaayeen ducada Rasuulka nabadgelyo iyo naxariis Allaha siiyee ee uu u ducaynayo iyaga."
+   ],
+   "backSentences": [
+    "The recommendation that brothers supplicate for their travelling brother with what came in this hadith or with comprehensive words of good, and that they give him more whenever he asks them for that, to comfort his heart.",
+    "The greatest thing a servant enjoins on his Muslim brother is the fear of Allah.",
+    "The recommendation of asking for more supplication.",
+    "The recommendation of increasing good by asking much for supplication from the righteous.",
+    "The recommendation of asking the Messenger, peace and blessings of Allah be upon him, for permission to travel and informing him of it.",
+    "The eagerness of the Companions, may Allah be pleased with them, for the supplication of the Messenger, peace and blessings of Allah be upon him, for them."
+   ],
+   "backTranslation": "The recommendation that brothers supplicate for their travelling brother with what came in this hadith or with comprehensive words of good, and that they give him more whenever he asks them for that, to comfort his heart. The greatest thing a servant enjoins on his Muslim brother is the fear of Allah. The recommendation of asking for more supplication. The recommendation of increasing good by asking much for supplication from the righteous. The recommendation of asking the Messenger, peace and blessings of Allah be upon him, for permission to travel and informing him of it. The eagerness of the Companions, may Allah be pleased with them, for the supplication of the Messenger, peace and blessings of Allah be upon him, for them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3493:sharh",
+   "hadith": "3493",
+   "field": "sharh",
+   "ar": "كان ابن عمر رضي الله عنهما إذا خرج إلى مكة حاجا يكون معه حمار يَتروَّح عليه إذا مل الركوب على الراحلة -أي البعير- فيستريح على هذا الحمار ثم يركب الراحلة.\nوفي يوم من الأيام لقيه أعرابي فسأله ابن عمر: أنت فلان ابن فلان؟ قال: نعم، فنزل عن الحمار وقال: خذ هذا اركب عليه، وأعطاه عمامة كان قد شد بها رأسه، وقال لهذا الأعرابي: اشدد رأسك بهذا.\nفقيل لعبد الله بن عمر: أصلحك الله أو غفر الله لك! إنهم الأعراب، والأعراب يرضون بدون ذلك، يعنون: كيف تنزل أنت عن الحمار تمشي على قدميك، وتعطيه عمامتك التي تشد بها رأسك، وهو أعرابي يرضى بأقل من ذلك.\nفقال: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: يعني أن أبر البر إذا مات أبو الرجل أو أمه أو أحد من أقاربه أن تَبُرَّ أهل وُدِّهِ، يعني ليس صديقه فقط بل حتى أقارب صديقه.\nوقوله:7و \"إِنَّ أبا هذا كان صديقا لعمر\" أي: لعمر بن الخطاب أبيه، فلما كان صديقا لأبيه؛ أكرمه برًّا بأبيه عمر رضي الله عنه .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3493",
+   "sentences": [
+    "Ibnu Cumar, Allaha ka raali ahaade iyaga labadaba, markuu «خرج إلى مكة» isagoo xaji ah, wuxuu wehelin jiray «حمار يَتروَّح عليه إذا مل الركوب», taas oo ah fuulista gaadiidka oo ah awrka; markaasuu ku nasan jiray dameerkan kaddibna mar kale fuuli jiray gaadiidka.",
+    "Maalin maalmaha ka mid ah waxaa la kulmay nin reer baadiye ah, markaasaa Ibnu Cumar weydiiyey: «أنت فلان ابن فلان»?",
+    "Wuxuu yiri: Haa; markaasuu ka degay dameerka oo yiri: «خذ هذا اركب عليه», wuxuuna siiyey cimaamad uu madaxa ku xiran jiray, wuxuuna ninkii reer baadiyaha ahaa ku yiri: «اشدد رأسك بهذا».",
+    "Markaasaa Cabdullaahi ibnu Cumar lagu yiri: «أصلحك الله أو غفر الله لك».",
+    "«إنهم الأعراب», reer baadiyuhuna wax ka yar taas way ku qancaan; waxay ula jeedaan: sidee baad uga degaysaa dameerka oo cagahaaga ugu socotaa, una siinaysaa cimaamaddaada aad madaxa ku xiranaysay, isagoo ah nin reer baadiye ah oo ku qanca wax ka yar taas.",
+    "Markaasuu yiri: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: wuxuu ula jeedaa in samaanta ugu sarreysa, marka uu dhinto aabbaha ninka ama hooyadiis ama mid ka mid ah qaraabadiisa, ay tahay inaad u samafasho dadkii uu jeclaa; taas oo ah ma aha saaxiibkiis oo keliya ee xitaa qaraabada saaxiibkiis.",
+    "Hadalkiisa «إِنَّ أبا هذا كان صديقا لعمر» wuxuu ula jeedaa: Cumar ibnu al-Khaddaab oo ahaa aabbihiis; markii uu saaxiib la ahaa aabbihiis;",
+    "wuxuu u sharfay si uu ugu samafalo aabbihiis Cumar, Allaha ka raali ahaade."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5,
+    6
+   ],
+   "text": "Ibnu Cumar, Allaha ka raali ahaade iyaga labadaba, markuu «خرج إلى مكة» isagoo xaji ah, wuxuu wehelin jiray «حمار يَتروَّح عليه إذا مل الركوب», taas oo ah fuulista gaadiidka oo ah awrka; markaasuu ku nasan jiray dameerkan kaddibna mar kale fuuli jiray gaadiidka.\n\nMaalin maalmaha ka mid ah waxaa la kulmay nin reer baadiye ah, markaasaa Ibnu Cumar weydiiyey: «أنت فلان ابن فلان»? Wuxuu yiri: Haa; markaasuu ka degay dameerka oo yiri: «خذ هذا اركب عليه», wuxuuna siiyey cimaamad uu madaxa ku xiran jiray, wuxuuna ninkii reer baadiyaha ahaa ku yiri: «اشدد رأسك بهذا».\n\nMarkaasaa Cabdullaahi ibnu Cumar lagu yiri: «أصلحك الله أو غفر الله لك». «إنهم الأعراب», reer baadiyuhuna wax ka yar taas way ku qancaan; waxay ula jeedaan: sidee baad uga degaysaa dameerka oo cagahaaga ugu socotaa, una siinaysaa cimaamaddaada aad madaxa ku xiranaysay, isagoo ah nin reer baadiye ah oo ku qanca wax ka yar taas.\n\nMarkaasuu yiri: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: wuxuu ula jeedaa in samaanta ugu sarreysa, marka uu dhinto aabbaha ninka ama hooyadiis ama mid ka mid ah qaraabadiisa, ay tahay inaad u samafasho dadkii uu jeclaa; taas oo ah ma aha saaxiibkiis oo keliya ee xitaa qaraabada saaxiibkiis.\n\nHadalkiisa «إِنَّ أبا هذا كان صديقا لعمر» wuxuu ula jeedaa: Cumar ibnu al-Khaddaab oo ahaa aabbihiis; markii uu saaxiib la ahaa aabbihiis; wuxuu u sharfay si uu ugu samafalo aabbihiis Cumar, Allaha ka raali ahaade.",
+   "backSentences": [
+    "Ibn Umar, may Allah be pleased with them both, when he «خرج إلى مكة» for Hajj, would have with him a «حمار يَتروَّح عليه إذا مل الركوب», i.e. riding the mount, the camel; so he would rest on this donkey and then ride the mount again.",
+    "One day a Bedouin met him, and Ibn Umar asked him: «أنت فلان ابن فلان»?",
+    "He said: Yes; so he got down from the donkey and said: «خذ هذا اركب عليه», and gave him a turban with which he had tied his head, and said to this Bedouin: «اشدد رأسك بهذا».",
+    "It was said to Abdullah ibn Umar: «أصلحك الله أو غفر الله لك».",
+    "«إنهم الأعراب», and the Bedouins are content with less than that; they mean: how do you get down from the donkey and walk on your feet, and give him your turban with which you tie your head, while he is a Bedouin content with less than that.",
+    "So he said: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: meaning that the highest piety, when a man's father or mother or one of his relatives dies, is to be dutiful to the people he loved; meaning not only his friend but even his friend's relatives.",
+    "And his words «إِنَّ أبا هذا كان صديقا لعمر», i.e. to Umar ibn al-Khattab, his father; so since he was a friend of his father;",
+    "he honoured him out of dutifulness to his father Umar, may Allah be pleased with him."
+   ],
+   "backTranslation": "Ibn Umar, may Allah be pleased with them both, when he «خرج إلى مكة» for Hajj, would have with him a «حمار يَتروَّح عليه إذا مل الركوب», i.e. riding the mount, the camel; so he would rest on this donkey and then ride the mount again. One day a Bedouin met him, and Ibn Umar asked him: «أنت فلان ابن فلان»? He said: Yes; so he got down from the donkey and said: «خذ هذا اركب عليه», and gave him a turban with which he had tied his head, and said to this Bedouin: «اشدد رأسك بهذا». It was said to Abdullah ibn Umar: «أصلحك الله أو غفر الله لك». «إنهم الأعراب», and the Bedouins are content with less than that; they mean: how do you get down from the donkey and walk on your feet, and give him your turban with which you tie your head, while he is a Bedouin content with less than that. So he said: «إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه»: meaning that the highest piety, when a man's father or mother or one of his relatives dies, is to be dutiful to the people he loved; meaning not only his friend but even his friend's relatives. And his words «إِنَّ أبا هذا كان صديقا لعمر», i.e. to Umar ibn al-Khattab, his father; so since he was a friend of his father; he honoured him out of dutifulness to his father Umar, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.ra"
+   ],
+   "keptArabic": [
+    "خرج إلى مكة",
+    "حمار يَتروَّح عليه إذا مل الركوب",
+    "أنت فلان ابن فلان",
+    "خذ هذا اركب عليه",
+    "اشدد رأسك بهذا",
+    "أصلحك الله أو غفر الله لك",
+    "إنهم الأعراب",
+    "إِنَّ أَبَرَّ البِرِّ صِلَةُ الرَّجُل أَهْلَ وُدِّ أَبِيه",
+    "إِنَّ أبا هذا كان صديقا لعمر"
+   ],
+   "keptMore": [
+    {
+     "ar": "خرج إلى مكة",
+     "why": "sentence"
+    },
+    {
+     "ar": "حمار يَتروَّح عليه إذا مل الركوب",
+     "why": "sentence"
+    },
+    {
+     "ar": "أنت فلان ابن فلان",
+     "why": "speech"
+    },
+    {
+     "ar": "خذ هذا اركب عليه",
+     "why": "speech"
+    },
+    {
+     "ar": "اشدد رأسك بهذا",
+     "why": "speech"
+    },
+    {
+     "ar": "أصلحك الله أو غفر الله لك",
+     "why": "speech"
+    },
+    {
+     "ar": "إنهم الأعراب",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.allah": "«الله» here is part of the name «عبد الله» (Abdullah ibn Umar, sentence 4), given as the name «Cabdullaahi»; the other «الله» of the row are inside the kept Arabic or the formula «رضي الله عنه»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3493:benefits",
+   "hadith": "3493",
+   "field": "benefits",
+   "ar": [
+    "من بر الرجل بوالده أن يحب أصحابه بعد موته ويحسن إليهم.",
+    "تعليم أدب الدعاء المتضمن اللطف في العتاب في قولهم: غفر الله لك، وأصلحك الله، وهذا أدب القرآن المستفاد من قوله تعالى: (عَفَا اللَّهُ عَنْكَ لِمَ أَذِنْتَ لَهُمْ حَتَّى يَتَبَيَّنَ لَكَ الَّذِينَ صَدَقُوا وَتَعْلَمَ الْكَاذِبِينَ)، التوبة: (43).",
+    "في وصف أصحاب ابن عمر للأعراب بأنهم يرضون باليسير؛ دلالة على تأثر الإنسان ببيئته؛ فالأعراب أهل كفاف فلذلك يقنعون باليسير.",
+    "كثرة فضائل عبد الله بن عمر، فمنها شدة وفائه وحبه لأبيه، ووَصْلِ أحبائه بعد موته، واستجابته لسنة رسول الله -صلى الله عليه وسلم-، وإنفاقه من طِيب ماله، وإيثاره غيره على نفسه.",
+    "امتثال الصحابة -رضي الله عنهم-، ورغبتهم في الخير ومسارعتهم إليه.",
+    "من تمام بر الوالدين صِلة أصدقائهما بعد موتهما، وصورة ذلك: أنَّه إذا كان لأبيك أو أمك أحد بينهم وبينه وُدٌّ فأكرمه، كذلك إذا كان هناك نسوة صديقات لأمك؛ فأكرم هؤلاء النسوة، وإذا كان رجال أصدقاء لأبيك؛ فأكرم هؤلاء الرجال، فإن هذا من البر بهما، ويحصل بالقليل، فمن لم يجد فبالزيارة أو الكلمة الطيبة.",
+    "سعة رحمة الله -عز وجل-، حيث إنَّ البِرَّ بابه واسع لا يختص بالوالد والأم فقط؛ بل حتى أصدقاء الوالد وأصدقاء الأم، إذا أحسنت إليهم فإِنَّما بررت والديك فتثاب ثواب البار بوالديه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3493",
+   "sentences": [
+    "Waxaa ka mid ah samafalka ninku u sameeyo aabbihiis inuu jeclaado saaxiibbadiis geeridiisa kaddib oo uu u wanaajiyo.",
+    "Barista edebta ducada ee ka kooban jilicsanaanta canaanta, hadalkoodii: «غفر الله لك، وأصلحك الله»; tanina waa edebta Qur'aanka ee laga qaatay hadalka Ilaahay ee sarreeya: \"43. Allaha ku cafiyee (Nabiyow)! Maxaad u siisay idanka, ilaa ay kuu caaddaato kuwa runta sheegay, oo aad ogaato beenalayaasha?\" [9:43].",
+    "Sharraxaadda ay asxaabta Ibnu Cumar ku tilmaameen reer baadiyaha inay ku qancaan wax yar;",
+    "waxaa ku jira tilmaan in qofku uu saameeyo deegaankiisa;",
+    "maxaa yeelay reer baadiyuhu waa dad haysta wax ku filan oo keliya, sidaas darteed waxay ku qancaan wax yar.",
+    "Fadliyada badan ee Cabdullaahi ibnu Cumar, waxaana ka mid ah daacadnimadiisa xooggan iyo jacaylka uu u qabay aabbihiis, xiriirinta dadkii aabbihiis jeclaa geeridiisa kaddib, ka jawaabidda Sunada Rasuulka Ilaahay nabadgelyo iyo naxariis Allaha siiyee, bixinta xoolihiisa kuwa ugu wanaagsan, iyo inuu dadka kale naftiisa ka hormariyo.",
+    "Adeecidda asaxaabta, Allaha ka raali ahaado, iyo rabitaankooda khayrka iyo u degdegidda.",
+    "Waxaa ka mid ah dhammaystirka samafalka waalidiinta in la xiriiriyo saaxiibbadooda geeridooda kaddib; qaabkeeduna waa: haddii aabbahaa ama hooyadaa uu jiray qof ay jacayl wadaageen, sharaf; sidoo kale haddii ay jiraan haween saaxiibbo la ahaa hooyadaa;",
+    "sharaf haweenkaas; haddii ay jiraan rag saaxiibbo la ahaa aabbahaa;",
+    "sharaf raggaas, maxaa yeelay tani waa samafalkooda, waxayna ku hirgashaa wax yar; qofkii aan helin wax, booqasho ama eray wanaagsan.",
+    "Ballaarnaanta naxariista Ilaahay Casa Wajala, maadaama albaabka samafalku ballaaran yahay oo aanu ku koobnayn aabbaha iyo hooyada oo keliya;",
+    "balse xitaa saaxiibbada aabbaha iyo saaxiibbada hooyada, haddii aad u wanaajiso waxaad u samafashay waalidkaa, waxaana lagu siinayaa abaalka qofka u samafala waalidkiis."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": [
+    "Waxaa ka mid ah samafalka ninku u sameeyo aabbihiis inuu jeclaado saaxiibbadiis geeridiisa kaddib oo uu u wanaajiyo.",
+    "Barista edebta ducada ee ka kooban jilicsanaanta canaanta, hadalkoodii: «غفر الله لك، وأصلحك الله»; tanina waa edebta Qur'aanka ee laga qaatay hadalka Ilaahay ee sarreeya: \"43. Allaha ku cafiyee (Nabiyow)! Maxaad u siisay idanka, ilaa ay kuu caaddaato kuwa runta sheegay, oo aad ogaato beenalayaasha?\" [9:43].",
+    "Sharraxaadda ay asxaabta Ibnu Cumar ku tilmaameen reer baadiyaha inay ku qancaan wax yar; waxaa ku jira tilmaan in qofku uu saameeyo deegaankiisa; maxaa yeelay reer baadiyuhu waa dad haysta wax ku filan oo keliya, sidaas darteed waxay ku qancaan wax yar.",
+    "Fadliyada badan ee Cabdullaahi ibnu Cumar, waxaana ka mid ah daacadnimadiisa xooggan iyo jacaylka uu u qabay aabbihiis, xiriirinta dadkii aabbihiis jeclaa geeridiisa kaddib, ka jawaabidda Sunada Rasuulka Ilaahay nabadgelyo iyo naxariis Allaha siiyee, bixinta xoolihiisa kuwa ugu wanaagsan, iyo inuu dadka kale naftiisa ka hormariyo.",
+    "Adeecidda asaxaabta, Allaha ka raali ahaado, iyo rabitaankooda khayrka iyo u degdegidda.",
+    "Waxaa ka mid ah dhammaystirka samafalka waalidiinta in la xiriiriyo saaxiibbadooda geeridooda kaddib; qaabkeeduna waa: haddii aabbahaa ama hooyadaa uu jiray qof ay jacayl wadaageen, sharaf; sidoo kale haddii ay jiraan haween saaxiibbo la ahaa hooyadaa; sharaf haweenkaas; haddii ay jiraan rag saaxiibbo la ahaa aabbahaa; sharaf raggaas, maxaa yeelay tani waa samafalkooda, waxayna ku hirgashaa wax yar; qofkii aan helin wax, booqasho ama eray wanaagsan.",
+    "Ballaarnaanta naxariista Ilaahay Casa Wajala, maadaama albaabka samafalku ballaaran yahay oo aanu ku koobnayn aabbaha iyo hooyada oo keliya; balse xitaa saaxiibbada aabbaha iyo saaxiibbada hooyada, haddii aad u wanaajiso waxaad u samafashay waalidkaa, waxaana lagu siinayaa abaalka qofka u samafala waalidkiis."
+   ],
+   "backSentences": [
+    "Of a man's dutifulness to his father is that he loves his companions after his death and does good to them.",
+    "Teaching the manners of supplication that contain gentleness in reproach, in their saying: «غفر الله لك، وأصلحك الله»; and this is the manners of the Quran taken from the saying of Allah the Exalted: \"Allah has pardoned you; why did you give them leave until it became clear to you who were truthful and you knew the liars?\" [9:43].",
+    "In the description by Ibn Umar's companions of the Bedouins as content with little;",
+    "is an indication that a person is affected by his environment;",
+    "for the Bedouins are people of bare sufficiency, so they are content with little.",
+    "The many merits of Abdullah ibn Umar, among them his great loyalty and love for his father, his keeping ties with those his father loved after his death, his response to the Sunnah of the Messenger of Allah, peace and blessings of Allah be upon him, his spending from the best of his wealth, and his preferring others over himself.",
+    "The Companions' obedience, may Allah be pleased with them, and their desire for good and hastening to it.",
+    "Of the completeness of dutifulness to parents is keeping ties with their friends after their death; and its form: if your father or mother had someone with whom there was affection, honour him; likewise if there are women who were friends of your mother;",
+    "honour these women; and if there are men who were friends of your father;",
+    "honour these men, for this is part of dutifulness to them, and it is achieved with little; whoever finds nothing, then by a visit or a good word.",
+    "The vastness of the mercy of Allah, Mighty and Majestic, in that the door of dutifulness is wide and not limited to the father and the mother only;",
+    "but even the father's friends and the mother's friends: if you do good to them, you have been dutiful to your parents, and you are rewarded with the reward of one dutiful to his parents."
+   ],
+   "backTranslation": "Of a man's dutifulness to his father is that he loves his companions after his death and does good to them. Teaching the manners of supplication that contain gentleness in reproach, in their saying: «غفر الله لك، وأصلحك الله»; and this is the manners of the Quran taken from the saying of Allah the Exalted: \"Allah has pardoned you; why did you give them leave until it became clear to you who were truthful and you knew the liars?\" [9:43]. In the description by Ibn Umar's companions of the Bedouins as content with little; is an indication that a person is affected by his environment; for the Bedouins are people of bare sufficiency, so they are content with little. The many merits of Abdullah ibn Umar, among them his great loyalty and love for his father, his keeping ties with those his father loved after his death, his response to the Sunnah of the Messenger of Allah, peace and blessings of Allah be upon him, his spending from the best of his wealth, and his preferring others over himself. The Companions' obedience, may Allah be pleased with them, and their desire for good and hastening to it. Of the completeness of dutifulness to parents is keeping ties with their friends after their death; and its form: if your father or mother had someone with whom there was affection, honour him; likewise if there are women who were friends of your mother; honour these women; and if there are men who were friends of your father; honour these men, for this is part of dutifulness to them, and it is achieved with little; whoever finds nothing, then by a visit or a good word. The vastness of the mercy of Allah, Mighty and Majestic, in that the door of dutifulness is wide and not limited to the father and the mother only; but even the father's friends and the mother's friends: if you do good to them, you have been dutiful to your parents, and you are rewarded with the reward of one dutiful to his parents.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.dua",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "غفر الله لك، وأصلحك الله"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "عَفَا اللَّهُ عَنْكَ لِمَ أَذِنْتَ لَهُمْ حَتَّى يَتَبَيَّنَ لَكَ الَّذِينَ صَدَقُوا وَتَعْلَمَ الْكَاذِبِينَ",
+     "sura": 9,
+     "aya": 43,
+     "whole": true,
+     "sourceKey": "somali_yacob",
+     "source": "QuranEnc",
+     "text": "43. Allaha ku cafiyee (Nabiyow)! Maxaad u siisay idanka, ilaa ay kuu caaddaato kuwa runta sheegay, oo aad ogaato beenalayaasha?"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "غفر الله لك، وأصلحك الله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.tawbah": "«التوبة» here is the name of the surah (al-Tawbah, 9), given by its reference [9:43], not repentance"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3502:sharh",
+   "hadith": "3502",
+   "field": "sharh",
+   "ar": "عن ثابت عن أنس خادم رسول الله صلى الله عليه وسلم : \nأن النبي صلى الله عليه وسلم مر به وهو يلعب مع الصبيان؛ لأن أنسًا كان صبيًّا صغيرًا، فسلم على الصبيان وهم يلعبون، ثم دعا أنس بن مالك رضي الله عنه وأرسله في حاجة، فتأخر على أمه، فلما جاء إليها سألته: ما الذي أبطأ بك؟ قال: أرسلني النبي صلى الله عليه وسلم في حاجة، قالت: ما حاجته؟ قال: ما كنت لأخبر بسر رسول الله صلى الله عليه وسلم ، يعني لا أخبر بهذا السر أحدا، فقالت: لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم ؛ تأييدًا له وتثبيتًا له وإقامةً للعذر له؛ لأنه أبى أن يخبرها بسر رسول الله صلى الله عليه وسلم ، ثم قال أنس لتلميذه ثابت البناني وكان ملازمًا له: لو كنت مخبرًا أحدًا بالحاجة التي أرسلني النبي صلى الله عليه وسلم بها لأخبرتك بها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3502",
+   "sentences": [
+    "Thaabit wuxuu ka weriyey Anas oo ahaa addeeca Rasuulka Ilaahay nabadgelyo iyo naxariis Allaha siiyee:",
+    "In Nabigu nabadgelyo iyo naxariis Allaha siiyee uu agtiisa maray isagoo la ciyaaraya wiilasha;",
+    "maxaa yeelay Anas wuxuu ahaa wiil yar; markaasuu salaamay wiilasha iyagoo ciyaaraya, kaddibna wuxuu u yeeray Anas ibnu Maalik, Allaha ka raali ahaade, oo u diray baahi, markaasuu ka daahay hooyadiis, markii uu u yimidna waxay weydiisay: Maxaa ku raagay?",
+    "Wuxuu yiri: Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu ii diray baahi; waxay tiri: Waa maxay baahidiisu?",
+    "Wuxuu yiri: Ma ahi mid sheega sirta Rasuulka Ilaahay nabadgelyo iyo naxariis Allaha siiyee, taas oo ah cidna uma sheegayo sirtan; markaasay tiri: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»;",
+    "iyadoo taageeraysa, adkaynaysa oo cudurdaar u samaynaysa;",
+    "maxaa yeelay wuu diiday inuu u sheego sirta Rasuulka Ilaahay nabadgelyo iyo naxariis Allaha siiyee, kaddibna Anas wuxuu ardaygiisii Thaabit al-Bunaani oo had iyo jeer la joogi jiray ku yiri: Haddii aan cid u sheegi lahaa baahidii Nabigu nabadgelyo iyo naxariis Allaha siiyee ii diray, adiga ayaan kuu sheegi lahaa."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Thaabit wuxuu ka weriyey Anas oo ahaa addeeca Rasuulka Ilaahay nabadgelyo iyo naxariis Allaha siiyee:\n\nIn Nabigu nabadgelyo iyo naxariis Allaha siiyee uu agtiisa maray isagoo la ciyaaraya wiilasha; maxaa yeelay Anas wuxuu ahaa wiil yar; markaasuu salaamay wiilasha iyagoo ciyaaraya, kaddibna wuxuu u yeeray Anas ibnu Maalik, Allaha ka raali ahaade, oo u diray baahi, markaasuu ka daahay hooyadiis, markii uu u yimidna waxay weydiisay: Maxaa ku raagay? Wuxuu yiri: Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu ii diray baahi; waxay tiri: Waa maxay baahidiisu? Wuxuu yiri: Ma ahi mid sheega sirta Rasuulka Ilaahay nabadgelyo iyo naxariis Allaha siiyee, taas oo ah cidna uma sheegayo sirtan; markaasay tiri: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»; iyadoo taageeraysa, adkaynaysa oo cudurdaar u samaynaysa; maxaa yeelay wuu diiday inuu u sheego sirta Rasuulka Ilaahay nabadgelyo iyo naxariis Allaha siiyee, kaddibna Anas wuxuu ardaygiisii Thaabit al-Bunaani oo had iyo jeer la joogi jiray ku yiri: Haddii aan cid u sheegi lahaa baahidii Nabigu nabadgelyo iyo naxariis Allaha siiyee ii diray, adiga ayaan kuu sheegi lahaa.",
+   "backSentences": [
+    "From Thabit from Anas, the servant of the Messenger of Allah, peace and blessings of Allah be upon him:",
+    "That the Prophet, peace and blessings of Allah be upon him, passed by him while he was playing with the boys;",
+    "because Anas was a small boy; and he greeted the boys while they were playing, then called Anas ibn Malik, may Allah be pleased with him, and sent him on an errand, and he was late to his mother, and when he came to her she asked him: What delayed you?",
+    "He said: The Prophet, peace and blessings of Allah be upon him, sent me on an errand; she said: What was his errand?",
+    "He said: I would not tell the secret of the Messenger of Allah, peace and blessings of Allah be upon him, that is, I will not tell anyone this secret; so she said: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»;",
+    "supporting him, making him firm and excusing him;",
+    "because he refused to tell her the secret of the Messenger of Allah, peace and blessings of Allah be upon him; then Anas said to his student Thabit al-Bunani, who kept close to him: If I were to tell anyone the errand on which the Prophet, peace and blessings of Allah be upon him, sent me, I would have told you."
+   ],
+   "backTranslation": "From Thabit from Anas, the servant of the Messenger of Allah, peace and blessings of Allah be upon him: That the Prophet, peace and blessings of Allah be upon him, passed by him while he was playing with the boys; because Anas was a small boy; and he greeted the boys while they were playing, then called Anas ibn Malik, may Allah be pleased with him, and sent him on an errand, and he was late to his mother, and when he came to her she asked him: What delayed you? He said: The Prophet, peace and blessings of Allah be upon him, sent me on an errand; she said: What was his errand? He said: I would not tell the secret of the Messenger of Allah, peace and blessings of Allah be upon him, that is, I will not tell anyone this secret; so she said: «لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم»; supporting him, making him firm and excusing him; because he refused to tell her the secret of the Messenger of Allah, peace and blessings of Allah be upon him; then Anas said to his student Thabit al-Bunani, who kept close to him: If I were to tell anyone the errand on which the Prophet, peace and blessings of Allah be upon him, sent me, I would have told you.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا تخبرن أحدا بسر رسول الله صلى الله عليه وسلم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3502:benefits",
+   "hadith": "3502",
+   "field": "benefits",
+   "ar": [
+    "مشروعية السلام على الصبيان.",
+    "فضل أنس بن مالك -رضي الله عنه-، وعظيم لطفه، وصدق أمانته ووفائه، وكتمان سر رسول الله -صلى الله عليه وسلم- حيًّا وميتًا.",
+    "حسن تربية أم أنس لابنها؛ فإنها أوصته بعدم التحدث بسر رسول الله -صلى الله عليه وسلم-.",
+    "كتم سر الإخوان وعدم إفشائه من كرم الأخلاق والآداب الإسلامية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3502",
+   "sentences": [
+    "Sharci ahaanshaha salaamidda wiilasha.",
+    "Fadliga Anas ibnu Maalik, Allaha ka raali ahaade, naxariistiisa weyn, runta aaminnimadiisa iyo daacadnimadiisa, iyo qarinta sirta Rasuulka Ilaahay nabadgelyo iyo naxariis Allaha siiyee isagoo nool iyo isagoo dhintay.",
+    "Tarbiyadda wanaagsan ee hooyadii Anas ay ku korisay wiilkeeda;",
+    "maxaa yeelay waxay u dardaarantay inuusan ka hadlin sirta Rasuulka Ilaahay nabadgelyo iyo naxariis Allaha siiyee.",
+    "Qarinta sirta walaalaha iyo aan la faafin waxay ka mid tahay akhlaaqda sharafta leh iyo edebta islaamka."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "text": [
+    "Sharci ahaanshaha salaamidda wiilasha.",
+    "Fadliga Anas ibnu Maalik, Allaha ka raali ahaade, naxariistiisa weyn, runta aaminnimadiisa iyo daacadnimadiisa, iyo qarinta sirta Rasuulka Ilaahay nabadgelyo iyo naxariis Allaha siiyee isagoo nool iyo isagoo dhintay.",
+    "Tarbiyadda wanaagsan ee hooyadii Anas ay ku korisay wiilkeeda; maxaa yeelay waxay u dardaarantay inuusan ka hadlin sirta Rasuulka Ilaahay nabadgelyo iyo naxariis Allaha siiyee.",
+    "Qarinta sirta walaalaha iyo aan la faafin waxay ka mid tahay akhlaaqda sharafta leh iyo edebta islaamka."
+   ],
+   "backSentences": [
+    "The legitimacy of greeting boys.",
+    "The merit of Anas ibn Malik, may Allah be pleased with him, his great gentleness, the truth of his trustworthiness and his loyalty, and keeping the secret of the Messenger of Allah, peace and blessings of Allah be upon him, in his life and after his death.",
+    "The good upbringing by Anas's mother of her son;",
+    "for she enjoined him not to speak of the secret of the Messenger of Allah, peace and blessings of Allah be upon him.",
+    "Keeping the secret of brothers and not spreading it is among noble manners and Islamic etiquette."
+   ],
+   "backTranslation": "The legitimacy of greeting boys. The merit of Anas ibn Malik, may Allah be pleased with him, his great gentleness, the truth of his trustworthiness and his loyalty, and keeping the secret of the Messenger of Allah, peace and blessings of Allah be upon him, in his life and after his death. The good upbringing by Anas's mother of her son; for she enjoined him not to speak of the secret of the Messenger of Allah, peace and blessings of Allah be upon him. Keeping the secret of brothers and not spreading it is among noble manners and Islamic etiquette.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
