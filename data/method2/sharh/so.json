@@ -14578,6 +14578,564 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3594:sharh",
+   "hadith": "3594",
+   "field": "sharh",
+   "ar": "حكى نبيُّنا صلى الله عليه وسلم عن نبيٍّ من الأنبياء: أن قومه ضربوه؛ فجعل يمسح الدم عن وجهه، وهو يدعو لهم بالمغفرة، وهذا غاية ما يكون من الصبر والحلم، ولم يقتصر على الدعاء لهم بل واعتذر عنهم من باب الإشفاق عليهم؛ لجهلهم بحقائق الأمور.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3594",
+   "sentences": [
+    "Nabigeennu nabadgelyo iyo naxariis Allaha siiyee wuxuu ka sheekeeyay mid ka mid ah nabiyada: in qoomkiisii ay garaaceen;",
+    "sidaas darteed nabigaasi wuxuu bilaabay «يمسح الدم عن وجهه» isagoo duco dambi dhaaf ah u baryaya; tanina waa heerka ugu sarreeya ee samirka iyo dulqaadka; kumana ekaan inuu duco u sameeyo oo keliya, balse wuu u cudurdaartay, naxariista uu u hayay darteed;",
+    "jahligooda darteed, iyagoo aan garanayn xaqiiqooyinka arrimaha."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabigeennu nabadgelyo iyo naxariis Allaha siiyee wuxuu ka sheekeeyay mid ka mid ah nabiyada: in qoomkiisii ay garaaceen; sidaas darteed nabigaasi wuxuu bilaabay «يمسح الدم عن وجهه» isagoo duco dambi dhaaf ah u baryaya; tanina waa heerka ugu sarreeya ee samirka iyo dulqaadka; kumana ekaan inuu duco u sameeyo oo keliya, balse wuu u cudurdaartay, naxariista uu u hayay darteed; jahligooda darteed, iyagoo aan garanayn xaqiiqooyinka arrimaha.",
+   "backSentences": [
+    "Our Prophet, peace and blessings of Allah be upon him, told the story of one of the prophets: that his people struck him;",
+    "so that prophet began «يمسح الدم عن وجهه» while supplicating for forgiveness for them; and this is the utmost of patience and forbearance; and he did not stop at supplicating for them but also excused them, out of the compassion he had for them;",
+    "because of their ignorance, not knowing the realities of matters."
+   ],
+   "backTranslation": "Our Prophet, peace and blessings of Allah be upon him, told the story of one of the prophets: that his people struck him; so that prophet began «يمسح الدم عن وجهه» while supplicating for forgiveness for them; and this is the utmost of patience and forbearance; and he did not stop at supplicating for them but also excused them, out of the compassion he had for them; because of their ignorance, not knowing the realities of matters.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "يمسح الدم عن وجهه"
+   ],
+   "keptMore": [
+    {
+     "ar": "يمسح الدم عن وجهه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3594:benefits",
+   "hadith": "3594",
+   "field": "benefits",
+   "ar": [
+    "أن المحُدِّث أو المُخبِر يُخبر بما يؤيد ضبطه للخبَر والحديث \"كأني أنظر..\".",
+    "التأسي بأخلاق النبي -صلى الله عليه وسلم- في تحمل الأذى؛ فقد شج وجهه وسال دمه يوم أحد، ولم يزد على أن قال: \"اللهم اغفر لقومي؛ فإنهم لا يعلمون\".",
+    "صبر الأنبياء، وتحملهم الأذى في سبيل تبليغ دعوتهم للناس.",
+    "من أخلاق الأنبياء: مقابلة الجهل بالغفران والمسامحة.",
+    "فضل الصبر على الأذى.",
+    "عدم معاملة الجاهلين بمثل أعمالهم، ولا بالدعاء عليهم، بل بطلب الهداية لهم والحرص عليهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3594",
+   "sentences": [
+    "Qofka xadiis ka warramaya ama war sheegaya wuxuu sheegaa waxa xaqiijinaya inuu si fiican u yaqaan warka iyo xadiiska: «كأني أنظر».",
+    "Ku dayashada akhlaaqda Nabiga nabadgelyo iyo naxariis Allaha siiyee ee dhibaatada u adkaysiga;",
+    "maxaa yeelay waxay ku dhaawaceen wejiga, dhiiggiisuna wuu qulqulay maalintii Uxud, Nabiguna kuma kordhin inuu yiraahdo: «اللهم اغفر لقومي»",
+    "«فإنهم لا يعلمون».",
+    "Samirka nabiyada iyo u adkaysigooda dhibaatada si ay dadka ugu gaarsiiyaan dacwadooda.",
+    "Akhlaaqda nabiyada waxaa ka mid ah: in jahliga lagaga jawaabo cafis iyo saamaxaad.",
+    "Fadliga samirka dhibaatada.",
+    "In jaahiliinta aan loola dhaqmin sida camalkooda, aanna duco xun loogu samayn, balse loo weydiiyo hanuun oo loo hayo naxariis iyo wanaag badan."
+   ],
+   "breaks": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Qofka xadiis ka warramaya ama war sheegaya wuxuu sheegaa waxa xaqiijinaya inuu si fiican u yaqaan warka iyo xadiiska: «كأني أنظر».",
+    "Ku dayashada akhlaaqda Nabiga nabadgelyo iyo naxariis Allaha siiyee ee dhibaatada u adkaysiga; maxaa yeelay waxay ku dhaawaceen wejiga, dhiiggiisuna wuu qulqulay maalintii Uxud, Nabiguna kuma kordhin inuu yiraahdo: «اللهم اغفر لقومي» «فإنهم لا يعلمون».",
+    "Samirka nabiyada iyo u adkaysigooda dhibaatada si ay dadka ugu gaarsiiyaan dacwadooda.",
+    "Akhlaaqda nabiyada waxaa ka mid ah: in jahliga lagaga jawaabo cafis iyo saamaxaad.",
+    "Fadliga samirka dhibaatada.",
+    "In jaahiliinta aan loola dhaqmin sida camalkooda, aanna duco xun loogu samayn, balse loo weydiiyo hanuun oo loo hayo naxariis iyo wanaag badan."
+   ],
+   "backSentences": [
+    "The one who narrates a hadith or reports news tells what confirms that he knows the report and the hadith well: «كأني أنظر».",
+    "Following the character of the Prophet, peace and blessings of Allah be upon him, in bearing harm;",
+    "for they wounded him in the face and his blood flowed on the day of Uhud, and the Prophet did no more than say: «اللهم اغفر لقومي»",
+    "«فإنهم لا يعلمون».",
+    "The patience of the prophets and their bearing harm for the sake of conveying their call to people.",
+    "Of the character of the prophets is: meeting ignorance with forgiveness and pardon.",
+    "The merit of patience with harm.",
+    "Not treating the ignorant like their deeds, nor supplicating evil against them, but asking guidance for them and being full of goodwill toward them."
+   ],
+   "backTranslation": "The one who narrates a hadith or reports news tells what confirms that he knows the report and the hadith well: «كأني أنظر». Following the character of the Prophet, peace and blessings of Allah be upon him, in bearing harm; for they wounded him in the face and his blood flowed on the day of Uhud, and the Prophet did no more than say: «اللهم اغفر لقومي» «فإنهم لا يعلمون». The patience of the prophets and their bearing harm for the sake of conveying their call to people. Of the character of the prophets is: meeting ignorance with forgiveness and pardon. The merit of patience with harm. Not treating the ignorant like their deeds, nor supplicating evil against them, but asking guidance for them and being full of goodwill toward them.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "كأني أنظر",
+    "اللهم اغفر لقومي",
+    "فإنهم لا يعلمون"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3596:sharh",
+   "hadith": "3596",
+   "field": "sharh",
+   "ar": "كان من دعاء النبي صلى الله عليه وسلم: «اللهم إني أسألك الهدى» الطريق المستقيم من معرفة الحق والعمل به، «والتقى»، امتثال الأوامر واجتناب النواهي، «والعفاف» الكفّ عمّا لا يحل ولا يجمل من قول أو فعل، «والغنى» عن الخلق، بحيث لا يفتقر إلى أحد سوى ربِّه عز وجل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3596",
+   "sentences": [
+    "Ducada Nabiga nabadgelyo iyo naxariis Allaha siiyee waxaa ka mid ah: «اللهم إني أسألك الهدى», taas oo ah waddada toosan ee aqoonta xaqa iyo ku camal falkiisa; «والتقى», taas oo ah adeecidda amarrada iyo ka fogaanshaha waxyaabaha la reebay; «والعفاف», taas oo ah iska ilaalinta waxa aan xalaal ahayn oo aan habboonayn, hadal iyo fal ahaanba; «والغنى» oo laga maarmo abuurka, si uusan ugu baahnaan qof aan ahayn Rabbigiis Casa Wajala."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ducada Nabiga nabadgelyo iyo naxariis Allaha siiyee waxaa ka mid ah: «اللهم إني أسألك الهدى», taas oo ah waddada toosan ee aqoonta xaqa iyo ku camal falkiisa; «والتقى», taas oo ah adeecidda amarrada iyo ka fogaanshaha waxyaabaha la reebay; «والعفاف», taas oo ah iska ilaalinta waxa aan xalaal ahayn oo aan habboonayn, hadal iyo fal ahaanba; «والغنى» oo laga maarmo abuurka, si uusan ugu baahnaan qof aan ahayn Rabbigiis Casa Wajala.",
+   "backSentences": [
+    "Of the supplication of the Prophet, peace and blessings of Allah be upon him, is: «اللهم إني أسألك الهدى», that is the straight path, in knowing the truth and acting upon it; «والتقى», that is obeying the commands and keeping away from the prohibitions; «والعفاف», that is holding back from what is not lawful and not seemly in word or deed; «والغنى» from the creatures, so that he is in need of no one besides his Lord, Mighty and Majestic."
+   ],
+   "backTranslation": "Of the supplication of the Prophet, peace and blessings of Allah be upon him, is: «اللهم إني أسألك الهدى», that is the straight path, in knowing the truth and acting upon it; «والتقى», that is obeying the commands and keeping away from the prohibitions; «والعفاف», that is holding back from what is not lawful and not seemly in word or deed; «والغنى» from the creatures, so that he is in need of no one besides his Lord, Mighty and Majestic.",
+   "glossaryTerms": [
+    "s.azza",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "اللهم إني أسألك الهدى",
+    "والتقى",
+    "والعفاف",
+    "والغنى"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3596:benefits",
+   "hadith": "3596",
+   "field": "benefits",
+   "ar": [
+    "شرف هذه الخصال: الهدى والتقى والعفاف والغنى، والحث على التخلق بها.",
+    "النبي صلى الله عليه وسلم لا يملك لنفسه نفعًا ولا ضرًّا، وأن الذي يملك ذلك هو الله تعالى.",
+    "الذي يملك النفع والضر والهداية للخلق هو الله وحده، لا ملك مُقرّب ولا نبي مرسل ولا غيرهما."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3596",
+   "sentences": [
+    "Sharafta sifooyinkan: hanuunka, cabsida Ilaahay, dhawrsoonaanta iyo isku filnaanta, iyo ku boorinta helitaankooda.",
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee ma laha awood uu naftiisa ku anfaco ama ku dhibo; kan awoodda u leh taas waa Ilaahay ee sarreeya.",
+    "Kan awoodda u leh anfaca, dhibka iyo hanuunka abuurka waa Ilaahay keligiis, ma aha malag loo soo dhoweeyay, mana aha nabi la soo diray, mana aha cid kale oo aan labadan ahayn."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Sharafta sifooyinkan: hanuunka, cabsida Ilaahay, dhawrsoonaanta iyo isku filnaanta, iyo ku boorinta helitaankooda.",
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee ma laha awood uu naftiisa ku anfaco ama ku dhibo; kan awoodda u leh taas waa Ilaahay ee sarreeya.",
+    "Kan awoodda u leh anfaca, dhibka iyo hanuunka abuurka waa Ilaahay keligiis, ma aha malag loo soo dhoweeyay, mana aha nabi la soo diray, mana aha cid kale oo aan labadan ahayn."
+   ],
+   "backSentences": [
+    "The nobility of these traits: guidance, fear of Allah, chastity and self-sufficiency, and urging to acquire them.",
+    "The Prophet, peace and blessings of Allah be upon him, has no power of benefit or harm over himself; the One who has power over that is Allah the Exalted.",
+    "The One who has power over benefit, harm and guidance for the creatures is Allah alone, not a near angel, nor a sent prophet, nor anyone besides these two."
+   ],
+   "backTranslation": "The nobility of these traits: guidance, fear of Allah, chastity and self-sufficiency, and urging to acquire them. The Prophet, peace and blessings of Allah be upon him, has no power of benefit or harm over himself; the One who has power over that is Allah the Exalted. The One who has power over benefit, harm and guidance for the creatures is Allah alone, not a near angel, nor a sent prophet, nor anyone besides these two.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3597:benefits",
+   "hadith": "3597",
+   "field": "benefits",
+   "ar": [
+    "إقبال الصحابة على قراءة القرآن وطلب العلم.",
+    "تمسك الصحابة بدينهم مع شدة فقرهم.",
+    "جواز وضع الطعام والشراب في المسجد.",
+    "جواز الأكل والشرب في المسجد إذا دعت الحاجة إلى ذلك وكان الطعام  يسيراً.",
+    "مشروعية الصدقة وفضيلة الاكتساب من الحلال لها.",
+    "بذل الجهد في العبادة لا يمنع من التكسب.",
+    "جواز عمل صُفَّة  في المسجد، وهو الموضع المظلَّل.",
+    "جواز المبيت في المسجد.",
+    "تواضع الصحابة وعدم تكلفهم -رضي الله عنهم-.",
+    "ينبغي على الإمام بعث العلماء لتعليم الناس.",
+    "أهل الكفر قوم غادرون ينبغي على المسلمين أخذ الحذر منهم.",
+    "فيه جواز الحلف برب الكعبة.",
+    "إثبات صفة السمع والرؤيا والرضا وغير ذلك لله -تبارك وتعالى-.",
+    "أهل الإسلام على يقين في حياتهم وبعد موتهم بما أخبر به النبي -صلى الله عليه وسلم- من الفوز والفلاح.",
+    "تكريم الله لهم بتسخير الوحي للإخبار عنهم.",
+    "فيه فضيلة ظاهرة للشهداء وثبوت الرضا منهم ولهم وهو موافق؛ لقوله -تعالى-: (رضي الله عنهم ورضوا عنه).",
+    "أن النبي -صلى الله عليه وسلم- لا يَعْلم الغَيْب ولو كان يعلم الغيب لعلم بمقتل أصحابه -رضي الله عنهم- بل ولعلم بمكر أولئك القوم.",
+    "إثبات الكرامات لأولياء الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3597",
+   "sentences": [
+    "Sida asaxaabtu ugu soo jeesteen akhriska Qur'aanka iyo barashada cilmiga.",
+    "Sida asaxaabtu ugu adkaysteen diintooda iyadoo saboolnimadoodu aad u darnayd.",
+    "Waa bannaan tahay in cunto iyo cabitaan la dhigo masjidka.",
+    "Waa bannaan tahay in masjidka wax lagu cuno lagana cabbo haddii baahi loo qabo oo cuntaduna yar tahay.",
+    "Sharcinimada sadaqada iyo fadliga shaqada xalaasha ah ee loo kasbado.",
+    "Ku dadaalidda cibaadada kama joojiso qofka inuu u shaqeysto noloshiisa.",
+    "Waa bannaan tahay in masjidka laga sameeyo meel hadh leh (suffah), taas oo ah meesha hoosteeda hadh laga sameeyay.",
+    "Waa bannaan tahay in masjidka lagu seexdo habeenkii.",
+    "Is-hoosaysiinta asaxaabta iyo is-faanin la'aantooda, Allaha ka raali ahaado.",
+    "Imaamku waa inuu culimada u diraa si ay dadka wax u baraan.",
+    "Gaaladu waa qoom khaa'inu ah; muslimiintu waa inay ka digtoonaadaan.",
+    "Waxaa ku jira bannaanaanta in lagu dhaarto Rabbiga Kacbada.",
+    "Xaqiijinta sifada maqalka, aragga, raalli ahaanshaha iyo kuwa kale ee Ilaahay ee barakeeyay ee sarreeya.",
+    "Ehlu Islaamku waxay hubaal ka haystaan noloshooda iyo dhimashadooda kadib waxa Nabigu nabadgelyo iyo naxariis Allaha siiyee ka sheegay ajarka iyo guusha.",
+    "Sida Ilaahay u sharfay iyagoo waxyiga loo adeegsaday in laga warramo.",
+    "Waxaa ku jira fadli cad oo shuhadada leeyihiin, iyo xaqiijinta raalli ahaansho xaggooda ah iyo mid loogu raalli noqday, taasina waxay waafaqsan tahay;",
+    "hadalka Ilaahay ee sarreeya: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "In Nabigu nabadgelyo iyo naxariis Allaha siiyee aanu ogeyn waxa maqan; haddii uu ogaan lahaa waxa maqan, wuu ogaan lahaa dilka asaxaabtiisa, Allaha ka raali ahaado, wuuna ogaan lahaa dhagarta dadkaas.",
+    "Xaqiijinta karaamooyinka awliyada Ilaahay ee sarreeya."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18
+   ],
+   "text": [
+    "Sida asaxaabtu ugu soo jeesteen akhriska Qur'aanka iyo barashada cilmiga.",
+    "Sida asaxaabtu ugu adkaysteen diintooda iyadoo saboolnimadoodu aad u darnayd.",
+    "Waa bannaan tahay in cunto iyo cabitaan la dhigo masjidka.",
+    "Waa bannaan tahay in masjidka wax lagu cuno lagana cabbo haddii baahi loo qabo oo cuntaduna yar tahay.",
+    "Sharcinimada sadaqada iyo fadliga shaqada xalaasha ah ee loo kasbado.",
+    "Ku dadaalidda cibaadada kama joojiso qofka inuu u shaqeysto noloshiisa.",
+    "Waa bannaan tahay in masjidka laga sameeyo meel hadh leh (suffah), taas oo ah meesha hoosteeda hadh laga sameeyay.",
+    "Waa bannaan tahay in masjidka lagu seexdo habeenkii.",
+    "Is-hoosaysiinta asaxaabta iyo is-faanin la'aantooda, Allaha ka raali ahaado.",
+    "Imaamku waa inuu culimada u diraa si ay dadka wax u baraan.",
+    "Gaaladu waa qoom khaa'inu ah; muslimiintu waa inay ka digtoonaadaan.",
+    "Waxaa ku jira bannaanaanta in lagu dhaarto Rabbiga Kacbada.",
+    "Xaqiijinta sifada maqalka, aragga, raalli ahaanshaha iyo kuwa kale ee Ilaahay ee barakeeyay ee sarreeya.",
+    "Ehlu Islaamku waxay hubaal ka haystaan noloshooda iyo dhimashadooda kadib waxa Nabigu nabadgelyo iyo naxariis Allaha siiyee ka sheegay ajarka iyo guusha.",
+    "Sida Ilaahay u sharfay iyagoo waxyiga loo adeegsaday in laga warramo.",
+    "Waxaa ku jira fadli cad oo shuhadada leeyihiin, iyo xaqiijinta raalli ahaansho xaggooda ah iyo mid loogu raalli noqday, taasina waxay waafaqsan tahay; hadalka Ilaahay ee sarreeya: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "In Nabigu nabadgelyo iyo naxariis Allaha siiyee aanu ogeyn waxa maqan; haddii uu ogaan lahaa waxa maqan, wuu ogaan lahaa dilka asaxaabtiisa, Allaha ka raali ahaado, wuuna ogaan lahaa dhagarta dadkaas.",
+    "Xaqiijinta karaamooyinka awliyada Ilaahay ee sarreeya."
+   ],
+   "backSentences": [
+    "How the Companions turned to reciting the Qur'an and seeking knowledge.",
+    "How the Companions held fast to their religion despite how severe their poverty was.",
+    "It is permissible to place food and drink in the mosque.",
+    "It is permissible to eat and drink in the mosque if need calls for it and the food is little.",
+    "The legitimacy of charity and the merit of lawful work to earn for it.",
+    "Striving in worship does not keep a person from working for a living.",
+    "It is permissible to make a shaded place (suffah) in the mosque, that is the spot over which shade is made.",
+    "It is permissible to spend the night in the mosque.",
+    "The humility of the Companions and their lack of affectation, may Allah be pleased with them.",
+    "The leader should send scholars to teach people.",
+    "The disbelievers are a treacherous people; the Muslims should beware of them.",
+    "In it is the permissibility of swearing by the Lord of the Ka'bah.",
+    "Affirming the attribute of hearing, seeing, pleasure and others for Allah, the Blessed, the Exalted.",
+    "The people of Islam have certainty in their life and after their death of what the Prophet, peace and blessings of Allah be upon him, told of reward and success.",
+    "How Allah honoured them by using revelation to tell about them.",
+    "In it is a manifest merit for the martyrs, and the affirmation of pleasure from them and for them, and this agrees;",
+    "with the saying of the Exalted One: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119].",
+    "That the Prophet, peace and blessings of Allah be upon him, does not know the unseen; had he known the unseen, he would have known of the killing of his Companions, may Allah be pleased with them, and would also have known the plot of those people.",
+    "Affirming wondrous gifts of honour for the friends of Allah the Exalted."
+   ],
+   "backTranslation": "How the Companions turned to reciting the Qur'an and seeking knowledge. How the Companions held fast to their religion despite how severe their poverty was. It is permissible to place food and drink in the mosque. It is permissible to eat and drink in the mosque if need calls for it and the food is little. The legitimacy of charity and the merit of lawful work to earn for it. Striving in worship does not keep a person from working for a living. It is permissible to make a shaded place (suffah) in the mosque, that is the spot over which shade is made. It is permissible to spend the night in the mosque. The humility of the Companions and their lack of affectation, may Allah be pleased with them. The leader should send scholars to teach people. The disbelievers are a treacherous people; the Muslims should beware of them. In it is the permissibility of swearing by the Lord of the Ka'bah. Affirming the attribute of hearing, seeing, pleasure and others for Allah, the Blessed, the Exalted. The people of Islam have certainty in their life and after their death of what the Prophet, peace and blessings of Allah be upon him, told of reward and success. How Allah honoured them by using revelation to tell about them. In it is a manifest merit for the martyrs, and the affirmation of pleasure from them and for them, and this agrees; with the saying of the Exalted One: (Raḍiya Allāhu ʿanhum wa raḍū ʿanh) [5:119]. That the Prophet, peace and blessings of Allah be upon him, does not know the unseen; had he known the unseen, he would have known of the killing of his Companions, may Allah be pleased with them, and would also have known the plot of those people. Affirming wondrous gifts of honour for the friends of Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.islam",
+    "s.masjid",
+    "s.muslim",
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.sadaqah",
+    "s.sahabah",
+    "s.saw",
+    "s.taala",
+    "s.tabaraka"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "رضي الله عنهم ورضوا عنه",
+     "sura": 5,
+     "aya": 119,
+     "whole": false,
+     "translit": "Raḍiya Allāhu ʿanhum wa raḍū ʿanh"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3598:sharh",
+   "hadith": "3598",
+   "field": "sharh",
+   "ar": "عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول: (اللهم لك أسلمت) أي: انقيادا ظاهرا لا لغيرك، (وبك آمنت) أي: تصديقا باطنا، (وعليك توكلت) أي: أسلمت جميع أموري لتدبرها، فإني لا أملك نفعها ولا ضرها، (وإليك أنبت) أي: رجعت من المعصية إلى الطاعة أو من الغفلة إلى الذكر، (وبك) بإعانتك (خاصمت) أي: حاربت أعداءك، (اللهم إني أعوذ بعزتك) أي: بغلبتك فإن العزة لله جميعا. (لا إله إلا أنت) لا معبود بحق سواك ولا سؤال إلا منك ولا استعاذة إلا بك. \n(أن تضلني) أي: أعوذ من أن تضلني بعد إذ هديتني ووفقتني للانقياد الظاهر والباطن في حكمك وقضائك وللإنابة إلى جنابك والمخاصمة مع أعدائك والالتجاء في كل حال إلى عزتك ونصرتك، (أنت الحي الذي لا يموت والجن والإنس يموتون).",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3598",
+   "sentences": [
+    "«عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول»: «اللهم لك أسلمت», ujeeddaduna waa: adiga keligaa ayaan dibadda kuu hoggaansamay, ee ma aha cid kale; «وبك آمنت», ujeeddaduna waa: rumaynta xaqa ee qalbiga; «وعليك توكلت», ujeeddaduna waa: arrimahayga oo dhan adigaan kuu dhiibay si aad u maareyso, maxaa yeelay ma lihi awood aan ku anfaco ama ku dhibo; «وإليك أنبت», ujeeddaduna waa: waxaan ka soo noqday dembiga xagga adeecidda, ama halmaanka xagga dikriga; «وبك», gargaarkaaga, «خاصمت», ujeeddaduna waa: waxaan la diriray cadowyadaada; «اللهم إني أعوذ بعزتك» (HadeethEnc 3056, https://hadeethenc.com/ar/browse/hadith/3056), ujeeddaduna waa: xooggaaga wax walba ka adkaada, maxaa yeelay «فإن العزة لله جميعا» (Alle baa iska leh Ciso oo dhan) [4:139].",
+    "«لا إله إلا أنت»: ma jiro cid si xaq ah loo caabudo adiga mooyee, lamana weydiisto adiga mooyee, lagumana magan galo adiga mooyee.",
+    "«أن تضلني», ujeeddaduna waa: waxaan kaa magan galayaa inaad i lumiso kadib markaad i hanuunisay oo aad igu waafajisay inaan dibadda iyo gudahaba u hoggaansamo xukunkaaga iyo qadarkaaga, inaan kuu soo noqdo, inaan cadowyadaada wajaho, iyo inaan xooggaaga iyo gargaarkaaga ku magan galo xaalad kasta; «أنت الحي الذي لا يموت والجن والإنس يموتون»."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "«عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول»: «اللهم لك أسلمت», ujeeddaduna waa: adiga keligaa ayaan dibadda kuu hoggaansamay, ee ma aha cid kale; «وبك آمنت», ujeeddaduna waa: rumaynta xaqa ee qalbiga; «وعليك توكلت», ujeeddaduna waa: arrimahayga oo dhan adigaan kuu dhiibay si aad u maareyso, maxaa yeelay ma lihi awood aan ku anfaco ama ku dhibo; «وإليك أنبت», ujeeddaduna waa: waxaan ka soo noqday dembiga xagga adeecidda, ama halmaanka xagga dikriga; «وبك», gargaarkaaga, «خاصمت», ujeeddaduna waa: waxaan la diriray cadowyadaada; «اللهم إني أعوذ بعزتك» (HadeethEnc 3056, https://hadeethenc.com/ar/browse/hadith/3056), ujeeddaduna waa: xooggaaga wax walba ka adkaada, maxaa yeelay «فإن العزة لله جميعا» (Alle baa iska leh Ciso oo dhan) [4:139]. «لا إله إلا أنت»: ma jiro cid si xaq ah loo caabudo adiga mooyee, lamana weydiisto adiga mooyee, lagumana magan galo adiga mooyee.\n\n«أن تضلني», ujeeddaduna waa: waxaan kaa magan galayaa inaad i lumiso kadib markaad i hanuunisay oo aad igu waafajisay inaan dibadda iyo gudahaba u hoggaansamo xukunkaaga iyo qadarkaaga, inaan kuu soo noqdo, inaan cadowyadaada wajaho, iyo inaan xooggaaga iyo gargaarkaaga ku magan galo xaalad kasta; «أنت الحي الذي لا يموت والجن والإنس يموتون».",
+   "backSentences": [
+    "«عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول»: «اللهم لك أسلمت», that is: outward submission to You alone, not to another; «وبك آمنت», that is: accepting the truth in the heart; «وعليك توكلت», that is: I have handed all my affairs to You so that You manage them, for I have no power over their benefit or their harm; «وإليك أنبت», that is: I have returned from sin to obedience, or from heedlessness to remembrance; «وبك», with Your help, «خاصمت», that is: I have fought Your enemies; «اللهم إني أعوذ بعزتك» (HadeethEnc 3056, https://hadeethenc.com/ar/browse/hadith/3056), that is: by Your overpowering might, because «فإن العزة لله جميعا» (to Allah belongs all might entirely) [4:139].",
+    "«لا إله إلا أنت»: there is none worshipped in truth but You, no asking except of You, and no seeking protection except with You.",
+    "«أن تضلني», that is: I seek protection from Your leading me astray after You guided me and enabled me to submit outwardly and inwardly to Your judgement and decree, to return to You, to face Your enemies, and to take refuge in Your might and help in every state; «أنت الحي الذي لا يموت والجن والإنس يموتون»."
+   ],
+   "backTranslation": "«عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول»: «اللهم لك أسلمت», that is: outward submission to You alone, not to another; «وبك آمنت», that is: accepting the truth in the heart; «وعليك توكلت», that is: I have handed all my affairs to You so that You manage them, for I have no power over their benefit or their harm; «وإليك أنبت», that is: I have returned from sin to obedience, or from heedlessness to remembrance; «وبك», with Your help, «خاصمت», that is: I have fought Your enemies; «اللهم إني أعوذ بعزتك» (HadeethEnc 3056, https://hadeethenc.com/ar/browse/hadith/3056), that is: by Your overpowering might, because «فإن العزة لله جميعا» (to Allah belongs all might entirely) [4:139]. «لا إله إلا أنت»: there is none worshipped in truth but You, no asking except of You, and no seeking protection except with You. «أن تضلني», that is: I seek protection from Your leading me astray after You guided me and enabled me to submit outwardly and inwardly to Your judgement and decree, to return to You, to face Your enemies, and to take refuge in Your might and help in every state; «أنت الحي الذي لا يموت والجن والإنس يموتون».",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [
+    "اللهم لك أسلمت",
+    "وبك آمنت",
+    "وعليك توكلت",
+    "وإليك أنبت",
+    "وبك",
+    "خاصمت",
+    "عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول",
+    "لا إله إلا أنت",
+    "أن تضلني",
+    "أنت الحي الذي لا يموت والجن والإنس يموتون"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "فإن العزة لله جميعا",
+     "sura": 4,
+     "aya": 139,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "somali_yacob",
+     "text": "Alle baa iska leh Ciso oo dhan"
+    }
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "source": "HadeethEnc",
+     "hadith": "3056",
+     "ar": "اللهم إني أعوذ بعزتك",
+     "url": "https://hadeethenc.com/ar/browse/hadith/3056"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3598:benefits",
+   "hadith": "3598",
+   "field": "benefits",
+   "ar": [
+    "وجوب التوكل على الله -تعالى- وحده وطلب الحفظ منه؛ لأنه متصف بصفات الكمال، فهو وحده الذي يعتمد عليه، والخلق كلهم عاجزون ومنتهون إلى الموت، فهم ليسوا أهلاً للاعتماد عليهم.",
+    "كل ما سوى الله هالك، فلا يعتمد عليهم.",
+    "التأسي بالنبي -صلى الله عليه وسلم- بهذه الكلمات الجامعة لمعاني الخير، التي تعبر عن صدق الإيمان وغاية اليقين.",
+    "كمال الرجوع إلى الله تعالى والركون إليه في الأحوال كلها، والاعتصام بحبله، والتوكل عليه.",
+    "الالتجاء إلى الله والاعتصام به، فمن اعتزَّ بغير الله ذلّ، ومن اهتدى بغير هدايته ضلّ، ومن اعتصم بالله -تعالى- وتوكَّل عليه عظُم وجلّ.",
+    "إظهار النبي -صلى الله عليه وسلم- افتقاره لربه .",
+    "فناء كل المخلوقات إلا ما شاء الله -تعالى-.",
+    "الإشارة إلى الفرق بين الإسلام والإيمان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3598",
+   "sentences": [
+    "Waa waajib in Ilaahay ee sarreeya keligiis la isku halleeyo, oo isaga laga magan galo;",
+    "maxaa yeelay wuxuu ku sifoobay sifooyinka kaamilnimada, sidaas darteed isaga keligiis ayaa la isku halleeyaa, abuurka oo dhammina waa daciif oo dhammaadkoodu waa geeri, sidaas darteed uma qalmaan in la isku halleeyo.",
+    "Wax kasta oo aan Ilaahay ahayn way baabbi'i doonaan, sidaas darteed waa inaynaan isku hallayn.",
+    "Ku dayashada Nabiga nabadgelyo iyo naxariis Allaha siiyee erayadan isku uruuriya macnayaasha khayrka, muujiyana runta iimaanka iyo heerka ugu sarreeya ee yaqiinka.",
+    "U noqoshada Ilaahay ee sarreeya si buuxda iyo isaga oo lagu tiirsado xaalad kasta, iyadoo xadhiggiisa la qabsanayo oo isaga la isku hallaynayo.",
+    "Ilaahay oo la magan galo oo la qabsado; qofkii cisada ka raadsada cid aan Ilaahay ahayn wuu dullaysmayaa, qofkii hanuun ka raadsada wax aan ahayn hanuunkiisa wuu lumayaa, qofkii qabsada Ilaahay ee sarreeya oo isku halleeyana wuu weynaanayaa oo sharfanayaa.",
+    "Sida Nabigu nabadgelyo iyo naxariis Allaha siiyee u muujiyay baahidiisa Rabbigiis hortiisa.",
+    "Baabbi'idda abuurka oo dhan marka laga reebo waxa Ilaahay ee sarreeya doono.",
+    "Tilmaamidda faraqa u dhexeeya Islaamka iyo iimaanka."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Waa waajib in Ilaahay ee sarreeya keligiis la isku halleeyo, oo isaga laga magan galo; maxaa yeelay wuxuu ku sifoobay sifooyinka kaamilnimada, sidaas darteed isaga keligiis ayaa la isku halleeyaa, abuurka oo dhammina waa daciif oo dhammaadkoodu waa geeri, sidaas darteed uma qalmaan in la isku halleeyo.",
+    "Wax kasta oo aan Ilaahay ahayn way baabbi'i doonaan, sidaas darteed waa inaynaan isku hallayn.",
+    "Ku dayashada Nabiga nabadgelyo iyo naxariis Allaha siiyee erayadan isku uruuriya macnayaasha khayrka, muujiyana runta iimaanka iyo heerka ugu sarreeya ee yaqiinka.",
+    "U noqoshada Ilaahay ee sarreeya si buuxda iyo isaga oo lagu tiirsado xaalad kasta, iyadoo xadhiggiisa la qabsanayo oo isaga la isku hallaynayo.",
+    "Ilaahay oo la magan galo oo la qabsado; qofkii cisada ka raadsada cid aan Ilaahay ahayn wuu dullaysmayaa, qofkii hanuun ka raadsada wax aan ahayn hanuunkiisa wuu lumayaa, qofkii qabsada Ilaahay ee sarreeya oo isku halleeyana wuu weynaanayaa oo sharfanayaa.",
+    "Sida Nabigu nabadgelyo iyo naxariis Allaha siiyee u muujiyay baahidiisa Rabbigiis hortiisa.",
+    "Baabbi'idda abuurka oo dhan marka laga reebo waxa Ilaahay ee sarreeya doono.",
+    "Tilmaamidda faraqa u dhexeeya Islaamka iyo iimaanka."
+   ],
+   "backSentences": [
+    "It is obligatory to rely on Allah the Exalted alone, and to ask protection from Him;",
+    "because He is described with the attributes of perfection, so He alone is relied upon, and all creatures are weak and their end is death, so they are not fit to be relied upon.",
+    "Everything besides Allah will perish, so we must not rely on them.",
+    "Following the Prophet, peace and blessings of Allah be upon him, with these words which gather the meanings of good and show the truthfulness of faith and the utmost of certainty.",
+    "Returning wholly to Allah the Exalted and leaning on Him in every state, holding fast to His rope and relying on Him.",
+    "Taking refuge in Allah and holding fast to Him; whoever seeks honour with other than Allah will be abased, whoever seeks guidance in what is not His guidance will go astray, and whoever holds fast to Allah the Exalted and relies on Him will become great and honoured.",
+    "How the Prophet, peace and blessings of Allah be upon him, showed his need before his Lord.",
+    "The perishing of all creatures except what Allah the Exalted wills.",
+    "Pointing to the difference between Islam and faith."
+   ],
+   "backTranslation": "It is obligatory to rely on Allah the Exalted alone, and to ask protection from Him; because He is described with the attributes of perfection, so He alone is relied upon, and all creatures are weak and their end is death, so they are not fit to be relied upon. Everything besides Allah will perish, so we must not rely on them. Following the Prophet, peace and blessings of Allah be upon him, with these words which gather the meanings of good and show the truthfulness of faith and the utmost of certainty. Returning wholly to Allah the Exalted and leaning on Him in every state, holding fast to His rope and relying on Him. Taking refuge in Allah and holding fast to Him; whoever seeks honour with other than Allah will be abased, whoever seeks guidance in what is not His guidance will go astray, and whoever holds fast to Allah the Exalted and relies on Him will become great and honoured. How the Prophet, peace and blessings of Allah be upon him, showed his need before his Lord. The perishing of all creatures except what Allah the Exalted wills. Pointing to the difference between Islam and faith.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.islam",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3601:sharh",
+   "hadith": "3601",
+   "field": "sharh",
+   "ar": "في هذا الحديث أن النبي صلى الله عليه وسلم يخبر أبيًّا رضي الله عنه بأن الله تعالى أمره أن يقرأ عليه سورة البينة، فتعجب أُبي رضي الله عنه كيف يكون هذا؟! لأن الأصل أن يقرأ المفضول على الفاضل لا الفاضل على المفضول، فلما تحقق أُبي من النبي صلى الله عليه وسلم، وتأكد منه بأن الله ذكر اسمه بكى رضي الله عنه عند ذلك فرحًا وسرورًا بتسمية الله تعالى إياه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3601",
+   "sentences": [
+    "Xadiiskan Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu Ubayy, Allaha ka raali ahaade, u sheegay in Ilaahay ee sarreeya Nabiga amray inuu u akhriyo Suuratul Bayyinah; markaasaa Ubayy, Allaha ka raali ahaade, la yaabay sida ay taasi u dhici karto;",
+    "maxaa yeelay asalku waa in kan fadliga ka hooseeya uu u akhriyo kan fadliga ka sarreeya, ee aanu kan fadliga ka sarreeyaa u akhrin kan ka hooseeya; markii Ubayy ka hubsaday Nabiga nabadgelyo iyo naxariis Allaha siiyee oo uu u xaqiijiyay in Ilaahay magaciisa sheegay, Ubayy, Allaha ka raali ahaade, wuxuu markaas u ooyay farxad iyo raynrayn in Ilaahay ee sarreeya xusay."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Xadiiskan Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu Ubayy, Allaha ka raali ahaade, u sheegay in Ilaahay ee sarreeya Nabiga amray inuu u akhriyo Suuratul Bayyinah; markaasaa Ubayy, Allaha ka raali ahaade, la yaabay sida ay taasi u dhici karto; maxaa yeelay asalku waa in kan fadliga ka hooseeya uu u akhriyo kan fadliga ka sarreeya, ee aanu kan fadliga ka sarreeyaa u akhrin kan ka hooseeya; markii Ubayy ka hubsaday Nabiga nabadgelyo iyo naxariis Allaha siiyee oo uu u xaqiijiyay in Ilaahay magaciisa sheegay, Ubayy, Allaha ka raali ahaade, wuxuu markaas u ooyay farxad iyo raynrayn in Ilaahay ee sarreeya xusay.",
+   "backSentences": [
+    "In this hadith the Prophet, peace and blessings of Allah be upon him, tells Ubayy, may Allah be pleased with him, that Allah the Exalted commanded the Prophet to recite Surat al-Bayyinah to him; so Ubayy, may Allah be pleased with him, wondered how this could be;",
+    "because the rule is that the one lesser in merit recites to the one of greater merit, not the one of greater merit to the lesser; when Ubayy confirmed it with the Prophet, peace and blessings of Allah be upon him, and was assured by him that Allah had mentioned his name, Ubayy, may Allah be pleased with him, wept then out of joy and happiness that Allah the Exalted had mentioned him."
+   ],
+   "backTranslation": "In this hadith the Prophet, peace and blessings of Allah be upon him, tells Ubayy, may Allah be pleased with him, that Allah the Exalted commanded the Prophet to recite Surat al-Bayyinah to him; so Ubayy, may Allah be pleased with him, wondered how this could be; because the rule is that the one lesser in merit recites to the one of greater merit, not the one of greater merit to the lesser; when Ubayy confirmed it with the Prophet, peace and blessings of Allah be upon him, and was assured by him that Allah had mentioned his name, Ubayy, may Allah be pleased with him, wept then out of joy and happiness that Allah the Exalted had mentioned him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3601:benefits",
+   "hadith": "3601",
+   "field": "benefits",
+   "ar": [
+    "جواز البكاء فرحا وسرورا عند حصول النعمة وخشية من التقصير في شكر المنعم سبحانه.",
+    "فضيلة أُبي بن كعب -رضي الله عنه- ومكانته في حفظ القرآن وقراءته.",
+    "استحباب عرض القرآن على الآخرين وأنه سنة.",
+    "فيه إشارة إلى أن أبي بن كعب رضي الله عنه أقرأ الصحابة فإذا قرأ عليه النبي -صلى الله عليه وسلم- مع عظيم منزلته كان غيره بطريق التبع له.",
+    "امتثال النبي -صلى الله عليه وسلم- لأمر ربه -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3601",
+   "sentences": [
+    "Waa bannaan tahay in la ooyo farxad iyo raynrayn markii nicmo timaaddo, iyo cabsi laga qabo in laga gaabiyo mahadnaqa Kan nicmooyinka bixiya, isagaa nusqaan ka hufane.",
+    "Fadliga Ubayy ibn Kacb, Allaha ka raali ahaade, iyo heerkiisa xifdinta Qur'aanka iyo akhriskiisa.",
+    "Waa la jecel yahay in Qur'aanka loo akhriyo dadka kale, waana Sunada.",
+    "Waxaa ku jira tilmaan in Ubayy ibn Kacb, Allaha ka raali ahaade, uu ahaa kan ugu akhris wanaagsan Qur'aanka asaxaabta dhexdooda; markii Nabigu nabadgelyo iyo naxariis Allaha siiyee, heerkiisa weyn la jiro, u akhriyay, kuwa kale waa raacsanayaashiisa.",
+    "Sida Nabigu nabadgelyo iyo naxariis Allaha siiyee u raacay amarka Rabbigiis ee sarreeya."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Waa bannaan tahay in la ooyo farxad iyo raynrayn markii nicmo timaaddo, iyo cabsi laga qabo in laga gaabiyo mahadnaqa Kan nicmooyinka bixiya, isagaa nusqaan ka hufane.",
+    "Fadliga Ubayy ibn Kacb, Allaha ka raali ahaade, iyo heerkiisa xifdinta Qur'aanka iyo akhriskiisa.",
+    "Waa la jecel yahay in Qur'aanka loo akhriyo dadka kale, waana Sunada.",
+    "Waxaa ku jira tilmaan in Ubayy ibn Kacb, Allaha ka raali ahaade, uu ahaa kan ugu akhris wanaagsan Qur'aanka asaxaabta dhexdooda; markii Nabigu nabadgelyo iyo naxariis Allaha siiyee, heerkiisa weyn la jiro, u akhriyay, kuwa kale waa raacsanayaashiisa.",
+    "Sida Nabigu nabadgelyo iyo naxariis Allaha siiyee u raacay amarka Rabbigiis ee sarreeya."
+   ],
+   "backSentences": [
+    "It is permissible to weep out of joy and happiness when a blessing comes, and out of fear of falling short in thanking the One who bestows blessings, Glorified is He.",
+    "The merit of Ubayy ibn Ka'b, may Allah be pleased with him, and his standing in memorising the Qur'an and reciting it.",
+    "It is recommended to recite the Qur'an to others, and it is a Sunnah.",
+    "In it is an indication that Ubayy ibn Ka'b, may Allah be pleased with him, was the best at reciting the Qur'an among the Companions; when the Prophet, peace and blessings of Allah be upon him, with his great rank recited to him, the rest are his followers.",
+    "How the Prophet, peace and blessings of Allah be upon him, followed the command of his Lord, the Exalted."
+   ],
+   "backTranslation": "It is permissible to weep out of joy and happiness when a blessing comes, and out of fear of falling short in thanking the One who bestows blessings, Glorified is He. The merit of Ubayy ibn Ka'b, may Allah be pleased with him, and his standing in memorising the Qur'an and reciting it. It is recommended to recite the Qur'an to others, and it is a Sunnah. In it is an indication that Ubayy ibn Ka'b, may Allah be pleased with him, was the best at reciting the Qur'an among the Companions; when the Prophet, peace and blessings of Allah be upon him, with his great rank recited to him, the rest are his followers. How the Prophet, peace and blessings of Allah be upon him, followed the command of his Lord, the Exalted.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -15150,6 +15708,10 @@
   {
    "id": "3578:benefits",
    "reason": "Benefit 9 quotes al-Nawawi on «هل ترى بي مِن جنون», the wording of another narration of this story (Muslim), not this hadith's text in our data and in no HadeethEnc Arabic text: a narration with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3597:sharh",
+   "reason": "Sentence 5 brings two other narrations in quotation marks, «ألا بَلِّغوا عنَّا قوْمَنا أنا قد لقِيْنَا ربَّنا فَرَضِي عنَّا وأرضَانا» and, from al-Bukhari, «أنهم قد لقوا ربهم، فرَضِى عنهم وأرضاهم», which stand word for word in no HadeethEnc Arabic text in our data (the checker asks to declare them or leave the row): reports with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus3), am ps ml ta (opus5) and yo (opus6). Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
