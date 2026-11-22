@@ -6824,6 +6824,470 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3276:sharh",
+   "hadith": "3276",
+   "field": "sharh",
+   "ar": "الإيمان ليس خصلة واحدة، أو شعبة واحدة، ولكنه شعب كثيرة، بضع وسبعون، أو بضع وستون شعبة، ولكن أفضها كلمة واحدة: وهي لا إله إلا الله، وأيسرها إزالة كل ما يؤذي المارين، من حجر، أو شوك، أو غير ذلك من الطريق، والحياء شعبة من الإيمان، فالأعمال من الإيمان عند أهل السنة والجماعة، وهو الحق الذي دلت عليه الأدلة الشرعية وهذه منها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3276",
+   "sentences": [
+    "ஈமான் என்பது ஒரே குணமோ ஒரே கிளையோ அல்ல; மாறாக அது பல கிளைகளாகும், «بضع وسبعون، أو بضع وستون شعبة», ஆனால் அவற்றில் சிறந்தது ஒரே வார்த்தை: அது «لا إله إلا الله» ஆகும்; அவற்றில் எளிதானது வழிப்போக்கர்களுக்குத் தீங்கு தரும் ஒவ்வொன்றையும் -கல், முள் அல்லது வேறு ஏதாவது- பாதையிலிருந்து அகற்றுவதாகும்; «والحياء شعبة من الإيمان»; எனவே அஹ்லுஸ் சுன்னா வல் ஜமாஅத்தினரிடம் செயல்கள் ஈமானைச் சேர்ந்தவை; ஷரீஆ ஆதாரங்கள் அறிவித்த உண்மை இதுவே, இது அவற்றில் ஒன்றாகும்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ஈமான் என்பது ஒரே குணமோ ஒரே கிளையோ அல்ல; மாறாக அது பல கிளைகளாகும், «بضع وسبعون، أو بضع وستون شعبة», ஆனால் அவற்றில் சிறந்தது ஒரே வார்த்தை: அது «لا إله إلا الله» ஆகும்; அவற்றில் எளிதானது வழிப்போக்கர்களுக்குத் தீங்கு தரும் ஒவ்வொன்றையும் -கல், முள் அல்லது வேறு ஏதாவது- பாதையிலிருந்து அகற்றுவதாகும்; «والحياء شعبة من الإيمان»; எனவே அஹ்லுஸ் சுன்னா வல் ஜமாஅத்தினரிடம் செயல்கள் ஈமானைச் சேர்ந்தவை; ஷரீஆ ஆதாரங்கள் அறிவித்த உண்மை இதுவே, இது அவற்றில் ஒன்றாகும்.",
+   "backSentences": [
+    "Faith is not a single trait, or a single branch, but many branches, «بضع وسبعون، أو بضع وستون شعبة», but the best of them is one word: it is «لا إله إلا الله», and the easiest of them is removing everything that harms passers-by, such as a stone, or thorns, or other than that, from the road, «والحياء شعبة من الإيمان», so deeds are part of faith with Ahl al-Sunnah wal-Jama'ah, and it is the truth that the legal proofs have shown, and this is one of them."
+   ],
+   "backTranslation": "Faith is not a single trait, or a single branch, but many branches, «بضع وسبعون، أو بضع وستون شعبة», but the best of them is one word: it is «لا إله إلا الله», and the easiest of them is removing everything that harms passers-by, such as a stone, or thorns, or other than that, from the road, «والحياء شعبة من الإيمان», so deeds are part of faith with Ahl al-Sunnah wal-Jama'ah, and it is the truth that the legal proofs have shown, and this is one of them.",
+   "glossaryTerms": [
+    "s.iman",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "بضع وسبعون، أو بضع وستون شعبة",
+    "لا إله إلا الله",
+    "والحياء شعبة من الإيمان"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا إله إلا الله",
+     "why": "sentence"
+    },
+    {
+     "ar": "والحياء شعبة من الإيمان",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3276:benefits",
+   "hadith": "3276",
+   "field": "benefits",
+   "ar": [
+    "الإيمان مراتب بعضها فوق بعض في الأهمية.",
+    "الإيمان عند أهل السنة قول وعمل.",
+    "الإيمان دافع للعمل الصالح.",
+    "الإيمان يتجزأ ولذلك فهو يزيد وينقص.",
+    "الإيمان أمر مكتسب.",
+    "فضيلة الحياء والحث على التخلق به."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3276",
+   "sentences": [
+    "ஈமான் படித்தரங்களைக் கொண்டது, முக்கியத்துவத்தில் சில சிலவற்றுக்கு மேல் உள்ளன.",
+    "அஹ்லுஸ் சுன்னாவிடம் ஈமான் என்பது சொல்லும் செயலுமாகும்.",
+    "ஈமான் நற்செயலுக்குத் தூண்டுகோலாகும்.",
+    "ஈமான் பகுக்கப்படக்கூடியது, எனவே அது கூடுகிறது, குறைகிறது.",
+    "ஈமான் சம்பாதிக்கப்படும் ஒன்றாகும்.",
+    "வெட்கத்தின் சிறப்பும் அதை குணமாக்கிக்கொள்ளத் தூண்டுதலும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "ஈமான் படித்தரங்களைக் கொண்டது, முக்கியத்துவத்தில் சில சிலவற்றுக்கு மேல் உள்ளன.",
+    "அஹ்லுஸ் சுன்னாவிடம் ஈமான் என்பது சொல்லும் செயலுமாகும்.",
+    "ஈமான் நற்செயலுக்குத் தூண்டுகோலாகும்.",
+    "ஈமான் பகுக்கப்படக்கூடியது, எனவே அது கூடுகிறது, குறைகிறது.",
+    "ஈமான் சம்பாதிக்கப்படும் ஒன்றாகும்.",
+    "வெட்கத்தின் சிறப்பும் அதை குணமாக்கிக்கொள்ளத் தூண்டுதலும்."
+   ],
+   "backSentences": [
+    "Faith is in ranks, some above others in importance.",
+    "Faith with Ahl al-Sunnah is word and deed.",
+    "Faith is a motive to righteous deeds.",
+    "Faith is divisible, and so it increases and decreases.",
+    "Faith is something a person acquires.",
+    "The merit of modesty and the encouragement to take it as one's character."
+   ],
+   "backTranslation": "Faith is in ranks, some above others in importance. Faith with Ahl al-Sunnah is word and deed. Faith is a motive to righteous deeds. Faith is divisible, and so it increases and decreases. Faith is something a person acquires. The merit of modesty and the encouragement to take it as one's character.",
+   "glossaryTerms": [
+    "s.iman",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3290:sharh",
+   "hadith": "3290",
+   "field": "sharh",
+   "ar": "ذكر أسامة بن زيد رضي الله عنهما أن إحدى بنات رسول الله صلى الله عليه وسلم أرسلت إليه رسولاً، تقول له إن ابنها قد احتضر، أي: حضره الموت. وأنها تطلب من النبي صلى الله عليه وسلم أن يحضر، فبلَّغ الرسول رسول الله صلى الله عليه وسلم فقال له النبي صلى الله عليه وسلم \"مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى\".\nأمر النبي -عليه الصلاة والسلام- الرجل الذي أرسلته ابنته أن يأمر ابنته -أم هذا الصبي- بهذه الكلمات:\nقال: \"فلتصبر\" يعني على هذه المصيبة \"ولتحتسب\": أي: تحتسب الأجر على الله بصبرها؛ لأن من الناس من يصبر ولا يحتسب، لكن إذا صبر واحتسب الأجر على الله، يعني: أراد بصبره أن يثيبه الله ويأجره، فهذا هو الاحتساب.\nقوله: \"فإن لله ما أخذ وله ما أعطى\": هذه الجملة عظيمة؛ إذا كان الشيء كله لله، إن أخذ منك شيئاً فهو ملكه، وإن أعطاك شيئاً فهو ملكه، فكيف تسخط إذا أخذ منك ما يملكه هو؟\nولهذا يسن للإنسان إذا أصيب بمصيبة أن يقول \"إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ\" يعني: نحن ملك لله يفعل بنا ما يشاء، وكذلك ما نحبه إذا أخذه من بين أيدينا فهو له سبحانه له ما أخذ وله ما أعطى، حتى الذي يعطيك أنت لا تملكه، هو لله، ولهذا لا يمكن أن تتصرف فيما أعطاك الله إلا على الوجه الذي أذن لك فيه؛ وهذا دليل على أن ملكنا لما يعطينا الله ملك قاصر، ما نتصرف فيه تصرفا مطلقاً.\nولهذا قال: \"لله ما أخذ وله ما أعطى\" فإذا كان لله ما أخذ، فكيف نجزع؟ كيف نتسخط أن يأخذ المالك ما ملك سبحانه وتعالى؟ هذا خلاف المعقول وخلاف المنقول!\nقال: \"وكل شيء عنده بأجل مسمى\" كل شيء عنده بمقدار.\n\"بأجل مسمى\" أي: معين، فإذا أيقنت بهذا؛ إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى؛ اقتنعت. وهذه الجملة الأخيرة تعني أن الإنسان لا يمكن أن يغير المكتوب المؤجل لا بتقديم ولا بتأخير، كما قال الله تعالى: (لِكُلِّ أُمَّةٍ أَجَلٌ إِذَا جَاءَ أَجَلُهُمْ فَلا يَسْتَأْخِرُونَ سَاعَةً وَلا يَسْتَقْدِمُون) ، فإذا كان الشيء مقدراً لا يتقدم ولا يتأخر، فلا فائدة من الجزع والتسخط؛ لأنه وإن جزعت أو تسخطت لن تغير شيئاً من المقدور.\nثم إن الرسول أبلغ بنت النبي صلى الله عليه وسلم ما أمره أن يبلغه إياها، ولكنها أرسلت إليه تطلب أن يحضر، فقام -عليه الصلاة والسلام- هو وجماعة من أصحابه، فوصل إليها، فرفع إليه الصبي ونفسه تصعد وتنزل، فبكى الرسول -عليه الصلاة والسلام- ودمعت عيناه. فظن سعد بن عباده أن الرسول صلى الله عليه وسلم بكى جزعاً، فقال النبي -عليه الصلاة والسلام-: \"هذه رحمة\" أي بكيت رحمة بالصبي لا جزعاً بالمقدور.\nثم قال -عليه الصلاة والسلام-: \"إنما يرحم الله من عباده الرحماء\" ففي هذا دليل على جواز البكاء رحمة بالمصاب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3290",
+   "sentences": [
+    "உஸாமா பின் ஸைத் ரழியல்லாஹு அன்ஹுமா குறிப்பிட்டார்கள்: அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் மகள்களில் ஒருவர் அவர்களிடம் ஒரு தூதுவரை அனுப்பி, «إن ابنها قد احتضر» என்று கூறினார்; அதாவது: அவனுக்கு மரணம் நெருங்கிவிட்டது.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் வர வேண்டும் என்றும் அவர் கேட்டார்; தூதுவர் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் தெரிவித்தார்; அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவரிடம் கூறினார்கள்: «مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى».",
+    "நபி -ஸல்லல்லாஹு அலைஹி வஸல்லம்- தமது மகள் அனுப்பிய மனிதரிடம், தம் மகளுக்கு -அந்தக் குழந்தையின் தாய்க்கு- இந்த வார்த்தைகளைக் கொண்டு கட்டளையிடுமாறு கட்டளையிட்டார்கள்:",
+    "அவர்கள் கூறினார்கள்: «فلتصبر» அதாவது இந்தச் சோதனையின் மீது, «ولتحتسب»: அதாவது தனது பொறுமையின் மூலம் அல்லாஹ்விடம் கூலியை எதிர்பார்க்கட்டும்;",
+    "ஏனெனில் மக்களில் பொறுமையாக இருந்தும் கூலியை எதிர்பார்க்காதவர் உண்டு; ஆனால் அவர் பொறுமையாக இருந்து அல்லாஹ்விடம் கூலியை எதிர்பார்த்தால், அதாவது: தனது பொறுமையின் மூலம் அல்லாஹ் தனக்கு வெகுமதியும் கூலியும் அளிக்க வேண்டும் என்று நாடினால், அதுவே இஹ்திஸாப் ஆகும்.",
+    "அவர்களின் கூற்று: «فإن لله ما أخذ وله ما أعطى»: இது ஒரு மகத்தான வாக்கியம்;",
+    "எல்லாப் பொருளும் அல்லாஹ்வுக்கே உரியது என்றால், உன்னிடமிருந்து அவன் ஏதாவது எடுத்தால் அது அவனது உடைமை, உனக்கு ஏதாவது கொடுத்தால் அதுவும் அவனது உடைமை; அப்படியிருக்க அவனே சொந்தமாக்கியதை உன்னிடமிருந்து எடுத்தால் நீ எப்படிக் கோபப்படுவாய்?",
+    "எனவே மனிதனுக்கு ஒரு சோதனை ஏற்பட்டால் (Innā lillāhi wa innā ilaihi rāji'ūn) [2:156] என்று கூறுவது சுன்னாவாகும்; அதாவது: நாங்கள் அல்லாஹ்வின் உடைமை, அவன் நாடியதை எங்களிடம் செய்கிறான்; அவ்வாறே நாங்கள் நேசிப்பதை எங்கள் கைகளிலிருந்து அவன் எடுத்தால் அது அவனுடையது, «سبحانه له ما أخذ وله ما أعطى»; உனக்கு அவன் கொடுப்பதைக் கூட நீ சொந்தமாக்கவில்லை, அது அல்லாஹ்வுடையது; எனவே அல்லாஹ் உனக்குக் கொடுத்ததில் அவன் உனக்கு அனுமதித்த வழியில் அன்றி நீ செயல்பட முடியாது;",
+    "அல்லாஹ் நமக்குக் கொடுப்பதன் மீதான நமது உடைமை வரையறுக்கப்பட்ட உடைமை என்பதற்கும், அதில் நாம் முழுமையாகச் செயல்படுவதில்லை என்பதற்கும் இது ஆதாரமாகும்.",
+    "எனவே அவர்கள் கூறினார்கள்: «لله ما أخذ وله ما أعطى»; ஆகவே «كان لله ما أخذ» என்றால், நாம் எப்படிப் பொறுமையிழப்போம்?",
+    "தூயவன், உயர்ந்தவன் ஆகிய உரிமையாளன் தான் சொந்தமாக்கியதை எடுத்துக்கொள்வதில் நாம் எப்படிக் கோபப்படுவோம்?",
+    "இது அறிவுக்கும் அறிவிப்புக்கும் முரணானது.",
+    "அவர்கள் கூறினார்கள்: «وكل شيء عنده بأجل مسمى», «كل شيء عنده بمقدار».",
+    "«بأجل مسمى» அதாவது: நிர்ணயிக்கப்பட்டது; இதை நீ உறுதியாக நம்பினால்;",
+    "«إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى»;",
+    "நீ திருப்தியடைவாய்.",
+    "இந்தக் கடைசி வாக்கியம், எழுதப்பட்டு நிர்ணயிக்கப்பட்டதை முற்படுத்தியோ பிற்படுத்தியோ மனிதனால் மாற்ற முடியாது என்பதைக் குறிக்கிறது; உயர்ந்த அல்லாஹ் கூறியது போல: (Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn) [10:49]; ஆகவே ஒரு விஷயம் முந்தவோ பிந்தவோ செய்யாதவாறு நிர்ணயிக்கப்பட்டிருந்தால், பொறுமையிழப்பதாலும் கோபப்படுவதாலும் எந்தப் பயனும் இல்லை;",
+    "ஏனெனில் நீ பொறுமையிழந்தாலும் கோபப்பட்டாலும் நிர்ணயிக்கப்பட்டதில் எதையும் மாற்றமாட்டாய்.",
+    "பின்னர் தூதுவர், நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் மகளுக்கு, அவருக்குத் தெரிவிக்குமாறு அவர்கள் கட்டளையிட்டதைத் தெரிவித்தார்; ஆனால் அவர்கள் வர வேண்டும் என்று கேட்டு அவர் மீண்டும் ஆளனுப்பினார்; அப்போது அவர்கள் -ஸல்லல்லாஹு அலைஹி வஸல்லம்- தம் தோழர்களில் ஒரு குழுவுடன் எழுந்து அவரிடம் சென்றடைந்தார்கள்; குழந்தை அவர்களிடம் உயர்த்தப்பட்டது, அதன் மூச்சு ஏறி இறங்கிக்கொண்டிருந்தது; அப்போது தூதர் -ஸல்லல்லாஹு அலைஹி வஸல்லம்- அழுதார்கள், அவர்களின் கண்கள் கண்ணீர் சொரிந்தன.",
+    "தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் பொறுமையின்மையால் அழுதார்கள் என்று ஸஅத் பின் உபாதா நினைத்தார்; அப்போது நபி -ஸல்லல்லாஹு அலைஹி வஸல்லம்- கூறினார்கள்: «هذه رحمة»; அதாவது நிர்ணயிக்கப்பட்டதன் மீதான பொறுமையின்மையால் அல்ல, குழந்தையின் மீதான இரக்கத்தால்தான் நான் அழுதேன்.",
+    "பின்னர் அவர்கள் -ஸல்லல்லாஹு அலைஹி வஸல்லம்- கூறினார்கள்: «إنما يرحم الله من عباده الرحماء»; சோதனைக்குள்ளானவர் மீதான இரக்கத்தால் அழுவது ஆகுமானது என்பதற்கு இதில் ஆதாரம் உள்ளது."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    9,
+    12,
+    13,
+    18,
+    20
+   ],
+   "text": "உஸாமா பின் ஸைத் ரழியல்லாஹு அன்ஹுமா குறிப்பிட்டார்கள்: அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் மகள்களில் ஒருவர் அவர்களிடம் ஒரு தூதுவரை அனுப்பி, «إن ابنها قد احتضر» என்று கூறினார்; அதாவது: அவனுக்கு மரணம் நெருங்கிவிட்டது. நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் வர வேண்டும் என்றும் அவர் கேட்டார்; தூதுவர் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் தெரிவித்தார்; அப்போது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவரிடம் கூறினார்கள்: «مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى».\n\nநபி -ஸல்லல்லாஹு அலைஹி வஸல்லம்- தமது மகள் அனுப்பிய மனிதரிடம், தம் மகளுக்கு -அந்தக் குழந்தையின் தாய்க்கு- இந்த வார்த்தைகளைக் கொண்டு கட்டளையிடுமாறு கட்டளையிட்டார்கள்:\n\nஅவர்கள் கூறினார்கள்: «فلتصبر» அதாவது இந்தச் சோதனையின் மீது, «ولتحتسب»: அதாவது தனது பொறுமையின் மூலம் அல்லாஹ்விடம் கூலியை எதிர்பார்க்கட்டும்; ஏனெனில் மக்களில் பொறுமையாக இருந்தும் கூலியை எதிர்பார்க்காதவர் உண்டு; ஆனால் அவர் பொறுமையாக இருந்து அல்லாஹ்விடம் கூலியை எதிர்பார்த்தால், அதாவது: தனது பொறுமையின் மூலம் அல்லாஹ் தனக்கு வெகுமதியும் கூலியும் அளிக்க வேண்டும் என்று நாடினால், அதுவே இஹ்திஸாப் ஆகும்.\n\nஅவர்களின் கூற்று: «فإن لله ما أخذ وله ما أعطى»: இது ஒரு மகத்தான வாக்கியம்; எல்லாப் பொருளும் அல்லாஹ்வுக்கே உரியது என்றால், உன்னிடமிருந்து அவன் ஏதாவது எடுத்தால் அது அவனது உடைமை, உனக்கு ஏதாவது கொடுத்தால் அதுவும் அவனது உடைமை; அப்படியிருக்க அவனே சொந்தமாக்கியதை உன்னிடமிருந்து எடுத்தால் நீ எப்படிக் கோபப்படுவாய்?\n\nஎனவே மனிதனுக்கு ஒரு சோதனை ஏற்பட்டால் (Innā lillāhi wa innā ilaihi rāji'ūn) [2:156] என்று கூறுவது சுன்னாவாகும்; அதாவது: நாங்கள் அல்லாஹ்வின் உடைமை, அவன் நாடியதை எங்களிடம் செய்கிறான்; அவ்வாறே நாங்கள் நேசிப்பதை எங்கள் கைகளிலிருந்து அவன் எடுத்தால் அது அவனுடையது, «سبحانه له ما أخذ وله ما أعطى»; உனக்கு அவன் கொடுப்பதைக் கூட நீ சொந்தமாக்கவில்லை, அது அல்லாஹ்வுடையது; எனவே அல்லாஹ் உனக்குக் கொடுத்ததில் அவன் உனக்கு அனுமதித்த வழியில் அன்றி நீ செயல்பட முடியாது; அல்லாஹ் நமக்குக் கொடுப்பதன் மீதான நமது உடைமை வரையறுக்கப்பட்ட உடைமை என்பதற்கும், அதில் நாம் முழுமையாகச் செயல்படுவதில்லை என்பதற்கும் இது ஆதாரமாகும்.\n\nஎனவே அவர்கள் கூறினார்கள்: «لله ما أخذ وله ما أعطى»; ஆகவே «كان لله ما أخذ» என்றால், நாம் எப்படிப் பொறுமையிழப்போம்? தூயவன், உயர்ந்தவன் ஆகிய உரிமையாளன் தான் சொந்தமாக்கியதை எடுத்துக்கொள்வதில் நாம் எப்படிக் கோபப்படுவோம்? இது அறிவுக்கும் அறிவிப்புக்கும் முரணானது.\n\nஅவர்கள் கூறினார்கள்: «وكل شيء عنده بأجل مسمى», «كل شيء عنده بمقدار».\n\n«بأجل مسمى» அதாவது: நிர்ணயிக்கப்பட்டது; இதை நீ உறுதியாக நம்பினால்; «إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى»; நீ திருப்தியடைவாய். இந்தக் கடைசி வாக்கியம், எழுதப்பட்டு நிர்ணயிக்கப்பட்டதை முற்படுத்தியோ பிற்படுத்தியோ மனிதனால் மாற்ற முடியாது என்பதைக் குறிக்கிறது; உயர்ந்த அல்லாஹ் கூறியது போல: (Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn) [10:49]; ஆகவே ஒரு விஷயம் முந்தவோ பிந்தவோ செய்யாதவாறு நிர்ணயிக்கப்பட்டிருந்தால், பொறுமையிழப்பதாலும் கோபப்படுவதாலும் எந்தப் பயனும் இல்லை; ஏனெனில் நீ பொறுமையிழந்தாலும் கோபப்பட்டாலும் நிர்ணயிக்கப்பட்டதில் எதையும் மாற்றமாட்டாய்.\n\nபின்னர் தூதுவர், நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் மகளுக்கு, அவருக்குத் தெரிவிக்குமாறு அவர்கள் கட்டளையிட்டதைத் தெரிவித்தார்; ஆனால் அவர்கள் வர வேண்டும் என்று கேட்டு அவர் மீண்டும் ஆளனுப்பினார்; அப்போது அவர்கள் -ஸல்லல்லாஹு அலைஹி வஸல்லம்- தம் தோழர்களில் ஒரு குழுவுடன் எழுந்து அவரிடம் சென்றடைந்தார்கள்; குழந்தை அவர்களிடம் உயர்த்தப்பட்டது, அதன் மூச்சு ஏறி இறங்கிக்கொண்டிருந்தது; அப்போது தூதர் -ஸல்லல்லாஹு அலைஹி வஸல்லம்- அழுதார்கள், அவர்களின் கண்கள் கண்ணீர் சொரிந்தன. தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் பொறுமையின்மையால் அழுதார்கள் என்று ஸஅத் பின் உபாதா நினைத்தார்; அப்போது நபி -ஸல்லல்லாஹு அலைஹி வஸல்லம்- கூறினார்கள்: «هذه رحمة»; அதாவது நிர்ணயிக்கப்பட்டதன் மீதான பொறுமையின்மையால் அல்ல, குழந்தையின் மீதான இரக்கத்தால்தான் நான் அழுதேன்.\n\nபின்னர் அவர்கள் -ஸல்லல்லாஹு அலைஹி வஸல்லம்- கூறினார்கள்: «إنما يرحم الله من عباده الرحماء»; சோதனைக்குள்ளானவர் மீதான இரக்கத்தால் அழுவது ஆகுமானது என்பதற்கு இதில் ஆதாரம் உள்ளது.",
+   "backSentences": [
+    "Usama ibn Zayd, may Allah be pleased with them, mentioned that one of the daughters of the Messenger of Allah, peace and blessings of Allah be upon him, sent him a messenger, saying to him «إن ابنها قد احتضر», that is: death had come to him.",
+    "And that she asks the Prophet, peace and blessings of Allah be upon him, to come, so the messenger conveyed it to the Messenger of Allah, peace and blessings of Allah be upon him, and the Prophet, peace and blessings of Allah be upon him, said to him «مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى».",
+    "The Prophet, peace and blessings of Allah be upon him, commanded the man whom his daughter had sent to command his daughter - the mother of this boy - with these words:",
+    "He said: «فلتصبر», meaning over this calamity, «ولتحتسب»: that is, let her seek the reward from Allah by her patience;",
+    "For among people is one who is patient and does not seek the reward, but if he is patient and seeks the reward from Allah, that is: he intends by his patience that Allah repay and reward him, then this is seeking the reward.",
+    "His saying: «فإن لله ما أخذ وله ما أعطى»: this sentence is great;",
+    "If everything belongs to Allah, if He takes something from you it is His property, and if He gives you something it is His property, so how can you be angry if He takes from you what He Himself owns?",
+    "For this it is Sunnah for a person, when a calamity strikes him, to say (Innā lillāhi wa innā ilaihi rāji'ūn) [2:156], meaning: we are the property of Allah, He does with us what He wills, and likewise what we love, if He takes it from our hands, it is His «سبحانه له ما أخذ وله ما أعطى», even what He gives you, you do not own it, it is Allah's, and for this you cannot dispose of what Allah has given you except in the way He has permitted you;",
+    "And this is evidence that our ownership of what Allah gives us is a limited ownership; we do not dispose of it absolutely.",
+    "For this he said: «لله ما أخذ وله ما أعطى»; so if «كان لله ما أخذ», how can we be impatient?",
+    "How can we be angry that the Owner takes what He owns, Glorified and Exalted is He?",
+    "This is against reason and against the transmitted texts.",
+    "He said: «وكل شيء عنده بأجل مسمى», «كل شيء عنده بمقدار».",
+    "«بأجل مسمى», that is: appointed; so if you are certain of this;",
+    "«إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى»;",
+    "you will be content.",
+    "This last sentence means that a person cannot change what is written and appointed, neither by bringing it forward nor by putting it back, as Allah the Exalted said: (Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn) [10:49]; so if the thing is decreed and does not come earlier or later, there is no benefit in impatience and anger;",
+    "For even if you are impatient or angry, you will not change anything of what is decreed.",
+    "Then the messenger conveyed to the daughter of the Prophet, peace and blessings of Allah be upon him, what he had commanded him to convey to her, but she sent to him asking him to come, so he rose, peace and blessings of Allah be upon him, he and a group of his companions, and reached her, and the boy was lifted to him with his breath rising and falling, so the Messenger, peace and blessings of Allah be upon him, wept and his eyes shed tears.",
+    "So Sa'd ibn Ubada thought that the Messenger, peace and blessings of Allah be upon him, wept out of impatience, so the Prophet, peace and blessings of Allah be upon him, said: «هذه رحمة», meaning I wept out of mercy for the boy, not out of impatience with what was decreed.",
+    "Then he said, peace and blessings of Allah be upon him: «إنما يرحم الله من عباده الرحماء»; in this is evidence that weeping out of mercy for the afflicted is permitted."
+   ],
+   "backTranslation": "Usama ibn Zayd, may Allah be pleased with them, mentioned that one of the daughters of the Messenger of Allah, peace and blessings of Allah be upon him, sent him a messenger, saying to him «إن ابنها قد احتضر», that is: death had come to him. And that she asks the Prophet, peace and blessings of Allah be upon him, to come, so the messenger conveyed it to the Messenger of Allah, peace and blessings of Allah be upon him, and the Prophet, peace and blessings of Allah be upon him, said to him «مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى». The Prophet, peace and blessings of Allah be upon him, commanded the man whom his daughter had sent to command his daughter - the mother of this boy - with these words: He said: «فلتصبر», meaning over this calamity, «ولتحتسب»: that is, let her seek the reward from Allah by her patience; For among people is one who is patient and does not seek the reward, but if he is patient and seeks the reward from Allah, that is: he intends by his patience that Allah repay and reward him, then this is seeking the reward. His saying: «فإن لله ما أخذ وله ما أعطى»: this sentence is great; If everything belongs to Allah, if He takes something from you it is His property, and if He gives you something it is His property, so how can you be angry if He takes from you what He Himself owns? For this it is Sunnah for a person, when a calamity strikes him, to say (Innā lillāhi wa innā ilaihi rāji'ūn) [2:156], meaning: we are the property of Allah, He does with us what He wills, and likewise what we love, if He takes it from our hands, it is His «سبحانه له ما أخذ وله ما أعطى», even what He gives you, you do not own it, it is Allah's, and for this you cannot dispose of what Allah has given you except in the way He has permitted you; And this is evidence that our ownership of what Allah gives us is a limited ownership; we do not dispose of it absolutely. For this he said: «لله ما أخذ وله ما أعطى»; so if «كان لله ما أخذ», how can we be impatient? How can we be angry that the Owner takes what He owns, Glorified and Exalted is He? This is against reason and against the transmitted texts. He said: «وكل شيء عنده بأجل مسمى», «كل شيء عنده بمقدار». «بأجل مسمى», that is: appointed; so if you are certain of this; «إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى»; you will be content. This last sentence means that a person cannot change what is written and appointed, neither by bringing it forward nor by putting it back, as Allah the Exalted said: (Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn) [10:49]; so if the thing is decreed and does not come earlier or later, there is no benefit in impatience and anger; For even if you are impatient or angry, you will not change anything of what is decreed. Then the messenger conveyed to the daughter of the Prophet, peace and blessings of Allah be upon him, what he had commanded him to convey to her, but she sent to him asking him to come, so he rose, peace and blessings of Allah be upon him, he and a group of his companions, and reached her, and the boy was lifted to him with his breath rising and falling, so the Messenger, peace and blessings of Allah be upon him, wept and his eyes shed tears. So Sa'd ibn Ubada thought that the Messenger, peace and blessings of Allah be upon him, wept out of impatience, so the Prophet, peace and blessings of Allah be upon him, said: «هذه رحمة», meaning I wept out of mercy for the boy, not out of impatience with what was decreed. Then he said, peace and blessings of Allah be upon him: «إنما يرحم الله من عباده الرحماء»; in this is evidence that weeping out of mercy for the afflicted is permitted.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "إن ابنها قد احتضر",
+    "مرها فلتصبر ولتحتسب، فإن لله ما أخذ وله ما أعطى، وكل شيء عنده بأجل مسمى",
+    "فلتصبر",
+    "ولتحتسب",
+    "فإن لله ما أخذ وله ما أعطى",
+    "سبحانه له ما أخذ وله ما أعطى",
+    "لله ما أخذ وله ما أعطى",
+    "كان لله ما أخذ",
+    "وكل شيء عنده بأجل مسمى",
+    "كل شيء عنده بمقدار",
+    "بأجل مسمى",
+    "إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى",
+    "هذه رحمة",
+    "إنما يرحم الله من عباده الرحماء"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
+     "sura": 2,
+     "aya": 156,
+     "whole": false,
+     "translit": "Innā lillāhi wa innā ilaihi rāji'ūn"
+    },
+    {
+     "ar": "لِكُلِّ أُمَّةٍ أَجَلٌ إِذَا جَاءَ أَجَلُهُمْ فَلا يَسْتَأْخِرُونَ سَاعَةً وَلا يَسْتَقْدِمُون",
+     "sura": 10,
+     "aya": 49,
+     "whole": false,
+     "translit": "Likulli ummatin ajalun, idhā jā'a ajaluhum falā yasta'khirūna sā'atan walā yastaqdimūn"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "إن ابنها قد احتضر",
+     "why": "speech"
+    },
+    {
+     "ar": "سبحانه له ما أخذ وله ما أعطى",
+     "why": "speech"
+    },
+    {
+     "ar": "كان لله ما أخذ",
+     "why": "speech"
+    },
+    {
+     "ar": "كل شيء عنده بمقدار",
+     "why": "speech"
+    },
+    {
+     "ar": "إن لله ما أخذ وله ماأعطى، وكل شيء عنده بأجل مسمى",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula «ஸல்லல்லாஹு அலைஹி வஸல்லம்», not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3290:benefits",
+   "hadith": "3290",
+   "field": "benefits",
+   "ar": [
+    "الحديث دليل على وجوب الصبر؛ لأن الرسول -صلى الله عليه وسلم- قال: \"مرها فلتصبر ولتحتسب\".",
+    "جواز طلب الحضور من ذوي الفضل للمحتضر، والدعاء للميت.",
+    "استحباب إبرار المقسم إذا اقسم عليك في فعل أمر جائز.",
+    "الترغيب في الشفقة على خلق الله والرحمة لهم.",
+    "الرهبة من قسوة القلب وجمود العين.",
+    "جواز البكاء من غير نوح.",
+    "تسلية من نزلت به المصيبة بما يخفف من ألم مُصابه.",
+    "جواز المشي مع الشخص المدعو إلى التعزية وإلى عيادة المريض من غير إذن الداعي، بخلاف الوليمة؛ لأنه قد لا يكون الطعام كافيًا.",
+    "استحباب أمر صاحب المصيبة بالصبر قبل وقوع الموت؛ ليقع وهو راض بقدر الله.",
+    "إخبار من يستدعى لأمر بالأمر الذي يستدعى من أجله.",
+    "جواز تكرار الدعوة.",
+    "وجوب تقديم السلام على الكلام.",
+    "عيادة المريض ولو كان مفضولا أو صبيا صغيرا من مكارم الأخلاق، ولذلك ينبغي على أهل الفضل ألا يقطعوا الناس عن فضلهم.",
+    "جواز استفهام التابع من إمامه وشيخه عما يشكل عليه.",
+    "تقديم حسن الأدب على السؤال ظاهر في قول سعد بن عبادة: يا رسول الله ما هذا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3290",
+   "sentences": [
+    "பொறுமை கடமை என்பதற்கு இந்த ஹதீஸ் ஆதாரமாகும்;",
+    "ஏனெனில் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் கூறினார்கள்: «مرها فلتصبر ولتحتسب».",
+    "மரணத் தருவாயில் உள்ளவரிடம் சிறப்புக்குரியவர்கள் வருமாறு கோருவதும், இறந்தவருக்காகத் துஆ செய்வதும் ஆகுமானது.",
+    "ஆகுமான ஒரு காரியத்தைச் செய்வது குறித்து உன் மீது சத்தியம் செய்தவரின் சத்தியத்தை நிறைவேற்றுவது விரும்பத்தக்கது.",
+    "அல்லாஹ்வின் படைப்புகள் மீது இரக்கம் காட்டவும் கருணை காட்டவும் தூண்டுதல்.",
+    "உள்ளத்தின் கடினத்தன்மை, கண்ணின் வறட்சி ஆகியவற்றைப் பற்றிய அச்சுறுத்தல்.",
+    "ஒப்பாரி இல்லாமல் அழுவது ஆகுமானது.",
+    "சோதனை இறங்கியவருக்கு அவரது சோதனையின் வலியைக் குறைப்பதைக் கொண்டு ஆறுதல் கூறுதல்.",
+    "இரங்கல் தெரிவிக்கவும் நோயாளியை நலம் விசாரிக்கவும் அழைக்கப்பட்டவருடன், அழைத்தவரின் அனுமதியின்றிச் செல்வது ஆகுமானது, திருமண விருந்தைப் போலன்றி;",
+    "ஏனெனில் உணவு போதுமானதாக இல்லாமல் இருக்கலாம்.",
+    "மரணம் நிகழ்வதற்கு முன் சோதனைக்குள்ளானவரைப் பொறுமையாக இருக்குமாறு கட்டளையிடுவது விரும்பத்தக்கது;",
+    "அல்லாஹ்வின் விதியைப் பொருந்திக்கொண்ட நிலையில் அது நிகழ்வதற்காக.",
+    "ஒரு விஷயத்திற்காக அழைக்கப்படுபவருக்கு அவர் எதற்காக அழைக்கப்படுகிறார் என்பதை அறிவித்தல்.",
+    "அழைப்பை மீண்டும் விடுப்பது ஆகுமானது.",
+    "பேச்சுக்கு முன் ஸலாம் கூறுவது கடமை.",
+    "சிறப்பில் குறைந்தவராகவோ சிறு குழந்தையாகவோ இருந்தாலும் நோயாளியை நலம் விசாரிப்பது உயர்ந்த குணங்களில் உள்ளதாகும்; எனவே சிறப்புக்குரியவர்கள் மக்களைத் தங்கள் சிறப்பிலிருந்து துண்டித்துவிடக் கூடாது.",
+    "பின்பற்றுபவர் தமக்குத் தெளிவில்லாததைப் பற்றித் தம் தலைவரிடமும் ஆசிரியரிடமும் கேட்பது ஆகுமானது.",
+    "கேள்விக்கு முன் நல்ல ஒழுக்கத்தை முற்படுத்துவது ஸஅத் பின் உபாதாவின் இந்தக் கூற்றில் தெளிவாக உள்ளது: «يا رسول الله ما هذا»."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "text": [
+    "பொறுமை கடமை என்பதற்கு இந்த ஹதீஸ் ஆதாரமாகும்; ஏனெனில் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் கூறினார்கள்: «مرها فلتصبر ولتحتسب».",
+    "மரணத் தருவாயில் உள்ளவரிடம் சிறப்புக்குரியவர்கள் வருமாறு கோருவதும், இறந்தவருக்காகத் துஆ செய்வதும் ஆகுமானது.",
+    "ஆகுமான ஒரு காரியத்தைச் செய்வது குறித்து உன் மீது சத்தியம் செய்தவரின் சத்தியத்தை நிறைவேற்றுவது விரும்பத்தக்கது.",
+    "அல்லாஹ்வின் படைப்புகள் மீது இரக்கம் காட்டவும் கருணை காட்டவும் தூண்டுதல்.",
+    "உள்ளத்தின் கடினத்தன்மை, கண்ணின் வறட்சி ஆகியவற்றைப் பற்றிய அச்சுறுத்தல்.",
+    "ஒப்பாரி இல்லாமல் அழுவது ஆகுமானது.",
+    "சோதனை இறங்கியவருக்கு அவரது சோதனையின் வலியைக் குறைப்பதைக் கொண்டு ஆறுதல் கூறுதல்.",
+    "இரங்கல் தெரிவிக்கவும் நோயாளியை நலம் விசாரிக்கவும் அழைக்கப்பட்டவருடன், அழைத்தவரின் அனுமதியின்றிச் செல்வது ஆகுமானது, திருமண விருந்தைப் போலன்றி; ஏனெனில் உணவு போதுமானதாக இல்லாமல் இருக்கலாம்.",
+    "மரணம் நிகழ்வதற்கு முன் சோதனைக்குள்ளானவரைப் பொறுமையாக இருக்குமாறு கட்டளையிடுவது விரும்பத்தக்கது; அல்லாஹ்வின் விதியைப் பொருந்திக்கொண்ட நிலையில் அது நிகழ்வதற்காக.",
+    "ஒரு விஷயத்திற்காக அழைக்கப்படுபவருக்கு அவர் எதற்காக அழைக்கப்படுகிறார் என்பதை அறிவித்தல்.",
+    "அழைப்பை மீண்டும் விடுப்பது ஆகுமானது.",
+    "பேச்சுக்கு முன் ஸலாம் கூறுவது கடமை.",
+    "சிறப்பில் குறைந்தவராகவோ சிறு குழந்தையாகவோ இருந்தாலும் நோயாளியை நலம் விசாரிப்பது உயர்ந்த குணங்களில் உள்ளதாகும்; எனவே சிறப்புக்குரியவர்கள் மக்களைத் தங்கள் சிறப்பிலிருந்து துண்டித்துவிடக் கூடாது.",
+    "பின்பற்றுபவர் தமக்குத் தெளிவில்லாததைப் பற்றித் தம் தலைவரிடமும் ஆசிரியரிடமும் கேட்பது ஆகுமானது.",
+    "கேள்விக்கு முன் நல்ல ஒழுக்கத்தை முற்படுத்துவது ஸஅத் பின் உபாதாவின் இந்தக் கூற்றில் தெளிவாக உள்ளது: «يا رسول الله ما هذا»."
+   ],
+   "backSentences": [
+    "The hadith is evidence that patience is obligatory;",
+    "because the Messenger, peace and blessings of Allah be upon him, said: «مرها فلتصبر ولتحتسب».",
+    "The permissibility of asking people of virtue to come to the dying, and supplicating for the dead.",
+    "The recommendation of fulfilling the oath of one who swears, if he swears to you about doing a permissible thing.",
+    "Encouragement to compassion for Allah's creatures and mercy to them.",
+    "Fear of hardness of heart and dryness of the eye.",
+    "The permissibility of weeping without wailing.",
+    "Consoling the one upon whom calamity has descended with what lightens the pain of his calamity.",
+    "The permissibility of walking with the person invited to a condolence and to visiting the sick without the inviter's permission, unlike a wedding feast;",
+    "because the food may not be enough.",
+    "The recommendation of commanding the afflicted to be patient before death occurs;",
+    "so that it occurs while she is content with Allah's decree.",
+    "Telling the one who is called for a matter about the matter he is called for.",
+    "The permissibility of repeating the invitation.",
+    "The obligation of giving the greeting of peace before speech.",
+    "Visiting the sick, even if he is lower in virtue or a small boy, is among noble manners, and so people of virtue should not cut people off from their virtue.",
+    "The permissibility of a follower asking his leader and teacher about what is unclear to him.",
+    "Putting good manners before the question is plain in the saying of Sa'd ibn Ubada: «يا رسول الله ما هذا»."
+   ],
+   "backTranslation": "The hadith is evidence that patience is obligatory; because the Messenger, peace and blessings of Allah be upon him, said: «مرها فلتصبر ولتحتسب». The permissibility of asking people of virtue to come to the dying, and supplicating for the dead. The recommendation of fulfilling the oath of one who swears, if he swears to you about doing a permissible thing. Encouragement to compassion for Allah's creatures and mercy to them. Fear of hardness of heart and dryness of the eye. The permissibility of weeping without wailing. Consoling the one upon whom calamity has descended with what lightens the pain of his calamity. The permissibility of walking with the person invited to a condolence and to visiting the sick without the inviter's permission, unlike a wedding feast; because the food may not be enough. The recommendation of commanding the afflicted to be patient before death occurs; so that it occurs while she is content with Allah's decree. Telling the one who is called for a matter about the matter he is called for. The permissibility of repeating the invitation. The obligation of giving the greeting of peace before speech. Visiting the sick, even if he is lower in virtue or a small boy, is among noble manners, and so people of virtue should not cut people off from their virtue. The permissibility of a follower asking his leader and teacher about what is unclear to him. Putting good manners before the question is plain in the saying of Sa'd ibn Ubada: «يا رسول الله ما هذا».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "مرها فلتصبر ولتحتسب",
+    "يا رسول الله ما هذا"
+   ],
+   "keptMore": [
+    {
+     "ar": "مرها فلتصبر ولتحتسب",
+     "why": "speech"
+    },
+    {
+     "ar": "يا رسول الله ما هذا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3305:sharh",
+   "hadith": "3305",
+   "field": "sharh",
+   "ar": "جاء رجل ٌ إلى النبي صلى الله عليه وسلم وطلب منه أن يجعله عاملاً على منصب من المناصب كبقية الذين ولاهم، فإنّه أخبره النبي -عليه السلام- بأمر وهو أنه عليه وعلى أصحابه أن يصبروا على ما يلقونه من ظلم وجور في المستقبل من حكام ينفردون بالمال والخيرات دون رعيتهم، فأمرهم بالصبر حتى يردوا عليه حوضه -عليه السلام-.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3305",
+   "sentences": [
+    "ஒரு மனிதர் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் வந்து, அவர்கள் நியமித்த மற்றவர்களைப் போலத் தம்மையும் ஏதேனும் ஒரு பதவியில் அதிகாரியாக நியமிக்குமாறு கேட்டார்; அப்போது நபி அலைஹிஸ்ஸலாம் அவருக்கு ஒரு விஷயத்தை அறிவித்தார்கள்: எதிர்காலத்தில் குடிமக்களை விட்டுவிட்டுச் செல்வத்தையும் நன்மைகளையும் தமக்கு மட்டுமே எடுத்துக்கொள்ளும் ஆட்சியாளர்களிடமிருந்து அவருக்கும் அவரது தோழர்களுக்கும் ஏற்படும் அநீதியையும் கொடுமையையும் அவர்கள் பொறுத்துக்கொள்ள வேண்டும்; எனவே அவர்கள் -அலைஹிஸ்ஸலாம்- அவர்களின் தடாகத்தை வந்தடையும் வரை பொறுமையாக இருக்குமாறு கட்டளையிட்டார்கள்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ஒரு மனிதர் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் வந்து, அவர்கள் நியமித்த மற்றவர்களைப் போலத் தம்மையும் ஏதேனும் ஒரு பதவியில் அதிகாரியாக நியமிக்குமாறு கேட்டார்; அப்போது நபி அலைஹிஸ்ஸலாம் அவருக்கு ஒரு விஷயத்தை அறிவித்தார்கள்: எதிர்காலத்தில் குடிமக்களை விட்டுவிட்டுச் செல்வத்தையும் நன்மைகளையும் தமக்கு மட்டுமே எடுத்துக்கொள்ளும் ஆட்சியாளர்களிடமிருந்து அவருக்கும் அவரது தோழர்களுக்கும் ஏற்படும் அநீதியையும் கொடுமையையும் அவர்கள் பொறுத்துக்கொள்ள வேண்டும்; எனவே அவர்கள் -அலைஹிஸ்ஸலாம்- அவர்களின் தடாகத்தை வந்தடையும் வரை பொறுமையாக இருக்குமாறு கட்டளையிட்டார்கள்.",
+   "backSentences": [
+    "A man came to the Prophet, peace and blessings of Allah be upon him, and asked him to appoint him as an official over one of the posts like the rest whom he had appointed, so the Prophet, peace be upon him, told him of a matter, which is that he and his companions must be patient with the injustice and oppression they will meet in the future from rulers who keep wealth and good things to themselves without their subjects, so he commanded them to be patient until they come to him at his Pond, peace be upon him."
+   ],
+   "backTranslation": "A man came to the Prophet, peace and blessings of Allah be upon him, and asked him to appoint him as an official over one of the posts like the rest whom he had appointed, so the Prophet, peace be upon him, told him of a matter, which is that he and his companions must be patient with the injustice and oppression they will meet in the future from rulers who keep wealth and good things to themselves without their subjects, so he commanded them to be patient until they come to him at his Pond, peace be upon him.",
+   "glossaryTerms": [
+    "s.as",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3305:benefits",
+   "hadith": "3305",
+   "field": "benefits",
+   "ar": [
+    "معجزة النبي -صلى الله عليه وسلم- في الإخبار عما سيقع في المستقبل.",
+    "الأفضل عدم طلب الولاية إلا إذا كان أهلا لها وليس من أحد ينافسه عليها.",
+    "بُعد نظره -صلى الله عليه وسلم- وعدم ترشيحه أحدًا لولاية لا يكون كفؤًا لها.",
+    "الصبر عند فساد الأمور، وعدم تولية أصحاب الكفاءة.",
+    "أفاد قوله \"سَتَلقَون بَعدِي أَثَرَة\" نفي ظن السائل أن رسول الله -صلى الله عليه وسلم- آثر الذي ولاَّه عليه؛ فبيَّن -صلى الله عليه وسلم- أن ذلك لا يقع في زمانه، وأنه لم يخصه بذلك لذاته وإنما لمصلحة المسلمين وإن الاستئثار للحظ الدنيوي إنما يقع بعده.",
+    "الصبر على ظلم الحاكم إذا استأثر بدنيا، وعدم الخروج عليه ما لم يأت بكفر بَوَاح.",
+    "فيه بيان منقبة للأنصار وأنهم ممن يرد الحوض على رسول الله -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3305",
+   "sentences": [
+    "எதிர்காலத்தில் நடக்கவிருப்பதை அறிவித்ததில் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் அற்புதம்.",
+    "தகுதியுடையவராக இருந்து, அதற்காக அவருடன் போட்டியிடுபவர் யாரும் இல்லாவிட்டாலே தவிர, பதவியைக் கேட்காமல் இருப்பதே சிறந்தது.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் தொலைநோக்கும், தகுதியில்லாத பதவிக்கு எவரையும் முன்மொழியாமையும்.",
+    "காரியங்கள் சீர்கெடும்போதும் தகுதியானவர்கள் நியமிக்கப்படாதபோதும் பொறுமை.",
+    "அவர்களின் கூற்றான «سَتَلقَون بَعدِي أَثَرَة» என்பது, அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் தமக்கு மேல் தாம் நியமித்தவருக்கு முன்னுரிமை அளித்தார்கள் என்ற கேள்வி கேட்டவரின் எண்ணத்தை மறுத்தது;",
+    "அது தமது காலத்தில் நடக்காது என்றும், அவரைத் தனக்காக அதில் தனித்துவப்படுத்தவில்லை, மாறாக முஸ்லிம்களின் நலனுக்காகவே என்றும், உலக ஆதாயத்திற்காகத் தனக்கென எடுத்துக்கொள்வது தமக்குப் பின்னரே நடக்கும் என்றும் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் தெளிவுபடுத்தினார்கள்.",
+    "ஆட்சியாளர் உலகத்தைத் தனக்கென எடுத்துக்கொண்டால் அவரது அநீதியின் மீது பொறுமையும், அவர் வெளிப்படையான இறைமறுப்பைக் கொண்டுவராத வரை அவருக்கு எதிராகக் கிளர்ச்சி செய்யாமையும்.",
+    "இதில் அன்ஸாரிகளின் ஒரு சிறப்பு பற்றிய விளக்கம் உள்ளது, மேலும் அவர்கள் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் தடாகத்திற்கு வருபவர்களில் உள்ளனர் என்பதும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "text": [
+    "எதிர்காலத்தில் நடக்கவிருப்பதை அறிவித்ததில் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் அற்புதம்.",
+    "தகுதியுடையவராக இருந்து, அதற்காக அவருடன் போட்டியிடுபவர் யாரும் இல்லாவிட்டாலே தவிர, பதவியைக் கேட்காமல் இருப்பதே சிறந்தது.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் தொலைநோக்கும், தகுதியில்லாத பதவிக்கு எவரையும் முன்மொழியாமையும்.",
+    "காரியங்கள் சீர்கெடும்போதும் தகுதியானவர்கள் நியமிக்கப்படாதபோதும் பொறுமை.",
+    "அவர்களின் கூற்றான «سَتَلقَون بَعدِي أَثَرَة» என்பது, அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் தமக்கு மேல் தாம் நியமித்தவருக்கு முன்னுரிமை அளித்தார்கள் என்ற கேள்வி கேட்டவரின் எண்ணத்தை மறுத்தது; அது தமது காலத்தில் நடக்காது என்றும், அவரைத் தனக்காக அதில் தனித்துவப்படுத்தவில்லை, மாறாக முஸ்லிம்களின் நலனுக்காகவே என்றும், உலக ஆதாயத்திற்காகத் தனக்கென எடுத்துக்கொள்வது தமக்குப் பின்னரே நடக்கும் என்றும் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் தெளிவுபடுத்தினார்கள்.",
+    "ஆட்சியாளர் உலகத்தைத் தனக்கென எடுத்துக்கொண்டால் அவரது அநீதியின் மீது பொறுமையும், அவர் வெளிப்படையான இறைமறுப்பைக் கொண்டுவராத வரை அவருக்கு எதிராகக் கிளர்ச்சி செய்யாமையும்.",
+    "இதில் அன்ஸாரிகளின் ஒரு சிறப்பு பற்றிய விளக்கம் உள்ளது, மேலும் அவர்கள் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் தடாகத்திற்கு வருபவர்களில் உள்ளனர் என்பதும்."
+   ],
+   "backSentences": [
+    "The miracle of the Prophet, peace and blessings of Allah be upon him, in telling what will happen in the future.",
+    "Best is not asking for authority unless one is fit for it and there is no one competing with him for it.",
+    "His far sight, peace and blessings of Allah be upon him, and his not putting anyone forward for an authority he is not fit for.",
+    "Patience when affairs are corrupted and the competent are not appointed.",
+    "His saying «سَتَلقَون بَعدِي أَثَرَة» served to remove the questioner's thought that the Messenger of Allah, peace and blessings of Allah be upon him, had preferred the one he appointed over him;",
+    "So he made clear, peace and blessings of Allah be upon him, that this does not happen in his time, and that he did not single him out with it for his own sake but for the welfare of the Muslims, and that keeping things to oneself for a worldly share will only happen after him.",
+    "Patience with the ruler's injustice if he keeps the world to himself, and not rebelling against him as long as he does not bring open disbelief.",
+    "In it is the statement of a merit of the Ansar, and that they are among those who will come to the Pond to the Messenger of Allah, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "The miracle of the Prophet, peace and blessings of Allah be upon him, in telling what will happen in the future. Best is not asking for authority unless one is fit for it and there is no one competing with him for it. His far sight, peace and blessings of Allah be upon him, and his not putting anyone forward for an authority he is not fit for. Patience when affairs are corrupted and the competent are not appointed. His saying «سَتَلقَون بَعدِي أَثَرَة» served to remove the questioner's thought that the Messenger of Allah, peace and blessings of Allah be upon him, had preferred the one he appointed over him; So he made clear, peace and blessings of Allah be upon him, that this does not happen in his time, and that he did not single him out with it for his own sake but for the welfare of the Muslims, and that keeping things to oneself for a worldly share will only happen after him. Patience with the ruler's injustice if he keeps the world to himself, and not rebelling against him as long as he does not bring open disbelief. In it is the statement of a merit of the Ansar, and that they are among those who will come to the Pond to the Messenger of Allah, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "سَتَلقَون بَعدِي أَثَرَة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
