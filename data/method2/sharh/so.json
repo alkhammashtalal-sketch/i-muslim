@@ -17097,6 +17097,306 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3762:sharh",
+   "hadith": "3762",
+   "field": "sharh",
+   "ar": "سأل النبي صلى الله عليه وسلم أصحابه: \n\nألا يستطيع أحدكم أن يحصل في كل يوم على ألف حسنة؟! \n\nفقال أحد جُلَسَائِه: كيف يتحصل المرء على ألف حسنة في يوم بسهولة؟ \n\nقال: يقول: \"سبحان الله\" مائة مرة؛ فيُكتب له ألف حسنة؛ لأن الحسنة الواحدة بعشر أمثالها، أو تُمْحَى عنه ألف سيئة من سيئاته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3762",
+   "sentences": [
+    "Nabiga, nabadgelyo iyo naxariis Allaha siiyee, wuxuu weydiiyey asxaabtiisa:",
+    "Miyaanu midkiin awoodin inuu maalin kasta helo kun xasanaadood?",
+    "Mid ka mid ah kuwii la fadhiyey ayaa yiri: Sidee qofku maalin gudaheed si fudud ugu heli karaa kun xasanaadood?",
+    "Nabigu wuxuu yiri: Wuxuu boqol jeer dhahaa: \"Subxaanallaah\";",
+    "markaas: «فيُكتب له ألف حسنة»;",
+    "maxaa yeelay hal xasanaad waxay la mid tahay toban jeer oo kale, ama waxaa laga tirtiraa kun xumaan oo ka mid ah xumaantiisa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "Nabiga, nabadgelyo iyo naxariis Allaha siiyee, wuxuu weydiiyey asxaabtiisa:\n\nMiyaanu midkiin awoodin inuu maalin kasta helo kun xasanaadood?\n\nMid ka mid ah kuwii la fadhiyey ayaa yiri: Sidee qofku maalin gudaheed si fudud ugu heli karaa kun xasanaadood?\n\nNabigu wuxuu yiri: Wuxuu boqol jeer dhahaa: \"Subxaanallaah\"; markaas: «فيُكتب له ألف حسنة»; maxaa yeelay hal xasanaad waxay la mid tahay toban jeer oo kale, ama waxaa laga tirtiraa kun xumaan oo ka mid ah xumaantiisa.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, asked his Companions:",
+    "Is any of you unable to gain a thousand good deeds every day?",
+    "One of those sitting with him said: How can a person gain a thousand good deeds within a day with ease?",
+    "The Prophet said: He says \"Subhan Allah\" a hundred times;",
+    "then: «فيُكتب له ألف حسنة»;",
+    "because one good deed is equal to ten times its like, or a thousand evil deeds of his evil deeds are wiped out from him."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, asked his Companions: Is any of you unable to gain a thousand good deeds every day? One of those sitting with him said: How can a person gain a thousand good deeds within a day with ease? The Prophet said: He says \"Subhan Allah\" a hundred times; then: «فيُكتب له ألف حسنة»; because one good deed is equal to ten times its like, or a thousand evil deeds of his evil deeds are wiped out from him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فيُكتب له ألف حسنة"
+   ],
+   "keptMore": [
+    {
+     "ar": "فيُكتب له ألف حسنة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3768:sharh",
+   "hadith": "3768",
+   "field": "sharh",
+   "ar": "بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين ليأخذ منهم الجزية، فلما قدم أبو عبيدة رضي الله عنه المدينة، وسمع الأنصار بذلك، جاءوا إلى النبي صلى الله عليه وسلم فاجتمعوا عنده صلى الله عليه وسلم في صلاة الفجر، فلما انصرف من الصلاة تعرضوا له فتبسم عليه الصلاة والسلام؛ لأنهم جاءوا متشوفين للمال.\nفقال لهم: لعلكم سمعتم بقدوم أبي عبيدة من البحرين؟ قالوا: أجل يا رسول الله. سمعنا بذلك يعني وجئنا لننال نصيبنا.\nفبشرهم النبي صلى الله عليه وسلم بما يسرهم.\nوأخبرهم عليه الصلاة والسلام أنه لا يخاف عليهم من الفقر؛ لأن الفقير في الغالب أقرب إلى الحق من الغني، ولكنه يخشى أن تفتح عليهم الدنيا؛ فيقعون في التنافس فيها، ولا يكفي المرء حينئذ ما يأتيه، بل يريد أكثر وأكثر، بأي طريق يحصل منه على المال، لا يبالي بحلال ولا حرام، ولا شك أن هذا من التنافس المذموم المؤدي إلى الإقبال على الدنيا والبعد عن الآخرة، فيهلك كما هلك من كان قبلهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3768",
+   "sentences": [
+    "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» si uu jizyada uga soo qaado; markii Abuu Cubayda, Allaha ka raali ahaado, yimid Madiina, Ansaartuna ay taas maqleen, waxay u yimaadeen Nabiga, nabadgelyo iyo naxariis Allaha siiyee, waxayna salaadda subax ugu kulmeen agtiisa, nabadgelyo iyo naxariis Allaha siiyee; markuu salaadda ka baxay ayay hor yimaadeen, wuuna dhoola caddeeyey, nabadgelyo iyo naxariis Allaha siiyee;",
+    "maxaa yeelay waxay u yimaadeen iyagoo xiiseynaya maalka.",
+    "Nabigu wuxuu ku yiri: Malaha waxaad maqasheen imaatinka Abuu Cubayda ee Baxreyn?",
+    "Ansaartu waxay yiraahdeen: «أجل يا رسول الله».",
+    "Ansaartu: Waan maqalnay taas, yacni: waxaana u nimid inaan qaybtayada helno.",
+    "Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuxuu ugu bishaareeyey wax ka farxinaya.",
+    "Wuxuuna u sheegay, nabadgelyo iyo naxariis Allaha siiyee, inuusan uga baqayn faqri;",
+    "maxaa yeelay faqiirku inta badan wuxuu xaqa uga dhow yahay hodanka, laakiin wuxuu ka baqayaa in adduunka loo furo;",
+    "markaas ay ku tartamaan, qofkana markaas kuma filnaado waxa u yimaada, balse wuxuu doonayaa wax ka badan iyo wax ka badan, si kasta oo uu maalka ku helo, dan kama laha xalaal iyo xaaraan midna; shaki kuma jiro in tani tahay tartanka la nacay ee keena u jeesashada adduunka iyo ka fogaanshaha aakhiro, wuuna halaagsamaa sidii ay u halaagsameen kuwii ka horreeyey."
+   ],
+   "breaks": [
+    0,
+    2,
+    5,
+    6
+   ],
+   "text": "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» si uu jizyada uga soo qaado; markii Abuu Cubayda, Allaha ka raali ahaado, yimid Madiina, Ansaartuna ay taas maqleen, waxay u yimaadeen Nabiga, nabadgelyo iyo naxariis Allaha siiyee, waxayna salaadda subax ugu kulmeen agtiisa, nabadgelyo iyo naxariis Allaha siiyee; markuu salaadda ka baxay ayay hor yimaadeen, wuuna dhoola caddeeyey, nabadgelyo iyo naxariis Allaha siiyee; maxaa yeelay waxay u yimaadeen iyagoo xiiseynaya maalka.\n\nNabigu wuxuu ku yiri: Malaha waxaad maqasheen imaatinka Abuu Cubayda ee Baxreyn? Ansaartu waxay yiraahdeen: «أجل يا رسول الله». Ansaartu: Waan maqalnay taas, yacni: waxaana u nimid inaan qaybtayada helno.\n\nNabigu, nabadgelyo iyo naxariis Allaha siiyee, wuxuu ugu bishaareeyey wax ka farxinaya.\n\nWuxuuna u sheegay, nabadgelyo iyo naxariis Allaha siiyee, inuusan uga baqayn faqri; maxaa yeelay faqiirku inta badan wuxuu xaqa uga dhow yahay hodanka, laakiin wuxuu ka baqayaa in adduunka loo furo; markaas ay ku tartamaan, qofkana markaas kuma filnaado waxa u yimaada, balse wuxuu doonayaa wax ka badan iyo wax ka badan, si kasta oo uu maalka ku helo, dan kama laha xalaal iyo xaaraan midna; shaki kuma jiro in tani tahay tartanka la nacay ee keena u jeesashada adduunka iyo ka fogaanshaha aakhiro, wuuna halaagsamaa sidii ay u halaagsameen kuwii ka horreeyey.",
+   "backSentences": [
+    "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» to collect the jizyah from them; when Abu Ubaydah, may Allah be pleased with him, came to Madinah and the Ansar heard of it, they came to the Prophet, peace and blessings of Allah be upon him, and gathered with him, peace and blessings of Allah be upon him, at the dawn prayer; when he finished the prayer they came before him, and he smiled, peace and blessings of Allah be upon him;",
+    "because they had come longing for the wealth.",
+    "The Prophet said to them: Perhaps you have heard of the coming of Abu Ubaydah from Bahrain?",
+    "The Ansar said: «أجل يا رسول الله».",
+    "The Ansar: We have heard of it, that is: and we have come to get our share.",
+    "The Prophet, peace and blessings of Allah be upon him, gave them glad tidings of what would please them.",
+    "And he told them, peace and blessings of Allah be upon him, that he did not fear poverty for them;",
+    "because the poor man is mostly nearer to the truth than the rich, but he fears that this world will be opened to them;",
+    "then they would compete over it, and then what comes to a person would not suffice him, but he would want more and more, by whatever way he gets wealth, caring neither for lawful nor forbidden; no doubt this is the blameworthy competition that leads to turning to this world and being far from the Hereafter, and he perishes as those before them perished."
+   ],
+   "backTranslation": "«بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين» to collect the jizyah from them; when Abu Ubaydah, may Allah be pleased with him, came to Madinah and the Ansar heard of it, they came to the Prophet, peace and blessings of Allah be upon him, and gathered with him, peace and blessings of Allah be upon him, at the dawn prayer; when he finished the prayer they came before him, and he smiled, peace and blessings of Allah be upon him; because they had come longing for the wealth. The Prophet said to them: Perhaps you have heard of the coming of Abu Ubaydah from Bahrain? The Ansar said: «أجل يا رسول الله». The Ansar: We have heard of it, that is: and we have come to get our share. The Prophet, peace and blessings of Allah be upon him, gave them glad tidings of what would please them. And he told them, peace and blessings of Allah be upon him, that he did not fear poverty for them; because the poor man is mostly nearer to the truth than the rich, but he fears that this world will be opened to them; then they would compete over it, and then what comes to a person would not suffice him, but he would want more and more, by whatever way he gets wealth, caring neither for lawful nor forbidden; no doubt this is the blameworthy competition that leads to turning to this world and being far from the Hereafter, and he perishes as those before them perished.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.nabi",
+    "s.ra",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين",
+    "أجل يا رسول الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "بعث النبي صلى الله عليه وسلم أبا عبيدة رضي الله عنه إلى البحرين",
+     "why": "sentence"
+    },
+    {
+     "ar": "أجل يا رسول الله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3768:benefits",
+   "hadith": "3768",
+   "field": "benefits",
+   "ar": [
+    "تحذير من فتحت عليه الدنيا من سوء عاقبتها وشر فتنتها.",
+    "التنافس في الدنيا قد يجر الإنسان إلى فساد في الدين؛ لأن المال مرغوب فيه فترتاح النفس لطلبه فتمنع منه فتقع العداوة المقتضية للمقاتلة المفضية إلى الهلاك.",
+    "عدم الاطمئنان إلى زخارف الحياة الدنيا وشهواتها وعدم التنافس فيها.",
+    "جواز مصالحة أهل الكتاب على الجزية والمجوس يُسن فيهم سنة أهل الكتاب.",
+    "ينبغي على العامل أن يأتي بالمال جميعه إلى إمام المسلمين ليصرفه كما أمر الله تعالى.",
+    "رسوخ رسول الله صلى الله عليه وسلم في معالجة النفوس البشرية بما يصلحها، فقد عرف ما يريد الأنصار فبشرهم وأملهم لتطمئن نفوسهم وتسكن قلوبهم لما أرادت، فلا يضطرب إيمانها ولا يخالجها شك وقلق.",
+    "جواز الحلف من غير استحلاف."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3768",
+   "sentences": [
+    "Digniin loo jeediyo qofka adduunka loo furay, oo laga digayo cawaaqibkiisa xun iyo sharka fitnadiisa.",
+    "Ku tartanka adduunka wuxuu qofka u jiidi karaa fasaad xagga diinta ah;",
+    "maxaa yeelay maalka waa la jecel yahay, naftuna way ku raaxaysataa raadintiisa, markaa laga diido ayay cadaawad dhalataa, taas oo keenta dagaal, kuna dambeysa halaag.",
+    "Inaan lagu kalsoonaan qurxinta nolosha adduunka iyo shahwadeeda, laguna tartamin.",
+    "Bannaanaanta in Ahlul-Kitaabka lagu heshiiyo jizyada, majuustana waxaa lagula dhaqmaa sida Ahlul-Kitaabka.",
+    "Shaqaalaha waa inuu maalka oo dhan u keeno imaamka muslimiinta si uu ugu bixiyo sidii Allaah oo sarreeya amray.",
+    "Aqoonta qotada dheer ee Rasuulka, nabadgelyo iyo naxariis Allaha siiyee, u lahaa daaweynta nafaha bini'aadamka waxa hagaajiya; wuxuu ogaa waxa Ansaartu doonayaan, markaas ayuu u bishaareeyey oo rajo geliyey si naftoodu u xasisho quluubtooduna ugu dagto waxay doonayeen, si iimaankoodu uusan u gariirin, shaki iyo walwalna aanay u gelin.",
+    "Bannaanaanta in qofku dhaarto iyadoo aan laga codsan inuu dhaarto."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Digniin loo jeediyo qofka adduunka loo furay, oo laga digayo cawaaqibkiisa xun iyo sharka fitnadiisa.",
+    "Ku tartanka adduunka wuxuu qofka u jiidi karaa fasaad xagga diinta ah; maxaa yeelay maalka waa la jecel yahay, naftuna way ku raaxaysataa raadintiisa, markaa laga diido ayay cadaawad dhalataa, taas oo keenta dagaal, kuna dambeysa halaag.",
+    "Inaan lagu kalsoonaan qurxinta nolosha adduunka iyo shahwadeeda, laguna tartamin.",
+    "Bannaanaanta in Ahlul-Kitaabka lagu heshiiyo jizyada, majuustana waxaa lagula dhaqmaa sida Ahlul-Kitaabka.",
+    "Shaqaalaha waa inuu maalka oo dhan u keeno imaamka muslimiinta si uu ugu bixiyo sidii Allaah oo sarreeya amray.",
+    "Aqoonta qotada dheer ee Rasuulka, nabadgelyo iyo naxariis Allaha siiyee, u lahaa daaweynta nafaha bini'aadamka waxa hagaajiya; wuxuu ogaa waxa Ansaartu doonayaan, markaas ayuu u bishaareeyey oo rajo geliyey si naftoodu u xasisho quluubtooduna ugu dagto waxay doonayeen, si iimaankoodu uusan u gariirin, shaki iyo walwalna aanay u gelin.",
+    "Bannaanaanta in qofku dhaarto iyadoo aan laga codsan inuu dhaarto."
+   ],
+   "backSentences": [
+    "A warning to the one to whom this world has been opened, warning him of its bad end and the evil of its trial.",
+    "Competing in this world may drag a person to corruption in religion;",
+    "because wealth is loved, and the soul takes pleasure in seeking it; when it is denied it, enmity arises, which brings fighting and ends in ruin.",
+    "Not trusting the adornments of the life of this world and its desires, and not competing in it.",
+    "It is permissible to make peace with the People of the Book on the jizyah, and the Magians are dealt with as the People of the Book.",
+    "The worker should bring all the wealth to the leader of the Muslims, so that he spends it as Allah the Exalted commanded.",
+    "The deep knowledge the Messenger, peace and blessings of Allah be upon him, had of treating human souls with what sets them right; he knew what the Ansar wanted, so he gave them glad tidings and hope, so that their souls would be at rest and their hearts settle on what they wanted, so that their faith would not be shaken and doubt and worry would not enter them.",
+    "It is permissible for a person to swear without being asked to swear."
+   ],
+   "backTranslation": "A warning to the one to whom this world has been opened, warning him of its bad end and the evil of its trial. Competing in this world may drag a person to corruption in religion; because wealth is loved, and the soul takes pleasure in seeking it; when it is denied it, enmity arises, which brings fighting and ends in ruin. Not trusting the adornments of the life of this world and its desires, and not competing in it. It is permissible to make peace with the People of the Book on the jizyah, and the Magians are dealt with as the People of the Book. The worker should bring all the wealth to the leader of the Muslims, so that he spends it as Allah the Exalted commanded. The deep knowledge the Messenger, peace and blessings of Allah be upon him, had of treating human souls with what sets them right; he knew what the Ansar wanted, so he gave them glad tidings and hope, so that their souls would be at rest and their hearts settle on what they wanted, so that their faith would not be shaken and doubt and worry would not enter them. It is permissible for a person to swear without being asked to swear.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.muslim",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3773:sharh",
+   "hadith": "3773",
+   "field": "sharh",
+   "ar": "أخبر النبي صلى الله عليه وسلم أنه لا عيش حقيقي إلا العيش في الآخرة في رضوان الله ورحمته وجنته؛ لأن عيش الدنيا زائل، وعيش الآخرة هو الدائم الباقي، ثم دعا صلى الله عليه وسلم بالمغفرة والإكرام والصلاح للأنصار الذين آووا النبي صلى الله عليه وسلم والمهاجرين، ونصروهم، وقاسموهم أموالهم، وأيضًا للمهاجرين الذين تركوا ديارهم وأموالهم يبتغون فضلًا من الله ورضوانًا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3773",
+   "sentences": [
+    "Nabiga, nabadgelyo iyo naxariis Allaha siiyee, wuxuu sheegay inaysan jirin nolol dhab ah oo aan ahayn nolosha aakhiro, oo ku jirta raalinimada Allaah, naxariistiisa iyo jannadiisa;",
+    "maxaa yeelay nolosha adduunka waa mid baabba'aysa, nolosha aakhiro ayaana ah tan waarta ee hadhaysa; kaddib Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuxuu dambi dhaaf, sharaf iyo wanaag u baryey Ansaarta oo hoy siiyey Nabiga, nabadgelyo iyo naxariis Allaha siiyee, iyo Muhaajiriinta, una gargaaray, lana qaybsaday maalkooda, iyo sidoo kale Muhaajiriinta ka tagay (diyārihim wa amwālihim yabtaghūna faḍlan mina Allāhi wa riḍwānā) [59:8]."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabiga, nabadgelyo iyo naxariis Allaha siiyee, wuxuu sheegay inaysan jirin nolol dhab ah oo aan ahayn nolosha aakhiro, oo ku jirta raalinimada Allaah, naxariistiisa iyo jannadiisa; maxaa yeelay nolosha adduunka waa mid baabba'aysa, nolosha aakhiro ayaana ah tan waarta ee hadhaysa; kaddib Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuxuu dambi dhaaf, sharaf iyo wanaag u baryey Ansaarta oo hoy siiyey Nabiga, nabadgelyo iyo naxariis Allaha siiyee, iyo Muhaajiriinta, una gargaaray, lana qaybsaday maalkooda, iyo sidoo kale Muhaajiriinta ka tagay (diyārihim wa amwālihim yabtaghūna faḍlan mina Allāhi wa riḍwānā) [59:8].",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that there is no true life except the life of the Hereafter, in the good pleasure of Allah, His mercy and His Paradise;",
+    "because the life of this world passes away, and the life of the Hereafter is the one that lasts and remains; then the Prophet, peace and blessings of Allah be upon him, prayed for forgiveness, honour and righteousness for the Ansar, who sheltered the Prophet, peace and blessings of Allah be upon him, and the Muhajirun, helped them and shared their wealth with them, and also for the Muhajirun, who left (diyārihim wa amwālihim yabtaghūna faḍlan mina Allāhi wa riḍwānā) [59:8]."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that there is no true life except the life of the Hereafter, in the good pleasure of Allah, His mercy and His Paradise; because the life of this world passes away, and the life of the Hereafter is the one that lasts and remains; then the Prophet, peace and blessings of Allah be upon him, prayed for forgiveness, honour and righteousness for the Ansar, who sheltered the Prophet, peace and blessings of Allah be upon him, and the Muhajirun, helped them and shared their wealth with them, and also for the Muhajirun, who left (diyārihim wa amwālihim yabtaghūna faḍlan mina Allāhi wa riḍwānā) [59:8].",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "ديارهم وأموالهم يبتغون فضلًا من الله ورضوانًا",
+     "sura": 59,
+     "aya": 8,
+     "whole": false,
+     "translit": "diyārihim wa amwālihim yabtaghūna faḍlan mina Allāhi wa riḍwānā"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3773:benefits",
+   "hadith": "3773",
+   "field": "benefits",
+   "ar": [
+    "المهاجرون هم الذي أسلموا قبل فتح مكة وهاجروا إلى الرسول صلى الله عليه وسلم في المدينة واستوطنوها، وتركوا بلادهم وأموالهم وأهليهم، رغبة فيما عند الله، وابتغاء مرضاته، ونصرة لهذا الدين.",
+    "الأنصار هم أهل المدينة النبوية الذي استقبلوا الرسول صلى الله عليه وسلم وأصحابه المهاجرين، وآووهم في المدينة وقاسموهم أموالهم ولم يبخلوا عليهم بشيء، وجاهدوا في سبيل الله بأموالهم وأنفسهم.",
+    "زهده صلى الله عليه وسلم في الدنيا وإقباله على الآخرة.",
+    "تزهيد النبي صلى الله عليه وسلم  أمته في متاع الدنيا الزائل.",
+    "بيان منقبة المهاجرين والأنصار، حيث فازوا بدعوة النبي صلى الله عليه وسلم لهم بالمغفرة.",
+    "لا يفرح العبد بما يناله من الدنيا فهي سريعة الزوال مع ما فيها من التكدير، وإنما دار القرار والمستقر هي الآخرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3773",
+   "sentences": [
+    "Muhaajiriintu waa kuwii islaamay ka hor furashadii Makka, una haajiray Rasuulka, nabadgelyo iyo naxariis Allaha siiyee, Madiina, degganaadayna, kana tagay dalkooda, maalkooda iyo ehelkooda, iyagoo jecel waxa Allaah agtiisa yaal, raadinayana raalinimadiisa, una gargaaraya diintan.",
+    "Ansaartu waa dadka Madiinada Nabiga ee soo dhoweeyey Rasuulka, nabadgelyo iyo naxariis Allaha siiyee, iyo asxaabtiisa Muhaajiriinta ah, hoyna ku siiyey Madiina, lana qaybsaday maalkooda, waxna kama bakhaylin, (wa jāhadū fī sabīli Allāhi bi-amwālihim wa anfusihim) [9:20].",
+    "Zuhdigiisa, nabadgelyo iyo naxariis Allaha siiyee, ee adduunka iyo u jeedsashadiisa aakhiro.",
+    "Nabigu, nabadgelyo iyo naxariis Allaha siiyee, inuu ummadda ka zuhdiyey raaxada adduunka ee baabba'aysa.",
+    "Caddeynta sharafta Muhaajiriinta iyo Ansaarta, maadaama ay ku guuleysteen ducada Nabiga, nabadgelyo iyo naxariis Allaha siiyee, ee dambi dhaafka.",
+    "Addoonku yuusan ku farxin waxa uu ka helo adduunka, maxaa yeelay si dhakhso ah ayuu u baabba'aa, waxa ku jira dhibaatooyinkiisa la jirta; guriga deggenaanshaha iyo meesha la dego waa aakhiro oo keliya."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Muhaajiriintu waa kuwii islaamay ka hor furashadii Makka, una haajiray Rasuulka, nabadgelyo iyo naxariis Allaha siiyee, Madiina, degganaadayna, kana tagay dalkooda, maalkooda iyo ehelkooda, iyagoo jecel waxa Allaah agtiisa yaal, raadinayana raalinimadiisa, una gargaaraya diintan.",
+    "Ansaartu waa dadka Madiinada Nabiga ee soo dhoweeyey Rasuulka, nabadgelyo iyo naxariis Allaha siiyee, iyo asxaabtiisa Muhaajiriinta ah, hoyna ku siiyey Madiina, lana qaybsaday maalkooda, waxna kama bakhaylin, (wa jāhadū fī sabīli Allāhi bi-amwālihim wa anfusihim) [9:20].",
+    "Zuhdigiisa, nabadgelyo iyo naxariis Allaha siiyee, ee adduunka iyo u jeedsashadiisa aakhiro.",
+    "Nabigu, nabadgelyo iyo naxariis Allaha siiyee, inuu ummadda ka zuhdiyey raaxada adduunka ee baabba'aysa.",
+    "Caddeynta sharafta Muhaajiriinta iyo Ansaarta, maadaama ay ku guuleysteen ducada Nabiga, nabadgelyo iyo naxariis Allaha siiyee, ee dambi dhaafka.",
+    "Addoonku yuusan ku farxin waxa uu ka helo adduunka, maxaa yeelay si dhakhso ah ayuu u baabba'aa, waxa ku jira dhibaatooyinkiisa la jirta; guriga deggenaanshaha iyo meesha la dego waa aakhiro oo keliya."
+   ],
+   "backSentences": [
+    "The Muhajirun are those who became Muslim before the conquest of Makkah, emigrated to the Messenger, peace and blessings of Allah be upon him, in Madinah and settled there, and left their land, their wealth and their families, desiring what is with Allah, seeking His good pleasure, and supporting this religion.",
+    "The Ansar are the people of the Prophet's Madinah, who welcomed the Messenger, peace and blessings of Allah be upon him, and his Companions who were Muhajirun, gave them shelter in Madinah, shared their wealth with them and withheld nothing from them, (wa jāhadū fī sabīli Allāhi bi-amwālihim wa anfusihim) [9:20].",
+    "His renouncing, peace and blessings of Allah be upon him, of this world and his turning to the Hereafter.",
+    "The Prophet, peace and blessings of Allah be upon him, making the nation renounce the passing enjoyment of this world.",
+    "Showing the merit of the Muhajirun and the Ansar, as they won the prayer of the Prophet, peace and blessings of Allah be upon him, for forgiveness.",
+    "The servant should not rejoice in what he gets of this world, for it passes away quickly, with the troubles in it; the abode of permanence and settlement is the Hereafter alone."
+   ],
+   "backTranslation": "The Muhajirun are those who became Muslim before the conquest of Makkah, emigrated to the Messenger, peace and blessings of Allah be upon him, in Madinah and settled there, and left their land, their wealth and their families, desiring what is with Allah, seeking His good pleasure, and supporting this religion. The Ansar are the people of the Prophet's Madinah, who welcomed the Messenger, peace and blessings of Allah be upon him, and his Companions who were Muhajirun, gave them shelter in Madinah, shared their wealth with them and withheld nothing from them, (wa jāhadū fī sabīli Allāhi bi-amwālihim wa anfusihim) [9:20]. His renouncing, peace and blessings of Allah be upon him, of this world and his turning to the Hereafter. The Prophet, peace and blessings of Allah be upon him, making the nation renounce the passing enjoyment of this world. Showing the merit of the Muhajirun and the Ansar, as they won the prayer of the Prophet, peace and blessings of Allah be upon him, for forgiveness. The servant should not rejoice in what he gets of this world, for it passes away quickly, with the troubles in it; the abode of permanence and settlement is the Hereafter alone.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.rasul",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "وجاهدوا في سبيل الله بأموالهم وأنفسهم",
+     "sura": 9,
+     "aya": 20,
+     "whole": false,
+     "translit": "wa jāhadū fī sabīli Allāhi bi-amwālihim wa anfusihim"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -17721,6 +18021,10 @@
   {
    "id": "3731:benefits",
    "reason": "Benefit 10, sentence 11, gives Ibn Hajar quoting, in round brackets, the hadith «من تعار من الليل فقال: (لا إله إلا الله وحده لا شريك له … فإن توضأ قُبلت صلاته) رواه البخاري», which is HadeethEnc 65725 in our data, but with words changed («أو دعا استجيب له، فإن توضأ قُبلت» for 65725's «أو دعا، استجيب له، فإن توضأ وصلى قبلت»), so the checker does not find it and `hadithQuotes` refuses it («not another hadith quoted here»), and keptMore refuses it (not this hadith's words): a hadith that can be neither kept nor translated (the blind spot of 3703:benefits, opus7); translating it would translate a hadith (CLAUDE.md §1); decision 37: left out; as yo (opus8). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3762:benefits",
+   "reason": "Benefits 6 and 7 discuss the wording of other narrations of this hadith («جاء في بعض الروايات بدلًا من (أو) جاء (و)», and al-Qari on «فلا منافاة بين الروايتين»), the variant «و» given in round brackets, a reading in no HadeethEnc Arabic text of our data: words of a narration with no number here, which cannot be kept by keptMore nor translated without translating a hadith's wording (CLAUDE.md §1); decision 37: left out, as yo and ta. Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
