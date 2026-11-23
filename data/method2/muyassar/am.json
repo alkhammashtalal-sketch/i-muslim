@@ -16667,6 +16667,143 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:76",
+   "ar": "الذين صدَقُوا في إيمانهم اعتقادًا وعملا يجاهدون في سبيل نصرة الحق وأهله، والذين كفروا يقاتلون في سبيل البغي والفساد في الأرض، فقاتلوا أيها المؤمنون أهل الكفر والشرك الذين يتولَّون الشيطان، ويطيعون أمره، إن تدبير الشيطان لأوليائه كان ضعيفًا.",
+   "sentences": [
+    "እነዚያ በእምነታቸው በማመንና በሥራ እውነተኞች የኾኑት እውነትንና ባለቤቶቹን በመርዳት መንገድ ይጋደላሉ፤ እነዚያ የካዱትም በምድር ላይ ወሰን በማለፍና በማበላሸት መንገድ ይጋደላሉ፤ ምእምናን ሆይ፣ ሰይጣንን ወዳጅ የሚያደርጉትንና ትእዛዙን የሚታዘዙትን የክህደትና የማጋራት ባለቤቶች ተጋደሉ፤ ሰይጣን ለወዳጆቹ ያለው ተንኮል ደካማ ነው።"
+   ],
+   "text": "እነዚያ በእምነታቸው በማመንና በሥራ እውነተኞች የኾኑት እውነትንና ባለቤቶቹን በመርዳት መንገድ ይጋደላሉ፤ እነዚያ የካዱትም በምድር ላይ ወሰን በማለፍና በማበላሸት መንገድ ይጋደላሉ፤ ምእምናን ሆይ፣ ሰይጣንን ወዳጅ የሚያደርጉትንና ትእዛዙን የሚታዘዙትን የክህደትና የማጋራት ባለቤቶች ተጋደሉ፤ ሰይጣን ለወዳጆቹ ያለው ተንኮል ደካማ ነው።",
+   "backSentences": [
+    "Those who are truthful in their faith, in belief and in deed, strive in the way of supporting the truth and its people; and those who disbelieved fight in the way of transgressing bounds and corrupting in the land; O believers, fight the people of disbelief and of associating, who take Satan as a friend and obey his command; the scheming Satan has for his friends is weak."
+   ],
+   "backTranslation": "Those who are truthful in their faith, in belief and in deed, strive in the way of supporting the truth and its people; and those who disbelieved fight in the way of transgressing bounds and corrupting in the land; O believers, fight the people of disbelief and of associating, who take Satan as a friend and obey his command; the scheming Satan has for his friends is weak.",
+   "glossaryTerms": [
+    "m.muminun",
+    "m.shaytan",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:77",
+   "ar": "ألم تعلم -أيها الرسول- أمر أولئك الذين قيل لهم قبل الإذن بالجهاد: امنعوا أيديكم عن قتال أعدائكم من المشركين، وعليكم أداء ما فرضه الله عليكم من الصلاة، والزكاة، فلما فرض عليهم القتال إذا جماعة منهم قد تغير حالهم، فأصبحوا يخافون الناس ويرهبونهم، كخوفهم من الله أو أشد، ويعلنون عما اعتراهم من شدة الخوف، فيقولون: ربنا لِمَ أَوْجَبْتَ علينا القتال؟ هلا أمهلتنا إلى وقت قريب، رغبة منهم في متاع الحياة الدنيا، قل لهم -أيها الرسول-: متاع الدنيا قليل، والآخرة وما فيها أعظم وأبقى لمن اتقى، فعمل بما أُمر به، واجتنب ما نُهي عنه.، لا يظلم ربك أحدًا شيئًا، ولو كان مقدار الخيط الذي يكون في شق نَواة التمرة.",
+   "sentences": [
+    "– መልክተኛ ሆይ – የእነዚያን ለመጋደል ፈቃድ ከመሰጠቱ በፊት፡ ከአጋሪዎች የኾኑትን ጠላቶቻችሁን ከመጋደል እጆቻችሁን ሰብስቡ፤ አላህ በእናንተ ላይ ግዴታ ያደረገውን ሶላትንና ዘካን መፈጸም አለባችሁ የተባሉትን ሰዎች ነገር አላወቅህምን፤ በእነርሱ ላይ መጋደል ግዴታ በተደረገ ጊዜ ከእነርሱ የኾኑ ጭፍሮች ወዲያውኑ ሁኔታቸው ተለወጠ፣ አላህን እንደሚፈሩ ወይም የበለጠ ሰዎችን መፍራትና መሸበር ጀመሩ፤ የደረሰባቸውንም የፍርሃት ብርታት እየገለጹ፡ ጌታችን ሆይ፣ በእኛ ላይ መጋደልን ለምን ግዴታ አደረግክ ይላሉ?",
+    "እስከ ቅርብ ጊዜ ድረስ ለምን አላቆየኸንም – ይህም ከእነርሱ የቅርቢቱን ሕይወት ጥቅም በመፈለግ ነው –፤ – መልክተኛ ሆይ – በላቸው፡ የቅርቢቱ ዓለም ጥቅም ጥቂት ነው፤ መጨረሻይቱ ዓለምና በውስጧ ያለው ለፈራ ሰው፣ የታዘዘውን ለሠራና ከተከለከለው ለራቀ፣ ይበልጥ ታላቅና ይበልጥ ቀሪ ነው፤ ጌታህ ማንንም በምንም አይበድልም፣ በተምር ፍሬ ስንጥቅ ውስጥ ያለው ክር ያህል ቢኾንም እንኳ።"
+   ],
+   "text": "– መልክተኛ ሆይ – የእነዚያን ለመጋደል ፈቃድ ከመሰጠቱ በፊት፡ ከአጋሪዎች የኾኑትን ጠላቶቻችሁን ከመጋደል እጆቻችሁን ሰብስቡ፤ አላህ በእናንተ ላይ ግዴታ ያደረገውን ሶላትንና ዘካን መፈጸም አለባችሁ የተባሉትን ሰዎች ነገር አላወቅህምን፤ በእነርሱ ላይ መጋደል ግዴታ በተደረገ ጊዜ ከእነርሱ የኾኑ ጭፍሮች ወዲያውኑ ሁኔታቸው ተለወጠ፣ አላህን እንደሚፈሩ ወይም የበለጠ ሰዎችን መፍራትና መሸበር ጀመሩ፤ የደረሰባቸውንም የፍርሃት ብርታት እየገለጹ፡ ጌታችን ሆይ፣ በእኛ ላይ መጋደልን ለምን ግዴታ አደረግክ ይላሉ? እስከ ቅርብ ጊዜ ድረስ ለምን አላቆየኸንም – ይህም ከእነርሱ የቅርቢቱን ሕይወት ጥቅም በመፈለግ ነው –፤ – መልክተኛ ሆይ – በላቸው፡ የቅርቢቱ ዓለም ጥቅም ጥቂት ነው፤ መጨረሻይቱ ዓለምና በውስጧ ያለው ለፈራ ሰው፣ የታዘዘውን ለሠራና ከተከለከለው ለራቀ፣ ይበልጥ ታላቅና ይበልጥ ቀሪ ነው፤ ጌታህ ማንንም በምንም አይበድልም፣ በተምር ፍሬ ስንጥቅ ውስጥ ያለው ክር ያህል ቢኾንም እንኳ።",
+   "backSentences": [
+    "– O Messenger – have you not known the affair of those who were told, before permission to fight was given: Hold back your hands from fighting your enemies who are of the associators; you must perform what Allah has made a duty on you, the prayer and the zakat; when fighting was made a duty on them, at once the state of bands of them changed, and they began to fear and dread people as they fear Allah or more; and showing the strength of the fear that came on them they say: Our Lord, why did You make fighting a duty on us?",
+    "Why did You not keep us back until a near time – and this was out of their seeking the enjoyment of the near life –; – O Messenger – say to them: The enjoyment of the near world is little; the Hereafter and what is in it is greater and more lasting for the one who feared, who did what he was ordered and kept far from what he was forbidden; your Lord wrongs no one in anything, even if it be as much as the thread in the slit of a date stone."
+   ],
+   "backTranslation": "– O Messenger – have you not known the affair of those who were told, before permission to fight was given: Hold back your hands from fighting your enemies who are of the associators; you must perform what Allah has made a duty on you, the prayer and the zakat; when fighting was made a duty on them, at once the state of bands of them changed, and they began to fear and dread people as they fear Allah or more; and showing the strength of the fear that came on them they say: Our Lord, why did You make fighting a duty on us? Why did You not keep us back until a near time – and this was out of their seeking the enjoyment of the near life –; – O Messenger – say to them: The enjoyment of the near world is little; the Hereafter and what is in it is greater and more lasting for the one who feared, who did what he was ordered and kept far from what he was forbidden; your Lord wrongs no one in anything, even if it be as much as the thread in the slit of a date stone.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.mushrikun",
+    "m.rabb",
+    "m.rasul",
+    "m.salah",
+    "m.zakah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:78",
+   "ar": "أينما تكونوا يلحقكم الموت في أي مكان كنتم فيه عند حلول آجالكم، ولو كنتم في حصون منيعة بعيدة عن ساحة المعارك والقتال. وإن يحصل لهم ما يسرُّهم من متاع هذه الحياة، ينسبوا حصوله إلى الله تعالى، وإن وقع عليهم ما يكرهونه ينسبوه إلى الرسول محمد صلى الله عليه وسلم جهالة وتشاؤمًا، وما علموا أن ذلك كله من عند الله وحده، بقضائه وقدره، فما بالهم لا يقاربون فَهْمَ أيِّ حديث تحدثهم به؟",
+   "sentences": [
+    "የትም ብትኾኑ የጊዜ ገደባችሁ በደረሰ ጊዜ በምትኖሩበት በማንኛውም ስፍራ ሞት ይደርስባችኋል፤ ከጦርነትና ከመጋደል ሜዳ በራቁ በጠነከሩ ምሽጎች ውስጥ ብትኾኑም እንኳ።",
+    "ከዚህ ሕይወት ጥቅም የሚያስደስታቸው ነገር ቢደርስባቸው መገኘቱ ከአላህ – ከፍ ያለው – እንደኾነ ይናገራሉ፤ የሚጠሉትም ነገር ቢደርስባቸው ባለማወቅና ገደቢስነት በማለት ወደ መልክተኛው ወደ ሙሐመድ ﷺ ያደርጉታል፤ ያ ሁሉ በአላህ ውሳኔና ቀደር ከአላህ ብቻ ዘንድ እንደኾነ አላወቁም፤ የምትነግራቸውን ማንኛውንም ንግግር ለመረዳት የማይቀርቡት ምን አላቸው?"
+   ],
+   "text": "የትም ብትኾኑ የጊዜ ገደባችሁ በደረሰ ጊዜ በምትኖሩበት በማንኛውም ስፍራ ሞት ይደርስባችኋል፤ ከጦርነትና ከመጋደል ሜዳ በራቁ በጠነከሩ ምሽጎች ውስጥ ብትኾኑም እንኳ። ከዚህ ሕይወት ጥቅም የሚያስደስታቸው ነገር ቢደርስባቸው መገኘቱ ከአላህ – ከፍ ያለው – እንደኾነ ይናገራሉ፤ የሚጠሉትም ነገር ቢደርስባቸው ባለማወቅና ገደቢስነት በማለት ወደ መልክተኛው ወደ ሙሐመድ ﷺ ያደርጉታል፤ ያ ሁሉ በአላህ ውሳኔና ቀደር ከአላህ ብቻ ዘንድ እንደኾነ አላወቁም፤ የምትነግራቸውን ማንኛውንም ንግግር ለመረዳት የማይቀርቡት ምን አላቸው?",
+   "backSentences": [
+    "Wherever you are, death will come upon you in whatever place you live in when your appointed time arrives, even if you are in strong fortresses far from the field of war and fighting.",
+    "If something of the enjoyment of this life that pleases them comes to them, they say that its coming is from Allah – the Exalted –; and if something they hate comes upon them, they lay it on the Messenger Muhammad ﷺ out of ignorance and calling it ill luck; they did not know that all of that is from Allah alone, by the decree and predestination of Allah; what is the matter with them that they do not come near to understanding any speech you tell them?"
+   ],
+   "backTranslation": "Wherever you are, death will come upon you in whatever place you live in when your appointed time arrives, even if you are in strong fortresses far from the field of war and fighting. If something of the enjoyment of this life that pleases them comes to them, they say that its coming is from Allah – the Exalted –; and if something they hate comes upon them, they lay it on the Messenger Muhammad ﷺ out of ignorance and calling it ill luck; they did not know that all of that is from Allah alone, by the decree and predestination of Allah; what is the matter with them that they do not come near to understanding any speech you tell them?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:79",
+   "ar": "ما أصابك -أيها الإنسان- مِن خير ونعمة فهو من الله تعالى وحده، فضلا وإحسانًا، وما أصابك من جهد وشدة فبسبب عملك السيئ، وما اقترفته يداك من الخطايا والسيئات. وبعثناك -أيها الرسول- لعموم الناس رسولا تبلغهم رسالة ربك، وكفى بالله شهيدًا على صدق رسالتك.",
+   "sentences": [
+    "– ሰው ሆይ – ከደግና ከጸጋ የሚያገኝህ ችሮታና በጎ ማድረግ ኾኖ ከአላህ – ከፍ ያለው – ብቻ ነው፤ ከድካምና ከችግርም የሚደርስብህ በመጥፎ ሥራህና እጆችህ በሠሩት ስሕተቶችና ኃጢአቶች ምክንያት ነው።",
+    "– መልክተኛ ሆይ – የጌታህን መልክት የምታደርሳቸው መልክተኛ አድርገን ለሰዎች ሁሉ ልከንሃል፤ በመልክትህ እውነተኛነት ላይ መስካሪ በመኾንም አላህ በቂ ነው።"
+   ],
+   "text": "– ሰው ሆይ – ከደግና ከጸጋ የሚያገኝህ ችሮታና በጎ ማድረግ ኾኖ ከአላህ – ከፍ ያለው – ብቻ ነው፤ ከድካምና ከችግርም የሚደርስብህ በመጥፎ ሥራህና እጆችህ በሠሩት ስሕተቶችና ኃጢአቶች ምክንያት ነው። – መልክተኛ ሆይ – የጌታህን መልክት የምታደርሳቸው መልክተኛ አድርገን ለሰዎች ሁሉ ልከንሃል፤ በመልክትህ እውነተኛነት ላይ መስካሪ በመኾንም አላህ በቂ ነው።",
+   "backSentences": [
+    "– O man – what reaches you of good and of blessing is from Allah – the Exalted – alone, as bounty and kindness; and what comes upon you of toil and of hardship is because of your evil deed and the errors and sins your hands have done.",
+    "– O Messenger – We have sent you to all people as a messenger who delivers to them the message of your Lord; and Allah is enough in being a witness to the truthfulness of your message."
+   ],
+   "backTranslation": "– O man – what reaches you of good and of blessing is from Allah – the Exalted – alone, as bounty and kindness; and what comes upon you of toil and of hardship is because of your evil deed and the errors and sins your hands have done. – O Messenger – We have sent you to all people as a messenger who delivers to them the message of your Lord; and Allah is enough in being a witness to the truthfulness of your message.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:80",
+   "ar": "من يستجب للرسول صلى الله عليه وسلم، ويعمل بهديه، فقد استجاب لله تعالى وامتثل أمره، ومن أعرض عن طاعة الله ورسوله فما بعثناك -أيها الرسول- على هؤلاء المعترضين رقيبًا تحفظ أعمالهم وتحاسبهم عليها، فحسابهم علينا.",
+   "sentences": [
+    "ለመልክተኛው ﷺ ምላሽ የሚሰጥና በመመሪያው የሚሠራ ሰው በእርግጥ ለአላህ – ከፍ ያለው – ምላሽ ሰጠ፣ ትእዛዙንም ፈጸመ፤ አላህንና መልክተኛውን ከመታዘዝ የሸሸ ሰው ግን – መልክተኛ ሆይ – በእነዚህ በሚቃወሙት ላይ ሥራዎቻቸውን የምትጠብቅና በእነርሱ ላይ የምትመረምራቸው ተቆጣጣሪ አድርገን አልላክንህም፤ ምርመራቸው በእኛ ላይ ነው።"
+   ],
+   "text": "ለመልክተኛው ﷺ ምላሽ የሚሰጥና በመመሪያው የሚሠራ ሰው በእርግጥ ለአላህ – ከፍ ያለው – ምላሽ ሰጠ፣ ትእዛዙንም ፈጸመ፤ አላህንና መልክተኛውን ከመታዘዝ የሸሸ ሰው ግን – መልክተኛ ሆይ – በእነዚህ በሚቃወሙት ላይ ሥራዎቻቸውን የምትጠብቅና በእነርሱ ላይ የምትመረምራቸው ተቆጣጣሪ አድርገን አልላክንህም፤ ምርመራቸው በእኛ ላይ ነው።",
+   "backSentences": [
+    "Whoever responds to the Messenger ﷺ and acts by his guidance has truly responded to Allah – the Exalted – and carried out His command; but whoever runs from obeying Allah and His Messenger, – O Messenger – We did not send you over these who object as an overseer who keeps their deeds and calls them to account for them; their reckoning is on Us."
+   ],
+   "backTranslation": "Whoever responds to the Messenger ﷺ and acts by his guidance has truly responded to Allah – the Exalted – and carried out His command; but whoever runs from obeying Allah and His Messenger, – O Messenger – We did not send you over these who object as an overseer who keeps their deeds and calls them to account for them; their reckoning is on Us.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:81",
+   "ar": "ويُظْهر هؤلاء المعرضون، وهم في مجلس رسول الله صلى الله عليه وسلم، طاعتهم للرسول وما جاء به، فإذا ابتعدوا عنه وانصرفوا عن مجلسه، دبَّر جماعة منهم ليلا غير ما أعلنوه من الطاعة، وما علموا أن الله يحصي عليهم ما يدبرون، وسيجازيهم عليه أتم الجزاء، فتول عنهم -أيها الرسول- ولا تبال بهم، فإنهم لن يضروك، وتوكل على الله، وحسبك به وليّاً وناصرًا.",
+   "sentences": [
+    "እነዚህ የሚሸሹት በአላህ መልክተኛ ﷺ ዘንድ ተቀምጠው ሳሉ ለመልክተኛውና ላመጣው ነገር መታዘዛቸውን ያሳያሉ፤ ከእርሱ በራቁና ከተቀመጡበትም በሄዱ ጊዜ ከእነርሱ ከፊሎቹ ከገለጹት መታዘዝ ሌላ የኾነን በሌሊት ያሴራሉ፤ አላህም የሚያሴሩትን በእነርሱ ላይ እንደሚቆጥርና በእርሱም የተሟላን ፍዳ እንደሚመነዳቸው አላወቁም፤ ስለዚህ – መልክተኛ ሆይ – ፊትህን ከእነርሱ አዙር፣ በእነርሱም አትጨነቅ፤ በፍጹም አይጎዱህምና፤ በአላህም ላይ ተጠጋ፤ ወዳጅና ረዳት በመኾንም እርሱ ይበቃሃል።"
+   ],
+   "text": "እነዚህ የሚሸሹት በአላህ መልክተኛ ﷺ ዘንድ ተቀምጠው ሳሉ ለመልክተኛውና ላመጣው ነገር መታዘዛቸውን ያሳያሉ፤ ከእርሱ በራቁና ከተቀመጡበትም በሄዱ ጊዜ ከእነርሱ ከፊሎቹ ከገለጹት መታዘዝ ሌላ የኾነን በሌሊት ያሴራሉ፤ አላህም የሚያሴሩትን በእነርሱ ላይ እንደሚቆጥርና በእርሱም የተሟላን ፍዳ እንደሚመነዳቸው አላወቁም፤ ስለዚህ – መልክተኛ ሆይ – ፊትህን ከእነርሱ አዙር፣ በእነርሱም አትጨነቅ፤ በፍጹም አይጎዱህምና፤ በአላህም ላይ ተጠጋ፤ ወዳጅና ረዳት በመኾንም እርሱ ይበቃሃል።",
+   "backSentences": [
+    "These who run away show, while they are sitting with the Messenger of Allah ﷺ, their obedience to the Messenger and to what he brought; when they go far from him and leave where they sat, some of them plot by night something other than the obedience they showed; and they did not know that Allah counts against them what they plot, and will repay them for it with the fullest penalty; so – O Messenger – turn your face from them, and do not worry over them, for they will never harm you; and rely on Allah; He is enough for you as Friend and Helper."
+   ],
+   "backTranslation": "These who run away show, while they are sitting with the Messenger of Allah ﷺ, their obedience to the Messenger and to what he brought; when they go far from him and leave where they sat, some of them plot by night something other than the obedience they showed; and they did not know that Allah counts against them what they plot, and will repay them for it with the fullest penalty; so – O Messenger – turn your face from them, and do not worry over them, for they will never harm you; and rely on Allah; He is enough for you as Friend and Helper.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
