@@ -16447,6 +16447,141 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:5:31",
+   "ar": "لما قتل قابيلُ أخاه لم يعرف ما يصنع بجسده، فأرسل الله غرابًا يحفر حفرةً في الأرض ليدفن فيها غرابًا مَيِّتًا؛ ليدل قابيل كيف يدفن جُثمان أخيه؟ فتعجَّب قابيل، وقال: أعجزتُ أن أصنع مثل صنيع هذا الغراب فأستُرَ عورة أخي؟ فدَفَنَ قابيل أخاه، فعاقبه الله بالندامة بعد أن رجع بالخسران.",
+   "sentences": [
+    "Markuu Qaabiil dilay walaalkii, ma uu garanayn wuxuu ku sameeyo maydkiisa, markaasuu Alle u soo diray tuke god ka qodaya dhulka si uu ugu aaso tuke dhintay;",
+    "si uu Qaabiil u fahansiiyo sida loo aaso jirka walaalkii?",
+    "Qaabiil wuu yaabay, wuxuuna yidhi: Miyaan ka awood waayey inaan sameeyo sida tukahan sameeyey, oo aan qariyo cawrada walaalkay?",
+    "Markaasuu Qaabiil aasay walaalkii, Allena wuxuu ku ciqaabay qoomamo kaddib markuu khasaare ku noqday."
+   ],
+   "text": "Markuu Qaabiil dilay walaalkii, ma uu garanayn wuxuu ku sameeyo maydkiisa, markaasuu Alle u soo diray tuke god ka qodaya dhulka si uu ugu aaso tuke dhintay; si uu Qaabiil u fahansiiyo sida loo aaso jirka walaalkii? Qaabiil wuu yaabay, wuxuuna yidhi: Miyaan ka awood waayey inaan sameeyo sida tukahan sameeyey, oo aan qariyo cawrada walaalkay? Markaasuu Qaabiil aasay walaalkii, Allena wuxuu ku ciqaabay qoomamo kaddib markuu khasaare ku noqday.",
+   "backSentences": [
+    "When Cain killed his brother, he did not know what to do with his body, so Allah sent him a crow digging a pit in the ground to bury a dead crow in it;",
+    "so that it would make Cain understand how the body of his brother is buried?",
+    "Cain wondered, and said: Have I lacked the power to do as this crow did, and cover the nakedness of my brother?",
+    "Then Cain buried his brother, and Allah punished him with regret after he had come back with loss."
+   ],
+   "backTranslation": "When Cain killed his brother, he did not know what to do with his body, so Allah sent him a crow digging a pit in the ground to bury a dead crow in it; so that it would make Cain understand how the body of his brother is buried? Cain wondered, and said: Have I lacked the power to do as this crow did, and cover the nakedness of my brother? Then Cain buried his brother, and Allah punished him with regret after he had come back with loss.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:34",
+   "ar": "لكن مَن أتى من المحاربين من قبل أن تقدروا عليهم وجاء طائعًا نادمًا فإنه يسقط عنه ما كان لله، فاعلموا -أيها المؤمنون- أن الله غفور لعباده، رحيم بهم.",
+   "sentences": [
+    "Laakiin kuwa dagaalamayaasha ka mid ah ee yimaada “inta aydaan qaban ka hor” [Al-Maa'ida 5:34, tarjumaadda macnaha ee Yacob], oo yimaada isagoo adeecsan oo qoomamaysan, waxaa ka dhacaya xuquuqda Alle; “marka ogaada” [Al-Maa'ida 5:34, tarjumaadda macnaha ee Yacob] – mu’miniintow – “inuu Alle yahay Denbi Dhaaf Badane, Naxariis Badan” [Al-Maa'ida 5:34, tarjumaadda macnaha ee Yacob] – addoomadiisa iyaga ah –."
+   ],
+   "text": "Laakiin kuwa dagaalamayaasha ka mid ah ee yimaada “inta aydaan qaban ka hor” [Al-Maa'ida 5:34, tarjumaadda macnaha ee Yacob], oo yimaada isagoo adeecsan oo qoomamaysan, waxaa ka dhacaya xuquuqda Alle; “marka ogaada” [Al-Maa'ida 5:34, tarjumaadda macnaha ee Yacob] – mu’miniintow – “inuu Alle yahay Denbi Dhaaf Badane, Naxariis Badan” [Al-Maa'ida 5:34, tarjumaadda macnaha ee Yacob] – addoomadiisa iyaga ah –.",
+   "backSentences": [
+    "But those of the fighters who come \"before you seize them\" [5:34, translation of the meanings by Yacob], and come obedient and regretful, the rights of Allah drop from him; \"so know\" [5:34, translation of the meanings by Yacob] – O believers – \"that Allah is Much-Forgiving, Most Merciful\" [5:34, translation of the meanings by Yacob] – to His servants –."
+   ],
+   "backTranslation": "But those of the fighters who come \"before you seize them\" [5:34, translation of the meanings by Yacob], and come obedient and regretful, the rights of Allah drop from him; \"so know\" [5:34, translation of the meanings by Yacob] – O believers – \"that Allah is Much-Forgiving, Most Merciful\" [5:34, translation of the meanings by Yacob] – to His servants –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:34",
+     "sura": 5,
+     "aya": 34,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "inta aydaan qaban ka hor",
+     "ar": "مِن قَبْلِ أَن تَقْدِرُوا عَلَيْهِمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:34",
+     "sura": 5,
+     "aya": 34,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "marka ogaada",
+     "ar": "فَاعْلَمُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:34",
+     "sura": 5,
+     "aya": 34,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "inuu Alle yahay Denbi Dhaaf Badane, Naxariis Badan",
+     "ar": "أَنَّ اللَّهَ غَفُورٌ رَّحِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:35",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، خافوا الله، وتَقَرَّبوا إليه بطاعته والعمل بما يرضيه، وجاهدوا في سبيله؛ كي تفوزوا بجناته.",
+   "sentences": [
+    "Kuwa rumeeyow Alle iyo Rasuulkiisa oo ku camal falay sharcigiisa, Alle ka cabsada, oo ugu dhowaada adeecidiisa iyo ku camal falka wuxuu raalli ku yahay, “una jihaada Jidkiisa” [Al-Maa'ida 5:35, tarjumaadda macnaha ee Yacob];",
+    "si aad ugu guulaysataan Jannooyinkiisa."
+   ],
+   "text": "Kuwa rumeeyow Alle iyo Rasuulkiisa oo ku camal falay sharcigiisa, Alle ka cabsada, oo ugu dhowaada adeecidiisa iyo ku camal falka wuxuu raalli ku yahay, “una jihaada Jidkiisa” [Al-Maa'ida 5:35, tarjumaadda macnaha ee Yacob]; si aad ugu guulaysataan Jannooyinkiisa.",
+   "backSentences": [
+    "O you who believe in Allah and His Messenger and have acted by His law, fear Allah, and draw near to Him by obeying Him and doing what pleases Him, \"and strive hard in His Path\" [5:35, translation of the meanings by Yacob];",
+    "so that you win His Gardens."
+   ],
+   "backTranslation": "O you who believe in Allah and His Messenger and have acted by His law, fear Allah, and draw near to Him by obeying Him and doing what pleases Him, \"and strive hard in His Path\" [5:35, translation of the meanings by Yacob]; so that you win His Gardens.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:35",
+     "sura": 5,
+     "aya": 35,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "una jihaada Jidkiisa",
+     "ar": "وَجَاهِدُوا فِي سَبِيلِهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:36",
+   "ar": "إن الذين جحدوا وحدانية الله، وشريعته، لو أنهم ملكوا جميع ما في الأرض، وملكوا مثله معه، وأرادوا أن يفتدوا أنفسهم يوم القيامة من عذاب الله بما ملكوا، ما تَقبَّل الله ذلك منهم، ولهم عذاب مُوجع.",
+   "sentences": [
+    "Kuwa diiday kelinimada Alle iyo sharcigiisa, haddii ay lahaan lahaayeen waxa arlada ku jira oo dhan, oo ay lahaan lahaayeen wax la mid ah oo la socda, oo ay doonayaan inay naftooda kaga furtaan cadaabka Alle Maalinta Qiyaamaha wixii ay lahaayeen, Alle taas kama aqbaleen, waxayna leeyihiin cadaab xanuun badan."
+   ],
+   "text": "Kuwa diiday kelinimada Alle iyo sharcigiisa, haddii ay lahaan lahaayeen waxa arlada ku jira oo dhan, oo ay lahaan lahaayeen wax la mid ah oo la socda, oo ay doonayaan inay naftooda kaga furtaan cadaabka Alle Maalinta Qiyaamaha wixii ay lahaayeen, Alle taas kama aqbaleen, waxayna leeyihiin cadaab xanuun badan.",
+   "backSentences": [
+    "Those who rejected the oneness of Allah and His law, if they owned all that is in the earth, and owned the like of it along with it, and wanted to ransom themselves from the punishment of Allah on the Day of Resurrection with what they owned, Allah would not accept that from them, and they have a punishment of much pain."
+   ],
+   "backTranslation": "Those who rejected the oneness of Allah and His law, if they owned all that is in the earth, and owned the like of it along with it, and wanted to ransom themselves from the punishment of Allah on the Day of Resurrection with what they owned, Allah would not accept that from them, and they have a punishment of much pain.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
