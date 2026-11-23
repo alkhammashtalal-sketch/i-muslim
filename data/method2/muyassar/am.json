@@ -16404,6 +16404,269 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:69",
+   "ar": "ومن يستجب لأوامر الله تعالى وهدي رسوله محمد صلى الله عليه وسلم فأولئك الذين عَظُمَ شأنهم وقدرهم، فكانوا في صحبة مَن أنعم الله تعالى عليهم بالجنة من الأنبياء والصديقين الذين كمُل تصديقهم بما جاءت به الرسل، اعتقادًا وقولا وعملا والشهداء في سبيل الله وصالح المؤمنين، وحَسُنَ هؤلاء رفقاء في الجنة.",
+   "sentences": [
+    "ለአላህ – ከፍ ያለው – ትእዛዛትና ለመልክተኛው ለሙሐመድ ﷺ መመሪያ ምላሽ የሚሰጥ ሰው፣ እነዚያ ደረጃቸውና ክብራቸው የላቀ ናቸው፤ አላህ – ከፍ ያለው – በገነት ከለገሳቸው ጋር በአንድነት ይኾናሉ፤ ከነቢያት፣ መልክተኞቹ ያመጡትን በማመን፣ በንግግርና በሥራ ማረጋገጣቸው ከተሟላው ጻድቃን፣ በአላህ መንገድ ሰማዕት ከኾኑትና ከምእምናን መልካሞቹ ጋር፤ እነዚህም በገነት ውስጥ ጓደኞች በመኾን ምንኛ አማሩ።"
+   ],
+   "text": "ለአላህ – ከፍ ያለው – ትእዛዛትና ለመልክተኛው ለሙሐመድ ﷺ መመሪያ ምላሽ የሚሰጥ ሰው፣ እነዚያ ደረጃቸውና ክብራቸው የላቀ ናቸው፤ አላህ – ከፍ ያለው – በገነት ከለገሳቸው ጋር በአንድነት ይኾናሉ፤ ከነቢያት፣ መልክተኞቹ ያመጡትን በማመን፣ በንግግርና በሥራ ማረጋገጣቸው ከተሟላው ጻድቃን፣ በአላህ መንገድ ሰማዕት ከኾኑትና ከምእምናን መልካሞቹ ጋር፤ እነዚህም በገነት ውስጥ ጓደኞች በመኾን ምንኛ አማሩ።",
+   "backSentences": [
+    "Whoever responds to the commands of Allah – the Exalted – and to the guidance of His Messenger Muhammad ﷺ, those are the ones whose rank and honour are high; they will be together with those whom Allah – the Exalted – has favoured with the Garden: with the prophets, with the truthful whose affirming of what the messengers brought became complete in belief, in word and in deed, with those who became martyrs in the way of Allah, and with the righteous of the believers; and how fine these are as companions in the Garden."
+   ],
+   "backTranslation": "Whoever responds to the commands of Allah – the Exalted – and to the guidance of His Messenger Muhammad ﷺ, those are the ones whose rank and honour are high; they will be together with those whom Allah – the Exalted – has favoured with the Garden: with the prophets, with the truthful whose affirming of what the messengers brought became complete in belief, in word and in deed, with those who became martyrs in the way of Allah, and with the righteous of the believers; and how fine these are as companions in the Garden.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.muminun",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:70",
+   "ar": "ذلك العطاء الجزيل من الله وحده. وكفى بالله عليما يعلم أحوال عباده، ومَن يَستحقُّ منهم الثواب الجزيل بما قام به من الأعمال الصالحة.",
+   "sentences": [
+    "ይህ ብዙ ስጦታ ከአላህ ብቻ ነው።",
+    "ዐዋቂ በመኾንም አላህ በቂ ነው፤ የባሪያዎቹን ሁኔታዎች፣ ከእነርሱም በሠራው መልካም ሥራዎች ብዙውን ምንዳ የሚገባውን ያውቃል።"
+   ],
+   "text": "ይህ ብዙ ስጦታ ከአላህ ብቻ ነው። ዐዋቂ በመኾንም አላህ በቂ ነው፤ የባሪያዎቹን ሁኔታዎች፣ ከእነርሱም በሠራው መልካም ሥራዎች ብዙውን ምንዳ የሚገባውን ያውቃል።",
+   "backSentences": [
+    "This abundant gift is from Allah alone.",
+    "And Allah is enough in being All-Knowing; He knows the states of His servants, and who among them deserves the abundant reward through the good deeds he has done."
+   ],
+   "backTranslation": "This abundant gift is from Allah alone. And Allah is enough in being All-Knowing; He knows the states of His servants, and who among them deserves the abundant reward through the good deeds he has done.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:71",
+   "ar": "يا أيها الذين آمنوا خذوا حذركم بالاستعداد لعدوكم، فاخرجوا لملاقاته جماعة بعد جماعة أو مجتمعين.",
+   "sentences": [
+    "“እናንተ ያመናችሁ ሆይ” [አን-ኒሳእ 4:71፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፣ ለጠላታችሁ በመዘጋጀት “ጥንቃቄያችሁን ያዙ” [አን-ኒሳእ 4:71፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ እርሱንም ለመገናኘት ጭፍራ ከጭፍራ በኋላ ወይም በአንድነት ኾናችሁ ውጡ።"
+   ],
+   "text": "“እናንተ ያመናችሁ ሆይ” [አን-ኒሳእ 4:71፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፣ ለጠላታችሁ በመዘጋጀት “ጥንቃቄያችሁን ያዙ” [አን-ኒሳእ 4:71፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ እርሱንም ለመገናኘት ጭፍራ ከጭፍራ በኋላ ወይም በአንድነት ኾናችሁ ውጡ።",
+   "backSentences": [
+    "\"You who believed\" [4:71, translation of the meanings by Sadiq], by getting ready for your enemy \"hold your carefulness\" [4:71, translation of the meanings by Sadiq]; and go out to meet him band after band, or being together as one."
+   ],
+   "backTranslation": "\"You who believed\" [4:71, translation of the meanings by Sadiq], by getting ready for your enemy \"hold your carefulness\" [4:71, translation of the meanings by Sadiq]; and go out to meet him band after band, or being together as one.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:71",
+     "sura": 4,
+     "aya": 71,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እናንተ ያመናችሁ ሆይ",
+     "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:71",
+     "sura": 4,
+     "aya": 71,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ጥንቃቄያችሁን ያዙ",
+     "ar": "خُذُوا حِذْرَكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:72",
+   "ar": "وإنَّ منكم لنفرًا يتأخر عن الخروج لملاقاة الأعداء متثاقلا ويثبط غيره عن عمد وإصرار، فإن قُدِّر عليكم وأُصِبتم بقتل وهزيمة، قال مستبشرًا: قد حفظني الله، حين لم أكن حاضرًا مع أولئك الذين وقع لهم ما أكرهه لنفسي، وسرَّه تخلفه عنكم.",
+   "sentences": [
+    "ከእናንተም ውስጥ ጠላቶችን ለመገናኘት ከመውጣት እየተጓተተ ወደ ኋላ የሚቀርና ሌሎችንም ሆን ብሎና አጥብቆ ከመውጣት የሚያስቀር ጭፍራ አልለ፤ በእናንተ ላይ ቢወሰንና በመገደልና በመሸነፍ ብትመቱ፣ እየተደሰተ፡ እኔ ለራሴ የምጠላው ነገር ከደረሰባቸው ከእነዚያ ጋር ተገኝቼ ባልነበርኩ ጊዜ አላህ ጠበቀኝ ይላል፤ ከእናንተ ወደ ኋላ መቅረቱም አስደሰተው።"
+   ],
+   "text": "ከእናንተም ውስጥ ጠላቶችን ለመገናኘት ከመውጣት እየተጓተተ ወደ ኋላ የሚቀርና ሌሎችንም ሆን ብሎና አጥብቆ ከመውጣት የሚያስቀር ጭፍራ አልለ፤ በእናንተ ላይ ቢወሰንና በመገደልና በመሸነፍ ብትመቱ፣ እየተደሰተ፡ እኔ ለራሴ የምጠላው ነገር ከደረሰባቸው ከእነዚያ ጋር ተገኝቼ ባልነበርኩ ጊዜ አላህ ጠበቀኝ ይላል፤ ከእናንተ ወደ ኋላ መቅረቱም አስደሰተው።",
+   "backSentences": [
+    "Among you there is a band that stays behind from going out to meet the enemies, dragging itself, and that keeps others back from going out on purpose and stubbornly; if it is decreed against you and you are struck by killing and defeat, he says, rejoicing: Allah protected me when I was not present with those on whom came what I hate for myself; and his staying behind from you made him glad."
+   ],
+   "backTranslation": "Among you there is a band that stays behind from going out to meet the enemies, dragging itself, and that keeps others back from going out on purpose and stubbornly; if it is decreed against you and you are struck by killing and defeat, he says, rejoicing: Allah protected me when I was not present with those on whom came what I hate for myself; and his staying behind from you made him glad.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:73",
+   "ar": "ولئن نالكم فضل من الله وغنيمة، ليقولن -حاسدًا متحسرًا، كأن لم تكن بينكم وبينه مودة في الظاهر-: يا ليتني كنت معهم فأظفر بما ظَفِروا به من النجاة والنصرة والغنيمة.",
+   "sentences": [
+    "“ከአላህም የኾነ ችሮታ” [አን-ኒሳእ 4:73፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]ና ምርኮ ቢደርሳችሁ፣ – እየተመቀኘና እየተቆጨ፣ “በእናንተና በእርሱ መካከል ፍቅር እንዳልነበረች ሁሉ” [አን-ኒሳእ 4:73፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] በውጫዊው –፡ “ከነሱ ጋር በኾንኩ ወይ ምኞቴ” [አን-ኒሳእ 4:73፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ ያገኙትንም መዳን፣ ድልና ምርኮ ባገኘሁ ነበር “ይላል” [አን-ኒሳእ 4:73፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]።"
+   ],
+   "text": "“ከአላህም የኾነ ችሮታ” [አን-ኒሳእ 4:73፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]ና ምርኮ ቢደርሳችሁ፣ – እየተመቀኘና እየተቆጨ፣ “በእናንተና በእርሱ መካከል ፍቅር እንዳልነበረች ሁሉ” [አን-ኒሳእ 4:73፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] በውጫዊው –፡ “ከነሱ ጋር በኾንኩ ወይ ምኞቴ” [አን-ኒሳእ 4:73፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ ያገኙትንም መዳን፣ ድልና ምርኮ ባገኘሁ ነበር “ይላል” [አን-ኒሳእ 4:73፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]።",
+   "backSentences": [
+    "If \"a bounty which is from Allah\" [4:73, translation of the meanings by Sadiq] and spoils reach you, – envying and full of regret, \"as if in the midst of you and him love was not\" [4:73, translation of the meanings by Sadiq] in what is outward –: \"if I had been together with them, oh my longing\" [4:73, translation of the meanings by Sadiq]; and I would have gained the safety, the victory and the spoils they gained, \"he says\" [4:73, translation of the meanings by Sadiq]."
+   ],
+   "backTranslation": "If \"a bounty which is from Allah\" [4:73, translation of the meanings by Sadiq] and spoils reach you, – envying and full of regret, \"as if in the midst of you and him love was not\" [4:73, translation of the meanings by Sadiq] in what is outward –: \"if I had been together with them, oh my longing\" [4:73, translation of the meanings by Sadiq]; and I would have gained the safety, the victory and the spoils they gained, \"he says\" [4:73, translation of the meanings by Sadiq].",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:73",
+     "sura": 4,
+     "aya": 73,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ከአላህም የኾነ ችሮታ",
+     "ar": "فَضْلٌ مِّنَ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:73",
+     "sura": 4,
+     "aya": 73,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "በእናንተና በእርሱ መካከል ፍቅር እንዳልነበረች ሁሉ",
+     "ar": "كَأَن لَّمْ تَكُن بَيْنَكُمْ وَبَيْنَهُ مَوَدَّةٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:73",
+     "sura": 4,
+     "aya": 73,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ከነሱ ጋር በኾንኩ ወይ ምኞቴ",
+     "ar": "يَا لَيْتَنِي كُنتُ مَعَهُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:73",
+     "sura": 4,
+     "aya": 73,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ይላል",
+     "ar": "لَيَقُولَنَّ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:74",
+   "ar": "فليجاهد في سبيل نصرة دين الله، وإعلاء كلمته، الذين يبيعون الحياة الدنيا بالدار الآخرة وثوابها. ومن يجاهد في سبيل الله مخلصًا، فيُقْتَلْ أو يَغْلِبْ، فسوف نؤتيه أجرًا عظيمًا.",
+   "sentences": [
+    "እነዚያ ቅርቢቱን ሕይወት በመጨረሻይቱ ዓለምና በምንዳዋ የሚሸጡ የአላህን ሃይማኖት በመርዳትና ቃሉን ከፍ በማድረግ መንገድ ይጋደሉ።",
+    "“በአላህም መንገድ የሚጋደል” [አን-ኒሳእ 4:74፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በቅንነት ለአላህ ብቻ ኾኖ –፣ “የሚገደልም ወይም የሚያሸንፍ ታላቅ ምንዳን በእርግጥ እንሰጠዋለን” [አን-ኒሳእ 4:74፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]።"
+   ],
+   "text": "እነዚያ ቅርቢቱን ሕይወት በመጨረሻይቱ ዓለምና በምንዳዋ የሚሸጡ የአላህን ሃይማኖት በመርዳትና ቃሉን ከፍ በማድረግ መንገድ ይጋደሉ። “በአላህም መንገድ የሚጋደል” [አን-ኒሳእ 4:74፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በቅንነት ለአላህ ብቻ ኾኖ –፣ “የሚገደልም ወይም የሚያሸንፍ ታላቅ ምንዳን በእርግጥ እንሰጠዋለን” [አን-ኒሳእ 4:74፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]።",
+   "backSentences": [
+    "Let those who sell the near life for the Abode of the Hereafter and its reward strive in the way of supporting the religion of Allah and raising His word.",
+    "\"And whoever strives in the way of Allah\" [4:74, translation of the meanings by Sadiq] – sincerely, for Allah alone –, \"who is killed or who overcomes, a great wage We shall surely give him\" [4:74, translation of the meanings by Sadiq]."
+   ],
+   "backTranslation": "Let those who sell the near life for the Abode of the Hereafter and its reward strive in the way of supporting the religion of Allah and raising His word. \"And whoever strives in the way of Allah\" [4:74, translation of the meanings by Sadiq] – sincerely, for Allah alone –, \"who is killed or who overcomes, a great wage We shall surely give him\" [4:74, translation of the meanings by Sadiq].",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:74",
+     "sura": 4,
+     "aya": 74,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "በአላህም መንገድ የሚጋደል",
+     "ar": "وَمَن يُقَاتِلْ فِي سَبِيلِ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:74",
+     "sura": 4,
+     "aya": 74,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "የሚገደልም ወይም የሚያሸንፍ ታላቅ ምንዳን በእርግጥ እንሰጠዋለን",
+     "ar": "فَيُقْتَلْ أَوْ يَغْلِبْ فَسَوْفَ نُؤْتِيهِ أَجْرًا عَظِيمًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:75",
+   "ar": "وما الذي يمنعكم -أيها المؤمنون- عن الجهاد في سبيل نصرة دين الله، ونصرة عباده المستضعفين من الرجال والنساء والصغار الذين اعتُدي عليهم، ولا حيلة لهم ولا وسيلة لديهم إلا الاستغاثة بربهم، يدعونه قائلين: ربنا أخرجنا من هذه القرية -يعني \"مكة \"- التي ظَلَم أهلها أنفسهم بالكفر والمؤمنين بالأذى، واجعل لنا من عندك وليّاً يتولى أمورنا، ونصيرًا ينصرنا على الظالمين؟",
+   "sentences": [
+    "– ምእምናን ሆይ – የአላህን ሃይማኖት ለመርዳት “በአላህ መንገድ” [አን-ኒሳእ 4:75፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] ከመጋደልና የተበደሉትን፣ ብልሃትም መንገድም የሌላቸውን፣ ጌታቸውን እርዳታ ከመለመን በቀር ምንም የሌላቸውን፣ ጌታችን ሆይ፣ ከዚህች ባለቤቶቿ ነፍሶቻቸውን በክህደት፣ ምእምናንንም በማሰቃየት ከበደሉባት ከተማ – መካን ማለቱ ነው – አውጣን፤ ከአንተም ዘንድ ጉዳዮቻችንን የሚያስተናብር አሳዳሪን፣ በበዳዮች ላይ የሚረዳንንም ረዳት አድርግልን እያሉ የሚለምኑትን “ከወንዶች ከሴቶችና ከልጆችም የኾኑትን ደካሞች” [አን-ኒሳእ 4:75፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – የአላህን ባሪያዎች – ከመርዳት የሚከለክላችሁ ምንድን ነው?"
+   ],
+   "text": "– ምእምናን ሆይ – የአላህን ሃይማኖት ለመርዳት “በአላህ መንገድ” [አን-ኒሳእ 4:75፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] ከመጋደልና የተበደሉትን፣ ብልሃትም መንገድም የሌላቸውን፣ ጌታቸውን እርዳታ ከመለመን በቀር ምንም የሌላቸውን፣ ጌታችን ሆይ፣ ከዚህች ባለቤቶቿ ነፍሶቻቸውን በክህደት፣ ምእምናንንም በማሰቃየት ከበደሉባት ከተማ – መካን ማለቱ ነው – አውጣን፤ ከአንተም ዘንድ ጉዳዮቻችንን የሚያስተናብር አሳዳሪን፣ በበዳዮች ላይ የሚረዳንንም ረዳት አድርግልን እያሉ የሚለምኑትን “ከወንዶች ከሴቶችና ከልጆችም የኾኑትን ደካሞች” [አን-ኒሳእ 4:75፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – የአላህን ባሪያዎች – ከመርዳት የሚከለክላችሁ ምንድን ነው?",
+   "backSentences": [
+    "– O believers – what holds you back from fighting \"in the way of Allah\" [4:75, translation of the meanings by Sadiq] to support the religion of Allah, and from supporting the servants of Allah who were wronged, who have neither means nor way, who have nothing but begging their Lord for help, who pray saying: Our Lord, bring us out from this town whose people wronged their souls by disbelief and the believers by tormenting them – meaning Makkah –; and make for us from You a guardian who manages our affairs, and a helper who helps us against the wrongdoers, \"the weak who are of the men, the women and the children too\" [4:75, translation of the meanings by Sadiq]?"
+   ],
+   "backTranslation": "– O believers – what holds you back from fighting \"in the way of Allah\" [4:75, translation of the meanings by Sadiq] to support the religion of Allah, and from supporting the servants of Allah who were wronged, who have neither means nor way, who have nothing but begging their Lord for help, who pray saying: Our Lord, bring us out from this town whose people wronged their souls by disbelief and the believers by tormenting them – meaning Makkah –; and make for us from You a guardian who manages our affairs, and a helper who helps us against the wrongdoers, \"the weak who are of the men, the women and the children too\" [4:75, translation of the meanings by Sadiq]?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.makkah",
+    "m.muminun",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:75",
+     "sura": 4,
+     "aya": 75,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "በአላህ መንገድ",
+     "ar": "فِي سَبِيلِ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:75",
+     "sura": 4,
+     "aya": 75,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ከወንዶች ከሴቶችና ከልጆችም የኾኑትን ደካሞች",
+     "ar": "وَالْمُسْتَضْعَفِينَ مِنَ الرِّجَالِ وَالنِّسَاءِ وَالْوِلْدَانِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
