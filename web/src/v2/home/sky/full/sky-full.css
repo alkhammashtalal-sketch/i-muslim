@@ -47,7 +47,7 @@
 /* the lines that fade under the header: each on its own layer once the page has moved (at rest at the top they are
  * drawn as before), so their opacity is composited, not painted */
 :root[data-look-moved] .sf-date > *,
-:root[data-look-moved] .sky-full .sf-qibla,
+:root[data-look-moved] .sky-full .sf-qgem-btn,
 :root[data-look-moved] .sky-full .sf-line,
 :root[data-look-moved] .sky-full .sf-open-viewer {
   will-change: opacity;
@@ -470,15 +470,7 @@
   background: transparent;
   cursor: pointer;
 }
-.sf-qibla {
-  position: absolute;
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  transform: translate(-50%, -100%);
-  pointer-events: none;
-}
+/* the qibla gem's label and stem (QiblaGem.tsx; its own layout in qibla-gem.css) */
 .sf-qibla-label {
   font-family: var(--font-ui);
   font-weight: 600;
@@ -487,15 +479,7 @@
   color: #f1d391;
   text-shadow: 0 1px 4px rgba(4, 8, 24, 0.9);
 }
-.sf-qibla {
-  gap: 3px;
-}
-/* the NightHome board's mark (build2.py qibla_mark): 22 × 24, then a 6 px stem to the ridge */
-.sf-qibla-glyph svg {
-  display: block;
-  width: 22px;
-  height: 24px;
-}
+/* the NightHome board's 6 px stem to the ridge */
 .sf-qibla-stem {
   width: 1px;
   height: 6px;

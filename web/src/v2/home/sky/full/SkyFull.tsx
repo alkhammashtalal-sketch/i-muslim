@@ -41,7 +41,7 @@ import { DARK_INK, skyWeatherOf, weatherNow, type WeatherNow } from '../weather'
 import { creditText } from '../weather-credit'
 import { dustNow } from '../dust'
 import { watchIdle } from '../idle'
-import { HorizonCube } from '../QiblaGlyph'
+import QiblaGem from '../QiblaGem'
 import type { QiblaStyle } from '../look'
 import { openToday } from '../../../daily/Screen'
 import { SOURCES_PATH } from '../../../sources/place'
@@ -58,7 +58,7 @@ import './sky-full.css'
 const SkyWhole = lazy(() => import('../viewer/SkyWhole'))
 
 /** What fades as it slides under the header: the date block's lines and the marks over the sky. */
-const FADED = '.sf-date > *, .sf-moon-tap, .sf-qibla, .sf-line, .sf-open-viewer'
+const FADED = '.sf-date > *, .sf-moon-tap, .sf-qgem-btn, .sf-line, .sf-open-viewer'
 export const STAND_IN = { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh', name: 'مكة المكرمة' }
 const toSources = () => openToday(SOURCES_PATH)
 /** How far the sky runs under the cards, fading into the page (build.py's sky of 560 px from the page's top). */
@@ -671,15 +671,10 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
             data-testid="sky-moon"
           />
         )}
-        {marks.qibla && look === 'sky' && (
-          <div className="sf-qibla" style={{ left: marks.qibla.x, top: marks.qibla.y - geo.top }} data-testid="sky-qibla">
-            <span className="sf-qibla-label">{t.qiblaLabel}</span>
-            {/* the NightHome board's mark for both choices: «رمز القبلة» (A or B) is the instruments' compass mark */}
-            <span className="sf-qibla-glyph" aria-hidden="true" data-qibla={qibla}>
-              <HorizonCube />
-            </span>
-            <span className="sf-qibla-stem" aria-hidden="true" />
-          </div>
+        {marks.qibla && look === 'sky' && place && (
+          // the qibla gem, live (add247 §4): the NightHome board's mark for both choices («رمز القبلة» A or B is the
+          // instruments' compass mark), now a button that turns toward the qibla and opens its screen (QiblaGem.tsx)
+          <QiblaGem x={marks.qibla.x} y={marks.qibla.y - geo.top} W={W} place={place} lang={lang} label={t.qiblaLabel} qibla={qibla} />
         )}
         {wx === 'rain' || wx === 'thunder' ? (
           <a className="sky-rain-line sf-line" href={`/hadith/${RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${RAIN.id}`))} data-testid="sky-rain-line" lang="ar" dir="rtl">

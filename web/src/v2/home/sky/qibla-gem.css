@@ -1,0 +1,128 @@
+/* The qibla gem on the night horizon (add-on 0072-add247 §4; QiblaGem.tsx). The anchor is a point on the ridge: the
+ * button stands on it (its stem touching the ridge), the note above it, kept inside the sky's width. */
+.sf-qgem {
+  position: absolute;
+  z-index: 3;
+  width: 0;
+  height: 0;
+}
+.sf-qgem-btn {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  /* a touch target of 44 px or more both ways (add247 §4.4) */
+  min-width: 48px;
+  min-height: 44px;
+  padding: 2px 4px 0;
+  margin: 0;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.sf-qgem-btn:focus-visible {
+  outline: 2px solid #e2c27c;
+  outline-offset: 2px;
+}
+.sf-qgem-dial {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(8, 12, 28, 0.5);
+  box-shadow: inset 0 0 0 1px rgba(226, 194, 124, 0.55);
+  transition: box-shadow 180ms ease-out;
+}
+.sf-qgem-cube svg {
+  display: block;
+  width: 22px;
+  height: 24px;
+}
+.sf-qgem-pointer {
+  position: absolute;
+  inset: 0;
+  transition: transform 120ms linear;
+}
+/* facing the qibla (±3°): the ring lights */
+.sf-qgem-btn.is-aligned .sf-qgem-dial {
+  box-shadow:
+    inset 0 0 0 1.5px #f1d391,
+    0 0 10px 2px rgba(241, 211, 145, 0.55);
+}
+/* the degrees from north: the label's gold, its shadow, so it holds AA on the night sky */
+.sf-qgem-deg {
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 0.75rem;
+  line-height: 1.3;
+  color: #f1d391;
+  text-shadow: 0 1px 4px rgba(4, 8, 24, 0.9);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+/* the note: a dark glass above the gem, inside the sky's width; light text 4.5:1 and over */
+.sf-qgem-note {
+  position: absolute;
+  box-sizing: border-box;
+  padding: 10px 12px 6px;
+  border-radius: 14px;
+  background: rgba(8, 12, 28, 0.9);
+  border: 1px solid rgba(226, 194, 124, 0.45);
+  color: #f6eedb;
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  text-align: start;
+}
+.sf-qgem-note p {
+  margin: 0;
+}
+.sf-qgem-note-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.sf-qgem-settings {
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid #e2c27c;
+  background: #f1d391;
+  color: #1b1405;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.sf-qgem-close {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: #f6eedb;
+  cursor: pointer;
+}
+.sf-qgem-settings:focus-visible,
+.sf-qgem-close:focus-visible {
+  outline: 2px solid #e2c27c;
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .sf-qgem-pointer,
+  .sf-qgem-dial {
+    transition: none;
+  }
+}
