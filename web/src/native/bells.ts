@@ -22,6 +22,7 @@ import { TODAY } from '../v2/daily/strings-today'
 import type { Lang } from '../../../shared/api'
 import { addDays } from './add-days'
 import type { AdhanPrefs } from './adhan-prefs'
+import { STORY_AHEAD, storyOfDay, type StoryContent, type StoryPrefs } from './story-notif'
 
 export type BellKind = 'fajr' | 'sunrise' | 'dhuhr' | 'asr' | 'maghrib' | 'isha'
 export type AdhkarKind = 'adhkarMorning' | 'adhkarEvening'
@@ -34,16 +35,18 @@ export const isIqamaKind = (k: unknown): k is IqamaKind => (IQAMA_KINDS as reado
 export type OccasionKind = 'occasion'
 /** The gentle reminder of the day's wird after the prayer the person picks (add-on 0072-add174 §4, wird-reminder.ts). */
 export type WirdKind = 'wird'
-export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind | IqamaKind | OccasionKind | WirdKind
+/** «قصة وفائدة» (add-on 0072-add246 §4, story-notif.ts): at most one a day, on the days its frequency picks. */
+export type StoryKind = 'story'
+export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind | IqamaKind | OccasionKind | WirdKind | StoryKind
 /** The order of a day's bells and the portion reminder. */
 export const KINDS: readonly AlertKind[] = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha', 'ward']
 /** Every kind, also each kind's slot in the notification id: the bells, the portion, then the morning and evening
  *  adhkar reminders (add-on 0072-add18 §2), then the optional reminders of add-on 0072-add30 §5 (reminders.ts: Friday,
  *  al-ayyam al-bid, Monday and Thursday, the Name of the day), then the alerts before the five prayers (add-on
  *  0072-add68 §3, pre-prayer.ts), then the iqama reminders (add-on 0072-add163 §٣.7), then the calendar's seasons (add-on
- *  0072-add160 §ب10), then the wird's reminder (add-on 0072-add174 §4), each last when added so no earlier kind's id
- *  moves. 25 kinds, within the id's DAY_SLOTS a day. */
-export const ALL_KINDS: readonly AlertKind[] = [...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, ...IQAMA_KINDS, 'occasion', 'wird']
+ *  0072-add160 §ب10), then the wird's reminder (add-on 0072-add174 §4), then «قصة وفائدة» (add-on 0072-add246 §4), each
+ *  last when added so no earlier kind's id moves. 26 kinds, within the id's DAY_SLOTS a day. */
+export const ALL_KINDS: readonly AlertKind[] = [...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, ...IQAMA_KINDS, 'occasion', 'wird', 'story']
 /** The id's slots a day: 32 since 1.2 (16 before, when there were 13 kinds). Every plan replaces the whole pending set
  *  (notify.ts reschedule), so the ids of an older plan never meet these. */
 export const DAY_SLOTS = 32
@@ -80,6 +83,10 @@ export type PlanInput = {
   occasions?: OccasionPrefs
   /** The wird's reminder after the chosen prayer (add-on 0072-add174 §4, wird-reminder.ts); none when absent or off. */
   wird?: WirdReminder
+  /** «قصة وفائدة» (add-on 0072-add246 §4, story-notif.ts) and what the app carries for it in the language; none when
+   *  either is absent or it is off. */
+  stories?: StoryPrefs
+  storyContent?: StoryContent | null
   /** The Hijri offset of the calendar and the date card (the user's and the server's), for al-ayyam al-bid and the seasons. */
   hijriOffset?: number
   /** Their hadiths in the text (reminders.ts REMINDER_HADITHS by default: none while REMINDER_VIRTUE is off). */
@@ -127,7 +134,9 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
   if (input.wird?.on) on.add('wird')
   const ex = anyExtraOn(input.extra) ? input.extra : undefined
   const occ = anyOccasionOn(input.occasions) ? input.occasions : undefined
-  if ((!on.size && !ex && !occ) || !limit) return []
+  const story = input.stories?.on && input.storyContent ? input.stories : undefined
+  let stories = 0
+  if ((!on.size && !ex && !occ && !story) || !limit) return []
   const now = input.now.getTime()
   const out: PlannedAlert[] = []
   // From yesterday (an Isha + 30 minutes may fall after midnight) until the limit is passed by whole days.
@@ -185,6 +194,15 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
     if (occ) {
       const o = occasionOfDay(day, input.place.timeZone, occ, input.hijriOffset ?? 0, (x) => occasionWords(input.lang, x.id, x.calendar))
       if (o && o.at > now) out.push({ id: alertId(day, o.kind), ...o })
+    }
+    // «قصة وفائدة» (add-on 0072-add246 §4): the day's one, if its frequency picks the day, clear of the prayers' windows
+    // and the quiet hours (story-notif.ts storyOfDay); no more than STORY_AHEAD pending.
+    if (story && stories < STORY_AHEAD) {
+      const s = storyOfDay(day, t, story, input.storyContent, input.place.timeZone, now)
+      if (s) {
+        out.push({ id: alertId(day, 'story'), at: s.at, kind: 'story', title: s.title, body: s.body, url: s.url })
+        stories++
+      }
     }
     // Every alert of a later day comes after all of this one's (a day is a day later), so once the limit is reached
     // with a whole day planned, nothing later can enter the first `limit`.

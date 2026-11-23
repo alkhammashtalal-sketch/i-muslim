@@ -389,11 +389,13 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     expect(p).not.toMatch(/<true\/>/)
   })
 
-  it('iOS widget privacy manifest: its own bundle, no tracking, no data; UserDefaults of the App Group only (1C8F.1), in the extension\'s resources', () => {
+  it('iOS widget privacy manifest: its own bundle, no tracking; coarse location only (the weather of «اليوم», add-on 0072-add246 §2.1), not linked; UserDefaults of the App Group only (1C8F.1), in the extension\'s resources', () => {
     const p = read('ios/App/MuslimWidgets/PrivacyInfo.xcprivacy')
     expect(p).toMatch(/<key>NSPrivacyTracking<\/key>\s*<false\/>/)
     expect(p).toMatch(/<key>NSPrivacyTrackingDomains<\/key>\s*<array\/>/)
-    expect(p).toMatch(/<key>NSPrivacyCollectedDataTypes<\/key>\s*<array\/>/)
+    const collected = [...p.matchAll(/<string>(NSPrivacyCollectedDataType[A-Za-z]+)<\/string>/g)].map((m) => m[1]).filter((t) => !t.includes('Purpose'))
+    expect(collected).toEqual(['NSPrivacyCollectedDataTypeCoarseLocation'])
+    expect(p).toMatch(/<key>NSPrivacyCollectedDataTypeLinked<\/key>\s*<false\/>/)
     const api = p.slice(p.indexOf('<key>NSPrivacyAccessedAPITypes</key>'), p.indexOf('<key>NSPrivacyCollectedDataTypes</key>'))
     expect([...api.matchAll(/<string>(NSPrivacyAccessedAPICategory[A-Za-z]+)<\/string>/g)].map((m) => m[1])).toEqual(['NSPrivacyAccessedAPICategoryUserDefaults'])
     expect([...api.matchAll(/<string>([0-9A-F]{4}\.\d)<\/string>/g)].map((m) => m[1])).toEqual(['1C8F.1'])

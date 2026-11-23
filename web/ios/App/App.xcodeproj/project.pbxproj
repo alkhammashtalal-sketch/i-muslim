@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0072F246000000000000011 /* WeatherFetch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072F246000000000000001 /* WeatherFetch.swift */; };
+		0072F246000000000000012 /* MoreViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072F246000000000000002 /* MoreViews.swift */; };
+		0072F246000000000000013 /* MoreWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072F246000000000000003 /* MoreWidgets.swift */; };
 		0072B6B70000000000000021 /* PrayerPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072B6B70000000000000001 /* PrayerPlan.swift */; };
 		0072B6B70000000000000022 /* PrayerCountdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072B6B70000000000000002 /* PrayerCountdown.swift */; };
 		0072B6B70000000000000023 /* FajrAlarm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072B6B70000000000000003 /* FajrAlarm.swift */; };
@@ -112,6 +115,9 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		0072F246000000000000001 /* WeatherFetch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherFetch.swift; sourceTree = "<group>"; };
+		0072F246000000000000002 /* MoreViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreViews.swift; sourceTree = "<group>"; };
+		0072F246000000000000003 /* MoreWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreWidgets.swift; sourceTree = "<group>"; };
 		0072B6B70000000000000001 /* PrayerPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrayerPlan.swift; sourceTree = "<group>"; };
 		0072B6B70000000000000002 /* PrayerCountdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrayerCountdown.swift; sourceTree = "<group>"; };
 		0072B6B70000000000000003 /* FajrAlarm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FajrAlarm.swift; sourceTree = "<group>"; };
@@ -422,6 +428,9 @@
 				0072AD2600000000000000F3 /* FastingViews.swift */,
 				0072B6B70000000000000007 /* CountdownViews.swift */,
 				0072B6B70000000000000008 /* CountdownWidgets.swift */,
+				0072F246000000000000001 /* WeatherFetch.swift */,
+				0072F246000000000000002 /* MoreViews.swift */,
+				0072F246000000000000003 /* MoreWidgets.swift */,
 				7A1C0E902F8D4A0100C0FFEE /* Assets.xcassets */,
 				7A1C0E922F8D4A0100C0FFEE /* IBMPlexSansArabic-Regular.ttf */,
 				7A1C0E932F8D4A0100C0FFEE /* IBMPlexSansArabic-Medium.ttf */,
@@ -671,6 +680,9 @@
 				0072B6B70000000000000032 /* PrayerCountdown.swift in Sources */,
 				0072B6B70000000000000037 /* CountdownViews.swift in Sources */,
 				0072B6B70000000000000038 /* CountdownWidgets.swift in Sources */,
+				0072F246000000000000011 /* WeatherFetch.swift in Sources */,
+				0072F246000000000000012 /* MoreViews.swift in Sources */,
+				0072F246000000000000013 /* MoreWidgets.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

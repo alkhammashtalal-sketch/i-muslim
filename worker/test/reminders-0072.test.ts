@@ -135,7 +135,7 @@ describe('settings: off by default, minutes among the offered ones', () => {
 describe('ids: eighteen kinds within the 32 slots a day (16 before the alerts before the prayers, add-on 0072-add68 §3)', () => {
   it('unique across kinds and days, under 2^31', () => {
     // Then the iqama reminders (add-on 0072-add163 §٣.7), last so no earlier id moves.
-    expect(ALL_KINDS).toEqual([...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, 'iqFajr', 'iqDhuhr', 'iqAsr', 'iqMaghrib', 'iqIsha', 'occasion', 'wird'])
+    expect(ALL_KINDS).toEqual([...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, 'iqFajr', 'iqDhuhr', 'iqAsr', 'iqMaghrib', 'iqIsha', 'occasion', 'wird', 'story'])
     expect(ALL_KINDS.length).toBeLessThanOrEqual(DAY_SLOTS - 1)
     const ids = new Set<number>()
     for (let k = 0; k < 400; k++) for (const kind of ALL_KINDS) ids.add(alertId({ y: 2026, m: 10, d: 13 + k }, kind))

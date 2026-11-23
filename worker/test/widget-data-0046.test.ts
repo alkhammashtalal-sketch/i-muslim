@@ -170,9 +170,15 @@ describe('the widgets show what the app shows (reply 0046)', () => {
     for (const m of swift.matchAll(/"imuslim:\/\/([a-z/]+)"/g)) expect(['today', 'today/times', 'today/calendar', 'today/tasbih', 'today/adhkar', 'mawaqif', 'mawaqif/']).toContain(m[1])
   })
 
-  it('no network in the extension; the App Group on both sides; the links registered', () => {
+  it('no network in the extension but the weather of «اليوم» (add-on 0072-add246 §2.1); the App Group on both sides; the links registered', () => {
     const dir = path.join(ROOT, 'web/ios/App/MuslimWidgets')
-    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.swift'))) expect(fs.readFileSync(path.join(dir, f), 'utf8'), f).not.toMatch(/URLSession|URLRequest|NWConnection|http:\/\/|https:\/\//)
+    // One file asks, and only Open-Meteo's forecast, as the app's sky does (weather.ts).
+    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.swift') && x !== 'WeatherFetch.swift')) expect(fs.readFileSync(path.join(dir, f), 'utf8'), f).not.toMatch(/URLSession|URLRequest|NWConnection|http:\/\/|https:\/\//)
+    const wx = read('web/ios/App/MuslimWidgets/WeatherFetch.swift')
+    expect(wx).toContain('static let host = "api.open-meteo.com"')
+    expect([...wx.matchAll(/c\.host = (\w+)/g)].map((m) => m[1])).toEqual(['host'])
+    expect(wx).toContain('static let interval: Double = 30 * 60_000')
+    expect(wx).toContain('URLSessionConfiguration.ephemeral')
     for (const f of ['web/ios/App/App/App.entitlements', 'web/ios/App/MuslimWidgets/MuslimWidgets.entitlements']) expect(read(f), f).toContain('<string>group.com.alkhammashtalal.imuslim</string>')
     expect(read('web/ios/App/MuslimWidgets/WidgetData.swift')).toContain('static let group = "group.com.alkhammashtalal.imuslim"')
     expect(read('web/ios/App/App/WidgetBridgePlugin.swift')).toContain('static let group = "group.com.alkhammashtalal.imuslim"')

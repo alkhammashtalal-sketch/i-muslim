@@ -215,7 +215,9 @@ struct NameSky: View {
 
     var body: some View {
         ZStack {
+            // its own light, so never the look's second one (Theme.swift SkyBackground, add-on 0072-add246 §2.4)
             SkyBackground(s: s, clear: clear, seed: seed)
+                .environment(\.mwLook, .classic)
             SkyLight(state: state, s: s)
         }
         .compositingGroup()

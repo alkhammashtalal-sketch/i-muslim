@@ -55,3 +55,28 @@ export async function bundledQudsi(lang: string, now = Date.now()): Promise<Quds
   if (!hAr || !tr?.text?.trim()) return none
   return { day, m: ar.m, n, item, he: { ar: hAr, tr } }
 }
+
+/** The app's two files for a language (the Arabic, and the language's own outside Arabic), or null when the build has
+ *  none: «قصة وفائدة» plans from them with no connection (add-on 0072-add246 §4, ../../../native/story-content.ts). */
+export async function qudsiFiles(lang: string): Promise<{ ar: ArFile; own: LangFile | null } | null> {
+  const ar = await file<ArFile>('ar')
+  if (!ar?.items?.length) return null
+  return { ar, own: lang === 'ar' ? null : await file<LangFile>(lang) }
+}
+
+/** The book's hadith number `n` as the day's card shows it (a notification's tap, /today/qudsi/<n>, add-on 0072-add246
+ *  §4.3), by the card's rule: outside Arabic only with HadeethEnc's translation of it. Null without the files or the
+ *  number; `item` null where the language cannot show it. */
+export async function bundledQudsiNumber(lang: string, n: number, now = Date.now()): Promise<QudsiDay | null> {
+  const f = await qudsiFiles(lang)
+  if (!f) return null
+  const day = riyadhDayOf(now)
+  const none: QudsiDay = { day, m: f.ar.m, n: null, item: null, he: null }
+  const item = f.ar.items.find((x) => x.n === n)
+  if (!item) return none
+  const hAr = f.ar.he[n]
+  if (lang === 'ar') return { day, m: f.ar.m, n, item, he: hAr ? { ar: hAr } : null }
+  const tr = f.own?.tr[n]
+  if (!hAr || !tr?.text?.trim()) return none
+  return { day, m: f.ar.m, n, item, he: { ar: hAr, tr } }
+}

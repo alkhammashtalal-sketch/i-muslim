@@ -12,7 +12,8 @@ import { loadPushPrefs, savePushPrefs, type PushPrefs } from '../v2/daily/push'
 import { loadGlobalOffset, loadHijriOffset, loadPrayerPrefs } from '../v2/daily/store'
 import { totalOffset } from '../daily/hijri'
 import { ADHKAR_SPLIT } from '../v2/daily/adhkar/adhkar-model'
-import { loadAdhkarReminders, loadExtraReminders, loadOccasions, loadPreAlert, loadWirdReminder, saveAdhkarReminders, saveExtraReminders, saveOccasions, savePreAlert, saveWirdReminder } from './alert-prefs'
+import { loadAdhkarReminders, loadExtraReminders, loadOccasions, loadPreAlert, loadStoryPrefs, loadWirdReminder, saveAdhkarReminders, saveExtraReminders, saveOccasions, savePreAlert, saveStoryPrefs, saveWirdReminder } from './alert-prefs'
+import type { StoryPrefs } from './story-notif'
 import type { WirdReminder } from './wird-reminder'
 import type { OccasionPrefs } from './occasions'
 import { loadSoundPrefs, loadTimeSensitive, saveSoundPrefs, saveTimeSensitive, type SoundChoice } from './alert-sounds'
@@ -35,7 +36,7 @@ export const adhkarTexts = (lang: string): AdhkarTexts => {
   return { title: pushMessage(lang, 'fajr').title, morning: w.morning, evening: w.evening, morningUrl: page('morning'), eveningUrl: page('evening') }
 }
 
-const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs().prayer) => {
+const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs().prayer, stories = loadStoryPrefs().on) => {
   const p = loadPrayerPrefs(place)
   const ready = await prepareSounds(choice, lang).catch(() => ({}))
   // The calendar's and the date card's Hijri offset (as the widgets take it, widget-data.ts), for al-ayyam al-bid.
@@ -44,9 +45,11 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   // «لكل صلاة صوتها» (adhan-prefs.ts): each prayer's own choice, and what the phone's alarm can ring for the full adhan.
   const adhanPrefs = loadAdhanPrefs()
   const caps: Caps = await adhanCaps(adhanPrefs, choice, ready).catch(() => ({ alarm: {} }))
-  return { place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
+  // «قصة وفائدة» (add-on 0072-add246 §4): the app's own files for it, read only while it is on.
+  const storyContent = stories ? await import('./story-content').then((m) => m.loadStoryContent(lang)).catch(() => null) : null
+  return { storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
 }
-const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert(), occasions: OccasionPrefs = loadOccasions(), wird: WirdReminder = loadWirdReminder()): AlertPrefs => ({
+const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert(), occasions: OccasionPrefs = loadOccasions(), wird: WirdReminder = loadWirdReminder(), stories: StoryPrefs = loadStoryPrefs()): AlertPrefs => ({
   bells: push.bells,
   ward: push.ward,
   adhkar,
@@ -55,6 +58,7 @@ const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders
   iqama: loadAdhanPrefs().iqama,
   occasions,
   wird,
+  stories,
 })
 
 type Ctx = Awaited<ReturnType<typeof ctxOf>>
@@ -110,6 +114,12 @@ export function applyOccasions(next: OccasionPrefs, lang: string): Promise<Apply
  *  only when it is being turned on, as the bells do. Off, it leaves the plan at the next line (notify.ts reschedule). */
 export function applyWirdReminder(next: WirdReminder, lang: string): Promise<ApplyResult> {
   return queue.tap(async () => applyLocal(LocalNotifications, prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), loadPreAlert(), loadOccasions(), next), await ctxOf(savedPlace(), lang), (p) => saveWirdReminder(p.wird ?? next)))
+}
+
+/** A tap in «قصة وفائدة» (add-on 0072-add246 §4): its switch, time, frequency or types; the permission is asked only
+ *  when it is being turned on, as the bells do. Off, every one of them leaves the pending set at the next line. */
+export function applyStoryPrefs(next: StoryPrefs, lang: string): Promise<ApplyResult> {
+  return queue.tap(async () => applyLocal(LocalNotifications, prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), loadPreAlert(), loadOccasions(), loadWirdReminder(), next), await ctxOf(savedPlace(), lang, undefined, next.on), (p) => saveStoryPrefs(p.stories ?? next)))
 }
 
 /** A new prayer alert sound: saved, its file made ready (the adhan from our server), and the alerts planned again. The

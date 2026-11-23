@@ -39,6 +39,8 @@ struct WidgetData: Codable {
     /// relay/w1/0072-names-widget/data-contract.md), each by the Riyadh date. Optional: a file of an older app has none.
     var nameDays: [NameDay]?
     var salafDays: [SalafDay]?
+    /// The widgets added in 1.3.1 (add-on 0072-add246; web/src/native/widget-more.ts): absent in an older app's file.
+    var more: More?
 
     struct Place: Codable { var name: String; var tz: String }
 
@@ -90,6 +92,9 @@ struct WidgetData: Codable {
         var hadith: Hadith?
         /// The date card's sky through the day (add-on 0071-add16): each state from its moment on. Empty with no place.
         var sky: [Sky]?
+        /// The date card's occasion line for the day, «الأيام البيض · بعد يومين» (add-on 0072-add246 §2.1); absent
+        /// when there is none and in a file written before 1.3.1.
+        var occasion: String?
     }
     struct Sky: Codable {
         var state: String          // night, fajr, morning, dhuhr, asr, maghrib
@@ -244,4 +249,95 @@ struct WidgetData: Codable {
             var url: String        // imuslim://today/adhkar?c=…
         }
     }
+
+    // MARK: The 1.3.1 block (add-on 0072-add246 §2–§3; relay/w1/home-design/widgets-1.3.1/LIST.md)
+
+    struct More: Codable {
+        var v: Int
+        /// «sky» (the «السماء» look) or «classic» (the widgets' first look), from «مظهر يومك» in the app.
+        var look: String
+        var names: [String: NameDesc]
+        var labels: MoreLabels
+        /// The place rounded to 0.1° (about 11 km): what the widget sends Open-Meteo (WeatherFetch.swift).
+        var geo: Geo?
+        /// The hours of weather the app keeps for the place, and when it fetched them.
+        var weather: Hours?
+        var qudsiDays: [QudsiDay]
+        var wird: Wird?
+        var khatma: Khatma?
+        var fasting: [FastDay]
+        var links: [Link]
+        var share: Share
+    }
+    struct MoreLabels: Codable {
+        var lastReading: String      // «آخر قراءة {t}»
+        var fastingNext: String
+        var fastingNone: String
+        var hifz: String
+        var noPlan: String
+        var noKhatma: String
+        var weather: [String: String] // clear, partly, cloudy, rain
+        var weatherTitle: String
+        var qudsi: String
+        var wird: String
+        var khatma: String
+        var fasting: String
+        var shareTitle: String
+        var shareSub: String
+        var shareApp: String
+    }
+    struct Geo: Codable { var lat: Double; var lng: Double }
+    struct Hours: Codable {
+        var fetched: Double
+        var hours: [Hour]
+    }
+    struct Hour: Codable {
+        var at: Double
+        var state: String
+        var temp: Double?
+    }
+    struct QudsiDay: Codable {
+        var day: String
+        var start: Double
+        var end: Double
+        var n: Int
+        var m: Int
+        var count: String            // «حديث ١٢ من ١٦٤»
+        var narrator: String?
+        var text: String
+        var textLang: String
+        var grade: String
+        var takhrij: String
+        var url: String              // imuslim://card/qudsi
+    }
+    struct WirdRow: Codable { var part: String; var title: String; var line: String; var done: Bool }
+    struct Wird: Codable {
+        var title: String
+        var summary: String
+        var rows: [WirdRow]
+        var done: Int
+        var total: Int
+        var fraction: Double
+        var progress: String
+        var url: String
+    }
+    struct Khatma: Codable {
+        var title: String
+        var line: String
+        var done: Int
+        var total: Int
+        var fraction: Double
+        var progress: String
+        var started: Bool
+        var url: String
+    }
+    struct FastDay: Codable {
+        var date: String
+        var start: Double
+        var kind: String             // recommended, not, single, sighting
+        var name: String
+        var status: String
+    }
+    struct Link: Codable { var id: String; var name: String; var url: String; var symbol: String }
+    struct Share: Codable { var url: String }
 }

@@ -41,12 +41,14 @@ import { langDir } from '../../../../../shared/langs'
 import { Badge, CardBody, CardButton, FoldButton, GoldBand, OpenMark, Pill, ShareIcon, WSky, wModeOf, type WMode } from '../wcard/WCard'
 import { countLine } from '../wcard/wcard-model'
 import { HOME_CARDS } from '../yourday/strings'
-import { getQudsiToday, qudsiShareText, type QudsiDay, type QudsiItem } from './api'
+import { getQudsiNumber, getQudsiToday, qudsiShareText, type QudsiDay, type QudsiItem } from './api'
 import { QudsiShareSheet } from './QudsiShare'
 import { QUDSI } from './strings-qudsi'
 import './qudsi.css'
 
-export function QudsiOfDay() {
+/** `n`: the book's hadith n rather than the day's (/today/qudsi/<n>, a «قصة وفائدة» notification's tap, add-on
+ *  0072-add246 §4.3), by the same rule; it is always shown whole there (no «يومك» frame). */
+export function QudsiOfDay({ n }: { n?: number } = {}) {
   const { t, lang, content } = useI18n()
   const s = QUDSI[lang]
   const h = HADITH[lang]
@@ -57,14 +59,14 @@ export function QudsiOfDay() {
   const [copied, setCopied] = useState(false)
   useEffect(() => {
     let alive = true
-    getQudsiToday(content).then(
+    ;(n ? getQudsiNumber(content, n) : getQudsiToday(content)).then(
       (day) => alive && setGot({ content, day }),
       () => undefined,
     )
     return () => {
       alive = false
     }
-  }, [content])
+  }, [content, n])
   const day = got?.content === content ? got.day : null
   const item = day?.item ?? null
   const he = day?.he ?? null

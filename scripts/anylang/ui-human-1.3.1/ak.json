@@ -7,8 +7,8 @@
   "status": "opus-reviewed + Sonnet 5.5 crossCheck (add239 §3, 22 Nov 2026): 22 lines fixed in the pack, 5 non-ruling lines unsure (nail word, sneeze words); not native-checked",
   "glossary": "quranenc asante_harun + HadeethEnc ak",
   "mark": "machine",
-  "lines": 3316,
-  "ofTotal": 3316,
+  "lines": 3353,
+  "ofTotal": 3353,
   "complete": true,
   "uncertain": [
    "web/src/lessons/tr/source.json#493decfa",
@@ -23,7 +23,8 @@
    "sample_lines_read": 297,
    "fixed": 22,
    "unsure": 5
-  }
+  },
+  "add246": "add246 §4-§5: the 17 notification and 20 widget strings (36 languages), Haiku translation (ff: Opus 5.5), Sonnet 5.5 review add237 §3 (relay/w1/0072-review-queue/add246-*-reviewed.json); not native-checked"
  },
  "web/src/i18n#STRINGS": {
   "appName": "Muslim",
@@ -3544,5 +3545,46 @@
   "instantHide": "Yi fi hɔ",
   "instantHideLabel": "Yi fi hɔ: nkyerɛaseɛ ntɛm",
   "instantFailed": "Yɛantumi ankyerɛase seesei; Arabik nkyerɛwee no gyina hɔ sɛnea ɛte"
+ },
+ "web/src/native/story-notif-strings.ts#STORY_TEXT": {
+  "section": "Abakɔsɛm ne mfaso",
+  "hint": "Nkaesoɔ a ɛdwo a wopɛ a wobɛpaw, a nsɛm a efi app no fibea mu ka ho. Ɛbue nsɛm no nyinaa ne ne fibea, na ɛyɛ adwuma a internet nni hɔ mpo.",
+  "time": "Berɛ",
+  "every": "Mpɛn ahe",
+  "daily": "Da biara",
+  "every2": "Da abien biara",
+  "weekly": "Dapɛn biara",
+  "types": "Ahodoɔ",
+  "asbab": "Asɛm a ɛmaa aaya no siane",
+  "qudsi": "Ɛnnɛ Hadisi Qudsi",
+  "name": "Ɛnnɛ Allah din",
+  "salaf": "Salaf nsɛm",
+  "quiet": "Ɛrenba da wɔ mpaebɔ berɛ mu, ɛrenba {from} ne {to} ntam, na ɛrenba mpɛn pii sene deɛ woapaw no.",
+  "timeQuiet": "Paw berɛ a ɛwɔ {to} ne {from} ntam.",
+  "noneType": "Paw ahodoɔ baako anaa nea ɛboro so.",
+  "asbabQ": "Asɛm bɛn na ɛmaa aaya {s}:{a} wɔ Kur'aan mu siane?",
+  "nameQ": "Allah din «{name}» kyerɛ dɛn?"
+ },
+ "web/src/native/widget-strings-131.ts#MORE_STRINGS": {
+  "names.day.name": "Ɛnnɛ",
+  "names.day.desc": "Hijri ne Gregorian da, da titiriw, wim tebea, ne mpaebɔ a ɛdi so.",
+  "names.qudsi.name": "Ɛnnɛ hadisi Qudsi",
+  "names.qudsi.desc": "Da biara hadisi Qudsi biako, ne ne nɔma ne nea ɔkaa no.",
+  "names.wird.name": "Me kyɛfa ɛnnɛ",
+  "names.wird.desc": "Tirimsua ne san hwɛ ɛnnɛ, ne sɛnea wo nhyehyɛeɛ akɔ so.",
+  "names.khatma.name": "Me khatma",
+  "names.khatma.desc": "Wo khatma kenkan kyɛfa ɛnnɛ, ne dodoɔ a awie.",
+  "names.fasting.name": "Akɔmkyene nna",
+  "names.fasting.desc": "Akɔmkyene kalenda mu nna a ɛreba, ne deɛ ɛfa da biara ho.",
+  "names.shareAjr.name": "Kyɛ akatua no",
+  "names.shareAjr.desc": "Kyɛ Muslim app no ne nea ɛwɔ mu no ne wɔn a wodɔ wɔn.",
+  "names.links.name": "Akwantia",
+  "names.links.desc": "Qibla, wudu ne mpaebɔ adesua, Kur'aan ne Bisa, ka baako so.",
+  "lastReading": "Kenkan a etwa to {t}",
+  "fastingNext": "Nna a ɛreba",
+  "fastingNone": "Bosome a ɛreba mu nna biara nnyɛ hɔ a wɔahyɛ ho ntwa",
+  "hifz": "Tirimsua",
+  "noPlan": "Yɛ wo tirimsua nhyehyɛeɛ wɔ app no mu",
+  "noKhatma": "Fi wo khatma ase wɔ app no mu"
  }
 }

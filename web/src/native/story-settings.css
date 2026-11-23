@@ -1,0 +1,15 @@
+/* «قصة وفائدة» (add-on 0072-add246 §4.1, StorySettings.tsx): the time field in the card's own colours, a 44 px target. */
+.story-set .story-time {
+  min-height: 44px;
+  min-width: 7.5rem;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+}
+.story-set .story-time:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}

@@ -39,6 +39,8 @@ enum MuslimKindName {
 struct MuslimWidgetsBundle: WidgetBundle {
     var body: some Widget {
         MuslimHomeWidgets().body
+        // A widget for every card of «يومك», «اليوم» with the weather, and the lock screen (add-on 0072-add246; MoreWidgets.swift).
+        MuslimMoreWidgets().body
         // «جلسة تسبيح بعد الصلاة» (add-on 0072-add19 §3): ActivityKit's content API is iOS 16.2.
         if #available(iOS 16.2, *) {
             TasbihSessionActivity()
@@ -255,7 +257,7 @@ struct NextPrayerWidget: Widget {
 
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: MuslimKind.next, provider: MuslimProvider(schedule: .prayer)) { entry in
-            NextPrayerEntryView(entry: entry)
+            NextPrayerEntryView(entry: entry).muslimLook(entry)
         }
         .configurationDisplayName(Gallery.name("next"))
         .description(Gallery.desc("next"))
@@ -308,7 +310,8 @@ extension View {
 struct TodayTimesWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: MuslimKind.times, provider: MuslimProvider(schedule: .prayer)) { entry in
-            TodayTimesView(data: entry.data, date: entry.date)
+            Looked { TodayTimesView(data: entry.data, date: entry.date) }
+                .muslimLook(entry)
                 .muslimBackground(MW.paperBase)
                 .muslimURL(PrayerState.resolve(entry.data, entry.date).url)
         }
@@ -325,6 +328,7 @@ struct DateWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: MuslimKind.date, provider: MuslimProvider(schedule: .daily)) { entry in
             DateView(data: entry.data, date: entry.date)
+                .muslimLook(entry)
                 .muslimBackground(MW.skyMid)
                 .muslimURL(entry.data?.day(at: entry.date) != nil ? "imuslim://today/calendar" : "imuslim://today")
         }
@@ -340,7 +344,8 @@ struct DateWidget: Widget {
 struct AyahWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: MuslimKind.ayah, provider: MuslimProvider(schedule: .daily)) { entry in
-            AyahEntryView(entry: entry)
+            Looked { AyahEntryView(entry: entry) }
+                .muslimLook(entry)
                 .muslimBackground(MW.paperBase)
                 .muslimURL(entry.data?.day(at: entry.date)?.ayah?.url ?? "imuslim://today")
         }
@@ -370,7 +375,8 @@ struct AyahEntryView: View {
 struct HadithWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: MuslimKind.hadith, provider: MuslimProvider(schedule: .daily)) { entry in
-            HadithEntryView(entry: entry)
+            Looked { HadithEntryView(entry: entry) }
+                .muslimLook(entry)
                 .muslimBackground(MW.paperBase)
                 .muslimURL(entry.data?.day(at: entry.date)?.hadith?.url ?? "imuslim://today")
         }
@@ -407,7 +413,7 @@ struct TasbihWidget: Widget {
 
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: MuslimKind.tasbih, provider: MuslimProvider(schedule: .tasbih)) { entry in
-            TasbihEntryView(entry: entry)
+            TasbihEntryView(entry: entry).muslimLook(entry)
         }
         .configurationDisplayName(Gallery.name("tasbih"))
         .description(Gallery.desc("tasbih"))
@@ -429,7 +435,7 @@ struct AdhkarWidget: Widget {
 
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: MuslimKind.adhkar, provider: MuslimProvider(schedule: .adhkar)) { entry in
-            AdhkarEntryView(entry: entry)
+            AdhkarEntryView(entry: entry).muslimLook(entry)
         }
         .configurationDisplayName(Gallery.name("adhkar"))
         .description(Gallery.desc("adhkar"))
@@ -443,7 +449,8 @@ struct AdhkarWidget: Widget {
 struct MawaqifWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: MuslimKind.mawaqif, provider: MuslimProvider(schedule: .daily)) { entry in
-            MawaqifView(data: entry.data)
+            Looked { MawaqifView(data: entry.data) }
+                .muslimLook(entry)
                 .muslimBackground(MW.paperBase)
                 .muslimURL("imuslim://mawaqif")
         }
@@ -459,14 +466,15 @@ struct MawaqifWidget: Widget {
 struct NameOfDayWidget: Widget {
     static var families: [WidgetFamily] {
         if #available(iOS 16.0, *) {
-            return [.systemSmall, .systemMedium, .systemLarge, .accessoryRectangular, .accessoryInline]
+            // the circle (add-on 0072-add246 §3.1): the name of the day in it
+            return [.systemSmall, .systemMedium, .systemLarge, .accessoryRectangular, .accessoryInline, .accessoryCircular]
         }
         return [.systemSmall, .systemMedium, .systemLarge]
     }
 
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: MuslimKind.name, provider: MuslimProvider(schedule: .name)) { entry in
-            NameOfDayEntryView(entry: entry)
+            NameOfDayEntryView(entry: entry).muslimLook(entry)
         }
         .configurationDisplayName(Gallery.name(MuslimKindName.name))
         .description(Gallery.desc(MuslimKindName.name))
@@ -498,18 +506,21 @@ struct NameOfDayEntryView: View {
         } else if #available(iOS 16.0, *), family == .accessoryInline {
             NameInlineView(data: entry.data, date: entry.date)
                 .muslimBackground(.clear)
+        } else if #available(iOS 16.0, *), family == .accessoryCircular {
+            NameCircularView(data: entry.data, date: entry.date)
+                .lockCircleBackground()
         } else if family == .systemSmall {
             ModeReader { NameSmallView(data: entry.data, date: entry.date) }
                 .nameSmallBackground(entry)
         } else if family == .systemMedium {
-            ModeReader {
+            Looked {
                 NameMediumView(data: entry.data, date: entry.date, interactive: interactive, page: page("medium")) { label in
                     pageButton(label, family: "medium", pages: day.map { NameNow.mediumPages($0).count } ?? 0)
                 }
             }
             .muslimBackground(MW.paperBase)
         } else {
-            ModeReader {
+            Looked {
                 NameLargeView(data: entry.data, date: entry.date, interactive: interactive, page: page("large")) { label in
                     pageButton(label, family: "large", pages: day?.pages.count ?? 0)
                 }
@@ -585,7 +596,7 @@ extension View {
 struct SalafWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: MuslimKind.salaf, provider: MuslimProvider(schedule: .salaf)) { entry in
-            SalafEntryView(entry: entry)
+            SalafEntryView(entry: entry).muslimLook(entry)
         }
         .configurationDisplayName(Gallery.name(MuslimKindName.salaf))
         .description(Gallery.desc(MuslimKindName.salaf))
@@ -599,7 +610,7 @@ struct SalafEntryView: View {
     @Environment(\.widgetFamily) private var family
 
     var body: some View {
-        ModeReader { SalafView(data: entry.data, date: entry.date, family: family == .systemLarge ? .large : .medium) }
+        Looked { SalafView(data: entry.data, date: entry.date, family: family == .systemLarge ? .large : .medium) }
             .muslimBackground(MW.paperBase)
             .muslimURL(NameNow.salaf(entry.data, entry.date)?.appUrl ?? "imuslim://today")
     }
