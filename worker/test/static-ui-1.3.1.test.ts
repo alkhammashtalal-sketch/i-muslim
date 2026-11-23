@@ -33,9 +33,7 @@ describe('static UI packs (1.3.1)', () => {
           expect(e, `${code} ${t}#${k} known`).toBeDefined()
           expect(v.trim(), `${code} ${k} empty`).not.toBe('')
           expect(slots(v), `${code} ${k} slots`).toBe(slots(e!))
-          // Fulfulde keeps English for the add241/add242 strings by Talal's ruling (no native reader has reviewed it)
-          const ffPending = code === 'ff' && t === 'web/src/v2/pending/strings.ts#PENDING_TR'
-          if (!sameOk(k, e) && !ffPending) expect(v, `${code} ${k} same as English`).not.toBe(e)
+          if (!sameOk(k, e)) expect(v, `${code} ${k} same as English`).not.toBe(e)
         }
       }
     })

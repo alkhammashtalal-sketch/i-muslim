@@ -276,9 +276,9 @@ const PENDING_TR_BASE: Record<BaseLang, PendingStrings> = {
 export const PENDING_TR_TABLE_ID = 'web/src/v2/pending/strings.ts#PENDING_TR'
 export const PENDING_TR: Record<Lang, PendingStrings> = withPacks<PendingStrings>(PENDING_TR_TABLE_ID, PENDING_TR_BASE)
 
-/** The interface languages that still read English's text for these strings: Fulfulde (ff) only, by Talal's ruling (no
- *  native reader has seen a Fulfulde version; English until one does). Every other served language has its own: the eight
- *  of this file, the 22 packs, ko and the world languages with their own interface (om lg ln rn ak). Not listed, by design:
+/** The interface languages that still read English's text for these strings: none. Every served language has its own:
+ *  the eight of this file, the 22 packs, ko and the world languages with their own interface (om lg ln rn ak ff; ff by
+ *  add-on 0072-add245 §1.2, Opus translation, relay/w1/0072-review-queue/add245-ff-strings.json). Not listed, by design:
  *  Arabic and English (written here) and the nine world languages whose whole interface is still English (aa dag kbd nqo
  *  yao mos luy ilp mdh). */
-export const ADD241_PENDING: readonly string[] = ['ff']
+export const ADD241_PENDING: readonly string[] = []

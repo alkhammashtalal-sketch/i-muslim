@@ -231,10 +231,10 @@ describe('the strings in each served interface language', () => {
     if (m.length) console.info(`add241: the button still in English in ${m.length} interface languages: ${m.join(' ')}`)
     expect(m).toEqual([...ADD241_PENDING].sort())
   })
-  // Strict: every served language has its own button text, except Fulfulde (ff), which keeps English by Talal's ruling
-  // (no native reader has reviewed it) and the nine English-interface languages (not served with their own interface).
-  it.runIf(process.env.ADD241_STRICT === '1')('strict (ADD241_STRICT=1): every served language has its own button text, except ff by design', () => {
-    expect(missing(), `still pending; their files: relay/w1/0072-review-queue/add241-strings.json`).toEqual(['ff'])
+  // Strict: every served language has its own button text (ff too, by add-on 0072-add245 §1.2); the nine English-interface
+  // languages are not served with their own interface, so they are not in the list.
+  it.runIf(process.env.ADD241_STRICT === '1')('strict (ADD241_STRICT=1): every served language has its own button text', () => {
+    expect(missing(), `still pending; their files: relay/w1/0072-review-queue/add241-strings.json`).toEqual([])
   })
   it('a language whose button is translated has every key translated (and the same placeholders: {ref} in the drafts only)', () => {
     for (const [l, s] of strings) {

@@ -17,7 +17,8 @@
    "sample_lines_read": 297,
    "fixed": 0,
    "unsure": 0
-  }
+  },
+  "pendingTr": "add245 §1.2: the 18 add241/add242 strings translated by Claude Opus 5.5 (23 Nov 2026) from this pack's glossary and QuranEnc fulani_rwwad; relay/w1/0072-review-queue/add245-ff-strings.json; Sonnet review pending; not native-checked"
  },
  "web/src/i18n#STRINGS": {
   "appName": "Muslim",
@@ -3520,23 +3521,23 @@
   "2c924e30": "Tinndinol"
  },
  "web/src/v2/pending/strings.ts#PENDING_TR": {
-  "note": "The translation of this text into your language is in progress",
-  "unclear": "Not clear?",
-  "unclearLabel": "Not clear? Ask about the meaning of this text",
-  "mail": "Write to us",
-  "mailLabel": "Write to us, opens your mail app",
-  "mailBody": "Please write your question about the meaning of this text here.",
-  "copied": "Email address copied",
-  "draftTafsir": "What does the tafsir of ayah {ref} mean?",
-  "draftHadithSharh": "What does the explanation of hadith number {ref} mean?",
-  "draftHadithBenefits": "What are the benefits of hadith number {ref}?",
-  "draftNamesSharh": "What does the name of Allah {ref} mean?",
-  "instant": "Instant translation",
-  "instantLabel": "Instant translation, your device translates this text",
-  "instantBusy": "Translating…",
-  "instantNote": "Instant machine translation, not reviewed",
-  "instantHide": "Hide",
-  "instantHideLabel": "Hide the instant translation",
-  "instantFailed": "The translation could not be made now; the Arabic text stays as it is"
+  "note": "Firo ngol binndol e ɗemngal maa ina moƴƴinee",
+  "unclear": "A faamaani?",
+  "unclearLabel": "A faamaani? Lanndo fii maana ngol binndol",
+  "mail": "Jokkondir e men",
+  "mailLabel": "Jokkondir e men, ina uddita jaaɓngal iimeel maa",
+  "mailBody": "Tiiɗno winndu ɗoo lanndal maa fii maana ngol binndol.",
+  "copied": "Ñiiɓirde iimeel nattaama",
+  "draftTafsir": "Ko honɗum woni maana tafsiir aaya {ref}?",
+  "draftHadithSharh": "Ko honɗum woni maana firo hadiis tonngoode {ref}?",
+  "draftHadithBenefits": "Ko honɗum woni nafooje hadiis tonngoode {ref}?",
+  "draftNamesSharh": "Ko honɗum woni maana innde Alla {ref}?",
+  "instant": "Firo jooni",
+  "instantLabel": "Firo jooni, kaɓirgol maa ina firta ngol binndol",
+  "instantBusy": "Ina firta…",
+  "instantNote": "Firo masiŋ jooni, ƴeewtaaka",
+  "instantHide": "Suuɗ",
+  "instantHideLabel": "Suuɗ firo jooni ngo",
+  "instantFailed": "Firo ngo waawaa waɗeede jooni; binndol Aarabeere ngol ina heddoo no woniri"
  }
 }
