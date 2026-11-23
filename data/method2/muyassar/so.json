@@ -16328,6 +16328,125 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:5:25",
+   "ar": "توجَّه موسى إلى ربه داعيًا: إني لا أقدر إلا على نفسي وأخي، فاحكم بيننا وبين القوم الفاسقين.",
+   "sentences": [
+    "Muuse wuxuu u jeestay xagga Rabbigiis isagoo baryaya: Anigu ma awoodo wax aan ahayn nafteyda iyo walaalkay, ee na kala xukun “innaga iyo qolodaa caasiyiinta ah” [Al-Maa'ida 5:25, tarjumaadda macnaha ee Yacob]."
+   ],
+   "text": "Muuse wuxuu u jeestay xagga Rabbigiis isagoo baryaya: Anigu ma awoodo wax aan ahayn nafteyda iyo walaalkay, ee na kala xukun “innaga iyo qolodaa caasiyiinta ah” [Al-Maa'ida 5:25, tarjumaadda macnaha ee Yacob].",
+   "backSentences": [
+    "Moses turned to his Lord, supplicating: I have power over nothing but myself and my brother, so judge between \"us and this rebellious people\" [5:25, translation of the meanings by Yacob]."
+   ],
+   "backTranslation": "Moses turned to his Lord, supplicating: I have power over nothing but myself and my brother, so judge between \"us and this rebellious people\" [5:25, translation of the meanings by Yacob].",
+   "glossaryTerms": [
+    "m.musa",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:25",
+     "sura": 5,
+     "aya": 25,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "innaga iyo qolodaa caasiyiinta ah",
+     "ar": "بَيْنَنَا وَبَيْنَ الْقَوْمِ الْفَاسِقِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:26",
+   "ar": "قال الله لنبيه موسى عليه السلام: إن الأرض المقدَّسة محرَّم على هؤلاء اليهود دخولها أربعين سنة، يتيهون في الأرض حائرين، فلا تأسف -يا موسى- على القوم الخارجين عن طاعتي.",
+   "sentences": [
+    "Alle wuxuu Nabigiisa Muuse – calayhi salaam – ku yidhi: Dhulka daahirka ah waxaa Yuhuuddan ka xaaraan ah inay galaan “afartan sannadood, ay ku jaha wareeri dhulka” [Al-Maa'ida 5:26, tarjumaadda macnaha ee Yacob] iyagoo yaaban; ee ha u murugoon – Muusow – qolada ka baxday adeecidayda."
+   ],
+   "text": "Alle wuxuu Nabigiisa Muuse – calayhi salaam – ku yidhi: Dhulka daahirka ah waxaa Yuhuuddan ka xaaraan ah inay galaan “afartan sannadood, ay ku jaha wareeri dhulka” [Al-Maa'ida 5:26, tarjumaadda macnaha ee Yacob] iyagoo yaaban; ee ha u murugoon – Muusow – qolada ka baxday adeecidayda.",
+   "backSentences": [
+    "Allah said to His Prophet Moses – peace be upon him –: The holy land is forbidden to these Jews to enter \"for forty years, they will wander bewildered in the land\" [5:26, translation of the meanings by Yacob], perplexed; so do not grieve – O Moses – over the people who have gone out of obedience to Me."
+   ],
+   "backTranslation": "Allah said to His Prophet Moses – peace be upon him –: The holy land is forbidden to these Jews to enter \"for forty years, they will wander bewildered in the land\" [5:26, translation of the meanings by Yacob], perplexed; so do not grieve – O Moses – over the people who have gone out of obedience to Me.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.musa",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:26",
+     "sura": 5,
+     "aya": 26,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "afartan sannadood, ay ku jaha wareeri dhulka",
+     "ar": "أَرْبَعِينَ سَنَةً ۛ يَتِيهُونَ فِي الْأَرْضِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:28",
+   "ar": "وقال هابيلُ واعظًا أخاه: لَئنْ مَدَدْتَ إليَّ يدكَ لتقتُلني لا تَجِدُ مني مثل فعْلك، وإني أخشى الله ربَّ الخلائق أجمعين.",
+   "sentences": [
+    "Haabiil wuxuu ku yidhi walaalkii isagoo waaninaya: “Haddaad iigu soo fidiso gacantaada xaggeyga inaad I disho” [Al-Maa'ida 5:28, tarjumaadda macnaha ee Yacob], iga heli maysid fal la mid ah falkaaga; anigu waxaan ka cabsanayaa Alle, Rabbiga makhluuqaadka oo dhan."
+   ],
+   "text": "Haabiil wuxuu ku yidhi walaalkii isagoo waaninaya: “Haddaad iigu soo fidiso gacantaada xaggeyga inaad I disho” [Al-Maa'ida 5:28, tarjumaadda macnaha ee Yacob], iga heli maysid fal la mid ah falkaaga; anigu waxaan ka cabsanayaa Alle, Rabbiga makhluuqaadka oo dhan.",
+   "backSentences": [
+    "Abel said to his brother, admonishing him: \"If you stretch out your hand toward me to kill me\" [5:28, translation of the meanings by Yacob], you will not find from me a deed like your deed; I fear Allah, the Lord of all the creatures."
+   ],
+   "backTranslation": "Abel said to his brother, admonishing him: \"If you stretch out your hand toward me to kill me\" [5:28, translation of the meanings by Yacob], you will not find from me a deed like your deed; I fear Allah, the Lord of all the creatures.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:28",
+     "sura": 5,
+     "aya": 28,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Haddaad iigu soo fidiso gacantaada xaggeyga inaad I disho",
+     "ar": "لَئِن بَسَطتَ إِلَيَّ يَدَكَ لِتَقْتُلَنِي",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:29",
+   "ar": "إني أريد أن ترجع حاملا إثم قَتْلي، وإثمك الذي عليك قبل ذلك، فتكون من أهل النار وملازميها، وذلك جزاء المعتدين.",
+   "sentences": [
+    "Waxaan doonayaa inaad ku noqoto adigoo sida denbiga dilkayga, iyo denbigaagii kugu sugnaa intaas ka hor, markaas aad ka mid noqoto ehlu Naarka iyo kuwa ku dhegan, taasina waa abaalka xadgudbayaasha."
+   ],
+   "text": "Waxaan doonayaa inaad ku noqoto adigoo sida denbiga dilkayga, iyo denbigaagii kugu sugnaa intaas ka hor, markaas aad ka mid noqoto ehlu Naarka iyo kuwa ku dhegan, taasina waa abaalka xadgudbayaasha.",
+   "backSentences": [
+    "I want you to go back carrying the sin of killing me, and your sin that was on you before that, and so become one of the people of the Fire and those who cling to it; and that is the recompense of the transgressors."
+   ],
+   "backTranslation": "I want you to go back carrying the sin of killing me, and your sin that was on you before that, and so become one of the people of the Fire and those who cling to it; and that is the recompense of the transgressors.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
