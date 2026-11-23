@@ -2164,6 +2164,121 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:95",
+   "ar": "ثم بدَّلنا الحالة الطيبة الأولى مكان الحالة السيئة، فأصبحوا في عافية في أبدانهم، وسَعَة ورخاء في أموالهم؛ إمهالا لهم، ولعلهم يشكرون، فلم يُفِد معهم كل ذلك، ولم يعتبروا ولم ينتهوا عمَّا هم فيه، وقالوا: هذه عادة الدهر في أهله، يوم خير ويوم شر، وهو ما جرى لآبائنا من قبل، فأخذناهم بالعذاب فجأة وهم آمنون، لا يخطر لهم الهلاك على بال.",
+   "sentences": [
+    "Sa'an nan kuma Muka sanya hãli mai kyau na farko a madadin mummũnan hãli, sai suka wãyi gari cikin lãfiya a jikunansu, da yalwa da wadãta a dũkiyõyinsu;",
+    "dõmin jinkirta musu, kuma tsammãninsu sunã gõdẽwa, sai duk wannan bai amfãnar da su ba, kuma ba su lũra ba, kuma ba su hanu daga abin da suke a ciki ba, kuma suka ce: Wannan ita ce al'adar zãmani ga mutãnensa, yini na alhẽri da yini na sharri, kuma shi ne abin da ya auku ga ubanninmu a dã; sai Muka kãmã su da azãba kwatsam alhãli sunã cikin aminci, halaka ba ta zuwa a zukãtansu."
+   ],
+   "text": "Sa'an nan kuma Muka sanya hãli mai kyau na farko a madadin mummũnan hãli, sai suka wãyi gari cikin lãfiya a jikunansu, da yalwa da wadãta a dũkiyõyinsu; dõmin jinkirta musu, kuma tsammãninsu sunã gõdẽwa, sai duk wannan bai amfãnar da su ba, kuma ba su lũra ba, kuma ba su hanu daga abin da suke a ciki ba, kuma suka ce: Wannan ita ce al'adar zãmani ga mutãnensa, yini na alhẽri da yini na sharri, kuma shi ne abin da ya auku ga ubanninmu a dã; sai Muka kãmã su da azãba kwatsam alhãli sunã cikin aminci, halaka ba ta zuwa a zukãtansu.",
+   "backSentences": [
+    "Then We set the first good state in place of the bad state, and they came to be in good health in their bodies, and in ease and plenty in their wealth;",
+    "as a respite for them, and that they might give thanks, but all that did not benefit them, and they did not take heed, and they did not refrain from what they were in, and they said: This is the custom of time with its people, a day of good and a day of evil, and it is what happened to our fathers before; so We seized them with punishment suddenly while they were in safety, destruction not coming to their minds."
+   ],
+   "backTranslation": "Then We set the first good state in place of the bad state, and they came to be in good health in their bodies, and in ease and plenty in their wealth; as a respite for them, and that they might give thanks, but all that did not benefit them, and they did not take heed, and they did not refrain from what they were in, and they said: This is the custom of time with its people, a day of good and a day of evil, and it is what happened to our fathers before; so We seized them with punishment suddenly while they were in safety, destruction not coming to their minds.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:96",
+   "ar": "ولو أنَّ أهل القرى صدَّقوا رسلهم واتبعوهم واجتنبوا ما نهاهم الله عنه، لفتح الله لهم أبواب الخير من كلِّ وجه، ولكنهم كذَّبوا، فعاقبهم الله بالعذاب المهلك بسبب كفرهم ومعاصيهم.",
+   "sentences": [
+    "“Kuma dã lalle mutãnen alƙaryu” [Sũrar Al-A'raf 7:96, ma'anar Alƙur'ãni ta Gummi] sun gaskata manzanninsu, kuma suka bĩ su, kuma suka nĩsanci abin da Allah Ya hana su, dã Allah Ya bũɗe musu ƙõfõfin alhẽri daga kõwace fuska, amma sun ƙaryata, sai Allah Ya azabtar da su da azãba mai halakarwa sabõda kãfircinsu da sãɓonsu."
+   ],
+   "text": "“Kuma dã lalle mutãnen alƙaryu” [Sũrar Al-A'raf 7:96, ma'anar Alƙur'ãni ta Gummi] sun gaskata manzanninsu, kuma suka bĩ su, kuma suka nĩsanci abin da Allah Ya hana su, dã Allah Ya bũɗe musu ƙõfõfin alhẽri daga kõwace fuska, amma sun ƙaryata, sai Allah Ya azabtar da su da azãba mai halakarwa sabõda kãfircinsu da sãɓonsu.",
+   "backSentences": [
+    "\"And had the people of the towns indeed\" [7:96, translation of the meanings by Gummi] believed their messengers, and followed them, and kept away from what Allah forbade them, Allah would have opened for them the doors of good from every side; but they denied, so Allah punished them with a destroying punishment because of their disbelief and their disobedience."
+   ],
+   "backTranslation": "\"And had the people of the towns indeed\" [7:96, translation of the meanings by Gummi] believed their messengers, and followed them, and kept away from what Allah forbade them, Allah would have opened for them the doors of good from every side; but they denied, so Allah punished them with a destroying punishment because of their disbelief and their disobedience.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:96",
+     "sura": 7,
+     "aya": 96,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma dã lalle mutãnen alƙaryu",
+     "ar": "وَلَوْ أَنَّ أَهْلَ الْقُرَىٰ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:97",
+   "ar": "أيظن أهل القرى أنهم في منجاة ومأمن من عذاب الله، أن يأتيهم ليلا وهم نائمون؟",
+   "sentences": [
+    "Shin, mutãnen alƙaryu sunã zaton cẽwa sunã cikin tsira da aminci daga azãbar Allah, ta jẽ musu da dare alhãli kuwa sunã barci?"
+   ],
+   "text": "Shin, mutãnen alƙaryu sunã zaton cẽwa sunã cikin tsira da aminci daga azãbar Allah, ta jẽ musu da dare alhãli kuwa sunã barci?",
+   "backSentences": [
+    "Do the people of the towns think that they are in safety and security from the punishment of Allah, that it may come to them by night while they are sleeping?"
+   ],
+   "backTranslation": "Do the people of the towns think that they are in safety and security from the punishment of Allah, that it may come to them by night while they are sleeping?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:98",
+   "ar": "أوَأمن أهل القرى أن يأتيهم عذاب الله وقت الضحى، وهم غافلون متشاغلون بأمور دنياهم؟ وخصَّ الله هذين الوقتين بالذكر، لأن الإنسان يكون أغْفَل ما يكون فيهما، فمجيء العذاب فيهما أفظع وأشد.",
+   "sentences": [
+    "“Kõ kuwa mutãnen alƙaryu sun amince wa” [Sũrar Al-A'raf 7:98, ma'anar Alƙur'ãni ta Gummi] azãbar Allah “ta jẽ musu” [Sũrar Al-A'raf 7:98, ma'anar Alƙur'ãni ta Gummi] a lõkacin hantsi, alhãli sunã gafala, sunã shagaltuwa da al'amuran dũniyarsu?",
+    "Kuma Allah Ya ambaci waɗannan lõkuta biyu musamman, dõmin mutum yanã kasancewa mafi gafala a cikinsu, sabõda haka zuwan azãba a cikinsu ya fi mũni kuma ya fi tsanani."
+   ],
+   "text": "“Kõ kuwa mutãnen alƙaryu sun amince wa” [Sũrar Al-A'raf 7:98, ma'anar Alƙur'ãni ta Gummi] azãbar Allah “ta jẽ musu” [Sũrar Al-A'raf 7:98, ma'anar Alƙur'ãni ta Gummi] a lõkacin hantsi, alhãli sunã gafala, sunã shagaltuwa da al'amuran dũniyarsu? Kuma Allah Ya ambaci waɗannan lõkuta biyu musamman, dõmin mutum yanã kasancewa mafi gafala a cikinsu, sabõda haka zuwan azãba a cikinsu ya fi mũni kuma ya fi tsanani.",
+   "backSentences": [
+    "\"Or have the people of the towns felt safe from\" [7:98, translation of the meanings by Gummi] the punishment of Allah \"coming to them\" [7:98, translation of the meanings by Gummi] at the time of forenoon, while they are heedless, busied with the affairs of their world?",
+    "And Allah mentioned these two times in particular, because man is at his most heedless in them, so the coming of punishment in them is more terrible and more severe."
+   ],
+   "backTranslation": "\"Or have the people of the towns felt safe from\" [7:98, translation of the meanings by Gummi] the punishment of Allah \"coming to them\" [7:98, translation of the meanings by Gummi] at the time of forenoon, while they are heedless, busied with the affairs of their world? And Allah mentioned these two times in particular, because man is at his most heedless in them, so the coming of punishment in them is more terrible and more severe.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:98",
+     "sura": 7,
+     "aya": 98,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kõ kuwa mutãnen alƙaryu sun amince wa",
+     "ar": "أَوَأَمِنَ أَهْلُ الْقُرَىٰ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "7:98",
+     "sura": 7,
+     "aya": 98,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ta jẽ musu",
+     "ar": "أَن يَأْتِيَهُم",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:8:2",
    "ar": "إنما المؤمنون بالله حقًا هم الذين إذا ذُكِر الله فزعت قلوبهم، وإذا تليت عليهم آيات القرآن زادتهم إيمانًا مع إيمانهم، لتدبرهم لمعانيه وعلى الله تعالى يتوكلون، فلا يرجون غيره، ولا يرهبون سواه.",
    "sentences": [
