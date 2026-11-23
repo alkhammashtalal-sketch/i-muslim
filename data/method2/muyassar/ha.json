@@ -2412,6 +2412,140 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:104",
+   "ar": "وقال موسى لفرعون محاورًا مبلِّغًا: إني رسولٌ من الله خالق الخلق أجمعين، ومدبِّر أحوالهم ومآلهم.",
+   "sentences": [
+    "Kuma Mũsã ya ce wa Fir'auna, yanã muhãwara da shi, yanã iyar da manzanci: Ni manzo ne wanda aka aiko daga wurin Allah, Mahaliccin halittu gabã ɗaya, Mai shirya al'amuransu da makõmarsu."
+   ],
+   "text": "Kuma Mũsã ya ce wa Fir'auna, yanã muhãwara da shi, yanã iyar da manzanci: Ni manzo ne wanda aka aiko daga wurin Allah, Mahaliccin halittu gabã ɗaya, Mai shirya al'amuransu da makõmarsu.",
+   "backSentences": [
+    "And Moses said to Pharaoh, arguing with him and conveying the message: I am a messenger who was sent from Allah, the Creator of all the creatures, the One who arranges their affairs and their final return."
+   ],
+   "backTranslation": "And Moses said to Pharaoh, arguing with him and conveying the message: I am a messenger who was sent from Allah, the Creator of all the creatures, the One who arranges their affairs and their final return.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:105",
+   "ar": "جدير بأن لا أقول على الله إلا الحق، وحريٌّ بي أن ألتزمه، قد جئتكم ببرهان وحجة باهرة من ربكم على صِدْق ما أذكره لكم، فأطلق -يا فرعون- معي بني إسرائيل مِن أَسْرك وقَهْرك، وخلِّ سبيلهم لعبادة الله.",
+   "sentences": [
+    "Ya cancanta gare ni “kada in faɗi kõme ga Allah fãce gaskiya” [Sũrar Al-A'raf 7:105, ma'anar Alƙur'ãni ta Gummi], kuma ya wajaba a kaina in lazimce ta; lalle ne nã zo muku da dalĩli da hujja mai haske daga Ubangijinku a kan gaskiyar abin da nake ambata muku, sai ka saki – ya Fir'auna – Banĩ Isrã'ila tãre da ni daga kãmunka da rinjayarka, kuma ka bar musu hanyarsu dõmin bauta wa Allah."
+   ],
+   "text": "Ya cancanta gare ni “kada in faɗi kõme ga Allah fãce gaskiya” [Sũrar Al-A'raf 7:105, ma'anar Alƙur'ãni ta Gummi], kuma ya wajaba a kaina in lazimce ta; lalle ne nã zo muku da dalĩli da hujja mai haske daga Ubangijinku a kan gaskiyar abin da nake ambata muku, sai ka saki – ya Fir'auna – Banĩ Isrã'ila tãre da ni daga kãmunka da rinjayarka, kuma ka bar musu hanyarsu dõmin bauta wa Allah.",
+   "backSentences": [
+    "It is fitting for me \"lest I say anything regarding Allah but truth\" [7:105, translation of the meanings by Gummi], and it is binding on me to hold to it; truly I have come to you with a proof and a shining argument from your Lord for the truth of what I mention to you, so release – O Pharaoh – the Children of Israel along with me from your captivity and your domination, and leave them their way to worship Allah."
+   ],
+   "backTranslation": "It is fitting for me \"lest I say anything regarding Allah but truth\" [7:105, translation of the meanings by Gummi], and it is binding on me to hold to it; truly I have come to you with a proof and a shining argument from your Lord for the truth of what I mention to you, so release – O Pharaoh – the Children of Israel along with me from your captivity and your domination, and leave them their way to worship Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:105",
+     "sura": 7,
+     "aya": 105,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kada in faɗi kõme ga Allah fãce gaskiya",
+     "ar": "لَّا أَقُولَ عَلَى اللَّهِ إِلَّا الْحَقَّ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:106",
+   "ar": "قال فرعرن لموسى: إن كنتَ جئتَ بآية حسب زعمك فأتني بها، وأحضرها عندي؛ لتصحَّ دعواك ويثبت صدقك، إن كنت صادقًا فيما ادَّعيت أنك رسول رب العالمين.",
+   "sentences": [
+    "Fir'auna ya ce wa Mũsã: Idan kã zo da wata ãyã, kamar yadda kake riya, to, ka kãwo mini ita, kuma ka halartar da ita a gabãna;",
+    "dõmin da'awarka ta inganta, gaskiyarka kuma ta tabbata, idan kã kasance mai gaskiya a cikin abin da ka yi da'awa, cẽwa kai manzon Ubangijin halittu ne."
+   ],
+   "text": "Fir'auna ya ce wa Mũsã: Idan kã zo da wata ãyã, kamar yadda kake riya, to, ka kãwo mini ita, kuma ka halartar da ita a gabãna; dõmin da'awarka ta inganta, gaskiyarka kuma ta tabbata, idan kã kasance mai gaskiya a cikin abin da ka yi da'awa, cẽwa kai manzon Ubangijin halittu ne.",
+   "backSentences": [
+    "Pharaoh said to Moses: If you have come with a sign, as you claim, then bring it to me, and make it present before me;",
+    "so that your claim be sound and your truthfulness be established, if you are truthful in what you claimed, that you are the messenger of the Lord of the creatures."
+   ],
+   "backTranslation": "Pharaoh said to Moses: If you have come with a sign, as you claim, then bring it to me, and make it present before me; so that your claim be sound and your truthfulness be established, if you are truthful in what you claimed, that you are the messenger of the Lord of the creatures.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:107",
+   "ar": "فألقى موسى عصاه، فتحولت حيَّة عظيمة ظاهرة للعيان.",
+   "sentences": [
+    "Sai Mũsã ya jẽfa sandarsa, sai ta jũya ta zama babbar macĩjiya, bayyananniya ga idanu."
+   ],
+   "text": "Sai Mũsã ya jẽfa sandarsa, sai ta jũya ta zama babbar macĩjiya, bayyananniya ga idanu.",
+   "backSentences": [
+    "So Moses threw his staff, and it turned and became a huge snake, plain to the eyes."
+   ],
+   "backTranslation": "So Moses threw his staff, and it turned and became a huge snake, plain to the eyes.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:108",
+   "ar": "وجذب يده من جيبه أو من جناحه فإذا هي بيضاء كاللبن من غير برص آية لفرعون، فإذا ردَّها عادت إلى لونها الأول، كسائر بدنه.",
+   "sentences": [
+    "Kuma ya fizge hannunsa daga wuyan rĩgarsa, kõ daga damtsensa, sai gã shi fari kamar madara bãbu sõfane, a matsayin ãyã ga Fir'auna; idan kuma ya mayar da shi, sai ya kõma ga launinsa na farko, kamar sauran jikinsa."
+   ],
+   "text": "Kuma ya fizge hannunsa daga wuyan rĩgarsa, kõ daga damtsensa, sai gã shi fari kamar madara bãbu sõfane, a matsayin ãyã ga Fir'auna; idan kuma ya mayar da shi, sai ya kõma ga launinsa na farko, kamar sauran jikinsa.",
+   "backSentences": [
+    "And he drew out his hand from the neck opening of his garment, or from under his upper arm, and behold it was white like milk without leprosy, as a sign for Pharaoh; and when he put it back, it returned to its first colour, like the rest of his body."
+   ],
+   "backTranslation": "And he drew out his hand from the neck opening of his garment, or from under his upper arm, and behold it was white like milk without leprosy, as a sign for Pharaoh; and when he put it back, it returned to its first colour, like the rest of his body.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:109",
+   "ar": "قال الأشراف من قوم فرعون: إن موسى لساحر يأخذ بأعين الناس بخداعه إياهم، حتى يخيل إليهم أن العصا حية، والشيء بخلاف ما هو عليه، وهو واسع العلم بالسحر ماهر به.",
+   "sentences": [
+    "Manyan mutãnen Fir'auna suka ce: Lalle ne Mũsã matsafi ne wanda yake kãma idanun mutãne da yaudararsa gare su, har anã sũranta musu cẽwa sanda macĩjiya ce, alhãli kuwa abin ya sãɓã wa yadda yake, kuma shĩ mai yalwar ilmi ne game da sihiri, masani a cikinsa."
+   ],
+   "text": "Manyan mutãnen Fir'auna suka ce: Lalle ne Mũsã matsafi ne wanda yake kãma idanun mutãne da yaudararsa gare su, har anã sũranta musu cẽwa sanda macĩjiya ce, alhãli kuwa abin ya sãɓã wa yadda yake, kuma shĩ mai yalwar ilmi ne game da sihiri, masani a cikinsa.",
+   "backSentences": [
+    "The chiefs of the people of Pharaoh said: Truly Moses is a sorcerer who seizes the eyes of people with his deceiving them, until it is made to look to them that the staff is a snake, while the thing is other than what it is; and he is wide in knowledge of sorcery, expert in it."
+   ],
+   "backTranslation": "The chiefs of the people of Pharaoh said: Truly Moses is a sorcerer who seizes the eyes of people with his deceiving them, until it is made to look to them that the staff is a snake, while the thing is other than what it is; and he is wide in knowledge of sorcery, expert in it.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:8:2",
    "ar": "إنما المؤمنون بالله حقًا هم الذين إذا ذُكِر الله فزعت قلوبهم، وإذا تليت عليهم آيات القرآن زادتهم إيمانًا مع إيمانهم، لتدبرهم لمعانيه وعلى الله تعالى يتوكلون، فلا يرجون غيره، ولا يرهبون سواه.",
    "sentences": [
