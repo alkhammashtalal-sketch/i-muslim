@@ -11000,6 +11000,168 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "5208:sharh",
+   "hadith": "5208",
+   "field": "sharh",
+   "ar": "ذكرت عائشة رضي الله عنها : أنهم حجوا مع النبي صلى الله عليه وسلم في حجة الوداع.\nفلما قضوا مناسكهم أفاضوا وطافوا بالبيت العتيق، ومعهم زوجه صَفيَّة رضي الله عنها .\nفلما كان ليلة النَّفَر، حاضت \"صَفيَّة\" فجاء النبي صلى الله عليه وسلم يريد منها ما يريد الرجل من أهله، فأخبرته عائشة أنها حاضت، فظن صلى الله عليه وسلم أنه أدركها الحيض من قبل فلم تطف طواف الإفاضة؛\nلأن هذا الطواف ركن لا يتم الحج بدونه، فستمنعهم من الخروج من مكة حتى تطهر وتطوف، فقال تلك الكلمة المشهورة التي تقال على الألسن بدون إرادة معناها الأصلي: عَقْرَى حَلْقَى، قال صلى الله عليه وسلم : أحابستنا هي هنا حتى تنتهي حيضتها وتطوف لحجها؟ فأخبروه أنها قد طافت طواف الإفاضة قبل حيضها، فقال: فلتنفِر، إذ لم يبق عليها إلا طواف الوداع، وهي معذورة في تركه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5208",
+   "sentences": [
+    "Aisha, Allah ya yarda da ita, ta ambaci cewa sun yi aikin Hajji tare da Annabi tsira da amincin Allah su tabbata agare shi a Hajjin Ban-kwana.",
+    "Lokacin da suka gama ayyukan Hajjinsu, sai suka yi ifada suka yi ɗawafi a Tsohon Ɗaki (Ka'aba), kuma matarsa Safiyya, Allah ya yarda da ita, tana tare da su.",
+    "Lokacin da daren tashi (nafar) ya zo, sai «صَفيَّة» ta yi haila, sai Annabi tsira da amincin Allah su tabbata agare shi ya zo yana «يريد منها ما يريد الرجل من أهله», sai Aisha ta ba shi labarin cewa ta yi haila, sai ya zaci, tsira da amincin Allah su tabbata agare shi, cewa hailar ta same ta tun kafin nan, don haka ba ta yi ɗawafin ifada ba;",
+    "domin wannan ɗawafin rukuni ne wanda Hajji ba ya cika sai da shi, don haka za ta hana su fita daga Makka har sai ta yi tsarki ta yi ɗawafi; sai ya faɗi waccan kalma sananniya wadda ake faɗa a harsuna ba tare da nufin ma'anarta ta asali ba: «عَقْرَى حَلْقَى», sai ya ce, tsira da amincin Allah su tabbata agare shi: «أحابستنا هي» a nan har hailarta ta ƙare ta yi ɗawafin Hajjinta?",
+    "Sai suka ba shi labarin cewa ta riga ta yi ɗawafin ifada kafin hailarta, sai ya ce: to ta tashi, domin babu abin da ya rage mata sai ɗawafin ban-kwana, kuma tana da uzuri wajen barinsa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "Aisha, Allah ya yarda da ita, ta ambaci cewa sun yi aikin Hajji tare da Annabi tsira da amincin Allah su tabbata agare shi a Hajjin Ban-kwana.\n\nLokacin da suka gama ayyukan Hajjinsu, sai suka yi ifada suka yi ɗawafi a Tsohon Ɗaki (Ka'aba), kuma matarsa Safiyya, Allah ya yarda da ita, tana tare da su.\n\nLokacin da daren tashi (nafar) ya zo, sai «صَفيَّة» ta yi haila, sai Annabi tsira da amincin Allah su tabbata agare shi ya zo yana «يريد منها ما يريد الرجل من أهله», sai Aisha ta ba shi labarin cewa ta yi haila, sai ya zaci, tsira da amincin Allah su tabbata agare shi, cewa hailar ta same ta tun kafin nan, don haka ba ta yi ɗawafin ifada ba;\n\ndomin wannan ɗawafin rukuni ne wanda Hajji ba ya cika sai da shi, don haka za ta hana su fita daga Makka har sai ta yi tsarki ta yi ɗawafi; sai ya faɗi waccan kalma sananniya wadda ake faɗa a harsuna ba tare da nufin ma'anarta ta asali ba: «عَقْرَى حَلْقَى», sai ya ce, tsira da amincin Allah su tabbata agare shi: «أحابستنا هي» a nan har hailarta ta ƙare ta yi ɗawafin Hajjinta? Sai suka ba shi labarin cewa ta riga ta yi ɗawafin ifada kafin hailarta, sai ya ce: to ta tashi, domin babu abin da ya rage mata sai ɗawafin ban-kwana, kuma tana da uzuri wajen barinsa.",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, mentioned that they performed Hajj with the Prophet (peace and blessings of Allah be upon him) in the Farewell Hajj.",
+    "When they had completed their rites, they went down (ifadah) and made tawaf of the Ancient House (the Ka'bah), and his wife Safiyyah, may Allah be pleased with her, was with them.",
+    "When the night of departure (nafar) came, «صَفيَّة» menstruated, and the Prophet (peace and blessings of Allah be upon him) came «يريد منها ما يريد الرجل من أهله», and Aisha told him that she had menstruated, so he thought, peace and blessings of Allah be upon him, that the menses had come upon her before, so she had not made the tawaf of ifadah;",
+    "because this tawaf is a pillar without which the Hajj is not complete, so she would keep them from leaving Makkah until she was pure and made the tawaf; so he said that well-known word that is said on the tongues without meaning its original sense: «عَقْرَى حَلْقَى», and he said, peace and blessings of Allah be upon him: «أحابستنا هي» here until her menses end and she makes the tawaf of her Hajj?",
+    "Then they told him that she had already made the tawaf of ifadah before her menses, and he said: then let her depart, since nothing remained for her but the farewell tawaf, and she is excused from leaving it."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, mentioned that they performed Hajj with the Prophet (peace and blessings of Allah be upon him) in the Farewell Hajj. When they had completed their rites, they went down (ifadah) and made tawaf of the Ancient House (the Ka'bah), and his wife Safiyyah, may Allah be pleased with her, was with them. When the night of departure (nafar) came, «صَفيَّة» menstruated, and the Prophet (peace and blessings of Allah be upon him) came «يريد منها ما يريد الرجل من أهله», and Aisha told him that she had menstruated, so he thought, peace and blessings of Allah be upon him, that the menses had come upon her before, so she had not made the tawaf of ifadah; because this tawaf is a pillar without which the Hajj is not complete, so she would keep them from leaving Makkah until she was pure and made the tawaf; so he said that well-known word that is said on the tongues without meaning its original sense: «عَقْرَى حَلْقَى», and he said, peace and blessings of Allah be upon him: «أحابستنا هي» here until her menses end and she makes the tawaf of her Hajj? Then they told him that she had already made the tawaf of ifadah before her menses, and he said: then let her depart, since nothing remained for her but the farewell tawaf, and she is excused from leaving it.",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "صَفيَّة",
+    "يريد منها ما يريد الرجل من أهله",
+    "عَقْرَى حَلْقَى",
+    "أحابستنا هي"
+   ],
+   "keptMore": [
+    {
+     "ar": "يريد منها ما يريد الرجل من أهله",
+     "why": "sentence"
+    },
+    {
+     "ar": "عَقْرَى حَلْقَى",
+     "why": "speech"
+    },
+    {
+     "ar": "أحابستنا هي",
+     "why": "speech"
+    }
+   ],
+   "notOwn": [
+    {
+     "ar": "الأصلي: عَقْرَى حَلْقَى",
+     "why": "«الأصلي» (its original sense) is the explainer's word, not the hadith's; the hadith's «عَقْرَى حَلْقَى» in this span is kept in Arabic by keptMore"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5208:benefits",
+   "hadith": "5208",
+   "field": "benefits",
+   "ar": [
+    "مشروعية إيقاع طواف الإفاضة يوم النَّحر.",
+    "استعمال الكناية عما يستحى من التصريح به.",
+    "جواز الإخبار عما يستحى منه للمصلحة.",
+    "التحلُّل الثاني يستباح به جميع محظورات الإحرام حتى الجماع.",
+    "تحريم وطء الحائض.",
+    "وجوب إعلام وتنبيه من أراد أن يفعل شيئًا محرمًا جاهلًا به.",
+    "العفو عما يجري استعماله من ألفاظ الدعاء بدون قصد لمعناه.",
+    "أن طواف الإفاضة ركن من أركان الحج، لا يسقط بحال ولو بحيض.",
+    "أن على أمير الحج ورئيس الرفقة ونحوهما انتظار من حاضت حتى ينتهي حيضها، وتطوف طواف الحج.",
+    "عدم صحة طواف الحائض.",
+    "أن المرأة لا تسافر بدون محرم.",
+    "حسن رعاية النبي -صلى الله عليه وسلم- لأهله.",
+    "أن طواف الوداع غيرُ واجب على الحائض، وأنها تخرج، وليس عليها فِداء؛ لتركها الطواف."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5208",
+   "sentences": [
+    "Shar'anta yin ɗawafin ifada a ranar layya.",
+    "Amfani da habaici game da abin da ake jin kunyar faɗarsa a fili.",
+    "Halaccin ba da labarin abin da ake jin kunyarsa saboda maslaha.",
+    "Da kwance harami na biyu ake halatta dukkan abubuwan da aka haramta a cikin harami, har da jima'i.",
+    "Haramcin saduwa da mace mai haila.",
+    "Wajibcin sanarwa da faɗakar da wanda ya yi niyyar aikata wani abu haramun alhali bai sani ba.",
+    "Yafewa game da kalmomin addu'a da ake amfani da su ba tare da nufin ma'anarsu ba.",
+    "Cewa ɗawafin ifada rukuni ne daga rukunan Hajji, ba ya faɗuwa ko ta wane hali, ko da saboda haila ne.",
+    "Cewa wajibi ne a kan shugaban Hajji da shugaban ayari da makamantansu su jira wadda ta yi haila har hailarta ta ƙare, ta yi ɗawafin Hajji.",
+    "Rashin ingancin ɗawafin mace mai haila.",
+    "Cewa mace ba ta tafiya ba tare da muharrami ba.",
+    "Kyakkyawar kulawar Annabi tsira da amincin Allah su tabbata agare shi ga iyalinsa.",
+    "Cewa ɗawafin ban-kwana ba wajibi ba ne a kan mace mai haila, kuma za ta fita, babu fansa a kanta;",
+    "saboda barin ɗawafin da ta yi."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "text": [
+    "Shar'anta yin ɗawafin ifada a ranar layya.",
+    "Amfani da habaici game da abin da ake jin kunyar faɗarsa a fili.",
+    "Halaccin ba da labarin abin da ake jin kunyarsa saboda maslaha.",
+    "Da kwance harami na biyu ake halatta dukkan abubuwan da aka haramta a cikin harami, har da jima'i.",
+    "Haramcin saduwa da mace mai haila.",
+    "Wajibcin sanarwa da faɗakar da wanda ya yi niyyar aikata wani abu haramun alhali bai sani ba.",
+    "Yafewa game da kalmomin addu'a da ake amfani da su ba tare da nufin ma'anarsu ba.",
+    "Cewa ɗawafin ifada rukuni ne daga rukunan Hajji, ba ya faɗuwa ko ta wane hali, ko da saboda haila ne.",
+    "Cewa wajibi ne a kan shugaban Hajji da shugaban ayari da makamantansu su jira wadda ta yi haila har hailarta ta ƙare, ta yi ɗawafin Hajji.",
+    "Rashin ingancin ɗawafin mace mai haila.",
+    "Cewa mace ba ta tafiya ba tare da muharrami ba.",
+    "Kyakkyawar kulawar Annabi tsira da amincin Allah su tabbata agare shi ga iyalinsa.",
+    "Cewa ɗawafin ban-kwana ba wajibi ba ne a kan mace mai haila, kuma za ta fita, babu fansa a kanta; saboda barin ɗawafin da ta yi."
+   ],
+   "backSentences": [
+    "The legitimacy of making the tawaf of ifadah on the Day of Sacrifice.",
+    "Using allusion about what one is shy to state openly.",
+    "The permissibility of telling of something one is shy about for a benefit.",
+    "By the second release from ihram all the things forbidden in ihram become lawful, even intercourse.",
+    "The prohibition of intercourse with a menstruating woman.",
+    "The obligation to inform and alert one who intends to do something forbidden while not knowing it.",
+    "Pardon for the words of supplication that are used without meaning their sense.",
+    "That the tawaf of ifadah is a pillar among the pillars of Hajj; it does not drop in any state, even because of menses.",
+    "That the leader of the Hajj, the head of the travelling party and the like must wait for the one who menstruated until her menses end and she makes the tawaf of Hajj.",
+    "The invalidity of the tawaf of a menstruating woman.",
+    "That a woman does not travel without a mahram.",
+    "The Prophet's (peace and blessings of Allah be upon him) good care for his family.",
+    "That the farewell tawaf is not obligatory on a menstruating woman, and she leaves, with no ransom on her;",
+    "for her leaving the tawaf."
+   ],
+   "backTranslation": "The legitimacy of making the tawaf of ifadah on the Day of Sacrifice. Using allusion about what one is shy to state openly. The permissibility of telling of something one is shy about for a benefit. By the second release from ihram all the things forbidden in ihram become lawful, even intercourse. The prohibition of intercourse with a menstruating woman. The obligation to inform and alert one who intends to do something forbidden while not knowing it. Pardon for the words of supplication that are used without meaning their sense. That the tawaf of ifadah is a pillar among the pillars of Hajj; it does not drop in any state, even because of menses. That the leader of the Hajj, the head of the travelling party and the like must wait for the one who menstruated until her menses end and she makes the tawaf of Hajj. The invalidity of the tawaf of a menstruating woman. That a woman does not travel without a mahram. The Prophet's (peace and blessings of Allah be upon him) good care for his family. That the farewell tawaf is not obligatory on a menstruating woman, and she leaves, with no ransom on her; for her leaving the tawaf.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.hajj",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
