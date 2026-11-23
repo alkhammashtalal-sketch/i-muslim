@@ -10348,6 +10348,389 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "4929:sharh",
+   "hadith": "4929",
+   "field": "sharh",
+   "ar": "يخبرنا الصحابي الجليل أبو هريرة رضي الله عنه أنه سمع النبي صلى الله عليه وسلم يذكر أن المدة التي تكون بين نفخة الصعق ونفخة البعث أربعون، فسئل رضي الله عنه عن هذا العدد؟ هل يقصد به الأيام أو الشهور أو السنوات؟ فامتنع عن الجواب، إشارة منه إلى أنه لم يسمع شيئا في ذلك من الرسول صلى الله عليه وسلم ، ثم ذكر أن الله تعالى يرسل مطرًا غليظًا كمني الرجال، فينبت منه الناس في قبورهم كما تنبت حبة السيل ثم تخرج، ثم يقوم الناس إلى يوم الحساب لرب العالمين.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4929",
+   "sentences": [
+    "Ɗaya daga cikin manyan Sahabbai, Abu Huraira, Allah ya yarda da shi, yana ba mu labari cewa ya ji Annabi, tsira da amincin Allah su tabbata a gare shi, yana ambaton cewa tsawon lokacin da ke tsakanin busar suma da busar tashi arba'in ne; sai aka tambaye shi, Allah ya yarda da shi, game da wannan adadi?",
+    "Shin yana nufin kwanaki ne, ko watanni, ko shekaru?",
+    "Sai ya ƙi ba da amsa, yana nuni da cewa bai ji wani abu game da hakan daga Manzon Allah ba, tsira da amincin Allah su tabbata a gare shi; sannan ya ambaci cewa Allah Maɗaukakin Sarki zai saukar da ruwan sama mai kauri kamar maniyyin maza, sai mutane su tsiro daga gare shi a cikin kaburburansu kamar yadda ƙwayar da ambaliya ta kawo ke tsirowa, sannan su fito, sannan mutane su tashi zuwa ranar hisabi ga Ubangijin talikai."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ɗaya daga cikin manyan Sahabbai, Abu Huraira, Allah ya yarda da shi, yana ba mu labari cewa ya ji Annabi, tsira da amincin Allah su tabbata a gare shi, yana ambaton cewa tsawon lokacin da ke tsakanin busar suma da busar tashi arba'in ne; sai aka tambaye shi, Allah ya yarda da shi, game da wannan adadi? Shin yana nufin kwanaki ne, ko watanni, ko shekaru? Sai ya ƙi ba da amsa, yana nuni da cewa bai ji wani abu game da hakan daga Manzon Allah ba, tsira da amincin Allah su tabbata a gare shi; sannan ya ambaci cewa Allah Maɗaukakin Sarki zai saukar da ruwan sama mai kauri kamar maniyyin maza, sai mutane su tsiro daga gare shi a cikin kaburburansu kamar yadda ƙwayar da ambaliya ta kawo ke tsirowa, sannan su fito, sannan mutane su tashi zuwa ranar hisabi ga Ubangijin talikai.",
+   "backSentences": [
+    "One of the great Companions, Abu Hurayrah, may Allah be pleased with him, tells us that he heard the Prophet, peace and blessings of Allah be upon him, mention that the time between the blast of swooning and the blast of resurrection is forty; and he, may Allah be pleased with him, was asked about this number?",
+    "Does he mean by it days, or months, or years?",
+    "He refused to answer, indicating that he had not heard anything about that from the Messenger of Allah, peace and blessings of Allah be upon him; then he mentioned that Allah the Exalted will send down a thick rain like the semen of men, and people will grow from it in their graves as the seed carried by the flood grows, then they come out; then people will stand for the Day of Reckoning before the Lord of the worlds."
+   ],
+   "backTranslation": "One of the great Companions, Abu Hurayrah, may Allah be pleased with him, tells us that he heard the Prophet, peace and blessings of Allah be upon him, mention that the time between the blast of swooning and the blast of resurrection is forty; and he, may Allah be pleased with him, was asked about this number? Does he mean by it days, or months, or years? He refused to answer, indicating that he had not heard anything about that from the Messenger of Allah, peace and blessings of Allah be upon him; then he mentioned that Allah the Exalted will send down a thick rain like the semen of men, and people will grow from it in their graves as the seed carried by the flood grows, then they come out; then people will stand for the Day of Reckoning before the Lord of the worlds.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4929:benefits",
+   "hadith": "4929",
+   "field": "benefits",
+   "ar": [
+    "ينبغي على العبد أن يمتنع من الجواب إذا سئل عن شيء لا يعلمه.",
+    "فيه بيان كيفية إعادة الأبدان وهذا من أمور الغيب.",
+    "جميع الجسد يبلى إلا هذا العظم يبقى؛ ليعاد تركيب الإنسان منه مرة أخرى.",
+    "قدرة الله -سبحانه وتعالى- على النشأة الثانية، وبعث مَن في القبور ليوم البعث والحشر والنشور.",
+    "بين النفختين أربعون سنة.",
+    "ورع أبي هريرة -رضي الله عنه- وتحريه في النقل كما سمع، ولم يجزم من عنده بشيء.",
+    "حرص أصحاب أبي هريرة على السؤال عما أشكل عليهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4929",
+   "sentences": [
+    "Ya kamata bawa ya ƙi ba da amsa idan aka tambaye shi game da abin da bai sani ba.",
+    "A cikinsa akwai bayanin yadda za a dawo da jikkuna, kuma wannan yana daga cikin al'amuran gaibi.",
+    "Dukkan jiki yana ruɓewa sai wannan ƙashi kawai yake wanzuwa;",
+    "domin a sake haɗa mutum daga gare shi a karo na biyu.",
+    "Ikon Allah, tsarki ya tabbata a gare Shi, Maɗaukakin Sarki, a kan halitta ta biyu, da tayar da waɗanda ke cikin kaburbura domin ranar tashi, da tarawa, da yaɗuwa.",
+    "«بين النفختين أربعون» shekaru ne.",
+    "Tsoron Allah na Abu Huraira, Allah ya yarda da shi, da kiyayewarsa wajen isar da abu kamar yadda ya ji shi, kuma bai yanke wani abu daga kansa ba.",
+    "Kwaɗayin abokan Abu Huraira wajen tambaya game da abin da ya rikice musu."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Ya kamata bawa ya ƙi ba da amsa idan aka tambaye shi game da abin da bai sani ba.",
+    "A cikinsa akwai bayanin yadda za a dawo da jikkuna, kuma wannan yana daga cikin al'amuran gaibi.",
+    "Dukkan jiki yana ruɓewa sai wannan ƙashi kawai yake wanzuwa; domin a sake haɗa mutum daga gare shi a karo na biyu.",
+    "Ikon Allah, tsarki ya tabbata a gare Shi, Maɗaukakin Sarki, a kan halitta ta biyu, da tayar da waɗanda ke cikin kaburbura domin ranar tashi, da tarawa, da yaɗuwa.",
+    "«بين النفختين أربعون» shekaru ne.",
+    "Tsoron Allah na Abu Huraira, Allah ya yarda da shi, da kiyayewarsa wajen isar da abu kamar yadda ya ji shi, kuma bai yanke wani abu daga kansa ba.",
+    "Kwaɗayin abokan Abu Huraira wajen tambaya game da abin da ya rikice musu."
+   ],
+   "backSentences": [
+    "The servant should refrain from answering if he is asked about something he does not know.",
+    "In it is an explanation of how bodies will be restored, and this is among the matters of the unseen.",
+    "The whole body decays except this bone, which alone remains;",
+    "so that the human being is put together from it a second time.",
+    "The power of Allah, glory be to Him, the Exalted, over the second creation, and raising those in the graves for the day of resurrection, gathering and spreading forth.",
+    "«بين النفختين أربعون» years.",
+    "The scrupulousness of Abu Hurayrah, may Allah be pleased with him, and his care in transmitting as he heard, and he did not assert anything from himself.",
+    "The eagerness of Abu Hurayrah's companions to ask about what was unclear to them."
+   ],
+   "backTranslation": "The servant should refrain from answering if he is asked about something he does not know. In it is an explanation of how bodies will be restored, and this is among the matters of the unseen. The whole body decays except this bone, which alone remains; so that the human being is put together from it a second time. The power of Allah, glory be to Him, the Exalted, over the second creation, and raising those in the graves for the day of resurrection, gathering and spreading forth. «بين النفختين أربعون» years. The scrupulousness of Abu Hurayrah, may Allah be pleased with him, and his care in transmitting as he heard, and he did not assert anything from himself. The eagerness of Abu Hurayrah's companions to ask about what was unclear to them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "بين النفختين أربعون"
+   ],
+   "keptMore": [
+    {
+     "ar": "بين النفختين أربعون",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4966:sharh",
+   "hadith": "4966",
+   "field": "sharh",
+   "ar": "لم يعب النبي صلى الله عليه وسلم أبدا فيما مضى طعاما، ولكنه إن اشتهاه أكله وإلا تركه ولا يعيبه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4966",
+   "sentences": [
+    "Annabi, tsira da amincin Allah su tabbata a gare shi, bai taɓa aibata wani abinci ba a cikin abin da ya gabata; sai dai «إن اشتهاه أكله», idan ba haka ba ya bar shi, kuma ba ya aibata shi."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Annabi, tsira da amincin Allah su tabbata a gare shi, bai taɓa aibata wani abinci ba a cikin abin da ya gabata; sai dai «إن اشتهاه أكله», idan ba haka ba ya bar shi, kuma ba ya aibata shi.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, never in the past found fault with any food; rather «إن اشتهاه أكله», otherwise he left it and did not find fault with it."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, never in the past found fault with any food; rather «إن اشتهاه أكله», otherwise he left it and did not find fault with it.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "إن اشتهاه أكله"
+   ],
+   "keptMore": [
+    {
+     "ar": "إن اشتهاه أكله",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4966:benefits",
+   "hadith": "4966",
+   "field": "benefits",
+   "ar": [
+    "ينبغي أن لا يعب المسلم طعامًا تأسيا برسول الله -صلى الله عليه وسلم-.",
+    "في مدح الطعام دليل الرغبة، وفي ذمه دليل احتقار النعمة.",
+    "حسن خلق الرسول -صلى الله عليه وسلم-؛ فإنه لم يعب طعاما قط.",
+    "بيان حسن الأدب؛ لأن المرء قد لا يشتهي طعاما ويشتهيه غيره.",
+    "في تعييب الطعام كسر لقلب صاحبه، وفي مدحه الثناء على الله -سبحانه وتعالى-, وجبر لقلب صاحبه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4966",
+   "sentences": [
+    "Ya kamata Musulmi kada ya aibata abinci, yana koyi da Manzon Allah, tsira da amincin Allah su tabbata a gare shi.",
+    "Yabon abinci alama ce ta sha'awa, kuma zarginsa alama ce ta wulaƙanta ni'ima.",
+    "Kyawun halayen Manzo, tsira da amincin Allah su tabbata a gare shi;",
+    "domin shi «لم يعب طعاما قط».",
+    "Bayanin kyawun ladabi;",
+    "domin mutum yana iya rashin sha'awar wani abinci alhali wani yana sha'awarsa.",
+    "A cikin aibata abinci akwai karya zuciyar mai shi, kuma a cikin yabonsa akwai yabon Allah, tsarki ya tabbata a gare Shi, Maɗaukakin Sarki, da faranta zuciyar mai shi."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    6
+   ],
+   "text": [
+    "Ya kamata Musulmi kada ya aibata abinci, yana koyi da Manzon Allah, tsira da amincin Allah su tabbata a gare shi.",
+    "Yabon abinci alama ce ta sha'awa, kuma zarginsa alama ce ta wulaƙanta ni'ima.",
+    "Kyawun halayen Manzo, tsira da amincin Allah su tabbata a gare shi; domin shi «لم يعب طعاما قط».",
+    "Bayanin kyawun ladabi; domin mutum yana iya rashin sha'awar wani abinci alhali wani yana sha'awarsa.",
+    "A cikin aibata abinci akwai karya zuciyar mai shi, kuma a cikin yabonsa akwai yabon Allah, tsarki ya tabbata a gare Shi, Maɗaukakin Sarki, da faranta zuciyar mai shi."
+   ],
+   "backSentences": [
+    "The Muslim should not find fault with food, following the example of the Messenger of Allah, peace and blessings of Allah be upon him.",
+    "Praising food is a sign of desire, and blaming it is a sign of belittling the blessing.",
+    "The good character of the Messenger, peace and blessings of Allah be upon him;",
+    "for he «لم يعب طعاما قط».",
+    "An explanation of good manners;",
+    "because a person may not desire a food while another desires it.",
+    "In finding fault with food is breaking the heart of the one who made it, and in praising it is praise of Allah, glory be to Him, the Exalted, and mending the heart of the one who made it."
+   ],
+   "backTranslation": "The Muslim should not find fault with food, following the example of the Messenger of Allah, peace and blessings of Allah be upon him. Praising food is a sign of desire, and blaming it is a sign of belittling the blessing. The good character of the Messenger, peace and blessings of Allah be upon him; for he «لم يعب طعاما قط». An explanation of good manners; because a person may not desire a food while another desires it. In finding fault with food is breaking the heart of the one who made it, and in praising it is praise of Allah, glory be to Him, the Exalted, and mending the heart of the one who made it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.rasul",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "لم يعب طعاما قط"
+   ],
+   "keptMore": [
+    {
+     "ar": "لم يعب طعاما قط",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5001:sharh",
+   "hadith": "5001",
+   "field": "sharh",
+   "ar": "في قصة عاصم بن ثابت الأنصاري وصحبه رضي الله عنهم كرامة ظاهرة لجماعة من أصحاب النبي صلى الله عليه وسلم، وقد أرسلهم النبي صلى الله عليه وسلم -وهم عشرة- جواسيس على العدو، ليأتوا بأخبارهم وأسرارهم، فلما وصلوا قرب مكة شعر بهم جماعة من هذيل، فخرجوا إليهم في نحو مائة رجل يجيدون الرمي، فاتبعوا آثارهم حتى أحاطوا بهم، ثم طلب هؤلاء الهذليون منهم أن ينزلوا بأمان، وأعطوهم عهدًا أن لا يقتلوهم، فأما عاصم فقال: والله لا أنزل على عهد كافر؛ لأن الكافر قد خان الله عز وجل، ومن خان الله خان عباد الله، فرموهم بالسهام، فقتلوا عاصمًا وقتلوا ستة آخرين، وبقي منهم ثلاثة، وافقوا على النزول، فأخذهم الهذليون وربطوا أيديهم، فقال الثالث: هذا أول الغدر، لا يمكن أن أصحبكم أبدًا، فقتلوه، ثم ذهبوا بخبيب وصاحبه إلى مكة فباعوهما، فاشترى خبيباً رضي الله عنه أناسٌ من أهل مكة قد قتل زعيمًا لهم في بدر، ورأوا أن هذه فرصة للانتقام منه، وأبقوه عندهم أسيرًا، وفي يوم من الأيام اقترب صبي من أهل البيت إلى خبيب رضي الله عنه، فكأنه رق له ورحمه فأخذ الصبي ووضعه على فخذه وكان قد استعار من أهل البيت موسى ليستحد به، وأمّ الصبي غافلة عن ذلك، فلما انتبهت خافت أن يقتله لكنه رضي الله عنه، لما أحس أنها خافت قال: والله ما كنت لأذبحه، وكانت هذه المرأة تقول: والله ما رأيت أسيراً خيراً من خبيب، رأيته ذات يوم وفي يده عنقود عنب يأكله، ومكة ما فيها ثمر، فعلمت أن ذلك من عند الله عز وجل كرامة لخبيب رضي الله عنه، أكرمه الله سبحانه وتعالى، فأنزل عليه عنقودا من العنب يأكلها وهو أسير في مكة، ثم أجمع هؤلاء القوم -الذين قُتل والدهم على يد خبيب- أن يقتلوه، لكن لاحترامهم للحرم قالوا: نقتله خارج الحرم، فلما خرجوا بخبيب خارج الحرم إلى الحل ليقتلوه، طلب منهم أن يصلي ركعتين، فلما انتهى منها قال: لولا أني أخاف أن تقولوا: إنه خاف من القتل أو كلمة نحوها، لزدت، ولكنه رضي الله عنه صلى ركعتين فقط، ثم دعا عليهم رضي الله عنه بهذه الدعوات الثلاث: اللهم أحصهم عددًا، واقتلهم بددا، ولا تبق منهم أحدًا. \nفأجاب الله دعوته، وما دار الحول على واحد منهم، كلهم قتلوا وهذا من كرامته. \nثم أنشد هذا الشعر: \nولست أبالي حين أقتل مسلمًا ... على أي جنب كان لله مصرعي \nوذلك في ذات الإله فإن يشأ ... يبارك على أوصال شلو ممزع \n وأما عاصم بن ثابت الذي قتل رضي الله عنه، فقد سمع به قوم من قريش، وكان قد قتل رجلاً من عظمائهم فأرسلوا إليه جماعة يأتون بشيء من أعضائه يُعرف به حتى يطمئنوا أنه قُتل، فلما جاء هؤلاء القوم ليأخذوا شيئاً من أعضائه، أرسل الله سبحانه وتعالى عليه شيئاً مثل السحابة من النحل، يحميه به الله تعالى من هؤلاء القوم، فعجزوا أن يقربوه ورجعوا خائبين. \nوهذا أيضاً من كرامة الله سبحانه وتعالى لعاصم رضي الله عنه، أن الله سبحانه وتعالى حمى جسده بعد موته من هؤلاء الأعداء الذين يريدون أن يمثلوا به.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5001",
+   "sentences": [
+    "A cikin labarin Asim ɗan Sabit al-Ansari da abokansa, Allah ya yarda da su, akwai karama bayyananniya ga wata jama'a daga cikin abokan Annabi, tsira da amincin Allah su tabbata a gare shi; Annabi, tsira da amincin Allah su tabbata a gare shi, ya aike su -su goma ne- a matsayin 'yan leƙen asiri a kan maƙiya, domin su kawo labaransu da asirinsu; lokacin da suka isa kusa da Makka, wata jama'a daga Huzail ta ji da su, sai suka fito zuwa gare su da kusan mutum ɗari masu iya harbi, suka bi sawunsu har suka kewaye su; sannan waɗannan Huzailawa suka nemi su sauko da aminci, suka ba su alkawari cewa ba za su kashe su ba; amma Asim sai ya ce: Wallahi ba zan sauka bisa alkawarin kafiri ba;",
+    "domin kafiri ya ci amanar Allah Mai girma da ɗaukaka, kuma wanda ya ci amanar Allah zai ci amanar bayin Allah; sai suka harbe su da kibiyoyi, suka kashe Asim suka kashe wasu shida, sai uku suka rage daga cikinsu, waɗanda suka yarda su sauka; sai Huzailawa suka kama su suka ɗaure hannayensu; sai na ukun ya ce: «هذا أول الغدر», ba zai yiwu in bi ku ba har abada; sai suka kashe shi; sannan suka tafi da Khubaib da abokinsa zuwa Makka suka sayar da su; wasu mutane daga mutanen Makka, waɗanda Khubaib ya kashe shugabansu a Badar, suka sayi Khubaib, Allah ya yarda da shi, suka ga cewa wannan dama ce ta ɗaukar fansa a kansa, suka ajiye shi a wurinsu a matsayin fursuna; wata rana wani yaro daga cikin mutanen gidan ya matso kusa da Khubaib, Allah ya yarda da shi, sai ya zama kamar ya ji tausayinsa ya ji ƙansa, ya ɗauki yaron ya ɗora shi a cinyarsa, kuma ya riga ya ari reza daga mutanen gidan domin ya aske gashin mara da ita, alhali mahaifiyar yaron ba ta lura da hakan ba; lokacin da ta farga sai ta ji tsoron kada ya kashe shi, amma shi, Allah ya yarda da shi, lokacin da ya ji cewa ta tsorata sai ya ce: Wallahi ba zan yanka shi ba; wannan matar ta kasance tana cewa: «والله ما رأيت أسيراً خيراً من خبيب», na gan shi wata rana da ɗan ƙirin inabi a hannunsa yana ci, alhali babu 'ya'yan itace a Makka, sai na san cewa wannan daga Allah Mai girma da ɗaukaka ne, karama ce ga Khubaib, Allah ya yarda da shi; Allah, tsarki ya tabbata a gare Shi, Maɗaukakin Sarki, ya girmama shi, ya saukar masa da ɗan ƙirin inabi yana ci alhali yana fursuna a Makka; sannan waɗannan mutane -waɗanda aka kashe mahaifinsu a hannun Khubaib- suka haɗu a kan kashe shi, amma saboda girmama Haramin da suke yi sai suka ce: za mu kashe shi a wajen Harami; lokacin da suka fita da Khubaib wajen Harami zuwa Hilli domin su kashe shi, sai ya roƙe su ya yi sallah raka'a biyu; lokacin da ya gama ta sai ya ce: ba don ina tsoron ku ce ya ji tsoron kisa ba, ko wata kalma makamanciyar haka, da na ƙara; amma shi, Allah ya yarda da shi, ya yi sallah raka'a biyu kawai; sannan ya yi musu addu'a ta mugunta, Allah ya yarda da shi, da waɗannan roƙe-roƙe uku: «اللهم أحصهم عددًا، واقتلهم بددا، ولا تبق منهم أحدًا».",
+    "Sai Allah ya amsa addu'arsa, shekara ba ta zagayo a kan ko ɗaya daga cikinsu ba sai da aka kashe su duka, kuma wannan yana daga cikin karamarsa.",
+    "Sannan Khubaib ya rera wannan waƙa:",
+    "«ولست أبالي حين أقتل مسلمًا» ...",
+    "«على أي جنب كان لله مصرعي»",
+    "«وذلك في ذات الإله فإن يشأ» ...",
+    "«يبارك على أوصال شلو ممزع»",
+    "Amma Asim ɗan Sabit wanda aka kashe, Allah ya yarda da shi, wasu mutane daga Kuraishawa sun ji labarinsa, kuma ya taɓa kashe wani mutum daga cikin manyansu, sai suka aika masa da wata jama'a domin su kawo wani abu daga gaɓoɓinsa da za a gane shi da shi, domin su tabbata cewa an kashe shi; lokacin da waɗannan mutane suka zo domin su ɗauki wani abu daga gaɓoɓinsa, sai Allah, tsarki ya tabbata a gare Shi, Maɗaukakin Sarki, ya aiko masa da wani abu kamar gajimare na ƙudan zuma, Allah Maɗaukakin Sarki yana kare shi da shi daga waɗannan mutane, sai suka kasa kusantarsa suka koma ba tare da nasara ba.",
+    "Wannan ma yana daga cikin karamar Allah, tsarki ya tabbata a gare Shi, Maɗaukakin Sarki, ga Asim, Allah ya yarda da shi: cewa Allah, tsarki ya tabbata a gare Shi, Maɗaukakin Sarki, ya kare jikinsa bayan mutuwarsa daga waɗannan maƙiya waɗanda suke son su yanyanke gaɓoɓinsa."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9
+   ],
+   "text": "A cikin labarin Asim ɗan Sabit al-Ansari da abokansa, Allah ya yarda da su, akwai karama bayyananniya ga wata jama'a daga cikin abokan Annabi, tsira da amincin Allah su tabbata a gare shi; Annabi, tsira da amincin Allah su tabbata a gare shi, ya aike su -su goma ne- a matsayin 'yan leƙen asiri a kan maƙiya, domin su kawo labaransu da asirinsu; lokacin da suka isa kusa da Makka, wata jama'a daga Huzail ta ji da su, sai suka fito zuwa gare su da kusan mutum ɗari masu iya harbi, suka bi sawunsu har suka kewaye su; sannan waɗannan Huzailawa suka nemi su sauko da aminci, suka ba su alkawari cewa ba za su kashe su ba; amma Asim sai ya ce: Wallahi ba zan sauka bisa alkawarin kafiri ba; domin kafiri ya ci amanar Allah Mai girma da ɗaukaka, kuma wanda ya ci amanar Allah zai ci amanar bayin Allah; sai suka harbe su da kibiyoyi, suka kashe Asim suka kashe wasu shida, sai uku suka rage daga cikinsu, waɗanda suka yarda su sauka; sai Huzailawa suka kama su suka ɗaure hannayensu; sai na ukun ya ce: «هذا أول الغدر», ba zai yiwu in bi ku ba har abada; sai suka kashe shi; sannan suka tafi da Khubaib da abokinsa zuwa Makka suka sayar da su; wasu mutane daga mutanen Makka, waɗanda Khubaib ya kashe shugabansu a Badar, suka sayi Khubaib, Allah ya yarda da shi, suka ga cewa wannan dama ce ta ɗaukar fansa a kansa, suka ajiye shi a wurinsu a matsayin fursuna; wata rana wani yaro daga cikin mutanen gidan ya matso kusa da Khubaib, Allah ya yarda da shi, sai ya zama kamar ya ji tausayinsa ya ji ƙansa, ya ɗauki yaron ya ɗora shi a cinyarsa, kuma ya riga ya ari reza daga mutanen gidan domin ya aske gashin mara da ita, alhali mahaifiyar yaron ba ta lura da hakan ba; lokacin da ta farga sai ta ji tsoron kada ya kashe shi, amma shi, Allah ya yarda da shi, lokacin da ya ji cewa ta tsorata sai ya ce: Wallahi ba zan yanka shi ba; wannan matar ta kasance tana cewa: «والله ما رأيت أسيراً خيراً من خبيب», na gan shi wata rana da ɗan ƙirin inabi a hannunsa yana ci, alhali babu 'ya'yan itace a Makka, sai na san cewa wannan daga Allah Mai girma da ɗaukaka ne, karama ce ga Khubaib, Allah ya yarda da shi; Allah, tsarki ya tabbata a gare Shi, Maɗaukakin Sarki, ya girmama shi, ya saukar masa da ɗan ƙirin inabi yana ci alhali yana fursuna a Makka; sannan waɗannan mutane -waɗanda aka kashe mahaifinsu a hannun Khubaib- suka haɗu a kan kashe shi, amma saboda girmama Haramin da suke yi sai suka ce: za mu kashe shi a wajen Harami; lokacin da suka fita da Khubaib wajen Harami zuwa Hilli domin su kashe shi, sai ya roƙe su ya yi sallah raka'a biyu; lokacin da ya gama ta sai ya ce: ba don ina tsoron ku ce ya ji tsoron kisa ba, ko wata kalma makamanciyar haka, da na ƙara; amma shi, Allah ya yarda da shi, ya yi sallah raka'a biyu kawai; sannan ya yi musu addu'a ta mugunta, Allah ya yarda da shi, da waɗannan roƙe-roƙe uku: «اللهم أحصهم عددًا، واقتلهم بددا، ولا تبق منهم أحدًا».\n\nSai Allah ya amsa addu'arsa, shekara ba ta zagayo a kan ko ɗaya daga cikinsu ba sai da aka kashe su duka, kuma wannan yana daga cikin karamarsa.\n\nSannan Khubaib ya rera wannan waƙa:\n\n«ولست أبالي حين أقتل مسلمًا» ... «على أي جنب كان لله مصرعي»\n\n«وذلك في ذات الإله فإن يشأ» ... «يبارك على أوصال شلو ممزع»\n\nAmma Asim ɗan Sabit wanda aka kashe, Allah ya yarda da shi, wasu mutane daga Kuraishawa sun ji labarinsa, kuma ya taɓa kashe wani mutum daga cikin manyansu, sai suka aika masa da wata jama'a domin su kawo wani abu daga gaɓoɓinsa da za a gane shi da shi, domin su tabbata cewa an kashe shi; lokacin da waɗannan mutane suka zo domin su ɗauki wani abu daga gaɓoɓinsa, sai Allah, tsarki ya tabbata a gare Shi, Maɗaukakin Sarki, ya aiko masa da wani abu kamar gajimare na ƙudan zuma, Allah Maɗaukakin Sarki yana kare shi da shi daga waɗannan mutane, sai suka kasa kusantarsa suka koma ba tare da nasara ba.\n\nWannan ma yana daga cikin karamar Allah, tsarki ya tabbata a gare Shi, Maɗaukakin Sarki, ga Asim, Allah ya yarda da shi: cewa Allah, tsarki ya tabbata a gare Shi, Maɗaukakin Sarki, ya kare jikinsa bayan mutuwarsa daga waɗannan maƙiya waɗanda suke son su yanyanke gaɓoɓinsa.",
+   "backSentences": [
+    "In the story of Asim ibn Thabit al-Ansari and his companions, may Allah be pleased with them, is a clear miracle of honour for a group of the companions of the Prophet, peace and blessings of Allah be upon him; the Prophet, peace and blessings of Allah be upon him, sent them -they were ten- as spies against the enemy, to bring their news and secrets; when they reached near Makkah, a group of Hudhayl perceived them and went out to them with about a hundred men skilled at shooting, and they followed their tracks until they surrounded them; then these men of Hudhayl asked them to come down under safety and gave them a covenant that they would not kill them; but Asim said: By Allah, I will not come down under the covenant of a disbeliever;",
+    "because the disbeliever has betrayed Allah, mighty and majestic, and whoever betrays Allah betrays the servants of Allah; so they shot them with arrows and killed Asim and killed six others, and three of them remained, who agreed to come down; the men of Hudhayl took them and tied their hands; the third said: «هذا أول الغدر», I can never go with you; so they killed him; then they took Khubayb and his companion to Makkah and sold them; some people of Makkah, whose chief Khubayb had killed at Badr, bought Khubayb, may Allah be pleased with him, and saw that this was a chance to take revenge on him, and kept him with them as a captive; one day a little boy of the household came near Khubayb, may Allah be pleased with him, and it was as though he felt tender and merciful toward him, so he took the boy and put him on his thigh, and he had borrowed a razor from the household to shave with it, while the boy's mother was unaware of that; when she noticed, she feared he would kill him, but he, may Allah be pleased with him, when he sensed that she was afraid, said: By Allah, I would not slaughter him; and this woman used to say: «والله ما رأيت أسيراً خيراً من خبيب», I saw him one day with a bunch of grapes in his hand eating it, while there was no fruit in Makkah, so I knew that this was from Allah, mighty and majestic, an honour for Khubayb, may Allah be pleased with him; Allah, glory be to Him, the Exalted, honoured him and sent down to him a bunch of grapes which he ate while he was a captive in Makkah; then these people -whose father had been killed at the hand of Khubayb- agreed to kill him, but because of their respect for the Sanctuary they said: we will kill him outside the Sanctuary; when they took Khubayb out of the Sanctuary to the land outside it to kill him, he asked them to let him pray two rak'ahs; when he finished it he said: were it not that I fear you would say he was afraid of being killed, or a word like it, I would have prayed more; but he, may Allah be pleased with him, prayed only two rak'ahs; then he supplicated against them, may Allah be pleased with him, with these three supplications: «اللهم أحصهم عددًا، واقتلهم بددا، ولا تبق منهم أحدًا».",
+    "Allah answered his supplication, and the year did not come round on any one of them before all of them were killed, and this is among his miracles of honour.",
+    "Then Khubayb recited this poetry:",
+    "«ولست أبالي حين أقتل مسلمًا» ...",
+    "«على أي جنب كان لله مصرعي»",
+    "«وذلك في ذات الإله فإن يشأ» ...",
+    "«يبارك على أوصال شلو ممزع»",
+    "As for Asim ibn Thabit who was killed, may Allah be pleased with him, some people of Quraysh heard of him, and he had killed a man of their great men, so they sent a group to him to bring something of his limbs by which he would be recognised, so that they could be sure that he had been killed; when these people came to take something of his limbs, Allah, glory be to Him, the Exalted, sent upon him something like a cloud of bees, by which Allah the Exalted protected him from these people, and they could not come near him and went back disappointed.",
+    "This too is among the honour of Allah, glory be to Him, the Exalted, for Asim, may Allah be pleased with him: that Allah, glory be to Him, the Exalted, protected his body after his death from these enemies who wanted to mutilate it."
+   ],
+   "backTranslation": "In the story of Asim ibn Thabit al-Ansari and his companions, may Allah be pleased with them, is a clear miracle of honour for a group of the companions of the Prophet, peace and blessings of Allah be upon him; the Prophet, peace and blessings of Allah be upon him, sent them -they were ten- as spies against the enemy, to bring their news and secrets; when they reached near Makkah, a group of Hudhayl perceived them and went out to them with about a hundred men skilled at shooting, and they followed their tracks until they surrounded them; then these men of Hudhayl asked them to come down under safety and gave them a covenant that they would not kill them; but Asim said: By Allah, I will not come down under the covenant of a disbeliever; because the disbeliever has betrayed Allah, mighty and majestic, and whoever betrays Allah betrays the servants of Allah; so they shot them with arrows and killed Asim and killed six others, and three of them remained, who agreed to come down; the men of Hudhayl took them and tied their hands; the third said: «هذا أول الغدر», I can never go with you; so they killed him; then they took Khubayb and his companion to Makkah and sold them; some people of Makkah, whose chief Khubayb had killed at Badr, bought Khubayb, may Allah be pleased with him, and saw that this was a chance to take revenge on him, and kept him with them as a captive; one day a little boy of the household came near Khubayb, may Allah be pleased with him, and it was as though he felt tender and merciful toward him, so he took the boy and put him on his thigh, and he had borrowed a razor from the household to shave with it, while the boy's mother was unaware of that; when she noticed, she feared he would kill him, but he, may Allah be pleased with him, when he sensed that she was afraid, said: By Allah, I would not slaughter him; and this woman used to say: «والله ما رأيت أسيراً خيراً من خبيب», I saw him one day with a bunch of grapes in his hand eating it, while there was no fruit in Makkah, so I knew that this was from Allah, mighty and majestic, an honour for Khubayb, may Allah be pleased with him; Allah, glory be to Him, the Exalted, honoured him and sent down to him a bunch of grapes which he ate while he was a captive in Makkah; then these people -whose father had been killed at the hand of Khubayb- agreed to kill him, but because of their respect for the Sanctuary they said: we will kill him outside the Sanctuary; when they took Khubayb out of the Sanctuary to the land outside it to kill him, he asked them to let him pray two rak'ahs; when he finished it he said: were it not that I fear you would say he was afraid of being killed, or a word like it, I would have prayed more; but he, may Allah be pleased with him, prayed only two rak'ahs; then he supplicated against them, may Allah be pleased with him, with these three supplications: «اللهم أحصهم عددًا، واقتلهم بددا، ولا تبق منهم أحدًا». Allah answered his supplication, and the year did not come round on any one of them before all of them were killed, and this is among his miracles of honour. Then Khubayb recited this poetry: «ولست أبالي حين أقتل مسلمًا» ... «على أي جنب كان لله مصرعي» «وذلك في ذات الإله فإن يشأ» ... «يبارك على أوصال شلو ممزع» As for Asim ibn Thabit who was killed, may Allah be pleased with him, some people of Quraysh heard of him, and he had killed a man of their great men, so they sent a group to him to bring something of his limbs by which he would be recognised, so that they could be sure that he had been killed; when these people came to take something of his limbs, Allah, glory be to Him, the Exalted, sent upon him something like a cloud of bees, by which Allah the Exalted protected him from these people, and they could not come near him and went back disappointed. This too is among the honour of Allah, glory be to Him, the Exalted, for Asim, may Allah be pleased with him: that Allah, glory be to Him, the Exalted, protected his body after his death from these enemies who wanted to mutilate it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "هذا أول الغدر",
+    "والله ما رأيت أسيراً خيراً من خبيب",
+    "اللهم أحصهم عددًا، واقتلهم بددا، ولا تبق منهم أحدًا",
+    "ولست أبالي حين أقتل مسلمًا",
+    "على أي جنب كان لله مصرعي",
+    "وذلك في ذات الإله فإن يشأ",
+    "يبارك على أوصال شلو ممزع"
+   ],
+   "keptMore": [
+    {
+     "ar": "هذا أول الغدر",
+     "why": "speech"
+    },
+    {
+     "ar": "ولست أبالي حين أقتل مسلمًا",
+     "why": "speech"
+    },
+    {
+     "ar": "وذلك في ذات الإله فإن يشأ",
+     "why": "speech"
+    },
+    {
+     "ar": "يبارك على أوصال شلو ممزع",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5001:benefits",
+   "hadith": "5001",
+   "field": "benefits",
+   "ar": [
+    "فضل هؤلاء الجماعة من الصحابة، وبيان صبرهم وشجاعتهم.",
+    "كرامة خُبيب وعاصم رضي الله عنهما، وبيان مدى صبرهم على أذى المشركين، وحماية الله لعاصم بعد موته واستجابة دعاء خبيب.",
+    "يحسن بالإمام أن يرسل جنوده لمعرفة أسرار العدو وكشف تحركاته.",
+    "صلاة ركعتين عند الاستشهاد سنة، فعلها خُبيب وأقرها النبي صلى الله عليه وسلم.",
+    "يجوز للأسير أن لا يقبل الاستسلام وأن يرضى بالقتل.",
+    "أن المشركين أهل غدر وخيانة.",
+    "الوفاء بالعهد للمشركين، وتجنب قتل أولادهم.",
+    "جواز الدعاء على المشركين بالتعميم.",
+    "جواز إنشاد الشعر عند القتل.",
+    "إثبات صفة الذات لله تعالى، كما ورد في شعر خُبيب.",
+    "أن الله تعالى يبتلي عبده المسلم بما يشاء ليثيبه عليه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5001",
+   "sentences": [
+    "Falalar wannan jama'a daga cikin Sahabbai, da bayanin haƙurinsu da jarumtakarsu.",
+    "Karamar Khubaib da Asim, Allah ya yarda da su, da bayanin girman haƙurinsu a kan cutarwar mushrikai, da kariyar Allah ga Asim bayan mutuwarsa, da amsa addu'ar Khubaib.",
+    "Yana da kyau shugaba ya aika sojojinsa domin sanin asirin maƙiya da gano motsinsu.",
+    "Yin sallah raka'a biyu lokacin shahada sunna ce; Khubaib ya aikata ta, kuma Annabi, tsira da amincin Allah su tabbata a gare shi, ya tabbatar da ita.",
+    "Ya halatta ga fursuna kada ya yarda da miƙa wuya, kuma ya yarda a kashe shi.",
+    "Cewa mushrikai mutane ne masu yaudara da ha'inci.",
+    "Cika alkawari ga mushrikai, da nisantar kashe 'ya'yansu.",
+    "Halaccin yin addu'a ta mugunta a kan mushrikai gaba ɗaya.",
+    "Halaccin rera waƙa lokacin kisa.",
+    "Tabbatar da siffar zati ga Allah Maɗaukakin Sarki, kamar yadda ya zo a cikin waƙar Khubaib.",
+    "Cewa Allah Maɗaukakin Sarki yana jarrabar bawansa Musulmi da abin da Ya so domin Ya ba shi lada a kansa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": [
+    "Falalar wannan jama'a daga cikin Sahabbai, da bayanin haƙurinsu da jarumtakarsu.",
+    "Karamar Khubaib da Asim, Allah ya yarda da su, da bayanin girman haƙurinsu a kan cutarwar mushrikai, da kariyar Allah ga Asim bayan mutuwarsa, da amsa addu'ar Khubaib.",
+    "Yana da kyau shugaba ya aika sojojinsa domin sanin asirin maƙiya da gano motsinsu.",
+    "Yin sallah raka'a biyu lokacin shahada sunna ce; Khubaib ya aikata ta, kuma Annabi, tsira da amincin Allah su tabbata a gare shi, ya tabbatar da ita.",
+    "Ya halatta ga fursuna kada ya yarda da miƙa wuya, kuma ya yarda a kashe shi.",
+    "Cewa mushrikai mutane ne masu yaudara da ha'inci.",
+    "Cika alkawari ga mushrikai, da nisantar kashe 'ya'yansu.",
+    "Halaccin yin addu'a ta mugunta a kan mushrikai gaba ɗaya.",
+    "Halaccin rera waƙa lokacin kisa.",
+    "Tabbatar da siffar zati ga Allah Maɗaukakin Sarki, kamar yadda ya zo a cikin waƙar Khubaib.",
+    "Cewa Allah Maɗaukakin Sarki yana jarrabar bawansa Musulmi da abin da Ya so domin Ya ba shi lada a kansa."
+   ],
+   "backSentences": [
+    "The merit of this group of the Companions, and an explanation of their patience and courage.",
+    "The miracles of honour of Khubayb and Asim, may Allah be pleased with them, an explanation of how great their patience was with the harm of the polytheists, Allah's protection of Asim after his death, and the answering of Khubayb's supplication.",
+    "It is good for the leader to send his soldiers to learn the enemy's secrets and uncover his movements.",
+    "Praying two rak'ahs at martyrdom is a sunnah; Khubayb did it and the Prophet, peace and blessings of Allah be upon him, approved it.",
+    "A captive may refuse to surrender and accept being killed.",
+    "That the polytheists are people of treachery and betrayal.",
+    "Keeping the covenant with the polytheists, and avoiding killing their children.",
+    "The permissibility of supplicating against the polytheists in general.",
+    "The permissibility of reciting poetry at being killed.",
+    "Affirming the attribute of the Essence for Allah the Exalted, as came in Khubayb's poetry.",
+    "That Allah the Exalted tests His Muslim servant with what He wills, to reward him for it."
+   ],
+   "backTranslation": "The merit of this group of the Companions, and an explanation of their patience and courage. The miracles of honour of Khubayb and Asim, may Allah be pleased with them, an explanation of how great their patience was with the harm of the polytheists, Allah's protection of Asim after his death, and the answering of Khubayb's supplication. It is good for the leader to send his soldiers to learn the enemy's secrets and uncover his movements. Praying two rak'ahs at martyrdom is a sunnah; Khubayb did it and the Prophet, peace and blessings of Allah be upon him, approved it. A captive may refuse to surrender and accept being killed. That the polytheists are people of treachery and betrayal. Keeping the covenant with the polytheists, and avoiding killing their children. The permissibility of supplicating against the polytheists in general. The permissibility of reciting poetry at being killed. Affirming the attribute of the Essence for Allah the Exalted, as came in Khubayb's poetry. That Allah the Exalted tests His Muslim servant with what He wills, to reward him for it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.muslim",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
