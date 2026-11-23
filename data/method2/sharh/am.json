@@ -17613,6 +17613,255 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4544:sharh",
+   "hadith": "4544",
+   "field": "sharh",
+   "ar": "قد عرف الصحابة رضي الله عنهم أن للإحرام هيئة تخالف هيئة الإحلال، ولذا سأل رجلٌ النبي صلى الله عليه وسلم عن الأشياء المباحة، التي يلبسها المحرم.\nولمّا كان من اللائق أن يكون السؤال عن الأشياء التي يجتنبها، لأنها معدودة قليلة وقد أُعْطِي صلى الله عليه وسلم جوامع الكلم أجابه ببيان الأشياء التي يجتنبها المحرم ويبقى ما عداها على أصل الحل، وبهذا يحصل العلم الكثير.\nفأخذ صلى الله عليه وسلم يَعُدُّ عليه ما يحرم على الرجل المحرم من اللباس، منبها بكل نوع منها على ما شابهه من أفراده، فقال:\nلا يلبس القميص، وكل ما فُصِّل وَخِيطَ على قدر البدن، ولا العمائم، والبرانس، وكل ما يغطى به الرأس، ملاصقاً له، ولا السراويل، وكل ما غطي به -ولو عضواً- كالقفازين ونحوهما، مخيطاً أو مُحِيطاً، ولا الخفاف ونحوهما، مما يجعل بالرجلين ساترين للكعبين، من قطن أو صوف، أو جلد أو غير ذلك.\nفمن لم يجد وقت إحرامه نعلين، فَلْيَلْبَسْ الخفين ولْيَقْطَعْهُما من أسفل الكعبيِن، ليكونا على هيئة النعلين.\nثم زاد صلى الله عليه وسلم فوائد لم تكن في السؤال، وإنما المقام يقتضيها، فَبيَّن ما يحرم على المحرم مطلقاً من ذكر وأنثى، فقال:\nولا يلبس شيئاً من الثياب، أو غيرها مَخِيطاً أو غير مخيط، إذا كان مُطَيَّباً بالزعفران أو الورس، منبهاً بذلك على اجتناب أنواع الطيب.\nثم بيَّن ما يجب على المرأة، من تحريم تغطية وجهها وإدخال كفيها فيما يسترهما، فقال: \"ولا تنتقب المرأة، ولا تلبس القفازين\".",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4544",
+   "sentences": [
+    "ሶሐቦች አላህ መልካም ሥራቸውን ይውደድላቸውና ኢሕራም ከኢሕራም ውጪ ካለው ሁኔታ የሚለይ ሁኔታ እንዳለው ያውቁ ነበር፤ ስለዚህም አንድ ሰው ነቢዩን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ኢሕራም ላይ ያለ ሰው ስለሚለብሳቸው የተፈቀዱ ነገሮች ጠየቃቸው።",
+    "ጥያቄው ስለሚርቃቸው ነገሮች መሆኑ ይበልጥ ተገቢ ስለነበረ፣ እነርሱ ጥቂትና የሚቆጠሩ ናቸውና፣ እርሳቸውም የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና አጭርና ብዙ ትርጉም ያዘሉ ቃላት ተሰጥተዋቸው ስለነበር፣ ኢሕራም ላይ ያለ ሰው የሚርቃቸውን ነገሮች በማብራራት መለሱለት፤ ከእነርሱ ውጪ ያለውም በመሠረታዊው የተፈቀደነት ላይ ይቀራል፤ በዚህም ብዙ እውቀት ይገኛል።",
+    "ከዚያም እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ኢሕራም ላይ ላለ ወንድ ከልብስ የተከለከለውን ይቆጥሩለት ጀመሩ፤ በእያንዳንዱ ዓይነት ከክፍሎቹ የሚመስለውን እያመለከቱ፤ እንዲህም አሉ፦",
+    "«لا يلبس القميص»፣ በሰውነት ልክ የተቆረጠና የተሰፋ ማንኛውም ነገርም፤ ጥምጣምም፣ ቆብ ያለው ካባም፣ ራስ ተጣብቆ የሚሸፈንበት ማንኛውም ነገርም አይለብስም፤ ሱሪም፣ -አንድ አካል እንኳ ቢሆን- የሚሸፈንበት ማንኛውም ነገር እንደ ጓንትና የመሳሰሉትም፣ የተሰፋም ይሁን ሰውነትን የሚከብብ፣ አይለብስም፤ ኹፍ (የቆዳ ካልሲ) እና የመሳሰሉትንም፣ ቁርጭምጭሚትን ሸፍኖ በእግር ላይ ከሚደረግ፣ ከጥጥም ይሁን ከሱፍ፣ ከቆዳም ይሁን ከሌላ፣ አይለብስም።",
+    "በኢሕራሙ ጊዜ ያላገኘ ሰው፦ «نعلين، فَلْيَلْبَسْ الخفين ولْيَقْطَعْهُما» ከቁርጭምጭሚቶቹ በታች፤ የነጠላ ጫማ መልክ እንዲኖራቸው።",
+    "ከዚያም እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በጥያቄው ውስጥ ያልነበሩ ጥቅሞችን ጨመሩ፤ ነገር ግን ሁኔታው የሚጠይቃቸው ነበሩ፤ ኢሕራም ላይ ላለ ሁሉ፣ ለወንድም ለሴትም፣ የተከለከለውን አብራሩ፤ እንዲህም አሉ፦",
+    "ከልብስም ይሁን ከሌላ፣ የተሰፋም ይሁን ያልተሰፋ፣ በዘዕፈራን ወይም በወርስ ሽቶ የተቀባ ከሆነ ምንም ነገር አይለብስም፤ በዚህም የሽቶ ዓይነቶችን መራቅን እያመለከቱ።",
+    "ከዚያም በሴት ላይ ግዴታ የሆነውን፣ ፊቷን መሸፈንና መዳፎቿን በሚሸፍናቸው ነገር ውስጥ ማስገባት መከልከሉን አብራሩ፤ እንዲህም አሉ፦ «ولا تنتقب المرأة، ولا تلبس القفازين»።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": "ሶሐቦች አላህ መልካም ሥራቸውን ይውደድላቸውና ኢሕራም ከኢሕራም ውጪ ካለው ሁኔታ የሚለይ ሁኔታ እንዳለው ያውቁ ነበር፤ ስለዚህም አንድ ሰው ነቢዩን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ኢሕራም ላይ ያለ ሰው ስለሚለብሳቸው የተፈቀዱ ነገሮች ጠየቃቸው።\n\nጥያቄው ስለሚርቃቸው ነገሮች መሆኑ ይበልጥ ተገቢ ስለነበረ፣ እነርሱ ጥቂትና የሚቆጠሩ ናቸውና፣ እርሳቸውም የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና አጭርና ብዙ ትርጉም ያዘሉ ቃላት ተሰጥተዋቸው ስለነበር፣ ኢሕራም ላይ ያለ ሰው የሚርቃቸውን ነገሮች በማብራራት መለሱለት፤ ከእነርሱ ውጪ ያለውም በመሠረታዊው የተፈቀደነት ላይ ይቀራል፤ በዚህም ብዙ እውቀት ይገኛል።\n\nከዚያም እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ኢሕራም ላይ ላለ ወንድ ከልብስ የተከለከለውን ይቆጥሩለት ጀመሩ፤ በእያንዳንዱ ዓይነት ከክፍሎቹ የሚመስለውን እያመለከቱ፤ እንዲህም አሉ፦\n\n«لا يلبس القميص»፣ በሰውነት ልክ የተቆረጠና የተሰፋ ማንኛውም ነገርም፤ ጥምጣምም፣ ቆብ ያለው ካባም፣ ራስ ተጣብቆ የሚሸፈንበት ማንኛውም ነገርም አይለብስም፤ ሱሪም፣ -አንድ አካል እንኳ ቢሆን- የሚሸፈንበት ማንኛውም ነገር እንደ ጓንትና የመሳሰሉትም፣ የተሰፋም ይሁን ሰውነትን የሚከብብ፣ አይለብስም፤ ኹፍ (የቆዳ ካልሲ) እና የመሳሰሉትንም፣ ቁርጭምጭሚትን ሸፍኖ በእግር ላይ ከሚደረግ፣ ከጥጥም ይሁን ከሱፍ፣ ከቆዳም ይሁን ከሌላ፣ አይለብስም።\n\nበኢሕራሙ ጊዜ ያላገኘ ሰው፦ «نعلين، فَلْيَلْبَسْ الخفين ولْيَقْطَعْهُما» ከቁርጭምጭሚቶቹ በታች፤ የነጠላ ጫማ መልክ እንዲኖራቸው።\n\nከዚያም እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በጥያቄው ውስጥ ያልነበሩ ጥቅሞችን ጨመሩ፤ ነገር ግን ሁኔታው የሚጠይቃቸው ነበሩ፤ ኢሕራም ላይ ላለ ሁሉ፣ ለወንድም ለሴትም፣ የተከለከለውን አብራሩ፤ እንዲህም አሉ፦\n\nከልብስም ይሁን ከሌላ፣ የተሰፋም ይሁን ያልተሰፋ፣ በዘዕፈራን ወይም በወርስ ሽቶ የተቀባ ከሆነ ምንም ነገር አይለብስም፤ በዚህም የሽቶ ዓይነቶችን መራቅን እያመለከቱ።\n\nከዚያም በሴት ላይ ግዴታ የሆነውን፣ ፊቷን መሸፈንና መዳፎቿን በሚሸፍናቸው ነገር ውስጥ ማስገባት መከልከሉን አብራሩ፤ እንዲህም አሉ፦ «ولا تنتقب المرأة، ولا تلبس القفازين»።",
+   "backSentences": [
+    "The Companions, may Allah be pleased with them, knew that ihram has a form different from the form of being out of it; so a man asked the Prophet, peace and blessings of Allah be upon him, about the permitted things that the one in ihram wears.",
+    "Since it was more fitting that the question be about the things he avoids, for they are few and counted, and he, peace and blessings of Allah be upon him, had been given concise comprehensive words, he answered him by stating the things the one in ihram avoids, and what is besides them stays on the basic permission; and by this much knowledge is gained.",
+    "So he, peace and blessings of Allah be upon him, began to count for him what is forbidden to the man in ihram of clothing, pointing with each kind of them to what resembles it of its members, and said:",
+    "«لا يلبس القميص», and anything cut and sewn to the measure of the body; nor turbans, and hooded cloaks, and anything with which the head is covered clinging to it; nor trousers, and anything with which -even one limb- is covered, like gloves and the like, sewn or enclosing; nor leather socks and the like, of what is put on the feet covering the ankles, of cotton or wool, or leather or other than that.",
+    "Whoever does not find at the time of his ihram: «نعلين، فَلْيَلْبَسْ الخفين ولْيَقْطَعْهُما» below the ankles, so that they are in the form of sandals.",
+    "Then he, peace and blessings of Allah be upon him, added benefits that were not in the question, but the setting called for them, and he made clear what is forbidden to everyone in ihram, male and female, and said:",
+    "And he does not wear anything of clothing or other, sewn or not sewn, if it is perfumed with saffron or wars, pointing by that to avoiding the kinds of perfume.",
+    "Then he made clear what is obligatory on the woman, the prohibition of covering her face and putting her hands into what covers them, and said: «ولا تنتقب المرأة، ولا تلبس القفازين»."
+   ],
+   "backTranslation": "The Companions, may Allah be pleased with them, knew that ihram has a form different from the form of being out of it; so a man asked the Prophet, peace and blessings of Allah be upon him, about the permitted things that the one in ihram wears. Since it was more fitting that the question be about the things he avoids, for they are few and counted, and he, peace and blessings of Allah be upon him, had been given concise comprehensive words, he answered him by stating the things the one in ihram avoids, and what is besides them stays on the basic permission; and by this much knowledge is gained. So he, peace and blessings of Allah be upon him, began to count for him what is forbidden to the man in ihram of clothing, pointing with each kind of them to what resembles it of its members, and said: «لا يلبس القميص», and anything cut and sewn to the measure of the body; nor turbans, and hooded cloaks, and anything with which the head is covered clinging to it; nor trousers, and anything with which -even one limb- is covered, like gloves and the like, sewn or enclosing; nor leather socks and the like, of what is put on the feet covering the ankles, of cotton or wool, or leather or other than that. Whoever does not find at the time of his ihram: «نعلين، فَلْيَلْبَسْ الخفين ولْيَقْطَعْهُما» below the ankles, so that they are in the form of sandals. Then he, peace and blessings of Allah be upon him, added benefits that were not in the question, but the setting called for them, and he made clear what is forbidden to everyone in ihram, male and female, and said: And he does not wear anything of clothing or other, sewn or not sewn, if it is perfumed with saffron or wars, pointing by that to avoiding the kinds of perfume. Then he made clear what is obligatory on the woman, the prohibition of covering her face and putting her hands into what covers them, and said: «ولا تنتقب المرأة، ولا تلبس القفازين».",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا يلبس القميص",
+    "نعلين، فَلْيَلْبَسْ الخفين ولْيَقْطَعْهُما",
+    "ولا تنتقب المرأة، ولا تلبس القفازين"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يلبس القميص",
+     "why": "speech"
+    },
+    {
+     "ar": "نعلين، فَلْيَلْبَسْ الخفين ولْيَقْطَعْهُما",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4544:benefits",
+   "hadith": "4544",
+   "field": "benefits",
+   "ar": [
+    "أن السؤال ينبغي أن يكون متوجهاً إلى المقصود علمه.",
+    "جواز الجهر بالسؤال في المسجد للمصلحة.",
+    "ينبغي للمسئول، إذا رأى السؤال غير ملائم أن يعدله ويقيمه إلى المعنى المطلوب، ويضرب صفحاً عن السؤال.",
+    "أن الأشياء التي يجتنبها المحرم من الملابس قليلة معدودة، وأما الأشياء المباحة فهي كثيرة، ولهذا المعنى صرف النبي -صلى الله عليه وسلم- سؤال السائل عن ما يلبسه المحرم إلى بيان ما لا يلبسه.",
+    "بلاغة النبي -صلى الله عليه وسلم- وحسن جوابه.",
+    "منع المحرم من لبس القميص والعمائم والسَّرَاوِيلاَتِ، والبَرَانِسَ، والخِفَافَ ويبقى ما عداها على أصل الحل.",
+    "نبَّه عليه الصلاة والسلام بالقميص والسراويل على كلِّ مَخِيط، وبالعمائم، والبَرَانِسَ على كلِّ ما يغطِّي الرأس، وبالخِفَاف على كلِّ ما يستر الرجل.",
+    "تحريم هذه الأشياء الملبوسة خاصة بالرجُل، وأمَّا المرأة، فيباح لها لبُس المخيط وتغطية الرأس.",
+    "أن الممنوع لبس هذه الأنواع على هيئتها، فلو استعملها بغير لُبس مثل أن يرتدي بالقميص فلا بأس به.",
+    "منع المحرم من لبس الثياب المطيبة بالزَعْفَرَان، أو وَرْس، ويقاس عليهما بقية أنواع  الطيب.",
+    "تحريم تغطية المرأة وجهها، لأن إحرامها فيه. وتحريم لبس القُفَازَين، على الذكر والأنثى.",
+    "جواز لبس الخُفَين لعادم النَعلين، إذا قطعهما أسفل من الكعبين.",
+    "حكمة التشريع الإسلامي بتخصيص لباس واحد.",
+    "يسر الشريعة الإسلامية.",
+    "حرص الصحابة -رضي الله عنهم- على العلم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4544",
+   "sentences": [
+    "ጥያቄ ሊታወቅ ወደሚፈለገው ነገር ማቅናት እንዳለበት።",
+    "ለጥቅም ሲባል በመስጂድ ውስጥ ጥያቄን ጮክ ብሎ መጠየቅ የተፈቀደ መሆኑ።",
+    "የተጠየቀው ሰው ጥያቄው ተገቢ እንዳልሆነ ካየ ወደሚፈለገው ትርጉም አቅንቶ ሊያስተካክለውና ጥያቄውን ሊያልፈው ይገባል።",
+    "ኢሕራም ላይ ያለ ሰው ከልብስ የሚርቃቸው ነገሮች ጥቂትና የሚቆጠሩ ናቸው፤ የተፈቀዱት ነገሮች ግን ብዙ ናቸው፤ በዚህም ምክንያት ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ጠያቂው ኢሕራም ላይ ያለ ሰው ስለሚለብሰው ያቀረበውን ጥያቄ የማይለብሰውን ወደ ማብራራት አዞሩት።",
+    "የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የንግግር ብቃትና የመልሳቸው ማማር።",
+    "ኢሕራም ላይ ያለ ሰው ቀሚስ፣ ጥምጣም፣ ሱሪ፣ ቆብ ያለው ካባና ኹፍ እንዳይለብስ መከልከሉ፤ ከእነርሱ ውጪ ያለውም በመሠረታዊው የተፈቀደነት ላይ ይቀራል።",
+    "እርሳቸው፣ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይሁን፣ በቀሚስና በሱሪ ማንኛውንም የተሰፋ ነገር፣ በጥምጣምና ቆብ ባለው ካባ ራስን የሚሸፍን ማንኛውንም ነገር፣ በኹፍም እግርን የሚሸፍን ማንኛውንም ነገር አመለከቱ።",
+    "እነዚህ ልብሶች መከልከላቸው ለወንድ ብቻ የተለየ ነው፤ ሴት ግን የተሰፋ መልበስና ራሷን መሸፈን ይፈቀድላታል።",
+    "የተከለከለው እነዚህን ዓይነቶች በቅርጻቸው መልበስ ነው፤ ያለ መልበስ ቢጠቀምባቸው፣ ለምሳሌ ቀሚሱን እንደ መደረቢያ ቢደርበው፣ ችግር የለውም።",
+    "ኢሕራም ላይ ያለ ሰው በዘዕፈራን ወይም በወርስ የተቀቡ ልብሶችን እንዳይለብስ መከልከሉ፤ ሌሎች የሽቶ ዓይነቶችም በእነርሱ ላይ ይመዘናሉ።",
+    "ሴት ፊቷን መሸፈኗ የተከለከለ መሆኑ፤ ኢሕራሟ በፊቷ ነውና።",
+    "ጓንት መልበስም ለወንድም ለሴትም የተከለከለ መሆኑ።",
+    "ነጠላ ጫማ ላጣ ሰው ከቁርጭምጭሚት በታች ከቆረጣቸው ኹፎችን መልበስ የተፈቀደ መሆኑ።",
+    "ኢስላማዊው ሸሪዓ አንድ ዓይነት ልብስ በመወሰኑ ያለው ጥበብ።",
+    "የኢስላማዊው ሸሪዓ ቀላልነት።",
+    "ሶሐቦች አላህ መልካም ሥራቸውን ይውደድላቸውና ለእውቀት የነበራቸው ጉጉት።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15
+   ],
+   "text": [
+    "ጥያቄ ሊታወቅ ወደሚፈለገው ነገር ማቅናት እንዳለበት።",
+    "ለጥቅም ሲባል በመስጂድ ውስጥ ጥያቄን ጮክ ብሎ መጠየቅ የተፈቀደ መሆኑ።",
+    "የተጠየቀው ሰው ጥያቄው ተገቢ እንዳልሆነ ካየ ወደሚፈለገው ትርጉም አቅንቶ ሊያስተካክለውና ጥያቄውን ሊያልፈው ይገባል።",
+    "ኢሕራም ላይ ያለ ሰው ከልብስ የሚርቃቸው ነገሮች ጥቂትና የሚቆጠሩ ናቸው፤ የተፈቀዱት ነገሮች ግን ብዙ ናቸው፤ በዚህም ምክንያት ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ጠያቂው ኢሕራም ላይ ያለ ሰው ስለሚለብሰው ያቀረበውን ጥያቄ የማይለብሰውን ወደ ማብራራት አዞሩት።",
+    "የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የንግግር ብቃትና የመልሳቸው ማማር።",
+    "ኢሕራም ላይ ያለ ሰው ቀሚስ፣ ጥምጣም፣ ሱሪ፣ ቆብ ያለው ካባና ኹፍ እንዳይለብስ መከልከሉ፤ ከእነርሱ ውጪ ያለውም በመሠረታዊው የተፈቀደነት ላይ ይቀራል።",
+    "እርሳቸው፣ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይሁን፣ በቀሚስና በሱሪ ማንኛውንም የተሰፋ ነገር፣ በጥምጣምና ቆብ ባለው ካባ ራስን የሚሸፍን ማንኛውንም ነገር፣ በኹፍም እግርን የሚሸፍን ማንኛውንም ነገር አመለከቱ።",
+    "እነዚህ ልብሶች መከልከላቸው ለወንድ ብቻ የተለየ ነው፤ ሴት ግን የተሰፋ መልበስና ራሷን መሸፈን ይፈቀድላታል።",
+    "የተከለከለው እነዚህን ዓይነቶች በቅርጻቸው መልበስ ነው፤ ያለ መልበስ ቢጠቀምባቸው፣ ለምሳሌ ቀሚሱን እንደ መደረቢያ ቢደርበው፣ ችግር የለውም።",
+    "ኢሕራም ላይ ያለ ሰው በዘዕፈራን ወይም በወርስ የተቀቡ ልብሶችን እንዳይለብስ መከልከሉ፤ ሌሎች የሽቶ ዓይነቶችም በእነርሱ ላይ ይመዘናሉ።",
+    "ሴት ፊቷን መሸፈኗ የተከለከለ መሆኑ፤ ኢሕራሟ በፊቷ ነውና። ጓንት መልበስም ለወንድም ለሴትም የተከለከለ መሆኑ።",
+    "ነጠላ ጫማ ላጣ ሰው ከቁርጭምጭሚት በታች ከቆረጣቸው ኹፎችን መልበስ የተፈቀደ መሆኑ።",
+    "ኢስላማዊው ሸሪዓ አንድ ዓይነት ልብስ በመወሰኑ ያለው ጥበብ።",
+    "የኢስላማዊው ሸሪዓ ቀላልነት።",
+    "ሶሐቦች አላህ መልካም ሥራቸውን ይውደድላቸውና ለእውቀት የነበራቸው ጉጉት።"
+   ],
+   "backSentences": [
+    "The question should be directed to what is meant to be known.",
+    "It is permissible to ask aloud in the mosque for a benefit.",
+    "The one asked, if he sees that the question is not fitting, should turn it and set it right toward the meaning sought, and pass over the question.",
+    "The things the one in ihram avoids of clothing are few and counted, while the permitted things are many; for this reason the Prophet, peace and blessings of Allah be upon him, turned the questioner's question about what the one in ihram wears to stating what he does not wear.",
+    "The eloquence of the Prophet, peace and blessings of Allah be upon him, and the excellence of his answer.",
+    "Forbidding the one in ihram to wear the shirt, turbans, trousers, hooded cloaks and leather socks, and what is besides them stays on the basic permission.",
+    "With the shirt and trousers he, peace be upon him, pointed to everything sewn; with turbans and hooded cloaks to everything that covers the head; and with leather socks to everything that covers the foot.",
+    "The prohibition of these garments is particular to the man; as for the woman, she may wear sewn clothing and cover the head.",
+    "What is forbidden is wearing these kinds in their form; if he uses them without wearing, such as wrapping himself with the shirt, there is no harm in it.",
+    "Forbidding the one in ihram to wear garments perfumed with saffron or wars, and the other kinds of perfume are judged by analogy with them.",
+    "The prohibition of the woman covering her face, because her ihram is in her face.",
+    "And the prohibition of wearing gloves, for male and female.",
+    "It is permissible to wear leather socks for one who has no sandals, if he cuts them below the ankles.",
+    "The wisdom of the Islamic law in assigning a single dress.",
+    "The ease of the Islamic law.",
+    "The eagerness of the Companions, may Allah be pleased with them, for knowledge."
+   ],
+   "backTranslation": "The question should be directed to what is meant to be known. It is permissible to ask aloud in the mosque for a benefit. The one asked, if he sees that the question is not fitting, should turn it and set it right toward the meaning sought, and pass over the question. The things the one in ihram avoids of clothing are few and counted, while the permitted things are many; for this reason the Prophet, peace and blessings of Allah be upon him, turned the questioner's question about what the one in ihram wears to stating what he does not wear. The eloquence of the Prophet, peace and blessings of Allah be upon him, and the excellence of his answer. Forbidding the one in ihram to wear the shirt, turbans, trousers, hooded cloaks and leather socks, and what is besides them stays on the basic permission. With the shirt and trousers he, peace be upon him, pointed to everything sewn; with turbans and hooded cloaks to everything that covers the head; and with leather socks to everything that covers the foot. The prohibition of these garments is particular to the man; as for the woman, she may wear sewn clothing and cover the head. What is forbidden is wearing these kinds in their form; if he uses them without wearing, such as wrapping himself with the shirt, there is no harm in it. Forbidding the one in ihram to wear garments perfumed with saffron or wars, and the other kinds of perfume are judged by analogy with them. The prohibition of the woman covering her face, because her ihram is in her face. And the prohibition of wearing gloves, for male and female. It is permissible to wear leather socks for one who has no sandals, if he cuts them below the ankles. The wisdom of the Islamic law in assigning a single dress. The ease of the Islamic law. The eagerness of the Companions, may Allah be pleased with them, for knowledge.",
+   "glossaryTerms": [
+    "s.masjid",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (benefit 7), given as the blessing formula, not the prayer",
+    "s.dhikr": "«الذكر» in benefit 12 is «the male» («على الذكر والأنثى»), not the remembrance of Allah: rendered by the plain word for «male»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4557:sharh",
+   "hadith": "4557",
+   "field": "sharh",
+   "ar": "يخبر صلى الله عليه وسلم عن رجال ما حبسهم عن الجهاد في سبيل الله عز وجل إلا المرض ونحوه من الأعذار، فيخبر أنه ما سار الغُزاة سيرا ولا قطعوا واديا ولا شِعبا إلا وكُتِبَ لهؤلاء ثواب ذلك العمل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4557",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በአላህ ዐዘ ወጀል መንገድ ከሚደረገው ጂሃድ ከበሽታና ከመሳሰሉት ምክንያቶች በስተቀር ምንም ስላላገዳቸው ሰዎች ይነግራሉ፤ ተዋጊዎቹ አንድም ጉዞ አልተጓዙም፣ ሸለቆም ሆነ የተራራ መተላለፊያ አላቋረጡም፣ ለእነዚህ ሰዎች የዚያ ሥራ ምንዳ የተጻፈላቸው ቢሆን እንጂ ብለው ይነግራሉ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በአላህ ዐዘ ወጀል መንገድ ከሚደረገው ጂሃድ ከበሽታና ከመሳሰሉት ምክንያቶች በስተቀር ምንም ስላላገዳቸው ሰዎች ይነግራሉ፤ ተዋጊዎቹ አንድም ጉዞ አልተጓዙም፣ ሸለቆም ሆነ የተራራ መተላለፊያ አላቋረጡም፣ ለእነዚህ ሰዎች የዚያ ሥራ ምንዳ የተጻፈላቸው ቢሆን እንጂ ብለው ይነግራሉ።",
+   "backSentences": [
+    "He, peace and blessings of Allah be upon him, tells of men whom nothing held back from jihad in the path of Allah, Mighty and Majestic, but illness and the like of excuses; and he tells that the fighters did not travel any journey nor cross a valley or a mountain pass except that the reward of that deed was written for these men."
+   ],
+   "backTranslation": "He, peace and blessings of Allah be upon him, tells of men whom nothing held back from jihad in the path of Allah, Mighty and Majestic, but illness and the like of excuses; and he tells that the fighters did not travel any journey nor cross a valley or a mountain pass except that the reward of that deed was written for these men.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4557:benefits",
+   "hadith": "4557",
+   "field": "benefits",
+   "ar": [
+    "من حبسه العذر كان كأولي الضرر.",
+    "أن من صحت نيته، وعزم على فعل عمل صالح وتركه لعذر، أن له مثل أجر فاعله.",
+    "ليس على أولي الضرر كالأعمى والمريض حرج."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4557",
+   "sentences": [
+    "በምክንያት የታገደ ሰው ልክ እንደ ጉዳተኞች ነው።",
+    "ኒያው ትክክል የሆነና መልካም ሥራ ለመሥራት ቆርጦ በምክንያት የተወው ሰው እንደ ሠሪው ያለ ምንዳ አለው።",
+    "እንደ ዓይነ ስውርና በሽተኛ ባሉ ጉዳተኞች ላይ ኃጢአት የለም።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "በምክንያት የታገደ ሰው ልክ እንደ ጉዳተኞች ነው።",
+    "ኒያው ትክክል የሆነና መልካም ሥራ ለመሥራት ቆርጦ በምክንያት የተወው ሰው እንደ ሠሪው ያለ ምንዳ አለው።",
+    "እንደ ዓይነ ስውርና በሽተኛ ባሉ ጉዳተኞች ላይ ኃጢአት የለም።"
+   ],
+   "backSentences": [
+    "Whoever is held back by an excuse is like those with a disability.",
+    "Whoever's intention is sound, and he resolves to do a righteous deed and leaves it because of an excuse, has the like of the reward of the one who does it.",
+    "There is no blame on those with a disability, such as the blind and the sick."
+   ],
+   "backTranslation": "Whoever is held back by an excuse is like those with a disability. Whoever's intention is sound, and he resolves to do a righteous deed and leaves it because of an excuse, has the like of the reward of the one who does it. There is no blame on those with a disability, such as the blind and the sick.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
