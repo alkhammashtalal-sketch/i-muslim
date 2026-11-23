@@ -3054,5 +3054,40 @@
   "hifz": "حفظ",
   "noPlan": "برنامهٔ حفظ خود را در برنامه بسازید",
   "noKhatma": "ختم خود را در برنامه شروع کنید"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "برای جهت دقیق‌تر، در تنظیمات، مکان را برای برنامهٔ «مسلم» روشن کنید.",
+  "notes.calibrate": "قطب‌نما نیاز به کالیبره‌شدن دارد؛ گوشی را چند بار در هوا به شکل ۸ حرکت دهید.",
+  "notes.metal": "خواندن دقیق نیست؛ از فلز و وسایل الکترونیکی دور شوید، سپس گوشی را به شکل ۸ حرکت دهید.",
+  "notes.flat": "گوشی را صاف نگه دارید و صفحهٔ آن رو به بالا باشد.",
+  "openSettings": "باز کردن تنظیمات",
+  "dismiss": "بستن یادداشت",
+  "aria": "{qibla}، {deg}. {state}قطب‌نمای قبله را باز می‌کند.",
+  "turnRightBy": "گوشی را {d}° به راست بچرخانید. ",
+  "turnLeftBy": "گوشی را {d}° به چپ بچرخانید. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "صفحه را ورق بزنید",
+  "widget.page.kind": "ویجت",
+  "widget.page.item": "محتوا",
+  "widget.page.step": "گام",
+  "widget.adhkar.category": "اذکار",
+  "widget.adhkar.config.title": "اذکار",
+  "widget.adhkar.config.desc": "اذکاری را که می‌خواهید نشان داده شود انتخاب کنید و به ترتیب دلخواه بچینید.",
+  "widget.adhkar.config.cats": "اذکار، به ترتیب",
+  "adhkarWidget.countLabel": "{n} بار"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "میراث عرب و مسلمانان",
+  "kinds.name": "نام عربی ستاره و معنای آن",
+  "kinds.record": "آنچه ستاره‌شناسان مسلمان ثبت کرده‌اند",
+  "kinds.direction": "نزد عرب‌ها: جهت",
+  "kinds.season": "نزد عرب‌ها: زمان‌ها و فصل‌ها",
+  "source": "منبع",
+  "page": "صفحهٔ کتاب",
+  "aboutSource": "دربارهٔ این کتاب",
+  "anwaTitle": "حدیثی دربارهٔ نسبت دادن باران به ستارگان",
+  "hadithRef": "{attribution}، {grade}، HadeethEnc شمارهٔ {id}",
+  "openHadith": "گشودن حدیث"
  }
 }

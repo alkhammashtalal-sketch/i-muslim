@@ -3045,5 +3045,40 @@
   "hifz": "การท่องจำ",
   "noPlan": "สร้างแผนการท่องจำในแอป",
   "noKhatma": "เริ่มคอตัมในแอป"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "เพื่อทิศทางที่แม่นยำขึ้น เปิดตำแหน่งสำหรับแอปมุสลิมในการตั้งค่า",
+  "notes.calibrate": "เข็มทิศต้องปรับเทียบ: ขยับโทรศัพท์ในอากาศเป็นรูปเลข 8 สักสองสามครั้ง",
+  "notes.metal": "ค่าที่อ่านได้ยังไม่แม่นยำ: ออกห่างจากโลหะและอุปกรณ์อิเล็กทรอนิกส์ แล้วขยับโทรศัพท์เป็นรูปเลข 8",
+  "notes.flat": "ถือโทรศัพท์ให้ราบ หน้าจอหงายขึ้น",
+  "openSettings": "เปิดการตั้งค่า",
+  "dismiss": "ปิดข้อความ",
+  "aria": "{qibla}, {deg}. {state}เปิดเข็มทิศกิบลัต",
+  "turnRightBy": "หมุนโทรศัพท์ของคุณ {d}° ไปทางขวา ",
+  "turnLeftBy": "หมุนโทรศัพท์ของคุณ {d}° ไปทางซ้าย "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "พลิกหน้า",
+  "widget.page.kind": "วิดเจ็ต",
+  "widget.page.item": "รายการ",
+  "widget.page.step": "ขั้นตอน",
+  "widget.adhkar.category": "อัซการ",
+  "widget.adhkar.config.title": "อัซการ",
+  "widget.adhkar.config.desc": "เลือกอัซการที่ต้องการแสดง และจัดเรียงตามที่คุณต้องการ",
+  "widget.adhkar.config.cats": "อัซการ เรียงตามลำดับ",
+  "adhkarWidget.countLabel": "{n} ครั้ง"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "มรดกของชาวอาหรับและมุสลิม",
+  "kinds.name": "ชื่อภาษาอาหรับของดวงดาวและความหมาย",
+  "kinds.record": "สิ่งที่นักดาราศาสตร์มุสลิมบันทึกไว้",
+  "kinds.direction": "ในหมู่ชาวอาหรับ: ทิศทาง",
+  "kinds.season": "ในหมู่ชาวอาหรับ: เวลาและฤดูกาล",
+  "source": "แหล่งที่มา",
+  "page": "หน้าของหนังสือ",
+  "aboutSource": "เกี่ยวกับหนังสือเล่มนี้",
+  "anwaTitle": "ฮะดีษเรื่องการยกการตกของฝนให้แก่ดวงดาว",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc หมายเลข {id}",
+  "openHadith": "เปิดฮะดีษ"
  }
 }

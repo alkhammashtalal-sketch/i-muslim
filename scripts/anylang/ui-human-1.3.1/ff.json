@@ -3581,5 +3581,40 @@
   "hifz": "Jaŋtagol",
   "noPlan": "Feewnu porogaraam jaŋtagol maa e jaaɓngal ngal",
   "noKhatma": "Fuɗɗo timmingol maa e jaaɓngal ngal"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "Ngam ɗowdi ɓurndi laaɓtude, huɓɓin Nokku ngam jaaɓngal Muslim e Teelte.",
+  "notes.calibrate": "Kompaas oo ina sokli feewnugol: dirtin telefoŋ oo e mbaydi 8 laabi seeɗa.",
+  "notes.metal": "Kompaas oo laaɓtaaki jooni: woɗɗin telefoŋ oo e njamndi e kaɓirɗe, refti dirtin mo e mbaydi 8.",
+  "notes.flat": "Jogo telefoŋ oo ɗaaƴinaaɗo, yaynirde mum ina ndaari to dow.",
+  "openSettings": "Uddit Teelte",
+  "dismiss": "Uddu tinndinol ngol",
+  "aria": "{qibla}, {deg}. {state}Ina uddita kompaas qibla.",
+  "turnRightBy": "Yiilir telefoŋ maa {d}° to ñaamo. ",
+  "turnLeftBy": "Yiilir telefoŋ maa {d}° to nano. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "Waylu hello",
+  "widget.page.kind": "Widsee",
+  "widget.page.item": "Binndol",
+  "widget.page.step": "Ɓennunde walla garoyde",
+  "widget.adhkar.category": "Jikruuji",
+  "widget.adhkar.config.title": "Jikruuji",
+  "widget.adhkar.config.desc": "Suɓo jikruuji ɗi feeñata, feewnu doggol majji no njiɗ-ɗaa.",
+  "widget.adhkar.config.cats": "Jikruuji e doggol mum",
+  "adhkarWidget.countLabel": "Laabi {n}"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "Ndonu Aarabuuɓe e juulɓe",
+  "kinds.name": "Innde Aarabeere e maana mum",
+  "kinds.record": "Ko ganduɓe juulɓe mbinndi fii hoodere ndee",
+  "kinds.direction": "E Aarabuuɓe: ɗowdi",
+  "kinds.season": "E Aarabuuɓe: waktuuji e sahaaji hitaande",
+  "source": "Iwdi",
+  "page": "Hello deftere ndee",
+  "aboutSource": "Fii ndee deftere",
+  "anwaTitle": "Hadiis fii wiyde ko koode addi toɓo",
+  "hadithRef": "{attribution}, {grade}, Ensiklopedi Hadiisaaji Annabi Piraaɗi, tonngoode {id}",
+  "openHadith": "Uddit hadiis on"
  }
 }

@@ -3566,5 +3566,40 @@
 "hifz": "암기",
 "noPlan": "앱에서 암기 계획을 세우세요",
 "noKhatma": "앱에서 나의 완독을 시작하세요"
+},
+"web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+"notes.location": "더 정확한 방향을 위해 설정에서 «무슬림» 앱의 위치를 켜세요.",
+"notes.calibrate": "나침반을 보정해야 합니다. 휴대폰을 공중에서 8 모양으로 몇 번 움직이세요.",
+"notes.metal": "읽은 값이 정확하지 않습니다. 금속이나 전자기기에서 떨어진 뒤 휴대폰을 8 모양으로 움직이세요.",
+"notes.flat": "휴대폰을 평평하게 들고, 화면이 위를 향하게 하세요.",
+"openSettings": "설정 열기",
+"dismiss": "메모 닫기",
+"aria": "{qibla}, {deg}. {state}키블라 나침반을 엽니다.",
+"turnRightBy": "휴대폰을 {d}° 오른쪽으로 돌리세요. ",
+"turnLeftBy": "휴대폰을 {d}° 왼쪽으로 돌리세요. "
+},
+"web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+"widget.page.turn.title": "페이지 넘기기",
+"widget.page.kind": "위젯",
+"widget.page.item": "항목",
+"widget.page.step": "단계",
+"widget.adhkar.category": "아드카르",
+"widget.adhkar.config.title": "아드카르",
+"widget.adhkar.config.desc": "보여 줄 아드카르를 고르고, 원하는 순서로 배열하세요.",
+"widget.adhkar.config.cats": "아드카르, 순서대로",
+"adhkarWidget.countLabel": "{n}회"
+},
+"web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+"title": "아랍과 무슬림의 유산",
+"kinds.name": "별의 아랍어 이름과 그 뜻",
+"kinds.record": "무슬림 천문학자들이 기록한 내용",
+"kinds.direction": "아랍인들에게: 방향",
+"kinds.season": "아랍인들에게: 때와 계절",
+"source": "출처",
+"page": "책의 쪽",
+"aboutSource": "이 책에 대해",
+"anwaTitle": "비를 별에 돌리는 것에 관한 하디스",
+"hadithRef": "{attribution}, {grade}, HadeethEnc 번호 {id}",
+"openHadith": "하디스 열기"
 }
 }

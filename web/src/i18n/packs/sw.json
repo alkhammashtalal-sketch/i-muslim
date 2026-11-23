@@ -3108,5 +3108,40 @@
   "hifz": "Kuhifadhi",
   "noPlan": "Tengeneza mpango wako wa kuhifadhi kwenye programu",
   "noKhatma": "Anza khitima yako kwenye programu"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "Kwa mwelekeo sahihi zaidi, washa Mahali kwa programu ya Muslim katika Mipangilio.",
+  "notes.calibrate": "Dira inahitaji kusawazishwa: sogeza simu hewani mara kadhaa kwa umbo la namba 8.",
+  "notes.metal": "Usomaji si sahihi: ondoka mbali na metali na vifaa vya kielektroniki, kisha sogeza simu kwa umbo la namba 8.",
+  "notes.flat": "Shika simu bapa, skrini ikitazama juu.",
+  "openSettings": "Fungua Mipangilio",
+  "dismiss": "Funga kidokezo",
+  "aria": "{qibla}, {deg}. {state}Inafungua dira ya kibla.",
+  "turnRightBy": "Geuza simu yako {d}° kulia. ",
+  "turnLeftBy": "Geuza simu yako {d}° kushoto. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "Geuza ukurasa",
+  "widget.page.kind": "Wijeti",
+  "widget.page.item": "Kipengee",
+  "widget.page.step": "Hatua",
+  "widget.adhkar.category": "Adhkari",
+  "widget.adhkar.config.title": "Adhkari",
+  "widget.adhkar.config.desc": "Chagua adhkari za kuonyesha na uzipange upendavyo.",
+  "widget.adhkar.config.cats": "Adhkari, kwa mpangilio",
+  "adhkarWidget.countLabel": "mara {n}"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "Urithi wa Waarabu na Waislamu",
+  "kinds.name": "Jina la Kiarabu la nyota na maana yake",
+  "kinds.record": "Walichorekodi wanaastronomia Waislamu",
+  "kinds.direction": "Miongoni mwa Waarabu: mwelekeo",
+  "kinds.season": "Miongoni mwa Waarabu: nyakati na misimu",
+  "source": "Chanzo",
+  "page": "Ukurasa wa kitabu",
+  "aboutSource": "Kuhusu kitabu hiki",
+  "anwaTitle": "Hadithi kuhusu kuhusisha mvua na nyota",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc namba {id}",
+  "openHadith": "Fungua hadithi"
  }
 }

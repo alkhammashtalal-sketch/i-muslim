@@ -3063,5 +3063,40 @@
   "hifz": "മനഃപാഠം",
   "noPlan": "ആപ്പിൽ നിങ്ങളുടെ മനഃപാഠ പദ്ധതി ഉണ്ടാക്കുക",
   "noKhatma": "ആപ്പിൽ നിങ്ങളുടെ ഖത്മ് തുടങ്ങുക"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "കൂടുതൽ കൃത്യമായ ദിശയ്ക്കായി, ക്രമീകരണങ്ങളിൽ «മുസ്‌ലിം» ആപ്പിനായി സ്ഥാനം ഓൺ ചെയ്യുക.",
+  "notes.calibrate": "കോമ്പസ് കാലിബ്രേറ്റ് ചെയ്യേണ്ടതുണ്ട്: ഫോൺ വായുവിൽ 8 ന്റെ ആകൃതിയിൽ കുറച്ചു തവണ ചലിപ്പിക്കുക.",
+  "notes.metal": "റീഡിങ് കൃത്യമല്ല: ലോഹങ്ങളിൽ നിന്നും ഇലക്ട്രോണിക് ഉപകരണങ്ങളിൽ നിന്നും മാറുക, പിന്നീട് ഫോൺ 8 ന്റെ ആകൃതിയിൽ ചലിപ്പിക്കുക.",
+  "notes.flat": "ഫോൺ നിരപ്പായി പിടിക്കുക, സ്ക്രീൻ മുകളിലേക്ക് ആയിരിക്കട്ടെ.",
+  "openSettings": "ക്രമീകരണങ്ങൾ തുറക്കുക",
+  "dismiss": "കുറിപ്പ് അടയ്ക്കുക",
+  "aria": "{qibla}, {deg}. {state}ഖിബ്‌ല കോമ്പസ് തുറക്കുന്നു.",
+  "turnRightBy": "നിങ്ങളുടെ ഫോൺ {d}° വലത്തേക്ക് തിരിക്കുക. ",
+  "turnLeftBy": "നിങ്ങളുടെ ഫോൺ {d}° ഇടത്തേക്ക് തിരിക്കുക. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "പേജ് മറിക്കുക",
+  "widget.page.kind": "വിജറ്റ്",
+  "widget.page.item": "ഉള്ളടക്കം",
+  "widget.page.step": "ഘട്ടം",
+  "widget.adhkar.category": "അദ്കാർ",
+  "widget.adhkar.config.title": "അദ്കാർ",
+  "widget.adhkar.config.desc": "കാണിക്കേണ്ട അദ്കാർ തിരഞ്ഞെടുത്ത് ഇഷ്ടമുള്ള ക്രമത്തിൽ ക്രമീകരിക്കുക.",
+  "widget.adhkar.config.cats": "അദ്കാർ, ക്രമത്തിൽ",
+  "adhkarWidget.countLabel": "{n} തവണ"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "അറബ്, മുസ്‌ലിം പൈതൃകം",
+  "kinds.name": "നക്ഷത്രത്തിന്റെ അറബി പേരും അർഥവും",
+  "kinds.record": "മുസ്‌ലിം വാനശാസ്ത്രജ്ഞർ രേഖപ്പെടുത്തിയത്",
+  "kinds.direction": "അറബികളുടെ ഇടയിൽ: ദിശ",
+  "kinds.season": "അറബികളുടെ ഇടയിൽ: സമയങ്ങളും കാലങ്ങളും",
+  "source": "ഉറവിടം",
+  "page": "പുസ്തകത്തിലെ പേജ്",
+  "aboutSource": "ഈ പുസ്തകത്തെക്കുറിച്ച്",
+  "anwaTitle": "മഴയെ നക്ഷത്രങ്ങളിലേക്ക് ചേർക്കുന്നതിനെക്കുറിച്ചുള്ള ഒരു ഹദീസ്",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc നമ്പർ {id}",
+  "openHadith": "ഹദീസ് തുറക്കുക"
  }
 }

@@ -3586,5 +3586,40 @@
   "hifz": "Tirimsua",
   "noPlan": "Yɛ wo tirimsua nhyehyɛeɛ wɔ app no mu",
   "noKhatma": "Fi wo khatma ase wɔ app no mu"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "Sɛ wopɛ kwan a ɛyɛ pɛ a, bue Beaeɛ ma Muslim app wɔ Nhyehyɛeɛ mu.",
+  "notes.calibrate": "Ɛsɛ sɛ wɔtew kompas no: fa fon no yɛ 8 mfonini wɔ wim mpɛn kakra.",
+  "notes.metal": "Akenkan no nyɛ pɛ: twe firi dade ne electronic nneɛma ho, afei fa fon no yɛ 8 mfonini.",
+  "notes.flat": "Kura fon no tɛtrɛɛ, skrin no nkyerɛ soro.",
+  "openSettings": "Bue Nhyehyɛeɛ",
+  "dismiss": "To nkyerɛwee no mu",
+  "aria": "{qibla}, {deg}. {state}Ɛbue qibla kompas no.",
+  "turnRightBy": "Dane wo fon no {d}° kɔ nifa. ",
+  "turnLeftBy": "Dane wo fon no {d}° kɔ benkum. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "Dane krataafa no",
+  "widget.page.kind": "Widget",
+  "widget.page.item": "Deɛ ɛwɔ mu",
+  "widget.page.step": "Deɛ atwam anaa deɛ ɛdi so",
+  "widget.adhkar.category": "Adhkar",
+  "widget.adhkar.config.title": "Adhkar",
+  "widget.adhkar.config.desc": "Paw adhkar a wopɛ sɛ ɛbɛda adi no, na hyehyɛ wɔn sɛdeɛ wopɛ.",
+  "widget.adhkar.config.cats": "Adhkar, sɛdeɛ wɔhyehyɛ no",
+  "adhkarWidget.countLabel": "mpɛn {n}"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "Arab ne Muslim agyapadeɛ",
+  "kinds.name": "Arabik din ne ne nkyerɛaseɛ",
+  "kinds.record": "Deɛ Muslim nsoromma adesua nyansafo kyerɛwee",
+  "kinds.direction": "Arabfo mu: kwan",
+  "kinds.season": "Arabfo mu: mmerɛ ne afe no mmerɛ",
+  "source": "Fibea",
+  "page": "Nwoma no krataafa",
+  "aboutSource": "Ɛfa nwoma yi ho",
+  "anwaTitle": "Hadisi a ɛfa nsuo tɔ a wɔde fa nsoromma ho",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc nɔma {id}",
+  "openHadith": "Bue hadisi no"
  }
 }

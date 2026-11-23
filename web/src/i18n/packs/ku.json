@@ -3056,5 +3056,40 @@
   "hifz": "لەبەرکردن",
   "noPlan": "پلانی لەبەرکردنت لە ئەپەکەدا دروست بکە",
   "noKhatma": "خەتمەکەت لە ئەپەکەدا دەست پێ بکە"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "بۆ ئاراستەی وردتر، لە ڕێکخستنەکان شوێن بۆ ئەپی «مسلم» چالاک بکە.",
+  "notes.calibrate": "قیبلەنما پێویستی بە ڕاستکردنەوە هەیە؛ مۆبایلەکە چەند جارێک لە هەوادا لە شێوەی ژمارەی ٨ بجوڵێنە.",
+  "notes.metal": "خوێندنەوەکە وردە نییە؛ لە کانزا و ئامێرە ئەلیکترۆنییەکان دوور بکەوەرەوە، پاشان مۆبایلەکە لە شێوەی ٨ بجوڵێنە.",
+  "notes.flat": "مۆبایلەکە بە تەختی بگرە، شاشەکەی بەرەو سەرەوە بێت.",
+  "openSettings": "ڕێکخستنەکان بکەرەوە",
+  "dismiss": "تێبینییەکە دابخە",
+  "aria": "{qibla}، {deg}. {state}قیبلەنمای قیبلە دەکاتەوە.",
+  "turnRightBy": "مۆبایلەکەت {d}° بۆ لای ڕاست بسووڕێنە. ",
+  "turnLeftBy": "مۆبایلەکەت {d}° بۆ لای چەپ بسووڕێنە. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "لاپەڕە هەڵبدەوە",
+  "widget.page.kind": "ویجێت",
+  "widget.page.item": "ناوەڕۆک",
+  "widget.page.step": "هەنگاو",
+  "widget.adhkar.category": "زیکرەکان",
+  "widget.adhkar.config.title": "زیکرەکان",
+  "widget.adhkar.config.desc": "ئەو زیکرانە هەڵبژێرە کە دەتەوێت پیشانی بدرێن، و بە ڕیزبەندی خۆت ڕیزیان بکە.",
+  "widget.adhkar.config.cats": "زیکرەکان، بە ڕیز",
+  "adhkarWidget.countLabel": "{n} جار"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "میراتی عەرەب و موسوڵمانان",
+  "kinds.name": "ناوی عەرەبی و واتاکەی",
+  "kinds.record": "ئەوەی ئەستێرەناسە موسوڵمانەکان تۆماریان کردووە",
+  "kinds.direction": "لای عەرەبەکان: ئاراستە",
+  "kinds.season": "لای عەرەبەکان: کات و وەرزەکان",
+  "source": "سەرچاوە",
+  "page": "لاپەڕەی کتێب",
+  "aboutSource": "دەربارەی ئەم کتێبە",
+  "anwaTitle": "حەدیسێک دەربارەی نسبەت دانی باران بە ئەستێرەکان",
+  "hadithRef": "{attribution}، {grade}، HadeethEnc ژمارە {id}",
+  "openHadith": "حەدیسەکە بکەرەوە"
  }
 }

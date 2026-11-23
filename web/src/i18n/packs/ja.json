@@ -3040,5 +3040,40 @@
   "hifz": "暗記",
   "noPlan": "アプリで暗記計画を作成",
   "noKhatma": "アプリでハトムを始める"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "より正確な方角を得るには、設定で「ムスリム」アプリの位置情報をオンにしてください。",
+  "notes.calibrate": "コンパスの調整が必要です。スマートフォンを空中で数回、8の字を描くように動かしてください。",
+  "notes.metal": "表示が正確ではありません。金属や電子機器から離れてから、スマートフォンを8の字に動かしてください。",
+  "notes.flat": "スマートフォンを水平に持ち、画面を上に向けてください。",
+  "openSettings": "設定を開く",
+  "dismiss": "メモを閉じる",
+  "aria": "{qibla}、{deg}。{state}キブラのコンパスを開きます。",
+  "turnRightBy": "スマートフォンを{d}°右に回してください。 ",
+  "turnLeftBy": "スマートフォンを{d}°左に回してください。 "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "ページをめくる",
+  "widget.page.kind": "ウィジェット",
+  "widget.page.item": "項目",
+  "widget.page.step": "ステップ",
+  "widget.adhkar.category": "ズィクル",
+  "widget.adhkar.config.title": "ズィクル",
+  "widget.adhkar.config.desc": "表示するズィクルを選び、好きな順に並べてください。",
+  "widget.adhkar.config.cats": "ズィクル（順番どおり）",
+  "adhkarWidget.countLabel": "{n}回"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "アラブとムスリムの遺産",
+  "kinds.name": "星のアラビア語名とその意味",
+  "kinds.record": "ムスリムの天文学者が記録したこと",
+  "kinds.direction": "アラブでは：方角",
+  "kinds.season": "アラブでは：季節と時期",
+  "source": "出典",
+  "page": "書籍のページ",
+  "aboutSource": "この本について",
+  "anwaTitle": "雨を星に帰することについてのハディース",
+  "hadithRef": "{attribution}、{grade}、HadeethEnc 番号 {id}",
+  "openHadith": "ハディースを開く"
  }
 }

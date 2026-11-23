@@ -26,14 +26,21 @@
    "web/src/i18n#STRINGS/appName",
    "web/src/i18n#STRINGS/assistant",
    "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS/dir",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
    "web/src/native/alarm-strings.ts#ALARM_TEXT/section",
    "web/src/native/alert-strings.ts#ALERT_TEXT/minutes",
    "web/src/native/android/hijri-names.ts#HIJRI_NAMES/short.0",
    "web/src/native/android/hijri-names.ts#HIJRI_NAMES/short.1",
    "web/src/native/android/hijri-names.ts#HIJRI_NAMES/short.8",
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/",
+   "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS/widget.page.kind",
    "web/src/native/widget-strings.ts#WIDGET_STRINGS/sunan.comma",
+   "web/src/quran/qiraat-strings.ts#QIRAAT/hafs",
    "web/src/v2/cards/strings.ts#CARDS/iznik",
+   "web/src/v2/cards/strings.ts#CARDS/mihrab",
    "web/src/v2/cards/strings.ts#CARDS/navCard",
+   "web/src/v2/cards/strings.ts#CARDS/snap",
    "web/src/v2/daily/strings-fasting.ts#FAST/join",
    "web/src/v2/daily/strings-today.ts#TODAY/dayLabel",
    "web/src/v2/daily/strings-today.ts#TODAY/iftar",
@@ -50,13 +57,7 @@
    "web/src/v2/reading/strings.ts#READING/filterLabel",
    "web/src/v2/reading/strings.ts#READING/hizbN",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
-   "web/src/verify/strings.ts#VERIFY/ours",
-   "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
-   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
-   "web/src/quran/qiraat-strings.ts#QIRAAT/hafs",
-   "web/src/v2/cards/strings.ts#CARDS/mihrab",
-   "web/src/v2/cards/strings.ts#CARDS/snap",
-   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
+   "web/src/verify/strings.ts#VERIFY/ours"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -3100,5 +3101,40 @@
   "hifz": "Učenje napamet",
   "noPlan": "Napravite plan učenja napamet u aplikaciji",
   "noKhatma": "Započnite hatmu u aplikaciji"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "Za preciznije određivanje smjera uključite Lokaciju za aplikaciju Muslim u Postavkama.",
+  "notes.calibrate": "Kompas treba kalibrirati: nekoliko puta pomjerite telefon u zraku u obliku broja 8.",
+  "notes.metal": "Očitanje nije tačno: udaljite se od metala i elektronskih uređaja, pa pomjerite telefon u obliku broja 8.",
+  "notes.flat": "Držite telefon ravno, ekranom prema gore.",
+  "openSettings": "Otvori Postavke",
+  "dismiss": "Zatvori napomenu",
+  "aria": "{qibla}, {deg}. {state}Otvara kompas za kiblu.",
+  "turnRightBy": "Okrenite telefon {d}° udesno. ",
+  "turnLeftBy": "Okrenite telefon {d}° ulijevo. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "Okreni stranicu",
+  "widget.page.kind": "Widget",
+  "widget.page.item": "Sadržaj",
+  "widget.page.step": "Korak",
+  "widget.adhkar.category": "Zikri",
+  "widget.adhkar.config.title": "Zikri",
+  "widget.adhkar.config.desc": "Izaberite zikre koje želite prikazati i poredajte ih kako želite.",
+  "widget.adhkar.config.cats": "Zikri, po redu",
+  "adhkarWidget.countLabel": "{n} puta"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "Arapska i muslimanska baština",
+  "kinds.name": "Arapski naziv i njegovo značenje",
+  "kinds.record": "Šta su muslimanski astronomi zabilježili",
+  "kinds.direction": "Kod Arapa: smjer",
+  "kinds.season": "Kod Arapa: doba i godišnja doba",
+  "source": "Izvor",
+  "page": "Stranica knjige",
+  "aboutSource": "O ovoj knjizi",
+  "anwaTitle": "Hadis o pripisivanju kiše zvijezdama",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc br. {id}",
+  "openHadith": "Otvori hadis"
  }
 }

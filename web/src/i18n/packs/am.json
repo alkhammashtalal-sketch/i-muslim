@@ -3055,5 +3055,40 @@
   "hifz": "ሒፍዝ",
   "noPlan": "በመተግበሪያው ውስጥ የሒፍዝ ዕቅድዎን ያዘጋጁ",
   "noKhatma": "በመተግበሪያው ውስጥ ኸትሜዎን ይጀምሩ"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "ለበለጠ ትክክለኛ አቅጣጫ፣ በቅንብሮች ውስጥ ለ«ሙስሊም» መተግበሪያ አካባቢን ያብሩ።",
+  "notes.calibrate": "ኮምፓሱ መስተካከል ያስፈልገዋል፤ ስልኩን በአየር ላይ ቁጥር 8 በሚመስል መልኩ ጥቂት ጊዜ ያንቀሳቅሱ።",
+  "notes.metal": "ንባቡ ትክክል አይደለም፤ ከብረቶችና ከኤሌክትሮኒክስ መሣሪያዎች ይራቁ፣ ከዚያም ስልኩን በቁጥር 8 ቅርጽ ያንቀሳቅሱ።",
+  "notes.flat": "ስልኩን ጠፍጣፋ ይያዙ፣ ማያው ወደ ላይ ይሁን።",
+  "openSettings": "ቅንብሮችን ክፈት",
+  "dismiss": "ማስታወሻውን ዝጋ",
+  "aria": "{qibla}፣ {deg}። {state}የቂብላ ኮምፓስን ይከፍታል።",
+  "turnRightBy": "ስልክዎን {d}° ወደ ቀኝ ያዙሩ። ",
+  "turnLeftBy": "ስልክዎን {d}° ወደ ግራ ያዙሩ። "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "ገጹን ገልብጥ",
+  "widget.page.kind": "ዊጀት",
+  "widget.page.item": "ይዘት",
+  "widget.page.step": "ደረጃ",
+  "widget.adhkar.category": "አዝካር",
+  "widget.adhkar.config.title": "አዝካር",
+  "widget.adhkar.config.desc": "የሚታዩትን አዝካሮች ይምረጡ እና በሚፈልጉት ቅደም ተከተል ያስቀምጧቸው።",
+  "widget.adhkar.config.cats": "አዝካሮች፣ በቅደም ተከተል",
+  "adhkarWidget.countLabel": "{n} ጊዜ"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "የዐረብና የሙስሊም ቅርስ",
+  "kinds.name": "የዐረብኛ ስሙና ትርጉሙ",
+  "kinds.record": "ሙስሊም የሥነ ፈለክ ሊቃውንት የመዘገቡት",
+  "kinds.direction": "በዐረቦች ዘንድ፡ አቅጣጫ",
+  "kinds.season": "በዐረቦች ዘንድ፡ ጊዜያትና ወቅቶች",
+  "source": "ምንጭ",
+  "page": "የመጽሐፉ ገጽ",
+  "aboutSource": "ስለዚህ መጽሐፍ",
+  "anwaTitle": "ዝናብን ለከዋክብት ስለ መስጠት የተነገረ ሐዲሥ",
+  "hadithRef": "{attribution}፣ {grade}፣ HadeethEnc ቁጥር {id}",
+  "openHadith": "ሐዲሡን ክፈት"
  }
 }

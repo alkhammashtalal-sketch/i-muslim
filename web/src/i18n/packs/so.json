@@ -26,6 +26,7 @@
    "web/src/i18n#STRINGS/assistant",
    "web/src/i18n#STRINGS/tafsirMuyassar",
    "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS/dir",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
    "web/src/native/android/hijri-names.ts#HIJRI_NAMES/long.1",
    "web/src/native/android/hijri-names.ts#HIJRI_NAMES/long.6",
    "web/src/native/android/hijri-names.ts#HIJRI_NAMES/short.1",
@@ -36,12 +37,19 @@
    "web/src/native/android/hijri-names.ts#HIJRI_NAMES/short.6",
    "web/src/native/android/hijri-names.ts#HIJRI_NAMES/short.8",
    "web/src/native/android/hijri-names.ts#HIJRI_NAMES/short.9",
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/",
+   "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS/widget.page.kind",
    "web/src/native/widget-strings.ts#WIDGET_STRINGS/names.ctlQibla.name",
    "web/src/native/widget-strings.ts#WIDGET_STRINGS/sunan.comma",
    "web/src/v2/answer/strings.ts#ANSWER/muyassar",
    "web/src/v2/answer/strings.ts#ANSWER/srcMuyassar",
    "web/src/v2/cards/strings.ts#CARDS/iznik",
+   "web/src/v2/cards/strings.ts#CARDS/nastaliq",
    "web/src/v2/cards/strings.ts#CARDS/navCard",
+   "web/src/v2/cards/strings.ts#CARDS/ruqaa",
+   "web/src/v2/cards/strings.ts#CARDS/snap",
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
+   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
    "web/src/v2/cards/strings.ts#CARDS/zellige",
    "web/src/v2/daily/strings-fasting.ts#FAST/join",
    "web/src/v2/daily/strings-today.ts#TODAY/appleMapsLink",
@@ -63,14 +71,7 @@
    "web/src/v2/reading/strings.ts#READING/muyassar",
    "web/src/v2/reading/strings.ts#READING/srcMuyassar",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
-   "web/src/verify/strings.ts#VERIFY/ours",
-   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
-   "web/src/v2/cards/strings.ts#CARDS/ruqaa",
-   "web/src/v2/cards/strings.ts#CARDS/nastaliq",
-   "web/src/v2/cards/strings.ts#CARDS/snap",
-   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
-   "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
-   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
+   "web/src/verify/strings.ts#VERIFY/ours"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -3100,5 +3101,40 @@
   "hifz": "Xifdi",
   "noPlan": "Qorshahaaga xifdiga app-ka ku samee",
   "noKhatma": "Khatmigaaga app-ka ku bilow"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "Si aad u hesho jihada saxda ah, daaji Goobta app-ka Muslim ee Dejinta.",
+  "notes.calibrate": "Jihada waa in la kala saaraa: telefoonka hawada ku dhaq dhaq 8 marar yar, qaabka lambarka 8.",
+  "notes.metal": "Akhrinta ma saxna: ka fogaad birta iyo qalabka elektaroonigga ah, kadibna telefoonka qaabka 8 ku dhaq.",
+  "notes.flat": "Telefoonka siman gacanta ku hay, shaashaddu kor u eg tahay.",
+  "openSettings": "Fur Dejinta",
+  "dismiss": "Xir qoraalka",
+  "aria": "{qibla}, {deg}. {state}Wuxuu furayaa jihada qiblada.",
+  "turnRightBy": "Telefoonkaaga u wareeji {d}° midig. ",
+  "turnLeftBy": "Telefoonkaaga u wareeji {d}° bidix. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "Bogga soo rog",
+  "widget.page.kind": "Widget",
+  "widget.page.item": "Waxa ku jira",
+  "widget.page.step": "Tallaabo",
+  "widget.adhkar.category": "Adkaarta",
+  "widget.adhkar.config.title": "Adkaarta",
+  "widget.adhkar.config.desc": "Dooro adkaarta aad rabto in la muujiyo oo u dhig sida aad jeclaato.",
+  "widget.adhkar.config.cats": "Adkaarta, si isdaba joog ah",
+  "adhkarWidget.countLabel": "{n} jeer"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "Dhaxalka Carabta iyo Muslimiinta",
+  "kinds.name": "Magaca Carabiga ee xiddigga iyo macnaheeda",
+  "kinds.record": "Waxa ay qoreen aqoonyahannada Muslimiinta ah ee xiddigaha",
+  "kinds.direction": "Carabta dhexdooda: jihada",
+  "kinds.season": "Carabta dhexdooda: waqtiyada iyo xilliyada",
+  "source": "Isha",
+  "page": "Bogga buugga",
+  "aboutSource": "Buugan ku saabsan",
+  "anwaTitle": "Xadiis ku saabsan in roobka xiddigaha loo nisbeeyo",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc lambarka {id}",
+  "openHadith": "Fur xadiiska"
  }
 }

@@ -3063,5 +3063,40 @@
   "hifz": "மனனம்",
   "noPlan": "செயலியில் உங்கள் மனனத் திட்டத்தை உருவாக்குங்கள்",
   "noKhatma": "செயலியில் உங்கள் கத்தமைத் தொடங்குங்கள்"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "சரியான திசைக்காக, அமைப்புகளில் «முஸ்லிம்» செயலிக்கான இருப்பிடத்தை இயக்கவும்.",
+  "notes.calibrate": "திசைகாட்டியை அளவீடு செய்ய வேண்டும்: ஃபோனை காற்றில் 8 என்ற எண் வடிவில் சில முறை அசைக்கவும்.",
+  "notes.metal": "வாசிப்பு சரியாக இல்லை: உலோகங்கள் மற்றும் மின்னணு சாதனங்களிலிருந்து விலகி, பிறகு ஃபோனை 8 வடிவில் அசைக்கவும்.",
+  "notes.flat": "ஃபோனை தட்டையாகப் பிடித்து, திரை மேல் நோக்கி இருக்கட்டும்.",
+  "openSettings": "அமைப்புகளைத் திற",
+  "dismiss": "குறிப்பை மூடு",
+  "aria": "{qibla}, {deg}. {state}கிப்லா திசைகாட்டியைத் திறக்கும்.",
+  "turnRightBy": "உங்கள் ஃபோனை {d}° வலப்புறம் திருப்புக. ",
+  "turnLeftBy": "உங்கள் ஃபோனை {d}° இடப்புறம் திருப்புக. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "பக்கத்தைத் திருப்பு",
+  "widget.page.kind": "விட்ஜெட்",
+  "widget.page.item": "உள்ளடக்கம்",
+  "widget.page.step": "படி",
+  "widget.adhkar.category": "அத்கார்",
+  "widget.adhkar.config.title": "அத்கார்",
+  "widget.adhkar.config.desc": "காட்ட விரும்பும் அத்காரைத் தேர்ந்தெடுத்து உங்கள் விருப்பப்படி வரிசைப்படுத்துங்கள்.",
+  "widget.adhkar.config.cats": "அத்கார், வரிசையாக",
+  "adhkarWidget.countLabel": "{n} முறை"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "அரபு மற்றும் முஸ்லிம் பாரம்பரியம்",
+  "kinds.name": "அரபுப் பெயரும் அதன் பொருளும்",
+  "kinds.record": "முஸ்லிம் வானியலாளர்கள் பதிவு செய்தவை",
+  "kinds.direction": "அரேபியர்களிடையே: திசை",
+  "kinds.season": "அரேபியர்களிடையே: நேரங்களும் பருவங்களும்",
+  "source": "மூலம்",
+  "page": "நூலின் பக்கம்",
+  "aboutSource": "இந்நூலைப் பற்றி",
+  "anwaTitle": "மழையை நட்சத்திரங்களுக்குக் காரணமாக்குவது குறித்த ஒரு ஹதீஸ்",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc எண் {id}",
+  "openHadith": "ஹதீஸைத் திற"
  }
 }
