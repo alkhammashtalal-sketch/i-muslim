@@ -17781,7 +17781,7 @@
    "url": "https://hadeethenc.com/ar/browse/hadith/4182",
    "sentences": [
     "Titobi ẹtọ awọn obi mejeeji.",
-    "Asọtẹlẹ to pọ si nipa iya, nitori ailagbara rẹ ati bukaata rẹ.",
+    "Itẹnumọ to pọ si nipa iya, nitori ailagbara rẹ ati bukaata rẹ.",
     "Ṣiṣe apọnle awọn ẹbi ko si ni ipo kan naa.",
     "Títo awọn ẹtọ lẹsẹẹsẹ ati fifi wọn si aaye wọn ni ipilẹ ati ni ododo.",
     "Ṣiṣaaju iya siwaju baba ninu ìnáwó."
@@ -17795,19 +17795,19 @@
    ],
    "text": [
     "Titobi ẹtọ awọn obi mejeeji.",
-    "Asọtẹlẹ to pọ si nipa iya, nitori ailagbara rẹ ati bukaata rẹ.",
+    "Itẹnumọ to pọ si nipa iya, nitori ailagbara rẹ ati bukaata rẹ.",
     "Ṣiṣe apọnle awọn ẹbi ko si ni ipo kan naa.",
     "Títo awọn ẹtọ lẹsẹẹsẹ ati fifi wọn si aaye wọn ni ipilẹ ati ni ododo.",
     "Ṣiṣaaju iya siwaju baba ninu ìnáwó."
    ],
    "backSentences": [
     "The great right of the parents.",
-    "The greater enjoining concerning the mother, because of her weakness and her need.",
+    "The greater emphasis concerning the mother, because of her weakness and her need.",
     "Honouring relatives is not of one degree.",
     "Ordering rights and putting them in their places is the principle and justice.",
     "Putting the mother before the father in spending."
    ],
-   "backTranslation": "The great right of the parents. The greater enjoining concerning the mother, because of her weakness and her need. Honouring relatives is not of one degree. Ordering rights and putting them in their places is the principle and justice. Putting the mother before the father in spending.",
+   "backTranslation": "The great right of the parents. The greater emphasis concerning the mother, because of her weakness and her need. Honouring relatives is not of one degree. Ordering rights and putting them in their places is the principle and justice. Putting the mother before the father in spending.",
    "glossaryTerms": [],
    "keptArabic": [],
    "mark": "machine",
@@ -18367,151 +18367,6 @@
    "translator": "Claude Opus 5.5"
   },
   {
-   "id": "4224:sharh",
-   "hadith": "4224",
-   "field": "sharh",
-   "ar": "تخبرنا عائشة رضي الله عنها أن النبي صلى الله عليه وسلم قال لها: \"يا عائشة هذا جبريل يقرأ عليك السلام\" وفي رواية \"يقرئك السلام\" أي: يهديك السلام، ويحييك بتحية الإسلام.\nفقالت: \"وعليه السلام ورحمة الله وبركاته\". \nثم إنه من السنة: إذا نُقل السلام من شخص إلى شخص أن يَرُّد عليه بقوله: \"وعليه السلام ورحمة الله وبركاته\"؛ لظاهر حديث عائشة رضي الله عنها . \nوإن قال: \"عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته\" فحسن؛ لأن هذا الذي نقل السلام محسن فتكافئه بالدعاء له. \nولكن هل يجب عليك أن تنقل الوصية إذا قال: سلِّم لي على فلان أو لا يجب؟\nفصَّل العلماء ذلك فقالوا: إن التزمت له بذلك وجب عليك؛ لأن الله تعالى يقول: (إن الله يأمركم أن تؤدوا الأمانات إلى أهلها)،[ النساء : 58] وأنت الآن تحملت هذا أما إذا قال: سلم لي على فلان وسكت أو قلت له مثلاً إذا تذكرت أو ما أشبه ذلك فهذا لا يلزم إلا إذا ذكرت، وقد التزمت له أن تسلم عليه إذ ذكرت، لكن الأحسن ألا يكلف الإنسان أحدًا بهذا؛ لأنه ربما يشق عليه ولكن يقول: سلم لي على من سأل عني، هذا طيب، أما أن يحمله فإن هذا لا ينفع؛ لأنه قد يستحي منك فيقول نعم أنقل سلامك ثم ينسى أو تطول المدة أو ما أشبه ذلك.",
-   "version": "v1.7.0",
-   "url": "https://hadeethenc.com/ar/browse/hadith/4224",
-   "sentences": [
-    "Aisha, Ọlọhun yọnu si i, n sọ fun wa pe Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ fun un pe: «يا عائشة هذا جبريل يقرأ عليك السلام», ninu ẹgbawa kan: «يقرئك السلام», iyẹn ni pe: o n fi ikini alaafia ranṣẹ si ọ, o si n ki ọ pẹlu ikini Isilaamu.",
-    "Aisha si sọ pe: «وعليه السلام ورحمة الله وبركاته».",
-    "Lẹyin naa, o wa ninu Sunnah pe: ti wọn ba gbe ikini alaafia lati ọdọ ẹnikan de ọdọ ẹlomiran, ki o da a pada fun un pẹlu ọrọ rẹ pe: «وعليه السلام ورحمة الله وبركاته»;",
-    "gẹgẹ bi itumọ ti o han ninu hadiisi Aisha, Ọlọhun yọnu si i.",
-    "Ti o ba si sọ pe: «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته», o dara;",
-    "nitori pe ẹni ti o gbe ikini naa wa ti ṣe daadaa, nitori naa o n san an pada fun un pẹlu adua fun un.",
-    "Ṣugbọn ṣe dandan ni fun ọ lati jẹ iṣẹ ti wọn ran ọ ti o ba sọ pe: Ba mi ki lagbaja, tabi ko jẹ dandan?",
-    "Awọn onimimọ ṣe alaye rẹ, wọn sọ pe: Ti o ba gba fun un lati ṣe e, o di dandan fun ọ;",
-    "nitori pe Ọlọhun ti ọla Rẹ ga n sọ pe: (inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā) [4:58], iwọ si ti gbe eyi ru bayii; ṣugbọn ti o ba sọ pe: Ba mi ki lagbaja, ti o si dakẹ, tabi ti o sọ fun un fun apẹẹrẹ: ti mo ba ranti, tabi ohun ti o jọ iyẹn, eyi ko di dandan ayafi ti o ba ranti, o si ti gba fun un lati ki i nigba ti o ba ranti; ṣugbọn eyi ti o dara ju ni ki eniyan ma ṣe di ẹru eyi ru ẹnikẹni;",
-    "nitori pe o le nira fun un, ṣugbọn ki o sọ pe: Ba mi ki ẹni ti o ba beere nipa mi, eyi dara; ṣugbọn ki o di ẹru rẹ ru u, eyi ko ṣe anfaani;",
-    "nitori pe o le maa tiju rẹ, ki o si sọ pe: Bẹẹni, maa jẹ iṣẹ ikini rẹ, lẹyin naa ki o gbagbe, tabi ki asiko gun, tabi ohun ti o jọ iyẹn."
-   ],
-   "breaks": [
-    0,
-    1,
-    2,
-    4,
-    6,
-    7
-   ],
-   "text": "Aisha, Ọlọhun yọnu si i, n sọ fun wa pe Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ fun un pe: «يا عائشة هذا جبريل يقرأ عليك السلام», ninu ẹgbawa kan: «يقرئك السلام», iyẹn ni pe: o n fi ikini alaafia ranṣẹ si ọ, o si n ki ọ pẹlu ikini Isilaamu.\n\nAisha si sọ pe: «وعليه السلام ورحمة الله وبركاته».\n\nLẹyin naa, o wa ninu Sunnah pe: ti wọn ba gbe ikini alaafia lati ọdọ ẹnikan de ọdọ ẹlomiran, ki o da a pada fun un pẹlu ọrọ rẹ pe: «وعليه السلام ورحمة الله وبركاته»; gẹgẹ bi itumọ ti o han ninu hadiisi Aisha, Ọlọhun yọnu si i.\n\nTi o ba si sọ pe: «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته», o dara; nitori pe ẹni ti o gbe ikini naa wa ti ṣe daadaa, nitori naa o n san an pada fun un pẹlu adua fun un.\n\nṢugbọn ṣe dandan ni fun ọ lati jẹ iṣẹ ti wọn ran ọ ti o ba sọ pe: Ba mi ki lagbaja, tabi ko jẹ dandan?\n\nAwọn onimimọ ṣe alaye rẹ, wọn sọ pe: Ti o ba gba fun un lati ṣe e, o di dandan fun ọ; nitori pe Ọlọhun ti ọla Rẹ ga n sọ pe: (inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā) [4:58], iwọ si ti gbe eyi ru bayii; ṣugbọn ti o ba sọ pe: Ba mi ki lagbaja, ti o si dakẹ, tabi ti o sọ fun un fun apẹẹrẹ: ti mo ba ranti, tabi ohun ti o jọ iyẹn, eyi ko di dandan ayafi ti o ba ranti, o si ti gba fun un lati ki i nigba ti o ba ranti; ṣugbọn eyi ti o dara ju ni ki eniyan ma ṣe di ẹru eyi ru ẹnikẹni; nitori pe o le nira fun un, ṣugbọn ki o sọ pe: Ba mi ki ẹni ti o ba beere nipa mi, eyi dara; ṣugbọn ki o di ẹru rẹ ru u, eyi ko ṣe anfaani; nitori pe o le maa tiju rẹ, ki o si sọ pe: Bẹẹni, maa jẹ iṣẹ ikini rẹ, lẹyin naa ki o gbagbe, tabi ki asiko gun, tabi ohun ti o jọ iyẹn.",
-   "backSentences": [
-    "Aisha, may Allah be pleased with her, tells us that the Prophet, peace and blessings of Allah be upon him, said to her: «يا عائشة هذا جبريل يقرأ عليك السلام», and in a narration: «يقرئك السلام», that is: he sends you greetings of peace and greets you with the greeting of Islam.",
-    "Aisha said: «وعليه السلام ورحمة الله وبركاته».",
-    "Then it is of the Sunnah, when greetings of peace are conveyed from one person to another, that he replies by saying: «وعليه السلام ورحمة الله وبركاته»;",
-    "according to the apparent meaning of the hadith of Aisha, may Allah be pleased with her.",
-    "And if he says: «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته», it is good;",
-    "because the one who conveyed the greeting has done good, so you repay him with supplication for him.",
-    "But must you convey what was entrusted if he says: Give my greetings to so-and-so, or is it not obligatory?",
-    "The scholars gave details and said: If you committed yourself to him to do it, it is obligatory on you;",
-    "because Allah the Exalted says: (inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā) [4:58], and you have now taken this on; but if he said: Give my greetings to so-and-so, and you kept silent, or you said to him, for example: if I remember, or the like, this is not binding except if you remember, and you committed yourself to him to greet him when you remember; but it is better that a person does not burden anyone with this;",
-    "because it may be hard on him; rather let him say: Give my greetings to whoever asked about me; this is good; but to burden him with it does not help;",
-    "because he may be shy of you and say: Yes, I will convey your greeting, then forget, or the time gets long, or the like."
-   ],
-   "backTranslation": "Aisha, may Allah be pleased with her, tells us that the Prophet, peace and blessings of Allah be upon him, said to her: «يا عائشة هذا جبريل يقرأ عليك السلام», and in a narration: «يقرئك السلام», that is: he sends you greetings of peace and greets you with the greeting of Islam. Aisha said: «وعليه السلام ورحمة الله وبركاته». Then it is of the Sunnah, when greetings of peace are conveyed from one person to another, that he replies by saying: «وعليه السلام ورحمة الله وبركاته»; according to the apparent meaning of the hadith of Aisha, may Allah be pleased with her. And if he says: «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته», it is good; because the one who conveyed the greeting has done good, so you repay him with supplication for him. But must you convey what was entrusted if he says: Give my greetings to so-and-so, or is it not obligatory? The scholars gave details and said: If you committed yourself to him to do it, it is obligatory on you; because Allah the Exalted says: (inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā) [4:58], and you have now taken this on; but if he said: Give my greetings to so-and-so, and you kept silent, or you said to him, for example: if I remember, or the like, this is not binding except if you remember, and you committed yourself to him to greet him when you remember; but it is better that a person does not burden anyone with this; because it may be hard on him; rather let him say: Give my greetings to whoever asked about me; this is good; but to burden him with it does not help; because he may be shy of you and say: Yes, I will convey your greeting, then forget, or the time gets long, or the like.",
-   "glossaryTerms": [
-    "s.allah",
-    "s.dua",
-    "s.islam",
-    "s.nabi",
-    "s.ra",
-    "s.saw",
-    "s.sunnah",
-    "s.taala"
-   ],
-   "keptArabic": [
-    "يا عائشة هذا جبريل يقرأ عليك السلام",
-    "يقرئك السلام",
-    "وعليه السلام ورحمة الله وبركاته",
-    "وعليه السلام ورحمة الله وبركاته",
-    "عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته"
-   ],
-   "ayahQuotes": [
-    {
-     "ar": "إن الله يأمركم أن تؤدوا الأمانات إلى أهلها",
-     "sura": 4,
-     "aya": 58,
-     "whole": false,
-     "translit": "inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā"
-    }
-   ],
-   "keptMore": [
-    {
-     "ar": "يقرئك السلام",
-     "why": "speech"
-    }
-   ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
-   "translator": "Claude Opus 5.5"
-  },
-  {
-   "id": "4224:benefits",
-   "hadith": "4224",
-   "field": "benefits",
-   "ar": [
-    "إثبات وجود الملائكة وأنهم أصناف متعددة مكلفون بأعمال مختلفة فمنهم خزنة الجنة، ومنهم خزنة النار، ومنهم الحفظة، ومنهم جبريل الأمين سفير الله إلى أنبيائه.",
-    "بيان فضل عائشة -رضي الله عنها- ومكانتها، وعلو منزلتها.",
-    "تسليم الملائكة على الناس.",
-    "مشروعية تبليغ السلام من الغائب ووجوب الرد عليه.",
-    "جواز سلام الرجل الأجنبي على المرأة عند أمن الريبة، وزاد البخاري في روايته: أنها قالت: ترى ما لا نرى يا رسول الله."
-   ],
-   "version": "v1.7.0",
-   "url": "https://hadeethenc.com/ar/browse/hadith/4224",
-   "sentences": [
-    "Fifi idi rẹ mulẹ pe awọn Malaika wa, ati pe wọn jẹ oriṣiriṣi ti a la iṣẹ ọtọọtọ bọ lọrun: ninu wọn ni awọn ẹṣọ Alujanna, ninu wọn ni awọn ẹṣọ Ina, ninu wọn ni awọn olùṣọ́, ninu wọn si ni Jibril olufọkantan, ikọ Ọlọhun si awọn Anabi Rẹ.",
-    "Alaye ọla Aisha, Ọlọhun yọnu si i, ati ipo rẹ, ati giga ipo rẹ.",
-    "Awọn Malaika maa n ki awọn eniyan ni salamọ.",
-    "Ofin jijẹ iṣẹ ikini salamọ lati ọdọ ẹni ti ko si nibẹ, ati jijẹ dandan didaa pada.",
-    "O lẹtọọ ki ọkunrin ti ki i ṣe ẹbi ki obinrin ni salamọ nigba ti a ko ba bẹru ifura; Al-Bukhari si ṣe alekun ninu ẹgbawa rẹ pe Aisha sọ pe: «ترى ما لا نرى يا رسول الله»."
-   ],
-   "breaks": [
-    0,
-    1,
-    2,
-    3,
-    4
-   ],
-   "text": [
-    "Fifi idi rẹ mulẹ pe awọn Malaika wa, ati pe wọn jẹ oriṣiriṣi ti a la iṣẹ ọtọọtọ bọ lọrun: ninu wọn ni awọn ẹṣọ Alujanna, ninu wọn ni awọn ẹṣọ Ina, ninu wọn ni awọn olùṣọ́, ninu wọn si ni Jibril olufọkantan, ikọ Ọlọhun si awọn Anabi Rẹ.",
-    "Alaye ọla Aisha, Ọlọhun yọnu si i, ati ipo rẹ, ati giga ipo rẹ.",
-    "Awọn Malaika maa n ki awọn eniyan ni salamọ.",
-    "Ofin jijẹ iṣẹ ikini salamọ lati ọdọ ẹni ti ko si nibẹ, ati jijẹ dandan didaa pada.",
-    "O lẹtọọ ki ọkunrin ti ki i ṣe ẹbi ki obinrin ni salamọ nigba ti a ko ba bẹru ifura; Al-Bukhari si ṣe alekun ninu ẹgbawa rẹ pe Aisha sọ pe: «ترى ما لا نرى يا رسول الله»."
-   ],
-   "backSentences": [
-    "Affirming the existence of the angels, and that they are of many kinds charged with different works: among them are the keepers of Paradise, the keepers of the Fire, the guardians, and Jibril the trustworthy, Allah's envoy to His prophets.",
-    "Showing the virtue of Aisha, may Allah be pleased with her, her standing and her high rank.",
-    "The angels greeting people with peace.",
-    "The legitimacy of conveying greetings of peace from one who is absent, and the obligation to reply to it.",
-    "It is permissible for an unrelated man to greet a woman with peace when there is no fear of suspicion; and al-Bukhari added in his narration that she said: «ترى ما لا نرى يا رسول الله»."
-   ],
-   "backTranslation": "Affirming the existence of the angels, and that they are of many kinds charged with different works: among them are the keepers of Paradise, the keepers of the Fire, the guardians, and Jibril the trustworthy, Allah's envoy to His prophets. Showing the virtue of Aisha, may Allah be pleased with her, her standing and her high rank. The angels greeting people with peace. The legitimacy of conveying greetings of peace from one who is absent, and the obligation to reply to it. It is permissible for an unrelated man to greet a woman with peace when there is no fear of suspicion; and al-Bukhari added in his narration that she said: «ترى ما لا نرى يا رسول الله».",
-   "glossaryTerms": [
-    "s.allah",
-    "s.jannah",
-    "s.malaikah",
-    "s.nar",
-    "s.ra"
-   ],
-   "keptArabic": [
-    "ترى ما لا نرى يا رسول الله"
-   ],
-   "keptMore": [
-    {
-     "ar": "ترى ما لا نرى يا رسول الله",
-     "why": "speech"
-    }
-   ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
-   "translator": "Claude Opus 5.5"
-  },
-  {
    "id": "4232:sharh",
    "hadith": "4232",
    "field": "sharh",
@@ -18791,16 +18646,16 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/4239",
    "sentences": [
-    "Aisha, Ọlọhun yọnu si i, n sọ pe Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ku, ko si si nnkan kan ninu ile rẹ «إلا شطر شعير», itumọ rẹ si ni: diẹ ninu ọka barle, gẹgẹ bi At-Tirmidhi ṣe ṣe alaye rẹ; o si n jẹ ninu ọka barle ti o fi silẹ, ki ikẹ ati ọla Ọlọhun maa ba a, fun igba diẹ, nigba ti o wọn ọn, o tan; eyi jẹ ẹri itẹsiwaju alubarika rẹ, ki ikẹ ati ọla Ọlọhun maa ba a, ninu ounjẹ kekere yẹn, pẹlu aiwọn ọn, eyi ti o n tọka si igbẹkẹle Ọlọhun; nitori wiwọn nibi kata-kara ni a n fẹ nitori pe ẹtọ awọn mejeeji so mọ ọn, ṣugbọn wiwọn nibi ìnáwó ko jẹ ohun ti a fẹran."
+    "Aisha, Ọlọhun yọnu si i, n sọ pe Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ku, ko si si nnkan kan ninu ile Aisha «إلا شطر شعير», itumọ rẹ si ni: diẹ ninu ọka barle, gẹgẹ bi At-Tirmidhi ṣe ṣe alaye rẹ; Aisha si n jẹ ninu ọka barle ti Anabi fi silẹ, ki ikẹ ati ọla Ọlọhun maa ba a, fun igba diẹ; nigba ti Aisha wọn ọn, o tan; eyi jẹ ẹri itẹsiwaju alubarika rẹ, ki ikẹ ati ọla Ọlọhun maa ba a, ninu ounjẹ kekere yẹn, pẹlu aiwọn ọn, eyi ti o n tọka si igbẹkẹle Ọlọhun; nitori wiwọn nibi kata-kara ni a n fẹ nitori pe ẹtọ awọn mejeeji so mọ ọn, ṣugbọn wiwọn nibi ìnáwó ko jẹ ohun ti a fẹran."
    ],
    "breaks": [
     0
    ],
-   "text": "Aisha, Ọlọhun yọnu si i, n sọ pe Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ku, ko si si nnkan kan ninu ile rẹ «إلا شطر شعير», itumọ rẹ si ni: diẹ ninu ọka barle, gẹgẹ bi At-Tirmidhi ṣe ṣe alaye rẹ; o si n jẹ ninu ọka barle ti o fi silẹ, ki ikẹ ati ọla Ọlọhun maa ba a, fun igba diẹ, nigba ti o wọn ọn, o tan; eyi jẹ ẹri itẹsiwaju alubarika rẹ, ki ikẹ ati ọla Ọlọhun maa ba a, ninu ounjẹ kekere yẹn, pẹlu aiwọn ọn, eyi ti o n tọka si igbẹkẹle Ọlọhun; nitori wiwọn nibi kata-kara ni a n fẹ nitori pe ẹtọ awọn mejeeji so mọ ọn, ṣugbọn wiwọn nibi ìnáwó ko jẹ ohun ti a fẹran.",
+   "text": "Aisha, Ọlọhun yọnu si i, n sọ pe Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ku, ko si si nnkan kan ninu ile Aisha «إلا شطر شعير», itumọ rẹ si ni: diẹ ninu ọka barle, gẹgẹ bi At-Tirmidhi ṣe ṣe alaye rẹ; Aisha si n jẹ ninu ọka barle ti Anabi fi silẹ, ki ikẹ ati ọla Ọlọhun maa ba a, fun igba diẹ; nigba ti Aisha wọn ọn, o tan; eyi jẹ ẹri itẹsiwaju alubarika rẹ, ki ikẹ ati ọla Ọlọhun maa ba a, ninu ounjẹ kekere yẹn, pẹlu aiwọn ọn, eyi ti o n tọka si igbẹkẹle Ọlọhun; nitori wiwọn nibi kata-kara ni a n fẹ nitori pe ẹtọ awọn mejeeji so mọ ọn, ṣugbọn wiwọn nibi ìnáwó ko jẹ ohun ti a fẹran.",
    "backSentences": [
-    "Aisha, may Allah be pleased with her, tells that the Prophet, peace and blessings of Allah be upon him, died and there was nothing in her house «إلا شطر شعير», and its meaning is: some barley, as al-Tirmidhi explained it; she went on eating from the barley he, peace and blessings of Allah be upon him, left for a time, and when she weighed it, it ran out; this is evidence of the continuance of his blessing, peace and blessings of Allah be upon him, in that little food, together with not measuring, which shows reliance on Allah; for measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked."
+    "Aisha, may Allah be pleased with her, tells that the Prophet, peace and blessings of Allah be upon him, died and there was nothing in Aisha's house «إلا شطر شعير», and its meaning is: some barley, as al-Tirmidhi explained it; Aisha went on eating from the barley the Prophet, peace and blessings of Allah be upon him, left for a time; when Aisha weighed it, it ran out; this is evidence of the continuance of his blessing, peace and blessings of Allah be upon him, in that little food, together with not measuring, which shows reliance on Allah; for measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked."
    ],
-   "backTranslation": "Aisha, may Allah be pleased with her, tells that the Prophet, peace and blessings of Allah be upon him, died and there was nothing in her house «إلا شطر شعير», and its meaning is: some barley, as al-Tirmidhi explained it; she went on eating from the barley he, peace and blessings of Allah be upon him, left for a time, and when she weighed it, it ran out; this is evidence of the continuance of his blessing, peace and blessings of Allah be upon him, in that little food, together with not measuring, which shows reliance on Allah; for measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked.",
+   "backTranslation": "Aisha, may Allah be pleased with her, tells that the Prophet, peace and blessings of Allah be upon him, died and there was nothing in Aisha's house «إلا شطر شعير», and its meaning is: some barley, as al-Tirmidhi explained it; Aisha went on eating from the barley the Prophet, peace and blessings of Allah be upon him, left for a time; when Aisha weighed it, it ran out; this is evidence of the continuance of his blessing, peace and blessings of Allah be upon him, in that little food, together with not measuring, which shows reliance on Allah; for measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked.",
    "glossaryTerms": [
     "s.nabi",
     "s.ra",
@@ -20090,6 +19945,14 @@
   {
    "id": "4192:sharh",
    "reason": "Sentence 10 quotes, from Ahmad and al-Tirmidhi's al-Shama'il, Yazid al-Farisi's report with the Prophet's words «إن الشيطان لا يسِتطيع أن يتشبَّه بي، فمن رآني في النوم فقد رآني» and Ibn Abbas's reply, and sentences 7 and 8 quote other narrations («من رآني في المنام فقد رأى الحق», «من رآني في النوم فقد رآني، إنه لا ينبغي للشيطان أن يتمثل في صورتي»); none stands word for word in a HadeethEnc Arabic text of our data: narrations with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4224:sharh",
+   "reason": "Left out by the independent crossCheck (Claude Sonnet 5.5, 23 Nov 2026; decision 169, coordinator's ruling (b), decision 37). The explanation keeps in Arabic «يقرئك السلام» and the other-narration words «يا عائشة هذا جبريل يقرأ عليك السلام» (the hadith's own text of 4224 has «يَقْرَأُ عليك السَّلام» only) and «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته»; «يقرئك السلام» is another narration of the same hadith (it stands in HadeethEnc 11178) and is not in the hadith text of 4224, so it counts as a hadith with no number here: translating it or keeping it would show unnumbered hadith words; the row is left out, as 4192:sharh."
+  },
+  {
+   "id": "4224:benefits",
+   "reason": "Left out by the independent crossCheck (Claude Sonnet 5.5, 23 Nov 2026; decision 169, coordinator's ruling (b), decision 37). Benefit 5 keeps in Arabic «ترى ما لا نرى يا رسول الله», Aisha's words from al-Bukhari's narration of this hadith; they are not in the hadith text of 4224 (nor in any HadeethEnc Arabic text of our data), so they are words of another narration with no number here: the row is left out, never kept or translated."
   },
   {
    "id": "4232:benefits",
