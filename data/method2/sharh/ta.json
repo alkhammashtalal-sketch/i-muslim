@@ -17352,6 +17352,273 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4797:sharh",
+   "hadith": "4797",
+   "field": "sharh",
+   "ar": "يفيد الحديث أن الله سبحانه وتعالى يقبل التوبة من عبده المذنب ما لم تطلع الشمس من مغربها؛ لأنها نهاية وقت قبول التوبة وهي من علامات الساعة الكبرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4797",
+   "sentences": [
+    "சூரியன் அது மறையும் திசையிலிருந்து உதிக்காத வரை, அல்லாஹ் - அவன் தூயவன், உயர்ந்தவன் - பாவம் செய்த தன் அடியானிடமிருந்து தவ்பாவை ஏற்றுக்கொள்கிறான் என்பதை இந்த ஹதீஸ் அறிவிக்கிறது;",
+    "ஏனெனில் அதுவே தவ்பா ஏற்றுக்கொள்ளப்படும் நேரத்தின் முடிவு; அது மறுமை நாளின் பெரிய அடையாளங்களில் ஒன்றாகும்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "சூரியன் அது மறையும் திசையிலிருந்து உதிக்காத வரை, அல்லாஹ் - அவன் தூயவன், உயர்ந்தவன் - பாவம் செய்த தன் அடியானிடமிருந்து தவ்பாவை ஏற்றுக்கொள்கிறான் என்பதை இந்த ஹதீஸ் அறிவிக்கிறது; ஏனெனில் அதுவே தவ்பா ஏற்றுக்கொள்ளப்படும் நேரத்தின் முடிவு; அது மறுமை நாளின் பெரிய அடையாளங்களில் ஒன்றாகும்.",
+   "backSentences": [
+    "The hadith shows that Allah, Glorified and Exalted is He, accepts repentance from His sinning servant as long as the sun has not risen from its place of setting;",
+    "for that is the end of the time of accepting repentance, and it is one of the major signs of the Hour."
+   ],
+   "backTranslation": "The hadith shows that Allah, Glorified and Exalted is He, accepts repentance from His sinning servant as long as the sun has not risen from its place of setting; for that is the end of the time of accepting repentance, and it is one of the major signs of the Hour.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4797:benefits",
+   "hadith": "4797",
+   "field": "benefits",
+   "ar": [
+    "الله تعالى يقبل التوبة من عباده تفضلا منه إذا كانت مستجمعة لشروطها، ومن شروطها: أن تقع من التائب قبل طلوع الشمس من مغربها.",
+    "الله- سبحانه وتعالى- يقبل توبة العبد وإن تأخرت، لكن المبادرة بالتوبة هي الواجب.",
+    "بقي من شروط التوبة:- الندم على الذنب.- العزم على عدم العودة إليه.- الإقلاع والترك للذنب.- إن كان لآدمي حق أن يعيده لصاحبه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4797",
+   "sentences": [
+    "உயர்ந்தவனான அல்லாஹ், தவ்பா அதன் நிபந்தனைகளை ஒருங்கே பெற்றிருந்தால், தன் அருளால் தன் அடியார்களிடமிருந்து அதை ஏற்றுக்கொள்கிறான்; அதன் நிபந்தனைகளில் ஒன்று: தவ்பா செய்பவரிடமிருந்து அது «طلوع الشمس من مغربها» முன்பு நிகழ வேண்டும்.",
+    "அல்லாஹ் - அவன் தூயவன், உயர்ந்தவன் - அடியானின் தவ்பா தாமதமானாலும் அதை ஏற்றுக்கொள்கிறான்; ஆனால் தவ்பாவுக்கு விரைவதே கடமையாகும்.",
+    "தவ்பாவின் மீதமுள்ள நிபந்தனைகள்: - பாவத்திற்காக வருந்துதல். - அதன் பக்கம் மீண்டும் திரும்பமாட்டேன் என்று உறுதிகொள்ளுதல். - பாவத்திலிருந்து விலகி அதை விட்டுவிடுதல். - ஒரு மனிதருக்கு உரிமை இருந்தால் அதை அதன் உரிமையாளரிடம் திருப்பிக் கொடுத்தல்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "உயர்ந்தவனான அல்லாஹ், தவ்பா அதன் நிபந்தனைகளை ஒருங்கே பெற்றிருந்தால், தன் அருளால் தன் அடியார்களிடமிருந்து அதை ஏற்றுக்கொள்கிறான்; அதன் நிபந்தனைகளில் ஒன்று: தவ்பா செய்பவரிடமிருந்து அது «طلوع الشمس من مغربها» முன்பு நிகழ வேண்டும்.",
+    "அல்லாஹ் - அவன் தூயவன், உயர்ந்தவன் - அடியானின் தவ்பா தாமதமானாலும் அதை ஏற்றுக்கொள்கிறான்; ஆனால் தவ்பாவுக்கு விரைவதே கடமையாகும்.",
+    "தவ்பாவின் மீதமுள்ள நிபந்தனைகள்: - பாவத்திற்காக வருந்துதல். - அதன் பக்கம் மீண்டும் திரும்பமாட்டேன் என்று உறுதிகொள்ளுதல். - பாவத்திலிருந்து விலகி அதை விட்டுவிடுதல். - ஒரு மனிதருக்கு உரிமை இருந்தால் அதை அதன் உரிமையாளரிடம் திருப்பிக் கொடுத்தல்."
+   ],
+   "backSentences": [
+    "Allah the Exalted accepts repentance from His servants as a favour from Him when it gathers its conditions, and among its conditions: that it comes from the one repenting before «طلوع الشمس من مغربها».",
+    "Allah, Glorified and Exalted is He, accepts the repentance of the servant even if it is late, but hastening to repentance is what is obligatory.",
+    "There remain of the conditions of repentance: - remorse for the sin. - resolve not to return to it. - giving up and leaving the sin. - if a human being has a right, returning it to its owner."
+   ],
+   "backTranslation": "Allah the Exalted accepts repentance from His servants as a favour from Him when it gathers its conditions, and among its conditions: that it comes from the one repenting before «طلوع الشمس من مغربها». Allah, Glorified and Exalted is He, accepts the repentance of the servant even if it is late, but hastening to repentance is what is obligatory. There remain of the conditions of repentance: - remorse for the sin. - resolve not to return to it. - giving up and leaving the sin. - if a human being has a right, returning it to its owner.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [
+    "طلوع الشمس من مغربها"
+   ],
+   "keptMore": [
+    {
+     "ar": "طلوع الشمس من مغربها",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4808:sharh",
+   "hadith": "4808",
+   "field": "sharh",
+   "ar": "النبي صلى الله عليه وسلم الذي غفر الله له ما تقدم من ذنبه وما تأخر: يقسم أنه يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة، واستغفار النبي صلى الله عليه وسلم لا يلزم أن يكون لذنوب ارتكبها ولكن ذلك لكمال عبوديته وتعلقه بذكره سبحانه ، واستشعاره عظم حق الله تعالى وتقصير العبد مهما عمل في شكر نعمه، وهو من باب التشريع للأمة من بعده، إلى غير ذلك من الحكم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4808",
+   "sentences": [
+    "முன்னும் பின்னும் உள்ள தம் பாவங்களை அல்லாஹ் மன்னித்துவிட்ட நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள், தாம் «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة» என்று சத்தியம் செய்கிறார்கள்; நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் பாவமன்னிப்புத் தேடல் அவர்கள் செய்த பாவங்களுக்காக இருக்க வேண்டியதில்லை; மாறாக அது அவர்களின் அடிமைத்தனத்தின் முழுமையாலும், அல்லாஹ்வை - அவன் தூயவன் - நினைவுகூர்வதோடு அவர்களுக்கு இருந்த பிணைப்பாலும், உயர்ந்தவனான அல்லாஹ்வின் உரிமையின் மகத்துவத்தையும், அடியான் எவ்வளவு செயல்பட்டாலும் அவனுடைய அருட்கொடைகளுக்கு நன்றி செலுத்துவதில் உள்ள குறையையும் அவர்கள் உணர்ந்ததாலும் ஆகும்; மேலும் அது அவர்களுக்குப் பின் வரும் சமுதாயத்திற்குச் சட்டம் வகுத்துக் காட்டுவதன் ஒரு பகுதியாகும்; இது போன்ற பிற ஞானங்களும் உண்டு."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "முன்னும் பின்னும் உள்ள தம் பாவங்களை அல்லாஹ் மன்னித்துவிட்ட நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள், தாம் «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة» என்று சத்தியம் செய்கிறார்கள்; நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் பாவமன்னிப்புத் தேடல் அவர்கள் செய்த பாவங்களுக்காக இருக்க வேண்டியதில்லை; மாறாக அது அவர்களின் அடிமைத்தனத்தின் முழுமையாலும், அல்லாஹ்வை - அவன் தூயவன் - நினைவுகூர்வதோடு அவர்களுக்கு இருந்த பிணைப்பாலும், உயர்ந்தவனான அல்லாஹ்வின் உரிமையின் மகத்துவத்தையும், அடியான் எவ்வளவு செயல்பட்டாலும் அவனுடைய அருட்கொடைகளுக்கு நன்றி செலுத்துவதில் உள்ள குறையையும் அவர்கள் உணர்ந்ததாலும் ஆகும்; மேலும் அது அவர்களுக்குப் பின் வரும் சமுதாயத்திற்குச் சட்டம் வகுத்துக் காட்டுவதன் ஒரு பகுதியாகும்; இது போன்ற பிற ஞானங்களும் உண்டு.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, whom Allah has forgiven his past and later sins: swears that he «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة»; and the seeking of forgiveness of the Prophet, peace and blessings of Allah be upon him, need not be for sins he committed; rather it is from the perfection of his servitude and his attachment to His remembrance, Glorified is He, and his feeling of the greatness of the right of Allah the Exalted and the shortcoming of the servant, however much he does, in thanking Him for His blessings; and it is part of laying down the law for the nation after him, besides other wise purposes."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, whom Allah has forgiven his past and later sins: swears that he «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة»; and the seeking of forgiveness of the Prophet, peace and blessings of Allah be upon him, need not be for sins he committed; rather it is from the perfection of his servitude and his attachment to His remembrance, Glorified is He, and his feeling of the greatness of the right of Allah the Exalted and the shortcoming of the servant, however much he does, in thanking Him for His blessings; and it is part of laying down the law for the nation after him, besides other wise purposes.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة"
+   ],
+   "keptMore": [
+    {
+     "ar": "يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4808:benefits",
+   "hadith": "4808",
+   "field": "benefits",
+   "ar": [
+    "جواز القسم على الشيء تأكيدا له، وإن لم يكن عند السامع فيه شك.",
+    "حض الأمة على التوبة والاستغفار اقتداء بالنبي -صلى الله عليه وسلم-؛ فإنه -صلى الله عليه وسلم- مع كونه معصوما، وخير الخلق، وقد غفر له ما تقدم من ذنبه وما تأخر، يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة.",
+    "الإكثار من الاستغفار والتوبة؛ فإن العبد لا ينفك عن ذنب أو تقصير.",
+    "استغفار النبي -صلى الله عليه وسلم- لا يلزم أن يكون لذنوب ارتكبها ولكن ذلك لكمال عبوديته وتعلقه بذكره -سبحانه-، واستشعاره عظم حق الله -تعالى- وتقصير العبد مهما عمل في شكر نعمه، وهو من باب التشريع للأمة من بعده، إلى غير ذلك من الحكم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4808",
+   "sentences": [
+    "ஒரு விஷயத்தை உறுதிப்படுத்துவதற்காக அதன் மீது சத்தியம் செய்வது ஆகுமானது, கேட்பவருக்கு அதில் சந்தேகம் இல்லாவிட்டாலும் சரி.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களைப் பின்பற்றி, தவ்பா செய்யவும் பாவமன்னிப்புத் தேடவும் சமுதாயத்தைத் தூண்டுதல்;",
+    "ஏனெனில் அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் பாவத்திலிருந்து பாதுகாக்கப்பட்டவராகவும், படைப்புகளில் சிறந்தவராகவும், முன்னும் பின்னும் உள்ள பாவங்கள் மன்னிக்கப்பட்டவராகவும் இருந்தும், «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة».",
+    "பாவமன்னிப்புத் தேடுவதையும் தவ்பாவையும் அதிகப்படுத்துதல்;",
+    "ஏனெனில் அடியான் பாவத்திலிருந்தோ குறையிலிருந்தோ ஒருபோதும் விடுபடுவதில்லை.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் பாவமன்னிப்புத் தேடல் அவர்கள் செய்த பாவங்களுக்காக இருக்க வேண்டியதில்லை; மாறாக அது அவர்களின் அடிமைத்தனத்தின் முழுமையாலும், அல்லாஹ்வை - அவன் தூயவன் - நினைவுகூர்வதோடு அவர்களுக்கு இருந்த பிணைப்பாலும், உயர்ந்தவனான அல்லாஹ்வின் உரிமையின் மகத்துவத்தையும், அடியான் எவ்வளவு செயல்பட்டாலும் அவனுடைய அருட்கொடைகளுக்கு நன்றி செலுத்துவதில் உள்ள குறையையும் அவர்கள் உணர்ந்ததாலும் ஆகும்; மேலும் அது அவர்களுக்குப் பின் வரும் சமுதாயத்திற்குச் சட்டம் வகுத்துக் காட்டுவதன் ஒரு பகுதியாகும்; இது போன்ற பிற ஞானங்களும் உண்டு."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "text": [
+    "ஒரு விஷயத்தை உறுதிப்படுத்துவதற்காக அதன் மீது சத்தியம் செய்வது ஆகுமானது, கேட்பவருக்கு அதில் சந்தேகம் இல்லாவிட்டாலும் சரி.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களைப் பின்பற்றி, தவ்பா செய்யவும் பாவமன்னிப்புத் தேடவும் சமுதாயத்தைத் தூண்டுதல்; ஏனெனில் அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் பாவத்திலிருந்து பாதுகாக்கப்பட்டவராகவும், படைப்புகளில் சிறந்தவராகவும், முன்னும் பின்னும் உள்ள பாவங்கள் மன்னிக்கப்பட்டவராகவும் இருந்தும், «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة».",
+    "பாவமன்னிப்புத் தேடுவதையும் தவ்பாவையும் அதிகப்படுத்துதல்; ஏனெனில் அடியான் பாவத்திலிருந்தோ குறையிலிருந்தோ ஒருபோதும் விடுபடுவதில்லை.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் பாவமன்னிப்புத் தேடல் அவர்கள் செய்த பாவங்களுக்காக இருக்க வேண்டியதில்லை; மாறாக அது அவர்களின் அடிமைத்தனத்தின் முழுமையாலும், அல்லாஹ்வை - அவன் தூயவன் - நினைவுகூர்வதோடு அவர்களுக்கு இருந்த பிணைப்பாலும், உயர்ந்தவனான அல்லாஹ்வின் உரிமையின் மகத்துவத்தையும், அடியான் எவ்வளவு செயல்பட்டாலும் அவனுடைய அருட்கொடைகளுக்கு நன்றி செலுத்துவதில் உள்ள குறையையும் அவர்கள் உணர்ந்ததாலும் ஆகும்; மேலும் அது அவர்களுக்குப் பின் வரும் சமுதாயத்திற்குச் சட்டம் வகுத்துக் காட்டுவதன் ஒரு பகுதியாகும்; இது போன்ற பிற ஞானங்களும் உண்டு."
+   ],
+   "backSentences": [
+    "It is permissible to swear on a thing to stress it, even if the listener has no doubt about it.",
+    "Urging the nation to repentance and seeking forgiveness, following the Prophet, peace and blessings of Allah be upon him;",
+    "for he, peace and blessings of Allah be upon him, though he was protected from sin, the best of creation, and forgiven his past and later sins, «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة».",
+    "Seeking forgiveness and repentance much;",
+    "for the servant is never free of a sin or a shortcoming.",
+    "The seeking of forgiveness of the Prophet, peace and blessings of Allah be upon him, need not be for sins he committed; rather it is from the perfection of his servitude and his attachment to His remembrance, Glorified is He, and his feeling of the greatness of the right of Allah the Exalted and the shortcoming of the servant, however much he does, in thanking Him for His blessings; and it is part of laying down the law for the nation after him, besides other wise purposes."
+   ],
+   "backTranslation": "It is permissible to swear on a thing to stress it, even if the listener has no doubt about it. Urging the nation to repentance and seeking forgiveness, following the Prophet, peace and blessings of Allah be upon him; for he, peace and blessings of Allah be upon him, though he was protected from sin, the best of creation, and forgiven his past and later sins, «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة». Seeking forgiveness and repentance much; for the servant is never free of a sin or a shortcoming. The seeking of forgiveness of the Prophet, peace and blessings of Allah be upon him, need not be for sins he committed; rather it is from the perfection of his servitude and his attachment to His remembrance, Glorified is He, and his feeling of the greatness of the right of Allah the Exalted and the shortcoming of the servant, however much he does, in thanking Him for His blessings; and it is part of laying down the law for the nation after him, besides other wise purposes.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [
+    "يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة"
+   ],
+   "keptMore": [
+    {
+     "ar": "يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4812:sharh",
+   "hadith": "4812",
+   "field": "sharh",
+   "ar": "يخبر صلى الله عليه وسلم عن جيش عظيم يغزو بيت الله الحرام، حتى إذا كانوا في صحراء واسعة خسف الله بهم الأرض، فسألته أم المؤمنين عائشة رضي الله عنها عن الذين جاءوا للبيع والشراء، ليس لهم قصد سيء في غزو الكعبة، وفيهم أناس ليسوا منهم تبعوهم من غير أن يعلموا بخطتهم؛ فأخبرها صلى الله عليه وسلم أنهم سيخسف بهم لأنهم معهم وسيبعثون ويعاملون عند الحساب على نياتهم فيعامل كل بقصده من الخير والشر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4812",
+   "sentences": [
+    "அல்லாஹ்வின் புனித இல்லத்தின் மீது படையெடுக்கும் ஒரு பெரும் படையைப் பற்றி நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அறிவிக்கிறார்கள்; அவர்கள் ஒரு பரந்த பாலைவனத்தில் இருக்கும்போது அல்லாஹ் அவர்களைப் பூமியில் புதையச் செய்வான்; அப்போது முஃமின்களின் அன்னை ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்கள், வாங்கவும் விற்கவும் வந்தவர்களைப் பற்றியும், கஅபாவின் மீது படையெடுப்பதில் தீய நோக்கம் இல்லாதவர்களைப் பற்றியும், அவர்களைச் சேராத, அவர்களின் திட்டத்தை அறியாமல் அவர்களைப் பின்தொடர்ந்த மக்கள் அவர்களிடையே இருப்பது பற்றியும் நபி அவர்களிடம் கேட்டார்கள்;",
+    "அவர்கள் அவர்களுடன் இருந்ததால் அவர்களும் புதையச் செய்யப்படுவார்கள் என்றும், பின்னர் அவர்கள் எழுப்பப்பட்டு, விசாரணையின்போது அவர்களின் எண்ணங்களுக்கு ஏற்ப நடத்தப்படுவார்கள் என்றும் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் ஆயிஷாவுக்கு அறிவித்தார்கள்; ஒவ்வொருவரும் நன்மையோ தீமையோ தம் நோக்கத்திற்கு ஏற்ப நடத்தப்படுவார்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "அல்லாஹ்வின் புனித இல்லத்தின் மீது படையெடுக்கும் ஒரு பெரும் படையைப் பற்றி நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அறிவிக்கிறார்கள்; அவர்கள் ஒரு பரந்த பாலைவனத்தில் இருக்கும்போது அல்லாஹ் அவர்களைப் பூமியில் புதையச் செய்வான்; அப்போது முஃமின்களின் அன்னை ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்கள், வாங்கவும் விற்கவும் வந்தவர்களைப் பற்றியும், கஅபாவின் மீது படையெடுப்பதில் தீய நோக்கம் இல்லாதவர்களைப் பற்றியும், அவர்களைச் சேராத, அவர்களின் திட்டத்தை அறியாமல் அவர்களைப் பின்தொடர்ந்த மக்கள் அவர்களிடையே இருப்பது பற்றியும் நபி அவர்களிடம் கேட்டார்கள்; அவர்கள் அவர்களுடன் இருந்ததால் அவர்களும் புதையச் செய்யப்படுவார்கள் என்றும், பின்னர் அவர்கள் எழுப்பப்பட்டு, விசாரணையின்போது அவர்களின் எண்ணங்களுக்கு ஏற்ப நடத்தப்படுவார்கள் என்றும் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் ஆயிஷாவுக்கு அறிவித்தார்கள்; ஒவ்வொருவரும் நன்மையோ தீமையோ தம் நோக்கத்திற்கு ஏற்ப நடத்தப்படுவார்.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells of a great army that will attack the Sacred House of Allah, until when they are in a wide desert Allah makes the earth swallow them; and the Mother of the Believers Aisha, may Allah be pleased with her, asked him about those who came to buy and sell, who had no evil intent in attacking the Kaaba, and among them people who are not of them, who followed them without knowing their plan;",
+    "and he, peace and blessings of Allah be upon him, told her that they will be swallowed up because they are with them, and they will be raised and dealt with at the reckoning according to their intentions, so each is dealt with by his intent, of good and evil."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells of a great army that will attack the Sacred House of Allah, until when they are in a wide desert Allah makes the earth swallow them; and the Mother of the Believers Aisha, may Allah be pleased with her, asked him about those who came to buy and sell, who had no evil intent in attacking the Kaaba, and among them people who are not of them, who followed them without knowing their plan; and he, peace and blessings of Allah be upon him, told her that they will be swallowed up because they are with them, and they will be raised and dealt with at the reckoning according to their intentions, so each is dealt with by his intent, of good and evil.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4812:benefits",
+   "hadith": "4812",
+   "field": "benefits",
+   "ar": [
+    "الإنسان يعامل بقصده من الخير والشر.",
+    "التحذير من مصاحبة أهل الظلم والفجور، والحث على مصاحبة الأخيار.",
+    "إخبار النبي -صلى الله عليه وسلم- عما أطلعه الله عليه من المغيبات، وهي مما يجب الإيمان بها كما وردت."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4812",
+   "sentences": [
+    "மனிதன் நன்மையோ தீமையோ தன் நோக்கத்திற்கு ஏற்ப நடத்தப்படுகிறான்.",
+    "அநியாயக்காரர்கள், தீயவர்களுடன் சேர்ந்திருப்பதைப் பற்றி எச்சரித்தல், நல்லவர்களுடன் சேர்ந்திருக்கத் தூண்டுதல்.",
+    "அல்லாஹ் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுக்கு அறிவித்துக் கொடுத்த மறைவான விஷயங்களைப் பற்றி அவர்கள் அறிவித்தல்; அவை வந்தவாறே அவற்றின் மீது ஈமான் கொள்வது கடமையானவற்றில் உள்ளவையாகும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "மனிதன் நன்மையோ தீமையோ தன் நோக்கத்திற்கு ஏற்ப நடத்தப்படுகிறான்.",
+    "அநியாயக்காரர்கள், தீயவர்களுடன் சேர்ந்திருப்பதைப் பற்றி எச்சரித்தல், நல்லவர்களுடன் சேர்ந்திருக்கத் தூண்டுதல்.",
+    "அல்லாஹ் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுக்கு அறிவித்துக் கொடுத்த மறைவான விஷயங்களைப் பற்றி அவர்கள் அறிவித்தல்; அவை வந்தவாறே அவற்றின் மீது ஈமான் கொள்வது கடமையானவற்றில் உள்ளவையாகும்."
+   ],
+   "backSentences": [
+    "A person is dealt with by his intent, of good and evil.",
+    "Warning against keeping company with the people of wrongdoing and wickedness, and urging keeping company with the good.",
+    "The Prophet, peace and blessings of Allah be upon him, telling of the unseen things that Allah showed him, which are among what must be believed in as they have come."
+   ],
+   "backTranslation": "A person is dealt with by his intent, of good and evil. Warning against keeping company with the people of wrongdoing and wickedness, and urging keeping company with the good. The Prophet, peace and blessings of Allah be upon him, telling of the unseen things that Allah showed him, which are among what must be believed in as they have come.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
