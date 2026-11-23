@@ -15580,6 +15580,397 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4302:sharh",
+   "hadith": "4302",
+   "field": "sharh",
+   "ar": "يأمر النبي صلى الله عليه وسلم بثلاثة أمور:\n\nالأول: تقوى الله وذلك بفعل الواجبات، وترك المحرمات، في كل مكان وزمان وحال، في السر والعلانية، وفي العافية والبلاء وغير ذلك.\n\nالثاني: إذا وقعت في سيئة، فافعل بعدها حسنة من صلاة وصدقة وبر وصلة وتوبة وغير ذلك، فإن ذلك يمحو السيئة. \n\nالثالث: عامل الناس بأخلاق حسنة، مِنْ تبسم في وجوههم، ورفق ولين وبذل معروف وكف أذى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4302",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በሶስት ነገሮች ያዛሉ፦",
+    "የመጀመሪያው፦ አላህን መፍራት ነው፤ ይህም ግዴታዎችን በመፈጸምና ክልክሎችን በመተው ነው፤ በሁሉም ቦታ፣ ጊዜና ሁኔታ፣ በድብቅም በግልጽም፣ በጤንነትም በፈተናም ጊዜና በሌላም።",
+    "ሁለተኛው፦ ኃጢአት ላይ ከወደቅክ ከእርሱ በኋላ እንደ ሶላት፣ ምፅዋት፣ በጎ ሥራ፣ ዝምድናን መቀጠልና ተውበት ያለ መልካም ሥራ ሥራ፤ ይህ ኃጢአቱን ያብሳልና።",
+    "ሶስተኛው፦ ሰዎችን በመልካም ሥነ ምግባር ያዝ፤ ፊታቸው ላይ ፈገግ በማለት፣ በልስላሴ፣ በገርነት፣ መልካም በመዋልና ጉዳትን በመከልከል።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በሶስት ነገሮች ያዛሉ፦\n\nየመጀመሪያው፦ አላህን መፍራት ነው፤ ይህም ግዴታዎችን በመፈጸምና ክልክሎችን በመተው ነው፤ በሁሉም ቦታ፣ ጊዜና ሁኔታ፣ በድብቅም በግልጽም፣ በጤንነትም በፈተናም ጊዜና በሌላም።\n\nሁለተኛው፦ ኃጢአት ላይ ከወደቅክ ከእርሱ በኋላ እንደ ሶላት፣ ምፅዋት፣ በጎ ሥራ፣ ዝምድናን መቀጠልና ተውበት ያለ መልካም ሥራ ሥራ፤ ይህ ኃጢአቱን ያብሳልና።\n\nሶስተኛው፦ ሰዎችን በመልካም ሥነ ምግባር ያዝ፤ ፊታቸው ላይ ፈገግ በማለት፣ በልስላሴ፣ በገርነት፣ መልካም በመዋልና ጉዳትን በመከልከል።",
+   "backSentences": [
+    "The Prophet, may Allah's peace and blessings be upon him, commands three matters:",
+    "The first: fearing Allah, and that is by doing the obligations and leaving the forbidden things, in every place, time and state, in secret and in public, in well-being and in trial, and other than that.",
+    "The second: if you fall into a bad deed, then do after it a good deed such as prayer, charity, kindness, keeping ties of kinship and repentance, for that wipes out the bad deed.",
+    "The third: deal with people with good manners, by smiling in their faces, with gentleness, softness, doing kindness and holding back harm."
+   ],
+   "backTranslation": "The Prophet, may Allah's peace and blessings be upon him, commands three matters: The first: fearing Allah, and that is by doing the obligations and leaving the forbidden things, in every place, time and state, in secret and in public, in well-being and in trial, and other than that. The second: if you fall into a bad deed, then do after it a good deed such as prayer, charity, kindness, keeping ties of kinship and repentance, for that wipes out the bad deed. The third: deal with people with good manners, by smiling in their faces, with gentleness, softness, doing kindness and holding back harm.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4302:benefits",
+   "hadith": "4302",
+   "field": "benefits",
+   "ar": [
+    "فضل الله عزّ وجل على العباد في رحمته ومغفرته وعفوه.",
+    "اشتمل الحديث على الحقوق الثالثة: حق الله بالتقوى، وحق النفس بفعل الحسنات بعد السيئات، وحق الناس بالمعاملة بالأخلاق الحسنة.",
+    "الترغيب في فعل الحسنات بعد السيئات، وحسن الخلق من خصال التقوى، وإنما أفرد بالذكر للحاجة إلى بيانها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4302",
+   "sentences": [
+    "ዐዘ ወጀል የሆነው አላህ በእዝነቱ፣ በምሕረቱና በይቅርታው በባሮቹ ላይ ያለው ፀጋ።",
+    "ሐዲሱ ሶስቱን መብቶች አካቷል፦ የአላህን መብት እርሱን በመፍራት፣ የነፍስን መብት ከኃጢአቶች በኋላ መልካም ሥራዎችን በመሥራት፣ የሰዎችን መብት በመልካም ሥነ ምግባር በመያዝ።",
+    "ከኃጢአቶች በኋላ መልካም ሥራዎችን መሥራትን ማስወደድ፤ መልካም ሥነ ምግባርም አላህን ከመፍራት ባሕርያት ውስጥ ነው፤ ለብቻው የተጠቀሰውም እርሱን የማብራራት አስፈላጊነት ስላለ ብቻ ነው።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "ዐዘ ወጀል የሆነው አላህ በእዝነቱ፣ በምሕረቱና በይቅርታው በባሮቹ ላይ ያለው ፀጋ።",
+    "ሐዲሱ ሶስቱን መብቶች አካቷል፦ የአላህን መብት እርሱን በመፍራት፣ የነፍስን መብት ከኃጢአቶች በኋላ መልካም ሥራዎችን በመሥራት፣ የሰዎችን መብት በመልካም ሥነ ምግባር በመያዝ።",
+    "ከኃጢአቶች በኋላ መልካም ሥራዎችን መሥራትን ማስወደድ፤ መልካም ሥነ ምግባርም አላህን ከመፍራት ባሕርያት ውስጥ ነው፤ ለብቻው የተጠቀሰውም እርሱን የማብራራት አስፈላጊነት ስላለ ብቻ ነው።"
+   ],
+   "backSentences": [
+    "The grace of Allah, mighty and majestic, upon the servants in His mercy, His forgiveness and His pardon.",
+    "The hadith contains the three rights: the right of Allah by fearing Him, the right of the self by doing good deeds after bad deeds, and the right of people by dealing with them with good manners.",
+    "Encouraging doing good deeds after bad deeds; good character is among the traits of fearing Allah, and it was mentioned on its own only because of the need to explain it."
+   ],
+   "backTranslation": "The grace of Allah, mighty and majestic, upon the servants in His mercy, His forgiveness and His pardon. The hadith contains the three rights: the right of Allah by fearing Him, the right of the self by doing good deeds after bad deeds, and the right of people by dealing with them with good manners. Encouraging doing good deeds after bad deeds; good character is among the traits of fearing Allah, and it was mentioned on its own only because of the need to explain it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.dhikr": "«بالذكر» here is «أفرد بالذكر», singled out for mention, not the remembrance of Allah (dhikr)"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4310:sharh",
+   "hadith": "4310",
+   "field": "sharh",
+   "ar": "قال النبي صلى الله عليه وسلم : كان في أمة من الأمم قبلنا رجل قتل تسعة وتسعين نفسًا، ثم إنه ندم وسأل عن أعلم أهل الأرض يسأله: هل له من توبة؟ فدل على رجل، فوجد عابدًا ولكنه ليس عنده علم، فلما سأله قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة؟ فاستعظم الراهب هذا الذنب وقال: ليس لك توبة! فغضب الرجل وانزعج وقتل الراهب، فأتم به مائة نفس، ثم إنه سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال له: إنه قتل مائة نفس فهل له من توبة؟ قال: نعم! ومن الذي يحول بينه وبين التوبة؟ باب التوبة مفتوح، ولكن اذهب إلى القرية الفلانية؛ فإن فيها قومًا يعبدون الله، والأرض التي كان فيها كأنها -والله أعلم- دار كفر فأمره هذا العالم أن يهاجر بدينه إلى هذه القرية التي يعبد فيها الله سبحانه وتعالى ، فخرج تائبا نادمًا مهاجرًا بدينه إلى الأرض التي فيها القوم الذين يعبدون الله عز وجل، وفي منتصف الطريق أتاه الموت، فاختصمت فيه ملائكة العذاب وملائكة الرحمة، تقول ملائكة الرحمة: إنه تاب وجاء نادمًا تائبًا، فحصل بينهما خصومة، فبعث الله إليهم ملكًا ليحكم بينهم، فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها.\n فإن كانت أرض الكفر أقرب إليه فملائكة العذاب تقبض روحه، وإن كان إلى بلد الإيمان أقرب فملائكة الرحمة تقبض روحه.\nفقاسوا ما بينهما؛ فإذا البلد التي اتجه إليها -وهي بلد الإيمان-أقرب من البلد التي هاجر منها بنحو شبر -مسافة قريبة- فقبضته ملائكة الرحمة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4310",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እንዲህ አሉ፦ ከእኛ በፊት ከነበሩት ሕዝቦች መካከል በአንዱ ሕዝብ ውስጥ ዘጠና ዘጠኝ ነፍስ የገደለ አንድ ሰው ነበር፤ ከዚያም ተጸጸተ፤ ተውበት ይኖረው እንደሆነ ይጠይቀው ዘንድ ከምድር ሰዎች ሁሉ ይበልጥ ዐዋቂ ስለሆነው ሰው ጠየቀ።",
+    "ወደ አንድ ሰው ተጠቆመ፤ ዕውቀት የሌለው አንድ አምላኪ ሰው አገኘ፤ በጠየቀውም ጊዜ «قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة»?",
+    "አምላኪውም ይህን ወንጀል ከባድ አድርጎ ቆጠረውና፦ ለአንተ ተውበት የለህም አለ።",
+    "ሰውየውም ተቆጣ፣ ተረበሸም፤ አምላኪውንም ገደለው፤ በእርሱም መቶ ነፍስ አሟላ፤ ከዚያም «سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال» ለእርሱ፦ «إنه قتل مائة نفس فهل له من توبة»?",
+    "ዐዋቂውም፦ «نعم» አለ።",
+    "«ومن الذي يحول بينه وبين التوبة»?",
+    "የተውበት በር ክፍት ነው፤ ነገር ግን ወደ እንዲህ ያለችው መንደር ሂድ፤",
+    "በእርሷ ውስጥ አላህን የሚያመልኩ ሰዎች አሉና፤ እርሱ የነበረባት ምድር ደግሞ -አላህ ይበልጥ ያውቃል- የክህደት አገር ትመስላለች፤ ይህ ዐዋቂም አላህ ጥራት የተገባውና የላቀው ወደሚመለክባት ወደዚህች መንደር በሃይማኖቱ እንዲሰደድ አዘዘው፤ እርሱም ተውበት ያደረገ፣ የተጸጸተና በሃይማኖቱ የተሰደደ ሆኖ ዐዘ ወጀል የሆነውን አላህን የሚያመልኩ ሰዎች ወዳሉባት ምድር ወጣ፤ በግማሽ «الطريق أتاه الموت، فاختصمت فيه ملائكة» የቅጣትና የእዝነት መላእክት በእርሱ ላይ ተከራከሩ፤ የእዝነት መላእክት፦ እርሱ ተውበት አድርጓል፤ ተጸጽቶና ተመልሶ መጥቷል አሉ፤ በመካከላቸውም ክርክር ተፈጠረ፤ አላህም በመካከላቸው እንዲፈርድ አንድ መልአክ ላከላቸው፤ «فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها»።",
+    "የክህደት አገር ይበልጥ ቅርብ ከሆነች የቅጣት መላእክት ነፍሱን ይወስዳሉ፤ ወደ ኢማን አገር ይበልጥ ቅርብ ከሆነ ደግሞ የእዝነት መላእክት ነፍሱን ይወስዳሉ።",
+    "በሁለቱ መካከል ያለውንም ርቀት ለኩ፤",
+    "እነሆ ያቀናባት አገር -እርሷም የኢማን አገር ናት- ከተሰደደባት አገር በአንድ ስንዝር ያህል -በቅርብ ርቀት- ቀርባ ተገኘች፤ የእዝነት መላእክትም ነፍሱን ወሰዱ።"
+   ],
+   "breaks": [
+    0,
+    8,
+    9
+   ],
+   "text": "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እንዲህ አሉ፦ ከእኛ በፊት ከነበሩት ሕዝቦች መካከል በአንዱ ሕዝብ ውስጥ ዘጠና ዘጠኝ ነፍስ የገደለ አንድ ሰው ነበር፤ ከዚያም ተጸጸተ፤ ተውበት ይኖረው እንደሆነ ይጠይቀው ዘንድ ከምድር ሰዎች ሁሉ ይበልጥ ዐዋቂ ስለሆነው ሰው ጠየቀ። ወደ አንድ ሰው ተጠቆመ፤ ዕውቀት የሌለው አንድ አምላኪ ሰው አገኘ፤ በጠየቀውም ጊዜ «قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة»? አምላኪውም ይህን ወንጀል ከባድ አድርጎ ቆጠረውና፦ ለአንተ ተውበት የለህም አለ። ሰውየውም ተቆጣ፣ ተረበሸም፤ አምላኪውንም ገደለው፤ በእርሱም መቶ ነፍስ አሟላ፤ ከዚያም «سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال» ለእርሱ፦ «إنه قتل مائة نفس فهل له من توبة»? ዐዋቂውም፦ «نعم» አለ። «ومن الذي يحول بينه وبين التوبة»? የተውበት በር ክፍት ነው፤ ነገር ግን ወደ እንዲህ ያለችው መንደር ሂድ፤ በእርሷ ውስጥ አላህን የሚያመልኩ ሰዎች አሉና፤ እርሱ የነበረባት ምድር ደግሞ -አላህ ይበልጥ ያውቃል- የክህደት አገር ትመስላለች፤ ይህ ዐዋቂም አላህ ጥራት የተገባውና የላቀው ወደሚመለክባት ወደዚህች መንደር በሃይማኖቱ እንዲሰደድ አዘዘው፤ እርሱም ተውበት ያደረገ፣ የተጸጸተና በሃይማኖቱ የተሰደደ ሆኖ ዐዘ ወጀል የሆነውን አላህን የሚያመልኩ ሰዎች ወዳሉባት ምድር ወጣ፤ በግማሽ «الطريق أتاه الموت، فاختصمت فيه ملائكة» የቅጣትና የእዝነት መላእክት በእርሱ ላይ ተከራከሩ፤ የእዝነት መላእክት፦ እርሱ ተውበት አድርጓል፤ ተጸጽቶና ተመልሶ መጥቷል አሉ፤ በመካከላቸውም ክርክር ተፈጠረ፤ አላህም በመካከላቸው እንዲፈርድ አንድ መልአክ ላከላቸው፤ «فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها»።\n\nየክህደት አገር ይበልጥ ቅርብ ከሆነች የቅጣት መላእክት ነፍሱን ይወስዳሉ፤ ወደ ኢማን አገር ይበልጥ ቅርብ ከሆነ ደግሞ የእዝነት መላእክት ነፍሱን ይወስዳሉ።\n\nበሁለቱ መካከል ያለውንም ርቀት ለኩ፤ እነሆ ያቀናባት አገር -እርሷም የኢማን አገር ናት- ከተሰደደባት አገር በአንድ ስንዝር ያህል -በቅርብ ርቀት- ቀርባ ተገኘች፤ የእዝነት መላእክትም ነፍሱን ወሰዱ።",
+   "backSentences": [
+    "The Prophet, may Allah's peace and blessings be upon him, said: in a nation of the nations before us there was a man who killed ninety-nine souls; then he regretted it and asked about the most knowledgeable of the people of the earth, to ask him: does he have any repentance?",
+    "He was directed to a man, and he found a worshipper who had no knowledge; when he asked him, «قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة»?",
+    "The worshipper considered this sin enormous and said: You have no repentance.",
+    "The man became angry and upset and killed the worshipper, completing a hundred souls with him; then he «سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال» to him: «إنه قتل مائة نفس فهل له من توبة»?",
+    "The scholar said: «نعم».",
+    "«ومن الذي يحول بينه وبين التوبة»?",
+    "The door of repentance is open, but go to such-and-such a town;",
+    "for in it are people who worship Allah, and the land he was in was, it seems -and Allah knows best- a land of disbelief; so this scholar commanded him to emigrate with his religion to this town in which Allah, glory be to Him, the Exalted, is worshipped; so he went out repentant, regretful, emigrating with his religion to the land in which are the people who worship Allah, mighty and majestic; and halfway «الطريق أتاه الموت، فاختصمت فيه ملائكة» of punishment and the angels of mercy disputed over him; the angels of mercy said: he repented and came regretful and repentant; a dispute arose between them, and Allah sent them an angel to judge between them, «فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها».",
+    "If the land of disbelief was nearer to him, the angels of punishment would take his soul, and if he was nearer to the land of faith, the angels of mercy would take his soul.",
+    "So they measured the distance between the two;",
+    "and the town he was heading for -the land of faith- was nearer than the town he had emigrated from by about a hand-span -a short distance- so the angels of mercy took him."
+   ],
+   "backTranslation": "The Prophet, may Allah's peace and blessings be upon him, said: in a nation of the nations before us there was a man who killed ninety-nine souls; then he regretted it and asked about the most knowledgeable of the people of the earth, to ask him: does he have any repentance? He was directed to a man, and he found a worshipper who had no knowledge; when he asked him, «قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة»? The worshipper considered this sin enormous and said: You have no repentance. The man became angry and upset and killed the worshipper, completing a hundred souls with him; then he «سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال» to him: «إنه قتل مائة نفس فهل له من توبة»? The scholar said: «نعم». «ومن الذي يحول بينه وبين التوبة»? The door of repentance is open, but go to such-and-such a town; for in it are people who worship Allah, and the land he was in was, it seems -and Allah knows best- a land of disbelief; so this scholar commanded him to emigrate with his religion to this town in which Allah, glory be to Him, the Exalted, is worshipped; so he went out repentant, regretful, emigrating with his religion to the land in which are the people who worship Allah, mighty and majestic; and halfway «الطريق أتاه الموت، فاختصمت فيه ملائكة» of punishment and the angels of mercy disputed over him; the angels of mercy said: he repented and came regretful and repentant; a dispute arose between them, and Allah sent them an angel to judge between them, «فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها». If the land of disbelief was nearer to him, the angels of punishment would take his soul, and if he was nearer to the land of faith, the angels of mercy would take his soul. So they measured the distance between the two; and the town he was heading for -the land of faith- was nearer than the town he had emigrated from by about a hand-span -a short distance- so the angels of mercy took him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.iman",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu",
+    "s.tawbah"
+   ],
+   "keptArabic": [
+    "قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة",
+    "سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال",
+    "إنه قتل مائة نفس فهل له من توبة",
+    "نعم",
+    "ومن الذي يحول بينه وبين التوبة",
+    "الطريق أتاه الموت، فاختصمت فيه ملائكة",
+    "فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها"
+   ],
+   "keptMore": [
+    {
+     "ar": "نعم",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن الذي يحول بينه وبين التوبة",
+     "why": "speech"
+    },
+    {
+     "ar": "فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4310:benefits",
+   "hadith": "4310",
+   "field": "benefits",
+   "ar": [
+    "حسن أسلوب النبي -صلى الله عليه وسلم- واستعماله أسلوب القصة في التوجيه والموعظة.",
+    "جواز التحدث عن الأمم السابقة مما لم يأت الإسلام بما يخالفه.",
+    "النفوس التي فيها استعداد للخير والحق ترجع إلى الاستقامة وإن انحرفت بها الأهواء حينًا عن طريق الهدى.",
+    "فضل العلم مع قلة العبادة على كثرة العبادة مع الجهل.",
+    "العالم يهتدي بنور الحق والعلم فيوفق للهدى فينتفع وينفع.",
+    "باب التوبة مفتوح، والتائب مقبول مهما عظُم منه الذنب وكثُر.",
+    "على الداعي إلى الخير أن يكون ذا حكمة بالغة؛ بحيث يفطن إلى ما يصلح النفوس، ويسلك بها سبيل الأمل وفتح باب الرجاء.",
+    "قبول توبة القاتل عمدًا.",
+    "مجانبة أهل المعاصي ومقاطعتهم ما داموا على حالهم، ومصاحبة أهل التقوى والعلم والصلاح.",
+    "حب الله تعالى لتوبة عباده وإخباره الملائكة بذلك مباهاة بهم.",
+    "بذل الجهد وتحمل المشقة من أجل اللحاق بالصالحين، وفعل عمل المقربين دليل صدق الرغبة في التوبة إلى الله -عز وجل-.",
+    "قدرة الملائكة على التشكل.",
+    "إذا تعارضت الأدلة والأحوال وتعددت البينات عند الحاكم، فله أن يستدل بالقرائن على الترجيح.",
+    "جواز التحكيم.",
+    "من خرج مهاجرًا في سبيل الله فمات فقد وقع أجره على الله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4310",
+   "sentences": [
+    "የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የአነጋገር ስልት ውበትና በመምራትና በመምከር ውስጥ የታሪክ ስልትን መጠቀማቸው።",
+    "ኢስላም የሚቃረነውን ነገር ባላመጣበት ጉዳይ ስለቀደሙት ሕዝቦች መናገር የተፈቀደ መሆኑ።",
+    "ለመልካምና ለእውነት ዝግጁነት ያላቸው ነፍሶች ስሜቶች ለጊዜው ከቅኑ መንገድ ቢያስወጧቸውም ወደ ቀጥተኛነት ይመለሳሉ።",
+    "ዕውቀት ከትንሽ አምልኮ ጋር ከድንቁርና ጋር ካለ ብዙ አምልኮ የበለጠ መሆኑ።",
+    "ዐዋቂ ሰው በእውነትና በዕውቀት ብርሃን ይመራል፤ ለቅን መንገድም ይገጠማል፤ ራሱ ይጠቀማል ሌሎችንም ይጠቅማል።",
+    "የተውበት በር ክፍት ነው፤ ተውበት ያደረገ ሰው ወንጀሉ ምንም ያህል ቢከብድና ቢበዛ ተቀባይነት ያገኛል።",
+    "ወደ መልካም ነገር የሚጣራ ሰው የተሟላ ጥበብ ባለቤት መሆን አለበት፤",
+    "ነፍሶችን የሚያስተካክለውን ነገር እንዲገነዘብና በተስፋና የመልካም ጠበቃን በር በመክፈት መንገድ እንዲመራቸው።",
+    "ሆን ብሎ የገደለ ሰው ተውበት ተቀባይነት ማግኘቱ።",
+    "የወንጀለኞችን ሰዎች በሁኔታቸው እስካሉ ድረስ መራቅና ማቋረጥ፣ አላህን የሚፈሩትን፣ ዐዋቂዎችንና ደጋጎችን መወዳጀት።",
+    "ተዓላ የሆነው አላህ የባሮቹን ተውበት መውደዱና በእነርሱ በመኩራት ይህንኑ ለመላእክት መናገሩ።",
+    "ከደጋጎች ጋር ለመቀላቀል ጥረት ማድረግና ችግርን መቻል፣ የቅርብ ባሮችንም ሥራ መሥራት ወደ ዐዘ ወጀል አላህ ተውበት የማድረግ ፍላጎት እውነተኛ ስለመሆኑ ማስረጃ ነው።",
+    "መላእክት የተለያዩ ቅርጾችን የመያዝ ችሎታ እንዳላቸው።",
+    "በዳኛ ዘንድ ማስረጃዎችና ሁኔታዎች ቢጋጩና ማስረጃዎች ቢበዙ የበለጠውን ለመለየት በአመላካቾች መጠቀም ይችላል።",
+    "ሽምግልና የተፈቀደ መሆኑ።",
+    "በአላህ መንገድ ተሰዳጅ ሆኖ የወጣና የሞተ ሰው ምንዳው በአላህ ዘንድ ተረጋግጧል።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "text": [
+    "የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የአነጋገር ስልት ውበትና በመምራትና በመምከር ውስጥ የታሪክ ስልትን መጠቀማቸው።",
+    "ኢስላም የሚቃረነውን ነገር ባላመጣበት ጉዳይ ስለቀደሙት ሕዝቦች መናገር የተፈቀደ መሆኑ።",
+    "ለመልካምና ለእውነት ዝግጁነት ያላቸው ነፍሶች ስሜቶች ለጊዜው ከቅኑ መንገድ ቢያስወጧቸውም ወደ ቀጥተኛነት ይመለሳሉ።",
+    "ዕውቀት ከትንሽ አምልኮ ጋር ከድንቁርና ጋር ካለ ብዙ አምልኮ የበለጠ መሆኑ።",
+    "ዐዋቂ ሰው በእውነትና በዕውቀት ብርሃን ይመራል፤ ለቅን መንገድም ይገጠማል፤ ራሱ ይጠቀማል ሌሎችንም ይጠቅማል።",
+    "የተውበት በር ክፍት ነው፤ ተውበት ያደረገ ሰው ወንጀሉ ምንም ያህል ቢከብድና ቢበዛ ተቀባይነት ያገኛል።",
+    "ወደ መልካም ነገር የሚጣራ ሰው የተሟላ ጥበብ ባለቤት መሆን አለበት፤ ነፍሶችን የሚያስተካክለውን ነገር እንዲገነዘብና በተስፋና የመልካም ጠበቃን በር በመክፈት መንገድ እንዲመራቸው።",
+    "ሆን ብሎ የገደለ ሰው ተውበት ተቀባይነት ማግኘቱ።",
+    "የወንጀለኞችን ሰዎች በሁኔታቸው እስካሉ ድረስ መራቅና ማቋረጥ፣ አላህን የሚፈሩትን፣ ዐዋቂዎችንና ደጋጎችን መወዳጀት።",
+    "ተዓላ የሆነው አላህ የባሮቹን ተውበት መውደዱና በእነርሱ በመኩራት ይህንኑ ለመላእክት መናገሩ።",
+    "ከደጋጎች ጋር ለመቀላቀል ጥረት ማድረግና ችግርን መቻል፣ የቅርብ ባሮችንም ሥራ መሥራት ወደ ዐዘ ወጀል አላህ ተውበት የማድረግ ፍላጎት እውነተኛ ስለመሆኑ ማስረጃ ነው።",
+    "መላእክት የተለያዩ ቅርጾችን የመያዝ ችሎታ እንዳላቸው።",
+    "በዳኛ ዘንድ ማስረጃዎችና ሁኔታዎች ቢጋጩና ማስረጃዎች ቢበዙ የበለጠውን ለመለየት በአመላካቾች መጠቀም ይችላል።",
+    "ሽምግልና የተፈቀደ መሆኑ።",
+    "በአላህ መንገድ ተሰዳጅ ሆኖ የወጣና የሞተ ሰው ምንዳው በአላህ ዘንድ ተረጋግጧል።"
+   ],
+   "backSentences": [
+    "The excellence of the Prophet's manner, may Allah's peace and blessings be upon him, and his use of the story in guidance and admonition.",
+    "The permissibility of speaking about earlier nations in what Islam has not brought anything contrary to.",
+    "Souls in which there is readiness for good and truth return to uprightness, even if desires turn them aside for a while from the way of guidance.",
+    "The superiority of knowledge with little worship over much worship with ignorance.",
+    "The scholar is guided by the light of truth and knowledge, so he is granted success to guidance, benefits himself and brings benefit to others.",
+    "The door of repentance is open, and the repentant is accepted however great and many his sins.",
+    "The one who calls to good must have consummate wisdom;",
+    "so that he perceives what sets souls right, and leads them along the way of hope and of opening the door of good expectation.",
+    "The acceptance of the repentance of one who killed intentionally.",
+    "Keeping away from the people of sins and cutting them off as long as they remain in their state, and keeping company with the people of piety, knowledge and righteousness.",
+    "Allah the Exalted's love of the repentance of His servants, and His telling the angels of it, taking pride in them.",
+    "Striving and bearing hardship to join the righteous, and doing the deeds of those brought near, is a sign of a true wish to repent to Allah, mighty and majestic.",
+    "The ability of the angels to take on forms.",
+    "If proofs and circumstances conflict and the evidences multiply before the judge, he may use indications to decide which is weightier.",
+    "The permissibility of arbitration.",
+    "Whoever goes out emigrating in the path of Allah and dies, his reward is established with Allah."
+   ],
+   "backTranslation": "The excellence of the Prophet's manner, may Allah's peace and blessings be upon him, and his use of the story in guidance and admonition. The permissibility of speaking about earlier nations in what Islam has not brought anything contrary to. Souls in which there is readiness for good and truth return to uprightness, even if desires turn them aside for a while from the way of guidance. The superiority of knowledge with little worship over much worship with ignorance. The scholar is guided by the light of truth and knowledge, so he is granted success to guidance, benefits himself and brings benefit to others. The door of repentance is open, and the repentant is accepted however great and many his sins. The one who calls to good must have consummate wisdom; so that he perceives what sets souls right, and leads them along the way of hope and of opening the door of good expectation. The acceptance of the repentance of one who killed intentionally. Keeping away from the people of sins and cutting them off as long as they remain in their state, and keeping company with the people of piety, knowledge and righteousness. Allah the Exalted's love of the repentance of His servants, and His telling the angels of it, taking pride in them. Striving and bearing hardship to join the righteous, and doing the deeds of those brought near, is a sign of a true wish to repent to Allah, mighty and majestic. The ability of the angels to take on forms. If proofs and circumstances conflict and the evidences multiply before the judge, he may use indications to decide which is weightier. The permissibility of arbitration. Whoever goes out emigrating in the path of Allah and dies, his reward is established with Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.ibadah",
+    "s.islam",
+    "s.malaikah",
+    "s.nabi",
+    "s.saw",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4313:sharh",
+   "hadith": "4313",
+   "field": "sharh",
+   "ar": "يخبر صلى الله عليه وسلم أن الله أشد فرحًا برجوع عبده إليه بطاعته وامتثال أمره مخلصا من قلبه، من فرح أحدكم كان في أرض فلاة، ليس حوله أحد، لا ماء ولا طعام ولا أناس، وضاع بعيره، فجعل يطلبه فلم يجده، فذهب إلى شجرة ونام تحتها ينتظر الموت! قد أيس من بعيره، وأيس من حياته؛ لأن طعامه وشرابه على بعيره، والبعير قد ضاع، فبينما هو كذلك وجد بعيره فجأة عنده قد تعلق خطامه بالشجرة التي هو نائم تحتها، فبأي شيء يقدر هذا الفرح؟ هذا الفرح لا يمكن أن يتصوره أحد إلا من وقع في مثل هذه الحال! لأنه فرح عظيم، فرح بالحياة بعد الموت، ولهذا أخذ بالخطام، وقال: \"اللهم أنت عبدي وأنا ربك\"! أراد أن يثني على الله فيقول: \"اللهم أنت ربي وأنا عبدك\" لكن من شدة فرحه أخطأ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4313",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና አላህ ባሪያው ከልቡ ቅን ሆኖ እርሱን በመታዘዝና ትእዛዙን በመፈጸም ወደ እርሱ በመመለሱ የሚደሰተው ደስታ፣ በዙሪያው ማንም፣ ውኃም ምግብም ሰዎችም በሌሉበት በረሃ ምድር ላይ ከነበረ፣ ግመሉ ጠፍቶበት ሲፈልገው ካላገኘውና ወደ አንዲት ዛፍ ሄዶ ሞትን እየጠበቀ ከሥሯ ከተኛ ከአንዳችሁ ደስታ ይበልጥ ብርቱ መሆኑን ይናገራሉ።",
+    "ግመሉን ተስፋ ቆርጦ ነበር፤ ሕይወቱንም ተስፋ ቆርጦ ነበር፤",
+    "ምክንያቱም ምግቡና መጠጡ በግመሉ ላይ ነበር፤ ግመሉም ጠፍቷል፤ በዚህ ሁኔታ ላይ እያለ ልጓሙ ከሥሯ በተኛባት ዛፍ ላይ ተንጠልጥሎ ግመሉን በድንገት አጠገቡ አገኘው፤ ታዲያ ይህ ደስታ በምን ይለካል?",
+    "ይህን ደስታ እንደዚህ ባለ ሁኔታ ውስጥ የወደቀ ሰው እንጂ ማንም ሊገምተው አይችልም።",
+    "ምክንያቱም ታላቅ ደስታ ነው፤ ከሞት በኋላ በሕይወት የመደሰት ደስታ ነው፤ ስለዚህም ሰውየው ልጓሙን ያዘና፦ «اللهم أنت عبدي وأنا ربك» አለ።",
+    "አላህን ሊያወድስና፦ \"አላህ ሆይ፣ አንተ ጌታዬ ነህ፤ እኔም ባሪያህ ነኝ\" ሊል ፈልጎ ነበር፤ ነገር ግን ከደስታው ብርታት የተነሳ ተሳሳተ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና አላህ ባሪያው ከልቡ ቅን ሆኖ እርሱን በመታዘዝና ትእዛዙን በመፈጸም ወደ እርሱ በመመለሱ የሚደሰተው ደስታ፣ በዙሪያው ማንም፣ ውኃም ምግብም ሰዎችም በሌሉበት በረሃ ምድር ላይ ከነበረ፣ ግመሉ ጠፍቶበት ሲፈልገው ካላገኘውና ወደ አንዲት ዛፍ ሄዶ ሞትን እየጠበቀ ከሥሯ ከተኛ ከአንዳችሁ ደስታ ይበልጥ ብርቱ መሆኑን ይናገራሉ። ግመሉን ተስፋ ቆርጦ ነበር፤ ሕይወቱንም ተስፋ ቆርጦ ነበር፤ ምክንያቱም ምግቡና መጠጡ በግመሉ ላይ ነበር፤ ግመሉም ጠፍቷል፤ በዚህ ሁኔታ ላይ እያለ ልጓሙ ከሥሯ በተኛባት ዛፍ ላይ ተንጠልጥሎ ግመሉን በድንገት አጠገቡ አገኘው፤ ታዲያ ይህ ደስታ በምን ይለካል? ይህን ደስታ እንደዚህ ባለ ሁኔታ ውስጥ የወደቀ ሰው እንጂ ማንም ሊገምተው አይችልም። ምክንያቱም ታላቅ ደስታ ነው፤ ከሞት በኋላ በሕይወት የመደሰት ደስታ ነው፤ ስለዚህም ሰውየው ልጓሙን ያዘና፦ «اللهم أنت عبدي وأنا ربك» አለ። አላህን ሊያወድስና፦ \"አላህ ሆይ፣ አንተ ጌታዬ ነህ፤ እኔም ባሪያህ ነኝ\" ሊል ፈልጎ ነበር፤ ነገር ግን ከደስታው ብርታት የተነሳ ተሳሳተ።",
+   "backSentences": [
+    "The Prophet, may Allah's peace and blessings be upon him, tells that Allah is more joyful at His servant's return to Him by obeying Him and following His command, sincerely from his heart, than the joy of one of you who was in a desert land with no one around him, no water, no food and no people, and his camel was lost, so he began to search for it but did not find it, so he went to a tree and slept under it waiting for death.",
+    "He had lost hope of his camel and lost hope of his life;",
+    "because his food and drink were on his camel, and the camel was lost; while he was like that, he suddenly found his camel beside him, its halter caught on the tree under which he was sleeping; so by what can this joy be measured?",
+    "No one can imagine this joy except one who has fallen into a state like this.",
+    "Because it is a great joy, a joy at life after death; for this reason the man took hold of the halter and said: «اللهم أنت عبدي وأنا ربك».",
+    "He wanted to praise Allah and say: \"O Allah, You are my Lord and I am Your servant\", but from the intensity of his joy he made a mistake."
+   ],
+   "backTranslation": "The Prophet, may Allah's peace and blessings be upon him, tells that Allah is more joyful at His servant's return to Him by obeying Him and following His command, sincerely from his heart, than the joy of one of you who was in a desert land with no one around him, no water, no food and no people, and his camel was lost, so he began to search for it but did not find it, so he went to a tree and slept under it waiting for death. He had lost hope of his camel and lost hope of his life; because his food and drink were on his camel, and the camel was lost; while he was like that, he suddenly found his camel beside him, its halter caught on the tree under which he was sleeping; so by what can this joy be measured? No one can imagine this joy except one who has fallen into a state like this. Because it is a great joy, a joy at life after death; for this reason the man took hold of the halter and said: «اللهم أنت عبدي وأنا ربك». He wanted to praise Allah and say: \"O Allah, You are my Lord and I am Your servant\", but from the intensity of his joy he made a mistake.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "اللهم أنت عبدي وأنا ربك"
+   ],
+   "otherQuotes": [
+    {
+     "ar": "اللهم أنت ربي وأنا عبدك",
+     "kind": "phrase",
+     "why": "the explainer's own phrase: what the man meant to say in praise of Allah before he erred from joy; not a quote of a hadith or of our hadith's words (it reverses the man's words in our text), translated"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4313:benefits",
+   "hadith": "4313",
+   "field": "benefits",
+   "ar": [
+    "إثبات صفة الفرح لله -عز وجل- على ما يليق بجلال الله سبحانه.",
+    "رحمة الله تعالى بعباده بقبول توبتهم، وحبه إياهم.",
+    "الترغيب في التوبة والحث عليها.",
+    "عدم المؤاخذة في الخطأ غير المتعمد.",
+    "الحض على محاسبة النفس.",
+    "جواز استعمال ضرب المثل لتقريب المعنى في التعليم، اقتداء بالنبي -صلى الله عليه وسلم-.",
+    "جواز القسم للتأكيد على ما فيه فائدة ومصلحة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4313",
+   "sentences": [
+    "የደስታ ባሕርይ ለዐዘ ወጀል አላህ ለክብሩ በሚገባው መልኩ እንዳለ ማረጋገጥ፤ እርሱ ጥራት የተገባው ነው።",
+    "ተዓላ የሆነው አላህ ተውበታቸውን በመቀበል ለባሮቹ ያለው እዝነትና ለእነርሱ ያለው ውዴታ።",
+    "ተውበትን ማስወደድና በእርሱ ላይ ማነሳሳት።",
+    "ሆን ተብሎ ባልተፈጸመ ስሕተት ተጠያቂ አለመሆን።",
+    "ነፍስን በመተሳሰብ ላይ ማነሳሳት።",
+    "ነቢዩን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በመከተል በማስተማር ውስጥ ትርጉምን ለማቅረብ ምሳሌን መጠቀም የተፈቀደ መሆኑ።",
+    "ጥቅምና መልካም ነገር ያለበትን ጉዳይ ለማጠናከር መማል የተፈቀደ መሆኑ።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "የደስታ ባሕርይ ለዐዘ ወጀል አላህ ለክብሩ በሚገባው መልኩ እንዳለ ማረጋገጥ፤ እርሱ ጥራት የተገባው ነው።",
+    "ተዓላ የሆነው አላህ ተውበታቸውን በመቀበል ለባሮቹ ያለው እዝነትና ለእነርሱ ያለው ውዴታ።",
+    "ተውበትን ማስወደድና በእርሱ ላይ ማነሳሳት።",
+    "ሆን ተብሎ ባልተፈጸመ ስሕተት ተጠያቂ አለመሆን።",
+    "ነፍስን በመተሳሰብ ላይ ማነሳሳት።",
+    "ነቢዩን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በመከተል በማስተማር ውስጥ ትርጉምን ለማቅረብ ምሳሌን መጠቀም የተፈቀደ መሆኑ።",
+    "ጥቅምና መልካም ነገር ያለበትን ጉዳይ ለማጠናከር መማል የተፈቀደ መሆኑ።"
+   ],
+   "backSentences": [
+    "Affirming the attribute of joy for Allah, mighty and majestic, in the way befitting the majesty of Allah, glory be to Him.",
+    "The mercy of Allah the Exalted to His servants in accepting their repentance, and His love for them.",
+    "Encouraging repentance and urging it.",
+    "No blame for a mistake that is not intended.",
+    "Urging self-accounting.",
+    "The permissibility of using parables to bring the meaning near in teaching, following the Prophet, may Allah's peace and blessings be upon him.",
+    "The permissibility of swearing to emphasise what has benefit and good in it."
+   ],
+   "backTranslation": "Affirming the attribute of joy for Allah, mighty and majestic, in the way befitting the majesty of Allah, glory be to Him. The mercy of Allah the Exalted to His servants in accepting their repentance, and His love for them. Encouraging repentance and urging it. No blame for a mistake that is not intended. Urging self-accounting. The permissibility of using parables to bring the meaning near in teaching, following the Prophet, may Allah's peace and blessings be upon him. The permissibility of swearing to emphasise what has benefit and good in it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
