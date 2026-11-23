@@ -12002,6 +12002,30 @@
    "reviewer": null
   },
   {
+   "id": "quran:4:44",
+   "ar": "ألم تعلم -أيها الرسول- أمر اليهود الذين أُعطوا حظًّا من العلم مما جاءهم من التوراة، يستبدلون الضلالة بالهدى، ويتركون ما لديهم من الحجج والبراهين، الدالة على صدق رسالة الرسول محمد صلى الله عليه وسلم، ويتمنون لكم -أيها المؤمنون المهتدون- أن تنحرفوا عن الطريق المستقيم؛ لتكونوا ضالين مثلهم.",
+   "sentences": [
+    "Ṣé o kò mọ ọ̀rọ̀ – ìwọ Òjíṣẹ́ – àwọn yẹhudi tí wọ́n fún ní ìpín kan nínú ìmọ̀ láti inú ohun tí ó dé bá wọn nínú at-Taorāh, tí wọ́n ń fi ìṣìnà pààrọ̀ ìmọ̀nà, tí wọ́n sì ń fi àwọn ẹ̀rí àti àrídájú tó wà lọ́dọ̀ wọn sílẹ̀, èyí tó ń tọ́ka sí òdodo iṣẹ́ òjíṣẹ́ Òjíṣẹ́ Muhammad ﷺ, tí wọ́n sì ń fẹ́ fún yín – ẹ̀yin onígbàgbọ́ òdodo tí ẹ mọ̀nà – kí ẹ yẹ̀ kúrò ní ọ̀nà tààrà;",
+    "kí ẹ lè di olùṣìnà bíi tiwọn."
+   ],
+   "text": "Ṣé o kò mọ ọ̀rọ̀ – ìwọ Òjíṣẹ́ – àwọn yẹhudi tí wọ́n fún ní ìpín kan nínú ìmọ̀ láti inú ohun tí ó dé bá wọn nínú at-Taorāh, tí wọ́n ń fi ìṣìnà pààrọ̀ ìmọ̀nà, tí wọ́n sì ń fi àwọn ẹ̀rí àti àrídájú tó wà lọ́dọ̀ wọn sílẹ̀, èyí tó ń tọ́ka sí òdodo iṣẹ́ òjíṣẹ́ Òjíṣẹ́ Muhammad ﷺ, tí wọ́n sì ń fẹ́ fún yín – ẹ̀yin onígbàgbọ́ òdodo tí ẹ mọ̀nà – kí ẹ yẹ̀ kúrò ní ọ̀nà tààrà; kí ẹ lè di olùṣìnà bíi tiwọn.",
+   "backSentences": [
+    "Do you not know the matter – O Messenger – of the Jews who were given a share of knowledge from what came to them in the Torah, who exchange straying for guidance, and leave aside the proofs and evidences that are with them, which point to the truth of the messengership of the Messenger Muhammad ﷺ, and who wish for you – O believers who are guided – that you turn away from the straight way;",
+    "so that you may become strayers like them."
+   ],
+   "backTranslation": "Do you not know the matter – O Messenger – of the Jews who were given a share of knowledge from what came to them in the Torah, who exchange straying for guidance, and leave aside the proofs and evidences that are with them, which point to the truth of the messengership of the Messenger Muhammad ﷺ, and who wish for you – O believers who are guided – that you turn away from the straight way; so that you may become strayers like them.",
+   "glossaryTerms": [
+    "m.huda",
+    "m.muminun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:4:45",
    "ar": "والله سبحانه وتعالى أعلم منكم -أيها المؤمنون- بعداوة هؤلاء اليهود لكم، وكفى بالله وليًّا يتولاكم، وكفى به نصيرًا ينصركم على أعدائكم.",
    "sentences": [
@@ -12015,6 +12039,39 @@
    "glossaryTerms": [
     "m.allah",
     "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:47",
+   "ar": "يا أهل الكتاب، صدِّقوا واعملوا بما نزَّلنا من القرآن، مصدقًا لما معكم من الكتب من قبل أن نأخذكم بسوء صنيعكم، فنمحو الوجوه ونحولها قِبَلَ الظهور، أو نلعن هؤلاء المفسدين بمسخهم قردة وخنازير، كما لعنَّا اليهود مِن أصحاب السبت، الذين نُهوا عن الصيد فيه فلم ينتهوا، فغضب الله عليهم، وطردهم من رحمته، وكان أمر الله نافذًا في كل حال.",
+   "sentences": [
+    "Ẹ̀yin tí A fún ní tírà, ẹ gbàgbọ́, kí ẹ sì ṣiṣẹ́ pẹ̀lú “ohun tí A sọ̀kalẹ̀, tí ó ń fi ohun tó jẹ́ òdodo rinlẹ̀ nípa èyí tó wà pẹ̀lú yín” [an-Nisā’ 4:47, ìtumọ̀ al-Ƙur’ān ti Mikail] – òun ni al-Ƙur’ān, èyí tó ń fi òdodo àwọn tírà tó wà lọ́wọ́ yín rinlẹ̀ –, ṣíwájú kí A tó mú yín nítorí aburú ìṣe yín, kí A pa àwọn ojú rẹ́, kí A sì yí wọn padà sí ẹ̀yìn, tàbí kí A ṣẹ́bi lé àwọn òbìlẹ̀jẹ́ wọ̀nyí nípa sísọ wọ́n di ọ̀bọ àti ẹlẹ́dẹ̀, gẹ́gẹ́ bí A ṣe ṣẹ́bi lé àwọn yẹhudi nínú àwọn ẹlẹ́sabt, àwọn tí wọ́n kọ̀ fún láti pẹja nínú rẹ̀, tí wọn kò sì jáwọ́, nítorí náà Allāhu bínú sí wọn, Ó sì lé wọn jìnnà sí àànú Rẹ̀; àṣẹ Allāhu sì máa ń ṣẹ ní gbogbo ipò."
+   ],
+   "text": "Ẹ̀yin tí A fún ní tírà, ẹ gbàgbọ́, kí ẹ sì ṣiṣẹ́ pẹ̀lú “ohun tí A sọ̀kalẹ̀, tí ó ń fi ohun tó jẹ́ òdodo rinlẹ̀ nípa èyí tó wà pẹ̀lú yín” [an-Nisā’ 4:47, ìtumọ̀ al-Ƙur’ān ti Mikail] – òun ni al-Ƙur’ān, èyí tó ń fi òdodo àwọn tírà tó wà lọ́wọ́ yín rinlẹ̀ –, ṣíwájú kí A tó mú yín nítorí aburú ìṣe yín, kí A pa àwọn ojú rẹ́, kí A sì yí wọn padà sí ẹ̀yìn, tàbí kí A ṣẹ́bi lé àwọn òbìlẹ̀jẹ́ wọ̀nyí nípa sísọ wọ́n di ọ̀bọ àti ẹlẹ́dẹ̀, gẹ́gẹ́ bí A ṣe ṣẹ́bi lé àwọn yẹhudi nínú àwọn ẹlẹ́sabt, àwọn tí wọ́n kọ̀ fún láti pẹja nínú rẹ̀, tí wọn kò sì jáwọ́, nítorí náà Allāhu bínú sí wọn, Ó sì lé wọn jìnnà sí àànú Rẹ̀; àṣẹ Allāhu sì máa ń ṣẹ ní gbogbo ipò.",
+   "backSentences": [
+    "O you whom We gave the Book, believe, and act upon \"what We sent down, which establishes the truth of that which is with you\" [4:47, translation of the meanings by Mikail] – it is the Qur'an, which establishes the truth of the books that are in your hands –, before We seize you for your evil doing, and wipe out the faces and turn them back towards the back, or curse these corrupters by turning them into monkeys and pigs, as We cursed the Jews among the people of the Sabbath, those who were forbidden to fish on it, and did not desist, so Allah was angry with them, and drove them far from His mercy; and the command of Allah is always carried out in every state."
+   ],
+   "backTranslation": "O you whom We gave the Book, believe, and act upon \"what We sent down, which establishes the truth of that which is with you\" [4:47, translation of the meanings by Mikail] – it is the Qur'an, which establishes the truth of the books that are in your hands –, before We seize you for your evil doing, and wipe out the faces and turn them back towards the back, or curse these corrupters by turning them into monkeys and pigs, as We cursed the Jews among the people of the Sabbath, those who were forbidden to fish on it, and did not desist, so Allah was angry with them, and drove them far from His mercy; and the command of Allah is always carried out in every state.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:47",
+     "sura": 4,
+     "aya": 47,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ohun tí A sọ̀kalẹ̀, tí ó ń fi ohun tó jẹ́ òdodo rinlẹ̀ nípa èyí tó wà pẹ̀lú yín",
+     "ar": "بِمَا نَزَّلْنَا مُصَدِّقًا لِّمَا مَعَكُم",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -12451,6 +12508,262 @@
     "m.akhirah",
     "m.allah",
     "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:70",
+   "ar": "ذلك العطاء الجزيل من الله وحده. وكفى بالله عليما يعلم أحوال عباده، ومَن يَستحقُّ منهم الثواب الجزيل بما قام به من الأعمال الصالحة.",
+   "sentences": [
+    "Ìyẹn ni ẹ̀bùn ńlá láti ọ̀dọ̀ Allāhu nìkan.",
+    "Allāhu sì tó ní Onímọ̀, Ó mọ ipò àwọn ẹrú Rẹ̀, àti ẹni tí ó tọ́ sí ẹ̀san ńlá nínú wọn nítorí ohun tí ó ṣe nínú àwọn iṣẹ́ rere."
+   ],
+   "text": "Ìyẹn ni ẹ̀bùn ńlá láti ọ̀dọ̀ Allāhu nìkan. Allāhu sì tó ní Onímọ̀, Ó mọ ipò àwọn ẹrú Rẹ̀, àti ẹni tí ó tọ́ sí ẹ̀san ńlá nínú wọn nítorí ohun tí ó ṣe nínú àwọn iṣẹ́ rere.",
+   "backSentences": [
+    "That is the great gift from Allah alone.",
+    "And Allah is enough as a Knowing One; He knows the states of His servants, and who among them deserves the great reward for what he did of good deeds."
+   ],
+   "backTranslation": "That is the great gift from Allah alone. And Allah is enough as a Knowing One; He knows the states of His servants, and who among them deserves the great reward for what he did of good deeds.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:72",
+   "ar": "وإنَّ منكم لنفرًا يتأخر عن الخروج لملاقاة الأعداء متثاقلا ويثبط غيره عن عمد وإصرار، فإن قُدِّر عليكم وأُصِبتم بقتل وهزيمة، قال مستبشرًا: قد حفظني الله، حين لم أكن حاضرًا مع أولئك الذين وقع لهم ما أكرهه لنفسي، وسرَّه تخلفه عنكم.",
+   "sentences": [
+    "Dájúdájú àwọn kan wà nínú yín tí wọ́n ń fà sẹ́yìn kúrò níbi jíjáde lọ pàdé àwọn ọ̀tá pẹ̀lú ìlọ́ra, tí wọ́n sì ń dá àwọn mìíràn dúró ní mímọ̀ọ́mọ̀ àti ní àìjáwọ́; tí ó bá jẹ́ kádàrá lórí yín, tí ẹ sì fara gbá pípa àti ìfọ́gun, ó máa wí pẹ̀lú ìdùnnú pé: Allāhu ti ṣọ́ mi, nígbà tí èmi kò sí pẹ̀lú àwọn wọ̀nyẹn tí ohun tí èmi kò fẹ́ fún ara mi ṣẹlẹ̀ sí; fífà sẹ́yìn rẹ̀ kúrò lọ́dọ̀ yín sì dùn mọ́ ọn."
+   ],
+   "text": "Dájúdájú àwọn kan wà nínú yín tí wọ́n ń fà sẹ́yìn kúrò níbi jíjáde lọ pàdé àwọn ọ̀tá pẹ̀lú ìlọ́ra, tí wọ́n sì ń dá àwọn mìíràn dúró ní mímọ̀ọ́mọ̀ àti ní àìjáwọ́; tí ó bá jẹ́ kádàrá lórí yín, tí ẹ sì fara gbá pípa àti ìfọ́gun, ó máa wí pẹ̀lú ìdùnnú pé: Allāhu ti ṣọ́ mi, nígbà tí èmi kò sí pẹ̀lú àwọn wọ̀nyẹn tí ohun tí èmi kò fẹ́ fún ara mi ṣẹlẹ̀ sí; fífà sẹ́yìn rẹ̀ kúrò lọ́dọ̀ yín sì dùn mọ́ ọn.",
+   "backSentences": [
+    "Indeed there are some among you who hold back from going out to meet the enemies, with reluctance, and who hold others back, deliberately and without desisting; if it is decreed upon you, and you suffer killing and defeat, he says with gladness: Allah has guarded me, since I was not with those to whom happened what I dislike for myself; and his holding back from you pleases him."
+   ],
+   "backTranslation": "Indeed there are some among you who hold back from going out to meet the enemies, with reluctance, and who hold others back, deliberately and without desisting; if it is decreed upon you, and you suffer killing and defeat, he says with gladness: Allah has guarded me, since I was not with those to whom happened what I dislike for myself; and his holding back from you pleases him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:73",
+   "ar": "ولئن نالكم فضل من الله وغنيمة، ليقولن -حاسدًا متحسرًا، كأن لم تكن بينكم وبينه مودة في الظاهر-: يا ليتني كنت معهم فأظفر بما ظَفِروا به من النجاة والنصرة والغنيمة.",
+   "sentences": [
+    "Tí “oore àjùlọ kan láti ọ̀dọ̀ Allāhu” [an-Nisā’ 4:73, ìtumọ̀ al-Ƙur’ān ti Mikail] bá sì tẹ̀ yín lọ́wọ́ pẹ̀lú ìkógun, “dájúdájú ó máa sọ̀rọ̀” [an-Nisā’ 4:73, ìtumọ̀ al-Ƙur’ān ti Mikail] – pẹ̀lú ìlara àti ìbànújẹ́, “bí ẹni pé kò sí ìfẹ́ láààrin ẹ̀yin àti òun (tẹ́lẹ̀tẹ́lẹ̀)” [an-Nisā’ 4:73, ìtumọ̀ al-Ƙur’ān ti Mikail] ní gbangba –: “Yéè! Èmi ìbá wà pẹ̀lú wọn” [an-Nisā’ 4:73, ìtumọ̀ al-Ƙur’ān ti Mikail], kí èmi náà sì jẹ èrè ohun tí wọ́n jẹ nínú ìgbàlà, àrànṣe àti ìkógun."
+   ],
+   "text": "Tí “oore àjùlọ kan láti ọ̀dọ̀ Allāhu” [an-Nisā’ 4:73, ìtumọ̀ al-Ƙur’ān ti Mikail] bá sì tẹ̀ yín lọ́wọ́ pẹ̀lú ìkógun, “dájúdájú ó máa sọ̀rọ̀” [an-Nisā’ 4:73, ìtumọ̀ al-Ƙur’ān ti Mikail] – pẹ̀lú ìlara àti ìbànújẹ́, “bí ẹni pé kò sí ìfẹ́ láààrin ẹ̀yin àti òun (tẹ́lẹ̀tẹ́lẹ̀)” [an-Nisā’ 4:73, ìtumọ̀ al-Ƙur’ān ti Mikail] ní gbangba –: “Yéè! Èmi ìbá wà pẹ̀lú wọn” [an-Nisā’ 4:73, ìtumọ̀ al-Ƙur’ān ti Mikail], kí èmi náà sì jẹ èrè ohun tí wọ́n jẹ nínú ìgbàlà, àrànṣe àti ìkógun.",
+   "backSentences": [
+    "And if \"a bounty from Allah\" [4:73, translation of the meanings by Mikail] reaches you with spoils, \"he will certainly talk\" [4:73, translation of the meanings by Mikail] – with envy and grief, \"as though no love existed betwixt you and him (formerly)\" [4:73, translation of the meanings by Mikail] outwardly –: \"Alas, would that I were with them\" [4:73, translation of the meanings by Mikail], so that I too would gain what they gained of rescue, help and spoils."
+   ],
+   "backTranslation": "And if \"a bounty from Allah\" [4:73, translation of the meanings by Mikail] reaches you with spoils, \"he will certainly talk\" [4:73, translation of the meanings by Mikail] – with envy and grief, \"as though no love existed betwixt you and him (formerly)\" [4:73, translation of the meanings by Mikail] outwardly –: \"Alas, would that I were with them\" [4:73, translation of the meanings by Mikail], so that I too would gain what they gained of rescue, help and spoils.",
+   "glossaryTerms": [],
+   "termExceptions": {
+    "m.allah": "«الله» occurs only inside Mikail's human quote of 4:73 (NFD, quoted byte for byte), where he writes «Allāhu»"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:73",
+     "sura": 4,
+     "aya": 73,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "oore àjùlọ kan láti ọ̀dọ̀ Allāhu",
+     "ar": "فَضْلٌ مِّنَ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:73",
+     "sura": 4,
+     "aya": 73,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dájúdájú ó máa sọ̀rọ̀",
+     "ar": "لَيَقُولَنَّ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:73",
+     "sura": 4,
+     "aya": 73,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "bí ẹni pé kò sí ìfẹ́ láààrin ẹ̀yin àti òun (tẹ́lẹ̀tẹ́lẹ̀)",
+     "ar": "كَأَن لَّمْ تَكُن بَيْنَكُمْ وَبَيْنَهُ مَوَدَّةٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:73",
+     "sura": 4,
+     "aya": 73,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Yéè! Èmi ìbá wà pẹ̀lú wọn",
+     "ar": "يَا لَيْتَنِي كُنتُ مَعَهُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:74",
+   "ar": "فليجاهد في سبيل نصرة دين الله، وإعلاء كلمته، الذين يبيعون الحياة الدنيا بالدار الآخرة وثوابها. ومن يجاهد في سبيل الله مخلصًا، فيُقْتَلْ أو يَغْلِبْ، فسوف نؤتيه أجرًا عظيمًا.",
+   "sentences": [
+    "Nítorí náà, kí àwọn tí wọ́n ń ta ìṣẹ̀mí ayé fún Ilé Ìkẹ́yìn àti ẹ̀san rẹ̀ máa jagun sí ojú-ọ̀nà ríran ẹ̀sìn Allāhu lọ́wọ́, àti gbígbé ọ̀rọ̀ Rẹ̀ ga.",
+    "“Ẹnikẹ́ni tí ó bá sì jagun sí ojú-ọ̀nà Allāhu” [an-Nisā’ 4:74, ìtumọ̀ al-Ƙur’ān ti Mikail] pẹ̀lú ọkàn mímọ́, “yálà wọ́n pa á tàbí ó ṣẹ́gun, láìpẹ́ A máa fún un ní ẹ̀san ńlá” [an-Nisā’ 4:74, ìtumọ̀ al-Ƙur’ān ti Mikail]."
+   ],
+   "text": "Nítorí náà, kí àwọn tí wọ́n ń ta ìṣẹ̀mí ayé fún Ilé Ìkẹ́yìn àti ẹ̀san rẹ̀ máa jagun sí ojú-ọ̀nà ríran ẹ̀sìn Allāhu lọ́wọ́, àti gbígbé ọ̀rọ̀ Rẹ̀ ga. “Ẹnikẹ́ni tí ó bá sì jagun sí ojú-ọ̀nà Allāhu” [an-Nisā’ 4:74, ìtumọ̀ al-Ƙur’ān ti Mikail] pẹ̀lú ọkàn mímọ́, “yálà wọ́n pa á tàbí ó ṣẹ́gun, láìpẹ́ A máa fún un ní ẹ̀san ńlá” [an-Nisā’ 4:74, ìtumọ̀ al-Ƙur’ān ti Mikail].",
+   "backSentences": [
+    "So let those who sell the life of this world for the Last Abode and its reward fight in the way of helping the religion of Allah, and raising His word high.",
+    "\"And whoever fights in the path of Allah\" [4:74, translation of the meanings by Mikail] with a pure heart, \"whether they kill him or he conquers, soon We shall give him a great recompense\" [4:74, translation of the meanings by Mikail]."
+   ],
+   "backTranslation": "So let those who sell the life of this world for the Last Abode and its reward fight in the way of helping the religion of Allah, and raising His word high. \"And whoever fights in the path of Allah\" [4:74, translation of the meanings by Mikail] with a pure heart, \"whether they kill him or he conquers, soon We shall give him a great recompense\" [4:74, translation of the meanings by Mikail].",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:74",
+     "sura": 4,
+     "aya": 74,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ẹnikẹ́ni tí ó bá sì jagun sí ojú-ọ̀nà Allāhu",
+     "ar": "وَمَن يُقَاتِلْ فِي سَبِيلِ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:74",
+     "sura": 4,
+     "aya": 74,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "yálà wọ́n pa á tàbí ó ṣẹ́gun, láìpẹ́ A máa fún un ní ẹ̀san ńlá",
+     "ar": "فَيُقْتَلْ أَوْ يَغْلِبْ فَسَوْفَ نُؤْتِيهِ أَجْرًا عَظِيمًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:75",
+   "ar": "وما الذي يمنعكم -أيها المؤمنون- عن الجهاد في سبيل نصرة دين الله، ونصرة عباده المستضعفين من الرجال والنساء والصغار الذين اعتُدي عليهم، ولا حيلة لهم ولا وسيلة لديهم إلا الاستغاثة بربهم، يدعونه قائلين: ربنا أخرجنا من هذه القرية -يعني \"مكة \"- التي ظَلَم أهلها أنفسهم بالكفر والمؤمنين بالأذى، واجعل لنا من عندك وليّاً يتولى أمورنا، ونصيرًا ينصرنا على الظالمين؟",
+   "sentences": [
+    "Kí ni ó dí yín lọ́wọ́ – ẹ̀yin onígbàgbọ́ òdodo – láti jagun “sí ojú-ọ̀nà Allāhu (fún ààbò ẹ̀sìn Rẹ̀) àti (fún ààbò) àwọn aláìlágbára nínú àwọn ọkùnrin, àwọn obìnrin àti àwọn ọmọdé” [an-Nisā’ 4:75, ìtumọ̀ al-Ƙur’ān ti Mikail] – àwọn tí wọ́n ṣe àbòsí sí, tí wọn kò ní ọgbọ́n kankan, tí kò sì sí ọ̀nà kankan lọ́wọ́ wọn àfi kí wọ́n kígbe ìrànlọ́wọ́ sí Olúwa wọn –, tí wọ́n ń pè É, tí wọ́n ń sọ pé: “Olúwa wa, mú wa jáde kúrò nínú ìlú yìí” [an-Nisā’ 4:75, ìtumọ̀ al-Ƙur’ān ti Mikail] – ìyẹn ni Mọkkah –, èyí tí àwọn ará ibẹ̀ ṣàbòsí sí ẹ̀mí ara wọn pẹ̀lú àìgbàgbọ́, àti sí àwọn onígbàgbọ́ òdodo pẹ̀lú ìnira; “Fún wa ní aláàbò kan láti ọ̀dọ̀ Rẹ́” [an-Nisā’ 4:75, ìtumọ̀ al-Ƙur’ān ti Mikail], tí yóò bójú tó ọ̀rọ̀ wa, àti olùrànlọ́wọ́ tí yóò ràn wá lọ́wọ́ lórí àwọn alábòsí?"
+   ],
+   "text": "Kí ni ó dí yín lọ́wọ́ – ẹ̀yin onígbàgbọ́ òdodo – láti jagun “sí ojú-ọ̀nà Allāhu (fún ààbò ẹ̀sìn Rẹ̀) àti (fún ààbò) àwọn aláìlágbára nínú àwọn ọkùnrin, àwọn obìnrin àti àwọn ọmọdé” [an-Nisā’ 4:75, ìtumọ̀ al-Ƙur’ān ti Mikail] – àwọn tí wọ́n ṣe àbòsí sí, tí wọn kò ní ọgbọ́n kankan, tí kò sì sí ọ̀nà kankan lọ́wọ́ wọn àfi kí wọ́n kígbe ìrànlọ́wọ́ sí Olúwa wọn –, tí wọ́n ń pè É, tí wọ́n ń sọ pé: “Olúwa wa, mú wa jáde kúrò nínú ìlú yìí” [an-Nisā’ 4:75, ìtumọ̀ al-Ƙur’ān ti Mikail] – ìyẹn ni Mọkkah –, èyí tí àwọn ará ibẹ̀ ṣàbòsí sí ẹ̀mí ara wọn pẹ̀lú àìgbàgbọ́, àti sí àwọn onígbàgbọ́ òdodo pẹ̀lú ìnira; “Fún wa ní aláàbò kan láti ọ̀dọ̀ Rẹ́” [an-Nisā’ 4:75, ìtumọ̀ al-Ƙur’ān ti Mikail], tí yóò bójú tó ọ̀rọ̀ wa, àti olùrànlọ́wọ́ tí yóò ràn wá lọ́wọ́ lórí àwọn alábòsí?",
+   "backSentences": [
+    "What keeps you back – O believers – from fighting \"in the path of Allah (for the protection of His religion) and (for the protection of) the weak among the men, the women and the children\" [4:75, translation of the meanings by Mikail] – those who were wronged, who have no means, and in whose hands there is no way except to cry for help to their Lord –, who call upon Him, saying: \"Our Lord, bring us out of this town\" [4:75, translation of the meanings by Mikail] – that is Makkah –, whose people wronged themselves by disbelief, and the believers by harm; \"Grant us a protector from You\" [4:75, translation of the meanings by Mikail], who will take charge of our affairs, and a helper who will help us against the wrongdoers?"
+   ],
+   "backTranslation": "What keeps you back – O believers – from fighting \"in the path of Allah (for the protection of His religion) and (for the protection of) the weak among the men, the women and the children\" [4:75, translation of the meanings by Mikail] – those who were wronged, who have no means, and in whose hands there is no way except to cry for help to their Lord –, who call upon Him, saying: \"Our Lord, bring us out of this town\" [4:75, translation of the meanings by Mikail] – that is Makkah –, whose people wronged themselves by disbelief, and the believers by harm; \"Grant us a protector from You\" [4:75, translation of the meanings by Mikail], who will take charge of our affairs, and a helper who will help us against the wrongdoers?",
+   "glossaryTerms": [
+    "m.makkah",
+    "m.muminun",
+    "m.rabb"
+   ],
+   "termExceptions": {
+    "m.allah": "«الله» occurs only inside Mikail's human quote of 4:75 (NFD, quoted byte for byte), where he writes «Allāhu»"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:75",
+     "sura": 4,
+     "aya": 75,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sí ojú-ọ̀nà Allāhu (fún ààbò ẹ̀sìn Rẹ̀) àti (fún ààbò) àwọn aláìlágbára nínú àwọn ọkùnrin, àwọn obìnrin àti àwọn ọmọdé",
+     "ar": "فِي سَبِيلِ اللَّهِ وَالْمُسْتَضْعَفِينَ مِنَ الرِّجَالِ وَالنِّسَاءِ وَالْوِلْدَانِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:75",
+     "sura": 4,
+     "aya": 75,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Olúwa wa, mú wa jáde kúrò nínú ìlú yìí",
+     "ar": "رَبَّنَا أَخْرِجْنَا مِنْ هَٰذِهِ الْقَرْيَةِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:75",
+     "sura": 4,
+     "aya": 75,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Fún wa ní aláàbò kan láti ọ̀dọ̀ Rẹ́",
+     "ar": "وَاجْعَل لَّنَا مِن لَّدُنكَ وَلِيًّا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:76",
+   "ar": "الذين صدَقُوا في إيمانهم اعتقادًا وعملا يجاهدون في سبيل نصرة الحق وأهله، والذين كفروا يقاتلون في سبيل البغي والفساد في الأرض، فقاتلوا أيها المؤمنون أهل الكفر والشرك الذين يتولَّون الشيطان، ويطيعون أمره، إن تدبير الشيطان لأوليائه كان ضعيفًا.",
+   "sentences": [
+    "Àwọn tí wọ́n jẹ́ olódodo nínú ìgbàgbọ́ wọn, ní ìgbàgbọ́ ọkàn àti ní iṣẹ́, ń jagun sí ojú-ọ̀nà ríran òdodo àti àwọn ènìyàn rẹ̀ lọ́wọ́, àwọn tí wọ́n ṣàì gbàgbọ́ sì ń jagun sí ojú-ọ̀nà ìtayọ-ẹnu-ààlà àti ìbàjẹ́ lórí ilẹ̀; nítorí náà, ẹ jà – ẹ̀yin onígbàgbọ́ òdodo – àwọn aláìgbàgbọ́ àti àwọn ọ̀ṣẹbọ tí wọ́n ń mú aṣ-Ṣaetọ̄n ní ọ̀rẹ́, tí wọ́n sì ń tẹ̀lé àṣẹ rẹ̀; dájúdájú ìṣètò aṣ-Ṣaetọ̄n fún àwọn ọ̀rẹ́ rẹ̀ ti jẹ́ aláìlágbára."
+   ],
+   "text": "Àwọn tí wọ́n jẹ́ olódodo nínú ìgbàgbọ́ wọn, ní ìgbàgbọ́ ọkàn àti ní iṣẹ́, ń jagun sí ojú-ọ̀nà ríran òdodo àti àwọn ènìyàn rẹ̀ lọ́wọ́, àwọn tí wọ́n ṣàì gbàgbọ́ sì ń jagun sí ojú-ọ̀nà ìtayọ-ẹnu-ààlà àti ìbàjẹ́ lórí ilẹ̀; nítorí náà, ẹ jà – ẹ̀yin onígbàgbọ́ òdodo – àwọn aláìgbàgbọ́ àti àwọn ọ̀ṣẹbọ tí wọ́n ń mú aṣ-Ṣaetọ̄n ní ọ̀rẹ́, tí wọ́n sì ń tẹ̀lé àṣẹ rẹ̀; dájúdájú ìṣètò aṣ-Ṣaetọ̄n fún àwọn ọ̀rẹ́ rẹ̀ ti jẹ́ aláìlágbára.",
+   "backSentences": [
+    "Those who are truthful in their faith, in belief of the heart and in deed, fight in the path of helping the truth and its people, and those who disbelieved fight in the path of transgression and corruption on the earth; so fight – O believers – the disbelievers and the associators who take Satan as a friend, and follow his command; surely the scheming of Satan for his friends has been weak."
+   ],
+   "backTranslation": "Those who are truthful in their faith, in belief of the heart and in deed, fight in the path of helping the truth and its people, and those who disbelieved fight in the path of transgression and corruption on the earth; so fight – O believers – the disbelievers and the associators who take Satan as a friend, and follow his command; surely the scheming of Satan for his friends has been weak.",
+   "glossaryTerms": [
+    "m.muminun",
+    "m.shaytan",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:78",
+   "ar": "أينما تكونوا يلحقكم الموت في أي مكان كنتم فيه عند حلول آجالكم، ولو كنتم في حصون منيعة بعيدة عن ساحة المعارك والقتال. وإن يحصل لهم ما يسرُّهم من متاع هذه الحياة، ينسبوا حصوله إلى الله تعالى، وإن وقع عليهم ما يكرهونه ينسبوه إلى الرسول محمد صلى الله عليه وسلم جهالة وتشاؤمًا، وما علموا أن ذلك كله من عند الله وحده، بقضائه وقدره، فما بالهم لا يقاربون فَهْمَ أيِّ حديث تحدثهم به؟",
+   "sentences": [
+    "Ibikíbi tí ẹ bá wà, ikú yóò bá yín ní ibikíbi tí ẹ bá wà nígbà tí àkókò yín bá dé, ẹ̀yin ìbáà wà nínú àwọn odi tó lágbára tí ó jìnnà sí ojú ogun àti ìjà.",
+    "Tí ohun tí ó dùn mọ́ wọn nínú ìgbádùn ìṣẹ̀mí ayé yìí bá ṣẹlẹ̀ sí wọn, wọ́n á fi ṣíṣẹlẹ̀ rẹ̀ tì sí Allāhu – Ẹni gíga –, tí ohun tí wọ́n kórìíra bá sì ṣẹlẹ̀ sí wọn, wọ́n á fi tì sí Òjíṣẹ́ Muhammad ﷺ ní àìmọ̀kan àti ní àmì-aburú; wọn kò sì mọ̀ pé gbogbo ìyẹn wá láti ọ̀dọ̀ Allāhu nìkan, pẹ̀lú ìdájọ́ àti kádàrá Rẹ̀; kí ló ṣe wọ́n tí wọn kò fẹ́ẹ̀ sún mọ́ òye ọ̀rọ̀ èyíkéyìí tí o bá bá wọn sọ?"
+   ],
+   "text": "Ibikíbi tí ẹ bá wà, ikú yóò bá yín ní ibikíbi tí ẹ bá wà nígbà tí àkókò yín bá dé, ẹ̀yin ìbáà wà nínú àwọn odi tó lágbára tí ó jìnnà sí ojú ogun àti ìjà. Tí ohun tí ó dùn mọ́ wọn nínú ìgbádùn ìṣẹ̀mí ayé yìí bá ṣẹlẹ̀ sí wọn, wọ́n á fi ṣíṣẹlẹ̀ rẹ̀ tì sí Allāhu – Ẹni gíga –, tí ohun tí wọ́n kórìíra bá sì ṣẹlẹ̀ sí wọn, wọ́n á fi tì sí Òjíṣẹ́ Muhammad ﷺ ní àìmọ̀kan àti ní àmì-aburú; wọn kò sì mọ̀ pé gbogbo ìyẹn wá láti ọ̀dọ̀ Allāhu nìkan, pẹ̀lú ìdájọ́ àti kádàrá Rẹ̀; kí ló ṣe wọ́n tí wọn kò fẹ́ẹ̀ sún mọ́ òye ọ̀rọ̀ èyíkéyìí tí o bá bá wọn sọ?",
+   "backSentences": [
+    "Wherever you are, death will reach you in whatever place you are when your appointed time comes, even if you are in strong fortresses far from the field of battle and fighting.",
+    "If what pleases them of the enjoyment of this life happens to them, they attribute its happening to Allah – the Exalted –, and if what they dislike befalls them, they attribute it to the Messenger Muhammad ﷺ out of ignorance and as an ill omen; and they do not know that all of that is from Allah alone, by His decree and predestination; what is wrong with them that they hardly come near understanding any word you speak to them?"
+   ],
+   "backTranslation": "Wherever you are, death will reach you in whatever place you are when your appointed time comes, even if you are in strong fortresses far from the field of battle and fighting. If what pleases them of the enjoyment of this life happens to them, they attribute its happening to Allah – the Exalted –, and if what they dislike befalls them, they attribute it to the Messenger Muhammad ﷺ out of ignorance and as an ill omen; and they do not know that all of that is from Allah alone, by His decree and predestination; what is wrong with them that they hardly come near understanding any word you speak to them?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
