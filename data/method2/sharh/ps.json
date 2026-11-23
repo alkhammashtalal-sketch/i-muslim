@@ -17719,6 +17719,273 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4797:sharh",
+   "hadith": "4797",
+   "field": "sharh",
+   "ar": "يفيد الحديث أن الله سبحانه وتعالى يقبل التوبة من عبده المذنب ما لم تطلع الشمس من مغربها؛ لأنها نهاية وقت قبول التوبة وهي من علامات الساعة الكبرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4797",
+   "sentences": [
+    "حدیث دا ښيي چې الله سبحانه وتعالی له خپل ګناهکار بنده څخه توبه مني، تر هغه چې لمر له خپل لوېدیځه نه وي راختلی؛",
+    "ځکه چې دا د توبې د قبلېدو د وخت پای دی، او دا د قیامت له لویو نښو څخه ده."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "حدیث دا ښيي چې الله سبحانه وتعالی له خپل ګناهکار بنده څخه توبه مني، تر هغه چې لمر له خپل لوېدیځه نه وي راختلی؛ ځکه چې دا د توبې د قبلېدو د وخت پای دی، او دا د قیامت له لویو نښو څخه ده.",
+   "backSentences": [
+    "The hadith shows that Allah, Glorified and Exalted is He, accepts repentance from His sinning servant as long as the sun has not risen from its place of setting;",
+    "for that is the end of the time of accepting repentance, and it is one of the major signs of the Hour."
+   ],
+   "backTranslation": "The hadith shows that Allah, Glorified and Exalted is He, accepts repentance from His sinning servant as long as the sun has not risen from its place of setting; for that is the end of the time of accepting repentance, and it is one of the major signs of the Hour.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4797:benefits",
+   "hadith": "4797",
+   "field": "benefits",
+   "ar": [
+    "الله تعالى يقبل التوبة من عباده تفضلا منه إذا كانت مستجمعة لشروطها، ومن شروطها: أن تقع من التائب قبل طلوع الشمس من مغربها.",
+    "الله- سبحانه وتعالى- يقبل توبة العبد وإن تأخرت، لكن المبادرة بالتوبة هي الواجب.",
+    "بقي من شروط التوبة:- الندم على الذنب.- العزم على عدم العودة إليه.- الإقلاع والترك للذنب.- إن كان لآدمي حق أن يعيده لصاحبه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4797",
+   "sentences": [
+    "الله تعالی له خپلو بندګانو څخه د خپل فضل له مخې توبه مني کله چې خپل شرطونه پوره کړي، او له شرطونو یې دا دي: چې د توبه کوونکي له خوا له «طلوع الشمس من مغربها» مخکې وشي.",
+    "الله سبحانه وتعالی د بنده توبه مني که څه هم ځنډنۍ وي، خو توبې ته بیړه کول واجب دي.",
+    "د توبې پاتې شرطونه: - پر ګناه پښېمانتیا. - بېرته ورته نه ګرځېدو ته هوډ. - له ګناه لاس اخیستل او پرېښودل. - که د انسان حق وي، خاوند ته یې ورګرځول."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "الله تعالی له خپلو بندګانو څخه د خپل فضل له مخې توبه مني کله چې خپل شرطونه پوره کړي، او له شرطونو یې دا دي: چې د توبه کوونکي له خوا له «طلوع الشمس من مغربها» مخکې وشي.",
+    "الله سبحانه وتعالی د بنده توبه مني که څه هم ځنډنۍ وي، خو توبې ته بیړه کول واجب دي.",
+    "د توبې پاتې شرطونه: - پر ګناه پښېمانتیا. - بېرته ورته نه ګرځېدو ته هوډ. - له ګناه لاس اخیستل او پرېښودل. - که د انسان حق وي، خاوند ته یې ورګرځول."
+   ],
+   "backSentences": [
+    "Allah the Exalted accepts repentance from His servants as a favour from Him when it gathers its conditions, and among its conditions: that it comes from the one repenting before «طلوع الشمس من مغربها».",
+    "Allah, Glorified and Exalted is He, accepts the repentance of the servant even if it is late, but hastening to repentance is what is obligatory.",
+    "There remain of the conditions of repentance: - remorse for the sin. - resolve not to return to it. - giving up and leaving the sin. - if a human being has a right, returning it to its owner."
+   ],
+   "backTranslation": "Allah the Exalted accepts repentance from His servants as a favour from Him when it gathers its conditions, and among its conditions: that it comes from the one repenting before «طلوع الشمس من مغربها». Allah, Glorified and Exalted is He, accepts the repentance of the servant even if it is late, but hastening to repentance is what is obligatory. There remain of the conditions of repentance: - remorse for the sin. - resolve not to return to it. - giving up and leaving the sin. - if a human being has a right, returning it to its owner.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [
+    "طلوع الشمس من مغربها"
+   ],
+   "keptMore": [
+    {
+     "ar": "طلوع الشمس من مغربها",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4808:sharh",
+   "hadith": "4808",
+   "field": "sharh",
+   "ar": "النبي صلى الله عليه وسلم الذي غفر الله له ما تقدم من ذنبه وما تأخر: يقسم أنه يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة، واستغفار النبي صلى الله عليه وسلم لا يلزم أن يكون لذنوب ارتكبها ولكن ذلك لكمال عبوديته وتعلقه بذكره سبحانه ، واستشعاره عظم حق الله تعالى وتقصير العبد مهما عمل في شكر نعمه، وهو من باب التشريع للأمة من بعده، إلى غير ذلك من الحكم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4808",
+   "sentences": [
+    "نبي صلی الله علیه وسلم چې الله ورته د هغه مخکیني او وروستني ګناهونه بښلي دي: قسم خوري چې هغه «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة»، او د نبي صلی الله علیه وسلم استغفار دا نه غواړي چې د هغو ګناهونو لپاره وي چې ده کړي وي، بلکې دا د هغه د بشپړې بندګۍ او د الله سبحانه له ذکر سره د هغه د تړاو، او د الله تعالی د حق د لویوالي او د بنده د کمښت د احساس له امله دی، که هر څومره د هغه د نعمتونو په شکر کې عمل وکړي، او دا له هغه وروسته امت ته د شریعت ښودلو له بابه دی، او نورې حکمتونه هم لري."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي صلی الله علیه وسلم چې الله ورته د هغه مخکیني او وروستني ګناهونه بښلي دي: قسم خوري چې هغه «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة»، او د نبي صلی الله علیه وسلم استغفار دا نه غواړي چې د هغو ګناهونو لپاره وي چې ده کړي وي، بلکې دا د هغه د بشپړې بندګۍ او د الله سبحانه له ذکر سره د هغه د تړاو، او د الله تعالی د حق د لویوالي او د بنده د کمښت د احساس له امله دی، که هر څومره د هغه د نعمتونو په شکر کې عمل وکړي، او دا له هغه وروسته امت ته د شریعت ښودلو له بابه دی، او نورې حکمتونه هم لري.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, whom Allah has forgiven his past and later sins: swears that he «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة»; and the seeking of forgiveness of the Prophet, peace and blessings of Allah be upon him, need not be for sins he committed; rather it is from the perfection of his servitude and his attachment to His remembrance, Glorified is He, and his feeling of the greatness of the right of Allah the Exalted and the shortcoming of the servant, however much he does, in thanking Him for His blessings; and it is part of laying down the law for the nation after him, besides other wise purposes."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, whom Allah has forgiven his past and later sins: swears that he «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة»; and the seeking of forgiveness of the Prophet, peace and blessings of Allah be upon him, need not be for sins he committed; rather it is from the perfection of his servitude and his attachment to His remembrance, Glorified is He, and his feeling of the greatness of the right of Allah the Exalted and the shortcoming of the servant, however much he does, in thanking Him for His blessings; and it is part of laying down the law for the nation after him, besides other wise purposes.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة"
+   ],
+   "keptMore": [
+    {
+     "ar": "يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4808:benefits",
+   "hadith": "4808",
+   "field": "benefits",
+   "ar": [
+    "جواز القسم على الشيء تأكيدا له، وإن لم يكن عند السامع فيه شك.",
+    "حض الأمة على التوبة والاستغفار اقتداء بالنبي -صلى الله عليه وسلم-؛ فإنه -صلى الله عليه وسلم- مع كونه معصوما، وخير الخلق، وقد غفر له ما تقدم من ذنبه وما تأخر، يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة.",
+    "الإكثار من الاستغفار والتوبة؛ فإن العبد لا ينفك عن ذنب أو تقصير.",
+    "استغفار النبي -صلى الله عليه وسلم- لا يلزم أن يكون لذنوب ارتكبها ولكن ذلك لكمال عبوديته وتعلقه بذكره -سبحانه-، واستشعاره عظم حق الله -تعالى- وتقصير العبد مهما عمل في شكر نعمه، وهو من باب التشريع للأمة من بعده، إلى غير ذلك من الحكم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4808",
+   "sentences": [
+    "د یو شي د ټینګښت لپاره پرې د قسم خوړلو جواز، که څه هم اورېدونکي ته پکې شک نه وي.",
+    "د نبي صلی الله علیه وسلم په پیروۍ امت ته پر توبې او استغفار هڅونه؛",
+    "ځکه چې هغه صلی الله علیه وسلم سره له دې چې معصوم و، د مخلوقاتو غوره و، او د هغه مخکیني او وروستني ګناهونه بښل شوي وو، «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة».",
+    "د استغفار او توبې زیاتول؛",
+    "ځکه چې بنده له ګناه یا کمښت څخه نه خلاصېږي.",
+    "د نبي صلی الله علیه وسلم استغفار دا نه غواړي چې د هغو ګناهونو لپاره وي چې ده کړي وي، بلکې دا د هغه د بشپړې بندګۍ او د الله سبحانه له ذکر سره د هغه د تړاو، او د الله تعالی د حق د لویوالي او د بنده د کمښت د احساس له امله دی، که هر څومره د هغه د نعمتونو په شکر کې عمل وکړي، او دا له هغه وروسته امت ته د شریعت ښودلو له بابه دی، او نورې حکمتونه هم لري."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "text": [
+    "د یو شي د ټینګښت لپاره پرې د قسم خوړلو جواز، که څه هم اورېدونکي ته پکې شک نه وي.",
+    "د نبي صلی الله علیه وسلم په پیروۍ امت ته پر توبې او استغفار هڅونه؛ ځکه چې هغه صلی الله علیه وسلم سره له دې چې معصوم و، د مخلوقاتو غوره و، او د هغه مخکیني او وروستني ګناهونه بښل شوي وو، «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة».",
+    "د استغفار او توبې زیاتول؛ ځکه چې بنده له ګناه یا کمښت څخه نه خلاصېږي.",
+    "د نبي صلی الله علیه وسلم استغفار دا نه غواړي چې د هغو ګناهونو لپاره وي چې ده کړي وي، بلکې دا د هغه د بشپړې بندګۍ او د الله سبحانه له ذکر سره د هغه د تړاو، او د الله تعالی د حق د لویوالي او د بنده د کمښت د احساس له امله دی، که هر څومره د هغه د نعمتونو په شکر کې عمل وکړي، او دا له هغه وروسته امت ته د شریعت ښودلو له بابه دی، او نورې حکمتونه هم لري."
+   ],
+   "backSentences": [
+    "It is permissible to swear on a thing to stress it, even if the listener has no doubt about it.",
+    "Urging the nation to repentance and seeking forgiveness, following the Prophet, peace and blessings of Allah be upon him;",
+    "for he, peace and blessings of Allah be upon him, though he was protected from sin, the best of creation, and forgiven his past and later sins, «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة».",
+    "Seeking forgiveness and repentance much;",
+    "for the servant is never free of a sin or a shortcoming.",
+    "The seeking of forgiveness of the Prophet, peace and blessings of Allah be upon him, need not be for sins he committed; rather it is from the perfection of his servitude and his attachment to His remembrance, Glorified is He, and his feeling of the greatness of the right of Allah the Exalted and the shortcoming of the servant, however much he does, in thanking Him for His blessings; and it is part of laying down the law for the nation after him, besides other wise purposes."
+   ],
+   "backTranslation": "It is permissible to swear on a thing to stress it, even if the listener has no doubt about it. Urging the nation to repentance and seeking forgiveness, following the Prophet, peace and blessings of Allah be upon him; for he, peace and blessings of Allah be upon him, though he was protected from sin, the best of creation, and forgiven his past and later sins, «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة». Seeking forgiveness and repentance much; for the servant is never free of a sin or a shortcoming. The seeking of forgiveness of the Prophet, peace and blessings of Allah be upon him, need not be for sins he committed; rather it is from the perfection of his servitude and his attachment to His remembrance, Glorified is He, and his feeling of the greatness of the right of Allah the Exalted and the shortcoming of the servant, however much he does, in thanking Him for His blessings; and it is part of laying down the law for the nation after him, besides other wise purposes.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [
+    "يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة"
+   ],
+   "keptMore": [
+    {
+     "ar": "يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4812:sharh",
+   "hadith": "4812",
+   "field": "sharh",
+   "ar": "يخبر صلى الله عليه وسلم عن جيش عظيم يغزو بيت الله الحرام، حتى إذا كانوا في صحراء واسعة خسف الله بهم الأرض، فسألته أم المؤمنين عائشة رضي الله عنها عن الذين جاءوا للبيع والشراء، ليس لهم قصد سيء في غزو الكعبة، وفيهم أناس ليسوا منهم تبعوهم من غير أن يعلموا بخطتهم؛ فأخبرها صلى الله عليه وسلم أنهم سيخسف بهم لأنهم معهم وسيبعثون ويعاملون عند الحساب على نياتهم فيعامل كل بقصده من الخير والشر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4812",
+   "sentences": [
+    "نبي صلی الله علیه وسلم د یو لوی لښکر په اړه خبر ورکوي چې د الله پر حرام کور به برید کوي، تر دې چې کله په یوه پراخه دښته کې وي، الله به یې په ځمکه کې ښخ کړي، نو د مؤمنانو مور عایشې رضی الله عنها ترې د هغو کسانو په اړه پوښتنه وکړه چې د پلور او پېر لپاره راغلي وي، او د کعبې پر برید یې بد نیت نه وي، او په هغوی کې داسې خلک وي چې له هغوی نه وي، او د هغوی له پلان څخه بې خبره پسې راغلي وي؛",
+    "نو هغه صلی الله علیه وسلم هغې ته خبر ورکړ چې دوی به هم ښخ کړای شي ځکه چې له هغوی سره دي، او بیا به راپورته کړای شي او د حساب پر مهال به ورسره د خپلو نیتونو سره سم چلند کېږي، نو له هر یوه سره به د هغه د قصد سره سم چلند کېږي، که خیر وي که شر."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي صلی الله علیه وسلم د یو لوی لښکر په اړه خبر ورکوي چې د الله پر حرام کور به برید کوي، تر دې چې کله په یوه پراخه دښته کې وي، الله به یې په ځمکه کې ښخ کړي، نو د مؤمنانو مور عایشې رضی الله عنها ترې د هغو کسانو په اړه پوښتنه وکړه چې د پلور او پېر لپاره راغلي وي، او د کعبې پر برید یې بد نیت نه وي، او په هغوی کې داسې خلک وي چې له هغوی نه وي، او د هغوی له پلان څخه بې خبره پسې راغلي وي؛ نو هغه صلی الله علیه وسلم هغې ته خبر ورکړ چې دوی به هم ښخ کړای شي ځکه چې له هغوی سره دي، او بیا به راپورته کړای شي او د حساب پر مهال به ورسره د خپلو نیتونو سره سم چلند کېږي، نو له هر یوه سره به د هغه د قصد سره سم چلند کېږي، که خیر وي که شر.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells of a great army that will attack the Sacred House of Allah, until when they are in a wide desert Allah makes the earth swallow them; and the Mother of the Believers Aisha, may Allah be pleased with her, asked him about those who came to buy and sell, who had no evil intent in attacking the Kaaba, and among them people who are not of them, who followed them without knowing their plan;",
+    "and he, peace and blessings of Allah be upon him, told her that they will be swallowed up because they are with them, and they will be raised and dealt with at the reckoning according to their intentions, so each is dealt with by his intent, of good and evil."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells of a great army that will attack the Sacred House of Allah, until when they are in a wide desert Allah makes the earth swallow them; and the Mother of the Believers Aisha, may Allah be pleased with her, asked him about those who came to buy and sell, who had no evil intent in attacking the Kaaba, and among them people who are not of them, who followed them without knowing their plan; and he, peace and blessings of Allah be upon him, told her that they will be swallowed up because they are with them, and they will be raised and dealt with at the reckoning according to their intentions, so each is dealt with by his intent, of good and evil.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4812:benefits",
+   "hadith": "4812",
+   "field": "benefits",
+   "ar": [
+    "الإنسان يعامل بقصده من الخير والشر.",
+    "التحذير من مصاحبة أهل الظلم والفجور، والحث على مصاحبة الأخيار.",
+    "إخبار النبي -صلى الله عليه وسلم- عما أطلعه الله عليه من المغيبات، وهي مما يجب الإيمان بها كما وردت."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4812",
+   "sentences": [
+    "له انسان سره د هغه د قصد سره سم چلند کېږي، که خیر وي که شر.",
+    "د ظالمانو او فاسقانو له ملګرتیا څخه ګواښ، او د نېکانو ملګرتیا ته هڅونه.",
+    "د هغو غیبي شیانو په اړه د نبي صلی الله علیه وسلم خبر ورکول چې الله ورباندې خبر کړی و، او دا له هغو شیانو څخه دي چې پرې ایمان لرل واجب دي لکه څنګه چې راغلي دي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "له انسان سره د هغه د قصد سره سم چلند کېږي، که خیر وي که شر.",
+    "د ظالمانو او فاسقانو له ملګرتیا څخه ګواښ، او د نېکانو ملګرتیا ته هڅونه.",
+    "د هغو غیبي شیانو په اړه د نبي صلی الله علیه وسلم خبر ورکول چې الله ورباندې خبر کړی و، او دا له هغو شیانو څخه دي چې پرې ایمان لرل واجب دي لکه څنګه چې راغلي دي."
+   ],
+   "backSentences": [
+    "A person is dealt with by his intent, of good and evil.",
+    "Warning against keeping company with the people of wrongdoing and wickedness, and urging keeping company with the good.",
+    "The Prophet, peace and blessings of Allah be upon him, telling of the unseen things that Allah showed him, which are among what must be believed in as they have come."
+   ],
+   "backTranslation": "A person is dealt with by his intent, of good and evil. Warning against keeping company with the people of wrongdoing and wickedness, and urging keeping company with the good. The Prophet, peace and blessings of Allah be upon him, telling of the unseen things that Allah showed him, which are among what must be believed in as they have come.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
