@@ -16364,6 +16364,237 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4507:benefits",
+   "hadith": "4507",
+   "field": "benefits",
+   "ar": [
+    "التخيير بين الصيام والفطر، لمن عنده قوة على الصيام.",
+    "صحة صوم رمضان في السفر.",
+    "يسر الشريعة الإسلامية.",
+    "إثبات المشيئة للعبد.",
+    "الرخصة في الفطر في السفر؛ لأنه مظنة المشقة.",
+    "حرص الصحابة رضي الله عنهم على أخذ العلم ليعملوا به."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4507",
+   "sentences": [
+    "നോമ്പ് എടുക്കാൻ കഴിവുള്ളവന് നോമ്പ് എടുക്കലിനും ഉപേക്ഷിക്കലിനും ഇടയിൽ തിരഞ്ഞെടുക്കാനുള്ള സ്വാതന്ത്ര്യം.",
+    "യാത്രയിൽ റമദാൻ നോമ്പ് സാധുവാണ്.",
+    "ഇസ്ലാമിക ശരീഅത്തിന്റെ എളുപ്പം.",
+    "അടിമക്ക് ഇച്ഛാശക്തി ഉണ്ടെന്ന് സ്ഥിരീകരിക്കൽ.",
+    "യാത്രയിൽ നോമ്പ് ഉപേക്ഷിക്കാനുള്ള ഇളവ്;",
+    "കാരണം യാത്ര പ്രയാസം പ്രതീക്ഷിക്കപ്പെടുന്ന ഇടമാണ്.",
+    "പ്രവർത്തിക്കാൻ വേണ്ടി അറിവ് നേടാൻ സ്വഹാബികൾ റദിയല്ലാഹു അൻഹും കാണിച്ച താൽപര്യം."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "text": [
+    "നോമ്പ് എടുക്കാൻ കഴിവുള്ളവന് നോമ്പ് എടുക്കലിനും ഉപേക്ഷിക്കലിനും ഇടയിൽ തിരഞ്ഞെടുക്കാനുള്ള സ്വാതന്ത്ര്യം.",
+    "യാത്രയിൽ റമദാൻ നോമ്പ് സാധുവാണ്.",
+    "ഇസ്ലാമിക ശരീഅത്തിന്റെ എളുപ്പം.",
+    "അടിമക്ക് ഇച്ഛാശക്തി ഉണ്ടെന്ന് സ്ഥിരീകരിക്കൽ.",
+    "യാത്രയിൽ നോമ്പ് ഉപേക്ഷിക്കാനുള്ള ഇളവ്; കാരണം യാത്ര പ്രയാസം പ്രതീക്ഷിക്കപ്പെടുന്ന ഇടമാണ്.",
+    "പ്രവർത്തിക്കാൻ വേണ്ടി അറിവ് നേടാൻ സ്വഹാബികൾ റദിയല്ലാഹു അൻഹും കാണിച്ച താൽപര്യം."
+   ],
+   "backSentences": [
+    "Giving the one who has the strength to fast the choice between fasting and not fasting.",
+    "That the fast of Ramadan on a journey is valid.",
+    "The ease of the Islamic Shari'ah.",
+    "Affirming that the servant has a will.",
+    "The concession of not fasting on a journey;",
+    "because a journey is a place where hardship is expected.",
+    "The eagerness the Companions, may Allah be pleased with them, had to take knowledge in order to act on it."
+   ],
+   "backTranslation": "Giving the one who has the strength to fast the choice between fasting and not fasting. That the fast of Ramadan on a journey is valid. The ease of the Islamic Shari'ah. Affirming that the servant has a will. The concession of not fasting on a journey; because a journey is a place where hardship is expected. The eagerness the Companions, may Allah be pleased with them, had to take knowledge in order to act on it.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.sahabah",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4528:sharh",
+   "hadith": "4528",
+   "field": "sharh",
+   "ar": "تحاور عبدالله بن عباس وَالْمِسْوَرِ بْنِ مَخْرَمَةَ رضي الله عنهم في الغُسل للمُحرم هل يغسل المحرم رأسه أم لا وموضع الشبهة فيه أنه لو حرك شعر رأسه لأمكن أن يكون متسبباً في سقوط بعض الشعر، فأرسلا عبدالله بن حنين إلى أبي أيوب رضي الله عنه ، فوجده يغتسل، فقال له أرسلني إليك ابن عباس يسألك كيف كان رسول الله -عليه الصلاة والسلام- يغتسل، فقال للذي يصب عليه الماء: اصبُبْ. بعد أن طأطأ الثوب الذي يستره، حتى بدا رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا رأيت رسول الله صلى الله عليه وسلم يفعل.\nفلما جاء الرسول وأخبرهما بتصويب ما رآه عبد الله بن عباس -وكانوا يطلبون الحق-، رجع الْمِسْوَرُ رضي الله عنه ، واعترف بالفضل لصاحبه، فقال: لا أُمَارِيكَ أبداً.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4528",
+   "sentences": [
+    "അബ്ദുല്ലാഹ് ബിൻ അബ്ബാസും മിസ്വർ ബിൻ മഖ്റമയും റദിയല്ലാഹു അൻഹും ഇഹ്റാമിലുള്ളവന്റെ കുളിയെക്കുറിച്ച് ചർച്ച ചെയ്തു: ഇഹ്റാമിലുള്ളവൻ തല കഴുകുമോ ഇല്ലയോ; സംശയത്തിന്റെ കാരണം, തലമുടി ഇളക്കിയാൽ ചില മുടി കൊഴിയാൻ അവൻ കാരണക്കാരനായേക്കാം എന്നതാണ്; അങ്ങനെ അവർ അബ്ദുല്ലാഹ് ബിൻ ഹുനൈനെ അബൂ അയ്യൂബ് റദിയല്ലാഹു അൻഹുവിന്റെ അടുത്തേക്ക് അയച്ചു; അദ്ദേഹം കുളിക്കുന്നതായി അവൻ കണ്ടു; അവൻ അദ്ദേഹത്തോട് പറഞ്ഞു: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله» ﷺ കുളിച്ചിരുന്നത്; അപ്പോൾ വെള്ളം ഒഴിച്ചുകൊടുക്കുന്നവനോട് അബൂ അയ്യൂബ് പറഞ്ഞു: «اصبُبْ».",
+    "തന്നെ മറച്ചിരുന്ന വസ്ത്രം അബൂ അയ്യൂബ് താഴ്ത്തിയ ശേഷം, വെളിപ്പെടുന്നതുവരെ: «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل».",
+    "അയക്കപ്പെട്ടവൻ വന്ന് അബ്ദുല്ലാഹ് ബിൻ അബ്ബാസിന്റെ അഭിപ്രായം ശരിയാണെന്ന് അവരെ അറിയിച്ചപ്പോൾ -അവർ സത്യം തേടുന്നവരായിരുന്നു-, മിസ്വർ റദിയല്ലാഹു അൻഹു പിന്മാറി, തന്റെ കൂട്ടുകാരന്റെ ശ്രേഷ്ഠത അംഗീകരിച്ച്, പറഞ്ഞു: «لا أُمَارِيكَ أبداً»."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "അബ്ദുല്ലാഹ് ബിൻ അബ്ബാസും മിസ്വർ ബിൻ മഖ്റമയും റദിയല്ലാഹു അൻഹും ഇഹ്റാമിലുള്ളവന്റെ കുളിയെക്കുറിച്ച് ചർച്ച ചെയ്തു: ഇഹ്റാമിലുള്ളവൻ തല കഴുകുമോ ഇല്ലയോ; സംശയത്തിന്റെ കാരണം, തലമുടി ഇളക്കിയാൽ ചില മുടി കൊഴിയാൻ അവൻ കാരണക്കാരനായേക്കാം എന്നതാണ്; അങ്ങനെ അവർ അബ്ദുല്ലാഹ് ബിൻ ഹുനൈനെ അബൂ അയ്യൂബ് റദിയല്ലാഹു അൻഹുവിന്റെ അടുത്തേക്ക് അയച്ചു; അദ്ദേഹം കുളിക്കുന്നതായി അവൻ കണ്ടു; അവൻ അദ്ദേഹത്തോട് പറഞ്ഞു: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله» ﷺ കുളിച്ചിരുന്നത്; അപ്പോൾ വെള്ളം ഒഴിച്ചുകൊടുക്കുന്നവനോട് അബൂ അയ്യൂബ് പറഞ്ഞു: «اصبُبْ». തന്നെ മറച്ചിരുന്ന വസ്ത്രം അബൂ അയ്യൂബ് താഴ്ത്തിയ ശേഷം, വെളിപ്പെടുന്നതുവരെ: «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل».\n\nഅയക്കപ്പെട്ടവൻ വന്ന് അബ്ദുല്ലാഹ് ബിൻ അബ്ബാസിന്റെ അഭിപ്രായം ശരിയാണെന്ന് അവരെ അറിയിച്ചപ്പോൾ -അവർ സത്യം തേടുന്നവരായിരുന്നു-, മിസ്വർ റദിയല്ലാഹു അൻഹു പിന്മാറി, തന്റെ കൂട്ടുകാരന്റെ ശ്രേഷ്ഠത അംഗീകരിച്ച്, പറഞ്ഞു: «لا أُمَارِيكَ أبداً».",
+   "backSentences": [
+    "Abdullah ibn Abbas and al-Miswar ibn Makhramah, may Allah be pleased with them, discussed the bath of the one in ihram: does the one in ihram wash his head or not; the point of doubt is that if he moved the hair of his head he might cause some hair to fall; so they sent Abdullah ibn Hunayn to Abu Ayyub, may Allah be pleased with him; he found him bathing, and said to him: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله», peace and blessings of Allah be upon him, used to bathe; then Abu Ayyub said to the one pouring water on him: «اصبُبْ».",
+    "After Abu Ayyub lowered the cloth that screened him, until there appeared: «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل».",
+    "When the one sent came and told the two of them that what Abdullah ibn Abbas held was right -and they were seeking the truth-, al-Miswar, may Allah be pleased with him, turned back, acknowledged the merit of his companion, and said: «لا أُمَارِيكَ أبداً»."
+   ],
+   "backTranslation": "Abdullah ibn Abbas and al-Miswar ibn Makhramah, may Allah be pleased with them, discussed the bath of the one in ihram: does the one in ihram wash his head or not; the point of doubt is that if he moved the hair of his head he might cause some hair to fall; so they sent Abdullah ibn Hunayn to Abu Ayyub, may Allah be pleased with him; he found him bathing, and said to him: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله», peace and blessings of Allah be upon him, used to bathe; then Abu Ayyub said to the one pouring water on him: «اصبُبْ». After Abu Ayyub lowered the cloth that screened him, until there appeared: «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل». When the one sent came and told the two of them that what Abdullah ibn Abbas held was right -and they were seeking the truth-, al-Miswar, may Allah be pleased with him, turned back, acknowledged the merit of his companion, and said: «لا أُمَارِيكَ أبداً».",
+   "glossaryTerms": [
+    "s.ra"
+   ],
+   "keptArabic": [
+    "أرسلني إليك ابن عباس يسألك كيف كان رسول الله",
+    "اصبُبْ",
+    "رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا",
+    "رأيت رسول الله صلى الله عليه وسلم يفعل",
+    "لا أُمَارِيكَ أبداً"
+   ],
+   "keptMore": [
+    {
+     "ar": "اصبُبْ",
+     "why": "speech"
+    },
+    {
+     "ar": "رأيت رسول الله صلى الله عليه وسلم يفعل",
+     "why": "speech"
+    },
+    {
+     "ar": "لا أُمَارِيكَ أبداً",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (sentence 1), given as the blessing formula, not the prayer",
+    "s.rasul": "«الرسول» in sentence 3 is the messenger the two Companions sent (Abdullah ibn Hunayn), not the Messenger of Allah: given as a plain word for «the messenger»",
+    "s.allah": "«الله» here is part of the personal name عبد الله (Abdullah ibn Abbas, sentence 3), not the divine name"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4528:benefits",
+   "hadith": "4528",
+   "field": "benefits",
+   "ar": [
+    "جواز غسل المحرم رأسه، وتحريكه بيديه.",
+    "جواز إمرار اليد على شعر الرأس بالغسل إذا لم ينتف شعراً، ويسقطه.",
+    "جواز المناظرة في المسائل الشرعية لإظهار الحق.",
+    "قبول خبر الواحد في المسائل الدينية، وأن العمل به سائغ شائع عند الصحابة.",
+    "الرجوع إلى النصوص الشرعية عند الاختلاف، وترك الاجتهاد والقياس عندها.",
+    "جواز توكيل الثقة في السؤال عن العلم وقبول خبره فيه.",
+    "عِلم ابن عباس السابق بالحكم الشرعي ولهذا جاء السؤال: كيف كان يغسل رأسه ولم يَقُل: هل كان يغسل رأسه.",
+    "جواز إلقاء السلام على المتطهر في وضوء أو غسل، ومحادثته عند الحاجة.",
+    "جواز الاغتسال أمام الناس، إذا كان مستور العورة.",
+    "استحباب التستر وقت الغسل، فإن خاف من ينظر إليه وجب الستر.",
+    "جواز الاستعانة في الطهارة بالغير.",
+    "أن الأولى تسمية الرجل نفسه لمن قال له من أنت؟",
+    "سلوك طريق التعليم بالفعل؛ لأنه أقرب للفهم وأرسخ في الذهن.",
+    "الاعتراف للفاضل بفضله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4528",
+   "sentences": [
+    "ഇഹ്റാമിലുള്ളവന് തല കഴുകാനും കൈകൾ കൊണ്ട് അത് ഇളക്കാനും അനുവാദമുണ്ട്.",
+    "മുടി പറിയുകയും കൊഴിയുകയും ചെയ്യുന്നില്ലെങ്കിൽ കുളിക്കുമ്പോൾ തലമുടിയിലൂടെ കൈ ഓടിക്കാൻ അനുവാദമുണ്ട്.",
+    "സത്യം വെളിപ്പെടുത്താൻ ശറഈ വിഷയങ്ങളിൽ സംവാദം നടത്താൻ അനുവാദമുണ്ട്.",
+    "മതവിഷയങ്ങളിൽ ഒരാളുടെ റിപ്പോർട്ട് സ്വീകരിക്കാം; അതനുസരിച്ച് പ്രവർത്തിക്കൽ സ്വഹാബികൾക്കിടയിൽ സ്വീകാര്യവും വ്യാപകവുമായിരുന്നു.",
+    "ഭിന്നതയുണ്ടാകുമ്പോൾ ശറഈ പ്രമാണങ്ങളിലേക്ക് മടങ്ങണം; അവയുള്ളപ്പോൾ ഇജ്തിഹാദും ഖിയാസും ഉപേക്ഷിക്കണം.",
+    "അറിവിനെക്കുറിച്ച് ചോദിക്കാൻ വിശ്വസ്തനെ ചുമതലപ്പെടുത്താനും അതിൽ അവന്റെ റിപ്പോർട്ട് സ്വീകരിക്കാനും അനുവാദമുണ്ട്.",
+    "ശറഈ വിധിയെക്കുറിച്ച് ഇബ്നു അബ്ബാസിന് മുമ്പേ അറിവുണ്ടായിരുന്നു; അതിനാലാണ് ചോദ്യം «كيف كان يغسل رأسه» എന്ന് വന്നത്; «يغسل رأسه» ഉണ്ടായിരുന്നോ എന്ന് അദ്ദേഹം ചോദിച്ചില്ല.",
+    "വുദുവിലോ കുളിയിലോ ഉള്ളവന് സലാം പറയാനും ആവശ്യമെങ്കിൽ അവനോട് സംസാരിക്കാനും അനുവാദമുണ്ട്.",
+    "ഔറത്ത് മറഞ്ഞിരിക്കുന്നുവെങ്കിൽ ആളുകളുടെ മുമ്പിൽ കുളിക്കാൻ അനുവാദമുണ്ട്.",
+    "കുളിക്കുമ്പോൾ മറ സ്വീകരിക്കൽ അഭികാമ്യമാണ്; ആരെങ്കിലും നോക്കുമെന്ന് ഭയന്നാൽ മറ നിർബന്ധമാകും.",
+    "ശുദ്ധീകരണത്തിൽ മറ്റൊരാളുടെ സഹായം തേടാൻ അനുവാദമുണ്ട്.",
+    "നീ ആരാണ്? എന്ന് ചോദിക്കുന്നവനോട് ഒരാൾ തന്റെ പേര് പറയുന്നതാണ് ഉത്തമം.",
+    "പ്രവൃത്തിയിലൂടെ പഠിപ്പിക്കുന്ന രീതി സ്വീകരിക്കൽ;",
+    "കാരണം അത് മനസ്സിലാക്കാൻ കൂടുതൽ എളുപ്പവും മനസ്സിൽ കൂടുതൽ ഉറയ്ക്കുന്നതുമാണ്.",
+    "ശ്രേഷ്ഠനായവന്റെ ശ്രേഷ്ഠത അംഗീകരിക്കൽ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14
+   ],
+   "text": [
+    "ഇഹ്റാമിലുള്ളവന് തല കഴുകാനും കൈകൾ കൊണ്ട് അത് ഇളക്കാനും അനുവാദമുണ്ട്.",
+    "മുടി പറിയുകയും കൊഴിയുകയും ചെയ്യുന്നില്ലെങ്കിൽ കുളിക്കുമ്പോൾ തലമുടിയിലൂടെ കൈ ഓടിക്കാൻ അനുവാദമുണ്ട്.",
+    "സത്യം വെളിപ്പെടുത്താൻ ശറഈ വിഷയങ്ങളിൽ സംവാദം നടത്താൻ അനുവാദമുണ്ട്.",
+    "മതവിഷയങ്ങളിൽ ഒരാളുടെ റിപ്പോർട്ട് സ്വീകരിക്കാം; അതനുസരിച്ച് പ്രവർത്തിക്കൽ സ്വഹാബികൾക്കിടയിൽ സ്വീകാര്യവും വ്യാപകവുമായിരുന്നു.",
+    "ഭിന്നതയുണ്ടാകുമ്പോൾ ശറഈ പ്രമാണങ്ങളിലേക്ക് മടങ്ങണം; അവയുള്ളപ്പോൾ ഇജ്തിഹാദും ഖിയാസും ഉപേക്ഷിക്കണം.",
+    "അറിവിനെക്കുറിച്ച് ചോദിക്കാൻ വിശ്വസ്തനെ ചുമതലപ്പെടുത്താനും അതിൽ അവന്റെ റിപ്പോർട്ട് സ്വീകരിക്കാനും അനുവാദമുണ്ട്.",
+    "ശറഈ വിധിയെക്കുറിച്ച് ഇബ്നു അബ്ബാസിന് മുമ്പേ അറിവുണ്ടായിരുന്നു; അതിനാലാണ് ചോദ്യം «كيف كان يغسل رأسه» എന്ന് വന്നത്; «يغسل رأسه» ഉണ്ടായിരുന്നോ എന്ന് അദ്ദേഹം ചോദിച്ചില്ല.",
+    "വുദുവിലോ കുളിയിലോ ഉള്ളവന് സലാം പറയാനും ആവശ്യമെങ്കിൽ അവനോട് സംസാരിക്കാനും അനുവാദമുണ്ട്.",
+    "ഔറത്ത് മറഞ്ഞിരിക്കുന്നുവെങ്കിൽ ആളുകളുടെ മുമ്പിൽ കുളിക്കാൻ അനുവാദമുണ്ട്.",
+    "കുളിക്കുമ്പോൾ മറ സ്വീകരിക്കൽ അഭികാമ്യമാണ്; ആരെങ്കിലും നോക്കുമെന്ന് ഭയന്നാൽ മറ നിർബന്ധമാകും.",
+    "ശുദ്ധീകരണത്തിൽ മറ്റൊരാളുടെ സഹായം തേടാൻ അനുവാദമുണ്ട്.",
+    "നീ ആരാണ്? എന്ന് ചോദിക്കുന്നവനോട് ഒരാൾ തന്റെ പേര് പറയുന്നതാണ് ഉത്തമം.",
+    "പ്രവൃത്തിയിലൂടെ പഠിപ്പിക്കുന്ന രീതി സ്വീകരിക്കൽ; കാരണം അത് മനസ്സിലാക്കാൻ കൂടുതൽ എളുപ്പവും മനസ്സിൽ കൂടുതൽ ഉറയ്ക്കുന്നതുമാണ്.",
+    "ശ്രേഷ്ഠനായവന്റെ ശ്രേഷ്ഠത അംഗീകരിക്കൽ."
+   ],
+   "backSentences": [
+    "The permissibility of the one in ihram washing his head and moving it with his hands.",
+    "The permissibility of passing the hand over the hair of the head in washing, as long as it does not pluck out hair and make it fall.",
+    "The permissibility of debate in matters of the Shari'ah to make the truth appear.",
+    "Accepting the report of one person in religious matters, and that acting on it was accepted and widespread among the Companions.",
+    "Returning to the texts of the Shari'ah at disagreement, and leaving ijtihad and analogy when they are there.",
+    "The permissibility of appointing a trustworthy person to ask about knowledge, and of accepting his report in it.",
+    "Ibn Abbas's prior knowledge of the ruling of the Shari'ah; for that reason the question came as «كيف كان يغسل رأسه», and he did not say: was he «يغسل رأسه»?",
+    "The permissibility of greeting one who is purifying himself in ablution or bathing, and of speaking with him when needed.",
+    "The permissibility of bathing in front of people, if the private parts are covered.",
+    "It is recommended to screen oneself at the time of bathing, and if he fears someone will look at him, screening becomes obligatory.",
+    "The permissibility of seeking another's help in purification.",
+    "That it is better for a man to say his name to one who says to him: who are you?",
+    "Following the way of teaching by action;",
+    "because it is nearer to understanding and firmer in the mind.",
+    "Acknowledging the merit of the one who has merit."
+   ],
+   "backTranslation": "The permissibility of the one in ihram washing his head and moving it with his hands. The permissibility of passing the hand over the hair of the head in washing, as long as it does not pluck out hair and make it fall. The permissibility of debate in matters of the Shari'ah to make the truth appear. Accepting the report of one person in religious matters, and that acting on it was accepted and widespread among the Companions. Returning to the texts of the Shari'ah at disagreement, and leaving ijtihad and analogy when they are there. The permissibility of appointing a trustworthy person to ask about knowledge, and of accepting his report in it. Ibn Abbas's prior knowledge of the ruling of the Shari'ah; for that reason the question came as «كيف كان يغسل رأسه», and he did not say: was he «يغسل رأسه»? The permissibility of greeting one who is purifying himself in ablution or bathing, and of speaking with him when needed. The permissibility of bathing in front of people, if the private parts are covered. It is recommended to screen oneself at the time of bathing, and if he fears someone will look at him, screening becomes obligatory. The permissibility of seeking another's help in purification. That it is better for a man to say his name to one who says to him: who are you? Following the way of teaching by action; because it is nearer to understanding and firmer in the mind. Acknowledging the merit of the one who has merit.",
+   "glossaryTerms": [
+    "s.sahabah"
+   ],
+   "keptArabic": [
+    "كيف كان يغسل رأسه",
+    "يغسل رأسه"
+   ],
+   "keptMore": [
+    {
+     "ar": "كيف كان يغسل رأسه",
+     "why": "sentence"
+    },
+    {
+     "ar": "يغسل رأسه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -16996,6 +17227,10 @@
   {
    "id": "4458:sharh",
    "reason": "The explanation retells, in Anas's narration of the event, words that are not in our hadith text (Abdullah ibn Zayd ibn Asim's): «يعطي رسول الله صلى الله عليه وسلم الغنائم لأقوام تقطر سيوفنا من دمائهم ويدعنا» (what some of the Ansar said) and the Prophet's «ما مقالة بلغتني عنكم ..»; they stand in no HadeethEnc Arabic text of our data under a number (only in this explanation): another narration's words; translating them would translate a hadith (CLAUDE.md §1); decision 37 and the coordinator's ruling for 4458: left out; 4458:benefits translated in the same batch. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4507:sharh",
+   "reason": "Sentence 4 quotes, after «لقوله صلى الله عليه وسلم», «هي رُخْصَةٌ من الله» (the checker asks to declare it or leave the row), and sentence 6 quotes Abu Dawud's narration «يَا رَسُولَ اللَّهِ إِنِّي صَاحِبُ ظَهْرٍ أُعَالِجُهُ … وَأَنَا أَجِدُ الْقُوَّةَ..» «الحديث»: words of other narrations of Hamzah ibn Amr's question (Muslim; Abu Dawud), in no HadeethEnc Arabic text of our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37 and the coordinator's ruling (other-narration words): left out; 4507:benefits translated. Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
