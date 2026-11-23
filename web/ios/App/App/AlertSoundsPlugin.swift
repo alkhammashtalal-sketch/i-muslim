@@ -11,6 +11,8 @@ import UserNotifications
 // manifest's, it is one of the formats the system plays for an alert (Linear PCM, IMA4, µLaw, aLaw in CAF/WAV/AIFF) and
 // it lasts less than 30 seconds (Apple: «If the sound file is longer than 30 seconds, the system plays the default
 // sound instead»). On any failure nothing is kept and the app rings the phone's own sound (alert-sounds.ts soundFor).
+// The Doha adhan's opening (the regular and the Fajr clip) is also carried in the bundle (bundled(), add-on
+// 0072-add245 §1.3), so the default adhan rings offline on a fresh install; the download stays for the other recordings.
 // The folder is left out of the backup: everything in it can be downloaded again. Used by
 // web/src/native/alert-sounds-device.ts; registered in AppViewController.
 @objc(AlertSoundsPlugin)
@@ -54,8 +56,23 @@ public class AlertSoundsPlugin: CAPPlugin, CAPBridgedPlugin {
         return out
     }
 
+    /// slot id → file name, for the recordings carried inside the app (add-on 0072-add245 §1.3: the Doha adhan's
+    /// opening, the regular clip and the Fajr clip, muslim-<id>-<sha12>.caf at the bundle's root, the same bytes as the
+    /// server's /sounds files). UNNotificationSound(named:) finds them in the main bundle when Library/Sounds has no file
+    /// of that name, so they ring on a fresh install with no connection; nothing is downloaded for them.
+    static func bundled() -> [String: String] {
+        var out: [String: String] = [:]
+        for path in Bundle.main.paths(forResourcesOfType: "caf", inDirectory: nil).sorted() {
+            let n = (path as NSString).lastPathComponent
+            let r = NSRange(n.startIndex..., in: n)
+            guard let m = pattern.firstMatch(in: n, range: r), let id = Range(m.range(at: 1), in: n) else { continue }
+            out[String(n[id])] = n
+        }
+        return out
+    }
+
     @objc func status(_ call: CAPPluginCall) {
-        call.resolve(["ready": Self.ready()])
+        call.resolve(["ready": Self.ready(), "bundled": Self.bundled()])
     }
 
     /// Android only (one notification channel per sound); on iOS the sound is the notification's own.
@@ -260,8 +277,13 @@ public class AlertSoundsPlugin: CAPPlugin, CAPBridgedPlugin {
         var url: URL?
         if call.getBool("calm") == true {
             url = Bundle.main.url(forResource: "muslim-calm", withExtension: "caf")
-        } else if let name = call.getString("name"), Self.pattern.firstMatch(in: name, range: NSRange(name.startIndex..., in: name)) != nil, let dir = Self.dir {
-            url = dir.appendingPathComponent(name)
+        } else if let name = call.getString("name"), Self.pattern.firstMatch(in: name, range: NSRange(name.startIndex..., in: name)) != nil {
+            // A kept file of Library/Sounds, else the same name carried in the bundle (bundled()).
+            if let dir = Self.dir, FileManager.default.fileExists(atPath: dir.appendingPathComponent(name).path) {
+                url = dir.appendingPathComponent(name)
+            } else {
+                url = Bundle.main.url(forResource: (name as NSString).deletingPathExtension, withExtension: (name as NSString).pathExtension)
+            }
         }
         DispatchQueue.main.async {
             guard let url = url, let p = try? AVAudioPlayer(contentsOf: url) else {

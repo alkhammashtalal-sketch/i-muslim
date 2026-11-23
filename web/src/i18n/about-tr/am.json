@@ -18,7 +18,7 @@
   "version": null
  },
  "wbw": null,
- "muyassarMt": 397,
+ "muyassarMt": 500,
  "audit": {
   "meaning": {
    "human": 6236,
@@ -36,23 +36,23 @@
   },
   "tafsir": {
    "human": 39,
-   "machine": 397,
-   "englishOnly": 5800,
+   "machine": 500,
+   "englishOnly": 5697,
    "arabicOnly": 0,
    "absent": 0
   },
   "hadithText": {
    "human": 779,
-   "machine": 93,
+   "machine": 148,
    "englishOnly": 0,
-   "arabicOnly": 2701,
+   "arabicOnly": 2646,
    "absent": 0
   },
   "hadithMore": {
    "human": 3054,
-   "machine": 195,
+   "machine": 311,
    "englishOnly": 0,
-   "arabicOnly": 17148,
+   "arabicOnly": 17032,
    "absent": 0
   },
   "adhkar": {
