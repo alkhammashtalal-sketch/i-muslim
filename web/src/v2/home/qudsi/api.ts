@@ -4,7 +4,7 @@
 // route answers only where those files are not there (a build without them), never for a day the files answer.
 import { api } from '../../../api/base'
 import type { Hadith } from '../../hadith/api'
-import { bundledQudsi } from './bundle'
+import { bundledQudsi, bundledQudsiNumber } from './bundle'
 
 export type QudsiMore = { text: string; takhrij?: string; grade?: string }
 /** The day's hadith, without the book (add-on 0072-add225 §1): its text, its grade as written, its takhrij in words where
@@ -47,4 +47,10 @@ export function qudsiShareText(
   if (tr) lines.push('', tr.text, ...([tr.grade, tr.attribution].some(Boolean) ? [[tr.grade, tr.attribution].filter(Boolean).join(' · ')] : []))
   if (source) lines.push(`${source.name} · ${source.url}`)
   return lines.join('\n').trim()
+}
+
+/** The book's hadith `n` from the app's own files (a notification's tap, add-on 0072-add246 §4.3): no server route
+ *  answers by number, so without the files it is a day with no item (the page then links home). */
+export function getQudsiNumber(lang: string, n: number): Promise<QudsiDay> {
+  return bundledQudsiNumber(lang, n).then((d) => d ?? { day: '', m: 0, n: null, item: null, he: null })
 }

@@ -94,7 +94,8 @@ describe('2. relative to the chosen prayer and minutes, through the bells’ pla
     expect(asr.at).toBe(dayTimes(RIYADH, day, { method: 'UmmAlQura', asr: 'hanafi', adjust: { asr: 4 } }).asr.getTime() + 10 * 60_000)
   })
   it('its own slot, last, within the day’s ids; with every other alert on it stays within the 64', () => {
-    expect(ALL_KINDS[ALL_KINDS.length - 1]).toBe('wird')
+    // after it only «قصة وفائدة» (add-on 0072-add246 §4), added last in its turn
+    expect(ALL_KINDS.slice(ALL_KINDS.indexOf('wird') + 1)).toEqual(['story'])
     expect(ALL_KINDS.length).toBeLessThanOrEqual(DAY_SLOTS)
     const all = plan({ bells: ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'], ward: true, pre: { on: true, min: 15 }, wird: { on: true, prayer: 'asr', min: 10 } })
     expect(all.length).toBeLessThanOrEqual(64)
@@ -110,7 +111,7 @@ describe('2. relative to the chosen prayer and minutes, through the bells’ pla
       expect(x.sound ?? '').not.toMatch(/adhan/)
       expect((x as { interruptionLevel?: string }).interruptionLevel).toBeUndefined()
     }
-    expect(read('web/src/native/device.ts')).toMatch(/occasions,\s*wird,\s*\}\)/)
+    expect(read('web/src/native/device.ts')).toMatch(/occasions,\s*wird,\s*(stories,\s*)?\}\)/)
   })
 })
 

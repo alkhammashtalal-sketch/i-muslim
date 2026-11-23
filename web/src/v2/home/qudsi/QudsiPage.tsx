@@ -1,0 +1,29 @@
+// /today/qudsi/<n>: the book's hadith n whole, as the day's card shows it (QudsiOfDay with `n`), with its grade, takhrij,
+// HadeethEnc's translation and explanation where it has it, and «شارك». Opened by a «قصة وفائدة» notification
+// (add-on 0072-add246 §4.3, native/story-notif.ts) from the app's own files, with no connection. /today/qudsi alone
+// shows the day's. Where the language cannot show that hadith (the card's rule), the card is absent, as on the home
+// (a notification is planned only where it can, native/story-notif.ts).
+import { useState } from 'react'
+import { useI18n } from '../../../i18n'
+import { Screen } from '../../daily/Screen'
+import { QudsiOfDay } from './QudsiOfDay'
+import { QUDSI } from './strings-qudsi'
+
+/** The number in /today/qudsi/<n>, or undefined (the day's). */
+export const qudsiOfPath = (path: string): number | undefined => {
+  const m = path.match(/^\/today\/qudsi\/(\d{1,3})\/?$/)
+  const n = m ? Number(m[1]) : NaN
+  return n >= 1 ? n : undefined
+}
+
+export function QudsiPage() {
+  const { lang } = useI18n()
+  const [n] = useState(() => qudsiOfPath(location.pathname))
+  return (
+    <Screen title={QUDSI[lang].title}>
+      <div data-testid="qudsi-page">
+        <QudsiOfDay n={n} />
+      </div>
+    </Screen>
+  )
+}
