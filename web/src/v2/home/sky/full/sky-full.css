@@ -4,10 +4,84 @@
  * Motion: transform and opacity only, stepped to 30 frames a second; clouds at most 2.5 px/s; none with reduced motion,
  * none off screen or at rest (.is-paused). */
 
-/* ---- the sky's layers, behind the header, in the column (SkyFull.tsx portals them there) */
-.column > .sf-back {
+/* ---- the scroll (add-on 0072-add247 §2.1): the page's scrolling column reaches up under the header (raised by the
+ *      header's height, its content lowered by as much, so nothing moves at rest), and the sky scrolls inside it with
+ *      the cards: no script moves it. The header and the banners stand over it. */
+.scroll.sf-under {
+  margin-top: calc(-1 * var(--sf-under, 0px));
+  padding-top: calc(var(--sf-pad, 8px) + var(--sf-under, 0px));
+  /* what is scrolled into view stops under the header, as before */
+  scroll-padding-top: var(--sf-under, 0px);
+}
+:root[data-look-under] .column > .topbar.v2,
+:root[data-look-under] .column > .banner {
+  z-index: 3 !important;
+}
+/* the cap behind the header: the page's own colour, faded in by the scroll when the sky has passed (opacity only) */
+.column > .sf-cap.sf-cap {
   position: absolute !important;
-  z-index: 0 !important;
+  z-index: 2 !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  opacity: 0;
+  pointer-events: none;
+  background: var(--bg);
+  will-change: opacity;
+}
+.column > .sf-cap.sf-cap::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 14px;
+  background: linear-gradient(180deg, var(--bg), rgba(246, 244, 239, 0));
+}
+:root[data-look-night] .column > .sf-cap.sf-cap {
+  background: #0a1020;
+}
+:root[data-look-night] .column > .sf-cap.sf-cap::after {
+  background: linear-gradient(180deg, #0a1020, rgba(10, 16, 32, 0));
+}
+/* the lines that fade under the header: each on its own layer once the page has moved (at rest at the top they are
+ * drawn as before), so their opacity is composited, not painted */
+:root[data-look-moved] .sf-date > *,
+:root[data-look-moved] .sky-full .sf-qgem-btn,
+:root[data-look-moved] .sky-full .sf-line,
+:root[data-look-moved] .sky-full .sf-open-viewer {
+  will-change: opacity;
+}
+/* the header's ink changes with the cap in 150 ms (CLAUDE.md §11: under 200 ms, none with reduced motion) */
+:root[data-look-under] .topbar.v2 .v2-brand,
+:root[data-look-under] .topbar.v2 .v2-lang-pill,
+:root[data-look-under] .topbar.v2 .v2-icon-btn {
+  transition: color 150ms ease, background-color 150ms ease, border-color 150ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root[data-look-under] .topbar.v2 .v2-brand,
+  :root[data-look-under] .topbar.v2 .v2-lang-pill,
+  :root[data-look-under] .topbar.v2 .v2-icon-btn {
+    transition: none;
+  }
+}
+/* by day, once the cap is in, the header's ink is the page's own again (white on the paper could not be read) */
+:root[data-look='sky'][data-look-capped]:not([data-look-night]) .v2-brand,
+:root[data-look='sky'][data-look-capped]:not([data-look-night]) .v2-brand .wordmark {
+  color: var(--text);
+  text-shadow: none;
+}
+:root[data-look='sky'][data-look-capped]:not([data-look-night]) .topbar.v2 .v2-lang-pill,
+:root[data-look='sky'][data-look-capped]:not([data-look-night]) .topbar.v2 .v2-icon-btn {
+  background: var(--icon-btn);
+  border-color: var(--hairline);
+  color: var(--text);
+}
+
+/* ---- the sky's layers, inside the scrolling column, behind its content (SkyFull.tsx portals them there) */
+.scroll > .sf-back {
+  position: absolute !important;
+  z-index: -1 !important;
   top: 0;
   left: 0;
   right: 0;
@@ -19,6 +93,20 @@
 .sf-layers {
   position: absolute;
   inset: 0;
+}
+/* the strip over the sky when the page is pulled down past its top (iOS's bounce): the sky's own top colour */
+.scroll > .sf-above.sf-above {
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  right: 0;
+  top: -400px;
+  height: 400px;
+  pointer-events: none;
+  background: var(--sf-top, #2c5aa0);
+}
+:root[data-look-night] .scroll > .sf-above.sf-above {
+  background: var(--sf-top, #0b1230);
 }
 .sf-back canvas {
   position: absolute;
@@ -382,15 +470,7 @@
   background: transparent;
   cursor: pointer;
 }
-.sf-qibla {
-  position: absolute;
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  transform: translate(-50%, -100%);
-  pointer-events: none;
-}
+/* the qibla gem's label and stem (QiblaGem.tsx; its own layout in qibla-gem.css) */
 .sf-qibla-label {
   font-family: var(--font-ui);
   font-weight: 600;
@@ -399,15 +479,7 @@
   color: #f1d391;
   text-shadow: 0 1px 4px rgba(4, 8, 24, 0.9);
 }
-.sf-qibla {
-  gap: 3px;
-}
-/* the NightHome board's mark (build2.py qibla_mark): 22 × 24, then a 6 px stem to the ridge */
-.sf-qibla-glyph svg {
-  display: block;
-  width: 22px;
-  height: 24px;
-}
+/* the NightHome board's 6 px stem to the ridge */
 .sf-qibla-stem {
   width: 1px;
   height: 6px;
@@ -786,7 +858,10 @@
 :root[data-look='drawn'] .sc-shortcuts.is-ringed .sc-head::before {
   content: '';
   position: absolute;
-  inset: 12px 10px auto;
+  /* edge to edge of the page on every width (add-on 0072-add247 §2.3, Talal: «مقصوص من الجوانب»): the head stands
+   * --sf-bleed in from the column's sides (the scroll's 10 px, the section's 6 px, its own 8 px), and the band goes out
+   * by as much; the column is the screen on a phone and the page's column on the iPad */
+  inset: 12px calc(-1 * var(--sf-bleed, 24px)) auto;
   height: 16px;
   background: url('/art/band.webp') center / auto 100% repeat-x;
 }
