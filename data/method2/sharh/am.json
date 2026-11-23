@@ -17862,6 +17862,392 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4714:sharh",
+   "hadith": "4714",
+   "field": "sharh",
+   "ar": "بَيَّنَ النبيُّ صلى الله عليه وسلم أنَّ دمَ المسلم حرام، إلا إنْ فعل واحدة من خصال ثلاث: \n\nالأولى: مَن وقع في فاحشة الزنا، وقد تزوج بعقد صحيح؛ فيحل قتله بالرجم. \n\nالثانية: من قَتل نفسًا معصومة عمدًا بغير حق، قُتل بشروطه. \n\nالثالثة: الخارج عن جماعة المسلمين؛ إما بترك دينه الإسلام كله بالردة، أو المفارق بغير ردة بترك بعضه كأهل البغي، وقطاع الطريق، والمحاربين من الخوارج وغيرهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4714",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የሙስሊም ደም የተከበረ (ክልክል) መሆኑን አብራሩ፤ ከሦስት ነገሮች አንዱን ካልሠራ በስተቀር፦",
+    "የመጀመሪያው፦ በትክክለኛ የጋብቻ ውል ካገባ በኋላ በዝሙት ብልግና ውስጥ የወደቀ ሰው፤",
+    "እርሱን በድንጋይ ወግሮ መግደል ይፈቀዳል።",
+    "ሁለተኛው፦ ጥበቃ የተደረገለትን ነፍስ ያለ አግባብ ሆን ብሎ የገደለ ሰው፣ በመስፈርቶቹ መሠረት ይገደላል።",
+    "ሦስተኛው፦ ከሙስሊሞች ጀመዓ የወጣ ሰው፤",
+    "ወይ ሃይማኖቱን ኢስላምን በሙሉ በክህደት (ሪዳ) በመተው፣ ወይም ያለ ክህደት ከፊሉን በመተው የሚለይ፣ እንደ አመጸኞች፣ እንደ መንገድ ዘራፊዎችና ከኸዋሪጅና ከሌሎችም እንደሆኑት ተዋጊዎች።"
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የሙስሊም ደም የተከበረ (ክልክል) መሆኑን አብራሩ፤ ከሦስት ነገሮች አንዱን ካልሠራ በስተቀር፦\n\nየመጀመሪያው፦ በትክክለኛ የጋብቻ ውል ካገባ በኋላ በዝሙት ብልግና ውስጥ የወደቀ ሰው፤ እርሱን በድንጋይ ወግሮ መግደል ይፈቀዳል።\n\nሁለተኛው፦ ጥበቃ የተደረገለትን ነፍስ ያለ አግባብ ሆን ብሎ የገደለ ሰው፣ በመስፈርቶቹ መሠረት ይገደላል።\n\nሦስተኛው፦ ከሙስሊሞች ጀመዓ የወጣ ሰው፤ ወይ ሃይማኖቱን ኢስላምን በሙሉ በክህደት (ሪዳ) በመተው፣ ወይም ያለ ክህደት ከፊሉን በመተው የሚለይ፣ እንደ አመጸኞች፣ እንደ መንገድ ዘራፊዎችና ከኸዋሪጅና ከሌሎችም እንደሆኑት ተዋጊዎች።",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, made clear that the blood of the Muslim is sacred, unless he does one of three things:",
+    "The first: whoever falls into the indecency of adultery, having married with a valid contract;",
+    "so killing him by stoning is lawful.",
+    "The second: whoever kills a protected soul deliberately without right is killed, under its conditions.",
+    "The third: the one who leaves the community of the Muslims;",
+    "either by leaving his religion, Islam, entirely by apostasy, or the one who separates without apostasy by leaving part of it, like the people of rebellion, highway robbers, and those who wage war among the Kharijites and others."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, made clear that the blood of the Muslim is sacred, unless he does one of three things: The first: whoever falls into the indecency of adultery, having married with a valid contract; so killing him by stoning is lawful. The second: whoever kills a protected soul deliberately without right is killed, under its conditions. The third: the one who leaves the community of the Muslims; either by leaving his religion, Islam, entirely by apostasy, or the one who separates without apostasy by leaving part of it, like the people of rebellion, highway robbers, and those who wage war among the Kharijites and others.",
+   "glossaryTerms": [
+    "s.islam",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4714:benefits",
+   "hadith": "4714",
+   "field": "benefits",
+   "ar": [
+    "تحريم فعل هذه الخصال الثلاث، وأن من فعل واحدة منها استحق عقوبة القتل: إما كفرًا، وهو المرتد عن الإسلام، وإما حدًّا، وهما: الثيب الزاني، والقاتل عمدًا.",
+    "وجوب حفظ الأعراض ونقائها.",
+    "وجوب احترام المسلم، وأنه معصوم الدم.",
+    "الحث على التزام جماعة المسلمين وعدم مفارقتهم.",
+    "حسن تعليم النبي صلى الله عليه وسلم حيث يَرِدُ كلامُه أحيانًا بالتقسيم؛ لأن التقسيم يحصر المسائل ويجمعها وهو أسرع حفظًا.",
+    "شرع الله الحدودَ؛ لردع الجناة، ولحماية المجتمع ووقايتِه من الجرائم.",
+    "تطبيق هذه الحدود هو من اختصاص ولي الأمر.",
+    "أسباب القتل أكثر من ثلاثة، ولكنها لا تخرج عنها، قال ابن العربي المالكي: ولا تخرج عن هذه الثلاثة بحال، فإنَّ مَن سَحَرَ أو سب نبيَّ الله كفر، فهو داخل في التارك لدينه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4714",
+   "sentences": [
+    "እነዚህን ሦስት ባሕርያት መሥራት የተከለከለ መሆኑ፣ ከእነርሱም አንዱን የሠራ የግድያ ቅጣት የሚገባው መሆኑ፦ ወይ በክህደት፣ እርሱም ከኢስላም የወጣ ከሃዲ ነው፤ ወይ በሐድ (የተደነገገ ቅጣት)፣ እነርሱም፦ ያገባ ዝሙተኛና ሆን ብሎ የገደለ ናቸው።",
+    "ክብርን መጠበቅና ንጽሕናውን መጠበቅ ግዴታ መሆኑ።",
+    "ሙስሊምን ማክበር ግዴታ መሆኑና ደሙም የተጠበቀ መሆኑ።",
+    "የሙስሊሞችን ጀመዓ አጥብቆ መያዝና ከእነርሱ አለመለየት ላይ ማበረታታት።",
+    "የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የማስተማር ማማር፤ ንግግራቸው አንዳንድ ጊዜ በክፍፍል ይመጣልና፤",
+    "ምክንያቱም ክፍፍል ጉዳዮችን ይገድባል ያሰባስባልም፤ ለመሸምደድም ፈጣን ነው።",
+    "አላህ ሐዶችን (የተደነገጉ ቅጣቶችን) ደነገገ፤",
+    "ወንጀለኞችን ለመከልከል፣ ማኅበረሰቡንም ለመጠበቅና ከወንጀሎች ለመከላከል።",
+    "እነዚህን ሐዶች መተግበር የመሪው ሥልጣን ነው።",
+    "የግድያ ምክንያቶች ከሦስት በላይ ናቸው፤ ነገር ግን ከእነርሱ አይወጡም፤ ኢብኑል ዐረቢ አል-ማሊኪ እንዲህ አሉ፦ በምንም ሁኔታ ከእነዚህ ሦስቱ አይወጡም፤ ምክንያቱም ድግምት የሠራ ወይም የአላህን ነቢይ የሰደበ ሰው ክዷልና፤ ስለዚህ እርሱ ሃይማኖቱን በተወው ውስጥ ይካተታል።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9
+   ],
+   "text": [
+    "እነዚህን ሦስት ባሕርያት መሥራት የተከለከለ መሆኑ፣ ከእነርሱም አንዱን የሠራ የግድያ ቅጣት የሚገባው መሆኑ፦ ወይ በክህደት፣ እርሱም ከኢስላም የወጣ ከሃዲ ነው፤ ወይ በሐድ (የተደነገገ ቅጣት)፣ እነርሱም፦ ያገባ ዝሙተኛና ሆን ብሎ የገደለ ናቸው።",
+    "ክብርን መጠበቅና ንጽሕናውን መጠበቅ ግዴታ መሆኑ።",
+    "ሙስሊምን ማክበር ግዴታ መሆኑና ደሙም የተጠበቀ መሆኑ።",
+    "የሙስሊሞችን ጀመዓ አጥብቆ መያዝና ከእነርሱ አለመለየት ላይ ማበረታታት።",
+    "የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የማስተማር ማማር፤ ንግግራቸው አንዳንድ ጊዜ በክፍፍል ይመጣልና፤ ምክንያቱም ክፍፍል ጉዳዮችን ይገድባል ያሰባስባልም፤ ለመሸምደድም ፈጣን ነው።",
+    "አላህ ሐዶችን (የተደነገጉ ቅጣቶችን) ደነገገ፤ ወንጀለኞችን ለመከልከል፣ ማኅበረሰቡንም ለመጠበቅና ከወንጀሎች ለመከላከል።",
+    "እነዚህን ሐዶች መተግበር የመሪው ሥልጣን ነው።",
+    "የግድያ ምክንያቶች ከሦስት በላይ ናቸው፤ ነገር ግን ከእነርሱ አይወጡም፤ ኢብኑል ዐረቢ አል-ማሊኪ እንዲህ አሉ፦ በምንም ሁኔታ ከእነዚህ ሦስቱ አይወጡም፤ ምክንያቱም ድግምት የሠራ ወይም የአላህን ነቢይ የሰደበ ሰው ክዷልና፤ ስለዚህ እርሱ ሃይማኖቱን በተወው ውስጥ ይካተታል።"
+   ],
+   "backSentences": [
+    "The prohibition of doing these three traits, and that whoever does one of them deserves the punishment of killing: either for disbelief, which is the apostate from Islam, or as a fixed punishment, which are: the married adulterer and the deliberate killer.",
+    "The obligation of guarding honour and its purity.",
+    "The obligation of respecting the Muslim, and that his blood is protected.",
+    "Urging to keep to the community of the Muslims and not to separate from them.",
+    "The excellence of the teaching of the Prophet, peace and blessings of Allah be upon him, in that his speech sometimes comes by division;",
+    "because division limits the matters and gathers them, and it is quicker to memorise.",
+    "Allah laid down the fixed punishments;",
+    "to deter the criminals, and to protect society and guard it from crimes.",
+    "Applying these fixed punishments is the competence of the ruler.",
+    "The causes of killing are more than three, but they do not go outside them; Ibn al-Arabi al-Maliki said: they do not go outside these three in any case, for whoever practises sorcery or insults the Prophet of Allah has disbelieved, so he is included in the one who leaves his religion."
+   ],
+   "backTranslation": "The prohibition of doing these three traits, and that whoever does one of them deserves the punishment of killing: either for disbelief, which is the apostate from Islam, or as a fixed punishment, which are: the married adulterer and the deliberate killer. The obligation of guarding honour and its purity. The obligation of respecting the Muslim, and that his blood is protected. Urging to keep to the community of the Muslims and not to separate from them. The excellence of the teaching of the Prophet, peace and blessings of Allah be upon him, in that his speech sometimes comes by division; because division limits the matters and gathers them, and it is quicker to memorise. Allah laid down the fixed punishments; to deter the criminals, and to protect society and guard it from crimes. Applying these fixed punishments is the competence of the ruler. The causes of killing are more than three, but they do not go outside them; Ibn al-Arabi al-Maliki said: they do not go outside these three in any case, for whoever practises sorcery or insults the Prophet of Allah has disbelieved, so he is included in the one who leaves his religion.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4797:sharh",
+   "hadith": "4797",
+   "field": "sharh",
+   "ar": "يفيد الحديث أن الله سبحانه وتعالى يقبل التوبة من عبده المذنب ما لم تطلع الشمس من مغربها؛ لأنها نهاية وقت قبول التوبة وهي من علامات الساعة الكبرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4797",
+   "sentences": [
+    "ሐዲሱ አላህ ጥራት የተገባው ከኃጢአተኛ ባሪያው ተውበትን እንደሚቀበል ያመለክታል፤ ፀሐይ ከመግቢያዋ እስካልወጣች ድረስ፤",
+    "ምክንያቱም እርሱ ተውበት የሚቀበልበት ጊዜ መጨረሻ ነውና፤ እርሱም ከትልልቆቹ የቂያማ ምልክቶች አንዱ ነው።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ሐዲሱ አላህ ጥራት የተገባው ከኃጢአተኛ ባሪያው ተውበትን እንደሚቀበል ያመለክታል፤ ፀሐይ ከመግቢያዋ እስካልወጣች ድረስ፤ ምክንያቱም እርሱ ተውበት የሚቀበልበት ጊዜ መጨረሻ ነውና፤ እርሱም ከትልልቆቹ የቂያማ ምልክቶች አንዱ ነው።",
+   "backSentences": [
+    "The hadith shows that Allah, Glorified and Exalted is He, accepts repentance from His sinning servant as long as the sun has not risen from its place of setting;",
+    "for that is the end of the time of accepting repentance, and it is one of the major signs of the Hour."
+   ],
+   "backTranslation": "The hadith shows that Allah, Glorified and Exalted is He, accepts repentance from His sinning servant as long as the sun has not risen from its place of setting; for that is the end of the time of accepting repentance, and it is one of the major signs of the Hour.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4797:benefits",
+   "hadith": "4797",
+   "field": "benefits",
+   "ar": [
+    "الله تعالى يقبل التوبة من عباده تفضلا منه إذا كانت مستجمعة لشروطها، ومن شروطها: أن تقع من التائب قبل طلوع الشمس من مغربها.",
+    "الله- سبحانه وتعالى- يقبل توبة العبد وإن تأخرت، لكن المبادرة بالتوبة هي الواجب.",
+    "بقي من شروط التوبة:- الندم على الذنب.- العزم على عدم العودة إليه.- الإقلاع والترك للذنب.- إن كان لآدمي حق أن يعيده لصاحبه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4797",
+   "sentences": [
+    "አላህ ተዓላ መስፈርቶቹን ያሟላ ከሆነ ከባሪያዎቹ ተውበትን ከችሮታው የተነሳ ይቀበላል፤ ከመስፈርቶቹም አንዱ፦ ተውበት አድራጊው «طلوع الشمس من مغربها» በፊት ማድረጉ ነው።",
+    "አላህ ጥራት የተገባው የባሪያውን ተውበት ቢዘገይም ይቀበላል፤ ነገር ግን ግዴታው ወደ ተውበት መቻኮል ነው።",
+    "ከተውበት መስፈርቶች የቀሩት፦ - በኃጢአቱ መጸጸት። - ወደ እርሱ ላለመመለስ ቁርጠኝነት። - ኃጢአቱን ማቆምና መተው። - የሰው ልጅ ሐቅ ካለ ለባለቤቱ መመለስ።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "አላህ ተዓላ መስፈርቶቹን ያሟላ ከሆነ ከባሪያዎቹ ተውበትን ከችሮታው የተነሳ ይቀበላል፤ ከመስፈርቶቹም አንዱ፦ ተውበት አድራጊው «طلوع الشمس من مغربها» በፊት ማድረጉ ነው።",
+    "አላህ ጥራት የተገባው የባሪያውን ተውበት ቢዘገይም ይቀበላል፤ ነገር ግን ግዴታው ወደ ተውበት መቻኮል ነው።",
+    "ከተውበት መስፈርቶች የቀሩት፦ - በኃጢአቱ መጸጸት። - ወደ እርሱ ላለመመለስ ቁርጠኝነት። - ኃጢአቱን ማቆምና መተው። - የሰው ልጅ ሐቅ ካለ ለባለቤቱ መመለስ።"
+   ],
+   "backSentences": [
+    "Allah the Exalted accepts repentance from His servants as a favour from Him when it gathers its conditions, and among its conditions: that it comes from the one repenting before «طلوع الشمس من مغربها».",
+    "Allah, Glorified and Exalted is He, accepts the repentance of the servant even if it is late, but hastening to repentance is what is obligatory.",
+    "There remain of the conditions of repentance: - remorse for the sin. - resolve not to return to it. - giving up and leaving the sin. - if a human being has a right, returning it to its owner."
+   ],
+   "backTranslation": "Allah the Exalted accepts repentance from His servants as a favour from Him when it gathers its conditions, and among its conditions: that it comes from the one repenting before «طلوع الشمس من مغربها». Allah, Glorified and Exalted is He, accepts the repentance of the servant even if it is late, but hastening to repentance is what is obligatory. There remain of the conditions of repentance: - remorse for the sin. - resolve not to return to it. - giving up and leaving the sin. - if a human being has a right, returning it to its owner.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [
+    "طلوع الشمس من مغربها"
+   ],
+   "keptMore": [
+    {
+     "ar": "طلوع الشمس من مغربها",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4808:sharh",
+   "hadith": "4808",
+   "field": "sharh",
+   "ar": "النبي صلى الله عليه وسلم الذي غفر الله له ما تقدم من ذنبه وما تأخر: يقسم أنه يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة، واستغفار النبي صلى الله عليه وسلم لا يلزم أن يكون لذنوب ارتكبها ولكن ذلك لكمال عبوديته وتعلقه بذكره سبحانه ، واستشعاره عظم حق الله تعالى وتقصير العبد مهما عمل في شكر نعمه، وهو من باب التشريع للأمة من بعده، إلى غير ذلك من الحكم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4808",
+   "sentences": [
+    "ያለፈውም የሚመጣውም ኃጢአታቸው አላህ የማረላቸው ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እርሳቸው «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة» መሆኑን ይምላሉ፤ የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ምሕረት መለመን ለሠሯቸው ኃጢአቶች መሆን አያስፈልገውም፤ ነገር ግን ይህ ከባርነታቸው ሙሉነትና ጥራት የተገባውን አላህን ከማውሳታቸው ጋር ካላቸው ትስስር፣ የአላህ ተዓላ ሐቅ ታላቅነትንና ባሪያው የቱንም ያህል ቢሠራ ጸጋዎቹን በማመስገን ያለበትን ጉድለት ከመገንዘባቸው የተነሳ ነው፤ ይህም ከእርሳቸው በኋላ ላለው ሕዝብ ሕግ ከመደንገግ ዘርፍ ነው፤ ከሌሎችም ጥበቦች ጋር።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ያለፈውም የሚመጣውም ኃጢአታቸው አላህ የማረላቸው ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እርሳቸው «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة» መሆኑን ይምላሉ፤ የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ምሕረት መለመን ለሠሯቸው ኃጢአቶች መሆን አያስፈልገውም፤ ነገር ግን ይህ ከባርነታቸው ሙሉነትና ጥራት የተገባውን አላህን ከማውሳታቸው ጋር ካላቸው ትስስር፣ የአላህ ተዓላ ሐቅ ታላቅነትንና ባሪያው የቱንም ያህል ቢሠራ ጸጋዎቹን በማመስገን ያለበትን ጉድለት ከመገንዘባቸው የተነሳ ነው፤ ይህም ከእርሳቸው በኋላ ላለው ሕዝብ ሕግ ከመደንገግ ዘርፍ ነው፤ ከሌሎችም ጥበቦች ጋር።",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, whom Allah has forgiven his past and later sins: swears that he «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة»; and the seeking of forgiveness of the Prophet, peace and blessings of Allah be upon him, need not be for sins he committed; rather it is from the perfection of his servitude and his attachment to His remembrance, Glorified is He, and his feeling of the greatness of the right of Allah the Exalted and the shortcoming of the servant, however much he does, in thanking Him for His blessings; and it is part of laying down the law for the nation after him, besides other wise purposes."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, whom Allah has forgiven his past and later sins: swears that he «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة»; and the seeking of forgiveness of the Prophet, peace and blessings of Allah be upon him, need not be for sins he committed; rather it is from the perfection of his servitude and his attachment to His remembrance, Glorified is He, and his feeling of the greatness of the right of Allah the Exalted and the shortcoming of the servant, however much he does, in thanking Him for His blessings; and it is part of laying down the law for the nation after him, besides other wise purposes.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة"
+   ],
+   "keptMore": [
+    {
+     "ar": "يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4808:benefits",
+   "hadith": "4808",
+   "field": "benefits",
+   "ar": [
+    "جواز القسم على الشيء تأكيدا له، وإن لم يكن عند السامع فيه شك.",
+    "حض الأمة على التوبة والاستغفار اقتداء بالنبي -صلى الله عليه وسلم-؛ فإنه -صلى الله عليه وسلم- مع كونه معصوما، وخير الخلق، وقد غفر له ما تقدم من ذنبه وما تأخر، يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة.",
+    "الإكثار من الاستغفار والتوبة؛ فإن العبد لا ينفك عن ذنب أو تقصير.",
+    "استغفار النبي -صلى الله عليه وسلم- لا يلزم أن يكون لذنوب ارتكبها ولكن ذلك لكمال عبوديته وتعلقه بذكره -سبحانه-، واستشعاره عظم حق الله -تعالى- وتقصير العبد مهما عمل في شكر نعمه، وهو من باب التشريع للأمة من بعده، إلى غير ذلك من الحكم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4808",
+   "sentences": [
+    "አንድን ነገር ለማጠናከር በእርሱ ላይ መማል የተፈቀደ መሆኑ፤ አድማጩ በእርሱ ላይ ጥርጣሬ ባይኖረውም።",
+    "ነቢዩን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በመከተል ሕዝቡን ወደ ተውበትና ምሕረት መለመን ማነሳሳት፤",
+    "ምክንያቱም እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ከኃጢአት የተጠበቁ፣ የፍጥረት በላጭ፣ ያለፈውም የሚመጣውም ኃጢአታቸው የተማረላቸው ሆነው ሳሉ «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة»።",
+    "ምሕረት መለመንንና ተውበትን ማብዛት፤",
+    "ምክንያቱም ባሪያ ከኃጢአት ወይም ከጉድለት አይላቀቅምና።",
+    "የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ምሕረት መለመን ለሠሯቸው ኃጢአቶች መሆን አያስፈልገውም፤ ነገር ግን ይህ ከባርነታቸው ሙሉነትና ጥራት የተገባውን አላህን ከማውሳታቸው ጋር ካላቸው ትስስር፣ የአላህ ተዓላ ሐቅ ታላቅነትንና ባሪያው የቱንም ያህል ቢሠራ ጸጋዎቹን በማመስገን ያለበትን ጉድለት ከመገንዘባቸው የተነሳ ነው፤ ይህም ከእርሳቸው በኋላ ላለው ሕዝብ ሕግ ከመደንገግ ዘርፍ ነው፤ ከሌሎችም ጥበቦች ጋር።"
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "text": [
+    "አንድን ነገር ለማጠናከር በእርሱ ላይ መማል የተፈቀደ መሆኑ፤ አድማጩ በእርሱ ላይ ጥርጣሬ ባይኖረውም።",
+    "ነቢዩን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በመከተል ሕዝቡን ወደ ተውበትና ምሕረት መለመን ማነሳሳት፤ ምክንያቱም እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ከኃጢአት የተጠበቁ፣ የፍጥረት በላጭ፣ ያለፈውም የሚመጣውም ኃጢአታቸው የተማረላቸው ሆነው ሳሉ «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة»።",
+    "ምሕረት መለመንንና ተውበትን ማብዛት፤ ምክንያቱም ባሪያ ከኃጢአት ወይም ከጉድለት አይላቀቅምና።",
+    "የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ምሕረት መለመን ለሠሯቸው ኃጢአቶች መሆን አያስፈልገውም፤ ነገር ግን ይህ ከባርነታቸው ሙሉነትና ጥራት የተገባውን አላህን ከማውሳታቸው ጋር ካላቸው ትስስር፣ የአላህ ተዓላ ሐቅ ታላቅነትንና ባሪያው የቱንም ያህል ቢሠራ ጸጋዎቹን በማመስገን ያለበትን ጉድለት ከመገንዘባቸው የተነሳ ነው፤ ይህም ከእርሳቸው በኋላ ላለው ሕዝብ ሕግ ከመደንገግ ዘርፍ ነው፤ ከሌሎችም ጥበቦች ጋር።"
+   ],
+   "backSentences": [
+    "It is permissible to swear on a thing to stress it, even if the listener has no doubt about it.",
+    "Urging the nation to repentance and seeking forgiveness, following the Prophet, peace and blessings of Allah be upon him;",
+    "for he, peace and blessings of Allah be upon him, though he was protected from sin, the best of creation, and forgiven his past and later sins, «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة».",
+    "Seeking forgiveness and repentance much;",
+    "for the servant is never free of a sin or a shortcoming.",
+    "The seeking of forgiveness of the Prophet, peace and blessings of Allah be upon him, need not be for sins he committed; rather it is from the perfection of his servitude and his attachment to His remembrance, Glorified is He, and his feeling of the greatness of the right of Allah the Exalted and the shortcoming of the servant, however much he does, in thanking Him for His blessings; and it is part of laying down the law for the nation after him, besides other wise purposes."
+   ],
+   "backTranslation": "It is permissible to swear on a thing to stress it, even if the listener has no doubt about it. Urging the nation to repentance and seeking forgiveness, following the Prophet, peace and blessings of Allah be upon him; for he, peace and blessings of Allah be upon him, though he was protected from sin, the best of creation, and forgiven his past and later sins, «يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة». Seeking forgiveness and repentance much; for the servant is never free of a sin or a shortcoming. The seeking of forgiveness of the Prophet, peace and blessings of Allah be upon him, need not be for sins he committed; rather it is from the perfection of his servitude and his attachment to His remembrance, Glorified is He, and his feeling of the greatness of the right of Allah the Exalted and the shortcoming of the servant, however much he does, in thanking Him for His blessings; and it is part of laying down the law for the nation after him, besides other wise purposes.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [
+    "يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة"
+   ],
+   "keptMore": [
+    {
+     "ar": "يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4812:sharh",
+   "hadith": "4812",
+   "field": "sharh",
+   "ar": "يخبر صلى الله عليه وسلم عن جيش عظيم يغزو بيت الله الحرام، حتى إذا كانوا في صحراء واسعة خسف الله بهم الأرض، فسألته أم المؤمنين عائشة رضي الله عنها عن الذين جاءوا للبيع والشراء، ليس لهم قصد سيء في غزو الكعبة، وفيهم أناس ليسوا منهم تبعوهم من غير أن يعلموا بخطتهم؛ فأخبرها صلى الله عليه وسلم أنهم سيخسف بهم لأنهم معهم وسيبعثون ويعاملون عند الحساب على نياتهم فيعامل كل بقصده من الخير والشر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4812",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የአላህን የተከበረ ቤት የሚወር ታላቅ ሠራዊት እንዳለ ይነግራሉ፤ ሰፊ በረሃ ላይ ሲደርሱ አላህ ምድርን ያሰምጥባቸዋል፤ የአማኝ ሰዎች እናት ዓኢሻ አላህ መልካም ሥራዋን ይውደድላትና ለመሸጥና ለመግዛት ስለመጡት፣ ካዕባን በመውረር መጥፎ ዓላማ ስለሌላቸው፣ ከእነርሱም ያልሆኑ፣ ዕቅዳቸውን ሳያውቁ ስለተከተሏቸው ሰዎች ጠየቀቻቸው፤",
+    "እርሳቸውም የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ከእነርሱ ጋር ስለሆኑ እንደሚሰምጡ፣ በኒያቸውም ልክ እንደሚቀሰቀሱና በምርመራ ጊዜ እንደሚስተናገዱ ነገሯት፤ እያንዳንዱም በዓላማው መልካምም ይሁን መጥፎ ይስተናገዳል።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የአላህን የተከበረ ቤት የሚወር ታላቅ ሠራዊት እንዳለ ይነግራሉ፤ ሰፊ በረሃ ላይ ሲደርሱ አላህ ምድርን ያሰምጥባቸዋል፤ የአማኝ ሰዎች እናት ዓኢሻ አላህ መልካም ሥራዋን ይውደድላትና ለመሸጥና ለመግዛት ስለመጡት፣ ካዕባን በመውረር መጥፎ ዓላማ ስለሌላቸው፣ ከእነርሱም ያልሆኑ፣ ዕቅዳቸውን ሳያውቁ ስለተከተሏቸው ሰዎች ጠየቀቻቸው፤ እርሳቸውም የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ከእነርሱ ጋር ስለሆኑ እንደሚሰምጡ፣ በኒያቸውም ልክ እንደሚቀሰቀሱና በምርመራ ጊዜ እንደሚስተናገዱ ነገሯት፤ እያንዳንዱም በዓላማው መልካምም ይሁን መጥፎ ይስተናገዳል።",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells of a great army that will attack the Sacred House of Allah, until when they are in a wide desert Allah makes the earth swallow them; and the Mother of the Believers Aisha, may Allah be pleased with her, asked him about those who came to buy and sell, who had no evil intent in attacking the Kaaba, and among them people who are not of them, who followed them without knowing their plan;",
+    "and he, peace and blessings of Allah be upon him, told her that they will be swallowed up because they are with them, and they will be raised and dealt with at the reckoning according to their intentions, so each is dealt with by his intent, of good and evil."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells of a great army that will attack the Sacred House of Allah, until when they are in a wide desert Allah makes the earth swallow them; and the Mother of the Believers Aisha, may Allah be pleased with her, asked him about those who came to buy and sell, who had no evil intent in attacking the Kaaba, and among them people who are not of them, who followed them without knowing their plan; and he, peace and blessings of Allah be upon him, told her that they will be swallowed up because they are with them, and they will be raised and dealt with at the reckoning according to their intentions, so each is dealt with by his intent, of good and evil.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4812:benefits",
+   "hadith": "4812",
+   "field": "benefits",
+   "ar": [
+    "الإنسان يعامل بقصده من الخير والشر.",
+    "التحذير من مصاحبة أهل الظلم والفجور، والحث على مصاحبة الأخيار.",
+    "إخبار النبي -صلى الله عليه وسلم- عما أطلعه الله عليه من المغيبات، وهي مما يجب الإيمان بها كما وردت."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4812",
+   "sentences": [
+    "ሰው በዓላማው መልካምም ይሁን መጥፎ ይስተናገዳል።",
+    "የበደልና የብልግና ሰዎችን ከመጎዳኘት ማስጠንቀቅ፣ መልካም ሰዎችን ለመጎዳኘት ማበረታታት።",
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና አላህ ስላሳወቃቸው ሩቅ ሚስጥሮች (ገይብ) መናገራቸው፤ እነርሱም እንደመጡት በእነርሱ ማመን (ኢማን) ግዴታ ከሆኑት ናቸው።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "ሰው በዓላማው መልካምም ይሁን መጥፎ ይስተናገዳል።",
+    "የበደልና የብልግና ሰዎችን ከመጎዳኘት ማስጠንቀቅ፣ መልካም ሰዎችን ለመጎዳኘት ማበረታታት።",
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና አላህ ስላሳወቃቸው ሩቅ ሚስጥሮች (ገይብ) መናገራቸው፤ እነርሱም እንደመጡት በእነርሱ ማመን (ኢማን) ግዴታ ከሆኑት ናቸው።"
+   ],
+   "backSentences": [
+    "A person is dealt with by his intent, of good and evil.",
+    "Warning against keeping company with the people of wrongdoing and wickedness, and urging keeping company with the good.",
+    "The Prophet, peace and blessings of Allah be upon him, telling of the unseen things that Allah showed him, which are among what must be believed in as they have come."
+   ],
+   "backTranslation": "A person is dealt with by his intent, of good and evil. Warning against keeping company with the people of wrongdoing and wickedness, and urging keeping company with the good. The Prophet, peace and blessings of Allah be upon him, telling of the unseen things that Allah showed him, which are among what must be believed in as they have come.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
