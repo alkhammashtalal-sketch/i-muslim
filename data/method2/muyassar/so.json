@@ -15461,6 +15461,152 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:176",
+   "ar": "يسألونك -أيها الرسول- عن حكم ميراث الكلالة، وهو من مات وليس له ولدٌ ولا والد، قل: الله يُبيِّن لكم الحكم فيها: إن مات امرؤ ليس له ولد ولا والد، وله أخت لأبيه وأمه، أو لأبيه فقط، فلها نصف تركته، ويرث أخوها شقيقًا كان أو لأب جميع مالها إذا ماتت وليس لها ولد ولا والد. فإن كان لمن مات كلالةً أختان فلهما الثلثان مما ترك. وإذا اجتمع الذكور من الإخوة لغير أم مع الإناث فللذكر مثل نصيب الأنثيين من أخواته. يُبيِّن الله لكم قسمة المواريث وحكم الكلالة، لئلا تضلوا عن الحقِّ في أمر المواريث. والله عالم بعواقب الأمور، وما فيها من الخير لعباده.",
+   "sentences": [
+    "Waxay ku weydiinayaan – Rasuulow – xukunka dhaxalka kalaalada, oo ah qofka dhinta isagoo aan lahayn ilmo iyo waalid midna; dheh: Alle ayaa idiin caddaynaya xukunka arrintaas: haddii nin dhinto isagoo aan lahayn ilmo iyo waalid midna, oo uu leeyahay walaal gabadh ah oo ay isku aabbe iyo hooyo yihiin, ama isku aabbe keliya, waxay leedahay kala badhka dhaxalkiisa; walaalkeedna, ha ahaado mid ay isku aabbe iyo hooyo yihiin ama mid isku aabbe keliya, wuxuu dhaxlayaa maalkeeda oo dhan haddii ay dhimato iyadoo aan lahayn ilmo iyo waalid midna.",
+    "Haddii qofka kalaalo ahaan u dhintay uu leeyahay laba walaalo ah oo gabdho ah, labadoodu waxay leeyihiin saddex meelood labo meel dhaxalka uu ka tagay.",
+    "Haddii ay walaalaha aan hooyo keliya ka wadaagin ragoodu dumarka la jiraan, ninka walaalka ahi wuxuu leeyahay saamiga labo ka mid ah walaalihiis dumarka ah.",
+    "Alle wuxuu idiin caddaynayaa qaybinta dhaxalka iyo xukunka kalaalada, si aydaan uga lumin xaqa arrinka dhaxalka.",
+    "Alle waa Ogsoone cawaaqibta arrimaha iyo khayrka ay ugu jiraan addoomihiisa."
+   ],
+   "text": "Waxay ku weydiinayaan – Rasuulow – xukunka dhaxalka kalaalada, oo ah qofka dhinta isagoo aan lahayn ilmo iyo waalid midna; dheh: Alle ayaa idiin caddaynaya xukunka arrintaas: haddii nin dhinto isagoo aan lahayn ilmo iyo waalid midna, oo uu leeyahay walaal gabadh ah oo ay isku aabbe iyo hooyo yihiin, ama isku aabbe keliya, waxay leedahay kala badhka dhaxalkiisa; walaalkeedna, ha ahaado mid ay isku aabbe iyo hooyo yihiin ama mid isku aabbe keliya, wuxuu dhaxlayaa maalkeeda oo dhan haddii ay dhimato iyadoo aan lahayn ilmo iyo waalid midna. Haddii qofka kalaalo ahaan u dhintay uu leeyahay laba walaalo ah oo gabdho ah, labadoodu waxay leeyihiin saddex meelood labo meel dhaxalka uu ka tagay. Haddii ay walaalaha aan hooyo keliya ka wadaagin ragoodu dumarka la jiraan, ninka walaalka ahi wuxuu leeyahay saamiga labo ka mid ah walaalihiis dumarka ah. Alle wuxuu idiin caddaynayaa qaybinta dhaxalka iyo xukunka kalaalada, si aydaan uga lumin xaqa arrinka dhaxalka. Alle waa Ogsoone cawaaqibta arrimaha iyo khayrka ay ugu jiraan addoomihiisa.",
+   "backSentences": [
+    "They ask you – O Messenger – about the ruling on the inheritance of the kalalah, who is the one who dies having neither child nor parent; say: Allah makes clear to you the ruling on it: if a man dies having neither child nor parent, and he has a sister of the same father and mother, or of the same father only, she has half of his inheritance; and her brother, whether of the same father and mother or of the same father only, inherits all her wealth if she dies having neither child nor parent.",
+    "If the one who died as kalalah has two sisters, the two of them have two thirds of the inheritance he left.",
+    "If the men of the brothers who do not share only the mother are together with the women, the brother has the share of two of his sisters.",
+    "Allah makes clear to you the division of inheritances and the ruling on the kalalah, so that you do not stray from the truth in the matter of inheritances.",
+    "And Allah is knowing of the outcomes of matters and the good there is in them for His servants."
+   ],
+   "backTranslation": "They ask you – O Messenger – about the ruling on the inheritance of the kalalah, who is the one who dies having neither child nor parent; say: Allah makes clear to you the ruling on it: if a man dies having neither child nor parent, and he has a sister of the same father and mother, or of the same father only, she has half of his inheritance; and her brother, whether of the same father and mother or of the same father only, inherits all her wealth if she dies having neither child nor parent. If the one who died as kalalah has two sisters, the two of them have two thirds of the inheritance he left. If the men of the brothers who do not share only the mother are together with the women, the brother has the share of two of his sisters. Allah makes clear to you the division of inheritances and the ruling on the kalalah, so that you do not stray from the truth in the matter of inheritances. And Allah is knowing of the outcomes of matters and the good there is in them for His servants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:2",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه لا تتعدَّوا حدود الله ومعالمه، ولا تستحِلُّوا القتال في الأشهر الحرم، وهي: ذو القعدة وذو الحجة والمحرم ورجب، وكان ذلك في صدر الإسلام، ولا تستحِلُّوا حرمة الهَدْي، ولا ما قُلِّدَ منه؛ إذ كانوا يضعون القلائد، وهي ضفائر من صوف أو وَبَر في الرقاب علامةً على أن البهيمة هَدْيٌ وأن الرجل يريد الحج، ولا تَسْتَحِلُّوا قتال قاصدي البيت الحرام الذين يبتغون من فضل الله ما يصلح معايشهم ويرضي ربهم. وإذا حللتم من إحرامكم حلَّ لكم الصيد، ولا يحمِلَنَّكم بُغْض قوم من أجل أن منعوكم من الوصول إلى المسجد الحرام -كما حدث عام \"الحديبية\"- على ترك العدل فيهم. وتعاونوا -أيها المؤمنون فيما بينكم- على فِعْل الخير، وتقوى الله، ولا تعاونوا على ما فيه إثم ومعصية وتجاوز لحدود الله، واحذروا مخالفة أمر الله فإنه شديد العقاب.",
+   "sentences": [
+    "Kuwa rumeeyow Alle iyo Rasuulkiisa oo ku camal falay sharcigiisa, ha ku xad gudbina xuduudaha Alle iyo calaamooyinkiisa, hana xalaaleysanina dagaalka bilaha xurmada leh, waana: Dul-Qacda, Dul-Xijja, Muxarram iyo Rajab – taasna waxay ahayd bilowgii Islaamka –, hana xalaaleysanina xurmada hadyiga, iyo waxa laga luqun xidhay;",
+    "maxaa yeelay waxay luqunta xoolaha u xidhi jireen qalaa'id, oo ah tidcooyin suuf ama dhogor ah, calaamad u ah in xoolahu yihiin hadyi iyo in ninku doonayo Xajka; hana xalaaleysanina la dagaallanka kuwa u socda Beytka Xurmada leh ee ka doonaya fadliga Alle waxa noloshooda hagaajinaya oo Rabbigood raalli gelinaya.",
+    "Markaad ka baxdaan ihraamkiinna, ugaarsigu waa idiin bannaan yahay; hana idinku dhalin naceybka aad u qabtaan dad, sababta ah inay idinka celiyeen gaadhitaanka Masjidka Xurmada leh – sidii ku dhacday sannadkii “Xudaybiya” –, inaad ka tagtaan caddaaladda xaggooda.",
+    "Isu kaalmeeya – mu’miniintow, dhexdiinna – falidda khayrka iyo ka cabsiga Alle, hana isu kaalmeynina waxa ay ku jiraan denbi, caasinimo iyo ku xad gudubka xuduudaha Alle; kana digtoonaada ka hor imaanshaha amarka Alle, waayo ciqaabtiisu way daran tahay."
+   ],
+   "text": "Kuwa rumeeyow Alle iyo Rasuulkiisa oo ku camal falay sharcigiisa, ha ku xad gudbina xuduudaha Alle iyo calaamooyinkiisa, hana xalaaleysanina dagaalka bilaha xurmada leh, waana: Dul-Qacda, Dul-Xijja, Muxarram iyo Rajab – taasna waxay ahayd bilowgii Islaamka –, hana xalaaleysanina xurmada hadyiga, iyo waxa laga luqun xidhay; maxaa yeelay waxay luqunta xoolaha u xidhi jireen qalaa'id, oo ah tidcooyin suuf ama dhogor ah, calaamad u ah in xoolahu yihiin hadyi iyo in ninku doonayo Xajka; hana xalaaleysanina la dagaallanka kuwa u socda Beytka Xurmada leh ee ka doonaya fadliga Alle waxa noloshooda hagaajinaya oo Rabbigood raalli gelinaya. Markaad ka baxdaan ihraamkiinna, ugaarsigu waa idiin bannaan yahay; hana idinku dhalin naceybka aad u qabtaan dad, sababta ah inay idinka celiyeen gaadhitaanka Masjidka Xurmada leh – sidii ku dhacday sannadkii “Xudaybiya” –, inaad ka tagtaan caddaaladda xaggooda. Isu kaalmeeya – mu’miniintow, dhexdiinna – falidda khayrka iyo ka cabsiga Alle, hana isu kaalmeynina waxa ay ku jiraan denbi, caasinimo iyo ku xad gudubka xuduudaha Alle; kana digtoonaada ka hor imaanshaha amarka Alle, waayo ciqaabtiisu way daran tahay.",
+   "backSentences": [
+    "O you who believe in Allah and His Messenger and have acted by His law, do not overstep the limits of Allah and His landmarks, and do not make fighting lawful in the sacred months, and they are: Dhul-Qa'dah, Dhul-Hijjah, Muharram and Rajab – and that was at the beginning of Islam –, and do not make lawful the violation of the sacrificial animal, nor of what has been garlanded of it;",
+    "for they used to tie garlands on the necks of the animals, which are braids of wool or hair, as a sign that the animal is a sacrificial offering and that the man intends the Hajj; and do not make lawful fighting those who are heading for the Sacred House, who seek from the bounty of Allah what sets their living right and pleases their Lord.",
+    "When you come out of your ihram, hunting is permitted to you; and let not the hatred you have for a people, because they kept you from reaching the Sacred Mosque – as happened in the year of \"al-Hudaybiyah\" –, drive you to leaving justice towards them.",
+    "Help one another – O believers, among yourselves – in doing good and in fearing Allah, and do not help one another in what has sin, disobedience and overstepping the limits of Allah in it; and beware of going against the command of Allah, for His punishment is severe."
+   ],
+   "backTranslation": "O you who believe in Allah and His Messenger and have acted by His law, do not overstep the limits of Allah and His landmarks, and do not make fighting lawful in the sacred months, and they are: Dhul-Qa'dah, Dhul-Hijjah, Muharram and Rajab – and that was at the beginning of Islam –, and do not make lawful the violation of the sacrificial animal, nor of what has been garlanded of it; for they used to tie garlands on the necks of the animals, which are braids of wool or hair, as a sign that the animal is a sacrificial offering and that the man intends the Hajj; and do not make lawful fighting those who are heading for the Sacred House, who seek from the bounty of Allah what sets their living right and pleases their Lord. When you come out of your ihram, hunting is permitted to you; and let not the hatred you have for a people, because they kept you from reaching the Sacred Mosque – as happened in the year of \"al-Hudaybiyah\" –, drive you to leaving justice towards them. Help one another – O believers, among yourselves – in doing good and in fearing Allah, and do not help one another in what has sin, disobedience and overstepping the limits of Allah in it; and beware of going against the command of Allah, for His punishment is severe.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hajj",
+    "m.islam",
+    "m.muminun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:4",
+   "ar": "يسألك أصحابك -أيها النبي-: ماذا أُحِلَّ لهم أَكْلُه؟ قل لهم: أُحِلَّ لكم الطيبات وصيدُ ما دَرَّبتموه من ذوات المخالب والأنياب من الكلاب والفهود والصقور ونحوها مما يُعَلَّم، تعلمونهن طلب الصيد لكم، مما علمكم الله، فكلوا مما أمسكن لكم، واذكروا اسم الله عند إرسالها للصيد، وخافوا الله فيما أمركم به وفيما نهاكم عنه. إن الله سريع الحساب.",
+   "sentences": [
+    "Asxaabtaadu – Nabiyow – waxay ku weydiinayaan: maxaa loo xalaaleeyey cunniddiisa?",
+    "Dheh: Waxaa la idiin xalaaleeyey waxyaalaha wanaagsan, iyo ugaarta waxa aad tababarteen ee leh ciddiyo iyo micido, sida eeyaha, haramcadka, galayrka iyo wixii la mid ah oo wax la baro, idinkoo bara raadinta ugaarta idiin ah, “wuxuu idin baray Alle; ee cuna waxay idiin soo qabtaan” [Al-Maa'ida 5:4, tarjumaadda macnaha ee Yacob]; oo ku xusa Magaca Alle markaad u dirtaan ugaarsiga, kana cabsada Alle waxa uu idin amray iyo waxa uu idinka reebay.",
+    "Hubaal Alle xisaabtiisu waa dhakhso."
+   ],
+   "text": "Asxaabtaadu – Nabiyow – waxay ku weydiinayaan: maxaa loo xalaaleeyey cunniddiisa? Dheh: Waxaa la idiin xalaaleeyey waxyaalaha wanaagsan, iyo ugaarta waxa aad tababarteen ee leh ciddiyo iyo micido, sida eeyaha, haramcadka, galayrka iyo wixii la mid ah oo wax la baro, idinkoo bara raadinta ugaarta idiin ah, “wuxuu idin baray Alle; ee cuna waxay idiin soo qabtaan” [Al-Maa'ida 5:4, tarjumaadda macnaha ee Yacob]; oo ku xusa Magaca Alle markaad u dirtaan ugaarsiga, kana cabsada Alle waxa uu idin amray iyo waxa uu idinka reebay. Hubaal Alle xisaabtiisu waa dhakhso.",
+   "backSentences": [
+    "Your companions – O Prophet – ask you: what has been made lawful for them to eat?",
+    "Say: Made lawful for you are the good things, and the game of what you have trained of those with claws and fangs, such as dogs, cheetahs, falcons and the like of what can be taught, while you teach them to seek game for you, \"from what Allah taught you; so eat of what they catch for you\" [5:4, translation of the meanings by Yacob]; and mention the Name of Allah when you send them out to hunt, and fear Allah in what He commanded you and what He forbade you.",
+    "Surely the reckoning of Allah is swift."
+   ],
+   "backTranslation": "Your companions – O Prophet – ask you: what has been made lawful for them to eat? Say: Made lawful for you are the good things, and the game of what you have trained of those with claws and fangs, such as dogs, cheetahs, falcons and the like of what can be taught, while you teach them to seek game for you, \"from what Allah taught you; so eat of what they catch for you\" [5:4, translation of the meanings by Yacob]; and mention the Name of Allah when you send them out to hunt, and fear Allah in what He commanded you and what He forbade you. Surely the reckoning of Allah is swift.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:4",
+     "sura": 5,
+     "aya": 4,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wuxuu idin baray Alle; ee cuna waxay idiin soo qabtaan",
+     "ar": "مِمَّا عَلَّمَكُمُ اللَّهُ ۖ فَكُلُوا مِمَّا أَمْسَكْنَ عَلَيْكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:5",
+   "ar": "ومن تمام نعمة الله عليكم اليوم -أيها المؤمنون- أن أَحَلَّ لكم الحلال الطيب، وذبائحُ اليهود والنصارى -إن ذكَّوها حَسَبَ شرعهم- حلال لكم وذبائحكم حلال لهم. وأَحَلَّ لكم -أيها المؤمنون- نكاح المحصنات، وهُنَّ الحرائر من النساء المؤمنات، العفيفات عن الزنى، وكذلك نكاحَ الحرائر العفيفات من اليهود والنصارى إذا أعطيتموهُنَّ مهورهن، وكنتم أعِفَّاء غير مرتكبين للزنى، ولا متخذي عشيقات، وأمِنتم من التأثر بدينهن. ومن يجحد شرائع الإيمان فقد بطل عمله، وهو يوم القيامة من الخاسرين.",
+   "sentences": [
+    "Waxaa ka mid ah dhammaystirka nicmadda Alle ee idinku korreysa maanta – mu’miniintow – inuu idiin xalaaleeyey waxa xalaasha ah ee wanaagsan; xoolaha ay gowracaan Yuhuudda iyo Nasaaradu – haddii ay u gowraceen sida sharcigoodu yahay – waa idiin xalaal, xoolaha aad gowracdaanna waa u xalaal iyaga.",
+    "Wuxuu idiin xalaaleeyey – mu’miniintow – guursiga dhowrsanooyinka, oo ah haweenka xorta ah ee mu’minaadka ah ee ka dhowrsan sinada, iyo sidoo kale guursiga haweenka xorta ah ee dhowrsan ee Yuhuudda iyo Nasaarada, markaad siisaan meherradooda, idinkoo ah kuwo dhowrsan oo aan sino falin, oo aan yeelanayn saaxiibado qarsoodi ah, oo aad ka nabad qabtaan inay diintoodu idin saameyso.",
+    "Qofkii diida sharciyada iimaanka, camalkiisu wuu baabba’ay, Maalinta Qiyaamahana wuxuu ka mid yahay kuwa khasaaray."
+   ],
+   "text": "Waxaa ka mid ah dhammaystirka nicmadda Alle ee idinku korreysa maanta – mu’miniintow – inuu idiin xalaaleeyey waxa xalaasha ah ee wanaagsan; xoolaha ay gowracaan Yuhuudda iyo Nasaaradu – haddii ay u gowraceen sida sharcigoodu yahay – waa idiin xalaal, xoolaha aad gowracdaanna waa u xalaal iyaga. Wuxuu idiin xalaaleeyey – mu’miniintow – guursiga dhowrsanooyinka, oo ah haweenka xorta ah ee mu’minaadka ah ee ka dhowrsan sinada, iyo sidoo kale guursiga haweenka xorta ah ee dhowrsan ee Yuhuudda iyo Nasaarada, markaad siisaan meherradooda, idinkoo ah kuwo dhowrsan oo aan sino falin, oo aan yeelanayn saaxiibado qarsoodi ah, oo aad ka nabad qabtaan inay diintoodu idin saameyso. Qofkii diida sharciyada iimaanka, camalkiisu wuu baabba’ay, Maalinta Qiyaamahana wuxuu ka mid yahay kuwa khasaaray.",
+   "backSentences": [
+    "Of the completion of the favour of Allah upon you today – O believers – is that He has made lawful for you what is lawful and good; and the slaughtered animals of the Jews and the Christians – if they slaughtered them according to their law – are lawful for you, and the animals you slaughter are lawful for them.",
+    "He has made lawful for you – O believers – marrying the chaste women, and they are the free women of the believing women who keep themselves from adultery, and likewise marrying the chaste free women of the Jews and the Christians, when you give them their dowries, while you are chaste, not committing adultery, and not taking secret girlfriends, and you are safe from being influenced by their religion.",
+    "Whoever denies the laws of faith, his deeds have come to nothing, and on the Day of Resurrection he is among the losers."
+   ],
+   "backTranslation": "Of the completion of the favour of Allah upon you today – O believers – is that He has made lawful for you what is lawful and good; and the slaughtered animals of the Jews and the Christians – if they slaughtered them according to their law – are lawful for you, and the animals you slaughter are lawful for them. He has made lawful for you – O believers – marrying the chaste women, and they are the free women of the believing women who keep themselves from adultery, and likewise marrying the chaste free women of the Jews and the Christians, when you give them their dowries, while you are chaste, not committing adultery, and not taking secret girlfriends, and you are safe from being influenced by their religion. Whoever denies the laws of faith, his deeds have come to nothing, and on the Day of Resurrection he is among the losers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.muminun",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:7",
+   "ar": "واذكروا نعمة الله عليكم فيما شَرَعه لكم، واذكروا عهده الذي أخذه تعالى عليكم من الإيمان بالله ورسوله محمد صلى الله عليه وسلم، والسمع والطاعة لهما، واتقوا الله فيما أمركم به ونهاكم عنه. إن الله عليمٌ بما تُسِرُّونه في نفوسكم.",
+   "sentences": [
+    "Xusuusta nicmadda Alle ee idinku korreysa ee ku jirta waxa uu idiin sharciyeeyey, xusuustana ballankiisa uu – Tacaalaa – idinka qaaday, ee ahaa iimaanka Alle iyo Rasuulkiisa Muxammad ﷺ, iyo maqlidda iyo adeecidda labadooda; kana cabsada Alle waxa uu idin amray iyo waxa uu idinka reebay.",
+    "Hubaal Alle waa Ogsoone waxaad naftiinna ku qarisaan."
+   ],
+   "text": "Xusuusta nicmadda Alle ee idinku korreysa ee ku jirta waxa uu idiin sharciyeeyey, xusuustana ballankiisa uu – Tacaalaa – idinka qaaday, ee ahaa iimaanka Alle iyo Rasuulkiisa Muxammad ﷺ, iyo maqlidda iyo adeecidda labadooda; kana cabsada Alle waxa uu idin amray iyo waxa uu idinka reebay. Hubaal Alle waa Ogsoone waxaad naftiinna ku qarisaan.",
+   "backSentences": [
+    "Remember the favour of Allah upon you in what He laid down for you as law, and remember His covenant which He – the Exalted – took from you, which was faith in Allah and His Messenger Muhammad ﷺ, and hearing and obeying the two of them; and fear Allah in what He commanded you and what He forbade you.",
+    "Surely Allah is knowing of what you hide in your souls."
+   ],
+   "backTranslation": "Remember the favour of Allah upon you in what He laid down for you as law, and remember His covenant which He – the Exalted – took from you, which was faith in Allah and His Messenger Muhammad ﷺ, and hearing and obeying the two of them; and fear Allah in what He commanded you and what He forbade you. Surely Allah is knowing of what you hide in your souls.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
