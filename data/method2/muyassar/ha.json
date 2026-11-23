@@ -381,6 +381,39 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:19",
+   "ar": "ويا آدم اسكن أنت وزوجك حواء الجنة، فكُلا من ثمارها حيث شئتما، ولا تأكلا من ثمرة شجرة (عَيَّنها لهما)، فإن فعلتما ذلك كنتما من الظالمين المتجاوزين حدود الله.",
+   "sentences": [
+    "“Kuma ya Ãdam! Ka zauna kai da matarka a Aljanna sai ku ci daga inda kuka so” [Sũrar Al-A'raf 7:19, ma'anar Alƙur'ãni ta Gummi] – kai da matarka Hawwã'u, kunã cin 'ya'yan itãcenta –; kuma kada ku ci daga 'ya'yan wata itãciya (wadda Ya nũna musu ita), dõmin idan kuka aikata haka, kun kasance daga azzãlumai mãsu ƙetare iyãkõkin Allah."
+   ],
+   "text": "“Kuma ya Ãdam! Ka zauna kai da matarka a Aljanna sai ku ci daga inda kuka so” [Sũrar Al-A'raf 7:19, ma'anar Alƙur'ãni ta Gummi] – kai da matarka Hawwã'u, kunã cin 'ya'yan itãcenta –; kuma kada ku ci daga 'ya'yan wata itãciya (wadda Ya nũna musu ita), dõmin idan kuka aikata haka, kun kasance daga azzãlumai mãsu ƙetare iyãkõkin Allah.",
+   "backSentences": [
+    "\"And O Adam, dwell, you and your wife, in the Garden, then eat from where you wish\" [7:19, translation of the meanings by Gummi] – you and your wife Eve, eating of its fruits –; and do not eat of the fruit of a certain tree (which He pointed out to them), for if you do that, you will be among the wrongdoers who overstep the bounds of Allah."
+   ],
+   "backTranslation": "\"And O Adam, dwell, you and your wife, in the Garden, then eat from where you wish\" [7:19, translation of the meanings by Gummi] – you and your wife Eve, eating of its fruits –; and do not eat of the fruit of a certain tree (which He pointed out to them), for if you do that, you will be among the wrongdoers who overstep the bounds of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:19",
+     "sura": 7,
+     "aya": 19,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma ya Ãdam! Ka zauna kai da matarka a Aljanna sai ku ci daga inda kuka so",
+     "ar": "وَيَا آدَمُ اسْكُنْ أَنتَ وَزَوْجُكَ الْجَنَّةَ فَكُلَا مِنْ حَيْثُ شِئْتُمَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:7:20",
    "ar": "فألقى الشيطان لآدم وحواء وسوسة لإيقاعهما في معصية الله تعالى بالأكل من تلك الشجرة التي نهاهما الله عنها؛ لتكون عاقبتهما انكشاف ما سُتر من عوراتهما، وقال لهما في محاولة المكر بهما: إنما نهاكما ربكما عن الأكل مِن ثمر هذه الشجرة مِن أجل أن لا تكونا ملَكين، ومِن أجل أن لا تكونا من الخالدين في الحياة.",
    "sentences": [
@@ -423,6 +456,56 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:22",
+   "ar": "فجرَّأهما وغرَّهما، فأكلا من الشجرة التي نهاهما الله عن الاقتراب منها، فلما أكلا منها انكشفت لهما عوراتهما، وزال ما سترهما الله به قبل المخالفة، فأخذا يلزقان بعض ورق الجنة على عوراتهما، وناداهما ربهما جل وعلا ألم أنهكما عن الأكل من تلك الشجرة، وأقل لكما: إن الشيطان لكما عدو ظاهر العداوة؟ وفي هذه الآية دليل على أن كشف العورة من عظائم الأمور، وأنه كان ولم يزل مستهجَنًا في الطباع، مستقبَحًا في العقول.",
+   "sentences": [
+    "Sai ya ƙarfafa su a kan sãɓo, kuma ya rũɗe su, sai suka ci daga itãciyar da Allah Ya hana su kusantarta; a lõkacin da suka ci daga gare ta, sai al'aurarsu ta bayyana gare su, kuma abin da Allah Ya rufe su da shi kafin sãɓãwar ya gushe, sai “suka shiga sunã lĩƙawar ganye a kansu daga ganyen Aljanna” [Sũrar Al-A'raf 7:22, ma'anar Alƙur'ãni ta Gummi] a kan al'aurarsu; kuma “Ubangjinsu Ya kira su: \"Shin, Ban hanã ku ba daga waccan itãciya, kuma Na ce muku lalle ne Shaiɗan, a gare ku, maƙiyi ne bayyananne?\"” [Sũrar Al-A'raf 7:22, ma'anar Alƙur'ãni ta Gummi]",
+    "Kuma a cikin wannan ãyã akwai dalĩli a kan cewa buɗe al'aura yanã daga cikin manyan al'amura, kuma cewa ya kasance, kuma bai gushe ba, abin ƙyãma ne a cikin ɗabi'u, mummũna a cikin hankula."
+   ],
+   "text": "Sai ya ƙarfafa su a kan sãɓo, kuma ya rũɗe su, sai suka ci daga itãciyar da Allah Ya hana su kusantarta; a lõkacin da suka ci daga gare ta, sai al'aurarsu ta bayyana gare su, kuma abin da Allah Ya rufe su da shi kafin sãɓãwar ya gushe, sai “suka shiga sunã lĩƙawar ganye a kansu daga ganyen Aljanna” [Sũrar Al-A'raf 7:22, ma'anar Alƙur'ãni ta Gummi] a kan al'aurarsu; kuma “Ubangjinsu Ya kira su: \"Shin, Ban hanã ku ba daga waccan itãciya, kuma Na ce muku lalle ne Shaiɗan, a gare ku, maƙiyi ne bayyananne?\"” [Sũrar Al-A'raf 7:22, ma'anar Alƙur'ãni ta Gummi] Kuma a cikin wannan ãyã akwai dalĩli a kan cewa buɗe al'aura yanã daga cikin manyan al'amura, kuma cewa ya kasance, kuma bai gushe ba, abin ƙyãma ne a cikin ɗabi'u, mummũna a cikin hankula.",
+   "backSentences": [
+    "Then he emboldened them towards disobedience and deceived them, so they ate from the tree which Allah had forbidden them to approach; when they ate from it, their private parts became visible to them, and what Allah had covered them with before the disobedience went away, so \"they began fastening leaves upon themselves from the leaves of the Garden\" [7:22, translation of the meanings by Gummi] upon their private parts; and \"their Lord called them: 'Did I not forbid you from that tree, and tell you that the devil, to you, is a plain foe?'\" [7:22, translation of the meanings by Gummi]",
+    "And in this verse there is a proof that uncovering the private parts is among the grave matters, and that it was, and has never ceased to be, loathed in human natures, ugly in minds."
+   ],
+   "backTranslation": "Then he emboldened them towards disobedience and deceived them, so they ate from the tree which Allah had forbidden them to approach; when they ate from it, their private parts became visible to them, and what Allah had covered them with before the disobedience went away, so \"they began fastening leaves upon themselves from the leaves of the Garden\" [7:22, translation of the meanings by Gummi] upon their private parts; and \"their Lord called them: 'Did I not forbid you from that tree, and tell you that the devil, to you, is a plain foe?'\" [7:22, translation of the meanings by Gummi] And in this verse there is a proof that uncovering the private parts is among the grave matters, and that it was, and has never ceased to be, loathed in human natures, ugly in minds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.shaytan"
+   ],
+   "termExceptions": {
+    "m.rabb": "«ربهما» is rendered inside Gummi's human quote of 7:22 as «Ubangjinsu» (his own spelling, a letter dropped), quoted byte for byte; not our wording"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:22",
+     "sura": 7,
+     "aya": 22,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "suka shiga sunã lĩƙawar ganye a kansu daga ganyen Aljanna",
+     "ar": "وَطَفِقَا يَخْصِفَانِ عَلَيْهِمَا مِن وَرَقِ الْجَنَّةِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "7:22",
+     "sura": 7,
+     "aya": 22,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ubangjinsu Ya kira su: \"Shin, Ban hanã ku ba daga waccan itãciya, kuma Na ce muku lalle ne Shaiɗan, a gare ku, maƙiyi ne bayyananne?\"",
+     "ar": "وَنَادَاهُمَا رَبُّهُمَا أَلَمْ أَنْهَكُمَا عَن تِلْكُمَا الشَّجَرَةِ وَأَقُل لَّكُمَا إِنَّ الشَّيْطَانَ لَكُمَا عَدُوٌّ مُّبِينٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:7:23",
    "ar": "قال آدم وحواء: ربنا ظلمنا أنفسنا بالأكل من الشجرة، وإن لم تغفر لنا وترحمنا لنكونن ممن أضاعوا حظَّهم في دنياهم وأخراهم. (وهذه الكلمات هي التي تلقاها آدم من ربه، فدعا بها فتاب الله عليه).",
    "sentences": [
@@ -451,6 +534,259 @@
      "ar": "وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ",
      "span": true
     }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:24",
+   "ar": "قال تعالى مخاطبًا آدم وحواء وإبليس: اهبطوا من السماء إلى الأرض، وسيكون بعضكم لبعض عدوًا، ولكم في الأرض مكان تستقرون فيه، وتتمتعون إلى انقضاء آجالكم.",
+   "sentences": [
+    "Allah – Maɗaukaki – Ya ce, yanã magana da Ãdamu da Hawwã'u da Ibilĩsa: Ku sauka daga sama zuwa ƙasa, kuma “sãshenku zuwa ga sãshe yanã maƙiyi, kuma kunã da matabbata a cikin ƙasa” [Sũrar Al-A'raf 7:24, ma'anar Alƙur'ãni ta Gummi], wato wurin da kuke zaune a cikinsa, kuma kunã jin dãɗi a cikinta har zuwa ƙãrewar ajalinku."
+   ],
+   "text": "Allah – Maɗaukaki – Ya ce, yanã magana da Ãdamu da Hawwã'u da Ibilĩsa: Ku sauka daga sama zuwa ƙasa, kuma “sãshenku zuwa ga sãshe yanã maƙiyi, kuma kunã da matabbata a cikin ƙasa” [Sũrar Al-A'raf 7:24, ma'anar Alƙur'ãni ta Gummi], wato wurin da kuke zaune a cikinsa, kuma kunã jin dãɗi a cikinta har zuwa ƙãrewar ajalinku.",
+   "backSentences": [
+    "Allah – the Exalted – said, speaking to Adam, Eve and Iblis: Go down from the heaven to the earth, and \"one part of you to another is a foe, and you have a place of settling in the earth\" [7:24, translation of the meanings by Gummi], that is, a place where you stay, and you enjoy yourselves in it until your terms come to an end."
+   ],
+   "backTranslation": "Allah – the Exalted – said, speaking to Adam, Eve and Iblis: Go down from the heaven to the earth, and \"one part of you to another is a foe, and you have a place of settling in the earth\" [7:24, translation of the meanings by Gummi], that is, a place where you stay, and you enjoy yourselves in it until your terms come to an end.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:24",
+     "sura": 7,
+     "aya": 24,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sãshenku zuwa ga sãshe yanã maƙiyi, kuma kunã da matabbata a cikin ƙasa",
+     "ar": "بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ ۖ وَلَكُمْ فِي الْأَرْضِ مُسْتَقَرٌّ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:25",
+   "ar": "قال الله تعالى لآدم وحوَّاء وذريتهما: فيها تحيون، أي: في الأرض تقضون أيام حياتكم الدنيا، وفيها تكون وفاتكم، ومنها يخرجكم ربكم، ويحشركم أحياء يوم البعث.",
+   "sentences": [
+    "Allah – Maɗaukaki – Ya ce wa Ãdamu da Hawwã'u da zuriyarsu: A cikinta kuke rãyuwa, wato a cikin ƙasa kuke ƙãre kwanakin rãyuwarku ta dũniya, kuma a cikinta mutuwarku take kasancẽwa, kuma daga gare ta Ubangijinku Yake fitar da ku, kuma Yake tãra ku rãyayyu a ranar tãyarwa."
+   ],
+   "text": "Allah – Maɗaukaki – Ya ce wa Ãdamu da Hawwã'u da zuriyarsu: A cikinta kuke rãyuwa, wato a cikin ƙasa kuke ƙãre kwanakin rãyuwarku ta dũniya, kuma a cikinta mutuwarku take kasancẽwa, kuma daga gare ta Ubangijinku Yake fitar da ku, kuma Yake tãra ku rãyayyu a ranar tãyarwa.",
+   "backSentences": [
+    "Allah – the Exalted – said to Adam, Eve and their offspring: In it you live, that is, in the earth you spend the days of your life of this world, and in it your death takes place, and from it your Lord brings you out, and gathers you alive on the day of raising."
+   ],
+   "backTranslation": "Allah – the Exalted – said to Adam, Eve and their offspring: In it you live, that is, in the earth you spend the days of your life of this world, and in it your death takes place, and from it your Lord brings you out, and gathers you alive on the day of raising.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.dunya",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:27",
+   "ar": "يا بني آدم لا يخدعنَّكم الشيطان، فيزين لكم المعصية، كما زيَّنها لأبويكم آدم وحواء، فأخرجهما بسببها من الجنة، ينزع عنهما لباسهما الذي سترهما الله به؛ لتنكشف لهما عوراتهما. إن الشيطان يراكم هو وذريته وجنسه وأنتم لا ترونهم فاحذروهم. إنَّا جعلنا الشياطين أولياء للكفار الذين لا يوحدون الله، ولا يصدقون رسله، ولا يعملون بهديه.",
+   "sentences": [
+    "Yã ɗiyan Ãdam, kada Shaiɗan ya yaudare ku, har ya ƙawãta muku sãɓo, kamar yadda ya ƙawãta shi ga iyãyenku Ãdamu da Hawwã'u, sai ya fitar da su daga Aljanna sabõda shi, yanã fizge tufarsu wadda Allah Ya rufe su da ita;",
+    "dõmin al'aurarsu ta bayyana gare su.",
+    "Lalle Shaiɗan yanã ganin ku, shi da zuriyarsa da jinsinsa, alhãli kũ ba ku ganin su, sabõda haka ku yi saunarsu.",
+    "Lalle Mũ, Mun sanya Shaiɗanu majiɓinta ga kãfirai waɗanda bã su kaɗaita Allah, kuma bã su gaskata ManzanninSa, kuma bã su aiki da shiriyarSa."
+   ],
+   "text": "Yã ɗiyan Ãdam, kada Shaiɗan ya yaudare ku, har ya ƙawãta muku sãɓo, kamar yadda ya ƙawãta shi ga iyãyenku Ãdamu da Hawwã'u, sai ya fitar da su daga Aljanna sabõda shi, yanã fizge tufarsu wadda Allah Ya rufe su da ita; dõmin al'aurarsu ta bayyana gare su. Lalle Shaiɗan yanã ganin ku, shi da zuriyarsa da jinsinsa, alhãli kũ ba ku ganin su, sabõda haka ku yi saunarsu. Lalle Mũ, Mun sanya Shaiɗanu majiɓinta ga kãfirai waɗanda bã su kaɗaita Allah, kuma bã su gaskata ManzanninSa, kuma bã su aiki da shiriyarSa.",
+   "backSentences": [
+    "O children of Adam, let not the devil deceive you, so that he makes disobedience seem fair to you, as he made it seem fair to your parents Adam and Eve, and so he brought them out of the Garden because of it, stripping off them their clothing with which Allah had covered them;",
+    "so that their private parts would become visible to them.",
+    "Surely the devil sees you, he and his offspring and his kind, while you do not see them, so beware of them.",
+    "Surely We have made the devils allies of the disbelievers who do not hold Allah to be One, and do not believe His Messengers, and do not act by His guidance."
+   ],
+   "backTranslation": "O children of Adam, let not the devil deceive you, so that he makes disobedience seem fair to you, as he made it seem fair to your parents Adam and Eve, and so he brought them out of the Garden because of it, stripping off them their clothing with which Allah had covered them; so that their private parts would become visible to them. Surely the devil sees you, he and his offspring and his kind, while you do not see them, so beware of them. Surely We have made the devils allies of the disbelievers who do not hold Allah to be One, and do not believe His Messengers, and do not act by His guidance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.kuffar",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:29",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: أمر ربي بالعدل، وأمركم بأن تخلصوا له العبادة في كل موضع من مواضعها، وبخاصة في المساجد، وأن تدعوه مخلصين له الطاعة والعبادة، وأن تؤمنوا بالبعث بعد الموت. وكما أن الله أوجدكم من العدم فإنه قادر على إعادة الحياة إليكم مرة أخرى.",
+   "sentences": [
+    "Ka ce – ya kai Manzo – ga waɗannan mushirikai: Ubangijina Yã yi umurni da ãdalci, kuma Yã umurce ku da ku tsarkake bauta gare Shi a kõwane wuri daga wurarenta, musamman a cikin masallãtai, kuma ku rõƙe Shi kunã mãsu tsarkake ɗã'a da bauta gare Shi, kuma ku yi ĩmãni da tãyarwa bãyan mutuwa.",
+    "Kuma kamar yadda Allah Ya halitta ku alhãli ba ku kasance kõme ba, to, lalle Shĩ Mai iko ne a kan mayar da rãyuwa gare ku sau na biyu."
+   ],
+   "text": "Ka ce – ya kai Manzo – ga waɗannan mushirikai: Ubangijina Yã yi umurni da ãdalci, kuma Yã umurce ku da ku tsarkake bauta gare Shi a kõwane wuri daga wurarenta, musamman a cikin masallãtai, kuma ku rõƙe Shi kunã mãsu tsarkake ɗã'a da bauta gare Shi, kuma ku yi ĩmãni da tãyarwa bãyan mutuwa. Kuma kamar yadda Allah Ya halitta ku alhãli ba ku kasance kõme ba, to, lalle Shĩ Mai iko ne a kan mayar da rãyuwa gare ku sau na biyu.",
+   "backSentences": [
+    "Say – O Messenger – to these idolaters: My Lord has commanded justice, and He has commanded you to make worship purely His in every place of its places, especially in the mosques, and to call on Him making obedience and worship purely His, and to believe in the raising after death.",
+    "And just as Allah created you when you were nothing, He is surely able to bring life back to you a second time."
+   ],
+   "backTranslation": "Say – O Messenger – to these idolaters: My Lord has commanded justice, and He has commanded you to make worship purely His in every place of its places, especially in the mosques, and to call on Him making obedience and worship purely His, and to believe in the raising after death. And just as Allah created you when you were nothing, He is surely able to bring life back to you a second time.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.ibadah",
+    "m.mushrikun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:30",
+   "ar": "جعل الله عباده فريقين: فريقًا وفَّقهم للهداية إلى الصراط المستقيم، وفريقًا وجبت عليهم الضلالة عن الطريق المستقيم، إنهم اتخذوا الشياطين أولياء من دون الله، فأطاعوهم جهلا منهم وظنًا بأنهم قد سلكوا سبيل الهداية.",
+   "sentences": [
+    "Allah Ya sanya bãyinSa ƙungiya biyu: wata ƙungiya Ya ba su dãcen shiriya zuwa ga tafarki madaidaici, kuma wata ƙungiya ɓata daga hanya madaidaiciya tã wajaba a kansu; “lalle ne sũ, sun riƙi shaiɗanu majiɓinta, baicin Allah” [Sũrar Al-A'raf 7:30, ma'anar Alƙur'ãni ta Gummi], sai suka yi musu ɗã'a, sabõda jãhilci daga gare su, da zaton cewa lalle sun bi hanyar shiriya."
+   ],
+   "text": "Allah Ya sanya bãyinSa ƙungiya biyu: wata ƙungiya Ya ba su dãcen shiriya zuwa ga tafarki madaidaici, kuma wata ƙungiya ɓata daga hanya madaidaiciya tã wajaba a kansu; “lalle ne sũ, sun riƙi shaiɗanu majiɓinta, baicin Allah” [Sũrar Al-A'raf 7:30, ma'anar Alƙur'ãni ta Gummi], sai suka yi musu ɗã'a, sabõda jãhilci daga gare su, da zaton cewa lalle sun bi hanyar shiriya.",
+   "backSentences": [
+    "Allah made His servants two groups: one group He granted success in being guided to the straight path, and on another group straying from the straight way became binding; \"they surely have taken the devils as protectors, apart from Allah\" [7:30, translation of the meanings by Gummi], so they obeyed them, out of ignorance on their part, and thinking that they had followed the way of guidance."
+   ],
+   "backTranslation": "Allah made His servants two groups: one group He granted success in being guided to the straight path, and on another group straying from the straight way became binding; \"they surely have taken the devils as protectors, apart from Allah\" [7:30, translation of the meanings by Gummi], so they obeyed them, out of ignorance on their part, and thinking that they had followed the way of guidance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:30",
+     "sura": 7,
+     "aya": 30,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "lalle ne sũ, sun riƙi shaiɗanu majiɓinta, baicin Allah",
+     "ar": "إِنَّهُمُ اتَّخَذُوا الشَّيَاطِينَ أَوْلِيَاءَ مِن دُونِ اللَّهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:31",
+   "ar": "يا بني آدم كونوا عند أداء كل صلاة على حالة من الزينة المشروعة من ثياب ساترة لعوراتكم ونظافة وطهارة ونحو ذلك، وكلوا واشربوا من طيبات ما رزقكم الله، ولا تتجاوزوا حدود الاعتدال في ذلك. إن الله لا يحب المتجاوزين المسرفين في الطعام والشراب وغير ذلك.",
+   "sentences": [
+    "Yã ɗiyan Ãdam, ku kasance a lõkacin yin kõwace salla a kan halin ƙawa wadda aka shar'anta, ta tufãfi mãsu rufe al'aurarku, da nĩsantar ƙazanta, da tsarki, da abin da ya yi kama da haka, kuma ku ci, ku sha daga abũbuwa mãsu dãɗi na abin da Allah Ya azurta ku da shi, kuma kada ku ƙetare iyãkar daidaitãwa a cikin haka.",
+    "Lalle Allah bã Ya son mãsu ƙetare iyãka, mãsu ɓarna a cikin abinci da abin sha da waninsu."
+   ],
+   "text": "Yã ɗiyan Ãdam, ku kasance a lõkacin yin kõwace salla a kan halin ƙawa wadda aka shar'anta, ta tufãfi mãsu rufe al'aurarku, da nĩsantar ƙazanta, da tsarki, da abin da ya yi kama da haka, kuma ku ci, ku sha daga abũbuwa mãsu dãɗi na abin da Allah Ya azurta ku da shi, kuma kada ku ƙetare iyãkar daidaitãwa a cikin haka. Lalle Allah bã Ya son mãsu ƙetare iyãka, mãsu ɓarna a cikin abinci da abin sha da waninsu.",
+   "backSentences": [
+    "O children of Adam, be, at the time of performing every prayer, in a state of the adornment that has been prescribed, of clothes covering your private parts, and keeping away from filth, and purity, and what resembles that, and eat and drink of the good things of what Allah has provided you with, and do not overstep the bound of moderation in that.",
+    "Surely Allah does not love those who overstep the bound, the wasteful in food and drink and other than them."
+   ],
+   "backTranslation": "O children of Adam, be, at the time of performing every prayer, in a state of the adornment that has been prescribed, of clothes covering your private parts, and keeping away from filth, and purity, and what resembles that, and eat and drink of the good things of what Allah has provided you with, and do not overstep the bound of moderation in that. Surely Allah does not love those who overstep the bound, the wasteful in food and drink and other than them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:32",
+   "ar": "قل -أيها الرسول- لهؤلاء الجهلة من المشركين: مَن الذي حرم عليكم اللباس الحسن الذي جعله الله تعالى زينة لكم؟ ومَن الذي حرَّم عليكم التمتع بالحلال الطيب من رزق الله تعالى؟ قل -أيها الرسول- لهؤلاء المشركين: إنَّ ما أحله الله من الملابس والطيبات من المطاعم والمشارب حق للذين آمنوا في الحياة الدنيا يشاركهم فيها غيرهم، خالصة لهم يوم القيامة. مثل ذلك التفصيل يفصِّل الله الآيات لقوم يعلمون ما يبيِّن لهم، ويفقهون ما يميز لهم.",
+   "sentences": [
+    "Ka ce – ya kai Manzo – ga waɗannan jãhilai daga mushirikai: Wãne ne ya haramta muku tufa mai kyau wadda Allah – Maɗaukaki – Ya sanya ta ƙawa gare ku?",
+    "Kuma wãne ne ya haramta muku jin dãɗi da abin da yake halal, mai dãɗi, daga arzikin Allah – Maɗaukaki –?",
+    "Ka ce – ya kai Manzo – ga waɗannan mushirikai: Lalle abin da Allah Ya halatta na tufãfi, da mãsu dãɗi na abinci da abin sha, hakki ne ga waɗanda suka yi ĩmãni a cikin rãyuwar dũniya, waɗansu sunã tarayya da su a cikinsa, kuma keɓantattu ne gare su a Rãnar Ƙiyãma.",
+    "Kamar irin wannan bayãni daki-daki ne Allah Yake bayyana ãyõyi daki-daki ga mutãnen da suke sanin abin da Yake bayyanãwa gare su, kuma suke fahimtar abin da Yake rarrabẽwa gare su."
+   ],
+   "text": "Ka ce – ya kai Manzo – ga waɗannan jãhilai daga mushirikai: Wãne ne ya haramta muku tufa mai kyau wadda Allah – Maɗaukaki – Ya sanya ta ƙawa gare ku? Kuma wãne ne ya haramta muku jin dãɗi da abin da yake halal, mai dãɗi, daga arzikin Allah – Maɗaukaki –? Ka ce – ya kai Manzo – ga waɗannan mushirikai: Lalle abin da Allah Ya halatta na tufãfi, da mãsu dãɗi na abinci da abin sha, hakki ne ga waɗanda suka yi ĩmãni a cikin rãyuwar dũniya, waɗansu sunã tarayya da su a cikinsa, kuma keɓantattu ne gare su a Rãnar Ƙiyãma. Kamar irin wannan bayãni daki-daki ne Allah Yake bayyana ãyõyi daki-daki ga mutãnen da suke sanin abin da Yake bayyanãwa gare su, kuma suke fahimtar abin da Yake rarrabẽwa gare su.",
+   "backSentences": [
+    "Say – O Messenger – to these ignorant ones among the idolaters: Who has forbidden you the fine clothing which Allah – the Exalted – made an adornment for you?",
+    "And who has forbidden you the enjoyment of what is lawful, good, of the provision of Allah – the Exalted –?",
+    "Say – O Messenger – to these idolaters: What Allah has made lawful of clothes, and the good things of food and drink, is a right for those who believed in the life of this world, others sharing it with them in it, and they are exclusively theirs on the Day of Resurrection.",
+    "Like this detailed explaining Allah sets out the signs in detail for people who know what He explains to them, and understand what He distinguishes for them."
+   ],
+   "backTranslation": "Say – O Messenger – to these ignorant ones among the idolaters: Who has forbidden you the fine clothing which Allah – the Exalted – made an adornment for you? And who has forbidden you the enjoyment of what is lawful, good, of the provision of Allah – the Exalted –? Say – O Messenger – to these idolaters: What Allah has made lawful of clothes, and the good things of food and drink, is a right for those who believed in the life of this world, others sharing it with them in it, and they are exclusively theirs on the Day of Resurrection. Like this detailed explaining Allah sets out the signs in detail for people who know what He explains to them, and understand what He distinguishes for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.mushrikun",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:33",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: إنما حَرَّم الله القبائح من الأعمال، ما كان منها ظاهرًا، وما كان خفيًّا، وحَرَّم المعاصي كلها، ومِن أعظمها الاعتداء على الناس، فإن ذلك مجانب للحق، وحرَّم أن تعبدوا مع الله تعالى غيره مما لم يُنَزِّل به دليلا وبرهانًا، فإنه لا حجة لفاعل ذلك، وحرَّم أن تنسبوا إلى الله تعالى ما لم يشرعه افتراءً وكذبًا، كدعوى أن لله ولدًا، وتحريم بعض الحلال من الملابس والمآكل.",
+   "sentences": [
+    "Ka ce – ya kai Manzo – ga waɗannan mushirikai: Abin sani kawai, Allah Yã haramta mũnanan ayyuka, abin da ya bayyana daga gare su da abin da ya ɓõyu, kuma Yã haramta dukkan sãɓo, kuma daga mafi girmansa akwai zãluntar mutãne, dõmin wannan nĩsa yake da gaskiya, kuma Yã haramta ku bauta wa waninSa tãre da Allah – Maɗaukaki – daga abin da bai saukar da wani dalĩli ko hujja ba game da shi, dõmin bãbu hujja ga mai aikata haka, kuma Yã haramta ku faɗi game da Allah – Maɗaukaki – abin da bai shar'anta ba, kunã ƙirƙira da ƙarya, kamar da'awar cewa Allah Yanã da ɗa, da haramta wani abu daga halal na tufãfi da abinci."
+   ],
+   "text": "Ka ce – ya kai Manzo – ga waɗannan mushirikai: Abin sani kawai, Allah Yã haramta mũnanan ayyuka, abin da ya bayyana daga gare su da abin da ya ɓõyu, kuma Yã haramta dukkan sãɓo, kuma daga mafi girmansa akwai zãluntar mutãne, dõmin wannan nĩsa yake da gaskiya, kuma Yã haramta ku bauta wa waninSa tãre da Allah – Maɗaukaki – daga abin da bai saukar da wani dalĩli ko hujja ba game da shi, dõmin bãbu hujja ga mai aikata haka, kuma Yã haramta ku faɗi game da Allah – Maɗaukaki – abin da bai shar'anta ba, kunã ƙirƙira da ƙarya, kamar da'awar cewa Allah Yanã da ɗa, da haramta wani abu daga halal na tufãfi da abinci.",
+   "backSentences": [
+    "Say – O Messenger – to these idolaters: Allah has only forbidden the ugly deeds, what is open of them and what is hidden, and He has forbidden all disobedience, and among the greatest of it is wronging people, for that is far from the truth, and He has forbidden that you worship other than Him along with Allah – the Exalted – of what He has sent down no proof or evidence about, for there is no argument for whoever does that, and He has forbidden that you say about Allah – the Exalted – what He has not prescribed, inventing and lying, like the claim that Allah has a son, and the forbidding of some of the lawful of clothes and food."
+   ],
+   "backTranslation": "Say – O Messenger – to these idolaters: Allah has only forbidden the ugly deeds, what is open of them and what is hidden, and He has forbidden all disobedience, and among the greatest of it is wronging people, for that is far from the truth, and He has forbidden that you worship other than Him along with Allah – the Exalted – of what He has sent down no proof or evidence about, for there is no argument for whoever does that, and He has forbidden that you say about Allah – the Exalted – what He has not prescribed, inventing and lying, like the claim that Allah has a son, and the forbidding of some of the lawful of clothes and food.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:34",
+   "ar": "ولكل جماعة اجتمعت على الكفر بالله تعالى وتكذيب رسله -عليهم الصلاة والسلام- وقت لحلول العقوبة بهم، فإذا جاء الوقت الذي وقَّته الله لإهلاكهم لا يتأخرون عنه لحظة، ولا يتقدمون عليه.",
+   "sentences": [
+    "Kuma ga kõwace jama'a wadda ta haɗu a kan kãfirci da Allah – Maɗaukaki – da ƙaryata ManzanninSa – tsĩra da amincin Allah su tabbata a gare su – akwai lõkaci na saukar uƙuba a kansu; sa'an nan idan lõkacin da Allah Ya ƙayyade dõmin halakar da su ya zo, bã zã su yi jinkiri daga gare shi ba ko da ɗan lõkaci kaɗan, kuma bã zã su gabãce shi ba."
+   ],
+   "text": "Kuma ga kõwace jama'a wadda ta haɗu a kan kãfirci da Allah – Maɗaukaki – da ƙaryata ManzanninSa – tsĩra da amincin Allah su tabbata a gare su – akwai lõkaci na saukar uƙuba a kansu; sa'an nan idan lõkacin da Allah Ya ƙayyade dõmin halakar da su ya zo, bã zã su yi jinkiri daga gare shi ba ko da ɗan lõkaci kaɗan, kuma bã zã su gabãce shi ba.",
+   "backSentences": [
+    "And for every community that gathered upon disbelief in Allah – the Exalted – and denying His Messengers – the blessings and peace of Allah be upon them – there is a time for the punishment to come down upon them; then when the time that Allah has fixed for destroying them comes, they will not stay behind it even a short moment, nor will they go ahead of it."
+   ],
+   "backTranslation": "And for every community that gathered upon disbelief in Allah – the Exalted – and denying His Messengers – the blessings and peace of Allah be upon them – there is a time for the punishment to come down upon them; then when the time that Allah has fixed for destroying them comes, they will not stay behind it even a short moment, nor will they go ahead of it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "termExceptions": {
+    "m.salah": "part of the fixed salutation «عليهم الصلاة والسلام», rendered with the tsĩra da amincin Allah su tabbata a gare su formula, not the prayer (salah)"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:35",
+   "ar": "يا بني آدم إذا جاءكم رسلي من أقوامكم، يتلون عليكم آيات كتابي، ويبينون لكم البراهين على صدق ما جاؤوكم به فأطيعوهم، فإنه من اتقى سخطي وأصلح عمله فلا خوف عليهم يوم القيامة من عقاب الله تعالى، ولا ههم يحزنون على ما فاتهم من حظوظ الدنيا.",
+   "sentences": [
+    "Yã ɗiyan Ãdam, idan ManzanniNa daga mutãnenku suka zo muku, sunã karanta muku ãyõyin LittãfiNa, kuma sunã bayyana muku hujjõji a kan gaskiyar abin da suka zo muku da shi, to, ku yi musu ɗã'a; dõmin wanda ya ji tsõron fushiNa, kuma ya gyara aikinsa, to, bãbu tsoro a kansu a Rãnar Ƙiyãma daga uƙubar Allah – Maɗaukaki –, kuma bã su yin baƙin ciki a kan abin da ya kuɓuce musu na rabon dũniya."
+   ],
+   "text": "Yã ɗiyan Ãdam, idan ManzanniNa daga mutãnenku suka zo muku, sunã karanta muku ãyõyin LittãfiNa, kuma sunã bayyana muku hujjõji a kan gaskiyar abin da suka zo muku da shi, to, ku yi musu ɗã'a; dõmin wanda ya ji tsõron fushiNa, kuma ya gyara aikinsa, to, bãbu tsoro a kansu a Rãnar Ƙiyãma daga uƙubar Allah – Maɗaukaki –, kuma bã su yin baƙin ciki a kan abin da ya kuɓuce musu na rabon dũniya.",
+   "backSentences": [
+    "O children of Adam, when My Messengers from among your peoples come to you, reciting to you the verses of My Book, and making clear to you the proofs of the truth of what they have come to you with, then obey them; for whoever fears My anger, and sets his deeds right, there is no fear upon them on the Day of Resurrection from the punishment of Allah – the Exalted –, nor do they grieve over what has escaped them of the share of this world."
+   ],
+   "backTranslation": "O children of Adam, when My Messengers from among your peoples come to you, reciting to you the verses of My Book, and making clear to you the proofs of the truth of what they have come to you with, then obey them; for whoever fears My anger, and sets his deeds right, there is no fear upon them on the Day of Resurrection from the punishment of Allah – the Exalted –, nor do they grieve over what has escaped them of the share of this world.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.qiyamah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
