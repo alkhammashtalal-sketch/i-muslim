@@ -21794,6 +21794,575 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4535:sharh",
+   "hadith": "4535",
+   "field": "sharh",
+   "ar": "كانت تَلْبِيَةُ النبيِّ صلى الله عليه وسلم إذا أراد الدخول في نسك الحج أو العمرة أن يقول: \n\n(لبيك اللهم لبيك) إجابة لازمة لك بعد إجابة فيما دعوتَنا من الإخلاص والتوحيد والحج وغيرها، (لبيك لا شريك لك لبيك) فأنت وحدك المُستحِق للعبادة لا شريك لك في ربوبيتك وألوهيتك وأسمائك وصفاتك، (إن الحمد) والشكر والثناء (والنعمة) منك وأنت معطيها (لك) تُصْرَف على كل حال، (والملك) كذلك لك، (لا شريك لك) فكلها لك وحدك. \n\nوكان ابن عمر رضي الله عنهما يزيد فيها: \n\n(لبيك لبيك وسعديك) أسعدني إسعادًا بعد إسعاد، (والخير بيديك) كلُّه ومِن فضلِك، (لبيك والرغباء إليك) والطلب والمسألة إلى مَن بيده الخير، (والعمل) لك فأنت المستحق للعبادة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4535",
+   "sentences": [
+    "Talbiyah Anabi ki ikẹ ati ọla Ọlọhun maa ba a, nigba ti o ba fẹ wọ inu iṣẹ hajj tabi umrah, ni ki o sọ pe:",
+    "«لبيك اللهم لبيك»: ijẹpe ti o duro fun Ọ lẹyin ijẹpe nipa ohun ti O pe wa si, ninu imọkanga, imu Ọlọhun ni ọkan ṣoṣo, hajj ati awọn miiran; «لبيك لا شريك لك لبيك»: Iwọ nikan ni o lẹtọọ si ijọsin, «لا شريك لك» ninu jijẹ Oluwa Rẹ, jijẹ Ọlọhun Rẹ, awọn orukọ Rẹ ati awọn iroyin Rẹ; «إن الحمد» ati ọpẹ ati ẹyin, «والنعمة» lati ọdọ Rẹ ni, Iwọ si ni Olufunni rẹ, «لك» ni a n da a pada si ni gbogbo ipo; «والملك» bakan naa jẹ tirẹ; «لا شريك لك»: gbogbo rẹ jẹ tirẹ nikan.",
+    "Ibnu Umar, Ọlọhun yọnu si awọn mejeeji, maa n fi kun un pe:",
+    "«لبيك لبيك وسعديك»: ki O ran mi lọwọ ni iranlọwọ lẹyin iranlọwọ; «والخير بيديك» gbogbo rẹ, o si wa lati inu oore ajulọ Rẹ; «لبيك والرغباء إليك» ati ibeere ati itọrọ si ọdọ Ẹni ti oore n bẹ lọwọ Rẹ; «والعمل» fun Ọ, nitori Iwọ ni o lẹtọọ si ijọsin."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "Talbiyah Anabi ki ikẹ ati ọla Ọlọhun maa ba a, nigba ti o ba fẹ wọ inu iṣẹ hajj tabi umrah, ni ki o sọ pe:\n\n«لبيك اللهم لبيك»: ijẹpe ti o duro fun Ọ lẹyin ijẹpe nipa ohun ti O pe wa si, ninu imọkanga, imu Ọlọhun ni ọkan ṣoṣo, hajj ati awọn miiran; «لبيك لا شريك لك لبيك»: Iwọ nikan ni o lẹtọọ si ijọsin, «لا شريك لك» ninu jijẹ Oluwa Rẹ, jijẹ Ọlọhun Rẹ, awọn orukọ Rẹ ati awọn iroyin Rẹ; «إن الحمد» ati ọpẹ ati ẹyin, «والنعمة» lati ọdọ Rẹ ni, Iwọ si ni Olufunni rẹ, «لك» ni a n da a pada si ni gbogbo ipo; «والملك» bakan naa jẹ tirẹ; «لا شريك لك»: gbogbo rẹ jẹ tirẹ nikan.\n\nIbnu Umar, Ọlọhun yọnu si awọn mejeeji, maa n fi kun un pe:\n\n«لبيك لبيك وسعديك»: ki O ran mi lọwọ ni iranlọwọ lẹyin iranlọwọ; «والخير بيديك» gbogbo rẹ, o si wa lati inu oore ajulọ Rẹ; «لبيك والرغباء إليك» ati ibeere ati itọrọ si ọdọ Ẹni ti oore n bẹ lọwọ Rẹ; «والعمل» fun Ọ, nitori Iwọ ni o lẹtọọ si ijọsin.",
+   "backSentences": [
+    "The talbiyah of the Prophet, may Allah's mercy and honour be upon him, when he wanted to enter the rites of Hajj or Umrah, was that he would say:",
+    "«لبيك اللهم لبيك»: an answer that stays with You after an answer in what You called us to, of sincerity, tawhid, Hajj and others; «لبيك لا شريك لك لبيك»: You alone deserve worship, «لا شريك لك» in Your lordship, Your divinity, Your names and Your attributes; «إن الحمد» and thanks and praise, «والنعمة» are from You, and You are its Giver, «لك» it is turned back to You in every state; «والملك» is likewise Yours; «لا شريك لك»: all of it is Yours alone.",
+    "Ibn Umar, may Allah be pleased with them both, used to add to it:",
+    "«لبيك لبيك وسعديك»: help me with help after help; «والخير بيديك», all of it, and it is from Your bounty; «لبيك والرغباء إليك» and the request and the asking are to the One in whose hand is the good; «والعمل» is for You, for You are the One who deserves worship."
+   ],
+   "backTranslation": "The talbiyah of the Prophet, may Allah's mercy and honour be upon him, when he wanted to enter the rites of Hajj or Umrah, was that he would say: «لبيك اللهم لبيك»: an answer that stays with You after an answer in what You called us to, of sincerity, tawhid, Hajj and others; «لبيك لا شريك لك لبيك»: You alone deserve worship, «لا شريك لك» in Your lordship, Your divinity, Your names and Your attributes; «إن الحمد» and thanks and praise, «والنعمة» are from You, and You are its Giver, «لك» it is turned back to You in every state; «والملك» is likewise Yours; «لا شريك لك»: all of it is Yours alone. Ibn Umar, may Allah be pleased with them both, used to add to it: «لبيك لبيك وسعديك»: help me with help after help; «والخير بيديك», all of it, and it is from Your bounty; «لبيك والرغباء إليك» and the request and the asking are to the One in whose hand is the good; «والعمل» is for You, for You are the One who deserves worship.",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.ibadah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.tawhid",
+    "s.umrah"
+   ],
+   "keptArabic": [
+    "لبيك اللهم لبيك",
+    "لبيك لا شريك لك لبيك",
+    "إن الحمد",
+    "والنعمة",
+    "لك",
+    "والملك",
+    "لا شريك لك",
+    "لبيك لبيك وسعديك",
+    "والخير بيديك",
+    "لبيك والرغباء إليك",
+    "والعمل"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4536:sharh",
+   "hadith": "4536",
+   "field": "sharh",
+   "ar": "رأى النبي صلى الله عليه وسلم كَعْب بن عُجْرَةَ رضي الله عنه في الحديبية وهو محرم، وإذا القمل يتناثر على وجهه من المرض، فَرَقَّ النبي صلى الله عليه وسلم لحاله وقال: ما كنت أظن أن المشقة بلغت منك هذا المبلغ، الذي أراه. ثم سأله: أتجد شاة فقال: لا، فأنزل الله -تبارك وتعالى-: {فَمَنْ كَانَ مِنْكُم مَرِيضَاً أوْ به أذَىً مِنْ رَأسِه فَفِدْية مِنْ صِيَامٍ أوْ صَدَقَةٍ أوْ نُسُكٍ} الآية. \nوعند ذلك خيَّره النبي -صلى الله عليه وسلم- بين صيام ثلاثة أيام، أو إطعام ستة مساكين، لكل مسكين نصف صاعٍ من بُرٍّ، أو غيره، ويكون ذلك كفارة عن حلق رأسه، الذي اضطر إليه في إحرامه، من أجل ما فيه من هوام، وفي الرواية الأخرى، خيَّره بين الثلاثة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4536",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a ri Ka'b ọmọ Ujrah, Ọlọhun yọnu si i, ni Hudaybiyah nigba ti o wa ninu ihram, si wo o, «القمل يتناثر على وجهه» nitori aisan; Anabi ki ikẹ ati ọla Ọlọhun maa ba a si ṣaanu ipo rẹ, o sọ pe: Emi ko ro pe inira ti de ọdọ rẹ de ipo yii ti mo n ri.",
+    "Lẹyin naa Anabi bi i leere pe: «أتجد شاة»? Ka'b si sọ pe: «لا»; Ọlọhun, ìbùkún ni fun Un, ti ọla Rẹ ga, si sọ kalẹ pe: (fa-man kāna minkum marīḍan aw bihi adhan min ra'sihi fa-fidyatun min ṣiyāmin aw ṣadaqatin aw nusuk) [2:196] titi de opin aaya naa.",
+    "Ni igba naa ni Anabi ki ikẹ ati ọla Ọlọhun maa ba a fun un ni ẹsa laarin gbigba aawẹ ọjọ mẹta, tabi fifun «ستة مساكين، لكل مسكين نصف صاعٍ» ni ounjẹ ninu alikama tabi ohun miiran, iyẹn si jẹ itanran fun fifa ori rẹ ti o di dandan fun un ninu ihram rẹ nitori awọn kokoro ti o wa ninu rẹ; ninu iroyin keji, o fun un ni ẹsa laarin awọn mẹtẹẹta."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a ri Ka'b ọmọ Ujrah, Ọlọhun yọnu si i, ni Hudaybiyah nigba ti o wa ninu ihram, si wo o, «القمل يتناثر على وجهه» nitori aisan; Anabi ki ikẹ ati ọla Ọlọhun maa ba a si ṣaanu ipo rẹ, o sọ pe: Emi ko ro pe inira ti de ọdọ rẹ de ipo yii ti mo n ri. Lẹyin naa Anabi bi i leere pe: «أتجد شاة»? Ka'b si sọ pe: «لا»; Ọlọhun, ìbùkún ni fun Un, ti ọla Rẹ ga, si sọ kalẹ pe: (fa-man kāna minkum marīḍan aw bihi adhan min ra'sihi fa-fidyatun min ṣiyāmin aw ṣadaqatin aw nusuk) [2:196] titi de opin aaya naa.\n\nNi igba naa ni Anabi ki ikẹ ati ọla Ọlọhun maa ba a fun un ni ẹsa laarin gbigba aawẹ ọjọ mẹta, tabi fifun «ستة مساكين، لكل مسكين نصف صاعٍ» ni ounjẹ ninu alikama tabi ohun miiran, iyẹn si jẹ itanran fun fifa ori rẹ ti o di dandan fun un ninu ihram rẹ nitori awọn kokoro ti o wa ninu rẹ; ninu iroyin keji, o fun un ni ẹsa laarin awọn mẹtẹẹta.",
+   "backSentences": [
+    "The Prophet, may Allah's mercy and honour be upon him, saw Ka'b ibn Ujrah, may Allah be pleased with him, at al-Hudaybiyah while he was in ihram, and there was «القمل يتناثر على وجهه» from illness; the Prophet, may Allah's mercy and honour be upon him, felt pity for his state and said: I did not think that the hardship had reached with you this degree that I see.",
+    "Then the Prophet asked him: «أتجد شاة»? Ka'b said: «لا»; so Allah, Blessed and Exalted, sent down: (fa-man kāna minkum marīḍan aw bihi adhan min ra'sihi fa-fidyatun min ṣiyāmin aw ṣadaqatin aw nusuk) [2:196] to the end of the ayah.",
+    "At that the Prophet, may Allah's mercy and honour be upon him, gave him the choice between fasting three days, or feeding «ستة مساكين، لكل مسكين نصف صاعٍ» of wheat or something else, and that is an expiation for shaving his head, which he was forced to in his ihram because of the vermin in it; and in the other narration, he gave him the choice between the three."
+   ],
+   "backTranslation": "The Prophet, may Allah's mercy and honour be upon him, saw Ka'b ibn Ujrah, may Allah be pleased with him, at al-Hudaybiyah while he was in ihram, and there was «القمل يتناثر على وجهه» from illness; the Prophet, may Allah's mercy and honour be upon him, felt pity for his state and said: I did not think that the hardship had reached with you this degree that I see. Then the Prophet asked him: «أتجد شاة»? Ka'b said: «لا»; so Allah, Blessed and Exalted, sent down: (fa-man kāna minkum marīḍan aw bihi adhan min ra'sihi fa-fidyatun min ṣiyāmin aw ṣadaqatin aw nusuk) [2:196] to the end of the ayah. At that the Prophet, may Allah's mercy and honour be upon him, gave him the choice between fasting three days, or feeding «ستة مساكين، لكل مسكين نصف صاعٍ» of wheat or something else, and that is an expiation for shaving his head, which he was forced to in his ihram because of the vermin in it; and in the other narration, he gave him the choice between the three.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.tabaraka"
+   ],
+   "keptArabic": [
+    "القمل يتناثر على وجهه",
+    "أتجد شاة",
+    "لا",
+    "ستة مساكين، لكل مسكين نصف صاعٍ"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "فَمَنْ كَانَ مِنْكُم مَرِيضَاً أوْ به أذَىً مِنْ رَأسِه فَفِدْية مِنْ صِيَامٍ أوْ صَدَقَةٍ أوْ نُسُكٍ",
+     "sura": 2,
+     "aya": 196,
+     "whole": false,
+     "translit": "fa-man kāna minkum marīḍan aw bihi adhan min ra'sihi fa-fidyatun min ṣiyāmin aw ṣadaqatin aw nusuk"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "القمل يتناثر على وجهه",
+     "why": "speech"
+    },
+    {
+     "ar": "أتجد شاة",
+     "why": "speech"
+    },
+    {
+     "ar": "لا",
+     "why": "speech"
+    }
+   ],
+   "notOwn": [
+    {
+     "ar": "إطعام ستة مساكين، لكل مسكين نصف صاعٍ",
+     "why": "the explainer's masdar «إطعام» names the option (the hadith's «أطعم»); the hadith's own words after it, «ستة مساكين، لكل مسكين نصف صاعٍ», are kept in Arabic in quotation marks"
+    },
+    {
+     "ar": "صيام ثلاثة أيام",
+     "why": "the explainer's own wording of the option (the masdar «صيام» for the hadith's command «صم ثلاثة أيام»; coordinator's crossCheck ruling, fix11): translated, as HadeethEnc's Hausa 4536 renders it «azumin kwana uku»"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4536:benefits",
+   "hadith": "4536",
+   "field": "benefits",
+   "ar": [
+    "حرص السلف على فهم معاني القرآن وأسباب نزوله.",
+    "جواز حلق المحرم شعره للعذر.",
+    "تحريم حلق المحرم رأسه من غير عذر، ولو فدى.",
+    "وجوب الفدية في حلق المحرم رأسه ولو للعذر.",
+    "فدية الحلق على التخيير بين ثلاثة أشياء : ذبح شاة أو صيام ثلاثة أيام أو إطعام ستة مساكين.",
+    "أن فدية حلق الرأس ، أن يُعطى لكل مسكين نصف صاع ( كيلو ونصف تقريبا ) سواء من البر أو من غيره.",
+    "كون السنة مُفَسِّرة، ومُبَيِّنَة للقرآن. فإن \"الصدقة \" المذكورة في الآية مُجْمَلَة، بيَّنها الحديث.",
+    "سبب نزول الآية { فَمَنْ كَانَ مِنْكُمْ مَرِيضَاً…} الخ قضية كَعْبِ بن عُجْرَةَ.",
+    "فيه رأفة النبي -صلى الله عليه وسلم-.",
+    "فيه تفقد الأمير والقائد أحوال رعيته.",
+    "يُسر الشريعة الإسلامية بإباحة فعل المحظور في الإحرام  عند الحاجة وجبره بالفدية دفعا للحرج.",
+    "أن الآية إذا نزلت لسبب فالعبرة بعمومها لا بخصوص السبب.",
+    "جواز التصريح بما يستحيا منه في مقام التعليم؛ لقول كَعْبِ بن عُجْرَةَ :\"والقمل يتناثر على وجهي\".",
+    "أن النبي صلى الله عليه وسلم لا يعلم الغيب إلا ما أطلعه الله عليه.",
+    "يجوز الحلق قبل التكفير وبعده، ككفارة اليمين، تجوز قبل الحِنْثِ وبعده.",
+    "من وجب عليه دم بسبب لبسه ثوبه مثلا وهو محرم بالعمرة، فإنه يذبحه في مكة، ويوزع لحمه على الفقراء ولا يأكل منه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4536",
+   "sentences": [
+    "Bi awọn ẹni-iṣaaju ṣe nifẹ si mimọ itumọ Kuraani ati awọn idi ti o fi sọkalẹ.",
+    "Ẹtọ ẹni ti o wa ninu ihram lati fa irun rẹ nitori awawi.",
+    "Eewọ ki ẹni ti o wa ninu ihram fa ori rẹ lai si awawi, koda ti o ba san itanran.",
+    "Jijẹ dandan itanran nigba ti ẹni ti o wa ninu ihram ba fa ori rẹ, koda nitori awawi.",
+    "Itanran fifa ori jẹ ẹsa laarin nnkan mẹta: dida aguntan kan, tabi gbigba aawẹ ọjọ mẹta, tabi fifun talaka mẹfa ni ounjẹ.",
+    "Itanran fifa ori ni ki a fun talaka kọọkan ni idaji saa' (bii kilo kan ati aabọ), yala ninu alikama tabi ohun miiran.",
+    "Pe Sunnah n ṣe alaye Kuraani, o si n ṣe afihan rẹ.",
+    "Nitori \"saara\" ti a mẹnuba ninu aaya naa jẹ akopọ, hadiisi naa si ṣe alaye rẹ.",
+    "Idi sisọkalẹ aaya (fa-man kāna minkum marīḍan…) [2:196] titi de opin rẹ ni ọrọ Ka'b ọmọ Ujrah.",
+    "Ninu rẹ ni aanu Anabi ki ikẹ ati ọla Ọlọhun maa ba a wa.",
+    "Ninu rẹ ni bi adari ati ọga ṣe n ṣayẹwo ipo awọn ti o wa labẹ rẹ.",
+    "Irọrun ofin Isilaamu nipa ṣiṣe ohun ti a kọ ninu ihram ni ẹtọ nigba bukaata, ati fifi itanran ṣe atunṣe rẹ lati mu inira kuro.",
+    "Pe ti aaya ba sọkalẹ nitori idi kan, ohun ti a n wo ni gbogbogboo rẹ, kii ṣe idi naa ni pato.",
+    "Ẹtọ sisọ ohun ti a n tiju rẹ ni gbangba ni aaye ikọni;",
+    "nitori ọrọ Ka'b ọmọ Ujrah pe: «والقمل يتناثر على وجهي».",
+    "Pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a ko mọ ikọkọ ayafi ohun ti Ọlọhun ba fi han an.",
+    "O lẹtọọ lati fa ori ṣaaju itanran ati lẹyin rẹ, gẹgẹ bi itanran ibura, ti o lẹtọọ ṣaaju yiyẹ ibura ati lẹyin rẹ.",
+    "Ẹni ti didu ẹran ba jẹ dandan fun nitori pe o wọ aṣọ rẹ fun apẹẹrẹ nigba ti o wa ninu ihram umrah, yoo du u ni Makkah, yoo pin ẹran rẹ fun awọn talaka, ko si ni jẹ ninu rẹ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17
+   ],
+   "text": [
+    "Bi awọn ẹni-iṣaaju ṣe nifẹ si mimọ itumọ Kuraani ati awọn idi ti o fi sọkalẹ.",
+    "Ẹtọ ẹni ti o wa ninu ihram lati fa irun rẹ nitori awawi.",
+    "Eewọ ki ẹni ti o wa ninu ihram fa ori rẹ lai si awawi, koda ti o ba san itanran.",
+    "Jijẹ dandan itanran nigba ti ẹni ti o wa ninu ihram ba fa ori rẹ, koda nitori awawi.",
+    "Itanran fifa ori jẹ ẹsa laarin nnkan mẹta: dida aguntan kan, tabi gbigba aawẹ ọjọ mẹta, tabi fifun talaka mẹfa ni ounjẹ.",
+    "Itanran fifa ori ni ki a fun talaka kọọkan ni idaji saa' (bii kilo kan ati aabọ), yala ninu alikama tabi ohun miiran.",
+    "Pe Sunnah n ṣe alaye Kuraani, o si n ṣe afihan rẹ. Nitori \"saara\" ti a mẹnuba ninu aaya naa jẹ akopọ, hadiisi naa si ṣe alaye rẹ.",
+    "Idi sisọkalẹ aaya (fa-man kāna minkum marīḍan…) [2:196] titi de opin rẹ ni ọrọ Ka'b ọmọ Ujrah.",
+    "Ninu rẹ ni aanu Anabi ki ikẹ ati ọla Ọlọhun maa ba a wa.",
+    "Ninu rẹ ni bi adari ati ọga ṣe n ṣayẹwo ipo awọn ti o wa labẹ rẹ.",
+    "Irọrun ofin Isilaamu nipa ṣiṣe ohun ti a kọ ninu ihram ni ẹtọ nigba bukaata, ati fifi itanran ṣe atunṣe rẹ lati mu inira kuro.",
+    "Pe ti aaya ba sọkalẹ nitori idi kan, ohun ti a n wo ni gbogbogboo rẹ, kii ṣe idi naa ni pato.",
+    "Ẹtọ sisọ ohun ti a n tiju rẹ ni gbangba ni aaye ikọni; nitori ọrọ Ka'b ọmọ Ujrah pe: «والقمل يتناثر على وجهي».",
+    "Pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a ko mọ ikọkọ ayafi ohun ti Ọlọhun ba fi han an.",
+    "O lẹtọọ lati fa ori ṣaaju itanran ati lẹyin rẹ, gẹgẹ bi itanran ibura, ti o lẹtọọ ṣaaju yiyẹ ibura ati lẹyin rẹ.",
+    "Ẹni ti didu ẹran ba jẹ dandan fun nitori pe o wọ aṣọ rẹ fun apẹẹrẹ nigba ti o wa ninu ihram umrah, yoo du u ni Makkah, yoo pin ẹran rẹ fun awọn talaka, ko si ni jẹ ninu rẹ."
+   ],
+   "backSentences": [
+    "The eagerness of the righteous predecessors to understand the meanings of the Qur'an and the causes of its revelation.",
+    "It is permissible for the one in ihram to shave his hair because of an excuse.",
+    "It is forbidden for the one in ihram to shave his head without an excuse, even if he pays the ransom.",
+    "The ransom is obligatory when the one in ihram shaves his head, even if for an excuse.",
+    "The ransom for shaving is a choice between three things: slaughtering a sheep, or fasting three days, or feeding six poor people.",
+    "The ransom for shaving the head is that each poor person is given half a sa' (about one and a half kilos), whether of wheat or of something else.",
+    "The Sunnah explains and makes clear the Qur'an.",
+    "For the \"charity\" mentioned in the ayah is general, and the hadith made it clear.",
+    "The cause of the revelation of the ayah (fa-man kāna minkum marīḍan…) [2:196] to its end is the case of Ka'b ibn Ujrah.",
+    "In it is the compassion of the Prophet, may Allah's mercy and honour be upon him.",
+    "In it is the leader and commander looking into the conditions of those in his charge.",
+    "The ease of the Islamic Shari'ah, by permitting what is forbidden in ihram at need and making it good with a ransom to remove hardship.",
+    "When an ayah is revealed for a cause, what counts is its generality, not the particular cause.",
+    "It is permissible to speak plainly of what one is shy of in a setting of teaching;",
+    "because of Ka'b ibn Ujrah's saying: «والقمل يتناثر على وجهي».",
+    "The Prophet, may Allah's mercy and honour be upon him, does not know the unseen except what Allah has shown him.",
+    "Shaving is permissible before the expiation and after it, like the expiation for an oath, which is permissible before breaking the oath and after it.",
+    "Whoever owes a slaughter because he wore his garment, for example, while in ihram for Umrah, slaughters it in Makkah, distributes its meat to the poor and does not eat from it."
+   ],
+   "backTranslation": "The eagerness of the righteous predecessors to understand the meanings of the Qur'an and the causes of its revelation. It is permissible for the one in ihram to shave his hair because of an excuse. It is forbidden for the one in ihram to shave his head without an excuse, even if he pays the ransom. The ransom is obligatory when the one in ihram shaves his head, even if for an excuse. The ransom for shaving is a choice between three things: slaughtering a sheep, or fasting three days, or feeding six poor people. The ransom for shaving the head is that each poor person is given half a sa' (about one and a half kilos), whether of wheat or of something else. The Sunnah explains and makes clear the Qur'an. For the \"charity\" mentioned in the ayah is general, and the hadith made it clear. The cause of the revelation of the ayah (fa-man kāna minkum marīḍan…) [2:196] to its end is the case of Ka'b ibn Ujrah. In it is the compassion of the Prophet, may Allah's mercy and honour be upon him. In it is the leader and commander looking into the conditions of those in his charge. The ease of the Islamic Shari'ah, by permitting what is forbidden in ihram at need and making it good with a ransom to remove hardship. When an ayah is revealed for a cause, what counts is its generality, not the particular cause. It is permissible to speak plainly of what one is shy of in a setting of teaching; because of Ka'b ibn Ujrah's saying: «والقمل يتناثر على وجهي». The Prophet, may Allah's mercy and honour be upon him, does not know the unseen except what Allah has shown him. Shaving is permissible before the expiation and after it, like the expiation for an oath, which is permissible before breaking the oath and after it. Whoever owes a slaughter because he wore his garment, for example, while in ihram for Umrah, slaughters it in Makkah, distributes its meat to the poor and does not eat from it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.quran",
+    "s.sadaqah",
+    "s.saw",
+    "s.sunnah",
+    "s.umrah"
+   ],
+   "keptArabic": [
+    "والقمل يتناثر على وجهي"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "فَمَنْ كَانَ مِنْكُمْ مَرِيضَاً…",
+     "sura": 2,
+     "aya": 196,
+     "whole": false,
+     "translit": "fa-man kāna minkum marīḍan…"
+    }
+   ],
+   "notOwn": [
+    {
+     "ar": "شاة أو صيام ثلاثة أيام",
+     "why": "the explainer's own list of the three options (the masdar «صيام» for the hadith's command «صم ثلاثة أيام»; «ذبح شاة» names the option of «أتجد شاة»; coordinator's crossCheck ruling, fix11): translated, as HadeethEnc's Hausa 4536 renders them «tunkiya», «azumin kwana uku»"
+    },
+    {
+     "ar": "إطعام ستة مساكين",
+     "why": "the explainer's masdar «إطعام» for the hadith's command «أطعم ستة مساكين» (coordinator's crossCheck ruling, fix11): translated, as HadeethEnc's Hausa 4536 renders it «ciyar da miskinai shida»"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4537:sharh",
+   "hadith": "4537",
+   "field": "sharh",
+   "ar": "يخبر ابن عباس رضي الله عنهما : أن النبي صلى الله عليه وسلم وأصحابه قدموا مكة في حجة الوداع، صبيحة اليوم الرابع من ذي الحجة، وكان بعضهم محرماً بالحج، ومنهم القارنون بين الحج والعمرة.\nفأمر من لم يَسُقِ الْهَدْيَ من هاتين الطائفتين، بأن يحلوا من حجهم، ويجعلوا إحرامهم عمرة، فكبُر عليهم ذلك، ورأوا أنه عظيم أن يتحللوا التحلل الكامل، الذي يبيح الجماع، ثم يحرمون بالحج، ولذا سألوه فقالوا: يا رسول الله: أي الحِلُّ، ما التحلل الذي نفعله؟ فقال صلى الله عليه وسلم الحِلُّ كلُّه، فيباح لكم ما حُرِّمَ عليكم قبل الإحرام فامتثلوا رضي الله عنهم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4537",
+   "sentences": [
+    "Abdullah ọmọ Abbas, Ọlọhun yọnu si awọn mejeeji, n fun wa niroyin pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati awọn Saabe rẹ de Makkah ni hajj idagbere, ni owurọ ọjọ kẹrin oṣu Dhul-Hijjah; apa kan wọn wa ninu ihram hajj, ninu wọn si ni awọn ti o so hajj ati umrah pọ.",
+    "Anabi si pa ẹni ti ko da ẹran hadyu wa ninu awọn ijọ mejeeji yii laṣẹ pe ki wọn jade kuro ninu ihram hajj wọn, ki wọn si sọ ihram wọn di umrah; iyẹn si wuwo fun wọn, wọn ri i pe ohun nla ni ki wọn jade kuro ninu ihram patapata, eyi ti o n ṣe ibalopọ ni ẹtọ, lẹyin naa ki wọn tun wọ ihram hajj; nitori idi eyi ni wọn fi bi i leere, «فقالوا: يا رسول الله: أي الحِلُّ», iyẹn ni pe: iru ijade kuro ninu ihram wo ni a o ṣe?",
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a si sọ pe: «الحِلُّ كلُّه», iyẹn ni pe ohun ti a ṣe ni eewọ fun yin nitori ihram di ẹtọ fun yin; wọn si tẹle e, Ọlọhun yọnu si wọn."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Abdullah ọmọ Abbas, Ọlọhun yọnu si awọn mejeeji, n fun wa niroyin pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati awọn Saabe rẹ de Makkah ni hajj idagbere, ni owurọ ọjọ kẹrin oṣu Dhul-Hijjah; apa kan wọn wa ninu ihram hajj, ninu wọn si ni awọn ti o so hajj ati umrah pọ.\n\nAnabi si pa ẹni ti ko da ẹran hadyu wa ninu awọn ijọ mejeeji yii laṣẹ pe ki wọn jade kuro ninu ihram hajj wọn, ki wọn si sọ ihram wọn di umrah; iyẹn si wuwo fun wọn, wọn ri i pe ohun nla ni ki wọn jade kuro ninu ihram patapata, eyi ti o n ṣe ibalopọ ni ẹtọ, lẹyin naa ki wọn tun wọ ihram hajj; nitori idi eyi ni wọn fi bi i leere, «فقالوا: يا رسول الله: أي الحِلُّ», iyẹn ni pe: iru ijade kuro ninu ihram wo ni a o ṣe? Anabi ki ikẹ ati ọla Ọlọhun maa ba a si sọ pe: «الحِلُّ كلُّه», iyẹn ni pe ohun ti a ṣe ni eewọ fun yin nitori ihram di ẹtọ fun yin; wọn si tẹle e, Ọlọhun yọnu si wọn.",
+   "backSentences": [
+    "Abdullah ibn Abbas, may Allah be pleased with them both, tells that the Prophet, may Allah's mercy and honour be upon him, and his Companions came to Makkah in the Farewell Hajj, on the morning of the fourth day of Dhu al-Hijjah; some of them were in ihram for Hajj, and some of them were joining Hajj and Umrah.",
+    "He commanded those of these two groups who had not driven the sacrificial animal to come out of the ihram of their Hajj and make their ihram an Umrah; that was hard on them, and they thought it a great thing to come out of ihram completely, which permits intercourse, and then enter ihram again for Hajj; so they asked him, «فقالوا: يا رسول الله: أي الحِلُّ», that is: what kind of coming out of ihram shall we do?",
+    "The Prophet, may Allah's mercy and honour be upon him, said: «الحِلُّ كلُّه», that is, what was forbidden to you by the ihram becomes permitted to you; and they obeyed, may Allah be pleased with them."
+   ],
+   "backTranslation": "Abdullah ibn Abbas, may Allah be pleased with them both, tells that the Prophet, may Allah's mercy and honour be upon him, and his Companions came to Makkah in the Farewell Hajj, on the morning of the fourth day of Dhu al-Hijjah; some of them were in ihram for Hajj, and some of them were joining Hajj and Umrah. He commanded those of these two groups who had not driven the sacrificial animal to come out of the ihram of their Hajj and make their ihram an Umrah; that was hard on them, and they thought it a great thing to come out of ihram completely, which permits intercourse, and then enter ihram again for Hajj; so they asked him, «فقالوا: يا رسول الله: أي الحِلُّ», that is: what kind of coming out of ihram shall we do? The Prophet, may Allah's mercy and honour be upon him, said: «الحِلُّ كلُّه», that is, what was forbidden to you by the ihram becomes permitted to you; and they obeyed, may Allah be pleased with them.",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.umrah"
+   ],
+   "keptArabic": [
+    "فقالوا: يا رسول الله: أي الحِلُّ",
+    "الحِلُّ كلُّه"
+   ],
+   "keptMore": [
+    {
+     "ar": "الحِلُّ كلُّه",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4537:benefits",
+   "hadith": "4537",
+   "field": "benefits",
+   "ar": [
+    "مشروعية فَسْخِ نية الحج إلى عمرة؛ ليصير متمتعًا.",
+    "أنَّ هذا الفَسْخَ يتحلل به من العمرة تحللًا كاملًا.",
+    "فهم الصحابة -رضي الله عنهم- أن التحلل المأمور به جزئي وليس بكلي؛ لأنهم يستبعدون إباحة الجماع قبل الذهاب إلى منى.",
+    "مشروعية السؤال عن الشيء المجمل؛ ليتأتى امتثاله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4537",
+   "sentences": [
+    "Jijẹ ofin yiyi aniyan hajj pada si umrah;",
+    "ki o le jẹ ẹni ti n ṣe Tamattu'.",
+    "Pe pẹlu yiyi pada yii ni yoo fi jade kuro ninu umrah patapata.",
+    "Awọn Saabe, Ọlọhun yọnu si wọn, ni oye pe ijade kuro ninu ihram ti a pa wọn laṣẹ rẹ jẹ apa kan, kii ṣe patapata;",
+    "nitori pe wọn ri i bi ohun ti o jinna pe ibalopọ yoo di ẹtọ ṣaaju lilọ si Mina.",
+    "Jijẹ ofin bibeere nipa ohun ti o jẹ akopọ;",
+    "ki a le ri i ṣe."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Jijẹ ofin yiyi aniyan hajj pada si umrah; ki o le jẹ ẹni ti n ṣe Tamattu'.",
+    "Pe pẹlu yiyi pada yii ni yoo fi jade kuro ninu umrah patapata.",
+    "Awọn Saabe, Ọlọhun yọnu si wọn, ni oye pe ijade kuro ninu ihram ti a pa wọn laṣẹ rẹ jẹ apa kan, kii ṣe patapata; nitori pe wọn ri i bi ohun ti o jinna pe ibalopọ yoo di ẹtọ ṣaaju lilọ si Mina.",
+    "Jijẹ ofin bibeere nipa ohun ti o jẹ akopọ; ki a le ri i ṣe."
+   ],
+   "backSentences": [
+    "The legitimacy of changing the intention of Hajj into Umrah;",
+    "so that he becomes one performing Tamattu'.",
+    "By this change he comes out of the Umrah completely.",
+    "The Companions, may Allah be pleased with them, understood that the coming out of ihram they were commanded was partial, not complete;",
+    "because they thought it far that intercourse would be permitted before going to Mina.",
+    "The legitimacy of asking about what is general;",
+    "so that it can be carried out."
+   ],
+   "backTranslation": "The legitimacy of changing the intention of Hajj into Umrah; so that he becomes one performing Tamattu'. By this change he comes out of the Umrah completely. The Companions, may Allah be pleased with them, understood that the coming out of ihram they were commanded was partial, not complete; because they thought it far that intercourse would be permitted before going to Mina. The legitimacy of asking about what is general; so that it can be carried out.",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.ra",
+    "s.sahabah",
+    "s.umrah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4540:sharh",
+   "hadith": "4540",
+   "field": "sharh",
+   "ar": "حَثَّ النبيُّ صلى الله عليه وسلم على الاجتهاد في التماس وتَحرِّي وطلب ليلة القدر بالإكثار من العمل الصالح، وهي أرجى أن تكون في الليالي الوترية من العشر الأواخر من رمضان كل عام، وهي: الحادية والعشرون، والثالثة والعشرون، والخامسة والعشرون، والسابعة والعشرون، والتاسعة والعشرون.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4540",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a gba wa niyanju lati gbiyanju ninu wiwa ati ṣiṣe akitiyan lati ri Laylatul-Qadr nipa ṣiṣe iṣẹ rere lọpọlọpọ, ireti si pọ ju pe yoo wa ni awọn oru ti o jẹ ẹyọkan ninu ọjọ mẹwaa ti o kẹyin ninu Ramadan ni ọdọọdun, awọn ni: oru kọkanlelogun, oru kẹtalelogun, oru karundinlọgbọn, oru kẹtadinlọgbọn, ati oru kọkandinlọgbọn."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a gba wa niyanju lati gbiyanju ninu wiwa ati ṣiṣe akitiyan lati ri Laylatul-Qadr nipa ṣiṣe iṣẹ rere lọpọlọpọ, ireti si pọ ju pe yoo wa ni awọn oru ti o jẹ ẹyọkan ninu ọjọ mẹwaa ti o kẹyin ninu Ramadan ni ọdọọdun, awọn ni: oru kọkanlelogun, oru kẹtalelogun, oru karundinlọgbọn, oru kẹtadinlọgbọn, ati oru kọkandinlọgbọn.",
+   "backSentences": [
+    "The Prophet, may Allah's mercy and honour be upon him, urged striving in seeking, searching for and looking for Laylat al-Qadr by doing many good deeds, and it is most hoped that it is in the odd nights of the last ten nights of Ramadan every year, which are: the twenty-first night, the twenty-third, the twenty-fifth, the twenty-seventh and the twenty-ninth."
+   ],
+   "backTranslation": "The Prophet, may Allah's mercy and honour be upon him, urged striving in seeking, searching for and looking for Laylat al-Qadr by doing many good deeds, and it is most hoped that it is in the odd nights of the last ten nights of Ramadan every year, which are: the twenty-first night, the twenty-third, the twenty-fifth, the twenty-seventh and the twenty-ninth.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4540:benefits",
+   "hadith": "4540",
+   "field": "benefits",
+   "ar": [
+    "فضل ليلة القَدْر والحثّ على تَحَرِّيها.",
+    "من حكمة الله ورحمته أخفى هذه الليلة لِيَجِدَّ الناس في العبادة، طلبًا لها، فيَكثُر ثوابُهم.",
+    "ليلة القَدْر في العشر الأواخر من رمضان، وفي الأوتار منه أرجى.",
+    "ليلة القدر هي إحدى ليالي العشر الأواخر من رمضان، وهي الليلة التي أنزل الله عز وجل فيها القرآن على النبي صلى الله عليه وسلم، وجعل هذه الليلة خيرًا من ألف شهر في بركتها، وعظيم قدرها، وأثر العمل الصالح فيها.",
+    "سميت (ليلة القدْر) بسكون الدال بذلك، إما من الشرف، فيُقال: فلان عظيم القدر، فتكون إضافة الليلة من باب إضافة الشيء إلى صفته، أي الليلة الشريفة، يعني أنها عظيمة القدر شرفًا وفخامة ومكانة إلى آخره، ﴿ إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةٍ مُبَارَكَةٍ ﴾ [الدخان: 3]، وإما من التقدير: فتكون إضافتها إليه من إضافة الظرف إلى ما يحتويه، أي هذه الليلة التي يكون فيها تقدير ما يجري في السنة، ﴿ فِيهَا يُفْرَقُ كُلُّ أَمْرٍ حَكِيمٍ ﴾ [الدخان: 4]."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4540",
+   "sentences": [
+    "Ọla Laylatul-Qadr ati igbaniyanju lati wa a.",
+    "Ninu ọgbọn Ọlọhun ati aanu Rẹ ni pe O fi oru yii pamọ ki awọn eniyan le gbiyanju ninu ijọsin nitori wiwa a, ki ẹsan wọn le pọ.",
+    "Laylatul-Qadr wa ninu ọjọ mẹwaa ti o kẹyin ninu Ramadan, ireti si pọ ju ninu awọn oru ẹyọkan rẹ.",
+    "Laylatul-Qadr jẹ ọkan ninu awọn oru ọjọ mẹwaa ti o kẹyin ninu Ramadan, oun si ni oru ti Ọlọhun ti O gbọnngbọn sọ Kuraani kalẹ ninu rẹ fun Anabi ki ikẹ ati ọla Ọlọhun maa ba a, O si ṣe oru yii ni o loore ju oṣu ẹgbẹrun lọ ninu ibukun rẹ, titobi ipo rẹ, ati ipa iṣẹ rere ninu rẹ.",
+    "Wọn pe e ni «ليلة القدْر», pẹlu sukuun lori lẹta dal, nitori eyi: boya lati inu apọnle, ti a maa n sọ pe: Lagbaja ni ipo nla, nitori naa fifi oru ti i jẹ lati inu fifi nnkan ti iroyin rẹ, iyẹn ni oru alapọnle, itumọ rẹ ni pe o ni ipo nla ni apọnle, iyi ati aaye ati bẹẹ bẹẹ lọ, (innā anzalnāhu fī laylatin mubārakah) [44:3]; tabi lati inu kadara: nitori naa fifi ti i jẹ lati inu fifi aaye ti ohun ti o wa ninu rẹ, iyẹn ni oru yii ti kadara ohun ti yoo ṣẹlẹ ninu ọdun maa n waye ninu rẹ, \"Nínú òru náà ni wọ́n ti máa yanjú gbogbo ọ̀rọ̀ tí kò níí tàsé (lórí ẹ̀dá).\" [44:4]."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Ọla Laylatul-Qadr ati igbaniyanju lati wa a.",
+    "Ninu ọgbọn Ọlọhun ati aanu Rẹ ni pe O fi oru yii pamọ ki awọn eniyan le gbiyanju ninu ijọsin nitori wiwa a, ki ẹsan wọn le pọ.",
+    "Laylatul-Qadr wa ninu ọjọ mẹwaa ti o kẹyin ninu Ramadan, ireti si pọ ju ninu awọn oru ẹyọkan rẹ.",
+    "Laylatul-Qadr jẹ ọkan ninu awọn oru ọjọ mẹwaa ti o kẹyin ninu Ramadan, oun si ni oru ti Ọlọhun ti O gbọnngbọn sọ Kuraani kalẹ ninu rẹ fun Anabi ki ikẹ ati ọla Ọlọhun maa ba a, O si ṣe oru yii ni o loore ju oṣu ẹgbẹrun lọ ninu ibukun rẹ, titobi ipo rẹ, ati ipa iṣẹ rere ninu rẹ.",
+    "Wọn pe e ni «ليلة القدْر», pẹlu sukuun lori lẹta dal, nitori eyi: boya lati inu apọnle, ti a maa n sọ pe: Lagbaja ni ipo nla, nitori naa fifi oru ti i jẹ lati inu fifi nnkan ti iroyin rẹ, iyẹn ni oru alapọnle, itumọ rẹ ni pe o ni ipo nla ni apọnle, iyi ati aaye ati bẹẹ bẹẹ lọ, (innā anzalnāhu fī laylatin mubārakah) [44:3]; tabi lati inu kadara: nitori naa fifi ti i jẹ lati inu fifi aaye ti ohun ti o wa ninu rẹ, iyẹn ni oru yii ti kadara ohun ti yoo ṣẹlẹ ninu ọdun maa n waye ninu rẹ, \"Nínú òru náà ni wọ́n ti máa yanjú gbogbo ọ̀rọ̀ tí kò níí tàsé (lórí ẹ̀dá).\" [44:4]."
+   ],
+   "backSentences": [
+    "The merit of Laylat al-Qadr and the urging to seek it.",
+    "Of the wisdom of Allah and His mercy is that He hid this night so that people strive in worship seeking it, and their reward grows much.",
+    "Laylat al-Qadr is in the last ten nights of Ramadan, and it is most hoped for in its odd nights.",
+    "Laylat al-Qadr is one of the nights of the last ten of Ramadan, and it is the night in which Allah, mighty and majestic, sent down the Quran to the Prophet, may Allah's mercy and honour be upon him, and He made this night better than a thousand months in its blessing, the greatness of its standing and the effect of good deeds in it.",
+    "It was named «ليلة القدْر», with the letter dal unvoweled, for this: either from honour, as it is said: so-and-so is of great standing, so joining 'night' to it is joining a thing to its attribute, that is, the honoured night, meaning that it is of great standing in honour, dignity and rank and so on, (innā anzalnāhu fī laylatin mubārakah) [44:3]; or from decreeing: so joining it is joining a time to what it holds, that is, this night in which the decreeing of what happens in the year takes place, \"Therein every wise matter is made distinct\" [44:4]."
+   ],
+   "backTranslation": "The merit of Laylat al-Qadr and the urging to seek it. Of the wisdom of Allah and His mercy is that He hid this night so that people strive in worship seeking it, and their reward grows much. Laylat al-Qadr is in the last ten nights of Ramadan, and it is most hoped for in its odd nights. Laylat al-Qadr is one of the nights of the last ten of Ramadan, and it is the night in which Allah, mighty and majestic, sent down the Quran to the Prophet, may Allah's mercy and honour be upon him, and He made this night better than a thousand months in its blessing, the greatness of its standing and the effect of good deeds in it. It was named «ليلة القدْر», with the letter dal unvoweled, for this: either from honour, as it is said: so-and-so is of great standing, so joining 'night' to it is joining a thing to its attribute, that is, the honoured night, meaning that it is of great standing in honour, dignity and rank and so on, (innā anzalnāhu fī laylatin mubārakah) [44:3]; or from decreeing: so joining it is joining a time to what it holds, that is, this night in which the decreeing of what happens in the year takes place, \"Therein every wise matter is made distinct\" [44:4].",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.ibadah",
+    "s.nabi",
+    "s.quran",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ليلة القدْر"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةٍ مُبَارَكَةٍ",
+     "sura": 44,
+     "aya": 3,
+     "whole": false,
+     "translit": "innā anzalnāhu fī laylatin mubārakah"
+    },
+    {
+     "ar": "فِيهَا يُفْرَقُ كُلُّ أَمْرٍ حَكِيمٍ",
+     "sura": 44,
+     "aya": 4,
+     "whole": true,
+     "sourceKey": "yoruba_mikail",
+     "source": "QuranEnc",
+     "text": "Nínú òru náà ni wọ́n ti máa yanjú gbogbo ọ̀rọ̀ tí kò níí tàsé (lórí ẹ̀dá)."
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here means the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4543:sharh",
+   "hadith": "4543",
+   "field": "sharh",
+   "ar": "في هذا الحديث تخبر عائشة رضي الله عنها أن النبي صلى الله عليه وسلم أمر بقتل خمس من الدواب كلهن يتصف بالفسق، سواء في الحِل أو الحرم، ثم بين تلك الخمس بقوله: الغُرابُ والحِدَأَةُ، وَالعَقْرَبُ، وَالفَأْرَةُ، والكلب العَقُورُ. \nفهذه خمسة أنواع من الحيوانات، وصفت بالفسق، وهو خروجها بطبعها عن سائر الحيوانات، بالتعدي والأذى.\nونبه بها معدودة، لاختلاف أذاها، فيلحق بها ماشاكلها في فسقها من سائر الحيوانات، فتقتل لأذيتها واعتدائها، فإن الحرم لا يجيرها والإحرام لا يعيذها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4543",
+   "sentences": [
+    "Ninu hadiisi yii, Aisha, Ọlọhun yọnu si i, n fun wa niroyin pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a pa a laṣẹ pe ki a pa marun ninu awọn ẹranko, gbogbo wọn ni wọn ni iroyin ibajẹ (fisq), yala ni ita ilẹ ọwọ (hill) tabi ninu ilẹ ọwọ (Haram), lẹyin naa o ṣalaye awọn marun naa pẹlu ọrọ rẹ pe: «الغُرابُ والحِدَأَةُ، وَالعَقْرَبُ، وَالفَأْرَةُ، والكلب العَقُورُ».",
+    "Iwọnyi ni oriṣi ẹranko marun ti a ṣe iroyin wọn pẹlu ibajẹ, oun ni bi wọn ṣe yapa kuro ninu awọn ẹranko yooku nipa iwa wọn, pẹlu itayọ ati inira.",
+    "O si tọka si wọn ni kika, nitori iyatọ inira wọn, nitori naa a o so ohun ti o jọ wọn ninu ibajẹ wọn ninu awọn ẹranko yooku mọ wọn, a o si pa wọn nitori inira ati itayọ wọn, nitori ilẹ ọwọ ko daabo bo wọn, ihram ko si fun wọn ni aabo."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "Ninu hadiisi yii, Aisha, Ọlọhun yọnu si i, n fun wa niroyin pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a pa a laṣẹ pe ki a pa marun ninu awọn ẹranko, gbogbo wọn ni wọn ni iroyin ibajẹ (fisq), yala ni ita ilẹ ọwọ (hill) tabi ninu ilẹ ọwọ (Haram), lẹyin naa o ṣalaye awọn marun naa pẹlu ọrọ rẹ pe: «الغُرابُ والحِدَأَةُ، وَالعَقْرَبُ، وَالفَأْرَةُ، والكلب العَقُورُ».\n\nIwọnyi ni oriṣi ẹranko marun ti a ṣe iroyin wọn pẹlu ibajẹ, oun ni bi wọn ṣe yapa kuro ninu awọn ẹranko yooku nipa iwa wọn, pẹlu itayọ ati inira.\n\nO si tọka si wọn ni kika, nitori iyatọ inira wọn, nitori naa a o so ohun ti o jọ wọn ninu ibajẹ wọn ninu awọn ẹranko yooku mọ wọn, a o si pa wọn nitori inira ati itayọ wọn, nitori ilẹ ọwọ ko daabo bo wọn, ihram ko si fun wọn ni aabo.",
+   "backSentences": [
+    "In this hadith Aisha, may Allah be pleased with her, tells that the Prophet (may Allah's mercy and honour be upon him) commanded the killing of five of the animals, all of which are described as wicked (fisq), whether outside the sacred precinct (al-hill) or inside it (al-Haram), then he named those five with his words: «الغُرابُ والحِدَأَةُ، وَالعَقْرَبُ، وَالفَأْرَةُ، والكلب العَقُورُ».",
+    "These are five kinds of animals described as wicked, which is their departing by their nature from the other animals by aggression and harm.",
+    "He pointed to them by count because their harm differs, so whatever resembles them in their wickedness among the other animals is joined to them, and they are killed for their harm and aggression, for the sacred precinct does not protect them and ihram does not shelter them."
+   ],
+   "backTranslation": "In this hadith Aisha, may Allah be pleased with her, tells that the Prophet (may Allah's mercy and honour be upon him) commanded the killing of five of the animals, all of which are described as wicked (fisq), whether outside the sacred precinct (al-hill) or inside it (al-Haram), then he named those five with his words: «الغُرابُ والحِدَأَةُ، وَالعَقْرَبُ، وَالفَأْرَةُ، والكلب العَقُورُ». These are five kinds of animals described as wicked, which is their departing by their nature from the other animals by aggression and harm. He pointed to them by count because their harm differs, so whatever resembles them in their wickedness among the other animals is joined to them, and they are killed for their harm and aggression, for the sacred precinct does not protect them and ihram does not shelter them.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "الغُرابُ والحِدَأَةُ، وَالعَقْرَبُ، وَالفَأْرَةُ، والكلب العَقُورُ"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4543:benefits",
+   "hadith": "4543",
+   "field": "benefits",
+   "ar": [
+    "مشروعية قتل هذه الدَّوَابُّ الخمسِ في الحِلِّ والحرم، للمُحل والمُحرم.",
+    "جواز قتل كل ما شابهها في طبعها من الأذية.",
+    "جواز قتلها ولو كانت صغيرة اعتبارا بمآلها.",
+    "محاربة الإسلام للأذى والعدوان، حتى في البهائم.",
+    "كمال التشريع الإسلامي، حيث طلب القضاء على ذوي الفساد والإفساد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4543",
+   "sentences": [
+    "Jijẹ ofin pipa awọn ẹranko marun yii ni ita ilẹ ọwọ ati ninu ilẹ ọwọ, fun ẹni ti ko si ninu ihram ati ẹni ti o wa ninu ihram.",
+    "Ẹtọ pipa gbogbo ohun ti o jọ wọn ninu iwa inira.",
+    "Ẹtọ pipa wọn koda ti wọn ba kere, ni wiwo ohun ti wọn yoo da.",
+    "Bi Isilaamu ṣe n gbogun ti inira ati itayọ, koda ninu awọn ẹranko.",
+    "Pipe ofin Isilaamu, nibi ti o ti beere fun fifopin si awọn alaburu ati awọn ti n da ibajẹ silẹ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Jijẹ ofin pipa awọn ẹranko marun yii ni ita ilẹ ọwọ ati ninu ilẹ ọwọ, fun ẹni ti ko si ninu ihram ati ẹni ti o wa ninu ihram.",
+    "Ẹtọ pipa gbogbo ohun ti o jọ wọn ninu iwa inira.",
+    "Ẹtọ pipa wọn koda ti wọn ba kere, ni wiwo ohun ti wọn yoo da.",
+    "Bi Isilaamu ṣe n gbogun ti inira ati itayọ, koda ninu awọn ẹranko.",
+    "Pipe ofin Isilaamu, nibi ti o ti beere fun fifopin si awọn alaburu ati awọn ti n da ibajẹ silẹ."
+   ],
+   "backSentences": [
+    "The legitimacy of killing these five animals outside the sacred precinct and inside it, for the one not in ihram and the one in ihram.",
+    "The permissibility of killing everything that resembles them in its harmful nature.",
+    "The permissibility of killing them even if they are small, considering what they will become.",
+    "Islam's fight against harm and aggression, even among animals.",
+    "The perfection of the Islamic law, in that it asked for an end to those of corruption and those who spread corruption."
+   ],
+   "backTranslation": "The legitimacy of killing these five animals outside the sacred precinct and inside it, for the one not in ihram and the one in ihram. The permissibility of killing everything that resembles them in its harmful nature. The permissibility of killing them even if they are small, considering what they will become. Islam's fight against harm and aggression, even among animals. The perfection of the Islamic law, in that it asked for an end to those of corruption and those who spread corruption.",
+   "glossaryTerms": [
+    "s.islam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -22476,6 +23045,10 @@
   {
    "id": "4521:benefits",
    "reason": "Sentence 7 quotes, in curly brackets after «لرواية ابن عباس المُطلَقة، وهي آخر روايات مسلم السابقة», «لا تسافر امرأة إلا مع ذي محرم» (the checker took it for an ayah it could not locate): Ibn Abbas's narration in Muslim, in no HadeethEnc Arabic text of our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37 and the coordinator's ruling (other-narration words): left out; 4521:sharh translated. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4535:benefits",
+   "reason": "Benefit 4 gives, in Ibn Hajar's words on the tashahhud, «ثم لِيَتَخَيَّر مِن المسألة والثناء ما شاء»: HadeethEnc 3096 (Ibn Mas'ud's tashahhud, «ثم يتخير من المسألة ما شاء») quoted with words changed («لِيَتَخَيَّر», «والثناء» added); the checker gives no note on it (unquoted); a numbered hadith quoted with changed words (the coordinator's ruling: left out, neither kept nor translated); translating it would translate a hadith (CLAUDE.md §1); decision 37: left out; 4535:sharh translated. Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
