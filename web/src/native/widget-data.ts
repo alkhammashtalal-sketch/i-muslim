@@ -42,6 +42,9 @@ import { ayahMeaning, nameWidgetDays, salafWidgetDays, type WidgetMeaning, type 
 import { SKY_OF, type SkyState } from '../v2/home/sky-state'
 import { deviceStorage } from '../storage/device'
 import { isFridayYmd, sunanLine, sunanRowLabel, sunanRowName, type SunanPart } from '../v2/daily/sunan'
+import { cardHijri, occasionWhen } from '../v2/home/occasions'
+import { HOME } from '../v2/home/strings'
+import { buildMore, type WidgetMore } from './widget-more'
 
 
 /** The Complex's Uthmanic text of an ayah and its sura's title, from the Complex's file the app carries (add-on
@@ -88,6 +91,9 @@ export type WidgetDay = {
   /** The date card's sky through the day (add-on 0071-add16): each state from its moment on, night from midnight, then
    *  fajr, morning (sunrise), dhuhr, asr, maghrib, and night again at isha. Empty with no place. */
   sky: WidgetSky[]
+  /** The date card's occasion line (add-on 0071-add13 §3) for this day: «الأيام البيض · بعد يومين»; absent when
+   *  there is none, and in a file written before 1.3.1 (the widget «اليوم», add-on 0072-add246 §2). */
+  occasion?: string
 }
 export type WidgetSky = { state: SkyState; at: number }
 export type WidgetTasbih = { steps: { zikr: string; target: number }[]; step: number; n: number; after: boolean; total: number; day: string; digits: string; changedByWidget?: boolean }
@@ -112,6 +118,8 @@ export type WidgetData = {
   nameDays: WidgetNameDay[]
   /** «من أقوال السلف» from today on, by the Riyadh date, Arabic in every interface (add-on 0072-add10 §2). */
   salafDays: WidgetSalafDay[]
+  /** The widgets added in 1.3.1 (add-on 0072-add246; widget-more.ts). */
+  more?: WidgetMore
 }
 type AdhkarPart = { title: string; progress: string; none: string; fraction: number; url: string }
 export type MawaqifButton = { id: string; name: string; url: string }
@@ -268,6 +276,7 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
       gregorian: gregorianText(noon, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, tz),
       gregorianShort: gregorianText(noon, lang, { weekday: 'long', day: 'numeric', month: 'long' }, tz),
       hijri: { day: disc?.day ?? '', month: disc?.month ?? '', year: disc?.year ?? '', text: disc?.full ?? '' },
+      ...occasionOf(lang, noon, hijriOffset),
       times,
       ayah: before.get(date)?.ayah ?? null,
       hadith: hadiths.has(date) ? (hadiths.get(date) ?? null) : (before.get(date)?.hadith ?? null),
@@ -319,6 +328,7 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
   }
 
   const { midnight: _m, lastThird: _l, morning, evening, of: _o, allAdhkar: _a, sunan: _s, names, ...labels } = w
+  const more = await buildMore(now, lang, content, place, days, hijriOffset).catch(() => undefined)
   return {
     v: 1,
     lang,
@@ -331,6 +341,19 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
     adhkar: { day: tasbihToday(), morning: part(morning, 'morning'), evening: part(evening, 'evening') },
     nameDays,
     salafDays,
+    ...(more && { more }),
+  }
+}
+
+/** The day card's occasion line for a day (DayCard.tsx): the occasion that begins that day, else the next one, and
+ *  how far it is, in the interface language. None where the Hijri calendar cannot be read. */
+export function occasionOf(lang: Lang, noon: Date, offset: number): { occasion?: string } {
+  try {
+    const occ = cardHijri(lang, noon, offset).occasion
+    const s = (HOME[lang] ?? HOME.en).occ
+    return occ ? { occasion: `${s.names[occ.occasion.key]} · ${occasionWhen(occ.days, s, lang)}` } : {}
+  } catch {
+    return {}
   }
 }
 

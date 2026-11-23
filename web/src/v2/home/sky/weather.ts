@@ -129,3 +129,20 @@ export function weatherNow(lat: number, lng: number, now = new Date(), onFresh?:
   }
   return hourOf(s, lat, lng, now)
 }
+
+/** The hours kept for this place from an hour before `now` up to `ahead` hours after it, each with its state and
+ *  temperature, and when they were fetched: what the iOS widget «اليوم» shows before (or without) its own request
+ *  (add-on 0072-add246 §2; native/widget-more.ts). Reads the device's copy only; never fetches. Pure on its input. */
+export function hoursOf(s: Stored | null, lat: number, lng: number, now: number, ahead = 36): { fetched: number; hours: { at: number; state: Weather; temp: number | null }[] } | null {
+  if (!s || !samePlace(s, lat, lng)) return null
+  const hours: { at: number; state: Weather; temp: number | null }[] = []
+  for (let i = 0; i < s.time.length; i++) {
+    const at = Date.parse(`${s.time[i]}:00Z`)
+    if (!Number.isFinite(at) || at < now - HOUR || at > now + ahead * HOUR) continue
+    const t = s.temp?.[i]
+    hours.push({ at, state: weatherOf(s.cloud[i], s.precip[i], s.code[i]), temp: typeof t === 'number' && Number.isFinite(t) ? t : null })
+  }
+  return hours.length ? { fetched: s.fetched, hours } : null
+}
+/** hoursOf on the device's copy. */
+export const keptHours = (lat: number, lng: number, now = Date.now()) => hoursOf(read(), lat, lng, now)
