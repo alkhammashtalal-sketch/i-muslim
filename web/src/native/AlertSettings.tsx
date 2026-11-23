@@ -3,7 +3,8 @@
 // fasting days, the Name of the day; all off by default, reminders.ts), and last the gentle reminders of the calendar's
 // seasons (add-on 0072-add160 §ب10, occasions.ts: one switch, off by default, and a switch for each season under it).
 // After the Name of the day, the gentle reminder of the day's wird (add-on 0072-add174 §4, wird-reminder.ts): off by
-// default, the prayer it follows and the minutes after it once on, the same words every day. Shown inside the app only (SettingsSheet, behind isNative()); its device code
+// default, the prayer it follows and the minutes after it once on, the same words every day. Last, «قصة وفائدة» (add-on
+// 0072-add246 §4, StorySettings.tsx): off by default, its time, frequency and types once on. Shown inside the app only (SettingsSheet, behind isNative()); its device code
 // is imported when used, so the web bundle never runs it. The permission is asked only from a tap that turns a
 // reminder on (notify.ts applyLocal), as the bells do.
 import { useEffect, useState } from 'react'
@@ -26,6 +27,7 @@ import { silentLine } from './adhan-sheet'
 import { ADHAN_SHEET_TEXT } from './adhan-sheet-strings'
 import { WIRD_MINUTES, WIRD_PRAYERS, type WirdReminder } from './wird-reminder'
 import { WIRD_REMINDER_TEXT } from './wird-reminder-strings'
+import { StorySettings } from './StorySettings'
 
 export function AlertSettings({ lang }: { lang: Lang }) {
   const t = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
@@ -333,6 +335,7 @@ export function AlertSettings({ lang }: { lang: Lang }) {
           })}
         {occ.on && <p className="v2-set-hint">{ot.others}</p>}
       </div>
+      <StorySettings lang={lang} />
       {msg && (
         <p className="v2-set-hint" role="status">
           {msg}

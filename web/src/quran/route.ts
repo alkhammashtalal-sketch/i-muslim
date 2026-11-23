@@ -34,8 +34,11 @@ export function parseRoute(rawPath: string): Route {
   // «اسم من أسماء الله»: the name's page (add-on 0072-add1), /today/name for the day's, /today/name/<n> for entry n.
   // …and /today/name/<n>/share, that page with its share image open (the widget's «شارك», add-on 0072-add10 §1).
   if (/^\/today\/name\/\d{1,3}(\/share)?\/?$/.test(pathname)) return { view: 'today', tool: 'name' }
-  // «من أقوال السلف»: /today/salaf/<n>/share, the saying with its share image open (the widget's «شارك», 0072-add10 §2).
-  if (/^\/today\/salaf\/\d{1,3}\/share\/?$/.test(pathname)) return { view: 'today', tool: 'salaf' }
+  // «من أقوال السلف»: /today/salaf/<n>/share, the saying with its share image open (the widget's «شارك», 0072-add10 §2);
+  // /today/salaf/<n>, the saying alone (a «قصة وفائدة» notification's tap, add-on 0072-add246 §4.3).
+  if (/^\/today\/salaf\/\d{1,3}(\/share)?\/?$/.test(pathname)) return { view: 'today', tool: 'salaf' }
+  // «الحديث القدسي»: /today/qudsi/<n>, the book's hadith n whole (a «قصة وفائدة» notification's tap, add-on 0072-add246 §4.3).
+  if (/^\/today\/qudsi\/\d{1,3}\/?$/.test(pathname)) return { view: 'today', tool: 'qudsi' }
   // An optional reminder's page (add-on 0072-add30 §5): /today/reminder/friday, …/fastBid, …/fastMonThu, …/nameDay.
   if (/^\/today\/reminder\/[a-zA-Z]{3,12}\/?$/.test(pathname)) return { view: 'today', tool: 'reminder' }
   // «علّمني» lessons (add-on 0072): /today/lesson/prayer, /today/lesson/wudu (web/src/lessons/registry.ts).

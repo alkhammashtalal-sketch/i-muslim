@@ -7,6 +7,7 @@ import { readExtra, type ExtraReminders } from './reminders'
 import { readPre, type PreAlert } from './pre-prayer'
 import { readOccasions, type OccasionPrefs } from './occasions'
 import { readWird, type WirdReminder } from './wird-reminder'
+import { readStory, type StoryPrefs } from './story-notif'
 
 const KEY = 'muslim.adhkarReminders.v1'
 
@@ -92,5 +93,23 @@ export function loadWirdReminder(): WirdReminder {
 export function saveWirdReminder(p: WirdReminder) {
   try {
     deviceStorage.setItem(WIRD_KEY, JSON.stringify(p))
+  } catch {}
+}
+
+// «قصة وفائدة» (add-on 0072-add246 §4, story-notif.ts), on the device only, off by default: the switch, the time, the
+// frequency, the types and the day it was switched on.
+const STORY_KEY = 'muslim.storyNotif.v1'
+
+export function loadStoryPrefs(): StoryPrefs {
+  try {
+    return readStory(JSON.parse(deviceStorage.getItem(STORY_KEY) ?? '{}') as Partial<StoryPrefs>)
+  } catch {
+    return readStory(null)
+  }
+}
+
+export function saveStoryPrefs(p: StoryPrefs) {
+  try {
+    deviceStorage.setItem(STORY_KEY, JSON.stringify(p))
   } catch {}
 }

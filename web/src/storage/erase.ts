@@ -97,6 +97,7 @@ export const ALERT_KEYS: readonly string[] = [
   'muslim.occasions.v1',
   'muslim.preAlert.v1',
   'muslim.push.v1',
+  'muslim.storyNotif.v1', // «قصة وفائدة» (add-on 0072-add246 §4, native/alert-prefs.ts)
   'muslim.wirdReminder.v1',
 ]
 /** Never erased here: the downloads' lists (the files themselves are removed from «التنزيلات»), and when this device

@@ -18,6 +18,7 @@ import { ReminderPage } from './reminders/ReminderPage'
 import { RamadanPage } from './ramadan/RamadanPage'
 import { FiveMinutesScreen, FortyScreen, SelfTestScreen, WirdPlanScreen } from '../wird/wird-lazy'
 import { NewMuslimScreen } from '../../starter/new-muslim/lazy'
+import { QudsiPage } from '../home/qudsi/QudsiPage'
 
 export const TODAY_SCREENS: Record<string, ComponentType> = {
   times: PrayerTimes,
@@ -29,7 +30,8 @@ export const TODAY_SCREENS: Record<string, ComponentType> = {
   translations: AboutTranslationsScreen, // «عن الترجمات» at /today/translations (add-on 0072-add160 §ج5), from «المصادر والشكر»
   mawaqif: Mawaqif, // at /mawaqif… (reply 0050), shown once its table is reviewed
   name: NamePage, // «اسم من أسماء الله» at /today/name and /today/name/<n> (add-on 0072-add1), …/share (0072-add10)
-  salaf: SalafPage, // «من أقوال السلف» at /today/salaf/<n>/share (add-on 0072-add10 §2)
+  salaf: SalafPage, // «من أقوال السلف» at /today/salaf/<n>/share (add-on 0072-add10 §2) and /today/salaf/<n> (0072-add246 §4)
+  qudsi: QudsiPage, // «الحديث القدسي» at /today/qudsi/<n> (a «قصة وفائدة» notification, add-on 0072-add246 §4)
   lesson: LessonScreen, // «علّمني» lessons at /today/lesson/<id> (add-on 0072; web/src/lessons)
   reminder: ReminderPage, // an optional reminder's page at /today/reminder/<kind> (add-on 0072-add30 §5)
   ramadan: RamadanPage, // «رمضان» at /today/ramadan and imuslim://today/ramadan (add-on 0072-add34 §ب8)
