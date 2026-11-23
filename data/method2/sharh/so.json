@@ -19073,6 +19073,577 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4177:sharh",
+   "hadith": "4177",
+   "field": "sharh",
+   "ar": "بَيَّنَ النبيُّ صلى الله عليه وسلم الفَرقَ بَيْن الذي يذكر الله تعالى وبين مَن لا يذكره، وأنه مثل الفرق بين الحي والميت في نفعه وحسن مظهره، فمَثَلُ الذي يذكر ربه مثل الحي الذي ظاهِرُه مُتَزَيِّن بنور الحياة، وباطنه بنور المعرفة، وفيه النفع، ومثل الذي لا يذكر الله مثل الميت الذي ظاهره عاطل، وباطنه باطل، وليس فيه نفع. \n\nوكذلك البيت يوصف بالحي إن كان ساكنوه يذكرون الله، وإلا فهو بيت ميت لخمول ساكنيه عن ذكر الله؛ وإن أطلق الحي والميت في وصف البيت إنما يراد به ساكن البيت.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4177",
+   "sentences": [
+    "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu caddeeyay farqiga u dhexeeya qofka xusa Ilaahay ee sarreeya iyo qofka aan xusin, iyo inuu la mid yahay farqiga u dhexeeya qofka nool iyo qofka dhintay xagga waxtarkiisa iyo quruxda muuqaalkiisa; tusaalaha qofka xusa Rabbigiis waa sida qofka nool oo dibaddiisu ku qurxoon tahay nuurka nolosha, gudihiisuna ku qurxoon yahay nuurka aqoonta, waxtarna leh; tusaalaha qofka aan xusin Ilaahay waa sida qofka dhintay oo dibaddiisu madhan tahay, gudihiisuna baadil yahay, oo aan waxtar lahayn.",
+    "Sidoo kale guriga waxaa lagu tilmaamaa nool haddii dadka deggani ay xusaan Ilaahay, haddii kalese waa guri dhintay, maadaama dadka deggani ka caajiseen xuska Ilaahay;",
+    "haddii nool iyo dhintay lagu sheego sifada guriga, waxaa kaliya loola jeedaa dadka guriga deggan."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu caddeeyay farqiga u dhexeeya qofka xusa Ilaahay ee sarreeya iyo qofka aan xusin, iyo inuu la mid yahay farqiga u dhexeeya qofka nool iyo qofka dhintay xagga waxtarkiisa iyo quruxda muuqaalkiisa; tusaalaha qofka xusa Rabbigiis waa sida qofka nool oo dibaddiisu ku qurxoon tahay nuurka nolosha, gudihiisuna ku qurxoon yahay nuurka aqoonta, waxtarna leh; tusaalaha qofka aan xusin Ilaahay waa sida qofka dhintay oo dibaddiisu madhan tahay, gudihiisuna baadil yahay, oo aan waxtar lahayn.\n\nSidoo kale guriga waxaa lagu tilmaamaa nool haddii dadka deggani ay xusaan Ilaahay, haddii kalese waa guri dhintay, maadaama dadka deggani ka caajiseen xuska Ilaahay; haddii nool iyo dhintay lagu sheego sifada guriga, waxaa kaliya loola jeedaa dadka guriga deggan.",
+   "backSentences": [
+    "The Prophet, peace and mercy of Allah be upon him, made clear the difference between the one who remembers Allah the Exalted and the one who does not remember Him, and that it is like the difference between the living and the dead in his benefit and the beauty of his appearance; the likeness of the one who remembers his Lord is like the living one whose outside is adorned with the light of life, and whose inside is adorned with the light of knowledge, and who has benefit; the likeness of the one who does not remember Allah is like the dead one whose outside is bare and whose inside is void, and who has no benefit.",
+    "Likewise the house is described as living if its dwellers remember Allah, otherwise it is a dead house, because its dwellers have slackened from the remembrance of Allah;",
+    "if living and dead are used in describing the house, what is meant is only the people who dwell in the house."
+   ],
+   "backTranslation": "The Prophet, peace and mercy of Allah be upon him, made clear the difference between the one who remembers Allah the Exalted and the one who does not remember Him, and that it is like the difference between the living and the dead in his benefit and the beauty of his appearance; the likeness of the one who remembers his Lord is like the living one whose outside is adorned with the light of life, and whose inside is adorned with the light of knowledge, and who has benefit; the likeness of the one who does not remember Allah is like the dead one whose outside is bare and whose inside is void, and who has no benefit. Likewise the house is described as living if its dwellers remember Allah, otherwise it is a dead house, because its dwellers have slackened from the remembrance of Allah; if living and dead are used in describing the house, what is meant is only the people who dwell in the house.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4177:benefits",
+   "hadith": "4177",
+   "field": "benefits",
+   "ar": [
+    "الحث على ذكر الله والتحذير من الغفلة عنه.",
+    "الذكر حياة الروح كما أن الروح حياة الجسد.",
+    "من هدي النبي صلى الله عليه وسلم ضرب الأمثال لتقريب المعاني.",
+    "قال النووي: فيه الندب إلى ذكر الله تعالى في البيت، وأنه لا يخلى من الذكر.",
+    "قال النووي: وفيه أن طول العمر في الطاعة فضيلة وإن كان الميت ينتقل إلى خير؛ لأن الحي يَسْتَلْحِقُ به ويزيد عليه بما يفعله من الطاعات."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4177",
+   "sentences": [
+    "Ku boorrinta xuska Ilaahay iyo ka digidda ka halmaamiddiisa.",
+    "Nolosha ruuxdu waa dikriga, sida ruuxdu ay u tahay nolosha jirka.",
+    "Waxaa ka mid ah hanuunka Nabiga nabadgelyo iyo naxariis Allaha siiyee soo qaadista tusaalooyin si loo dhoweeyo macnayaasha.",
+    "An-Nawawi wuxuu yiri: waxaa ku jira in la jeclaysto xuska Ilaahay ee sarreeya guriga dhexdiisa, iyo in aan laga madhin dikriga.",
+    "An-Nawawi wuxuu kale oo yiri: waxaa ku jira in cimri dheer oo ku jira adeecid ay tahay fadiilad, xitaa haddii qofka dhintay u guuro khayr;",
+    "maxaa yeelay qofka nooli wuu la gaaraa, wuuna uga badiyaa camalada adeecidda ah ee uu sameeyo."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Ku boorrinta xuska Ilaahay iyo ka digidda ka halmaamiddiisa.",
+    "Nolosha ruuxdu waa dikriga, sida ruuxdu ay u tahay nolosha jirka.",
+    "Waxaa ka mid ah hanuunka Nabiga nabadgelyo iyo naxariis Allaha siiyee soo qaadista tusaalooyin si loo dhoweeyo macnayaasha.",
+    "An-Nawawi wuxuu yiri: waxaa ku jira in la jeclaysto xuska Ilaahay ee sarreeya guriga dhexdiisa, iyo in aan laga madhin dikriga.",
+    "An-Nawawi wuxuu kale oo yiri: waxaa ku jira in cimri dheer oo ku jira adeecid ay tahay fadiilad, xitaa haddii qofka dhintay u guuro khayr; maxaa yeelay qofka nooli wuu la gaaraa, wuuna uga badiyaa camalada adeecidda ah ee uu sameeyo."
+   ],
+   "backSentences": [
+    "Urging the remembrance of Allah and warning against heedlessness of Him.",
+    "The life of the soul is dhikr, just as the soul is the life of the body.",
+    "Among the guidance of the Prophet, peace and mercy of Allah be upon him, is giving examples to bring the meanings near.",
+    "Al-Nawawi said: in it is the recommendation of the remembrance of Allah the Exalted in the house, and that it is not left empty of dhikr.",
+    "Al-Nawawi also said: in it is that a long life spent in obedience is a merit, even if the dead person moves on to good;",
+    "because the living one catches up with him and surpasses him by the acts of obedience he does."
+   ],
+   "backTranslation": "Urging the remembrance of Allah and warning against heedlessness of Him. The life of the soul is dhikr, just as the soul is the life of the body. Among the guidance of the Prophet, peace and mercy of Allah be upon him, is giving examples to bring the meanings near. Al-Nawawi said: in it is the recommendation of the remembrance of Allah the Exalted in the house, and that it is not left empty of dhikr. Al-Nawawi also said: in it is that a long life spent in obedience is a merit, even if the dead person moves on to good; because the living one catches up with him and surpasses him by the acts of obedience he does.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4178:sharh",
+   "hadith": "4178",
+   "field": "sharh",
+   "ar": "يخبرنا جابر رضي الله عنه أن النبي صلى الله عليه وسلم مرَّ في السوق بجدي أسك، والجدي من صغار الماعز، وهو أسك: أي مقطوع الأذنين، فأخذه النبي -عليه الصلاة والسلام- ورفعه وقال: هل أحد منكم يريده بدرهم؟\" قالوا: يا رسول الله، ما نريده بشيء قال: هل أحد منكم يود أن يكون له؟ قالوا: لا. قال: إن الدنيا أهون عند الله تعالى من هذا الجدي.\nأراد النبي صلى الله عليه وسلم أن يبين لأصحابه ولأمته من بعده أن الدنيا أهون وأحقر عند الله تعالى من هذا الجدي الأسك الميت، التي ترغب عنه النفوس السليمة، فهذا حال الدنيا بالنسبة للآخرة، لا قيمة لها عند الله ولا تزن جناح بعوضة، كما في حديث سهل بن سعد رضي الله عنه عن النبي -صلى الله عليه وسلم-: (لو كانت الدنيا تعدل عند الله جناح بعوضة، ما سقى كافرا منها شربة ماء). رواه الترمذي.\nوأراد النبي صلى الله عليه وسلم أن يحث أصحابه وأمته من بعده على أن يجعلوا الدنيا وسيلة إلى الوصول إلى مراد الله، لا أن تكون غايتهم ومقصدهم، فإن في ذلك هلاكهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4178",
+   "sentences": [
+    "Jaabir, Allaha ka raali ahaadee, wuxuu noo sheegayaa in Nabiga nabadgelyo iyo naxariis Allaha siiyee uu suuqa ku dul maray ri' yar oo dhegaha laga gooyay; ri'da yari waa waxa yar ee riyaha, asakkna waxaa loola jeedaa mid labada dhegood laga gooyay; Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuu qabsaday, kor buu u qaaday wuxuuna yiri: Midkiin ma doonayaa inuu ku qaato hal dirham? Waxay yiraahdeen: Rasuulka Ilaahayow, ma doonayno wax kasta oo lagu siiyo; Nabigu wuxuu yiri: Midkiin ma jeclaan lahaa inay isaga u ahaato?",
+    "Asxaabtu waxay yiraahdeen: Maya.",
+    "Nabigu wuxuu yiri: aduunka ayaa Ilaahay ee sarreeya agtiisa ka liita ri'dan yar.",
+    "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu doonayay inuu u caddeeyo asxaabtiisa iyo ummadda isaga ka dambaysa in aduunka ayaa Ilaahay ee sarreeya agtiisa ka liita kana yar ri'dan yar ee dhegaha laga gooyay ee dhimatay, taasoo nafaha saliimka ahi ka jeesanayaan; tani waa xaaladda aduunka marka la barbar dhigo aakhiro: qiimo kuma laha Ilaahay agtiisa, mana miisaamo baalka kaneecada, sida ku jirta xadiiska Sahl ibnu Sacd, Allaha ka raali ahaadee, oo uu ka weriyay Nabiga nabadgelyo iyo naxariis Allaha siiyee: «لو كانت الدنيا تعدل عند الله جناح بعوضة، ما سقى كافرا منها شربة ماء» (HadeethEnc 3695, https://hadeethenc.com/ar/browse/hadith/3695).",
+    "Waxaa weriyay at-Tirmidhi.",
+    "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu kale oo doonayay inuu ku boorriyo asxaabtiisa iyo ummadda isaga ka dambaysa inay aduunka ka dhigaan waddo lagu gaaro waxa Ilaahay doonayo, ee aanu noqon hadafkooda iyo ujeeddadooda, maxaa yeelay taas waxaa ku jira halaagooda."
+   ],
+   "breaks": [
+    0,
+    3,
+    5
+   ],
+   "text": "Jaabir, Allaha ka raali ahaadee, wuxuu noo sheegayaa in Nabiga nabadgelyo iyo naxariis Allaha siiyee uu suuqa ku dul maray ri' yar oo dhegaha laga gooyay; ri'da yari waa waxa yar ee riyaha, asakkna waxaa loola jeedaa mid labada dhegood laga gooyay; Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuu qabsaday, kor buu u qaaday wuxuuna yiri: Midkiin ma doonayaa inuu ku qaato hal dirham? Waxay yiraahdeen: Rasuulka Ilaahayow, ma doonayno wax kasta oo lagu siiyo; Nabigu wuxuu yiri: Midkiin ma jeclaan lahaa inay isaga u ahaato? Asxaabtu waxay yiraahdeen: Maya. Nabigu wuxuu yiri: aduunka ayaa Ilaahay ee sarreeya agtiisa ka liita ri'dan yar.\n\nNabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu doonayay inuu u caddeeyo asxaabtiisa iyo ummadda isaga ka dambaysa in aduunka ayaa Ilaahay ee sarreeya agtiisa ka liita kana yar ri'dan yar ee dhegaha laga gooyay ee dhimatay, taasoo nafaha saliimka ahi ka jeesanayaan; tani waa xaaladda aduunka marka la barbar dhigo aakhiro: qiimo kuma laha Ilaahay agtiisa, mana miisaamo baalka kaneecada, sida ku jirta xadiiska Sahl ibnu Sacd, Allaha ka raali ahaadee, oo uu ka weriyay Nabiga nabadgelyo iyo naxariis Allaha siiyee: «لو كانت الدنيا تعدل عند الله جناح بعوضة، ما سقى كافرا منها شربة ماء» (HadeethEnc 3695, https://hadeethenc.com/ar/browse/hadith/3695). Waxaa weriyay at-Tirmidhi.\n\nNabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu kale oo doonayay inuu ku boorriyo asxaabtiisa iyo ummadda isaga ka dambaysa inay aduunka ka dhigaan waddo lagu gaaro waxa Ilaahay doonayo, ee aanu noqon hadafkooda iyo ujeeddadooda, maxaa yeelay taas waxaa ku jira halaagooda.",
+   "backSentences": [
+    "Jabir, may Allah be pleased with him, tells us that the Prophet, peace and mercy of Allah be upon him, passed in the market by a young goat with cut ears; a kid is a young one of the goats, and asakk means one with both ears cut off; the Prophet, peace and mercy of Allah be upon him, took it, lifted it up and said: Does any of you want to take it for one dirham? They said: O Messenger of Allah, we do not want it for anything given; the Prophet said: Would any of you like it to be his?",
+    "The Companions said: No.",
+    "The Prophet said: this world is more worthless with Allah the Exalted than this kid.",
+    "The Prophet, peace and mercy of Allah be upon him, wanted to make clear to his Companions and to the nation after him that this world is more worthless and smaller with Allah the Exalted than this dead kid with cut ears, from which sound souls turn away; this is the state of this world compared with the Hereafter: it has no value with Allah and does not weigh a mosquito's wing, as in the hadith of Sahl ibn Sa'd, may Allah be pleased with him, which he narrated from the Prophet, peace and mercy of Allah be upon him: «لو كانت الدنيا تعدل عند الله جناح بعوضة، ما سقى كافرا منها شربة ماء» (HadeethEnc 3695, https://hadeethenc.com/ar/browse/hadith/3695).",
+    "Al-Tirmidhi narrated it.",
+    "The Prophet, peace and mercy of Allah be upon him, also wanted to urge his Companions and the nation after him to make this world a way of reaching what Allah wants, and not to make it their aim and goal, for in that is their ruin."
+   ],
+   "backTranslation": "Jabir, may Allah be pleased with him, tells us that the Prophet, peace and mercy of Allah be upon him, passed in the market by a young goat with cut ears; a kid is a young one of the goats, and asakk means one with both ears cut off; the Prophet, peace and mercy of Allah be upon him, took it, lifted it up and said: Does any of you want to take it for one dirham? They said: O Messenger of Allah, we do not want it for anything given; the Prophet said: Would any of you like it to be his? The Companions said: No. The Prophet said: this world is more worthless with Allah the Exalted than this kid. The Prophet, peace and mercy of Allah be upon him, wanted to make clear to his Companions and to the nation after him that this world is more worthless and smaller with Allah the Exalted than this dead kid with cut ears, from which sound souls turn away; this is the state of this world compared with the Hereafter: it has no value with Allah and does not weigh a mosquito's wing, as in the hadith of Sahl ibn Sa'd, may Allah be pleased with him, which he narrated from the Prophet, peace and mercy of Allah be upon him: «لو كانت الدنيا تعدل عند الله جناح بعوضة، ما سقى كافرا منها شربة ماء» (HadeethEnc 3695, https://hadeethenc.com/ar/browse/hadith/3695). Al-Tirmidhi narrated it. The Prophet, peace and mercy of Allah be upon him, also wanted to urge his Companions and the nation after him to make this world a way of reaching what Allah wants, and not to make it their aim and goal, for in that is their ruin.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "لو كانت الدنيا تعدل عند الله جناح بعوضة، ما سقى كافرا منها شربة ماء",
+     "source": "HadeethEnc",
+     "hadith": "3695",
+     "url": "https://hadeethenc.com/ar/browse/hadith/3695"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (sentence 1), given as the blessing formula «nabadgelyo iyo naxariis Allaha siiyee», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4178:benefits",
+   "hadith": "4178",
+   "field": "benefits",
+   "ar": [
+    "لمس النجس إذا لم تكن رطوبة من أحد الجانبين لا ينجس.",
+    "الدنيا أذل وأحقر عند الله -تعالى- من هذا الجدي الميت عند الناس.",
+    "ضرب الأمثال للناس بما يعقلونه يقرب المراد ويوضح القصد، ويؤكد الفهم، ويوقفهم على حقائق الأشياء.",
+    "ينبغي على أهل العلم والدعاة تذكير الناس بحقارة الدنيا، وحثهم على الزهد فيها وتحذيرهم من الركون إليها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4178",
+   "sentences": [
+    "Taabashada wax najas ah, haddii aanay jirin qoyaan ka mid ah labada dhinac midkood, ma najaaseeyo.",
+    "Ilaahay ee sarreeya agtiisa, aduunka ayaa ka dulli badan kana liita sida ri'dan yar ee dhimatay ay dadka agtooda uga liidato.",
+    "U soo qaadista dadka tusaalooyin ay garanayaan waxay dhoweysaa waxa la doonayo, waxay caddaysaa ujeeddada, waxay adkeysaa fahamka, waxayna ku istaajisaa xaqiiqooyinka waxyaabaha.",
+    "Waxaa habboon in culimada iyo daaciyadu ay dadka xusuusiyaan liidashada aduunka, ayna ku boorriyaan inay ka zaahidaan, kana digaan inay ku tiirsanaadaan."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Taabashada wax najas ah, haddii aanay jirin qoyaan ka mid ah labada dhinac midkood, ma najaaseeyo.",
+    "Ilaahay ee sarreeya agtiisa, aduunka ayaa ka dulli badan kana liita sida ri'dan yar ee dhimatay ay dadka agtooda uga liidato.",
+    "U soo qaadista dadka tusaalooyin ay garanayaan waxay dhoweysaa waxa la doonayo, waxay caddaysaa ujeeddada, waxay adkeysaa fahamka, waxayna ku istaajisaa xaqiiqooyinka waxyaabaha.",
+    "Waxaa habboon in culimada iyo daaciyadu ay dadka xusuusiyaan liidashada aduunka, ayna ku boorriyaan inay ka zaahidaan, kana digaan inay ku tiirsanaadaan."
+   ],
+   "backSentences": [
+    "Touching something impure, when there is no moisture on either of the two sides, does not make impure.",
+    "With Allah the Exalted, this world is more contemptible and worthless than this dead kid is worthless with people.",
+    "Giving people examples they understand brings near what is meant, makes the aim clear, strengthens understanding and stops them at the realities of things.",
+    "People of knowledge and callers should remind people of the worthlessness of this world, urge them to renounce it and warn them against relying on it."
+   ],
+   "backTranslation": "Touching something impure, when there is no moisture on either of the two sides, does not make impure. With Allah the Exalted, this world is more contemptible and worthless than this dead kid is worthless with people. Giving people examples they understand brings near what is meant, makes the aim clear, strengthens understanding and stops them at the realities of things. People of knowledge and callers should remind people of the worthlessness of this world, urge them to renounce it and warn them against relying on it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4179:benefits",
+   "hadith": "4179",
+   "field": "benefits",
+   "ar": [
+    "فضيلة أبي بكر -رضي الله عنه- وما كان عليه من خشية الله -عز وجل-.",
+    "استحباب رقة القلب والبكاء عند تلاوة القرآن.",
+    "جواز أن ينيب الإمام رجلاً ليصلي بالناس.",
+    "فيه إشارة إلى أن أبا بكر ـرضي الله عنه- هو الخليفة من بعده -عليه الصلاة والسلام-.",
+    "فيه دليل على أن البكاء لا يبطل الصلاة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4179",
+   "sentences": [
+    "Fadliga Abuu Bakar, Allaha ka raali ahaadee, iyo cabsida uu ka qabay Ilaahay Casa Wajala.",
+    "Waxaa la jeclaystay jilicsanaanta qalbiga iyo ooyidda marka la akhrinayo Qur'aanka.",
+    "Bannaanaanta in imaamku u magacaabo nin dadka u tujiya salaadda.",
+    "Waxaa ku jira tilmaan in Abuu Bakar, Allaha ka raali ahaadee, uu yahay khaliifka isaga ka dambeeya, nabadgelyo iyo naxariis Allaha siiyee.",
+    "Waxaa ku jira caddayn in ooyiddu aanay burinin salaadda."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Fadliga Abuu Bakar, Allaha ka raali ahaadee, iyo cabsida uu ka qabay Ilaahay Casa Wajala.",
+    "Waxaa la jeclaystay jilicsanaanta qalbiga iyo ooyidda marka la akhrinayo Qur'aanka.",
+    "Bannaanaanta in imaamku u magacaabo nin dadka u tujiya salaadda.",
+    "Waxaa ku jira tilmaan in Abuu Bakar, Allaha ka raali ahaadee, uu yahay khaliifka isaga ka dambeeya, nabadgelyo iyo naxariis Allaha siiyee.",
+    "Waxaa ku jira caddayn in ooyiddu aanay burinin salaadda."
+   ],
+   "backSentences": [
+    "The merit of Abu Bakr, may Allah be pleased with him, and the fear he had of Allah, mighty and majestic.",
+    "Tenderness of heart and weeping when the Quran is recited are recommended.",
+    "The permissibility of the imam appointing a man to lead the people in prayer.",
+    "In it is an indication that Abu Bakr, may Allah be pleased with him, is the caliph after him, peace and mercy of Allah be upon him.",
+    "In it is evidence that weeping does not invalidate the prayer."
+   ],
+   "backTranslation": "The merit of Abu Bakr, may Allah be pleased with him, and the fear he had of Allah, mighty and majestic. Tenderness of heart and weeping when the Quran is recited are recommended. The permissibility of the imam appointing a man to lead the people in prayer. In it is an indication that Abu Bakr, may Allah be pleased with him, is the caliph after him, peace and mercy of Allah be upon him. In it is evidence that weeping does not invalidate the prayer.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.quran",
+    "s.ra",
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (benefit 4), given as the blessing formula «nabadgelyo iyo naxariis Allaha siiyee», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4180:benefits",
+   "hadith": "4180",
+   "field": "benefits",
+   "ar": [
+    "قال النووي: فيه: فضيلة المال لمن أخذه بحقه وصرفه في وجوه الخير.",
+    "إخبار من النبي صلى الله عليه وسلم عن حال أمته، وما سيفتح عليها من زينة الحياة الدنيا وفتنتها.",
+    "من هدي النبي النبي صلى الله عليه وسلم ضرب الأمثال لتقريب المعاني.",
+    "الحث على الصدقة وصَرْف المال في وجوه الخير، والتحذير من الإمساك.",
+    "يؤخذ من قوله: \"إنه لا يأتي الخير بالشر\" أن الرزق ولو كثر فهو من جملة الخير، إنما يعرض له الشر بعارض البخل به عمن يستحقه، والإسراف في إنفاقه فيما لم يشرع، وأن كل شيء قضى الله أن يكون خيرًا فلا يكون شرًا وبالعكس، ولكن يخشى على من رُزِق الخير أن يعرض له في تَصَرُّفِه فيه ما يَجْلِبُ له الشر.",
+    "ترك العَجلة في الجواب إذا كان يحتاج إلى التأمل.",
+    "قال الطيبي: يؤخذ منه أربعة أصناف، فمن أَكَل منه أَكْل مُستَلِذٍّ مُفرط منهَمِك حتى تنتفخ أضلاعه ولا يُقلع فيسرع إليه الهلاك، ومن أكل كذلك لكنه أخذ في الاحتيال لدفع الداء بعد أن استحكم فغلبه فأهلكه، ومن أكل كذلك لكنه بادر إلى إزالة ما يضره ويُحيل في دفعه حتى انهضم فيسلم، ومن أكل غير مفرط ولا منهمك، وإنما اقتصر على ما يَسُد جوعتَه ويُمسك رَمَقَه، فالأول مثال الكافر، والثاني مثال العاصي الغافل عن الإقلاع والتوبة إلا عند فوتها، والثالث مثال للمخلط المبادر للتوبة حيث تكون مقبولة، والرابع مثال الزاهد في الدنيا الراغب في الآخرة.",
+    "قال ابن المنير: في هذا الحديث وجوه من التشبيهات بديعة، أولها: تشبيه المال ونموُّه بالنبات وظهوره، ثانيها: تشبيه المُنْهَمِك في الاكتساب والأسباب بالبهائم المنهمكة في الأعشاب، وثالثها: تشبيه الاستكثار منه والادّخار له بالشَّرَهِ في الأكل والامتلاء منه، ورابعها: تشبيه الخارج من المال مع عظمته في النفوس حتى أدّى إلى المبالغة في البخل به بما تطرحه البهيمة من السَّلْح، ففيه إشارة بديعة إلى استقذاره شرعًا، وخامسها: تشبيه المتقاعد عن جمعه وضمه بالشاة إذا استراحت وحطّت جانبها مستقبلة عين الشمس؛ فإنها من أحسن حالاتها سكونًا وسَكِيْنة، وفيه إشارة إلى إدراكها لمصالحها، وسادسها: تشبيه موت الجامع المانع بموت البهيمة الغافلة عن دفع ما يضرها، وسابعها: تشبيه المال بالصاحب الذي لا يُؤمَن أن ينقلب عدوًّا؛ فإن المال من شأنه أن يُحْرَز ويُشدّ وثاقه حبًّا له؛ وذلك يقتضي منعه من مستحقه فيكون سببًا لعقاب مقتنيه، وثامنها: تشبيه آخذه بغير حق بالذي يأكل ولا يشبع.",
+    "قال السندي: فلا بد في الخبر من أمرين، أحدهما: تحصيله بوجهه، والثاني: صرفه في مصارفه، وعند انتفاء أحدهما يصير ضررًا... وقد يقال: فيه إشارة إلى الملازمة بين القَيْدَين؛ فلا يوفَّق المرء للصرف في المصارف إلا إذا أخذه بوجهه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4180",
+   "sentences": [
+    "An-Nawawi wuxuu yiri: waxaa ku jira: fadliga maalka ee qofkii u qaata xaqiisa oo ku bixiya jidadka khayrka.",
+    "Warbixin uu Nabiga nabadgelyo iyo naxariis Allaha siiyee ka bixiyay xaaladda ummadda raacday, iyo waxa looga furi doono oo ah quruxda nolosha aduunka iyo fitnadeeda.",
+    "Waxaa ka mid ah hanuunka Nabiga nabadgelyo iyo naxariis Allaha siiyee soo qaadista tusaalooyin si loo dhoweeyo macnayaasha.",
+    "Ku boorrinta sadaqada iyo ku bixinta maalka jidadka khayrka, iyo ka digidda gacan-qabsiga.",
+    "Waxaa laga qaataa hadalkiisa: «إنه لا يأتي الخير بالشر» in risqiga, xitaa haddii uu bato, uu ka mid yahay khayrka, waxaana kaliya oo shar ugu yimaada bakhaylnimo laga sameeyo qofkii xaqa u lahaa, iyo xad-dhaaf ku bixintiisa waxaan sharci ahayn; iyo in wax kasta oo Ilaahay go'aamiyay inuu khayr noqdo aanu shar noqon, iyo lidkeeda; laakiin waxaa laga baqaa qofkii la siiyay khayr in ay isticmaalkiisa ugu yimaadaan waxyaabo shar u keena.",
+    "Ka tagidda degdegga jawaabta haddii ay u baahan tahay ka fiirsasho.",
+    "At-Tiibi wuxuu yiri: waxaa laga qaataa afar nooc: qofkii wax ka cuna cunid qof ku raaxaysanaya oo xad-dhaaf ah oo ku mashquulsan ilaa feeraha ay bararaan oo aanu joojin, halaagu wuu u soo degdegaa; qofkii sidaas u cuna laakiin bilaabay inuu xeelad u sameeyo ka hortagga cudurka kadib markii uu xoogaystay, markaas wuu ka adkaaday oo halaagay; qofkii sidaas u cuna laakiin ku degdegay inuu ka saaro waxa dhibaya oo uu xeelad u sameeyo ka hortagiddiisa ilaa uu dheefshiido, markaas wuu badbaadaa; iyo qofkii cuna isagoo aan xad-dhaafin oo aan ku mashquulsanayn, balse ku ekaaday waxa gaajadiisa xira oo naftiisa haya; kan koowaad waa tusaalaha gaalka, kan labaadna waa tusaalaha dembiilaha ka gaflan joojinta iyo toobadda ilaa ay ka dhaafto mooyee, kan saddexaadna waa tusaalaha qofka isku darsaday ee ku degdega toobadda inta ay aqbalaad tahay, kan afraadna waa tusaalaha qofka ka zaahidsan aduunka ee jecel aakhiro.",
+    "Ibnu al-Munayyir wuxuu yiri: xadiiskan waxaa ku jira qaabab cajiib ah oo tusaale-bixin ah: kan koowaad: in maalka iyo kororkiisa lagu tusaaleeyo dhirta iyo soo bixitaankeeda; kan labaad: in qofka ku mashquulsan kasbashada iyo sababaha lagu tusaaleeyo xoolaha ku mashquulsan doogga; kan saddexaad: in ka badsiga iyo kaydinta maalka lagu tusaaleeyo hunguriga cunidda iyo ka buuxsamiddeeda; kan afraad: in waxa maalka ka baxa, iyadoo uu naftu ku weyn yahay ilaa ay keento xad-dhaaf bakhaylnimo, lagu tusaaleeyo waxa xoolahu tuuraan oo saxaro ah, waxaana ku jira tilmaan cajiib ah oo ah in sharci ahaan la nacay; kan shanaad: in qofka ka fadhiya ururintiisa iyo isku duubiddiisa lagu tusaaleeyo idaha marka ay nastaan oo ay jiifsadaan iyagoo u jeeda isha qorraxda;",
+    "maxaa yeelay taasi waa xaaladaheeda ugu wanaagsan xagga deganaanshaha iyo xasilloonida, waxaana ku jira tilmaan ah inay garanayso maslaxadeeda; kan lixaad: in dhimashada qofka ururiya ee diida bixinta lagu tusaaleeyo dhimashada xoolaha ka gaflan ka hortagga waxa dhibaya; kan toddobaad: in maalka lagu tusaaleeyo saaxiibka aan laga aaminin inuu cadow isu beddelo;",
+    "maxaa yeelay maalka waxaa caado u ah in la keydiyo oo si adag loo xiro jacaylkiisa darteed;",
+    "taasina waxay keentaa in laga celiyo qofka mustaxiqa ah, markaas wuxuu noqdaa sabab ciqaabta qofka haysta; kan siddeedaad: in qofka u qaata si aan xaq ahayn lagu tusaaleeyo qofka «يأكل ولا يشبع».",
+    "As-Sindi wuxuu yiri: khayrka (maalka) waa in laga helaa laba arrimood: mid waa in loo helo si xalaal ah, kan labaadna waa in lagu bixiyo meelaha loogu talagalay; marka mid ka mid ah la waayo wuxuu noqdaa dhib...",
+    "Waxaa la odhan karaa: waxaa ku jira tilmaan ah in labada shardi ay isku xiran yihiin;",
+    "markaa qofka looma waafajiyo inuu ku bixiyo meelaha loogu talagalay ilaa uu si xalaal ah u helo mooyee."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    11
+   ],
+   "text": [
+    "An-Nawawi wuxuu yiri: waxaa ku jira: fadliga maalka ee qofkii u qaata xaqiisa oo ku bixiya jidadka khayrka.",
+    "Warbixin uu Nabiga nabadgelyo iyo naxariis Allaha siiyee ka bixiyay xaaladda ummadda raacday, iyo waxa looga furi doono oo ah quruxda nolosha aduunka iyo fitnadeeda.",
+    "Waxaa ka mid ah hanuunka Nabiga nabadgelyo iyo naxariis Allaha siiyee soo qaadista tusaalooyin si loo dhoweeyo macnayaasha.",
+    "Ku boorrinta sadaqada iyo ku bixinta maalka jidadka khayrka, iyo ka digidda gacan-qabsiga.",
+    "Waxaa laga qaataa hadalkiisa: «إنه لا يأتي الخير بالشر» in risqiga, xitaa haddii uu bato, uu ka mid yahay khayrka, waxaana kaliya oo shar ugu yimaada bakhaylnimo laga sameeyo qofkii xaqa u lahaa, iyo xad-dhaaf ku bixintiisa waxaan sharci ahayn; iyo in wax kasta oo Ilaahay go'aamiyay inuu khayr noqdo aanu shar noqon, iyo lidkeeda; laakiin waxaa laga baqaa qofkii la siiyay khayr in ay isticmaalkiisa ugu yimaadaan waxyaabo shar u keena.",
+    "Ka tagidda degdegga jawaabta haddii ay u baahan tahay ka fiirsasho.",
+    "At-Tiibi wuxuu yiri: waxaa laga qaataa afar nooc: qofkii wax ka cuna cunid qof ku raaxaysanaya oo xad-dhaaf ah oo ku mashquulsan ilaa feeraha ay bararaan oo aanu joojin, halaagu wuu u soo degdegaa; qofkii sidaas u cuna laakiin bilaabay inuu xeelad u sameeyo ka hortagga cudurka kadib markii uu xoogaystay, markaas wuu ka adkaaday oo halaagay; qofkii sidaas u cuna laakiin ku degdegay inuu ka saaro waxa dhibaya oo uu xeelad u sameeyo ka hortagiddiisa ilaa uu dheefshiido, markaas wuu badbaadaa; iyo qofkii cuna isagoo aan xad-dhaafin oo aan ku mashquulsanayn, balse ku ekaaday waxa gaajadiisa xira oo naftiisa haya; kan koowaad waa tusaalaha gaalka, kan labaadna waa tusaalaha dembiilaha ka gaflan joojinta iyo toobadda ilaa ay ka dhaafto mooyee, kan saddexaadna waa tusaalaha qofka isku darsaday ee ku degdega toobadda inta ay aqbalaad tahay, kan afraadna waa tusaalaha qofka ka zaahidsan aduunka ee jecel aakhiro.",
+    "Ibnu al-Munayyir wuxuu yiri: xadiiskan waxaa ku jira qaabab cajiib ah oo tusaale-bixin ah: kan koowaad: in maalka iyo kororkiisa lagu tusaaleeyo dhirta iyo soo bixitaankeeda; kan labaad: in qofka ku mashquulsan kasbashada iyo sababaha lagu tusaaleeyo xoolaha ku mashquulsan doogga; kan saddexaad: in ka badsiga iyo kaydinta maalka lagu tusaaleeyo hunguriga cunidda iyo ka buuxsamiddeeda; kan afraad: in waxa maalka ka baxa, iyadoo uu naftu ku weyn yahay ilaa ay keento xad-dhaaf bakhaylnimo, lagu tusaaleeyo waxa xoolahu tuuraan oo saxaro ah, waxaana ku jira tilmaan cajiib ah oo ah in sharci ahaan la nacay; kan shanaad: in qofka ka fadhiya ururintiisa iyo isku duubiddiisa lagu tusaaleeyo idaha marka ay nastaan oo ay jiifsadaan iyagoo u jeeda isha qorraxda; maxaa yeelay taasi waa xaaladaheeda ugu wanaagsan xagga deganaanshaha iyo xasilloonida, waxaana ku jira tilmaan ah inay garanayso maslaxadeeda; kan lixaad: in dhimashada qofka ururiya ee diida bixinta lagu tusaaleeyo dhimashada xoolaha ka gaflan ka hortagga waxa dhibaya; kan toddobaad: in maalka lagu tusaaleeyo saaxiibka aan laga aaminin inuu cadow isu beddelo; maxaa yeelay maalka waxaa caado u ah in la keydiyo oo si adag loo xiro jacaylkiisa darteed; taasina waxay keentaa in laga celiyo qofka mustaxiqa ah, markaas wuxuu noqdaa sabab ciqaabta qofka haysta; kan siddeedaad: in qofka u qaata si aan xaq ahayn lagu tusaaleeyo qofka «يأكل ولا يشبع».",
+    "As-Sindi wuxuu yiri: khayrka (maalka) waa in laga helaa laba arrimood: mid waa in loo helo si xalaal ah, kan labaadna waa in lagu bixiyo meelaha loogu talagalay; marka mid ka mid ah la waayo wuxuu noqdaa dhib... Waxaa la odhan karaa: waxaa ku jira tilmaan ah in labada shardi ay isku xiran yihiin; markaa qofka looma waafajiyo inuu ku bixiyo meelaha loogu talagalay ilaa uu si xalaal ah u helo mooyee."
+   ],
+   "backSentences": [
+    "Al-Nawawi said: in it is the merit of wealth for whoever takes it by its right and spends it in the ways of good.",
+    "A report from the Prophet, peace and mercy of Allah be upon him, about the state of the nation that follows him, and what will be opened to it of the adornment of the life of this world and its trial.",
+    "Among the guidance of the Prophet, peace and mercy of Allah be upon him, is giving examples to bring the meanings near.",
+    "Urging charity and spending wealth in the ways of good, and warning against holding back.",
+    "It is taken from his saying: «إنه لا يأتي الخير بالشر» that provision, even if it grows much, is part of the good, and evil only comes to it through stinginess with it towards the one who has a right to it, and through excess in spending it on what is not lawful; and that everything Allah has decreed to be good does not become evil, and the reverse; but it is feared for the one given good that there comes to him in his use of it what brings evil to him.",
+    "Leaving haste in answering if it needs reflection.",
+    "Al-Tibi said: four kinds are taken from it: whoever eats of it the eating of one who enjoys it, goes to excess and is absorbed until his ribs swell and he does not stop, ruin hastens to him; whoever eats like that but starts to seek a way to ward off the disease after it has taken hold, and it overcomes him and ruins him; whoever eats like that but hastens to remove what harms him and seeks a way to ward it off until it is digested, and he is safe; and whoever eats without excess and without being absorbed, but keeps to what blocks his hunger and holds his life; the first is the likeness of the disbeliever, the second the likeness of the sinner heedless of stopping and repenting except when it has passed, the third the likeness of the one who mixed and hastens to repentance while it is accepted, and the fourth the likeness of the one who renounces this world and longs for the Hereafter.",
+    "Ibn al-Munayyir said: in this hadith are wonderful kinds of likenesses: the first: likening wealth and its growth to plants and their coming out; the second: likening the one absorbed in earning and in means to animals absorbed in grass; the third: likening taking much of it and storing it to greed in eating and filling up with it; the fourth: likening what goes out of wealth, while it is great in the souls until it leads to excess in stinginess, to the dung the animals throw out, and in it is a wonderful hint that it is loathed by the Shari'ah; the fifth: likening the one who holds back from gathering and amassing it to the sheep when they rest and lie down facing the eye of the sun;",
+    "for that is the best of their states in stillness and calm, and in it is a hint that they perceive their interests; the sixth: likening the death of the one who gathers and withholds to the death of the animals heedless of warding off what harms them; the seventh: likening wealth to the companion who is not safe from turning into an enemy;",
+    "for it is the way of wealth to be stored and tied tightly out of love for it;",
+    "and that leads to withholding it from the one who deserves it, so it becomes a cause of the punishment of the one who holds it; the eighth: likening the one who takes it without right to the one who «يأكل ولا يشبع».",
+    "Al-Sindi said: in the good (wealth) there must be two things: one is gaining it lawfully, and the second is spending it where it should be spent; when one of them is missing it becomes harm...",
+    "It may be said: in it is a hint that the two conditions go together;",
+    "so a person is not granted to spend it where it should be spent unless he gained it lawfully."
+   ],
+   "backTranslation": "Al-Nawawi said: in it is the merit of wealth for whoever takes it by its right and spends it in the ways of good. A report from the Prophet, peace and mercy of Allah be upon him, about the state of the nation that follows him, and what will be opened to it of the adornment of the life of this world and its trial. Among the guidance of the Prophet, peace and mercy of Allah be upon him, is giving examples to bring the meanings near. Urging charity and spending wealth in the ways of good, and warning against holding back. It is taken from his saying: «إنه لا يأتي الخير بالشر» that provision, even if it grows much, is part of the good, and evil only comes to it through stinginess with it towards the one who has a right to it, and through excess in spending it on what is not lawful; and that everything Allah has decreed to be good does not become evil, and the reverse; but it is feared for the one given good that there comes to him in his use of it what brings evil to him. Leaving haste in answering if it needs reflection. Al-Tibi said: four kinds are taken from it: whoever eats of it the eating of one who enjoys it, goes to excess and is absorbed until his ribs swell and he does not stop, ruin hastens to him; whoever eats like that but starts to seek a way to ward off the disease after it has taken hold, and it overcomes him and ruins him; whoever eats like that but hastens to remove what harms him and seeks a way to ward it off until it is digested, and he is safe; and whoever eats without excess and without being absorbed, but keeps to what blocks his hunger and holds his life; the first is the likeness of the disbeliever, the second the likeness of the sinner heedless of stopping and repenting except when it has passed, the third the likeness of the one who mixed and hastens to repentance while it is accepted, and the fourth the likeness of the one who renounces this world and longs for the Hereafter. Ibn al-Munayyir said: in this hadith are wonderful kinds of likenesses: the first: likening wealth and its growth to plants and their coming out; the second: likening the one absorbed in earning and in means to animals absorbed in grass; the third: likening taking much of it and storing it to greed in eating and filling up with it; the fourth: likening what goes out of wealth, while it is great in the souls until it leads to excess in stinginess, to the dung the animals throw out, and in it is a wonderful hint that it is loathed by the Shari'ah; the fifth: likening the one who holds back from gathering and amassing it to the sheep when they rest and lie down facing the eye of the sun; for that is the best of their states in stillness and calm, and in it is a hint that they perceive their interests; the sixth: likening the death of the one who gathers and withholds to the death of the animals heedless of warding off what harms them; the seventh: likening wealth to the companion who is not safe from turning into an enemy; for it is the way of wealth to be stored and tied tightly out of love for it; and that leads to withholding it from the one who deserves it, so it becomes a cause of the punishment of the one who holds it; the eighth: likening the one who takes it without right to the one who «يأكل ولا يشبع». Al-Sindi said: in the good (wealth) there must be two things: one is gaining it lawfully, and the second is spending it where it should be spent; when one of them is missing it becomes harm... It may be said: in it is a hint that the two conditions go together; so a person is not granted to spend it where it should be spent unless he gained it lawfully.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.sadaqah",
+    "s.saw",
+    "s.tawbah",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "إنه لا يأتي الخير بالشر",
+    "يأكل ولا يشبع"
+   ],
+   "keptMore": [
+    {
+     "ar": "يأكل ولا يشبع",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4182:benefits",
+   "hadith": "4182",
+   "field": "benefits",
+   "ar": [
+    "عظيم حق الوالدين.",
+    "زيادة الوصية بالأم لضعفها وحاجتها.",
+    "إكرام ذوي القرابات ليس على درجة واحدة.",
+    "ترتيب الحقوق ووضعها في مواضعها هو الأصل والعدل.",
+    "تقديم الأم على الأب في النفقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4182",
+   "sentences": [
+    "Weynaanta xaqa labada waalid.",
+    "Kordhinta dardaaranka hooyada, daciifnimadeeda iyo baahideeda darteed.",
+    "Sharfidda qaraabada ma aha hal darajo.",
+    "Kala horraysiinta xuquuqda iyo dhigiddeeda meelaheeda waa asalka iyo caddaaladda.",
+    "Ka hormarinta hooyada aabbaha xagga masruufka."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Weynaanta xaqa labada waalid.",
+    "Kordhinta dardaaranka hooyada, daciifnimadeeda iyo baahideeda darteed.",
+    "Sharfidda qaraabada ma aha hal darajo.",
+    "Kala horraysiinta xuquuqda iyo dhigiddeeda meelaheeda waa asalka iyo caddaaladda.",
+    "Ka hormarinta hooyada aabbaha xagga masruufka."
+   ],
+   "backSentences": [
+    "The great right of the two parents.",
+    "The greater emphasis concerning the mother, because of her weakness and her need.",
+    "Honouring relatives is not of one degree.",
+    "Ordering rights and putting them in their places is the principle and justice.",
+    "Putting the mother before the father in spending."
+   ],
+   "backTranslation": "The great right of the two parents. The greater emphasis concerning the mother, because of her weakness and her need. Honouring relatives is not of one degree. Ordering rights and putting them in their places is the principle and justice. Putting the mother before the father in spending.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4187:sharh",
+   "hadith": "4187",
+   "field": "sharh",
+   "ar": "من تصدق بشيئين من أي شيء مثل المأكولات أو الملبوسات أو المركوبات أو النقود، ابتغاء رضوان الله نادته الملائكة من أبواب الجنَّة مُرَحِّبة بقدومه إليها، وهي تقول: لقد قدمت خيرا ًكثيراً تثاب عليه اليوم ثَوابا ًكبيراً.\nفالمكثرون من الصلاة ينادون من باب الصلاة، ويدخلون منه، والمكثرون من الصدقة ينادون من باب الصدقة، ويدخلون منه، والمكثرون من الصوم تستقبلهم الملائكة عند باب الرَّيَّان داعية لهم بالدخول منه، ومعنى الرَّيان: الذي يَروي من العطش؛ لأن الصائمين يمتنعون عن الماء فيصابون بالعطش ولاسيما في أيام الصيف الطويلة الحارة، فيجازون على عطشهم بالري الدائم في الجنة التي يدخلون إليها من ذلك الباب.\nفلما سمع أبو بكر رضي الله عنه هذا الحديث، قال: يا رسول الله: \"بأبي أنت وأمي\" من دخل من هذه الأبواب لا نقص عليه ولا خسارة، ثم قال: \"فهل يُدْعى أحدٌ من تلك الأبواب كلها\"، فقال صلى الله عليه وسلم : \"نعم وأرجو أن تكون منهم\".",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4187",
+   "sentences": [
+    "Qofkii sadaqeeya laba shay oo nooc kasta ah, sida cuntooyinka, dharka, gaadiidka ama lacagta, isagoo raadinaya raalli ahaanshaha Ilaahay, malaa'igta ayaa uga dhawaaqda albaabada Janada iyagoo soo dhaweynaya imaatinkiisa, waxayna leeyihiin: Dhab ahaan waxaad hormarisay khayr badan oo maanta lagugu abaalmarinayo abaal weyn.",
+    "Kuwa salaadda badiya waxaa looga yeeraa albaabka salaadda, wayna ka galaan; kuwa sadaqada badiyana waxaa looga yeeraa albaabka sadaqada, wayna ka galaan; kuwa soonka badiyana malaa'igta ayaa ka soo dhaweysa albaabka ar-Rayyaan iyagoo ugu yeeraya inay ka galaan; macnaha ar-Rayyaan waa: kan harraadka ka waraabiya;",
+    "maxaa yeelay soomayaashu waxay ka joogsadaan biyaha, oo harraad ayaa ku dhaca, gaar ahaan maalmaha kulul ee dhaadheer ee xagaaga, markaas waxaa harraadkooda loogu abaalmariyaa waraab joogto ah oo ku jira Janada ay ka galaan albaabkaas.",
+    "Markii Abuu Bakar, Allaha ka raali ahaadee, maqlay xadiiskan, wuxuu yiri: Rasuulka Ilaahayow: «بأبي أنت وأمي», qofkii ka gala albaabadan dhimis iyo khasaare midna kuma jiro; kadib Abuu Bakar wuxuu yiri: «فهل يُدْعى أحدٌ من تلك الأبواب كلها»; markaas Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu yiri: «نعم وأرجو أن تكون منهم»."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": "Qofkii sadaqeeya laba shay oo nooc kasta ah, sida cuntooyinka, dharka, gaadiidka ama lacagta, isagoo raadinaya raalli ahaanshaha Ilaahay, malaa'igta ayaa uga dhawaaqda albaabada Janada iyagoo soo dhaweynaya imaatinkiisa, waxayna leeyihiin: Dhab ahaan waxaad hormarisay khayr badan oo maanta lagugu abaalmarinayo abaal weyn.\n\nKuwa salaadda badiya waxaa looga yeeraa albaabka salaadda, wayna ka galaan; kuwa sadaqada badiyana waxaa looga yeeraa albaabka sadaqada, wayna ka galaan; kuwa soonka badiyana malaa'igta ayaa ka soo dhaweysa albaabka ar-Rayyaan iyagoo ugu yeeraya inay ka galaan; macnaha ar-Rayyaan waa: kan harraadka ka waraabiya; maxaa yeelay soomayaashu waxay ka joogsadaan biyaha, oo harraad ayaa ku dhaca, gaar ahaan maalmaha kulul ee dhaadheer ee xagaaga, markaas waxaa harraadkooda loogu abaalmariyaa waraab joogto ah oo ku jira Janada ay ka galaan albaabkaas.\n\nMarkii Abuu Bakar, Allaha ka raali ahaadee, maqlay xadiiskan, wuxuu yiri: Rasuulka Ilaahayow: «بأبي أنت وأمي», qofkii ka gala albaabadan dhimis iyo khasaare midna kuma jiro; kadib Abuu Bakar wuxuu yiri: «فهل يُدْعى أحدٌ من تلك الأبواب كلها»; markaas Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu yiri: «نعم وأرجو أن تكون منهم».",
+   "backSentences": [
+    "Whoever gives in charity two things of any kind, such as foods, clothes, mounts or money, seeking the pleasure of Allah, the angels call him from the gates of Paradise, welcoming his coming, and they say: You have indeed sent forth much good, for which you are rewarded today with a great reward.",
+    "Those who pray much are called from the gate of prayer and enter by it; those who give much charity are called from the gate of charity and enter by it; and those who fast much, the angels receive them at the gate of al-Rayyan, calling them to enter by it; and the meaning of al-Rayyan is: the one that quenches thirst;",
+    "because those who fast abstain from water and thirst strikes them, especially in the long hot days of summer, so they are rewarded for their thirst with lasting quenching in Paradise, which they enter by that gate.",
+    "When Abu Bakr, may Allah be pleased with him, heard this hadith, he said: O Messenger of Allah: «بأبي أنت وأمي», whoever enters by these gates has neither loss nor deficiency; then Abu Bakr said: «فهل يُدْعى أحدٌ من تلك الأبواب كلها»; and the Prophet, peace and mercy of Allah be upon him, said: «نعم وأرجو أن تكون منهم»."
+   ],
+   "backTranslation": "Whoever gives in charity two things of any kind, such as foods, clothes, mounts or money, seeking the pleasure of Allah, the angels call him from the gates of Paradise, welcoming his coming, and they say: You have indeed sent forth much good, for which you are rewarded today with a great reward. Those who pray much are called from the gate of prayer and enter by it; those who give much charity are called from the gate of charity and enter by it; and those who fast much, the angels receive them at the gate of al-Rayyan, calling them to enter by it; and the meaning of al-Rayyan is: the one that quenches thirst; because those who fast abstain from water and thirst strikes them, especially in the long hot days of summer, so they are rewarded for their thirst with lasting quenching in Paradise, which they enter by that gate. When Abu Bakr, may Allah be pleased with him, heard this hadith, he said: O Messenger of Allah: «بأبي أنت وأمي», whoever enters by these gates has neither loss nor deficiency; then Abu Bakr said: «فهل يُدْعى أحدٌ من تلك الأبواب كلها»; and the Prophet, peace and mercy of Allah be upon him, said: «نعم وأرجو أن تكون منهم».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.malaikah",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.salah",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "بأبي أنت وأمي",
+    "فهل يُدْعى أحدٌ من تلك الأبواب كلها",
+    "نعم وأرجو أن تكون منهم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4187:benefits",
+   "hadith": "4187",
+   "field": "benefits",
+   "ar": [
+    "بيان فضل أبي بكر الصديق -رضي الله عنه-، وأنه تجتمع له أعمال البر، فيدعى من جميع أبواب الجنة تكريمًا له.",
+    "جواز الثناء على الإنسان في وجهه، إذا لم يَخَفْ عليه العُجب.",
+    "بيان أن للجنة أبواباً تقوم عليها الملائكة.",
+    "من العباد من يُدعى من كل هذه الأبواب.",
+    "جواز فِدَاء النبي -صلى الله عليه وسلم- بالأب والأم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4187",
+   "sentences": [
+    "Caddaynta fadliga Abuu Bakar as-Siddiiq, Allaha ka raali ahaadee, iyo in camalada wanaagga ay u wada kulmaan, markaas looga yeero dhammaan albaabada Janada si loo sharfo.",
+    "Bannaanaanta in qofka wejigiisa lagu ammaano, haddii aan laga baqin inuu isla weynaado.",
+    "Caddaynta in Janada ay leedahay albaabo ay malaa'igta ka taagan yihiin.",
+    "Addoomada waxaa ka mid ah qof looga yeero dhammaan albaabadan.",
+    "Bannaanaanta in Nabiga nabadgelyo iyo naxariis Allaha siiyee lagu furto aabbaha iyo hooyada."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Caddaynta fadliga Abuu Bakar as-Siddiiq, Allaha ka raali ahaadee, iyo in camalada wanaagga ay u wada kulmaan, markaas looga yeero dhammaan albaabada Janada si loo sharfo.",
+    "Bannaanaanta in qofka wejigiisa lagu ammaano, haddii aan laga baqin inuu isla weynaado.",
+    "Caddaynta in Janada ay leedahay albaabo ay malaa'igta ka taagan yihiin.",
+    "Addoomada waxaa ka mid ah qof looga yeero dhammaan albaabadan.",
+    "Bannaanaanta in Nabiga nabadgelyo iyo naxariis Allaha siiyee lagu furto aabbaha iyo hooyada."
+   ],
+   "backSentences": [
+    "Showing the virtue of Abu Bakr al-Siddiq, may Allah be pleased with him, and that deeds of righteousness come together for him, so he is called from all the gates of Paradise to honour him.",
+    "The permissibility of praising a person to his face, if self-admiration is not feared for him.",
+    "Showing that Paradise has gates at which the angels stand.",
+    "Among the servants is one who is called from all these gates.",
+    "The permissibility of offering father and mother as ransom for the Prophet, peace and mercy of Allah be upon him."
+   ],
+   "backTranslation": "Showing the virtue of Abu Bakr al-Siddiq, may Allah be pleased with him, and that deeds of righteousness come together for him, so he is called from all the gates of Paradise to honour him. The permissibility of praising a person to his face, if self-admiration is not feared for him. Showing that Paradise has gates at which the angels stand. Among the servants is one who is called from all these gates. The permissibility of offering father and mother as ransom for the Prophet, peace and mercy of Allah be upon him.",
+   "glossaryTerms": [
+    "s.jannah",
+    "s.malaikah",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4192:benefits",
+   "hadith": "4192",
+   "field": "benefits",
+   "ar": [
+    "من خصائصه -صلى الله عليه وسلم- أن الشيطان لا يَتَمَثَّل به.",
+    "تمثل الشيطان في المنام بغيره -صلى الله عليه وسلم– وأن الله تعالى جعل له قدرة على ذلك.",
+    "رؤيا النبي -صلى الله عليه وسلم- أمارة على صحة الرؤيا وخروجها على سبيل الحق.",
+    "المراد برؤيا النبي -صلى الله عليه وسلم- رؤيته على صفته المعروفة المذكورة في كتب الشمائل، ولذلك كان ابن سيرين -رحمه الله-: إذا قص عليه رجل أنه رأى النبي -صلى الله عليه وسلم-، قال: صفْ لي الذي رأيته، فإن وصف له صفة لا يعرفها، قال: لم تره.",
+    "بشارة لمن رأى النبي -صلى الله عليه وسلم- في الرؤيا أنه يراه يوم القيامة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4192",
+   "sentences": [
+    "Waxaa ka mid ah waxyaabaha u gaarka ah, nabadgelyo iyo naxariis Allaha siiyee, in shaydaanku aanu isu ekaysiin karin isaga.",
+    "In shaydaanku riyada isu ekaysiiyo qof kale oo aan isaga ahayn, nabadgelyo iyo naxariis Allaha siiyee, iyo in Ilaahay ee sarreeya uu awood u siiyay taas.",
+    "Arkidda Nabiga nabadgelyo iyo naxariis Allaha siiyee riyada waa calaamad muujinaysa saxnaanta riyada iyo inay u timid si xaq ah.",
+    "Waxaa loola jeedaa arkidda Nabiga nabadgelyo iyo naxariis Allaha siiyee: in lagu arko sifadiisa la yaqaan ee lagu sheegay kutubta ash-Shamaa'il; sidaas darteed Ibnu Siiriin, Ilaahay ha u naxariisto, marka nin u sheego inuu arkay Nabiga nabadgelyo iyo naxariis Allaha siiyee, wuxuu odhan jiray: Ii sheeg sifada kan aad aragtay; haddii uu u sheego sifo uusan aqoon, wuxuu odhan jiray: Ma aadan arag.",
+    "Bishaaro u ah qofkii riyada ku arka Nabiga nabadgelyo iyo naxariis Allaha siiyee inuu arki doono Maalinta Qiyaamaha."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Waxaa ka mid ah waxyaabaha u gaarka ah, nabadgelyo iyo naxariis Allaha siiyee, in shaydaanku aanu isu ekaysiin karin isaga.",
+    "In shaydaanku riyada isu ekaysiiyo qof kale oo aan isaga ahayn, nabadgelyo iyo naxariis Allaha siiyee, iyo in Ilaahay ee sarreeya uu awood u siiyay taas.",
+    "Arkidda Nabiga nabadgelyo iyo naxariis Allaha siiyee riyada waa calaamad muujinaysa saxnaanta riyada iyo inay u timid si xaq ah.",
+    "Waxaa loola jeedaa arkidda Nabiga nabadgelyo iyo naxariis Allaha siiyee: in lagu arko sifadiisa la yaqaan ee lagu sheegay kutubta ash-Shamaa'il; sidaas darteed Ibnu Siiriin, Ilaahay ha u naxariisto, marka nin u sheego inuu arkay Nabiga nabadgelyo iyo naxariis Allaha siiyee, wuxuu odhan jiray: Ii sheeg sifada kan aad aragtay; haddii uu u sheego sifo uusan aqoon, wuxuu odhan jiray: Ma aadan arag.",
+    "Bishaaro u ah qofkii riyada ku arka Nabiga nabadgelyo iyo naxariis Allaha siiyee inuu arki doono Maalinta Qiyaamaha."
+   ],
+   "backSentences": [
+    "Among his special traits, peace and mercy of Allah be upon him, is that the devil cannot take his likeness.",
+    "That the devil in dreams takes the likeness of someone other than him, peace and mercy of Allah be upon him, and that Allah the Exalted gave him the power to do that.",
+    "Seeing the Prophet, peace and mercy of Allah be upon him, in a dream is a sign showing that the dream is sound and that it came by way of truth.",
+    "What is meant by seeing the Prophet, peace and mercy of Allah be upon him, is seeing him in his known description mentioned in the books of al-Shama'il; so Ibn Sirin, may Allah have mercy on him, when a man told him that he had seen the Prophet, peace and mercy of Allah be upon him, would say: Describe to me the one you saw; and if he described a description he did not know, he would say: You did not see him.",
+    "Glad tidings for whoever sees the Prophet, peace and mercy of Allah be upon him, in a dream, that he will see him on the Day of Resurrection."
+   ],
+   "backTranslation": "Among his special traits, peace and mercy of Allah be upon him, is that the devil cannot take his likeness. That the devil in dreams takes the likeness of someone other than him, peace and mercy of Allah be upon him, and that Allah the Exalted gave him the power to do that. Seeing the Prophet, peace and mercy of Allah be upon him, in a dream is a sign showing that the dream is sound and that it came by way of truth. What is meant by seeing the Prophet, peace and mercy of Allah be upon him, is seeing him in his known description mentioned in the books of al-Shama'il; so Ibn Sirin, may Allah have mercy on him, when a man told him that he had seen the Prophet, peace and mercy of Allah be upon him, would say: Describe to me the one you saw; and if he described a description he did not know, he would say: You did not see him. Glad tidings for whoever sees the Prophet, peace and mercy of Allah be upon him, in a dream, that he will see him on the Day of Resurrection.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw",
+    "s.shaytan",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -19733,6 +20304,22 @@
   {
    "id": "3916:benefits",
    "reason": "Benefit 13 quotes «وعلى رغم أنف أبي ذر» «كما في بعض الروايات», the wording of another narration (al-Bukhari, Muslim), not this hadith's text in our data and in no HadeethEnc Arabic text: a narration with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as yo am ps ml ta and ha; their reason copied. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4179:sharh",
+   "reason": "Sentences 2-3 quote other narrations in quotation marks: «قالت: والله، ما بي إلا كراهية أن يتشاءم الناس، بأول من يقوم في مقام رسول الله صلى الله عليه وسلم» and «ليصل بالناس أبو بكر فإنكن صواحب يوسف» (رواية في مسلم), in no HadeethEnc Arabic text of our data, and «وما حملني على مراجعته إلا أنه لم يقع في قلبي أن يحب الناس بعده رجلاً قام مقامه», HadeethEnc 66356 with words changed (66356: «وما حملني على كثرة مراجعته…»); the checker asks to declare them or leave the row: hadiths with no number here, and a numbered hadith quoted with changed words (the coordinator's ruling: left out, neither kept nor translated); translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as yo am ps ml ta (their reason copied). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4180:sharh",
+   "reason": "Sentence 10 gives, unquoted, «ومن يأخذه بحقه يبارك له فيه», the words of another narration of this hadith (Muslim's: «فمن يأخذ مالا بحقه يبارك له فيه»), which stand neither in our hadith text (4180, which has only «من يأخذه بغير حقه») nor in any HadeethEnc Arabic text of our data (checked; 3703 has «بورك له فيه» in another hadith): words of a narration with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37 and the coordinator's ruling (other-narration words): left out; 4180:benefits translated. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4182:sharh",
+   "reason": "Sentence 6 is «ووضعته كرهًا» alone, two words of 46:15, and sentence 7 quotes 46:15 in part; the coordinator's ruling (23 Nov 2026) leaves this row out in yo am ps ml ta with the reason «tool cannot declare a two-word partial; no transliteration in non-Latin script (decision 62ب)», so so (Somali) is left out with them (one route; the coordinator's ruling on 4182); decision 37. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4192:sharh",
+   "reason": "Sentence 10 quotes, from Ahmad and al-Tirmidhi's al-Shama'il, Yazid al-Farisi's report with the Prophet's words «إن الشيطان لا يسِتطيع أن يتشبَّه بي، فمن رآني في النوم فقد رآني» and Ibn Abbas's reply, and sentences 7 and 8 quote other narrations («من رآني في المنام فقد رأى الحق», «من رآني في النوم فقد رآني، إنه لا ينبغي للشيطان أن يتمثل في صورتي»); none stands word for word in a HadeethEnc Arabic text of our data: narrations with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8) and yo am ps ml ta (their reason copied). Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }

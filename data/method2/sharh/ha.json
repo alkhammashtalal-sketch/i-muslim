@@ -11162,6 +11162,281 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "5215:benefits",
+   "hadith": "5215",
+   "field": "benefits",
+   "ar": [
+    "حصول خسوف الشمس على عهد رسول الله -صلى الله عليه وسلم-.",
+    "مشروعية صلاة الكسوف عند وجوده في أي ساعة.",
+    "مشروعية الإتيان بالصلاة على الوصف المذكور في هذا الحديث.",
+    "مشروعية التطويل بقيامها، وركوعها، وسجودها.",
+    "أن يكون ابتداء وقت الصلاة من الكسوف، وانتهاؤها بالتجلي.",
+    "مشروعية الخطبة والموعظة والتخويف في صلاة الكسوف.",
+    "ابتداء الخطبة بحمد الله، والثناء عليه؛ لأنه من الأدب.",
+    "بيان أن الشمس والقمر من آيات الله الكونية، الدالة على قدرته وحكمته.",
+    "كون الكسوف يحدث لتخويف العباد، وتحذيرهم عقاب الله -تعالى-، وهذا لا ينافي الأسباب الفلكية العلمية للكسوف، فالأول سبب شرعي والثاني سبب حسي.",
+    "إزالة ما علق بأذهان أهل الجاهلية من أن الكسوف والخسوف، أو انقضاض الكواكب، إنما هو لموت العظماء أو لحياتهم.",
+    "الأمر بالدعاء، والصلاة، والصدقة، عند حدوث الكسوف أو الخسوف.",
+    "أن فعل هذه العبادات يقي من عذاب الله وعقابه.",
+    "تحذير النبي -صلى الله عليه وسلم- من الزنا، وأنه من الكبائر، التي يغار الله -تعالى- عند ارتكابها.",
+    "إثبات صفة الغيرة لله -تعالى-، إثباتًا يليق بجلاله- بلا تعطيل ولا تأويل ولا تشبيه.",
+    "شدة ما أعده الله من العذاب لأهل المعاصي، مما لا يعلمه الناس، ولو علموه لاشتد خوفهم وقلقهم.",
+    "أن الله -سبحانه وتعالى- يطلع نبيه -صلى الله عليه وسلم- على علوم من الغيب، لا تحتمل الأمة علمها.",
+    "سعة علمه -صلى الله عليه وسلم- بربه وقوة قلبه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5215",
+   "sentences": [
+    "Faruwar husufin rana a zamanin Manzon Allah tsira da amincin Allah su tabbata agare shi.",
+    "Shar'anta sallar kusufi idan ya faru a kowace sa'a.",
+    "Shar'anta yin sallar bisa siffar da aka ambata a cikin wannan hadisi.",
+    "Shar'anta tsawaita tsayuwarta, da ruku'inta, da sujjadarta.",
+    "Cewa farkon lokacin sallar yana farawa ne daga kusufin, kuma ƙarshensa shi ne bayyanar ranar.",
+    "Shar'anta huɗuba da wa'azi da tsoratarwa a sallar kusufi.",
+    "Fara huɗuba da godiya ga Allah da yabonsa;",
+    "domin hakan yana daga ladabi.",
+    "Bayanin cewa rana da wata suna daga ayoyin Allah na halitta, masu nuni ga ikonsa da hikimarsa.",
+    "Kasancewar kusufi yana faruwa ne domin tsoratar da bayi, da gargaɗinsu daga azabar Allah Maɗaukakin sarki, kuma wannan ba ya kore dalilan ilimin falaki na kusufin, domin na farko dalili ne na shari'a, na biyu kuma dalili ne na zahiri da ake ji.",
+    "Kawar da abin da ya makale a zukatan mutanen Jahiliyya na cewa kusufin rana da husufin wata, ko faɗuwar taurari, ana yin su ne kawai saboda mutuwar manyan mutane ko rayuwarsu.",
+    "Umarni da addu'a, da salla, da sadaka, yayin da kusufin rana ko husufin wata ya faru.",
+    "Cewa aikata waɗannan ayyukan ibada yana kare mutum daga azabar Allah da uƙubarsa.",
+    "Gargaɗin Annabi tsira da amincin Allah su tabbata agare shi daga zina, kuma tana daga cikin manyan zunubai, waɗanda Allah Maɗaukakin sarki yake kishi idan aka aikata su.",
+    "Tabbatar da siffar kishi ga Allah Maɗaukakin sarki, tabbatarwa wadda ta dace da girmansa, ba tare da kore ta ba, ko karkatar da ma'anarta, ko kamanta ta ba.",
+    "Tsananin azabar da Allah ya tanadar wa masu saɓo, wadda mutane ba su san ta ba, kuma da sun san ta da tsoronsu da damuwarsu sun tsananta.",
+    "Cewa Allah tsarki ya tabbata a gare Shi yana sanar da Annabinsa tsira da amincin Allah su tabbata agare shi wasu ilimomi na gaibi, waɗanda al'umma ba za ta iya ɗaukar saninsu ba.",
+    "Faɗin iliminsa tsira da amincin Allah su tabbata agare shi game da Ubangijinsa da ƙarfin zuciyarsa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "text": [
+    "Faruwar husufin rana a zamanin Manzon Allah tsira da amincin Allah su tabbata agare shi.",
+    "Shar'anta sallar kusufi idan ya faru a kowace sa'a.",
+    "Shar'anta yin sallar bisa siffar da aka ambata a cikin wannan hadisi.",
+    "Shar'anta tsawaita tsayuwarta, da ruku'inta, da sujjadarta.",
+    "Cewa farkon lokacin sallar yana farawa ne daga kusufin, kuma ƙarshensa shi ne bayyanar ranar.",
+    "Shar'anta huɗuba da wa'azi da tsoratarwa a sallar kusufi.",
+    "Fara huɗuba da godiya ga Allah da yabonsa; domin hakan yana daga ladabi.",
+    "Bayanin cewa rana da wata suna daga ayoyin Allah na halitta, masu nuni ga ikonsa da hikimarsa.",
+    "Kasancewar kusufi yana faruwa ne domin tsoratar da bayi, da gargaɗinsu daga azabar Allah Maɗaukakin sarki, kuma wannan ba ya kore dalilan ilimin falaki na kusufin, domin na farko dalili ne na shari'a, na biyu kuma dalili ne na zahiri da ake ji.",
+    "Kawar da abin da ya makale a zukatan mutanen Jahiliyya na cewa kusufin rana da husufin wata, ko faɗuwar taurari, ana yin su ne kawai saboda mutuwar manyan mutane ko rayuwarsu.",
+    "Umarni da addu'a, da salla, da sadaka, yayin da kusufin rana ko husufin wata ya faru.",
+    "Cewa aikata waɗannan ayyukan ibada yana kare mutum daga azabar Allah da uƙubarsa.",
+    "Gargaɗin Annabi tsira da amincin Allah su tabbata agare shi daga zina, kuma tana daga cikin manyan zunubai, waɗanda Allah Maɗaukakin sarki yake kishi idan aka aikata su.",
+    "Tabbatar da siffar kishi ga Allah Maɗaukakin sarki, tabbatarwa wadda ta dace da girmansa, ba tare da kore ta ba, ko karkatar da ma'anarta, ko kamanta ta ba.",
+    "Tsananin azabar da Allah ya tanadar wa masu saɓo, wadda mutane ba su san ta ba, kuma da sun san ta da tsoronsu da damuwarsu sun tsananta.",
+    "Cewa Allah tsarki ya tabbata a gare Shi yana sanar da Annabinsa tsira da amincin Allah su tabbata agare shi wasu ilimomi na gaibi, waɗanda al'umma ba za ta iya ɗaukar saninsu ba.",
+    "Faɗin iliminsa tsira da amincin Allah su tabbata agare shi game da Ubangijinsa da ƙarfin zuciyarsa."
+   ],
+   "backSentences": [
+    "The occurrence of a solar eclipse in the time of the Messenger of Allah (peace and blessings of Allah be upon him).",
+    "The legitimacy of the eclipse prayer when it happens at any hour.",
+    "The legitimacy of performing the prayer in the manner mentioned in this hadith.",
+    "The legitimacy of lengthening its standing, its bowing and its prostration.",
+    "That the start of the prayer's time is from the eclipse, and its end is when the sun becomes clear.",
+    "The legitimacy of a sermon, admonition and warning in the eclipse prayer.",
+    "Beginning the sermon with praise of Allah and extolling Him;",
+    "because that is part of good manners.",
+    "Explaining that the sun and the moon are among the signs of Allah in creation, which show His power and His wisdom.",
+    "That the eclipse happens to make the servants fear and to warn them of the punishment of Allah the Exalted, and this does not deny the scientific astronomical causes of the eclipse, for the first is a cause of the Shari'ah and the second a cause perceived by the senses.",
+    "Removing what stuck in the minds of the people of the Jahiliyyah, that a solar eclipse and a lunar eclipse, or the falling of stars, happen only for the death of great people or their life.",
+    "The command to supplicate, pray and give charity when a solar or lunar eclipse happens.",
+    "That doing these acts of worship protects one from the punishment of Allah and His penalty.",
+    "The Prophet's (peace and blessings of Allah be upon him) warning against fornication, and that it is among the major sins at whose commission Allah the Exalted feels jealousy.",
+    "Affirming the attribute of jealousy for Allah the Exalted, an affirmation befitting His majesty, without denying it, distorting its meaning or likening it.",
+    "The severity of the punishment Allah has prepared for the sinners, which people do not know; had they known it, their fear and worry would have grown severe.",
+    "That Allah, glory be to Him, informs His Prophet (peace and blessings of Allah be upon him) of some knowledge of the unseen which the nation could not bear to know.",
+    "The breadth of his (peace and blessings of Allah be upon him) knowledge of his Lord and the strength of his heart."
+   ],
+   "backTranslation": "The occurrence of a solar eclipse in the time of the Messenger of Allah (peace and blessings of Allah be upon him). The legitimacy of the eclipse prayer when it happens at any hour. The legitimacy of performing the prayer in the manner mentioned in this hadith. The legitimacy of lengthening its standing, its bowing and its prostration. That the start of the prayer's time is from the eclipse, and its end is when the sun becomes clear. The legitimacy of a sermon, admonition and warning in the eclipse prayer. Beginning the sermon with praise of Allah and extolling Him; because that is part of good manners. Explaining that the sun and the moon are among the signs of Allah in creation, which show His power and His wisdom. That the eclipse happens to make the servants fear and to warn them of the punishment of Allah the Exalted, and this does not deny the scientific astronomical causes of the eclipse, for the first is a cause of the Shari'ah and the second a cause perceived by the senses. Removing what stuck in the minds of the people of the Jahiliyyah, that a solar eclipse and a lunar eclipse, or the falling of stars, happen only for the death of great people or their life. The command to supplicate, pray and give charity when a solar or lunar eclipse happens. That doing these acts of worship protects one from the punishment of Allah and His penalty. The Prophet's (peace and blessings of Allah be upon him) warning against fornication, and that it is among the major sins at whose commission Allah the Exalted feels jealousy. Affirming the attribute of jealousy for Allah the Exalted, an affirmation befitting His majesty, without denying it, distorting its meaning or likening it. The severity of the punishment Allah has prepared for the sinners, which people do not know; had they known it, their fear and worry would have grown severe. That Allah, glory be to Him, informs His Prophet (peace and blessings of Allah be upon him) of some knowledge of the unseen which the nation could not bear to know. The breadth of his (peace and blessings of Allah be upon him) knowledge of his Lord and the strength of his heart.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.ibadah",
+    "s.nabi",
+    "s.rasul",
+    "s.sadaqah",
+    "s.salah",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5219:sharh",
+   "hadith": "5219",
+   "field": "sharh",
+   "ar": "أمَّر عمرُ بن الخطاب رضي الله عنه سعدَ بن أبي وقاص رضي الله عنه على الكوفة، فشكاه أهل الكوفة إلى أمير المؤمنين عمر، حتى قالوا إنه لا يحسن أن يصلي، وهو صحابي جليل شهد له النبي صلى الله عليه وسلم بالجنة، فأرسل إليه عمر، فحضر وقال له: إن أهل الكوفة شكوك حتى قالوا: إنك لا تحسن تصلي، فأخبره سعد رضي الله عنه أنه كان يصلي بهم صلاة النبي صلى الله عليه وسلم وذكر صلاة العشاء وكأنها - والله أعلم - هي التي وقع تعيينها من هؤلاء الشكاة، فقال: إني لأصلي بهم صلاة رسول الله صلى الله عليه وسلم، لا أنقص منها، فكنت أطول في العشاء بالأوليين وأقصر في الأخريين، فقال له عمر رضي الله عنه: ذلك الظن بك يا أبا إسحاق، فزكاه عمر؛ لأن هذا هو الظن به، أنه يحسن الصلاة وأنه يصلي بقومه الذين أمر عليهم صلاة النبي صلى الله عليه وسلم ولكن مع ذلك تحرى ذلك عمر رضي الله عنه؛ لأنه يتحمل المسئولية ويعرف قدر المسئولية، أرسل رجالًا إلى أهل الكوفة، يسألونهم عن سعد وعن سيرته، فكان هؤلاء الرجال، لا يدخلون مسجدًا ويسألون عن سعد إلا أثنوا عليه معروفًا.\nحتى أتى هؤلاء الرجال إلى مسجد بني عبس، فسألوهم، فقام رجل فقال: أما إذ ناشدتمونا، فإن هذا الرجل لا يخرج في الجهاد، ولا يقسم بالسوية إذا غنم، ولا يعدل في القضية إذا حكم بين الناس، فاتهمه هذه التهم، فهي تهم ثلاث، فقال سعد بن أبي وقاص رضي الله عنه: أمَا إن قلت كذا فلأدعون عليك بثلاث دعوات، دعا عليه أن يطيل الله تعالى عمره وفقره ويعرضه للفتن، نسأل الله العافية، ثلاث دعوات عظيمة، لكنه رضي الله عنه استثنى، قال: إن كان عبدك هذا قام رياء وسمعة يعني لا بحق، فأجاب الله دعاءه، فعمر هذا الرجل طويلًا وشاخ حتى إن حاجبيه سقطت على عينيه من الكبر، وكان فقيرًا وعرض للفتن، حتى وهو في هذه الحال وهو كبير إلى هذا الحد كان يتعرض للجواري، يتعرض لهن في الأسواق ليغمزهن والعياذ بالله، وكان يقول عن نفسه شيخ مفتون كبير أصابتني دعوة سعد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5219",
+   "sentences": [
+    "Umar ɗan Khaɗɗab Allah Ya yarda da shi ya naɗa Sa'ad ɗan Abu Waƙƙas Allah Ya yarda da shi gwamna a kan Kufa, sai mutanen Kufa suka kai ƙararsa wurin Sarkin Muminai Umar, har suka ce shi ba ya iya yin salla da kyau, alhali shi babban Sahabi ne wanda Annabi tsira da amincin Allah su tabbata agare shi ya shaida masa da Aljanna; sai Umar ya aika masa, ya halarta, sai Umar ya ce masa: mutanen Kufa sun kai ƙararka har suka ce: «إنك لا تحسن تصلي»; sai Sa'ad Allah Ya yarda da shi ya ba shi labarin cewa yana yi musu sallar Annabi tsira da amincin Allah su tabbata agare shi, ya kuma ambaci sallar Isha'i, kamar dai -Allah ne Mafi sani- ita ce waɗannan masu ƙarar suka ayyana, sai Sa'ad ya ce: lallai ina yi musu sallar Manzon Allah tsira da amincin Allah su tabbata agare shi, ba na rage komai daga gare ta, na kasance ina tsawaitawa a Isha'i a raka'o'i biyu na farko, ina takaitawa a biyu na ƙarshe; sai Umar Allah Ya yarda da shi ya ce masa: «ذلك الظن بك يا أبا إسحاق», sai Umar ya tsarkake shi;",
+    "domin wannan shi ne zaton da ake yi masa, cewa yana iya yin salla da kyau, kuma yana yi wa mutanensa da aka naɗa shi a kansu sallar Annabi tsira da amincin Allah su tabbata agare shi; amma duk da haka Umar Allah Ya yarda da shi ya bincika hakan;",
+    "domin shi yana ɗaukar nauyi kuma ya san girman nauyin, sai ya aika wasu mazaje zuwa ga mutanen Kufa, suna tambayarsu game da Sa'ad da halayensa, sai waɗannan mazajen ba su shiga wani masallaci suna tambaya game da Sa'ad ba sai an yabe shi da alheri.",
+    "Har waɗannan mazajen suka zo masallacin Banu Abs, suka tambaye su, sai wani mutum ya tashi ya ce: to tun da kun rantsar da mu, lallai wannan mutumin ba ya fita jihadi, «ولا يقسم بالسوية» idan ya samu ganima, «ولا يعدل في القضية» idan ya yi hukunci tsakanin mutane; sai ya tuhume shi da waɗannan tuhume-tuhume, tuhume-tuhume uku ne; sai Sa'ad ɗan Abu Waƙƙas Allah Ya yarda da shi ya ce: to idan ka faɗi haka, lallai zan yi maka addu'o'i uku, ya yi masa addu'a Allah Maɗaukakin sarki ya tsawaita rayuwarsa da talaucinsa, ya kuma bijirar da shi ga fitintinu, muna roƙon Allah lafiya, addu'o'i uku masu girma, amma shi Allah Ya yarda da shi ya yi togaciya, ya ce: idan wannan bawan naka «قام رياء وسمعة», wato ba da gaskiya ba, sai Allah ya amsa addu'arsa, sai wannan mutumin ya daɗe yana raye, ya tsufa har girarsa suka faɗo kan idanunsa saboda tsufa, kuma ya kasance matalauci, aka bijirar da shi ga fitintinu, har a wannan hali, alhali ya tsufa har zuwa wannan matsayi, yana tsokanar 'yan mata, yana tsokanarsu a kasuwanni domin ya yi musu ishara da ido, Allah ya tsare mu, kuma yana faɗa game da kansa: «شيخ مفتون كبير أصابتني دعوة سعد»."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Umar ɗan Khaɗɗab Allah Ya yarda da shi ya naɗa Sa'ad ɗan Abu Waƙƙas Allah Ya yarda da shi gwamna a kan Kufa, sai mutanen Kufa suka kai ƙararsa wurin Sarkin Muminai Umar, har suka ce shi ba ya iya yin salla da kyau, alhali shi babban Sahabi ne wanda Annabi tsira da amincin Allah su tabbata agare shi ya shaida masa da Aljanna; sai Umar ya aika masa, ya halarta, sai Umar ya ce masa: mutanen Kufa sun kai ƙararka har suka ce: «إنك لا تحسن تصلي»; sai Sa'ad Allah Ya yarda da shi ya ba shi labarin cewa yana yi musu sallar Annabi tsira da amincin Allah su tabbata agare shi, ya kuma ambaci sallar Isha'i, kamar dai -Allah ne Mafi sani- ita ce waɗannan masu ƙarar suka ayyana, sai Sa'ad ya ce: lallai ina yi musu sallar Manzon Allah tsira da amincin Allah su tabbata agare shi, ba na rage komai daga gare ta, na kasance ina tsawaitawa a Isha'i a raka'o'i biyu na farko, ina takaitawa a biyu na ƙarshe; sai Umar Allah Ya yarda da shi ya ce masa: «ذلك الظن بك يا أبا إسحاق», sai Umar ya tsarkake shi; domin wannan shi ne zaton da ake yi masa, cewa yana iya yin salla da kyau, kuma yana yi wa mutanensa da aka naɗa shi a kansu sallar Annabi tsira da amincin Allah su tabbata agare shi; amma duk da haka Umar Allah Ya yarda da shi ya bincika hakan; domin shi yana ɗaukar nauyi kuma ya san girman nauyin, sai ya aika wasu mazaje zuwa ga mutanen Kufa, suna tambayarsu game da Sa'ad da halayensa, sai waɗannan mazajen ba su shiga wani masallaci suna tambaya game da Sa'ad ba sai an yabe shi da alheri.\n\nHar waɗannan mazajen suka zo masallacin Banu Abs, suka tambaye su, sai wani mutum ya tashi ya ce: to tun da kun rantsar da mu, lallai wannan mutumin ba ya fita jihadi, «ولا يقسم بالسوية» idan ya samu ganima, «ولا يعدل في القضية» idan ya yi hukunci tsakanin mutane; sai ya tuhume shi da waɗannan tuhume-tuhume, tuhume-tuhume uku ne; sai Sa'ad ɗan Abu Waƙƙas Allah Ya yarda da shi ya ce: to idan ka faɗi haka, lallai zan yi maka addu'o'i uku, ya yi masa addu'a Allah Maɗaukakin sarki ya tsawaita rayuwarsa da talaucinsa, ya kuma bijirar da shi ga fitintinu, muna roƙon Allah lafiya, addu'o'i uku masu girma, amma shi Allah Ya yarda da shi ya yi togaciya, ya ce: idan wannan bawan naka «قام رياء وسمعة», wato ba da gaskiya ba, sai Allah ya amsa addu'arsa, sai wannan mutumin ya daɗe yana raye, ya tsufa har girarsa suka faɗo kan idanunsa saboda tsufa, kuma ya kasance matalauci, aka bijirar da shi ga fitintinu, har a wannan hali, alhali ya tsufa har zuwa wannan matsayi, yana tsokanar 'yan mata, yana tsokanarsu a kasuwanni domin ya yi musu ishara da ido, Allah ya tsare mu, kuma yana faɗa game da kansa: «شيخ مفتون كبير أصابتني دعوة سعد».",
+   "backSentences": [
+    "Umar ibn al-Khattab, may Allah be pleased with him, appointed Sa'd ibn Abi Waqqas, may Allah be pleased with him, governor over Kufah, and the people of Kufah complained about him to the Commander of the Believers, Umar, until they said he did not pray well, although he was a great Companion to whom the Prophet (peace and blessings of Allah be upon him) bore witness of Paradise; so Umar sent for him, he came, and Umar said to him: the people of Kufah complained about you until they said: «إنك لا تحسن تصلي»; then Sa'd, may Allah be pleased with him, told him that he used to lead them in the prayer of the Prophet (peace and blessings of Allah be upon him), and he mentioned the Isha prayer, as if -and Allah knows best- it was the one these complainers had named, and Sa'd said: I do lead them in the prayer of the Messenger of Allah (peace and blessings of Allah be upon him), I leave nothing out of it, I used to lengthen the first two rak'ahs of Isha and shorten the last two; then Umar, may Allah be pleased with him, said to him: «ذلك الظن بك يا أبا إسحاق», and Umar declared him upright;",
+    "because this was what was thought of him, that he prayed well and led his people over whom he was appointed in the prayer of the Prophet (peace and blessings of Allah be upon him); but even so Umar, may Allah be pleased with him, investigated that;",
+    "because he bore the responsibility and knew the weight of the responsibility, he sent men to the people of Kufah asking them about Sa'd and his conduct, and these men did not enter a mosque asking about Sa'd but he was praised with good.",
+    "Until these men came to the mosque of Banu Abs and asked them, and a man stood up and said: since you have adjured us, this man does not go out in jihad, «ولا يقسم بالسوية» when he takes booty, «ولا يعدل في القضية» when he judges between people; so he accused him with these accusations, three accusations; then Sa'd ibn Abi Waqqas, may Allah be pleased with him, said: if you have said this, I will make three supplications against you; he supplicated that Allah the Exalted lengthen his life and his poverty, and expose him to trials, we ask Allah for well-being, three great supplications, but he, may Allah be pleased with him, made an exception, he said: if this servant of Yours «قام رياء وسمعة», that is, not truthfully; so Allah answered his supplication, and this man lived long and grew old until his eyebrows fell over his eyes from old age, and he was poor and exposed to trials, until even in this state, old to this degree, he would accost young girls, accost them in the markets to wink at them, may Allah protect us, and he would say about himself: «شيخ مفتون كبير أصابتني دعوة سعد»."
+   ],
+   "backTranslation": "Umar ibn al-Khattab, may Allah be pleased with him, appointed Sa'd ibn Abi Waqqas, may Allah be pleased with him, governor over Kufah, and the people of Kufah complained about him to the Commander of the Believers, Umar, until they said he did not pray well, although he was a great Companion to whom the Prophet (peace and blessings of Allah be upon him) bore witness of Paradise; so Umar sent for him, he came, and Umar said to him: the people of Kufah complained about you until they said: «إنك لا تحسن تصلي»; then Sa'd, may Allah be pleased with him, told him that he used to lead them in the prayer of the Prophet (peace and blessings of Allah be upon him), and he mentioned the Isha prayer, as if -and Allah knows best- it was the one these complainers had named, and Sa'd said: I do lead them in the prayer of the Messenger of Allah (peace and blessings of Allah be upon him), I leave nothing out of it, I used to lengthen the first two rak'ahs of Isha and shorten the last two; then Umar, may Allah be pleased with him, said to him: «ذلك الظن بك يا أبا إسحاق», and Umar declared him upright; because this was what was thought of him, that he prayed well and led his people over whom he was appointed in the prayer of the Prophet (peace and blessings of Allah be upon him); but even so Umar, may Allah be pleased with him, investigated that; because he bore the responsibility and knew the weight of the responsibility, he sent men to the people of Kufah asking them about Sa'd and his conduct, and these men did not enter a mosque asking about Sa'd but he was praised with good. Until these men came to the mosque of Banu Abs and asked them, and a man stood up and said: since you have adjured us, this man does not go out in jihad, «ولا يقسم بالسوية» when he takes booty, «ولا يعدل في القضية» when he judges between people; so he accused him with these accusations, three accusations; then Sa'd ibn Abi Waqqas, may Allah be pleased with him, said: if you have said this, I will make three supplications against you; he supplicated that Allah the Exalted lengthen his life and his poverty, and expose him to trials, we ask Allah for well-being, three great supplications, but he, may Allah be pleased with him, made an exception, he said: if this servant of Yours «قام رياء وسمعة», that is, not truthfully; so Allah answered his supplication, and this man lived long and grew old until his eyebrows fell over his eyes from old age, and he was poor and exposed to trials, until even in this state, old to this degree, he would accost young girls, accost them in the markets to wink at them, may Allah protect us, and he would say about himself: «شيخ مفتون كبير أصابتني دعوة سعد».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "إنك لا تحسن تصلي",
+    "ذلك الظن بك يا أبا إسحاق",
+    "ولا يقسم بالسوية",
+    "ولا يعدل في القضية",
+    "قام رياء وسمعة",
+    "شيخ مفتون كبير أصابتني دعوة سعد"
+   ],
+   "keptMore": [
+    {
+     "ar": "إنك لا تحسن تصلي",
+     "why": "speech"
+    },
+    {
+     "ar": "ولا يقسم بالسوية",
+     "why": "speech"
+    },
+    {
+     "ar": "ولا يعدل في القضية",
+     "why": "speech"
+    },
+    {
+     "ar": "قام رياء وسمعة",
+     "why": "speech"
+    },
+    {
+     "ar": "شيخ مفتون كبير أصابتني دعوة سعد",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5219:benefits",
+   "hadith": "5219",
+   "field": "benefits",
+   "ar": [
+    "أن من تولى أمرًا في الناس فإنه لا يسلم منهم مهما كانت منزلته، لابد أن يناله السوء.",
+    "جواز دعاء المظلوم على ظالمه بمثل ما ظلمه.",
+    "أن الله -تعالى- يستجيب دعاء المظلوم.",
+    "أنه يجوز للإنسان أن يستثني في الدعاء، إذا دعا على شخص يستثني فيقول: اللهم إن كان كذا فافعل به كذا.",
+    "حرص أمير المؤمنين عمر -رضي الله عنه- على الرعية وتحمله المسئولية والإحساس بها وشعوره بها -رضي الله عنه-.",
+    "كرامة ظاهرة لسعد بن أبي وقاص -رضي الله عنه- وأنه مستجاب الدعاء.",
+    "يجب على الحاكم ألا يحكم بالسماع من طرف قبل التثبت وسماعه من الطرف الأخر.",
+    "تثبت أمير المؤمنين في الأخبار لا يقدح في عماله وولاته.",
+    "مخاطبة الرجل الجليل بكنيته كما صنع عمر فقال لسعد: يا أبا إسحاق.",
+    "عزل عمر سعدًا؛ حسمًا لمادة الفتنة، وإيثارا لقربه منه لكونه من أهل الشورى، وفي ذلك بيان جواز عزل الإمام بعض عماله إذا شكى إليه وإن لم يثبت عليه شيء إذا اقتضت المصلحة الشرعية ذلك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5219",
+   "sentences": [
+    "Cewa wanda ya karɓi wani al'amari na mutane ba ya kuɓuta daga gare su komai matsayinsa, dole ne wani mummunan abu ya same shi.",
+    "Halaccin wanda aka zalunta ya yi wa azzaluminsa addu'a da irin abin da ya zalunce shi da shi.",
+    "Cewa Allah Maɗaukakin sarki yana amsa addu'ar wanda aka zalunta.",
+    "Cewa ya halatta mutum ya yi togaciya a cikin addu'a; idan ya yi wa wani addu'a, sai ya yi togaciya ya ce: Ya Allah idan ya kasance haka, to ka yi masa kaza.",
+    "Kwaɗayin Sarkin Muminai Umar Allah Ya yarda da shi game da talakawa, da ɗaukar nauyinsa, da jin nauyin a ransa da saninsa gare shi, Allah Ya yarda da shi.",
+    "Karama bayyananniya ga Sa'ad ɗan Abu Waƙƙas Allah Ya yarda da shi, kuma shi mai karɓaɓɓiyar addu'a ne.",
+    "Wajibi ne a kan mai mulki kada ya yi hukunci da jin ta bakin ɓangare ɗaya kafin ya tabbatar kuma ya ji ta bakin ɗaya ɓangaren.",
+    "Tabbatarwar Sarkin Muminai game da labarai ba ta zama suka ga ma'aikatansa da gwamnoninsa.",
+    "Yin magana da babban mutum da alkunyarsa, kamar yadda Umar ya yi, ya ce wa Sa'ad: Ya Aba Ishaq.",
+    "Umar ya sauke Sa'ad;",
+    "domin yanke tushen fitina, da fifita kasancewarsa kusa da shi saboda kasancewarsa daga cikin mutanen shawara; kuma a cikin haka akwai bayanin halaccin shugaba ya sauke wasu daga cikin ma'aikatansa idan aka kai ƙararsu gare shi ko da ba a tabbatar da wani abu a kansu ba, idan maslaha ta shari'a ta bukaci hakan."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "text": [
+    "Cewa wanda ya karɓi wani al'amari na mutane ba ya kuɓuta daga gare su komai matsayinsa, dole ne wani mummunan abu ya same shi.",
+    "Halaccin wanda aka zalunta ya yi wa azzaluminsa addu'a da irin abin da ya zalunce shi da shi.",
+    "Cewa Allah Maɗaukakin sarki yana amsa addu'ar wanda aka zalunta.",
+    "Cewa ya halatta mutum ya yi togaciya a cikin addu'a; idan ya yi wa wani addu'a, sai ya yi togaciya ya ce: Ya Allah idan ya kasance haka, to ka yi masa kaza.",
+    "Kwaɗayin Sarkin Muminai Umar Allah Ya yarda da shi game da talakawa, da ɗaukar nauyinsa, da jin nauyin a ransa da saninsa gare shi, Allah Ya yarda da shi.",
+    "Karama bayyananniya ga Sa'ad ɗan Abu Waƙƙas Allah Ya yarda da shi, kuma shi mai karɓaɓɓiyar addu'a ne.",
+    "Wajibi ne a kan mai mulki kada ya yi hukunci da jin ta bakin ɓangare ɗaya kafin ya tabbatar kuma ya ji ta bakin ɗaya ɓangaren.",
+    "Tabbatarwar Sarkin Muminai game da labarai ba ta zama suka ga ma'aikatansa da gwamnoninsa.",
+    "Yin magana da babban mutum da alkunyarsa, kamar yadda Umar ya yi, ya ce wa Sa'ad: Ya Aba Ishaq.",
+    "Umar ya sauke Sa'ad; domin yanke tushen fitina, da fifita kasancewarsa kusa da shi saboda kasancewarsa daga cikin mutanen shawara; kuma a cikin haka akwai bayanin halaccin shugaba ya sauke wasu daga cikin ma'aikatansa idan aka kai ƙararsu gare shi ko da ba a tabbatar da wani abu a kansu ba, idan maslaha ta shari'a ta bukaci hakan."
+   ],
+   "backSentences": [
+    "That whoever takes charge of a matter among people is not safe from them whatever his rank; some harm must reach him.",
+    "The permissibility of the wronged person supplicating against his wrongdoer with the like of the wrong done to him.",
+    "That Allah the Exalted answers the supplication of the wronged.",
+    "That a person may make an exception in supplication; if he supplicates against someone, he makes an exception and says: O Allah, if it is so, then do such to him.",
+    "The care of the Commander of the Believers Umar, may Allah be pleased with him, for the subjects, his bearing of the responsibility, his feeling of it and his awareness of it, may Allah be pleased with him.",
+    "A clear miracle of honour for Sa'd ibn Abi Waqqas, may Allah be pleased with him, and that his supplication was answered.",
+    "The ruler must not judge by hearing one side before verifying and hearing the other side.",
+    "The Commander of the Believers verifying reports is not a criticism of his officials and governors.",
+    "Addressing a man of standing by his kunyah, as Umar did when he said to Sa'd: O Abu Ishaq.",
+    "Umar's removal of Sa'd;",
+    "to cut off the root of trouble, and preferring to have him near since he was one of the people of the shura; and in that is the explanation that the leader may remove some of his officials if complaints about them are brought to him, even if nothing is proven against them, if the interest of the Shari'ah requires it."
+   ],
+   "backTranslation": "That whoever takes charge of a matter among people is not safe from them whatever his rank; some harm must reach him. The permissibility of the wronged person supplicating against his wrongdoer with the like of the wrong done to him. That Allah the Exalted answers the supplication of the wronged. That a person may make an exception in supplication; if he supplicates against someone, he makes an exception and says: O Allah, if it is so, then do such to him. The care of the Commander of the Believers Umar, may Allah be pleased with him, for the subjects, his bearing of the responsibility, his feeling of it and his awareness of it, may Allah be pleased with him. A clear miracle of honour for Sa'd ibn Abi Waqqas, may Allah be pleased with him, and that his supplication was answered. The ruler must not judge by hearing one side before verifying and hearing the other side. The Commander of the Believers verifying reports is not a criticism of his officials and governors. Addressing a man of standing by his kunyah, as Umar did when he said to Sa'd: O Abu Ishaq. Umar's removal of Sa'd; to cut off the root of trouble, and preferring to have him near since he was one of the people of the shura; and in that is the explanation that the leader may remove some of his officials if complaints about them are brought to him, even if nothing is proven against them, if the interest of the Shari'ah requires it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.mumin",
+    "s.ra",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
@@ -11288,6 +11563,10 @@
   {
    "id": "5142:sharh",
    "reason": "Sentence 2 quotes «كان فيما كان قبلكم محدثون» (the checker asks to declare it or leave the row) and sentence 4 gives «إن يكن فيه محدثون فإنه عمر»: the explained hadith (HadeethEnc 5142, «لقد كان فيما قبلكم من الأمم ناس محدثون … فإن يك في أمتي أحد فإنه عمر») with several words changed, the wording of another narration; not the hadith's own words with one word changed (no keptMore keeps it), and translating it would translate a hadith (CLAUDE.md §1); decision 37 and the coordinator's rulings (other-narration words; a numbered hadith quoted with changed words): left out. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "5215:sharh",
+   "reason": "Sentence 1 reports, unquoted, what some said at the eclipse, «فقال بعضهم: كَسَفت لموت إبراهيم» (the people's words in other narrations of the eclipse, al-Mughirah's in al-Bukhari and Muslim), words that stand neither in our hadith text (5215) nor in any HadeethEnc Arabic text of our data (checked): words of a narration with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37 and the coordinator's ruling (other-narration words): left out; 5215:benefits translated. Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
