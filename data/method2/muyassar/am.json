@@ -16211,6 +16211,199 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:61",
+   "ar": "وإذا نُصح هؤلاء، وقيل لهم: تعالوا إلى ما أنزل الله، وإلى الرسول محمد صلى الله عليه وسلم، وهديه، أبصَرْتَ الذين يظهرون الإيمان ويبطنون الكفر، يعرضون عنك إعراضًا.",
+   "sentences": [
+    "እነዚህ በተመከሩ ጊዜና “ለእነርሱም፡- «አላህ ወደ አወረደው (ቁርኣን)ና ወደ መልክተኛው ኑ» በተባሉ ጊዜ” [አን-ኒሳእ 4:61፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ወደ መልክተኛው ወደ ሙሐመድ ﷺ እና ወደ መመሪያው –፣ እነዚያን እምነትን የሚያሳዩና ክህደትን የሚደብቁትን ከአንተ ፍጹም ፊታቸውን ሲያዞሩ ታያቸዋለህ።"
+   ],
+   "text": "እነዚህ በተመከሩ ጊዜና “ለእነርሱም፡- «አላህ ወደ አወረደው (ቁርኣን)ና ወደ መልክተኛው ኑ» በተባሉ ጊዜ” [አን-ኒሳእ 4:61፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ወደ መልክተኛው ወደ ሙሐመድ ﷺ እና ወደ መመሪያው –፣ እነዚያን እምነትን የሚያሳዩና ክህደትን የሚደብቁትን ከአንተ ፍጹም ፊታቸውን ሲያዞሩ ታያቸዋለህ።",
+   "backSentences": [
+    "When these were advised and \"to them: «towards what Allah sent down (the Qur'an), and towards the Messenger, come», at the time they were told\" [4:61, translation of the meanings by Sadiq] – towards the Messenger Muhammad ﷺ and towards his guidance –, you see those who show faith and hide disbelief turning their faces from you completely."
+   ],
+   "backTranslation": "When these were advised and \"to them: «towards what Allah sent down (the Qur'an), and towards the Messenger, come», at the time they were told\" [4:61, translation of the meanings by Sadiq] – towards the Messenger Muhammad ﷺ and towards his guidance –, you see those who show faith and hide disbelief turning their faces from you completely.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:61",
+     "sura": 4,
+     "aya": 61,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ለእነርሱም፡- «አላህ ወደ አወረደው (ቁርኣን)ና ወደ መልክተኛው ኑ» በተባሉ ጊዜ",
+     "ar": "وَإِذَا قِيلَ لَهُمْ تَعَالَوْا إِلَىٰ مَا أَنزَلَ اللَّهُ وَإِلَى الرَّسُولِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:62",
+   "ar": "فكيف يكون حال أولئك المناففين، إذا حلَّت بهم مصيبة بسبب ما اقترفوه بأيديهم، ثم جاؤوك -أيها الرسول- يعتذرون، ويؤكدون لك أنهم ما قصدوا بأعمالهم تلك إلا الإحسان والتوفيق بين الخصوم؟",
+   "sentences": [
+    "እነዚያ መናፍቃን በእጆቻቸው በሠሩት ምክንያት መከራ በወረደባቸው ጊዜ፣ ከዚያም – መልክተኛ ሆይ – ይቅርታ እየጠየቁ ወደ አንተ በመጡና በእነዚያ ሥራዎቻቸው በጎ ማድረግንና በተከራካሪዎች መካከል ማስታረቅን እንጅ ሌላ እንዳላሰቡ ባረጋገጡልህ ጊዜ ሁኔታቸው እንዴት ይኾናል?"
+   ],
+   "text": "እነዚያ መናፍቃን በእጆቻቸው በሠሩት ምክንያት መከራ በወረደባቸው ጊዜ፣ ከዚያም – መልክተኛ ሆይ – ይቅርታ እየጠየቁ ወደ አንተ በመጡና በእነዚያ ሥራዎቻቸው በጎ ማድረግንና በተከራካሪዎች መካከል ማስታረቅን እንጅ ሌላ እንዳላሰቡ ባረጋገጡልህ ጊዜ ሁኔታቸው እንዴት ይኾናል?",
+   "backSentences": [
+    "How will the state of those hypocrites be when a calamity comes down on them because of what they did with their hands, then – O Messenger – they came to you asking pardon and confirmed to you that by those deeds of theirs they meant nothing other than doing good and making peace between the disputing sides?"
+   ],
+   "backTranslation": "How will the state of those hypocrites be when a calamity comes down on them because of what they did with their hands, then – O Messenger – they came to you asking pardon and confirmed to you that by those deeds of theirs they meant nothing other than doing good and making peace between the disputing sides?",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:63",
+   "ar": "أولئك هم الذين يعلم الله حقيقة ما في قلوبهم من النفاق، فتولَّ عنهم، وحذِّرهم من سوء ما هم عليه، وقل لهم قولا مؤثرًا فيهم زاجرًا لهم.",
+   "sentences": [
+    "“እነዚህ እነዚያ አላህ በልቦቻቸው ውስጥ ያለውን ሁሉ የሚያውቅባቸው ናቸው” [አን-ኒሳእ 4:63፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከንፍቅና በውስጣቸው ያለውን እውነታ –፤ ስለዚህ ከእነርሱ ፊትህን አዙር፣ ካሉበትም መጥፎ ነገር አስጠንቅቃቸው፣ በነፍሶቻቸው ውስጥ የሚሠራና ከመጥፎ የሚከለክላቸውን ቃልም ተናገራቸው።"
+   ],
+   "text": "“እነዚህ እነዚያ አላህ በልቦቻቸው ውስጥ ያለውን ሁሉ የሚያውቅባቸው ናቸው” [አን-ኒሳእ 4:63፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከንፍቅና በውስጣቸው ያለውን እውነታ –፤ ስለዚህ ከእነርሱ ፊትህን አዙር፣ ካሉበትም መጥፎ ነገር አስጠንቅቃቸው፣ በነፍሶቻቸው ውስጥ የሚሠራና ከመጥፎ የሚከለክላቸውን ቃልም ተናገራቸው።",
+   "backSentences": [
+    "\"These are those of whom Allah knows all that is inside their hearts\" [4:63, translation of the meanings by Sadiq] – the reality of hypocrisy that is inside them –; so turn your face from them, warn them of the evil they are on, and speak to them a word that works in their souls and holds them back from evil."
+   ],
+   "backTranslation": "\"These are those of whom Allah knows all that is inside their hearts\" [4:63, translation of the meanings by Sadiq] – the reality of hypocrisy that is inside them –; so turn your face from them, warn them of the evil they are on, and speak to them a word that works in their souls and holds them back from evil.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:63",
+     "sura": 4,
+     "aya": 63,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እነዚህ እነዚያ አላህ በልቦቻቸው ውስጥ ያለውን ሁሉ የሚያውቅባቸው ናቸው",
+     "ar": "أُولَٰئِكَ الَّذِينَ يَعْلَمُ اللَّهُ مَا فِي قُلُوبِهِمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:64",
+   "ar": "وما بعَثْنَا من رسول من رسلنا، إلا ليستجاب له، بأمر الله تعالى وقضائه. ولو أن هؤلاء الذين ظلموا أنفسهم باقتراف السيئات، جاؤوك -أيها الرسول- في حياتك تائبين سائلين الله أن يغفر لهم ذنوبهم، واستغفرت لهم، لوجدوا الله توابًا رحيمًا.",
+   "sentences": [
+    "ከመልክተኞቻችን ማንንም መልክተኛ በአላህ – ከፍ ያለው – ትእዛዝና ውሳኔ ምላሽ እንዲሰጠው እንጅ አልላክንም።",
+    "እነዚህ ኃጢአቶችን በመሥራት ነፍሶቻቸውን የበደሉት – መልክተኛ ሆይ – በሕይወትህ ጊዜ ተጸጻቾች ኾነው አላህ ኃጢአቶቻቸውን እንዲምርላቸው እየለመኑ ወደ አንተ በመጡና አንተም ምሕረትን በለመንክላቸው ኖሮ አላህን ጸጸትን ተቀባይ፣ አዛኝ ኾኖ ባገኙት ነበር።"
+   ],
+   "text": "ከመልክተኞቻችን ማንንም መልክተኛ በአላህ – ከፍ ያለው – ትእዛዝና ውሳኔ ምላሽ እንዲሰጠው እንጅ አልላክንም። እነዚህ ኃጢአቶችን በመሥራት ነፍሶቻቸውን የበደሉት – መልክተኛ ሆይ – በሕይወትህ ጊዜ ተጸጻቾች ኾነው አላህ ኃጢአቶቻቸውን እንዲምርላቸው እየለመኑ ወደ አንተ በመጡና አንተም ምሕረትን በለመንክላቸው ኖሮ አላህን ጸጸትን ተቀባይ፣ አዛኝ ኾኖ ባገኙት ነበር።",
+   "backSentences": [
+    "We did not send any messenger of Our messengers except to be responded to, by the command and decree of Allah – the Exalted –.",
+    "If these who wronged their souls by doing sins had come to you – O Messenger – in your lifetime as repenters, begging Allah to forgive them their sins, and you had begged forgiveness for them, they would have found Allah One who receives repentance, Compassionate."
+   ],
+   "backTranslation": "We did not send any messenger of Our messengers except to be responded to, by the command and decree of Allah – the Exalted –. If these who wronged their souls by doing sins had come to you – O Messenger – in your lifetime as repenters, begging Allah to forgive them their sins, and you had begged forgiveness for them, they would have found Allah One who receives repentance, Compassionate.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:65",
+   "ar": "أقسم الله تعالى بنفسه الكريمة أن هؤلاء لا يؤمنون حقيقة حتى يجعلوك حكمًا فيما وقع بينهم من نزاع في حياتك، ويتحاكموا إلى سنتك بعد مماتك، ثم لا يجدوا في أنفسهم ضيقًا مما انتهى إليه حكمك، وينقادوا مع ذلك انقيادًا تاماً، فالحكم بما جاء به رسول الله صلى الله عليه وسلم من الكتاب والسنة في كل شأن من شؤون الحياة من صميم الإيمان مع الرضا والتسليم.",
+   "sentences": [
+    "አላህ – ከፍ ያለው – በከበረው ራሱ ማለ፤ እነዚህ በሕይወትህ ጊዜ በመካከላቸው በተፈጠረው ክርክር ዳኛ እስኪያደርጉህ፣ ከሞትህም በኋላ ወደ ሱንናህ እስኪፋረዱ፣ ከዚያም ፍርድህ ከደረሰበት ነገር በነፍሶቻቸው ውስጥ ጥበትን እስከማያገኙና ከዚህም ጋር ሙሉ መገዛትን እስከሚገዙ ድረስ በእውነት አያምኑም፤ ስለዚህ የአላህ መልክተኛ ﷺ ባመጣው በመጽሐፉና በሱንናው በሁሉም የሕይወት ጉዳዮች መፍረድ ከውዴታና ከመታዘዝ ጋር የእምነት ዋና ክፍል ነው።"
+   ],
+   "text": "አላህ – ከፍ ያለው – በከበረው ራሱ ማለ፤ እነዚህ በሕይወትህ ጊዜ በመካከላቸው በተፈጠረው ክርክር ዳኛ እስኪያደርጉህ፣ ከሞትህም በኋላ ወደ ሱንናህ እስኪፋረዱ፣ ከዚያም ፍርድህ ከደረሰበት ነገር በነፍሶቻቸው ውስጥ ጥበትን እስከማያገኙና ከዚህም ጋር ሙሉ መገዛትን እስከሚገዙ ድረስ በእውነት አያምኑም፤ ስለዚህ የአላህ መልክተኛ ﷺ ባመጣው በመጽሐፉና በሱንናው በሁሉም የሕይወት ጉዳዮች መፍረድ ከውዴታና ከመታዘዝ ጋር የእምነት ዋና ክፍል ነው።",
+   "backSentences": [
+    "Allah – the Exalted – swore by His honoured Self: these do not truly believe until they make you judge in the dispute that arose between them in your lifetime, and seek judgment from your Sunnah after your death, then do not find tightness in their souls from what your judgment reached, and with that yield a full yielding; so judging by what the Messenger of Allah ﷺ brought, the Book and the Sunnah, in all the affairs of life, with contentment and submission, is the core part of faith."
+   ],
+   "backTranslation": "Allah – the Exalted – swore by His honoured Self: these do not truly believe until they make you judge in the dispute that arose between them in your lifetime, and seek judgment from your Sunnah after your death, then do not find tightness in their souls from what your judgment reached, and with that yield a full yielding; so judging by what the Messenger of Allah ﷺ brought, the Book and the Sunnah, in all the affairs of life, with contentment and submission, is the core part of faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:66",
+   "ar": "ولو أوجبنا على هؤلاء المنافقين المتحاكمين إلى الطاغوت أن يقتل بعضهم بعضًا، أو أن يخرجوا من ديارهم، ما استجاب لذلك إلا عدد قليل منهم، ولو أنهم استجابوا لما يُنصحون به لكان ذلك نافعًا لهم، وأقوى لإيمانهم، ولأعطيناهم من عندنا ثوابًا عظيمًا في الدنيا والآخرة، ولأرشدناهم ووفقناهم إلى طريق الله القويم.",
+   "sentences": [
+    "በእነዚህ ወደ ጣዖት በሚፋረዱት መናፍቃን ላይ ከፊላቸው ከፊሉን እንዲገድል ወይም ከአገሮቻቸው እንዲወጡ ግዴታ ባደረግን ኖሮ ከእነርሱ ጥቂት ቁጥር እንጅ ለዚያ ምላሽ ባልሰጡ ነበር፤ ለሚመከሩበትም ነገር ምላሽ በሰጡ ኖሮ ያ ለእነርሱ ጠቃሚ፣ ለእምነታቸውም ይበልጥ የሚያጠነክር በኾነ ነበር፤ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለምም ከእኛ ዘንድ ታላቅ ምንዳን በሰጠናቸው ነበር፤ ወደ አላህ ቀጥተኛ መንገድም በመራናቸውና በገጠምናቸው ነበር።"
+   ],
+   "text": "በእነዚህ ወደ ጣዖት በሚፋረዱት መናፍቃን ላይ ከፊላቸው ከፊሉን እንዲገድል ወይም ከአገሮቻቸው እንዲወጡ ግዴታ ባደረግን ኖሮ ከእነርሱ ጥቂት ቁጥር እንጅ ለዚያ ምላሽ ባልሰጡ ነበር፤ ለሚመከሩበትም ነገር ምላሽ በሰጡ ኖሮ ያ ለእነርሱ ጠቃሚ፣ ለእምነታቸውም ይበልጥ የሚያጠነክር በኾነ ነበር፤ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለምም ከእኛ ዘንድ ታላቅ ምንዳን በሰጠናቸው ነበር፤ ወደ አላህ ቀጥተኛ መንገድም በመራናቸውና በገጠምናቸው ነበር።",
+   "backSentences": [
+    "If We had made it a duty on these hypocrites who seek judgment from the taghut that some of them kill others, or that they go out of their lands, none would have responded to that except a small number of them; and if they had responded to what they are advised, that would have been useful for them and more strengthening for their faith; and We would have given them from Us a great reward in this world and in the Hereafter; and We would have guided them and led them on to the straight path of Allah."
+   ],
+   "backTranslation": "If We had made it a duty on these hypocrites who seek judgment from the taghut that some of them kill others, or that they go out of their lands, none would have responded to that except a small number of them; and if they had responded to what they are advised, that would have been useful for them and more strengthening for their faith; and We would have given them from Us a great reward in this world and in the Hereafter; and We would have guided them and led them on to the straight path of Allah.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:67",
+   "ar": "ولو أوجبنا على هؤلاء المنافقين المتحاكمين إلى الطاغوت أن يقتل بعضهم بعضًا، أو أن يخرجوا من ديارهم، ما استجاب لذلك إلا عدد قليل منهم، ولو أنهم استجابوا لما يُنصحون به لكان ذلك نافعًا لهم، وأقوى لإيمانهم، ولأعطيناهم من عندنا ثوابًا عظيمًا في الدنيا والآخرة، ولأرشدناهم ووفقناهم إلى طريق الله القويم.",
+   "sentences": [
+    "በእነዚህ ወደ ጣዖት በሚፋረዱት መናፍቃን ላይ ከፊላቸው ከፊሉን እንዲገድል ወይም ከአገሮቻቸው እንዲወጡ ግዴታ ባደረግን ኖሮ ከእነርሱ ጥቂት ቁጥር እንጅ ለዚያ ምላሽ ባልሰጡ ነበር፤ ለሚመከሩበትም ነገር ምላሽ በሰጡ ኖሮ ያ ለእነርሱ ጠቃሚ፣ ለእምነታቸውም ይበልጥ የሚያጠነክር በኾነ ነበር፤ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለምም ከእኛ ዘንድ ታላቅ ምንዳን በሰጠናቸው ነበር፤ ወደ አላህ ቀጥተኛ መንገድም በመራናቸውና በገጠምናቸው ነበር።"
+   ],
+   "text": "በእነዚህ ወደ ጣዖት በሚፋረዱት መናፍቃን ላይ ከፊላቸው ከፊሉን እንዲገድል ወይም ከአገሮቻቸው እንዲወጡ ግዴታ ባደረግን ኖሮ ከእነርሱ ጥቂት ቁጥር እንጅ ለዚያ ምላሽ ባልሰጡ ነበር፤ ለሚመከሩበትም ነገር ምላሽ በሰጡ ኖሮ ያ ለእነርሱ ጠቃሚ፣ ለእምነታቸውም ይበልጥ የሚያጠነክር በኾነ ነበር፤ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለምም ከእኛ ዘንድ ታላቅ ምንዳን በሰጠናቸው ነበር፤ ወደ አላህ ቀጥተኛ መንገድም በመራናቸውና በገጠምናቸው ነበር።",
+   "backSentences": [
+    "If We had made it a duty on these hypocrites who seek judgment from the taghut that some of them kill others, or that they go out of their lands, none would have responded to that except a small number of them; and if they had responded to what they are advised, that would have been useful for them and more strengthening for their faith; and We would have given them from Us a great reward in this world and in the Hereafter; and We would have guided them and led them on to the straight path of Allah."
+   ],
+   "backTranslation": "If We had made it a duty on these hypocrites who seek judgment from the taghut that some of them kill others, or that they go out of their lands, none would have responded to that except a small number of them; and if they had responded to what they are advised, that would have been useful for them and more strengthening for their faith; and We would have given them from Us a great reward in this world and in the Hereafter; and We would have guided them and led them on to the straight path of Allah.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:68",
+   "ar": "ولو أوجبنا على هؤلاء المنافقين المتحاكمين إلى الطاغوت أن يقتل بعضهم بعضًا، أو أن يخرجوا من ديارهم، ما استجاب لذلك إلا عدد قليل منهم، ولو أنهم استجابوا لما يُنصحون به لكان ذلك نافعًا لهم، وأقوى لإيمانهم، ولأعطيناهم من عندنا ثوابًا عظيمًا في الدنيا والآخرة، ولأرشدناهم ووفقناهم إلى طريق الله القويم.",
+   "sentences": [
+    "በእነዚህ ወደ ጣዖት በሚፋረዱት መናፍቃን ላይ ከፊላቸው ከፊሉን እንዲገድል ወይም ከአገሮቻቸው እንዲወጡ ግዴታ ባደረግን ኖሮ ከእነርሱ ጥቂት ቁጥር እንጅ ለዚያ ምላሽ ባልሰጡ ነበር፤ ለሚመከሩበትም ነገር ምላሽ በሰጡ ኖሮ ያ ለእነርሱ ጠቃሚ፣ ለእምነታቸውም ይበልጥ የሚያጠነክር በኾነ ነበር፤ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለምም ከእኛ ዘንድ ታላቅ ምንዳን በሰጠናቸው ነበር፤ ወደ አላህ ቀጥተኛ መንገድም በመራናቸውና በገጠምናቸው ነበር።"
+   ],
+   "text": "በእነዚህ ወደ ጣዖት በሚፋረዱት መናፍቃን ላይ ከፊላቸው ከፊሉን እንዲገድል ወይም ከአገሮቻቸው እንዲወጡ ግዴታ ባደረግን ኖሮ ከእነርሱ ጥቂት ቁጥር እንጅ ለዚያ ምላሽ ባልሰጡ ነበር፤ ለሚመከሩበትም ነገር ምላሽ በሰጡ ኖሮ ያ ለእነርሱ ጠቃሚ፣ ለእምነታቸውም ይበልጥ የሚያጠነክር በኾነ ነበር፤ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለምም ከእኛ ዘንድ ታላቅ ምንዳን በሰጠናቸው ነበር፤ ወደ አላህ ቀጥተኛ መንገድም በመራናቸውና በገጠምናቸው ነበር።",
+   "backSentences": [
+    "If We had made it a duty on these hypocrites who seek judgment from the taghut that some of them kill others, or that they go out of their lands, none would have responded to that except a small number of them; and if they had responded to what they are advised, that would have been useful for them and more strengthening for their faith; and We would have given them from Us a great reward in this world and in the Hereafter; and We would have guided them and led them on to the straight path of Allah."
+   ],
+   "backTranslation": "If We had made it a duty on these hypocrites who seek judgment from the taghut that some of them kill others, or that they go out of their lands, none would have responded to that except a small number of them; and if they had responded to what they are advised, that would have been useful for them and more strengthening for their faith; and We would have given them from Us a great reward in this world and in the Hereafter; and We would have guided them and led them on to the straight path of Allah.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
