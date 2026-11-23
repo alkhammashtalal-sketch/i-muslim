@@ -268,6 +268,29 @@ struct WidgetData: Codable {
         var fasting: [FastDay]
         var links: [Link]
         var share: Share
+        /// The adhkar widget's pages (add-on 0072-add247 §1.4; web/src/native/widget-adhkar.ts): every category it may
+        /// show, each dhikr in Arabic with its count, and the categories' order shared with the app. Absent in a file
+        /// written before 1.3.1 build 32.
+        var adhkar: AdhkarPages?
+    }
+    struct AdhkarPages: Codable {
+        /// The categories in the app's order: the order the reader last chose in the widget, else the app's own.
+        var order: [String]
+        var cats: [AdhkarCat]
+        /// «{n} مرات» in the app's language, for the screen reader («×٣» is what shows).
+        var countLabel: String?
+    }
+    struct AdhkarCat: Codable {
+        var id: String
+        var name: String
+        var url: String              // imuslim://mawaqif/travel
+        var items: [AdhkarItem]
+    }
+    struct AdhkarItem: Codable {
+        var text: String             // the hadith's own words, Arabic in every language
+        var count: Int?
+        var intro: String?           // «تقول إذا وضعت رجلك في الركاب:», in the app's language
+        var attribution: String?
     }
     struct MoreLabels: Codable {
         var lastReading: String      // «آخر قراءة {t}»

@@ -34,6 +34,9 @@
 		7A1C0E9C2F8D4A0100C0FFEE /* TasbihIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0E8D2F8D4A0100C0FFEE /* TasbihIntent.swift */; };
 		0072AD100000000000000001 /* NameViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072AD100000000000000003 /* NameViews.swift */; };
 		0072AD100000000000000002 /* NameIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072AD100000000000000004 /* NameIntent.swift */; };
+		0072A24700000000000000A1 /* Paging.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072A24700000000000000B1 /* Paging.swift */; };
+		0072A24700000000000000A2 /* PagedViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072A24700000000000000B2 /* PagedViews.swift */; };
+		0072A24700000000000000A3 /* PageIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072A24700000000000000B3 /* PageIntents.swift */; };
 		7A1C0EA02F8D4A0100C0FFEE /* IBMPlexSansArabic-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E922F8D4A0100C0FFEE /* IBMPlexSansArabic-Regular.ttf */; };
 		7A1C0EA12F8D4A0100C0FFEE /* IBMPlexSansArabic-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E932F8D4A0100C0FFEE /* IBMPlexSansArabic-Medium.ttf */; };
 		7A1C0EA22F8D4A0100C0FFEE /* IBMPlexSansArabic-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E942F8D4A0100C0FFEE /* IBMPlexSansArabic-SemiBold.ttf */; };
@@ -150,6 +153,9 @@
 		7A1C0E8D2F8D4A0100C0FFEE /* TasbihIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasbihIntent.swift; sourceTree = "<group>"; };
 		0072AD100000000000000003 /* NameViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NameViews.swift; sourceTree = "<group>"; };
 		0072AD100000000000000004 /* NameIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NameIntent.swift; sourceTree = "<group>"; };
+		0072A24700000000000000B1 /* Paging.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Paging.swift; sourceTree = "<group>"; };
+		0072A24700000000000000B2 /* PagedViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PagedViews.swift; sourceTree = "<group>"; };
+		0072A24700000000000000B3 /* PageIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageIntents.swift; sourceTree = "<group>"; };
 		7A1C0E922F8D4A0100C0FFEE /* IBMPlexSansArabic-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Fonts/IBMPlexSansArabic-Regular.ttf; sourceTree = "<group>"; };
 		7A1C0E932F8D4A0100C0FFEE /* IBMPlexSansArabic-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Fonts/IBMPlexSansArabic-Medium.ttf; sourceTree = "<group>"; };
 		7A1C0E942F8D4A0100C0FFEE /* IBMPlexSansArabic-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Fonts/IBMPlexSansArabic-SemiBold.ttf; sourceTree = "<group>"; };
@@ -423,6 +429,9 @@
 				7A1C0E8D2F8D4A0100C0FFEE /* TasbihIntent.swift */,
 				0072AD100000000000000003 /* NameViews.swift */,
 				0072AD100000000000000004 /* NameIntent.swift */,
+				0072A24700000000000000B1 /* Paging.swift */,
+				0072A24700000000000000B2 /* PagedViews.swift */,
+				0072A24700000000000000B3 /* PageIntents.swift */,
 				0072A1800000000000000006 /* LockViews.swift */,
 				0072A1800000000000000007 /* LockWidgets.swift */,
 				0072AD2600000000000000F3 /* FastingViews.swift */,
@@ -670,6 +679,9 @@
 				7A1C0E9C2F8D4A0100C0FFEE /* TasbihIntent.swift in Sources */,
 				0072AD100000000000000001 /* NameViews.swift in Sources */,
 				0072AD100000000000000002 /* NameIntent.swift in Sources */,
+				0072A24700000000000000A1 /* Paging.swift in Sources */,
+				0072A24700000000000000A2 /* PagedViews.swift in Sources */,
+				0072A24700000000000000A3 /* PageIntents.swift in Sources */,
 				0072A1800000000000000021 /* TasbihSession.swift in Sources */,
 				0072A1800000000000000022 /* OpenPageIntent.swift in Sources */,
 				0072A1800000000000000026 /* LockViews.swift in Sources */,

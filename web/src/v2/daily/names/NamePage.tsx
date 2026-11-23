@@ -2,6 +2,7 @@
 // for the day's entry: the luxury card (NameCard.tsx) open whole, the same design as the home's. Its footer holds
 // «شارك», the name in «القواعد المثلى» (its sheet on the one names page, sourced as there), «الاسم السابق / التالي» in
 // the daily order (round from the last to the first), also by a swipe either way (add-on 0072-add54), and «كل الأسماء». The page stays for the widgets and links.
+import { showNamePart } from '../../../native/widget-links'
 import { useEffect, useRef, useState, type MouseEvent } from 'react'
 import { useI18n } from '../../../i18n'
 import { navigate } from '../../../quran/route'
@@ -64,6 +65,13 @@ export function NamePage() {
     }
   }, [asked, lang, content, key, retry])
   const cur = got?.key === key ? got : null
+  // A widget's tap (add-on 0072-add247 §1.1, ?part=meaning): the part the widget showed comes into view, once drawn.
+  const shownPart = useRef(false)
+  useEffect(() => {
+    if (!cur || 'error' in cur || !cur.d || shownPart.current) return
+    shownPart.current = true
+    requestAnimationFrame(() => showNamePart(location.search))
+  }, [cur])
   // A swipe turns to the previous or the next name, as its buttons (add-on 0072-add54); not while the share sheet is open.
   const shown = cur && !('error' in cur) ? cur.d : null
   const pageRef = useRef<HTMLDivElement>(null)

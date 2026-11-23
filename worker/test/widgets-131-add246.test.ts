@@ -28,12 +28,13 @@ const { occasionOf } = await import('../../web/src/native/widget-data')
 const item = { n: 12, text: 'عَنْ أَبِي هُرَيْرَةَ رضي الله عنه قال: قال الله تعالى: …', grade: 'صحيح', takhrij: 'متفق عليه', narrator: 'عَنْ أَبِي هُرَيْرَةَ رضي الله عنه' }
 
 describe('the qudsi of the day from the bundle (add246 §2.2)', () => {
-  it('Arabic: the text, «حديث ١٢ من ١٦٤», the narrator, and a tap that opens its card', () => {
+  it('Arabic: the text, «حديث ١٢ من ١٦٤», the narrator, and a tap that opens the hadith itself', () => {
     const r = more.qudsiRow({ day: '2026-11-23', m: 164, n: 12, item, he: null }, 'ar', 'حديث {n} من {m}', 'ar')!
     expect(r.count).toBe('حديث ١٢ من ١٦٤')
     expect(r.narrator).toBe(item.narrator)
     expect(r.text).toBe(item.text)
-    expect(r.url).toBe('imuslim://card/qudsi')
+    // the hadith itself on its own page (add-on 0072-add247 §1.1), no longer the home card
+    expect(r.url).toBe('imuslim://today/qudsi/12')
     // the Riyadh day (the Worker's): midnight at +03:00
     expect(r.start).toBe(Date.parse('2026-11-22T21:00:00Z'))
     expect(r.end - r.start).toBe(86_400_000)

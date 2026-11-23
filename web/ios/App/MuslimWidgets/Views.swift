@@ -1354,6 +1354,7 @@ struct DateView: View {
 struct AyahView: View {
     var data: WidgetData?
     var date: Date
+    @Environment(\.mwInteractive) private var interactive
 
     var body: some View {
         if let data = data, let day = data.day(at: date) {
@@ -1371,7 +1372,11 @@ struct AyahView: View {
                             .fill(MW.gold)
                             .frame(width: max(1, 2 * s))
                         Group {
-                            if let ayah = day.ayah {
+                            if let ayah = day.ayah, interactive {
+                                // iOS 17: page by page (add-on 0072-add247 §1.2; PagedViews.swift); before it, as before.
+                                AyahPaged(ayah: ayah, header: data.labels.ayahOfDay, hijri: nil, labels: data.labels,
+                                          digits: data.tasbih.digits, rtl: data.rtl, large: false, s: s)
+                            } else if let ayah = day.ayah {
                                 AyahFit(ayah: ayah, header: data.labels.ayahOfDay,
                                         invite: data.labels.readAyah ?? "اضغط لقراءتها", s: s)
                             } else {
@@ -1544,13 +1549,20 @@ struct MeaningLine: View {
 struct HadithView: View {
     var data: WidgetData?
     var date: Date
+    @Environment(\.mwInteractive) private var interactive
 
     var body: some View {
         if let data = data, let day = data.day(at: date) {
             MWCanvas(board: Board.medium, rtl: data.rtl, lang: data.lang) { s, _ in
                 ZStack {
                     PaperBackground(s: s)
-                    if let hadith = day.hadith {
+                    if let hadith = day.hadith, interactive {
+                        HadithPaged(hadith: hadith, header: data.labels.hadithOfDay, labels: data.labels, digits: data.tasbih.digits,
+                                    rtl: data.rtl, large: false, s: s)
+                            .padding(.top, 12 * s)
+                            .padding(.bottom, 10 * s)
+                            .padding(.horizontal, 20 * s)
+                    } else if let hadith = day.hadith {
                         HadithBody(hadith: hadith, header: data.labels.hadithOfDay, s: s)
                     } else {
                         VStack(spacing: 4 * s) {
@@ -1672,6 +1684,7 @@ private struct LargeHeader<Trailing: View>: View {
 struct AyahLargeView: View {
     var data: WidgetData?
     var date: Date
+    @Environment(\.mwInteractive) private var interactive
 
     var body: some View {
         if let data = data, let day = data.day(at: date) {
@@ -1679,7 +1692,10 @@ struct AyahLargeView: View {
                 ZStack {
                     PaperBackground(s: s)
                     Group {
-                        if let ayah = day.ayah {
+                        if let ayah = day.ayah, interactive {
+                            AyahPaged(ayah: ayah, header: data.labels.ayahOfDay, hijri: day.hijri.text, labels: data.labels,
+                                      digits: data.tasbih.digits, rtl: data.rtl, large: true, s: s)
+                        } else if let ayah = day.ayah {
                             AyahLargeFit(ayah: ayah, header: data.labels.ayahOfDay, hijri: day.hijri.text,
                                          invite: data.labels.readAyah ?? "اضغط لقراءتها", s: s)
                         } else {
@@ -1837,13 +1853,19 @@ struct SuraCartouche: View {
 struct HadithLargeView: View {
     var data: WidgetData?
     var date: Date
+    @Environment(\.mwInteractive) private var interactive
 
     var body: some View {
         if let data = data, let day = data.day(at: date) {
             MWCanvas(board: Board.large, rtl: data.rtl, lang: data.lang) { s, _ in
                 ZStack {
                     PaperBackground(s: s)
-                    if let hadith = day.hadith {
+                    if let hadith = day.hadith, interactive {
+                        HadithPaged(hadith: hadith, header: data.labels.hadithOfDay, labels: data.labels, digits: data.tasbih.digits,
+                                    rtl: data.rtl, large: true, s: s)
+                            .padding(.vertical, 18 * s)
+                            .padding(.horizontal, 22 * s)
+                    } else if let hadith = day.hadith {
                         HadithLargeBody(hadith: hadith, header: data.labels.hadithOfDay, s: s)
                             .padding(.vertical, 18 * s)
                             .padding(.horizontal, 22 * s)
