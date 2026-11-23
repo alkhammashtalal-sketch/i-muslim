@@ -14948,6 +14948,110 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:19",
+   "ar": "يا أيها الذين آمنوا لا يجوز لكم أن تجعلوا نساء آبائكم من جملة تَرِكتهم، تتصرفون فيهن بالزواج منهن، أو المنع لهن، أو تزويجهن للآخرين، وهن كارهات لذلك كله، ولا يجوز لكم أن تضارُّوا أزواجكم وأنتم كارهون لهن؛ ليتنازلن عن بعض ما آتيتموهن من مهر ونحوه، إلا أن يرتكبن أمرا فاحشا كالزنى، فلكم حينئذ إمساكهن حتى تأخذوا ما أعطيتموهن. ولتكن مصاحبتكم لنسائكم مبنية على التكريم والمحبة، وأداء ما لهن من حقوق. فإن كرهتموهن لسبب من الأسباب الدنيوية فاصبروا؛ فعسى أن تكرهوا أمرًا من الأمور ويكون فيه خير كثير.",
+   "sentences": [
+    "እናንተ ያመናችሁ ሆይ፣ የአባቶቻችሁን ሚስቶች ከውርሳቸው ውስጥ አድርጋችሁ፣ እነርሱ ይህን ሁሉ የጠሉ ሲኾኑ፣ በማግባት ወይም በመከልከል ወይም ለሌሎች በመዳር በእነርሱ ላይ ልታዙ አይፈቀድላችሁም፤ እናንተ የምትጠሏቸው ሲኾኑ ሚስቶቻችሁን ልትጎዱም አይፈቀድላችሁም፤",
+    "ከመህርና ከመሰሉ ከሰጣችኋቸው ከፊሉን ይተዉላችሁ ዘንድ፤ እንደ ዝሙት ያለ መጥፎ ነገርን ቢሠሩ ግን ያን ጊዜ የሰጣችኋቸውን እስክትወስዱ ድረስ እነርሱን መያዝ ለእናንተ ተፈቅዷል።",
+    "ከሴቶቻችሁም ጋር ያላችሁ አብሮ መኖር በማክበርና በመዋደድ፣ ያላቸውንም መብቶች በመስጠት ላይ የተመሠረተ ይኹን።",
+    "ከቅርቢቱ ዓለም ምክንያቶች በአንዱ ምክንያት ብትጠሏቸው ታገሱ፤",
+    "ከነገሮች አንዱን ነገር ልትጠሉ በእርሱም ውስጥ ብዙ መልካም ነገር ሊኖር ይቻላልና።"
+   ],
+   "text": "እናንተ ያመናችሁ ሆይ፣ የአባቶቻችሁን ሚስቶች ከውርሳቸው ውስጥ አድርጋችሁ፣ እነርሱ ይህን ሁሉ የጠሉ ሲኾኑ፣ በማግባት ወይም በመከልከል ወይም ለሌሎች በመዳር በእነርሱ ላይ ልታዙ አይፈቀድላችሁም፤ እናንተ የምትጠሏቸው ሲኾኑ ሚስቶቻችሁን ልትጎዱም አይፈቀድላችሁም፤ ከመህርና ከመሰሉ ከሰጣችኋቸው ከፊሉን ይተዉላችሁ ዘንድ፤ እንደ ዝሙት ያለ መጥፎ ነገርን ቢሠሩ ግን ያን ጊዜ የሰጣችኋቸውን እስክትወስዱ ድረስ እነርሱን መያዝ ለእናንተ ተፈቅዷል። ከሴቶቻችሁም ጋር ያላችሁ አብሮ መኖር በማክበርና በመዋደድ፣ ያላቸውንም መብቶች በመስጠት ላይ የተመሠረተ ይኹን። ከቅርቢቱ ዓለም ምክንያቶች በአንዱ ምክንያት ብትጠሏቸው ታገሱ፤ ከነገሮች አንዱን ነገር ልትጠሉ በእርሱም ውስጥ ብዙ መልካም ነገር ሊኖር ይቻላልና።",
+   "backSentences": [
+    "O you who believe, it is not permitted to you to make the wives of your fathers part of their inheritance, while they dislike all this, and to dispose of them by marrying them or by holding them back or by marrying them off to others; nor is it permitted to you to harm your wives while you dislike them;",
+    "so that they give up to you part of what you gave them of dowry and the like; but if they do an indecent thing such as adultery, then at that time it is permitted to you to hold them until you take back what you gave them.",
+    "And let your living together with your women be built on honouring and mutual love, and on giving them the rights they have.",
+    "If you dislike them for one of the reasons of this world, be patient;",
+    "for it may be that you dislike one thing of the things, and in it there is much good."
+   ],
+   "backTranslation": "O you who believe, it is not permitted to you to make the wives of your fathers part of their inheritance, while they dislike all this, and to dispose of them by marrying them or by holding them back or by marrying them off to others; nor is it permitted to you to harm your wives while you dislike them; so that they give up to you part of what you gave them of dowry and the like; but if they do an indecent thing such as adultery, then at that time it is permitted to you to hold them until you take back what you gave them. And let your living together with your women be built on honouring and mutual love, and on giving them the rights they have. If you dislike them for one of the reasons of this world, be patient; for it may be that you dislike one thing of the things, and in it there is much good.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:20",
+   "ar": "وإن أردتم استبدال زوجة مكان أخرى، وكنتم قد أعطيتم مَن تريدون طلاقها مالا كثيرًا مهرًا لها، فلا يحل لكم أن تأخذوا منه شيئًا، أتأخذونه كذبًا وافتراءً واضحًا؟",
+   "sentences": [
+    "በአንዲት ሚስት ስፍራ ሌላይቱን ለመለወጥ ብትፈልጉ፣ ልትፈቷት ለምትፈልጓት ለእርሷ መህር አድርጋችሁ ብዙ ገንዘብ የሰጣችኋት ብትኾኑም፣ ከእርሱ ምንንም ልትወስዱ አይፈቀድላችሁም፤ በውሸትና በግልጽ ቅጥፈት ትወስዱታላችሁን?"
+   ],
+   "text": "በአንዲት ሚስት ስፍራ ሌላይቱን ለመለወጥ ብትፈልጉ፣ ልትፈቷት ለምትፈልጓት ለእርሷ መህር አድርጋችሁ ብዙ ገንዘብ የሰጣችኋት ብትኾኑም፣ ከእርሱ ምንንም ልትወስዱ አይፈቀድላችሁም፤ በውሸትና በግልጽ ቅጥፈት ትወስዱታላችሁን?",
+   "backSentences": [
+    "If you want to exchange one wife in the place of another, even if you had given the one you want to divorce much wealth as her dowry, it is not permitted to you to take anything of it; would you take it by a lie and an open slander?"
+   ],
+   "backTranslation": "If you want to exchange one wife in the place of another, even if you had given the one you want to divorce much wealth as her dowry, it is not permitted to you to take anything of it; would you take it by a lie and an open slander?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:21",
+   "ar": "وكيف يحلُّ لكم أن تأخذوا ما أعطيتموهن من مهر، وقد استمتع كل منكما بالآخر بالجماع، وأخَذْنَ منكم ميثاقًا غليظًا من إمساكهن بمعروف أو تسريحهن بإحسان؟",
+   "sentences": [
+    "ከእናንተ እያንዳንዳችሁ በሌላው በግንኙነት የተደሰተ ሲኾን፣ እነርሱም በመልካም መያዝን ወይም በበጎ ማሰናበትን የሚመለከት ጠንካራ ቃል ኪዳንን ከእናንተ የወሰዱ ሲኾኑ፣ ከመህር የሰጣችኋቸውን ልትወስዱ እንዴት ይፈቀድላችኋል?"
+   ],
+   "text": "ከእናንተ እያንዳንዳችሁ በሌላው በግንኙነት የተደሰተ ሲኾን፣ እነርሱም በመልካም መያዝን ወይም በበጎ ማሰናበትን የሚመለከት ጠንካራ ቃል ኪዳንን ከእናንተ የወሰዱ ሲኾኑ፣ ከመህር የሰጣችኋቸውን ልትወስዱ እንዴት ይፈቀድላችኋል?",
+   "backSentences": [
+    "How is it permitted to you to take what you gave them of dowry, when each of you has enjoyed the other in intercourse, and they have taken from you a strong covenant concerning keeping them well or releasing them kindly?"
+   ],
+   "backTranslation": "How is it permitted to you to take what you gave them of dowry, when each of you has enjoyed the other in intercourse, and they have taken from you a strong covenant concerning keeping them well or releasing them kindly?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:22",
+   "ar": "ولا تتزوجوا مَن تزوجه آباؤكم من النساء إلا ما قد سلف منكم ومضى في الجاهلية فلا مؤاخذة فيه. إن زواج الأبناء من زوجات آبائهم أمر قبيح يفحش ويعظم قبحه، وبغيض يمقت الله فاعله، وبئس طريقًا ومنهجًا ما كنتم تفعلونه في جاهليتكم.",
+   "sentences": [
+    "«ከሴቶችም አባቶቻችሁ ያገቡዋቸውን አታግቡ» [አን-ኒሳእ 4:22፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ «ያለፈው ሲቀር» [አን-ኒሳእ 4:22፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከእናንተ ቀድሞ በድንቁርና ዘመን ያለፈው – በእርሱ ተጠያቂነት የለም።",
+    "ወንዶች ልጆች የአባቶቻቸውን ሚስቶች ማግባት መጥፎነቱ የከፋና የገዘፈ አስቀያሚ ነገር፣ አላህም ሠሪውን የሚጠላው የተጠላ ነገር ነው፤ በድንቁርና ዘመናችሁ ትሠሩት የነበራችሁትም ነገር መንገድነቱና ሥርዓትነቱ ከፋ።"
+   ],
+   "text": "«ከሴቶችም አባቶቻችሁ ያገቡዋቸውን አታግቡ» [አን-ኒሳእ 4:22፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፤ «ያለፈው ሲቀር» [አን-ኒሳእ 4:22፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከእናንተ ቀድሞ በድንቁርና ዘመን ያለፈው – በእርሱ ተጠያቂነት የለም። ወንዶች ልጆች የአባቶቻቸውን ሚስቶች ማግባት መጥፎነቱ የከፋና የገዘፈ አስቀያሚ ነገር፣ አላህም ሠሪውን የሚጠላው የተጠላ ነገር ነው፤ በድንቁርና ዘመናችሁ ትሠሩት የነበራችሁትም ነገር መንገድነቱና ሥርዓትነቱ ከፋ።",
+   "backSentences": [
+    "\"Do not marry those of the women whom your fathers married\" [4:22, translation of the meanings by Sadiq]; \"except what has passed\" [4:22, translation of the meanings by Sadiq] – what passed from you before, in the time of ignorance – there is no blame for it.",
+    "The marrying by sons of the wives of their fathers is an ugly thing whose foulness is extreme and great, and a hated thing whose doer Allah detests; and evil as a way and a course is what you used to do in your time of ignorance."
+   ],
+   "backTranslation": "\"Do not marry those of the women whom your fathers married\" [4:22, translation of the meanings by Sadiq]; \"except what has passed\" [4:22, translation of the meanings by Sadiq] – what passed from you before, in the time of ignorance – there is no blame for it. The marrying by sons of the wives of their fathers is an ugly thing whose foulness is extreme and great, and a hated thing whose doer Allah detests; and evil as a way and a course is what you used to do in your time of ignorance.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:22",
+     "sura": 4,
+     "aya": 22,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ከሴቶችም አባቶቻችሁ ያገቡዋቸውን አታግቡ",
+     "ar": "وَلَا تَنكِحُوا مَا نَكَحَ آبَاؤُكُم مِّنَ النِّسَاءِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:22",
+     "sura": 4,
+     "aya": 22,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ያለፈው ሲቀር",
+     "ar": "إِلَّا مَا قَدْ سَلَفَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
