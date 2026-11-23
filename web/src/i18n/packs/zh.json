@@ -3027,5 +3027,40 @@
   "hifz": "背诵",
   "noPlan": "在应用中制定背诵计划",
   "noKhatma": "在应用中开始通读"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "如需更准确的方向，请在设置中为「穆斯林」应用开启位置。",
+  "notes.calibrate": "指南针需要校准：请在空中将手机划出 8 字形，重复几次。",
+  "notes.metal": "读数不准确：请远离金属和电子设备，然后将手机划出 8 字形。",
+  "notes.flat": "请将手机平放，屏幕朝上。",
+  "openSettings": "打开设置",
+  "dismiss": "关闭提示",
+  "aria": "{qibla}，{deg}。{state}打开朝向指南针。",
+  "turnRightBy": "请将手机向右转动 {d}°。 ",
+  "turnLeftBy": "请将手机向左转动 {d}°。 "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "翻页",
+  "widget.page.kind": "小组件",
+  "widget.page.item": "内容",
+  "widget.page.step": "步骤",
+  "widget.adhkar.category": "记念词",
+  "widget.adhkar.config.title": "记念词",
+  "widget.adhkar.config.desc": "选择要显示的记念词，并按您喜欢的顺序排列。",
+  "widget.adhkar.config.cats": "记念词，按顺序",
+  "adhkarWidget.countLabel": "{n} 次"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "阿拉伯与穆斯林的遗产",
+  "kinds.name": "星名的阿拉伯文及其含义",
+  "kinds.record": "穆斯林天文学家的记录",
+  "kinds.direction": "阿拉伯人中：方向",
+  "kinds.season": "阿拉伯人中：时节与季节",
+  "source": "出处",
+  "page": "书中页码",
+  "aboutSource": "关于这本书",
+  "anwaTitle": "关于将雨归于星辰的一则圣训",
+  "hadithRef": "{attribution}，{grade}，HadeethEnc 编号 {id}",
+  "openHadith": "打开圣训"
  }
 }

@@ -268,10 +268,12 @@ describe('the notes when the compass cannot be trusted', () => {
     expect(GEM_TEXT_AR.notes.flat).toMatch(/مسطحًا/)
     for (const t of [GEM_TEXT_AR, GEM_TEXT_EN]) expect(Object.values(t.notes).join(' ')).not.toMatch(/!/)
   })
-  it('a language not yet translated reads the English, never the Arabic', () => {
+  it('a language with its own words reads them, one with none reads the English, never the Arabic', () => {
     expect(gemText('ar')).toBe(GEM_TEXT_AR)
-    expect(gemText('fr')).toBe(GEM_TEXT_EN)
-    expect(gemText('ur')).toBe(GEM_TEXT_EN)
+    expect(gemText('en')).toBe(GEM_TEXT_EN)
+    expect(gemText('fr').openSettings).toBe('Ouvrir les Paramètres')
+    expect(gemText('ur')).not.toBe(GEM_TEXT_EN)
+    expect(gemText('zz')).toBe(GEM_TEXT_EN)
   })
   it('the location note has the button to the app\'s Settings (AppLauncher, «app-settings:»), and a close of 44 px', () => {
     const c = read('src/v2/home/sky/QiblaGem.tsx')

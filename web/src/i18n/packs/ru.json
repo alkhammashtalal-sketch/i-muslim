@@ -3088,5 +3088,40 @@
   "hifz": "Заучено",
   "noPlan": "Составьте план заучивания в приложении",
   "noKhatma": "Начните хатм в приложении"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "Для более точного направления включите местоположение для приложения «Муслим» в настройках.",
+  "notes.calibrate": "Компас нужно откалибровать: несколько раз проведите телефоном в воздухе восьмёрку.",
+  "notes.metal": "Показания неточны: отойдите от металла и электроники, затем проведите телефоном в воздухе восьмёрку.",
+  "notes.flat": "Держите телефон ровно, экраном вверх.",
+  "openSettings": "Открыть настройки",
+  "dismiss": "Закрыть заметку",
+  "aria": "{qibla}, {deg}. {state}Открывает компас киблы.",
+  "turnRightBy": "Поверните телефон на {d}° вправо. ",
+  "turnLeftBy": "Поверните телефон на {d}° влево. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "Перелистнуть страницу",
+  "widget.page.kind": "Виджет",
+  "widget.page.item": "Элемент",
+  "widget.page.step": "Шаг",
+  "widget.adhkar.category": "Азкары",
+  "widget.adhkar.config.title": "Азкары",
+  "widget.adhkar.config.desc": "Выберите азкары для показа и расставьте их в удобном порядке.",
+  "widget.adhkar.config.cats": "Азкары по порядку",
+  "adhkarWidget.countLabel": "{n} раз"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "Наследие арабов и мусульман",
+  "kinds.name": "Арабское название и его значение",
+  "kinds.record": "Что записали мусульманские астрономы",
+  "kinds.direction": "У арабов: направление",
+  "kinds.season": "У арабов: время и сезоны",
+  "source": "Источник",
+  "page": "Страница книги",
+  "aboutSource": "Об этой книге",
+  "anwaTitle": "Хадис о приписывании дождя звёздам",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc № {id}",
+  "openHadith": "Открыть хадис"
  }
 }

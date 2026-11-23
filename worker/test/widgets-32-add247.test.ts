@@ -110,8 +110,8 @@ describe('the adhkar widget’s pages (add247 §1.4)', () => {
       expect(travel.url).toBe('imuslim://mawaqif/travel')
       // the takhrij as the table writes it is Arabic: only in Arabic
       expect(travel.items.every((x) => (lang === 'ar' ? x.attribution !== null : x.attribution === null))).toBe(true)
-      // the screen reader's count line waits for its translations (add247-widget-strings.json): «×٣» meanwhile
-      expect(b.countLabel).toBeNull()
+      // the screen reader's count line, in the reader's language (add247-widget-strings.json adhkarWidget.countLabel)
+      expect(b.countLabel).toBe({ ar: 'عدد المرات: {n}', en: '{n} times', ur: '{n} مرتبہ' }[lang])
     }
   })
 

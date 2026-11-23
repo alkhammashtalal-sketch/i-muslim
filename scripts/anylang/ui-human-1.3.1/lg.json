@@ -3569,5 +3569,40 @@
   "hifz": "Okuyiga ku mutima",
   "noPlan": "Kola enteekateeka yo ey'okuyiga ku mutima mu appu",
   "noKhatma": "Tandika khatma yo mu appu"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "Okufuna ekkubo ekituufu, mu Enteekateeka kkiriza appu ya Muslim okukozesa Ekifo.",
+  "notes.calibrate": "Kompasi yeetaaga okutereezebwa: kyusa essimu mu bbanga mu kifaananyi kya 8 emirundi mitono.",
+  "notes.metal": "Okusoma tekutuufu: wala ku byuma ne ku bikozesebwa eby'amasannyalaze, oluvannyuma kyusa essimu mu kifaananyi kya 8.",
+  "notes.flat": "Kwata essimu ng'egalamidde, sikirini etunuulire waggulu.",
+  "openSettings": "Ggulawo Enteekateeka",
+  "dismiss": "Ggalawo ekiwandiiko",
+  "aria": "{qibla}, {deg}. {state}Eggulawo kompasi ya qibla.",
+  "turnRightBy": "Kyusa essimu yo {d}° okudda ku ddyo. ",
+  "turnLeftBy": "Kyusa essimu yo {d}° okudda ku kkono. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "Kyusa olupapula",
+  "widget.page.kind": "Widget",
+  "widget.page.item": "Ebirimu",
+  "widget.page.step": "Emabega oba eddako",
+  "widget.adhkar.category": "Adhkar",
+  "widget.adhkar.config.title": "Adhkar",
+  "widget.adhkar.config.desc": "Londa adhkar ze gonjoolwa okulaga, obitegeke nga bw'oyagala.",
+  "widget.adhkar.config.cats": "Adhkar, mu nteekateeka",
+  "adhkarWidget.countLabel": "emirundi {n}"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "Obusika bw'Abarabu n'Abayisiraamu",
+  "kinds.name": "Erinnya ly'Oluwarabu ly'emmunyeenye n'amakulu gaalyo",
+  "kinds.record": "Ebyo abakugu mu by'emmunyeenye Abayisiraamu bye bawandiika",
+  "kinds.direction": "Mu Barabu: ekkubo",
+  "kinds.season": "Mu Barabu: ebiseera n'ebiseera by'omwaka",
+  "source": "Ensonda",
+  "page": "Olupapula lw'ekitabo",
+  "aboutSource": "Ku kitabo kino",
+  "anwaTitle": "Hadiisi ku kugamba nti enkuba eva mu mmunyeenye",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc nnamba {id}",
+  "openHadith": "Ggulawo hadiisi"
  }
 }
