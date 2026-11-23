@@ -19295,6 +19295,529 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4289:sharh",
+   "hadith": "4289",
+   "field": "sharh",
+   "ar": "أخبر النبيُّ صلى الله عليه وسلم أن الشمس تُدنى يوم القيامة من الخلق وتُقرّب، حتى يكون من رؤوسهم كمقدار مِيْل. \n\nقال التابعي سليم بن عامر: \n\nفوالله لا أدري أي الميلين عنى، أمسافة الأرض، أم الميل الذي تُكحل به العين؟ \n\nقال: فيكونون في العرق على قدر أعمالهم؛ فمنهم من يكون عرقه إلى كعبيه، ومنهم من يكون إلى ركبتيه، ومنهم من يكون إلى خَصره ومَشدّ إزاره، ومنهم من يصل العرق إلى فمه فيمنعه من الكلام. \n\nقال: وأشار صلى الله عليه وسلم بيده إلى فيه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4289",
+   "sentences": [
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ pe wọn yoo mu oorun sunmọ awọn ẹda ni Ọjọ Igbende, titi ti yoo fi jẹ iwọn maili kan si ori wọn.",
+    "Sulaym ọmọ Aamir, ọkan ninu awọn Taabi'i, sọ pe:",
+    "Mo fi Ọlọhun bura, mi o mọ eyi ti o n gbero ninu awọn maili mejeeji: «أمسافة الأرض، أم الميل الذي تُكحل به العين»?",
+    "Anabi sọ pe: wọn yoo wa ninu oogun gẹgẹ bi iṣẹ wọn ti ri;",
+    "Ninu wọn ni ẹni ti oogun rẹ yoo de «إلى كعبيه، ومنهم من يكون إلى ركبتيه، ومنهم من يكون إلى» ibadi rẹ ati ibi ti o n so aṣọ ìró rẹ mọ, ninu wọn si ni ẹni ti oogun yoo de ẹnu rẹ ti yoo si di i lọwọ ọrọ sisọ.",
+    "Al-Miqdad sọ pe: «وأشار صلى الله عليه وسلم بيده» si ẹnu rẹ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ pe wọn yoo mu oorun sunmọ awọn ẹda ni Ọjọ Igbende, titi ti yoo fi jẹ iwọn maili kan si ori wọn.\n\nSulaym ọmọ Aamir, ọkan ninu awọn Taabi'i, sọ pe:\n\nMo fi Ọlọhun bura, mi o mọ eyi ti o n gbero ninu awọn maili mejeeji: «أمسافة الأرض، أم الميل الذي تُكحل به العين»?\n\nAnabi sọ pe: wọn yoo wa ninu oogun gẹgẹ bi iṣẹ wọn ti ri; Ninu wọn ni ẹni ti oogun rẹ yoo de «إلى كعبيه، ومنهم من يكون إلى ركبتيه، ومنهم من يكون إلى» ibadi rẹ ati ibi ti o n so aṣọ ìró rẹ mọ, ninu wọn si ni ẹni ti oogun yoo de ẹnu rẹ ti yoo si di i lọwọ ọrọ sisọ.\n\nAl-Miqdad sọ pe: «وأشار صلى الله عليه وسلم بيده» si ẹnu rẹ.",
+   "backSentences": [
+    "The Prophet, may Allah's peace and blessings be upon him, told that the sun will be brought near to the creatures on the Day of Resurrection, until it is the measure of a mile from their heads.",
+    "The Follower Sulaym ibn 'Amir said:",
+    "By Allah, I do not know which of the two miles he meant: «أمسافة الأرض، أم الميل الذي تُكحل به العين»?",
+    "The Prophet said: so they will be in sweat according to their deeds;",
+    "some of them will have their sweat «إلى كعبيه، ومنهم من يكون إلى ركبتيه، ومنهم من يكون إلى» their waist and the place where the waist-wrapper is tied, and some of them the sweat will reach their mouth and keep them from speaking.",
+    "Al-Miqdad said: «وأشار صلى الله عليه وسلم بيده» to his mouth."
+   ],
+   "backTranslation": "The Prophet, may Allah's peace and blessings be upon him, told that the sun will be brought near to the creatures on the Day of Resurrection, until it is the measure of a mile from their heads. The Follower Sulaym ibn 'Amir said: By Allah, I do not know which of the two miles he meant: «أمسافة الأرض، أم الميل الذي تُكحل به العين»? The Prophet said: so they will be in sweat according to their deeds; some of them will have their sweat «إلى كعبيه، ومنهم من يكون إلى ركبتيه، ومنهم من يكون إلى» their waist and the place where the waist-wrapper is tied, and some of them the sweat will reach their mouth and keep them from speaking. Al-Miqdad said: «وأشار صلى الله عليه وسلم بيده» to his mouth.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أمسافة الأرض، أم الميل الذي تُكحل به العين",
+    "إلى كعبيه، ومنهم من يكون إلى ركبتيه، ومنهم من يكون إلى",
+    "وأشار صلى الله عليه وسلم بيده"
+   ],
+   "keptMore": [
+    {
+     "ar": "أمسافة الأرض، أم الميل الذي تُكحل به العين",
+     "why": "speech"
+    },
+    {
+     "ar": "وأشار صلى الله عليه وسلم بيده",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4289:benefits",
+   "hadith": "4289",
+   "field": "benefits",
+   "ar": [
+    "بيان أهوال يوم القيامة والترهيب منها.",
+    "الناس يكونون في الشدة يوم القيامة في الموقف على حسب أعمالهم.",
+    "الترغيب بأعمال الخير، والترهيب من أعمال الشر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4289",
+   "sentences": [
+    "Alaye awọn ibẹru Ọjọ Igbende ati dida ni lẹru kuro nibẹ.",
+    "Awọn eniyan yoo wa ninu inira ni Ọjọ Igbende ni ibuduro gẹgẹ bi iṣẹ wọn ti ri.",
+    "Ṣiṣe ni ni ojukokoro si awọn iṣẹ rere, ati dida ni lẹru kuro nibi awọn iṣẹ aburu."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Alaye awọn ibẹru Ọjọ Igbende ati dida ni lẹru kuro nibẹ.",
+    "Awọn eniyan yoo wa ninu inira ni Ọjọ Igbende ni ibuduro gẹgẹ bi iṣẹ wọn ti ri.",
+    "Ṣiṣe ni ni ojukokoro si awọn iṣẹ rere, ati dida ni lẹru kuro nibi awọn iṣẹ aburu."
+   ],
+   "backSentences": [
+    "Explaining the terrors of the Day of Resurrection and warning against them.",
+    "People will be in hardship on the Day of Resurrection at the standing place according to their deeds.",
+    "Encouraging good deeds and warning against evil deeds."
+   ],
+   "backTranslation": "Explaining the terrors of the Day of Resurrection and warning against them. People will be in hardship on the Day of Resurrection at the standing place according to their deeds. Encouraging good deeds and warning against evil deeds.",
+   "glossaryTerms": [
+    "s.qiyamah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4290:sharh",
+   "hadith": "4290",
+   "field": "sharh",
+   "ar": "كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة مزارع، وكان له بستان في قبلة المسجد فيه ماء طيب، وكان النبي صلى الله عليه وسلم يأتيه ويشرب منه، فلما نزل قوله تعالى : (لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ) بادر رضي الله عنه وسابق وسارع وجاء إلى النبي صلى الله عليه وسلم وقال: يا رسول الله، إن الله تعالى أنزل قوله: (لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ) وإن أحب أموالي إلي بيرحاء -وهذا اسم ذلك البستان- وإني جعلتها بين يديك صدقة لله ورسوله؛ فقال النبي صلى الله عليه وسلم متعجبًا: بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك. ففعل رضي الله عنه ، وقسمها في أقاربه وبني عمه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4290",
+   "sentences": [
+    "«كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة» ni ti oko, o si ni ọgba kan ni iha gibula mọsalasi ti omi daadaa wa ninu rẹ, Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, maa n wa sibẹ o si maa n mu ninu rẹ; nigba ti ọrọ Rẹ ti ọla Rẹ ga sọkalẹ pe: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», o, Ọlọhun yọnu si i, yara, o sare, o si wa ba Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, «وقال: يا رسول الله، إن الله تعالى أنزل» ọrọ Rẹ pe: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», ati pe «أحب أموالي إلي بيرحاء», eyi si ni orukọ ọgba naa, mo si ti gbe e kalẹ siwaju rẹ ni saara fun Ọlọhun ati Ojiṣẹ Ọlọhun;",
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ pẹlu iyalẹnu pe: «بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك».",
+    "O si ṣe bẹẹ, Ọlọhun yọnu si i, «وقسمها في أقاربه وبني عمه»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة» ni ti oko, o si ni ọgba kan ni iha gibula mọsalasi ti omi daadaa wa ninu rẹ, Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, maa n wa sibẹ o si maa n mu ninu rẹ; nigba ti ọrọ Rẹ ti ọla Rẹ ga sọkalẹ pe: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», o, Ọlọhun yọnu si i, yara, o sare, o si wa ba Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, «وقال: يا رسول الله، إن الله تعالى أنزل» ọrọ Rẹ pe: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», ati pe «أحب أموالي إلي بيرحاء», eyi si ni orukọ ọgba naa, mo si ti gbe e kalẹ siwaju rẹ ni saara fun Ọlọhun ati Ojiṣẹ Ọlọhun; Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ pẹlu iyalẹnu pe: «بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك». O si ṣe bẹẹ, Ọlọhun yọnu si i, «وقسمها في أقاربه وبني عمه».",
+   "backSentences": [
+    "«كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة» in farms, and he had an orchard towards the qiblah of the mosque with good water in it, and the Prophet, may Allah's peace and blessings be upon him, used to come to it and drink from it; when His saying, the Exalted, was revealed: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», he, may Allah be pleased with him, hastened, raced and hurried and came to the Prophet, may Allah's peace and blessings be upon him, «وقال: يا رسول الله، إن الله تعالى أنزل» His saying: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», and «أحب أموالي إلي بيرحاء», and this is the name of that orchard, and I have placed it before you as charity for Allah and His Messenger;",
+    "The Prophet, may Allah's peace and blessings be upon him, said in wonder: «بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك».",
+    "So he did, may Allah be pleased with him, «وقسمها في أقاربه وبني عمه»."
+   ],
+   "backTranslation": "«كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة» in farms, and he had an orchard towards the qiblah of the mosque with good water in it, and the Prophet, may Allah's peace and blessings be upon him, used to come to it and drink from it; when His saying, the Exalted, was revealed: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», he, may Allah be pleased with him, hastened, raced and hurried and came to the Prophet, may Allah's peace and blessings be upon him, «وقال: يا رسول الله، إن الله تعالى أنزل» His saying: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», and «أحب أموالي إلي بيرحاء», and this is the name of that orchard, and I have placed it before you as charity for Allah and His Messenger; The Prophet, may Allah's peace and blessings be upon him, said in wonder: «بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك». So he did, may Allah be pleased with him, «وقسمها في أقاربه وبني عمه».",
+   "glossaryTerms": [
+    "s.masjid",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة",
+    "لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ",
+    "وقال: يا رسول الله، إن الله تعالى أنزل",
+    "أحب أموالي إلي بيرحاء",
+    "بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك",
+    "وقسمها في أقاربه وبني عمه"
+   ],
+   "keptMore": [
+    {
+     "ar": "أحب أموالي إلي بيرحاء",
+     "why": "speech"
+    },
+    {
+     "ar": "بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك",
+     "why": "speech"
+    },
+    {
+     "ar": "وقسمها في أقاربه وبني عمه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4290:benefits",
+   "hadith": "4290",
+   "field": "benefits",
+   "ar": [
+    "فضل الإنفاق من أحسن أموال العبد وأحبها إلى نفسه.",
+    "جواز دخول أهل العلم والفضل البساتين ليستظلوا بظلها، ويأكلوا من ثمرها، ويستريحوا فيها، وخاصة إذا كان أصحابها يُسرون بذلك.",
+    "فضل الصحابة رضي الله عنهم، وسرعة استجابتهم لأمر الله -تعالى-، وحرصهم على بلوغ أعلى درجات الكمال.",
+    "تفويض أهل الفضل بتوزيع الصدقات في وجوه الخير.",
+    "التشجيع على فعل الخير بالثناء على الفاعل، وشكره على عمله وإظهار الرضا والسرور به.",
+    "أولى الناس بالإحسان إليهم ذوو الأرحام، ثم من دونهم إذا كانوا محتاجين.",
+    "فيه فضيلة لأبي طلحة واسمه زيد بن سهل -رضي الله عنه-.",
+    "ما يقدمه العبد بين يديه عند مولاه، ويدخره ليوم لا ينفع فيه مال ولا بنون هو المال الرابح."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4290",
+   "sentences": [
+    "Ọla nina ninu dukia ti o dara julọ fun ẹru ati eyi ti o fẹran julọ ninu rẹ.",
+    "O lẹtọọ fun awọn onimimọ ati awọn ọlọla lati wọ inu awọn ọgba lati gba iboji labẹ iboji rẹ, lati jẹ ninu eso rẹ ati lati sinmi ninu rẹ, paapaa julọ ti iyẹn ba n dun awọn oni nnkan naa ninu.",
+    "Ọla awọn Saabe, Ọlọhun yọnu si wọn, yiyara ti wọn n yara jẹ ipe aṣẹ Ọlọhun ti ọla Rẹ ga, ati ojukokoro wọn lati de awọn ipo pipe ti o ga julọ.",
+    "Fifi pinpin awọn saara si awọn ọna rere le awọn ọlọla lọwọ.",
+    "Ṣiṣe ni ni iwuri lati ṣe rere pẹlu yiyin ẹni ti o ṣe e, didupẹ fun un lori iṣẹ rẹ ati fifi idunnu ati inu didun han si i.",
+    "Awọn ti o lẹtọọ julọ si ṣiṣe daadaa si wọn ni awọn ẹbi, lẹyin naa awọn ti o kere si wọn ti wọn ba jẹ alaini.",
+    "Ọla wa ninu rẹ fun Abu Talhah, orukọ rẹ si ni Zayd ọmọ Sahl, Ọlọhun yọnu si i.",
+    "Ohun ti ẹru ba ti siwaju fun ara rẹ lọdọ Oluwa rẹ, ti o si fi pamọ fun ọjọ ti «مال ولا بنون» (\"dúkìá kan tàbí àwọn ọmọ kò níí ṣàǹfààní\") [26:88], oun ni dukia ti o ni ere."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Ọla nina ninu dukia ti o dara julọ fun ẹru ati eyi ti o fẹran julọ ninu rẹ.",
+    "O lẹtọọ fun awọn onimimọ ati awọn ọlọla lati wọ inu awọn ọgba lati gba iboji labẹ iboji rẹ, lati jẹ ninu eso rẹ ati lati sinmi ninu rẹ, paapaa julọ ti iyẹn ba n dun awọn oni nnkan naa ninu.",
+    "Ọla awọn Saabe, Ọlọhun yọnu si wọn, yiyara ti wọn n yara jẹ ipe aṣẹ Ọlọhun ti ọla Rẹ ga, ati ojukokoro wọn lati de awọn ipo pipe ti o ga julọ.",
+    "Fifi pinpin awọn saara si awọn ọna rere le awọn ọlọla lọwọ.",
+    "Ṣiṣe ni ni iwuri lati ṣe rere pẹlu yiyin ẹni ti o ṣe e, didupẹ fun un lori iṣẹ rẹ ati fifi idunnu ati inu didun han si i.",
+    "Awọn ti o lẹtọọ julọ si ṣiṣe daadaa si wọn ni awọn ẹbi, lẹyin naa awọn ti o kere si wọn ti wọn ba jẹ alaini.",
+    "Ọla wa ninu rẹ fun Abu Talhah, orukọ rẹ si ni Zayd ọmọ Sahl, Ọlọhun yọnu si i.",
+    "Ohun ti ẹru ba ti siwaju fun ara rẹ lọdọ Oluwa rẹ, ti o si fi pamọ fun ọjọ ti «مال ولا بنون» (\"dúkìá kan tàbí àwọn ọmọ kò níí ṣàǹfààní\") [26:88], oun ni dukia ti o ni ere."
+   ],
+   "backSentences": [
+    "The merit of spending from the best of a servant's wealth and the dearest of it to himself.",
+    "It is permissible for people of knowledge and virtue to enter orchards to take shade in their shade, eat of their fruit and rest in them, especially if their owners are pleased by that.",
+    "The merit of the Companions, may Allah be pleased with them, their quick response to the command of Allah the Exalted, and their eagerness to reach the highest degrees of perfection.",
+    "Entrusting people of virtue with distributing charities in the ways of good.",
+    "Encouraging good deeds by praising the doer, thanking him for his deed and showing pleasure and joy at it.",
+    "The people most entitled to kindness are relatives, then those after them if they are in need.",
+    "In it is a virtue of Abu Talhah, whose name is Zayd ibn Sahl, may Allah be pleased with him.",
+    "What the servant sends ahead of himself to his Lord and stores up for a day when «مال ولا بنون» (\"dúkìá kan tàbí àwọn ọmọ kò níí ṣàǹfààní\") [26:88] is the profitable wealth."
+   ],
+   "backTranslation": "The merit of spending from the best of a servant's wealth and the dearest of it to himself. It is permissible for people of knowledge and virtue to enter orchards to take shade in their shade, eat of their fruit and rest in them, especially if their owners are pleased by that. The merit of the Companions, may Allah be pleased with them, their quick response to the command of Allah the Exalted, and their eagerness to reach the highest degrees of perfection. Entrusting people of virtue with distributing charities in the ways of good. Encouraging good deeds by praising the doer, thanking him for his deed and showing pleasure and joy at it. The people most entitled to kindness are relatives, then those after them if they are in need. In it is a virtue of Abu Talhah, whose name is Zayd ibn Sahl, may Allah be pleased with him. What the servant sends ahead of himself to his Lord and stores up for a day when «مال ولا بنون» (\"dúkìá kan tàbí àwọn ọmọ kò níí ṣàǹfààní\") [26:88] is the profitable wealth.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.sahabah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "مال ولا بنون",
+     "sura": 26,
+     "aya": 88,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "dúkìá kan tàbí àwọn ọmọ kò níí ṣàǹfààní"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4291:sharh",
+   "hadith": "4291",
+   "field": "sharh",
+   "ar": "جعل الله -تبارك وتعالى- الرحمة مائة جزء، فأنزل رحمة في الدنيا وأمسك تسعة وتسعين ليوم القيامة، فمن هذه الرحمة الواحدة يتراحم الخلائق جميعهم من الإنس والجن والبهائم والهوام؛ حتى إن الفرس المعروفة بالخفة والتنقل تتجنب أن يصل الضرر إلى ولدها، فترفع حافرها مخافة أن تصيبه، وبها تعطف الوحش على ولدها، وأخر الله -تبارك وتعالى- تسعة وتسعين رحمة ليرحم بها عباده يوم القيامة.\nالحديث الثاني:\nإن الله -تبارك وتعالى- يوم خلق السموات والأرض خلق مائة رحمة، كل رحمة تملأ ما بين السماء والأرض، فجعل في الدنيا واحدة، تعطف بها الوالدة على ولدها، ويتعاطف بها الحيوانات والطير بعضها على بعض، ثم في يوم القيامة يكملها الله رب العالمين بالتسعة والتسعين، فإذا كان ما يحصل للإنسان من عظيم نعم الله عز وجل عليه في هذه الدار المبنية على الأكدار بسبب رحمة واحدة، فكيف الظن بمائة رحمة في الدار الآخرة دار القرار والجزاء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4291",
+   "sentences": [
+    "Ọlọhun, ìbùkún ni fun Un, ti ọla Rẹ ga, pin ikẹ si ọgọrun ipin; O sọ ikẹ kan kalẹ ni ayé, O si fi mọkandinlọgọrun pamọ fun Ọjọ Igbende; lati inu ikẹ kan ṣoṣo yii ni gbogbo awọn ẹda fi n ṣe ikẹ fun ara wọn, ninu eniyan, alujannu, awọn ẹranko ati awọn kokoro;",
+    "Titi ti ẹṣin ti a mọ pẹlu fifẹrẹ ati irinkiri yoo fi maa ṣọra ki inira ma de ba ọmọ rẹ, ti yoo si gbe patako rẹ soke nitori ibẹru ki o ma ba a; «وبها تعطف الوحش على ولدها، وأخر الله», ìbùkún ni fun Un, ti ọla Rẹ ga, ikẹ mọkandinlọgọrun ti yoo fi kẹ awọn ẹru Rẹ ni Ọjọ Igbende.",
+    "Hadiisi keji:",
+    "Ọlọhun, ìbùkún ni fun Un, ti ọla Rẹ ga, «يوم خلق السموات والأرض» ṣẹda «مائة رحمة، كل رحمة» ti o kun ohun ti o wa laaarin sanma ati ilẹ; O fi ọkan si ayé, ti iya fi n ṣe aanu ọmọ rẹ, ti awọn ẹranko ati ẹyẹ si fi n ṣe aanu ara wọn; lẹyin naa ni Ọjọ Igbende Ọlọhun, Oluwa gbogbo ẹda, yoo pe e pẹlu mọkandinlọgọrun; ti o ba jẹ pe ohun ti eniyan n ri ninu idẹra nla Ọlọhun ti O gbọnngbọn ninu ile yii ti a kọ le ori wahala jẹ nitori ikẹ kan, bawo wa ni ti ikẹ ọgọrun ninu ile ọrun, ile ibugbe ati ẹsan?"
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Ọlọhun, ìbùkún ni fun Un, ti ọla Rẹ ga, pin ikẹ si ọgọrun ipin; O sọ ikẹ kan kalẹ ni ayé, O si fi mọkandinlọgọrun pamọ fun Ọjọ Igbende; lati inu ikẹ kan ṣoṣo yii ni gbogbo awọn ẹda fi n ṣe ikẹ fun ara wọn, ninu eniyan, alujannu, awọn ẹranko ati awọn kokoro; Titi ti ẹṣin ti a mọ pẹlu fifẹrẹ ati irinkiri yoo fi maa ṣọra ki inira ma de ba ọmọ rẹ, ti yoo si gbe patako rẹ soke nitori ibẹru ki o ma ba a; «وبها تعطف الوحش على ولدها، وأخر الله», ìbùkún ni fun Un, ti ọla Rẹ ga, ikẹ mọkandinlọgọrun ti yoo fi kẹ awọn ẹru Rẹ ni Ọjọ Igbende.\n\nHadiisi keji:\n\nỌlọhun, ìbùkún ni fun Un, ti ọla Rẹ ga, «يوم خلق السموات والأرض» ṣẹda «مائة رحمة، كل رحمة» ti o kun ohun ti o wa laaarin sanma ati ilẹ; O fi ọkan si ayé, ti iya fi n ṣe aanu ọmọ rẹ, ti awọn ẹranko ati ẹyẹ si fi n ṣe aanu ara wọn; lẹyin naa ni Ọjọ Igbende Ọlọhun, Oluwa gbogbo ẹda, yoo pe e pẹlu mọkandinlọgọrun; ti o ba jẹ pe ohun ti eniyan n ri ninu idẹra nla Ọlọhun ti O gbọnngbọn ninu ile yii ti a kọ le ori wahala jẹ nitori ikẹ kan, bawo wa ni ti ikẹ ọgọrun ninu ile ọrun, ile ibugbe ati ẹsan?",
+   "backSentences": [
+    "Allah, Blessed and Exalted, made mercy a hundred parts; He sent down one mercy in this world and held back ninety-nine for the Day of Resurrection; from this one mercy all creatures show mercy to one another, of mankind, jinn, beasts and creeping creatures;",
+    "so that even the horse, known for its lightness and movement, keeps harm from reaching its young and lifts its hoof for fear of hurting it; «وبها تعطف الوحش على ولدها، وأخر الله», Blessed and Exalted, ninety-nine mercies with which to show mercy to His servants on the Day of Resurrection.",
+    "The second hadith:",
+    "Allah, Blessed and Exalted, «يوم خلق السموات والأرض» created «مائة رحمة، كل رحمة» filling what is between the heaven and the earth; He placed one in this world, by which the mother is tender to her child, and animals and birds are tender to one another; then on the Day of Resurrection Allah, Lord of the worlds, completes it with the ninety-nine; so if what a person obtains of the great blessings of Allah, Mighty and Majestic, in this abode built on troubles is due to one mercy, then what of a hundred mercies in the abode of the Hereafter, the abode of permanence and recompense."
+   ],
+   "backTranslation": "Allah, Blessed and Exalted, made mercy a hundred parts; He sent down one mercy in this world and held back ninety-nine for the Day of Resurrection; from this one mercy all creatures show mercy to one another, of mankind, jinn, beasts and creeping creatures; so that even the horse, known for its lightness and movement, keeps harm from reaching its young and lifts its hoof for fear of hurting it; «وبها تعطف الوحش على ولدها، وأخر الله», Blessed and Exalted, ninety-nine mercies with which to show mercy to His servants on the Day of Resurrection. The second hadith: Allah, Blessed and Exalted, «يوم خلق السموات والأرض» created «مائة رحمة، كل رحمة» filling what is between the heaven and the earth; He placed one in this world, by which the mother is tender to her child, and animals and birds are tender to one another; then on the Day of Resurrection Allah, Lord of the worlds, completes it with the ninety-nine; so if what a person obtains of the great blessings of Allah, Mighty and Majestic, in this abode built on troubles is due to one mercy, then what of a hundred mercies in the abode of the Hereafter, the abode of permanence and recompense.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.azza",
+    "s.dunya",
+    "s.qiyamah",
+    "s.tabaraka"
+   ],
+   "keptArabic": [
+    "وبها تعطف الوحش على ولدها، وأخر الله",
+    "يوم خلق السموات والأرض",
+    "مائة رحمة، كل رحمة"
+   ],
+   "keptMore": [
+    {
+     "ar": "يوم خلق السموات والأرض",
+     "why": "sentence"
+    },
+    {
+     "ar": "مائة رحمة، كل رحمة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4291:benefits",
+   "hadith": "4291",
+   "field": "benefits",
+   "ar": [
+    "الرحمة التي جعلها الله في قلوب عباده هي من خلقه، والخير الذي أنزله لهم هو من فضله، وكل هذا جزء مما ادخره الله لعباده المؤمنين يوم القيامة.",
+    "عظم الرجاء والبشارة للمؤمنين، فإذا كان يحصل لهم برحمة واحدة خلقها لهم في هذه الدنيا كل هذا التعاطف بينهم، وكل هذا الخير لهم، فكيف بمائة رحمة يوم القيامة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4291",
+   "sentences": [
+    "Ikẹ ti Ọlọhun fi sinu ọkan awọn ẹru Rẹ wa ninu ẹda Rẹ, oore ti O sọ kalẹ fun wọn si wa ninu ọla Rẹ, gbogbo eyi si jẹ ipin kan ninu ohun ti Ọlọhun fi pamọ fun awọn ẹru Rẹ olugbagbọ ni Ọjọ Igbende.",
+    "Titobi ireti ati iro idunnu fun awọn olugbagbọ: ti o ba jẹ pe gbogbo aanu yii laaarin wọn ati gbogbo oore yii fun wọn n ṣẹlẹ pẹlu ikẹ kan ti O da fun wọn ni ayé yii, bawo wa ni ti ikẹ ọgọrun ni Ọjọ Igbende?"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Ikẹ ti Ọlọhun fi sinu ọkan awọn ẹru Rẹ wa ninu ẹda Rẹ, oore ti O sọ kalẹ fun wọn si wa ninu ọla Rẹ, gbogbo eyi si jẹ ipin kan ninu ohun ti Ọlọhun fi pamọ fun awọn ẹru Rẹ olugbagbọ ni Ọjọ Igbende.",
+    "Titobi ireti ati iro idunnu fun awọn olugbagbọ: ti o ba jẹ pe gbogbo aanu yii laaarin wọn ati gbogbo oore yii fun wọn n ṣẹlẹ pẹlu ikẹ kan ti O da fun wọn ni ayé yii, bawo wa ni ti ikẹ ọgọrun ni Ọjọ Igbende?"
+   ],
+   "backSentences": [
+    "The mercy Allah placed in the hearts of His servants is of His creation, and the good He sent down to them is of His bounty, and all this is a part of what Allah has stored up for His believing servants on the Day of Resurrection.",
+    "The greatness of hope and glad tidings for the believers: if all this tenderness among them and all this good for them comes to them through one mercy He created for them in this world, then what of a hundred mercies on the Day of Resurrection."
+   ],
+   "backTranslation": "The mercy Allah placed in the hearts of His servants is of His creation, and the good He sent down to them is of His bounty, and all this is a part of what Allah has stored up for His believing servants on the Day of Resurrection. The greatness of hope and glad tidings for the believers: if all this tenderness among them and all this good for them comes to them through one mercy He created for them in this world, then what of a hundred mercies on the Day of Resurrection.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.mumin",
+    "s.qiyamah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4294:sharh",
+   "hadith": "4294",
+   "field": "sharh",
+   "ar": "دعا رجلٌ النبيَّ صلى الله عليه وسلم إلى طعام فكانوا خمسة، فتبعهم رجل فكانوا ستة، فلما بلغ النبيُّ صلى الله عليه وسلم منزلَ الداعي استأذن للرجل السادس، فقال صلى الله عليه وسلم : إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع، فأذن صاحب الدعوة للرجل إكرامًا لرسول الله صلى الله عليه وسلم ومن معه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4294",
+   "sentences": [
+    "Ọkunrin kan pe Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, si ibi ounjẹ, wọn si jẹ marun-un; ọkunrin kan tẹle wọn, wọn si di mẹfa; nigba ti Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, de ile ẹni ti o pe wọn, o tọrọ iyọnda fun ọkunrin ẹkẹfa, o, ki ikẹ ati ọla Ọlọhun maa ba a, sọ pe: «إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع»; ẹni ti o pe wọn si yọnda fun ọkunrin naa, lati ṣe apọnle Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ati awọn ti o wa pẹlu rẹ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ọkunrin kan pe Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, si ibi ounjẹ, wọn si jẹ marun-un; ọkunrin kan tẹle wọn, wọn si di mẹfa; nigba ti Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, de ile ẹni ti o pe wọn, o tọrọ iyọnda fun ọkunrin ẹkẹfa, o, ki ikẹ ati ọla Ọlọhun maa ba a, sọ pe: «إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع»; ẹni ti o pe wọn si yọnda fun ọkunrin naa, lati ṣe apọnle Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ati awọn ti o wa pẹlu rẹ.",
+   "backSentences": [
+    "A man invited the Prophet, may Allah's peace and blessings be upon him, to food, and they were five; a man followed them, and they became six; when the Prophet, may Allah's peace and blessings be upon him, reached the house of the host he asked permission for the sixth man, and he, may Allah's peace and blessings be upon him, said: «إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع»; so the host gave the man permission, honouring the Messenger of Allah, may Allah's peace and blessings be upon him, and those with him."
+   ],
+   "backTranslation": "A man invited the Prophet, may Allah's peace and blessings be upon him, to food, and they were five; a man followed them, and they became six; when the Prophet, may Allah's peace and blessings be upon him, reached the house of the host he asked permission for the sixth man, and he, may Allah's peace and blessings be upon him, said: «إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع»; so the host gave the man permission, honouring the Messenger of Allah, may Allah's peace and blessings be upon him, and those with him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4298:sharh",
+   "hadith": "4298",
+   "field": "sharh",
+   "ar": "كان النبي صلى الله عليه وسلم يأكل بثلاث أصابع، وهي الوسطى والمسبحة والإبهام، وهذا يدل على عدم الشَّرَه والنَّهَم في الأكل، وإذا فرغ من أكله لحس أصابعه، فالمستحب أن يكون الأكل بثلاث أصابع إلا إذا كان الطعام لا يمكن تناوله بثلاث أصابع فيأكل بما يتيسر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4298",
+   "sentences": [
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, maa n jẹun pẹlu ika mẹta, awọn naa ni ika aarin, ika itọka ati atanpako, eyi si fi han pe ko si wọbia ati ojukokoro nibi jijẹ; nigba ti o ba si pari jijẹ rẹ, yoo la awọn ika rẹ; nitori naa ohun ti a fẹ ni ki jijẹ jẹ pẹlu ika mẹta, ayafi ti ounjẹ naa ko ba ṣe e mu pẹlu ika mẹta, ki o jẹ ẹ pẹlu ohun ti o ba rọrun."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, maa n jẹun pẹlu ika mẹta, awọn naa ni ika aarin, ika itọka ati atanpako, eyi si fi han pe ko si wọbia ati ojukokoro nibi jijẹ; nigba ti o ba si pari jijẹ rẹ, yoo la awọn ika rẹ; nitori naa ohun ti a fẹ ni ki jijẹ jẹ pẹlu ika mẹta, ayafi ti ounjẹ naa ko ba ṣe e mu pẹlu ika mẹta, ki o jẹ ẹ pẹlu ohun ti o ba rọrun.",
+   "backSentences": [
+    "The Prophet, may Allah's peace and blessings be upon him, used to eat with three fingers, the middle finger, the index finger and the thumb, and this shows the absence of greed and gluttony in eating; and when he finished eating he licked his fingers; so it is recommended to eat with three fingers, unless the food cannot be taken with three fingers, then one eats with what is easy."
+   ],
+   "backTranslation": "The Prophet, may Allah's peace and blessings be upon him, used to eat with three fingers, the middle finger, the index finger and the thumb, and this shows the absence of greed and gluttony in eating; and when he finished eating he licked his fingers; so it is recommended to eat with three fingers, unless the food cannot be taken with three fingers, then one eats with what is easy.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4298:benefits",
+   "hadith": "4298",
+   "field": "benefits",
+   "ar": [
+    "استحباب الأكل بثلاث أصابع وهي الوسطى والمسبحة والإبهام؛ لأن الأكل بأقل منها يدل على التكبر، وبأكثر منها يدل على الشَّرَه.",
+    "الأكل بثلاثة أصابع يدل على عدم الحرص على الطعام، ومن فعل خلاف هذا يوشك أن يكثر الطعام في فمه؛ فيزدحم مع مجراه من المعدة فيتأذى.",
+    "استحباب لعق الأصابع، ومثلها الملاعق قبل غسلها أو مسحها، وكراهة ترك شيء من آثار الطعام عليها.",
+    "استحباب لعق الأصابع يكون بعد الفراغ من الطعام، أما أثناؤه فلا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4298",
+   "sentences": [
+    "O dara lati jẹun pẹlu ika mẹta, awọn naa ni ika aarin, ika itọka ati atanpako;",
+    "Nitori pe jijẹ pẹlu eyi ti o kere si i fi igberaga han, eyi ti o pọ si i si fi wọbia han.",
+    "Jijẹ pẹlu ika mẹta fi han pe eniyan ko ni ojukokoro si ounjẹ, ẹni ti o ba ṣe yatọ si eyi, o sunmọ ki ounjẹ pọ ni ẹnu rẹ;",
+    "Ti yoo si ha ni ọna rẹ lọ si ikun, ti yoo si ni inira.",
+    "O dara lati la awọn ika, bakan naa awọn ṣibi ṣaaju ki a to fọ wọn tabi nu wọn, ko si dara lati fi nnkan kan ninu ipa ounjẹ silẹ lara wọn.",
+    "Lila awọn ika ti o dara maa n jẹ lẹyin ti a ba pari jijẹ, ṣugbọn laaarin rẹ, rara."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "text": [
+    "O dara lati jẹun pẹlu ika mẹta, awọn naa ni ika aarin, ika itọka ati atanpako; Nitori pe jijẹ pẹlu eyi ti o kere si i fi igberaga han, eyi ti o pọ si i si fi wọbia han.",
+    "Jijẹ pẹlu ika mẹta fi han pe eniyan ko ni ojukokoro si ounjẹ, ẹni ti o ba ṣe yatọ si eyi, o sunmọ ki ounjẹ pọ ni ẹnu rẹ; Ti yoo si ha ni ọna rẹ lọ si ikun, ti yoo si ni inira.",
+    "O dara lati la awọn ika, bakan naa awọn ṣibi ṣaaju ki a to fọ wọn tabi nu wọn, ko si dara lati fi nnkan kan ninu ipa ounjẹ silẹ lara wọn.",
+    "Lila awọn ika ti o dara maa n jẹ lẹyin ti a ba pari jijẹ, ṣugbọn laaarin rẹ, rara."
+   ],
+   "backSentences": [
+    "It is recommended to eat with three fingers, which are the middle finger, the index finger and the thumb;",
+    "because eating with fewer shows arrogance, and with more shows greed.",
+    "Eating with three fingers shows lack of greed for food, and whoever does otherwise is likely to have too much food in his mouth;",
+    "so it crowds its passage to the stomach and he is harmed.",
+    "It is recommended to lick the fingers, and likewise spoons, before washing or wiping them, and it is disliked to leave any traces of food on them.",
+    "Licking the fingers is recommended after finishing the food, not during it."
+   ],
+   "backTranslation": "It is recommended to eat with three fingers, which are the middle finger, the index finger and the thumb; because eating with fewer shows arrogance, and with more shows greed. Eating with three fingers shows lack of greed for food, and whoever does otherwise is likely to have too much food in his mouth; so it crowds its passage to the stomach and he is harmed. It is recommended to lick the fingers, and likewise spoons, before washing or wiping them, and it is disliked to leave any traces of food on them. Licking the fingers is recommended after finishing the food, not during it.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4307:sharh",
+   "hadith": "4307",
+   "field": "sharh",
+   "ar": "سَأل رجل النبي صلى الله عليه وسلم أن يرشده إلى عمل إذا عمله أحبه الله وأحبه الناس، فقال له صلى الله عليه وسلم: يحبك الله إذا تركت الفاضل من الدنيا، وما لا ينفعك في الآخرة، وتركت ما قد يكون فيه ضرر في دينك، ويحبك الناس إذا زهدت بما في أيديهم من الدنيا؛ لأنهم يحبونها بطبعهم، ومن زاحمهم عليها أبغضوه، ومن تركها لهم أحبوه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4307",
+   "sentences": [
+    "Ọkunrin kan bi Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, pe ki o tọka oun si iṣẹ kan ti o ba ṣe e, Ọlọhun yoo nifẹẹ rẹ, awọn eniyan yoo si nifẹẹ rẹ; o, ki ikẹ ati ọla Ọlọhun maa ba a, sọ fun un pe: Ọlọhun yoo nifẹẹ rẹ ti o ba fi ohun ti o lekun ninu ayé silẹ, ati ohun ti ko ni ṣe ọ ni anfaani ni ọrun, ti o si fi ohun ti o le ni inira ninu ẹsin rẹ silẹ; awọn eniyan yoo si nifẹẹ rẹ ti o ba kọ ẹyin si ohun ti o wa lọwọ wọn ninu ayé;",
+    "Nitori pe wọn nifẹẹ rẹ ni adamọ wọn, ẹni ti o ba ba wọn du u, wọn yoo korira rẹ, ẹni ti o ba si fi i silẹ fun wọn, wọn yoo nifẹẹ rẹ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ọkunrin kan bi Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, pe ki o tọka oun si iṣẹ kan ti o ba ṣe e, Ọlọhun yoo nifẹẹ rẹ, awọn eniyan yoo si nifẹẹ rẹ; o, ki ikẹ ati ọla Ọlọhun maa ba a, sọ fun un pe: Ọlọhun yoo nifẹẹ rẹ ti o ba fi ohun ti o lekun ninu ayé silẹ, ati ohun ti ko ni ṣe ọ ni anfaani ni ọrun, ti o si fi ohun ti o le ni inira ninu ẹsin rẹ silẹ; awọn eniyan yoo si nifẹẹ rẹ ti o ba kọ ẹyin si ohun ti o wa lọwọ wọn ninu ayé; Nitori pe wọn nifẹẹ rẹ ni adamọ wọn, ẹni ti o ba ba wọn du u, wọn yoo korira rẹ, ẹni ti o ba si fi i silẹ fun wọn, wọn yoo nifẹẹ rẹ.",
+   "backSentences": [
+    "A man asked the Prophet, may Allah's peace and blessings be upon him, to guide him to a deed which, if he did it, Allah would love him and people would love him; he, may Allah's peace and blessings be upon him, said to him: Allah will love you if you leave the surplus of this world and what does not benefit you in the Hereafter, and leave what may harm your religion; and people will love you if you renounce what is in their hands of this world;",
+    "because they love it by their nature; whoever competes with them for it, they hate him, and whoever leaves it to them, they love him."
+   ],
+   "backTranslation": "A man asked the Prophet, may Allah's peace and blessings be upon him, to guide him to a deed which, if he did it, Allah would love him and people would love him; he, may Allah's peace and blessings be upon him, said to him: Allah will love you if you leave the surplus of this world and what does not benefit you in the Hereafter, and leave what may harm your religion; and people will love you if you renounce what is in their hands of this world; because they love it by their nature; whoever competes with them for it, they hate him, and whoever leaves it to them, they love him.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4307:benefits",
+   "hadith": "4307",
+   "field": "benefits",
+   "ar": [
+    "فضيلة الزهد في الدنيا، وهو: أن يترك ما لا ينفع في الآخرة.",
+    "الزهد مرتبته أعلى من الورع؛ لأن الورع ترك ما قد يضر، والزهد ترك ما لا ينفع في الآخرة.",
+    "قال السندي: إن الدنيا محبوبة عند الناس فمن يزاحمهم فيها يصير مبغوضًا عندهم بقدر ذلك، ومن تركهم ومحبوبهم يكون محبوبًا في قلوبهم بقدر ذلك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4307",
+   "sentences": [
+    "Ọla kikọ ẹyin si ayé, oun si ni: ki eniyan fi ohun ti ko ni anfaani ni ọrun silẹ.",
+    "Ipo kikọ ẹyin si ayé ga ju ipo iṣọra lọ;",
+    "Nitori pe iṣọra ni fifi ohun ti o le ni inira silẹ, kikọ ẹyin si ayé si ni fifi ohun ti ko ni anfaani ni ọrun silẹ.",
+    "As-Sindi sọ pe: Ayé jẹ ohun ti awọn eniyan nifẹẹ si, nitori naa ẹni ti o ba ba wọn du u yoo di ẹni ikorira lọdọ wọn ni iwọn iyẹn, ẹni ti o ba si fi wọn silẹ pẹlu ohun ti wọn nifẹẹ si yoo di ẹni ifẹ ninu ọkan wọn ni iwọn iyẹn."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "Ọla kikọ ẹyin si ayé, oun si ni: ki eniyan fi ohun ti ko ni anfaani ni ọrun silẹ.",
+    "Ipo kikọ ẹyin si ayé ga ju ipo iṣọra lọ; Nitori pe iṣọra ni fifi ohun ti o le ni inira silẹ, kikọ ẹyin si ayé si ni fifi ohun ti ko ni anfaani ni ọrun silẹ.",
+    "As-Sindi sọ pe: Ayé jẹ ohun ti awọn eniyan nifẹẹ si, nitori naa ẹni ti o ba ba wọn du u yoo di ẹni ikorira lọdọ wọn ni iwọn iyẹn, ẹni ti o ba si fi wọn silẹ pẹlu ohun ti wọn nifẹẹ si yoo di ẹni ifẹ ninu ọkan wọn ni iwọn iyẹn."
+   ],
+   "backSentences": [
+    "The merit of renouncing this world, which is: leaving what does not benefit in the Hereafter.",
+    "Renunciation is of a higher rank than scrupulousness;",
+    "because scrupulousness is leaving what may harm, and renunciation is leaving what does not benefit in the Hereafter.",
+    "As-Sindi said: This world is loved by people, so whoever competes with them in it becomes hated by them to that extent, and whoever leaves them and what they love becomes loved in their hearts to that extent."
+   ],
+   "backTranslation": "The merit of renouncing this world, which is: leaving what does not benefit in the Hereafter. Renunciation is of a higher rank than scrupulousness; because scrupulousness is leaving what may harm, and renunciation is leaving what does not benefit in the Hereafter. As-Sindi said: This world is loved by people, so whoever competes with them in it becomes hated by them to that extent, and whoever leaves them and what they love becomes loved in their hearts to that extent.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -19961,6 +20484,10 @@
   {
    "id": "4242:sharh",
    "reason": "decision 37 (the coordinator's ruling on words from another narration): sentence 3 «أتعرف ذنب كذا وكذا...» is the wording of another narration of this hadith (al-Bukhari's «أتعرف ذنب كذا، أتعرف ذنب كذا»), not in our hadith text, which has «هل تعرف؟»; no keptMore can hold it (it shares no word with our text) and translating it would translate a narration's words: left out."
+  },
+  {
+   "id": "4294:benefits",
+   "reason": "Benefit 5 gives, unquoted, «مستندا إلى أن طعام الواحد يكفي الاثنين»: «طعام الواحد يكفي الاثنين» are the words of another hadith, HadeethEnc 6057 (its narration of Muslim from Jabir: «طعام الواحد يكفي الاثنين…»), four words, under the checker's run for another hadith (no note), so it can be kept neither with its number (hadithQuotes needs a run the checker finds) nor by keptMore (not this hadith's words), and translating them would translate a hadith (CLAUDE.md §1; the blind spot of 3703:benefits, opus7); decision 37: left out, as ha (opus9). Claude Opus 5.5 (opus11), 23 Nov 2026."
   }
  ]
 }
