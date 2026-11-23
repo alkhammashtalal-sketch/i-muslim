@@ -14820,6 +14820,183 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:151",
+   "ar": "أولئك هم أهل الكفر المحقَّق الذي لا شك فيه، وأعتدنا للكافرين عذابًا يخزيهم ويهينهم.",
+   "sentences": [
+    "Kuwaasi waa ehelka gaalnimada la hubo ee aan shaki ku jirin, waxaanuna gaalada u diyaarinnay cadaab dulleysa oo hoosaysiinaysa."
+   ],
+   "text": "Kuwaasi waa ehelka gaalnimada la hubo ee aan shaki ku jirin, waxaanuna gaalada u diyaarinnay cadaab dulleysa oo hoosaysiinaysa.",
+   "backSentences": [
+    "Those are the people of established disbelief in which there is no doubt, and We have prepared for the disbelievers a punishment that disgraces them and humiliates them."
+   ],
+   "backTranslation": "Those are the people of established disbelief in which there is no doubt, and We have prepared for the disbelievers a punishment that disgraces them and humiliates them.",
+   "glossaryTerms": [
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:152",
+   "ar": "والذين صَدَّقوا بوحدانية الله، وأقرُّوا بنبوَّة رسله أجمعين، ولم يفرقوا بين أحد منهم، وعملوا بشريعة الله، أولئك سوف يعطيهم جزاءهم وثوابهم على إيمانهم به وبرسله. وكان الله غفورًا رحيمًا.",
+   "sentences": [
+    "Kuwa “rumeeyey Alle iyo Rusushiisa oo aan kala soocin midkoodna ka mid ah” [An-Nisaa 4:152, tarjumaadda macnaha ee Yacob] – iyagoo rumeeyey kalinimada Alle, oo qirtay nabinnimada Rasuulladiisa oo dhan –, oo ku camal falay sharciga Alle, kuwaas wuxuu siin doonaa abaalkooda iyo ajarkooda, iimaankooda Isaga iyo Rasuulladiisa darteed.",
+    "Alle wuxuu ahaa mid denbi dhaaf badan, naxariis badan."
+   ],
+   "text": "Kuwa “rumeeyey Alle iyo Rusushiisa oo aan kala soocin midkoodna ka mid ah” [An-Nisaa 4:152, tarjumaadda macnaha ee Yacob] – iyagoo rumeeyey kalinimada Alle, oo qirtay nabinnimada Rasuulladiisa oo dhan –, oo ku camal falay sharciga Alle, kuwaas wuxuu siin doonaa abaalkooda iyo ajarkooda, iimaankooda Isaga iyo Rasuulladiisa darteed. Alle wuxuu ahaa mid denbi dhaaf badan, naxariis badan.",
+   "backSentences": [
+    "Those \"who believed in Allah and His Messengers and did not set apart any one of them\" [4:152, translation of the meanings by Yacob] – believing in the oneness of Allah, and acknowledging the prophethood of all His Messengers –, and acted by the law of Allah, those He will give their recompense and their reward, because of their belief in Him and His Messengers.",
+    "And Allah has been much forgiving, much merciful."
+   ],
+   "backTranslation": "Those \"who believed in Allah and His Messengers and did not set apart any one of them\" [4:152, translation of the meanings by Yacob] – believing in the oneness of Allah, and acknowledging the prophethood of all His Messengers –, and acted by the law of Allah, those He will give their recompense and their reward, because of their belief in Him and His Messengers. And Allah has been much forgiving, much merciful.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:152",
+     "sura": 4,
+     "aya": 152,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "rumeeyey Alle iyo Rusushiisa oo aan kala soocin midkoodna ka mid ah",
+     "ar": "آمَنُوا بِاللَّهِ وَرُسُلِهِ وَلَمْ يُفَرِّقُوا بَيْنَ أَحَدٍ مِّنْهُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:153",
+   "ar": "يسألك اليهود -أيها الرسول- معجزة مثل معجزة موسى تشهد لك بالصدق: بأن تنزل عليهم صُحُفًا من الله مكتوبةً، مثل مجيء موسى بالألواح من عند الله، فلا تعجب -أيها الرسول- فقد سأل أسلافهم موسى -عليه السلام- ما هو أعظم: سألوه أن يريهم الله علانيةً، فَصُعِقوا بسبب ظلمهم أنفسهم حين سألوا أمرًا ليس من حقِّهم. وبعد أن أحياهم الله بعد الصعق، وشاهدوا الآيات البينات على يد موسى القاطعة بنفي الشرك، عبدوا العجل من دون الله، فعَفونا عن عبادتهم العجل بسبب توبتهم، وآتينا موسى حجة عظيمة تؤيِّد صِدق نُبُوَّتِه.",
+   "sentences": [
+    "Yuhuuddu waxay ku weydiinayaan – Rasuulow – mucjiso la mid ah mucjisadii Muuse oo kuu marag furaysa runta: inaad ku soo dejiso warqado qoran oo Alle ka yimid, sidii Muuse u keenay looxyada xagga Alle; ee ha la yaabin – Rasuulow –, waayo awowayaashood waxay Muuse – calayhi salaam – weydiisteen wax ka weyn: waxay weydiisteen inuu tuso Alle si caddaan ah, markaasaa onkod lagu dhuftay dulmigii ay naftooda ku dulmiyeen darteed, markii ay weydiisteen arrin aanay xaq u lahayn.",
+    "Kadib markii Alle soo nooleeyey onkodka kadib, oo ay arkeen aayadaha cad ee ku muuqday gacanta Muuse oo si go’an u diidaya shirkiga, waxay caabudeen dibiga iyagoo ka tagaya Alle; markaasaanu ka cafinnay caabudiddii dibiga tawbaddooda darteed, Muusena waxaanu siinnay xujo weyn oo xoojinaysa runta nabinnimadiisa."
+   ],
+   "text": "Yuhuuddu waxay ku weydiinayaan – Rasuulow – mucjiso la mid ah mucjisadii Muuse oo kuu marag furaysa runta: inaad ku soo dejiso warqado qoran oo Alle ka yimid, sidii Muuse u keenay looxyada xagga Alle; ee ha la yaabin – Rasuulow –, waayo awowayaashood waxay Muuse – calayhi salaam – weydiisteen wax ka weyn: waxay weydiisteen inuu tuso Alle si caddaan ah, markaasaa onkod lagu dhuftay dulmigii ay naftooda ku dulmiyeen darteed, markii ay weydiisteen arrin aanay xaq u lahayn. Kadib markii Alle soo nooleeyey onkodka kadib, oo ay arkeen aayadaha cad ee ku muuqday gacanta Muuse oo si go’an u diidaya shirkiga, waxay caabudeen dibiga iyagoo ka tagaya Alle; markaasaanu ka cafinnay caabudiddii dibiga tawbaddooda darteed, Muusena waxaanu siinnay xujo weyn oo xoojinaysa runta nabinnimadiisa.",
+   "backSentences": [
+    "The Jews ask you – O Messenger – for a miracle like the miracle of Moses that bears witness to your truthfulness: that you bring down upon them written pages from Allah, as Moses brought the tablets from Allah; so do not wonder – O Messenger –, for their forefathers asked Moses – peace be upon him – for something greater: they asked that he show them Allah openly, and so they were struck by a thunderbolt because of the wrong they did to themselves, when they asked for a thing they had no right to.",
+    "And after Allah brought them back to life after the thunderbolt, and they saw the clear signs that appeared at the hand of Moses, decisively rejecting associating, they worshipped the calf, leaving Allah; then We pardoned their worship of the calf because of their repentance, and We gave Moses a great proof that strengthens the truth of his prophethood."
+   ],
+   "backTranslation": "The Jews ask you – O Messenger – for a miracle like the miracle of Moses that bears witness to your truthfulness: that you bring down upon them written pages from Allah, as Moses brought the tablets from Allah; so do not wonder – O Messenger –, for their forefathers asked Moses – peace be upon him – for something greater: they asked that he show them Allah openly, and so they were struck by a thunderbolt because of the wrong they did to themselves, when they asked for a thing they had no right to. And after Allah brought them back to life after the thunderbolt, and they saw the clear signs that appeared at the hand of Moses, decisively rejecting associating, they worshipped the calf, leaving Allah; then We pardoned their worship of the calf because of their repentance, and We gave Moses a great proof that strengthens the truth of his prophethood.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.musa",
+    "m.rasul",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:154",
+   "ar": "ورفعنا فوق رؤوسهم جبل الطور حين امتنعوا عن الالتزام بالعهد المؤكد الذي أعطوه بالعمل بأحكام التوراة، وأمرناهم أن يدخلوا باب \"بيت المقدس\" سُجَّدًا، فدخلوا يزحفون على أستاههم، وأمرناهم ألا يَعْتَدُوا بالصيد في يوم السبت فاعتدَوا، وصادوا، وأخذنا عليهم عهدًا مؤكدًا، فنقضوه.",
+   "sentences": [
+    "Waxaanu kor uga qaadnay madaxyadooda Buurta Duur markii ay diideen inay ku adkaystaan ballanka adag ee ay bixiyeen ee ahaa inay ku camal falaan xukummada Tawraadda, waxaanuna amarnay inay galaan albaabka Baytul-Maqdis iyagoo sujuudsan, markaasay \"فدخلوا يزحفون على أستاههم\" (HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268), waxaanuna amarnay inaysan ku xadgudbin ugaarsiga maalinta Sabtida, markaasay xadgudbeen oo ugaarsadeen, waxaanuna ka qaadnay ballan adag, markaasay buriyeen."
+   ],
+   "text": "Waxaanu kor uga qaadnay madaxyadooda Buurta Duur markii ay diideen inay ku adkaystaan ballanka adag ee ay bixiyeen ee ahaa inay ku camal falaan xukummada Tawraadda, waxaanuna amarnay inay galaan albaabka Baytul-Maqdis iyagoo sujuudsan, markaasay \"فدخلوا يزحفون على أستاههم\" (HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268), waxaanuna amarnay inaysan ku xadgudbin ugaarsiga maalinta Sabtida, markaasay xadgudbeen oo ugaarsadeen, waxaanuna ka qaadnay ballan adag, markaasay buriyeen.",
+   "backSentences": [
+    "And We raised Mount Tur above their heads when they refused to keep the firm covenant they had given, which was to act by the rulings of the Torah, and We commanded them to enter the gate of Bayt al-Maqdis prostrating, and they \"entered crawling on their buttocks\" (kept in Arabic: HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268), and We commanded them not to transgress by hunting on the Sabbath day, and they transgressed and hunted, and We took from them a firm covenant, and they broke it."
+   ],
+   "backTranslation": "And We raised Mount Tur above their heads when they refused to keep the firm covenant they had given, which was to act by the rulings of the Torah, and We commanded them to enter the gate of Bayt al-Maqdis prostrating, and they \"entered crawling on their buttocks\" (kept in Arabic: HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268), and We commanded them not to transgress by hunting on the Sabbath day, and they transgressed and hunted, and We took from them a firm covenant, and they broke it.",
+   "glossaryTerms": [],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "فدخلوا يزحفون على أستاههم",
+     "source": "HadeethEnc",
+     "hadith": "65268",
+     "url": "https://hadeethenc.com/ar/browse/hadith/65268",
+     "ref": "HadeethEnc 65268 (متفق عليه, صحيح): the Prophet's words, as the Muyassar gives them"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:155",
+   "ar": "فلعنَّاهم بسبب نقضهم للعهود، وكفرهم بآيات الله الدالة على صدق رسله، وقتلهم للأنبياء ظلمًا واعتداءً، وقولهم: قلوبنا عليها أغطية فلا تفقه ما تقول، بل طمس الله عليها بسبب كفرهم، فلا يؤمنون إلا إيمانًا قليلا لا ينفعهم.",
+   "sentences": [
+    "Waanu lacnannay iyaga burinta axdiyadooda darteed, iyo gaalnimadooda Aayadaha Alle ee tilmaamaya runta Rasuulladiisa, iyo dilkooda Nabiyada dulmi iyo xadgudub ahaan, iyo odhaahdooda: Quluubtayadu dabool bay leeyihiin ee ma fahmaan waxaad leedahay; maya, “Alle baa yeelay shaabbad daboosha gaalnimadooda darteed marka ma rumeeyaan in yar ma’ahee” [An-Nisaa 4:155, tarjumaadda macnaha ee Yacob] – iimaan yar oo aan waxba u tarayn –."
+   ],
+   "text": "Waanu lacnannay iyaga burinta axdiyadooda darteed, iyo gaalnimadooda Aayadaha Alle ee tilmaamaya runta Rasuulladiisa, iyo dilkooda Nabiyada dulmi iyo xadgudub ahaan, iyo odhaahdooda: Quluubtayadu dabool bay leeyihiin ee ma fahmaan waxaad leedahay; maya, “Alle baa yeelay shaabbad daboosha gaalnimadooda darteed marka ma rumeeyaan in yar ma’ahee” [An-Nisaa 4:155, tarjumaadda macnaha ee Yacob] – iimaan yar oo aan waxba u tarayn –.",
+   "backSentences": [
+    "We cursed them because of their breaking of their covenants, and their disbelief in the verses of Allah that point to the truth of His Messengers, and their killing of the Prophets in wrong and transgression, and their saying: Our hearts have coverings, so they do not understand what you say; no, \"Allah has put a seal that covers because of their disbelief, so they do not believe except a little\" [4:155, translation of the meanings by Yacob] – a little faith that benefits them nothing –."
+   ],
+   "backTranslation": "We cursed them because of their breaking of their covenants, and their disbelief in the verses of Allah that point to the truth of His Messengers, and their killing of the Prophets in wrong and transgression, and their saying: Our hearts have coverings, so they do not understand what you say; no, \"Allah has put a seal that covers because of their disbelief, so they do not believe except a little\" [4:155, translation of the meanings by Yacob] – a little faith that benefits them nothing –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:155",
+     "sura": 4,
+     "aya": 155,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Alle baa yeelay shaabbad daboosha gaalnimadooda darteed marka ma rumeeyaan in yar ma’ahee",
+     "ar": "طَبَعَ اللَّهُ عَلَيْهَا بِكُفْرِهِمْ فَلَا يُؤْمِنُونَ إِلَّا قَلِيلًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:156",
+   "ar": "وكذلك لعنَّاهم بسبب كفرهم وافترائهم على مريم بما نسبوه إليها من الزنى، وهي بريئة منه.",
+   "sentences": [
+    "Sidoo kale waanu lacnannay gaalnimadooda darteed, iyo been abuurkooda ay ku been abuureen Maryam markay u nisbeeyeen zino, iyadoo ka fayow."
+   ],
+   "text": "Sidoo kale waanu lacnannay gaalnimadooda darteed, iyo been abuurkooda ay ku been abuureen Maryam markay u nisbeeyeen zino, iyadoo ka fayow.",
+   "backSentences": [
+    "Likewise We cursed them because of their disbelief, and their slander with which they slandered Mary when they ascribed fornication to her, while she was free of it."
+   ],
+   "backTranslation": "Likewise We cursed them because of their disbelief, and their slander with which they slandered Mary when they ascribed fornication to her, while she was free of it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:158",
+   "ar": "بل رفع الله عيسى إليه ببدنه وروحه حيًّا، وطهَّره من الذين كفروا. وكان الله عزيزًا في ملكه، حكيمًا في تدبيره وقضائه.",
+   "sentences": [
+    "Laakiin Alle wuxuu Ciise kor ugu qaaday Xaggiisa jidhkiisa iyo ruuxiisaba isagoo nool, wuxuuna ka daahiriyey kuwa gaaloobay.",
+    "Alle wuxuu ahaa Adkaade xagga mulkigiisa, Xakiim xagga maaraynta iyo xukunkiisa."
+   ],
+   "text": "Laakiin Alle wuxuu Ciise kor ugu qaaday Xaggiisa jidhkiisa iyo ruuxiisaba isagoo nool, wuxuuna ka daahiriyey kuwa gaaloobay. Alle wuxuu ahaa Adkaade xagga mulkigiisa, Xakiim xagga maaraynta iyo xukunkiisa.",
+   "backSentences": [
+    "But Allah raised Jesus up to Himself with his body and his soul, alive, and purified him from those who disbelieved.",
+    "And Allah has been Mighty in His dominion, Wise in His management and His decree."
+   ],
+   "backTranslation": "But Allah raised Jesus up to Himself with his body and his soul, alive, and purified him from those who disbelieved. And Allah has been Mighty in His dominion, Wise in His management and His decree.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.isa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
