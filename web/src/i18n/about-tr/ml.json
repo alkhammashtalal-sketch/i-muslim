@@ -44,16 +44,16 @@
   },
   "hadithText": {
    "human": 920,
-   "machine": 127,
+   "machine": 129,
    "englishOnly": 0,
-   "arabicOnly": 2526,
+   "arabicOnly": 2524,
    "absent": 0
   },
   "hadithMore": {
    "human": 1876,
-   "machine": 289,
+   "machine": 295,
    "englishOnly": 0,
-   "arabicOnly": 18232,
+   "arabicOnly": 18226,
    "absent": 0
   },
   "adhkar": {
