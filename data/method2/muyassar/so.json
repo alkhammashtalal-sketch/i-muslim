@@ -15607,6 +15607,115 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:5:8",
+   "ar": "يا أيها الذين آمَنوا بالله ورسوله محمد صلى الله عليه وسلم كونوا قوَّامين بالحق، ابتغاء وجه الله، شُهداء بالعدل، ولا يحملنكم بُغْضُ قوم على ألا تعدلوا، اعدِلوا بين الأعداء والأحباب على درجة سواء، فذلك العدل أقرب لخشية الله، واحذروا أن تجوروا. إن الله خبير بما تعملون، وسيجازيكم به.",
+   "sentences": [
+    "“Kuwa (Xaqa) rumeeyow” [Al-Maa'ida 5:8, tarjumaadda macnaha ee Yacob] Alle iyo Rasuulkiisa Muxammad ﷺ, “Ahaada kuwo toosan” [Al-Maa'ida 5:8, tarjumaadda macnaha ee Yacob] oo xaqa ku taagan, idinkoo doonaya Wajiga Alle, oo ah markhaatiyo caddaalad ku marag kaca; hana idinku dhalin naceybka aad u qabtaan dad inaydaan caddaalad falin; caddaalad ku fala dhexdooda cadowga iyo kuwa aad jeceshihiin heer isku mid ah, waayo caddaaladdaasi waxay u dhowdahay ka cabsiga Alle; kana digtoonaada inaad dulmi gashaan.",
+    "Hubaal Alle wuu og yahay waxaad camal falaysaan, wuuna idinku abaal marin doonaa."
+   ],
+   "text": "“Kuwa (Xaqa) rumeeyow” [Al-Maa'ida 5:8, tarjumaadda macnaha ee Yacob] Alle iyo Rasuulkiisa Muxammad ﷺ, “Ahaada kuwo toosan” [Al-Maa'ida 5:8, tarjumaadda macnaha ee Yacob] oo xaqa ku taagan, idinkoo doonaya Wajiga Alle, oo ah markhaatiyo caddaalad ku marag kaca; hana idinku dhalin naceybka aad u qabtaan dad inaydaan caddaalad falin; caddaalad ku fala dhexdooda cadowga iyo kuwa aad jeceshihiin heer isku mid ah, waayo caddaaladdaasi waxay u dhowdahay ka cabsiga Alle; kana digtoonaada inaad dulmi gashaan. Hubaal Alle wuu og yahay waxaad camal falaysaan, wuuna idinku abaal marin doonaa.",
+   "backSentences": [
+    "\"Those who believe (the Truth)\" [5:8, translation of the meanings by Yacob] in Allah and His Messenger Muhammad ﷺ, \"be upright ones\" [5:8, translation of the meanings by Yacob] who stand by the truth, seeking the Face of Allah, being witnesses who bear witness with justice; and let not the hatred you have for a people drive you to not acting justly; act justly between enemies and those you love on one equal level, for that justice is nearer to fearing Allah; and beware of doing wrong.",
+    "Surely Allah is aware of what you do, and He will reward you for it."
+   ],
+   "backTranslation": "\"Those who believe (the Truth)\" [5:8, translation of the meanings by Yacob] in Allah and His Messenger Muhammad ﷺ, \"be upright ones\" [5:8, translation of the meanings by Yacob] who stand by the truth, seeking the Face of Allah, being witnesses who bear witness with justice; and let not the hatred you have for a people drive you to not acting justly; act justly between enemies and those you love on one equal level, for that justice is nearer to fearing Allah; and beware of doing wrong. Surely Allah is aware of what you do, and He will reward you for it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:8",
+     "sura": 5,
+     "aya": 8,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuwa (Xaqa) rumeeyow",
+     "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:8",
+     "sura": 5,
+     "aya": 8,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ahaada kuwo toosan",
+     "ar": "كُونُوا قَوَّامِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:9",
+   "ar": "وعد الله الذين صدَّقوا الله ورسوله وعملوا الصالحات أن يغفر لهم ذنوبهم، وأن يثيبهم على ذلك الجنة، والله لا يخلف وعده.",
+   "sentences": [
+    "Alle wuxuu u ballan qaaday kuwa rumeeyey Alle iyo Rasuulkiisa oo camallo wanaagsan falay inuu u dambi dhaafo denbiyadooda, oo uu taas ugu abaal mariyo Jannada; Allena ballankiisa ma baajiyo."
+   ],
+   "text": "Alle wuxuu u ballan qaaday kuwa rumeeyey Alle iyo Rasuulkiisa oo camallo wanaagsan falay inuu u dambi dhaafo denbiyadooda, oo uu taas ugu abaal mariyo Jannada; Allena ballankiisa ma baajiyo.",
+   "backSentences": [
+    "Allah has promised those who believed in Allah and His Messenger and did good deeds that He will forgive them their sins, and reward them for that with the Garden; and Allah does not break His promise."
+   ],
+   "backTranslation": "Allah has promised those who believed in Allah and His Messenger and did good deeds that He will forgive them their sins, and reward them for that with the Garden; and Allah does not break His promise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:10",
+   "ar": "والذين جحدوا وحدانية الله الدالة على الحق المبين، وكذَّبوا بأدلته التي جاءت بها الرسل، هم أهل النار الملازمون لها.",
+   "sentences": [
+    "Kuwa diiday kelinimada Alle ee tilmaamaysa xaqa cad, oo beeniyey caddaymihiisa ay Rasuulladu la yimaadeen, iyagu waa ehlu Naarka ee ku dhegan."
+   ],
+   "text": "Kuwa diiday kelinimada Alle ee tilmaamaysa xaqa cad, oo beeniyey caddaymihiisa ay Rasuulladu la yimaadeen, iyagu waa ehlu Naarka ee ku dhegan.",
+   "backSentences": [
+    "Those who rejected the oneness of Allah, which points to the clear truth, and called His proofs which the Messengers brought lies, they are the people of the Fire who cling to it."
+   ],
+   "backTranslation": "Those who rejected the oneness of Allah, which points to the clear truth, and called His proofs which the Messengers brought lies, they are the people of the Fire who cling to it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:11",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه اذكروا ما أنعم الله به عليكم من نعمة الأمنِ، وإلقاءِ الرعب في قلوب أعدائكم الذين أرادوا أن يبطشوا بكم، فصرفهم الله عنكم، وحال بينهم وبين ما أرادوه بكم، واتقوا الله واحذروه، وتوكلوا على الله وحده في أموركم الدينية والدنيوية، وثِقوا بعونه ونصره.",
+   "sentences": [
+    "Kuwa rumeeyow Alle iyo Rasuulkiisa oo ku camal falay sharcigiisa, xusuusta waxa Alle idinku nicmeeyey oo ah nicmadda nabadgelyada, iyo ku tuurista cabsida quluubta cadaawayaashiinna oo doonayay inay idin weeraraan, markaasuu Alle idinka celiyey, oo u kala dhex galay iyaga iyo wixii ay idinka doonayeen; Alle ka cabsada kana digtoonaada, oo Alle keligiis talo saarta arrimihiinna diinta iyo adduunka, oo ku kalsoonaada kaalmadiisa iyo gargaarkiisa."
+   ],
+   "text": "Kuwa rumeeyow Alle iyo Rasuulkiisa oo ku camal falay sharcigiisa, xusuusta waxa Alle idinku nicmeeyey oo ah nicmadda nabadgelyada, iyo ku tuurista cabsida quluubta cadaawayaashiinna oo doonayay inay idin weeraraan, markaasuu Alle idinka celiyey, oo u kala dhex galay iyaga iyo wixii ay idinka doonayeen; Alle ka cabsada kana digtoonaada, oo Alle keligiis talo saarta arrimihiinna diinta iyo adduunka, oo ku kalsoonaada kaalmadiisa iyo gargaarkiisa.",
+   "backSentences": [
+    "O you who believe in Allah and His Messenger and have acted by His law, remember what Allah has favoured you with of the favour of safety, and of casting fear into the hearts of your enemies who wanted to strike at you, so Allah turned them away from you, and came between them and what they wanted against you; fear Allah and beware of Him, and rely on Allah alone in your affairs of religion and of this world, and trust in His aid and His help."
+   ],
+   "backTranslation": "O you who believe in Allah and His Messenger and have acted by His law, remember what Allah has favoured you with of the favour of safety, and of casting fear into the hearts of your enemies who wanted to strike at you, so Allah turned them away from you, and came between them and what they wanted against you; fear Allah and beware of Him, and rely on Allah alone in your affairs of religion and of this world, and trust in His aid and His help.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
