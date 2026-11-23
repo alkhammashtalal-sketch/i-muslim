@@ -794,6 +794,252 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:36",
+   "ar": "والكفار الذين كذَّبوا بالدلائل على توحيد الله، واستعلَوا عن اتباعها، أولئك أصحاب النار ماكثين فيها، لا يخرجون منها أبدًا.",
+   "sentences": [
+    "Kuma kãfirai waɗanda suka ƙaryata dalĩlai a kan kaɗaitakar Allah, kuma suka yi girman kai daga bin su, waɗannan sũ ne abõkan wuta, sunã zaune a cikinta, bã zã su fita daga gare ta ba har abada."
+   ],
+   "text": "Kuma kãfirai waɗanda suka ƙaryata dalĩlai a kan kaɗaitakar Allah, kuma suka yi girman kai daga bin su, waɗannan sũ ne abõkan wuta, sunã zaune a cikinta, bã zã su fita daga gare ta ba har abada.",
+   "backSentences": [
+    "And the disbelievers who belied the proofs of the oneness of Allah, and were too proud to follow them, those are the companions of the fire, staying in it, they will never go out of it."
+   ],
+   "backTranslation": "And the disbelievers who belied the proofs of the oneness of Allah, and were too proud to follow them, those are the companions of the fire, staying in it, they will never go out of it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:37",
+   "ar": "لا أحد أشد ظلمًا ممن اختلق على الله تعالى الكذب، أو كذَّب بآياته المنزلة، أولئك يصل إليهم حظُّهم من العذاب مما كتب لهم في اللوح المحفوظ، حتى إذا جاءهم ملك الموت وأعوانه يقبضون أرواحهم قالوا لهم: أين الذين كنتم تعبدونهم من دون الله من الشركاء والأولياء والأوثان ليخلِّصوكم مما أنتم فيه؟ قالوا: ذهبوا عنا، واعترفوا على أنفسهم حينئذ أنهم كانوا في الدنيا جاحدين مكذبين وحدانية الله تعالى.",
+   "sentences": [
+    "Bãbu wani wanda ya fi zãlunci daga wanda ya ƙirƙira ƙarya ga Allah – Maɗaukaki –, kõ ya ƙaryata ãyõyinSa da aka saukar; waɗannan rabonsu na azãba yanã isa gare su, daga abin da aka rubuta musu a cikin Allo tsararre, har idan mala'ikan mutuwa da mataimakansa suka je musu, sunã karɓar rãyukansu, sai su ce musu: Ĩnã waɗanda kuka kasance kunã bauta musu baicin Allah, na abõkan tarayya da majiɓinta da gumãka, dõmin su tsĩrar da ku daga abin da kuke ciki?",
+    "Su ce: Sun tafi daga gare mu; kuma a lõkacin nan suka tabbatar a kan kansu cẽwa lalle sun kasance a dũniya mãsu musun kaɗaitakar Allah – Maɗaukaki –, mãsu ƙaryata ta."
+   ],
+   "text": "Bãbu wani wanda ya fi zãlunci daga wanda ya ƙirƙira ƙarya ga Allah – Maɗaukaki –, kõ ya ƙaryata ãyõyinSa da aka saukar; waɗannan rabonsu na azãba yanã isa gare su, daga abin da aka rubuta musu a cikin Allo tsararre, har idan mala'ikan mutuwa da mataimakansa suka je musu, sunã karɓar rãyukansu, sai su ce musu: Ĩnã waɗanda kuka kasance kunã bauta musu baicin Allah, na abõkan tarayya da majiɓinta da gumãka, dõmin su tsĩrar da ku daga abin da kuke ciki? Su ce: Sun tafi daga gare mu; kuma a lõkacin nan suka tabbatar a kan kansu cẽwa lalle sun kasance a dũniya mãsu musun kaɗaitakar Allah – Maɗaukaki –, mãsu ƙaryata ta.",
+   "backSentences": [
+    "There is no one more unjust than one who invents a lie against Allah – the Exalted –, or belies His verses that were sent down; those, their share of the punishment reaches them, of what was written for them in the Preserved Tablet, until when the angel of death and his helpers come to them, taking their souls, they say to them: Where are those whom you used to worship besides Allah, of partners and patrons and idols, so that they may save you from what you are in?",
+    "They say: They have gone away from us; and at that time they confirmed against themselves that they had been, in the world, deniers of the oneness of Allah – the Exalted –, beliers of it."
+   ],
+   "backTranslation": "There is no one more unjust than one who invents a lie against Allah – the Exalted –, or belies His verses that were sent down; those, their share of the punishment reaches them, of what was written for them in the Preserved Tablet, until when the angel of death and his helpers come to them, taking their souls, they say to them: Where are those whom you used to worship besides Allah, of partners and patrons and idols, so that they may save you from what you are in? They say: They have gone away from us; and at that time they confirmed against themselves that they had been, in the world, deniers of the oneness of Allah – the Exalted –, beliers of it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:39",
+   "ar": "وقال المتبوعون من الرؤساء وغيرهم لأتباعهم: نحن وأنتم متساوون في الغيِّ والضلال، وفي فِعْلِ أسباب العذاب فلا فَضْلَ لكم علينا، قال الله تعالى لهم جميعًا: فذوقوا العذاب أي عذاب جهنم؛ بسبب ما كسبتم من المعاصي.",
+   "sentences": [
+    "Kuma waɗanda ake bi, daga shugabanni da waninsu, suka ce wa mabiyansu: Mũ da ku daidai muke a cikin ɓata da kauce wa gaskiya, da a cikin aikata sabubban azãba, sabõda haka bãbu wata falala gare ku a kanmu; Allah – Maɗaukaki – Ya ce musu gabã ɗaya: To, ku ɗanɗana azãba, wato azãbar Jahannama;",
+    "sabõda abin da kuka tãra na sãɓo."
+   ],
+   "text": "Kuma waɗanda ake bi, daga shugabanni da waninsu, suka ce wa mabiyansu: Mũ da ku daidai muke a cikin ɓata da kauce wa gaskiya, da a cikin aikata sabubban azãba, sabõda haka bãbu wata falala gare ku a kanmu; Allah – Maɗaukaki – Ya ce musu gabã ɗaya: To, ku ɗanɗana azãba, wato azãbar Jahannama; sabõda abin da kuka tãra na sãɓo.",
+   "backSentences": [
+    "And those who are followed, of the leaders and others, said to their followers: We and you are equal in straying and turning away from the truth, and in doing the causes of the punishment, so there is no merit for you over us; Allah – the Exalted – said to them all: Then taste the punishment, that is, the punishment of Jahannam;",
+    "because of what you gathered of disobedience."
+   ],
+   "backTranslation": "And those who are followed, of the leaders and others, said to their followers: We and you are equal in straying and turning away from the truth, and in doing the causes of the punishment, so there is no merit for you over us; Allah – the Exalted – said to them all: Then taste the punishment, that is, the punishment of Jahannam; because of what you gathered of disobedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:40",
+   "ar": "إن الكفار الذين لم يصدِّقوا بحججنا وآياتنا الدالة على وحدانيتنا، ولم يعملوا بشرعنا تكبرًا واستعلاءً، لا تُفتَّح لأعمالهم في الحياة ولا لأرواحهم عند الممات أبواب السماء، ولا يمكن أن يدخل هؤلاء الكفار الجنة إلا إذا دخل الجمل في ثقب الإبرة، وهذا مستحيل. ومثل ذلك الجزاء نجزي الذين كثر إجرامهم، واشتدَّ طغيانهم.",
+   "sentences": [
+    "Lalle kãfirai waɗanda ba su gaskata hujjõjinMu da ãyõyinMu mãsu nũna kaɗaitakarMu ba, kuma ba su yi aiki da shari'arMu ba, sabõda girman kai da ɗaukaka, bã zã a buɗe wa ayyukansu kõfõfin sama ba a rãyuwa, kuma bã zã a buɗe wa rãyukansu ba a lõkacin mutuwa, kuma waɗannan kãfirai bã zã su iya shiga Aljanna ba fãce idan raƙumi ya shiga kafar allũra, kuma wannan abu ne wanda bã zai yiwu ba.",
+    "Kuma kamar wannan sakamako ne Muke sãka wa waɗanda laifinsu ya yi yawa, kuma ƙetare haddinsu ya tsananta."
+   ],
+   "text": "Lalle kãfirai waɗanda ba su gaskata hujjõjinMu da ãyõyinMu mãsu nũna kaɗaitakarMu ba, kuma ba su yi aiki da shari'arMu ba, sabõda girman kai da ɗaukaka, bã zã a buɗe wa ayyukansu kõfõfin sama ba a rãyuwa, kuma bã zã a buɗe wa rãyukansu ba a lõkacin mutuwa, kuma waɗannan kãfirai bã zã su iya shiga Aljanna ba fãce idan raƙumi ya shiga kafar allũra, kuma wannan abu ne wanda bã zai yiwu ba. Kuma kamar wannan sakamako ne Muke sãka wa waɗanda laifinsu ya yi yawa, kuma ƙetare haddinsu ya tsananta.",
+   "backSentences": [
+    "Surely the disbelievers who did not believe Our proofs and Our verses that show Our oneness, and did not act by Our law, out of pride and haughtiness, the gates of heaven will not be opened for their deeds in life, nor will they be opened for their souls at the time of death, and these disbelievers will not be able to enter the Garden unless a camel goes into the eye of a needle, and this is a thing that cannot be.",
+    "And like this recompense We repay those whose crimes are many, and whose overstepping of bounds is severe."
+   ],
+   "backTranslation": "Surely the disbelievers who did not believe Our proofs and Our verses that show Our oneness, and did not act by Our law, out of pride and haughtiness, the gates of heaven will not be opened for their deeds in life, nor will they be opened for their souls at the time of death, and these disbelievers will not be able to enter the Garden unless a camel goes into the eye of a needle, and this is a thing that cannot be. And like this recompense We repay those whose crimes are many, and whose overstepping of bounds is severe.",
+   "glossaryTerms": [
+    "m.jannah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:41",
+   "ar": "هؤلاء الكفار مخلدون في النار، لهم مِن جهنم فراش مِن تحتهم، ومن فوقهم أغطية تغشاهم. وبمثل هذا العقاب الشديد يعاقب الله تعالى الظالمين الذين تجاوزوا حدوده فكفروا به وعصَوْه.",
+   "sentences": [
+    "Waɗannan kãfirai madawwama ne a cikin wuta; sunã da shimfiɗa daga Jahannama daga ƙarƙashinsu, kuma daga samansu akwai murafai mãsu lulluɓe su.",
+    "Kuma da irin wannan uƙũba mai tsanani ne Allah – Maɗaukaki – Yake yi wa azzãlumai uƙũba, waɗanda suka ƙetare haddinSa, suka kãfirta da Shi, kuma suka sãɓa Masa."
+   ],
+   "text": "Waɗannan kãfirai madawwama ne a cikin wuta; sunã da shimfiɗa daga Jahannama daga ƙarƙashinsu, kuma daga samansu akwai murafai mãsu lulluɓe su. Kuma da irin wannan uƙũba mai tsanani ne Allah – Maɗaukaki – Yake yi wa azzãlumai uƙũba, waɗanda suka ƙetare haddinSa, suka kãfirta da Shi, kuma suka sãɓa Masa.",
+   "backSentences": [
+    "These disbelievers are everlasting in the fire; they have a bed from Jahannam beneath them, and above them there are coverings that wrap them.",
+    "And with the like of this severe punishment Allah – the Exalted – punishes the wrongdoers, who overstepped His bounds, disbelieved in Him, and disobeyed Him."
+   ],
+   "backTranslation": "These disbelievers are everlasting in the fire; they have a bed from Jahannam beneath them, and above them there are coverings that wrap them. And with the like of this severe punishment Allah – the Exalted – punishes the wrongdoers, who overstepped His bounds, disbelieved in Him, and disobeyed Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.kuffar",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:42",
+   "ar": "والذين آمنوا بالله وعملوا الأعمال الصالحة في حدود طاقاتهم -لا يكلف الله نفسًا من الأعمال إلا ما تطيق- أولئك أهل الجنة، هم فيها ماكثون أبدًا لا يخرجون منها.",
+   "sentences": [
+    "Kuma waɗanda suka yi ĩmãni da Allah, kuma suka aikata ayyukan ƙwarai gwargwadon ikonsu – Allah bã Ya ƙallafa wa wani rai daga ayyuka fãce abin da yake iyãwa – waɗannan sũ ne ma'abuta Aljanna, sunã zaune a cikinta har abada, bã zã su fita daga gare ta ba."
+   ],
+   "text": "Kuma waɗanda suka yi ĩmãni da Allah, kuma suka aikata ayyukan ƙwarai gwargwadon ikonsu – Allah bã Ya ƙallafa wa wani rai daga ayyuka fãce abin da yake iyãwa – waɗannan sũ ne ma'abuta Aljanna, sunã zaune a cikinta har abada, bã zã su fita daga gare ta ba.",
+   "backSentences": [
+    "And those who believed in Allah, and did righteous deeds according to their ability – Allah does not charge any soul with deeds except what it is able to do – those are the people of the Garden, staying in it forever, they will not go out of it."
+   ],
+   "backTranslation": "And those who believed in Allah, and did righteous deeds according to their ability – Allah does not charge any soul with deeds except what it is able to do – those are the people of the Garden, staying in it forever, they will not go out of it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:43",
+   "ar": "وأذهب الله تعالى ما في صدور أهل الجنة من حقد وضغائن، ومن كمال نعيمهم أن الأنهار تجري في الجنة من تحتهم. وقال أهل الجنة حينما دخلوها: الحمد لله الذي وفَّقنا للعمل الصالح الذي أكسبنا ما نحن فيه من النعيم، وما كنا لنوفَّق إلى سلوك الطريق المستقيم لولا أَنْ هدانا الله سبحانه لسلوك هذا الطريق، ووفَّقنا للثبات عليه، لقد جاءت رسل ربنا بالحق من الإخبار بوعد أهل طاعته ووعيد أهل معصيته، ونُودوا تهنئة لهم وإكرامًا: أن تلكم الجنة أورثكم الله إياها برحمته، وبما قدَّمتموه من الإيمان والعمل الصالح.",
+   "sentences": [
+    "Kuma Allah – Maɗaukaki – Ya fitar da abin da yake a cikin ƙirãzan 'yan Aljanna na ƙiyayya da mugunta, kuma daga cikar ni'imarsu akwai cewa ƙõramu sunã gudãna a cikin Aljanna daga ƙarƙashinsu.",
+    "Kuma 'yan Aljanna suka ce a lõkacin da suka shige ta: Gõdiya ta tabbata ga Allah wanda Ya taimake mu ga aikin ƙwarai wanda ya sãmar mana da abin da muke ciki na ni'ima, kuma dã ba dõmin Allah – Tsarki ya tabbata a gare Shi – Ya shiryar da mu ga bin wannan hanya ba, kuma Ya taimake mu ga tabbata a kanta, dã ba a taimake mu ga bin hanya madaidaiciya ba; lalle haƙĩƙa Manzannin Ubangijinmu sun zo da gaskiya, na bãyar da lãbãri game da wa'adin mãsu yi Masa ɗã'a da tsõratarwar mãsu sãɓa Masa; kuma aka kira su, dõmin yi musu bushãra da girmama su: cẽwa waccan Aljanna Allah Ya gãdar da ku ita sabõda rahamarSa, da abin da kuka gabãtar na ĩmãni da aikin ƙwarai."
+   ],
+   "text": "Kuma Allah – Maɗaukaki – Ya fitar da abin da yake a cikin ƙirãzan 'yan Aljanna na ƙiyayya da mugunta, kuma daga cikar ni'imarsu akwai cewa ƙõramu sunã gudãna a cikin Aljanna daga ƙarƙashinsu. Kuma 'yan Aljanna suka ce a lõkacin da suka shige ta: Gõdiya ta tabbata ga Allah wanda Ya taimake mu ga aikin ƙwarai wanda ya sãmar mana da abin da muke ciki na ni'ima, kuma dã ba dõmin Allah – Tsarki ya tabbata a gare Shi – Ya shiryar da mu ga bin wannan hanya ba, kuma Ya taimake mu ga tabbata a kanta, dã ba a taimake mu ga bin hanya madaidaiciya ba; lalle haƙĩƙa Manzannin Ubangijinmu sun zo da gaskiya, na bãyar da lãbãri game da wa'adin mãsu yi Masa ɗã'a da tsõratarwar mãsu sãɓa Masa; kuma aka kira su, dõmin yi musu bushãra da girmama su: cẽwa waccan Aljanna Allah Ya gãdar da ku ita sabõda rahamarSa, da abin da kuka gabãtar na ĩmãni da aikin ƙwarai.",
+   "backSentences": [
+    "And Allah – the Exalted – removed what was in the breasts of the people of the Garden of hatred and malice, and of the fullness of their bliss is that rivers flow in the Garden beneath them.",
+    "And the people of the Garden said when they entered it: Praise be to Allah who helped us to the righteous work which earned us the bliss we are in, and had Allah – glorified be He – not guided us to follow this way, and helped us to stand firm on it, we would not have been helped to follow the straight way; the Messengers of our Lord have truly come with the truth, of giving news of the promise to those who obey Him and the threat to those who disobey Him; and they were called, to give them glad tidings and to honour them: that that Garden Allah has made you inherit by His mercy, and by what you put forward of faith and righteous work."
+   ],
+   "backTranslation": "And Allah – the Exalted – removed what was in the breasts of the people of the Garden of hatred and malice, and of the fullness of their bliss is that rivers flow in the Garden beneath them. And the people of the Garden said when they entered it: Praise be to Allah who helped us to the righteous work which earned us the bliss we are in, and had Allah – glorified be He – not guided us to follow this way, and helped us to stand firm on it, we would not have been helped to follow the straight way; the Messengers of our Lord have truly come with the truth, of giving news of the promise to those who obey Him and the threat to those who disobey Him; and they were called, to give them glad tidings and to honour them: that that Garden Allah has made you inherit by His mercy, and by what you put forward of faith and righteous work.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.jannah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:44",
+   "ar": "ونادى أصحاب الجنة -بعد دخولهم فيها- أهلَ النار قائلين لهم: إنا قد وجدنا ما وعدنا ربنا على ألسنة رسله حقًا من إثابة أهل طاعته، فهل وجدتم ما وعدكم ربكم على ألسنة رسله حقًا من عقاب أهل معصيته؟ فأجابهم أهل النار قائلين: نعم قد وجدنا ما وعدنا ربنا حقًا. فأذَّن مؤذن بين أهل الجنة وأهل النار: أنْ لعنة الله على الظالمين الذين تجاوزوا حدود الله، وكفروا بالله ورسله.",
+   "sentences": [
+    "Kuma 'yan Aljanna – bãyan shigarsu cikinta – suka kirãyi 'yan wuta, sunã ce musu: Lalle mun sãmi abin da Ubangijinmu Ya yi mana wa'adi ta harsunan ManzanninSa gaskiya ne, na sãka wa mãsu yi Masa ɗã'a; to, shin, kun sãmi abin da Ubangijinku Ya yi muku wa'adi ta harsunan ManzanninSa gaskiya, na uƙũbar mãsu sãɓa Masa?",
+    "Sai 'yan wuta suka amsa musu, sunã cẽwa: Na'am, haƙĩƙa “mun sãmi abin da Ubangijinmu Ya yi mana wa'adi, gaskiya ne” [Sũrar Al-A'raf 7:44, ma'anar Alƙur'ãni ta Gummi].",
+    "Sai mai sanarwa ya yi yẽkuwa a tsakãnin 'yan Aljanna da 'yan wuta, cẽwa: “La'anar Allah ta tabbata a kan azzãlumai” [Sũrar Al-A'raf 7:44, ma'anar Alƙur'ãni ta Gummi], waɗanda suka ƙetare haddin Allah, kuma suka kãfirta da Allah da ManzanninSa."
+   ],
+   "text": "Kuma 'yan Aljanna – bãyan shigarsu cikinta – suka kirãyi 'yan wuta, sunã ce musu: Lalle mun sãmi abin da Ubangijinmu Ya yi mana wa'adi ta harsunan ManzanninSa gaskiya ne, na sãka wa mãsu yi Masa ɗã'a; to, shin, kun sãmi abin da Ubangijinku Ya yi muku wa'adi ta harsunan ManzanninSa gaskiya, na uƙũbar mãsu sãɓa Masa? Sai 'yan wuta suka amsa musu, sunã cẽwa: Na'am, haƙĩƙa “mun sãmi abin da Ubangijinmu Ya yi mana wa'adi, gaskiya ne” [Sũrar Al-A'raf 7:44, ma'anar Alƙur'ãni ta Gummi]. Sai mai sanarwa ya yi yẽkuwa a tsakãnin 'yan Aljanna da 'yan wuta, cẽwa: “La'anar Allah ta tabbata a kan azzãlumai” [Sũrar Al-A'raf 7:44, ma'anar Alƙur'ãni ta Gummi], waɗanda suka ƙetare haddin Allah, kuma suka kãfirta da Allah da ManzanninSa.",
+   "backSentences": [
+    "And the people of the Garden – after their entering it – called the people of the fire, saying to them: We have found what our Lord promised us through the tongues of His Messengers to be true, of rewarding those who obey Him; so have you found what your Lord promised you through the tongues of His Messengers true, of punishing those who disobey Him?",
+    "Then the people of the fire answered them, saying: Yes, indeed \"we have found what our Lord made us a promise of, it is the truth\" [7:44, translation of the meanings by Gummi].",
+    "Then an announcer made a call between the people of the Garden and the people of the fire, that: \"the curse of Allah be firm upon the wrongdoers\" [7:44, translation of the meanings by Gummi], who overstepped the bounds of Allah, and disbelieved in Allah and His Messengers."
+   ],
+   "backTranslation": "And the people of the Garden – after their entering it – called the people of the fire, saying to them: We have found what our Lord promised us through the tongues of His Messengers to be true, of rewarding those who obey Him; so have you found what your Lord promised you through the tongues of His Messengers true, of punishing those who disobey Him? Then the people of the fire answered them, saying: Yes, indeed \"we have found what our Lord made us a promise of, it is the truth\" [7:44, translation of the meanings by Gummi]. Then an announcer made a call between the people of the Garden and the people of the fire, that: \"the curse of Allah be firm upon the wrongdoers\" [7:44, translation of the meanings by Gummi], who overstepped the bounds of Allah, and disbelieved in Allah and His Messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.nar",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:44",
+     "sura": 7,
+     "aya": 44,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "mun sãmi abin da Ubangijinmu Ya yi mana wa'adi, gaskiya ne",
+     "ar": "قَدْ وَجَدْنَا مَا وَعَدَنَا رَبُّنَا حَقًّا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "7:44",
+     "sura": 7,
+     "aya": 44,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "La'anar Allah ta tabbata a kan azzãlumai",
+     "ar": "لَّعْنَةُ اللَّهِ عَلَى الظَّالِمِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:45",
+   "ar": "هؤلاء الكافرون هم الذين كانوا يُعْرِضون عن طريق الله المستقيم، ويمنعون الناس من سلوكه، ويطلبون أن تكون السبيل معوجة حتى لا يتبينها أحد، وهم بالآخرة -وما فيها- جاحدون.",
+   "sentences": [
+    "Waɗannan kãfirai sũ ne waɗanda suka kasance sunã kau da kai daga hanyar Allah madaidaiciya, kuma sunã hana mutãne bin ta, kuma sunã nẽman hanyar ta zama karkatacciya dõmin kada wani ya gane ta, kuma sũ mãsu musun Lãhira ne, da abin da yake a cikinta."
+   ],
+   "text": "Waɗannan kãfirai sũ ne waɗanda suka kasance sunã kau da kai daga hanyar Allah madaidaiciya, kuma sunã hana mutãne bin ta, kuma sunã nẽman hanyar ta zama karkatacciya dõmin kada wani ya gane ta, kuma sũ mãsu musun Lãhira ne, da abin da yake a cikinta.",
+   "backSentences": [
+    "These disbelievers are those who used to turn away from the straight way of Allah, and hinder people from following it, and seek that the way be crooked so that no one would discern it, and they are deniers of the Hereafter, and of what is in it."
+   ],
+   "backTranslation": "These disbelievers are those who used to turn away from the straight way of Allah, and hinder people from following it, and seek that the way be crooked so that no one would discern it, and they are deniers of the Hereafter, and of what is in it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:47",
+   "ar": "وإذا حُوِّلَتْ أبصار رجال الأعراف جهة أهل النار قالوا: ربنا لا تُصيِّرنا مع القوم الظالمين بشركهم وكفرهم.",
+   "sentences": [
+    "Kuma idan aka jũyar da idanun mutãnen A'araf zuwa wajen 'yan wuta, sai su ce: Ubangijinmu, kada Ka sanya mu tãre da mutãne azzãlumai sabõda shirkinsu da kãfircinsu."
+   ],
+   "text": "Kuma idan aka jũyar da idanun mutãnen A'araf zuwa wajen 'yan wuta, sai su ce: Ubangijinmu, kada Ka sanya mu tãre da mutãne azzãlumai sabõda shirkinsu da kãfircinsu.",
+   "backSentences": [
+    "And when the eyes of the men of the A'raf are turned towards the people of the fire, they say: Our Lord, do not place us with the wrongdoing people because of their associating and their disbelief."
+   ],
+   "backTranslation": "And when the eyes of the men of the A'raf are turned towards the people of the fire, they say: Our Lord, do not place us with the wrongdoing people because of their associating and their disbelief.",
+   "glossaryTerms": [
+    "m.nar",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:8:2",
    "ar": "إنما المؤمنون بالله حقًا هم الذين إذا ذُكِر الله فزعت قلوبهم، وإذا تليت عليهم آيات القرآن زادتهم إيمانًا مع إيمانهم، لتدبرهم لمعانيه وعلى الله تعالى يتوكلون، فلا يرجون غيره، ولا يرهبون سواه.",
    "sentences": [
