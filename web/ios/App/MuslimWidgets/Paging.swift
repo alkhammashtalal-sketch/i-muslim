@@ -325,6 +325,9 @@ enum MWLink {
 
     /// The qudsi's own page, whole: imuslim://today/qudsi/<n> (web/src/quran/route.ts).
     static func qudsi(_ n: Int) -> String { "imuslim://today/qudsi/\(n)" }
+
+    /// The salaf saying itself (web/src/quran/route.ts /today/salaf/<n>), whatever an older app wrote as its appUrl.
+    static func salaf(_ n: Int) -> String { "imuslim://today/salaf/\(n)" }
 }
 
 // MARK: - The pager row: «السابق», the dots, «التالي»

@@ -223,7 +223,7 @@ struct SalafPaged: View {
             kind: MuslimKind.salaf, family: family, item: item,
             storedPage: MWPageStore.page(kind: MuslimKind.salaf, family: family, item: item),
             blocks: [block],
-            link: { p, _ in MWLink.paged(c.appUrl, page: p) },
+            link: { p, _ in MWLink.paged(MWLink.salaf(c.n), page: p) },
             ink: fullColor ? MW.hadithText : .white, dim: fullColor ? Color(hex: 0x6b6153) : .white.opacity(0.7),
             tail: { _ in
                 AnyView(VStack(spacing: 2 * s) {

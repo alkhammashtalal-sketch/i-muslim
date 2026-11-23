@@ -657,6 +657,6 @@ struct SalafEntryView: View {
     var body: some View {
         Looked { SalafView(data: entry.data, date: entry.date, family: family == .systemLarge ? .large : .medium) }
             .muslimBackground(MW.paperBase)
-            .muslimURL(NameNow.salaf(entry.data, entry.date)?.appUrl ?? "imuslim://today")
+            .muslimURL(NameNow.salaf(entry.data, entry.date).map { MWLink.salaf($0.n) } ?? "imuslim://today")
     }
 }

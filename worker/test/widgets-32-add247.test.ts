@@ -88,7 +88,7 @@ describe('a tap opens exactly what the widget shows (add247 §1.1)', () => {
     expect(v).toContain('link: { p, _ in MWLink.paged(MWLink.qudsi(q.n), page: p) }')
     expect(v).toContain('link: { p, _ in MWLink.paged(hadith.url, page: p) }')
     expect(v).toContain('link: { p, _ in MWLink.paged(ayah.url, page: p) }')
-    expect(v).toContain('link: { p, _ in MWLink.paged(c.appUrl, page: p) }')
+    expect(v).toContain('link: { p, _ in MWLink.paged(MWLink.salaf(c.n), page: p) }')
     expect(v).toContain('link: { p, part in MWLink.paged(day.url, page: p, extra: [("part", part)]) }')
     expect(v).toContain('return MWLink.paged(c.url, page: page, extra: [("i", "\\(i)")])')
     // the whole widget opens the item too (the header, the margins), never the bare app
@@ -316,7 +316,7 @@ describe.runIf(!!process.env.WIDGET_SAMPLES_32)('widget build-32 samples', () =>
       st.setItem('imuslim.settings.v1', JSON.stringify({ lang, content: lang }))
       const base = JSON.parse(fs.readFileSync(path.join(base0, `sample-${lang}-fit.json`), 'utf8'))
       const S = WIDGET_STRINGS[lang] as Record<string, unknown>
-      for (const k of ['nextPage', 'prevPage', 'navPage', 'share', 'continueInApp', 'nameOfDay']) if (S[k] !== undefined) base.labels[k] = S[k]
+      for (const k of ['ayahOfDay', 'hadithOfDay', 'nextPage', 'prevPage', 'navPage', 'share', 'continueInApp', 'nameOfDay']) if (S[k] !== undefined) base.labels[k] = S[k]
       // the ayah's and the hadith's meanings as the app writes them outside Arabic (widget-meaning-d17)
       for (const d of base.days) {
         const am = /quran\/(\d+)\/(\d+)/.exec(d.ayah?.url ?? '')
