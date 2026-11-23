@@ -17397,6 +17397,348 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3775:sharh",
+   "hadith": "3775",
+   "field": "sharh",
+   "ar": "لا يقوم ولد بما لأبيه عليه من حق ولا يكافئه بإحسانه به إلا أن يجده مملوكًا فيشتريه ويعتقه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3775",
+   "sentences": [
+    "Ilmo ma gudan karo xaqa aabbihiis ku leeyahay, umana abaal marin karo samafalkii uu u sameeyey, «إلا أن يجده مملوكًا فيشتريه» oo uu xoreeyo."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ilmo ma gudan karo xaqa aabbihiis ku leeyahay, umana abaal marin karo samafalkii uu u sameeyey, «إلا أن يجده مملوكًا فيشتريه» oo uu xoreeyo.",
+   "backSentences": [
+    "A child cannot fulfil the right his father has over him, nor repay him for the kindness he did him, «إلا أن يجده مملوكًا فيشتريه» and frees him."
+   ],
+   "backTranslation": "A child cannot fulfil the right his father has over him, nor repay him for the kindness he did him, «إلا أن يجده مملوكًا فيشتريه» and frees him.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "إلا أن يجده مملوكًا فيشتريه"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا أن يجده مملوكًا فيشتريه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3775:benefits",
+   "hadith": "3775",
+   "field": "benefits",
+   "ar": [
+    "عظيم حق الوالدين في الإسلام.",
+    "ظاهر الحديث: أنه لا بد من التصريح بالعتق، ولكن هذا الظاهر غير مراد بل يُعتق الأب على الابن بمجرد الشراء، ولا يحتاج إلى تصريح بالعتق.",
+    "إذا اشترى الولد أمه المملوكة عُتقت عليه بمجرد الشراء ولا يحتاج إلى تصريح بالعتق.",
+    "لا يجوز للولد أن يسترق أبويه أو أحدهما، فإن حدث ذلك؛ فهو من أمارات الساعة، ودلائل تغيير الزمان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3775",
+   "sentences": [
+    "Weynaanta xaqa waalidiinta ee Islaamka.",
+    "Muuqaalka xadiiska: in xoraynta si cad loo sheego ay lagama maarmaan tahay, laakiin muuqaalkan looma jeedo, balse aabbaha wuxuu ku xoroobaa wiilka iibsashada oo keliya, umana baahna in xoraynta si cad loo sheego.",
+    "Haddii ilmuhu iibsado hooyadiis addoonta ah, way ku xoroobaysaa iibsashada oo keliya, umana baahna in xoraynta si cad loo sheego.",
+    "Uma bannaana ilmaha inuu addoonsado waalidkiis ama midkood, haddii taasi dhacdana;",
+    "waa calaamadaha Saacadda iyo tilmaamaha isbeddelka waqtiga."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Weynaanta xaqa waalidiinta ee Islaamka.",
+    "Muuqaalka xadiiska: in xoraynta si cad loo sheego ay lagama maarmaan tahay, laakiin muuqaalkan looma jeedo, balse aabbaha wuxuu ku xoroobaa wiilka iibsashada oo keliya, umana baahna in xoraynta si cad loo sheego.",
+    "Haddii ilmuhu iibsado hooyadiis addoonta ah, way ku xoroobaysaa iibsashada oo keliya, umana baahna in xoraynta si cad loo sheego.",
+    "Uma bannaana ilmaha inuu addoonsado waalidkiis ama midkood, haddii taasi dhacdana; waa calaamadaha Saacadda iyo tilmaamaha isbeddelka waqtiga."
+   ],
+   "backSentences": [
+    "The great right of the parents in Islam.",
+    "The apparent sense of the hadith: that the freeing must be stated plainly, but this apparent sense is not meant; rather the father becomes free for the son by the purchase alone, and there is no need to state the freeing plainly.",
+    "If the child buys his slave mother, she becomes free for him by the purchase alone, and there is no need to state the freeing plainly.",
+    "It is not permissible for the child to enslave his parents or one of them, and if that happens;",
+    "it is of the signs of the Hour and the indications of the changing of the times."
+   ],
+   "backTranslation": "The great right of the parents in Islam. The apparent sense of the hadith: that the freeing must be stated plainly, but this apparent sense is not meant; rather the father becomes free for the son by the purchase alone, and there is no need to state the freeing plainly. If the child buys his slave mother, she becomes free for him by the purchase alone, and there is no need to state the freeing plainly. It is not permissible for the child to enslave his parents or one of them, and if that happens; it is of the signs of the Hour and the indications of the changing of the times.",
+   "glossaryTerms": [
+    "s.islam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3776:sharh",
+   "hadith": "3776",
+   "field": "sharh",
+   "ar": "إن الرجل العظيم صاحب البنية الضخمة المتعاظم على خلق الله في الدنيا المتجبر المتغطرس بأفعاله وأقواله، فإنه يوم القيامة لا يزن عند الله جناح بعوضة، ولا تكون له قيمة ولا منزلة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3776",
+   "sentences": [
+    "Ninka weyn ee jirka weyn leh, ee iska weyneeya makhluuqa Allaah adduunka, ee isla weyn, kibirka badan falkiisa iyo hadalkiisaba, isagu «يوم القيامة لا يزن عند الله جناح بعوضة», mana yeelan doono qiimo iyo meel sare."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ninka weyn ee jirka weyn leh, ee iska weyneeya makhluuqa Allaah adduunka, ee isla weyn, kibirka badan falkiisa iyo hadalkiisaba, isagu «يوم القيامة لا يزن عند الله جناح بعوضة», mana yeelan doono qiimo iyo meel sare.",
+   "backSentences": [
+    "The great man with a huge build, who acts arrogantly toward Allah's creation in this world, tyrannical and haughty in his deeds and his words, he «يوم القيامة لا يزن عند الله جناح بعوضة», and he will have no value and no standing."
+   ],
+   "backTranslation": "The great man with a huge build, who acts arrogantly toward Allah's creation in this world, tyrannical and haughty in his deeds and his words, he «يوم القيامة لا يزن عند الله جناح بعوضة», and he will have no value and no standing.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya"
+   ],
+   "keptArabic": [
+    "يوم القيامة لا يزن عند الله جناح بعوضة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3776:benefits",
+   "hadith": "3776",
+   "field": "benefits",
+   "ar": [
+    "أن قيمة الإنسان بعمله لا بشكله وجسمه يوم القيامة.",
+    "العبرة بالمقاييس الشرعية لا بالتصورات البشرية .",
+    "أنَّ ذا القَدْر والجَاه في الدنيا إذا لم يكن ذا تقوى، فليس له قَدْر عند الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3776",
+   "sentences": [
+    "Qiimaha qofku Maalinta Qiyaamaha wuxuu ku jiraa camalkiisa, ma aha qaabkiisa iyo jirkiisa.",
+    "Waxa la tixgeliyaa waa cabbirrada sharciga ah, ma aha fikradaha bini'aadamka.",
+    "Qofka adduunka sharafta iyo jaahda ku leh, haddii uusan taqwo lahayn, wax qadar ah kuma laha Allaah oo sarreeya agtiisa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Qiimaha qofku Maalinta Qiyaamaha wuxuu ku jiraa camalkiisa, ma aha qaabkiisa iyo jirkiisa.",
+    "Waxa la tixgeliyaa waa cabbirrada sharciga ah, ma aha fikradaha bini'aadamka.",
+    "Qofka adduunka sharafta iyo jaahda ku leh, haddii uusan taqwo lahayn, wax qadar ah kuma laha Allaah oo sarreeya agtiisa."
+   ],
+   "backSentences": [
+    "A person's value on the Day of Resurrection is in his deeds, not in his form and his body.",
+    "What counts is the measures of the Sharia, not human notions.",
+    "The one who has rank and standing in this world, if he has no piety, has no rank with Allah the Exalted."
+   ],
+   "backTranslation": "A person's value on the Day of Resurrection is in his deeds, not in his form and his body. What counts is the measures of the Sharia, not human notions. The one who has rank and standing in this world, if he has no piety, has no rank with Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.qiyamah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3777:sharh",
+   "hadith": "3777",
+   "field": "sharh",
+   "ar": "يُبَيِّنُ النبيُّ صلى الله عليه وسلم أنه لا يَستر مسلمٌ أخاه المسلم في أمر من الأمور، إلا سَتره الله عز وجل يوم القيامة؛ فالجزاء من جنس العمل، ويكون سِتْرُ اللهِ له بستر عيوبه ومعاصيه عن إذاعتها على أهل المحشر، وقد يكون بترك محاسبته عليها وذكرها له.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3777",
+   "sentences": [
+    "Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuxuu caddeeyey in muslim kasta oo walaalkiis muslimka ah ku astura arrin ka mid ah arrimaha, uu «سَتره الله عز وجل يوم القيامة»;",
+    "abaalgudku waa nooca camalka, astaynta Allaah ee qofkaasna waxay noqotaa inuu ka asturo ceebihiisa iyo dembiyadiisa inay ku faafaan dadka la soo kulmiyey, waxayna noqon kartaa inuu ka dhaafo xisaabinteeda iyo inuu u sheego."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuxuu caddeeyey in muslim kasta oo walaalkiis muslimka ah ku astura arrin ka mid ah arrimaha, uu «سَتره الله عز وجل يوم القيامة»; abaalgudku waa nooca camalka, astaynta Allaah ee qofkaasna waxay noqotaa inuu ka asturo ceebihiisa iyo dembiyadiisa inay ku faafaan dadka la soo kulmiyey, waxayna noqon kartaa inuu ka dhaafo xisaabinteeda iyo inuu u sheego.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, made clear that any Muslim who covers his Muslim brother in any matter, he «سَتره الله عز وجل يوم القيامة»;",
+    "the reward is of the kind of the deed, and Allah's covering of him is by covering his faults and his sins from being spread among the people of the Gathering, and it may be by not taking him to account for them and not mentioning them to him."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, made clear that any Muslim who covers his Muslim brother in any matter, he «سَتره الله عز وجل يوم القيامة»; the reward is of the kind of the deed, and Allah's covering of him is by covering his faults and his sins from being spread among the people of the Gathering, and it may be by not taking him to account for them and not mentioning them to him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "سَتره الله عز وجل يوم القيامة"
+   ],
+   "keptMore": [
+    {
+     "ar": "سَتره الله عز وجل يوم القيامة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3777:benefits",
+   "hadith": "3777",
+   "field": "benefits",
+   "ar": [
+    "مشروعية السِّتْر على المسلم إذا فَعَلَ معصية، مع الإنكار عليه، والنصيحة له، وتخويفه بالله، أما إذا كان من أهل الشر والفساد المجاهرين بالمعاصي والفسق، فإنه لا ينبغي الستر عليهم؛ لأن الستر عليهم يُجَرِّئُهم على المعاصي، وإنما يُرْفَع أمرُه إلى ولاة الأمور، ولو كان في هذا ذكر له؛ لأنه مُعْلِن بفسقه ومعصيته.",
+    "الترغيب في ستر أخطاء الآخرين.",
+    "من فوائد الستر: إتاحة الفرصة للمذنب أن يراجِعَ نفسه ويتوب إلى الله؛ لأن إعلان العيوب والعورات من إشاعة الفاحشة، ويُفسِد الجَوَّ الاجتماعي، ويُغْرِي الناس بارتكابها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3777",
+   "sentences": [
+    "Shareecaynta in la asturo muslimka haddii uu dembi galo, iyadoo lagu diidayo, loo naseexeynayo, lagana cabsiinayo Allaah; laakiin haddii uu ka mid yahay dadka sharka iyo fasaadka ee si bannaan u sameeya dembiyada iyo faasiqnimada, uma habboona in la asturo;",
+    "maxaa yeelay asturiddoodu waxay ku dhiirrigelisaa dembiyada, balse arrinkiisa waxaa loo gudbiyaa madaxda, xataa haddii taasi ay ku jirto in la sheego;",
+    "maxaa yeelay isagu wuxuu si bannaan u muujiyaa faasiqnimadiisa iyo dembigiisa.",
+    "Ku dhiirrigelinta in la asturo khaladaadka dadka kale.",
+    "Waxyaabaha faa'iidooyinka asturidda ka mid ah: in dembiilaha la siiyo fursad uu naftiisa ku xisaabiyo oo uu ugu toobad keeno Allaah;",
+    "maxaa yeelay faafinta ceebaha iyo cawrooyinka waa faafinta xumaanta, waxayna fasahaadisaa jawiga bulshada, dadkana waxay ku dhiirrigelisaa inay sameeyaan."
+   ],
+   "breaks": [
+    0,
+    3,
+    4
+   ],
+   "text": [
+    "Shareecaynta in la asturo muslimka haddii uu dembi galo, iyadoo lagu diidayo, loo naseexeynayo, lagana cabsiinayo Allaah; laakiin haddii uu ka mid yahay dadka sharka iyo fasaadka ee si bannaan u sameeya dembiyada iyo faasiqnimada, uma habboona in la asturo; maxaa yeelay asturiddoodu waxay ku dhiirrigelisaa dembiyada, balse arrinkiisa waxaa loo gudbiyaa madaxda, xataa haddii taasi ay ku jirto in la sheego; maxaa yeelay isagu wuxuu si bannaan u muujiyaa faasiqnimadiisa iyo dembigiisa.",
+    "Ku dhiirrigelinta in la asturo khaladaadka dadka kale.",
+    "Waxyaabaha faa'iidooyinka asturidda ka mid ah: in dembiilaha la siiyo fursad uu naftiisa ku xisaabiyo oo uu ugu toobad keeno Allaah; maxaa yeelay faafinta ceebaha iyo cawrooyinka waa faafinta xumaanta, waxayna fasahaadisaa jawiga bulshada, dadkana waxay ku dhiirrigelisaa inay sameeyaan."
+   ],
+   "backSentences": [
+    "The legitimacy of covering a Muslim if he commits a sin, while censuring him, advising him and making him fear Allah; but if he is of the people of evil and corruption who commit sins and wickedness openly, they should not be covered;",
+    "because covering them emboldens them in sins; rather his matter is raised to those in authority, even if that means mentioning him;",
+    "because he shows his wickedness and his sin openly.",
+    "Encouraging the covering of the mistakes of others.",
+    "Among the benefits of covering: giving the sinner the chance to call himself to account and repent to Allah;",
+    "because spreading faults and private matters is spreading indecency, it corrupts the social atmosphere and tempts people to commit them."
+   ],
+   "backTranslation": "The legitimacy of covering a Muslim if he commits a sin, while censuring him, advising him and making him fear Allah; but if he is of the people of evil and corruption who commit sins and wickedness openly, they should not be covered; because covering them emboldens them in sins; rather his matter is raised to those in authority, even if that means mentioning him; because he shows his wickedness and his sin openly. Encouraging the covering of the mistakes of others. Among the benefits of covering: giving the sinner the chance to call himself to account and repent to Allah; because spreading faults and private matters is spreading indecency, it corrupts the social atmosphere and tempts people to commit them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3779:sharh",
+   "hadith": "3779",
+   "field": "sharh",
+   "ar": "حَثَّ النبيُّ صلى الله عليه وسلم المسلمَ بأن لا يموت إلا وهو يُحسِنُ الظنَّ بالله بتَغْلِيْبِه جانبَ الرجاء عند الاحتضار بأن الله يرحمُه ويعفو عنه، لأن الخوف مطلوب لتحسين العمل، وتلك الحالة ليست حالة الأعمال، فالمطلوب فيها غَلَبَةُ الرجاء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3779",
+   "sentences": [
+    "Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuxuu ku booriyey muslimka in «لا يموت إلا وهو يُحسِنُ الظنَّ بالله», isagoo u janjeera dhinaca rajada marka geeridu u timaado, in Allaah u naxariisan doono oo uu cafiyi doono; maxaa yeelay cabsida waxaa loo baahan yahay si camalka loo wanaajiyo, xaaladdaasina ma aha xaaladda camallada, sidaas darteed waxa laga rabo waa in rajadu badato."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuxuu ku booriyey muslimka in «لا يموت إلا وهو يُحسِنُ الظنَّ بالله», isagoo u janjeera dhinaca rajada marka geeridu u timaado, in Allaah u naxariisan doono oo uu cafiyi doono; maxaa yeelay cabsida waxaa loo baahan yahay si camalka loo wanaajiyo, xaaladdaasina ma aha xaaladda camallada, sidaas darteed waxa laga rabo waa in rajadu badato.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, urged the Muslim that «لا يموت إلا وهو يُحسِنُ الظنَّ بالله», leaning to the side of hope when death comes to him, that Allah will have mercy on him and pardon him; because fear is needed to make deeds good, and that state is not the state of deeds, so what is wanted in it is that hope prevails."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, urged the Muslim that «لا يموت إلا وهو يُحسِنُ الظنَّ بالله», leaning to the side of hope when death comes to him, that Allah will have mercy on him and pardon him; because fear is needed to make deeds good, and that state is not the state of deeds, so what is wanted in it is that hope prevails.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا يموت إلا وهو يُحسِنُ الظنَّ بالله"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يموت إلا وهو يُحسِنُ الظنَّ بالله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3779:benefits",
+   "hadith": "3779",
+   "field": "benefits",
+   "ar": [
+    "حِرْص النبيِّ صلى الله عليه وسلم على إرشاد أمته، وشدة رأفته بها في جميع أحواله؛ حتى في مرض موته ينصح أمتَه ويدلُّها على مسالك النجاة.",
+    "قال الطيبي: أحسنوا أعمالكم الآن حتى يَحْسُنَ ظنُّكم بالله عند الموت، فإنَّ مَن ساء عملُه قبل الموت يَسوء ظنُّه عند الموت.",
+    "أكمل الأَحْوال للعبد اعْتدال الرَّجاء والخوف، وغلبةُ الحب؛ فالمحبَّة هي المرْكَبُ، والرَّجاء حادٍ، والخوف سائق، والله الموصل بمنِّه وكرمه.",
+    "ينبغي على من كان قريبًا ممن حَضَرَه الموت أنْ يُغَلِّب عنده جانب الرجاء وحسن الظن بالله، ففي هذا الحديث أنه صلى الله عليه وسلم قال ذلك قبل أن يموت بثلاث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3779",
+   "sentences": [
+    "Dadaalka Nabiga, nabadgelyo iyo naxariis Allaha siiyee, ee ku saabsan hanuuninta ummadda, iyo naxariistiisa xooggan ee uu u hayo xaaladihiisa oo dhan;",
+    "xataa xanuunkii uu ku geeriyooday wuxuu u naseexeynayey ummadda, una tilmaamayey waddooyinka badbaadada.",
+    "At-Tiibi wuxuu yiri: Hadda camalladiinna wanaajiya si fikirkiinna aad Allaah ka qabtaan uu u wanaagsanaado marka geeridu timaado, maxaa yeelay qofkii camalkiisu xumaado geerida ka hor, fikirkiisu wuu xumaadaa marka geeridu timaado.",
+    "Xaaladaha addoonka kuwa ugu dhammaystiran waa isu dheellitirka rajada iyo cabsida, iyo in jacaylku badato;",
+    "jacaylku waa gaadiidka, rajaduna waa heesaaga hore u wada, cabsiduna waa kaxeeyaha gadaal ka wada, Allaahna waa kan gaarsiiya deeqdiisa iyo karamkiisa.",
+    "Qofka u dhow qof geeridu u timid waa inuu agtiisa ka badiyo dhinaca rajada iyo fikirka wanaagsan ee Allaah, maxaa yeelay xadiiskan waxaa ku jira inuu, nabadgelyo iyo naxariis Allaha siiyee, taas yiri saddex maalmood ka hor geeridiisa."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Dadaalka Nabiga, nabadgelyo iyo naxariis Allaha siiyee, ee ku saabsan hanuuninta ummadda, iyo naxariistiisa xooggan ee uu u hayo xaaladihiisa oo dhan; xataa xanuunkii uu ku geeriyooday wuxuu u naseexeynayey ummadda, una tilmaamayey waddooyinka badbaadada.",
+    "At-Tiibi wuxuu yiri: Hadda camalladiinna wanaajiya si fikirkiinna aad Allaah ka qabtaan uu u wanaagsanaado marka geeridu timaado, maxaa yeelay qofkii camalkiisu xumaado geerida ka hor, fikirkiisu wuu xumaadaa marka geeridu timaado.",
+    "Xaaladaha addoonka kuwa ugu dhammaystiran waa isu dheellitirka rajada iyo cabsida, iyo in jacaylku badato; jacaylku waa gaadiidka, rajaduna waa heesaaga hore u wada, cabsiduna waa kaxeeyaha gadaal ka wada, Allaahna waa kan gaarsiiya deeqdiisa iyo karamkiisa.",
+    "Qofka u dhow qof geeridu u timid waa inuu agtiisa ka badiyo dhinaca rajada iyo fikirka wanaagsan ee Allaah, maxaa yeelay xadiiskan waxaa ku jira inuu, nabadgelyo iyo naxariis Allaha siiyee, taas yiri saddex maalmood ka hor geeridiisa."
+   ],
+   "backSentences": [
+    "The eagerness of the Prophet, peace and blessings of Allah be upon him, to guide the nation, and his great compassion for it in all his states;",
+    "even in the illness of his death he was advising the nation and showing it the paths of salvation.",
+    "Al-Tibi said: Make your deeds good now so that your thought of Allah is good at death, for whoever's deeds were bad before death, his thought is bad at death.",
+    "The most perfect state of the servant is the balance of hope and fear, and that love prevails;",
+    "love is the mount, hope is the singer who drives it from in front, fear is the driver from behind, and Allah is the one who brings one to the goal by His favour and generosity.",
+    "Whoever is near one at whom death has come should make the side of hope and good thought of Allah prevail with him, for in this hadith he, peace and blessings of Allah be upon him, said that three days before his death."
+   ],
+   "backTranslation": "The eagerness of the Prophet, peace and blessings of Allah be upon him, to guide the nation, and his great compassion for it in all his states; even in the illness of his death he was advising the nation and showing it the paths of salvation. Al-Tibi said: Make your deeds good now so that your thought of Allah is good at death, for whoever's deeds were bad before death, his thought is bad at death. The most perfect state of the servant is the balance of hope and fear, and that love prevails; love is the mount, hope is the singer who drives it from in front, fear is the driver from behind, and Allah is the one who brings one to the goal by His favour and generosity. Whoever is near one at whom death has come should make the side of hope and good thought of Allah prevail with him, for in this hadith he, peace and blessings of Allah be upon him, said that three days before his death.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
