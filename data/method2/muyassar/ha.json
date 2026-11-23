@@ -2546,6 +2546,237 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:110",
+   "ar": "يريد أن يخرجكم جميعًا من أرضكم، قال فرعون: فبماذا تشيرون عليَّ أيها الملأ في أمر موسى؟",
+   "sentences": [
+    "Yanã nufin ya kõre ku gabã ɗaya daga ƙasarku; Fir'auna ya ce: To, mẽne ne kuke ba ni shawara a kansa – ya ku mashãwarta – game da al'amarin Mũsã?"
+   ],
+   "text": "Yanã nufin ya kõre ku gabã ɗaya daga ƙasarku; Fir'auna ya ce: To, mẽne ne kuke ba ni shawara a kansa – ya ku mashãwarta – game da al'amarin Mũsã?",
+   "backSentences": [
+    "He means to drive you all out of your land; Pharaoh said: So what do you advise me on it – O you council – about the matter of Moses?"
+   ],
+   "backTranslation": "He means to drive you all out of your land; Pharaoh said: So what do you advise me on it – O you council – about the matter of Moses?",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:111",
+   "ar": "قال مَن حضر مناظرة موسى مِن سادة قوم فرعون وكبرائهم: أَخِّر موسى وأخاه هارون، وابعث في مدائن \"مصر\" وأقاليمها الشُّرَط.",
+   "sentences": [
+    "Waɗanda suka halarci muhãwarar Mũsã daga shugabannin mutãnen Fir'auna da manyansu suka ce: Ka jinkirta wa Mũsã da ɗan'uwansa Hãrũna, kuma ka aika da rundunõni a cikin garũruwan Masar da yankunanta."
+   ],
+   "text": "Waɗanda suka halarci muhãwarar Mũsã daga shugabannin mutãnen Fir'auna da manyansu suka ce: Ka jinkirta wa Mũsã da ɗan'uwansa Hãrũna, kuma ka aika da rundunõni a cikin garũruwan Masar da yankunanta.",
+   "backSentences": [
+    "Those of the leaders and great ones of Pharaoh's people who were present at the debate with Moses said: Give Moses and his brother Aaron a delay, and send troops into the cities of Egypt and its regions."
+   ],
+   "backTranslation": "Those of the leaders and great ones of Pharaoh's people who were present at the debate with Moses said: Give Moses and his brother Aaron a delay, and send troops into the cities of Egypt and its regions.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:112",
+   "ar": "ليجمعوا لك كل ساحر واسع العلم بالسحر.",
+   "sentences": [
+    "Dõmin su tattara maka kõwane matsafi mai yalwar ilmi game da sihiri."
+   ],
+   "text": "Dõmin su tattara maka kõwane matsafi mai yalwar ilmi game da sihiri.",
+   "backSentences": [
+    "So that they gather for you every sorcerer wide in knowledge of sorcery."
+   ],
+   "backTranslation": "So that they gather for you every sorcerer wide in knowledge of sorcery.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:114",
+   "ar": "قال فرعون: نعم لكم الأجر والقرب مني إن غَلَبْتُموه.",
+   "sentences": [
+    "Fir'auna ya ce: I, kunã da lãdan, da kusanci gare ni, idan kun rinjãye shi."
+   ],
+   "text": "Fir'auna ya ce: I, kunã da lãdan, da kusanci gare ni, idan kun rinjãye shi.",
+   "backSentences": [
+    "Pharaoh said: Yes, you shall have the reward, and nearness to me, if you overcome him."
+   ],
+   "backTranslation": "Pharaoh said: Yes, you shall have the reward, and nearness to me, if you overcome him.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:115",
+   "ar": "قال سحرة فرعون لموسى على سبيل التكبر وعدم المبالاة: يا موسى اختر أن تُلقي عصاك أولا أو نُلقي نحن أولا.",
+   "sentences": [
+    "Matsafan Fir'auna suka ce wa Mũsã, a kan hanyar girman kai da rashin damuwa: Ya Mũsã, ka zãɓi ka jẽfa sandarka da farko, kõ kuwa mu jẽfa mu da farko."
+   ],
+   "text": "Matsafan Fir'auna suka ce wa Mũsã, a kan hanyar girman kai da rashin damuwa: Ya Mũsã, ka zãɓi ka jẽfa sandarka da farko, kõ kuwa mu jẽfa mu da farko.",
+   "backSentences": [
+    "Pharaoh's sorcerers said to Moses, by way of pride and not caring: O Moses, choose to throw your staff first, or that we throw first."
+   ],
+   "backTranslation": "Pharaoh's sorcerers said to Moses, by way of pride and not caring: O Moses, choose to throw your staff first, or that we throw first.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:116",
+   "ar": "قال موسى للسحرة: ألقوا أنتم، فلما ألقَوا الحبال والعصيَّ سحروا أعين الناس، فخُيِّل إلى الأبصار أن ما فعلوه حقيقة، ولم يكن إلا مجرد صنعة وخيال، وأرهبوا الناس إرهابًا شديدًا، وجاؤوا بسحر قوي كثير.",
+   "sentences": [
+    "Mũsã ya ce wa matsafan: Ku, “Ku jẽfa” [Sũrar Al-A'raf 7:116, ma'anar Alƙur'ãni ta Gummi]; “da suka jẽfa” [Sũrar Al-A'raf 7:116, ma'anar Alƙur'ãni ta Gummi] igiyõyi da sandunan, “suka sihirce idãnun mutãne” [Sũrar Al-A'raf 7:116, ma'anar Alƙur'ãni ta Gummi], har aka sũranta wa idanu cẽwa abin da suka aikata gaskiya ne, alhãli kuwa bai zama kõme ba fãce aikin hannu da sũrantawa kawai, kuma suka tsõratar da mutãne tsõratarwa mai tsanani, kuma suka zo da sihiri mai ƙarfi mai yawa."
+   ],
+   "text": "Mũsã ya ce wa matsafan: Ku, “Ku jẽfa” [Sũrar Al-A'raf 7:116, ma'anar Alƙur'ãni ta Gummi]; “da suka jẽfa” [Sũrar Al-A'raf 7:116, ma'anar Alƙur'ãni ta Gummi] igiyõyi da sandunan, “suka sihirce idãnun mutãne” [Sũrar Al-A'raf 7:116, ma'anar Alƙur'ãni ta Gummi], har aka sũranta wa idanu cẽwa abin da suka aikata gaskiya ne, alhãli kuwa bai zama kõme ba fãce aikin hannu da sũrantawa kawai, kuma suka tsõratar da mutãne tsõratarwa mai tsanani, kuma suka zo da sihiri mai ƙarfi mai yawa.",
+   "backSentences": [
+    "Moses said to the sorcerers: You, \"throw\" [7:116, translation of the meanings by Gummi]; \"when they threw\" [7:116, translation of the meanings by Gummi] the ropes and the sticks, \"they bewitched the eyes of people\" [7:116, translation of the meanings by Gummi], until it was made to look to the eyes that what they did was real, while it was nothing but handiwork and image only, and they frightened people with a severe frightening, and they came with strong and abundant sorcery."
+   ],
+   "backTranslation": "Moses said to the sorcerers: You, \"throw\" [7:116, translation of the meanings by Gummi]; \"when they threw\" [7:116, translation of the meanings by Gummi] the ropes and the sticks, \"they bewitched the eyes of people\" [7:116, translation of the meanings by Gummi], until it was made to look to the eyes that what they did was real, while it was nothing but handiwork and image only, and they frightened people with a severe frightening, and they came with strong and abundant sorcery.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:116",
+     "sura": 7,
+     "aya": 116,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ku jẽfa",
+     "ar": "أَلْقُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "7:116",
+     "sura": 7,
+     "aya": 116,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "da suka jẽfa",
+     "ar": "فَلَمَّا أَلْقَوْا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "7:116",
+     "sura": 7,
+     "aya": 116,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "suka sihirce idãnun mutãne",
+     "ar": "سَحَرُوا أَعْيُنَ النَّاسِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:117",
+   "ar": "وأوحى الله إلى عبده ورسوله موسى عليه السلام في ذلك الموقف العظيم الذي فرَّق الله فيه بين الحق والباطل، يأمره بأن يُلقي ما في يمينه وهي عصاه، فألقاها فإذا هي تبلع ما يلقونه، ويوهمون الناس أنه حق وهو باطل.",
+   "sentences": [
+    "Kuma Allah Ya yi wahayi zuwa ga bãwansa kuma Manzonsa Mũsã – amincin Allah ya tabbata a gare shi – a cikin wannan matsayi mai girma wanda Allah Ya rarrabe gaskiya da ƙarya a cikinsa, Yanã umurninsa da ya jẽfa abin da ke cikin hannunsa na dãma, wato sandarsa, sai ya jẽfa ta, sai gã ta tanã haɗiye abin da suke jẽfãwa, kuma suke sanya wa mutãne tunãnin cẽwa gaskiya ne alhãli kuwa ƙarya ne."
+   ],
+   "text": "Kuma Allah Ya yi wahayi zuwa ga bãwansa kuma Manzonsa Mũsã – amincin Allah ya tabbata a gare shi – a cikin wannan matsayi mai girma wanda Allah Ya rarrabe gaskiya da ƙarya a cikinsa, Yanã umurninsa da ya jẽfa abin da ke cikin hannunsa na dãma, wato sandarsa, sai ya jẽfa ta, sai gã ta tanã haɗiye abin da suke jẽfãwa, kuma suke sanya wa mutãne tunãnin cẽwa gaskiya ne alhãli kuwa ƙarya ne.",
+   "backSentences": [
+    "And Allah gave revelation to His servant and Messenger Moses – peace be upon him – in that great stand in which Allah separated truth from falsehood, commanding him to throw what was in his right hand, namely his staff; so he threw it, and behold it was swallowing what they were throwing, and were making people think it was truth while it was falsehood."
+   ],
+   "backTranslation": "And Allah gave revelation to His servant and Messenger Moses – peace be upon him – in that great stand in which Allah separated truth from falsehood, commanding him to throw what was in his right hand, namely his staff; so he threw it, and behold it was swallowing what they were throwing, and were making people think it was truth while it was falsehood.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.musa",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:118",
+   "ar": "فظهر الحق واستبان لمن شهده وحضره في أمر موسى عليه السلام، وأنه رسول الله يدعو إلى الحق، وبطل الكذب الذي كانوا يعملونه.",
+   "sentences": [
+    "Sai gaskiya ta bayyana kuma ta fito fili ga wanda ya shaida ta kuma ya halarta, game da al'amarin Mũsã – amincin Allah ya tabbata a gare shi –, da cẽwa shĩ Manzon Allah ne mai kira zuwa ga gaskiya, kuma ƙaryar da suka kasance sunã aikatãwa ta ɓãci."
+   ],
+   "text": "Sai gaskiya ta bayyana kuma ta fito fili ga wanda ya shaida ta kuma ya halarta, game da al'amarin Mũsã – amincin Allah ya tabbata a gare shi –, da cẽwa shĩ Manzon Allah ne mai kira zuwa ga gaskiya, kuma ƙaryar da suka kasance sunã aikatãwa ta ɓãci.",
+   "backSentences": [
+    "So the truth appeared and came out into the open for whoever witnessed it and was present, about the matter of Moses – peace be upon him –, and that he is the Messenger of Allah calling to the truth; and the lie they had been doing became void."
+   ],
+   "backTranslation": "So the truth appeared and came out into the open for whoever witnessed it and was present, about the matter of Moses – peace be upon him –, and that he is the Messenger of Allah calling to the truth; and the lie they had been doing became void.",
+   "glossaryTerms": [
+    "m.as",
+    "m.musa",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:119",
+   "ar": "فغُلِبَ جميع السحرة في مكان اجتماعهم، وانصرف فرعون وقومه أذلاء مقهورين مغلوبين.",
+   "sentences": [
+    "Sai aka rinjãye matsafan gabã ɗaya a wurin taronsu, kuma Fir'auna da mutãnensa suka jũya sunã wulãkantattu, ƙasƙantattu, an rinjãye su."
+   ],
+   "text": "Sai aka rinjãye matsafan gabã ɗaya a wurin taronsu, kuma Fir'auna da mutãnensa suka jũya sunã wulãkantattu, ƙasƙantattu, an rinjãye su.",
+   "backSentences": [
+    "So the sorcerers were all overcome at the place of their gathering, and Pharaoh and his people turned away disgraced, abased, overpowered."
+   ],
+   "backTranslation": "So the sorcerers were all overcome at the place of their gathering, and Pharaoh and his people turned away disgraced, abased, overpowered.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:120",
+   "ar": "وخَرَّ السحرة سُجَّدًا على وجوههم لله رب العالمين لِمَا عاينوا من عظيم قدرة الله.",
+   "sentences": [
+    "Kuma matsafan suka fãɗi sunã mãsu sujada a kan fuskõkinsu ga Allah Ubangijin halittu, sabõda abin da suka gani na girman ĩkon Allah."
+   ],
+   "text": "Kuma matsafan suka fãɗi sunã mãsu sujada a kan fuskõkinsu ga Allah Ubangijin halittu, sabõda abin da suka gani na girman ĩkon Allah.",
+   "backSentences": [
+    "And the sorcerers fell down prostrating on their faces to Allah, the Lord of the creatures, because of what they saw of the greatness of the power of Allah."
+   ],
+   "backTranslation": "And the sorcerers fell down prostrating on their faces to Allah, the Lord of the creatures, because of what they saw of the greatness of the power of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:8:2",
    "ar": "إنما المؤمنون بالله حقًا هم الذين إذا ذُكِر الله فزعت قلوبهم، وإذا تليت عليهم آيات القرآن زادتهم إيمانًا مع إيمانهم، لتدبرهم لمعانيه وعلى الله تعالى يتوكلون، فلا يرجون غيره، ولا يرهبون سواه.",
    "sentences": [
