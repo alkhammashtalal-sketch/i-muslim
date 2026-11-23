@@ -2777,6 +2777,149 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:121",
+   "ar": "قالوا: آمنا برب العالمين.",
+   "sentences": [
+    "“Suka ce: \"Mun yi ĩmãni da Ubangijin halittu.\"” [Sũrar Al-A'raf 7:121, ma'anar Alƙur'ãni ta Gummi]"
+   ],
+   "text": "“Suka ce: \"Mun yi ĩmãni da Ubangijin halittu.\"” [Sũrar Al-A'raf 7:121, ma'anar Alƙur'ãni ta Gummi]",
+   "backSentences": [
+    "“They said, \"We have believed in the Lord of the worlds,” [7:121, in the Sahih International translation]"
+   ],
+   "backTranslation": "“They said, \"We have believed in the Lord of the worlds,” [7:121, in the Sahih International translation]",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:121",
+     "sura": 7,
+     "aya": 121,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Suka ce: \"Mun yi ĩmãni da Ubangijin halittu.\"",
+     "ar": "قَالُوا آمَنَّا بِرَبِّ الْعَالَمِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:122",
+   "ar": "وهو رب موسى وهارون، وهو الذي يجب أن تصرف له العبادة وحده دون مَن سواه.",
+   "sentences": [
+    "Shĩ ne “Ubangijin Mũsã da Harũna” [Sũrar Al-A'raf 7:122, ma'anar Alƙur'ãni ta Gummi], kuma Shĩ ne wanda ya wajaba a mayar da bauta gare Shi Shi kaɗai, bã wanin Sa ba."
+   ],
+   "text": "Shĩ ne “Ubangijin Mũsã da Harũna” [Sũrar Al-A'raf 7:122, ma'anar Alƙur'ãni ta Gummi], kuma Shĩ ne wanda ya wajaba a mayar da bauta gare Shi Shi kaɗai, bã wanin Sa ba.",
+   "backSentences": [
+    "He is \"Lord of Musa and of Harun\" [7:122, translation of the meanings by Gummi], and He is the One to whom worship must be turned, to Him alone, not to anyone besides Him."
+   ],
+   "backTranslation": "He is \"Lord of Musa and of Harun\" [7:122, translation of the meanings by Gummi], and He is the One to whom worship must be turned, to Him alone, not to anyone besides Him.",
+   "glossaryTerms": [
+    "m.ibadah",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:122",
+     "sura": 7,
+     "aya": 122,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ubangijin Mũsã da Harũna",
+     "ar": "رَبِّ مُوسَىٰ وَهَارُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:123",
+   "ar": "قال فرعون للسحرة: آمنتم بالله قبل أن آذن لكم بالإيمان به؟ إن إيمانكم بالله وتصديقكم لموسى وإقراركم بنبوته لحيلة احتلتموها أنتم وموسى؛ لتخرجوا أهل مدينتكم منها، وتكونوا المستأثرين بخيراتها، فسوف تعلمون -أيها السحرة- ما يحلُّ بكم من العذاب والنكال.",
+   "sentences": [
+    "Ga matsafan: “Fir'auna ya ce: \"Ashe, kun yi ĩmãni da shi a gabãnin inyi izni a gare ku” [Sũrar Al-A'raf 7:123, ma'anar Alƙur'ãni ta Gummi] – wato da Allah, a yin ĩmãni da Shi –?",
+    "Lalle ĩmãninku da Allah, da gaskatãwarku ga Mũsã, da yarda da annabcinsa, dabara ce da kũ da Mũsã kuka ƙulla;",
+    "dõmin ku fitar da mutãnen birninku daga gare shi, kuma ku mallaki alhẽrinsa kũ kaɗai; to, da sannu zã ku san – ya ku matsafa – abin da zai sauka a kanku na azãba da uƙũba."
+   ],
+   "text": "Ga matsafan: “Fir'auna ya ce: \"Ashe, kun yi ĩmãni da shi a gabãnin inyi izni a gare ku” [Sũrar Al-A'raf 7:123, ma'anar Alƙur'ãni ta Gummi] – wato da Allah, a yin ĩmãni da Shi –? Lalle ĩmãninku da Allah, da gaskatãwarku ga Mũsã, da yarda da annabcinsa, dabara ce da kũ da Mũsã kuka ƙulla; dõmin ku fitar da mutãnen birninku daga gare shi, kuma ku mallaki alhẽrinsa kũ kaɗai; to, da sannu zã ku san – ya ku matsafa – abin da zai sauka a kanku na azãba da uƙũba.",
+   "backSentences": [
+    "\"Pharaoh says\" [7:123, translation of the meanings by Gummi] to the sorcerers: What, \"you have believed in him before I gave permission to you\" [7:123, translation of the meanings by Gummi], that is, you believed in Allah before I gave you leave to believe in Him?",
+    "Truly your believing in Allah, your affirming Moses, and your acknowledging his prophethood are a scheme that you and Moses tied together;",
+    "so that you drive the people of your city out of it, and own its good things by yourselves alone; so soon you will know – O sorcerers – what will come down on you of punishment and penalty."
+   ],
+   "backTranslation": "\"Pharaoh says\" [7:123, translation of the meanings by Gummi] to the sorcerers: What, \"you have believed in him before I gave permission to you\" [7:123, translation of the meanings by Gummi], that is, you believed in Allah before I gave you leave to believe in Him? Truly your believing in Allah, your affirming Moses, and your acknowledging his prophethood are a scheme that you and Moses tied together; so that you drive the people of your city out of it, and own its good things by yourselves alone; so soon you will know – O sorcerers – what will come down on you of punishment and penalty.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.iman",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:123",
+     "sura": 7,
+     "aya": 123,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Fir'auna ya ce: \"Ashe, kun yi ĩmãni da shi a gabãnin inyi izni a gare ku",
+     "ar": "قَالَ فِرْعَوْنُ آمَنتُم بِهِ قَبْلَ أَنْ آذَنَ لَكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:124",
+   "ar": "لأقطعنَّ أيديكم وأرجلكم -أيها السحرة- من خلاف: بقطع اليد اليمنى والرجل اليسرى، أو اليد اليسرى والرجل اليمنى، ثم لأعلقنَّكم جميعًا على جذوع النخل؛ تنكيلا بكم وإرهابًا للناس.",
+   "sentences": [
+    "Lalle zan yanke hannãyenku da ƙafãfunku – ya ku matsafa – daga sãɓãni: da yanke hannun dãma da ƙafar hagu, kõ hannun hagu da ƙafar dãma, sa'an nan lalle zan tsĩre ku gabã ɗaya a kan kututturan dabĩnai;",
+    "dõmin uƙũbantar da ku, da tsõratar da mutãne."
+   ],
+   "text": "Lalle zan yanke hannãyenku da ƙafãfunku – ya ku matsafa – daga sãɓãni: da yanke hannun dãma da ƙafar hagu, kõ hannun hagu da ƙafar dãma, sa'an nan lalle zan tsĩre ku gabã ɗaya a kan kututturan dabĩnai; dõmin uƙũbantar da ku, da tsõratar da mutãne.",
+   "backSentences": [
+    "Surely I will cut off your hands and your feet – O sorcerers – on opposite sides: by cutting off the right hand and the left foot, or the left hand and the right foot; then surely I will fix you all up on the trunks of palm trees;",
+    "to punish you as an example, and to frighten the people."
+   ],
+   "backTranslation": "Surely I will cut off your hands and your feet – O sorcerers – on opposite sides: by cutting off the right hand and the left foot, or the left hand and the right foot; then surely I will fix you all up on the trunks of palm trees; to punish you as an example, and to frighten the people.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:125",
+   "ar": "قال السحرة لفرعون: قد تحققنا أنَّا إلى الله راجعون، وأن عذابه أشد من عذابك، فلنصبرنَّ اليوم على عذابك؛ لِننجو من عذاب الله يوم القيامة.",
+   "sentences": [
+    "Matsafan suka ce wa Fir'auna: Lalle mun tabbatar cẽwa mũ mãsu kõmãwa ne zuwa ga Allah, kuma azãbarSa ta fi azãbarka tsanani, sabõda haka lalle zã mu yi haƙuri a yau a kan azãbarka;",
+    "dõmin mu tsira daga azãbar Allah a Rãnar Ƙiyãma."
+   ],
+   "text": "Matsafan suka ce wa Fir'auna: Lalle mun tabbatar cẽwa mũ mãsu kõmãwa ne zuwa ga Allah, kuma azãbarSa ta fi azãbarka tsanani, sabõda haka lalle zã mu yi haƙuri a yau a kan azãbarka; dõmin mu tsira daga azãbar Allah a Rãnar Ƙiyãma.",
+   "backSentences": [
+    "The sorcerers said to Pharaoh: We have made sure that we are returning to Allah, and that His punishment is more severe than your punishment, so surely we will be patient today under your punishment;",
+    "so that we may be saved from the punishment of Allah on the Day of Resurrection."
+   ],
+   "backTranslation": "The sorcerers said to Pharaoh: We have made sure that we are returning to Allah, and that His punishment is more severe than your punishment, so surely we will be patient today under your punishment; so that we may be saved from the punishment of Allah on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:8:2",
    "ar": "إنما المؤمنون بالله حقًا هم الذين إذا ذُكِر الله فزعت قلوبهم، وإذا تليت عليهم آيات القرآن زادتهم إيمانًا مع إيمانهم، لتدبرهم لمعانيه وعلى الله تعالى يتوكلون، فلا يرجون غيره، ولا يرهبون سواه.",
    "sentences": [
