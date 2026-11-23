@@ -18503,6 +18503,437 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4232:sharh",
+   "hadith": "4232",
+   "field": "sharh",
+   "ar": "يخبر حذيفة رضي الله عنه أنه يُؤتى برجل من عباد الله تعالى يوم القيامة آتاه الله مالًا، فيسأله ربه عن ماله: ماذا عمل به ؟ قال: أي حذيفة رضي الله عنه : \"ولَا يَكْتُمُونَ اللهَ حَدِيثًا\" أي: لا يستطيعون إخفاء شيء عن الله تعالى يوم القيامة، كما قال تعالى: (يوم تشهد عليهم ألسنتهم وأيديهم وأرجلهم بما كانوا يعملون). \"قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس\" أي: أعَامل الناس بالبيوع والمداينة وكان مما اتصفت به من أخلاق: الجواز، ثم فسره بقوله: \"فكنت أَتَيَسَّرُ على المُوسِرِ\" أي: أُسَهِّل عليه وأقبل منه ما جاء مع نقص يسير. \"وأنْظِر المُعْسِر\" أي: أصبر على المُعْسِر، فلا أطالبه وأفسح له في الأجل. فقال الله تعالى: \"أنا أحَقُّ بِذَا مِنك\" أي: فما دمت قد تجاوزت عن عبادي وتخلقت بخلقي، فنحن أحق بالتجاوز والعفو عنك. \"تَجَاوزُوا عن عَبْدِي\"\nأي: عفا الله عنه، وغَفَر له ما كان من سيئاته، بسبب عفوه وسماحته وحسن معاملته لعباد الله تعالى، وهل جزاء الإحسان إلا الإحسان. \"فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم .\" والمعنى: أنهما سمعا ما حدث به حذيفة رضي الله عنه من النبي صلى الله عليه وسلم كما حدث به حذيفة رضي الله عنه من غير زيادة ولا نقص.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4232",
+   "sentences": [
+    "Hudhayfah, Ọlọhun yọnu si i, n sọ pe wọn yoo mu ọkunrin kan wa ninu awọn ẹru Ọlọhun ti ọla Rẹ ga ni Ọjọ Igbende, ẹni ti Ọlọhun fun ni dukia, Oluwa rẹ yoo si bi i leere nipa dukia rẹ: kin ni o fi ṣe?",
+    "Hudhayfah, Ọlọhun yọnu si i, sọ pe: «ولَا يَكْتُمُونَ اللهَ حَدِيثًا», iyẹn ni pe: wọn ko ni le fi nnkan kan pamọ fun Ọlọhun ti ọla Rẹ ga ni Ọjọ Igbende, gẹgẹ bi O ti sọ pe: \"Ní ọjọ́ tí àwọn ahọ́n wọn, ọwọ́ wọn àti ẹsẹ̀ wọn yóò máa jẹ́rìí takò wọ́n nípa ohun tí wọ́n ń ṣe níṣẹ́,\" [24:24].",
+    "Ọkunrin naa: «قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس», iyẹn ni pe: mo maa n ba awọn eniyan lo pẹlu kata-kara ati awin, ninu iwa ti mo ni si ni ìrọ̀rùn; lẹyin naa o ṣe alaye rẹ pẹlu ọrọ rẹ pe: «فكنت أَتَيَسَّرُ على المُوسِرِ», iyẹn ni pe: mo maa n ṣe irọrun fun un, mo si maa n gba ohun ti o mu wa lọwọ rẹ bi o tilẹ jẹ pe o din diẹ.",
+    "O fi kun un pe: «وأنْظِر المُعْسِر», iyẹn ni pe: mo maa n ṣe suuru fun ẹni ti nnkan ko rọrun fun, mi o ki n fun un ni wahala, mo si maa n fun un ni asiko kun.",
+    "Lẹyin naa Ọlọhun ti ọla Rẹ ga sọ pe: «أنا أحَقُّ بِذَا مِنك», iyẹn ni pe: niwọn igba ti iwọ ti ṣamojukuro fun awọn ẹru Mi, ti o si ni iwa Mi, Awa lo lẹtọọ julọ lati ṣamojukuro ati lati ṣe aforijin fun ọ.",
+    "Ọlọhun sọ pe: «تَجَاوزُوا عن عَبْدِي»",
+    "Iyẹn ni pe: Ọlọhun ṣamojukuro fun un, O si ṣe aforijin fun un ohun ti o ni ninu awọn aburu rẹ, nitori aforijin rẹ, irọrun rẹ ati bi o ṣe n ba awọn ẹru Ọlọhun ti ọla Rẹ ga lo daadaa, \"Ǹjẹ́ ẹ̀san mìíràn wà fún ṣíṣe rere bí kò ṣe (ẹ̀san) rere.\" [55:60].",
+    "«فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم». Itumọ rẹ ni pe: awọn mejeeji gbọ ohun ti Hudhayfah, Ọlọhun yọnu si i, sọ lati ọdọ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, gẹgẹ bi Hudhayfah, Ọlọhun yọnu si i, ṣe sọ ọ, laisi alekun tabi adinku."
+   ],
+   "breaks": [
+    0,
+    6
+   ],
+   "text": "Hudhayfah, Ọlọhun yọnu si i, n sọ pe wọn yoo mu ọkunrin kan wa ninu awọn ẹru Ọlọhun ti ọla Rẹ ga ni Ọjọ Igbende, ẹni ti Ọlọhun fun ni dukia, Oluwa rẹ yoo si bi i leere nipa dukia rẹ: kin ni o fi ṣe? Hudhayfah, Ọlọhun yọnu si i, sọ pe: «ولَا يَكْتُمُونَ اللهَ حَدِيثًا», iyẹn ni pe: wọn ko ni le fi nnkan kan pamọ fun Ọlọhun ti ọla Rẹ ga ni Ọjọ Igbende, gẹgẹ bi O ti sọ pe: \"Ní ọjọ́ tí àwọn ahọ́n wọn, ọwọ́ wọn àti ẹsẹ̀ wọn yóò máa jẹ́rìí takò wọ́n nípa ohun tí wọ́n ń ṣe níṣẹ́,\" [24:24]. Ọkunrin naa: «قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس», iyẹn ni pe: mo maa n ba awọn eniyan lo pẹlu kata-kara ati awin, ninu iwa ti mo ni si ni ìrọ̀rùn; lẹyin naa o ṣe alaye rẹ pẹlu ọrọ rẹ pe: «فكنت أَتَيَسَّرُ على المُوسِرِ», iyẹn ni pe: mo maa n ṣe irọrun fun un, mo si maa n gba ohun ti o mu wa lọwọ rẹ bi o tilẹ jẹ pe o din diẹ. O fi kun un pe: «وأنْظِر المُعْسِر», iyẹn ni pe: mo maa n ṣe suuru fun ẹni ti nnkan ko rọrun fun, mi o ki n fun un ni wahala, mo si maa n fun un ni asiko kun. Lẹyin naa Ọlọhun ti ọla Rẹ ga sọ pe: «أنا أحَقُّ بِذَا مِنك», iyẹn ni pe: niwọn igba ti iwọ ti ṣamojukuro fun awọn ẹru Mi, ti o si ni iwa Mi, Awa lo lẹtọọ julọ lati ṣamojukuro ati lati ṣe aforijin fun ọ. Ọlọhun sọ pe: «تَجَاوزُوا عن عَبْدِي»\n\nIyẹn ni pe: Ọlọhun ṣamojukuro fun un, O si ṣe aforijin fun un ohun ti o ni ninu awọn aburu rẹ, nitori aforijin rẹ, irọrun rẹ ati bi o ṣe n ba awọn ẹru Ọlọhun ti ọla Rẹ ga lo daadaa, \"Ǹjẹ́ ẹ̀san mìíràn wà fún ṣíṣe rere bí kò ṣe (ẹ̀san) rere.\" [55:60]. «فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم». Itumọ rẹ ni pe: awọn mejeeji gbọ ohun ti Hudhayfah, Ọlọhun yọnu si i, sọ lati ọdọ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, gẹgẹ bi Hudhayfah, Ọlọhun yọnu si i, ṣe sọ ọ, laisi alekun tabi adinku.",
+   "backSentences": [
+    "Hudhayfah, may Allah be pleased with him, tells that on the Day of Resurrection a man from among the servants of Allah the Exalted, to whom Allah had given wealth, will be brought, and his Lord will ask him about his wealth: what did he do with it?",
+    "Hudhayfah, may Allah be pleased with him, said: «ولَا يَكْتُمُونَ اللهَ حَدِيثًا», that is: they cannot hide anything from Allah the Exalted on the Day of Resurrection, as the Exalted said: \"On the day their tongues, their hands and their feet bear witness against them about what they used to do.\" [24:24].",
+    "The man: «قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس», that is: I dealt with people by buying, selling and lending, and among the traits I was known by was leniency; then he explained it by saying: «فكنت أَتَيَسَّرُ على المُوسِرِ», that is: I made things easy for him and accepted from him what he brought even with a small shortfall.",
+    "He added: «وأنْظِر المُعْسِر», that is: I am patient with the one in hardship, I do not press him, and I extend his term.",
+    "Then Allah the Exalted said: «أنا أحَقُّ بِذَا مِنك», that is: since you pardoned My servants and took on My trait, We are more entitled to pardon and forgive you.",
+    "Allah said: «تَجَاوزُوا عن عَبْدِي»",
+    "That is: Allah pardoned him and forgave him the bad deeds he had, because of his pardoning, his leniency and his good dealing with the servants of Allah the Exalted, and \"Is the reward for good anything but good?\" [55:60].",
+    "«فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم». The meaning is: the two of them heard what Hudhayfah, may Allah be pleased with him, narrated from the Prophet, peace and blessings of Allah be upon him, just as Hudhayfah, may Allah be pleased with him, narrated it, without addition or omission."
+   ],
+   "backTranslation": "Hudhayfah, may Allah be pleased with him, tells that on the Day of Resurrection a man from among the servants of Allah the Exalted, to whom Allah had given wealth, will be brought, and his Lord will ask him about his wealth: what did he do with it? Hudhayfah, may Allah be pleased with him, said: «ولَا يَكْتُمُونَ اللهَ حَدِيثًا», that is: they cannot hide anything from Allah the Exalted on the Day of Resurrection, as the Exalted said: \"On the day their tongues, their hands and their feet bear witness against them about what they used to do.\" [24:24]. The man: «قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس», that is: I dealt with people by buying, selling and lending, and among the traits I was known by was leniency; then he explained it by saying: «فكنت أَتَيَسَّرُ على المُوسِرِ», that is: I made things easy for him and accepted from him what he brought even with a small shortfall. He added: «وأنْظِر المُعْسِر», that is: I am patient with the one in hardship, I do not press him, and I extend his term. Then Allah the Exalted said: «أنا أحَقُّ بِذَا مِنك», that is: since you pardoned My servants and took on My trait, We are more entitled to pardon and forgive you. Allah said: «تَجَاوزُوا عن عَبْدِي» That is: Allah pardoned him and forgave him the bad deeds he had, because of his pardoning, his leniency and his good dealing with the servants of Allah the Exalted, and \"Is the reward for good anything but good?\" [55:60]. «فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم». The meaning is: the two of them heard what Hudhayfah, may Allah be pleased with him, narrated from the Prophet, peace and blessings of Allah be upon him, just as Hudhayfah, may Allah be pleased with him, narrated it, without addition or omission.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.qiyamah",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "ولَا يَكْتُمُونَ اللهَ حَدِيثًا",
+    "قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس",
+    "فكنت أَتَيَسَّرُ على المُوسِرِ",
+    "وأنْظِر المُعْسِر",
+    "أنا أحَقُّ بِذَا مِنك",
+    "تَجَاوزُوا عن عَبْدِي",
+    "فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "يوم تشهد عليهم ألسنتهم وأيديهم وأرجلهم بما كانوا يعملون",
+     "sura": 24,
+     "aya": 24,
+     "whole": true,
+     "sourceKey": "yoruba_mikail",
+     "text": "Ní ọjọ́ tí àwọn ahọ́n wọn, ọwọ́ wọn àti ẹsẹ̀ wọn yóò máa jẹ́rìí takò wọ́n nípa ohun tí wọ́n ń ṣe níṣẹ́,"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4233:sharh",
+   "hadith": "4233",
+   "field": "sharh",
+   "ar": "شَبّه النبي صلى الله عليه وسلم متعجبًا من ينتفع بما جاء به من الدلالة والطريق الذي يوصل للمطلوب، والعلم الشرعي بالأرض التي ينزل عليها المطر الكثير؛ فكانت أقسامًا ثلاثة: \n\nأولها: أرض نقية طيبة، تقبل ماء الأمطار، فتنبت النبات الكثير رطبًا ويابسًا، فانتفع الناس بها. \n\nوثانيها: أرض ممسكة للماء لكنها لا تنبت زرعًا، فهي تحفظ الماء لينتفع به الناس؛ فيشربون ويسقون مواشيهم وزروعهم. \n\nوثالثها: أرض مستوية ملساء لا تمسك ماء ولا تنبت زرعًا، فهي لم تنتفع بذلك الماء في نفسها، ولم ينتفع الناس منها. \n\nفكذا السامعين لما بُعث به النبي صلى الله عليه وسلم من العلم والهدى. \n\nفالأول: العالم المتفقه في دين الله، العامل بعلمه، المعلم لغيره؛ فهو بمنزلة الأرض الطيبة شربت فانتفعت في نفسها، وأنبتت فنفعت غيرها. \n\nوالثاني: الحافظ للعلم لكن ليس له فهم واستنباط، فهو جامع للعلم، مستغرق لزمانه في ذلك، غير أنه لم يعمل بنوافله، أو لم يفقه ما جمع؛ فهو أداة لغيره، وهو بمنزلة الأرض التي يستقر فيها الماء فينتفع الناس به. \n\nوالثالث: من يسمع العلم فلا يحفظه، ولا يعمل به، ولا ينقله لغيره؛ فهو بمنزلة الأرض السبخة أو الملساء التي لا نبات فيها ولا تقبل الماء أو تفسده على غيرها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4233",
+   "sentences": [
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ni iyanu, fi ẹni ti o n jẹ anfaani ohun ti o mu wa ninu imọna, oju ọna ti o n mu ni de ibi ti a n wa, ati imọ ẹsin, wé ilẹ ti ojo pupọ rọ si lori;",
+    "o si pin si ọna mẹta:",
+    "Akọkọ: ilẹ ti o mọ, ti o dara, ti o gba omi ojo, ti o si hu ọpọlọpọ ewéko, tutu ati gbigbẹ, awọn eniyan si jẹ anfaani rẹ.",
+    "Ikeji: ilẹ ti o n di omi mu ṣugbọn ti ko hu irugbin, o n ṣọ omi naa ki awọn eniyan le jẹ anfaani rẹ;",
+    "wọn yoo mu, wọn yoo si fi bomirin awọn ẹran-ọsin wọn ati awọn oko wọn.",
+    "Ikẹta: ilẹ to tẹju, ti o dan, ti «لا تمسك ماء ولا تنبت» irugbin, ko jẹ anfaani omi naa fun ara rẹ, awọn eniyan ko si jẹ anfaani rẹ.",
+    "Bẹẹ naa ni awọn ti n gbọ imọ ati imọna ti wọn fi ran Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ri.",
+    "Akọkọ: onimimọ ti o ni oye ẹsin Ọlọhun, ti o n ṣiṣẹ pẹlu imọ rẹ, ti o si n kọ awọn ẹlomiran;",
+    "o da gẹgẹ bi ilẹ rere ti o mu omi ti o si jẹ anfaani rẹ fun ara rẹ, ti o hu ewéko ti o si ṣe anfaani fun awọn ẹlomiran.",
+    "Ikeji: ẹni ti o n ha imọ sori ṣugbọn ti ko ni oye ati agbara lati yọ idajọ jade, o n kó imọ jọ, o si n lo asiko rẹ ninu iyẹn, ṣugbọn ko ṣiṣẹ pẹlu awọn nafila rẹ, tabi ko ni oye ohun ti o kó jọ;",
+    "o jẹ irinṣẹ fun awọn ẹlomiran, o si da gẹgẹ bi ilẹ ti omi n duro si ninu rẹ ti awọn eniyan si n jẹ anfaani rẹ.",
+    "Ikẹta: ẹni ti o n gbọ imọ ṣugbọn ti ko ha a sori, ti ko ṣiṣẹ pẹlu rẹ, ti ko si gbe e de ọdọ awọn ẹlomiran;",
+    "o da gẹgẹ bi ilẹ iyọ tabi ilẹ to dan ti ko si ewéko ninu rẹ, ti ko gba omi, tabi ti o ba a jẹ fun awọn ẹlomiran."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    11
+   ],
+   "text": "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ni iyanu, fi ẹni ti o n jẹ anfaani ohun ti o mu wa ninu imọna, oju ọna ti o n mu ni de ibi ti a n wa, ati imọ ẹsin, wé ilẹ ti ojo pupọ rọ si lori; o si pin si ọna mẹta:\n\nAkọkọ: ilẹ ti o mọ, ti o dara, ti o gba omi ojo, ti o si hu ọpọlọpọ ewéko, tutu ati gbigbẹ, awọn eniyan si jẹ anfaani rẹ.\n\nIkeji: ilẹ ti o n di omi mu ṣugbọn ti ko hu irugbin, o n ṣọ omi naa ki awọn eniyan le jẹ anfaani rẹ; wọn yoo mu, wọn yoo si fi bomirin awọn ẹran-ọsin wọn ati awọn oko wọn.\n\nIkẹta: ilẹ to tẹju, ti o dan, ti «لا تمسك ماء ولا تنبت» irugbin, ko jẹ anfaani omi naa fun ara rẹ, awọn eniyan ko si jẹ anfaani rẹ.\n\nBẹẹ naa ni awọn ti n gbọ imọ ati imọna ti wọn fi ran Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ri.\n\nAkọkọ: onimimọ ti o ni oye ẹsin Ọlọhun, ti o n ṣiṣẹ pẹlu imọ rẹ, ti o si n kọ awọn ẹlomiran; o da gẹgẹ bi ilẹ rere ti o mu omi ti o si jẹ anfaani rẹ fun ara rẹ, ti o hu ewéko ti o si ṣe anfaani fun awọn ẹlomiran.\n\nIkeji: ẹni ti o n ha imọ sori ṣugbọn ti ko ni oye ati agbara lati yọ idajọ jade, o n kó imọ jọ, o si n lo asiko rẹ ninu iyẹn, ṣugbọn ko ṣiṣẹ pẹlu awọn nafila rẹ, tabi ko ni oye ohun ti o kó jọ; o jẹ irinṣẹ fun awọn ẹlomiran, o si da gẹgẹ bi ilẹ ti omi n duro si ninu rẹ ti awọn eniyan si n jẹ anfaani rẹ.\n\nIkẹta: ẹni ti o n gbọ imọ ṣugbọn ti ko ha a sori, ti ko ṣiṣẹ pẹlu rẹ, ti ko si gbe e de ọdọ awọn ẹlomiran; o da gẹgẹ bi ilẹ iyọ tabi ilẹ to dan ti ko si ewéko ninu rẹ, ti ko gba omi, tabi ti o ba a jẹ fun awọn ẹlomiran.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, in wonder, likened the one who benefits from what he brought of guidance, the path that leads to what is sought, and of religious knowledge, to the land on which much rain falls;",
+    "and it was of three kinds:",
+    "The first: pure good land, which accepts the rainwater and grows much vegetation, fresh and dry, and people benefited from it.",
+    "The second: land that holds the water but does not grow crops; it keeps the water so that people benefit from it;",
+    "they drink and water their livestock and their crops.",
+    "The third: level smooth land that «لا تمسك ماء ولا تنبت» crops; it did not benefit from that water itself, and people did not benefit from it.",
+    "So too are those who hear the knowledge and guidance with which the Prophet, peace and blessings of Allah be upon him, was sent.",
+    "The first: the scholar with understanding in the religion of Allah, who acts on his knowledge and teaches others;",
+    "he is like the good land that drank and benefited itself, and grew plants and benefited others.",
+    "The second: the one who memorises knowledge but has no understanding or deduction; he gathers knowledge and spends his time in that, except that he does not act on its voluntary parts, or does not understand what he gathered;",
+    "he is a tool for others, and he is like the land in which water settles and people benefit from it.",
+    "The third: the one who hears knowledge but does not memorise it, nor act on it, nor pass it on to others;",
+    "he is like salty or smooth land in which there is no plant, which does not accept water or spoils it for others."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, in wonder, likened the one who benefits from what he brought of guidance, the path that leads to what is sought, and of religious knowledge, to the land on which much rain falls; and it was of three kinds: The first: pure good land, which accepts the rainwater and grows much vegetation, fresh and dry, and people benefited from it. The second: land that holds the water but does not grow crops; it keeps the water so that people benefit from it; they drink and water their livestock and their crops. The third: level smooth land that «لا تمسك ماء ولا تنبت» crops; it did not benefit from that water itself, and people did not benefit from it. So too are those who hear the knowledge and guidance with which the Prophet, peace and blessings of Allah be upon him, was sent. The first: the scholar with understanding in the religion of Allah, who acts on his knowledge and teaches others; he is like the good land that drank and benefited itself, and grew plants and benefited others. The second: the one who memorises knowledge but has no understanding or deduction; he gathers knowledge and spends his time in that, except that he does not act on its voluntary parts, or does not understand what he gathered; he is a tool for others, and he is like the land in which water settles and people benefit from it. The third: the one who hears knowledge but does not memorise it, nor act on it, nor pass it on to others; he is like salty or smooth land in which there is no plant, which does not accept water or spoils it for others.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا تمسك ماء ولا تنبت"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا تمسك ماء ولا تنبت",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4233:benefits",
+   "hadith": "4233",
+   "field": "benefits",
+   "ar": [
+    "بيان فضل طلب العلم وتعليمه، والتحذير من الإعراض عنهما.",
+    "ضرب الأمثال لتقريب المعاني للناس.",
+    "قال القرطبي: فكما أن الغيث يحيي البلد الميت فكذا علوم الدين تحيي القلب الميت، ثم شبه السامعين له بالأرض المختلفة التي ينزل بها الغيث.",
+    "الناس في الأخذ بالعلم الشرعي مراتب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4233",
+   "sentences": [
+    "Alaye ọla wiwa imọ ati kikọ ọ, ati ikilọ kuro nibi gbigbunu kuro nibẹ.",
+    "Pipa owe lati mu itumọ sunmọ awọn eniyan.",
+    "Al-Qurtubi sọ pe: Gẹgẹ bi ojo ṣe n sọ ilẹ ti o ti ku di aye, bẹẹ naa ni imọ ẹsin n sọ ọkan ti o ti ku di aye; lẹyin naa o fi awọn ti n gbọ ọ wé awọn ilẹ ti o yatọ si ara wọn ti ojo n rọ si.",
+    "Awọn eniyan ni ipo-ipo nibi gbigba imọ ẹsin."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Alaye ọla wiwa imọ ati kikọ ọ, ati ikilọ kuro nibi gbigbunu kuro nibẹ.",
+    "Pipa owe lati mu itumọ sunmọ awọn eniyan.",
+    "Al-Qurtubi sọ pe: Gẹgẹ bi ojo ṣe n sọ ilẹ ti o ti ku di aye, bẹẹ naa ni imọ ẹsin n sọ ọkan ti o ti ku di aye; lẹyin naa o fi awọn ti n gbọ ọ wé awọn ilẹ ti o yatọ si ara wọn ti ojo n rọ si.",
+    "Awọn eniyan ni ipo-ipo nibi gbigba imọ ẹsin."
+   ],
+   "backSentences": [
+    "Showing the virtue of seeking knowledge and teaching it, and the warning against turning away from them.",
+    "Giving examples to bring meanings near to people.",
+    "Al-Qurtubi said: Just as rain revives the dead land, so the sciences of religion revive the dead heart; then he likened those who hear it to the different lands on which the rain falls.",
+    "People are of ranks in taking up religious knowledge."
+   ],
+   "backTranslation": "Showing the virtue of seeking knowledge and teaching it, and the warning against turning away from them. Giving examples to bring meanings near to people. Al-Qurtubi said: Just as rain revives the dead land, so the sciences of religion revive the dead heart; then he likened those who hear it to the different lands on which the rain falls. People are of ranks in taking up religious knowledge.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4235:sharh",
+   "hadith": "4235",
+   "field": "sharh",
+   "ar": "احترق بيت بالمدينة في الليل، فبلغ ذلك النبيَّ صلى الله عليه وسلم فأخبرهم بأن هذه النار عدو لأهلها إذا لم يتحرزوا من شر لهيبها وإحراقها، ثم أمرهم -عليه الصلاة والسلام- بإطفائها قبل النوم دفعاً لشرها من الاشتعال والحريق ونحو ذلك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4235",
+   "sentences": [
+    "«احترق بيت بالمدينة» ni oru, iroyin naa de ọdọ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, o si sọ fun wọn pe «هذه النار عدو» si awọn ara ile rẹ ti wọn ko ba ṣọra fun aburu ọwọ-ina rẹ ati jijo rẹ; lẹyin naa o, ki ikẹ ati ọla Ọlọhun maa ba a, pa wọn laṣẹ lati pa a ṣaaju oorun, lati ti aburu rẹ danu, gẹgẹ bi riru soke, jijo ati iru rẹ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«احترق بيت بالمدينة» ni oru, iroyin naa de ọdọ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, o si sọ fun wọn pe «هذه النار عدو» si awọn ara ile rẹ ti wọn ko ba ṣọra fun aburu ọwọ-ina rẹ ati jijo rẹ; lẹyin naa o, ki ikẹ ati ọla Ọlọhun maa ba a, pa wọn laṣẹ lati pa a ṣaaju oorun, lati ti aburu rẹ danu, gẹgẹ bi riru soke, jijo ati iru rẹ.",
+   "backSentences": [
+    "«احترق بيت بالمدينة» at night, and that reached the Prophet, peace and blessings of Allah be upon him, and he told them that «هذه النار عدو» to its people if they do not guard against the evil of its flame and its burning; then he, peace and blessings of Allah be upon him, commanded them to put it out before sleep, to ward off its evil of blazing, burning and the like."
+   ],
+   "backTranslation": "«احترق بيت بالمدينة» at night, and that reached the Prophet, peace and blessings of Allah be upon him, and he told them that «هذه النار عدو» to its people if they do not guard against the evil of its flame and its burning; then he, peace and blessings of Allah be upon him, commanded them to put it out before sleep, to ward off its evil of blazing, burning and the like.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "احترق بيت بالمدينة",
+    "هذه النار عدو"
+   ],
+   "keptMore": [
+    {
+     "ar": "احترق بيت بالمدينة",
+     "why": "sentence"
+    },
+    {
+     "ar": "هذه النار عدو",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام», given as the blessing formula «ki ikẹ ati ọla Ọlọhun maa ba a», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4235:benefits",
+   "hadith": "4235",
+   "field": "benefits",
+   "ar": [
+    "لزوم إطفاء النار قبل النوم.",
+    "حرص رسول الله -صلى الله عليه وسلم- على أمته في أمور الدنيا والآخرة.",
+    "يدخل في معنى النار إطفاء قارورات الغاز وقواطع الكهرباء ونحوها، حتى يؤمن شرها من الحريق والاختناق."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4235",
+   "sentences": [
+    "Jijẹ dandan pipa ina ṣaaju oorun.",
+    "Itara Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, lori ijọ rẹ ninu ọrọ ayé ati ọrun.",
+    "O wọ inu itumọ ina: titi awọn agolo gaasi ati awọn ẹrọ ina mọnamọna ati iru wọn, ki a le la kuro ninu aburu wọn, gẹgẹ bi ijamba ina ati fifun ni papa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Jijẹ dandan pipa ina ṣaaju oorun.",
+    "Itara Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, lori ijọ rẹ ninu ọrọ ayé ati ọrun.",
+    "O wọ inu itumọ ina: titi awọn agolo gaasi ati awọn ẹrọ ina mọnamọna ati iru wọn, ki a le la kuro ninu aburu wọn, gẹgẹ bi ijamba ina ati fifun ni papa."
+   ],
+   "backSentences": [
+    "The necessity of putting out fire before sleep.",
+    "The eagerness of the Messenger of Allah, peace and blessings of Allah be upon him, for his nation in the affairs of this world and the Hereafter.",
+    "Included in the meaning of fire is turning off gas cylinders, electric switches and the like, so that one is safe from their evil of fire and suffocation."
+   ],
+   "backTranslation": "The necessity of putting out fire before sleep. The eagerness of the Messenger of Allah, peace and blessings of Allah be upon him, for his nation in the affairs of this world and the Hereafter. Included in the meaning of fire is turning off gas cylinders, electric switches and the like, so that one is safe from their evil of fire and suffocation.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.nar",
+    "s.rasul",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4239:sharh",
+   "hadith": "4239",
+   "field": "sharh",
+   "ar": "تخبر عائشة رضي الله عنها أن النبي صلى الله عليه وسلم توفي وما في بيتها إلا شطر شعير، ومعناه: شيء من شعير، كما فسره الترمذي، فظلت تأكل من الشعير الذي تركه صلى الله عليه وسلم زمنًا، فلما وزنته نفد، وهذا دليل على استمرار بركته صلى الله عليه وسلم في ذلك الطعام القليل، مع عدم الكيل الدال على التوكل، فالكيل عند المبايعة مطلوب من أجل تعلق حق المتابعين، أما الكيل عند الإنفاق فغير مستحب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4239",
+   "sentences": [
+    "Aisha, Ọlọhun yọnu si i, n sọ pe Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ku, ko si si nnkan kan ninu ile rẹ «إلا شطر شعير», itumọ rẹ si ni: diẹ ninu ọka barle, gẹgẹ bi At-Tirmidhi ṣe ṣe alaye rẹ; o si n jẹ ninu ọka barle ti o fi silẹ, ki ikẹ ati ọla Ọlọhun maa ba a, fun igba diẹ, nigba ti o wọn ọn, o tan; eyi jẹ ẹri itẹsiwaju alubarika rẹ, ki ikẹ ati ọla Ọlọhun maa ba a, ninu ounjẹ kekere yẹn, pẹlu aiwọn ọn, eyi ti o n tọka si igbẹkẹle Ọlọhun; nitori wiwọn nibi kata-kara ni a n fẹ nitori pe ẹtọ awọn mejeeji so mọ ọn, ṣugbọn wiwọn nibi ìnáwó ko jẹ ohun ti a fẹran."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Aisha, Ọlọhun yọnu si i, n sọ pe Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ku, ko si si nnkan kan ninu ile rẹ «إلا شطر شعير», itumọ rẹ si ni: diẹ ninu ọka barle, gẹgẹ bi At-Tirmidhi ṣe ṣe alaye rẹ; o si n jẹ ninu ọka barle ti o fi silẹ, ki ikẹ ati ọla Ọlọhun maa ba a, fun igba diẹ, nigba ti o wọn ọn, o tan; eyi jẹ ẹri itẹsiwaju alubarika rẹ, ki ikẹ ati ọla Ọlọhun maa ba a, ninu ounjẹ kekere yẹn, pẹlu aiwọn ọn, eyi ti o n tọka si igbẹkẹle Ọlọhun; nitori wiwọn nibi kata-kara ni a n fẹ nitori pe ẹtọ awọn mejeeji so mọ ọn, ṣugbọn wiwọn nibi ìnáwó ko jẹ ohun ti a fẹran.",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, tells that the Prophet, peace and blessings of Allah be upon him, died and there was nothing in her house «إلا شطر شعير», and its meaning is: some barley, as al-Tirmidhi explained it; she went on eating from the barley he, peace and blessings of Allah be upon him, left for a time, and when she weighed it, it ran out; this is evidence of the continuance of his blessing, peace and blessings of Allah be upon him, in that little food, together with not measuring, which shows reliance on Allah; for measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, tells that the Prophet, peace and blessings of Allah be upon him, died and there was nothing in her house «إلا شطر شعير», and its meaning is: some barley, as al-Tirmidhi explained it; she went on eating from the barley he, peace and blessings of Allah be upon him, left for a time, and when she weighed it, it ran out; this is evidence of the continuance of his blessing, peace and blessings of Allah be upon him, in that little food, together with not measuring, which shows reliance on Allah; for measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "إلا شطر شعير"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا شطر شعير",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4239:benefits",
+   "hadith": "4239",
+   "field": "benefits",
+   "ar": [
+    "إعراض النبي -صلى الله عليه وسلم- عن الدنيا وقد دانت له الجزيرة العربية، ومع ذلك فلم يكن في بيت أحب الناس إليه إلا هذا الشيء اليسير من الشعير.",
+    "استحباب الاقتصاد في النفقة.",
+    "من رزقه الله شيئًا، أو أكرمه بكرامة، أو لطف به في أمر، فعليه أن يشكر الله -تعالى-.",
+    "الكيل عند المبايعة مطلوب من أجل تعلق حق المتابعين، أما الكيل عند الإنفاق فغير مستحب؛ لأن الباعث عليه الشح، وقد فني الشعير بعد كيله؛ لأن كيله مناف للتسليم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4239",
+   "sentences": [
+    "Bi Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ṣe kọ ẹyin si ayé, nigba ti erekusu Larubawa ti tẹriba fun un; sibẹ ko si nnkan kan ninu ile ẹni ti o fẹran julọ ninu awọn eniyan ayafi nnkan kekere yii ninu ọka barle.",
+    "O dara lati ṣe deede nibi ìnáwó.",
+    "Ẹni ti Ọlọhun ba pese nnkan fun, tabi ti O ṣe apọnle rẹ pẹlu apọnle kan, tabi ti O ṣe ikẹ fun un ninu ọrọ kan, ki o dupẹ fun Ọlọhun ti ọla Rẹ ga.",
+    "Wiwọn nibi kata-kara ni a n fẹ nitori pe ẹtọ awọn mejeeji so mọ ọn, ṣugbọn wiwọn nibi ìnáwó ko jẹ ohun ti a fẹran;",
+    "nitori pe ohun ti o n ti eniyan si i ni ahun, ọka barle naa si tan lẹyin ti wọn wọn ọn;",
+    "nitori pe wiwọn rẹ tako jijuwọ ọrọ silẹ fun Ọlọhun."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Bi Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ṣe kọ ẹyin si ayé, nigba ti erekusu Larubawa ti tẹriba fun un; sibẹ ko si nnkan kan ninu ile ẹni ti o fẹran julọ ninu awọn eniyan ayafi nnkan kekere yii ninu ọka barle.",
+    "O dara lati ṣe deede nibi ìnáwó.",
+    "Ẹni ti Ọlọhun ba pese nnkan fun, tabi ti O ṣe apọnle rẹ pẹlu apọnle kan, tabi ti O ṣe ikẹ fun un ninu ọrọ kan, ki o dupẹ fun Ọlọhun ti ọla Rẹ ga.",
+    "Wiwọn nibi kata-kara ni a n fẹ nitori pe ẹtọ awọn mejeeji so mọ ọn, ṣugbọn wiwọn nibi ìnáwó ko jẹ ohun ti a fẹran; nitori pe ohun ti o n ti eniyan si i ni ahun, ọka barle naa si tan lẹyin ti wọn wọn ọn; nitori pe wiwọn rẹ tako jijuwọ ọrọ silẹ fun Ọlọhun."
+   ],
+   "backSentences": [
+    "The Prophet's turning away, peace and blessings of Allah be upon him, from this world, while the Arabian Peninsula had submitted to him; even so there was nothing in the house of the one dearest of people to him except this little bit of barley.",
+    "It is recommended to be moderate in spending.",
+    "Whoever Allah provides with something, or honours with a mark of honour, or is kind to in a matter, must thank Allah the Exalted.",
+    "Measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked;",
+    "because what moves one to it is stinginess, and the barley ran out after it was measured;",
+    "because measuring it goes against surrender (to Allah)."
+   ],
+   "backTranslation": "The Prophet's turning away, peace and blessings of Allah be upon him, from this world, while the Arabian Peninsula had submitted to him; even so there was nothing in the house of the one dearest of people to him except this little bit of barley. It is recommended to be moderate in spending. Whoever Allah provides with something, or honours with a mark of honour, or is kind to in a matter, must thank Allah the Exalted. Measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked; because what moves one to it is stinginess, and the barley ran out after it was measured; because measuring it goes against surrender (to Allah).",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4240:sharh",
+   "hadith": "4240",
+   "field": "sharh",
+   "ar": "معنى الحديث: إذا مات الإنسان تبعه المشيعون له؛ فيتبعه أهله يشيعونه إلى قبره، ويتبعه ماله: أي عبيده وخدمه المماليك له، ويتبعه عمله معه، فيرجع اثنان، ويبقى معه عمله، فإن كان خيرًا فخير وإن كان شرًّا فشر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4240",
+   "sentences": [
+    "Itumọ hadiisi naa: nigba ti eniyan ba ku, awọn ti n sin in lọ yoo tẹle e;",
+    "awọn ara ile rẹ yoo tẹle e, wọn yoo sin in lọ si saare rẹ; dukia rẹ yoo tẹle e: iyẹn ni awọn ẹru rẹ ati awọn iranṣẹ ti o ni; iṣẹ rẹ yoo si tẹle e pẹlu rẹ; «فيرجع اثنان، ويبقى معه عمله»: ti o ba jẹ rere, rere ni, ti o ba si jẹ aburu, aburu ni."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Itumọ hadiisi naa: nigba ti eniyan ba ku, awọn ti n sin in lọ yoo tẹle e; awọn ara ile rẹ yoo tẹle e, wọn yoo sin in lọ si saare rẹ; dukia rẹ yoo tẹle e: iyẹn ni awọn ẹru rẹ ati awọn iranṣẹ ti o ni; iṣẹ rẹ yoo si tẹle e pẹlu rẹ; «فيرجع اثنان، ويبقى معه عمله»: ti o ba jẹ rere, rere ni, ti o ba si jẹ aburu, aburu ni.",
+   "backSentences": [
+    "The meaning of the hadith: when a person dies, those who escort him follow him;",
+    "his family follow him, escorting him to his grave; his wealth follows him: that is, his slaves and servants owned by him; and his deeds follow him with him; «فيرجع اثنان، ويبقى معه عمله»: if they are good, then good, and if evil, then evil."
+   ],
+   "backTranslation": "The meaning of the hadith: when a person dies, those who escort him follow him; his family follow him, escorting him to his grave; his wealth follows him: that is, his slaves and servants owned by him; and his deeds follow him with him; «فيرجع اثنان، ويبقى معه عمله»: if they are good, then good, and if evil, then evil.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "فيرجع اثنان، ويبقى معه عمله"
+   ],
+   "keptMore": [
+    {
+     "ar": "فيرجع اثنان، ويبقى معه عمله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4240:benefits",
+   "hadith": "4240",
+   "field": "benefits",
+   "ar": [
+    "الحث على فعل ما يبقى مع الإنسان، وهو العمل الصالح ليكون أنيسه في قبره، إذا رجع أهله وماله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4240",
+   "sentences": [
+    "Iṣenilojukokoro lati ṣe ohun ti yoo ba eniyan duro, oun ni iṣẹ rere, ki o le jẹ alabaarin rẹ ninu saare rẹ nigba ti awọn ara ile rẹ ati dukia rẹ ba pada."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "Iṣenilojukokoro lati ṣe ohun ti yoo ba eniyan duro, oun ni iṣẹ rere, ki o le jẹ alabaarin rẹ ninu saare rẹ nigba ti awọn ara ile rẹ ati dukia rẹ ba pada."
+   ],
+   "backSentences": [
+    "Urging to do what remains with a person, which is righteous deeds, so that they are his companion in his grave when his family and his wealth return."
+   ],
+   "backTranslation": "Urging to do what remains with a person, which is righteous deeds, so that they are his companion in his grave when his family and his wealth return.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -19153,6 +19584,10 @@
   {
    "id": "4192:sharh",
    "reason": "Sentence 10 quotes, from Ahmad and al-Tirmidhi's al-Shama'il, Yazid al-Farisi's report with the Prophet's words «إن الشيطان لا يسِتطيع أن يتشبَّه بي، فمن رآني في النوم فقد رآني» and Ibn Abbas's reply, and sentences 7 and 8 quote other narrations («من رآني في المنام فقد رأى الحق», «من رآني في النوم فقد رآني، إنه لا ينبغي للشيطان أن يتمثل في صورتي»); none stands word for word in a HadeethEnc Arabic text of our data: narrations with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4232:benefits",
+   "reason": "Benefit 3 gives, unquoted, «أن من فَرَّج على أخيه كُربة من كُرب الدنيا فرَّج الله عنه كُربة من كرب يوم القيامة», the hadith «من نفس عن مؤمن كربة من كرب الدنيا نفس الله عنه كربة من كرب يوم القيامة» (HadeethEnc 4801 in our data, Muslim) reworded (فرج for نفس, أخيه for مؤمن); the checker gives no note (under its run threshold once the words change), and no tool keeps another hadith it did not find (the blind spot of 3703:benefits and 3715:benefits, opus7): translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8). Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
