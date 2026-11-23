@@ -11938,6 +11938,267 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:40",
+   "ar": "إن الله تعالى لا ينقص أحدًا من جزاء عمله مقدار ذرة، وإن تكن زنة الذرة حسنة فإنه سبحانه يزيدها ويكثرها لصاحبها، ويتفضل عليه بالمزيد، فيعطيه من عنده ثوابًا كبيرًا هو الجنة.",
+   "sentences": [
+    "Dájúdájú Allāhu – Ẹni gíga – kò níí dín ẹnikẹ́ni kù nínú ẹ̀san iṣẹ́ rẹ̀ ní òdíwọ̀n ọmọ iná-igún kan; tí òdíwọ̀n ọmọ iná-igún náà bá sì jẹ́ iṣẹ́ rere, Òun – mímọ́ ni fún Un – yóò ṣe àlékún rẹ̀, yóò sì sọ ọ́ di púpọ̀ fún ẹni tí ó ṣe é, yóò sì ṣe oore àlékún fún un, yóò sì fún un ní ẹ̀san ńlá láti ọ̀dọ̀ Rẹ̀, èyí tí ó jẹ́ Ọgbà Ìdẹ̀ra."
+   ],
+   "text": "Dájúdájú Allāhu – Ẹni gíga – kò níí dín ẹnikẹ́ni kù nínú ẹ̀san iṣẹ́ rẹ̀ ní òdíwọ̀n ọmọ iná-igún kan; tí òdíwọ̀n ọmọ iná-igún náà bá sì jẹ́ iṣẹ́ rere, Òun – mímọ́ ni fún Un – yóò ṣe àlékún rẹ̀, yóò sì sọ ọ́ di púpọ̀ fún ẹni tí ó ṣe é, yóò sì ṣe oore àlékún fún un, yóò sì fún un ní ẹ̀san ńlá láti ọ̀dọ̀ Rẹ̀, èyí tí ó jẹ́ Ọgbà Ìdẹ̀ra.",
+   "backSentences": [
+    "Surely Allah – the Exalted – will not diminish anyone in the recompense of his deed by the measure of a tiny ant; and if that measure of a tiny ant is a good deed, He – glory be to Him – will add to it, and make it much for the one who did it, and will do him the favour of more, and will give him a great recompense from His presence, which is the Garden of Bliss."
+   ],
+   "backTranslation": "Surely Allah – the Exalted – will not diminish anyone in the recompense of his deed by the measure of a tiny ant; and if that measure of a tiny ant is a good deed, He – glory be to Him – will add to it, and make it much for the one who did it, and will do him the favour of more, and will give him a great recompense from His presence, which is the Garden of Bliss.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:41",
+   "ar": "فكيف يكون حال الناس يوم القيامة، إذا جاء الله من كل أمة برسولها ليشهد عليها بما عملت، وجاء بك -أيها الرسول- لتكون شهيدًا على أمتك أنك بلغتهم رسالة ربِّك.",
+   "sentences": [
+    "Báwo ni ọ̀rọ̀ àwọn ènìyàn yóò ti rí ní Ọjọ́ Àjíǹde, nígbà tí Allāhu bá mú Òjíṣẹ́ ìjọ kọ̀ọ̀kan jáde láti jẹ́rìí lé e lórí nípa ohun tí ó ṣe, tí Ó sì mú ìwọ – ìwọ Òjíṣẹ́ – jáde láti jẹ́ ẹlẹ́rìí lórí ìjọ rẹ pé o ti jẹ́ iṣẹ́ Olúwa rẹ fún wọn?"
+   ],
+   "text": "Báwo ni ọ̀rọ̀ àwọn ènìyàn yóò ti rí ní Ọjọ́ Àjíǹde, nígbà tí Allāhu bá mú Òjíṣẹ́ ìjọ kọ̀ọ̀kan jáde láti jẹ́rìí lé e lórí nípa ohun tí ó ṣe, tí Ó sì mú ìwọ – ìwọ Òjíṣẹ́ – jáde láti jẹ́ ẹlẹ́rìí lórí ìjọ rẹ pé o ti jẹ́ iṣẹ́ Olúwa rẹ fún wọn?",
+   "backSentences": [
+    "How will the matter of people be on the Day of Resurrection, when Allah brings out the Messenger of each community to bear witness against it about what it did, and brings you out – O Messenger – to be a witness over your community that you conveyed the message of your Lord to them?"
+   ],
+   "backTranslation": "How will the matter of people be on the Day of Resurrection, when Allah brings out the Messenger of each community to bear witness against it about what it did, and brings you out – O Messenger – to be a witness over your community that you conveyed the message of your Lord to them?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:42",
+   "ar": "يوم يكون ذلك، يتمنى الذين كفروا بالله تعالى وخالفوا الرسول ولم يطيعوه، لو يجعلهم الله والأرض سواء، فيصيرون ترابًا، حتى لا يبعثوا وهم لا يستطيعون أن يُخفوا عن الله شيئًا مما في أنفسهم، إذ ختم الله على أفواههم، وشَهِدَتْ عليهم جوارحهم بما كانوا يعملون.",
+   "sentences": [
+    "Ní ọjọ́ tí ìyẹn bá ṣẹlẹ̀, àwọn tó ṣàì gbàgbọ́ nínú Allāhu – Ẹni gíga –, tí wọ́n yapa Òjíṣẹ́ náà, tí wọn kò sì tẹ̀lé àṣẹ rẹ̀, yóò fẹ́ kí Allāhu ṣe wọ́n dọ́gba pẹ̀lú ilẹ̀, kí wọ́n di erùpẹ̀, kí wọ́n má baà jí wọn dìde; wọn kò sì lè fi ohunkóhun nínú ohun tí ó wà nínú ẹ̀mí wọn pamọ́ fún Allāhu, nígbà tí Allāhu ti di ẹnu wọn pa, tí àwọn oríkèéríkèé ara wọn sì jẹ́rìí lé wọn lórí nípa ohun tí wọ́n ń ṣe níṣẹ́."
+   ],
+   "text": "Ní ọjọ́ tí ìyẹn bá ṣẹlẹ̀, àwọn tó ṣàì gbàgbọ́ nínú Allāhu – Ẹni gíga –, tí wọ́n yapa Òjíṣẹ́ náà, tí wọn kò sì tẹ̀lé àṣẹ rẹ̀, yóò fẹ́ kí Allāhu ṣe wọ́n dọ́gba pẹ̀lú ilẹ̀, kí wọ́n di erùpẹ̀, kí wọ́n má baà jí wọn dìde; wọn kò sì lè fi ohunkóhun nínú ohun tí ó wà nínú ẹ̀mí wọn pamọ́ fún Allāhu, nígbà tí Allāhu ti di ẹnu wọn pa, tí àwọn oríkèéríkèé ara wọn sì jẹ́rìí lé wọn lórí nípa ohun tí wọ́n ń ṣe níṣẹ́.",
+   "backSentences": [
+    "On the day that happens, those who disbelieved in Allah – the Exalted –, who opposed the Messenger, and did not follow his command, will wish that Allah would make them level with the earth, so that they become dust, so that they would not be raised; and they cannot hide from Allah anything of what is in their souls, when Allah has shut their mouths, and their joints bear witness against them about what they used to do."
+   ],
+   "backTranslation": "On the day that happens, those who disbelieved in Allah – the Exalted –, who opposed the Messenger, and did not follow his command, will wish that Allah would make them level with the earth, so that they become dust, so that they would not be raised; and they cannot hide from Allah anything of what is in their souls, when Allah has shut their mouths, and their joints bear witness against them about what they used to do.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:45",
+   "ar": "والله سبحانه وتعالى أعلم منكم -أيها المؤمنون- بعداوة هؤلاء اليهود لكم، وكفى بالله وليًّا يتولاكم، وكفى به نصيرًا ينصركم على أعدائكم.",
+   "sentences": [
+    "Allāhu – mímọ́ ni fún Un, Ẹni gíga – nímọ̀ jùlọ ju ẹ̀yin lọ – ẹ̀yin onígbàgbọ́ òdodo – nípa ọ̀tá tí àwọn yẹhudi wọ̀nyí ní sí yín; Allāhu sì tó ní Aláàbò tí ń ṣàmójútó yín, Ó sì tó ní Alárànṣe tí ń ràn yín lọ́wọ́ lórí àwọn ọ̀tá yín."
+   ],
+   "text": "Allāhu – mímọ́ ni fún Un, Ẹni gíga – nímọ̀ jùlọ ju ẹ̀yin lọ – ẹ̀yin onígbàgbọ́ òdodo – nípa ọ̀tá tí àwọn yẹhudi wọ̀nyí ní sí yín; Allāhu sì tó ní Aláàbò tí ń ṣàmójútó yín, Ó sì tó ní Alárànṣe tí ń ràn yín lọ́wọ́ lórí àwọn ọ̀tá yín.",
+   "backSentences": [
+    "Allah – glory be to Him, the Exalted – knows better than you – O believers – about the enmity these Jews have for you; and Allah suffices as a Protector who looks after you, and He suffices as a Helper who helps you against your enemies."
+   ],
+   "backTranslation": "Allah – glory be to Him, the Exalted – knows better than you – O believers – about the enmity these Jews have for you; and Allah suffices as a Protector who looks after you, and He suffices as a Helper who helps you against your enemies.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:50",
+   "ar": "انظر إليهم -أيها الرسول- متعجبًا من أمرهم، كيف يختلقون على الله الكذب، وهو المنزَّه عن كل ما لا يليق به؟ وكفى بهذا الاختلاق ذنبًا كبيرًا كاشفًا عن فساد معتقدهم.",
+   "sentences": [
+    "Wo wọ́n – ìwọ Òjíṣẹ́ – ní ẹni tí ọ̀rọ̀ wọn ń ṣe ní kàyéfì, bí wọ́n ṣe ń dá irọ́ mọ́ Allāhu, Òun tí ó mọ́ kúrò nínú gbogbo ohun tí kò yẹ fún Un?",
+    "Irọ́ dídá yìí sì tó ní ẹ̀ṣẹ̀ ńlá tí ó ń ṣípayá ìbàjẹ́ ohun tí wọ́n gbà ní ìgbàgbọ́."
+   ],
+   "text": "Wo wọ́n – ìwọ Òjíṣẹ́ – ní ẹni tí ọ̀rọ̀ wọn ń ṣe ní kàyéfì, bí wọ́n ṣe ń dá irọ́ mọ́ Allāhu, Òun tí ó mọ́ kúrò nínú gbogbo ohun tí kò yẹ fún Un? Irọ́ dídá yìí sì tó ní ẹ̀ṣẹ̀ ńlá tí ó ń ṣípayá ìbàjẹ́ ohun tí wọ́n gbà ní ìgbàgbọ́.",
+   "backSentences": [
+    "Look at them – O Messenger – as one whose matter amazes you, how they invent lies against Allah, He who is pure of all that does not befit Him?",
+    "And this inventing of lies is enough as a great sin that uncovers the corruption of what they hold as belief."
+   ],
+   "backTranslation": "Look at them – O Messenger – as one whose matter amazes you, how they invent lies against Allah, He who is pure of all that does not befit Him? And this inventing of lies is enough as a great sin that uncovers the corruption of what they hold as belief.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:52",
+   "ar": "أولئك الذين كَثُرَ فسادهم وعمَّ ضلالهم، طردهم الله تعالى من رحمته، ومَن يطرده الله من رحمته فلن تجد له من ينصره، ويدفع عنه سوء العذاب.",
+   "sentences": [
+    "Àwọn wọ̀nyẹn ni àwọn tí ìbàjẹ́ wọn pọ̀, tí ìṣìnà wọn sì kárí, Allāhu – Ẹni gíga – ti lé wọn jìnnà sí ìkẹ́ Rẹ̀; ẹnikẹ́ni tí Allāhu bá sì lé jìnnà sí ìkẹ́ Rẹ̀, o ò níí rí ẹni tí yóò ràn án lọ́wọ́, tí yóò sì dá aburú ìyà padà fún un."
+   ],
+   "text": "Àwọn wọ̀nyẹn ni àwọn tí ìbàjẹ́ wọn pọ̀, tí ìṣìnà wọn sì kárí, Allāhu – Ẹni gíga – ti lé wọn jìnnà sí ìkẹ́ Rẹ̀; ẹnikẹ́ni tí Allāhu bá sì lé jìnnà sí ìkẹ́ Rẹ̀, o ò níí rí ẹni tí yóò ràn án lọ́wọ́, tí yóò sì dá aburú ìyà padà fún un.",
+   "backSentences": [
+    "Those are the ones whose corruption is great and whose straying is widespread, Allah – the Exalted – has driven them far from His mercy; and whomever Allah drives far from His mercy, you will not find anyone who will help him, and who will turn back the evil of the punishment from him."
+   ],
+   "backTranslation": "Those are the ones whose corruption is great and whose straying is widespread, Allah – the Exalted – has driven them far from His mercy; and whomever Allah drives far from His mercy, you will not find anyone who will help him, and who will turn back the evil of the punishment from him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:53",
+   "ar": "بل ألهم حظ من الملك، ولو أوتوه لما أعطوا أحدًا منه شيئًا، ولو كان مقدار النقرة التي تكون في ظهر النَّواة؟",
+   "sentences": [
+    "Tàbí wọ́n ní ìpín kan nínú ìjọba ni, tí ó jẹ́ pé tí wọ́n bá fún wọn ní i, wọn kò níí fún ẹnikẹ́ni ní nǹkan kan nínú rẹ̀, kódà kí ó jẹ́ òdiwọ̀n àmì ẹ̀yìn kóró èso dàbínú?"
+   ],
+   "text": "Tàbí wọ́n ní ìpín kan nínú ìjọba ni, tí ó jẹ́ pé tí wọ́n bá fún wọn ní i, wọn kò níí fún ẹnikẹ́ni ní nǹkan kan nínú rẹ̀, kódà kí ó jẹ́ òdiwọ̀n àmì ẹ̀yìn kóró èso dàbínú?",
+   "backSentences": [
+    "Or do they have a share in the kingdom, such that if they were given it, they would not give anyone anything of it, even if it were the measure of the mark on the back of a date stone?"
+   ],
+   "backTranslation": "Or do they have a share in the kingdom, such that if they were given it, they would not give anyone anything of it, even if it were the measure of the mark on the back of a date stone?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:55",
+   "ar": "فمن هؤلاء الذين أوتوا حظًّا من العلم، مَن صدَّق برسالة محمد صلى الله عليه وسلم، وعمل بشرعه، ومنهم مَن أعرض ولم يستجب لدعوته، ومنع الناس من اتباعه. وحسبكم -أيها المكذبون- نار جهنم تسعَّر بكم.",
+   "sentences": [
+    "Nínú àwọn wọ̀nyí tí wọ́n fún ní ìpín nínú ìmọ̀, ẹni tí ó gba iṣẹ́ òjíṣẹ́ Muhammad ﷺ gbọ́ ń bẹ, tí ó sì ṣiṣẹ́ pẹ̀lú òfin rẹ̀; ó sì ń bẹ nínú wọn ẹni tí ó gbúnrí, tí kò jẹ́pè ìpè rẹ̀, tí ó sì ń dí àwọn ènìyàn lọ́wọ́ láti tẹ̀lé e.",
+    "Iná Jahanamọ tí wọ́n máa fi yín ṣáná rẹ̀ sì tó yín – ẹ̀yin tí ẹ pe òdodo ní irọ́ –."
+   ],
+   "text": "Nínú àwọn wọ̀nyí tí wọ́n fún ní ìpín nínú ìmọ̀, ẹni tí ó gba iṣẹ́ òjíṣẹ́ Muhammad ﷺ gbọ́ ń bẹ, tí ó sì ṣiṣẹ́ pẹ̀lú òfin rẹ̀; ó sì ń bẹ nínú wọn ẹni tí ó gbúnrí, tí kò jẹ́pè ìpè rẹ̀, tí ó sì ń dí àwọn ènìyàn lọ́wọ́ láti tẹ̀lé e. Iná Jahanamọ tí wọ́n máa fi yín ṣáná rẹ̀ sì tó yín – ẹ̀yin tí ẹ pe òdodo ní irọ́ –.",
+   "backSentences": [
+    "Among these who were given a share of knowledge there is one who believed in the message of Muhammad ﷺ, and acted by his law; and among them there is one who turned away, who did not answer his call, and who hinders people from following him.",
+    "And the Fire of Jahannam which will be lit with you is enough for you – you who called the truth a lie –."
+   ],
+   "backTranslation": "Among these who were given a share of knowledge there is one who believed in the message of Muhammad ﷺ, and acted by his law; and among them there is one who turned away, who did not answer his call, and who hinders people from following him. And the Fire of Jahannam which will be lit with you is enough for you – you who called the truth a lie –.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:56",
+   "ar": "إن الذين جحدوا ما أنزل الله من آياته ووحي كتابه ودلائله وحججه، سوف ندخلهم نارًا يقاسون حرَّها، كلما احترقت جلودهم بدَّلْناهم جلودًا أخرى؛ ليستمر عذابهم وألمهم. إن الله تعالى كان عزيزًا لا يمتنع عليه شيء، حكيمًا في تدبيره وقضائه.",
+   "sentences": [
+    "Dájúdájú àwọn tí wọ́n tako ohun tí Allāhu sọ̀kalẹ̀ nínú àwọn āyah Rẹ̀, ìmísí Tírà Rẹ̀, àwọn àmì àti àwọn ẹ̀rí Rẹ̀, láìpẹ́ A máa mú wọn wọ inú Iná kan tí wọn yóò máa jẹ ìyà ìgbóná rẹ̀; ìgbàkígbà tí awọ ara wọn bá jóná, A óò fi awọ ara mìíràn rọ́pò rẹ̀ fún wọn;",
+    "kí ìyà wọn àti ìrora wọn lè máa bá a lọ.",
+    "Dájúdájú Allāhu – Ẹni gíga – ń jẹ́ Alágbára tí kò sí ohun tí ó lè kọ̀ fún Un, Ọlọ́gbọ́n nínú ìdarí àti ìdájọ́ Rẹ̀."
+   ],
+   "text": "Dájúdájú àwọn tí wọ́n tako ohun tí Allāhu sọ̀kalẹ̀ nínú àwọn āyah Rẹ̀, ìmísí Tírà Rẹ̀, àwọn àmì àti àwọn ẹ̀rí Rẹ̀, láìpẹ́ A máa mú wọn wọ inú Iná kan tí wọn yóò máa jẹ ìyà ìgbóná rẹ̀; ìgbàkígbà tí awọ ara wọn bá jóná, A óò fi awọ ara mìíràn rọ́pò rẹ̀ fún wọn; kí ìyà wọn àti ìrora wọn lè máa bá a lọ. Dájúdájú Allāhu – Ẹni gíga – ń jẹ́ Alágbára tí kò sí ohun tí ó lè kọ̀ fún Un, Ọlọ́gbọ́n nínú ìdarí àti ìdájọ́ Rẹ̀.",
+   "backSentences": [
+    "Surely those who opposed what Allah sent down of His verses, the revelation of His Book, His signs and His proofs, We will soon make them enter a Fire whose heat they will suffer; every time their skins are burnt, We will put other skins in their place for them;",
+    "so that their punishment and their pain may go on.",
+    "Surely Allah – the Exalted – is Mighty, nothing can refuse itself to Him, Wise in His management and His decree."
+   ],
+   "backTranslation": "Surely those who opposed what Allah sent down of His verses, the revelation of His Book, His signs and His proofs, We will soon make them enter a Fire whose heat they will suffer; every time their skins are burnt, We will put other skins in their place for them; so that their punishment and their pain may go on. Surely Allah – the Exalted – is Mighty, nothing can refuse itself to Him, Wise in His management and His decree.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:57",
+   "ar": "والذين اطمأنت قلوبهم بالإيمان بالله تعالى والتصديق برسالة رسوله محمد صلى الله عليه وسلم، واستقاموا على الطاعة، سندخلهم جنات تجري من تحتها الأنهار، ينعمون فيها أبدًا ولا يخرجون منها، ولهم فيها أزواج طهرها الله مِن كل أذى، وندخلهم ظلا كثيفًا ممتدًا في الجنة.",
+   "sentences": [
+    "Àwọn tí ọkàn wọn balẹ̀ pẹ̀lú ìgbàgbọ́ nínú Allāhu – Ẹni gíga – àti gbígba iṣẹ́ òjíṣẹ́ Òjíṣẹ́ Rẹ̀ Muhammad ﷺ gbọ́, tí wọ́n sì dúró ṣinṣin lórí ìtẹ̀lé àṣẹ, “A óò mú wọn wọ inú àwọn Ọgbà Ìdẹ̀ra kan, tí àwọn odò ń ṣàn ní ìsàlẹ̀ rẹ̀” [an-Nisā’ 4:57, ìtumọ̀ al-Ƙur’ān ti Mikail], tí wọn yóò máa jẹ ìgbádùn nínú rẹ̀ títí láéláé, tí wọn kò sì níí jáde kúrò nínú rẹ̀; àwọn ìyàwó tí Allāhu ti ṣe ní mímọ́ kúrò nínú gbogbo ẹ̀gbin ń bẹ fún wọn nínú rẹ̀, A sì máa fi wọ́n sí abẹ́ ibòji tó pọ̀, tó nà jáde nínú Ọgbà Ìdẹ̀ra."
+   ],
+   "text": "Àwọn tí ọkàn wọn balẹ̀ pẹ̀lú ìgbàgbọ́ nínú Allāhu – Ẹni gíga – àti gbígba iṣẹ́ òjíṣẹ́ Òjíṣẹ́ Rẹ̀ Muhammad ﷺ gbọ́, tí wọ́n sì dúró ṣinṣin lórí ìtẹ̀lé àṣẹ, “A óò mú wọn wọ inú àwọn Ọgbà Ìdẹ̀ra kan, tí àwọn odò ń ṣàn ní ìsàlẹ̀ rẹ̀” [an-Nisā’ 4:57, ìtumọ̀ al-Ƙur’ān ti Mikail], tí wọn yóò máa jẹ ìgbádùn nínú rẹ̀ títí láéláé, tí wọn kò sì níí jáde kúrò nínú rẹ̀; àwọn ìyàwó tí Allāhu ti ṣe ní mímọ́ kúrò nínú gbogbo ẹ̀gbin ń bẹ fún wọn nínú rẹ̀, A sì máa fi wọ́n sí abẹ́ ibòji tó pọ̀, tó nà jáde nínú Ọgbà Ìdẹ̀ra.",
+   "backSentences": [
+    "Those whose hearts are at rest with faith in Allah – the Exalted – and with believing in the message of His Messenger Muhammad ﷺ, and who stood firm upon obedience, \"We shall make them enter some Gardens of Bliss, beneath which rivers are flowing\" [4:57, translation of the meanings by Mikail], in which they will enjoy delight forever, and they will not go out of it; for them in it are wives whom Allah has made pure of all filth, and We will put them under a thick shade that stretches out in the Garden of Bliss."
+   ],
+   "backTranslation": "Those whose hearts are at rest with faith in Allah – the Exalted – and with believing in the message of His Messenger Muhammad ﷺ, and who stood firm upon obedience, \"We shall make them enter some Gardens of Bliss, beneath which rivers are flowing\" [4:57, translation of the meanings by Mikail], in which they will enjoy delight forever, and they will not go out of it; for them in it are wives whom Allah has made pure of all filth, and We will put them under a thick shade that stretches out in the Garden of Bliss.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.jannah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:57",
+     "sura": 4,
+     "aya": 57,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "A óò mú wọn wọ inú àwọn Ọgbà Ìdẹ̀ra kan, tí àwọn odò ń ṣàn ní ìsàlẹ̀ rẹ̀",
+     "ar": "سَنُدْخِلُهُمْ جَنَّاتٍ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:58",
+   "ar": "إن الله تعالى يأمركم بأداء مختلف الأمانات، التي اؤتمنتم عليها إلى أصحابها، فلا تفرطوا فيها، ويأمركم بالقضاء بين الناس بالعدل والقسط، إذا قضيتم بينهم، ونِعْمَ ما يعظكم الله به ويهديكم إليه. إن الله تعالى كان سميعًا لأقوالكم، مُطَّلعًا على سائر أعمالكم، بصيرًا بها.",
+   "sentences": [
+    "Dájúdájú Allāhu – Ẹni gíga – ń pa yín láṣẹ láti dá onírúurú àgbàfipamọ́ tí wọ́n fi lé yín lọ́wọ́ padà fún àwọn olówó wọn, kí ẹ má ṣe fi ọwọ́ yẹpẹrẹ mú un, Ó sì ń pa yín láṣẹ láti máa dájọ́ láààrin àwọn ènìyàn pẹ̀lú déédé àti òdodo nígbà tí ẹ bá ń dájọ́ láààrin wọn; ohun tí Allāhu fi ń ṣe wáàsí fún yín, tí Ó sì ń tọ́ yín sí, dára púpọ̀.",
+    "Dájúdájú Allāhu – Ẹni gíga – ń jẹ́ Olùgbọ́ ọ̀rọ̀ yín, Ẹni tí ó mọ gbogbo iṣẹ́ yín, Olùríran nípa wọn."
+   ],
+   "text": "Dájúdájú Allāhu – Ẹni gíga – ń pa yín láṣẹ láti dá onírúurú àgbàfipamọ́ tí wọ́n fi lé yín lọ́wọ́ padà fún àwọn olówó wọn, kí ẹ má ṣe fi ọwọ́ yẹpẹrẹ mú un, Ó sì ń pa yín láṣẹ láti máa dájọ́ láààrin àwọn ènìyàn pẹ̀lú déédé àti òdodo nígbà tí ẹ bá ń dájọ́ láààrin wọn; ohun tí Allāhu fi ń ṣe wáàsí fún yín, tí Ó sì ń tọ́ yín sí, dára púpọ̀. Dájúdájú Allāhu – Ẹni gíga – ń jẹ́ Olùgbọ́ ọ̀rọ̀ yín, Ẹni tí ó mọ gbogbo iṣẹ́ yín, Olùríran nípa wọn.",
+   "backSentences": [
+    "Surely Allah – the Exalted – commands you to return the various trusts that were placed in your hands to their owners, and not to treat them lightly, and He commands you to judge between people with fairness and truth when you judge between them; what Allah admonishes you with, and guides you to, is very good.",
+    "Surely Allah – the Exalted – is the Hearer of your words, the One who knows all your deeds, the Seer of them."
+   ],
+   "backTranslation": "Surely Allah – the Exalted – commands you to return the various trusts that were placed in your hands to their owners, and not to treat them lightly, and He commands you to judge between people with fairness and truth when you judge between them; what Allah admonishes you with, and guides you to, is very good. Surely Allah – the Exalted – is the Hearer of your words, the One who knows all your deeds, the Seer of them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:62",
+   "ar": "فكيف يكون حال أولئك المناففين، إذا حلَّت بهم مصيبة بسبب ما اقترفوه بأيديهم، ثم جاؤوك -أيها الرسول- يعتذرون، ويؤكدون لك أنهم ما قصدوا بأعمالهم تلك إلا الإحسان والتوفيق بين الخصوم؟",
+   "sentences": [
+    "Báwo ni ọ̀rọ̀ àwọn mùnááfìkí wọ̀nyẹn yóò ti rí, nígbà tí àdánwò kan bá kàn wọ́n nítorí ohun tí ọwọ́ wọn ṣe, lẹ́yìn náà tí wọ́n wá bá ọ – ìwọ Òjíṣẹ́ – tí wọ́n ń mú àwáwí wá, tí wọ́n sì ń fi rinlẹ̀ fún ọ pé àwọn kò gbèrò kiní kan pẹ̀lú àwọn iṣẹ́ wọn yẹn bí kò ṣe ṣíṣe dáadáa àti ìrẹ́pọ̀ láààrin àwọn oníjà?"
+   ],
+   "text": "Báwo ni ọ̀rọ̀ àwọn mùnááfìkí wọ̀nyẹn yóò ti rí, nígbà tí àdánwò kan bá kàn wọ́n nítorí ohun tí ọwọ́ wọn ṣe, lẹ́yìn náà tí wọ́n wá bá ọ – ìwọ Òjíṣẹ́ – tí wọ́n ń mú àwáwí wá, tí wọ́n sì ń fi rinlẹ̀ fún ọ pé àwọn kò gbèrò kiní kan pẹ̀lú àwọn iṣẹ́ wọn yẹn bí kò ṣe ṣíṣe dáadáa àti ìrẹ́pọ̀ láààrin àwọn oníjà?",
+   "backSentences": [
+    "How will the matter of those hypocrites be, when an affliction strikes them because of what their hands did, then they come to you – O Messenger – bringing excuses, and affirming to you that they intended nothing by those deeds of theirs but doing good and reconciliation between the disputing parties?"
+   ],
+   "backTranslation": "How will the matter of those hypocrites be, when an affliction strikes them because of what their hands did, then they come to you – O Messenger – bringing excuses, and affirming to you that they intended nothing by those deeds of theirs but doing good and reconciliation between the disputing parties?",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
