@@ -280,8 +280,8 @@ struct MWPageRecord {
     var pages: Int
     var page: Int
     var url: String
-    /// Each fragment of the page: its block's part and its text.
-    var fragments: [(part: String, text: String)]
+    /// Each fragment of the page: its block, the block's part, and its text.
+    var fragments: [(block: Int, part: String, text: String)]
     /// Every block whole, to check the pages leave nothing out and repeat nothing.
     var blocks: [(part: String, text: String)]
 }
@@ -443,7 +443,7 @@ struct MWPagedRegion: View {
             let state = laid.state
             let frags = laid.page
             let _ = recorder?(MWPageRecord(kind: kind, family: family, pages: state.count, page: state.current, url: state.url,
-                                           fragments: frags.map { (blocks[$0.block].part, MWPaginate.text(blocks[$0.block], $0.range)) },
+                                           fragments: frags.map { ($0.block, blocks[$0.block].part, MWPaginate.text(blocks[$0.block], $0.range)) },
                                            blocks: blocks.map { ($0.part, $0.text) }))
             VStack(spacing: 0) {
                 if top > 0 { topView(state).frame(height: top) }

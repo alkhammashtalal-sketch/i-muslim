@@ -16,10 +16,10 @@ export type WidgetAdhkar = { order: string[]; cats: WidgetAdhkarCat[]; countLabe
 /** The order the reader set in the widget (ids joined by commas in the App Group), kept on the device. */
 export const ADHKAR_ORDER_KEY = 'muslim.adhkarWidget.order.v1'
 
-/** «{n} مرات» for the screen reader (the widget shows «×٣»): Arabic in Arabic, English elsewhere until translated
+/** «عدد المرات: {n}» for the screen reader (the widget shows «×٣»): Arabic in Arabic, English elsewhere until translated
  *  (relay/w1/0072-review-queue/add247-widget-strings.json; never Arabic outside it). */
 export const ADHKAR_WIDGET_STRINGS: Partial<Record<Lang, { countLabel: string }>> & { ar: { countLabel: string }; en: { countLabel: string } } = {
-  ar: { countLabel: '{n} مرات' },
+  ar: { countLabel: 'عدد المرات: {n}' },
   en: { countLabel: '{n} times' },
 }
 
