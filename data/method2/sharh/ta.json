@@ -14065,6 +14065,439 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4232:sharh",
+   "hadith": "4232",
+   "field": "sharh",
+   "ar": "يخبر حذيفة رضي الله عنه أنه يُؤتى برجل من عباد الله تعالى يوم القيامة آتاه الله مالًا، فيسأله ربه عن ماله: ماذا عمل به ؟ قال: أي حذيفة رضي الله عنه : \"ولَا يَكْتُمُونَ اللهَ حَدِيثًا\" أي: لا يستطيعون إخفاء شيء عن الله تعالى يوم القيامة، كما قال تعالى: (يوم تشهد عليهم ألسنتهم وأيديهم وأرجلهم بما كانوا يعملون). \"قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس\" أي: أعَامل الناس بالبيوع والمداينة وكان مما اتصفت به من أخلاق: الجواز، ثم فسره بقوله: \"فكنت أَتَيَسَّرُ على المُوسِرِ\" أي: أُسَهِّل عليه وأقبل منه ما جاء مع نقص يسير. \"وأنْظِر المُعْسِر\" أي: أصبر على المُعْسِر، فلا أطالبه وأفسح له في الأجل. فقال الله تعالى: \"أنا أحَقُّ بِذَا مِنك\" أي: فما دمت قد تجاوزت عن عبادي وتخلقت بخلقي، فنحن أحق بالتجاوز والعفو عنك. \"تَجَاوزُوا عن عَبْدِي\"\nأي: عفا الله عنه، وغَفَر له ما كان من سيئاته، بسبب عفوه وسماحته وحسن معاملته لعباد الله تعالى، وهل جزاء الإحسان إلا الإحسان. \"فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم .\" والمعنى: أنهما سمعا ما حدث به حذيفة رضي الله عنه من النبي صلى الله عليه وسلم كما حدث به حذيفة رضي الله عنه من غير زيادة ولا نقص.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4232",
+   "sentences": [
+    "அல்லாஹ் செல்வத்தை வழங்கிய, உயர்ந்தவனான அல்லாஹ்வின் அடியார்களில் ஒருவர் மறுமை நாளில் கொண்டுவரப்படுவார், அவருடைய இறைவன் அவருடைய செல்வத்தைப் பற்றி: அதைக் கொண்டு அவர் என்ன செய்தார்? என்று அவரிடம் கேட்பான் என்று ஹுதைஃபா ரழியல்லாஹு அன்ஹு அவர்கள் அறிவிக்கிறார்கள்.",
+    "ஹுதைஃபா ரழியல்லாஹு அன்ஹு அவர்கள் கூறினார்கள்: «ولَا يَكْتُمُونَ اللهَ حَدِيثًا»; அதாவது: மறுமை நாளில் உயர்ந்தவனான அல்லாஹ்விடமிருந்து எதையும் அவர்களால் மறைக்க முடியாது; உயர்ந்தவனான அல்லாஹ் கூறியது போல: \"அவர்களுக்கு எதிராக அவர்களது நாவுகளும் அவர்களது கரங்களும் அவர்களது கால்களும் அவர்கள் செய்து கொண்டிருந்த செயலுக்கு சாட்சி பகரும் நாளில் (அந்த தண்டனையை அவர்கள் அடைவார்கள்).\" [24:24].",
+    "அந்த மனிதர்: «قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس»; அதாவது: வியாபாரம் மற்றும் கடன் மூலம் நான் மக்களுடன் பரிவர்த்தனை செய்து வந்தேன்; நான் கொண்டிருந்த குணங்களில் ஒன்று விட்டுக்கொடுத்தல்; பிறகு அவர் இவ்வாறு கூறி அதை விளக்கினார்: «فكنت أَتَيَسَّرُ على المُوسِرِ»; அதாவது: நான் அவருக்கு எளிதாக்குவேன், சிறிய குறைவுடன் இருந்தாலும் அவர் கொண்டு வந்ததை அவரிடமிருந்து ஏற்றுக்கொள்வேன்.",
+    "அவர் மேலும் கூறினார்: «وأنْظِر المُعْسِر»; அதாவது: சிரமத்தில் இருப்பவரிடம் நான் பொறுமையாக இருப்பேன், அவரை நெருக்கமாட்டேன், அவருக்குத் தவணையை நீட்டிக் கொடுப்பேன்.",
+    "அப்போது உயர்ந்தவனான அல்லாஹ் கூறினான்: «أنا أحَقُّ بِذَا مِنك»; அதாவது: நீர் என் அடியார்களுக்கு விட்டுக்கொடுத்து, என் பண்பைக் கொண்டிருந்ததால், உமக்கு விட்டுக்கொடுக்கவும் மன்னிக்கவும் நாமே அதிகத் தகுதியுடையவர்கள்.",
+    "அல்லாஹ் கூறினான்: «تَجَاوزُوا عن عَبْدِي»",
+    "அதாவது: அல்லாஹ் அவரை மன்னித்து, அவருடைய தீமைகளில் இருந்தவற்றை அவருக்குப் பொறுத்தருளினான்; உயர்ந்தவனான அல்லாஹ்வின் அடியார்களிடம் அவர் கொண்டிருந்த மன்னிப்பு, தாராள மனப்பான்மை, நல்ல நடத்தை ஆகியவற்றின் காரணமாக; \"(உலகில் அல்லாஹ்வை பயந்தவர் செய்த) நல்லதுக்குக் கூலி (மறுமையில் அல்லாஹ் அவருக்கு கொடுக்கின்ற சொர்க்கம் என்ற) நல்லதைத் தவிர வேறு உண்டா?\" [55:60].",
+    "«فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم». இதன் பொருள்: ஹுதைஃபா ரழியல்லாஹு அன்ஹு அவர்கள் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடமிருந்து அறிவித்ததை, ஹுதைஃபா ரழியல்லாஹு அன்ஹு அவர்கள் அறிவித்தது போலவே, கூட்டலோ குறைத்தலோ இன்றி அவர்கள் இருவரும் செவியுற்றார்கள் என்பதாகும்."
+   ],
+   "breaks": [
+    0,
+    6
+   ],
+   "text": "அல்லாஹ் செல்வத்தை வழங்கிய, உயர்ந்தவனான அல்லாஹ்வின் அடியார்களில் ஒருவர் மறுமை நாளில் கொண்டுவரப்படுவார், அவருடைய இறைவன் அவருடைய செல்வத்தைப் பற்றி: அதைக் கொண்டு அவர் என்ன செய்தார்? என்று அவரிடம் கேட்பான் என்று ஹுதைஃபா ரழியல்லாஹு அன்ஹு அவர்கள் அறிவிக்கிறார்கள். ஹுதைஃபா ரழியல்லாஹு அன்ஹு அவர்கள் கூறினார்கள்: «ولَا يَكْتُمُونَ اللهَ حَدِيثًا»; அதாவது: மறுமை நாளில் உயர்ந்தவனான அல்லாஹ்விடமிருந்து எதையும் அவர்களால் மறைக்க முடியாது; உயர்ந்தவனான அல்லாஹ் கூறியது போல: \"அவர்களுக்கு எதிராக அவர்களது நாவுகளும் அவர்களது கரங்களும் அவர்களது கால்களும் அவர்கள் செய்து கொண்டிருந்த செயலுக்கு சாட்சி பகரும் நாளில் (அந்த தண்டனையை அவர்கள் அடைவார்கள்).\" [24:24]. அந்த மனிதர்: «قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس»; அதாவது: வியாபாரம் மற்றும் கடன் மூலம் நான் மக்களுடன் பரிவர்த்தனை செய்து வந்தேன்; நான் கொண்டிருந்த குணங்களில் ஒன்று விட்டுக்கொடுத்தல்; பிறகு அவர் இவ்வாறு கூறி அதை விளக்கினார்: «فكنت أَتَيَسَّرُ على المُوسِرِ»; அதாவது: நான் அவருக்கு எளிதாக்குவேன், சிறிய குறைவுடன் இருந்தாலும் அவர் கொண்டு வந்ததை அவரிடமிருந்து ஏற்றுக்கொள்வேன். அவர் மேலும் கூறினார்: «وأنْظِر المُعْسِر»; அதாவது: சிரமத்தில் இருப்பவரிடம் நான் பொறுமையாக இருப்பேன், அவரை நெருக்கமாட்டேன், அவருக்குத் தவணையை நீட்டிக் கொடுப்பேன். அப்போது உயர்ந்தவனான அல்லாஹ் கூறினான்: «أنا أحَقُّ بِذَا مِنك»; அதாவது: நீர் என் அடியார்களுக்கு விட்டுக்கொடுத்து, என் பண்பைக் கொண்டிருந்ததால், உமக்கு விட்டுக்கொடுக்கவும் மன்னிக்கவும் நாமே அதிகத் தகுதியுடையவர்கள். அல்லாஹ் கூறினான்: «تَجَاوزُوا عن عَبْدِي»\n\nஅதாவது: அல்லாஹ் அவரை மன்னித்து, அவருடைய தீமைகளில் இருந்தவற்றை அவருக்குப் பொறுத்தருளினான்; உயர்ந்தவனான அல்லாஹ்வின் அடியார்களிடம் அவர் கொண்டிருந்த மன்னிப்பு, தாராள மனப்பான்மை, நல்ல நடத்தை ஆகியவற்றின் காரணமாக; \"(உலகில் அல்லாஹ்வை பயந்தவர் செய்த) நல்லதுக்குக் கூலி (மறுமையில் அல்லாஹ் அவருக்கு கொடுக்கின்ற சொர்க்கம் என்ற) நல்லதைத் தவிர வேறு உண்டா?\" [55:60]. «فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم». இதன் பொருள்: ஹுதைஃபா ரழியல்லாஹு அன்ஹு அவர்கள் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடமிருந்து அறிவித்ததை, ஹுதைஃபா ரழியல்லாஹு அன்ஹு அவர்கள் அறிவித்தது போலவே, கூட்டலோ குறைத்தலோ இன்றி அவர்கள் இருவரும் செவியுற்றார்கள் என்பதாகும்.",
+   "backSentences": [
+    "Hudhayfah, may Allah be pleased with him, tells that on the Day of Resurrection a man from among the servants of Allah the Exalted, to whom Allah had given wealth, will be brought, and his Lord will ask him about his wealth: what did he do with it?",
+    "Hudhayfah, may Allah be pleased with him, said: «ولَا يَكْتُمُونَ اللهَ حَدِيثًا», that is: they cannot hide anything from Allah the Exalted on the Day of Resurrection, as the Exalted said: \"On the day their tongues, their hands and their feet bear witness against them about what they used to do.\" [24:24].",
+    "The man: «قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس», that is: I dealt with people by buying, selling and lending, and among the traits I was known by was leniency; then he explained it by saying: «فكنت أَتَيَسَّرُ على المُوسِرِ», that is: I made things easy for him and accepted from him what he brought even with a small shortfall.",
+    "He added: «وأنْظِر المُعْسِر», that is: I am patient with the one in hardship, I do not press him, and I extend his term.",
+    "Then Allah the Exalted said: «أنا أحَقُّ بِذَا مِنك», that is: since you pardoned My servants and took on My trait, We are more entitled to pardon and forgive you.",
+    "Allah said: «تَجَاوزُوا عن عَبْدِي»",
+    "That is: Allah pardoned him and forgave him the bad deeds he had, because of his pardoning, his leniency and his good dealing with the servants of Allah the Exalted, and \"Is the reward for good anything but good?\" [55:60].",
+    "«فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم». The meaning is: the two of them heard what Hudhayfah, may Allah be pleased with him, narrated from the Prophet, peace and blessings of Allah be upon him, just as Hudhayfah, may Allah be pleased with him, narrated it, without addition or omission."
+   ],
+   "backTranslation": "Hudhayfah, may Allah be pleased with him, tells that on the Day of Resurrection a man from among the servants of Allah the Exalted, to whom Allah had given wealth, will be brought, and his Lord will ask him about his wealth: what did he do with it? Hudhayfah, may Allah be pleased with him, said: «ولَا يَكْتُمُونَ اللهَ حَدِيثًا», that is: they cannot hide anything from Allah the Exalted on the Day of Resurrection, as the Exalted said: \"On the day their tongues, their hands and their feet bear witness against them about what they used to do.\" [24:24]. The man: «قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس», that is: I dealt with people by buying, selling and lending, and among the traits I was known by was leniency; then he explained it by saying: «فكنت أَتَيَسَّرُ على المُوسِرِ», that is: I made things easy for him and accepted from him what he brought even with a small shortfall. He added: «وأنْظِر المُعْسِر», that is: I am patient with the one in hardship, I do not press him, and I extend his term. Then Allah the Exalted said: «أنا أحَقُّ بِذَا مِنك», that is: since you pardoned My servants and took on My trait, We are more entitled to pardon and forgive you. Allah said: «تَجَاوزُوا عن عَبْدِي» That is: Allah pardoned him and forgave him the bad deeds he had, because of his pardoning, his leniency and his good dealing with the servants of Allah the Exalted, and \"Is the reward for good anything but good?\" [55:60]. «فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم». The meaning is: the two of them heard what Hudhayfah, may Allah be pleased with him, narrated from the Prophet, peace and blessings of Allah be upon him, just as Hudhayfah, may Allah be pleased with him, narrated it, without addition or omission.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.qiyamah",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "ولَا يَكْتُمُونَ اللهَ حَدِيثًا",
+    "قال: يا رَبِّ آتَيْتَنِي مَالَك، فكنت أُبَايعُ الناس",
+    "فكنت أَتَيَسَّرُ على المُوسِرِ",
+    "وأنْظِر المُعْسِر",
+    "أنا أحَقُّ بِذَا مِنك",
+    "تَجَاوزُوا عن عَبْدِي",
+    "فقال عُقْبَة بن عَامر، وأبو مسعود الأنصاري رضي الله عنهما : هكذا سَمِعْنَاه من فِيِّ رسول الله صلى الله عليه وسلم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "يوم تشهد عليهم ألسنتهم وأيديهم وأرجلهم بما كانوا يعملون",
+     "sura": 24,
+     "aya": 24,
+     "whole": true,
+     "sourceKey": "tamil_omar",
+     "text": "அவர்களுக்கு எதிராக அவர்களது நாவுகளும் அவர்களது கரங்களும் அவர்களது கால்களும் அவர்கள் செய்து கொண்டிருந்த செயலுக்கு சாட்சி பகரும் நாளில் (அந்த தண்டனையை அவர்கள் அடைவார்கள்)."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4233:sharh",
+   "hadith": "4233",
+   "field": "sharh",
+   "ar": "شَبّه النبي صلى الله عليه وسلم متعجبًا من ينتفع بما جاء به من الدلالة والطريق الذي يوصل للمطلوب، والعلم الشرعي بالأرض التي ينزل عليها المطر الكثير؛ فكانت أقسامًا ثلاثة: \n\nأولها: أرض نقية طيبة، تقبل ماء الأمطار، فتنبت النبات الكثير رطبًا ويابسًا، فانتفع الناس بها. \n\nوثانيها: أرض ممسكة للماء لكنها لا تنبت زرعًا، فهي تحفظ الماء لينتفع به الناس؛ فيشربون ويسقون مواشيهم وزروعهم. \n\nوثالثها: أرض مستوية ملساء لا تمسك ماء ولا تنبت زرعًا، فهي لم تنتفع بذلك الماء في نفسها، ولم ينتفع الناس منها. \n\nفكذا السامعين لما بُعث به النبي صلى الله عليه وسلم من العلم والهدى. \n\nفالأول: العالم المتفقه في دين الله، العامل بعلمه، المعلم لغيره؛ فهو بمنزلة الأرض الطيبة شربت فانتفعت في نفسها، وأنبتت فنفعت غيرها. \n\nوالثاني: الحافظ للعلم لكن ليس له فهم واستنباط، فهو جامع للعلم، مستغرق لزمانه في ذلك، غير أنه لم يعمل بنوافله، أو لم يفقه ما جمع؛ فهو أداة لغيره، وهو بمنزلة الأرض التي يستقر فيها الماء فينتفع الناس به. \n\nوالثالث: من يسمع العلم فلا يحفظه، ولا يعمل به، ولا ينقله لغيره؛ فهو بمنزلة الأرض السبخة أو الملساء التي لا نبات فيها ولا تقبل الماء أو تفسده على غيرها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4233",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் வியப்புடன், தாம் கொண்டு வந்த நேர்வழி, அதாவது நாடியதை அடையச் செய்யும் பாதை, மற்றும் மார்க்க அறிவு ஆகியவற்றால் பயனடைபவரை, அதிக மழை பொழியும் நிலத்திற்கு உவமையாக்கினார்கள்;",
+    "அது மூன்று வகைகளாக இருந்தது:",
+    "முதலாவது: தூய்மையான நல்ல நிலம், அது மழை நீரை ஏற்றுக்கொண்டு, பசுமையானதும் உலர்ந்ததுமான அதிகமான தாவரங்களை முளைப்பிக்கிறது; மக்கள் அதன் மூலம் பயனடைந்தனர்.",
+    "இரண்டாவது: நீரைத் தேக்கி வைக்கும், ஆனால் பயிர்களை முளைப்பிக்காத நிலம்; மக்கள் பயனடைவதற்காக அது நீரைப் பாதுகாக்கிறது;",
+    "அவர்கள் அருந்துகிறார்கள், தங்கள் கால்நடைகளுக்கும் பயிர்களுக்கும் நீர் புகட்டுகிறார்கள்.",
+    "மூன்றாவது: «لا تمسك ماء ولا تنبت» பயிர்களை என்ற சமமான வழுவழுப்பான நிலம்; அது அந்த நீரால் தானும் பயனடையவில்லை, மக்களும் அதிலிருந்து பயனடையவில்லை.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் எந்த அறிவுடனும் நேர்வழியுடனும் அனுப்பப்பட்டார்களோ அதைச் செவியுறுபவர்களும் இவ்வாறே.",
+    "முதலாமவர்: அல்லாஹ்வின் மார்க்கத்தில் விளக்கம் பெற்ற, தம் அறிவின்படி செயல்படுகின்ற, பிறருக்குக் கற்பிக்கின்ற அறிஞர்;",
+    "அவர் நீரை அருந்தித் தானும் பயனடைந்து, தாவரங்களை முளைப்பித்துப் பிறருக்கும் பயனளித்த நல்ல நிலத்தைப் போன்றவர்.",
+    "இரண்டாமவர்: அறிவை மனனம் செய்தவர், ஆனால் அவருக்கு விளக்கமும் சட்டங்களைப் பெறும் திறனும் இல்லை; அவர் அறிவைச் சேகரிப்பவர், அதில் தம் காலத்தைச் செலவிடுபவர்; எனினும் அதன் உபரியான அமல்களின்படி அவர் செயல்படவில்லை, அல்லது தாம் சேகரித்ததை அவர் விளங்கவில்லை;",
+    "அவர் பிறருக்கு ஒரு கருவி; நீர் தேங்கி நின்று மக்கள் அதனால் பயனடையும் நிலத்தைப் போன்றவர்.",
+    "மூன்றாமவர்: அறிவைச் செவியுற்று, அதை மனனம் செய்யாமலும், அதன்படி செயல்படாமலும், பிறருக்கு எடுத்துச் சொல்லாமலும் இருப்பவர்;",
+    "அவர் தாவரம் இல்லாத, நீரை ஏற்காத அல்லது பிறருக்கு அதைக் கெடுத்துவிடும் உவர் நிலம் அல்லது வழுவழுப்பான நிலத்தைப் போன்றவர்."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    11
+   ],
+   "text": "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் வியப்புடன், தாம் கொண்டு வந்த நேர்வழி, அதாவது நாடியதை அடையச் செய்யும் பாதை, மற்றும் மார்க்க அறிவு ஆகியவற்றால் பயனடைபவரை, அதிக மழை பொழியும் நிலத்திற்கு உவமையாக்கினார்கள்; அது மூன்று வகைகளாக இருந்தது:\n\nமுதலாவது: தூய்மையான நல்ல நிலம், அது மழை நீரை ஏற்றுக்கொண்டு, பசுமையானதும் உலர்ந்ததுமான அதிகமான தாவரங்களை முளைப்பிக்கிறது; மக்கள் அதன் மூலம் பயனடைந்தனர்.\n\nஇரண்டாவது: நீரைத் தேக்கி வைக்கும், ஆனால் பயிர்களை முளைப்பிக்காத நிலம்; மக்கள் பயனடைவதற்காக அது நீரைப் பாதுகாக்கிறது; அவர்கள் அருந்துகிறார்கள், தங்கள் கால்நடைகளுக்கும் பயிர்களுக்கும் நீர் புகட்டுகிறார்கள்.\n\nமூன்றாவது: «لا تمسك ماء ولا تنبت» பயிர்களை என்ற சமமான வழுவழுப்பான நிலம்; அது அந்த நீரால் தானும் பயனடையவில்லை, மக்களும் அதிலிருந்து பயனடையவில்லை.\n\nநபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் எந்த அறிவுடனும் நேர்வழியுடனும் அனுப்பப்பட்டார்களோ அதைச் செவியுறுபவர்களும் இவ்வாறே.\n\nமுதலாமவர்: அல்லாஹ்வின் மார்க்கத்தில் விளக்கம் பெற்ற, தம் அறிவின்படி செயல்படுகின்ற, பிறருக்குக் கற்பிக்கின்ற அறிஞர்; அவர் நீரை அருந்தித் தானும் பயனடைந்து, தாவரங்களை முளைப்பித்துப் பிறருக்கும் பயனளித்த நல்ல நிலத்தைப் போன்றவர்.\n\nஇரண்டாமவர்: அறிவை மனனம் செய்தவர், ஆனால் அவருக்கு விளக்கமும் சட்டங்களைப் பெறும் திறனும் இல்லை; அவர் அறிவைச் சேகரிப்பவர், அதில் தம் காலத்தைச் செலவிடுபவர்; எனினும் அதன் உபரியான அமல்களின்படி அவர் செயல்படவில்லை, அல்லது தாம் சேகரித்ததை அவர் விளங்கவில்லை; அவர் பிறருக்கு ஒரு கருவி; நீர் தேங்கி நின்று மக்கள் அதனால் பயனடையும் நிலத்தைப் போன்றவர்.\n\nமூன்றாமவர்: அறிவைச் செவியுற்று, அதை மனனம் செய்யாமலும், அதன்படி செயல்படாமலும், பிறருக்கு எடுத்துச் சொல்லாமலும் இருப்பவர்; அவர் தாவரம் இல்லாத, நீரை ஏற்காத அல்லது பிறருக்கு அதைக் கெடுத்துவிடும் உவர் நிலம் அல்லது வழுவழுப்பான நிலத்தைப் போன்றவர்.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, in wonder, likened the one who benefits from what he brought of guidance, the path that leads to what is sought, and of religious knowledge, to the land on which much rain falls;",
+    "and it was of three kinds:",
+    "The first: pure good land, which accepts the rainwater and grows much vegetation, fresh and dry, and people benefited from it.",
+    "The second: land that holds the water but does not grow crops; it keeps the water so that people benefit from it;",
+    "they drink and water their livestock and their crops.",
+    "The third: level smooth land that «لا تمسك ماء ولا تنبت» crops; it did not benefit from that water itself, and people did not benefit from it.",
+    "So too are those who hear the knowledge and guidance with which the Prophet, peace and blessings of Allah be upon him, was sent.",
+    "The first: the scholar with understanding in the religion of Allah, who acts on his knowledge and teaches others;",
+    "he is like the good land that drank and benefited itself, and grew plants and benefited others.",
+    "The second: the one who memorises knowledge but has no understanding or deduction; he gathers knowledge and spends his time in that, except that he does not act on its voluntary parts, or does not understand what he gathered;",
+    "he is a tool for others, and he is like the land in which water settles and people benefit from it.",
+    "The third: the one who hears knowledge but does not memorise it, nor act on it, nor pass it on to others;",
+    "he is like salty or smooth land in which there is no plant, which does not accept water or spoils it for others."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, in wonder, likened the one who benefits from what he brought of guidance, the path that leads to what is sought, and of religious knowledge, to the land on which much rain falls; and it was of three kinds: The first: pure good land, which accepts the rainwater and grows much vegetation, fresh and dry, and people benefited from it. The second: land that holds the water but does not grow crops; it keeps the water so that people benefit from it; they drink and water their livestock and their crops. The third: level smooth land that «لا تمسك ماء ولا تنبت» crops; it did not benefit from that water itself, and people did not benefit from it. So too are those who hear the knowledge and guidance with which the Prophet, peace and blessings of Allah be upon him, was sent. The first: the scholar with understanding in the religion of Allah, who acts on his knowledge and teaches others; he is like the good land that drank and benefited itself, and grew plants and benefited others. The second: the one who memorises knowledge but has no understanding or deduction; he gathers knowledge and spends his time in that, except that he does not act on its voluntary parts, or does not understand what he gathered; he is a tool for others, and he is like the land in which water settles and people benefit from it. The third: the one who hears knowledge but does not memorise it, nor act on it, nor pass it on to others; he is like salty or smooth land in which there is no plant, which does not accept water or spoils it for others.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا تمسك ماء ولا تنبت"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا تمسك ماء ولا تنبت",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4233:benefits",
+   "hadith": "4233",
+   "field": "benefits",
+   "ar": [
+    "بيان فضل طلب العلم وتعليمه، والتحذير من الإعراض عنهما.",
+    "ضرب الأمثال لتقريب المعاني للناس.",
+    "قال القرطبي: فكما أن الغيث يحيي البلد الميت فكذا علوم الدين تحيي القلب الميت، ثم شبه السامعين له بالأرض المختلفة التي ينزل بها الغيث.",
+    "الناس في الأخذ بالعلم الشرعي مراتب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4233",
+   "sentences": [
+    "கல்வியைத் தேடுவது மற்றும் கற்பிப்பதன் சிறப்பைத் தெளிவுபடுத்துதல், அவ்விரண்டையும் புறக்கணிப்பதை எச்சரித்தல்.",
+    "மக்களுக்குக் கருத்துகளை நெருக்கமாக்க உவமைகளைக் கூறுதல்.",
+    "அல்குர்துபீ கூறினார்: மழை இறந்த பூமிக்கு உயிரூட்டுவது போல, மார்க்க அறிவுகள் இறந்த உள்ளத்திற்கு உயிரூட்டுகின்றன; பிறகு அதைச் செவியுறுபவர்களை மழை பொழியும் வெவ்வேறு நிலங்களுக்கு உவமையாக்கினார்கள்.",
+    "மார்க்க அறிவைப் பெறுவதில் மக்கள் பல படித்தரங்களில் உள்ளனர்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "கல்வியைத் தேடுவது மற்றும் கற்பிப்பதன் சிறப்பைத் தெளிவுபடுத்துதல், அவ்விரண்டையும் புறக்கணிப்பதை எச்சரித்தல்.",
+    "மக்களுக்குக் கருத்துகளை நெருக்கமாக்க உவமைகளைக் கூறுதல்.",
+    "அல்குர்துபீ கூறினார்: மழை இறந்த பூமிக்கு உயிரூட்டுவது போல, மார்க்க அறிவுகள் இறந்த உள்ளத்திற்கு உயிரூட்டுகின்றன; பிறகு அதைச் செவியுறுபவர்களை மழை பொழியும் வெவ்வேறு நிலங்களுக்கு உவமையாக்கினார்கள்.",
+    "மார்க்க அறிவைப் பெறுவதில் மக்கள் பல படித்தரங்களில் உள்ளனர்."
+   ],
+   "backSentences": [
+    "Showing the virtue of seeking knowledge and teaching it, and the warning against turning away from them.",
+    "Giving examples to bring meanings near to people.",
+    "Al-Qurtubi said: Just as rain revives the dead land, so the sciences of religion revive the dead heart; then he likened those who hear it to the different lands on which the rain falls.",
+    "People are of ranks in taking up religious knowledge."
+   ],
+   "backTranslation": "Showing the virtue of seeking knowledge and teaching it, and the warning against turning away from them. Giving examples to bring meanings near to people. Al-Qurtubi said: Just as rain revives the dead land, so the sciences of religion revive the dead heart; then he likened those who hear it to the different lands on which the rain falls. People are of ranks in taking up religious knowledge.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4235:sharh",
+   "hadith": "4235",
+   "field": "sharh",
+   "ar": "احترق بيت بالمدينة في الليل، فبلغ ذلك النبيَّ صلى الله عليه وسلم فأخبرهم بأن هذه النار عدو لأهلها إذا لم يتحرزوا من شر لهيبها وإحراقها، ثم أمرهم -عليه الصلاة والسلام- بإطفائها قبل النوم دفعاً لشرها من الاشتعال والحريق ونحو ذلك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4235",
+   "sentences": [
+    "«احترق بيت بالمدينة» இரவில்; அது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுக்கு எட்டியது; அதன் தீப்பிழம்பு மற்றும் எரித்தலின் தீங்கிலிருந்து அவர்கள் எச்சரிக்கையாக இல்லாவிட்டால் «هذه النار عدو» அதன் உரிமையாளர்களுக்கு என்று அவர்களுக்கு அறிவித்தார்கள்; பிறகு அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம், பற்றி எரிதல், தீ விபத்து போன்ற அதன் தீங்கைத் தடுப்பதற்காக உறங்குவதற்கு முன் அதை அணைக்குமாறு அவர்களுக்குக் கட்டளையிட்டார்கள்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«احترق بيت بالمدينة» இரவில்; அது நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுக்கு எட்டியது; அதன் தீப்பிழம்பு மற்றும் எரித்தலின் தீங்கிலிருந்து அவர்கள் எச்சரிக்கையாக இல்லாவிட்டால் «هذه النار عدو» அதன் உரிமையாளர்களுக்கு என்று அவர்களுக்கு அறிவித்தார்கள்; பிறகு அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம், பற்றி எரிதல், தீ விபத்து போன்ற அதன் தீங்கைத் தடுப்பதற்காக உறங்குவதற்கு முன் அதை அணைக்குமாறு அவர்களுக்குக் கட்டளையிட்டார்கள்.",
+   "backSentences": [
+    "«احترق بيت بالمدينة» at night, and that reached the Prophet, peace and blessings of Allah be upon him, and he told them that «هذه النار عدو» to its people if they do not guard against the evil of its flame and its burning; then he, peace and blessings of Allah be upon him, commanded them to put it out before sleep, to ward off its evil of blazing, burning and the like."
+   ],
+   "backTranslation": "«احترق بيت بالمدينة» at night, and that reached the Prophet, peace and blessings of Allah be upon him, and he told them that «هذه النار عدو» to its people if they do not guard against the evil of its flame and its burning; then he, peace and blessings of Allah be upon him, commanded them to put it out before sleep, to ward off its evil of blazing, burning and the like.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "احترق بيت بالمدينة",
+    "هذه النار عدو"
+   ],
+   "keptMore": [
+    {
+     "ar": "احترق بيت بالمدينة",
+     "why": "sentence"
+    },
+    {
+     "ar": "هذه النار عدو",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام», given as the blessing formula «ஸல்லல்லாஹு அலைஹி வஸல்லம்», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4235:benefits",
+   "hadith": "4235",
+   "field": "benefits",
+   "ar": [
+    "لزوم إطفاء النار قبل النوم.",
+    "حرص رسول الله -صلى الله عليه وسلم- على أمته في أمور الدنيا والآخرة.",
+    "يدخل في معنى النار إطفاء قارورات الغاز وقواطع الكهرباء ونحوها، حتى يؤمن شرها من الحريق والاختناق."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4235",
+   "sentences": [
+    "உறங்குவதற்கு முன் நெருப்பை அணைப்பது அவசியமாகும்.",
+    "இவ்வுலக மற்றும் மறுமை விவகாரங்களில் தம் உம்மத்தின் மீது அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் கொண்டிருந்த அக்கறை.",
+    "எரிவாயு உருளைகள், மின்சார சுவிட்சுகள் போன்றவற்றை அணைப்பதும் நெருப்பு என்பதன் கருத்தில் அடங்கும்; தீ விபத்து மற்றும் மூச்சுத்திணறல் ஆகிய அவற்றின் தீங்கிலிருந்து பாதுகாப்புப் பெறுவதற்காக."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "உறங்குவதற்கு முன் நெருப்பை அணைப்பது அவசியமாகும்.",
+    "இவ்வுலக மற்றும் மறுமை விவகாரங்களில் தம் உம்மத்தின் மீது அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் கொண்டிருந்த அக்கறை.",
+    "எரிவாயு உருளைகள், மின்சார சுவிட்சுகள் போன்றவற்றை அணைப்பதும் நெருப்பு என்பதன் கருத்தில் அடங்கும்; தீ விபத்து மற்றும் மூச்சுத்திணறல் ஆகிய அவற்றின் தீங்கிலிருந்து பாதுகாப்புப் பெறுவதற்காக."
+   ],
+   "backSentences": [
+    "The necessity of putting out fire before sleep.",
+    "The eagerness of the Messenger of Allah, peace and blessings of Allah be upon him, for his nation in the affairs of this world and the Hereafter.",
+    "Included in the meaning of fire is turning off gas cylinders, electric switches and the like, so that one is safe from their evil of fire and suffocation."
+   ],
+   "backTranslation": "The necessity of putting out fire before sleep. The eagerness of the Messenger of Allah, peace and blessings of Allah be upon him, for his nation in the affairs of this world and the Hereafter. Included in the meaning of fire is turning off gas cylinders, electric switches and the like, so that one is safe from their evil of fire and suffocation.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.rasul",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.nar": "«النار» here is an ordinary fire (the house fire of the hadith), not Hellfire: rendered «நெருப்பு»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4239:sharh",
+   "hadith": "4239",
+   "field": "sharh",
+   "ar": "تخبر عائشة رضي الله عنها أن النبي صلى الله عليه وسلم توفي وما في بيتها إلا شطر شعير، ومعناه: شيء من شعير، كما فسره الترمذي، فظلت تأكل من الشعير الذي تركه صلى الله عليه وسلم زمنًا، فلما وزنته نفد، وهذا دليل على استمرار بركته صلى الله عليه وسلم في ذلك الطعام القليل، مع عدم الكيل الدال على التوكل، فالكيل عند المبايعة مطلوب من أجل تعلق حق المتابعين، أما الكيل عند الإنفاق فغير مستحب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4239",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மரணித்தபோது தம் வீட்டில் «إلا شطر شعير» இருக்கவில்லை என்று ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்கள் அறிவிக்கிறார்கள்; அதன் பொருள்: சிறிது வாற்கோதுமை என்பதாகும், திர்மிதீ விளக்கியது போல; அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் விட்டுச் சென்ற வாற்கோதுமையிலிருந்து சிறிது காலம் அவர் உண்டு வந்தார்; அவர் அதை அளந்தபோது அது தீர்ந்துவிட்டது; இது அந்தக் குறைந்த உணவில் அவர்களின் ஸல்லல்லாஹு அலைஹி வஸல்லம் பரக்கத் தொடர்ந்தது என்பதற்கும், அல்லாஹ்வின் மீது முழு நம்பிக்கை வைப்பதைக் காட்டும் அளக்காமைக்கும் சான்றாகும்; வியாபாரத்தின்போது அளப்பது இரு தரப்பினரின் உரிமையும் அதனுடன் தொடர்புடையதால் அவசியமாகும்; ஆனால் செலவு செய்யும்போது அளப்பது விரும்பத்தக்கதல்ல."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மரணித்தபோது தம் வீட்டில் «إلا شطر شعير» இருக்கவில்லை என்று ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்கள் அறிவிக்கிறார்கள்; அதன் பொருள்: சிறிது வாற்கோதுமை என்பதாகும், திர்மிதீ விளக்கியது போல; அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் விட்டுச் சென்ற வாற்கோதுமையிலிருந்து சிறிது காலம் அவர் உண்டு வந்தார்; அவர் அதை அளந்தபோது அது தீர்ந்துவிட்டது; இது அந்தக் குறைந்த உணவில் அவர்களின் ஸல்லல்லாஹு அலைஹி வஸல்லம் பரக்கத் தொடர்ந்தது என்பதற்கும், அல்லாஹ்வின் மீது முழு நம்பிக்கை வைப்பதைக் காட்டும் அளக்காமைக்கும் சான்றாகும்; வியாபாரத்தின்போது அளப்பது இரு தரப்பினரின் உரிமையும் அதனுடன் தொடர்புடையதால் அவசியமாகும்; ஆனால் செலவு செய்யும்போது அளப்பது விரும்பத்தக்கதல்ல.",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, tells that the Prophet, peace and blessings of Allah be upon him, died and there was nothing in her house «إلا شطر شعير», and its meaning is: some barley, as al-Tirmidhi explained it; she went on eating from the barley he, peace and blessings of Allah be upon him, left for a time, and when she weighed it, it ran out; this is evidence of the continuance of his blessing, peace and blessings of Allah be upon him, in that little food, together with not measuring, which shows reliance on Allah; for measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, tells that the Prophet, peace and blessings of Allah be upon him, died and there was nothing in her house «إلا شطر شعير», and its meaning is: some barley, as al-Tirmidhi explained it; she went on eating from the barley he, peace and blessings of Allah be upon him, left for a time, and when she weighed it, it ran out; this is evidence of the continuance of his blessing, peace and blessings of Allah be upon him, in that little food, together with not measuring, which shows reliance on Allah; for measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "إلا شطر شعير"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا شطر شعير",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4239:benefits",
+   "hadith": "4239",
+   "field": "benefits",
+   "ar": [
+    "إعراض النبي -صلى الله عليه وسلم- عن الدنيا وقد دانت له الجزيرة العربية، ومع ذلك فلم يكن في بيت أحب الناس إليه إلا هذا الشيء اليسير من الشعير.",
+    "استحباب الاقتصاد في النفقة.",
+    "من رزقه الله شيئًا، أو أكرمه بكرامة، أو لطف به في أمر، فعليه أن يشكر الله -تعالى-.",
+    "الكيل عند المبايعة مطلوب من أجل تعلق حق المتابعين، أما الكيل عند الإنفاق فغير مستحب؛ لأن الباعث عليه الشح، وقد فني الشعير بعد كيله؛ لأن كيله مناف للتسليم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4239",
+   "sentences": [
+    "அரேபியத் தீபகற்பம் அவர்களுக்குக் கீழ்ப்படிந்திருந்த நிலையில் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் இவ்வுலகைப் புறக்கணித்தது; இருந்தும் மக்களில் அவர்களுக்கு மிகவும் பிரியமானவரின் வீட்டில் இந்தச் சிறிதளவு வாற்கோதுமையைத் தவிர வேறு எதுவும் இருக்கவில்லை.",
+    "செலவு செய்வதில் நடுநிலை பேணுவது விரும்பத்தக்கதாகும்.",
+    "அல்லாஹ் ஒருவருக்கு ஏதேனும் ஒன்றை வழங்கினால், அல்லது ஒரு கண்ணியத்தைக் கொண்டு கண்ணியப்படுத்தினால், அல்லது ஒரு விஷயத்தில் அவருக்குக் கருணை காட்டினால், அவர் உயர்ந்தவனான அல்லாஹ்வுக்கு நன்றி செலுத்த வேண்டும்.",
+    "வியாபாரத்தின்போது அளப்பது இரு தரப்பினரின் உரிமையும் அதனுடன் தொடர்புடையதால் அவசியமாகும்; ஆனால் செலவு செய்யும்போது அளப்பது விரும்பத்தக்கதல்ல;",
+    "ஏனெனில் அதற்குத் தூண்டுவது கஞ்சத்தனமாகும்; அளந்த பிறகு வாற்கோதுமை தீர்ந்துவிட்டது;",
+    "ஏனெனில் அதை அளப்பது அல்லாஹ்விடம் ஒப்படைப்பதற்கு முரணானதாகும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "அரேபியத் தீபகற்பம் அவர்களுக்குக் கீழ்ப்படிந்திருந்த நிலையில் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் இவ்வுலகைப் புறக்கணித்தது; இருந்தும் மக்களில் அவர்களுக்கு மிகவும் பிரியமானவரின் வீட்டில் இந்தச் சிறிதளவு வாற்கோதுமையைத் தவிர வேறு எதுவும் இருக்கவில்லை.",
+    "செலவு செய்வதில் நடுநிலை பேணுவது விரும்பத்தக்கதாகும்.",
+    "அல்லாஹ் ஒருவருக்கு ஏதேனும் ஒன்றை வழங்கினால், அல்லது ஒரு கண்ணியத்தைக் கொண்டு கண்ணியப்படுத்தினால், அல்லது ஒரு விஷயத்தில் அவருக்குக் கருணை காட்டினால், அவர் உயர்ந்தவனான அல்லாஹ்வுக்கு நன்றி செலுத்த வேண்டும்.",
+    "வியாபாரத்தின்போது அளப்பது இரு தரப்பினரின் உரிமையும் அதனுடன் தொடர்புடையதால் அவசியமாகும்; ஆனால் செலவு செய்யும்போது அளப்பது விரும்பத்தக்கதல்ல; ஏனெனில் அதற்குத் தூண்டுவது கஞ்சத்தனமாகும்; அளந்த பிறகு வாற்கோதுமை தீர்ந்துவிட்டது; ஏனெனில் அதை அளப்பது அல்லாஹ்விடம் ஒப்படைப்பதற்கு முரணானதாகும்."
+   ],
+   "backSentences": [
+    "The Prophet's turning away, peace and blessings of Allah be upon him, from this world, while the Arabian Peninsula had submitted to him; even so there was nothing in the house of the one dearest of people to him except this little bit of barley.",
+    "It is recommended to be moderate in spending.",
+    "Whoever Allah provides with something, or honours with a mark of honour, or is kind to in a matter, must thank Allah the Exalted.",
+    "Measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked;",
+    "because what moves one to it is stinginess, and the barley ran out after it was measured;",
+    "because measuring it goes against surrender (to Allah)."
+   ],
+   "backTranslation": "The Prophet's turning away, peace and blessings of Allah be upon him, from this world, while the Arabian Peninsula had submitted to him; even so there was nothing in the house of the one dearest of people to him except this little bit of barley. It is recommended to be moderate in spending. Whoever Allah provides with something, or honours with a mark of honour, or is kind to in a matter, must thank Allah the Exalted. Measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked; because what moves one to it is stinginess, and the barley ran out after it was measured; because measuring it goes against surrender (to Allah).",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4240:sharh",
+   "hadith": "4240",
+   "field": "sharh",
+   "ar": "معنى الحديث: إذا مات الإنسان تبعه المشيعون له؛ فيتبعه أهله يشيعونه إلى قبره، ويتبعه ماله: أي عبيده وخدمه المماليك له، ويتبعه عمله معه، فيرجع اثنان، ويبقى معه عمله، فإن كان خيرًا فخير وإن كان شرًّا فشر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4240",
+   "sentences": [
+    "ஹதீஸின் பொருள்: ஒரு மனிதர் மரணித்தால் அவரை வழியனுப்புபவர்கள் அவரைப் பின்தொடர்வார்கள்;",
+    "அவருடைய குடும்பத்தினர் அவரைக் கப்ருக்கு வழியனுப்பியவாறு பின்தொடர்வார்கள்; அவருடைய செல்வம் அவரைப் பின்தொடரும்: அதாவது அவருக்குச் சொந்தமான அடிமைகளும் பணியாளர்களும்; அவருடைய செயலும் அவருடன் பின்தொடரும்; «فيرجع اثنان، ويبقى معه عمله»: அது நல்லதாக இருந்தால் நல்லது, தீயதாக இருந்தால் தீயது."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ஹதீஸின் பொருள்: ஒரு மனிதர் மரணித்தால் அவரை வழியனுப்புபவர்கள் அவரைப் பின்தொடர்வார்கள்; அவருடைய குடும்பத்தினர் அவரைக் கப்ருக்கு வழியனுப்பியவாறு பின்தொடர்வார்கள்; அவருடைய செல்வம் அவரைப் பின்தொடரும்: அதாவது அவருக்குச் சொந்தமான அடிமைகளும் பணியாளர்களும்; அவருடைய செயலும் அவருடன் பின்தொடரும்; «فيرجع اثنان، ويبقى معه عمله»: அது நல்லதாக இருந்தால் நல்லது, தீயதாக இருந்தால் தீயது.",
+   "backSentences": [
+    "The meaning of the hadith: when a person dies, those who escort him follow him;",
+    "his family follow him, escorting him to his grave; his wealth follows him: that is, his slaves and servants owned by him; and his deeds follow him with him; «فيرجع اثنان، ويبقى معه عمله»: if they are good, then good, and if evil, then evil."
+   ],
+   "backTranslation": "The meaning of the hadith: when a person dies, those who escort him follow him; his family follow him, escorting him to his grave; his wealth follows him: that is, his slaves and servants owned by him; and his deeds follow him with him; «فيرجع اثنان، ويبقى معه عمله»: if they are good, then good, and if evil, then evil.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "فيرجع اثنان، ويبقى معه عمله"
+   ],
+   "keptMore": [
+    {
+     "ar": "فيرجع اثنان، ويبقى معه عمله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4240:benefits",
+   "hadith": "4240",
+   "field": "benefits",
+   "ar": [
+    "الحث على فعل ما يبقى مع الإنسان، وهو العمل الصالح ليكون أنيسه في قبره، إذا رجع أهله وماله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4240",
+   "sentences": [
+    "மனிதருடன் எஞ்சியிருப்பதைச் செய்யுமாறு தூண்டுதல்; அதுவே நல்லறம்; அவருடைய குடும்பமும் செல்வமும் திரும்பிவிடும்போது கப்ரில் அது அவருக்குத் துணையாக இருப்பதற்காக."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "மனிதருடன் எஞ்சியிருப்பதைச் செய்யுமாறு தூண்டுதல்; அதுவே நல்லறம்; அவருடைய குடும்பமும் செல்வமும் திரும்பிவிடும்போது கப்ரில் அது அவருக்குத் துணையாக இருப்பதற்காக."
+   ],
+   "backSentences": [
+    "Urging to do what remains with a person, which is righteous deeds, so that they are his companion in his grave when his family and his wealth return."
+   ],
+   "backTranslation": "Urging to do what remains with a person, which is righteous deeds, so that they are his companion in his grave when his family and his wealth return.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -14653,6 +15086,10 @@
   {
    "id": "4192:sharh",
    "reason": "Sentence 10 quotes, from Ahmad and al-Tirmidhi's al-Shama'il, Yazid al-Farisi's report with the Prophet's words «إن الشيطان لا يسِتطيع أن يتشبَّه بي، فمن رآني في النوم فقد رآني» and Ibn Abbas's reply, and sentences 7 and 8 quote other narrations («من رآني في المنام فقد رأى الحق», «من رآني في النوم فقد رآني، إنه لا ينبغي للشيطان أن يتمثل في صورتي»); none stands word for word in a HadeethEnc Arabic text of our data: narrations with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4232:benefits",
+   "reason": "Benefit 3 gives, unquoted, «أن من فَرَّج على أخيه كُربة من كُرب الدنيا فرَّج الله عنه كُربة من كرب يوم القيامة», the hadith «من نفس عن مؤمن كربة من كرب الدنيا نفس الله عنه كربة من كرب يوم القيامة» (HadeethEnc 4801 in our data, Muslim) reworded (فرج for نفس, أخيه for مؤمن); the checker gives no note (under its run threshold once the words change), and no tool keeps another hadith it did not find (the blind spot of 3703:benefits and 3715:benefits, opus7): translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8). Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
