@@ -14511,151 +14511,6 @@
    "translator": "Claude Opus 5.5"
   },
   {
-   "id": "4224:sharh",
-   "hadith": "4224",
-   "field": "sharh",
-   "ar": "تخبرنا عائشة رضي الله عنها أن النبي صلى الله عليه وسلم قال لها: \"يا عائشة هذا جبريل يقرأ عليك السلام\" وفي رواية \"يقرئك السلام\" أي: يهديك السلام، ويحييك بتحية الإسلام.\nفقالت: \"وعليه السلام ورحمة الله وبركاته\". \nثم إنه من السنة: إذا نُقل السلام من شخص إلى شخص أن يَرُّد عليه بقوله: \"وعليه السلام ورحمة الله وبركاته\"؛ لظاهر حديث عائشة رضي الله عنها . \nوإن قال: \"عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته\" فحسن؛ لأن هذا الذي نقل السلام محسن فتكافئه بالدعاء له. \nولكن هل يجب عليك أن تنقل الوصية إذا قال: سلِّم لي على فلان أو لا يجب؟\nفصَّل العلماء ذلك فقالوا: إن التزمت له بذلك وجب عليك؛ لأن الله تعالى يقول: (إن الله يأمركم أن تؤدوا الأمانات إلى أهلها)،[ النساء : 58] وأنت الآن تحملت هذا أما إذا قال: سلم لي على فلان وسكت أو قلت له مثلاً إذا تذكرت أو ما أشبه ذلك فهذا لا يلزم إلا إذا ذكرت، وقد التزمت له أن تسلم عليه إذ ذكرت، لكن الأحسن ألا يكلف الإنسان أحدًا بهذا؛ لأنه ربما يشق عليه ولكن يقول: سلم لي على من سأل عني، هذا طيب، أما أن يحمله فإن هذا لا ينفع؛ لأنه قد يستحي منك فيقول نعم أنقل سلامك ثم ينسى أو تطول المدة أو ما أشبه ذلك.",
-   "version": "v1.7.0",
-   "url": "https://hadeethenc.com/ar/browse/hadith/4224",
-   "sentences": [
-    "നബി ﷺ തന്നോട് പറഞ്ഞതായി ആഇശ റദിയല്ലാഹു അൻഹാ നമ്മെ അറിയിക്കുന്നു: «يا عائشة هذا جبريل يقرأ عليك السلام»; ഒരു നിവേദനത്തിൽ: «يقرئك السلام» എന്നാണ്; അതായത്: അദ്ദേഹം നിനക്ക് സലാം എത്തിക്കുന്നു, ഇസ്‌ലാം പഠിപ്പിച്ച അഭിവാദ്യം കൊണ്ട് നിന്നെ അഭിവാദ്യം ചെയ്യുന്നു.",
-    "ആഇശ പറഞ്ഞു: «وعليه السلام ورحمة الله وبركاته».",
-    "പിന്നീട്, ഒരാളിൽ നിന്ന് മറ്റൊരാളിലേക്ക് സലാം എത്തിക്കപ്പെട്ടാൽ: «وعليه السلام ورحمة الله وبركاته» എന്ന് പറഞ്ഞുകൊണ്ട് മറുപടി നൽകുന്നത് സുന്നത്തിൽ പെട്ടതാണ്;",
-    "ആഇശ റദിയല്ലാഹു അൻഹായുടെ ഹദീസിന്റെ പ്രത്യക്ഷാർഥം അനുസരിച്ച്.",
-    "ഇനി അവൻ: «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته» എന്ന് പറഞ്ഞാൽ അതും നല്ലതാണ്;",
-    "കാരണം സലാം എത്തിച്ച ഈ വ്യക്തി നന്മ ചെയ്തവനാണ്; അതിനാൽ അദ്ദേഹത്തിനു വേണ്ടി ദുആ ചെയ്തുകൊണ്ട് നീ അദ്ദേഹത്തിന് പ്രത്യുപകാരം ചെയ്യുന്നു.",
-    "എന്നാൽ: ഇന്നയാൾക്ക് എന്റെ സലാം പറയണം എന്ന് ഒരാൾ പറഞ്ഞാൽ ആ ഏൽപ്പിക്കപ്പെട്ട കാര്യം എത്തിക്കൽ നിനക്ക് നിർബന്ധമാണോ അതോ നിർബന്ധമില്ലേ?",
-    "പണ്ഡിതന്മാർ അത് വിശദീകരിച്ചുകൊണ്ട് പറഞ്ഞു: നീ അദ്ദേഹത്തോട് അത് ഏറ്റെടുത്തിട്ടുണ്ടെങ്കിൽ നിനക്കത് നിർബന്ധമാണ്;",
-    "കാരണം അത്യുന്നതനായ അല്ലാഹു പറയുന്നു: (inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā) [4:58]; നീ ഇപ്പോൾ ഇത് ഏറ്റെടുത്തിരിക്കുന്നു; എന്നാൽ അയാൾ: ഇന്നയാൾക്ക് എന്റെ സലാം പറയണം എന്ന് പറയുകയും നീ മൗനം പാലിക്കുകയും ചെയ്താൽ, അല്ലെങ്കിൽ ഉദാഹരണത്തിന്: ഓർമ വന്നാൽ എന്നോ അതുപോലുള്ളതോ നീ അയാളോട് പറഞ്ഞാൽ, നിനക്ക് ഓർമ വന്നാലല്ലാതെ ഇത് നിർബന്ധമാകില്ല; ഓർമ വരുമ്പോൾ അദ്ദേഹത്തിന് സലാം പറയാമെന്ന് നീ ഏറ്റിട്ടുണ്ടല്ലോ; എന്നാൽ ഒരാൾ ആരെയും ഇതിന് ഭാരപ്പെടുത്താതിരിക്കുന്നതാണ് ഏറ്റവും നല്ലത്;",
-    "കാരണം അത് അദ്ദേഹത്തിന് പ്രയാസമായേക്കാം; മറിച്ച്: എന്നെക്കുറിച്ച് ചോദിച്ചവർക്കെല്ലാം എന്റെ സലാം പറയണം എന്ന് അവൻ പറയട്ടെ, ഇത് നല്ലതാണ്; എന്നാൽ അദ്ദേഹത്തെ അത് ഏൽപ്പിക്കുന്നത് പ്രയോജനപ്പെടുകയില്ല;",
-    "കാരണം അദ്ദേഹം നിന്നോട് ലജ്ജിച്ച്: അതെ, ഞാൻ നിന്റെ സലാം എത്തിക്കാം എന്ന് പറയുകയും പിന്നീട് മറന്നുപോവുകയോ കാലം നീണ്ടുപോവുകയോ അതുപോലുള്ളത് സംഭവിക്കുകയോ ചെയ്തേക്കാം."
-   ],
-   "breaks": [
-    0,
-    1,
-    2,
-    4,
-    6,
-    7
-   ],
-   "text": "നബി ﷺ തന്നോട് പറഞ്ഞതായി ആഇശ റദിയല്ലാഹു അൻഹാ നമ്മെ അറിയിക്കുന്നു: «يا عائشة هذا جبريل يقرأ عليك السلام»; ഒരു നിവേദനത്തിൽ: «يقرئك السلام» എന്നാണ്; അതായത്: അദ്ദേഹം നിനക്ക് സലാം എത്തിക്കുന്നു, ഇസ്‌ലാം പഠിപ്പിച്ച അഭിവാദ്യം കൊണ്ട് നിന്നെ അഭിവാദ്യം ചെയ്യുന്നു.\n\nആഇശ പറഞ്ഞു: «وعليه السلام ورحمة الله وبركاته».\n\nപിന്നീട്, ഒരാളിൽ നിന്ന് മറ്റൊരാളിലേക്ക് സലാം എത്തിക്കപ്പെട്ടാൽ: «وعليه السلام ورحمة الله وبركاته» എന്ന് പറഞ്ഞുകൊണ്ട് മറുപടി നൽകുന്നത് സുന്നത്തിൽ പെട്ടതാണ്; ആഇശ റദിയല്ലാഹു അൻഹായുടെ ഹദീസിന്റെ പ്രത്യക്ഷാർഥം അനുസരിച്ച്.\n\nഇനി അവൻ: «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته» എന്ന് പറഞ്ഞാൽ അതും നല്ലതാണ്; കാരണം സലാം എത്തിച്ച ഈ വ്യക്തി നന്മ ചെയ്തവനാണ്; അതിനാൽ അദ്ദേഹത്തിനു വേണ്ടി ദുആ ചെയ്തുകൊണ്ട് നീ അദ്ദേഹത്തിന് പ്രത്യുപകാരം ചെയ്യുന്നു.\n\nഎന്നാൽ: ഇന്നയാൾക്ക് എന്റെ സലാം പറയണം എന്ന് ഒരാൾ പറഞ്ഞാൽ ആ ഏൽപ്പിക്കപ്പെട്ട കാര്യം എത്തിക്കൽ നിനക്ക് നിർബന്ധമാണോ അതോ നിർബന്ധമില്ലേ?\n\nപണ്ഡിതന്മാർ അത് വിശദീകരിച്ചുകൊണ്ട് പറഞ്ഞു: നീ അദ്ദേഹത്തോട് അത് ഏറ്റെടുത്തിട്ടുണ്ടെങ്കിൽ നിനക്കത് നിർബന്ധമാണ്; കാരണം അത്യുന്നതനായ അല്ലാഹു പറയുന്നു: (inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā) [4:58]; നീ ഇപ്പോൾ ഇത് ഏറ്റെടുത്തിരിക്കുന്നു; എന്നാൽ അയാൾ: ഇന്നയാൾക്ക് എന്റെ സലാം പറയണം എന്ന് പറയുകയും നീ മൗനം പാലിക്കുകയും ചെയ്താൽ, അല്ലെങ്കിൽ ഉദാഹരണത്തിന്: ഓർമ വന്നാൽ എന്നോ അതുപോലുള്ളതോ നീ അയാളോട് പറഞ്ഞാൽ, നിനക്ക് ഓർമ വന്നാലല്ലാതെ ഇത് നിർബന്ധമാകില്ല; ഓർമ വരുമ്പോൾ അദ്ദേഹത്തിന് സലാം പറയാമെന്ന് നീ ഏറ്റിട്ടുണ്ടല്ലോ; എന്നാൽ ഒരാൾ ആരെയും ഇതിന് ഭാരപ്പെടുത്താതിരിക്കുന്നതാണ് ഏറ്റവും നല്ലത്; കാരണം അത് അദ്ദേഹത്തിന് പ്രയാസമായേക്കാം; മറിച്ച്: എന്നെക്കുറിച്ച് ചോദിച്ചവർക്കെല്ലാം എന്റെ സലാം പറയണം എന്ന് അവൻ പറയട്ടെ, ഇത് നല്ലതാണ്; എന്നാൽ അദ്ദേഹത്തെ അത് ഏൽപ്പിക്കുന്നത് പ്രയോജനപ്പെടുകയില്ല; കാരണം അദ്ദേഹം നിന്നോട് ലജ്ജിച്ച്: അതെ, ഞാൻ നിന്റെ സലാം എത്തിക്കാം എന്ന് പറയുകയും പിന്നീട് മറന്നുപോവുകയോ കാലം നീണ്ടുപോവുകയോ അതുപോലുള്ളത് സംഭവിക്കുകയോ ചെയ്തേക്കാം.",
-   "backSentences": [
-    "Aisha, may Allah be pleased with her, tells us that the Prophet, peace and blessings of Allah be upon him, said to her: «يا عائشة هذا جبريل يقرأ عليك السلام», and in a narration: «يقرئك السلام», that is: he sends you greetings of peace and greets you with the greeting of Islam.",
-    "Aisha said: «وعليه السلام ورحمة الله وبركاته».",
-    "Then it is of the Sunnah, when greetings of peace are conveyed from one person to another, that he replies by saying: «وعليه السلام ورحمة الله وبركاته»;",
-    "according to the apparent meaning of the hadith of Aisha, may Allah be pleased with her.",
-    "And if he says: «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته», it is good;",
-    "because the one who conveyed the greeting has done good, so you repay him with supplication for him.",
-    "But must you convey what was entrusted if he says: Give my greetings to so-and-so, or is it not obligatory?",
-    "The scholars gave details and said: If you committed yourself to him to do it, it is obligatory on you;",
-    "because Allah the Exalted says: (inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā) [4:58], and you have now taken this on; but if he said: Give my greetings to so-and-so, and you kept silent, or you said to him, for example: if I remember, or the like, this is not binding except if you remember, and you committed yourself to him to greet him when you remember; but it is better that a person does not burden anyone with this;",
-    "because it may be hard on him; rather let him say: Give my greetings to whoever asked about me; this is good; but to burden him with it does not help;",
-    "because he may be shy of you and say: Yes, I will convey your greeting, then forget, or the time gets long, or the like."
-   ],
-   "backTranslation": "Aisha, may Allah be pleased with her, tells us that the Prophet, peace and blessings of Allah be upon him, said to her: «يا عائشة هذا جبريل يقرأ عليك السلام», and in a narration: «يقرئك السلام», that is: he sends you greetings of peace and greets you with the greeting of Islam. Aisha said: «وعليه السلام ورحمة الله وبركاته». Then it is of the Sunnah, when greetings of peace are conveyed from one person to another, that he replies by saying: «وعليه السلام ورحمة الله وبركاته»; according to the apparent meaning of the hadith of Aisha, may Allah be pleased with her. And if he says: «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته», it is good; because the one who conveyed the greeting has done good, so you repay him with supplication for him. But must you convey what was entrusted if he says: Give my greetings to so-and-so, or is it not obligatory? The scholars gave details and said: If you committed yourself to him to do it, it is obligatory on you; because Allah the Exalted says: (inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā) [4:58], and you have now taken this on; but if he said: Give my greetings to so-and-so, and you kept silent, or you said to him, for example: if I remember, or the like, this is not binding except if you remember, and you committed yourself to him to greet him when you remember; but it is better that a person does not burden anyone with this; because it may be hard on him; rather let him say: Give my greetings to whoever asked about me; this is good; but to burden him with it does not help; because he may be shy of you and say: Yes, I will convey your greeting, then forget, or the time gets long, or the like.",
-   "glossaryTerms": [
-    "s.allah",
-    "s.dua",
-    "s.islam",
-    "s.nabi",
-    "s.ra",
-    "s.saw",
-    "s.sunnah",
-    "s.taala"
-   ],
-   "keptArabic": [
-    "يا عائشة هذا جبريل يقرأ عليك السلام",
-    "يقرئك السلام",
-    "وعليه السلام ورحمة الله وبركاته",
-    "وعليه السلام ورحمة الله وبركاته",
-    "عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته"
-   ],
-   "ayahQuotes": [
-    {
-     "ar": "إن الله يأمركم أن تؤدوا الأمانات إلى أهلها",
-     "sura": 4,
-     "aya": 58,
-     "whole": false,
-     "translit": "inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā"
-    }
-   ],
-   "keptMore": [
-    {
-     "ar": "يقرئك السلام",
-     "why": "speech"
-    }
-   ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
-   "translator": "Claude Opus 5.5"
-  },
-  {
-   "id": "4224:benefits",
-   "hadith": "4224",
-   "field": "benefits",
-   "ar": [
-    "إثبات وجود الملائكة وأنهم أصناف متعددة مكلفون بأعمال مختلفة فمنهم خزنة الجنة، ومنهم خزنة النار، ومنهم الحفظة، ومنهم جبريل الأمين سفير الله إلى أنبيائه.",
-    "بيان فضل عائشة -رضي الله عنها- ومكانتها، وعلو منزلتها.",
-    "تسليم الملائكة على الناس.",
-    "مشروعية تبليغ السلام من الغائب ووجوب الرد عليه.",
-    "جواز سلام الرجل الأجنبي على المرأة عند أمن الريبة، وزاد البخاري في روايته: أنها قالت: ترى ما لا نرى يا رسول الله."
-   ],
-   "version": "v1.7.0",
-   "url": "https://hadeethenc.com/ar/browse/hadith/4224",
-   "sentences": [
-    "മലക്കുകളുടെ അസ്തിത്വം സ്ഥിരീകരിക്കൽ; വ്യത്യസ്ത കർമങ്ങൾ ഏൽപ്പിക്കപ്പെട്ട പല വിഭാഗങ്ങളാണ് അവരെന്നും: അവരിൽ സ്വർഗത്തിന്റെ കാവൽക്കാരുണ്ട്, നരകത്തിന്റെ കാവൽക്കാരുണ്ട്, സംരക്ഷകരുണ്ട്, അല്ലാഹുവിന്റെ പ്രവാചകന്മാരിലേക്കുള്ള അവന്റെ ദൂതനായ വിശ്വസ്തനായ ജിബ്രീലും അവരിലുണ്ട്.",
-    "ആഇശ റദിയല്ലാഹു അൻഹായുടെ ശ്രേഷ്ഠതയും സ്ഥാനവും പദവിയുടെ ഔന്നത്യവും വ്യക്തമാക്കൽ.",
-    "മലക്കുകൾ ജനങ്ങൾക്ക് സലാം പറയൽ.",
-    "സ്ഥലത്തില്ലാത്തയാളിൽ നിന്ന് സലാം എത്തിക്കുന്നതിന്റെ നിയമസാധുതയും അതിന് മറുപടി നൽകൽ നിർബന്ധമാണെന്നതും.",
-    "സംശയം ഭയപ്പെടാത്ത സാഹചര്യത്തിൽ അന്യപുരുഷൻ സ്ത്രീക്ക് സലാം പറയുന്നത് അനുവദനീയമാണ്; ബുഖാരി തന്റെ നിവേദനത്തിൽ അവർ ഇങ്ങനെ പറഞ്ഞതായി കൂട്ടിച്ചേർത്തിട്ടുണ്ട്: «ترى ما لا نرى يا رسول الله»."
-   ],
-   "breaks": [
-    0,
-    1,
-    2,
-    3,
-    4
-   ],
-   "text": [
-    "മലക്കുകളുടെ അസ്തിത്വം സ്ഥിരീകരിക്കൽ; വ്യത്യസ്ത കർമങ്ങൾ ഏൽപ്പിക്കപ്പെട്ട പല വിഭാഗങ്ങളാണ് അവരെന്നും: അവരിൽ സ്വർഗത്തിന്റെ കാവൽക്കാരുണ്ട്, നരകത്തിന്റെ കാവൽക്കാരുണ്ട്, സംരക്ഷകരുണ്ട്, അല്ലാഹുവിന്റെ പ്രവാചകന്മാരിലേക്കുള്ള അവന്റെ ദൂതനായ വിശ്വസ്തനായ ജിബ്രീലും അവരിലുണ്ട്.",
-    "ആഇശ റദിയല്ലാഹു അൻഹായുടെ ശ്രേഷ്ഠതയും സ്ഥാനവും പദവിയുടെ ഔന്നത്യവും വ്യക്തമാക്കൽ.",
-    "മലക്കുകൾ ജനങ്ങൾക്ക് സലാം പറയൽ.",
-    "സ്ഥലത്തില്ലാത്തയാളിൽ നിന്ന് സലാം എത്തിക്കുന്നതിന്റെ നിയമസാധുതയും അതിന് മറുപടി നൽകൽ നിർബന്ധമാണെന്നതും.",
-    "സംശയം ഭയപ്പെടാത്ത സാഹചര്യത്തിൽ അന്യപുരുഷൻ സ്ത്രീക്ക് സലാം പറയുന്നത് അനുവദനീയമാണ്; ബുഖാരി തന്റെ നിവേദനത്തിൽ അവർ ഇങ്ങനെ പറഞ്ഞതായി കൂട്ടിച്ചേർത്തിട്ടുണ്ട്: «ترى ما لا نرى يا رسول الله»."
-   ],
-   "backSentences": [
-    "Affirming the existence of the angels, and that they are of many kinds charged with different works: among them are the keepers of Paradise, the keepers of the Fire, the guardians, and Jibril the trustworthy, Allah's envoy to His prophets.",
-    "Showing the virtue of Aisha, may Allah be pleased with her, her standing and her high rank.",
-    "The angels greeting people with peace.",
-    "The legitimacy of conveying greetings of peace from one who is absent, and the obligation to reply to it.",
-    "It is permissible for an unrelated man to greet a woman with peace when there is no fear of suspicion; and al-Bukhari added in his narration that she said: «ترى ما لا نرى يا رسول الله»."
-   ],
-   "backTranslation": "Affirming the existence of the angels, and that they are of many kinds charged with different works: among them are the keepers of Paradise, the keepers of the Fire, the guardians, and Jibril the trustworthy, Allah's envoy to His prophets. Showing the virtue of Aisha, may Allah be pleased with her, her standing and her high rank. The angels greeting people with peace. The legitimacy of conveying greetings of peace from one who is absent, and the obligation to reply to it. It is permissible for an unrelated man to greet a woman with peace when there is no fear of suspicion; and al-Bukhari added in his narration that she said: «ترى ما لا نرى يا رسول الله».",
-   "glossaryTerms": [
-    "s.allah",
-    "s.jannah",
-    "s.malaikah",
-    "s.nar",
-    "s.ra"
-   ],
-   "keptArabic": [
-    "ترى ما لا نرى يا رسول الله"
-   ],
-   "keptMore": [
-    {
-     "ar": "ترى ما لا نرى يا رسول الله",
-     "why": "speech"
-    }
-   ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
-   "translator": "Claude Opus 5.5"
-  },
-  {
    "id": "4232:sharh",
    "hadith": "4232",
    "field": "sharh",
@@ -14823,16 +14678,16 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/4239",
    "sentences": [
-    "നബി ﷺ വഫാത്തായപ്പോൾ തന്റെ വീട്ടിൽ «إلا شطر شعير» ഉണ്ടായിരുന്നില്ലെന്ന് ആഇശ റദിയല്ലാഹു അൻഹാ അറിയിക്കുന്നു; അതിന്റെ അർഥം: അൽപം ബാർലി എന്നാണ്, തിർമിദി വിശദീകരിച്ചതുപോലെ; അവിടുന്ന് ﷺ വിട്ടേച്ചുപോയ ബാർലിയിൽ നിന്ന് കുറേക്കാലം അവർ ഭക്ഷിച്ചുകൊണ്ടിരുന്നു; അവർ അത് അളന്നപ്പോൾ അത് തീർന്നു; ആ കുറഞ്ഞ ഭക്ഷണത്തിൽ അവിടുത്തെ ﷺ ബറകത്ത് തുടർന്നുകൊണ്ടിരുന്നു എന്നതിനും, തവക്കുലിനെ കുറിക്കുന്ന അളക്കാതിരിക്കലിനും ഇത് തെളിവാണ്; കച്ചവടത്തിൽ അളക്കൽ ഇരുകക്ഷികളുടെയും അവകാശം അതുമായി ബന്ധപ്പെടുന്നതിനാൽ ആവശ്യമാണ്; എന്നാൽ ചെലവഴിക്കുമ്പോൾ അളക്കുന്നത് അഭികാമ്യമല്ല."
+    "നബി ﷺ വഫാത്തായപ്പോൾ ആഇശയുടെ വീട്ടിൽ «إلا شطر شعير» ഉണ്ടായിരുന്നില്ലെന്ന് ആഇശ റദിയല്ലാഹു അൻഹാ അറിയിക്കുന്നു; അതിന്റെ അർഥം: അൽപം ബാർലി എന്നാണ്, തിർമിദി വിശദീകരിച്ചതുപോലെ; അവിടുന്ന് ﷺ വിട്ടേച്ചുപോയ ബാർലിയിൽ നിന്ന് കുറേക്കാലം അവർ ഭക്ഷിച്ചുകൊണ്ടിരുന്നു; അവർ അത് അളന്നപ്പോൾ അത് തീർന്നു; ആ കുറഞ്ഞ ഭക്ഷണത്തിൽ അവിടുത്തെ ﷺ ബറകത്ത് തുടർന്നുകൊണ്ടിരുന്നു എന്നതിനും, തവക്കുലിനെ കുറിക്കുന്ന അളക്കാതിരിക്കലിനും ഇത് തെളിവാണ്; കച്ചവടത്തിൽ അളക്കൽ ഇരുകക്ഷികളുടെയും അവകാശം അതുമായി ബന്ധപ്പെടുന്നതിനാൽ ആവശ്യമാണ്; എന്നാൽ ചെലവഴിക്കുമ്പോൾ അളക്കുന്നത് അഭികാമ്യമല്ല."
    ],
    "breaks": [
     0
    ],
-   "text": "നബി ﷺ വഫാത്തായപ്പോൾ തന്റെ വീട്ടിൽ «إلا شطر شعير» ഉണ്ടായിരുന്നില്ലെന്ന് ആഇശ റദിയല്ലാഹു അൻഹാ അറിയിക്കുന്നു; അതിന്റെ അർഥം: അൽപം ബാർലി എന്നാണ്, തിർമിദി വിശദീകരിച്ചതുപോലെ; അവിടുന്ന് ﷺ വിട്ടേച്ചുപോയ ബാർലിയിൽ നിന്ന് കുറേക്കാലം അവർ ഭക്ഷിച്ചുകൊണ്ടിരുന്നു; അവർ അത് അളന്നപ്പോൾ അത് തീർന്നു; ആ കുറഞ്ഞ ഭക്ഷണത്തിൽ അവിടുത്തെ ﷺ ബറകത്ത് തുടർന്നുകൊണ്ടിരുന്നു എന്നതിനും, തവക്കുലിനെ കുറിക്കുന്ന അളക്കാതിരിക്കലിനും ഇത് തെളിവാണ്; കച്ചവടത്തിൽ അളക്കൽ ഇരുകക്ഷികളുടെയും അവകാശം അതുമായി ബന്ധപ്പെടുന്നതിനാൽ ആവശ്യമാണ്; എന്നാൽ ചെലവഴിക്കുമ്പോൾ അളക്കുന്നത് അഭികാമ്യമല്ല.",
+   "text": "നബി ﷺ വഫാത്തായപ്പോൾ ആഇശയുടെ വീട്ടിൽ «إلا شطر شعير» ഉണ്ടായിരുന്നില്ലെന്ന് ആഇശ റദിയല്ലാഹു അൻഹാ അറിയിക്കുന്നു; അതിന്റെ അർഥം: അൽപം ബാർലി എന്നാണ്, തിർമിദി വിശദീകരിച്ചതുപോലെ; അവിടുന്ന് ﷺ വിട്ടേച്ചുപോയ ബാർലിയിൽ നിന്ന് കുറേക്കാലം അവർ ഭക്ഷിച്ചുകൊണ്ടിരുന്നു; അവർ അത് അളന്നപ്പോൾ അത് തീർന്നു; ആ കുറഞ്ഞ ഭക്ഷണത്തിൽ അവിടുത്തെ ﷺ ബറകത്ത് തുടർന്നുകൊണ്ടിരുന്നു എന്നതിനും, തവക്കുലിനെ കുറിക്കുന്ന അളക്കാതിരിക്കലിനും ഇത് തെളിവാണ്; കച്ചവടത്തിൽ അളക്കൽ ഇരുകക്ഷികളുടെയും അവകാശം അതുമായി ബന്ധപ്പെടുന്നതിനാൽ ആവശ്യമാണ്; എന്നാൽ ചെലവഴിക്കുമ്പോൾ അളക്കുന്നത് അഭികാമ്യമല്ല.",
    "backSentences": [
-    "Aisha, may Allah be pleased with her, tells that the Prophet, peace and blessings of Allah be upon him, died and there was nothing in her house «إلا شطر شعير», and its meaning is: some barley, as al-Tirmidhi explained it; she went on eating from the barley he, peace and blessings of Allah be upon him, left for a time, and when she weighed it, it ran out; this is evidence of the continuance of his blessing, peace and blessings of Allah be upon him, in that little food, together with not measuring, which shows reliance on Allah; for measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked."
+    "Aisha, may Allah be pleased with her, tells that the Prophet, peace and blessings of Allah be upon him, died and there was nothing in Aisha's house «إلا شطر شعير», and its meaning is: some barley, as al-Tirmidhi explained it; she went on eating from the barley he, peace and blessings of Allah be upon him, left for a time, and when she weighed it, it ran out; this is evidence of the continuance of his blessing, peace and blessings of Allah be upon him, in that little food, together with not measuring, which shows reliance on Allah; for measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked."
    ],
-   "backTranslation": "Aisha, may Allah be pleased with her, tells that the Prophet, peace and blessings of Allah be upon him, died and there was nothing in her house «إلا شطر شعير», and its meaning is: some barley, as al-Tirmidhi explained it; she went on eating from the barley he, peace and blessings of Allah be upon him, left for a time, and when she weighed it, it ran out; this is evidence of the continuance of his blessing, peace and blessings of Allah be upon him, in that little food, together with not measuring, which shows reliance on Allah; for measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked.",
+   "backTranslation": "Aisha, may Allah be pleased with her, tells that the Prophet, peace and blessings of Allah be upon him, died and there was nothing in Aisha's house «إلا شطر شعير», and its meaning is: some barley, as al-Tirmidhi explained it; she went on eating from the barley he, peace and blessings of Allah be upon him, left for a time, and when she weighed it, it ran out; this is evidence of the continuance of his blessing, peace and blessings of Allah be upon him, in that little food, together with not measuring, which shows reliance on Allah; for measuring at buying and selling is required because the right of the two parties is tied to it, but measuring at spending is not liked.",
    "glossaryTerms": [
     "s.nabi",
     "s.ra",
@@ -15587,6 +15442,14 @@
   {
    "id": "4232:benefits",
    "reason": "Benefit 3 gives, unquoted, «أن من فَرَّج على أخيه كُربة من كُرب الدنيا فرَّج الله عنه كُربة من كرب يوم القيامة», the hadith «من نفس عن مؤمن كربة من كرب الدنيا نفس الله عنه كربة من كرب يوم القيامة» (HadeethEnc 4801 in our data, Muslim) reworded (فرج for نفس, أخيه for مؤمن); the checker gives no note (under its run threshold once the words change), and no tool keeps another hadith it did not find (the blind spot of 3703:benefits and 3715:benefits, opus7): translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4224:sharh",
+   "reason": "Left out by the independent crossCheck (Claude Sonnet 5.5, 23 Nov 2026; decision 169, coordinator's ruling (b), decision 37). The explanation keeps in Arabic «يقرئك السلام» and the other-narration words «يا عائشة هذا جبريل يقرأ عليك السلام» (the hadith's own text of 4224 has «يَقْرَأُ عليك السَّلام» only) and «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته»; «يقرئك السلام» is another narration of the same hadith (it stands in HadeethEnc 11178) and is not in the hadith text of 4224, so it counts as a hadith with no number here: translating it or keeping it would show unnumbered hadith words; the row is left out, as 4192:sharh."
+  },
+  {
+   "id": "4224:benefits",
+   "reason": "Left out by the independent crossCheck (Claude Sonnet 5.5, 23 Nov 2026; decision 169, coordinator's ruling (b), decision 37). Benefit 5 keeps in Arabic «ترى ما لا نرى يا رسول الله», Aisha's words from al-Bukhari's narration of this hadith; they are not in the hadith text of 4224 (nor in any HadeethEnc Arabic text of our data), so they are words of another narration with no number here: the row is left out, never kept or translated."
   }
  ]
 }
