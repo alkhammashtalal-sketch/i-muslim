@@ -7,8 +7,8 @@
   "status": "opus-reviewed + Sonnet 5.5 crossCheck (add239 §3, 22 Nov 2026): 937 ruling/belief lines and 297 sampled lines read, 0 definite errors, 0 fixes; Sonnet reading of Fula is non-native; native check advised",
   "glossary": "quranenc fulani_rwwad + HadeethEnc ff",
   "mark": "machine",
-  "lines": 3316,
-  "ofTotal": 3316,
+  "lines": 3353,
+  "ofTotal": 3353,
   "complete": true,
   "uncertain": [],
   "crossCheck": {
@@ -18,7 +18,8 @@
    "fixed": 0,
    "unsure": 0
   },
-  "pendingTr": "add245 §1.2: the 18 add241/add242 strings translated by Claude Opus 5.5 (23 Nov 2026) from this pack's glossary and QuranEnc fulani_rwwad; relay/w1/0072-review-queue/add245-ff-strings.json; Sonnet review pending; not native-checked"
+  "pendingTr": "add245 §1.2: the 18 add241/add242 strings translated by Claude Opus 5.5 (23 Nov 2026) from this pack's glossary and QuranEnc fulani_rwwad; relay/w1/0072-review-queue/add245-ff-strings.json; Sonnet review pending; not native-checked",
+  "add246": "add246 §4-§5: the 17 notification and 20 widget strings (36 languages), Haiku translation (ff: Opus 5.5), Sonnet 5.5 review add237 §3 (relay/w1/0072-review-queue/add246-*-reviewed.json); not native-checked"
  },
  "web/src/i18n#STRINGS": {
   "appName": "Muslim",
@@ -3539,5 +3540,46 @@
   "instantHide": "Suuɗ",
   "instantHideLabel": "Suuɗ firo jooni ngo",
   "instantFailed": "Firo ngo waawaa waɗeede jooni; binndol Aarabeere ngol ina heddoo no woniri"
+ },
+ "web/src/native/story-notif-strings.ts#STORY_TEXT": {
+  "section": "Taariya e nafoore",
+  "hint": "Jeertinde e sawtu deeɗɗo, ko aan suɓotoo ɗum, e binndol iwde e iwdiije jaaɓngal ngal. Ina uddita binndol timmungol e iwdi mum, ina gollira tawa alaa enternet.",
+  "time": "Waktu",
+  "every": "Ko foti laabi",
+  "daily": "Ñalnde kala",
+  "every2": "Kala balɗe ɗiɗi",
+  "weekly": "Yontere kala",
+  "types": "Nooneeji",
+  "asbab": "Sabaabu jippineede",
+  "qudsi": "Hadiis qudsi hannde",
+  "name": "Innde Alla hannde",
+  "salaf": "Konngi Salaf",
+  "quiet": "Jeertinde nde arataa e waktu juulde, arataa hakkunde {from} e {to}, ɓurataa kadi ko suɓ-ɗaa.",
+  "timeQuiet": "Suɓo waktu hakkunde {to} e {from}.",
+  "noneType": "Suɓo noone gooto ko famɗi.",
+  "asbabQ": "Ko honɗum woni sabaabu jippineede simoore {s}, aaya {a}?",
+  "nameQ": "Ko honɗum woni maana innde Alla «{name}»?"
+ },
+ "web/src/native/widget-strings-131.ts#MORE_STRINGS": {
+  "names.day.name": "Hannde",
+  "names.day.desc": "Ñalnde Hijra e ñalnde Gregorian e sahaa teeŋtuɗo mum, weeyo, e juulde garoyde.",
+  "names.qudsi.name": "Hadiis qudsi hannde",
+  "names.qudsi.desc": "Hadiis qudsi ñalnde kala, e tonngoode mum e riwaayankeejo mum.",
+  "names.wird.name": "Geɗal am hannde",
+  "names.wird.desc": "Jaŋtagol e ƴeewtitgol maa hannde, e yahdu porogaraam maa.",
+  "names.khatma.name": "Timmingol am",
+  "names.khatma.desc": "Geɗal timmingol maa hannde, e ko janngu-ɗaa e mum.",
+  "names.fasting.name": "Balɗe koorka",
+  "names.fasting.desc": "Balɗe garooje e kalandiye koorka, e ngonka kala ñalnde.",
+  "names.shareAjr.name": "Lollin njoddi ndi",
+  "names.shareAjr.desc": "Lollin jaaɓngal Muslim e ko woni e mum e ɓe njiɗ-ɗaa.",
+  "names.links.name": "Laabi ɓadaaɗi",
+  "names.links.desc": "Qibla, jaŋde wuɗu e juulde, Alkur'aana e «Lanndo», e dobagol gootol.",
+  "lastReading": "Janngugol sakkitiingol {t}",
+  "fastingNext": "Balɗe garooje",
+  "fastingNone": "Alaa ñalnde maantinaande e lewru garoyru",
+  "hifz": "Jaŋtagol",
+  "noPlan": "Feewnu porogaraam jaŋtagol maa e jaaɓngal ngal",
+  "noKhatma": "Fuɗɗo timmingol maa e jaaɓngal ngal"
  }
 }

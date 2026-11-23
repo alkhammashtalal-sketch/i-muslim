@@ -30,7 +30,7 @@ import {
   type StoryContent,
   type StoryPrefs,
 } from '../../web/src/native/story-notif'
-import { STORY_TEXT_AR, STORY_TEXT_EN, storyText } from '../../web/src/native/story-notif-strings'
+import { STORY_TEXT, STORY_TEXT_AR, STORY_TEXT_EN, STORY_TEXT_TABLE_ID, storyText, storyTextOwn } from '../../web/src/native/story-notif-strings'
 import { parseRoute } from '../../web/src/quran/route'
 import { qudsiOfPath } from '../../web/src/v2/home/qudsi/QudsiPage'
 import { salafOfPath } from '../../web/src/v2/daily/salaf/SalafPage'
@@ -261,11 +261,36 @@ describe('3. the opening line: the text’s own first words, or a fixed question
   it('no exclamation and no Arabic in a non-Arabic interface: English stands in until a language is translated', () => {
     for (const s of [STORY_TEXT_AR, STORY_TEXT_EN]) for (const v of Object.values(s)) expect(v).not.toMatch(/[!！]/)
     for (const v of Object.values(STORY_TEXT_EN)) expect(v).not.toMatch(/[؀-ۿ]/)
-    expect(storyText('fr')).toBe(STORY_TEXT_EN)
+    // the eight beside them have their own text (add246 §4, reviewed add237 §3); a language with no table reads English
+    expect(storyText('fr')).toBe(STORY_TEXT.fr)
+    expect(storyText('fr').section).toBe('Récit et enseignement')
+    expect(storyText('fr')).not.toBe(STORY_TEXT_EN)
+    expect(storyText('zz')).toBe(STORY_TEXT_EN)
+    expect(storyTextOwn('fr')).toBe(true)
+    expect(storyTextOwn('zz')).toBe(false)
     expect(storyText('ar')).toBe(STORY_TEXT_AR)
     for (const a of stories({ types: ['asbab', 'qudsi'] }, content('fr', { qudsi: content('en').qudsi }))) {
       expect(a.title + a.body).not.toMatch(/[؀-ۿ]/)
     }
+  })
+  it('every built language and the world languages with their own interface hold the 17 strings: placeholders as English, no exclamation, own words', () => {
+    const keys = Object.keys(STORY_TEXT_EN) as (keyof typeof STORY_TEXT_EN)[]
+    const slots = (x: string) => (x.match(/\{\w+\}/g) ?? []).sort().join(',')
+    const files = [...fs.readdirSync(path.join(ROOT, 'web/src/i18n/packs')).filter((f) => f.endsWith('.json')).map((f) => `web/src/i18n/packs/${f}`), 'web/src/anylang/ready-ui/ko.json', ...['ak', 'ff', 'lg', 'ln', 'om', 'rn'].map((c) => `scripts/anylang/ui-human-1.3.1/${c}.json`)]
+    expect(files.length).toBe(29)
+    for (const f of files) {
+      const t = (JSON.parse(read(f)) as Record<string, Record<string, string>>)[STORY_TEXT_TABLE_ID]
+      expect(t, f).toBeDefined()
+      expect(Object.keys(t).sort(), f).toEqual([...keys].sort())
+      for (const k of keys) {
+        expect(slots(t[k]), `${f} ${k}`).toBe(slots(STORY_TEXT_EN[k]))
+        expect(t[k], `${f} ${k}`).not.toMatch(/[!！]/)
+        expect(t[k].trim(), `${f} ${k}`).not.toBe('')
+        if (!/(ur|fa|ku|ps)\.json$/.test(f)) expect(t[k], `${f} ${k}`).not.toMatch(/[\u0600-\u06ff]/)
+        expect(t[k], `${f} ${k}`).not.toBe(STORY_TEXT_EN[k])
+      }
+    }
+    for (const l of ['ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const) for (const k of keys) expect(slots(STORY_TEXT[l][k]), `${l} ${k}`).toBe(slots(STORY_TEXT_EN[k]))
   })
   it('the salaf only in Arabic (its card’s rule); a Companion’s story is not offered until its source is decided', () => {
     expect(storyTypesFor('ar', null)).toEqual(['asbab', 'qudsi', 'name', 'salaf'])
