@@ -381,10 +381,13 @@ struct NamePagedBox: View {
 // MARK: - «أذكار» (add247 §1.4): the chosen categories in their order, each dhikr with its count, page by page
 
 enum AdhkarPagesModel {
-    /// The categories to show: the widget's choice in its order, else the app's order; only those the app wrote.
+    /// How many categories a widget not yet configured shows: the grid's seven, in the app's order.
+    static let unconfigured = 7
+
+    /// The categories to show: the widget's choice in its order, else the first of the app's order; only those the app wrote.
     static func cats(_ data: WidgetData?, ids: [String]) -> [WidgetData.AdhkarCat] {
         guard let a = data?.more?.adhkar else { return [] }
-        let order = ids.isEmpty ? a.order : ids
+        let order = ids.isEmpty ? Array(a.order.prefix(unconfigured)) : ids
         let byId = Dictionary(a.cats.map { ($0.id, $0) }, uniquingKeysWith: { x, _ in x })
         let chosen = order.compactMap { byId[$0] }
         return chosen.isEmpty ? a.cats : chosen
