@@ -15890,6 +15890,125 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:51",
+   "ar": "ألم تعلم -أيها الرسول- أمر أولئك اليهود الذين أُعطوا حظًّا من العلم يصدقون بكل ما يُعبد من دون الله من الأصنام وشياطين الإنس والجن تصديقا يحملهم على التحاكم إلى غير شرع الله، ويقولون للذين كفروا بالله تعالى وبرسوله محمد صلى الله عليه وسلم: هؤلاء الكافرون أقْومُ، وأعدلُ طريقًا من أولئك الذين آمنوا؟",
+   "sentences": [
+    "– መልክተኛ ሆይ – የዕውቀትን ዕድል የተሰጡትን የእነዚያን አይሁዶች ነገር አላወቅህምን? ከአላህ ሌላ በሚመለከው ነገር ሁሉ፣ በጣዖታትና በሰዎችና በአጋንንት ሰይጣናት፣ ከአላህ ሕግ ሌላ ወዳለው ወደ መፋረድ የሚገፋፋቸውን ማመን ያምናሉ፤ በአላህ – ከፍ ያለው – እና በመልክተኛው በሙሐመድ ﷺ ለካዱትም፦ እነዚህ ከሓዲዎች ከእነዚያ ካመኑት ይበልጥ ቀጥተኞችና በመንገድም ይበልጥ ትክክለኞች ናቸው ይላሉ?"
+   ],
+   "text": "– መልክተኛ ሆይ – የዕውቀትን ዕድል የተሰጡትን የእነዚያን አይሁዶች ነገር አላወቅህምን? ከአላህ ሌላ በሚመለከው ነገር ሁሉ፣ በጣዖታትና በሰዎችና በአጋንንት ሰይጣናት፣ ከአላህ ሕግ ሌላ ወዳለው ወደ መፋረድ የሚገፋፋቸውን ማመን ያምናሉ፤ በአላህ – ከፍ ያለው – እና በመልክተኛው በሙሐመድ ﷺ ለካዱትም፦ እነዚህ ከሓዲዎች ከእነዚያ ካመኑት ይበልጥ ቀጥተኞችና በመንገድም ይበልጥ ትክክለኞች ናቸው ይላሉ?",
+   "backSentences": [
+    "– O Messenger – have you not known the affair of those Jews who were given a share of knowledge? They believe in everything that is worshipped besides Allah, of idols and devils of mankind and jinn, with a believing that drives them to seek judgment from other than the law of Allah; and they say to those who disbelieved in Allah – the Exalted – and in His Messenger Muhammad ﷺ: These disbelievers are more upright and more correct in way than those who have believed?"
+   ],
+   "backTranslation": "– O Messenger – have you not known the affair of those Jews who were given a share of knowledge? They believe in everything that is worshipped besides Allah, of idols and devils of mankind and jinn, with a believing that drives them to seek judgment from other than the law of Allah; and they say to those who disbelieved in Allah – the Exalted – and in His Messenger Muhammad ﷺ: These disbelievers are more upright and more correct in way than those who have believed?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:52",
+   "ar": "أولئك الذين كَثُرَ فسادهم وعمَّ ضلالهم، طردهم الله تعالى من رحمته، ومَن يطرده الله من رحمته فلن تجد له من ينصره، ويدفع عنه سوء العذاب.",
+   "sentences": [
+    "እነዚያ ጥፋታቸው የበዛና ጥመታቸው የሰፋ፣ አላህ – ከፍ ያለው – ከእዝነቱ ያባረራቸው ናቸው፤ አላህ ከእዝነቱ ያባረረውን ሰው «ለእርሱ ፈጽሞ ረዳትን አታገኝለትም» [አን-ኒሳእ 4:52፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – መጥፎውን ቅጣት የሚከላከልለትንም –።"
+   ],
+   "text": "እነዚያ ጥፋታቸው የበዛና ጥመታቸው የሰፋ፣ አላህ – ከፍ ያለው – ከእዝነቱ ያባረራቸው ናቸው፤ አላህ ከእዝነቱ ያባረረውን ሰው «ለእርሱ ፈጽሞ ረዳትን አታገኝለትም» [አን-ኒሳእ 4:52፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – መጥፎውን ቅጣት የሚከላከልለትንም –።",
+   "backSentences": [
+    "Those whose corruption has grown much and whose going astray has spread wide are the ones whom Allah – the Exalted – has driven away from His mercy; and the one whom Allah drives away from His mercy, \"you will never find for him a helper\" [4:52, translation of the meanings by Sadiq] – nor one who wards off from him the evil punishment –."
+   ],
+   "backTranslation": "Those whose corruption has grown much and whose going astray has spread wide are the ones whom Allah – the Exalted – has driven away from His mercy; and the one whom Allah drives away from His mercy, \"you will never find for him a helper\" [4:52, translation of the meanings by Sadiq] – nor one who wards off from him the evil punishment –.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:52",
+     "sura": 4,
+     "aya": 52,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ለእርሱ ፈጽሞ ረዳትን አታገኝለትም",
+     "ar": "فَلَن تَجِدَ لَهُ نَصِيرًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:53",
+   "ar": "بل ألهم حظ من الملك، ولو أوتوه لما أعطوا أحدًا منه شيئًا، ولو كان مقدار النقرة التي تكون في ظهر النَّواة؟",
+   "sentences": [
+    "ይልቁንም ለእነርሱ ከንግሥና ድርሻ አላቸውን? በተሰጣቸው ኖሮ ከእርሱ ለአንድም ሰው ምንም ነገር፣ በተምር ፍሬ ጀርባ ላይ ያለችውን ጉድጓድ ያህል እንኳ ባልሰጡ ነበር።"
+   ],
+   "text": "ይልቁንም ለእነርሱ ከንግሥና ድርሻ አላቸውን? በተሰጣቸው ኖሮ ከእርሱ ለአንድም ሰው ምንም ነገር፣ በተምር ፍሬ ጀርባ ላይ ያለችውን ጉድጓድ ያህል እንኳ ባልሰጡ ነበር።",
+   "backSentences": [
+    "Or do they have a share of the kingship? If they had been given it, they would not have given anyone anything of it, even the amount of the little hollow that is on the back of a date stone."
+   ],
+   "backTranslation": "Or do they have a share of the kingship? If they had been given it, they would not have given anyone anything of it, even the amount of the little hollow that is on the back of a date stone.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:54",
+   "ar": "بل أيحسدون محمدًا صلى الله عليه وسلم على ما أعطاه الله من نعمة النبوة والرسالة، ويحسدون أصحابه على نعمة التوفيق إلى الإيمان، والتصديق بالرسالة، واتباع الرسول، والتمكين في الأرض، ويتمنون زوال هذا الفضل عنهم؟ فقد أعطينا ذرية إبراهيم عليه السلام -من قَبْلُ- الكتب، التي أنزلها الله عليهم وما أوحي إليهم مما لم يكن كتابا مقروءا، وأعطيناهم مع ذلك ملكا واسعا.",
+   "sentences": [
+    "ይልቁንም ሙሐመድን ﷺ አላህ በሰጠው የነቢይነትና የመልክተኝነት ጸጋ ላይ ይመቀኛሉን? ባልደረቦቹንም ወደ እምነት በመመራት፣ መልክቱን በማረጋገጥ፣ መልክተኛውን በመከተልና በምድር ላይ ሥልጣን በመሰጠት ጸጋ ላይ ይመቀኛሉን? ይህም ችሮታ ከእነርሱ እንዲወገድ ይመኛሉን?",
+    "ለኢብራሂም – ዐለይሂ ሰላም – ዘሮች – ከዚህ በፊት – አላህ በእነርሱ ላይ ያወረዳቸውን መጻሕፍት፣ ወደ እነርሱም የተወረደውን የሚነበብ መጽሐፍ ያልኾነውን በእርግጥ ሰጠናቸው፤ ከዚያም ጋር ሰፊ ንግሥናን ሰጠናቸው።"
+   ],
+   "text": "ይልቁንም ሙሐመድን ﷺ አላህ በሰጠው የነቢይነትና የመልክተኝነት ጸጋ ላይ ይመቀኛሉን? ባልደረቦቹንም ወደ እምነት በመመራት፣ መልክቱን በማረጋገጥ፣ መልክተኛውን በመከተልና በምድር ላይ ሥልጣን በመሰጠት ጸጋ ላይ ይመቀኛሉን? ይህም ችሮታ ከእነርሱ እንዲወገድ ይመኛሉን? ለኢብራሂም – ዐለይሂ ሰላም – ዘሮች – ከዚህ በፊት – አላህ በእነርሱ ላይ ያወረዳቸውን መጻሕፍት፣ ወደ እነርሱም የተወረደውን የሚነበብ መጽሐፍ ያልኾነውን በእርግጥ ሰጠናቸው፤ ከዚያም ጋር ሰፊ ንግሥናን ሰጠናቸው።",
+   "backSentences": [
+    "Or do they envy Muhammad ﷺ for the favour of prophethood and messengership that Allah gave him? And do they envy his companions for the favour of being guided to faith, of affirming the message, of following the Messenger and of being given power in the land? And do they wish for this bounty to be removed from them?",
+    "For We have truly given the offspring of Abraham – peace be upon him – before, the books which Allah sent down upon them, and what was sent down to them that was not a book to be read; and with that We gave them a wide kingship."
+   ],
+   "backTranslation": "Or do they envy Muhammad ﷺ for the favour of prophethood and messengership that Allah gave him? And do they envy his companions for the favour of being guided to faith, of affirming the message, of following the Messenger and of being given power in the land? And do they wish for this bounty to be removed from them? For We have truly given the offspring of Abraham – peace be upon him – before, the books which Allah sent down upon them, and what was sent down to them that was not a book to be read; and with that We gave them a wide kingship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.ibrahim",
+    "m.iman",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:55",
+   "ar": "فمن هؤلاء الذين أوتوا حظًّا من العلم، مَن صدَّق برسالة محمد صلى الله عليه وسلم، وعمل بشرعه، ومنهم مَن أعرض ولم يستجب لدعوته، ومنع الناس من اتباعه. وحسبكم -أيها المكذبون- نار جهنم تسعَّر بكم.",
+   "sentences": [
+    "ከእነዚህ የዕውቀትን ዕድል ከተሰጡት ውስጥ በሙሐመድ ﷺ መልክት ያረጋገጠና በሕጉ የሠራ አለ፤ ከእነርሱም የዞረ፣ ጥሪውንም ያልተቀበለና ሰዎችን እርሱን ከመከተል የከለከለ አለ።",
+    "– እናንተ አስተባባዮች ሆይ – በእናንተ የምትነድደው የገሀነም እሳት በቃችሁ።"
+   ],
+   "text": "ከእነዚህ የዕውቀትን ዕድል ከተሰጡት ውስጥ በሙሐመድ ﷺ መልክት ያረጋገጠና በሕጉ የሠራ አለ፤ ከእነርሱም የዞረ፣ ጥሪውንም ያልተቀበለና ሰዎችን እርሱን ከመከተል የከለከለ አለ። – እናንተ አስተባባዮች ሆይ – በእናንተ የምትነድደው የገሀነም እሳት በቃችሁ።",
+   "backSentences": [
+    "Among these who were given a share of knowledge there is one who affirmed the message of Muhammad ﷺ and acted by his law; and among them there is one who turned away, did not answer his call, and kept people from following him.",
+    "– O you who deny – the fire of Hell that is kindled with you is enough for you."
+   ],
+   "backTranslation": "Among these who were given a share of knowledge there is one who affirmed the message of Muhammad ﷺ and acted by his law; and among them there is one who turned away, did not answer his call, and kept people from following him. – O you who deny – the fire of Hell that is kindled with you is enough for you.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
