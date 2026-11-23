@@ -8,6 +8,7 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { catalog, type Names } from '../../web/src/v2/home/sky/engine/load'
 import { MYTH_AR, MYTH_IAU, OMEN_NAME, planetCard, starCard } from '../../web/src/v2/home/sky/info'
+import { HERITAGE_HIPS } from '../../web/src/v2/home/sky/heritage/heritage-hips'
 import { FORBIDDEN_AR, FORBIDDEN_EN, HERITAGE, HERITAGE_TEXT, heritageMailSubject, heritageOf, heritageView, KIND_ORDER, needsAnwaNote, pagesText, scanPage, type HeritageItem } from '../../web/src/v2/home/sky/heritage/heritage'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -146,5 +147,13 @@ describe('the stars and the card', () => {
     for (const v of [...Object.values(HERITAGE_TEXT.ar.kinds), HERITAGE_TEXT.ar.title, HERITAGE_TEXT.ar.anwaTitle]) expect(/[A-Za-z]/.test(v)).toBe(false)
     const card = fs.readFileSync(path.join(ROOT, 'web/src/v2/home/sky/SkyCard.tsx'), 'utf8')
     expect(card.match(/<StarHeritage hip=\{card\.heritage\.hip\} lang=\{card\.heritage\.lang\} \/>/g)?.length).toBe(2)
+    // the heritage loads only when a card shows it: lazy in the card, and the card's rules read only the list of stars
+    expect(card).toContain("lazy(() => import('./heritage/StarHeritage')")
+    expect(card).not.toMatch(/^import .*heritage\/StarHeritage/m)
+    const info = fs.readFileSync(path.join(ROOT, 'web/src/v2/home/sky/info.ts'), 'utf8')
+    expect(info).not.toMatch(/heritage\/heritage'|stars-heritage\.json/)
+  })
+  it('the card’s list of stars is the data’s', () => {
+    expect([...HERITAGE_HIPS].map(String).sort()).toEqual(Object.keys(HERITAGE.stars).sort())
   })
 })

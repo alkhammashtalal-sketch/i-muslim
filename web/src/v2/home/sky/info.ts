@@ -10,7 +10,7 @@ import type { Names } from './engine/load'
 import { SKY_TEXT, fill } from './strings'
 import { numberLocale } from '../../../i18n/digits'
 import { pronounce } from './pronounce'
-import { heritageOf } from './heritage/heritage'
+import { HERITAGE_HIPS } from './heritage/heritage-hips'
 
 const DAY = 86_400_000
 /** `ltr`: a number written left to right in its own isolate (a minus sign before the digits). */
@@ -140,7 +140,7 @@ export function starCard(cat: Catalog, i: number, names: Names, cons: Cons, _src
   const title = ar
     ? nm?.ar || (conAr && !LATIN.test(conAr) ? fill(t.starIn, { c: conAr }) : t.star)
     : (pron && nm?.ar) || nm?.iau || desig
-  return { kind: 'star', title, lines: pron ? [pron] : [], rows, ...(heritageOf(hip).length ? { heritage: { hip, lang } } : {}) }
+  return { kind: 'star', title, lines: pron ? [pron] : [], rows, ...(HERITAGE_HIPS.has(hip) ? { heritage: { hip, lang } } : {}) }
 }
 /** The name written beside a star on the zoomed map (the same rule as the card's title, without the catalogue number):
  *  in Arabic the Arabic name; elsewhere the Arabic name's pronunciation in the reader's letters, else the IAU name. */
