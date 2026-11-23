@@ -13742,6 +13742,329 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4217:sharh",
+   "hadith": "4217",
+   "field": "sharh",
+   "ar": "أكثر الله عز وجل من إنزال الوحي على رسول الله صلى الله عليه وسلم قبل وفاته؛ حتى تكمل الشريعة؛ حتى توفي الرسول صلى الله عليه وسلم في وقت كثرة نزوله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4217",
+   "sentences": [
+    "அல்லாஹ் அஸ்ஸ வஜல்ல «الوحي على رسول الله صلى الله عليه وسلم قبل وفاته» இறக்குவதை அதிகப்படுத்தினான்;",
+    "ஷரீஆ முழுமையடைவதற்காக;",
+    "அது அதிகமாக இறங்கிக் கொண்டிருந்த நேரத்தில் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மரணிக்கும் வரை."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "அல்லாஹ் அஸ்ஸ வஜல்ல «الوحي على رسول الله صلى الله عليه وسلم قبل وفاته» இறக்குவதை அதிகப்படுத்தினான்; ஷரீஆ முழுமையடைவதற்காக; அது அதிகமாக இறங்கிக் கொண்டிருந்த நேரத்தில் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மரணிக்கும் வரை.",
+   "backSentences": [
+    "Allah, Mighty and Majestic, increased the sending down of «الوحي على رسول الله صلى الله عليه وسلم قبل وفاته»;",
+    "so that the Sharia would be complete;",
+    "until the Messenger, peace and blessings of Allah be upon him, died at a time when its coming down was abundant."
+   ],
+   "backTranslation": "Allah, Mighty and Majestic, increased the sending down of «الوحي على رسول الله صلى الله عليه وسلم قبل وفاته»; so that the Sharia would be complete; until the Messenger, peace and blessings of Allah be upon him, died at a time when its coming down was abundant.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "الوحي على رسول الله صلى الله عليه وسلم قبل وفاته"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4217:benefits",
+   "hadith": "4217",
+   "field": "benefits",
+   "ar": [
+    "تكامل نزول الوحي قبل وفاته -صلى الله عليه وسلم-.",
+    "تتابع الوحي في آخر الرسالة بخلاف أولها حين انقطع فترة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4217",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மரணிப்பதற்கு முன் வஹீ இறங்குவது முழுமையடைந்தது.",
+    "தூதுத்துவத்தின் இறுதியில் வஹீ தொடர்ந்து இறங்கியது; அதன் ஆரம்பத்திற்கு மாறாக, அப்போது சிறிது காலம் அது நின்றிருந்தது."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மரணிப்பதற்கு முன் வஹீ இறங்குவது முழுமையடைந்தது.",
+    "தூதுத்துவத்தின் இறுதியில் வஹீ தொடர்ந்து இறங்கியது; அதன் ஆரம்பத்திற்கு மாறாக, அப்போது சிறிது காலம் அது நின்றிருந்தது."
+   ],
+   "backSentences": [
+    "The completeness of the coming down of revelation before his death, peace and blessings of Allah be upon him.",
+    "The succession of revelation at the end of the mission, unlike its beginning, when it stopped for a period."
+   ],
+   "backTranslation": "The completeness of the coming down of revelation before his death, peace and blessings of Allah be upon him. The succession of revelation at the end of the mission, unlike its beginning, when it stopped for a period.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4219:sharh",
+   "hadith": "4219",
+   "field": "sharh",
+   "ar": "عن جبلة بن سحيم قال: أصابنا عام قحط مع ابن الزبير رضي الله عنهما ، فأعطانا تمرا، فكان ابن عمر رضي الله عنهما يمر بنا ونحن نأكل، فيخبرنا أن النبي صلى الله عليه وسلم نهى أن يقرن الرجل بين التمرتين ونحوهما مما يؤكل أفرادا، إذا كان مع جماعة إلا بإذن أصحابه.\nفالشيء الذي جرت العادة أن يؤكل واحدة واحدة، كالتمر إذا كان معك جماعة فلا تأكل تمرتين في لقمة واحدة؛ لأن هذا يضر بإخوانك الذين معك، فلا تأكل أكثر منهم إلا إذا استأذنت، وقلت: تأذنون لي أن آكل تمرتين في آن واحد، فإن أذنوا لك فلا بأس.\nملحوظة: في صحيح البخاري: فرزقنا بأربع فتحات، والفاعل ابن الزبير، والمعنى أعطانا، وفي رواية البيهقي: فرزقنا بضم الراء بالبناء للمجهول، ويحتمل الرازق الله تعالى .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4219",
+   "sentences": [
+    "«عن جبلة بن سحيم قال: أصابنا عام» இப்னு ஸுபைர் ரழியல்லாஹு அன்ஹுமா அவர்களுடன் இருந்தபோது பஞ்ச ஆண்டு; அவர் எங்களுக்குப் பேரீச்சம் பழங்களை வழங்கினார்; நாங்கள் சாப்பிட்டுக் கொண்டிருக்கும்போது இப்னு உமர் ரழியல்லாஹு அன்ஹுமா அவர்கள் எங்களைக் கடந்து செல்வார்கள்; ஒருவர் ஒரு கூட்டத்துடன் இருக்கும்போது, தம் தோழர்களின் அனுமதியின்றி, தனித்தனியாக உண்ணப்படும் இரண்டு பேரீச்சம் பழங்களையும் அவை போன்றவற்றையும் சேர்த்து உண்பதை நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தடுத்தார்கள் என்று அவர்கள் எங்களுக்கு அறிவிப்பார்கள்.",
+    "ஆகவே, பேரீச்சம் பழம் போன்று ஒவ்வொன்றாக உண்ணப்படுவது வழக்கமாக உள்ள பொருளை, உம்முடன் ஒரு கூட்டம் இருந்தால், ஒரே கவளத்தில் இரண்டு பேரீச்சம் பழங்களாக உண்ணாதீர்;",
+    "ஏனெனில் இது உம்முடன் இருக்கும் உம் சகோதரர்களுக்குத் தீங்கிழைக்கும்; ஆகவே நீர் அனுமதி கேட்டு: ஒரே நேரத்தில் இரண்டு பேரீச்சம் பழங்களை உண்ண எனக்கு அனுமதிப்பீர்களா? என்று கூறினால் தவிர அவர்களை விட அதிகமாக உண்ணாதீர்; அவர்கள் உமக்கு அனுமதித்தால் குற்றமில்லை.",
+    "குறிப்பு: ஸஹீஹுல் புகாரியில்: «فرزقنا» நான்கு ஃபத்ஹாக்களுடன் உள்ளது, செய்பவர் இப்னு ஸுபைர் ஆவார், அதன் பொருள்: அவர் எங்களுக்கு வழங்கினார் என்பதாகும்; பைஹகீயின் அறிவிப்பில்: «فرزقنا» ரா எழுத்தில் ளம்மாவுடன், செய்பவர் குறிப்பிடப்படாத வடிவில் உள்ளது; வழங்கியவன் உயர்ந்தவனான அல்லாஹ்வாக இருக்கவும் வாய்ப்புள்ளது."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": "«عن جبلة بن سحيم قال: أصابنا عام» இப்னு ஸுபைர் ரழியல்லாஹு அன்ஹுமா அவர்களுடன் இருந்தபோது பஞ்ச ஆண்டு; அவர் எங்களுக்குப் பேரீச்சம் பழங்களை வழங்கினார்; நாங்கள் சாப்பிட்டுக் கொண்டிருக்கும்போது இப்னு உமர் ரழியல்லாஹு அன்ஹுமா அவர்கள் எங்களைக் கடந்து செல்வார்கள்; ஒருவர் ஒரு கூட்டத்துடன் இருக்கும்போது, தம் தோழர்களின் அனுமதியின்றி, தனித்தனியாக உண்ணப்படும் இரண்டு பேரீச்சம் பழங்களையும் அவை போன்றவற்றையும் சேர்த்து உண்பதை நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தடுத்தார்கள் என்று அவர்கள் எங்களுக்கு அறிவிப்பார்கள்.\n\nஆகவே, பேரீச்சம் பழம் போன்று ஒவ்வொன்றாக உண்ணப்படுவது வழக்கமாக உள்ள பொருளை, உம்முடன் ஒரு கூட்டம் இருந்தால், ஒரே கவளத்தில் இரண்டு பேரீச்சம் பழங்களாக உண்ணாதீர்; ஏனெனில் இது உம்முடன் இருக்கும் உம் சகோதரர்களுக்குத் தீங்கிழைக்கும்; ஆகவே நீர் அனுமதி கேட்டு: ஒரே நேரத்தில் இரண்டு பேரீச்சம் பழங்களை உண்ண எனக்கு அனுமதிப்பீர்களா? என்று கூறினால் தவிர அவர்களை விட அதிகமாக உண்ணாதீர்; அவர்கள் உமக்கு அனுமதித்தால் குற்றமில்லை.\n\nகுறிப்பு: ஸஹீஹுல் புகாரியில்: «فرزقنا» நான்கு ஃபத்ஹாக்களுடன் உள்ளது, செய்பவர் இப்னு ஸுபைர் ஆவார், அதன் பொருள்: அவர் எங்களுக்கு வழங்கினார் என்பதாகும்; பைஹகீயின் அறிவிப்பில்: «فرزقنا» ரா எழுத்தில் ளம்மாவுடன், செய்பவர் குறிப்பிடப்படாத வடிவில் உள்ளது; வழங்கியவன் உயர்ந்தவனான அல்லாஹ்வாக இருக்கவும் வாய்ப்புள்ளது.",
+   "backSentences": [
+    "«عن جبلة بن سحيم قال: أصابنا عام» of drought with Ibn al-Zubayr, may Allah be pleased with them both, and he gave us dates; and Ibn Umar, may Allah be pleased with them both, would pass by us while we were eating, and he told us that the Prophet, peace and blessings of Allah be upon him, forbade that a man join two dates and the like of what is eaten one by one, when he is with a group, except with the permission of his companions.",
+    "So a thing that custom has it be eaten one by one, like dates: if a group is with you, do not eat two dates in one mouthful;",
+    "because this harms your brothers who are with you; so do not eat more than them unless you ask permission and say: Will you permit me to eat two dates at once? If they permit you, there is no harm.",
+    "Note: in Sahih al-Bukhari: «فرزقنا» with four fathas, the doer is Ibn al-Zubayr, and the meaning is: he gave us; and in al-Bayhaqi's narration: «فرزقنا» with a damma on the letter Ra, in the form whose doer is not named, and the provider may be Allah the Exalted."
+   ],
+   "backTranslation": "«عن جبلة بن سحيم قال: أصابنا عام» of drought with Ibn al-Zubayr, may Allah be pleased with them both, and he gave us dates; and Ibn Umar, may Allah be pleased with them both, would pass by us while we were eating, and he told us that the Prophet, peace and blessings of Allah be upon him, forbade that a man join two dates and the like of what is eaten one by one, when he is with a group, except with the permission of his companions. So a thing that custom has it be eaten one by one, like dates: if a group is with you, do not eat two dates in one mouthful; because this harms your brothers who are with you; so do not eat more than them unless you ask permission and say: Will you permit me to eat two dates at once? If they permit you, there is no harm. Note: in Sahih al-Bukhari: «فرزقنا» with four fathas, the doer is Ibn al-Zubayr, and the meaning is: he gave us; and in al-Bayhaqi's narration: «فرزقنا» with a damma on the letter Ra, in the form whose doer is not named, and the provider may be Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "عن جبلة بن سحيم قال: أصابنا عام",
+    "فرزقنا"
+   ],
+   "keptMore": [
+    {
+     "ar": "فرزقنا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4219:benefits",
+   "hadith": "4219",
+   "field": "benefits",
+   "ar": [
+    "الاجتماع على الطعام سنة ممدوحة، وفيه بركة بخلاف الفُرقة.",
+    "جواز مراقبة العلماء لمن دونهم لتعليمهم السنة.",
+    "تحريم ظلم الآخرين في الأكل والشرب وكافة شؤون الحياة.",
+    "كراهة القران في الطعام من غير إذن لمن يأكل معهم لما فيه من ظلم لرفيقه.",
+    "قال العلماء: إن كان يعلم رضا الشركاء بقرنه بينهما جاز، والنهي عن القرآن من حسن الأدب في الأكل."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4219",
+   "sentences": [
+    "உணவின் மீது ஒன்றுகூடுவது புகழப்பட்ட சுன்னாவாகும்; பிரிந்திருப்பதற்கு மாறாக அதில் பரக்கத் உள்ளது.",
+    "அறிஞர்கள் தங்களுக்குக் கீழுள்ளவர்களுக்குச் சுன்னாவைக் கற்பிப்பதற்காக அவர்களைக் கண்காணிப்பது அனுமதிக்கப்பட்டதாகும்.",
+    "உண்பதிலும் பருகுவதிலும் வாழ்க்கையின் அனைத்து விவகாரங்களிலும் மற்றவர்களுக்கு அநீதி இழைப்பது தடை செய்யப்பட்டதாகும்.",
+    "உடன் உண்பவர்களின் அனுமதியின்றி உணவில் சேர்த்து உண்பது வெறுக்கத்தக்கதாகும்; ஏனெனில் அதில் தோழருக்கு அநீதி உள்ளது.",
+    "அறிஞர்கள் கூறினார்கள்: அவர் சேர்த்து உண்பதில் கூட்டாளிகள் திருப்தியடைவார்கள் என்று அவர் அறிந்தால் அது அனுமதிக்கப்பட்டதாகும்; சேர்த்து உண்பதைத் தடுப்பது உண்பதில் உள்ள நல்ல ஒழுக்கங்களில் உள்ளதாகும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "உணவின் மீது ஒன்றுகூடுவது புகழப்பட்ட சுன்னாவாகும்; பிரிந்திருப்பதற்கு மாறாக அதில் பரக்கத் உள்ளது.",
+    "அறிஞர்கள் தங்களுக்குக் கீழுள்ளவர்களுக்குச் சுன்னாவைக் கற்பிப்பதற்காக அவர்களைக் கண்காணிப்பது அனுமதிக்கப்பட்டதாகும்.",
+    "உண்பதிலும் பருகுவதிலும் வாழ்க்கையின் அனைத்து விவகாரங்களிலும் மற்றவர்களுக்கு அநீதி இழைப்பது தடை செய்யப்பட்டதாகும்.",
+    "உடன் உண்பவர்களின் அனுமதியின்றி உணவில் சேர்த்து உண்பது வெறுக்கத்தக்கதாகும்; ஏனெனில் அதில் தோழருக்கு அநீதி உள்ளது.",
+    "அறிஞர்கள் கூறினார்கள்: அவர் சேர்த்து உண்பதில் கூட்டாளிகள் திருப்தியடைவார்கள் என்று அவர் அறிந்தால் அது அனுமதிக்கப்பட்டதாகும்; சேர்த்து உண்பதைத் தடுப்பது உண்பதில் உள்ள நல்ல ஒழுக்கங்களில் உள்ளதாகும்."
+   ],
+   "backSentences": [
+    "Gathering over food is a praised Sunnah, and there is blessing in it, unlike separation.",
+    "It is permissible for scholars to watch over those below them in order to teach them the Sunnah.",
+    "The prohibition of wronging others in eating, drinking and all the affairs of life.",
+    "The dislike of joining (two dates) in food without the permission of those one eats with, because of the wrong to one's companion in it.",
+    "The scholars said: if he knows that his partners are pleased with his joining them, it is permitted; and the forbidding of joining is part of good manners in eating."
+   ],
+   "backTranslation": "Gathering over food is a praised Sunnah, and there is blessing in it, unlike separation. It is permissible for scholars to watch over those below them in order to teach them the Sunnah. The prohibition of wronging others in eating, drinking and all the affairs of life. The dislike of joining (two dates) in food without the permission of those one eats with, because of the wrong to one's companion in it. The scholars said: if he knows that his partners are pleased with his joining them, it is permitted; and the forbidding of joining is part of good manners in eating.",
+   "glossaryTerms": [
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.quran": "«القرآن» in benefit 5 is a slip in the Arabic for «القِران», joining two dates in one mouthful (the subject of the hadith and of benefit 4), not the Quran: rendered «சேர்த்து உண்பது», as ha"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4224:sharh",
+   "hadith": "4224",
+   "field": "sharh",
+   "ar": "تخبرنا عائشة رضي الله عنها أن النبي صلى الله عليه وسلم قال لها: \"يا عائشة هذا جبريل يقرأ عليك السلام\" وفي رواية \"يقرئك السلام\" أي: يهديك السلام، ويحييك بتحية الإسلام.\nفقالت: \"وعليه السلام ورحمة الله وبركاته\". \nثم إنه من السنة: إذا نُقل السلام من شخص إلى شخص أن يَرُّد عليه بقوله: \"وعليه السلام ورحمة الله وبركاته\"؛ لظاهر حديث عائشة رضي الله عنها . \nوإن قال: \"عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته\" فحسن؛ لأن هذا الذي نقل السلام محسن فتكافئه بالدعاء له. \nولكن هل يجب عليك أن تنقل الوصية إذا قال: سلِّم لي على فلان أو لا يجب؟\nفصَّل العلماء ذلك فقالوا: إن التزمت له بذلك وجب عليك؛ لأن الله تعالى يقول: (إن الله يأمركم أن تؤدوا الأمانات إلى أهلها)،[ النساء : 58] وأنت الآن تحملت هذا أما إذا قال: سلم لي على فلان وسكت أو قلت له مثلاً إذا تذكرت أو ما أشبه ذلك فهذا لا يلزم إلا إذا ذكرت، وقد التزمت له أن تسلم عليه إذ ذكرت، لكن الأحسن ألا يكلف الإنسان أحدًا بهذا؛ لأنه ربما يشق عليه ولكن يقول: سلم لي على من سأل عني، هذا طيب، أما أن يحمله فإن هذا لا ينفع؛ لأنه قد يستحي منك فيقول نعم أنقل سلامك ثم ينسى أو تطول المدة أو ما أشبه ذلك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4224",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தம்மிடம் கூறினார்கள் என்று ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்கள் நமக்கு அறிவிக்கிறார்கள்: «يا عائشة هذا جبريل يقرأ عليك السلام»; ஓர் அறிவிப்பில்: «يقرئك السلام» என்று உள்ளது; அதாவது: அவர் உமக்கு ஸலாமை அனுப்புகிறார், இஸ்லாத்தின் முகமனைக் கொண்டு உமக்கு முகமன் கூறுகிறார்.",
+    "ஆயிஷா அவர்கள் கூறினார்கள்: «وعليه السلام ورحمة الله وبركاته».",
+    "பின்னர், ஒருவரிடமிருந்து மற்றொருவருக்கு ஸலாம் எடுத்துச் செல்லப்பட்டால்: «وعليه السلام ورحمة الله وبركاته» என்று கூறி அவர் பதிலளிப்பது சுன்னாவில் உள்ளதாகும்;",
+    "ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்களின் ஹதீஸின் வெளிப்படையான கருத்தின்படி.",
+    "அவர்: «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته» என்று கூறினால் அதுவும் நல்லதே;",
+    "ஏனெனில் ஸலாமை எடுத்து வந்த இவர் நன்மை செய்தவர்; ஆகவே அவருக்காகத் துஆச் செய்வதன் மூலம் நீர் அவருக்குப் பிரதியுபகாரம் செய்கிறீர்.",
+    "ஆனால்: இன்னாருக்கு என் ஸலாமைச் சொல்லுங்கள் என்று ஒருவர் கூறினால், அந்த அமானிதத்தை எடுத்துச் செல்வது உம் மீது கடமையா, இல்லையா?",
+    "அறிஞர்கள் அதை விவரித்துக் கூறினார்கள்: அதை அவருக்கு நீர் ஏற்றுக்கொண்டிருந்தால் அது உம் மீது கடமையாகும்;",
+    "ஏனெனில் உயர்ந்தவனான அல்லாஹ் கூறுகிறான்: (inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā) [4:58]; நீர் இப்போது இதைச் சுமந்துள்ளீர்; ஆனால் அவர்: இன்னாருக்கு என் ஸலாமைச் சொல்லுங்கள் என்று கூறி நீர் மௌனமாக இருந்தால், அல்லது உதாரணமாக: எனக்கு நினைவு வந்தால் என்றோ அது போன்றதையோ நீர் அவரிடம் கூறினால், உமக்கு நினைவு வந்தால் தவிர இது கடமையாகாது; நினைவு வரும்போது அவருக்கு ஸலாம் சொல்வதாக நீர் ஏற்றுக்கொண்டுள்ளீர்; ஆனால் மனிதர் எவரையும் இதற்காகச் சிரமப்படுத்தாமல் இருப்பதே மிகச் சிறந்தது;",
+    "ஏனெனில் அது அவருக்குச் சிரமமாக இருக்கலாம்; மாறாக: என்னைப் பற்றி விசாரித்தவர்களுக்கு என் ஸலாமைச் சொல்லுங்கள் என்று அவர் கூறட்டும், இது நல்லது; ஆனால் அதை அவர் மீது சுமத்துவது பயனளிக்காது;",
+    "ஏனெனில் அவர் உம்மிடம் வெட்கப்பட்டு: ஆம், உம் ஸலாமை எடுத்துச் செல்கிறேன் என்று கூறிவிட்டு, பின்னர் மறந்துவிடலாம், அல்லது காலம் நீண்டுவிடலாம், அல்லது அது போன்றது நிகழலாம்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "text": "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தம்மிடம் கூறினார்கள் என்று ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்கள் நமக்கு அறிவிக்கிறார்கள்: «يا عائشة هذا جبريل يقرأ عليك السلام»; ஓர் அறிவிப்பில்: «يقرئك السلام» என்று உள்ளது; அதாவது: அவர் உமக்கு ஸலாமை அனுப்புகிறார், இஸ்லாத்தின் முகமனைக் கொண்டு உமக்கு முகமன் கூறுகிறார்.\n\nஆயிஷா அவர்கள் கூறினார்கள்: «وعليه السلام ورحمة الله وبركاته».\n\nபின்னர், ஒருவரிடமிருந்து மற்றொருவருக்கு ஸலாம் எடுத்துச் செல்லப்பட்டால்: «وعليه السلام ورحمة الله وبركاته» என்று கூறி அவர் பதிலளிப்பது சுன்னாவில் உள்ளதாகும்; ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்களின் ஹதீஸின் வெளிப்படையான கருத்தின்படி.\n\nஅவர்: «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته» என்று கூறினால் அதுவும் நல்லதே; ஏனெனில் ஸலாமை எடுத்து வந்த இவர் நன்மை செய்தவர்; ஆகவே அவருக்காகத் துஆச் செய்வதன் மூலம் நீர் அவருக்குப் பிரதியுபகாரம் செய்கிறீர்.\n\nஆனால்: இன்னாருக்கு என் ஸலாமைச் சொல்லுங்கள் என்று ஒருவர் கூறினால், அந்த அமானிதத்தை எடுத்துச் செல்வது உம் மீது கடமையா, இல்லையா?\n\nஅறிஞர்கள் அதை விவரித்துக் கூறினார்கள்: அதை அவருக்கு நீர் ஏற்றுக்கொண்டிருந்தால் அது உம் மீது கடமையாகும்; ஏனெனில் உயர்ந்தவனான அல்லாஹ் கூறுகிறான்: (inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā) [4:58]; நீர் இப்போது இதைச் சுமந்துள்ளீர்; ஆனால் அவர்: இன்னாருக்கு என் ஸலாமைச் சொல்லுங்கள் என்று கூறி நீர் மௌனமாக இருந்தால், அல்லது உதாரணமாக: எனக்கு நினைவு வந்தால் என்றோ அது போன்றதையோ நீர் அவரிடம் கூறினால், உமக்கு நினைவு வந்தால் தவிர இது கடமையாகாது; நினைவு வரும்போது அவருக்கு ஸலாம் சொல்வதாக நீர் ஏற்றுக்கொண்டுள்ளீர்; ஆனால் மனிதர் எவரையும் இதற்காகச் சிரமப்படுத்தாமல் இருப்பதே மிகச் சிறந்தது; ஏனெனில் அது அவருக்குச் சிரமமாக இருக்கலாம்; மாறாக: என்னைப் பற்றி விசாரித்தவர்களுக்கு என் ஸலாமைச் சொல்லுங்கள் என்று அவர் கூறட்டும், இது நல்லது; ஆனால் அதை அவர் மீது சுமத்துவது பயனளிக்காது; ஏனெனில் அவர் உம்மிடம் வெட்கப்பட்டு: ஆம், உம் ஸலாமை எடுத்துச் செல்கிறேன் என்று கூறிவிட்டு, பின்னர் மறந்துவிடலாம், அல்லது காலம் நீண்டுவிடலாம், அல்லது அது போன்றது நிகழலாம்.",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, tells us that the Prophet, peace and blessings of Allah be upon him, said to her: «يا عائشة هذا جبريل يقرأ عليك السلام», and in a narration: «يقرئك السلام», that is: he sends you greetings of peace and greets you with the greeting of Islam.",
+    "Aisha said: «وعليه السلام ورحمة الله وبركاته».",
+    "Then it is of the Sunnah, when greetings of peace are conveyed from one person to another, that he replies by saying: «وعليه السلام ورحمة الله وبركاته»;",
+    "according to the apparent meaning of the hadith of Aisha, may Allah be pleased with her.",
+    "And if he says: «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته», it is good;",
+    "because the one who conveyed the greeting has done good, so you repay him with supplication for him.",
+    "But must you convey what was entrusted if he says: Give my greetings to so-and-so, or is it not obligatory?",
+    "The scholars gave details and said: If you committed yourself to him to do it, it is obligatory on you;",
+    "because Allah the Exalted says: (inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā) [4:58], and you have now taken this on; but if he said: Give my greetings to so-and-so, and you kept silent, or you said to him, for example: if I remember, or the like, this is not binding except if you remember, and you committed yourself to him to greet him when you remember; but it is better that a person does not burden anyone with this;",
+    "because it may be hard on him; rather let him say: Give my greetings to whoever asked about me; this is good; but to burden him with it does not help;",
+    "because he may be shy of you and say: Yes, I will convey your greeting, then forget, or the time gets long, or the like."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, tells us that the Prophet, peace and blessings of Allah be upon him, said to her: «يا عائشة هذا جبريل يقرأ عليك السلام», and in a narration: «يقرئك السلام», that is: he sends you greetings of peace and greets you with the greeting of Islam. Aisha said: «وعليه السلام ورحمة الله وبركاته». Then it is of the Sunnah, when greetings of peace are conveyed from one person to another, that he replies by saying: «وعليه السلام ورحمة الله وبركاته»; according to the apparent meaning of the hadith of Aisha, may Allah be pleased with her. And if he says: «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته», it is good; because the one who conveyed the greeting has done good, so you repay him with supplication for him. But must you convey what was entrusted if he says: Give my greetings to so-and-so, or is it not obligatory? The scholars gave details and said: If you committed yourself to him to do it, it is obligatory on you; because Allah the Exalted says: (inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā) [4:58], and you have now taken this on; but if he said: Give my greetings to so-and-so, and you kept silent, or you said to him, for example: if I remember, or the like, this is not binding except if you remember, and you committed yourself to him to greet him when you remember; but it is better that a person does not burden anyone with this; because it may be hard on him; rather let him say: Give my greetings to whoever asked about me; this is good; but to burden him with it does not help; because he may be shy of you and say: Yes, I will convey your greeting, then forget, or the time gets long, or the like.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.islam",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.sunnah",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يا عائشة هذا جبريل يقرأ عليك السلام",
+    "يقرئك السلام",
+    "وعليه السلام ورحمة الله وبركاته",
+    "وعليه السلام ورحمة الله وبركاته",
+    "عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إن الله يأمركم أن تؤدوا الأمانات إلى أهلها",
+     "sura": 4,
+     "aya": 58,
+     "whole": false,
+     "translit": "inna Allāha ya'murukum an tu'addū al-amānāti ilā ahlihā"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "يقرئك السلام",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4224:benefits",
+   "hadith": "4224",
+   "field": "benefits",
+   "ar": [
+    "إثبات وجود الملائكة وأنهم أصناف متعددة مكلفون بأعمال مختلفة فمنهم خزنة الجنة، ومنهم خزنة النار، ومنهم الحفظة، ومنهم جبريل الأمين سفير الله إلى أنبيائه.",
+    "بيان فضل عائشة -رضي الله عنها- ومكانتها، وعلو منزلتها.",
+    "تسليم الملائكة على الناس.",
+    "مشروعية تبليغ السلام من الغائب ووجوب الرد عليه.",
+    "جواز سلام الرجل الأجنبي على المرأة عند أمن الريبة، وزاد البخاري في روايته: أنها قالت: ترى ما لا نرى يا رسول الله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4224",
+   "sentences": [
+    "வானவர்கள் இருப்பதை உறுதிப்படுத்துதல்; அவர்கள் வெவ்வேறு பணிகள் ஒப்படைக்கப்பட்ட பல வகையினர் என்பதையும்: அவர்களில் சொர்க்கத்தின் காவலர்கள் உள்ளனர், நரகத்தின் காவலர்கள் உள்ளனர், பாதுகாவலர்கள் உள்ளனர், அல்லாஹ் தன் நபிமார்களிடம் அனுப்பும் தூதரான நம்பிக்கைக்குரிய ஜிப்ரீலும் அவர்களில் உள்ளார்.",
+    "ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்களின் சிறப்பையும், அந்தஸ்தையும், உயர்ந்த தகுதியையும் தெளிவுபடுத்துதல்.",
+    "வானவர்கள் மனிதர்களுக்கு ஸலாம் கூறுதல்.",
+    "இல்லாதவரிடமிருந்து ஸலாமை எடுத்துச் செல்வது மார்க்கத்தில் உள்ளது என்பதும், அதற்குப் பதிலளிப்பது கடமை என்பதும்.",
+    "சந்தேகம் ஏற்படும் என்ற அச்சம் இல்லாதபோது அந்நிய ஆண் ஒரு பெண்ணுக்கு ஸலாம் கூறுவது அனுமதிக்கப்பட்டதாகும்; புகாரீ தம் அறிவிப்பில் அவர்கள் கூறியதாக இதைக் கூடுதலாக அறிவித்துள்ளார்: «ترى ما لا نرى يا رسول الله»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "வானவர்கள் இருப்பதை உறுதிப்படுத்துதல்; அவர்கள் வெவ்வேறு பணிகள் ஒப்படைக்கப்பட்ட பல வகையினர் என்பதையும்: அவர்களில் சொர்க்கத்தின் காவலர்கள் உள்ளனர், நரகத்தின் காவலர்கள் உள்ளனர், பாதுகாவலர்கள் உள்ளனர், அல்லாஹ் தன் நபிமார்களிடம் அனுப்பும் தூதரான நம்பிக்கைக்குரிய ஜிப்ரீலும் அவர்களில் உள்ளார்.",
+    "ஆயிஷா ரழியல்லாஹு அன்ஹா அவர்களின் சிறப்பையும், அந்தஸ்தையும், உயர்ந்த தகுதியையும் தெளிவுபடுத்துதல்.",
+    "வானவர்கள் மனிதர்களுக்கு ஸலாம் கூறுதல்.",
+    "இல்லாதவரிடமிருந்து ஸலாமை எடுத்துச் செல்வது மார்க்கத்தில் உள்ளது என்பதும், அதற்குப் பதிலளிப்பது கடமை என்பதும்.",
+    "சந்தேகம் ஏற்படும் என்ற அச்சம் இல்லாதபோது அந்நிய ஆண் ஒரு பெண்ணுக்கு ஸலாம் கூறுவது அனுமதிக்கப்பட்டதாகும்; புகாரீ தம் அறிவிப்பில் அவர்கள் கூறியதாக இதைக் கூடுதலாக அறிவித்துள்ளார்: «ترى ما لا نرى يا رسول الله»."
+   ],
+   "backSentences": [
+    "Affirming the existence of the angels, and that they are of many kinds charged with different works: among them are the keepers of Paradise, the keepers of the Fire, the guardians, and Jibril the trustworthy, Allah's envoy to His prophets.",
+    "Showing the virtue of Aisha, may Allah be pleased with her, her standing and her high rank.",
+    "The angels greeting people with peace.",
+    "The legitimacy of conveying greetings of peace from one who is absent, and the obligation to reply to it.",
+    "It is permissible for an unrelated man to greet a woman with peace when there is no fear of suspicion; and al-Bukhari added in his narration that she said: «ترى ما لا نرى يا رسول الله»."
+   ],
+   "backTranslation": "Affirming the existence of the angels, and that they are of many kinds charged with different works: among them are the keepers of Paradise, the keepers of the Fire, the guardians, and Jibril the trustworthy, Allah's envoy to His prophets. Showing the virtue of Aisha, may Allah be pleased with her, her standing and her high rank. The angels greeting people with peace. The legitimacy of conveying greetings of peace from one who is absent, and the obligation to reply to it. It is permissible for an unrelated man to greet a woman with peace when there is no fear of suspicion; and al-Bukhari added in his narration that she said: «ترى ما لا نرى يا رسول الله».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.malaikah",
+    "s.nar",
+    "s.ra"
+   ],
+   "keptArabic": [
+    "ترى ما لا نرى يا رسول الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "ترى ما لا نرى يا رسول الله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
