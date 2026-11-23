@@ -11437,6 +11437,322 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "5271:sharh",
+   "hadith": "5271",
+   "field": "sharh",
+   "ar": "عن عليّ بن ربيعة وهو من كبار التابعين قال شهدت أي حضرت عليّ بن أبي طالب أتي بدابته، والدابة في أصل اللغة ما يدبّ على وجه الأرض، ثم خصها العرف بذات الأربع، ليركبها فلما وضع رجله في الركاب قال (بسم الله) أي أركب (فلما استوى) أي استقرّ على ظهرها قال (الحمد لله) أي على هذه النعمة العظيمة، وهي تذليل الوحش النافر وإطاعته لنا على ركوبه محفوظين من شره كما صرح به بقوله (الذي سخر) أي ذلل لنا أي لأجلنا هذا المركوب وما كنا له أي لتسخيره مقرنين أي مطيقين (وإنا إلى ربنا لمنقلبون، ثم قال) أي بعد حمده المقيد بالثناء بما أنعم عليه (الحمد لله) حمداً غير مقيد بشىء (ثلاث مرات) وفي التكرير إشعار بعظم جلال الله سبحانه وأن العبد لا يقدر الله حق قدره وهو مأمور بالدأب في طاعته حسب استطاعته، (الله أكبر ثلاث مرات) والتكرير للمبالغة في ذلك، (ثم قال سبحانك) أي أقدسك تقديساً مطلقاً، (إني ظلمت نفسي) بعدم القيام بحقك لشهود التقصير في شكر هذه النعمة العظمى ولو بغفلة أو خطرة أو نظرة (فاغفر لي) أي استر ذنوبي بعدم المؤاخذة بالعقاب عليها (إنه لا يغفر الذنوب إلا أنت) وفيه إشارة بالاعتراف بتقصيره مع إنعام الله وتكثيره (ثم ضحك فقيل) أي: فقال ابن ربيعة، وفي نسخة مصححة من «الشمائل» «فقلت» (يا أمير المؤمنين من أي شيء ضحكت) لما لم يظهر ما يتعجب منه مما ينشأ عنه الضحك استفهمه عن سببه وقدم نداءه على سؤاله كما هو الأدب في الخطاب، (قال: رأيت) أي أبصرت (النبي صنع كما صنعت) من الركوب والذكر في أماكنه (ثم ضحك فقلت: يا رسول الله من أي شيء ضحكت) (قال: إن ربك سبحانه يعجب من عبده) إضافة تشريف (إذا قال رب اغفر لي ذنوبي يعلم): أي قال ذلك عالماً غير غافل (أنه لا يغفر الذنوب غيري).",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5271",
+   "sentences": [
+    "Daga Ali ɗan Rabi'a, wanda yana cikin manyan Tabi'ai, ya ce: na shaida, wato na halarta, an kawo wa Ali ɗan Abu Ɗalib dabbarsa, dabba kuma a asalin harshe ita ce duk abin da ke tafiya a doron ƙasa, sannan al'ada ta keɓance ta ga mai ƙafa huɗu, «ليركبها فلما وضع رجله في الركاب قال» «بسم الله», wato ina hawa, «فلما استوى», wato ya zauna daram a bayanta, ya ce «الحمد لله», wato a kan wannan babbar ni'ima, ita ce horar da dabbar daji mai gudu da biyayyarta gare mu wajen hawanta muna tsare daga sharrinta, kamar yadda ya bayyana hakan da faɗinsa «الذي سخر», wato ya horar mana, wato saboda mu, wannan abin hawa, «وما كنا له», wato ga horar da shi, «مقرنين», wato masu iko, «وإنا إلى ربنا لمنقلبون، ثم قال», wato bayan godiyarsa da aka ƙayyade da yabo a kan abin da Ya yi masa ni'ima da shi, «الحمد لله», godiya marar ƙayyadewa da wani abu, «ثلاث مرات», kuma a cikin maimaitawar akwai nuni ga girman ɗaukakar Allah, tsarki ya tabbata a gare Shi, da cewa bawa ba ya iya girmama Allah yadda ya cancanta, kuma an umarce shi da dagewa wajen yi masa biyayya gwargwadon ikonsa, «الله أكبر ثلاث مرات», maimaitawar kuma don ƙarfafawa ce a cikin haka, «ثم قال سبحانك», wato ina tsarkake Ka tsarkakewa cikakkiya, «إني ظلمت نفسي», da rashin tsayuwa da haƙƙinKa saboda ganin gazawa wajen gode wa wannan babbar ni'ima ko da da gafala ne ko wani tunani ko wani kallo, «فاغفر لي», wato ka suturta zunubaina da rashin kama ni da azaba a kansu, «إنه لا يغفر الذنوب إلا أنت», kuma a cikinsa akwai nuni ga amincewa da gazawarsa tare da ni'imar Allah da yawaitarta, «ثم ضحك فقيل», wato Ibn Rabi'a ya ce, kuma a cikin wani ingantaccen kwafi na littafin Shama'il akwai «فقلت», «يا أمير المؤمنين من أي شيء ضحكت», tun da abin da ake mamaki da shi wanda dariya ke tasowa daga gare shi bai bayyana ba, sai ya tambaye shi game da dalilinsa, ya kuma gabatar da kiransa kafin tambayarsa kamar yadda ladabi yake a cikin magana, «قال: رأيت», wato na gani, «النبي صنع كما صنعت», na hawa da zikiri a wurarensa, «ثم ضحك فقلت: يا رسول الله من أي شيء ضحكت», «قال: إن ربك سبحانه يعجب من عبده», danganawa ce ta girmamawa, «إذا قال رب اغفر لي ذنوبي يعلم», wato ya faɗi haka yana sane ba mai gafala ba, «أنه لا يغفر الذنوب غيري»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Daga Ali ɗan Rabi'a, wanda yana cikin manyan Tabi'ai, ya ce: na shaida, wato na halarta, an kawo wa Ali ɗan Abu Ɗalib dabbarsa, dabba kuma a asalin harshe ita ce duk abin da ke tafiya a doron ƙasa, sannan al'ada ta keɓance ta ga mai ƙafa huɗu, «ليركبها فلما وضع رجله في الركاب قال» «بسم الله», wato ina hawa, «فلما استوى», wato ya zauna daram a bayanta, ya ce «الحمد لله», wato a kan wannan babbar ni'ima, ita ce horar da dabbar daji mai gudu da biyayyarta gare mu wajen hawanta muna tsare daga sharrinta, kamar yadda ya bayyana hakan da faɗinsa «الذي سخر», wato ya horar mana, wato saboda mu, wannan abin hawa, «وما كنا له», wato ga horar da shi, «مقرنين», wato masu iko, «وإنا إلى ربنا لمنقلبون، ثم قال», wato bayan godiyarsa da aka ƙayyade da yabo a kan abin da Ya yi masa ni'ima da shi, «الحمد لله», godiya marar ƙayyadewa da wani abu, «ثلاث مرات», kuma a cikin maimaitawar akwai nuni ga girman ɗaukakar Allah, tsarki ya tabbata a gare Shi, da cewa bawa ba ya iya girmama Allah yadda ya cancanta, kuma an umarce shi da dagewa wajen yi masa biyayya gwargwadon ikonsa, «الله أكبر ثلاث مرات», maimaitawar kuma don ƙarfafawa ce a cikin haka, «ثم قال سبحانك», wato ina tsarkake Ka tsarkakewa cikakkiya, «إني ظلمت نفسي», da rashin tsayuwa da haƙƙinKa saboda ganin gazawa wajen gode wa wannan babbar ni'ima ko da da gafala ne ko wani tunani ko wani kallo, «فاغفر لي», wato ka suturta zunubaina da rashin kama ni da azaba a kansu, «إنه لا يغفر الذنوب إلا أنت», kuma a cikinsa akwai nuni ga amincewa da gazawarsa tare da ni'imar Allah da yawaitarta, «ثم ضحك فقيل», wato Ibn Rabi'a ya ce, kuma a cikin wani ingantaccen kwafi na littafin Shama'il akwai «فقلت», «يا أمير المؤمنين من أي شيء ضحكت», tun da abin da ake mamaki da shi wanda dariya ke tasowa daga gare shi bai bayyana ba, sai ya tambaye shi game da dalilinsa, ya kuma gabatar da kiransa kafin tambayarsa kamar yadda ladabi yake a cikin magana, «قال: رأيت», wato na gani, «النبي صنع كما صنعت», na hawa da zikiri a wurarensa, «ثم ضحك فقلت: يا رسول الله من أي شيء ضحكت», «قال: إن ربك سبحانه يعجب من عبده», danganawa ce ta girmamawa, «إذا قال رب اغفر لي ذنوبي يعلم», wato ya faɗi haka yana sane ba mai gafala ba, «أنه لا يغفر الذنوب غيري».",
+   "backSentences": [
+    "From Ali ibn Rabi'a, who is among the great Followers, he said: I witnessed, that is, I was present, Ali ibn Abi Talib was brought his mount, and a mount in the root of the language is whatever moves on the face of the earth, then custom made it particular to the four-legged, «ليركبها فلما وضع رجله في الركاب قال» «بسم الله», that is: I ride, «فلما استوى», that is, he settled firmly on its back, he said «الحمد لله», that is, for this great blessing, which is the taming of the fleeing wild beast and its obeying us in riding it while we are kept safe from its harm, as he made clear by his saying «الذي سخر», that is, He tamed for us, that is, for our sake, this mount, «وما كنا له», that is, for taming it, «مقرنين», that is, able, «وإنا إلى ربنا لمنقلبون، ثم قال», that is, after his praise bound with extolling for what He blessed him with, «الحمد لله», a praise not bound by anything, «ثلاث مرات», and in the repetition there is a sign of the greatness of the majesty of Allah, glory be to Him, and that the servant cannot esteem Allah as He deserves, and he is commanded to persist in obeying Him as far as he is able, «الله أكبر ثلاث مرات», and the repetition is for emphasis in that, «ثم قال سبحانك», that is, I declare You holy with an absolute declaring holy, «إني ظلمت نفسي», by not fulfilling Your right, on seeing the shortcoming in thanking for this greatest blessing, even if by heedlessness or a passing thought or a glance, «فاغفر لي», that is, cover my sins by not taking me to account with punishment for them, «إنه لا يغفر الذنوب إلا أنت», and in it is a sign of admitting his shortcoming along with the blessing of Allah and its abundance, «ثم ضحك فقيل», that is, Ibn Rabi'a said, and in a corrected copy of the book al-Shama'il there is «فقلت», «يا أمير المؤمنين من أي شيء ضحكت», since what is wondered at, from which laughter arises, did not appear, he asked him about its cause, and put his calling him before his question, as is the good manner in speaking, «قال: رأيت», that is, I saw, «النبي صنع كما صنعت», of riding and remembrance in their places, «ثم ضحك فقلت: يا رسول الله من أي شيء ضحكت», «قال: إن ربك سبحانه يعجب من عبده», an attribution of honour, «إذا قال رب اغفر لي ذنوبي يعلم», that is, he said that knowing, not heedless, «أنه لا يغفر الذنوب غيري»."
+   ],
+   "backTranslation": "From Ali ibn Rabi'a, who is among the great Followers, he said: I witnessed, that is, I was present, Ali ibn Abi Talib was brought his mount, and a mount in the root of the language is whatever moves on the face of the earth, then custom made it particular to the four-legged, «ليركبها فلما وضع رجله في الركاب قال» «بسم الله», that is: I ride, «فلما استوى», that is, he settled firmly on its back, he said «الحمد لله», that is, for this great blessing, which is the taming of the fleeing wild beast and its obeying us in riding it while we are kept safe from its harm, as he made clear by his saying «الذي سخر», that is, He tamed for us, that is, for our sake, this mount, «وما كنا له», that is, for taming it, «مقرنين», that is, able, «وإنا إلى ربنا لمنقلبون، ثم قال», that is, after his praise bound with extolling for what He blessed him with, «الحمد لله», a praise not bound by anything, «ثلاث مرات», and in the repetition there is a sign of the greatness of the majesty of Allah, glory be to Him, and that the servant cannot esteem Allah as He deserves, and he is commanded to persist in obeying Him as far as he is able, «الله أكبر ثلاث مرات», and the repetition is for emphasis in that, «ثم قال سبحانك», that is, I declare You holy with an absolute declaring holy, «إني ظلمت نفسي», by not fulfilling Your right, on seeing the shortcoming in thanking for this greatest blessing, even if by heedlessness or a passing thought or a glance, «فاغفر لي», that is, cover my sins by not taking me to account with punishment for them, «إنه لا يغفر الذنوب إلا أنت», and in it is a sign of admitting his shortcoming along with the blessing of Allah and its abundance, «ثم ضحك فقيل», that is, Ibn Rabi'a said, and in a corrected copy of the book al-Shama'il there is «فقلت», «يا أمير المؤمنين من أي شيء ضحكت», since what is wondered at, from which laughter arises, did not appear, he asked him about its cause, and put his calling him before his question, as is the good manner in speaking, «قال: رأيت», that is, I saw, «النبي صنع كما صنعت», of riding and remembrance in their places, «ثم ضحك فقلت: يا رسول الله من أي شيء ضحكت», «قال: إن ربك سبحانه يعجب من عبده», an attribution of honour, «إذا قال رب اغفر لي ذنوبي يعلم», that is, he said that knowing, not heedless, «أنه لا يغفر الذنوب غيري».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "ليركبها فلما وضع رجله في الركاب قال",
+    "بسم الله",
+    "فلما استوى",
+    "الحمد لله",
+    "الذي سخر",
+    "وما كنا له",
+    "مقرنين",
+    "وإنا إلى ربنا لمنقلبون، ثم قال",
+    "ثلاث مرات",
+    "الله أكبر ثلاث مرات",
+    "ثم قال سبحانك",
+    "إني ظلمت نفسي",
+    "فاغفر لي",
+    "إنه لا يغفر الذنوب إلا أنت",
+    "ثم ضحك فقيل",
+    "فقلت",
+    "يا أمير المؤمنين من أي شيء ضحكت",
+    "قال: رأيت",
+    "النبي صنع كما صنعت",
+    "ثم ضحك فقلت: يا رسول الله من أي شيء ضحكت",
+    "قال: إن ربك سبحانه يعجب من عبده",
+    "إذا قال رب اغفر لي ذنوبي يعلم",
+    "أنه لا يغفر الذنوب غيري"
+   ],
+   "keptMore": [
+    {
+     "ar": "وما كنا له",
+     "why": "speech"
+    },
+    {
+     "ar": "مقرنين",
+     "why": "speech"
+    },
+    {
+     "ar": "النبي صنع كما صنعت",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5271:benefits",
+   "hadith": "5271",
+   "field": "benefits",
+   "ar": [
+    "استحباب التسمية عند الركوب.",
+    "الإكثار من الاستغفار، وخاصة عند مقارنة التقصير بعظيم فضل الله تعالى.",
+    "استحباب هذا الذكر الذي في الحديث عند ركوب الدابة.",
+    "دعاء السفر محله عند الاستقرار في وسيلة السفر.",
+    "تأسي الصحابة بالنبي -صلى الله عليه وسلم- في أحواله وأفعاله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5271",
+   "sentences": [
+    "Mustahabbancin ambaton sunan Allah yayin hawa.",
+    "Yawaita neman gafara, musamman yayin kwatanta gazawa da girman falalar Allah Maɗaukakin Sarki.",
+    "Mustahabbancin wannan zikiri da ke cikin hadisin yayin hawan dabba.",
+    "Addu'ar tafiya wurinta shi ne lokacin da aka zauna daram a cikin abin hawan tafiya.",
+    "Koyin Sahabbai da Annabi, tsira da amincin Allah su tabbata agare shi, a cikin halayensa da ayyukansa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Mustahabbancin ambaton sunan Allah yayin hawa.",
+    "Yawaita neman gafara, musamman yayin kwatanta gazawa da girman falalar Allah Maɗaukakin Sarki.",
+    "Mustahabbancin wannan zikiri da ke cikin hadisin yayin hawan dabba.",
+    "Addu'ar tafiya wurinta shi ne lokacin da aka zauna daram a cikin abin hawan tafiya.",
+    "Koyin Sahabbai da Annabi, tsira da amincin Allah su tabbata agare shi, a cikin halayensa da ayyukansa."
+   ],
+   "backSentences": [
+    "The recommendation of mentioning the name of Allah when riding.",
+    "Asking forgiveness much, especially when comparing one's shortcoming with the greatness of the favour of Allah the Exalted.",
+    "The recommendation of this remembrance that is in the hadith when riding a mount.",
+    "The place of the travel supplication is when one has settled in the means of travel.",
+    "The Companions following the example of the Prophet, peace and blessings of Allah be upon him, in his states and his deeds."
+   ],
+   "backTranslation": "The recommendation of mentioning the name of Allah when riding. Asking forgiveness much, especially when comparing one's shortcoming with the greatness of the favour of Allah the Exalted. The recommendation of this remembrance that is in the hadith when riding a mount. The place of the travel supplication is when one has settled in the means of travel. The Companions following the example of the Prophet, peace and blessings of Allah be upon him, in his states and his deeds.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5337:sharh",
+   "hadith": "5337",
+   "field": "sharh",
+   "ar": "العطاس نعمة، وهو خروج أبخرة من الجسم، انحباسها يسبب خمولًا في الجسم، فلذا يستحب للعاطس أن يحمد الله تعالى أن سهّل خروج هذه الأبخرة من جسمه، ولأن العطاس من الله، والتثاؤب من الشيطان، فالعطاس دليلٌ على نشاط جسم الإنسان، ولهذا يجد الإنسان راحة بعد العطاس.\nويقول سامعه: يرحمك الله، وهو دعاء مناسب لمن عوفي في بدنه، ثم يجيب العاطس فيقول: يهديكم الله ويصلح بالكم.\nفهذه من الحقوق التي بينها النبي صلى الله عليه وسلم إذا قام بها الناس بعضهم مع بعض، حصل بذلك الألفة والمودة وزال ما في القلوب والنفوس من الضغائن والأحقاد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5337",
+   "sentences": [
+    "Atishawa ni'ima ce, ita ce fitar wasu tururi daga jiki, wanda tsarewarsu ke haifar da kasala a jiki, saboda haka ya kasance mustahabbi ga mai atishawa ya gode wa Allah Maɗaukakin Sarki da Ya sauƙaƙa fitar waɗannan tururi daga jikinsa, kuma domin atishawa daga Allah take, hamma kuma daga Shaiɗan, to atishawa alama ce ta kuzarin jikin mutum, saboda haka mutum yakan sami hutu bayan atishawa.",
+    "Wanda ya ji shi kuma ya ce: «يرحمك الله», kuma ita addu'a ce da ta dace ga wanda aka ba lafiya a jikinsa, sannan mai atishawa ya amsa ya ce: «يهديكم الله ويصلح بالكم».",
+    "Waɗannan suna daga cikin haƙƙoƙin da Annabi, tsira da amincin Allah su tabbata agare shi, ya bayyana, idan mutane suka tsayu da su a tsakaninsu, to shaƙuwa da ƙauna za su samu da haka, kuma abin da ke cikin zukata da rayuka na gaba da ƙiyayya zai gushe."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "Atishawa ni'ima ce, ita ce fitar wasu tururi daga jiki, wanda tsarewarsu ke haifar da kasala a jiki, saboda haka ya kasance mustahabbi ga mai atishawa ya gode wa Allah Maɗaukakin Sarki da Ya sauƙaƙa fitar waɗannan tururi daga jikinsa, kuma domin atishawa daga Allah take, hamma kuma daga Shaiɗan, to atishawa alama ce ta kuzarin jikin mutum, saboda haka mutum yakan sami hutu bayan atishawa.\n\nWanda ya ji shi kuma ya ce: «يرحمك الله», kuma ita addu'a ce da ta dace ga wanda aka ba lafiya a jikinsa, sannan mai atishawa ya amsa ya ce: «يهديكم الله ويصلح بالكم».\n\nWaɗannan suna daga cikin haƙƙoƙin da Annabi, tsira da amincin Allah su tabbata agare shi, ya bayyana, idan mutane suka tsayu da su a tsakaninsu, to shaƙuwa da ƙauna za su samu da haka, kuma abin da ke cikin zukata da rayuka na gaba da ƙiyayya zai gushe.",
+   "backSentences": [
+    "Sneezing is a blessing; it is the coming out of vapours from the body whose being held in causes sluggishness in the body, so it is recommended for the one who sneezes to praise Allah the Exalted that He made easy the coming out of these vapours from his body, and because sneezing is from Allah and yawning is from the devil, sneezing is a sign of the liveliness of a person's body, and for this a person finds relief after sneezing.",
+    "And the one who hears him says: «يرحمك الله», and it is a supplication fitting for one who has been given well-being in his body; then the one who sneezed answers and says: «يهديكم الله ويصلح بالكم».",
+    "These are among the rights that the Prophet, peace and blessings of Allah be upon him, made clear; when people fulfil them with one another, closeness and affection come about by that, and what is in hearts and souls of grudges and hatred goes away."
+   ],
+   "backTranslation": "Sneezing is a blessing; it is the coming out of vapours from the body whose being held in causes sluggishness in the body, so it is recommended for the one who sneezes to praise Allah the Exalted that He made easy the coming out of these vapours from his body, and because sneezing is from Allah and yawning is from the devil, sneezing is a sign of the liveliness of a person's body, and for this a person finds relief after sneezing. And the one who hears him says: «يرحمك الله», and it is a supplication fitting for one who has been given well-being in his body; then the one who sneezed answers and says: «يهديكم الله ويصلح بالكم». These are among the rights that the Prophet, peace and blessings of Allah be upon him, made clear; when people fulfil them with one another, closeness and affection come about by that, and what is in hearts and souls of grudges and hatred goes away.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.shaytan",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يرحمك الله",
+    "يهديكم الله ويصلح بالكم"
+   ],
+   "keptMore": [
+    {
+     "ar": "يرحمك الله",
+     "why": "speech"
+    },
+    {
+     "ar": "يهديكم الله ويصلح بالكم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5337:benefits",
+   "hadith": "5337",
+   "field": "benefits",
+   "ar": [
+    "العطاس نعمة من نعم الله -تعالى-، ولذا أُمر العاطس بحمد الله عند تجدد هذه النعمة.",
+    "ينبغي للعاطس أن يُكافئ من دعا له بالرحمة، بأن يدعو له بالهداية وصلاح الحال مما يدعم الحب والإخاء.",
+    "من سمع العاطس يحمد الله؛ فإنه مأمور أيضًا بأن يقول له: يرحمك الله، وهو دعاء مناسب لمن عوفي في بدنه.",
+    "دلت السنة أن تشميت العاطس مقتصر على المسلمين فيما بينهم، وأما غيرهم فلا يدعى لهم بالرحمة، وإنما يدعى لهم بالهداية وصلاح البال."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5337",
+   "sentences": [
+    "Atishawa ni'ima ce daga cikin ni'imomin Allah Maɗaukakin Sarki, saboda haka aka umarci mai atishawa da ya gode wa Allah yayin sabuntuwar wannan ni'ima.",
+    "Ya kamata mai atishawa ya saka wa wanda ya yi masa addu'ar rahama, ta hanyar yi masa addu'ar shiriya da gyaruwar hali, abin da ke ƙarfafa soyayya da 'yan'uwantaka.",
+    "Wanda ya ji mai atishawa yana gode wa Allah;",
+    "to shi ma an umarce shi da ya ce masa: «يرحمك الله», kuma ita addu'a ce da ta dace ga wanda aka ba lafiya a jikinsa.",
+    "Sunna ta nuna cewa yi wa mai atishawa addu'a an taƙaita shi ga Musulmai a tsakaninsu, amma waɗanda ba su ba, ba a yi musu addu'ar rahama, sai dai a yi musu addu'ar shiriya da gyaruwar hali."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "text": [
+    "Atishawa ni'ima ce daga cikin ni'imomin Allah Maɗaukakin Sarki, saboda haka aka umarci mai atishawa da ya gode wa Allah yayin sabuntuwar wannan ni'ima.",
+    "Ya kamata mai atishawa ya saka wa wanda ya yi masa addu'ar rahama, ta hanyar yi masa addu'ar shiriya da gyaruwar hali, abin da ke ƙarfafa soyayya da 'yan'uwantaka.",
+    "Wanda ya ji mai atishawa yana gode wa Allah; to shi ma an umarce shi da ya ce masa: «يرحمك الله», kuma ita addu'a ce da ta dace ga wanda aka ba lafiya a jikinsa.",
+    "Sunna ta nuna cewa yi wa mai atishawa addu'a an taƙaita shi ga Musulmai a tsakaninsu, amma waɗanda ba su ba, ba a yi musu addu'ar rahama, sai dai a yi musu addu'ar shiriya da gyaruwar hali."
+   ],
+   "backSentences": [
+    "Sneezing is one of the blessings of Allah the Exalted, so the one who sneezes is commanded to praise Allah when this blessing is renewed.",
+    "The one who sneezes should repay the one who prayed for mercy for him by praying for him for guidance and a sound state, which strengthens love and brotherhood.",
+    "Whoever hears the one who sneezes praising Allah;",
+    "he too is commanded to say to him: «يرحمك الله», and it is a supplication fitting for one who has been given well-being in his body.",
+    "The Sunnah shows that answering the one who sneezes is limited to the Muslims among themselves; as for others, mercy is not prayed for them, but guidance and a sound state are prayed for them."
+   ],
+   "backTranslation": "Sneezing is one of the blessings of Allah the Exalted, so the one who sneezes is commanded to praise Allah when this blessing is renewed. The one who sneezes should repay the one who prayed for mercy for him by praying for him for guidance and a sound state, which strengthens love and brotherhood. Whoever hears the one who sneezes praising Allah; he too is commanded to say to him: «يرحمك الله», and it is a supplication fitting for one who has been given well-being in his body. The Sunnah shows that answering the one who sneezes is limited to the Muslims among themselves; as for others, mercy is not prayed for them, but guidance and a sound state are prayed for them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.sunnah",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يرحمك الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "يرحمك الله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5340:sharh",
+   "hadith": "5340",
+   "field": "sharh",
+   "ar": "من أسباب محبة الله للعبد أن يتصف بهذه الصفات الثلاث:\nالأولى: أن يكون متقيا لله تعالى، قائما بأوامره مجتنبا نواهيه.\nالثانية: أن يكون مستغنيا عما في أيدي الناس، راضيا بما قسم الله له.\nالثالثة: أن يكون خفيا، لا يتعرض للشهرة، ولا يرغب فيها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5340",
+   "sentences": [
+    "Daga cikin dalilan da Allah zai so bawa akwai ya siffantu da waɗannan siffofi guda uku:",
+    "Ta farko: ya kasance mai tsoron Allah Maɗaukakin Sarki, mai tsayuwa da umarninSa, mai nisantar haninSa.",
+    "Ta biyu: ya kasance mai wadatuwa daga abin da ke hannun mutane, mai yarda da abin da Allah Ya raba masa.",
+    "Ta uku: ya kasance a ɓoye, ba ya neman shahara, kuma ba ya kwaɗayinta."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "Daga cikin dalilan da Allah zai so bawa akwai ya siffantu da waɗannan siffofi guda uku:\n\nTa farko: ya kasance mai tsoron Allah Maɗaukakin Sarki, mai tsayuwa da umarninSa, mai nisantar haninSa.\n\nTa biyu: ya kasance mai wadatuwa daga abin da ke hannun mutane, mai yarda da abin da Allah Ya raba masa.\n\nTa uku: ya kasance a ɓoye, ba ya neman shahara, kuma ba ya kwaɗayinta.",
+   "backSentences": [
+    "Among the causes of Allah's love for the servant is that he is described by these three qualities:",
+    "The first: that he fears Allah the Exalted, carrying out His commands and avoiding His prohibitions.",
+    "The second: that he is free of need of what is in people's hands, content with what Allah has allotted him.",
+    "The third: that he is hidden, not seeking fame and not desiring it."
+   ],
+   "backTranslation": "Among the causes of Allah's love for the servant is that he is described by these three qualities: The first: that he fears Allah the Exalted, carrying out His commands and avoiding His prohibitions. The second: that he is free of need of what is in people's hands, content with what Allah has allotted him. The third: that he is hidden, not seeking fame and not desiring it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5340:benefits",
+   "hadith": "5340",
+   "field": "benefits",
+   "ar": [
+    "في الحديث إثبات صفة المحبة لله -تعالى-.",
+    "من جمع هذه الصفات الثلاث فإن الله يحبه.",
+    "فضل الخفاء وعدم الحرص على الشهرة بين الناس.",
+    "فضل الاستغناء والزهد عما في أيدي الناس."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5340",
+   "sentences": [
+    "A cikin hadisin akwai tabbatar da siffar so ga Allah Maɗaukakin Sarki.",
+    "Wanda ya tara waɗannan siffofi guda uku, to Allah yana son sa.",
+    "Falalar ɓoyuwa da rashin kwaɗayin shahara a tsakanin mutane.",
+    "Falalar wadatuwa da zuhudu daga abin da ke hannun mutane."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "A cikin hadisin akwai tabbatar da siffar so ga Allah Maɗaukakin Sarki.",
+    "Wanda ya tara waɗannan siffofi guda uku, to Allah yana son sa.",
+    "Falalar ɓoyuwa da rashin kwaɗayin shahara a tsakanin mutane.",
+    "Falalar wadatuwa da zuhudu daga abin da ke hannun mutane."
+   ],
+   "backSentences": [
+    "In the hadith is the affirming of the attribute of love for Allah the Exalted.",
+    "Whoever gathers these three qualities, Allah loves him.",
+    "The virtue of being hidden and not being eager for fame among people.",
+    "The virtue of being free of need and of renouncing what is in people's hands."
+   ],
+   "backTranslation": "In the hadith is the affirming of the attribute of love for Allah the Exalted. Whoever gathers these three qualities, Allah loves him. The virtue of being hidden and not being eager for fame among people. The virtue of being free of need and of renouncing what is in people's hands.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
