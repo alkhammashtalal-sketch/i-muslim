@@ -12044,6 +12044,28 @@
    "reviewer": null
   },
   {
+   "id": "quran:4:51",
+   "ar": "ألم تعلم -أيها الرسول- أمر أولئك اليهود الذين أُعطوا حظًّا من العلم يصدقون بكل ما يُعبد من دون الله من الأصنام وشياطين الإنس والجن تصديقا يحملهم على التحاكم إلى غير شرع الله، ويقولون للذين كفروا بالله تعالى وبرسوله محمد صلى الله عليه وسلم: هؤلاء الكافرون أقْومُ، وأعدلُ طريقًا من أولئك الذين آمنوا؟",
+   "sentences": [
+    "Ṣé o kò mọ ọ̀rọ̀ – ìwọ Òjíṣẹ́ – àwọn yẹhudi wọ̀nyẹn tí wọ́n fún ní ìpín kan nínú ìmọ̀, tí wọ́n ń gba gbogbo ohun tí wọ́n ń jọ́sìn fún lẹ́yìn Allāhu gbọ́, nínú àwọn òrìṣà àti àwọn ṣaetọ̄n ènìyàn àti àlùjànnú, ìgbàgbọ́ tí ó ń tì wọ́n láti gbé ẹjọ́ lọ sọ́dọ̀ ohun tí kì í ṣe òfin Allāhu, tí wọ́n sì ń wí fún àwọn tí wọ́n ṣàì gbàgbọ́ nínú Allāhu – Ẹni gíga – àti Òjíṣẹ́ Rẹ̀ Muhammad ﷺ pé: Àwọn aláìgbàgbọ́ wọ̀nyí dúró ṣinṣin jù, ọ̀nà wọn sì ṣe déédé ju ti àwọn wọ̀nyẹn tí wọ́n gbàgbọ́?"
+   ],
+   "text": "Ṣé o kò mọ ọ̀rọ̀ – ìwọ Òjíṣẹ́ – àwọn yẹhudi wọ̀nyẹn tí wọ́n fún ní ìpín kan nínú ìmọ̀, tí wọ́n ń gba gbogbo ohun tí wọ́n ń jọ́sìn fún lẹ́yìn Allāhu gbọ́, nínú àwọn òrìṣà àti àwọn ṣaetọ̄n ènìyàn àti àlùjànnú, ìgbàgbọ́ tí ó ń tì wọ́n láti gbé ẹjọ́ lọ sọ́dọ̀ ohun tí kì í ṣe òfin Allāhu, tí wọ́n sì ń wí fún àwọn tí wọ́n ṣàì gbàgbọ́ nínú Allāhu – Ẹni gíga – àti Òjíṣẹ́ Rẹ̀ Muhammad ﷺ pé: Àwọn aláìgbàgbọ́ wọ̀nyí dúró ṣinṣin jù, ọ̀nà wọn sì ṣe déédé ju ti àwọn wọ̀nyẹn tí wọ́n gbàgbọ́?",
+   "backSentences": [
+    "Do you not know the matter – O Messenger – of those Jews who were given a share of knowledge, who believe in everything that is worshipped besides Allah, of the idols and the devils of mankind and jinn, a belief that drives them to take judgement to what is not the law of Allah, and who say to those who disbelieved in Allah – the Exalted – and His Messenger Muhammad ﷺ: These disbelievers are more upright, and their way is more balanced than that of those who believed?"
+   ],
+   "backTranslation": "Do you not know the matter – O Messenger – of those Jews who were given a share of knowledge, who believe in everything that is worshipped besides Allah, of the idols and the devils of mankind and jinn, a belief that drives them to take judgement to what is not the law of Allah, and who say to those who disbelieved in Allah – the Exalted – and His Messenger Muhammad ﷺ: These disbelievers are more upright, and their way is more balanced than that of those who believed?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:4:52",
    "ar": "أولئك الذين كَثُرَ فسادهم وعمَّ ضلالهم، طردهم الله تعالى من رحمته، ومَن يطرده الله من رحمته فلن تجد له من ينصره، ويدفع عنه سوء العذاب.",
    "sentences": [
@@ -12074,6 +12096,32 @@
    ],
    "backTranslation": "Or do they have a share in the kingdom, such that if they were given it, they would not give anyone anything of it, even if it were the measure of the mark on the back of a date stone?",
    "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:54",
+   "ar": "بل أيحسدون محمدًا صلى الله عليه وسلم على ما أعطاه الله من نعمة النبوة والرسالة، ويحسدون أصحابه على نعمة التوفيق إلى الإيمان، والتصديق بالرسالة، واتباع الرسول، والتمكين في الأرض، ويتمنون زوال هذا الفضل عنهم؟ فقد أعطينا ذرية إبراهيم عليه السلام -من قَبْلُ- الكتب، التي أنزلها الله عليهم وما أوحي إليهم مما لم يكن كتابا مقروءا، وأعطيناهم مع ذلك ملكا واسعا.",
+   "sentences": [
+    "Tàbí ṣé wọ́n ń ṣe ìlara Muhammad ﷺ lórí ohun tí Allāhu fún un nínú ìdẹ̀ra iṣẹ́ Ànábì àti iṣẹ́ òjíṣẹ́, tí wọ́n sì ń ṣe ìlara àwọn tí wọ́n wà pẹ̀lú rẹ̀ lórí ìdẹ̀ra bí Allāhu ṣe tọ́ wọn sí ìgbàgbọ́, àti gbígba iṣẹ́ òjíṣẹ́ gbọ́, àti títẹ̀lé Òjíṣẹ́, àti bí Ó ṣe fi àyè gbà wọ́n lórí ilẹ̀, tí wọ́n sì ń fẹ́ kí oore àjùlọ yìí kúrò lọ́dọ̀ wọn?",
+    "Dájúdájú A ti fún àwọn àrọ́mọdọ́mọ ’Ibrọ̄hīm – kí ìkẹ́ Ọlọ́hun máa bá a – ṣíwájú ní àwọn Tírà tí Allāhu sọ̀kalẹ̀ fún wọn, àti ohun tí a fi ránṣẹ́ sí wọn ní ìmísí èyí tí kì í ṣe tírà tí wọ́n ń kà, A sì tún fún wọn ní ìjọba tó gbààyè pẹ̀lú ìyẹn."
+   ],
+   "text": "Tàbí ṣé wọ́n ń ṣe ìlara Muhammad ﷺ lórí ohun tí Allāhu fún un nínú ìdẹ̀ra iṣẹ́ Ànábì àti iṣẹ́ òjíṣẹ́, tí wọ́n sì ń ṣe ìlara àwọn tí wọ́n wà pẹ̀lú rẹ̀ lórí ìdẹ̀ra bí Allāhu ṣe tọ́ wọn sí ìgbàgbọ́, àti gbígba iṣẹ́ òjíṣẹ́ gbọ́, àti títẹ̀lé Òjíṣẹ́, àti bí Ó ṣe fi àyè gbà wọ́n lórí ilẹ̀, tí wọ́n sì ń fẹ́ kí oore àjùlọ yìí kúrò lọ́dọ̀ wọn? Dájúdájú A ti fún àwọn àrọ́mọdọ́mọ ’Ibrọ̄hīm – kí ìkẹ́ Ọlọ́hun máa bá a – ṣíwájú ní àwọn Tírà tí Allāhu sọ̀kalẹ̀ fún wọn, àti ohun tí a fi ránṣẹ́ sí wọn ní ìmísí èyí tí kì í ṣe tírà tí wọ́n ń kà, A sì tún fún wọn ní ìjọba tó gbààyè pẹ̀lú ìyẹn.",
+   "backSentences": [
+    "Or do they envy Muhammad ﷺ for what Allah gave him of the favour of prophethood and messengership, and envy those who are with him for the favour of Allah guiding them to faith, and believing in the message, and following the Messenger, and His giving them room in the land, and do they wish that this bounty would leave them?",
+    "Indeed We gave the descendants of Abraham – peace be upon him – before, the Books that Allah sent down to them, and what was sent to them as revelation which was not a book that they recite, and We also gave them a wide kingdom with that."
+   ],
+   "backTranslation": "Or do they envy Muhammad ﷺ for what Allah gave him of the favour of prophethood and messengership, and envy those who are with him for the favour of Allah guiding them to faith, and believing in the message, and following the Messenger, and His giving them room in the land, and do they wish that this bounty would leave them? Indeed We gave the descendants of Abraham – peace be upon him – before, the Books that Allah sent down to them, and what was sent to them as revelation which was not a book that they recite, and We also gave them a wide kingdom with that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.ibrahim",
+    "m.iman",
+    "m.rasul",
+    "m.saw"
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -12182,6 +12230,97 @@
    "reviewer": null
   },
   {
+   "id": "quran:4:60",
+   "ar": "ألم تعلم -أيها الرسول- أمر أولئك المنافقين الذين يدَّعون الإيمان بما أُنزل إليك -وهو القرآن- وبما أُنزل إلى الرسل من قبلك، وهم يريدون أن يتحاكموا في فَصْل الخصومات بينهم إلى غير ما شرع الله من الباطل، وقد أُمروا أن يكفروا بالباطل؟ ويريد الشيطان أن يبعدهم عن طريق الحق، بعدًا شديدًا. وفي هذه الآية دليل على أن الإيمان الصادق، يقتضي الانقياد لشرع الله، والحكم به في كل أمر من الأمور، فمن زعم أنه مؤمن واختار حكم الطاغوت على حكم الله، فهو كاذب في زعمه.",
+   "sentences": [
+    "Ṣé o kò mọ ọ̀rọ̀ – ìwọ Òjíṣẹ́ – àwọn mùnááfìkí wọ̀nyẹn tí wọ́n ń sọ pé àwọn gbàgbọ́ nínú ohun tí wọ́n sọ̀kalẹ̀ fún ọ – òun ni al-Ƙur’ān – àti ohun tí wọ́n sọ̀kalẹ̀ fún àwọn òjíṣẹ́ ṣíwájú rẹ, nígbà tí wọ́n ń gbèrò láti gbé ẹjọ́ ìjà tó wà láààrin wọn lọ sọ́dọ̀ irọ́, èyí tí kì í ṣe ohun tí Allāhu ṣe ní òfin, “A sì ti pa wọ́n láṣẹ pé kí wọ́n lòdì sí i” [an-Nisā’ 4:60, ìtumọ̀ al-Ƙur’ān ti Mikail] – lòdì sí irọ́ náà –?",
+    "“Aṣ-ṣaetọ̄n sì fẹ́ ṣì wọ́n lọ́nà ní ìṣìnà tó jìnnà” [an-Nisā’ 4:60, ìtumọ̀ al-Ƙur’ān ti Mikail] kúrò ní ọ̀nà òdodo.",
+    "Nínú āyah yìí ẹ̀rí wà pé ìgbàgbọ́ òdodo ń bèèrè ìtẹríba fún òfin Allāhu, àti dídájọ́ pẹ̀lú rẹ̀ nínú gbogbo ọ̀rọ̀; nítorí náà, ẹni tí ó bá sọ pé òun jẹ́ onígbàgbọ́, tí ó sì yan ìdájọ́ òrìṣà ju ìdájọ́ Allāhu lọ, òpùrọ́ ni nínú ohun tí ó sọ."
+   ],
+   "text": "Ṣé o kò mọ ọ̀rọ̀ – ìwọ Òjíṣẹ́ – àwọn mùnááfìkí wọ̀nyẹn tí wọ́n ń sọ pé àwọn gbàgbọ́ nínú ohun tí wọ́n sọ̀kalẹ̀ fún ọ – òun ni al-Ƙur’ān – àti ohun tí wọ́n sọ̀kalẹ̀ fún àwọn òjíṣẹ́ ṣíwájú rẹ, nígbà tí wọ́n ń gbèrò láti gbé ẹjọ́ ìjà tó wà láààrin wọn lọ sọ́dọ̀ irọ́, èyí tí kì í ṣe ohun tí Allāhu ṣe ní òfin, “A sì ti pa wọ́n láṣẹ pé kí wọ́n lòdì sí i” [an-Nisā’ 4:60, ìtumọ̀ al-Ƙur’ān ti Mikail] – lòdì sí irọ́ náà –? “Aṣ-ṣaetọ̄n sì fẹ́ ṣì wọ́n lọ́nà ní ìṣìnà tó jìnnà” [an-Nisā’ 4:60, ìtumọ̀ al-Ƙur’ān ti Mikail] kúrò ní ọ̀nà òdodo. Nínú āyah yìí ẹ̀rí wà pé ìgbàgbọ́ òdodo ń bèèrè ìtẹríba fún òfin Allāhu, àti dídájọ́ pẹ̀lú rẹ̀ nínú gbogbo ọ̀rọ̀; nítorí náà, ẹni tí ó bá sọ pé òun jẹ́ onígbàgbọ́, tí ó sì yan ìdájọ́ òrìṣà ju ìdájọ́ Allāhu lọ, òpùrọ́ ni nínú ohun tí ó sọ.",
+   "backSentences": [
+    "Do you not know the matter – O Messenger – of those hypocrites who say that they believe in what was sent down to you – it is the Qur'an – and what was sent down to the messengers before you, while they intend to take the judgement of the dispute between them to falsehood, which is not what Allah has made law, \"and We had commanded them to oppose it\" [4:60, translation of the meanings by Mikail] – to oppose that falsehood –?",
+    "\"And the devil wants to lead them astray, into a straying that is far\" [4:60, translation of the meanings by Mikail] from the way of truth.",
+    "In this verse there is a proof that true faith requires submission to the law of Allah, and judging by it in every matter; so whoever says that he is a believer, and chooses the judgement of the false deity over the judgement of Allah, is a liar in what he says."
+   ],
+   "backTranslation": "Do you not know the matter – O Messenger – of those hypocrites who say that they believe in what was sent down to you – it is the Qur'an – and what was sent down to the messengers before you, while they intend to take the judgement of the dispute between them to falsehood, which is not what Allah has made law, \"and We had commanded them to oppose it\" [4:60, translation of the meanings by Mikail] – to oppose that falsehood –? \"And the devil wants to lead them astray, into a straying that is far\" [4:60, translation of the meanings by Mikail] from the way of truth. In this verse there is a proof that true faith requires submission to the law of Allah, and judging by it in every matter; so whoever says that he is a believer, and chooses the judgement of the false deity over the judgement of Allah, is a liar in what he says.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.quran",
+    "m.rasul",
+    "m.shaytan"
+   ],
+   "termExceptions": {
+    "m.shaytan": "«الشيطان» is rendered inside Mikail's human quote of 4:60 as «Aṣ-ṣaetọ̄n» (his own capitalisation), quoted byte for byte; not our wording"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:60",
+     "sura": 4,
+     "aya": 60,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "A sì ti pa wọ́n láṣẹ pé kí wọ́n lòdì sí i",
+     "ar": "وَقَدْ أُمِرُوا أَن يَكْفُرُوا بِهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:60",
+     "sura": 4,
+     "aya": 60,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Aṣ-ṣaetọ̄n sì fẹ́ ṣì wọ́n lọ́nà ní ìṣìnà tó jìnnà",
+     "ar": "وَيُرِيدُ الشَّيْطَانُ أَن يُضِلَّهُمْ ضَلَالًا بَعِيدًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:61",
+   "ar": "وإذا نُصح هؤلاء، وقيل لهم: تعالوا إلى ما أنزل الله، وإلى الرسول محمد صلى الله عليه وسلم، وهديه، أبصَرْتَ الذين يظهرون الإيمان ويبطنون الكفر، يعرضون عنك إعراضًا.",
+   "sentences": [
+    "“Nígbà tí wọ́n bá sọ fún wọn pé: “Ẹ wá síbi ohun tí Allāhu sọ̀kalẹ̀, ẹ wá bá Òjíṣẹ́.”” [an-Nisā’ 4:61, ìtumọ̀ al-Ƙur’ān ti Mikail] – Muhammad ﷺ àti ìmọ̀nà rẹ̀, ní ọ̀nà ìṣítí fún wọn –, o máa rí àwọn tí wọ́n ń fi ìgbàgbọ́ hàn, tí wọ́n sì ń fi àìgbàgbọ́ pamọ́, tí wọ́n ń ṣẹ́rí kúrò lọ́dọ̀ rẹ pátápátá."
+   ],
+   "text": "“Nígbà tí wọ́n bá sọ fún wọn pé: “Ẹ wá síbi ohun tí Allāhu sọ̀kalẹ̀, ẹ wá bá Òjíṣẹ́.”” [an-Nisā’ 4:61, ìtumọ̀ al-Ƙur’ān ti Mikail] – Muhammad ﷺ àti ìmọ̀nà rẹ̀, ní ọ̀nà ìṣítí fún wọn –, o máa rí àwọn tí wọ́n ń fi ìgbàgbọ́ hàn, tí wọ́n sì ń fi àìgbàgbọ́ pamọ́, tí wọ́n ń ṣẹ́rí kúrò lọ́dọ̀ rẹ pátápátá.",
+   "backSentences": [
+    "\"When it is said to them: 'Come to what Allah sent down, come to the Messenger.'\" [4:61, translation of the meanings by Mikail] – Muhammad ﷺ and his guidance, by way of exhortation to them –, you will see those who show faith and hide disbelief turning away from you completely."
+   ],
+   "backTranslation": "\"When it is said to them: 'Come to what Allah sent down, come to the Messenger.'\" [4:61, translation of the meanings by Mikail] – Muhammad ﷺ and his guidance, by way of exhortation to them –, you will see those who show faith and hide disbelief turning away from you completely.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.saw"
+   ],
+   "termExceptions": {
+    "m.rasul": "«الرسول» occurs only inside Mikail's human quote of 4:61 (NFD, quoted byte for byte), where he writes «Òjíṣẹ́»",
+    "m.allah": "«الله» occurs only inside Mikail's human quote of 4:61 (NFD, quoted byte for byte), where he writes «Allāhu»"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:61",
+     "sura": 4,
+     "aya": 61,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Nígbà tí wọ́n bá sọ fún wọn pé: “Ẹ wá síbi ohun tí Allāhu sọ̀kalẹ̀, ẹ wá bá Òjíṣẹ́.”",
+     "ar": "وَإِذَا قِيلَ لَهُمْ تَعَالَوْا إِلَىٰ مَا أَنزَلَ اللَّهُ وَإِلَى الرَّسُولِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:4:62",
    "ar": "فكيف يكون حال أولئك المناففين، إذا حلَّت بهم مصيبة بسبب ما اقترفوه بأيديهم، ثم جاؤوك -أيها الرسول- يعتذرون، ويؤكدون لك أنهم ما قصدوا بأعمالهم تلك إلا الإحسان والتوفيق بين الخصوم؟",
    "sentences": [
@@ -12194,6 +12333,124 @@
    "backTranslation": "How will the matter of those hypocrites be, when an affliction strikes them because of what their hands did, then they come to you – O Messenger – bringing excuses, and affirming to you that they intended nothing by those deeds of theirs but doing good and reconciliation between the disputing parties?",
    "glossaryTerms": [
     "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:63",
+   "ar": "أولئك هم الذين يعلم الله حقيقة ما في قلوبهم من النفاق، فتولَّ عنهم، وحذِّرهم من سوء ما هم عليه، وقل لهم قولا مؤثرًا فيهم زاجرًا لهم.",
+   "sentences": [
+    "“Àwọn wọ̀nyẹn ni àwọn tí Allāhu mọ ohun tí ń bẹ nínú ọkàn wọn” [an-Nisā’ 4:63, ìtumọ̀ al-Ƙur’ān ti Mikail] ní ti òdodo rẹ̀, nínú ìṣọ̀bẹ-ṣèlu; nítorí náà, ṣẹ́rí kúrò lọ́dọ̀ wọn, kìlọ̀ fún wọn nípa aburú ohun tí wọ́n wà lórí rẹ̀, kí o sì bá wọn sọ ọ̀rọ̀ tí yóò wọ̀ wọ́n lọ́kàn, tí yóò sì kó wọn ní ìjánu."
+   ],
+   "text": "“Àwọn wọ̀nyẹn ni àwọn tí Allāhu mọ ohun tí ń bẹ nínú ọkàn wọn” [an-Nisā’ 4:63, ìtumọ̀ al-Ƙur’ān ti Mikail] ní ti òdodo rẹ̀, nínú ìṣọ̀bẹ-ṣèlu; nítorí náà, ṣẹ́rí kúrò lọ́dọ̀ wọn, kìlọ̀ fún wọn nípa aburú ohun tí wọ́n wà lórí rẹ̀, kí o sì bá wọn sọ ọ̀rọ̀ tí yóò wọ̀ wọ́n lọ́kàn, tí yóò sì kó wọn ní ìjánu.",
+   "backSentences": [
+    "\"Those ones are those whose inner hearts Allah knows, what is present in them\" [4:63, translation of the meanings by Mikail] in its reality, of hypocrisy; so turn away from them, warn them of the evil of what they are upon, and speak to them words that will enter their hearts, and will restrain them."
+   ],
+   "backTranslation": "\"Those ones are those whose inner hearts Allah knows, what is present in them\" [4:63, translation of the meanings by Mikail] in its reality, of hypocrisy; so turn away from them, warn them of the evil of what they are upon, and speak to them words that will enter their hearts, and will restrain them.",
+   "glossaryTerms": [],
+   "termExceptions": {
+    "m.allah": "«الله» occurs only inside Mikail's human quote of 4:63 (NFD, quoted byte for byte), where he writes «Allāhu»"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:63",
+     "sura": 4,
+     "aya": 63,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Àwọn wọ̀nyẹn ni àwọn tí Allāhu mọ ohun tí ń bẹ nínú ọkàn wọn",
+     "ar": "أُولَٰئِكَ الَّذِينَ يَعْلَمُ اللَّهُ مَا فِي قُلُوبِهِمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:65",
+   "ar": "أقسم الله تعالى بنفسه الكريمة أن هؤلاء لا يؤمنون حقيقة حتى يجعلوك حكمًا فيما وقع بينهم من نزاع في حياتك، ويتحاكموا إلى سنتك بعد مماتك، ثم لا يجدوا في أنفسهم ضيقًا مما انتهى إليه حكمك، وينقادوا مع ذلك انقيادًا تاماً، فالحكم بما جاء به رسول الله صلى الله عليه وسلم من الكتاب والسنة في كل شأن من شؤون الحياة من صميم الإيمان مع الرضا والتسليم.",
+   "sentences": [
+    "Allāhu – Ẹni gíga – fi ara Rẹ̀ alápọ̀n-ọ́nlé búra pé àwọn wọ̀nyí kò gbàgbọ́ ní òdodo títí wọn yóò fi fi ọ́ ṣe olùdájọ́ lórí ohun tí ó bá ṣẹlẹ̀ nínú ìjà láààrin wọn nígbà ayé rẹ, tí wọn yóò sì máa gbé ẹjọ́ lọ sí ọ̀dọ̀ sunnah rẹ lẹ́yìn ikú rẹ, lẹ́yìn náà tí wọn kò níí rí ìnira kankan nínú ẹ̀mí wọn nípa ohun tí ìdájọ́ rẹ parí sí, tí wọn yóò sì tún tẹríba pátápátá; nítorí náà, dídájọ́ pẹ̀lú ohun tí Òjíṣẹ́ Allāhu ﷺ mú wá nínú Tírà àti sunnah nínú gbogbo ọ̀rọ̀ ìgbésí ayé wà nínú kókó ìgbàgbọ́, pẹ̀lú inú dídùn sí i àti ìtẹríba."
+   ],
+   "text": "Allāhu – Ẹni gíga – fi ara Rẹ̀ alápọ̀n-ọ́nlé búra pé àwọn wọ̀nyí kò gbàgbọ́ ní òdodo títí wọn yóò fi fi ọ́ ṣe olùdájọ́ lórí ohun tí ó bá ṣẹlẹ̀ nínú ìjà láààrin wọn nígbà ayé rẹ, tí wọn yóò sì máa gbé ẹjọ́ lọ sí ọ̀dọ̀ sunnah rẹ lẹ́yìn ikú rẹ, lẹ́yìn náà tí wọn kò níí rí ìnira kankan nínú ẹ̀mí wọn nípa ohun tí ìdájọ́ rẹ parí sí, tí wọn yóò sì tún tẹríba pátápátá; nítorí náà, dídájọ́ pẹ̀lú ohun tí Òjíṣẹ́ Allāhu ﷺ mú wá nínú Tírà àti sunnah nínú gbogbo ọ̀rọ̀ ìgbésí ayé wà nínú kókó ìgbàgbọ́, pẹ̀lú inú dídùn sí i àti ìtẹríba.",
+   "backSentences": [
+    "Allah – the Exalted – swore by His noble Self that these do not truly believe until they make you judge over what happens of dispute between them during your life, and take judgement to your sunnah after your death, then they find no constraint in themselves about what your judgement ended in, and they also submit completely; so judging by what the Messenger of Allah ﷺ brought, of the Book and the sunnah, in every matter of life is at the core of faith, with being pleased with it and submission."
+   ],
+   "backTranslation": "Allah – the Exalted – swore by His noble Self that these do not truly believe until they make you judge over what happens of dispute between them during your life, and take judgement to your sunnah after your death, then they find no constraint in themselves about what your judgement ended in, and they also submit completely; so judging by what the Messenger of Allah ﷺ brought, of the Book and the sunnah, in every matter of life is at the core of faith, with being pleased with it and submission.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:66",
+   "ar": "ولو أوجبنا على هؤلاء المنافقين المتحاكمين إلى الطاغوت أن يقتل بعضهم بعضًا، أو أن يخرجوا من ديارهم، ما استجاب لذلك إلا عدد قليل منهم، ولو أنهم استجابوا لما يُنصحون به لكان ذلك نافعًا لهم، وأقوى لإيمانهم، ولأعطيناهم من عندنا ثوابًا عظيمًا في الدنيا والآخرة، ولأرشدناهم ووفقناهم إلى طريق الله القويم.",
+   "sentences": [
+    "Tí ó bá jẹ́ pé A ṣe é ní ọ̀ran-anyàn fún àwọn mùnááfìkí wọ̀nyí, tí wọ́n ń gbé ẹjọ́ lọ bá òrìṣà, pé kí apá kan wọn pa apá kan, tàbí kí wọ́n jáde kúrò nínú ìlú wọn, àfi díẹ̀ nínú wọn ni ìbá jẹ́pè ìyẹn; tí ó bá sì jẹ́ pé wọ́n jẹ́pè ohun tí wọ́n ń fi ṣe ìṣítí fún wọn ni, ìbá jẹ́ àǹfààní fún wọn, ìbá sì fún ìgbàgbọ́ wọn ní agbára jù; A ìbá sì fún wọn ní ẹ̀san ńlá láti ọ̀dọ̀ Wa nínú ayé àti ní ọ̀run, A ìbá sì tọ́ wọn sí ọ̀nà Allāhu tààrà, A ìbá sì ràn wọ́n lọ́wọ́ láti rìn ín."
+   ],
+   "text": "Tí ó bá jẹ́ pé A ṣe é ní ọ̀ran-anyàn fún àwọn mùnááfìkí wọ̀nyí, tí wọ́n ń gbé ẹjọ́ lọ bá òrìṣà, pé kí apá kan wọn pa apá kan, tàbí kí wọ́n jáde kúrò nínú ìlú wọn, àfi díẹ̀ nínú wọn ni ìbá jẹ́pè ìyẹn; tí ó bá sì jẹ́ pé wọ́n jẹ́pè ohun tí wọ́n ń fi ṣe ìṣítí fún wọn ni, ìbá jẹ́ àǹfààní fún wọn, ìbá sì fún ìgbàgbọ́ wọn ní agbára jù; A ìbá sì fún wọn ní ẹ̀san ńlá láti ọ̀dọ̀ Wa nínú ayé àti ní ọ̀run, A ìbá sì tọ́ wọn sí ọ̀nà Allāhu tààrà, A ìbá sì ràn wọ́n lọ́wọ́ láti rìn ín.",
+   "backSentences": [
+    "If We had made it obligatory upon these hypocrites, who take judgement to the false deity, that some of them kill others, or that they go out of their towns, none but a few of them would have answered that; and if they had answered what they are exhorted with, it would have been a benefit for them, and would have given their faith more strength; and We would have given them a great reward from Us in this world and in the Hereafter, and We would have guided them to the straight way of Allah, and We would have helped them to walk it."
+   ],
+   "backTranslation": "If We had made it obligatory upon these hypocrites, who take judgement to the false deity, that some of them kill others, or that they go out of their towns, none but a few of them would have answered that; and if they had answered what they are exhorted with, it would have been a benefit for them, and would have given their faith more strength; and We would have given them a great reward from Us in this world and in the Hereafter, and We would have guided them to the straight way of Allah, and We would have helped them to walk it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:67",
+   "ar": "ولو أوجبنا على هؤلاء المنافقين المتحاكمين إلى الطاغوت أن يقتل بعضهم بعضًا، أو أن يخرجوا من ديارهم، ما استجاب لذلك إلا عدد قليل منهم، ولو أنهم استجابوا لما يُنصحون به لكان ذلك نافعًا لهم، وأقوى لإيمانهم، ولأعطيناهم من عندنا ثوابًا عظيمًا في الدنيا والآخرة، ولأرشدناهم ووفقناهم إلى طريق الله القويم.",
+   "sentences": [
+    "Tí ó bá jẹ́ pé A ṣe é ní ọ̀ran-anyàn fún àwọn mùnááfìkí wọ̀nyí, tí wọ́n ń gbé ẹjọ́ lọ bá òrìṣà, pé kí apá kan wọn pa apá kan, tàbí kí wọ́n jáde kúrò nínú ìlú wọn, àfi díẹ̀ nínú wọn ni ìbá jẹ́pè ìyẹn; tí ó bá sì jẹ́ pé wọ́n jẹ́pè ohun tí wọ́n ń fi ṣe ìṣítí fún wọn ni, ìbá jẹ́ àǹfààní fún wọn, ìbá sì fún ìgbàgbọ́ wọn ní agbára jù; A ìbá sì fún wọn ní ẹ̀san ńlá láti ọ̀dọ̀ Wa nínú ayé àti ní ọ̀run, A ìbá sì tọ́ wọn sí ọ̀nà Allāhu tààrà, A ìbá sì ràn wọ́n lọ́wọ́ láti rìn ín."
+   ],
+   "text": "Tí ó bá jẹ́ pé A ṣe é ní ọ̀ran-anyàn fún àwọn mùnááfìkí wọ̀nyí, tí wọ́n ń gbé ẹjọ́ lọ bá òrìṣà, pé kí apá kan wọn pa apá kan, tàbí kí wọ́n jáde kúrò nínú ìlú wọn, àfi díẹ̀ nínú wọn ni ìbá jẹ́pè ìyẹn; tí ó bá sì jẹ́ pé wọ́n jẹ́pè ohun tí wọ́n ń fi ṣe ìṣítí fún wọn ni, ìbá jẹ́ àǹfààní fún wọn, ìbá sì fún ìgbàgbọ́ wọn ní agbára jù; A ìbá sì fún wọn ní ẹ̀san ńlá láti ọ̀dọ̀ Wa nínú ayé àti ní ọ̀run, A ìbá sì tọ́ wọn sí ọ̀nà Allāhu tààrà, A ìbá sì ràn wọ́n lọ́wọ́ láti rìn ín.",
+   "backSentences": [
+    "If We had made it obligatory upon these hypocrites, who take judgement to the false deity, that some of them kill others, or that they go out of their towns, none but a few of them would have answered that; and if they had answered what they are exhorted with, it would have been a benefit for them, and would have given their faith more strength; and We would have given them a great reward from Us in this world and in the Hereafter, and We would have guided them to the straight way of Allah, and We would have helped them to walk it."
+   ],
+   "backTranslation": "If We had made it obligatory upon these hypocrites, who take judgement to the false deity, that some of them kill others, or that they go out of their towns, none but a few of them would have answered that; and if they had answered what they are exhorted with, it would have been a benefit for them, and would have given their faith more strength; and We would have given them a great reward from Us in this world and in the Hereafter, and We would have guided them to the straight way of Allah, and We would have helped them to walk it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:68",
+   "ar": "ولو أوجبنا على هؤلاء المنافقين المتحاكمين إلى الطاغوت أن يقتل بعضهم بعضًا، أو أن يخرجوا من ديارهم، ما استجاب لذلك إلا عدد قليل منهم، ولو أنهم استجابوا لما يُنصحون به لكان ذلك نافعًا لهم، وأقوى لإيمانهم، ولأعطيناهم من عندنا ثوابًا عظيمًا في الدنيا والآخرة، ولأرشدناهم ووفقناهم إلى طريق الله القويم.",
+   "sentences": [
+    "Tí ó bá jẹ́ pé A ṣe é ní ọ̀ran-anyàn fún àwọn mùnááfìkí wọ̀nyí, tí wọ́n ń gbé ẹjọ́ lọ bá òrìṣà, pé kí apá kan wọn pa apá kan, tàbí kí wọ́n jáde kúrò nínú ìlú wọn, àfi díẹ̀ nínú wọn ni ìbá jẹ́pè ìyẹn; tí ó bá sì jẹ́ pé wọ́n jẹ́pè ohun tí wọ́n ń fi ṣe ìṣítí fún wọn ni, ìbá jẹ́ àǹfààní fún wọn, ìbá sì fún ìgbàgbọ́ wọn ní agbára jù; A ìbá sì fún wọn ní ẹ̀san ńlá láti ọ̀dọ̀ Wa nínú ayé àti ní ọ̀run, A ìbá sì tọ́ wọn sí ọ̀nà Allāhu tààrà, A ìbá sì ràn wọ́n lọ́wọ́ láti rìn ín."
+   ],
+   "text": "Tí ó bá jẹ́ pé A ṣe é ní ọ̀ran-anyàn fún àwọn mùnááfìkí wọ̀nyí, tí wọ́n ń gbé ẹjọ́ lọ bá òrìṣà, pé kí apá kan wọn pa apá kan, tàbí kí wọ́n jáde kúrò nínú ìlú wọn, àfi díẹ̀ nínú wọn ni ìbá jẹ́pè ìyẹn; tí ó bá sì jẹ́ pé wọ́n jẹ́pè ohun tí wọ́n ń fi ṣe ìṣítí fún wọn ni, ìbá jẹ́ àǹfààní fún wọn, ìbá sì fún ìgbàgbọ́ wọn ní agbára jù; A ìbá sì fún wọn ní ẹ̀san ńlá láti ọ̀dọ̀ Wa nínú ayé àti ní ọ̀run, A ìbá sì tọ́ wọn sí ọ̀nà Allāhu tààrà, A ìbá sì ràn wọ́n lọ́wọ́ láti rìn ín.",
+   "backSentences": [
+    "If We had made it obligatory upon these hypocrites, who take judgement to the false deity, that some of them kill others, or that they go out of their towns, none but a few of them would have answered that; and if they had answered what they are exhorted with, it would have been a benefit for them, and would have given their faith more strength; and We would have given them a great reward from Us in this world and in the Hereafter, and We would have guided them to the straight way of Allah, and We would have helped them to walk it."
+   ],
+   "backTranslation": "If We had made it obligatory upon these hypocrites, who take judgement to the false deity, that some of them kill others, or that they go out of their towns, none but a few of them would have answered that; and if they had answered what they are exhorted with, it would have been a benefit for them, and would have given their faith more strength; and We would have given them a great reward from Us in this world and in the Hereafter, and We would have guided them to the straight way of Allah, and We would have helped them to walk it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
