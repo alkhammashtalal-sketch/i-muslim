@@ -14068,6 +14068,120 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:150",
+   "ar": "إن الذين يكفرون بالله ورسله من اليهود والنصارى، ويريدون أن يفرقوا بين الله ورسله بأن يؤمنوا بالله ويكذبوا رسله الذين أرسلهم إلى خلقه، أو يعترفوا بصدق بعض الرسل دون بعض، ويزعموا أنَّ بعضهم افتروا على ربِّهم، ويريدون أن يتخذوا طريقًا إلى الضلالة التي أحدثوها والبدعة التي ابتدعوها.",
+   "sentences": [
+    "Dájúdájú àwọn tí ń ṣàì gbàgbọ́ nínú Allāhu àti àwọn Òjíṣẹ́ Rẹ̀ nínú àwọn yẹhudi àti nasara, “wọ́n sì fẹ́ máa ṣòpínyà láààrin Allāhu àti àwọn Òjíṣẹ́ Rẹ̀” [an-Nisā’ 4:150, ìtumọ̀ al-Ƙur’ān ti Mikail], nípa pé kí wọ́n gbàgbọ́ nínú Allāhu, kí wọ́n sì pe àwọn Òjíṣẹ́ Rẹ̀ tí Ó rán sí ẹ̀dá Rẹ̀ ní òpùrọ́, tàbí kí wọ́n gbà pé olódodo ni apá kan nínú àwọn Òjíṣẹ́, kí wọ́n sì kọ apá kan, kí wọ́n sì máa sọ pé apá kan nínú wọn dá irọ́ mọ́ Olúwa wọn, wọ́n sì fẹ́ mú ọ̀nà kan tọ̀ sí ìṣìnà tí wọ́n ṣẹ̀dá àti àdádáálẹ̀ tí wọ́n dá sílẹ̀."
+   ],
+   "text": "Dájúdájú àwọn tí ń ṣàì gbàgbọ́ nínú Allāhu àti àwọn Òjíṣẹ́ Rẹ̀ nínú àwọn yẹhudi àti nasara, “wọ́n sì fẹ́ máa ṣòpínyà láààrin Allāhu àti àwọn Òjíṣẹ́ Rẹ̀” [an-Nisā’ 4:150, ìtumọ̀ al-Ƙur’ān ti Mikail], nípa pé kí wọ́n gbàgbọ́ nínú Allāhu, kí wọ́n sì pe àwọn Òjíṣẹ́ Rẹ̀ tí Ó rán sí ẹ̀dá Rẹ̀ ní òpùrọ́, tàbí kí wọ́n gbà pé olódodo ni apá kan nínú àwọn Òjíṣẹ́, kí wọ́n sì kọ apá kan, kí wọ́n sì máa sọ pé apá kan nínú wọn dá irọ́ mọ́ Olúwa wọn, wọ́n sì fẹ́ mú ọ̀nà kan tọ̀ sí ìṣìnà tí wọ́n ṣẹ̀dá àti àdádáálẹ̀ tí wọ́n dá sílẹ̀.",
+   "backSentences": [
+    "Truly those who disbelieve in Allah and His Messengers among the Jews and the Christians, \"and they want to divide amid Allah and amid His Messengers\" [4:150, translation of the meanings by Mikail], by believing in Allah and calling His Messengers whom He sent to His creatures liars, or by accepting that some of the Messengers are truthful and rejecting some, and saying that some of them lied against their Lord, and they want to take a way to the straying they made up and the innovation they set up."
+   ],
+   "backTranslation": "Truly those who disbelieve in Allah and His Messengers among the Jews and the Christians, \"and they want to divide amid Allah and amid His Messengers\" [4:150, translation of the meanings by Mikail], by believing in Allah and calling His Messengers whom He sent to His creatures liars, or by accepting that some of the Messengers are truthful and rejecting some, and saying that some of them lied against their Lord, and they want to take a way to the straying they made up and the innovation they set up.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:150",
+     "sura": 4,
+     "aya": 150,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wọ́n sì fẹ́ máa ṣòpínyà láààrin Allāhu àti àwọn Òjíṣẹ́ Rẹ̀",
+     "ar": "وَيُرِيدُونَ أَن يُفَرِّقُوا بَيْنَ اللَّهِ وَرُسُلِهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:151",
+   "ar": "أولئك هم أهل الكفر المحقَّق الذي لا شك فيه، وأعتدنا للكافرين عذابًا يخزيهم ويهينهم.",
+   "sentences": [
+    "Àwọn wọ̀nyẹn ni àwọn aláìgbàgbọ́ tí àìgbàgbọ́ wọn dájú, tí kò sí iyèméjì nínú rẹ̀; A sì ti pèsè ìyà tí yóò dójú tì wọ́n, tí yóò sì yẹpẹrẹ wọn sílẹ̀ de àwọn aláìgbàgbọ́."
+   ],
+   "text": "Àwọn wọ̀nyẹn ni àwọn aláìgbàgbọ́ tí àìgbàgbọ́ wọn dájú, tí kò sí iyèméjì nínú rẹ̀; A sì ti pèsè ìyà tí yóò dójú tì wọ́n, tí yóò sì yẹpẹrẹ wọn sílẹ̀ de àwọn aláìgbàgbọ́.",
+   "backSentences": [
+    "Those are the disbelievers whose disbelief is certain, in which there is no doubt; and We have prepared, for the disbelievers, a punishment that will put them to shame and bring them low."
+   ],
+   "backTranslation": "Those are the disbelievers whose disbelief is certain, in which there is no doubt; and We have prepared, for the disbelievers, a punishment that will put them to shame and bring them low.",
+   "glossaryTerms": [
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:152",
+   "ar": "والذين صَدَّقوا بوحدانية الله، وأقرُّوا بنبوَّة رسله أجمعين، ولم يفرقوا بين أحد منهم، وعملوا بشريعة الله، أولئك سوف يعطيهم جزاءهم وثوابهم على إيمانهم به وبرسله. وكان الله غفورًا رحيمًا.",
+   "sentences": [
+    "Àwọn tí wọ́n gbà pé Ọ̀kan ṣoṣo ni Allāhu, tí wọ́n sì jẹ́rìí sí jíjẹ́ Ànábì gbogbo àwọn Òjíṣẹ́ Rẹ̀, àwọn tí wọ́n gbàgbọ́ “nínú Allāhu àti àwọn Òjíṣẹ́ Rẹ̀, tí wọn kò sì ya ẹnì kan sọ́tọ̀ nínú wọn” [an-Nisā’ 4:152, ìtumọ̀ al-Ƙur’ān ti Mikail], tí wọ́n sì ṣiṣẹ́ pẹ̀lú òfin Allāhu, àwọn wọ̀nyẹn ni Ó máa fún ní ẹ̀san wọn àti láádá wọn lórí ìgbàgbọ́ wọn nínú Rẹ̀ àti nínú àwọn Òjíṣẹ́ Rẹ̀.",
+    "Allāhu sì ń jẹ́ Aláforíjìn, Aláàánú."
+   ],
+   "text": "Àwọn tí wọ́n gbà pé Ọ̀kan ṣoṣo ni Allāhu, tí wọ́n sì jẹ́rìí sí jíjẹ́ Ànábì gbogbo àwọn Òjíṣẹ́ Rẹ̀, àwọn tí wọ́n gbàgbọ́ “nínú Allāhu àti àwọn Òjíṣẹ́ Rẹ̀, tí wọn kò sì ya ẹnì kan sọ́tọ̀ nínú wọn” [an-Nisā’ 4:152, ìtumọ̀ al-Ƙur’ān ti Mikail], tí wọ́n sì ṣiṣẹ́ pẹ̀lú òfin Allāhu, àwọn wọ̀nyẹn ni Ó máa fún ní ẹ̀san wọn àti láádá wọn lórí ìgbàgbọ́ wọn nínú Rẹ̀ àti nínú àwọn Òjíṣẹ́ Rẹ̀. Allāhu sì ń jẹ́ Aláforíjìn, Aláàánú.",
+   "backSentences": [
+    "Those who accepted that Allah is One alone, and bore witness to the prophethood of all His Messengers, those who believed \"in Allah and His Messengers, and did not set apart anyone of them\" [4:152, translation of the meanings by Mikail], and acted by the law of Allah, those are the ones He will give their recompense and their reward for their faith in Him and in His Messengers.",
+    "And Allah is the Forgiver, the Merciful."
+   ],
+   "backTranslation": "Those who accepted that Allah is One alone, and bore witness to the prophethood of all His Messengers, those who believed \"in Allah and His Messengers, and did not set apart anyone of them\" [4:152, translation of the meanings by Mikail], and acted by the law of Allah, those are the ones He will give their recompense and their reward for their faith in Him and in His Messengers. And Allah is the Forgiver, the Merciful.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:152",
+     "sura": 4,
+     "aya": 152,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "nínú Allāhu àti àwọn Òjíṣẹ́ Rẹ̀, tí wọn kò sì ya ẹnì kan sọ́tọ̀ nínú wọn",
+     "ar": "بِاللَّهِ وَرُسُلِهِ وَلَمْ يُفَرِّقُوا بَيْنَ أَحَدٍ مِّنْهُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:154",
+   "ar": "ورفعنا فوق رؤوسهم جبل الطور حين امتنعوا عن الالتزام بالعهد المؤكد الذي أعطوه بالعمل بأحكام التوراة، وأمرناهم أن يدخلوا باب \"بيت المقدس\" سُجَّدًا، فدخلوا يزحفون على أستاههم، وأمرناهم ألا يَعْتَدُوا بالصيد في يوم السبت فاعتدَوا، وصادوا، وأخذنا عليهم عهدًا مؤكدًا، فنقضوه.",
+   "sentences": [
+    "A gbé àpáta Tūr sókè orí wọn nígbà tí wọ́n kọ̀ láti dúró ti àdéhùn tó nípọn tí wọ́n ṣe pé àwọn yóò máa ṣiṣẹ́ pẹ̀lú àwọn ìdájọ́ at-Taorāh; A sì pa wọ́n láṣẹ pé kí wọ́n gba ẹnu-ọ̀nà Baetul-Maƙdis wọlé ní olùforíkanlẹ̀, ṣùgbọ́n \"فدخلوا يزحفون على أستاههم\" (HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268); A sì pa wọ́n láṣẹ pé kí wọ́n má ṣe tayọ ẹnu-ààlà nípa ìdọdẹ ní ọjọ́ Sabt, ṣùgbọ́n wọ́n tayọ ẹnu-ààlà, wọ́n sì dọdẹ; A sì gba àdéhùn tí ó fìdí múlẹ̀ lọ́wọ́ wọn, ṣùgbọ́n wọ́n yẹ̀ ẹ́."
+   ],
+   "text": "A gbé àpáta Tūr sókè orí wọn nígbà tí wọ́n kọ̀ láti dúró ti àdéhùn tó nípọn tí wọ́n ṣe pé àwọn yóò máa ṣiṣẹ́ pẹ̀lú àwọn ìdájọ́ at-Taorāh; A sì pa wọ́n láṣẹ pé kí wọ́n gba ẹnu-ọ̀nà Baetul-Maƙdis wọlé ní olùforíkanlẹ̀, ṣùgbọ́n \"فدخلوا يزحفون على أستاههم\" (HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268); A sì pa wọ́n láṣẹ pé kí wọ́n má ṣe tayọ ẹnu-ààlà nípa ìdọdẹ ní ọjọ́ Sabt, ṣùgbọ́n wọ́n tayọ ẹnu-ààlà, wọ́n sì dọdẹ; A sì gba àdéhùn tí ó fìdí múlẹ̀ lọ́wọ́ wọn, ṣùgbọ́n wọ́n yẹ̀ ẹ́.",
+   "backSentences": [
+    "We raised Mount Tur above their heads when they refused to stand by the firm covenant they had made that they would act by the rulings of the Torah; and We commanded them to enter the gate of Bayt al-Maqdis prostrating, but \"they entered crawling on their buttocks\" (kept in Arabic: HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268); and We commanded them not to go beyond the limit by hunting on the Sabbath day, but they went beyond the limit and hunted; and We took from them a covenant that was made firm, but they broke it."
+   ],
+   "backTranslation": "We raised Mount Tur above their heads when they refused to stand by the firm covenant they had made that they would act by the rulings of the Torah; and We commanded them to enter the gate of Bayt al-Maqdis prostrating, but \"they entered crawling on their buttocks\" (kept in Arabic: HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268); and We commanded them not to go beyond the limit by hunting on the Sabbath day, but they went beyond the limit and hunted; and We took from them a covenant that was made firm, but they broke it.",
+   "glossaryTerms": [],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "فدخلوا يزحفون على أستاههم",
+     "source": "HadeethEnc",
+     "hadith": "65268",
+     "url": "https://hadeethenc.com/ar/browse/hadith/65268",
+     "ref": "HadeethEnc 65268 (متفق عليه, صحيح): the Prophet's words, as the Muyassar gives them"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
