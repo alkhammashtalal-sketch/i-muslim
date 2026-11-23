@@ -26,7 +26,7 @@ const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 const W = 'web/ios/App/MuslimWidgets'
 
 const { widgetTarget, namePartOf, mawaqifItemOf, NAME_PART_SELECTOR } = await import('../../web/src/native/widget-links')
-const { adhkarBlock, adhkarOrder, saveAdhkarOrder, loadAdhkarOrder, ADHKAR_WIDGET_STRINGS } = await import('../../web/src/native/widget-adhkar')
+const { adhkarBlock, adhkarOrder, saveAdhkarOrder, loadAdhkarOrder } = await import('../../web/src/native/widget-adhkar')
 const { cardOfPath } = await import('../../web/src/v2/home/yourday/open-card')
 const { mawaqifRoute, firstStep, situations, stepsOf, boxText } = await import('../../web/src/v2/daily/mawaqif/mawaqif-model')
 const { widgetPath } = await import('../../web/src/native/NativeDevice')
@@ -110,8 +110,8 @@ describe('the adhkar widget’s pages (add247 §1.4)', () => {
       expect(travel.url).toBe('imuslim://mawaqif/travel')
       // the takhrij as the table writes it is Arabic: only in Arabic
       expect(travel.items.every((x) => (lang === 'ar' ? x.attribution !== null : x.attribution === null))).toBe(true)
-      expect(b.countLabel).toBe((ADHKAR_WIDGET_STRINGS[lang] ?? ADHKAR_WIDGET_STRINGS.en).countLabel)
-      if (lang !== 'ar') expect(b.countLabel).not.toMatch(/[؀-ۿ]/)
+      // the screen reader's count line waits for its translations (add247-widget-strings.json): «×٣» meanwhile
+      expect(b.countLabel).toBeNull()
     }
   })
 

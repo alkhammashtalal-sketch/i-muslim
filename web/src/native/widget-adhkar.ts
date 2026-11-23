@@ -11,17 +11,13 @@ import { MAWAQIF_WIDGET } from './widget-data'
 
 export type WidgetAdhkarItem = { text: string; count: number | null; intro: string | null; attribution: string | null }
 export type WidgetAdhkarCat = { id: string; name: string; url: string; items: WidgetAdhkarItem[] }
-export type WidgetAdhkar = { order: string[]; cats: WidgetAdhkarCat[]; countLabel: string }
+/** countLabel: the screen reader's «عدد المرات: {n}» for «×٣» (relay/w1/0072-review-queue/add247-widget-strings.json
+ *  adhkarWidget.countLabel), null until it is translated into every served language (the zero-missing gate); the widget
+ *  then reads «×٣» as it shows it. */
+export type WidgetAdhkar = { order: string[]; cats: WidgetAdhkarCat[]; countLabel: string | null }
 
 /** The order the reader set in the widget (ids joined by commas in the App Group), kept on the device. */
 export const ADHKAR_ORDER_KEY = 'muslim.adhkarWidget.order.v1'
-
-/** «عدد المرات: {n}» for the screen reader (the widget shows «×٣»): Arabic in Arabic, English elsewhere until translated
- *  (relay/w1/0072-review-queue/add247-widget-strings.json; never Arabic outside it). */
-export const ADHKAR_WIDGET_STRINGS: Partial<Record<Lang, { countLabel: string }>> & { ar: { countLabel: string }; en: { countLabel: string } } = {
-  ar: { countLabel: 'عدد المرات: {n}' },
-  en: { countLabel: '{n} times' },
-}
 
 export function loadAdhkarOrder(): string[] {
   try {
@@ -77,6 +73,6 @@ export function adhkarBlock(lang: Lang, chosen: string[] = loadAdhkarOrder()): W
   return {
     order: adhkarOrder(cats.map((c) => c.id), chosen),
     cats,
-    countLabel: (ADHKAR_WIDGET_STRINGS[lang] ?? ADHKAR_WIDGET_STRINGS.en).countLabel,
+    countLabel: null,
   }
 }
