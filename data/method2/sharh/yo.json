@@ -18943,6 +18943,503 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4242:benefits",
+   "hadith": "4242",
+   "field": "benefits",
+   "ar": [
+    "فضل الله ورحمته للمؤمنين بسترهم في الدنيا والآخرة.",
+    "الحث على ستر المؤمن ما أمكن.",
+    "أعمال العباد كلها يُحصيها رب العباد، فمن وجد خيرًا فليحمد الله، ومن وجد غير ذلك فلا يلومنَّ إلا نفسه وهو تحت مشيئة الله.",
+    "قال ابن حجر: دلَّ مجموع الأحاديث على أن العصاة من المؤمنين في القيامة على قسمين: أحدهما: من معصيته بينه وبين ربه، فدل حديث ابن عمر على أن هذا القسم على قسمين: قسم: تكون معصيته مستورة في الدنيا، فهذا الذي يسترها الله عليه في القيامة وهو بالمنطوق، وقسم: تكون معصيته مجاهرة، فدل مفهومه على أنه بخلاف ذلك، والقسم الثاني: من تكون معصيته بينه وبين العباد فهم على قسمين أيضا: قسم: ترجح سيئاتهم على حسناتهم، فهؤلاء يقعون في النار ثم يخرجون بالشفاعة، وقسم: تتساوى سيئاتهم وحسناتهم، فهؤلاء لا يدخلون الجنة حتى يقع بينهم التَّقَاصُّ."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4242",
+   "sentences": [
+    "Oore-ọfẹ Ọlọhun ati ikẹ Rẹ fun awọn olugbagbọ pẹlu bi O ṣe n bo aṣiri wọn ni ayé ati ni ọrun.",
+    "Ṣiṣe ni ni kongẹ lati maa bo aṣiri olugbagbọ bi o ti le ṣe e ṣe to.",
+    "Oluwa awọn ẹru ni O n ka gbogbo iṣẹ awọn ẹru: «فمن وجد خيرًا فليحمد الله، ومن وجد غير ذلك فلا يلومنَّ إلا نفسه» (HadeethEnc 4810, https://hadeethenc.com/ar/browse/hadith/4810), o si wa labẹ ifẹ Ọlọhun.",
+    "Ibn Hajar sọ pe: Apapọ awọn hadiisi fi han pe awọn ẹlẹṣẹ ninu awọn olugbagbọ ni Ọjọ Igbende pin si ọna meji: ekinni: ẹni ti ẹṣẹ rẹ wa laaarin oun ati Oluwa rẹ, hadiisi Ibn Umar si fi han pe ipin yii pin si ọna meji: ipin kan: ẹni ti ẹṣẹ rẹ jẹ ohun ti a bo ni ayé, eleyii ni ẹni ti Ọlọhun yoo bo o fun ni Ọjọ Igbende, iyẹn si wa ninu ohun ti ọrọ naa sọ ni gbangba; ipin kan: ẹni ti ẹṣẹ rẹ jẹ eyi ti o ṣe ni gbangba, itumọ ti a fa yọ ninu ọrọ naa si fi han pe ko ri bẹẹ fun un; ipin keji: ẹni ti ẹṣẹ rẹ wa laaarin oun ati awọn ẹru, awọn naa pin si ọna meji pẹlu: ipin kan: awọn ti aburu wọn pọ ju daadaa wọn lọ, awọn wọnyi yoo ko sinu Ina, lẹyin naa wọn yoo jade pẹlu ṣipẹ; ipin kan: awọn ti aburu wọn ati daadaa wọn dọgba, awọn wọnyi ko ni wọ Alujanna titi ti wọn yoo fi gba ẹsan lọwọ ara wọn."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Oore-ọfẹ Ọlọhun ati ikẹ Rẹ fun awọn olugbagbọ pẹlu bi O ṣe n bo aṣiri wọn ni ayé ati ni ọrun.",
+    "Ṣiṣe ni ni kongẹ lati maa bo aṣiri olugbagbọ bi o ti le ṣe e ṣe to.",
+    "Oluwa awọn ẹru ni O n ka gbogbo iṣẹ awọn ẹru: «فمن وجد خيرًا فليحمد الله، ومن وجد غير ذلك فلا يلومنَّ إلا نفسه» (HadeethEnc 4810, https://hadeethenc.com/ar/browse/hadith/4810), o si wa labẹ ifẹ Ọlọhun.",
+    "Ibn Hajar sọ pe: Apapọ awọn hadiisi fi han pe awọn ẹlẹṣẹ ninu awọn olugbagbọ ni Ọjọ Igbende pin si ọna meji: ekinni: ẹni ti ẹṣẹ rẹ wa laaarin oun ati Oluwa rẹ, hadiisi Ibn Umar si fi han pe ipin yii pin si ọna meji: ipin kan: ẹni ti ẹṣẹ rẹ jẹ ohun ti a bo ni ayé, eleyii ni ẹni ti Ọlọhun yoo bo o fun ni Ọjọ Igbende, iyẹn si wa ninu ohun ti ọrọ naa sọ ni gbangba; ipin kan: ẹni ti ẹṣẹ rẹ jẹ eyi ti o ṣe ni gbangba, itumọ ti a fa yọ ninu ọrọ naa si fi han pe ko ri bẹẹ fun un; ipin keji: ẹni ti ẹṣẹ rẹ wa laaarin oun ati awọn ẹru, awọn naa pin si ọna meji pẹlu: ipin kan: awọn ti aburu wọn pọ ju daadaa wọn lọ, awọn wọnyi yoo ko sinu Ina, lẹyin naa wọn yoo jade pẹlu ṣipẹ; ipin kan: awọn ti aburu wọn ati daadaa wọn dọgba, awọn wọnyi ko ni wọ Alujanna titi ti wọn yoo fi gba ẹsan lọwọ ara wọn."
+   ],
+   "backSentences": [
+    "Allah's favour and mercy to the believers in covering them in this world and in the Hereafter.",
+    "Urging to cover the believer as far as possible.",
+    "The deeds of the servants are all counted by the Lord of the servants: «فمن وجد خيرًا فليحمد الله، ومن وجد غير ذلك فلا يلومنَّ إلا نفسه» (HadeethEnc 4810, https://hadeethenc.com/ar/browse/hadith/4810), and he is under the will of Allah.",
+    "Ibn Hajar said: The sum of the hadiths shows that the disobedient among the believers on the Day of Resurrection are of two kinds: the first: one whose sin is between him and his Lord, and the hadith of Ibn 'Umar shows that this kind is of two kinds: a kind whose sin was covered in this world, and this is the one whom Allah covers on the Day of Resurrection, and that is by the explicit wording; and a kind whose sin was done openly, and its implied meaning shows that it is otherwise; the second kind: one whose sin is between him and the servants, and they too are of two kinds: a kind whose bad deeds outweigh their good deeds, and these fall into the Fire and then come out by intercession; and a kind whose bad deeds and good deeds are equal, and these do not enter Paradise until retribution takes place between them."
+   ],
+   "backTranslation": "Allah's favour and mercy to the believers in covering them in this world and in the Hereafter. Urging to cover the believer as far as possible. The deeds of the servants are all counted by the Lord of the servants: «فمن وجد خيرًا فليحمد الله، ومن وجد غير ذلك فلا يلومنَّ إلا نفسه» (HadeethEnc 4810, https://hadeethenc.com/ar/browse/hadith/4810), and he is under the will of Allah. Ibn Hajar said: The sum of the hadiths shows that the disobedient among the believers on the Day of Resurrection are of two kinds: the first: one whose sin is between him and his Lord, and the hadith of Ibn 'Umar shows that this kind is of two kinds: a kind whose sin was covered in this world, and this is the one whom Allah covers on the Day of Resurrection, and that is by the explicit wording; and a kind whose sin was done openly, and its implied meaning shows that it is otherwise; the second kind: one whose sin is between him and the servants, and they too are of two kinds: a kind whose bad deeds outweigh their good deeds, and these fall into the Fire and then come out by intercession; and a kind whose bad deeds and good deeds are equal, and these do not enter Paradise until retribution takes place between them.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.jannah",
+    "s.mumin",
+    "s.nar"
+   ],
+   "keptArabic": [],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "source": "HadeethEnc",
+     "hadith": "4810",
+     "ar": "فمن وجد خيرًا فليحمد الله، ومن وجد غير ذلك فلا يلومنَّ إلا نفسه",
+     "unquoted": true,
+     "url": "https://hadeethenc.com/ar/browse/hadith/4810"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4244:sharh",
+   "hadith": "4244",
+   "field": "sharh",
+   "ar": "يذكر النعمان بن بشير رضي الله عنهما الناس ما هم فيه من نعمة، وأنهم ما زالوا في طعام وشراب مقدار ما شاءوا، ثم أخبر عن حال النبي صلى الله عليه وسلم وأنه ما كان يجد من التمر الرديء ما يملأ به بطنه من الجوع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4244",
+   "sentences": [
+    "An-Nu'man ọmọ Bashir, Ọlọhun yọnu si wọn, n ran awọn eniyan leti idẹra ti wọn wa ninu rẹ, ati pe wọn ko yee wa ninu ounjẹ ati ohun mimu bi wọn ti fẹ to, lẹyin naa o sọ nipa ipo Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ati pe ko ki n ri ninu dàbínù ti ko dara ohun ti yoo fi kun ikun rẹ nitori ebi."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "An-Nu'man ọmọ Bashir, Ọlọhun yọnu si wọn, n ran awọn eniyan leti idẹra ti wọn wa ninu rẹ, ati pe wọn ko yee wa ninu ounjẹ ati ohun mimu bi wọn ti fẹ to, lẹyin naa o sọ nipa ipo Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ati pe ko ki n ri ninu dàbínù ti ko dara ohun ti yoo fi kun ikun rẹ nitori ebi.",
+   "backSentences": [
+    "An-Nu'man ibn Bashir, may Allah be pleased with them both, reminds the people of the blessing they are in, and that they are still in food and drink as much as they wish; then he told about the state of the Prophet, may Allah's peace and blessings be upon him, and that he would not find even poor-quality dates enough to fill his stomach from hunger."
+   ],
+   "backTranslation": "An-Nu'man ibn Bashir, may Allah be pleased with them both, reminds the people of the blessing they are in, and that they are still in food and drink as much as they wish; then he told about the state of the Prophet, may Allah's peace and blessings be upon him, and that he would not find even poor-quality dates enough to fill his stomach from hunger.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4244:benefits",
+   "hadith": "4244",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه حال النبي عليه الصلاة والسلام من الزهد.",
+    "الحث على الزهد في الدنيا والتقلل منها والاقتداء بالنبي صلى الله عليه وسلم.",
+    "تذكير الناس بالنعم التي هم فيها والحث على شكر الله عليها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4244",
+   "sentences": [
+    "Alaye ipo ti Anabi, ki ikẹ ati ọla maa ba a, wa ninu rẹ nipa kikọ ẹyin si ayé.",
+    "Ṣiṣe ni ni kongẹ lati kọ ẹyin si ayé ati lati maa mu diẹ ninu rẹ, ati lati maa tẹle awokọṣe Anabi, ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Riran awọn eniyan leti awọn idẹra ti wọn wa ninu rẹ, ati ṣiṣe ni ni kongẹ lati maa dupẹ fun Ọlọhun lori rẹ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Alaye ipo ti Anabi, ki ikẹ ati ọla maa ba a, wa ninu rẹ nipa kikọ ẹyin si ayé.",
+    "Ṣiṣe ni ni kongẹ lati kọ ẹyin si ayé ati lati maa mu diẹ ninu rẹ, ati lati maa tẹle awokọṣe Anabi, ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Riran awọn eniyan leti awọn idẹra ti wọn wa ninu rẹ, ati ṣiṣe ni ni kongẹ lati maa dupẹ fun Ọlọhun lori rẹ."
+   ],
+   "backSentences": [
+    "Explaining the state of renunciation the Prophet, peace and blessings be upon him, was in.",
+    "Urging renunciation of this world and taking little of it, and following the example of the Prophet, may Allah's peace and blessings be upon him.",
+    "Reminding people of the blessings they are in, and urging them to thank Allah for them."
+   ],
+   "backTranslation": "Explaining the state of renunciation the Prophet, peace and blessings be upon him, was in. Urging renunciation of this world and taking little of it, and following the example of the Prophet, may Allah's peace and blessings be upon him. Reminding people of the blessings they are in, and urging them to thank Allah for them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is part of the formula «عليه الصلاة والسلام» (peace and blessings be upon him), not the prayer: rendered «ki ikẹ ati ọla maa ba a»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4245:sharh",
+   "hadith": "4245",
+   "field": "sharh",
+   "ar": "قال أبو مسعود رضي الله عنه لما نزلت آية الصدقة: يعني الآية التي فيها الحث على الصدقة قال الحافظ: كأنه يشير إلى قوله تعالى : (خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا) جعل الصحابة رضي الله عنهم يبادرون ويسارعون في بذل الصدقات إلى رسول الله صلى الله عليه وسلم ، كل واحد يحمل بقدرته من الصدقة إلى رسول الله صلى الله عليه وسلم ، فجاء رجل بصدقة كثيرة، وجاء رجل بصدقة قليلة، فكان المنافقون إذا جاء الرجل بالصدقة الكثيرة؛ قالوا: هذا مُراءٍ، ما قصد به وجه الله، وإذا جاء الرجل بالصدقة القليلة؛ قالوا: إن الله غني عنه، وجاء رجل بصاع، قالوا: إن الله غني عن صاعك هذا.\nفأنزل الله عز وجل : (الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم) أي: يعيبون المتطوعين المتصدقين، والذين لا يجدون إلا جهدهم، فهم يلمزون هؤلاء وهؤلاء، (فيسخرون منهم سخر الله منهم ولهم عذاب أليم)، فهم سخروا بالمؤمنين؛ فسخر الله منهم، والعياذ بالله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4245",
+   "sentences": [
+    "Abu Mas'ud, Ọlọhun yọnu si i, sọ pe «لما نزلت آية الصدقة»: o n tumọ si aaya ti ṣiṣe ni ni kongẹ lori saara wa ninu rẹ; Al-Hafiz sọ pe: o da bi ẹni pe o n tọka si ọrọ Rẹ ti ọla Rẹ ga: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; awọn Saabe, Ọlọhun yọnu si wọn, bẹrẹ si ni maa yara ati maa sare lati na awọn saara fun Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ẹnikọọkan n gbe saara wa fun Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, gẹgẹ bi agbara rẹ ti mọ; ọkunrin kan wa pẹlu saara to pọ, ọkunrin miiran si wa pẹlu saara to kere; awọn munaafiki, ti ọkunrin kan ba wa pẹlu saara to pọ;",
+    "Awọn munaafiki a maa sọ pe: «هذا مُراءٍ», ko gbero Oju Ọlọhun pẹlu rẹ; ti ọkunrin kan ba si wa pẹlu saara to kere;",
+    "Wọn a maa sọ pe: Ọlọhun ko bukaata si i; ọkunrin kan wa pẹlu ṣaa kan, wọn si sọ pe: «إن الله غني عن صاعك هذا».",
+    "Nigba naa ni Ọlọhun ti O gbọnngbọn sọ kalẹ pe: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», iyẹn ni pe: wọn n bu awọn ti wọn n fi tinutinu ṣe saara, ati awọn ti ko ri nnkan kan ju agbara wọn lọ, wọn n bu awọn wọnyi ati awọn wọnyi, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79], wọn fi awọn olugbagbọ ṣe yẹyẹ;",
+    "Ọlọhun naa si fi wọn ṣe yẹyẹ, a wa iṣọra pẹlu Ọlọhun."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Abu Mas'ud, Ọlọhun yọnu si i, sọ pe «لما نزلت آية الصدقة»: o n tumọ si aaya ti ṣiṣe ni ni kongẹ lori saara wa ninu rẹ; Al-Hafiz sọ pe: o da bi ẹni pe o n tọka si ọrọ Rẹ ti ọla Rẹ ga: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; awọn Saabe, Ọlọhun yọnu si wọn, bẹrẹ si ni maa yara ati maa sare lati na awọn saara fun Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ẹnikọọkan n gbe saara wa fun Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, gẹgẹ bi agbara rẹ ti mọ; ọkunrin kan wa pẹlu saara to pọ, ọkunrin miiran si wa pẹlu saara to kere; awọn munaafiki, ti ọkunrin kan ba wa pẹlu saara to pọ; Awọn munaafiki a maa sọ pe: «هذا مُراءٍ», ko gbero Oju Ọlọhun pẹlu rẹ; ti ọkunrin kan ba si wa pẹlu saara to kere; Wọn a maa sọ pe: Ọlọhun ko bukaata si i; ọkunrin kan wa pẹlu ṣaa kan, wọn si sọ pe: «إن الله غني عن صاعك هذا».\n\nNigba naa ni Ọlọhun ti O gbọnngbọn sọ kalẹ pe: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», iyẹn ni pe: wọn n bu awọn ti wọn n fi tinutinu ṣe saara, ati awọn ti ko ri nnkan kan ju agbara wọn lọ, wọn n bu awọn wọnyi ati awọn wọnyi, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79], wọn fi awọn olugbagbọ ṣe yẹyẹ; Ọlọhun naa si fi wọn ṣe yẹyẹ, a wa iṣọra pẹlu Ọlọhun.",
+   "backSentences": [
+    "Abu Mas'ud, may Allah be pleased with him, said «لما نزلت آية الصدقة»: meaning the ayah in which there is urging to charity; al-Hafiz said: as though he is pointing to the saying of the Exalted: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; the Companions, may Allah be pleased with them, began to hasten and hurry in giving charities to the Messenger of Allah, may Allah's peace and blessings be upon him, each one carrying charity according to his ability to the Messenger of Allah, may Allah's peace and blessings be upon him; a man came with a large charity, and another man came with a small charity; and the hypocrites, when a man came with a large charity;",
+    "would say: «هذا مُراءٍ», he did not intend the Face of Allah by it; and when a man came with a small charity;",
+    "they would say: Allah is free of need of it; and a man came with one sa', and they said: «إن الله غني عن صاعك هذا».",
+    "Then Allah, Mighty and Majestic, sent down: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», that is: they find fault with those who give charity voluntarily, and with those who find nothing but their utmost effort; they find fault with these and those, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]; they mocked the believers;",
+    "so Allah mocked them; we seek refuge with Allah."
+   ],
+   "backTranslation": "Abu Mas'ud, may Allah be pleased with him, said «لما نزلت آية الصدقة»: meaning the ayah in which there is urging to charity; al-Hafiz said: as though he is pointing to the saying of the Exalted: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; the Companions, may Allah be pleased with them, began to hasten and hurry in giving charities to the Messenger of Allah, may Allah's peace and blessings be upon him, each one carrying charity according to his ability to the Messenger of Allah, may Allah's peace and blessings be upon him; a man came with a large charity, and another man came with a small charity; and the hypocrites, when a man came with a large charity; would say: «هذا مُراءٍ», he did not intend the Face of Allah by it; and when a man came with a small charity; they would say: Allah is free of need of it; and a man came with one sa', and they said: «إن الله غني عن صاعك هذا». Then Allah, Mighty and Majestic, sent down: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», that is: they find fault with those who give charity voluntarily, and with those who find nothing but their utmost effort; they find fault with these and those, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]; they mocked the believers; so Allah mocked them; we seek refuge with Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لما نزلت آية الصدقة",
+    "هذا مُراءٍ",
+    "إن الله غني عن صاعك هذا",
+    "الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا",
+     "sura": 9,
+     "aya": 103,
+     "whole": false,
+     "translit": "khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā"
+    },
+    {
+     "ar": "فيسخرون منهم سخر الله منهم ولهم عذاب أليم",
+     "sura": 9,
+     "aya": 79,
+     "whole": false,
+     "translit": "fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "لما نزلت آية الصدقة",
+     "why": "sentence"
+    },
+    {
+     "ar": "هذا مُراءٍ",
+     "why": "speech"
+    },
+    {
+     "ar": "إن الله غني عن صاعك هذا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4245:benefits",
+   "hadith": "4245",
+   "field": "benefits",
+   "ar": [
+    "مسارعة الصحابة إلى فعل الطاعات، ومجاهدة أنفسهم على ذلك مع قلة ما في أيديهم.",
+    "على المسلم أن يعمل ويخلص عمله لله، ولا يلتفت بعد ذلك إلى المُثَبِّطِين.",
+    "الحث على الصدقة ولو بالشيء اليسير.",
+    "عدم احتقار المعروف وإن كان قليلًا.",
+    "على الإنسان أن يطيع ربه قدر استطاعته، ويتصدق بما يقدر عليه وإن قل، وعليه ألا يلتفت إلى الآخرين من المنافقين وأصحاب الدعايات السيئة.",
+    "فيه ضيق أحوال بعض الصحابة -رضي الله عنهم-.",
+    "مُدافعة الله -عزو جل- للمؤمنين.",
+    "شِدَّة عداوة المنافقين للمؤمنين."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4245",
+   "sentences": [
+    "Bi awọn Saabe ṣe maa n yara lati ṣe awọn iṣẹ itẹle aṣẹ, ti wọn si n ja ẹmi wọn logun lori rẹ pẹlu bi ohun ti o wa lọwọ wọn ti kere to.",
+    "Dandan ni ki Musulumi ṣiṣẹ, ki o si ṣe iṣẹ rẹ ni mimọ fun Ọlọhun, ki o ma si ṣe wo awọn ti n da ni lọwọ kọ lẹyin iyẹn.",
+    "Ṣiṣe ni ni kongẹ lori saara, bi o tilẹ jẹ pẹlu nnkan diẹ.",
+    "Ki a ma ṣe fi oju kere iṣẹ rere bi o tilẹ kere.",
+    "Ki eniyan tẹle aṣẹ Oluwa rẹ gẹgẹ bi agbara rẹ ti mọ, ki o si ṣe saara pẹlu ohun ti o ba le ṣe bi o tilẹ kere, ki o ma si ṣe wo awọn ẹlomiran ninu awọn munaafiki ati awọn ti n tan ọrọ buruku kalẹ.",
+    "Inira ipo diẹ ninu awọn Saabe, Ọlọhun yọnu si wọn, wa ninu rẹ.",
+    "Bi Ọlọhun ti O gbọnngbọn ṣe n gbeja awọn olugbagbọ.",
+    "Bi ọta awọn munaafiki si awọn olugbagbọ ti le to."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Bi awọn Saabe ṣe maa n yara lati ṣe awọn iṣẹ itẹle aṣẹ, ti wọn si n ja ẹmi wọn logun lori rẹ pẹlu bi ohun ti o wa lọwọ wọn ti kere to.",
+    "Dandan ni ki Musulumi ṣiṣẹ, ki o si ṣe iṣẹ rẹ ni mimọ fun Ọlọhun, ki o ma si ṣe wo awọn ti n da ni lọwọ kọ lẹyin iyẹn.",
+    "Ṣiṣe ni ni kongẹ lori saara, bi o tilẹ jẹ pẹlu nnkan diẹ.",
+    "Ki a ma ṣe fi oju kere iṣẹ rere bi o tilẹ kere.",
+    "Ki eniyan tẹle aṣẹ Oluwa rẹ gẹgẹ bi agbara rẹ ti mọ, ki o si ṣe saara pẹlu ohun ti o ba le ṣe bi o tilẹ kere, ki o ma si ṣe wo awọn ẹlomiran ninu awọn munaafiki ati awọn ti n tan ọrọ buruku kalẹ.",
+    "Inira ipo diẹ ninu awọn Saabe, Ọlọhun yọnu si wọn, wa ninu rẹ.",
+    "Bi Ọlọhun ti O gbọnngbọn ṣe n gbeja awọn olugbagbọ.",
+    "Bi ọta awọn munaafiki si awọn olugbagbọ ti le to."
+   ],
+   "backSentences": [
+    "The Companions' hastening to do acts of obedience, and their striving against themselves for it despite the little in their hands.",
+    "A Muslim must work and make his work sincere for Allah, and not heed those who discourage after that.",
+    "Urging charity, even with a small thing.",
+    "Not belittling a good deed even if it is small.",
+    "A person must obey his Lord as far as he is able, and give in charity what he can even if it is little, and not heed others among the hypocrites and those who spread evil talk.",
+    "In it is the straitened state of some of the Companions, may Allah be pleased with them.",
+    "Allah's defending of the believers, Mighty and Majestic is He.",
+    "The intensity of the hypocrites' enmity towards the believers."
+   ],
+   "backTranslation": "The Companions' hastening to do acts of obedience, and their striving against themselves for it despite the little in their hands. A Muslim must work and make his work sincere for Allah, and not heed those who discourage after that. Urging charity, even with a small thing. Not belittling a good deed even if it is small. A person must obey his Lord as far as he is able, and give in charity what he can even if it is little, and not heed others among the hypocrites and those who spread evil talk. In it is the straitened state of some of the Companions, may Allah be pleased with them. Allah's defending of the believers, Mighty and Majestic is He. The intensity of the hypocrites' enmity towards the believers.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.muslim",
+    "s.ra",
+    "s.sadaqah",
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4248:sharh",
+   "hadith": "4248",
+   "field": "sharh",
+   "ar": "يؤتى يوم القيامة بأنعم أهل الدنيا وهو من أهل النار، فيغمس في جهنم، فيأتيه من حرها ولهيبها وسمومها ما ينسيه ما كان فيه من نعيم في الدنيا، عند ذلك يسأل ربه وهو أعلم بحاله، هل رأيت خيرًا قط؟ هل مر بك نعيم قط؟ فيقول: لا والله يا رب.\nوفي المقابل يؤتى بأشقى أهل الدنيا وأشدهم بؤسًا وفقرًا وحاجة وهو من أهل الجنة، فيغمس في الجنة غمسة، فينسى ما كان عليه من حال في الدنيا من النكد والشقاء والبؤس والفقر والشدة؛ لما يجد من لذة ومتعة لا توصف، عند ذلك يسأل ربه وهو أعلم بحاله، فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط؟ هل مَرَّ بك شدة قط؟ فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4248",
+   "sentences": [
+    "Wọn yoo mu ẹni ti o ni idẹra julọ ninu awọn ara ayé wa ni Ọjọ Igbende, oun si jẹ ọkan ninu awọn ero Ina, wọn yoo ri i bọ inu Ina Jahannama, ohun ti yoo de ba a ninu ooru rẹ, ọwọ ina rẹ ati atẹgun gbigbona rẹ yoo mu ki o gbagbe idẹra ti o wa ninu rẹ ni ayé; nigba naa ni Oluwa rẹ, Ẹni ti O mọ ipo rẹ julọ, yoo bi i leere pe: «هل رأيت خيرًا قط»?",
+    "Ati pe: «هل مر بك نعيم قط»?",
+    "Ọkunrin naa yoo sọ pe: «لا والله يا رب».",
+    "Ni ọna keji, wọn yoo mu ẹni ti o ni ìyà julọ ninu awọn ara ayé wa, ti o le julọ ninu wọn ni inira, osi ati bukaata, oun si jẹ ọkan ninu awọn ero Alujanna, wọn yoo ri i bọ inu Alujanna ni ẹẹkan, yoo si gbagbe ipo ti o wa ninu rẹ ni ayé ninu ibanujẹ, ìyà, ipọnju, osi ati wahala;",
+    "Nitori adun ati igbadun ti a ko le ṣe apejuwe rẹ ti yoo ri; nigba naa ni Oluwa rẹ, Ẹni ti O mọ ipo rẹ julọ, yoo bi i leere: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»?",
+    "Ati pe: «هل مَرَّ بك شدة قط»?",
+    "Ọkunrin naa: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ»."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Wọn yoo mu ẹni ti o ni idẹra julọ ninu awọn ara ayé wa ni Ọjọ Igbende, oun si jẹ ọkan ninu awọn ero Ina, wọn yoo ri i bọ inu Ina Jahannama, ohun ti yoo de ba a ninu ooru rẹ, ọwọ ina rẹ ati atẹgun gbigbona rẹ yoo mu ki o gbagbe idẹra ti o wa ninu rẹ ni ayé; nigba naa ni Oluwa rẹ, Ẹni ti O mọ ipo rẹ julọ, yoo bi i leere pe: «هل رأيت خيرًا قط»? Ati pe: «هل مر بك نعيم قط»? Ọkunrin naa yoo sọ pe: «لا والله يا رب».\n\nNi ọna keji, wọn yoo mu ẹni ti o ni ìyà julọ ninu awọn ara ayé wa, ti o le julọ ninu wọn ni inira, osi ati bukaata, oun si jẹ ọkan ninu awọn ero Alujanna, wọn yoo ri i bọ inu Alujanna ni ẹẹkan, yoo si gbagbe ipo ti o wa ninu rẹ ni ayé ninu ibanujẹ, ìyà, ipọnju, osi ati wahala; Nitori adun ati igbadun ti a ko le ṣe apejuwe rẹ ti yoo ri; nigba naa ni Oluwa rẹ, Ẹni ti O mọ ipo rẹ julọ, yoo bi i leere: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»? Ati pe: «هل مَرَّ بك شدة قط»? Ọkunrin naa: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ».",
+   "backSentences": [
+    "On the Day of Resurrection the most favoured of the people of this world, who is of the people of the Fire, will be brought and dipped into Hell, and there will come to him of its heat, its flames and its scorching wind what makes him forget the bliss he was in in this world; then his Lord, who knows his state best, asks him: «هل رأيت خيرًا قط»?",
+    "And: «هل مر بك نعيم قط»?",
+    "The man says: «لا والله يا رب».",
+    "In contrast, the most wretched of the people of this world, the most severe of them in misery, poverty and need, who is of the people of Paradise, will be brought and dipped into Paradise once, and he forgets the state he was in in this world of hardship, wretchedness, misery, poverty and distress;",
+    "because of the indescribable delight and enjoyment he finds; then his Lord, who knows his state best, asks him: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»?",
+    "And: «هل مَرَّ بك شدة قط»?",
+    "The man: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ»."
+   ],
+   "backTranslation": "On the Day of Resurrection the most favoured of the people of this world, who is of the people of the Fire, will be brought and dipped into Hell, and there will come to him of its heat, its flames and its scorching wind what makes him forget the bliss he was in in this world; then his Lord, who knows his state best, asks him: «هل رأيت خيرًا قط»? And: «هل مر بك نعيم قط»? The man says: «لا والله يا رب». In contrast, the most wretched of the people of this world, the most severe of them in misery, poverty and need, who is of the people of Paradise, will be brought and dipped into Paradise once, and he forgets the state he was in in this world of hardship, wretchedness, misery, poverty and distress; because of the indescribable delight and enjoyment he finds; then his Lord, who knows his state best, asks him: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»? And: «هل مَرَّ بك شدة قط»? The man: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ».",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.jannah",
+    "s.nar",
+    "s.qiyamah"
+   ],
+   "keptArabic": [
+    "هل رأيت خيرًا قط",
+    "هل مر بك نعيم قط",
+    "لا والله يا رب",
+    "فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط",
+    "هل مَرَّ بك شدة قط",
+    "فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ"
+   ],
+   "keptMore": [
+    {
+     "ar": "هل رأيت خيرًا قط",
+     "why": "speech"
+    },
+    {
+     "ar": "هل مر بك نعيم قط",
+     "why": "speech"
+    },
+    {
+     "ar": "لا والله يا رب",
+     "why": "speech"
+    },
+    {
+     "ar": "هل مَرَّ بك شدة قط",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4248:benefits",
+   "hadith": "4248",
+   "field": "benefits",
+   "ar": [
+    "الترغيب في نعيم الجنة الدائم، والترهيب من عذاب النار الأليم.",
+    "البشارة لما أعده الله للعاملين خيرا والإنذار بما أعد الله للعاصين.",
+    "نعيم الآخرة ينسي شدة الدنيا وفقرها، وعذاب الآخرة ينسي نعيم الدنيا ولذاتها.",
+    "إنعام الله على أهل الفساد في الدنيا ليس دليل محبة إنما هو استدراج وتعجيل لهم بالطيبات، حتى إذا لاقوا الله لم يكن لهم في الآخرة نصيب إلا العذاب.",
+    "فيه تسلية لأهل الإيمان من الفقراء والمعدمين.",
+    "التزهيد في الدنيا والترغيب في الآخرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4248",
+   "sentences": [
+    "Ṣiṣe ni ni ojukokoro si idẹra Alujanna ti ko ni opin, ati dida ni lẹru kuro nibi iya Ina ti o ni irora.",
+    "Iro idunnu fun ohun ti Ọlọhun pese silẹ fun awọn ti n ṣe rere, ati ikilọ nipa ohun ti Ọlọhun pese silẹ fun awọn ẹlẹṣẹ.",
+    "Idẹra ọrun maa n mu ni gbagbe inira ayé ati osi rẹ, iya ọrun si maa n mu ni gbagbe idẹra ayé ati awọn adun rẹ.",
+    "Bi Ọlọhun ṣe n ṣe idẹra fun awọn oniṣẹ ibajẹ ni ayé kii ṣe ẹri ifẹ, bi ko ṣe pe o jẹ fifa wọn mọra diẹdiẹ ati yiyara awọn ohun daadaa fun wọn, titi ti wọn yoo fi pade Ọlọhun ti wọn ko si ni ni ipin kankan ni ọrun ayafi iya.",
+    "Itunu wa ninu rẹ fun awọn oni ìgbàgbọ́ ninu awọn alaini ati awọn ti ko ni nnkan kan.",
+    "Ṣiṣe ni ni ẹni ti o kọ ẹyin si ayé ati ṣiṣe ni ni ojukokoro si ọrun."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Ṣiṣe ni ni ojukokoro si idẹra Alujanna ti ko ni opin, ati dida ni lẹru kuro nibi iya Ina ti o ni irora.",
+    "Iro idunnu fun ohun ti Ọlọhun pese silẹ fun awọn ti n ṣe rere, ati ikilọ nipa ohun ti Ọlọhun pese silẹ fun awọn ẹlẹṣẹ.",
+    "Idẹra ọrun maa n mu ni gbagbe inira ayé ati osi rẹ, iya ọrun si maa n mu ni gbagbe idẹra ayé ati awọn adun rẹ.",
+    "Bi Ọlọhun ṣe n ṣe idẹra fun awọn oniṣẹ ibajẹ ni ayé kii ṣe ẹri ifẹ, bi ko ṣe pe o jẹ fifa wọn mọra diẹdiẹ ati yiyara awọn ohun daadaa fun wọn, titi ti wọn yoo fi pade Ọlọhun ti wọn ko si ni ni ipin kankan ni ọrun ayafi iya.",
+    "Itunu wa ninu rẹ fun awọn oni ìgbàgbọ́ ninu awọn alaini ati awọn ti ko ni nnkan kan.",
+    "Ṣiṣe ni ni ẹni ti o kọ ẹyin si ayé ati ṣiṣe ni ni ojukokoro si ọrun."
+   ],
+   "backSentences": [
+    "Encouraging towards the lasting bliss of Paradise, and warning against the painful punishment of the Fire.",
+    "Glad tidings of what Allah has prepared for those who do good, and a warning of what Allah has prepared for the disobedient.",
+    "The bliss of the Hereafter makes one forget the hardship and poverty of this world, and the punishment of the Hereafter makes one forget the bliss and pleasures of this world.",
+    "Allah's bestowing favours on the people of corruption in this world is not a sign of love; rather it is a gradual leading on and a hastening of good things for them, so that when they meet Allah they have no share in the Hereafter except punishment.",
+    "In it is consolation for the people of faith among the poor and the destitute.",
+    "Making one renounce this world and encouraging towards the Hereafter."
+   ],
+   "backTranslation": "Encouraging towards the lasting bliss of Paradise, and warning against the painful punishment of the Fire. Glad tidings of what Allah has prepared for those who do good, and a warning of what Allah has prepared for the disobedient. The bliss of the Hereafter makes one forget the hardship and poverty of this world, and the punishment of the Hereafter makes one forget the bliss and pleasures of this world. Allah's bestowing favours on the people of corruption in this world is not a sign of love; rather it is a gradual leading on and a hastening of good things for them, so that when they meet Allah they have no share in the Hereafter except punishment. In it is consolation for the people of faith among the poor and the destitute. Making one renounce this world and encouraging towards the Hereafter.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.iman",
+    "s.jannah",
+    "s.nar"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4252:sharh",
+   "hadith": "4252",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم يسأله أفضل الصدقة، فقال له: أن تتصدق وأنت صحيح البدن شحيح النفس، تخاف من الفقر إن طالت بك حياتك، وتطمع في الغِنى؛ ولا تؤخر الصدقة حتى إذا جاءك الموت وعلمت أنك خارج من الدنيا قلت لفلان كذا من المال صدقة أو وصية، ولفلان كذا من المال صدقة أو وصية؛ وقد كان المال لغيرك الذي يرثك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Ọkunrin kan wa ba Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, o n bi i leere nipa saara ti o lọla julọ, Anabi si sọ fun un pe: ki o ṣe saara nigba ti ara rẹ ba ni alaafia ti ẹmi rẹ si n ṣahun, ti o n bẹru osi bi aye rẹ ba gun, ti o si n jẹ oju kokoro si ọrọ;",
+    "Ma si ṣe fa saara sẹyin titi ti iku yoo fi de ba ọ ti o si mọ pe o n jade kuro ni ayé, ki o wa sọ pe: fun lagbaja iye bayii ninu dukia ni saara tabi asọọlẹ, ati fun lagbaja iye bayii ninu dukia ni saara tabi asọọlẹ;",
+    "Nigba ti dukia naa ti di ti ẹlomiran, ẹni ti yoo jogun rẹ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ọkunrin kan wa ba Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, o n bi i leere nipa saara ti o lọla julọ, Anabi si sọ fun un pe: ki o ṣe saara nigba ti ara rẹ ba ni alaafia ti ẹmi rẹ si n ṣahun, ti o n bẹru osi bi aye rẹ ba gun, ti o si n jẹ oju kokoro si ọrọ; Ma si ṣe fa saara sẹyin titi ti iku yoo fi de ba ọ ti o si mọ pe o n jade kuro ni ayé, ki o wa sọ pe: fun lagbaja iye bayii ninu dukia ni saara tabi asọọlẹ, ati fun lagbaja iye bayii ninu dukia ni saara tabi asọọlẹ; Nigba ti dukia naa ti di ti ẹlomiran, ẹni ti yoo jogun rẹ.",
+   "backSentences": [
+    "A man came to the Prophet, may Allah's peace and blessings be upon him, asking him about the best charity, and he said to him: that you give charity while you are healthy in body and stingy in soul, fearing poverty if your life is long, and longing for wealth;",
+    "and do not delay charity until, when death comes to you and you know that you are leaving this world, you say: to so-and-so such an amount of wealth as charity or bequest, and to so-and-so such an amount of wealth as charity or bequest;",
+    "when the wealth has already become another's, the one who inherits from you."
+   ],
+   "backTranslation": "A man came to the Prophet, may Allah's peace and blessings be upon him, asking him about the best charity, and he said to him: that you give charity while you are healthy in body and stingy in soul, fearing poverty if your life is long, and longing for wealth; and do not delay charity until, when death comes to you and you know that you are leaving this world, you say: to so-and-so such an amount of wealth as charity or bequest, and to so-and-so such an amount of wealth as charity or bequest; when the wealth has already become another's, the one who inherits from you.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.nabi",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4252:benefits",
+   "hadith": "4252",
+   "field": "benefits",
+   "ar": [
+    "صدقة الصحة أفضل من صدقة المرض؛ لأن الشح غالب على الإنسان في حال الصحة، فإذا سمح بها وتصدق دل ذلك على صدق نيته وعظيم محبته لله -تعالى-.",
+    "الترغيب في المسارعة إلى الخيرات، وأداء الصدقات قبل نزول بوادر الموت بالإنسان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Saara ti a ṣe ni asiko alaafia lọla ju saara ti a ṣe ni asiko aisan lọ;",
+    "Nitori pe ahun maa n bori eniyan ni asiko alaafia, ti o ba wa yọnda rẹ ti o si ṣe saara, iyẹn fi ododo erongba rẹ han ati titobi ifẹ rẹ si Ọlọhun ti ọla Rẹ ga.",
+    "Ṣiṣe ni ni ojukokoro lati yara si awọn iṣẹ rere, ati lati maa yọ awọn saara ṣaaju ki awọn ami iku to sọkalẹ ba eniyan."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "Saara ti a ṣe ni asiko alaafia lọla ju saara ti a ṣe ni asiko aisan lọ; Nitori pe ahun maa n bori eniyan ni asiko alaafia, ti o ba wa yọnda rẹ ti o si ṣe saara, iyẹn fi ododo erongba rẹ han ati titobi ifẹ rẹ si Ọlọhun ti ọla Rẹ ga.",
+    "Ṣiṣe ni ni ojukokoro lati yara si awọn iṣẹ rere, ati lati maa yọ awọn saara ṣaaju ki awọn ami iku to sọkalẹ ba eniyan."
+   ],
+   "backSentences": [
+    "Charity in health is better than charity in illness;",
+    "because stinginess dominates a person in the state of health, so if he is generous with it and gives charity, that shows the truthfulness of his intention and the greatness of his love for Allah, the Exalted.",
+    "Encouraging hastening to good deeds, and paying charities before the first signs of death come upon a person."
+   ],
+   "backTranslation": "Charity in health is better than charity in illness; because stinginess dominates a person in the state of health, so if he is generous with it and gives charity, that shows the truthfulness of his intention and the greatness of his love for Allah, the Exalted. Encouraging hastening to good deeds, and paying charities before the first signs of death come upon a person.",
+   "glossaryTerms": [
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -19597,6 +20094,10 @@
   {
    "id": "4232:benefits",
    "reason": "Benefit 3 gives, unquoted, «أن من فَرَّج على أخيه كُربة من كُرب الدنيا فرَّج الله عنه كُربة من كرب يوم القيامة», the hadith «من نفس عن مؤمن كربة من كرب الدنيا نفس الله عنه كربة من كرب يوم القيامة» (HadeethEnc 4801 in our data, Muslim) reworded (فرج for نفس, أخيه for مؤمن); the checker gives no note (under its run threshold once the words change), and no tool keeps another hadith it did not find (the blind spot of 3703:benefits and 3715:benefits, opus7): translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4242:sharh",
+   "reason": "decision 37 (the coordinator's ruling on words from another narration): sentence 3 «أتعرف ذنب كذا وكذا...» is the wording of another narration of this hadith (al-Bukhari's «أتعرف ذنب كذا، أتعرف ذنب كذا»), not in our hadith text, which has «هل تعرف؟»; no keptMore can hold it (it shares no word with our text) and translating it would translate a narration's words: left out."
   }
  ]
 }
