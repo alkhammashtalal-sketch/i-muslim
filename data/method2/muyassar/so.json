@@ -16159,6 +16159,175 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:5:21",
+   "ar": "يا قوم ادخلوا الأرض المقدسة -أي المطهرة، وهي \"بيت المقدس\" وما حولها- التي وعد الله أن تدخلوها وتقاتلوا مَن فيها من الكفار، ولا ترجعوا عن قتال الجبارين، فتخسروا خير الدنيا وخير الآخرة.",
+   "sentences": [
+    "Tolkaygiiyow, “Gala arladaan daahirka ah (Qudus)” [Al-Maa'ida 5:21, tarjumaadda macnaha ee Yacob] – waana “Baytul Maqdis” iyo agagaarkeeda – ee Alle idiin ballan qaaday inaad gashaan oo aad la dagaallantaan gaalada ku sugan, hana ka noqonnina la dagaallanka kuwa xoogga badan ee gardarrada ah, oo aad markaas khasaartaan khayrka adduunka iyo khayrka Aakhirada."
+   ],
+   "text": "Tolkaygiiyow, “Gala arladaan daahirka ah (Qudus)” [Al-Maa'ida 5:21, tarjumaadda macnaha ee Yacob] – waana “Baytul Maqdis” iyo agagaarkeeda – ee Alle idiin ballan qaaday inaad gashaan oo aad la dagaallantaan gaalada ku sugan, hana ka noqonnina la dagaallanka kuwa xoogga badan ee gardarrada ah, oo aad markaas khasaartaan khayrka adduunka iyo khayrka Aakhirada.",
+   "backSentences": [
+    "O my people, \"enter this pure land (Jerusalem)\" [5:21, translation of the meanings by Yacob] – and it is “Bayt al-Maqdis” and what is around it – which Allah promised you that you would enter and fight the disbelievers who are in it, and do not turn back from fighting the mighty oppressors, so that you then lose the good of this world and the good of the Hereafter."
+   ],
+   "backTranslation": "O my people, \"enter this pure land (Jerusalem)\" [5:21, translation of the meanings by Yacob] – and it is “Bayt al-Maqdis” and what is around it – which Allah promised you that you would enter and fight the disbelievers who are in it, and do not turn back from fighting the mighty oppressors, so that you then lose the good of this world and the good of the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.kuffar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:21",
+     "sura": 5,
+     "aya": 21,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Gala arladaan daahirka ah (Qudus)",
+     "ar": "ادْخُلُوا الْأَرْضَ الْمُقَدَّسَةَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:22",
+   "ar": "قالوا: يا موسى، إن فيها قومًا أشداء أقوياء، لا طاقة لنا بحربهم، وإنَّا لن نستطيع دخولها وهم فيها، فإن يخرجوا منها فإنَّا داخلون.",
+   "sentences": [
+    "“Waxay yidhaahdeen: Muusow” [Al-Maa'ida 5:22, tarjumaadda macnaha ee Yacob], “Waxaa jooga halkaa qolo” [Al-Maa'ida 5:22, tarjumaadda macnaha ee Yacob] adag oo xoog leh, oo aanan awood u lahayn la dagaallankooda; mana awoodno inaan galno iyagoo ku jira; “hadday ka baxaan markaas baanu gali” [Al-Maa'ida 5:22, tarjumaadda macnaha ee Yacob]."
+   ],
+   "text": "“Waxay yidhaahdeen: Muusow” [Al-Maa'ida 5:22, tarjumaadda macnaha ee Yacob], “Waxaa jooga halkaa qolo” [Al-Maa'ida 5:22, tarjumaadda macnaha ee Yacob] adag oo xoog leh, oo aanan awood u lahayn la dagaallankooda; mana awoodno inaan galno iyagoo ku jira; “hadday ka baxaan markaas baanu gali” [Al-Maa'ida 5:22, tarjumaadda macnaha ee Yacob].",
+   "backSentences": [
+    "\"They declared: O Moses\" [5:22, translation of the meanings by Yacob], \"there are people staying there\" [5:22, translation of the meanings by Yacob] who are hard and strong, and we have no power to fight them; and we cannot enter it while they are in it; \"should they come out of it, at that point we shall go in\" [5:22, translation of the meanings by Yacob]."
+   ],
+   "backTranslation": "\"They declared: O Moses\" [5:22, translation of the meanings by Yacob], \"there are people staying there\" [5:22, translation of the meanings by Yacob] who are hard and strong, and we have no power to fight them; and we cannot enter it while they are in it; \"should they come out of it, at that point we shall go in\" [5:22, translation of the meanings by Yacob].",
+   "glossaryTerms": [],
+   "termExceptions": {
+    "m.musa": "inside the ayah's human translation (Yacob, source أ) quoted verbatim, as the vocative «Muusow» (decisions 65, 185)"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:22",
+     "sura": 5,
+     "aya": 22,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Waxay yidhaahdeen: Muusow",
+     "ar": "قَالُوا يَا مُوسَىٰ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:22",
+     "sura": 5,
+     "aya": 22,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Waxaa jooga halkaa qolo",
+     "ar": "إِنَّ فِيهَا قَوْمًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:22",
+     "sura": 5,
+     "aya": 22,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "hadday ka baxaan markaas baanu gali",
+     "ar": "فَإِن يَخْرُجُوا مِنْهَا فَإِنَّا دَاخِلُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:23",
+   "ar": "قال رجلان من الذين يخشون الله تعالى، أنعم الله عليهما بطاعته وطاعة نبيِّه، لبني إسرائيل: ادخلوا على هؤلاء الجبارين باب مدينتهم، أخْذًا بالأسباب، فإذا دخلتم الباب غلبتموهم، وعلى الله وحده فتوكَّلوا، إن كنتم مُصدِّقين رسوله فيما جاءكم به، عاملين بشرعه.",
+   "sentences": [
+    "Labo nin oo ka mid ah kuwa ka cabsada Alle Tacaalaa, oo Alle ugu nicmeeyey adeecidiisa iyo adeecidda Nabigiisa, ayaa Ilmaha Israa'iil ku yidhi: Kuwan xoogga badan uga gala albaabka magaaladooda, idinkoo qaadanaya sababaha; markaad albaabka gashaan waad ka adkaan doontaan; Alle keligiis tala saarta, haddaad tihiin kuwa rumeeya Rasuulkiisa waxa uu idiin la yimid, kuna camal fala sharcigiisa."
+   ],
+   "text": "Labo nin oo ka mid ah kuwa ka cabsada Alle Tacaalaa, oo Alle ugu nicmeeyey adeecidiisa iyo adeecidda Nabigiisa, ayaa Ilmaha Israa'iil ku yidhi: Kuwan xoogga badan uga gala albaabka magaaladooda, idinkoo qaadanaya sababaha; markaad albaabka gashaan waad ka adkaan doontaan; Alle keligiis tala saarta, haddaad tihiin kuwa rumeeya Rasuulkiisa waxa uu idiin la yimid, kuna camal fala sharcigiisa.",
+   "backSentences": [
+    "Two men of those who fear Allah, the Exalted, whom Allah favoured with obedience to Him and to His Prophet, said to the Children of Israel: Go in upon these mighty ones by the gate of their city, taking up the means; when you go in by the gate you will overcome them; and rely on Allah alone, if you are people who believe His Messenger in what he brought you, and act by His law."
+   ],
+   "backTranslation": "Two men of those who fear Allah, the Exalted, whom Allah favoured with obedience to Him and to His Prophet, said to the Children of Israel: Go in upon these mighty ones by the gate of their city, taking up the means; when you go in by the gate you will overcome them; and rely on Allah alone, if you are people who believe His Messenger in what he brought you, and act by His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:24",
+   "ar": "قال قوم موسى له: إنا لن ندخل المدينة أبدًا ما دام الجبارون فيها، فاذهب أنت وربك فقاتلاهم، أما نحن فقاعدون هاهنا ولن نقاتلهم. وهذا إصرارٌ منهم على مخالفة موسى عليه السلام.",
+   "sentences": [
+    "Qoomkii Muuse waxay ku yidhaahdeen: “Innagu ma galeyno weligayo” [Al-Maa'ida 5:24, tarjumaadda macnaha ee Yacob] – magaalada – “intay ku jiraan” [Al-Maa'ida 5:24, tarjumaadda macnaha ee Yacob] – kuwa xoogga badani –; “Ee taga adiga iyo Rabbigaa oo dagaal gala labadiinnu” [Al-Maa'ida 5:24, tarjumaadda macnaha ee Yacob], innaguse halkan ayaan fadhiyaynaa, lamana dagaallami doonno.",
+    "Taasina waa ku adkaysi ay ku adkaysteen inay ka hor yimaadaan Muuse – calayhi salaam –."
+   ],
+   "text": "Qoomkii Muuse waxay ku yidhaahdeen: “Innagu ma galeyno weligayo” [Al-Maa'ida 5:24, tarjumaadda macnaha ee Yacob] – magaalada – “intay ku jiraan” [Al-Maa'ida 5:24, tarjumaadda macnaha ee Yacob] – kuwa xoogga badani –; “Ee taga adiga iyo Rabbigaa oo dagaal gala labadiinnu” [Al-Maa'ida 5:24, tarjumaadda macnaha ee Yacob], innaguse halkan ayaan fadhiyaynaa, lamana dagaallami doonno. Taasina waa ku adkaysi ay ku adkaysteen inay ka hor yimaadaan Muuse – calayhi salaam –.",
+   "backSentences": [
+    "The people of Moses said to him: \"We shall never enter\" [5:24, translation of the meanings by Yacob] – the city – \"as long as they are in it\" [5:24, translation of the meanings by Yacob] – the mighty ones –; \"so go, you and your Lord, and fight, both of you\" [5:24, translation of the meanings by Yacob], but we are sitting here, and we will not fight them.",
+    "And this is a persisting on their part in going against Moses – peace be upon him –."
+   ],
+   "backTranslation": "The people of Moses said to him: \"We shall never enter\" [5:24, translation of the meanings by Yacob] – the city – \"as long as they are in it\" [5:24, translation of the meanings by Yacob] – the mighty ones –; \"so go, you and your Lord, and fight, both of you\" [5:24, translation of the meanings by Yacob], but we are sitting here, and we will not fight them. And this is a persisting on their part in going against Moses – peace be upon him –.",
+   "glossaryTerms": [
+    "m.as",
+    "m.musa",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:24",
+     "sura": 5,
+     "aya": 24,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Innagu ma galeyno weligayo",
+     "ar": "إِنَّا لَن نَّدْخُلَهَا أَبَدًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:24",
+     "sura": 5,
+     "aya": 24,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "intay ku jiraan",
+     "ar": "مَّا دَامُوا فِيهَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:24",
+     "sura": 5,
+     "aya": 24,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ee taga adiga iyo Rabbigaa oo dagaal gala labadiinnu",
+     "ar": "فَاذْهَبْ أَنتَ وَرَبُّكَ فَقَاتِلَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
