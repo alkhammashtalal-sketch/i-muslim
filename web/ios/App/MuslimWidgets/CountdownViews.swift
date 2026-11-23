@@ -121,6 +121,9 @@ struct CountdownCardView: View {
             }
         }
         .padding(16)
+        // «السماء» (add-on 0072-add246 §3.3): the home's painted lapis with its gold stars at the card's far end, away
+        // from the lines, over the activity's own lapis tint (#163a7c), so the card is the widgets' own sky.
+        .background(SkyBackground(s: 1, clear: [.rect(0, 0, 0.62, 1), .rect(0, 0.5, 1, 0.5)], seed: 17))
         .environment(\.layoutDirection, m.direction)
     }
 }

@@ -38,6 +38,7 @@ import { isAndroid } from './platform'
 import { isLang } from '../i18n'
 import { ASK_PATH } from './quick-actions'
 import { focusAskSoon } from '../v2/home/focus-ask'
+import { cardOfPath, requestOpenCard } from '../v2/home/yourday/open-card'
 import { loadPushPrefs } from '../v2/daily/push'
 import { markSoundSheetAsked, soundSheetAsked } from './alert-sounds'
 import { SHEET_EVENT, shouldAsk } from './adhan-sheet'
@@ -183,6 +184,12 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
       if (path === ASK_PATH) {
         go('/')
         return focusAskSoon()
+      }
+      // A widget that opens its card of «يومك» in place (add-on 0072-add246 §2; open-card.ts).
+      const card = cardOfPath(path)
+      if (card) {
+        go('/')
+        return requestOpenCard(card)
       }
       go(path)
     })

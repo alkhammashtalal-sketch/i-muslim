@@ -32,6 +32,7 @@ import { setLayout, useLayout } from './store'
 import { HOME_CARDS } from './strings'
 import { cardAvailable, cardName } from './names'
 import { WirdCard } from '../../wird/WirdCard'
+import { OPEN_CARD_EVENT, takeOpenCard } from './open-card'
 import './yourday.css'
 import { OnceOpened, whenOnline } from '../../../lazy-screens'
 
@@ -177,8 +178,20 @@ function Frame({ entry }: { entry: Entry & { id: CardId } }) {
   const head = useMemo<CardView>(() => ({ id, compact, open: () => setOpened((o) => !o), expanded: inPlace, controls: bodyId }), [id, compact, inPlace, bodyId])
   const full = useMemo<CardView>(() => ({ id, compact: false, open: () => undefined }), [id])
   const hold = useHold(id)
+  // A widget's tap (open-card.ts): this card opens in place and comes into view.
+  const frameRef = useRef<HTMLDivElement | null>(null)
+  useEffect(() => {
+    const open = () => {
+      if (!takeOpenCard(id)) return
+      setOpened(true)
+      requestAnimationFrame(() => frameRef.current?.scrollIntoView({ block: 'start' }))
+    }
+    open()
+    addEventListener(OPEN_CARD_EVENT, open)
+    return () => removeEventListener(OPEN_CARD_EVENT, open)
+  }, [id])
   return (
-    <div className={`yd-frame${compact ? ' is-compact' : ''}${inPlace ? ' yd-opened' : ''}`} data-card={id} data-size={entry.size} data-open={inPlace ? '' : undefined} {...hold}>
+    <div ref={frameRef} className={`yd-frame${compact ? ' is-compact' : ''}${inPlace ? ' yd-opened' : ''}`} data-card={id} data-size={entry.size} data-open={inPlace ? '' : undefined} {...hold}>
       <CardViewCtx.Provider value={head}>{renderCard(id)}</CardViewCtx.Provider>
       {inPlace && (
         <div className="yd-body" id={bodyId} data-testid="yd-body">
