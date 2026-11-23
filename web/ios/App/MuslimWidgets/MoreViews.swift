@@ -550,6 +550,7 @@ struct QudsiView: View {
     var data: WidgetData?
     var date: Date
     var large: Bool
+    @Environment(\.mwFullColor) private var fullColor
 
     var body: some View {
         let board = large ? Board.large : Board.medium
@@ -587,7 +588,14 @@ struct QudsiView: View {
                             body(q, s)
                             Spacer(minLength: 0)
                             HStack(spacing: 6 * s) {
-                                GradeBadge(text: q.grade, s: s)
+                                if fullColor {
+                                    GradeBadge(text: q.grade, s: s)
+                                } else {
+                                    // tinted: the grade as a word, never a filled pill the tint would blot out
+                                    Text(q.grade)
+                                        .font(MWFont.plex(11 * s, .semibold))
+                                        .mwAccentable()
+                                }
                                 Text(q.takhrij)
                                     .font(MWFont.plex(11 * s))
                                     .foregroundColor(MW.muted)
