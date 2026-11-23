@@ -141,3 +141,43 @@ describe('the card a widget opens, and the strings', () => {
     for (const k of ['MuslimDay', 'MuslimQudsi', 'MuslimWird', 'MuslimKhatma', 'MuslimFasting', 'MuslimShareAjr', 'MuslimLinks']) expect(kinds).toContain(`"${k}"`)
   })
 })
+
+// WIDGET_SAMPLES_131=<dir>: the boards' and snapshots' files (relay/w1/home-design/widgets-1.3.1/, web/scripts/
+// widget-render-131.sh): the 0046/0053 samples (Taif, 14 October 2026, 14:03), with the 1.3.1 block the app writes
+// (the qudsi from the app's own bundle, web/public/qudsi, generated from data/processed), a memorisation plan, a khatma,
+// and the occasions; the weather's states are set by the renderer.
+describe.runIf(!!process.env.WIDGET_SAMPLES_131)('widget 1.3.1 samples for the boards', () => {
+  it('writes sample-ar.json and sample-en.json', async () => {
+    const out = process.env.WIDGET_SAMPLES_131!
+    fs.mkdirSync(out, { recursive: true })
+    vi.stubGlobal('fetch', async (url: string) => {
+      const m = /^\/qudsi\/([a-z]+)\.json$/.exec(String(url))
+      if (!m) throw new Error('offline')
+      const f = path.join(ROOT, 'web/public/qudsi', `${m[1]}.json`)
+      if (!fs.existsSync(f)) return new Response('', { status: 404 })
+      return new Response(fs.readFileSync(f), { headers: { 'content-type': 'application/json' } })
+    })
+    vi.useFakeTimers({ toFake: ['Date'] })
+    const now = new Date('2026-10-14T11:03:00Z')
+    vi.setSystemTime(now)
+    const st = localStorage as unknown as MemStorage
+    for (const lang of ['ar', 'en'] as const) {
+      st.clear()
+      st.setItem('imuslim.settings.v1', JSON.stringify({ lang, content: lang }))
+      st.setItem('muslim.wird.v1', JSON.stringify({ v: 1, what: { kind: 'juz', n: 30 }, lines: 5, after: { new: 'fajr', review: 'asr', khatma: 'isha' }, withKhatma: true, from: [78, 1], ends: [[78, 16], [78, 30], [78, 40], [79, 14], [79, 26], [79, 46]], done: 2, doneOn: '2026-10-13', start: '2026-10-12' }))
+      st.setItem('muslim.reading.v1', JSON.stringify({ ward: { days: 30, done: 11, reminder: false, since: '2026-10-01' } }))
+      const base = JSON.parse(fs.readFileSync(path.join(process.env.WIDGET_BASE ?? path.join(ROOT, 'out/v2-shots/0053'), `sample-${lang}.json`), 'utf8'))
+      for (const d of base.days) {
+        Object.assign(d, occasionOf(lang, new Date(d.start + 12 * 3600_000), 0))
+        // the day's six skies (widget-data.ts skyOfDay), from the sample's own times
+        const at = (k: string) => d.times.find((x: { key: string }) => x.key === k)?.at
+        if (!d.sky && at('fajr')) d.sky = [['night', d.start], ['fajr', at('fajr')], ['morning', at('sunrise')], ['dhuhr', at('dhuhr')], ['asr', at('asr')], ['maghrib', at('maghrib')], ['night', at('isha')]].map(([state, t]) => ({ state, at: t }))
+      }
+      base.more = await more.buildMore(now, lang, lang, { lat: 21.2703, lng: 40.4158 }, base.days, 0)
+      fs.writeFileSync(path.join(out, `sample-${lang}.json`), JSON.stringify(base))
+      expect(base.more.qudsiDays.length).toBeGreaterThan(0)
+      expect(base.more.wird).not.toBeNull()
+    }
+    vi.useRealTimers()
+  }, 60_000)
+})

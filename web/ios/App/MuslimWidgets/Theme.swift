@@ -183,8 +183,14 @@ struct SkyBackground: View {
     @Environment(\.mwImages) private var images
     @Environment(\.mwLook) private var look
     @Environment(\.mwSkyNow) private var skyNow
+    @Environment(\.mwFullColor) private var fullColor
 
     var body: some View {
+        // In the tinted and clear modes the system draws the ground: no picture, the lines alone in its ink.
+        if fullColor { ground }
+    }
+
+    private var ground: some View {
         ZStack {
             MW.skyField
             GeometryReader { geo in
@@ -197,10 +203,12 @@ struct SkyBackground: View {
             }
             if look == .sky {
                 // «السماء» (add-on 0072-add246 §2.4): the home's light of the hour over the painting's lapis (SkyLight,
-                // NameViews.swift), and a lapis dusk from the foot that keeps the lower lines at AA in every light.
+                // NameViews.swift), under a lapis dusk that keeps every line at AA in every light (measured on the
+                // grounds alone in every light: relay/w1/home-design/widgets-1.3.1/audit.py, contrast.json).
                 SkyLight(state: skyNow, s: s)
-                LinearGradient(stops: [.init(color: MW.dusk.opacity(0), location: 0.35),
-                                       .init(color: MW.dusk.opacity(0.5), location: 1)],
+                LinearGradient(stops: [.init(color: MW.dusk.opacity(MW.duskTop), location: 0),
+                                       .init(color: MW.dusk.opacity(MW.duskMid), location: 0.5),
+                                       .init(color: MW.dusk.opacity(MW.duskFoot), location: 1)],
                                startPoint: .top, endPoint: .bottom)
             }
             SkyStars(s: s, clear: clear, seed: seed)
@@ -234,6 +242,11 @@ extension EnvironmentValues {
 extension MW {
     /// The dusk under the lines on the sky (the name widget's #091634).
     static let dusk = Color(hex: 0x091634)
+    /// The dusk's strength at the top, the middle and the foot of a sky in «السماء» (contrast.json: the worst light,
+    /// the morning's, gives the paper and the gold lines 4.5:1 or more over it).
+    static let duskTop: Double = 0.42
+    static let duskMid: Double = 0.36
+    static let duskFoot: Double = 0.58
 }
 
 /// The paper widgets in «السماء»: the paper as a card inset on the lapis, its edge gold, as on the home. In «classic»,
@@ -257,11 +270,12 @@ struct LookMat<Content: View>: View {
                 let m = 7 * s
                 ZStack {
                     SkyBackground(s: s, clear: [.rect(0, 0, 1, 1)], seed: 31)
+                    // ContainerRelativeShape is the widget's own corner inset by the view's place in it: the paper's
+                    // corner stays concentric with the widget's, and so do the paper's own frames inside it.
                     content
                         .frame(width: geo.size.width - 2 * m, height: geo.size.height - 2 * m)
-                        .containerShape(ContainerRelativeShape().inset(by: m))
-                        .clipShape(ContainerRelativeShape().inset(by: m))
-                        .overlay(ContainerRelativeShape().inset(by: m).strokeBorder(MW.gold2, lineWidth: max(1, 1.4 * s)))
+                        .clipShape(ContainerRelativeShape())
+                        .overlay(ContainerRelativeShape().strokeBorder(MW.gold2, lineWidth: max(1, 1.4 * s)))
                 }
                 .frame(width: geo.size.width, height: geo.size.height)
             }
@@ -393,8 +407,13 @@ struct SkyStars: View {
 /// The paper: paper.png at 320 px over #f1e6cc.
 struct PaperBackground: View {
     var s: CGFloat
+    @Environment(\.mwFullColor) private var fullColor
 
     var body: some View {
+        if fullColor { ground }
+    }
+
+    private var ground: some View {
         ZStack {
             MW.paperBase
             TiledImage(name: "paper", tile: CGSize(width: 320 * s, height: 320 * s))

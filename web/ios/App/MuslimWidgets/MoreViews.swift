@@ -83,6 +83,12 @@ struct WeatherLine {
     var text: String { [word, temp].compactMap { $0 }.filter { !$0.isEmpty }.joined(separator: " ✦ ") }
 }
 
+/// The gold of the lines on the weather's sky: the countdown's light gold, 4.5:1 or more on every weather in every light
+/// (contrast.json), where the frame's gold #e2c27c gave 4.0:1 under the morning's clouds.
+enum MoreInk {
+    static let gold = MW.countdown
+}
+
 // MARK: - The sky of «اليوم»: the painting's lapis, the hour's light, the weather over it, the dusk under the lines
 
 struct WeatherSky: View {
@@ -91,30 +97,34 @@ struct WeatherSky: View {
     var s: CGFloat
     var clear: [SkyClear] = []
     var seed: UInt32 = 41
+    @Environment(\.mwFullColor) private var fullColor
 
     var body: some View {
+        if fullColor { ground }
+    }
+
+    private var ground: some View {
         ZStack {
+            // the painting and the hour's light, then the weather, then the dusk over all of it (Theme.swift MW.dusk*)
             SkyBackground(s: s, clear: state == "rain" || state == "cloudy" ? [.rect(0, 0, 1, 1)] : clear, seed: seed)
-                .environment(\.mwLook, .sky)
-                .environment(\.mwSkyNow, skyNow)
+                .environment(\.mwLook, .classic)
+            SkyLight(state: skyNow, s: s)
             switch state {
             case "partly":
-                Clouds(s: s, count: 2, opacity: 0.22)
+                Clouds(s: s, count: 2, opacity: 0.12)
             case "cloudy":
-                Color(hex: 0x2a3550, alpha: 0.32)
-                Clouds(s: s, count: 4, opacity: 0.26)
+                Color(hex: 0x2a3550, alpha: 0.34)
+                Clouds(s: s, count: 4, opacity: 0.12)
             case "rain":
-                Color(hex: 0x1d2740, alpha: 0.42)
-                Clouds(s: s, count: 4, opacity: 0.22)
+                Color(hex: 0x1d2740, alpha: 0.44)
+                Clouds(s: s, count: 4, opacity: 0.1)
                 Rain(s: s)
             default:
                 EmptyView()
             }
-            // the lapis dusk at the top and the foot, under the lines (AA in every light and weather)
-            LinearGradient(stops: [.init(color: MW.dusk.opacity(0.45), location: 0),
-                                   .init(color: MW.dusk.opacity(0), location: 0.3),
-                                   .init(color: MW.dusk.opacity(0), location: 0.55),
-                                   .init(color: MW.dusk.opacity(0.6), location: 1)],
+            LinearGradient(stops: [.init(color: MW.dusk.opacity(MW.duskTop), location: 0),
+                                   .init(color: MW.dusk.opacity(MW.duskMid), location: 0.5),
+                                   .init(color: MW.dusk.opacity(MW.duskFoot), location: 1)],
                            startPoint: .top, endPoint: .bottom)
         }
         .compositingGroup()
@@ -163,7 +173,7 @@ struct Rain: View {
                     p.addLine(to: CGPoint(x: x - 3 * s, y: y + 9 * s))
                 }
             }
-            .stroke(Color(hex: 0xcfe0ff, alpha: 0.38), lineWidth: max(0.6, 0.9 * s))
+            .stroke(Color(hex: 0xcfe0ff, alpha: 0.3), lineWidth: max(0.6, 0.9 * s))
         }
         .allowsHitTesting(false)
     }
@@ -208,7 +218,7 @@ struct DaySmallView: View {
                             Spacer(minLength: 0)
                             Text(day.weekday)
                                 .font(MWFont.plex(11 * s, .medium))
-                                .foregroundColor(MW.paper.opacity(0.92))
+                                .foregroundColor(MW.paper)
                         }
                         .lineLimit(1)
                         .minimumScaleFactor(0.6)
@@ -221,13 +231,13 @@ struct DaySmallView: View {
                             .frame(height: 46 * s)
                         Text([day.hijri.month, day.hijri.year].filter { !$0.isEmpty }.joined(separator: " "))
                             .font(MWFont.plex(12 * s, .semibold))
-                            .foregroundColor(MW.gold2)
+                            .foregroundColor(MoreInk.gold)
                             .lineLimit(1)
                             .minimumScaleFactor(0.6)
                         if let stale = wx?.stale {
                             Text(stale)
                                 .font(MWFont.plex(9.5 * s))
-                                .foregroundColor(MW.paper.opacity(0.85))
+                                .foregroundColor(MW.paper)
                                 .lineLimit(1)
                                 .minimumScaleFactor(0.6)
                                 .padding(.top, 1 * s)
@@ -290,12 +300,12 @@ struct DayMediumView: View {
                                 .foregroundColor(MW.paper)
                             Text(day.gregorian)
                                 .font(MWFont.plex(12.5 * s))
-                                .foregroundColor(MW.paper.opacity(0.92))
+                                .foregroundColor(MW.paper)
                                 .padding(.top, 2 * s)
                             if let occ = day.occasion {
                                 Text("✦ " + occ)
                                     .font(MWFont.plex(12 * s, .semibold))
-                                    .foregroundColor(MW.gold2)
+                                    .foregroundColor(MoreInk.gold)
                                     .padding(.top, 5 * s)
                             }
                             Spacer(minLength: 0)
@@ -312,7 +322,7 @@ struct DayMediumView: View {
                             } else if data.place == nil {
                                 Text(data.labels.noPlace)
                                     .font(MWFont.plex(12 * s))
-                                    .foregroundColor(MW.paper.opacity(0.9))
+                                    .foregroundColor(MW.paper)
                             }
                         }
                         .lineLimit(1)
@@ -326,11 +336,11 @@ struct DayMediumView: View {
                                     .foregroundColor(MW.paper)
                                 Text(wx.word)
                                     .font(MWFont.plex(11.5 * s, .medium))
-                                    .foregroundColor(MW.paper.opacity(0.92))
+                                    .foregroundColor(MW.paper)
                                 if let stale = wx.stale {
                                     Text(stale)
                                         .font(MWFont.plex(9.5 * s))
-                                        .foregroundColor(MW.paper.opacity(0.85))
+                                        .foregroundColor(MW.paper)
                                         .multilineTextAlignment(.center)
                                 }
                             }
@@ -377,10 +387,10 @@ struct DayLargeView: View {
                                 .frame(height: 66 * s)
                             Text([day.hijri.month, day.hijri.year].filter { !$0.isEmpty }.joined(separator: " "))
                                 .font(MWFont.plex(16 * s, .semibold))
-                                .foregroundColor(MW.gold2)
+                                .foregroundColor(MoreInk.gold)
                             Text(day.gregorian)
                                 .font(MWFont.plex(12 * s))
-                                .foregroundColor(MW.paper.opacity(0.92))
+                                .foregroundColor(MW.paper)
                                 .padding(.top, 2 * s)
                             if let wx = wx {
                                 HStack(spacing: 6 * s) {
@@ -393,7 +403,7 @@ struct DayLargeView: View {
                                 if let stale = wx.stale {
                                     Text(stale)
                                         .font(MWFont.plex(10 * s))
-                                        .foregroundColor(MW.paper.opacity(0.85))
+                                        .foregroundColor(MW.paper)
                                 }
                             }
                         }
@@ -564,7 +574,8 @@ struct QudsiView: View {
                     ZStack {
                         PaperBackground(s: s)
                         VStack(alignment: .leading, spacing: 4 * s) {
-                            if let narr = q.narrator, q.textLang == "ar" {
+                            // the narrator's line above the text, unless the text itself begins with it
+                            if let narr = q.narrator, q.textLang == "ar", !q.text.hasPrefix(narr) {
                                 Text(narr)
                                     .font(MWFont.amiri(12 * s))
                                     .foregroundColor(MW.goldInk)
