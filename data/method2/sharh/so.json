@@ -19073,6 +19073,268 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4177:sharh",
+   "hadith": "4177",
+   "field": "sharh",
+   "ar": "بَيَّنَ النبيُّ صلى الله عليه وسلم الفَرقَ بَيْن الذي يذكر الله تعالى وبين مَن لا يذكره، وأنه مثل الفرق بين الحي والميت في نفعه وحسن مظهره، فمَثَلُ الذي يذكر ربه مثل الحي الذي ظاهِرُه مُتَزَيِّن بنور الحياة، وباطنه بنور المعرفة، وفيه النفع، ومثل الذي لا يذكر الله مثل الميت الذي ظاهره عاطل، وباطنه باطل، وليس فيه نفع. \n\nوكذلك البيت يوصف بالحي إن كان ساكنوه يذكرون الله، وإلا فهو بيت ميت لخمول ساكنيه عن ذكر الله؛ وإن أطلق الحي والميت في وصف البيت إنما يراد به ساكن البيت.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4177",
+   "sentences": [
+    "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu caddeeyay farqiga u dhexeeya qofka xusa Ilaahay ee sarreeya iyo qofka aan xusin, iyo inuu la mid yahay farqiga u dhexeeya qofka nool iyo qofka dhintay xagga waxtarkiisa iyo quruxda muuqaalkiisa; tusaalaha qofka xusa Rabbigiis waa sida qofka nool oo dibaddiisu ku qurxoon tahay nuurka nolosha, gudihiisuna ku qurxoon yahay nuurka aqoonta, waxtarna leh; tusaalaha qofka aan xusin Ilaahay waa sida qofka dhintay oo dibaddiisu madhan tahay, gudihiisuna baadil yahay, oo aan waxtar lahayn.",
+    "Sidoo kale guriga waxaa lagu tilmaamaa nool haddii dadka deggani ay xusaan Ilaahay, haddii kalese waa guri dhintay, maadaama dadka deggani ka caajiseen xuska Ilaahay;",
+    "haddii nool iyo dhintay lagu sheego sifada guriga, waxaa kaliya loola jeedaa dadka guriga deggan."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu caddeeyay farqiga u dhexeeya qofka xusa Ilaahay ee sarreeya iyo qofka aan xusin, iyo inuu la mid yahay farqiga u dhexeeya qofka nool iyo qofka dhintay xagga waxtarkiisa iyo quruxda muuqaalkiisa; tusaalaha qofka xusa Rabbigiis waa sida qofka nool oo dibaddiisu ku qurxoon tahay nuurka nolosha, gudihiisuna ku qurxoon yahay nuurka aqoonta, waxtarna leh; tusaalaha qofka aan xusin Ilaahay waa sida qofka dhintay oo dibaddiisu madhan tahay, gudihiisuna baadil yahay, oo aan waxtar lahayn.\n\nSidoo kale guriga waxaa lagu tilmaamaa nool haddii dadka deggani ay xusaan Ilaahay, haddii kalese waa guri dhintay, maadaama dadka deggani ka caajiseen xuska Ilaahay; haddii nool iyo dhintay lagu sheego sifada guriga, waxaa kaliya loola jeedaa dadka guriga deggan.",
+   "backSentences": [
+    "The Prophet, peace and mercy of Allah be upon him, made clear the difference between the one who remembers Allah the Exalted and the one who does not remember Him, and that it is like the difference between the living and the dead in his benefit and the beauty of his appearance; the likeness of the one who remembers his Lord is like the living one whose outside is adorned with the light of life, and whose inside is adorned with the light of knowledge, and who has benefit; the likeness of the one who does not remember Allah is like the dead one whose outside is bare and whose inside is void, and who has no benefit.",
+    "Likewise the house is described as living if its dwellers remember Allah, otherwise it is a dead house, because its dwellers have slackened from the remembrance of Allah;",
+    "if living and dead are used in describing the house, what is meant is only the people who dwell in the house."
+   ],
+   "backTranslation": "The Prophet, peace and mercy of Allah be upon him, made clear the difference between the one who remembers Allah the Exalted and the one who does not remember Him, and that it is like the difference between the living and the dead in his benefit and the beauty of his appearance; the likeness of the one who remembers his Lord is like the living one whose outside is adorned with the light of life, and whose inside is adorned with the light of knowledge, and who has benefit; the likeness of the one who does not remember Allah is like the dead one whose outside is bare and whose inside is void, and who has no benefit. Likewise the house is described as living if its dwellers remember Allah, otherwise it is a dead house, because its dwellers have slackened from the remembrance of Allah; if living and dead are used in describing the house, what is meant is only the people who dwell in the house.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4177:benefits",
+   "hadith": "4177",
+   "field": "benefits",
+   "ar": [
+    "الحث على ذكر الله والتحذير من الغفلة عنه.",
+    "الذكر حياة الروح كما أن الروح حياة الجسد.",
+    "من هدي النبي صلى الله عليه وسلم ضرب الأمثال لتقريب المعاني.",
+    "قال النووي: فيه الندب إلى ذكر الله تعالى في البيت، وأنه لا يخلى من الذكر.",
+    "قال النووي: وفيه أن طول العمر في الطاعة فضيلة وإن كان الميت ينتقل إلى خير؛ لأن الحي يَسْتَلْحِقُ به ويزيد عليه بما يفعله من الطاعات."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4177",
+   "sentences": [
+    "Ku boorrinta xuska Ilaahay iyo ka digidda ka halmaamiddiisa.",
+    "Nolosha ruuxdu waa dikriga, sida ruuxdu ay u tahay nolosha jirka.",
+    "Waxaa ka mid ah hanuunka Nabiga nabadgelyo iyo naxariis Allaha siiyee soo qaadista tusaalooyin si loo dhoweeyo macnayaasha.",
+    "An-Nawawi wuxuu yiri: waxaa ku jira in la jeclaysto xuska Ilaahay ee sarreeya guriga dhexdiisa, iyo in aan laga madhin dikriga.",
+    "An-Nawawi wuxuu kale oo yiri: waxaa ku jira in cimri dheer oo ku jira adeecid ay tahay fadiilad, xitaa haddii qofka dhintay u guuro khayr;",
+    "maxaa yeelay qofka nooli wuu la gaaraa, wuuna uga badiyaa camalada adeecidda ah ee uu sameeyo."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Ku boorrinta xuska Ilaahay iyo ka digidda ka halmaamiddiisa.",
+    "Nolosha ruuxdu waa dikriga, sida ruuxdu ay u tahay nolosha jirka.",
+    "Waxaa ka mid ah hanuunka Nabiga nabadgelyo iyo naxariis Allaha siiyee soo qaadista tusaalooyin si loo dhoweeyo macnayaasha.",
+    "An-Nawawi wuxuu yiri: waxaa ku jira in la jeclaysto xuska Ilaahay ee sarreeya guriga dhexdiisa, iyo in aan laga madhin dikriga.",
+    "An-Nawawi wuxuu kale oo yiri: waxaa ku jira in cimri dheer oo ku jira adeecid ay tahay fadiilad, xitaa haddii qofka dhintay u guuro khayr; maxaa yeelay qofka nooli wuu la gaaraa, wuuna uga badiyaa camalada adeecidda ah ee uu sameeyo."
+   ],
+   "backSentences": [
+    "Urging the remembrance of Allah and warning against heedlessness of Him.",
+    "The life of the soul is dhikr, just as the soul is the life of the body.",
+    "Among the guidance of the Prophet, peace and mercy of Allah be upon him, is giving examples to bring the meanings near.",
+    "Al-Nawawi said: in it is the recommendation of the remembrance of Allah the Exalted in the house, and that it is not left empty of dhikr.",
+    "Al-Nawawi also said: in it is that a long life spent in obedience is a merit, even if the dead person moves on to good;",
+    "because the living one catches up with him and surpasses him by the acts of obedience he does."
+   ],
+   "backTranslation": "Urging the remembrance of Allah and warning against heedlessness of Him. The life of the soul is dhikr, just as the soul is the life of the body. Among the guidance of the Prophet, peace and mercy of Allah be upon him, is giving examples to bring the meanings near. Al-Nawawi said: in it is the recommendation of the remembrance of Allah the Exalted in the house, and that it is not left empty of dhikr. Al-Nawawi also said: in it is that a long life spent in obedience is a merit, even if the dead person moves on to good; because the living one catches up with him and surpasses him by the acts of obedience he does.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4178:sharh",
+   "hadith": "4178",
+   "field": "sharh",
+   "ar": "يخبرنا جابر رضي الله عنه أن النبي صلى الله عليه وسلم مرَّ في السوق بجدي أسك، والجدي من صغار الماعز، وهو أسك: أي مقطوع الأذنين، فأخذه النبي -عليه الصلاة والسلام- ورفعه وقال: هل أحد منكم يريده بدرهم؟\" قالوا: يا رسول الله، ما نريده بشيء قال: هل أحد منكم يود أن يكون له؟ قالوا: لا. قال: إن الدنيا أهون عند الله تعالى من هذا الجدي.\nأراد النبي صلى الله عليه وسلم أن يبين لأصحابه ولأمته من بعده أن الدنيا أهون وأحقر عند الله تعالى من هذا الجدي الأسك الميت، التي ترغب عنه النفوس السليمة، فهذا حال الدنيا بالنسبة للآخرة، لا قيمة لها عند الله ولا تزن جناح بعوضة، كما في حديث سهل بن سعد رضي الله عنه عن النبي -صلى الله عليه وسلم-: (لو كانت الدنيا تعدل عند الله جناح بعوضة، ما سقى كافرا منها شربة ماء). رواه الترمذي.\nوأراد النبي صلى الله عليه وسلم أن يحث أصحابه وأمته من بعده على أن يجعلوا الدنيا وسيلة إلى الوصول إلى مراد الله، لا أن تكون غايتهم ومقصدهم، فإن في ذلك هلاكهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4178",
+   "sentences": [
+    "Jaabir, Allaha ka raali ahaadee, wuxuu noo sheegayaa in Nabiga nabadgelyo iyo naxariis Allaha siiyee uu suuqa ku dul maray ri' yar oo dhegaha laga gooyay; ri'da yari waa waxa yar ee riyaha, asakkna waxaa loola jeedaa mid labada dhegood laga gooyay; Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuu qabsaday, kor buu u qaaday wuxuuna yiri: Midkiin ma doonayaa inuu ku qaato hal dirham? Waxay yiraahdeen: Rasuulka Ilaahayow, ma doonayno wax kasta oo lagu siiyo; Nabigu wuxuu yiri: Midkiin ma jeclaan lahaa inay isaga u ahaato?",
+    "Asxaabtu waxay yiraahdeen: Maya.",
+    "Nabigu wuxuu yiri: aduunka ayaa Ilaahay ee sarreeya agtiisa ka liita ri'dan yar.",
+    "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu doonayay inuu u caddeeyo asxaabtiisa iyo ummadda isaga ka dambaysa in aduunka ayaa Ilaahay ee sarreeya agtiisa ka liita kana yar ri'dan yar ee dhegaha laga gooyay ee dhimatay, taasoo nafaha saliimka ahi ka jeesanayaan; tani waa xaaladda aduunka marka la barbar dhigo aakhiro: qiimo kuma laha Ilaahay agtiisa, mana miisaamo baalka kaneecada, sida ku jirta xadiiska Sahl ibnu Sacd, Allaha ka raali ahaadee, oo uu ka weriyay Nabiga nabadgelyo iyo naxariis Allaha siiyee: «لو كانت الدنيا تعدل عند الله جناح بعوضة، ما سقى كافرا منها شربة ماء» (HadeethEnc 3695, https://hadeethenc.com/ar/browse/hadith/3695).",
+    "Waxaa weriyay at-Tirmidhi.",
+    "Nabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu kale oo doonayay inuu ku boorriyo asxaabtiisa iyo ummadda isaga ka dambaysa inay aduunka ka dhigaan waddo lagu gaaro waxa Ilaahay doonayo, ee aanu noqon hadafkooda iyo ujeeddadooda, maxaa yeelay taas waxaa ku jira halaagooda."
+   ],
+   "breaks": [
+    0,
+    3,
+    5
+   ],
+   "text": "Jaabir, Allaha ka raali ahaadee, wuxuu noo sheegayaa in Nabiga nabadgelyo iyo naxariis Allaha siiyee uu suuqa ku dul maray ri' yar oo dhegaha laga gooyay; ri'da yari waa waxa yar ee riyaha, asakkna waxaa loola jeedaa mid labada dhegood laga gooyay; Nabigu, nabadgelyo iyo naxariis Allaha siiyee, wuu qabsaday, kor buu u qaaday wuxuuna yiri: Midkiin ma doonayaa inuu ku qaato hal dirham? Waxay yiraahdeen: Rasuulka Ilaahayow, ma doonayno wax kasta oo lagu siiyo; Nabigu wuxuu yiri: Midkiin ma jeclaan lahaa inay isaga u ahaato? Asxaabtu waxay yiraahdeen: Maya. Nabigu wuxuu yiri: aduunka ayaa Ilaahay ee sarreeya agtiisa ka liita ri'dan yar.\n\nNabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu doonayay inuu u caddeeyo asxaabtiisa iyo ummadda isaga ka dambaysa in aduunka ayaa Ilaahay ee sarreeya agtiisa ka liita kana yar ri'dan yar ee dhegaha laga gooyay ee dhimatay, taasoo nafaha saliimka ahi ka jeesanayaan; tani waa xaaladda aduunka marka la barbar dhigo aakhiro: qiimo kuma laha Ilaahay agtiisa, mana miisaamo baalka kaneecada, sida ku jirta xadiiska Sahl ibnu Sacd, Allaha ka raali ahaadee, oo uu ka weriyay Nabiga nabadgelyo iyo naxariis Allaha siiyee: «لو كانت الدنيا تعدل عند الله جناح بعوضة، ما سقى كافرا منها شربة ماء» (HadeethEnc 3695, https://hadeethenc.com/ar/browse/hadith/3695). Waxaa weriyay at-Tirmidhi.\n\nNabiga nabadgelyo iyo naxariis Allaha siiyee wuxuu kale oo doonayay inuu ku boorriyo asxaabtiisa iyo ummadda isaga ka dambaysa inay aduunka ka dhigaan waddo lagu gaaro waxa Ilaahay doonayo, ee aanu noqon hadafkooda iyo ujeeddadooda, maxaa yeelay taas waxaa ku jira halaagooda.",
+   "backSentences": [
+    "Jabir, may Allah be pleased with him, tells us that the Prophet, peace and mercy of Allah be upon him, passed in the market by a young goat with cut ears; a kid is a young one of the goats, and asakk means one with both ears cut off; the Prophet, peace and mercy of Allah be upon him, took it, lifted it up and said: Does any of you want to take it for one dirham? They said: O Messenger of Allah, we do not want it for anything given; the Prophet said: Would any of you like it to be his?",
+    "The Companions said: No.",
+    "The Prophet said: this world is more worthless with Allah the Exalted than this kid.",
+    "The Prophet, peace and mercy of Allah be upon him, wanted to make clear to his Companions and to the nation after him that this world is more worthless and smaller with Allah the Exalted than this dead kid with cut ears, from which sound souls turn away; this is the state of this world compared with the Hereafter: it has no value with Allah and does not weigh a mosquito's wing, as in the hadith of Sahl ibn Sa'd, may Allah be pleased with him, which he narrated from the Prophet, peace and mercy of Allah be upon him: «لو كانت الدنيا تعدل عند الله جناح بعوضة، ما سقى كافرا منها شربة ماء» (HadeethEnc 3695, https://hadeethenc.com/ar/browse/hadith/3695).",
+    "Al-Tirmidhi narrated it.",
+    "The Prophet, peace and mercy of Allah be upon him, also wanted to urge his Companions and the nation after him to make this world a way of reaching what Allah wants, and not to make it their aim and goal, for in that is their ruin."
+   ],
+   "backTranslation": "Jabir, may Allah be pleased with him, tells us that the Prophet, peace and mercy of Allah be upon him, passed in the market by a young goat with cut ears; a kid is a young one of the goats, and asakk means one with both ears cut off; the Prophet, peace and mercy of Allah be upon him, took it, lifted it up and said: Does any of you want to take it for one dirham? They said: O Messenger of Allah, we do not want it for anything given; the Prophet said: Would any of you like it to be his? The Companions said: No. The Prophet said: this world is more worthless with Allah the Exalted than this kid. The Prophet, peace and mercy of Allah be upon him, wanted to make clear to his Companions and to the nation after him that this world is more worthless and smaller with Allah the Exalted than this dead kid with cut ears, from which sound souls turn away; this is the state of this world compared with the Hereafter: it has no value with Allah and does not weigh a mosquito's wing, as in the hadith of Sahl ibn Sa'd, may Allah be pleased with him, which he narrated from the Prophet, peace and mercy of Allah be upon him: «لو كانت الدنيا تعدل عند الله جناح بعوضة، ما سقى كافرا منها شربة ماء» (HadeethEnc 3695, https://hadeethenc.com/ar/browse/hadith/3695). Al-Tirmidhi narrated it. The Prophet, peace and mercy of Allah be upon him, also wanted to urge his Companions and the nation after him to make this world a way of reaching what Allah wants, and not to make it their aim and goal, for in that is their ruin.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "لو كانت الدنيا تعدل عند الله جناح بعوضة، ما سقى كافرا منها شربة ماء",
+     "source": "HadeethEnc",
+     "hadith": "3695",
+     "url": "https://hadeethenc.com/ar/browse/hadith/3695"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (sentence 1), given as the blessing formula «nabadgelyo iyo naxariis Allaha siiyee», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4178:benefits",
+   "hadith": "4178",
+   "field": "benefits",
+   "ar": [
+    "لمس النجس إذا لم تكن رطوبة من أحد الجانبين لا ينجس.",
+    "الدنيا أذل وأحقر عند الله -تعالى- من هذا الجدي الميت عند الناس.",
+    "ضرب الأمثال للناس بما يعقلونه يقرب المراد ويوضح القصد، ويؤكد الفهم، ويوقفهم على حقائق الأشياء.",
+    "ينبغي على أهل العلم والدعاة تذكير الناس بحقارة الدنيا، وحثهم على الزهد فيها وتحذيرهم من الركون إليها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4178",
+   "sentences": [
+    "Taabashada wax najas ah, haddii aanay jirin qoyaan ka mid ah labada dhinac midkood, ma najaaseeyo.",
+    "Ilaahay ee sarreeya agtiisa, aduunka ayaa ka dulli badan kana liita sida ri'dan yar ee dhimatay ay dadka agtooda uga liidato.",
+    "U soo qaadista dadka tusaalooyin ay garanayaan waxay dhoweysaa waxa la doonayo, waxay caddaysaa ujeeddada, waxay adkeysaa fahamka, waxayna ku istaajisaa xaqiiqooyinka waxyaabaha.",
+    "Waxaa habboon in culimada iyo daaciyadu ay dadka xusuusiyaan liidashada aduunka, ayna ku boorriyaan inay ka zaahidaan, kana digaan inay ku tiirsanaadaan."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Taabashada wax najas ah, haddii aanay jirin qoyaan ka mid ah labada dhinac midkood, ma najaaseeyo.",
+    "Ilaahay ee sarreeya agtiisa, aduunka ayaa ka dulli badan kana liita sida ri'dan yar ee dhimatay ay dadka agtooda uga liidato.",
+    "U soo qaadista dadka tusaalooyin ay garanayaan waxay dhoweysaa waxa la doonayo, waxay caddaysaa ujeeddada, waxay adkeysaa fahamka, waxayna ku istaajisaa xaqiiqooyinka waxyaabaha.",
+    "Waxaa habboon in culimada iyo daaciyadu ay dadka xusuusiyaan liidashada aduunka, ayna ku boorriyaan inay ka zaahidaan, kana digaan inay ku tiirsanaadaan."
+   ],
+   "backSentences": [
+    "Touching something impure, when there is no moisture on either of the two sides, does not make impure.",
+    "With Allah the Exalted, this world is more contemptible and worthless than this dead kid is worthless with people.",
+    "Giving people examples they understand brings near what is meant, makes the aim clear, strengthens understanding and stops them at the realities of things.",
+    "People of knowledge and callers should remind people of the worthlessness of this world, urge them to renounce it and warn them against relying on it."
+   ],
+   "backTranslation": "Touching something impure, when there is no moisture on either of the two sides, does not make impure. With Allah the Exalted, this world is more contemptible and worthless than this dead kid is worthless with people. Giving people examples they understand brings near what is meant, makes the aim clear, strengthens understanding and stops them at the realities of things. People of knowledge and callers should remind people of the worthlessness of this world, urge them to renounce it and warn them against relying on it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4179:benefits",
+   "hadith": "4179",
+   "field": "benefits",
+   "ar": [
+    "فضيلة أبي بكر -رضي الله عنه- وما كان عليه من خشية الله -عز وجل-.",
+    "استحباب رقة القلب والبكاء عند تلاوة القرآن.",
+    "جواز أن ينيب الإمام رجلاً ليصلي بالناس.",
+    "فيه إشارة إلى أن أبا بكر ـرضي الله عنه- هو الخليفة من بعده -عليه الصلاة والسلام-.",
+    "فيه دليل على أن البكاء لا يبطل الصلاة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4179",
+   "sentences": [
+    "Fadliga Abuu Bakar, Allaha ka raali ahaadee, iyo cabsida uu ka qabay Ilaahay Casa Wajala.",
+    "Waxaa la jeclaystay jilicsanaanta qalbiga iyo ooyidda marka la akhrinayo Qur'aanka.",
+    "Bannaanaanta in imaamku u magacaabo nin dadka u tujiya salaadda.",
+    "Waxaa ku jira tilmaan in Abuu Bakar, Allaha ka raali ahaadee, uu yahay khaliifka isaga ka dambeeya, nabadgelyo iyo naxariis Allaha siiyee.",
+    "Waxaa ku jira caddayn in ooyiddu aanay burinin salaadda."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Fadliga Abuu Bakar, Allaha ka raali ahaadee, iyo cabsida uu ka qabay Ilaahay Casa Wajala.",
+    "Waxaa la jeclaystay jilicsanaanta qalbiga iyo ooyidda marka la akhrinayo Qur'aanka.",
+    "Bannaanaanta in imaamku u magacaabo nin dadka u tujiya salaadda.",
+    "Waxaa ku jira tilmaan in Abuu Bakar, Allaha ka raali ahaadee, uu yahay khaliifka isaga ka dambeeya, nabadgelyo iyo naxariis Allaha siiyee.",
+    "Waxaa ku jira caddayn in ooyiddu aanay burinin salaadda."
+   ],
+   "backSentences": [
+    "The merit of Abu Bakr, may Allah be pleased with him, and the fear he had of Allah, mighty and majestic.",
+    "Tenderness of heart and weeping when the Quran is recited are recommended.",
+    "The permissibility of the imam appointing a man to lead the people in prayer.",
+    "In it is an indication that Abu Bakr, may Allah be pleased with him, is the caliph after him, peace and mercy of Allah be upon him.",
+    "In it is evidence that weeping does not invalidate the prayer."
+   ],
+   "backTranslation": "The merit of Abu Bakr, may Allah be pleased with him, and the fear he had of Allah, mighty and majestic. Tenderness of heart and weeping when the Quran is recited are recommended. The permissibility of the imam appointing a man to lead the people in prayer. In it is an indication that Abu Bakr, may Allah be pleased with him, is the caliph after him, peace and mercy of Allah be upon him. In it is evidence that weeping does not invalidate the prayer.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.quran",
+    "s.ra",
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (benefit 4), given as the blessing formula «nabadgelyo iyo naxariis Allaha siiyee», not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -19733,6 +19995,10 @@
   {
    "id": "3916:benefits",
    "reason": "Benefit 13 quotes «وعلى رغم أنف أبي ذر» «كما في بعض الروايات», the wording of another narration (al-Bukhari, Muslim), not this hadith's text in our data and in no HadeethEnc Arabic text: a narration with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as yo am ps ml ta and ha; their reason copied. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4179:sharh",
+   "reason": "Sentences 2-3 quote other narrations in quotation marks: «قالت: والله، ما بي إلا كراهية أن يتشاءم الناس، بأول من يقوم في مقام رسول الله صلى الله عليه وسلم» and «ليصل بالناس أبو بكر فإنكن صواحب يوسف» (رواية في مسلم), in no HadeethEnc Arabic text of our data, and «وما حملني على مراجعته إلا أنه لم يقع في قلبي أن يحب الناس بعده رجلاً قام مقامه», HadeethEnc 66356 with words changed (66356: «وما حملني على كثرة مراجعته…»); the checker asks to declare them or leave the row: hadiths with no number here, and a numbered hadith quoted with changed words (the coordinator's ruling: left out, neither kept nor translated); translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as yo am ps ml ta (their reason copied). Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
