@@ -8,12 +8,13 @@
 import { registerPlugin } from '@capacitor/core'
 import { API_BASE } from '../api/base'
 import type { ChannelSpec } from './android/alert-channels'
-import { EMPTY_MANIFEST, loadSoundPrefs, localName, MANIFEST_PATH, MAX_ALERT_SECONDS, offeredChoices, parseManifest, TIME_SENSITIVE_SETTINGS, usable, type Ready, type SoundChoice, type SoundId, type SoundManifest, type TimeSensitiveSetting } from './alert-sounds'
+import { EMPTY_MANIFEST, loadSoundPrefs, localName, MANIFEST_PATH, MAX_ALERT_SECONDS, needsDownload, offeredChoices, parseManifest, TIME_SENSITIVE_SETTINGS, usable, withBundled, type Ready, type SoundChoice, type SoundId, type SoundManifest, type TimeSensitiveSetting } from './alert-sounds'
 import { isAndroid, platform } from './platform'
 
 type Plugin = {
-  /** The verified files on the phone (slot id → file name) and, on Android, the channels made (`channel:<key>`). */
-  status(): Promise<{ ready: Ready }>
+  /** The verified files on the phone (slot id → file name) and, on Android, the channels made (`channel:<key>`);
+   *  iOS: `bundled`, the recordings the app carries (the Doha opening, add-on 0072-add245 §1.3). */
+  status(): Promise<{ ready: Ready; bundled?: Ready }>
   /** Download one file, check its SHA-256 and its length, keep it under `name`; removes older editions of `id`. */
   prepare(o: { id: string; url: string; sha256: string; name: string; maxSeconds: number }): Promise<{ ok: boolean; error?: string }>
   /** Android: one channel per sound (system, the calm tone in res/raw, or a downloaded file). */
@@ -60,25 +61,36 @@ export async function soundChoices(): Promise<SoundChoice[]> {
   return p ? offeredChoices(await serverManifest(), p) : []
 }
 
+/** What the phone can ring now: the verified downloads, with the recordings the app carries answering their slots
+ *  first (withBundled), and those carried ones on their own (`bundled`: never downloaded). Throws as status does. */
+export async function deviceReady(): Promise<{ ready: Ready; bundled: Ready }> {
+  const r = await AlertSounds.status()
+  const bundled = withBundled({}, r.bundled)
+  return { ready: withBundled(r.ready ?? {}, bundled), bundled }
+}
+
 /** Make sure what `choice` needs is on the phone, and what each prayer's own choice needs («لكل صلاة صوتها»,
  *  adhan-device.ts), and say what is ready (soundFor and entrySound read it). Never throws. */
 export async function prepareSounds(choice: SoundChoice, lang: string): Promise<Ready> {
   const p = os()
   if (!p) return {}
   let ready: Ready = {}
+  let bundled: Ready = {}
   try {
-    ready = (await AlertSounds.status()).ready
+    ;({ ready, bundled } = await deviceReady())
   } catch {
     return {}
   }
   if (choice === 'adhan') {
     const m = await serverManifest()
     for (const id of ['adhan-short', 'adhan-fajr-short'] as SoundId[]) {
+      // The app carries the Doha opening (add-on 0072-add245 §1.3): its file is used, nothing is fetched.
+      if (bundled[id]) continue
       const e = usable(m, id, p)
       const f = e?.files[p]
       if (!f) continue
       const name = localName(id, f)
-      if (ready[id] === name) continue
+      if (!needsDownload(id, ready, bundled, name)) continue
       const r = await AlertSounds.prepare({ id, url: API_BASE + f.path, sha256: f.sha256, name, maxSeconds: MAX_ALERT_SECONDS }).catch(() => ({ ok: false }))
       if (r.ok) ready = { ...ready, [id]: name }
       else delete ready[id]
@@ -86,7 +98,7 @@ export async function prepareSounds(choice: SoundChoice, lang: string): Promise<
   }
   const adhan = await import('./adhan-device')
   const prefs = adhan.loadAdhanPrefsNow()
-  ready = await adhan.prepareAdhan(ready, choice, lang, prefs)
+  ready = await adhan.prepareAdhan(ready, choice, lang, prefs, bundled)
   // Android only (CLAUDE.md §14): the channels, from web/src/native/android/ (with the switch on, the five entries' own;
   // and each prayer's own choice its own channel).
   if (isAndroid()) {

@@ -9,6 +9,8 @@
 //     and in the bundle) or the app's files on Android (one notification channel per sound). It is offered only when
 //     the server's manifest lists it with `approved: true`, which is written only after Talal has listened to it
 //     (add-on 0072-add21 §3: «لا يُشغَّل خيار الأذان إلا بعد موافقته على السماع»).
+//     Since 1.3.1 the Doha opening (the regular and the Fajr clip) is also carried inside the iPhone app (BUNDLED_SOUNDS,
+//     add-on 0072-add245 §1.3) and answers its slots first, with no download, so it rings offline on a fresh install.
 // The spoken announcements («حان الآن موعد صلاة …», add-on 0072-add20 §2) are slots of the same kind: present here,
 // hidden until their files are in the manifest and approved.
 //
@@ -166,6 +168,31 @@ export function offeredChoices(m: SoundManifest, os: 'ios' | 'android' | 'web'):
 export const localName = (id: SoundId, f: SoundFile) => `muslim-${id}-${f.sha256.slice(0, 12)}${f.path.slice(f.path.lastIndexOf('.'))}`
 /** Android's channel of a sound (one channel per sound: on Android 8+ the sound belongs to the channel). */
 export const channelOf = (key: string, file?: string) => `alert-${key}${file ? `-${/-([0-9a-f]{12})\./.exec(file)?.[1] ?? ''}` : ''}`
+
+/** The recordings carried inside the iPhone app (add-on 0072-add245 §1.3): the Doha adhan's opening, the regular clip
+ *  and the Fajr clip (byte for byte web/public/sounds/adhan-short.caf and adhan-fajr-short.caf, same SHA-256), at the
+ *  bundle's root under the name a download would get (localName), so the default adhan rings on a fresh install with no
+ *  connection. AlertSoundsPlugin.swift `status` lists what the bundle really holds (`bundled`); these names are what
+ *  the build is expected to carry (worker/test/doha-adhan-bundled-1.3.1.test.ts). Android carries none yet. */
+export const BUNDLED_SOUNDS: { ios: Partial<Record<SoundId, string>>; android: Partial<Record<SoundId, string>> } = {
+  ios: { 'adhan-short': 'muslim-adhan-short-6dee51f16e84.caf', 'adhan-fajr-short': 'muslim-adhan-fajr-short-6dee51f16e84.caf' },
+  android: {},
+}
+
+/** The phone's ready files with the app's own carried first: a slot the bundle holds is answered by the bundle's file
+ *  (no network), whatever Library/Sounds holds; the rest as downloaded. Only names of the slot pattern are taken. */
+export function withBundled(ready: Ready, bundled: unknown): Ready {
+  if (!bundled || typeof bundled !== 'object' || Array.isArray(bundled)) return ready
+  const out: Ready = { ...ready }
+  for (const [id, name] of Object.entries(bundled as Record<string, unknown>)) {
+    if (typeof name === 'string' && isSlotId(id) && name.startsWith(`muslim-${id}-`) && /^muslim-[a-z0-9-]+-[0-9a-f]{12}\.(caf|wav|aiff?|ogg|m4a)$/.test(name)) out[id] = name
+  }
+  return out
+}
+
+/** Whether a slot must be fetched from our server: never when the app carries it (the bundle comes first); else when
+ *  the phone does not hold the manifest's edition yet. */
+export const needsDownload = (id: SoundId, ready: Ready, bundled: Ready, name: string) => !bundled[id] && ready[id] !== name
 
 /** What the native side has verified: a slot id → the local file name of its checked download; and on Android
  *  `channel:<key>` → the id of the channel it has made for that sound (system, calm, or a slot id). A downloaded
