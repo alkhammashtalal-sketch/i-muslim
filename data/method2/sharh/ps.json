@@ -14825,6 +14825,707 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4245:sharh",
+   "hadith": "4245",
+   "field": "sharh",
+   "ar": "قال أبو مسعود رضي الله عنه لما نزلت آية الصدقة: يعني الآية التي فيها الحث على الصدقة قال الحافظ: كأنه يشير إلى قوله تعالى : (خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا) جعل الصحابة رضي الله عنهم يبادرون ويسارعون في بذل الصدقات إلى رسول الله صلى الله عليه وسلم ، كل واحد يحمل بقدرته من الصدقة إلى رسول الله صلى الله عليه وسلم ، فجاء رجل بصدقة كثيرة، وجاء رجل بصدقة قليلة، فكان المنافقون إذا جاء الرجل بالصدقة الكثيرة؛ قالوا: هذا مُراءٍ، ما قصد به وجه الله، وإذا جاء الرجل بالصدقة القليلة؛ قالوا: إن الله غني عنه، وجاء رجل بصاع، قالوا: إن الله غني عن صاعك هذا.\nفأنزل الله عز وجل : (الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم) أي: يعيبون المتطوعين المتصدقين، والذين لا يجدون إلا جهدهم، فهم يلمزون هؤلاء وهؤلاء، (فيسخرون منهم سخر الله منهم ولهم عذاب أليم)، فهم سخروا بالمؤمنين؛ فسخر الله منهم، والعياذ بالله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4245",
+   "sentences": [
+    "ابو مسعود رضی الله عنه وویل «لما نزلت آية الصدقة»: یعنې هغه آیت چې په هغه کې پر صدقې تشویق دی؛ حافظ وویل: داسې ښکاري چې د الله تعالی دې قول ته اشاره کوي: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]؛ صحابه رضی الله عنهم رسول الله صلی الله علیه وسلم ته د صدقو په ورکولو کې بیړه او سیالي پیل کړه، هر یو د خپل توان سره سم صدقه رسول الله صلی الله علیه وسلم ته وړله؛ یو سړی ډېره صدقه راوړه، او بل سړی لږه صدقه راوړه؛ او منافقانو، کله چې به یو سړي ډېره صدقه راوړه؛",
+    "ویل به یې: «هذا مُراءٍ»، په دې سره یې د الله د مخ اراده نه ده کړې؛ او کله چې به یو سړي لږه صدقه راوړه؛",
+    "ویل به یې: الله له دې څخه بې نیازه دی؛ او یو سړی یو صاع راوړ، نو ویې ویل: «إن الله غني عن صاعك هذا».",
+    "بیا الله عزوجل نازل کړل: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم»، یعنې: هغه کسان چې په خپله خوښه صدقه ورکوي، او هغه کسان چې له خپل وس پرته بل څه نه مومي، عیبوي؛ دوی دا او هغه دواړه عیبوي، (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]؛ دوی پر مؤمنانو مسخرې وکړې؛",
+    "نو الله پر دوی مسخرې وکړې؛ په الله پناه غواړو."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "ابو مسعود رضی الله عنه وویل «لما نزلت آية الصدقة»: یعنې هغه آیت چې په هغه کې پر صدقې تشویق دی؛ حافظ وویل: داسې ښکاري چې د الله تعالی دې قول ته اشاره کوي: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]؛ صحابه رضی الله عنهم رسول الله صلی الله علیه وسلم ته د صدقو په ورکولو کې بیړه او سیالي پیل کړه، هر یو د خپل توان سره سم صدقه رسول الله صلی الله علیه وسلم ته وړله؛ یو سړی ډېره صدقه راوړه، او بل سړی لږه صدقه راوړه؛ او منافقانو، کله چې به یو سړي ډېره صدقه راوړه؛ ویل به یې: «هذا مُراءٍ»، په دې سره یې د الله د مخ اراده نه ده کړې؛ او کله چې به یو سړي لږه صدقه راوړه؛ ویل به یې: الله له دې څخه بې نیازه دی؛ او یو سړی یو صاع راوړ، نو ویې ویل: «إن الله غني عن صاعك هذا».\n\nبیا الله عزوجل نازل کړل: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم»، یعنې: هغه کسان چې په خپله خوښه صدقه ورکوي، او هغه کسان چې له خپل وس پرته بل څه نه مومي، عیبوي؛ دوی دا او هغه دواړه عیبوي، (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]؛ دوی پر مؤمنانو مسخرې وکړې؛ نو الله پر دوی مسخرې وکړې؛ په الله پناه غواړو.",
+   "backSentences": [
+    "Abu Mas'ud, may Allah be pleased with him, said «لما نزلت آية الصدقة»: meaning the ayah in which there is urging to charity; al-Hafiz said: as though he is pointing to the saying of the Exalted: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; the Companions, may Allah be pleased with them, began to hasten and hurry in giving charities to the Messenger of Allah, may Allah's peace and blessings be upon him, each one carrying charity according to his ability to the Messenger of Allah, may Allah's peace and blessings be upon him; a man came with a large charity, and another man came with a small charity; and the hypocrites, when a man came with a large charity;",
+    "would say: «هذا مُراءٍ», he did not intend the Face of Allah by it; and when a man came with a small charity;",
+    "they would say: Allah is free of need of it; and a man came with one sa', and they said: «إن الله غني عن صاعك هذا».",
+    "Then Allah, Mighty and Majestic, sent down: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», that is: they find fault with those who give charity voluntarily, and with those who find nothing but their utmost effort; they find fault with these and those, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]; they mocked the believers;",
+    "so Allah mocked them; we seek refuge with Allah."
+   ],
+   "backTranslation": "Abu Mas'ud, may Allah be pleased with him, said «لما نزلت آية الصدقة»: meaning the ayah in which there is urging to charity; al-Hafiz said: as though he is pointing to the saying of the Exalted: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; the Companions, may Allah be pleased with them, began to hasten and hurry in giving charities to the Messenger of Allah, may Allah's peace and blessings be upon him, each one carrying charity according to his ability to the Messenger of Allah, may Allah's peace and blessings be upon him; a man came with a large charity, and another man came with a small charity; and the hypocrites, when a man came with a large charity; would say: «هذا مُراءٍ», he did not intend the Face of Allah by it; and when a man came with a small charity; they would say: Allah is free of need of it; and a man came with one sa', and they said: «إن الله غني عن صاعك هذا». Then Allah, Mighty and Majestic, sent down: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», that is: they find fault with those who give charity voluntarily, and with those who find nothing but their utmost effort; they find fault with these and those, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]; they mocked the believers; so Allah mocked them; we seek refuge with Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لما نزلت آية الصدقة",
+    "هذا مُراءٍ",
+    "إن الله غني عن صاعك هذا",
+    "الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا",
+     "sura": 9,
+     "aya": 103,
+     "whole": false,
+     "translit": "khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā"
+    },
+    {
+     "ar": "فيسخرون منهم سخر الله منهم ولهم عذاب أليم",
+     "sura": 9,
+     "aya": 79,
+     "whole": false,
+     "translit": "fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "لما نزلت آية الصدقة",
+     "why": "sentence"
+    },
+    {
+     "ar": "هذا مُراءٍ",
+     "why": "speech"
+    },
+    {
+     "ar": "إن الله غني عن صاعك هذا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4245:benefits",
+   "hadith": "4245",
+   "field": "benefits",
+   "ar": [
+    "مسارعة الصحابة إلى فعل الطاعات، ومجاهدة أنفسهم على ذلك مع قلة ما في أيديهم.",
+    "على المسلم أن يعمل ويخلص عمله لله، ولا يلتفت بعد ذلك إلى المُثَبِّطِين.",
+    "الحث على الصدقة ولو بالشيء اليسير.",
+    "عدم احتقار المعروف وإن كان قليلًا.",
+    "على الإنسان أن يطيع ربه قدر استطاعته، ويتصدق بما يقدر عليه وإن قل، وعليه ألا يلتفت إلى الآخرين من المنافقين وأصحاب الدعايات السيئة.",
+    "فيه ضيق أحوال بعض الصحابة -رضي الله عنهم-.",
+    "مُدافعة الله -عزو جل- للمؤمنين.",
+    "شِدَّة عداوة المنافقين للمؤمنين."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4245",
+   "sentences": [
+    "د طاعتونو په ترسره کولو کې د صحابه وو بیړه، او پر دې کار د خپلو نفسونو سره مجاهده، سره له دې چې په لاس کې یې لږ څه وو.",
+    "پر مسلمان لازم دي چې عمل وکړي او خپل عمل د الله لپاره خالص کړي، او له هغه وروسته منع کوونکو ته پام ونه کړي.",
+    "پر صدقه ورکولو تشویق، که څه هم په لږ شي سره وي.",
+    "د نېکۍ نه سپکول که څه هم لږه وي.",
+    "پر انسان لازم دي چې د خپل توان سره سم د خپل رب اطاعت وکړي، او هغه څه صدقه کړي چې توان یې لري که څه هم لږ وي، او نورو ته له منافقانو او د بدو تبلیغاتو له خاوندانو څخه پام ونه کړي.",
+    "په دې کې د ځینو صحابه وو رضی الله عنهم د حالاتو تنګوالی دی.",
+    "د الله عزوجل له مؤمنانو څخه دفاع.",
+    "پر مؤمنانو د منافقانو د دښمنۍ سختوالی."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "د طاعتونو په ترسره کولو کې د صحابه وو بیړه، او پر دې کار د خپلو نفسونو سره مجاهده، سره له دې چې په لاس کې یې لږ څه وو.",
+    "پر مسلمان لازم دي چې عمل وکړي او خپل عمل د الله لپاره خالص کړي، او له هغه وروسته منع کوونکو ته پام ونه کړي.",
+    "پر صدقه ورکولو تشویق، که څه هم په لږ شي سره وي.",
+    "د نېکۍ نه سپکول که څه هم لږه وي.",
+    "پر انسان لازم دي چې د خپل توان سره سم د خپل رب اطاعت وکړي، او هغه څه صدقه کړي چې توان یې لري که څه هم لږ وي، او نورو ته له منافقانو او د بدو تبلیغاتو له خاوندانو څخه پام ونه کړي.",
+    "په دې کې د ځینو صحابه وو رضی الله عنهم د حالاتو تنګوالی دی.",
+    "د الله عزوجل له مؤمنانو څخه دفاع.",
+    "پر مؤمنانو د منافقانو د دښمنۍ سختوالی."
+   ],
+   "backSentences": [
+    "The Companions' hastening to do acts of obedience, and their striving against themselves for it despite the little in their hands.",
+    "A Muslim must work and make his work sincere for Allah, and not heed those who discourage after that.",
+    "Urging charity, even with a small thing.",
+    "Not belittling a good deed even if it is small.",
+    "A person must obey his Lord as far as he is able, and give in charity what he can even if it is little, and not heed others among the hypocrites and those who spread evil talk.",
+    "In it is the straitened state of some of the Companions, may Allah be pleased with them.",
+    "Allah's defending of the believers, Mighty and Majestic is He.",
+    "The intensity of the hypocrites' enmity towards the believers."
+   ],
+   "backTranslation": "The Companions' hastening to do acts of obedience, and their striving against themselves for it despite the little in their hands. A Muslim must work and make his work sincere for Allah, and not heed those who discourage after that. Urging charity, even with a small thing. Not belittling a good deed even if it is small. A person must obey his Lord as far as he is able, and give in charity what he can even if it is little, and not heed others among the hypocrites and those who spread evil talk. In it is the straitened state of some of the Companions, may Allah be pleased with them. Allah's defending of the believers, Mighty and Majestic is He. The intensity of the hypocrites' enmity towards the believers.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.muslim",
+    "s.ra",
+    "s.sadaqah",
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4248:sharh",
+   "hadith": "4248",
+   "field": "sharh",
+   "ar": "يؤتى يوم القيامة بأنعم أهل الدنيا وهو من أهل النار، فيغمس في جهنم، فيأتيه من حرها ولهيبها وسمومها ما ينسيه ما كان فيه من نعيم في الدنيا، عند ذلك يسأل ربه وهو أعلم بحاله، هل رأيت خيرًا قط؟ هل مر بك نعيم قط؟ فيقول: لا والله يا رب.\nوفي المقابل يؤتى بأشقى أهل الدنيا وأشدهم بؤسًا وفقرًا وحاجة وهو من أهل الجنة، فيغمس في الجنة غمسة، فينسى ما كان عليه من حال في الدنيا من النكد والشقاء والبؤس والفقر والشدة؛ لما يجد من لذة ومتعة لا توصف، عند ذلك يسأل ربه وهو أعلم بحاله، فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط؟ هل مَرَّ بك شدة قط؟ فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4248",
+   "sentences": [
+    "د قیامت په ورځ د دنیا تر ټولو نازدانه سړی، چې د اور له اهلو څخه وي، راوستل کېږي او په جهنم کې ډوبول کېږي، نو د هغې له تودوخې، لمبو او ګرمې سیلۍ څخه ورته هغه څه رسېږي چې په دنیا کې یې هغه نعمتونه ورڅخه هېر کړي چې پکې و؛ په هغه وخت کې یې رب، چې د هغه په حال ښه پوه دی، ترې پوښتنه کوي: «هل رأيت خيرًا قط»؟",
+    "او: «هل مر بك نعيم قط»؟",
+    "هغه سړی وايي: «لا والله يا رب».",
+    "او په مقابل کې د دنیا تر ټولو بدبخت، او په تکلیف، فقر او اړتیا کې تر ټولو سخت سړی، چې د جنت له اهلو څخه وي، راوستل کېږي او یو ځل په جنت کې ډوبول کېږي، نو هغه حال ورڅخه هېر شي چې په دنیا کې یې پکې و، له غم، بدبختۍ، تکلیف، فقر او سختۍ څخه؛",
+    "د هغه خوند او مزې له امله چې بیان یې نه شي کېدای؛ په هغه وخت کې یې رب، چې د هغه په حال ښه پوه دی، ترې پوښتنه کوي: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»؟",
+    "او: «هل مَرَّ بك شدة قط»؟",
+    "هغه سړی: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ»."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "د قیامت په ورځ د دنیا تر ټولو نازدانه سړی، چې د اور له اهلو څخه وي، راوستل کېږي او په جهنم کې ډوبول کېږي، نو د هغې له تودوخې، لمبو او ګرمې سیلۍ څخه ورته هغه څه رسېږي چې په دنیا کې یې هغه نعمتونه ورڅخه هېر کړي چې پکې و؛ په هغه وخت کې یې رب، چې د هغه په حال ښه پوه دی، ترې پوښتنه کوي: «هل رأيت خيرًا قط»؟ او: «هل مر بك نعيم قط»؟ هغه سړی وايي: «لا والله يا رب».\n\nاو په مقابل کې د دنیا تر ټولو بدبخت، او په تکلیف، فقر او اړتیا کې تر ټولو سخت سړی، چې د جنت له اهلو څخه وي، راوستل کېږي او یو ځل په جنت کې ډوبول کېږي، نو هغه حال ورڅخه هېر شي چې په دنیا کې یې پکې و، له غم، بدبختۍ، تکلیف، فقر او سختۍ څخه؛ د هغه خوند او مزې له امله چې بیان یې نه شي کېدای؛ په هغه وخت کې یې رب، چې د هغه په حال ښه پوه دی، ترې پوښتنه کوي: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»؟ او: «هل مَرَّ بك شدة قط»؟ هغه سړی: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ».",
+   "backSentences": [
+    "On the Day of Resurrection the most favoured of the people of this world, who is of the people of the Fire, will be brought and dipped into Hell, and there will come to him of its heat, its flames and its scorching wind what makes him forget the bliss he was in in this world; then his Lord, who knows his state best, asks him: «هل رأيت خيرًا قط»?",
+    "And: «هل مر بك نعيم قط»?",
+    "The man says: «لا والله يا رب».",
+    "In contrast, the most wretched of the people of this world, the most severe of them in misery, poverty and need, who is of the people of Paradise, will be brought and dipped into Paradise once, and he forgets the state he was in in this world of hardship, wretchedness, misery, poverty and distress;",
+    "because of the indescribable delight and enjoyment he finds; then his Lord, who knows his state best, asks him: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»?",
+    "And: «هل مَرَّ بك شدة قط»?",
+    "The man: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ»."
+   ],
+   "backTranslation": "On the Day of Resurrection the most favoured of the people of this world, who is of the people of the Fire, will be brought and dipped into Hell, and there will come to him of its heat, its flames and its scorching wind what makes him forget the bliss he was in in this world; then his Lord, who knows his state best, asks him: «هل رأيت خيرًا قط»? And: «هل مر بك نعيم قط»? The man says: «لا والله يا رب». In contrast, the most wretched of the people of this world, the most severe of them in misery, poverty and need, who is of the people of Paradise, will be brought and dipped into Paradise once, and he forgets the state he was in in this world of hardship, wretchedness, misery, poverty and distress; because of the indescribable delight and enjoyment he finds; then his Lord, who knows his state best, asks him: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»? And: «هل مَرَّ بك شدة قط»? The man: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ».",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.jannah",
+    "s.nar",
+    "s.qiyamah"
+   ],
+   "keptArabic": [
+    "هل رأيت خيرًا قط",
+    "هل مر بك نعيم قط",
+    "لا والله يا رب",
+    "فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط",
+    "هل مَرَّ بك شدة قط",
+    "فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ"
+   ],
+   "keptMore": [
+    {
+     "ar": "هل رأيت خيرًا قط",
+     "why": "speech"
+    },
+    {
+     "ar": "هل مر بك نعيم قط",
+     "why": "speech"
+    },
+    {
+     "ar": "لا والله يا رب",
+     "why": "speech"
+    },
+    {
+     "ar": "هل مَرَّ بك شدة قط",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4248:benefits",
+   "hadith": "4248",
+   "field": "benefits",
+   "ar": [
+    "الترغيب في نعيم الجنة الدائم، والترهيب من عذاب النار الأليم.",
+    "البشارة لما أعده الله للعاملين خيرا والإنذار بما أعد الله للعاصين.",
+    "نعيم الآخرة ينسي شدة الدنيا وفقرها، وعذاب الآخرة ينسي نعيم الدنيا ولذاتها.",
+    "إنعام الله على أهل الفساد في الدنيا ليس دليل محبة إنما هو استدراج وتعجيل لهم بالطيبات، حتى إذا لاقوا الله لم يكن لهم في الآخرة نصيب إلا العذاب.",
+    "فيه تسلية لأهل الإيمان من الفقراء والمعدمين.",
+    "التزهيد في الدنيا والترغيب في الآخرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4248",
+   "sentences": [
+    "د جنت تلپاتې نعمتونو ته هڅول، او د اور له دردناک عذاب څخه وېرول.",
+    "د هغه څه زیری چې الله د نېک عمل کوونکو لپاره چمتو کړي، او د هغه څه څخه خبرداری چې الله د ګناهګارانو لپاره چمتو کړي.",
+    "د آخرت نعمتونه د دنیا سختي او فقر هېروي، او د آخرت عذاب د دنیا نعمتونه او خوندونه هېروي.",
+    "په دنیا کې پر فساد کوونکو د الله پېرزوینه د مینې دلیل نه دی، بلکې دا استدراج او د ښو شیانو ورته ژر ورکول دي، تر دې چې کله له الله سره مخ شي په آخرت کې یې له عذاب پرته بله برخه نه وي.",
+    "په دې کې له فقیرانو او بېوزلو څخه د ایمان والو لپاره تسلي ده.",
+    "له دنیا څخه بې رغبته کول او آخرت ته هڅول."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "د جنت تلپاتې نعمتونو ته هڅول، او د اور له دردناک عذاب څخه وېرول.",
+    "د هغه څه زیری چې الله د نېک عمل کوونکو لپاره چمتو کړي، او د هغه څه څخه خبرداری چې الله د ګناهګارانو لپاره چمتو کړي.",
+    "د آخرت نعمتونه د دنیا سختي او فقر هېروي، او د آخرت عذاب د دنیا نعمتونه او خوندونه هېروي.",
+    "په دنیا کې پر فساد کوونکو د الله پېرزوینه د مینې دلیل نه دی، بلکې دا استدراج او د ښو شیانو ورته ژر ورکول دي، تر دې چې کله له الله سره مخ شي په آخرت کې یې له عذاب پرته بله برخه نه وي.",
+    "په دې کې له فقیرانو او بېوزلو څخه د ایمان والو لپاره تسلي ده.",
+    "له دنیا څخه بې رغبته کول او آخرت ته هڅول."
+   ],
+   "backSentences": [
+    "Encouraging towards the lasting bliss of Paradise, and warning against the painful punishment of the Fire.",
+    "Glad tidings of what Allah has prepared for those who do good, and a warning of what Allah has prepared for the disobedient.",
+    "The bliss of the Hereafter makes one forget the hardship and poverty of this world, and the punishment of the Hereafter makes one forget the bliss and pleasures of this world.",
+    "Allah's bestowing favours on the people of corruption in this world is not a sign of love; rather it is a gradual leading on and a hastening of good things for them, so that when they meet Allah they have no share in the Hereafter except punishment.",
+    "In it is consolation for the people of faith among the poor and the destitute.",
+    "Making one renounce this world and encouraging towards the Hereafter."
+   ],
+   "backTranslation": "Encouraging towards the lasting bliss of Paradise, and warning against the painful punishment of the Fire. Glad tidings of what Allah has prepared for those who do good, and a warning of what Allah has prepared for the disobedient. The bliss of the Hereafter makes one forget the hardship and poverty of this world, and the punishment of the Hereafter makes one forget the bliss and pleasures of this world. Allah's bestowing favours on the people of corruption in this world is not a sign of love; rather it is a gradual leading on and a hastening of good things for them, so that when they meet Allah they have no share in the Hereafter except punishment. In it is consolation for the people of faith among the poor and the destitute. Making one renounce this world and encouraging towards the Hereafter.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.iman",
+    "s.jannah",
+    "s.nar"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4252:sharh",
+   "hadith": "4252",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم يسأله أفضل الصدقة، فقال له: أن تتصدق وأنت صحيح البدن شحيح النفس، تخاف من الفقر إن طالت بك حياتك، وتطمع في الغِنى؛ ولا تؤخر الصدقة حتى إذا جاءك الموت وعلمت أنك خارج من الدنيا قلت لفلان كذا من المال صدقة أو وصية، ولفلان كذا من المال صدقة أو وصية؛ وقد كان المال لغيرك الذي يرثك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "یو سړی نبي صلی الله علیه وسلم ته راغی او د غوره صدقې پوښتنه یې ترې وکړه، نو هغه ورته وویل: دا چې صدقه ورکړې په داسې حال کې چې بدن دې روغ وي او نفس دې بخیل وي، که دې ژوند اوږد شي له فقر څخه ووېرېږې، او د شتمنۍ هیله ولرې؛",
+    "او صدقه دومره مه ځنډوه چې کله مرګ درته راشي او پوه شې چې له دنیا څخه وځې، ووایې: فلاني ته دومره مال صدقه یا وصیت، او فلاني ته دومره مال صدقه یا وصیت؛",
+    "حال دا چې مال د بل چا شوی، چې ستا وارث کېږي."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "یو سړی نبي صلی الله علیه وسلم ته راغی او د غوره صدقې پوښتنه یې ترې وکړه، نو هغه ورته وویل: دا چې صدقه ورکړې په داسې حال کې چې بدن دې روغ وي او نفس دې بخیل وي، که دې ژوند اوږد شي له فقر څخه ووېرېږې، او د شتمنۍ هیله ولرې؛ او صدقه دومره مه ځنډوه چې کله مرګ درته راشي او پوه شې چې له دنیا څخه وځې، ووایې: فلاني ته دومره مال صدقه یا وصیت، او فلاني ته دومره مال صدقه یا وصیت؛ حال دا چې مال د بل چا شوی، چې ستا وارث کېږي.",
+   "backSentences": [
+    "A man came to the Prophet, may Allah's peace and blessings be upon him, asking him about the best charity, and he said to him: that you give charity while you are healthy in body and stingy in soul, fearing poverty if your life is long, and longing for wealth;",
+    "and do not delay charity until, when death comes to you and you know that you are leaving this world, you say: to so-and-so such an amount of wealth as charity or bequest, and to so-and-so such an amount of wealth as charity or bequest;",
+    "when the wealth has already become another's, the one who inherits from you."
+   ],
+   "backTranslation": "A man came to the Prophet, may Allah's peace and blessings be upon him, asking him about the best charity, and he said to him: that you give charity while you are healthy in body and stingy in soul, fearing poverty if your life is long, and longing for wealth; and do not delay charity until, when death comes to you and you know that you are leaving this world, you say: to so-and-so such an amount of wealth as charity or bequest, and to so-and-so such an amount of wealth as charity or bequest; when the wealth has already become another's, the one who inherits from you.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.nabi",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4252:benefits",
+   "hadith": "4252",
+   "field": "benefits",
+   "ar": [
+    "صدقة الصحة أفضل من صدقة المرض؛ لأن الشح غالب على الإنسان في حال الصحة، فإذا سمح بها وتصدق دل ذلك على صدق نيته وعظيم محبته لله -تعالى-.",
+    "الترغيب في المسارعة إلى الخيرات، وأداء الصدقات قبل نزول بوادر الموت بالإنسان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "د روغتیا صدقه د ناروغۍ تر صدقې غوره ده؛",
+    "ځکه چې د روغتیا په حالت کې بخل پر انسان غالب وي، نو که سخاوت یې وکړ او صدقه یې ورکړه، دا د هغه د نیت پر رښتینوالي او له الله تعالی سره د هغه د مینې پر لویوالي دلالت کوي.",
+    "نېکیو ته د بیړې هڅول، او پر انسان د مرګ د نښو له راتګ مخکې د صدقو ورکول."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "د روغتیا صدقه د ناروغۍ تر صدقې غوره ده؛ ځکه چې د روغتیا په حالت کې بخل پر انسان غالب وي، نو که سخاوت یې وکړ او صدقه یې ورکړه، دا د هغه د نیت پر رښتینوالي او له الله تعالی سره د هغه د مینې پر لویوالي دلالت کوي.",
+    "نېکیو ته د بیړې هڅول، او پر انسان د مرګ د نښو له راتګ مخکې د صدقو ورکول."
+   ],
+   "backSentences": [
+    "Charity in health is better than charity in illness;",
+    "because stinginess dominates a person in the state of health, so if he is generous with it and gives charity, that shows the truthfulness of his intention and the greatness of his love for Allah, the Exalted.",
+    "Encouraging hastening to good deeds, and paying charities before the first signs of death come upon a person."
+   ],
+   "backTranslation": "Charity in health is better than charity in illness; because stinginess dominates a person in the state of health, so if he is generous with it and gives charity, that shows the truthfulness of his intention and the greatness of his love for Allah, the Exalted. Encouraging hastening to good deeds, and paying charities before the first signs of death come upon a person.",
+   "glossaryTerms": [
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4290:sharh",
+   "hadith": "4290",
+   "field": "sharh",
+   "ar": "كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة مزارع، وكان له بستان في قبلة المسجد فيه ماء طيب، وكان النبي صلى الله عليه وسلم يأتيه ويشرب منه، فلما نزل قوله تعالى : (لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ) بادر رضي الله عنه وسابق وسارع وجاء إلى النبي صلى الله عليه وسلم وقال: يا رسول الله، إن الله تعالى أنزل قوله: (لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ) وإن أحب أموالي إلي بيرحاء -وهذا اسم ذلك البستان- وإني جعلتها بين يديك صدقة لله ورسوله؛ فقال النبي صلى الله عليه وسلم متعجبًا: بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك. ففعل رضي الله عنه ، وقسمها في أقاربه وبني عمه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4290",
+   "sentences": [
+    "«كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة» په کروندو کې، او د مسجد د قبلې لور ته یې یو باغ درلود چې په هغه کې پاکې اوبه وې، او نبي صلی الله علیه وسلم به هغه ته ورتلل او له هغه به یې څښل، کله چې د الله تعالی دا قول نازل شو: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ»، هغه رضی الله عنه بیړه، سیالي او چټکتیا وکړه او نبي صلی الله علیه وسلم ته راغی «وقال: يا رسول الله، إن الله تعالى أنزل» دا قول: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ»، او «أحب أموالي إلي بيرحاء»، او دا د هغه باغ نوم دی، او ما هغه ستاسو په وړاندې د الله او د هغه د رسول لپاره صدقه کړ؛",
+    "نبي صلی الله علیه وسلم په حیرانتیا سره وویل: «بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك».",
+    "نو هغه رضی الله عنه همداسې وکړل، «وقسمها في أقاربه وبني عمه»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة» په کروندو کې، او د مسجد د قبلې لور ته یې یو باغ درلود چې په هغه کې پاکې اوبه وې، او نبي صلی الله علیه وسلم به هغه ته ورتلل او له هغه به یې څښل، کله چې د الله تعالی دا قول نازل شو: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ»، هغه رضی الله عنه بیړه، سیالي او چټکتیا وکړه او نبي صلی الله علیه وسلم ته راغی «وقال: يا رسول الله، إن الله تعالى أنزل» دا قول: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ»، او «أحب أموالي إلي بيرحاء»، او دا د هغه باغ نوم دی، او ما هغه ستاسو په وړاندې د الله او د هغه د رسول لپاره صدقه کړ؛ نبي صلی الله علیه وسلم په حیرانتیا سره وویل: «بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك». نو هغه رضی الله عنه همداسې وکړل، «وقسمها في أقاربه وبني عمه».",
+   "backSentences": [
+    "«كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة» in farms, and he had an orchard towards the qiblah of the mosque with good water in it, and the Prophet, may Allah's peace and blessings be upon him, used to come to it and drink from it; when His saying, the Exalted, was revealed: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», he, may Allah be pleased with him, hastened, raced and hurried and came to the Prophet, may Allah's peace and blessings be upon him, «وقال: يا رسول الله، إن الله تعالى أنزل» His saying: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», and «أحب أموالي إلي بيرحاء», and this is the name of that orchard, and I have placed it before you as charity for Allah and His Messenger;",
+    "The Prophet, may Allah's peace and blessings be upon him, said in wonder: «بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك».",
+    "So he did, may Allah be pleased with him, «وقسمها في أقاربه وبني عمه»."
+   ],
+   "backTranslation": "«كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة» in farms, and he had an orchard towards the qiblah of the mosque with good water in it, and the Prophet, may Allah's peace and blessings be upon him, used to come to it and drink from it; when His saying, the Exalted, was revealed: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», he, may Allah be pleased with him, hastened, raced and hurried and came to the Prophet, may Allah's peace and blessings be upon him, «وقال: يا رسول الله، إن الله تعالى أنزل» His saying: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», and «أحب أموالي إلي بيرحاء», and this is the name of that orchard, and I have placed it before you as charity for Allah and His Messenger; The Prophet, may Allah's peace and blessings be upon him, said in wonder: «بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك». So he did, may Allah be pleased with him, «وقسمها في أقاربه وبني عمه».",
+   "glossaryTerms": [
+    "s.masjid",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة",
+    "لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ",
+    "وقال: يا رسول الله، إن الله تعالى أنزل",
+    "أحب أموالي إلي بيرحاء",
+    "بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك",
+    "وقسمها في أقاربه وبني عمه"
+   ],
+   "keptMore": [
+    {
+     "ar": "أحب أموالي إلي بيرحاء",
+     "why": "speech"
+    },
+    {
+     "ar": "بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك",
+     "why": "speech"
+    },
+    {
+     "ar": "وقسمها في أقاربه وبني عمه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4290:benefits",
+   "hadith": "4290",
+   "field": "benefits",
+   "ar": [
+    "فضل الإنفاق من أحسن أموال العبد وأحبها إلى نفسه.",
+    "جواز دخول أهل العلم والفضل البساتين ليستظلوا بظلها، ويأكلوا من ثمرها، ويستريحوا فيها، وخاصة إذا كان أصحابها يُسرون بذلك.",
+    "فضل الصحابة رضي الله عنهم، وسرعة استجابتهم لأمر الله -تعالى-، وحرصهم على بلوغ أعلى درجات الكمال.",
+    "تفويض أهل الفضل بتوزيع الصدقات في وجوه الخير.",
+    "التشجيع على فعل الخير بالثناء على الفاعل، وشكره على عمله وإظهار الرضا والسرور به.",
+    "أولى الناس بالإحسان إليهم ذوو الأرحام، ثم من دونهم إذا كانوا محتاجين.",
+    "فيه فضيلة لأبي طلحة واسمه زيد بن سهل -رضي الله عنه-.",
+    "ما يقدمه العبد بين يديه عند مولاه، ويدخره ليوم لا ينفع فيه مال ولا بنون هو المال الرابح."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4290",
+   "sentences": [
+    "د بنده د خپل تر ټولو غوره او ځان ته تر ټولو ګران مال څخه د لګولو فضیلت.",
+    "د علم او فضیلت والو لپاره باغونو ته د ننوتلو جواز، تر څو د هغو په سیوري کې سیوری وکړي، له مېوو یې وخوري او پکې دمه وکړي، په ځانګړي ډول که د هغو خاوندان پرې خوشحالېږي.",
+    "د صحابه وو رضی الله عنهم فضیلت، د الله تعالی امر ته د هغوی چټک ځواب، او د کمال لوړو درجو ته د رسېدو لېوالتیا یې.",
+    "د فضیلت والو ته د خیر په لارو کې د صدقو د وېشلو سپارل.",
+    "د ښه کار کوونکي په ستاینه، د هغه د عمل په شکریه او پر هغه د خوښۍ او خوشحالۍ په ښکاره کولو سره پر ښه کار هڅول.",
+    "له ټولو خلکو ډېر د احسان وړ خپلوان دي، بیا هغه چې له دوی ښکته دي که اړ وي.",
+    "په دې کې د ابو طلحه فضیلت دی، او نوم یې زید بن سهل دی رضی الله عنه.",
+    "هغه څه چې بنده یې د خپل رب په وړاندې مخکې لېږي، او د هغې ورځې لپاره یې ساتي چې «مال ولا بنون» (\"نه مال ګټه رسوي او نه زامن\") [26:88]، هماغه ګټور مال دی."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "د بنده د خپل تر ټولو غوره او ځان ته تر ټولو ګران مال څخه د لګولو فضیلت.",
+    "د علم او فضیلت والو لپاره باغونو ته د ننوتلو جواز، تر څو د هغو په سیوري کې سیوری وکړي، له مېوو یې وخوري او پکې دمه وکړي، په ځانګړي ډول که د هغو خاوندان پرې خوشحالېږي.",
+    "د صحابه وو رضی الله عنهم فضیلت، د الله تعالی امر ته د هغوی چټک ځواب، او د کمال لوړو درجو ته د رسېدو لېوالتیا یې.",
+    "د فضیلت والو ته د خیر په لارو کې د صدقو د وېشلو سپارل.",
+    "د ښه کار کوونکي په ستاینه، د هغه د عمل په شکریه او پر هغه د خوښۍ او خوشحالۍ په ښکاره کولو سره پر ښه کار هڅول.",
+    "له ټولو خلکو ډېر د احسان وړ خپلوان دي، بیا هغه چې له دوی ښکته دي که اړ وي.",
+    "په دې کې د ابو طلحه فضیلت دی، او نوم یې زید بن سهل دی رضی الله عنه.",
+    "هغه څه چې بنده یې د خپل رب په وړاندې مخکې لېږي، او د هغې ورځې لپاره یې ساتي چې «مال ولا بنون» (\"نه مال ګټه رسوي او نه زامن\") [26:88]، هماغه ګټور مال دی."
+   ],
+   "backSentences": [
+    "The merit of spending from the best of a servant's wealth and the dearest of it to himself.",
+    "It is permissible for people of knowledge and virtue to enter orchards to take shade in their shade, eat of their fruit and rest in them, especially if their owners are pleased by that.",
+    "The merit of the Companions, may Allah be pleased with them, their quick response to the command of Allah the Exalted, and their eagerness to reach the highest degrees of perfection.",
+    "Entrusting people of virtue with distributing charities in the ways of good.",
+    "Encouraging good deeds by praising the doer, thanking him for his deed and showing pleasure and joy at it.",
+    "The people most entitled to kindness are relatives, then those after them if they are in need.",
+    "In it is a virtue of Abu Talhah, whose name is Zayd ibn Sahl, may Allah be pleased with him.",
+    "What the servant sends ahead of himself to his Lord and stores up for a day when «مال ولا بنون» (\"neither wealth benefits nor sons\") [26:88] is the profitable wealth."
+   ],
+   "backTranslation": "The merit of spending from the best of a servant's wealth and the dearest of it to himself. It is permissible for people of knowledge and virtue to enter orchards to take shade in their shade, eat of their fruit and rest in them, especially if their owners are pleased by that. The merit of the Companions, may Allah be pleased with them, their quick response to the command of Allah the Exalted, and their eagerness to reach the highest degrees of perfection. Entrusting people of virtue with distributing charities in the ways of good. Encouraging good deeds by praising the doer, thanking him for his deed and showing pleasure and joy at it. The people most entitled to kindness are relatives, then those after them if they are in need. In it is a virtue of Abu Talhah, whose name is Zayd ibn Sahl, may Allah be pleased with him. What the servant sends ahead of himself to his Lord and stores up for a day when «مال ولا بنون» (\"neither wealth benefits nor sons\") [26:88] is the profitable wealth.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.sahabah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "مال ولا بنون",
+     "sura": 26,
+     "aya": 88,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "pashto_rwwad",
+     "text": "نه مال ګټه رسوي او نه زامن"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4291:sharh",
+   "hadith": "4291",
+   "field": "sharh",
+   "ar": "جعل الله -تبارك وتعالى- الرحمة مائة جزء، فأنزل رحمة في الدنيا وأمسك تسعة وتسعين ليوم القيامة، فمن هذه الرحمة الواحدة يتراحم الخلائق جميعهم من الإنس والجن والبهائم والهوام؛ حتى إن الفرس المعروفة بالخفة والتنقل تتجنب أن يصل الضرر إلى ولدها، فترفع حافرها مخافة أن تصيبه، وبها تعطف الوحش على ولدها، وأخر الله -تبارك وتعالى- تسعة وتسعين رحمة ليرحم بها عباده يوم القيامة.\nالحديث الثاني:\nإن الله -تبارك وتعالى- يوم خلق السموات والأرض خلق مائة رحمة، كل رحمة تملأ ما بين السماء والأرض، فجعل في الدنيا واحدة، تعطف بها الوالدة على ولدها، ويتعاطف بها الحيوانات والطير بعضها على بعض، ثم في يوم القيامة يكملها الله رب العالمين بالتسعة والتسعين، فإذا كان ما يحصل للإنسان من عظيم نعم الله عز وجل عليه في هذه الدار المبنية على الأكدار بسبب رحمة واحدة، فكيف الظن بمائة رحمة في الدار الآخرة دار القرار والجزاء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4291",
+   "sentences": [
+    "الله تبارک وتعالی رحمت سل برخې کړ، یو رحمت یې په دنیا کې نازل کړ او نهه نوي یې د قیامت ورځې لپاره وساتل، نو له همدې یو رحمت څخه ټول مخلوقات له انسانانو، پېریانو، څارویو او حشراتو څخه پر یو بل رحم کوي؛",
+    "تر دې چې هغه آس چې په سپکوالي او خوځښت مشهور دی، ځان ساتي چې خپل بچي ته زیان ونه رسېږي، او له وېرې چې هغه ته زیان ونه رسوي خپله سوه پورته کوي؛ «وبها تعطف الوحش على ولدها، وأخر الله» تبارک وتعالی نهه نوي رحمتونه، چې د قیامت په ورځ پرې پر خپلو بندګانو رحم وکړي.",
+    "دویم حدیث:",
+    "الله تبارک وتعالی «يوم خلق السموات والأرض» «مائة رحمة، كل رحمة» پیدا کړ چې د اسمان او ځمکې ترمنځ ډکوي، یو یې په دنیا کې کېښود چې مور پرې پر خپل بچي مهرباني کوي، او ژوي او مرغان پرې پر یو بل مهرباني کوي، بیا د قیامت په ورځ الله، د عالمونو رب، هغه په نهه نويو سره بشپړوي؛ نو که څه چې انسان ته په دې کور کې چې پر کړاوونو ولاړ دی د الله عزوجل له لویو نعمتونو څخه رسېږي د یو رحمت له امله وي، نو د آخرت په کور کې، د ثبات او بدلې په کور کې، د سل رحمتونو ګومان به څنګه وي؟"
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "الله تبارک وتعالی رحمت سل برخې کړ، یو رحمت یې په دنیا کې نازل کړ او نهه نوي یې د قیامت ورځې لپاره وساتل، نو له همدې یو رحمت څخه ټول مخلوقات له انسانانو، پېریانو، څارویو او حشراتو څخه پر یو بل رحم کوي؛ تر دې چې هغه آس چې په سپکوالي او خوځښت مشهور دی، ځان ساتي چې خپل بچي ته زیان ونه رسېږي، او له وېرې چې هغه ته زیان ونه رسوي خپله سوه پورته کوي؛ «وبها تعطف الوحش على ولدها، وأخر الله» تبارک وتعالی نهه نوي رحمتونه، چې د قیامت په ورځ پرې پر خپلو بندګانو رحم وکړي.\n\nدویم حدیث:\n\nالله تبارک وتعالی «يوم خلق السموات والأرض» «مائة رحمة، كل رحمة» پیدا کړ چې د اسمان او ځمکې ترمنځ ډکوي، یو یې په دنیا کې کېښود چې مور پرې پر خپل بچي مهرباني کوي، او ژوي او مرغان پرې پر یو بل مهرباني کوي، بیا د قیامت په ورځ الله، د عالمونو رب، هغه په نهه نويو سره بشپړوي؛ نو که څه چې انسان ته په دې کور کې چې پر کړاوونو ولاړ دی د الله عزوجل له لویو نعمتونو څخه رسېږي د یو رحمت له امله وي، نو د آخرت په کور کې، د ثبات او بدلې په کور کې، د سل رحمتونو ګومان به څنګه وي؟",
+   "backSentences": [
+    "Allah, Blessed and Exalted, made mercy a hundred parts; He sent down one mercy in this world and held back ninety-nine for the Day of Resurrection; from this one mercy all creatures show mercy to one another, of mankind, jinn, beasts and creeping creatures;",
+    "so that even the horse, known for its lightness and movement, keeps harm from reaching its young and lifts its hoof for fear of hurting it; «وبها تعطف الوحش على ولدها، وأخر الله», Blessed and Exalted, ninety-nine mercies with which to show mercy to His servants on the Day of Resurrection.",
+    "The second hadith:",
+    "Allah, Blessed and Exalted, «يوم خلق السموات والأرض» created «مائة رحمة، كل رحمة» filling what is between the heaven and the earth; He placed one in this world, by which the mother is tender to her child, and animals and birds are tender to one another; then on the Day of Resurrection Allah, Lord of the worlds, completes it with the ninety-nine; so if what a person obtains of the great blessings of Allah, Mighty and Majestic, in this abode built on troubles is due to one mercy, then what of a hundred mercies in the abode of the Hereafter, the abode of permanence and recompense."
+   ],
+   "backTranslation": "Allah, Blessed and Exalted, made mercy a hundred parts; He sent down one mercy in this world and held back ninety-nine for the Day of Resurrection; from this one mercy all creatures show mercy to one another, of mankind, jinn, beasts and creeping creatures; so that even the horse, known for its lightness and movement, keeps harm from reaching its young and lifts its hoof for fear of hurting it; «وبها تعطف الوحش على ولدها، وأخر الله», Blessed and Exalted, ninety-nine mercies with which to show mercy to His servants on the Day of Resurrection. The second hadith: Allah, Blessed and Exalted, «يوم خلق السموات والأرض» created «مائة رحمة، كل رحمة» filling what is between the heaven and the earth; He placed one in this world, by which the mother is tender to her child, and animals and birds are tender to one another; then on the Day of Resurrection Allah, Lord of the worlds, completes it with the ninety-nine; so if what a person obtains of the great blessings of Allah, Mighty and Majestic, in this abode built on troubles is due to one mercy, then what of a hundred mercies in the abode of the Hereafter, the abode of permanence and recompense.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.azza",
+    "s.dunya",
+    "s.qiyamah",
+    "s.tabaraka"
+   ],
+   "keptArabic": [
+    "وبها تعطف الوحش على ولدها، وأخر الله",
+    "يوم خلق السموات والأرض",
+    "مائة رحمة، كل رحمة"
+   ],
+   "keptMore": [
+    {
+     "ar": "يوم خلق السموات والأرض",
+     "why": "sentence"
+    },
+    {
+     "ar": "مائة رحمة، كل رحمة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4291:benefits",
+   "hadith": "4291",
+   "field": "benefits",
+   "ar": [
+    "الرحمة التي جعلها الله في قلوب عباده هي من خلقه، والخير الذي أنزله لهم هو من فضله، وكل هذا جزء مما ادخره الله لعباده المؤمنين يوم القيامة.",
+    "عظم الرجاء والبشارة للمؤمنين، فإذا كان يحصل لهم برحمة واحدة خلقها لهم في هذه الدنيا كل هذا التعاطف بينهم، وكل هذا الخير لهم، فكيف بمائة رحمة يوم القيامة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4291",
+   "sentences": [
+    "هغه رحمت چې الله د خپلو بندګانو په زړونو کې ایښی د هغه له مخلوق څخه دی، او هغه خیر چې هغوی ته یې نازل کړی د هغه له فضل څخه دی، او دا ټول د هغه څه یوه برخه ده چې الله د قیامت په ورځ د خپلو مؤمنو بندګانو لپاره ساتلي.",
+    "د مؤمنانو لپاره د هیلې او زیري لویوالی؛ که هغوی ته په دې دنیا کې د یو رحمت له امله چې ورته یې پیدا کړی، دا ټول یو بل ته مهرباني او دا ټول خیر رسېږي، نو د قیامت په ورځ به په سل رحمتونو سره څه حال وي؟"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "هغه رحمت چې الله د خپلو بندګانو په زړونو کې ایښی د هغه له مخلوق څخه دی، او هغه خیر چې هغوی ته یې نازل کړی د هغه له فضل څخه دی، او دا ټول د هغه څه یوه برخه ده چې الله د قیامت په ورځ د خپلو مؤمنو بندګانو لپاره ساتلي.",
+    "د مؤمنانو لپاره د هیلې او زیري لویوالی؛ که هغوی ته په دې دنیا کې د یو رحمت له امله چې ورته یې پیدا کړی، دا ټول یو بل ته مهرباني او دا ټول خیر رسېږي، نو د قیامت په ورځ به په سل رحمتونو سره څه حال وي؟"
+   ],
+   "backSentences": [
+    "The mercy Allah placed in the hearts of His servants is of His creation, and the good He sent down to them is of His bounty, and all this is a part of what Allah has stored up for His believing servants on the Day of Resurrection.",
+    "The greatness of hope and glad tidings for the believers: if all this tenderness among them and all this good for them comes to them through one mercy He created for them in this world, then what of a hundred mercies on the Day of Resurrection."
+   ],
+   "backTranslation": "The mercy Allah placed in the hearts of His servants is of His creation, and the good He sent down to them is of His bounty, and all this is a part of what Allah has stored up for His believing servants on the Day of Resurrection. The greatness of hope and glad tidings for the believers: if all this tenderness among them and all this good for them comes to them through one mercy He created for them in this world, then what of a hundred mercies on the Day of Resurrection.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.mumin",
+    "s.qiyamah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4294:sharh",
+   "hadith": "4294",
+   "field": "sharh",
+   "ar": "دعا رجلٌ النبيَّ صلى الله عليه وسلم إلى طعام فكانوا خمسة، فتبعهم رجل فكانوا ستة، فلما بلغ النبيُّ صلى الله عليه وسلم منزلَ الداعي استأذن للرجل السادس، فقال صلى الله عليه وسلم : إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع، فأذن صاحب الدعوة للرجل إكرامًا لرسول الله صلى الله عليه وسلم ومن معه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4294",
+   "sentences": [
+    "یو سړي نبي صلی الله علیه وسلم ډوډۍ ته راوباله، او هغوی پنځه وو، یو سړی ورپسې شو او شپږ شول، کله چې نبي صلی الله علیه وسلم د بلونکي کور ته ورسېد، د شپږم سړي لپاره یې اجازه وغوښته، او هغه صلی الله علیه وسلم وویل: «إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع»؛ نو د بلنې خاوند سړي ته اجازه ورکړه، د رسول الله صلی الله علیه وسلم او د هغه د ملګرو د درناوي لپاره."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "یو سړي نبي صلی الله علیه وسلم ډوډۍ ته راوباله، او هغوی پنځه وو، یو سړی ورپسې شو او شپږ شول، کله چې نبي صلی الله علیه وسلم د بلونکي کور ته ورسېد، د شپږم سړي لپاره یې اجازه وغوښته، او هغه صلی الله علیه وسلم وویل: «إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع»؛ نو د بلنې خاوند سړي ته اجازه ورکړه، د رسول الله صلی الله علیه وسلم او د هغه د ملګرو د درناوي لپاره.",
+   "backSentences": [
+    "A man invited the Prophet, may Allah's peace and blessings be upon him, to food, and they were five; a man followed them, and they became six; when the Prophet, may Allah's peace and blessings be upon him, reached the house of the host he asked permission for the sixth man, and he, may Allah's peace and blessings be upon him, said: «إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع»; so the host gave the man permission, honouring the Messenger of Allah, may Allah's peace and blessings be upon him, and those with him."
+   ],
+   "backTranslation": "A man invited the Prophet, may Allah's peace and blessings be upon him, to food, and they were five; a man followed them, and they became six; when the Prophet, may Allah's peace and blessings be upon him, reached the house of the host he asked permission for the sixth man, and he, may Allah's peace and blessings be upon him, said: «إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع»; so the host gave the man permission, honouring the Messenger of Allah, may Allah's peace and blessings be upon him, and those with him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4298:sharh",
+   "hadith": "4298",
+   "field": "sharh",
+   "ar": "كان النبي صلى الله عليه وسلم يأكل بثلاث أصابع، وهي الوسطى والمسبحة والإبهام، وهذا يدل على عدم الشَّرَه والنَّهَم في الأكل، وإذا فرغ من أكله لحس أصابعه، فالمستحب أن يكون الأكل بثلاث أصابع إلا إذا كان الطعام لا يمكن تناوله بثلاث أصابع فيأكل بما يتيسر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4298",
+   "sentences": [
+    "نبي صلی الله علیه وسلم به په درې ګوتو خوړل، چې منځنۍ ګوته، شهادت ګوته او غټه ګوته ده، او دا په خوړو کې د حرص او ګېډې پالنې نه شتون ښيي، او کله به چې له خوړو فارغ شو خپلې ګوتې به یې څټلې، نو مستحب دا دي چې خوړل په درې ګوتو وي، مګر دا چې خواړه په درې ګوتو نه شي اخیستل کېدای، نو په هغه څه دې خوري چې اسانه وي."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي صلی الله علیه وسلم به په درې ګوتو خوړل، چې منځنۍ ګوته، شهادت ګوته او غټه ګوته ده، او دا په خوړو کې د حرص او ګېډې پالنې نه شتون ښيي، او کله به چې له خوړو فارغ شو خپلې ګوتې به یې څټلې، نو مستحب دا دي چې خوړل په درې ګوتو وي، مګر دا چې خواړه په درې ګوتو نه شي اخیستل کېدای، نو په هغه څه دې خوري چې اسانه وي.",
+   "backSentences": [
+    "The Prophet, may Allah's peace and blessings be upon him, used to eat with three fingers, the middle finger, the index finger and the thumb, and this shows the absence of greed and gluttony in eating; and when he finished eating he licked his fingers; so it is recommended to eat with three fingers, unless the food cannot be taken with three fingers, then one eats with what is easy."
+   ],
+   "backTranslation": "The Prophet, may Allah's peace and blessings be upon him, used to eat with three fingers, the middle finger, the index finger and the thumb, and this shows the absence of greed and gluttony in eating; and when he finished eating he licked his fingers; so it is recommended to eat with three fingers, unless the food cannot be taken with three fingers, then one eats with what is easy.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4298:benefits",
+   "hadith": "4298",
+   "field": "benefits",
+   "ar": [
+    "استحباب الأكل بثلاث أصابع وهي الوسطى والمسبحة والإبهام؛ لأن الأكل بأقل منها يدل على التكبر، وبأكثر منها يدل على الشَّرَه.",
+    "الأكل بثلاثة أصابع يدل على عدم الحرص على الطعام، ومن فعل خلاف هذا يوشك أن يكثر الطعام في فمه؛ فيزدحم مع مجراه من المعدة فيتأذى.",
+    "استحباب لعق الأصابع، ومثلها الملاعق قبل غسلها أو مسحها، وكراهة ترك شيء من آثار الطعام عليها.",
+    "استحباب لعق الأصابع يكون بعد الفراغ من الطعام، أما أثناؤه فلا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4298",
+   "sentences": [
+    "په درې ګوتو د خوړلو استحباب، چې منځنۍ ګوته، شهادت ګوته او غټه ګوته ده؛",
+    "ځکه چې له دې کمو سره خوړل پر تکبر دلالت کوي، او له دې ډېرو سره پر حرص دلالت کوي.",
+    "په درې ګوتو خوړل پر خوړو د حرص نه شتون ښيي، او څوک چې له دې خلاف وکړي، نږدې ده چې په خوله کې یې خواړه ډېر شي؛",
+    "نو معدې ته د تګ په لاره کې ګڼه ګوڼه وکړي او ځوریږي.",
+    "د ګوتو د څټلو استحباب، او همدارنګه کاشوغې د وینځلو یا پاکولو مخکې، او پر هغو د خوړو د کوم اثر پرېښودل مکروه دي.",
+    "د ګوتو څټل له خوړو د فارغېدو وروسته مستحب دي، خو د خوړو په منځ کې نه."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "text": [
+    "په درې ګوتو د خوړلو استحباب، چې منځنۍ ګوته، شهادت ګوته او غټه ګوته ده؛ ځکه چې له دې کمو سره خوړل پر تکبر دلالت کوي، او له دې ډېرو سره پر حرص دلالت کوي.",
+    "په درې ګوتو خوړل پر خوړو د حرص نه شتون ښيي، او څوک چې له دې خلاف وکړي، نږدې ده چې په خوله کې یې خواړه ډېر شي؛ نو معدې ته د تګ په لاره کې ګڼه ګوڼه وکړي او ځوریږي.",
+    "د ګوتو د څټلو استحباب، او همدارنګه کاشوغې د وینځلو یا پاکولو مخکې، او پر هغو د خوړو د کوم اثر پرېښودل مکروه دي.",
+    "د ګوتو څټل له خوړو د فارغېدو وروسته مستحب دي، خو د خوړو په منځ کې نه."
+   ],
+   "backSentences": [
+    "It is recommended to eat with three fingers, which are the middle finger, the index finger and the thumb;",
+    "because eating with fewer shows arrogance, and with more shows greed.",
+    "Eating with three fingers shows lack of greed for food, and whoever does otherwise is likely to have too much food in his mouth;",
+    "so it crowds its passage to the stomach and he is harmed.",
+    "It is recommended to lick the fingers, and likewise spoons, before washing or wiping them, and it is disliked to leave any traces of food on them.",
+    "Licking the fingers is recommended after finishing the food, not during it."
+   ],
+   "backTranslation": "It is recommended to eat with three fingers, which are the middle finger, the index finger and the thumb; because eating with fewer shows arrogance, and with more shows greed. Eating with three fingers shows lack of greed for food, and whoever does otherwise is likely to have too much food in his mouth; so it crowds its passage to the stomach and he is harmed. It is recommended to lick the fingers, and likewise spoons, before washing or wiping them, and it is disliked to leave any traces of food on them. Licking the fingers is recommended after finishing the food, not during it.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -15433,16 +16134,20 @@
    "reason": "Sentence 10 quotes, from Ahmad and al-Tirmidhi's al-Shama'il, Yazid al-Farisi's report with the Prophet's words «إن الشيطان لا يسِتطيع أن يتشبَّه بي، فمن رآني في النوم فقد رآني» and Ibn Abbas's reply, and sentences 7 and 8 quote other narrations («من رآني في المنام فقد رأى الحق», «من رآني في النوم فقد رآني، إنه لا ينبغي للشيطان أن يتمثل في صورتي»); none stands word for word in a HadeethEnc Arabic text of our data: narrations with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8). Claude Opus 5.5, 23 Nov 2026."
   },
   {
-   "id": "4232:benefits",
-   "reason": "Benefit 3 gives, unquoted, «أن من فَرَّج على أخيه كُربة من كُرب الدنيا فرَّج الله عنه كُربة من كرب يوم القيامة», the hadith «من نفس عن مؤمن كربة من كرب الدنيا نفس الله عنه كربة من كرب يوم القيامة» (HadeethEnc 4801 in our data, Muslim) reworded (فرج for نفس, أخيه for مؤمن); the checker gives no note (under its run threshold once the words change), and no tool keeps another hadith it did not find (the blind spot of 3703:benefits and 3715:benefits, opus7): translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8). Claude Opus 5.5, 23 Nov 2026."
-  },
-  {
    "id": "4224:sharh",
    "reason": "Left out by the independent crossCheck (Claude Sonnet 5.5, 23 Nov 2026; decision 169, coordinator's ruling (b), decision 37). The explanation keeps in Arabic «يقرئك السلام» and the other-narration words «يا عائشة هذا جبريل يقرأ عليك السلام» (the hadith's own text of 4224 has «يَقْرَأُ عليك السَّلام» only) and «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته»; «يقرئك السلام» is another narration of the same hadith (it stands in HadeethEnc 11178) and is not in the hadith text of 4224, so it counts as a hadith with no number here: translating it or keeping it would show unnumbered hadith words; the row is left out, as 4192:sharh."
   },
   {
    "id": "4224:benefits",
    "reason": "Left out by the independent crossCheck (Claude Sonnet 5.5, 23 Nov 2026; decision 169, coordinator's ruling (b), decision 37). Benefit 5 keeps in Arabic «ترى ما لا نرى يا رسول الله», Aisha's words from al-Bukhari's narration of this hadith; they are not in the hadith text of 4224 (nor in any HadeethEnc Arabic text of our data), so they are words of another narration with no number here: the row is left out, never kept or translated."
+  },
+  {
+   "id": "4232:benefits",
+   "reason": "Benefit 3 gives, unquoted, «أن من فَرَّج على أخيه كُربة من كُرب الدنيا فرَّج الله عنه كُربة من كرب يوم القيامة», the hadith «من نفس عن مؤمن كربة من كرب الدنيا نفس الله عنه كربة من كرب يوم القيامة» (HadeethEnc 4801 in our data, Muslim) reworded (فرج for نفس, أخيه for مؤمن); the checker gives no note (under its run threshold once the words change), and no tool keeps another hadith it did not find (the blind spot of 3703:benefits and 3715:benefits, opus7): translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4294:benefits",
+   "reason": "Benefit 5 gives, unquoted, «مستندا إلى أن طعام الواحد يكفي الاثنين»: «طعام الواحد يكفي الاثنين» are the words of another hadith, HadeethEnc 6057 (its narration of Muslim from Jabir: «طعام الواحد يكفي الاثنين…»), four words, under the checker's run for another hadith (no note), so it can be kept neither with its number (hadithQuotes needs a run the checker finds) nor by keptMore (not this hadith's words), and translating them would translate a hadith (CLAUDE.md §1; the blind spot of 3703:benefits, opus7); decision 37: left out, as ha (opus9). Claude Opus 5.5 (opus11), 23 Nov 2026."
   }
  ]
 }

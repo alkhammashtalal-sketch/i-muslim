@@ -14362,6 +14362,804 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4243:sharh",
+   "hadith": "4243",
+   "field": "sharh",
+   "ar": "أَرْشَدَ النبيُّ صلى الله عليه وسلم إلى أَدَبِ إلقاءِ تحية السلام بين الناس \"السلام عليكم ورحمه الله وبركاته\"، \nفيُسلِّم الصغيرُ على الكبير، والراكبُ على الماشي، والماشي على القاعد، والعددُ القليلُ على الكثير.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4243",
+   "sentences": [
+    "மக்களிடையே ஸலாம் எனும் முகமனைக் கூறும் ஒழுங்கிற்கு நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் வழிகாட்டினார்கள்: «السلام عليكم ورحمه الله وبركاته» (HadeethEnc 3587, https://hadeethenc.com/ar/browse/hadith/3587),",
+    "ஆகவே «فيُسلِّم الصغيرُ على الكبير», «والراكبُ على الماشي، والماشي على القاعد», குறைந்த எண்ணிக்கையினர் அதிகமானோருக்கு."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "மக்களிடையே ஸலாம் எனும் முகமனைக் கூறும் ஒழுங்கிற்கு நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் வழிகாட்டினார்கள்: «السلام عليكم ورحمه الله وبركاته» (HadeethEnc 3587, https://hadeethenc.com/ar/browse/hadith/3587),\n\nஆகவே «فيُسلِّم الصغيرُ على الكبير», «والراكبُ على الماشي، والماشي على القاعد», குறைந்த எண்ணிக்கையினர் அதிகமானோருக்கு.",
+   "backSentences": [
+    "The Prophet, may Allah's peace and blessings be upon him, guided to the etiquette of giving the greeting of salam among people: «السلام عليكم ورحمه الله وبركاته» (HadeethEnc 3587, https://hadeethenc.com/ar/browse/hadith/3587),",
+    "so «فيُسلِّم الصغيرُ على الكبير», «والراكبُ على الماشي، والماشي على القاعد», the small number to the many."
+   ],
+   "backTranslation": "The Prophet, may Allah's peace and blessings be upon him, guided to the etiquette of giving the greeting of salam among people: «السلام عليكم ورحمه الله وبركاته» (HadeethEnc 3587, https://hadeethenc.com/ar/browse/hadith/3587), so «فيُسلِّم الصغيرُ على الكبير», «والراكبُ على الماشي، والماشي على القاعد», the small number to the many.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فيُسلِّم الصغيرُ على الكبير",
+    "والراكبُ على الماشي، والماشي على القاعد"
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "source": "HadeethEnc",
+     "hadith": "3587",
+     "ar": "السلام عليكم ورحمه الله وبركاته",
+     "url": "https://hadeethenc.com/ar/browse/hadith/3587"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "فيُسلِّم الصغيرُ على الكبير",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4243:benefits",
+   "hadith": "4243",
+   "field": "benefits",
+   "ar": [
+    "استحباب التسليم على ما جاء به الحديث، فإذا سَلَّمَ الماشي على الراكب وغير ذلك مما ذُكِرَ، جاز، ولكنه خلاف الأولى والأفضل.",
+    "إفشاء السلام على الكيفية التي جاءت في الحديث من أسباب المحبة والتَّآلف.",
+    "إذا كانوا متكافئين متساويين فيما ذُكِرَ، فخَيْرُهُم الذي يبدأ بالسلام.",
+    "كمال هذه الشريعة في بيان جميع ما يحتاجه الناس.",
+    "تعليم آداب السلام وإعطاء كل ذي حق حقه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4243",
+   "sentences": [
+    "ஹதீஸில் வந்துள்ளபடி ஸலாம் கூறுவது விரும்பத்தக்கதாகும்; நடந்து செல்பவர் வாகனத்தில் செல்பவருக்கும், குறிப்பிடப்பட்ட அது போன்றவையும் ஸலாம் கூறினால் அது ஆகுமானதே; எனினும் அது மிகச் சிறந்ததற்கும் முதன்மையானதற்கும் மாற்றமானதாகும்.",
+    "ஹதீஸில் வந்துள்ள முறையில் ஸலாமைப் பரப்புவது அன்பு மற்றும் இணக்கத்திற்கான காரணங்களில் ஒன்றாகும்.",
+    "குறிப்பிடப்பட்டவற்றில் அவர்கள் சமமானவர்களாக இருந்தால், அவர்களில் சிறந்தவர் ஸலாமைக் கொண்டு ஆரம்பிப்பவரே.",
+    "மக்களுக்குத் தேவையான அனைத்தையும் தெளிவுபடுத்துவதில் இந்த ஷரீஅத்தின் பரிபூரணம்.",
+    "ஸலாமின் ஒழுங்குகளைக் கற்பித்தல், உரிமையுடைய ஒவ்வொருவருக்கும் அவருடைய உரிமையை வழங்குதல்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "ஹதீஸில் வந்துள்ளபடி ஸலாம் கூறுவது விரும்பத்தக்கதாகும்; நடந்து செல்பவர் வாகனத்தில் செல்பவருக்கும், குறிப்பிடப்பட்ட அது போன்றவையும் ஸலாம் கூறினால் அது ஆகுமானதே; எனினும் அது மிகச் சிறந்ததற்கும் முதன்மையானதற்கும் மாற்றமானதாகும்.",
+    "ஹதீஸில் வந்துள்ள முறையில் ஸலாமைப் பரப்புவது அன்பு மற்றும் இணக்கத்திற்கான காரணங்களில் ஒன்றாகும்.",
+    "குறிப்பிடப்பட்டவற்றில் அவர்கள் சமமானவர்களாக இருந்தால், அவர்களில் சிறந்தவர் ஸலாமைக் கொண்டு ஆரம்பிப்பவரே.",
+    "மக்களுக்குத் தேவையான அனைத்தையும் தெளிவுபடுத்துவதில் இந்த ஷரீஅத்தின் பரிபூரணம்.",
+    "ஸலாமின் ஒழுங்குகளைக் கற்பித்தல், உரிமையுடைய ஒவ்வொருவருக்கும் அவருடைய உரிமையை வழங்குதல்."
+   ],
+   "backSentences": [
+    "It is recommended to greet according to what the hadith brought; if the walker greets the rider, and the like of what was mentioned, it is permissible, but it is contrary to what is preferable and better.",
+    "Spreading the salam in the manner that came in the hadith is among the causes of love and harmony.",
+    "If they are equal and alike in what was mentioned, the best of them is the one who begins with the salam.",
+    "The perfection of this Shari'ah in explaining all that people need.",
+    "Teaching the etiquette of salam and giving everyone who has a right his right."
+   ],
+   "backTranslation": "It is recommended to greet according to what the hadith brought; if the walker greets the rider, and the like of what was mentioned, it is permissible, but it is contrary to what is preferable and better. Spreading the salam in the manner that came in the hadith is among the causes of love and harmony. If they are equal and alike in what was mentioned, the best of them is the one who begins with the salam. The perfection of this Shari'ah in explaining all that people need. Teaching the etiquette of salam and giving everyone who has a right his right.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4244:sharh",
+   "hadith": "4244",
+   "field": "sharh",
+   "ar": "يذكر النعمان بن بشير رضي الله عنهما الناس ما هم فيه من نعمة، وأنهم ما زالوا في طعام وشراب مقدار ما شاءوا، ثم أخبر عن حال النبي صلى الله عليه وسلم وأنه ما كان يجد من التمر الرديء ما يملأ به بطنه من الجوع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4244",
+   "sentences": [
+    "நுஃமான் இப்னு பஷீர் ரழியல்லாஹு அன்ஹுமா அவர்கள், மக்கள் இருக்கும் அருட்கொடையையும், அவர்கள் விரும்பிய அளவு உணவிலும் பானத்திலும் தொடர்ந்து இருக்கின்றனர் என்பதையும் அவர்களுக்கு நினைவூட்டுகிறார்கள்; பிறகு நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் நிலையைப் பற்றியும், பசியினால் தம் வயிற்றை நிரப்பும் அளவுக்குத் தரம் குறைந்த பேரீச்சம் பழம் கூட அவர்களுக்குக் கிடைக்கவில்லை என்பதைப் பற்றியும் அறிவித்தார்கள்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "நுஃமான் இப்னு பஷீர் ரழியல்லாஹு அன்ஹுமா அவர்கள், மக்கள் இருக்கும் அருட்கொடையையும், அவர்கள் விரும்பிய அளவு உணவிலும் பானத்திலும் தொடர்ந்து இருக்கின்றனர் என்பதையும் அவர்களுக்கு நினைவூட்டுகிறார்கள்; பிறகு நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் நிலையைப் பற்றியும், பசியினால் தம் வயிற்றை நிரப்பும் அளவுக்குத் தரம் குறைந்த பேரீச்சம் பழம் கூட அவர்களுக்குக் கிடைக்கவில்லை என்பதைப் பற்றியும் அறிவித்தார்கள்.",
+   "backSentences": [
+    "An-Nu'man ibn Bashir, may Allah be pleased with them both, reminds the people of the blessing they are in, and that they are still in food and drink as much as they wish; then he told about the state of the Prophet, may Allah's peace and blessings be upon him, and that he would not find even poor-quality dates enough to fill his stomach from hunger."
+   ],
+   "backTranslation": "An-Nu'man ibn Bashir, may Allah be pleased with them both, reminds the people of the blessing they are in, and that they are still in food and drink as much as they wish; then he told about the state of the Prophet, may Allah's peace and blessings be upon him, and that he would not find even poor-quality dates enough to fill his stomach from hunger.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4244:benefits",
+   "hadith": "4244",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه حال النبي عليه الصلاة والسلام من الزهد.",
+    "الحث على الزهد في الدنيا والتقلل منها والاقتداء بالنبي صلى الله عليه وسلم.",
+    "تذكير الناس بالنعم التي هم فيها والحث على شكر الله عليها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4244",
+   "sentences": [
+    "நபி அலைஹிஸ்ஸலாத்து வஸ்ஸலாம் அவர்கள் இருந்த பற்றற்ற நிலையைத் தெளிவுபடுத்துதல்.",
+    "இவ்வுலகில் பற்றற்று இருக்கவும், அதில் குறைத்துக்கொள்ளவும், நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களைப் பின்பற்றவும் தூண்டுதல்.",
+    "மக்கள் இருக்கும் அருட்கொடைகளை அவர்களுக்கு நினைவூட்டுதல், அவற்றிற்காக அல்லாஹ்வுக்கு நன்றி செலுத்துமாறு தூண்டுதல்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "நபி அலைஹிஸ்ஸலாத்து வஸ்ஸலாம் அவர்கள் இருந்த பற்றற்ற நிலையைத் தெளிவுபடுத்துதல்.",
+    "இவ்வுலகில் பற்றற்று இருக்கவும், அதில் குறைத்துக்கொள்ளவும், நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களைப் பின்பற்றவும் தூண்டுதல்.",
+    "மக்கள் இருக்கும் அருட்கொடைகளை அவர்களுக்கு நினைவூட்டுதல், அவற்றிற்காக அல்லாஹ்வுக்கு நன்றி செலுத்துமாறு தூண்டுதல்."
+   ],
+   "backSentences": [
+    "Explaining the state of renunciation the Prophet, peace and blessings be upon him, was in.",
+    "Urging renunciation of this world and taking little of it, and following the example of the Prophet, may Allah's peace and blessings be upon him.",
+    "Reminding people of the blessings they are in, and urging them to thank Allah for them."
+   ],
+   "backTranslation": "Explaining the state of renunciation the Prophet, peace and blessings be upon him, was in. Urging renunciation of this world and taking little of it, and following the example of the Prophet, may Allah's peace and blessings be upon him. Reminding people of the blessings they are in, and urging them to thank Allah for them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is part of the formula «عليه الصلاة والسلام» (peace and blessings be upon him), not the prayer: rendered «அலைஹிஸ்ஸலாத்து வஸ்ஸலாம்»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4245:sharh",
+   "hadith": "4245",
+   "field": "sharh",
+   "ar": "قال أبو مسعود رضي الله عنه لما نزلت آية الصدقة: يعني الآية التي فيها الحث على الصدقة قال الحافظ: كأنه يشير إلى قوله تعالى : (خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا) جعل الصحابة رضي الله عنهم يبادرون ويسارعون في بذل الصدقات إلى رسول الله صلى الله عليه وسلم ، كل واحد يحمل بقدرته من الصدقة إلى رسول الله صلى الله عليه وسلم ، فجاء رجل بصدقة كثيرة، وجاء رجل بصدقة قليلة، فكان المنافقون إذا جاء الرجل بالصدقة الكثيرة؛ قالوا: هذا مُراءٍ، ما قصد به وجه الله، وإذا جاء الرجل بالصدقة القليلة؛ قالوا: إن الله غني عنه، وجاء رجل بصاع، قالوا: إن الله غني عن صاعك هذا.\nفأنزل الله عز وجل : (الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم) أي: يعيبون المتطوعين المتصدقين، والذين لا يجدون إلا جهدهم، فهم يلمزون هؤلاء وهؤلاء، (فيسخرون منهم سخر الله منهم ولهم عذاب أليم)، فهم سخروا بالمؤمنين؛ فسخر الله منهم، والعياذ بالله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4245",
+   "sentences": [
+    "அபூ மஸ்ஊத் ரழியல்லாஹு அன்ஹு அவர்கள் «لما نزلت آية الصدقة» என்று கூறினார்கள்: அதாவது தர்மம் செய்யத் தூண்டும் வசனம்; அல்ஹாஃபிழ் கூறினார்: உயர்ந்தவனான அல்லாஹ்வின் இந்தக் கூற்றை அவர் சுட்டிக்காட்டுவது போல் உள்ளது: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; நபித்தோழர்கள் ரழியல்லாஹு அன்ஹும் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் தர்மங்களை வழங்குவதில் விரைந்து போட்டியிடலானார்கள்; ஒவ்வொருவரும் தம் சக்திக்கேற்ப தர்மத்தைச் சுமந்துகொண்டு அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் வந்தார்; ஒருவர் அதிகமான தர்மத்துடன் வந்தார், இன்னொருவர் குறைவான தர்மத்துடன் வந்தார்; நயவஞ்சகர்கள், ஒருவர் அதிகமான தர்மத்துடன் வந்தால்;",
+    "நயவஞ்சகர்கள் கூறுவார்கள்: «هذا مُراءٍ», இதன் மூலம் அவர் அல்லாஹ்வின் திருமுகத்தை நாடவில்லை; ஒருவர் குறைவான தர்மத்துடன் வந்தால்;",
+    "அவர்கள் கூறுவார்கள்: அல்லாஹ் அதைவிட்டும் தேவையற்றவன்; ஒருவர் ஒரு ஸாஉ உடன் வந்தார், அவர்கள் கூறினார்கள்: «إن الله غني عن صاعك هذا».",
+    "அப்போது அல்லாஹ் அஸ்ஸ வஜல்ல இறக்கினான்: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», அதாவது: தாமாக முன்வந்து தர்மம் செய்பவர்களையும், தங்கள் உழைப்பைத் தவிர வேறு எதையும் பெறாதவர்களையும் அவர்கள் குறை கூறுகிறார்கள்; இவர்களையும் அவர்களையும் அவர்கள் குறை கூறுகிறார்கள், (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]; அவர்கள் முஃமின்களைப் பரிகாசம் செய்தனர்;",
+    "ஆகவே அல்லாஹ்வும் அவர்களைப் பரிகாசம் செய்தான்; அல்லாஹ்விடம் பாதுகாப்புத் தேடுகிறோம்."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "அபூ மஸ்ஊத் ரழியல்லாஹு அன்ஹு அவர்கள் «لما نزلت آية الصدقة» என்று கூறினார்கள்: அதாவது தர்மம் செய்யத் தூண்டும் வசனம்; அல்ஹாஃபிழ் கூறினார்: உயர்ந்தவனான அல்லாஹ்வின் இந்தக் கூற்றை அவர் சுட்டிக்காட்டுவது போல் உள்ளது: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; நபித்தோழர்கள் ரழியல்லாஹு அன்ஹும் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் தர்மங்களை வழங்குவதில் விரைந்து போட்டியிடலானார்கள்; ஒவ்வொருவரும் தம் சக்திக்கேற்ப தர்மத்தைச் சுமந்துகொண்டு அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் வந்தார்; ஒருவர் அதிகமான தர்மத்துடன் வந்தார், இன்னொருவர் குறைவான தர்மத்துடன் வந்தார்; நயவஞ்சகர்கள், ஒருவர் அதிகமான தர்மத்துடன் வந்தால்; நயவஞ்சகர்கள் கூறுவார்கள்: «هذا مُراءٍ», இதன் மூலம் அவர் அல்லாஹ்வின் திருமுகத்தை நாடவில்லை; ஒருவர் குறைவான தர்மத்துடன் வந்தால்; அவர்கள் கூறுவார்கள்: அல்லாஹ் அதைவிட்டும் தேவையற்றவன்; ஒருவர் ஒரு ஸாஉ உடன் வந்தார், அவர்கள் கூறினார்கள்: «إن الله غني عن صاعك هذا».\n\nஅப்போது அல்லாஹ் அஸ்ஸ வஜல்ல இறக்கினான்: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», அதாவது: தாமாக முன்வந்து தர்மம் செய்பவர்களையும், தங்கள் உழைப்பைத் தவிர வேறு எதையும் பெறாதவர்களையும் அவர்கள் குறை கூறுகிறார்கள்; இவர்களையும் அவர்களையும் அவர்கள் குறை கூறுகிறார்கள், (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]; அவர்கள் முஃமின்களைப் பரிகாசம் செய்தனர்; ஆகவே அல்லாஹ்வும் அவர்களைப் பரிகாசம் செய்தான்; அல்லாஹ்விடம் பாதுகாப்புத் தேடுகிறோம்.",
+   "backSentences": [
+    "Abu Mas'ud, may Allah be pleased with him, said «لما نزلت آية الصدقة»: meaning the ayah in which there is urging to charity; al-Hafiz said: as though he is pointing to the saying of the Exalted: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; the Companions, may Allah be pleased with them, began to hasten and hurry in giving charities to the Messenger of Allah, may Allah's peace and blessings be upon him, each one carrying charity according to his ability to the Messenger of Allah, may Allah's peace and blessings be upon him; a man came with a large charity, and another man came with a small charity; and the hypocrites, when a man came with a large charity;",
+    "would say: «هذا مُراءٍ», he did not intend the Face of Allah by it; and when a man came with a small charity;",
+    "they would say: Allah is free of need of it; and a man came with one sa', and they said: «إن الله غني عن صاعك هذا».",
+    "Then Allah, Mighty and Majestic, sent down: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», that is: they find fault with those who give charity voluntarily, and with those who find nothing but their utmost effort; they find fault with these and those, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]; they mocked the believers;",
+    "so Allah mocked them; we seek refuge with Allah."
+   ],
+   "backTranslation": "Abu Mas'ud, may Allah be pleased with him, said «لما نزلت آية الصدقة»: meaning the ayah in which there is urging to charity; al-Hafiz said: as though he is pointing to the saying of the Exalted: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; the Companions, may Allah be pleased with them, began to hasten and hurry in giving charities to the Messenger of Allah, may Allah's peace and blessings be upon him, each one carrying charity according to his ability to the Messenger of Allah, may Allah's peace and blessings be upon him; a man came with a large charity, and another man came with a small charity; and the hypocrites, when a man came with a large charity; would say: «هذا مُراءٍ», he did not intend the Face of Allah by it; and when a man came with a small charity; they would say: Allah is free of need of it; and a man came with one sa', and they said: «إن الله غني عن صاعك هذا». Then Allah, Mighty and Majestic, sent down: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», that is: they find fault with those who give charity voluntarily, and with those who find nothing but their utmost effort; they find fault with these and those, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]; they mocked the believers; so Allah mocked them; we seek refuge with Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لما نزلت آية الصدقة",
+    "هذا مُراءٍ",
+    "إن الله غني عن صاعك هذا",
+    "الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا",
+     "sura": 9,
+     "aya": 103,
+     "whole": false,
+     "translit": "khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā"
+    },
+    {
+     "ar": "فيسخرون منهم سخر الله منهم ولهم عذاب أليم",
+     "sura": 9,
+     "aya": 79,
+     "whole": false,
+     "translit": "fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "لما نزلت آية الصدقة",
+     "why": "sentence"
+    },
+    {
+     "ar": "هذا مُراءٍ",
+     "why": "speech"
+    },
+    {
+     "ar": "إن الله غني عن صاعك هذا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4245:benefits",
+   "hadith": "4245",
+   "field": "benefits",
+   "ar": [
+    "مسارعة الصحابة إلى فعل الطاعات، ومجاهدة أنفسهم على ذلك مع قلة ما في أيديهم.",
+    "على المسلم أن يعمل ويخلص عمله لله، ولا يلتفت بعد ذلك إلى المُثَبِّطِين.",
+    "الحث على الصدقة ولو بالشيء اليسير.",
+    "عدم احتقار المعروف وإن كان قليلًا.",
+    "على الإنسان أن يطيع ربه قدر استطاعته، ويتصدق بما يقدر عليه وإن قل، وعليه ألا يلتفت إلى الآخرين من المنافقين وأصحاب الدعايات السيئة.",
+    "فيه ضيق أحوال بعض الصحابة -رضي الله عنهم-.",
+    "مُدافعة الله -عزو جل- للمؤمنين.",
+    "شِدَّة عداوة المنافقين للمؤمنين."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4245",
+   "sentences": [
+    "தங்கள் கைகளில் குறைவாக இருந்தபோதிலும் வழிபாடுகளைச் செய்வதில் நபித்தோழர்கள் விரைந்ததும், அதற்காகத் தங்களுடன் போராடியதும்.",
+    "முஸ்லிம் செயல்பட்டு, தன் செயலை அல்லாஹ்வுக்காகத் தூய்மையாக்க வேண்டும்; அதன் பிறகு ஊக்கம் குலைப்பவர்களைப் பொருட்படுத்தக் கூடாது.",
+    "சிறிய பொருளைக் கொண்டேனும் தர்மம் செய்யத் தூண்டுதல்.",
+    "நன்மை குறைவாக இருந்தாலும் அதை அற்பமாகக் கருதாமை.",
+    "மனிதர் தன் சக்திக்கேற்ப தன் இறைவனுக்குக் கீழ்ப்படிந்து, குறைவாக இருந்தாலும் தன்னால் இயன்றதைத் தர்மம் செய்ய வேண்டும்; நயவஞ்சகர்களிலும் தீய பிரச்சாரம் செய்பவர்களிலும் உள்ள மற்றவர்களைப் பொருட்படுத்தக் கூடாது.",
+    "நபித்தோழர்கள் ரழியல்லாஹு அன்ஹும் சிலரின் நெருக்கடியான நிலை இதில் உள்ளது.",
+    "அல்லாஹ் அஸ்ஸ வஜல்ல முஃமின்களைத் தற்காப்பது.",
+    "முஃமின்கள் மீது நயவஞ்சகர்களுக்குள்ள பகைமையின் கடுமை."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "தங்கள் கைகளில் குறைவாக இருந்தபோதிலும் வழிபாடுகளைச் செய்வதில் நபித்தோழர்கள் விரைந்ததும், அதற்காகத் தங்களுடன் போராடியதும்.",
+    "முஸ்லிம் செயல்பட்டு, தன் செயலை அல்லாஹ்வுக்காகத் தூய்மையாக்க வேண்டும்; அதன் பிறகு ஊக்கம் குலைப்பவர்களைப் பொருட்படுத்தக் கூடாது.",
+    "சிறிய பொருளைக் கொண்டேனும் தர்மம் செய்யத் தூண்டுதல்.",
+    "நன்மை குறைவாக இருந்தாலும் அதை அற்பமாகக் கருதாமை.",
+    "மனிதர் தன் சக்திக்கேற்ப தன் இறைவனுக்குக் கீழ்ப்படிந்து, குறைவாக இருந்தாலும் தன்னால் இயன்றதைத் தர்மம் செய்ய வேண்டும்; நயவஞ்சகர்களிலும் தீய பிரச்சாரம் செய்பவர்களிலும் உள்ள மற்றவர்களைப் பொருட்படுத்தக் கூடாது.",
+    "நபித்தோழர்கள் ரழியல்லாஹு அன்ஹும் சிலரின் நெருக்கடியான நிலை இதில் உள்ளது.",
+    "அல்லாஹ் அஸ்ஸ வஜல்ல முஃமின்களைத் தற்காப்பது.",
+    "முஃமின்கள் மீது நயவஞ்சகர்களுக்குள்ள பகைமையின் கடுமை."
+   ],
+   "backSentences": [
+    "The Companions' hastening to do acts of obedience, and their striving against themselves for it despite the little in their hands.",
+    "A Muslim must work and make his work sincere for Allah, and not heed those who discourage after that.",
+    "Urging charity, even with a small thing.",
+    "Not belittling a good deed even if it is small.",
+    "A person must obey his Lord as far as he is able, and give in charity what he can even if it is little, and not heed others among the hypocrites and those who spread evil talk.",
+    "In it is the straitened state of some of the Companions, may Allah be pleased with them.",
+    "Allah's defending of the believers, Mighty and Majestic is He.",
+    "The intensity of the hypocrites' enmity towards the believers."
+   ],
+   "backTranslation": "The Companions' hastening to do acts of obedience, and their striving against themselves for it despite the little in their hands. A Muslim must work and make his work sincere for Allah, and not heed those who discourage after that. Urging charity, even with a small thing. Not belittling a good deed even if it is small. A person must obey his Lord as far as he is able, and give in charity what he can even if it is little, and not heed others among the hypocrites and those who spread evil talk. In it is the straitened state of some of the Companions, may Allah be pleased with them. Allah's defending of the believers, Mighty and Majestic is He. The intensity of the hypocrites' enmity towards the believers.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.muslim",
+    "s.ra",
+    "s.sadaqah",
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4248:sharh",
+   "hadith": "4248",
+   "field": "sharh",
+   "ar": "يؤتى يوم القيامة بأنعم أهل الدنيا وهو من أهل النار، فيغمس في جهنم، فيأتيه من حرها ولهيبها وسمومها ما ينسيه ما كان فيه من نعيم في الدنيا، عند ذلك يسأل ربه وهو أعلم بحاله، هل رأيت خيرًا قط؟ هل مر بك نعيم قط؟ فيقول: لا والله يا رب.\nوفي المقابل يؤتى بأشقى أهل الدنيا وأشدهم بؤسًا وفقرًا وحاجة وهو من أهل الجنة، فيغمس في الجنة غمسة، فينسى ما كان عليه من حال في الدنيا من النكد والشقاء والبؤس والفقر والشدة؛ لما يجد من لذة ومتعة لا توصف، عند ذلك يسأل ربه وهو أعلم بحاله، فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط؟ هل مَرَّ بك شدة قط؟ فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4248",
+   "sentences": [
+    "மறுமை நாளில், இவ்வுலக மக்களில் அதிக சுகபோகம் அனுபவித்தவர், அவர் நரகவாசிகளில் உள்ளவராக இருக்கும் நிலையில், கொண்டுவரப்பட்டு நரகத்தில் மூழ்கடிக்கப்படுவார்; அதன் வெப்பம், தீப்பிழம்பு, அனல் காற்று ஆகியவற்றிலிருந்து அவருக்கு ஏற்படுவது, இவ்வுலகில் அவர் இருந்த சுகபோகத்தை அவருக்கு மறக்கடித்துவிடும்; அப்போது அவருடைய நிலையை நன்கறிந்த அவருடைய இறைவன் அவரிடம் கேட்பான்: «هل رأيت خيرًا قط»?",
+    "மேலும்: «هل مر بك نعيم قط»?",
+    "அந்த மனிதர் கூறுவார்: «لا والله يا رب».",
+    "இதற்கு மாற்றமாக, இவ்வுலக மக்களில் மிகவும் துர்பாக்கியசாலியும், துன்பம், வறுமை, தேவை ஆகியவற்றில் அவர்களில் மிகக் கடுமையானவருமான ஒருவர், அவர் சொர்க்கவாசிகளில் உள்ளவராக இருக்கும் நிலையில், கொண்டுவரப்பட்டு சொர்க்கத்தில் ஒருமுறை மூழ்கடிக்கப்படுவார்; இவ்வுலகில் அவர் இருந்த துயரம், துர்பாக்கியம், துன்பம், வறுமை, கஷ்டம் ஆகிய நிலையை அவர் மறந்துவிடுவார்;",
+    "வர்ணிக்க முடியாத இன்பத்தையும் சுகத்தையும் அவர் காண்பதால்; அப்போது அவருடைய நிலையை நன்கறிந்த அவருடைய இறைவன் அவரிடம் கேட்பான்: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»?",
+    "மேலும்: «هل مَرَّ بك شدة قط»?",
+    "அந்த மனிதர்: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ»."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "மறுமை நாளில், இவ்வுலக மக்களில் அதிக சுகபோகம் அனுபவித்தவர், அவர் நரகவாசிகளில் உள்ளவராக இருக்கும் நிலையில், கொண்டுவரப்பட்டு நரகத்தில் மூழ்கடிக்கப்படுவார்; அதன் வெப்பம், தீப்பிழம்பு, அனல் காற்று ஆகியவற்றிலிருந்து அவருக்கு ஏற்படுவது, இவ்வுலகில் அவர் இருந்த சுகபோகத்தை அவருக்கு மறக்கடித்துவிடும்; அப்போது அவருடைய நிலையை நன்கறிந்த அவருடைய இறைவன் அவரிடம் கேட்பான்: «هل رأيت خيرًا قط»? மேலும்: «هل مر بك نعيم قط»? அந்த மனிதர் கூறுவார்: «لا والله يا رب».\n\nஇதற்கு மாற்றமாக, இவ்வுலக மக்களில் மிகவும் துர்பாக்கியசாலியும், துன்பம், வறுமை, தேவை ஆகியவற்றில் அவர்களில் மிகக் கடுமையானவருமான ஒருவர், அவர் சொர்க்கவாசிகளில் உள்ளவராக இருக்கும் நிலையில், கொண்டுவரப்பட்டு சொர்க்கத்தில் ஒருமுறை மூழ்கடிக்கப்படுவார்; இவ்வுலகில் அவர் இருந்த துயரம், துர்பாக்கியம், துன்பம், வறுமை, கஷ்டம் ஆகிய நிலையை அவர் மறந்துவிடுவார்; வர்ணிக்க முடியாத இன்பத்தையும் சுகத்தையும் அவர் காண்பதால்; அப்போது அவருடைய நிலையை நன்கறிந்த அவருடைய இறைவன் அவரிடம் கேட்பான்: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»? மேலும்: «هل مَرَّ بك شدة قط»? அந்த மனிதர்: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ».",
+   "backSentences": [
+    "On the Day of Resurrection the most favoured of the people of this world, who is of the people of the Fire, will be brought and dipped into Hell, and there will come to him of its heat, its flames and its scorching wind what makes him forget the bliss he was in in this world; then his Lord, who knows his state best, asks him: «هل رأيت خيرًا قط»?",
+    "And: «هل مر بك نعيم قط»?",
+    "The man says: «لا والله يا رب».",
+    "In contrast, the most wretched of the people of this world, the most severe of them in misery, poverty and need, who is of the people of Paradise, will be brought and dipped into Paradise once, and he forgets the state he was in in this world of hardship, wretchedness, misery, poverty and distress;",
+    "because of the indescribable delight and enjoyment he finds; then his Lord, who knows his state best, asks him: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»?",
+    "And: «هل مَرَّ بك شدة قط»?",
+    "The man: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ»."
+   ],
+   "backTranslation": "On the Day of Resurrection the most favoured of the people of this world, who is of the people of the Fire, will be brought and dipped into Hell, and there will come to him of its heat, its flames and its scorching wind what makes him forget the bliss he was in in this world; then his Lord, who knows his state best, asks him: «هل رأيت خيرًا قط»? And: «هل مر بك نعيم قط»? The man says: «لا والله يا رب». In contrast, the most wretched of the people of this world, the most severe of them in misery, poverty and need, who is of the people of Paradise, will be brought and dipped into Paradise once, and he forgets the state he was in in this world of hardship, wretchedness, misery, poverty and distress; because of the indescribable delight and enjoyment he finds; then his Lord, who knows his state best, asks him: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»? And: «هل مَرَّ بك شدة قط»? The man: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ».",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.jannah",
+    "s.nar",
+    "s.qiyamah"
+   ],
+   "keptArabic": [
+    "هل رأيت خيرًا قط",
+    "هل مر بك نعيم قط",
+    "لا والله يا رب",
+    "فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط",
+    "هل مَرَّ بك شدة قط",
+    "فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ"
+   ],
+   "keptMore": [
+    {
+     "ar": "هل رأيت خيرًا قط",
+     "why": "speech"
+    },
+    {
+     "ar": "هل مر بك نعيم قط",
+     "why": "speech"
+    },
+    {
+     "ar": "لا والله يا رب",
+     "why": "speech"
+    },
+    {
+     "ar": "هل مَرَّ بك شدة قط",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4248:benefits",
+   "hadith": "4248",
+   "field": "benefits",
+   "ar": [
+    "الترغيب في نعيم الجنة الدائم، والترهيب من عذاب النار الأليم.",
+    "البشارة لما أعده الله للعاملين خيرا والإنذار بما أعد الله للعاصين.",
+    "نعيم الآخرة ينسي شدة الدنيا وفقرها، وعذاب الآخرة ينسي نعيم الدنيا ولذاتها.",
+    "إنعام الله على أهل الفساد في الدنيا ليس دليل محبة إنما هو استدراج وتعجيل لهم بالطيبات، حتى إذا لاقوا الله لم يكن لهم في الآخرة نصيب إلا العذاب.",
+    "فيه تسلية لأهل الإيمان من الفقراء والمعدمين.",
+    "التزهيد في الدنيا والترغيب في الآخرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4248",
+   "sentences": [
+    "நிலையான சொர்க்க இன்பத்தின் மீது ஆர்வமூட்டுதல், வேதனைமிக்க நரக வேதனையைப் பற்றி அச்சமூட்டுதல்.",
+    "நன்மை செய்பவர்களுக்கு அல்லாஹ் தயார் செய்து வைத்திருப்பதைப் பற்றி நற்செய்தி கூறுதல், பாவிகளுக்கு அல்லாஹ் தயார் செய்து வைத்திருப்பதைப் பற்றி எச்சரித்தல்.",
+    "மறுமையின் இன்பம் இவ்வுலகின் கஷ்டத்தையும் அதன் வறுமையையும் மறக்கடிக்கும்; மறுமையின் வேதனை இவ்வுலகின் இன்பத்தையும் அதன் சுகங்களையும் மறக்கடிக்கும்.",
+    "இவ்வுலகில் குழப்பவாதிகளுக்கு அல்லாஹ் அருள்புரிவது அன்பின் அடையாளம் அல்ல; மாறாக அது படிப்படியாக அவர்களைப் பிடிப்பதும், நல்லவற்றை அவர்களுக்கு முற்படுத்தித் தருவதுமாகும்; இறுதியில் அவர்கள் அல்லாஹ்வைச் சந்திக்கும்போது மறுமையில் வேதனையைத் தவிர அவர்களுக்கு எந்தப் பங்கும் இருக்காது.",
+    "ஏழைகளிலும் வறியவர்களிலும் உள்ள ஈமான் கொண்டவர்களுக்கு இதில் ஆறுதல் உள்ளது.",
+    "இவ்வுலகில் பற்றற்று இருக்கச் செய்தல், மறுமையின் மீது ஆர்வமூட்டுதல்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "நிலையான சொர்க்க இன்பத்தின் மீது ஆர்வமூட்டுதல், வேதனைமிக்க நரக வேதனையைப் பற்றி அச்சமூட்டுதல்.",
+    "நன்மை செய்பவர்களுக்கு அல்லாஹ் தயார் செய்து வைத்திருப்பதைப் பற்றி நற்செய்தி கூறுதல், பாவிகளுக்கு அல்லாஹ் தயார் செய்து வைத்திருப்பதைப் பற்றி எச்சரித்தல்.",
+    "மறுமையின் இன்பம் இவ்வுலகின் கஷ்டத்தையும் அதன் வறுமையையும் மறக்கடிக்கும்; மறுமையின் வேதனை இவ்வுலகின் இன்பத்தையும் அதன் சுகங்களையும் மறக்கடிக்கும்.",
+    "இவ்வுலகில் குழப்பவாதிகளுக்கு அல்லாஹ் அருள்புரிவது அன்பின் அடையாளம் அல்ல; மாறாக அது படிப்படியாக அவர்களைப் பிடிப்பதும், நல்லவற்றை அவர்களுக்கு முற்படுத்தித் தருவதுமாகும்; இறுதியில் அவர்கள் அல்லாஹ்வைச் சந்திக்கும்போது மறுமையில் வேதனையைத் தவிர அவர்களுக்கு எந்தப் பங்கும் இருக்காது.",
+    "ஏழைகளிலும் வறியவர்களிலும் உள்ள ஈமான் கொண்டவர்களுக்கு இதில் ஆறுதல் உள்ளது.",
+    "இவ்வுலகில் பற்றற்று இருக்கச் செய்தல், மறுமையின் மீது ஆர்வமூட்டுதல்."
+   ],
+   "backSentences": [
+    "Encouraging towards the lasting bliss of Paradise, and warning against the painful punishment of the Fire.",
+    "Glad tidings of what Allah has prepared for those who do good, and a warning of what Allah has prepared for the disobedient.",
+    "The bliss of the Hereafter makes one forget the hardship and poverty of this world, and the punishment of the Hereafter makes one forget the bliss and pleasures of this world.",
+    "Allah's bestowing favours on the people of corruption in this world is not a sign of love; rather it is a gradual leading on and a hastening of good things for them, so that when they meet Allah they have no share in the Hereafter except punishment.",
+    "In it is consolation for the people of faith among the poor and the destitute.",
+    "Making one renounce this world and encouraging towards the Hereafter."
+   ],
+   "backTranslation": "Encouraging towards the lasting bliss of Paradise, and warning against the painful punishment of the Fire. Glad tidings of what Allah has prepared for those who do good, and a warning of what Allah has prepared for the disobedient. The bliss of the Hereafter makes one forget the hardship and poverty of this world, and the punishment of the Hereafter makes one forget the bliss and pleasures of this world. Allah's bestowing favours on the people of corruption in this world is not a sign of love; rather it is a gradual leading on and a hastening of good things for them, so that when they meet Allah they have no share in the Hereafter except punishment. In it is consolation for the people of faith among the poor and the destitute. Making one renounce this world and encouraging towards the Hereafter.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.iman",
+    "s.jannah",
+    "s.nar"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4252:sharh",
+   "hadith": "4252",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم يسأله أفضل الصدقة، فقال له: أن تتصدق وأنت صحيح البدن شحيح النفس، تخاف من الفقر إن طالت بك حياتك، وتطمع في الغِنى؛ ولا تؤخر الصدقة حتى إذا جاءك الموت وعلمت أنك خارج من الدنيا قلت لفلان كذا من المال صدقة أو وصية، ولفلان كذا من المال صدقة أو وصية؛ وقد كان المال لغيرك الذي يرثك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "ஒரு மனிதர் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் வந்து சிறந்த தர்மத்தைப் பற்றிக் கேட்டார்; அதற்கு நபியவர்கள் அவரிடம் கூறினார்கள்: நீர் உடல் ஆரோக்கியத்துடனும், உள்ளத்தில் கஞ்சத்தனத்துடனும் இருக்கும் நிலையில், உமது வாழ்நாள் நீண்டால் வறுமை ஏற்படுமோ என அஞ்சியும், செல்வத்தை ஆசைப்பட்டும் இருக்கும்போது தர்மம் செய்வதாகும்;",
+    "மரணம் உம்மிடம் வந்து, நீர் இவ்வுலகை விட்டுச் செல்கிறீர் என்பதை அறிந்துகொண்டு, இன்னாருக்கு இவ்வளவு செல்வம் தர்மம் அல்லது மரண சாசனம், இன்னாருக்கு இவ்வளவு செல்வம் தர்மம் அல்லது மரண சாசனம் என்று நீர் கூறும் வரை தர்மத்தைத் தாமதப்படுத்தாதீர்;",
+    "அப்போது அந்தச் செல்வம் உமக்கு வாரிசாகும் மற்றவருக்கு உரியதாகிவிட்டிருக்கும்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ஒரு மனிதர் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் வந்து சிறந்த தர்மத்தைப் பற்றிக் கேட்டார்; அதற்கு நபியவர்கள் அவரிடம் கூறினார்கள்: நீர் உடல் ஆரோக்கியத்துடனும், உள்ளத்தில் கஞ்சத்தனத்துடனும் இருக்கும் நிலையில், உமது வாழ்நாள் நீண்டால் வறுமை ஏற்படுமோ என அஞ்சியும், செல்வத்தை ஆசைப்பட்டும் இருக்கும்போது தர்மம் செய்வதாகும்; மரணம் உம்மிடம் வந்து, நீர் இவ்வுலகை விட்டுச் செல்கிறீர் என்பதை அறிந்துகொண்டு, இன்னாருக்கு இவ்வளவு செல்வம் தர்மம் அல்லது மரண சாசனம், இன்னாருக்கு இவ்வளவு செல்வம் தர்மம் அல்லது மரண சாசனம் என்று நீர் கூறும் வரை தர்மத்தைத் தாமதப்படுத்தாதீர்; அப்போது அந்தச் செல்வம் உமக்கு வாரிசாகும் மற்றவருக்கு உரியதாகிவிட்டிருக்கும்.",
+   "backSentences": [
+    "A man came to the Prophet, may Allah's peace and blessings be upon him, asking him about the best charity, and he said to him: that you give charity while you are healthy in body and stingy in soul, fearing poverty if your life is long, and longing for wealth;",
+    "and do not delay charity until, when death comes to you and you know that you are leaving this world, you say: to so-and-so such an amount of wealth as charity or bequest, and to so-and-so such an amount of wealth as charity or bequest;",
+    "when the wealth has already become another's, the one who inherits from you."
+   ],
+   "backTranslation": "A man came to the Prophet, may Allah's peace and blessings be upon him, asking him about the best charity, and he said to him: that you give charity while you are healthy in body and stingy in soul, fearing poverty if your life is long, and longing for wealth; and do not delay charity until, when death comes to you and you know that you are leaving this world, you say: to so-and-so such an amount of wealth as charity or bequest, and to so-and-so such an amount of wealth as charity or bequest; when the wealth has already become another's, the one who inherits from you.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.nabi",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4252:benefits",
+   "hadith": "4252",
+   "field": "benefits",
+   "ar": [
+    "صدقة الصحة أفضل من صدقة المرض؛ لأن الشح غالب على الإنسان في حال الصحة، فإذا سمح بها وتصدق دل ذلك على صدق نيته وعظيم محبته لله -تعالى-.",
+    "الترغيب في المسارعة إلى الخيرات، وأداء الصدقات قبل نزول بوادر الموت بالإنسان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "நோயின்போது செய்யும் தர்மத்தைவிட ஆரோக்கியத்தின்போது செய்யும் தர்மம் சிறந்தது;",
+    "ஏனெனில் ஆரோக்கியமான நிலையில் கஞ்சத்தனம் மனிதரை மிகைத்திருக்கும்; அப்போது அவர் தாராளமாகத் தர்மம் செய்தால், அது அவருடைய எண்ணத்தின் உண்மையையும், உயர்ந்தவனான அல்லாஹ்வின் மீது அவர் கொண்டுள்ள அன்பின் மகத்துவத்தையும் காட்டுகிறது.",
+    "நன்மைகளின் பக்கம் விரைந்து செல்லவும், மரணத்தின் அறிகுறிகள் மனிதருக்கு இறங்குவதற்கு முன் தர்மங்களை நிறைவேற்றவும் ஆர்வமூட்டுதல்."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "நோயின்போது செய்யும் தர்மத்தைவிட ஆரோக்கியத்தின்போது செய்யும் தர்மம் சிறந்தது; ஏனெனில் ஆரோக்கியமான நிலையில் கஞ்சத்தனம் மனிதரை மிகைத்திருக்கும்; அப்போது அவர் தாராளமாகத் தர்மம் செய்தால், அது அவருடைய எண்ணத்தின் உண்மையையும், உயர்ந்தவனான அல்லாஹ்வின் மீது அவர் கொண்டுள்ள அன்பின் மகத்துவத்தையும் காட்டுகிறது.",
+    "நன்மைகளின் பக்கம் விரைந்து செல்லவும், மரணத்தின் அறிகுறிகள் மனிதருக்கு இறங்குவதற்கு முன் தர்மங்களை நிறைவேற்றவும் ஆர்வமூட்டுதல்."
+   ],
+   "backSentences": [
+    "Charity in health is better than charity in illness;",
+    "because stinginess dominates a person in the state of health, so if he is generous with it and gives charity, that shows the truthfulness of his intention and the greatness of his love for Allah, the Exalted.",
+    "Encouraging hastening to good deeds, and paying charities before the first signs of death come upon a person."
+   ],
+   "backTranslation": "Charity in health is better than charity in illness; because stinginess dominates a person in the state of health, so if he is generous with it and gives charity, that shows the truthfulness of his intention and the greatness of his love for Allah, the Exalted. Encouraging hastening to good deeds, and paying charities before the first signs of death come upon a person.",
+   "glossaryTerms": [
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4290:sharh",
+   "hadith": "4290",
+   "field": "sharh",
+   "ar": "كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة مزارع، وكان له بستان في قبلة المسجد فيه ماء طيب، وكان النبي صلى الله عليه وسلم يأتيه ويشرب منه، فلما نزل قوله تعالى : (لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ) بادر رضي الله عنه وسابق وسارع وجاء إلى النبي صلى الله عليه وسلم وقال: يا رسول الله، إن الله تعالى أنزل قوله: (لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ) وإن أحب أموالي إلي بيرحاء -وهذا اسم ذلك البستان- وإني جعلتها بين يديك صدقة لله ورسوله؛ فقال النبي صلى الله عليه وسلم متعجبًا: بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك. ففعل رضي الله عنه ، وقسمها في أقاربه وبني عمه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4290",
+   "sentences": [
+    "«كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة» விவசாய நிலங்களில்; பள்ளிவாசலின் கிப்லா திசையில் நல்ல தண்ணீர் உள்ள ஒரு தோட்டம் அவருக்கு இருந்தது; நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அங்கு சென்று அதிலிருந்து அருந்துவார்கள்; உயர்ந்தவனான அல்லாஹ்வின் கூற்று: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ» இறங்கியபோது அவர் ரழியல்லாஹு அன்ஹு விரைந்து, போட்டியிட்டு, துரிதமாக நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் வந்து «وقال: يا رسول الله، إن الله تعالى أنزل» அவனது கூற்றை: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», «أحب أموالي إلي بيرحاء», இது அந்தத் தோட்டத்தின் பெயர்; நான் அதை அல்லாஹ்வுக்கும் அவனுடைய தூதர் அவர்களுக்கும் தர்மமாக உங்கள் முன் வைத்துவிட்டேன்;",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் வியப்புடன் கூறினார்கள்: «بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك».",
+    "அவர் ரழியல்லாஹு அன்ஹு அவ்வாறே செய்தார், «وقسمها في أقاربه وبني عمه»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة» விவசாய நிலங்களில்; பள்ளிவாசலின் கிப்லா திசையில் நல்ல தண்ணீர் உள்ள ஒரு தோட்டம் அவருக்கு இருந்தது; நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அங்கு சென்று அதிலிருந்து அருந்துவார்கள்; உயர்ந்தவனான அல்லாஹ்வின் கூற்று: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ» இறங்கியபோது அவர் ரழியல்லாஹு அன்ஹு விரைந்து, போட்டியிட்டு, துரிதமாக நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களிடம் வந்து «وقال: يا رسول الله، إن الله تعالى أنزل» அவனது கூற்றை: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», «أحب أموالي إلي بيرحاء», இது அந்தத் தோட்டத்தின் பெயர்; நான் அதை அல்லாஹ்வுக்கும் அவனுடைய தூதர் அவர்களுக்கும் தர்மமாக உங்கள் முன் வைத்துவிட்டேன்; நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் வியப்புடன் கூறினார்கள்: «بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك». அவர் ரழியல்லாஹு அன்ஹு அவ்வாறே செய்தார், «وقسمها في أقاربه وبني عمه».",
+   "backSentences": [
+    "«كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة» in farms, and he had an orchard towards the qiblah of the mosque with good water in it, and the Prophet, may Allah's peace and blessings be upon him, used to come to it and drink from it; when His saying, the Exalted, was revealed: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», he, may Allah be pleased with him, hastened, raced and hurried and came to the Prophet, may Allah's peace and blessings be upon him, «وقال: يا رسول الله، إن الله تعالى أنزل» His saying: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», and «أحب أموالي إلي بيرحاء», and this is the name of that orchard, and I have placed it before you as charity for Allah and His Messenger;",
+    "The Prophet, may Allah's peace and blessings be upon him, said in wonder: «بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك».",
+    "So he did, may Allah be pleased with him, «وقسمها في أقاربه وبني عمه»."
+   ],
+   "backTranslation": "«كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة» in farms, and he had an orchard towards the qiblah of the mosque with good water in it, and the Prophet, may Allah's peace and blessings be upon him, used to come to it and drink from it; when His saying, the Exalted, was revealed: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», he, may Allah be pleased with him, hastened, raced and hurried and came to the Prophet, may Allah's peace and blessings be upon him, «وقال: يا رسول الله، إن الله تعالى أنزل» His saying: «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ», and «أحب أموالي إلي بيرحاء», and this is the name of that orchard, and I have placed it before you as charity for Allah and His Messenger; The Prophet, may Allah's peace and blessings be upon him, said in wonder: «بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك». So he did, may Allah be pleased with him, «وقسمها في أقاربه وبني عمه».",
+   "glossaryTerms": [
+    "s.masjid",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "كان أبو طلحة رضي الله عنه أكثر الأنصار بالمدينة",
+    "لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ",
+    "وقال: يا رسول الله، إن الله تعالى أنزل",
+    "أحب أموالي إلي بيرحاء",
+    "بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك",
+    "وقسمها في أقاربه وبني عمه"
+   ],
+   "keptMore": [
+    {
+     "ar": "أحب أموالي إلي بيرحاء",
+     "why": "speech"
+    },
+    {
+     "ar": "بخ بخ ذاك مال رابح، ذاك مال رابح، أرى أن تجعلها في أقاربك",
+     "why": "speech"
+    },
+    {
+     "ar": "وقسمها في أقاربه وبني عمه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4291:sharh",
+   "hadith": "4291",
+   "field": "sharh",
+   "ar": "جعل الله -تبارك وتعالى- الرحمة مائة جزء، فأنزل رحمة في الدنيا وأمسك تسعة وتسعين ليوم القيامة، فمن هذه الرحمة الواحدة يتراحم الخلائق جميعهم من الإنس والجن والبهائم والهوام؛ حتى إن الفرس المعروفة بالخفة والتنقل تتجنب أن يصل الضرر إلى ولدها، فترفع حافرها مخافة أن تصيبه، وبها تعطف الوحش على ولدها، وأخر الله -تبارك وتعالى- تسعة وتسعين رحمة ليرحم بها عباده يوم القيامة.\nالحديث الثاني:\nإن الله -تبارك وتعالى- يوم خلق السموات والأرض خلق مائة رحمة، كل رحمة تملأ ما بين السماء والأرض، فجعل في الدنيا واحدة، تعطف بها الوالدة على ولدها، ويتعاطف بها الحيوانات والطير بعضها على بعض، ثم في يوم القيامة يكملها الله رب العالمين بالتسعة والتسعين، فإذا كان ما يحصل للإنسان من عظيم نعم الله عز وجل عليه في هذه الدار المبنية على الأكدار بسبب رحمة واحدة، فكيف الظن بمائة رحمة في الدار الآخرة دار القرار والجزاء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4291",
+   "sentences": [
+    "அல்லாஹ் தபாரக வதஆலா கருணையை நூறு பாகங்களாக ஆக்கினான்; ஒரு கருணையை இவ்வுலகில் இறக்கினான், தொண்ணூற்றொன்பதை மறுமை நாளுக்காக வைத்துக்கொண்டான்; இந்த ஒரு கருணையிலிருந்தே மனிதர்கள், ஜின்கள், கால்நடைகள், ஊர்வன ஆகிய படைப்புகள் அனைத்தும் ஒன்றுக்கொன்று கருணை காட்டுகின்றன;",
+    "எந்த அளவுக்கென்றால் இலேசான தன்மைக்கும் நகர்வுக்கும் பெயர்பெற்ற குதிரை கூட தன் குட்டிக்குத் தீங்கு ஏற்படுவதைத் தவிர்க்கிறது, அதைத் தாக்கிவிடுமோ என்ற அச்சத்தில் தன் குளம்பை உயர்த்துகிறது; «وبها تعطف الوحش على ولدها، وأخر الله» தபாரக வதஆலா மறுமை நாளில் தன் அடியார்களுக்குக் கருணை காட்டுவதற்காகத் தொண்ணூற்றொன்பது கருணைகளை.",
+    "இரண்டாவது ஹதீஸ்:",
+    "அல்லாஹ் தபாரக வதஆலா «يوم خلق السموات والأرض» «مائة رحمة، كل رحمة» படைத்தான்; அது வானத்திற்கும் பூமிக்கும் இடையிலுள்ளதை நிரப்பும்; அதில் ஒன்றை இவ்வுலகில் வைத்தான், அதைக் கொண்டு தாய் தன் பிள்ளை மீது இரக்கம் காட்டுகிறாள், விலங்குகளும் பறவைகளும் ஒன்றுக்கொன்று இரக்கம் காட்டுகின்றன; பிறகு மறுமை நாளில் அகிலங்களின் இறைவனான அல்லாஹ் தொண்ணூற்றொன்பதைக் கொண்டு அதைப் பூர்த்தியாக்குவான்; சிரமங்களின் மீது கட்டப்பட்ட இந்த இல்லத்தில் அல்லாஹ் அஸ்ஸ வஜல்லவின் மகத்தான அருட்கொடைகளிலிருந்து மனிதருக்குக் கிடைப்பது ஒரு கருணையின் காரணமாக என்றால், நிலைத்திருக்கும் மற்றும் கூலி வழங்கப்படும் இல்லமான மறுமை இல்லத்தில் நூறு கருணைகளைப் பற்றி என்ன எண்ணுவது?"
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "அல்லாஹ் தபாரக வதஆலா கருணையை நூறு பாகங்களாக ஆக்கினான்; ஒரு கருணையை இவ்வுலகில் இறக்கினான், தொண்ணூற்றொன்பதை மறுமை நாளுக்காக வைத்துக்கொண்டான்; இந்த ஒரு கருணையிலிருந்தே மனிதர்கள், ஜின்கள், கால்நடைகள், ஊர்வன ஆகிய படைப்புகள் அனைத்தும் ஒன்றுக்கொன்று கருணை காட்டுகின்றன; எந்த அளவுக்கென்றால் இலேசான தன்மைக்கும் நகர்வுக்கும் பெயர்பெற்ற குதிரை கூட தன் குட்டிக்குத் தீங்கு ஏற்படுவதைத் தவிர்க்கிறது, அதைத் தாக்கிவிடுமோ என்ற அச்சத்தில் தன் குளம்பை உயர்த்துகிறது; «وبها تعطف الوحش على ولدها، وأخر الله» தபாரக வதஆலா மறுமை நாளில் தன் அடியார்களுக்குக் கருணை காட்டுவதற்காகத் தொண்ணூற்றொன்பது கருணைகளை.\n\nஇரண்டாவது ஹதீஸ்:\n\nஅல்லாஹ் தபாரக வதஆலா «يوم خلق السموات والأرض» «مائة رحمة، كل رحمة» படைத்தான்; அது வானத்திற்கும் பூமிக்கும் இடையிலுள்ளதை நிரப்பும்; அதில் ஒன்றை இவ்வுலகில் வைத்தான், அதைக் கொண்டு தாய் தன் பிள்ளை மீது இரக்கம் காட்டுகிறாள், விலங்குகளும் பறவைகளும் ஒன்றுக்கொன்று இரக்கம் காட்டுகின்றன; பிறகு மறுமை நாளில் அகிலங்களின் இறைவனான அல்லாஹ் தொண்ணூற்றொன்பதைக் கொண்டு அதைப் பூர்த்தியாக்குவான்; சிரமங்களின் மீது கட்டப்பட்ட இந்த இல்லத்தில் அல்லாஹ் அஸ்ஸ வஜல்லவின் மகத்தான அருட்கொடைகளிலிருந்து மனிதருக்குக் கிடைப்பது ஒரு கருணையின் காரணமாக என்றால், நிலைத்திருக்கும் மற்றும் கூலி வழங்கப்படும் இல்லமான மறுமை இல்லத்தில் நூறு கருணைகளைப் பற்றி என்ன எண்ணுவது?",
+   "backSentences": [
+    "Allah, Blessed and Exalted, made mercy a hundred parts; He sent down one mercy in this world and held back ninety-nine for the Day of Resurrection; from this one mercy all creatures show mercy to one another, of mankind, jinn, beasts and creeping creatures;",
+    "so that even the horse, known for its lightness and movement, keeps harm from reaching its young and lifts its hoof for fear of hurting it; «وبها تعطف الوحش على ولدها، وأخر الله», Blessed and Exalted, ninety-nine mercies with which to show mercy to His servants on the Day of Resurrection.",
+    "The second hadith:",
+    "Allah, Blessed and Exalted, «يوم خلق السموات والأرض» created «مائة رحمة، كل رحمة» filling what is between the heaven and the earth; He placed one in this world, by which the mother is tender to her child, and animals and birds are tender to one another; then on the Day of Resurrection Allah, Lord of the worlds, completes it with the ninety-nine; so if what a person obtains of the great blessings of Allah, Mighty and Majestic, in this abode built on troubles is due to one mercy, then what of a hundred mercies in the abode of the Hereafter, the abode of permanence and recompense."
+   ],
+   "backTranslation": "Allah, Blessed and Exalted, made mercy a hundred parts; He sent down one mercy in this world and held back ninety-nine for the Day of Resurrection; from this one mercy all creatures show mercy to one another, of mankind, jinn, beasts and creeping creatures; so that even the horse, known for its lightness and movement, keeps harm from reaching its young and lifts its hoof for fear of hurting it; «وبها تعطف الوحش على ولدها، وأخر الله», Blessed and Exalted, ninety-nine mercies with which to show mercy to His servants on the Day of Resurrection. The second hadith: Allah, Blessed and Exalted, «يوم خلق السموات والأرض» created «مائة رحمة، كل رحمة» filling what is between the heaven and the earth; He placed one in this world, by which the mother is tender to her child, and animals and birds are tender to one another; then on the Day of Resurrection Allah, Lord of the worlds, completes it with the ninety-nine; so if what a person obtains of the great blessings of Allah, Mighty and Majestic, in this abode built on troubles is due to one mercy, then what of a hundred mercies in the abode of the Hereafter, the abode of permanence and recompense.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.azza",
+    "s.dunya",
+    "s.qiyamah",
+    "s.tabaraka"
+   ],
+   "keptArabic": [
+    "وبها تعطف الوحش على ولدها، وأخر الله",
+    "يوم خلق السموات والأرض",
+    "مائة رحمة، كل رحمة"
+   ],
+   "keptMore": [
+    {
+     "ar": "يوم خلق السموات والأرض",
+     "why": "sentence"
+    },
+    {
+     "ar": "مائة رحمة، كل رحمة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4291:benefits",
+   "hadith": "4291",
+   "field": "benefits",
+   "ar": [
+    "الرحمة التي جعلها الله في قلوب عباده هي من خلقه، والخير الذي أنزله لهم هو من فضله، وكل هذا جزء مما ادخره الله لعباده المؤمنين يوم القيامة.",
+    "عظم الرجاء والبشارة للمؤمنين، فإذا كان يحصل لهم برحمة واحدة خلقها لهم في هذه الدنيا كل هذا التعاطف بينهم، وكل هذا الخير لهم، فكيف بمائة رحمة يوم القيامة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4291",
+   "sentences": [
+    "அல்லாஹ் தன் அடியார்களின் உள்ளங்களில் வைத்த கருணை அவனுடைய படைப்பில் உள்ளதாகும்; அவர்களுக்கு அவன் இறக்கிய நன்மை அவனுடைய அருளில் உள்ளதாகும்; இவை அனைத்தும் மறுமை நாளில் தன் முஃமினான அடியார்களுக்காக அல்லாஹ் சேமித்து வைத்திருப்பதில் ஒரு பகுதியாகும்.",
+    "முஃமின்களுக்கு நம்பிக்கை மற்றும் நற்செய்தியின் மகத்துவம்; இவ்வுலகில் அவர்களுக்காக அவன் படைத்த ஒரு கருணையால் அவர்களிடையே இந்த இரக்கம் அனைத்தும், அவர்களுக்கு இந்த நன்மை அனைத்தும் கிடைக்கிறது என்றால், மறுமை நாளில் நூறு கருணைகளால் எவ்வாறு இருக்கும்?"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "அல்லாஹ் தன் அடியார்களின் உள்ளங்களில் வைத்த கருணை அவனுடைய படைப்பில் உள்ளதாகும்; அவர்களுக்கு அவன் இறக்கிய நன்மை அவனுடைய அருளில் உள்ளதாகும்; இவை அனைத்தும் மறுமை நாளில் தன் முஃமினான அடியார்களுக்காக அல்லாஹ் சேமித்து வைத்திருப்பதில் ஒரு பகுதியாகும்.",
+    "முஃமின்களுக்கு நம்பிக்கை மற்றும் நற்செய்தியின் மகத்துவம்; இவ்வுலகில் அவர்களுக்காக அவன் படைத்த ஒரு கருணையால் அவர்களிடையே இந்த இரக்கம் அனைத்தும், அவர்களுக்கு இந்த நன்மை அனைத்தும் கிடைக்கிறது என்றால், மறுமை நாளில் நூறு கருணைகளால் எவ்வாறு இருக்கும்?"
+   ],
+   "backSentences": [
+    "The mercy Allah placed in the hearts of His servants is of His creation, and the good He sent down to them is of His bounty, and all this is a part of what Allah has stored up for His believing servants on the Day of Resurrection.",
+    "The greatness of hope and glad tidings for the believers: if all this tenderness among them and all this good for them comes to them through one mercy He created for them in this world, then what of a hundred mercies on the Day of Resurrection."
+   ],
+   "backTranslation": "The mercy Allah placed in the hearts of His servants is of His creation, and the good He sent down to them is of His bounty, and all this is a part of what Allah has stored up for His believing servants on the Day of Resurrection. The greatness of hope and glad tidings for the believers: if all this tenderness among them and all this good for them comes to them through one mercy He created for them in this world, then what of a hundred mercies on the Day of Resurrection.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.mumin",
+    "s.qiyamah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4294:sharh",
+   "hadith": "4294",
+   "field": "sharh",
+   "ar": "دعا رجلٌ النبيَّ صلى الله عليه وسلم إلى طعام فكانوا خمسة، فتبعهم رجل فكانوا ستة، فلما بلغ النبيُّ صلى الله عليه وسلم منزلَ الداعي استأذن للرجل السادس، فقال صلى الله عليه وسلم : إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع، فأذن صاحب الدعوة للرجل إكرامًا لرسول الله صلى الله عليه وسلم ومن معه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4294",
+   "sentences": [
+    "ஒரு மனிதர் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களை உணவுக்கு அழைத்தார், அவர்கள் ஐந்து பேர் இருந்தனர்; ஒரு மனிதர் அவர்களைப் பின்தொடர்ந்தார், அவர்கள் ஆறு பேர் ஆனார்கள்; நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அழைத்தவரின் வீட்டை அடைந்தபோது ஆறாவது மனிதருக்காக அனுமதி கேட்டார்கள்; அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் கூறினார்கள்: «إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع»; ஆகவே விருந்தளிப்பவர் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களையும் அவர்களுடன் இருந்தவர்களையும் கண்ணியப்படுத்துவதற்காக அந்த மனிதருக்கு அனுமதி அளித்தார்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ஒரு மனிதர் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களை உணவுக்கு அழைத்தார், அவர்கள் ஐந்து பேர் இருந்தனர்; ஒரு மனிதர் அவர்களைப் பின்தொடர்ந்தார், அவர்கள் ஆறு பேர் ஆனார்கள்; நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அழைத்தவரின் வீட்டை அடைந்தபோது ஆறாவது மனிதருக்காக அனுமதி கேட்டார்கள்; அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் கூறினார்கள்: «إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع»; ஆகவே விருந்தளிப்பவர் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களையும் அவர்களுடன் இருந்தவர்களையும் கண்ணியப்படுத்துவதற்காக அந்த மனிதருக்கு அனுமதி அளித்தார்.",
+   "backSentences": [
+    "A man invited the Prophet, may Allah's peace and blessings be upon him, to food, and they were five; a man followed them, and they became six; when the Prophet, may Allah's peace and blessings be upon him, reached the house of the host he asked permission for the sixth man, and he, may Allah's peace and blessings be upon him, said: «إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع»; so the host gave the man permission, honouring the Messenger of Allah, may Allah's peace and blessings be upon him, and those with him."
+   ],
+   "backTranslation": "A man invited the Prophet, may Allah's peace and blessings be upon him, to food, and they were five; a man followed them, and they became six; when the Prophet, may Allah's peace and blessings be upon him, reached the house of the host he asked permission for the sixth man, and he, may Allah's peace and blessings be upon him, said: «إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع»; so the host gave the man permission, honouring the Messenger of Allah, may Allah's peace and blessings be upon him, and those with him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "إن هذا تبعنا، فإن شئت أن تأذن له، وإن شئت رجع"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4298:sharh",
+   "hadith": "4298",
+   "field": "sharh",
+   "ar": "كان النبي صلى الله عليه وسلم يأكل بثلاث أصابع، وهي الوسطى والمسبحة والإبهام، وهذا يدل على عدم الشَّرَه والنَّهَم في الأكل، وإذا فرغ من أكله لحس أصابعه، فالمستحب أن يكون الأكل بثلاث أصابع إلا إذا كان الطعام لا يمكن تناوله بثلاث أصابع فيأكل بما يتيسر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4298",
+   "sentences": [
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மூன்று விரல்களால் உண்பார்கள்; அவை நடுவிரல், ஆட்காட்டி விரல், கட்டைவிரல் ஆகியவை; இது உண்பதில் பேராசையும் அளவுமீறிய ஆவலும் இல்லாததைக் காட்டுகிறது; உணவை முடித்ததும் தம் விரல்களைச் சூப்புவார்கள்; ஆகவே மூன்று விரல்களால் உண்பது விரும்பத்தக்கதாகும்; மூன்று விரல்களால் எடுக்க முடியாத உணவாக இருந்தால் தவிர; அப்போது எளிதானதைக் கொண்டு உண்ணலாம்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் மூன்று விரல்களால் உண்பார்கள்; அவை நடுவிரல், ஆட்காட்டி விரல், கட்டைவிரல் ஆகியவை; இது உண்பதில் பேராசையும் அளவுமீறிய ஆவலும் இல்லாததைக் காட்டுகிறது; உணவை முடித்ததும் தம் விரல்களைச் சூப்புவார்கள்; ஆகவே மூன்று விரல்களால் உண்பது விரும்பத்தக்கதாகும்; மூன்று விரல்களால் எடுக்க முடியாத உணவாக இருந்தால் தவிர; அப்போது எளிதானதைக் கொண்டு உண்ணலாம்.",
+   "backSentences": [
+    "The Prophet, may Allah's peace and blessings be upon him, used to eat with three fingers, the middle finger, the index finger and the thumb, and this shows the absence of greed and gluttony in eating; and when he finished eating he licked his fingers; so it is recommended to eat with three fingers, unless the food cannot be taken with three fingers, then one eats with what is easy."
+   ],
+   "backTranslation": "The Prophet, may Allah's peace and blessings be upon him, used to eat with three fingers, the middle finger, the index finger and the thumb, and this shows the absence of greed and gluttony in eating; and when he finished eating he licked his fingers; so it is recommended to eat with three fingers, unless the food cannot be taken with three fingers, then one eats with what is easy.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4298:benefits",
+   "hadith": "4298",
+   "field": "benefits",
+   "ar": [
+    "استحباب الأكل بثلاث أصابع وهي الوسطى والمسبحة والإبهام؛ لأن الأكل بأقل منها يدل على التكبر، وبأكثر منها يدل على الشَّرَه.",
+    "الأكل بثلاثة أصابع يدل على عدم الحرص على الطعام، ومن فعل خلاف هذا يوشك أن يكثر الطعام في فمه؛ فيزدحم مع مجراه من المعدة فيتأذى.",
+    "استحباب لعق الأصابع، ومثلها الملاعق قبل غسلها أو مسحها، وكراهة ترك شيء من آثار الطعام عليها.",
+    "استحباب لعق الأصابع يكون بعد الفراغ من الطعام، أما أثناؤه فلا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4298",
+   "sentences": [
+    "மூன்று விரல்களால் உண்பது விரும்பத்தக்கதாகும்; அவை நடுவிரல், ஆட்காட்டி விரல், கட்டைவிரல் ஆகியவை;",
+    "ஏனெனில் அவற்றைவிடக் குறைவானவற்றால் உண்பது பெருமையையும், அவற்றைவிட அதிகமானவற்றால் உண்பது பேராசையையும் காட்டுகிறது.",
+    "மூன்று விரல்களால் உண்பது உணவின் மீது பேராசை இல்லாததைக் காட்டுகிறது; இதற்கு மாற்றமாகச் செய்பவரின் வாயில் உணவு அதிகமாகிவிட வாய்ப்புண்டு;",
+    "அதனால் வயிற்றுக்குச் செல்லும் அதன் பாதையில் நெரிசல் ஏற்பட்டு அவர் துன்புறுவார்.",
+    "விரல்களைச் சூப்புவது விரும்பத்தக்கதாகும்; கழுவுவதற்கு அல்லது துடைப்பதற்கு முன் கரண்டிகளும் அவ்வாறே; அவற்றில் உணவின் எச்சம் எதையும் விட்டுவிடுவது வெறுக்கத்தக்கதாகும்.",
+    "விரல்களைச் சூப்புவது உணவை முடித்த பிறகே விரும்பத்தக்கதாகும்; இடையில் அல்ல."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "text": [
+    "மூன்று விரல்களால் உண்பது விரும்பத்தக்கதாகும்; அவை நடுவிரல், ஆட்காட்டி விரல், கட்டைவிரல் ஆகியவை; ஏனெனில் அவற்றைவிடக் குறைவானவற்றால் உண்பது பெருமையையும், அவற்றைவிட அதிகமானவற்றால் உண்பது பேராசையையும் காட்டுகிறது.",
+    "மூன்று விரல்களால் உண்பது உணவின் மீது பேராசை இல்லாததைக் காட்டுகிறது; இதற்கு மாற்றமாகச் செய்பவரின் வாயில் உணவு அதிகமாகிவிட வாய்ப்புண்டு; அதனால் வயிற்றுக்குச் செல்லும் அதன் பாதையில் நெரிசல் ஏற்பட்டு அவர் துன்புறுவார்.",
+    "விரல்களைச் சூப்புவது விரும்பத்தக்கதாகும்; கழுவுவதற்கு அல்லது துடைப்பதற்கு முன் கரண்டிகளும் அவ்வாறே; அவற்றில் உணவின் எச்சம் எதையும் விட்டுவிடுவது வெறுக்கத்தக்கதாகும்.",
+    "விரல்களைச் சூப்புவது உணவை முடித்த பிறகே விரும்பத்தக்கதாகும்; இடையில் அல்ல."
+   ],
+   "backSentences": [
+    "It is recommended to eat with three fingers, which are the middle finger, the index finger and the thumb;",
+    "because eating with fewer shows arrogance, and with more shows greed.",
+    "Eating with three fingers shows lack of greed for food, and whoever does otherwise is likely to have too much food in his mouth;",
+    "so it crowds its passage to the stomach and he is harmed.",
+    "It is recommended to lick the fingers, and likewise spoons, before washing or wiping them, and it is disliked to leave any traces of food on them.",
+    "Licking the fingers is recommended after finishing the food, not during it."
+   ],
+   "backTranslation": "It is recommended to eat with three fingers, which are the middle finger, the index finger and the thumb; because eating with fewer shows arrogance, and with more shows greed. Eating with three fingers shows lack of greed for food, and whoever does otherwise is likely to have too much food in his mouth; so it crowds its passage to the stomach and he is harmed. It is recommended to lick the fingers, and likewise spoons, before washing or wiping them, and it is disliked to leave any traces of food on them. Licking the fingers is recommended after finishing the food, not during it.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -14952,16 +15750,24 @@
    "reason": "Sentence 10 quotes, from Ahmad and al-Tirmidhi's al-Shama'il, Yazid al-Farisi's report with the Prophet's words «إن الشيطان لا يسِتطيع أن يتشبَّه بي، فمن رآني في النوم فقد رآني» and Ibn Abbas's reply, and sentences 7 and 8 quote other narrations («من رآني في المنام فقد رأى الحق», «من رآني في النوم فقد رآني، إنه لا ينبغي للشيطان أن يتمثل في صورتي»); none stands word for word in a HadeethEnc Arabic text of our data: narrations with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8). Claude Opus 5.5, 23 Nov 2026."
   },
   {
-   "id": "4232:benefits",
-   "reason": "Benefit 3 gives, unquoted, «أن من فَرَّج على أخيه كُربة من كُرب الدنيا فرَّج الله عنه كُربة من كرب يوم القيامة», the hadith «من نفس عن مؤمن كربة من كرب الدنيا نفس الله عنه كربة من كرب يوم القيامة» (HadeethEnc 4801 in our data, Muslim) reworded (فرج for نفس, أخيه for مؤمن); the checker gives no note (under its run threshold once the words change), and no tool keeps another hadith it did not find (the blind spot of 3703:benefits and 3715:benefits, opus7): translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8). Claude Opus 5.5, 23 Nov 2026."
-  },
-  {
    "id": "4224:sharh",
    "reason": "Left out by the independent crossCheck (Claude Sonnet 5.5, 23 Nov 2026; decision 169, coordinator's ruling (b), decision 37). The explanation keeps in Arabic «يقرئك السلام» and the other-narration words «يا عائشة هذا جبريل يقرأ عليك السلام» (the hadith's own text of 4224 has «يَقْرَأُ عليك السَّلام» only) and «عليك وعليه السلام أو عليه وعليك السلام ورحمة الله وبركاته»; «يقرئك السلام» is another narration of the same hadith (it stands in HadeethEnc 11178) and is not in the hadith text of 4224, so it counts as a hadith with no number here: translating it or keeping it would show unnumbered hadith words; the row is left out, as 4192:sharh."
   },
   {
    "id": "4224:benefits",
    "reason": "Left out by the independent crossCheck (Claude Sonnet 5.5, 23 Nov 2026; decision 169, coordinator's ruling (b), decision 37). Benefit 5 keeps in Arabic «ترى ما لا نرى يا رسول الله», Aisha's words from al-Bukhari's narration of this hadith; they are not in the hadith text of 4224 (nor in any HadeethEnc Arabic text of our data), so they are words of another narration with no number here: the row is left out, never kept or translated."
+  },
+  {
+   "id": "4232:benefits",
+   "reason": "Benefit 3 gives, unquoted, «أن من فَرَّج على أخيه كُربة من كُرب الدنيا فرَّج الله عنه كُربة من كرب يوم القيامة», the hadith «من نفس عن مؤمن كربة من كرب الدنيا نفس الله عنه كربة من كرب يوم القيامة» (HadeethEnc 4801 in our data, Muslim) reworded (فرج for نفس, أخيه for مؤمن); the checker gives no note (under its run threshold once the words change), and no tool keeps another hadith it did not find (the blind spot of 3703:benefits and 3715:benefits, opus7): translating it would translate a hadith (CLAUDE.md §1); decision 37: left out, as ha (opus8). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4290:benefits",
+   "reason": "Sentence 8 gives, unquoted, «مال ولا بنون» (three words of 26:88, «يوم لا ينفع مال ولا بنون»), which the checker does not detect, so rule 6c asks it declared with a gloss from the language's human translation (tamil_omar / amharic_sadiq / malayalam_kunhi) standing where the part stands in the ayah; the part is the end of the Arabic ayah, but in this verb-final language the words for «wealth nor children» open the translation («ገንዘብም ልጆችም በማይጠቅሙበት ቀን», «സ്വത്തോ സന്താനങ്ങളോ പ്രയോജനപ്പെടാത്ത ദിവസം», «செல்வமும் ஆண் பிள்ளைகளும் பலனளிக்காத … நாளில்»), so the true gloss fails the placement test and any gloss that passes it would not answer the part: the tool cannot handle it (coordinator's ruling on ayah parts the tool cannot handle); translating the ayah's words ourselves is barred (CLAUDE.md §1, rule 3): left out. ha passed it (opus9), yo and ps pass it here. Claude Opus 5.5 (opus11), 23 Nov 2026."
+  },
+  {
+   "id": "4294:benefits",
+   "reason": "Benefit 5 gives, unquoted, «مستندا إلى أن طعام الواحد يكفي الاثنين»: «طعام الواحد يكفي الاثنين» are the words of another hadith, HadeethEnc 6057 (its narration of Muslim from Jabir: «طعام الواحد يكفي الاثنين…»), four words, under the checker's run for another hadith (no note), so it can be kept neither with its number (hadithQuotes needs a run the checker finds) nor by keptMore (not this hadith's words), and translating them would translate a hadith (CLAUDE.md §1; the blind spot of 3703:benefits, opus7); decision 37: left out, as ha (opus9). Claude Opus 5.5 (opus11), 23 Nov 2026."
   }
  ]
 }
