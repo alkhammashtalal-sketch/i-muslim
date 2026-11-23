@@ -14975,6 +14975,363 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4245:sharh",
+   "hadith": "4245",
+   "field": "sharh",
+   "ar": "قال أبو مسعود رضي الله عنه لما نزلت آية الصدقة: يعني الآية التي فيها الحث على الصدقة قال الحافظ: كأنه يشير إلى قوله تعالى : (خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا) جعل الصحابة رضي الله عنهم يبادرون ويسارعون في بذل الصدقات إلى رسول الله صلى الله عليه وسلم ، كل واحد يحمل بقدرته من الصدقة إلى رسول الله صلى الله عليه وسلم ، فجاء رجل بصدقة كثيرة، وجاء رجل بصدقة قليلة، فكان المنافقون إذا جاء الرجل بالصدقة الكثيرة؛ قالوا: هذا مُراءٍ، ما قصد به وجه الله، وإذا جاء الرجل بالصدقة القليلة؛ قالوا: إن الله غني عنه، وجاء رجل بصاع، قالوا: إن الله غني عن صاعك هذا.\nفأنزل الله عز وجل : (الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم) أي: يعيبون المتطوعين المتصدقين، والذين لا يجدون إلا جهدهم، فهم يلمزون هؤلاء وهؤلاء، (فيسخرون منهم سخر الله منهم ولهم عذاب أليم)، فهم سخروا بالمؤمنين؛ فسخر الله منهم، والعياذ بالله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4245",
+   "sentences": [
+    "അബൂ മസ്ഊദ് റദിയല്ലാഹു അൻഹു പറഞ്ഞു «لما نزلت آية الصدقة»: ദാനത്തിന് പ്രേരിപ്പിക്കുന്ന ആയത്താണ് ഉദ്ദേശ്യം; അൽ-ഹാഫിള് പറഞ്ഞു: അത്യുന്നതനായ അല്ലാഹുവിന്റെ ഈ വചനത്തിലേക്കാണ് അദ്ദേഹം സൂചിപ്പിക്കുന്നതെന്ന് തോന്നുന്നു: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; സ്വഹാബികൾ റദിയല്ലാഹു അൻഹും റസൂലുല്ലാഹ് ﷺ യുടെ അടുക്കലേക്ക് ദാനധർമ്മങ്ങൾ നൽകുന്നതിൽ ധൃതി കാണിക്കാനും മത്സരിക്കാനും തുടങ്ങി; ഓരോരുത്തരും തന്റെ കഴിവിനനുസരിച്ച് ദാനം ചുമന്ന് റസൂലുല്ലാഹ് ﷺ യുടെ അടുക്കലേക്ക് കൊണ്ടുവന്നു; ഒരാൾ ധാരാളം ദാനവുമായി വന്നു, മറ്റൊരാൾ കുറഞ്ഞ ദാനവുമായി വന്നു; കപടവിശ്വാസികൾ, ഒരാൾ ധാരാളം ദാനവുമായി വന്നാൽ;",
+    "അവർ പറയുമായിരുന്നു: «هذا مُراءٍ», ഇതുകൊണ്ട് അവൻ അല്ലാഹുവിന്റെ മുഖം ഉദ്ദേശിച്ചിട്ടില്ല; ഒരാൾ കുറഞ്ഞ ദാനവുമായി വന്നാൽ;",
+    "അവർ പറയുമായിരുന്നു: അല്ലാഹു അതിൽ നിന്ന് ധന്യനാണ്; ഒരാൾ ഒരു സ്വാഅ് കൊണ്ടുവന്നു, അപ്പോൾ അവർ പറഞ്ഞു: «إن الله غني عن صاعك هذا».",
+    "അപ്പോൾ അല്ലാഹു അസ്സ വ ജല്ല അവതരിപ്പിച്ചു: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», അതായത്: സ്വമേധയാ ദാനം ചെയ്യുന്നവരെയും തങ്ങളുടെ അധ്വാനമല്ലാതെ മറ്റൊന്നും കണ്ടെത്താത്തവരെയും അവർ കുറ്റപ്പെടുത്തുന്നു; ഇവരെയും അവരെയും അവർ കുറ്റപ്പെടുത്തുന്നു, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]; അവർ സത്യവിശ്വാസികളെ പരിഹസിച്ചു;",
+    "അപ്പോൾ അല്ലാഹു അവരെ പരിഹസിച്ചു; അല്ലാഹുവിൽ നാം ശരണം തേടുന്നു."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "അബൂ മസ്ഊദ് റദിയല്ലാഹു അൻഹു പറഞ്ഞു «لما نزلت آية الصدقة»: ദാനത്തിന് പ്രേരിപ്പിക്കുന്ന ആയത്താണ് ഉദ്ദേശ്യം; അൽ-ഹാഫിള് പറഞ്ഞു: അത്യുന്നതനായ അല്ലാഹുവിന്റെ ഈ വചനത്തിലേക്കാണ് അദ്ദേഹം സൂചിപ്പിക്കുന്നതെന്ന് തോന്നുന്നു: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; സ്വഹാബികൾ റദിയല്ലാഹു അൻഹും റസൂലുല്ലാഹ് ﷺ യുടെ അടുക്കലേക്ക് ദാനധർമ്മങ്ങൾ നൽകുന്നതിൽ ധൃതി കാണിക്കാനും മത്സരിക്കാനും തുടങ്ങി; ഓരോരുത്തരും തന്റെ കഴിവിനനുസരിച്ച് ദാനം ചുമന്ന് റസൂലുല്ലാഹ് ﷺ യുടെ അടുക്കലേക്ക് കൊണ്ടുവന്നു; ഒരാൾ ധാരാളം ദാനവുമായി വന്നു, മറ്റൊരാൾ കുറഞ്ഞ ദാനവുമായി വന്നു; കപടവിശ്വാസികൾ, ഒരാൾ ധാരാളം ദാനവുമായി വന്നാൽ; അവർ പറയുമായിരുന്നു: «هذا مُراءٍ», ഇതുകൊണ്ട് അവൻ അല്ലാഹുവിന്റെ മുഖം ഉദ്ദേശിച്ചിട്ടില്ല; ഒരാൾ കുറഞ്ഞ ദാനവുമായി വന്നാൽ; അവർ പറയുമായിരുന്നു: അല്ലാഹു അതിൽ നിന്ന് ധന്യനാണ്; ഒരാൾ ഒരു സ്വാഅ് കൊണ്ടുവന്നു, അപ്പോൾ അവർ പറഞ്ഞു: «إن الله غني عن صاعك هذا».\n\nഅപ്പോൾ അല്ലാഹു അസ്സ വ ജല്ല അവതരിപ്പിച്ചു: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», അതായത്: സ്വമേധയാ ദാനം ചെയ്യുന്നവരെയും തങ്ങളുടെ അധ്വാനമല്ലാതെ മറ്റൊന്നും കണ്ടെത്താത്തവരെയും അവർ കുറ്റപ്പെടുത്തുന്നു; ഇവരെയും അവരെയും അവർ കുറ്റപ്പെടുത്തുന്നു, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]; അവർ സത്യവിശ്വാസികളെ പരിഹസിച്ചു; അപ്പോൾ അല്ലാഹു അവരെ പരിഹസിച്ചു; അല്ലാഹുവിൽ നാം ശരണം തേടുന്നു.",
+   "backSentences": [
+    "Abu Mas'ud, may Allah be pleased with him, said «لما نزلت آية الصدقة»: meaning the ayah in which there is urging to charity; al-Hafiz said: as though he is pointing to the saying of the Exalted: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; the Companions, may Allah be pleased with them, began to hasten and hurry in giving charities to the Messenger of Allah, may Allah's peace and blessings be upon him, each one carrying charity according to his ability to the Messenger of Allah, may Allah's peace and blessings be upon him; a man came with a large charity, and another man came with a small charity; and the hypocrites, when a man came with a large charity;",
+    "would say: «هذا مُراءٍ», he did not intend the Face of Allah by it; and when a man came with a small charity;",
+    "they would say: Allah is free of need of it; and a man came with one sa', and they said: «إن الله غني عن صاعك هذا».",
+    "Then Allah, Mighty and Majestic, sent down: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», that is: they find fault with those who give charity voluntarily, and with those who find nothing but their utmost effort; they find fault with these and those, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]; they mocked the believers;",
+    "so Allah mocked them; we seek refuge with Allah."
+   ],
+   "backTranslation": "Abu Mas'ud, may Allah be pleased with him, said «لما نزلت آية الصدقة»: meaning the ayah in which there is urging to charity; al-Hafiz said: as though he is pointing to the saying of the Exalted: (khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā) [9:103]; the Companions, may Allah be pleased with them, began to hasten and hurry in giving charities to the Messenger of Allah, may Allah's peace and blessings be upon him, each one carrying charity according to his ability to the Messenger of Allah, may Allah's peace and blessings be upon him; a man came with a large charity, and another man came with a small charity; and the hypocrites, when a man came with a large charity; would say: «هذا مُراءٍ», he did not intend the Face of Allah by it; and when a man came with a small charity; they would say: Allah is free of need of it; and a man came with one sa', and they said: «إن الله غني عن صاعك هذا». Then Allah, Mighty and Majestic, sent down: «الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم», that is: they find fault with those who give charity voluntarily, and with those who find nothing but their utmost effort; they find fault with these and those, (fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm) [9:79]; they mocked the believers; so Allah mocked them; we seek refuge with Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "لما نزلت آية الصدقة",
+    "هذا مُراءٍ",
+    "إن الله غني عن صاعك هذا",
+    "الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا",
+     "sura": 9,
+     "aya": 103,
+     "whole": false,
+     "translit": "khudh min amwālihim ṣadaqatan tuṭahhiruhum wa tuzakkīhim bihā"
+    },
+    {
+     "ar": "فيسخرون منهم سخر الله منهم ولهم عذاب أليم",
+     "sura": 9,
+     "aya": 79,
+     "whole": false,
+     "translit": "fa-yaskharūna minhum sakhira Allāhu minhum wa lahum ʿadhābun alīm"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "لما نزلت آية الصدقة",
+     "why": "sentence"
+    },
+    {
+     "ar": "هذا مُراءٍ",
+     "why": "speech"
+    },
+    {
+     "ar": "إن الله غني عن صاعك هذا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4245:benefits",
+   "hadith": "4245",
+   "field": "benefits",
+   "ar": [
+    "مسارعة الصحابة إلى فعل الطاعات، ومجاهدة أنفسهم على ذلك مع قلة ما في أيديهم.",
+    "على المسلم أن يعمل ويخلص عمله لله، ولا يلتفت بعد ذلك إلى المُثَبِّطِين.",
+    "الحث على الصدقة ولو بالشيء اليسير.",
+    "عدم احتقار المعروف وإن كان قليلًا.",
+    "على الإنسان أن يطيع ربه قدر استطاعته، ويتصدق بما يقدر عليه وإن قل، وعليه ألا يلتفت إلى الآخرين من المنافقين وأصحاب الدعايات السيئة.",
+    "فيه ضيق أحوال بعض الصحابة -رضي الله عنهم-.",
+    "مُدافعة الله -عزو جل- للمؤمنين.",
+    "شِدَّة عداوة المنافقين للمؤمنين."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4245",
+   "sentences": [
+    "തങ്ങളുടെ കൈവശം കുറവായിരുന്നിട്ടും സൽകർമങ്ങൾ ചെയ്യുന്നതിൽ സ്വഹാബികൾ കാണിച്ച ധൃതിയും അതിനായി സ്വന്തം മനസ്സിനോട് അവർ നടത്തിയ പോരാട്ടവും.",
+    "ഒരു മുസ്ലിം പ്രവർത്തിക്കുകയും തന്റെ പ്രവർത്തനം അല്ലാഹുവിന് നിഷ്കളങ്കമാക്കുകയും വേണം; അതിനുശേഷം പിന്തിരിപ്പിക്കുന്നവരിലേക്ക് അവൻ ശ്രദ്ധിക്കരുത്.",
+    "അല്പമായ വസ്തു കൊണ്ടാണെങ്കിലും ദാനം ചെയ്യാനുള്ള പ്രേരണ.",
+    "നന്മ കുറവാണെങ്കിലും അതിനെ നിസ്സാരമാക്കാതിരിക്കൽ.",
+    "മനുഷ്യൻ തന്റെ കഴിവിനനുസരിച്ച് തന്റെ റബ്ബിനെ അനുസരിക്കുകയും, കുറവാണെങ്കിലും തനിക്ക് കഴിയുന്നത് ദാനം ചെയ്യുകയും വേണം; കപടവിശ്വാസികളിലും ദുഷ്പ്രചാരണം നടത്തുന്നവരിലും പെട്ട മറ്റുള്ളവരിലേക്ക് അവൻ ശ്രദ്ധിക്കരുത്.",
+    "ചില സ്വഹാബികളുടെ റദിയല്ലാഹു അൻഹും ജീവിതാവസ്ഥകളുടെ ഞെരുക്കം ഇതിലുണ്ട്.",
+    "അല്ലാഹു അസ്സ വ ജല്ല സത്യവിശ്വാസികളെ പ്രതിരോധിക്കുന്നത്.",
+    "സത്യവിശ്വാസികളോട് കപടവിശ്വാസികൾക്കുള്ള ശത്രുതയുടെ കാഠിന്യം."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "തങ്ങളുടെ കൈവശം കുറവായിരുന്നിട്ടും സൽകർമങ്ങൾ ചെയ്യുന്നതിൽ സ്വഹാബികൾ കാണിച്ച ധൃതിയും അതിനായി സ്വന്തം മനസ്സിനോട് അവർ നടത്തിയ പോരാട്ടവും.",
+    "ഒരു മുസ്ലിം പ്രവർത്തിക്കുകയും തന്റെ പ്രവർത്തനം അല്ലാഹുവിന് നിഷ്കളങ്കമാക്കുകയും വേണം; അതിനുശേഷം പിന്തിരിപ്പിക്കുന്നവരിലേക്ക് അവൻ ശ്രദ്ധിക്കരുത്.",
+    "അല്പമായ വസ്തു കൊണ്ടാണെങ്കിലും ദാനം ചെയ്യാനുള്ള പ്രേരണ.",
+    "നന്മ കുറവാണെങ്കിലും അതിനെ നിസ്സാരമാക്കാതിരിക്കൽ.",
+    "മനുഷ്യൻ തന്റെ കഴിവിനനുസരിച്ച് തന്റെ റബ്ബിനെ അനുസരിക്കുകയും, കുറവാണെങ്കിലും തനിക്ക് കഴിയുന്നത് ദാനം ചെയ്യുകയും വേണം; കപടവിശ്വാസികളിലും ദുഷ്പ്രചാരണം നടത്തുന്നവരിലും പെട്ട മറ്റുള്ളവരിലേക്ക് അവൻ ശ്രദ്ധിക്കരുത്.",
+    "ചില സ്വഹാബികളുടെ റദിയല്ലാഹു അൻഹും ജീവിതാവസ്ഥകളുടെ ഞെരുക്കം ഇതിലുണ്ട്.",
+    "അല്ലാഹു അസ്സ വ ജല്ല സത്യവിശ്വാസികളെ പ്രതിരോധിക്കുന്നത്.",
+    "സത്യവിശ്വാസികളോട് കപടവിശ്വാസികൾക്കുള്ള ശത്രുതയുടെ കാഠിന്യം."
+   ],
+   "backSentences": [
+    "The Companions' hastening to do acts of obedience, and their striving against themselves for it despite the little in their hands.",
+    "A Muslim must work and make his work sincere for Allah, and not heed those who discourage after that.",
+    "Urging charity, even with a small thing.",
+    "Not belittling a good deed even if it is small.",
+    "A person must obey his Lord as far as he is able, and give in charity what he can even if it is little, and not heed others among the hypocrites and those who spread evil talk.",
+    "In it is the straitened state of some of the Companions, may Allah be pleased with them.",
+    "Allah's defending of the believers, Mighty and Majestic is He.",
+    "The intensity of the hypocrites' enmity towards the believers."
+   ],
+   "backTranslation": "The Companions' hastening to do acts of obedience, and their striving against themselves for it despite the little in their hands. A Muslim must work and make his work sincere for Allah, and not heed those who discourage after that. Urging charity, even with a small thing. Not belittling a good deed even if it is small. A person must obey his Lord as far as he is able, and give in charity what he can even if it is little, and not heed others among the hypocrites and those who spread evil talk. In it is the straitened state of some of the Companions, may Allah be pleased with them. Allah's defending of the believers, Mighty and Majestic is He. The intensity of the hypocrites' enmity towards the believers.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.muslim",
+    "s.ra",
+    "s.sadaqah",
+    "s.sahabah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4248:sharh",
+   "hadith": "4248",
+   "field": "sharh",
+   "ar": "يؤتى يوم القيامة بأنعم أهل الدنيا وهو من أهل النار، فيغمس في جهنم، فيأتيه من حرها ولهيبها وسمومها ما ينسيه ما كان فيه من نعيم في الدنيا، عند ذلك يسأل ربه وهو أعلم بحاله، هل رأيت خيرًا قط؟ هل مر بك نعيم قط؟ فيقول: لا والله يا رب.\nوفي المقابل يؤتى بأشقى أهل الدنيا وأشدهم بؤسًا وفقرًا وحاجة وهو من أهل الجنة، فيغمس في الجنة غمسة، فينسى ما كان عليه من حال في الدنيا من النكد والشقاء والبؤس والفقر والشدة؛ لما يجد من لذة ومتعة لا توصف، عند ذلك يسأل ربه وهو أعلم بحاله، فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط؟ هل مَرَّ بك شدة قط؟ فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4248",
+   "sentences": [
+    "അന്ത്യനാളിൽ, ഇഹലോകവാസികളിൽ ഏറ്റവും സുഖലോലുപനായ, നരകവാസികളിൽ പെട്ട ഒരാളെ കൊണ്ടുവരപ്പെടും; അവനെ നരകത്തിൽ മുക്കും; അതിന്റെ ചൂടിൽ നിന്നും ജ്വാലയിൽ നിന്നും ഉഷ്ണക്കാറ്റിൽ നിന്നും അവനെ ബാധിക്കുന്നത്, ഇഹലോകത്ത് അവൻ അനുഭവിച്ചിരുന്ന സുഖം അവനെ മറപ്പിക്കും; അപ്പോൾ അവന്റെ അവസ്ഥ ഏറ്റവും നന്നായി അറിയുന്ന അവന്റെ റബ്ബ് അവനോട് ചോദിക്കും: «هل رأيت خيرًا قط»?",
+    "കൂടാതെ: «هل مر بك نعيم قط»?",
+    "അവൻ പറയും: «لا والله يا رب».",
+    "മറുവശത്ത്, ഇഹലോകവാസികളിൽ ഏറ്റവും നിർഭാഗ്യവാനായ, ദുരിതത്തിലും ദാരിദ്ര്യത്തിലും ആവശ്യത്തിലും അവരിൽ ഏറ്റവും കഠിനമായ അവസ്ഥയിലുള്ള, സ്വർഗവാസികളിൽ പെട്ട ഒരാളെ കൊണ്ടുവരപ്പെടും; അവനെ സ്വർഗത്തിൽ ഒരു പ്രാവശ്യം മുക്കും; ഇഹലോകത്ത് അവൻ അനുഭവിച്ചിരുന്ന ദുഃഖവും നിർഭാഗ്യവും ദുരിതവും ദാരിദ്ര്യവും പ്രയാസവും അവൻ മറക്കും;",
+    "വർണിക്കാനാവാത്ത ആനന്ദവും സുഖവും അവൻ കണ്ടെത്തുന്നതിനാൽ; അപ്പോൾ അവന്റെ അവസ്ഥ ഏറ്റവും നന്നായി അറിയുന്ന അവന്റെ റബ്ബ് അവനോട് ചോദിക്കും: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»?",
+    "കൂടാതെ: «هل مَرَّ بك شدة قط»?",
+    "അവൻ: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ»."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "അന്ത്യനാളിൽ, ഇഹലോകവാസികളിൽ ഏറ്റവും സുഖലോലുപനായ, നരകവാസികളിൽ പെട്ട ഒരാളെ കൊണ്ടുവരപ്പെടും; അവനെ നരകത്തിൽ മുക്കും; അതിന്റെ ചൂടിൽ നിന്നും ജ്വാലയിൽ നിന്നും ഉഷ്ണക്കാറ്റിൽ നിന്നും അവനെ ബാധിക്കുന്നത്, ഇഹലോകത്ത് അവൻ അനുഭവിച്ചിരുന്ന സുഖം അവനെ മറപ്പിക്കും; അപ്പോൾ അവന്റെ അവസ്ഥ ഏറ്റവും നന്നായി അറിയുന്ന അവന്റെ റബ്ബ് അവനോട് ചോദിക്കും: «هل رأيت خيرًا قط»? കൂടാതെ: «هل مر بك نعيم قط»? അവൻ പറയും: «لا والله يا رب».\n\nമറുവശത്ത്, ഇഹലോകവാസികളിൽ ഏറ്റവും നിർഭാഗ്യവാനായ, ദുരിതത്തിലും ദാരിദ്ര്യത്തിലും ആവശ്യത്തിലും അവരിൽ ഏറ്റവും കഠിനമായ അവസ്ഥയിലുള്ള, സ്വർഗവാസികളിൽ പെട്ട ഒരാളെ കൊണ്ടുവരപ്പെടും; അവനെ സ്വർഗത്തിൽ ഒരു പ്രാവശ്യം മുക്കും; ഇഹലോകത്ത് അവൻ അനുഭവിച്ചിരുന്ന ദുഃഖവും നിർഭാഗ്യവും ദുരിതവും ദാരിദ്ര്യവും പ്രയാസവും അവൻ മറക്കും; വർണിക്കാനാവാത്ത ആനന്ദവും സുഖവും അവൻ കണ്ടെത്തുന്നതിനാൽ; അപ്പോൾ അവന്റെ അവസ്ഥ ഏറ്റവും നന്നായി അറിയുന്ന അവന്റെ റബ്ബ് അവനോട് ചോദിക്കും: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»? കൂടാതെ: «هل مَرَّ بك شدة قط»? അവൻ: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ».",
+   "backSentences": [
+    "On the Day of Resurrection the most favoured of the people of this world, who is of the people of the Fire, will be brought and dipped into Hell, and there will come to him of its heat, its flames and its scorching wind what makes him forget the bliss he was in in this world; then his Lord, who knows his state best, asks him: «هل رأيت خيرًا قط»?",
+    "And: «هل مر بك نعيم قط»?",
+    "The man says: «لا والله يا رب».",
+    "In contrast, the most wretched of the people of this world, the most severe of them in misery, poverty and need, who is of the people of Paradise, will be brought and dipped into Paradise once, and he forgets the state he was in in this world of hardship, wretchedness, misery, poverty and distress;",
+    "because of the indescribable delight and enjoyment he finds; then his Lord, who knows his state best, asks him: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»?",
+    "And: «هل مَرَّ بك شدة قط»?",
+    "The man: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ»."
+   ],
+   "backTranslation": "On the Day of Resurrection the most favoured of the people of this world, who is of the people of the Fire, will be brought and dipped into Hell, and there will come to him of its heat, its flames and its scorching wind what makes him forget the bliss he was in in this world; then his Lord, who knows his state best, asks him: «هل رأيت خيرًا قط»? And: «هل مر بك نعيم قط»? The man says: «لا والله يا رب». In contrast, the most wretched of the people of this world, the most severe of them in misery, poverty and need, who is of the people of Paradise, will be brought and dipped into Paradise once, and he forgets the state he was in in this world of hardship, wretchedness, misery, poverty and distress; because of the indescribable delight and enjoyment he finds; then his Lord, who knows his state best, asks him: «فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط»? And: «هل مَرَّ بك شدة قط»? The man: «فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ».",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.jannah",
+    "s.nar",
+    "s.qiyamah"
+   ],
+   "keptArabic": [
+    "هل رأيت خيرًا قط",
+    "هل مر بك نعيم قط",
+    "لا والله يا رب",
+    "فيقال له: يا ابن آدم، هل رأيت بُؤسًا قط",
+    "هل مَرَّ بك شدة قط",
+    "فيقول: لا والله، ما مرَّ بي بؤس قطُّ، ولا رأيت شِدة قَطُّ"
+   ],
+   "keptMore": [
+    {
+     "ar": "هل رأيت خيرًا قط",
+     "why": "speech"
+    },
+    {
+     "ar": "هل مر بك نعيم قط",
+     "why": "speech"
+    },
+    {
+     "ar": "لا والله يا رب",
+     "why": "speech"
+    },
+    {
+     "ar": "هل مَرَّ بك شدة قط",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4248:benefits",
+   "hadith": "4248",
+   "field": "benefits",
+   "ar": [
+    "الترغيب في نعيم الجنة الدائم، والترهيب من عذاب النار الأليم.",
+    "البشارة لما أعده الله للعاملين خيرا والإنذار بما أعد الله للعاصين.",
+    "نعيم الآخرة ينسي شدة الدنيا وفقرها، وعذاب الآخرة ينسي نعيم الدنيا ولذاتها.",
+    "إنعام الله على أهل الفساد في الدنيا ليس دليل محبة إنما هو استدراج وتعجيل لهم بالطيبات، حتى إذا لاقوا الله لم يكن لهم في الآخرة نصيب إلا العذاب.",
+    "فيه تسلية لأهل الإيمان من الفقراء والمعدمين.",
+    "التزهيد في الدنيا والترغيب في الآخرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4248",
+   "sentences": [
+    "ശാശ്വതമായ സ്വർഗീയ സുഖത്തിലേക്കുള്ള പ്രോത്സാഹനവും വേദനാജനകമായ നരകശിക്ഷയെക്കുറിച്ചുള്ള താക്കീതും.",
+    "നന്മ പ്രവർത്തിക്കുന്നവർക്ക് അല്ലാഹു ഒരുക്കിവെച്ചതിനെക്കുറിച്ചുള്ള സന്തോഷവാർത്തയും പാപികൾക്ക് അല്ലാഹു ഒരുക്കിവെച്ചതിനെക്കുറിച്ചുള്ള മുന്നറിയിപ്പും.",
+    "പരലോകത്തെ സുഖം ഇഹലോകത്തെ പ്രയാസവും ദാരിദ്ര്യവും മറപ്പിക്കും; പരലോകത്തെ ശിക്ഷ ഇഹലോകത്തെ സുഖവും ആസ്വാദനങ്ങളും മറപ്പിക്കും.",
+    "ഇഹലോകത്ത് കുഴപ്പക്കാർക്ക് അല്ലാഹു അനുഗ്രഹം നൽകുന്നത് സ്നേഹത്തിന്റെ തെളിവല്ല; മറിച്ച് അത് പടിപടിയായുള്ള പിടികൂടലും നല്ല കാര്യങ്ങൾ അവർക്ക് നേരത്തെ നൽകലുമാണ്; അങ്ങനെ അവർ അല്ലാഹുവിനെ കണ്ടുമുട്ടുമ്പോൾ പരലോകത്ത് ശിക്ഷയല്ലാതെ അവർക്ക് യാതൊരു ഓഹരിയും ഉണ്ടാവില്ല.",
+    "ദരിദ്രരിലും നിരാലംബരിലും പെട്ട വിശ്വാസം ഉള്ളവർക്ക് ഇതിൽ ആശ്വാസമുണ്ട്.",
+    "ഇഹലോകത്തോട് വിരക്തി ഉണ്ടാക്കലും പരലോകത്തിലേക്ക് പ്രോത്സാഹിപ്പിക്കലും."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "ശാശ്വതമായ സ്വർഗീയ സുഖത്തിലേക്കുള്ള പ്രോത്സാഹനവും വേദനാജനകമായ നരകശിക്ഷയെക്കുറിച്ചുള്ള താക്കീതും.",
+    "നന്മ പ്രവർത്തിക്കുന്നവർക്ക് അല്ലാഹു ഒരുക്കിവെച്ചതിനെക്കുറിച്ചുള്ള സന്തോഷവാർത്തയും പാപികൾക്ക് അല്ലാഹു ഒരുക്കിവെച്ചതിനെക്കുറിച്ചുള്ള മുന്നറിയിപ്പും.",
+    "പരലോകത്തെ സുഖം ഇഹലോകത്തെ പ്രയാസവും ദാരിദ്ര്യവും മറപ്പിക്കും; പരലോകത്തെ ശിക്ഷ ഇഹലോകത്തെ സുഖവും ആസ്വാദനങ്ങളും മറപ്പിക്കും.",
+    "ഇഹലോകത്ത് കുഴപ്പക്കാർക്ക് അല്ലാഹു അനുഗ്രഹം നൽകുന്നത് സ്നേഹത്തിന്റെ തെളിവല്ല; മറിച്ച് അത് പടിപടിയായുള്ള പിടികൂടലും നല്ല കാര്യങ്ങൾ അവർക്ക് നേരത്തെ നൽകലുമാണ്; അങ്ങനെ അവർ അല്ലാഹുവിനെ കണ്ടുമുട്ടുമ്പോൾ പരലോകത്ത് ശിക്ഷയല്ലാതെ അവർക്ക് യാതൊരു ഓഹരിയും ഉണ്ടാവില്ല.",
+    "ദരിദ്രരിലും നിരാലംബരിലും പെട്ട വിശ്വാസം ഉള്ളവർക്ക് ഇതിൽ ആശ്വാസമുണ്ട്.",
+    "ഇഹലോകത്തോട് വിരക്തി ഉണ്ടാക്കലും പരലോകത്തിലേക്ക് പ്രോത്സാഹിപ്പിക്കലും."
+   ],
+   "backSentences": [
+    "Encouraging towards the lasting bliss of Paradise, and warning against the painful punishment of the Fire.",
+    "Glad tidings of what Allah has prepared for those who do good, and a warning of what Allah has prepared for the disobedient.",
+    "The bliss of the Hereafter makes one forget the hardship and poverty of this world, and the punishment of the Hereafter makes one forget the bliss and pleasures of this world.",
+    "Allah's bestowing favours on the people of corruption in this world is not a sign of love; rather it is a gradual leading on and a hastening of good things for them, so that when they meet Allah they have no share in the Hereafter except punishment.",
+    "In it is consolation for the people of faith among the poor and the destitute.",
+    "Making one renounce this world and encouraging towards the Hereafter."
+   ],
+   "backTranslation": "Encouraging towards the lasting bliss of Paradise, and warning against the painful punishment of the Fire. Glad tidings of what Allah has prepared for those who do good, and a warning of what Allah has prepared for the disobedient. The bliss of the Hereafter makes one forget the hardship and poverty of this world, and the punishment of the Hereafter makes one forget the bliss and pleasures of this world. Allah's bestowing favours on the people of corruption in this world is not a sign of love; rather it is a gradual leading on and a hastening of good things for them, so that when they meet Allah they have no share in the Hereafter except punishment. In it is consolation for the people of faith among the poor and the destitute. Making one renounce this world and encouraging towards the Hereafter.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.iman",
+    "s.jannah",
+    "s.nar"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4252:sharh",
+   "hadith": "4252",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم يسأله أفضل الصدقة، فقال له: أن تتصدق وأنت صحيح البدن شحيح النفس، تخاف من الفقر إن طالت بك حياتك، وتطمع في الغِنى؛ ولا تؤخر الصدقة حتى إذا جاءك الموت وعلمت أنك خارج من الدنيا قلت لفلان كذا من المال صدقة أو وصية، ولفلان كذا من المال صدقة أو وصية؛ وقد كان المال لغيرك الذي يرثك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "ഒരാൾ നബി ﷺ യുടെ അടുക്കൽ വന്ന് ഏറ്റവും ശ്രേഷ്ഠമായ ദാനത്തെക്കുറിച്ച് ചോദിച്ചു; അപ്പോൾ അവിടുന്ന് അയാളോട് പറഞ്ഞു: നീ ശരീരാരോഗ്യമുള്ളവനും മനസ്സിൽ പിശുക്കുള്ളവനുമായിരിക്കെ, നിന്റെ ആയുസ്സ് നീണ്ടാൽ ദാരിദ്ര്യം ഭയന്നും ഐശ്വര്യം ആഗ്രഹിച്ചും ദാനം ചെയ്യലാണ്;",
+    "മരണം നിന്റെ അടുക്കൽ വരികയും നീ ഇഹലോകത്ത് നിന്ന് പുറത്തുപോവുകയാണെന്ന് അറിയുകയും ചെയ്യുമ്പോൾ: ഇന്നാലിന്നവന് ഇത്ര സമ്പത്ത് ദാനമോ വസ്വിയ്യത്തോ, ഇന്നാലിന്നവന് ഇത്ര സമ്പത്ത് ദാനമോ വസ്വിയ്യത്തോ എന്ന് നീ പറയുന്നതുവരെ ദാനം വൈകിപ്പിക്കരുത്;",
+    "അപ്പോഴേക്കും ആ സമ്പത്ത് നിന്റെ അനന്തരാവകാശിയായ മറ്റൊരാളുടേതായി കഴിഞ്ഞിരിക്കും."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ഒരാൾ നബി ﷺ യുടെ അടുക്കൽ വന്ന് ഏറ്റവും ശ്രേഷ്ഠമായ ദാനത്തെക്കുറിച്ച് ചോദിച്ചു; അപ്പോൾ അവിടുന്ന് അയാളോട് പറഞ്ഞു: നീ ശരീരാരോഗ്യമുള്ളവനും മനസ്സിൽ പിശുക്കുള്ളവനുമായിരിക്കെ, നിന്റെ ആയുസ്സ് നീണ്ടാൽ ദാരിദ്ര്യം ഭയന്നും ഐശ്വര്യം ആഗ്രഹിച്ചും ദാനം ചെയ്യലാണ്; മരണം നിന്റെ അടുക്കൽ വരികയും നീ ഇഹലോകത്ത് നിന്ന് പുറത്തുപോവുകയാണെന്ന് അറിയുകയും ചെയ്യുമ്പോൾ: ഇന്നാലിന്നവന് ഇത്ര സമ്പത്ത് ദാനമോ വസ്വിയ്യത്തോ, ഇന്നാലിന്നവന് ഇത്ര സമ്പത്ത് ദാനമോ വസ്വിയ്യത്തോ എന്ന് നീ പറയുന്നതുവരെ ദാനം വൈകിപ്പിക്കരുത്; അപ്പോഴേക്കും ആ സമ്പത്ത് നിന്റെ അനന്തരാവകാശിയായ മറ്റൊരാളുടേതായി കഴിഞ്ഞിരിക്കും.",
+   "backSentences": [
+    "A man came to the Prophet, may Allah's peace and blessings be upon him, asking him about the best charity, and he said to him: that you give charity while you are healthy in body and stingy in soul, fearing poverty if your life is long, and longing for wealth;",
+    "and do not delay charity until, when death comes to you and you know that you are leaving this world, you say: to so-and-so such an amount of wealth as charity or bequest, and to so-and-so such an amount of wealth as charity or bequest;",
+    "when the wealth has already become another's, the one who inherits from you."
+   ],
+   "backTranslation": "A man came to the Prophet, may Allah's peace and blessings be upon him, asking him about the best charity, and he said to him: that you give charity while you are healthy in body and stingy in soul, fearing poverty if your life is long, and longing for wealth; and do not delay charity until, when death comes to you and you know that you are leaving this world, you say: to so-and-so such an amount of wealth as charity or bequest, and to so-and-so such an amount of wealth as charity or bequest; when the wealth has already become another's, the one who inherits from you.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.nabi",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4252:benefits",
+   "hadith": "4252",
+   "field": "benefits",
+   "ar": [
+    "صدقة الصحة أفضل من صدقة المرض؛ لأن الشح غالب على الإنسان في حال الصحة، فإذا سمح بها وتصدق دل ذلك على صدق نيته وعظيم محبته لله -تعالى-.",
+    "الترغيب في المسارعة إلى الخيرات، وأداء الصدقات قبل نزول بوادر الموت بالإنسان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "രോഗാവസ്ഥയിലെ ദാനത്തേക്കാൾ ശ്രേഷ്ഠമാണ് ആരോഗ്യാവസ്ഥയിലെ ദാനം;",
+    "കാരണം ആരോഗ്യമുള്ള അവസ്ഥയിൽ പിശുക്ക് മനുഷ്യനെ കീഴടക്കിയിരിക്കും; അപ്പോൾ അവൻ ഉദാരനായി ദാനം ചെയ്താൽ, അത് അവന്റെ ഉദ്ദേശ്യത്തിന്റെ സത്യസന്ധതയെയും അത്യുന്നതനായ അല്ലാഹുവിനോടുള്ള അവന്റെ സ്നേഹത്തിന്റെ മഹത്വത്തെയും കുറിക്കുന്നു.",
+    "നന്മകളിലേക്ക് ധൃതിപ്പെടാനും മരണത്തിന്റെ ലക്ഷണങ്ങൾ മനുഷ്യന് ഇറങ്ങുന്നതിനുമുമ്പ് ദാനങ്ങൾ നൽകാനുമുള്ള പ്രോത്സാഹനം."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "രോഗാവസ്ഥയിലെ ദാനത്തേക്കാൾ ശ്രേഷ്ഠമാണ് ആരോഗ്യാവസ്ഥയിലെ ദാനം; കാരണം ആരോഗ്യമുള്ള അവസ്ഥയിൽ പിശുക്ക് മനുഷ്യനെ കീഴടക്കിയിരിക്കും; അപ്പോൾ അവൻ ഉദാരനായി ദാനം ചെയ്താൽ, അത് അവന്റെ ഉദ്ദേശ്യത്തിന്റെ സത്യസന്ധതയെയും അത്യുന്നതനായ അല്ലാഹുവിനോടുള്ള അവന്റെ സ്നേഹത്തിന്റെ മഹത്വത്തെയും കുറിക്കുന്നു.",
+    "നന്മകളിലേക്ക് ധൃതിപ്പെടാനും മരണത്തിന്റെ ലക്ഷണങ്ങൾ മനുഷ്യന് ഇറങ്ങുന്നതിനുമുമ്പ് ദാനങ്ങൾ നൽകാനുമുള്ള പ്രോത്സാഹനം."
+   ],
+   "backSentences": [
+    "Charity in health is better than charity in illness;",
+    "because stinginess dominates a person in the state of health, so if he is generous with it and gives charity, that shows the truthfulness of his intention and the greatness of his love for Allah, the Exalted.",
+    "Encouraging hastening to good deeds, and paying charities before the first signs of death come upon a person."
+   ],
+   "backTranslation": "Charity in health is better than charity in illness; because stinginess dominates a person in the state of health, so if he is generous with it and gives charity, that shows the truthfulness of his intention and the greatness of his love for Allah, the Exalted. Encouraging hastening to good deeds, and paying charities before the first signs of death come upon a person.",
+   "glossaryTerms": [
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
