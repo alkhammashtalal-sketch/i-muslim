@@ -45,6 +45,7 @@ import { isFridayYmd, sunanLine, sunanRowLabel, sunanRowName, type SunanPart } f
 import { cardHijri, occasionWhen } from '../v2/home/occasions'
 import { HOME } from '../v2/home/strings'
 import { buildMore, type WidgetMore } from './widget-more'
+import { saveAdhkarOrder } from './widget-adhkar'
 
 
 /** The Complex's Uthmanic text of an ayah and its sura's title, from the Complex's file the app carries (add-on
@@ -374,7 +375,12 @@ export function skyOfDay(start: number, d: Pick<DayTimes, 'fajr' | 'sunrise' | '
   ]
 }
 
-type Bridge = { write(o: { json: string }): Promise<void>; read(): Promise<{ json: string | null }> }
+type Bridge = {
+  write(o: { json: string }): Promise<void>
+  read(): Promise<{ json: string | null }>
+  /** iOS: the adhkar widget's order (add-on 0072-add247 §1.4); not on Android. */
+  adhkarOrder?(): Promise<{ order: string | null }>
+}
 const WidgetBridge = registerPlugin<Bridge>('WidgetBridge')
 
 let busy: Promise<void> | null = null
@@ -401,6 +407,8 @@ export function syncWidgets(): Promise<void> {
         deviceStorage.setItem(TASBIH_KEY, JSON.stringify({ ...st, n: prev.tasbih.n, step: prev.tasbih.step, total: prev.tasbih.total, day: prev.tasbih.day }))
         window.dispatchEvent(new Event('muslim:tasbih'))
       }
+      // The adhkar widget's order, as the reader set it in the widget, kept by the app (widget-adhkar.ts).
+      if (platform() === 'ios') saveAdhkarOrder(await WidgetBridge.adhkarOrder?.().then((r) => r.order, () => null))
       const data = await buildWidgetData(new Date(), { previous: prev })
       await WidgetBridge.write({ json: JSON.stringify(data) })
     } catch {

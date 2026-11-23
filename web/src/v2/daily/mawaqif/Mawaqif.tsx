@@ -21,7 +21,7 @@ import { mawaqifTabPath } from './mawaqif-tab'
 import { fill } from '../format'
 import { IcCarAuto, IcMic, IcNfc } from './icons'
 import { HisnMeaning, useHisn } from '../adhkar/hisn'
-import { mawaqifRoute, situation, situations, stepsOf, type MawaqifItem, type Situation } from './mawaqif-model'
+import { firstStep, mawaqifRoute, situation, situations, stepsOf, type MawaqifItem, type Situation } from './mawaqif-model'
 import { mawaqifTrOf, useMawaqifTr } from './mawaqif-langs'
 import { keepScreenOn } from './keep-awake'
 import { MAWAQIF } from './strings-mawaqif'
@@ -84,7 +84,7 @@ function FullHadith({ item }: { item: MawaqifItem }) {
   )
 }
 
-function SituationPage({ sit, step }: { sit: Situation; step: string | null }) {
+function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: string | null; dhikr?: number | null }) {
   const { lang, content } = useI18n()
   const s = MAWAQIF[lang]
   // HadeethEnc's grade and takhrij in the reader's language beside the Arabic (add-on 0072-add160)
@@ -93,7 +93,7 @@ function SituationPage({ sit, step }: { sit: Situation; step: string | null }) {
   const m2 = useMethod2(lang !== 'ar' ? content : 'ar')
   const hisn = useHisn()
   const steps = useMemo(() => stepsOf(sit), [sit])
-  const first = Math.max(0, step ? steps.findIndex((x) => x.stage.id === step) : 0)
+  const first = firstStep(steps, step, dhikr)
   const [at, setAt] = useState(first)
   useEffect(() => setAt(first), [first])
   useEffect(() => keepScreenOn(), [])
@@ -261,6 +261,6 @@ export function Mawaqif() {
   })
   if (!situations().length || !r || toTab) return null
   if (r.page === 'auto') return isAndroid() ? <AutoAndroid /> : <Auto />
-  if (r.page === 'situation') return sit ? <SituationPage key={sit.id} sit={sit} step={r.step} /> : null
+  if (r.page === 'situation') return sit ? <SituationPage key={sit.id} sit={sit} step={r.step} dhikr={r.item} /> : null
   return null
 }

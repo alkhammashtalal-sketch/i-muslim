@@ -23,6 +23,7 @@ vi.stubGlobal('window', { dispatchEvent: (e: Event) => void events.push(e.type),
 
 const ROOT = path.resolve(__dirname, '../..')
 const SWIFT = fs.readFileSync(path.join(ROOT, 'web/ios/App/MuslimWidgets/NameViews.swift'), 'utf8')
+const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 const NAMES = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/names-daily.json'), 'utf8')) as {
   epoch: string
   entries: { n: number; ayah: string | null; hadith: string | null; meaningAyah: string | null; tafsirOf: string | null; duas: { kind: string; id: string }[]; readings: unknown }[]
@@ -183,14 +184,18 @@ describe('§4.1–§4.3 the views (NameViews.swift)', () => {
     expect(SWIFT).toMatch(/ForEach\(PageDots\.order\(count, rtl: rtl\)/)
     const body = SWIFT.slice(SWIFT.indexOf('struct PageDots'), SWIFT.indexOf('struct NamePill'))
     expect(body).toContain('.environment(\\.layoutDirection, .leftToRight)')
-    // One call, in NamePager (add-on 0072-add54: «السابق», the dots, «التالي»), which both sizes use with the data's
-    // direction.
+    // One call in NamePager (add-on 0072-add54), and one in the text widgets' pager (add-on 0072-add247 §1.2,
+    // Paging.swift MWPagerRow), which both sizes of the name use (NamePagedBox) with the data's direction.
     const calls = SWIFT.match(/PageDots\(count:[^\n]*/g) ?? []
     expect(calls.length).toBe(1)
     expect(calls[0]).toContain('rtl: rtl')
-    const pagers = SWIFT.match(/NamePager\(labels: data\.labels[^\n]*\n[^\n]*/g) ?? []
-    expect(pagers.length).toBe(2)
-    for (const c of pagers) expect(c).toContain('rtl: data.rtl')
+    const paging = read('web/ios/App/MuslimWidgets/Paging.swift')
+    const rows = paging.match(/PageDots\(count:[^\n]*/g) ?? []
+    expect(rows.length).toBe(1)
+    expect(rows[0]).toContain('rtl: rtl')
+    expect(SWIFT.match(/NamePagedBox\(data: data, day: day/g) ?? []).toHaveLength(2)
+    const box = read('web/ios/App/MuslimWidgets/PagedViews.swift')
+    expect(box.slice(box.indexOf('struct NamePagedBox'))).toMatch(/MWPagerRow\(state: st, labels: data\.labels, digits: data\.tasbih\.digits, s: s \* rowScale, rtl: data\.rtl\)/)
   })
   it('the shamsa’s mask is clear at the inscribed circle, before the square’s sides', () => {
     expect(SWIFT).toContain('.mask(RadialGradient(stops: ShamsaName.fade, center: .center, startRadius: 0, endRadius: d * 0.5))')

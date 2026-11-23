@@ -9,7 +9,8 @@ let pending: CardId | null = null
 
 /** The card a /card/<id> path names, or null. Pure. */
 export function cardOfPath(path: string): CardId | null {
-  const m = /^\/card\/([A-Za-z]+)\/?$/.exec(path)
+  // A widget's link may carry its page (…?wp=2, add-on 0072-add247 §1.1): the card is the same.
+  const m = /^\/card\/([A-Za-z]+)\/?(?:[?#].*)?$/.exec(path)
   return m && isCardId(m[1]) ? m[1] : null
 }
 
