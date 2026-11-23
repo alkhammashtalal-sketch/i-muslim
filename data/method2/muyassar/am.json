@@ -15267,6 +15267,174 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:29",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، لا يحل لكم أن يأكل بعضكم مال بعض بغير حق، إلا أن يكون وَفْقَ الشرع والكسب الحلال عن تراض منكم، ولا يقتل بعضكم بعضًا فتهلكوا أنفسكم بارتكاب محارم الله ومعاصيه. إن الله كان بكم رحيمًا في كل ما أمركم به، ونهاكم عنه.",
+   "sentences": [
+    "እናንተ በአላህና በመልክተኛው ያመናችሁ፣ በሕጉም የሠራችሁ ሆይ፣ ከፊላችሁ የከፊሉን ገንዘብ ያለ አግባብ ሊበላ አይፈቀድላችሁም፤ በሕጉ መሠረትና ከእናንተ በመዋደድ በኾነ በተፈቀደ ገቢ ካልኾነ በስተቀር፤ ከፊላችሁም ከፊሉን አይግደል፤ የአላህን እርም ነገሮችና ወንጀሎቹን በመፈጸም ነፍሶቻችሁን ታጠፋላችሁና።",
+    "አላህ ባዘዛችሁና በከለከላችሁ ነገር ሁሉ ለእናንተ አዛኝ ነው።"
+   ],
+   "text": "እናንተ በአላህና በመልክተኛው ያመናችሁ፣ በሕጉም የሠራችሁ ሆይ፣ ከፊላችሁ የከፊሉን ገንዘብ ያለ አግባብ ሊበላ አይፈቀድላችሁም፤ በሕጉ መሠረትና ከእናንተ በመዋደድ በኾነ በተፈቀደ ገቢ ካልኾነ በስተቀር፤ ከፊላችሁም ከፊሉን አይግደል፤ የአላህን እርም ነገሮችና ወንጀሎቹን በመፈጸም ነፍሶቻችሁን ታጠፋላችሁና። አላህ ባዘዛችሁና በከለከላችሁ ነገር ሁሉ ለእናንተ አዛኝ ነው።",
+   "backSentences": [
+    "O you who have believed in Allah and His Messenger and have acted by His law, it is not permitted to you that some of you eat the wealth of others without right; except that it be by the law and by permitted earning by mutual agreement among you; and let not some of you kill others; for you destroy yourselves by committing what Allah has forbidden and the acts of disobedience to Him.",
+    "Allah is merciful to you in all that He commanded you and forbade you."
+   ],
+   "backTranslation": "O you who have believed in Allah and His Messenger and have acted by His law, it is not permitted to you that some of you eat the wealth of others without right; except that it be by the law and by permitted earning by mutual agreement among you; and let not some of you kill others; for you destroy yourselves by committing what Allah has forbidden and the acts of disobedience to Him. Allah is merciful to you in all that He commanded you and forbade you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:30",
+   "ar": "ومن يرتكب ما نهى الله عنه من أخذ المال الحرام كالسرقة والغصب والغش معتديًا متجاوزًا حد الشرع، فسوف يدخله الله نارًا يقاسي حرَّها، وكان ذلك على الله يسيرًا.",
+   "sentences": [
+    "አላህ የከለከለውን እርም ገንዘብ መውሰድን፣ እንደ ስርቆት፣ ቅሚያና ማጭበርበር፣ ወሰን አላፊና የሕግን ወሰን ተሻጋሪ ኾኖ የሚፈጽም ሰው፣ አላህ ሙቀቷን የሚቀምስባትን «እሳትን» [አን-ኒሳእ 4:30፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] ያገባዋል፤ «ይኸም በአላህ ላይ ገር» [አን-ኒሳእ 4:30፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] ነው።"
+   ],
+   "text": "አላህ የከለከለውን እርም ገንዘብ መውሰድን፣ እንደ ስርቆት፣ ቅሚያና ማጭበርበር፣ ወሰን አላፊና የሕግን ወሰን ተሻጋሪ ኾኖ የሚፈጽም ሰው፣ አላህ ሙቀቷን የሚቀምስባትን «እሳትን» [አን-ኒሳእ 4:30፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] ያገባዋል፤ «ይኸም በአላህ ላይ ገር» [አን-ኒሳእ 4:30፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] ነው።",
+   "backSentences": [
+    "Whoever commits what Allah has forbidden, of taking forbidden wealth, such as theft, seizing by force and cheating, as a transgressor going beyond the limit of the law, Allah will admit him into \"a fire\" [4:30, translation of the meanings by Sadiq] whose heat he suffers; \"and that is easy for Allah\" [4:30, translation of the meanings by Sadiq]."
+   ],
+   "backTranslation": "Whoever commits what Allah has forbidden, of taking forbidden wealth, such as theft, seizing by force and cheating, as a transgressor going beyond the limit of the law, Allah will admit him into \"a fire\" [4:30, translation of the meanings by Sadiq] whose heat he suffers; \"and that is easy for Allah\" [4:30, translation of the meanings by Sadiq].",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:30",
+     "sura": 4,
+     "aya": 30,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እሳትን",
+     "ar": "نَارًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:30",
+     "sura": 4,
+     "aya": 30,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ይኸም በአላህ ላይ ገር",
+     "ar": "وَكَانَ ذَٰلِكَ عَلَى اللَّهِ يَسِيرًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:31",
+   "ar": "إن تبتعدوا -أيها المؤمنون- عن كبائر الذنوب كالإشراك بالله وعقوق الوالدين وقَتْلِ النفس بغير الحق وغير ذلك، نكفِّر عنكم ما دونها من الصغائر، وندخلكم مدخلا كريمًا، وهو الجنَّة.",
+   "sentences": [
+    "ምእምናን ሆይ፣ ከታላላቅ ኀጢአቶች፣ እንደ በአላህ ማጋራት፣ ወላጆችን አለመታዘዝ፣ ያለ አግባብ ነፍስን መግደልና ከሌሎችም ብትርቁ ከእነርሱ በታች ያሉትን ትናንሽ ኀጢአቶች ከእናንተ እናብሳለን፤ የተከበረንም መግቢያ እናገባችኋለን፤ እርሱም ገነት ነው።"
+   ],
+   "text": "ምእምናን ሆይ፣ ከታላላቅ ኀጢአቶች፣ እንደ በአላህ ማጋራት፣ ወላጆችን አለመታዘዝ፣ ያለ አግባብ ነፍስን መግደልና ከሌሎችም ብትርቁ ከእነርሱ በታች ያሉትን ትናንሽ ኀጢአቶች ከእናንተ እናብሳለን፤ የተከበረንም መግቢያ እናገባችኋለን፤ እርሱም ገነት ነው።",
+   "backSentences": [
+    "O believers, if you keep away from the great sins, such as associating partners with Allah, disobeying parents, killing a soul without right, and others, We will wipe away from you the small sins that are below them; and We will admit you to an honoured entrance, and that is the Garden."
+   ],
+   "backTranslation": "O believers, if you keep away from the great sins, such as associating partners with Allah, disobeying parents, killing a soul without right, and others, We will wipe away from you the small sins that are below them; and We will admit you to an honoured entrance, and that is the Garden.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:32",
+   "ar": "ولا تتمنوا ما فضَّل الله به بعضكم على بعض، في المواهب والأرزاق وغير ذلك، فقد جعل الله للرجال نصيبًا مقدَّرًا من الجزاء بحسب عملهم، وجعل للنساء نصيبًا مما عملن، واسألوا الله الكريم الوهاب يُعْطِكم من فضله بدلا من التمني. إن الله كان بكل شيء عليمًا، وهو أعلم بما يصلح عباده فيما قسمه لهم من خير.",
+   "sentences": [
+    "«አላህም ከፊላችሁን በከፊሉ ላይ በእርሱ ያበለጠበትን ጸጋ አትመኙ» [አን-ኒሳእ 4:32፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በችሎታዎችና በሲሳዮች በሌላም ነገር –፤ አላህ ለወንዶች እንደ ሥራቸው ከምንዳ የተወሰነ ድርሻ አድርጓል፤ ለሴቶችም ከሠሩት ድርሻ አድርጓል፤ ከመመኘት ይልቅም ቸሩንና ለጋሱን አላህ ከችሮታው እንዲሰጣችሁ ለምኑት።",
+    "«አላህ በነገሩ ሁሉ ዐዋቂ» [አን-ኒሳእ 4:32፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] ነው፤ እርሱም ለባሮቹ ከመልካም ነገር በደለደለላቸው ውስጥ የሚያበጃቸውን ይበልጥ ዐዋቂ ነው።"
+   ],
+   "text": "«አላህም ከፊላችሁን በከፊሉ ላይ በእርሱ ያበለጠበትን ጸጋ አትመኙ» [አን-ኒሳእ 4:32፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በችሎታዎችና በሲሳዮች በሌላም ነገር –፤ አላህ ለወንዶች እንደ ሥራቸው ከምንዳ የተወሰነ ድርሻ አድርጓል፤ ለሴቶችም ከሠሩት ድርሻ አድርጓል፤ ከመመኘት ይልቅም ቸሩንና ለጋሱን አላህ ከችሮታው እንዲሰጣችሁ ለምኑት። «አላህ በነገሩ ሁሉ ዐዋቂ» [አን-ኒሳእ 4:32፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] ነው፤ እርሱም ለባሮቹ ከመልካም ነገር በደለደለላቸው ውስጥ የሚያበጃቸውን ይበልጥ ዐዋቂ ነው።",
+   "backSentences": [
+    "\"And do not wish for the favour by which Allah has preferred some of you over others\" [4:32, translation of the meanings by Sadiq] – in gifts and provisions and other things –; Allah has made for men a fixed share of the reward according to their work, and He has made for women a share of what they worked; and instead of wishing, ask Allah, the Generous, the Bestower, to give you of His bounty.",
+    "\"Allah is knowing of every thing\" [4:32, translation of the meanings by Sadiq]; and He knows best what sets His servants right in what He has apportioned to them of good."
+   ],
+   "backTranslation": "\"And do not wish for the favour by which Allah has preferred some of you over others\" [4:32, translation of the meanings by Sadiq] – in gifts and provisions and other things –; Allah has made for men a fixed share of the reward according to their work, and He has made for women a share of what they worked; and instead of wishing, ask Allah, the Generous, the Bestower, to give you of His bounty. \"Allah is knowing of every thing\" [4:32, translation of the meanings by Sadiq]; and He knows best what sets His servants right in what He has apportioned to them of good.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:32",
+     "sura": 4,
+     "aya": 32,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህም ከፊላችሁን በከፊሉ ላይ በእርሱ ያበለጠበትን ጸጋ አትመኙ",
+     "ar": "وَلَا تَتَمَنَّوْا مَا فَضَّلَ اللَّهُ بِهِ بَعْضَكُمْ عَلَىٰ بَعْضٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:32",
+     "sura": 4,
+     "aya": 32,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህ በነገሩ ሁሉ ዐዋቂ",
+     "ar": "إِنَّ اللَّهَ كَانَ بِكُلِّ شَيْءٍ عَلِيمًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:33",
+   "ar": "ولكل واحد منكم جعلنا ورثة يرثون مما ترك الوالدان والأقربون، والذين تحالفتم معهم بالأيمان المؤكدة على النصرة وإعطائهم شيئًا من الميراث فأعطوهم ما قُدِّر لهم. والميراث بالتحالف كان في أول الإسلام، ثم رُفع حكمه بنزول آيات المواريث. إن الله كان مُطَّلِعًا على كل شيء من أعمالكم، وسيجازيكم على ذلك.",
+   "sentences": [
+    "ለእያንዳንዳችሁም ወላጆችና የቅርብ ዘመዶች ከተዉት የሚወርሱ ወራሾችን አድርገናል፤ እነዚያንም በመረዳዳትና ከውርሱ የተወሰነን ነገር በመስጠት ላይ በጠነከሩ መሐላዎች የተማማላችኋቸውን የተወሰነላቸውን ስጧቸው።",
+    "በመማማል መውረስ በእስልምና መጀመሪያ ላይ ነበር፤ ከዚያም የውርስ አንቀጾች በመውረዳቸው ሕጉ ተነሣ።",
+    "«አላህ በነገሩ ሁሉ ዐዋቂ» [አን-ኒሳእ 4:33፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] ነው – ከሥራዎቻችሁ በሁሉም ነገር ላይ ተመልካች ነው –፤ በዚያም ላይ ይመነዳችኋል።"
+   ],
+   "text": "ለእያንዳንዳችሁም ወላጆችና የቅርብ ዘመዶች ከተዉት የሚወርሱ ወራሾችን አድርገናል፤ እነዚያንም በመረዳዳትና ከውርሱ የተወሰነን ነገር በመስጠት ላይ በጠነከሩ መሐላዎች የተማማላችኋቸውን የተወሰነላቸውን ስጧቸው። በመማማል መውረስ በእስልምና መጀመሪያ ላይ ነበር፤ ከዚያም የውርስ አንቀጾች በመውረዳቸው ሕጉ ተነሣ። «አላህ በነገሩ ሁሉ ዐዋቂ» [አን-ኒሳእ 4:33፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] ነው – ከሥራዎቻችሁ በሁሉም ነገር ላይ ተመልካች ነው –፤ በዚያም ላይ ይመነዳችኋል።",
+   "backSentences": [
+    "And for each one of you We have made heirs who inherit from what the parents and the near relatives left; and those with whom you made a pact by firm oaths on helping one another and on giving them something of the inheritance, give them what was fixed for them.",
+    "Inheriting by pact was at the beginning of Islam; then its ruling was lifted by the coming down of the verses of inheritance.",
+    "\"Allah is knowing of every thing\" [4:33, translation of the meanings by Sadiq] – He looks over every thing of your deeds –; and He will reward you for that."
+   ],
+   "backTranslation": "And for each one of you We have made heirs who inherit from what the parents and the near relatives left; and those with whom you made a pact by firm oaths on helping one another and on giving them something of the inheritance, give them what was fixed for them. Inheriting by pact was at the beginning of Islam; then its ruling was lifted by the coming down of the verses of inheritance. \"Allah is knowing of every thing\" [4:33, translation of the meanings by Sadiq] – He looks over every thing of your deeds –; and He will reward you for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:33",
+     "sura": 4,
+     "aya": 33,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህ በነገሩ ሁሉ ዐዋቂ",
+     "ar": "إِنَّ اللَّهَ كَانَ عَلَىٰ كُلِّ شَيْءٍ شَهِيدًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
