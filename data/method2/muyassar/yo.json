@@ -13441,6 +13441,128 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:121",
+   "ar": "أولئك مآلهم جهنم، ولا يجدون عنها معدلا ولا ملجأً.",
+   "sentences": [
+    "Àwọn wọ̀nyẹn, Jahanamọ ni àbọ̀ wọn, wọn kò sì níí rí ọ̀nà àbáyọ tàbí ibùsásí kúrò níbẹ̀."
+   ],
+   "text": "Àwọn wọ̀nyẹn, Jahanamọ ni àbọ̀ wọn, wọn kò sì níí rí ọ̀nà àbáyọ tàbí ibùsásí kúrò níbẹ̀.",
+   "backSentences": [
+    "Those, Hell is their end, and they will not find a way out or a place of refuge from it."
+   ],
+   "backTranslation": "Those, Hell is their end, and they will not find a way out or a place of refuge from it.",
+   "glossaryTerms": [
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:122",
+   "ar": "والذين صَدَقوا في إيمانهم بالله تعالى، وأتبعوا الإيمان بالأعمال الصالحة سيدخلهم الله -بفضله- جنات تجري من تحت أشجارها الأنهار ماكثين فيها أبدًا، وعدا من الله تعالى الذي لا يخلف وعده. ولا أحد أصدق من الله تعالى في قوله ووعده.",
+   "sentences": [
+    "Àwọn tí wọ́n jẹ́ olódodo nínú ìgbàgbọ́ wọn nínú Allāhu – Ẹni gíga –, tí wọ́n sì fi àwọn iṣẹ́ rere tẹ̀lé ìgbàgbọ́ náà, Allāhu – pẹ̀lú oore àjùlọ Rẹ̀ – máa mú wọn wọ inú àwọn Ọgbà Ìdẹ̀ra tí àwọn odò ń ṣàn ní ìsàlẹ̀ àwọn igi rẹ̀, wọn yóò máa gbé inú rẹ̀ títí láéláé; àdéhùn ni láti ọ̀dọ̀ Allāhu – Ẹni gíga – tí kì í yẹ àdéhùn Rẹ̀.",
+    "Kò sì sí ẹni tí ó sọ òdodo ju Allāhu – Ẹni gíga – lọ nínú ọ̀rọ̀ Rẹ̀ àti àdéhùn Rẹ̀."
+   ],
+   "text": "Àwọn tí wọ́n jẹ́ olódodo nínú ìgbàgbọ́ wọn nínú Allāhu – Ẹni gíga –, tí wọ́n sì fi àwọn iṣẹ́ rere tẹ̀lé ìgbàgbọ́ náà, Allāhu – pẹ̀lú oore àjùlọ Rẹ̀ – máa mú wọn wọ inú àwọn Ọgbà Ìdẹ̀ra tí àwọn odò ń ṣàn ní ìsàlẹ̀ àwọn igi rẹ̀, wọn yóò máa gbé inú rẹ̀ títí láéláé; àdéhùn ni láti ọ̀dọ̀ Allāhu – Ẹni gíga – tí kì í yẹ àdéhùn Rẹ̀. Kò sì sí ẹni tí ó sọ òdodo ju Allāhu – Ẹni gíga – lọ nínú ọ̀rọ̀ Rẹ̀ àti àdéhùn Rẹ̀.",
+   "backSentences": [
+    "Those who are true in their faith in Allah – the Exalted – and follow faith with righteous deeds, Allah – by His favour – will make them enter Gardens with rivers flowing beneath their trees, staying in them for ever; it is a promise from Allah – the Exalted – Who does not break His promise.",
+    "And there is no one truer than Allah – the Exalted – in His word and His promise."
+   ],
+   "backTranslation": "Those who are true in their faith in Allah – the Exalted – and follow faith with righteous deeds, Allah – by His favour – will make them enter Gardens with rivers flowing beneath their trees, staying in them for ever; it is a promise from Allah – the Exalted – Who does not break His promise. And there is no one truer than Allah – the Exalted – in His word and His promise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:124",
+   "ar": "ومن يعمل من الأعمال الصالحة من ذكر أو أنثى، وهو مؤمن بالله تعالى وبما أنزل من الحق، فأولئك يدخلهم الله الجنة دار النعيم المقيم، ولا يُنْقَصون من ثواب أعمالهم شيئًا، ولو كان مقدار النقرة في ظهر النواة.",
+   "sentences": [
+    "Ẹnikẹ́ni tí ó bá ṣe nínú àwọn iṣẹ́ rere, yálà ọkùnrin tàbí obìnrin, tí ó sì jẹ́ onígbàgbọ́ nínú Allāhu – Ẹni gíga – àti nínú òdodo tí Ó sọ̀kalẹ̀, àwọn wọ̀nyẹn ni Allāhu máa mú wọ inú Ọgbà Ìdẹ̀ra, ibùgbé ìdẹ̀ra tí kò níí tán, a kò sì níí dín ohunkóhun kù nínú ẹ̀san iṣẹ́ wọn, kódà bí ó bá jẹ́ òdiwọ̀n àmì kékeré tí ó wà ní ẹ̀yìn kóró èso dàbínú."
+   ],
+   "text": "Ẹnikẹ́ni tí ó bá ṣe nínú àwọn iṣẹ́ rere, yálà ọkùnrin tàbí obìnrin, tí ó sì jẹ́ onígbàgbọ́ nínú Allāhu – Ẹni gíga – àti nínú òdodo tí Ó sọ̀kalẹ̀, àwọn wọ̀nyẹn ni Allāhu máa mú wọ inú Ọgbà Ìdẹ̀ra, ibùgbé ìdẹ̀ra tí kò níí tán, a kò sì níí dín ohunkóhun kù nínú ẹ̀san iṣẹ́ wọn, kódà bí ó bá jẹ́ òdiwọ̀n àmì kékeré tí ó wà ní ẹ̀yìn kóró èso dàbínú.",
+   "backSentences": [
+    "Whoever does some of the righteous deeds, whether male or female, while he is a believer in Allah – the Exalted – and in the truth He sent down, those are the ones Allah will make enter the Garden, the home of bliss that does not end, and nothing will be lessened from the reward of their deeds, even if it is the size of the little mark on the back of a date stone."
+   ],
+   "backTranslation": "Whoever does some of the righteous deeds, whether male or female, while he is a believer in Allah – the Exalted – and in the truth He sent down, those are the ones Allah will make enter the Garden, the home of bliss that does not end, and nothing will be lessened from the reward of their deeds, even if it is the size of the little mark on the back of a date stone.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:125",
+   "ar": "لا أحد أحسن دينًا ممن انقاد بقلبه وسائر جوارحه لله تعالى وحده، وهو محسن، واتبع دين إبراهيم وشرعه، مائلا عن العقائد الفاسدة والشرائع الباطلة. وقد اصطفى الله إبراهيم -عليه الصلاة والسلام- واتخذه صفيّاً من بين سائر خلقه. وفي هذه الآية، إثبات صفة الخُلّة لله -تعالى- وهي أعلى مقامات المحبة، والاصطفاء.",
+   "sentences": [
+    "Kò sí ẹni tí ó dára ní ẹ̀sìn ju ẹni tí ó fi ọkàn rẹ̀ àti gbogbo oríkèé ara rẹ̀ tẹríba fún Allāhu – Ẹni gíga – nìkan, tí ó jẹ́ olùṣe-rere, tí ó sì tẹ̀lé ẹ̀sìn ’Ibrọ̄hīm àti òfin rẹ̀, ní ẹni tí ó yẹra fún àwọn ìgbàgbọ́ tí ó bàjẹ́ àti àwọn òfin asán.",
+    "Allāhu sì ti ṣà ’Ibrọ̄hīm – kí ìkẹ́ àti ọlà Allāhu máa bá a – lẹ́ṣà, Ó sì mú un ní àyànfẹ́ láàárín gbogbo ẹ̀dá Rẹ̀.",
+    "Nínú āyah yìí ni a ti fi ìròyìn al-khullah (jíjẹ́ àyànfẹ́) múlẹ̀ fún Allāhu – Ẹni gíga –, òun sì ni ipò tí ó ga jùlọ nínú àwọn ipò ìfẹ́ àti àṣàyàn."
+   ],
+   "text": "Kò sí ẹni tí ó dára ní ẹ̀sìn ju ẹni tí ó fi ọkàn rẹ̀ àti gbogbo oríkèé ara rẹ̀ tẹríba fún Allāhu – Ẹni gíga – nìkan, tí ó jẹ́ olùṣe-rere, tí ó sì tẹ̀lé ẹ̀sìn ’Ibrọ̄hīm àti òfin rẹ̀, ní ẹni tí ó yẹra fún àwọn ìgbàgbọ́ tí ó bàjẹ́ àti àwọn òfin asán. Allāhu sì ti ṣà ’Ibrọ̄hīm – kí ìkẹ́ àti ọlà Allāhu máa bá a – lẹ́ṣà, Ó sì mú un ní àyànfẹ́ láàárín gbogbo ẹ̀dá Rẹ̀. Nínú āyah yìí ni a ti fi ìròyìn al-khullah (jíjẹ́ àyànfẹ́) múlẹ̀ fún Allāhu – Ẹni gíga –, òun sì ni ipò tí ó ga jùlọ nínú àwọn ipò ìfẹ́ àti àṣàyàn.",
+   "backSentences": [
+    "There is no one better in religion than the one who submits with his heart and all his limbs to Allah – the Exalted – alone, while he is a doer of good, and follows the religion of Abraham and his law, turning away from corrupt beliefs and false laws.",
+    "And Allah chose Abraham – may the blessing and peace of Allah be upon him – and took him as His chosen one from among all His creatures.",
+    "In this ayah the attribute of al-khullah (being the chosen intimate) is affirmed for Allah – the Exalted –, and it is the highest of the stations of love and of choosing."
+   ],
+   "backTranslation": "There is no one better in religion than the one who submits with his heart and all his limbs to Allah – the Exalted – alone, while he is a doer of good, and follows the religion of Abraham and his law, turning away from corrupt beliefs and false laws. And Allah chose Abraham – may the blessing and peace of Allah be upon him – and took him as His chosen one from among all His creatures. In this ayah the attribute of al-khullah (being the chosen intimate) is affirmed for Allah – the Exalted –, and it is the highest of the stations of love and of choosing.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim"
+   ],
+   "termExceptions": {
+    "m.salah": "part of the blessing formula «عليه الصلاة والسلام» after Abraham, not the prayer: «kí ìkẹ́ àti ọlà Allāhu máa bá a»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:126",
+   "ar": "ولله جميع ما في هذا الكون من المخلوقات، فهي ملك له تعالى وحده. وكان الله تعالى بكل شيء محيطًا، لا يخفى عليه شيء من أمور خلقه.",
+   "sentences": [
+    "Ti Allāhu ni gbogbo ẹ̀dá tí ó wà nínú àgbáyé yìí, ohun ìní Rẹ̀ – Ẹni gíga – nìkan ni wọ́n.",
+    "“Allāhu sì ń jẹ́ Alámọ̀tán nípa gbogbo n̄ǹkan” [an-Nisā’ 4:126, ìtumọ̀ al-Ƙur’ān ti Mikail] – Ẹni gíga ni Ó –, kò sí ohun kan nínú àwọn ọ̀rọ̀ ẹ̀dá Rẹ̀ tí ó pamọ́ fún Un."
+   ],
+   "text": "Ti Allāhu ni gbogbo ẹ̀dá tí ó wà nínú àgbáyé yìí, ohun ìní Rẹ̀ – Ẹni gíga – nìkan ni wọ́n. “Allāhu sì ń jẹ́ Alámọ̀tán nípa gbogbo n̄ǹkan” [an-Nisā’ 4:126, ìtumọ̀ al-Ƙur’ān ti Mikail] – Ẹni gíga ni Ó –, kò sí ohun kan nínú àwọn ọ̀rọ̀ ẹ̀dá Rẹ̀ tí ó pamọ́ fún Un.",
+   "backSentences": [
+    "To Allah belong all the creatures that are in this universe; they are His property – the Exalted – alone.",
+    "\"Allah is the One whose knowledge takes in every thing\" [4:126, translation of the meanings by Mikail] – Exalted is He –, nothing of the affairs of His creatures is hidden from Him."
+   ],
+   "backTranslation": "To Allah belong all the creatures that are in this universe; they are His property – the Exalted – alone. \"Allah is the One whose knowledge takes in every thing\" [4:126, translation of the meanings by Mikail] – Exalted is He –, nothing of the affairs of His creatures is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:126",
+     "sura": 4,
+     "aya": 126,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu sì ń jẹ́ Alámọ̀tán nípa gbogbo n̄ǹkan",
+     "ar": "وَكَانَ اللَّهُ بِكُلِّ شَيْءٍ مُّحِيطًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
