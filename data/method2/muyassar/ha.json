@@ -2279,6 +2279,139 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:99",
+   "ar": "أفأمن أهل القرى المكذبة مَكْرَ الله وإمهاله لهم؛ استدراجًا لهم بما أنعم عليهم في دنياهم عقوبة لمكرهم؟ فلا يأمن مكر الله إلا القوم الهالكون.",
+   "sentences": [
+    "Shin fa, mutãnen alƙaryu mãsu ƙaryatãwa sun amince wa makarun Allah da jinkirin da Yake yi musu;",
+    "dõmin janyo su sannu-sannu da abin da Ya ni'imta su da shi a dũniyarsu, a matsayin azãba ga makircinsu?",
+    "“To, bãbu mai amince wa makarun Allah fãce mutãne” [Sũrar Al-A'raf 7:99, ma'anar Alƙur'ãni ta Gummi] halakakku."
+   ],
+   "text": "Shin fa, mutãnen alƙaryu mãsu ƙaryatãwa sun amince wa makarun Allah da jinkirin da Yake yi musu; dõmin janyo su sannu-sannu da abin da Ya ni'imta su da shi a dũniyarsu, a matsayin azãba ga makircinsu? “To, bãbu mai amince wa makarun Allah fãce mutãne” [Sũrar Al-A'raf 7:99, ma'anar Alƙur'ãni ta Gummi] halakakku.",
+   "backSentences": [
+    "Have the people of the denying towns then felt safe from the plan of Allah and the respite He gives them;",
+    "drawing them on little by little with what He favoured them with in their world, as a punishment for their plotting?",
+    "\"So none feels safe from the plan of Allah except people\" [7:99, translation of the meanings by Gummi] who are destroyed."
+   ],
+   "backTranslation": "Have the people of the denying towns then felt safe from the plan of Allah and the respite He gives them; drawing them on little by little with what He favoured them with in their world, as a punishment for their plotting? \"So none feels safe from the plan of Allah except people\" [7:99, translation of the meanings by Gummi] who are destroyed.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:99",
+     "sura": 7,
+     "aya": 99,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "To, bãbu mai amince wa makarun Allah fãce mutãne",
+     "ar": "فَلَا يَأْمَنُ مَكْرَ اللَّهِ إِلَّا الْقَوْمُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:100",
+   "ar": "أوَلم يتبين للذين سكنوا الأرض من بعد إهلاك أهلها السابقين بسبب معاصيهم، فساروا سيرتهم، أن لو نشاء أصبناهم بسبب ذنوبهم كما فعلنا بأسلافهم، ونختم على قلوبهم، فلا يدخلها الحق، ولا يسمعون موعظة ولا تذكيرًا؟",
+   "sentences": [
+    "Shin, kuma bai bayyana ga waɗanda suka zauna a ƙasa a bãyan halakar da mutãnenta na farko sabõda sãɓonsu ba, sai suka bi tafarkinsu, cẽwa dã Mun so, dã Mun sãme su sabõda zunubansu kamar yadda Muka yi wa waɗanda suka gabace su, kuma Mu rufe a kan zukãtansu, sai gaskiya ba ta shiga cikinsu, kuma bã su jin wa'azi ko tunatarwa?"
+   ],
+   "text": "Shin, kuma bai bayyana ga waɗanda suka zauna a ƙasa a bãyan halakar da mutãnenta na farko sabõda sãɓonsu ba, sai suka bi tafarkinsu, cẽwa dã Mun so, dã Mun sãme su sabõda zunubansu kamar yadda Muka yi wa waɗanda suka gabace su, kuma Mu rufe a kan zukãtansu, sai gaskiya ba ta shiga cikinsu, kuma bã su jin wa'azi ko tunatarwa?",
+   "backSentences": [
+    "Has it not become plain to those who settled in the land after the destruction of its earlier people for their disobedience, and who then followed their course, that if We willed, We would strike them for their sins as We did with those before them, and seal their hearts, so that the truth does not enter them, and they hear neither admonition nor reminder?"
+   ],
+   "backTranslation": "Has it not become plain to those who settled in the land after the destruction of its earlier people for their disobedience, and who then followed their course, that if We willed, We would strike them for their sins as We did with those before them, and seal their hearts, so that the truth does not enter them, and they hear neither admonition nor reminder?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:101",
+   "ar": "تلك القرى التي تَقَدَّم ذِكْرُها، وهي قرى قوم نوح وهود وصالح ولوط وشعيب، نقصُّ عليك -أيها الرسول- من أخبارها، وما كان من أَمْر رسل الله التي أرسلت إليهم، ما يحصل به عبرة للمعتبرين وازدجار للظالمين. ولقد جاءت أهلَ القرى رسلنا بالحجج البينات على صدقهم، فما كانوا ليؤمنوا بما جاءتهم به الرسل؛ بسبب طغيانهم وتكذيبهم بالحق، ومثل خَتْمِ الله على قلوب هؤلاء الكافرين المذكورين يختم الله على قلوب الكافرين بمحمد صلى الله عليه وسلم.",
+   "sentences": [
+    "Waɗancan alƙaryu waɗanda ambatonsu ya gabãta – sũ ne alƙaryun mutãnen Nũhu da Hũdu da Sãlihu da Lũɗu da Shu'aibu – Munã ba ka lãbãri – ya kai Manzo – game da al'amuransu, da abin da ya kasance na al'amarin Manzannin Allah waɗanda aka aika zuwa gare su, abin da yake zama abin lũra ga mãsu lũra, da hani ga azzãlumai.",
+    "“kuma lalle ne, haƙĩƙa manzanninMu sun jẽ musu da hujjõji” [Sũrar Al-A'raf 7:101, ma'anar Alƙur'ãni ta Gummi] a kan gaskiyarsu, “to, ba su kasance sunã yin ĩmãni” [Sũrar Al-A'raf 7:101, ma'anar Alƙur'ãni ta Gummi] da abin da manzannin suka zo musu da shi;",
+    "sabõda girman kansu da ƙaryatãwarsu ga gaskiya; kuma kamar rufewar da Allah Ya yi a kan zukãtan waɗannan kãfirai da aka ambata, haka ne “Allah Yake rufẽwa a kan zukãtan kãfirai” [Sũrar Al-A'raf 7:101, ma'anar Alƙur'ãni ta Gummi] – waɗanda suka kãfirta da Muhammadu ﷺ –."
+   ],
+   "text": "Waɗancan alƙaryu waɗanda ambatonsu ya gabãta – sũ ne alƙaryun mutãnen Nũhu da Hũdu da Sãlihu da Lũɗu da Shu'aibu – Munã ba ka lãbãri – ya kai Manzo – game da al'amuransu, da abin da ya kasance na al'amarin Manzannin Allah waɗanda aka aika zuwa gare su, abin da yake zama abin lũra ga mãsu lũra, da hani ga azzãlumai. “kuma lalle ne, haƙĩƙa manzanninMu sun jẽ musu da hujjõji” [Sũrar Al-A'raf 7:101, ma'anar Alƙur'ãni ta Gummi] a kan gaskiyarsu, “to, ba su kasance sunã yin ĩmãni” [Sũrar Al-A'raf 7:101, ma'anar Alƙur'ãni ta Gummi] da abin da manzannin suka zo musu da shi; sabõda girman kansu da ƙaryatãwarsu ga gaskiya; kuma kamar rufewar da Allah Ya yi a kan zukãtan waɗannan kãfirai da aka ambata, haka ne “Allah Yake rufẽwa a kan zukãtan kãfirai” [Sũrar Al-A'raf 7:101, ma'anar Alƙur'ãni ta Gummi] – waɗanda suka kãfirta da Muhammadu ﷺ –.",
+   "backSentences": [
+    "Those towns whose mention has gone before – they are the towns of the peoples of Noah and Hud and Salih and Lot and Shu'ayb – We give you news – O Messenger – about their affairs, and about what happened in the matter of the Messengers of Allah who were sent to them, what becomes a lesson for those who take heed, and a check for the wrongdoers.",
+    "\"And truly Our messengers came to them with proofs\" [7:101, translation of the meanings by Gummi] of their truthfulness, \"but they were not ones to believe\" [7:101, translation of the meanings by Gummi] in what the messengers brought them;",
+    "because of their arrogance and their denying the truth; and like the sealing Allah did on the hearts of these disbelievers who were mentioned, so \"Allah seals the hearts of the disbelievers\" [7:101, translation of the meanings by Gummi] – those who disbelieve in Muhammad ﷺ –."
+   ],
+   "backTranslation": "Those towns whose mention has gone before – they are the towns of the peoples of Noah and Hud and Salih and Lot and Shu'ayb – We give you news – O Messenger – about their affairs, and about what happened in the matter of the Messengers of Allah who were sent to them, what becomes a lesson for those who take heed, and a check for the wrongdoers. \"And truly Our messengers came to them with proofs\" [7:101, translation of the meanings by Gummi] of their truthfulness, \"but they were not ones to believe\" [7:101, translation of the meanings by Gummi] in what the messengers brought them; because of their arrogance and their denying the truth; and like the sealing Allah did on the hearts of these disbelievers who were mentioned, so \"Allah seals the hearts of the disbelievers\" [7:101, translation of the meanings by Gummi] – those who disbelieve in Muhammad ﷺ –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:101",
+     "sura": 7,
+     "aya": 101,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma lalle ne, haƙĩƙa manzanninMu sun jẽ musu da hujjõji",
+     "ar": "وَلَقَدْ جَاءَتْهُمْ رُسُلُهُم بِالْبَيِّنَاتِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "7:101",
+     "sura": 7,
+     "aya": 101,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "to, ba su kasance sunã yin ĩmãni",
+     "ar": "فَمَا كَانُوا لِيُؤْمِنُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "7:101",
+     "sura": 7,
+     "aya": 101,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allah Yake rufẽwa a kan zukãtan kãfirai",
+     "ar": "يَطْبَعُ اللَّهُ عَلَىٰ قُلُوبِ الْكَافِرِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:102",
+   "ar": "وما وَجَدْنا لأكثر الأمم الماضية من أمانة ولا وفاء بالعهد، وما وجدنا أكثرهم إلا فسقة عن طاعة الله وامتثال أمره.",
+   "sentences": [
+    "Kuma ba Mu sãmi wata amãna ko cika alkawari ga mafi yawan jama'un da suka shige ba, kuma ba Mu sãmi mafi yawansu ba fãce fãsiƙai daga barin biyayya ga Allah da bin umurninSa."
+   ],
+   "text": "Kuma ba Mu sãmi wata amãna ko cika alkawari ga mafi yawan jama'un da suka shige ba, kuma ba Mu sãmi mafi yawansu ba fãce fãsiƙai daga barin biyayya ga Allah da bin umurninSa.",
+   "backSentences": [
+    "And We did not find in most of the past communities any trustworthiness or fulfilling of the pledge, and We did not find most of them other than rebels against obeying Allah and following His command."
+   ],
+   "backTranslation": "And We did not find in most of the past communities any trustworthiness or fulfilling of the pledge, and We did not find most of them other than rebels against obeying Allah and following His command.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:8:2",
    "ar": "إنما المؤمنون بالله حقًا هم الذين إذا ذُكِر الله فزعت قلوبهم، وإذا تليت عليهم آيات القرآن زادتهم إيمانًا مع إيمانهم، لتدبرهم لمعانيه وعلى الله تعالى يتوكلون، فلا يرجون غيره، ولا يرهبون سواه.",
    "sentences": [
