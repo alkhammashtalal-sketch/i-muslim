@@ -13329,6 +13329,118 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:112",
+   "ar": "ومن يعمل خطيئة بغير عمد، أو يرتكب ذنبًا متعمدًا ثم يقذف بما ارتكبه نفسًا بريئة لا جناية لها، فقد تحمَّل كذبًا وذنبًا بيّنا.",
+   "sentences": [
+    "Ẹnikẹ́ni tí ó bá ṣe àṣìṣe kan láìmọ̀ọ́mọ̀, tàbí tí ó mọ̀ọ́mọ̀ dá ẹ̀ṣẹ̀ kan, lẹ́yìn náà tí ó fi ohun tí ó ṣe kan ẹ̀mí kan tí ọwọ́ rẹ̀ mọ́, tí kò ní ẹ̀ṣẹ̀ kankan, dájúdájú ó ti ru irọ́ àti ẹ̀ṣẹ̀ tí ó hàn kedere."
+   ],
+   "text": "Ẹnikẹ́ni tí ó bá ṣe àṣìṣe kan láìmọ̀ọ́mọ̀, tàbí tí ó mọ̀ọ́mọ̀ dá ẹ̀ṣẹ̀ kan, lẹ́yìn náà tí ó fi ohun tí ó ṣe kan ẹ̀mí kan tí ọwọ́ rẹ̀ mọ́, tí kò ní ẹ̀ṣẹ̀ kankan, dájúdájú ó ti ru irọ́ àti ẹ̀ṣẹ̀ tí ó hàn kedere.",
+   "backSentences": [
+    "Whoever commits a fault without intent, or deliberately commits a sin, then pins what he committed on a soul whose hands are clean, which has no crime, has truly carried a lie and a plain sin."
+   ],
+   "backTranslation": "Whoever commits a fault without intent, or deliberately commits a sin, then pins what he committed on a soul whose hands are clean, which has no crime, has truly carried a lie and a plain sin.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:114",
+   "ar": "لا نفع في كثير من كلام الناس سرّاً فيما بينهم، إلا إذا كان حديثًا داعيًا إلى بذل المعروف من الصدقة، أو الكلمة الطيبة، أو التوفيق بين الناس، ومن يفعل تلك الأمور طلبًا لرضا الله تعالى راجيًا ثوابه، فسوف نؤتيه ثوابًا جزيلا واسعًا.",
+   "sentences": [
+    "Kò sí àǹfààní nínú ọ̀pọ̀lọ́pọ̀ ọ̀rọ̀ àwọn ènìyàn ní ìkọ̀kọ̀ láààrin ara wọn, àyàfi tí ó bá jẹ́ ọ̀rọ̀ tí ń pè síbi ṣíṣe dáadáa, bíi sàráà, tàbí ọ̀rọ̀ dáadáa, tàbí àtúnṣe láààrin àwọn ènìyàn; ẹnikẹ́ni tí ó bá ṣe àwọn n̄ǹkan wọ̀nyẹn láti wá ìyọ́nú Allāhu – Ẹni gíga –, tí ó ń retí ẹ̀san Rẹ̀, “láìpẹ́ A máa fún un” [an-Nisā’ 4:114, ìtumọ̀ al-Ƙur’ān ti Mikail] ní ẹ̀san tí ó pọ̀, tí ó gbòòrò."
+   ],
+   "text": "Kò sí àǹfààní nínú ọ̀pọ̀lọ́pọ̀ ọ̀rọ̀ àwọn ènìyàn ní ìkọ̀kọ̀ láààrin ara wọn, àyàfi tí ó bá jẹ́ ọ̀rọ̀ tí ń pè síbi ṣíṣe dáadáa, bíi sàráà, tàbí ọ̀rọ̀ dáadáa, tàbí àtúnṣe láààrin àwọn ènìyàn; ẹnikẹ́ni tí ó bá ṣe àwọn n̄ǹkan wọ̀nyẹn láti wá ìyọ́nú Allāhu – Ẹni gíga –, tí ó ń retí ẹ̀san Rẹ̀, “láìpẹ́ A máa fún un” [an-Nisā’ 4:114, ìtumọ̀ al-Ƙur’ān ti Mikail] ní ẹ̀san tí ó pọ̀, tí ó gbòòrò.",
+   "backSentences": [
+    "There is no benefit in much of people's speech in secret among themselves, except if it is speech that calls to doing good, such as charity, or a good word, or setting things right between people; whoever does those things to seek the pleasure of Allah – the Exalted –, hoping for His reward, \"We will soon give him\" [4:114, translation of the meanings by Mikail] a plentiful, wide reward."
+   ],
+   "backTranslation": "There is no benefit in much of people's speech in secret among themselves, except if it is speech that calls to doing good, such as charity, or a good word, or setting things right between people; whoever does those things to seek the pleasure of Allah – the Exalted –, hoping for His reward, \"We will soon give him\" [4:114, translation of the meanings by Mikail] a plentiful, wide reward.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:114",
+     "sura": 4,
+     "aya": 114,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "láìpẹ́ A máa fún un",
+     "ar": "فَسَوْفَ نُؤْتِيهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:115",
+   "ar": "ومن يخالف الرسول صلى الله عليه وسلم من بعد ما ظهر له الحق، ويسلك طريقًا غير طريق المؤمنين، وما هم عليه من الحق، نتركه وما توجَّه إليه، فلا نوفقه للخير، وندخله نار جهنم يقاسي حرَّها، وبئس هذا المرجع والمآل.",
+   "sentences": [
+    "Ẹnikẹ́ni tí ó bá lòdì sí Òjíṣẹ́ náà ﷺ lẹ́yìn tí òdodo ti hàn sí i, tí ó sì gba ọ̀nà kan tí ó yàtọ̀ sí ọ̀nà àwọn onígbàgbọ́ òdodo àti òdodo tí wọ́n wà lórí rẹ̀, A máa fi òun àti ohun tí ó dojú kọ sílẹ̀, A kò sì níí ràn án lọ́wọ́ sí oore, A sì máa mú un wọ inú Iná Jahanamọ, tí yóò máa jẹ ìyà gbígbóná rẹ̀; ìkángun àti àbọ̀ yìí sì burú."
+   ],
+   "text": "Ẹnikẹ́ni tí ó bá lòdì sí Òjíṣẹ́ náà ﷺ lẹ́yìn tí òdodo ti hàn sí i, tí ó sì gba ọ̀nà kan tí ó yàtọ̀ sí ọ̀nà àwọn onígbàgbọ́ òdodo àti òdodo tí wọ́n wà lórí rẹ̀, A máa fi òun àti ohun tí ó dojú kọ sílẹ̀, A kò sì níí ràn án lọ́wọ́ sí oore, A sì máa mú un wọ inú Iná Jahanamọ, tí yóò máa jẹ ìyà gbígbóná rẹ̀; ìkángun àti àbọ̀ yìí sì burú.",
+   "backSentences": [
+    "Whoever goes against the Messenger ﷺ after the truth has become plain to him, and takes a way other than the way of the believers and the truth they are on, We will leave him with what he has turned to, and We will not help him to good, and We will make him enter the Fire of Hell, where he will suffer the torment of its heat; and evil is this end and this return."
+   ],
+   "backTranslation": "Whoever goes against the Messenger ﷺ after the truth has become plain to him, and takes a way other than the way of the believers and the truth they are on, We will leave him with what he has turned to, and We will not help him to good, and We will make him enter the Fire of Hell, where he will suffer the torment of its heat; and evil is this end and this return.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.muminun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:118",
+   "ar": "طرده الله تعالى من رحمته. وقال الشيطان: لأتخذن مِن عبادك جزءًا معلومًا في إغوائهم قولا وعملا.",
+   "sentences": [
+    "Allāhu – Ẹni gíga – ti lé e jìnnà sí àánú Rẹ̀.",
+    "Aṣ-Ṣaetọ̄n sì wí pé: Dájúdájú èmi yóò mú ìpín kan tí a mọ̀ nínú àwọn ẹrúsìn Rẹ, láti ṣì wọ́n lọ́nà ní ọ̀rọ̀ àti ní iṣẹ́."
+   ],
+   "text": "Allāhu – Ẹni gíga – ti lé e jìnnà sí àánú Rẹ̀. Aṣ-Ṣaetọ̄n sì wí pé: Dájúdájú èmi yóò mú ìpín kan tí a mọ̀ nínú àwọn ẹrúsìn Rẹ, láti ṣì wọ́n lọ́nà ní ọ̀rọ̀ àti ní iṣẹ́.",
+   "backSentences": [
+    "Allah – the Exalted – has driven him far from His mercy.",
+    "And Satan said: I will surely take a known share of Your servants, to lead them astray in word and in deed."
+   ],
+   "backTranslation": "Allah – the Exalted – has driven him far from His mercy. And Satan said: I will surely take a known share of Your servants, to lead them astray in word and in deed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:120",
+   "ar": "يعد الشيطان أتباعه بالوعود الكاذبة، ويغريهم بالأماني الباطلة الخادعة، وما يَعِدهم إلا خديعة لا صحة لها، ولا دليل عليها.",
+   "sentences": [
+    "Aṣ-Ṣaetọ̄n ń ṣe àdéhùn irọ́ fún àwọn olùtẹ̀lé rẹ̀, ó sì ń fi àwọn ìrètí asán tí ń tanni jẹ fà wọ́n mọ́ra; gbogbo àdéhùn rẹ̀ fún wọn kò jẹ́ n̄ǹkan kan bí kò ṣe ẹ̀tàn tí kò ní òdodo kankan, tí kò sì ní ẹ̀rí kankan."
+   ],
+   "text": "Aṣ-Ṣaetọ̄n ń ṣe àdéhùn irọ́ fún àwọn olùtẹ̀lé rẹ̀, ó sì ń fi àwọn ìrètí asán tí ń tanni jẹ fà wọ́n mọ́ra; gbogbo àdéhùn rẹ̀ fún wọn kò jẹ́ n̄ǹkan kan bí kò ṣe ẹ̀tàn tí kò ní òdodo kankan, tí kò sì ní ẹ̀rí kankan.",
+   "backSentences": [
+    "Satan makes false promises to his followers, and draws them on with vain hopes that deceive; all his promising to them is nothing but a deception that has no truth at all and no proof at all."
+   ],
+   "backTranslation": "Satan makes false promises to his followers, and draws them on with vain hopes that deceive; all his promising to them is nothing but a deception that has no truth at all and no proof at all.",
+   "glossaryTerms": [
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
