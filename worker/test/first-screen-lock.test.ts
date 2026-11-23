@@ -20,7 +20,10 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   add177?: { approval: string; relay: string; date: string; files: string[]; above: string }
   add179?: { approval: string; relay: string; date: string; words: string; files: string[]; above: string }
   'home-1.3'?: { approval: string; date: string; relay: string[]; words: { date: string; words: string }[]; canvas: string; from: string; files: Record<string, string>; above: string }
+  'merge32-1.3.1'?: { approval: string; approvedBy: string; date: string; reason: string; relay: string[]; from: string; files: Record<string, string>; above: string; note?: string }
 }
+/** The references a later approval line took again: their hashes are that line's, not home-1.3's. */
+const LATER = new Set(Object.keys(LOCK['merge32-1.3.1']?.files ?? {}))
 
 describe('the first screens are locked to their approved references', () => {
   it('the record names its approval and the build the references come from', () => {
@@ -77,12 +80,25 @@ describe('the first screens are locked to their approved references', () => {
     expect(h.from).toMatch(/^[0-9a-f]{7,}$/)
     expect(h.date).toMatch(/^2026-11-2\dT\d\d:\d\d\+03:00$/)
     expect(Object.keys(h.files).sort()).toEqual(['today-16promax-mobile-darwin.png', 'today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png', 'today-se-mobile-darwin.png'])
-    for (const [f, hash] of Object.entries(h.files)) expect(LOCK.files[f], f).toBe(hash)
+    for (const [f, hash] of Object.entries(h.files)) if (!LATER.has(f)) expect(LOCK.files[f], f).toBe(hash)
     // the welcome and the language picker: build 17's, untouched
     expect(LOCK.files['welcome-16promax-mobile-darwin.png']).toBe('511a2ed6b6f5a6c397de809492c58e97c2b51709574f082f611dcd4f445d2d37')
     expect(LOCK.files['welcome-se-mobile-darwin.png']).toBe('5ec61f3d8c5d4f9314f1917e31413ab83887491661a3d92e04bc7f2ae7d68e86')
     expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
     expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
+  })
+  // The coordinator's line of 24 November (merge32-1.3.1): add247 §2.3, the ornament band edge to edge and the header's
+  // cap behind the scrolled sky; only the two today-cards references, the first screen above them unchanged.
+  it('the band edge to edge (merge32-1.3.1): only the two today-cards references, under the coordinator’s line', () => {
+    const m = LOCK['merge32-1.3.1']!
+    expect(m.approvedBy).toBe('w1-coordinator')
+    expect(m.date).toBe('2026-11-24')
+    expect(m.reason).toBe('add247 §2.3 (Talal): ornament band edge to edge; header cap behind scrolled sky')
+    expect(m.from).toMatch(/^[0-9a-f]{7,}$/)
+    expect(Object.keys(m.files).sort()).toEqual(['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png'])
+    for (const [f, hash] of Object.entries(m.files)) expect(LOCK.files[f], f).toBe(hash)
+    // the first screen of «يومك» stays home-1.3's
+    for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
   })
   it('the eight references (three screens of build 17 and the folded cards, two phones) are there, each with the hash the record approves', () => {
     const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.png')).sort()
