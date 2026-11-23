@@ -574,65 +574,20 @@ struct QudsiView: View {
                     GoldBand(s: s)
                     ZStack {
                         PaperBackground(s: s)
-                        VStack(alignment: .leading, spacing: 4 * s) {
-                            // the narrator's line above the text, unless the text itself begins with it
-                            if let narr = q.narrator, q.textLang == "ar", !q.text.hasPrefix(narr) {
-                                Text(narr)
-                                    .font(MWFont.amiri(12 * s))
-                                    .foregroundColor(MW.goldInk)
-                                    .lineLimit(1)
-                                    .minimumScaleFactor(0.7)
-                                    .frame(maxWidth: .infinity, alignment: .leading)
-                                    .environment(\.layoutDirection, .rightToLeft)
-                            }
-                            body(q, s)
-                            Spacer(minLength: 0)
-                            HStack(spacing: 6 * s) {
-                                if fullColor {
-                                    GradeBadge(text: q.grade, s: s)
-                                } else {
-                                    // tinted: the grade as a word, never a filled pill the tint would blot out
-                                    Text(q.grade)
-                                        .font(MWFont.plex(11 * s, .semibold))
-                                        .mwAccentable()
-                                }
-                                Text(q.takhrij)
-                                    .font(MWFont.plex(11 * s))
-                                    .foregroundColor(MW.muted)
-                                    .lineLimit(1)
-                                    .minimumScaleFactor(0.7)
-                                Spacer(minLength: 0)
-                            }
-                            .environment(\.layoutDirection, MWScript.direction(q.grade))
-                        }
+                        // The text page by page, the narrator once (add-on 0072-add247 §1; PagedViews.swift).
+                        QudsiPaged(q: q, labels: data.labels, digits: data.tasbih.digits, rtl: data.rtl, large: large, s: s)
                         .padding(.horizontal, 18 * s)
                         .padding(.top, 9 * s)
-                        .padding(.bottom, 12 * s)
+                        .padding(.bottom, 10 * s)
                     }
                 }
                 .overlay(InsetFrame(color: MW.frameOnPaper, s: s))
-                .accessibilityElement(children: .combine)
+                .accessibilityElement(children: .contain)
             }
         } else {
             QuietCard(text: data?.labels.openApp ?? MWFallback.openApp, ground: .paper, board: board,
                       rtl: data?.rtl ?? MWFallback.rtl, lang: data?.lang ?? MWFallback.lang)
         }
-    }
-
-    /// The hadith as stored, smaller down to 0.75 of its size; what the widget cannot hold opens whole on its card.
-    private func body(_ q: WidgetData.QudsiDay, _ s: CGFloat) -> some View {
-        let ar = q.textLang == "ar"
-        let size: CGFloat = (large ? 19 : 15) * s
-        return Text(q.text)
-            .font(ar ? MWFont.amiri(size) : MWFont.plex(size * 0.85))
-            .foregroundColor(MW.hadithText)
-            .lineSpacing(ar ? MWFont.amiriLineSpacing(size, cssLineHeight: 1.9) : 2 * s)
-            .minimumScaleFactor(0.75)
-            .lineLimit(large ? 9 : 3)
-            .multilineTextAlignment(ar ? .trailing : .leading)
-            .frame(maxWidth: .infinity, alignment: ar ? .trailing : .leading)
-            .environment(\.layoutDirection, MWScript.direction(q.text))
-            .fixedSize(horizontal: false, vertical: false)
     }
 }
 

@@ -67,6 +67,7 @@ extension View {
         return self
             .environment(\.mwLook, look)
             .environment(\.mwSkyNow, NameNow.sky(entry.data, entry.date))
+            .mwPaging()                         // the text widgets' pages (add-on 0072-add247 §1.2; PageIntents.swift)
     }
 }
 
@@ -214,7 +215,7 @@ struct QudsiEntryView: View {
     @Environment(\.widgetFamily) private var family
 
     var body: some View {
-        content.muslimURL(MoreNow.qudsi(entry.data, entry.date)?.url ?? "imuslim://today")
+        content.muslimURL(MoreNow.qudsi(entry.data, entry.date).map { MWLink.qudsi($0.n) } ?? "imuslim://today")
     }
 
     @ViewBuilder private var content: some View {

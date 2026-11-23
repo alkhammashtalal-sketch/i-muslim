@@ -728,6 +728,7 @@ struct NamePageContent: View {
 /// The large widget: four pages at most, «شارك», then «السابق», its dots and «التالي» (NamePager; iOS 17); before
 /// iOS 17 the first page alone, the whole widget opening the name's page.
 struct NameLargeView<Btn: View>: View {
+    @Environment(\.mwPageOverride) private var override
     var data: WidgetData?
     var date: Date
     var interactive: Bool
@@ -746,9 +747,9 @@ struct NameLargeView<Btn: View>: View {
 
     var body: some View {
         if let data = data, let day = NameNow.name(data, date), !day.pages.isEmpty {
-            let count = interactive ? day.pages.count : 1
-            let current = min(max(0, page), count - 1)
-            let p = day.pages[current]
+            // The page the text box will show (add-on 0072-add247 §1.3: as many pages as the name's texts need, each
+            // divided by the real space; NamePagedBox): the shamsa large on the first, the name in a line on the others.
+            let current = interactive ? max(0, override ?? page) : 0
             let sky = NameNow.sky(data, date)
             MWCanvas(board: Board.large, rtl: data.rtl, lang: data.lang) { s, size in
                 VStack(spacing: 0) {
@@ -786,13 +787,8 @@ struct NameLargeView<Btn: View>: View {
                     if fullColor { GoldBand(s: s) } else { Rectangle().fill(Color.white.opacity(0.4)).frame(height: max(1, 1 * s)) }
                     ZStack {
                         if fullColor { PaperBackground(s: s) }
-                        VStack(spacing: 6 * s) {
-                            NamePageContent(page: p, labels: data.labels, s: s, base: 19)
-                                .frame(maxHeight: .infinity)
-                            if interactive {
-                                footer(data, day, count: count, current: current, s: s)
-                            }
-                        }
+                        NamePagedBox(data: data, day: day, family: "large", base: 19, s: s, page: page,
+                                     firstShrink: (176 - 66) * s, onFirst: current == 0)
                         .padding(.top, 10 * s)
                         .padding(.bottom, 12 * s)
                         .padding(.horizontal, 18 * s)
@@ -813,11 +809,6 @@ struct NameLargeView<Btn: View>: View {
             .foregroundColor(fullColor ? MW.gold2 : .white.opacity(0.85))
             .lineLimit(1)
             .minimumScaleFactor(0.7)
-    }
-
-    private func footer(_ data: WidgetData, _ day: WidgetData.NameDay, count: Int, current: Int, s: CGFloat) -> some View {
-        NamePager(labels: data.labels, digits: data.tasbih.digits, shareUrl: day.shareUrl, count: count, current: current,
-                  s: s, rtl: data.rtl, dots: true, button: button)
     }
 }
 
@@ -841,10 +832,7 @@ struct NameMediumView<Btn: View>: View {
     @Environment(\.mwFullColor) private var fullColor
 
     var body: some View {
-        if let data = data, let day = NameNow.name(data, date), !NameNow.mediumPages(day).isEmpty {
-            let pages = NameNow.mediumPages(day)
-            let count = interactive ? pages.count : 1
-            let current = min(max(0, page), count - 1)
+        if let data = data, let day = NameNow.name(data, date), !day.pages.isEmpty {
             let sky = NameNow.sky(data, date)
             MWCanvas(board: Board.medium, rtl: data.rtl, lang: data.lang) { s, size in
                 ZStack {
@@ -870,14 +858,8 @@ struct NameMediumView<Btn: View>: View {
                         .frame(width: size.height, height: size.height)
                         .clipped()
                         Rectangle().fill(fullColor ? MW.gold : Color.white.opacity(0.4)).frame(width: max(1, 2 * s))
-                        VStack(spacing: 4 * s) {
-                            NamePageContent(page: pages[current], labels: data.labels, s: s, base: 16)
-                                .frame(maxHeight: .infinity)
-                            if interactive {
-                                NamePager(labels: data.labels, digits: data.tasbih.digits, shareUrl: day.shareUrl, count: count,
-                                          current: current, s: s * 0.9, rtl: data.rtl, dots: true, button: button)
-                            }
-                        }
+                        // Every page of the name, not the first two (add-on 0072-add247 §1.3), each divided by this box.
+                        NamePagedBox(data: data, day: day, family: "medium", base: 16, s: s, page: page, rowScale: 0.85)
                         .padding(.top, 10 * s)
                         .padding(.bottom, 10 * s)
                         .padding(.horizontal, 14 * s)
@@ -1012,6 +994,7 @@ struct SalafView: View {
     var date: Date
     var family: MWFamily
     @Environment(\.mwFullColor) private var fullColor
+    @Environment(\.mwInteractive) private var interactive
 
     var body: some View {
         let board = family == .large ? Board.large : Board.medium
@@ -1043,6 +1026,10 @@ struct SalafView: View {
                                 .minimumScaleFactor(0.7)
                                 .environment(\.layoutDirection, data.rtl ? .rightToLeft : .leftToRight)
                         }
+                        if interactive {
+                            // add-on 0072-add247 §1.2: the saying page by page, never shrunk to fit (PagedViews.swift).
+                            SalafPaged(c: c, data: data, large: family == .large, s: s)
+                        } else {
                         saying(c, s)
                             .frame(maxHeight: .infinity)
                         VStack(spacing: 2 * s) {
@@ -1064,6 +1051,7 @@ struct SalafView: View {
                             if let url = URL(string: c.shareUrl) {
                                 Link(destination: url) { NamePill(text: data.labels.share ?? "شارك", s: s * (family == .large ? 1 : 0.85), filled: false) }
                             }
+                        }
                         }
                     }
                     .padding(.vertical, (family == .large ? 18 : 10) * s)
