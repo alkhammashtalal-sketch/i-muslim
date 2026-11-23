@@ -15792,6 +15792,519 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4458:benefits",
+   "hadith": "4458",
+   "field": "benefits",
+   "ar": [
+    "إعطاء المُؤَلَّفَةِ قلوبهم من الغنيمة، بحسب رأي الإمام واجتهاده وإن كثر .",
+    "حكمة النبي -صلى الله عليه وسلم- في قَسْمِ الغنائم على ما تقتضيه مصلحة الإسلام والمسلمين.",
+    "جواز حرمان من وثق بدينه، تبعا للمصلحة العامة.",
+    "أن أصحاب الإيمان القوي العميق يوكلون إلى إيمانهم باعتبار أنهم لا يهتمون لأمر الدنيا.",
+    "للإمام تفضيل بعض الناس على بعض في مصارف الفَيْء، وأن له أن يعطي الغني منه للمصلحة.",
+    "لا عتب على من طالب بحقه في الأمور الدنيوية.",
+    "مشروعية الموعظة والخُطبة في المناسبات وتبيين الحق.",
+    "جواز تخصيص بعض المخاطبين في الخُطبة.",
+    "تسلية مَن فاته شيء من الدنيا بما حصل له من ثواب الآخرة.",
+    "إقامة الحجة عند الحاجة إليها على الخصم.",
+    "معاتبة النبي -صلى الله عليه وسلم- للأنصار على ما بلغه عنهم.",
+    "مشروعية معاتبة من وثقت من إيمانه وصدق نيته.",
+    "أن القائد والأمير وأصحاب الولايات لا يتصرفون في الشؤون العامة، من غير أن يبينوا للرعية مقصدهم فيها.",
+    "حسن رعاية النبي -صلى الله عليه وسلم- لأصحابه.",
+    "تواضع النبي -صلى الله عليه وسلم- واعترافه بالجميل.",
+    "كون النبي -صلى الله عليه وسلم- رحمة وبركة على الأمة، لاسيما الأنصار.",
+    "مشروعية الاعتذار إلى الغير من فعل ما يحزنه.",
+    "حكمة النبي -صلى الله عليه وسلم- في معالجة الأمور.",
+    "جواز عقد الجلسات الخاصة.",
+    "مشروعية تسلية المؤمن إذا فاته شيء من الدنيا بما عنده من الإيمان والعمل الصالح وثوابهما.",
+    "مشروعية إخبار الغير بما سيكون عليه من مكروه؛ ليستعد له ويوطن نفسه عليه.",
+    "أن الرغبة في الأشياء الدنيوية لا تخل بإيمان الراغب وإخلاصه، إذا كان لم يعمل لأجل الدنيا فقط. فالنبي صلى الله عليه وسلم لم يؤنبهم على رغبتهم.",
+    "استعمال الأنصار الأدب واعترافهم بالحق.",
+    "ما للأنصار -رضي الله عنهم- من فضل الإيمان والنصرة لله ورسوله، أوجبت استئثارهم بالنبي -عليه الصلاة والسلام-، كما أوجبت محبته لهم وتقديمهم على غيرهم.",
+    "أن المهاجرين أفضل من الأنصار؛ لأن النبي -صلى الله عليه وسلم- لم يتخل عن وصف الهجرة مع شدة محبته للأنصار.",
+    "عظيم منة الله تعالى و منة رسوله على الأنصار.",
+    "فيه عظيم ما رجع به الأنصار وقلة ما رجع به الناس.",
+    "علامة من علامات النبوة؛ حيث أخبر عن أمر مستقبل فوقع على وفق ما أخبر به صلى الله عليه وسلم.",
+    "إثبات الحوض يوم القيامة.",
+    "وجوب الصبر على المصائب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4458",
+   "sentences": [
+    "உள்ளங்கள் இணக்கப்பட வேண்டியவர்களுக்குப் போர்ச்செல்வத்திலிருந்து கொடுத்தல்; ஆட்சியாளரின் கருத்து மற்றும் இஜ்திஹாதுக்கு ஏற்ப, அது அதிகமாக இருந்தாலும்.",
+    "இஸ்லாம் மற்றும் முஸ்லிம்களின் நலன் வேண்டுவதற்கு ஏற்பப் போர்ச்செல்வத்தைப் பங்கிடுவதில் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் ஞானம்.",
+    "பொது நலனைப் பின்பற்றி, மார்க்கத்தில் நம்பத்தகுந்தவருக்குக் கொடுக்காமல் இருப்பது ஆகுமானது.",
+    "வலுவான, ஆழமான ஈமான் உடையவர்கள் அவர்களின் ஈமானிடமே விடப்படுவார்கள்; ஏனெனில் அவர்கள் உலக விஷயங்களைப் பொருட்படுத்துவதில்லை.",
+    "ஃபைஉ (போரின்றிக் கிடைக்கும் செல்வம்) செலவிடப்படும் வழிகளில் ஆட்சியாளர் சிலரை மற்றவர்களை விட முற்படுத்தலாம்; நலனுக்காக அதிலிருந்து செல்வந்தருக்கும் கொடுக்கலாம்.",
+    "உலக விவகாரங்களில் தன் உரிமையைக் கேட்பவர் மீது குறை இல்லை.",
+    "தக்க சந்தர்ப்பங்களில் அறிவுரையும் குத்பாவும் நிகழ்த்துவதும் உண்மையைத் தெளிவுபடுத்துவதும் மார்க்கத்தில் உள்ளதாகும்.",
+    "குத்பாவில் கேட்போரில் சிலரைத் தனிப்படுத்திப் பேசுவது ஆகுமானது.",
+    "உலகில் எதையேனும் இழந்தவருக்கு, அவர் பெற்ற மறுமையின் நற்கூலியைக் கொண்டு ஆறுதல் கூறுதல்.",
+    "தேவையானபோது எதிராளிக்கு எதிராக ஆதாரத்தை நிலைநாட்டுதல்.",
+    "அன்ஸாரிகளைப் பற்றித் தமக்கு எட்டிய செய்திக்காக நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அவர்களை மென்மையாகக் கடிந்துகொண்டார்கள்.",
+    "ஈமானிலும் எண்ணத்தின் உண்மையிலும் நம்பத்தகுந்தவரை மென்மையாகக் கடிந்துகொள்வது மார்க்கத்தில் உள்ளதாகும்.",
+    "தலைவரும் அமீரும் அதிகாரம் உடையவர்களும் பொது விவகாரங்களில் தங்கள் நோக்கத்தை மக்களுக்குத் தெளிவுபடுத்தாமல் செயல்படமாட்டார்கள்.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தம் தோழர்களை அழகிய முறையில் பேணினார்கள்.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் பணிவும் உபகாரத்தை ஒப்புக்கொள்வதும்.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் சமுதாயத்துக்கு, குறிப்பாக அன்ஸாரிகளுக்கு, அருளாகவும் பரக்கத்தாகவும் இருந்தார்கள்.",
+    "பிறரைக் கவலைப்படுத்தும் செயலைச் செய்ததற்காக அவரிடம் மன்னிப்புக் கோருவது மார்க்கத்தில் உள்ளதாகும்.",
+    "விவகாரங்களைக் கையாள்வதில் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் ஞானம்.",
+    "தனிப்பட்ட அமர்வுகளை நடத்துவது ஆகுமானது.",
+    "முஃமின் உலகில் எதையேனும் இழந்தால், அவரிடமுள்ள ஈமான், நல்லறம், அவற்றின் நற்கூலி ஆகியவற்றைக் கொண்டு ஆறுதல் கூறுவது மார்க்கத்தில் உள்ளதாகும்.",
+    "பிறருக்கு வரவிருக்கும் வெறுப்பான விஷயத்தை அவருக்கு அறிவிப்பது மார்க்கத்தில் உள்ளதாகும்;",
+    "அவர் அதற்குத் தயாராகவும், அதற்குத் தம் மனதைப் பக்குவப்படுத்தவும்.",
+    "உலகுக்காக மட்டுமே அவர் செயல்படவில்லை என்றால், உலகப் பொருள்கள் மீதான ஆசை ஆசைப்படுபவரின் ஈமானையும் இக்லாஸையும் குறைக்காது.",
+    "ஏனெனில் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அவர்களின் ஆசைக்காக அவர்களைக் கண்டிக்கவில்லை.",
+    "அன்ஸாரிகள் ஒழுக்கத்தைக் கடைப்பிடித்ததும் உண்மையை ஒப்புக்கொண்டதும்.",
+    "அன்ஸாரிகளுக்கு ரழியல்லாஹு அன்ஹும் உள்ள சிறப்பு: ஈமான், அல்லாஹ்வுக்கும் அவனது தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுக்கும் உதவுதல்; அதுவே நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களை அவர்களுக்கே உரியவராக்கியது; அது போலவே அவர்கள் மீது அவர் அன்பு கொள்வதையும் மற்றவர்களை விட அவர்களை முற்படுத்துவதையும் அவசியமாக்கியது.",
+    "முஹாஜிர்கள் அன்ஸாரிகளை விடச் சிறந்தவர்கள்;",
+    "ஏனெனில் அன்ஸாரிகள் மீது கடும் அன்பு இருந்தும் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் ஹிஜ்ரத் என்ற தன்மையை விட்டுவிடவில்லை.",
+    "அன்ஸாரிகள் மீது உயர்ந்த அல்லாஹ்வும் அவனது தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களும் செய்த மகத்தான உபகாரம்.",
+    "அன்ஸாரிகள் கொண்டு திரும்பியதன் மகத்துவமும், மக்கள் கொண்டு திரும்பியதன் அற்பமும் இதில் உள்ளது.",
+    "நபித்துவத்தின் அடையாளங்களில் ஓர் அடையாளம்;",
+    "ஏனெனில் எதிர்காலத்தில் நடக்கவிருக்கும் ஒரு விஷயத்தை அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் அறிவித்தார்கள்; அவர்கள் அறிவித்தபடியே அது நிகழ்ந்தது.",
+    "மறுமை நாளில் ஹவ்ள் (நீர்த் தடாகம்) உண்டு என்பதை உறுதிப்படுத்துதல்.",
+    "சோதனைகளில் பொறுமை கொள்வது கடமையாகும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    24,
+    25,
+    26,
+    28,
+    29,
+    30,
+    32,
+    33
+   ],
+   "text": [
+    "உள்ளங்கள் இணக்கப்பட வேண்டியவர்களுக்குப் போர்ச்செல்வத்திலிருந்து கொடுத்தல்; ஆட்சியாளரின் கருத்து மற்றும் இஜ்திஹாதுக்கு ஏற்ப, அது அதிகமாக இருந்தாலும்.",
+    "இஸ்லாம் மற்றும் முஸ்லிம்களின் நலன் வேண்டுவதற்கு ஏற்பப் போர்ச்செல்வத்தைப் பங்கிடுவதில் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் ஞானம்.",
+    "பொது நலனைப் பின்பற்றி, மார்க்கத்தில் நம்பத்தகுந்தவருக்குக் கொடுக்காமல் இருப்பது ஆகுமானது.",
+    "வலுவான, ஆழமான ஈமான் உடையவர்கள் அவர்களின் ஈமானிடமே விடப்படுவார்கள்; ஏனெனில் அவர்கள் உலக விஷயங்களைப் பொருட்படுத்துவதில்லை.",
+    "ஃபைஉ (போரின்றிக் கிடைக்கும் செல்வம்) செலவிடப்படும் வழிகளில் ஆட்சியாளர் சிலரை மற்றவர்களை விட முற்படுத்தலாம்; நலனுக்காக அதிலிருந்து செல்வந்தருக்கும் கொடுக்கலாம்.",
+    "உலக விவகாரங்களில் தன் உரிமையைக் கேட்பவர் மீது குறை இல்லை.",
+    "தக்க சந்தர்ப்பங்களில் அறிவுரையும் குத்பாவும் நிகழ்த்துவதும் உண்மையைத் தெளிவுபடுத்துவதும் மார்க்கத்தில் உள்ளதாகும்.",
+    "குத்பாவில் கேட்போரில் சிலரைத் தனிப்படுத்திப் பேசுவது ஆகுமானது.",
+    "உலகில் எதையேனும் இழந்தவருக்கு, அவர் பெற்ற மறுமையின் நற்கூலியைக் கொண்டு ஆறுதல் கூறுதல்.",
+    "தேவையானபோது எதிராளிக்கு எதிராக ஆதாரத்தை நிலைநாட்டுதல்.",
+    "அன்ஸாரிகளைப் பற்றித் தமக்கு எட்டிய செய்திக்காக நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அவர்களை மென்மையாகக் கடிந்துகொண்டார்கள்.",
+    "ஈமானிலும் எண்ணத்தின் உண்மையிலும் நம்பத்தகுந்தவரை மென்மையாகக் கடிந்துகொள்வது மார்க்கத்தில் உள்ளதாகும்.",
+    "தலைவரும் அமீரும் அதிகாரம் உடையவர்களும் பொது விவகாரங்களில் தங்கள் நோக்கத்தை மக்களுக்குத் தெளிவுபடுத்தாமல் செயல்படமாட்டார்கள்.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் தம் தோழர்களை அழகிய முறையில் பேணினார்கள்.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் பணிவும் உபகாரத்தை ஒப்புக்கொள்வதும்.",
+    "நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் சமுதாயத்துக்கு, குறிப்பாக அன்ஸாரிகளுக்கு, அருளாகவும் பரக்கத்தாகவும் இருந்தார்கள்.",
+    "பிறரைக் கவலைப்படுத்தும் செயலைச் செய்ததற்காக அவரிடம் மன்னிப்புக் கோருவது மார்க்கத்தில் உள்ளதாகும்.",
+    "விவகாரங்களைக் கையாள்வதில் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களின் ஞானம்.",
+    "தனிப்பட்ட அமர்வுகளை நடத்துவது ஆகுமானது.",
+    "முஃமின் உலகில் எதையேனும் இழந்தால், அவரிடமுள்ள ஈமான், நல்லறம், அவற்றின் நற்கூலி ஆகியவற்றைக் கொண்டு ஆறுதல் கூறுவது மார்க்கத்தில் உள்ளதாகும்.",
+    "பிறருக்கு வரவிருக்கும் வெறுப்பான விஷயத்தை அவருக்கு அறிவிப்பது மார்க்கத்தில் உள்ளதாகும்; அவர் அதற்குத் தயாராகவும், அதற்குத் தம் மனதைப் பக்குவப்படுத்தவும்.",
+    "உலகுக்காக மட்டுமே அவர் செயல்படவில்லை என்றால், உலகப் பொருள்கள் மீதான ஆசை ஆசைப்படுபவரின் ஈமானையும் இக்லாஸையும் குறைக்காது. ஏனெனில் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் அவர்களின் ஆசைக்காக அவர்களைக் கண்டிக்கவில்லை.",
+    "அன்ஸாரிகள் ஒழுக்கத்தைக் கடைப்பிடித்ததும் உண்மையை ஒப்புக்கொண்டதும்.",
+    "அன்ஸாரிகளுக்கு ரழியல்லாஹு அன்ஹும் உள்ள சிறப்பு: ஈமான், அல்லாஹ்வுக்கும் அவனது தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களுக்கும் உதவுதல்; அதுவே நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களை அவர்களுக்கே உரியவராக்கியது; அது போலவே அவர்கள் மீது அவர் அன்பு கொள்வதையும் மற்றவர்களை விட அவர்களை முற்படுத்துவதையும் அவசியமாக்கியது.",
+    "முஹாஜிர்கள் அன்ஸாரிகளை விடச் சிறந்தவர்கள்; ஏனெனில் அன்ஸாரிகள் மீது கடும் அன்பு இருந்தும் நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் ஹிஜ்ரத் என்ற தன்மையை விட்டுவிடவில்லை.",
+    "அன்ஸாரிகள் மீது உயர்ந்த அல்லாஹ்வும் அவனது தூதர் ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களும் செய்த மகத்தான உபகாரம்.",
+    "அன்ஸாரிகள் கொண்டு திரும்பியதன் மகத்துவமும், மக்கள் கொண்டு திரும்பியதன் அற்பமும் இதில் உள்ளது.",
+    "நபித்துவத்தின் அடையாளங்களில் ஓர் அடையாளம்; ஏனெனில் எதிர்காலத்தில் நடக்கவிருக்கும் ஒரு விஷயத்தை அவர்கள் ஸல்லல்லாஹு அலைஹி வஸல்லம் அறிவித்தார்கள்; அவர்கள் அறிவித்தபடியே அது நிகழ்ந்தது.",
+    "மறுமை நாளில் ஹவ்ள் (நீர்த் தடாகம்) உண்டு என்பதை உறுதிப்படுத்துதல்.",
+    "சோதனைகளில் பொறுமை கொள்வது கடமையாகும்."
+   ],
+   "backSentences": [
+    "Giving from the war booty to those whose hearts are to be won over; according to the ruler's view and ijtihad, even if it is much.",
+    "The wisdom of the Prophet, peace and blessings of Allah be upon him in dividing the war booty as the interest of Islam and the Muslims requires.",
+    "Following the general interest, it is permissible not to give to one who is trustworthy in the religion.",
+    "Those with strong and deep faith are left to their faith; because they do not heed the matters of this world.",
+    "In the ways the fay' (wealth obtained without war) is spent, the ruler may put some before others; for the interest he may also give a rich man from it.",
+    "There is no fault on one who asks for his right in worldly affairs.",
+    "Giving admonition and the khutbah on fitting occasions and making the truth clear is part of the religion.",
+    "In the khutbah it is permissible to single out some of the listeners when speaking.",
+    "Consoling one who lost something in this world with the reward of the Hereafter that he gained.",
+    "Establishing proof against the opponent when needed.",
+    "The Prophet, peace and blessings of Allah be upon him, gently reproached the Ansar for the news about them that reached him.",
+    "Gently reproaching one who is trustworthy in faith and in the truth of his intention is part of the religion.",
+    "The leader, the commander and those with authority will not act in public affairs without making their purpose clear to the people.",
+    "The Prophet, peace and blessings of Allah be upon him, cared for his companions in a beautiful way.",
+    "The humility of the Prophet, peace and blessings of Allah be upon him and his acknowledging of a kindness.",
+    "The Prophet, peace and blessings of Allah be upon him, was a mercy and a blessing for the community, especially for the Ansar.",
+    "Asking pardon from another for doing a deed that saddens him is part of the religion.",
+    "The wisdom of the Prophet, peace and blessings of Allah be upon him in handling affairs.",
+    "Holding private sittings is permissible.",
+    "If a believer loses something in this world, consoling him with the faith, good deeds and their reward that he has is part of the religion.",
+    "Informing another of a disliked thing that is to come to him is part of the religion;",
+    "so that he gets ready for it and prepares his mind for it.",
+    "If he did not act only for this world, desire for worldly things does not lessen the faith and sincerity of the one who desires.",
+    "For the Prophet, peace and blessings of Allah be upon him, did not rebuke them for their desire.",
+    "That the Ansar kept good manners and acknowledged the truth.",
+    "The merit the Ansar, may Allah be pleased with them, have: faith, and helping Allah and His Messenger, peace and blessings of Allah be upon him; that is what made the Prophet, peace and blessings of Allah be upon him, belong to them; likewise it made his love for them and his putting them before others necessary.",
+    "The Muhajirun are better than the Ansar;",
+    "because despite his intense love for the Ansar, the Prophet, peace and blessings of Allah be upon him, did not give up the quality of hijrah.",
+    "The great kindness that Allah the Exalted and His Messenger, peace and blessings of Allah be upon him, did to the Ansar.",
+    "In this is the greatness of what the Ansar went back with, and the smallness of what the people went back with.",
+    "One sign among the signs of prophethood;",
+    "because he, peace and blessings of Allah be upon him, told of a matter that was to happen in the future; and it happened just as he told.",
+    "Affirming that al-Hawd (the water pool) exists on the Day of Resurrection.",
+    "Being patient in trials is an obligation."
+   ],
+   "backTranslation": "Giving from the war booty to those whose hearts are to be won over; according to the ruler's view and ijtihad, even if it is much. The wisdom of the Prophet, peace and blessings of Allah be upon him in dividing the war booty as the interest of Islam and the Muslims requires. Following the general interest, it is permissible not to give to one who is trustworthy in the religion. Those with strong and deep faith are left to their faith; because they do not heed the matters of this world. In the ways the fay' (wealth obtained without war) is spent, the ruler may put some before others; for the interest he may also give a rich man from it. There is no fault on one who asks for his right in worldly affairs. Giving admonition and the khutbah on fitting occasions and making the truth clear is part of the religion. In the khutbah it is permissible to single out some of the listeners when speaking. Consoling one who lost something in this world with the reward of the Hereafter that he gained. Establishing proof against the opponent when needed. The Prophet, peace and blessings of Allah be upon him, gently reproached the Ansar for the news about them that reached him. Gently reproaching one who is trustworthy in faith and in the truth of his intention is part of the religion. The leader, the commander and those with authority will not act in public affairs without making their purpose clear to the people. The Prophet, peace and blessings of Allah be upon him, cared for his companions in a beautiful way. The humility of the Prophet, peace and blessings of Allah be upon him and his acknowledging of a kindness. The Prophet, peace and blessings of Allah be upon him, was a mercy and a blessing for the community, especially for the Ansar. Asking pardon from another for doing a deed that saddens him is part of the religion. The wisdom of the Prophet, peace and blessings of Allah be upon him in handling affairs. Holding private sittings is permissible. If a believer loses something in this world, consoling him with the faith, good deeds and their reward that he has is part of the religion. Informing another of a disliked thing that is to come to him is part of the religion; so that he gets ready for it and prepares his mind for it. If he did not act only for this world, desire for worldly things does not lessen the faith and sincerity of the one who desires. For the Prophet, peace and blessings of Allah be upon him, did not rebuke them for their desire. That the Ansar kept good manners and acknowledged the truth. The merit the Ansar, may Allah be pleased with them, have: faith, and helping Allah and His Messenger, peace and blessings of Allah be upon him; that is what made the Prophet, peace and blessings of Allah be upon him, belong to them; likewise it made his love for them and his putting them before others necessary. The Muhajirun are better than the Ansar; because despite his intense love for the Ansar, the Prophet, peace and blessings of Allah be upon him, did not give up the quality of hijrah. The great kindness that Allah the Exalted and His Messenger, peace and blessings of Allah be upon him, did to the Ansar. In this is the greatness of what the Ansar went back with, and the smallness of what the people went back with. One sign among the signs of prophethood; because he, peace and blessings of Allah be upon him, told of a matter that was to happen in the future; and it happened just as he told. Affirming that al-Hawd (the water pool) exists on the Day of Resurrection. Being patient in trials is an obligation.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.iman",
+    "s.islam",
+    "s.mumin",
+    "s.muslim",
+    "s.nabi",
+    "s.qiyamah",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4505:sharh",
+   "hadith": "4505",
+   "field": "sharh",
+   "ar": "يخبر أبو الدَّرْدَاءِ رضي الله عنه أنهم خرجوا في سفر في شهر رمضان، وكان ذلك في حرٍ شديد، حتى إنه من شدة الحر ليَضع الرجل يده على رأسه ليقي رأسه بيده من شدة الحر ، وما فيهم صائم إلا النبي صلى الله عليه وسلم ، وعبد الله بن رَوَاحَةَ الأنصاري رضي الله عنه ، فقد تحملا الشدة وصاما، مما يدل على جواز الصيام في السفر مع المشقة التي لا تصل إلى حد التَّهْلُكَةِ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "அபுத்தர்தா ரழியல்லாஹு அன்ஹு அவர்கள் அறிவிக்கிறார்கள்: ரமளான் மாதத்தில் அவர்கள் ஒரு பயணம் புறப்பட்டார்கள்; அது கடும் வெப்பத்தில் இருந்தது; வெப்பத்தின் கடுமையால் ஒருவர் தம் தலையை வெப்பத்திலிருந்து கையால் காக்கத் தம் கையைத் தலை மீது வைப்பார்; நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களையும் அப்துல்லாஹ் இப்னு ரவாஹா அல்அன்ஸாரி ரழியல்லாஹு அன்ஹு அவர்களையும் தவிர அவர்களில் எவரும் நோன்பு நோற்றிருக்கவில்லை; அவ்விருவரும் சிரமத்தைத் தாங்கி நோன்பு நோற்றார்கள்; அழிவின் எல்லையை அடையாத சிரமத்துடன் பயணத்தில் நோன்பு நோற்பது ஆகுமானது என்பதை இது காட்டுகிறது."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "அபுத்தர்தா ரழியல்லாஹு அன்ஹு அவர்கள் அறிவிக்கிறார்கள்: ரமளான் மாதத்தில் அவர்கள் ஒரு பயணம் புறப்பட்டார்கள்; அது கடும் வெப்பத்தில் இருந்தது; வெப்பத்தின் கடுமையால் ஒருவர் தம் தலையை வெப்பத்திலிருந்து கையால் காக்கத் தம் கையைத் தலை மீது வைப்பார்; நபி ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்களையும் அப்துல்லாஹ் இப்னு ரவாஹா அல்அன்ஸாரி ரழியல்லாஹு அன்ஹு அவர்களையும் தவிர அவர்களில் எவரும் நோன்பு நோற்றிருக்கவில்லை; அவ்விருவரும் சிரமத்தைத் தாங்கி நோன்பு நோற்றார்கள்; அழிவின் எல்லையை அடையாத சிரமத்துடன் பயணத்தில் நோன்பு நோற்பது ஆகுமானது என்பதை இது காட்டுகிறது.",
+   "backSentences": [
+    "Abu al-Darda', may Allah be pleased with him, reports: in the month of Ramadan they set out on a journey; it was in severe heat; because of the severity of the heat a man would put his hand on his head to protect his head from the heat with his hand; none of them was fasting except the Prophet, peace and blessings of Allah be upon him, and Abdullah ibn Rawahah al-Ansari, may Allah be pleased with him; the two of them bore the hardship and fasted; this shows that fasting on a journey with a hardship that does not reach the limit of ruin is permissible."
+   ],
+   "backTranslation": "Abu al-Darda', may Allah be pleased with him, reports: in the month of Ramadan they set out on a journey; it was in severe heat; because of the severity of the heat a man would put his hand on his head to protect his head from the heat with his hand; none of them was fasting except the Prophet, peace and blessings of Allah be upon him, and Abdullah ibn Rawahah al-Ansari, may Allah be pleased with him; the two of them bore the hardship and fasted; this shows that fasting on a journey with a hardship that does not reach the limit of ruin is permissible.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.allah": "«الله» here is part of the personal name عبد الله (Abdullah ibn Rawaha), not the divine name"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4505:benefits",
+   "hadith": "4505",
+   "field": "benefits",
+   "ar": [
+    "جواز فطر المسافر في رمضان.",
+    "أن الفطر أفضل مع المشقة المحتملة.",
+    "إذا جاز الفطر في رمضان لأجل المشقة الشديدة في السفر جاز في غير رمضان، كصيام النذر، فله الفطر.",
+    "أن التوقي من أسباب الضرر لا ينافي كمال التوكل على الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "ரமளானில் பயணிக்கு நோன்பை விடுவது ஆகுமானது.",
+    "தாங்கக்கூடிய சிரமம் இருக்கும்போது நோன்பை விடுவதே சிறந்தது.",
+    "பயணத்தின் கடும் சிரமத்துக்காக ரமளானில் நோன்பை விடுவது ஆகுமானால், ரமளான் அல்லாத நேரத்திலும் ஆகுமானதே, நேர்ச்சை நோன்பைப் போல; அவர் அதை விடலாம்.",
+    "தீங்கின் காரணங்களிலிருந்து தற்காத்துக்கொள்வது உயர்ந்த அல்லாஹ்வின் மீதான முழுமையான தவக்குலுக்கு முரணானது அல்ல."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "ரமளானில் பயணிக்கு நோன்பை விடுவது ஆகுமானது.",
+    "தாங்கக்கூடிய சிரமம் இருக்கும்போது நோன்பை விடுவதே சிறந்தது.",
+    "பயணத்தின் கடும் சிரமத்துக்காக ரமளானில் நோன்பை விடுவது ஆகுமானால், ரமளான் அல்லாத நேரத்திலும் ஆகுமானதே, நேர்ச்சை நோன்பைப் போல; அவர் அதை விடலாம்.",
+    "தீங்கின் காரணங்களிலிருந்து தற்காத்துக்கொள்வது உயர்ந்த அல்லாஹ்வின் மீதான முழுமையான தவக்குலுக்கு முரணானது அல்ல."
+   ],
+   "backSentences": [
+    "It is permissible for the traveller to leave the fast in Ramadan.",
+    "When there is a bearable hardship, leaving the fast is better.",
+    "If leaving the fast in Ramadan is permissible because of the severe hardship of a journey, it is permissible outside Ramadan too, like a vowed fast; he may leave it.",
+    "Guarding oneself from the causes of harm is not contrary to complete tawakkul (reliance) on Allah the Exalted."
+   ],
+   "backTranslation": "It is permissible for the traveller to leave the fast in Ramadan. When there is a bearable hardship, leaving the fast is better. If leaving the fast in Ramadan is permissible because of the severe hardship of a journey, it is permissible outside Ramadan too, like a vowed fast; he may leave it. Guarding oneself from the causes of harm is not contrary to complete tawakkul (reliance) on Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4507:benefits",
+   "hadith": "4507",
+   "field": "benefits",
+   "ar": [
+    "التخيير بين الصيام والفطر، لمن عنده قوة على الصيام.",
+    "صحة صوم رمضان في السفر.",
+    "يسر الشريعة الإسلامية.",
+    "إثبات المشيئة للعبد.",
+    "الرخصة في الفطر في السفر؛ لأنه مظنة المشقة.",
+    "حرص الصحابة رضي الله عنهم على أخذ العلم ليعملوا به."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4507",
+   "sentences": [
+    "நோன்பு நோற்க வலிமை உள்ளவருக்கு நோன்பு நோற்பதற்கும் நோன்பை விடுவதற்கும் இடையே தேர்வு செய்யும் உரிமை.",
+    "பயணத்தில் ரமளான் நோன்பு செல்லுபடியாகும்.",
+    "இஸ்லாமிய ஷரீஅத்தின் இலகு.",
+    "அடியானுக்கு நாட்டம் உண்டு என்பதை உறுதிப்படுத்துதல்.",
+    "பயணத்தில் நோன்பை விடுவதற்கான சலுகை;",
+    "ஏனெனில் பயணம் சிரமம் எதிர்பார்க்கப்படும் இடமாகும்.",
+    "செயல்படுவதற்காக அறிவைப் பெறுவதில் நபித்தோழர்கள் ரழியல்லாஹு அன்ஹும் கொண்டிருந்த ஆர்வம்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "text": [
+    "நோன்பு நோற்க வலிமை உள்ளவருக்கு நோன்பு நோற்பதற்கும் நோன்பை விடுவதற்கும் இடையே தேர்வு செய்யும் உரிமை.",
+    "பயணத்தில் ரமளான் நோன்பு செல்லுபடியாகும்.",
+    "இஸ்லாமிய ஷரீஅத்தின் இலகு.",
+    "அடியானுக்கு நாட்டம் உண்டு என்பதை உறுதிப்படுத்துதல்.",
+    "பயணத்தில் நோன்பை விடுவதற்கான சலுகை; ஏனெனில் பயணம் சிரமம் எதிர்பார்க்கப்படும் இடமாகும்.",
+    "செயல்படுவதற்காக அறிவைப் பெறுவதில் நபித்தோழர்கள் ரழியல்லாஹு அன்ஹும் கொண்டிருந்த ஆர்வம்."
+   ],
+   "backSentences": [
+    "Giving the one who has the strength to fast the choice between fasting and not fasting.",
+    "That the fast of Ramadan on a journey is valid.",
+    "The ease of the Islamic Shari'ah.",
+    "Affirming that the servant has a will.",
+    "The concession of not fasting on a journey;",
+    "because a journey is a place where hardship is expected.",
+    "The eagerness the Companions, may Allah be pleased with them, had to take knowledge in order to act on it."
+   ],
+   "backTranslation": "Giving the one who has the strength to fast the choice between fasting and not fasting. That the fast of Ramadan on a journey is valid. The ease of the Islamic Shari'ah. Affirming that the servant has a will. The concession of not fasting on a journey; because a journey is a place where hardship is expected. The eagerness the Companions, may Allah be pleased with them, had to take knowledge in order to act on it.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.sahabah",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4528:sharh",
+   "hadith": "4528",
+   "field": "sharh",
+   "ar": "تحاور عبدالله بن عباس وَالْمِسْوَرِ بْنِ مَخْرَمَةَ رضي الله عنهم في الغُسل للمُحرم هل يغسل المحرم رأسه أم لا وموضع الشبهة فيه أنه لو حرك شعر رأسه لأمكن أن يكون متسبباً في سقوط بعض الشعر، فأرسلا عبدالله بن حنين إلى أبي أيوب رضي الله عنه ، فوجده يغتسل، فقال له أرسلني إليك ابن عباس يسألك كيف كان رسول الله -عليه الصلاة والسلام- يغتسل، فقال للذي يصب عليه الماء: اصبُبْ. بعد أن طأطأ الثوب الذي يستره، حتى بدا رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا رأيت رسول الله صلى الله عليه وسلم يفعل.\nفلما جاء الرسول وأخبرهما بتصويب ما رآه عبد الله بن عباس -وكانوا يطلبون الحق-، رجع الْمِسْوَرُ رضي الله عنه ، واعترف بالفضل لصاحبه، فقال: لا أُمَارِيكَ أبداً.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4528",
+   "sentences": [
+    "அப்துல்லாஹ் இப்னு அப்பாஸ், மிஸ்வர் இப்னு மக்ரமா ரழியல்லாஹு அன்ஹும் ஆகியோர் இஹ்ராம் அணிந்தவரின் குளியல் பற்றி விவாதித்தார்கள்: இஹ்ராம் அணிந்தவர் தலையைக் கழுவலாமா, கூடாதா; சந்தேகத்துக்குக் காரணம், தலைமுடியை அசைத்தால் சில முடிகள் உதிர அவர் காரணமாகலாம் என்பதே; ஆகவே அவர்கள் அப்துல்லாஹ் இப்னு ஹுனைனை அபூ அய்யூப் ரழியல்லாஹு அன்ஹு அவர்களிடம் அனுப்பினார்கள்; அவர் குளித்துக்கொண்டிருப்பதைக் கண்டார்; அவரிடம் கூறினார்: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله» ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் குளித்து வந்தார்கள்; அப்போது தமக்குத் தண்ணீர் ஊற்றுபவரிடம் அபூ அய்யூப் கூறினார்: «اصبُبْ».",
+    "தம்மை மறைத்திருந்த ஆடையை அபூ அய்யூப் தாழ்த்திய பின், வெளிப்படும் வரை: «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل».",
+    "அனுப்பப்பட்டவர் வந்து அப்துல்லாஹ் இப்னு அப்பாஸ் கருதியது சரி என்று அவ்விருவருக்கும் அறிவித்தபோது -அவர்கள் உண்மையைத் தேடுபவர்களாக இருந்தனர்-, மிஸ்வர் ரழியல்லாஹு அன்ஹு அவர்கள் தம் கருத்திலிருந்து மீண்டு, தம் தோழரின் சிறப்பை ஒப்புக்கொண்டு கூறினார்: «لا أُمَارِيكَ أبداً»."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "அப்துல்லாஹ் இப்னு அப்பாஸ், மிஸ்வர் இப்னு மக்ரமா ரழியல்லாஹு அன்ஹும் ஆகியோர் இஹ்ராம் அணிந்தவரின் குளியல் பற்றி விவாதித்தார்கள்: இஹ்ராம் அணிந்தவர் தலையைக் கழுவலாமா, கூடாதா; சந்தேகத்துக்குக் காரணம், தலைமுடியை அசைத்தால் சில முடிகள் உதிர அவர் காரணமாகலாம் என்பதே; ஆகவே அவர்கள் அப்துல்லாஹ் இப்னு ஹுனைனை அபூ அய்யூப் ரழியல்லாஹு அன்ஹு அவர்களிடம் அனுப்பினார்கள்; அவர் குளித்துக்கொண்டிருப்பதைக் கண்டார்; அவரிடம் கூறினார்: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله» ஸல்லல்லாஹு அலைஹி வஸல்லம் அவர்கள் குளித்து வந்தார்கள்; அப்போது தமக்குத் தண்ணீர் ஊற்றுபவரிடம் அபூ அய்யூப் கூறினார்: «اصبُبْ». தம்மை மறைத்திருந்த ஆடையை அபூ அய்யூப் தாழ்த்திய பின், வெளிப்படும் வரை: «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل».\n\nஅனுப்பப்பட்டவர் வந்து அப்துல்லாஹ் இப்னு அப்பாஸ் கருதியது சரி என்று அவ்விருவருக்கும் அறிவித்தபோது -அவர்கள் உண்மையைத் தேடுபவர்களாக இருந்தனர்-, மிஸ்வர் ரழியல்லாஹு அன்ஹு அவர்கள் தம் கருத்திலிருந்து மீண்டு, தம் தோழரின் சிறப்பை ஒப்புக்கொண்டு கூறினார்: «لا أُمَارِيكَ أبداً».",
+   "backSentences": [
+    "Abdullah ibn Abbas and al-Miswar ibn Makhramah, may Allah be pleased with them, discussed the bath of the one in ihram: does the one in ihram wash his head or not; the point of doubt is that if he moved the hair of his head he might cause some hair to fall; so they sent Abdullah ibn Hunayn to Abu Ayyub, may Allah be pleased with him; he found him bathing, and said to him: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله», peace and blessings of Allah be upon him, used to bathe; then Abu Ayyub said to the one pouring water on him: «اصبُبْ».",
+    "After Abu Ayyub lowered the cloth that screened him, until there appeared: «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل».",
+    "When the one sent came and told the two of them that what Abdullah ibn Abbas held was right -and they were seeking the truth-, al-Miswar, may Allah be pleased with him, turned back, acknowledged the merit of his companion, and said: «لا أُمَارِيكَ أبداً»."
+   ],
+   "backTranslation": "Abdullah ibn Abbas and al-Miswar ibn Makhramah, may Allah be pleased with them, discussed the bath of the one in ihram: does the one in ihram wash his head or not; the point of doubt is that if he moved the hair of his head he might cause some hair to fall; so they sent Abdullah ibn Hunayn to Abu Ayyub, may Allah be pleased with him; he found him bathing, and said to him: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله», peace and blessings of Allah be upon him, used to bathe; then Abu Ayyub said to the one pouring water on him: «اصبُبْ». After Abu Ayyub lowered the cloth that screened him, until there appeared: «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل». When the one sent came and told the two of them that what Abdullah ibn Abbas held was right -and they were seeking the truth-, al-Miswar, may Allah be pleased with him, turned back, acknowledged the merit of his companion, and said: «لا أُمَارِيكَ أبداً».",
+   "glossaryTerms": [
+    "s.ra"
+   ],
+   "keptArabic": [
+    "أرسلني إليك ابن عباس يسألك كيف كان رسول الله",
+    "اصبُبْ",
+    "رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا",
+    "رأيت رسول الله صلى الله عليه وسلم يفعل",
+    "لا أُمَارِيكَ أبداً"
+   ],
+   "keptMore": [
+    {
+     "ar": "اصبُبْ",
+     "why": "speech"
+    },
+    {
+     "ar": "رأيت رسول الله صلى الله عليه وسلم يفعل",
+     "why": "speech"
+    },
+    {
+     "ar": "لا أُمَارِيكَ أبداً",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (sentence 1), given as the blessing formula, not the prayer",
+    "s.rasul": "«الرسول» in sentence 3 is the messenger the two Companions sent (Abdullah ibn Hunayn), not the Messenger of Allah: given as a plain word for «the messenger»",
+    "s.allah": "«الله» here is part of the personal name عبد الله (Abdullah ibn Abbas, sentence 3), not the divine name"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4528:benefits",
+   "hadith": "4528",
+   "field": "benefits",
+   "ar": [
+    "جواز غسل المحرم رأسه، وتحريكه بيديه.",
+    "جواز إمرار اليد على شعر الرأس بالغسل إذا لم ينتف شعراً، ويسقطه.",
+    "جواز المناظرة في المسائل الشرعية لإظهار الحق.",
+    "قبول خبر الواحد في المسائل الدينية، وأن العمل به سائغ شائع عند الصحابة.",
+    "الرجوع إلى النصوص الشرعية عند الاختلاف، وترك الاجتهاد والقياس عندها.",
+    "جواز توكيل الثقة في السؤال عن العلم وقبول خبره فيه.",
+    "عِلم ابن عباس السابق بالحكم الشرعي ولهذا جاء السؤال: كيف كان يغسل رأسه ولم يَقُل: هل كان يغسل رأسه.",
+    "جواز إلقاء السلام على المتطهر في وضوء أو غسل، ومحادثته عند الحاجة.",
+    "جواز الاغتسال أمام الناس، إذا كان مستور العورة.",
+    "استحباب التستر وقت الغسل، فإن خاف من ينظر إليه وجب الستر.",
+    "جواز الاستعانة في الطهارة بالغير.",
+    "أن الأولى تسمية الرجل نفسه لمن قال له من أنت؟",
+    "سلوك طريق التعليم بالفعل؛ لأنه أقرب للفهم وأرسخ في الذهن.",
+    "الاعتراف للفاضل بفضله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4528",
+   "sentences": [
+    "இஹ்ராம் அணிந்தவர் தம் தலையைக் கழுவுவதும் கைகளால் அதை அசைப்பதும் ஆகுமானது.",
+    "முடி பிடுங்கப்படாமலும் உதிராமலும் இருந்தால், குளிக்கும்போது தலைமுடியின் மீது கையைச் செலுத்துவது ஆகுமானது.",
+    "உண்மையை வெளிப்படுத்த மார்க்க விஷயங்களில் விவாதிப்பது ஆகுமானது.",
+    "மார்க்க விஷயங்களில் ஒருவரின் அறிவிப்பை ஏற்பது; அதன்படி செயல்படுவது நபித்தோழர்களிடம் ஏற்கப்பட்டதாகவும் பரவலாகவும் இருந்தது.",
+    "கருத்து வேறுபாட்டின்போது மார்க்க ஆதாரங்களின் பக்கம் திரும்புவது; அவை இருக்கும்போது இஜ்திஹாதையும் கியாஸையும் விடுவது.",
+    "அறிவு பற்றிக் கேட்க நம்பகமானவரை நியமிப்பதும் அதில் அவரது அறிவிப்பை ஏற்பதும் ஆகுமானது.",
+    "மார்க்கச் சட்டம் பற்றி இப்னு அப்பாஸுக்கு முன்பே அறிவு இருந்தது; ஆகவேதான் கேள்வி «كيف كان يغسل رأسه» என்று வந்தது; «يغسل رأسه» இருந்தாரா என்று அவர் கேட்கவில்லை.",
+    "உளூவிலோ குளியலிலோ இருப்பவருக்கு ஸலாம் கூறுவதும் தேவையானபோது அவருடன் பேசுவதும் ஆகுமானது.",
+    "மறைக்க வேண்டிய உறுப்புகள் மறைக்கப்பட்டிருந்தால் மக்கள் முன் குளிப்பது ஆகுமானது.",
+    "குளிக்கும்போது மறைத்துக்கொள்வது விரும்பத்தக்கது; யாரேனும் பார்ப்பார் என்று அஞ்சினால் மறைப்பது கடமையாகும்.",
+    "தூய்மைப்படுத்துவதில் பிறரின் உதவியை நாடுவது ஆகுமானது.",
+    "நீங்கள் யார்? என்று கேட்பவரிடம் ஒருவர் தம் பெயரைக் கூறுவதே சிறந்தது.",
+    "செயல் மூலம் கற்பிக்கும் வழியைக் கடைப்பிடித்தல்;",
+    "ஏனெனில் அது புரிந்துகொள்ள மிக நெருக்கமானது, மனதில் மிக உறுதியானது.",
+    "சிறப்புக்குரியவரின் சிறப்பை ஒப்புக்கொள்ளுதல்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14
+   ],
+   "text": [
+    "இஹ்ராம் அணிந்தவர் தம் தலையைக் கழுவுவதும் கைகளால் அதை அசைப்பதும் ஆகுமானது.",
+    "முடி பிடுங்கப்படாமலும் உதிராமலும் இருந்தால், குளிக்கும்போது தலைமுடியின் மீது கையைச் செலுத்துவது ஆகுமானது.",
+    "உண்மையை வெளிப்படுத்த மார்க்க விஷயங்களில் விவாதிப்பது ஆகுமானது.",
+    "மார்க்க விஷயங்களில் ஒருவரின் அறிவிப்பை ஏற்பது; அதன்படி செயல்படுவது நபித்தோழர்களிடம் ஏற்கப்பட்டதாகவும் பரவலாகவும் இருந்தது.",
+    "கருத்து வேறுபாட்டின்போது மார்க்க ஆதாரங்களின் பக்கம் திரும்புவது; அவை இருக்கும்போது இஜ்திஹாதையும் கியாஸையும் விடுவது.",
+    "அறிவு பற்றிக் கேட்க நம்பகமானவரை நியமிப்பதும் அதில் அவரது அறிவிப்பை ஏற்பதும் ஆகுமானது.",
+    "மார்க்கச் சட்டம் பற்றி இப்னு அப்பாஸுக்கு முன்பே அறிவு இருந்தது; ஆகவேதான் கேள்வி «كيف كان يغسل رأسه» என்று வந்தது; «يغسل رأسه» இருந்தாரா என்று அவர் கேட்கவில்லை.",
+    "உளூவிலோ குளியலிலோ இருப்பவருக்கு ஸலாம் கூறுவதும் தேவையானபோது அவருடன் பேசுவதும் ஆகுமானது.",
+    "மறைக்க வேண்டிய உறுப்புகள் மறைக்கப்பட்டிருந்தால் மக்கள் முன் குளிப்பது ஆகுமானது.",
+    "குளிக்கும்போது மறைத்துக்கொள்வது விரும்பத்தக்கது; யாரேனும் பார்ப்பார் என்று அஞ்சினால் மறைப்பது கடமையாகும்.",
+    "தூய்மைப்படுத்துவதில் பிறரின் உதவியை நாடுவது ஆகுமானது.",
+    "நீங்கள் யார்? என்று கேட்பவரிடம் ஒருவர் தம் பெயரைக் கூறுவதே சிறந்தது.",
+    "செயல் மூலம் கற்பிக்கும் வழியைக் கடைப்பிடித்தல்; ஏனெனில் அது புரிந்துகொள்ள மிக நெருக்கமானது, மனதில் மிக உறுதியானது.",
+    "சிறப்புக்குரியவரின் சிறப்பை ஒப்புக்கொள்ளுதல்."
+   ],
+   "backSentences": [
+    "The permissibility of the one in ihram washing his head and moving it with his hands.",
+    "The permissibility of passing the hand over the hair of the head in washing, as long as it does not pluck out hair and make it fall.",
+    "The permissibility of debate in matters of the Shari'ah to make the truth appear.",
+    "Accepting the report of one person in religious matters, and that acting on it was accepted and widespread among the Companions.",
+    "Returning to the texts of the Shari'ah at disagreement, and leaving ijtihad and analogy when they are there.",
+    "The permissibility of appointing a trustworthy person to ask about knowledge, and of accepting his report in it.",
+    "Ibn Abbas's prior knowledge of the ruling of the Shari'ah; for that reason the question came as «كيف كان يغسل رأسه», and he did not say: was he «يغسل رأسه»?",
+    "The permissibility of greeting one who is purifying himself in ablution or bathing, and of speaking with him when needed.",
+    "The permissibility of bathing in front of people, if the private parts are covered.",
+    "It is recommended to screen oneself at the time of bathing, and if he fears someone will look at him, screening becomes obligatory.",
+    "The permissibility of seeking another's help in purification.",
+    "That it is better for a man to say his name to one who says to him: who are you?",
+    "Following the way of teaching by action;",
+    "because it is nearer to understanding and firmer in the mind.",
+    "Acknowledging the merit of the one who has merit."
+   ],
+   "backTranslation": "The permissibility of the one in ihram washing his head and moving it with his hands. The permissibility of passing the hand over the hair of the head in washing, as long as it does not pluck out hair and make it fall. The permissibility of debate in matters of the Shari'ah to make the truth appear. Accepting the report of one person in religious matters, and that acting on it was accepted and widespread among the Companions. Returning to the texts of the Shari'ah at disagreement, and leaving ijtihad and analogy when they are there. The permissibility of appointing a trustworthy person to ask about knowledge, and of accepting his report in it. Ibn Abbas's prior knowledge of the ruling of the Shari'ah; for that reason the question came as «كيف كان يغسل رأسه», and he did not say: was he «يغسل رأسه»? The permissibility of greeting one who is purifying himself in ablution or bathing, and of speaking with him when needed. The permissibility of bathing in front of people, if the private parts are covered. It is recommended to screen oneself at the time of bathing, and if he fears someone will look at him, screening becomes obligatory. The permissibility of seeking another's help in purification. That it is better for a man to say his name to one who says to him: who are you? Following the way of teaching by action; because it is nearer to understanding and firmer in the mind. Acknowledging the merit of the one who has merit.",
+   "glossaryTerms": [
+    "s.sahabah"
+   ],
+   "keptArabic": [
+    "كيف كان يغسل رأسه",
+    "يغسل رأسه"
+   ],
+   "keptMore": [
+    {
+     "ar": "كيف كان يغسل رأسه",
+     "why": "sentence"
+    },
+    {
+     "ar": "يغسل رأسه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -16400,6 +16913,14 @@
   {
    "id": "4294:benefits",
    "reason": "Benefit 5 gives, unquoted, «مستندا إلى أن طعام الواحد يكفي الاثنين»: «طعام الواحد يكفي الاثنين» are the words of another hadith, HadeethEnc 6057 (its narration of Muslim from Jabir: «طعام الواحد يكفي الاثنين…»), four words, under the checker's run for another hadith (no note), so it can be kept neither with its number (hadithQuotes needs a run the checker finds) nor by keptMore (not this hadith's words), and translating them would translate a hadith (CLAUDE.md §1; the blind spot of 3703:benefits, opus7); decision 37: left out, as ha (opus9). Claude Opus 5.5 (opus11), 23 Nov 2026."
+  },
+  {
+   "id": "4458:sharh",
+   "reason": "The explanation retells, in Anas's narration of the event, words that are not in our hadith text (Abdullah ibn Zayd ibn Asim's): «يعطي رسول الله صلى الله عليه وسلم الغنائم لأقوام تقطر سيوفنا من دمائهم ويدعنا» (what some of the Ansar said) and the Prophet's «ما مقالة بلغتني عنكم ..»; they stand in no HadeethEnc Arabic text of our data under a number (only in this explanation): another narration's words; translating them would translate a hadith (CLAUDE.md §1); decision 37 and the coordinator's ruling for 4458: left out; 4458:benefits translated in the same batch. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4507:sharh",
+   "reason": "Sentence 4 quotes, after «لقوله صلى الله عليه وسلم», «هي رُخْصَةٌ من الله» (the checker asks to declare it or leave the row), and sentence 6 quotes Abu Dawud's narration «يَا رَسُولَ اللَّهِ إِنِّي صَاحِبُ ظَهْرٍ أُعَالِجُهُ … وَأَنَا أَجِدُ الْقُوَّةَ..» «الحديث»: words of other narrations of Hamzah ibn Amr's question (Muslim; Abu Dawud), in no HadeethEnc Arabic text of our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37 and the coordinator's ruling (other-narration words): left out; 4507:benefits translated. Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }

@@ -10741,6 +10741,427 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "5024:sharh",
+   "hadith": "5024",
+   "field": "sharh",
+   "ar": "كان النبي صلى الله عليه وسلم إذا أراد غزوة أو شرع فيها، قال ما معناه: اللهم أنت ناصري ونَصيري، بك وحدك أنتقل من شأن إلى غيره، وبك وحدك أثب على أعداء الدين، وبك أقاتلهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5024",
+   "sentences": [
+    "Annabi tsira da amincin Allah su tabbata agare shi idan ya yi niyyar wani yaƙi ko ya fara shi, ya kasance yana faɗin abin da ma'anarsa ita ce: Ya Allah, Kai ne mai taimakona kuma mai agaza mini, da Kai Kai kaɗai nake sauyawa daga wani hali zuwa wani, da Kai Kai kaɗai nake auka wa maƙiyan addini, kuma da Kai nake yaƙar su."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Annabi tsira da amincin Allah su tabbata agare shi idan ya yi niyyar wani yaƙi ko ya fara shi, ya kasance yana faɗin abin da ma'anarsa ita ce: Ya Allah, Kai ne mai taimakona kuma mai agaza mini, da Kai Kai kaɗai nake sauyawa daga wani hali zuwa wani, da Kai Kai kaɗai nake auka wa maƙiyan addini, kuma da Kai nake yaƙar su.",
+   "backSentences": [
+    "The Prophet (peace and blessings of Allah be upon him), when he intended a military expedition or began it, used to say what means: O Allah, You are my helper and my supporter, by You alone I move from one state to another, by You alone I attack the enemies of the religion, and by You I fight them."
+   ],
+   "backTranslation": "The Prophet (peace and blessings of Allah be upon him), when he intended a military expedition or began it, used to say what means: O Allah, You are my helper and my supporter, by You alone I move from one state to another, by You alone I attack the enemies of the religion, and by You I fight them.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5024:benefits",
+   "hadith": "5024",
+   "field": "benefits",
+   "ar": [
+    "النصر كلّه من عند الله، فعلى العبد أن يتوكل على الله، ولا يركن لنفسه طرفة عين؛ فذاك الخذلان والخسران.",
+    "أنَّ هذا الدعاء فيه كل مقومات الإيمان بالله والتوكل عليه.",
+    "المسلم يقاتل بالله ولله لتكون كلمة الله هي العليا.",
+    "ينبغي على المسلم الاقتداء بالنبي –صلى الله عليه وسلم– في اللجوء إلى الله ودعاءه وقت الشدة.",
+    "لا حول ولا قوة للعبد إلا بربه؛ لأن القوة لله جميعًا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5024",
+   "sentences": [
+    "Dukkan nasara daga wurin Allah take, don haka wajibi ne bawa ya dogara ga Allah, kuma kada ya dogara ga kansa ko da ƙiftawar ido ɗaya;",
+    "domin wannan shi ne tozarci da hasara.",
+    "Cewa wannan addu'a tana ɗauke da dukkan ginshiƙan imani da Allah da dogaro gare Shi.",
+    "Musulmi yana yaƙi da taimakon Allah kuma saboda Allah, domin «كلمة الله هي العليا» (kalmar Allah ita ce maɗaukakiya) [9:40].",
+    "Ya kamata Musulmi ya yi koyi da Annabi tsira da amincin Allah su tabbata agare shi wajen fakewa ga Allah da roƙonSa a lokacin tsanani.",
+    "Babu wata dabara ko ƙarfi ga bawa sai da Ubangijinsa;",
+    "domin «القوة لله جميعًا» (ƙarfi ga Allah yake duka) [2:165]."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Dukkan nasara daga wurin Allah take, don haka wajibi ne bawa ya dogara ga Allah, kuma kada ya dogara ga kansa ko da ƙiftawar ido ɗaya; domin wannan shi ne tozarci da hasara.",
+    "Cewa wannan addu'a tana ɗauke da dukkan ginshiƙan imani da Allah da dogaro gare Shi.",
+    "Musulmi yana yaƙi da taimakon Allah kuma saboda Allah, domin «كلمة الله هي العليا» (kalmar Allah ita ce maɗaukakiya) [9:40].",
+    "Ya kamata Musulmi ya yi koyi da Annabi tsira da amincin Allah su tabbata agare shi wajen fakewa ga Allah da roƙonSa a lokacin tsanani.",
+    "Babu wata dabara ko ƙarfi ga bawa sai da Ubangijinsa; domin «القوة لله جميعًا» (ƙarfi ga Allah yake duka) [2:165]."
+   ],
+   "backSentences": [
+    "All victory is from Allah, so the servant must rely on Allah, and must not rely on himself even for the blink of an eye;",
+    "for that is forsakenness and loss.",
+    "That this supplication holds all the pillars of faith in Allah and of reliance on Him.",
+    "The Muslim fights by the help of Allah and for the sake of Allah, so that «كلمة الله هي العليا» (the word of Allah, it is the highest) [9:40].",
+    "The Muslim should follow the Prophet (peace and blessings of Allah be upon him) in taking refuge with Allah and calling on Him in times of hardship.",
+    "There is no means and no strength for the servant except by his Lord;",
+    "because «القوة لله جميعًا» (strength belongs to Allah entirely) [2:165]."
+   ],
+   "backTranslation": "All victory is from Allah, so the servant must rely on Allah, and must not rely on himself even for the blink of an eye; for that is forsakenness and loss. That this supplication holds all the pillars of faith in Allah and of reliance on Him. The Muslim fights by the help of Allah and for the sake of Allah, so that «كلمة الله هي العليا» (the word of Allah, it is the highest) [9:40]. The Muslim should follow the Prophet (peace and blessings of Allah be upon him) in taking refuge with Allah and calling on Him in times of hardship. There is no means and no strength for the servant except by his Lord; because «القوة لله جميعًا» (strength belongs to Allah entirely) [2:165].",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.iman",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "كلمة الله هي العليا",
+     "sura": 9,
+     "aya": 40,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "hausa_gummi",
+     "text": "kalmar Allah ita ce maɗaukakiya"
+    },
+    {
+     "ar": "القوة لله جميعًا",
+     "sura": 2,
+     "aya": 165,
+     "whole": false,
+     "declared": true,
+     "sourceKey": "hausa_gummi",
+     "text": "ƙarfi ga Allah yake duka"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5034:sharh",
+   "hadith": "5034",
+   "field": "sharh",
+   "ar": "في هذا الحديث بيان فضل من آمن من أهل الكتاب بالإسلام لمزية اتباع دينهم واتباع النبي صلى الله عليه وسلم ، وفيه فضل العبد الذي يُؤدي حق الله وحق مواليه، وفيه فضل من أدَّب مملوكته وأحسن تربيتها، ثم أعتقها فتزوجها، فله أجرٌ؛ لأنه أحسن إليها وأعتقها، وله أيضاً أجر آخر عندما تزوجها وكَفَّها وأحصن فرجها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5034",
+   "sentences": [
+    "A cikin wannan hadisin akwai bayanin falalar wanda ya yi imani da Musulunci daga Ma'abota Littafi, saboda fifikon bin addininsu da bin Annabi tsira da amincin Allah su tabbata agare shi, kuma a cikinsa akwai falalar bawan da yake bayar da haƙƙin Allah da haƙƙin iyayen gidansa, kuma a cikinsa akwai falalar wanda ya ladabtar da baiwarsa ya kyautata tarbiyyarta, sannan ya 'yanta ta ya aure ta, to yana da lada;",
+    "domin ya kyautata mata ya 'yanta ta, kuma yana da wani ladan kuma idan ya aure ta, ya wadatar da ita, ya kiyaye mata tsarkinta."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "A cikin wannan hadisin akwai bayanin falalar wanda ya yi imani da Musulunci daga Ma'abota Littafi, saboda fifikon bin addininsu da bin Annabi tsira da amincin Allah su tabbata agare shi, kuma a cikinsa akwai falalar bawan da yake bayar da haƙƙin Allah da haƙƙin iyayen gidansa, kuma a cikinsa akwai falalar wanda ya ladabtar da baiwarsa ya kyautata tarbiyyarta, sannan ya 'yanta ta ya aure ta, to yana da lada; domin ya kyautata mata ya 'yanta ta, kuma yana da wani ladan kuma idan ya aure ta, ya wadatar da ita, ya kiyaye mata tsarkinta.",
+   "backSentences": [
+    "In this hadith is the statement of the merit of the one from the People of the Book who believed in Islam, because of the distinction of following their religion and following the Prophet (peace and blessings of Allah be upon him); and in it is the merit of the slave who gives the right of Allah and the right of his masters; and in it is the merit of the one who disciplined his slave woman and raised her well, then freed her and married her: he has a reward;",
+    "because he was good to her and freed her, and he also has another reward when he married her, provided for her and guarded her chastity."
+   ],
+   "backTranslation": "In this hadith is the statement of the merit of the one from the People of the Book who believed in Islam, because of the distinction of following their religion and following the Prophet (peace and blessings of Allah be upon him); and in it is the merit of the slave who gives the right of Allah and the right of his masters; and in it is the merit of the one who disciplined his slave woman and raised her well, then freed her and married her: he has a reward; because he was good to her and freed her, and he also has another reward when he married her, provided for her and guarded her chastity.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5034:benefits",
+   "hadith": "5034",
+   "field": "benefits",
+   "ar": [
+    "من تزوج أمته بعد عتقها فله أجران.",
+    "ينبغي للرجل تعليم أمته وأهله.",
+    "فضل مؤمني أهل الكتاب الذين آمنوا بما أنزل الله على أنبيائهم فعرفوا أن محمداً رسول الله حقٌّ؛ فآمنوا به وبما أنزل الله إليه فآتاهم الله أجرهم مرتين.",
+    "العبد المملوك الذي يؤدي حق الله وحق مواليه يُؤتى أجره مرتين.",
+    "حثّ أهل الكتاب على الدخول في الإسلام ليكون لهم فضل الإيمان بنبيهم وفضل الإيمان برسالة محمد –صلى الله عليه وسلم– فيكون أجرهم مضاعفاً.",
+    "فضل المملوك الذي يُؤدي حق الله وحق مواليه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5034",
+   "sentences": [
+    "Wanda ya auri baiwarsa bayan ya 'yanta ta, to yana da lada biyu.",
+    "Ya kamata mutum ya koyar da baiwarsa da iyalinsa.",
+    "Falalar muminai daga Ma'abota Littafi waɗanda suka yi imani da abin da Allah Ya saukar wa annabawansu, sai suka san cewa Muhammadu Manzon Allah gaskiya ne;",
+    "sai suka yi imani da shi da abin da Allah Ya saukar masa, sai Allah Ya ba su ladansu sau biyu.",
+    "Bawa wanda yake bayar da haƙƙin Allah da haƙƙin iyayen gidansa ana ba shi ladansa sau biyu.",
+    "Kwaɗaitar da Ma'abota Littafi su shiga Musulunci, domin su sami falalar imani da annabinsu da falalar imani da manzancin Muhammadu tsira da amincin Allah su tabbata agare shi, sai ladansu ya ninku.",
+    "Falalar bawa wanda yake bayar da haƙƙin Allah da haƙƙin iyayen gidansa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Wanda ya auri baiwarsa bayan ya 'yanta ta, to yana da lada biyu.",
+    "Ya kamata mutum ya koyar da baiwarsa da iyalinsa.",
+    "Falalar muminai daga Ma'abota Littafi waɗanda suka yi imani da abin da Allah Ya saukar wa annabawansu, sai suka san cewa Muhammadu Manzon Allah gaskiya ne; sai suka yi imani da shi da abin da Allah Ya saukar masa, sai Allah Ya ba su ladansu sau biyu.",
+    "Bawa wanda yake bayar da haƙƙin Allah da haƙƙin iyayen gidansa ana ba shi ladansa sau biyu.",
+    "Kwaɗaitar da Ma'abota Littafi su shiga Musulunci, domin su sami falalar imani da annabinsu da falalar imani da manzancin Muhammadu tsira da amincin Allah su tabbata agare shi, sai ladansu ya ninku.",
+    "Falalar bawa wanda yake bayar da haƙƙin Allah da haƙƙin iyayen gidansa."
+   ],
+   "backSentences": [
+    "Whoever marries his slave woman after freeing her has two rewards.",
+    "A man should teach his slave woman and his family.",
+    "The merit of the believers of the People of the Book who believed in what Allah sent down to their prophets, and so knew that Muhammad, the Messenger of Allah, is true;",
+    "so they believed in him and in what Allah sent down to him, and Allah gave them their reward twice.",
+    "The slave who gives the right of Allah and the right of his masters is given his reward twice.",
+    "Urging the People of the Book to enter Islam, so that they gain the merit of faith in their prophet and the merit of faith in the message of Muhammad (peace and blessings of Allah be upon him), and their reward is doubled.",
+    "The merit of the slave who gives the right of Allah and the right of his masters."
+   ],
+   "backTranslation": "Whoever marries his slave woman after freeing her has two rewards. A man should teach his slave woman and his family. The merit of the believers of the People of the Book who believed in what Allah sent down to their prophets, and so knew that Muhammad, the Messenger of Allah, is true; so they believed in him and in what Allah sent down to him, and Allah gave them their reward twice. The slave who gives the right of Allah and the right of his masters is given his reward twice. Urging the People of the Book to enter Islam, so that they gain the merit of faith in their prophet and the merit of faith in the message of Muhammad (peace and blessings of Allah be upon him), and their reward is doubled. The merit of the slave who gives the right of Allah and the right of his masters.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.islam",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.ummah": "«أمته» here is «his slave woman» (أَمَة, the slave woman he owns), not «his ummah»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5142:benefits",
+   "hadith": "5142",
+   "field": "benefits",
+   "ar": [
+    "بيان منقبة لعمر -رضي الله عنه-.",
+    "خص عمر بذلك لكثرة ما وقع له في زمن النبي -صلى الله عليه وسلم- من الموافقات التي نزل القرآن مطابقاً لها، ووقع له بعد النبي -صلى الله عليه وسلم- عدة إصابات للحق.",
+    "بيان فضيلة أمة الإسلام على غيرها، وذلك بقلة المحدثين فيها لختم الدين وحفظه، واستغنائها بالقرآن عن غيره، وزرع الله لهذه الأمة علماء يحفظون عليها دينها بأمر الله -تعالى-.",
+    "التحديث والإلهام والفراسة والرؤية الصادقة لا تعد أدلة أحكام، فإن وجودها لا يحكم بها، بل لا بد من عرضها على القرآن والسنة، فإن وافقهما عمل به، وإلا تركه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5142",
+   "sentences": [
+    "Bayanin wata falala ta Umar Allah Ya yarda da shi.",
+    "An keɓe Umar da wannan ne saboda yawan abin da ya faru gare shi a zamanin Annabi tsira da amincin Allah su tabbata agare shi na ra'ayoyin da Alƙur'ani ya sauka daidai da su, kuma bayan Annabi tsira da amincin Allah su tabbata agare shi ya dace da gaskiya sau da yawa.",
+    "Bayanin falalar al'ummar Musulunci a kan waninta, wato da ƙarancin masu ilhama a cikinta saboda cikar addini da kiyaye shi, da wadatuwarta da Alƙur'ani daga waninsa, da kuma yadda Allah Ya samar wa wannan al'umma malamai masu kiyaye mata addininta bisa umarnin Allah Maɗaukakin sarki.",
+    "Jefa daidai a zuciya da ilhama da fahimtar zuci da mafarki na gaskiya ba a ɗaukar su dalilan hukunce-hukunce, domin samuwarsu ba a yin hukunci da su, sai dai dole a gwada su da Alƙur'ani da Sunna; idan suka dace da su sai a yi aiki da su, idan ba haka ba sai a bar su."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Bayanin wata falala ta Umar Allah Ya yarda da shi.",
+    "An keɓe Umar da wannan ne saboda yawan abin da ya faru gare shi a zamanin Annabi tsira da amincin Allah su tabbata agare shi na ra'ayoyin da Alƙur'ani ya sauka daidai da su, kuma bayan Annabi tsira da amincin Allah su tabbata agare shi ya dace da gaskiya sau da yawa.",
+    "Bayanin falalar al'ummar Musulunci a kan waninta, wato da ƙarancin masu ilhama a cikinta saboda cikar addini da kiyaye shi, da wadatuwarta da Alƙur'ani daga waninsa, da kuma yadda Allah Ya samar wa wannan al'umma malamai masu kiyaye mata addininta bisa umarnin Allah Maɗaukakin sarki.",
+    "Jefa daidai a zuciya da ilhama da fahimtar zuci da mafarki na gaskiya ba a ɗaukar su dalilan hukunce-hukunce, domin samuwarsu ba a yin hukunci da su, sai dai dole a gwada su da Alƙur'ani da Sunna; idan suka dace da su sai a yi aiki da su, idan ba haka ba sai a bar su."
+   ],
+   "backSentences": [
+    "The statement of a merit of Umar, may Allah be pleased with him.",
+    "Umar was singled out for this because of the many things that happened to him in the time of the Prophet (peace and blessings of Allah be upon him) of opinions with which the Qur'an came down in agreement, and after the Prophet (peace and blessings of Allah be upon him) he hit upon the truth many times.",
+    "The statement of the merit of the ummah of Islam over others, that is by the fewness of inspired people in it because of the completion of the religion and its preservation, and its being sufficed by the Qur'an from anything else, and how Allah has raised for this ummah scholars who preserve its religion for it by the command of Allah, the Exalted.",
+    "Being cast the right thing in the heart, inspiration, insight and true dreams are not counted as proofs of rulings, for their existence is not judged by; rather they must be measured against the Qur'an and the Sunnah: if they agree with them they are acted upon, and if not they are left."
+   ],
+   "backTranslation": "The statement of a merit of Umar, may Allah be pleased with him. Umar was singled out for this because of the many things that happened to him in the time of the Prophet (peace and blessings of Allah be upon him) of opinions with which the Qur'an came down in agreement, and after the Prophet (peace and blessings of Allah be upon him) he hit upon the truth many times. The statement of the merit of the ummah of Islam over others, that is by the fewness of inspired people in it because of the completion of the religion and its preservation, and its being sufficed by the Qur'an from anything else, and how Allah has raised for this ummah scholars who preserve its religion for it by the command of Allah, the Exalted. Being cast the right thing in the heart, inspiration, insight and true dreams are not counted as proofs of rulings, for their existence is not judged by; rather they must be measured against the Qur'an and the Sunnah: if they agree with them they are acted upon, and if not they are left.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.saw",
+    "s.sunnah",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5208:sharh",
+   "hadith": "5208",
+   "field": "sharh",
+   "ar": "ذكرت عائشة رضي الله عنها : أنهم حجوا مع النبي صلى الله عليه وسلم في حجة الوداع.\nفلما قضوا مناسكهم أفاضوا وطافوا بالبيت العتيق، ومعهم زوجه صَفيَّة رضي الله عنها .\nفلما كان ليلة النَّفَر، حاضت \"صَفيَّة\" فجاء النبي صلى الله عليه وسلم يريد منها ما يريد الرجل من أهله، فأخبرته عائشة أنها حاضت، فظن صلى الله عليه وسلم أنه أدركها الحيض من قبل فلم تطف طواف الإفاضة؛\nلأن هذا الطواف ركن لا يتم الحج بدونه، فستمنعهم من الخروج من مكة حتى تطهر وتطوف، فقال تلك الكلمة المشهورة التي تقال على الألسن بدون إرادة معناها الأصلي: عَقْرَى حَلْقَى، قال صلى الله عليه وسلم : أحابستنا هي هنا حتى تنتهي حيضتها وتطوف لحجها؟ فأخبروه أنها قد طافت طواف الإفاضة قبل حيضها، فقال: فلتنفِر، إذ لم يبق عليها إلا طواف الوداع، وهي معذورة في تركه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5208",
+   "sentences": [
+    "Aisha, Allah ya yarda da ita, ta ambaci cewa sun yi aikin Hajji tare da Annabi tsira da amincin Allah su tabbata agare shi a Hajjin Ban-kwana.",
+    "Lokacin da suka gama ayyukan Hajjinsu, sai suka yi ifada suka yi ɗawafi a Tsohon Ɗaki (Ka'aba), kuma matarsa Safiyya, Allah ya yarda da ita, tana tare da su.",
+    "Lokacin da daren tashi (nafar) ya zo, sai «صَفيَّة» ta yi haila, sai Annabi tsira da amincin Allah su tabbata agare shi ya zo yana «يريد منها ما يريد الرجل من أهله», sai Aisha ta ba shi labarin cewa ta yi haila, sai ya zaci, tsira da amincin Allah su tabbata agare shi, cewa hailar ta same ta tun kafin nan, don haka ba ta yi ɗawafin ifada ba;",
+    "domin wannan ɗawafin rukuni ne wanda Hajji ba ya cika sai da shi, don haka za ta hana su fita daga Makka har sai ta yi tsarki ta yi ɗawafi; sai ya faɗi waccan kalma sananniya wadda ake faɗa a harsuna ba tare da nufin ma'anarta ta asali ba: «عَقْرَى حَلْقَى», sai ya ce, tsira da amincin Allah su tabbata agare shi: «أحابستنا هي» a nan har hailarta ta ƙare ta yi ɗawafin Hajjinta?",
+    "Sai suka ba shi labarin cewa ta riga ta yi ɗawafin ifada kafin hailarta, sai ya ce: to ta tashi, domin babu abin da ya rage mata sai ɗawafin ban-kwana, kuma tana da uzuri wajen barinsa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "Aisha, Allah ya yarda da ita, ta ambaci cewa sun yi aikin Hajji tare da Annabi tsira da amincin Allah su tabbata agare shi a Hajjin Ban-kwana.\n\nLokacin da suka gama ayyukan Hajjinsu, sai suka yi ifada suka yi ɗawafi a Tsohon Ɗaki (Ka'aba), kuma matarsa Safiyya, Allah ya yarda da ita, tana tare da su.\n\nLokacin da daren tashi (nafar) ya zo, sai «صَفيَّة» ta yi haila, sai Annabi tsira da amincin Allah su tabbata agare shi ya zo yana «يريد منها ما يريد الرجل من أهله», sai Aisha ta ba shi labarin cewa ta yi haila, sai ya zaci, tsira da amincin Allah su tabbata agare shi, cewa hailar ta same ta tun kafin nan, don haka ba ta yi ɗawafin ifada ba;\n\ndomin wannan ɗawafin rukuni ne wanda Hajji ba ya cika sai da shi, don haka za ta hana su fita daga Makka har sai ta yi tsarki ta yi ɗawafi; sai ya faɗi waccan kalma sananniya wadda ake faɗa a harsuna ba tare da nufin ma'anarta ta asali ba: «عَقْرَى حَلْقَى», sai ya ce, tsira da amincin Allah su tabbata agare shi: «أحابستنا هي» a nan har hailarta ta ƙare ta yi ɗawafin Hajjinta? Sai suka ba shi labarin cewa ta riga ta yi ɗawafin ifada kafin hailarta, sai ya ce: to ta tashi, domin babu abin da ya rage mata sai ɗawafin ban-kwana, kuma tana da uzuri wajen barinsa.",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, mentioned that they performed Hajj with the Prophet (peace and blessings of Allah be upon him) in the Farewell Hajj.",
+    "When they had completed their rites, they went down (ifadah) and made tawaf of the Ancient House (the Ka'bah), and his wife Safiyyah, may Allah be pleased with her, was with them.",
+    "When the night of departure (nafar) came, «صَفيَّة» menstruated, and the Prophet (peace and blessings of Allah be upon him) came «يريد منها ما يريد الرجل من أهله», and Aisha told him that she had menstruated, so he thought, peace and blessings of Allah be upon him, that the menses had come upon her before, so she had not made the tawaf of ifadah;",
+    "because this tawaf is a pillar without which the Hajj is not complete, so she would keep them from leaving Makkah until she was pure and made the tawaf; so he said that well-known word that is said on the tongues without meaning its original sense: «عَقْرَى حَلْقَى», and he said, peace and blessings of Allah be upon him: «أحابستنا هي» here until her menses end and she makes the tawaf of her Hajj?",
+    "Then they told him that she had already made the tawaf of ifadah before her menses, and he said: then let her depart, since nothing remained for her but the farewell tawaf, and she is excused from leaving it."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, mentioned that they performed Hajj with the Prophet (peace and blessings of Allah be upon him) in the Farewell Hajj. When they had completed their rites, they went down (ifadah) and made tawaf of the Ancient House (the Ka'bah), and his wife Safiyyah, may Allah be pleased with her, was with them. When the night of departure (nafar) came, «صَفيَّة» menstruated, and the Prophet (peace and blessings of Allah be upon him) came «يريد منها ما يريد الرجل من أهله», and Aisha told him that she had menstruated, so he thought, peace and blessings of Allah be upon him, that the menses had come upon her before, so she had not made the tawaf of ifadah; because this tawaf is a pillar without which the Hajj is not complete, so she would keep them from leaving Makkah until she was pure and made the tawaf; so he said that well-known word that is said on the tongues without meaning its original sense: «عَقْرَى حَلْقَى», and he said, peace and blessings of Allah be upon him: «أحابستنا هي» here until her menses end and she makes the tawaf of her Hajj? Then they told him that she had already made the tawaf of ifadah before her menses, and he said: then let her depart, since nothing remained for her but the farewell tawaf, and she is excused from leaving it.",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "صَفيَّة",
+    "يريد منها ما يريد الرجل من أهله",
+    "عَقْرَى حَلْقَى",
+    "أحابستنا هي"
+   ],
+   "keptMore": [
+    {
+     "ar": "يريد منها ما يريد الرجل من أهله",
+     "why": "sentence"
+    },
+    {
+     "ar": "عَقْرَى حَلْقَى",
+     "why": "speech"
+    },
+    {
+     "ar": "أحابستنا هي",
+     "why": "speech"
+    }
+   ],
+   "notOwn": [
+    {
+     "ar": "الأصلي: عَقْرَى حَلْقَى",
+     "why": "«الأصلي» (its original sense) is the explainer's word, not the hadith's; the hadith's «عَقْرَى حَلْقَى» in this span is kept in Arabic by keptMore"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5208:benefits",
+   "hadith": "5208",
+   "field": "benefits",
+   "ar": [
+    "مشروعية إيقاع طواف الإفاضة يوم النَّحر.",
+    "استعمال الكناية عما يستحى من التصريح به.",
+    "جواز الإخبار عما يستحى منه للمصلحة.",
+    "التحلُّل الثاني يستباح به جميع محظورات الإحرام حتى الجماع.",
+    "تحريم وطء الحائض.",
+    "وجوب إعلام وتنبيه من أراد أن يفعل شيئًا محرمًا جاهلًا به.",
+    "العفو عما يجري استعماله من ألفاظ الدعاء بدون قصد لمعناه.",
+    "أن طواف الإفاضة ركن من أركان الحج، لا يسقط بحال ولو بحيض.",
+    "أن على أمير الحج ورئيس الرفقة ونحوهما انتظار من حاضت حتى ينتهي حيضها، وتطوف طواف الحج.",
+    "عدم صحة طواف الحائض.",
+    "أن المرأة لا تسافر بدون محرم.",
+    "حسن رعاية النبي -صلى الله عليه وسلم- لأهله.",
+    "أن طواف الوداع غيرُ واجب على الحائض، وأنها تخرج، وليس عليها فِداء؛ لتركها الطواف."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5208",
+   "sentences": [
+    "Shar'anta yin ɗawafin ifada a ranar layya.",
+    "Amfani da habaici game da abin da ake jin kunyar faɗarsa a fili.",
+    "Halaccin ba da labarin abin da ake jin kunyarsa saboda maslaha.",
+    "Da kwance harami na biyu ake halatta dukkan abubuwan da aka haramta a cikin harami, har da jima'i.",
+    "Haramcin saduwa da mace mai haila.",
+    "Wajibcin sanarwa da faɗakar da wanda ya yi niyyar aikata wani abu haramun alhali bai sani ba.",
+    "Yafewa game da kalmomin addu'a da ake amfani da su ba tare da nufin ma'anarsu ba.",
+    "Cewa ɗawafin ifada rukuni ne daga rukunan Hajji, ba ya faɗuwa ko ta wane hali, ko da saboda haila ne.",
+    "Cewa wajibi ne a kan shugaban Hajji da shugaban ayari da makamantansu su jira wadda ta yi haila har hailarta ta ƙare, ta yi ɗawafin Hajji.",
+    "Rashin ingancin ɗawafin mace mai haila.",
+    "Cewa mace ba ta tafiya ba tare da muharrami ba.",
+    "Kyakkyawar kulawar Annabi tsira da amincin Allah su tabbata agare shi ga iyalinsa.",
+    "Cewa ɗawafin ban-kwana ba wajibi ba ne a kan mace mai haila, kuma za ta fita, babu fansa a kanta;",
+    "saboda barin ɗawafin da ta yi."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "text": [
+    "Shar'anta yin ɗawafin ifada a ranar layya.",
+    "Amfani da habaici game da abin da ake jin kunyar faɗarsa a fili.",
+    "Halaccin ba da labarin abin da ake jin kunyarsa saboda maslaha.",
+    "Da kwance harami na biyu ake halatta dukkan abubuwan da aka haramta a cikin harami, har da jima'i.",
+    "Haramcin saduwa da mace mai haila.",
+    "Wajibcin sanarwa da faɗakar da wanda ya yi niyyar aikata wani abu haramun alhali bai sani ba.",
+    "Yafewa game da kalmomin addu'a da ake amfani da su ba tare da nufin ma'anarsu ba.",
+    "Cewa ɗawafin ifada rukuni ne daga rukunan Hajji, ba ya faɗuwa ko ta wane hali, ko da saboda haila ne.",
+    "Cewa wajibi ne a kan shugaban Hajji da shugaban ayari da makamantansu su jira wadda ta yi haila har hailarta ta ƙare, ta yi ɗawafin Hajji.",
+    "Rashin ingancin ɗawafin mace mai haila.",
+    "Cewa mace ba ta tafiya ba tare da muharrami ba.",
+    "Kyakkyawar kulawar Annabi tsira da amincin Allah su tabbata agare shi ga iyalinsa.",
+    "Cewa ɗawafin ban-kwana ba wajibi ba ne a kan mace mai haila, kuma za ta fita, babu fansa a kanta; saboda barin ɗawafin da ta yi."
+   ],
+   "backSentences": [
+    "The legitimacy of making the tawaf of ifadah on the Day of Sacrifice.",
+    "Using allusion about what one is shy to state openly.",
+    "The permissibility of telling of something one is shy about for a benefit.",
+    "By the second release from ihram all the things forbidden in ihram become lawful, even intercourse.",
+    "The prohibition of intercourse with a menstruating woman.",
+    "The obligation to inform and alert one who intends to do something forbidden while not knowing it.",
+    "Pardon for the words of supplication that are used without meaning their sense.",
+    "That the tawaf of ifadah is a pillar among the pillars of Hajj; it does not drop in any state, even because of menses.",
+    "That the leader of the Hajj, the head of the travelling party and the like must wait for the one who menstruated until her menses end and she makes the tawaf of Hajj.",
+    "The invalidity of the tawaf of a menstruating woman.",
+    "That a woman does not travel without a mahram.",
+    "The Prophet's (peace and blessings of Allah be upon him) good care for his family.",
+    "That the farewell tawaf is not obligatory on a menstruating woman, and she leaves, with no ransom on her;",
+    "for her leaving the tawaf."
+   ],
+   "backTranslation": "The legitimacy of making the tawaf of ifadah on the Day of Sacrifice. Using allusion about what one is shy to state openly. The permissibility of telling of something one is shy about for a benefit. By the second release from ihram all the things forbidden in ihram become lawful, even intercourse. The prohibition of intercourse with a menstruating woman. The obligation to inform and alert one who intends to do something forbidden while not knowing it. Pardon for the words of supplication that are used without meaning their sense. That the tawaf of ifadah is a pillar among the pillars of Hajj; it does not drop in any state, even because of menses. That the leader of the Hajj, the head of the travelling party and the like must wait for the one who menstruated until her menses end and she makes the tawaf of Hajj. The invalidity of the tawaf of a menstruating woman. That a woman does not travel without a mahram. The Prophet's (peace and blessings of Allah be upon him) good care for his family. That the farewell tawaf is not obligatory on a menstruating woman, and she leaves, with no ransom on her; for her leaving the tawaf.",
+   "glossaryTerms": [
+    "s.dua",
+    "s.hajj",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
@@ -10863,6 +11284,10 @@
   {
    "id": "4294:benefits",
    "reason": "Benefit 5 gives, unquoted, «مستندا إلى أن طعام الواحد يكفي الاثنين»: «طعام الواحد يكفي الاثنين» are the words of another hadith, HadeethEnc 6057 (its narration of Muslim from Jabir: «طعام الواحد يكفي الاثنين…»), four words, under the checker's run for another hadith (no note), so it can be kept neither with its number (hadithQuotes needs a run the checker finds) nor by keptMore (not this hadith's words), and translating them would translate a hadith (CLAUDE.md §1; the blind spot of 3703:benefits, opus7); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "5142:sharh",
+   "reason": "Sentence 2 quotes «كان فيما كان قبلكم محدثون» (the checker asks to declare it or leave the row) and sentence 4 gives «إن يكن فيه محدثون فإنه عمر»: the explained hadith (HadeethEnc 5142, «لقد كان فيما قبلكم من الأمم ناس محدثون … فإن يك في أمتي أحد فإنه عمر») with several words changed, the wording of another narration; not the hadith's own words with one word changed (no keptMore keeps it), and translating it would translate a hadith (CLAUDE.md §1); decision 37 and the coordinator's rulings (other-narration words; a numbered hadith quoted with changed words): left out. Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
