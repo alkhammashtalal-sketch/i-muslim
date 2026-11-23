@@ -15566,6 +15566,150 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:40",
+   "ar": "إن الله تعالى لا ينقص أحدًا من جزاء عمله مقدار ذرة، وإن تكن زنة الذرة حسنة فإنه سبحانه يزيدها ويكثرها لصاحبها، ويتفضل عليه بالمزيد، فيعطيه من عنده ثوابًا كبيرًا هو الجنة.",
+   "sentences": [
+    "አላህ – ከፍ ያለው – ከማንም የሥራውን ምንዳ የብናኝ መጠን ያህል አያጎድልም፤ የብናኙ ክብደት መልካም ሥራ ብትኾን እርሱ – ጥራት ይገባውና – ለባለቤቷ ይደራርባታል፤ ያበዛታልም፤ በተጨማሪም ይቸረዋል፤ ከእርሱም ዘንድ ትልቅ ምንዳን ይሰጠዋል፤ እርሱም ገነት ነው።"
+   ],
+   "text": "አላህ – ከፍ ያለው – ከማንም የሥራውን ምንዳ የብናኝ መጠን ያህል አያጎድልም፤ የብናኙ ክብደት መልካም ሥራ ብትኾን እርሱ – ጥራት ይገባውና – ለባለቤቷ ይደራርባታል፤ ያበዛታልም፤ በተጨማሪም ይቸረዋል፤ ከእርሱም ዘንድ ትልቅ ምንዳን ይሰጠዋል፤ እርሱም ገነት ነው።",
+   "backSentences": [
+    "Allah – the Exalted – does not lessen anyone the reward of his deed by the amount of a speck; and if the weight of the speck is a good deed, He – glory be to Him – doubles it for its owner and makes it much, and is generous to him with more, and gives him from Himself a big reward, and that is the Garden."
+   ],
+   "backTranslation": "Allah – the Exalted – does not lessen anyone the reward of his deed by the amount of a speck; and if the weight of the speck is a good deed, He – glory be to Him – doubles it for its owner and makes it much, and is generous to him with more, and gives him from Himself a big reward, and that is the Garden.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:41",
+   "ar": "فكيف يكون حال الناس يوم القيامة، إذا جاء الله من كل أمة برسولها ليشهد عليها بما عملت، وجاء بك -أيها الرسول- لتكون شهيدًا على أمتك أنك بلغتهم رسالة ربِّك.",
+   "sentences": [
+    "በትንሣኤ ቀን አላህ ከእያንዳንዱ ሕዝብ በሠራው ነገር ላይ እንዲመሰክርበት መልክተኛውን ባመጣ ጊዜ፣ አንተንም – መልክተኛ ሆይ – የጌታህን መልክት እንዳደረስክላቸው በሕዝብህ ላይ መስካሪ እንድትኾን ባመጣህ ጊዜ የሰዎች ኹኔታ እንዴት ይኾን?"
+   ],
+   "text": "በትንሣኤ ቀን አላህ ከእያንዳንዱ ሕዝብ በሠራው ነገር ላይ እንዲመሰክርበት መልክተኛውን ባመጣ ጊዜ፣ አንተንም – መልክተኛ ሆይ – የጌታህን መልክት እንዳደረስክላቸው በሕዝብህ ላይ መስካሪ እንድትኾን ባመጣህ ጊዜ የሰዎች ኹኔታ እንዴት ይኾን?",
+   "backSentences": [
+    "So how will the state of people be on the Day of Resurrection, when Allah brings from each community its Messenger to bear witness against it to what it did, and brings you – O Messenger – to be a witness over your community that you conveyed to them the message of your Lord?"
+   ],
+   "backTranslation": "So how will the state of people be on the Day of Resurrection, when Allah brings from each community its Messenger to bear witness against it to what it did, and brings you – O Messenger – to be a witness over your community that you conveyed to them the message of your Lord?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:42",
+   "ar": "يوم يكون ذلك، يتمنى الذين كفروا بالله تعالى وخالفوا الرسول ولم يطيعوه، لو يجعلهم الله والأرض سواء، فيصيرون ترابًا، حتى لا يبعثوا وهم لا يستطيعون أن يُخفوا عن الله شيئًا مما في أنفسهم، إذ ختم الله على أفواههم، وشَهِدَتْ عليهم جوارحهم بما كانوا يعملون.",
+   "sentences": [
+    "ያ በሚኾንበት ቀን እነዚያ በአላህ – ከፍ ያለው – የካዱት፣ መልክተኛውንም የተቃወሙትና ያልታዘዙት አላህ እነርሱንና ምድርን እኩል ቢያደርጋቸውና አፈር ቢኾኑ፣ እንዳይቀሰቀሱም ይመኛሉ፤ እነርሱም በነፍሶቻቸው ካለው ምንም ነገር ከአላህ ሊደብቁ አይችሉም፤ አላህ በአፎቻቸው ላይ ስላተመና አካሎቻቸውም ይሠሩት በነበሩት ነገር በእነርሱ ላይ ስለመሰከሩ።"
+   ],
+   "text": "ያ በሚኾንበት ቀን እነዚያ በአላህ – ከፍ ያለው – የካዱት፣ መልክተኛውንም የተቃወሙትና ያልታዘዙት አላህ እነርሱንና ምድርን እኩል ቢያደርጋቸውና አፈር ቢኾኑ፣ እንዳይቀሰቀሱም ይመኛሉ፤ እነርሱም በነፍሶቻቸው ካለው ምንም ነገር ከአላህ ሊደብቁ አይችሉም፤ አላህ በአፎቻቸው ላይ ስላተመና አካሎቻቸውም ይሠሩት በነበሩት ነገር በእነርሱ ላይ ስለመሰከሩ።",
+   "backSentences": [
+    "On the day that happens, those who disbelieved in Allah – the Exalted – and opposed the Messenger and did not obey him will wish that Allah made them and the earth level, so that they became dust and were not raised; and they cannot hide from Allah anything of what is in their souls, since Allah has set a seal on their mouths, and their limbs have testified against them to what they used to do."
+   ],
+   "backTranslation": "On the day that happens, those who disbelieved in Allah – the Exalted – and opposed the Messenger and did not obey him will wish that Allah made them and the earth level, so that they became dust and were not raised; and they cannot hide from Allah anything of what is in their souls, since Allah has set a seal on their mouths, and their limbs have testified against them to what they used to do.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:43",
+   "ar": "يا أيها الذين صدَّقوا بالله ورسوله وعملوا بشرعه، لا تقربوا الصلاة ولا تقوموا إليها حال السكر حتى تميزوا وتعلموا ما تقولون، وقد كان هذا قبل التحريم القاطع للخمر في كل حال، ولا تقربوا الصلاة في حال الجنابة، ولا تقربوا مواضعها وهي المساجد، إلا من كان منكم مجتازًا من باب إلى باب، حتى تتطهروا. وإن كنتم في حال مرض لا تقدرون معه على استعمال الماء، أو حال سفر، أو جاء أحد منكم من الغائط، أو جامعتم النساء، فلم تجدوا ماء للطهارة فاقصدوا ترابًا طاهرًا، فامسحوا بوجوهكم وأيديكم منه. إن الله تعالى كان عفوًّا عنكم، غفورًا لكم.",
+   "sentences": [
+    "በአላህና በመልክተኛው ያመናችሁ፣ በሕጉም የሠራችሁ ሆይ፣ በስካር ሁኔታ ሆናችሁ የምትሉትን እስከምትለዩና እስከምታውቁ ድረስ ሶላትን አትቅረቡ፤ ወደ እርሷም አትቁሙ፤ ይህም አስካሪ መጠጥ በሁሉም ሁኔታ በቁርጥ ከመከልከሉ በፊት ነበር፤ በጀናባ ሁኔታም ሆናችሁ ሶላትን አትቅረቡ፤ ቦታዎቿንም አትቅረቡ፤ እነርሱም መስጊዶች ናቸው፤ ከእናንተ ከበር ወደ በር የሚያልፍ ካልሆነ በስተቀር፤ ራሳችሁን እስክታነጹ ድረስ።",
+    "ውሃን ለመጠቀም የማትችሉበት የበሽታ ሁኔታ ላይ ወይም «በጉዞ ላይ ብትኾኑም፥ ወይንም ከእናንተ አንዱ ከዓይነምድር ቢመጣ» [አን-ኒሳእ 4:43፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፥ ወይንም ሴቶችን ብትገናኙ፣ ለመንጻትም ውሃን ባታገኙ ንጹሕ አፈርን አስቡ፤ ከእርሱም ፊቶቻችሁንና እጆቻችሁን አብሱ።",
+    "አላህ – ከፍ ያለው – ለእናንተ ይቅር ባይ፣ ለእናንተ መሓሪ ነው።"
+   ],
+   "text": "በአላህና በመልክተኛው ያመናችሁ፣ በሕጉም የሠራችሁ ሆይ፣ በስካር ሁኔታ ሆናችሁ የምትሉትን እስከምትለዩና እስከምታውቁ ድረስ ሶላትን አትቅረቡ፤ ወደ እርሷም አትቁሙ፤ ይህም አስካሪ መጠጥ በሁሉም ሁኔታ በቁርጥ ከመከልከሉ በፊት ነበር፤ በጀናባ ሁኔታም ሆናችሁ ሶላትን አትቅረቡ፤ ቦታዎቿንም አትቅረቡ፤ እነርሱም መስጊዶች ናቸው፤ ከእናንተ ከበር ወደ በር የሚያልፍ ካልሆነ በስተቀር፤ ራሳችሁን እስክታነጹ ድረስ። ውሃን ለመጠቀም የማትችሉበት የበሽታ ሁኔታ ላይ ወይም «በጉዞ ላይ ብትኾኑም፥ ወይንም ከእናንተ አንዱ ከዓይነምድር ቢመጣ» [አን-ኒሳእ 4:43፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፥ ወይንም ሴቶችን ብትገናኙ፣ ለመንጻትም ውሃን ባታገኙ ንጹሕ አፈርን አስቡ፤ ከእርሱም ፊቶቻችሁንና እጆቻችሁን አብሱ። አላህ – ከፍ ያለው – ለእናንተ ይቅር ባይ፣ ለእናንተ መሓሪ ነው።",
+   "backSentences": [
+    "O you who have believed in Allah and His Messenger and have acted by His law, do not come near the prayer, nor stand up for it, in a state of drunkenness, until you can tell apart and know what you say; and this was before the decisive forbidding of intoxicating drink in every state; and do not come near the prayer in a state of janabah, nor come near its places, which are the mosques, except one of you who passes from door to door; until you purify yourselves.",
+    "And if you are in a state of illness in which you cannot use water, or \"while travelling, or one of you comes back from easing nature\" [4:43, translation of the meanings by Sadiq], or you lie with women, and you find no water for purifying, then go to clean earth, and wipe your faces and your hands with it.",
+    "Allah – the Exalted – is pardoning to you, forgiving to you."
+   ],
+   "backTranslation": "O you who have believed in Allah and His Messenger and have acted by His law, do not come near the prayer, nor stand up for it, in a state of drunkenness, until you can tell apart and know what you say; and this was before the decisive forbidding of intoxicating drink in every state; and do not come near the prayer in a state of janabah, nor come near its places, which are the mosques, except one of you who passes from door to door; until you purify yourselves. And if you are in a state of illness in which you cannot use water, or \"while travelling, or one of you comes back from easing nature\" [4:43, translation of the meanings by Sadiq], or you lie with women, and you find no water for purifying, then go to clean earth, and wipe your faces and your hands with it. Allah – the Exalted – is pardoning to you, forgiving to you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.salah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:43",
+     "sura": 4,
+     "aya": 43,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "በጉዞ ላይ ብትኾኑም፥ ወይንም ከእናንተ አንዱ ከዓይነምድር ቢመጣ",
+     "ar": "عَلَىٰ سَفَرٍ أَوْ جَاءَ أَحَدٌ مِّنكُم مِّنَ الْغَائِطِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:44",
+   "ar": "ألم تعلم -أيها الرسول- أمر اليهود الذين أُعطوا حظًّا من العلم مما جاءهم من التوراة، يستبدلون الضلالة بالهدى، ويتركون ما لديهم من الحجج والبراهين، الدالة على صدق رسالة الرسول محمد صلى الله عليه وسلم، ويتمنون لكم -أيها المؤمنون المهتدون- أن تنحرفوا عن الطريق المستقيم؛ لتكونوا ضالين مثلهم.",
+   "sentences": [
+    "– መልክተኛ ሆይ – ከመጣላቸው ተውራት የዕውቀትን ዕድል የተሰጡትን የአይሁዶችን ነገር አላወቅህምን? መመራትን በጥመት ይለውጣሉ፤ የመልክተኛውን የሙሐመድን ﷺ መልክት እውነተኝነት የሚጠቁሙትን፣ በእነርሱ ዘንድ ያሉትን ማስረጃዎችና አስረጆች ይተዋሉ፤ – እናንተ የተመራችሁ ምእምናን ሆይ – ከቀጥተኛው መንገድ እንድትወጡም ለእናንተ ይመኛሉ፤",
+    "እንደ እነርሱ ጠማሞች እንድትኾኑ።"
+   ],
+   "text": "– መልክተኛ ሆይ – ከመጣላቸው ተውራት የዕውቀትን ዕድል የተሰጡትን የአይሁዶችን ነገር አላወቅህምን? መመራትን በጥመት ይለውጣሉ፤ የመልክተኛውን የሙሐመድን ﷺ መልክት እውነተኝነት የሚጠቁሙትን፣ በእነርሱ ዘንድ ያሉትን ማስረጃዎችና አስረጆች ይተዋሉ፤ – እናንተ የተመራችሁ ምእምናን ሆይ – ከቀጥተኛው መንገድ እንድትወጡም ለእናንተ ይመኛሉ፤ እንደ እነርሱ ጠማሞች እንድትኾኑ።",
+   "backSentences": [
+    "– O Messenger – have you not known the affair of the Jews who were given a share of knowledge from the Torah that came to them? They exchange guidance for error, and they leave the arguments and proofs they have with them which point to the truthfulness of the message of the Messenger Muhammad ﷺ; and they wish for you – O believers who are guided – that you turn away from the straight way;",
+    "so that you become astray like them."
+   ],
+   "backTranslation": "– O Messenger – have you not known the affair of the Jews who were given a share of knowledge from the Torah that came to them? They exchange guidance for error, and they leave the arguments and proofs they have with them which point to the truthfulness of the message of the Messenger Muhammad ﷺ; and they wish for you – O believers who are guided – that you turn away from the straight way; so that you become astray like them.",
+   "glossaryTerms": [
+    "m.huda",
+    "m.muminun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:45",
+   "ar": "والله سبحانه وتعالى أعلم منكم -أيها المؤمنون- بعداوة هؤلاء اليهود لكم، وكفى بالله وليًّا يتولاكم، وكفى به نصيرًا ينصركم على أعدائكم.",
+   "sentences": [
+    "ምእምናን ሆይ፣ አላህ – ጥራት ይገባውና ከፍ ያለው – የእነዚህን አይሁዶች ለእናንተ ያላቸውን ጠላትነት ከእናንተ ይበልጥ ዐዋቂ ነው፤ የሚጠብቃችሁ ጠባቂም በአላህ በቃ፤ በጠላቶቻችሁ ላይ የሚረዳችሁ ረዳትም በእርሱ በቃ።"
+   ],
+   "text": "ምእምናን ሆይ፣ አላህ – ጥራት ይገባውና ከፍ ያለው – የእነዚህን አይሁዶች ለእናንተ ያላቸውን ጠላትነት ከእናንተ ይበልጥ ዐዋቂ ነው፤ የሚጠብቃችሁ ጠባቂም በአላህ በቃ፤ በጠላቶቻችሁ ላይ የሚረዳችሁ ረዳትም በእርሱ በቃ።",
+   "backSentences": [
+    "O believers, Allah – glorified and exalted is He – knows better than you the enmity of these Jews toward you; and Allah is enough as a guardian who guards you, and He is enough as a helper who helps you against your enemies."
+   ],
+   "backTranslation": "O believers, Allah – glorified and exalted is He – knows better than you the enmity of these Jews toward you; and Allah is enough as a guardian who guards you, and He is enough as a helper who helps you against your enemies.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
