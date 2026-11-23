@@ -13730,6 +13730,186 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:133",
+   "ar": "إن يشأ الله يُهلكُّم أيها الناس، ويأت بقوم آخرين غيركم. وكان الله على ذلك قديرًا.",
+   "sentences": [
+    "Tí Allāhu bá fẹ́, Ó máa pa yín rẹ́, “ẹ̀yin ènìyàn. Ó sì máa mú àwọn mìíràn wá” [an-Nisā’ 4:133, ìtumọ̀ al-Ƙur’ān ti Mikail] – ìjọ kan tí ó yàtọ̀ sí yín –.",
+    "“Allāhu sì ń jẹ́ Alágbára lórí ìyẹn” [an-Nisā’ 4:133, ìtumọ̀ al-Ƙur’ān ti Mikail]."
+   ],
+   "text": "Tí Allāhu bá fẹ́, Ó máa pa yín rẹ́, “ẹ̀yin ènìyàn. Ó sì máa mú àwọn mìíràn wá” [an-Nisā’ 4:133, ìtumọ̀ al-Ƙur’ān ti Mikail] – ìjọ kan tí ó yàtọ̀ sí yín –. “Allāhu sì ń jẹ́ Alágbára lórí ìyẹn” [an-Nisā’ 4:133, ìtumọ̀ al-Ƙur’ān ti Mikail].",
+   "backSentences": [
+    "If Allah wills, He will wipe you out, \"you people. And He will bring others\" [4:133, translation of the meanings by Mikail] – a community that is different from you –.",
+    "\"And Allah is Powerful over that\" [4:133, translation of the meanings by Mikail]."
+   ],
+   "backTranslation": "If Allah wills, He will wipe you out, \"you people. And He will bring others\" [4:133, translation of the meanings by Mikail] – a community that is different from you –. \"And Allah is Powerful over that\" [4:133, translation of the meanings by Mikail].",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:133",
+     "sura": 4,
+     "aya": 133,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ẹ̀yin ènìyàn. Ó sì máa mú àwọn mìíràn wá",
+     "ar": "أَيُّهَا النَّاسُ وَيَأْتِ بِآخَرِينَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:133",
+     "sura": 4,
+     "aya": 133,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu sì ń jẹ́ Alágbára lórí ìyẹn",
+     "ar": "وَكَانَ اللَّهُ عَلَىٰ ذَٰلِكَ قَدِيرًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:134",
+   "ar": "من يرغب منكم -أيها الناس- في ثواب الدنيا ويعرض عن الآخرة، فعند الله وحده ثواب الدنيا والآخرة، فليطلب من الله وحده خيري الدنيا والآخرة، فهو الذي يملكهما. وكان الله سميعًا لأقوال عباده، بصيرًا بأعمالهم ونياتهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Ẹnikẹ́ni nínú yín – ẹ̀yin ènìyàn – tí ó bá ń fẹ́ ẹ̀san ayé, tí ó sì ń gbúnrí kúrò níbi ọ̀run, ọ̀dọ̀ Allāhu nìkan ni ẹ̀san ayé àti ọ̀run wà; nítorí náà kí ó tọrọ oore méjèèjì, ti ayé àti ti ọ̀run, lọ́dọ̀ Allāhu nìkan, nítorí pé Òun ni Ẹni tí ó ni àwọn méjèèjì.",
+    "Allāhu sì ń jẹ́ Olùgbọ́ àwọn ọ̀rọ̀ àwọn ẹrúsìn Rẹ̀, Olùríran nípa àwọn iṣẹ́ wọn àti àwọn èrò ọkàn wọn, Ó sì máa san wọ́n ní ẹ̀san lórí ìyẹn."
+   ],
+   "text": "Ẹnikẹ́ni nínú yín – ẹ̀yin ènìyàn – tí ó bá ń fẹ́ ẹ̀san ayé, tí ó sì ń gbúnrí kúrò níbi ọ̀run, ọ̀dọ̀ Allāhu nìkan ni ẹ̀san ayé àti ọ̀run wà; nítorí náà kí ó tọrọ oore méjèèjì, ti ayé àti ti ọ̀run, lọ́dọ̀ Allāhu nìkan, nítorí pé Òun ni Ẹni tí ó ni àwọn méjèèjì. Allāhu sì ń jẹ́ Olùgbọ́ àwọn ọ̀rọ̀ àwọn ẹrúsìn Rẹ̀, Olùríran nípa àwọn iṣẹ́ wọn àti àwọn èrò ọkàn wọn, Ó sì máa san wọ́n ní ẹ̀san lórí ìyẹn.",
+   "backSentences": [
+    "Whoever among you – O people – wants the reward of the world and turns away from the Hereafter, with Allah alone is the reward of the world and of the Hereafter; so let him ask for both goods, of the world and of the Hereafter, from Allah alone, for He is the One who owns both of them.",
+    "And Allah is the Hearer of the words of His servants, the Seer of their deeds and their intentions, and He will repay them for that."
+   ],
+   "backTranslation": "Whoever among you – O people – wants the reward of the world and turns away from the Hereafter, with Allah alone is the reward of the world and of the Hereafter; so let him ask for both goods, of the world and of the Hereafter, from Allah alone, for He is the One who owns both of them. And Allah is the Hearer of the words of His servants, the Seer of their deeds and their intentions, and He will repay them for that.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:136",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه داوموا على ما أنتم عليه من التصديق الجازم بالله تعالى وبرسوله محمد صلى الله عليه وسلم، ومن طاعتهما، وبالقرآن الذي نزله عليه، وبجميع الكتب التي أنزلها الله على الرسل. ومن يكفر بالله تعالى، وملائكته المكرمين، وكتبه التي أنزلها لهداية خلقه، ورسله الذين اصطفاهم لتبليغ رسالته، واليوم الآخر الذي يقوم الناس فيه بعد موتهم للعرض والحساب، فقد خرج من الدين، وبَعُدَ بعدًا كبيرًا عن طريق الحق.",
+   "sentences": [
+    "Ẹ̀yin tí ẹ gbàgbọ́ nínú Allāhu àti Òjíṣẹ́ Rẹ̀, tí ẹ sì ń ṣiṣẹ́ pẹ̀lú òfin Rẹ̀, ẹ dúró ṣinṣin lórí ohun tí ẹ wà lórí rẹ̀ nínú ìgbàgbọ́ tí ó dájú nínú Allāhu – Ẹni gíga – àti nínú Òjíṣẹ́ Rẹ̀ Muhammad ﷺ, àti títẹ̀lé àṣẹ àwọn méjèèjì, àti nínú al-Ƙur’ān tí Ó sọ̀kalẹ̀ fún un, àti nínú gbogbo àwọn Tírà tí Allāhu sọ̀kalẹ̀ fún àwọn Òjíṣẹ́.",
+    "Ẹnikẹ́ni tí ó bá ṣàì gbàgbọ́ nínú Allāhu – Ẹni gíga –, nínú àwọn mọlāika Rẹ̀ alápọ̀n-ọ́nlé, nínú àwọn Tírà Rẹ̀ tí Ó sọ̀kalẹ̀ láti fi tọ́ ẹ̀dá Rẹ̀ sọ́nà, nínú àwọn Òjíṣẹ́ Rẹ̀ tí Ó ṣẹ̀ṣà láti jẹ́ iṣẹ́ Rẹ̀, àti nínú Ọjọ́ Ìkẹ́yìn tí àwọn ènìyàn yóò dìde nínú rẹ̀ lẹ́yìn ikú wọn láti wá síwájú Allāhu àti fún ìṣírò, dájúdájú ó ti jáde kúrò nínú ẹ̀sìn, ó sì ti jìnnà gan-an sí ọ̀nà òdodo."
+   ],
+   "text": "Ẹ̀yin tí ẹ gbàgbọ́ nínú Allāhu àti Òjíṣẹ́ Rẹ̀, tí ẹ sì ń ṣiṣẹ́ pẹ̀lú òfin Rẹ̀, ẹ dúró ṣinṣin lórí ohun tí ẹ wà lórí rẹ̀ nínú ìgbàgbọ́ tí ó dájú nínú Allāhu – Ẹni gíga – àti nínú Òjíṣẹ́ Rẹ̀ Muhammad ﷺ, àti títẹ̀lé àṣẹ àwọn méjèèjì, àti nínú al-Ƙur’ān tí Ó sọ̀kalẹ̀ fún un, àti nínú gbogbo àwọn Tírà tí Allāhu sọ̀kalẹ̀ fún àwọn Òjíṣẹ́. Ẹnikẹ́ni tí ó bá ṣàì gbàgbọ́ nínú Allāhu – Ẹni gíga –, nínú àwọn mọlāika Rẹ̀ alápọ̀n-ọ́nlé, nínú àwọn Tírà Rẹ̀ tí Ó sọ̀kalẹ̀ láti fi tọ́ ẹ̀dá Rẹ̀ sọ́nà, nínú àwọn Òjíṣẹ́ Rẹ̀ tí Ó ṣẹ̀ṣà láti jẹ́ iṣẹ́ Rẹ̀, àti nínú Ọjọ́ Ìkẹ́yìn tí àwọn ènìyàn yóò dìde nínú rẹ̀ lẹ́yìn ikú wọn láti wá síwájú Allāhu àti fún ìṣírò, dájúdájú ó ti jáde kúrò nínú ẹ̀sìn, ó sì ti jìnnà gan-an sí ọ̀nà òdodo.",
+   "backSentences": [
+    "You who believed in Allah and His Messenger and act by His law, stand firm on what you are on of sure faith in Allah – the Exalted – and in His Messenger Muhammad ﷺ, and following the command of both of them, and in the Qur'an which He sent down to him, and in all the Books which Allah sent down to the Messengers.",
+    "Whoever disbelieves in Allah – the Exalted –, in His honoured angels, in His Books which He sent down to guide His creatures, in His Messengers whom He chose to deliver His message, and in the Last Day on which people will rise after their death to come before Allah and for the reckoning, has surely gone out of the religion, and has gone very far from the path of truth."
+   ],
+   "backTranslation": "You who believed in Allah and His Messenger and act by His law, stand firm on what you are on of sure faith in Allah – the Exalted – and in His Messenger Muhammad ﷺ, and following the command of both of them, and in the Qur'an which He sent down to him, and in all the Books which Allah sent down to the Messengers. Whoever disbelieves in Allah – the Exalted –, in His honoured angels, in His Books which He sent down to guide His creatures, in His Messengers whom He chose to deliver His message, and in the Last Day on which people will rise after their death to come before Allah and for the reckoning, has surely gone out of the religion, and has gone very far from the path of truth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:138",
+   "ar": "بشّر -أيها الرسول- المنافقين -وهم الذين يظهرون الإيمان ويبطنون الكفر- بأن لهم عذابًا موجعًا.",
+   "sentences": [
+    "Fún àwọn ṣọ̀bẹ-ṣèlu – ìwọ Òjíṣẹ́ – ní ìró – àwọn ni àwọn tí ń fi ìgbàgbọ́ hàn, tí wọ́n sì ń fi àìgbàgbọ́ pamọ́ – pé ìyà ẹlẹ́ta-eléro ń bẹ fún wọn."
+   ],
+   "text": "Fún àwọn ṣọ̀bẹ-ṣèlu – ìwọ Òjíṣẹ́ – ní ìró – àwọn ni àwọn tí ń fi ìgbàgbọ́ hàn, tí wọ́n sì ń fi àìgbàgbọ́ pamọ́ – pé ìyà ẹlẹ́ta-eléro ń bẹ fún wọn.",
+   "backSentences": [
+    "Give news to the hypocrites – O Messenger – – they are those who show faith and hide disbelief – that for them there is a punishment that hurts."
+   ],
+   "backTranslation": "Give news to the hypocrites – O Messenger – – they are those who show faith and hide disbelief – that for them there is a punishment that hurts.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:139",
+   "ar": "الذين يوالون الكافرين، ويتخذونهم أعوانًا لهم، ويتركون ولاية المؤمنين، ولا يرغبون في مودتهم. أيطلبون بذلك النصرة والمنعة عند الكافرين؟ إنهم لا يملكون ذلك، فالنصرة والعزة والقوة جميعها لله تعالى وحده.",
+   "sentences": [
+    "Àwọn tí ń mú àwọn aláìgbàgbọ́ ní ọ̀rẹ́, tí wọ́n ń mú wọn ní olùrànlọ́wọ́ fún ara wọn, tí wọ́n ń fi jíjẹ́ ọ̀rẹ́ àwọn onígbàgbọ́ òdodo sílẹ̀, tí wọn kò sì nífẹ̀ẹ́ sí ìfẹ́ wọn.",
+    "Ṣé wọ́n ń wá àrànṣe àti ààbò lọ́dọ̀ àwọn aláìgbàgbọ́ nípa ìyẹn ni?",
+    "Dájúdájú wọn kò ní ìkápá ìyẹn; nítorí pé àrànṣe, agbára àti ipá, gbogbo rẹ̀ pátápátá, ti Allāhu – Ẹni gíga – nìkan ni."
+   ],
+   "text": "Àwọn tí ń mú àwọn aláìgbàgbọ́ ní ọ̀rẹ́, tí wọ́n ń mú wọn ní olùrànlọ́wọ́ fún ara wọn, tí wọ́n ń fi jíjẹ́ ọ̀rẹ́ àwọn onígbàgbọ́ òdodo sílẹ̀, tí wọn kò sì nífẹ̀ẹ́ sí ìfẹ́ wọn. Ṣé wọ́n ń wá àrànṣe àti ààbò lọ́dọ̀ àwọn aláìgbàgbọ́ nípa ìyẹn ni? Dájúdájú wọn kò ní ìkápá ìyẹn; nítorí pé àrànṣe, agbára àti ipá, gbogbo rẹ̀ pátápátá, ti Allāhu – Ẹni gíga – nìkan ni.",
+   "backSentences": [
+    "Those who take the disbelievers as friends, who take them as helpers for themselves, who leave the friendship of the believers, and who have no love for their love.",
+    "Do they seek help and protection with the disbelievers by that?",
+    "Surely they have no power over that; for help, might and strength, all of it entirely, belongs to Allah – the Exalted – alone."
+   ],
+   "backTranslation": "Those who take the disbelievers as friends, who take them as helpers for themselves, who leave the friendship of the believers, and who have no love for their love. Do they seek help and protection with the disbelievers by that? Surely they have no power over that; for help, might and strength, all of it entirely, belongs to Allah – the Exalted – alone.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:140",
+   "ar": "وقد نزل عليكم -أيها المؤمنون- في كتاب ربكم أنه إذا سمعتم الكفر بآيات الله والاستهزاء بها فلا تجلسوا مع الكافرين والمستهزئين، إلا إذا أخذوا في حديث غير حديث الكفر والاستهزاء بآيات الله. إنكم إذا جالستموهم، وهم على ما هم عليه، فأنتم مثلهم؛ لأنكم رضيتم بكفرهم واستهزائهم، والراضي بالمعصية كالفاعل لها. إن الله تعالى جامع المنافقين والكافرين في نار جهنم جميعًا، يلْقَون فيها سوء العذاب.",
+   "sentences": [
+    "– Ẹ̀yin onígbàgbọ́ òdodo – Allāhu ti sọ̀ ọ́ kalẹ̀ fún yín nínú Tírà Olúwa yín pé nígbà tí ẹ bá gbọ́ àìgbàgbọ́ nínú àwọn āyah Allāhu àti fífi wọ́n ṣe ẹ̀fẹ̀, ẹ má ṣe jókòó pẹ̀lú àwọn aláìgbàgbọ́ àti àwọn tí ń ṣe ẹ̀fẹ̀, àfi tí wọ́n bá bọ́ sínú ọ̀rọ̀ mìíràn yàtọ̀ sí ọ̀rọ̀ àìgbàgbọ́ àti fífi àwọn āyah Allāhu ṣe ẹ̀fẹ̀.",
+    "Dájúdájú tí ẹ bá bá wọn jókòó, nígbà tí wọ́n wà lórí ohun tí wọ́n wà lórí rẹ̀, ẹ̀yin náà dà bí wọn;",
+    "nítorí pé ẹ ti yọ́nú sí àìgbàgbọ́ wọn àti ẹ̀fẹ̀ wọn, ẹni tí ó sì yọ́nú sí ẹ̀ṣẹ̀ dà bí ẹni tí ó ṣe é.",
+    "“Dájúdájú Allāhu yóò pa àwọn ṣòbẹ-ṣèlu mùsùlùmí pọ̀ mọ́ gbogbo àwọn aláìgbàgbọ́ nínú iná Jahanamọ” [an-Nisā’ 4:140, ìtumọ̀ al-Ƙur’ān ti Mikail] – Ẹni gíga ni Ó –; wọn yóò pàdé ìyà burúkú nínú rẹ̀."
+   ],
+   "text": "– Ẹ̀yin onígbàgbọ́ òdodo – Allāhu ti sọ̀ ọ́ kalẹ̀ fún yín nínú Tírà Olúwa yín pé nígbà tí ẹ bá gbọ́ àìgbàgbọ́ nínú àwọn āyah Allāhu àti fífi wọ́n ṣe ẹ̀fẹ̀, ẹ má ṣe jókòó pẹ̀lú àwọn aláìgbàgbọ́ àti àwọn tí ń ṣe ẹ̀fẹ̀, àfi tí wọ́n bá bọ́ sínú ọ̀rọ̀ mìíràn yàtọ̀ sí ọ̀rọ̀ àìgbàgbọ́ àti fífi àwọn āyah Allāhu ṣe ẹ̀fẹ̀. Dájúdájú tí ẹ bá bá wọn jókòó, nígbà tí wọ́n wà lórí ohun tí wọ́n wà lórí rẹ̀, ẹ̀yin náà dà bí wọn; nítorí pé ẹ ti yọ́nú sí àìgbàgbọ́ wọn àti ẹ̀fẹ̀ wọn, ẹni tí ó sì yọ́nú sí ẹ̀ṣẹ̀ dà bí ẹni tí ó ṣe é. “Dájúdájú Allāhu yóò pa àwọn ṣòbẹ-ṣèlu mùsùlùmí pọ̀ mọ́ gbogbo àwọn aláìgbàgbọ́ nínú iná Jahanamọ” [an-Nisā’ 4:140, ìtumọ̀ al-Ƙur’ān ti Mikail] – Ẹni gíga ni Ó –; wọn yóò pàdé ìyà burúkú nínú rẹ̀.",
+   "backSentences": [
+    "– O believers – Allah has sent it down to you in the Book of your Lord that when you hear disbelief in the verses of Allah and the making of them into a jest, do not sit with the disbelievers and those who jest, unless they go into another talk, other than the talk of disbelief and of making the verses of Allah a jest.",
+    "Surely if you sit with them while they are on what they are on, you too are like them;",
+    "because you have been pleased with their disbelief and their jesting, and the one who is pleased with a sin is like the one who does it.",
+    "\"Truly Allah will put the hypocrites together with all the disbelievers in the fire of Jahannam\" [4:140, translation of the meanings by Mikail] – Exalted is He –; they will meet an evil punishment in it."
+   ],
+   "backTranslation": "– O believers – Allah has sent it down to you in the Book of your Lord that when you hear disbelief in the verses of Allah and the making of them into a jest, do not sit with the disbelievers and those who jest, unless they go into another talk, other than the talk of disbelief and of making the verses of Allah a jest. Surely if you sit with them while they are on what they are on, you too are like them; because you have been pleased with their disbelief and their jesting, and the one who is pleased with a sin is like the one who does it. \"Truly Allah will put the hypocrites together with all the disbelievers in the fire of Jahannam\" [4:140, translation of the meanings by Mikail] – Exalted is He –; they will meet an evil punishment in it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.kuffar",
+    "m.muminun",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:140",
+     "sura": 4,
+     "aya": 140,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dájúdájú Allāhu yóò pa àwọn ṣòbẹ-ṣèlu mùsùlùmí pọ̀ mọ́ gbogbo àwọn aláìgbàgbọ́ nínú iná Jahanamọ",
+     "ar": "إِنَّ اللَّهَ جَامِعُ الْمُنَافِقِينَ وَالْكَافِرِينَ فِي جَهَنَّمَ جَمِيعًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
