@@ -20985,6 +20985,170 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4507:benefits",
+   "hadith": "4507",
+   "field": "benefits",
+   "ar": [
+    "التخيير بين الصيام والفطر، لمن عنده قوة على الصيام.",
+    "صحة صوم رمضان في السفر.",
+    "يسر الشريعة الإسلامية.",
+    "إثبات المشيئة للعبد.",
+    "الرخصة في الفطر في السفر؛ لأنه مظنة المشقة.",
+    "حرص الصحابة رضي الله عنهم على أخذ العلم ليعملوا به."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4507",
+   "sentences": [
+    "Fifun ẹni ti o ni agbara lati gba aawẹ ni anfaani lati yan laarin gbigba aawẹ ati ṣiṣai gba aawẹ.",
+    "Pe aawẹ Ramadan lori irin-ajo tọ.",
+    "Irọrun ofin Isilaamu.",
+    "Fifi idi ifẹ (ọwọ yiyan) mulẹ fun ẹru.",
+    "Iyọnda lati ma gba aawẹ lori irin-ajo;",
+    "nitori pe o jẹ aaye ti a n reti inira.",
+    "Bi awọn Saabe, Ọlọhun yọnu si wọn, ṣe nifẹ si gbigba imọ lati fi ṣiṣẹ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "text": [
+    "Fifun ẹni ti o ni agbara lati gba aawẹ ni anfaani lati yan laarin gbigba aawẹ ati ṣiṣai gba aawẹ.",
+    "Pe aawẹ Ramadan lori irin-ajo tọ.",
+    "Irọrun ofin Isilaamu.",
+    "Fifi idi ifẹ (ọwọ yiyan) mulẹ fun ẹru.",
+    "Iyọnda lati ma gba aawẹ lori irin-ajo; nitori pe o jẹ aaye ti a n reti inira.",
+    "Bi awọn Saabe, Ọlọhun yọnu si wọn, ṣe nifẹ si gbigba imọ lati fi ṣiṣẹ."
+   ],
+   "backSentences": [
+    "Giving one who has the strength to fast the chance to choose between fasting and not fasting.",
+    "That the fast of Ramadan on a journey is valid.",
+    "The ease of the law of Islam.",
+    "Affirming will (the power to choose) for the servant.",
+    "The permission not to fast on a journey;",
+    "because it is a place where hardship is expected.",
+    "How the Companions, may Allah be pleased with them, were eager to take knowledge in order to act on it."
+   ],
+   "backTranslation": "Giving one who has the strength to fast the chance to choose between fasting and not fasting. That the fast of Ramadan on a journey is valid. The ease of the law of Islam. Affirming will (the power to choose) for the servant. The permission not to fast on a journey; because it is a place where hardship is expected. How the Companions, may Allah be pleased with them, were eager to take knowledge in order to act on it.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.sahabah",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4508:sharh",
+   "hadith": "4508",
+   "field": "sharh",
+   "ar": "نَهَى النبيُّ صلى الله عليه وسلم أنْ يصوم المسلم قبل رمضان بيوم أو يومين على نية الاحتياط لرمضان؛ لأنّ وجوبَ صيام رمضان عُلِّق برؤية الهلال، ولا حاجة للتكلُّف، إلا أحد كان يصوم صومًا اعتاد عليه كصوم يوم وفطر يوم، أو يوم الاثنين أو الخميس فصادفه فليصمْه؛ وليس ذلك من استقبال رمضان في شيء، ويلحق بذلك ما كان صيامًا واجبًا كالقضاء والنَّذْر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4508",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a kọ fun Musulumi lati gba aawẹ ṣaaju Ramadan pẹlu ọjọ kan tabi ọjọ meji pẹlu aniyan ṣiṣọra fun Ramadan;",
+    "nitori pe dandan aawẹ Ramadan ni a so mọ riri oṣu, ko si si bukaata lati di ara ẹni lọwọ, ayafi ẹni ti o maa n gba aawẹ kan ti o ti mọ lara, gẹgẹ bii gbigba aawẹ ọjọ kan ati jijẹ ọjọ kan, tabi ọjọ Aje tabi Ọjọbọ, ti o si ṣe deede ọjọ naa, ki o gba a;",
+    "iyẹn ki i ṣe ara kiki Ramadan kaabọ ṣaaju ki o to de rara, ati pe ohun ti o jẹ aawẹ ọranyan, gẹgẹ bii aawẹ ti a n san pada ati aawẹ ẹjẹ, wa ninu ẹka yii."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a kọ fun Musulumi lati gba aawẹ ṣaaju Ramadan pẹlu ọjọ kan tabi ọjọ meji pẹlu aniyan ṣiṣọra fun Ramadan; nitori pe dandan aawẹ Ramadan ni a so mọ riri oṣu, ko si si bukaata lati di ara ẹni lọwọ, ayafi ẹni ti o maa n gba aawẹ kan ti o ti mọ lara, gẹgẹ bii gbigba aawẹ ọjọ kan ati jijẹ ọjọ kan, tabi ọjọ Aje tabi Ọjọbọ, ti o si ṣe deede ọjọ naa, ki o gba a; iyẹn ki i ṣe ara kiki Ramadan kaabọ ṣaaju ki o to de rara, ati pe ohun ti o jẹ aawẹ ọranyan, gẹgẹ bii aawẹ ti a n san pada ati aawẹ ẹjẹ, wa ninu ẹka yii.",
+   "backSentences": [
+    "The Prophet (peace and blessings of Allah be upon him) forbade the Muslim to fast before Ramadan by one day or two days with the intention of being careful for Ramadan;",
+    "because the obligation of the fast of Ramadan is tied to seeing the new moon, and there is no need to burden oneself, except one who keeps a fast he is used to, such as fasting one day and eating one day, or Monday or Thursday, and that day coincides with it: let him fast it;",
+    "that is in no way part of welcoming Ramadan before it comes, and what is an obligatory fast, such as a fast being made up and the fast of a vow, falls in this category."
+   ],
+   "backTranslation": "The Prophet (peace and blessings of Allah be upon him) forbade the Muslim to fast before Ramadan by one day or two days with the intention of being careful for Ramadan; because the obligation of the fast of Ramadan is tied to seeing the new moon, and there is no need to burden oneself, except one who keeps a fast he is used to, such as fasting one day and eating one day, or Monday or Thursday, and that day coincides with it: let him fast it; that is in no way part of welcoming Ramadan before it comes, and what is an obligatory fast, such as a fast being made up and the fast of a vow, falls in this category.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4508:benefits",
+   "hadith": "4508",
+   "field": "benefits",
+   "ar": [
+    "النهي عن التكلف، ووجوب المحافظة على العبادة كما شُرعت بدون زيادة أو نقص.",
+    "من حكمة ذلك -والله أعلم- تمييز فرائض العبادات من نوافلها، والاستعداد لرمضان بنشاط ورغبة، وليكون الصيام شعار ذلك الشهر الفاضل المميز به."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4508",
+   "sentences": [
+    "Kikọ fun dida ara ẹni lọwọ, ati dandan ṣiṣọ ijọsin gẹgẹ bi a ṣe ṣe e ni ofin lai si alekun tabi adinku.",
+    "Ninu ọgbọn iyẹn, Ọlọhun lo nimọ julọ: yiya awọn ijọsin ọranyan sọtọ si awọn ti a fẹ, ati imura silẹ fun Ramadan pẹlu imura ati ifẹ, ati ki aawẹ le jẹ ami oṣu ọlọla naa ti o fi da yatọ."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Kikọ fun dida ara ẹni lọwọ, ati dandan ṣiṣọ ijọsin gẹgẹ bi a ṣe ṣe e ni ofin lai si alekun tabi adinku.",
+    "Ninu ọgbọn iyẹn, Ọlọhun lo nimọ julọ: yiya awọn ijọsin ọranyan sọtọ si awọn ti a fẹ, ati imura silẹ fun Ramadan pẹlu imura ati ifẹ, ati ki aawẹ le jẹ ami oṣu ọlọla naa ti o fi da yatọ."
+   ],
+   "backSentences": [
+    "The prohibition of burdening oneself, and the obligation of keeping worship as it was prescribed without increase or decrease.",
+    "Among the wisdom of that, and Allah knows best: distinguishing the obligatory acts of worship from the recommended ones, and preparing for Ramadan with readiness and desire, and so that fasting is the mark of that noble month by which it stands apart."
+   ],
+   "backTranslation": "The prohibition of burdening oneself, and the obligation of keeping worship as it was prescribed without increase or decrease. Among the wisdom of that, and Allah knows best: distinguishing the obligatory acts of worship from the recommended ones, and preparing for Ramadan with readiness and desire, and so that fasting is the mark of that noble month by which it stands apart.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4521:sharh",
+   "hadith": "4521",
+   "field": "sharh",
+   "ar": "بَيَّنَ النبيُّ صلى الله عليه وسلم أنّه يَحْرُم على المرأة المسلمة أن تسافر مسيرة ليلة إلا أن يكون معها رجل مِن محارمِها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4521",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣalaye pe o jẹ eewọ fun obinrin Musulumi lati rin irin-ajo ti o to irin oru kan ayafi ti ọkunrin kan ninu awọn mahram rẹ (ẹbi ti ko lẹtọọ fun un lati fẹ) ba wa pẹlu rẹ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a ṣalaye pe o jẹ eewọ fun obinrin Musulumi lati rin irin-ajo ti o to irin oru kan ayafi ti ọkunrin kan ninu awọn mahram rẹ (ẹbi ti ko lẹtọọ fun un lati fẹ) ba wa pẹlu rẹ.",
+   "backSentences": [
+    "The Prophet (peace and blessings of Allah be upon him) made clear that it is forbidden for a Muslim woman to travel a journey of one night's distance unless a man from among her mahrams (relatives she may not marry) is with her."
+   ],
+   "backTranslation": "The Prophet (peace and blessings of Allah be upon him) made clear that it is forbidden for a Muslim woman to travel a journey of one night's distance unless a man from among her mahrams (relatives she may not marry) is with her.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -21659,6 +21823,14 @@
   {
    "id": "4458:sharh",
    "reason": "The explanation retells, in Anas's narration of the event, words that are not in our hadith text (Abdullah ibn Zayd ibn Asim's): «يعطي رسول الله صلى الله عليه وسلم الغنائم لأقوام تقطر سيوفنا من دمائهم ويدعنا» (what some of the Ansar said) and the Prophet's «ما مقالة بلغتني عنكم ..»; they stand in no HadeethEnc Arabic text of our data under a number (only in this explanation): another narration's words; translating them would translate a hadith (CLAUDE.md §1); decision 37 and the coordinator's ruling for 4458: left out; 4458:benefits translated in the same batch. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4507:sharh",
+   "reason": "Sentence 4 quotes, after «لقوله صلى الله عليه وسلم», «هي رُخْصَةٌ من الله» (the checker asks to declare it or leave the row), and sentence 6 quotes Abu Dawud's narration «يَا رَسُولَ اللَّهِ إِنِّي صَاحِبُ ظَهْرٍ أُعَالِجُهُ … وَأَنَا أَجِدُ الْقُوَّةَ..» «الحديث»: words of other narrations of Hamzah ibn Amr's question (Muslim; Abu Dawud), in no HadeethEnc Arabic text of our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37 and the coordinator's ruling (other-narration words): left out; 4507:benefits translated. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "4521:benefits",
+   "reason": "Sentence 7 quotes, in curly brackets after «لرواية ابن عباس المُطلَقة، وهي آخر روايات مسلم السابقة», «لا تسافر امرأة إلا مع ذي محرم» (the checker took it for an ayah it could not locate): Ibn Abbas's narration in Muslim, in no HadeethEnc Arabic text of our data: a hadith with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37 and the coordinator's ruling (other-narration words): left out; 4521:sharh translated. Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
