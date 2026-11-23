@@ -2,7 +2,13 @@
 
 Used by the app «مسلم» (add-ons 0072-add21, 0072-add24): the alert clip `adhan-short` / `adhan-fajr-short` and each
 prayer's full adhan `adhan-full-*`, served from our server (`web/public/sounds/`, listed in `manifest.json` with
-their SHA-256), never bundled in the app.
+their SHA-256).
+
+Since 1.3.1 (add-on 0072-add245 §1.3) the alert clip is also carried inside the iPhone app, so the default adhan rings
+with no connection on a fresh install: `web/ios/App/App/muslim-adhan-short-6dee51f16e84.caf` and
+`muslim-adhan-fajr-short-6dee51f16e84.caf` (469,148 bytes each, byte for byte the server's `adhan-short.caf` /
+`adhan-fajr-short.caf`, SHA-256 `6dee51f1…dab14`). The Public Domain Mark places no condition on copying or
+redistribution. The full adhans and the alarm files stay on our server, downloaded when chosen.
 
 - **Source:** "Adhan Recordings from Doha, Qatar", Internet Archive
   https://archive.org/details/adhan.recordings.from.doha.qatar

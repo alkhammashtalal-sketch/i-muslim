@@ -10,7 +10,7 @@
 //   - The full adhan: iOS 26 AlarmKit (adhan-alarm-ios.ts), Android an exact alarm and a foreground service
 //     (android/adhan-alarm.ts, behind isAndroid()); otherwise the short adhan rings in the notification.
 import { API_BASE } from '../api/base'
-import { localName, MAX_ALARM_SECONDS, MAX_ALERT_SECONDS, usable, type Ready, type SoundChoice, type SoundId } from './alert-sounds'
+import { localName, MAX_ALARM_SECONDS, MAX_ALERT_SECONDS, needsDownload, usable, type Ready, type SoundChoice, type SoundId } from './alert-sounds'
 import { AlertSounds as AlertSoundsX, serverManifest, type DeviceVoice } from './alert-sounds-device'
 import { loadAdhanPrefs, modeFor, muezzinFor, PRAYERS, type AdhanPrefs, type Prayer } from './adhan-prefs'
 import { alarmId, fullId, shortId, spokenId, type Caps } from './adhan-sound'
@@ -28,14 +28,16 @@ export const loadAdhanPrefsNow = loadAdhanPrefs
 export const prayerChoices = (prefs: AdhanPrefs, legacy: SoundChoice) =>
   PRAYERS.map((prayer) => ({ prayer, mode: modeFor(prefs, prayer, legacy), muezzin: muezzinFor(prefs, prayer), own: prefs.modes[prayer] !== undefined || prefs.muezzin[prayer] !== undefined }))
 
-/** One recording from the manifest onto the phone (verified), unless already there. */
-async function fetchOne(id: SoundId, maxSeconds: number, ready: Ready, p: 'ios' | 'android'): Promise<Ready> {
+/** One recording from the manifest onto the phone (verified), unless already there or carried in the app (`bundled`,
+ *  the Doha opening: add-on 0072-add245 §1.3), which answers its slot with no network. */
+async function fetchOne(id: SoundId, maxSeconds: number, ready: Ready, p: 'ios' | 'android', bundled: Ready = {}): Promise<Ready> {
+  if (bundled[id]) return { ...ready, [id]: bundled[id] }
   const m = await serverManifest()
   const e = usable(m, id, p)
   const f = e?.files[p]
   if (!f) return ready
   const name = localName(id, f)
-  if (ready[id] === name) return ready
+  if (!needsDownload(id, ready, bundled, name)) return ready
   const r = await AlertSoundsX.prepare({ id, url: API_BASE + f.path, sha256: f.sha256, name, maxSeconds }).catch(() => ({ ok: false }))
   if (r.ok) return { ...ready, [id]: name }
   const next = { ...ready }
@@ -44,7 +46,7 @@ async function fetchOne(id: SoundId, maxSeconds: number, ready: Ready, p: 'ios' 
 }
 
 /** The files the prayers' own choices need, added to what the old single setting prepared. Never throws. */
-export async function prepareAdhan(ready: Ready, legacy: SoundChoice, lang: string, prefs: AdhanPrefs = loadAdhanPrefs()): Promise<Ready> {
+export async function prepareAdhan(ready: Ready, legacy: SoundChoice, lang: string, prefs: AdhanPrefs = loadAdhanPrefs(), bundled: Ready = {}): Promise<Ready> {
   const p = os()
   if (!p) return ready
   let out = ready
@@ -52,8 +54,8 @@ export async function prepareAdhan(ready: Ready, legacy: SoundChoice, lang: stri
     for (const prayer of PRAYERS) {
       const mode = modeFor(prefs, prayer, legacy)
       const z = muezzinFor(prefs, prayer)
-      if (mode === 'short' || mode === 'full') out = await fetchOne(shortId(prayer, z), MAX_ALERT_SECONDS, out, p)
-      if (mode === 'full') out = await fetchOne(p === 'ios' ? alarmId(prayer, z) : fullId(prayer, z), MAX_ALARM_SECONDS, out, p)
+      if (mode === 'short' || mode === 'full') out = await fetchOne(shortId(prayer, z), MAX_ALERT_SECONDS, out, p, bundled)
+      if (mode === 'full') out = await fetchOne(p === 'ios' ? alarmId(prayer, z) : fullId(prayer, z), MAX_ALARM_SECONDS, out, p, bundled)
       if (mode === 'spoken') out = await makeSpoken(prayer, lang, prefs.voice[lang], out)
     }
   } catch {

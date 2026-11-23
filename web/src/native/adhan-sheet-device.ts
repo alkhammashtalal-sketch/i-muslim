@@ -5,7 +5,7 @@
 import { loadAdhanPrefs, saveAdhanPrefs, type AdhanPrefs } from './adhan-prefs'
 import { applySheetChoice, fullOffered, type SheetChoice } from './adhan-sheet'
 import { saveSoundPrefs, usable, type Ready } from './alert-sounds'
-import { AlertSounds, prepareSounds, serverManifest } from './alert-sounds-device'
+import { AlertSounds, deviceReady, prepareSounds, serverManifest } from './alert-sounds-device'
 import { fullId } from './adhan-sound'
 import { stopAdhan, toggleAdhan } from '../v2/daily/adhan-player'
 import { platform } from './platform'
@@ -20,7 +20,8 @@ let ready: Ready = {}
 export async function sheetState(): Promise<{ opening: boolean; full: boolean }> {
   const p = os()
   if (!p) return { opening: false, full: false }
-  ready = await AlertSounds.status().then((r) => r.ready ?? {}, () => ({}))
+  // The opening the app carries (add-on 0072-add245 §1.3) counts as on the phone: nothing to download.
+  ready = await deviceReady().then((r) => r.ready, () => ({}))
   const m = await serverManifest().catch(() => null)
   return { opening: !!ready['adhan-short'], full: !!m && fullOffered(m, p) }
 }
