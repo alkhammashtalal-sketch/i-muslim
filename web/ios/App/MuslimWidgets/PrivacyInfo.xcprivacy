@@ -5,7 +5,9 @@
   (App/PrivacyInfo.xcprivacy) does not cover it. From the code (MuslimWidgets/*.swift and Shared/*.swift, which the
   extension compiles too); worker/test/native-shell.test.ts holds it to this list.
 
-  Tracking: none. The extension makes no network request at all.
+  Tracking: none. The extension makes one network request (add-on 0072-add246 §2.1, WeatherFetch.swift): the widget
+  «اليوم» asks api.open-meteo.com for the weather of the place the app saved, its latitude and longitude rounded to
+  0.1° (about 11 km), at most every 30 minutes, with no cookie, account or identifier and nothing to our server.
 
   Required-reason APIs: one. NamePageStore (NameViews.swift) keeps the «اسم الله لليوم» widget's page per size in
   UserDefaults(suiteName: "group.com.alkhammashtalal.imuslim"), the App Group the app and the extension share, so the
@@ -15,7 +17,9 @@
   Data.write), which asks for no file date or size: no file-timestamp category. No disk space, system boot time or
   active keyboard API.
 
-  Collected data: none. Nothing leaves the device from the extension.
+  Collected data: coarse location, as the app declares it (App/PrivacyInfo.xcprivacy): Open-Meteo's terms say it keeps
+  server logs, which may hold the rounded coordinates, for 90 days, and links no address to anyone. Not linked to the
+  person, no tracking, for the app's function (the weather in the widget). Nothing else leaves the device.
 -->
 <plist version="1.0">
 <dict>
@@ -35,6 +39,19 @@
 		</dict>
 	</array>
 	<key>NSPrivacyCollectedDataTypes</key>
-	<array/>
+	<array>
+		<dict>
+			<key>NSPrivacyCollectedDataType</key>
+			<string>NSPrivacyCollectedDataTypeCoarseLocation</string>
+			<key>NSPrivacyCollectedDataTypeLinked</key>
+			<false/>
+			<key>NSPrivacyCollectedDataTypeTracking</key>
+			<false/>
+			<key>NSPrivacyCollectedDataTypePurposes</key>
+			<array>
+				<string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+			</array>
+		</dict>
+	</array>
 </dict>
 </plist>
