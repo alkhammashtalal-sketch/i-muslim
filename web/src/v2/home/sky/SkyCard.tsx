@@ -2,6 +2,7 @@
 // constellation and distance, each with its source. Ivory on the sky, the app's register; closes with «إغلاق» or Esc.
 import { useEffect, useRef } from 'react'
 import type { Card } from './info'
+import { StarHeritage } from './heritage/StarHeritage'
 
 /** `board`: the Night board's card on «السماء» (decision 265 (أ) §3): paper with its inset gold frame, a thin gold close,
  *  the fields in two columns, and their sources in one line at its foot with «المصادر والشكر». */
@@ -58,6 +59,7 @@ export function SkyCard({ card, close, source, allSources, onSources, onClose, b
             ))}
           </dl>
         )}
+        {card.heritage && <StarHeritage hip={card.heritage.hip} lang={card.heritage.lang} />}
         {card.link && (
           <a className="sky-card-link" href={card.link.href} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" data-testid="sky-card-link">
             {card.link.text}
@@ -125,6 +127,7 @@ export function SkyCard({ card, close, source, allSources, onSources, onClose, b
           ))}
         </dl>
       )}
+      {card.heritage && <StarHeritage hip={card.heritage.hip} lang={card.heritage.lang} />}
       {card.link && (
         <a className="sky-card-link" href={card.link.href} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" data-testid="sky-card-link">
           {card.link.text}

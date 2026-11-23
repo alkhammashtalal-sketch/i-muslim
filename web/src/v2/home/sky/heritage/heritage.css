@@ -1,0 +1,85 @@
+/* Add-on 0072-add247 §3: a star's heritage under its card's fields. It inherits the card's own ink (ivory, paper, or
+ * the viewer's night glass), so its contrast is the card's; only the thin gold rules are its own. */
+.sh {
+  margin: 10px 0 0;
+  border-top: 1px solid rgba(167, 127, 51, 0.45);
+  text-align: start;
+}
+/* a list item keeps the disclosure triangle (Safari drops it on a flex summary); 44 px tall to tap */
+.sh-summary {
+  display: list-item;
+  min-height: 44px;
+  padding: 10px 0;
+  box-sizing: border-box;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.5;
+  cursor: pointer;
+  list-style-position: inside;
+}
+.sh-summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+.sh-pending {
+  margin: 0 0 6px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+.sh-kind,
+.sh-anwa,
+.sh-about {
+  margin: 6px 0 0;
+}
+.sh-kind-title {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.sh-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sh-item {
+  padding: 4px 0;
+}
+.sh-item + .sh-item {
+  border-top: 1px solid rgba(167, 127, 51, 0.25);
+}
+.sh-text {
+  margin: 2px 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.sh-src {
+  margin: 2px 0 0;
+  font-size: 0.75rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.sh-link {
+  display: inline-flex;
+  align-items: center;
+  /* 44 px to tap without opening the line: the margins give the height back */
+  min-height: 44px;
+  margin: -12px 0;
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.sh-mail {
+  margin: 4px 0 0;
+}
+.sh-anwa {
+  padding: 6px 0 0;
+  border-top: 1px solid rgba(167, 127, 51, 0.45);
+}
+.sh-about {
+  padding: 6px 0 0;
+  border-top: 1px solid rgba(167, 127, 51, 0.25);
+}

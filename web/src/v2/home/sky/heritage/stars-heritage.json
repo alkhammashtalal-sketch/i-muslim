@@ -1,0 +1,573 @@
+{
+ "_about": "Add-on 0072-add247 §3: the Arab and Muslim heritage of the named stars on the star card and the full sky viewer. Every line from a page opened and read in the scan of the edition below (each item: printed page and scan leaf); nothing from memory. The Arabic restates or quotes al-Sufi with modern spelling (ي for ى, hamzas); `quote` holds the words as printed. The anwa note is HadeethEnc 65010 as data/processed/hadith.jsonl holds it (copied by script, not typed). Claims, pages and what was left out: relay/w1/0072-review-queue/stars-heritage-sources.md.",
+ "sources": {
+  "sufi1954": {
+   "ar": "الصوفي، «صور الكواكب الثمانية والأربعين»، الطبعة الأولى، دائرة المعارف العثمانية، حيدر آباد الدكن، ١٣٧٣هـ/١٩٥٤م",
+   "en": "al-Sufi, Ṣuwar al-Kawākib al-Thamāniya wa-l-Arbaʿīn, 1st ed., Dāʾirat al-Maʿārif al-ʿUthmāniyya, Hyderabad (Deccan), 1373 AH / 1954",
+   "scan": "https://archive.org/details/AAlexandrina-046441"
+  },
+  "intro1954": {
+   "ar": "مقدمة الطبعة الإنجليزية، «صور الكواكب»، حيدر آباد ١٩٥٤",
+   "en": "English introduction to the Hyderabad 1954 edition of Ṣuwar al-Kawākib",
+   "scan": "https://archive.org/details/AAlexandrina-046441"
+  }
+ },
+ "about": [
+  {
+   "kind": "record",
+   "ar": "تذكر مقدمة طبعة حيدر آباد الإنجليزية أن البيروني ونصير الدين الطوسي وألغ بك بنوا جداولهم في فهرسة الكواكب على فهرس الصوفي هذا.",
+   "en": "The English introduction to the Hyderabad edition states that al-Bīrūnī, Naṣīr al-Dīn al-Ṭūsī and Ulugh Beg based their tables cataloguing the stars on this catalogue of al-Sufi.",
+   "source": "intro1954",
+   "pages": [
+    2
+   ],
+   "leaves": [
+    574
+   ],
+   "quote": "Older astronomers like al-Bīrūnī, Alfonso X, Prince of Castile, Khwāja Naṣīru’d-Dīn Ṭuṣī, Prince Ulugh Beg and Jai Singh II based their astronomical Tables for the cataloguing of Constellations on this authentic Catalogue of Stars."
+  }
+ ],
+ "hadith": {
+  "id": "65010",
+  "version": {
+   "ar": "v1.7.0",
+   "en": "v1.25.0"
+  },
+  "ar": "عَنْ زَيْدِ بْنِ خَالِدٍ الجُهَنِيِّ رضي الله عنه أَنَّهُ قَالَ: صَلَّى لَنَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ صَلَاةَ الصُّبْحِ بِالْحُدَيْبِيَةِ عَلَى إِثْرِ سَمَاءٍ كَانَتْ مِنَ اللَّيْلَةِ، فَلَمَّا انْصَرَفَ أَقْبَلَ عَلَى النَّاسِ، فَقَالَ: «هَلْ تَدْرُونَ مَاذَا قَالَ رَبُّكُمْ؟» قَالُوا: اللهُ وَرَسُولُهُ أَعْلَمُ، قَالَ: «أَصْبَحَ مِنْ عِبَادِي مُؤْمِنٌ بِي وَكَافِرٌ، فَأَمَّا مَنْ قَالَ: مُطِرْنَا بِفَضْلِ اللهِ وَرَحْمَتِهِ، فَذَلِكَ مُؤْمِنٌ بِي وَكَافِرٌ بِالْكَوْكَبِ، وَأَمَّا مَنْ قَالَ: بِنَوْءِ كَذَا وَكَذَا، فَذَلِكَ كَافِرٌ بِي وَمُؤْمِنٌ بِالْكَوْكَبِ».",
+  "en": "Zayd ibn Khālid al-Juhani (may Allah be pleased with him) reported: The Messenger of Allah (may Allah’s peace and blessings be upon him) led us in the Fajr prayer at Al-Hudaybiyah after rainfall during the night. At the conclusion of the prayer, he turned toward the people and said: \"Do you know what your Lord has said?\" They replied: \"Allah and His Messenger know best.\" He said: \"He has said: 'Some of My servants have entered the morning as believers in Me and some as disbelievers. He who says, 'We have had rainfall by the grace and mercy of Allah' believes in Me and disbelieves in the stars, and he who says, 'We have had rainfall by the rising of such and such star' disbelieves in Me and believes in the stars.'\"",
+  "attribution": {
+   "ar": "متفق عليه",
+   "en": "Agreed upon"
+  },
+  "grade": {
+   "ar": "صحيح",
+   "en": "Authentic"
+  }
+ },
+ "stars": {
+  "11767": {
+   "star": "Polaris",
+   "items": [
+    {
+     "kind": "name",
+     "ar": "تسمّي العرب النيّر الذي على طرف ذنب الدب الأصغر «الجَدْي»، والنيّرَين اللذين على مربّعه «الفَرْقَدَين».",
+     "en": "The Arabs call the bright star at the tip of the Little Bear’s tail al-Jady, and the two bright stars of its square al-Farqadān.",
+     "source": "sufi1954",
+     "pages": [
+      27
+     ],
+     "leaves": [
+      39
+     ],
+     "quote": "وتسمى النيرين من المربع الفرقدين والنير الذي على طرف الذنب الجدي"
+    },
+    {
+     "kind": "record",
+     "ar": "عدّه الصوفي أنورَ كواكب الدب الأصغر، وجعله من القدر الثالث.",
+     "en": "Al-Sufi counts it the brightest star of the Little Bear and places it in the third magnitude.",
+     "source": "sufi1954",
+     "pages": [
+      27
+     ],
+     "leaves": [
+      39
+     ],
+     "quote": "وانورها الاول وهو على طرف الذنب من القدر الثالث"
+    },
+    {
+     "kind": "direction",
+     "ar": "قال الصوفي فيه: «وهو الذي يُتوخّى به القبلة»، أي يُستدلّ به على جهتها.",
+     "en": "Al-Sufi says of it: “it is the one by which the qibla is sought”, a guide to its direction.",
+     "source": "sufi1954",
+     "pages": [
+      27
+     ],
+     "leaves": [
+      39
+     ],
+     "quote": "الجدي وهو الذي يتوخى به القبلة"
+    }
+   ]
+  },
+  "21421": {
+   "star": "Aldebaran",
+   "items": [
+    {
+     "kind": "name",
+     "ar": "سُمّي «الدَّبَران» لدُبوره الثريّا، أي لمجيئه خلفها؛ ويسمى أيضًا «تابع النجم»، والنجم عندهم الثريّا، و«المِجْدَح».",
+     "en": "It is called al-Dabarān because it “comes behind” (dabara) the Pleiades; it is also called Tābiʿ al-Najm, “the follower of al-Najm”, al-Najm being the Pleiades, and al-Mijdaḥ.",
+     "source": "sufi1954",
+     "pages": [
+      154,
+      92
+     ],
+     "leaves": [
+      245,
+      146
+     ],
+     "quote": "سمي دبرانا لدبوره الثريا ويسمى تابع النجم والمجدح | والنجم هو الثريا"
+    },
+    {
+     "kind": "record",
+     "ar": "وصفه الصوفي بأنه النيّر الأحمر العظيم على العين الجنوبية من صورة الثور، وهو المنزل الرابع من منازل القمر.",
+     "en": "Al-Sufi describes it as the great red bright star on the southern eye of the Bull, the fourth of the Moon’s stations.",
+     "source": "sufi1954",
+     "pages": [
+      154
+     ],
+     "leaves": [
+      245
+     ],
+     "quote": "ويسمى الرابع عشر الذي على العين الجنوبية الدبران وهو النير الأحمر العظيم وهو المنزل الرابع من منازل القمر",
+     "anwa": true
+    }
+   ]
+  },
+  "97649": {
+   "star": "Altair",
+   "items": [
+    {
+     "kind": "name",
+     "ar": "تسمّي العرب الثلاثة المصطفّة «النسر الطائر» لأن بإزائه النسر الواقع، ويسمى الطائر لأنه قد بسط جناحيه كأنه يطير.",
+     "en": "The Arabs call the three stars in a row al-Nasr al-Ṭāʾir, “the flying eagle”, because the alighting eagle (al-Nasr al-Wāqiʿ) is opposite it; “flying” because it has spread its wings as if in flight.",
+     "source": "sufi1954",
+     "pages": [
+      111
+     ],
+     "leaves": [
+      178
+     ],
+     "quote": "والعرب تسمي الثلاثة المصطفة النسر الطائر لأن بازائه النسر الواقع ... ويسمى هذا النسر الطائر لانه قد بسط جناحيه كأنه يطير"
+    },
+    {
+     "kind": "record",
+     "ar": "هو عند الصوفي النيّر المشهور بين منكبَي العُقاب، من القدر الثاني من أعظمه، يُرسم على الأسطرلاب.",
+     "en": "For al-Sufi it is the well-known bright star between the Eagle’s shoulders, of the second magnitude (its brighter end), drawn on the astrolabe.",
+     "source": "sufi1954",
+     "pages": [
+      110
+     ],
+     "leaves": [
+      177
+     ],
+     "quote": "والثالث هو النير المشهور الذي يرسم على الاسطرلاب وهو النسر الطائر من القدر الثاني من أعظمه فيما بين المنكبين"
+    }
+   ]
+  },
+  "91262": {
+   "star": "Vega",
+   "items": [
+    {
+     "kind": "name",
+     "ar": "شبّهته العرب بنسرٍ قد ضمّ جناحيه إلى نفسه كأنه قد وقع، ولذلك سمّته «واقعًا»، والجناحان هما الكوكبان اللذان معه على مثلّث.",
+     "en": "The Arabs likened it to an eagle that has folded its wings to itself as if it had alighted, and so called it wāqiʿ, “alighting”; the wings are the two stars with it in a triangle.",
+     "source": "sufi1954",
+     "pages": [
+      68
+     ],
+     "leaves": [
+      107
+     ],
+     "quote": "والعرب تسمي الاول النسر الواقع شبهته بنسر قد ضم جناحيه الى نفسه كأنهما قد وقعا ولذلك سمته واقعا والجناحان هما الثاني والثالث اللذان معه على مثلث"
+    },
+    {
+     "kind": "name",
+     "ar": "ويسمّى النسر الواقع مع قلب العقرب «الهَرّارَين» لأنهما يطلعان معًا في كثير من العروض.",
+     "en": "With Qalb al-ʿAqrab (Antares) it is called al-Harrārān, because the two rise together in many latitudes.",
+     "source": "sufi1954",
+     "pages": [
+      68
+     ],
+     "leaves": [
+      107
+     ],
+     "quote": "وقد يسمى النسر الواقع مع قلب العقرب الهرارين لانهما يطلعان معا في كثير من العروض"
+    },
+    {
+     "kind": "record",
+     "ar": "هو عند الصوفي النيّر المشهور من القدر الأول، يُرسم على الأسطرلاب.",
+     "en": "For al-Sufi it is the well-known bright star of the first magnitude, drawn on the astrolabe.",
+     "source": "sufi1954",
+     "pages": [
+      67
+     ],
+     "leaves": [
+      104
+     ],
+     "quote": "والاول منها هو النير المشهور من القدر الاول وهو الذي يرسم على الاصطرلاب ويسمى النسر الواقع"
+    }
+   ]
+  },
+  "102098": {
+   "star": "Deneb",
+   "items": [
+    {
+     "kind": "name",
+     "ar": "تسمّي العرب الأربعة المصطفّة التي قطعت المجرّة عرضًا «الفوارس»، شبّهتها بأربعة فوارس يتسايرون، وتسمّي النيّر الذي على الذنب «الرِّدْف» لأنه يتلو الأربعة كأنه رِدْفٌ لها.",
+     "en": "The Arabs call the four stars in a row across the Milky Way al-Fawāris, likening them to four horsemen riding together, and the bright star on the tail al-Ridf, “the one riding behind”, because it follows the four.",
+     "source": "sufi1954",
+     "pages": [
+      73
+     ],
+     "leaves": [
+      112
+     ],
+     "quote": "والعرب تسمي الاربعة المصطفة التي قد قطعت المجرة عرضا ... الفوارس شبهتها باربعة فوارس يتسايرون وتسمي النير الذي على الذنب الردف لانه يتلو الاربعة وكأنه ردف لها"
+    },
+    {
+     "kind": "record",
+     "ar": "هو عند الصوفي النيّر الذي على أصل ذنب الدجاجة، من القدر الثاني، يُرسم على الأسطرلاب، ويسمى «ذنب الدجاجة»، وهو في طرف المجرّة العظيمة.",
+     "en": "For al-Sufi it is the bright star at the root of the Hen’s tail, second magnitude, drawn on the astrolabe and called Dhanab al-Dajāja, “the hen’s tail”; it lies at the edge of the great Milky Way.",
+     "source": "sufi1954",
+     "pages": [
+      71
+     ],
+     "leaves": [
+      110
+     ],
+     "quote": "والخامس هو النير الذي على اصل ذنبه من القدر الثاني يرسم على الاصطرلاب ويسمى ذنب الدجاجة في طرف المجرة العظيمة"
+    }
+   ]
+  },
+  "24608": {
+   "star": "Capella",
+   "items": [
+    {
+     "kind": "record",
+     "ar": "هو عند الصوفي النيّر العظيم على المنكب الأيسر من صورة ممسك الأعنّة، من القدر الأول، يُرسم على الأسطرلاب، ويسمى «العَيّوق».",
+     "en": "For al-Sufi it is the great bright star on the left shoulder of the Charioteer, first magnitude, drawn on the astrolabe, called al-ʿAyyūq.",
+     "source": "sufi1954",
+     "pages": [
+      89
+     ],
+     "leaves": [
+      143
+     ],
+     "quote": "والثالث هو النير العظيم الذي على منكبه الايسر في الحافة الشرقية من المجرة من القدر الاول يرسم على الاسطرلاب ويسمى العيوق"
+    },
+    {
+     "kind": "season",
+     "ar": "ويسمى «رقيب الثريّا» لأنه يطلع في كثير من المواضع بطلوع الثريّا.",
+     "en": "It is also called Raqīb al-Thurayyā, “the watcher of the Pleiades”, because in many places it rises when the Pleiades rise.",
+     "source": "sufi1954",
+     "pages": [
+      92
+     ],
+     "leaves": [
+      146
+     ],
+     "quote": "ويسمى رقيب الثريا لأنه يطلع في كثير من المواضع بطلوع الثريا",
+     "anwa": true
+    }
+   ]
+  },
+  "49669": {
+   "star": "Regulus",
+   "items": [
+    {
+     "kind": "record",
+     "ar": "هو عند الصوفي النيّر العظيم على موضع القلب من صورة الأسد، من القدر الأول، ويسمى «المَلِكي»، ويُرسم على الأسطرلاب، ويسمى «قلب الأسد».",
+     "en": "For al-Sufi it is the great bright star at the place of the Lion’s heart, first magnitude, called al-Malikī, “the royal”, drawn on the astrolabe, and called Qalb al-Asad, “the heart of the lion”.",
+     "source": "sufi1954",
+     "pages": [
+      176
+     ],
+     "leaves": [
+      273
+     ],
+     "quote": "والثامن هو النير العظيم الجنوبي من الاربعة على موضع القلب منه من القدر الاول وهو الذي يسمى الملكي يرسم على الاصطرلاب ويسمى قلب الاسد"
+    }
+   ]
+  },
+  "57632": {
+   "star": "Denebola",
+   "items": [
+    {
+     "kind": "season",
+     "ar": "تسمّيه العرب «الصَّرْفة»، وهو المنزل الثاني عشر من منازل القمر؛ سمّته صرفةً لانصراف الحرّ عند طلوعه من تحت شعاع الشمس بالغدوات، وانصراف البرد عند سقوطه في المغرب بالغدوات.",
+     "en": "The Arabs call it al-Ṣarfa, “the turning”, the twelfth of the Moon’s stations: so named because the heat turns away at the time it rises out of the Sun’s glare at dawn, and the cold turns away at the time it sets in the west at dawn.",
+     "source": "sufi1954",
+     "pages": [
+      181
+     ],
+     "leaves": [
+      278
+     ],
+     "quote": "وتسميه ايضا الصرفة وهو المنزل الثاني عشر من منازل القمر سمته صرفة لانصراف الحر عند طلوعه من تحت شعاع الشمس بالغدوات وانصراف البرد عند سقوطه في المغرب بالغدوات",
+     "anwa": true
+    }
+   ]
+  },
+  "65474": {
+   "star": "Spica",
+   "items": [
+    {
+     "kind": "name",
+     "ar": "سُمّي «الأعزل» لأنه لا سلاح معه، وبإزائه السِّماك الرامح الذي سُمّي رامحًا للرمح الذي على يمينه.",
+     "en": "It is called al-Aʿzal, “the unarmed”, because it has no weapon with it, while opposite it is al-Simāk al-Rāmiḥ, “the lancer”, named for the lance at its right.",
+     "source": "sufi1954",
+     "pages": [
+      162
+     ],
+     "leaves": [
+      292
+     ],
+     "quote": "وتسمى الرابع عشر السماك الاعزل سمي الاعزل لان بازائه السماك الرامح سمي رامحا للرمح الذي على يمينه ... ويسمى هذا الاعزل لانه لا سلاح معه"
+    },
+    {
+     "kind": "record",
+     "ar": "جعل الصوفي تاريخ مواضع الكواكب في كتابه أولَ سنة ألف ومئتين وست وسبعين من سني ذي القرنين، وزاد على مواضعها عند بطليموس اثنتي عشرة درجة واثنتين وأربعين دقيقة لحركتها في تلك المدة، ومثّل لذلك بموضع السماك الأعزل.",
+     "en": "Al-Sufi dated the star positions of his book to the start of the year 1276 of the era of Dhū al-Qarnayn, adding 12°42′ to Ptolemy’s positions for their motion in the time between, and showed it with the position of this star.",
+     "source": "sufi1954",
+     "pages": [
+      25
+     ],
+     "leaves": [
+      37
+     ],
+     "quote": "وكان بين الوقت الذي جعلناه تاريخا لمواضع الكواكب في هذا الكتاب وهو اول سنة الف ومائتين وست وسبعين من سني ذي القرنين ... ما يجب ان يزاد على مواضعها التي وضعها بطليموس في كتابه وهو اثنتا عشرة درجة واثنتان واربعون دقيقة فيصير لذلك موضع السماك الاعزل ..."
+    }
+   ]
+  },
+  "69673": {
+   "star": "Arcturus",
+   "items": [
+    {
+     "kind": "name",
+     "ar": "سُمّي «السِّماك الرامح» للرمح الذي على يمينه، وهما كوكبان نيّران أحدهما يقدمه والآخر يتبعه.",
+     "en": "It is called al-Simāk al-Rāmiḥ, “the lancer”, for the lance at its right: two bright stars, one going before it and one following it.",
+     "source": "sufi1954",
+     "pages": [
+      162
+     ],
+     "leaves": [
+      292
+     ],
+     "quote": "سمي رامحا للرمح الذي على يمينه وهو الكوكبان النيران اللذان احدهما يقدمه على رجل العواء ... والآخر يتبعه على منطقته"
+    }
+   ]
+  },
+  "80763": {
+   "star": "Antares",
+   "items": [
+    {
+     "kind": "record",
+     "ar": "هو عند الصوفي النيّر الأحمر في بدن العقرب، من القدر الثاني، يُرسم على الأسطرلاب، ويسمى «قلب العقرب»، وهو المنزل الثامن عشر من منازل القمر.",
+     "en": "For al-Sufi it is the red bright star in the Scorpion’s body, second magnitude, drawn on the astrolabe, called Qalb al-ʿAqrab, “the scorpion’s heart”, the eighteenth of the Moon’s stations.",
+     "source": "sufi1954",
+     "pages": [
+      207
+     ],
+     "leaves": [
+      309
+     ],
+     "quote": "والثامن هو النير الاحمر التالي للسابع من القدر الثاني وهو الذي يرسم على الاسطرلاب ويسمى قلب العقرب وهو المنزل الثامن عشر من منازل القمر",
+     "anwa": true
+    },
+    {
+     "kind": "name",
+     "ar": "ويسمّى مع النسر الواقع «الهَرّارَين» لأنهما يطلعان معًا في كثير من العروض.",
+     "en": "With al-Nasr al-Wāqiʿ (Vega) it is called al-Harrārān, because the two rise together in many latitudes.",
+     "source": "sufi1954",
+     "pages": [
+      68
+     ],
+     "leaves": [
+      107
+     ],
+     "quote": "وقد يسمى النسر الواقع مع قلب العقرب الهرارين لانهما يطلعان معا في كثير من العروض"
+    }
+   ]
+  },
+  "24436": {
+   "star": "Rigel",
+   "items": [
+    {
+     "kind": "record",
+     "ar": "هو عند الصوفي النيّر العظيم على الرجل اليسرى من صورة الجوزاء، من القدر الأول، يُرسم على الأسطرلاب، ويسمى «رِجل الجوزاء».",
+     "en": "For al-Sufi it is the great bright star on the left foot of the figure of al-Jawzāʾ, first magnitude, drawn on the astrolabe, called Rijl al-Jawzāʾ, “the foot of al-Jawzāʾ”.",
+     "source": "sufi1954",
+     "pages": [
+      268
+     ],
+     "leaves": [
+      383
+     ],
+     "quote": "والخامس والثلاثون هو النير العظيم الذي على الرجل اليسرى من القدر الاول يرسم على الاسطرلاب ويسمى رجل الجوزاء"
+    }
+   ]
+  },
+  "27989": {
+   "star": "Betelgeuse",
+   "items": [
+    {
+     "kind": "record",
+     "ar": "هو عند الصوفي النيّر العظيم الأحمر على المنكب الأيمن من صورة الجوزاء، من القدر الأول من أصغره، يُرسم على الأسطرلاب، ويسمى «مَنكِب الجوزاء» و«يد الجوزاء» أيضًا.",
+     "en": "For al-Sufi it is the great red bright star on the right shoulder of al-Jawzāʾ, first magnitude (its fainter end), drawn on the astrolabe, called Mankib al-Jawzāʾ, “the shoulder of al-Jawzāʾ”, and also Yad al-Jawzāʾ, “its hand”.",
+     "source": "sufi1954",
+     "pages": [
+      264
+     ],
+     "leaves": [
+      379
+     ],
+     "quote": "والثاني هو النير العظيم الاحمر الذي على منكبه الايمن من القدر الاول من اصغره ... يرسم على الاسطرلاب ويسمى منكب الجوزا ويد الجوزا ايضا"
+    }
+   ]
+  },
+  "32349": {
+   "star": "Sirius",
+   "items": [
+    {
+     "kind": "name",
+     "ar": "تسمّي العرب النيّر العظيم الذي على موضع الفم «الشِّعْرى العَبور» و«الشعرى اليمانية»؛ سمّته العبور لأنه قد عبر المجرّة إلى ناحية الجنوب.",
+     "en": "The Arabs call the great bright star at the mouth al-Shiʿrā al-ʿAbūr and al-Shiʿrā al-Yamāniya; al-ʿAbūr, “the one that crossed”, because it has crossed the Milky Way to the south.",
+     "source": "sufi1954",
+     "pages": [
+      288
+     ],
+     "leaves": [
+      409
+     ],
+     "quote": "والعرب تسمي النير العظيم الذي على موضع الفم الشعرى العبور والشعرى اليمانية ايضا وسمته العبور لانه قد عبر المجرة الى ناحية الجنوب"
+    },
+    {
+     "kind": "direction",
+     "ar": "وتسمّى «اليمانية» لأن مغيبها في شِقّ اليمن.",
+     "en": "It is called al-Yamāniya, “the Yemeni”, because it sets toward Yemen.",
+     "source": "sufi1954",
+     "pages": [
+      289
+     ],
+     "leaves": [
+      412
+     ],
+     "quote": "وتسمى اليمانية لأن مغيبها في شق اليمن"
+    }
+   ]
+  },
+  "37279": {
+   "star": "Procyon",
+   "items": [
+    {
+     "kind": "record",
+     "ar": "هو عند الصوفي أنور كوكبَي الكلب الأصغر، من القدر الأول، يُرسم على الأسطرلاب، ويسمى «الشِّعرى الشامية».",
+     "en": "For al-Sufi it is the brighter of the Little Dog’s two stars, first magnitude, drawn on the astrolabe, called al-Shiʿrā al-Shāmiya.",
+     "source": "sufi1954",
+     "pages": [
+      293
+     ],
+     "leaves": [
+      418
+     ],
+     "quote": "احدهما انور من القدر الاول فهو الذي يرسم على الاصطرلاب ويسمى الشعرى الشامية"
+    },
+    {
+     "kind": "direction",
+     "ar": "سمّته العرب شاميّةً لأنها تغيب في شِقّ الشام.",
+     "en": "The Arabs called it al-Shāmiya, “the one of al-Shām”, because it sets toward al-Shām.",
+     "source": "sufi1954",
+     "pages": [
+      293
+     ],
+     "leaves": [
+      418
+     ],
+     "quote": "والعرب سمته شامية لأنها تغيب في شق الشام"
+    }
+   ]
+  },
+  "30438": {
+   "star": "Canopus",
+   "items": [
+    {
+     "kind": "record",
+     "ar": "حسب الصوفي بُعدَ سهيل عن القطب الجنوبي ثماني وثلاثين درجة وخمسًا وثلاثين دقيقة، فكل بلد عرضه في الشمال هذا القدر يماسّ سهيلٌ أفقَه الجنوبي ولا يرتفع، وما نقص عرضه عن ذلك ارتفع فيه سهيل بقدر النقصان؛ ووجد عرض شيراز بالحلقة العضدية تسعًا وعشرين درجة وستًّا وثلاثين دقيقة، فيكون ارتفاع سهيل فيها على دائرة نصف النهار تسع درجات إلا دقيقة.",
+     "en": "Al-Sufi put Canopus 38°35′ from the south celestial pole: at a northern latitude of that amount it grazes the southern horizon and does not rise, and where the latitude is less it rises by the difference. He found the latitude of Shiraz with the ʿAḍudī ring to be 29°36′, which gives Canopus a meridian altitude there of nine degrees less one minute.",
+     "source": "sufi1954",
+     "pages": [
+      302
+     ],
+     "leaves": [
+      427
+     ],
+     "quote": "فيكون بعده عن القطب الجنوبي ثمانية وثلاثين جزءا وخمسا وثلاثين دقيقة فكل بلد يكون عرضه هذا القدر ... فان سهيلا يماس الافق الجنوبي ولا يرتفع ... ووجدنا عرض شيراز بالحلقة العضدية تسعة وعشرين جزءا وستا وثلاثين دقيقة فيكون ارتفاع سهيل في هذا الموضع على دائرة نصف النهار تسعة اجزاء الا دقيقة واحدة"
+    }
+   ]
+  },
+  "113368": {
+   "star": "Fomalhaut",
+   "items": [
+    {
+     "kind": "record",
+     "ar": "هو عند الصوفي النيّر العظيم على فم الحوت الجنوبي، من القدر الأول، يُرسم على الأسطرلابات الجنوبية، ويسمى «فم الحوت الجنوبي».",
+     "en": "For al-Sufi it is the great bright star on the mouth of the Southern Fish, first magnitude, drawn on southern astrolabes, called Fam al-Ḥūt al-Janūbī, “the mouth of the southern fish”.",
+     "source": "sufi1954",
+     "pages": [
+      237
+     ],
+     "leaves": [
+      343
+     ],
+     "quote": "والثاني والاربعون هو النير العظيم ... من القدر الاول وهو الذي على فم الحوت الجنوبي يرسم على الاسطرلابات الجنوبية ويسمى فم الحوت الجنوبي"
+    }
+   ]
+  },
+  "65378": {
+   "star": "Mizar",
+   "items": [
+    {
+     "kind": "name",
+     "ar": "تسمّي العرب الكوكب الذي على وسط ذنب الدب الأكبر «العَناق»، وهو من «بنات نعش».",
+     "en": "The Arabs call the star in the middle of the Great Bear’s tail al-ʿAnāq; it is one of Banāt Naʿsh.",
+     "source": "sufi1954",
+     "pages": [
+      32
+     ],
+     "leaves": [
+      44
+     ],
+     "quote": "والعرب تسمي ... والثلاثة التي على ذنبه بنات نعش الكبرى ... ويسمى الذي على طرف الذنب ... القايد والذي على وسطه العناق"
+    }
+   ]
+  },
+  "65477": {
+   "star": "Alcor",
+   "items": [
+    {
+     "kind": "name",
+     "ar": "فوق العَناق كوكب صغير ملاصق له تسمّيه العرب «السُّها»، ولم يذكره بطليموس، وهو الذي يمتحن الناس به أبصارهم.",
+     "en": "Above al-ʿAnāq is a small star close beside it that the Arabs call al-Suhā; Ptolemy did not list it, and it is the star people test their eyesight with.",
+     "source": "sufi1954",
+     "pages": [
+      32
+     ],
+     "leaves": [
+      44
+     ],
+     "quote": "وفوق العناق كوكب صغير ملاصق له يسميه العرب السها ... ولم يذكره بطليموس (في كتابه) وهو الذي يمتحن الناس به ابصارهم"
+    }
+   ]
+  },
+  "71683": {
+   "star": "Rigil Kentaurus",
+   "items": [
+    {
+     "kind": "record",
+     "ar": "ذكر الصوفي أن البتّاني أخذ موضع هذا الكوكب من نسخ من «المجسطي» فيها خطأ، فزاد عليه إحدى عشرة درجة وعشر دقائق لما بين زمانه وزمن بطليموس، فبقي الخطأ؛ وبيّن الصوفي الصواب، وأثبت موضعه في زمانه.",
+     "en": "Al-Sufi records that al-Battānī took this star’s position from copies of the Almagest that had it wrong and added 11°10′ for the time since Ptolemy, so the error remained; al-Sufi shows the correct place and gives its position for his own time.",
+     "source": "sufi1954",
+     "pages": [
+      6,
+      7
+     ],
+     "leaves": [
+      18,
+      19
+     ],
+     "quote": "ووجد علي بن عيسى والبتاني واصحاب الممتحن موضع هذا الكوكب في كثير من نسخ المجسطي في ثمان درجات وثلث درجة من الميزان ... وزاد البتاني احدى عشرة درجة وعشر دقائق ... ووجب ان يكون في زمان البتاني في مثل هذه الاجزاء من العقرب ... وموضعه في زماننا بحسب زيادتنا في احدى وعشرين درجة ودقيقتين من العقرب"
+    }
+   ]
+  }
+ }
+}
