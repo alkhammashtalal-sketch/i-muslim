@@ -15526,6 +15526,638 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4310:sharh",
+   "hadith": "4310",
+   "field": "sharh",
+   "ar": "قال النبي صلى الله عليه وسلم : كان في أمة من الأمم قبلنا رجل قتل تسعة وتسعين نفسًا، ثم إنه ندم وسأل عن أعلم أهل الأرض يسأله: هل له من توبة؟ فدل على رجل، فوجد عابدًا ولكنه ليس عنده علم، فلما سأله قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة؟ فاستعظم الراهب هذا الذنب وقال: ليس لك توبة! فغضب الرجل وانزعج وقتل الراهب، فأتم به مائة نفس، ثم إنه سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال له: إنه قتل مائة نفس فهل له من توبة؟ قال: نعم! ومن الذي يحول بينه وبين التوبة؟ باب التوبة مفتوح، ولكن اذهب إلى القرية الفلانية؛ فإن فيها قومًا يعبدون الله، والأرض التي كان فيها كأنها -والله أعلم- دار كفر فأمره هذا العالم أن يهاجر بدينه إلى هذه القرية التي يعبد فيها الله سبحانه وتعالى ، فخرج تائبا نادمًا مهاجرًا بدينه إلى الأرض التي فيها القوم الذين يعبدون الله عز وجل، وفي منتصف الطريق أتاه الموت، فاختصمت فيه ملائكة العذاب وملائكة الرحمة، تقول ملائكة الرحمة: إنه تاب وجاء نادمًا تائبًا، فحصل بينهما خصومة، فبعث الله إليهم ملكًا ليحكم بينهم، فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها.\n فإن كانت أرض الكفر أقرب إليه فملائكة العذاب تقبض روحه، وإن كان إلى بلد الإيمان أقرب فملائكة الرحمة تقبض روحه.\nفقاسوا ما بينهما؛ فإذا البلد التي اتجه إليها -وهي بلد الإيمان-أقرب من البلد التي هاجر منها بنحو شبر -مسافة قريبة- فقبضته ملائكة الرحمة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4310",
+   "sentences": [
+    "نبي صلی الله علیه وسلم وفرمایل: له موږ څخه مخکې په یوه امت کې یو سړی و چې نهه نوي کسان یې وژلي وو؛ بیا پښېمانه شو او د ځمکې د خلکو تر ټولو پوه سړي په اړه یې پوښتنه وکړه، چې له هغه وپوښتي: ایا د هغه لپاره توبه شته؟",
+    "یو سړي ته ورته لارښوونه وشوه، یو عابد یې وموند چې علم یې نه درلود؛ کله یې چې ترې وپوښتل، «قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة»؟",
+    "عابد دا ګناه ډېره لویه وګڼله او ویې ویل: ستا لپاره توبه نشته.",
+    "سړی په غوسه شو او ځورېدلی شو، عابد یې هم ووژه او سل کسان یې پوره کړل؛ بیا یې «سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال» ورته: «إنه قتل مائة نفس فهل له من توبة»؟",
+    "عالم وویل: «نعم».",
+    "«ومن الذي يحول بينه وبين التوبة»؟",
+    "د توبې دروازه پرانیستې ده، خو فلانۍ کلي ته ولاړ شه؛",
+    "ځکه هلته داسې خلک دي چې د الله عبادت کوي، او هغه ځمکه چې دی پکې و ګواکې -الله ښه پوهېږي- د کفر سیمه وه؛ نو دې عالم ورته امر وکړ چې د خپل دین سره دې کلي ته هجرت وکړي چې پکې د الله سبحانه وتعالی عبادت کېږي؛ نو هغه توبه ګار، پښېمانه او د خپل دین سره مهاجر هغې ځمکې ته ووت چې پکې هغه خلک دي چې د الله عزوجل عبادت کوي؛ او په نیمایي «الطريق أتاه الموت، فاختصمت فيه ملائكة» د عذاب او د رحمت ملاېکو یې په اړه شخړه وکړه؛ د رحمت ملاېکو وویل: هغه توبه وکړه او پښېمانه او توبه ګار راغی؛ نو د دوی ترمنځ شخړه پیدا شوه، او الله ورته یوه ملایکه ولېږله چې د دوی ترمنځ پرېکړه وکړي، «فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها».",
+    "که د کفر سیمه ورته نږدې وه نو د عذاب ملاېکې به یې روح قبضوي، او که د ایمان سیمې ته نږدې و نو د رحمت ملاېکې به یې روح قبضوي.",
+    "نو د دواړو ترمنځ واټن یې اندازه کړ؛",
+    "نو هغه ښار چې ده یې لوري ته مخه کړې وه -او هغه د ایمان سیمه ده- له هغه ښار څخه چې ترې یې هجرت کړی و، شاوخوا یوه لوېشت -لږ واټن- نږدې وخوت، نو د رحمت ملاېکو هغه قبض کړ."
+   ],
+   "breaks": [
+    0,
+    8,
+    9
+   ],
+   "text": "نبي صلی الله علیه وسلم وفرمایل: له موږ څخه مخکې په یوه امت کې یو سړی و چې نهه نوي کسان یې وژلي وو؛ بیا پښېمانه شو او د ځمکې د خلکو تر ټولو پوه سړي په اړه یې پوښتنه وکړه، چې له هغه وپوښتي: ایا د هغه لپاره توبه شته؟ یو سړي ته ورته لارښوونه وشوه، یو عابد یې وموند چې علم یې نه درلود؛ کله یې چې ترې وپوښتل، «قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة»؟ عابد دا ګناه ډېره لویه وګڼله او ویې ویل: ستا لپاره توبه نشته. سړی په غوسه شو او ځورېدلی شو، عابد یې هم ووژه او سل کسان یې پوره کړل؛ بیا یې «سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال» ورته: «إنه قتل مائة نفس فهل له من توبة»؟ عالم وویل: «نعم». «ومن الذي يحول بينه وبين التوبة»؟ د توبې دروازه پرانیستې ده، خو فلانۍ کلي ته ولاړ شه؛ ځکه هلته داسې خلک دي چې د الله عبادت کوي، او هغه ځمکه چې دی پکې و ګواکې -الله ښه پوهېږي- د کفر سیمه وه؛ نو دې عالم ورته امر وکړ چې د خپل دین سره دې کلي ته هجرت وکړي چې پکې د الله سبحانه وتعالی عبادت کېږي؛ نو هغه توبه ګار، پښېمانه او د خپل دین سره مهاجر هغې ځمکې ته ووت چې پکې هغه خلک دي چې د الله عزوجل عبادت کوي؛ او په نیمایي «الطريق أتاه الموت، فاختصمت فيه ملائكة» د عذاب او د رحمت ملاېکو یې په اړه شخړه وکړه؛ د رحمت ملاېکو وویل: هغه توبه وکړه او پښېمانه او توبه ګار راغی؛ نو د دوی ترمنځ شخړه پیدا شوه، او الله ورته یوه ملایکه ولېږله چې د دوی ترمنځ پرېکړه وکړي، «فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها».\n\nکه د کفر سیمه ورته نږدې وه نو د عذاب ملاېکې به یې روح قبضوي، او که د ایمان سیمې ته نږدې و نو د رحمت ملاېکې به یې روح قبضوي.\n\nنو د دواړو ترمنځ واټن یې اندازه کړ؛ نو هغه ښار چې ده یې لوري ته مخه کړې وه -او هغه د ایمان سیمه ده- له هغه ښار څخه چې ترې یې هجرت کړی و، شاوخوا یوه لوېشت -لږ واټن- نږدې وخوت، نو د رحمت ملاېکو هغه قبض کړ.",
+   "backSentences": [
+    "The Prophet, may Allah's peace and blessings be upon him, said: in a nation of the nations before us there was a man who killed ninety-nine souls; then he regretted it and asked about the most knowledgeable of the people of the earth, to ask him: does he have any repentance?",
+    "He was directed to a man, and he found a worshipper who had no knowledge; when he asked him, «قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة»?",
+    "The worshipper considered this sin enormous and said: You have no repentance.",
+    "The man became angry and upset and killed the worshipper, completing a hundred souls with him; then he «سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال» to him: «إنه قتل مائة نفس فهل له من توبة»?",
+    "The scholar said: «نعم».",
+    "«ومن الذي يحول بينه وبين التوبة»?",
+    "The door of repentance is open, but go to such-and-such a town;",
+    "for in it are people who worship Allah, and the land he was in was, it seems -and Allah knows best- a land of disbelief; so this scholar commanded him to emigrate with his religion to this town in which Allah, glory be to Him, the Exalted, is worshipped; so he went out repentant, regretful, emigrating with his religion to the land in which are the people who worship Allah, mighty and majestic; and halfway «الطريق أتاه الموت، فاختصمت فيه ملائكة» of punishment and the angels of mercy disputed over him; the angels of mercy said: he repented and came regretful and repentant; a dispute arose between them, and Allah sent them an angel to judge between them, «فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها».",
+    "If the land of disbelief was nearer to him, the angels of punishment would take his soul, and if he was nearer to the land of faith, the angels of mercy would take his soul.",
+    "So they measured the distance between the two;",
+    "and the town he was heading for -the land of faith- was nearer than the town he had emigrated from by about a hand-span -a short distance- so the angels of mercy took him."
+   ],
+   "backTranslation": "The Prophet, may Allah's peace and blessings be upon him, said: in a nation of the nations before us there was a man who killed ninety-nine souls; then he regretted it and asked about the most knowledgeable of the people of the earth, to ask him: does he have any repentance? He was directed to a man, and he found a worshipper who had no knowledge; when he asked him, «قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة»? The worshipper considered this sin enormous and said: You have no repentance. The man became angry and upset and killed the worshipper, completing a hundred souls with him; then he «سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال» to him: «إنه قتل مائة نفس فهل له من توبة»? The scholar said: «نعم». «ومن الذي يحول بينه وبين التوبة»? The door of repentance is open, but go to such-and-such a town; for in it are people who worship Allah, and the land he was in was, it seems -and Allah knows best- a land of disbelief; so this scholar commanded him to emigrate with his religion to this town in which Allah, glory be to Him, the Exalted, is worshipped; so he went out repentant, regretful, emigrating with his religion to the land in which are the people who worship Allah, mighty and majestic; and halfway «الطريق أتاه الموت، فاختصمت فيه ملائكة» of punishment and the angels of mercy disputed over him; the angels of mercy said: he repented and came regretful and repentant; a dispute arose between them, and Allah sent them an angel to judge between them, «فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها». If the land of disbelief was nearer to him, the angels of punishment would take his soul, and if he was nearer to the land of faith, the angels of mercy would take his soul. So they measured the distance between the two; and the town he was heading for -the land of faith- was nearer than the town he had emigrated from by about a hand-span -a short distance- so the angels of mercy took him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.iman",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu",
+    "s.tawbah"
+   ],
+   "keptArabic": [
+    "قال إنه قتل تسعة وتسعين نفسًا، فهل له من توبة",
+    "سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال",
+    "إنه قتل مائة نفس فهل له من توبة",
+    "نعم",
+    "ومن الذي يحول بينه وبين التوبة",
+    "الطريق أتاه الموت، فاختصمت فيه ملائكة",
+    "فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها"
+   ],
+   "keptMore": [
+    {
+     "ar": "نعم",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن الذي يحول بينه وبين التوبة",
+     "why": "speech"
+    },
+    {
+     "ar": "فقال: قيسوا ما بين الأرضين فإلى أيتها كان أقرب فهو من أهلها",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4310:benefits",
+   "hadith": "4310",
+   "field": "benefits",
+   "ar": [
+    "حسن أسلوب النبي -صلى الله عليه وسلم- واستعماله أسلوب القصة في التوجيه والموعظة.",
+    "جواز التحدث عن الأمم السابقة مما لم يأت الإسلام بما يخالفه.",
+    "النفوس التي فيها استعداد للخير والحق ترجع إلى الاستقامة وإن انحرفت بها الأهواء حينًا عن طريق الهدى.",
+    "فضل العلم مع قلة العبادة على كثرة العبادة مع الجهل.",
+    "العالم يهتدي بنور الحق والعلم فيوفق للهدى فينتفع وينفع.",
+    "باب التوبة مفتوح، والتائب مقبول مهما عظُم منه الذنب وكثُر.",
+    "على الداعي إلى الخير أن يكون ذا حكمة بالغة؛ بحيث يفطن إلى ما يصلح النفوس، ويسلك بها سبيل الأمل وفتح باب الرجاء.",
+    "قبول توبة القاتل عمدًا.",
+    "مجانبة أهل المعاصي ومقاطعتهم ما داموا على حالهم، ومصاحبة أهل التقوى والعلم والصلاح.",
+    "حب الله تعالى لتوبة عباده وإخباره الملائكة بذلك مباهاة بهم.",
+    "بذل الجهد وتحمل المشقة من أجل اللحاق بالصالحين، وفعل عمل المقربين دليل صدق الرغبة في التوبة إلى الله -عز وجل-.",
+    "قدرة الملائكة على التشكل.",
+    "إذا تعارضت الأدلة والأحوال وتعددت البينات عند الحاكم، فله أن يستدل بالقرائن على الترجيح.",
+    "جواز التحكيم.",
+    "من خرج مهاجرًا في سبيل الله فمات فقد وقع أجره على الله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4310",
+   "sentences": [
+    "د نبي صلی الله علیه وسلم د وینا د طریقې ښکلا، او په لارښوونه او نصیحت کې د کیسې د طریقې کارول.",
+    "د تېرو امتونو په اړه په هغو خبرو کې د وینا جواز چې اسلام د هغو خلاف څه نه دي راوړي.",
+    "هغه نفسونه چې د خیر او حق لپاره چمتووالی لري، سمې لارې ته راګرځي، که څه هم هوسونه یې یو وخت د هدایت له لارې کاږه کړي.",
+    "د لږ عبادت سره د علم غوره والی د جهالت سره پر ډېر عبادت.",
+    "عالم د حق او علم په رڼا لار مومي، نو هدایت ته توفیق ورکول کېږي، پخپله ګټه اخلي او نورو ته هم ګټه رسوي.",
+    "د توبې دروازه پرانیستې ده، او توبه ګار منل کېږي، که څه هم ګناه یې هر څومره لویه او ډېره وي.",
+    "پر هغه چا چې خیر ته بلنه ورکوي لازمه ده چې د بشپړ حکمت خاوند وي؛",
+    "داسې چې په هغه څه پوه شي چې نفسونه سموي، او هغوی د هیلې او د ښه ګومان د دروازې د پرانیستلو پر لاره روان کړي.",
+    "د قصدي قاتل د توبې منل.",
+    "له ګناهکارانو څخه ډډه کول او له هغوی سره اړیکې پرې کول تر هغه چې په خپل حال وي، او د تقوا، علم او صلاح له خاوندانو سره ملګرتیا.",
+    "الله تعالی ته د خپلو بندګانو د توبې خوښول، او ملاېکو ته د دې خبر ورکول د هغوی پر ویاړ.",
+    "له نېکانو سره د یوځای کېدو لپاره هڅه کول او سختي زغمل، او د نږدې شویو بندګانو عمل کول، الله عزوجل ته د توبې په هیله کې د رښتینولۍ دلیل دی.",
+    "د ملاېکو وړتیا چې بېلابېلې بڼې غوره کړي.",
+    "که د قاضي په وړاندې دلیلونه او حالات سره ټکر وکړي او شواهد ډېر شي، نو هغه کولی شي د غوره توب لپاره په نښو استدلال وکړي.",
+    "د منځګړي حاکم ټاکلو جواز.",
+    "څوک چې د الله په لاره کې د هجرت په نیت ووځي او مړ شي، نو بدله یې پر الله ثابته شوه."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "text": [
+    "د نبي صلی الله علیه وسلم د وینا د طریقې ښکلا، او په لارښوونه او نصیحت کې د کیسې د طریقې کارول.",
+    "د تېرو امتونو په اړه په هغو خبرو کې د وینا جواز چې اسلام د هغو خلاف څه نه دي راوړي.",
+    "هغه نفسونه چې د خیر او حق لپاره چمتووالی لري، سمې لارې ته راګرځي، که څه هم هوسونه یې یو وخت د هدایت له لارې کاږه کړي.",
+    "د لږ عبادت سره د علم غوره والی د جهالت سره پر ډېر عبادت.",
+    "عالم د حق او علم په رڼا لار مومي، نو هدایت ته توفیق ورکول کېږي، پخپله ګټه اخلي او نورو ته هم ګټه رسوي.",
+    "د توبې دروازه پرانیستې ده، او توبه ګار منل کېږي، که څه هم ګناه یې هر څومره لویه او ډېره وي.",
+    "پر هغه چا چې خیر ته بلنه ورکوي لازمه ده چې د بشپړ حکمت خاوند وي؛ داسې چې په هغه څه پوه شي چې نفسونه سموي، او هغوی د هیلې او د ښه ګومان د دروازې د پرانیستلو پر لاره روان کړي.",
+    "د قصدي قاتل د توبې منل.",
+    "له ګناهکارانو څخه ډډه کول او له هغوی سره اړیکې پرې کول تر هغه چې په خپل حال وي، او د تقوا، علم او صلاح له خاوندانو سره ملګرتیا.",
+    "الله تعالی ته د خپلو بندګانو د توبې خوښول، او ملاېکو ته د دې خبر ورکول د هغوی پر ویاړ.",
+    "له نېکانو سره د یوځای کېدو لپاره هڅه کول او سختي زغمل، او د نږدې شویو بندګانو عمل کول، الله عزوجل ته د توبې په هیله کې د رښتینولۍ دلیل دی.",
+    "د ملاېکو وړتیا چې بېلابېلې بڼې غوره کړي.",
+    "که د قاضي په وړاندې دلیلونه او حالات سره ټکر وکړي او شواهد ډېر شي، نو هغه کولی شي د غوره توب لپاره په نښو استدلال وکړي.",
+    "د منځګړي حاکم ټاکلو جواز.",
+    "څوک چې د الله په لاره کې د هجرت په نیت ووځي او مړ شي، نو بدله یې پر الله ثابته شوه."
+   ],
+   "backSentences": [
+    "The excellence of the Prophet's manner, may Allah's peace and blessings be upon him, and his use of the story in guidance and admonition.",
+    "The permissibility of speaking about earlier nations in what Islam has not brought anything contrary to.",
+    "Souls in which there is readiness for good and truth return to uprightness, even if desires turn them aside for a while from the way of guidance.",
+    "The superiority of knowledge with little worship over much worship with ignorance.",
+    "The scholar is guided by the light of truth and knowledge, so he is granted success to guidance, benefits himself and brings benefit to others.",
+    "The door of repentance is open, and the repentant is accepted however great and many his sins.",
+    "The one who calls to good must have consummate wisdom;",
+    "so that he perceives what sets souls right, and leads them along the way of hope and of opening the door of good expectation.",
+    "The acceptance of the repentance of one who killed intentionally.",
+    "Keeping away from the people of sins and cutting them off as long as they remain in their state, and keeping company with the people of piety, knowledge and righteousness.",
+    "Allah the Exalted's love of the repentance of His servants, and His telling the angels of it, taking pride in them.",
+    "Striving and bearing hardship to join the righteous, and doing the deeds of those brought near, is a sign of a true wish to repent to Allah, mighty and majestic.",
+    "The ability of the angels to take on forms.",
+    "If proofs and circumstances conflict and the evidences multiply before the judge, he may use indications to decide which is weightier.",
+    "The permissibility of arbitration.",
+    "Whoever goes out emigrating in the path of Allah and dies, his reward is established with Allah."
+   ],
+   "backTranslation": "The excellence of the Prophet's manner, may Allah's peace and blessings be upon him, and his use of the story in guidance and admonition. The permissibility of speaking about earlier nations in what Islam has not brought anything contrary to. Souls in which there is readiness for good and truth return to uprightness, even if desires turn them aside for a while from the way of guidance. The superiority of knowledge with little worship over much worship with ignorance. The scholar is guided by the light of truth and knowledge, so he is granted success to guidance, benefits himself and brings benefit to others. The door of repentance is open, and the repentant is accepted however great and many his sins. The one who calls to good must have consummate wisdom; so that he perceives what sets souls right, and leads them along the way of hope and of opening the door of good expectation. The acceptance of the repentance of one who killed intentionally. Keeping away from the people of sins and cutting them off as long as they remain in their state, and keeping company with the people of piety, knowledge and righteousness. Allah the Exalted's love of the repentance of His servants, and His telling the angels of it, taking pride in them. Striving and bearing hardship to join the righteous, and doing the deeds of those brought near, is a sign of a true wish to repent to Allah, mighty and majestic. The ability of the angels to take on forms. If proofs and circumstances conflict and the evidences multiply before the judge, he may use indications to decide which is weightier. The permissibility of arbitration. Whoever goes out emigrating in the path of Allah and dies, his reward is established with Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.ibadah",
+    "s.islam",
+    "s.malaikah",
+    "s.nabi",
+    "s.saw",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4313:sharh",
+   "hadith": "4313",
+   "field": "sharh",
+   "ar": "يخبر صلى الله عليه وسلم أن الله أشد فرحًا برجوع عبده إليه بطاعته وامتثال أمره مخلصا من قلبه، من فرح أحدكم كان في أرض فلاة، ليس حوله أحد، لا ماء ولا طعام ولا أناس، وضاع بعيره، فجعل يطلبه فلم يجده، فذهب إلى شجرة ونام تحتها ينتظر الموت! قد أيس من بعيره، وأيس من حياته؛ لأن طعامه وشرابه على بعيره، والبعير قد ضاع، فبينما هو كذلك وجد بعيره فجأة عنده قد تعلق خطامه بالشجرة التي هو نائم تحتها، فبأي شيء يقدر هذا الفرح؟ هذا الفرح لا يمكن أن يتصوره أحد إلا من وقع في مثل هذه الحال! لأنه فرح عظيم، فرح بالحياة بعد الموت، ولهذا أخذ بالخطام، وقال: \"اللهم أنت عبدي وأنا ربك\"! أراد أن يثني على الله فيقول: \"اللهم أنت ربي وأنا عبدك\" لكن من شدة فرحه أخطأ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4313",
+   "sentences": [
+    "نبي صلی الله علیه وسلم خبر ورکوي چې الله د خپل بنده په بېرته راګرځېدو چې د هغه په اطاعت او د امر په منلو له زړه څخه په اخلاص ورته راوګرځي، تر هغه خوښۍ ډېر خوشحالېږي چې ستاسو یو کس یې لري چې په یوه دښته کې وي، شاوخوا یې هېڅوک نه وي، نه اوبه، نه خواړه او نه خلک، او اوښ یې ورک شي، لټون یې پیل کړي خو ونه یې مومي، نو یوې ونې ته ورشي او د مرګ په انتظار ترې لاندې ویده شي.",
+    "له خپل اوښ څخه ناهیلی شوی و، او له خپل ژوند څخه هم ناهیلی شوی و؛",
+    "ځکه چې خواړه او څښاک یې پر اوښ وو، او اوښ ورک شوی و؛ په همدې حال کې و چې ناڅاپه یې خپل اوښ تر څنګ وموند، چې مهار یې په هغه ونه پورې نښتی و چې ده ترې لاندې خوب کاوه؛ نو دا خوښي په څه اندازه کېدای شي؟",
+    "دا خوښي هېڅوک نشي تصور کولی پرته له هغه چا چې په داسې حال کې پرېوتی وي.",
+    "ځکه چې دا لویه خوښي ده، له مرګ وروسته د ژوند خوښي؛ له همدې امله سړي مهار ونیو او ویې ویل: «اللهم أنت عبدي وأنا ربك».",
+    "هغه غوښتل چې د الله ستاینه وکړي او ووایي: \"ای الله، ته زما رب یې او زه ستا بنده یم\"، خو د ډېرې خوښۍ له امله یې تېروتنه وکړه."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي صلی الله علیه وسلم خبر ورکوي چې الله د خپل بنده په بېرته راګرځېدو چې د هغه په اطاعت او د امر په منلو له زړه څخه په اخلاص ورته راوګرځي، تر هغه خوښۍ ډېر خوشحالېږي چې ستاسو یو کس یې لري چې په یوه دښته کې وي، شاوخوا یې هېڅوک نه وي، نه اوبه، نه خواړه او نه خلک، او اوښ یې ورک شي، لټون یې پیل کړي خو ونه یې مومي، نو یوې ونې ته ورشي او د مرګ په انتظار ترې لاندې ویده شي. له خپل اوښ څخه ناهیلی شوی و، او له خپل ژوند څخه هم ناهیلی شوی و؛ ځکه چې خواړه او څښاک یې پر اوښ وو، او اوښ ورک شوی و؛ په همدې حال کې و چې ناڅاپه یې خپل اوښ تر څنګ وموند، چې مهار یې په هغه ونه پورې نښتی و چې ده ترې لاندې خوب کاوه؛ نو دا خوښي په څه اندازه کېدای شي؟ دا خوښي هېڅوک نشي تصور کولی پرته له هغه چا چې په داسې حال کې پرېوتی وي. ځکه چې دا لویه خوښي ده، له مرګ وروسته د ژوند خوښي؛ له همدې امله سړي مهار ونیو او ویې ویل: «اللهم أنت عبدي وأنا ربك». هغه غوښتل چې د الله ستاینه وکړي او ووایي: \"ای الله، ته زما رب یې او زه ستا بنده یم\"، خو د ډېرې خوښۍ له امله یې تېروتنه وکړه.",
+   "backSentences": [
+    "The Prophet, may Allah's peace and blessings be upon him, tells that Allah is more joyful at His servant's return to Him by obeying Him and following His command, sincerely from his heart, than the joy of one of you who was in a desert land with no one around him, no water, no food and no people, and his camel was lost, so he began to search for it but did not find it, so he went to a tree and slept under it waiting for death.",
+    "He had lost hope of his camel and lost hope of his life;",
+    "because his food and drink were on his camel, and the camel was lost; while he was like that, he suddenly found his camel beside him, its halter caught on the tree under which he was sleeping; so by what can this joy be measured?",
+    "No one can imagine this joy except one who has fallen into a state like this.",
+    "Because it is a great joy, a joy at life after death; for this reason the man took hold of the halter and said: «اللهم أنت عبدي وأنا ربك».",
+    "He wanted to praise Allah and say: \"O Allah, You are my Lord and I am Your servant\", but from the intensity of his joy he made a mistake."
+   ],
+   "backTranslation": "The Prophet, may Allah's peace and blessings be upon him, tells that Allah is more joyful at His servant's return to Him by obeying Him and following His command, sincerely from his heart, than the joy of one of you who was in a desert land with no one around him, no water, no food and no people, and his camel was lost, so he began to search for it but did not find it, so he went to a tree and slept under it waiting for death. He had lost hope of his camel and lost hope of his life; because his food and drink were on his camel, and the camel was lost; while he was like that, he suddenly found his camel beside him, its halter caught on the tree under which he was sleeping; so by what can this joy be measured? No one can imagine this joy except one who has fallen into a state like this. Because it is a great joy, a joy at life after death; for this reason the man took hold of the halter and said: «اللهم أنت عبدي وأنا ربك». He wanted to praise Allah and say: \"O Allah, You are my Lord and I am Your servant\", but from the intensity of his joy he made a mistake.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "اللهم أنت عبدي وأنا ربك"
+   ],
+   "otherQuotes": [
+    {
+     "ar": "اللهم أنت ربي وأنا عبدك",
+     "kind": "phrase",
+     "why": "the explainer's own phrase: what the man meant to say in praise of Allah before he erred from joy; not a quote of a hadith or of our hadith's words (it reverses the man's words in our text), translated"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4313:benefits",
+   "hadith": "4313",
+   "field": "benefits",
+   "ar": [
+    "إثبات صفة الفرح لله -عز وجل- على ما يليق بجلال الله سبحانه.",
+    "رحمة الله تعالى بعباده بقبول توبتهم، وحبه إياهم.",
+    "الترغيب في التوبة والحث عليها.",
+    "عدم المؤاخذة في الخطأ غير المتعمد.",
+    "الحض على محاسبة النفس.",
+    "جواز استعمال ضرب المثل لتقريب المعنى في التعليم، اقتداء بالنبي -صلى الله عليه وسلم-.",
+    "جواز القسم للتأكيد على ما فيه فائدة ومصلحة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4313",
+   "sentences": [
+    "د الله عزوجل لپاره د خوښۍ د صفت ثابتول، په هغه ډول چې د الله سبحانه له لوییه سره مناسب وي.",
+    "پر خپلو بندګانو د الله تعالی رحمت چې د هغوی توبه مني، او له هغوی سره د هغه مینه.",
+    "توبې ته هڅول او پر هغې ټینګار.",
+    "په ناقصدي تېروتنه نه نیول کېدل.",
+    "د نفس په محاسبې هڅول.",
+    "په تعلیم کې د معنا د نږدې کولو لپاره د مثال راوړلو جواز، د نبي صلی الله علیه وسلم په پیروۍ.",
+    "په هغه څه د ټینګار لپاره د قسم خوړلو جواز چې ګټه او مصلحت پکې وي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "د الله عزوجل لپاره د خوښۍ د صفت ثابتول، په هغه ډول چې د الله سبحانه له لوییه سره مناسب وي.",
+    "پر خپلو بندګانو د الله تعالی رحمت چې د هغوی توبه مني، او له هغوی سره د هغه مینه.",
+    "توبې ته هڅول او پر هغې ټینګار.",
+    "په ناقصدي تېروتنه نه نیول کېدل.",
+    "د نفس په محاسبې هڅول.",
+    "په تعلیم کې د معنا د نږدې کولو لپاره د مثال راوړلو جواز، د نبي صلی الله علیه وسلم په پیروۍ.",
+    "په هغه څه د ټینګار لپاره د قسم خوړلو جواز چې ګټه او مصلحت پکې وي."
+   ],
+   "backSentences": [
+    "Affirming the attribute of joy for Allah, mighty and majestic, in the way befitting the majesty of Allah, glory be to Him.",
+    "The mercy of Allah the Exalted to His servants in accepting their repentance, and His love for them.",
+    "Encouraging repentance and urging it.",
+    "No blame for a mistake that is not intended.",
+    "Urging self-accounting.",
+    "The permissibility of using parables to bring the meaning near in teaching, following the Prophet, may Allah's peace and blessings be upon him.",
+    "The permissibility of swearing to emphasise what has benefit and good in it."
+   ],
+   "backTranslation": "Affirming the attribute of joy for Allah, mighty and majestic, in the way befitting the majesty of Allah, glory be to Him. The mercy of Allah the Exalted to His servants in accepting their repentance, and His love for them. Encouraging repentance and urging it. No blame for a mistake that is not intended. Urging self-accounting. The permissibility of using parables to bring the meaning near in teaching, following the Prophet, may Allah's peace and blessings be upon him. The permissibility of swearing to emphasise what has benefit and good in it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4439:sharh",
+   "hadith": "4439",
+   "field": "sharh",
+   "ar": "كان الصحابة مع النبي صلى الله عليه وسلم في أحد أسفاره، ويحتمل أنها غزوة الفتح، فكان بعضهم مفطرًا، وبعضهم صائمًا، والنبي صلى الله عليه وسلم يُقر كلًّا منهم على حاله.\nفنزلوا في يوم حار ليستريحوا من عناء السفر وحر الهاجرة، فلما نزلوا في هذه الهاجرة، سقط الصائمون من الحر والظمأ، فلم يستطيعوا العمل، وقام المفطرون، فضربوا الأبنية، بنصب الخيام والأخبية، وسقوا الإبل، وخدموا إخوانهم الصائمين، فلما رأى النبي صلى الله عليه وسلم فعلهم وما قاموا به من خدمة الجيش شجعهم، وبين فضلهم وزيادة أجرهم وقال: \"ذهب المفطرون اليوم بالأجر\".",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4439",
+   "sentences": [
+    "صحابه له نبي صلی الله علیه وسلم سره د هغه په یوه سفر کې وو، کېدای شي هغه د مکې د فتحې غزا وه؛ ځینو یې روژه نه وه نیولې او ځینو یې روژه نیولې وه، او نبي صلی الله علیه وسلم هر یو په خپل حال پرېښود.",
+    "نو په یوه ګرمه ورځ کې ودرېدل چې د سفر له ستړیا او د غرمې له ګرمۍ ارام شي؛ کله چې په دې غرمه کې ودرېدل، روژه نیوونکي له ګرمۍ او تندې ولوېدل او کار یې نشو کولی، او «وقام المفطرون، فضربوا الأبنية» د خیمو او سیوریو په درولو سره، اوښانو ته یې اوبه ورکړې او د خپلو روژه نیوونکو وروڼو خدمت یې وکړ؛ کله چې نبي صلی الله علیه وسلم د هغوی کار او هغه خدمت ولید چې د لښکر لپاره یې وکړ، هغوی یې وهڅول، د هغوی غوره والی او د ثواب زیاتوالی یې بیان کړ او ویې ویل: «ذهب المفطرون اليوم بالأجر»."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "صحابه له نبي صلی الله علیه وسلم سره د هغه په یوه سفر کې وو، کېدای شي هغه د مکې د فتحې غزا وه؛ ځینو یې روژه نه وه نیولې او ځینو یې روژه نیولې وه، او نبي صلی الله علیه وسلم هر یو په خپل حال پرېښود.\n\nنو په یوه ګرمه ورځ کې ودرېدل چې د سفر له ستړیا او د غرمې له ګرمۍ ارام شي؛ کله چې په دې غرمه کې ودرېدل، روژه نیوونکي له ګرمۍ او تندې ولوېدل او کار یې نشو کولی، او «وقام المفطرون، فضربوا الأبنية» د خیمو او سیوریو په درولو سره، اوښانو ته یې اوبه ورکړې او د خپلو روژه نیوونکو وروڼو خدمت یې وکړ؛ کله چې نبي صلی الله علیه وسلم د هغوی کار او هغه خدمت ولید چې د لښکر لپاره یې وکړ، هغوی یې وهڅول، د هغوی غوره والی او د ثواب زیاتوالی یې بیان کړ او ویې ویل: «ذهب المفطرون اليوم بالأجر».",
+   "backSentences": [
+    "The Companions were with the Prophet, may Allah's peace and blessings be upon him, on one of his journeys, possibly the campaign of the Conquest of Makkah; some of them were not fasting and some of them were fasting, and the Prophet, may Allah's peace and blessings be upon him, approved each of them in his state.",
+    "They stopped on a hot day to rest from the toil of the journey and the heat of midday; when they stopped in this midday heat, those fasting collapsed from the heat and thirst and could not work, and «وقام المفطرون، فضربوا الأبنية» by setting up the tents and shelters, watered the camels and served their fasting brothers; when the Prophet, may Allah's peace and blessings be upon him, saw what they did and the service they gave the army, he encouraged them, made clear their merit and the increase of their reward, and said: «ذهب المفطرون اليوم بالأجر»."
+   ],
+   "backTranslation": "The Companions were with the Prophet, may Allah's peace and blessings be upon him, on one of his journeys, possibly the campaign of the Conquest of Makkah; some of them were not fasting and some of them were fasting, and the Prophet, may Allah's peace and blessings be upon him, approved each of them in his state. They stopped on a hot day to rest from the toil of the journey and the heat of midday; when they stopped in this midday heat, those fasting collapsed from the heat and thirst and could not work, and «وقام المفطرون، فضربوا الأبنية» by setting up the tents and shelters, watered the camels and served their fasting brothers; when the Prophet, may Allah's peace and blessings be upon him, saw what they did and the service they gave the army, he encouraged them, made clear their merit and the increase of their reward, and said: «ذهب المفطرون اليوم بالأجر».",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "وقام المفطرون، فضربوا الأبنية",
+    "ذهب المفطرون اليوم بالأجر"
+   ],
+   "keptMore": [
+    {
+     "ar": "وقام المفطرون، فضربوا الأبنية",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4439:benefits",
+   "hadith": "4439",
+   "field": "benefits",
+   "ar": [
+    "جواز الإفطار والصيام في السفر؛ لأن النبي -صلى الله عليه وسلم- أقر كلًّا على ما هو عليه.",
+    "ما كان عليه الصحابة -رضي الله عنهم- من رقة الحال في الدنيا، ومع ذلك لم تمنعهم رقة الحال من ارتكاب الصعاب في الجهاد في سبيل الله -تعالى-.",
+    "فضل خدمة الإخوان والأهل، وأنها من الدين ومن الرجولة التي سبقنا فيها صفوة هذه الأمة، خلافًا لفعل كثير من المترفعين المتكبرين.",
+    "أن الفطر في السفر أفضل لا سيما إذا اقترن بذلك مصلحة من التقوي على الأعداء ونحوه، فإن فائدة الصوم تلزم صاحبها، أما فائدة الإفطار في مثل ذلك اليوم فإنها تتعدى المفطر إلى غيره.",
+    "حث الإسلام على العمل وترك الكسل، فقد جعل للعامل نصيبًا كبيرًا من الأجر، وفضله على المنقطع للعبادة، وأين هذه من الناعقين الذين يرونه دِينا عائقا عن العمل والتقدم والرقي؟",
+    "أن التوقي من أسباب الضرر لا ينافي كمال التوكل على الله -تعالى-.",
+    "أن الثواب على الأعمال بحسب مصالحها.",
+    "مشروعية التشجيع على العمل الصالح والترغيب فيه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4439",
+   "sentences": [
+    "په سفر کې د روژې نه نیولو او نیولو جواز؛",
+    "ځکه چې نبي صلی الله علیه وسلم هر یو په خپل حال تایید کړ.",
+    "په دنیا کې د صحابه وو رضي الله عنهم د حال کمزوري، او سره له دې د حال کمزورۍ هغوی د الله تعالی په لاره کې په جهاد کې له سختیو نه منع نه کړل.",
+    "د وروڼو او کورنۍ د خدمت غوره والی، او دا چې دا د دین او د هغه سړیتوب برخه ده چې د دې امت غوره خلک پکې له موږ مخکې شوي، د ډېرو لوړځاني کوونکو او متکبرو د کړنو پر خلاف.",
+    "دا چې په سفر کې روژه نه نیول غوره ده، په ځانګړې توګه که له هغې سره داسې ګټه یوځای وي لکه پر دښمنانو د ځواک موندل؛ ځکه چې د روژې ګټه د روژه نیوونکي پورې محدوده ده، خو په داسې ورځ کې د روژې نه نیولو ګټه له هغه څخه نورو ته هم رسېږي.",
+    "اسلام پر کار هڅوي او د سستۍ پرېښودو ته بلنه ورکوي، ځکه چې کار کوونکي ته یې د ثواب لویه برخه ورکړې او هغه یې یوازې عبادت ته ځان ځانګړي کوونکي باندې غوره کړی؛ او دا له هغو چیغې وهونکو څومره لرې ده چې دا داسې دین ګڼي چې د کار، پرمختګ او ودې خنډ دی؟",
+    "دا چې د زیان له لاملونو ځان ساتل پر الله تعالی د بشپړ توکل خلاف نه دي.",
+    "دا چې پر عملونو ثواب د هغوی د ګټو له مخې دی.",
+    "پر نېک عمل د هڅونې او ترغیب مشروعیت."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "په سفر کې د روژې نه نیولو او نیولو جواز؛ ځکه چې نبي صلی الله علیه وسلم هر یو په خپل حال تایید کړ.",
+    "په دنیا کې د صحابه وو رضي الله عنهم د حال کمزوري، او سره له دې د حال کمزورۍ هغوی د الله تعالی په لاره کې په جهاد کې له سختیو نه منع نه کړل.",
+    "د وروڼو او کورنۍ د خدمت غوره والی، او دا چې دا د دین او د هغه سړیتوب برخه ده چې د دې امت غوره خلک پکې له موږ مخکې شوي، د ډېرو لوړځاني کوونکو او متکبرو د کړنو پر خلاف.",
+    "دا چې په سفر کې روژه نه نیول غوره ده، په ځانګړې توګه که له هغې سره داسې ګټه یوځای وي لکه پر دښمنانو د ځواک موندل؛ ځکه چې د روژې ګټه د روژه نیوونکي پورې محدوده ده، خو په داسې ورځ کې د روژې نه نیولو ګټه له هغه څخه نورو ته هم رسېږي.",
+    "اسلام پر کار هڅوي او د سستۍ پرېښودو ته بلنه ورکوي، ځکه چې کار کوونکي ته یې د ثواب لویه برخه ورکړې او هغه یې یوازې عبادت ته ځان ځانګړي کوونکي باندې غوره کړی؛ او دا له هغو چیغې وهونکو څومره لرې ده چې دا داسې دین ګڼي چې د کار، پرمختګ او ودې خنډ دی؟",
+    "دا چې د زیان له لاملونو ځان ساتل پر الله تعالی د بشپړ توکل خلاف نه دي.",
+    "دا چې پر عملونو ثواب د هغوی د ګټو له مخې دی.",
+    "پر نېک عمل د هڅونې او ترغیب مشروعیت."
+   ],
+   "backSentences": [
+    "The permissibility of not fasting and of fasting on a journey;",
+    "because the Prophet, may Allah's peace and blessings be upon him, approved each in the state he was in.",
+    "The poor condition in this world that the Companions, may Allah be pleased with them, were in; and yet their poor condition did not keep them from undertaking hardships in jihad in the path of Allah the Exalted.",
+    "The merit of serving brothers and family, and that it is part of the religion and of the manliness in which the best of this ummah preceded us, contrary to what many of the haughty and arrogant do.",
+    "That not fasting on a journey is better, especially if a benefit such as gaining strength against the enemies is joined to it, for the benefit of fasting stays with the one who fasts, while the benefit of not fasting on such a day goes beyond the one not fasting to others.",
+    "Islam urges work and leaving laziness, for it has given the worker a great share of reward and preferred him over the one who devotes himself only to worship; and how far is this from those who cry out that it is a religion that hinders work, progress and advancement?",
+    "That guarding against the causes of harm does not contradict perfect reliance on Allah the Exalted.",
+    "That the reward for deeds is according to their benefits.",
+    "That encouraging righteous deeds and urging them is prescribed."
+   ],
+   "backTranslation": "The permissibility of not fasting and of fasting on a journey; because the Prophet, may Allah's peace and blessings be upon him, approved each in the state he was in. The poor condition in this world that the Companions, may Allah be pleased with them, were in; and yet their poor condition did not keep them from undertaking hardships in jihad in the path of Allah the Exalted. The merit of serving brothers and family, and that it is part of the religion and of the manliness in which the best of this ummah preceded us, contrary to what many of the haughty and arrogant do. That not fasting on a journey is better, especially if a benefit such as gaining strength against the enemies is joined to it, for the benefit of fasting stays with the one who fasts, while the benefit of not fasting on such a day goes beyond the one not fasting to others. Islam urges work and leaving laziness, for it has given the worker a great share of reward and preferred him over the one who devotes himself only to worship; and how far is this from those who cry out that it is a religion that hinders work, progress and advancement? That guarding against the causes of harm does not contradict perfect reliance on Allah the Exalted. That the reward for deeds is according to their benefits. That encouraging righteous deeds and urging them is prescribed.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.dunya",
+    "s.ibadah",
+    "s.islam",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.siyam",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4448:sharh",
+   "hadith": "4448",
+   "field": "sharh",
+   "ar": "رميُ الجمار في يوم النحر وأيام التشريق عبادة جليلة، فيها معنى الخضوع لله تعالى، وامتثال أوامره والاقتداء بإبراهيم الخليل عليه الصلاة والسلام، وأول ما يبدأ به الحاج يوم النحر هو رمي الجمرة الكبرى لتكون فاتحة أعمال ذلك اليوم الجليلة، فيقف منها موقف النبي صلى الله عليه وسلم حيث الكعبة المشرفة عن يساره ومني عن يمينه واستقبلها ورماها بسبع حصيات يكبر مع كل واحدة كما وقف ابن مسعود رضي الله عنه هكذا وأخبر أن هذا هو مقام الذي أنزلت عليه سورة البقرة، صلى الله عليه وسلم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4448",
+   "sentences": [
+    "د قربانۍ په ورځ او د تشریق په ورځو کې د جمرو ویشتل یو لوی عبادت دی، چې پکې الله تعالی ته د عاجزۍ، د هغه د امرونو د منلو او د الله د دوست ابراهیم علیه السلام د پیروۍ معنا ده؛ او لومړی کار چې حاجي یې د قربانۍ په ورځ پیل کوي، د لویې جمرې ویشتل دي، تر څو د هغې ورځې د لویو کارونو پیل وي؛ نو هلته دریږي چېرته چې نبي صلی الله علیه وسلم درېدلی و، داسې چې درنه کعبه یې کیڼ لوري ته او منا یې ښي لوري ته وي، مخ یې ورته اړوي او په اوو کاڼو یې ولي، له هر یو سره تکبیر وايي، لکه څنګه چې ابن مسعود رضی الله عنه همداسې ودرېد او خبر یې ورکړ چې دا «مقام الذي أنزلت عليه سورة البقرة» دی، صلی الله علیه وسلم."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "د قربانۍ په ورځ او د تشریق په ورځو کې د جمرو ویشتل یو لوی عبادت دی، چې پکې الله تعالی ته د عاجزۍ، د هغه د امرونو د منلو او د الله د دوست ابراهیم علیه السلام د پیروۍ معنا ده؛ او لومړی کار چې حاجي یې د قربانۍ په ورځ پیل کوي، د لویې جمرې ویشتل دي، تر څو د هغې ورځې د لویو کارونو پیل وي؛ نو هلته دریږي چېرته چې نبي صلی الله علیه وسلم درېدلی و، داسې چې درنه کعبه یې کیڼ لوري ته او منا یې ښي لوري ته وي، مخ یې ورته اړوي او په اوو کاڼو یې ولي، له هر یو سره تکبیر وايي، لکه څنګه چې ابن مسعود رضی الله عنه همداسې ودرېد او خبر یې ورکړ چې دا «مقام الذي أنزلت عليه سورة البقرة» دی، صلی الله علیه وسلم.",
+   "backSentences": [
+    "Throwing the pebbles at the Jamrahs on the Day of Sacrifice and the days of Tashriq is a great act of worship, in which is the meaning of submission to Allah the Exalted, obeying His commands and following Ibrahim, the intimate friend of Allah, peace be upon him; the first thing the pilgrim begins with on the Day of Sacrifice is throwing at the great Jamrah, so that it is the opening of that day's great deeds; he stands where the Prophet, may Allah's peace and blessings be upon him, stood, with the honoured Ka'bah on his left and Mina on his right, facing it, and throws it with seven pebbles, saying the takbir with each one, as Ibn Mas'ud, may Allah be pleased with him, stood so and told that this is «مقام الذي أنزلت عليه سورة البقرة», may Allah's peace and blessings be upon him."
+   ],
+   "backTranslation": "Throwing the pebbles at the Jamrahs on the Day of Sacrifice and the days of Tashriq is a great act of worship, in which is the meaning of submission to Allah the Exalted, obeying His commands and following Ibrahim, the intimate friend of Allah, peace be upon him; the first thing the pilgrim begins with on the Day of Sacrifice is throwing at the great Jamrah, so that it is the opening of that day's great deeds; he stands where the Prophet, may Allah's peace and blessings be upon him, stood, with the honoured Ka'bah on his left and Mina on his right, facing it, and throws it with seven pebbles, saying the takbir with each one, as Ibn Mas'ud, may Allah be pleased with him, stood so and told that this is «مقام الذي أنزلت عليه سورة البقرة», may Allah's peace and blessings be upon him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "مقام الذي أنزلت عليه سورة البقرة"
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (on Ibrahim, sentence 1), given as the blessing formula «عليه السلام» of the glossary, not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4448:benefits",
+   "hadith": "4448",
+   "field": "benefits",
+   "ar": [
+    "مشروعية رمي جَمرَة العَقَبَة وحدها يوم النحر.",
+    "السُّنَّة في رمي جَمرَة العَقَبَة أن يستقبلها، بحيث تكون الكعبة عن يساره ومنى عن يمينه.",
+    "جواز رمي جَمَرَة العَقَبَة من أي مكان، سواء استقبلها، أو جعلها عن يمينه، أو عن يساره، أو من فوقها، أو من أسفلها، أو وسطها المهم أن تقع الجمار في الحوض.",
+    "يؤخذ من الحديث عدم مشروعية الوقوف للدعاء بعد رمي جمرة العقبة يوم النحر.",
+    "وجوب الرمي بسبع حصيات متعاقبات -واحدة بعد أخرى-.",
+    "شرع الرمي للتأسي به صلى الله عليه وسلم ، لا كما يعتقده العامة من رمي الشيطان.",
+    "تسمية هذه المواقف بـ\"الجمرات\" لا ما يقوله بعض الناس جهلا من تسميتها بـ\"الشيطان الكبير\" أو\" الشيطان الصغير\".",
+    "أن القرآن كلام الله منزل غير مخلوق.",
+    "جواز إضافة السورة إلى البقرة، خلافاً لمن منع ذلك.",
+    "ثبوت علو الله تعالى بذاته.",
+    "فضل ابن مسعود رضي الله عنه وحرصه على نشر السنة.",
+    "الحرص على مصاحبة ذوي العلم والفضل في سفر الحج."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4448",
+   "sentences": [
+    "د قربانۍ په ورځ یوازې د عقبې د جمرې د ویشتلو مشروعیت.",
+    "د عقبې د جمرې په ویشتلو کې سنت دا دی چې مخ ورته واړوي، داسې چې کعبه یې کیڼ لوري ته او منا یې ښي لوري ته وي.",
+    "له هر ځای څخه د عقبې د جمرې د ویشتلو جواز، که مخ ورته کړي، یا یې ښي یا کیڼ لوري ته کړي، یا یې له پاسه، له لاندې یا له منځه ولي؛ مهمه دا ده چې کاڼي په حوض کې ولوېږي.",
+    "له حدیث څخه اخیستل کېږي چې د قربانۍ په ورځ د عقبې د جمرې له ویشتلو وروسته د دعا لپاره درېدل مشروع نه دي.",
+    "په پرله پسې ډول د اوو کاڼو ویشتل واجب دي، یو له بل وروسته.",
+    "ویشتل د هغه صلی الله علیه وسلم د پیروۍ لپاره مشروع شوي، نه لکه څنګه چې عام خلک یې د شیطان ویشتل ګڼي.",
+    "د دې ځایونو نومول په \"جمرو\"، نه لکه څنګه چې ځینې خلک له ناپوهۍ یې \"لوی شیطان\" یا \"وړوکی شیطان\" بولي.",
+    "دا چې قرآن د الله کلام دی، نازل شوی، نه پیدا شوی.",
+    "د سورت په بقره نومولو جواز، د هغه چا پر خلاف چې دا یې منع کړي.",
+    "د الله تعالی د ذات د لوړوالي ثبوت.",
+    "د ابن مسعود رضی الله عنه غوره والی او د سنتو د خپرولو لپاره د هغه لېوالتیا.",
+    "د حج په سفر کې د علم او فضل له خاوندانو سره د ملګرتیا لېوالتیا."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "text": [
+    "د قربانۍ په ورځ یوازې د عقبې د جمرې د ویشتلو مشروعیت.",
+    "د عقبې د جمرې په ویشتلو کې سنت دا دی چې مخ ورته واړوي، داسې چې کعبه یې کیڼ لوري ته او منا یې ښي لوري ته وي.",
+    "له هر ځای څخه د عقبې د جمرې د ویشتلو جواز، که مخ ورته کړي، یا یې ښي یا کیڼ لوري ته کړي، یا یې له پاسه، له لاندې یا له منځه ولي؛ مهمه دا ده چې کاڼي په حوض کې ولوېږي.",
+    "له حدیث څخه اخیستل کېږي چې د قربانۍ په ورځ د عقبې د جمرې له ویشتلو وروسته د دعا لپاره درېدل مشروع نه دي.",
+    "په پرله پسې ډول د اوو کاڼو ویشتل واجب دي، یو له بل وروسته.",
+    "ویشتل د هغه صلی الله علیه وسلم د پیروۍ لپاره مشروع شوي، نه لکه څنګه چې عام خلک یې د شیطان ویشتل ګڼي.",
+    "د دې ځایونو نومول په \"جمرو\"، نه لکه څنګه چې ځینې خلک له ناپوهۍ یې \"لوی شیطان\" یا \"وړوکی شیطان\" بولي.",
+    "دا چې قرآن د الله کلام دی، نازل شوی، نه پیدا شوی.",
+    "د سورت په بقره نومولو جواز، د هغه چا پر خلاف چې دا یې منع کړي.",
+    "د الله تعالی د ذات د لوړوالي ثبوت.",
+    "د ابن مسعود رضی الله عنه غوره والی او د سنتو د خپرولو لپاره د هغه لېوالتیا.",
+    "د حج په سفر کې د علم او فضل له خاوندانو سره د ملګرتیا لېوالتیا."
+   ],
+   "backSentences": [
+    "That throwing at Jamrat al-'Aqabah alone on the Day of Sacrifice is prescribed.",
+    "The sunnah in throwing at Jamrat al-'Aqabah is to face it, so that the Ka'bah is on one's left and Mina on one's right.",
+    "The permissibility of throwing at Jamrat al-'Aqabah from any place, whether one faces it, or has it on one's right or left, or throws from above it, below it or its middle; what matters is that the pebbles fall in the basin.",
+    "It is taken from the hadith that standing for supplication after throwing at Jamrat al-'Aqabah on the Day of Sacrifice is not prescribed.",
+    "The obligation to throw seven pebbles in succession, one after another.",
+    "Throwing was prescribed to follow his example, may Allah's peace and blessings be upon him, not, as common people believe, to stone the devil.",
+    "Calling these places \"the Jamrahs\", not as some people say out of ignorance, calling them \"the big devil\" or \"the small devil\".",
+    "That the Quran is the speech of Allah, sent down, not created.",
+    "The permissibility of naming the surah after al-Baqarah, contrary to whoever forbade that.",
+    "The affirmation of the highness of Allah the Exalted Himself.",
+    "The merit of Ibn Mas'ud, may Allah be pleased with him, and his eagerness to spread the sunnah.",
+    "Eagerness to accompany people of knowledge and virtue on the journey of hajj."
+   ],
+   "backTranslation": "That throwing at Jamrat al-'Aqabah alone on the Day of Sacrifice is prescribed. The sunnah in throwing at Jamrat al-'Aqabah is to face it, so that the Ka'bah is on one's left and Mina on one's right. The permissibility of throwing at Jamrat al-'Aqabah from any place, whether one faces it, or has it on one's right or left, or throws from above it, below it or its middle; what matters is that the pebbles fall in the basin. It is taken from the hadith that standing for supplication after throwing at Jamrat al-'Aqabah on the Day of Sacrifice is not prescribed. The obligation to throw seven pebbles in succession, one after another. Throwing was prescribed to follow his example, may Allah's peace and blessings be upon him, not, as common people believe, to stone the devil. Calling these places \"the Jamrahs\", not as some people say out of ignorance, calling them \"the big devil\" or \"the small devil\". That the Quran is the speech of Allah, sent down, not created. The permissibility of naming the surah after al-Baqarah, contrary to whoever forbade that. The affirmation of the highness of Allah the Exalted Himself. The merit of Ibn Mas'ud, may Allah be pleased with him, and his eagerness to spread the sunnah. Eagerness to accompany people of knowledge and virtue on the journey of hajj.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.hajj",
+    "s.quran",
+    "s.ra",
+    "s.saw",
+    "s.shaytan",
+    "s.sunnah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4449:sharh",
+   "hadith": "4449",
+   "field": "sharh",
+   "ar": "نهى النبي صلى الله عليه وسلم عن صوم يوم الجمعة، إلا أن يُقرن به صوم يومٍ قبله أو بعده، أو يكون ضمن صوم معتاد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "نبي صلی الله علیه وسلم د جمعې د ورځې له روژې منع کړې، مګر دا چې ورسره د یوې ورځې روژه مخکې یا وروسته یوځای شي، یا د عادي روژې په ترځ کې وي."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي صلی الله علیه وسلم د جمعې د ورځې له روژې منع کړې، مګر دا چې ورسره د یوې ورځې روژه مخکې یا وروسته یوځای شي، یا د عادي روژې په ترځ کې وي.",
+   "backSentences": [
+    "The Prophet, may Allah's peace and blessings be upon him, forbade fasting on Friday, unless the fast of a day before it or after it is joined to it, or it falls within a habitual fast."
+   ],
+   "backTranslation": "The Prophet, may Allah's peace and blessings be upon him, forbade fasting on Friday, unless the fast of a day before it or after it is joined to it, or it falls within a habitual fast.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4449:benefits",
+   "hadith": "4449",
+   "field": "benefits",
+   "ar": [
+    "النهي عن صوم يوم الجمعة إلا أن يصوم يوما قبله أو يوما بعده.",
+    "حكمة التشريع الإسلامي ، حيث فُرق بين صوم يومي العيدين ويوم الجمعة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "د «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده» د روژې منع.",
+    "د اسلامي شریعت حکمت، چې د دواړو اخترونو د ورځو او د جمعې د ورځې د روژې ترمنځ یې توپیر کړی."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "د «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده» د روژې منع.",
+    "د اسلامي شریعت حکمت، چې د دواړو اخترونو د ورځو او د جمعې د ورځې د روژې ترمنځ یې توپیر کړی."
+   ],
+   "backSentences": [
+    "The prohibition of fasting «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده».",
+    "The wisdom of Islamic legislation, in that a distinction was made between fasting the two days of Eid and Friday."
+   ],
+   "backTranslation": "The prohibition of fasting «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده». The wisdom of Islamic legislation, in that a distinction was made between fasting the two days of Eid and Friday.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "يوم الجمعة إلا أن يصوم يوما قبله أو",
+    "يوما بعده"
+   ],
+   "keptMore": [
+    {
+     "ar": "يوما بعده",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
