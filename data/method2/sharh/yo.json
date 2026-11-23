@@ -21149,6 +21149,651 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4527:sharh",
+   "hadith": "4527",
+   "field": "sharh",
+   "ar": "نَهَى النبيُّ صلى الله عليه وسلم عن صيام يوم عيد الفطر وعيد الأضحى؛ فأما عيد الفطر فيوم الفطر من صيام شهر رمضان، وأما يوم عيد الأضحى فيوم الأكل من الأضاحي.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4527",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a kọ gbigba aawẹ ni ọjọ ọdun itunu aawẹ ati ọjọ ọdun ileya;",
+    "ni ti ọdun itunu aawẹ, oun ni ọjọ ti a maa n tu aawẹ oṣu Ramadan, ni ti ọjọ ọdun ileya, oun ni ọjọ jijẹ ninu awọn ẹran ileya."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a kọ gbigba aawẹ ni ọjọ ọdun itunu aawẹ ati ọjọ ọdun ileya; ni ti ọdun itunu aawẹ, oun ni ọjọ ti a maa n tu aawẹ oṣu Ramadan, ni ti ọjọ ọdun ileya, oun ni ọjọ jijẹ ninu awọn ẹran ileya.",
+   "backSentences": [
+    "The Prophet, may Allah's mercy and honour be upon him, forbade fasting on the day of the festival of breaking the fast and on the day of the festival of sacrifice;",
+    "as for the festival of breaking the fast, it is the day on which the fast of the month of Ramadan is broken, and as for the day of the festival of sacrifice, it is the day of eating from the sacrificial animals."
+   ],
+   "backTranslation": "The Prophet, may Allah's mercy and honour be upon him, forbade fasting on the day of the festival of breaking the fast and on the day of the festival of sacrifice; as for the festival of breaking the fast, it is the day on which the fast of the month of Ramadan is broken, and as for the day of the festival of sacrifice, it is the day of eating from the sacrificial animals.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4527:benefits",
+   "hadith": "4527",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يَوْمَيْ عيد الفطر والأضحى وأيام التشريق؛ لأنها تابعة ليوم الأضحى إلا مَن لم يجدِ الهديَ فيجوز له صيام أيام التشريق.",
+    "قال ابن حجر: قيل: وفائدة وصف اليومين الإشارة إلى العلة في وجوب فطرهما، وهو الفَصْل من الصوم، وإظهار تمامه وحده بفطر ما بعده، والآخر لأجل النسك المتقرب بذبحه ليؤكل منه.",
+    "يستحب للخطيب أن يذكر في خطبته ما يتعلق بوقته من الأحكام ويتحرى المناسبات.",
+    "مشروعية الأكل من النُّسك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4527",
+   "sentences": [
+    "Eewọ gbigba aawẹ ni ọjọ mejeeji ọdun itunu aawẹ ati ọdun ileya, ati awọn ọjọ Tashriq;",
+    "nitori pe wọn tẹle ọjọ ọdun ileya, ayafi ẹni ti ko ri ẹran hadyu, o lẹtọọ fun un lati gba aawẹ ni awọn ọjọ Tashriq.",
+    "Ibnu Hajar sọ pe: wọn sọ pe: anfaani bi a ṣe ṣe iroyin ọjọ mejeeji naa ni lati tọka si idi ti o fi jẹ dandan lati ma gba aawẹ ninu wọn, iyẹn ni yiya aawẹ sọtọ, ati fifi pipe rẹ nikan han nipa ṣiṣai gba aawẹ ni ọjọ ti o tẹle e; ekeji si jẹ nitori ẹran ileya ti a fi n sunmọ Ọlọhun nipa didu u, ki a le jẹ ninu rẹ.",
+    "O jẹ ohun ti a fẹran fun ẹni ti n ṣe khutbah lati mẹnuba ninu khutbah rẹ awọn idajọ ti o jẹ mọ asiko rẹ, ki o si maa wa ohun ti o ba awọn asiko mu.",
+    "Pe jijẹ ninu ẹran ileya jẹ ofin ẹsin."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Eewọ gbigba aawẹ ni ọjọ mejeeji ọdun itunu aawẹ ati ọdun ileya, ati awọn ọjọ Tashriq; nitori pe wọn tẹle ọjọ ọdun ileya, ayafi ẹni ti ko ri ẹran hadyu, o lẹtọọ fun un lati gba aawẹ ni awọn ọjọ Tashriq.",
+    "Ibnu Hajar sọ pe: wọn sọ pe: anfaani bi a ṣe ṣe iroyin ọjọ mejeeji naa ni lati tọka si idi ti o fi jẹ dandan lati ma gba aawẹ ninu wọn, iyẹn ni yiya aawẹ sọtọ, ati fifi pipe rẹ nikan han nipa ṣiṣai gba aawẹ ni ọjọ ti o tẹle e; ekeji si jẹ nitori ẹran ileya ti a fi n sunmọ Ọlọhun nipa didu u, ki a le jẹ ninu rẹ.",
+    "O jẹ ohun ti a fẹran fun ẹni ti n ṣe khutbah lati mẹnuba ninu khutbah rẹ awọn idajọ ti o jẹ mọ asiko rẹ, ki o si maa wa ohun ti o ba awọn asiko mu.",
+    "Pe jijẹ ninu ẹran ileya jẹ ofin ẹsin."
+   ],
+   "backSentences": [
+    "The prohibition of fasting on the two days of the festival of breaking the fast and the festival of sacrifice, and the days of Tashriq;",
+    "because they follow the day of the festival of sacrifice, except the one who does not find a sacrificial animal (hady): it is allowed for him to fast on the days of Tashriq.",
+    "Ibn Hajar said: it was said: the benefit of the way the two days are described is to point to the reason why not fasting on them is obligatory, which is setting the fast apart, and showing that it alone is complete by not fasting on the day that follows it; and the other is because of the sacrificial animal by which one draws near to Allah by slaughtering it, so that one may eat from it.",
+    "It is recommended for the one giving the sermon to mention in his sermon the rulings that relate to its time, and to look for what suits the occasions.",
+    "That eating from the sacrificial animal is part of the Shari'ah."
+   ],
+   "backTranslation": "The prohibition of fasting on the two days of the festival of breaking the fast and the festival of sacrifice, and the days of Tashriq; because they follow the day of the festival of sacrifice, except the one who does not find a sacrificial animal (hady): it is allowed for him to fast on the days of Tashriq. Ibn Hajar said: it was said: the benefit of the way the two days are described is to point to the reason why not fasting on them is obligatory, which is setting the fast apart, and showing that it alone is complete by not fasting on the day that follows it; and the other is because of the sacrificial animal by which one draws near to Allah by slaughtering it, so that one may eat from it. It is recommended for the one giving the sermon to mention in his sermon the rulings that relate to its time, and to look for what suits the occasions. That eating from the sacrificial animal is part of the Shari'ah.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4528:sharh",
+   "hadith": "4528",
+   "field": "sharh",
+   "ar": "تحاور عبدالله بن عباس وَالْمِسْوَرِ بْنِ مَخْرَمَةَ رضي الله عنهم في الغُسل للمُحرم هل يغسل المحرم رأسه أم لا وموضع الشبهة فيه أنه لو حرك شعر رأسه لأمكن أن يكون متسبباً في سقوط بعض الشعر، فأرسلا عبدالله بن حنين إلى أبي أيوب رضي الله عنه ، فوجده يغتسل، فقال له أرسلني إليك ابن عباس يسألك كيف كان رسول الله -عليه الصلاة والسلام- يغتسل، فقال للذي يصب عليه الماء: اصبُبْ. بعد أن طأطأ الثوب الذي يستره، حتى بدا رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا رأيت رسول الله صلى الله عليه وسلم يفعل.\nفلما جاء الرسول وأخبرهما بتصويب ما رآه عبد الله بن عباس -وكانوا يطلبون الحق-، رجع الْمِسْوَرُ رضي الله عنه ، واعترف بالفضل لصاحبه، فقال: لا أُمَارِيكَ أبداً.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4528",
+   "sentences": [
+    "Abdullah ọmọ Abbas ati al-Miswar ọmọ Makhramah, Ọlọhun yọnu si wọn, jiroro nipa iwẹ ẹni ti o wa ninu ihram: ṣe ẹni ti o wa ninu ihram yoo fọ ori rẹ abi ko ni fọ ọ; ibi iyemeji naa ni pe ti o ba mi irun ori rẹ, o le jẹ okunfa jijabọ apa kan ninu irun naa; nitori naa wọn ran Abdullah ọmọ Hunayn si Abu Ayyub, Ọlọhun yọnu si i, o ba a ti o n wẹ, Abdullah ọmọ Hunayn si sọ fun un pe: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله» ki ikẹ ati ọla Ọlọhun maa ba a ṣe maa n wẹ; lẹyin naa Abu Ayyub sọ fun ẹni ti o n da omi le e lori pe: «اصبُبْ».",
+    "Lẹyin ti Abu Ayyub sọ aṣọ ti o fi bo ara rẹ kalẹ, titi ti o fi han: «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل».",
+    "Nigba ti ẹni ti wọn ran de, ti o si fun awọn mejeeji niroyin pe ohun ti Abdullah ọmọ Abbas ri ni o tọ -wọn si jẹ ẹni ti n wa ododo-, al-Miswar, Ọlọhun yọnu si i, pada, o si jẹwọ ọla ẹgbẹ rẹ, o si sọ pe: «لا أُمَارِيكَ أبداً»."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "Abdullah ọmọ Abbas ati al-Miswar ọmọ Makhramah, Ọlọhun yọnu si wọn, jiroro nipa iwẹ ẹni ti o wa ninu ihram: ṣe ẹni ti o wa ninu ihram yoo fọ ori rẹ abi ko ni fọ ọ; ibi iyemeji naa ni pe ti o ba mi irun ori rẹ, o le jẹ okunfa jijabọ apa kan ninu irun naa; nitori naa wọn ran Abdullah ọmọ Hunayn si Abu Ayyub, Ọlọhun yọnu si i, o ba a ti o n wẹ, Abdullah ọmọ Hunayn si sọ fun un pe: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله» ki ikẹ ati ọla Ọlọhun maa ba a ṣe maa n wẹ; lẹyin naa Abu Ayyub sọ fun ẹni ti o n da omi le e lori pe: «اصبُبْ». Lẹyin ti Abu Ayyub sọ aṣọ ti o fi bo ara rẹ kalẹ, titi ti o fi han: «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل».\n\nNigba ti ẹni ti wọn ran de, ti o si fun awọn mejeeji niroyin pe ohun ti Abdullah ọmọ Abbas ri ni o tọ -wọn si jẹ ẹni ti n wa ododo-, al-Miswar, Ọlọhun yọnu si i, pada, o si jẹwọ ọla ẹgbẹ rẹ, o si sọ pe: «لا أُمَارِيكَ أبداً».",
+   "backSentences": [
+    "Abdullah ibn Abbas and al-Miswar ibn Makhramah, may Allah be pleased with them, discussed the bath of the one in ihram: does the one in ihram wash his head or not; the point of doubt is that if he moved the hair of his head he might cause some hair to fall; so they sent Abdullah ibn Hunayn to Abu Ayyub, may Allah be pleased with him; he found him bathing, and Abdullah ibn Hunayn said to him: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله», may Allah's mercy and honour be upon him, used to bathe; then Abu Ayyub said to the one pouring water on him: «اصبُبْ».",
+    "After Abu Ayyub lowered the cloth that screened him, until there appeared: «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل».",
+    "When the one sent came and told the two of them that what Abdullah ibn Abbas held was right -and they were seeking the truth-, al-Miswar, may Allah be pleased with him, turned back, acknowledged the merit of his companion, and said: «لا أُمَارِيكَ أبداً»."
+   ],
+   "backTranslation": "Abdullah ibn Abbas and al-Miswar ibn Makhramah, may Allah be pleased with them, discussed the bath of the one in ihram: does the one in ihram wash his head or not; the point of doubt is that if he moved the hair of his head he might cause some hair to fall; so they sent Abdullah ibn Hunayn to Abu Ayyub, may Allah be pleased with him; he found him bathing, and Abdullah ibn Hunayn said to him: «أرسلني إليك ابن عباس يسألك كيف كان رسول الله», may Allah's mercy and honour be upon him, used to bathe; then Abu Ayyub said to the one pouring water on him: «اصبُبْ». After Abu Ayyub lowered the cloth that screened him, until there appeared: «رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا» «رأيت رسول الله صلى الله عليه وسلم يفعل». When the one sent came and told the two of them that what Abdullah ibn Abbas held was right -and they were seeking the truth-, al-Miswar, may Allah be pleased with him, turned back, acknowledged the merit of his companion, and said: «لا أُمَارِيكَ أبداً».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah"
+   ],
+   "keptArabic": [
+    "أرسلني إليك ابن عباس يسألك كيف كان رسول الله",
+    "اصبُبْ",
+    "رأسه، ثم حرك رأسه بيديه، فأقبل بهما وأدبر، ثم قال: هكذا",
+    "رأيت رسول الله صلى الله عليه وسلم يفعل",
+    "لا أُمَارِيكَ أبداً"
+   ],
+   "keptMore": [
+    {
+     "ar": "اصبُبْ",
+     "why": "speech"
+    },
+    {
+     "ar": "رأيت رسول الله صلى الله عليه وسلم يفعل",
+     "why": "speech"
+    },
+    {
+     "ar": "لا أُمَارِيكَ أبداً",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is in the formula «عليه الصلاة والسلام» (sentence 1), given as the blessing formula «ki ikẹ ati ọla Ọlọhun maa ba a», not the prayer",
+    "s.rasul": "«الرسول» in sentence 3 is the messenger the two Companions sent (Abdullah ibn Hunayn), not the Messenger of Allah: given as «ẹni ti wọn ran» (the one sent)"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4528:benefits",
+   "hadith": "4528",
+   "field": "benefits",
+   "ar": [
+    "جواز غسل المحرم رأسه، وتحريكه بيديه.",
+    "جواز إمرار اليد على شعر الرأس بالغسل إذا لم ينتف شعراً، ويسقطه.",
+    "جواز المناظرة في المسائل الشرعية لإظهار الحق.",
+    "قبول خبر الواحد في المسائل الدينية، وأن العمل به سائغ شائع عند الصحابة.",
+    "الرجوع إلى النصوص الشرعية عند الاختلاف، وترك الاجتهاد والقياس عندها.",
+    "جواز توكيل الثقة في السؤال عن العلم وقبول خبره فيه.",
+    "عِلم ابن عباس السابق بالحكم الشرعي ولهذا جاء السؤال: كيف كان يغسل رأسه ولم يَقُل: هل كان يغسل رأسه.",
+    "جواز إلقاء السلام على المتطهر في وضوء أو غسل، ومحادثته عند الحاجة.",
+    "جواز الاغتسال أمام الناس، إذا كان مستور العورة.",
+    "استحباب التستر وقت الغسل، فإن خاف من ينظر إليه وجب الستر.",
+    "جواز الاستعانة في الطهارة بالغير.",
+    "أن الأولى تسمية الرجل نفسه لمن قال له من أنت؟",
+    "سلوك طريق التعليم بالفعل؛ لأنه أقرب للفهم وأرسخ في الذهن.",
+    "الاعتراف للفاضل بفضله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4528",
+   "sentences": [
+    "Ẹtọ ẹni ti o wa ninu ihram lati fọ ori rẹ ati lati fi ọwọ rẹ mejeeji mi i.",
+    "Ẹtọ lati fi ọwọ kọja lori irun ori nigba iwẹ, niwọn igba ti ko ba fa irun tu, ti ko si mu u jabọ.",
+    "Ẹtọ ijiroro ninu awọn ọrọ ofin ẹsin lati fi ododo han.",
+    "Gbigba iroyin ẹnikan ṣoṣo ninu awọn ọrọ ẹsin, ati pe ṣiṣe iṣẹ pẹlu rẹ jẹ itẹwọgba ti o tan kalẹ laarin awọn Saabe.",
+    "Pipada si awọn ẹri ofin ẹsin nigba iyapa, ati fifi ijtihad ati qiyas silẹ nigba ti awọn ẹri naa ba wa.",
+    "Ẹtọ yiyan ẹni ti a gbẹkẹle lati beere nipa imọ, ati gbigba iroyin rẹ nipa rẹ.",
+    "Imọ Ibnu Abbas ti o ṣaaju nipa idajọ ofin ẹsin; nitori idi eyi ni ibeere fi wa bayii: «كيف كان يغسل رأسه», ko si sọ pe: ṣe o maa n «يغسل رأسه»?",
+    "Ẹtọ salamọ si ẹni ti n ṣe imọra ninu aluwala tabi iwẹ, ati bibá a sọrọ nigba ti bukaata ba wa.",
+    "Ẹtọ wiwẹ niwaju awọn eniyan, ti ihoho rẹ ba ti bo.",
+    "Ohun ti a fẹran ni fifi nnkan bo ara ni asiko iwẹ, ti o ba si bẹru pe ẹnikan yoo wo oun, fifi bo ara di dandan.",
+    "Ẹtọ wiwa iranlọwọ ẹlomiran ninu imọra.",
+    "Pe ohun ti o dara ju ni ki ọkunrin sọ orukọ ara rẹ fun ẹni ti o ba sọ fun un pe: ta ni ọ?",
+    "Titẹle ọna kikọni pẹlu iṣe;",
+    "nitori pe o sunmọ oye ju, o si fidi mulẹ ninu ọkan ju.",
+    "Jijẹwọ ọla fun ẹni ti o ni ọla."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14
+   ],
+   "text": [
+    "Ẹtọ ẹni ti o wa ninu ihram lati fọ ori rẹ ati lati fi ọwọ rẹ mejeeji mi i.",
+    "Ẹtọ lati fi ọwọ kọja lori irun ori nigba iwẹ, niwọn igba ti ko ba fa irun tu, ti ko si mu u jabọ.",
+    "Ẹtọ ijiroro ninu awọn ọrọ ofin ẹsin lati fi ododo han.",
+    "Gbigba iroyin ẹnikan ṣoṣo ninu awọn ọrọ ẹsin, ati pe ṣiṣe iṣẹ pẹlu rẹ jẹ itẹwọgba ti o tan kalẹ laarin awọn Saabe.",
+    "Pipada si awọn ẹri ofin ẹsin nigba iyapa, ati fifi ijtihad ati qiyas silẹ nigba ti awọn ẹri naa ba wa.",
+    "Ẹtọ yiyan ẹni ti a gbẹkẹle lati beere nipa imọ, ati gbigba iroyin rẹ nipa rẹ.",
+    "Imọ Ibnu Abbas ti o ṣaaju nipa idajọ ofin ẹsin; nitori idi eyi ni ibeere fi wa bayii: «كيف كان يغسل رأسه», ko si sọ pe: ṣe o maa n «يغسل رأسه»?",
+    "Ẹtọ salamọ si ẹni ti n ṣe imọra ninu aluwala tabi iwẹ, ati bibá a sọrọ nigba ti bukaata ba wa.",
+    "Ẹtọ wiwẹ niwaju awọn eniyan, ti ihoho rẹ ba ti bo.",
+    "Ohun ti a fẹran ni fifi nnkan bo ara ni asiko iwẹ, ti o ba si bẹru pe ẹnikan yoo wo oun, fifi bo ara di dandan.",
+    "Ẹtọ wiwa iranlọwọ ẹlomiran ninu imọra.",
+    "Pe ohun ti o dara ju ni ki ọkunrin sọ orukọ ara rẹ fun ẹni ti o ba sọ fun un pe: ta ni ọ?",
+    "Titẹle ọna kikọni pẹlu iṣe; nitori pe o sunmọ oye ju, o si fidi mulẹ ninu ọkan ju.",
+    "Jijẹwọ ọla fun ẹni ti o ni ọla."
+   ],
+   "backSentences": [
+    "The permissibility of the one in ihram washing his head and moving it with his hands.",
+    "The permissibility of passing the hand over the hair of the head in washing, as long as it does not pluck out hair and make it fall.",
+    "The permissibility of debate in matters of the Shari'ah to make the truth appear.",
+    "Accepting the report of one person in religious matters, and that acting on it was accepted and widespread among the Companions.",
+    "Returning to the texts of the Shari'ah at disagreement, and leaving ijtihad and analogy when they are there.",
+    "The permissibility of appointing a trustworthy person to ask about knowledge, and of accepting his report in it.",
+    "Ibn Abbas's prior knowledge of the ruling of the Shari'ah; for that reason the question came as «كيف كان يغسل رأسه», and he did not say: was he «يغسل رأسه»?",
+    "The permissibility of greeting one who is purifying himself in ablution or bathing, and of speaking with him when needed.",
+    "The permissibility of bathing in front of people, if the private parts are covered.",
+    "It is recommended to screen oneself at the time of bathing, and if he fears someone will look at him, screening becomes obligatory.",
+    "The permissibility of seeking another's help in purification.",
+    "That it is better for a man to say his name to one who says to him: who are you?",
+    "Following the way of teaching by action;",
+    "because it is nearer to understanding and firmer in the mind.",
+    "Acknowledging the merit of the one who has merit."
+   ],
+   "backTranslation": "The permissibility of the one in ihram washing his head and moving it with his hands. The permissibility of passing the hand over the hair of the head in washing, as long as it does not pluck out hair and make it fall. The permissibility of debate in matters of the Shari'ah to make the truth appear. Accepting the report of one person in religious matters, and that acting on it was accepted and widespread among the Companions. Returning to the texts of the Shari'ah at disagreement, and leaving ijtihad and analogy when they are there. The permissibility of appointing a trustworthy person to ask about knowledge, and of accepting his report in it. Ibn Abbas's prior knowledge of the ruling of the Shari'ah; for that reason the question came as «كيف كان يغسل رأسه», and he did not say: was he «يغسل رأسه»? The permissibility of greeting one who is purifying himself in ablution or bathing, and of speaking with him when needed. The permissibility of bathing in front of people, if the private parts are covered. It is recommended to screen oneself at the time of bathing, and if he fears someone will look at him, screening becomes obligatory. The permissibility of seeking another's help in purification. That it is better for a man to say his name to one who says to him: who are you? Following the way of teaching by action; because it is nearer to understanding and firmer in the mind. Acknowledging the merit of the one who has merit.",
+   "glossaryTerms": [
+    "s.sahabah"
+   ],
+   "keptArabic": [
+    "كيف كان يغسل رأسه",
+    "يغسل رأسه"
+   ],
+   "keptMore": [
+    {
+     "ar": "كيف كان يغسل رأسه",
+     "why": "sentence"
+    },
+    {
+     "ar": "يغسل رأسه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4531:sharh",
+   "hadith": "4531",
+   "field": "sharh",
+   "ar": "وقع في هذا الحديث روايتان، والظاهر من السياق، أنهما واقعتان لا واقعة واحدة.\nفالأولى: - أن رجلاً جاء إلى النبي صلى الله عليه وسلم فأخبره أن أمه ماتت وعليها صوم شهر فهل يقضيه عنها.\nوالرواية الثانية: أن امرأة جاءت إليه صلى الله عليه وسلم فأخبرته أن أمها ماتت وعليها صوم نَذَرَ: فهل تصوم عنها؟\nفأفتاهما جميعًا بقضاء ما على والديهما من الصوم، ثم ضرب لهما مثلاً يُقرب لهما المعنى، ويزيد في التوضيح.\nوهو: أنه لو كان على والديهما دَيْنٌ لآدمي، فهل يقضيانه عنهما؟ فقالا: نعم.\nفأخبرهما : أن هذا الصوم دَيْنٌ لله على أبويهما، فإذا كان دَيْنُ الآدمي يُقضى، فدَيْنُ الله أحق بالقضاء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "Iroyin meji lo wa ninu hadiisi yii, ohun ti o si han lati inu ọrọ naa ni pe iṣẹlẹ meji ni wọn, kii ṣe iṣẹlẹ kan.",
+    "Akọkọ: ọkunrin kan wa ba Anabi ki ikẹ ati ọla Ọlọhun maa ba a, o si fun un niroyin pe iya oun «ماتت وعليها صوم شهر»: ṣe ki oun san an pada fun un.",
+    "Iroyin keji: obinrin kan wa ba a ki ikẹ ati ọla Ọlọhun maa ba a, o si fun un niroyin pe iya oun «ماتت وعليها صوم نَذَرَ»: ṣe ki oun gba aawẹ fun un?",
+    "Anabi si fun awọn mejeeji ni idajọ lati san aawẹ ti o wa lọrun awọn obi wọn pada, lẹyin naa o fi apejuwe kan lelẹ fun wọn ti o mu itumọ sunmọ wọn, ti o si fi kun alaye.",
+    "Oun ni pe: ti o ba jẹ pe gbese ẹda eniyan wa lọrun awọn obi wọn, ṣe wọn yoo san an fun wọn?",
+    "Ọkunrin naa ati obinrin naa sọ pe: Bẹẹni.",
+    "Anabi si fun wọn niroyin pe aawẹ yii jẹ gbese Ọlọhun lọrun awọn obi wọn; nitori naa ti wọn ba n san gbese ẹda eniyan, «فدَيْنُ الله أحق» lati san."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "text": "Iroyin meji lo wa ninu hadiisi yii, ohun ti o si han lati inu ọrọ naa ni pe iṣẹlẹ meji ni wọn, kii ṣe iṣẹlẹ kan.\n\nAkọkọ: ọkunrin kan wa ba Anabi ki ikẹ ati ọla Ọlọhun maa ba a, o si fun un niroyin pe iya oun «ماتت وعليها صوم شهر»: ṣe ki oun san an pada fun un.\n\nIroyin keji: obinrin kan wa ba a ki ikẹ ati ọla Ọlọhun maa ba a, o si fun un niroyin pe iya oun «ماتت وعليها صوم نَذَرَ»: ṣe ki oun gba aawẹ fun un?\n\nAnabi si fun awọn mejeeji ni idajọ lati san aawẹ ti o wa lọrun awọn obi wọn pada, lẹyin naa o fi apejuwe kan lelẹ fun wọn ti o mu itumọ sunmọ wọn, ti o si fi kun alaye.\n\nOun ni pe: ti o ba jẹ pe gbese ẹda eniyan wa lọrun awọn obi wọn, ṣe wọn yoo san an fun wọn? Ọkunrin naa ati obinrin naa sọ pe: Bẹẹni.\n\nAnabi si fun wọn niroyin pe aawẹ yii jẹ gbese Ọlọhun lọrun awọn obi wọn; nitori naa ti wọn ba n san gbese ẹda eniyan, «فدَيْنُ الله أحق» lati san.",
+   "backSentences": [
+    "In this hadith there are two narrations, and what appears from the context is that they are two incidents, not one incident.",
+    "The first: a man came to the Prophet (may Allah's mercy and honour be upon him) and told him that his mother «ماتت وعليها صوم شهر»: should he make it up for her.",
+    "The second narration: a woman came to him (may Allah's mercy and honour be upon him) and told him that her mother «ماتت وعليها صوم نَذَرَ»: should she fast for her?",
+    "He gave both of them the ruling to make up the fasting their parents owed, then gave them an example that brings the meaning near to them and adds to the clarity.",
+    "It is: if their parents owed a debt to a human being, would they pay it for them?",
+    "The man and the woman said: Yes.",
+    "He told them that this fast is a debt owed to Allah by their parents; so if the debt of a human being is paid, «فدَيْنُ الله أحق» to be paid."
+   ],
+   "backTranslation": "In this hadith there are two narrations, and what appears from the context is that they are two incidents, not one incident. The first: a man came to the Prophet (may Allah's mercy and honour be upon him) and told him that his mother «ماتت وعليها صوم شهر»: should he make it up for her. The second narration: a woman came to him (may Allah's mercy and honour be upon him) and told him that her mother «ماتت وعليها صوم نَذَرَ»: should she fast for her? He gave both of them the ruling to make up the fasting their parents owed, then gave them an example that brings the meaning near to them and adds to the clarity. It is: if their parents owed a debt to a human being, would they pay it for them? The man and the woman said: Yes. He told them that this fast is a debt owed to Allah by their parents; so if the debt of a human being is paid, «فدَيْنُ الله أحق» to be paid.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "ماتت وعليها صوم شهر",
+    "ماتت وعليها صوم نَذَرَ",
+    "فدَيْنُ الله أحق"
+   ],
+   "keptMore": [
+    {
+     "ar": "ماتت وعليها صوم شهر",
+     "why": "speech"
+    },
+    {
+     "ar": "ماتت وعليها صوم نَذَرَ",
+     "why": "speech"
+    },
+    {
+     "ar": "فدَيْنُ الله أحق",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4531:benefits",
+   "hadith": "4531",
+   "field": "benefits",
+   "ar": [
+    "يؤخذ من الرواية الأولى: قضاء الصوم عن الميت، سواء أكان نَذْرًا، أم واجبًا بأصل الشرع.",
+    "الرواية الثانية: تدل على قضاء الصيام الْمَنْذُورِ عن الميت.",
+    "حسن تعليم النبي -صلى الله عليه وسلم-.",
+    "أن من حسن التعليم ضرب الأمثال المحسوسة التي يعقل بها المعنى وتنجلي بها الأحكام.",
+    "أن القياس دليل شرعي تثبت به الأحكام.",
+    "أنه إذا جاز  قضاء دينِ الآدمي الميت، فدين الله -تعالى- أولى بالقضاء.",
+    "تقديم الزكاة وحقوق الله المالية، إذا تزاحمت حقوقه وحقوق الآدميين في تركة المتوفى.",
+    "حرص الصحابة -رضي الله عنهم- على العلم؛ ليعبدوا الله على بصيرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "A mu lati inu iroyin akọkọ: sisan aawẹ pada fun oku, yala o jẹ ẹjẹ tabi o jẹ dandan nipasẹ ipilẹ ofin ẹsin.",
+    "Iroyin keji tọka si sisan aawẹ ẹjẹ pada fun oku.",
+    "Ẹwa ikọni Anabi ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Pe ara ẹwa ikọni ni fifi awọn apejuwe ti a le fi oju ri tabi fi ọwọ kan lelẹ, eyi ti a fi n ni oye itumọ, ti awọn idajọ si n fi han kedere.",
+    "Pe qiyas jẹ ẹri ofin ẹsin ti a fi n fi idi awọn idajọ mulẹ.",
+    "Pe ti o ba lẹtọọ lati san gbese ẹda eniyan ti o ku, gbese Ọlọhun ti ọla Rẹ ga ni ẹtọ ju lati san.",
+    "Fifi saka ati awọn ẹtọ Ọlọhun ti o jẹ ti owo ṣaaju, ti awọn ẹtọ Rẹ ati awọn ẹtọ ẹda eniyan ba figagbaga ninu ogun oku.",
+    "Bi awọn Saabe, Ọlọhun yọnu si wọn, ṣe nifẹ si imọ;",
+    "ki wọn le jọsin fun Ọlọhun pẹlu oye ti o daju."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "A mu lati inu iroyin akọkọ: sisan aawẹ pada fun oku, yala o jẹ ẹjẹ tabi o jẹ dandan nipasẹ ipilẹ ofin ẹsin.",
+    "Iroyin keji tọka si sisan aawẹ ẹjẹ pada fun oku.",
+    "Ẹwa ikọni Anabi ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Pe ara ẹwa ikọni ni fifi awọn apejuwe ti a le fi oju ri tabi fi ọwọ kan lelẹ, eyi ti a fi n ni oye itumọ, ti awọn idajọ si n fi han kedere.",
+    "Pe qiyas jẹ ẹri ofin ẹsin ti a fi n fi idi awọn idajọ mulẹ.",
+    "Pe ti o ba lẹtọọ lati san gbese ẹda eniyan ti o ku, gbese Ọlọhun ti ọla Rẹ ga ni ẹtọ ju lati san.",
+    "Fifi saka ati awọn ẹtọ Ọlọhun ti o jẹ ti owo ṣaaju, ti awọn ẹtọ Rẹ ati awọn ẹtọ ẹda eniyan ba figagbaga ninu ogun oku.",
+    "Bi awọn Saabe, Ọlọhun yọnu si wọn, ṣe nifẹ si imọ; ki wọn le jọsin fun Ọlọhun pẹlu oye ti o daju."
+   ],
+   "backSentences": [
+    "From the first narration is taken: making up the fast for the dead person, whether it was a vow or obligatory by the basic Shari'ah.",
+    "The second narration shows making up the vowed fast for the dead person.",
+    "The good teaching of the Prophet (may Allah's mercy and honour be upon him).",
+    "That part of good teaching is giving tangible examples by which the meaning is understood and the rulings become clear.",
+    "That analogy is a Shari'ah proof by which rulings are established.",
+    "That if paying the debt of a dead human being is allowed, then the debt of Allah the Exalted is more deserving to be paid.",
+    "Giving precedence to zakah and the financial rights of Allah, when His rights and the rights of human beings compete in the estate of the deceased.",
+    "The eagerness of the Companions, may Allah be pleased with them, for knowledge;",
+    "so that they worship Allah with insight."
+   ],
+   "backTranslation": "From the first narration is taken: making up the fast for the dead person, whether it was a vow or obligatory by the basic Shari'ah. The second narration shows making up the vowed fast for the dead person. The good teaching of the Prophet (may Allah's mercy and honour be upon him). That part of good teaching is giving tangible examples by which the meaning is understood and the rulings become clear. That analogy is a Shari'ah proof by which rulings are established. That if paying the debt of a dead human being is allowed, then the debt of Allah the Exalted is more deserving to be paid. Giving precedence to zakah and the financial rights of Allah, when His rights and the rights of human beings compete in the estate of the deceased. The eagerness of the Companions, may Allah be pleased with them, for knowledge; so that they worship Allah with insight.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.siyam",
+    "s.taala",
+    "s.zakah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4532:sharh",
+   "hadith": "4532",
+   "field": "sharh",
+   "ar": "يخبر ابن عباس رضي الله عنهما أن النبي صلى الله عليه وسلم خطب الناس يوم عَرَفَة بعَرَفَات، فأباح لهم لبس الخُفَين في حال عدم وجود النَّعْلين، ولم يذكر قطعهما أسفل من الكَعْبَيْن، وأباح لهم لبس السراويل لمن لم يجد إزارا ولم يشترط شقه تخفيفاً من الشارع الحكيم سبحانه .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4532",
+   "sentences": [
+    "Ibnu Abbas, Ọlọhun yọnu si awọn mejeeji, n fun wa niroyin pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a ba awọn eniyan ṣe khutbah ni ọjọ Arafah ni Arafat, o si lẹtọọ fun wọn lati wọ khuff (bata alawọ ti o bo ẹsẹ) nigba ti wọn ko ba ri bata, ko si mẹnuba gige wọn ni isalẹ kokosẹ mejeeji, o si lẹtọọ fun ẹni ti ko ri izaar (aṣọ isalẹ ara) lati wọ ṣokoto, ko si ṣe e ni majẹmu lati la a, gẹgẹ bi imufuyẹ lati ọdọ Olofin ti o ni ọgbọn, mimọ ni fun Un."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ibnu Abbas, Ọlọhun yọnu si awọn mejeeji, n fun wa niroyin pe Anabi ki ikẹ ati ọla Ọlọhun maa ba a ba awọn eniyan ṣe khutbah ni ọjọ Arafah ni Arafat, o si lẹtọọ fun wọn lati wọ khuff (bata alawọ ti o bo ẹsẹ) nigba ti wọn ko ba ri bata, ko si mẹnuba gige wọn ni isalẹ kokosẹ mejeeji, o si lẹtọọ fun ẹni ti ko ri izaar (aṣọ isalẹ ara) lati wọ ṣokoto, ko si ṣe e ni majẹmu lati la a, gẹgẹ bi imufuyẹ lati ọdọ Olofin ti o ni ọgbọn, mimọ ni fun Un.",
+   "backSentences": [
+    "Ibn Abbas, may Allah be pleased with them both, tells that the Prophet (may Allah's mercy and honour be upon him) addressed the people on the day of Arafah at Arafat, and allowed them to wear leather socks (khuff) when sandals are not found, and did not mention cutting them below the ankles, and allowed the one who does not find a lower garment (izar) to wear trousers, and did not require splitting them, as a lightening from the Wise Lawgiver, glory be to Him."
+   ],
+   "backTranslation": "Ibn Abbas, may Allah be pleased with them both, tells that the Prophet (may Allah's mercy and honour be upon him) addressed the people on the day of Arafah at Arafat, and allowed them to wear leather socks (khuff) when sandals are not found, and did not mention cutting them below the ankles, and allowed the one who does not find a lower garment (izar) to wear trousers, and did not require splitting them, as a lightening from the Wise Lawgiver, glory be to Him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4532:benefits",
+   "hadith": "4532",
+   "field": "benefits",
+   "ar": [
+    "كمال نصح النبي -صلى الله عليه وسلم- وحرصه على إبلاغ الشريعة.",
+    "مشروعية الخطبة في عَرَفَة؛ لتعليم الناس مناسكهم ولبيان قواعد الإسلام.",
+    "ينبغي تذكير الناس في كل وقت بما يناسبهم.",
+    "جواز لبس الخُفَيْن لمن لم يجد النَّعْلين ولو سَتَرَا الكَعْبَين.",
+    "جواز لبس السراويل بدون شق إذا لم يجد الإزار.",
+    "لا تجب الفدية في حال لبس الخُفَيْن والسَّراويل من غير قطع ولا شق؛ لعدم ذكرها والمقام مقام بيان ولا يجوز تأخير البيان عن وقت الحاجة.",
+    "سماحة الشريعة الإسلامية ويسرها، إذ لا تكليف إلا بمقدور عليه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4532",
+   "sentences": [
+    "Pipe imọran rere Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati bi o ṣe nifẹ si jijẹ iṣẹ ofin ẹsin.",
+    "Jijẹ ofin khutbah ni Arafah;",
+    "lati kọ awọn eniyan ni awọn iṣẹ Hajj wọn ati lati ṣalaye awọn ipilẹ Isilaamu.",
+    "O yẹ ki a maa ran awọn eniyan leti ni gbogbo asiko ohun ti o ba wọn mu.",
+    "Ẹtọ wiwọ khuff fun ẹni ti ko ri bata, koda ti wọn ba bo kokosẹ mejeeji.",
+    "Ẹtọ wiwọ ṣokoto lai la a ti eniyan ko ba ri izaar.",
+    "Itanran ko jẹ dandan nigba ti a ba wọ khuff ati ṣokoto lai ge wọn ati lai la wọn;",
+    "nitori pe a ko mẹnuba rẹ, nigba ti aaye naa jẹ aaye alaye, ko si lẹtọọ lati fi alaye falẹ kọja asiko bukaata.",
+    "Irọrun ati ifarada ofin Isilaamu, nitori ko si ojuṣe kan ayafi eyi ti eniyan ni agbara lori rẹ."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "text": [
+    "Pipe imọran rere Anabi ki ikẹ ati ọla Ọlọhun maa ba a ati bi o ṣe nifẹ si jijẹ iṣẹ ofin ẹsin.",
+    "Jijẹ ofin khutbah ni Arafah; lati kọ awọn eniyan ni awọn iṣẹ Hajj wọn ati lati ṣalaye awọn ipilẹ Isilaamu.",
+    "O yẹ ki a maa ran awọn eniyan leti ni gbogbo asiko ohun ti o ba wọn mu.",
+    "Ẹtọ wiwọ khuff fun ẹni ti ko ri bata, koda ti wọn ba bo kokosẹ mejeeji.",
+    "Ẹtọ wiwọ ṣokoto lai la a ti eniyan ko ba ri izaar.",
+    "Itanran ko jẹ dandan nigba ti a ba wọ khuff ati ṣokoto lai ge wọn ati lai la wọn; nitori pe a ko mẹnuba rẹ, nigba ti aaye naa jẹ aaye alaye, ko si lẹtọọ lati fi alaye falẹ kọja asiko bukaata.",
+    "Irọrun ati ifarada ofin Isilaamu, nitori ko si ojuṣe kan ayafi eyi ti eniyan ni agbara lori rẹ."
+   ],
+   "backSentences": [
+    "The perfection of the Prophet's (may Allah's mercy and honour be upon him) sincere advice and his eagerness to convey the Shari'ah.",
+    "The legitimacy of the sermon at Arafah;",
+    "to teach people their rites and to explain the foundations of Islam.",
+    "People should be reminded at every time of what suits them.",
+    "The permissibility of wearing leather socks for the one who does not find sandals, even if they cover the ankles.",
+    "The permissibility of wearing trousers without splitting them if one does not find a lower garment.",
+    "No ransom is obligatory when leather socks and trousers are worn without cutting or splitting;",
+    "because it was not mentioned while the situation was one of explanation, and explanation may not be delayed beyond the time of need.",
+    "The tolerance and ease of the Islamic Shari'ah, since there is no obligation except what one is able to do."
+   ],
+   "backTranslation": "The perfection of the Prophet's (may Allah's mercy and honour be upon him) sincere advice and his eagerness to convey the Shari'ah. The legitimacy of the sermon at Arafah; to teach people their rites and to explain the foundations of Islam. People should be reminded at every time of what suits them. The permissibility of wearing leather socks for the one who does not find sandals, even if they cover the ankles. The permissibility of wearing trousers without splitting them if one does not find a lower garment. No ransom is obligatory when leather socks and trousers are worn without cutting or splitting; because it was not mentioned while the situation was one of explanation, and explanation may not be delayed beyond the time of need. The tolerance and ease of the Islamic Shari'ah, since there is no obligation except what one is able to do.",
+   "glossaryTerms": [
+    "s.islam",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4534:sharh",
+   "hadith": "4534",
+   "field": "sharh",
+   "ar": "كان النبي صلى الله عليه وسلم معتكفًا في العشر الأواخر من رمضان، فزارته زوجه صَفِيَّةَ رضي الله عنها في إحدى الليالي فحدثته ساعة، ثم قامت لتعود إلى بيتها ، فقام معها يشيعها، ويؤنسها، فمر رجلان من الأنصار، فلما رأيا رسول الله صلى الله عليه وسلم أسرعا في مشيهما حياء من النبي ـصلى الله عليه وسلم ـ حين رأيا معه أهله، فقال لهما على رِسْلِكُمَا، أي: تأنيا في المشي، فإنما هي زوجتي صَفِيَّةَ، فقالا سُبْحَان الله، وهل يتطرق إلى الوهم ظن السوء بك، فأخبرهما: أن الشيطان حريص على إغواء بني آدم، وله قدرة عليهم عظيمة، فإنه يجري منهم مجرى الدم من لطف مداخله، وخَفِيِّ مسالكه، وخشي أن يقذف في قلوبهما شيئًا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4534",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a wa ninu i'tikaaf ni ọjọ mẹwaa ti o kẹyin ninu Ramadan, iyawo rẹ Safiyyah, Ọlọhun yọnu si i, si ṣe abẹwo si i ni ọkan ninu awọn oru naa, o si ba a sọrọ fun igba diẹ, lẹyin naa o dide lati pada si ile rẹ, Anabi si dide pẹlu rẹ lati sin in lọ ati lati fi ọkan rẹ balẹ; «فمر رجلان من الأنصار، فلما رأيا رسول الله صلى الله عليه وسلم أسرعا» ninu irin wọn nitori itiju fun Anabi ki ikẹ ati ọla Ọlọhun maa ba a nigba ti wọn ri iyawo rẹ pẹlu rẹ; Anabi si sọ fun wọn pe «على رِسْلِكُمَا», iyẹn ni pe: ẹ rin jẹẹjẹ, nitori iyawo mi ni, «صَفِيَّةَ، فقالا سُبْحَان الله», ṣe ero aburu nipa rẹ le wa si ọkan ni? Anabi si fun wọn niroyin pe Èṣù n ṣe ojukokoro lati ṣi awọn ọmọ Adam lọna, o si ni agbara nla lori wọn, nitori «يجري منهم مجرى الدم» nipasẹ bi awọn ọna iwọle rẹ ṣe fẹlẹ ati bi awọn ipa ọna rẹ ṣe pamọ, o si bẹru pe yoo ju nnkan kan si ọkan wọn."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a wa ninu i'tikaaf ni ọjọ mẹwaa ti o kẹyin ninu Ramadan, iyawo rẹ Safiyyah, Ọlọhun yọnu si i, si ṣe abẹwo si i ni ọkan ninu awọn oru naa, o si ba a sọrọ fun igba diẹ, lẹyin naa o dide lati pada si ile rẹ, Anabi si dide pẹlu rẹ lati sin in lọ ati lati fi ọkan rẹ balẹ; «فمر رجلان من الأنصار، فلما رأيا رسول الله صلى الله عليه وسلم أسرعا» ninu irin wọn nitori itiju fun Anabi ki ikẹ ati ọla Ọlọhun maa ba a nigba ti wọn ri iyawo rẹ pẹlu rẹ; Anabi si sọ fun wọn pe «على رِسْلِكُمَا», iyẹn ni pe: ẹ rin jẹẹjẹ, nitori iyawo mi ni, «صَفِيَّةَ، فقالا سُبْحَان الله», ṣe ero aburu nipa rẹ le wa si ọkan ni? Anabi si fun wọn niroyin pe Èṣù n ṣe ojukokoro lati ṣi awọn ọmọ Adam lọna, o si ni agbara nla lori wọn, nitori «يجري منهم مجرى الدم» nipasẹ bi awọn ọna iwọle rẹ ṣe fẹlẹ ati bi awọn ipa ọna rẹ ṣe pamọ, o si bẹru pe yoo ju nnkan kan si ọkan wọn.",
+   "backSentences": [
+    "The Prophet (may Allah's mercy and honour be upon him) was in i'tikaf in the last ten nights of Ramadan, and his wife Safiyyah, may Allah be pleased with her, visited him one night and talked with him for a while, then she got up to return to her house, and the Prophet got up with her to see her off and keep her company; «فمر رجلان من الأنصار، فلما رأيا رسول الله صلى الله عليه وسلم أسرعا» in their walking, out of shyness before the Prophet (may Allah's mercy and honour be upon him) when they saw his wife with him; the Prophet said to them «على رِسْلِكُمَا», that is: walk slowly, for she is only my wife, «صَفِيَّةَ، فقالا سُبْحَان الله», and can a bad thought about you come to mind? The Prophet told them that Satan is eager to lead the children of Adam astray and has great power over them, for «يجري منهم مجرى الدم» through the subtlety of his ways in and the hiddenness of his paths, and he feared that he would cast something into their hearts."
+   ],
+   "backTranslation": "The Prophet (may Allah's mercy and honour be upon him) was in i'tikaf in the last ten nights of Ramadan, and his wife Safiyyah, may Allah be pleased with her, visited him one night and talked with him for a while, then she got up to return to her house, and the Prophet got up with her to see her off and keep her company; «فمر رجلان من الأنصار، فلما رأيا رسول الله صلى الله عليه وسلم أسرعا» in their walking, out of shyness before the Prophet (may Allah's mercy and honour be upon him) when they saw his wife with him; the Prophet said to them «على رِسْلِكُمَا», that is: walk slowly, for she is only my wife, «صَفِيَّةَ، فقالا سُبْحَان الله», and can a bad thought about you come to mind? The Prophet told them that Satan is eager to lead the children of Adam astray and has great power over them, for «يجري منهم مجرى الدم» through the subtlety of his ways in and the hiddenness of his paths, and he feared that he would cast something into their hearts.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.shaytan"
+   ],
+   "keptArabic": [
+    "فمر رجلان من الأنصار، فلما رأيا رسول الله صلى الله عليه وسلم أسرعا",
+    "على رِسْلِكُمَا",
+    "صَفِيَّةَ، فقالا سُبْحَان الله",
+    "يجري منهم مجرى الدم"
+   ],
+   "keptMore": [
+    {
+     "ar": "على رِسْلِكُمَا",
+     "why": "speech"
+    },
+    {
+     "ar": "صَفِيَّةَ، فقالا سُبْحَان الله",
+     "why": "speech"
+    },
+    {
+     "ar": "يجري منهم مجرى الدم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4534:benefits",
+   "hadith": "4534",
+   "field": "benefits",
+   "ar": [
+    "مشروعية الاعتكاف، لاسيما في العشر الأواخر من رمضان.",
+    "جواز زيارة المعتكف.",
+    "المحادثة اليسيرة لا تنافي الاعتكاف، خصوصا لمصلحة، كمؤانسة الأهل مثلا.",
+    "جواز خلوة المعتكف بأهله ومحادثتهم، إذا لم يُثِرْ ذلك شهوته المنافية للاعتكاف.",
+    "جواز خروج المعتكف من المسجد ليُشيع زائره لحاجة.",
+    "حسن خلق النبي -صلى الله عليه وسلم-، إذ آنسها، ثم قام ليشيعها إلى بيتها.",
+    "جواز خروج المرأة ليلا لغرض، لكن بشرط أن تؤمن الفتنة.",
+    "شدة تعظيم الصحابة -رضي الله عنهم- للنبي -صلى الله عليه وسلم-.",
+    "أن الوسوسة الشيطانية لا تؤمن على العبد فإذا كان أصحاب النبي -صلى الله عليه وسلم- لم يؤمن عليهم منها فغيرهم من باب أولى.",
+    "مشروعية إخبار المرء بما يدفع سوء الظن به.",
+    "تسليط الشيطان على ابن آدم؛ حيث يجري منه مجرى الدم.",
+    "مشروعية تسبيح الله تعالى عند التعجب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4534",
+   "sentences": [
+    "Jijẹ ofin i'tikaaf, paapaa ni ọjọ mẹwaa ti o kẹyin ninu Ramadan.",
+    "Ẹtọ ṣiṣe abẹwo si ẹni ti o wa ninu i'tikaaf.",
+    "Ọrọ sisọ diẹ ko tako i'tikaaf, paapaa fun anfaani kan, bii fifi ọkan ara ile balẹ fun apẹẹrẹ.",
+    "Ẹtọ ki ẹni ti o wa ninu i'tikaaf da wa pẹlu ara ile rẹ ki o si ba wọn sọrọ, ti iyẹn ko ba ru adun ara rẹ soke, eyi ti o tako i'tikaaf.",
+    "Ẹtọ ki ẹni ti o wa ninu i'tikaaf jade kuro ninu mọsalasi lati sin alejo rẹ lọ nitori bukaata kan.",
+    "Iwa rere Anabi ki ikẹ ati ọla Ọlọhun maa ba a, nigba ti o fi ọkan rẹ balẹ, lẹyin naa o dide lati sin in lọ si ile rẹ.",
+    "Ẹtọ ki obinrin jade ni oru fun idi kan, ṣugbọn pẹlu majẹmu pe ko si ibẹru fitina.",
+    "Bi awọn Saabe, Ọlọhun yọnu si wọn, ṣe gbe Anabi ki ikẹ ati ọla Ọlọhun maa ba a tobi gidigidi.",
+    "Pe ẹru ko le fọkanbalẹ kuro ninu royiroyi Èṣù; ti awọn Saabe Anabi ki ikẹ ati ọla Ọlọhun maa ba a ko ba le fọkanbalẹ kuro ninu rẹ, awọn ẹlomiran ni ko tun le fọkanbalẹ ju bẹẹ lọ.",
+    "Jijẹ ofin ki eniyan sọ ohun ti yoo le ero aburu nipa rẹ lọ.",
+    "Bi a ṣe fi agbara fun Èṣù lori ọmọ Adam;",
+    "nitori pe «يجري منه مجرى الدم».",
+    "Jijẹ ofin sisọ pe mimọ ni fun Ọlọhun ti ọla Rẹ ga nigba iyalẹnu."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "text": [
+    "Jijẹ ofin i'tikaaf, paapaa ni ọjọ mẹwaa ti o kẹyin ninu Ramadan.",
+    "Ẹtọ ṣiṣe abẹwo si ẹni ti o wa ninu i'tikaaf.",
+    "Ọrọ sisọ diẹ ko tako i'tikaaf, paapaa fun anfaani kan, bii fifi ọkan ara ile balẹ fun apẹẹrẹ.",
+    "Ẹtọ ki ẹni ti o wa ninu i'tikaaf da wa pẹlu ara ile rẹ ki o si ba wọn sọrọ, ti iyẹn ko ba ru adun ara rẹ soke, eyi ti o tako i'tikaaf.",
+    "Ẹtọ ki ẹni ti o wa ninu i'tikaaf jade kuro ninu mọsalasi lati sin alejo rẹ lọ nitori bukaata kan.",
+    "Iwa rere Anabi ki ikẹ ati ọla Ọlọhun maa ba a, nigba ti o fi ọkan rẹ balẹ, lẹyin naa o dide lati sin in lọ si ile rẹ.",
+    "Ẹtọ ki obinrin jade ni oru fun idi kan, ṣugbọn pẹlu majẹmu pe ko si ibẹru fitina.",
+    "Bi awọn Saabe, Ọlọhun yọnu si wọn, ṣe gbe Anabi ki ikẹ ati ọla Ọlọhun maa ba a tobi gidigidi.",
+    "Pe ẹru ko le fọkanbalẹ kuro ninu royiroyi Èṣù; ti awọn Saabe Anabi ki ikẹ ati ọla Ọlọhun maa ba a ko ba le fọkanbalẹ kuro ninu rẹ, awọn ẹlomiran ni ko tun le fọkanbalẹ ju bẹẹ lọ.",
+    "Jijẹ ofin ki eniyan sọ ohun ti yoo le ero aburu nipa rẹ lọ.",
+    "Bi a ṣe fi agbara fun Èṣù lori ọmọ Adam; nitori pe «يجري منه مجرى الدم».",
+    "Jijẹ ofin sisọ pe mimọ ni fun Ọlọhun ti ọla Rẹ ga nigba iyalẹnu."
+   ],
+   "backSentences": [
+    "The legitimacy of i'tikaf, especially in the last ten nights of Ramadan.",
+    "The permissibility of visiting the one in i'tikaf.",
+    "A little conversation does not contradict i'tikaf, especially for a benefit, such as keeping one's family company, for example.",
+    "The permissibility of the one in i'tikaf being alone with his family and talking with them, if that does not stir his desire, which contradicts i'tikaf.",
+    "The permissibility of the one in i'tikaf going out of the mosque to see off his visitor for a need.",
+    "The good character of the Prophet (may Allah's mercy and honour be upon him), as he kept her company, then got up to see her off to her house.",
+    "The permissibility of a woman going out at night for a purpose, but on condition that she is safe from temptation.",
+    "The great reverence the Companions, may Allah be pleased with them, had for the Prophet (may Allah's mercy and honour be upon him).",
+    "That the servant is not safe from Satan's whispering; if the Companions of the Prophet (may Allah's mercy and honour be upon him) were not safe from it, then others are even less so.",
+    "The legitimacy of a person telling what wards off bad suspicion about him.",
+    "Satan's being given power over the son of Adam;",
+    "since «يجري منه مجرى الدم».",
+    "The legitimacy of glorifying Allah the Exalted at wonder."
+   ],
+   "backTranslation": "The legitimacy of i'tikaf, especially in the last ten nights of Ramadan. The permissibility of visiting the one in i'tikaf. A little conversation does not contradict i'tikaf, especially for a benefit, such as keeping one's family company, for example. The permissibility of the one in i'tikaf being alone with his family and talking with them, if that does not stir his desire, which contradicts i'tikaf. The permissibility of the one in i'tikaf going out of the mosque to see off his visitor for a need. The good character of the Prophet (may Allah's mercy and honour be upon him), as he kept her company, then got up to see her off to her house. The permissibility of a woman going out at night for a purpose, but on condition that she is safe from temptation. The great reverence the Companions, may Allah be pleased with them, had for the Prophet (may Allah's mercy and honour be upon him). That the servant is not safe from Satan's whispering; if the Companions of the Prophet (may Allah's mercy and honour be upon him) were not safe from it, then others are even less so. The legitimacy of a person telling what wards off bad suspicion about him. Satan's being given power over the son of Adam; since «يجري منه مجرى الدم». The legitimacy of glorifying Allah the Exalted at wonder.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.masjid",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.shaytan",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يجري منه مجرى الدم"
+   ],
+   "keptMore": [
+    {
+     "ar": "يجري منه مجرى الدم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
