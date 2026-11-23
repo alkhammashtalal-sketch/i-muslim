@@ -22611,6 +22611,213 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "4558:sharh",
+   "hadith": "4558",
+   "field": "sharh",
+   "ar": "اشْتَكَى بعضُ فقراء الصحابة حالَهم وفقرَهم للنبيِّ صلى الله عليه وسلم وعَدَم تَصَدُّقِهم بالأموال لِيَحصلوا على الأجور الكثيرة كما حصل عليها إخوانُهم أصحاب المال الكثير وليفعلوا الخير مثلهم؛ حيث إنهم يُصلُّون كما نصلِّي، ويصومون كما نصوم، ويتصدقون بفضول أموالهم ولا نتصدق! \n\nفَدَلَّهم النبيُ صلى الله عليه وسلم على ما يقدرون عليه من الصدقات،‏ فقال صلى الله عليه وسلم: \n\nأَوَلَيس قد جعل الله لكم ما تَصدّقون به على أنفسكم؟! فإنّ قولَكم: (سبحان الله) يكون لكم أجر صدقة، وكذا قول: (الله أكبر) صدقة، وقول: (الحمد لله) صدقة، وقول: (لا إله إلا الله) صدقة، و(الأمر بالمعروف) صدقة، و(النهي عن المنكر) صدقة، بل ‏وفي جماع أحدكم لزوجته صدقة.\n\nفتعجَّبوا، وقالوا: يا رسول الله، أيأتي أحدُنا شهوتَه ويكونُ له فيها أجر؟! \n\nقال: أرأيتم لو وَضعها في حرامٍ مِن زنى أو غيره أكان عليه فيها إثم؟ فكذلك إذا وضعها في الحلال كان له أجر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4558",
+   "sentences": [
+    "Awọn kan ninu awọn Saabe ti o jẹ alaini ṣe ẹdun ipo wọn ati aini wọn fun Anabi ki ikẹ ati ọla Ọlọhun maa ba a, ati pe wọn ko ni dukia ti wọn yoo fi ṣe saara lati ri ẹsan pupọ gẹgẹ bi awọn ọmọ iya wọn ti wọn ni dukia pupọ ti ri i, ati lati ṣe rere bii tiwọn;",
+    "nitori pe «يُصلُّون كما نصلِّي، ويصومون كما نصوم، ويتصدقون بفضول أموالهم», awa ko si ri saara ṣe.",
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a si tọka wọn si ohun ti wọn ni agbara lori rẹ ninu awọn saara, o si sọ, ki ikẹ ati ọla Ọlọhun maa ba a, pe:",
+    "«أَوَلَيس قد جعل الله لكم ما تَصدّقون» pẹlu rẹ lori ara yin?",
+    "Nitori pe ọrọ yin: (Subhanallah) yoo jẹ ẹsan saara fun yin, bẹẹ naa ni ọrọ: (Allahu Akbar) jẹ saara, ati ọrọ: (Alhamdulillah) jẹ saara, ati ọrọ: (lā ilāha illā Allāh) [37:35] jẹ saara, ati (pipaṣẹ ohun rere) jẹ saara, ati (kikọ ohun buruku) jẹ saara, koda ninu ibalopọ ẹnikan ninu yin pẹlu iyawo rẹ saara wa.",
+    "Ẹnu ya awọn Saabe naa, «وقالوا: يا رسول الله، أيأتي أحدُنا شهوتَه ويكونُ له فيها أجر»?",
+    "Anabi da wọn lohun pe: «قال: أرأيتم لو وَضعها في حرامٍ» ninu zina tabi nnkan miiran, ṣe ẹṣẹ yoo wa lori rẹ nibẹ?",
+    "«فكذلك إذا وضعها في الحلال كان له أجر»."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    6
+   ],
+   "text": "Awọn kan ninu awọn Saabe ti o jẹ alaini ṣe ẹdun ipo wọn ati aini wọn fun Anabi ki ikẹ ati ọla Ọlọhun maa ba a, ati pe wọn ko ni dukia ti wọn yoo fi ṣe saara lati ri ẹsan pupọ gẹgẹ bi awọn ọmọ iya wọn ti wọn ni dukia pupọ ti ri i, ati lati ṣe rere bii tiwọn; nitori pe «يُصلُّون كما نصلِّي، ويصومون كما نصوم، ويتصدقون بفضول أموالهم», awa ko si ri saara ṣe.\n\nAnabi ki ikẹ ati ọla Ọlọhun maa ba a si tọka wọn si ohun ti wọn ni agbara lori rẹ ninu awọn saara, o si sọ, ki ikẹ ati ọla Ọlọhun maa ba a, pe:\n\n«أَوَلَيس قد جعل الله لكم ما تَصدّقون» pẹlu rẹ lori ara yin? Nitori pe ọrọ yin: (Subhanallah) yoo jẹ ẹsan saara fun yin, bẹẹ naa ni ọrọ: (Allahu Akbar) jẹ saara, ati ọrọ: (Alhamdulillah) jẹ saara, ati ọrọ: (lā ilāha illā Allāh) [37:35] jẹ saara, ati (pipaṣẹ ohun rere) jẹ saara, ati (kikọ ohun buruku) jẹ saara, koda ninu ibalopọ ẹnikan ninu yin pẹlu iyawo rẹ saara wa.\n\nẸnu ya awọn Saabe naa, «وقالوا: يا رسول الله، أيأتي أحدُنا شهوتَه ويكونُ له فيها أجر»?\n\nAnabi da wọn lohun pe: «قال: أرأيتم لو وَضعها في حرامٍ» ninu zina tabi nnkan miiran, ṣe ẹṣẹ yoo wa lori rẹ nibẹ? «فكذلك إذا وضعها في الحلال كان له أجر».",
+   "backSentences": [
+    "Some of the poor Companions complained of their state and their poverty to the Prophet, peace and blessings of Allah be upon him, and that they had no wealth to give in charity so as to gain much reward as their brothers who had much wealth gained it, and to do good like them;",
+    "because «يُصلُّون كما نصلِّي، ويصومون كما نصوم، ويتصدقون بفضول أموالهم», and we find no charity to give.",
+    "The Prophet, peace and blessings of Allah be upon him, guided them to what they were able to do of charities, and he, peace and blessings of Allah be upon him, said:",
+    "«أَوَلَيس قد جعل الله لكم ما تَصدّقون» with it on yourselves?",
+    "For your saying: (Subhanallah) is for you the reward of a charity, and so is the saying: (Allahu Akbar) a charity, and the saying: (Alhamdulillah) a charity, and the saying: (lā ilāha illā Allāh) [37:35] a charity, and (enjoining what is right) a charity, and (forbidding what is wrong) a charity; even in one of you lying with his wife there is charity.",
+    "The Companions wondered, «وقالوا: يا رسول الله، أيأتي أحدُنا شهوتَه ويكونُ له فيها أجر»?",
+    "The Prophet answered them: «قال: أرأيتم لو وَضعها في حرامٍ» of adultery or something else, would there be sin on him in it?",
+    "«فكذلك إذا وضعها في الحلال كان له أجر»."
+   ],
+   "backTranslation": "Some of the poor Companions complained of their state and their poverty to the Prophet, peace and blessings of Allah be upon him, and that they had no wealth to give in charity so as to gain much reward as their brothers who had much wealth gained it, and to do good like them; because «يُصلُّون كما نصلِّي، ويصومون كما نصوم، ويتصدقون بفضول أموالهم», and we find no charity to give. The Prophet, peace and blessings of Allah be upon him, guided them to what they were able to do of charities, and he, peace and blessings of Allah be upon him, said: «أَوَلَيس قد جعل الله لكم ما تَصدّقون» with it on yourselves? For your saying: (Subhanallah) is for you the reward of a charity, and so is the saying: (Allahu Akbar) a charity, and the saying: (Alhamdulillah) a charity, and the saying: (lā ilāha illā Allāh) [37:35] a charity, and (enjoining what is right) a charity, and (forbidding what is wrong) a charity; even in one of you lying with his wife there is charity. The Companions wondered, «وقالوا: يا رسول الله، أيأتي أحدُنا شهوتَه ويكونُ له فيها أجر»? The Prophet answered them: «قال: أرأيتم لو وَضعها في حرامٍ» of adultery or something else, would there be sin on him in it? «فكذلك إذا وضعها في الحلال كان له أجر».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "يُصلُّون كما نصلِّي، ويصومون كما نصوم، ويتصدقون بفضول أموالهم",
+    "أَوَلَيس قد جعل الله لكم ما تَصدّقون",
+    "وقالوا: يا رسول الله، أيأتي أحدُنا شهوتَه ويكونُ له فيها أجر",
+    "قال: أرأيتم لو وَضعها في حرامٍ",
+    "فكذلك إذا وضعها في الحلال كان له أجر"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "لا إله إلا الله",
+     "sura": 37,
+     "aya": 35,
+     "whole": false,
+     "translit": "lā ilāha illā Allāh"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4558:benefits",
+   "hadith": "4558",
+   "field": "benefits",
+   "ar": [
+    "تنافُس الصحابة على فعل الخيرات، وحرصهم في نيل عظيم الأجر والفضل من عند الله تعالى.",
+    "كثرة وجوه أعمال الخير، وأنها تشمل كلَّ عمل يقوم به المسلم بنية صالحة وقَصْد حَسَن.",
+    "يسر الإسلام وسهولته، فكل مسلم يجد ما يَعمله ليطيع الله به.",
+    "قال النووي: وفي هذا دليل على أنَّ المباحات تصير طاعات بالنيات الصادقات، فالجماع يكون عبادة إذا نَوَى به قضاء حقّ الزوجة ومعاشرتها بالمعروف الذي أمر الله تعالى به، أو طلب ولد صالح، أو إعفاف نفسه أو إعفاف الزوجة ومنعهما جميعًا من النظر إلى حرام، أو الفكر فيه، أو الهم به، أو غير ذلك من المقاصد الصالحة.",
+    "ضرب المثل والقياس؛ ليكون أوضح وأوقع في نفس السامع."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4558",
+   "sentences": [
+    "Idije awọn Saabe lori ṣiṣe awọn iṣẹ rere, ati itara wọn lati ri ẹsan nla ati ọla lati ọdọ Ọlọhun ti ọla Rẹ ga.",
+    "Pipọ awọn ọna iṣẹ rere, ati pe wọn ko gbogbo iṣẹ ti Musulumi ba ṣe pẹlu erongba rere ati ipinnu daadaa sinu.",
+    "Irọrun Isilaamu ati itura rẹ, nitori pe gbogbo Musulumi ni yoo ri ohun ti yoo ṣe lati fi tẹle aṣẹ Ọlọhun.",
+    "An-Nawawi sọ pe: ninu eyi ni ẹri wa pe awọn nnkan ẹtọ maa n di iṣẹ ijọsin pẹlu awọn erongba ododo; ibalopọ yoo jẹ ijọsin ti o ba gbero pẹlu rẹ lati san ẹtọ iyawo ati lati ba a lo pọ daadaa eyi ti Ọlọhun ti ọla Rẹ ga paṣẹ rẹ, tabi wiwa ọmọ rere, tabi lati pa ara rẹ mọ tabi lati pa iyawo mọ, ki o si di awọn mejeeji lọwọ wiwo ohun eewọ, tabi rironu nipa rẹ, tabi gbigbero rẹ, tabi omiran ninu awọn erongba rere.",
+    "Pipa owe ati fifi nnkan we nnkan;",
+    "ki o le han kedere ju ki o si wọ ọkan olugbọ ju."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Idije awọn Saabe lori ṣiṣe awọn iṣẹ rere, ati itara wọn lati ri ẹsan nla ati ọla lati ọdọ Ọlọhun ti ọla Rẹ ga.",
+    "Pipọ awọn ọna iṣẹ rere, ati pe wọn ko gbogbo iṣẹ ti Musulumi ba ṣe pẹlu erongba rere ati ipinnu daadaa sinu.",
+    "Irọrun Isilaamu ati itura rẹ, nitori pe gbogbo Musulumi ni yoo ri ohun ti yoo ṣe lati fi tẹle aṣẹ Ọlọhun.",
+    "An-Nawawi sọ pe: ninu eyi ni ẹri wa pe awọn nnkan ẹtọ maa n di iṣẹ ijọsin pẹlu awọn erongba ododo; ibalopọ yoo jẹ ijọsin ti o ba gbero pẹlu rẹ lati san ẹtọ iyawo ati lati ba a lo pọ daadaa eyi ti Ọlọhun ti ọla Rẹ ga paṣẹ rẹ, tabi wiwa ọmọ rere, tabi lati pa ara rẹ mọ tabi lati pa iyawo mọ, ki o si di awọn mejeeji lọwọ wiwo ohun eewọ, tabi rironu nipa rẹ, tabi gbigbero rẹ, tabi omiran ninu awọn erongba rere.",
+    "Pipa owe ati fifi nnkan we nnkan; ki o le han kedere ju ki o si wọ ọkan olugbọ ju."
+   ],
+   "backSentences": [
+    "The Companions competing in doing good deeds, and their eagerness to gain the great reward and favour from Allah the Exalted.",
+    "The many kinds of good deeds, and that they include every deed a Muslim does with a righteous intention and a good purpose.",
+    "The ease and lightness of Islam, for every Muslim finds what he can do to obey Allah by it.",
+    "Al-Nawawi said: in this is proof that permitted things become acts of obedience by sincere intentions; lying with one's wife is worship if he intends by it to fulfil the wife's right and to live with her in kindness, which Allah the Exalted commanded, or seeking a righteous child, or keeping himself chaste or keeping the wife chaste and keeping both from looking at the forbidden, or thinking of it, or intending it, or other righteous aims.",
+    "Giving likenesses and analogy;",
+    "so that it is clearer and goes deeper into the listener's soul."
+   ],
+   "backTranslation": "The Companions competing in doing good deeds, and their eagerness to gain the great reward and favour from Allah the Exalted. The many kinds of good deeds, and that they include every deed a Muslim does with a righteous intention and a good purpose. The ease and lightness of Islam, for every Muslim finds what he can do to obey Allah by it. Al-Nawawi said: in this is proof that permitted things become acts of obedience by sincere intentions; lying with one's wife is worship if he intends by it to fulfil the wife's right and to live with her in kindness, which Allah the Exalted commanded, or seeking a righteous child, or keeping himself chaste or keeping the wife chaste and keeping both from looking at the forbidden, or thinking of it, or intending it, or other righteous aims. Giving likenesses and analogy; so that it is clearer and goes deeper into the listener's soul.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.islam",
+    "s.muslim",
+    "s.sahabah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4559:sharh",
+   "hadith": "4559",
+   "field": "sharh",
+   "ar": "أَخْبَرَ النبيُّ صلى الله عليه وسلم أنَّ مما جاء فيه الوصية عن الأنبياء المتقدِّمين، وتَدَاوَلَه الناس بينهم وتوارثوه عنهم قرنًا بعد قرن، حتى وصل إلى أوّل هذه الأمة، انظر إلى ما تريد أنْ تَفعلَه، فإنْ كان ممّا لا يُستَحى منه فافعله، وإنْ كان ممّا يُستَحى منه فَدَعْه؛ فإنَّ المانع مِن فِعْل القبائح هو الحياء، فمَن لم يكن له حياءٌ، انْهَمَك في كلّ فَحْشاء ومُنكر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4559",
+   "sentences": [
+    "Anabi ki ikẹ ati ọla Ọlọhun maa ba a fun wa niroyin pe ninu ohun ti asọtẹlẹ wa nipa rẹ lati ọdọ awọn Anabi iṣaaju, ti awọn eniyan si n pin in kiri laarin ara wọn ti wọn si jogun rẹ lọwọ wọn lati iran de iran, titi ti o fi de ọdọ ibẹrẹ ijọ yii, ni: wo ohun ti o fẹ ṣe, ti o ba jẹ ninu ohun ti a ko ni tiju rẹ, ṣe e, ti o ba si jẹ ninu ohun ti a n tiju rẹ, fi silẹ;",
+    "nitori pe ohun ti o n di eniyan lọwọ ṣiṣe awọn iwa buruku ni itiju, ẹni ti ko ba si ni itiju yoo ri ara rẹ bọ inu gbogbo iwa ibajẹ ati ohun buruku."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi ki ikẹ ati ọla Ọlọhun maa ba a fun wa niroyin pe ninu ohun ti asọtẹlẹ wa nipa rẹ lati ọdọ awọn Anabi iṣaaju, ti awọn eniyan si n pin in kiri laarin ara wọn ti wọn si jogun rẹ lọwọ wọn lati iran de iran, titi ti o fi de ọdọ ibẹrẹ ijọ yii, ni: wo ohun ti o fẹ ṣe, ti o ba jẹ ninu ohun ti a ko ni tiju rẹ, ṣe e, ti o ba si jẹ ninu ohun ti a n tiju rẹ, fi silẹ; nitori pe ohun ti o n di eniyan lọwọ ṣiṣe awọn iwa buruku ni itiju, ẹni ti ko ba si ni itiju yoo ri ara rẹ bọ inu gbogbo iwa ibajẹ ati ohun buruku.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that among what the counsel came about from the earlier prophets, and people passed it among themselves and inherited it from them generation after generation until it reached the beginning of this nation, is: look at what you want to do; if it is of what one is not ashamed of, do it, and if it is of what one is ashamed of, leave it;",
+    "for what holds one back from doing ugly deeds is shame, and whoever has no shame plunges into every indecency and wrong."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that among what the counsel came about from the earlier prophets, and people passed it among themselves and inherited it from them generation after generation until it reached the beginning of this nation, is: look at what you want to do; if it is of what one is not ashamed of, do it, and if it is of what one is ashamed of, leave it; for what holds one back from doing ugly deeds is shame, and whoever has no shame plunges into every indecency and wrong.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "4559:benefits",
+   "hadith": "4559",
+   "field": "benefits",
+   "ar": [
+    "الحياء أصل الأخلاق الكريمة.",
+    "الحياء صفة من صفات الأنبياء عليهم السلام، وهو من المأثور عنهم.",
+    "الحياء هو الذي يجعل المرء المسلم يفعل ما يُجَمِّلُ ويَزِيْن، ويَترك ما يُدّنِّس ويَشَيْن.",
+    "قال النووي: الأمر فيه للإباحة، أي: إذا أردت فعل شيء فإن كان مما لا تستحي إذا فعلتَه من الله ولا من الناس فافعله، وإلا فلا، وعلى هذا مدار الإسلام، وتوجيه ذلك أنَّ المأمورَ به الواجب والمندوب يُستحيَى مِن تَرْكِه، والمنهي عنه الحرام والمكروه يُستحيى من فعله، وأما المباح فالحياء من فعله جائز، وكذا مِن تركه، فتضمن الحديث الأحكام الخمسة، وقيل: هو أمرُ تهديد، ومعناه: إذا نُزِع مِنك الحياء فافعل ما شئت؛ فإنّ الله مجازيك عليه، وقيل: هو أمرٌ بمعنى الخبر، أي: مَن لا يَستحيي يَصنع ما أراد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4559",
+   "sentences": [
+    "Itiju ni ipilẹ awọn iwa alapọnle.",
+    "Itiju jẹ iroyin kan ninu awọn iroyin awọn Anabi, alaafia maa ba wọn, o si wa ninu ohun ti a gba wa lati ọdọ wọn.",
+    "Itiju ni o n mu ki eniyan Musulumi ṣe ohun ti o n ṣe e lọṣọ ti o si n buyi kun un, ki o si fi ohun ti o n ba a jẹ ti o si n tabuku rẹ silẹ.",
+    "An-Nawawi sọ pe: aṣẹ inu rẹ wa fun ẹtọ, iyẹn ni pe: ti o ba fẹ ṣe nnkan kan, ti o ba jẹ ninu ohun ti iwọ ko ni tiju ti o ba ṣe e lọdọ Ọlọhun tabi lọdọ awọn eniyan, ṣe e, bi ko ba si ri bẹẹ ma ṣe e, ori eyi si ni Isilaamu duro le; alaye iyẹn ni pe ohun ti a paṣẹ rẹ, eyi ti o jẹ dandan ati eyi ti o jẹ ẹyẹ, a maa n tiju fifi i silẹ, ohun ti a si kọ, eyi ti o jẹ eewọ ati eyi ti o jẹ ikorira, a maa n tiju ṣiṣe e, ṣugbọn ohun ti o jẹ ẹtọ, itiju ṣiṣe e ni ẹtọ, bẹẹ naa ni itiju fifi i silẹ, nitori naa hadiisi naa ko awọn idajọ marun-un sinu; a si sọ pe: aṣẹ idẹruba ni, itumọ rẹ si ni: ti a ba gba itiju kuro lọdọ rẹ, ṣe ohun ti o ba wu ọ;",
+    "nitori pe Ọlọhun yoo san ọ lẹsan lori rẹ; a si sọ pe: aṣẹ ni ti itumọ rẹ jẹ iroyin, iyẹn ni pe: ẹni ti ko ba ni itiju yoo ṣe ohun ti o ba fẹ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Itiju ni ipilẹ awọn iwa alapọnle.",
+    "Itiju jẹ iroyin kan ninu awọn iroyin awọn Anabi, alaafia maa ba wọn, o si wa ninu ohun ti a gba wa lati ọdọ wọn.",
+    "Itiju ni o n mu ki eniyan Musulumi ṣe ohun ti o n ṣe e lọṣọ ti o si n buyi kun un, ki o si fi ohun ti o n ba a jẹ ti o si n tabuku rẹ silẹ.",
+    "An-Nawawi sọ pe: aṣẹ inu rẹ wa fun ẹtọ, iyẹn ni pe: ti o ba fẹ ṣe nnkan kan, ti o ba jẹ ninu ohun ti iwọ ko ni tiju ti o ba ṣe e lọdọ Ọlọhun tabi lọdọ awọn eniyan, ṣe e, bi ko ba si ri bẹẹ ma ṣe e, ori eyi si ni Isilaamu duro le; alaye iyẹn ni pe ohun ti a paṣẹ rẹ, eyi ti o jẹ dandan ati eyi ti o jẹ ẹyẹ, a maa n tiju fifi i silẹ, ohun ti a si kọ, eyi ti o jẹ eewọ ati eyi ti o jẹ ikorira, a maa n tiju ṣiṣe e, ṣugbọn ohun ti o jẹ ẹtọ, itiju ṣiṣe e ni ẹtọ, bẹẹ naa ni itiju fifi i silẹ, nitori naa hadiisi naa ko awọn idajọ marun-un sinu; a si sọ pe: aṣẹ idẹruba ni, itumọ rẹ si ni: ti a ba gba itiju kuro lọdọ rẹ, ṣe ohun ti o ba wu ọ; nitori pe Ọlọhun yoo san ọ lẹsan lori rẹ; a si sọ pe: aṣẹ ni ti itumọ rẹ jẹ iroyin, iyẹn ni pe: ẹni ti ko ba ni itiju yoo ṣe ohun ti o ba fẹ."
+   ],
+   "backSentences": [
+    "Shame is the root of noble manners.",
+    "Shame is one of the traits of the prophets, peace be upon them, and it is among what is handed down from them.",
+    "Shame is what makes the Muslim do what adorns and graces, and leave what soils and disgraces.",
+    "Al-Nawawi said: the command in it is for permission, that is: if you want to do a thing, and it is of what you would not be ashamed of doing before Allah or before people, do it, and if not, do not; on this Islam turns; and the explanation of that is that what is commanded, the obligatory and the recommended, one is ashamed to leave, and what is forbidden, the unlawful and the disliked, one is ashamed to do, while the permitted, shame at doing it is allowed, and so is shame at leaving it; so the hadith contains the five rulings; and it was said: it is a command of threat, and its meaning is: if shame has been taken from you, do what you will;",
+    "for Allah will requite you for it; and it was said: it is a command in the sense of a report, that is: whoever has no shame does what he wants."
+   ],
+   "backTranslation": "Shame is the root of noble manners. Shame is one of the traits of the prophets, peace be upon them, and it is among what is handed down from them. Shame is what makes the Muslim do what adorns and graces, and leave what soils and disgraces. Al-Nawawi said: the command in it is for permission, that is: if you want to do a thing, and it is of what you would not be ashamed of doing before Allah or before people, do it, and if not, do not; on this Islam turns; and the explanation of that is that what is commanded, the obligatory and the recommended, one is ashamed to leave, and what is forbidden, the unlawful and the disliked, one is ashamed to do, while the permitted, shame at doing it is allowed, and so is shame at leaving it; so the hadith contains the five rulings; and it was said: it is a command of threat, and its meaning is: if shame has been taken from you, do what you will; for Allah will requite you for it; and it was said: it is a command in the sense of a report, that is: whoever has no shame does what he wants.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.islam",
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
