@@ -18,8 +18,10 @@ const LAYERS: Layer[] = ['far', 'mid', 'near']
 export const HORIZON_GAIN = 3
 /** The angle (degrees) that sits on the horizon line `hz`: the plain's own dip in front of the eye. */
 const FLOOR = -0.35
-/** Whether the land shows by day too (it follows the hour; the earlier ridge showed only at night and dusk). */
-export const HORIZON_BY_DAY = true
+/** Whether the land shows by day too (it follows the hour; the earlier ridge showed only at night and dusk). Off for
+ *  1.3.1 by the coordinator's decision (merge32): the approved first screen of «يومك» (10:00, first-screen lock) stays
+ *  pixel-identical; the skyline shows at night, Fajr and Maghrib. */
+export const HORIZON_BY_DAY = false
 
 const N = HORIZON.far.length
 const SPAN = (N - 1) * HORIZON.step

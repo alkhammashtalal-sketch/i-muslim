@@ -5,7 +5,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { capOf, fadeOf } from '../../web/src/v2/home/sky/full/model'
-import { HORIZON_GAIN, drawsHorizon, horizonInk, horizonTop } from '../../web/src/v2/home/sky/engine/horizon'
+import { HORIZON_BY_DAY, HORIZON_GAIN, drawsHorizon, horizonInk, horizonTop } from '../../web/src/v2/home/sky/engine/horizon'
 import { ridge } from '../../web/src/v2/home/sky/engine/full'
 import HORIZON from '../../web/src/v2/home/sky/engine/horizon-srtm.json'
 
@@ -82,7 +82,10 @@ describe('§2.2 the real skyline (SRTM, public domain)', () => {
     expect(lum(horizonInk('day', 'fog').far)).toBeGreaterThan(lum(horizonInk('day', null).far))
     expect(lum(horizonInk('day', 'rain').near)).toBeLessThan(lum(horizonInk('day', null).near))
     expect(horizonInk('asr', null).near).not.toEqual(horizonInk('day', null).near)
-    for (const t of ['night', 'fajr', 'day', 'asr', 'maghrib'] as const) expect(drawsHorizon(t)).toBe(true)
+    for (const t of ['night', 'fajr', 'maghrib'] as const) expect(drawsHorizon(t)).toBe(true)
+    // by day only with HORIZON_BY_DAY, off for 1.3.1 (coordinator, merge32): the locked 10:00 first screen unchanged
+    for (const t of ['day', 'asr'] as const) expect(drawsHorizon(t)).toBe(HORIZON_BY_DAY)
+    expect(HORIZON_BY_DAY).toBe(false)
   })
   it('the old wave is not removed (add222): ridge() stays, and the full sky viewer still draws it', () => {
     expect(ridge(400, 'hills').length).toBe(401)
