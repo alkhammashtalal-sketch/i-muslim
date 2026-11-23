@@ -125,11 +125,35 @@ describe('the card a widget opens, and the strings', () => {
     expect(CARD_IDS).toContain('qudsi')
   })
 
-  it('Arabic and English only, the others English, never Arabic; the review file holds every key', () => {
-    expect(Object.keys(MORE_STRINGS).sort()).toEqual(['ar', 'en'])
-    expect(moreStrings('fr')).toBe(MORE_STRINGS.en)
-    expect(moreStrings('ur')).toBe(MORE_STRINGS.en)
+  it('the eight have their own words, the packs hold the rest, a language with none reads English, never Arabic; every key everywhere', async () => {
+    const { MORE_STRINGS_TABLE_ID } = await import('../../web/src/native/widget-strings-131')
+    expect(Object.keys(MORE_STRINGS).sort()).toEqual(['ar', 'bn', 'en', 'es', 'fr', 'hi', 'id', 'ms', 'tr', 'ur'])
+    expect(moreStrings('fr')).toBe(MORE_STRINGS.fr)
+    expect(moreStrings('fr').names.wird.name).toBe('Mon wird du jour')
+    expect(moreStrings('fr')).not.toBe(MORE_STRINGS.en)
+    expect(moreStrings('zz' as never)).toBe(MORE_STRINGS.en)
     expect(Object.keys(moreStrings('ar').names).sort()).toEqual(Object.keys(moreStrings('en').names).sort())
+    const slots = (x: string) => (x.match(/\{\w+\}/g) ?? []).sort().join(',')
+    const flat = (m: typeof MORE_STRINGS.en) => ({
+      ...Object.fromEntries(Object.entries(m.names).flatMap(([k, v]) => [[`names.${k}.name`, v.name], [`names.${k}.desc`, v.desc]])),
+      lastReading: m.lastReading, fastingNext: m.fastingNext, fastingNone: m.fastingNone, hifz: m.hifz, noPlan: m.noPlan, noKhatma: m.noKhatma,
+    }) as Record<string, string>
+    const en = flat(MORE_STRINGS.en)
+    expect(Object.keys(en)).toHaveLength(20)
+    const files = [...fs.readdirSync(path.join(ROOT, 'web/src/i18n/packs')).filter((f) => f.endsWith('.json')).map((f) => `web/src/i18n/packs/${f}`), 'web/src/anylang/ready-ui/ko.json', ...['ak', 'ff', 'lg', 'ln', 'om', 'rn'].map((c) => `scripts/anylang/ui-human-1.3.1/${c}.json`)]
+    expect(files.length).toBe(29)
+    const tables: [string, Record<string, string>][] = files.map((f) => [f, (JSON.parse(read(f)) as Record<string, Record<string, string>>)[MORE_STRINGS_TABLE_ID]])
+    for (const l of ['ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const) tables.push([l, flat(MORE_STRINGS[l])])
+    for (const [f, t] of tables) {
+      expect(t, f).toBeDefined()
+      expect(Object.keys(t).sort(), f).toEqual(Object.keys(en).sort())
+      for (const k of Object.keys(en)) {
+        expect(slots(t[k]), `${f} ${k}`).toBe(slots(en[k]))
+        expect(t[k], `${f} ${k}`).not.toMatch(/[!！]/)
+        if (!/(ur|fa|ku|ps)(\.json)?$/.test(f)) expect(t[k], `${f} ${k}`).not.toMatch(/[\u0600-\u06ff]/)
+        expect(t[k], `${f} ${k}`).not.toBe(en[k])
+      }
+    }
   })
 
   it('the Swift side reads the same block: WidgetData.More and its kinds', () => {
