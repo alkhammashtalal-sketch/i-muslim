@@ -71,6 +71,14 @@ describe('add239 §1.1: the Hausa «¡» of the source is held, not published an
     expect(Object.keys(HELD_CHARS)).toEqual(['ha'])
     expect(HELD_CHARS.ha.test('Rãnar ¡iyãma')).toBe(true)
     expect(HELD_CHARS.ha.test('Rãnar Ƙiyãma')).toBe(false)
+    expect(HELD_CHARS.ha.test('“¦ammãni ga Ubangijĩna')).toBe(true) // Gummi's broken «Ɗ» (ha 18:23–24)
+    expect(HELD_CHARS.ha.test('Ɗammãni ga Ubangijĩna')).toBe(false)
+  })
+  it('no published explain file carries «¦» (any language) or a Hausa «¡» (Spanish «¡» is punctuation)', () => {
+    const dir = path.join(ROOT, 'web/public/explain')
+    const bad = fs.readdirSync(dir).flatMap((l) => (fs.statSync(path.join(dir, l)).isDirectory() ? fs.readdirSync(path.join(dir, l)).map((f) => `${l}/${f}`) : []))
+      .filter((f) => (f.startsWith('ha/') ? /[¡¦]/ : /¦/).test(fs.readFileSync(path.join(dir, f), 'utf8')))
+    expect(bad).toEqual([])
   })
   const dataDir = fs.mkdtempSync(path.join(fs.realpathSync(process.env.TMPDIR ?? '/tmp'), 'held-'))
   it('holds a row with «¡» and leaves the others to the checker', async () => {

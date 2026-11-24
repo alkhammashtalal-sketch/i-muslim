@@ -11,6 +11,7 @@ import { SKY_TEXT, fill } from './strings'
 import { numberLocale } from '../../../i18n/digits'
 import { pronounce } from './pronounce'
 import { HERITAGE_HIPS } from './heritage/heritage-hips'
+import { langDir } from '../../../../../shared/langs'
 
 const DAY = 86_400_000
 /** `ltr`: a number written left to right in its own isolate (a minus sign before the digits). */
@@ -174,6 +175,9 @@ export function directionName(az: number, lang: Lang): string {
   const k = Math.round((((az % 360) + 360) % 360) / 45) % 8
   return [p.n, `${p.n} ${p.e}`, p.e, `${p.s} ${p.e}`, p.s, `${p.s} ${p.w}`, p.w, `${p.n} ${p.w}`][k]
 }
+/** The comma that joins two parts of a value (decision 276): «، » in the Arabic-script languages (the right-to-left ones of
+ *  shared/langs: ar, ur, fa, ps, ku), «, » in every other. */
+export const joinComma = (lang: string): string => (langDir(lang) === 'rtl' ? '، ' : ', ')
 export function planetCard(p: PlanetPlace, lang: Lang): Card {
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
   const ar = lang === 'ar'
@@ -183,7 +187,7 @@ export function planetCard(p: PlanetPlace, lang: Lang): Card {
   const alt = Math.round(p.alt)
   const rows: Row[] = [
     { label: t.arName, value: PLANET_AR[p.id].ar, ...(pron ? { sub: pron } : {}), source: '' },
-    { label: t.v.direction, value: alt > 0 ? `${dir}، ${fill(t.v.aboveHorizon, { n: num(lang, alt) })}` : dir, source: src },
+    { label: t.v.direction, value: alt > 0 ? `${dir}${joinComma(lang)}${fill(t.v.aboveHorizon, { n: num(lang, alt) })}` : dir, source: src },
     { label: t.magnitude, value: magnitudeText(lang, p.mag), source: src, ltr: true },
   ]
   return { kind: 'star', title: planetLabel(p.id, lang), lines: [t.v.planet], rows }

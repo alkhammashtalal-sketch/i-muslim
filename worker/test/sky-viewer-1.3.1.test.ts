@@ -6,6 +6,7 @@ import { describe, expect, it } from 'vitest'
 import { BASE_LANGS, PACK_LANGS } from '../../shared/langs'
 import { SKY_TEXT } from '../../web/src/v2/home/sky/strings'
 import { PLANETS, bodies, horizontal, lstDeg, precessor, planets } from '../../web/src/v2/home/sky/engine/astro'
+import { joinComma, planetCard } from '../../web/src/v2/home/sky/info'
 import { COMPASS8, FOV_MAX, FOV_MIN, compass8, dayness, dragBy, offsetClamp, pickLabels, projectViewer, trackFrac, trackOffset, viewClamp, viewOpening, viewerSky, viewerTime, viewerXY, zoomBy, type ViewState } from '../../web/src/v2/home/sky/engine/viewer'
 
 const MAKKAH = { lat: 21.4225, lng: 39.8262 }
@@ -136,5 +137,22 @@ describe('the viewer’s strings in the 32 languages (the existing strings.ts + 
       expect(t['v.hourStep'], code).toContain('{n}')
       expect(t['v.tz'], code).toContain('{place}')
     }
+  })
+})
+
+describe('planetCard joins direction and altitude with the language’s own comma (decision 276)', () => {
+  const p = { id: 'jupiter' as const, ra: 0, dec: 0, alt: 30, az: 225, mag: -2 }
+  const value = (lang: string) => planetCard(p, lang as never).rows[1].value
+  it('«، » in the Arabic-script languages, «, » elsewhere, never the other', () => {
+    for (const l of ['ar', 'ur', 'fa', 'ps', 'ku']) expect(joinComma(l), l).toBe('، ')
+    for (const l of ['en', 'fr', 'tr', 'id', 'hi', 'bn', 'zh', 'ha', 'am']) expect(joinComma(l), l).toBe(', ')
+    for (const l of ['ar', 'ur']) expect(value(l), l).toContain('، ')
+    for (const l of ['en', 'fr', 'tr', 'id', 'ms', 'es', 'hi', 'bn']) {
+      expect(value(l), l).not.toContain('،')
+      expect(value(l), l).toContain(', ')
+    }
+  })
+  it('below the horizon, the direction alone', () => {
+    expect(planetCard({ ...p, alt: -5 }, 'en').rows[1].value).not.toMatch(/[،,]/)
   })
 })

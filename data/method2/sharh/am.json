@@ -12166,96 +12166,6 @@
    "translator": "Claude Opus 5.5"
   },
   {
-   "id": "3743:benefits",
-   "hadith": "3743",
-   "field": "benefits",
-   "ar": [
-    "حكمة النبي -صلى الله عليه وسلم- في تأليف القلوب.",
-    "فعل هذا الرجل لما تكلم بهذا الكلام على الملأ من باب نشر الفوضى بين المسلمين.",
-    "عداوة المنافقين للنبي -صلى الله عليه وسلم-.",
-    "تأكيد الفعل بالقسم.",
-    "جواز نقل الخبر على غير وجه الإفساد، لبيان حال القائل والتحذير منه.",
-    "الرسول -صلى الله عليه وسلم- بشرٌ، يتأثر بما يتأثر به البشر، من غضب ونحو ذلك.",
-    "أعظم الناس عدلا وأشدهم خوفا من الله -تعالى- وأكثرهم علما به هم أنبياء الله ورسله.",
-    "سعة حلمه -صلى الله عليه وسلم-، وكذلك الأنبياء من قبله.",
-    "تأسي النبي -صلى الله عليه وسلم- بإخوانه الأنبياء؛ تحقيقا لقوله -تعالى-: (فبهداهم اقتده).",
-    "استحباب الإِعراض عن الجاهلين.",
-    "حرص ابن مسعود -رضي الله عنه- على عدم إغضاب النبي -صلى الله عليه وسلم-."
-   ],
-   "version": "v1.7.0",
-   "url": "https://hadeethenc.com/ar/browse/hadith/3743",
-   "sentences": [
-    "ልቦችን በማላመድ ረገድ የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ጥበብ።",
-    "ይህ ሰው ይህንን ንግግር በሕዝብ ፊት መናገሩ በሙስሊም ማኅበረሰብ መካከል ሁከትን ከማሰራጨት ዓይነት ነው።",
-    "የሙናፊቆች ለነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ያላቸው ጠላትነት።",
-    "ድርጊትን በመሓላ ማጠናከር።",
-    "ለማበላሸት ሳይሆን የተናጋሪውን ሁኔታ ለማሳየትና ከእርሱ ለማስጠንቀቅ ወሬን ማስተላለፍ ይፈቀዳል።",
-    "መልክተኛው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ሰው ናቸው፤ እንደ ቁጣና መሰል ነገሮች ሰዎችን በሚነካው ይነካሉ።",
-    "ከሰዎች በፍትሕ ታላቆቹ፣ አላህ ተዓላን በመፍራት ብርቱዎቹና ስለ እርሱ በእውቀት የበዙት የአላህ ነቢያትና መልክተኞቹ ናቸው።",
-    "የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የትዕግስታቸው ስፋት፣ እንዲሁም ከእርሳቸው በፊት የነበሩት ነቢያት ትዕግስት።",
-    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ወንድሞቻቸውን ነቢያትን አርአያ ማድረጋቸው፤",
-    "የአላህ ተዓላን ቃል ለመፈጸም፦ (ፈቢሁዳሁሙ እቅተዲህ) [6:90]።",
-    "ከመሃይማን መራቅ ተወዳጅ ነው።",
-    "ኢብኑ መስዑድ አላህ መልካም ሥራውን ይውደድለትና ነቢዩን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ላለማስቆጣት ያለው ጉጉት።"
-   ],
-   "breaks": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    10,
-    11
-   ],
-   "text": [
-    "ልቦችን በማላመድ ረገድ የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ጥበብ።",
-    "ይህ ሰው ይህንን ንግግር በሕዝብ ፊት መናገሩ በሙስሊም ማኅበረሰብ መካከል ሁከትን ከማሰራጨት ዓይነት ነው።",
-    "የሙናፊቆች ለነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ያላቸው ጠላትነት።",
-    "ድርጊትን በመሓላ ማጠናከር።",
-    "ለማበላሸት ሳይሆን የተናጋሪውን ሁኔታ ለማሳየትና ከእርሱ ለማስጠንቀቅ ወሬን ማስተላለፍ ይፈቀዳል።",
-    "መልክተኛው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ሰው ናቸው፤ እንደ ቁጣና መሰል ነገሮች ሰዎችን በሚነካው ይነካሉ።",
-    "ከሰዎች በፍትሕ ታላቆቹ፣ አላህ ተዓላን በመፍራት ብርቱዎቹና ስለ እርሱ በእውቀት የበዙት የአላህ ነቢያትና መልክተኞቹ ናቸው።",
-    "የነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የትዕግስታቸው ስፋት፣ እንዲሁም ከእርሳቸው በፊት የነበሩት ነቢያት ትዕግስት።",
-    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ወንድሞቻቸውን ነቢያትን አርአያ ማድረጋቸው፤ የአላህ ተዓላን ቃል ለመፈጸም፦ (ፈቢሁዳሁሙ እቅተዲህ) [6:90]።",
-    "ከመሃይማን መራቅ ተወዳጅ ነው።",
-    "ኢብኑ መስዑድ አላህ መልካም ሥራውን ይውደድለትና ነቢዩን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ላለማስቆጣት ያለው ጉጉት።"
-   ],
-   "backSentences": [
-    "The wisdom of the Prophet, peace and blessings of Allah be upon him, in drawing hearts.",
-    "This man speaking these words in public is of the kind of spreading disorder among the Muslims.",
-    "The enmity of the hypocrites towards the Prophet, peace and blessings of Allah be upon him.",
-    "Confirming an act with an oath.",
-    "It is permitted to pass on news without intending mischief, to make clear the state of the speaker and to warn about him.",
-    "The Messenger, peace and blessings of Allah be upon him, is a human being; he too is affected by what humans are affected by, such as anger.",
-    "The greatest of people in justice, the most fearful of Allah the Exalted, and the most knowledgeable about Him are the prophets of Allah and His messengers.",
-    "The breadth of the forbearance of the Prophet, peace and blessings of Allah be upon him, and likewise that of the prophets who came before him.",
-    "The Prophet, peace and blessings of Allah be upon him, taking his brothers the prophets as an example;",
-    "in fulfilment of this saying of Allah the Exalted: (fa bihudāhumu iqtadih) [6:90].",
-    "Turning away from the ignorant is recommended.",
-    "The eagerness of Ibn Mas'ud, may Allah be pleased with him, not to anger the Prophet, peace and blessings of Allah be upon him."
-   ],
-   "backTranslation": "The wisdom of the Prophet, peace and blessings of Allah be upon him, in drawing hearts. This man speaking these words in public is of the kind of spreading disorder among the Muslims. The enmity of the hypocrites towards the Prophet, peace and blessings of Allah be upon him. Confirming an act with an oath. It is permitted to pass on news without intending mischief, to make clear the state of the speaker and to warn about him. The Messenger, peace and blessings of Allah be upon him, is a human being; he too is affected by what humans are affected by, such as anger. The greatest of people in justice, the most fearful of Allah the Exalted, and the most knowledgeable about Him are the prophets of Allah and His messengers. The breadth of the forbearance of the Prophet, peace and blessings of Allah be upon him, and likewise that of the prophets who came before him. The Prophet, peace and blessings of Allah be upon him, taking his brothers the prophets as an example; in fulfilment of this saying of Allah the Exalted: (fa bihudāhumu iqtadih) [6:90]. Turning away from the ignorant is recommended. The eagerness of Ibn Mas'ud, may Allah be pleased with him, not to anger the Prophet, peace and blessings of Allah be upon him.",
-   "glossaryTerms": [
-    "s.allah",
-    "s.muslim",
-    "s.nabi",
-    "s.ra",
-    "s.rasul",
-    "s.saw",
-    "s.taala"
-   ],
-   "keptArabic": [],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
-   "translator": "Claude Opus 5.5"
-  },
-  {
    "id": "3745:sharh",
    "hadith": "3745",
    "field": "sharh",
@@ -18247,6 +18157,10 @@
   {
    "id": "4507:sharh",
    "reason": "Sentence 4 quotes, after «لقوله صلى الله عليه وسلم», «هي رُخْصَةٌ من الله» (the checker asks to declare it or leave the row), and sentence 6 quotes Abu Dawud's narration «يَا رَسُولَ اللَّهِ إِنِّي صَاحِبُ ظَهْرٍ أُعَالِجُهُ … وَأَنَا أَجِدُ الْقُوَّةَ..» «الحديث»: words of other narrations of Hamzah ibn Amr's question (Muslim; Abu Dawud), in no HadeethEnc Arabic text of our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37 and the coordinator's ruling (other-narration words): left out; 4507:benefits translated. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3743:benefits",
+   "reason": "Sentence 10 writes the ayah «فبهداهم اقتده» [6:90] as a transliteration in the am script («ፈቢሁዳሁሙ እቅተዲህ»), a pronunciation we made with no source, against decision 62(ب); decision 62(ج) wants the ayah letters from our data, a form the checker cannot yet place here (decision 315): left out; 3743:sharh kept. Claude Opus 5.5, 24 Nov 2026."
   }
  ]
 }

@@ -12038,96 +12038,6 @@
    "translator": "Claude Opus 5.5"
   },
   {
-   "id": "3743:benefits",
-   "hadith": "3743",
-   "field": "benefits",
-   "ar": [
-    "حكمة النبي -صلى الله عليه وسلم- في تأليف القلوب.",
-    "فعل هذا الرجل لما تكلم بهذا الكلام على الملأ من باب نشر الفوضى بين المسلمين.",
-    "عداوة المنافقين للنبي -صلى الله عليه وسلم-.",
-    "تأكيد الفعل بالقسم.",
-    "جواز نقل الخبر على غير وجه الإفساد، لبيان حال القائل والتحذير منه.",
-    "الرسول -صلى الله عليه وسلم- بشرٌ، يتأثر بما يتأثر به البشر، من غضب ونحو ذلك.",
-    "أعظم الناس عدلا وأشدهم خوفا من الله -تعالى- وأكثرهم علما به هم أنبياء الله ورسله.",
-    "سعة حلمه -صلى الله عليه وسلم-، وكذلك الأنبياء من قبله.",
-    "تأسي النبي -صلى الله عليه وسلم- بإخوانه الأنبياء؛ تحقيقا لقوله -تعالى-: (فبهداهم اقتده).",
-    "استحباب الإِعراض عن الجاهلين.",
-    "حرص ابن مسعود -رضي الله عنه- على عدم إغضاب النبي -صلى الله عليه وسلم-."
-   ],
-   "version": "v1.7.0",
-   "url": "https://hadeethenc.com/ar/browse/hadith/3743",
-   "sentences": [
-    "ഹൃദയങ്ങളെ ഇണക്കുന്നതിൽ നബി ﷺ യുടെ യുക്തി.",
-    "ഈ മനുഷ്യൻ ജനമധ്യത്തിൽ ഈ വാക്ക് പറഞ്ഞത് മുസ്‌ലിംകൾക്കിടയിൽ കുഴപ്പം പരത്തുന്ന ഇനത്തിൽ പെട്ടതാണ്.",
-    "നബി ﷺ യോടുള്ള കപടവിശ്വാസികളുടെ ശത്രുത.",
-    "പ്രവൃത്തിയെ സത്യം കൊണ്ട് ഉറപ്പിക്കൽ.",
-    "കുഴപ്പം ഉദ്ദേശിക്കാതെ, പറഞ്ഞവന്റെ അവസ്ഥ വ്യക്തമാക്കാനും അവനെക്കുറിച്ച് മുന്നറിയിപ്പ് നൽകാനും വാർത്ത കൈമാറൽ അനുവദനീയമാണ്.",
-    "റസൂൽ ﷺ ഒരു മനുഷ്യനാണ്; കോപം പോലെ മനുഷ്യരെ ബാധിക്കുന്നത് അദ്ദേഹത്തെയും ബാധിക്കും.",
-    "ജനങ്ങളിൽ നീതിയിൽ ഏറ്റവും വലിയവരും അല്ലാഹു തആലായെ ഏറ്റവും ഭയപ്പെടുന്നവരും അവനെക്കുറിച്ച് ഏറ്റവും അറിവുള്ളവരും അല്ലാഹുവിന്റെ നബിമാരും റസൂൽമാരുമാണ്.",
-    "നബി ﷺ യുടെ സഹനത്തിന്റെ വിശാലത, അതുപോലെ അദ്ദേഹത്തിനു മുമ്പുള്ള നബിമാരുടേതും.",
-    "നബി ﷺ തന്റെ സഹോദരങ്ങളായ നബിമാരെ മാതൃകയാക്കിയത്;",
-    "അല്ലാഹു തആലായുടെ ഈ വചനം നടപ്പാക്കിക്കൊണ്ട്: (ഫബിഹുദാഹുമുഖ്തദിഹ്) [6:90].",
-    "അവിവേകികളിൽ നിന്ന് തിരിഞ്ഞുകളയൽ അഭികാമ്യമാണ്.",
-    "നബി ﷺ യെ കോപിപ്പിക്കാതിരിക്കാനുള്ള ഇബ്നു മസ്ഊദ് റദിയല്ലാഹു അൻഹുവിന്റെ താൽപര്യം."
-   ],
-   "breaks": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    10,
-    11
-   ],
-   "text": [
-    "ഹൃദയങ്ങളെ ഇണക്കുന്നതിൽ നബി ﷺ യുടെ യുക്തി.",
-    "ഈ മനുഷ്യൻ ജനമധ്യത്തിൽ ഈ വാക്ക് പറഞ്ഞത് മുസ്‌ലിംകൾക്കിടയിൽ കുഴപ്പം പരത്തുന്ന ഇനത്തിൽ പെട്ടതാണ്.",
-    "നബി ﷺ യോടുള്ള കപടവിശ്വാസികളുടെ ശത്രുത.",
-    "പ്രവൃത്തിയെ സത്യം കൊണ്ട് ഉറപ്പിക്കൽ.",
-    "കുഴപ്പം ഉദ്ദേശിക്കാതെ, പറഞ്ഞവന്റെ അവസ്ഥ വ്യക്തമാക്കാനും അവനെക്കുറിച്ച് മുന്നറിയിപ്പ് നൽകാനും വാർത്ത കൈമാറൽ അനുവദനീയമാണ്.",
-    "റസൂൽ ﷺ ഒരു മനുഷ്യനാണ്; കോപം പോലെ മനുഷ്യരെ ബാധിക്കുന്നത് അദ്ദേഹത്തെയും ബാധിക്കും.",
-    "ജനങ്ങളിൽ നീതിയിൽ ഏറ്റവും വലിയവരും അല്ലാഹു തആലായെ ഏറ്റവും ഭയപ്പെടുന്നവരും അവനെക്കുറിച്ച് ഏറ്റവും അറിവുള്ളവരും അല്ലാഹുവിന്റെ നബിമാരും റസൂൽമാരുമാണ്.",
-    "നബി ﷺ യുടെ സഹനത്തിന്റെ വിശാലത, അതുപോലെ അദ്ദേഹത്തിനു മുമ്പുള്ള നബിമാരുടേതും.",
-    "നബി ﷺ തന്റെ സഹോദരങ്ങളായ നബിമാരെ മാതൃകയാക്കിയത്; അല്ലാഹു തആലായുടെ ഈ വചനം നടപ്പാക്കിക്കൊണ്ട്: (ഫബിഹുദാഹുമുഖ്തദിഹ്) [6:90].",
-    "അവിവേകികളിൽ നിന്ന് തിരിഞ്ഞുകളയൽ അഭികാമ്യമാണ്.",
-    "നബി ﷺ യെ കോപിപ്പിക്കാതിരിക്കാനുള്ള ഇബ്നു മസ്ഊദ് റദിയല്ലാഹു അൻഹുവിന്റെ താൽപര്യം."
-   ],
-   "backSentences": [
-    "The wisdom of the Prophet, peace and blessings of Allah be upon him, in drawing hearts.",
-    "This man speaking these words in public is of the kind of spreading disorder among the Muslims.",
-    "The enmity of the hypocrites towards the Prophet, peace and blessings of Allah be upon him.",
-    "Confirming an act with an oath.",
-    "It is permitted to pass on news without intending mischief, to make clear the state of the speaker and to warn about him.",
-    "The Messenger, peace and blessings of Allah be upon him, is a human being; he too is affected by what humans are affected by, such as anger.",
-    "The greatest of people in justice, the most fearful of Allah the Exalted, and the most knowledgeable about Him are the prophets of Allah and His messengers.",
-    "The breadth of the forbearance of the Prophet, peace and blessings of Allah be upon him, and likewise that of the prophets who came before him.",
-    "The Prophet, peace and blessings of Allah be upon him, taking his brothers the prophets as an example;",
-    "in fulfilment of this saying of Allah the Exalted: (fa bihudāhumu iqtadih) [6:90].",
-    "Turning away from the ignorant is recommended.",
-    "The eagerness of Ibn Mas'ud, may Allah be pleased with him, not to anger the Prophet, peace and blessings of Allah be upon him."
-   ],
-   "backTranslation": "The wisdom of the Prophet, peace and blessings of Allah be upon him, in drawing hearts. This man speaking these words in public is of the kind of spreading disorder among the Muslims. The enmity of the hypocrites towards the Prophet, peace and blessings of Allah be upon him. Confirming an act with an oath. It is permitted to pass on news without intending mischief, to make clear the state of the speaker and to warn about him. The Messenger, peace and blessings of Allah be upon him, is a human being; he too is affected by what humans are affected by, such as anger. The greatest of people in justice, the most fearful of Allah the Exalted, and the most knowledgeable about Him are the prophets of Allah and His messengers. The breadth of the forbearance of the Prophet, peace and blessings of Allah be upon him, and likewise that of the prophets who came before him. The Prophet, peace and blessings of Allah be upon him, taking his brothers the prophets as an example; in fulfilment of this saying of Allah the Exalted: (fa bihudāhumu iqtadih) [6:90]. Turning away from the ignorant is recommended. The eagerness of Ibn Mas'ud, may Allah be pleased with him, not to anger the Prophet, peace and blessings of Allah be upon him.",
-   "glossaryTerms": [
-    "s.allah",
-    "s.muslim",
-    "s.nabi",
-    "s.ra",
-    "s.rasul",
-    "s.saw",
-    "s.taala"
-   ],
-   "keptArabic": [],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
-   "translator": "Claude Opus 5.5"
-  },
-  {
    "id": "3745:sharh",
    "hadith": "3745",
    "field": "sharh",
@@ -18030,6 +17940,10 @@
   {
    "id": "4507:sharh",
    "reason": "Sentence 4 quotes, after «لقوله صلى الله عليه وسلم», «هي رُخْصَةٌ من الله» (the checker asks to declare it or leave the row), and sentence 6 quotes Abu Dawud's narration «يَا رَسُولَ اللَّهِ إِنِّي صَاحِبُ ظَهْرٍ أُعَالِجُهُ … وَأَنَا أَجِدُ الْقُوَّةَ..» «الحديث»: words of other narrations of Hamzah ibn Amr's question (Muslim; Abu Dawud), in no HadeethEnc Arabic text of our data: hadiths with no number here; translating them would translate a hadith (CLAUDE.md §1); decision 37 and the coordinator's ruling (other-narration words): left out; 4507:benefits translated. Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3743:benefits",
+   "reason": "Sentence 10 writes the ayah «فبهداهم اقتده» [6:90] as a transliteration in the ml script («ഫബിഹുദാഹുമുഖ്തദിഹ്»), a pronunciation we made with no source, against decision 62(ب); decision 62(ج) wants the ayah letters from our data, a form the checker cannot yet place here (decision 315): left out; 3743:sharh kept. Claude Opus 5.5, 24 Nov 2026."
   }
  ]
 }
