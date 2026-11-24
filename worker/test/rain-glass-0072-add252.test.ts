@@ -4,7 +4,7 @@
 // context let go at each stop, so from the second start on it threw («Failed to create vertex buffer», seen in the iOS
 // simulator) and never showed again, and each start left a WebGL2 context behind (62 in one 45-minute run). Now one
 // glass lives for the app's life (web/src/v2/home/sky/full/glass.ts): made once, placed in the sky at each start and
-// taken out at each stop, its textures shrunk to one pixel between the two; the WebGL2 probe is asked once.
+// taken out at each stop, its textures shrunk to 16 × 16 between the two; the WebGL2 probe is asked once.
 import fs from 'node:fs'
 import { createRequire } from 'node:module'
 import path from 'node:path'
@@ -124,7 +124,7 @@ describe('one glass for the app’s life', () => {
     a.destroy()
     expect(h1.children.length).toBe(0)
     expect(canvas.classList.has('is-on')).toBe(false)
-    expect(made[0].resize.at(-1)).toEqual([1, 1]) // the GPU's memory back
+    expect(made[0].resize.at(-1)).toEqual([16, 16]) // the GPU's memory back (16 × 16: the blur's halvings stay above zero)
     expect(canvases.reduce((n, c) => n + (c === canvas ? c.lost : 0), 0)).toBe(0) // the context (and the library's global one) kept
 
     // the home again (a new mount: a new host), another hour's sky: the same effect, sized, its sky, its drops cleared
@@ -174,6 +174,7 @@ describe('the sky gives the glass a place, not a canvas', () => {
     expect(glass.match(/loseContext\(\)/g)?.length).toBe(1)
     expect(glass).toMatch(/gl\?\.getExtension\('WEBGL_lose_context'\)\?\.loseContext\(\)/)
     expect(glass).toMatch(/one \?\?= makeOne\(/)
-    expect(glass).toMatch(/fx\.resize\(1, 1\)/)
+    expect(glass).toMatch(/const SHRUNK = 16/)
+    expect(glass).toMatch(/fx\.resize\(SHRUNK, SHRUNK\)/)
   })
 })

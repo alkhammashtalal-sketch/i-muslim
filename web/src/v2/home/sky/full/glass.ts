@@ -13,7 +13,7 @@
 //   (loseContext): from the second start on, the new glass built on that lost context, threw («Failed to create vertex
 //   buffer») and never showed, and each try left a WebGL2 context behind. So the glass is made once, on a canvas of
 //   its own that each start places in the sky (`host`) and each stop takes out; a stop also shrinks its textures to
-//   one pixel (the GPU's memory goes back), a start sizes them again, gives it the sky as drawn now and clears the
+//   16 × 16 pixels (the GPU's memory goes back), a start sizes them again, gives it the sky as drawn now and clears the
 //   drops: the glass of each start is as before, fresh, over the sky of that moment.
 type Fx = {
   options: Record<string, unknown>
@@ -71,6 +71,8 @@ async function withDataUrls<T>(load: () => Promise<T>): Promise<T> {
   }
 }
 
+/** The glass's size between a stop and the next start, in device pixels. */
+const SHRUNK = 16
 /** The one glass: its canvas, the library's effect and the size it is drawn at (device pixels). */
 type One = { canvas: HTMLCanvasElement; fx: Fx; w: number; h: number }
 let one: Promise<One | null> | null = null
@@ -144,7 +146,7 @@ export async function startGlass(host: HTMLElement, background: HTMLCanvasElemen
   const { canvas, fx } = g
   try {
     if (!first) {
-      fx.resize(w, h) // a stop shrank it to one pixel
+      fx.resize(w, h) // a stop shrank it
       g.w = w
       g.h = h
       await fx.setBackground(background)
@@ -194,11 +196,11 @@ export async function startGlass(host: HTMLElement, background: HTMLCanvasElemen
       holder = null
       canvas.classList.remove('is-on')
       canvas.remove()
-      // its textures and drawing buffer down to one pixel until the next start: the GPU's memory goes back, the context
-      // (and with it the library's global one) stays
+      // its textures and drawing buffer down to 16 × 16 until the next start (the blur's three halvings stay above zero,
+      // so WebGL has nothing to refuse): the GPU's memory goes back, the context (and the library's global one) stays
       try {
-        fx.resize(1, 1)
-        g.w = g.h = 1
+        fx.resize(SHRUNK, SHRUNK)
+        g.w = g.h = SHRUNK
       } catch {
         // a lost context (the system's): the next start fails and the still frame stays, as without WebGL2
       }
