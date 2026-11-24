@@ -179,8 +179,14 @@ export async function applyAdhanPrefs(next: AdhanPrefs, lang: string, ask = fals
 /** Where a tapped alert leads (the url pushMessage gave it: the prayer times, or the reader for the portion). */
 export function onAlertTap(go: (path: string) => void) {
   const h = LocalNotifications.addListener('localNotificationActionPerformed', (a) => {
-    const url = (a.notification.extra as { url?: unknown } | undefined)?.url
+    const extra = a.notification.extra as { url?: unknown; kind?: unknown } | undefined
+    const url = extra?.url
     if (typeof url === 'string' && url.startsWith('/')) go(url)
+    // «الأذان كاملًا» where no alarm rings it (add-on 0072-add248 §2.2): the tap plays it inside the app (adhan-try.ts).
+    if (platform() === 'ios') {
+      const at = (a.notification.schedule as { at?: unknown } | undefined)?.at
+      void import('./adhan-try-device').then((d) => d.playFullAfterTap(extra?.kind, typeof at === 'string' ? at : at instanceof Date ? at.toISOString() : undefined)).catch(() => undefined)
+    }
   })
   return () => void h.then((x) => x.remove())
 }

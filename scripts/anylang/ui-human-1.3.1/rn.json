@@ -3604,5 +3604,14 @@
   "anwaTitle": "Hadisi ivuga ku guhuza imvura n'inyenyeri",
   "hadithRef": "{attribution}, {grade}, HadeethEnc inomero {id}",
   "openHadith": "Fungura hadisi"
+ },
+ "web/src/native/adhan-try-strings.ts#ADHAN_TRY_TEXT": {
+  "help": "Uburyo bwo gucecekesha na Focus bihagarika amajwi y'imenyesha, rero reka ijwi rya telefone rifunguye kugira wumve adhan mu gihe c'isengesho. Kwumviriza hano birakora naho telefone yoba icecetse.",
+  "test": "Gerageza adhan ubu",
+  "testSoon": "Imenyesha rya adhan rizoshika mu masegonda {n}. Reka ijwi rya telefone rifunguye kugira uryumve.",
+  "soundOff": "Amajwi y'imenyesha ry'iyi porogaramu arazimye. Yafungure mu Amagenamiterere, hanyuma Imenyesha, hanyuma Muslim.",
+  "bellsOff": "Imenyesha ry'amasengesho ntiriratangura. Fungura imenyesha rya buri sengesho ku rupapuro rw'ibihe vy'amasengesho kugira adhan igushikire ku gihe.",
+  "testTitle": "Igerageza rya adhan",
+  "testBody": "Uku ni ko adhan yumvikana igihe c'isengesho gishitse."
  }
 }

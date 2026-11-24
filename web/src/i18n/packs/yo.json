@@ -3167,5 +3167,14 @@
   "anwaTitle": "Hadīth kan nípa sísọ pé àwọn ìràwọ̀ ni òjò ti wá",
   "hadithRef": "{attribution}, {grade}, HadeethEnc nọ́mbà {id}",
   "openHadith": "Ṣí hadīth náà"
+ },
+ "web/src/native/adhan-try-strings.ts#ADHAN_TRY_TEXT": {
+  "help": "Ipo idakẹjẹ àti Ìfojúsùn máa ń pa ohùn ìfitónilétí, nítorí náà fi agogo ìpè sílẹ̀ ní títan láti gbọ́ adhan ní àkókò ìrun. Gbígbọ́ níbí ń ṣiṣẹ́ bí fóònù bá tilẹ̀ wà lórí idakẹjẹ.",
+  "test": "Gbìyànjú adhan báyìí",
+  "testSoon": "Ìfitónilétí adhan yóò dé ní ìṣẹ́jú-àáyá {n}. Fi agogo ìpè sílẹ̀ ní títan láti gbọ́ ọ.",
+  "soundOff": "Ohùn ìfitónilétí ohun èlò yìí wà ní pípa. Tan án nínú Eto, lẹ́yìn náà Ìfitónilétí, lẹ́yìn náà Muslim.",
+  "bellsOff": "A kò tíì tan ìfitónilétí ìrun. Tan ìfitónilétí ìrun kọ̀ọ̀kan ní ojú-ìwé àkókò ìrun kí adhan lè dé ọ ní àsìkò.",
+  "testTitle": "Àdánwò adhan",
+  "testBody": "Báyìí ni adhan ṣe ń dún nígbà tí àkókò ìrun bá dé."
  }
 }

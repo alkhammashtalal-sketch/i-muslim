@@ -3206,5 +3206,14 @@
   "anwaTitle": "Ein Hadith über die Zuschreibung des Regens an die Sterne",
   "hadithRef": "{attribution}, {grade}, HadeethEnc Nr. {id}",
   "openHadith": "Hadith öffnen"
+ },
+ "web/src/native/adhan-try-strings.ts#ADHAN_TRY_TEXT": {
+  "help": "Stummmodus und Fokus schalten Mitteilungstöne stumm. Lassen Sie den Klingelton eingeschaltet, um den Adhan zur Gebetszeit zu hören. Das Anhören hier funktioniert auch, wenn das Telefon stumm ist.",
+  "test": "Adhan jetzt testen",
+  "testSoon": "In {n} Sekunden kommt eine Adhan-Mitteilung. Lassen Sie den Klingelton eingeschaltet, um sie zu hören.",
+  "soundOff": "Die Töne für Mitteilungen dieser App sind aus. Schalten Sie sie unter Einstellungen, dann Mitteilungen, dann Muslim ein.",
+  "bellsOff": "Die Gebetsmitteilungen sind noch nicht eingeschaltet. Schalten Sie auf der Seite der Gebetszeiten die Mitteilung für jedes Gebet ein, damit der Adhan Sie pünktlich erreicht.",
+  "testTitle": "Adhan-Test",
+  "testBody": "So klingt der Adhan, wenn die Gebetszeit beginnt."
  }
 }

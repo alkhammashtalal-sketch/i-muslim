@@ -84,7 +84,9 @@ describe('the files carried in the app', () => {
     const swift = read('web/ios/App/App/AlertSoundsPlugin.swift')
     expect(swift).toContain('call.resolve(["ready": Self.ready(), "bundled": Self.bundled()])')
     expect(swift).toContain('Bundle.main.paths(forResourcesOfType: "caf", inDirectory: nil)')
-    expect(swift).toMatch(/url = Bundle\.main\.url\(forResource: \(name as NSString\)\.deletingPathExtension/)
+    // add248: the lookup is soundFile(_:), used by the preview and by «جرّب الأذان الآن».
+    expect(swift).toMatch(/let u = Bundle\.main\.url\(forResource: \(name as NSString\)\.deletingPathExtension/)
+    expect(swift).toMatch(/let name = call\.getString\("name"\), let f = Self\.soundFile\(name\)/)
   })
   it('stay out of the web copy and of Android (§14), and are in the register with their licence', () => {
     expect(BUNDLED_SOUNDS.android).toEqual({})

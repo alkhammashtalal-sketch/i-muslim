@@ -3245,5 +3245,14 @@
   "anwaTitle": "Un hadith sull’attribuire la pioggia alle stelle",
   "hadithRef": "{attribution}, {grade}, HadeethEnc n. {id}",
   "openHadith": "Apri l’hadith"
+ },
+ "web/src/native/adhan-try-strings.ts#ADHAN_TRY_TEXT": {
+  "help": "La modalità silenziosa e Full immersion disattivano il suono delle notifiche: tieni attiva la suoneria per sentire l’adhan all’ora della preghiera. L’ascolto qui funziona anche con il telefono in silenzioso.",
+  "test": "Prova l’adhan ora",
+  "testSoon": "Tra {n} secondi arriverà un avviso con l’adhan. Tieni attiva la suoneria per sentirlo.",
+  "soundOff": "I suoni delle notifiche di questa app sono disattivati. Attivali in Impostazioni, poi Notifiche, poi Muslim.",
+  "bellsOff": "Gli avvisi delle preghiere non sono ancora attivi. Attiva l’avviso di ogni preghiera nella pagina degli orari perché l’adhan ti raggiunga in tempo.",
+  "testTitle": "Prova dell’adhan",
+  "testBody": "Ecco come si sente l’adhan quando arriva l’ora della preghiera."
  }
 }
