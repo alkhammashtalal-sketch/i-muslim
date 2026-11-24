@@ -3190,5 +3190,14 @@
   "anwaTitle": "Một hadith về việc quy mưa cho các ngôi sao",
   "hadithRef": "{attribution}, {grade}, HadeethEnc số {id}",
   "openHadith": "Mở hadith"
+ },
+ "web/src/native/adhan-try-strings.ts#ADHAN_TRY_TEXT": {
+  "help": "Chế độ im lặng và Tập trung sẽ tắt âm thanh thông báo, vì vậy hãy bật chuông để nghe tiếng adhan vào giờ cầu nguyện. Nghe thử tại đây vẫn phát ngay cả khi điện thoại đang im lặng.",
+  "test": "Thử adhan ngay",
+  "testSoon": "Thông báo adhan sẽ đến sau {n} giây. Hãy bật chuông để nghe.",
+  "soundOff": "Âm thanh thông báo của ứng dụng này đang tắt. Hãy bật trong Cài đặt, rồi Thông báo, rồi Muslim.",
+  "bellsOff": "Thông báo giờ cầu nguyện chưa được bật. Hãy bật thông báo cho từng giờ cầu nguyện ở trang giờ cầu nguyện để adhan đến đúng giờ.",
+  "testTitle": "Thử adhan",
+  "testBody": "Đây là tiếng adhan khi đến giờ cầu nguyện."
  }
 }

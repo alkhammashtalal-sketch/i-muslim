@@ -3143,5 +3143,14 @@
   "anwaTitle": "Hadithi kuhusu kuhusisha mvua na nyota",
   "hadithRef": "{attribution}, {grade}, HadeethEnc namba {id}",
   "openHadith": "Fungua hadithi"
+ },
+ "web/src/native/adhan-try-strings.ts#ADHAN_TRY_TEXT": {
+  "help": "Hali ya kimya na Umakini huzima sauti za arifa, kwa hivyo acha mlio ukiwa umewashwa ili kusikia adhana wakati wa swala. Kusikiliza hapa hufanya kazi hata simu ikiwa kimya.",
+  "test": "Jaribu adhana sasa",
+  "testSoon": "Arifa ya adhana itafika baada ya sekunde {n}. Acha mlio ukiwa umewashwa ili uisikie.",
+  "soundOff": "Sauti za arifa za programu hii zimezimwa. Ziwashe katika Mipangilio, kisha Arifa, kisha Muslim.",
+  "bellsOff": "Arifa za swala bado hazijawashwa. Washa arifa ya kila swala kwenye ukurasa wa nyakati za swala ili adhana ikufikie kwa wakati.",
+  "testTitle": "Jaribio la adhana",
+  "testBody": "Hivi ndivyo adhana inavyosikika wakati wa swala unapofika."
  }
 }

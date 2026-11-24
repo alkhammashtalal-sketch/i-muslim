@@ -3062,5 +3062,14 @@
   "anwaTitle": "关于将雨归于星辰的一则圣训",
   "hadithRef": "{attribution}，{grade}，HadeethEnc 编号 {id}",
   "openHadith": "打开圣训"
+ },
+ "web/src/native/adhan-try-strings.ts#ADHAN_TRY_TEXT": {
+  "help": "静音模式和专注模式会关闭通知声音，因此请保持响铃开启，以便在礼拜时间听到宣礼词。在这里试听即使手机处于静音也能播放。",
+  "test": "立即试听宣礼提醒",
+  "testSoon": "{n}秒后会收到一条宣礼提醒。请保持响铃开启以便听到。",
+  "soundOff": "此应用的通知声音已关闭。请在「设置」、「通知」、「穆斯林」中开启。",
+  "bellsOff": "礼拜提醒尚未开启。请在礼拜时间页面开启每次礼拜的提醒，让宣礼词准时送达。",
+  "testTitle": "宣礼测试",
+  "testBody": "礼拜时间到时，宣礼词会这样响起。"
  }
 }

@@ -3187,5 +3187,14 @@
   "anwaTitle": "Isang hadith tungkol sa pag-uugnay ng ulan sa mga bituin",
   "hadithRef": "{attribution}, {grade}, HadeethEnc bilang {id}",
   "openHadith": "Buksan ang hadith"
+ },
+ "web/src/native/adhan-try-strings.ts#ADHAN_TRY_TEXT": {
+  "help": "Pinatatahimik ng silent mode at Focus ang tunog ng mga notification, kaya panatilihing naka-on ang ringer para marinig ang adhān sa oras ng salah. Gumagana ang pakikinig dito kahit naka-silent ang telepono.",
+  "test": "Subukan ang adhān ngayon",
+  "testSoon": "Darating ang notification ng adhān sa loob ng {n} segundo. Panatilihing naka-on ang ringer para marinig ito.",
+  "soundOff": "Naka-off ang mga tunog ng notification ng app na ito. I-on ang mga ito sa Mga setting, pagkatapos Mga notification, pagkatapos Muslim.",
+  "bellsOff": "Hindi pa naka-on ang mga alerto ng salah. I-on ang alerto ng bawat salah sa pahina ng mga oras ng salah para dumating sa oras ang adhān.",
+  "testTitle": "Pagsubok ng adhān",
+  "testBody": "Ganito tumutunog ang adhān pagdating ng oras ng salah."
  }
 }

@@ -9,11 +9,17 @@
 //     in Safari 17+ and the iPhone app) and gives it back after.
 // Streaming needs no hash: the file is read as it plays, from our own server; the manifest's SHA-256 checks the alert
 // clips the phone keeps (alert-sounds-device.ts). Pure parts first (worker/test/adhan-player-0072.test.ts).
+// In the iPhone app (add-on 0072-add248 §1.1, §2.1) the adhan plays natively (AlertSounds.preview: AVAudioPlayer for a
+// file the app carries or keeps, AVPlayer for our server's recording) under the .playback audio session: a web view's
+// <audio> plays in the app's default session, which the ring/silent switch mutes, and navigator.audioSession did not
+// lift that in build 31, so «استمع» stayed silent. A file (`local`) needs no connection; a stream that cannot start
+// falls back to `fallback`, the same voice's opening carried in the app. Android keeps the web view's player.
 import { useSyncExternalStore } from 'react'
 import { API_BASE } from '../../api/base'
 import { EMPTY_MANIFEST, MANIFEST_PATH, parseManifest, type SoundManifest } from '../../native/alert-sounds'
 import { stopListening } from '../../listen/engine'
 import { setAudioSession } from '../../voice/session'
+import { platform } from '../../native/platform'
 
 export const ADHAN_PRAYERS = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as const
 export type AdhanPrayer = (typeof ADHAN_PRAYERS)[number]
@@ -75,10 +81,62 @@ function wire() {
 
 let cut: ReturnType<typeof setTimeout> | null = null
 
+/** The iPhone app plays the adhan natively (add-on 0072-add248 §2.1); Android and the browser, the web view's player. */
+export const nativeAdhan = () => platform() === 'ios'
+
+type NativeOpts = { volume?: number; stopAfter?: number; local?: string; fallback?: string }
+/** What the native player is asked, in order: the kept/carried file first when given, else our server's recording,
+ *  then the opening carried in the app when the stream cannot start. Pure (worker/test/adhan-248.test.ts). */
+export function nativeSteps(path: string, opts: NativeOpts): ({ name: string } | { url: string })[] {
+  const out: ({ name: string } | { url: string })[] = []
+  if (opts.local) out.push({ name: opts.local })
+  else if (path) out.push({ url: API_BASE + path })
+  if (opts.fallback && opts.fallback !== opts.local) out.push({ name: opts.fallback })
+  return out
+}
+
+/** How long the native sound plays before its state clears: the shorter of `stopAfter` and its own length; null when
+ *  neither is known (it then plays until stopped). */
+export function nativeSeconds(stopAfter: number | undefined, seconds: number | undefined): number | null {
+  const xs = [stopAfter, seconds].filter((x): x is number => typeof x === 'number' && Number.isFinite(x) && x > 0)
+  return xs.length ? Math.min(...xs) : null
+}
+
+let run = 0
+function playNative(prayer: string, path: string, opts: NativeOpts) {
+  const mine = ++run
+  const volume = Math.min(1, Math.max(0, opts.volume ?? 1))
+  const live = () => mine === run && state?.prayer === prayer
+  set({ prayer, status: 'loading' })
+  void import('../../native/alert-sounds-device')
+    .then(async ({ AlertSounds }) => {
+      let r: { ok: boolean; seconds?: number } = { ok: false }
+      for (const step of nativeSteps(path, opts)) {
+        if (!live()) break
+        r = await AlertSounds.preview({ ...step, volume }).catch(() => ({ ok: false }))
+        if (r.ok) break
+      }
+      if (!live()) {
+        // Stopped while it was starting: nothing keeps playing.
+        if (r.ok && mine === run) void AlertSounds.stopPreview().catch(() => undefined)
+        return
+      }
+      if (!r.ok) return set({ prayer, status: 'error' })
+      set({ prayer, status: 'playing' })
+      const secs = nativeSeconds(opts.stopAfter, r.seconds)
+      if (secs) cut = setTimeout(() => live() && stopAdhan(), secs * 1000 + 250)
+    })
+    .catch(() => live() && set({ prayer, status: 'error' }))
+}
+
 /** Stop the adhan, if it plays. */
 export function stopAdhan() {
   if (cut) clearTimeout(cut)
   cut = null
+  if (nativeAdhan()) {
+    run++
+    if (state) void import('../../native/alert-sounds-device').then((d) => d.AlertSounds.stopPreview()).catch(() => undefined)
+  }
   if (!audio && !state) return
   if (audio) {
     audio.pause()
@@ -91,8 +149,9 @@ export function stopAdhan() {
 
 /** The tap on a prayer's button: plays its adhan, or stops it when it is the one playing. Call it from the tap itself:
  *  iOS plays sound only inside one. `volume` (0–1, «لكل صلاة صوتها»'s level) and `stopAfter` (seconds: the settings'
- *  preview of the short adhan, which is the opening of the same recording) are the settings' own. */
-export function toggleAdhan(prayer: string, path: string, opts: { volume?: number; stopAfter?: number } = {}) {
+ *  preview of the short adhan, which is the opening of the same recording) are the settings' own; `local` and
+ *  `fallback` (a file name the app keeps or carries) are read by the iPhone's native player only. */
+export function toggleAdhan(prayer: string, path: string, opts: NativeOpts = {}) {
   wire()
   if (state?.prayer === prayer && state.status !== 'error') return stopAdhan()
   stopAdhan()
@@ -103,6 +162,7 @@ export function toggleAdhan(prayer: string, path: string, opts: { volume?: numbe
   } finally {
     starting = false
   }
+  if (nativeAdhan()) return playNative(prayer, path, opts)
   audio ??= new Audio()
   const a = audio
   a.preload = 'auto'

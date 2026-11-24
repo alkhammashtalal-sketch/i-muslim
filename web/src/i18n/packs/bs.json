@@ -3136,5 +3136,14 @@
   "anwaTitle": "Hadis o pripisivanju kiše zvijezdama",
   "hadithRef": "{attribution}, {grade}, HadeethEnc br. {id}",
   "openHadith": "Otvori hadis"
+ },
+ "web/src/native/adhan-try-strings.ts#ADHAN_TRY_TEXT": {
+  "help": "Nečujni način i Fokus utišavaju zvuk obavijesti, zato držite zvono uključenim da biste čuli ezan u vrijeme namaza. Slušanje ovdje radi i kada je telefon utišan.",
+  "test": "Isprobajte ezan sada",
+  "testSoon": "Obavijest s ezanom stići će za {n} sekundi. Držite zvono uključenim da je čujete.",
+  "soundOff": "Zvukovi obavijesti ove aplikacije su isključeni. Uključite ih u Postavkama, zatim Obavijesti, zatim Muslim.",
+  "bellsOff": "Obavijesti za namaz još nisu uključene. Uključite obavijest za svaki namaz na stranici s vaktijom da vam ezan stigne na vrijeme.",
+  "testTitle": "Proba ezana",
+  "testBody": "Ovako se čuje ezan kada nastupi vrijeme namaza."
  }
 }

@@ -3255,5 +3255,14 @@
   "anwaTitle": "Um hadith sobre atribuir a chuva às estrelas",
   "hadithRef": "{attribution}, {grade}, HadeethEnc n.º {id}",
   "openHadith": "Abrir o hadith"
+ },
+ "web/src/native/adhan-try-strings.ts#ADHAN_TRY_TEXT": {
+  "help": "O modo silencioso e o Foco silenciam os sons das notificações, então mantenha o toque ativado para ouvir o adhan na hora da oração. Ouvir aqui funciona mesmo com o telefone no silencioso.",
+  "test": "Testar o adhan agora",
+  "testSoon": "Um alerta do adhan chegará em {n} segundos. Mantenha o toque ativado para ouvi-lo.",
+  "soundOff": "Os sons das notificações deste app estão desativados. Ative-os em Ajustes, depois Notificações, depois Muslim.",
+  "bellsOff": "Os alertas das orações ainda não estão ativados. Ative o alerta de cada oração na página de horários para que o adhan chegue na hora.",
+  "testTitle": "Teste do adhan",
+  "testBody": "É assim que o adhan soa quando chega a hora da oração."
  }
 }

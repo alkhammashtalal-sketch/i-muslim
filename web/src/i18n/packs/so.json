@@ -3136,5 +3136,14 @@
   "anwaTitle": "Xadiis ku saabsan in roobka xiddigaha loo nisbeeyo",
   "hadithRef": "{attribution}, {grade}, HadeethEnc lambarka {id}",
   "openHadith": "Fur xadiiska"
+ },
+ "web/src/native/adhan-try-strings.ts#ADHAN_TRY_TEXT": {
+  "help": "Habka aamusnaanta iyo Diiradda waxay damiyaan codka ogeysiisyada, markaa dhawaaqa daar si aad u maqasho aadaanka waqtiga salaadda. Dhegeysiga halkan wuu shaqeeyaa xitaa marka taleefanku aamusan yahay.",
+  "test": "Hadda tijaabi aadaanka",
+  "testSoon": "Ogeysiis aadaan ah ayaa iman doona {n} ilbiriqsi kadib. Dhawaaqa daar si aad u maqasho.",
+  "soundOff": "Codadka ogeysiisyada app-kan waa dansan yihiin. Ka daar Dejinta, kadib Ogeysiisyada, kadib Muslim.",
+  "bellsOff": "Ogeysiisyada salaadda weli lama daarin. Bogga waqtiyada salaadda ka daar ogeysiiska salaad kasta si aadaanku kuugu yimaado waqtigiisa.",
+  "testTitle": "Tijaabada aadaanka",
+  "testBody": "Sidan ayaa aadaanka loo maqlaa marka waqtiga salaaddu yimaado."
  }
 }

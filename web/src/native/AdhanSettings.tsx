@@ -10,11 +10,14 @@ import { stopAdhan, toggleAdhan, useAdhan } from '../v2/daily/adhan-player'
 import { EMPTY_MANIFEST, usable, type SoundChoice, type SoundManifest } from './alert-sounds'
 import type { DeviceVoice } from './alert-sounds-device'
 import { ADHAN_MODES, IQAMA_MINUTES, loadAdhanPrefs, modeFor, muezzinFor, PRAYERS, VOLUME_STEPS, withMode, withMuezzin, type AdhanMode, type AdhanPrefs, type Muezzin, type Prayer } from './adhan-prefs'
-import { fullId, muezzinsFor, shortId } from './adhan-sound'
+import { alarmId, fullId, muezzinsFor, shortId } from './adhan-sound'
 import { ADHAN_TEXT, prayerName } from './adhan-strings'
 import { isAndroid, platform } from './platform'
 import { ALERT_TEXT, withMin } from './alert-strings'
 import { numberLocale } from '../i18n'
+import { anyPrayerBell, previewOpts, TEST_SECONDS } from './adhan-try'
+import { ADHAN_TRY_TEXT } from './adhan-try-strings'
+import { loadPushPrefs } from '../v2/daily/push'
 import './adhan-settings.css'
 
 /** The modes a prayer may take on this phone: the recorded ones only when a recording for it is offered. */
@@ -46,12 +49,24 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
   const [busy, setBusy] = useState<string | null>(null)
   const [msg, setMsg] = useState<string | null>(null)
   const playing = useAdhan()
+  // «جرّب الأذان الآن» and the honest line (add-on 0072-add248 §2.3, §2.4); the app's notification sound setting.
+  const tt = ADHAN_TRY_TEXT[lang] ?? ADHAN_TRY_TEXT.ar
+  const [trying, setTrying] = useState(false)
+  const [tryMsg, setTryMsg] = useState<string | null>(null)
+  const [soundOff, setSoundOff] = useState(false)
+  const bellsOn = anyPrayerBell(loadPushPrefs().bells)
 
   useEffect(() => {
     let alive = true
     void import('./alert-sounds-device')
       .then((d) => d.serverManifest())
       .then((x) => alive && setM(x), () => undefined)
+    if (os === 'ios') {
+      // What the system holds for the app, in the log (§1.3), and whether its notification sounds are off.
+      void import('./adhan-try-device')
+        .then((d) => d.adhanDiagnose())
+        .then((r) => alive && setSoundOff(r?.sound === 'disabled'), () => undefined)
+    }
     if (os === 'ios')
       void import('./adhan-alarm-ios')
         .then((a) => a.AdhanAlarm.available())
@@ -124,7 +139,9 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
   }
 
   /** «استمع»: the recorded ones stream from our server inside the app (the short one is the recording's opening); the
-   *  calm tone and the spoken reminder play from the phone. Pressed again, it stops. */
+   *  calm tone and the spoken reminder play from the phone. Pressed again, it stops. On the iPhone (add-on 0072-add248
+   *  §2.1) all play natively under .playback: the opening from its file on the phone (the Doha one is carried in the
+   *  app, so no connection is needed), the full adhan streamed with that opening behind it. */
   const preview = async (p: Prayer, mode: AdhanMode) => {
     const key = `preview-${p}-${mode}`
     if (busy === key || playing?.prayer === key) {
@@ -139,6 +156,13 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
       const full = usable(m, fullId(p, z), nos) ?? usable(m, fullId(p, 'doha'), nos)
       const f = full?.files.ios ?? full?.files.android
       const clip = usable(m, shortId(p, z), nos)?.files[nos]
+      if (nos === 'ios') {
+        const ready = await import('./adhan-try-device').then((d) => d.readyNow(), () => ({}) as Record<string, string>)
+        const o = previewOpts(mode, p, z, ready, clip?.seconds, prefs.volume)
+        if (!f && !('local' in o) && !('fallback' in o)) return setMsg(t.previewFailed)
+        toggleAdhan(key, f?.path ?? '', o)
+        return
+      }
       if (!f) return setMsg(t.previewFailed)
       toggleAdhan(key, f.path, { volume: prefs.volume, stopAfter: mode === 'short' ? (clip?.seconds ?? 20) : undefined })
       return
@@ -162,9 +186,23 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
     }
   }
 
-  const fullHint = () => {
+  // The alarm is said only when it can ring: AlarmKit allowed and the prayer's alarm file offered (add-on 0072-add248 §1.4:
+  // build 31 said «بمنبّه من النظام» while the manifest held no alarm file, so the opening alone rang).
+  const fullHint = (p: Prayer) => {
     if (isAndroid()) return exact === false ? t.fullFallback : t.fullAndroid
-    return alarm === 'ok' ? t.fullAlarm : alarm === 'denied' ? t.alarmDenied : t.fullFallback
+    const file = !!usable(m, alarmId(p, muezzinFor(prefs, p)), 'ios')
+    return alarm === 'ok' && file ? t.fullAlarm : alarm === 'denied' ? t.alarmDenied : t.fullFallback
+  }
+
+  const tryNow = async () => {
+    setTrying(true)
+    setTryMsg(null)
+    const d = await import('./adhan-try-device')
+    const r = await d.testAdhanNow(lang).catch(() => 'error' as const)
+    setTrying(false)
+    const a = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
+    if (r === 'soundOff') setSoundOff(true)
+    setTryMsg(r === 'ok' || r === 'soundOff' ? tt.testSoon.replace('{n}', num(TEST_SECONDS, lang)) : r === 'denied' ? a.denied : a.error)
   }
 
   const panel = (p: Prayer) => {
@@ -233,7 +271,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
             </button>
           </div>
         )}
-        {shown === 'full' && <p className="v2-set-hint">{fullHint()}</p>}
+        {shown === 'full' && <p className="v2-set-hint">{fullHint(p)}</p>}
         {shown === 'spoken' && <p className="v2-set-hint">{voices && voices.length === 0 ? t.noVoice : t.spokenHint}</p>}
         {shown === 'vibrate' && os === 'ios' && <p className="v2-set-hint">{t.vibrateIos}</p>}
       </div>
@@ -249,6 +287,33 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
         </span>
       </div>
       <p className="v2-set-hint">{t.intro}</p>
+      {os === 'ios' && (
+        <>
+          <p className="v2-set-hint" data-testid="adhan-help">
+            {tt.help}
+          </p>
+          {!bellsOn && (
+            <p className="v2-set-hint" data-testid="adhan-bells-off">
+              {tt.bellsOff}
+            </p>
+          )}
+          {soundOff && (
+            <p className="v2-set-hint" data-testid="adhan-sound-off">
+              {tt.soundOff}
+            </p>
+          )}
+          <div className="row adhan-hear">
+            <button type="button" className="text-link" disabled={trying} data-testid="adhan-try" onClick={() => void tryNow()}>
+              {tt.test}
+            </button>
+          </div>
+          {tryMsg && (
+            <p className="v2-set-hint" role="status" data-testid="adhan-try-msg">
+              {tryMsg}
+            </p>
+          )}
+        </>
+      )}
       {PRAYERS.map((p) => {
         const mode = modeFor(prefs, p, legacy)
         const isOpen = open === p

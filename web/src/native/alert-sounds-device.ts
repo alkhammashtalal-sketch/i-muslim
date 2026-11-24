@@ -26,9 +26,16 @@ type Plugin = {
   /** The text spoken by the phone's own voice into a sound file kept with the others (iOS: CAF Linear PCM in
    *  Library/Sounds; Android: WAV in files/sounds), named muslim-<id>-<hash>.<ext>; older editions of `id` go. */
   synthesize(o: { id: string; text: string; lang: string; voice?: string }): Promise<{ ok: boolean; name?: string; error?: string }>
-  /** Plays a kept file (`name`), or the app's calm tone (`calm`), inside the app at `volume`; stopPreview ends it. */
-  preview(o: { name?: string; calm?: boolean; volume: number }): Promise<{ ok: boolean }>
+  /** Plays a kept or carried file (`name`), the app's calm tone (`calm`), or our server's recording (`url`, streamed),
+   *  inside the app at `volume`, under the .playback session (the silent switch does not mute it; add-on 0072-add248
+   *  §2.1); `seconds`: its length (0 when unknown); `route`: where it plays. stopPreview ends it. */
+  preview(o: { name?: string; calm?: boolean; url?: string; volume: number }): Promise<{ ok: boolean; seconds?: number; route?: string; from?: string }>
   stopPreview(): Promise<void>
+  /** iOS, «جرّب الأذان الآن» (add-on 0072-add248 §2.4): a real local notification in `seconds` with `sound`. `found`:
+   *  where the file is (library, bundle, none: the default sound then); `sound`: the system's sound setting for the app. */
+  testAlert(o: { seconds: number; sound: string; title: string; body: string; extra?: Record<string, string> }): Promise<{ ok: boolean; error?: string; found?: string; auth?: string; sound?: string }>
+  /** iOS (add-on 0072-add248 §1.3): the system's notification settings for the app and the pending requests, logged. */
+  diagnose(): Promise<{ auth: string; sound: string; alert: string; timeSensitive: string; count: number; items: { id: string; at: string; sound: string }[] }>
 }
 export type DeviceVoice = { id: string; name: string; lang: string; gender: 'male' | 'female' | 'unspecified'; quality: 'default' | 'enhanced' | 'premium' }
 export const AlertSounds = registerPlugin<Plugin>('AlertSounds')
