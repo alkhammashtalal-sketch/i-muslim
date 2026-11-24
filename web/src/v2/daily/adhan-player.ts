@@ -1,6 +1,7 @@
 // The full adhan inside the app (add-on 0072-add24 §1: «داخل التطبيق: لكل صلاة أذانها، والفجر بالنسخة المُصلحة»): each
 // of the five prayers on the times page plays its own recording, streamed from our server (/sounds/adhan-full-<prayer>.m4a,
-// listed in /sounds/manifest.json with Talal's approval), never bundled in the app.
+// listed in /sounds/manifest.json with Talal's approval). Since 1.3.1 the iPhone app carries the full Doha adhan of each
+// prayer (its alarm file, add-on 0072-add251 §1.2), which plays in place of the stream with no connection.
 //   - Only on the user's tap, and stopped by the same tap; nothing plays by itself.
 //   - One sound in the whole app at a time, as the listen button (web/src/listen/engine.ts): starting the adhan stops the
 //     recitation and the device voice («listen-start», as the listen buttons announce), and a recitation or a listen
@@ -16,7 +17,7 @@
 // falls back to `fallback`, the same voice's opening carried in the app. Android keeps the web view's player.
 import { useSyncExternalStore } from 'react'
 import { API_BASE } from '../../api/base'
-import { EMPTY_MANIFEST, MANIFEST_PATH, parseManifest, type SoundManifest } from '../../native/alert-sounds'
+import { alarmOfFull, EMPTY_MANIFEST, MANIFEST_PATH, parseManifest, type Ready, type SoundManifest } from '../../native/alert-sounds'
 import { stopListening } from '../../listen/engine'
 import { setAudioSession } from '../../voice/session'
 import { platform } from '../../native/platform'
@@ -46,6 +47,9 @@ export function adhanManifest(): Promise<SoundManifest> {
       memo = null
       return EMPTY_MANIFEST
     })
+    // The iPhone app carries the full Doha adhan (add-on 0072-add251 §1.2): its buttons show with no server and no
+    // connection (alert-sounds.ts withCarried), and play the carried file (nativeSteps).
+    .then((m) => (nativeAdhan() ? import('../../native/alert-sounds-device').then((d) => d.carriedOn(m), () => m) : m))
   return memo
 }
 
@@ -85,12 +89,19 @@ let cut: ReturnType<typeof setTimeout> | null = null
 export const nativeAdhan = () => platform() === 'ios'
 
 type NativeOpts = { volume?: number; stopAfter?: number; local?: string; fallback?: string }
-/** What the native player is asked, in order: the kept/carried file first when given, else our server's recording,
- *  then the opening carried in the app when the stream cannot start. Pure (worker/test/adhan-248.test.ts). */
-export function nativeSteps(path: string, opts: NativeOpts): ({ name: string } | { url: string })[] {
+/** What the native player is asked, in order: the kept/carried file first when given; else, for a full adhan, the same
+ *  recording's alarm file on the phone (`ready`: the full Doha adhan carried in the app, add-on 0072-add251 §1.2, or a
+ *  verified download), so it plays with no connection; else our server's recording; then the opening carried in the app
+ *  when the stream cannot start. Pure (worker/test/adhan-248.test.ts, fulladhan-251.test.ts). */
+export function nativeSteps(path: string, opts: NativeOpts, ready: Ready = {}): ({ name: string } | { url: string })[] {
   const out: ({ name: string } | { url: string })[] = []
+  const alarm = alarmOfFull(path)
+  const whole = alarm ? ready[alarm] : undefined
   if (opts.local) out.push({ name: opts.local })
-  else if (path) out.push({ url: API_BASE + path })
+  else {
+    if (whole) out.push({ name: whole })
+    if (path) out.push({ url: API_BASE + path })
+  }
   if (opts.fallback && opts.fallback !== opts.local) out.push({ name: opts.fallback })
   return out
 }
@@ -109,9 +120,10 @@ function playNative(prayer: string, path: string, opts: NativeOpts) {
   const live = () => mine === run && state?.prayer === prayer
   set({ prayer, status: 'loading' })
   void import('../../native/alert-sounds-device')
-    .then(async ({ AlertSounds }) => {
+    .then(async ({ AlertSounds, deviceReady }) => {
       let r: { ok: boolean; seconds?: number } = { ok: false }
-      for (const step of nativeSteps(path, opts)) {
+      const ready = opts.local || !alarmOfFull(path) ? {} : await deviceReady().then((x) => x.ready, () => ({}) as Ready)
+      for (const step of nativeSteps(path, opts, ready)) {
         if (!live()) break
         r = await AlertSounds.preview({ ...step, volume }).catch(() => ({ ok: false }))
         if (r.ok) break

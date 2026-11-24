@@ -12,7 +12,8 @@
 //     repository's manifest since 13579b191), but the deployed next server's /sounds/manifest.json lists none and serves
 //     no such file (24 November), and the app reads the server's manifest first, so «الأذان كاملًا» rang the opening in
 //     its notification. Its hint now says the alarm only when the file is offered, and a tap on that alert plays the
-//     full adhan in the app. The alarm comes back by itself once next serves the files.
+//     full adhan in the app. Since add-on 0072-add251 §1.2 the app carries the five Doha alarm files itself
+//     (alert-sounds.ts BUNDLED_SOUNDS, withCarried), so the alarm rings with no server deploy and no connection.
 import type { Ready } from './alert-sounds'
 import { BUNDLED_SOUNDS } from './alert-sounds'
 import { isPrayer, type AdhanMode, type Muezzin, type Prayer } from './adhan-prefs'
