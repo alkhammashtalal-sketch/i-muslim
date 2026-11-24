@@ -8,7 +8,7 @@ import { hadithPath, navigate } from '../../../../quran/route'
 import { SUPPORT_EMAIL } from '../../../pending/pending-model'
 import { PENDING_TR } from '../../../pending/strings'
 import { fill } from '../strings'
-import { HERITAGE, heritageMailSubject, heritageOf, heritageText, heritageView, needsAnwaNote, pagesText, scanPage, type HeritageItem } from './heritage'
+import { HERITAGE, hadithField, heritageMailSubject, heritageOf, heritageText, heritageView, needsAnwaNote, pagesText, scanPage, type HeritageItem } from './heritage'
 import './heritage.css'
 
 function Texts({ x, view }: { x: { ar: string; en: string }; view: ReturnType<typeof heritageView> }) {
@@ -93,7 +93,7 @@ export function StarHeritage({ hip, lang }: { hip: number; lang: Lang }) {
           <h4 className="sh-kind-title">{s.anwaTitle}</h4>
           <Texts x={h} view={view} />
           <p className="sh-src">
-            <bdi>{fill(s.hadithRef, { attribution: ar || !view.en ? h.attribution.ar : h.attribution.en, grade: ar || !view.en ? h.grade.ar : h.grade.en, id: h.id })}</bdi>
+            <bdi>{fill(s.hadithRef, { attribution: hadithField(h.attribution, lang, view), grade: hadithField(h.grade, lang, view), id: h.id })}</bdi>
             {' · '}
             <a className="sh-link" href={hadithPath(h.id)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(h.id)))} data-testid="star-heritage-hadith">
               {s.openHadith}

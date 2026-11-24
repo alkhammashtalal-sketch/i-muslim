@@ -30,10 +30,12 @@ export type HeritageItem = {
   anwa?: boolean
 }
 export type HeritageSource = { ar: string; en: string; scan: string }
+export type HadithField = Partial<Record<Lang, string>> & { ar: string; en: string }
 export type HeritageData = {
   sources: Record<string, HeritageSource>
   about: HeritageItem[]
-  hadith: { id: string; ar: string; en: string; attribution: { ar: string; en: string }; grade: { ar: string; en: string } }
+  /** attribution, grade and version: HadeethEnc 65010's own fields in each language it has (data/processed/hadith.jsonl) */
+  hadith: { id: string; ar: string; en: string; attribution: HadithField; grade: HadithField; version: HadithField }
   stars: Record<string, { star: string; items: HeritageItem[] }>
 }
 export const HERITAGE = DATA as unknown as HeritageData
@@ -47,6 +49,9 @@ export function heritageOf(hip: number): HeritageItem[] {
   if (!s) return []
   return KIND_ORDER.flatMap((k) => s.items.filter((x) => x.kind === k))
 }
+/** The hadith's attribution or grade for the reader: HadeethEnc's own words in the language where it has them, else
+ *  (the source lacks the language) the English beside the English text, or the Arabic in Arabic. */
+export const hadithField = (f: HadithField, lang: Lang, view: { en: boolean }) => (lang === 'ar' || !view.en ? f.ar : (f[lang] ?? f.en))
 /** Whether the card adds the hadith on the anwa'. */
 export const needsAnwaNote = (items: HeritageItem[]) => items.some((x) => x.anwa)
 

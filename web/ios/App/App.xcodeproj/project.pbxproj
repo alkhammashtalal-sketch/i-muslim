@@ -71,6 +71,7 @@
 		7A1C0E5B2F8D4A0100C0FFEE /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E5C2F8D4A0100C0FFEE /* InfoPlist.strings */; };
 		7A1C0E5F2F8D4A0100C0FFEE /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E602F8D4A0100C0FFEE /* PrivacyInfo.xcprivacy */; };
 		0072F1A00000000000000002 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 0072F1A00000000000000001 /* PrivacyInfo.xcprivacy */; };
+		0072F1B00000000000000002 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 0072F1B00000000000000001 /* Localizable.xcstrings */; };
 		7A1C0F022F8D4A0100C0FFEE /* MawaqifIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0F012F8D4A0100C0FFEE /* MawaqifIntent.swift */; };
 		0072AE300000000000000011 /* SiriAnswers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072AE300000000000000001 /* SiriAnswers.swift */; };
 		0072AE300000000000000012 /* MuslimShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072AE300000000000000002 /* MuslimShortcuts.swift */; };
@@ -203,6 +204,7 @@
 		7A1C0EC72F8D4A0100C0FFEE /* hi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hi; path = hi.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		7A1C0E602F8D4A0100C0FFEE /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		0072F1A00000000000000001 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		0072F1B00000000000000001 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		7A1C0F012F8D4A0100C0FFEE /* MawaqifIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MawaqifIntent.swift; sourceTree = "<group>"; };
 		0072AE300000000000000001 /* SiriAnswers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiriAnswers.swift; sourceTree = "<group>"; };
 		0072AE300000000000000002 /* MuslimShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuslimShortcuts.swift; sourceTree = "<group>"; };
@@ -453,6 +455,7 @@
 				7A1C0E8E2F8D4A0100C0FFEE /* Info.plist */,
 				7A1C0E8F2F8D4A0100C0FFEE /* MuslimWidgets.entitlements */,
 				0072F1A00000000000000001 /* PrivacyInfo.xcprivacy */,
+				0072F1B00000000000000001 /* Localizable.xcstrings */,
 			);
 			path = MuslimWidgets;
 			sourceTree = "<group>";
@@ -569,6 +572,13 @@
 				pt,
 				it,
 				az,
+				ko,
+				ak,
+				ff,
+				lg,
+				ln,
+				om,
+				rn,
 			);
 			mainGroup = 504EC2FB1FED79650016851F;
 			packageReferences = (
@@ -622,6 +632,7 @@
 				7A1C0EB22F8D4A0100C0FFEE /* OFL-Amiri.txt in Resources */,
 				7A1C0EB32F8D4A0100C0FFEE /* OFL-IBMPlexSansArabic.txt in Resources */,
 				0072F1A00000000000000002 /* PrivacyInfo.xcprivacy in Resources */,
+				0072F1B00000000000000002 /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
