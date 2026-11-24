@@ -3606,7 +3606,7 @@
   "openHadith": "Fungola hadisi"
  },
  "web/src/native/adhan-try-strings.ts#ADHAN_TRY_TEXT": {
-  "help": "Ezalela ya kimya mpe Focus ebomaka makɛlɛlɛ ya bayebisi, yango wana tika mongongo ya telefone efungwama mpo na koyoka adhan na ntango ya losambo. Koyoka awa esalaka ata soki telefone ezali na kimya.",
+  "help": "Ezalela ya kimia mpe Focus ebomaka makɛlɛlɛ ya bayebisi, yango wana tika mongongo ya telefone efungwama mpo na koyoka adhan na ntango ya losambo. Koyoka awa esalaka ata soki telefone ezali na kimia.",
   "test": "Meka adhan sikoyo",
   "testSoon": "Liyebisi ya adhan ekoya na sima ya sekonde {n}. Tika mongongo ya telefone efungwama mpo na koyoka yango.",
   "soundOff": "Makɛlɛlɛ ya bayebisi ya application oyo ekangami. Fungolá yango na Bibongisi, sima Bayebisi, sima Muslim.",
