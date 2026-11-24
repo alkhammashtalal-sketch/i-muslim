@@ -3039,7 +3039,7 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Xadiiska Qudsiga ee maalinta",
   "of": "{n} ka mid ah {m}",
-  "count": "Xadiiska {n} ee {m}"
+  "count": "Xadiiska {n} ka mid ah {m}"
  },
  "web/src/v2/pending/strings.ts#PENDING_TR": {
   "note": "Turjumaadda qoraalkan luuqadaada waa socotaa",
