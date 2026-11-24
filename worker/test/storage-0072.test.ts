@@ -47,6 +47,9 @@ const INVENTORY = [
   'muslim.adhan.v1',
   'muslim.adhkar.v1',
   'muslim.adhkarReminders.v1',
+  // the adhkar widget's categories in the order set in its settings, read back from the App Group (add-on 0072-add247
+  // §1.4, native/widget-adhkar.ts ADHKAR_ORDER_KEY)
+  'muslim.adhkarWidget.order.v1',
   'muslim.alertSound.v1',
   'muslim.cards.size.v1',
   'muslim.cards.style.v1',
@@ -199,12 +202,12 @@ describe('1. the inventory: one storage for every file', () => {
     expect(all.filter((f) => /\bindexedDB\b/.test(code(f)))).toEqual([])
   })
 
-  it('every key literal of web/src is in the inventory and is a user key (79: the calendar’s seasons, add160 §ب10; «المسلم الجديد», add160 §ج2; home cards and the adhan, add163 §١ §٣; «يومك وحفظك», add163 §٢; the cards’ font size and Urdu face, add163 §٤; the question after a journey and the wird’s reminder, add174 §2 §4; the iCloud switch, add174 §5; «قصة وفائدة», add246 §4; 34 more); the session tab is not', () => {
+  it('every key literal of web/src is in the inventory and is a user key (80: the calendar’s seasons, add160 §ب10; «المسلم الجديد», add160 §ج2; home cards and the adhan, add163 §١ §٣; «يومك وحفظك», add163 §٢; the cards’ font size and Urdu face, add163 §٤; the question after a journey and the wird’s reminder, add174 §2 §4; the iCloud switch, add174 §5; «قصة وفائدة», add246 §4; the adhkar widget’s order, add247 §1.4; 34 more); the session tab is not', () => {
     const keys = new Set<string>()
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(79)
+    expect(INVENTORY).toHaveLength(80)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })
