@@ -185,6 +185,11 @@
     transform: translate(0, 0);
   }
 }
+/* the glass's canvas is glass.ts's own, placed here while it runs; the host adds no box, so the canvas sits among the
+   layers as before (between the clouds and the streaks) */
+.sf-glass-host {
+  display: contents;
+}
 .sf-glass {
   opacity: 0;
   transition: opacity 200ms ease-out;

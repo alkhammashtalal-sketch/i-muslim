@@ -320,7 +320,7 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
   const near = useRef<HTMLCanvasElement>(null)
   const rainFar = useRef<HTMLCanvasElement>(null)
   const rainNear = useRef<HTMLCanvasElement>(null)
-  const glassEl = useRef<HTMLCanvasElement>(null)
+  const glassEl = useRef<HTMLDivElement>(null)
   const flashEl = useRef<HTMLCanvasElement>(null)
   const [zoom, setZoom] = useState<Zoom>({ k: 1, ox: 0, oy: 0 })
   const zref = useRef(zoom)
@@ -591,7 +591,8 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
               <canvas ref={base} className="sf-base" />
               <canvas ref={far} className="sf-far" />
               <canvas ref={near} className="sf-near" />
-              {wet && <canvas ref={glassEl} className={`sf-glass${glassOn ? ' is-on' : ''}`} style={{ width: W, height: H }} />}
+              {/* the glass's own canvas goes in here while it runs (glass.ts: one glass for the app's life) */}
+              {wet && <div ref={glassEl} className="sf-glass-host" />}
               {wet && <canvas ref={rainFar} className="sf-rain sf-rain-far" />}
               {wet && <canvas ref={rainNear} className="sf-rain sf-rain-near" />}
               {wx === 'thunder' && <canvas ref={flashEl} className={`sf-flash${flash ? ' is-on' : ''}`} style={{ width: W, height: H }} />}
