@@ -39,6 +39,57 @@ body,
 .topbar.v2 > .v2-actions {
   justify-self: end;
 }
+/* ---- the glass top bar (add-on 0072-add249, Talal on build 31: «خليه … قزاز … شكله نظيف»): one bar on every page but
+ *      the home sky at rest, of the bottom bar's family (sky-full.css: the paper's ivory, its gold line, the navy ink).
+ *      Translucent and frosted, one gold hairline at its foot, no grey block. Over a dark page the same glass in lapis
+ *      with ivory ink. Where the engine has no backdrop-filter (old WebViews), a solid ivory at 92 % (lapis at night).
+ *      The ink: lapis #13306b on the ivory (10.3–12.2:1 over white, the paper and the sky's blue; 6.0:1 even over
+ *      black), ivory #f7f1e3 on the lapis (7.0:1 or more over anything); the buttons 9.4:1 or more. AA everywhere;
+ *      worker/test/topbar-glass-0072-add249.test.ts computes these from the values below. */
+:root {
+  --bar-tint: rgba(252, 249, 242, 0.72);
+  --bar-tint-dark: rgba(15, 32, 72, 0.78);
+  --bar-blur: blur(18px) saturate(1.4);
+  --bar-line: rgba(167, 127, 51, 0.6);
+  --bar-ink: #13306b;
+  --bar-ink-dark: #f7f1e3;
+  --bar-btn: rgba(250, 245, 233, 0.66);
+  --bar-btn-dark: rgba(19, 48, 107, 0.6);
+  --bar-btn-edge: rgba(167, 127, 51, 0.75);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root {
+    --bar-tint: rgba(243, 234, 214, 0.92);
+    --bar-tint-dark: rgba(15, 32, 72, 0.92);
+  }
+}
+/* Every page under the short sky (the reader, the library, «عن التطبيق», the names, a conversation): the bar is glass
+ * from the phone's top edge (through the status bar's safe area) to its gold line. */
+.v2-sky.is-short ~ .topbar.v2 {
+  margin-top: calc(-1 * env(safe-area-inset-top));
+  padding-top: calc(12px + env(safe-area-inset-top));
+  min-height: calc(62px + env(safe-area-inset-top));
+  background: var(--bar-tint);
+  -webkit-backdrop-filter: var(--bar-blur);
+  backdrop-filter: var(--bar-blur);
+  border-bottom: 1px solid var(--bar-line);
+}
+.v2-sky.is-short ~ .topbar.v2 .v2-brand,
+.v2-sky.is-short ~ .topbar.v2 .v2-brand .wordmark {
+  color: var(--bar-ink);
+}
+/* «مسلم» never cut (§2.2): Amiri's «م» falls 0.66 em under its line, so the name's box is 1.8 em tall here and the bar
+ * grows with it at the larger text sizes instead of cutting its tail. */
+.v2-sky.is-short ~ .topbar.v2 .v2-brand {
+  line-height: 1.8;
+}
+.v2-sky.is-short ~ .topbar.v2 .v2-lang-pill,
+.v2-sky.is-short ~ .topbar.v2 .v2-icon-btn {
+  background: var(--bar-btn);
+  border-color: var(--bar-btn-edge);
+  color: var(--bar-ink);
+}
+
 .v2-lang-pill {
   display: inline-flex;
   align-items: center;

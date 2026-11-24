@@ -17,7 +17,8 @@
 :root[data-look-under] .column > .banner {
   z-index: 3 !important;
 }
-/* the cap behind the header: the page's own colour, faded in by the scroll when the sky has passed (opacity only) */
+/* the cap behind the header: the glass top bar (add-on 0072-add249 §2; v2-shell.css --bar-*), faded in by the scroll
+ * when the sky has passed (opacity only). It was the page's own colour, an opaque block under a white «مسلم». */
 .column > .sf-cap.sf-cap {
   position: absolute !important;
   z-index: 2 !important;
@@ -26,23 +27,14 @@
   right: 0;
   opacity: 0;
   pointer-events: none;
-  background: var(--bg);
+  background: var(--bar-tint);
+  -webkit-backdrop-filter: var(--bar-blur);
+  backdrop-filter: var(--bar-blur);
+  border-bottom: 1px solid var(--bar-line);
   will-change: opacity;
 }
-.column > .sf-cap.sf-cap::after {
-  content: '';
-  position: absolute;
-  top: 100%;
-  left: 0;
-  right: 0;
-  height: 14px;
-  background: linear-gradient(180deg, var(--bg), rgba(246, 244, 239, 0));
-}
 :root[data-look-night] .column > .sf-cap.sf-cap {
-  background: #0a1020;
-}
-:root[data-look-night] .column > .sf-cap.sf-cap::after {
-  background: linear-gradient(180deg, #0a1020, rgba(10, 16, 32, 0));
+  background: var(--bar-tint-dark);
 }
 /* the lines that fade under the header: each on its own layer once the page has moved (at rest at the top they are
  * drawn as before), so their opacity is composited, not painted */
@@ -65,17 +57,49 @@
     transition: none;
   }
 }
-/* by day, once the cap is in, the header's ink is the page's own again (white on the paper could not be read) */
-:root[data-look='sky'][data-look-capped]:not([data-look-night]) .v2-brand,
-:root[data-look='sky'][data-look-capped]:not([data-look-night]) .v2-brand .wordmark {
-  color: var(--text);
+/* once the cap is in (add-on 0072-add249 §2): the glass bar's ink and buttons, keyed on the same flag as the cap so the
+ * two never part (build 31: the opaque cap under a white «مسلم»). Lapis on the ivory glass by day and over the drawn
+ * sky; ivory on the lapis glass at night. No :not() here: one rule for the day, the night's after it; [data-look] lifts
+ * them over the at-rest rules of the sky's light ink and the drawn sky further down (same weight, later in the file). */
+:root[data-look][data-look-under][data-look-capped] .topbar.v2 .v2-brand,
+:root[data-look][data-look-under][data-look-capped] .topbar.v2 .v2-brand .wordmark {
+  color: var(--bar-ink);
   text-shadow: none;
 }
-:root[data-look='sky'][data-look-capped]:not([data-look-night]) .topbar.v2 .v2-lang-pill,
-:root[data-look='sky'][data-look-capped]:not([data-look-night]) .topbar.v2 .v2-icon-btn {
-  background: var(--icon-btn);
-  border-color: var(--hairline);
-  color: var(--text);
+:root[data-look][data-look-under][data-look-capped] .topbar.v2 .v2-lang-pill,
+:root[data-look][data-look-under][data-look-capped] .topbar.v2 .v2-icon-btn {
+  background: var(--bar-btn);
+  border-color: var(--bar-btn-edge);
+  color: var(--bar-ink);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+:root[data-look][data-look-under][data-look-capped][data-look-night] .topbar.v2 .v2-brand,
+:root[data-look][data-look-under][data-look-capped][data-look-night] .topbar.v2 .v2-brand .wordmark {
+  color: var(--bar-ink-dark);
+}
+:root[data-look][data-look-under][data-look-capped][data-look-night] .topbar.v2 .v2-lang-pill,
+:root[data-look][data-look-under][data-look-capped][data-look-night] .topbar.v2 .v2-icon-btn {
+  background: var(--bar-btn-dark);
+  color: var(--bar-ink-dark);
+}
+/* «مسلم» never cut (§2.2): at rest its box is one line (the boards' 34 px, line-height 1) and the «م»'s tail falls
+ * 0.66 em under it, past the bar's foot. Once the bar is in, the name shrinks to 74 % from its top (transform alone: the
+ * header keeps its height, so nothing under it moves), and its tail ends inside the bar at every text size. */
+:root[data-look-under] .topbar.v2 .v2-brand {
+  transform-origin: right top;
+  transition: color 150ms ease, transform 150ms ease;
+}
+:root[data-look-under][dir='ltr'] .topbar.v2 .v2-brand {
+  transform-origin: left top;
+}
+:root[data-look][data-look-under][data-look-capped] .topbar.v2 .v2-brand {
+  transform: scale(0.74);
+}
+@media (prefers-reduced-motion: reduce) {
+  :root[data-look-under] .topbar.v2 .v2-brand {
+    transition: none;
+  }
 }
 
 /* ---- the sky's layers, inside the scrolling column, behind its content (SkyFull.tsx portals them there) */
