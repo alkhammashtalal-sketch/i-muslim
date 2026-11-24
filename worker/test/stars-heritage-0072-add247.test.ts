@@ -8,8 +8,9 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { catalog, type Names } from '../../web/src/v2/home/sky/engine/load'
 import { MYTH_AR, MYTH_IAU, OMEN_NAME, planetCard, starCard } from '../../web/src/v2/home/sky/info'
+import { LANG_REGISTRY } from '../../shared/langs'
 import { HERITAGE_HIPS } from '../../web/src/v2/home/sky/heritage/heritage-hips'
-import { FORBIDDEN_AR, FORBIDDEN_EN, HERITAGE, HERITAGE_TEXT, heritageMailSubject, heritageOf, heritageView, KIND_ORDER, needsAnwaNote, pagesText, scanPage, type HeritageItem } from '../../web/src/v2/home/sky/heritage/heritage'
+import { FORBIDDEN_AR, FORBIDDEN_EN, hadithField, HERITAGE, HERITAGE_TEXT, heritageMailSubject, heritageOf, heritageView, KIND_ORDER, needsAnwaNote, pagesText, scanPage, type HeritageItem } from '../../web/src/v2/home/sky/heritage/heritage'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const SKY = path.join(ROOT, 'web/public/sky')
@@ -88,8 +89,17 @@ describe('the Sharia caution', () => {
   it('the hadith is HadeethEnc 65010, agreed upon and authentic, its words as our data holds them', () => {
     const h = HERITAGE.hadith
     expect(h.id).toBe('65010')
-    expect(h.attribution).toEqual({ ar: 'متفق عليه', en: 'Agreed upon' })
-    expect(h.grade).toEqual({ ar: 'صحيح', en: 'Authentic' })
+    expect(h.attribution.ar).toBe('متفق عليه')
+    expect(h.attribution.en).toBe('Agreed upon')
+    expect(h.grade.ar).toBe('صحيح')
+    expect(h.grade.en).toBe('Authentic')
+    // HadeethEnc's own attribution, grade and version in every built language (never translated by us)
+    const built = LANG_REGISTRY.filter((e) => e.status === 'built').map((e) => e.code)
+    for (const f of ['attribution', 'grade', 'version'] as const) expect(Object.keys(h[f]).sort(), f).toEqual([...built].sort())
+    // the card's line: the reader's language as HadeethEnc writes it, Arabic in Arabic, English in English
+    expect(hadithField(h.attribution, 'fr', heritageView('fr'))).toBe(h.attribution.fr)
+    expect(hadithField(h.grade, 'ar', heritageView('ar'))).toBe('صحيح')
+    expect(hadithField(h.grade, 'en', heritageView('en'))).toBe('Authentic')
     expect(h.ar).toContain('مُطِرْنَا بِفَضْلِ اللهِ وَرَحْمَتِهِ')
     expect(h.ar).toContain('بِنَوْءِ كَذَا وَكَذَا')
     const file = path.join(ROOT, 'data/processed/hadith.jsonl')
@@ -97,6 +107,10 @@ describe('the Sharia caution', () => {
     const rows = fs.readFileSync(file, 'utf8').split('\n').filter((l) => l.includes('"65010"')).map((l) => JSON.parse(l))
     expect(rows.find((r) => r.id === '65010' && r.lang === 'ar').hadeeth).toBe(h.ar)
     expect(rows.find((r) => r.id === '65010' && r.lang === 'en').hadeeth).toBe(h.en)
+    for (const [lang, v] of Object.entries(h.attribution)) {
+      const r = rows.find((x) => x.id === '65010' && x.lang === lang)
+      expect([v, h.grade[lang as 'ar'], h.version[lang as 'ar']], lang).toEqual([r.attribution, r.grade, r.version])
+    }
   })
   it('no god’s or myth figure’s name in any heritage line', () => {
     // whole words, the vowel marks set aside («ران» is a god's name, not the end of «الدبران»)
