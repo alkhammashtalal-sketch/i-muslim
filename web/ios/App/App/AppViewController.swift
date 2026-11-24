@@ -66,5 +66,60 @@ class AppViewController: CAPBridgeViewController {
         // And «ترجمة فورية», Apple's on-device translation (iOS 18; add-ons 0072-add242 §2, add243 §2;
         // OnDeviceTranslationPlugin.swift).
         bridge?.registerPluginInstance(OnDeviceTranslationPlugin())
+        // After the first page: the page's own colour behind it while the app is away (add-on 0072-add252 §2, below).
+        let centre = NotificationCenter.default
+        centre.addObserver(self, selector: #selector(pageColourBehind), name: UIScene.willDeactivateNotification, object: nil)
+        centre.addObserver(self, selector: #selector(launchSkyBack), name: UIScene.didActivateNotification, object: nil)
+    }
+
+    // The launch sky is for the launch: until the first page paints (above). The soak of add-on 0072-add252 §1 found it
+    // showing again for half a second when the app came back from the background to a long page (the Quran reader):
+    // WebKit draws such a page again after a resume, and what it has not drawn yet is see-through, so the launch sky
+    // behind it showed. So as the app leaves the screen the colour behind the page becomes the page's own (its scrolling
+    // column's, else the body's), and once the app is back and the page has drawn, the launch sky returns: the launch,
+    // and the colour seen when the page is pulled past its ends, stay exactly as they were.
+    private static let skyBack = 1.0 // seconds after the page's next two frames
+    private var resumes = 0
+
+    @objc private func pageColourBehind(_ note: Notification) {
+        guard isOurs(note), let webView else { return }
+        let ask = "(() => { for (const e of [document.querySelector('.scroll'), document.body, document.documentElement]) { if (!e) continue; const c = getComputedStyle(e).backgroundColor; if (c && c !== 'transparent' && !/^rgba\\(.*,\\s*0\\)$/.test(c)) return c } return null })()"
+        webView.evaluateJavaScript(ask) { [weak self] value, _ in
+            guard let self, let css = value as? String, let colour = AppViewController.colour(css: css) else { return }
+            self.resumes += 1 // a return already under way restores nothing now
+            self.behind(colour)
+        }
+    }
+
+    @objc private func launchSkyBack(_ note: Notification) {
+        guard isOurs(note), let webView else { return }
+        let turn = resumes
+        let frames = "await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)))"
+        webView.callAsyncJavaScript(frames, arguments: [:], in: nil, in: .page) { [weak self] _ in
+            DispatchQueue.main.asyncAfter(deadline: .now() + AppViewController.skyBack) {
+                guard let self, self.resumes == turn else { return }
+                self.behind(UIColor(named: "LaunchSky") ?? .systemBackground)
+            }
+        }
+    }
+
+    private func isOurs(_ note: Notification) -> Bool {
+        guard let scene = note.object as? UIScene else { return true }
+        return scene === view.window?.windowScene
+    }
+
+    private func behind(_ colour: UIColor) {
+        webView?.backgroundColor = colour
+        webView?.scrollView.backgroundColor = colour
+        webView?.underPageBackgroundColor = colour
+    }
+
+    /// "rgb(241, 230, 204)" or "rgba(241, 230, 204, 0.9)" → the colour; anything else → nil.
+    static func colour(css: String) -> UIColor? {
+        guard let open = css.firstIndex(of: "("), let close = css.lastIndex(of: ")"), css.hasPrefix("rgb") else { return nil }
+        let parts = css[css.index(after: open)..<close].split(separator: ",").map { Double($0.trimmingCharacters(in: .whitespaces)) }
+        guard parts.count >= 3, let r = parts[0], let g = parts[1], let b = parts[2] else { return nil }
+        let a = parts.count > 3 ? (parts[3] ?? 1) : 1
+        return UIColor(red: r / 255, green: g / 255, blue: b / 255, alpha: a)
     }
 }
