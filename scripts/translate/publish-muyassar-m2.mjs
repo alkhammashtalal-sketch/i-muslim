@@ -50,8 +50,9 @@ export function replaceKeys(raw) {
 export const HELD_IDS = new Set(['quran:55:13', 'quran:2:237'])
 
 /** add239 §1.1: QuranEnc's own hausa_gummi (1.2.2, the latest) writes «Ƙ» as «¡» in 84 ayat («¡iyãma»). A human Gummi quote that carries
- *  the character is the source's own bytes, never ours to correct and never ours to guess: such a row is held, the rest published. */
-export const HELD_CHARS = { ha: /¡/ }
+ *  the character is the source's own bytes, never ours to correct and never ours to guess: such a row is held, the rest published.
+ *  The same ruling holds «¦», Gummi's broken «Ɗ» («¦ammãni» in 18:23–24, pending.md open item 1). */
+export const HELD_CHARS = { ha: /[¡¦]/ }
 
 /** Publish. Returns what was written, replaced, refused and left; writes nothing on a dry run. */
 export async function publishMuyassar({ verdicts, dataDir = path.join(ROOT, MUYASSAR_DIR), outDir = path.join(ROOT, 'web/public/explain'), reviewedAt, dryRun = false, ctxOf = muyassarContext, replace = new Set() }) {
