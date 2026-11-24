@@ -1,8 +1,8 @@
 // The launch sky is for the launch (AppViewController.swift: "until the first page paints"). The soak of add-on
 // 0072-add252 §1 recorded it for about half a second each time the app came back from the background to the Quran
 // reader: WebKit draws a long page again after a resume, and what it has not drawn yet is see-through. §2: as the app
-// leaves the screen the colour behind the page becomes the page's own, and the launch sky returns once the app is back
-// and the page has drawn two frames and a second more. The launch itself, and the colour past the page's ends in use,
+// leaves the screen the colour behind the page becomes the page's own, and the launch sky returns 1.5 s after the app is
+// back, once the page has drawn again. The launch itself, and the colour past the page's ends in use,
 // stay the launch sky.
 import fs from 'node:fs'
 import path from 'node:path'
@@ -26,8 +26,10 @@ describe('the colour behind the page on a return from the background', () => {
   })
   it('back on the screen: the launch sky again once the page has drawn, unless the app left again meanwhile', () => {
     expect(vc).toMatch(/addObserver\(self, selector: #selector\(launchSkyBack\), name: UIScene\.didActivateNotification/)
-    expect(vc).toContain('requestAnimationFrame(() => requestAnimationFrame(r))')
-    expect(vc).toMatch(/private static let skyBack = 1\.0/)
+    expect(vc).toMatch(/private static let skyBack = 1\.5/)
+    // Objective-C WebKit calls only: the Swift overlay (the async JavaScript call's Result form) links libswiftWebKit, which
+    // iOS before 26 lacks; the first build with it did not launch on the iOS 18.5 simulator (dyld: Library missing)
+    expect(vc).not.toMatch(/callAsyncJavaScript/)
     expect(vc).toMatch(/guard let self, self\.resumes == turn else \{ return \}\s*self\.behind\(UIColor\(named: "LaunchSky"\) \?\? \.systemBackground\)/)
     // the three colours that can show behind or past the page, set together
     expect(vc).toMatch(/private func behind\(_ colour: UIColor\) \{\s*webView\?\.backgroundColor = colour\s*webView\?\.scrollView\.backgroundColor = colour\s*webView\?\.underPageBackgroundColor = colour\s*\}/)

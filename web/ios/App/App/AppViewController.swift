@@ -76,9 +76,9 @@ class AppViewController: CAPBridgeViewController {
     // showing again for half a second when the app came back from the background to a long page (the Quran reader):
     // WebKit draws such a page again after a resume, and what it has not drawn yet is see-through, so the launch sky
     // behind it showed. So as the app leaves the screen the colour behind the page becomes the page's own (its scrolling
-    // column's, else the body's), and once the app is back and the page has drawn, the launch sky returns: the launch,
+    // column's, else the body's), and a moment after the app is back, once the page has drawn, the launch sky returns: the launch,
     // and the colour seen when the page is pulled past its ends, stay exactly as they were.
-    private static let skyBack = 1.0 // seconds after the page's next two frames
+    private static let skyBack = 1.5 // seconds after the app is back: the page has drawn again by then
     private var resumes = 0
 
     @objc private func pageColourBehind(_ note: Notification) {
@@ -92,14 +92,13 @@ class AppViewController: CAPBridgeViewController {
     }
 
     @objc private func launchSkyBack(_ note: Notification) {
-        guard isOurs(note), let webView else { return }
+        guard isOurs(note), webView != nil else { return }
         let turn = resumes
-        let frames = "await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)))"
-        webView.callAsyncJavaScript(frames, arguments: [:], in: nil, in: .page) { [weak self] _ in
-            DispatchQueue.main.asyncAfter(deadline: .now() + AppViewController.skyBack) {
-                guard let self, self.resumes == turn else { return }
-                self.behind(UIColor(named: "LaunchSky") ?? .systemBackground)
-            }
+        // WebKit's own Objective-C calls only: the Swift overlay's async JavaScript call (its Result form) links
+        // libswiftWebKit, which iOS before 26 does not have, and the app would not launch there
+        DispatchQueue.main.asyncAfter(deadline: .now() + AppViewController.skyBack) { [weak self] in
+            guard let self, self.resumes == turn else { return }
+            self.behind(UIColor(named: "LaunchSky") ?? .systemBackground)
         }
     }
 
