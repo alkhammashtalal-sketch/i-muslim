@@ -124,6 +124,10 @@ button.wc {
 .wc-tw {
   animation: wc-twinkle 4.6s ease-in-out infinite;
 }
+/* at rest, 30 s without a sign (WSky, idle.ts; add-on 0072-add150 §2): paused where they are, as the sky's own twinkle */
+.wc-sky[data-idle] .wc-tw {
+  animation-play-state: paused;
+}
 .wc-gold {
   display: block;
   height: 3px;
