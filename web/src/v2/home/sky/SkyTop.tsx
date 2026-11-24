@@ -342,6 +342,11 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
     // saved place is read from the device). And the scrolling page itself: when the welcome page leaves, the page
     // starts 20 px lower and is 20 px shorter, with no change inside it (SE 2 simulator, add146: in rain the next
     // prayer then ended 12 px under the tab bar until something else made the sky fit again).
+    // `done` once this effect is cleaned up. The fonts' promise can still call `soon` after it (a font was loading when
+    // the look changed), and `watch` then observed a line that had come meanwhile (the full sky's rain line) with this
+    // disconnected observer: alive again on a live element, it kept this whole sky (its canvases) for as long as the line
+    // stayed (add-on 0072-add252 §2; the soak's retainer: the line → the observer → its callback → this effect).
+    let done = false
     const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => soon()) : null
     const seen: Element[] = []
     const watch = () => {
@@ -349,6 +354,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
         if (e && !seen.includes(e)) (seen.push(e), ro?.observe(e))
     }
     const soon = () => {
+      if (done) return
       watch()
       raf ||= requestAnimationFrame(run)
     }
@@ -359,6 +365,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
     const fonts = (document as Document & { fonts?: { ready?: Promise<unknown> } }).fonts
     if (fonts && fonts.ready) fonts.ready.then(soon, () => {})
     return () => {
+      done = true
       ro?.disconnect()
       mo?.disconnect()
       window.removeEventListener('resize', soon)
