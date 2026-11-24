@@ -3119,7 +3119,7 @@
   "help": "Səssiz rejim və Fokus bildiriş səslərini söndürür, ona görə namaz vaxtı azanı eşitmək üçün zəngi açıq saxlayın. Burada dinləmə telefon səssizdə olanda da işləyir.",
   "test": "Azanı indi sınayın",
   "testSoon": "{n} saniyə sonra azan bildirişi gələcək. Eşitmək üçün zəngi açıq saxlayın.",
-  "soundOff": "Bu tətbiqin bildiriş səsləri söndürülüb. Onları Ayarlar, sonra Bildirişlər, sonra «Muslim» bölməsində aktivləşdirin.",
+  "soundOff": "Bu tətbiqin bildiriş səsləri söndürülüb. Onları Ayarlar, sonra Bildirişlər, sonra «مسلم» bölməsində aktivləşdirin.",
   "bellsOff": "Namaz bildirişləri hələ aktiv deyil. Azanın vaxtında çatması üçün namaz vaxtları səhifəsində hər namazın bildirişini aktivləşdirin.",
   "testTitle": "Azan sınağı",
   "testBody": "Namaz vaxtı girəndə azan belə eşidilir."

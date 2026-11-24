@@ -3609,9 +3609,9 @@
   "help": "Embeera y'okusirika ne Focus bisirisa amaloboozi g'obubaka, n'olwekyo leka eddoboozi ly'essimu nga liggule okuwulira adhan mu kiseera ky'okusaala. Okuwuliriza wano kukola ne bw'essimu eba esirise.",
   "test": "Gezaako adhan kati",
   "testSoon": "Obubaka bwa adhan bujja kutuuka mu sikonda {n}. Leka eddoboozi ly'essimu nga liggule okubuwulira.",
-  "soundOff": "Amaloboozi g'obubaka bwa appu eno gaggaddwa. Gaggulewo mu Enteekateeka, oluvannyuma Obubaka, oluvannyuma Muslim.",
+  "soundOff": "Amaloboozi g'obubaka bwa appu eno gaggaddwa. Gaggulewo mu Enteekateeka, oluvannyuma Obubaka, oluvannyuma “مسلم”.",
   "bellsOff": "Okujjukizibwa kw'okusaala tekunnaggulwawo. Ggulawo okujjukizibwa kwa buli kusaala ku lupapula lw'ebiseera by'okusaala, adhan ekutuukeko mu budde.",
   "testTitle": "Okugezesa adhan",
-  "testBody": "Bw'eti adhan bw'ewulikika ng'ekiseera ky'okusaala kituuse."
+  "testBody": "Bw'ati adhan bw'ewulikika ng'ekiseera ky'okusaala kituuse."
  }
 }

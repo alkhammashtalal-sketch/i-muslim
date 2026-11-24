@@ -3195,7 +3195,7 @@
   "help": "Chế độ im lặng và Tập trung sẽ tắt âm thanh thông báo, vì vậy hãy bật chuông để nghe tiếng adhan vào giờ lễ nguyện. Nghe thử tại đây vẫn phát ngay cả khi điện thoại đang im lặng.",
   "test": "Thử adhan ngay",
   "testSoon": "Thông báo adhan sẽ đến sau {n} giây. Hãy bật chuông để nghe.",
-  "soundOff": "Âm thanh thông báo của ứng dụng này đang tắt. Hãy bật trong Cài đặt, rồi Thông báo, rồi Muslim.",
+  "soundOff": "Âm thanh thông báo của ứng dụng này đang tắt. Hãy bật trong Cài đặt, rồi Thông báo, rồi “مسلم”.",
   "bellsOff": "Thông báo lễ nguyện chưa được bật. Hãy bật thông báo cho từng lễ nguyện ở trang giờ lễ nguyện để adhan đến đúng giờ.",
   "testTitle": "Thử adhan",
   "testBody": "Đây là tiếng adhan khi đến giờ lễ nguyện."

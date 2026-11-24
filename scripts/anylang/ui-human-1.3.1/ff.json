@@ -3618,10 +3618,10 @@
   "openHadith": "Uddit hadiis on"
  },
  "web/src/native/adhan-try-strings.ts#ADHAN_TRY_TEXT": {
-  "help": "Mbaadi deƴƴere e Focus ñiifata sawtu tintinɗe, ndenndaa accu sawtu noddaango ngam nanaa noddaango e waktu juulde. Nanugol ɗoo ina golla hay so telefoŋ ina deeƴi.",
+  "help": "Mbaadi deeƴre e Focus deeƴinta sawtu tinndinooje, ndenndaa accu sawtu noddaango ngam nanaa noddaango e waktu juulde. Nanugol ɗoo ina golla hay so telefoŋ ina deeƴi.",
   "test": "Etno noddaango jooni",
   "testSoon": "Tintinol noddaango ina waroo e nder segonde {n}. Accu sawtu noddaango ngam nanaa ɗum.",
-  "soundOff": "Sawtu tintinɗe jaaɓngal ngal ñiifaama. Huɓɓin ɗum e Teelte, caggal ɗuum Tintinɗe, caggal ɗuum Muslim.",
+  "soundOff": "Sawtu tinndinooje jaaɓngal ngal ina ñifaa. Huɓɓin ɗum e Teelte, caggal ɗuum Tinndinooje, caggal ɗuum «مسلم».",
   "bellsOff": "Tintinɗe juulde huɓɓaaka tawo. Huɓɓin tintinol juulde kala e hello waktuuji juulde ngam noddaango hewtoo ma e waktu mum.",
   "testTitle": "Etagol noddaango",
   "testBody": "Ko nii noddaango nanirtee so waktu juulde hewtii."

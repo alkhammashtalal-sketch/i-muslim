@@ -3260,7 +3260,7 @@
   "help": "O modo silencioso e o Foco silenciam os sons das notificações, então mantenha o toque ativado para ouvir o adhan na hora da oração. Ouvir aqui funciona mesmo com o telefone no silencioso.",
   "test": "Testar o adhan agora",
   "testSoon": "Um alerta do adhan chegará em {n} segundos. Mantenha o toque ativado para ouvi-lo.",
-  "soundOff": "Os sons das notificações deste app estão desativados. Ative-os em Ajustes, depois Notificações, depois Muslim.",
+  "soundOff": "Os sons das notificações deste app estão desativados. Ative-os em Ajustes, depois Notificações, depois “مسلم”.",
   "bellsOff": "Os alertas das orações ainda não estão ativados. Ative o alerta de cada oração na página de horários para que o adhan chegue na hora.",
   "testTitle": "Teste do adhan",
   "testBody": "É assim que o adhan soa quando chega a hora da oração."

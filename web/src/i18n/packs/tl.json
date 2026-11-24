@@ -3192,7 +3192,7 @@
   "help": "Pinatatahimik ng silent mode at Focus ang tunog ng mga notification, kaya panatilihing naka-on ang ringer para marinig ang adhān sa oras ng ṣalāh. Gumagana ang pakikinig dito kahit naka-silent ang telepono.",
   "test": "Subukan ang adhān ngayon",
   "testSoon": "Darating ang notification ng adhān sa loob ng {n} segundo. Panatilihing naka-on ang ringer para marinig ito.",
-  "soundOff": "Naka-off ang mga tunog ng notification ng app na ito. I-on ang mga ito sa Mga setting, pagkatapos Mga notification, pagkatapos Muslim.",
+  "soundOff": "Naka-off ang mga tunog ng notification ng app na ito. I-on ang mga ito sa Mga setting, pagkatapos Mga notification, pagkatapos “مسلم”.",
   "bellsOff": "Hindi pa naka-on ang mga alerto ng ṣalāh. I-on ang alerto ng bawat ṣalāh sa pahina ng mga oras ng ṣalāh para dumating sa oras ang adhān.",
   "testTitle": "Pagsubok ng adhān",
   "testBody": "Ganito tumutunog ang adhān pagdating ng oras ng ṣalāh."
