@@ -3079,5 +3079,40 @@
   "hifz": "Əzbər",
   "noPlan": "Tətbiqdə əzbər planınızı yaradın",
   "noKhatma": "Tətbiqdə xətminizi başlayın"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "Daha dəqiq istiqamət üçün Ayarlar-da «Muslim» tətbiqi üçün Yeri aktivləşdirin.",
+  "notes.calibrate": "Kompası kalibrləmək lazımdır: telefonu havada bir neçə dəfə 8 rəqəmi şəklində hərəkət etdirin.",
+  "notes.metal": "Göstərici dəqiq deyil: metal və elektron cihazlardan uzaqlaşın, sonra telefonu 8 rəqəmi şəklində hərəkət etdirin.",
+  "notes.flat": "Telefonu düz tutun, ekranı yuxarı baxsın.",
+  "openSettings": "Ayarları aç",
+  "dismiss": "Qeydi bağla",
+  "aria": "{qibla}, {deg}. {state}Qiblə kompasını açır.",
+  "turnRightBy": "Telefonunuzu {d}° sağa çevirin. ",
+  "turnLeftBy": "Telefonunuzu {d}° sola çevirin. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "Səhifəni çevir",
+  "widget.page.kind": "Vidcet",
+  "widget.page.item": "Məzmun",
+  "widget.page.step": "Addım",
+  "widget.adhkar.category": "Zikrlər",
+  "widget.adhkar.config.title": "Zikrlər",
+  "widget.adhkar.config.desc": "Göstəriləcək zikrləri seçin və istədiyiniz sıraya düzün.",
+  "widget.adhkar.config.cats": "Zikrlər, sıra ilə",
+  "adhkarWidget.countLabel": "{n} dəfə"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "Ərəb və müsəlman irsi",
+  "kinds.name": "Ərəbcə adı və mənası",
+  "kinds.record": "Müsəlman astronomların qeyd etdikləri",
+  "kinds.direction": "Ərəblər arasında: istiqamət",
+  "kinds.season": "Ərəblər arasında: vaxtlar və fəsillər",
+  "source": "Mənbə",
+  "page": "Kitabın səhifəsi",
+  "aboutSource": "Bu kitab haqqında",
+  "anwaTitle": "Yağışın ulduzlara nisbət verilməsi barədə bir hədis",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc № {id}",
+  "openHadith": "Hədisi aç"
  }
 }

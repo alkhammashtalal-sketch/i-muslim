@@ -3569,5 +3569,40 @@
   "hifz": "Kobomba na mayele",
   "noPlan": "Sala mwango na yo ya kobomba na mayele na application",
   "noKhatma": "Banza khatma na yo na application"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "Mpo na nzela ya sikisiki, pesa ndingisa ya Esika na application Muslim na Bibongisi.",
+  "notes.calibrate": "Kompasi esengeli kobongisama: balola telefone na yo na mopepe na lolenge ya 8 mbala moke.",
+  "notes.metal": "Kotanga ezali sikisiki te: kenda mosika na ebende mpe na biloko ya elektroniki, sima balola telefone na lolenge ya 8.",
+  "notes.flat": "Kanga telefone na lolenge ya pelepele, ecran ezali na likolo.",
+  "openSettings": "Fungola Bibongisi",
+  "dismiss": "Zipa liloba yango",
+  "aria": "{qibla}, {deg}. {state}Efungolaka kompasi ya qibla.",
+  "turnRightBy": "Balola telefone na yo {d}° na loboko ya mobali. ",
+  "turnLeftBy": "Balola telefone na yo {d}° na loboko ya mwasi. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "Balola lokasa",
+  "widget.page.kind": "Widget",
+  "widget.page.item": "Eloko oyo emonisami",
+  "widget.page.step": "Ya liboso to oyo elandi",
+  "widget.adhkar.category": "Adhkar",
+  "widget.adhkar.config.title": "Adhkar",
+  "widget.adhkar.config.desc": "Pona adhkar oyo olingi komonisama, mpe tia yango na ndenge olingi.",
+  "widget.adhkar.config.cats": "Adhkar, na ndenge ya kolandana",
+  "adhkarWidget.countLabel": "mbala {n}"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "Libula ya Barabu mpe ya Bamuslimu",
+  "kinds.name": "Nkombo ya Arabe ya monkoto mpe ntina na yango",
+  "kinds.record": "Oyo bato ya mayele ya Bamuslimu bakomaki na tina ya minkoto",
+  "kinds.direction": "Kati ya Barabu: nzela",
+  "kinds.season": "Kati ya Barabu: ngonga mpe bileko",
+  "source": "Ebandeli",
+  "page": "Lokasa ya mokanda",
+  "aboutSource": "Na tina ya mokanda oyo",
+  "anwaTitle": "Hadisi na tina ya kolobela ete mbula euti na minkoto",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc nimero {id}",
+  "openHadith": "Fungola hadisi"
  }
 }

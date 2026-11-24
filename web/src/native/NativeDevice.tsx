@@ -179,7 +179,9 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
       if (!path) return
       // Android: a link is a whole address, so the open page's own query does not follow it (navigate keeps
       // location.search; reply 0067: the icon's shortcuts and NFC tags arrive while any page is open).
-      if (isAndroid()) history.replaceState(history.state, '', location.pathname)
+      // A widget's link carries its item's part and page (…?part=meaning&wp=3, add-on 0072-add247 §1.1; widget-links.ts):
+      // the open page's own query goes, so the link's is the one the page reads.
+      if (isAndroid() || path.includes('?')) history.replaceState(history.state, '', location.pathname)
       // «اسأل» from the icon's menu (add-on 0072-add30 §3): the home page, its question box focused.
       if (path === ASK_PATH) {
         go('/')

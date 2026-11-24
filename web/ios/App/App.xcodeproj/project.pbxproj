@@ -34,6 +34,9 @@
 		7A1C0E9C2F8D4A0100C0FFEE /* TasbihIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0E8D2F8D4A0100C0FFEE /* TasbihIntent.swift */; };
 		0072AD100000000000000001 /* NameViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072AD100000000000000003 /* NameViews.swift */; };
 		0072AD100000000000000002 /* NameIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072AD100000000000000004 /* NameIntent.swift */; };
+		0072A24700000000000000A1 /* Paging.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072A24700000000000000B1 /* Paging.swift */; };
+		0072A24700000000000000A2 /* PagedViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072A24700000000000000B2 /* PagedViews.swift */; };
+		0072A24700000000000000A3 /* PageIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072A24700000000000000B3 /* PageIntents.swift */; };
 		7A1C0EA02F8D4A0100C0FFEE /* IBMPlexSansArabic-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E922F8D4A0100C0FFEE /* IBMPlexSansArabic-Regular.ttf */; };
 		7A1C0EA12F8D4A0100C0FFEE /* IBMPlexSansArabic-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E932F8D4A0100C0FFEE /* IBMPlexSansArabic-Medium.ttf */; };
 		7A1C0EA22F8D4A0100C0FFEE /* IBMPlexSansArabic-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E942F8D4A0100C0FFEE /* IBMPlexSansArabic-SemiBold.ttf */; };
@@ -68,6 +71,7 @@
 		7A1C0E5B2F8D4A0100C0FFEE /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E5C2F8D4A0100C0FFEE /* InfoPlist.strings */; };
 		7A1C0E5F2F8D4A0100C0FFEE /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E602F8D4A0100C0FFEE /* PrivacyInfo.xcprivacy */; };
 		0072F1A00000000000000002 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 0072F1A00000000000000001 /* PrivacyInfo.xcprivacy */; };
+		0072F1B00000000000000002 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 0072F1B00000000000000001 /* Localizable.xcstrings */; };
 		7A1C0F022F8D4A0100C0FFEE /* MawaqifIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0F012F8D4A0100C0FFEE /* MawaqifIntent.swift */; };
 		0072AE300000000000000011 /* SiriAnswers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072AE300000000000000001 /* SiriAnswers.swift */; };
 		0072AE300000000000000012 /* MuslimShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072AE300000000000000002 /* MuslimShortcuts.swift */; };
@@ -150,6 +154,9 @@
 		7A1C0E8D2F8D4A0100C0FFEE /* TasbihIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasbihIntent.swift; sourceTree = "<group>"; };
 		0072AD100000000000000003 /* NameViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NameViews.swift; sourceTree = "<group>"; };
 		0072AD100000000000000004 /* NameIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NameIntent.swift; sourceTree = "<group>"; };
+		0072A24700000000000000B1 /* Paging.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Paging.swift; sourceTree = "<group>"; };
+		0072A24700000000000000B2 /* PagedViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PagedViews.swift; sourceTree = "<group>"; };
+		0072A24700000000000000B3 /* PageIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageIntents.swift; sourceTree = "<group>"; };
 		7A1C0E922F8D4A0100C0FFEE /* IBMPlexSansArabic-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Fonts/IBMPlexSansArabic-Regular.ttf; sourceTree = "<group>"; };
 		7A1C0E932F8D4A0100C0FFEE /* IBMPlexSansArabic-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Fonts/IBMPlexSansArabic-Medium.ttf; sourceTree = "<group>"; };
 		7A1C0E942F8D4A0100C0FFEE /* IBMPlexSansArabic-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Fonts/IBMPlexSansArabic-SemiBold.ttf; sourceTree = "<group>"; };
@@ -197,6 +204,7 @@
 		7A1C0EC72F8D4A0100C0FFEE /* hi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hi; path = hi.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		7A1C0E602F8D4A0100C0FFEE /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		0072F1A00000000000000001 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		0072F1B00000000000000001 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		7A1C0F012F8D4A0100C0FFEE /* MawaqifIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MawaqifIntent.swift; sourceTree = "<group>"; };
 		0072AE300000000000000001 /* SiriAnswers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiriAnswers.swift; sourceTree = "<group>"; };
 		0072AE300000000000000002 /* MuslimShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuslimShortcuts.swift; sourceTree = "<group>"; };
@@ -423,6 +431,9 @@
 				7A1C0E8D2F8D4A0100C0FFEE /* TasbihIntent.swift */,
 				0072AD100000000000000003 /* NameViews.swift */,
 				0072AD100000000000000004 /* NameIntent.swift */,
+				0072A24700000000000000B1 /* Paging.swift */,
+				0072A24700000000000000B2 /* PagedViews.swift */,
+				0072A24700000000000000B3 /* PageIntents.swift */,
 				0072A1800000000000000006 /* LockViews.swift */,
 				0072A1800000000000000007 /* LockWidgets.swift */,
 				0072AD2600000000000000F3 /* FastingViews.swift */,
@@ -444,6 +455,7 @@
 				7A1C0E8E2F8D4A0100C0FFEE /* Info.plist */,
 				7A1C0E8F2F8D4A0100C0FFEE /* MuslimWidgets.entitlements */,
 				0072F1A00000000000000001 /* PrivacyInfo.xcprivacy */,
+				0072F1B00000000000000001 /* Localizable.xcstrings */,
 			);
 			path = MuslimWidgets;
 			sourceTree = "<group>";
@@ -560,6 +572,13 @@
 				pt,
 				it,
 				az,
+				ko,
+				ak,
+				ff,
+				lg,
+				ln,
+				om,
+				rn,
 			);
 			mainGroup = 504EC2FB1FED79650016851F;
 			packageReferences = (
@@ -613,6 +632,7 @@
 				7A1C0EB22F8D4A0100C0FFEE /* OFL-Amiri.txt in Resources */,
 				7A1C0EB32F8D4A0100C0FFEE /* OFL-IBMPlexSansArabic.txt in Resources */,
 				0072F1A00000000000000002 /* PrivacyInfo.xcprivacy in Resources */,
+				0072F1B00000000000000002 /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -670,6 +690,9 @@
 				7A1C0E9C2F8D4A0100C0FFEE /* TasbihIntent.swift in Sources */,
 				0072AD100000000000000001 /* NameViews.swift in Sources */,
 				0072AD100000000000000002 /* NameIntent.swift in Sources */,
+				0072A24700000000000000A1 /* Paging.swift in Sources */,
+				0072A24700000000000000A2 /* PagedViews.swift in Sources */,
+				0072A24700000000000000A3 /* PageIntents.swift in Sources */,
 				0072A1800000000000000021 /* TasbihSession.swift in Sources */,
 				0072A1800000000000000022 /* OpenPageIntent.swift in Sources */,
 				0072A1800000000000000026 /* LockViews.swift in Sources */,

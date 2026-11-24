@@ -35,7 +35,52 @@ enum MuslimKindName {
     static let ctlQibla = "ctlQibla"
 }
 
+/// The extension's entry: on iOS 17 and later the bundle whose «أذكار» is configured and paged (add-on 0072-add247 §1.4,
+/// MawaqifPagesWidget, an AppIntentConfiguration), before it the bundle with the grid (MawaqifWidget). The two share
+/// the kind MuslimMawaqif, so a placed widget keeps its place across an update of iOS. (A widget bundle cannot hold an
+/// `if #available … else`, so the choice is made here, once, at launch.)
 @main
+enum MuslimWidgetsMain {
+    static func main() {
+        if #available(iOS 17.0, *) {
+            MuslimWidgetsBundle17.main()
+        } else {
+            MuslimWidgetsBundle.main()
+        }
+    }
+}
+
+@available(iOS 17.0, *)
+struct MuslimWidgetsBundle17: WidgetBundle {
+    var body: some Widget {
+        MuslimHomeWidgets17().body
+        MuslimMoreWidgets().body
+        TasbihSessionActivity()
+        FastingCountdownActivity()
+        PrayerCountdownActivity()
+        if #available(iOS 18.0, *) {
+            MuslimControls().body
+        }
+    }
+}
+
+/// The same ten on iOS 17+, «أذكار» the configured one.
+@available(iOS 17.0, *)
+struct MuslimHomeWidgets17: WidgetBundle {
+    var body: some Widget {
+        NextPrayerWidget()
+        TodayTimesWidget()
+        DateWidget()
+        AyahWidget()
+        HadithWidget()
+        TasbihWidget()
+        AdhkarWidget()
+        MawaqifPagesWidget()
+        NameOfDayWidget()
+        SalafWidget()
+    }
+}
+
 struct MuslimWidgetsBundle: WidgetBundle {
     var body: some Widget {
         MuslimHomeWidgets().body
@@ -612,6 +657,6 @@ struct SalafEntryView: View {
     var body: some View {
         Looked { SalafView(data: entry.data, date: entry.date, family: family == .systemLarge ? .large : .medium) }
             .muslimBackground(MW.paperBase)
-            .muslimURL(NameNow.salaf(entry.data, entry.date)?.appUrl ?? "imuslim://today")
+            .muslimURL(NameNow.salaf(entry.data, entry.date).map { MWLink.salaf($0.n) } ?? "imuslim://today")
     }
 }

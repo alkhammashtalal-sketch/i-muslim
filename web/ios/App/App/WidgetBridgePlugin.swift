@@ -12,7 +12,8 @@ public class WidgetBridgePlugin: CAPPlugin, CAPBridgedPlugin {
     public let jsName = "WidgetBridge"
     public let pluginMethods: [CAPPluginMethod] = [
         CAPPluginMethod(name: "write", returnType: CAPPluginReturnPromise),
-        CAPPluginMethod(name: "read", returnType: CAPPluginReturnPromise)
+        CAPPluginMethod(name: "read", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "adhkarOrder", returnType: CAPPluginReturnPromise)
     ]
     static let group = "group.com.alkhammashtalal.imuslim"
     static let file = "widgets.json"
@@ -64,5 +65,12 @@ public class WidgetBridgePlugin: CAPPlugin, CAPBridgedPlugin {
             return
         }
         call.resolve(["json": json])
+    }
+
+    /// The order of the adhkar categories the reader set in the widget's settings (add-on 0072-add247 §1.4; the
+    /// extension's AdhkarOrderShare), «travel,sleep,…», or null before any was set.
+    @objc func adhkarOrder(_ call: CAPPluginCall) {
+        let v = UserDefaults(suiteName: Self.group)?.string(forKey: "adhkarWidget.order")
+        call.resolve(["order": v ?? NSNull()])
     }
 }

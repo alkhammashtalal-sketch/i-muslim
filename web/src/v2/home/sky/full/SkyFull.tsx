@@ -7,6 +7,12 @@
 //   horizon at Maghrib with its pill; the weather's eight skies from weather.ts; rain's streaks and the drops on the
 //   glass; thunder's flash.
 // - «السماء المرسومة»: the earlier drawn sky (Drawn.dc.html), its CSS sun and clouds, under the same date block and veil.
+// - The scroll (add-on 0072-add247 §2.1, Talal: «فيه رعشة … ما في تحرك سموث»): the sky lives inside the page's scrolling
+//   column, which reaches up under the header, so the web view's own scrolling carries it with the cards, on the
+//   compositor, in the same frame. No script moves it any more (it used to follow the scroll event a frame or two late:
+//   the shake). As a line of the date block slides under the header it fades (opacity only, in requestAnimationFrame,
+//   from positions measured on resize, never on scroll), and a cap of the page's colour fades in behind the header
+//   when the sky has passed, so nothing is cut at the header's edge.
 // - Calm (CLAUDE.md §11): motion only on screen and in front, 30 fps at most; a still frame with reduced motion, in low
 //   power (the app at rest, idle.ts) and without WebGL2 for the glass.
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
@@ -24,7 +30,8 @@ import { HOME } from '../../strings'
 import { hadithPath, navigate } from '../../../../quran/route'
 import { bodies } from '../engine/astro'
 import { drawMilkyWay, drawMoon, drawStars, projectDate, type Hit } from '../engine/draw'
-import { DAY_MOON_LOOK, NIGHT_LOOK, bolt, drawFullClouds, drawOpenDay, drawWisps, drawGround, drawNightAir, drawPhoto, drawSun, drawTone, fullView, ridgeTop, streakTile, type FullTime } from '../engine/full'
+import { DAY_MOON_LOOK, NIGHT_LOOK, bolt, drawFullClouds, drawOpenDay, drawWisps, drawNightAir, drawPhoto, drawSun, drawTone, fullView, streakTile, type FullTime } from '../engine/full'
+import { drawHorizon, drawsHorizon, horizonTop } from '../engine/horizon'
 import { fullPictures, loadFull, loadMilkyWay, type FullBundle, type FullPicture } from '../engine/load'
 import { attachGestures, type Zoom } from '../gestures'
 import { moonCard, starCard, type Card } from '../info'
@@ -34,7 +41,7 @@ import { DARK_INK, skyWeatherOf, weatherNow, type WeatherNow } from '../weather'
 import { creditText } from '../weather-credit'
 import { dustNow } from '../dust'
 import { watchIdle } from '../idle'
-import { HorizonCube } from '../QiblaGlyph'
+import QiblaGem from '../QiblaGem'
 import type { QiblaStyle } from '../look'
 import { openToday } from '../../../daily/Screen'
 import { SOURCES_PATH } from '../../../sources/place'
@@ -42,7 +49,7 @@ import RAIN from '../../../../../../data/sky-rain.json'
 import AFTER_RAIN from '../../../../../../data/sky-after-rain.json'
 import { startGlass, type Glass } from './glass'
 import { reducedMotion, useOnline, useStill } from './states'
-import { fullTimeOf, maghribPill, moves, nextFlashIn, openDay, photoOf, picturesOf } from './model'
+import { capOf, fadeOf, fullTimeOf, maghribPill, moves, nextFlashIn, openDay, photoOf, picturesOf } from './model'
 // the cards a tap opens and the rain's line are the instruments' own (sky-top.css), then the full sky's
 import '../sky-top.css'
 import './sky-full.css'
@@ -50,6 +57,8 @@ import './sky-full.css'
 // the viewer's own chunk: loaded when its pill is pressed, never with the home (budget-0072-add160)
 const SkyWhole = lazy(() => import('../viewer/SkyWhole'))
 
+/** What fades as it slides under the header: the date block's lines and the marks over the sky. */
+const FADED = '.sf-date > *, .sf-moon-tap, .sf-qgem-btn, .sf-line, .sf-open-viewer'
 export const STAND_IN = { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh', name: 'مكة المكرمة' }
 const toSources = () => openToday(SOURCES_PATH)
 /** How far the sky runs under the cards, fading into the page (build.py's sky of 560 px from the page's top). */
@@ -121,28 +130,60 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
 
   // ---- where things are: the section's top in the column (the header's height), its height, the column's width
   const section = useRef<HTMLElement>(null)
-  const [geo, setGeo] = useState({ top: 72, h: 360, W: 390, date: 340 })
+  const [geo, setGeo] = useState({ top: 72, h: 360, W: 390, date: 340, under: 0 })
+  // where each faded line and the section's foot sit in the scrolling column (measured here, read by the scroll)
+  const fades = useRef<{ el: HTMLElement; top: number; h: number }[]>([])
+  const foot = useRef(0)
+  const under = useRef(0)
+  const remeasure = useRef<() => void>(() => {})
   useLayoutEffect(() => {
     const el = section.current
     const col = el?.closest('.column') as HTMLElement | null
     const sc = el?.closest('.scroll') as HTMLElement | null
     if (!el || !col) return
     const measure = () => {
-      const top = Math.round(el.getBoundingClientRect().top - col.getBoundingClientRect().top + (sc?.scrollTop ?? 0))
+      const colTop = col.getBoundingClientRect().top
+      const st = sc?.scrollTop ?? 0
+      // the column's natural top (the header's foot): where it is now, plus what it was raised by
+      const u = sc ? Math.max(0, Math.round(sc.getBoundingClientRect().top - colTop + under.current)) : 0
+      if (sc && u !== under.current) {
+        under.current = u
+        sc.style.setProperty('--sf-under', `${u}px`)
+      }
+      if (sc && !sc.classList.contains('sf-under')) {
+        sc.style.setProperty('--sf-pad', getComputedStyle(sc).paddingTop)
+        sc.classList.add('sf-under')
+      }
+      const scTop = sc ? sc.getBoundingClientRect().top : colTop
+      const top = Math.round(el.getBoundingClientRect().top - colTop + st)
       const date = Math.round(el.querySelector<HTMLElement>('.sf-date')?.offsetHeight ?? el.offsetHeight)
-      const next = { top, h: Math.round(el.offsetHeight), W: Math.round(col.clientWidth), date }
-      setGeo((g) => (g.top === next.top && g.h === next.h && g.W === next.W && g.date === next.date ? g : next))
+      const next = { top, h: Math.round(el.offsetHeight), W: Math.round(col.clientWidth), date, under: u }
+      setGeo((g) => (g.top === next.top && g.h === next.h && g.W === next.W && g.date === next.date && g.under === next.under ? g : next))
+      foot.current = el.getBoundingClientRect().bottom - scTop + st
+      fades.current = [...el.querySelectorAll<HTMLElement>(FADED)].map((f) => {
+        const r = f.getBoundingClientRect()
+        return { el: f, top: r.top - scTop + st, h: r.height }
+      })
+      sc?.dispatchEvent(new Event('sf-measured'))
     }
     measure()
+    remeasure.current = measure
     const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(measure) : null
     ro?.observe(el)
     ro?.observe(col)
+    const head = col.querySelector<HTMLElement>(':scope > header')
+    if (head) ro?.observe(head)
+    if (sc) ro?.observe(sc)
     window.addEventListener('resize', measure)
     const fonts = (document as Document & { fonts?: { ready?: Promise<unknown> } }).fonts
     fonts?.ready?.then(measure, () => {})
     return () => {
       ro?.disconnect()
       window.removeEventListener('resize', measure)
+      sc?.classList.remove('sf-under')
+      sc?.style.removeProperty('--sf-under')
+      sc?.style.removeProperty('--sf-pad')
+      under.current = 0
     }
   }, [])
   const W = geo.W
@@ -164,24 +205,64 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
     }
   }, [look, time, ink, night, wet])
 
-  // ---- the sky's layers live in the column, behind the header; moved with the scroll
+  // ---- the sky's layers live in the scrolling column (raised under the header), behind its content: the web view
+  //      scrolls them with the page (add247 §2.1). The cap behind the header lives in the column.
   const [host, setHost] = useState<HTMLElement | null>(null)
-  useLayoutEffect(() => setHost((section.current?.closest('.column') as HTMLElement | null) ?? null), [])
+  const [capHost, setCapHost] = useState<HTMLElement | null>(null)
+  useLayoutEffect(() => {
+    setHost((section.current?.closest('.scroll') as HTMLElement | null) ?? null)
+    setCapHost((section.current?.closest('.column') as HTMLElement | null) ?? null)
+  }, [])
   const back = useRef<HTMLDivElement>(null)
+  const cap = useRef<HTMLDivElement>(null)
+  const above = useRef<HTMLDivElement>(null)
   useEffect(() => {
     const sc = section.current?.closest('.scroll') as HTMLElement | null
     if (!sc) return
+    const root = document.documentElement
+    root.dataset.lookUnder = ''
     let raf = 0
+    let capped = false
+    let moved = false
+    const last = new Map<HTMLElement, string>()
+    const set = (el: HTMLElement, o: number, whole = '') => {
+      const v = o >= 0.995 ? whole : o.toFixed(2)
+      if (last.get(el) === v) return
+      last.set(el, v)
+      el.style.opacity = v
+    }
+    // opacity only, from positions measured on resize: no layout is read or written here
     const apply = () => {
       raf = 0
-      if (back.current) back.current.style.transform = sc.scrollTop ? `translate3d(0, ${-sc.scrollTop}px, 0)` : ''
+      const st = sc.scrollTop, u = under.current
+      // the faded lines take their own layers only once the page has moved: at rest at the top the date block is drawn
+      // exactly as before (the first-screen lock compares its pixels)
+      if (st > 0 !== moved) {
+        moved = st > 0
+        if (moved) root.dataset.lookMoved = ''
+        else delete root.dataset.lookMoved
+      }
+      for (const f of fades.current) set(f.el, fadeOf(f.top - st - u, f.h))
+      const c = capOf(st + u - foot.current)
+      if (cap.current) set(cap.current, c, '1')
+      if (c >= 0.5 !== capped) {
+        capped = c >= 0.5
+        if (capped) root.dataset.lookCapped = ''
+        else delete root.dataset.lookCapped
+      }
     }
     const on = () => (raf ||= requestAnimationFrame(apply))
     sc.addEventListener('scroll', on, { passive: true })
+    sc.addEventListener('sf-measured', on)
     apply()
     return () => {
       sc.removeEventListener('scroll', on)
+      sc.removeEventListener('sf-measured', on)
       if (raf) cancelAnimationFrame(raf)
+      for (const f of fades.current) f.el.style.opacity = ''
+      delete root.dataset.lookUnder
+      delete root.dataset.lookCapped
+      delete root.dataset.lookMoved
     }
   }, [host])
   // on screen and in front: motion runs only then (add220 §4), and the glass stops off screen
@@ -300,10 +381,16 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
       const p = projectDate(view, b.sun.ra, b.sun.dec)
       if (p && p[2] > -2 && p[0] > -40 && p[0] < W + 40 && !wet) (drawSun(g, p[0], p[1], 17), (sun = true))
     }
-    // the land: hills at night, low dunes at Maghrib and Fajr (the boards), none by day
-    const groundKind = night ? 'hills' : time === 'maghrib' || time === 'fajr' ? 'dunes' : null
-    if (groundKind) drawGround(g, W, H, hz, groundKind, night ? '#0a0d18' : '#1e1726', night ? [96, 84, 104] : [120, 80, 90])
+    // the land (add247 §2.2): the real skyline (engine/horizon.ts), its colour by the hour and the weather
+    if (drawsHorizon(time)) drawHorizon(g, W, H, hz, time, wx)
     if (night && wx === 'fog') drawTone(g, W, H, 'fog', true)
+    // the sky's top colour, for the strip over it when the page is pulled down past its top
+    try {
+      const d = g.getImageData(Math.round((W / 2) * dpr), 0, 1, 1).data
+      above.current?.style.setProperty('--sf-top', `rgb(${d[0]},${d[1]},${d[2]})`)
+    } catch {
+      // a tainted or lost canvas: the CSS default stays
+    }
     hits.current = { hits: starHits, moon }
     // where the brightest stars are, on the pad (for automation and the page tests; no text is shown)
     if (pad.current) pad.current.dataset.stars = starHits.slice(0, 16).map((h) => `${h.x.toFixed(1)},${(h.y - geo.top).toFixed(1)}`).join(' ')
@@ -329,7 +416,7 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
     if (night && place && zoom.k === 1) {
       const dAz = ((((qiblaBearing(place) - (view.az0 ?? 180)) % 360) + 540) % 360) - 180
       const x = W / 2 - east * view.scale * dAz * (Math.PI / 180)
-      if (x > 28 && x < W - 28) q = { x, y: ridgeTop(W, hz, 'hills', x) }
+      if (x > 28 && x < W - 28) q = { x, y: horizonTop(W, hz, x) }
     }
     setMarks({ moon, qibla: q, sun })
     try {
@@ -480,11 +567,15 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
       delete root.dataset.lookOcc
     }
   }, [occPill])
+  // the faded lines and marks change with the hour, the weather and the city: measured again once they are in place
+  useLayoutEffect(() => remeasure.current(), [marks, cityLine, wxLine, pill, occPill, online, place, wx, viewer, look])
   const push = PUSH_TEXT[lang] ?? PUSH_TEXT.en
   const tt = TODAY[lang]
 
   const back$ = host
     ? createPortal(
+        <>
+        {look === 'sky' && <div ref={above} className="sf-above" aria-hidden="true" />}
         <div ref={back} className={`sf-back is-${look} t-${time}${wx ? ` wx-${wx}` : ''}${still ? ' is-still' : ''}${moving ? '' : ' is-paused'}`} style={{ height: H, ['--sf-h' as string]: `${H}px` } as CSSProperties} dir={dir} aria-hidden="true" data-testid="sky-full-back">
           {look === 'drawn' ? (
             // «السماء المرسومة» as Drawn.dc.html draws it: the gradient, the CSS sun and three drawn clouds
@@ -509,14 +600,17 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
           <div className={`sf-veil${wet ? ' is-rain' : ''}${dark ? ' is-light' : ''}`} style={{ top: geo.top + Math.round(geo.date / 2) - (wet ? 250 : 270) - 14 }} />
           {!night && <div className="sf-fade" />}
           {night && <div className="sf-dusk" />}
-        </div>,
+        </div>
+        </>,
         host,
       )
     : null
+  const cap$ = capHost ? createPortal(<div ref={cap} className={`sf-cap t-${time}`} style={{ height: geo.under }} aria-hidden="true" data-testid="sky-cap" />, capHost) : null
 
   return (
     <>
       {back$}
+      {cap$}
       <section ref={section} className={`sky-full is-${look} ink-${ink} t-${time}`} dir={dir} aria-label={fill(t.scene, { place: cityLine ?? STAND_IN.name })} data-testid="sky-full" data-time={time} data-weather={wx ?? ''} data-still={still ? '1' : undefined} data-viewer={viewer ? '1' : undefined}>
         {look === 'sky' && <div ref={pad} className="sf-pad" onPointerMove={onMove} data-testid="sky-pad" />}
         <div className="sf-date">
@@ -577,15 +671,10 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
             data-testid="sky-moon"
           />
         )}
-        {marks.qibla && look === 'sky' && (
-          <div className="sf-qibla" style={{ left: marks.qibla.x, top: marks.qibla.y - geo.top }} data-testid="sky-qibla">
-            <span className="sf-qibla-label">{t.qiblaLabel}</span>
-            {/* the NightHome board's mark for both choices: «رمز القبلة» (A or B) is the instruments' compass mark */}
-            <span className="sf-qibla-glyph" aria-hidden="true" data-qibla={qibla}>
-              <HorizonCube />
-            </span>
-            <span className="sf-qibla-stem" aria-hidden="true" />
-          </div>
+        {marks.qibla && look === 'sky' && place && (
+          // the qibla gem, live (add247 §4): the NightHome board's mark for both choices («رمز القبلة» A or B is the
+          // instruments' compass mark), now a button that turns toward the qibla and opens its screen (QiblaGem.tsx)
+          <QiblaGem x={marks.qibla.x} y={marks.qibla.y - geo.top} W={W} place={place} lang={lang} label={t.qiblaLabel} qibla={qibla} />
         )}
         {wx === 'rain' || wx === 'thunder' ? (
           <a className="sky-rain-line sf-line" href={`/hadith/${RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${RAIN.id}`))} data-testid="sky-rain-line" lang="ar" dir="rtl">

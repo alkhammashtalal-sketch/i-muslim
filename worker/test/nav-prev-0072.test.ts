@@ -108,26 +108,39 @@ if a[1] == "walk" {
     expect(run('label', 'التالي', '2', '3', '', AR_DIGITS)).toBe('التالي')
   })
 
+  // add-on 0072-add247 §1.2–1.3: the name's two sizes no longer draw NamePager; each page of the name is divided by the
+  // real space (NamePagedBox, PagedViews.swift) and the row under it is the text widgets' one pager MWPagerRow
+  // (Paging.swift). The same promise is checked there: «السابق» hidden on the first page (its place kept), the dots,
+  // «التالي»; «شارك» kept beside them; and the name's buttons still run PrevNamePageIntent and NextNamePageIntent
+  // (NamePageStore, as before) with the pages the widget really has.
   it('the views: «السابق» hidden on the first page, then the dots, then «التالي»; «شارك» kept, its symbol where it must', () => {
-    const pager = swiftBlock(views, 'struct NamePager<Btn: View>: View {')
-    expect(pager).toContain('if NamePaging.hasPrev(current) { back } else { back.hidden().accessibilityHidden(true) }')
-    // data written before the update has no «السابق» word: the old row («شارك», the dots, «التالي»), as on Android
-    expect(pager).toContain('prev = labels.prevPage\n')
-    expect(pager).toMatch(/if let prev \{\s+let back = button\(/)
-    expect(pager.indexOf('turn: -1')).toBeLessThan(pager.indexOf('PageDots('))
-    expect(pager.indexOf('PageDots(')).toBeLessThan(pager.indexOf('turn: 1'))
-    expect(pager).toContain('Link(destination: url) { NamePill(text: labels.share ?? "شارك", s: s, filled: false, icon: shareIcon) }')
-    // every candidate keeps «شارك»; the first that fits is shown
-    expect(pager.match(/ row\(shareIcon: (true|false), /g)?.length).toBe(5)
+    const paging = read(`${WIDGETS}/Paging.swift`)
+    const row = swiftBlock(paging, 'struct MWPagerRow: View {')
+    expect(row).toContain('if NamePaging.hasPrev(state.current) { back } else { back.hidden().accessibilityHidden(true) }')
+    expect(row).toContain('prev = labels?.prevPage ?? MWFallback.prevPage')
+    expect(row.indexOf('turn: -1')).toBeLessThan(row.indexOf('where_\n'))
+    expect(row.indexOf('where_\n')).toBeLessThan(row.indexOf('turn: 1'))
+    expect(row).toContain('PageDots(count: state.count, current: state.current')
+    // the turn: «التالي» on the last page shows the first, «السابق» never turns to the last (NamePaging, compiled above)
+    expect(paging).toContain('let n = step < 0 ? NamePaging.prev(p, pages: pages) : NamePaging.next(p, pages: pages)')
+    const box = swiftBlock(read(`${WIDGETS}/PagedViews.swift`), 'struct NamePagedBox: View {')
+    expect(box).toContain('kind: MuslimKind.name, family: family, item: day.day, storedPage: page,')
+    expect(box).toContain('Link(destination: url) { NamePill(text: data.labels.share ?? "شارك", s: s * rowScale, filled: false, icon: rowScale < 1) }')
+    expect(box.indexOf('NamePill(text: data.labels.share')).toBeLessThan(box.indexOf('MWPagerRow(state: st'))
+    expect(box).toContain('footerAlways: true')
     const pill = swiftBlock(views, 'struct NamePill: View {')
     expect(pill).toContain('if turn < 0 { chevron("chevron.backward") }')
     expect(pill).toContain('if turn > 0 { chevron("chevron.forward") }')
     expect(pill).toContain('.accessibilityLabel(Text(spoken ?? text))')
-    // both sizes use the one pager
-    expect(views.match(/NamePager\(labels: data\.labels/g)?.length).toBe(2)
-    const widgets = read(`${WIDGETS}/Widgets.swift`)
-    expect(widgets).toMatch(/if label\.turn < 0 \{\s+Button\(intent: PrevNamePageIntent\(day: day\.day, family: family, pages: pages\)\)/)
-    expect(widgets).toContain('Button(intent: NextNamePageIntent(day: day.day, family: family, pages: pages))')
+    // both sizes use the one paged box, the large with the shamsa's room on the first page
+    expect(views.match(/NamePagedBox\(data: data, day: day, family: "(large|medium)"/g)?.length).toBe(2)
+    // the name's buttons: its own intents, in the widget (muslimLook → mwPaging on iOS 17)
+    const intents = read(`${WIDGETS}/PageIntents.swift`)
+    expect(intents).toMatch(/if turn\.kind == MuslimKind\.name \{\s+if step < 0 \{\s+return AnyView\(Button\(intent: PrevNamePageIntent\(day: turn\.item, family: turn\.family, pages: turn\.pages\)\)/)
+    expect(intents).toContain('return AnyView(Button(intent: NextNamePageIntent(day: turn.item, family: turn.family, pages: turn.pages)) { face }')
+    expect(intents).toContain('self.environment(\\.mwInteractive, true).environment(\\.mwTurnButton, MWTurnButtons.make())')
+    expect(read(`${WIDGETS}/MoreWidgets.swift`)).toMatch(/func muslimLook\([\s\S]*?\.mwPaging\(\)/)
+    expect(read(`${WIDGETS}/Widgets.swift`)).toContain('StaticConfiguration(kind: MuslimKind.name, provider: MuslimProvider(schedule: .name)) { entry in\n            NameOfDayEntryView(entry: entry).muslimLook(entry)')
   })
 })
 

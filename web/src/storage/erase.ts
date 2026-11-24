@@ -87,6 +87,11 @@ export const SETTINGS_KEYS: readonly string[] = [
   'muslim.sources.v1',
   'muslim.welcome.v1',
   'muslim.icloud.v1', // «مزامنة آي كلاود» (cloud.ts SYNC_KEY), this device's switch
+  // The adhkar widget's categories and their order (add-on 0072-add247 §1.4, native/widget-adhkar.ts): a choice made in
+  // the widget's own settings, which the system keeps with the widget and the extension writes to the App Group at each
+  // reload; the app only reads it back. A setting, kept (decision 104), and an erase here would come back at the next
+  // widget sync. Unlike «يومك»'s order (muslim.home.cards.v1, muslim.shortcuts.order.v1), which the erase names.
+  'muslim.adhkarWidget.order.v1',
 ]
 export const ALERT_KEYS: readonly string[] = [
   'muslim.adhan.v1',

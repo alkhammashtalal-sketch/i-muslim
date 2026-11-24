@@ -3569,5 +3569,40 @@
   "hifz": "Gufata mu mutwe",
   "noPlan": "Kora gahunda yawe yo gufata mu mutwe muri porogaramu",
   "noKhatma": "Tangira khatma yawe muri porogaramu"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "Kugira ubone icerekezo nyakuri, fungura Aho uri kuri porogaramu Muslim mu Amagenamiterere.",
+  "notes.calibrate": "Kompasi ikeneye guhindurwa: zunguza telefone mu kirere incuro nke mu shusho y'umubare 8.",
+  "notes.metal": "Ibisomwa ntibiri neza: ture kure y'icuma n'ibikoresho vy'amashanyarazi, hanyuma uzunguze telefone mu shusho y'umubare 8.",
+  "notes.flat": "Fata telefone iryamye, ecran irebe hejuru.",
+  "openSettings": "Fungura Amagenamiterere",
+  "dismiss": "Funga akanyandiko",
+  "aria": "{qibla}, {deg}. {state}Irafungura kompasi ya qibla.",
+  "turnRightBy": "Hindukiza telefone yawe {d}° iburyo. ",
+  "turnLeftBy": "Hindukiza telefone yawe {d}° ibumoso. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "Pindura urupapuro",
+  "widget.page.kind": "Widget",
+  "widget.page.item": "Ibirimo",
+  "widget.page.step": "Iyabanje canke ikurikira",
+  "widget.adhkar.category": "Adhkar",
+  "widget.adhkar.config.title": "Adhkar",
+  "widget.adhkar.config.desc": "Hitamwo adhkar ushaka ko zerekanwa, uzishire mu buryo ushaka.",
+  "widget.adhkar.config.cats": "Adhkar, uko zikurikirana",
+  "adhkarWidget.countLabel": "incuro {n}"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "Umurage w'Abarabu n'Abayisilamu",
+  "kinds.name": "Izina ry'Icarabu ry'inyenyeri n'ico risobanura",
+  "kinds.record": "Ivyo abahanga mu vy'inyenyeri b'Abayisilamu banditse",
+  "kinds.direction": "Mu Barabu: icerekezo",
+  "kinds.season": "Mu Barabu: igihe n'ibihe vy'umwaka",
+  "source": "Isoko",
+  "page": "Urupapuro rw'igitabo",
+  "aboutSource": "Kuri iki gitabo",
+  "anwaTitle": "Hadisi ivuga ku guhuza imvura n'inyenyeri",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc inomero {id}",
+  "openHadith": "Fungura hadisi"
  }
 }

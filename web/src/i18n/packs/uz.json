@@ -3061,5 +3061,40 @@
   "hifz": "Ёдлаш",
   "noPlan": "Иловада ёдлаш режангизни тузинг",
   "noKhatma": "Иловада хатмингизни бошланг"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "Аниқроқ йўналиш учун Созламаларда «Муслим» иловаси учун Жойлашувни ёқинг.",
+  "notes.calibrate": "Компасни созлаш керак: телефонни ҳавода бир неча марта 8 рақами шаклида ҳаракатлантиринг.",
+  "notes.metal": "Кўрсаткич аниқ эмас: металл ва электрон қурилмалардан узоқлашинг, сўнг телефонни 8 шаклида ҳаракатлантиринг.",
+  "notes.flat": "Телефонни текис ушланг, экрани юқорига қаратилган бўлсин.",
+  "openSettings": "Созламаларни очинг",
+  "dismiss": "Эслатмани ёпинг",
+  "aria": "{qibla}, {deg}. {state}Қибла компасини очади.",
+  "turnRightBy": "Телефонни {d}° ўнгга буринг. ",
+  "turnLeftBy": "Телефонни {d}° чапга буринг. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "Саҳифани варақланг",
+  "widget.page.kind": "Виджет",
+  "widget.page.item": "Мазмун",
+  "widget.page.step": "Қадам",
+  "widget.adhkar.category": "Зикрлар",
+  "widget.adhkar.config.title": "Зикрлар",
+  "widget.adhkar.config.desc": "Кўрсатиладиган зикрларни танланг ва уларни ўзингиз хоҳлаган тартибда жойлаштиринг.",
+  "widget.adhkar.config.cats": "Зикрлар, тартиб билан",
+  "adhkarWidget.countLabel": "{n} марта"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "Араб ва мусулмон мероси",
+  "kinds.name": "Юлдузнинг араб номи ва маъноси",
+  "kinds.record": "Мусулмон астрономлар ёзиб қолдирганлари",
+  "kinds.direction": "Арабларда: йўналиш",
+  "kinds.season": "Арабларда: вақтлар ва фаслар",
+  "source": "Манба",
+  "page": "Китоб саҳифаси",
+  "aboutSource": "Бу китоб ҳақида",
+  "anwaTitle": "Ёмғирни юлдузларга нисбат беришга оид ҳадис",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc рақами {id}",
+  "openHadith": "Ҳадисни очинг"
  }
 }

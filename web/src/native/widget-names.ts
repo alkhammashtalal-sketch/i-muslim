@@ -306,7 +306,8 @@ export function salafWidgetDays(now: Date, n = SALAF_WIDGET_DAYS): WidgetSalafDa
       author: c.author,
       place: arabicIndicIn(salafVolPage(c)),
       url: c.url,
-      appUrl: 'imuslim://today',
+      // the saying itself, whole (add-on 0072-add247 §1.1: never just the app)
+      appUrl: `imuslim://today/salaf/${c.n}`,
       shareUrl: `imuslim://today/salaf/${c.n}/share`,
     })
   }

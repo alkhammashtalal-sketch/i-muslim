@@ -44,12 +44,21 @@ export const stepsOf = (s: Situation): MawaqifStep[] =>
 export const boxText = (segs: string[]) => segs.reduce((acc, x) => (acc ? `${acc}${/[،,.؛:]$/.test(acc) ? ' ' : '، '}${x}` : x), '')
 
 /** /mawaqif, /mawaqif/auto, /mawaqif/<situation> (the app's link imuslim://mawaqif/<situation>?step=<stage>). */
-export function mawaqifRoute(pathname: string, search: string): { page: 'grid' } | { page: 'auto' } | { page: 'situation'; id: string; step: string | null } | null {
+/** …and ?i=<n>, the n-th dhikr of the situation (0-based), where the adhkar widget's page was (add-on 0072-add247 §1.1). */
+export function mawaqifRoute(pathname: string, search: string): { page: 'grid' } | { page: 'auto' } | { page: 'situation'; id: string; step: string | null; item?: number } | null {
   const m = /^\/mawaqif(?:\/([a-z_]+))?\/?$/.exec(pathname)
   if (!m) return null
   if (!m[1]) return { page: 'grid' }
   if (m[1] === 'auto') return { page: 'auto' }
-  return { page: 'situation', id: m[1], step: new URLSearchParams(search).get('step') }
+  const q = new URLSearchParams(search)
+  const i = q.get('i')
+  return { page: 'situation', id: m[1], step: q.get('step'), ...(i && /^\d{1,3}$/.test(i) ? { item: Number(i) } : {}) }
+}
+
+/** The page a situation opens at: the widget's dhikr, else its stage's first, else the first. */
+export function firstStep(steps: MawaqifStep[], step: string | null, item?: number | null): number {
+  if (item != null && item >= 0 && item < steps.length) return item
+  return Math.max(0, step ? steps.findIndex((x) => x.stage.id === step) : 0)
 }
 
 /** The adhkar page's sections from this table (0050 ب): travel, sleep with waking, the restroom, food; and fasting all

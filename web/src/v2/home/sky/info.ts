@@ -10,6 +10,7 @@ import type { Names } from './engine/load'
 import { SKY_TEXT, fill } from './strings'
 import { numberLocale } from '../../../i18n/digits'
 import { pronounce } from './pronounce'
+import { HERITAGE_HIPS } from './heritage/heritage-hips'
 
 const DAY = 86_400_000
 /** `ltr`: a number written left to right in its own isolate (a minus sign before the digits). */
@@ -17,7 +18,9 @@ const DAY = 86_400_000
  *  pronunciation in the reader's letters, and a constellation's own name. */
 export type Row = { label: string; value: string; source: string; ltr?: boolean; sub?: string }
 /** 'weather': Open-Meteo's credit card (weather-credit.ts, D6), with its `link`. */
-export type Card = { kind: 'moon' | 'star' | 'weather'; title: string; lines: string[]; rows: Row[]; foot?: string; link?: { href: string; text: string } }
+/** `heritage`: a named star's Arab and Muslim heritage (add-on 0072-add247 §3, heritage/heritage.ts), shown under the
+ *  fields by heritage/StarHeritage.tsx; only on a star whose lines the book gives. */
+export type Card = { kind: 'moon' | 'star' | 'weather'; title: string; lines: string[]; rows: Row[]; foot?: string; link?: { href: string; text: string }; heritage?: { hip: number; lang: Lang } }
 export const MOON_SOURCE = 'astronomy-engine 2.1.19 (MIT), Umm al-Qura (Intl)'
 /** In Arabic, the sources in Arabic words (CLAUDE.md §8: no Latin inside Arabic text); the full credits, with their
  *  Latin names and licences, are on «المصادر والشكر», which the card links to. */
@@ -137,7 +140,7 @@ export function starCard(cat: Catalog, i: number, names: Names, cons: Cons, _src
   const title = ar
     ? nm?.ar || (conAr && !LATIN.test(conAr) ? fill(t.starIn, { c: conAr }) : t.star)
     : (pron && nm?.ar) || nm?.iau || desig
-  return { kind: 'star', title, lines: pron ? [pron] : [], rows }
+  return { kind: 'star', title, lines: pron ? [pron] : [], rows, ...(HERITAGE_HIPS.has(hip) ? { heritage: { hip, lang } } : {}) }
 }
 /** The name written beside a star on the zoomed map (the same rule as the card's title, without the catalogue number):
  *  in Arabic the Arabic name; elsewhere the Arabic name's pronunciation in the reader's letters, else the IAU name. */

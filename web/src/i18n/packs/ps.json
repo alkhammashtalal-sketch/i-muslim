@@ -3055,5 +3055,40 @@
   "hifz": "حفظ",
   "noPlan": "په اپلیکېشن کې د حفظ پلان جوړ کړئ",
   "noKhatma": "په اپلیکېشن کې خپل ختم پیل کړئ"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "د ډېر سم لوري لپاره، په ترتیباتو کې د «مسلم» اپلیکیشن لپاره ځای فعال کړئ.",
+  "notes.calibrate": "قطب‌نما ته سمون ته اړتیا ده؛ تلیفون څو ځله په هوا کې د ۸ په بڼه وخوځوئ.",
+  "notes.metal": "لوستل سم نه دي؛ له فلزاتو او بریښنایي وسیلو لرې شئ، بیا تلیفون د ۸ په بڼه وخوځوئ.",
+  "notes.flat": "تلیفون په افقي ډول ونیسئ، سکرین پورته مخ وي.",
+  "openSettings": "ترتیبات خلاص کړئ",
+  "dismiss": "یادښت وتړئ",
+  "aria": "{qibla}، {deg}. {state}د قبلې قطب‌نما خلاصوي.",
+  "turnRightBy": "خپل تلیفون {d}° ښي خوا ته وګرځوئ. ",
+  "turnLeftBy": "خپل تلیفون {d}° کیڼ خوا ته وګرځوئ. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "مخ واړوئ",
+  "widget.page.kind": "ویجیټ",
+  "widget.page.item": "توکی",
+  "widget.page.step": "مخکینی یا راتلونکی",
+  "widget.adhkar.category": "اذکار",
+  "widget.adhkar.config.title": "اذکار",
+  "widget.adhkar.config.desc": "هغه اذکار وټاکئ چې ښودل یې غواړئ، او په خپل خوښ ترتیب کې یې وګورئ.",
+  "widget.adhkar.config.cats": "اذکار، په ترتیب سره",
+  "adhkarWidget.countLabel": "{n} ځله"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "د عربو او مسلمانانو میراث",
+  "kinds.name": "د ستوري عربي نوم او معنا",
+  "kinds.record": "هغه څه چې مسلمان ستوریپوهانو ثبت کړي",
+  "kinds.direction": "د عربو په اړه: لوری",
+  "kinds.season": "د عربو په اړه: وختونه او موسمونه",
+  "source": "سرچینه",
+  "page": "د کتاب مخ",
+  "aboutSource": "د دې کتاب په اړه",
+  "anwaTitle": "د باران ستورو ته منسوبولو په اړه یو حدیث",
+  "hadithRef": "{attribution}، {grade}، HadeethEnc شمېره {id}",
+  "openHadith": "حدیث خلاص کړئ"
  }
 }

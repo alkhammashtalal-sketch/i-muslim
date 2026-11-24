@@ -3155,5 +3155,40 @@
   "hifz": "Học thuộc",
   "noPlan": "Lập kế hoạch học thuộc trong ứng dụng",
   "noKhatma": "Bắt đầu khatm trong ứng dụng"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "Để xác định hướng chính xác hơn, hãy bật Vị trí cho ứng dụng Muslim trong Cài đặt.",
+  "notes.calibrate": "La bàn cần được hiệu chỉnh: hãy di chuyển điện thoại trong không khí vài lần theo hình số 8.",
+  "notes.metal": "Số đọc chưa chính xác: hãy tránh xa kim loại và thiết bị điện tử, rồi di chuyển điện thoại theo hình số 8.",
+  "notes.flat": "Giữ điện thoại nằm ngang, màn hình hướng lên trên.",
+  "openSettings": "Mở Cài đặt",
+  "dismiss": "Đóng ghi chú",
+  "aria": "{qibla}, {deg}. {state}Mở la bàn Qiblah.",
+  "turnRightBy": "Xoay điện thoại {d}° sang phải. ",
+  "turnLeftBy": "Xoay điện thoại {d}° sang trái. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "Lật trang",
+  "widget.page.kind": "Tiện ích",
+  "widget.page.item": "Nội dung",
+  "widget.page.step": "Bước",
+  "widget.adhkar.category": "Azkar",
+  "widget.adhkar.config.title": "Azkar",
+  "widget.adhkar.config.desc": "Chọn các azkar muốn hiển thị và sắp xếp theo thứ tự bạn thích.",
+  "widget.adhkar.config.cats": "Azkar, theo thứ tự",
+  "adhkarWidget.countLabel": "{n} lần"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "Di sản Ả Rập và Hồi giáo",
+  "kinds.name": "Tên Ả Rập của ngôi sao và ý nghĩa",
+  "kinds.record": "Điều các nhà thiên văn Hồi giáo đã ghi lại",
+  "kinds.direction": "Trong người Ả Rập: phương hướng",
+  "kinds.season": "Trong người Ả Rập: thời gian và mùa",
+  "source": "Nguồn",
+  "page": "Trang sách",
+  "aboutSource": "Về cuốn sách này",
+  "anwaTitle": "Một hadith về việc quy mưa cho các ngôi sao",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc số {id}",
+  "openHadith": "Mở hadith"
  }
 }

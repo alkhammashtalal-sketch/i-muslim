@@ -53,3 +53,13 @@ export const maghribPill = (now: number, maghrib: number | null, still: boolean)
 /** Thunder's flashes (add220 §4, WCAG 2.3.1): the next one at least 8 s after the last, never three in a second. */
 export const FLASH_GAP_MS = 8000
 export const nextFlashIn = (r: number) => FLASH_GAP_MS + Math.max(0, Math.min(1, r)) * 6000
+
+/** The scroll (add-on 0072-add247 §2.1): a line's opacity from its top's distance under the header's foot (px; negative:
+ *  under the header) and its height: whole while its top is below the header (so at rest nothing is faded, however
+ *  near the header the first line sits), gone when its middle reaches the header's foot. */
+export function fadeOf(d: number, h: number): number {
+  const half = Math.max(1, h / 2)
+  return Math.max(0, Math.min(1, (d + half) / half))
+}
+/** The header's cap: from 50 px before the sky's foot reaches the header's foot (`past` −50) to 10 px after (+10). */
+export const capOf = (past: number) => Math.max(0, Math.min(1, (past + 50) / 60))

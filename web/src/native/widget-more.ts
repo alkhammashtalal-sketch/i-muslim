@@ -31,6 +31,7 @@ import { WIRD } from '../v2/wird/strings'
 import { deviceStorage } from '../storage/device'
 import { changesSkyOnly, homeLookOf } from '../v2/home/sky/look'
 import { moreStrings, type MoreKind } from './widget-strings-131'
+import { adhkarBlock, type WidgetAdhkar } from './widget-adhkar'
 
 const DAY = 86_400_000
 const round1 = (x: number) => Math.round(x * 10) / 10
@@ -91,6 +92,8 @@ export type WidgetMore = {
   fasting: WidgetFastDay[]
   links: WidgetLink[]
   share: { url: string }
+  /** The adhkar widget's pages and the categories' order (add-on 0072-add247 §1.4; widget-adhkar.ts). */
+  adhkar: WidgetAdhkar | null
 }
 
 /** The Riyadh day's bounds (the qudsi's day is the Worker's, Riyadh's). */
@@ -134,7 +137,8 @@ export function qudsiRow(
     textLang: tr ? tr.lang : 'ar',
     grade: tr?.grade?.trim() || d.item.grade,
     takhrij: tr?.attribution?.trim() || d.item.takhrij,
-    url: 'imuslim://card/qudsi',
+    // The hadith itself, whole, on its own page (add-on 0072-add247 §1.1), not just the home card.
+    url: `imuslim://today/qudsi/${d.item.n}`,
   }
 }
 
@@ -302,5 +306,6 @@ export async function buildMore(
     fasting: fastingDays(days, hijriOffset, lang),
     links: widgetLinks(lang),
     share: { url: 'imuslim://card/shareAjr' },
+    adhkar: adhkarBlock(lang),
   }
 }

@@ -3569,5 +3569,40 @@
   "hifz": "Hirʼisuu",
   "noPlan": "Karoora hirʼisuu kee appii keessatti uumi",
   "noKhatma": "Khatma kee appii keessatti jalqabi"
+ },
+ "web/src/v2/home/sky/qibla-gem-strings.ts#GEM_TEXT": {
+  "notes.location": "Kallattii sirrii argachuuf, Qindaa'ina keessatti appii Muslim'f bakka (Location) hojii irra oolchi.",
+  "notes.calibrate": "Kompaasiin sirreeffamuu barbaada: bilbila kee qilleensa keessatti lakkoofsa 8 bifa ta'een altokko muraasa sochoosi.",
+  "notes.metal": "Madaalli sirrii miti: sibiilaa fi meeshaalee elektiroonikii irraa fagaadhu, booda bilbila kee bifa lakkoofsa 8 ta'een sochoosi.",
+  "notes.flat": "Bilbila kee diriirsii qabi, fuulli isaa gara ol haa ilaalu.",
+  "openSettings": "Qindaa'ina bani",
+  "dismiss": "Yaadannoo cufi",
+  "aria": "{qibla}, {deg}. {state}Kompaasii qiblaa ni bana.",
+  "turnRightBy": "Bilbila kee {d}° gara mirgaatti naanneessi. ",
+  "turnLeftBy": "Bilbila kee {d}° gara bitaatti naanneessi. "
+ },
+ "web/src/native/widget-adhkar.ts#ADHKAR_WIDGET_STRINGS": {
+  "widget.page.turn.title": "Fuula jijjiiri",
+  "widget.page.kind": "Widjeetii",
+  "widget.page.item": "Qabiyyee",
+  "widget.page.step": "Duraa ykn itti aanu",
+  "widget.adhkar.category": "Adhkaar",
+  "widget.adhkar.config.title": "Adhkaar",
+  "widget.adhkar.config.desc": "Adhkaar agarsiifamuu barbaaddu filadhu, akkuma barbaaddu qindeessi.",
+  "widget.adhkar.config.cats": "Adhkaar, tartiibaan",
+  "adhkarWidget.countLabel": "altokko {n}"
+ },
+ "web/src/v2/home/sky/heritage/heritage.ts#HERITAGE_TEXT": {
+  "title": "Dhaala Arabootaa fi Musliimootaa",
+  "kinds.name": "Maqaa Arabaa urjichaa fi hiika isaa",
+  "kinds.record": "Waan saayentistoota Musliimaan galmeessan",
+  "kinds.direction": "Arabootaa biratti: kallattii",
+  "kinds.season": "Arabootaa biratti: yeroo fi yeroo waggaa",
+  "source": "Madda",
+  "page": "Fuula kitaabichaa",
+  "aboutSource": "Kitaaba kana irratti",
+  "anwaTitle": "Hadiisa rooba urjiiwwaniin walqabsiisuu ilaalchisee",
+  "hadithRef": "{attribution}, {grade}, HadeethEnc lakk. {id}",
+  "openHadith": "Hadiisa banuu"
  }
 }
