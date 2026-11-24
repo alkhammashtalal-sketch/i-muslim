@@ -8,7 +8,14 @@ Since 1.3.1 (add-on 0072-add245 §1.3) the alert clip is also carried inside the
 with no connection on a fresh install: `web/ios/App/App/muslim-adhan-short-6dee51f16e84.caf` and
 `muslim-adhan-fajr-short-6dee51f16e84.caf` (469,148 bytes each, byte for byte the server's `adhan-short.caf` /
 `adhan-fajr-short.caf`, SHA-256 `6dee51f1…dab14`). The Public Domain Mark places no condition on copying or
-redistribution. The full adhans and the alarm files stay on our server, downloaded when chosen.
+redistribution.
+
+Since 1.3.1 (add-on 0072-add251 §1.2) the full adhan of each of the five prayers is carried in the iPhone app too, as
+the alarm's sound and the in-app full adhan, with no server and no connection: `muslim-adhan-alarm-fajr-77c4aff10043.caf`,
+`muslim-adhan-alarm-dhuhr-11f37fde635e.caf`, `muslim-adhan-alarm-asr-ca4bea51e9c0.caf`,
+`muslim-adhan-alarm-maghrib-283f42f1ebb3.caf` and `muslim-adhan-alarm-isha-73d5baa7d387.caf` (8,459,926 bytes in all, byte
+for byte the server's `adhan-alarm-<prayer>.caf`). The other muezzins' recordings and the M4A full adhans stay on our
+server, downloaded when chosen.
 
 - **Source:** "Adhan Recordings from Doha, Qatar", Internet Archive
   https://archive.org/details/adhan.recordings.from.doha.qatar

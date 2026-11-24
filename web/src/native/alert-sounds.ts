@@ -10,7 +10,9 @@
 //     the server's manifest lists it with `approved: true`, which is written only after Talal has listened to it
 //     (add-on 0072-add21 §3: «لا يُشغَّل خيار الأذان إلا بعد موافقته على السماع»).
 //     Since 1.3.1 the Doha opening (the regular and the Fajr clip) is also carried inside the iPhone app (BUNDLED_SOUNDS,
-//     add-on 0072-add245 §1.3) and answers its slots first, with no download, so it rings offline on a fresh install.
+//     add-on 0072-add245 §1.3) and answers its slots first, with no download, so it rings offline on a fresh install;
+//     and the full Doha adhan of each prayer (its alarm file, add-on 0072-add251 §1.2), offered from the bundle
+//     (withCarried) when the server's manifest lacks it.
 // The spoken announcements («حان الآن موعد صلاة …», add-on 0072-add20 §2) are slots of the same kind: present here,
 // hidden until their files are in the manifest and approved.
 //
@@ -175,8 +177,67 @@ export const channelOf = (key: string, file?: string) => `alert-${key}${file ? `
  *  connection. AlertSoundsPlugin.swift `status` lists what the bundle really holds (`bundled`); these names are what
  *  the build is expected to carry (worker/test/doha-adhan-bundled-1.3.1.test.ts). Android carries none yet. */
 export const BUNDLED_SOUNDS: { ios: Partial<Record<SoundId, string>>; android: Partial<Record<SoundId, string>> } = {
-  ios: { 'adhan-short': 'muslim-adhan-short-6dee51f16e84.caf', 'adhan-fajr-short': 'muslim-adhan-fajr-short-6dee51f16e84.caf' },
+  ios: {
+    'adhan-short': 'muslim-adhan-short-6dee51f16e84.caf',
+    'adhan-fajr-short': 'muslim-adhan-fajr-short-6dee51f16e84.caf',
+    // The full Doha adhan, one recording per prayer as on the server (add-on 0072-add251 §1.2: «بلا نشر على الخادم»,
+    // the offline rule of add236 §2): byte for byte web/public/sounds/adhan-alarm-<prayer>.caf (CAF IMA4, 22.05 kHz
+    // mono, 139–162 s, under MAX_ALARM_SECONDS), the AlarmKit alarm's sound by this name and the in-app full adhan's file.
+    'adhan-alarm-fajr': 'muslim-adhan-alarm-fajr-77c4aff10043.caf',
+    'adhan-alarm-dhuhr': 'muslim-adhan-alarm-dhuhr-11f37fde635e.caf',
+    'adhan-alarm-asr': 'muslim-adhan-alarm-asr-ca4bea51e9c0.caf',
+    'adhan-alarm-maghrib': 'muslim-adhan-alarm-maghrib-283f42f1ebb3.caf',
+    'adhan-alarm-isha': 'muslim-adhan-alarm-isha-73d5baa7d387.caf',
+  },
   android: {},
+}
+
+const DOHA_CREDIT = { source: 'Adhan Recordings from Doha, Qatar', url: 'https://archive.org/details/adhan.recordings.from.doha.qatar', license: 'Public Domain Mark 1.0' }
+const carried = (id: string, path: string, sha256: string, bytes: number, seconds: number): SoundEntry => ({
+  id: id as SoundId,
+  approved: true,
+  files: { ios: { path, sha256, bytes, seconds } },
+  credit: DOHA_CREDIT,
+})
+/** The manifest's entries of the full Doha adhan the iPhone app carries (add-on 0072-add251 §1.2), exactly as in the
+ *  repository's web/public/sounds/manifest.json (worker/test/fulladhan-251.test.ts): each prayer's alarm file (in the
+ *  bundle) and its in-app recording (the M4A the server streams; on the iPhone the carried CAF of the same recording
+ *  plays in its place, adhan-player.ts nativeSteps). */
+export const CARRIED_ENTRIES: readonly SoundEntry[] = [
+  carried('adhan-alarm-fajr', '/sounds/adhan-alarm-fajr.caf', '77c4aff1004381b217d5cc34c17e6b6cb87d7a4bc582c0312c7a0f72f38c87c3', 1902384, 162.052),
+  carried('adhan-alarm-dhuhr', '/sounds/adhan-alarm-dhuhr.caf', '11f37fde635eb64280d0e3a9c4a5da3754d085377de8d86666031c4dd72fdff9', 1640754, 139.715),
+  carried('adhan-alarm-asr', '/sounds/adhan-alarm-asr.caf', 'ca4bea51e9c09f6750b56e3ae864e37fc5ac7c2aa7fbd61d913da26526c473d3', 1634770, 139.204),
+  carried('adhan-alarm-maghrib', '/sounds/adhan-alarm-maghrib.caf', '283f42f1ebb3abc81c6a2b73aa42e16428126cda7cfd8f857189e427f2156e59', 1644290, 140.017),
+  carried('adhan-alarm-isha', '/sounds/adhan-alarm-isha.caf', '73d5baa7d387288b22fbe6e6ba45108353fa36c6840874441b256d772ec2c097', 1637728, 139.459),
+  carried('adhan-full-fajr', '/sounds/adhan-full-fajr.m4a', '0b0c03e5fb76b743985092fe886de48c75262e34b4983b367921def3960c70e9', 2622660, 162.052),
+  carried('adhan-full-dhuhr', '/sounds/adhan-full-dhuhr.m4a', '610d1877e1e209e2daca858fac197e9094ae15c9bd8fb6ef224f1d69b667d497', 2261410, 139.715),
+  carried('adhan-full-asr', '/sounds/adhan-full-asr.m4a', '7760c09b8dfffe39eae857c945c85650a973cd049e58933e461d88f276c38042', 2253149, 139.204),
+  carried('adhan-full-maghrib', '/sounds/adhan-full-maghrib.m4a', 'b9a341cb20f414a77d4ec76566cf617c0d484504f86fe01c40126728834899d0', 2266292, 140.017),
+  carried('adhan-full-isha', '/sounds/adhan-full-isha.m4a', 'df1f49632a8ddc0c00e7de9e6275927bfb4f980f97ee5d99087945b53a7edde2', 2257279, 139.459),
+]
+
+/** The alarm file's slot of an in-app full adhan's path: /sounds/adhan-full-dhuhr.m4a → adhan-alarm-dhuhr, and another
+ *  muezzin's /sounds/adhan-fajr-full--egypt.m4a → adhan-fajr-alarm--egypt (adhan-sound.ts alarmId); null otherwise. */
+export function alarmOfFull(path: string): SoundId | null {
+  const m = /^\/sounds\/(adhan-(?:fajr-)?)full(-[a-z]+|--[a-z]{3,12})\.m4a$/.exec(path)
+  return m ? (`${m[1]}alarm${m[2]}` as SoundId) : null
+}
+
+/** The manifest the iPhone app offers from (add-on 0072-add251 §1.2): the server's, with the carried full Doha adhan
+ *  added where the server lists no entry of that id (the deployed next manifest lists none, 24 November), only when the
+ *  bundle really holds the prayer's alarm file (`bundled`, AlertSoundsPlugin.status). An entry the server lists, approved
+ *  or not, stands as the server says. So «الأذان كاملًا» and its alarm are offered with no server and no connection. */
+export function withCarried(m: SoundManifest, bundled: Ready): SoundManifest {
+  const have = new Set(m.sounds.map((s) => s.id as string))
+  const add: SoundEntry[] = []
+  for (const e of CARRIED_ENTRIES) {
+    if (have.has(e.id)) continue
+    const alarm = (e.id as string).replace('adhan-full-', 'adhan-alarm-') as SoundId
+    const a = CARRIED_ENTRIES.find((x) => x.id === alarm)!
+    if (bundled[alarm] !== localName(alarm, a.files.ios!)) continue
+    add.push(e)
+  }
+  return add.length ? { v: 1, sounds: [...m.sounds, ...add] } : m
 }
 
 /** The phone's ready files with the app's own carried first: a slot the bundle holds is answered by the bundle's file

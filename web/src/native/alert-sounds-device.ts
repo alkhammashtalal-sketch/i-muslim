@@ -8,7 +8,7 @@
 import { registerPlugin } from '@capacitor/core'
 import { API_BASE } from '../api/base'
 import type { ChannelSpec } from './android/alert-channels'
-import { EMPTY_MANIFEST, loadSoundPrefs, localName, MANIFEST_PATH, MAX_ALERT_SECONDS, needsDownload, offeredChoices, parseManifest, TIME_SENSITIVE_SETTINGS, usable, withBundled, type Ready, type SoundChoice, type SoundId, type SoundManifest, type TimeSensitiveSetting } from './alert-sounds'
+import { EMPTY_MANIFEST, loadSoundPrefs, localName, MANIFEST_PATH, MAX_ALERT_SECONDS, needsDownload, offeredChoices, parseManifest, TIME_SENSITIVE_SETTINGS, usable, withBundled, withCarried, type Ready, type SoundChoice, type SoundId, type SoundManifest, type TimeSensitiveSetting } from './alert-sounds'
 import { isAndroid, platform } from './platform'
 
 type Plugin = {
@@ -52,9 +52,17 @@ export async function serverManifest(now = Date.now()): Promise<SoundManifest> {
       .then((r) => (r.ok ? r.json() : null))
       .then((j) => (j ? parseManifest(j) : null), () => null)
   const server = API_BASE ? await read(API_BASE + MANIFEST_PATH, { cache: 'no-store' }) : null
-  const m = server ?? (await read(MANIFEST_PATH)) ?? EMPTY_MANIFEST
+  const m = await carriedOn(server ?? (await read(MANIFEST_PATH)) ?? EMPTY_MANIFEST)
   memo = { at: now, m, ttl: server ? 3600_000 : 60_000 }
   return m
+}
+
+/** On the iPhone, the full Doha adhan the app carries is offered even when the manifest lacks it (add-on 0072-add251
+ *  §1.2, alert-sounds.ts withCarried): what the bundle really holds, asked of the plugin. Elsewhere, as it is. */
+export async function carriedOn(m: SoundManifest): Promise<SoundManifest> {
+  if (platform() !== 'ios') return m
+  const bundled = await AlertSounds.status().then((r) => withBundled({}, r.bundled), () => ({}) as Ready)
+  return withCarried(m, bundled)
 }
 
 const os = () => {

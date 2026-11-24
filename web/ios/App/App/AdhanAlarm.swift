@@ -8,7 +8,8 @@ import AlarmKit
 // «الأذان كاملًا» with AlarmKit, iOS 26 and later (add-on 0072-add163 §٣.1, «اختيار المنسّق بتفويض طلال»): for each of
 // the five prayers whose choice is the full adhan (web/src/native/adhan-prefs.ts) and whose bell is on, an alarm at its
 // time on the days ahead, ringing the full adhan recorded by a person (never a machine voice), from a verified file in
-// Library/Sounds (AlertSoundsPlugin: the manifest's SHA-256, CAF IMA4, under 300 seconds). As the Fajr alarm
+// Library/Sounds (AlertSoundsPlugin: the manifest's SHA-256, CAF IMA4, under 300 seconds) or, for the Doha adhan, the
+// file carried in the app's bundle (add-on 0072-add251 §1.2). As the Fajr alarm
 // (FajrAlarm.swift):
 //   - the system's permission is asked only from the person's tap on «الأذان كاملًا» (AdhanAlarmPlugin.configure with
 //     ask), with NSAlarmKitUsageDescription in the app's languages;
@@ -23,7 +24,7 @@ import AlarmKit
 
 enum AdhanAlarmConfig {
     struct Saved: Codable, Equatable {
-        /// prayer key → the verified file in Library/Sounds.
+        /// prayer key → the verified file in Library/Sounds, or the carried one in the bundle.
         var sounds: [String: String]
         var stop: String
     }
@@ -42,12 +43,23 @@ enum AdhanAlarmConfig {
         if let d = try? JSONEncoder().encode(s) { UserDefaults.standard.set(d, forKey: key) }
     }
 
-    /// A file name of ours in Library/Sounds, and there now.
-    static func present(_ name: String?) -> Bool {
-        guard let name = name, !name.isEmpty, !name.contains("/"),
-              let lib = FileManager.default.urls(for: .libraryDirectory, in: .userDomainMask).first
-        else { return false }
-        return FileManager.default.fileExists(atPath: lib.appendingPathComponent("Sounds").appendingPathComponent(name).path)
+    /// A file name of ours in Library/Sounds or carried at the bundle's root, and there now. The alarm's sound is
+    /// AlertConfiguration.AlertSound.named(_:) (ActivityKit), whose name is «a file that's in your app's main bundle or
+    /// the Library/Sounds folder of your app's data container» (developer.apple.com/documentation/activitykit/
+    /// alertconfiguration/alertsound/named(_:)); the full Doha adhan is carried in the bundle (add-on 0072-add251 §1.2,
+    /// muslim-adhan-alarm-<prayer>-<sha12>.caf), so it rings with no download and no connection.
+    static func present(_ name: String?) -> Bool { whereIs(name) != nil }
+
+    /// Where `present` found it: "library" (a verified download wins, as UNNotificationSound looks there first) or "bundle".
+    static func whereIs(_ name: String?) -> String? {
+        guard let name = name, !name.isEmpty, !name.contains("/") else { return nil }
+        if let lib = FileManager.default.urls(for: .libraryDirectory, in: .userDomainMask).first,
+           FileManager.default.fileExists(atPath: lib.appendingPathComponent("Sounds").appendingPathComponent(name).path) {
+            return "library"
+        }
+        let ns = name as NSString
+        if Bundle.main.url(forResource: ns.deletingPathExtension, withExtension: ns.pathExtension) != nil { return "bundle" }
+        return nil
     }
 }
 
@@ -102,6 +114,8 @@ enum AdhanAlarmScheduler {
         let fajrAlarm = FajrAlarmConfig.load().on
         var present: [String: Bool] = [:]
         for (p, f) in cfg.sounds { present[p] = AdhanAlarmConfig.present(f) }
+        NSLog("[adhan] alarm renew auth=%@ sounds=%@", FajrAlarmScheduler.authString(AlarmManager.shared.authorizationState),
+              cfg.sounds.sorted { $0.key < $1.key }.map { "\($0.key)=\($0.value)@\(AdhanAlarmConfig.whereIs($0.value) ?? "none")" }.joined(separator: ","))
         let prayers = PrayerPlan.adhanPrayers.filter { present[$0] == true && !($0 == "fajr" && fajrAlarm) }
         let nowMs = now.timeIntervalSince1970 * 1000
         let wanted = allowed ? PrayerPlan.prayerSlots(file, prayers: prayers, now: nowMs, days: PrayerPlan.adhanDays(count: prayers.count)) : []
@@ -158,7 +172,9 @@ struct AdhanAlarmStoppedIntent: LiveActivityIntent {
 @available(iOS 26.0, *)
 enum AdhanAlarmProbe {
     static func run(sound: String) async {
-        var out: [String: Any] = ["sound": sound, "present": AdhanAlarmConfig.present(sound)]
+        var out: [String: Any] = ["sound": sound, "present": AdhanAlarmConfig.present(sound), "where": AdhanAlarmConfig.whereIs(sound) ?? "none"]
+        NSLog("[adhan] probe sound=%@ present=%@ where=%@ auth=%@", sound, AdhanAlarmConfig.present(sound) ? "true" : "false",
+              AdhanAlarmConfig.whereIs(sound) ?? "none", FajrAlarmScheduler.authString(AlarmManager.shared.authorizationState))
         let start = Date()
         if AlarmManager.shared.authorizationState == .notDetermined {
             out["requested"] = FajrAlarmScheduler.authString(await FajrAlarmScheduler.requestAuthorization())

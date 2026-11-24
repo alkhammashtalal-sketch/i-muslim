@@ -45,7 +45,8 @@ function caf(buf: Buffer) {
 
 describe('the opening carried in the app (§1.2, §2.2)', () => {
   const pbx = read('web/ios/App/App.xcodeproj/project.pbxproj')
-  for (const [id, name] of Object.entries(IOS))
+  // The openings (the full adhan's alarm files, carried since add-on 0072-add251: fulladhan-251.test.ts).
+  for (const [id, name] of Object.entries(IOS).filter(([k]) => k.endsWith('-short')))
     it(`${id}: ${name} in the bundle, CAF IMA4, under 30 seconds, the notification's name`, () => {
       const file = path.join(ROOT, APP, name)
       expect(fs.existsSync(file)).toBe(true)
