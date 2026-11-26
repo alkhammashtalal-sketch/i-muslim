@@ -65,7 +65,8 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
       const fan = await open(page, lang, { still: true })
       const n = Number(await fan.getAttribute('data-count'))
       expect(n).toBeGreaterThan(2)
-      await expect(fan.locator('img.cd-thumb')).toHaveCount(n)
+      // only the cards near the middle are drawn (add-on 0072-add253 §1.2): the front card and three each side
+      await expect(fan.locator('img.cd-thumb')).toHaveCount(Math.min(n, 7))
       // it opens on the first text card (add-on 0072-add173), the cover before it
       await expect(fan).toHaveAttribute('data-at', '1')
       const ps = await placesOf(page)
@@ -141,14 +142,17 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
       const fan = await open(page, lang, { still: true })
       const box = (await fan.boundingBox())!
       const y = box.y + box.height / 2
+      // held still before the release (no fling): the cards follow the finger 1:1 (add-on 0072-add253 §1.1), 62 px a card
       const drag = async (dx: number) => {
         await page.mouse.move(box.x + box.width / 2, y)
         await page.mouse.down()
         for (let k = 1; k <= 6; k++) await page.mouse.move(box.x + box.width / 2 + (dx * k) / 6, y)
+        await page.waitForTimeout(80)
         await page.mouse.up()
+        await page.waitForTimeout(400)
       }
       // toward the reading's start brings the next card: to the right in Arabic, to the left in English
-      const toNext = lang === 'ar' ? 120 : -120
+      const toNext = lang === 'ar' ? 66 : -66
       await expect(fan).toHaveAttribute('data-at', '1')
       await drag(toNext)
       await expect(fan).toHaveAttribute('data-at', '2')

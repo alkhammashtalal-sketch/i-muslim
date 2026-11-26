@@ -29,14 +29,44 @@
   background: transparent;
   transform-origin: 50% 110%;
   cursor: pointer;
+  /* its own layer: the finger and «التالي» move it on the compositor (add-on 0072-add253 §1) */
+  will-change: transform, opacity;
+}
+/* The card's shadow, and the front card's deeper one, each on a layer under the picture that fades as the front card
+ * changes (add-on 0072-add253 §1.4: the deep shadow jumped to the next card at the first frame of a turn). At rest the
+ * same two shadows as before. */
+.cd-card::before,
+.cd-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 16px;
+  pointer-events: none;
+  transition: opacity 300ms ease;
+}
+.cd-card::before {
   box-shadow: 0 10px 24px var(--sh2, rgba(20, 24, 40, 0.16));
+}
+.cd-card::after {
+  box-shadow: 0 26px 50px rgba(20, 24, 40, 0.32);
+  opacity: 0;
+}
+.cd-card.is-on::before {
+  opacity: 0;
+}
+.cd-card.is-on::after {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cd-card::before,
+  .cd-card::after {
+    transition: none;
+  }
 }
 [dir='rtl'] .cd-card {
   left: auto;
   right: 50%;
-}
-.cd-card.is-on {
-  box-shadow: 0 26px 50px rgba(20, 24, 40, 0.32);
 }
 .cd-card[aria-hidden='true'] {
   pointer-events: none;
@@ -66,6 +96,8 @@
   margin: 2px 20px 0;
 }
 .cd-turn {
+  /* a quick second press is a second turn, never the page's zoom (add-on 0072-add253 §1.3) */
+  touch-action: manipulation;
   display: inline-flex;
   align-items: center;
   gap: 4px;

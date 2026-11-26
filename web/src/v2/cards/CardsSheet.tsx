@@ -15,7 +15,8 @@
 // several posts, each with its cover and closing card, listed «المنشور ١ (١–٢٠)»; «احفظ الكل» saves them all; a story
 // is one run. No section is left out: a design whose frame cannot hold a chosen section at the least sizes (./legible.ts)
 // is shown with that line and not taken; the set is drawn in the first design that holds it.
-import { useEffect, useId, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react'
+import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type MutableRefObject, type ReactNode, type RefObject } from 'react'
+import { useDrag } from '@use-gesture/react'
 import { withPageFaces } from './page-face'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
@@ -45,7 +46,34 @@ export const SAVE_VIDEO = true
 
 /** The fan (add-on 0072-add169 §١, the approved board): each card 62 px further and 9° more turned than the one before
  *  it, 14 px lower and 7% smaller; gone past 2.4 cards from the middle. It turns every 3.4 s. */
-export const FAN = { step: 62, turn: 9, drop: 14, shrink: 0.07, gone: 2.4, every: 3400, drag: 0.7 / 64, swipe: 40, tap: 8 } as const
+export const FAN = { step: 62, turn: 9, drop: 14, shrink: 0.07, gone: 2.4, every: 3400, tap: 8 } as const
+/** The fan moved by the person (add-on 0072-add253 §1): «التالي», «السابق», the keys and the finger's release settle in
+ *  300 ms (Talal's 250–350), transform and opacity only; its own turning keeps the board's 700 ms. The cards drawn are
+ *  those within WINDOW of the middle (gone past 2.4: the rest are not in the page). A release carries on by the finger's
+ *  speed over FLING ms, as a flicked page does. */
+export const FAN_MOTION = { user: 300, auto: 700, window: 3, fling: 180, flick: 0.3, rubber: 0.35 } as const
+const EASE = 'cubic-bezier(.2,.8,.2,1)'
+
+/** The fan in the person's hands (add-on 0072-add253 §1.4): a finger on it, or a turn still moving. The sheet's own work
+ *  after it opens (each design's «لا يسع» measure, each design's small cover: 0.3–0.75 s apiece on the main thread)
+ *  waits for calm(), so no frame of a drag or a turn waits for it. */
+const hands = { down: false, until: 0 }
+const handsBusy = (ms: number) => {
+  hands.until = Math.max(hands.until, performance.now() + ms)
+}
+const idle = () =>
+  new Promise<void>((ok) => {
+    const ric = (globalThis as { requestIdleCallback?: (f: () => void, o?: { timeout: number }) => number }).requestIdleCallback
+    if (ric) ric(() => ok(), { timeout: 600 })
+    else setTimeout(ok, 32)
+  })
+/** Resolves at an idle moment when no finger is on the fan and no turn is moving. */
+async function calm() {
+  for (;;) {
+    await idle()
+    if (!hands.down && performance.now() >= hands.until) return
+  }
+}
 /** The cards turning over to a design chosen (add-on 0072-add169 §١): the new one drawn first, then each card turned
  *  edge-on (rotateY 90°) 70 ms after the one before it, in 420 ms; the pictures changed at 520 ms; turned back by 1150. */
 export const FLIP = { stagger: 70, turn: 420, swap: 520, done: 1150 } as const
@@ -297,10 +325,22 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     const todo = [...WINDOWS, ...offered.filter((st) => !WINDOWS.includes(st))].filter((st) => offered.includes(st))
     void (async () => {
       for (const [k, st] of todo.entries()) {
-        await loadKit(st, deck, opt)
-        await new Promise((ok) => setTimeout(ok, 0))
+        // one design, then one section, at a time, each when the fan is calm (add-on 0072-add253 §1.4: measured at once,
+        // 0.3–0.75 s a design held the main thread for seconds after the sheet opened, and the fan stuck and jumped)
+        await calm()
         if (!alive) return
-        if (unfitIn(chosen, measureFor(deck, shape, st, opt)).length) out.push(st)
+        await loadKit(st, deck, opt)
+        let short = false
+        for (const sec of chosen) {
+          await calm()
+          if (!alive) return
+          if (unfitIn([sec], measureFor(deck, shape, st, opt)).length) {
+            short = true
+            break
+          }
+        }
+        if (!alive) return
+        if (short) out.push(st)
         setNoFit({ key: fitKey, deck, styles: out.slice(), done: k === todo.length - 1 })
       }
     })()
@@ -386,6 +426,8 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
         const k = coverKey(deck, st, shape, opt, lang)
         let u = COVERS.get(k)
         if (!u) {
+          await calm()
+          if (!alive) return
           u = await pictureOf(await drawCover({ ...base, style: st }, sc))
           COVERS.set(k, u)
         }
@@ -497,51 +539,27 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     }
   }, [open, deck, pages])
 
-  // The finger's drag (the board's, with its direction fixed for both reading directions: handoff 3b0afdba §3).
-  const [drag, setDrag] = useState<number | null>(null)
-  const dragRef = useRef<{ x: number; dx: number; id: number } | null>(null)
-  const moved = useRef(0)
-  const shift = drag == null ? 0 : (side * drag * FAN.drag)
-  const onDown = (e: ReactPointerEvent<HTMLDivElement>) => {
-    if (e.button !== 0 || total < 2) return
-    dragRef.current = { x: e.clientX, dx: 0, id: e.pointerId }
-    moved.current = 0
+  // The finger's drag lives in <FanStage> (add-on 0072-add253 §1): only whether a drag is on comes back here, to still
+  // the turning by itself.
+  const [dragging, setDragging] = useState(false)
+  // what moved the fan last: the person (the buttons, the keys, the finger: 300 ms) or its own turning (the board's 700 ms)
+  const by = useRef<'user' | 'auto'>('auto')
+  const turnBy = (i: number) => {
+    by.current = 'user'
+    turnTo(i)
   }
-  useEffect(() => {
-    const mv = (e: PointerEvent) => {
-      const d = dragRef.current
-      if (!d || e.pointerId !== d.id) return
-      d.dx = Math.max(-160, Math.min(160, e.clientX - d.x))
-      moved.current = e.clientX - d.x
-      if (Math.abs(moved.current) > FAN.tap) setDrag(d.dx)
-    }
-    const up = (e: PointerEvent) => {
-      const d = dragRef.current
-      if (!d || e.pointerId !== d.id) return
-      dragRef.current = null
-      const sh = side * d.dx * FAN.drag
-      if (Math.abs(d.dx) > FAN.swipe) setAt((a) => Math.max(0, Math.min(a - Math.sign(sh), total - 1)))
-      setDrag(null)
-      window.setTimeout(() => (moved.current = 0), 0)
-    }
-    window.addEventListener('pointermove', mv)
-    window.addEventListener('pointerup', up)
-    window.addEventListener('pointercancel', up)
-    return () => {
-      window.removeEventListener('pointermove', mv)
-      window.removeEventListener('pointerup', up)
-      window.removeEventListener('pointercancel', up)
-    }
-  }, [side, total])
 
   // The card opened (its sheet), and what stills the fan.
   const [card, setCard] = useState<number | null>(null)
   const [hover, setHover] = useState(false)
   const [focusIn, setFocusIn] = useState(false)
-  const paused = hover || focusIn || drag != null || card != null || busy || flip !== 0
+  const paused = hover || focusIn || dragging || card != null || busy || flip !== 0
   useEffect(() => {
     if (!open || still || !ready || total < 2 || paused) return
-    const t = window.setTimeout(() => setAt((a) => (a + 1) % total), FAN.every)
+    const t = window.setTimeout(() => {
+      by.current = 'auto'
+      setAt((a) => (a + 1) % total)
+    }, FAN.every)
     return () => window.clearTimeout(t)
   }, [open, still, ready, total, paused, cur])
 
@@ -551,7 +569,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     const to = e.key === fwd ? cur + 1 : e.key === back ? cur - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? total - 1 : null
     if (to == null) return
     e.preventDefault()
-    turnTo(to)
+    turnBy(to)
     window.requestAnimationFrame(() => (e.currentTarget?.querySelector(`[data-card="${Math.max(0, Math.min(to, total - 1))}"]`) as HTMLElement | null)?.focus())
   }
 
@@ -581,18 +599,6 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   }, [coversIn])
   const turnLabel = (b: string, to: number) => fill(s.navCard, { b, card: fill(s.cardAlt, { i: nf.format(to + 1), n: nf.format(total) }) })
 
-  const size_ = FAN_CARD[shape]
-  const cardStyle = (k: number): CSSProperties => {
-    const off = offOf(k, cur, total)
-    const eff = off + shift
-    const a = Math.abs(eff)
-    let tf = `translateX(${(side * eff * FAN.step).toFixed(1)}px) translateY(${(a * FAN.drop).toFixed(1)}px) rotate(${(side * eff * FAN.turn).toFixed(2)}deg) scale(${(1 - a * FAN.shrink).toFixed(3)})`
-    if (flip === 1) tf += ' rotateY(90deg)'
-    const delay = Math.round(Math.abs(off) * FLIP.stagger)
-    const transition = still || drag != null ? 'none' : flip ? `transform ${FLIP.turn}ms cubic-bezier(.4,0,.2,1) ${delay}ms` : 'transform 700ms cubic-bezier(.2,.8,.2,1), opacity 600ms ease'
-    return { width: size_.w, height: size_.h, marginInlineStart: -size_.w / 2, transform: tf, transition, zIndex: 10 - Math.round(a), opacity: a > FAN.gone ? 0 : 1 }
-  }
-
   const page = card != null ? pages[card] : undefined
   const place = deck ? placeOf(deck, page) : undefined
   const openInApp = () => {
@@ -619,54 +625,35 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
             if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setFocusIn(false)
           }}
         >
-          <div
-            ref={fanRef}
-            className="cd-fan"
-            role="group"
-            aria-label={s.sheetTitle}
-            data-testid="cards-preview"
-            data-count={pages.length}
-            data-shape={shape}
-            data-style={drawn}
-            data-ready={ready ? 'true' : 'false'}
-            data-flip={flip}
-            data-at={cur}
-            data-turning={!still && ready && total > 1 && !paused ? 'true' : 'false'}
-            style={{ height: size_.h + 84 }}
-            onPointerDown={onDown}
-            onPointerEnter={(e) => e.pointerType === 'mouse' && setHover(true)}
-            onPointerLeave={(e) => e.pointerType === 'mouse' && setHover(false)}
+          <FanStage
+            fanRef={fanRef}
+            label={s.sheetTitle}
+            count={pages.length}
+            shape={shape}
+            drawn={drawn}
+            ready={ready}
+            flip={flip}
+            cur={cur}
+            total={total}
+            turning={!still && ready && total > 1 && !paused}
+            still={still}
+            side={side}
+            by={by}
+            urls={shown ? shown.urls : null}
+            meta={shown}
+            alt={(k) => fill(s.cardAlt, { i: nf.format(k + 1), n: nf.format(total) })}
+            onDragging={setDragging}
+            onTurn={turnBy}
+            onOpen={(k) => {
+              setAt(k)
+              setCard(k)
+            }}
+            onHover={setHover}
             onKeyDown={onFanKey}
-          >
-            {(shown ? shown.urls : pages.map(() => '')).map((u, k) => {
-              const away = Math.abs(offOf(k, cur, total)) > FAN.gone
-              return (
-                <button
-                  key={k}
-                  type="button"
-                  className={k === cur ? 'cd-card is-on' : 'cd-card'}
-                  data-card={k}
-                  tabIndex={k === cur ? 0 : -1}
-                  aria-hidden={away ? true : undefined}
-                  style={cardStyle(k)}
-                  onClick={() => {
-                    if (Math.abs(moved.current) > FAN.tap) return
-                    setAt(k)
-                    setCard(k)
-                  }}
-                >
-                  {u ? (
-                    <img className="cd-thumb" src={u} alt={fill(s.cardAlt, { i: nf.format(k + 1), n: nf.format(total) })} data-shape={shape} data-scale={shown!.scale[k]} data-single={shown!.single[k]} data-fits={shown!.fits[k]} draggable={false} />
-                  ) : (
-                    <span className="cd-thumb is-wait" data-shape={shape} role="img" aria-label={fill(s.cardAlt, { i: nf.format(k + 1), n: nf.format(total) })} />
-                  )}
-                </button>
-              )
-            })}
-          </div>
+          />
           {total > 1 && (
             <div className="cd-pager" data-testid="cards-pager" data-at={cur}>
-              <button type="button" className="cd-turn" onClick={() => turnTo(cur - 1)} disabled={cur === 0} aria-label={cur === 0 ? s.prev : turnLabel(s.prev, cur - 1)} data-testid="cards-prev">
+              <button type="button" className="cd-turn" onClick={() => turnBy(cur - 1)} disabled={cur === 0} aria-label={cur === 0 ? s.prev : turnLabel(s.prev, cur - 1)} data-testid="cards-prev">
                 <Chevron back />
                 <span>{s.prev}</span>
               </button>
@@ -677,7 +664,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
                   ))}
                 </span>
               )}
-              <button type="button" className="cd-turn" onClick={() => turnTo(cur + 1)} disabled={cur === total - 1} aria-label={cur === total - 1 ? s.next : turnLabel(s.next, cur + 1)} data-testid="cards-next">
+              <button type="button" className="cd-turn" onClick={() => turnBy(cur + 1)} disabled={cur === total - 1} aria-label={cur === total - 1 ? s.next : turnLabel(s.next, cur + 1)} data-testid="cards-next">
                 <span>{s.next}</span>
                 <Chevron />
               </button>
@@ -979,3 +966,282 @@ const Arrow = ({ up }: { up?: boolean }) => (
     <path d={up ? 'm6 14.5 6-6 6 6' : 'm6 9.5 6 6 6-6'} />
   </svg>
 )
+
+type FanProps = {
+  fanRef: RefObject<HTMLDivElement | null>
+  label: string
+  count: number
+  shape: Shape
+  drawn: Style
+  ready: boolean
+  flip: 0 | 1 | 2
+  cur: number
+  total: number
+  turning: boolean
+  still: boolean
+  side: number
+  by: MutableRefObject<'user' | 'auto'>
+  urls: string[] | null
+  meta: Preview | null
+  alt: (k: number) => string
+  onDragging: (on: boolean) => void
+  onTurn: (k: number) => void
+  onOpen: (k: number) => void
+  onHover: (on: boolean) => void
+  onKeyDown: (e: KeyboardEvent<HTMLDivElement>) => void
+}
+
+/** A card's place in the fan at the fan's position `p` (a card's index, fractional while the finger drags). */
+function placeOf_(k: number, p: number, n: number, side: number, flip: 0 | 1 | 2) {
+  const off = offOf(k, p, n)
+  const a = Math.abs(off)
+  let tf = `translateX(${(side * off * FAN.step).toFixed(1)}px) translateY(${(a * FAN.drop).toFixed(1)}px) rotate(${(side * off * FAN.turn).toFixed(2)}deg) scale(${(1 - a * FAN.shrink).toFixed(3)})`
+  if (flip === 1) tf += ' rotateY(90deg)'
+  return { tf, a, off }
+}
+
+/** The fan itself (add-on 0072-add169 §١, the approved board; its gestures rebuilt by add-on 0072-add253 §1):
+ *  - the finger: @use-gesture/react's drag on the x axis (MIT); the cards follow it 1:1 (a card's step, 62 px, for 62 px
+ *    of the finger), written straight to the cards' transforms in the frame, with no React render while it moves; let go,
+ *    they settle on the nearest card after the finger's speed carries them on;
+ *  - a move first across takes the touch: the sheet under it no longer scrolls up and down at the same time (the jump in
+ *    Talal's recording of 26 November, 0.80 s); a move first down is the sheet's scroll, as before;
+ *  - only the cards within FAN_MOTION.window of the middle are in the page (7 of 71), so a turn moves 5 visible cards;
+ *  - the card coming to the front comes over the others half-way, not at the first frame (z-index with the move), and
+ *    the front card's shadow fades across with it.
+ *  «تقليل الحركة»: every change at once. */
+function FanStage(props: FanProps) {
+  const { fanRef, cur, total, side, still, flip, shape, by, urls, meta } = props
+  const size = FAN_CARD[shape]
+  const cards = useRef(new Map<number, HTMLButtonElement>())
+  // the position the cards are drawn around: the card in front, or where the finger has them
+  const [win, setWin] = useState(cur)
+  const winRef = useRef(cur)
+  const pos = useRef(cur)
+  const drag = useRef<{ from: number; on: boolean; moved: boolean }>({ from: cur, on: false, moved: false })
+  const frame = useRef(0)
+  const latest = useRef(props)
+  latest.current = props
+
+  const place = (p: number, mode: 'drag' | 'user' | 'auto') => {
+    if (mode !== 'drag' && !still) handsBusy((latest.current.flip ? FLIP.done : mode === 'user' ? FAN_MOTION.user : FAN_MOTION.auto) + 100)
+    const n = latest.current.total
+    const fl = latest.current.flip
+    for (const [k, el] of cards.current) {
+      const { tf, a, off } = placeOf_(k, p, n, side, fl)
+      let tr = 'none'
+      if (!still && mode !== 'drag') {
+        if (fl) tr = `transform ${FLIP.turn}ms cubic-bezier(.4,0,.2,1) ${Math.round(Math.abs(offOf(k, Math.round(p), n)) * FLIP.stagger)}ms`
+        else {
+          const ms = mode === 'user' ? FAN_MOTION.user : FAN_MOTION.auto
+          const fade = mode === 'user' ? FAN_MOTION.user : 600
+          tr = `transform ${ms}ms ${EASE}, opacity ${fade}ms ease, z-index ${ms}ms steps(2, jump-none)`
+        }
+      }
+      el.style.transition = tr
+      el.style.transform = tf
+      el.style.opacity = a > FAN.gone ? '0' : '1'
+      el.style.zIndex = String(10 - Math.round(a))
+      el.dataset.off = off.toFixed(3)
+    }
+  }
+
+  // the cards drawn: those near the middle, the shortest way round
+  const near: number[] = []
+  if (total > 0)
+    for (let k = 0; k < total; k++) if (Math.abs(offOf(k, win, total)) <= FAN_MOTION.window) near.push(k)
+
+  // the front card changed (the buttons, the keys, its own turning, a release): drawn around it, then moved to it
+  useEffect(() => {
+    if (drag.current.on) return
+    winRef.current = cur
+    setWin(cur)
+  }, [cur])
+  useLayoutEffect(() => {
+    if (drag.current.on) return
+    pos.current = cur
+    place(cur, by.current)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [cur, win, total, flip, still, shape, urls])
+
+  const settle = (to: number) => {
+    hands.down = false
+    handsBusy(FAN_MOTION.user + 200)
+    drag.current.on = false
+    // the click a release over a card gives is no tap; cleared after it
+    window.setTimeout(() => (drag.current.moved = false), 0)
+    by.current = 'user'
+    pos.current = to
+    if (to === latest.current.cur) place(to, 'user')
+    else latest.current.onTurn(to)
+    latest.current.onDragging(false)
+  }
+
+  const bind = useDrag(
+    ({ first, last, xy: [x], initial: [x0], velocity: [vx], direction: [dx], tap, canceled }) => {
+      // the finger's own distance (use-gesture's `movement` starts after the tap's 8 px: the cards would lag behind it)
+      const mx = x - x0
+      const n = latest.current.total
+      if (n < 2) return
+      if (first) {
+        hands.down = true
+        drag.current = { from: latest.current.cur, on: true, moved: false }
+        latest.current.onDragging(true)
+      }
+      if (!drag.current.on) return
+      if (tap) {
+        hands.down = false
+        drag.current.on = false
+        latest.current.onDragging(false)
+        return
+      }
+      drag.current.moved = true
+      // 1:1 with the finger, and a little give past the first and the last card
+      let p = drag.current.from - (side * mx) / FAN.step
+      if (p < 0) p = -Math.min(0.6, -p * FAN_MOTION.rubber)
+      else if (p > n - 1) p = n - 1 + Math.min(0.6, (p - (n - 1)) * FAN_MOTION.rubber)
+      if (!last) {
+        pos.current = p
+        cancelAnimationFrame(frame.current)
+        frame.current = requestAnimationFrame(() => {
+          place(pos.current, 'drag')
+          const w = Math.round(pos.current)
+          if (w !== winRef.current) {
+            winRef.current = w
+            setWin(w)
+          }
+        })
+        return
+      }
+      cancelAnimationFrame(frame.current)
+      // let go: the finger's speed carries the fan on (cards a millisecond, by the reading's direction), then the nearest card
+      const v = canceled ? 0 : (-side * vx * dx) / FAN.step
+      let to = Math.round(p + v * FAN_MOTION.fling)
+      const from = drag.current.from
+      if (to === from && Math.abs(vx) > FAN_MOTION.flick && Math.abs(p - from) > 0.1) to = from + Math.sign(p - from)
+      settle(Math.max(0, Math.min(n - 1, to)))
+    },
+    { axis: 'x', filterTaps: true, tapsThreshold: FAN.tap, pointer: { keys: false } },
+  )
+
+  // A move first across takes the touch (iOS scrolled the sheet under the fan with the same finger): the first move's
+  // direction decides; across, every move of that touch is the fan's alone. Down first: the sheet's scroll.
+  useEffect(() => {
+    const el = fanRef.current
+    if (!el) return
+    let sx = 0
+    let sy = 0
+    let lock: 'x' | 'y' | null = null
+    const start = (e: TouchEvent) => {
+      hands.down = true
+      lock = e.touches.length === 1 ? null : 'y'
+      sx = e.touches[0]?.clientX ?? 0
+      sy = e.touches[0]?.clientY ?? 0
+    }
+    const move = (e: TouchEvent) => {
+      const t = e.touches[0]
+      if (!t) return
+      if (lock == null) {
+        const ax = Math.abs(t.clientX - sx)
+        const ay = Math.abs(t.clientY - sy)
+        if (ax + ay < 2) return
+        lock = ax > ay ? 'x' : 'y'
+      }
+      if (lock === 'x' && e.cancelable) e.preventDefault()
+    }
+    const end = (e: TouchEvent) => {
+      if (e.touches.length) return
+      hands.down = false
+      handsBusy(FAN_MOTION.user + 200)
+    }
+    el.addEventListener('touchstart', start, { passive: true })
+    el.addEventListener('touchmove', move, { passive: false })
+    el.addEventListener('touchend', end, { passive: true })
+    el.addEventListener('touchcancel', end, { passive: true })
+    return () => {
+      el.removeEventListener('touchstart', start)
+      el.removeEventListener('touchmove', move)
+      el.removeEventListener('touchend', end)
+      el.removeEventListener('touchcancel', end)
+      hands.down = false
+    }
+  }, [fanRef])
+
+  useEffect(() => () => cancelAnimationFrame(frame.current), [])
+
+  // One ref callback a card, kept: a card coming into the page takes its place at once, unseen (it comes in past 2.4);
+  // a new callback each render would put every card back with no transition, and cut the turn short.
+  const refs = useRef(new Map<number, (el: HTMLButtonElement | null) => void>())
+  const refFor = (k: number) => {
+    let f = refs.current.get(k)
+    if (!f) {
+      f = (el) => {
+        if (!el) {
+          cards.current.delete(k)
+          return
+        }
+        cards.current.set(k, el)
+        const { tf, a } = placeOf_(k, pos.current, latest.current.total, latest.current.side, latest.current.flip)
+        el.style.transition = 'none'
+        el.style.transform = tf
+        el.style.opacity = a > FAN.gone ? '0' : '1'
+        el.style.zIndex = String(10 - Math.round(a))
+      }
+      refs.current.set(k, f)
+    }
+    return f
+  }
+
+  return (
+    <div
+      ref={fanRef}
+      className="cd-fan"
+      role="group"
+      aria-label={props.label}
+      data-testid="cards-preview"
+      data-count={props.count}
+      data-shape={shape}
+      data-style={props.drawn}
+      data-ready={props.ready ? 'true' : 'false'}
+      data-flip={flip}
+      data-at={cur}
+      data-drawn-cards={near.length}
+      data-turning={props.turning ? 'true' : 'false'}
+      style={{ height: size.h + 84 }}
+      {...bind()}
+      onPointerEnter={(e) => e.pointerType === 'mouse' && props.onHover(true)}
+      onPointerLeave={(e) => e.pointerType === 'mouse' && props.onHover(false)}
+      onKeyDown={props.onKeyDown}
+    >
+      {near.map((k) => {
+        const away = Math.abs(offOf(k, cur, total)) > FAN.gone
+        const u = urls?.[k]
+        return (
+          <button
+            key={k}
+            ref={refFor(k)}
+            type="button"
+            className={k === cur ? 'cd-card is-on' : 'cd-card'}
+            data-card={k}
+            tabIndex={k === cur ? 0 : -1}
+            aria-hidden={away ? true : undefined}
+            style={{ width: size.w, height: size.h, marginInlineStart: -size.w / 2 }}
+            onClick={() => {
+              if (drag.current.moved) {
+                drag.current.moved = false
+                return
+              }
+              props.onOpen(k)
+            }}
+          >
+            {u ? (
+              <img className="cd-thumb" src={u} alt={props.alt(k)} data-shape={shape} data-scale={meta!.scale[k]} data-single={meta!.single[k]} data-fits={meta!.fits[k]} draggable={false} decoding="async" />
+            ) : (
+              <span className="cd-thumb is-wait" data-shape={shape} role="img" aria-label={props.alt(k)} />
+            )}
+          </button>
+        )
+      })}
+    </div>
+  )
+}

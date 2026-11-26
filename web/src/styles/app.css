@@ -10,6 +10,28 @@ body {
   padding: 0;
 }
 
+/* No zoom on a double tap anywhere in the app (add-on 0072-add253 §1.3: two quick presses on «التالي» zoomed the
+ * page in the iOS app). `manipulation` keeps panning and the pinch, so the pinch stays where the page allows it; the
+ * places with their own gestures (the mushaf's pages, pan-y; the sky, none) keep their own value. The interactive
+ * elements carry it too, for engines that read it on the touched element alone. */
+html {
+  touch-action: manipulation;
+}
+a,
+button,
+input,
+label,
+select,
+summary,
+textarea,
+[role='button'],
+[role='tab'],
+[role='radio'],
+[role='switch'],
+[role='checkbox'] {
+  touch-action: manipulation;
+}
+
 body {
   background: var(--margin);
   color: var(--text);
