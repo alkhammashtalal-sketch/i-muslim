@@ -16,12 +16,12 @@ import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
 import { cardName } from '../yourday/names'
 import { useFit } from '../mihrab/fit'
-import { KINDS } from '../mihrab/sunpath'
+import { KINDS, THEMES } from '../mihrab/sunpath'
 import { G, GD, LAP, starPts, type PrayerKey } from '../mihrab/geo'
 import { Lattice, LapisPattern } from '../mihrab/Hero'
 import { TitleBand } from '../mihrab/TitleBand'
 import { clockOf } from '../mihrab/MihrabHome'
-import type { AskProps, HeroInfo, LookChunk, NextProps } from '../sections/parts'
+import { skyAt, type AskProps, type HeroInfo, type LookChunk, type NextProps } from '../sections/parts'
 import GEO from './codex3.gen.json'
 import './codex3.css'
 
@@ -44,14 +44,15 @@ export function Codex3Hero({ d }: { d: HeroInfo }) {
   useFit(btnRef, undefined, [d.lang])
   const id = useId().replace(/:/g, '')
   const h = d.header
+  const at = skyAt(d.sky, THEMES)
   const dir = langMeta(d.lang as never).dir
   const g = [d.gDate, d.weather && d.temp ? `${d.weather} ${d.temp}` : d.weather].filter(Boolean).join(' ✦ ')
   return (
     <div className={`c3-hero-in${d.still ? ' is-still' : ''}`} data-testid="codex3-hero">
-      <div className="c3-sky" aria-hidden="true">
-        <img className="c3-cl" src="/sky/cloud-alto.webp" alt="" style={{ width: 640, left: -130, top: -40, opacity: 0.3 }} draggable={false} />
-        <img className="c3-cl" src="/sky/cloud-wisp.webp" alt="" style={{ width: 780, left: -260, top: 350, opacity: 0.9 }} draggable={false} />
-        <img className="c3-cl" src="/sky/cloud-wisp.webp" alt="" style={{ width: 520, left: 120, top: 90, opacity: 0.42, transform: 'scaleX(-1)' }} draggable={false} />
+      <div className="c3-sky" aria-hidden="true" style={at.bg ? { background: at.bg } : undefined} data-sky={d.sky}>
+        <img className="c3-cl" src="/sky/cloud-alto.webp" alt="" style={{ width: 640, left: -130, top: -40, ...at.cloud(0.3) }} draggable={false} />
+        <img className="c3-cl" src="/sky/cloud-wisp.webp" alt="" style={{ width: 780, left: -260, top: 350, ...at.cloud(0.9) }} draggable={false} />
+        <img className="c3-cl" src="/sky/cloud-wisp.webp" alt="" style={{ width: 520, left: 120, top: 90, ...at.cloud(0.42), transform: 'scaleX(-1)' }} draggable={false} />
         <div className="c3-veil" />
       </div>
       <svg className="c3-frame" width="430" height="470" viewBox="0 0 430 470" aria-hidden="true" focusable="false">

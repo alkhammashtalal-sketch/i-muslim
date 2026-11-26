@@ -58,3 +58,11 @@ export type LookChunk = {
   /** the body skin ids it draws */
   BODY: readonly string[]
 }
+
+/** A look's own sky at the hour (the sky lives once, §1): the board's by day (its gradient as it is), the stage-A state
+ *  of the hour otherwise (THEMES: before Fajr, after Maghrib, night), with the clouds dimmed as stage A dims them. */
+export function skyAt(sky: SkyKey, themes: Record<SkyKey, { sky: string; clouds: number; cfilter: string }>): { bg?: string; cloud: (o: number) => { opacity: number; filter?: string } } {
+  if (sky === 'noon' || sky === 'maghrib') return { cloud: (o) => ({ opacity: o }) }
+  const T = themes[sky]
+  return { bg: `linear-gradient(180deg,${T.sky})`, cloud: (o) => ({ opacity: +(o * T.clouds).toFixed(2), ...(T.cfilter ? { filter: T.cfilter } : {}) }) }
+}

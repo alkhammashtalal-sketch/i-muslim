@@ -18,10 +18,10 @@ import { cardName } from '../yourday/names'
 import type { CardId } from '../yourday/model'
 import type { YourDaySkin } from '../sections/context'
 import { FIT_MIN, useFit } from '../mihrab/fit'
-import { KINDS } from '../mihrab/sunpath'
+import { KINDS, THEMES } from '../mihrab/sunpath'
 import type { PrayerKey } from '../mihrab/geo'
 import { clockOf, Framed } from '../mihrab/MihrabHome'
-import type { AskProps, HeroInfo, LookChunk, NextProps } from '../sections/parts'
+import { skyAt, type AskProps, type HeroInfo, type LookChunk, type NextProps } from '../sections/parts'
 import GEO from './codex2.gen.json'
 import './codex2.css'
 
@@ -45,14 +45,15 @@ export function Codex2Hero({ d }: { d: HeroInfo }) {
   const btnRef = useRef<HTMLSpanElement>(null)
   useFit(btnRef, undefined, [d.lang])
   const h = d.header
+  const at = skyAt(d.sky, THEMES)
   const dir = langMeta(d.lang as never).dir
   const g = [d.gDate, d.weather && d.temp ? `${d.weather} ${d.temp}` : d.weather].filter(Boolean).join(' ✦ ')
   return (
     <div className="c2-hero-in" data-testid="codex2-hero">
-      <div className="c2-sky" aria-hidden="true">
-        <img className="c2-cl" src="/sky/cloud-alto.webp" alt="" style={{ width: 640, left: -130, top: -60, opacity: 0.32 }} draggable={false} />
-        <img className="c2-cl" src="/sky/cloud-wisp.webp" alt="" style={{ width: 780, left: -260, top: 340, opacity: 0.9 }} draggable={false} />
-        <img className="c2-cl" src="/sky/cloud-wisp.webp" alt="" style={{ width: 520, left: 120, top: 60, opacity: 0.45, transform: 'scaleX(-1)' }} draggable={false} />
+      <div className="c2-sky" aria-hidden="true" style={at.bg ? { background: at.bg } : undefined} data-sky={d.sky}>
+        <img className="c2-cl" src="/sky/cloud-alto.webp" alt="" style={{ width: 640, left: -130, top: -60, ...at.cloud(0.32) }} draggable={false} />
+        <img className="c2-cl" src="/sky/cloud-wisp.webp" alt="" style={{ width: 780, left: -260, top: 340, ...at.cloud(0.9) }} draggable={false} />
+        <img className="c2-cl" src="/sky/cloud-wisp.webp" alt="" style={{ width: 520, left: 120, top: 60, ...at.cloud(0.45), transform: 'scaleX(-1)' }} draggable={false} />
         <div className="c2-veil" />
       </div>
       <svg className="c2-frame" width="430" height="470" viewBox="0 0 430 470" aria-hidden="true" focusable="false">
