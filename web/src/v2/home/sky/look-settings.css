@@ -509,3 +509,9 @@
   white-space: normal;
   overflow-wrap: anywhere;
 }
+.v2-build-ready {
+  margin: 0 2px 2px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #4a4f5c;
+}

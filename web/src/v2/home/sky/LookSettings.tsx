@@ -73,6 +73,7 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
         </div>
       )}
       {onBuild && <BuildEntry lang={lang} drafting={drafting} onBuild={onBuild} />}
+      {onBuild && <h4 className="v2-build-ready">{builderText(lang).readyLooks}</h4>}
       <div className="v2-set-group">
         <div className="v2-looks" role="radiogroup" aria-labelledby="set-home-look">
           {mine && onMine && (
