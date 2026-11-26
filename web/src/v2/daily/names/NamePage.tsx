@@ -96,6 +96,21 @@ export function NamePage() {
     on: !!shown,
   })
   const cur = ready ?? (turning ? held.current : null)
+  // The names either side asked for ahead, once this one is drawn and the page is idle, so a turn finds them here.
+  useEffect(() => {
+    const d = ready && !('error' in ready) ? ready.d : null
+    if (!d) return
+    const ahead = () => {
+      for (const to of [d.next, d.prev]) if (to) void load(to.n, lang, content).catch(() => null)
+    }
+    const g = globalThis as { requestIdleCallback?: (f: () => void, o?: { timeout: number }) => number; cancelIdleCallback?: (h: number) => void }
+    if (g.requestIdleCallback && g.cancelIdleCallback) {
+      const h = g.requestIdleCallback(ahead, { timeout: 1500 })
+      return () => g.cancelIdleCallback!(h)
+    }
+    const h = window.setTimeout(ahead, 400)
+    return () => window.clearTimeout(h)
+  }, [ready, lang, content])
   return (
     <Screen title={s.title}>
       {!cur ? (
