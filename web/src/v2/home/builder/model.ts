@@ -53,8 +53,9 @@ const crestFor = (hero: string, crest: string) => (hero.startsWith('mihrab-') ? 
 export function choose(d: Design, key: DesignKey, id: string): Design {
   if (!skinOf(key, id)) return d
   const out = { ...d, [key]: id }
-  out.crest = crestFor(out.hero, key === 'crest' ? id : out.crest)
+  // a crest chosen under another hero brings the default mihrab back with it
   if (key === 'crest' && !d.hero.startsWith('mihrab-')) out.hero = DEFAULTS.paper.hero
+  out.crest = crestFor(out.hero, key === 'crest' ? id : out.crest)
   return out
 }
 

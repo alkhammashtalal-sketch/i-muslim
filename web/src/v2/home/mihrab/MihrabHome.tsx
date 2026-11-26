@@ -30,6 +30,7 @@ import { YourDaySkinCtx, type YourDaySkin } from '../sections/context'
 import { BrandMarks } from '../../../components/BrandMarks'
 import { SECTION_IDS, skinOf, type LookDef, type SectionId } from '../sections/registry'
 import type { HeroInfo, LookChunk, Part } from '../sections/parts'
+import { defOf, designOf, type Design } from '../builder/model'
 import { cardName } from '../yourday/names'
 import type { CardId } from '../yourday/model'
 import { G, G2, GD, LAP, starPts, glyphRays, type PrayerKey } from './geo'
@@ -365,7 +366,12 @@ export type LegacyParts = { hero: ReactNode; next: ReactNode }
 /** `preview`: «صمّم صفحتك»'s live preview and thumbnails (add-on 0072-add256 §2, §4): the same page, drawn beside the
  *  home; it leaves the document's look marks alone, and marks each section (data-bsec, a box with no layout of its own)
  *  for the ring and the scroll. */
-export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy, preview = false }: { def: LookDef; home: boolean; header: MihrabHeader; ask: ReactNode; body: ReactNode; onAsk: (q: string) => void; legacy: LegacyParts; preview?: boolean }) {
+export default function MihrabHome({ def: given, mine, home, header, ask, body, onAsk, legacy, preview = false }: { def: LookDef; mine?: Design | null; home: boolean; header: MihrabHeader; ask: ReactNode; body: ReactNode; onAsk: (q: string) => void; legacy: LegacyParts; preview?: boolean }) {
+  // «تصميمي» (add-on 0072-add256 §5): the reader's design in place of the look, its skins checked on the way in
+  const def = useMemo(() => {
+    const d = mine ? designOf(mine) : null
+    return d ? defOf(d) : given
+  }, [mine, given])
   const { lang, t } = useI18n()
   const dir = langMeta(lang).dir
   const line = useDayLine()

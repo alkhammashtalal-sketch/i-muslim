@@ -18,7 +18,6 @@ import { navigate, starterPath, useRoute } from './quran/route'
 import { useSettings } from './settings'
 import { homeLookOf, isNewLook, qiblaOf, variantSkins } from './v2/home/sky/look'
 import { isLegacyLook, lookOf, overridesOf, type LookDef } from './v2/home/sections/registry'
-import { defOf } from './v2/home/builder/model'
 import { announceReply, announceStage } from './voice/bus'
 import { NextPrayerLine } from './v2/daily/HomeSlots'
 import { ShortcutsSlot } from './v2/daily/shortcuts/Shortcuts'
@@ -518,9 +517,10 @@ export default function App() {
   // The home's look as sections with skins (add-on 0072-add255 §1): any skin per section from the address
   // (?skin.<section>=<skin>, registry.ts overridesOf), for the tests and the coming «صمّم صفحتك».
   // «تصميمي» (add-on 0072-add256 §5), while it is the look: the reader's own skins
-  const mineDef = useMemo(() => (settings.mineOn && settings.mine ? defOf(settings.mine) : null), [settings.mineOn, settings.mine])
-  const homeDef = useMemo(() => (mineDef ? lookOf(mineDef.id, { ...mineDef.skins, ...overridesOf(location.search) }) : lookOf(look, { ...variantSkins(look, settings.arch, settings.crest), ...overridesOf(location.search) })), [look, settings.arch, settings.crest, mineDef?.skins])  // eslint-disable-line react-hooks/exhaustive-deps
-  const legacyHome = isLegacyLook(homeDef)
+  // (MihrabHome draws it from the design, builder/model.ts defOf, so the main bundle does not carry the builder's model)
+  const mine = settings.mineOn ? (settings.mine ?? null) : null
+  const homeDef = useMemo(() => lookOf(look, { ...variantSkins(look, settings.arch, settings.crest), ...overridesOf(location.search) }), [look, settings.arch, settings.crest])
+  const legacyHome = !mine && isLegacyLook(homeDef)
   const mhHeader = {
     onLang: openLang,
     onSettings: () => setSheet('settings'),
@@ -687,6 +687,7 @@ export default function App() {
                   <Suspense fallback={<div style={{ height: 640, flex: 'none' }} aria-hidden="true" data-testid="mihrab-wait" />}>
                     <MihrabHome
                       def={homeDef}
+                      mine={mine}
                       home={turns.length === 0}
                       header={mhHeader}
                       legacy={{

@@ -6,7 +6,7 @@ import { contentFor, isServed } from './v2/lang/served'
 import { isWorldLang, supportOf } from '../../shared/world-langs'
 import { deviceTimeZone, firstRunLanguage } from './v2/lang/first-run'
 import { deviceStorage } from './storage/device'
-import { designOf, draftOf, type Design, type Draft } from './v2/home/builder/model'
+import type { Design, Draft } from './v2/home/builder/model'
 import { HOME_LOOK_DEFAULT, QIBLA_DEFAULT, archOf, crestOf, homeLookOf, lookHistoryOf, qiblaOf, type HomeLook, type MihrabArch, type MihrabCrest, type QiblaStyle } from './v2/home/sky/look'
 // «مظهر يومك» (`look`): absent means «السماء», the default since add-on 0072-add220 §4 (homeLookOf), so a reader on
 // the old default («الأصلي», never written) moves to it and a reader who chose a look keeps it; `lookHistory` the last
@@ -66,13 +66,14 @@ function load(): Settings {
   // the default look's sub-options (add255 §3): the lobed mihrab and «فجر ذهبي» unless chosen
   s.arch = archOf(stored.arch)
   s.crest = crestOf(stored.crest)
-  const mine = designOf(stored.mine)
-  if (mine) s.mine = mine
+  // «صمّم صفحتك» (add256 §5): kept as stored; each skin is checked where it is drawn (builder/model.ts designOf), so the
+  // main bundle does not carry the builder's model
+  const isDesign = (x: unknown): x is Design => !!x && typeof x === 'object' && ((x as Design).base === 'paper' || (x as Design).base === 'sky')
+  if (isDesign(stored.mine)) s.mine = stored.mine
   else delete s.mine
-  if (mine && stored.mineOn === true) s.mineOn = true
+  if (s.mine && stored.mineOn === true) s.mineOn = true
   else delete s.mineOn
-  const draft = draftOf(stored.draft)
-  if (draft) s.draft = draft
+  if (stored.draft && isDesign((stored.draft as Draft).d)) s.draft = stored.draft
   else delete s.draft
   return s
 }
