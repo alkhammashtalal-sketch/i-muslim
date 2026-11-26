@@ -107,11 +107,11 @@ describe('what is kept (add256 §5)', () => {
 })
 
 describe('the lines (add256 §6)', () => {
-  it('Arabic and English by hand, the eight and the packs translated; so yo ha am ku ps ml read English until the Opus stage', () => {
+  it('Arabic and English by hand, the eight and the 22 packs translated (so yo ha am ku ps ml by Opus, stage E2)', () => {
     expect(builderText('ar').title).toBe('صمّم صفحتك')
     expect(builderText('ar').readyTitle).toBe('صفحتك جاهزة')
     expect(builderText('ur').title).not.toBe(builderText('en').title)
-    expect(builderText('so')).toEqual(builderText('en'))
+    expect(builderText('so').title).not.toBe(builderText('en').title)
     expect(BUILDER_KEYS.length).toBe(45)
     expect(fillB(builderText('ar').optionAria, { name: 'س', state: 'محدد', n: '٣', total: '٧' })).toBe('س، محدد، الخطوة ٣ من ٧')
   })

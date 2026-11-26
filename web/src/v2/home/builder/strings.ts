@@ -3,8 +3,8 @@
 // through withPacks. The 23 languages other than so yo ha am ku ps ml are Sonnet drafts of the add-on 0072-add237 split,
 // translated from the Arabic after the written search
 // (relay/w1/0072-review-queue/translation-search-all-home255-builder256-strings.md) and waiting for the Opus review
-// (relay/w1/0072-review-queue/strings255/); so yo ha am ku ps ml read English until Opus writes them (listed as gaps in
-// scripts/i18n/complete-baseline.json). The names are the board's own (Builder, go.md 15:33).
+// (relay/w1/0072-review-queue/strings255/); so yo ha am ku ps ml (and ko, om lg ln rn ak ff in their interface packs) are
+// Opus translations, Sonnet review pending (stage E2). The names are the board's own (Builder, go.md 15:33).
 import type { Lang } from '../../../../../shared/api'
 import { withPacks } from '../../../i18n/pack-core'
 

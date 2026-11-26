@@ -1906,8 +1906,20 @@
       }
     },
     "widget.sunpath.desc" : {
-      "comment" : "add-on 0072-add255 §4: the widget «مسار الشمس». Arabic and English; 23 languages are Sonnet drafts (Opus review pending, add-on 0072-add237/238 split); so, yo, ha, am, ff, ckb, ps, ml follow in the Opus stage.",
+      "comment" : "add-on 0072-add255 §4: the widget «مسار الشمس». Arabic and English by hand; 23 languages Sonnet drafts with the Opus review (add-on 0072-add237/238 split); so, yo, ha, am, ckb, ps, ml, ko, om, lg, ln, rn, ak, ff Opus translations, Sonnet review pending.",
       "localizations" : {
+        "ak" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Owia wɔ ne kwan so da no nyinaa, mpaebɔ anum no wɔ so, ne berɛ a aka ansa na mpaebɔ a ɛdi so no aduru."
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ፀሐይ በቀኑ ውስጥ በመንገዷ ላይ፣ አምስቱ ሶላቶች በእርሷ ላይ፣ እና እስከሚቀጥለው ሶላት ያለው ቆጠራ።"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1930,6 +1942,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sunce na svojoj putanji tokom dana, pet namaza uz nju i odbrojavanje do sljedećeg namaza."
+          }
+        },
+        "ckb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خۆر لەسەر ڕێڕەوەکەی بە درێژایی ڕۆژ، و پێنج نوێژەکە لەسەری، و ژماردنی پێچەوانە بۆ نوێژی داهاتوو."
           }
         },
         "de" : {
@@ -1956,6 +1974,12 @@
             "value" : "خورشید بر مسیرش در طول روز، پنج نماز بر آن، و شمارش معکوس تا نماز بعدی."
           }
         },
+        "ff" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naange e laawol mum ñalnde fof, juulde joy ɗee e dow mum, e limoore waktu heddiiɗo haa juulde garoyde."
+          }
+        },
         "fil" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1966,6 +1990,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Le soleil sur sa trajectoire au fil de la journée, les cinq prières le long de celle-ci, et le compte à rebours jusqu’à la prochaine prière."
+          }
+        },
+        "ha" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rana a kan hanyarta cikin yini, salloli biyar a kanta, da ƙidayar lokaci zuwa sallah ta gaba."
           }
         },
         "hi" : {
@@ -1992,10 +2022,46 @@
             "value" : "一日を通した太陽の軌道と、その上に並ぶ五回の礼拝、そして次の礼拝までのカウントダウン。"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "하루 동안 길을 따라가는 해, 그 위의 다섯 번의 예배, 다음 예배까지의 카운트다운."
+          }
+        },
+        "lg" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enjuba ku kkubo lyayo olunaku lwonna, okusaala okutaano ku lyo, n'okubala okudda emabega okutuuka ku kusaala okuddako."
+          }
+        },
+        "ln" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moi na nzela na yango mokolo mobimba, masambo mitano na likolo na yango, mpe kotanga ntango oyo etikali kino losambo oyo elandi."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ദിവസം മുഴുവൻ തന്റെ പാതയിലൂടെ സൂര്യൻ, അതിലെ അഞ്ച് നമസ്കാരങ്ങൾ, അടുത്ത നമസ്കാരത്തിന് ബാക്കിയുള്ള സമയം."
+          }
+        },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Matahari pada laluannya sepanjang hari, lima waktu solat di sepanjang laluan itu, dan kiraan detik ke solat seterusnya."
+          }
+        },
+        "om" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aduu karaa ishee irra guyyaa guutuu, salaata shanan irratti, fi lakkaa'insa gara salaata itti aanuutti."
+          }
+        },
+        "ps" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لمر د ورځې په اوږدو کې پر خپله لار، پنځه لمونځونه پر هغې، او راتلونکي لمانځه ته شاته شمېرنه."
           }
         },
         "pt" : {
@@ -2004,10 +2070,22 @@
             "value" : "O sol em sua trajetória ao longo do dia, as cinco orações sobre ela e a contagem regressiva até a próxima oração."
           }
         },
+        "rn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Izuba mu nzira yaryo umusi wose, amasengesho atanu kuri yo, no guharura igihe gisigaye gushika ku isengesho rikurikira."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Солнце на своём пути в течение дня, пять молитв вдоль него и обратный отсчёт до следующей молитвы."
+          }
+        },
+        "so" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qorraxda oo jidkeeda ku socota maalinta oo dhan, shanta salaadood oo dul saaran, iyo tirinta salaadda xigta."
           }
         },
         "sw" : {
@@ -2052,6 +2130,12 @@
             "value" : "Mặt trời trên đường đi suốt ngày, năm lễ nguyện Salah dọc theo đó, và đếm ngược đến lễ nguyện Salah tiếp theo."
           }
         },
+        "yo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Òòrùn lórí ọ̀nà rẹ̀ jálẹ̀ ọjọ́, irun márààrún lórí rẹ̀, àti ìkàsílẹ̀ sí irun to kan."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2061,8 +2145,20 @@
       }
     },
     "widget.sunpath.name" : {
-      "comment" : "add-on 0072-add255 §4: the widget «مسار الشمس». Arabic and English; 23 languages are Sonnet drafts (Opus review pending, add-on 0072-add237/238 split); so, yo, ha, am, ff, ckb, ps, ml follow in the Opus stage.",
+      "comment" : "add-on 0072-add255 §4: the widget «مسار الشمس». Arabic and English by hand; 23 languages Sonnet drafts with the Opus review (add-on 0072-add237/238 split); so, yo, ha, am, ckb, ps, ml, ko, om, lg, ln, rn, ak, ff Opus translations, Sonnet review pending.",
       "localizations" : {
+        "ak" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Owia kwan"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "የፀሐይ መንገድ"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2085,6 +2181,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Putanja sunca"
+          }
+        },
+        "ckb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ڕێڕەوی خۆر"
           }
         },
         "de" : {
@@ -2111,6 +2213,12 @@
             "value" : "مسیر خورشید"
           }
         },
+        "ff" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laawol naange"
+          }
+        },
         "fil" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2121,6 +2229,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Trajectoire du soleil"
+          }
+        },
+        "ha" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hanyar rana"
           }
         },
         "hi" : {
@@ -2147,10 +2261,46 @@
             "value" : "太陽の軌道"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "해의 길"
+          }
+        },
+        "lg" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ekkubo ly'enjuba"
+          }
+        },
+        "ln" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nzela ya moi"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "സൂര്യന്റെ പാത"
+          }
+        },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Laluan matahari"
+          }
+        },
+        "om" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karaa aduu"
+          }
+        },
+        "ps" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "د لمر لار"
           }
         },
         "pt" : {
@@ -2159,10 +2309,22 @@
             "value" : "Trajetória do sol"
           }
         },
+        "rn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inzira y'izuba"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Путь солнца"
+          }
+        },
+        "so" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jidka qorraxda"
           }
         },
         "sw" : {
@@ -2205,6 +2367,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Đường đi của mặt trời"
+          }
+        },
+        "yo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ọ̀nà òòrùn"
           }
         },
         "zh-Hans" : {
