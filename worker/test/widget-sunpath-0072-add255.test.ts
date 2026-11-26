@@ -1,5 +1,5 @@
 // add-on 0072-add255 §4: the widget «مسار الشمس» (board SunWidget2). Its curve is the hero's (§2.5): the maths of
-// web/src/v2/home/mihrab/sunpath.ts, ported to Swift in web/ios/App/MuslimWidgets/SunPath.swift. The extension has no
+// web/src/v2/home/mihrab/sunpath.ts, ported to Swift in web/ios/App/MuslimWidgets/SunPath.swift (the views in SunPathViews.swift, the widget in SunPathWidget.swift). The extension has no
 // test target, so the two are compared through a fixture: this file writes the TS output for three places and every
 // half hour of a day and a half (worker/test/fixtures/sunpath-add255.json, SUNPATH_FIXTURE_WRITE=1), checks that the TS
 // still gives it, and web/scripts/sunpath-swift-check.swift checks the Swift gives the same (on the Mac:
@@ -8,7 +8,7 @@
 // the tap to the home, the strings in Arabic and English.
 import fs from 'node:fs'
 import path from 'node:path'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { BOX, KINDS, U_ANCHOR, U_START, alt, nextOf, prayerU, skyOf, sunOf, uOf, xy, type Times } from '../../web/src/v2/home/mihrab/sunpath'
 import { qiblaBearing } from '../../web/src/daily/qibla'
 
@@ -111,7 +111,7 @@ describe('the sun path of the widget equals the hero’s (§4, §2.5)', () => {
 })
 
 describe('the widget «مسار الشمس» (§4)', () => {
-  const src = read(`${W}/SunPathWidget.swift`)
+  const src = read(`${W}/SunPathWidget.swift`) + read(`${W}/SunPathViews.swift`)
   it('is in the gallery: kind MuslimSunPath, in the 1.3.1 bundle, both its files in the widget target', () => {
     expect(src).toContain('static let kind = "MuslimSunPath"')
     expect(read(`${W}/MoreWidgets.swift`)).toMatch(/LinksWidget\(\)\n\s+SunPathWidget\(\)/)
@@ -120,6 +120,7 @@ describe('the widget «مسار الشمس» (§4)', () => {
     const ext = phases.find((p) => p.includes('MoreWidgets.swift in Sources'))!
     expect(ext).toContain('SunPath.swift in Sources')
     expect(ext).toContain('SunPathWidget.swift in Sources')
+    expect(ext).toContain('SunPathViews.swift in Sources')
     expect(phases.filter((p) => p.includes('SunPath'))).toHaveLength(1)
   })
   it('small, medium, large, the lock screen’s rectangle and circle; no inline', () => {
@@ -146,4 +147,30 @@ describe('the widget «مسار الشمس» (§4)', () => {
     expect(cat.strings['widget.sunpath.name'].localizations.en.stringUnit.value).toBe('Sun path')
     expect(Object.keys(cat.strings['widget.sunpath.desc'].localizations).sort()).toEqual(['ar', 'en'])
   })
+})
+
+// SUNPATH_SAMPLES=<dir>: the file the app writes in Riyadh on the board's day (20 November 2026) in ar, en and ur, offline
+// (no ayah, hadith or qudsi: the widget reads none of them), for the renders of web/scripts/sunpath-render.sh.
+describe.runIf(!!process.env.SUNPATH_SAMPLES)('sun-path widget samples for the renders', () => {
+  it('writes sample-ar.json, sample-en.json and sample-ur.json', async () => {
+    const m = new Map<string, string>()
+    vi.stubGlobal('localStorage', { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => void m.set(k, v), removeItem: (k: string) => void m.delete(k), clear: () => m.clear() })
+    vi.stubGlobal('fetch', async () => new Response('', { status: 404 }))
+    const { buildWidgetData } = await import('../../web/src/native/widget-data')
+    vi.useFakeTimers({ toFake: ['Date'] })
+    const now = new Date('2026-11-20T06:00:00Z')
+    vi.setSystemTime(now)
+    const out = process.env.SUNPATH_SAMPLES!
+    fs.mkdirSync(out, { recursive: true })
+    const names = { ar: 'الرياض', en: 'Riyadh', ur: 'ریاض' } as const
+    for (const lang of ['ar', 'en', 'ur'] as const) {
+      m.clear()
+      m.set('imuslim.settings.v1', JSON.stringify({ lang, content: lang }))
+      m.set('muslim.place.v1', JSON.stringify({ lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: names[lang], source: 'city' }))
+      const data = await buildWidgetData(now)
+      expect(data.days[0].times.map((t) => t.key).slice(0, 6)).toEqual(['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'])
+      fs.writeFileSync(path.join(out, `sample-${lang}.json`), JSON.stringify(data, null, 1))
+    }
+    vi.useRealTimers()
+  }, 60_000)
 })

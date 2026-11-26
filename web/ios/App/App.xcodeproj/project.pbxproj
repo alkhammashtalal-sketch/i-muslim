@@ -12,6 +12,7 @@
 		0072F246000000000000013 /* MoreWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072F246000000000000003 /* MoreWidgets.swift */; };
 		0072F255000000000000011 /* SunPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072F255000000000000001 /* SunPath.swift */; };
 		0072F255000000000000012 /* SunPathWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072F255000000000000002 /* SunPathWidget.swift */; };
+		0072F255000000000000013 /* SunPathViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072F255000000000000003 /* SunPathViews.swift */; };
 		0072B6B70000000000000021 /* PrayerPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072B6B70000000000000001 /* PrayerPlan.swift */; };
 		0072B6B70000000000000022 /* PrayerCountdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072B6B70000000000000002 /* PrayerCountdown.swift */; };
 		0072B6B70000000000000023 /* FajrAlarm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072B6B70000000000000003 /* FajrAlarm.swift */; };
@@ -131,6 +132,7 @@
 		0072F246000000000000003 /* MoreWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreWidgets.swift; sourceTree = "<group>"; };
 		0072F255000000000000001 /* SunPath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunPath.swift; sourceTree = "<group>"; };
 		0072F255000000000000002 /* SunPathWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunPathWidget.swift; sourceTree = "<group>"; };
+		0072F255000000000000003 /* SunPathViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunPathViews.swift; sourceTree = "<group>"; };
 		0072B6B70000000000000001 /* PrayerPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrayerPlan.swift; sourceTree = "<group>"; };
 		0072B6B70000000000000002 /* PrayerCountdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrayerCountdown.swift; sourceTree = "<group>"; };
 		0072B6B70000000000000003 /* FajrAlarm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FajrAlarm.swift; sourceTree = "<group>"; };
@@ -463,6 +465,7 @@
 				0072F246000000000000003 /* MoreWidgets.swift */,
 				0072F255000000000000001 /* SunPath.swift */,
 				0072F255000000000000002 /* SunPathWidget.swift */,
+				0072F255000000000000003 /* SunPathViews.swift */,
 				7A1C0E902F8D4A0100C0FFEE /* Assets.xcassets */,
 				7A1C0E922F8D4A0100C0FFEE /* IBMPlexSansArabic-Regular.ttf */,
 				7A1C0E932F8D4A0100C0FFEE /* IBMPlexSansArabic-Medium.ttf */,
@@ -734,6 +737,7 @@
 				0072F246000000000000013 /* MoreWidgets.swift in Sources */,
 				0072F255000000000000011 /* SunPath.swift in Sources */,
 				0072F255000000000000012 /* SunPathWidget.swift in Sources */,
+				0072F255000000000000013 /* SunPathViews.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
