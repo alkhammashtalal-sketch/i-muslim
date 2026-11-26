@@ -6,7 +6,7 @@
 // clock, the qibla gem's compass. Motion (CLAUDE.md §11 exceptions in Talal's approved board, listed for him): the
 // arch's one glint (3.2 s) and the path's drawing (2.4 s, then the sun 1.1 s) on open; the clouds' slow drift; all off
 // with reduced motion, and the drift paused at rest and off screen.
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { langMeta, numberLocale, useI18n } from '../../../i18n'
 import { dayTimes, ymdIn } from '../../../daily/prayer'
 import { useHijriOffset } from '../../daily/hijri-offset'
@@ -40,6 +40,15 @@ import { KINDS, nextOf, phaseOf, skyOf, type Times } from './sunpath'
 import type { KaabaState } from './kaaba-state'
 import GEO from './geometry.gen.json'
 import './mihrab.css'
+
+// add255 §3: the skins of «المخطوطة المذهّبة ١», in their own chunk (codex), loaded only by a look that uses one
+const codex = () => import('../codex/Codex1')
+const Codex1Hero = lazy(() => codex().then((m) => ({ default: m.Codex1Hero })))
+const Codex1Next = lazy(() => codex().then((m) => ({ default: m.Codex1Next })))
+const Codex1Ask = lazy(() => codex().then((m) => ({ default: m.Codex1Ask })))
+const Codex1Footer = lazy(() => codex().then((m) => ({ default: m.Codex1Footer })))
+const CODEX1_HB = 540
+type CodexMod = typeof import('../codex/Codex1')
 
 const STAND_IN = { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh', name: 'مكة المكرمة' }
 
@@ -230,7 +239,7 @@ export function AskFrame({ children, dormant, onAsk }: { children: ReactNode; do
 
 /** A section round one card of «يومك»: hidden while the card draws nothing (no network yet, out of season), so no
  *  empty band or niche stands on the page. (Measured, not :has(), which WebView 74 and Safari 15 lack.) */
-function Framed({ className, testId, cardSkin, children }: { className: string; testId: string; cardSkin?: string; children: ReactNode }) {
+export function Framed({ className, testId, cardSkin, children }: { className: string; testId: string; cardSkin?: string; children: ReactNode }) {
   const ref = useRef<HTMLElement>(null)
   useLayoutEffect(() => {
     const el = ref.current
@@ -345,7 +354,33 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
   const offset = useHijriOffset()
   const [sheet, setSheet] = useState(false)
   const now = line.now
-  const skin = useYourDaySkin(lang, def)
+  const mihrabSkin = useYourDaySkin(lang, def)
+  // the codex skins of «يومك» (tiles, the Name, the cards) come with their chunk
+  const wantsCodexBody = ['tiles-shamsa', 'name-panel', 'cards-codex1'].some((x) => Object.values(def.skins).includes(x))
+  const [codexMod, setCodexMod] = useState<CodexMod | null>(null)
+  useEffect(() => {
+    if (!wantsCodexBody || codexMod) return
+    let alive = true
+    void codex().then((m) => alive && setCodexMod(m))
+    return () => {
+      alive = false
+    }
+  }, [wantsCodexBody, codexMod])
+  const { tiles: skTiles, name: skName, cards: skCards } = def.skins
+  const skin = useMemo<YourDaySkin | null>(() => {
+    if (!wantsCodexBody) return mihrabSkin
+    if (!codexMod) return mihrabSkin
+    const cx = codexMod.codex1Skin(lang, { tiles: skTiles, name: skName, cards: skCards })
+    if (!mihrabSkin) return cx
+    // a mix (any skin per section): each section framed by its own skin
+    return {
+      tiles: skTiles === 'tiles-shamsa' ? cx.tiles : mihrabSkin.tiles,
+      frame: (id, card) => {
+        const sec = id === 'shortcuts' ? skTiles : id === 'name' ? skName : skCards
+        return sec === 'tiles-shamsa' || sec === 'name-panel' || sec === 'cards-codex1' ? cx.frame(id, card) : mihrabSkin.frame(id, card)
+      },
+    }
+  }, [wantsCodexBody, codexMod, mihrabSkin, lang, skTiles, skName, skCards])
   const S = def.skins
 
   // the times: the place's own (the day clock's adhan object), Makkah's while no city is chosen
@@ -449,10 +484,40 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
     </div>
   )
 
+  const occEl = occ ? (
+    <a className="mh-occ" href={hadithPath(occ.occasion.hadithId)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(occ.occasion.hadithId)))} data-testid="mihrab-occasion">
+      <span ref={occRef} className="mh-fit">
+        ✦ {s.occ.names[occ.occasion.key]} {occasionWhen(occ.days, s.occ, lang)}
+      </span>
+    </a>
+  ) : null
+  const qLabel = (
+    <p className={`mh-qlabel is-${kaaba?.state ?? 'off'}`} data-testid="mihrab-kaaba-label" aria-hidden="true">
+      {kaaba?.text}
+    </p>
+  )
   const heroEl =
     S.hero.startsWith('mihrab-') ? (
       <div ref={outer} className="mh-hero" data-testid="mihrab-hero-box" style={{ height: `calc(${HB}px * var(--s) + var(--mh-extra))` }}>
         {data && <Hero data={data} still={still} header={<Header h={header} lang={lang} />} date={date} arch={S.hero.slice(7) as ArchKind} crest={(S.crest.startsWith('crest-') ? S.crest.slice(6) : 'dawn') as CrestKind} />}
+      </div>
+    ) : S.hero === 'codex1-hero' ? (
+      <div ref={outer} className="cx1-hero" data-testid="mihrab-hero-box" style={{ height: `calc(${CODEX1_HB}px * var(--s) + var(--mh-extra))` }}>
+        <Suspense fallback={null}>
+          <Codex1Hero
+            d={{
+              header,
+              lang,
+              city: cityLine,
+              weather: wxName && wxNow?.temp != null ? `${wxName} ${tempText(lang, wxNow.temp)}` : wxName,
+              hijri,
+              gDate,
+              occasion: occEl,
+              kaaba: <KaabaMedal place={place} lang={lang} onLabel={setKaaba} />,
+              kaabaLabel: qLabel,
+            }}
+          />
+        </Suspense>
       </div>
     ) : S.hero === 'none' ? null : (
       legacy.hero
@@ -469,24 +534,25 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
           </div>
         </div>
         <div className="mh-body-top">
-          <p className={`mh-qlabel is-${kaaba?.state ?? 'off'}`} data-testid="mihrab-kaaba-label" aria-hidden="true">
-            {kaaba?.text}
-          </p>
-          {occ && (
-            <a className="mh-occ" href={hadithPath(occ.occasion.hadithId)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(occ.occasion.hadithId)))} data-testid="mihrab-occasion">
-              <span ref={occRef} className="mh-fit">
-                ✦ {s.occ.names[occ.occasion.key]} {occasionWhen(occ.days, s.occ, lang)}
-              </span>
-            </a>
-          )}
+          {qLabel}
+          {occEl}
         </div>
       </>
     ) : null
-  const nextEl = S.next === 'next-glyphs' ? <NextPrayer lang={lang} times={line.today} now={now} place={place} onCity={() => setSheet(true)} /> : legacy.next
+  const nextEl =
+    S.next === 'next-glyphs' ? (
+      <NextPrayer lang={lang} times={line.today} now={now} place={place} onCity={() => setSheet(true)} />
+    ) : S.next === 'next-gilded' ? (
+      <Suspense fallback={null}>
+        <Codex1Next lang={lang} times={line.today} now={now} onCity={() => setSheet(true)} />
+      </Suspense>
+    ) : (
+      legacy.next
+    )
   const bodyEl = skin ? <YourDaySkinCtx.Provider value={skin}>{body}</YourDaySkinCtx.Provider> : body
 
   return (
-    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' ? ' has-colophon' : ''}`} dir={dir} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" style={{ ['--s' as string]: s430 } as CSSProperties}>
+    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || S.footer === 'footer-codex' ? ' has-colophon' : ''}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" style={{ ['--s' as string]: s430 } as CSSProperties}>
       {home && (
         <>
           {heroEl}
@@ -498,14 +564,23 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
         <AskFrame dormant={!home} onAsk={onAsk}>
           {ask}
         </AskFrame>
+      ) : S.ask === 'ask-codex1' ? (
+        <Suspense fallback={ask}>
+          <Codex1Ask dormant={!home}>{ask}</Codex1Ask>
+        </Suspense>
       ) : (
         ask
       )}
       {home && (
         <>
-          {S.ask === 'ask-capsule' && <div className="mh-orn-band" aria-hidden="true" />}
+          {(S.ask === 'ask-capsule' || S.ask === 'ask-codex1') && <div className={`mh-orn-band${S.ask === 'ask-codex1' ? ' is-codex1' : ''}`} aria-hidden="true" />}
           <div className="mh-body">{bodyEl}</div>
           {S.footer === 'footer-colophon' && <Colophon text={t.footer} />}
+          {S.footer === 'footer-codex' && (
+            <Suspense fallback={null}>
+              <Codex1Footer text={t.footer} />
+            </Suspense>
+          )}
           {/* the lattice the next prayer's gilded cell takes (one pattern for the page) */}
           <svg width="0" height="0" aria-hidden="true" focusable="false" style={{ position: 'absolute' }}>
             <defs>

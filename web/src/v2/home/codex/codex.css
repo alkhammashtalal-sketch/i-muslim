@@ -1,0 +1,526 @@
+/* «المخطوطة المذهّبة ١» (add-on 0072-add255 §3, board PremiumCodex), in its own chunk. Sizes and colours are the board's
+ * (relay/w1/0072-review-queue/home-final/local/PremiumCodex.local.html). The hero is drawn at 430 × 540 and scaled as a
+ * whole (--s, the column's width over 430); the body is the board's flow at the real width. No motion of its own. */
+
+/* ---- the hero: the sky over the folio */
+.cx1-hero {
+  position: relative;
+  overflow: hidden;
+  background: #27529a;
+}
+.cx1-hero-in {
+  position: absolute;
+  left: 0;
+  top: var(--mh-extra);
+  width: 430px;
+  height: 540px;
+  overflow: hidden;
+  transform: scale(var(--s, 1));
+  transform-origin: 0 0;
+  direction: ltr;
+}
+.cx1-sky {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 520px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #27529a 0%, #3a68b0 26%, #5d89c6 48%, #8eb0d9 66%, #c6d3df 80%, #e9dcc0 92%);
+}
+.cx1-cl {
+  position: absolute;
+  pointer-events: none;
+  max-width: none;
+}
+.cx1-veil {
+  position: absolute;
+  left: 50%;
+  top: 60px;
+  width: 520px;
+  height: 440px;
+  margin-left: -260px;
+  background: radial-gradient(closest-side, rgba(18, 42, 96, 0.55), rgba(18, 42, 96, 0.3) 55%, rgba(18, 42, 96, 0));
+}
+.cx1-head {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 96px;
+  padding: 46px 22px 0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  z-index: 4;
+}
+.cx1-brand {
+  margin: 0;
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 34px;
+  line-height: 1;
+  color: #fff;
+  text-shadow:
+    0 1px 2px rgba(12, 30, 74, 0.3),
+    0 2px 22px rgba(12, 30, 74, 0.32);
+}
+.cx1-brand .wordmark {
+  color: inherit;
+  font: inherit;
+}
+.cx1-lang,
+.cx1-set {
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  font: 600 15px var(--mh-plex);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  cursor: pointer;
+}
+.cx1-lang {
+  min-height: 40px;
+  max-width: 160px;
+  padding: 0 16px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+}
+.cx1-set {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cx1-lang:focus-visible,
+.cx1-set:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+.cx1-date {
+  position: absolute;
+  top: 104px;
+  left: 0;
+  right: 0;
+  z-index: 3;
+  text-align: center;
+  color: #fff;
+  text-shadow:
+    0 1px 2px rgba(12, 30, 74, 0.3),
+    0 2px 22px rgba(12, 30, 74, 0.32);
+}
+.cx1-date p {
+  margin: 0;
+}
+.cx1-city {
+  font: 600 17px var(--mh-plex);
+  opacity: 0.95;
+  padding: 0 40px;
+}
+.cx1-hday {
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 128px;
+  line-height: 1;
+  margin-top: 4px !important;
+}
+.cx1-hmonth {
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 32px;
+  margin-top: -2px !important;
+}
+.cx1-gdate {
+  font: 400 15px var(--mh-plex);
+  margin-top: 6px !important;
+  opacity: 0.95;
+  padding: 0 24px;
+}
+.cx1-date .mh-occ {
+  margin-top: 14px;
+  min-height: 38px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: #fff;
+  font: 600 14px var(--mh-plex);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  text-shadow: none;
+}
+/* the folio's top edge with its pointed notch, the paper itself */
+.cx1-folio {
+  position: absolute;
+  left: 0;
+  top: 430px;
+  width: 430px;
+  height: 110px;
+  background: #f1e6cc url('/art/paper.png') 0 -430px / 320px;
+  clip-path: path('M0 74 L132 74 C162 74 182 62 196 34 C203 20 209 8 215 0 C221 8 227 20 234 34 C248 62 268 74 298 74 L430 74 L430 110 L0 110 Z');
+}
+.cx1-folio-lines {
+  position: absolute;
+  left: 0;
+  top: 430px;
+  z-index: 2;
+}
+.cx1-medal-at {
+  position: absolute;
+  left: 177px;
+  top: 416px;
+  width: 76px;
+  height: 76px;
+  z-index: 5;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+.cx1-qlabel-at {
+  position: absolute;
+  top: 496px;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  text-align: center;
+}
+.cx1-qlabel-at .mh-qlabel {
+  font: 600 12px var(--mh-plex);
+  color: #8a5a1c;
+}
+
+/* ---- the rubric, the rules and the star between the sections */
+.cx-rub {
+  margin: 0;
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 17px;
+  color: #8a5a1c;
+  text-align: center;
+}
+.cx-rule {
+  height: 0;
+  margin: 10px 0 18px;
+  padding-top: 2px;
+  border-top: 1px solid rgba(167, 127, 51, 0.55);
+  border-bottom: 1px solid rgba(167, 127, 51, 0.55);
+}
+.cx-div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 34px 0;
+}
+.cx-div-l,
+.cx-div-r {
+  height: 1px;
+  width: 84px;
+  background: linear-gradient(90deg, transparent, #b8913f);
+}
+.cx-div-r {
+  background: linear-gradient(270deg, transparent, #b8913f);
+}
+
+/* ---- «الصلاة القادمة»: the gilded table */
+.cx1-next {
+  padding: 0 26px;
+  text-align: center;
+}
+.cx1-next-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0 14px;
+  margin-top: 2px;
+  text-decoration: none;
+}
+.cx1-next .cx1-next-name {
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 54px;
+  line-height: 1.15;
+  color: #13306b;
+}
+.cx1-next .cx1-next-in {
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 28px;
+  color: #8a5a1c;
+}
+.cx1-sunan {
+  margin: 0;
+  font: 400 13px var(--mh-plex);
+  color: #5b4630;
+}
+.cx1-table {
+  margin-top: 18px;
+  border-top: 1px solid #b8913f;
+  border-bottom: 1px solid #b8913f;
+  padding: 3px 0;
+}
+.cx1-cells {
+  display: flex;
+  border-top: 1px solid rgba(167, 127, 51, 0.4);
+  border-bottom: 1px solid rgba(167, 127, 51, 0.4);
+}
+.cx1-cell {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 2px 10px;
+}
+.cx1-cell.is-next {
+  background: rgba(201, 160, 78, 0.16);
+}
+.cx1-cell .cx1-cell-name {
+  font: 600 13px var(--mh-plex);
+  color: #5b4630;
+}
+.cx1-cell.is-next .cx1-cell-name {
+  font-weight: 700;
+}
+.cx1-cell .cx1-cell-time {
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 21px;
+  color: #13306b;
+}
+
+/* ---- «اسأل» in its double frame */
+.cx1-ask {
+  position: relative;
+  margin: 34px 26px 0;
+  padding: 20px 22px;
+  border: 1px solid rgba(167, 127, 51, 0.6);
+  outline: 1px solid rgba(167, 127, 51, 0.35);
+  outline-offset: 4px;
+  border-radius: 4px;
+  background: rgba(255, 250, 236, 0.45);
+}
+.cx1-ask.is-dormant {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+}
+.cx1-ask .ask-card {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.cx1-ask .ask-card::before,
+.cx1-ask .ask-card::after {
+  display: none;
+}
+.cx1-ask .ask-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin: 0;
+}
+.cx1-ask .ask-label {
+  margin: 0;
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 17px;
+  color: #8a5a1c;
+}
+.cx1-ask .ask-label svg {
+  display: none;
+}
+.cx1-ask .ask-note {
+  font: 400 12.5px var(--mh-plex);
+  color: #6b5636;
+}
+.cx1-ask textarea {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin: 10px 0 16px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  font-family: var(--mh-amiri);
+  font-size: 27px;
+  line-height: 1.35;
+  color: #2a1e14;
+  resize: none;
+}
+.cx1-ask textarea::placeholder {
+  color: #2a1e14;
+  opacity: 1;
+}
+.cx1-ask .ask-foot {
+  display: block;
+}
+.cx1-ask .ask-dots {
+  display: none;
+}
+.cx1-ask .ask-actions {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+.cx1-ask .voice-toggle,
+.cx1-ask .voice-mic > button {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(167, 127, 51, 0.7);
+  background: transparent;
+  color: #13306b;
+}
+.cx1-ask .ask-now.send {
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid #13306b;
+  background: #13306b;
+  color: #f4ead2;
+  font: 600 15px var(--mh-plex);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ---- «يومك»: the tiles as lapis shamsas (72 px, the gold-lapis-gold ring, the 46 px paper heart) */
+.cx1-tiles {
+  padding: 28px 22px 0;
+}
+.mh-page .cx1-tiles .sc-shortcuts.is-ringed .sc-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 6px;
+}
+.mh-page .cx1-tiles .sc-head h2 {
+  margin: 0;
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 38px;
+  color: #13306b;
+}
+.mh-page .cx1-tiles .sc-shortcuts.is-ringed .sc-arrange {
+  min-height: 40px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(167, 127, 51, 0.7);
+  background: transparent;
+  color: #13306b;
+  font: 600 15px var(--mh-plex);
+}
+.mh-page .cx1-tiles .sc-grid {
+  row-gap: 20px;
+  margin-top: 20px;
+}
+.mh-page .cx1-tiles .sc-shortcuts.is-ringed .sc-tile {
+  gap: 8px;
+  padding: 0;
+}
+.mh-page .cx1-tiles .wc-ring {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #16295a url('/art/sky-lapis.png') center / cover;
+  box-shadow:
+    inset 0 0 0 2px #b8913f,
+    inset 0 0 0 5px #16295a,
+    inset 0 0 0 6px #e2c27c;
+}
+.mh-page .cx1-tiles .wc-ring-art {
+  display: none;
+}
+.mh-page .cx1-tiles .wc-ring-disc {
+  width: 46px;
+  height: 46px;
+  margin: -23px 0 0 -23px;
+  background: #f3e9d0;
+  box-shadow: none;
+  color: #13306b;
+}
+.mh-page .cx1-tiles .wc-ring-disc svg {
+  width: 22px;
+  height: 22px;
+}
+.mh-page .cx1-tiles .sc-label {
+  font: 600 14px var(--mh-plex);
+  line-height: 1.3;
+  color: #2a1e14;
+  overflow-wrap: anywhere;
+}
+
+/* ---- the Name in its lapis arch panel */
+.cx1-name {
+  padding: 0 26px;
+}
+.cx1-panel {
+  position: relative;
+  overflow: hidden;
+  padding: 34px 12px 22px;
+  border-radius: 200px 200px 6px 6px;
+  background: #16295a url('/art/sky-lapis.png') center / cover;
+  box-shadow:
+    inset 0 0 0 1.5px #b8913f,
+    inset 0 0 0 6px #16295a,
+    inset 0 0 0 7px rgba(226, 194, 124, 0.7);
+}
+.cx1-panel-stars {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.cx1-panel-in {
+  position: relative;
+}
+
+/* ---- the day's cards under their rubric and double rule */
+.mh-page .cx1-card {
+  padding: 0 34px;
+}
+.mh-page .cx1-card > .yd-frame {
+  margin: 0;
+}
+.cx1-foot .mh-orn-band {
+  margin-top: 46px;
+}
+.cx1-foot .mh-rosette {
+  display: none;
+}
+
+/* ---- the text-in-frame rule for the rubrics (fit.ts: 85 %, then wrap) */
+.cx-rub .mh-fit {
+  font-size: calc(17px * var(--fit, 1));
+}
+/* the board's band under the question box, and no mushaf margin rules on this folio */
+.mh-orn-band.is-codex1 {
+  margin-top: 40px;
+}
+.mh-page[data-hero='codex1-hero']::before,
+.mh-page[data-hero='codex1-hero']::after {
+  display: none;
+}
+.cx1-cells .cx1-cell + .cx1-cell {
+  border-left: 0;
+}
+.cx1-cells .cx1-cell.is-next {
+  background: rgba(201, 160, 78, 0.16);
+}
