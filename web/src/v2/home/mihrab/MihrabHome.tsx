@@ -227,11 +227,34 @@ export function AskFrame({ children, dormant, onAsk }: { children: ReactNode; do
   )
 }
 
+/** A section round one card of «يومك»: hidden while the card draws nothing (no network yet, out of season), so no
+ *  empty band or niche stands on the page. (Measured, not :has(), which WebView 74 and Safari 15 lack.) */
+function Framed({ className, testId, cardSkin, children }: { className: string; testId: string; cardSkin?: string; children: ReactNode }) {
+  const ref = useRef<HTMLElement>(null)
+  useLayoutEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const check = () => {
+      const f = el.querySelector('.yd-frame')
+      el.hidden = !!f && f.childElementCount === 0
+    }
+    check()
+    const mo = typeof MutationObserver === 'function' ? new MutationObserver(check) : null
+    mo?.observe(el, { childList: true, subtree: true })
+    return () => mo?.disconnect()
+  }, [])
+  return (
+    <section ref={ref} className={className} data-testid={testId} data-card-skin={cardSkin}>
+      {children}
+    </section>
+  )
+}
+
 /** The Name's niche (§2.7): the lobed arch with night inside and the shamsa, round the Name card as «يومك» draws it. */
 function Niche({ children }: { children: ReactNode }) {
   const id = 'mh-niche'
   return (
-    <section className="mh-niche" data-testid="mihrab-name">
+    <Framed className="mh-niche" testId="mihrab-name">
       <svg className="mh-niche-svg" viewBox="0 0 390 401" preserveAspectRatio="none" aria-hidden="true" focusable="false">
         <defs>
           <LapisPattern id={`${id}l`} w={390} h={380} />
@@ -255,7 +278,7 @@ function Niche({ children }: { children: ReactNode }) {
         <path d={GEO.check.nicheCusped.replace(/ Z$/, '')} fill="none" stroke={G} strokeWidth="1.8" />
       </svg>
       <div className="mh-niche-in">{children}</div>
-    </section>
+    </Framed>
   )
 }
 
@@ -297,10 +320,10 @@ function useYourDaySkin(lang: string, def: LookDef): YourDaySkin | null {
         if (id === 'name') return name === 'name-niche' ? <Niche>{card}</Niche> : card
         if (cards !== 'cards-surah') return card
         return (
-          <section className="mh-sec mh-card" data-card-skin={id} data-testid={`mihrab-card-${id}`}>
+          <Framed className="mh-sec mh-card" cardSkin={id} testId={`mihrab-card-${id}`}>
             <TitleBand title={cardName(id as CardId, lang as never)} />
             {card}
-          </section>
+          </Framed>
         )
       },
     }

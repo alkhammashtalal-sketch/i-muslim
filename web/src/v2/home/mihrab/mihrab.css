@@ -962,11 +962,6 @@
   margin: 18px 18px 0;
 }
 
-/* ---- a section whose card draws nothing (no network yet, out of season): no empty band or niche */
-.mh-card:not(:has(.yd-frame > *)),
-.mh-niche:not(:has(.yd-frame > *)) {
-  display: none;
-}
 .mh-page .mh-card > .yd-frame {
   margin: 14px 24px 0;
 }
