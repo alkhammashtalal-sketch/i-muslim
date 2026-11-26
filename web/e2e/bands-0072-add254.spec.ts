@@ -12,7 +12,9 @@ import { expect, test, type Page } from '@playwright/test'
 // On the iPad, Talal's decision 4 (26 November 23:03: «شريط الزخرفة في الآيباد من حافة الشاشة للحافة والمحتوى في
 // العمود»; components/bleed.ts): every band runs from the screen's left edge to its right edge on whole motifs, the
 // content stays in the column. Checked at 768, 820 and 1024 upright and 1024, 1180 and 1366 lying, in every look's
-// bands (the default's band with the golden Kaaba, the Codex and Sky looks' bands, «السماء»'s) and the sheets'.
+// bands (the default's band with the golden Kaaba, the Codex and Sky looks' bands, «السماء»'s). Where the side panel
+// shows (1000 px and wider) the band stops at the panel's inner edge and never crosses its text (the coordinator's
+// follow-up, 27 November). The sheets keep their form (a centred card on the iPad, add252), their band its width.
 //   npm run build:native, then vite preview; BASE_URL=http://127.0.0.1:<port> npx playwright test e2e/bands-0072-add254.spec.ts --project mobile
 test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 test.skip(({ isMobile }) => !isMobile, 'the mobile project (the iPad widths set their own viewport)')
@@ -61,6 +63,22 @@ async function contentBox(page: Page) {
     }
   })
 }
+/** Where a band on the home runs: the screen's two edges, but on the side panel's side its inner edge, where it shows. */
+async function bandSpan(page: Page) {
+  return page.evaluate(() => {
+    const vw = document.documentElement.clientWidth
+    const col = document.querySelector<HTMLElement>('.shell > .column')!.getBoundingClientRect()
+    const aside = document.querySelector<HTMLElement>('.shell > .aside')
+    const p = aside && getComputedStyle(aside).display !== 'none' ? aside.getBoundingClientRect() : null
+    let left = 0
+    let right = vw
+    if (p && p.width > 0) {
+      if (p.left >= col.right) right = p.left
+      else if (p.right <= col.left) left = p.right
+    }
+    return { left, right, panel: p ? { left: p.left, right: p.right } : null }
+  })
+}
 async function expectContentInColumn(page: Page, w: number) {
   const b = await contentBox(page)
   // the column: 480 px on the iPad, the screen on a phone; the content in it, inside the scroll's 10 px sides
@@ -96,9 +114,12 @@ for (const [w, h] of WIDTHS) for (const lang of w < IPAD ? ['ar'] : ['ar', 'en']
       }
     })
     expect(r.img).toContain('band.webp')
-    // the screen's edges, on a phone (the column) and on the iPad (decision 4: the band past the column, which stays)
-    expect(r.left).toBeCloseTo(0, 0)
-    expect(r.right).toBeCloseTo(w, 0)
+    // the screen's edges, on a phone (the column) and on the iPad (decision 4: the band past the column, which stays);
+    // beside the side panel, its inner edge
+    const span = await bandSpan(page)
+    if (w >= 1000) expect(span.panel).not.toBeNull()
+    expect(Math.abs(r.left - span.left)).toBeLessThan(1)
+    expect(Math.abs(r.right - span.right)).toBeLessThan(1)
     expect(r.sw).toBeLessThanOrEqual(r.vw)
     await expectContentInColumn(page, w)
     // whole half tiles from the left edge: the file at the band's height, uniformly (no stretch)
@@ -134,19 +155,14 @@ for (const [w, h] of WIDTHS) for (const lang of w < IPAD ? ['ar'] : ['ar', 'en']
       const rect = t.querySelector('rect[fill^="url(#o"]')!
       return { sheet: { left: s.left, right: s.right, top: s.top }, band: { left: b.left, right: b.right, top: b.top, width: b.width }, p, fillW: Number(rect.getAttribute('width')), border: parseFloat(getComputedStyle(d).borderLeftWidth), vw: innerWidth }
     })
-    // the sheet: the screen's width, on a phone and on the iPad (decision 4); the band its whole inner width, so the
-    // screen's on the iPad, where the sheet has no side edges
-    expect(r.sheet.left).toBeCloseTo(0, 0)
-    expect(r.sheet.right).toBeCloseTo(w, 0)
+    // the sheet: the screen's width on a phone, the page's column on the iPad (its own centred card: the sheets keep
+    // their form, add252); the band its whole inner width
+    if (w < IPAD) {
+      expect(r.sheet.left).toBeCloseTo(0, 0)
+      expect(r.sheet.right).toBeCloseTo(w, 0)
+    } else expect(Math.abs(r.sheet.right - r.sheet.left - 480)).toBeLessThan(1)
     expect(Math.abs(r.band.left - (r.sheet.left + r.border))).toBeLessThan(1)
     expect(Math.abs(r.band.right - (r.sheet.right - r.border))).toBeLessThan(1)
-    if (w >= IPAD) {
-      expect(r.border).toBe(0)
-      // its content in the column's width at the screen's middle, where the sheet stood before
-      const body = await sheet.locator('.sheet-body').boundingBox()
-      expect(Math.abs(body!.x - (w - 480) / 2)).toBeLessThan(1)
-      expect(Math.abs(body!.width - 480)).toBeLessThan(1)
-    }
     // whole vine tiles (42 wide) across the band's width
     const m = /scale\(([\d.]+)\)/.exec(r.p)!
     const scale = Number(m[1])
@@ -186,10 +202,13 @@ for (const [w, h] of WIDTHS.filter(([w]) => w >= IPAD))
             }),
         )
         expect(bands.length).toBeGreaterThan(0)
+        const span = await bandSpan(page)
+        if (w >= 1000) expect(span.panel).not.toBeNull()
         for (const b of bands) {
           expect(b.img, b.cls).toContain('band.webp')
-          expect(b.left, b.cls).toBeCloseTo(0, 0)
-          expect(b.right, b.cls).toBeCloseTo(w, 0)
+          // the screen's edges; beside the side panel its inner edge (the band never crosses the panel's text)
+          expect(Math.abs(b.left - span.left), b.cls).toBeLessThan(1)
+          expect(Math.abs(b.right - span.right), b.cls).toBeLessThan(1)
           expect(b.pos, b.cls).toBe('0px 0px')
           expect(b.size, b.cls).toBe('auto 100%')
           const half = (b.h * FILE.w) / FILE.h / 2
