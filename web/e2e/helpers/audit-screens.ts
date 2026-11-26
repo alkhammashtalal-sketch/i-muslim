@@ -11,7 +11,7 @@ import { noTip } from './no-tip'
 export const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 
 export type Screen = { name: string; url: string; open?: (p: Page) => Promise<unknown> }
-const settings = (p: Page) => p.locator('header .v2-actions button[aria-haspopup="dialog"]').last().click()
+const settings = (p: Page) => p.locator('[data-testid=mihrab-settings], header .v2-actions button[aria-haspopup="dialog"]').filter({ visible: true }).last().click()
 export const SCREENS: Screen[] = [
   { name: 'home', url: '/' },
   { name: 'settings', url: '/', open: settings },
