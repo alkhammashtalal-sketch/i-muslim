@@ -4,6 +4,7 @@
 
 /* ---- the hero: the sky over the folio */
 .cx1-hero {
+  flex: none;
   position: relative;
   overflow: hidden;
   background: #27529a;

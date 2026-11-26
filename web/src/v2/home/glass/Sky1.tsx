@@ -24,6 +24,7 @@ import { KINDS, THEMES, labelsOf, pathOf, prayerU, sunOf, U0, U1, uOf, xy, type 
 import { sparklePts, type PrayerKey } from '../mihrab/geo'
 import GEO from '../mihrab/geometry.gen.json'
 import { clockOf, Colophon, Framed, type MihrabHeader } from '../mihrab/MihrabHome'
+import type { HeroInfo, LookChunk } from '../sections/parts'
 import './sky1.css'
 
 /** The hero's height at the board's 430 (the glass flow starts at 470). */
@@ -89,7 +90,7 @@ export type Sky1HeroData = {
 }
 
 /** The hero (board: the header at 46, the date block at 110 on the start side, the weather and the qibla on the end). */
-export function Sky1Hero({ d }: { d: Sky1HeroData }) {
+export function Sky1Hero({ d }: { d: HeroInfo }) {
   const btnRef = useRef<HTMLSpanElement>(null)
   useFit(btnRef, undefined, [d.lang])
   const h = d.header
@@ -286,3 +287,14 @@ export function Sky1Footer({ text }: { text: string }) {
     </div>
   )
 }
+
+/** The chunk's parts for the home (sections/parts.ts). */
+export const PARTS: LookChunk['PARTS'] = {
+  'sky-page': { kind: 'base', C: Sky1Backdrop },
+  'sky1-hero': { kind: 'hero', C: Sky1Hero, height: SKY1_HB, cls: 'g1-hero' },
+  'next-glass-arc': { kind: 'next', C: Sky1Next },
+  'ask-glass': { kind: 'ask', C: Sky1Ask, band: 'is-glass' },
+  'footer-glass': { kind: 'footer', C: Sky1Footer },
+}
+export const BODY = ['tiles-glass', 'name-lapis', 'cards-glass'] as const
+export const bodySkin = sky1Skin

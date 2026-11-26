@@ -7,7 +7,6 @@
   margin: 0 -10px;
   padding-bottom: 8px;
   color: #1d2433;
-  overflow: hidden;
 }
 .g1-backdrop {
   position: absolute;
@@ -72,6 +71,7 @@
 /* ---- the hero */
 .g1-hero {
   position: relative;
+  flex: none;
 }
 .g1-hero-in {
   position: absolute;

@@ -21,6 +21,7 @@ import { useFit } from '../mihrab/fit'
 import { KINDS, type Times } from '../mihrab/sunpath'
 import type { PrayerKey } from '../mihrab/geo'
 import { clockOf, Colophon, Framed, type MihrabHeader } from '../mihrab/MihrabHome'
+import type { HeroInfo, LookChunk } from '../sections/parts'
 import GEO from './codex1.gen.json'
 import './codex.css'
 
@@ -53,11 +54,11 @@ export type CodexHeroData = {
 }
 
 /** The hero (board: .sky 520 high, the header at 46, the date at 104, the folio's notch at 430, the medal at 420). */
-export function Codex1Hero({ d }: { d: CodexHeroData }) {
+export function Codex1Hero({ d }: { d: HeroInfo }) {
   const btnRef = useRef<HTMLSpanElement>(null)
   useFit(btnRef, undefined, [d.lang])
   const h = d.header
-  const g = [d.gDate, d.weather].filter(Boolean).join(' ✦ ')
+  const g = [d.gDate, d.weather && d.temp ? `${d.weather} ${d.temp}` : d.weather].filter(Boolean).join(' ✦ ')
   return (
     <div className="cx1-hero-in" data-testid="codex1-hero">
       <div className="cx1-sky" aria-hidden="true">
@@ -236,3 +237,13 @@ export function Codex1Footer({ text }: { text: string }) {
     </div>
   )
 }
+
+/** The chunk's parts for the home (sections/parts.ts). */
+export const PARTS: LookChunk['PARTS'] = {
+  'codex1-hero': { kind: 'hero', C: Codex1Hero, height: CODEX1_HB, cls: 'cx1-hero' },
+  'next-gilded': { kind: 'next', C: Codex1Next },
+  'ask-codex1': { kind: 'ask', C: Codex1Ask, band: 'is-codex1' },
+  'footer-codex': { kind: 'footer', C: Codex1Footer },
+}
+export const BODY = ['tiles-shamsa', 'name-panel', 'cards-codex1'] as const
+export const bodySkin = codex1Skin
