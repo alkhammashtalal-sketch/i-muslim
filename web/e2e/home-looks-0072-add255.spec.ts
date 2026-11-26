@@ -176,6 +176,9 @@ test.describe('«مظهر يومك»: the mihrab’s shape and the header’s or
 
 // ---- 4. text in its frame, 32 languages, every new skin
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'fa', 'ru', 'zh', 'sw', 'ha', 'de', 'ps', 'uz', 'bs', 'so', 'am', 'yo', 'tl', 'ta', 'ml', 'ku', 'th', 'vi', 'ja', 'pt', 'it', 'az']
+// the other served interfaces (stage E): ko from web/src/anylang/ready-ui, the six static packs of shared/static-ui.json
+const EXTRA = ['ko', 'om', 'lg', 'ln', 'rn', 'ak', 'ff']
+LANGS.push(...EXTRA)
 const TIF_OUT = process.env.TIF_OUT ?? path.resolve('../relay/w1/0072-review-queue/final-1.3.1/text-in-frame-C.md')
 type Row = { lang: string; width: number; look: string; checked: number; bad: string[] }
 const rows: Row[] = []
@@ -240,7 +243,7 @@ test.describe('text in its frame (§5), 32 languages, every new skin', () => {
       '',
       `Run ${new Date().toISOString()} by web/e2e/home-looks-0072-add255.spec.ts on every new look and variant of §3 (the mihrab's iwan and decorated frame, the header like the icon and the manuscript crown, the gilded manuscript 1–3, the open sky 1–3), so every new skin: the heroes' headers and dates, the cartouches, the next prayer's cards, cells and strips, the qibla lines, the occasion pills, the ask frames and bars and the chip, the tiles. Each text's box is checked inside its frame's box (1 px tolerance); a text is never clipped or ellipsised.`,
       '',
-      `**${ok} of ${runs.size} runs clean** (32 languages × 375 and 430 px; each run is the ten looks and variants).`,
+      `**${ok} of ${runs.size} runs clean** (${LANGS.length} languages × 375 and 430 px; each run is the ten looks and variants).`,
       '',
       '| language | width | look | boxes checked | outside their frame |',
       '|---|---|---|---|---|',

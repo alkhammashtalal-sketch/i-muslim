@@ -348,6 +348,9 @@ test.describe('the five sky states', () => {
 
 // ---- 4. the text-in-frame rule in all 32 languages
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'fa', 'ru', 'zh', 'sw', 'ha', 'de', 'ps', 'uz', 'bs', 'so', 'am', 'yo', 'tl', 'ta', 'ml', 'ku', 'th', 'vi', 'ja', 'pt', 'it', 'az']
+// the other served interfaces (stage E): ko from web/src/anylang/ready-ui, the six static packs of shared/static-ui.json
+const EXTRA = ['ko', 'om', 'lg', 'ln', 'rn', 'ak', 'ff']
+LANGS.push(...EXTRA)
 const TIF_OUT = process.env.TIF_OUT ?? path.resolve('../relay/w1/0072-review-queue/final-1.3.1/text-in-frame-A.md') // a worktree: give TIF_OUT
 type Row = { lang: string; width: number; checked: number; bad: string[] }
 const rows: Row[] = []
@@ -395,7 +398,7 @@ test.describe('text in its frame (§5), 32 languages', () => {
       '',
       `Run ${new Date().toISOString()} by web/e2e/home-mihrab-0072-add255.spec.ts on the default look «السماء في المحراب» (every new skin: the hero's header, the bands' cartouches, the next prayer and its five cells, the Kaaba's line, the occasion pill, the ask frame and its chip, the lapis-star tiles). Each text's box is checked inside its frame's box (1 px tolerance); a text is never clipped or ellipsised.`,
       '',
-      `**${ok} of ${rows.length} runs clean** (32 languages × 375 and 430 px).`,
+      `**${ok} of ${rows.length} runs clean** (${LANGS.length} languages × 375 and 430 px).`,
       '',
       '| language | width | boxes checked | outside their frame |',
       '|---|---|---|---|',

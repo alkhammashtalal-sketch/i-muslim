@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { DEFAULTS, DESIGN_KEYS, OPTIONS, STEPS, choose, defOf, designOf, draftOf, fits, optionsOf, rebase, startOf } from '../../web/src/v2/home/builder/model'
 import { builderText, BUILDER_KEYS, fillB } from '../../web/src/v2/home/builder/strings'
+import SO_PACK from '../../web/src/i18n/packs/so.json'
+import { registerPack } from '../../web/src/i18n/pack-core'
 import { LOOKS, skinOf } from '../../web/src/v2/home/sections/registry'
 import { toStored } from '../../web/src/settings'
 
@@ -107,10 +109,13 @@ describe('what is kept (add256 §5)', () => {
 })
 
 describe('the lines (add256 §6)', () => {
-  it('Arabic and English only in this stage; the others read English until stage E', () => {
+  it('Arabic and English by hand, the eight and the 22 packs translated (so yo ha am ku ps ml by Opus, stage E2)', () => {
     expect(builderText('ar').title).toBe('صمّم صفحتك')
     expect(builderText('ar').readyTitle).toBe('صفحتك جاهزة')
-    expect(builderText('ur')).toEqual(builderText('en'))
+    expect(builderText('ur').title).not.toBe(builderText('en').title)
+    // a later language's lines live in its pack (web/src/i18n/packs/so.json), registered as the app does on choosing it
+    registerPack('so', SO_PACK as never)
+    expect(builderText('so').title).not.toBe(builderText('en').title)
     expect(BUILDER_KEYS.length).toBe(45)
     expect(fillB(builderText('ar').optionAria, { name: 'س', state: 'محدد', n: '٣', total: '٧' })).toBe('س، محدد، الخطوة ٣ من ٧')
   })

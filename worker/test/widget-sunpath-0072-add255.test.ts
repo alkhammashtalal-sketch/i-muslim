@@ -146,13 +146,17 @@ describe('the widget «مسار الشمس» (§4)', () => {
     expect(src).toContain('SunPath.entries(now: now.ms, until: day.end + 6 * 3_600_000, prayers: prayers)')
     expect(src).toContain('policy: .after(Date(ms: day.end + 1000))')
   })
-  it('the gallery name and description: keys in the String Catalog, Arabic and English', () => {
+  it('the gallery name and description: keys in the String Catalog, Arabic and English by hand, every locale of the catalog translated (stage E)', () => {
     const cat = JSON.parse(read(`${W}/Localizable.xcstrings`)) as { strings: Record<string, { localizations: Record<string, { stringUnit: { value: string } }> }> }
     expect(src).toContain('.configurationDisplayName(Text("widget.sunpath.name"))')
     expect(src).toContain('.description(Text("widget.sunpath.desc"))')
     expect(cat.strings['widget.sunpath.name'].localizations.ar.stringUnit.value).toBe('مسار الشمس')
     expect(cat.strings['widget.sunpath.name'].localizations.en.stringUnit.value).toBe('Sun path')
-    expect(Object.keys(cat.strings['widget.sunpath.desc'].localizations).sort()).toEqual(['ar', 'en'])
+    // every locale the catalog carries for its other widgets has both lines, none left in English
+    const locs = (k: string) => Object.keys(cat.strings[k].localizations).sort()
+    expect(locs('widget.sunpath.desc')).toEqual(locs('widget.sunpath.name'))
+    expect(locs('widget.sunpath.name')).toEqual(locs(Object.keys(cat.strings).find((k) => k.startsWith('widget.') && !k.startsWith('widget.sunpath'))!))
+    for (const l of locs('widget.sunpath.name')) if (l !== 'en') expect(cat.strings['widget.sunpath.name'].localizations[l].stringUnit.value, l).not.toBe('Sun path')
   })
 })
 

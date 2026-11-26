@@ -15,19 +15,45 @@ export function fitOf(natural: number, room: number, min = FIT_MIN): { scale: nu
   return { scale, wrap: natural * scale > room + 0.5 }
 }
 
+/** The room from a text's start edge to the far inner edge of the box `frame` (a selector of one of its ancestors): for a
+ *  text that may run past its own narrow column to its card's edge, as the next prayer's name beside the Kaaba does
+ *  in «السماء الممتدّة ١–٣» (ak «Maghrib (anwummerɛ)», stage E). Either reading direction. */
+export function roomTo(el: HTMLElement, frame: string): number {
+  const f = el.parentElement?.closest(frame)
+  if (!f) return el.parentElement?.clientWidth ?? 0
+  const a = f.getBoundingClientRect()
+  const e = el.getBoundingClientRect()
+  const cs = getComputedStyle(f)
+  return getComputedStyle(el).direction === 'rtl' ? e.right - a.left - parseFloat(cs.paddingLeft) : a.right - parseFloat(cs.paddingRight) - e.left
+}
+
 /** Keeps the element's text inside its room: sets --fit (the font scale) and data-wrap on it. The element's CSS writes
  *  `font-size: calc(<size> * var(--fit, 1))` and, with [data-wrap], `white-space: normal`. `room`: the width it may
- *  take (by default its parent's content box). Measured again when either changes size and when the fonts arrive. */
-export function useFit(ref: RefObject<HTMLElement | null>, room?: () => number, deps: unknown[] = []) {
+ *  take (by default its parent's content box). Measured again when either changes size and when the fonts arrive.
+ *  `words`: a text that already wraps between its words on the board (Sky 2's next prayer and its time): only its
+ *  longest word must fit, so it shrinks by that word, keeps its lines, and takes its whole room. */
+export function useFit(ref: RefObject<HTMLElement | null>, room?: () => number, deps: unknown[] = [], words = false) {
   useLayoutEffect(() => {
     const el = ref.current
     if (!el) return
     const measure = () => {
       el.style.removeProperty('--fit')
+      el.style.removeProperty('width')
       delete el.dataset.wrap
       const parent = el.parentElement
       const cs = parent ? getComputedStyle(parent) : null
       const avail = room ? room() : parent ? parent.clientWidth - parseFloat(cs!.paddingLeft) - parseFloat(cs!.paddingRight) : 0
+      if (words) {
+        // its longest word: the text at its narrowest
+        el.style.whiteSpace = 'normal'
+        el.style.width = 'min-content'
+        const longest = el.scrollWidth
+        const { scale, wrap } = fitOf(longest, avail)
+        if (scale < 1) el.style.setProperty('--fit', String(scale))
+        if (wrap) el.dataset.wrap = ''
+        el.style.width = `${Math.floor(avail)}px`
+        return
+      }
       // the natural width: the text on one line
       const prev = el.style.whiteSpace
       el.style.whiteSpace = 'nowrap'
@@ -36,6 +62,8 @@ export function useFit(ref: RefObject<HTMLElement | null>, room?: () => number, 
       const { scale, wrap } = fitOf(natural, avail)
       if (scale < 1) el.style.setProperty('--fit', String(scale))
       if (wrap) el.dataset.wrap = ''
+      // a text given its own room (wider than its parent's box) wraps at that room, not at the parent's
+      if (wrap && room) el.style.width = `${Math.floor(avail)}px`
     }
     measure()
     const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(() => requestAnimationFrame(measure)) : null

@@ -13,7 +13,7 @@ import { openToday } from '../../daily/Screen'
 import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
 import { cardName } from '../yourday/names'
-import { useFit } from '../mihrab/fit'
+import { roomTo, useFit } from '../mihrab/fit'
 import { KINDS, type SkyKey } from '../mihrab/sunpath'
 import type { PrayerKey } from '../mihrab/geo'
 import { clockOf, Glyph } from '../mihrab/MihrabHome'
@@ -21,9 +21,10 @@ import type { HeroInfo, LookChunk, NextProps } from '../sections/parts'
 import { ARC_HB, ArcBackdrop, ArcHero } from './arc'
 import './sky3.css'
 
-function Fit({ className, children }: { className: string; children: ReactNode }) {
+function Fit({ className, children, room }: { className: string; children: ReactNode; room?: string }) {
   const r = useRef<HTMLSpanElement>(null)
-  useFit(r, undefined, [children])
+  // room: a selector of the card whose far edge the text may run to (fit.ts roomTo)
+  useFit(r, room ? () => (r.current ? roomTo(r.current, room) : 0) : undefined, [children])
   return (
     <span ref={r} className={`${className} mh-fit`}>
       {children}
@@ -71,7 +72,11 @@ export function Sky3Next({ lang, times, now, onCity, kaaba, kaabaLabel, occasion
               <Fit className="g3-lbl-t">{title}</Fit>
             </span>
             <span className="g3-next-row">
-              <span className="g3-next-name mh-next-name">{tt.prayers[next]}</span> <span className="g3-next-in mh-next-in">{when}</span>
+              <span className="g3-next-name mh-next-name">
+                <Fit className="g3-next-name-t" room=".g3-next-top">
+                  {tt.prayers[next]}
+                </Fit>
+              </span> <span className="g3-next-in mh-next-in">{when}</span>
             </span>
             {sunan && <span className="g3-sunan">{sunan.text}</span>}
           </a>

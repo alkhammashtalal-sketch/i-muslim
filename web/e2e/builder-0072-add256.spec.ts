@@ -304,6 +304,9 @@ test('memory stays flat across 50 option changes', async ({ page }) => {
 
 // ---- text in its frame, 32 languages × 375 and 430, every builder screen
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'fa', 'ru', 'zh', 'sw', 'ha', 'de', 'ps', 'uz', 'bs', 'so', 'am', 'yo', 'tl', 'ta', 'ml', 'ku', 'th', 'vi', 'ja', 'pt', 'it', 'az']
+// the other served interfaces (stage E): ko from web/src/anylang/ready-ui, the six static packs of shared/static-ui.json
+const EXTRA = ['ko', 'om', 'lg', 'ln', 'rn', 'ak', 'ff']
+LANGS.push(...EXTRA)
 const TIF_OUT = process.env.TIF_OUT ?? path.resolve(process.cwd(), '../../../../relay/w1/0072-review-queue/final-1.3.1/text-in-frame-D.md')
 /** Every text box of the builder inside its frame (its parent box, or the screen). */
 const overflowOf = (page: Page) =>

@@ -19,6 +19,8 @@
   text-decoration: none;
 }
 .g2-next .g2-next-name {
+  /* as wide as its text, which may run to the card's edge (fit.ts roomTo, add255 §5) */
+  align-self: flex-start;
   font-family: var(--mh-amiri);
   font-weight: 700;
   font-size: 38px;

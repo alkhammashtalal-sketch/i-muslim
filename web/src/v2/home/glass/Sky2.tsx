@@ -11,7 +11,7 @@ import { openToday } from '../../daily/Screen'
 import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
 import { cardName } from '../yourday/names'
-import { useFit } from '../mihrab/fit'
+import { roomTo, useFit } from '../mihrab/fit'
 import { KINDS } from '../mihrab/sunpath'
 import type { PrayerKey } from '../mihrab/geo'
 import { clockOf } from '../mihrab/MihrabHome'
@@ -20,9 +20,10 @@ import { ARC_HB, ArcBackdrop, ArcHero } from './arc'
 import type { SkyKey } from '../mihrab/sunpath'
 import './sky2.css'
 
-function Fit({ className, children }: { className: string; children: ReactNode }) {
+function Fit({ className, children, room, words }: { className: string; children: ReactNode; room?: string; words?: boolean }) {
   const r = useRef<HTMLSpanElement>(null)
-  useFit(r, undefined, [children])
+  // room: a selector of the card whose far edge the text may run to (fit.ts roomTo)
+  useFit(r, room ? () => (r.current ? roomTo(r.current, room) : 0) : undefined, [children], words)
   return (
     <span ref={r} className={`${className} mh-fit`}>
       {children}
@@ -88,7 +89,9 @@ export function Sky2Next({ lang, times, now, onCity, kaaba, kaabaLabel, occasion
             <Fit className="g2-lbl-t">{title}</Fit>
           </span>
           <span className="g2-next-name mh-next-name">
-            {tt.prayers[next]} {clockOf(times[next], lang, place.timeZone)}
+            <Fit className="g2-next-name-t" room=".g2-next" words>
+              {tt.prayers[next]} {clockOf(times[next], lang, place.timeZone)}
+            </Fit>
           </span>
           {sunan && <span className="g2-sunan">{sunan.text}</span>}
         </a>
