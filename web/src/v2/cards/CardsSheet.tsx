@@ -17,6 +17,7 @@
 // is shown with that line and not taken; the set is drawn in the first design that holds it.
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type MutableRefObject, type ReactNode, type RefObject } from 'react'
 import { useDrag } from '@use-gesture/react'
+import { lockAcross, releaseTo } from '../../paging/drag'
 import { withPageFaces } from './page-face'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
@@ -1116,53 +1117,25 @@ function FanStage(props: FanProps) {
       cancelAnimationFrame(frame.current)
       // let go: the finger's speed carries the fan on (cards a millisecond, by the reading's direction), then the nearest card
       const v = canceled ? 0 : (-side * vx * dx) / FAN.step
-      let to = Math.round(p + v * FAN_MOTION.fling)
-      const from = drag.current.from
-      if (to === from && Math.abs(vx) > FAN_MOTION.flick && Math.abs(p - from) > 0.1) to = from + Math.sign(p - from)
-      settle(Math.max(0, Math.min(n - 1, to)))
+      settle(Math.max(0, Math.min(n - 1, releaseTo(p, drag.current.from, v, Math.abs(vx)))))
     },
     { axis: 'x', filterTaps: true, tapsThreshold: FAN.tap, pointer: { keys: false } },
   )
 
   // A move first across takes the touch (iOS scrolled the sheet under the fan with the same finger): the first move's
-  // direction decides; across, every move of that touch is the fan's alone. Down first: the sheet's scroll.
+  // direction decides; across, every move of that touch is the fan's alone (paging/drag.ts). Down first: the sheet's scroll.
   useEffect(() => {
     const el = fanRef.current
     if (!el) return
-    let sx = 0
-    let sy = 0
-    let lock: 'x' | 'y' | null = null
-    const start = (e: TouchEvent) => {
-      hands.down = true
-      lock = e.touches.length === 1 ? null : 'y'
-      sx = e.touches[0]?.clientX ?? 0
-      sy = e.touches[0]?.clientY ?? 0
-    }
-    const move = (e: TouchEvent) => {
-      const t = e.touches[0]
-      if (!t) return
-      if (lock == null) {
-        const ax = Math.abs(t.clientX - sx)
-        const ay = Math.abs(t.clientY - sy)
-        if (ax + ay < 2) return
-        lock = ax > ay ? 'x' : 'y'
-      }
-      if (lock === 'x' && e.cancelable) e.preventDefault()
-    }
-    const end = (e: TouchEvent) => {
-      if (e.touches.length) return
-      hands.down = false
-      handsBusy(FAN_MOTION.user + 200)
-    }
-    el.addEventListener('touchstart', start, { passive: true })
-    el.addEventListener('touchmove', move, { passive: false })
-    el.addEventListener('touchend', end, { passive: true })
-    el.addEventListener('touchcancel', end, { passive: true })
+    const off = lockAcross(el, {
+      down: () => (hands.down = true),
+      up: () => {
+        hands.down = false
+        handsBusy(FAN_MOTION.user + 200)
+      },
+    })
     return () => {
-      el.removeEventListener('touchstart', start)
-      el.removeEventListener('touchmove', move)
-      el.removeEventListener('touchend', end)
-      el.removeEventListener('touchcancel', end)
+      off()
       hands.down = false
     }
   }, [fanRef])

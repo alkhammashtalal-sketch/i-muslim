@@ -1,12 +1,13 @@
 // «اسم من أسماء الله»: the name's own page (add-ons 0072-add1, 0072-add11 §1), at /today/name/<n> (1–96), or /today/name
 // for the day's entry: the luxury card (NameCard.tsx) open whole, the same design as the home's. Its footer holds
 // «شارك», the name in «القواعد المثلى» (its sheet on the one names page, sourced as there), «الاسم السابق / التالي» in
-// the daily order (round from the last to the first), also by a swipe either way (add-on 0072-add54), and «كل الأسماء». The page stays for the widgets and links.
+// the daily order (round from the last to the first), also by a swipe either way (add-on 0072-add54) that follows the finger (Talal's decision of 26 Nov 23:03,
+// paging/usePageTurn.ts), and «كل الأسماء». The page stays for the widgets and links.
 import { showNamePart } from '../../../native/widget-links'
 import { useEffect, useRef, useState, type MouseEvent } from 'react'
 import { useI18n } from '../../../i18n'
 import { navigate } from '../../../quran/route'
-import { useSwipe } from '../../../paging/useSwipe'
+import { usePageTurn } from '../../../paging/usePageTurn'
 import { Screen } from '../Screen'
 import { Failed, Loading } from '../ToolParts'
 import { getNameDay, getNameEntry, isNameShare, nameOfPath, namePath, NAMES_PATH, riyadhDate, type NameEntryDay } from './name-day-api'
@@ -64,28 +65,52 @@ export function NamePage() {
       alive = false
     }
   }, [asked, lang, content, key, retry])
-  const cur = got?.key === key ? got : null
+  // The page in sight: the one asked for once it has come; while a finger's turn waits for it, the one turned from (out
+  // of sight), so the new page comes in from the side and not after «جارٍ التحميل».
+  const held = useRef<Got | null>(null)
+  const ready = got?.key === key ? got : null
+  if (ready) held.current = ready
   // A widget's tap (add-on 0072-add247 §1.1, ?part=meaning): the part the widget showed comes into view, once drawn.
   const shownPart = useRef(false)
   useEffect(() => {
-    if (!cur || 'error' in cur || !cur.d || shownPart.current) return
+    if (!ready || 'error' in ready || !ready.d || shownPart.current) return
     shownPart.current = true
     requestAnimationFrame(() => showNamePart(location.search))
-  }, [cur])
-  // A swipe turns to the previous or the next name, as its buttons (add-on 0072-add54); not while the share sheet is open.
-  const shown = cur && !('error' in cur) ? cur.d : null
+  }, [ready])
+  // The finger turns to the previous or the next name, as its buttons (add-on 0072-add54; Talal 26 Nov 23:03: it follows
+  // the finger); not while the share sheet is open. In Arabic and Urdu the finger to the right brings the next name.
+  const last = held.current
+  const shown = last && !('error' in last) ? last.d : null
   const pageRef = useRef<HTMLDivElement>(null)
-  useSwipe(
-    pageRef,
-    (k) => {
+  const { turning } = usePageTurn(pageRef, {
+    page: ready && !('error' in ready) && ready.d ? ready.d.entry.n : null,
+    can: (k) => !sharing && !!(k > 0 ? shown?.next : shown?.prev),
+    turn: (k) => {
       const to = k > 0 ? shown?.next : shown?.prev
-      if (!to || sharing) return
+      if (!to) return
       navigate(namePath(to.n))
       window.scrollTo?.(0, 0)
       document.querySelector('.dt-main')?.scrollTo?.(0, 0)
     },
-    !!shown,
-  )
+    nextSide: () => (document.documentElement.dir === 'rtl' ? 1 : -1),
+    on: !!shown,
+  })
+  const cur = ready ?? (turning ? held.current : null)
+  // The names either side asked for ahead, once this one is drawn and the page is idle, so a turn finds them here.
+  useEffect(() => {
+    const d = ready && !('error' in ready) ? ready.d : null
+    if (!d) return
+    const ahead = () => {
+      for (const to of [d.next, d.prev]) if (to) void load(to.n, lang, content).catch(() => null)
+    }
+    const g = globalThis as { requestIdleCallback?: (f: () => void, o?: { timeout: number }) => number; cancelIdleCallback?: (h: number) => void }
+    if (g.requestIdleCallback && g.cancelIdleCallback) {
+      const h = g.requestIdleCallback(ahead, { timeout: 1500 })
+      return () => g.cancelIdleCallback!(h)
+    }
+    const h = window.setTimeout(ahead, 400)
+    return () => window.clearTimeout(h)
+  }, [ready, lang, content])
   return (
     <Screen title={s.title}>
       {!cur ? (
@@ -99,9 +124,11 @@ export function NamePage() {
           </a>
         </p>
       ) : (
-        <div className="nd-page" data-testid="name-page" data-n={cur.d.entry.n} ref={pageRef}>
-          <NameCard mode="page" day={cur.today} parts={cur.parts} data={{ ...cur.d, sunnah: cur.sunnah }} />
-          <NameShareSheet open={sharing} onClose={closeShare} entry={cur.d.entry} parts={cur.parts} day={cur.today} />
+        <div className="pg-view">
+          <div className="nd-page pg-turn" data-testid="name-page" data-n={cur.d.entry.n} ref={pageRef}>
+            <NameCard mode="page" day={cur.today} parts={cur.parts} data={{ ...cur.d, sunnah: cur.sunnah }} />
+            <NameShareSheet open={sharing} onClose={closeShare} entry={cur.d.entry} parts={cur.parts} day={cur.today} />
+          </div>
         </div>
       )}
     </Screen>

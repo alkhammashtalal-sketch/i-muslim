@@ -9,7 +9,10 @@
 //   GET /api/starter/:step/stories    StoriesResponse           worker/src/starter.ts (buildStories over the rows)
 // Every text is the row's as stored (no text is written here); a route the rows cannot answer gets the Worker's 404.
 // Without data/processed (GitHub's runners) workerRoutes routes nothing and the server under test answers, as before;
-// a spec that reads the rows itself skips there (HAVE_ROWS).
+// a spec that reads the rows itself skips there (HAVE_ROWS). PROCESSED_DIR names another folder of the rows (a worktree
+// has none of its own). A spec that tests a gesture and not the content may ask for `samples`: without the rows, the
+// routes answer from the repository's own test samples (data/samples, the same rows' format, 20 ayat and 19 hadiths),
+// and a route the samples cannot answer gets the Worker's 404, so such a spec runs with no server at all.
 import fs from 'node:fs'
 import path from 'node:path'
 import type { Page, Route } from '@playwright/test'
@@ -23,10 +26,13 @@ import counts from '../../../data/adhkar-counts.json' with { type: 'json' }
 import highlights from '../../../data/adhkar-highlights.json' with { type: 'json' }
 import starterFile from '../../../data/starter-stories.json' with { type: 'json' }
 
-const PROCESSED = path.resolve(import.meta.dirname, '../../../data/processed')
-const HADITH = path.join(PROCESSED, 'hadith.jsonl')
-const QURAN = path.join(PROCESSED, 'quran.jsonl')
-export const HAVE_ROWS = fs.existsSync(HADITH) && fs.existsSync(QURAN)
+const PROCESSED = process.env.PROCESSED_DIR || path.resolve(import.meta.dirname, '../../../data/processed')
+const SAMPLES = path.resolve(import.meta.dirname, '../../../data/samples')
+export const HAVE_ROWS = fs.existsSync(path.join(PROCESSED, 'hadith.jsonl')) && fs.existsSync(path.join(PROCESSED, 'quran.jsonl'))
+/** The rows answered from: data/processed, else (a spec that asked for them) data/samples. */
+let fromSamples = false
+const HADITH_ROWS = () => (fromSamples ? path.join(SAMPLES, 'hadith.sample.jsonl') : path.join(PROCESSED, 'hadith.jsonl'))
+const QURAN_ROWS = () => (fromSamples ? path.join(SAMPLES, 'quran.sample.jsonl') : path.join(PROCESSED, 'quran.jsonl'))
 
 type Row = Record<string, unknown>
 
@@ -35,7 +41,7 @@ let hadithBuf: Buffer | null = null
 let hadithAt: Map<string, [number, number]> | null = null
 function hadithIndex() {
   if (hadithAt) return hadithAt
-  hadithBuf = fs.readFileSync(HADITH)
+  hadithBuf = fs.readFileSync(HADITH_ROWS())
   hadithAt = new Map()
   let at = 0
   while (at < hadithBuf.length) {
@@ -74,7 +80,7 @@ export function hadithPair(id: string, lang = 'ar') {
 }
 
 let quran: Row[] | null = null
-const ayat = () => (quran ??= fs.readFileSync(QURAN, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l) as Row))
+const ayat = () => (quran ??= fs.readFileSync(QURAN_ROWS(), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l) as Row))
 const ayah = (s: number, a: number) => ayat().find((r) => Number(r.sura) === s && Number(r.aya) === a)
 const suraAyat = (n: number) => ayat().filter((r) => Number(r.sura) === n)
 const hasBasmala = (n: number) => n !== 1 && n !== 9
@@ -210,8 +216,11 @@ const notFound = (r: Route) => r.fulfill({ status: 404, json: { ok: false, error
 const send = (r: Route, body: unknown) => (body ? r.fulfill({ json: body }) : notFound(r))
 
 /** The routes on the page (each only where the spec has not routed it itself: a later page.route takes precedence). */
-export async function workerRoutes(page: Page, only: ('hadith' | 'passage' | 'sura' | 'adhkar' | 'starter')[] = ['hadith', 'passage', 'sura', 'adhkar', 'starter']) {
-  if (!HAVE_ROWS) return
+export async function workerRoutes(page: Page, only: ('hadith' | 'passage' | 'sura' | 'adhkar' | 'starter')[] = ['hadith', 'passage', 'sura', 'adhkar', 'starter'], o: { samples?: boolean } = {}) {
+  if (!HAVE_ROWS) {
+    if (!o.samples) return
+    fromSamples = true
+  }
   const want = new Set(only)
   if (want.has('hadith'))
     await page.route(/\/api\/hadith\/[^/?]+(\/(quiz|same-topic))?(\?|$)/, (r) => {

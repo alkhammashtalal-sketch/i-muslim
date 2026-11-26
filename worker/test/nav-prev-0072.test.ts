@@ -273,7 +273,8 @@ describe('the swipe, both ways', () => {
       expect(read(f), f).toContain("const unswipe = attachSwipe(app, (k) => {")
       expect(read(f), f).toMatch(/destroy\(\) \{\s+destroyed = true\s+unswipe\(\)/)
     }
-    expect(read('web/src/v2/daily/names/NamePage.tsx')).toContain('useSwipe(')
+    // the name's page turns both ways by the finger, following it since Talal's decision of 26 Nov 23:03 (usePageTurn)
+    expect(read('web/src/v2/daily/names/NamePage.tsx')).toContain('usePageTurn(pageRef, {')
     expect(read('web/src/v2/daily/mawaqif/Mawaqif.tsx')).toContain('onTouchEnd={onEnd}')
   })
 })

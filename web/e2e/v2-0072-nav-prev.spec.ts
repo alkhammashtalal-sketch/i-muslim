@@ -18,16 +18,23 @@ test.skip(({ isMobile }) => !isMobile, 'the swipe and the touch targets are the 
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
 const SHOTS = process.env.NAV_SHOTS ?? ''
 
-/** A swipe of `dx` px across `el` (a touch's start and end, as the finger makes them). */
+/** A swipe of `dx` px across `el`, as a finger makes it: real touches (CDP), a move a frame, the lift with the last
+ *  move. The name's page follows the finger since Talal's decision of 26 Nov 23:03 (paging/usePageTurn.ts), so a touch's
+ *  start and end alone, with no move between, no longer turn it. */
 async function swipe(el: Locator, dx: number) {
-  await el.evaluate((node, dx) => {
-    const r = node.getBoundingClientRect()
-    const x = r.left + r.width / 2
-    const y = r.top + Math.min(r.height / 2, 120)
-    const t = (cx: number) => new Touch({ identifier: 1, target: node, clientX: cx, clientY: y })
-    node.dispatchEvent(new TouchEvent('touchstart', { touches: [t(x)], changedTouches: [t(x)], bubbles: true }))
-    node.dispatchEvent(new TouchEvent('touchend', { touches: [], changedTouches: [t(x + dx)], bubbles: true }))
-  }, dx)
+  const page = el.page()
+  const b = (await el.boundingBox())!
+  const x = b.x + b.width / 2
+  const y = b.y + Math.min(b.height / 2, 120)
+  const cdp = await page.context().newCDPSession(page)
+  const t = (type: 'touchStart' | 'touchMove' | 'touchEnd', cx: number) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x: cx, y, id: 1 }] })
+  await t('touchStart', x)
+  for (let i = 1; i < 4; i++) {
+    await t('touchMove', x + (dx * i) / 4)
+    await page.evaluate(() => new Promise((ok) => requestAnimationFrame(() => ok(0))))
+  }
+  await Promise.all([t('touchMove', x + dx), t('touchEnd', x + dx)])
+  await cdp.detach()
 }
 
 /** The same swipe on the element `sel` finds at the moment of the touch: a lesson rebuilds its card when its texts
@@ -86,6 +93,8 @@ test.describe('the name’s page', () => {
       // the next by the finger moving right in Arabic, left in English; then back
       await swipe(page.locator('.nc-head').first(), rtl ? 120 : -120)
       await expect(page.getByTestId('name-page')).toHaveAttribute('data-n', '3')
+      // the new name in its place (it comes in from the side) before the next swipe
+      await expect.poll(() => page.getByTestId('name-page').evaluate((x) => getComputedStyle(x).transform)).toBe('none')
       await swipe(page.locator('.nc-head').first(), rtl ? -120 : 120)
       await expect(page.getByTestId('name-page')).toHaveAttribute('data-n', '2')
       // a downward move turns nothing
