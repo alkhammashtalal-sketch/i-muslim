@@ -22,7 +22,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   'home-1.3'?: { approval: string; date: string; relay: string[]; words: { date: string; words: string }[]; canvas: string; from: string; files: Record<string, string>; above: string }
   'merge32-1.3.1'?: { approval: string; approvedBy: string; date: string; reason: string; relay: string[]; from: string; files: Record<string, string>; above: string; note?: string }
   add254?: { approval: string; approvedBy: string; relay: string; date: string; words: string; from: string; files: Record<string, string>; above: string; note?: string }
-  add255?: { approval: string; approvedBy: string; relay: string; date: string; words: { date: string; words: string }[]; from: string; files: Record<string, string>; kept: string }
+  add255?: { approval: string; approvedBy: string; relay: string; date: string; words: { date: string; words: string }[]; from: string; files: Record<string, string>; kept: string; crescent?: { note: string; date: string; order: string; from: string; previous: Record<string, string>; changed: string } }
 }
 /** The references a later approval line took again: their hashes are that line's, not home-1.3's. */
 const LATER = new Set([...Object.keys(LOCK['merge32-1.3.1']?.files ?? {}), ...Object.keys(LOCK.add254?.files ?? {})])
@@ -132,6 +132,14 @@ describe('the first screens are locked to their approved references', () => {
     ])
     expect(Object.keys(a.files).sort()).toEqual(['today-mihrab-16promax-mobile-darwin.png', 'today-mihrab-se-mobile-darwin.png'])
     for (const [f, hash] of Object.entries(a.files)) expect(LOCK.files[f], f).toBe(hash)
+    // the crescent correction (Talal, 26 November 21:20): the two references taken again under this same entry
+    expect(a.crescent?.note).toBe('تصحيح الهلال، طلال 26 نوفمبر 21:20')
+    expect(a.crescent?.date).toBe('2026-11-26T21:20+03:00')
+    expect(a.crescent?.previous).toEqual({
+      'today-mihrab-16promax-mobile-darwin.png': '131234fe116738af188a3fd5cf1186044d7a9561fbf64aebacbc4257557a6f7c',
+      'today-mihrab-se-mobile-darwin.png': '208a4571dc51dae45a79963fe4717b5eeccd9e2d0007c54aec6ceee2d43d094f',
+    })
+    for (const f of Object.keys(a.files)) expect(a.files[f], f).not.toBe(a.crescent!.previous[f])
     // nothing before it changed
     for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
     for (const f of ['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add254!.files[f])
