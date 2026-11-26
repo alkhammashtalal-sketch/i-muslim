@@ -49,6 +49,17 @@ const Codex1Ask = lazy(() => codex().then((m) => ({ default: m.Codex1Ask })))
 const Codex1Footer = lazy(() => codex().then((m) => ({ default: m.Codex1Footer })))
 const CODEX1_HB = 540
 type CodexMod = typeof import('../codex/Codex1')
+// and of «السماء الممتدّة ١», in theirs (glass)
+const glass = () => import('../glass/Sky1')
+const Sky1Backdrop = lazy(() => glass().then((m) => ({ default: m.Sky1Backdrop })))
+const Sky1Hero = lazy(() => glass().then((m) => ({ default: m.Sky1Hero })))
+const Sky1Next = lazy(() => glass().then((m) => ({ default: m.Sky1Next })))
+const Sky1Ask = lazy(() => glass().then((m) => ({ default: m.Sky1Ask })))
+const Sky1Footer = lazy(() => glass().then((m) => ({ default: m.Sky1Footer })))
+const SKY1_HB = 470
+type GlassMod = typeof import('../glass/Sky1')
+const CODEX_BODY = ['tiles-shamsa', 'name-panel', 'cards-codex1']
+const GLASS_BODY = ['tiles-glass', 'name-lapis', 'cards-glass']
 
 const STAND_IN = { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh', name: 'مكة المكرمة' }
 
@@ -355,32 +366,38 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
   const [sheet, setSheet] = useState(false)
   const now = line.now
   const mihrabSkin = useYourDaySkin(lang, def)
-  // the codex skins of «يومك» (tiles, the Name, the cards) come with their chunk
-  const wantsCodexBody = ['tiles-shamsa', 'name-panel', 'cards-codex1'].some((x) => Object.values(def.skins).includes(x))
+  // the codex and glass skins of «يومك» (tiles, the Name, the cards) come with their chunks
+  const { tiles: skTiles, name: skName, cards: skCards } = def.skins
+  const body3 = [skTiles, skName, skCards]
+  const wantsCodexBody = body3.some((x) => CODEX_BODY.includes(x))
+  const wantsGlassBody = body3.some((x) => GLASS_BODY.includes(x))
   const [codexMod, setCodexMod] = useState<CodexMod | null>(null)
+  const [glassMod, setGlassMod] = useState<GlassMod | null>(null)
   useEffect(() => {
-    if (!wantsCodexBody || codexMod) return
     let alive = true
-    void codex().then((m) => alive && setCodexMod(m))
+    if (wantsCodexBody && !codexMod) void codex().then((m) => alive && setCodexMod(m))
+    if (wantsGlassBody && !glassMod) void glass().then((m) => alive && setGlassMod(m))
     return () => {
       alive = false
     }
-  }, [wantsCodexBody, codexMod])
-  const { tiles: skTiles, name: skName, cards: skCards } = def.skins
+  }, [wantsCodexBody, wantsGlassBody, codexMod, glassMod])
   const skin = useMemo<YourDaySkin | null>(() => {
-    if (!wantsCodexBody) return mihrabSkin
-    if (!codexMod) return mihrabSkin
-    const cx = codexMod.codex1Skin(lang, { tiles: skTiles, name: skName, cards: skCards })
-    if (!mihrabSkin) return cx
-    // a mix (any skin per section): each section framed by its own skin
+    const ready = (!wantsCodexBody || codexMod) && (!wantsGlassBody || glassMod)
+    if ((!wantsCodexBody && !wantsGlassBody) || !ready) return mihrabSkin
+    const three = { tiles: skTiles, name: skName, cards: skCards }
+    const cx = codexMod?.codex1Skin(lang, three) ?? null
+    const gl = glassMod?.sky1Skin(lang, three) ?? null
+    // any skin per section: each section framed by its own skin's module
+    const of = (sec: string): YourDaySkin | null => (CODEX_BODY.includes(sec) ? cx : GLASS_BODY.includes(sec) ? gl : mihrabSkin)
+    const tilesBy = of(skTiles)
     return {
-      tiles: skTiles === 'tiles-shamsa' ? cx.tiles : mihrabSkin.tiles,
+      tiles: tilesBy?.tiles,
       frame: (id, card) => {
-        const sec = id === 'shortcuts' ? skTiles : id === 'name' ? skName : skCards
-        return sec === 'tiles-shamsa' || sec === 'name-panel' || sec === 'cards-codex1' ? cx.frame(id, card) : mihrabSkin.frame(id, card)
+        const by = of(id === 'shortcuts' ? skTiles : id === 'name' ? skName : skCards)
+        return by ? by.frame(id, card) : card
       },
     }
-  }, [wantsCodexBody, codexMod, mihrabSkin, lang, skTiles, skName, skCards])
+  }, [wantsCodexBody, wantsGlassBody, codexMod, glassMod, mihrabSkin, lang, skTiles, skName, skCards])
   const S = def.skins
 
   // the times: the place's own (the day clock's adhan object), Makkah's while no city is chosen
@@ -417,7 +434,7 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
     const root = document.documentElement
     root.dataset.homeLook = 'mihrab'
     // the hero's own header replaces the app's top bar only when this look's hero is drawn
-    if (home && (S.hero.startsWith('mihrab-') || S.hero.startsWith('codex'))) root.dataset.homeMihrab = ''
+    if (home && (S.hero.startsWith('mihrab-') || S.hero.startsWith('codex') || S.hero.startsWith('sky1'))) root.dataset.homeMihrab = ''
     else delete root.dataset.homeMihrab
     return () => {
       delete root.dataset.homeLook
@@ -519,6 +536,25 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
           />
         </Suspense>
       </div>
+    ) : S.hero === 'sky1-hero' ? (
+      <div ref={outer} className="g1-hero" data-testid="mihrab-hero-box" style={{ height: `calc(${SKY1_HB}px * var(--s) + var(--mh-extra))` }}>
+        <Suspense fallback={null}>
+          <Sky1Hero
+            d={{
+              header,
+              lang,
+              city: cityLine,
+              temp: wxNow?.temp != null ? tempText(lang, wxNow.temp) : null,
+              weather: wxName,
+              hijri,
+              gDate,
+              occasion: occEl,
+              kaaba: <KaabaMedal place={place} lang={lang} onLabel={setKaaba} />,
+              kaabaLabel: qLabel,
+            }}
+          />
+        </Suspense>
+      </div>
     ) : S.hero === 'none' ? null : (
       legacy.hero
     )
@@ -542,6 +578,10 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
   const nextEl =
     S.next === 'next-glyphs' ? (
       <NextPrayer lang={lang} times={line.today} now={now} place={place} onCity={() => setSheet(true)} />
+    ) : S.next === 'next-glass-arc' ? (
+      <Suspense fallback={null}>
+        <Sky1Next lang={lang} times={line.today} now={now} onCity={() => setSheet(true)} />
+      </Suspense>
     ) : S.next === 'next-gilded' ? (
       <Suspense fallback={null}>
         <Codex1Next lang={lang} times={line.today} now={now} onCity={() => setSheet(true)} />
@@ -552,7 +592,12 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
   const bodyEl = skin ? <YourDaySkinCtx.Provider value={skin}>{body}</YourDaySkinCtx.Provider> : body
 
   return (
-    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || S.footer === 'footer-codex' ? ' has-colophon' : ''}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" style={{ ['--s' as string]: s430 } as CSSProperties}>
+    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || S.footer === 'footer-codex' || S.footer === 'footer-glass' ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : ''}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" style={{ ['--s' as string]: s430 } as CSSProperties}>
+      {home && S.base === 'sky-page' && (
+        <Suspense fallback={null}>
+          <Sky1Backdrop sky={sky} />
+        </Suspense>
+      )}
       {home && (
         <>
           {heroEl}
@@ -564,6 +609,10 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
         <AskFrame dormant={!home} onAsk={onAsk}>
           {ask}
         </AskFrame>
+      ) : S.ask === 'ask-glass' ? (
+        <Suspense fallback={ask}>
+          <Sky1Ask dormant={!home}>{ask}</Sky1Ask>
+        </Suspense>
       ) : S.ask === 'ask-codex1' ? (
         <Suspense fallback={ask}>
           <Codex1Ask dormant={!home}>{ask}</Codex1Ask>
@@ -573,9 +622,14 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
       )}
       {home && (
         <>
-          {(S.ask === 'ask-capsule' || S.ask === 'ask-codex1') && <div className={`mh-orn-band${S.ask === 'ask-codex1' ? ' is-codex1' : ''}`} aria-hidden="true" />}
+          {(S.ask === 'ask-capsule' || S.ask === 'ask-codex1' || S.ask === 'ask-glass') && <div className={`mh-orn-band${S.ask === 'ask-codex1' ? ' is-codex1' : S.ask === 'ask-glass' ? ' is-glass' : ''}`} aria-hidden="true" />}
           <div className="mh-body">{bodyEl}</div>
           {S.footer === 'footer-colophon' && <Colophon text={t.footer} />}
+          {S.footer === 'footer-glass' && (
+            <Suspense fallback={null}>
+              <Sky1Footer text={t.footer} />
+            </Suspense>
+          )}
           {S.footer === 'footer-codex' && (
             <Suspense fallback={null}>
               <Codex1Footer text={t.footer} />

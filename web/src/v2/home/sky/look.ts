@@ -12,11 +12,11 @@
 //   board HomeFinal2) is the new default, first in the list; every look before it stays (add222). A reader on the default
 //   (nothing stored: the default is never written, settings.ts) moves to it; a reader who chose a look keeps it.
 // - add255 §3: the other looks of today's boards, after the default and before the earlier ones: «المخطوطة المذهّبة ١»
-//   (`codex1`, board PremiumCodex). The mihrab's shape and the header's ornament are sub-options of the default (below).
-export const HOME_LOOKS = ['mihrab', 'codex1', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'] as const
+//   (`codex1`, board PremiumCodex) and «السماء الممتدّة ١» (`sky1`, board PremiumSky). The mihrab's shape and the header's ornament are sub-options of the default (below).
+export const HOME_LOOKS = ['mihrab', 'codex1', 'sky1', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'] as const
 export type HomeLook = (typeof HOME_LOOKS)[number]
 /** The looks of add255 (built from section skins in their own chunks): never drawn by the sky's engine. */
-export const NEW_LOOKS = ['mihrab', 'codex1'] as const
+export const NEW_LOOKS = ['mihrab', 'codex1', 'sky1'] as const
 export type NewLook = (typeof NEW_LOOKS)[number]
 export const isNewLook = (look: HomeLook): look is NewLook => (NEW_LOOKS as readonly string[]).includes(look)
 export const HOME_LOOK_DEFAULT: HomeLook = 'mihrab'
