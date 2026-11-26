@@ -1,0 +1,489 @@
+/* «المخطوطة المذهّبة ٢» (add-on 0072-add255 §3, board PremiumCodex2), in its own chunk. Sizes and colours are the
+ * board's (relay/w1/0072-review-queue/home-final/local/PremiumCodex2.local.html). The hero is drawn at 430 × 470 and
+ * scaled as a whole (--s); the body is the board's flow at the real width. No motion of its own. */
+
+/* ---- the hero: the gilded window over the sky */
+.c2-hero {
+  position: relative;
+  flex: none;
+  overflow: hidden;
+  background: #16295a url('/art/sky-lapis.png') center top / cover;
+}
+.c2-hero-in {
+  position: absolute;
+  left: 0;
+  top: var(--mh-extra);
+  width: 430px;
+  height: 470px;
+  overflow: hidden;
+  transform: scale(var(--s, 1));
+  transform-origin: 0 0;
+  direction: ltr;
+}
+.c2-sky {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 430px;
+  height: 470px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #27529a 0%, #3a68b0 24%, #5d89c6 46%, #8eb0d9 64%, #c6d3df 80%, #e9dcc0 94%);
+}
+.c2-cl {
+  position: absolute;
+  max-width: none;
+  pointer-events: none;
+}
+.c2-veil {
+  position: absolute;
+  left: 50%;
+  top: 150px;
+  width: 460px;
+  height: 420px;
+  margin-left: -230px;
+  background: radial-gradient(closest-side, rgba(18, 42, 96, 0.55), rgba(18, 42, 96, 0.3) 55%, rgba(18, 42, 96, 0));
+}
+.c2-frame {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.c2-head {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 44px 22px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  z-index: 4;
+}
+.c2-brand {
+  margin: 0;
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 34px;
+  line-height: 1;
+  color: #f0d58f;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.25);
+}
+.c2-brand .wordmark {
+  color: inherit;
+  font: inherit;
+}
+.c2-lang,
+.c2-set {
+  border: 1px solid rgba(226, 194, 124, 0.75);
+  background: rgba(10, 24, 60, 0.35);
+  color: #f6ecd2;
+  font: 600 15px var(--mh-plex);
+  cursor: pointer;
+}
+.c2-lang {
+  min-height: 40px;
+  max-width: 160px;
+  padding: 0 16px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+}
+.c2-set {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.c2-lang:focus-visible,
+.c2-set:focus-visible {
+  outline: 2px solid #f0d58f;
+  outline-offset: 2px;
+}
+.c2-date {
+  position: absolute;
+  top: 150px;
+  left: 0;
+  right: 0;
+  z-index: 3;
+  text-align: center;
+  color: #fff;
+  text-shadow:
+    0 1px 2px rgba(12, 30, 74, 0.3),
+    0 2px 22px rgba(12, 30, 74, 0.32);
+}
+.c2-date p {
+  margin: 0;
+}
+.c2-city {
+  font: 600 16px var(--mh-plex);
+  opacity: 0.95;
+  padding: 0 60px;
+}
+.c2-hday {
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 118px;
+  line-height: 1;
+}
+.c2-hmonth {
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 30px;
+}
+.c2-gdate {
+  font: 400 14.5px var(--mh-plex);
+  margin-top: 4px !important;
+  opacity: 0.95;
+  padding: 0 50px;
+}
+.c2-date .mh-occ {
+  margin-top: 12px;
+  min-height: 36px;
+  max-width: calc(100% - 100px);
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: #fff;
+  font: 600 14px var(--mh-plex);
+  text-shadow: none;
+}
+
+/* ---- the lapis cartouche of every title */
+.c2-cart {
+  position: relative;
+  max-width: 100%;
+  margin: 0 auto;
+}
+.c2-cart svg {
+  position: absolute;
+  inset: 0;
+}
+.c2-cart-h {
+  position: relative;
+  margin: 0;
+  height: 100%;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  color: #f6ecd2;
+  line-height: 1.3;
+}
+.c2-cart-t {
+  white-space: nowrap;
+}
+.c2-cart-t.is-wrap {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* ---- «الصلاة القادمة»: the gilded table */
+.c2-next {
+  position: relative;
+  padding: 22px 30px 0;
+  text-align: center;
+}
+.c2-next-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0 14px;
+  margin-top: 10px;
+  text-decoration: none;
+}
+.c2-next .c2-next-name {
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 54px;
+  line-height: 1.1;
+  color: #13306b;
+}
+.c2-next .c2-next-in {
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 28px;
+  color: #8a5a1c;
+}
+.c2-sunan {
+  margin: 0;
+  font: 400 13px var(--mh-plex);
+  color: #5b4630;
+}
+.c2-table {
+  margin-top: 16px;
+  border: 1.5px solid #b8913f;
+  padding: 3px;
+}
+.c2-cells {
+  display: flex;
+  border: 1px solid rgba(167, 127, 51, 0.5);
+}
+.c2-cells .c2-cell {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 12px 2px 10px;
+  border-left: 0;
+}
+.c2-cells .c2-cell + .c2-cell {
+  border-left: 1px solid rgba(167, 127, 51, 0.45);
+}
+.c2-cells .c2-cell.is-next {
+  background: linear-gradient(180deg, #f0d58f, #d9b56a);
+}
+.c2-cell .c2-cell-name {
+  font: 600 13px var(--mh-plex);
+  color: #5b4630;
+}
+.c2-cell.is-next .c2-cell-name {
+  font-weight: 700;
+  color: #13306b;
+}
+.c2-cell .c2-cell-time {
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 21px;
+  color: #13306b;
+}
+
+/* ---- «اسأل» in its double frame */
+.c2-ask {
+  position: relative;
+  margin: 46px 30px 0;
+  padding: 20px 22px;
+  border: 1.5px solid #b8913f;
+  outline: 1px solid rgba(167, 127, 51, 0.45);
+  outline-offset: 4px;
+  background: rgba(255, 250, 236, 0.5);
+}
+.c2-ask.is-dormant {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+}
+.c2-ask .ask-card {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.c2-ask .ask-card::before,
+.c2-ask .ask-card::after {
+  display: none;
+}
+.c2-ask .ask-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin: 0;
+}
+.c2-ask .ask-label {
+  margin: 0;
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 19px;
+  color: #8a5a1c;
+}
+.c2-ask .ask-label svg {
+  display: none;
+}
+.c2-ask .ask-note {
+  font: 400 12.5px var(--mh-plex);
+  color: #6b5636;
+}
+.c2-ask textarea {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin: 8px 0 14px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  font-family: var(--mh-amiri);
+  font-size: 27px;
+  line-height: 1.35;
+  color: #2a1e14;
+  resize: none;
+}
+.c2-ask textarea::placeholder {
+  color: #2a1e14;
+  opacity: 1;
+}
+.c2-ask .ask-foot {
+  display: block;
+}
+.c2-ask .ask-dots {
+  display: none;
+}
+.c2-ask .ask-actions {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+.c2-ask .voice-toggle,
+.c2-ask .voice-mic > button {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(167, 127, 51, 0.7);
+  background: transparent;
+  color: #13306b;
+}
+.c2-ask .ask-now.send {
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid #13306b;
+  background: #13306b;
+  color: #f4ead2;
+  font: 600 15px var(--mh-plex);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.mh-orn-band.is-codex2 {
+  margin-top: 44px;
+}
+
+/* ---- «يومك»: the tiles as khatams (the square and the diamond round a 54 px lapis disc, the 38 px paper heart) */
+.c2-tiles {
+  padding: 26px 24px 0;
+}
+.mh-page .c2-tiles .sc-shortcuts.is-ringed .sc-head {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+.mh-page .c2-tiles .sc-head h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.mh-page .c2-tiles .sc-shortcuts.is-ringed .sc-arrange {
+  min-height: 38px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(167, 127, 51, 0.7);
+  background: transparent;
+  color: #13306b;
+  font: 600 14px var(--mh-plex);
+}
+.mh-page .c2-tiles .sc-grid {
+  row-gap: 18px;
+  margin-top: 18px;
+}
+.mh-page .c2-tiles .sc-shortcuts.is-ringed .sc-tile {
+  gap: 8px;
+  padding: 0;
+}
+.mh-page .c2-tiles .wc-ring {
+  width: 76px;
+  height: 76px;
+  border-radius: 0;
+  box-shadow: none;
+  background:
+    radial-gradient(circle at 50% 50%, transparent 26px, transparent 27px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 76'%3E%3Cpolygon points='64.2,64.2 11.8,64.2 11.8,11.8 64.2,11.8' fill='none' stroke='%23b8913f' stroke-width='1.3'/%3E%3Cpolygon points='38.0,75.0 1.0,38.0 38.0,1.0 75.0,38.0' fill='none' stroke='%23b8913f' stroke-width='1.3'/%3E%3C/svg%3E") center / 76px 76px no-repeat;
+}
+.mh-page .c2-tiles .wc-ring::before {
+  content: '';
+  position: absolute;
+  left: 11px;
+  top: 11px;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: #16295a url('/art/sky-lapis.png') center / cover;
+  box-shadow: inset 0 0 0 1.5px #e2c27c;
+}
+.mh-page .c2-tiles .wc-ring-art {
+  display: none;
+}
+.mh-page .c2-tiles .wc-ring-disc {
+  width: 38px;
+  height: 38px;
+  margin: -19px 0 0 -19px;
+  background: #f3e9d0;
+  box-shadow: none;
+  color: #13306b;
+  z-index: 1;
+}
+.mh-page .c2-tiles .wc-ring-disc svg {
+  width: 20px;
+  height: 20px;
+}
+.mh-page .c2-tiles .sc-label {
+  font: 600 14px var(--mh-plex);
+  line-height: 1.3;
+  color: #2a1e14;
+  overflow-wrap: anywhere;
+}
+
+/* ---- the Name in its lapis arch */
+.c2-name {
+  padding: 46px 30px 0;
+}
+.c2-arch {
+  position: relative;
+  overflow: hidden;
+  padding: 36px 12px 26px;
+  border-radius: 190px 190px 0 0;
+  background: #16295a url('/art/sky-lapis.png') center / cover;
+  box-shadow:
+    inset 0 0 0 2px #b8913f,
+    inset 0 0 0 7px #16295a,
+    inset 0 0 0 8px rgba(226, 194, 124, 0.8);
+}
+.c2-arch-stars {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.c2-arch-glow {
+  position: absolute;
+  left: 50%;
+  top: 40px;
+  width: 260px;
+  height: 260px;
+  margin-left: -130px;
+  background: radial-gradient(closest-side, rgba(240, 213, 143, 0.35), rgba(240, 213, 143, 0));
+}
+.c2-arch-in {
+  position: relative;
+}
+
+/* ---- the day's cards under their cartouches */
+.mh-page .c2-card {
+  padding: 46px 38px 0;
+}
+.mh-page .c2-card > .c2-cart {
+  margin-bottom: 8px;
+}
+.mh-page .c2-card > .yd-frame {
+  margin: 0;
+}

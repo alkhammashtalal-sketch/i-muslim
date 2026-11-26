@@ -19,7 +19,7 @@ export type SkinBase = Base | 'both'
 /** One skin of one section. `chunk`: the lazily loaded chunk that draws it ('main' for the skins the app always has:
  *  today's looks, wrapped as they are). `legacy`: a skin that wraps today's page exactly (pixel-identical). `none`: the
  *  section is not drawn by this skin (the look has no such part, or another skin of the look draws it). */
-export type SkinDef = { id: string; section: SectionId; base: SkinBase; chunk: 'main' | 'mihrab' | 'codex' | 'glass'; legacy?: true; none?: true; tab?: 'crest' | 'arch' }
+export type SkinDef = { id: string; section: SectionId; base: SkinBase; chunk: 'main' | 'mihrab' | 'codex' | 'codex2' | 'glass'; legacy?: true; none?: true; tab?: 'crest' | 'arch' }
 /** The chunks a skin may need, in the order they load. */
 export type Chunk = SkinDef['chunk']
 
@@ -40,6 +40,8 @@ export const SKINS: readonly SkinDef[] = [
   skin('hero', 'mihrab-band', 'paper', 'mihrab', { tab: 'arch' }),
   // المخطوطة المذهّبة ١ (board PremiumCodex): the sky over the folio, on paper
   skin('hero', 'codex1-hero', 'paper', 'codex'),
+  // المخطوطة المذهّبة ٢ (board PremiumCodex2): the gilded window over the sky, on paper
+  skin('hero', 'codex2-hero', 'paper', 'codex2'),
   // السماء الممتدّة ١ (board PremiumSky): the header and the date over the sky
   skin('hero', 'sky1-hero', 'sky', 'glass'),
   skin('hero', 'legacy-sky', 'sky', 'main', { legacy: true }),
@@ -55,26 +57,31 @@ export const SKINS: readonly SkinDef[] = [
   skin('band', 'none', 'both', 'main', { none: true }),
   // the next prayer
   skin('next', 'next-glyphs', 'paper', 'mihrab'),
-  skin('next', 'next-gilded', 'paper', 'codex'),
+  skin('next', 'next-simple', 'paper', 'codex'),
   skin('next', 'next-glass-arc', 'sky', 'glass'),
+  skin('next', 'next-gilded', 'paper', 'codex2'),
   skin('next', 'legacy-line', 'both', 'main', { legacy: true }),
   // the question box (AskCard's behaviour, its voice session included, lives once; a skin only frames it)
   skin('ask', 'ask-capsule', 'paper', 'mihrab'),
   skin('ask', 'ask-codex1', 'paper', 'codex'),
   skin('ask', 'ask-glass', 'sky', 'glass'),
+  skin('ask', 'ask-codex2', 'paper', 'codex2'),
   skin('ask', 'legacy-card', 'both', 'main', { legacy: true }),
   // «يومك»'s tiles, the Name of the day, and the day's cards (YourDay's order and gestures live once)
   skin('tiles', 'tiles-stars', 'paper', 'mihrab'),
   skin('tiles', 'tiles-shamsa', 'paper', 'codex'),
   skin('tiles', 'tiles-glass', 'sky', 'glass'),
+  skin('tiles', 'tiles-khatam', 'paper', 'codex2'),
   skin('tiles', 'legacy-yourday', 'both', 'main', { legacy: true }),
   skin('name', 'name-niche', 'paper', 'mihrab'),
   skin('name', 'name-panel', 'paper', 'codex'),
   skin('name', 'name-lapis', 'sky', 'glass'),
+  skin('name', 'name-arch', 'paper', 'codex2'),
   skin('name', 'legacy-yourday', 'both', 'main', { legacy: true }),
   skin('cards', 'cards-surah', 'paper', 'mihrab'),
   skin('cards', 'cards-codex1', 'paper', 'codex'),
   skin('cards', 'cards-glass', 'sky', 'glass'),
+  skin('cards', 'cards-codex2', 'paper', 'codex2'),
   skin('cards', 'legacy-yourday', 'both', 'main', { legacy: true }),
   // the page's foot
   skin('footer', 'footer-colophon', 'paper', 'mihrab'),
@@ -107,7 +114,13 @@ export const LOOKS: Record<HomeLook, LookDef> = {
   codex1: {
     id: 'codex1',
     base: 'paper',
-    skins: { base: 'paper', hero: 'codex1-hero', crest: 'none', band: 'none', next: 'next-gilded', ask: 'ask-codex1', tiles: 'tiles-shamsa', name: 'name-panel', cards: 'cards-codex1', footer: 'footer-codex', nav: 'app-nav' },
+    skins: { base: 'paper', hero: 'codex1-hero', crest: 'none', band: 'none', next: 'next-simple', ask: 'ask-codex1', tiles: 'tiles-shamsa', name: 'name-panel', cards: 'cards-codex1', footer: 'footer-codex', nav: 'app-nav' },
+  },
+  // add255 §3: المخطوطة المذهّبة ٢ (board PremiumCodex2), on paper; its band is the default look's, its foot the colophon
+  codex2: {
+    id: 'codex2',
+    base: 'paper',
+    skins: { base: 'paper', hero: 'codex2-hero', crest: 'none', band: 'band-kaaba', next: 'next-gilded', ask: 'ask-codex2', tiles: 'tiles-khatam', name: 'name-arch', cards: 'cards-codex2', footer: 'footer-colophon', nav: 'app-nav' },
   },
   // add255 §3: السماء الممتدّة ١ (board PremiumSky), on the sky
   sky1: {

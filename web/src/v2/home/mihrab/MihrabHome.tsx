@@ -46,6 +46,7 @@ import './mihrab.css'
 // used (registry.ts names each skin's chunk)
 const CHUNKS: Record<string, () => Promise<LookChunk>> = {
   codex: () => import('../codex/Codex1'),
+  codex2: () => import('../codex/Codex2'),
   glass: () => import('../glass/Sky1'),
 }
 /** The chunks this page needs, loaded once each (null until all are in). */
@@ -551,7 +552,7 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
         </div>
         <div className="mh-body-top">
           {qLabel}
-          {occEl}
+          {heroPart?.kind === 'hero' && heroPart.occasion ? null : occEl}
         </div>
       </>
     ) : null
@@ -570,7 +571,7 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
   const bodyEl = skin ? <YourDaySkinCtx.Provider value={skin}>{body}</YourDaySkinCtx.Provider> : body
 
   return (
-    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" style={{ ['--s' as string]: s430 } as CSSProperties}>
+    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" style={{ ['--s' as string]: s430, ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}) } as CSSProperties}>
       {home && basePart?.kind === 'base' && <basePart.C sky={sky} />}
       {home && (
         <>

@@ -1,7 +1,7 @@
 // «المخطوطة المذهّبة ١» (add-on 0072-add255 §3, board PremiumCodex): a manuscript folio on paper under a real sky. Its
 // section skins, in their own chunk (codex): the hero (the sky over the folio's pointed notch, the header, the date and
 // the occasion, and the golden Kaaba of §2.6 in place of the board's compass, rule 3), «الصلاة القادمة» as the gilded
-// table (`next-gilded`, order B, rule 1), «اسأل» in its double frame (`ask-codex1`), «يومك»'s tiles as lapis shamsas
+// table (`next-simple`, order B, rule 1), «اسأل» in its double frame (`ask-codex1`), «يومك»'s tiles as lapis shamsas
 // (`tiles-shamsa`), the Name in its lapis arch panel (`name-panel`), each day card under its rubric and double rule
 // with a star between the sections (`cards-codex1`), and the foot (`footer-codex`). The sizes, colours and paths are
 // the board's (relay/w1/0072-review-queue/home-final/local/PremiumCodex.local.html), drawn at its 430 and the hero
@@ -111,7 +111,7 @@ export function Codex1Hero({ d }: { d: HeroInfo }) {
   )
 }
 
-/** «الصلاة القادمة» as the gilded table (`next-gilded`): the rubric, the prayer and «بعد …», the sunan line, then the
+/** «الصلاة القادمة» as the gilded table (`next-simple`): the rubric, the prayer and «بعد …», the sunan line, then the
  *  five cells between double gold rules in order B (Fajr on the left), the next one gilded. */
 export function Codex1Next({ lang, times, now, onCity }: { lang: string; times: Times | null; now: Date; onCity: () => void }) {
   const tt = TODAY[lang as keyof typeof TODAY] ?? TODAY.en
@@ -241,7 +241,7 @@ export function Codex1Footer({ text }: { text: string }) {
 /** The chunk's parts for the home (sections/parts.ts). */
 export const PARTS: LookChunk['PARTS'] = {
   'codex1-hero': { kind: 'hero', C: Codex1Hero, height: CODEX1_HB, cls: 'cx1-hero' },
-  'next-gilded': { kind: 'next', C: Codex1Next },
+  'next-simple': { kind: 'next', C: Codex1Next },
   'ask-codex1': { kind: 'ask', C: Codex1Ask, band: 'is-codex1' },
   'footer-codex': { kind: 'footer', C: Codex1Footer },
 }

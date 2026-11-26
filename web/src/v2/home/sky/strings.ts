@@ -4,7 +4,7 @@
 // sources (web/public/sky/names.json, constellations.json) as they are.
 import type { Lang } from '../../../../../shared/api'
 import type { PhaseName } from './engine/astro'
-import type { HomeLook, NewLook } from './look'
+import { isNewLook, type HomeLook, type NewLook } from './look'
 import { withPacks } from '../../../i18n/pack-core'
 import { looksText, mihrabText } from '../mihrab/strings'
 import type { BaseLang } from '../../../../../shared/langs'
@@ -670,5 +670,5 @@ const SKY_TEXT_BASE: Record<BaseLang, SkyText> = {
 }
 export const SKY_TEXT: Record<Lang, SkyText> = withPacks<SkyText>('web/src/v2/home/sky/strings.ts#SKY_TEXT', SKY_TEXT_BASE)
 /** A look's name in «مظهر يومك», the new default's from its own table (add-on 0072-add255). */
-export const lookName = (lang: Lang, id: HomeLook) => (id === 'mihrab' ? mihrabText(lang).lookName : id === 'codex1' || id === 'sky1' ? looksText(lang)[id] : (SKY_TEXT[lang] ?? SKY_TEXT.ar).names[id])
+export const lookName = (lang: Lang, id: HomeLook) => (id === 'mihrab' ? mihrabText(lang).lookName : isNewLook(id) ? looksText(lang)[id] : (SKY_TEXT[lang] ?? SKY_TEXT.ar).names[id])
 export const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''))

@@ -38,7 +38,9 @@ export type NextProps = { lang: string; times: Times | null; now: Date; onCity: 
 export type AskProps = { children: ReactNode; dormant: boolean }
 
 export type Part =
-  | { kind: 'hero'; C: ComponentType<{ d: HeroInfo }>; height: number; cls: string }
+  /** `occasion`: the hero draws the occasion's pill (the band then does not); `rulesTop`: where the mushaf's margin
+   *  rules start on the paper (the board's y at 430; none without it on a paper look that has none) */
+  | { kind: 'hero'; C: ComponentType<{ d: HeroInfo }>; height: number; cls: string; occasion?: boolean; rulesTop?: number }
   | { kind: 'next'; C: ComponentType<NextProps> }
   | { kind: 'ask'; C: ComponentType<AskProps>; band?: string }
   | { kind: 'footer'; C: ComponentType<{ text: string }> }

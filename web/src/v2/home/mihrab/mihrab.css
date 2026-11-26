@@ -32,7 +32,7 @@
 .mh-page.is-paper::after {
   content: '';
   position: absolute;
-  top: calc(635px * var(--s, 1) + var(--mh-extra));
+  top: calc(var(--mh-rules-top, 635px) * var(--s, 1) + var(--mh-extra));
   bottom: 0;
   width: 8px;
   pointer-events: none;

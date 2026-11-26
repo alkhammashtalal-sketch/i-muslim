@@ -64,6 +64,7 @@ export type LooksText = {
   crestCrown: string
   /** the looks «المخطوطة المذهّبة ١» and «السماء الممتدّة ١» */
   codex1: string
+  codex2: string
   sky1: string
 }
 const LOOKS_TEXT: { ar: LooksText; en: LooksText } = {
@@ -77,6 +78,7 @@ const LOOKS_TEXT: { ar: LooksText; en: LooksText } = {
     crestIcon: 'مثل الأيقونة',
     crestCrown: 'تاج المخطوطة',
     codex1: 'المخطوطة المذهّبة ١',
+    codex2: 'المخطوطة المذهّبة ٢',
     sky1: 'السماء الممتدّة ١',
   },
   en: {
@@ -89,6 +91,7 @@ const LOOKS_TEXT: { ar: LooksText; en: LooksText } = {
     crestIcon: 'Like the icon',
     crestCrown: 'Manuscript crown',
     codex1: 'The gilded manuscript 1',
+    codex2: 'The gilded manuscript 2',
     sky1: 'The open sky 1',
   },
 }
