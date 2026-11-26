@@ -1904,6 +1904,40 @@
           }
         }
       }
+    },
+    "widget.sunpath.desc" : {
+      "comment" : "add-on 0072-add255 §4: the widget «مسار الشمس». Arabic and English only; the other languages follow under the translation rule.",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الشمس على مسارها خلال اليوم، والصلوات الخمس عليه، والعدّ التنازلي للصلاة القادمة."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The sun on its path through the day, the five prayers along it, and the countdown to the next prayer."
+          }
+        }
+      }
+    },
+    "widget.sunpath.name" : {
+      "comment" : "add-on 0072-add255 §4: the widget «مسار الشمس». Arabic and English only; the other languages follow under the translation rule.",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسار الشمس"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sun path"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

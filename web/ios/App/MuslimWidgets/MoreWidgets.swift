@@ -388,5 +388,6 @@ struct MuslimMoreWidgets: WidgetBundle {
         FastingDaysWidget()
         ShareAjrWidget()
         LinksWidget()
+        SunPathWidget()                     // «مسار الشمس» (add-on 0072-add255 §4; SunPathWidget.swift)
     }
 }

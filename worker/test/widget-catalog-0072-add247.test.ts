@@ -35,7 +35,8 @@ describe('the widget extension’s String Catalog (add247 §1)', () => {
   it('the eight keys of PageIntents.swift, each with its English default', () => {
     const swift = read('web/ios/App/MuslimWidgets/PageIntents.swift')
     expect(cat.sourceLanguage).toBe('en')
-    expect(Object.keys(cat.strings).sort()).toEqual([...KEYS].sort())
+    // and the two of «مسار الشمس» (add-on 0072-add255 §4, Arabic and English until translated; widget-sunpath-0072-add255.test.ts)
+    expect(Object.keys(cat.strings).filter((k) => !k.startsWith('widget.sunpath.')).sort()).toEqual([...KEYS].sort())
     for (const k of KEYS) {
       const m = swift.match(new RegExp(`LocalizedStringResource\\("${k.replace(/\./g, '\\.')}",\\s*defaultValue:\\s*"([^"]+)"`))
       expect(m?.[1], k).toBe(cat.strings[k].localizations.en.stringUnit.value)

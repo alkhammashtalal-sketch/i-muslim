@@ -1,0 +1,129 @@
+import Foundation
+
+// The sun path of the widget «مسار الشمس» (add-on 0072-add255 §4, board SunWidget2), the same curve as the home's hero
+// (§2.5): the maths of web/src/v2/home/mihrab/sunpath.ts, ported line for line, Foundation only, so it compiles on the
+// Mac as it is (web/scripts/sunpath-swift-check.swift compares it with the TS output in
+// worker/test/fixtures/sunpath-add255.json; worker/test/widget-sunpath-0072-add255.test.ts writes and checks that file).
+// - Order B, fixed in every language: Fajr on the left, Isha the last point on the right.
+// - Real times map to u piecewise-linearly through Fajr .06, sunrise .14, Dhuhr .5, Maghrib .86, Isha .95; Asr lands
+//   where its time falls. Altitude alt(u) = sin(π(u − .14)/.72): Fajr and Isha sit below the horizon.
+// Times are ms since 1970, plain numbers.
+
+enum SunPath {
+    static let kinds = ["fajr", "dhuhr", "asr", "maghrib", "isha"]
+    /// The anchors of §2.5.
+    static let uFajr = 0.06, uSunrise = 0.14, uDhuhr = 0.5, uMaghrib = 0.86, uIsha = 0.95
+    /// The path's ends: Fajr to Isha.
+    static let u0 = uFajr, u1 = uIsha
+    /// Before Fajr the sun is a dim dot below the horizon, from the path's first point (gen4 sp_path's 0.035).
+    static let uStart = 0.035
+
+    static func alt(_ u: Double) -> Double { sin(Double.pi * (u - 0.14) / 0.72) }
+
+    struct Times {
+        var fajr, sunrise, dhuhr, asr, maghrib, isha: Double
+        func at(_ k: String) -> Double {
+            switch k {
+            case "fajr": return fajr
+            case "sunrise": return sunrise
+            case "dhuhr": return dhuhr
+            case "asr": return asr
+            case "maghrib": return maghrib
+            default: return isha
+            }
+        }
+    }
+
+    static func anchor(_ k: String) -> Double {
+        switch k {
+        case "fajr": return uFajr
+        case "dhuhr": return uDhuhr
+        case "maghrib": return uMaghrib
+        case "isha": return uIsha
+        default: return uSunrise
+        }
+    }
+
+    /// A moment → u (sunpath.ts uOf): before Fajr it runs back to uStart over the hour before Fajr; after Isha it holds.
+    static func u(_ t: Times, _ x: Double) -> Double {
+        let pts: [(Double, Double)] = [(t.fajr - 3_600_000, uStart), (t.fajr, uFajr), (t.sunrise, uSunrise),
+                                       (t.dhuhr, uDhuhr), (t.maghrib, uMaghrib), (t.isha, uIsha)]
+        if x <= pts[0].0 { return uStart }
+        for i in 1..<pts.count {
+            let (t0, a) = pts[i - 1], (t1, b) = pts[i]
+            if x <= t1 { return t1 == t0 ? b : a + (b - a) * (x - t0) / (t1 - t0) }
+        }
+        return uIsha
+    }
+
+    /// Where a prayer sits on the path: its anchor, Asr at its own time's u.
+    static func prayerU(_ t: Times, _ k: String) -> Double { k == "asr" ? u(t, t.asr) : anchor(k) }
+
+    struct Box { var x0, x1, hy, ah: Double }
+
+    /// gen4 sp_xy with ltr = True (order B).
+    static func xy(_ u: Double, _ b: Box) -> (Double, Double) { (b.x0 + u * (b.x1 - b.x0), b.hy - alt(u) * b.ah) }
+
+    /// gen4 sp_path's points from ua to ub in n steps.
+    static func points(_ ua: Double, _ ub: Double, _ b: Box, n: Int = 120) -> [(Double, Double)] {
+        (0...n).map { xy(ua + (ub - ua) * Double($0) / Double(n), b) }
+    }
+
+    enum Mark: Equatable { case sun(Double, Double), dim(Double, Double), none }
+
+    /// The sun on the path (sunpath.ts sunOf): by day the sun at now's u; below the horizon a dim dot; after Isha none.
+    static func sun(_ t: Times, _ x: Double, _ b: Box) -> Mark {
+        if x >= t.isha { return .none }
+        let v = u(t, x)
+        let (px, py) = xy(v, b)
+        return alt(v) < 0 ? .dim(px, py) : .sun(px, py)
+    }
+
+    /// The next prayer by the clock (after Isha: tomorrow's Fajr, marked on the Fajr point).
+    static func next(_ t: Times, _ x: Double) -> String {
+        for k in kinds where x < t.at(k) { return k }
+        return "fajr"
+    }
+
+    /// The home's five skies (sunpath.ts skyOf): before Fajr, day, before Maghrib, after Maghrib, night.
+    static func sky(_ t: Times, _ x: Double) -> String {
+        if x >= t.isha { return "night" }
+        if x >= t.maghrib { return "dusk" }
+        if x >= t.maghrib - 3_600_000 { return "maghrib" }
+        if x >= t.sunrise { return "noon" }
+        if x >= t.fajr - 3_600_000 { return "fajr" }
+        return "night"
+    }
+
+    /// The widget's four skies (§4: before Fajr, day, before Maghrib, night; board SunWidget2's ST). The home's «after
+    /// Maghrib» is the twilight of «before Maghrib» here: the board has no fifth widget sky.
+    static func widgetSky(_ t: Times, _ x: Double) -> String {
+        let s = sky(t, x)
+        return s == "dusk" ? "maghrib" : s
+    }
+
+    /// The timeline (§4): now, every ten minutes on the clock up to `until`, and each prayer between, sorted; at most 200.
+    /// The widget asks up to six hours past the place's midnight, and is built again just after that midnight, so a
+    /// reload the system puts off still finds the sun's steps ahead.
+    static func entries(now: Double, until end: Double, prayers: [Double]) -> [Double] {
+        let step = 10 * 60_000.0
+        var out: Set<Double> = [now]
+        let stop = max(end, now)
+        var x = (now / step).rounded(.down) * step + step
+        while x < stop { out.insert(x); x += step }
+        for p in prayers where p > now && p < stop { out.insert(p) }
+        return Array(out.sorted().prefix(200))
+    }
+
+    /// The qibla's bearing from a place (degrees from north, clockwise; great circle to the Kaaba, 21.4225 N 39.8262 E).
+    static func qibla(lat: Double, lng: Double) -> Double {
+        let r = Double.pi / 180
+        let k = (21.4225 * r, 39.8262 * r)
+        let p = (lat * r, lng * r)
+        let dl = k.1 - p.1
+        let y = sin(dl)
+        let x = cos(p.0) * tan(k.0) - sin(p.0) * cos(dl)
+        let d = atan2(y, x) / r
+        return (d + 360).truncatingRemainder(dividingBy: 360)
+    }
+}
