@@ -889,10 +889,13 @@
   position: absolute;
   /* edge to edge of the page on every width (add-on 0072-add247 §2.3, Talal: «مقصوص من الجوانب»): the head stands
    * --sf-bleed in from the column's sides (the scroll's 10 px, the section's 6 px, its own 8 px), and the band goes out
-   * by as much; the column is the screen on a phone and the page's column on the iPad */
-  inset: 12px calc(-1 * var(--sf-bleed, 24px)) auto;
-  height: 16px;
-  background: url('/art/band.webp') center / auto 100% repeat-x;
+   * by as much; the column is the screen on a phone and the page's column on the iPad.
+   * Whole motifs at both ends (add-on 0072-add254 §2): --band-h, set by Shortcuts.tsx from the band's width
+   * (components/band-fit.ts), is the height at which a whole number of half tiles fills it, drawn from the left edge;
+   * a uniform scale of the file, no stretch. Its middle stays where the 16 px band's was (20 px down). */
+  inset: calc(20px - var(--band-h, 16px) / 2) calc(-1 * var(--sf-bleed, 24px)) auto;
+  height: var(--band-h, 16px);
+  background: url('/art/band.webp') 0 0 / auto 100% repeat-x;
 }
 :root[data-look-night] .sc-shortcuts.is-ringed .sc-head::before {
   opacity: 0.85;
