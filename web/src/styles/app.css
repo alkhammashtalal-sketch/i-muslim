@@ -236,6 +236,17 @@ a {
   flex-direction: column;
   gap: 16px;
 }
+/* Where the page is a column narrower than the screen (the iPad; components/bleed.ts sets --bleed-l, --bleed-r and
+ * data-bleed), the home's scroll reaches the screen's edges (on the side panel's side, the panel's inner edge) and keeps
+ * its content in the column (its content box is the column's, as before): the ornament bands inside it go out with it
+ * (Talal's decision 4, 26 November: «شريط الزخرفة في الآيباد من حافة الشاشة للحافة والمحتوى في العمود»). Never on a
+ * phone. The sheets keep their own form (add252). */
+:root[data-bleed] .scroll.is-home {
+  margin-left: calc(-1 * var(--bleed-l, 0px));
+  margin-right: calc(-1 * var(--bleed-r, 0px));
+  padding-left: calc(10px + var(--bleed-l, 0px));
+  padding-right: calc(10px + var(--bleed-r, 0px));
+}
 
 .bubble {
   margin-left: auto;

@@ -12,6 +12,7 @@ import { ANDROID } from '../../../native/android/strings'
 import { isAndroid } from '../../../native/platform'
 import { navigate } from '../../../quran/route'
 import { bandHeight } from '../../../components/band-fit'
+import { BLEED_EVENT, currentBleed } from '../../../components/bleed'
 import { fill } from '../format'
 import { openToday } from '../Screen'
 import { TODAY } from '../strings-today'
@@ -103,12 +104,18 @@ function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) 
     if (!head) return
     const fit = () => {
       const bleed = parseFloat(getComputedStyle(head).getPropertyValue('--sf-bleed')) || 24
-      head.style.setProperty('--band-h', `${bandHeight(head.getBoundingClientRect().width + 2 * bleed).toFixed(3)}px`)
+      // on the iPad the band goes on to the screen's edges (components/bleed.ts): the gaps beside the column too
+      const page = currentBleed(head)
+      head.style.setProperty('--band-h', `${bandHeight(head.getBoundingClientRect().width + 2 * bleed + (page ? page.l + page.r : 0)).toFixed(3)}px`)
     }
     fit()
     const ro = new ResizeObserver(fit)
     ro.observe(head)
-    return () => ro.disconnect()
+    window.addEventListener(BLEED_EVENT, fit)
+    return () => {
+      ro.disconnect()
+      window.removeEventListener(BLEED_EVENT, fit)
+    }
   }, [])
   const doneRef = useRef<HTMLButtonElement>(null)
   useEffect(() => {

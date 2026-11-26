@@ -114,6 +114,12 @@
   contain: layout paint;
   will-change: transform;
 }
+/* the sky stays in the column where the scroll reaches the screen's edges (app.css, components/bleed.ts) */
+:root[data-bleed] .scroll > .sf-back,
+:root[data-bleed] .scroll > .sf-above.sf-above {
+  left: var(--bleed-l, 0px);
+  right: var(--bleed-r, 0px);
+}
 .sf-layers {
   position: absolute;
   inset: 0;
@@ -896,6 +902,13 @@
   inset: calc(20px - var(--band-h, 16px) / 2) calc(-1 * var(--sf-bleed, 24px)) auto;
   height: var(--band-h, 16px);
   background: url('/art/band.webp') 0 0 / auto 100% repeat-x;
+}
+:root[data-bleed][data-look='sky'] .scroll.is-home .sc-shortcuts.is-ringed .sc-head::before,
+:root[data-bleed][data-look='drawn'] .scroll.is-home .sc-shortcuts.is-ringed .sc-head::before {
+  /* on the iPad, from the screen's edge to its edge (Talal's decision 4, 26 November; components/bleed.ts): out past the
+   * column by the gaps beside it, the scroll reaching them (app.css); Shortcuts.tsx fits --band-h to that width */
+  left: calc(-1 * (var(--sf-bleed, 24px) + var(--bleed-l, 0px)));
+  right: calc(-1 * (var(--sf-bleed, 24px) + var(--bleed-r, 0px)));
 }
 :root[data-look-night] .sc-shortcuts.is-ringed .sc-head::before {
   opacity: 0.85;

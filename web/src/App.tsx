@@ -47,6 +47,7 @@ import { launchReady } from './native/launch'
 import { installMediaSession } from './quran/media-session'
 import { useBarAutoHide } from './v2/nav/useBarAutoHide'
 import { fitBar } from './v2/nav/bar-fit'
+import { watchBleed } from './components/bleed'
 import { OnceOpened, warmScreens, whenOnline } from './lazy-screens'
 
 // Inside the iOS/Android app only (reply 0033 §ب3): local alerts, a tapped alert's page, the meanings kept offline.
@@ -512,6 +513,12 @@ export default function App() {
       shell.style.removeProperty('--v2-nav-h')
     }
   }, [showNav])
+  // The ornament bands to the screen's edges where the page is a column (the iPad; Talal's decision 4, 26 November):
+  // the gaps beside the column, measured (components/bleed.ts).
+  useEffect(() => {
+    const col = document.querySelector<HTMLElement>('.shell > .column')
+    return col ? watchBleed(col) : undefined
+  }, [])
   // It hides while a page is read downwards and comes back when wanted (add-on 0072-add152 §2, v2/nav/bar-hide.ts).
   // A conversation's turns change the page too: each new page starts with the bar shown.
   // The home's look as sections with skins (add-on 0072-add255 §1): any skin per section from the address
