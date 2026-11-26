@@ -2,7 +2,7 @@
 // (ur id ms tr fr es bn hi) are here, and the 22 later languages are in their packs (web/src/i18n/packs/<code>.json),
 // through withPacks. The 23 languages other than so yo ha am ku ps ml are Sonnet drafts of the add-on 0072-add237 split,
 // translated from the Arabic after the written search
-// (relay/w1/0072-review-queue/translation-search-all-home255-builder256-strings.md) and waiting for the Opus review
+// (relay/w1/0072-review-queue/translation-search-all-home255-builder256-strings.md), with the Opus review done (stage E2)
 // (relay/w1/0072-review-queue/strings255/); so yo ha am ku ps ml (and ko, om lg ln rn ak ff in their interface packs) are
 // Opus translations, Sonnet review pending (stage E2). The names are the board's own (Builder, go.md 15:33).
 import type { Lang } from '../../../../../shared/api'
@@ -382,7 +382,7 @@ const B_ID: BuilderText = {
     'tiles-shamsa': 'Syamsah manuskrip',
     'tiles-khatam': 'Segel manuskrip',
     'tiles-squircle': 'Kotak kaca',
-    'name-niche': 'Mihrab sang Nama',
+    'name-niche': 'Mihrab Nama',
     'name-panel': 'Panel manuskrip',
     'name-arch': 'Lengkung manuskrip',
     'name-lapis': 'Panel lazuardi',
@@ -566,7 +566,7 @@ const B_FR: BuilderText = {
   entryHint: 'Choisissez chaque partie de votre page parmi les modèles prêts à l’emploi, et regardez-la changer sous vos yeux.',
   start: 'Commencer',
   resume: 'Poursuivre votre conception',
-  readyLooks: 'Modèles prêts à l’emploi',
+  readyLooks: 'Modèles prêts',
   stepOf: '{n} sur {total}',
   next: 'Suivant',
   prev: 'Précédent',
@@ -767,7 +767,7 @@ const B_BN: BuilderText = {
   changed: 'ভিত্তির সঙ্গে বদলেছে: {list}',
   readyTitle: 'আপনার পেজ তৈরি',
   apply: 'আমার ডিজাইন গ্রহণ করুন',
-  edit: 'একটি অংশ সম্পাদনা করুন',
+  edit: 'অংশ সম্পাদনা',
   revert: 'ডিফল্ট ডিজাইনে ফিরে যান',
   mine: 'আমার ডিজাইন',
   preview: 'আপনার পেজের প্রাকদর্শন',

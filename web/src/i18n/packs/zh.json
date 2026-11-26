@@ -3093,9 +3093,9 @@
   "codex1": "泥金手抄本 1",
   "codex2": "泥金手抄本 2",
   "codex3": "泥金手抄本 3",
-  "sky1": "辽阔的天空 1",
-  "sky2": "辽阔的天空 2",
-  "sky3": "辽阔的天空 3"
+  "sky1": "延展的天空 1",
+  "sky2": "延展的天空 2",
+  "sky3": "延展的天空 3"
  },
  "web/src/v2/home/builder/strings.ts#BUILDER_TEXT": {
   "title": "设计您的页面",
@@ -3151,9 +3151,9 @@
   "names.codex1-hero": "手抄本 1",
   "names.codex2-hero": "手抄本 2",
   "names.codex3-hero": "手抄本 3",
-  "names.sky1-hero": "辽阔的天空 1",
-  "names.sky2-hero": "辽阔的天空 2",
-  "names.sky3-hero": "辽阔的天空 3",
+  "names.sky1-hero": "延展的天空 1",
+  "names.sky2-hero": "延展的天空 2",
+  "names.sky3-hero": "延展的天空 3",
   "names.next-glyphs": "附太阳符号",
   "names.next-lattice": "泥金表格",
   "names.next-simple": "简洁表格",

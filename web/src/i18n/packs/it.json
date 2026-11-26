@@ -3269,7 +3269,7 @@
  },
  "web/src/v2/home/mihrab/strings.ts#LOOKS_TEXT": {
   "archTitle": "Forma del mihrab",
-  "crestTitle": "Ornamento dell’intestazione",
+  "crestTitle": "Fregio di testata",
   "archLobed": "Polilobato",
   "archIwan": "Iwan",
   "archBand": "Cornice decorata",
@@ -3300,7 +3300,7 @@
   "baseNote": "Le parti in vetro hanno bisogno del cielo dietro, quelle del manoscritto della carta. Così la tua pagina viene sempre bella.",
   "heroTitle": "L’intestazione",
   "heroHint": "Il mihrab, il cielo e ciò che c’è sopra",
-  "tabCrest": "Ornamento dell’intestazione",
+  "tabCrest": "Fregio di testata",
   "tabArch": "Forma del mihrab",
   "nextTitle": "Prossima preghiera",
   "nextHint": "L’ora della prossima preghiera e la tabella del giorno",
