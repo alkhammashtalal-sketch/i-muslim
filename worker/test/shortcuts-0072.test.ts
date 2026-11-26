@@ -12,6 +12,7 @@ import {
   ALLAH_STROKE,
   allahPlacement,
   CALENDAR_EMOJI,
+  DEFAULT_ORDER,
   isDefaultOrder,
   LATIN_EMOJI,
   moveItem,
@@ -25,12 +26,38 @@ import {
   SHORTCUTS_PLACE,
 } from '../../web/src/v2/daily/shortcuts/model'
 import { SHORTCUTS } from '../../web/src/v2/daily/shortcuts/strings-shortcuts'
+import { TODAY } from '../../web/src/v2/daily/strings-today'
 import { parseRoute } from '../../web/src/quran/route'
 
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
 const WEB = path.resolve(import.meta.dirname, '../../web')
 
 describe('the order', () => {
+  it("Talal's default order (add-on 0072-add254 §1)", () => {
+    const talal = ['names', 'prayerLesson', 'wuduLesson', 'adhkar', 'qibla', 'tasbih', 'quran', 'goals', 'times', 'calendar', 'mosques', 'ask']
+    expect([...DEFAULT_ORDER]).toEqual(talal)
+    // every button is in the list, and the twelve come first (a button added later goes after them)
+    expect(SHORTCUT_IDS.slice(0, 12)).toEqual(talal)
+    expect(normalizeOrder(null)).toEqual(talal)
+    // a build without the lessons: the same order without them
+    const all = SHORTCUT_IDS.filter((x) => x !== 'prayerLesson' && x !== 'wuduLesson')
+    expect(normalizeOrder(null, all)).toEqual(talal.filter((x) => x !== 'prayerLesson' && x !== 'wuduLesson'))
+    // the labels: «هو الله», «علّمني الصلاة», «الوضوء», «الأذكار», «القبلة», «المسبحة», «القرآن», «أهدافي», «المواقيت»,
+    // «التقويم», «المساجد», «اسأل»
+    expect(TODAY.ar.tools.names).toBe('هو الله')
+    expect(SHORTCUTS.ar.wuduLesson).toBe('الوضوء')
+    expect([TODAY.ar.tools.adhkar, TODAY.ar.tools.qibla, TODAY.ar.tools.tasbih, SHORTCUTS.ar.quran, TODAY.ar.tools.goals]).toEqual(['الأذكار', 'القبلة', 'المسبحة', 'القرآن', 'أهدافي'])
+    expect([TODAY.ar.tools.times, TODAY.ar.tools.calendar, TODAY.ar.tools.mosques, SHORTCUTS.ar.ask]).toEqual(['المواقيت', 'التقويم', 'المساجد', 'اسأل'])
+  })
+  it('a stored order is kept as it is, and saving the default stores nothing (add-on 0072-add254 §1)', () => {
+    const mine = ['ask', 'times', 'quran', 'names', 'prayerLesson', 'wuduLesson', 'adhkar', 'qibla', 'tasbih', 'goals', 'calendar', 'mosques']
+    expect(normalizeOrder(mine)).toEqual(mine)
+    // the old default, stored by a reader who arranged it back by hand, stays as stored
+    const old = ['prayerLesson', 'wuduLesson', 'names', 'tasbih', 'adhkar', 'quran', 'qibla', 'times', 'calendar', 'mosques', 'goals', 'ask']
+    expect(normalizeOrder(old)).toEqual(old)
+    expect(isDefaultOrder(normalizeOrder(old))).toBe(false)
+    expect(isDefaultOrder([...DEFAULT_ORDER])).toBe(true)
+  })
   it('a missing or broken store gives the default order', () => {
     expect(normalizeOrder(null)).toEqual([...SHORTCUT_IDS])
     expect(normalizeOrder('x')).toEqual([...SHORTCUT_IDS])
@@ -46,9 +73,10 @@ describe('the order', () => {
   it('a button missing from the store comes back after its default neighbour', () => {
     const stored = SHORTCUT_IDS.filter((x) => x !== 'qibla').reverse()
     const out = normalizeOrder(stored)
-    expect(out.indexOf('qibla')).toBe(out.indexOf('quran') + 1)
-    // the first default button, missing, goes first
-    expect(normalizeOrder(SHORTCUT_IDS.slice(1))[0]).toBe('prayerLesson')
+    // add-on 0072-add254 §1: qibla's default neighbour is now adhkar (it was quran)
+    expect(out.indexOf('qibla')).toBe(out.indexOf('adhkar') + 1)
+    // the first default button, missing, goes first (add254: «هو الله», it was prayerLesson)
+    expect(normalizeOrder(SHORTCUT_IDS.slice(1))[0]).toBe('names')
   })
   it('keeps only the buttons this build has', () => {
     const all = SHORTCUT_IDS.filter((x) => x !== 'wuduLesson')

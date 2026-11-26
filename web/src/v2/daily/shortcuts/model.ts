@@ -8,20 +8,32 @@
 // places, for the review and the tests (?shortcuts=off: the «يومك» grid of eight).
 import { deviceStorage } from '../../../storage/device'
 
-export const SHORTCUT_IDS = [
+/** Talal's default order (add-on 0072-add254 §1, 26 November 11:55), in reading order (right to left in Arabic and
+ *  Urdu, left to right otherwise; the DOM order is the same in every language): «هو الله», «علّمني الصلاة», «الوضوء»,
+ *  «الأذكار», «القبلة», «المسبحة», «القرآن», «أهدافي», «المواقيت», «التقويم», «المساجد», «اسأل». It was prayerLesson,
+ *  wuduLesson, names, tasbih, adhkar, quran, qibla, times, calendar, mosques, goals, ask.
+ *  - It is the order of a reader with nothing stored, and the one «إعادة الترتيب الافتراضي» gives.
+ *  - A stored order is never rewritten: muslim.shortcuts.order.v1 exists only for a reader who rearranged (saveOrder
+ *    removes it when the order equals the default), so readers who never rearranged get this order.
+ *  - A button added later goes after these twelve, in the order it is listed here (append it at the end).
+ *  This list is read only by the «يومك» tiles (Shortcuts.tsx) and their tests; the cards of «رتّب يومك» and the widgets
+ *  keep their own lists. */
+export const DEFAULT_ORDER = [
+  'names',
   'prayerLesson',
   'wuduLesson',
-  'names',
-  'tasbih',
   'adhkar',
-  'quran',
   'qibla',
+  'tasbih',
+  'quran',
+  'goals',
   'times',
   'calendar',
   'mosques',
-  'goals',
   'ask',
 ] as const
+/** Every button, in the default order. */
+export const SHORTCUT_IDS = DEFAULT_ORDER
 export type ShortcutId = (typeof SHORTCUT_IDS)[number]
 
 /** Each button's route. «ask» has none: it brings the question box on the home page into view and focuses it. */
