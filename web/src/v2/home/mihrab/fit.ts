@@ -65,12 +65,36 @@ export function useFit(ref: RefObject<HTMLElement | null>, room?: () => number, 
       // a text given its own room (wider than its parent's box) wraps at that room, not at the parent's
       if (wrap && room) el.style.width = `${Math.floor(avail)}px`
     }
-    measure()
-    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(() => requestAnimationFrame(measure)) : null
-    if (el.parentElement) ro?.observe(el.parentElement)
-    const fonts = (document as Document & { fonts?: { ready?: Promise<unknown> } }).fonts
-    fonts?.ready?.then(measure, () => undefined)
-    return () => ro?.disconnect()
+    return watchFit(el, measure)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, deps)
+}
+
+/** Whether a text is laid out at all: inside a frame that is hidden (a «يومك» card's `Framed` section stays hidden
+ *  until its card has content), its width reads 0 and nothing can be measured. */
+export const laidOut = (el: Element) => el.getClientRects().length > 0
+
+/** Runs `measure` for a text now, when the fonts arrive, and whenever its frame (the text's parent) changes size; returns
+ *  the clean-up. A change of size is measured on the next frame, except when the text could not be laid out at the last
+ *  measure (its frame was hidden): then it is measured at once, as the frame appears, so the text never shows in a
+ *  frame sized for nothing (pt «Hadith qudsi do dia» at 430: its cartouche at the 150 px minimum while the qudsi card
+ *  waited for its text, and the next frame's measure never came under a paused clock). */
+export function watchFit(el: HTMLElement, measure: () => void): () => void {
+  let hidden = false
+  const run = () => {
+    hidden = !laidOut(el)
+    measure()
+  }
+  run()
+  const ro =
+    typeof ResizeObserver === 'function' && el.parentElement
+      ? new ResizeObserver(() => {
+          if (hidden) run()
+          else requestAnimationFrame(run)
+        })
+      : null
+  if (el.parentElement) ro?.observe(el.parentElement)
+  const fonts = (document as Document & { fonts?: { ready?: Promise<unknown> } }).fonts
+  fonts?.ready?.then(run, () => undefined)
+  return () => ro?.disconnect()
 }

@@ -5,7 +5,7 @@
 import { useId, useLayoutEffect, useRef, useState } from 'react'
 import { G, G2, GD, LAP, cartoucheD, palmetteD, starPts } from './geo'
 import { Lattice, LapisPattern } from './Hero'
-import { FIT_MIN } from './fit'
+import { FIT_MIN, laidOut, watchFit } from './fit'
 
 /** The cartouche's padding beside the title (the board's «يومك» cartouche is 150 wide for a 45 px title: 105 of ends
  *  and padding). The band runs 28 px in from each side of the page, as on the board's 430. */
@@ -27,7 +27,8 @@ export function TitleBand({ title, id, testId }: { title: string; id?: string; t
     const measure = () => {
       const W = Math.round(el.parentElement?.clientWidth || 430)
       const span = el.firstElementChild as HTMLElement | null
-      if (!span) return
+      // in a hidden frame the title has no width: keep the last geometry until it is shown (watchFit measures it then)
+      if (!span || !laidOut(span)) return
       span.style.removeProperty('font-size')
       span.style.whiteSpace = 'nowrap'
       const natural = span.scrollWidth
@@ -49,12 +50,7 @@ export function TitleBand({ title, id, testId }: { title: string; id?: string; t
       }
       setGeo((g) => (g.cw === cw && g.hh === hh && g.fit === fit && g.wrap === wrap && g.W === W ? g : { cw, hh, fit, wrap, W }))
     }
-    measure()
-    const fonts = (document as Document & { fonts?: { ready?: Promise<unknown> } }).fonts
-    fonts?.ready?.then(measure, () => undefined)
-    const ro = typeof ResizeObserver === 'function' && el.parentElement ? new ResizeObserver(() => requestAnimationFrame(measure)) : null
-    if (el.parentElement) ro?.observe(el.parentElement)
-    return () => ro?.disconnect()
+    return watchFit(el, measure)
   }, [title])
   const { cw, hh, W } = geo
   const x0 = W / 2 - cw / 2
