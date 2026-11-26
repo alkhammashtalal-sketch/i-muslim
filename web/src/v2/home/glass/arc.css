@@ -394,6 +394,7 @@
   margin: 0;
   padding: 18px 0 0;
   padding-inline-start: 22px;
+  align-self: center;
   border: 0;
   border-radius: 999px;
   background: transparent;
@@ -408,8 +409,13 @@
 }
 .g2-ask textarea::placeholder {
   color: #4d5566;
-  white-space: nowrap;
-  text-overflow: clip;
+}
+/* the text-in-frame rule (§5): a long question shrinks, then wraps on two lines inside the capsule, never cut */
+.g2-ask textarea:placeholder-shown {
+  padding-top: 8px;
+  padding-bottom: 4px;
+  font-size: 19px;
+  line-height: 1.25;
 }
 .g2-ask .ask-foot {
   display: contents;

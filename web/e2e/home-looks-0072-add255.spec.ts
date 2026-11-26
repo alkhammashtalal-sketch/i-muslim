@@ -202,6 +202,8 @@ async function frameCheck(page: Page) {
       const a = e.getBoundingClientRect()
       const b = f.getBoundingClientRect()
       if (!a.width || !b.width) continue
+      // kept for screen readers only (1 px, clipped on purpose): not drawn text
+      if (a.width <= 1 && a.height <= 1) continue
       const out = a.left < b.left - 1 || a.right > b.right + 1 || a.top < b.top - 1 || a.bottom > b.bottom + 1
       const clipped = (e as HTMLElement).scrollWidth > (e as HTMLElement).clientWidth + 1 && getComputedStyle(e).overflow !== 'visible'
       if (out || clipped) bad.push(`${name}: «${(e.textContent ?? '').trim().slice(0, 40)}» ${Math.round(a.left)}–${Math.round(a.right)} in ${Math.round(b.left)}–${Math.round(b.right)}`)
