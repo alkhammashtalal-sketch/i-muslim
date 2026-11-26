@@ -2,6 +2,7 @@ import { expect, test, type Page } from '@playwright/test'
 import fs from 'node:fs'
 import path from 'node:path'
 import { noTip } from './helpers/no-tip'
+import { pinLook } from './helpers/look'
 // The answer's first-time tip (V2 c20) is not what these tests are about.
 test.beforeEach(({ page }) => noTip(page))
 
@@ -43,6 +44,8 @@ function headersFile(): Record<string, string> {
 }
 
 test('home page, security headers and installable manifest', async ({ page }) => {
+  // «الأصلي»'s home, the one this test was written for (its three tiles; e2e/helpers/look.ts)
+  await pinLook(page)
   const res = await page.goto('/')
   // The headers come from public/_headers, which Cloudflare applies (next). A local vite or vite preview sends none, so
   // there the same four are read from the file the Worker serves (worker/test/security.test.ts holds it to
@@ -58,7 +61,8 @@ test('home page, security headers and installable manifest', async ({ page }) =>
   // The second version's home page (reply 0032 B, c01): «اسأل» first, then the day card and the sections.
   await expect(page.getByRole('heading', { name: 'اسأل «مسلم»' })).toBeVisible()
   await expect(page.locator('#q')).toBeVisible()
-  await expect(page.locator('.home-tile')).toHaveCount(3)
+  // the Quran and the books (since add220 §3 «مسار البداية» is its own card, `wc-starter`, no longer a tile)
+  await expect(page.locator('.home-tile')).toHaveCount(2)
   await expect(page.getByText('بيانات تجريبية')).toHaveCount(0)
   // vite-plugin-pwa writes the manifest at build time from pwa-manifest.json: vite (dev) answers the path with the app's
   // page, so there the source it is written from is checked.

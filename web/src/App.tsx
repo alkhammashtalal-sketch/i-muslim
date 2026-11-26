@@ -80,11 +80,12 @@ const NativeDevice = lazy(() => import('./native/NativeDevice').then((m) => ({ d
 // its data (reply 0042: no challenge leftovers in the app; its report links point to the repository).
 // The top of «يومك» for every look but «الأصلي»: «السماء» (the default since add-on 0072-add220 §4), «السماء
 // المرسومة» or an instrument, each loaded in its own chunk (HomeSky.tsx); «الأصلي» loads none of it.
-const SkyTop = lazy(() => import('./v2/home/sky/HomeSky'))
-// «السماء في المحراب» (add-on 0072-add255 §2, the default since 1.3.1) and its sections' skins: its own chunk.
-const MihrabHome = lazy(() => import('./v2/home/mihrab/MihrabHome'))
+const SkyTop = lazy(whenOnline(() => import('./v2/home/sky/HomeSky')))
+// «السماء في المحراب» (add-on 0072-add255 §2, the default since 1.3.1) and its sections' skins: its own chunk. With no
+// connection on a first visit, the look waits for it to come back (whenOnline): never an empty app, the offline line shown.
+const MihrabHome = lazy(whenOnline(() => import('./v2/home/mihrab/MihrabHome')))
 // «صمّم صفحتك» (add-on 0072-add256): its own chunk, loaded when opened
-const Builder = lazy(() => import('./v2/home/builder/Builder'))
+const Builder = lazy(whenOnline(() => import('./v2/home/builder/Builder')))
 const Verify = import.meta.env.MODE === 'native' ? null : lazy(() => import('./verify/Verify').then((m) => ({ default: m.Verify })))
 
 /** stage: what is under way while loading (add-on 0071-add4 §2): the search, then the texts in review. */

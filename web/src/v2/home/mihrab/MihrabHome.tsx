@@ -42,19 +42,21 @@ import { useFit } from './fit'
 import { degIso } from './strings'
 import { KINDS, nextOf, phaseOf, skyOf, type Times } from './sunpath'
 import type { KaabaState } from './kaaba-state'
+import { whenOnline } from '../../../lazy-screens'
 import GEO from './geometry.gen.json'
 import './mihrab.css'
 
 // add255 §3: the other looks' skins, each look in its own chunk (sections/parts.ts), loaded only when a skin of it is
 // used (registry.ts names each skin's chunk)
+// (with no connection on a first visit, each waits for it to come back: whenOnline)
 const CHUNKS: Record<string, () => Promise<LookChunk>> = {
-  codex: () => import('../codex/Codex1'),
-  codex2: () => import('../codex/Codex2'),
-  codex3: () => import('../codex/Codex3'),
-  glass: () => import('../glass/Sky1'),
-  arc: () => import('../glass/arc'),
-  sky2: () => import('../glass/Sky2'),
-  sky3: () => import('../glass/Sky3'),
+  codex: whenOnline(() => import('../codex/Codex1')),
+  codex2: whenOnline(() => import('../codex/Codex2')),
+  codex3: whenOnline(() => import('../codex/Codex3')),
+  glass: whenOnline(() => import('../glass/Sky1')),
+  arc: whenOnline(() => import('../glass/arc')),
+  sky2: whenOnline(() => import('../glass/Sky2')),
+  sky3: whenOnline(() => import('../glass/Sky3')),
 }
 /** The chunks this page needs, loaded once each (null until all are in). */
 function useChunks(skins: Record<string, string>) {
