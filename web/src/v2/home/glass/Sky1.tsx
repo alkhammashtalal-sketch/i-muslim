@@ -19,7 +19,7 @@ import { prayerState } from '../../daily/prayer-state'
 import { cardName } from '../yourday/names'
 import type { CardId } from '../yourday/model'
 import type { YourDaySkin } from '../sections/context'
-import { useFit } from '../mihrab/fit'
+import { roomTo, useFit } from '../mihrab/fit'
 import { KINDS, THEMES, labelsOf, pathOf, prayerU, sunOf, U0, U1, uOf, xy, type Box, type SkyKey, type Times } from '../mihrab/sunpath'
 import { sparklePts, type PrayerKey } from '../mihrab/geo'
 import GEO from '../mihrab/geometry.gen.json'
@@ -36,9 +36,10 @@ const DAY_SKY = '#24508f 0%,#3768ad 9%,#5a87c4 17%,#86a9d6 26%,#b7cbe0 34%,#d9dd
 const LOWER = '#b7cbe0 34%,#d9dde0 42%,#e8e2d6 55%,#efe4cf 70%,#f2dfc0 86%,#efd2ab 100%'
 export const sky1Gradient = (sky: SkyKey) => (sky === 'noon' || sky === 'maghrib' ? DAY_SKY : `${THEMES[sky].sky},${LOWER}`)
 
-function Fit({ className, children, lang }: { className: string; children: ReactNode; lang?: string }) {
+function Fit({ className, children, lang, room }: { className: string; children: ReactNode; lang?: string; room?: string }) {
   const r = useRef<HTMLSpanElement>(null)
-  useFit(r, undefined, [children])
+  // room: a selector of the card whose far edge the text may run to (fit.ts roomTo)
+  useFit(r, room ? () => (r.current ? roomTo(r.current, room) : 0) : undefined, [children])
   return (
     <span ref={r} className={`${className} mh-fit`} lang={lang}>
       {children}
@@ -186,7 +187,9 @@ export function Sky1Next({ lang, times, now, onCity }: { lang: string; times: Ti
       </div>
       <a className="g1-next-main mh-next-main" href="/today/times" onClick={(e) => (e.preventDefault(), openToday('/today/times'))}>
         <span className="g1-next-name mh-next-name">
-          {tt.prayers[next]} {at(next)}
+          <Fit className="g1-next-name-t" room=".g1-next">
+            {tt.prayers[next]} {at(next)}
+          </Fit>
         </span>{' '}
         <span className="g1-next-in mh-next-in">{when}</span>
       </a>
