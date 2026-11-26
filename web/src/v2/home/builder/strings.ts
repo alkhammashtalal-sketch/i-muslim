@@ -150,7 +150,7 @@ const EN: BuilderText = {
   stepOf: '{n} of {total}',
   next: 'Next',
   prev: 'Back',
-  close: 'Close',
+  close: 'Back',
   baseTitle: 'Choose your page’s base',
   baseHint: 'The base is under everything. After it, we show you only the parts that suit it.',
   basePaper: 'Manuscript paper',
