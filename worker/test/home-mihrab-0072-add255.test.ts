@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest'
+import { readFileSync } from 'node:fs'
+import { resolve } from 'node:path'
 import GEO from '../../web/src/v2/home/mihrab/geometry.gen.json'
 import { Arch, cartoucheD, crescentD, kaabaPolys, starPts } from '../../web/src/v2/home/mihrab/geo'
 import { BOX, KINDS, U_ANCHOR, U_START, alt, labelsOf, nextOf, pathOf, phaseOf, prayerU, skyOf, sunOf, uOf, xy, type Times } from '../../web/src/v2/home/mihrab/sunpath'
@@ -32,8 +34,22 @@ describe('the board geometry, ported (gen3 Arch, star_pts, cartouche_d; gen7; ge
     expect(cartoucheD(99, 7, 232, 36)).toBe('M121.3 7.0 L308.7 7.0 C321.0 7.0 323.2 25.0 331.0 25.0 C323.2 25.0 321.0 43.0 308.7 43.0 L121.3 43.0 C109.0 43.0 106.8 25.0 99.0 25.0 C106.8 25.0 109.0 7.0 121.3 7.0 Z')
     const k = kaabaPolys(38, 40.5, 0.92)
     expect(k.top).toBe('38.00,30.38 48.12,34.98 38.00,39.58 27.88,34.98')
-    // the crescent opens toward the page centre (flip: the moon on the right)
-    expect(crescentD(386, 166, 19, true)).toMatch(/^M\d/)
+  })
+  it('the header crescent as the app icon: gen7.crescent_emblem flip=False, bulge on the left, open to the right (Talal 26 Nov 21:20)', () => {
+    // gen7.crescent_emblem(386, 166, 19) and (388, 168, 12.5) with flip=False, as the generator writes them
+    expect(crescentD(386, 166, 19, false)).toBe('M400.93 177.75 A19 19 0 1 1 389.33 147.29 A16.34 16.34 0 1 0 400.93 177.75 Z')
+    expect(crescentD(388, 168, 12.5, false)).toBe('M397.82 175.73 A12.5 12.5 0 1 1 390.19 155.69 A10.75 10.75 0 1 0 397.82 175.73 Z')
+    // both horn tips right of the centre: the opening faces the screen edge, never the page centre
+    for (const [cx, cy, R] of [[386, 166, 19], [388, 168, 12.5]] as const) {
+      const xs = [...crescentD(cx, cy, R, false).matchAll(/[MA][^MAZ]*?(-?\d+\.\d+) (-?\d+\.\d+)\s*(?=A|Z)/g)].map((m) => +m[1])
+      expect(xs.length).toBe(3)
+      for (const x of xs) expect(x).toBeGreaterThan(cx)
+    }
+    // every header in every look draws the crescent with flip=false (fixed side and shape, no flip toward the centre)
+    const hero = readFileSync(resolve(import.meta.dirname, '../../web/src/v2/home/mihrab/Hero.tsx'), 'utf8')
+    const calls = [...hero.matchAll(/crescentD\(([^)]*)\)/g)].map((m) => m[1])
+    expect(calls.length).toBe(2)
+    for (const c of calls) expect(c.trim().endsWith('false')).toBe(true)
   })
   it('the seeded parts are the board’s own (three ridges, the stars of three skies, the niche)', () => {
     expect(GEO.ridges).toHaveLength(3)

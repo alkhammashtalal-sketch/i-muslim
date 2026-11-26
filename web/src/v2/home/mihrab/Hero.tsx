@@ -21,7 +21,7 @@ const SUN_C = [44, 166] as const
 const MOON_C = [386, 166] as const
 const STAR_Y = APEX - 20
 const RAYS = sunRays(SUN_C[0], SUN_C[1], 14)
-const CRESCENT = crescentD(MOON_C[0], MOON_C[1], 19, true)
+const CRESCENT = crescentD(MOON_C[0], MOON_C[1], 19, false)
 const SPARKLES: [number, number, number][] = [
   [372, 212, 2.6], [394, 224, 2], [408, 206, 2.2], [382, 244, 1.6], [404, 250, 1.5],
   [26, 212, 2.6], [48, 224, 2], [62, 206, 2.2], [34, 246, 1.6], [56, 252, 1.5],
@@ -175,7 +175,9 @@ function SunPath({ sky, times, now, next, names, at }: { sky: SkyKey; times: Tim
  *  star, the date and the path keep their places in all three. */
 export type ArchKind = 'lobed' | 'iwan' | 'band'
 /** The header's ornament (add255 §3, «زينة الرأس», board Crest, gen7.crest_svg): «فجر ذهبي» (the default), «مثل
- *  الأيقونة» and «تاج المخطوطة»; the sun on the left and the moon on the right in all three (§2.3, fixed). */
+ *  الأيقونة» and «تاج المخطوطة»; the sun on the left and the moon on the right in all three (§2.3, fixed);
+ *  the crescent as in the app icon, bulge on the left and open to the right toward the screen edge, never flipped toward
+ *  the centre (gen7 crescent_emblem flip=False, Talal 26 Nov 21:20). */
 export type CrestKind = 'dawn' | 'icon' | 'crown'
 
 const IWAN = new ArchP(215, 300 + 54, 178, 70 + 60, HB)
@@ -197,7 +199,7 @@ const ICON_SPARKLES: [number, number, number][] = [
 /** gen7 'crown': the title's cartouche and the two medallions (the sun's on the left, the moon's on the right). */
 const CROWN = { x: 215 - 75, y: 50, w: 150, h: 48, sun: [42, 168] as const, moon: [388, 168] as const, R: 23 }
 const CROWN_RAYS = sunRays(CROWN.sun[0], CROWN.sun[1], 8.5)
-const CROWN_CRESCENT = crescentD(CROWN.moon[0], CROWN.moon[1], 12.5, true)
+const CROWN_CRESCENT = crescentD(CROWN.moon[0], CROWN.moon[1], 12.5, false)
 
 /** gen7.medallion: a lapis disc in a gold ring with a ring of 20 pearls. */
 const Medallion = ({ cx, cy, R }: { cx: number; cy: number; R: number }) => (
