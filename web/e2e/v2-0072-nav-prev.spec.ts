@@ -157,10 +157,13 @@ test.describe('«شارك العلم»: the fan (add-on 0072-add169 §١)', () =
       const box = (await fan.boundingBox())!
       const y = box.y + box.height / 2
       const x = box.x + box.width / 2
-      const back = lang === 'ar' ? -120 : 120
+      const back = lang === 'ar' ? -66 : 66
       await page.mouse.move(x, y)
+      // held still before the release, as e2e/v2-0072-cards-fan.spec.ts drags: since add-on 0072-add253 §1.1 the cards follow
+      // the finger 1:1 and a release in motion flings them on by its speed (here past several cards)
       await page.mouse.down()
       for (let k = 1; k <= 6; k++) await page.mouse.move(x + (back * k) / 6, y)
+      await page.waitForTimeout(80)
       await page.mouse.up()
       await expect(pager).toHaveAttribute('data-at', String(n - 2))
     })
