@@ -11,8 +11,14 @@
 // - add-on 0072-add255 §2 (Talal 26 November, 14:19 «موافق», 14:25 «نضيفها في 1.3.1»): «السماء في المحراب» (`mihrab`, the
 //   board HomeFinal2) is the new default, first in the list; every look before it stays (add222). A reader on the default
 //   (nothing stored: the default is never written, settings.ts) moves to it; a reader who chose a look keeps it.
-export const HOME_LOOKS = ['mihrab', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'] as const
+// - add255 §3: the other looks of today's boards, after the default and before the earlier ones: «المخطوطة المذهّبة ١»
+//   (`codex1`, board PremiumCodex). The mihrab's shape and the header's ornament are sub-options of the default (below).
+export const HOME_LOOKS = ['mihrab', 'codex1', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'] as const
 export type HomeLook = (typeof HOME_LOOKS)[number]
+/** The looks of add255 (built from section skins in their own chunks): never drawn by the sky's engine. */
+export const NEW_LOOKS = ['mihrab', 'codex1'] as const
+export type NewLook = (typeof NEW_LOOKS)[number]
+export const isNewLook = (look: HomeLook): look is NewLook => (NEW_LOOKS as readonly string[]).includes(look)
 export const HOME_LOOK_DEFAULT: HomeLook = 'mihrab'
 export const isHomeLook = (x: unknown): x is HomeLook => typeof x === 'string' && (HOME_LOOKS as readonly string[]).includes(x)
 /** A stored value → the look; anything unknown (an older app, a typo, nothing) is the default, «السماء في المحراب». */
@@ -56,3 +62,15 @@ export const drawsQibla = (look: HomeLook) => look === 'khalil' || look === 'mag
 /** The looks whose home is «السماء» (the full sky at the top, add220 §4): «السماء» itself and «السماء كلها», which adds the
  *  pill that opens the viewer (release 1.3.1). */
 export const isFullSky = (look: HomeLook): look is 'sky' | 'viewer' => look === 'sky' || look === 'viewer'
+
+// add255 §3: the default look's two sub-options in «مظهر يومك», kept with the other settings (`arch`, `crest`; absent
+// means the default, never written): the mihrab's shape («شكل المحراب») and the header's ornament («زينة الرأس»).
+export const MIHRAB_ARCHES = ['lobed', 'iwan', 'band'] as const
+export type MihrabArch = (typeof MIHRAB_ARCHES)[number]
+export const MIHRAB_CRESTS = ['dawn', 'icon', 'crown'] as const
+export type MihrabCrest = (typeof MIHRAB_CRESTS)[number]
+export const archOf = (x: unknown): MihrabArch => ((MIHRAB_ARCHES as readonly unknown[]).includes(x) ? (x as MihrabArch) : 'lobed')
+export const crestOf = (x: unknown): MihrabCrest => ((MIHRAB_CRESTS as readonly unknown[]).includes(x) ? (x as MihrabCrest) : 'dawn')
+/** The skins the sub-options choose (sections/registry.ts), for the default look only. */
+export const variantSkins = (look: HomeLook, arch: unknown, crest: unknown): { hero?: string; crest?: string } =>
+  look === 'mihrab' ? { hero: `mihrab-${archOf(arch)}`, crest: `crest-${crestOf(crest)}` } : {}

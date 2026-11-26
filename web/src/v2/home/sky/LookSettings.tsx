@@ -7,7 +7,8 @@
 // (QiblaGlyph.tsx). Native radios: arrows move the choice (in either direction of writing), and the group is named for
 // what the mark shows.
 import type { Lang } from '../../../../../shared/api'
-import { HOME_LOOKS, HOME_LOOK_DEFAULT, QIBLA_DEFAULT, QIBLA_STYLES, changesSkyOnly, drawsQibla, lookChange, type HomeLook, type QiblaStyle } from './look'
+import { HOME_LOOKS, HOME_LOOK_DEFAULT, MIHRAB_ARCHES, MIHRAB_CRESTS, QIBLA_DEFAULT, QIBLA_STYLES, archOf, changesSkyOnly, crestOf, drawsQibla, lookChange, type HomeLook, type MihrabArch, type MihrabCrest, type QiblaStyle } from './look'
+import { looksText, type LooksText } from '../mihrab/strings'
 import { CubeA, SealB } from './QiblaGlyph'
 import { SKY_TEXT, fill, lookName } from './strings'
 import { showLookToast } from './look-toast'
@@ -16,7 +17,8 @@ import { creditText, OPEN_METEO_SITE } from './weather-credit'
 import './look-settings.css'
 
 export type LookPatch = { look: HomeLook; lookHistory: HomeLook[] }
-export function LookSettings({ lang, value, history = [], onChange, qibla = QIBLA_DEFAULT, onQibla }: { lang: Lang; value: HomeLook; history?: HomeLook[]; onChange: (patch: LookPatch) => void; qibla?: QiblaStyle; onQibla?: (style: QiblaStyle) => void }) {
+export type VariantPatch = { arch?: MihrabArch; crest?: MihrabCrest }
+export function LookSettings({ lang, value, history = [], onChange, qibla = QIBLA_DEFAULT, onQibla, arch, crest, onVariant }: { lang: Lang; value: HomeLook; history?: HomeLook[]; onChange: (patch: LookPatch) => void; qibla?: QiblaStyle; onQibla?: (style: QiblaStyle) => void; arch?: MihrabArch; crest?: MihrabCrest; onVariant?: (patch: VariantPatch) => void }) {
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
   const pick = (next: HomeLook) => {
     const patch = lookChange(value, history, next)
@@ -77,6 +79,8 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
           ))}
         </div>
       </div>
+      {/* add255 §3: the default look's sub-options, under it while it is the look */}
+      {onVariant && value === 'mihrab' && <MihrabVariants lang={lang} arch={archOf(arch)} crest={crestOf(crest)} onVariant={onVariant} />}
       {/* D7 (weather-credit.ts, approved: in every build): the weather's source under the sky's looks */}
       {changesSkyOnly(value) && <WeatherSource lang={lang} />}
       {onQibla && drawsQibla(value) && (
@@ -100,6 +104,32 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
         </div>
       )}
     </section>
+  )
+}
+
+const ARCH_KEY: Record<MihrabArch, keyof LooksText> = { lobed: 'archLobed', iwan: 'archIwan', band: 'archBand' }
+const CREST_KEY: Record<MihrabCrest, keyof LooksText> = { dawn: 'crestDawn', icon: 'crestIcon', crown: 'crestCrown' }
+/** «شكل المحراب» and «زينة الرأس» (add255 §3): native radios, each name in a chip that grows with it (§5). */
+function MihrabVariants({ lang, arch, crest, onVariant }: { lang: Lang; arch: MihrabArch; crest: MihrabCrest; onVariant: (patch: VariantPatch) => void }) {
+  const lt = looksText(lang)
+  const group = <K extends string>(name: 'arch' | 'crest', title: string, ids: readonly K[], value: K, key: Record<K, keyof LooksText>, set: (v: K) => void) => (
+    <div className="v2-look-variant" data-testid={`look-variant-${name}`}>
+      <h4 id={`set-look-${name}`}>{title}</h4>
+      <div className="v2-look-chips" role="radiogroup" aria-labelledby={`set-look-${name}`}>
+        {ids.map((id) => (
+          <label key={id} className="v2-look-chip" data-testid={`look-${name}-${id}`}>
+            <input type="radio" name={`look-${name}`} value={id} checked={value === id} onChange={() => set(id)} />
+            <span>{lt[key[id]]}</span>
+          </label>
+        ))}
+      </div>
+    </div>
+  )
+  return (
+    <div className="v2-look-variants">
+      {group('arch', lt.archTitle, MIHRAB_ARCHES, arch, ARCH_KEY, (v) => onVariant({ arch: v }))}
+      {group('crest', lt.crestTitle, MIHRAB_CRESTS, crest, CREST_KEY, (v) => onVariant({ crest: v }))}
+    </div>
   )
 }
 

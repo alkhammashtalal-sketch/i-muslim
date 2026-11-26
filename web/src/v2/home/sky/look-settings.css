@@ -371,3 +371,55 @@
 .v2-look-sheet .v2-qibla input:checked ~ .v2-qibla-tile {
   outline-color: #c9a04e;
 }
+
+/* add255 §3: the default look's sub-options, chips that size to their names (the text-in-frame rule, §5) */
+.v2-look-variants {
+  display: grid;
+  gap: 12px;
+  margin-top: 14px;
+}
+.v2-look-variant h4 {
+  margin: 0 0 8px;
+  font-size: 0.9375rem;
+}
+.v2-look-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.v2-look-chip {
+  position: relative;
+  display: inline-flex;
+  max-width: 100%;
+  cursor: pointer;
+}
+.v2-look-chip input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.v2-look-chip span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(167, 127, 51, 0.6);
+  background: rgba(255, 250, 236, 0.5);
+  color: #13306b;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.v2-look-chip input:checked + span {
+  background: #13306b;
+  border-color: #13306b;
+  color: #f4ead2;
+}
+.v2-look-chip input:focus-visible + span {
+  outline: 2px solid #b8913f;
+  outline-offset: 2px;
+}

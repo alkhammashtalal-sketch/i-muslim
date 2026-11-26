@@ -9,7 +9,9 @@
 // worker/test/home-sections-0072-add255.test.ts.
 import type { HomeLook } from '../sky/look'
 
-export const SECTION_IDS = ['base', 'hero', 'band', 'next', 'ask', 'tiles', 'name', 'cards', 'footer', 'nav'] as const
+// `crest`: the hero's ornament over the mihrab (add255 §3 «زينة الرأس», the builder's second tab of «الرأس», add256 §2):
+// drawn only by a mihrab hero; 'none' under every other hero.
+export const SECTION_IDS = ['base', 'hero', 'crest', 'band', 'next', 'ask', 'tiles', 'name', 'cards', 'footer', 'nav'] as const
 export type SectionId = (typeof SECTION_IDS)[number]
 export type Base = 'paper' | 'sky'
 export type SkinBase = Base | 'both'
@@ -17,7 +19,9 @@ export type SkinBase = Base | 'both'
 /** One skin of one section. `chunk`: the lazily loaded chunk that draws it ('main' for the skins the app always has:
  *  today's looks, wrapped as they are). `legacy`: a skin that wraps today's page exactly (pixel-identical). `none`: the
  *  section is not drawn by this skin (the look has no such part, or another skin of the look draws it). */
-export type SkinDef = { id: string; section: SectionId; base: SkinBase; chunk: 'main' | 'mihrab'; legacy?: true; none?: true }
+export type SkinDef = { id: string; section: SectionId; base: SkinBase; chunk: 'main' | 'mihrab' | 'codex'; legacy?: true; none?: true; tab?: 'crest' | 'arch' }
+/** The chunks a skin may need, in the order they load. */
+export type Chunk = SkinDef['chunk']
 
 const skin = (section: SectionId, id: string, base: SkinBase, chunk: SkinDef['chunk'], extra: Partial<SkinDef> = {}): SkinDef => ({ id, section, base, chunk, ...extra })
 
@@ -28,28 +32,44 @@ export const SKINS: readonly SkinDef[] = [
   skin('base', 'paper', 'paper', 'main'),
   skin('base', 'sky', 'sky', 'main'),
   // hero: the top of the page
-  skin('hero', 'mihrab-lobed', 'paper', 'mihrab'),
+  // the mihrab's shape (add255 §3 «شكل المحراب»): المفصّص (the default), إيوان, إطار مزخرف
+  skin('hero', 'mihrab-lobed', 'paper', 'mihrab', { tab: 'arch' }),
+  skin('hero', 'mihrab-iwan', 'paper', 'mihrab', { tab: 'arch' }),
+  skin('hero', 'mihrab-band', 'paper', 'mihrab', { tab: 'arch' }),
+  // المخطوطة المذهّبة ١ (board PremiumCodex): the sky over the folio, on paper
+  skin('hero', 'codex1-hero', 'paper', 'codex'),
   skin('hero', 'legacy-sky', 'sky', 'main', { legacy: true }),
   skin('hero', 'legacy-instrument', 'sky', 'main', { legacy: true }),
   skin('hero', 'none', 'both', 'main', { none: true }),
+  // the ornament over the mihrab (add255 §3 «زينة الرأس», board Crest): فجر ذهبي (the default), مثل الأيقونة, تاج المخطوطة
+  skin('crest', 'crest-dawn', 'paper', 'mihrab', { tab: 'crest' }),
+  skin('crest', 'crest-icon', 'paper', 'mihrab', { tab: 'crest' }),
+  skin('crest', 'crest-crown', 'paper', 'mihrab', { tab: 'crest' }),
+  skin('crest', 'none', 'both', 'main', { none: true }),
   // the gold band under the hero, with the qibla in its centre
   skin('band', 'band-kaaba', 'paper', 'mihrab'),
   skin('band', 'none', 'both', 'main', { none: true }),
   // the next prayer
   skin('next', 'next-glyphs', 'paper', 'mihrab'),
+  skin('next', 'next-gilded', 'paper', 'codex'),
   skin('next', 'legacy-line', 'both', 'main', { legacy: true }),
   // the question box (AskCard's behaviour, its voice session included, lives once; a skin only frames it)
   skin('ask', 'ask-capsule', 'paper', 'mihrab'),
+  skin('ask', 'ask-codex1', 'paper', 'codex'),
   skin('ask', 'legacy-card', 'both', 'main', { legacy: true }),
   // «يومك»'s tiles, the Name of the day, and the day's cards (YourDay's order and gestures live once)
   skin('tiles', 'tiles-stars', 'paper', 'mihrab'),
+  skin('tiles', 'tiles-shamsa', 'paper', 'codex'),
   skin('tiles', 'legacy-yourday', 'both', 'main', { legacy: true }),
   skin('name', 'name-niche', 'paper', 'mihrab'),
+  skin('name', 'name-panel', 'paper', 'codex'),
   skin('name', 'legacy-yourday', 'both', 'main', { legacy: true }),
   skin('cards', 'cards-surah', 'paper', 'mihrab'),
+  skin('cards', 'cards-codex1', 'paper', 'codex'),
   skin('cards', 'legacy-yourday', 'both', 'main', { legacy: true }),
   // the page's foot
   skin('footer', 'footer-colophon', 'paper', 'mihrab'),
+  skin('footer', 'footer-codex', 'paper', 'codex'),
   skin('footer', 'legacy-footer', 'both', 'main', { legacy: true }),
   // the bar at the bottom: the app's own in every look
   skin('nav', 'app-nav', 'both', 'main', { legacy: true }),
@@ -62,7 +82,7 @@ const LEGACY_BODY = { tiles: 'legacy-yourday', name: 'legacy-yourday', cards: 'l
 const legacy = (id: HomeLook, hero: string): LookDef => ({
   id,
   base: 'sky',
-  skins: { base: 'sky', hero, band: 'none', next: 'legacy-line', ask: 'legacy-card', ...LEGACY_BODY },
+  skins: { base: 'sky', hero, crest: 'none', band: 'none', next: 'legacy-line', ask: 'legacy-card', ...LEGACY_BODY },
 })
 
 /** The looks of «مظهر يومك», each a list of skins. */
@@ -71,7 +91,13 @@ export const LOOKS: Record<HomeLook, LookDef> = {
   mihrab: {
     id: 'mihrab',
     base: 'paper',
-    skins: { base: 'paper', hero: 'mihrab-lobed', band: 'band-kaaba', next: 'next-glyphs', ask: 'ask-capsule', tiles: 'tiles-stars', name: 'name-niche', cards: 'cards-surah', footer: 'footer-colophon', nav: 'app-nav' },
+    skins: { base: 'paper', hero: 'mihrab-lobed', crest: 'crest-dawn', band: 'band-kaaba', next: 'next-glyphs', ask: 'ask-capsule', tiles: 'tiles-stars', name: 'name-niche', cards: 'cards-surah', footer: 'footer-colophon', nav: 'app-nav' },
+  },
+  // add255 §3: المخطوطة المذهّبة ١ (board PremiumCodex), on paper
+  codex1: {
+    id: 'codex1',
+    base: 'paper',
+    skins: { base: 'paper', hero: 'codex1-hero', crest: 'none', band: 'none', next: 'next-gilded', ask: 'ask-codex1', tiles: 'tiles-shamsa', name: 'name-panel', cards: 'cards-codex1', footer: 'footer-codex', nav: 'app-nav' },
   },
   // today's looks, wrapped as they are (add222: no look is ever removed)
   sky: legacy('sky', 'legacy-sky'),

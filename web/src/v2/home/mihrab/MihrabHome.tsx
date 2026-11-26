@@ -32,7 +32,7 @@ import type { LookDef } from '../sections/registry'
 import { cardName } from '../yourday/names'
 import type { CardId } from '../yourday/model'
 import { G, G2, GD, LAP, starPts, glyphRays, type PrayerKey } from './geo'
-import { HB, Hero, LapisPattern, type HeroData } from './Hero'
+import { HB, Hero, LapisPattern, type ArchKind, type CrestKind, type HeroData } from './Hero'
 import { KaabaMedal } from './Kaaba'
 import { TitleBand } from './TitleBand'
 import { useFit } from './fit'
@@ -382,7 +382,7 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
     const root = document.documentElement
     root.dataset.homeLook = 'mihrab'
     // the hero's own header replaces the app's top bar only when this look's hero is drawn
-    if (home && S.hero === 'mihrab-lobed') root.dataset.homeMihrab = ''
+    if (home && (S.hero.startsWith('mihrab-') || S.hero.startsWith('codex'))) root.dataset.homeMihrab = ''
     else delete root.dataset.homeMihrab
     return () => {
       delete root.dataset.homeLook
@@ -450,9 +450,9 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
   )
 
   const heroEl =
-    S.hero === 'mihrab-lobed' ? (
+    S.hero.startsWith('mihrab-') ? (
       <div ref={outer} className="mh-hero" data-testid="mihrab-hero-box" style={{ height: `calc(${HB}px * var(--s) + var(--mh-extra))` }}>
-        {data && <Hero data={data} still={still} header={<Header h={header} lang={lang} />} date={date} />}
+        {data && <Hero data={data} still={still} header={<Header h={header} lang={lang} />} date={date} arch={S.hero.slice(7) as ArchKind} crest={(S.crest.startsWith('crest-') ? S.crest.slice(6) : 'dawn') as CrestKind} />}
       </div>
     ) : S.hero === 'none' ? null : (
       legacy.hero

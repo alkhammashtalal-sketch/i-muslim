@@ -4,16 +4,16 @@
 // sources (web/public/sky/names.json, constellations.json) as they are.
 import type { Lang } from '../../../../../shared/api'
 import type { PhaseName } from './engine/astro'
-import type { HomeLook } from './look'
+import type { HomeLook, NewLook } from './look'
 import { withPacks } from '../../../i18n/pack-core'
-import { mihrabText } from '../mihrab/strings'
+import { looksText, mihrabText } from '../mihrab/strings'
 import type { BaseLang } from '../../../../../shared/langs'
 
 export type SkyText = {
   section: string
   hint: string
   /** today's looks; «السماء في المحراب» (add255) has its name in ../mihrab/strings.ts (lookName below) */
-  names: Record<Exclude<HomeLook, 'mihrab'>, string>
+  names: Record<Exclude<HomeLook, NewLook>, string>
   isDefault: string
   /** «رمز القبلة» in «مظهر يومك» (the compass looks only): its title, a line on what it shows, and the two styles' names */
   qiblaMark: string
@@ -670,5 +670,5 @@ const SKY_TEXT_BASE: Record<BaseLang, SkyText> = {
 }
 export const SKY_TEXT: Record<Lang, SkyText> = withPacks<SkyText>('web/src/v2/home/sky/strings.ts#SKY_TEXT', SKY_TEXT_BASE)
 /** A look's name in «مظهر يومك», the new default's from its own table (add-on 0072-add255). */
-export const lookName = (lang: Lang, id: HomeLook) => (id === 'mihrab' ? mihrabText(lang).lookName : (SKY_TEXT[lang] ?? SKY_TEXT.ar).names[id])
+export const lookName = (lang: Lang, id: HomeLook) => (id === 'mihrab' ? mihrabText(lang).lookName : id === 'codex1' ? looksText(lang).codex1 : (SKY_TEXT[lang] ?? SKY_TEXT.ar).names[id])
 export const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''))

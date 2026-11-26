@@ -49,3 +49,45 @@ export const MIHRAB_KEYS = Object.keys(MIHRAB_TEXT.ar) as (keyof MihrabText)[]
  *  C, fix 1): the bearing and its «°» are one left-to-right isolate (U+2066 … U+2069), so in a right-to-left line the
  *  sign stands after the number as in «244°», not on its far side. Pure (worker/test/home-mihrab-0072-add255.test.ts). */
 export const qiblaDegText = (template: string, deg: string) => template.replace('{deg}°', `⁦${deg}°⁩`).replace('{deg}', `⁦${deg}⁩`)
+
+/** add255 §3: the names in «مظهر يومك» for the default look's two sub-options and for the other looks (Arabic and
+ *  English only in this stage, as MIHRAB_TEXT; the names are the boards' own). */
+export type LooksText = {
+  /** the two groups under «السماء في المحراب» */
+  archTitle: string
+  crestTitle: string
+  archLobed: string
+  archIwan: string
+  archBand: string
+  crestDawn: string
+  crestIcon: string
+  crestCrown: string
+  /** the look «المخطوطة المذهّبة ١» */
+  codex1: string
+}
+const LOOKS_TEXT: { ar: LooksText; en: LooksText } = {
+  ar: {
+    archTitle: 'شكل المحراب',
+    crestTitle: 'زينة الرأس',
+    archLobed: 'المفصّص',
+    archIwan: 'إيوان',
+    archBand: 'إطار مزخرف',
+    crestDawn: 'فجر ذهبي',
+    crestIcon: 'مثل الأيقونة',
+    crestCrown: 'تاج المخطوطة',
+    codex1: 'المخطوطة المذهّبة ١',
+  },
+  en: {
+    archTitle: 'Mihrab shape',
+    crestTitle: 'Header ornament',
+    archLobed: 'Lobed',
+    archIwan: 'Iwan',
+    archBand: 'Decorated frame',
+    crestDawn: 'Golden dawn',
+    crestIcon: 'Like the icon',
+    crestCrown: 'Manuscript crown',
+    codex1: 'The gilded manuscript 1',
+  },
+}
+export const looksText = (lang: Lang): LooksText => (lang === 'ar' ? LOOKS_TEXT.ar : LOOKS_TEXT.en)
+export const LOOKS_KEYS = Object.keys(LOOKS_TEXT.ar) as (keyof LooksText)[]

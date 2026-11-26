@@ -1002,3 +1002,16 @@
 .mh-page .mh-card .wc-headrow > .wc-h + .wc-h {
   display: none;
 }
+
+/* ---- add255 §3: the header's ornaments (gen7.header_html): «مثل الأيقونة» without the glow, «تاج المخطوطة» with «مسلم»
+ * in lapis inside the cartouche */
+.mh-hero-in[data-crest='icon'] .mh-brand {
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.3);
+}
+.mh-hero-in[data-crest='crown'] .mh-brand {
+  top: 52px;
+  font-size: 30px;
+  line-height: 48px;
+  color: #13306b;
+  text-shadow: none;
+}
