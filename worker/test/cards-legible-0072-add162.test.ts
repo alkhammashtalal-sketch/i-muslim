@@ -163,7 +163,7 @@ describe('a text with no stop a card holds (add-on 0072-add162 §2)', () => {
     Array.from({ length: 120 }, (_, i) => (i % 2 ? 'حدثنا' : `آخر${i}`)).join(' '),
   ].join(' ')
   const qdeck = deckBase('ar', 'تفسير', 'ayah', [{ id: 'q', label: 'ابن كثير', heading: 'ابن كثير', blocks: [{ kind: 'quote', text: quoted, lang: 'ar', dir: 'rtl', source: 'تفسير ابن كثير' }], tone: 'ayah' }])
-  it('a tafsir with no stop quoting a hadith and an ayah: the last-resort cut only between words outside every quotation (add-on 0072-add163 §٤ fix 7)', () => {
+  it('a tafsir with no stop quoting a hadith and an ayah: the last-resort cut only between words outside every quotation (add-on 0072-add163 §٤ fix 7)', async () => {
     const spans: [string, string][] = [['«', '»'], ['{', '}'], ['"', '"'], ['(', ')'], ['[', ']']]
     const inside = (at: number) =>
       spans.some(([o, c]) => {
@@ -173,7 +173,9 @@ describe('a text with no stop a card holds (add-on 0072-add162 §2)', () => {
         return close >= at
       })
     let cuts = 0
-    for (const style of model.STYLES)
+    for (const style of model.STYLES) {
+      // a breath for vitest's worker between designs (a long run with none timed its reports out)
+      await new Promise((ok) => setTimeout(ok, 0))
       for (const shape of model.SHAPES)
         for (const size of ['normal', 'larger'] as const) {
           const x = model.layoutSectionX(qdeck.sections[0], draw.measureFor(qdeck, shape, style, { size, urdu: 'nastaliq' }))
@@ -191,6 +193,7 @@ describe('a text with no stop a card holds (add-on 0072-add162 §2)', () => {
             expect(inside(at), `${style} ${shape} ${size}: a cut at ${at} inside a quotation «${quoted.slice(at - 12, at + 12)}»`).toBe(false)
           }
         }
+    }
     expect(cuts).toBeGreaterThan(100)
     // and spansOf itself, with a card of 300 letters: every cut outside the quotations
     const cut300 = model.spansOf(qdeck.sections[0].blocks[0], (t) => t.length < 300, false, true, true)

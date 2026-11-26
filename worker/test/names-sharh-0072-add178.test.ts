@@ -27,7 +27,14 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
   })
 
   it('every language file passes the checker (the Arabic now, the runs, the name as pronounced, the scripts, the marks)', async () => {
-    expect(await checkAll()).toEqual([])
+    // language by language, with a breath for vitest's worker between them (minutes of work with no turn of the event
+    // loop timed its reports out)
+    const faults: string[] = []
+    for (const lang of LANGS as string[]) {
+      faults.push(...(await checkAll([lang])))
+      await new Promise((ok) => setTimeout(ok, 0))
+    }
+    expect(faults).toEqual([])
   }, 300000)
 
   it('batch 1 is complete in en, id and tr, and the Opus review has judged items: reviewed with their reviewer and back, or failed with a reason', () => {

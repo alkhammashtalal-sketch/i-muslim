@@ -169,6 +169,8 @@ describe('a card cut between words ends where it reads, the isnad never alone (d
     let same = 0
     let changed = 0
     for (const r of rows) {
+      // a breath for vitest's worker between hadiths (a run of minutes with none timed its reports out)
+      await new Promise((ok) => setTimeout(ok, 0))
       const deck = hadithDeck({ ar: asHadith(r) } as never, 'ar')
       const sec: Section = deck.sections.find((s) => s.id === 'hadith')!
       const block = sec.blocks[0]
