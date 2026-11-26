@@ -129,10 +129,17 @@ and fails when any of these is more than **3%** over what was measured after thi
 
 | | web | iPhone | Android |
 | --- | --- | --- | --- |
-| Main (gzip) | 360,710 → 371,532 | 200,210 → 206,217 | 202,319 → 208,389 |
-| Before the first screen (gzip) | 616,315 → 634,805 | 633,631 → 652,640 | 639,129 → 658,303 |
-| First-screen CSS (gzip) | 41,048 → 42,280 | 41,102 → 42,336 | 45,992 → 47,372 |
-| App folder without the offline copy (bytes) | — | 83,916,404 → 86,433,897 | 68,660,079 → 70,719,882 |
+| Main (gzip) | 444,063 → 457,385 | 235,641 → 242,711 | 238,784 → 245,948 |
+| Before the first screen (gzip) | 729,765 → 751,658 | 752,529 → 775,105 | 759,739 → 782,532 |
+| First-screen CSS (gzip) | 46,829 → 48,234 | 46,908 → 48,316 | 52,219 → 53,786 |
+| App folder without the offline copy (bytes) | — | 143,592,132 → 147,899,896 | 128,364,619 → 132,215,558 |
+
+**Measured again on 26 November 2026** (the 1.3.1 candidate, add-on 0072-add252 §3.3, decision 351): the lines of 12
+November (web 360,710 / 616,315 / 41,048; iPhone 200,210 / 633,631 / 41,102 / 83,916,404; Android 202,319 / 639,129 /
+45,992 / 68,660,079) were passed by the 1.3 and 1.3.1 add-ons. Every byte of the growth is traced to its add-on in
+`relay/w1/0072-review-queue/final-1.3.1/budget.md`; the one thing not ordered by any add-on, the apps' first screen
+loading three style sheets (wcard.css, share-ajr.css and pending.css left out of `boot-css-native.ts`), was fixed at
+its root, so the first screen is one style sheet again.
 
 It also holds the first screen to one style sheet in the order of the two lists, and App.tsx's screens to `lazy()`.
 The folders count what the checkout has (public/'s data built from data/raw); the offline copy (15.0 MB, made from

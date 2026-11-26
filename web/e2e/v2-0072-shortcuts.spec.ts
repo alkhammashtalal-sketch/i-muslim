@@ -91,10 +91,21 @@ test('the place «date» (add-on 0072-add28 §3, the default): the blue date car
 })
 
 // ---------- T1
+// In «يومك» (the default place) the tiles are the widget's ShamsaRings with «الله» in Amiri bold (add-on 0072-add220 §3,
+// b2320fdde; decision 260(أ)): the two looks and the «ﷲ» well are drawn where the grid stands outside «يومك»'s cards, the
+// places «times» and «cards» of the address (?shortcutsAt=), so the looks are checked there.
+test('«يومك», the default place: twelve buttons in Talal\'s order, «هو الله» as «الله» in its ShamsaRing (add220 §3, add254 §1)', async ({ page }) => {
+  await setup(page)
+  await open(page, 'shortcuts=emoji')
+  await expect(tiles(page)).toHaveCount(SHORTCUT_IDS.length)
+  expect(await ids(page)).toEqual([...SHORTCUT_IDS])
+  await expect(page.locator('.sc-tile[data-id="names"] .wc-allah')).toHaveText('الله')
+  await expect(page.locator('.sc-tile[data-id="names"] .sc-emoji')).toHaveCount(0)
+})
 for (const look of ['emoji', 'line'] as const)
   test(`look «${look}»: twelve buttons, «ﷲ» in gold for the Names`, async ({ page }) => {
     await setup(page)
-    await open(page, `shortcuts=${look}`)
+    await open(page, `shortcuts=${look}&shortcutsAt=times`)
     await expect(tiles(page)).toHaveCount(SHORTCUT_IDS.length)
     expect(await ids(page)).toEqual([...SHORTCUT_IDS])
     const names = page.locator('.sc-tile[data-id="names"]')
@@ -135,14 +146,21 @@ test('each button opens its page; «اسأل» focuses the question box', async 
     mosques: /\/today\/mosques/,
     goals: /\/today\/goals/,
   }
+  // «يومك» shows its first row and «كل الاختصارات» for the rest (add-on 0072-add163 §1, add220 §3): opened as the reader does.
+  const showAll = async () => {
+    const all = page.getByTestId('shortcuts-all')
+    if ((await all.count()) && (await all.getAttribute('aria-expanded')) === 'false') await all.click()
+  }
   for (const [id, url] of Object.entries(want)) {
     await open(page, 'shortcuts=emoji')
+    await showAll()
     await page.locator(`.sc-tile[data-id="${id}"]`).click()
     await expect(page, id).toHaveURL(url)
     // the address's switch goes along, so «back» finds the same look
     expect(page.url()).toContain('shortcuts=emoji')
   }
   await open(page, 'shortcuts=emoji')
+  await showAll()
   await page.locator('.sc-tile[data-id="ask"]').click()
   await expect(page.locator('#q')).toBeFocused()
 })
@@ -315,7 +333,9 @@ for (const width of [390, 320])
         })
 
 // The title and «ترتيب» over what is really behind them (the sky's foot under the next-prayer line): measured on the
-// pixels, the text's darkest against the commonest background, in both places, day and night.
+// pixels, the text's pixel furthest from the commonest background against it, in both places, day and night. (Since
+// «السماء» is the default top, add-on 0072-add220 §4, the night puts gold text on the night's navy: the text is the
+// lightest pixel there, not the darkest, which the measure used to take and so found the background against itself.)
 async function pixelRatio(page: Page, sel: string) {
   const png = (await page.locator(sel).screenshot({ animations: 'disabled' })).toString('base64')
   return page.evaluate(async (b64) => {
@@ -340,9 +360,12 @@ async function pixelRatio(page: Page, sel: string) {
       freq.set(k, (freq.get(k) ?? 0) + 1)
     }
     ls.sort((a, b) => a - b)
-    const text = ls[Math.floor(ls.length * 0.005)]
     const bgKey = [...freq].sort((a, b) => b[1] - a[1])[0][0].split(',').map((v) => Number(v) * 8 + 4)
     const bg = L(bgKey[0], bgKey[1], bgKey[2])
+    // the text: its darkest on a light ground, its lightest on a dark one (0.5% in from the end, past antialiasing noise)
+    const dark = ls[Math.floor(ls.length * 0.005)]
+    const light = ls[Math.ceil(ls.length * 0.995) - 1]
+    const text = Math.abs(light - bg) > Math.abs(bg - dark) ? light : dark
     return (Math.max(bg, text) + 0.05) / (Math.min(bg, text) + 0.05)
   }, png)
 }
@@ -420,7 +443,8 @@ for (const [dev, w, h, dpr] of WELLS)
     const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: dpr, isMobile: true, hasTouch: true, locale: 'ar', serviceWorkers: 'block' })
     const page = await ctx.newPage()
     await setup(page)
-    await open(page, 'shortcuts=emoji')
+    // the well is drawn where the grid stands outside «يومك»'s cards (add-on 0072-add220 §3: in «يومك» a ShamsaRing)
+    await open(page, 'shortcuts=emoji&shortcutsAt=times')
     const well = page.locator('.sc-tile[data-id="names"] .sc-ic')
     let size: number[] | null = null
     for (const scale of ['93.75%', '100%', '118.75%', '135%']) {

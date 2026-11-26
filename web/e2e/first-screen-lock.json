@@ -21,8 +21,8 @@
     "language-16promax-mobile-darwin.png": "01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d",
     "language-se-mobile-darwin.png": "a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87",
     "today-16promax-mobile-darwin.png": "89ccb3236caad55e03d988929b40a906ee424b0c8b75326870d2753ed51fe649",
-    "today-cards-16promax-mobile-darwin.png": "afc465ba4ba68f0c03cec1cba3d6350f7211d395ff2380a1ad2366214406910e",
-    "today-cards-se-mobile-darwin.png": "c340a1e16cb07413cf7b379a4f6541774327fd6d469f8fe1a5e13e465a7e7a00",
+    "today-cards-16promax-mobile-darwin.png": "5e6210f60aa13dd38ab7ea3729fd0d78ce7fb5744153844f17d87f48203bd6a8",
+    "today-cards-se-mobile-darwin.png": "24626e790cfe62afcbbda70d7b1e1b03232c4b6c0eb2f88e07ee5ad74fa59ef8",
     "today-se-mobile-darwin.png": "b5231d7092fb23ae7926283a9eee83fcb387f2c6821dcf878519dabb2290434c",
     "welcome-16promax-mobile-darwin.png": "511a2ed6b6f5a6c397de809492c58e97c2b51709574f082f611dcd4f445d2d37",
     "welcome-se-mobile-darwin.png": "5ec61f3d8c5d4f9314f1917e31413ab83887491661a3d92e04bc7f2ae7d68e86"
@@ -101,5 +101,19 @@
     },
     "above": "HORIZON_BY_DAY = false (web/src/v2/home/sky/engine/horizon.ts): above the top's foot the build of 2c104ac04 differs from the approved references in 0 of 193,160 pixels (16 Pro Max) and 0 of 142,500 (SE); welcome, language, today-se and today-16promax unchanged and passing.",
     "note": "Also in these two images, not named in the reason: the qudsi and day-hadith cards now drawn offline under «يومك» (offline-1.3.1, merged in integration at 85b939521). Integration 445175df4 without sky32/qibla32 already differed from the previous references by 17% (16 Pro Max) and 4% (SE) for that reason; awaits the coordinator's word."
+  },
+  "add254": {
+    "approval": "قرار طلال 26/11 11:55 (0072-add254)",
+    "approvedBy": "w1-coordinator",
+    "relay": "relay/w1/0072-add254.md",
+    "date": "2026-11-26T11:55+03:00",
+    "words": "«هذا هو الترتيب الأساسي … يبدأ بهو الله زي ما أنا حاطه … وينتهي باللي أنا حاطه. والخط التصميمي … ماني حابب أنه يكون مقصوص … أبغاه من أول الصفحة لين آخرها يكون خط مكتمل.»",
+    "from": "dd0d37ca0",
+    "files": {
+      "today-cards-16promax-mobile-darwin.png": "5e6210f60aa13dd38ab7ea3729fd0d78ce7fb5744153844f17d87f48203bd6a8",
+      "today-cards-se-mobile-darwin.png": "24626e790cfe62afcbbda70d7b1e1b03232c4b6c0eb2f88e07ee5ad74fa59ef8"
+    },
+    "above": "Above the top's foot the native build of the 1.3.1 candidate (dd0d37ca0, regfinal-1.3.1) differs from the approved «today» references in 0 of 193,160 pixels (16 Pro Max) and 0 of 142,500 (SE), compared channel by channel in the spec on 26 Nov 2026; welcome, language, today-16promax and today-se unchanged and passing. Only the two today-cards references are taken again: Talal's default tile order (add254 §1) and the ornament band ending on whole tiles (add254 §2).",
+    "note": "Also in these two images, not named in add254: the scrolled page's top bar of add-on 0072-add249 (8372fb047, one glass bar, «مسلم» in its colour), merged in integration after merge32-1.3.1's references (2c104ac04) were taken. Old and new side by side in relay/w1/0072-review-queue/final-1.3.1/lock254/ for the coordinator's review."
   }
 }

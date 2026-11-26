@@ -59,3 +59,9 @@ import './tokens.css'
 import './app.css'
 import './v2-shell.css'
 import './larger-text.css'
+// The «يومك» cards from the widget's pieces (add-on 0072-add220 §3), the translation-in-progress line (add-on 0072-add241
+// §1, add243) and «شاركهم الأجر» (add-on 0072-add179 §2): on the first screen since those add-ons, last as each build has
+// loaded them (their selectors are their own: .wc-, .pt-, .sa-), so the apps' first screen is one style sheet again.
+import '../v2/home/wcard/wcard.css'
+import '../v2/pending/pending.css'
+import '../v2/home/yourday/share-ajr.css'
