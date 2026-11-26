@@ -18,20 +18,22 @@ const ROOT = path.resolve(__dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 
 describe('the looks (add221 §2, add222, add223 «Looks»)', () => {
-  it('seven (add236 §4 added «السماء كلها»), in Talal’s order, «السماء» the default; none removed', () => {
-    expect(HOME_LOOKS).toEqual(['sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
-    expect(HOME_LOOK_DEFAULT).toBe('sky')
+  it('seven (add236 §4 added «السماء كلها»), in Talal’s order; since add255 §2 «السماء في المحراب» first and the default; none removed', () => {
+    expect(HOME_LOOKS).toEqual(['mihrab', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
+    expect(HOME_LOOK_DEFAULT).toBe('mihrab')
     for (const old of ['original', 'drawn', 'khalil', 'zaman', 'maghribi']) expect(HOME_LOOKS).toContain(old)
   })
-  it('a reader on the old default (nothing stored) moves to «السماء»; a reader who chose keeps it', () => {
-    expect(homeLookOf(undefined)).toBe('sky')
+  it('a reader on the default (nothing stored) moves to the new default (add255 §2: «السماء في المحراب»); a reader who chose keeps it', () => {
+    expect(homeLookOf(undefined)).toBe('mihrab')
     for (const l of HOME_LOOKS) expect(homeLookOf(l)).toBe(l)
     const base = { lang: 'ar' as const, fontSize: 'md' as const, simple: false, content: 'ar' }
-    expect(toStored({ ...base, look: 'sky' })).toEqual(base)
+    expect(toStored({ ...base, look: 'mihrab' })).toEqual(base)
+    // «السماء» chosen is now written (no longer the default)
+    expect(toStored({ ...base, look: 'sky' })).toEqual({ ...base, look: 'sky' })
     expect(toStored({ ...base, look: 'original' })).toEqual({ ...base, look: 'original' })
   })
   it('add226 §1: every look but «الأصلي» changes the sky alone; the instruments are the three', () => {
-    expect(HOME_LOOKS.filter(changesSkyOnly)).toEqual(['sky', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
+    expect(HOME_LOOKS.filter(changesSkyOnly)).toEqual(['mihrab', 'sky', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
     expect(HOME_LOOKS.filter(isInstrument)).toEqual(['khalil', 'zaman', 'maghribi'])
     expect(drawsQibla('sky')).toBe(true)
     expect(drawsQibla('viewer')).toBe(true)
@@ -76,7 +78,7 @@ describe('«الشكل السابق» and «تراجع» (add222 §2): the last 
   it('it travels with the settings (imuslim.settings.v1, so iCloud and the backup carry it); empty is not written', () => {
     const base = { lang: 'ar' as const, fontSize: 'md' as const, simple: false, content: 'ar' }
     expect(toStored({ ...base, look: 'drawn', lookHistory: ['sky'] })).toEqual({ ...base, look: 'drawn', lookHistory: ['sky'] })
-    expect(toStored({ ...base, look: 'sky', lookHistory: [] })).toEqual(base)
+    expect(toStored({ ...base, look: 'mihrab', lookHistory: [] })).toEqual(base)
     expect(read('web/src/storage/cloud.ts')).toContain("'imuslim.settings.v1': 'newest'")
     expect(read('web/src/settings.ts')).toMatch(/s\.lookHistory = lookHistoryOf\(stored\.lookHistory\)/)
   })

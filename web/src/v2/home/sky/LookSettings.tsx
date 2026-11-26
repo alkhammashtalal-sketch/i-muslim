@@ -9,7 +9,7 @@
 import type { Lang } from '../../../../../shared/api'
 import { HOME_LOOKS, HOME_LOOK_DEFAULT, QIBLA_DEFAULT, QIBLA_STYLES, changesSkyOnly, drawsQibla, lookChange, type HomeLook, type QiblaStyle } from './look'
 import { CubeA, SealB } from './QiblaGlyph'
-import { SKY_TEXT, fill } from './strings'
+import { SKY_TEXT, fill, lookName } from './strings'
 import { showLookToast } from './look-toast'
 import { langMeta } from '../../../i18n'
 import { creditText, OPEN_METEO_SITE } from './weather-credit'
@@ -24,7 +24,7 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
     onChange(patch)
     // the toast's «تراجع» puts back exactly what was there: the look and its history
     const before: LookPatch = { look: value, lookHistory: [...history] }
-    showLookToast({ text: fill(t.changed, { name: t.names[next] }), undo: t.undo, onUndo: () => onChange(before), dir: langMeta(lang).dir, lang })
+    showLookToast({ text: fill(t.changed, { name: lookName(lang, next) }), undo: t.undo, onUndo: () => onChange(before), dir: langMeta(lang).dir, lang })
   }
   const prev = history[0]
   const prev2 = history[1]
@@ -39,11 +39,11 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
           <img src={`/sky/thumb-${prev}.webp`} alt="" width={36} height={52} draggable={false} loading="lazy" decoding="async" />
           <div className="v2-look-prev-text">
             <span className="v2-look-prev-title">{t.prevLook}</span>
-            <span className="v2-look-prev-name">{t.names[prev]}</span>
+            <span className="v2-look-prev-name">{lookName(lang, prev)}</span>
             {prev2 && prev2 !== value && (
               // «وقبله: …» is a 44 px button (release 1.3.1, the sky viewer board): the look before the previous one in one tap
               <button type="button" className="v2-look-prev-before" onClick={() => pick(prev2)} data-testid="look-back-2">
-                {fill(t.before, { name: t.names[prev2] })}
+                {fill(t.before, { name: lookName(lang, prev2) })}
               </button>
             )}
           </div>
@@ -53,7 +53,7 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
               <path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11" />
             </svg>
             <span>{t.backTo}</span>
-            <span className="sr-only">: {t.names[prev]}</span>
+            <span className="sr-only">: {lookName(lang, prev)}</span>
           </button>
         </div>
       )}
@@ -71,7 +71,7 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
                   </span>
                 )}
               </span>
-              <span className="v2-look-name">{t.names[id]}</span>
+              <span className="v2-look-name">{lookName(lang, id)}</span>
               {id === HOME_LOOK_DEFAULT && <span className="v2-look-default">{t.isDefault}</span>}
             </button>
           ))}

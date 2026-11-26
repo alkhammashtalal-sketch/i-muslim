@@ -1,4 +1,275 @@
 {
  "_about": "scripts/i18n/complete.ts: what each built language still lacks (add-on 0072-add157 §7.1). The gate fails on a gap not listed here and on an entry here that is no longer a gap; a language enters the release only when its list is empty.",
- "gaps": {}
+ "gaps": {
+  "ur": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "id": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "ms": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "tr": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "fr": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "es": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "bn": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "hi": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "fa": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "ru": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "zh": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "sw": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "ha": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "de": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "ps": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "uz": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "bs": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "so": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "am": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "yo": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "tl": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "ta": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "ml": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "ku": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "th": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "vi": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "ja": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "pt": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "it": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ],
+  "az": [
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaActive",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaFacing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/ariaOff",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/facing",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/lookName",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/tapToEnable"
+  ]
+ }
 }

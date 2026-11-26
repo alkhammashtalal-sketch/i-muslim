@@ -22,6 +22,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   'home-1.3'?: { approval: string; date: string; relay: string[]; words: { date: string; words: string }[]; canvas: string; from: string; files: Record<string, string>; above: string }
   'merge32-1.3.1'?: { approval: string; approvedBy: string; date: string; reason: string; relay: string[]; from: string; files: Record<string, string>; above: string; note?: string }
   add254?: { approval: string; approvedBy: string; relay: string; date: string; words: string; from: string; files: Record<string, string>; above: string; note?: string }
+  add255?: { approval: string; approvedBy: string; relay: string; date: string; words: { date: string; words: string }[]; from: string; files: Record<string, string>; kept: string }
 }
 /** The references a later approval line took again: their hashes are that line's, not home-1.3's. */
 const LATER = new Set([...Object.keys(LOCK['merge32-1.3.1']?.files ?? {}), ...Object.keys(LOCK.add254?.files ?? {})])
@@ -117,6 +118,27 @@ describe('the first screens are locked to their approved references', () => {
     expect(Object.keys(a.files).sort()).toEqual(['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png'])
     for (const [f, hash] of Object.entries(a.files)) expect(LOCK.files[f], f).toBe(hash)
     for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
+  })
+  // Add-on 0072-add255 §2 (Talal, 26 November 14:19 «موافق» and 14:25 «نضيفها في 1.3.1»): the new default home «السماء في
+  // المحراب». Its first screen has two references of its own under the coordinator's line; the references of «السماء»
+  // stay as they were and are checked with «السماء» chosen; the welcome and the language picker 0 pixels changed.
+  it('the new default «السماء في المحراب» (add255): two references of its own, everything before it kept', () => {
+    const a = LOCK.add255!
+    expect(a.approval).toBe('المنسّق 26 نوفمبر: الرئيسية الافتراضية الجديدة "السماء في المحراب" بأمر طلال (add255، 14:19 و14:25)؛ صفحة الترحيب واختيار اللغة بلا تغيير، 0 بكسل')
+    expect(a.relay).toBe('relay/w1/0072-add255.md')
+    expect(a.words).toEqual([
+      { date: '2026-11-26T14:19+03:00', words: 'موافق' },
+      { date: '2026-11-26T14:25+03:00', words: 'نضيفها في 1.3.1' },
+    ])
+    expect(Object.keys(a.files).sort()).toEqual(['today-mihrab-16promax-mobile-darwin.png', 'today-mihrab-se-mobile-darwin.png'])
+    for (const [f, hash] of Object.entries(a.files)) expect(LOCK.files[f], f).toBe(hash)
+    // nothing before it changed
+    for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
+    for (const f of ['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add254!.files[f])
+    expect(LOCK.files['welcome-16promax-mobile-darwin.png']).toBe('511a2ed6b6f5a6c397de809492c58e97c2b51709574f082f611dcd4f445d2d37')
+    expect(LOCK.files['welcome-se-mobile-darwin.png']).toBe('5ec61f3d8c5d4f9314f1917e31413ab83887491661a3d92e04bc7f2ae7d68e86')
+    expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
+    expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
   })
   it('the eight references (three screens of build 17 and the folded cards, two phones) are there, each with the hash the record approves', () => {
     const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.png')).sort()

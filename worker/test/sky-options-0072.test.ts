@@ -195,11 +195,12 @@ describe('the map’s gestures (improvement 9)', () => {
 
 describe('«مظهر يومك» (improvement 6; since add-on 0072-add220 §4 «السماء» by default, add223 the six looks, add236 the seventh)', () => {
   it('the default and the stored values: a reader on the old default (nothing stored) moves to «السماء», a chosen look stays', () => {
-    expect(HOME_LOOK_DEFAULT).toBe('sky')
-    expect(HOME_LOOKS).toEqual(['sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
-    expect(homeLookOf(undefined)).toBe('sky')
-    expect(homeLookOf('')).toBe('sky')
-    expect(homeLookOf('nope')).toBe('sky')
+    // since add-on 0072-add255 §2 the default is «السماء في المحراب»
+    expect(HOME_LOOK_DEFAULT).toBe('mihrab')
+    expect(HOME_LOOKS).toEqual(['mihrab', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
+    expect(homeLookOf(undefined)).toBe('mihrab')
+    expect(homeLookOf('')).toBe('mihrab')
+    expect(homeLookOf('nope')).toBe('mihrab')
     expect(homeLookOf('original')).toBe('original')
     expect(homeLookOf('zaman')).toBe('zaman')
   })
@@ -216,7 +217,7 @@ describe('«مظهر يومك» (improvement 6; since add-on 0072-add220 §4 «�
     const app = fs.readFileSync(path.join(WEB, 'src/App.tsx'), 'utf8')
     expect(app).toMatch(/const SkyTop = lazy\(\(\) => import\('\.\/v2\/home\/sky\/HomeSky'\)\)/)
     expect(app).toMatch(/const look = homeLookOf\(settings\.look\)/)
-    expect(app).toMatch(/look !== 'original' && \(/)
+    expect(app).toMatch(/look !== 'original' && look !== 'mihrab' && \(/)
     expect(app).not.toMatch(/from '\.\/v2\/home\/sky\/(SkyTop|engine)/)
   })
   it('no default-path file imports the engine, the loader or the sky’s CSS', () => {
@@ -429,7 +430,7 @@ describe('«رمز القبلة» (Talal’s consolidated decision 1.2): B by de
   it('kept with the settings: A is written, B (the default) is not; both directions survive a write and a read', () => {
     const base = { lang: 'ar' as const, fontSize: 'md' as const, simple: false, content: 'ar' }
     // a user who never chose: exactly the settings as before (no `qibla`, no `look`); «الأصلي» chosen is now written
-    expect(toStored({ ...base, look: 'sky', qibla: 'B' })).toEqual(base)
+    expect(toStored({ ...base, look: 'mihrab', qibla: 'B' })).toEqual(base)
     expect(toStored({ ...base, look: 'original', qibla: 'B' })).toEqual({ ...base, look: 'original' })
     expect(toStored({ ...base, look: 'maghribi', qibla: 'B' })).toEqual({ ...base, look: 'maghribi' })
     expect(toStored({ ...base, look: 'maghribi', qibla: 'A' })).toEqual({ ...base, look: 'maghribi', qibla: 'A' })
@@ -440,7 +441,8 @@ describe('«رمز القبلة» (Talal’s consolidated decision 1.2): B by de
     expect(stored).not.toHaveProperty('qibla')
     expect(qiblaOf(stored.qibla)).toBe('B')
     // the choice survives a change to «السماء» and back
-    expect(toStored({ ...base, look: 'sky', qibla: 'A' })).toEqual({ ...base, qibla: 'A' })
+    expect(toStored({ ...base, look: 'sky', qibla: 'A' })).toEqual({ ...base, look: 'sky', qibla: 'A' })
+    expect(toStored({ ...base, look: 'mihrab', qibla: 'A' })).toEqual({ ...base, qibla: 'A' })
   })
   it('settings.ts reads it through qiblaOf; App passes it to the sky; the sky draws what is chosen, not a device switch', () => {
     const src = fs.readFileSync(path.join(WEB, 'src/settings.ts'), 'utf8')

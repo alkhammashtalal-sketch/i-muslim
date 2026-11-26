@@ -504,7 +504,10 @@ describe('the privacy policy in the ten interface languages (add-on 0072-add158 
 
   it('1.3: the sky is the default look, so no page says the weather goes only with a look other than «Original», and each names the dust', () => {
     const look = fs.readFileSync(path.join(ROOT, 'web/src/v2/home/sky/look.ts'), 'utf8')
-    expect(look).toContain("export const HOME_LOOK_DEFAULT: HomeLook = 'sky'")
+    // since add-on 0072-add255 §2 the default is «السماء في المحراب», whose hero shows the weather too
+    expect(look).toContain("export const HOME_LOOK_DEFAULT: HomeLook = 'mihrab'")
+    const mihrab = fs.readFileSync(path.join(ROOT, 'web/src/v2/home/mihrab/MihrabHome.tsx'), 'utf8')
+    expect(mihrab).toMatch(/weatherNow\(place\.lat, place\.lng/)
     const dust = fs.readFileSync(path.join(ROOT, 'web/src/v2/home/sky/dust.ts'), 'utf8')
     expect(dust).toContain("export const AIR_QUALITY = 'https://air-quality-api.open-meteo.com/v1/air-quality'")
     expect(dust).toContain('const round1 = (x: number) => Math.round(x * 10) / 10')

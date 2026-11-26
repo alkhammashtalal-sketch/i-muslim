@@ -10,7 +10,7 @@
 // - YourDayFoot: «+ أضف كرتًا» at the end of the home page, the one thing a reader who never arranges sees added; its
 //   sheet lists the hidden cards, each with its preview, and «رتّب يومك». Also the long press's sheet and the
 //   announcements for screen readers.
-import { lazy, useEffect, useId, useMemo, useRef, useState, type PointerEvent, type ReactNode, type MouseEvent } from 'react'
+import { Fragment, lazy, useContext, useEffect, useId, useMemo, useRef, useState, type PointerEvent, type ReactNode, type MouseEvent } from 'react'
 import { Sheet } from '../../../components/Sheet'
 import { useI18n } from '../../../i18n'
 import { tapLight } from '../../../native/haptics'
@@ -35,6 +35,7 @@ import { WirdCard } from '../../wird/WirdCard'
 import { OPEN_CARD_EVENT, takeOpenCard } from './open-card'
 import './yourday.css'
 import { OnceOpened, whenOnline } from '../../../lazy-screens'
+import { YourDaySkinCtx } from '../sections/context'
 
 // «رتّب يومك» loads when first opened (add-on 0072-add160 §ب12).
 const ArrangeSheet = lazy(whenOnline(() => import('./ArrangeSheet').then((m) => ({ default: m.ArrangeSheet }))))
@@ -206,14 +207,16 @@ function Frame({ entry }: { entry: Entry & { id: CardId } }) {
 export function YourDay() {
   const { lang, content } = useI18n()
   const layout = useLayout()
+  // a look's skin frames each card (add-on 0072-add255 §1); none for today's looks, drawn as before
+  const skin = useContext(YourDaySkinCtx)
   return (
     <>
       {knownCards(layout)
         .filter((c) => c.on && cardAvailable(c.id, lang, content))
-        .map((c) => (
+        .map((c) =>
           // keyed by the size too: a card set to another size starts closed
-          <Frame key={`${c.id}:${c.size}`} entry={c} />
-        ))}
+          skin ? <Fragment key={`${c.id}:${c.size}`}>{skin.frame(c.id, <Frame entry={c} />)}</Fragment> : <Frame key={`${c.id}:${c.size}`} entry={c} />,
+        )}
     </>
   )
 }

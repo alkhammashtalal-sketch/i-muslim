@@ -23,8 +23,11 @@ const SIZES = [
 const DAY = new Date('2026-10-25T10:00:00+03:00')
 const DIFF = { maxDiffPixelRatio: 0.01, animations: 'disabled' as const, caret: 'hide' as const }
 
-async function quiet(page: Page, seen: boolean) {
+/** `look`: the reader's chosen look. Since add-on 0072-add255 §2 the default is «السماء في المحراب», so the references of
+ *  «السماء» (home-1.3, merge32-1.3.1, add254) are checked with «السماء» chosen; the new default has its own (add255). */
+async function quiet(page: Page, seen: boolean, look?: string) {
   await page.clock.install({ time: DAY })
+  if (look) await page.addInitScript((look) => localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: 'ar', content: 'ar', fontSize: 'md', simple: false, look })), look)
   // Nothing leaves the page: the server, the fonts' and the images' own origins are the page's, so they still load.
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route('**/api/**', (r) => r.abort())
@@ -76,7 +79,7 @@ for (const [name, width, height, scale] of SIZES)
     // of differing pixels, written to the run, at most the lock's own tolerance); the cards under it are the next
     // reference, scrolled to the top's foot.
     test('«يومك» under its top with every card folded, and above it the approved first screen’s pixels (add177 §0, decision 260(أ))', async ({ page }) => {
-      await quiet(page, true)
+      await quiet(page, true, 'sky')
       await page.goto('/?lang=ar')
       const date = await topOf(page)
       await page.clock.runFor(1500)
@@ -116,12 +119,25 @@ for (const [name, width, height, scale] of SIZES)
     })
 
     test('the first screen of «يومك» down to its top’s foot, as approved (build 17, then «السماء» by decision 260(أ))', async ({ page }) => {
-      await quiet(page, true)
+      await quiet(page, true, 'sky')
       await page.goto('/?lang=ar')
       const date = await topOf(page)
       await page.clock.runFor(1500)
       const box = (await date.boundingBox())!
       await expect(page).toHaveScreenshot(`today-${name}.png`, { ...DIFF, clip: { x: 0, y: 0, width, height: Math.min(height, Math.ceil(box.y + box.height)) } })
+    })
+
+    // Add-on 0072-add255 §2 (Talal, 26 November 14:19 «موافق», 14:25 «نضيفها في 1.3.1»; the coordinator's line in
+    // first-screen-lock.json «add255»): the new default «السماء في المحراب», its first screen as approved. The welcome and
+    // the language picker above are untouched (0 pixels).
+    test('the first screen of «يومك» under the new default «السماء في المحراب» (add255)', async ({ page }) => {
+      await quiet(page, true)
+      await page.goto('/?lang=ar')
+      await page.locator('[data-testid=mihrab-hero]').waitFor({ timeout: 15000 })
+      await page.evaluate(() => document.fonts.ready)
+      await page.clock.runFor(5000)
+      await expect(page.locator('.day-date')).toBeHidden()
+      await expect(page).toHaveScreenshot(`today-mihrab-${name}.png`, DIFF)
     })
   })
 

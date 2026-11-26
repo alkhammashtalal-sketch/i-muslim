@@ -1,0 +1,123 @@
+// The home as sections with interchangeable skins (add-on 0072-add255 §1, Talal 26 November 14:25): one page made of
+// sections, each drawn by one skin from this registry; a look is a named list of skins (one per section) plus a base.
+// Behaviour and data live once, outside the skins: the add253 card gestures, the add254 tile order and its saved order
+// (yourday/, daily/shortcuts/), the prayer data (daily/day-clock.ts), the qibla heading (sky/qibla-gem.ts), the sky.
+// Every skin declares its base (paper, sky or both), so «صمّم صفحتك» (add-on 0072-add256, not built yet) can offer only
+// what fits, and draw each option from the real skin. Every skin is selectable per section in code: lookOf(look,
+// overrides) puts any registered skin of a section in place of the look's own.
+// Pure: no React (the renderers are in HomeSections.tsx and each look's own chunk). Tested in
+// worker/test/home-sections-0072-add255.test.ts.
+import type { HomeLook } from '../sky/look'
+
+export const SECTION_IDS = ['base', 'hero', 'band', 'next', 'ask', 'tiles', 'name', 'cards', 'footer', 'nav'] as const
+export type SectionId = (typeof SECTION_IDS)[number]
+export type Base = 'paper' | 'sky'
+export type SkinBase = Base | 'both'
+
+/** One skin of one section. `chunk`: the lazily loaded chunk that draws it ('main' for the skins the app always has:
+ *  today's looks, wrapped as they are). `legacy`: a skin that wraps today's page exactly (pixel-identical). `none`: the
+ *  section is not drawn by this skin (the look has no such part, or another skin of the look draws it). */
+export type SkinDef = { id: string; section: SectionId; base: SkinBase; chunk: 'main' | 'mihrab'; legacy?: true; none?: true }
+
+const skin = (section: SectionId, id: string, base: SkinBase, chunk: SkinDef['chunk'], extra: Partial<SkinDef> = {}): SkinDef => ({ id, section, base, chunk, ...extra })
+
+/** Every skin, by section. Today's looks are wrapped, never redrawn: their skins render the same components in the same
+ *  order as before add255 (App.tsx and Home.tsx), so they stay pixel-identical. */
+export const SKINS: readonly SkinDef[] = [
+  // base: the page under everything
+  skin('base', 'paper', 'paper', 'main'),
+  skin('base', 'sky', 'sky', 'main'),
+  // hero: the top of the page
+  skin('hero', 'mihrab-lobed', 'paper', 'mihrab'),
+  skin('hero', 'legacy-sky', 'sky', 'main', { legacy: true }),
+  skin('hero', 'legacy-instrument', 'sky', 'main', { legacy: true }),
+  skin('hero', 'none', 'both', 'main', { none: true }),
+  // the gold band under the hero, with the qibla in its centre
+  skin('band', 'band-kaaba', 'paper', 'mihrab'),
+  skin('band', 'none', 'both', 'main', { none: true }),
+  // the next prayer
+  skin('next', 'next-glyphs', 'paper', 'mihrab'),
+  skin('next', 'legacy-line', 'both', 'main', { legacy: true }),
+  // the question box (AskCard's behaviour, its voice session included, lives once; a skin only frames it)
+  skin('ask', 'ask-capsule', 'paper', 'mihrab'),
+  skin('ask', 'legacy-card', 'both', 'main', { legacy: true }),
+  // «يومك»'s tiles, the Name of the day, and the day's cards (YourDay's order and gestures live once)
+  skin('tiles', 'tiles-stars', 'paper', 'mihrab'),
+  skin('tiles', 'legacy-yourday', 'both', 'main', { legacy: true }),
+  skin('name', 'name-niche', 'paper', 'mihrab'),
+  skin('name', 'legacy-yourday', 'both', 'main', { legacy: true }),
+  skin('cards', 'cards-surah', 'paper', 'mihrab'),
+  skin('cards', 'legacy-yourday', 'both', 'main', { legacy: true }),
+  // the page's foot
+  skin('footer', 'footer-colophon', 'paper', 'mihrab'),
+  skin('footer', 'legacy-footer', 'both', 'main', { legacy: true }),
+  // the bar at the bottom: the app's own in every look
+  skin('nav', 'app-nav', 'both', 'main', { legacy: true }),
+]
+
+export type SkinIds = Record<SectionId, string>
+export type LookDef = { id: HomeLook; base: Base; skins: SkinIds }
+
+const LEGACY_BODY = { tiles: 'legacy-yourday', name: 'legacy-yourday', cards: 'legacy-yourday', footer: 'legacy-footer', nav: 'app-nav' } as const
+const legacy = (id: HomeLook, hero: string): LookDef => ({
+  id,
+  base: 'sky',
+  skins: { base: 'sky', hero, band: 'none', next: 'legacy-line', ask: 'legacy-card', ...LEGACY_BODY },
+})
+
+/** The looks of «مظهر يومك», each a list of skins. */
+export const LOOKS: Record<HomeLook, LookDef> = {
+  // add255 §2: «السماء في المحراب», the default
+  mihrab: {
+    id: 'mihrab',
+    base: 'paper',
+    skins: { base: 'paper', hero: 'mihrab-lobed', band: 'band-kaaba', next: 'next-glyphs', ask: 'ask-capsule', tiles: 'tiles-stars', name: 'name-niche', cards: 'cards-surah', footer: 'footer-colophon', nav: 'app-nav' },
+  },
+  // today's looks, wrapped as they are (add222: no look is ever removed)
+  sky: legacy('sky', 'legacy-sky'),
+  viewer: legacy('viewer', 'legacy-sky'),
+  drawn: legacy('drawn', 'legacy-sky'),
+  khalil: legacy('khalil', 'legacy-instrument'),
+  zaman: legacy('zaman', 'legacy-instrument'),
+  maghribi: legacy('maghribi', 'legacy-instrument'),
+  original: { ...legacy('original', 'none'), base: 'paper' },
+}
+
+export const skinOf = (section: SectionId, id: string): SkinDef | undefined => SKINS.find((s) => s.section === section && s.id === id)
+export const skinsOf = (section: SectionId): SkinDef[] => SKINS.filter((s) => s.section === section)
+/** Whether a skin may stand on a base (add256 §3: the others show faded with «مع أساس …»). */
+export const fitsBase = (s: SkinDef, base: Base) => s.base === 'both' || s.base === base
+
+/** A look with some sections' skins replaced (any registered skin of that section; an unknown id is ignored). */
+export function lookOf(look: HomeLook, overrides: Partial<SkinIds> = {}): LookDef {
+  const def = LOOKS[look]
+  const skins = { ...def.skins }
+  for (const id of SECTION_IDS) {
+    const want = overrides[id]
+    if (want && skinOf(id, want)) skins[id] = want
+  }
+  const base = (skins.base === 'paper' || skins.base === 'sky' ? skins.base : def.base) as Base
+  return { ...def, base, skins }
+}
+
+/** The chunks a look needs (one per look: the default's own, never the instruments' nor the sky's). */
+export const chunksOf = (def: LookDef) => [...new Set(SECTION_IDS.map((s) => skinOf(s, def.skins[s])?.chunk ?? 'main'))]
+
+/** Whether the look is one of today's, wrapped as it is (every skin in the main bundle): App.tsx then renders the home
+ *  exactly as before add255, element for element. */
+export const isLegacyLook = (def: LookDef) => chunksOf(def).every((c) => c === 'main')
+
+/** Whether every section of «يومك» is drawn by today's YourDay as it is (no skin context needed). */
+export const isLegacyBody = (def: LookDef) => (['tiles', 'name', 'cards'] as const).every((s) => def.skins[s] === 'legacy-yourday')
+
+/** For tests and «صمّم صفحتك»: overrides read from the address (?skin.hero=…&skin.tiles=…); only in a test or dev build
+ *  is this consulted by App.tsx. */
+export function overridesOf(search: string): Partial<SkinIds> {
+  const p = new URLSearchParams(search)
+  const out: Partial<SkinIds> = {}
+  for (const id of SECTION_IDS) {
+    const v = p.get(`skin.${id}`)
+    if (v && skinOf(id, v)) out[id] = v
+  }
+  return out
+}

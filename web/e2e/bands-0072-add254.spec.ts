@@ -29,6 +29,9 @@ async function open(page: Page, w: number, h: number) {
   await page.clock.resume()
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
+  // the band over «يومك» is «السماء»'s (since add-on 0072-add255 §2 the default «السماء في المحراب» heads «يومك» with its
+  // surah-header band instead): «السماء» chosen
+  await page.addInitScript(() => localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: 'ar', content: 'ar', fontSize: 'md', simple: false, look: 'sky' })))
   await page.goto('/?lang=ar')
   await page.locator('.sc-shortcuts.is-ringed .sc-head').waitFor({ timeout: 30_000 })
   await page.evaluate(() => document.fonts.ready)

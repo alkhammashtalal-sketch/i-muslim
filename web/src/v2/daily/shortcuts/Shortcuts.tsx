@@ -3,7 +3,7 @@
 // its two arrow buttons, or with the arrow keys on its handle; the new place is announced to screen readers.
 // Two looks (model.ts): (a) the emoji Talal named and chose, (b) gold line drawings (by the address, for the review);
 // the Names of Allah are «ﷲ» in gold in both. With ?shortcuts=off the «يومك» grid of eight shows (HomeSlots.tsx).
-import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent } from 'react'
+import { useContext, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent } from 'react'
 import type { Lang } from '../../../../../shared/api'
 import { numberLocale, useI18n } from '../../../i18n'
 import { LESSONS, hasLesson } from '../../../lessons/registry'
@@ -37,6 +37,7 @@ import '../../home/wcard/wcard.css'
 import { setTile } from '../../home/yourday/model'
 import { setLayout, useLayout } from '../../home/yourday/store'
 import { HOME_CARDS } from '../../home/yourday/strings'
+import { YourDaySkinCtx } from '../../home/sections/context'
 
 /** «رتّب المربعات» from «رتّب يومك» (add-on 0072-add161 §2, board H7): the grid opens its own arranging list. */
 export const TILES_EVENT = 'yourday:tiles'
@@ -68,7 +69,10 @@ const available = (): ShortcutId[] =>
 
 /** The grid in its place: under the next-prayer line («times», App.tsx) or above the day's cards («cards», Home.tsx). */
 export function ShortcutsSlot({ at }: { at: ShortcutPlace }) {
-  const look = shortcutsLook()
+  // a look's skin may draw the tiles otherwise (add-on 0072-add255 §2.7); the address's ?shortcuts= still wins
+  const skin = useContext(YourDaySkinCtx)
+  const asked = /[?&]shortcuts=/.test(location.search)
+  const look = skin?.tiles && !asked ? skin.tiles : shortcutsLook()
   if (look === 'off' || shortcutPlace(location.search) !== at) return null
   return <Shortcuts look={look} at={at} />
 }
