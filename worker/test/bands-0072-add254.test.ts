@@ -38,7 +38,8 @@ describe('the band over «يومك»', () => {
     expect(css).toContain('height: var(--band-h, 16px);')
     expect(css).toContain("background: url('/art/band.webp') 0 0 / auto 100% repeat-x;")
     const tsx = read('web/src/v2/daily/shortcuts/Shortcuts.tsx')
-    expect(tsx).toMatch(/setProperty\('--band-h', `\$\{bandHeight\(head\.getBoundingClientRect\(\)\.width \+ 2 \* bleed\)/)
+    // (on the iPad also the gaps beside the column, Talal's decision 4: bands-ipad-0072-add254.test.ts)
+    expect(tsx).toMatch(/setProperty\('--band-h', `\$\{bandHeight\(head\.getBoundingClientRect\(\)\.width \+ 2 \* bleed \+ \(page \? page\.l \+ page\.r : 0\)\)/)
   })
   it('the approved file is used as it is: 1800 × 176, its bytes unchanged', () => {
     const buf = fs.readFileSync(path.join(ROOT, 'web/public/art/band.webp'))

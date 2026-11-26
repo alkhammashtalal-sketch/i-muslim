@@ -371,6 +371,23 @@
   transform-origin: 50% 0;
   filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35));
 }
+/* On the iPad (Talal's decision 4, 26 November: «شريط الزخرفة في الآيباد من حافة الشاشة للحافة والمحتوى في العمود»;
+ * components/bleed.ts): the row goes out to the screen's two edges, the scroll reaching them (app.css); the band.webp
+ * line in it at --band-h, the height at which a whole number of half tiles fills the screen's width (band-fit.ts),
+ * drawn from the left edge and kept on the row's 22 px line's middle; the golden Kaaba on the column's middle. */
+:root[data-bleed] .scroll.is-home .mh-bandrow,
+:root[data-bleed] .scroll.is-home .mh-orn-band {
+  margin-left: calc(-1 * var(--bleed-l, 0px));
+  margin-right: calc(-1 * var(--bleed-r, 0px));
+}
+:root[data-bleed] .scroll.is-home .mh-orn {
+  top: calc(29px * var(--s, 1) - var(--band-h, calc(22px * var(--s, 1))) / 2);
+  height: var(--band-h, calc(22px * var(--s, 1)));
+  background-position: 0 0;
+}
+:root[data-bleed] .scroll.is-home .mh-medal-at {
+  left: calc(50% + (var(--bleed-l, 0px) - var(--bleed-r, 0px)) / 2);
+}
 .mh-medal {
   display: block;
   width: 76px;
@@ -885,6 +902,13 @@
   height: 22px;
   margin: 46px 0 0;
   background: url('/art/band.webp') center / auto 100% repeat-x;
+}
+/* the same on the iPad (above): the screen's width, whole half tiles from the left edge; what follows it stays where it
+ * was (the difference to its phone height, --band-base, given back under it) */
+:root[data-bleed] .scroll.is-home .mh-orn-band[style] {
+  height: var(--band-h);
+  margin-bottom: calc(var(--band-base) - var(--band-h));
+  background-position: 0 0;
 }
 .mh-colophon {
   text-align: center;

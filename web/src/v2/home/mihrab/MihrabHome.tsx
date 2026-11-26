@@ -28,6 +28,7 @@ import { reducedMotion } from '../sky/full/states'
 import { SUGGESTIONS } from '../../../config/suggestions'
 import { YourDaySkinCtx, type YourDaySkin } from '../sections/context'
 import { BrandMarks } from '../../../components/BrandMarks'
+import { useBleedBand } from '../../../components/bleed'
 import { SECTION_IDS, skinOf, type LookDef, type SectionId } from '../sections/registry'
 import type { HeroInfo, LookChunk, Part } from '../sections/parts'
 import { defOf, designOf, type Design } from '../builder/model'
@@ -312,11 +313,27 @@ function Niche({ children }: { children: ReactNode }) {
   )
 }
 
+/** A band.webp band (the colophon's, the one under the question box): from the screen's edge to its edge on whole
+ *  motifs where the page is a column (the iPad; components/bleed.ts, mihrab.css); on a phone exactly as before. Its
+ *  phone height: 20 px under the glass looks' question box, 22 px elsewhere. */
+export function OrnBand({ cls = '' }: { cls?: string }) {
+  const ref = useRef<HTMLDivElement>(null)
+  useBleedBand(ref, cls === 'is-arc' || cls === 'is-glass' ? 20 : 22)
+  return <div ref={ref} className={`mh-orn-band${cls ? ` ${cls}` : ''}`} aria-hidden="true" />
+}
+
+/** The band of the golden Kaaba's row (§2.6): 22 px of the board, scaled with the hero (--s). */
+function KaabaOrn({ s }: { s: number }) {
+  const ref = useRef<HTMLDivElement>(null)
+  useBleedBand(ref, 22 * s)
+  return <div ref={ref} className="mh-orn" aria-hidden="true" />
+}
+
 /** The colophon (§2.7): the band, the disclosure in a narrowing triangle, the rosette, then the app's own marks. */
 export function Colophon({ text }: { text: string }) {
   return (
     <div className="mh-colophon" data-testid="mihrab-colophon">
-      <div className="mh-orn-band" aria-hidden="true" />
+      <OrnBand />
       <p className="mh-colophon-t">{text}</p>
       <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false" className="mh-rosette">
         <polygon points={Array.from({ length: 32 }, (_, i) => { const r = i % 2 === 0 ? 10 : 8; const a = (Math.PI / 16) * i - Math.PI / 2; return `${(10 + r * Math.cos(a)).toFixed(1)},${(10 + r * Math.sin(a)).toFixed(1)}` }).join(' ')} fill={G} />
@@ -567,7 +584,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
       <>
         <div className="mh-bandrow">
           <div className="mh-goldbar" aria-hidden="true" />
-          <div className="mh-orn" aria-hidden="true" />
+          <KaabaOrn s={s430} />
           <div className="mh-goldline" aria-hidden="true" />
           <div className="mh-medal-at">
             <KaabaMedal place={place} lang={lang} onLabel={setKaaba} />
@@ -621,8 +638,8 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
       </Sec>
       {home && (
         <>
-          {S.ask === 'ask-capsule' && <div className="mh-orn-band" aria-hidden="true" />}
-          {askPart?.kind === 'ask' && askPart.band != null && <div className={`mh-orn-band ${askPart.band}`} aria-hidden="true" />}
+          {S.ask === 'ask-capsule' && <OrnBand />}
+          {askPart?.kind === 'ask' && askPart.band != null && <OrnBand cls={askPart.band} />}
           <div className="mh-body">{bodyEl}</div>
           {S.footer === 'footer-colophon' && <Colophon text={t.footer} />}
           {footPart?.kind === 'footer' && <footPart.C text={t.footer} />}
