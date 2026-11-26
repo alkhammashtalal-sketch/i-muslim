@@ -31,17 +31,21 @@ export type HeroInfo = {
   times: Times | null
   now: Date
   next: PrayerKey | null
+  /** each prayer's time as the hero writes it (no «ص/م») */
+  at: Record<PrayerKey, string>
   /** reduced motion */
   still: boolean
 }
-export type NextProps = { lang: string; times: Times | null; now: Date; onCity: () => void }
-export type AskProps = { children: ReactNode; dormant: boolean }
+/** `kaaba`, `kaabaLabel`, `occasion`: for a card that draws them (the Sky ٢ and ٣ cards); null when another section does */
+export type NextProps = { lang: string; times: Times | null; now: Date; onCity: () => void; kaaba?: ReactNode; kaabaLabel?: ReactNode; occasion?: ReactNode }
+export type AskProps = { children: ReactNode; dormant: boolean; onAsk?: (q: string) => void }
 
 export type Part =
   /** `occasion`: the hero draws the occasion's pill (the band then does not); `rulesTop`: where the mushaf's margin
    *  rules start on the paper (the board's y at 430; none without it on a paper look that has none) */
   | { kind: 'hero'; C: ComponentType<{ d: HeroInfo }>; height: number; cls: string; occasion?: boolean; rulesTop?: number }
-  | { kind: 'next'; C: ComponentType<NextProps> }
+  /** `qibla`: the card draws the golden Kaaba and the occasion (the hero then does not) */
+  | { kind: 'next'; C: ComponentType<NextProps>; qibla?: boolean }
   | { kind: 'ask'; C: ComponentType<AskProps>; band?: string }
   | { kind: 'footer'; C: ComponentType<{ text: string }> }
   | { kind: 'base'; C: ComponentType<{ sky: SkyKey }> }

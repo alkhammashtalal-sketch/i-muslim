@@ -19,7 +19,7 @@ export type SkinBase = Base | 'both'
 /** One skin of one section. `chunk`: the lazily loaded chunk that draws it ('main' for the skins the app always has:
  *  today's looks, wrapped as they are). `legacy`: a skin that wraps today's page exactly (pixel-identical). `none`: the
  *  section is not drawn by this skin (the look has no such part, or another skin of the look draws it). */
-export type SkinDef = { id: string; section: SectionId; base: SkinBase; chunk: 'main' | 'mihrab' | 'codex' | 'codex2' | 'codex3' | 'glass'; legacy?: true; none?: true; tab?: 'crest' | 'arch' }
+export type SkinDef = { id: string; section: SectionId; base: SkinBase; chunk: 'main' | 'mihrab' | 'codex' | 'codex2' | 'codex3' | 'glass' | 'arc' | 'sky2' | 'sky3'; legacy?: true; none?: true; tab?: 'crest' | 'arch' }
 /** The chunks a skin may need, in the order they load. */
 export type Chunk = SkinDef['chunk']
 
@@ -33,6 +33,8 @@ export const SKINS: readonly SkinDef[] = [
   skin('base', 'sky', 'sky', 'main'),
   // the sky behind the whole page (board PremiumSky's .skyall); glass needs sky behind it
   skin('base', 'sky-page', 'sky', 'glass'),
+  skin('base', 'sky-page2', 'sky', 'sky2'),
+  skin('base', 'sky-page3', 'sky', 'sky3'),
   // hero: the top of the page
   // the mihrab's shape (add255 §3 «شكل المحراب»): المفصّص (the default), إيوان, إطار مزخرف
   skin('hero', 'mihrab-lobed', 'paper', 'mihrab', { tab: 'arch' }),
@@ -46,6 +48,9 @@ export const SKINS: readonly SkinDef[] = [
   skin('hero', 'codex3-hero', 'paper', 'codex3'),
   // السماء الممتدّة ١ (board PremiumSky): the header and the date over the sky
   skin('hero', 'sky1-hero', 'sky', 'glass'),
+  // السماء الممتدّة ٢ و٣ (boards PremiumSky2, PremiumSky3): the big arc over the ridges
+  skin('hero', 'sky2-hero', 'sky', 'sky2'),
+  skin('hero', 'sky3-hero', 'sky', 'sky3'),
   skin('hero', 'legacy-sky', 'sky', 'main', { legacy: true }),
   skin('hero', 'legacy-instrument', 'sky', 'main', { legacy: true }),
   skin('hero', 'none', 'both', 'main', { none: true }),
@@ -63,6 +68,8 @@ export const SKINS: readonly SkinDef[] = [
   skin('next', 'next-glass-arc', 'sky', 'glass'),
   skin('next', 'next-gilded', 'paper', 'codex2'),
   skin('next', 'next-lattice', 'paper', 'codex3'),
+  skin('next', 'next-glass-ring', 'sky', 'sky2'),
+  skin('next', 'next-glass-strip', 'sky', 'sky3'),
   skin('next', 'legacy-line', 'both', 'main', { legacy: true }),
   // the question box (AskCard's behaviour, its voice session included, lives once; a skin only frames it)
   skin('ask', 'ask-capsule', 'paper', 'mihrab'),
@@ -70,22 +77,27 @@ export const SKINS: readonly SkinDef[] = [
   skin('ask', 'ask-glass', 'sky', 'glass'),
   skin('ask', 'ask-codex2', 'paper', 'codex2'),
   skin('ask', 'ask-corners', 'paper', 'codex3'),
+  skin('ask', 'ask-glass-bar', 'sky', 'arc'),
+  skin('ask', 'ask-glass-chip', 'sky', 'arc'),
   skin('ask', 'legacy-card', 'both', 'main', { legacy: true }),
   // «يومك»'s tiles, the Name of the day, and the day's cards (YourDay's order and gestures live once)
   skin('tiles', 'tiles-stars', 'paper', 'mihrab'),
   skin('tiles', 'tiles-shamsa', 'paper', 'codex'),
   skin('tiles', 'tiles-glass', 'sky', 'glass'),
   skin('tiles', 'tiles-khatam', 'paper', 'codex2'),
+  skin('tiles', 'tiles-squircle', 'sky', 'arc'),
   skin('tiles', 'legacy-yourday', 'both', 'main', { legacy: true }),
   skin('name', 'name-niche', 'paper', 'mihrab'),
   skin('name', 'name-panel', 'paper', 'codex'),
   skin('name', 'name-lapis', 'sky', 'glass'),
   skin('name', 'name-arch', 'paper', 'codex2'),
+  skin('name', 'name-lapis-2', 'sky', 'arc'),
   skin('name', 'legacy-yourday', 'both', 'main', { legacy: true }),
   skin('cards', 'cards-surah', 'paper', 'mihrab'),
   skin('cards', 'cards-codex1', 'paper', 'codex'),
   skin('cards', 'cards-glass', 'sky', 'glass'),
   skin('cards', 'cards-codex2', 'paper', 'codex2'),
+  skin('cards', 'cards-glass-stack', 'sky', 'arc'),
   skin('cards', 'legacy-yourday', 'both', 'main', { legacy: true }),
   // the page's foot
   skin('footer', 'footer-colophon', 'paper', 'mihrab'),
@@ -139,6 +151,17 @@ export const LOOKS: Record<HomeLook, LookDef> = {
     base: 'sky',
     skins: { base: 'sky-page', hero: 'sky1-hero', crest: 'none', band: 'none', next: 'next-glass-arc', ask: 'ask-glass', tiles: 'tiles-glass', name: 'name-lapis', cards: 'cards-glass', footer: 'footer-glass', nav: 'app-nav' },
   },
+  // add255 §3: السماء الممتدّة ٢ و٣ (boards PremiumSky2, PremiumSky3), on the sky; their foot is ١'s
+  sky2: {
+    id: 'sky2',
+    base: 'sky',
+    skins: { base: 'sky-page2', hero: 'sky2-hero', crest: 'none', band: 'none', next: 'next-glass-ring', ask: 'ask-glass-bar', tiles: 'tiles-squircle', name: 'name-lapis-2', cards: 'cards-glass-stack', footer: 'footer-glass', nav: 'app-nav' },
+  },
+  sky3: {
+    id: 'sky3',
+    base: 'sky',
+    skins: { base: 'sky-page3', hero: 'sky3-hero', crest: 'none', band: 'none', next: 'next-glass-strip', ask: 'ask-glass-chip', tiles: 'tiles-squircle', name: 'name-lapis-2', cards: 'cards-glass-stack', footer: 'footer-glass', nav: 'app-nav' },
+  },
   // today's looks, wrapped as they are (add222: no look is ever removed)
   sky: legacy('sky', 'legacy-sky'),
   viewer: legacy('viewer', 'legacy-sky'),
@@ -162,7 +185,7 @@ export function lookOf(look: HomeLook, overrides: Partial<SkinIds> = {}): LookDe
     const want = overrides[id]
     if (want && skinOf(id, want)) skins[id] = want
   }
-  const base = (skins.base === 'paper' ? 'paper' : skins.base === 'sky' || skins.base === 'sky-page' ? 'sky' : def.base) as Base
+  const base = (skins.base === 'paper' ? 'paper' : skins.base === 'sky' || skins.base.startsWith('sky-page') ? 'sky' : def.base) as Base
   return { ...def, base, skins }
 }
 

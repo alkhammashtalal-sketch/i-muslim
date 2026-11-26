@@ -49,6 +49,9 @@ const CHUNKS: Record<string, () => Promise<LookChunk>> = {
   codex2: () => import('../codex/Codex2'),
   codex3: () => import('../codex/Codex3'),
   glass: () => import('../glass/Sky1'),
+  arc: () => import('../glass/arc'),
+  sky2: () => import('../glass/Sky2'),
+  sky3: () => import('../glass/Sky3'),
 }
 /** The chunks this page needs, loaded once each (null until all are in). */
 function useChunks(skins: Record<string, string>) {
@@ -459,7 +462,12 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
     if (!el) return
     let rest = false
     let seen = true
-    const push = () => el.classList.toggle('is-paused', rest || !seen || document.visibilityState !== 'visible')
+    const push = () => {
+      const off = rest || !seen || document.visibilityState !== 'visible'
+      el.classList.toggle('is-paused', off)
+      // the page's own drifting clouds (the sky bases of add255 §3) rest with the hero's
+      el.closest('.mh-page')?.classList.toggle('is-paused', off)
+    }
     const stopIdle = watchIdle((r) => {
       rest = r
       push()
@@ -526,6 +534,7 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
     times,
     now,
     next,
+    at,
     still,
   }
   const heroEl =
@@ -562,7 +571,7 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
     S.next === 'next-glyphs' ? (
       <NextPrayer lang={lang} times={line.today} now={now} place={place} onCity={() => setSheet(true)} />
     ) : nextPart?.kind === 'next' ? (
-      <nextPart.C lang={lang} times={line.today} now={now} onCity={() => setSheet(true)} />
+      <nextPart.C lang={lang} times={line.today} now={now} onCity={() => setSheet(true)} kaaba={nextPart.qibla ? info.kaaba : null} kaabaLabel={nextPart.qibla ? info.kaabaLabel : null} occasion={nextPart.qibla ? occEl : null} />
     ) : (
       legacy.next
     )
@@ -572,7 +581,7 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
   const bodyEl = skin ? <YourDaySkinCtx.Provider value={skin}>{body}</YourDaySkinCtx.Provider> : body
 
   return (
-    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" style={{ ['--s' as string]: s430, ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}) } as CSSProperties}>
+    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : S.base.startsWith('sky-page') ? ' is-skyall2' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" style={{ ['--s' as string]: s430, ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}) } as CSSProperties}>
       {home && basePart?.kind === 'base' && <basePart.C sky={sky} />}
       {home && (
         <>
@@ -586,7 +595,9 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
           {ask}
         </AskFrame>
       ) : askPart?.kind === 'ask' ? (
-        <askPart.C dormant={!home}>{ask}</askPart.C>
+        <askPart.C dormant={!home} onAsk={onAsk}>
+          {ask}
+        </askPart.C>
       ) : (
         ask
       )}

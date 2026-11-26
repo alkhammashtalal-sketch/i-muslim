@@ -62,11 +62,13 @@ export type LooksText = {
   crestDawn: string
   crestIcon: string
   crestCrown: string
-  /** the looks «المخطوطة المذهّبة ١» and «السماء الممتدّة ١» */
+  /** the looks «المخطوطة المذهّبة ١، ٢، ٣» and «السماء الممتدّة ١، ٢، ٣» */
   codex1: string
   codex2: string
   codex3: string
   sky1: string
+  sky2: string
+  sky3: string
 }
 const LOOKS_TEXT: { ar: LooksText; en: LooksText } = {
   ar: {
@@ -82,6 +84,8 @@ const LOOKS_TEXT: { ar: LooksText; en: LooksText } = {
     codex2: 'المخطوطة المذهّبة ٢',
     codex3: 'المخطوطة المذهّبة ٣',
     sky1: 'السماء الممتدّة ١',
+    sky2: 'السماء الممتدّة ٢',
+    sky3: 'السماء الممتدّة ٣',
   },
   en: {
     archTitle: 'Mihrab shape',
@@ -96,6 +100,8 @@ const LOOKS_TEXT: { ar: LooksText; en: LooksText } = {
     codex2: 'The gilded manuscript 2',
     codex3: 'The gilded manuscript 3',
     sky1: 'The open sky 1',
+    sky2: 'The open sky 2',
+    sky3: 'The open sky 3',
   },
 }
 export const looksText = (lang: Lang): LooksText => (lang === 'ar' ? LOOKS_TEXT.ar : LOOKS_TEXT.en)
