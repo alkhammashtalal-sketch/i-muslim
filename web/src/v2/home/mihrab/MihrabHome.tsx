@@ -456,7 +456,7 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
     const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(fit) : null
     ro?.observe(el)
     return () => ro?.disconnect()
-  }, [home])
+  }, [home, ready, def.skins.hero]) // the hero box of a look chunk mounts once the chunk is in
   useEffect(() => {
     const el = outer.current
     if (!el) return
@@ -484,7 +484,7 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
       document.removeEventListener('visibilitychange', push)
       mq?.removeEventListener?.('change', onMq)
     }
-  }, [home])
+  }, [home, ready, def.skins.hero])
 
   const [kaaba, setKaaba] = useState<{ state: KaabaState; text: string } | null>(null)
   const occRef = useRef<HTMLSpanElement>(null)
