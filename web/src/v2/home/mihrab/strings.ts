@@ -1,0 +1,46 @@
+// The new lines of «السماء في المحراب» (add-on 0072-add255 §2). Arabic and English only, in this stage: the other
+// languages are translated later under the standing rule (search approved translations first; never English in place
+// of a mother tongue), so here they read English, as every untranslated key of the app does (i18n/pack-core.ts:
+// a later language reads English where its pack has none; the eight of the ten likewise), and each is listed as a gap
+// in scripts/i18n/complete-baseline.json until it is written. Every other word on the page is the app's own string.
+import type { Lang } from '../../../../../shared/api'
+
+export type MihrabText = {
+  /** the look's name in «مظهر يومك» */
+  lookName: string
+  /** under the golden Kaaba (§2.6): aligned, and off */
+  facing: string
+  tapToEnable: string
+  /** «القبلة ٢٤٤°»: {deg} the bearing in the language's digits */
+  qiblaDeg: string
+  /** what VoiceOver reads for the Kaaba in each state; {deg} the bearing */
+  ariaActive: string
+  ariaFacing: string
+  ariaOff: string
+}
+
+const MIHRAB_TEXT: { ar: MihrabText; en: MihrabText } = {
+  ar: {
+    lookName: 'السماء في المحراب',
+    facing: 'أنت مستقبل القبلة',
+    tapToEnable: 'اضغط لتفعيل القبلة',
+    qiblaDeg: 'القبلة {deg}°',
+    ariaActive: 'القبلة {deg} درجة، اضغط لفتح القبلة',
+    ariaFacing: 'أنت مستقبل القبلة، اضغط لفتح القبلة',
+    ariaOff: 'القبلة غير مفعّلة، اضغط لفتحها وتفعيلها',
+  },
+  en: {
+    lookName: 'The sky in the mihrab',
+    facing: 'You are facing the qibla',
+    tapToEnable: 'Tap to turn on the qibla',
+    qiblaDeg: 'Qibla {deg}°',
+    ariaActive: 'Qibla {deg} degrees, tap to open the qibla',
+    ariaFacing: 'You are facing the qibla, tap to open the qibla',
+    ariaOff: 'The qibla is off, tap to open it and turn it on',
+  },
+}
+
+/** The language's lines: Arabic or English as written; any other language English for now (see the head). */
+export const mihrabText = (lang: Lang): MihrabText => (lang === 'ar' ? MIHRAB_TEXT.ar : MIHRAB_TEXT.en)
+/** Every new key, for the report and the later translation stage. */
+export const MIHRAB_KEYS = Object.keys(MIHRAB_TEXT.ar) as (keyof MihrabText)[]

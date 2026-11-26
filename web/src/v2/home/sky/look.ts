@@ -8,11 +8,14 @@
 //   full sky viewer; added, never replacing (add222). Under it the home is the sky's own, as under «السماء».
 // - add223 «مظهر يومك» and «تراجع»: the six in this order, and the last three looks the reader left (`lookHistory`), so
 //   «الشكل السابق» and the toast's «تراجع» can bring one back in one tap.
-export const HOME_LOOKS = ['sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'] as const
+// - add-on 0072-add255 §2 (Talal 26 November, 14:19 «موافق», 14:25 «نضيفها في 1.3.1»): «السماء في المحراب» (`mihrab`, the
+//   board HomeFinal2) is the new default, first in the list; every look before it stays (add222). A reader on the default
+//   (nothing stored: the default is never written, settings.ts) moves to it; a reader who chose a look keeps it.
+export const HOME_LOOKS = ['mihrab', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'] as const
 export type HomeLook = (typeof HOME_LOOKS)[number]
-export const HOME_LOOK_DEFAULT: HomeLook = 'sky'
+export const HOME_LOOK_DEFAULT: HomeLook = 'mihrab'
 export const isHomeLook = (x: unknown): x is HomeLook => typeof x === 'string' && (HOME_LOOKS as readonly string[]).includes(x)
-/** A stored value → the look; anything unknown (an older app, a typo, nothing) is the default, «السماء». */
+/** A stored value → the look; anything unknown (an older app, a typo, nothing) is the default, «السماء في المحراب». */
 export const homeLookOf = (x: unknown): HomeLook => (isHomeLook(x) ? x : HOME_LOOK_DEFAULT)
 /** The three looks drawn by the instruments' engine (their window and ring). */
 export type InstrumentLook = 'khalil' | 'zaman' | 'maghribi'

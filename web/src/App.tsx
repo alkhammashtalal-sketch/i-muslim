@@ -17,6 +17,7 @@ import { SUGGESTIONS } from './config/suggestions'
 import { navigate, starterPath, useRoute } from './quran/route'
 import { useSettings } from './settings'
 import { homeLookOf, qiblaOf } from './v2/home/sky/look'
+import { isLegacyLook, lookOf, overridesOf } from './v2/home/sections/registry'
 import { announceReply, announceStage } from './voice/bus'
 import { NextPrayerLine } from './v2/daily/HomeSlots'
 import { ShortcutsSlot } from './v2/daily/shortcuts/Shortcuts'
@@ -79,6 +80,8 @@ const NativeDevice = lazy(() => import('./native/NativeDevice').then((m) => ({ d
 // The top of «يومك» for every look but «الأصلي»: «السماء» (the default since add-on 0072-add220 §4), «السماء
 // المرسومة» or an instrument, each loaded in its own chunk (HomeSky.tsx); «الأصلي» loads none of it.
 const SkyTop = lazy(() => import('./v2/home/sky/HomeSky'))
+// «السماء في المحراب» (add-on 0072-add255 §2, the default since 1.3.1) and its sections' skins: its own chunk.
+const MihrabHome = lazy(() => import('./v2/home/mihrab/MihrabHome'))
 const Verify = import.meta.env.MODE === 'native' ? null : lazy(() => import('./verify/Verify').then((m) => ({ default: m.Verify })))
 
 /** stage: what is under way while loading (add-on 0071-add4 §2): the search, then the texts in review. */
@@ -508,6 +511,26 @@ export default function App() {
   }, [showNav])
   // It hides while a page is read downwards and comes back when wanted (add-on 0072-add152 §2, v2/nav/bar-hide.ts).
   // A conversation's turns change the page too: each new page starts with the bar shown.
+  // The home's look as sections with skins (add-on 0072-add255 §1): any skin per section from the address
+  // (?skin.<section>=<skin>, registry.ts overridesOf), for the tests and the coming «صمّم صفحتك».
+  const homeDef = useMemo(() => lookOf(look, overridesOf(location.search)), [look])
+  const legacyHome = isLegacyLook(homeDef)
+  const homeBody = (
+    <Home onStarter={() => setSheet('starter')}>
+      <div className="home-links">
+        {USE_MOCK && (
+          <button type="button" className="text-link" onClick={() => setSheet('settings')}>
+            {t.demoTitle}
+          </button>
+        )}
+        {showInstallLink && (
+          <button type="button" className="text-link" onClick={() => setSheet('install')}>
+            {t.install}
+          </button>
+        )}
+      </div>
+    </Home>
+  )
   const barHidden = useBarAutoHide(navRef, showNav, `${view}|${JSON.stringify(route)}|${turns.length === 0}`)
 
   return (
@@ -640,31 +663,60 @@ export default function App() {
                 {/* The second version's home page (reply 0032 B, c01): «اسأل» first, the day card, the sections. The
                     question box keeps its place in both states (the slots stay put), so a voice session started on the
                     home page goes on in the conversation: it stays mounted, hidden, while that session is open. */}
-                {turns.length === 0 && look !== 'original' && (
-                  <Suspense fallback={<div style={{ height: look === 'zaman' ? 336 : 372, flex: 'none' }} aria-hidden="true" />}>
-                    <SkyTop instrument={look} qibla={qiblaOf(settings.qibla)} />
+                {/* The home as sections with skins (add-on 0072-add255 §1, v2/home/sections/registry.ts): today's looks
+                    render exactly as before (the branch below); a look with a skin of its own goes through its chunk. */}
+                {!legacyHome ? (
+                  <Suspense fallback={<div style={{ height: 640, flex: 'none' }} aria-hidden="true" data-testid="mihrab-wait" />}>
+                    <MihrabHome
+                      def={homeDef}
+                      home={turns.length === 0}
+                      header={{
+                        onLang: openLang,
+                        onSettings: () => setSheet('settings'),
+                        langLabel: world ? <bdi lang={layout?.tag ?? world}>{worldLang(world)?.native ?? world}</bdi> : <bdi lang={content}>{shortNativeName(content)}</bdi>,
+                        langAria: `${t.language}: ${world ? (worldLang(world)?.native ?? world) : shortNativeName(content)}`,
+                        settingsAria: t.settings,
+                        appName: t.appName,
+                      }}
+                      legacy={{
+                        hero:
+                          look !== 'original' && look !== 'mihrab' ? (
+                            <Suspense fallback={<div style={{ height: look === 'zaman' ? 336 : 372, flex: 'none' }} aria-hidden="true" />}>
+                              <SkyTop instrument={look} qibla={qiblaOf(settings.qibla)} />
+                            </Suspense>
+                          ) : (
+                            <Suspense fallback={<div style={{ height: 372, flex: 'none' }} aria-hidden="true" />}>
+                              <SkyTop instrument="sky" qibla={qiblaOf(settings.qibla)} />
+                            </Suspense>
+                          ),
+                        next: (
+                          <>
+                            <NextPrayerLine />
+                            <ShortcutsSlot at="times" />
+                          </>
+                        ),
+                      }}
+                      onAsk={(q) => submit(q)}
+                      ask={(turns.length === 0 || homeVoice) && <AskCard onSubmit={(q) => submit(q)} busy={busy} draft={draft} dormant={turns.length > 0} onVoiceSession={setHomeVoice} />}
+                      body={homeBody}
+                    />
                   </Suspense>
-                )}
-                {turns.length === 0 && <NextPrayerLine />}
-                {turns.length === 0 && <ShortcutsSlot at="times" />}
-                {(turns.length === 0 || homeVoice) && (
-                  <AskCard onSubmit={(q) => submit(q)} busy={busy} draft={draft} dormant={turns.length > 0} onVoiceSession={setHomeVoice} />
+                ) : (
+                  <>
+                    {turns.length === 0 && look !== 'original' && look !== 'mihrab' && (
+                      <Suspense fallback={<div style={{ height: look === 'zaman' ? 336 : 372, flex: 'none' }} aria-hidden="true" />}>
+                        <SkyTop instrument={look} qibla={qiblaOf(settings.qibla)} />
+                      </Suspense>
+                    )}
+                    {turns.length === 0 && <NextPrayerLine />}
+                    {turns.length === 0 && <ShortcutsSlot at="times" />}
+                    {(turns.length === 0 || homeVoice) && (
+                      <AskCard onSubmit={(q) => submit(q)} busy={busy} draft={draft} dormant={turns.length > 0} onVoiceSession={setHomeVoice} />
+                    )}
+                  </>
                 )}
                 {turns.length === 0 ? (
-                  <Home onStarter={() => setSheet('starter')}>
-                    <div className="home-links">
-                      {USE_MOCK && (
-                        <button type="button" className="text-link" onClick={() => setSheet('settings')}>
-                          {t.demoTitle}
-                        </button>
-                      )}
-                      {showInstallLink && (
-                        <button type="button" className="text-link" onClick={() => setSheet('install')}>
-                          {t.install}
-                        </button>
-                      )}
-                    </div>
-                  </Home>
+                  legacyHome && homeBody
                 ) : (
                   <div className="turns" role="log" aria-live="polite" aria-relevant="additions">
                     {turns.map((turn) => (
