@@ -217,10 +217,17 @@ test('«أذكار المواقف»: the same box; a swipe in its sheet turns th
   await a.click()
   await expect(ayahSheet(page).locator('[data-ayah="quran:2:285"]')).toBeVisible()
   // a swipe toward the next ayah (the finger moving right in Arabic) inside the sheet
+  // (real touches, a move a frame: the sheet's ayah follows the finger since Talal's decision of 26 Nov 23:03)
   const box = (await ayahSheet(page).locator('.ayah-sheet').boundingBox())!
   const y = box.y + 80
-  await ayahSheet(page).locator('.ayah-sheet').dispatchEvent('touchstart', { touches: [{ identifier: 1, clientX: box.x + 60, clientY: y }], changedTouches: [{ identifier: 1, clientX: box.x + 60, clientY: y }] })
-  await ayahSheet(page).locator('.ayah-sheet').dispatchEvent('touchend', { touches: [], changedTouches: [{ identifier: 1, clientX: box.x + 260, clientY: y }] })
+  const cdp = await page.context().newCDPSession(page)
+  const t = (type: 'touchStart' | 'touchMove' | 'touchEnd', x: number) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x, y, id: 1 }] })
+  await t('touchStart', box.x + 60)
+  for (let i = 1; i < 5; i++) {
+    await t('touchMove', box.x + 60 + i * 40)
+    await page.evaluate(() => new Promise((ok) => requestAnimationFrame(() => ok(0))))
+  }
+  await Promise.all([t('touchMove', box.x + 260), t('touchEnd', box.x + 260)])
   await expect(ayahSheet(page).locator('[data-ayah="quran:2:286"]')).toBeVisible()
   await page.keyboard.press('Escape')
   await expect(card).toHaveAttribute('data-step', step!)
