@@ -1906,7 +1906,7 @@
       }
     },
     "widget.sunpath.desc" : {
-      "comment" : "add-on 0072-add255 §4: the widget «مسار الشمس». Arabic and English only; the other languages follow under the translation rule.",
+      "comment" : "add-on 0072-add255 §4: the widget «مسار الشمس». Arabic and English; 23 languages are Sonnet drafts (Opus review pending, add-on 0072-add237/238 split); so, yo, ha, am, ff, ckb, ps, ml follow in the Opus stage.",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -1914,16 +1914,154 @@
             "value" : "الشمس على مسارها خلال اليوم، والصلوات الخمس عليه، والعدّ التنازلي للصلاة القادمة."
           }
         },
+        "az" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Günəş gün ərzində öz yolunda, üzərində beş vaxt namaz və növbəti namaza geri sayım."
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "সারাদিন সূর্য তার পথে, তার ওপর পাঁচ ওয়াক্ত নামাজ, আর পরবর্তী নামাজের উল্টো গণনা।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunce na svojoj putanji tokom dana, pet namaza uz nju i odbrojavanje do sljedećeg namaza."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Sonne auf ihrer Bahn durch den Tag, die fünf Gebete entlang der Bahn und der Countdown bis zum nächsten Gebet."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "The sun on its path through the day, the five prayers along it, and the countdown to the next prayer."
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El sol en su trayectoria a lo largo del día, las cinco oraciones sobre ella y la cuenta atrás hasta la próxima oración."
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خورشید بر مسیرش در طول روز، پنج نماز بر آن، و شمارش معکوس تا نماز بعدی."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ang araw sa landas nito buong araw, ang limang ṣalāh sa kahabaan nito, at ang pagbibilang pababa hanggang sa susunod na ṣalāh."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le soleil sur sa trajectoire au fil de la journée, les cinq prières le long de celle-ci, et le compte à rebours jusqu’à la prochaine prière."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "दिन भर सूर्य अपने पथ पर, उस पर पाँचों नमाज़ें, और अगली नमाज़ तक उलटी गिनती।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Matahari di jalurnya sepanjang hari, lima salat di sepanjang jalur itu, dan hitung mundur menuju salat berikutnya."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il sole sul suo percorso nell’arco della giornata, le cinque preghiere lungo di esso e il conto alla rovescia fino alla prossima preghiera."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一日を通した太陽の軌道と、その上に並ぶ五回の礼拝、そして次の礼拝までのカウントダウン。"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Matahari pada laluannya sepanjang hari, lima waktu solat di sepanjang laluan itu, dan kiraan detik ke solat seterusnya."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O sol em sua trajetória ao longo do dia, as cinco orações sobre ela e a contagem regressiva até a próxima oração."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Солнце на своём пути в течение дня, пять молитв вдоль него и обратный отсчёт до следующей молитвы."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jua kwenye njia yake siku nzima, swala tano kando yake, na kuhesabu kurudi nyuma hadi swala inayofuata."
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "பகல் முழுவதும் சூரியன் தன் பாதையில், அதன்மேல் ஐந்து தொழுகைகள், அடுத்த தொழுகைக்கான கவுண்டவுன்."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดวงอาทิตย์บนเส้นทางตลอดวัน ละหมาดห้าเวลาตามเส้นทางนั้น และการนับถอยหลังสู่ละหมาดถัดไป"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Güneş gün boyunca yolunda, üzerinde beş vakit namaz ve sıradaki namaza geri sayım."
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دن بھر سورج اپنے راستے پر، اس پر پانچوں نمازیں، اور اگلی نماز تک الٹی گنتی۔"
+          }
+        },
+        "uz-Cyrl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Қуёш кун бўйи ўз йўлида, унда беш вақт намоз ва кейинги намозгача тескари санаш."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mặt trời trên đường đi suốt ngày, năm lễ nguyện Salah dọc theo đó, và đếm ngược đến lễ nguyện Salah tiếp theo."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "太阳在一天中的轨迹，沿轨迹排列的五次礼拜，以及距下一次礼拜的倒计时。"
+          }
         }
       }
     },
     "widget.sunpath.name" : {
-      "comment" : "add-on 0072-add255 §4: the widget «مسار الشمس». Arabic and English only; the other languages follow under the translation rule.",
+      "comment" : "add-on 0072-add255 §4: the widget «مسار الشمس». Arabic and English; 23 languages are Sonnet drafts (Opus review pending, add-on 0072-add237/238 split); so, yo, ha, am, ff, ckb, ps, ml follow in the Opus stage.",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -1931,10 +2069,148 @@
             "value" : "مسار الشمس"
           }
         },
+        "az" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Günəşin yolu"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "সূর্যের পথ"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Putanja sunca"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonnenbahn"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sun path"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trayectoria del sol"
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسیر خورشید"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Landas ng araw sa langit"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trajectoire du soleil"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "सूर्य-पथ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jalur matahari"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Percorso del sole"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "太陽の軌道"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laluan matahari"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trajetória do sol"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Путь солнца"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Njia ya jua"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "சூரியனின் பாதை"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เส้นทางดวงอาทิตย์"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Güneşin yolu"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سورج کا راستہ"
+          }
+        },
+        "uz-Cyrl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Қуёш йўли"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đường đi của mặt trời"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "太阳轨迹"
           }
         }
       }

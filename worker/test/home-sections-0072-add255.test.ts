@@ -140,10 +140,11 @@ describe('the default look’s sub-options (add255 §3): «شكل المحراب
     expect(toStored({ ...base, arch: 'lobed', crest: 'dawn' } as never)).not.toHaveProperty('crest')
     expect(toStored({ ...base, arch: 'iwan', crest: 'crown', look: 'codex2' } as never)).toMatchObject({ arch: 'iwan', crest: 'crown', look: 'codex2' })
   })
-  it('names in Arabic and English (the others English until stage E)', () => {
+  it('names in Arabic and English by hand, the eight and the packs beside them (so yo ha am ku ps ml read English until the Opus stage)', () => {
     expect(looksText('ar').archIwan).toBe('إيوان')
     expect(looksText('ar').crestCrown).toBe('تاج المخطوطة')
-    expect(looksText('ur')).toEqual(looksText('en'))
+    expect(looksText('ur').archIwan).not.toBe(looksText('en').archIwan)
+    expect(looksText('so')).toEqual(looksText('en'))
     expect(LOOKS_KEYS).toEqual(['archTitle', 'crestTitle', 'archLobed', 'archIwan', 'archBand', 'crestDawn', 'crestIcon', 'crestCrown', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3'])
   })
 })

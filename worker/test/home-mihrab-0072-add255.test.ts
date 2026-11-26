@@ -160,11 +160,12 @@ describe('the text-in-frame rule (§5)', () => {
   })
 })
 
-describe('the new lines: Arabic and English, the other languages English until translated', () => {
+describe('the new lines: Arabic and English by hand, the eight and the packs translated, so yo ha am ku ps ml English until the Opus stage', () => {
   it('has every key in both', () => {
     expect(MIHRAB_KEYS).toEqual(['lookName', 'facing', 'tapToEnable', 'qiblaDeg', 'ariaActive', 'ariaFacing', 'ariaOff'])
     expect(mihrabText('ar').facing).toBe('أنت مستقبل القبلة')
     expect(mihrabText('ar').tapToEnable).toBe('اضغط لتفعيل القبلة')
-    expect(mihrabText('fr')).toBe(mihrabText('en'))
+    expect(mihrabText('fr').facing).not.toBe(mihrabText('en').facing)
+    expect(mihrabText('so')).toEqual(mihrabText('en'))
   })
 })
