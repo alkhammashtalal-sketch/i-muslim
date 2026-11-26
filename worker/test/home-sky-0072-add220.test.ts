@@ -19,7 +19,8 @@ const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 
 describe('the looks (add221 §2, add222, add223 «Looks»)', () => {
   it('seven (add236 §4 added «السماء كلها»), in Talal’s order; since add255 §2 «السماء في المحراب» first and the default; none removed', () => {
-    expect(HOME_LOOKS).toEqual(['mihrab', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
+    // add255 §3: the six looks of today's boards after the default, every earlier one kept
+    expect(HOME_LOOKS).toEqual(['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
     expect(HOME_LOOK_DEFAULT).toBe('mihrab')
     for (const old of ['original', 'drawn', 'khalil', 'zaman', 'maghribi']) expect(HOME_LOOKS).toContain(old)
   })
@@ -33,7 +34,7 @@ describe('the looks (add221 §2, add222, add223 «Looks»)', () => {
     expect(toStored({ ...base, look: 'original' })).toEqual({ ...base, look: 'original' })
   })
   it('add226 §1: every look but «الأصلي» changes the sky alone; the instruments are the three', () => {
-    expect(HOME_LOOKS.filter(changesSkyOnly)).toEqual(['mihrab', 'sky', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
+    expect(HOME_LOOKS.filter(changesSkyOnly)).toEqual(['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3', 'sky', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
     expect(HOME_LOOKS.filter(isInstrument)).toEqual(['khalil', 'zaman', 'maghribi'])
     expect(drawsQibla('sky')).toBe(true)
     expect(drawsQibla('viewer')).toBe(true)

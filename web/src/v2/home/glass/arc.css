@@ -136,8 +136,11 @@
   font: 600 13px var(--mh-plex);
   color: #7a5a24;
 }
-.mh-page:not([data-look='sky3']) .g2-lbl-star {
+.g2-lbl-star {
   display: none;
+}
+.mh-page[data-look='sky3'] .g2-lbl-star {
+  display: inline;
 }
 
 /* ---- the hero */
