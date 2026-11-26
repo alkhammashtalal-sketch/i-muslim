@@ -212,7 +212,7 @@ async function frameCheck(page: Page) {
   })
 }
 test.describe('text in its frame (§5), 32 languages, every new skin', () => {
-  test.describe.configure({ mode: 'serial' })
+  // every run, even after a failure, so the record names them all
   for (const width of [375, 430])
     for (const lang of LANGS)
       test(`${lang} at ${width}`, async ({ context }) => {

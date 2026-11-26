@@ -123,7 +123,13 @@ export function Cartouche({ title, id }: { title: string; id?: string }) {
     const sp = span.current
     if (!el || !sp) return
     const measure = () => {
-      const room = Math.max(160, (el.parentElement?.clientWidth ?? 370) - 0)
+      // the room: the parent's content box (its padding is the page's margin)
+      const par = el.parentElement
+      const cs = par ? getComputedStyle(par) : null
+      const room = Math.max(160, par ? par.clientWidth - parseFloat(cs!.paddingLeft) - parseFloat(cs!.paddingRight) : 370)
+      // the title's natural width at full size, on one line (React's own inline values put back after)
+      const prevWs = sp.style.whiteSpace
+      const prevFs = sp.style.fontSize
       sp.style.whiteSpace = 'nowrap'
       sp.style.fontSize = '20px'
       const tw = sp.scrollWidth
@@ -133,8 +139,8 @@ export function Cartouche({ title, id }: { title: string; id?: string }) {
         fit = Math.max(FIT_MIN, (room - 100) / tw)
         wrap = tw * fit + 100 > room
       }
-      sp.style.removeProperty('white-space')
-      sp.style.removeProperty('font-size')
+      sp.style.whiteSpace = prevWs
+      sp.style.fontSize = prevFs
       const w = Math.round(Math.min(room, Math.max(200, tw * fit + 100)))
       setG({ w, h: 44, fit, wrap })
       requestAnimationFrame(() => {
@@ -145,9 +151,23 @@ export function Cartouche({ title, id }: { title: string; id?: string }) {
     measure()
     const fonts = (document as Document & { fonts?: { ready?: Promise<unknown> } }).fonts
     fonts?.ready?.then(measure, () => undefined)
-    const ro = typeof ResizeObserver === 'function' && el.parentElement ? new ResizeObserver(() => requestAnimationFrame(measure)) : null
+    // again when the column changes, and when the title's own font arrives (its box changes: Amiri is loaded on use,
+    // after fonts.ready may already have settled)
+    let last = ''
+    const again = () =>
+      requestAnimationFrame(() => {
+        const key = `${el.parentElement?.clientWidth}|${sp.scrollWidth}|${getComputedStyle(sp).fontFamily}`
+        if (key !== last) (last = key), measure()
+      })
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(again) : null
     if (el.parentElement) ro?.observe(el.parentElement)
-    return () => ro?.disconnect()
+    ro?.observe(sp)
+    const fs = (document as Document & { fonts?: { addEventListener?: (t: string, f: () => void) => void; removeEventListener?: (t: string, f: () => void) => void } }).fonts
+    fs?.addEventListener?.('loadingdone', again)
+    return () => {
+      ro?.disconnect()
+      fs?.removeEventListener?.('loadingdone', again)
+    }
   }, [title])
   const { w, h } = g
   const m = h / 2
