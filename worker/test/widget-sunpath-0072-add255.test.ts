@@ -135,6 +135,13 @@ describe('the widget «مسار الشمس» (§4)', () => {
     expect(src).toMatch(/\.environment\(\\\.layoutDirection, \.leftToRight\)\s+\/\/ order B/)
     expect(src).toContain('.environment(\\.layoutDirection, rtl ? .rightToLeft : .leftToRight)')
   })
+  it('the strip’s times without «ص/م», AM/PM or «صبح/سہ پہر», as the board and the hero (clockOf); the small one keeps it', () => {
+    expect(src).toContain('Text(SunDay.clock(t.text))')
+    expect(src).toContain('Text(verbatim: "\\(d.next.time.name) \\(d.next.time.text)")')
+    // the same cut, in TS, on the app's own texts in ar, en and ur (SunDay.clock: the first run of digits and separators)
+    const clock = (t: string) => /[\p{Nd}][\p{Nd}:.٫]*/u.exec(t)?.[0] ?? t
+    expect(['٤:٥١ ص', '4:51 AM', '۵:۰۵ سہ پہر', '17:05'].map(clock)).toEqual(['٤:٥١', '4:51', '۵:۰۵', '17:05'])
+  })
   it('the timeline: ten-minute steps up to six hours past the place’s midnight, built again just after it', () => {
     expect(src).toContain('SunPath.entries(now: now.ms, until: day.end + 6 * 3_600_000, prayers: prayers)')
     expect(src).toContain('policy: .after(Date(ms: day.end + 1000))')

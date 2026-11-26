@@ -71,6 +71,18 @@ struct SunDay {
     }
 
     var place: String { data.place?.name ?? "" }
+
+    /// A strip time as the board and the home hero write it (MihrabHome.tsx clockOf): the hour and minute alone, with no
+    /// «ص/م», "AM/PM" or «صبح/سہ پہر» (order B and the curve say which part of the day). The app's own text, its run of
+    /// digits and separators; the whole text if it has none. A time standing alone (the small one, the lock rectangle)
+    /// keeps its suffix.
+    static func clock(_ text: String) -> String {
+        let chars = Array(text)
+        guard let i = chars.firstIndex(where: { $0.isNumber }) else { return text }
+        var j = i
+        while j < chars.count, chars[j].isNumber || ":.٫".contains(chars[j]) { j += 1 }
+        return String(chars[i..<j])
+    }
     var sep: String { data.lang == "ar" ? " ✦ " : " · " }
     var hijriShort: String { "\(day.hijri.day) \(day.hijri.month)" }
     var digits: String { data.tasbih.digits }
@@ -382,8 +394,8 @@ struct SunStrip: View {
                             .frame(width: 24 * s, height: 24 * s)
                             .accessibilityHidden(true)
                     }
-                    // §5: a long time («۵:۰۵ سہ پہر») shrinks to 85%, then wraps; never clipped
-                    Text(t.text)
+                    // §5: a time too long for its cell shrinks to 85%, then wraps; never clipped
+                    Text(SunDay.clock(t.text))
                         .font(MWFont.amiri((large ? 17 : 14) * s, bold: true))
                         .foregroundColor(cur ? style.hi : style.ink)
                         .lineLimit(2)
