@@ -4,7 +4,7 @@
 // box is copied as still markup and the live page goes, so a row of options costs one live page at most. Kept per skin,
 // language and size (and the city: a new city or language draws them again). Lazy: only the options on screen and one
 // beyond ask for a drawing; until theirs is ready, a paper placeholder.
-import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from 'react'
 import { usePlace } from '../../daily/place'
 import type { LookDef } from '../sections/registry'
 import { defOf, type Design } from './model'
@@ -77,9 +77,31 @@ export function Thumb({ design, section, lang, w, h }: { design: Design; section
   const y = shot ? shot.top : 0
   return (
     <span ref={box} className={`bd-thumb${shot ? ' is-ready' : ''}`} style={{ width: w, height: h }} data-thumb={shot ? 'ready' : 'wait'} aria-hidden="true">
-      {shot && <span className="bd-thumb-in" style={{ transform: `scale(${k}) translateY(${-y}px)` }} dangerouslySetInnerHTML={{ __html: shot.html }} />}
+      {shot && <Still html={shot.html} style={{ transform: `scale(${k}) translateY(${-y}px)` }} />}
     </span>
   )
+}
+
+/** The drawing's still markup. The app's Content-Security-Policy (style-src 'self', index.html in the native build and
+ *  _headers on the web) blocks every style="" attribute parsed from markup, so the page's own inline styles (the hero's
+ *  height, --s, the sky's colours, the clouds) would be lost and the picture would collapse to the sections under the
+ *  hero. Each one is applied again through the CSSOM, which the policy allows. */
+export function restyle(root: ParentNode) {
+  for (const el of root.querySelectorAll<HTMLElement | SVGElement>('[style]')) {
+    const css = el.getAttribute('style') ?? ''
+    el.removeAttribute('style')
+    el.style.cssText = css
+  }
+}
+function Still({ html, style }: { html: string; style: CSSProperties }) {
+  const ref = useRef<HTMLSpanElement>(null)
+  useLayoutEffect(() => {
+    const el = ref.current
+    if (!el) return
+    el.innerHTML = html
+    restyle(el)
+  }, [html])
+  return <span ref={ref} className="bd-thumb-in" style={style} />
 }
 
 /** Draws the queued thumbnails one at a time, off screen, with the home's own page. */
