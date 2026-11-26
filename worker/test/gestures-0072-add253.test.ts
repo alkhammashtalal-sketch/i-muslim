@@ -15,6 +15,8 @@ const web = (p: string) => readFileSync(new URL(`../../web/${p}`, import.meta.ur
 const sheet = web('src/v2/cards/CardsSheet.tsx')
 const fanCss = web('src/v2/cards/cards-fan.css')
 const appCss = web('src/styles/app.css')
+const drag = web('src/paging/drag.ts')
+const turnHook = web('src/paging/usePageTurn.ts')
 /** A constant object of the sheet's, read from its source (the sheet itself needs the DOM and its stylesheets). */
 const constOf = (name: string): Record<string, number> => {
   const m = sheet.match(new RegExp(`export const ${name} = \\{([^}]*)\\} as const`))
@@ -23,6 +25,11 @@ const constOf = (name: string): Record<string, number> => {
 }
 const FAN_MOTION = constOf('FAN_MOTION')
 const FAN = constOf('FAN')
+const TURN_MOTION = (() => {
+  const m = drag.match(/export const TURN_MOTION = \{([^}]*)\} as const/)
+  if (!m) throw new Error('no TURN_MOTION')
+  return Object.fromEntries(m[1].split(',').map((kv) => kv.split(':').map((x) => x.trim())).map(([k, v]) => [k, Number(v)])) as Record<string, number>
+})()
 
 describe('the fan’s drag (add253 §1.1)', () => {
   it('is @use-gesture/react’s, pinned, recorded with its licence', () => {
@@ -46,9 +53,11 @@ describe('the fan’s drag (add253 §1.1)', () => {
     expect(sheet).toMatch(/drag\.current\.from - \(side \* mx\) \/ FAN\.step/)
   })
 
-  it('takes the touch from the sheet once the first move is across (a non-passive touchmove)', () => {
-    expect(sheet).toMatch(/addEventListener\('touchmove', move, \{ passive: false \}\)/)
-    expect(sheet).toMatch(/if \(lock === 'x' && e\.cancelable\) e\.preventDefault\(\)/)
+  it('takes the touch from the sheet once the first move is across (a non-passive touchmove, paging/drag.ts)', () => {
+    expect(drag).toMatch(/addEventListener\('touchmove', move, \{ passive: false \}\)/)
+    expect(drag).toMatch(/if \(lock === 'x' && e\.cancelable\) e\.preventDefault\(\)/)
+    expect(sheet).toMatch(/import \{ lockAcross, releaseTo \} from '\.\.\/\.\.\/paging\/drag'/)
+    expect(sheet).toMatch(/lockAcross\(el, \{/)
     expect(fanCss).toMatch(/\.cd-fan \{[^}]*touch-action: pan-y;/)
   })
 })
@@ -94,5 +103,56 @@ describe('the double tap (add253 §1.3)', () => {
     // the iOS web view adds no zoom setting of its own
     const vc = readFileSync(new URL('../../web/ios/App/App/AppViewController.swift', import.meta.url), 'utf8')
     expect(vc).not.toMatch(/maximumZoomScale|minimumZoomScale|zoomScale\s*=/)
+  })
+})
+
+// Talal's decision of 26 November 23:03: «تقليب صفحات الأسماء والآية والمصحف يتبع الإصبع مثل بطاقات add253».
+describe('the page turns follow the finger by the fan’s gesture system (Talal 26 Nov 23:03)', () => {
+  const names = web('src/v2/daily/names/NamePage.tsx')
+  const ayah = web('src/quran/AyahSheet.tsx')
+  const mushaf = web('src/quran/mushaf/MushafReader.tsx')
+
+  it('is one system: the same library, the same release rule and the same motion as the fan', () => {
+    expect(turnHook).toMatch(/import \{ useDrag \} from '@use-gesture\/react'/)
+    expect(turnHook).toMatch(/import \{ lockAcross, releaseTo, TURN_EASE, TURN_MOTION \} from '\.\/drag'/)
+    expect(turnHook).toMatch(/axis: 'x', filterTaps: true/)
+    expect(sheet).toMatch(/releaseTo\(p, drag\.current\.from, v, Math\.abs\(vx\)\)/)
+    for (const k of ['user', 'fling', 'flick', 'rubber']) expect(FAN_MOTION[k]).toBe(TURN_MOTION[k])
+    expect(TURN_MOTION.user).toBeGreaterThanOrEqual(250)
+    expect(TURN_MOTION.user).toBeLessThanOrEqual(350)
+    // no hand-made pointer loop and no React state a move
+    expect(turnHook).not.toMatch(/addEventListener\('pointermove'/)
+    expect(turnHook).toMatch(/frame\.current = requestAnimationFrame\(\(\) => \{\s*if \(st\.current\.phase === 'drag'\) put\(el, st\.current\.x\)/)
+  })
+
+  it('follows the finger 1:1 (the finger’s own distance, from where the page is drawn)', () => {
+    expect(turnHook).toMatch(/let off = s\.base \+ \(x - x0\)/)
+    expect(turnHook).toMatch(/translate3d\(\$\{x\.toFixed\(1\)\}px, 0, 0\)/)
+  })
+
+  it('settles by transform alone in the person’s 300 ms, and is a plain switch under «تقليل الحركة»', () => {
+    expect(turnHook).toMatch(/`transform \$\{Math\.round\(ms\)\}ms \$\{ease\}`/)
+    expect(turnHook).toMatch(/if \(stillNow\(\)\) \{\s*\/\/ a plain switch, at once\s*rest\(el\)/)
+  })
+
+  it('turns the Names pages, the ayah sheet and the mushaf’s pages, with their reading directions', () => {
+    expect(names).toMatch(/usePageTurn\(pageRef, \{/)
+    expect(names).not.toMatch(/useSwipe/)
+    expect(names).toMatch(/nextSide: \(\) => \(document\.documentElement\.dir === 'rtl' \? 1 : -1\)/)
+    expect(ayah).toMatch(/usePageTurn\(bodyRef, \{/)
+    expect(ayah).not.toMatch(/onTouchEnd=/)
+    expect(ayah).toMatch(/nextSide: \(\) => \(document\.documentElement\.dir === 'rtl' \? 1 : -1\)/)
+    expect(mushaf).toMatch(/usePageTurn\(box, \{/)
+    expect(mushaf).not.toMatch(/onPointerUp=\{onUp\}/)
+    // the mushaf turns from the right in every language, as a printed mushaf
+    expect(mushaf).toMatch(/nextSide: \(\) => 1,/)
+  })
+
+  it('keeps the scroll down and the pinch where they were, and never the double tap', () => {
+    expect(appCss).toMatch(/\.pg-turn \{\s*touch-action: pan-y pinch-zoom;\s*\}/)
+    expect(appCss).toMatch(/\.pg-view \{\s*overflow-x: clip;\s*\}/)
+    const mcss = web('src/quran/mushaf/mushaf.css')
+    expect(mcss).toMatch(/\.mr-pages \{[^}]*touch-action: pan-y;/)
+    expect(mcss).toMatch(/\.mr-turn \{[^}]*touch-action: pan-y;/)
   })
 })

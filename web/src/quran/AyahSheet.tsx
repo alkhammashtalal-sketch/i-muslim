@@ -39,6 +39,7 @@ import { ListenText } from '../listen/Listen'
 import { LISTEN } from '../listen/strings'
 import { AyahWords } from './AyahWords'
 import { WordSheet } from './WordSheet'
+import { usePageTurn } from '../paging/usePageTurn'
 import { alignWords } from './align'
 import { useSuraTajweed, useTajweedColors } from './tajweed'
 import { useWordMeanings } from './word-meanings'
@@ -152,7 +153,6 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
   useReading() // re-render when a bookmark changes
   const display = useReaderDisplay() // the marker's digits and size (add-on 0072-add60 §5)
   const bodyRef = useRef<HTMLDivElement>(null)
-  const touch = useRef<{ x: number; y: number } | null>(null)
   const id = `quran:${sura}:${aya}`
   // The two levels (add-on 0072-add66): the ayah's words, each its own element, open the word sheet over this one. The
   // word sheet shows the King Fahd Complex's Uthmanic word (uthmani.ts), so the words open it once that is here.
@@ -230,6 +230,16 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
   const hasPrev = aya > 1
   const hasNext = aya < suraAyat
   const rtl = document.documentElement.dir === 'rtl'
+  // The finger turns the ayah, as «الآية السابقة / التالية» (add54): it follows the finger and the next ayah comes in
+  // from the side once it has come (Talal 26 Nov 23:03, paging/usePageTurn.ts). RTL: the next ayah lies to the left, so
+  // the finger to the right brings it in.
+  usePageTurn(bodyRef, {
+    page: loaded ? id : null,
+    can: (k) => (k > 0 ? hasNext : hasPrev),
+    turn: (k) => onNav(k > 0 ? aya + 1 : Math.min(aya - 1, suraAyat)),
+    nextSide: () => (document.documentElement.dir === 'rtl' ? 1 : -1),
+    on: open,
+  })
   const marked = isBookmarked(sura, aya)
   const reciting = useAyahReciting(id)
 
@@ -358,271 +368,257 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
   return (
     <>
       <Sheet open={open} onClose={onClose} title={title}>
-        <div
-          ref={bodyRef}
-          className="ayah-sheet rd-panel"
-          onTouchStart={(e) => (touch.current = { x: e.touches[0].clientX, y: e.touches[0].clientY })}
-          onTouchEnd={(e) => {
-            const s = touch.current
-            touch.current = null
-            if (!s) return
-            const dx = e.changedTouches[0].clientX - s.x
-            const dy = e.changedTouches[0].clientY - s.y
-            if (Math.abs(dx) < 60 || Math.abs(dx) < 2 * Math.abs(dy)) return
-            // RTL: the next ayah lies to the left, so a rightward swipe brings it in.
-            const forward = rtl ? dx > 0 : dx < 0
-            if (forward && hasNext) onNav(aya + 1)
-            if (!forward && hasPrev) onNav(Math.min(aya - 1, suraAyat))
-          }}
-        >
-          {state === 'error' ? (
-            <div className="reader-state">
-              <p className="card-body" role="alert">
-                {t.errConnection}
-              </p>
-              <button type="button" className="btn" onClick={() => setAttempt((n) => n + 1)}>
-                {t.retry}
-              </button>
-            </div>
-          ) : !loaded ? (
-            <p className="small" role="status">
-              {t.readerLoading}
-            </p>
-          ) : !p ? (
-            <p className="card-body" role="status">
-              {t.readerNotFound}
-            </p>
-          ) : (
-            <>
-              <section className="rd-section" aria-labelledby="ayp-ayah-h">
-                <h3 className="rd-section-title" id="ayp-ayah-h">
-                  {r.ayahHeading}
-                </h3>
-                <div className={`rd-ayah-box${reciting ? ' is-reciting' : ''}`}>
-                  <SuraFrameHead
-                    sura={sura}
-                    label={lang === 'ar' ? `سورة ${suraName.replace(/^سورة /, '')}` : fmt(t.suraNum, { n: num(sura) })}
-                    title={usura?.title ?? null}
-                    order={fmt(HOME[lang].suraOrder, { n: num(sura) })}
-                    count={fmt(t.ayatCount, { n: num(suraAyat) })}
-                  />
-                  {qcf && complex ? (
-                    <QcfAyah
-                      face={qcf}
-                      text={complexText(complex)}
-                      aya={aya}
-                      id={p.id}
-                      className="sacred sacred-reader ayah-qcf"
-                      testId="ayah-words"
-                      onWord={setWord}
-                      wordLabel={(w) => fmt(ws.wordLabel, { n: num(w + 1), m: num(complex.words.length) })}
-                    />
-                  ) : uthmaniOn && complex ? (
-                    <p className="sacred sacred-reader ayah-uthmani" lang="ar" dir="rtl" data-ayah={p.id} style={fontVar} data-testid="ayah-words">
-                      <AyahWords words={complex.words} spans={spans} hizb={complex.hizb} onWord={setWord}>
-                        <Mkp n={ayahDigits(ayahOf(p.id), display.digits)} size={Math.round(28 * display.quran)} />
-                      </AyahWords>
-                    </p>
-                  ) : complex && wordMap ? (
-                    <p className="sacred sacred-reader" lang="ar" dir="rtl" data-ayah={p.id} data-testid="ayah-words">
-                      <AyahWords text={p.text} map={wordMap} total={complex.words.length} onWord={setWord}>
-                        <Mkp n={ayahDigits(ayahOf(p.id), display.digits)} size={Math.round(28 * display.quran)} />
-                      </AyahWords>
-                    </p>
-                  ) : (
-                    <p className="sacred sacred-reader" lang="ar" dir="rtl" data-ayah={p.id}>
-                      <AyahEnd text={p.text}>
-                        <Mkp n={ayahDigits(ayahOf(p.id), display.digits)} size={Math.round(28 * display.quran)} />
-                      </AyahEnd>
-                    </p>
-                  )}
-                  <div className="rd-ayah-ref">{refLine}</div>
-                  {uthmaniOn && spans === null && <p className="small word-note">{ws.noColors}</p>}
-                  {showHint && (
-                    <p className="small word-hint" data-testid="word-hint">
-                      {WORD_AUDIO ? ws.hint : ws.hintNoAudio}
-                    </p>
-                  )}
-                  {isSajda(sura, aya) && <SajdaBadge />}
-                  {/* «مطابق للمصدر» is (أ)'s text matched against D1 (rule 6): not over the Complex's text. */}
-                  {p.verified && !uthmaniOn && !qcf && (
-                    <div className="quote-meta">
-                      <span className="badge badge-verified">✓ {t.badgeVerified}</span>
-                    </div>
-                  )}
-                </div>
-                {uthmaniOn || (qcf && complex) ? (
-                  // The ayah drawn here is the Complex's Uthmanic text (add66 §1), or its page's glyphs matched to it
-                  // letter for letter (add167), so its source is the Complex's.
-                  <p className="small word-source" data-testid="ayah-uthmani-source">
-                    {ws.source}
-                  </p>
-                ) : (
-                  <SourceLine k="mushaf" name={r.srcMushaf} via={r.srcKsu} url={p.url} loc={loc} />
-                )}
-                {lang !== 'ar' && meaning}
-                {/* Under the meaning, its device voice (add-on 0072-add14 §4). The ayah's own listen control on this
-                    sheet stays «استمع للآية» below (ListenSection: the reciter, his riwaya and the one credit line), so
-                    the sheet has one recitation control and one credit, not two. */}
-                {shownMeaning && <ListenText text={shownMeaning.text} lang={shownMeaning.lang} role="meaning" guard={{ ayat: [shownMeaning.ayah] }} label={LISTEN[lang].listenMeaning} className="rd-meaning-listen" />}
-              </section>
-
-              <div className="rd-acts" role="group" aria-label={r.moreActions}>
-                <button
-                  type="button"
-                  className="rd-act"
-                  aria-pressed={marked}
-                  onClick={() => say(toggleBookmark(sura, aya, firstWords(p.text)) ? r.bookmarkAdded : r.bookmarkRemoved)}
-                >
-                  <span>
-                    <IcBookmark filled={marked} />
-                  </span>
-                  {r.actBookmark}
-                </button>
-                <button type="button" className="rd-act" aria-haspopup="dialog" onClick={() => setSub('note')}>
-                  <span>
-                    <IcNote />
-                  </span>
-                  {r.actNote}
-                </button>
-                <button type="button" className="rd-act" aria-haspopup="dialog" onClick={() => setSub('repeat')}>
-                  <span>
-                    <IcRepeat />
-                  </span>
-                  {r.actRepeat}
-                </button>
-                <button type="button" className="rd-act" aria-haspopup="dialog" onClick={() => setSub('share')}>
-                  <span>
-                    <IcImage />
-                  </span>
-                  {r.actImage}
+        <div className="pg-view">
+          <div ref={bodyRef} className="ayah-sheet rd-panel pg-turn" data-testid="ayah-page" data-ayah-page={loaded ? id : undefined}>
+            {state === 'error' ? (
+              <div className="reader-state">
+                <p className="card-body" role="alert">
+                  {t.errConnection}
+                </p>
+                <button type="button" className="btn" onClick={() => setAttempt((n) => n + 1)}>
+                  {t.retry}
                 </button>
               </div>
-
-              <ListenSection sura={sura} aya={aya} />
-
-              {(tafsirs.length > 0 || saadiLater) && (
-                <section className="rd-section tafsir" aria-labelledby="ayp-taf-h">
-                  <h3 className="rd-section-title" id="ayp-taf-h">
-                    {r.tafsirHeading}
+            ) : !loaded ? (
+              <p className="small" role="status">
+                {t.readerLoading}
+              </p>
+            ) : !p ? (
+              <p className="card-body" role="status">
+                {t.readerNotFound}
+              </p>
+            ) : (
+              <>
+                <section className="rd-section" aria-labelledby="ayp-ayah-h">
+                  <h3 className="rd-section-title" id="ayp-ayah-h">
+                    {r.ayahHeading}
                   </h3>
-                  {lang !== 'ar' && t.tafsirInArabic && <p className="small">{t.tafsirInArabic}</p>}
-                  {saadiLater && (
-                    <p className="small saadi-later" role="note">
-                      {t.saadiOnline}
-                    </p>
-                  )}
-                  {(tafsirs.length > 1 || en) && (
-                    <Chips<TafsirChoice>
-                      label={r.tafsirGroup}
-                      value={shownChoice}
-                      onChange={setChoice}
-                      options={[
-                        { value: 'muyassar', label: r.muyassar },
-                        { value: 'saadi', label: r.saadi },
-                        ...(katheerNone ? [] : [{ value: 'katheer' as const, label: r.katheer }]),
-                        ...(en ? [{ value: 'katheer-en' as const, label: r.katheerEn }] : []),
-                        { value: 'all', label: r.all },
-                      ]}
+                  <div className={`rd-ayah-box${reciting ? ' is-reciting' : ''}`}>
+                    <SuraFrameHead
+                      sura={sura}
+                      label={lang === 'ar' ? `سورة ${suraName.replace(/^سورة /, '')}` : fmt(t.suraNum, { n: num(sura) })}
+                      title={usura?.title ?? null}
+                      order={fmt(HOME[lang].suraOrder, { n: num(sura) })}
+                      count={fmt(t.ayatCount, { n: num(suraAyat) })}
                     />
+                    {qcf && complex ? (
+                      <QcfAyah
+                        face={qcf}
+                        text={complexText(complex)}
+                        aya={aya}
+                        id={p.id}
+                        className="sacred sacred-reader ayah-qcf"
+                        testId="ayah-words"
+                        onWord={setWord}
+                        wordLabel={(w) => fmt(ws.wordLabel, { n: num(w + 1), m: num(complex.words.length) })}
+                      />
+                    ) : uthmaniOn && complex ? (
+                      <p className="sacred sacred-reader ayah-uthmani" lang="ar" dir="rtl" data-ayah={p.id} style={fontVar} data-testid="ayah-words">
+                        <AyahWords words={complex.words} spans={spans} hizb={complex.hizb} onWord={setWord}>
+                          <Mkp n={ayahDigits(ayahOf(p.id), display.digits)} size={Math.round(28 * display.quran)} />
+                        </AyahWords>
+                      </p>
+                    ) : complex && wordMap ? (
+                      <p className="sacred sacred-reader" lang="ar" dir="rtl" data-ayah={p.id} data-testid="ayah-words">
+                        <AyahWords text={p.text} map={wordMap} total={complex.words.length} onWord={setWord}>
+                          <Mkp n={ayahDigits(ayahOf(p.id), display.digits)} size={Math.round(28 * display.quran)} />
+                        </AyahWords>
+                      </p>
+                    ) : (
+                      <p className="sacred sacred-reader" lang="ar" dir="rtl" data-ayah={p.id}>
+                        <AyahEnd text={p.text}>
+                          <Mkp n={ayahDigits(ayahOf(p.id), display.digits)} size={Math.round(28 * display.quran)} />
+                        </AyahEnd>
+                      </p>
+                    )}
+                    <div className="rd-ayah-ref">{refLine}</div>
+                    {uthmaniOn && spans === null && <p className="small word-note">{ws.noColors}</p>}
+                    {showHint && (
+                      <p className="small word-hint" data-testid="word-hint">
+                        {WORD_AUDIO ? ws.hint : ws.hintNoAudio}
+                      </p>
+                    )}
+                    {isSajda(sura, aya) && <SajdaBadge />}
+                    {/* «مطابق للمصدر» is (أ)'s text matched against D1 (rule 6): not over the Complex's text. */}
+                    {p.verified && !uthmaniOn && !qcf && (
+                      <div className="quote-meta">
+                        <span className="badge badge-verified">✓ {t.badgeVerified}</span>
+                      </div>
+                    )}
+                  </div>
+                  {uthmaniOn || (qcf && complex) ? (
+                    // The ayah drawn here is the Complex's Uthmanic text (add66 §1), or its page's glyphs matched to it
+                    // letter for letter (add167), so its source is the Complex's.
+                    <p className="small word-source" data-testid="ayah-uthmani-source">
+                      {ws.source}
+                    </p>
+                  ) : (
+                    <SourceLine k="mushaf" name={r.srcMushaf} via={r.srcKsu} url={p.url} loc={loc} />
                   )}
-                  {shownChoice === 'all' ? (
-                    <ol className="rd-all" style={{ listStyle: 'none', padding: 0, margin: 0 }}>
-                      {tafsirs.map((x, i) => (
-                        <li key={x.key} className="rd-all-item">
-                          <h4 className="rd-section-title" style={{ marginTop: 10 }}>
-                            <span className="rd-all-num">{lang === 'ar' ? arabicDigits(i + 1) : num(i + 1)}</span>
-                            {x.key === 'saadi' ? r.srcSaadi : x.key === 'katheer' ? r.srcKatheer : r.srcMuyassar}
-                          </h4>
-                          <TafsirBody tafsir={x} fold={i > 0} id={`taf-all-${x.key}`} />
-                          {i === 0 && listenTafsir(x)}
-                          {sourceOf(x)}
-                        </li>
-                      ))}
-                    </ol>
-                  ) : shownChoice === 'katheer-en' && en ? (
-                    <div>
-                      <QfTafsirBody key={`${id}-katheer-en`} tafsir={en} id="katheer-en-text" />
-                      <ListenText text={en.blocks.map((b) => b.text).join('\n')} lang="en" role="tafsir" guard={{ ayat: p ? [p.text] : [] }} className="rd-listen-text" />
-                      <SourceLine k="qf" name={en.resource.name} via={en.source.name} url={en.source.url} loc={loc} />
-                    </div>
-                  ) : shownChoice === 'katheer' ? (
-                    katheerText ? (
+                  {lang !== 'ar' && meaning}
+                  {/* Under the meaning, its device voice (add-on 0072-add14 §4). The ayah's own listen control on this
+                      sheet stays «استمع للآية» below (ListenSection: the reciter, his riwaya and the one credit line), so
+                      the sheet has one recitation control and one credit, not two. */}
+                  {shownMeaning && <ListenText text={shownMeaning.text} lang={shownMeaning.lang} role="meaning" guard={{ ayat: [shownMeaning.ayah] }} label={LISTEN[lang].listenMeaning} className="rd-meaning-listen" />}
+                </section>
+
+                <div className="rd-acts" role="group" aria-label={r.moreActions}>
+                  <button
+                    type="button"
+                    className="rd-act"
+                    aria-pressed={marked}
+                    onClick={() => say(toggleBookmark(sura, aya, firstWords(p.text)) ? r.bookmarkAdded : r.bookmarkRemoved)}
+                  >
+                    <span>
+                      <IcBookmark filled={marked} />
+                    </span>
+                    {r.actBookmark}
+                  </button>
+                  <button type="button" className="rd-act" aria-haspopup="dialog" onClick={() => setSub('note')}>
+                    <span>
+                      <IcNote />
+                    </span>
+                    {r.actNote}
+                  </button>
+                  <button type="button" className="rd-act" aria-haspopup="dialog" onClick={() => setSub('repeat')}>
+                    <span>
+                      <IcRepeat />
+                    </span>
+                    {r.actRepeat}
+                  </button>
+                  <button type="button" className="rd-act" aria-haspopup="dialog" onClick={() => setSub('share')}>
+                    <span>
+                      <IcImage />
+                    </span>
+                    {r.actImage}
+                  </button>
+                </div>
+
+                <ListenSection sura={sura} aya={aya} />
+
+                {(tafsirs.length > 0 || saadiLater) && (
+                  <section className="rd-section tafsir" aria-labelledby="ayp-taf-h">
+                    <h3 className="rd-section-title" id="ayp-taf-h">
+                      {r.tafsirHeading}
+                    </h3>
+                    {lang !== 'ar' && t.tafsirInArabic && <p className="small">{t.tafsirInArabic}</p>}
+                    {saadiLater && (
+                      <p className="small saadi-later" role="note">
+                        {t.saadiOnline}
+                      </p>
+                    )}
+                    {(tafsirs.length > 1 || en) && (
+                      <Chips<TafsirChoice>
+                        label={r.tafsirGroup}
+                        value={shownChoice}
+                        onChange={setChoice}
+                        options={[
+                          { value: 'muyassar', label: r.muyassar },
+                          { value: 'saadi', label: r.saadi },
+                          ...(katheerNone ? [] : [{ value: 'katheer' as const, label: r.katheer }]),
+                          ...(en ? [{ value: 'katheer-en' as const, label: r.katheerEn }] : []),
+                          { value: 'all', label: r.all },
+                        ]}
+                      />
+                    )}
+                    {shownChoice === 'all' ? (
+                      <ol className="rd-all" style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+                        {tafsirs.map((x, i) => (
+                          <li key={x.key} className="rd-all-item">
+                            <h4 className="rd-section-title" style={{ marginTop: 10 }}>
+                              <span className="rd-all-num">{lang === 'ar' ? arabicDigits(i + 1) : num(i + 1)}</span>
+                              {x.key === 'saadi' ? r.srcSaadi : x.key === 'katheer' ? r.srcKatheer : r.srcMuyassar}
+                            </h4>
+                            <TafsirBody tafsir={x} fold={i > 0} id={`taf-all-${x.key}`} />
+                            {i === 0 && listenTafsir(x)}
+                            {sourceOf(x)}
+                          </li>
+                        ))}
+                      </ol>
+                    ) : shownChoice === 'katheer-en' && en ? (
                       <div>
-                        <TafsirBody key={`${id}-katheer`} tafsir={katheerText} fold id="katheer-text" />
-                        {listenTafsir(katheerText)}
-                        {sourceOf(katheerText)}
+                        <QfTafsirBody key={`${id}-katheer-en`} tafsir={en} id="katheer-en-text" />
+                        <ListenText text={en.blocks.map((b) => b.text).join('\n')} lang="en" role="tafsir" guard={{ ayat: p ? [p.text] : [] }} className="rd-listen-text" />
+                        <SourceLine k="qf" name={en.resource.name} via={en.source.name} url={en.source.url} loc={loc} />
+                      </div>
+                    ) : shownChoice === 'katheer' ? (
+                      katheerText ? (
+                        <div>
+                          <TafsirBody key={`${id}-katheer`} tafsir={katheerText} fold id="katheer-text" />
+                          {listenTafsir(katheerText)}
+                          {sourceOf(katheerText)}
+                        </div>
+                      ) : (
+                        <p className="small" role={k === 'error' && !isOffline() ? 'alert' : 'status'}>
+                          {k === 'error' ? (isOffline() ? OFFLINE_LINE[lang].connect : t.errConnection) : t.readerLoading}
+                        </p>
+                      )
+                    ) : shownChoice === 'saadi' && saadi ? (
+                      <div>
+                        <TafsirBody key={`${id}-saadi`} tafsir={saadi} id="saadi-text" />
+                        {listenTafsir(saadi)}
+                        {sourceOf(saadi)}
                       </div>
                     ) : (
-                      <p className="small" role={k === 'error' && !isOffline() ? 'alert' : 'status'}>
-                        {k === 'error' ? (isOffline() ? OFFLINE_LINE[lang].connect : t.errConnection) : t.readerLoading}
-                      </p>
-                    )
-                  ) : shownChoice === 'saadi' && saadi ? (
-                    <div>
-                      <TafsirBody key={`${id}-saadi`} tafsir={saadi} id="saadi-text" />
-                      {listenTafsir(saadi)}
-                      {sourceOf(saadi)}
-                    </div>
-                  ) : (
-                    muyassar && (
-                      <div id="muyassar-h">
-                        {/* Add-on 0072-add241 §1: nothing in the reader's language in the tafsir's place yet. */}
-                        {lang !== 'ar' && <TafsirPending id={id} meaning={p?.meaning} text={muyassar.text} />}
-                        <TafsirBody key={`${id}-m`} tafsir={muyassar} id="muyassar-text" />
-                        {/* «ترجمة فورية»'s result under the Arabic, never in its place (add-on 0072-add242 §2.4). */}
-                        {lang !== 'ar' && <InstantResult type="tafsir" id={ayahRef(id)} />}
-                        {listenTafsir(muyassar)}
-                        {sourceOf(muyassar)}
-                        {/* In a world language (add-on 0072-add179 §1): al-Muyassar in it by method 2, on request, marked;
-                            the ayah itself never (anylang/AnyText.tsx). Nothing in the 32. */}
-                        <SacredLine supportName={nativeName(content)} />
-                        <AnyText kind="muyassar" id={id} />
-                        <ExplainBox id={id} sourceName={t.tafsirMuyassar} sourceUrl={muyassar.url} />
-                        <ReviewedBox id={id} sourceUrl={muyassar.url} meaning={lang !== 'ar' ? p?.meaning : null} />
-                      </div>
-                    )
-                  )}
-                </section>
-              )}
+                      muyassar && (
+                        <div id="muyassar-h">
+                          {/* Add-on 0072-add241 §1: nothing in the reader's language in the tafsir's place yet. */}
+                          {lang !== 'ar' && <TafsirPending id={id} meaning={p?.meaning} text={muyassar.text} />}
+                          <TafsirBody key={`${id}-m`} tafsir={muyassar} id="muyassar-text" />
+                          {/* «ترجمة فورية»'s result under the Arabic, never in its place (add-on 0072-add242 §2.4). */}
+                          {lang !== 'ar' && <InstantResult type="tafsir" id={ayahRef(id)} />}
+                          {listenTafsir(muyassar)}
+                          {sourceOf(muyassar)}
+                          {/* In a world language (add-on 0072-add179 §1): al-Muyassar in it by method 2, on request, marked;
+                              the ayah itself never (anylang/AnyText.tsx). Nothing in the 32. */}
+                          <SacredLine supportName={nativeName(content)} />
+                          <AnyText kind="muyassar" id={id} />
+                          <ExplainBox id={id} sourceName={t.tafsirMuyassar} sourceUrl={muyassar.url} />
+                          <ReviewedBox id={id} sourceUrl={muyassar.url} meaning={lang !== 'ar' ? p?.meaning : null} />
+                        </div>
+                      )
+                    )}
+                  </section>
+                )}
 
-              {/* «اصنع كروت» (add-on 0072-add30 §1): the ayah and its tafsir as a set of cards. */}
-              <div className="cd-make-row">
-                <MakeCardsButton onClick={() => setSub('cards')} />
-              </div>
+                {/* «اصنع كروت» (add-on 0072-add30 §1): the ayah and its tafsir as a set of cards. */}
+                <div className="cd-make-row">
+                  <MakeCardsButton onClick={() => setSub('cards')} />
+                </div>
 
-              <AsbabSection sura={sura} aya={aya} />
+                <AsbabSection sura={sura} aya={aya} />
 
-              <div className="actions">
-                <button type="button" className="btn" onClick={copy}>
-                  {copied === 'copy' ? t.copied : t.copyWithRef}
-                </button>
-                <button type="button" className="btn" onClick={share}>
-                  {copied === 'share' ? t.copied : t.share}
-                </button>
-                <button type="button" className="btn" onClick={() => onReport(p)}>
-                  {t.report}
-                </button>
-                <button
-                  type="button"
-                  className="btn"
-                  onClick={() => onAsk(lang === 'ar' ? fmt(t.askAboutAyahDraft, { a: arabicDigits(aya), name: suraName }) : fmt(t.askAboutAyahDraft, { s: sura, a: aya }))}
-                >
-                  {t.askAboutAyah}
-                </button>
-              </div>
-            </>
-          )}
+                <div className="actions">
+                  <button type="button" className="btn" onClick={copy}>
+                    {copied === 'copy' ? t.copied : t.copyWithRef}
+                  </button>
+                  <button type="button" className="btn" onClick={share}>
+                    {copied === 'share' ? t.copied : t.share}
+                  </button>
+                  <button type="button" className="btn" onClick={() => onReport(p)}>
+                    {t.report}
+                  </button>
+                  <button
+                    type="button"
+                    className="btn"
+                    onClick={() => onAsk(lang === 'ar' ? fmt(t.askAboutAyahDraft, { a: arabicDigits(aya), name: suraName }) : fmt(t.askAboutAyahDraft, { s: sura, a: aya }))}
+                  >
+                    {t.askAboutAyah}
+                  </button>
+                </div>
+              </>
+            )}
 
-          <div className="ayah-nav">
-            <button type="button" className="btn" disabled={!hasPrev} onClick={() => onNav(Math.min(aya - 1, suraAyat))}>
-              {rtl ? '→' : '←'} {t.prevAyah}
-            </button>
-            <button type="button" className="btn" disabled={!hasNext} onClick={() => onNav(aya + 1)}>
-              {t.nextAyah} {rtl ? '←' : '→'}
-            </button>
+            <div className="ayah-nav">
+              <button type="button" className="btn" disabled={!hasPrev} onClick={() => onNav(Math.min(aya - 1, suraAyat))}>
+                {rtl ? '→' : '←'} {t.prevAyah}
+              </button>
+              <button type="button" className="btn" disabled={!hasNext} onClick={() => onNav(aya + 1)}>
+                {t.nextAyah} {rtl ? '←' : '→'}
+              </button>
+            </div>
+            {toast}
           </div>
-          {toast}
         </div>
       </Sheet>
       {p && (

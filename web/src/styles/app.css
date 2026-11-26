@@ -32,6 +32,24 @@ textarea,
   touch-action: manipulation;
 }
 
+/* A page turned by the finger (paging/usePageTurn.ts; Talal 26 Nov 23:03): the page goes across with the finger, and the
+ * view around it clips it across only (no scroll across, the scroll down untouched), out to the screen's gutter so the
+ * page's own shadows are not cut. The page keeps the scroll down and the pinch, never the double tap. */
+.pg-view {
+  overflow-x: clip;
+}
+.dt-main > .pg-view {
+  margin-inline: -16px;
+  padding-inline: 16px;
+}
+.sheet-body > .pg-view {
+  margin-inline: -20px;
+  padding-inline: 20px;
+}
+.pg-turn {
+  touch-action: pan-y pinch-zoom;
+}
+
 body {
   background: var(--margin);
   color: var(--text);

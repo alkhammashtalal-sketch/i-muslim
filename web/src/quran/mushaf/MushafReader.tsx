@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState, type PointerEvent as RPointerEvent, type ReactNode } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import type { Quote } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
@@ -31,6 +31,7 @@ import { IP_PAGES, ipWordKeys, useIpPages } from './indopak'
 import { IP_STRINGS } from './indopak-strings'
 import { IndopakPage } from './IndopakPage'
 import { WORD } from '../word-strings'
+import { usePageTurn } from '../../paging/usePageTurn'
 import './mushaf.css'
 import './spread.css'
 
@@ -48,8 +49,6 @@ type Props = {
   onAsk: (draft: string) => void
   onReport: (q: Quote) => void
 }
-
-const SWIPE_PX = 50
 
 export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
   const { lang, t } = useI18n()
@@ -217,21 +216,21 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
     return () => window.removeEventListener('keydown', k)
   })
 
-  // A horizontal swipe turns the page: the finger to the right brings the next page (it lies to the left).
-  const swipe = useRef<{ x: number; y: number; id: number } | null>(null)
-  const onDown = (ev: RPointerEvent) => {
-    swipe.current = { x: ev.clientX, y: ev.clientY, id: ev.pointerId }
-  }
-  const onUp = (ev: RPointerEvent) => {
-    const sw = swipe.current
-    swipe.current = null
-    if (!sw || sw.id !== ev.pointerId) return
-    const dx = ev.clientX - sw.x
-    const dy = ev.clientY - sw.y
-    if (Math.abs(dx) < SWIPE_PX || Math.abs(dx) < Math.abs(dy) * 1.5) return
-    if (dx > 0) next()
-    else prev()
-  }
+  // The finger turns the page as a printed mushaf turns (from the right): the finger to the right brings the next page
+  // (it lies to the left), in every language. The page goes with the finger and the next comes in from the side (Talal
+  // 26 Nov 23:03, paging/usePageTurn.ts); a spread turns two at a time. The buttons and the keys turn at once.
+  const turnRef = useRef<HTMLDivElement>(null)
+  usePageTurn(box, {
+    page: `${ip ? 'ip' : e.key}:${page}`,
+    can: (k) => {
+      const n = k > 0 ? (spread ? lead + 2 : page + 1) : spread ? lead - 2 : page - 1
+      return n >= 1 && n <= total
+    },
+    turn: (k) => (k > 0 ? next() : prev()),
+    nextSide: () => 1,
+    moving: turnRef,
+    mouse: true,
+  })
 
   const suraName = useCallback(
     (n: number) => {
@@ -374,30 +373,62 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
         </header>
       )}
       {!bars && <DueLine onOpen={(p) => go(p)} />}
-      <div className="mr-pages" ref={box} onPointerDown={onDown} onPointerUp={onUp} onPointerCancel={() => (swipe.current = null)} data-spread={spread || undefined}>
-        {ip ? (
-          ipPages === undefined || (ipPages && !ipx) ? (
-            <p className="mp-loading small" role="status">
-              {s.loading}
-            </p>
-          ) : ipPages ? (
-            <IndopakPage
-              key={`indopak-${page}`}
-              page={page}
-              lines={ipPages.data.pages[page - 1] ?? []}
-              index={ipPages.index}
+      <div className="mr-pages" ref={box} data-spread={spread || undefined}>
+        <div className="mr-turn pg-turn" ref={turnRef} data-testid="mushaf-turn">
+          {ip ? (
+            ipPages === undefined || (ipPages && !ipx) ? (
+              <p className="mp-loading small" role="status">
+                {s.loading}
+              </p>
+            ) : ipPages ? (
+              <IndopakPage
+                key={`indopak-${page}`}
+                page={page}
+                lines={ipPages.data.pages[page - 1] ?? []}
+                index={ipPages.index}
+                width={pageW}
+                height={size.h}
+                head={!bars}
+                suraName={suraName}
+                juzName={juzName}
+                paper={prefs.paper}
+                selected={selected}
+                reciting={reciting}
+                hidden={hiddenOf(page)}
+                revealed={hifz?.revealed}
+                hideLevel={hifz?.level}
+                onReveal={reveal}
+                onAyah={openAyah}
+                onPaper={() => setBars((b) => !b)}
+                onWordLong={(ss, aa, w) => {
+                  openAyah(ss, aa)
+                  setWordStart({ kind: 'complex', i: w })
+                }}
+              />
+            ) : (
+              <p className="mp-loading small" role="alert">
+                {IP_STRINGS[lang].failed}
+              </p>
+            )
+          ) : pages.map((p) => (
+            <MushafPage
+              key={`${e.key}-${p}`}
+              e={e}
+              page={p}
               width={pageW}
               height={size.h}
               head={!bars}
               suraName={suraName}
               juzName={juzName}
+              tajweed={e.tajweed ? prefs.tajweed : 'off'}
               paper={prefs.paper}
               selected={selected}
               reciting={reciting}
-              hidden={hiddenOf(page)}
+              hidden={hiddenOf(p)}
               revealed={hifz?.revealed}
               hideLevel={hifz?.level}
               onReveal={reveal}
+              lit={lit}
               onAyah={openAyah}
               onPaper={() => setBars((b) => !b)}
               onWordLong={(ss, aa, w) => {
@@ -405,38 +436,8 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
                 setWordStart({ kind: 'complex', i: w })
               }}
             />
-          ) : (
-            <p className="mp-loading small" role="alert">
-              {IP_STRINGS[lang].failed}
-            </p>
-          )
-        ) : pages.map((p) => (
-          <MushafPage
-            key={`${e.key}-${p}`}
-            e={e}
-            page={p}
-            width={pageW}
-            height={size.h}
-            head={!bars}
-            suraName={suraName}
-            juzName={juzName}
-            tajweed={e.tajweed ? prefs.tajweed : 'off'}
-            paper={prefs.paper}
-            selected={selected}
-            reciting={reciting}
-            hidden={hiddenOf(p)}
-            revealed={hifz?.revealed}
-            hideLevel={hifz?.level}
-            onReveal={reveal}
-            lit={lit}
-            onAyah={openAyah}
-            onPaper={() => setBars((b) => !b)}
-            onWordLong={(ss, aa, w) => {
-              openAyah(ss, aa)
-              setWordStart({ kind: 'complex', i: w })
-            }}
-          />
-        ))}
+          ))}
+        </div>
       </div>
       {ip && !ipPages && ipPages !== undefined && (
         <button type="button" className="btn mr-ip-masahif" onClick={() => setSheet('masahif')}>

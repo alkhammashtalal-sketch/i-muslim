@@ -29,6 +29,9 @@
 }
 
 .mr-pages { position: relative; flex: 1; min-height: 0; display: flex; direction: rtl; justify-content: center; touch-action: pan-y; overflow: hidden; }
+/* The pages the finger turns (paging/usePageTurn.ts): laid as .mr-pages laid them; .mr-pages keeps pan-y (no pinch, no
+   double tap on the page, as before), so the class's own pan-y pinch-zoom never reaches the paper. */
+.mr-turn { flex: 1; min-width: 0; display: flex; direction: rtl; justify-content: center; touch-action: pan-y; }
 /* The spine between a spread's two pages: on the left page's right edge, where it meets the right page (add174 #11;
    it was drawn on the left page's outer edge). */
 .mr-pages[data-spread] .mp + .mp { box-shadow: inset -1px 0 0 var(--mp-line); }
