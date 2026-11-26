@@ -11,6 +11,7 @@ import { openMosqueSearch } from '../../../native/android/maps'
 import { ANDROID } from '../../../native/android/strings'
 import { isAndroid } from '../../../native/platform'
 import { navigate } from '../../../quran/route'
+import { bandHeight } from '../../../components/band-fit'
 import { fill } from '../format'
 import { openToday } from '../Screen'
 import { TODAY } from '../strings-today'
@@ -89,6 +90,22 @@ function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) 
   const [more, setMore] = useState(false)
   const firstRow = isCompact(view) && !more
   const sectionRef = useRef<HTMLElement>(null)
+  const headRef = useRef<HTMLDivElement>(null)
+  // The ornament band over «يومك» ends on whole motifs at every width (add-on 0072-add254 §2, components/band-fit.ts):
+  // its height from its own width, the head's and the bleed its ::before takes on each side (--sf-bleed, 24 px;
+  // sky-full.css). Set in every look (only the band reads it), so a change of look needs no new measure.
+  useLayoutEffect(() => {
+    const head = headRef.current
+    if (!head) return
+    const fit = () => {
+      const bleed = parseFloat(getComputedStyle(head).getPropertyValue('--sf-bleed')) || 24
+      head.style.setProperty('--band-h', `${bandHeight(head.getBoundingClientRect().width + 2 * bleed).toFixed(3)}px`)
+    }
+    fit()
+    const ro = new ResizeObserver(fit)
+    ro.observe(head)
+    return () => ro.disconnect()
+  }, [])
   const doneRef = useRef<HTMLButtonElement>(null)
   useEffect(() => {
     const go = () => {
@@ -247,7 +264,7 @@ function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) 
   const t = TODAY[lang]
   return (
     <section ref={sectionRef} className={`dt-today sc-shortcuts is-${look} at-${at}${isCompact(view) ? ' yd-kgrid' : ''}${view ? ' is-ringed' : ''}`} aria-labelledby="sc-h" data-testid="shortcuts" data-look={look}>
-      <div className="sc-head">
+      <div className="sc-head" ref={headRef}>
         <h2 id="sc-h">{t.todayTitle}</h2>
         <button ref={doneRef} type="button" className="sc-arrange" onClick={() => setArranging((a) => !a)} aria-controls="sc-body" data-testid="shortcuts-arrange">
           {arranging ? s.done : s.arrange}

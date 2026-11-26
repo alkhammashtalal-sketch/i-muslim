@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import '../styles/illumination.css'
+import { vineScale } from './band-fit'
 import { ListenAyah } from '../listen/Listen'
 import { useAyahReciting } from '../quran/recitation'
 
@@ -11,6 +12,7 @@ import { useAyahReciting } from '../quran/recitation'
 
 const range = (n: number) => Array.from({ length: n }, (_, i) => i)
 const f = (n: number) => Number(n.toFixed(2))
+const f4 = (n: number) => Number(n.toFixed(4))
 
 /** Eight gold lobes around a circle (rose and ayah marker). */
 /** The rosette's eight lobes: centre radius, lobe radius, outline width. */
@@ -446,12 +448,17 @@ export function Tashjir() {
   const [ref, size] = useSize<HTMLDivElement>()
   const id = useUid()
   const w = size?.w ?? 0
+  const vs = vineScale(w)
   return (
     <div ref={ref} className="tashjir" aria-hidden="true">
       {w > 0 && (
         <svg width={w} height="14" viewBox={`0 0 ${w} 14`} aria-hidden="true" focusable="false">
           <defs>
-            <pattern id={`o${id}t`} href="#vineH" patternTransform="translate(0 4.5) scale(0.64)" />
+            {/* whole vine tiles from edge to edge (add-on 0072-add254 §2, band-fit.ts): the scale nearest 0.64 that fits a
+                whole number of them in the width, centred on the 9 px row, and both ends at the tile's middle (x = 21,
+                where the vine crosses its axis between two leaves): the nearest flowers stand 14.5 tile units in, clear
+                of the sheet's rounded corners (at x = 0 one stood 6.5 in, and the corner cut it) */}
+            <pattern id={`o${id}t`} href="#vineH" patternTransform={`translate(${f(-21 * vs)} ${f(4.5 + (9 - 14 * vs) / 2)}) scale(${f4(vs)})`} />
           </defs>
           {/* No «hand» displacement here (reply 0045 ج): across a sheet's width it pulled the transparent edge into the rope
               and the band, and the pattern showed joins (seen at 430 px, a notch in the middle). The pattern now repeats

@@ -96,6 +96,8 @@ describe('§2.2 the real skyline (SRTM, public domain)', () => {
 
 describe('§2.3 the ornament band edge to edge', () => {
   it('the band goes out past the head by the head’s inset from the column, both sides', () => {
-    expect(CSS).toMatch(/inset: 12px calc\(-1 \* var\(--sf-bleed, 24px\)\) auto;\n  height: 16px;\n  background: url\('\/art\/band\.webp'\) center \/ auto 100% repeat-x;/)
+    // add-on 0072-add254 §2: the height (16 px by default) fits whole half tiles to the width, drawn from the left edge,
+    // its middle kept at 20 px down (worker/test/bands-0072-add254.test.ts)
+    expect(CSS).toMatch(/inset: calc\(20px - var\(--band-h, 16px\) \/ 2\) calc\(-1 \* var\(--sf-bleed, 24px\)\) auto;\n  height: var\(--band-h, 16px\);\n  background: url\('\/art\/band\.webp'\) 0 0 \/ auto 100% repeat-x;/)
   })
 })
