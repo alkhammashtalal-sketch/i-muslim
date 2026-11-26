@@ -4,6 +4,8 @@ import { describe, expect, it } from 'vitest'
 import { HOME_LOOKS, HOME_LOOK_DEFAULT, MIHRAB_ARCHES, MIHRAB_CRESTS, NEW_LOOKS, archOf, crestOf, homeLookOf, isNewLook, variantSkins } from '../../web/src/v2/home/sky/look'
 import { toStored } from '../../web/src/settings'
 import { qiblaDegText, looksText, LOOKS_KEYS } from '../../web/src/v2/home/mihrab/strings'
+import SO_PACK from '../../web/src/i18n/packs/so.json'
+import { registerPack } from '../../web/src/i18n/pack-core'
 import { LOOKS, SECTION_IDS, SKINS, chunksOf, fitsBase, isLegacyLook, lookOf, overridesOf, skinOf, skinsOf } from '../../web/src/v2/home/sections/registry'
 
 // add-on 0072-add255 §1: the home as sections with interchangeable skins; a look is a list of skins plus a base.
@@ -144,6 +146,8 @@ describe('the default look’s sub-options (add255 §3): «شكل المحراب
     expect(looksText('ar').archIwan).toBe('إيوان')
     expect(looksText('ar').crestCrown).toBe('تاج المخطوطة')
     expect(looksText('ur').archIwan).not.toBe(looksText('en').archIwan)
+    // a later language's lines live in its pack (web/src/i18n/packs/so.json), registered as the app does on choosing it
+    registerPack('so', SO_PACK as never)
     expect(looksText('so').archIwan).not.toBe(looksText('en').archIwan)
     expect(LOOKS_KEYS).toEqual(['archTitle', 'crestTitle', 'archLobed', 'archIwan', 'archBand', 'crestDawn', 'crestIcon', 'crestCrown', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3'])
   })

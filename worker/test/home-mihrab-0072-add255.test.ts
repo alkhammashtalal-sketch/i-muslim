@@ -6,6 +6,8 @@ import { arrowAngle, kaabaStateOf } from '../../web/src/v2/home/mihrab/kaaba-sta
 import { createGem, type GemReading, type GemState } from '../../web/src/v2/home/sky/qibla-gem'
 import { fitOf, FIT_MIN } from '../../web/src/v2/home/mihrab/fit'
 import { mihrabText, MIHRAB_KEYS } from '../../web/src/v2/home/mihrab/strings'
+import SO_PACK from '../../web/src/i18n/packs/so.json'
+import { registerPack } from '../../web/src/i18n/pack-core'
 
 // add-on 0072-add255 §2 («السماء في المحراب», board HomeFinal2): the board's geometry ported as maths, the sun path in
 // order B with its anchors and altitude, the golden Kaaba's three states, the text-in-frame rule.
@@ -166,6 +168,8 @@ describe('the new lines: Arabic and English by hand, the eight and the 22 packs 
     expect(mihrabText('ar').facing).toBe('أنت مستقبل القبلة')
     expect(mihrabText('ar').tapToEnable).toBe('اضغط لتفعيل القبلة')
     expect(mihrabText('fr').facing).not.toBe(mihrabText('en').facing)
+    // a later language's lines live in its pack (web/src/i18n/packs/so.json), registered as the app does on choosing it
+    registerPack('so', SO_PACK as never)
     expect(mihrabText('so').facing).not.toBe(mihrabText('en').facing)
   })
 })

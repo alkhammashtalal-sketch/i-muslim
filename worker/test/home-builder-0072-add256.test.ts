@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { DEFAULTS, DESIGN_KEYS, OPTIONS, STEPS, choose, defOf, designOf, draftOf, fits, optionsOf, rebase, startOf } from '../../web/src/v2/home/builder/model'
 import { builderText, BUILDER_KEYS, fillB } from '../../web/src/v2/home/builder/strings'
+import SO_PACK from '../../web/src/i18n/packs/so.json'
+import { registerPack } from '../../web/src/i18n/pack-core'
 import { LOOKS, skinOf } from '../../web/src/v2/home/sections/registry'
 import { toStored } from '../../web/src/settings'
 
@@ -111,6 +113,8 @@ describe('the lines (add256 §6)', () => {
     expect(builderText('ar').title).toBe('صمّم صفحتك')
     expect(builderText('ar').readyTitle).toBe('صفحتك جاهزة')
     expect(builderText('ur').title).not.toBe(builderText('en').title)
+    // a later language's lines live in its pack (web/src/i18n/packs/so.json), registered as the app does on choosing it
+    registerPack('so', SO_PACK as never)
     expect(builderText('so').title).not.toBe(builderText('en').title)
     expect(BUILDER_KEYS.length).toBe(45)
     expect(fillB(builderText('ar').optionAria, { name: 'س', state: 'محدد', n: '٣', total: '٧' })).toBe('س، محدد، الخطوة ٣ من ٧')
