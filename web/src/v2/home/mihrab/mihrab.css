@@ -569,8 +569,8 @@
 /* ---- «اسأل» in its double frame: AskCard as it is, drawn as the board's capsule */
 .mh-ask {
   position: relative;
-  margin: 50px 40px 0;
-  padding: 22px 22px 20px;
+  margin: 50px clamp(18px, 9.3vw, 40px) 0;
+  padding: 22px clamp(14px, 5vw, 22px) 20px;
   border: 1.5px solid #b8913f;
   outline: 1px solid rgba(167, 127, 51, 0.45);
   outline-offset: 4px;
@@ -649,7 +649,25 @@
 }
 /* the capsule: the field draws the ring; the mic and the send sit inside it at its end */
 .mh-ask .ask-card form {
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) auto;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+/* the capsule's ring behind the field and the buttons (one grid row) */
+.mh-ask .ask-card form::before {
+  content: '';
+  grid-column: 1 / -1;
+  grid-row: 2;
+  align-self: stretch;
+  border-radius: 999px;
+  background: #fbf5e6;
+  box-shadow:
+    inset 0 0 0 1.2px #b8913f,
+    0 0 0 3px rgba(251, 245, 230, 0.9),
+    0 0 0 3.8px rgba(226, 194, 124, 0.9);
 }
 .mh-ask textarea {
   grid-column: 1;
@@ -657,20 +675,19 @@
   width: 100%;
   min-height: 54px;
   margin: 0;
-  padding: 14px 16px 0;
-  padding-inline-end: 132px;
+  padding: 14px 4px 0 0;
+  padding-inline-start: 16px;
   border: 0;
   border-radius: 999px;
-  background: #fbf5e6;
+  background: transparent;
   font-family: var(--mh-amiri);
   font-size: 19px;
   line-height: 1.35;
   color: #2a1e14;
-  box-shadow:
-    inset 0 0 0 1.2px #b8913f,
-    0 0 0 3px rgba(251, 245, 230, 0.9),
-    0 0 0 3.8px rgba(226, 194, 124, 0.9);
+  box-shadow: none;
   resize: none;
+  position: relative;
+  z-index: 1;
 }
 .mh-ask textarea::placeholder {
   color: #6b5636;
@@ -684,7 +701,7 @@
   display: none;
 }
 .mh-ask .ask-actions {
-  grid-column: 1;
+  grid-column: 2;
   grid-row: 2;
   justify-self: end;
   align-self: center;

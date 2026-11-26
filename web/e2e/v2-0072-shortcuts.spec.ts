@@ -31,6 +31,9 @@ async function setup(page: Page, o: { order?: string[] } = {}) {
     ([place, key, order]) => {
       localStorage.setItem('muslim.welcome.v1', '1')
       localStorage.setItem('muslim.place.v1', JSON.stringify(place))
+      // these checks are «السماء»'s and «الأصلي»'s places of the grid (since add-on 0072-add255 §2 the default «السماء في
+      // المحراب» frames the tiles as its own section, checked in home-mihrab-0072-add255.spec.ts): «السماء» chosen
+      if (!localStorage.getItem('imuslim.settings.v1')) localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: 'ar', content: 'ar', fontSize: 'md', simple: false, look: 'sky' }))
       if (order && !sessionStorage.getItem('sc-seeded')) {
         localStorage.setItem(key as string, JSON.stringify(order))
         sessionStorage.setItem('sc-seeded', '1')
