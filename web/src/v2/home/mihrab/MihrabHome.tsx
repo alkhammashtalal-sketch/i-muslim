@@ -56,9 +56,10 @@ export function clockOf(d: Date, lang: string, timeZone: string) {
     .trim()
 }
 
-const tempText = (lang: string, c: number) => {
+export const tempText = (lang: string, c: number) => {
   const n = Math.round(c)
-  return (n < 0 ? '−' : '') + new Intl.NumberFormat(numberLocale(lang), { maximumFractionDigits: 0 }).format(Math.abs(n)) + '°'
+  // one left-to-right isolate, as the qibla's bearing (strings.ts qiblaDegText): the «°» after the number in every script
+  return '\u2066' + (n < 0 ? '−' : '') + new Intl.NumberFormat(numberLocale(lang), { maximumFractionDigits: 0 }).format(Math.abs(n)) + '°\u2069'
 }
 
 /** The header over the lapis (§2.1): «مسلم» in the centre, «العربية» at the reading's start, the settings at its end. */

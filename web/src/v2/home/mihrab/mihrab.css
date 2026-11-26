@@ -965,3 +965,40 @@
 .mh-page .mh-card > .yd-frame {
   margin: 14px 24px 0;
 }
+
+/* ---- add255 stage C, fix 2: under the surah-header band the band is the title. The card's own header (the qudsi
+ * card's lapis sky, the text cards' first word) is not drawn a second time: the title stays for screen readers only,
+ * and what stands under the band is the subtitle line («حديث ١ من ١٦٤»), the text, the grade, and the card's own
+ * controls, as on the board. Only in this skin (.mh-card): every other look draws the card exactly as before. */
+.mh-page .mh-card .wc-sky.wc-linesky {
+  min-height: 0;
+  padding: 12px 18px 0;
+  background: none;
+}
+.mh-page .mh-card .wc-sky.wc-linesky > svg,
+.mh-page .mh-card .wc-sky.wc-linesky > .wc-light,
+.mh-page .mh-card .wc-sky.wc-linesky + .wc-gold {
+  display: none;
+}
+.mh-page .mh-card .wc-sky .wc-skyline {
+  background: none;
+  box-shadow: none;
+  color: #8a5a1c;
+  font: 600 13px var(--mh-plex);
+}
+.mh-page .mh-card .wc-skytitle,
+.mh-page .mh-card .wc-headrow > .wc-h:first-child,
+.mh-page .mh-card .yd-kc .yd-k1 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+.mh-page .mh-card .wc-headrow > .wc-h + .wc-h {
+  display: none;
+}

@@ -58,6 +58,25 @@ async function shotKaaba(page: Page, name: string) {
   await page.screenshot({ path: path.join(SHOTS, name), clip: { x, y: m.y - 4, width: 200, height: l.y + l.height + 8 - (m.y - 4) } })
 }
 
+/** Whether, as drawn, the «°» stands right of the number's last digit (add255 stage C fix 1: «٢٤٤°», as «244°»). */
+async function degreeRightOfNumber(page: Page, sel: string) {
+  return page.evaluate((sel) => {
+    const el = document.querySelector(sel)!
+    const node = [...el.childNodes].find((n) => n.nodeType === 3 && n.textContent!.includes('°'))!
+    const t = node.textContent!
+    const at = t.indexOf('°')
+    const rect = (i: number) => {
+      const r = document.createRange()
+      r.setStart(node, i)
+      r.setEnd(node, i + 1)
+      return r.getBoundingClientRect()
+    }
+    const deg = rect(at)
+    const digit = rect(at - 1)
+    return deg.left >= digit.left + digit.width / 2
+  }, sel)
+}
+
 const errorsOf = (page: Page) => {
   const errs: string[] = []
   page.on('pageerror', (e) => errs.push(String(e)))
@@ -191,7 +210,9 @@ test.describe('the golden Kaaba (§2.6): three states, the heading source mocked
     await push(page, 200)
     await expect(k).toHaveAttribute('data-state', 'active')
     await expect(page.getByTestId('mihrab-kaaba-arrow')).toBeVisible()
-    await expect(page.getByTestId('mihrab-kaaba-label')).toHaveText(/^القبلة [٠-٩]+°$/)
+    // stage C fix 1: the bearing and its «°» are one left-to-right isolate: the sign stands right of the number
+    await expect(page.getByTestId('mihrab-kaaba-label')).toHaveText(/^القبلة \u2066[٠-٩]+°\u2069$/)
+    expect(await degreeRightOfNumber(page, '[data-testid=mihrab-kaaba-label]')).toBe(true)
     const angle = Number(await page.getByTestId('mihrab-kaaba-arrow').getAttribute('data-angle'))
     expect(angle).toBeGreaterThan(30)
     expect(angle).toBeLessThan(60)
@@ -230,6 +251,71 @@ test.describe('the golden Kaaba (§2.6): three states, the heading source mocked
     })
     await expect(page.getByTestId('mihrab-kaaba')).toHaveAttribute('data-sensor', 'off')
     expect(await page.evaluate(() => (window as unknown as { __push: unknown }).__push)).toBeNull()
+  })
+})
+
+// ---- stage C fixes 2 and 3: the weather in the hero; the band is the card's title
+test.describe('stage C fixes: the hero’s weather, and one title per card', () => {
+  test.use({ viewport: { width: 430, height: 932 } })
+  /** Riyadh's hours as the weather cache keeps them (sky/weather.ts): clear, 27°, fetched at the clock's hour. */
+  const seedWeather = (page: Page) =>
+    page.addInitScript(() => {
+      const time = Array.from({ length: 12 }, (_, i) => `2026-11-20T${String(4 + i).padStart(2, '0')}:00`)
+      const n = time.length
+      localStorage.setItem(
+        'sky-weather-cache.v1',
+        JSON.stringify({ lat: 24.7, lng: 46.7, fetched: Date.parse('2026-11-20T10:05:00Z'), time, cloud: Array(n).fill(5), precip: Array(n).fill(0), code: Array(n).fill(0), temp: Array(n).fill(27.2) }),
+      )
+    })
+  test('with weather: «الرياض ✦ صحو ٢٧°», the «°» right of the number', async ({ page }) => {
+    await seedWeather(page)
+    await open(page, { at: '13:00' })
+    const city = page.locator('[data-testid=mihrab-date] .mh-city')
+    await expect(city).toHaveText(/^الرياض ✦ \S+ ⁦٢٧°⁩$/)
+    expect(await degreeRightOfNumber(page, '[data-testid=mihrab-date] .mh-city')).toBe(true)
+  })
+  test('with weather, in English: «Riyadh ✦ … 27°»', async ({ page }) => {
+    await seedWeather(page)
+    await open(page, { lang: 'en', at: '13:00' })
+    await expect(page.locator('[data-testid=mihrab-date] .mh-city')).toHaveText(/ ✦ .+ ⁦27°⁩$/)
+  })
+  test('without weather: the city alone', async ({ page }) => {
+    await open(page, { at: '13:00' })
+    await expect(page.locator('[data-testid=mihrab-date] .mh-city')).toHaveText('الرياض')
+  })
+  test('the day’s cards: the band is the title, drawn once; the count line, the text and the controls stay', async ({ page }) => {
+    const errs = errorsOf(page)
+    await open(page, { at: '13:00' })
+    const sec = page.getByTestId('mihrab-card-qudsi')
+    if (await sec.isHidden()) test.skip(true, 'no qudsi bundle in this build (DATA_DIR)')
+    const band = (await sec.locator('.mh-band-h').innerText()).trim()
+    // every text drawn in the card (ignoring what is kept for screen readers only) holds the title no more
+    const drawn = await sec.locator('.yd-frame').evaluate((f) => {
+      const out: string[] = []
+      const walk = (e: Element) => {
+        const r = e.getBoundingClientRect()
+        const cs = getComputedStyle(e)
+        if (cs.display === 'none' || r.width <= 1 || r.height <= 1) return
+        for (const n of e.childNodes) if (n.nodeType === 3 && n.textContent!.trim()) out.push(n.textContent!.trim())
+        for (const c of e.children) walk(c)
+      }
+      walk(f)
+      return out
+    })
+    expect(drawn).not.toContain(band)
+    await expect(page.getByTestId('qudsi-count')).toBeVisible()
+    await expect(page.getByTestId('qudsi-count')).toHaveText(/[٠-٩]+.+[٠-٩]+/)
+    // the title is still the card's name for a screen reader
+    expect(await sec.locator('.wc-skytitle').count()).toBe(1)
+    for (const id of ['hadith', 'salaf']) {
+      const s2 = page.getByTestId(`mihrab-card-${id}`)
+      if (!(await s2.count()) || (await s2.isHidden())) continue
+      const title = (await s2.locator('.mh-band-h').innerText()).trim()
+      const h = s2.locator('.wc-headrow > .wc-h').first()
+      expect((await h.boundingBox())!.width).toBeLessThanOrEqual(1)
+      expect(await h.textContent()).toContain(title)
+    }
+    expect(errs).toEqual([])
   })
 })
 

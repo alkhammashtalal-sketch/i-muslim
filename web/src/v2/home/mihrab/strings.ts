@@ -44,3 +44,8 @@ const MIHRAB_TEXT: { ar: MihrabText; en: MihrabText } = {
 export const mihrabText = (lang: Lang): MihrabText => (lang === 'ar' ? MIHRAB_TEXT.ar : MIHRAB_TEXT.en)
 /** Every new key, for the report and the later translation stage. */
 export const MIHRAB_KEYS = Object.keys(MIHRAB_TEXT.ar) as (keyof MihrabText)[]
+
+/** «القبلة ٢٤٤°» with the number and its degree sign kept together, in reading order, in every language (add255 stage
+ *  C, fix 1): the bearing and its «°» are one left-to-right isolate (U+2066 … U+2069), so in a right-to-left line the
+ *  sign stands after the number as in «244°», not on its far side. Pure (worker/test/home-mihrab-0072-add255.test.ts). */
+export const qiblaDegText = (template: string, deg: string) => template.replace('{deg}°', `⁦${deg}°⁩`).replace('{deg}', `⁦${deg}⁩`)
