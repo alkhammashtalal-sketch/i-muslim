@@ -1,0 +1,140 @@
+// «صمّم صفحتك»'s thumbnails (add-on 0072-add256 §4): each option drawn from the real skin with the reader's own data
+// (the city, the times, the Name of the day), never a picture of text, so they hold in every language. One page is
+// drawn at a time, off screen, by the home's own page (MihrabHome in preview mode); once its chunks are in, the section's
+// box is copied as still markup and the live page goes, so a row of options costs one live page at most. Kept per skin,
+// language and size (and the city: a new city or language draws them again). Lazy: only the options on screen and one
+// beyond ask for a drawing; until theirs is ready, a paper placeholder.
+import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react'
+import { usePlace } from '../../daily/place'
+import type { LookDef } from '../sections/registry'
+import { defOf, type Design } from './model'
+
+type Shot = { html: string; top: number; height: number }
+/** The cache: by `${skins}|${section}|${lang}|${city}` (the size is the scale it is shown at, so one drawing serves
+ *  every size of the same section). Bounded: the oldest go first. */
+const cache = new Map<string, Shot>()
+const CACHE_MAX = 48
+const queue: { key: string; design: Design; section: string }[] = []
+const subs = new Set<() => void>()
+let version = 0
+const tell = () => {
+  version++
+  for (const f of subs) f()
+}
+const subscribe = (f: () => void) => (subs.add(f), () => void subs.delete(f))
+const snap = () => version
+
+/** For the tests: how many drawings are kept. */
+export const thumbCacheSize = () => cache.size
+
+function want(key: string, design: Design, section: string) {
+  if (cache.has(key) || queue.some((q) => q.key === key)) return
+  queue.push({ key, design, section })
+  tell()
+}
+function drop(key: string) {
+  const i = queue.findIndex((q) => q.key === key)
+  if (i >= 0) queue.splice(i, 1)
+}
+
+const keyOf = (design: Design, section: string, lang: string, city: string) => `${Object.values(defOf(design).skins).join(',')}|${section}|${lang}|${city}`
+
+/** One option's picture: the section of `design`'s page, scaled to `w`×`h`. */
+export function Thumb({ design, section, lang, w, h }: { design: Design; section: string; lang: string; w: number; h: number }) {
+  const [place] = usePlace()
+  const city = place ? `${place.lat.toFixed(2)},${place.lng.toFixed(2)}` : '-'
+  const key = keyOf(design, section, lang, city)
+  useSyncExternalStore(subscribe, snap)
+  const shot = cache.get(key)
+  const box = useRef<HTMLSpanElement>(null)
+  const [seen, setSeen] = useState(false)
+  // visible, or one option beyond the edge (about one thumbnail's width)
+  useEffect(() => {
+    const el = box.current
+    if (!el || typeof IntersectionObserver !== 'function') return setSeen(true)
+    const io = new IntersectionObserver((l) => setSeen(l.some((e) => e.isIntersecting)), { rootMargin: `0px ${w + 10}px` })
+    io.observe(el)
+    return () => io.disconnect()
+  }, [w])
+  useEffect(() => {
+    if (!seen || shot) return
+    want(key, design, section)
+    return () => drop(key)
+  }, [seen, shot, key]) // eslint-disable-line react-hooks/exhaustive-deps
+  // the drawn width (a card that grows with the screen: its own width)
+  const [bw, setBw] = useState(w)
+  useLayoutEffect(() => {
+    const el = box.current
+    if (!el) return
+    const set = () => el.clientWidth > 0 && setBw(el.clientWidth)
+    set()
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(set) : null
+    ro?.observe(el)
+    return () => ro?.disconnect()
+  }, [])
+  const k = bw / 430
+  // the section fills the width; its top at the picture's top (the whole page from its top)
+  const y = shot ? shot.top : 0
+  return (
+    <span ref={box} className={`bd-thumb${shot ? ' is-ready' : ''}`} style={{ width: w, height: h }} data-thumb={shot ? 'ready' : 'wait'} aria-hidden="true">
+      {shot && <span className="bd-thumb-in" style={{ transform: `scale(${k}) translateY(${-y}px)` }} dangerouslySetInnerHTML={{ __html: shot.html }} />}
+    </span>
+  )
+}
+
+/** Draws the queued thumbnails one at a time, off screen, with the home's own page. */
+export function ThumbFactory({ page }: { page: (def: LookDef) => ReactNode }) {
+  useSyncExternalStore(subscribe, snap)
+  const job = queue[0]
+  return job ? <Drawing key={job.key} job={job} page={page} /> : null
+}
+
+function Drawing({ job, page }: { job: { key: string; design: Design; section: string }; page: (def: LookDef) => ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null)
+  const def = defOf(job.design)
+  useLayoutEffect(() => {
+    let alive = true
+    let tries = 0
+    const done = () => {
+      const i = queue.findIndex((q) => q.key === job.key)
+      if (i >= 0) queue.splice(i, 1)
+      tell()
+    }
+    const look = () => {
+      if (!alive) return
+      const el = ref.current
+      const pg = el?.querySelector<HTMLElement>('.mh-page')
+      // its chunks in (no is-loading), then a beat for the fonts and the day's data
+      if (!el || !pg || pg.classList.contains('is-loading')) {
+        if (++tries < 60) return void setTimeout(look, 100)
+        return done()
+      }
+      setTimeout(() => {
+        if (!alive) return
+        const base = el.getBoundingClientRect().top
+        let top = 0
+        let height = el.scrollHeight
+        if (job.section !== 'page') {
+          const rects = [...el.querySelectorAll<HTMLElement>(`[data-bsec="${job.section}"]`)].flatMap((s) => [...s.children].map((c) => c.getBoundingClientRect())).filter((r) => r.height > 0)
+          if (rects.length) {
+            top = Math.min(...rects.map((r) => r.top)) - base
+            height = Math.max(...rects.map((r) => r.bottom)) - base - top
+          }
+        }
+        if (cache.size >= CACHE_MAX) cache.delete(cache.keys().next().value as string)
+        // still markup: no test ids (the page's own stay unique) and no focusable parts
+        cache.set(job.key, { html: el.innerHTML.replace(/ data-testid="[^"]*"/g, ''), top, height })
+        done()
+      }, 350)
+    }
+    look()
+    return () => {
+      alive = false
+    }
+  }, [job.key]) // eslint-disable-line react-hooks/exhaustive-deps
+  return (
+    <div ref={ref} className="bd-factory bd-page" inert aria-hidden="true">
+      {page(def)}
+    </div>
+  )
+}

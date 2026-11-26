@@ -76,6 +76,8 @@ function Segmented<T extends string>({
 }
 
 type SettingsProps = Base & {
+  /** «صمّم صفحتك» (add-on 0072-add256): opens the builder */
+  onBuild?: () => void
   settings: Settings
   update: (p: Partial<Settings>) => void
   onClear: () => void
@@ -88,7 +90,7 @@ type SettingsProps = Base & {
   onDemo?: (kind: DemoKind) => void // demo buttons, local development only
 }
 
-export function SettingsSheet({ open, onClose, settings, update, onClear, onSources, onAbout, onInstall, onLanguage, onReciters, onDownloads, onDemo }: SettingsProps) {
+export function SettingsSheet({ open, onClose, settings, update, onClear, onSources, onAbout, onInstall, onLanguage, onReciters, onDownloads, onDemo, onBuild }: SettingsProps) {
   const { t, lang } = useI18n()
   const reciter = useReciter()
   useDownloads() // the size of «التنزيلات» stays current
@@ -147,7 +149,7 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
         {settings.world && <WorldSettings world={settings.world} content={settings.content} onSupport={(content) => update({ content })} />}
       </section>
       {/* «مظهر يومك» (add223): the six looks, «الشكل السابق» and the toast's «تراجع» (the history kept in the settings). */}
-      <LookSettings lang={lang} value={homeLookOf(settings.look)} history={lookHistoryOf(settings.lookHistory)} onChange={update} qibla={qiblaOf(settings.qibla)} onQibla={(qibla) => update({ qibla })} arch={settings.arch} crest={settings.crest} onVariant={(v) => update(v)} />
+      <LookSettings lang={lang} value={homeLookOf(settings.look)} history={lookHistoryOf(settings.lookHistory)} onChange={update} qibla={qiblaOf(settings.qibla)} onQibla={(qibla) => update({ qibla })} arch={settings.arch} crest={settings.crest} onVariant={(v) => update(v)} mine={settings.mine ?? null} mineOn={!!settings.mineOn} drafting={!!settings.draft} onBuild={onBuild} onMine={(mineOn) => update({ mineOn })} />
       {/* V2 (c13, SettingsAfter): where the explanation comes from first, one choice per type, kept on the device. */}
       <section className="v2-set-section" aria-labelledby="set-sources">
         <h3 id="set-sources">{a.setSources}</h3>

@@ -1015,3 +1015,12 @@
   color: #13306b;
   text-shadow: none;
 }
+
+/* «صمّم صفحتك»'s preview (add-on 0072-add256 §2): each section in a box with no layout of its own */
+.mh-bsec {
+  display: contents;
+}
+.mh-page > .mh-bsec > * {
+  position: relative;
+  z-index: 1;
+}

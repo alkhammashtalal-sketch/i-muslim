@@ -362,7 +362,10 @@ function useYourDaySkin(lang: string, def: LookDef): YourDaySkin | null {
 /** Today's pieces, for a section whose skin is today's own (any skin is selectable per section, registry.ts). */
 export type LegacyParts = { hero: ReactNode; next: ReactNode }
 
-export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy }: { def: LookDef; home: boolean; header: MihrabHeader; ask: ReactNode; body: ReactNode; onAsk: (q: string) => void; legacy: LegacyParts }) {
+/** `preview`: «صمّم صفحتك»'s live preview and thumbnails (add-on 0072-add256 §2, §4): the same page, drawn beside the
+ *  home; it leaves the document's look marks alone, and marks each section (data-bsec, a box with no layout of its own)
+ *  for the ring and the scroll. */
+export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy, preview = false }: { def: LookDef; home: boolean; header: MihrabHeader; ask: ReactNode; body: ReactNode; onAsk: (q: string) => void; legacy: LegacyParts; preview?: boolean }) {
   const { lang, t } = useI18n()
   const dir = langMeta(lang).dir
   const line = useDayLine()
@@ -399,6 +402,7 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
     }
   }, [mods, mihrabSkin, lang, skTiles, skName, skCards])
   const S = def.skins
+  const bodySkin = useMemo<YourDaySkin | null>(() => (preview && skin ? { ...skin, frame: (id, card) => <Sec k={id === 'shortcuts' ? 'tiles' : id === 'name' ? 'name' : 'cards'}>{skin.frame(id, card)}</Sec> } : skin), [preview, skin])
 
   // the times: the place's own (the day clock's adhan object), Makkah's while no city is chosen
   const times: Times | null = useMemo(() => {
@@ -431,6 +435,7 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
 
   // the page around it: the look's name for the CSS (the app's top bar gives way to the hero's own header on the home)
   useEffect(() => {
+    if (preview) return
     const root = document.documentElement
     root.dataset.homeLook = 'mihrab'
     // the hero's own header replaces the app's top bar only when this look's hero is drawn
@@ -440,7 +445,7 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
       delete root.dataset.homeLook
       delete root.dataset.homeMihrab
     }
-  }, [home, S.hero])
+  }, [home, S.hero, preview])
 
   // the scale: the board's 430 to the column's width; motion only on screen, in front, and not at rest
   const outer = useRef<HTMLDivElement>(null)
@@ -450,7 +455,8 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
     const el = outer.current
     if (!el) return
     const fit = () => {
-      const w = el.getBoundingClientRect().width
+      // the preview is scaled by a transform: its layout width, not the drawn one
+      const w = preview ? el.offsetWidth : el.getBoundingClientRect().width
       if (w > 0) setS(Math.round((w / 430) * 10000) / 10000)
     }
     fit()
@@ -579,18 +585,22 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
   const askPart = partOf('ask')
   const footPart = partOf('footer')
   const basePart = partOf('base')
-  const bodyEl = skin ? <YourDaySkinCtx.Provider value={skin}>{body}</YourDaySkinCtx.Provider> : body
+  const bodyEl = bodySkin ? <YourDaySkinCtx.Provider value={bodySkin}>{body}</YourDaySkinCtx.Provider> : body
+  const Sec = preview ? PreviewSec : PassSec
 
   return (
     <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : S.base.startsWith('sky-page') ? ' is-skyall2' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" style={{ ['--s' as string]: s430, ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}) } as CSSProperties}>
       {home && basePart?.kind === 'base' && <basePart.C sky={sky} />}
       {home && (
         <>
-          {heroEl}
-          {bandEl}
-          {nextEl}
+          <Sec k="hero">
+            {heroEl}
+            {bandEl}
+          </Sec>
+          <Sec k="next">{nextEl}</Sec>
         </>
       )}
+      <Sec k="ask">
       {S.ask === 'ask-capsule' ? (
         <AskFrame dormant={!home} onAsk={onAsk}>
           {ask}
@@ -602,6 +612,7 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
       ) : (
         ask
       )}
+      </Sec>
       {home && (
         <>
           {S.ask === 'ask-capsule' && <div className="mh-orn-band" aria-hidden="true" />}
@@ -629,6 +640,19 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
           }}
         />
       )}
+    </div>
+  )
+}
+
+/** A section of the page as it is (the home). */
+function PassSec({ children }: { k: string; children: ReactNode }) {
+  return <>{children}</>
+}
+/** A section of «صمّم صفحتك»'s preview: a box with no layout of its own (display: contents), named for the ring. */
+function PreviewSec({ k, children }: { k: string; children: ReactNode }) {
+  return (
+    <div className="mh-bsec" data-bsec={k}>
+      {children}
     </div>
   )
 }
