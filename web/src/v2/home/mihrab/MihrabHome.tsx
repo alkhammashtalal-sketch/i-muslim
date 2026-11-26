@@ -422,11 +422,6 @@ export default function MihrabHome({ def, home, header, ask, body, onAsk, legacy
         </>
       )}
       <p className="mh-gdate">{gDate}</p>
-      {!place && (
-        <button type="button" className="mh-setcity-pill" onClick={() => setSheet(true)} aria-haspopup="dialog" data-testid="mihrab-hero-set-city">
-          {tt.setCity}
-        </button>
-      )}
     </div>
   )
 
