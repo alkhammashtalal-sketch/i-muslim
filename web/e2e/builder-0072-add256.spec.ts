@@ -316,24 +316,25 @@ const overflowOf = (page: Page) =>
       const r = el.getBoundingClientRect()
       if (!r.width) continue
       const frame = el.parentElement!.getBoundingClientRect()
-      if (r.left < -0.5 || r.right > vw + 0.5) bad.push(`${el.className}: off the screen «${el.textContent}»`)
+      // the options' row scrolls sideways by design: an option out of sight is not out of its frame
+      if (!el.closest('.bd-opts') && (r.left < -0.5 || r.right > vw + 0.5)) bad.push(`${el.className}: off the screen «${el.textContent}»`)
       else if (r.left < frame.left - 1 || r.right > frame.right + 1) bad.push(`${el.className}: out of its frame «${el.textContent}»`)
       if (el.scrollWidth > el.clientWidth + 1 && getComputedStyle(el).overflow !== 'visible') bad.push(`${el.className}: clipped «${el.textContent}»`)
     }
     return bad
   })
 
-test('text in its frame: 32 languages at 375 and 430 on every builder screen', async ({ page }) => {
+test('text in its frame: 32 languages at 375 and 430 on every builder screen', async ({ browser, baseURL }) => {
   test.skip(!process.env.TIF, 'TIF=1 runs the 32-language sweep')
   test.setTimeout(1_800_000)
   const rows: string[] = []
   let fails = 0
   for (const w of [375, 430]) {
-    await page.setViewportSize({ width: w, height: 860 })
     for (const lang of LANGS) {
       const bad: string[] = []
-      await page.goto('about:blank')
-      await page.evaluate(() => localStorage.clear()).catch(() => undefined)
+      // a fresh app for each language and width
+      const ctx = await browser.newContext({ baseURL, viewport: { width: w, height: 860 }, isMobile: true, hasTouch: true })
+      const page = await ctx.newPage()
       await open(page, { lang })
       await openSettings(page)
       bad.push(
@@ -348,6 +349,7 @@ test('text in its frame: 32 languages at 375 and 430 on every builder screen', a
         })),
       )
       await page.locator('[data-testid=build-start]').click()
+      await page.locator('[data-testid=builder]').waitFor()
       const screens: string[] = []
       for (let i = 0; i <= 7; i++) {
         if (i === 2) await page.locator('[data-testid=builder-opt-tiles-squircle], [data-testid=builder-opt-next-glass-strip]').first().count()
@@ -362,6 +364,7 @@ test('text in its frame: 32 languages at 375 and 430 on every builder screen', a
       }
       await page.locator('[data-testid=builder-edit]').click()
       bad.push(...(await overflowOf(page)).map((x) => `edit list: ${x}`))
+      await ctx.close()
       if (bad.length) fails++
       rows.push(`| ${lang} | ${w} | ${bad.length ? `✗ ${bad.slice(0, 3).join('; ')}` : '✓'} |`)
     }
