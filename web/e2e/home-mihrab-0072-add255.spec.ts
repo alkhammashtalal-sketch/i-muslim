@@ -49,6 +49,15 @@ async function open(page: Page, o: { lang?: string; at?: string; place?: boolean
   await page.evaluate(() => document.fonts.ready)
 }
 
+/** The board's close-up of the band's centre: the medallion and the line under it. */
+async function shotKaaba(page: Page, name: string) {
+  if (!SHOTS) return
+  const m = (await page.getByTestId('mihrab-kaaba').boundingBox())!
+  const l = (await page.getByTestId('mihrab-kaaba-label').boundingBox())!
+  const x = Math.max(0, m.x + m.width / 2 - 100)
+  await page.screenshot({ path: path.join(SHOTS, name), clip: { x, y: m.y - 4, width: 200, height: l.y + l.height + 8 - (m.y - 4) } })
+}
+
 const errorsOf = (page: Page) => {
   const errs: string[] = []
   page.on('pageerror', (e) => errs.push(String(e)))
@@ -186,14 +195,14 @@ test.describe('the golden Kaaba (§2.6): three states, the heading source mocked
     const angle = Number(await page.getByTestId('mihrab-kaaba-arrow').getAttribute('data-angle'))
     expect(angle).toBeGreaterThan(30)
     expect(angle).toBeLessThan(60)
-    if (SHOTS) await page.locator('.mh-bandrow').screenshot({ path: path.join(SHOTS, 'kaaba-active.png') })
+    await shotKaaba(page, 'kaaba-active.png')
     // the bearing from Riyadh: the gem's own (qibla.ts), read back from the angle at heading 200
     const bearing = 200 + angle
     await push(page, bearing, 60)
     await expect(k).toHaveAttribute('data-state', 'facing')
     await expect(page.getByTestId('mihrab-kaaba-glow')).toBeVisible()
     await expect(page.getByTestId('mihrab-kaaba-label')).toHaveText('أنت مستقبل القبلة')
-    if (SHOTS) await page.locator('.mh-bandrow').screenshot({ path: path.join(SHOTS, 'kaaba-facing.png') })
+    await shotKaaba(page, 'kaaba-facing.png')
     // iOS says the heading needs calibrating: off, after the note's hold
     await push(page, bearing, 5, -1)
     await page.clock.runFor(1500)
@@ -207,7 +216,7 @@ test.describe('the golden Kaaba (§2.6): three states, the heading source mocked
     await expect(page.getByTestId('mihrab-kaaba')).toHaveAttribute('data-state', 'off')
     await expect(page.getByTestId('mihrab-kaaba-arrow')).toHaveCount(0)
     await expect(page.getByTestId('mihrab-kaaba-label')).toHaveText('اضغط لتفعيل القبلة')
-    if (SHOTS) await page.locator('.mh-bandrow').screenshot({ path: path.join(SHOTS, 'kaaba-off.png') })
+    await shotKaaba(page, 'kaaba-off.png')
     await page.getByTestId('mihrab-kaaba').click()
     await expect(page).toHaveURL(/\/today\/qibla/)
   })
