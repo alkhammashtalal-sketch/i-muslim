@@ -107,6 +107,10 @@ test('step 2, the header: tabs on paper, the Sky heroes on the sky; the frame tu
   await page.locator('[data-testid=builder-opt-crest-crown]').click()
   await expect(page.locator('[data-testid=builder-preview] [data-testid=mihrab-home]')).toHaveAttribute('data-skins', /crest-crown/)
   await page.locator('[data-testid=builder-opt-crest-dawn] [data-thumb=ready]').waitFor({ timeout: 20_000 })
+  // the thumbnail keeps the page's inline styles under the app's CSP (style-src 'self', the native index.html): the
+  // hero has its height and shows the header, not the sections under it
+  const heroH = await page.locator('[data-testid=builder-opt-crest-dawn] [data-thumb=ready] .mh-hero').first().evaluate((e) => e.getBoundingClientRect().height)
+  expect(heroH).toBeGreaterThan(80)
   await shot(page, '3-hero-ar')
   await page.locator('[data-testid=builder-tab-arch]').click()
   await page.locator('[data-testid=builder-opt-codex3-hero]').click()

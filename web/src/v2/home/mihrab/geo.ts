@@ -223,7 +223,7 @@ export function sunRays(cx: number, cy: number, R: number): { x1: string; y1: st
   })
 }
 
-/** gen7.crescent_emblem's path: outer circle R, inner r offset so the crescent opens toward the page's centre. */
+/** gen7.crescent_emblem's path: outer circle R, inner r offset by dx = +R·0.42 (flip=false) so the crescent has its bulge on the left and opens to the right, as in the app icon; the header always passes flip=false (Talal 26 Nov 21:20). */
 export function crescentD(cx: number, cy: number, R: number, flip: boolean): string {
   const r = R * 0.86
   const dx = flip ? -R * 0.42 : R * 0.42

@@ -78,7 +78,14 @@ for (const [name, width, height, scale] of SIZES)
     // pixel by pixel with the approved «today» reference (build 17's until decision 260(أ), the sky's since: the count
     // of differing pixels, written to the run, at most the lock's own tolerance); the cards under it are the next
     // reference, scrolled to the top's foot.
-    test('«يومك» under its top with every card folded, and above it the approved first screen’s pixels (add177 §0, decision 260(أ))', async ({ page }) => {
+    test('«يومك» under its top with every card folded, and above it the approved first screen’s pixels (add177 §0, decision 260(أ))', async ({ page, request }) => {
+      // The folded cards include «الحديث القدسي لليوم» and the hadith of the day, which the app carries only when it was
+      // built with data/processed (scripts/ingest/qudsi-bundle.mjs and hadith-day-bundle.mjs, --if-data): a build without
+      // it drops both cards and this reference differs by 17% (stage D, 26 Nov). Say so instead of a picture diff.
+      for (const f of ['/qudsi/ar.json', '/hadith-day/ar.json', '/offline/manifest.json']) {
+        const r = await request.get(f)
+        expect(r.ok() && (r.headers()['content-type'] ?? '').includes('json'), `${f}: run on build:native made with data/processed (link data/processed in the worktree)`).toBe(true)
+      }
       await quiet(page, true, 'sky')
       await page.goto('/?lang=ar')
       const date = await topOf(page)
