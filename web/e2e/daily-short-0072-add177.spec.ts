@@ -39,6 +39,9 @@ async function stubDay(page: Page) {
   // English row stands in for it here
   const en = { ...hadith, lang: 'en', text: EN_TEXT }
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
+  // the day's hadith from these samples: a build with data carries its own day-hadith files (add-on 0072-add236 §2,
+  // web/src/v2/hadith/day-bundle.ts), which come before /api/today; without them the app asks the route stubbed here
+  await page.route('**/hadith-day/**', (r) => r.fulfill({ status: 404, body: '' }))
   await page.route('**/api/**', (r) => {
     const u = new URL(r.request().url())
     if (u.pathname.startsWith('/api/passage/quran:')) return r.fulfill({ json: passage })
