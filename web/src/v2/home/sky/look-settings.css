@@ -423,3 +423,95 @@
   outline: 2px solid #b8913f;
   outline-offset: 2px;
 }
+
+/* «صمّم صفحتك»'s entry (add-on 0072-add256 §1, board Builder screen 1): the ivory card over the ready looks */
+.v2-build-entry {
+  margin: 12px 0 18px;
+  border-radius: 26px;
+  padding: 20px;
+  background: linear-gradient(160deg, #fffaf0, #f3e6c8);
+  box-shadow: 0 0 0 1px rgba(184, 145, 63, 0.35), 0 14px 30px -20px rgba(120, 90, 30, 0.5);
+  color: #1f2330;
+}
+.v2-build-row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.v2-build-pics {
+  position: relative;
+  width: 74px;
+  height: 104px;
+  flex: 0 0 74px;
+}
+.v2-build-pics img {
+  position: absolute;
+  top: 0;
+  width: 58px;
+  height: 86px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+.v2-build-pics .is-a {
+  inset-inline-start: 0;
+  top: 8px;
+  transform: rotate(6deg);
+}
+.v2-build-pics .is-b {
+  inset-inline-end: 0;
+  transform: rotate(-6deg);
+}
+.v2-build-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.v2-build-title {
+  font-family: Amiri, serif;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 1.5;
+  color: #13306b;
+}
+.v2-build-hint {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #5a5040;
+}
+.v2-build-start {
+  margin-top: 14px;
+  width: 100%;
+  min-height: 46px;
+  padding: 6px 16px;
+  border-radius: 23px;
+  border: none;
+  background: #13306b;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+}
+.v2-build-start:focus-visible {
+  outline: 2px solid var(--focus, #13306b);
+  outline-offset: 3px;
+}
+.v2-build-entry .mh-fit {
+  display: inline-block;
+  max-width: 100%;
+  white-space: nowrap;
+  font-size: calc(1em * var(--fit, 1));
+}
+.v2-build-entry .mh-fit[data-wrap] {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.v2-build-ready {
+  margin: 0 2px 2px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #4a4f5c;
+}

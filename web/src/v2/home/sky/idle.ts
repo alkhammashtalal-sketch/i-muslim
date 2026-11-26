@@ -61,17 +61,35 @@ type Target = Pick<Document, 'addEventListener' | 'removeEventListener' | 'visib
  *  Capacitor's `resume`, which the app already hears in NativeDevice.tsx and day-clock.ts) counts as one. Returns
  *  the clean-up. */
 export function watchIdle(onRest: (resting: boolean) => void, doc: Target = document, ms = IDLE_MS, timers: Timers = TIMERS) {
-  const clock = idleClock(onRest, ms, timers)
+  // «صمّم صفحتك» (add-on 0072-add256 §6) holds every sky at rest while it is open (holdSky): the watcher is told
+  // «resting» while held, whatever its own clock says, and its own state again when the hold ends
+  let own = false
+  const tell = () => onRest(own || held)
+  const clock = idleClock((r) => ((own = r), tell()), ms, timers)
+  holders.add(tell)
   const poke = () => clock.poke()
   const shown = () => doc.visibilityState === 'visible' && clock.poke()
   const opts: AddEventListenerOptions = { capture: true, passive: true }
   for (const e of WAKE_EVENTS) doc.addEventListener(e, poke, opts)
   doc.addEventListener('visibilitychange', shown)
   doc.addEventListener('resume', poke)
+  if (held) tell()
   return () => {
+    holders.delete(tell)
     clock.stop()
     for (const e of WAKE_EVENTS) doc.removeEventListener(e, poke, opts)
     doc.removeEventListener('visibilitychange', shown)
     doc.removeEventListener('resume', poke)
   }
 }
+
+let held = false
+const holders = new Set<() => void>()
+/** add-on 0072-add256 §6: «صمّم صفحتك» pauses the home's sky (its drift, its twinkle, the full sky's WebGL frames)
+ *  while it is open, so its preview never runs a second sky beside it; `holdSky(false)` lets each go on from there. */
+export function holdSky(on: boolean) {
+  if (held === on) return
+  held = on
+  for (const f of holders) f()
+}
+export const skyHeld = () => held

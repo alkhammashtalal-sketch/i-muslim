@@ -17,7 +17,7 @@ import { SUGGESTIONS } from './config/suggestions'
 import { navigate, starterPath, useRoute } from './quran/route'
 import { useSettings } from './settings'
 import { homeLookOf, isNewLook, qiblaOf, variantSkins } from './v2/home/sky/look'
-import { isLegacyLook, lookOf, overridesOf } from './v2/home/sections/registry'
+import { isLegacyLook, lookOf, overridesOf, type LookDef } from './v2/home/sections/registry'
 import { announceReply, announceStage } from './voice/bus'
 import { NextPrayerLine } from './v2/daily/HomeSlots'
 import { ShortcutsSlot } from './v2/daily/shortcuts/Shortcuts'
@@ -82,6 +82,8 @@ const NativeDevice = lazy(() => import('./native/NativeDevice').then((m) => ({ d
 const SkyTop = lazy(() => import('./v2/home/sky/HomeSky'))
 // «السماء في المحراب» (add-on 0072-add255 §2, the default since 1.3.1) and its sections' skins: its own chunk.
 const MihrabHome = lazy(() => import('./v2/home/mihrab/MihrabHome'))
+// «صمّم صفحتك» (add-on 0072-add256): its own chunk, loaded when opened
+const Builder = lazy(() => import('./v2/home/builder/Builder'))
 const Verify = import.meta.env.MODE === 'native' ? null : lazy(() => import('./verify/Verify').then((m) => ({ default: m.Verify })))
 
 /** stage: what is under way while loading (add-on 0071-add4 §2): the search, then the texts in review. */
@@ -211,6 +213,7 @@ export default function App() {
     turnsRef.current = turns
   }, [turns])
   const [sheet, setSheet] = useState<SheetName>(null)
+  const [building, setBuilding] = useState(false)
   // The welcome page (0048-add2): the first run, until «ابدأ»; and in the app on every launch on its home (Talal, 1
   // November 12:31, add-on 0072-add62 §1; v2/welcome/seen.ts); «صفحة الترحيب» in «عن التطبيق» shows it again. A
   // widget's, an alert's or a link's page opens without it.
@@ -513,8 +516,23 @@ export default function App() {
   // A conversation's turns change the page too: each new page starts with the bar shown.
   // The home's look as sections with skins (add-on 0072-add255 §1): any skin per section from the address
   // (?skin.<section>=<skin>, registry.ts overridesOf), for the tests and the coming «صمّم صفحتك».
+  // «تصميمي» (add-on 0072-add256 §5), while it is the look: the reader's own skins
+  // (MihrabHome draws it from the design, builder/model.ts defOf, so the main bundle does not carry the builder's model)
+  const mine = settings.mineOn ? (settings.mine ?? null) : null
   const homeDef = useMemo(() => lookOf(look, { ...variantSkins(look, settings.arch, settings.crest), ...overridesOf(location.search) }), [look, settings.arch, settings.crest])
-  const legacyHome = isLegacyLook(homeDef)
+  const legacyHome = !mine && isLegacyLook(homeDef)
+  const mhHeader = {
+    onLang: openLang,
+    onSettings: () => setSheet('settings'),
+    langLabel: world ? <bdi lang={layout?.tag ?? world}>{worldLang(world)?.native ?? world}</bdi> : <bdi lang={content}>{shortNativeName(content)}</bdi>,
+    langAria: `${t.language}: ${world ? (worldLang(world)?.native ?? world) : shortNativeName(content)}`,
+    settingsAria: t.settings,
+    appName: t.appName,
+  }
+  /** «صمّم صفحتك»'s preview (add-on 0072-add256 §2): the home's own page with the design's skins, inert */
+  const previewPage = (def: LookDef) => (
+    <MihrabHome preview def={def} home header={mhHeader} legacy={{ hero: null, next: null }} onAsk={() => undefined} ask={<AskCard onSubmit={() => undefined} busy={false} />} body={homeBody} />
+  )
   const homeBody = (
     <Home onStarter={() => setSheet('starter')}>
       <div className="home-links">
@@ -669,15 +687,9 @@ export default function App() {
                   <Suspense fallback={<div style={{ height: 640, flex: 'none' }} aria-hidden="true" data-testid="mihrab-wait" />}>
                     <MihrabHome
                       def={homeDef}
+                      mine={mine}
                       home={turns.length === 0}
-                      header={{
-                        onLang: openLang,
-                        onSettings: () => setSheet('settings'),
-                        langLabel: world ? <bdi lang={layout?.tag ?? world}>{worldLang(world)?.native ?? world}</bdi> : <bdi lang={content}>{shortNativeName(content)}</bdi>,
-                        langAria: `${t.language}: ${world ? (worldLang(world)?.native ?? world) : shortNativeName(content)}`,
-                        settingsAria: t.settings,
-                        appName: t.appName,
-                      }}
+                      header={mhHeader}
                       legacy={{
                         hero:
                           look !== 'original' && !isNewLook(look) ? (
@@ -797,8 +809,27 @@ export default function App() {
           openToday('/quran/downloads')
         }}
         onDemo={runDemo}
+        onBuild={() => {
+          setSheet(null)
+          setBuilding(true)
+        }}
       />
       </OnceOpened>
+      {building && (
+        <Suspense fallback={null}>
+          <Builder
+            settings={settings}
+            update={update}
+            page={previewPage}
+            onClose={() => setBuilding(false)}
+            onDone={() => {
+              setBuilding(false)
+              setSheet(null)
+              navigate('/')
+            }}
+          />
+        </Suspense>
+      )}
       <OnceOpened open={aboutSource !== null}>
         <SourceSheet open={aboutSource !== null} onClose={() => setAboutSource(null)} source={aboutSource?.key ?? null} name={aboutSource?.name} url={aboutSource?.url} loc={aboutSource?.loc} />
       </OnceOpened>

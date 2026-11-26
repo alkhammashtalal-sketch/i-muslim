@@ -14,13 +14,26 @@ import { SKY_TEXT, fill, lookName } from './strings'
 import { showLookToast } from './look-toast'
 import { langMeta } from '../../../i18n'
 import { creditText, OPEN_METEO_SITE } from './weather-credit'
+import { builderText } from '../builder/strings'
+import type { Design } from '../builder/model'
+import { useFit } from '../mihrab/fit'
+import { useRef } from 'react'
 import './look-settings.css'
 
 export type LookPatch = { look: HomeLook; lookHistory: HomeLook[] }
 export type VariantPatch = { arch?: MihrabArch; crest?: MihrabCrest }
-export function LookSettings({ lang, value, history = [], onChange, qibla = QIBLA_DEFAULT, onQibla, arch, crest, onVariant }: { lang: Lang; value: HomeLook; history?: HomeLook[]; onChange: (patch: LookPatch) => void; qibla?: QiblaStyle; onQibla?: (style: QiblaStyle) => void; arch?: MihrabArch; crest?: MihrabCrest; onVariant?: (patch: VariantPatch) => void }) {
+/** add-on 0072-add256: «صمّم صفحتك» — `mine` the saved «تصميمي», `mineOn` while it is the look, `drafting` a design left
+ *  midway (the card then reads «أكمل تصميمك»), `onBuild` opens the builder, `onMine` makes «تصميمي» the look or not. */
+export type BuildProps = { mine?: Design | null; mineOn?: boolean; drafting?: boolean; onBuild?: () => void; onMine?: (on: boolean) => void }
+export function LookSettings({ lang, value, history = [], onChange, qibla = QIBLA_DEFAULT, onQibla, arch, crest, onVariant, mine, mineOn = false, drafting = false, onBuild, onMine }: { lang: Lang; value: HomeLook; history?: HomeLook[]; onChange: (patch: LookPatch) => void; qibla?: QiblaStyle; onQibla?: (style: QiblaStyle) => void; arch?: MihrabArch; crest?: MihrabCrest; onVariant?: (patch: VariantPatch) => void } & BuildProps) {
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
+  const on = mineOn && !!mine
   const pick = (next: HomeLook) => {
+    if (on && onMine) {
+      // from «تصميمي» to a ready look: «تصميمي» stays saved (add256 §5)
+      onMine(false)
+      if (next === value) return
+    }
     const patch = lookChange(value, history, next)
     if (!patch) return
     onChange(patch)
@@ -59,19 +72,24 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
           </button>
         </div>
       )}
+      {onBuild && <BuildEntry lang={lang} drafting={drafting} onBuild={onBuild} />}
+      {onBuild && <h4 className="v2-build-ready">{builderText(lang).readyLooks}</h4>}
       <div className="v2-set-group">
         <div className="v2-looks" role="radiogroup" aria-labelledby="set-home-look">
+          {mine && onMine && (
+            <button type="button" role="radio" className="v2-look" aria-checked={on} data-testid="home-look-mine" onClick={() => onMine(true)}>
+              <span className="v2-look-pic">
+                <img src={`/sky/thumb-${thumbOf(mine)}.webp`} alt="" width={144} height={208} draggable={false} loading="lazy" decoding="async" />
+                {on && <Check />}
+              </span>
+              <span className="v2-look-name">{builderText(lang).mine}</span>
+            </button>
+          )}
           {HOME_LOOKS.map((id) => (
-            <button key={id} type="button" role="radio" className="v2-look" aria-checked={value === id} data-testid={`home-look-${id}`} onClick={() => pick(id)}>
+            <button key={id} type="button" role="radio" className="v2-look" aria-checked={!on && value === id} data-testid={`home-look-${id}`} onClick={() => pick(id)}>
               <span className="v2-look-pic">
                 <img src={`/sky/thumb-${id}.webp`} alt="" width={144} height={208} draggable={false} loading="lazy" decoding="async" />
-                {value === id && (
-                  <span className="v2-look-check" aria-hidden="true">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" focusable="false">
-                      <path d="M5 12l5 5 9-10" />
-                    </svg>
-                  </span>
-                )}
+                {!on && value === id && <Check />}
               </span>
               <span className="v2-look-name">{lookName(lang, id)}</span>
               {id === HOME_LOOK_DEFAULT && <span className="v2-look-default">{t.isDefault}</span>}
@@ -80,7 +98,7 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
         </div>
       </div>
       {/* add255 §3: the default look's sub-options, under it while it is the look */}
-      {onVariant && value === 'mihrab' && <MihrabVariants lang={lang} arch={archOf(arch)} crest={crestOf(crest)} onVariant={onVariant} />}
+      {onVariant && !on && value === 'mihrab' && <MihrabVariants lang={lang} arch={archOf(arch)} crest={crestOf(crest)} onVariant={onVariant} />}
       {/* D7 (weather-credit.ts, approved: in every build): the weather's source under the sky's looks */}
       {changesSkyOnly(value) && <WeatherSource lang={lang} />}
       {onQibla && drawsQibla(value) && (
@@ -145,5 +163,49 @@ function WeatherSource({ lang }: { lang: Lang }) {
       </a>
       {after}
     </p>
+  )
+}
+
+function Check() {
+  return (
+    <span className="v2-look-check" aria-hidden="true">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" focusable="false">
+        <path d="M5 12l5 5 9-10" />
+      </svg>
+    </span>
+  )
+}
+
+/** «تصميمي»'s picture in the grid: the ready look its header comes from. */
+const thumbOf = (d: Design) => (d.hero.startsWith('mihrab-') ? 'mihrab' : d.hero.replace(/-hero$/, ''))
+
+/** add-on 0072-add256 §1: the entry card at the top of «مظهر يومك» (board Builder, screen 1): two small tilted pages,
+ *  «صمّم صفحتك», its line, and «ابدأ» (or «أكمل تصميمك» while a draft is kept). */
+function BuildEntry({ lang, drafting, onBuild }: { lang: Lang; drafting: boolean; onBuild: () => void }) {
+  const b = builderText(lang)
+  const titleRef = useRef<HTMLSpanElement>(null)
+  const btnRef = useRef<HTMLSpanElement>(null)
+  useFit(titleRef, undefined, [lang])
+  useFit(btnRef, undefined, [lang, drafting])
+  return (
+    <div className="v2-build-entry" data-testid="build-entry">
+      <div className="v2-build-row">
+        <span className="v2-build-pics" aria-hidden="true">
+          <img src="/sky/thumb-mihrab.webp" alt="" width={58} height={86} className="is-a" draggable={false} loading="lazy" decoding="async" />
+          <img src="/sky/thumb-sky1.webp" alt="" width={58} height={86} className="is-b" draggable={false} loading="lazy" decoding="async" />
+        </span>
+        <span className="v2-build-text">
+          <span ref={titleRef} className="v2-build-title mh-fit">
+            {b.title}
+          </span>
+          <span className="v2-build-hint">{b.entryHint}</span>
+        </span>
+      </div>
+      <button type="button" className="v2-build-start" onClick={onBuild} data-testid="build-start">
+        <span ref={btnRef} className="mh-fit">
+          {drafting ? b.resume : b.start}
+        </span>
+      </button>
+    </div>
   )
 }
