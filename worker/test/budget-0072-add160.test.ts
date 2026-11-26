@@ -1,4 +1,5 @@
-import { execFileSync } from 'node:child_process'
+import { execFile } from 'node:child_process'
+import { promisify } from 'node:util'
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
@@ -7,7 +8,7 @@ import { onDemandOnAndroid } from '../../web/src/native/android/uthmani-paths'
 // The size and speed budget (add-on 0072-add160 §ب12, research-1.3 idea 14; docs/PERFORMANCE.md): the code read before
 // the first screen, the first screen's style sheet, and the folder the phone apps carry, each under a stated budget.
 // The budget is the size measured on 12 November 2026 after the splitting (perf-1.3-0072 on integration-1.3-0072
-// e9c5b747), plus 3%. A change past it fails here: split it (lazy-screens.tsx), or raise the line below with its reason
+// e9c5b747), measured again on the 1.3.1 candidate on 26 November 2026 (MEASURED below), plus 3%. A change past it fails here: split it (lazy-screens.tsx), or raise the line below with its reason
 // in docs/PERFORMANCE.md. web/scripts/size-report.mjs builds the three (web, iPhone, Android) into a temporary folder,
 // never web/dist. The folders' sizes count what this checkout has (public/'s data built from data/raw); the apps'
 // offline copy (dist/offline, 15.0 MB from data/processed, made after vite build) is left out, as it takes minutes to
@@ -15,17 +16,32 @@ import { onDemandOnAndroid } from '../../web/src/native/android/uthmani-paths'
 
 const WEB = path.resolve(__dirname, '../../web')
 
-/** What was measured (bytes; gzip at level 9), 12 November 2026. The main and before-the-first-screen lines lowered the
- *  same day when the share cards' builder sheet left the first screen (v2/cards/LazyCardsSheet.tsx): web main 396,290 →
- *  360,710 and boot 662,665 → 616,315; iPhone 193,669 → 193,217 and 676,711 → 633,631; Android 195,807 → 195,313 and
- *  682,992 → 639,129. The style sheets and the folders kept their lines. */
+/** What was measured (bytes; gzip at level 9). The lines of 12 November 2026 (perf-1.3-0072, cad1a8f82: web main
+ *  360,710, boot 616,315, CSS 41,048; iPhone 200,210 / 633,631 / 41,102, folder 83,916,404; Android 202,319 / 639,129 /
+ *  45,992, folder 68,660,079) were measured again on the 1.3.1 candidate (dd0d37ca0 with the first screen's style sheet
+ *  made one again, regfinal-1.3.1) on 26 November 2026, every byte of the growth traced to its add-on in
+ *  relay/w1/0072-review-queue/final-1.3.1/budget.md (add-on 0072-add252 §3.3, the coordinator's re-baseline on that
+ *  condition; decision 351). The largest items, by line:
+ *  - main and before the first screen: «السماء» the default top (add220 §4, decision 260(أ)) brings the sky engine and
+ *    astronomy-engine (99.7 KB rendered, ≈25 KB gzip) into the first screen, where it was a lazy chunk (SkyTop); the
+ *    «يومك» cards from the widget's pieces (add220 §3: WCard, QudsiOfDay, NameWCard, PrayerCard, DayCard ≈16.8 KB gzip
+ *    on the web); any language (add179/add210/add216/add231/add238 ≈8 KB); the Names' pronunciation, meaning and books
+ *    (add177 §3d ≈3.6 KB); the translation-in-progress line (add241/add242/add243 ≈4.6 KB); «شاركهم الأجر» (add179 §2
+ *    ≈2.4 KB); the ayah of the day as its mushaf page (add167 ≈2.8 KB); the prayer card's rawatib line (add220 §3, PrayerCard.tsx) bringing sunan.ts and
+ *    sunan-friday.json, files of 1 November, from a lazy chunk into main (≈7 KB);
+ *  - the first screen's CSS: wcard.css (add220 §3, +20,335 source bytes), look-settings.css (add221 §2), share-ajr.css
+ *    (add179 §2), name-card.css (add177 §3d), pending.css (add241 §1), the rest smaller, cards.css 7,300 bytes less;
+ *  - the apps' folders: the reviewed method-2 Muyassar (explain/, +21,938,703 bytes, add160 §أ A1 and decisions
+ *    169/296–325) and hadith sharh (sharh/, +4,996,768, A2), the languages' lazy chunks (assets/, +17.8 MB: the Names'
+ *    full explanation in 32 languages 8.8 MB rendered, add177 §3d tier 3; the human interface packs of add231/add238
+ *    1.3 MB; Riyad, the Forty, Bulugh and Hisn meanings add177 §3أ/add178/add238), the offline qudsi and day-hadith
+ *    bundles (qudsi/ +6,278,203, hadith-day/ +2,662,332, add236 §2), the share cards' art (art/cards +1,160,403,
+ *    add196–add204), al-Fatiha's recitation in the prayer lesson (lessons/fatiha +584,094, add236 §2), the sky's art
+ *    (sky/ +166,432, add220–add236 §4) and the band (art/band.webp +77,632, decision 265 (أ) §7). */
 export const MEASURED = {
-  web: { mainGzip: 360_710, bootGzip: 616_315, cssGzip: 41_048 },
-  // The apps' main lines raised once after ب10 (one adhkar page, merge c37fd3c9): the bundler folded into the main chunk
-  // a shared file the first screen already read, so main grew (iPhone 193,217 → 200,210, Android 195,313 → 202,319) and
-  // the code before the first screen did not (docs/PERFORMANCE.md). Its own boot line stays the lower one.
-  ios: { mainGzip: 200_210, bootGzip: 633_631, cssGzip: 41_102, assets: 83_916_404 },
-  android: { mainGzip: 202_319, bootGzip: 639_129, cssGzip: 45_992, assets: 68_660_079 },
+  web: { mainGzip: 444_063, bootGzip: 729_765, cssGzip: 46_829 },
+  ios: { mainGzip: 235_641, bootGzip: 752_529, cssGzip: 46_908, assets: 143_592_132 },
+  android: { mainGzip: 238_784, bootGzip: 759_739, cssGzip: 52_219, assets: 128_364_619 },
 } as const
 /** The budget: what was measured, plus 3%. */
 export const BUDGET_MARGIN = 0.03
@@ -57,18 +73,18 @@ function listed(file: string): string[] {
 }
 
 describe('the size budget (add-on 0072-add160 §ب12)', () => {
-  let report: Report | null = null
-  const get = (): Report => {
-    report ??= JSON.parse(
-      execFileSync(process.execPath, ['scripts/size-report.mjs', '--public'], { cwd: WEB, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'pipe'], env: buildEnv() }),
-    ) as Report
-    return report
-  }
+  // The three builds take a minute: run asynchronously, so the test worker keeps answering vitest (a synchronous child
+  // process blocked it past vitest's 60 s RPC timeout, «Timeout calling onTaskUpdate», and the run exited 1).
+  let report: Promise<Report> | null = null
+  const get = (): Promise<Report> =>
+    (report ??= promisify(execFile)(process.execPath, ['scripts/size-report.mjs', '--public'], { cwd: WEB, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, env: buildEnv() }).then(
+      ({ stdout }) => JSON.parse(stdout) as Report,
+    ))
 
   it(
     'the code before the first screen, its style sheet and the apps’ folders are within budget',
-    () => {
-      const r = get()
+    async () => {
+      const r = await get()
       const over: string[] = []
       const check = (what: string, got: number, measured: number) => {
         if (got > budget(measured)) over.push(`${what}: ${got} bytes, over the budget of ${budget(measured)} (${measured} + 3%)`)
@@ -87,8 +103,8 @@ describe('the size budget (add-on 0072-add160 §ب12)', () => {
 
   it(
     'the first screen has one style sheet, its modules in the order of boot-css-web.ts / boot-css-native.ts (the cascade as it was)',
-    () => {
-      const r = get()
+    async () => {
+      const r = await get()
       for (const k of ['web', 'ios', 'android'] as const) expect(r[k].css.files, k).toHaveLength(1)
       expect(r.web.cssOrder).toEqual(listed('boot-css-web.ts'))
       expect(r.ios.cssOrder).toEqual(listed('boot-css-native.ts'))
@@ -97,8 +113,8 @@ describe('the size budget (add-on 0072-add160 §ب12)', () => {
     600_000,
   )
 
-  it('the main chunk is the app’s own code, not a lesson’s name (the web precache leaves lesson-* out)', () => {
-    const r = get()
+  it('the main chunk is the app’s own code, not a lesson’s name (the web precache leaves lesson-* out)', async () => {
+    const r = await get()
     expect(r.web.main.file).toMatch(/^assets\/index-/)
     expect(r.ios.main.file).toMatch(/^assets\/main-/)
     expect(r.android.main.file).toMatch(/^assets\/main-/)
