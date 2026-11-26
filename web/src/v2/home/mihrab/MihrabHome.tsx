@@ -47,6 +47,7 @@ import './mihrab.css'
 const CHUNKS: Record<string, () => Promise<LookChunk>> = {
   codex: () => import('../codex/Codex1'),
   codex2: () => import('../codex/Codex2'),
+  codex3: () => import('../codex/Codex3'),
   glass: () => import('../glass/Sky1'),
 }
 /** The chunks this page needs, loaded once each (null until all are in). */
