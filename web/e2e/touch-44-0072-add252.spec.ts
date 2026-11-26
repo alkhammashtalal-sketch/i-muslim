@@ -13,12 +13,10 @@ import { load, setup, type Screen } from './helpers/audit-screens'
 // Exempt, as WCAG 2.5.8: an inline control among the words of its sentence (a link in a paragraph).
 //   BASE_URL=http://127.0.0.1:<port> npx playwright test e2e/touch-44-0072-add252.spec.ts --project=mobile
 //   TOUCH44_OUT=<folder> writes each screen's findings as JSON.
-// Not yet run: written for the add252 regression, which was stopped for add255/add256 before it reached this spec.
-test.fixme(true, 'written in the add252 regression and not yet run (stopped for add255/add256); runs in the next full regression')
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
 test.use({ serviceWorkers: 'block' })
 
-const settings = (p: Page) => p.locator('header .v2-actions button[aria-haspopup="dialog"]').last().click()
+const settings = (p: Page) => p.locator('[data-testid=mihrab-settings], header .v2-actions button[aria-haspopup="dialog"]').filter({ visible: true }).last().click()
 const SCREENS: Screen[] = [
   { name: 'home', url: '/' },
   {
@@ -34,10 +32,12 @@ const SCREENS: Screen[] = [
     name: 'arrange-sheet',
     url: '/',
     open: async (p) => {
-      const b = p.locator('.yd-arrange, button:has-text("رتّب"), button:has-text("Arrange")').first()
-      await b.scrollIntoViewIfNeeded()
-      await b.click()
-      await p.locator('dialog[open]').last().waitFor()
+      // «رتّب يومك» from «أضف كرتًا» (as e2e/qudsi-0072-add218.spec.ts opens it)
+      const add = p.getByTestId('yd-add')
+      await add.scrollIntoViewIfNeeded()
+      await add.click()
+      await p.getByTestId('yd-open-arrange').click()
+      await p.getByTestId('yd-arrange').waitFor()
     },
   },
   { name: 'names', url: '/today/names' },

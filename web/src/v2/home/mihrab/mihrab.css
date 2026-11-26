@@ -1048,3 +1048,32 @@
   position: relative;
   z-index: 1;
 }
+
+/* ---- 44 pt touch targets (add-on 0072-add252 §3.3, Apple's 44×44 pt; e2e/touch-44-0072-add252.spec.ts): the hit area
+ * alone grows, by an invisible box centred on the control; nothing drawn changes. The hero is drawn at 430 and scaled
+ * (--s), so its two buttons' boxes are 44 pt over the scale. */
+.mh-lang::after,
+.mh-set::after,
+.mh-page .ask-card .voice-toggle::after,
+.mh-page .ask-card .ask-now.send::after,
+.mh-page .sc-arrange::after,
+.mh-page .wc-link::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: max(100%, 44px);
+  height: max(100%, 44px);
+  transform: translate(-50%, -50%);
+}
+.mh-lang::after,
+.mh-set::after {
+  width: max(100%, calc(44.5px / var(--s, 1)));
+  height: max(100%, calc(44.5px / var(--s, 1)));
+}
+.mh-page .ask-card .voice-toggle,
+.mh-page .ask-card .ask-now.send,
+.mh-page .sc-arrange,
+.mh-page .wc-link {
+  position: relative;
+}
