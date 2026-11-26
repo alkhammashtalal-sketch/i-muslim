@@ -45,10 +45,13 @@ export const mihrabText = (lang: Lang): MihrabText => (lang === 'ar' ? MIHRAB_TE
 /** Every new key, for the report and the later translation stage. */
 export const MIHRAB_KEYS = Object.keys(MIHRAB_TEXT.ar) as (keyof MihrabText)[]
 
-/** «القبلة ٢٤٤°» with the number and its degree sign kept together, in reading order, in every language (add255 stage
- *  C, fix 1): the bearing and its «°» are one left-to-right isolate (U+2066 … U+2069), so in a right-to-left line the
- *  sign stands after the number as in «244°», not on its far side. Pure (worker/test/home-mihrab-0072-add255.test.ts). */
-export const qiblaDegText = (template: string, deg: string) => template.replace('{deg}°', `⁦${deg}°⁩`).replace('{deg}', `⁦${deg}⁩`)
+/** «القبلة ٢٤٤°» as the board writes it, the same on every engine (add255 stage C, fix 1): the bearing and its «°» are
+ *  one isolate in the line's own direction (U+2067 right-to-left in Arabic script, U+2066 left-to-right otherwise,
+ *  closed by U+2069), so the sign always follows the number in reading order (left of it in Arabic, «°٢٤٤», as on the
+ *  board; right of it in English, «244°») and never wanders with the engine's resolution of a neutral at the line's end.
+ *  Pure (worker/test/home-sections-0072-add255.test.ts). */
+export const degIso = (s: string, rtl: boolean) => `${rtl ? '\u2067' : '\u2066'}${s}\u2069`
+export const qiblaDegText = (template: string, deg: string, rtl: boolean) => template.replace('{deg}°', degIso(`${deg}°`, rtl)).replace('{deg}', degIso(deg, rtl))
 
 /** add255 §3: the names in «مظهر يومك» for the default look's two sub-options and for the other looks (Arabic and
  *  English only in this stage, as MIHRAB_TEXT; the names are the boards' own). */

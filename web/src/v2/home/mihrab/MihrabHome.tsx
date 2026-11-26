@@ -37,6 +37,7 @@ import { HB, Hero, LapisPattern, type ArchKind, type CrestKind, type HeroData } 
 import { KaabaMedal } from './Kaaba'
 import { TitleBand } from './TitleBand'
 import { useFit } from './fit'
+import { degIso } from './strings'
 import { KINDS, nextOf, phaseOf, skyOf, type Times } from './sunpath'
 import type { KaabaState } from './kaaba-state'
 import GEO from './geometry.gen.json'
@@ -85,8 +86,8 @@ export function clockOf(d: Date, lang: string, timeZone: string) {
 
 export const tempText = (lang: string, c: number) => {
   const n = Math.round(c)
-  // one left-to-right isolate, as the qibla's bearing (strings.ts qiblaDegText): the «°» after the number in every script
-  return '\u2066' + (n < 0 ? '−' : '') + new Intl.NumberFormat(numberLocale(lang), { maximumFractionDigits: 0 }).format(Math.abs(n)) + '°\u2069'
+  // one isolate in the line's direction, as the qibla's bearing (strings.ts degIso): «°٢٧» in Arabic, «27°» in English
+  return degIso((n < 0 ? '−' : '') + new Intl.NumberFormat(numberLocale(lang), { maximumFractionDigits: 0 }).format(Math.abs(n)) + '°', langMeta(lang as never).dir === 'rtl')
 }
 
 /** The header over the lapis (§2.1): «مسلم» in the centre, «العربية» at the reading's start, the settings at its end. */

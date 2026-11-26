@@ -58,8 +58,9 @@ async function shotKaaba(page: Page, name: string) {
   await page.screenshot({ path: path.join(SHOTS, name), clip: { x, y: m.y - 4, width: 200, height: l.y + l.height + 8 - (m.y - 4) } })
 }
 
-/** Whether, as drawn, the «°» stands right of the number's last digit (add255 stage C fix 1: «٢٤٤°», as «244°»). */
-async function degreeRightOfNumber(page: Page, sel: string) {
+/** Which side of the number's last digit the «°» is drawn on (add255 stage C fix 1: left in Arabic, «°٢٤٤», as on the
+ *  board; right in English, «244°»). */
+async function degreeSide(page: Page, sel: string) {
   return page.evaluate((sel) => {
     const el = document.querySelector(sel)!
     const node = [...el.childNodes].find((n) => n.nodeType === 3 && n.textContent!.includes('°'))!
@@ -73,7 +74,7 @@ async function degreeRightOfNumber(page: Page, sel: string) {
     }
     const deg = rect(at)
     const digit = rect(at - 1)
-    return deg.left >= digit.left + digit.width / 2
+    return deg.left >= digit.left + digit.width / 2 ? 'right' : 'left'
   }, sel)
 }
 
@@ -210,9 +211,10 @@ test.describe('the golden Kaaba (§2.6): three states, the heading source mocked
     await push(page, 200)
     await expect(k).toHaveAttribute('data-state', 'active')
     await expect(page.getByTestId('mihrab-kaaba-arrow')).toBeVisible()
-    // stage C fix 1: the bearing and its «°» are one left-to-right isolate: the sign stands right of the number
-    await expect(page.getByTestId('mihrab-kaaba-label')).toHaveText(/^القبلة \u2066[٠-٩]+°\u2069$/)
-    expect(await degreeRightOfNumber(page, '[data-testid=mihrab-kaaba-label]')).toBe(true)
+    // stage C fix 1: the bearing and its «°» are one isolate in the line's direction: the sign follows the number in
+    // reading order, left of it in Arabic («°٢٤٤», as on the board)
+    await expect(page.getByTestId('mihrab-kaaba-label')).toHaveText(/^القبلة \u2067[٠-٩]+°\u2069$/)
+    expect(await degreeSide(page, '[data-testid=mihrab-kaaba-label]')).toBe('left')
     const angle = Number(await page.getByTestId('mihrab-kaaba-arrow').getAttribute('data-angle'))
     expect(angle).toBeGreaterThan(30)
     expect(angle).toBeLessThan(60)
@@ -267,17 +269,18 @@ test.describe('stage C fixes: the hero’s weather, and one title per card', () 
         JSON.stringify({ lat: 24.7, lng: 46.7, fetched: Date.parse('2026-11-20T10:05:00Z'), time, cloud: Array(n).fill(5), precip: Array(n).fill(0), code: Array(n).fill(0), temp: Array(n).fill(27.2) }),
       )
     })
-  test('with weather: «الرياض ✦ صحو ٢٧°», the «°» right of the number', async ({ page }) => {
+  test('with weather: «الرياض ✦ صحو ٢٧°», the «°» after the number as on the board', async ({ page }) => {
     await seedWeather(page)
     await open(page, { at: '13:00' })
     const city = page.locator('[data-testid=mihrab-date] .mh-city')
-    await expect(city).toHaveText(/^الرياض ✦ \S+ ⁦٢٧°⁩$/)
-    expect(await degreeRightOfNumber(page, '[data-testid=mihrab-date] .mh-city')).toBe(true)
+    await expect(city).toHaveText(/^الرياض ✦ \S+ \u2067٢٧°\u2069$/)
+    expect(await degreeSide(page, '[data-testid=mihrab-date] .mh-city')).toBe('left')
   })
-  test('with weather, in English: «Riyadh ✦ … 27°»', async ({ page }) => {
+  test('with weather, in English: «Riyadh ✦ … 27°», the «°» right of the number', async ({ page }) => {
     await seedWeather(page)
     await open(page, { lang: 'en', at: '13:00' })
-    await expect(page.locator('[data-testid=mihrab-date] .mh-city')).toHaveText(/ ✦ .+ ⁦27°⁩$/)
+    await expect(page.locator('[data-testid=mihrab-date] .mh-city')).toHaveText(/ ✦ .+ \u206627°\u2069$/)
+    expect(await degreeSide(page, '[data-testid=mihrab-date] .mh-city')).toBe('right')
   })
   test('without weather: the city alone', async ({ page }) => {
     await open(page, { at: '13:00' })

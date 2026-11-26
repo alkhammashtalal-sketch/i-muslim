@@ -148,10 +148,10 @@ describe('the default look’s sub-options (add255 §3): «شكل المحراب
   })
 })
 
-describe('stage C fix 1: «القبلة ٢٤٤°» keeps the degree with its number', () => {
-  it('one left-to-right isolate round the number and its «°»', () => {
-    expect(qiblaDegText('القبلة {deg}°', '٢٤٤')).toBe('القبلة \u2066٢٤٤°\u2069')
-    expect(qiblaDegText('Qibla {deg}°', '244')).toBe('Qibla \u2066244°\u2069')
-    expect(qiblaDegText('{deg} from north', '244')).toBe('\u2066244\u2069 from north')
+describe('stage C fix 1: «القبلة ٢٤٤°» keeps the degree with its number, as on the board', () => {
+  it('one isolate in the line’s direction round the number and its «°»', () => {
+    expect(qiblaDegText('القبلة {deg}°', '٢٤٤', true)).toBe('القبلة \u2067٢٤٤°\u2069')
+    expect(qiblaDegText('Qibla {deg}°', '244', false)).toBe('Qibla \u2066244°\u2069')
+    expect(qiblaDegText('{deg} from north', '244', false)).toBe('\u2066244\u2069 from north')
   })
 })
