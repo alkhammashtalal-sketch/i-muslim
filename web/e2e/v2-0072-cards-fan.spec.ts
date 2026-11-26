@@ -13,7 +13,7 @@ import { workerRoutes } from './helpers/worker-data'
 //     place, «تابع العرض»;
 //   - choosing a design turns the cards over to it (rotateY, one after another, data-flip 1 then 2 then 0);
 //   - «تقليل الحركة»: no turning and no turning over;
-//   - «اختر تصميمك»: the twenty designs, each a small fan of three cards (the middle one an <img> drawn by drawSwatch,
+//   - «اختر تصميمك»: the twenty-two designs (add-ons 0072-add203/add204), each a small fan of three cards (the middle one an <img> drawn by drawSwatch,
 //     the two beside it CSS backgrounds), its name and its line; «لا يسع هذه المجموعة» where its frame does not hold the
 //     set; no «زليج» or «إزنيق» in the square;
 //   - «احفظ الكل» and «شارك» as they were; «حفظ فيديو» between them (add-on 0072-add169 §٢, its own spec).
@@ -237,18 +237,20 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
     await shot(page, 'fan-still-ar-390')
   })
 
-  test('«اختر تصميمك»: twenty small fans with their names and lines; «لا يسع» where the frame does not hold the set; eighteen in the square', async ({ page }) => {
+  test('«اختر تصميمك»: twenty-two small fans with their names and lines; «لا يسع» where the frame does not hold the set; twenty in the square', async ({ page }) => {
     await open(page, 'ar', { still: true })
     const group = page.getByTestId('cards-styles')
     await expect(page.locator('.cd-pick-title')).toHaveText('اختر تصميمك')
-    await expect(group.getByRole('radio')).toHaveCount(20)
-    await expect(group.locator('img')).toHaveCount(20, { timeout: 90_000 })
+    // twenty-two designs: the twenty, «الأندلس» (add-on 0072-add203) and «المدينة» (add-on 0072-add204) after them
+    // (cards/model.ts STYLES); the test said twenty from before those two
+    await expect(group.getByRole('radio')).toHaveCount(22)
+    await expect(group.locator('img')).toHaveCount(22, { timeout: 90_000 })
     // each: its middle card an <img> (drawSwatch), the two beside it CSS backgrounds of its own card
     for (const b of (await group.getByRole('radio').all()).slice(0, 4)) {
       const bg = await b.locator('.cd-mini.is-a').evaluate((x) => getComputedStyle(x).backgroundImage)
       expect(bg).toMatch(/^url\("data:image\/png/)
     }
-    await expect(group.locator('.cd-style-about')).toHaveCount(20)
+    await expect(group.locator('.cd-style-about')).toHaveCount(22)
     expect((await group.locator('.cd-style-about').allTextContents()).slice(0, 3)).toEqual(['إطار ذهبي مزدوج', 'ورق مكتوب بعناية', 'هندسة وخط كوفي'])
     // one row that scrolls sideways, the page itself never wider than the screen
     const tops = await group.getByRole('radio').evaluateAll((xs) => xs.map((x) => Math.round(x.getBoundingClientRect().top)))
@@ -268,9 +270,9 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
       await no.first().scrollIntoViewIfNeeded()
       await page.locator('.cd-pick').screenshot({ path: path.join(SHOTS, 'strip-nofit-ar-390.png') })
     }
-    // the square: eighteen, no «زليج» nor «إزنيق»
+    // the square: twenty (the twenty-two of add203/add204 without «زليج» and «إزنيق», CardsSheet.tsx NOT_SQUARE)
     await page.locator('.cd-pick .rd-tabs').first().getByRole('tab').nth(3).click()
-    await expect(group).toHaveAttribute('data-count', '18')
+    await expect(group).toHaveAttribute('data-count', '20')
     const names = await group.locator('.cd-style-name').allTextContents()
     expect(names).not.toContain('زليج')
     expect(names).not.toContain('إزنيق')
