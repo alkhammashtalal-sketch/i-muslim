@@ -1,14 +1,16 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { HOME_LOOKS, HOME_LOOK_DEFAULT, homeLookOf } from '../../web/src/v2/home/sky/look'
+import { HOME_LOOKS, HOME_LOOK_DEFAULT, MIHRAB_ARCHES, MIHRAB_CRESTS, NEW_LOOKS, archOf, crestOf, homeLookOf, isNewLook, variantSkins } from '../../web/src/v2/home/sky/look'
+import { toStored } from '../../web/src/settings'
+import { qiblaDegText, looksText, LOOKS_KEYS } from '../../web/src/v2/home/mihrab/strings'
 import { LOOKS, SECTION_IDS, SKINS, chunksOf, fitsBase, isLegacyLook, lookOf, overridesOf, skinOf, skinsOf } from '../../web/src/v2/home/sections/registry'
 
 // add-on 0072-add255 §1: the home as sections with interchangeable skins; a look is a list of skins plus a base.
 
 describe('the section registry (add255 §1)', () => {
-  it('has the ten sections of the order, each with at least one skin, every skin declaring its base', () => {
-    expect(SECTION_IDS).toEqual(['base', 'hero', 'band', 'next', 'ask', 'tiles', 'name', 'cards', 'footer', 'nav'])
+  it('has the ten sections of the order (and the hero’s ornament, add255 §3), each with at least one skin, every skin declaring its base', () => {
+    expect(SECTION_IDS).toEqual(['base', 'hero', 'crest', 'band', 'next', 'ask', 'tiles', 'name', 'cards', 'footer', 'nav'])
     for (const s of SECTION_IDS) expect(skinsOf(s).length).toBeGreaterThan(0)
     for (const k of SKINS) expect(['paper', 'sky', 'both']).toContain(k.base)
     // no two skins of one section share an id
@@ -56,5 +58,100 @@ describe('the section registry (add255 §1)', () => {
     const app = fs.readFileSync(path.resolve(__dirname, '../../web/src/App.tsx'), 'utf8')
     expect(app).toMatch(/lazy\(\(\) => import\('\.\/v2\/home\/mihrab\/MihrabHome'\)\)/)
     expect(app).not.toMatch(/from '\.\/v2\/home\/mihrab\//)
+  })
+})
+
+// add-on 0072-add255 §3: every other look and its variants, built from section skins
+const CHUNK_FILE: Record<string, string> = {
+  codex: 'codex/Codex1.tsx',
+  codex2: 'codex/Codex2.tsx',
+  codex3: 'codex/Codex3.tsx',
+  glass: 'glass/Sky1.tsx',
+  arc: 'glass/arc.tsx',
+  sky2: 'glass/Sky2.tsx',
+  sky3: 'glass/Sky3.tsx',
+}
+const HOME = path.resolve(__dirname, '../../web/src/v2/home')
+describe('the other looks (add255 §3)', () => {
+  it('the six looks of today’s boards, after the default and before the earlier ones; the older ones all kept', () => {
+    expect(HOME_LOOKS).toEqual(['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
+    expect(NEW_LOOKS).toEqual(['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3'])
+    for (const id of ['sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'] as const) expect(isNewLook(id)).toBe(false)
+  })
+  it('Codex on paper, Sky on the sky: every skin of a look fits its base (glass needs sky behind it)', () => {
+    for (const id of ['codex1', 'codex2', 'codex3'] as const) {
+      expect(LOOKS[id].base, id).toBe('paper')
+      for (const s of SECTION_IDS) expect(fitsBase(skinOf(s, LOOKS[id].skins[s])!, 'paper'), `${id}.${s}`).toBe(true)
+    }
+    for (const id of ['sky1', 'sky2', 'sky3'] as const) {
+      expect(LOOKS[id].base, id).toBe('sky')
+      for (const s of SECTION_IDS) expect(fitsBase(skinOf(s, LOOKS[id].skins[s])!, 'sky'), `${id}.${s}`).toBe(true)
+    }
+    // every glass skin declares the sky
+    for (const k of SKINS) if (/glass|squircle|sky\d-hero|sky-page/.test(k.id)) expect(k.base, k.id).toBe('sky')
+  })
+  it('each look has its own chunk; no new skin is in the main bundle', () => {
+    expect(chunksOf(LOOKS.codex1)).toContain('codex')
+    expect(chunksOf(LOOKS.codex2)).toContain('codex2')
+    expect(chunksOf(LOOKS.codex3)).toContain('codex3')
+    expect(chunksOf(LOOKS.sky1)).toContain('glass')
+    expect(chunksOf(LOOKS.sky2)).toContain('sky2')
+    expect(chunksOf(LOOKS.sky3)).toContain('sky3')
+    for (const id of NEW_LOOKS) expect(isLegacyLook(LOOKS[id]), id).toBe(false)
+    for (const k of SKINS) if (!k.legacy && !k.none && k.id !== 'paper' && k.id !== 'sky') expect(k.chunk, k.id).not.toBe('main')
+  })
+  it('every skin of a look chunk is drawn by that chunk (its PARTS or its body skins)', () => {
+    for (const k of SKINS) {
+      const f = CHUNK_FILE[k.chunk]
+      if (!f) continue
+      const src = fs.readFileSync(path.join(HOME, f), 'utf8')
+      expect(src.includes(`'${k.id}'`), `${k.id} in ${f}`).toBe(true)
+    }
+    const home = fs.readFileSync(path.join(HOME, 'mihrab/MihrabHome.tsx'), 'utf8')
+    for (const [c, f] of Object.entries(CHUNK_FILE)) expect(home, c).toContain(`${c}: () => import('../${f.replace(/\.tsx$/, '')}')`)
+  })
+  it('the builder can list the skins by its steps: the hero’s two tabs, and the Codex and Sky heroes', () => {
+    expect(skinsOf('hero').filter((k) => k.tab === 'arch').map((k) => k.id)).toEqual(['mihrab-lobed', 'mihrab-iwan', 'mihrab-band'])
+    expect(skinsOf('crest').filter((k) => k.tab === 'crest').map((k) => k.id)).toEqual(['crest-dawn', 'crest-icon', 'crest-crown'])
+    expect(skinsOf('hero').map((k) => k.id)).toEqual(expect.arrayContaining(['codex1-hero', 'codex2-hero', 'codex3-hero', 'sky1-hero', 'sky2-hero', 'sky3-hero']))
+    expect(skinsOf('next').map((k) => k.id)).toEqual(expect.arrayContaining(['next-glyphs', 'next-gilded', 'next-simple', 'next-glass-strip', 'next-glass-arc', 'next-glass-ring', 'next-lattice']))
+    expect(skinsOf('tiles').map((k) => k.id)).toEqual(expect.arrayContaining(['tiles-stars', 'tiles-shamsa', 'tiles-khatam', 'tiles-squircle', 'tiles-glass']))
+    expect(skinsOf('name').map((k) => k.id)).toEqual(expect.arrayContaining(['name-niche', 'name-panel', 'name-arch', 'name-lapis', 'name-lapis-2']))
+    expect(skinsOf('cards').map((k) => k.id)).toEqual(expect.arrayContaining(['cards-surah', 'cards-codex1', 'cards-codex2', 'cards-glass', 'cards-glass-stack']))
+  })
+})
+
+describe('the default look’s sub-options (add255 §3): «شكل المحراب» and «زينة الرأس»', () => {
+  it('three shapes and three ornaments; unknown values fall to the defaults', () => {
+    expect(MIHRAB_ARCHES).toEqual(['lobed', 'iwan', 'band'])
+    expect(MIHRAB_CRESTS).toEqual(['dawn', 'icon', 'crown'])
+    expect(archOf('nope')).toBe('lobed')
+    expect(crestOf(undefined)).toBe('dawn')
+  })
+  it('they choose the hero’s skins of the default look only', () => {
+    expect(variantSkins('mihrab', 'iwan', 'crown')).toEqual({ hero: 'mihrab-iwan', crest: 'crest-crown' })
+    expect(lookOf('mihrab', variantSkins('mihrab', 'band', 'icon')).skins).toMatchObject({ hero: 'mihrab-band', crest: 'crest-icon', band: 'band-kaaba' })
+    expect(variantSkins('codex1', 'iwan', 'crown')).toEqual({})
+    expect(lookOf('mihrab', variantSkins('mihrab', undefined, undefined)).skins.hero).toBe('mihrab-lobed')
+  })
+  it('kept with the settings, the defaults never written (a reader who chose keeps the choice)', () => {
+    const base = { lang: 'ar', fontSize: 'md', simple: false, content: 'ar' } as const
+    expect(toStored({ ...base, arch: 'lobed', crest: 'dawn' } as never)).not.toHaveProperty('arch')
+    expect(toStored({ ...base, arch: 'lobed', crest: 'dawn' } as never)).not.toHaveProperty('crest')
+    expect(toStored({ ...base, arch: 'iwan', crest: 'crown', look: 'codex2' } as never)).toMatchObject({ arch: 'iwan', crest: 'crown', look: 'codex2' })
+  })
+  it('names in Arabic and English (the others English until stage E)', () => {
+    expect(looksText('ar').archIwan).toBe('إيوان')
+    expect(looksText('ar').crestCrown).toBe('تاج المخطوطة')
+    expect(looksText('ur')).toEqual(looksText('en'))
+    expect(LOOKS_KEYS).toEqual(['archTitle', 'crestTitle', 'archLobed', 'archIwan', 'archBand', 'crestDawn', 'crestIcon', 'crestCrown', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3'])
+  })
+})
+
+describe('stage C fix 1: «القبلة ٢٤٤°» keeps the degree with its number, as on the board', () => {
+  it('one isolate in the line’s direction round the number and its «°»', () => {
+    expect(qiblaDegText('القبلة {deg}°', '٢٤٤', true)).toBe('القبلة \u2067٢٤٤°\u2069')
+    expect(qiblaDegText('Qibla {deg}°', '244', false)).toBe('Qibla \u2066244°\u2069')
+    expect(qiblaDegText('{deg} from north', '244', false)).toBe('\u2066244\u2069 from north')
   })
 })

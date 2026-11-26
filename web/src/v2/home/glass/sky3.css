@@ -1,0 +1,139 @@
+/* «السماء الممتدّة ٣» (add-on 0072-add255 §3, board PremiumSky3): the card with the five prayers' strip, in its own
+ * chunk. */
+.g3-next {
+  margin: 0 16px 16px;
+  padding: 18px 14px 14px;
+}
+.g3-next-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 0 6px;
+}
+.g3-next-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+}
+.g3-next-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 10px;
+  margin-top: 2px;
+}
+.g3-next .g3-next-name {
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 46px;
+  line-height: 1.15;
+  color: #13306b;
+}
+.g3-next .g3-next-in {
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 25px;
+  color: #8a5a1c;
+}
+.g3-sunan {
+  font: 400 13px var(--mh-plex);
+  color: #5f6270;
+}
+.g3-kaaba {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  max-width: 110px;
+}
+.g3-kaaba > :first-child {
+  width: 76px;
+  height: 76px;
+  margin: -10px 0 -6px;
+  filter: drop-shadow(0 6px 10px rgba(19, 48, 107, 0.4));
+}
+.g3-kaaba .mh-qlabel {
+  margin: 0;
+  padding: 0;
+  min-height: 0;
+  font: 600 12px var(--mh-plex);
+  color: #5f6270;
+  text-align: center;
+}
+.g3-rule {
+  height: 1px;
+  margin: 14px 6px 8px;
+  background: linear-gradient(90deg, transparent, rgba(122, 90, 36, 0.35), transparent);
+}
+.g3-strip {
+  display: flex;
+  gap: 2px;
+}
+.g3-strip .g3-cell {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 2px;
+  border-radius: 22px;
+  border: 0;
+}
+.g3-strip .g3-cell + .g3-cell {
+  border-left: 0;
+}
+.g3-strip .g3-cell.is-next {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(255, 248, 232, 0.85));
+  box-shadow:
+    inset 0 0 0 1.2px #e2c27c,
+    inset 0 1px 0 #fff,
+    0 10px 20px -12px rgba(70, 45, 25, 0.55);
+}
+.g3-cell .g3-cell-name {
+  font: 600 13px var(--mh-plex);
+  color: #7d6b52;
+}
+.g3-cell.is-next .g3-cell-name {
+  font-weight: 700;
+  color: #13306b;
+}
+.g3-cell[data-prayer='isha']:not(.is-next) .g3-cell-name {
+  color: #3d4a66;
+}
+.g3-cell-g {
+  display: block;
+  height: 26px;
+}
+.g3-cell .g3-cell-time {
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: 19px;
+  color: #7d6b52;
+}
+.g3-cell.is-next .g3-cell-time {
+  color: #13306b;
+}
+.g3-cell[data-prayer='isha']:not(.is-next) .g3-cell-time {
+  color: #2a3350;
+}
+.g3-under {
+  display: flex;
+  justify-content: center;
+  margin: 0 16px 18px;
+}
+.g3-under .mh-occ {
+  margin: 0;
+  min-height: 38px;
+  max-width: 100%;
+  padding: 4px 16px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.42)) padding-box,
+    linear-gradient(150deg, #fff, rgba(255, 255, 255, 0.3)) border-box;
+  border: 1.2px solid transparent;
+  color: #13306b;
+  font: 600 13.5px var(--mh-plex);
+}

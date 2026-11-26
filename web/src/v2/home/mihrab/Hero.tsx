@@ -6,7 +6,7 @@
 // sits at least 8 pt below its top inset (the Dynamic Island never covers it).
 import { useEffect, useId, useMemo, useRef, type ReactNode } from 'react'
 import GEO from './geometry.gen.json'
-import { Arch, G2, GD, GL, crescentD, lattice, sparklePts, starPts, sunRays, type LatticeShape } from './geo'
+import { Arch, ArchP, G, G2, GD, GL, bandD, cartoucheD, crescentD, lattice, sparklePts, starPts, sunRays, type LatticeShape } from './geo'
 import { BOX, KINDS, THEMES, U0, U1, alt, labelsOf, pathOf, prayerU, sunOf, uOf, xy, type SkyKey, type Times } from './sunpath'
 import type { PrayerKey } from './geo'
 
@@ -168,18 +168,66 @@ function SunPath({ sky, times, now, next, names, at }: { sky: SkyKey; times: Tim
   )
 }
 
-/** The frame over the sky (gen7.crest_svg 'dawn', swapped): the lapis spandrels with the faint lattice, the gilded
- *  lattice round the lit one, the arch's gold line, its hairline, the one glint, the star, the sun and the moon. */
-function Frame({ day }: { day: boolean }) {
+/** The mihrab's shape (add-on 0072-add255 §3, «شكل المحراب»): the quiet lobed arch (the default, gen7), the iwan and
+ *  the decorated frame (gen6 'iwan' and 'band', boards PremiumMergedIwan and PremiumMerged3). gen6 draws its arches in
+ *  the older 556-high hero; here they stand in the approved 600-high hero under the header exactly as gen7 moved the
+ *  lobed arch from gen6 to gen7 (apex +60, springing +54: Arch(215, 262, …, 74) → Arch(215, 316, …, 134)), so the
+ *  star, the date and the path keep their places in all three. */
+export type ArchKind = 'lobed' | 'iwan' | 'band'
+/** The header's ornament (add255 §3, «زينة الرأس», board Crest, gen7.crest_svg): «فجر ذهبي» (the default), «مثل
+ *  الأيقونة» and «تاج المخطوطة»; the sun on the left and the moon on the right in all three (§2.3, fixed). */
+export type CrestKind = 'dawn' | 'icon' | 'crown'
+
+const IWAN = new ArchP(215, 300 + 54, 178, 70 + 60, HB)
+const BAND = new ArchP(215, 300 + 54, 172, 76 + 60, HB)
+const SHAPES: Record<ArchKind, { spandrel: string; line: string }> = {
+  lobed: { spandrel: SPANDREL, line: ARCH_LINE },
+  iwan: { spandrel: `M0 0 L430 0 L430 ${HB} L0 ${HB} Z ${IWAN.edgeD()}`, line: IWAN.edgeD(false) },
+  band: { spandrel: `M0 0 L430 0 L430 ${HB} L0 ${HB} Z ${BAND.edgeD()}`, line: BAND.edgeD(false) },
+}
+const IWAN_SHADOW = IWAN.offsetD(9)
+const IWAN_INNER = IWAN.offsetD(6)
+const BAND_RING = bandD(BAND, 0, 15)
+const BAND_O15 = BAND.offsetD(15)
+const BAND_O19 = BAND.offsetD(19)
+/** gen7 'icon': the gold sparkles scattered in the spandrels. */
+const ICON_SPARKLES: [number, number, number][] = [
+  [22, 124, 2.6], [96, 138, 2.4], [30, 232, 2.2], [60, 268, 2], [408, 124, 2.6], [334, 138, 2.4], [402, 232, 2.2], [372, 268, 2], [150, 112, 2.2], [280, 112, 2.2],
+]
+/** gen7 'crown': the title's cartouche and the two medallions (the sun's on the left, the moon's on the right). */
+const CROWN = { x: 215 - 75, y: 50, w: 150, h: 48, sun: [42, 168] as const, moon: [388, 168] as const, R: 23 }
+const CROWN_RAYS = sunRays(CROWN.sun[0], CROWN.sun[1], 8.5)
+const CROWN_CRESCENT = crescentD(CROWN.moon[0], CROWN.moon[1], 12.5, true)
+
+/** gen7.medallion: a lapis disc in a gold ring with a ring of 20 pearls. */
+const Medallion = ({ cx, cy, R }: { cx: number; cy: number; R: number }) => (
+  <>
+    <circle cx={cx} cy={cy} r={R + 9} fill="none" stroke={G2} strokeWidth=".6" />
+    {Array.from({ length: 20 }, (_, i) => (
+      <circle key={i} cx={(cx + (R + 5) * Math.cos((2 * Math.PI * i) / 20)).toFixed(2)} cy={(cy + (R + 5) * Math.sin((2 * Math.PI * i) / 20)).toFixed(2)} r="1.2" fill={GL} />
+    ))}
+    <circle cx={cx} cy={cy} r={R} fill="#0f2250" stroke={G} strokeWidth="1.8" />
+    <circle cx={cx} cy={cy} r={R - 3.5} fill="none" stroke={G2} strokeWidth=".6" />
+  </>
+)
+
+/** The frame over the sky (gen7.crest_svg, swapped; gen6.hero_svg for the iwan and the band): the lapis spandrels with
+ *  their lattice, the arch's gold line and its companions, the one glint, then the header's ornament. */
+function Frame({ day, arch = 'lobed', crest = 'dawn' }: { day: boolean; arch?: ArchKind; crest?: CrestKind }) {
   const id = useId().replace(/:/g, '')
   const [sx, sy] = SUN_C
   const [mx, my] = MOON_C
+  const { spandrel, line } = SHAPES[arch]
   return (
-    <svg width="430" height={HB} viewBox={`0 0 430 ${HB}`} className="mh-abs" aria-hidden="true">
+    <svg width="430" height={HB} viewBox={`0 0 430 ${HB}`} className="mh-abs" aria-hidden="true" data-arch={arch} data-crest={crest}>
       <defs>
         <LapisPattern id={`${id}l`} w={430} h={HB} />
-        <Lattice id={`${id}g`} line="rgba(226,194,124,.30)" fill="rgba(226,194,124,.035)" sw={0.6} />
-        <Lattice id={`${id}gb`} line="#f6dc94" fill="rgba(246,220,148,.10)" sw={0.8} />
+        {arch === 'band' ? (
+          <Lattice id={`${id}g`} line="rgba(240,213,143,.85)" fill="rgba(240,213,143,.12)" sw={0.55} s={15} />
+        ) : (
+          <Lattice id={`${id}g`} line={arch === 'iwan' ? 'rgba(226,194,124,.34)' : 'rgba(226,194,124,.30)'} fill={arch === 'iwan' ? 'rgba(226,194,124,.04)' : 'rgba(226,194,124,.035)'} sw={0.6} />
+        )}
+        {crest === 'dawn' && <Lattice id={`${id}gb`} line="#f6dc94" fill="rgba(246,220,148,.10)" sw={0.8} />}
         <linearGradient id={`${id}p`} x1="0" x2="1">
           <stop offset="0" stopColor={GD} />
           <stop offset=".3" stopColor={GL} />
@@ -187,19 +235,34 @@ function Frame({ day }: { day: boolean }) {
           <stop offset=".7" stopColor={GL} />
           <stop offset="1" stopColor={GD} />
         </linearGradient>
-        <radialGradient id={`${id}ms`} gradientUnits="userSpaceOnUse" cx={sx} cy={sy} r={day ? 170 : 90}>
-          <stop offset="0" stopColor="#fff" stopOpacity={day ? 1 : 0.5} />
-          <stop offset="1" stopColor="#fff" stopOpacity="0" />
-        </radialGradient>
-        <radialGradient id={`${id}mm`} gradientUnits="userSpaceOnUse" cx={mx} cy={my} r={day ? 110 : 170}>
-          <stop offset="0" stopColor="#fff" stopOpacity={day ? 0.45 : 1} />
-          <stop offset="1" stopColor="#fff" stopOpacity="0" />
-        </radialGradient>
-        <mask id={`${id}mk`}>
-          <rect width="430" height={HB} fill="#000" />
-          <rect width="430" height={HB} fill={`url(#${id}ms)`} />
-          <rect width="430" height={HB} fill={`url(#${id}mm)`} />
-        </mask>
+        {arch === 'iwan' && (
+          <filter id={`${id}sh`} x="-10%" y="-10%" width="120%" height="120%">
+            <feGaussianBlur stdDeviation="5" />
+          </filter>
+        )}
+        {arch === 'band' && (
+          <linearGradient id={`${id}sh`} x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="rgba(8,18,48,.0)" />
+            <stop offset="1" stopColor="rgba(8,18,48,.35)" />
+          </linearGradient>
+        )}
+        {crest === 'dawn' && (
+          <>
+            <radialGradient id={`${id}ms`} gradientUnits="userSpaceOnUse" cx={sx} cy={sy} r={day ? 170 : 90}>
+              <stop offset="0" stopColor="#fff" stopOpacity={day ? 1 : 0.5} />
+              <stop offset="1" stopColor="#fff" stopOpacity="0" />
+            </radialGradient>
+            <radialGradient id={`${id}mm`} gradientUnits="userSpaceOnUse" cx={mx} cy={my} r={day ? 110 : 170}>
+              <stop offset="0" stopColor="#fff" stopOpacity={day ? 0.45 : 1} />
+              <stop offset="1" stopColor="#fff" stopOpacity="0" />
+            </radialGradient>
+            <mask id={`${id}mk`}>
+              <rect width="430" height={HB} fill="#000" />
+              <rect width="430" height={HB} fill={`url(#${id}ms)`} />
+              <rect width="430" height={HB} fill={`url(#${id}mm)`} />
+            </mask>
+          </>
+        )}
         <radialGradient id={`${id}su`} cx=".42" cy=".38" r=".7">
           <stop offset="0" stopColor="#fff2c8" />
           <stop offset=".55" stopColor="#e8c77e" />
@@ -219,28 +282,76 @@ function Frame({ day }: { day: boolean }) {
           <stop offset="1" stopColor="#a89060" stopOpacity="0" />
         </radialGradient>
       </defs>
-      <path d={SPANDREL} fill={`url(#${id}l)`} fillRule="evenodd" />
-      <path d={SPANDREL} fill={`url(#${id}g)`} fillRule="evenodd" />
-      <path d={ARCH_LINE} fill="none" stroke={`url(#${id}p)`} strokeWidth="2" />
-      <path d={ARCH_INNER} fill="none" stroke={G2} strokeWidth=".6" opacity=".85" />
-      <path className="mh-glint" d={ARCH_LINE} fill="none" stroke="#fff6da" strokeWidth="2.4" strokeLinecap="round" />
-      <path d={SPANDREL} fill={`url(#${id}gb)`} fillRule="evenodd" mask={`url(#${id}mk)`} />
+      <path d={spandrel} fill={`url(#${id}l)`} fillRule="evenodd" />
+      {arch === 'band' && <path d={spandrel} fill={`url(#${id}sh)`} fillRule="evenodd" />}
+      {arch !== 'band' && <path d={spandrel} fill={`url(#${id}g)`} fillRule="evenodd" />}
+      {arch === 'lobed' && (
+        <>
+          <path d={line} fill="none" stroke={`url(#${id}p)`} strokeWidth="2" />
+          <path d={ARCH_INNER} fill="none" stroke={G2} strokeWidth=".6" opacity=".85" />
+        </>
+      )}
+      {arch === 'iwan' && (
+        <>
+          <path d={IWAN_SHADOW} fill="none" stroke="rgba(3,10,30,.45)" strokeWidth="16" filter={`url(#${id}sh)`} />
+          <path d={IWAN_INNER} fill="none" stroke={G2} strokeWidth=".7" opacity=".9" />
+          <path d={line} fill="none" stroke={`url(#${id}p)`} strokeWidth="2.2" />
+        </>
+      )}
+      {arch === 'band' && (
+        <>
+          <path d={BAND_RING} fill="#14295e" />
+          <path d={BAND_RING} fill={`url(#${id}g)`} />
+          <path d={BAND_O15} fill="none" stroke={G} strokeWidth="1.1" />
+          <path d={BAND_O19} fill="none" stroke={G2} strokeWidth=".5" opacity=".8" />
+          <path d={line} fill="none" stroke={`url(#${id}p)`} strokeWidth="2" />
+        </>
+      )}
+      <path className="mh-glint" d={line} fill="none" stroke="#fff6da" strokeWidth={arch === 'iwan' ? 2.6 : 2.4} strokeLinecap="round" />
+      {crest === 'dawn' && <path d={spandrel} fill={`url(#${id}gb)`} fillRule="evenodd" mask={`url(#${id}mk)`} />}
+      {crest === 'crown' && (
+        <>
+          <path d={cartoucheD(CROWN.x, CROWN.y, CROWN.w, CROWN.h)} fill="#f6ecd2" stroke={G} strokeWidth="1.6" />
+          <path d={cartoucheD(CROWN.x + 4, CROWN.y + 4, CROWN.w - 8, CROWN.h - 8)} fill="none" stroke={G2} strokeWidth=".6" />
+          <line x1="215" y1={CROWN.y + CROWN.h} x2="215" y2={STAR_Y - 9} stroke={G} strokeWidth="1" />
+        </>
+      )}
       <polygon points={starPts(215, STAR_Y, 8)} fill={GL} stroke={GD} strokeWidth=".6" />
-      <g opacity={day ? 1 : 0.55} data-testid="mihrab-sun-emblem" data-lit={day ? '1' : '0'}>
-        {day && <circle cx={sx} cy={sy} r={(14 * 4.2).toFixed(1)} fill={`url(#${id}sug)`} style={{ mixBlendMode: 'screen' }} />}
-        {RAYS.map((r, i) => (
-          <line key={i} x1={r.x1} y1={r.y1} x2={r.x2} y2={r.y2} stroke={GL} strokeWidth={r.w} strokeLinecap="round" />
-        ))}
-        <circle cx={sx} cy={sy} r={14} fill={`url(#${id}su)`} stroke={GD} strokeWidth=".8" />
-        <circle cx={sx} cy={sy} r={(14 * 0.72).toFixed(2)} fill="none" stroke={GD} strokeWidth=".5" opacity=".7" />
-      </g>
-      <g opacity={day ? 0.55 : 1} data-testid="mihrab-moon-emblem" data-lit={day ? '0' : '1'}>
-        {!day && <circle cx={mx} cy={my} r={(19 * 3.8).toFixed(1)} fill={`url(#${id}mng)`} style={{ mixBlendMode: 'screen' }} />}
-        <path d={CRESCENT} fill={`url(#${id}mn)`} stroke={GD} strokeWidth=".7" />
-      </g>
-      {SPARKLES.map(([x, y, r], i) => (
-        <polygon key={i} points={sparklePts(x, y, r)} fill="#fff1c8" opacity=".95" />
-      ))}
+      {crest === 'crown' ? (
+        <>
+          <Medallion cx={CROWN.sun[0]} cy={CROWN.sun[1]} R={CROWN.R} />
+          <g opacity={day ? 1 : 0.55} data-testid="mihrab-sun-emblem" data-lit={day ? '1' : '0'}>
+            {CROWN_RAYS.map((r, i) => (
+              <line key={i} x1={r.x1} y1={r.y1} x2={r.x2} y2={r.y2} stroke={GL} strokeWidth={r.w} strokeLinecap="round" />
+            ))}
+            <circle cx={CROWN.sun[0]} cy={CROWN.sun[1]} r={8.5} fill={`url(#${id}su)`} stroke={GD} strokeWidth=".8" />
+            <circle cx={CROWN.sun[0]} cy={CROWN.sun[1]} r={(8.5 * 0.72).toFixed(2)} fill="none" stroke={GD} strokeWidth=".5" opacity=".7" />
+          </g>
+          <Medallion cx={CROWN.moon[0]} cy={CROWN.moon[1]} R={CROWN.R} />
+          <g opacity={day ? 0.55 : 1} data-testid="mihrab-moon-emblem" data-lit={day ? '0' : '1'}>
+            <path d={CROWN_CRESCENT} fill={`url(#${id}mn)`} stroke={GD} strokeWidth=".7" />
+          </g>
+        </>
+      ) : (
+        <>
+          <g opacity={day ? 1 : 0.55} data-testid="mihrab-sun-emblem" data-lit={day ? '1' : '0'}>
+            {crest === 'dawn' && day && <circle cx={sx} cy={sy} r={(14 * 4.2).toFixed(1)} fill={`url(#${id}sug)`} style={{ mixBlendMode: 'screen' }} />}
+            {RAYS.map((r, i) => (
+              <line key={i} x1={r.x1} y1={r.y1} x2={r.x2} y2={r.y2} stroke={GL} strokeWidth={r.w} strokeLinecap="round" />
+            ))}
+            <circle cx={sx} cy={sy} r={14} fill={`url(#${id}su)`} stroke={GD} strokeWidth=".8" />
+            <circle cx={sx} cy={sy} r={(14 * 0.72).toFixed(2)} fill="none" stroke={GD} strokeWidth=".5" opacity=".7" />
+          </g>
+          <g opacity={day ? 0.55 : 1} data-testid="mihrab-moon-emblem" data-lit={day ? '0' : '1'}>
+            {crest === 'dawn' && !day && <circle cx={mx} cy={my} r={(19 * 3.8).toFixed(1)} fill={`url(#${id}mng)`} style={{ mixBlendMode: 'screen' }} />}
+            <path d={CRESCENT} fill={`url(#${id}mn)`} stroke={GD} strokeWidth=".7" />
+          </g>
+        </>
+      )}
+      {crest === 'dawn' &&
+        SPARKLES.map(([x, y, r], i) => <polygon key={i} points={sparklePts(x, y, r)} fill="#fff1c8" opacity=".95" />)}
+      {crest === 'icon' &&
+        ICON_SPARKLES.map(([x, y, r], i) => <polygon key={i} points={sparklePts(x, y, r)} fill={GL} opacity=".85" />)}
     </svg>
   )
 }
@@ -256,7 +367,7 @@ export type HeroData = {
 }
 
 /** The hero at the board's size, scaled to the width by its parent (MihrabHome sets --s). */
-export function Hero({ data, header, date, still }: { data: HeroData; header: ReactNode; date: ReactNode; still: boolean }) {
+export function Hero({ data, header, date, still, arch = 'lobed', crest = 'dawn' }: { data: HeroData; header: ReactNode; date: ReactNode; still: boolean; arch?: ArchKind; crest?: CrestKind }) {
   const box = useRef<HTMLDivElement>(null)
   // the motion of the board (the glint once, the path's drawing and the sun's coming) only on the first open of the home
   useEffect(() => {
@@ -266,10 +377,10 @@ export function Hero({ data, header, date, still }: { data: HeroData; header: Re
     return () => window.clearTimeout(t)
   }, [])
   return (
-    <div ref={box} className={`mh-hero-in${still ? ' is-still' : ''}`} data-sky={data.sky} data-phase={data.day ? 'day' : 'night'} data-testid="mihrab-hero">
+    <div ref={box} className={`mh-hero-in${still ? ' is-still' : ''}`} data-sky={data.sky} data-phase={data.day ? 'day' : 'night'} data-testid="mihrab-hero" data-arch={arch} data-crest={crest}>
       <Sky sky={data.sky} times={data.times} now={data.now} />
       <SunPath sky={data.sky} times={data.times} now={data.now} next={data.next} names={data.names} at={data.at} />
-      <Frame day={data.day} />
+      <Frame day={data.day} arch={arch} crest={crest} />
       {header}
       {date}
     </div>

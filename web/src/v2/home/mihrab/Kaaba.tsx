@@ -15,7 +15,8 @@ import { createGem, watchActive, QIBLA_PATH, type GemState } from '../sky/qibla-
 import { pickSource } from '../sky/QiblaGem'
 import { G, G2, GD, GL, kaabaPolys, starPts } from './geo'
 import { arrowAngle, kaabaStateOf, type KaabaState } from './kaaba-state'
-import { mihrabText } from './strings'
+import { mihrabText, qiblaDegText } from './strings'
+import { langMeta } from '../../../i18n'
 
 const OFF: GemState = { sensor: 'off', heading: null, turn: null, aligned: false, note: null }
 
@@ -117,7 +118,7 @@ export function KaabaMedal({ place, lang, onLabel }: { place: LatLng | null; lan
   const state = kaabaStateOf(gem, has)
   const angle = arrowAngle(state, gem)
   const deg = place ? num(Math.round(qiblaBearing(place)) % 360, lang) : ''
-  const text = state === 'facing' ? t.facing : state === 'active' ? fill(t.qiblaDeg, { deg }) : t.tapToEnable
+  const text = state === 'facing' ? t.facing : state === 'active' ? qiblaDegText(t.qiblaDeg, deg, langMeta(lang).dir === 'rtl') : t.tapToEnable
   const aria = state === 'facing' ? t.ariaFacing : state === 'active' ? fill(t.ariaActive, { deg }) : t.ariaOff
   useEffect(() => onLabel({ state, text }), [state, text]) // eslint-disable-line react-hooks/exhaustive-deps
   return (

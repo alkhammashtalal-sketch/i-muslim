@@ -90,7 +90,7 @@ export class Arch {
   readonly bottom: number
   readonly lobes: number
   readonly depth: number
-  readonly smooth: Pt[]
+  smooth: Pt[]
   readonly inner: Pt
   constructor(cx: number, spring: number, hw: number, apex: number, bottom: number, lobes = 14, depth = 7, interior?: Pt) {
     this.cx = cx
@@ -133,16 +133,45 @@ export class Arch {
     d += ` L${f2(this.cx + this.hw)} ${f2(this.bottom)}`
     return d + (closeBottom ? ' Z' : '')
   }
-  offsetD(off: number, closeBottom = false): string {
+  /** gen3.Arch.offset_poly */
+  offsetPoly(off: number, closeBottom = false): Pt[] {
     const dense = resample(this.smooth, 160)
     const pts = dense.map((p, i): Pt => {
       const n = this.normalIn(dense, i)
       return [p[0] - n[0] * off, p[1] - n[1] * off]
     })
     const b = this.bottom + (closeBottom ? off : 0)
-    const poly: Pt[] = [[this.cx - this.hw - off, b], ...pts, [this.cx + this.hw + off, b]]
+    return [[this.cx - this.hw - off, b], ...pts, [this.cx + this.hw + off, b]]
+  }
+  offsetD(off: number, closeBottom = false): string {
+    const poly = this.offsetPoly(off, closeBottom)
     return 'M' + poly.map(([x, y]) => `${f2(x)} ${f2(y)}`).join(' L') + (closeBottom ? ' Z' : '')
   }
+}
+
+/** gen6.ArchP: the Persian (four-centred) pointed arch, steep sides, soft shoulder, crisp point (the mihrab variants
+ *  «إيوان» and «إطار مزخرف», add-on 0072-add255 §3). Its offsets are gen3.Arch's. */
+export class ArchP extends Arch {
+  constructor(cx: number, spring: number, hw: number, apex: number, bottom: number, interior?: Pt, depth = 0) {
+    super(cx, spring, hw, apex, bottom, 0, depth, interior)
+    const Hh = spring - apex
+    const P = (fx: number, fy: number): Pt => [cx + hw * fx, spring - Hh * fy]
+    const right = [...cubic(P(1, 0), P(1, 0.4), P(0.88, 0.62), P(0.66, 0.7), 50), ...cubic(P(0.66, 0.7), P(0.44, 0.8), P(0.12, 0.9), P(0, 1), 50).slice(1)]
+    const left = right.map(([x, y]): Pt => [2 * cx - x, y])
+    this.smooth = [...left, ...right.slice().reverse().slice(1)]
+  }
+  /** gen6.ArchP.edge_d */
+  edgeD(closeBottom = true): string {
+    const d = `M${f2(this.cx - this.hw)} ${f2(this.bottom)} ` + this.smooth.map(([x, y]) => `L${f2(x)} ${f2(y)}`).join(' ') + ` L${f2(this.cx + this.hw)} ${f2(this.bottom)}`
+    return d + (closeBottom ? ' Z' : '')
+  }
+}
+
+/** gen6.band_d: the closed ring between two offsets of an arch (a border band following it). */
+export function bandD(A: Arch, oIn: number, oOut: number): string {
+  const a = A.offsetPoly(oIn)
+  const b = A.offsetPoly(oOut)
+  return 'M' + a.map(([x, y]) => `${f2(x)} ${f2(y)}`).join(' L') + ' L' + b.slice().reverse().map(([x, y]) => `${f2(x)} ${f2(y)}`).join(' L') + ' Z'
 }
 
 /** gen3.cartouche_d: the elongated cartouche with ogee-pointed ends (the surah-header's title). */

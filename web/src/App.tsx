@@ -16,7 +16,7 @@ import { useInstall } from './install'
 import { SUGGESTIONS } from './config/suggestions'
 import { navigate, starterPath, useRoute } from './quran/route'
 import { useSettings } from './settings'
-import { homeLookOf, qiblaOf } from './v2/home/sky/look'
+import { homeLookOf, isNewLook, qiblaOf, variantSkins } from './v2/home/sky/look'
 import { isLegacyLook, lookOf, overridesOf } from './v2/home/sections/registry'
 import { announceReply, announceStage } from './voice/bus'
 import { NextPrayerLine } from './v2/daily/HomeSlots'
@@ -513,7 +513,7 @@ export default function App() {
   // A conversation's turns change the page too: each new page starts with the bar shown.
   // The home's look as sections with skins (add-on 0072-add255 §1): any skin per section from the address
   // (?skin.<section>=<skin>, registry.ts overridesOf), for the tests and the coming «صمّم صفحتك».
-  const homeDef = useMemo(() => lookOf(look, overridesOf(location.search)), [look])
+  const homeDef = useMemo(() => lookOf(look, { ...variantSkins(look, settings.arch, settings.crest), ...overridesOf(location.search) }), [look, settings.arch, settings.crest])
   const legacyHome = isLegacyLook(homeDef)
   const homeBody = (
     <Home onStarter={() => setSheet('starter')}>
@@ -680,7 +680,7 @@ export default function App() {
                       }}
                       legacy={{
                         hero:
-                          look !== 'original' && look !== 'mihrab' ? (
+                          look !== 'original' && !isNewLook(look) ? (
                             <Suspense fallback={<div style={{ height: look === 'zaman' ? 336 : 372, flex: 'none' }} aria-hidden="true" />}>
                               <SkyTop instrument={look} qibla={qiblaOf(settings.qibla)} />
                             </Suspense>
@@ -703,7 +703,7 @@ export default function App() {
                   </Suspense>
                 ) : (
                   <>
-                    {turns.length === 0 && look !== 'original' && look !== 'mihrab' && (
+                    {turns.length === 0 && look !== 'original' && !isNewLook(look) && (
                       <Suspense fallback={<div style={{ height: look === 'zaman' ? 336 : 372, flex: 'none' }} aria-hidden="true" />}>
                         <SkyTop instrument={look} qibla={qiblaOf(settings.qibla)} />
                       </Suspense>

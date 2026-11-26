@@ -6,7 +6,7 @@ import { contentFor, isServed } from './v2/lang/served'
 import { isWorldLang, supportOf } from '../../shared/world-langs'
 import { deviceTimeZone, firstRunLanguage } from './v2/lang/first-run'
 import { deviceStorage } from './storage/device'
-import { HOME_LOOK_DEFAULT, QIBLA_DEFAULT, homeLookOf, lookHistoryOf, qiblaOf, type HomeLook, type QiblaStyle } from './v2/home/sky/look'
+import { HOME_LOOK_DEFAULT, QIBLA_DEFAULT, archOf, crestOf, homeLookOf, lookHistoryOf, qiblaOf, type HomeLook, type MihrabArch, type MihrabCrest, type QiblaStyle } from './v2/home/sky/look'
 // «مظهر يومك» (`look`): absent means «السماء», the default since add-on 0072-add220 §4 (homeLookOf), so a reader on
 // the old default («الأصلي», never written) moves to it and a reader who chose a look keeps it; `lookHistory` the last
 // three looks left (add222 §2); its qibla mark (`qibla`): absent means B
@@ -16,7 +16,7 @@ export type FontSize = 'sm' | 'md' | 'lg'
  *  the same as `lang`, or any other served language with the English interface. */
 /** `world`: a world language of the any-language layer chosen as the interface (add-on 0072-add179 §1;
  *  web/src/anylang/overlay.ts): `lang` is then 'en' and `content` the support language. */
-export type Settings = { lang: Lang; fontSize: FontSize; simple: boolean; content: string; look?: HomeLook; lookHistory?: HomeLook[]; qibla?: QiblaStyle; world?: string }
+export type Settings = { lang: Lang; fontSize: FontSize; simple: boolean; content: string; look?: HomeLook; lookHistory?: HomeLook[]; qibla?: QiblaStyle; world?: string; arch?: MihrabArch; crest?: MihrabCrest }
 
 const KEY = 'imuslim.settings.v1'
 const DEFAULTS: Settings = { lang: 'ar', fontSize: 'md', simple: false, content: 'ar' }
@@ -60,18 +60,23 @@ function load(): Settings {
   s.lookHistory = lookHistoryOf(stored.lookHistory)
   // the qibla's mark on the compass looks: B unless A was chosen (Talal's consolidated decision 1.2)
   s.qibla = qiblaOf(stored.qibla)
+  // the default look's sub-options (add255 §3): the lobed mihrab and «فجر ذهبي» unless chosen
+  s.arch = archOf(stored.arch)
+  s.crest = crestOf(stored.crest)
   return s
 }
 
 /** What is written to the device: the default look («السماء»), an empty history and the qibla's default B are left out,
  *  so for a user who never chose, the stored settings stay exactly as before. */
 export function toStored(settings: Settings): Partial<Settings> {
-  const { look, lookHistory, qibla, ...rest } = settings
+  const { look, lookHistory, qibla, arch, crest, ...rest } = settings
   const kept: Partial<Settings> = { ...rest }
   if (homeLookOf(look) !== HOME_LOOK_DEFAULT) kept.look = look
   const h = lookHistoryOf(lookHistory)
   if (h.length) kept.lookHistory = h
   if (qiblaOf(qibla) !== QIBLA_DEFAULT) kept.qibla = qibla
+  if (archOf(arch) !== 'lobed') kept.arch = arch
+  if (crestOf(crest) !== 'dawn') kept.crest = crest
   return kept
 }
 

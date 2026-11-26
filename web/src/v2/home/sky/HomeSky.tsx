@@ -3,7 +3,7 @@
 // own chunk, so the default look never loads the instruments' engine and an instrument never loads the full sky.
 // While a chunk loads, a skeleton of the date block (add223 «States»: loading), still under reduced motion.
 import { lazy, Suspense } from 'react'
-import { isInstrument, type HomeLook, type QiblaStyle } from './look'
+import { isInstrument, type HomeLook, type NewLook, type QiblaStyle } from './look'
 
 const Instruments = lazy(() => import('./SkyTop'))
 const Full = lazy(() => import('./full/SkyFull'))
@@ -21,7 +21,7 @@ export function SkyFallback() {
   )
 }
 
-export default function HomeSky({ instrument, qibla }: { instrument: Exclude<HomeLook, 'original' | 'mihrab'>; qibla: QiblaStyle }) {
+export default function HomeSky({ instrument, qibla }: { instrument: Exclude<HomeLook, 'original' | NewLook>; qibla: QiblaStyle }) {
   return (
     <Suspense fallback={<SkyFallback />}>
       {isInstrument(instrument) ? <Instruments instrument={instrument} qibla={qibla} /> : <Full look={instrument === 'viewer' ? 'sky' : instrument} viewer={instrument === 'viewer'} qibla={qibla} />}

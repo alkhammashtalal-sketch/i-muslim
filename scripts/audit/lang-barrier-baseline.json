@@ -608,6 +608,246 @@
    "was": 3,
    "now": 10,
    "why": "add-on 0072-add255 §2: the seven new lines of «السماء في المحراب» (web/src/v2/home/mihrab/strings.ts: lookName, facing, tapToEnable, qiblaDeg, ariaActive, ariaFacing, ariaOff), written in Arabic and English only by the order; the other languages read English until the translation stage (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "ur",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "id",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "ms",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 12,
+   "now": 26,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "tr",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "fr",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 10,
+   "now": 24,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "es",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "bn",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "hi",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "fa",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "ru",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "zh",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "sw",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "ha",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "de",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "ps",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "uz",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 10,
+   "now": 24,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "bs",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "so",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 10,
+   "now": 24,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "am",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "yo",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 10,
+   "now": 24,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "tl",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "ta",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "ml",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "ku",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "th",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "vi",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "ja",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 12,
+   "now": 26,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "pt",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 9,
+   "now": 23,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "it",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 12,
+   "now": 26,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
+  },
+  {
+   "lang": "az",
+   "kind": "ui",
+   "count": "englishOnly",
+   "was": 10,
+   "now": 24,
+   "why": "add-on 0072-add255 §3 (stage C): the fourteen new lines of «مظهر يومك» (web/src/v2/home/mihrab/strings.ts LOOKS_TEXT: archTitle, crestTitle, archLobed, archIwan, archBand, crestDawn, crestIcon, crestCrown, codex1, codex2, codex3, sky1, sky2, sky3: the default look's two sub-options and the six new looks' names), written in Arabic and English only by the order; the other languages read English until the translation stage E (search for approved translations first), listed in scripts/i18n/complete-baseline.json. Lower again when they are written."
   }
  ],
  "written": "2026-11-11",
@@ -889,7 +1129,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -987,7 +1227,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -1085,7 +1325,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 12,
+    "englishOnly": 26,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -1183,7 +1423,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -1281,7 +1521,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 10,
+    "englishOnly": 24,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -1379,7 +1619,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -1477,7 +1717,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 9
@@ -1575,7 +1815,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 163
@@ -1673,7 +1913,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -1771,7 +2011,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 16
@@ -1869,7 +2109,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -1967,7 +2207,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -2065,7 +2305,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -2163,7 +2403,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -2261,7 +2501,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 1
@@ -2359,7 +2599,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 10,
+    "englishOnly": 24,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 19
@@ -2457,7 +2697,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -2555,7 +2795,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 10,
+    "englishOnly": 24,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -2653,7 +2893,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 161
@@ -2751,7 +2991,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 10,
+    "englishOnly": 24,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -2849,7 +3089,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -2947,7 +3187,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 162
@@ -3045,7 +3285,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 7
@@ -3143,7 +3383,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -3241,7 +3481,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 8
@@ -3339,7 +3579,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -3437,7 +3677,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 12,
+    "englishOnly": 26,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 162
@@ -3535,7 +3775,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 9,
+    "englishOnly": 23,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -3633,7 +3873,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 12,
+    "englishOnly": 26,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -3731,7 +3971,7 @@
     "latinLeak": 0
    },
    "ui": {
-    "englishOnly": 10,
+    "englishOnly": 24,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0

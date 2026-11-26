@@ -44,3 +44,68 @@ const MIHRAB_TEXT: { ar: MihrabText; en: MihrabText } = {
 export const mihrabText = (lang: Lang): MihrabText => (lang === 'ar' ? MIHRAB_TEXT.ar : MIHRAB_TEXT.en)
 /** Every new key, for the report and the later translation stage. */
 export const MIHRAB_KEYS = Object.keys(MIHRAB_TEXT.ar) as (keyof MihrabText)[]
+
+/** «القبلة ٢٤٤°» as the board writes it, the same on every engine (add255 stage C, fix 1): the bearing and its «°» are
+ *  one isolate in the line's own direction (U+2067 right-to-left in Arabic script, U+2066 left-to-right otherwise,
+ *  closed by U+2069), so the sign always follows the number in reading order (left of it in Arabic, «°٢٤٤», as on the
+ *  board; right of it in English, «244°») and never wanders with the engine's resolution of a neutral at the line's end.
+ *  Pure (worker/test/home-sections-0072-add255.test.ts). */
+export const degIso = (s: string, rtl: boolean) => `${rtl ? '\u2067' : '\u2066'}${s}\u2069`
+export const qiblaDegText = (template: string, deg: string, rtl: boolean) => template.replace('{deg}°', degIso(`${deg}°`, rtl)).replace('{deg}', degIso(deg, rtl))
+
+/** add255 §3: the names in «مظهر يومك» for the default look's two sub-options and for the other looks (Arabic and
+ *  English only in this stage, as MIHRAB_TEXT; the names are the boards' own). */
+export type LooksText = {
+  /** the two groups under «السماء في المحراب» */
+  archTitle: string
+  crestTitle: string
+  archLobed: string
+  archIwan: string
+  archBand: string
+  crestDawn: string
+  crestIcon: string
+  crestCrown: string
+  /** the looks «المخطوطة المذهّبة ١، ٢، ٣» and «السماء الممتدّة ١، ٢، ٣» */
+  codex1: string
+  codex2: string
+  codex3: string
+  sky1: string
+  sky2: string
+  sky3: string
+}
+const LOOKS_TEXT: { ar: LooksText; en: LooksText } = {
+  ar: {
+    archTitle: 'شكل المحراب',
+    crestTitle: 'زينة الرأس',
+    archLobed: 'المفصّص',
+    archIwan: 'إيوان',
+    archBand: 'إطار مزخرف',
+    crestDawn: 'فجر ذهبي',
+    crestIcon: 'مثل الأيقونة',
+    crestCrown: 'تاج المخطوطة',
+    codex1: 'المخطوطة المذهّبة ١',
+    codex2: 'المخطوطة المذهّبة ٢',
+    codex3: 'المخطوطة المذهّبة ٣',
+    sky1: 'السماء الممتدّة ١',
+    sky2: 'السماء الممتدّة ٢',
+    sky3: 'السماء الممتدّة ٣',
+  },
+  en: {
+    archTitle: 'Mihrab shape',
+    crestTitle: 'Header ornament',
+    archLobed: 'Lobed',
+    archIwan: 'Iwan',
+    archBand: 'Decorated frame',
+    crestDawn: 'Golden dawn',
+    crestIcon: 'Like the icon',
+    crestCrown: 'Manuscript crown',
+    codex1: 'The gilded manuscript 1',
+    codex2: 'The gilded manuscript 2',
+    codex3: 'The gilded manuscript 3',
+    sky1: 'The open sky 1',
+    sky2: 'The open sky 2',
+    sky3: 'The open sky 3',
+  },
+}
+export const looksText = (lang: Lang): LooksText => (lang === 'ar' ? LOOKS_TEXT.ar : LOOKS_TEXT.en)
+export const LOOKS_KEYS = Object.keys(LOOKS_TEXT.ar) as (keyof LooksText)[]
