@@ -9,7 +9,7 @@
 // was: no look is removed, add-on 0072-add222 §1); `folded` the whole card, one button that opens it; `head` the card's
 // top while it is open (the same button, its arrow turned); `body` the rest of the open card under it (the frame's own
 // body, YourDay.tsx); `preview` the folded card, inert, in the add list.
-import { useLayoutEffect, useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from 'react'
 import { useI18n } from '../../../i18n'
 import { langDir } from '../../../../../shared/langs'
 import { useDaySky } from '../../daily/day-clock'
@@ -17,6 +17,7 @@ import { placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, type Sky
 import { useCardView, type CardView } from '../yourday/Card'
 import { lightOf, type Light } from './wcard-model'
 import { CardSkeleton, OfflineNote, useOnline } from '../sky/full/states'
+import { watchIdle } from '../sky/idle'
 import './wcard.css'
 
 export type WMode = 'old' | 'folded' | 'head' | 'body' | 'preview'
@@ -101,6 +102,17 @@ export function WSky({ seed, clear, className, children, as = 'div', style, test
     ro?.observe(el)
     return () => ro?.disconnect()
   }, [seed, key, rtl])
+  // The three twinkling stars rest with the sky (add-on 0072-add150 §2, idle.ts): 30 s without a sign of the reader and
+  // they stop where they are (wcard.css, data-idle), and go on at the next touch, scroll or return to the app. Running at
+  // rest, the cards' nine twinkles kept the web view drawing every frame (add-on 0072-add252 §1, the soak's idle home).
+  useEffect(() => {
+    const el = box.current
+    if (!el) return
+    return watchIdle((rest) => {
+      if (rest) el.dataset.idle = '1'
+      else delete el.dataset.idle
+    })
+  }, [])
   const Tag = as
   const still = placed?.stars.slice(3) ?? []
   const tw = placed?.stars.slice(0, 3) ?? []
