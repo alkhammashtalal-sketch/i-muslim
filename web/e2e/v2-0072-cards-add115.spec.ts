@@ -120,35 +120,44 @@ test('§3 Urdu: the footnotes of the translation on a card after the ayah, and i
     // at the least sizes a frame that cannot hold them gives the set to «المخطوطة», as «إزنيق»'s) with lines to measure;
     // «كوفي», which this checked before, no longer has any
     const pick = (deck: any) => deck.sections.filter((s: { id: string }) => s.id === 'ayah' || s.id === 'footnotes')
-    const holds = (style: string) => {
-      const ids = new Set(draw.layoutFor(ur, 'post', pick(ur), style).filter((pg: { kind: string }) => pg.kind === 'body').map((pg: { section: { id: string } }) => pg.section.id))
+    const holds = (style: string, shape: string) => {
+      const ids = new Set(draw.layoutFor(ur, shape, pick(ur), style).filter((pg: { kind: string }) => pg.kind === 'body').map((pg: { section: { id: string } }) => pg.section.id))
       return ids.has('ayah') && ids.has('footnotes')
     }
-    const run = async (deck: any, style: string) => {
-        const pages = draw.layoutFor(deck, 'post', pick(deck), style)
+    const run = async (deck: any, style: string, shape = 'post') => {
+        const pages = draw.layoutFor(deck, shape, pick(deck), style)
         g.__cardsLog = []
-        await draw.drawCards({ deck, shape: 'post', style, pages, corner: '{i} / {n}', appName: 'Muslim', storeLine: 'x', storeUrl: 'https://apps.apple.com/app/id6822315551', scanHint: '' }, 1)
+        await draw.drawCards({ deck, shape, style, pages, corner: '{i} / {n}', appName: 'Muslim', storeLine: 'x', storeUrl: 'https://apps.apple.com/app/id6822315551', scanHint: '' }, 1)
         const log = g.__cardsLog.flat()
         g.__cardsLog = undefined
         return log
       }
     // the meaning's lines: the Urdu letters (U+0600–U+06FF) not in the Hafs face, a line's worth (over 30 letters)
-    const urLines = (log: { font: string; text: string }[]) => log.filter((e) => !/Cards Hafs/.test(e.font) && /[؀-ۿ]/.test(e.text) && e.text.length > 30)
-    // (a design that holds them but writes no Urdu line over 30 letters, as «كوفي» on 27 November, has none to measure)
+    // or a shorter line of the meaning itself, three words at the least: the rounds' designs set a text in short even lines
+    // («كوفي»'s three lines of Reem Kufi, add-on 0072-add190), cards255
+    const urText = [blocks[0].meaning?.text ?? '', ...blocks.slice(1).map((b: { text: string }) => b.text)].join(' ').replace(/\s+/g, ' ')
+    const ofMeaning = (t: string) => t.trim().split(/\s+/).length >= 3 && urText.includes(t.trim().replace(/\s+/g, ' '))
+    const urLines = (log: { font: string; text: string }[]) => log.filter((e) => !/Cards Hafs/.test(e.font) && /[؀-ۿ]/.test(e.text) && (e.text.length > 30 || ofMeaning(e.text)))
+    // (a design that holds them but writes no Urdu line over 30 letters, as «كوفي» on 27 November, has none to measure;
+    // since the rounds of add-ons 0072-add180 to 0072-add190 none of the seven holds Ayat al-Kursi on the post at the
+    // least sizes (e2e/cards-158-left-known.json), so the first shape, post, story, square, where one does (cards255))
     let art: string | undefined
-    for (const st of ['kufic', 'goldleaf', 'tadhhib', 'tashjir', 'mamluk', 'zellige', 'iznik'])
-      if (holds(st) && urLines(await run(ur, st)).length) {
-        art = st
-        break
-      }
+    let artShape = 'post'
+    found: for (const shape of ['post', 'story', 'square'])
+      for (const st of ['kufic', 'goldleaf', 'tadhhib', 'tashjir', 'mamluk', 'zellige', 'iznik'])
+        if (holds(st, shape) && urLines(await run(ur, st, shape)).length) {
+          art = st
+          artShape = shape
+          break found
+        }
     for (const style of ['manuscript', ...(art ? [art] : [])]) {
       const run2 = async (deck: any) => {
-        return run(deck, style)
+        return run(deck, style, style === art ? artShape : 'post')
       }
       const lu = await run2(ur)
       const le = await run2(en)
       // the meaning's lines: the Urdu letters (U+0600–U+06FF) not in the Hafs face; the English Latin lines
-      const urPx = Math.min(...lu.filter((e) => !/Cards Hafs/.test(e.font) && /[؀-ۿ]/.test(e.text) && e.text.length > 30).map((e) => e.px))
+      const urPx = Math.min(...urLines(lu).map((e) => e.px))
       const enPx = Math.min(...le.filter((e) => /^[\x20-\x7e’‘“”—–]+$/.test(e.text) && e.text.length > 30).map((e) => e.px))
       const c = document.createElement('canvas').getContext('2d')!
       const UI = '"Noto Sans Bengali", "Noto Sans Devanagari", "IBM Plex Sans Arabic", system-ui, sans-serif'
@@ -158,7 +167,7 @@ test('§3 Urdu: the footnotes of the translation on a card after the ayah, and i
       const xh = c.measureText('xxxx').actualBoundingBoxAscent
       out.push({ style, notes: lu.some((e) => e.text.startsWith('[1]')), urPx, enPx, body, xh })
     }
-    return { ids, kinds: blocks.map((b: { kind: string }) => b.kind), notes: blocks[1]?.text?.slice(0, 3), markKept: /\[1\]/.test(blocks[0].meaning.text), out, art }
+    return { ids, kinds: blocks.map((b: { kind: string }) => b.kind), notes: blocks[1]?.text?.slice(0, 3), markKept: /\[1\]/.test(blocks[0].meaning.text), out, art: art && `${art} ${artShape}` }
   })
   expect(r.ids.slice(0, 2)).toEqual(['ayah', 'footnotes'])
   expect(r.kinds).toEqual(['ayah', 'quote'])
