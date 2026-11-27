@@ -30,9 +30,12 @@ const EPOCH = Date.parse('2026-10-22T09:00:00Z')
 const dayOf = (n: number) => new Date(EPOCH + (n - 1) * 86_400_000)
 
 
-/** Entry n on its own page, as the home card opens it on its day. */
+/** Entry n on its own page, as the home card opens it on its day. The readings this spec reads are the old reading a
+ *  card keeps until its rewrite (add-on 0072-add157 §1.2, data/names-quoted.json) passes its checks: next sends the
+ *  rewrite for the 99, so it is taken out here (names-stub.ts `quoted: false`), and the rewrite is
+ *  e2e/v2-0072-names-157.spec.ts's. */
 async function open(page: Page, lang: string, n: number, opts: { readings?: boolean } = {}) {
-  await namesRoute(page, opts)
+  await namesRoute(page, { quoted: false, ...opts })
   await page.clock.setFixedTime(dayOf(n))
   const got = page.waitForResponse((r) => r.url().includes(`/api/names/entry/${n}`) && r.status() === 200)
   await page.goto(`/today/name/${n}?lang=${lang}&theme=light`)
@@ -62,7 +65,8 @@ test('ar: the quoted texts first, letter for letter, then the readings under the
   const { card, body } = await open(page, 'ar', 1)
   expect(body.entry.name).toBe('الصمد')
   await expect(card.locator('.nd-name')).toHaveText('الصمد')
-  await expect(page.locator('.dt-head h1')).toHaveText('اسم من أسماء الله')
+  // the page's title «هو الله» since add-on 0072-add169
+  await expect(page.locator('.dt-head h1')).toHaveText('هو الله')
   // The evidence (al-Ikhlas 2), the dua that names the name (HadeethEnc 5486, «…الأحد الصمد», add-on 0072-add79 §2),
   // and the tafsir by al-Saʿdi and Ibn Kathir (since add-on 0072-add11 §1 in that order, the tafsir last and folded).
   const parts = card.locator('[data-testid="name-day-quoted"] .nd-part')
@@ -182,7 +186,7 @@ test('ar at 320 and the largest text size: nothing in the card scrolls sideways'
 
 test('en: the Arabic texts with the meaning in English, then «The explanation is available in Arabic» and the readings in Arabic', async ({ page }) => {
   const { card, body } = await open(page, 'en', 1)
-  await expect(page.locator('.dt-head h1')).toHaveText('A Name of Allah')
+  await expect(page.locator('.dt-head h1')).toHaveText('He is Allah')
   // The name in Arabic alone: no source of ours gives it in Latin letters.
   await expect(card.locator('.nd-name')).toHaveText('الصمد')
   expect(await card.locator('.nd-name').textContent()).not.toMatch(/[A-Za-z\u00C0-\u024F\u1E00-\u1EFF]/)
@@ -222,7 +226,7 @@ test('the readings in the other eight languages: the line in that language, the 
     bn: 'ব্যাখ্যাটি আরবিতে পাওয়া যায়',
     hi: 'व्याख्या अरबी में उपलब्ध है',
   }
-  await namesRoute(page)
+  await namesRoute(page, { quoted: false })
   await page.clock.setFixedTime(dayOf(1))
   for (const [lang, line] of Object.entries(LINE)) {
     await page.goto(`/today/name/1?lang=${lang}&theme=light`)
@@ -267,11 +271,14 @@ test('en: the same links in the Arabic readings, under the line in English (ال
   await expect(page.locator('#a-57')).toBeVisible()
 })
 
-test('ar: a hadith the readings cite by number, matched to HadeethEnc, is a link to its page (الأول: صحيح مسلم 2713)', async ({ page }) => {
-  const { card, body } = await open(page, 'ar', 15)
-  expect(body.entry.name).toBe('الأول')
+// الأول (15), the card this was written on, has its «أثره في قلبك» rewrite in the reading's place since next sends it
+// (add-on 0072-add12: «heart» replaces an entry's reading, batch by batch), and the rewrite cites no number; الباطن
+// (18) keeps its reading, which cites the same hadith.
+test('ar: a hadith the readings cite by number, matched to HadeethEnc, is a link to its page (الباطن: مسلم 2713)', async ({ page }) => {
+  const { card, body } = await open(page, 'ar', 18)
+  expect(body.entry.name).toBe('الباطن')
   const link = card.getByTestId('name-day-readings').locator('a.nd-cite[data-cite="hadith:6335"]')
-  await expect(link).toHaveText('صحيح مسلم 2713')
+  await expect(link).toHaveText('مسلم 2713')
   await expect(link).toHaveAttribute('href', '/hadith/6335')
   await link.click()
   await expect(page).toHaveURL(/\/hadith\/6335(\?|$)/)
