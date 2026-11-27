@@ -15,6 +15,7 @@ import { TIMES_EXPLAIN } from '../src/v2/daily/strings-times-explain'
 import { TODAY } from '../src/v2/daily/strings-today'
 import { WIRD_REMINDER_TEXT } from '../src/native/wird-reminder-strings'
 import { pastWelcome } from './past-welcome'
+import { openSettings } from './helpers/look'
 
 test.skip(({ isMobile }) => !isMobile, 'phone-sized only')
 test.use({ serviceWorkers: 'block' })
@@ -297,7 +298,7 @@ test.describe('#15 the wird’s reminder in «التنبيهات» (the app)', (
   })
   const openAlerts = async (page: Page, lang: L = 'ar') => {
     await page.goto('/')
-    await page.getByRole('button', { name: { ar: 'الإعدادات', en: 'Settings', ur: 'ترتیبات' }[lang] }).first().click()
+    await openSettings(page)
     const sec = page.getByTestId('alert-settings')
     await expect(sec).toBeVisible()
     const group = sec.getByTestId('alert-wird-group')
