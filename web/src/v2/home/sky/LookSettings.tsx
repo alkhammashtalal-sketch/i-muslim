@@ -1,13 +1,15 @@
-// «مظهر يومك» in the settings (add-on 0072-add223 «Looks», after add221 §2 and add222): the six looks in Talal's order,
-// «السماء» first and marked as the default, each with a small preview (web/public/sky/thumb-*.webp, loaded only while
-// the settings are open). A choice is kept at once with the other settings. Above them «الشكل السابق»: the look used
-// before this one with «ارجع إليه», and «وقبله: …»; after any change, the toast with «تراجع» (look-toast.ts).
+// «مظهر يومك» in the settings (add-on 0072-add223 «Looks», after add221 §2 and add222): the looks in Talal's order,
+// the default first and marked, each with a small preview, loaded only while the settings are open: the looks of add255
+// and «تصميمي» drawn from their real skins with the reader's city, times and language (builder/Thumbs.tsx, add256 §4:
+// never a picture of text), the earlier ones from web/public/sky/thumb-*.webp. A choice is kept at once with the other
+// settings. Above them «الشكل السابق»: the look used before this one with «ارجع إليه», and «وقبله: …»; after any change,
+// the toast with «تراجع» (look-toast.ts).
 // «رمز القبلة» (Talal's consolidated decision 1.2, 4 November 17:50): on the looks that draw the qibla (the compass ring
 // of options 1 and 3), B the seal (the default) or A the cube, each previewed by the very glyph the sky draws
 // (QiblaGlyph.tsx). Native radios: arrows move the choice (in either direction of writing), and the group is named for
 // what the mark shows.
 import type { Lang } from '../../../../../shared/api'
-import { HOME_LOOKS, HOME_LOOK_DEFAULT, MIHRAB_ARCHES, MIHRAB_CRESTS, QIBLA_DEFAULT, QIBLA_STYLES, archOf, changesSkyOnly, crestOf, drawsQibla, lookChange, type HomeLook, type MihrabArch, type MihrabCrest, type QiblaStyle } from './look'
+import { HOME_LOOKS, HOME_LOOK_DEFAULT, MIHRAB_ARCHES, MIHRAB_CRESTS, QIBLA_DEFAULT, QIBLA_STYLES, archOf, changesSkyOnly, crestOf, drawsQibla, isNewLook, lookChange, variantSkins, type HomeLook, type MihrabArch, type MihrabCrest, type QiblaStyle } from './look'
 import { looksText, type LooksText } from '../mihrab/strings'
 import { CubeA, SealB } from './QiblaGlyph'
 import { SKY_TEXT, fill, lookName } from './strings'
@@ -15,9 +17,12 @@ import { showLookToast } from './look-toast'
 import { langMeta } from '../../../i18n'
 import { creditText, OPEN_METEO_SITE } from './weather-credit'
 import { builderText } from '../builder/strings'
-import type { Design } from '../builder/model'
+import { DEFAULTS, defOf, designOf, type Design } from '../builder/model'
+import { Thumb, ThumbFactory } from '../builder/Thumbs'
+import { lookOf, type LookDef } from '../sections/registry'
 import { useFit } from '../mihrab/fit'
-import { useRef } from 'react'
+import { useRef, type ReactNode } from 'react'
+import { createPortal } from 'react-dom'
 import './look-settings.css'
 
 export type LookPatch = { look: HomeLook; lookHistory: HomeLook[] }
@@ -25,9 +30,15 @@ export type VariantPatch = { arch?: MihrabArch; crest?: MihrabCrest }
 /** add-on 0072-add256: «صمّم صفحتك» — `mine` the saved «تصميمي», `mineOn` while it is the look, `drafting` a design left
  *  midway (the card then reads «أكمل تصميمك»), `onBuild` opens the builder, `onMine` makes «تصميمي» the look or not. */
 export type BuildProps = { mine?: Design | null; mineOn?: boolean; drafting?: boolean; onBuild?: () => void; onMine?: (on: boolean) => void }
-export function LookSettings({ lang, value, history = [], onChange, qibla = QIBLA_DEFAULT, onQibla, arch, crest, onVariant, mine, mineOn = false, drafting = false, onBuild, onMine }: { lang: Lang; value: HomeLook; history?: HomeLook[]; onChange: (patch: LookPatch) => void; qibla?: QiblaStyle; onQibla?: (style: QiblaStyle) => void; arch?: MihrabArch; crest?: MihrabCrest; onVariant?: (patch: VariantPatch) => void } & BuildProps) {
+/** The live previews (thumbs255, add256 §4): `page` draws the home's page with a look (App.tsx, MihrabHome in preview
+ *  mode), `open` while the settings show (the drawings are made only then, one at a time). */
+export type PicProps = { page?: (def: LookDef) => ReactNode; open?: boolean }
+export function LookSettings({ lang, value, history = [], onChange, qibla = QIBLA_DEFAULT, onQibla, arch, crest, onVariant, mine, mineOn = false, drafting = false, onBuild, onMine, page, open = true }: { lang: Lang; value: HomeLook; history?: HomeLook[]; onChange: (patch: LookPatch) => void; qibla?: QiblaStyle; onQibla?: (style: QiblaStyle) => void; arch?: MihrabArch; crest?: MihrabCrest; onVariant?: (patch: VariantPatch) => void } & BuildProps & PicProps) {
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
   const on = mineOn && !!mine
+  /** A look's preview at w×h: drawn live for the looks of add255, the kept picture for the earlier ones. */
+  const pic = (id: HomeLook, w: number, h: number) =>
+    isNewLook(id) ? <Thumb def={lookOf(id, variantSkins(id, arch, crest))} section="page" lang={lang} w={w} h={h} /> : <img src={`/sky/thumb-${id}.webp`} alt="" width={w} height={h} draggable={false} loading="lazy" decoding="async" />
   const pick = (next: HomeLook) => {
     if (on && onMine) {
       // from «تصميمي» to a ready look: «تصميمي» stays saved (add256 §5)
@@ -46,12 +57,15 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
   return (
     // its own paper sheet in the settings (the Looks board, decision 265 (أ) §8): «مظهر يومك» in Amiri, its line under it
     <section className="v2-set-section v2-look-sheet" aria-labelledby="set-home-look" data-testid="home-look-settings">
+      {/* the drawings are made outside the sheet: inside it, the off-screen page would widen the sheet's scroll and its
+          scroll anchoring would move the list while each one is drawn */}
+      {open && page && createPortal(<ThumbFactory page={page} />, document.body)}
       <h3 id="set-home-look">{t.section}</h3>
       <p className="v2-look-sub">{t.hint}</p>
       {prev && prev !== value && (
         // «الشكل السابق» (add222 §2): the look before this one, back in one tap; and the one before that, named
         <div className="v2-look-prev" data-testid="look-prev">
-          <img src={`/sky/thumb-${prev}.webp`} alt="" width={36} height={52} draggable={false} loading="lazy" decoding="async" />
+          {pic(prev, 36, 52)}
           <div className="v2-look-prev-text">
             <span className="v2-look-prev-title">{t.prevLook}</span>
             <span className="v2-look-prev-name">{lookName(lang, prev)}</span>
@@ -79,7 +93,8 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
           {mine && onMine && (
             <button type="button" role="radio" className="v2-look" aria-checked={on} data-testid="home-look-mine" onClick={() => onMine(true)}>
               <span className="v2-look-pic">
-                <img src={`/sky/thumb-${thumbOf(mine)}.webp`} alt="" width={144} height={208} draggable={false} loading="lazy" decoding="async" />
+                {/* the kept design read as MihrabHome reads it (an older or broken value: the paper's default) */}
+                <Thumb def={defOf(designOf(mine) ?? DEFAULTS.paper)} section="page" lang={lang} w={144} h={208} />
                 {on && <Check />}
               </span>
               <span className="v2-look-name">{builderText(lang).mine}</span>
@@ -88,7 +103,7 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
           {HOME_LOOKS.map((id) => (
             <button key={id} type="button" role="radio" className="v2-look" aria-checked={!on && value === id} data-testid={`home-look-${id}`} onClick={() => pick(id)}>
               <span className="v2-look-pic">
-                <img src={`/sky/thumb-${id}.webp`} alt="" width={144} height={208} draggable={false} loading="lazy" decoding="async" />
+                {pic(id, 144, 208)}
                 {!on && value === id && <Check />}
               </span>
               <span className="v2-look-name">{lookName(lang, id)}</span>
@@ -176,9 +191,6 @@ function Check() {
   )
 }
 
-/** «تصميمي»'s picture in the grid: the ready look its header comes from. */
-const thumbOf = (d: Design) => (d.hero.startsWith('mihrab-') ? 'mihrab' : d.hero.replace(/-hero$/, ''))
-
 /** add-on 0072-add256 §1: the entry card at the top of «مظهر يومك» (board Builder, screen 1): two small tilted pages,
  *  «صمّم صفحتك», its line, and «ابدأ» (or «أكمل تصميمك» while a draft is kept). */
 function BuildEntry({ lang, drafting, onBuild }: { lang: Lang; drafting: boolean; onBuild: () => void }) {
@@ -191,8 +203,13 @@ function BuildEntry({ lang, drafting, onBuild }: { lang: Lang; drafting: boolean
     <div className="v2-build-entry" data-testid="build-entry">
       <div className="v2-build-row">
         <span className="v2-build-pics" aria-hidden="true">
-          <img src="/sky/thumb-mihrab.webp" alt="" width={58} height={86} className="is-a" draggable={false} loading="lazy" decoding="async" />
-          <img src="/sky/thumb-sky1.webp" alt="" width={58} height={86} className="is-b" draggable={false} loading="lazy" decoding="async" />
+          {/* the two bases' default pages (the builder's first step), drawn live */}
+          <span className="v2-build-pic is-a">
+            <Thumb def={lookOf('mihrab')} section="page" lang={lang} w={58} h={86} />
+          </span>
+          <span className="v2-build-pic is-b">
+            <Thumb def={lookOf('sky1')} section="page" lang={lang} w={58} h={86} />
+          </span>
         </span>
         <span className="v2-build-text">
           <span ref={titleRef} className="v2-build-title mh-fit">

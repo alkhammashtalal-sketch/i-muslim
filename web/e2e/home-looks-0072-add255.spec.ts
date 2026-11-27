@@ -152,13 +152,15 @@ test.describe('«مظهر يومك»: the mihrab’s shape and the header’s or
     const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('imuslim.settings.v1') ?? '{}'))
     expect(stored).toMatchObject({ arch: 'iwan', crest: 'crown' })
   })
-  test('the six new looks in the list, each with its preview; choosing one draws it', async ({ page }) => {
+  test('the six new looks in the list, each with its live preview; choosing one draws it', async ({ page }) => {
     await open(page)
     await page.getByTestId('mihrab-settings').click()
     for (const id of ['codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3']) {
       const b = page.getByTestId(`home-look-${id}`)
       await expect(b).toBeVisible()
-      await expect(b.locator('img')).toHaveAttribute('src', `/sky/thumb-${id}.webp`)
+      // drawn live from its skins (thumbs255, add256 §4): never a picture of text
+      await expect(b.locator('img')).toHaveCount(0)
+      await expect(b.locator('.bd-thumb')).toHaveCount(1)
     }
     // the sub-options show only under the default look
     await page.getByTestId('home-look-codex2').click()

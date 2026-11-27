@@ -821,6 +821,7 @@ export default function App() {
           setSheet(null)
           setBuilding(true)
         }}
+        thumbPage={previewPage}
       />
       </OnceOpened>
       {building && (

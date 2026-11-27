@@ -208,25 +208,6 @@
   border-radius: 18px;
 }
 
-/* a thumbnail: paper until its drawing is ready */
-.bd-thumb {
-  position: relative;
-  display: block;
-  overflow: hidden;
-  background: radial-gradient(120% 80% at 50% 0%, #fbf5e6, #efe3c6);
-}
-.bd-thumb-in {
-  position: absolute;
-  top: 0;
-  inset-inline-start: 0;
-  width: 430px;
-  transform-origin: top left;
-  pointer-events: none;
-}
-[dir='rtl'] .bd-thumb-in {
-  transform-origin: top right;
-}
-
 /* the live preview */
 .bd-preview {
   position: relative;
@@ -252,11 +233,6 @@
 [dir='rtl'] .bd-preview-in {
   transform-origin: top right;
 }
-.bd-page {
-  width: 430px;
-  pointer-events: none;
-  user-select: none;
-}
 .bd-ring {
   position: absolute;
   left: 4px;
@@ -264,12 +240,6 @@
   border-radius: 18px;
   box-shadow: 0 0 0 2.5px #f0d58f, 0 0 0 9999px rgba(247, 241, 227, 0.38);
   pointer-events: none;
-}
-.bd-factory {
-  position: fixed;
-  top: 0;
-  left: -10000px;
-  visibility: hidden;
 }
 
 /* the white sheet */
