@@ -313,5 +313,20 @@
   "kind": "http 404: GET /api/mukhtasar/",
   "has": "?lang=it",
   "why": "By design: Italian's al-Mukhtasar is kept, not shown (add-on 0072-add158 §1.6; worker/src/mukhtasar.ts NOT_SHOWN answers 404), and the reader shows the ayah without it (visual-158)."
+ },
+ {
+  "kind": "digits latin-in-ur",
+  "has": "p.rl-text «اے ایمان والو! جب تم نماز کے لئے اٹھو تو»",
+  "why": "The wudu lesson's ayah (al-Maida 6) in Urdu: QuranEnc's translation as its translator wrote it, its footnote marks [1] with it, shown only when it hashes to the lesson file's row (web/src/lessons/reader-lang.js); a source text verbatim, as «p.translation» above. Seen in the 1.3.1 regression (F-reg2, 27 Nov), for the coordinator's review."
+ },
+ {
+  "kind": "digits latin-in-ur",
+  "has": "p.rl-notes «[1]",
+  "why": "The same translation's footnotes, in the fold under the lesson's meaning, numbered [1]… by QuranEnc: verbatim (as «p.translation» above). F-reg2, for the coordinator's review."
+ },
+ {
+  "kind": "digits latin-in-ur",
+  "has": "span.rd-reciter-name «قرآن,کریم,آڈیو,لائبریری,MP3",
+  "why": "One reciter's Urdu name as mp3quran.net serves it (source و): its Urdu field holds a list of keywords with «MP3», not a name. The coordinator's rule (F-reg2 brief): verbatim from the source, left as it is and noted; a fallback to the Arabic or English name when the Urdu one is not a name is not decided. For the coordinator's review."
  }
 ]
