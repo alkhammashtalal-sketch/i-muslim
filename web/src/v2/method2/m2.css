@@ -1,11 +1,13 @@
-/* The «ترجمة آلية» mark beside a method 2 line (add-on 0072-add163 §ب): small, muted, never louder than the Arabic. */
+/* The «ترجمة آلية» mark beside a method 2 line (add-on 0072-add163 §ب): small, muted, never louder than the Arabic; and
+ * never under 13 px (V2 rule 4), where 0.72 of a small line (an adhkar source line in English) came to 10–12 px. In rem,
+ * so it grows with the phone's text size. */
 .m2-mark {
   display: inline-block;
   margin-inline-start: 6px;
   padding: 0 6px;
   border: 1px solid var(--line, rgba(127, 127, 127, 0.35));
   border-radius: 999px;
-  font-size: 0.72em;
+  font-size: max(0.8125rem, 0.72em);
   line-height: 1.6;
   color: var(--muted, inherit);
   white-space: nowrap;
