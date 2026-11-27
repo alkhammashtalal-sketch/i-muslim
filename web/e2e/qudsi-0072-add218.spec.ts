@@ -7,7 +7,7 @@ import { namesRoute } from './names-stub'
 import { numberLocale } from '../src/i18n/digits'
 import { HOME_CARDS } from '../src/v2/home/yourday/strings'
 import { WIDGET_STRINGS } from '../src/native/widget-strings'
-import { narratorLine, takhrijSaid } from '../../worker/src/qudsi-text'
+import { narratorLine, qudsiTakhrij, takhrijSaid } from '../../worker/src/qudsi-text'
 
 // «الحديث القدسي لليوم» (add-ons 0072-add217–add219, 0072-add225; decisions 231, 250, 251(أ)) on a preview, in Arabic,
 // English and Urdu (an RTL language), on the phone's width:
@@ -98,7 +98,8 @@ async function stub(page: Page) {
       const tr = id && lang !== 'ar' ? he.get(`${id}:${lang}`) : null
       // what the Worker sends (worker/src/qudsi.ts): no Shamela link nor page, the takhrij in words by the key
       const more = (row.more ?? []).map((x) => (x.takhrij ? { ...x, takhrij: takhrijSaid(x.takhrij) } : x))
-      const item = { n, text: row.text, grade: row.grade, takhrij: takhrijSaid(row.takhrij), narrator: narratorLine(row.text), more }
+      // the takhrij as the Worker says it since add-on 0072-add240 §2: HadeethEnc's attribution, else the key's words
+      const item = { n, text: row.text, grade: row.grade, takhrij: qudsiTakhrij(row.takhrij, row.hadeethenc ? he.get(`${row.hadeethenc.id}:ar`)?.attribution : null), narrator: narratorLine(row.text), more }
       return r.fulfill({ json: { day: '2026-11-25', m: book.m, n, item, he: ar ? { ar: toHadith(ar), ...(tr ? { tr: toHadith(tr) } : {}) } : null } })
     }
     return r.fallback()
@@ -136,7 +137,8 @@ for (const lang of ['ar', 'en', 'ur'] as const)
     await expect(head).toHaveClass(/\bwc\b/)
     await expect(head.locator('.wc-skytitle')).toHaveText(s.title)
     const count = s.count.replace('{n}', digits(lang, n)).replace('{m}', digits(lang, book.m))
-    const said = takhrijSaid(row.takhrij)
+    // add-on 0072-add240 §2: HadeethEnc's attribution of the matched hadith, else the key's words (worker/src/qudsi-text.ts)
+    const said = qudsiTakhrij(row.takhrij, row.hadeethenc ? he.get(`${row.hadeethenc.id}:ar`)?.attribution : null)
     const id = row.hadeethenc?.id
     const trRow = id && lang !== 'ar' ? he.get(`${id}:${lang}`) ?? null : null
     // folded: the sky with the count, then the narrator line (outside Arabic the translation's first words), the grade

@@ -543,7 +543,8 @@
 }
 .mh-cell-name {
   position: relative;
-  font: 600 13px var(--mh-plex);
+  /* the cell's text scales by its fit (§5, fit.ts): this rule comes after .mh-fit's, so it carries the --fit itself */
+  font: 600 calc(13px * var(--fit, 1)) var(--mh-plex);
   color: #5b4630;
 }
 .mh-cell.is-next .mh-cell-name {
@@ -558,7 +559,7 @@
   position: relative;
   font-family: var(--mh-amiri);
   font-weight: 700;
-  font-size: 21px;
+  font-size: calc(21px * var(--fit, 1));
   color: #13306b;
 }
 

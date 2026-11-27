@@ -104,7 +104,7 @@ test.describe('0072-add32 §3: «أيقونة التطبيق», four', () => {
     for (const l of LANGS) {
       const t = APP_ICON_TEXT[l]
       await page.goto(`/?lang=${l}&theme=light`)
-      await page.getByRole('button', { name: STRINGS[l].settings }).first().click()
+      await page.getByRole('button', { name: STRINGS[l].settings }).filter({ visible: true }).first().click()
       const sec = page.getByTestId('app-icon-settings')
       await expect(sec, l).toBeVisible()
       await expect(sec.getByRole('heading'), l).toHaveText(t.section)

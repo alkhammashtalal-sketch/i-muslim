@@ -67,7 +67,7 @@ for (const lang of ['ar', 'en', 'ur'] as const) {
   test(`«لكل صلاة صوتها»: defaults as before, a prayer’s own choice stored, the iqama reminder (${lang}, 390)`, async ({ page }) => {
     await asIosApp(page, lang)
     await page.goto('/')
-    await page.getByRole('button', { name: t.settings }).first().click()
+    await page.getByRole('button', { name: t.settings }).filter({ visible: true }).first().click()
     const sec = page.getByTestId('adhan-settings')
     await expect(sec).toBeVisible()
     await expect(sec.getByText(t.section, { exact: true })).toBeVisible()
