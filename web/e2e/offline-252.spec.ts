@@ -57,10 +57,17 @@ for (const lang of ['ar', 'en'] as const)
 
 test('al-Fatiha in «علّمني الصلاة» plays the app\'s own file with no connection', async ({ context, page }) => {
   const { refused } = await nativeApp(context, page, { lang: 'ar' })
-  const files: string[] = []
-  page.on('request', (r) => {
-    if (/\/lessons\/fatiha\//.test(r.url())) files.push(new URL(r.url()).pathname)
+  // what the lesson's player is given (a media element's loads are not always seen as requests): every Audio made
+  await page.addInitScript(() => {
+    const A = window.Audio
+    const w = window as unknown as { __audio: string[] }
+    w.__audio = []
+    window.Audio = function (src?: string) {
+      if (src) w.__audio.push(src)
+      return new A(src)
+    } as unknown as typeof Audio
   })
+  const files = () => page.evaluate(() => (window as unknown as { __audio: string[] }).__audio.filter((u) => /\/lessons\/fatiha\//.test(u)))
   await open(page, '/today/lesson/prayer?lang=ar&prayer=fajr&still=1')
   // forward to the first step with al-Fatiha's «استمع»
   const listen = page.locator('#lsn-prayer .btn[aria-pressed]').first()
@@ -72,8 +79,8 @@ test('al-Fatiha in «علّمني الصلاة» plays the app\'s own file with 
   await expect(listen).toBeVisible()
   await listen.click()
   await expect(listen).toHaveAttribute('aria-pressed', 'true')
-  await expect.poll(() => files.length, { timeout: 10000 }).toBeGreaterThan(0)
-  expect(files[0]).toBe('/lessons/fatiha/abdulrahman-sudais-r1-001.mp3')
+  await expect.poll(async () => (await files()).length, { timeout: 10000 }).toBeGreaterThan(0)
+  expect((await files())[0]).toBe('/lessons/fatiha/abdulrahman-sudais-r1-001.mp3')
   expect(refused.filter((u) => /mp3quran/.test(u))).toEqual([])
   await noAlert(page)
 })
@@ -93,10 +100,12 @@ test('the adhan\'s preview («استمع») in the settings: the app\'s own soun
   await panel.getByRole('radio', { name: 'مطلع الأذان' }).click()
   const play = panel.getByTestId('adhan-dhuhr-preview')
   await play.scrollIntoViewIfNeeded()
+  // what the home asked before (its network-first reads, offline.ts) is not the preview's
+  const before = refused.length
   await play.click()
   await page.waitForTimeout(800)
   // no «تعذّر التشغيل» line, and nothing refused
   await expect(adhan.getByText(/تعذّر|failed/i)).toHaveCount(0)
-  expect(refused).toEqual([])
+  expect(refused.slice(before)).toEqual([])
   await noAlert(page)
 })

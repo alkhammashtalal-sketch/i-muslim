@@ -322,8 +322,9 @@ test('«مظهر يومك»: seven looks, «الشكل السابق» with «ا�
   await page.locator('.topbar.v2 .v2-icon-btn').last().click()
   const sheet = page.locator('[data-testid=home-look-settings]')
   await sheet.scrollIntoViewIfNeeded()
-  await expect(sheet.locator('[role=radio]')).toHaveCount(7)
-  await expect(sheet.locator('.v2-look-name')).toHaveText(['السماء', 'الأصلي', 'السماء المرسومة', 'عنكبوت خليل', 'حلقة محمد زمان', 'العنكبوت المغربي', 'السماء كلها'])
+  // the seven of add255 first (web/src/v2/home/sky/look.ts HOME_LOOKS), then these seven as they were
+  await expect(sheet.locator('[role=radio]')).toHaveCount(14)
+  expect((await sheet.locator('.v2-look-name').allTextContents()).slice(7)).toEqual(['السماء', 'الأصلي', 'السماء المرسومة', 'عنكبوت خليل', 'حلقة محمد زمان', 'العنكبوت المغربي', 'السماء كلها'])
   await expect(page.locator('[data-testid=look-prev]')).toContainText('السماء')
   await expect(page.locator('[data-testid=look-prev]')).toContainText('وقبله: الأصلي')
   const back = (await page.locator('[data-testid=look-back]').boundingBox())!

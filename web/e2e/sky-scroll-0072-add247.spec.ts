@@ -100,7 +100,10 @@ for (const [w, h] of [
       return { left: hr.left + parseFloat(cs.left), right: hr.right - parseFloat(cs.right), colLeft: col.left, colRight: col.right, img: cs.backgroundImage, sw: document.documentElement.scrollWidth, vw: innerWidth }
     })
     expect(r.img).toContain('band.webp')
-    expect(Math.abs(r.left - r.colLeft)).toBeLessThan(1)
-    expect(Math.abs(r.right - r.colRight)).toBeLessThan(1)
+    // on the iPad the band runs from the screen's edge to its edge (Talal's decision 4, 26 November; components/bleed.ts,
+    // e2e/bands-0072-add254.spec.ts), the content in the column; on the phone the column is the screen
+    const [L, R] = w >= 700 ? [0, r.vw] : [r.colLeft, r.colRight]
+    expect(Math.abs(r.left - L)).toBeLessThan(1)
+    expect(Math.abs(r.right - R)).toBeLessThan(1)
     expect(r.sw).toBeLessThanOrEqual(r.vw)
   })
