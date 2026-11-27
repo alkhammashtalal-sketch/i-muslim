@@ -45,7 +45,9 @@ export async function openSettings(page: Page) {
       } catch {
         look = undefined
       }
-      return location.pathname === '/' && (look === undefined || look === 'mihrab')
+      // a conversation on «/» shows the app's top bar, not the mihrab's hero
+      const talking = !!document.querySelector('.turn')
+      return location.pathname === '/' && !talking && (look === undefined || look === 'mihrab')
     })
     if (b && (!mihrab || (await b.getAttribute('data-testid')) === 'mihrab-settings')) {
       if (last && (await b.evaluate((x, y) => x === y, await last.elementHandle()))) return b.click()
