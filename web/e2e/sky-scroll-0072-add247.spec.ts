@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { pinLook } from './helpers/look'
 
 // «السماء» on the home, add-on 0072-add247 §2 (Talal on build 31: «فيه رعشة … ما في تحرك سموث», «الخط حق الزخرفة مقصوص
 // من الجوانب»): the sky scrolls with the page in the same frame (the web view carries it; no script follows the scroll a
@@ -14,6 +15,8 @@ async function open(page: Page, at = '2026-10-25T22:30:00+03:00') {
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   await page.addInitScript(() => localStorage.setItem('muslim.welcome.v1', '1'))
+  // «السماء», the default this spec was written for (add220 §4); the default is «السماء في المحراب» since add255 §2
+  await pinLook(page, 'sky')
   await page.goto('/?lang=ar')
   await page.locator('[data-testid=sky-full]').waitFor({ timeout: 30_000 })
   await page.waitForFunction(() => {

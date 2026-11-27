@@ -88,7 +88,10 @@ test('the adhan\'s preview («استمع») in the settings: the app\'s own soun
   await adhan.getByTestId('adhan-dhuhr').click()
   const panel = adhan.getByTestId('adhan-dhuhr-panel')
   await expect(panel).toBeVisible()
-  const play = panel.locator('[data-testid$="-preview"]').first()
+  // «استمع» shows for a sound the app can play (since add248 the phone's own sound, the default, has none): the
+  // adhan's opening, which the app carries (sounds/adhan-short)
+  await panel.getByRole('radio', { name: 'مطلع الأذان' }).click()
+  const play = panel.getByTestId('adhan-dhuhr-preview')
   await play.scrollIntoViewIfNeeded()
   await play.click()
   await page.waitForTimeout(800)
