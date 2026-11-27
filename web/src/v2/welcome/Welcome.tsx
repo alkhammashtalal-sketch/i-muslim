@@ -1,8 +1,9 @@
 // The welcome page (0048-add2, add3; Talal 14 October 09:59–10:25): the approved board «٢ الجديدة», its painting
-// welcome-B4 (lossless, its own pixels) under the whole screen, the first run only. On it, by the board's own places
-// (percent of the painting): «مسلم» on the disc, the tagline, the language pill between the moon and the sun, «ابدأ»
-// (ب) between Talal's two marks, and the marks. The painting fills the screen within 2% of its shape (every recent
-// iPhone); a shorter screen shows it whole at full height with the sky's colour beside it, never cut, never stretched more.
+// (welcome-B5 since add257; lossless, its own pixels) under the whole screen, the first run only. On it, by the board's
+// own places (percent of the painting): «مسلم» on the disc, the tagline (until add257), the language pill between the
+// moon and the sun, «ابدأ» (ب) between Talal's two marks, and the marks. The painting fills the screen within 2% of its
+// shape (every recent iPhone); a shorter screen shows it whole at full height with the sky's colour beside it, never
+// cut, never stretched more.
 // 0049: «مسلم» by its ink, not its line box, on the disc's centre (as on the app's icon); «ابدأ» a word alone; and on every
 // launch after the first (the app's, not a browser tab's) the page shows for a second and a half without its buttons,
 // then fades to the home, a touch cutting it short.
@@ -10,13 +11,22 @@
 // held until the page under it is the same; what changes with the language then comes in softly.
 // 0072-add3: the painting inside the safe area (under the Dynamic Island or the notch, above the home indicator), the
 // painting's own lapis edge around it, and on the iPhone no status bar on this page.
+// 0072-add257 (Talal, 27 November 17:12): the painting welcome-B5 (the ayah ring round the shamsa, the arch lowered, the
+// lamp hanging from its apex: all its own pixels); no tagline; the pill between the lamp and the ring; the ayah's
+// reference under the ring, and the ayah with it for the screen reader. On an iPhone with a Dynamic Island or a notch
+// (the top inset 44 or more) the painting runs edge to edge, and on the Dynamic Island phones measured in ./island.ts a
+// gold rim and two leaves round the island. The SE, the iPad, Android and the web as before (add3).
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useI18n } from '../../i18n'
+import type { Lang } from '../../../../shared/api'
 import { launchReady } from '../../native/launch'
 import { isAndroid, isNative } from '../../native/platform'
 import { shortNativeName } from '../lang/served'
 import { worldLang } from '../../../../shared/world-langs'
 import { WELCOME } from './strings'
+import { RING_AYAH } from './ring-ayah'
+import { islandOf, IslandOrnament } from './island'
+import { arabicDigits, fmt, numFmt } from '../../quran/format'
 import './welcome.css'
 
 /** The painting's own shape (1320 × 2857). */
@@ -24,6 +34,19 @@ export const ART_RATIO = 1320 / 2857
 /** The screen's unsafe edges (env(safe-area-inset-*)): the Dynamic Island or the notch above, the home indicator below. */
 export type Insets = { top: number; right: number; bottom: number; left: number }
 const NO_INSETS: Insets = { top: 0, right: 0, bottom: 0, left: 0 }
+/** The welcome page edge to edge (add257 §3): an iPhone with a Dynamic Island or a notch, known by its top inset. */
+export const EDGE_TOP = 44
+export const edgeToEdge = (ios: boolean, safeTop: number) => ios && safeTop >= EDGE_TOP
+
+/** The ayah's reference under the ring (add257 §2.3), as the ayah panel writes it (quran/AyahSheet.tsx): in Arabic the
+ *  sura's name and the number («الرعد ١٧»), in every other language the panel's own «Surah 13, ayah 17». */
+export function ringRef(lang: Lang, t: { ayahSheetTitle: string }): string {
+  const { sura, aya, suraName } = RING_AYAH
+  if (lang === 'ar') return `${suraName} ${arabicDigits(aya)}`
+  const num = numFmt(lang)
+  return fmt(t.ayahSheetTitle, { s: num(sura), a: num(aya) })
+}
+
 /** Its box on a screen of vw × vh, inside the safe area (0072-add3: nothing over the arch's top, the home indicator not
  *  over the marks): that whole area within 2% of the shape, else whole at its height (or width), centred in it. Around
  *  it, the painting's own lapis edge (welcome.css). Never cut, never stretched more. */
@@ -76,8 +99,11 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
   const pillName = world ? (worldLang(world)?.native ?? world) : shortNativeName(content)
   const pillLang = world ? (worldLang(world)?.tag ?? world) : content
   const w = WELCOME[lang]
+  const ref = ringRef(lang, t)
   const start = useRef<HTMLButtonElement>(null)
   const [box, setBox] = useState(() => artBox(window.innerWidth, window.innerHeight))
+  // The screen and its top inset, for the edge-to-edge page and the island's rim (add257 §3, §4).
+  const [screen, setScreen] = useState({ w: window.innerWidth, h: window.innerHeight, top: 0 })
   // The safe area, read from a box set by env(safe-area-inset-*) (welcome.css .wl-safe) and again whenever it changes:
   // the insets change as the status bar is hidden below, with no resize of the window.
   const safe = useRef<HTMLDivElement>(null)
@@ -99,8 +125,12 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       const vh = window.innerHeight
       const s = safe.current?.getBoundingClientRect()
       const insets = s && s.width > 0 && s.height > 0 ? { top: s.top, right: vw - s.right, bottom: vh - s.bottom, left: s.left } : NO_INSETS
+      // add257 §3: on an iPhone with a Dynamic Island or a notch the painting from the screen's top edge to its bottom
+      // edge, the island or the notch over its top frieze; the SE, the iPad, Android and the web inside the safe area.
+      const edge = edgeToEdge(isNative() && !isAndroid(), insets.top)
+      setScreen((x) => (x.w === vw && x.h === vh && x.top === insets.top ? x : { w: vw, h: vh, top: insets.top }))
       setBox((b) => {
-        const n = artBox(vw, vh, insets)
+        const n = edge ? artBox(vw, vh) : artBox(vw, vh, insets)
         return n.left === b.left && n.top === b.top && n.width === b.width && n.height === b.height ? b : n
       })
     }
@@ -135,12 +165,12 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     setShift({ x: art.left + DISC.x * art.width - (r.left + ink.cx), y: art.top + DISC.y * art.height - (baseline + ink.cy) })
   }, [box.width, box.height, fonts])
   // The launch screen (0061) is this page as it is drawn, with «مسلم» and the two marks and without what changes with the
-  // language (the tagline; on the first run the pill and «ابدأ»). It goes only once the page under it is the same: the
-  // painting decoded (an <img>, so WebKit does not paint the page without it while it decodes, as it did a CSS
-  // background), the two marks decoded, and the fonts loaded (named, since a face not yet used is not waited for by
-  // fonts.ready), then two frames drawn. Then the tagline comes in (welcome.css), and the brief welcome's second and a
+  // language (the reference under the ring, since add257; on the first run the pill and «ابدأ»). It goes only once the
+  // page under it is the same: the painting decoded (an <img>, so WebKit does not paint the page without it while it
+  // decodes, as it did a CSS background), the two marks decoded, and the fonts loaded (named, since a face not yet used is not waited for by
+  // fonts.ready), then two frames drawn. Then the reference comes in (welcome.css), and the brief welcome's second and a
   // half counts from then. A safety in the app after 3.5 s (the launch screen goes by itself after 4); in a browser tab
-  // nothing covers the page, so the tagline does not wait more than 0.8 s.
+  // nothing covers the page, so the reference does not wait more than 0.8 s.
   const paint = useRef<HTMLImageElement>(null)
   const [drawn, setDrawn] = useState(false)
   useEffect(() => {
@@ -157,7 +187,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       decoded('/brand/logo-i.png'),
       decoded('/brand/logo-palm.png'),
       font(`700 50px ${TEXT_FONT}`, 'مسلم'),
-      font(`400 21px ${TEXT_FONT}`, t.tagline),
+      font(`600 11px 'IBM Plex Sans Arabic'`, ref),
       !brief && font(`700 26px ${TEXT_FONT}`, w.start),
       !brief && font(`500 15px 'IBM Plex Sans Arabic'`, pillName),
     ]).then(() => f?.ready)
@@ -237,6 +267,20 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     el.style.setProperty('--fit', before)
     setFitStart(need > room ? Math.max(0.6, (room - 2) / need) : 1)
   }, [box.width, lang, fonts])
+  // The reference under the ring on one line within 60% of the painting's width (add257 §2.3; add255 §5): a long one set
+  // smaller to fit, never cut.
+  const refEl = useRef<HTMLParagraphElement>(null)
+  const [fitRef, setFitRef] = useState(1)
+  useLayoutEffect(() => {
+    const el = refEl.current
+    if (!el) return
+    const before = el.style.getPropertyValue('--fit')
+    el.style.setProperty('--fit', '1')
+    const room = box.width * 0.6
+    const need = el.scrollWidth
+    el.style.setProperty('--fit', before)
+    setFitRef(need > room ? Math.max(0.6, (room - 2) / need) : 1)
+  }, [box.width, lang, fonts])
   // Light status-bar text over the sky on this page only (add2 §4), with the official plugin; dark again after. On the
   // iPhone the status bar is hidden on this page alone (0072-add3: the clock and the battery sat on the gold ornament),
   // and shown again as the page goes.
@@ -262,6 +306,8 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
   }, [])
   // Sizes are the board's at 440 wide, in proportion to the painting's width.
   const u = box.width / 440
+  // The island's rim (add257 §4): the Dynamic Island phones of the table alone, never a guessed one.
+  const island = isNative() && !isAndroid() ? islandOf(screen.w, screen.h, screen.top) : null
   return (
     <div
       className={`wl${brief ? ' wl-brief' : ''}${drawn ? ' wl-drawn' : ''}${leaving ? ' wl-leaving' : ''}`}
@@ -275,7 +321,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     >
       <div className="wl-safe" ref={safe} aria-hidden="true" />
       <div className="wl-art" dir="ltr" style={{ left: box.left, top: box.top, width: box.width, height: box.height, ['--u' as string]: `${u}px` }}>
-        <img className="wl-paint" ref={paint} src="/art/welcome-B4.webp" alt="" aria-hidden="true" decoding="sync" draggable={false} />
+        <img className="wl-paint" ref={paint} src="/art/welcome-B5.webp" alt="" aria-hidden="true" decoding="sync" draggable={false} />
         {!brief && (
         <button
           type="button"
@@ -294,8 +340,12 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
           مسلم
           <span className="wl-base" ref={base} aria-hidden="true" />
         </h1>
-        <p className="wl-tagline" lang={lang}>
-          {t.tagline}
+        {/* add257 §2.4: the ayah painted round the shamsa, for the screen reader after «مسلم», then its reference. */}
+        <p className="wl-sr" lang="ar" dir="rtl" data-testid="welcome-ayah">
+          {RING_AYAH.text} <span lang={lang}>{ref}</span>
+        </p>
+        <p className="wl-ref" lang={lang} ref={refEl} aria-hidden="true" data-testid="welcome-ref" style={{ ['--fit' as string]: String(fitRef) }}>
+          {ref}
         </p>
         <span className="wl-mark wl-mark-i" role="img" aria-label={t.logoI} />
         {!brief && (
@@ -305,6 +355,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
         )}
         <span className="wl-mark wl-mark-palm" role="img" aria-label={t.logoPalm} />
       </div>
+      {island && <IslandOrnament island={island} w={screen.w} h={screen.h} />}
     </div>
   )
 }

@@ -1,13 +1,15 @@
-/* The welcome page (0048-add2, add3): every place and size is the board's, as a share of the painting (welcome-B4,
- * 1320 × 2857), and every size at 440 wide in proportion to its width (--u, one board pixel). */
+/* The welcome page (0048-add2, add3, add257): every place and size is the board's, as a share of the painting
+ * (welcome-B5 since add257, 1320 × 2857, the same shape as before), and every size at 440 wide in proportion to its width
+ * (--u, one board pixel). */
 .wl {
   position: fixed;
   inset: 0;
   z-index: 1000;
   overflow: hidden;
-  /* Around the painting (0072-add3: above it under the Dynamic Island or the notch, beside it, below it over the home
-   * indicator): its own lapis edge, the band inside its outer gold frame, read from welcome-B4's pixels (the median of
-   * its 400,236 lapis pixels: 24, 44, 87). Nothing drawn, the painting not stretched. */
+  /* Around the painting (0072-add3: on the SE, the iPad, Android and the web; since add257 an iPhone with a Dynamic
+   * Island or a notch has the painting edge to edge): its own lapis edge, the band inside its outer gold frame, read
+   * from the painting's pixels (the median of its 400,236 lapis pixels: 24, 44, 87; welcome-B5's lapis edge is the
+   * same). Nothing drawn, the painting not stretched. */
   background: #182c57;
 }
 /* The safe area, measured by Welcome.tsx (the painting's box inside it); nothing drawn. */
@@ -35,18 +37,21 @@
   -webkit-user-select: none;
   -webkit-touch-callout: none;
 }
-/* What changes with the language is not in the launch screen (0061): the tagline, and on the first run the pill and
- * «ابدأ», come in once the page is drawn, in 200 ms (the most CLAUDE.md §11 allows; the reply asked about 250); at once
- * with reduced motion. «مسلم» and the marks are there from the first frame, as in the launch screen. */
-.wl-tagline,
+/* What changes with the language is not in the launch screen (0061): the reference under the ring (add257; the tagline
+ * before it), and on the first run the pill and «ابدأ», come in once the page is drawn, in 200 ms (the most CLAUDE.md §11
+ * allows; the reply asked about 250); at once with reduced motion. The island's rim comes in with them (add257 §4).
+ * «مسلم» and the marks are there from the first frame, as in the launch screen. */
+.wl-ref,
 .wl-lang,
-.wl-start {
+.wl-start,
+.wl-isle {
   opacity: 0;
   transition: opacity 200ms ease-out;
 }
-.wl-drawn .wl-tagline,
+.wl-drawn .wl-ref,
 .wl-drawn .wl-lang,
-.wl-drawn .wl-start {
+.wl-drawn .wl-start,
+.wl-drawn .wl-isle {
   opacity: 1;
 }
 /* «مسلم» on the disc, Amiri bold 50/440: its line box centred on the disc's (49.92%, 35.92%), then moved by its ink
@@ -71,19 +76,44 @@
   height: 0;
   vertical-align: baseline;
 }
-/* The tagline: the top of its line at 51%, Amiri 21/440. */
-.wl-tagline {
+/* The ayah's reference under the ring (add257 §2.3; the tagline's place before is the ring's now): the top of its line
+ * at 53.53% (509.7 / 952.33), centred, IBM Plex Sans Arabic 600 11/440, on one line within 60% of the painting's width
+ * (a long one set smaller, Welcome.tsx). */
+.wl-ref {
   position: absolute;
   left: 50%;
-  top: 51%;
-  width: 78%;
+  top: 53.53%;
   transform: translateX(-50%);
+  max-width: 60%;
   margin: 0;
   text-align: center;
-  font-family: var(--font-text);
-  font-size: calc(var(--u) * 21);
-  line-height: 1.35;
-  color: #f1d391;
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  font-weight: 600;
+  font-size: calc(var(--u) * 11 * var(--fit, 1));
+  line-height: 1.5;
+  color: rgba(243, 216, 151, 0.9);
+  white-space: nowrap;
+}
+/* The ayah for the screen reader (add257 §2.4): read, never seen. */
+.wl-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+/* The island's rim and leaves (add257 §4): over the painting, in the screen's own points, nothing to touch. */
+.wl-isle {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  overflow: visible;
 }
 /* «ابدأ» a word alone (0049 ج): no frame and no ground, Amiri bold 26/440 in the gold of the tagline with a light shadow
  * to read over the lapis; centred between the two marks (47.7%), the top of its 44-high box at 90% as before; the box
@@ -108,12 +138,13 @@
   text-shadow: 0 1px 3px rgba(6, 18, 46, 0.55);
   cursor: pointer;
 }
-/* The language pill between the moon and the sun (add3): its centre at (50%, 17.8%), 34 high, at most 104 wide; the
- * button around it 44 high to press, nothing drawn outside the pill. */
+/* The language pill between the moon and the sun (add3), and since add257 between the lamp (its foot at 13.99%) and the
+ * ring (its top at 19.19%): its centre at (50%, 16.49%), 157 / 952.33; 34 high, at most 104 wide; the button around it
+ * 44 high to press, nothing drawn outside the pill. */
 .wl-lang {
   position: absolute;
   left: 50%;
-  top: 17.8%;
+  top: 16.49%;
   transform: translate(-50%, -50%);
   display: grid;
   place-items: center;
@@ -183,9 +214,10 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .wl-brief,
-  .wl-tagline,
+  .wl-ref,
   .wl-lang,
-  .wl-start {
+  .wl-start,
+  .wl-isle {
     transition: none;
   }
 }

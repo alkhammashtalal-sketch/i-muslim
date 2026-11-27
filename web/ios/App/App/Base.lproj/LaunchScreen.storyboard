@@ -27,12 +27,12 @@
                         <viewLayoutGuide key="safeArea" id="Lw0-61-Saf"/>
                         <color key="backgroundColor" name="LaunchWelcomeSky"/>
                         <constraints>
-                            <constraint firstItem="snD-IY-ifK" firstAttribute="centerX" secondItem="Lw0-61-Saf" secondAttribute="centerX" id="Lw0-61-cX0"/>
-                            <constraint firstItem="snD-IY-ifK" firstAttribute="centerY" secondItem="Lw0-61-Saf" secondAttribute="centerY" id="Lw0-61-cY0"/>
-                            <constraint firstItem="snD-IY-ifK" firstAttribute="width" relation="lessThanOrEqual" secondItem="Lw0-61-Saf" secondAttribute="width" id="Lw0-61-mxW"/>
-                            <constraint firstItem="snD-IY-ifK" firstAttribute="height" relation="lessThanOrEqual" secondItem="Lw0-61-Saf" secondAttribute="height" id="Lw0-61-mxH"/>
-                            <constraint firstItem="snD-IY-ifK" firstAttribute="width" secondItem="Lw0-61-Saf" secondAttribute="width" priority="750" id="Lw0-61-flW"/>
-                            <constraint firstItem="snD-IY-ifK" firstAttribute="height" secondItem="Lw0-61-Saf" secondAttribute="height" priority="750" id="Lw0-61-flH"/>
+                            <constraint firstItem="snD-IY-ifK" firstAttribute="centerX" secondItem="Lw0-61-Sky" secondAttribute="centerX" id="Lw0-61-cX0"/>
+                            <constraint firstItem="snD-IY-ifK" firstAttribute="centerY" secondItem="Lw0-61-Sky" secondAttribute="centerY" id="Lw0-61-cY0"/>
+                            <constraint firstItem="snD-IY-ifK" firstAttribute="width" relation="lessThanOrEqual" secondItem="Lw0-61-Sky" secondAttribute="width" id="Lw0-61-mxW"/>
+                            <constraint firstItem="snD-IY-ifK" firstAttribute="height" relation="lessThanOrEqual" secondItem="Lw0-61-Sky" secondAttribute="height" id="Lw0-61-mxH"/>
+                            <constraint firstItem="snD-IY-ifK" firstAttribute="width" secondItem="Lw0-61-Sky" secondAttribute="width" priority="750" id="Lw0-61-flW"/>
+                            <constraint firstItem="snD-IY-ifK" firstAttribute="height" secondItem="Lw0-61-Sky" secondAttribute="height" priority="750" id="Lw0-61-flH"/>
                         </constraints>
                     </view>
                 </viewController>
