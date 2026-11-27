@@ -28,8 +28,11 @@ export const ILL_GOLD = '#dbb065'
 
 /** A rectangle in card pixels. */
 export type Rect = { x0: number; x1: number; top: number; bottom: number }
-/** A short line's place: its centre, its band from y0 to y1, its width. */
-export type Slot = { cx: number; y0: number; y1: number; w: number }
+/** A short line's place: its centre, its band from y0 to y1, its width. `room`: the clear space over and under the band
+ *  that a line may take when at its least size its ink is taller than the band (cards255: «मुस्लिम» in Devanagari is
+ *  46–52 px of ink at the 40 px add-on 0072-add199 sets as «مسلم»'s least, in a band of 40–44); the band itself, and
+ *  every line that fits it, as they were. */
+export type Slot = { cx: number; y0: number; y1: number; w: number; room?: { up: number; down: number }; /** a pair's row (./templates.ts fitText `pair`): the number's slot and this one side by side, x0 to x1 */ row?: { x0: number; x1: number } }
 
 type Art = {
   /** The crop in web/public, and where it lies in the full image (x, y of its top left). */
@@ -170,7 +173,8 @@ export function storySafe(x: IllShape, H: number, shape: Shape = 'story'): IllSh
     body.top += SLOT + GAP
   }
   if (out(foot)) {
-    foot = { cx, y0: body.bottom - SLOT, y1: body.bottom, w }
+    // its room over it, in the gap the text keeps (none under it: the app's band)
+    foot = { cx, y0: body.bottom - SLOT, y1: body.bottom, w, room: { up: GAP - 6, down: 0 } }
     body.bottom -= SLOT + GAP
   }
   return { ...x, body, crown, foot, specks: x.specks.filter((k) => k.y0 >= body.top && k.y1 <= body.bottom) }

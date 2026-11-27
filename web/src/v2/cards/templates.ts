@@ -172,13 +172,16 @@ export function fitText(poly: P[], o: FitOpt): { body: Rect; crown: Slot; foot: 
       return both.y1
     })()
     crown = { cx: o.cx - slotW / 2 - 20, y0: row - slotH, y1: row, w: slotW }
-    foot = { cx: o.cx + slotW / 2 + 20, y0: row - slotH, y1: row, w: slotW }
+    foot = { cx: o.cx + slotW / 2 + 20, y0: row - slotH, y1: row, w: slotW, row: { x0: o.cx - slotW - 20, x1: o.cx + slotW + 20 } }
   } else {
     crown = slot(o.crownX ?? o.cx, false)
     foot = slot(o.footX ?? o.cx, true)
   }
   const lo = o.slots || o.pair ? Math.max(yTop, o.band.top) : crown.y1 + gap
   const hi = o.slots ? yBot : foot.y0 - gap
+  // the foot's room (illuminated.ts Slot): 6 px over it in the gap the text keeps, 6 under it of the window's margin M
+  // (68 px), for a line whose ink at its least is taller than the slot («मुस्लिम», cards255); the body as it was
+  if (!o.slots) foot = { ...foot, room: { up: 6, down: 6 } }
   const sides = (h: number): [number, number] => (o.x0 !== undefined ? [o.x0, o.x0 + 2 * h] : [o.cx - h, o.cx + h])
   // a width's rows: from the middle of the room up and down as far as they clear (a thin band each step)
   const rowsAt = (h: number): [number, number] | null => {

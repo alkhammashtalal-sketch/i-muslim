@@ -27,7 +27,7 @@ import { cardsStrings } from './strings'
 import { PLAY_STORE_NAME } from '../../native/share-text'
 import { ALL_LANGS } from '../../../../shared/langs'
 import { drawStoreQr, qrCount } from './qr'
-import { ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, type IllShape } from './illuminated'
+import { ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, type IllShape, type Slot } from './illuminated'
 import { textShape, type TextShape } from './templates'
 import { kitOf, KITS } from './styles'
 import { FACES, familiesOf, type Face, type Frame, type Kit, type Layout, type Look, type LookRound } from './styles/kit'
@@ -1868,7 +1868,7 @@ function inkText(ctx: CanvasRenderingContext2D, role: string, t: string, x: numb
 
 /** A short line in a slot of the cartouche (its crown, its foot), as large as `px` or smaller to fit its width, never
  *  under the chrome's least size (31 px, add-on 0072-add162 §1; it was 27). */
-function slotText(ctx: CanvasRenderingContext2D, d: Spec, role: string, t: string, slot: { cx: number; y0: number; y1: number; w: number }, px: number, dir: 'rtl' | 'ltr', floor = 0) {
+function slotText(ctx: CanvasRenderingContext2D, d: Spec, role: string, t: string, slot: Slot, px: number, dir: 'rtl' | 'ltr', floor = 0) {
   /** The largest size from `px` down to the face's least at which the line's ink fits the slot. */
   const fit = (f: Face) => {
     // the least of the labels, larger for a decorative face with small letters (add-on 0072-add170 §٢)
@@ -1898,8 +1898,12 @@ function slotText(ctx: CanvasRenderingContext2D, d: Spec, role: string, t: strin
   }
   const { f, size, m } = r
   // The ink centred in the slot, down and across (not the face's line box: «مسلم» between guillemets reaches lower
-  // than it rises; add-on 0072-add170 §١: the card's number in the crown's medallion).
-  const y = (slot.y0 + slot.y1) / 2 + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2
+  // than it rises; add-on 0072-add170 §١: the card's number in the crown's medallion). A line taller than the slot at
+  // its least («मुस्लिम», cards255) kept inside the slot's room (illuminated.ts Slot), never cut.
+  const ih = m.actualBoundingBoxAscent + m.actualBoundingBoxDescent
+  const mid = (slot.y0 + slot.y1) / 2
+  const inkMid = slot.room && ih > slot.y1 - slot.y0 - 2 ? Math.min(Math.max(mid, slot.y0 - slot.room.up + 1 + ih / 2), slot.y1 + slot.room.down - 1 - ih / 2) : mid
+  const y = inkMid + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2
   const x = slot.cx - (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2
   inkText(ctx, role, t, x, y, fontOf(f, size), 'center', dir, 'alphabetic', curIll?.srcInk)
   wells.push({ kind: 'rect', cx: slot.cx, cy: (slot.y0 + slot.y1) / 2, r: 0, w: slot.w, h: slot.y1 - slot.y0, lines: [t], fonts: [fontOf(f, size)], role })
@@ -2676,7 +2680,7 @@ function heroCardIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, p: Ext
 
 /** «مسلم» and the card's number side by side in a slot (the window's foot), their ink centred in it together, as large
  *  as `px` or smaller to fit, never under the chrome's least (add-ons 0072-add184 §٢, 0072-add185 §٢). */
-function footPair(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, slot: { cx: number; y0: number; y1: number; w: number }, num: string, foot: { face: Face; px: number; ink: string }, k = 1) {
+function footPair(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, slot: Slot, num: string, foot: { face: Face; px: number; ink: string }, k = 1) {
   const dir = o.deck.dir
   const face = (t: string) => (katibehFor(t) ? foot.face : faceFor(d, 'meta', t))
   let px = foot.px * k
@@ -3513,8 +3517,10 @@ function drawPageOn(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) 
 export function writingFrame(style: Style, shape: Shape): { rects: { x0: number; x1: number; top: number; bottom: number }[] } {
   const d = spec(style, shape)
   if (d.ill) {
-    const sl = (x: { cx: number; y0: number; y1: number; w: number }) => ({ x0: x.cx - x.w / 2, x1: x.cx + x.w / 2, top: x.y0, bottom: x.y1 })
-    const own = (x: IllShape) => [x.body, sl(x.crown), sl(x.foot)]
+    // a slot with its room (illuminated.ts Slot: where a line taller than it at its least is drawn, cards255)
+    const sl = (x: Slot) => ({ x0: x.cx - x.w / 2, x1: x.cx + x.w / 2, top: x.y0 - (x.room?.up ?? 0), bottom: x.y1 + (x.room?.down ?? 0) })
+    // and a pair's row (the number's and the name's slots side by side, ./templates.ts fitText `pair`)
+    const own = (x: IllShape) => [x.body, sl(x.crown), sl(x.foot), ...(x.foot.row ? [{ ...sl(x.foot), x0: x.foot.row.x0, x1: x.foot.row.x1 }] : [])]
     // the text cards' window (add-on 0072-add171) and the art's own frame (the cover, the closing card)
     // and a round's own place for the cover's block (COVER_ILL box)
     const cv = COVER_ILL[style]
