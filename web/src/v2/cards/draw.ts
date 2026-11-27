@@ -2179,6 +2179,8 @@ const TADHHIB_HALO = 'rgba(255, 244, 214, 0.75)'
 // labels' gold: in the label gold they read 4.07–4.38:1 on the shamsa's worst ground under them, by title and language
 // (e2e/v2-0072-cards-158, F-reg2), under AA (CLAUDE.md §8) and the 4.5:1 add-on 0072-add199 asks of «مسلم»
 const TASHJIR = { ink: '#fbf5e4', label: '#ecd89a', cover: '#f8edcc', shadow: 'rgba(28, 20, 0, 0.55)' }
+/** The labels of «تشجير»'s large saying on its text card (HERO below, decision 382). */
+const TASHJIR_LABEL = '#fdf8ec'
 /** «النجمة المملوكية»'s inks, as its art writes them (./designs-r7.ts MP). */
 const MAMLUK_INK = { gold: MP.goldLight, ivory: MP.ivory }
 /** «زليج»'s inks (add-on 0072-add188 §6): the text a dark green, the kicker and the foot a turquoise of the zellige. */
@@ -2623,7 +2625,12 @@ const HERO: Partial<Record<Style, HeroCfg>> = {
   mamluk: { max: 62, lines: [3, 4], fill: 1, lh: 1.6, byPx: 46, srcPx: 36, byFace: FACES.markaziB, srcFace: FACES.markaziB, sepH: 16, gapBy: 0, gapSrc: 2, ink: { quote: MAMLUK_INK.gold, by: MAMLUK_INK.ivory, src: MAMLUK_INK.ivory }, head: { face: FACES.reemB, px: 40, ink: MAMLUK_INK.gold, gap: 8 }, foot: { face: FACES.markaziB, px: SIGN_PX, ink: MAMLUK_INK.gold } },
   // add-on 0072-add186 §2, §3: three even lines about 1.5 of the size, the block in the middle of the shamsa, the source
   // on two lines, «مسلم» and the number under it
-  tashjir: { max: 72, lines: [3, 4], fill: 1, lh: 1.58, byPx: 40, srcPx: 34, sepH: 12, gapBy: 0, gapSrc: 2, ink: { quote: TASHJIR.ink, by: TASHJIR.ink, src: TASHJIR.ink }, head: { face: FACES.sheh, px: 40, ink: TASHJIR.label, gap: 6 }, shadow: TASHJIR.shadow, foot: { face: FACES.sheh, px: SIGN_PX, ink: TASHJIR.label } },
+  // Its text card on the darkened leaf (decision 382, after cards255 c0cd3565e): the saying, its by-line and its source
+  // white, as the leaf's other text cards write them, and the labels («من أقوال السلف», «مسلم», the number) in the
+  // cover's paler gold #f8edcc taken a little further to white, #fdf8ec: the cream #fbf5e4 read 4.42:1, the label gold
+  // #ecd89a 3.40:1 and #f8edcc itself 4.12:1 on the leaf's lightest (SHAMSA_DARK), under AA and add-on 0072-add199's
+  // 4.5:1 (#fdf8ec 4.54, white 4.81), once add-on 0072-add259's room let a saying reach this layout on the story and snap
+  tashjir: { max: 72, lines: [3, 4], fill: 1, lh: 1.58, byPx: 40, srcPx: 34, sepH: 12, gapBy: 0, gapSrc: 2, ink: { quote: '#ffffff', by: '#ffffff', src: '#ffffff' }, head: { face: FACES.sheh, px: 40, ink: TASHJIR_LABEL, gap: 6 }, shadow: TASHJIR.shadow, foot: { face: FACES.sheh, px: SIGN_PX, ink: TASHJIR_LABEL } },
   // add-on 0072-add185 §2, §3: every line in the middle of the cartouche, as «تذهيب»
   goldleaf: { max: 76, lines: [3, 4], fill: 1, lh: 1.62, byPx: 42, srcPx: 34, byFace: FACES.amiriB, srcFace: FACES.amiri, qFace: FACES.amiriB, sepH: 14, gapBy: 0, gapSrc: 2, ink: { quote: TADHHIB_INK, by: TADHHIB_INK, src: TADHHIB_INK }, head: { face: FACES.amiri, px: 40, ink: TADHHIB_INK, gap: 6 }, halo: TADHHIB_HALO, foot: { face: FACES.amiriB, px: SIGN_PX, ink: TADHHIB_INK } },
   // add-on 0072-add184 §2: three even lines about 1.5 of the size before, the by-line bold on one line, the source on

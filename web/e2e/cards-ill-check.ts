@@ -275,7 +275,11 @@ export async function illCheck(arg: IllArg): Promise<IllResult> {
           // round says so (midFoot, add188 §1): the design's writing frame names these places (draw.ts writingFrame).
           // And since the rounds, «مسلم» on a text card stands under its source inside the frame (add184 §2 to add190:
           // «مسلم» and the number under them), in the reader's script («मुस्लिम» is wider than the foot's slot).
-          const coverOk = (pages[k].kind === 'cover' || (pages[k].kind === 'body' && e.role === 'app')) && frame.some((r) => inR(b, r))
+          // A large saying's card (draw.ts drawHero, which marks it with its ink lines) writes the number beside «مسلم»
+          // under the source (footPair: add184 §2, add185 §2, add186 §3), not in the crown: held so, inside the frame, as
+          // «مسلم» is (decision 382: add259's room let a saying reach it on the story).
+          const hero = pages[k].kind === 'body' && cards[k].dataset.inkLines !== undefined
+          const coverOk = (pages[k].kind === 'cover' || (pages[k].kind === 'body' && (e.role === 'app' || (hero && e.role === 'corner')))) && frame.some((r) => inR(b, r))
           if (!inR(b, rect) && !coverOk) outside.push(`${e.role}:${e.text.slice(0, 24)} [${Math.round(b.x0)},${Math.round(b.x1)}]×[${Math.round(b.y0)},${Math.round(b.y1)}]`)
         }
         const { minGap, gapAt } = gapOf(lines)
