@@ -78,7 +78,15 @@ class AppViewController: CAPBridgeViewController {
     // behind it showed. So as the app leaves the screen the colour behind the page becomes the page's own (its scrolling
     // column's, else the body's), and a moment after the app is back, once the page has drawn, the launch sky returns: the launch,
     // and the colour seen when the page is pulled past its ends, stay exactly as they were.
-    private static let skyBack = 1.5 // seconds after the app is back: the page has drawn again by then
+    // The soak of add255 (soak255) saw the fixed moment come too soon: with the Mac under load the reader had not drawn
+    // again 1.5 s after the return, and the launch sky showed for 0.3–0.9 s. So the launch sky waits for the page itself:
+    // at least skyBack, and two frames drawn since the return (the page's own requestAnimationFrame, asked with WebKit's
+    // Objective-C evaluateJavaScript and read back every skyPoll), then one more beat for that frame to reach the screen.
+    // skyMax bounds the wait if the page never answers.
+    private static let skyBack = 1.5 // seconds after the app is back, at the least
+    private static let skyPoll = 0.25
+    private static let skyBeat = 0.3
+    private static let skyMax = 10.0
     private var resumes = 0
 
     @objc private func pageColourBehind(_ note: Notification) {
@@ -92,13 +100,30 @@ class AppViewController: CAPBridgeViewController {
     }
 
     @objc private func launchSkyBack(_ note: Notification) {
-        guard isOurs(note), webView != nil else { return }
+        guard isOurs(note), let webView else { return }
         let turn = resumes
+        let since = Date()
         // WebKit's own Objective-C calls only: the Swift overlay's async JavaScript call (its Result form) links
         // libswiftWebKit, which iOS before 26 does not have, and the app would not launch there
-        DispatchQueue.main.asyncAfter(deadline: .now() + AppViewController.skyBack) { [weak self] in
-            guard let self, self.resumes == turn else { return }
-            self.behind(UIColor(named: "LaunchSky") ?? .systemBackground)
+        webView.evaluateJavaScript("window.__skyDrawn = false; requestAnimationFrame(() => requestAnimationFrame(() => { window.__skyDrawn = true })); 0", completionHandler: nil)
+        waitForPage(turn: turn, since: since)
+    }
+
+    private func waitForPage(turn: Int, since: Date) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + AppViewController.skyPoll) { [weak self] in
+            guard let self, self.resumes == turn, let webView = self.webView else { return }
+            webView.evaluateJavaScript("window.__skyDrawn === true") { [weak self] value, _ in
+                guard let self, self.resumes == turn else { return }
+                let waited = Date().timeIntervalSince(since)
+                let drawn = (value as? Bool) == true
+                guard (drawn && waited >= AppViewController.skyBack) || waited >= AppViewController.skyMax else {
+                    return self.waitForPage(turn: turn, since: since)
+                }
+                DispatchQueue.main.asyncAfter(deadline: .now() + AppViewController.skyBeat) { [weak self] in
+                    guard let self, self.resumes == turn else { return }
+                    self.behind(UIColor(named: "LaunchSky") ?? .systemBackground)
+                }
+            }
         }
     }
 

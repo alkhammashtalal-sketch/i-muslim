@@ -34,6 +34,14 @@ describe('the colour behind the page on a return from the background', () => {
     // the three colours that can show behind or past the page, set together
     expect(vc).toMatch(/private func behind\(_ colour: UIColor\) \{\s*webView\?\.backgroundColor = colour\s*webView\?\.scrollView\.backgroundColor = colour\s*webView\?\.underPageBackgroundColor = colour\s*\}/)
   })
+  it('soak255: the launch sky waits for the page to draw again, not for a fixed moment (bounded)', () => {
+    // under load the reader was not drawn 1.5 s after the return, and the launch sky showed for 0.3–0.9 s
+    expect(vc).toMatch(/requestAnimationFrame\(\(\) => requestAnimationFrame\(\(\) => \{ window\.__skyDrawn = true \}\)\)/)
+    expect(vc).toMatch(/evaluateJavaScript\("window\.__skyDrawn === true"\)/)
+    expect(vc).toMatch(/\(drawn && waited >= AppViewController\.skyBack\) \|\| waited >= AppViewController\.skyMax/)
+    expect(vc).toMatch(/private static let skyMax = 10\.0/)
+    expect(vc).toMatch(/self\.waitForPage\(turn: turn, since: since\)/)
+  })
   it('the CSS colour is read as rgb()/rgba() only', () => {
     expect(vc).toMatch(/css\.hasPrefix\("rgb"\)/)
     expect(vc).toMatch(/UIColor\(red: r \/ 255, green: g \/ 255, blue: b \/ 255, alpha: a\)/)
