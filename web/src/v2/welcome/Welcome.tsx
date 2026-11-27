@@ -13,7 +13,8 @@
 // painting's own lapis edge around it, and on the iPhone no status bar on this page.
 // 0072-add257 (Talal, 27 November 17:12): the painting welcome-B5 (the ayah ring round the shamsa, the arch lowered, the
 // lamp hanging from its apex: all its own pixels); no tagline; the pill between the lamp and the ring; the ayah's
-// reference under the ring, and the ayah with it for the screen reader. On an iPhone with a Dynamic Island or a notch
+// reference under the ring, and the reference again for the screen reader (not the ayah's words: CLAUDE.md §11, pending
+// Talal's answer to decision 379). On an iPhone with a Dynamic Island or a notch
 // (the top inset 44 or more) the painting runs edge to edge, and on the Dynamic Island phones measured in ./island.ts a
 // gold rim and two leaves round the island. The SE, the iPad, Android and the web as before (add3).
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
@@ -340,9 +341,11 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
           مسلم
           <span className="wl-base" ref={base} aria-hidden="true" />
         </h1>
-        {/* add257 §2.4: the ayah painted round the shamsa, for the screen reader after «مسلم», then its reference. */}
-        <p className="wl-sr" lang="ar" dir="rtl" data-testid="welcome-ayah">
-          {RING_AYAH.text} <span lang={lang}>{ref}</span>
+        {/* add257 §2.4: after «مسلم» the screen reader hears the reference of the ayah painted round the shamsa, in the
+            interface's language, and not the ayah's words: CLAUDE.md §11 («ممنوع أي تلاوة آلية لنص القرآن أبدًا»)
+            governs, the coordinator's decision pending Talal's answer to decision 379 (the order asked for the ayah). */}
+        <p className="wl-sr" lang={lang} data-testid="welcome-ayah-ref">
+          {ref}
         </p>
         <p className="wl-ref" lang={lang} ref={refEl} aria-hidden="true" data-testid="welcome-ref" style={{ ['--fit' as string]: String(fitRef) }}>
           {ref}

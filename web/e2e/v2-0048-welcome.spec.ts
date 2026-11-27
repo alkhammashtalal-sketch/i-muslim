@@ -1,10 +1,11 @@
 import fs from "node:fs";
 import path from "node:path";
+import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { WELCOME } from "../src/v2/welcome/strings";
 import { BRIEF_WELCOME } from "../src/v2/welcome/seen";
 import { RING_AYAH } from "../src/v2/welcome/ring-ayah";
-import { SERVED } from "../src/v2/lang/served";
+import served from "../../data/served-langs.json" with { type: "json" };
 
 // The welcome page (0048-add2, add3) on a preview of next (never the live link), from nothing, as a first run:
 // the painting's box, each element at the board's place, the language pill between the moon and the sun in the ten
@@ -599,19 +600,22 @@ test.describe("a later launch, its first frame (0061)", () => {
   });
 });
 
-// add-on 0072-add257 §2.4: for VoiceOver the painting stays hidden, and after «مسلم» a paragraph in Arabic holds the
-// ayah painted round the shamsa, word for word as ring-ayah.txt (quran.jsonl's own), then its reference.
-test("the ayah round the shamsa for the screen reader, after «مسلم», with its reference (add257 §2.4)", async ({ page }) => {
+// add-on 0072-add257 §2.4: for VoiceOver the painting stays hidden, and after «مسلم» a paragraph holds the reference of
+// the ayah painted round the shamsa in the interface's language, never the ayah's words (CLAUDE.md §11; the
+// coordinator's decision pending Talal's answer to decision 379).
+test("the ayah's reference for the screen reader after «مسلم», never its words (add257 §2.4, CLAUDE.md §11)", async ({ page }) => {
   await page.goto("/?lang=ar");
   await page.locator(".wl-drawn").waitFor();
-  const sr = page.getByTestId("welcome-ayah");
+  const sr = page.getByTestId("welcome-ayah-ref");
   await expect(sr).toHaveAttribute("lang", "ar");
-  const text = (await sr.textContent())!;
-  expect(text).toBe(`${RING_AYAH.text} الرعد ١٧`);
+  expect(await sr.textContent()).toBe("الرعد ١٧");
+  // no word of the ayah anywhere a screen reader reads on the page
+  const read = await page.getByTestId("welcome").evaluate((el) => (el as HTMLElement).innerText + (el.textContent ?? ""));
+  for (const word of RING_AYAH.text.split(" ").filter((w) => w.length > 3)) expect(read.includes(word), word).toBe(false);
   // read after «مسلم»: the next in the page's order, and not seen
   const order = await page.evaluate(() => {
     const n = document.querySelector(".wl-name")!;
-    const p = document.querySelector("[data-testid=welcome-ayah]")!;
+    const p = document.querySelector("[data-testid=welcome-ayah-ref]")!;
     return !!(n.compareDocumentPosition(p) & Node.DOCUMENT_POSITION_FOLLOWING);
   });
   expect(order).toBe(true);
@@ -623,7 +627,8 @@ test("the ayah round the shamsa for the screen reader, after «مسلم», with 
   await page.goto("/?lang=en");
   await page.locator(".wl-drawn").waitFor();
   await expect(page.locator(".wl-ref")).toHaveText("Surah 13, ayah 17");
-  await expect(page.getByTestId("welcome-ayah")).toHaveText(`${RING_AYAH.text} Surah 13, ayah 17`);
+  await expect(page.getByTestId("welcome-ayah-ref")).toHaveText("Surah 13, ayah 17");
+  await expect(page.getByTestId("welcome-ayah-ref")).toHaveAttribute("lang", "en");
   // no island rim in a browser
   await expect(page.getByTestId("welcome-island")).toHaveCount(0);
 });
@@ -636,7 +641,9 @@ test.describe("text in its frame on the welcome page, every served language (add
     test(`at ${width}`, async ({ page }) => {
       test.setTimeout(600_000);
       await page.setViewportSize({ width, height: Math.round(width / 0.4602) });
-      for (const lang of SERVED.map((l) => l.code)) {
+      // every served language (data/served-langs.json, as web/src/v2/lang/served.ts): the 32 interface languages in
+      // themselves, the others with the English interface and their own name on the pill
+      for (const lang of (served.langs as { code: string }[]).map((l) => l.code)) {
         await page.goto(`/?lang=${lang}`);
         await page.locator(".wl-drawn").waitFor();
         await page.evaluate(() => document.fonts.ready);
@@ -673,3 +680,16 @@ test.describe("text in its frame on the welcome page, every served language (add
       expect(failed).toEqual([]);
     });
 });
+
+// add257 §5.8: accessibility of the welcome page, axe-core's WCAG 2.x A/AA rules as in a11y-1.3.spec.ts: no serious or
+// critical violation, in Arabic, English and Urdu.
+for (const lang of ["ar", "en", "ur"])
+  test(`a11y of the welcome page in ${lang}: no serious or critical axe violation (add257)`, async ({ page }) => {
+    await page.goto(`/?lang=${lang}`);
+    await page.locator(".wl-drawn").waitFor();
+    await page.evaluate(() => document.fonts.ready);
+    await page.waitForTimeout(300);
+    const r = await new AxeBuilder({ page }).include("[data-testid=welcome]").withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
+    const bad = r.violations.filter((v) => v.impact === "serious" || v.impact === "critical").map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`);
+    expect(bad).toEqual([]);
+  });

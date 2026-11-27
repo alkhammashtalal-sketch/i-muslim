@@ -94,7 +94,7 @@
   color: rgba(243, 216, 151, 0.9);
   white-space: nowrap;
 }
-/* The ayah for the screen reader (add257 §2.4): read, never seen. */
+/* The ayah's reference for the screen reader (add257 §2.4; its words not, CLAUDE.md §11): read, never seen. */
 .wl-sr {
   position: absolute;
   width: 1px;
