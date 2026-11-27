@@ -4,7 +4,7 @@ import { expect, test, type Page } from '@playwright/test'
 import { SKY_TEXT } from '../src/v2/home/sky/strings'
 import RAIN from '../../data/sky-rain.json' with { type: 'json' }
 import { qiblaBearing } from '../src/daily/qibla'
-import { openSettings } from './helpers/look'
+import { openSettings as openSettingsSettled } from './helpers/look'
 
 // «سماء» options of «مظهر يومك» (relay/w1/0072-talal-sky-options.md): the picker in the settings and its keeping; the
 // «السماء» the default since add-on 0072-add220 §4, «الأصلي» loading nothing of the sky; each instrument at night and at 08:30 on a fixed clock; the still scene
@@ -152,7 +152,7 @@ test('«مظهر يومك» (add-on 0072-add220 §4, add223): «السماء» f
   await page.goto('/?lang=ar')
   await expect(page.locator('[data-testid=sky-full]')).toBeVisible({ timeout: 30_000 })
   await expect(page.locator('[data-testid=sky-top]')).toHaveCount(0)
-  await openSettings(page)
+  await openSettingsSettled(page)
   const group = page.locator('[data-testid=home-look-settings]')
   await expect(group.getByRole('heading', { name: T.section })).toBeVisible()
   const radios = group.locator('.v2-looks').getByRole('radio')
@@ -168,7 +168,7 @@ test('«مظهر يومك» (add-on 0072-add220 §4, add223): «السماء» f
   await expect(page.locator('[data-testid=sky-top]')).toBeVisible()
   await page.reload()
   await expect(page.locator('[data-testid=sky-top]')).toBeVisible({ timeout: 30_000 })
-  await openSettings(page)
+  await openSettingsSettled(page)
   await page.locator('[data-testid=home-look-original]').click()
   await page.keyboard.press('Escape')
   await expect(page.locator('[data-testid=sky-top]')).toHaveCount(0)
