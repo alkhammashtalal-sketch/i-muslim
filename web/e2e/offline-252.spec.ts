@@ -70,7 +70,8 @@ test('al-Fatiha in «علّمني الصلاة» plays the app\'s own file with 
   const files = () => page.evaluate(() => (window as unknown as { __audio: string[] }).__audio.filter((u) => /\/lessons\/fatiha\//.test(u)))
   await open(page, '/today/lesson/prayer?lang=ar&prayer=fajr&still=1')
   // forward to the first step with al-Fatiha's «استمع»
-  const listen = page.locator('#lsn-prayer .btn[aria-pressed]').first()
+  // al-Fatiha's own button by its name (the lesson's mode buttons are pressed buttons too)
+  const listen = page.locator('#lsn-prayer').getByRole('button', { name: 'استمع للفاتحة' })
   for (let i = 0; i < 40 && !(await listen.isVisible().catch(() => false)); i++) {
     const next = page.locator('#lsn-prayer [data-act="next"], #lsn-prayer .next, #lsn-prayer button:has-text("التالي")').first()
     await next.click()
@@ -78,7 +79,8 @@ test('al-Fatiha in «علّمني الصلاة» plays the app\'s own file with 
   }
   await expect(listen).toBeVisible()
   await listen.click()
-  await expect(listen).toHaveAttribute('aria-pressed', 'true')
+  // pressed, it is named «إيقاف مؤقت»
+  await expect(page.locator('#lsn-prayer').getByRole('button', { name: 'إيقاف مؤقت' })).toHaveAttribute('aria-pressed', 'true')
   await expect.poll(async () => (await files()).length, { timeout: 10000 }).toBeGreaterThan(0)
   expect((await files())[0]).toBe('/lessons/fatiha/abdulrahman-sudais-r1-001.mp3')
   expect(refused.filter((u) => /mp3quran/.test(u))).toEqual([])
