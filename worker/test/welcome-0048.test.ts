@@ -69,7 +69,7 @@ describe('the welcome page of add257', () => {
   const PROCESSED = process.env.PROCESSED_DIR ? path.resolve(process.env.PROCESSED_DIR) : path.join(ROOT, 'data/processed')
   it('the painting: welcome-B5, lossless (VP8L), 1320 × 2857, byte for byte the approved file; B4 out of the bundle', () => {
     const b5 = fs.readFileSync(path.join(ROOT, 'web/public/art/welcome-B5.webp'))
-    expect(createHash('sha256').update(b5).digest('hex')).toBe('a0717bf379f6c38b55ed4e1e75e60495bcff777777bc1d3f6192ccc7f9113435')
+    expect(createHash('sha256').update(b5).digest('hex')).toBe('0d4612a4eec76f2fe365d342d0d09cf75e880c6df365e5daba8b53ec7b48a1eb')
     expect(b5.subarray(12, 16).toString('latin1')).toBe('VP8L')
     const bits = b5.readUInt32LE(21)
     expect([(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1]).toEqual([1320, 2857])
@@ -95,6 +95,14 @@ describe('the welcome page of add257', () => {
     const r = JSON.parse(row!) as { text: string; sura_name: string }
     expect(r.text.split(' ').slice(-17).join(' ')).toBe(RING_AYAH.text)
     expect(r.sura_name).toBe(RING_AYAH.suraName)
+  })
+  // §2.4: the screen reader hears the reference, never the ayah's words (CLAUDE.md §11, pending Talal's answer to
+  // decision 379); the ayah's text stays in ring-ayah.ts, checked above, and is not in the page.
+  it('the screen reader\'s paragraph holds the reference only', () => {
+    const wl = fs.readFileSync(path.join(ROOT, 'web/src/v2/welcome/Welcome.tsx'), 'utf8')
+    expect(wl).not.toContain('RING_AYAH.text')
+    expect(wl).toMatch(/<p className="wl-sr" lang=\{lang\} data-testid="welcome-ayah-ref">\s*\{ref\}\s*<\/p>/)
+    expect(wl).toContain('decision 379')
   })
   it('the reference as the ayah panel writes it: «الرعد ١٧» in Arabic, the panel\'s title elsewhere', () => {
     expect(ringRef('ar', { ayahSheetTitle: '{name}: {a}' })).toBe('الرعد ١٧')
