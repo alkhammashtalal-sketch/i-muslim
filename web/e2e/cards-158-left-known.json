@@ -1,5 +1,5 @@
 {
- "measured": "27 November 2026 (F-reg2, regfinal3-1.3.1 on f8411d940), vite dev, e2e/v2-0072-cards-158.spec.ts",
+ "measured": "27 November 2026 (F-reg2, regfinal3-1.3.1 on f8411d940), vite dev, e2e/v2-0072-cards-158.spec.ts; the sections now held removed on 27 November 2026 (add-ons 0072-add258 and 0072-add259, cards258-1.3.1, vite dev); the six sets newly left out are not added here (they fail the spec, for the coordinator)",
  "why": "The sections the seven designs drawn from the art leave out at the least sizes since the rounds of add-ons 0072-add180 to 0072-add190 redrew them (each design's saying in three even lines about 1.5 larger, its cover a block of its own, «مسلم» at 44 by add199). A set a design cannot hold goes to the first of «المخطوطة», «الورق», «الهندسة» that holds it, with the line «لا يسع هذه المجموعة» (add162 §2, add172 §٤, decision 72). Exactly these, so a section newly left out, or one now held, shows in the spec.",
  "left": {
   "ayah ar tadhhib post": [
@@ -21,8 +21,7 @@
    "ayah"
   ],
   "ayah ar tashjir post": [
-   "ayah",
-   "saadi"
+   "ayah"
   ],
   "ayah ar tashjir story": [
    "ayah"
@@ -30,9 +29,6 @@
   "ayah ar tashjir square": [
    "ayah",
    "saadi"
-  ],
-  "ayah ar mamluk post": [
-   "ayah"
   ],
   "ayah ar mamluk square": [
    "ayah"
@@ -56,19 +52,16 @@
   ],
   "ayah ar iznik square": [
    "ayah",
-   "muyassar",
    "saadi"
   ],
   "ayah en tadhhib post": [
-   "ayah",
-   "saadi"
+   "ayah"
   ],
   "ayah en tadhhib story": [
    "ayah"
   ],
   "ayah en tadhhib square": [
-   "ayah",
-   "saadi"
+   "ayah"
   ],
   "ayah en goldleaf post": [
    "ayah"
@@ -80,22 +73,14 @@
    "ayah"
   ],
   "ayah en tashjir post": [
-   "ayah",
-   "saadi"
+   "ayah"
   ],
   "ayah en tashjir story": [
    "ayah"
   ],
   "ayah en tashjir square": [
    "ayah",
-   "muyassar",
    "saadi"
-  ],
-  "ayah en mamluk post": [
-   "ayah"
-  ],
-  "ayah en mamluk story": [
-   "ayah"
   ],
   "ayah en mamluk square": [
    "ayah",
@@ -113,8 +98,7 @@
    "saadi"
   ],
   "ayah en iznik post": [
-   "ayah",
-   "saadi"
+   "ayah"
   ],
   "ayah en iznik story": [
    "ayah"
@@ -131,8 +115,7 @@
    "ayah"
   ],
   "ayah hi tadhhib square": [
-   "ayah",
-   "saadi"
+   "ayah"
   ],
   "ayah hi goldleaf post": [
    "ayah"
@@ -144,8 +127,7 @@
    "ayah"
   ],
   "ayah hi tashjir post": [
-   "ayah",
-   "saadi"
+   "ayah"
   ],
   "ayah hi tashjir story": [
    "ayah"
@@ -153,12 +135,6 @@
   "ayah hi tashjir square": [
    "ayah",
    "saadi"
-  ],
-  "ayah hi mamluk post": [
-   "ayah"
-  ],
-  "ayah hi mamluk story": [
-   "ayah"
   ],
   "ayah hi mamluk square": [
    "ayah"
@@ -175,8 +151,7 @@
    "saadi"
   ],
   "ayah hi iznik post": [
-   "ayah",
-   "saadi"
+   "ayah"
   ],
   "ayah hi iznik story": [
    "ayah"
@@ -213,12 +188,6 @@
   "daily ar tashjir square": [
    "ayah"
   ],
-  "daily ar mamluk post": [
-   "ayah"
-  ],
-  "daily ar mamluk story": [
-   "ayah"
-  ],
   "daily ar mamluk square": [
    "ayah"
   ],
@@ -240,9 +209,7 @@
    "ayah"
   ],
   "daily ar iznik square": [
-   "ayah",
-   "muyassar",
-   "saadi"
+   "ayah"
   ],
   "daily en tadhhib post": [
    "ayah"
@@ -270,14 +237,7 @@
   ],
   "daily en tashjir square": [
    "ayah",
-   "muyassar",
    "saadi"
-  ],
-  "daily en mamluk post": [
-   "ayah"
-  ],
-  "daily en mamluk story": [
-   "ayah"
   ],
   "daily en mamluk square": [
    "ayah"
@@ -330,14 +290,7 @@
   ],
   "daily hi tashjir square": [
    "ayah",
-   "muyassar",
    "saadi"
-  ],
-  "daily hi mamluk post": [
-   "ayah"
-  ],
-  "daily hi mamluk story": [
-   "ayah"
   ],
   "daily hi mamluk square": [
    "ayah"
@@ -548,10 +501,6 @@
   "hadith hi kufic post": [
    "hadith"
   ],
-  "name ar tadhhib post": [
-   "evidence",
-   "heart"
-  ],
   "name ar tadhhib square": [
    "evidence",
    "heart"
@@ -561,10 +510,6 @@
    "heart"
   ],
   "name ar tashjir post": [
-   "evidence",
-   "heart"
-  ],
-  "name ar tashjir story": [
    "heart"
   ],
   "name ar tashjir square": [
@@ -574,13 +519,6 @@
    "katheer"
   ],
   "name ar mamluk square": [
-   "evidence",
-   "heart",
-   "tafsir",
-   "katheer"
-  ],
-  "name ar zellige post": [
-   "evidence",
    "heart"
   ],
   "name ar zellige square": [
@@ -590,11 +528,6 @@
    "katheer"
   ],
   "name ar iznik post": [
-   "evidence",
-   "heart"
-  ],
-  "name ar iznik story": [
-   "evidence",
    "heart"
   ],
   "name ar iznik square": [
@@ -603,25 +536,11 @@
    "tafsir",
    "katheer"
   ],
-  "name en tadhhib post": [
-   "evidence",
-   "heart",
-   "tafsir",
-   "katheer"
-  ],
-  "name en tadhhib story": [
+  "name en tadhhib square": [
    "evidence",
    "heart"
   ],
-  "name en tadhhib square": [
-   "evidence",
-   "heart",
-   "tafsir"
-  ],
   "name en goldleaf post": [
-   "evidence"
-  ],
-  "name en goldleaf story": [
    "evidence"
   ],
   "name en goldleaf square": [
@@ -630,12 +549,6 @@
    "katheer"
   ],
   "name en tashjir post": [
-   "evidence",
-   "heart",
-   "tafsir",
-   "katheer"
-  ],
-  "name en tashjir story": [
    "heart"
   ],
   "name en tashjir square": [
@@ -644,20 +557,11 @@
    "tafsir",
    "katheer"
   ],
-  "name en mamluk post": [
-   "evidence"
-  ],
   "name en mamluk square": [
-   "evidence",
-   "heart",
-   "tafsir",
-   "katheer"
-  ],
-  "name en zellige post": [
    "evidence",
    "heart"
   ],
-  "name en zellige story": [
+  "name en zellige post": [
    "evidence"
   ],
   "name en zellige square": [
@@ -668,11 +572,6 @@
    "katheer"
   ],
   "name en iznik post": [
-   "evidence",
-   "heart"
-  ],
-  "name en iznik story": [
-   "evidence",
    "heart"
   ],
   "name en iznik square": [
@@ -681,13 +580,6 @@
    "tafsir",
    "katheer"
   ],
-  "name hi tadhhib post": [
-   "evidence",
-   "heart"
-  ],
-  "name hi tadhhib story": [
-   "evidence"
-  ],
   "name hi tadhhib square": [
    "evidence",
    "heart"
@@ -695,20 +587,11 @@
   "name hi goldleaf post": [
    "evidence"
   ],
-  "name hi goldleaf story": [
-   "evidence"
-  ],
   "name hi goldleaf square": [
    "evidence",
    "heart"
   ],
   "name hi tashjir post": [
-   "evidence",
-   "heart",
-   "tafsir",
-   "katheer"
-  ],
-  "name hi tashjir story": [
    "heart"
   ],
   "name hi tashjir square": [
@@ -717,35 +600,20 @@
    "tafsir",
    "katheer"
   ],
-  "name hi mamluk post": [
-   "evidence"
-  ],
   "name hi mamluk square": [
-   "evidence",
-   "heart",
-   "tafsir",
-   "katheer"
-  ],
-  "name hi zellige post": [
    "evidence",
    "heart"
   ],
-  "name hi zellige story": [
+  "name hi zellige post": [
    "evidence"
   ],
   "name hi zellige square": [
-   "gloss",
    "evidence",
    "heart",
    "tafsir",
    "katheer"
   ],
   "name hi iznik post": [
-   "evidence",
-   "heart"
-  ],
-  "name hi iznik story": [
-   "evidence",
    "heart"
   ],
   "name hi iznik square": [
@@ -754,19 +622,10 @@
    "tafsir",
    "katheer"
   ],
-  "salaf ar tadhhib post": [
-   "saying"
-  ],
-  "salaf ar tadhhib story": [
-   "saying"
-  ],
   "salaf ar tadhhib square": [
    "saying"
   ],
   "salaf ar goldleaf square": [
-   "saying"
-  ],
-  "salaf ar tashjir post": [
    "saying"
   ],
   "salaf ar tashjir square": [
@@ -775,25 +634,10 @@
   "salaf ar mamluk square": [
    "saying"
   ],
-  "salaf ar zellige post": [
-   "saying"
-  ],
   "salaf ar zellige square": [
    "saying"
   ],
-  "salaf ar iznik post": [
-   "saying"
-  ],
-  "salaf ar iznik story": [
-   "saying"
-  ],
   "salaf ar iznik square": [
-   "saying"
-  ],
-  "salaf en tadhhib post": [
-   "saying"
-  ],
-  "salaf en tadhhib story": [
    "saying"
   ],
   "salaf en tadhhib square": [
@@ -805,19 +649,10 @@
   "salaf en tashjir post": [
    "saying"
   ],
-  "salaf en tashjir story": [
-   "saying"
-  ],
   "salaf en tashjir square": [
    "saying"
   ],
-  "salaf en mamluk post": [
-   "saying"
-  ],
   "salaf en mamluk square": [
-   "saying"
-  ],
-  "salaf en zellige post": [
    "saying"
   ],
   "salaf en zellige square": [
@@ -826,19 +661,10 @@
   "salaf en iznik post": [
    "saying"
   ],
-  "salaf en iznik story": [
-   "saying"
-  ],
   "salaf en iznik square": [
    "saying"
   ],
   "salaf en kufic square": [
-   "saying"
-  ],
-  "salaf hi tadhhib post": [
-   "saying"
-  ],
-  "salaf hi tadhhib story": [
    "saying"
   ],
   "salaf hi tadhhib square": [
@@ -850,28 +676,16 @@
   "salaf hi tashjir post": [
    "saying"
   ],
-  "salaf hi tashjir story": [
-   "saying"
-  ],
   "salaf hi tashjir square": [
    "saying"
   ],
-  "salaf hi mamluk post": [
-   "saying"
-  ],
   "salaf hi mamluk square": [
-   "saying"
-  ],
-  "salaf hi zellige post": [
    "saying"
   ],
   "salaf hi zellige square": [
    "saying"
   ],
   "salaf hi iznik post": [
-   "saying"
-  ],
-  "salaf hi iznik story": [
    "saying"
   ],
   "salaf hi iznik square": [
