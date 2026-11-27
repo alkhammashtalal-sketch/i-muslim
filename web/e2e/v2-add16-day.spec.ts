@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+import { expandCard } from './helpers/yourday-open'
 
 // Reply 0031-add16 §1: «آية وحديث اليوم». The ayah comes from data/daily-ayat.json (the Beautiful Names' Quran evidence
 // and the ayat beginning with «رَبَّنَا»), one a day: (the Riyadh day − the epoch day) mod N. Shown as on the board
@@ -11,6 +12,9 @@ import { expect, test, type Page } from '@playwright/test'
 // clamped (CLAUDE.md §3 rule 4): its card grows with it; checked for every ayah of the list at 390 and 360 px.
 // Previews only: BASE_URL=http://localhost:8831 npx playwright test v2-add16-day --project=mobile
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
+// The two cards as this spec reads them (article.dc-ayah-card, article.dc-hadith-card) are the expanded size's since
+// add-on 0072-add220 §3, the folded paper cards having their own specs (e2e/helpers/yourday-open.ts expandCard)
+test.beforeEach(({ page }) => expandCard(page, 'ayah', 'hadith'))
 
 type Entry = { id: string; sura: number; aya: number; ref: string; sources: string[] }
 const DAILY = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../data/daily-ayat.json'), 'utf8')) as { epoch: string; ayat: Entry[] }
@@ -30,6 +34,9 @@ const HADITH = '6337'
 async function stubToday(page: Page, lang: string, none = false) {
   const h = none ? null : await (await page.request.get(`/api/hadith/${HADITH}?lang=${lang}`)).json()
   await page.route('**/api/today*', (r) => r.fulfill({ json: { day: '2026-10-13', hadith: h } }))
+  // the build's day-hadith files come before /api/today (add-on 0072-add236 §2, web/src/v2/hadith/day-bundle.ts): left
+  // out, so the app asks the route stubbed here (as e2e/daily-short-0072-add177.spec.ts)
+  await page.route('**/hadith-day/**', (r) => r.fulfill({ status: 404, body: '' }))
 }
 
 /** The text the card draws for an ayah (add-on 0072-add167): the King Fahd Complex's Uthmanic text where the server
@@ -150,9 +157,13 @@ test.describe('the ayah of the day (reply 0031-add16 §1)', () => {
     const { card, hadith } = await open(page, 'ar', at('quran:2:255'))
     const text = await passageText(page, 'quran:2:255')
     const s = await shown(page)
-    // D1's whole text on the card, «وَمَا خَلْفَهُمْ» included (a line clamp once showed «خَلْفَهُ…»).
+    // The whole text on the card, «وَمَا خَلْفَهُمْ» included (a line clamp once showed «خَلْفَهُ…»): in the spelling the
+    // card draws, the Complex's Uthmanic text since add-on 0072-add167 («وَمَا خَلۡفَهُمۡۖ»), else D1's.
     expectWhole(s, text, '2:255 at 390')
-    expect(s.text).toContain('وَمَا خَلْفَهُمْ')
+    const words = text.split(' ')
+    const k = words.findIndex((w) => w.replace(/[^\u0621-\u064A]/g, '').startsWith('خلفهم'))
+    expect(k).toBeGreaterThan(0)
+    expect(s.text).toContain(`${words[k - 1]} ${words[k]}`)
     await expect(hadith.locator('.dc-hadith-text')).toBeVisible()
     await card.locator('a.dc-zone').first().click()
     await expect(page).toHaveURL(/\/quran\/2\/255(\?|$)/)
@@ -188,6 +199,13 @@ test.describe('the ayah of the day (reply 0031-add16 §1)', () => {
   })
 
   test('English: the titles, the reference and the two buttons in the reader’s language', async ({ page }) => {
+    // «Listen to the meaning» is the device voice's, shown where the device has a voice for the meaning's language
+    // (web/src/listen/Listen.tsx SpeakButton; without one, the line that says how to add it): an English voice here,
+    // as a phone has (the browser under test may list none)
+    await page.addInitScript(() => {
+      const voices = [{ name: 'Voice en-US', lang: 'en-US', voiceURI: 'v0', localService: true, default: true }]
+      Object.defineProperty(window.speechSynthesis, 'getVoices', { value: () => voices })
+    })
     const { card, hadith } = await open(page, 'en', at('quran:2:32'))
     await expect(card.locator('.dc-title')).toHaveText('Ayah of the day')
     await expect(hadith.locator('.dc-title')).toHaveText('Hadith of the day')

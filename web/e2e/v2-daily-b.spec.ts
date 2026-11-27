@@ -1,6 +1,6 @@
 import { openFolds } from './fold'
 import { expect, test, type Page } from '@playwright/test'
-import { namesRoute } from './names-stub'
+import { DATA, namesRoute } from './names-stub'
 
 // The daily tools of reply 0032 D-5, D-6, D-8, D-10 and D-11 (adhkar, tasbih, the Beautiful Names, the page view and
 // word meanings) on a preview of next. Never against the live link:
@@ -95,7 +95,9 @@ test('names: one page (add-on 0072-add1): the book’s words and sheets kept, th
   // The names routes from this branch's data where the server has none yet (e2e/names-stub.ts).
   await namesRoute(page)
   await page.goto('/today/names?lang=ar')
-  await expect(page.getByTestId('names-list').locator('li')).toHaveCount(96)
+  // the 99 names shown 1–99 since add-on 0072-add157 §1 (al-Hafiy and al-Muhsin as cards 97 and 98), as the daily data
+  await expect(page.getByTestId('names-list').locator('li')).toHaveCount(DATA.entries.length)
+  expect(DATA.entries.length).toBe(99)
   await page.getByTestId('why-not-famous').click()
   await expect(page.getByTestId('why-quote')).toContainText('والحديث المروي عنه تعيينها ضعيف')
   await expect(page.getByTestId('why-quote').locator('a')).toHaveAttribute('href', 'https://shamela.ws/book/8874/18')
