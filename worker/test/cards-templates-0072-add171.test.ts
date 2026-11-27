@@ -62,14 +62,15 @@ describe('the text cards of the designs drawn from the art: the cover grown (add
         expect(frames[0]).toEqual(t.body)
       })
 
-  it('the cartouche of «تذهيب» on the post: its side lobes where the cover has them, its edge moved, never scaled', () => {
+  it('the cartouche of «تذهيب» on the post: 240 rows let into its straight runs as on a story, its side lobes moved whole, its edge never scaled (add-on 0072-add259 §2.1)', () => {
     const t = T.textShape('tadhhib', 'post', 1080, 1440)!
-    // the cover's crop drawn at 1.2 from row 222 (./illuminated.ts ART): the left lobe's tip (crop 7, 817) at its place
-    const tip = t.window.find(([x, y]) => Math.abs(x - 7 * 1.2) < 0.01 && Math.abs(y - (817 - 222) * 1.2) < 0.01)
+    // the crop drawn at 1.2 from row 342 (the cover's 222, and 120 more: each frieze 120 rows less): the left lobe's tip
+    // (crop 7, 817) at its own x, lower than the crop's row by the rows let in over it, the same tip whole
+    const tip = t.window.find(([x, y]) => Math.abs(x - 7 * 1.2) < 0.01 && y > (817 - 342) * 1.2 + 1)
     expect(tip).toBeTruthy()
-    // the crest's tip (crop 455.5, 597.5) risen whole: the same x, above where the cover has it
+    // the crest's tip (crop 455.5, 597.5) risen whole: the same x, above where the crop has it
     const crest = t.window.find(([x]) => Math.abs(x - 455.5 * 1.2) < 0.01)!
-    expect(crest[1]).toBeLessThan((597.5 - 222) * 1.2)
+    expect(crest[1]).toBeLessThan((597.5 - 342) * 1.2)
     // every segment of the edge either the traced outline's (moved) or a straight upright run: no point scaled
     const runs = t.window.filter((p, i) => {
       const q = t.window[(i + 1) % t.window.length]
@@ -90,7 +91,7 @@ describe('the text cards of the designs drawn from the art: the cover grown (add
 // geometry and the lines. The lapis let into a story and the window's gold are quilted from the painting at its own
 // pixels (../../web/src/v2/cards/quilt.ts): their look is checked on the pixels by the e2e and the review's crops.
 describe('decision 75: the review\'s fixes', () => {
-  it('«تشجير»: the post\'s window ends over the gold pendant under it (the art\'s row 1516), its band 16 px clear; the snap\'s hides it whole; the tips as near the border as the side lobes', () => {
+  it('«تشجير»: the post\'s window comes down to the floral band, the pendant left out (add-on 0072-add259 §2.2; it ended over the pendant, decision 75 §4); the snap\'s hides it whole; the tips as near the border as the side lobes', () => {
     const top = { post: 360, story: 0, snap: 0, square: 324 } as const
     // the window's band: 28 px of gold and the lobes' 10 round the leaf's edge
     const band = 38
@@ -101,12 +102,13 @@ describe('decision 75: the review\'s fixes', () => {
       const bottom = Math.max(...ys) + band
       const pendant = 1516 - top[shape]
       const foot = 1776 - top[shape]
-      // clear of it by 16 px, or past its foot (the window over it whole), or the pendant off the card
-      expect(bottom <= pendant - 16 || bottom - band >= foot || pendant >= H, `${shape}: the band's foot ${bottom}, the pendant ${pendant}`).toBe(true)
+      // clear of it by 16 px, or past its foot (the window over it whole), or the pendant off the card; the post's
+      // window down to the floral band (its band's foot 74 px from the card's foot, as its top tip's from the top)
+      if (shape === 'post') expect(bottom).toBe(H - 74)
+      else expect(bottom <= pendant - 16 || bottom - band >= foot || pendant >= H, `${shape}: the band's foot ${bottom}, the pendant ${pendant}`).toBe(true)
       // the top tip's band 74 px from the card's top, as the side lobes' from its sides
       expect(Math.min(...ys) - band).toBe(74)
     }
-    expect(Math.max(...T.textShape('tashjir', 'post', 1080, 1440)!.window.map((p) => p[1])) + band).toBe(1156 - 16)
   })
 
   it('a source line never ends on its «✦», and a version never starts a line', () => {
