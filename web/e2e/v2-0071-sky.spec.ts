@@ -3,6 +3,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { TODAY } from '../src/v2/daily/strings-today'
 import { pinLook } from './helpers/look'
+import { numberLocale } from '../src/i18n/digits'
 
 // «الأصلي»'s home (its date card `.day-date`), the look this spec was written for: the default is «السماء في المحراب»
 // since add-on 0072-add255 §2 (e2e/helpers/look.ts)
@@ -385,8 +386,11 @@ for (const width of [320, 375, 390, 430])
         }
         // In the corners: the year's longest weekday and date (either form, as chosen) inside a gold-free box of their
         // side, clear of the shamsa, inside the card.
+        // the year's dates in the locale the card writes them in (DayCard.tsx: numberLocale with the Gregorian calendar;
+        // Urdu in its own digits, ۰۱۲۳…, since add-on 0072-add152 §1, so «۲۸ جنوری، ۲۰۲۶», never «28 جنوری، 2026»)
+        const locale = numberLocale(lang, { ca: 'gregory' })
         const bad = await page.evaluate(
-          ({ mode, lang }) => {
+          ({ mode, locale }) => {
             const card = document.querySelector('.day-date') as HTMLElement
             const c = card.getBoundingClientRect()
             const S = { x: c.left + (83 / 1200) * c.width, y: c.top + (75 / 865) * c.height, w: (1034 / 1200) * c.width, h: (711 / 865) * c.height }
@@ -399,7 +403,6 @@ for (const width of [320, 375, 390, 430])
                 const x0 = side === 'left' ? S.x + 0.017 * S.w : S.x + S.w - 0.017 * S.w - bw * S.w
                 return { l: x0 - 0.5, r: x0 + bw * S.w + 0.5, t: y1 - bh * S.h - 0.5, b: y1 + 0.5 }
               })
-            const locale = lang === 'ar' ? 'ar-u-ca-gregory-nu-arab' : `${lang}-u-ca-gregory`
             const f = (o: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat(locale, o)
             const weekdays = Array.from({ length: 7 }, (_, i) => f({ weekday: 'long' }).format(new Date(2026, 9, 22 + i, 12)))
             const dates = Array.from({ length: 12 }, (_, m) => f({ day: 'numeric', month: mode === 'short' ? 'short' : 'long', year: 'numeric' }).format(new Date(2026, m, 28, 12)))
@@ -427,7 +430,7 @@ for (const width of [320, 375, 390, 430])
             }
             return out
           },
-          { mode, lang },
+          { mode, locale },
         )
         expect(bad, label).toEqual([])
       }
