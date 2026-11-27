@@ -145,7 +145,7 @@ test('the way in: the starting path’s sheet; the settings only with «شرح �
   await page.goto('/?lang=ar&theme=light')
   await expect(page.locator('.dt-today')).toBeVisible()
   await expect(page.getByText('المسلم الجديد', { exact: false })).toHaveCount(0)
-  await page.locator('.home-tile.is-starter').click()
+  await page.getByTestId('home-starter').click() // «مسار البداية», its own card since add220 §3
   const entry = page.getByTestId('nm-entry')
   await expect(entry).toHaveText('المسلم الجديد: خطوات قصيرة وخطة لأول ٣٠ يومًا')
   await shot(page, 'ar-starter-sheet')
@@ -173,7 +173,7 @@ test('English: the index and the sheet’s line', async ({ page }) => {
   await noSideScroll(page)
   await shot(page, 'en-index', true)
   await page.goto('/?lang=en&theme=light')
-  await page.locator('.home-tile.is-starter').click()
+  await page.getByTestId('home-starter').click() // «مسار البداية», its own card since add220 §3
   await expect(page.getByTestId('nm-entry')).toHaveText('The new Muslim: short steps and a plan for the first 30 days')
 })
 

@@ -35,7 +35,9 @@ for (const lang of ['ar', 'en'] as const)
     await open(page, `/?lang=${lang}`)
     await expect(page.locator('.v2-home')).toBeVisible({ timeout: 15000 })
     await expect(page.locator('.banner-offline')).toBeVisible()
-    for (const id of ['qudsi', 'hadith']) {
+    // the day's hadith in a language other than Arabic comes with that language's content pack, not with the app
+    // (add-on 0072-add236 §2, hadith-day/<lang>.json): on a fresh install offline it is the qudsi card alone
+    for (const id of lang === 'ar' ? ['qudsi', 'hadith'] : ['qudsi']) {
       const head = page.locator(`.yd-frame[data-card="${id}"] > [data-yd-head]`)
       await head.scrollIntoViewIfNeeded()
       await expect(head, id).toBeVisible({ timeout: 15000 })
@@ -47,7 +49,9 @@ for (const lang of ['ar', 'en'] as const)
     }
     expect((await page.locator('.yd-frame[data-card="qudsi"] [data-testid="qudsi-text"]').innerText()).trim().length).toBeGreaterThan(20)
     await noAlert(page)
-    expect(refused.filter((u) => /qudsi|today|hadith/.test(u))).toEqual([])
+    // the qudsi and day-hadith routes are never asked (the widgets' refresh asks /api/adhkar/hadith network-first and
+    // takes the app's copy when refused: offline.ts networkFirst)
+    expect(refused.filter((u) => /\/api\/(qudsi|today|hadith\/)/.test(u))).toEqual([])
     expect((await asked(page)).filter((u) => /qudsi|today/.test(u))).toEqual([])
   })
 

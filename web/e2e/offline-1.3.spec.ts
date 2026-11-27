@@ -40,8 +40,9 @@ test('home «يومك»: the ayah, the name of the day from the app, the salaf, 
   await nativeApp(context, page, { lang: 'ar' })
   await open(page, '/?lang=ar')
   await expect(page.locator('.banner-offline')).toBeVisible()
-  await expect(page.locator('.dc-ayah-card')).toBeVisible()
-  await expect(page.getByTestId('name-day').first()).toBeVisible()
+  // «يومك»'s paper cards since add-on 0072-add220 §3: each card's header, folded
+  await expect(page.locator('.yd-frame[data-card="ayah"] > [data-yd-head]')).toBeVisible()
+  await expect(page.locator('.yd-frame[data-card="name"] > [data-yd-head]')).toBeVisible()
   await noAlert(page)
 })
 
@@ -53,11 +54,11 @@ test('home: the day’s hadith read once with a connection shows again with none
     net: (u) => (u.pathname === '/api/today' ? { body: JSON.stringify({ day, hadith: { ar: rowAs('5503') } }) } : null),
   })
   await open(page, '/?lang=ar')
-  await expect(page.locator('.dc-hadith-card')).toBeVisible()
+  await expect(page.locator('.yd-frame[data-card="hadith"] > [data-yd-head]')).toBeVisible()
   await page.waitForTimeout(1500)
   await offline()
   await open(page, '/?lang=ar')
-  await expect(page.locator('.dc-hadith-card')).toBeVisible()
+  await expect(page.locator('.yd-frame[data-card="hadith"] > [data-yd-head]')).toBeVisible()
 })
 
 test('the Quran: a sura, the ayah sheet with al-Muyassar, a mushaf page; the recitation’s calm line', async ({ context, page }) => {
