@@ -5,7 +5,15 @@ Used by `web/src/v2/cards/legible.ts` (`SAFE`), in card px on 1080 × 1920. Read
 The 9:16 card is two shapes, each with its own app's bands kept clear of every text (the number, the heading, the app's
 name, the source lines): «قصة إنستغرام» (`story`) and «سناب» (`snap`). The post (3:4) and the square have none.
 
-## «قصة إنستغرام»: 14% top, 35% bottom, 6% each side → 269, 672 and 65 px
+## «قصة إنستغرام»: 250 px top, 340 px bottom, 6% each side (65 px) (add-on 0072-add258, Talal 27 November 2026)
+
+- **Talal's decision (add-on 0072-add258 §1):** 14% / 35% / 6% are Meta's numbers for **Story ads**, where the ad's own
+  profile icon and button sit over the card. A person's own story has only Instagram's bands: about 250 px at the top
+  (the name, the close button) and the reply bar at the bottom; 340 px at the bottom leaves room for a sticker. With
+  the ads' numbers the bottom third of every story card stood empty and the text sat high. The record below of what
+  Meta publishes is kept as it was read.
+
+### Before add258: 14% top, 35% bottom, 6% each side → 269, 672 and 65 px
 
 - **What Meta publishes:** only the guidance for **ads** in Stories and Reels. Meta's ads guide, the Instagram Stories
   image ad, in its own words (read in Arabic, 11 November 2026): «احرص على ترك مساحة بنسبة 14% تقريبًا أعلى الأصل الخاص
@@ -40,6 +48,6 @@ name, the source lines): «قصة إنستغرام» (`story`) and «سناب» 
 
 - Before (stage one) the one story took the larger of the two on every side: 269 px top and 672 px bottom, so a story
   card for Snapchat lost 441 px of its height to Instagram's ads band.
-- Now «سناب» has 1440 px of height for its text, against 979 for «قصة إنستغرام»: fewer cards for the same set.
+- Now «سناب» has 1440 px of height for its text, against 1330 for «قصة إنستغرام» (979 before add-on 0072-add258).
 - The tests check every text of every design, kind and size against its own shape's bands
   (`worker/test/cards-legible-0072-add162.test.ts`, `worker/test/cards-legible-sizes-0072-add163.test.ts`).

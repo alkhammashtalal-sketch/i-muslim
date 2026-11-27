@@ -1719,7 +1719,10 @@ function chrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: number, 
     // 0072-add180 §١ 3, 0072-add199)
     const num = cornerOf(lang, o.corner, at, n)
     if (!cover) text(ctx, num, W / 2, d.headY, mf(num, 32), '#e8c97c', 'center', dir)
-    text(ctx, o.appName, W / 2, d.footY, mf(o.appName, SIGN_PX), '#d6c497', 'center', dir)
+    // on the Instagram story its ink whole over the bottom band (add-on 0072-add258 §4.2: Amiri's «مسلم» at 44 is taller
+    // than the 30 px the foot is set over the band, and its ink passed into it by 2 px)
+    const foot = d.shape === 'story' ? inkWithin(ctx, o.appName, mf(o.appName, SIGN_PX), dir, d.footY, 0, d.safe.bottom) : d.footY
+    text(ctx, o.appName, W / 2, foot, mf(o.appName, SIGN_PX), '#d6c497', 'center', dir)
     return
   }
   if (d.style === 'paper') {

@@ -144,15 +144,17 @@ export function inWell(b: { x0: number; x1: number; y0: number; y1: number }, w:
 /** The bands of a 9:16 card where each app draws its own buttons, names and reply bar, in card px on 1080 × 1920: no
  *  text of a card in them (add-on 0072-add163 §٤ الوضوح 2: two shapes, each its own app's numbers). The quotes, the
  *  pages and what each publishes: docs/CARDS_SAFE_ZONES.md.
- *  - «قصة إنستغرام»: Meta publishes no number for an ordinary (non-ad) story, only for ads in Stories and Reels: «leave
- *    roughly 14% of the top, 35% of the bottom and 6% on each side» → 269, 672 and 65 px. Kept, the safer, with that
- *    note (the bottom band is where an ordinary story's reply bar and buttons lie too).
+ *  - «قصة إنستغرام»: 250 px at the top and 340 px at the bottom, 6% on each side (65 px) (add-on 0072-add258 §1,
+ *    Talal 27 November). Meta's 14% / 35% / 6% (269, 672 and 65 px) are its numbers for ads in Stories, where the ad's
+ *    own profile icon and button lie over the card; a person's own story has only Instagram's bands: about 250 px at the
+ *    top (the name, the close button) and the reply bar at the bottom, and 340 px there leaves room for a sticker. With
+ *    the ads' numbers the bottom third of every story card stood empty and the text sat high.
  *  - «سناب»: Snap's own, «the top 150 px and the bottom 330 px» of a 1080 × 1920 Snap free of text and logos; no side
  *    number, so Meta's 6% (65 px) there. */
 export const SAFE = {
   post: { top: 0, bottom: 0, side: 0 },
   square: { top: 0, bottom: 0, side: 0 },
-  story: { top: Math.ceil(1920 * 0.14), bottom: Math.ceil(1920 * 0.35), side: Math.ceil(1080 * 0.06) },
+  story: { top: 250, bottom: 340, side: Math.ceil(1080 * 0.06) },
   snap: { top: 150, bottom: 330, side: Math.ceil(1080 * 0.06) },
 } as const
 /** Instagram's story bands (kept under this name for the stage-one callers). */

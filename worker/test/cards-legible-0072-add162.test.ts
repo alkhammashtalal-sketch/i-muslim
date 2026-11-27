@@ -7,7 +7,7 @@
 //     at the font size «عادي» here, «كبير» and «أكبر» in cards-legible-sizes-0072-add163.test.ts;
 //   - every text 4.5:1 at the least on every ground it can lie on (the art designs' covers and closing cards, on the
 //     art's own pixels, measured by web/e2e/v2-0072-cards-158.spec.ts, r3's method);
-//   - on a story no text in its app's bands (Instagram: Meta 14% / 35% / 6%; Snapchat: 150 / 330 px; legible.ts SAFE);
+//   - on a story no text in its app's bands (Instagram: 250 / 340 px and 6% at the sides, add-on 0072-add258; Snapchat: 150 / 330 px; legible.ts SAFE);
 //   - no two lines of one face nearer than its least line height (./styles/kit.ts Face.lh), and every ayah in the
 //     King Fahd Complex's Hafs face;
 //   - a choice of 45 cards is made as 3 posts, each its cover and closing card, nothing dropped; no section is left out
