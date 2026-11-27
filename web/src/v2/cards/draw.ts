@@ -452,7 +452,7 @@ type RowKind = 'head' | 'note' | 'label' | 'context' | 'lines' | 'chip' | 'ref' 
 /** `tag`: «١ من ٢» of a cut ayah, at the other end of its place's line (r3), in `tagFont`. `inkTop`, `inkBot` (the
  *  illuminated designs): how far the ink of its first line rises over its line box, and of its last line falls under it
  *  (the Hafs face's marks and the ornament of the ayah's number reach past a line of 1.5). */
-type Row = { kind: RowKind; lines: string[]; font: string; lh: number; dir: 'rtl' | 'ltr'; color: string; before: number; bar?: boolean; tag?: string; tagFont?: string; inkTop?: number; inkBot?: number }
+type Row = { kind: RowKind; lines: string[]; font: string; lh: number; dir: 'rtl' | 'ltr'; color: string; before: number; bar?: boolean; tag?: string; tagFont?: string; inkTop?: number; inkBot?: number; /** an ayah's lines drawn this far in from the box's reading side (rowsIll) */ dx?: number }
 
 /** The distance between the middles of a block's lines: `lh`, or more where two of its lines, aligned as drawn, would
  *  come nearer than `gap` of ink (add-on 0072-add158 §2.3); a height that keeps them apart is left as it is. */
@@ -580,7 +580,28 @@ function rowsIll(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s
     ctx.font = font
     const w = width - (extra.less ?? 0)
     const cling = !!extra.cling
-    const lines = extra.balance ? balancedWrap(ctx, text, w, cling) : wrapText(ctx, text, w, cling)
+    let lines = extra.balance ? balancedWrap(ctx, text, w, cling) : wrapText(ctx, text, w, cling)
+    // The ayah's ink inside the frame (the box lies 6 px inside it, for a letter's ink past its advance): where a line's
+    // marks reach further (20:33 «كَيْ نُسَبِّحَكَ» in «ورق الذهب»'s post, its first letter's ink 7 px right of the line's
+    // start, cards255), its lines are set in from the reading side by the excess and wrapped to the width left; centred,
+    // wrapped narrower. Every other ayah as it was.
+    let dx = 0
+    if (cling) {
+      const over = (ls: string[]) => {
+        ctx.direction = 'rtl'
+        ctx.textAlign = d.center ? 'center' : 'right'
+        return Math.ceil(Math.max(0, ...ls.map((l) => {
+          const m = ctx.measureText(l)
+          return d.center ? Math.max(m.actualBoundingBoxLeft, m.actualBoundingBoxRight) - (w / 2 + 6) : m.actualBoundingBoxRight - 6
+        })))
+      }
+      const o = over(lines)
+      if (o > 0) {
+        const w2 = w - (d.center ? 2 * o : o)
+        lines = extra.balance ? balancedWrap(ctx, text, w2, cling) : wrapText(ctx, text, w2, cling)
+        if (!d.center) dx = over(lines)
+      }
+    }
     delete extra.balance
     delete extra.less
     delete extra.cling
@@ -605,7 +626,7 @@ function rowsIll(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s
     const prev = rows[rows.length - 1]
     const room = prev ? before - (prev.inkBot ?? 0) - inkTop : 0
     const srcRow = kind !== 'lines' && kind !== 'meaning' && kind !== 'context'
-    rows.push({ kind, lines, font, lh, dir, color: srcRow ? d.ill!.srcInk : d.ill!.ink, before: prev && room < LINE_GAP + 2 ? before + LINE_GAP + 2 - room : before, ...extra, inkTop, inkBot })
+    rows.push({ kind, lines, font, lh, dir, color: srcRow ? d.ill!.srcInk : d.ill!.ink, before: prev && room < LINE_GAP + 2 ? before + LINE_GAP + 2 - room : before, ...extra, inkTop, inkBot, ...(dx ? { dx } : {}) })
   }
   // Every line at its role's least size or larger (add-on 0072-add162 §1, ./legible.ts): the body 45 px, the source
   // lines (source, place, grade, «النص بالعربية», the meaning and its translator) 34, the headings and labels 31.
@@ -1095,7 +1116,7 @@ export function ayahLinesOf(deck: Deck, shape: Shape, style: Style = 'manuscript
     if (p.kind !== 'body') return []
     const tone = toneOf(deck, p.section.tone)
     const rows = drawn ? sectionFit({ deck, shape, style, pages, opt }, p).rows : p.pieces.map((x, k) => rowsOf(ctx, deck, x, d, 1, p.section.heading, tone, k === 0))
-    return rows.flatMap((rs, k) => (p.pieces[k].block.kind === 'ayah' ? rs.filter((r) => r.kind === 'lines').map((r) => ({ font: r.font, lines: r.lines, lh: r.lh, align, x0: d.box.x0, x1: d.box.x1 }) as AyahLines) : []))
+    return rows.flatMap((rs, k) => (p.pieces[k].block.kind === 'ayah' ? rs.filter((r) => r.kind === 'lines').map((r) => ({ font: r.font, lines: r.lines, lh: r.lh, align, x0: d.box.x0, x1: d.box.x1 - (r.dx ?? 0) }) as AyahLines) : []))
   })
 }
 /** An ayah's lines on a card: their face, their text, the distance between their middles, how they are aligned and the
@@ -1958,7 +1979,7 @@ function drawRowsIll(ctx: CanvasRenderingContext2D, rows: Row[], y: number, d: S
         put(role, l, x0 + all, y + r.lh / 2, r.font, 'right', 'rtl')
         put('part', r.tag, x0, y + r.lh / 2, r.tagFont, 'left', 'rtl')
       } else {
-        const x = d.center ? (d.box.x0 + d.box.x1) / 2 : r.dir === 'rtl' ? d.box.x1 : d.box.x0
+        const x = d.center ? (d.box.x0 + d.box.x1) / 2 : r.dir === 'rtl' ? d.box.x1 - (r.dx ?? 0) : d.box.x0
         put(r.kind === 'lines' && /Cards Hafs|'QCF /.test(r.font) ? 'ayah' : role, l, x, y + r.lh / 2, r.font, d.center ? 'center' : r.dir === 'rtl' ? 'right' : 'left', r.dir)
       }
       y += r.lh
