@@ -108,7 +108,8 @@ test('«اختر تصميمك»: each small fan is its design’s own cover with
   await open(page, 'ar', '112/1')
   const group = page.getByTestId('cards-styles')
   await group.scrollIntoViewIfNeeded()
-  await expect(group.locator('img.cd-mini')).toHaveCount(20, { timeout: 90_000 })
+  // the twenty-two designs since add-ons 0072-add203/add204 («الأندلس», «المسجد النبوي»)
+  await expect(group.locator('img.cd-mini')).toHaveCount(22, { timeout: 90_000 })
   // the middle card is the design's cover (drawCover), and the two beside it the same picture
   for (const b of await group.getByRole('radio').all()) {
     await expect(b.locator('img.cd-mini')).toHaveAttribute('data-kind', 'cover')

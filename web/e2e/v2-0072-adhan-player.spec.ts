@@ -16,13 +16,20 @@ async function asIosApp(page: Page) {
     const w = window as unknown as Record<string, unknown>
     w.CapacitorCustomPlatform = { name: 'ios', plugins: {} }
     const answers: Record<string, Record<string, () => unknown>> = {
-      AlertSounds: { status: () => ({ ready: {} }), prepare: () => ({ ok: true }), channels: () => ({ ready: {} }) },
+      // the iPhone's own player since add-on 0072-add248 (adhan-player.ts playNative): each preview asked is kept
+      AlertSounds: {
+        status: () => ({ ready: {} }),
+        prepare: () => ({ ok: true }),
+        channels: () => ({ ready: {} }),
+        preview: (o?: unknown) => (((w.__previews as unknown[]) ??= []).push(o), { ok: true, seconds: 180 }),
+        stopPreview: () => ((w.__stops = ((w.__stops as number) ?? 0) + 1), {}),
+      },
       LocalNotifications: { checkPermissions: () => ({ display: 'granted' }), getPending: () => ({ notifications: [] }), cancel: () => ({}), schedule: () => ({ notifications: [] }), checkExactNotificationSetting: () => ({ exact_alarm: 'denied' }) },
       WidgetBridge: { read: () => ({ json: null }), write: () => ({}) },
     }
     w.Capacitor = {
       PluginHeaders: Object.entries(answers).map(([name, m]) => ({ name, methods: [...Object.keys(m).map((x) => ({ name: x, rtype: 'promise' })), { name: 'addListener', rtype: 'callback' }] })),
-      nativePromise: async (plugin: string, method: string) => answers[plugin]?.[method]?.() ?? {},
+      nativePromise: async (plugin: string, method: string, o?: unknown) => (answers[plugin]?.[method] as ((o?: unknown) => unknown) | undefined)?.(o) ?? {},
       nativeCallback: () => 'cb',
     }
     // Every audio element the page makes, to read what it plays.
@@ -37,11 +44,13 @@ async function asIosApp(page: Page) {
   }, RIYADH)
 }
 
-/** The adhan element: what it plays and whether it plays. */
+/** What the app's native player was last asked to play (a file the app carries, or our server's recording), and how
+ *  many times it was stopped. */
 const adhanAudio = (page: Page) =>
   page.evaluate(() => {
-    const a = ((window as unknown as { __audios: HTMLAudioElement[] }).__audios ?? []).find((x) => /\/sounds\//.test(x.src))
-    return a ? { src: new URL(a.src).pathname, paused: a.paused, time: a.currentTime } : null
+    const w = window as unknown as { __previews?: { name?: string; url?: string }[]; __stops?: number }
+    const p = (w.__previews ?? []).at(-1)
+    return p ? { src: p.name ?? new URL(p.url!, location.href).pathname, stops: w.__stops ?? 0, count: w.__previews!.length } : null
   })
 
 test('five prayers, each its own adhan from the server, play and stop on the tap, one at a time', async ({ page }) => {
@@ -66,19 +75,20 @@ test('five prayers, each its own adhan from the server, play and stop on the tap
   await asr.click()
   await expect(asr).toHaveAttribute('aria-pressed', 'true')
   await expect(asr).toHaveAttribute('aria-label', 'أوقف أذان العصر')
-  await expect.poll(async () => (await adhanAudio(page))?.time ?? 0, { timeout: 20_000 }).toBeGreaterThan(0.5)
-  expect((await adhanAudio(page))!.src).toBe('/sounds/adhan-full-asr.m4a')
+  // Asr's own recording (the full Doha adhan the app carries, or the server's file)
+  expect((await adhanAudio(page))!.src).toMatch(/asr/)
   if (SHOTS) await page.locator('section.dt-rows').screenshot({ path: `${SHOTS}/times-adhan-playing-ar.png` })
 
   // Fajr while Asr plays: Asr stops, Fajr (the repaired one) plays.
   await page.getByTestId('adhan-fajr').click()
   await expect(asr).toHaveAttribute('aria-pressed', 'false')
   await expect(page.getByTestId('adhan-fajr')).toHaveAttribute('aria-pressed', 'true')
-  await expect.poll(async () => (await adhanAudio(page))?.src).toBe('/sounds/adhan-full-fajr.m4a')
+  await expect.poll(async () => (await adhanAudio(page))?.src).toMatch(/fajr/)
   // The same tap again stops it.
+  const stops = (await adhanAudio(page))!.stops
   await page.getByTestId('adhan-fajr').click()
   await expect(page.getByTestId('adhan-fajr')).toHaveAttribute('aria-pressed', 'false')
-  await expect.poll(async () => (await adhanAudio(page))?.paused ?? true).toBe(true)
+  await expect.poll(async () => (await adhanAudio(page))?.stops ?? 0).toBeGreaterThan(stops)
 })
 
 for (const width of [320, 390])
