@@ -3,6 +3,7 @@ import path from 'node:path'
 import { expect, test, type Locator, type Page } from '@playwright/test'
 import { DATA, ENRICHED, PLACEHOLDER_MEANINGS, PLACEHOLDER_SALAF, shown } from './names-stub'
 import { namesRoute } from './names-stub'
+import { expandCard } from './helpers/yourday-open'
 
 // The luxury name card (add-on 0072-add11 §1): one design for the home («يومك») and the name's page.
 // - The header: the painting's sky and gold frame, the name in the shamsa, «هو الله» over the shamsa with «اسمٌ من أسمائه الحسنى كل يوم» under it, then «<n> من 99 · <Hijri>».
@@ -32,7 +33,11 @@ const SHOT_N = ENRICHED?.['5'] ? 5 : 2
 const DEVICES = { promax: { width: 440, height: 956 }, se: { width: 375, height: 667 } } as const
 
 async function setup(page: Page, o: { n: number; time?: string; enriched?: boolean; heart?: boolean; place?: boolean } = { n: 2 }) {
-  await namesRoute(page, { enriched: o.enriched ?? true, heart: o.heart ?? false })
+  // The card's sections as this spec reads them, with the old reading under «أثره في قلبك»: a card keeps it until its
+  // rewrite (add-on 0072-add157 §1.2, data/names-quoted.json) passes its checks, which then takes its place in «معنى
+  // الاسم». next sends the rewrite for the 99, so it is taken out here (names-stub.ts `quoted: false`); the rewrite is
+  // e2e/v2-0072-names-157.spec.ts's.
+  await namesRoute(page, { enriched: o.enriched ?? true, heart: o.heart ?? false, quoted: false })
   await page.addInitScript((place) => {
     localStorage.setItem('muslim.welcome.v1', '1')
     if (place) localStorage.setItem('muslim.place.v1', JSON.stringify(place))
@@ -42,6 +47,9 @@ async function setup(page: Page, o: { n: number; time?: string; enriched?: boole
 
 async function home(page: Page, lang: string, o: Parameters<typeof setup>[1]) {
   await setup(page, o)
+  // The whole card on the home is the expanded size's since add-on 0072-add220 §3 (folded, the large widget's pages;
+  // e2e/helpers/yourday-open.ts expandCard), the reader's choice in «ترتيب».
+  await expandCard(page, 'name')
   await page.goto(`/?lang=${lang}&theme=light`)
   const card = page.getByTestId('name-day')
   await expect(card).toHaveAttribute('data-n', String(o.n))
@@ -219,7 +227,8 @@ test.describe('the home: the card opens in place', () => {
     await expect(card).toHaveAttribute('data-open', 'true')
     expect(await sections(card)).toEqual(ORDER_2)
     await expect(card.locator('[data-sec="meaning"] .nc-quote')).toHaveCount(2)
-    await expect(card.locator('[data-sec="salaf"] .nc-sayer').nth(1)).toHaveText(`يُروى عن ${PLACEHOLDER_SALAF[1].by}`)
+    // «يُروى عن فلان، ولا يثبت» on a saying whose chain is not established (add-on 0072-add155 §4.2, salaf-model.ts)
+    await expect(card.locator('[data-sec="salaf"] .nc-sayer').nth(1)).toHaveText(`يُروى عن ${PLACEHOLDER_SALAF[1].by}، ولا يثبت`)
     await expect(page.locator(':focus')).toHaveText(/أثره في قلبك/)
     await expect(card.getByTestId('name-day-readings').locator('.nd-made-h')).toHaveText(HEADING)
     await expect(card.getByTestId('name-day-readings')).toContainText(shown(DATA.entries[1].readings.easy))
@@ -257,10 +266,23 @@ test.describe('the home: the card opens in place', () => {
     await expect(card.locator('[data-listen-slot="evidence"]')).toHaveAttribute('data-id', `hadith:${id}`)
   })
 
-  test('المعطي, no evidence and no dua that names it (add-ons 0072-add79 §2, 0072-add80 §2): its readings alone, behind «أكمل القراءة»', async ({ page }) => {
-    const card = await home(page, 'ar', { n: 93, enriched: false })
-    expect(await sections(card)).toEqual([])
-    await card.getByTestId('name-more').click()
+  // The home's card shows once its first text has loaded, the evidence or a dua (NameOfDay.tsx: «With nothing quoted
+  // … there is no card»), so a name with neither has no card on the home that day; its page holds its readings alone.
+  // (Written with add79 §2 «Playwright not run», 5c36a074c, against a home card the app never drew for it.)
+  test('المعطي, no evidence and no dua that names it (add-ons 0072-add79 §2, 0072-add80 §2): no home card that day, its readings alone on its page', async ({ page }) => {
+    await setup(page, { n: 93, enriched: false })
+    await expandCard(page, 'name')
+    const day = page.waitForResponse((r) => r.url().includes('/api/names/day'))
+    await page.goto('/?lang=ar&theme=light')
+    await expect(page.locator('.yd-frame').first()).toBeVisible()
+    // the name's data read, and still no card (nor its folded form)
+    expect(((await (await day).json()) as { entry: { n: number } }).entry.n).toBe(93)
+    await page.waitForTimeout(1500)
+    await expect(page.getByTestId('name-day')).toHaveCount(0)
+    await expect(page.locator('.yd-frame[data-card="name"] [data-testid="wc-name"]')).toHaveCount(0)
+    await page.goto('/today/name/93?lang=ar&theme=light')
+    const card = page.getByTestId('name-page').getByTestId('name-day')
+    await expect(card).toHaveAttribute('data-n', '93')
     expect(await sections(card)).toEqual(['heart'])
   })
 
