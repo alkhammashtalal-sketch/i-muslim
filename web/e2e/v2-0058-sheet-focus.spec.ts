@@ -29,7 +29,7 @@ test('the ayah sheet opened by a press: the focus on the sheet, no ring on «×�
 
 test('the settings sheet too: the focus on the sheet, no ring on «×»', async ({ page }) => {
   await page.goto('/?lang=ar')
-  await page.locator('header').getByRole('button', { name: 'الإعدادات' }).click()
+  await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
   const sheet = page.locator('dialog.sheet[open]')
   await expect(sheet).toBeVisible()
   await expect.poll(() => page.evaluate(() => document.activeElement?.tagName)).toBe('DIALOG')

@@ -147,7 +147,7 @@ test('prayer times, qibla, calendar, Ramadan, goals open with no connection', as
 test('settings with the adhan’s choices (the app’s own list of sounds), sources and «عن الترجمات»', async ({ context, page }) => {
   await nativeApp(context, page, { lang: 'en' })
   await open(page, '/?lang=en')
-  await page.getByRole('button', { name: 'Settings' }).first().click()
+  await page.getByRole('button', { name: 'Settings' }).filter({ visible: true }).first().click()
   const adhan = page.getByTestId('adhan-settings')
   await adhan.scrollIntoViewIfNeeded()
   await expect(adhan).toBeVisible()

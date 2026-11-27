@@ -142,7 +142,7 @@ for (const [w, h] of WIDTHS) for (const lang of w < IPAD ? ['ar'] : ['ar', 'en']
 
   if (lang === 'ar') test(`the sheets' gilded band at ${w}×${h}: the sheet's width, whole vine tiles`, async ({ page }) => {
     await open(page, w, h)
-    await page.locator('header').getByRole('button', { name: 'الإعدادات' }).click()
+    await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
     const sheet = page.locator('dialog.sheet[open]')
     const band = sheet.locator('.tashjir svg')
     await band.waitFor()

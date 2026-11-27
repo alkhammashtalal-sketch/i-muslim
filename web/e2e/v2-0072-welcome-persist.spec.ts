@@ -124,7 +124,7 @@ test.describe('«اللغة» in Settings', () => {
   test('the first row of Settings; changing the language there works, and the next launch\'s welcome is in it', async ({ page }) => {
     await page.goto('/?lang=ar')
     await page.getByTestId('welcome-start').click()
-    await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+    await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
     const dialog = page.getByRole('dialog')
     const row = dialog.getByTestId('settings-language')
     await expect(row).toBeVisible()

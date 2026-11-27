@@ -119,7 +119,7 @@ for (const p of PRAYERS)
   test(`${p}: Egypt is not offered, and none of its files is fetched`, async ({ page }) => {
     await asIosApp(page)
     await page.goto('/')
-    await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+    await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
     const sec = page.getByTestId('adhan-settings')
     await sec.getByTestId(`adhan-${p}`).click()
     const panel = sec.getByTestId(`adhan-${p}-panel`)
@@ -139,7 +139,7 @@ for (const z of MUEZZINS) {
       test(`${z} × ${p} (${mode}): the right file, its fingerprint, the notification`, async ({ page }) => {
         await asIosApp(page)
         await page.goto('/')
-        await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+        await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
         const sec = page.getByTestId('adhan-settings')
         await sec.getByTestId(`adhan-${p}`).click()
         const panel = sec.getByTestId(`adhan-${p}-panel`)

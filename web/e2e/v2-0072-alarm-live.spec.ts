@@ -79,7 +79,7 @@ const APPROVED = {
 
 async function settings(page: Page) {
   await page.goto('/')
-  await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+  await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
   return page.getByTestId('alarm-settings')
 }
 
@@ -140,7 +140,7 @@ test.describe('0072-add34 §ب6: «منبّه الفجر» in the app’s settin
   test('before iOS 26: no alarm in the settings (the Fajr bell stays what the phone has)', async ({ page }) => {
     await asIosApp(page, { alarmSupported: false })
     await page.goto('/')
-    await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+    await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
     await expect(page.getByTestId('alert-settings')).toBeVisible()
     await expect(page.getByTestId('alarm-settings')).toHaveCount(0)
   })

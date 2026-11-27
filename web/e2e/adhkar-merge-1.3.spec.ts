@@ -123,7 +123,7 @@ const lastSchedule = async (page: Page) => (await calls(page)).filter((c) => c.p
 test('settings: the calendar’s seasons off by default, on from one tap, a season off by its own switch', async ({ page }) => {
   await asIosApp(page)
   await page.goto('/?lang=ar')
-  await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+  await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
   const sec = page.getByTestId('alert-settings')
   await expect(sec).toBeVisible()
   const main = sec.getByTestId('alert-occasions')

@@ -174,7 +174,7 @@ test('c12: the approved answer stays (level, verified, the text from the server)
 
 test('c13: pinning per type in Settings, saved on the device; the pinned source comes first with a pin', async ({ page }) => {
   await ask(page)
-  await page.getByRole('button', { name: 'الإعدادات' }).click()
+  await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
   const settings = page.locator('dialog.sheet[open]')
   await expect(settings.getByRole('heading', { name: 'مصادر الإجابة' })).toBeVisible()
   await expect(settings.getByRole('heading', { name: 'القراءة' })).toBeVisible()
@@ -211,7 +211,7 @@ test('c14: choosing the same non-best source in two answers suggests pinning it 
 
 test('c15: the pin sheet is one list, rows of 56, saved at once without «حفظ», with the note under it', async ({ page }) => {
   await ask(page)
-  await page.getByRole('button', { name: 'الإعدادات' }).click()
+  await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
   await page.locator('dialog.sheet[open]').getByRole('button', { name: /تفسير الآيات/ }).click()
   const pin = page.locator('dialog.v2-sheet[open]')
   await expect(pin.getByRole('heading', { name: 'مصدر التفسير' })).toBeVisible()

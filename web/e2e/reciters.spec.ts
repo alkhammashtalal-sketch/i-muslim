@@ -77,7 +77,7 @@ test('the name in the ayah sheet, the answer card and the settings; English name
   await page.keyboard.press('Escape')
 
   await page.goto('/?lang=ar')
-  await page.locator('header').getByRole('button', { name: 'الإعدادات' }).click()
+  await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
   const settings = page.locator('dialog.sheet[open]')
   // A row with his photo and name that opens «القرّاء» (reply 0047 §1), no longer a select.
   await expect(settings.getByTestId('set-reciter')).toContainText(first.name.ar)

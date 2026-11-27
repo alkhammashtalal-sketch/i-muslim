@@ -56,7 +56,7 @@ async function withPrevious(page: Page, prev = 'en') {
 }
 async function openFromSettings(page: Page, query = '?lang=ar&theme=light') {
   await page.goto(`/${query}`)
-  await page.getByRole('button', { name: 'الإعدادات' }).click()
+  await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
   await page.locator('dialog[open] .v2-set-row', { hasText: 'اللغة' }).click()
   await expect(page).toHaveURL(/\/language/)
   await expect(page.getByRole('heading', { level: 1, name: AR.title })).toBeVisible()

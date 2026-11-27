@@ -369,7 +369,7 @@ test.describe('«أبلغ عن خطأ»', () => {
 test('the settings lead to the page, and back returns', async ({ page }) => {
   await stubStatus(page)
   await page.goto('/?lang=ar&theme=light')
-  await page.getByRole('button', { name: 'الإعدادات' }).click()
+  await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
   await page.locator('dialog[open]').getByRole('button', { name: ar.title }).click()
   await expect(page).toHaveURL(/\/sources/)
   await expect(page.getByRole('heading', { level: 1, name: ar.title })).toBeVisible()

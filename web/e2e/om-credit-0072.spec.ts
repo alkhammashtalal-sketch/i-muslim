@@ -107,7 +107,7 @@ test('D6 with the keyboard: the number takes the focus, Enter opens the card on 
 test('D7: one quiet line under the looks, Talal\'s words, the service\'s name linked; not on «الأصلي»', async ({ page }) => {
   await setup(page)
   await openSky(page)
-  await page.getByRole('button', { name: 'الإعدادات' }).click()
+  await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
   const line = page.locator('[data-testid=look-weather-source]')
   await expect(line).toHaveText('طقس مكانك من خدمة أوبن ميتيو، بموضع تقريبي')
   await expect(line.getByRole('link', { name: C.name })).toHaveAttribute('href', 'https://open-meteo.com/')

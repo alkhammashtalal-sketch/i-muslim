@@ -154,7 +154,7 @@ test('the way in: the starting path’s sheet; the settings only with «شرح �
   await expect(page.getByTestId('nm-index')).toBeVisible()
   // the settings: nothing until the reader turns «شرح مبسّط للجديد على الإسلام» on
   await page.goto('/?lang=ar&theme=light')
-  await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+  await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
   await expect(page.getByTestId('nm-entry-settings')).toHaveCount(0)
   await page.getByRole('switch', { name: 'شرح مبسّط للجديد على الإسلام' }).click()
   await expect(page.getByTestId('nm-entry-settings')).toBeVisible()

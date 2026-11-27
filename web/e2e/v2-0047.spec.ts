@@ -71,7 +71,7 @@ test.describe('§1 the reciters\' photos', () => {
 
   test('the settings: the reciter is a row with his photo, his name and an arrow, no select; it opens «القرّاء», and back returns', async ({ page }) => {
     await page.goto('/?lang=ar')
-    await page.locator('header').getByRole('button', { name: 'الإعدادات' }).click()
+    await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
     const settings = page.locator('dialog.sheet[open]')
     const row = settings.getByTestId('set-reciter')
     await expect(settings.locator('select')).toHaveCount(0)
@@ -88,14 +88,14 @@ test.describe('§1 the reciters\' photos', () => {
     await page.locator('.rd-reciter', { hasText: byRead(86).name.ar }).locator('.rd-reciter-pick').click()
     await page.locator('.rd-page .rd-head .rd-icon-btn').first().click()
     await expect(page).toHaveURL(/\/\?lang=ar$|\/$/)
-    await page.locator('header').getByRole('button', { name: 'الإعدادات' }).click()
+    await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
     await expect(page.locator('dialog.sheet[open]').getByTestId('set-reciter')).toContainText(byRead(86).name.ar)
     await expect(page.locator('dialog.sheet[open]').getByTestId('set-reciter').locator('.rd-avatar img')).toHaveCount(1)
   })
 
   test('English: the row and the reciters page in English, the photos the same', async ({ page }) => {
     await page.goto('/?lang=en')
-    await page.locator('header').getByRole('button', { name: 'Settings' }).click()
+    await page.getByRole('button', { name: 'Settings' }).filter({ visible: true }).first().click()
     const row = page.locator('dialog.sheet[open]').getByTestId('set-reciter')
     await expect(row).toContainText(byRead(54).name.en!)
     await expect(row.locator('.rd-avatar img')).toHaveCount(1)

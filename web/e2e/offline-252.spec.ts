@@ -10,8 +10,6 @@ import { DIST, nativeApp } from './helpers/native-offline'
 //   al-Fatiha's recitation in «علّمني الصلاة» played from the app's file (lessons/fatiha); the adhan's preview in the
 //   settings («استمع») from the app's own sounds. Nothing asked of the network on any of them.
 //   cd web && npm run build:native && BASE_URL=http://127.0.0.1:<port> npx playwright test e2e/offline-252.spec.ts --project=mobile
-// Not yet run: written for the add252 regression, which was stopped for add255/add256 before it reached this spec.
-test.fixme(true, 'written in the add252 regression and not yet run (stopped for add255/add256); runs in the next full regression')
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.skip(!fs.existsSync(path.join(DIST, 'offline/manifest.json')), 'the native build (npm run build:native) first')
 test.skip(({ isMobile }) => !isMobile, 'the phone app: mobile project only')
@@ -79,7 +77,7 @@ test('al-Fatiha in «علّمني الصلاة» plays the app\'s own file with 
 test('the adhan\'s preview («استمع») in the settings: the app\'s own sound, nothing from the network', async ({ context, page }) => {
   const { refused } = await nativeApp(context, page, { lang: 'ar' })
   await open(page, '/?lang=ar')
-  await page.locator('header .v2-actions button[aria-haspopup="dialog"]').last().click()
+  await page.locator('[data-testid=mihrab-settings], header .v2-actions button[aria-haspopup="dialog"]').filter({ visible: true }).last().click()
   const adhan = page.getByTestId('adhan-settings')
   await adhan.scrollIntoViewIfNeeded()
   await expect(adhan).toBeVisible()
