@@ -1,7 +1,8 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
-import { SKY_TEXT } from '../src/v2/home/sky/strings'
+import { SKY_TEXT, lookName } from '../src/v2/home/sky/strings'
+import { HOME_LOOKS } from '../src/v2/home/sky/look'
 import RAIN from '../../data/sky-rain.json' with { type: 'json' }
 import { qiblaBearing } from '../src/daily/qibla'
 import { openSettings as openSettingsSettled } from './helpers/look'
@@ -147,18 +148,22 @@ async function markContrast(page: Page, sel: string) {
   return Math.round(worst * 100) / 100
 }
 
-test('«مظهر يومك» (add-on 0072-add220 §4, add223): «السماء» first and chosen by default; an instrument shows its sky and is kept; «الأصلي» takes the sky away and is kept', async ({ page }) => {
+// Since add-on 0072-add255 §2 the default is «السماء في المحراب» (`mihrab`), first of the fourteen looks (web/src/v2/home/sky/
+// look.ts HOME_LOOKS: the seven of add255, then the seven of add220 §4 and add223 as they were); «السماء» is one of them.
+test('«مظهر يومك» (add-on 0072-add220 §4, add223, add255 §2): «السماء في المحراب» first and chosen by default; an instrument shows its sky and is kept; «الأصلي» takes the sky away and is kept', async ({ page }) => {
   await setup(page, null, '2026-11-03T04:00:00+03:00')
   await page.goto('/?lang=ar')
-  await expect(page.locator('[data-testid=sky-full]')).toBeVisible({ timeout: 30_000 })
+  await expect(page.getByTestId('mihrab-settings')).toBeVisible({ timeout: 30_000 })
+  await expect(page.locator('[data-testid=sky-full]')).toHaveCount(0)
   await expect(page.locator('[data-testid=sky-top]')).toHaveCount(0)
   await openSettingsSettled(page)
   const group = page.locator('[data-testid=home-look-settings]')
   await expect(group.getByRole('heading', { name: T.section })).toBeVisible()
   const radios = group.locator('.v2-looks').getByRole('radio')
-  await expect(radios).toHaveCount(6)
-  await expect(radios.nth(0)).toHaveAccessibleName(new RegExp(T.names.sky))
-  await expect(group.locator('[data-testid=home-look-sky]')).toHaveAttribute('aria-checked', 'true')
+  await expect(radios).toHaveCount(HOME_LOOKS.length)
+  await expect(radios.nth(0)).toHaveAccessibleName(new RegExp(lookName('ar', 'mihrab')))
+  await expect(group.locator('[data-testid=home-look-mihrab]')).toHaveAttribute('aria-checked', 'true')
+  await expect(group.locator('[data-testid=home-look-sky]')).toHaveAttribute('aria-checked', 'false')
   for (const id of ['sky', 'original', 'drawn', ...LOOKS]) await expect(group.locator(`[data-testid=home-look-${id}] img`)).toHaveAttribute('src', `/sky/thumb-${id}.webp`)
   if (SHOTS) await group.screenshot({ path: path.join(SHOTS, 'settings-picker.png') })
   await group.locator('[data-testid=home-look-maghribi]').click()
@@ -173,7 +178,7 @@ test('«مظهر يومك» (add-on 0072-add220 §4, add223): «السماء» f
   await page.keyboard.press('Escape')
   await expect(page.locator('[data-testid=sky-top]')).toHaveCount(0)
   await expect(page.locator('[data-testid=sky-full]')).toHaveCount(0)
-  // «الأصلي» chosen is kept now (it is no longer the default); the default «السماء» is not written
+  // «الأصلي» chosen is kept now (it is no longer the default); the default is never written
   expect(JSON.parse((await page.evaluate(() => localStorage.getItem('imuslim.settings.v1')))!).look).toBe('original')
 })
 
@@ -302,6 +307,17 @@ test('the map: a double tap zooms, more names, «رجوع إلى البوصلة�
   expect(await num.textContent()).toBe('\u2212١٫٤٤')
   expect(await num.evaluate((e) => getComputedStyle(e).direction)).toBe('ltr')
   if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'whole-sky-star-card.png'), animations: 'disabled' })
+  // measured once the card has settled: held to the screen's foot, it grows upward as its lower parts come in (the
+  // heritage fold, «المصادر والشكر»); measured while it grew, the title's box lay 40 px under the title, on the first
+  // row's «الاسم العربي» (1.53 against #5d4f3a, F-reg2), where the settled title reads #1b3466 on the card's ivory
+  await expect
+    .poll(async () => {
+      const a = await sc.boundingBox()
+      await page.waitForTimeout(200)
+      const b = await sc.boundingBox()
+      return !!a && !!b && a.y === b.y && a.height === b.height
+    })
+    .toBe(true)
   const r = await textContrast(page, '[data-testid=sky-card-star] h3, [data-testid=sky-card-star] dt, [data-testid=sky-card-star] dd', false)
   for (const t of r) expect(t.strict, `star card «${t.text}»`).toBeGreaterThanOrEqual(4.5)
   await sc.getByRole('button', { name: T.close }).click()

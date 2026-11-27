@@ -10,6 +10,11 @@ const PAGES = ['/?lang=ar', '/?lang=en', '/today?lang=ar', '/today/qibla?lang=ar
 async function captureAll(browser: Browser, baseURL: string, colorScheme: 'light' | 'dark') {
   const ctx = await browser.newContext({ baseURL, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, colorScheme, reducedMotion: 'reduce', serviceWorkers: 'block' })
   await ctx.addInitScript((p) => localStorage.setItem('muslim.place.v1', JSON.stringify(p)), RIYADH)
+  // Nothing from another origin: the default look («السماء في المحراب», add-on 0072-add255 §2) draws its sky by the
+  // place's weather (Open-Meteo, web/src/v2/home/sky/weather.ts), asked live; answered at one moment for the day
+  // captures and at another for the night ones, the home's sky differed (175,429 pixels up to 74 of 255) whatever the
+  // phone's setting. Refused here, both captures draw the same clear sky.
+  await ctx.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   // A returning reader: the welcome page (0048-add2) is the first run's only.
   await ctx.addInitScript(() => localStorage.setItem('muslim.welcome.v1', '1'))
   const shots: { theme: string | null; png: Buffer }[] = []
