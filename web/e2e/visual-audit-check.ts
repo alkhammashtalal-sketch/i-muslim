@@ -130,7 +130,9 @@ export function geometry(lang: string): string[] {
       if (!ownText(t) || t.closest('svg') || t.closest('.sr-only') || t.closest('.dc-hadith-text, .hd-ex.is-cut')) continue
       const tcs = getComputedStyle(t)
       if (tcs.display.startsWith('inline') && tcs.display !== 'inline-block') continue
-      if (/auto|scroll/.test(tcs.overflowX) || th.clientWidth < 1) continue
+      // a box that scrolls; a text kept for screen readers alone (a 1 px clipped box, as the mihrab's cards keep their
+      // titles); a text not drawn (font-size 0: an icon button's label, whose hit area may run past its box, add252 §3.3)
+      if (/auto|scroll/.test(tcs.overflowX) || th.clientWidth <= 1 || parseFloat(tcs.fontSize) === 0) continue
       if (th.scrollWidth > th.clientWidth + 1) {
         out.push(`text-overflow ${th.scrollWidth}>${th.clientWidth} ${A.label(t)} in ${L}`)
         break

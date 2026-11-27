@@ -709,8 +709,11 @@
 }
 .mh-ask textarea::placeholder {
   color: #6b5636;
-  white-space: nowrap;
-  text-overflow: clip;
+}
+/* the text-in-frame rule (add255 §5): a suggestion longer than the frame wraps in it, never clipped (English at
+ * 320 px, v2-0070-fit); the box holds the longest suggestion whole (AskCard.tsx fit) */
+.mh-ask textarea:placeholder-shown {
+  max-height: 260px;
 }
 .mh-ask .ask-foot {
   display: contents;
