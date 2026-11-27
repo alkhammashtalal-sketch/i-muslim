@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Locator, type Page } from '@playwright/test'
 import { ENRICHED, namesRoute } from './names-stub'
+import { expandCard } from './helpers/yourday-open'
 
 // Add-on 0072-add16: the luxury name card shows what the server now sends for batch 1 (data/names-enriched.json, served
 // while NAMES_ENRICHED is on; here through e2e/names-stub.ts with NAMES_ENRICHED_FILE set to that file):
@@ -22,8 +23,11 @@ const SHOTS = process.env.SHOTS_DIR ?? path.resolve(import.meta.dirname, '../../
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 const at = (n: number, hhmm = '10:00') => new Date(Date.parse(`2026-10-22T${hhmm}:00+03:00`) + (n - 1) * 86_400_000)
 
+// The batch's fields as this spec reads them, with no rewritten readings in «معنى الاسم» after them (add-on 0072-add157
+// §1.2, next sends them for the 99; names-stub.ts `quoted: false`, the rewrite e2e/v2-0072-names-157's), and with the
+// switch off (`enriched: false`) none of the batch's fields: next has NAMES_ENRICHED on now (names-stub.ts `plain`).
 async function setup(page: Page, n: number, o: { time?: string; enriched?: boolean } = {}) {
-  await namesRoute(page, { enriched: o.enriched ?? true })
+  await namesRoute(page, { enriched: o.enriched ?? true, quoted: false, plain: o.enriched === false })
   await page.addInitScript((place) => {
     localStorage.setItem('muslim.welcome.v1', '1')
     localStorage.setItem('muslim.place.v1', JSON.stringify(place))
@@ -93,6 +97,8 @@ test.describe('the fields present (the reviewed batch)', () => {
 
   test('الأول on its day at home: the hadith is the first meaning shown before «أكمل القراءة»', async ({ page }) => {
     await setup(page, 15)
+    // the whole card on the home is the expanded size's since add-on 0072-add220 §3 (helpers/yourday-open.ts)
+    await expandCard(page, 'name')
     await page.goto('/?lang=ar&theme=light')
     const card = page.getByTestId('name-day')
     await expect(card).toHaveAttribute('data-n', '15')
@@ -153,7 +159,7 @@ test.describe('the fields present (the reviewed batch)', () => {
   })
 })
 
-test('the fields absent (NAMES_ENRICHED off, as on next): no hadith on the meaning, no origin, no meaning section; the rest as before', async ({ page }) => {
+test('the fields absent (NAMES_ENRICHED off): no hadith on the meaning, no origin, no meaning section; the rest as before', async ({ page }) => {
   for (const n of [15, 5, 4]) {
     const card = await namePage(page, n, 'ar', { enriched: false })
     await expect(card.locator('[data-part="meaning-hadith"]')).toHaveCount(0)

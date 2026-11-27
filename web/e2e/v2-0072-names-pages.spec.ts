@@ -78,8 +78,11 @@ async function home(page: Page, lang: string, n: number) {
   return card
 }
 
+/** The name's page with its old reading under its heading, as a card keeps it until its rewrite (add-on 0072-add157
+ *  §1.2) passes its checks: next sends the rewrite for the 99, taken out here (names-stub.ts `quoted: false`); the
+ *  rewrite is e2e/v2-0072-names-157.spec.ts's. */
 async function namePage(page: Page, lang: string, n: number) {
-  await namesRoute(page)
+  await namesRoute(page, { quoted: false })
   await page.clock.setFixedTime(dayOf(n))
   await page.goto(`/today/name/${n}?lang=${lang}&theme=light`)
   const p = page.getByTestId('name-page')
