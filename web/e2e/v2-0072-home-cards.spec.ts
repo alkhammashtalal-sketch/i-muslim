@@ -219,7 +219,9 @@ for (const [lang, width] of COMBOS) {
       // the tiles in Talal's order since add-on 0072-add254 (its own spec, e2e/tiles-order-0072-add254.spec.ts): the
       // shortcuts' line is compared without them; every other line as the reference build had it
       const noTiles = (l: string) => (/sc-shortcuts\[shortcuts\]/.test(l) ? l.replace(/\].*$/, ']') : l)
-      expect(now.filter((s) => !added.includes(s)).map(noTiles)).toEqual(ref.sections[`${lang}-${width}`].map(RENAMED).map(noTiles))
+      // and «الحديث القدسي لليوم» (add-on 0072-add218, after the reference build) after «هو الله»
+      const later = (l: string) => /\[qudsi-compact\]/.test(l)
+      expect(now.filter((s) => !added.includes(s) && !later(s)).map(noTiles)).toEqual(ref.sections[`${lang}-${width}`].map(RENAMED).map(noTiles))
       // «+ أضف كرتًا» after the fixed sections, before the foot line
       const at = (re: RegExp) => now.findIndex((s) => re.test(s))
       expect(at(/\[yd-add\]/)).toBeGreaterThan(at(/home-sections/))
