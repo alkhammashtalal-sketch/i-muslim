@@ -12,7 +12,8 @@
 //     where a story is taller than the art, rows of its own lapis let in beside the window's straight runs, quilted
 //     with no seam or mirror, ./quilt.ts), or the cover's own code;
 //   - its border in the cover's colours and at its stroke weights.
-// The text keeps 6% of the card's width (65 px) from the window's edge on every side (§٣); on a story the window grows
+// The text keeps 4% of the card's width (44 px) from the window's edge on every side (§٣; 6%, 65 px, until add-on
+// 0072-add259 §1.1, Talal 27 November); on a story the window grows
 // taller, the band and the corners keep their size, and no text lies in the app's bands (decision 19). A window holds
 // less than the panel did: a set it does not hold is drawn in «المخطوطة» with the builder's line (decision 72).
 import { isStory, type Shape } from './model'
@@ -23,8 +24,9 @@ import { quiltLeaf, quiltRows } from './quilt'
 
 export type P = [number, number]
 
-/** The text's least distance from a window's edge: 6% of the card's width (add-on 0072-add171 §٣). */
-export const TEXT_MARGIN = Math.ceil(0.06 * 1080)
+/** The text's least distance from a window's edge: 4% of the card's width, 44 px (add-on 0072-add171 §٣ as Talal
+ *  changed it in add-on 0072-add259 §1.1: it was 6%, 65 px). */
+export const TEXT_MARGIN = Math.ceil(0.04 * 1080)
 /** The rectangles are placed 3 px further in: a letter's ink may pass its line box by 2 px (draw.ts `across`). */
 const M = TEXT_MARGIN + 3
 
@@ -348,6 +350,9 @@ type Cartouche = {
   crestX: number
   slotW: number
 }
+/** The rows of the crop let into a post's cartouche, in its straight runs as on a story, its crop's top moved down by
+ *  half as many: each frieze, the top and the bottom, shows that many rows less (add-on 0072-add259 §2.1). */
+const POST_GROW: Partial<Record<'tadhhib' | 'goldleaf', number>> = { tadhhib: 240 }
 const PEARL = { brown: '#6b4a2a', white: '#ddd6ca', slate: '#5b6078', b: 1.5, w: 6, k: 2.5 }
 
 const CARTOUCHES: Record<'tadhhib' | 'goldleaf', Cartouche> = {
@@ -399,13 +404,15 @@ function cartoucheShape(style: 'tadhhib' | 'goldleaf', shape: Shape, W: number, 
   const a = CARTOUCHES[style]
   const s = a.scale
   const c = a.shapes[shape]
-  const top = c.top
+  // a post: rows let into the cartouche's straight runs as a story's are (POST_GROW), each frieze cropped by half of them
+  const grow = shape === 'post' ? (POST_GROW[style] ?? 0) : 0
+  const top = c.top + grow / 2
   const band = bandOf(shape, H)
   const y = (r: number) => (r - top) * s
   const ys = a.outline.map((p) => p[1])
   const [tipTop, tipBot] = [Math.min(...ys), Math.max(...ys)]
   // how much taller the card is than the crop from `top` down (rows let in at the two rows of the field)
-  const extra = 2 * Math.round(Math.max(0, H / s - (a.height - top)) / 2)
+  const extra = 2 * Math.round(Math.max(0, H / s - (a.height - top)) / 2) + grow
   // the window: its top crest `lapis` under the field's top fillet (or the card's top), its bottom crest as far over
   // the bottom one, and on a story no lower than its foot needs (the app's name over the app's band)
   const T = Math.max(y(a.field[0]), 0) + c.lapis
@@ -599,7 +606,8 @@ function tashjirShape(shape: Shape, W: number, H: number): TextShape {
   if (shape === 'story') yb = Math.min(yb, band.bottom + 210)
   // the pendant whole under the window (the post)
   const pendant = PENDANT.top - top
-  if (yb + S.band + S.d + PENDANT.gap > pendant && yb < PENDANT.foot - top) yb = pendant - S.band - S.d - PENDANT.gap
+  // (not on the post: there the window comes down to the floral band, the pendant left out, add-on 0072-add259 §2.2)
+  if (shape !== 'post' && yb + S.band + S.d + PENDANT.gap > pendant && yb < PENDANT.foot - top) yb = pendant - S.band - S.d - PENDANT.gap
   if (yb - yt < 2 * S.b) {
     const m = (yt + yb) / 2
     yt = m - S.b
@@ -887,7 +895,9 @@ function zelligeShape(shape: Shape, W: number, H: number): TextShape {
   const kk = shape === 'square' ? 0.8 : 1
   // the dado at its height, the lattice over it (add-on 0072-add171 §٢); the cover's epigraphic band is the cover's: the
   // card's number and «مسلم» are written in the arch, which comes down to the dado's rule
-  const DADO = H - 234
+  // a post's dado 150 px high, the arch longer by as much (add-on 0072-add259 §2.3: it was 234, as the other sizes'
+  // still are); the lattice and the dado's tiles keep their sizes
+  const DADO = H - (shape === 'post' ? 150 : 234)
   const ARCH_BOT = DADO - 56
   // the widest arch whose spandrel frame (its two relief rules 30 px round the spandrels, as the cover's) meets the
   // card's moulding, the spandrels 16 px beside the ring (40 over it, as the cover's), the frame's top under the frieze;

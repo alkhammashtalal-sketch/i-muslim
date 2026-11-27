@@ -23,11 +23,11 @@ const rectOf = (s: { cx: number; y0: number; y1: number; w: number }) => ({ x0: 
 describe('the text cards of the designs drawn from the art: the cover grown (add-on 0072-add171)', () => {
   for (const style of ART)
     for (const shape of ['post', 'story', 'snap', 'square'] as const)
-      it(`«${style}» ${shape}: every text frame inside the window, 65 px from its edge; a body of a few lines`, () => {
+      it(`«${style}» ${shape}: every text frame inside the window, 44 px from its edge (4%, add-on 0072-add259 §1.1); a body of a few lines`, () => {
         const { w: W, h: H } = model.SIZES[shape]
         const t = T.textShape(style, shape, W, H)!
         expect(t).toBeTruthy()
-        expect(T.TEXT_MARGIN).toBe(65)
+        expect(T.TEXT_MARGIN).toBe(44)
         // the window on the card
         for (const [x, y] of t.window) {
           expect(x).toBeGreaterThanOrEqual(-1)

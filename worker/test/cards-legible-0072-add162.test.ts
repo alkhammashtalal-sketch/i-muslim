@@ -101,7 +101,7 @@ describe('nothing left out (add-ons 0072-add162 §2, 0072-add163 §٤)', () => {
     expect(sets).toBe(120)
     expect(left).toEqual([])
     // the six whose text cards are their cover's shape grown (add-on 0072-add171, decision 72): each holds what its window
-    // holds at 65 px from its edge, a set it does not drawn in «المخطوطة» with the builder's line; their counts as decision
+    // holds at 44 px from its edge (65 before add-on 0072-add259), a set it does not drawn in «المخطوطة» with the builder's line; their counts as decision
     // 72 records them, so that no change holds fewer (the long takhrij of 10108 in every shape, and the squares); «تشجير»
     // 29 (was 30): decision 75 §4 gave it room (its window's tips as near the border as its side lobes, its post's foot
     // over the pendant), and decision 81 takes three back, where its cards could end well only with the isnad alone

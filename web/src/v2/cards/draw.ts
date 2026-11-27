@@ -218,10 +218,13 @@ export function spec(style: Style, shape: Shape, opt: CardOpts = DEFAULT_OPTS): 
     const ill = text ?? illShape(style, shape, W, H)
     const z = illSizes(style)
     const kq = square ? 0.92 : 1
+    // the texts of the six windows at 46 (add-on 0072-add259 §1.2: they were 50; over the body's least, 45), the user's
+    // larger sizes from it; «كوفي»'s page, no window, as it was
+    const tq = text ? 46 : 50
     return {
       // The lines 6 px inside the frame: a letter's ink may pass its advance by a few pixels.
       style, W, H, box: { ...ill.body, x0: ill.body.x0 + 6, x1: ill.body.x1 - 6 }, center: ill.center, headInFlow: false,
-      big: 58 * f * kq, bigLh: z.ayahLh, bigQuote: 50 * f * kq, txt: 50 * f * kq, txtLh: 1.6, explain: 46 * f * kq, latin: 44 * f * kq, ref: 34 * f, refGap: 16, label: 32 * f, gap: 36,
+      big: 58 * f * kq, bigLh: z.ayahLh, bigQuote: tq * f * kq, txt: tq * f * kq, txtLh: 1.6, explain: 46 * f * kq, latin: 44 * f * kq, ref: 34 * f, refGap: 16, label: 32 * f, gap: 36,
       ink: () => ({ ink: ill.ink, big: ill.ink, ref: ill.srcInk, label: ill.srcInk }),
       ill, illCover: illShape(style, shape, W, H), text, ayahMax: z.ayahMax,
       ...chromeAt, headY: 0, footY: 0,
