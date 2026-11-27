@@ -79,7 +79,7 @@ for (const code of LISTED)
     await expect(page.locator('.yd-frame').first()).toBeVisible()
     await expect(page.getByTestId('yd-add')).toBeAttached()
     // the interface's own words in English (no pack served): its settings button
-    await expect(page.getByRole('button', { name: 'Settings', exact: true }).first()).toBeVisible()
+    await expect(page.getByRole('button', { name: 'Settings', exact: true }).filter({ visible: true }).first()).toBeVisible()
     await expect(page.locator('html')).toHaveAttribute('lang', WORLD.langs.find((l) => l.code === code)!.tag)
     // no failure line drawn anywhere on «يومك»
     await expect(page.getByText(/Something went wrong|could not be (read|loaded)|failed/i)).toHaveCount(0)

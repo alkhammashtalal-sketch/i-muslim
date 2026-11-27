@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { LANG_PICKER } from '../src/v2/lang/strings'
+import { openSettings, pinLook } from './helpers/look'
 
 // The badges as built from the data (scripts/daily/served-langs-build.mjs), read as a file: Playwright's loader asks
 // an import attribute of a JSON module outside web/.
@@ -56,7 +57,7 @@ async function withPrevious(page: Page, prev = 'en') {
 }
 async function openFromSettings(page: Page, query = '?lang=ar&theme=light') {
   await page.goto(`/${query}`)
-  await page.getByRole('button', { name: 'الإعدادات' }).click()
+  await openSettings(page)
   await page.locator('dialog[open] .v2-set-row', { hasText: 'اللغة' }).click()
   await expect(page).toHaveURL(/\/language/)
   await expect(page.getByRole('heading', { level: 1, name: AR.title })).toBeVisible()
@@ -144,11 +145,12 @@ test.describe('the list (LangPicker, LangPickerN)', () => {
     // holds that list, its tiers and its legend)
     await expect(page.locator('.lp-head h2')).toHaveText([AR.allLangs, AR.meaningsOnly, AR.worldLangs])
     await expect(page.locator('.lp-count').nth(0)).toHaveText('٣٣ لغة')
-    await expect(page.locator('.lp-count').nth(1)).toHaveText('٢٨ لغة')
+    // the 28 and, since stage E of add255 (decision 369), ko and the six static packs (om lg ln rn ak ff)
+    await expect(page.locator('.lp-count').nth(1)).toHaveText('٣٥ لغة')
     const all = page.locator('.lp-card').nth(1).locator('.lp-row')
     await expect(all).toHaveCount(33)
     const more = page.getByTestId('lp-meanings-only').locator('.lp-row')
-    await expect(more).toHaveCount(28)
+    await expect(more).toHaveCount(35)
     // Swahili has HadeethEnc's rows since add-on 0072-add158 §1.6: some hadiths in Arabic, no longer all
     await expect(more.filter({ hasText: 'Kiswahili' }).locator('.lp-badge')).toHaveText([AR.badgeNoTafsir, AR.badgeSomeHadithAr])
     // Ordered by the Arabic name with the browser's Intl.Collator('ar'); line 2 hidden where it equals line 1
@@ -186,6 +188,8 @@ test.describe('the list (LangPicker, LangPickerN)', () => {
   })
 
   test('the phone on dark keeps the day page (reply 0043-add7), and the welcome page’s way in', async ({ page }) => {
+    // the header's language button of «الأصلي» (reply 0045 ب); «السماء في المحراب» draws its own in the hero
+    await pinLook(page)
     await withPrevious(page)
     await page.emulateMedia({ colorScheme: 'dark' })
     await page.setViewportSize({ width: 390, height: 1160 })
@@ -303,7 +307,7 @@ test.describe('a language not served (LangNotFound)', () => {
     expect(posted).toHaveLength(1)
   })
 
-  test('«ألباني»: its «أل» is not the article (Albanian itself since add-on 0072-add60 §7); «اليونانية» and «يونانية» are one request', async ({ page }) => {
+  test('«ألباني»: its «أل» is not the article (Albanian itself since add-on 0072-add60 §7); «اللاتينية» and «لاتينية» are one request', async ({ page }) => {
     const posted: unknown[] = []
     await page.route('**/api/lang-request', (r) => {
       posted.push(r.request().postDataJSON())
@@ -317,23 +321,23 @@ test.describe('a language not served (LangNotFound)', () => {
     await shot(page, 'LangSearch-albanian')
     await pageCheck(page)
     await contrastCheck(page)
-    // A language not served, its «ال» dropped: one request text with or without it (Greek; Italian is served since
-    // add-on 0072-add158 §1.6).
+    // A language not served, its «ال» dropped: one request text with or without it (Latin; Italian is served since
+    // add-on 0072-add158 §1.6, and Greek is a listed world language since add216, shared/world-langs.json).
     await page.getByRole('button', { name: AR.clear }).click()
-    await search(page).fill('اليونانية')
-    await expect(page.locator('.lp-nf-title')).toHaveText('ما لقينا «اليونانية» بين لغاتنا الحين')
+    await search(page).fill('اللاتينية')
+    await expect(page.locator('.lp-nf-title')).toHaveText('ما لقينا «اللاتينية» بين لغاتنا الحين')
     await page.getByRole('button', { name: AR.request }).click()
     await expect(page.getByText(AR.requestSent)).toBeVisible()
     await page.getByRole('button', { name: AR.clear }).click()
-    await search(page).fill('يونانية')
+    await search(page).fill('لاتينية')
     await expect(page.getByText(AR.requestSent)).toBeVisible() // the same text: already sent from this device
-    expect(posted).toEqual([{ text: 'يونانيه' }])
+    expect(posted).toEqual([{ text: 'لاتينيه' }])
   })
 
   test('over the daily limit the server says 429 and the page says so; a name with digits cannot be requested', async ({ page }) => {
     await page.route('**/api/lang-request', (r) => r.fulfill({ status: 429, json: { ok: false, error: 'rate_limited' } }))
     await page.goto('/language?lang=ar&theme=light')
-    await search(page).fill('Zulu') // Yoruba is served since add-on 0072-add60 §7
+    await search(page).fill('Esperanto') // Yoruba is served since add-on 0072-add60 §7, Zulu listed since add216
     await page.getByRole('button', { name: AR.request }).click()
     await expect(page.getByText(AR.requestLimited)).toBeVisible()
     await expect(page.getByRole('button', { name: AR.request })).toBeVisible() // not recorded as sent

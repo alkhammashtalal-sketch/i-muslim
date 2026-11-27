@@ -2,6 +2,7 @@ import { expect, test, type Page } from '@playwright/test'
 import fs from 'node:fs'
 import path from 'node:path'
 import { noTip } from './helpers/no-tip'
+import { openSettings, pinLook } from './helpers/look'
 // The answer's first-time tip (V2 c20) is not what these tests are about.
 test.beforeEach(({ page }) => noTip(page))
 
@@ -43,6 +44,8 @@ function headersFile(): Record<string, string> {
 }
 
 test('home page, security headers and installable manifest', async ({ page }) => {
+  // «الأصلي»'s home, the one this test was written for (its three tiles; e2e/helpers/look.ts)
+  await pinLook(page)
   const res = await page.goto('/')
   // The headers come from public/_headers, which Cloudflare applies (next). A local vite or vite preview sends none, so
   // there the same four are read from the file the Worker serves (worker/test/security.test.ts holds it to
@@ -58,7 +61,8 @@ test('home page, security headers and installable manifest', async ({ page }) =>
   // The second version's home page (reply 0032 B, c01): «اسأل» first, then the day card and the sections.
   await expect(page.getByRole('heading', { name: 'اسأل «مسلم»' })).toBeVisible()
   await expect(page.locator('#q')).toBeVisible()
-  await expect(page.locator('.home-tile')).toHaveCount(3)
+  // the Quran and the books (since add220 §3 «مسار البداية» is its own card, `wc-starter`, no longer a tile)
+  await expect(page.locator('.home-tile')).toHaveCount(2)
   await expect(page.getByText('بيانات تجريبية')).toHaveCount(0)
   // vite-plugin-pwa writes the manifest at build time from pwa-manifest.json: vite (dev) answers the path with the app's
   // page, so there the source it is written from is checked.
@@ -131,21 +135,21 @@ test('language switch to English and Urdu, and dark mode', async ({ page }) => {
   await page.goto('/')
   // The second version's header has no language button: the language is a row in the settings that opens the
   // language picker (reply 0033 §أ1); choosing returns to the page.
-  await page.getByRole('button', { name: 'الإعدادات' }).click()
+  await openSettings(page)
   await page.locator('dialog[open] .v2-set-row', { hasText: 'اللغة' }).click()
   await page.locator('.lp-row', { has: page.locator('.lp-name', { hasText: /^English$/ }) }).last().click()
   await expect(page.locator('html')).toHaveAttribute('lang', 'en')
   await expect(page.locator('html')).toHaveAttribute('dir', 'ltr')
   await expect(page.getByRole('heading', { name: 'Ask «Muslim»' })).toBeVisible()
   await shot(page, 'home-en')
-  await page.getByRole('button', { name: 'Settings' }).click()
+  await openSettings(page)
   await page.locator('dialog[open] .v2-set-row', { hasText: 'Language' }).click()
   await page.locator('.lp-row', { has: page.locator('.lp-name', { hasText: /^اردو$/ }) }).last().click()
   await expect(page.locator('html')).toHaveAttribute('dir', 'rtl')
   await expect(page.locator('html')).toHaveAttribute('lang', 'ur')
   await shot(page, 'home-ur')
   // Day only (reply 0043-add7): the settings have no appearance option.
-  await page.getByRole('button', { name: 'ترتیبات' }).click()
+  await openSettings(page)
   await expect(page.locator('dialog[open]').getByRole('radio', { name: 'تاریک' })).toHaveCount(0)
   await page.locator('dialog[open]').getByRole('button', { name: 'بند کریں' }).click()
 })

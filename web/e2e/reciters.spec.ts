@@ -5,6 +5,7 @@ import { ALL_RECITERS } from './helpers/all-reciters'
 import { fakeRecitation } from './helpers/fake-recitation'
 import { noTip } from './helpers/no-tip'
 import { textView } from './helpers/text-view'
+import { openSettings } from './helpers/look'
 
 // Several reciters by name (command 20). Nothing real is fetched from mp3quran: fake-recitation.ts answers every
 // request with a local silent file, so the reciter's server in each request shows whose recording was asked for.
@@ -77,7 +78,7 @@ test('the name in the ayah sheet, the answer card and the settings; English name
   await page.keyboard.press('Escape')
 
   await page.goto('/?lang=ar')
-  await page.locator('header').getByRole('button', { name: 'الإعدادات' }).click()
+  await openSettings(page)
   const settings = page.locator('dialog.sheet[open]')
   // A row with his photo and name that opens «القرّاء» (reply 0047 §1), no longer a select.
   await expect(settings.getByTestId('set-reciter')).toContainText(first.name.ar)

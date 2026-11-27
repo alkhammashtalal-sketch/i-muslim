@@ -5,6 +5,7 @@
 //   BASE_URL=http://localhost:5199 ALARM_SHOTS=<dir> npx playwright test e2e/v2-0072-alarm-live.spec.ts --project mobile
 import { expect, test, type Page } from '@playwright/test'
 import { pastWelcome } from './past-welcome'
+import { openSettings } from './helpers/look'
 
 const SHOTS = process.env.ALARM_SHOTS ?? ''
 const shot = async (name: string, el: ReturnType<Page['locator']>) => {
@@ -79,7 +80,7 @@ const APPROVED = {
 
 async function settings(page: Page) {
   await page.goto('/')
-  await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+  await openSettings(page)
   return page.getByTestId('alarm-settings')
 }
 
@@ -140,7 +141,7 @@ test.describe('0072-add34 §ب6: «منبّه الفجر» in the app’s settin
   test('before iOS 26: no alarm in the settings (the Fajr bell stays what the phone has)', async ({ page }) => {
     await asIosApp(page, { alarmSupported: false })
     await page.goto('/')
-    await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+    await openSettings(page)
     await expect(page.getByTestId('alert-settings')).toBeVisible()
     await expect(page.getByTestId('alarm-settings')).toHaveCount(0)
   })

@@ -317,7 +317,7 @@ test.describe('the path\'s behaviour, kept', () => {
       await r.fulfill({ json: { type: 'abstain', message: 'لم أجد نصًا في المصادر المعتمدة يطابق سؤالك، ولا أُنشئ نصوصًا من عندي.', link: 'https://www.alifta.gov.sa' } })
     })
     await page.goto('/?lang=ar&theme=light')
-    await page.locator('.home-tile.is-starter').click()
+    await page.getByTestId('home-starter').click() // «مسار البداية», its own card since add220 §3
     const sheet = page.locator('dialog[open]')
     await expect(sheet).toContainText(AR.starterIntro)
     await sheet.locator('.starter-step').nth(5).click()

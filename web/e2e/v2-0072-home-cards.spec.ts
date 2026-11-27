@@ -93,6 +93,8 @@ async function stubDay(page: Page) {
     url: `https://hadeethenc.com/ar/browse/hadith/${h.id}`,
   }
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
+  // the day's hadith from the sample: a build with data reads its own day-hadith files first (add-on 0072-add236 §2)
+  await page.route('**/hadith-day/**', (r) => r.fulfill({ status: 404, body: '' }))
   await page.route('**/api/**', (r) => {
     const u = new URL(r.request().url())
     if (u.pathname.startsWith('/api/passage/quran:')) return r.fulfill({ json: passage })
@@ -214,12 +216,18 @@ for (const [lang, width] of COMBOS) {
       const now = await signature(page)
       const added = now.filter((s) => /\[yd-(add|live)\]/.test(s))
       expect(added).toHaveLength(2)
-      expect(now.filter((s) => !added.includes(s))).toEqual(ref.sections[`${lang}-${width}`].map(RENAMED))
+      // the tiles in Talal's order since add-on 0072-add254 (its own spec, e2e/tiles-order-0072-add254.spec.ts): the
+      // shortcuts' line is compared without them; every other line as the reference build had it
+      const noTiles = (l: string) => (/sc-shortcuts\[shortcuts\]/.test(l) ? l.replace(/\].*$/, ']') : l)
+      // and «الحديث القدسي لليوم» (add-on 0072-add218, after the reference build) after «هو الله»
+      const later = (l: string) => /\[qudsi-compact\]/.test(l)
+      expect(now.filter((s) => !added.includes(s) && !later(s)).map(noTiles)).toEqual(ref.sections[`${lang}-${width}`].map(RENAMED).map(noTiles))
       // «+ أضف كرتًا» after the fixed sections, before the foot line
       const at = (re: RegExp) => now.findIndex((s) => re.test(s))
       expect(at(/\[yd-add\]/)).toBeGreaterThan(at(/home-sections/))
       expect(at(/\[yd-add\]/)).toBeLessThan(at(/home-footer/))
-      await expect(page.locator('.yd-kc')).toHaveCount(0)
+      // (the qudsi card, later than the layout stored here, takes the default: folded)
+      await expect(page.locator('.yd-frame:not([data-card="qudsi"]) .yd-kc')).toHaveCount(0)
       expect(await cardOrder(page)).toEqual(SAVED_ORDER())
       const add = page.getByTestId('yd-add')
       await expect(add).toHaveText(H.addCard)
@@ -374,7 +382,8 @@ for (const [lang, width] of COMBOS) {
     })
 
     test('N: the new cards from «أضف كرتًا», each with its preview; the next-prayer line stays as it is', async ({ page }) => {
-      await setup(page)
+      // «الأصلي»'s next-prayer line (.dt-nextline), the look this test was written for
+      await setup(page, { look: 'original' })
       await open(page, lang, width)
       const line = await page.locator('.dt-nextline').innerHTML()
       await page.getByTestId('yd-add').click()

@@ -5,6 +5,11 @@ import { HOME_CARDS } from '../src/v2/home/yourday/strings'
 import { cardsStrings } from '../src/v2/cards/strings'
 import { APP_STORE_URL } from '../src/native/share-text'
 import { namesRoute } from './names-stub'
+import { pinLook } from './helpers/look'
+
+// «الأصلي»'s home (its date card `.day-date`), the look this spec was written for: the default is «السماء في المحراب»
+// since add-on 0072-add255 §2 (e2e/helpers/look.ts)
+test.beforeEach(({ page }) => pinLook(page))
 
 // Add-on 0072-add179 §2 (Talal, 17 November 10:42): the «شاركهم الأجر» card of «يومك», after the day's texts, below the
 // date card (the first-screen lock above it unchanged: e2e/v2-0072-first-screen-lock.spec.ts, 13/13), in Arabic,

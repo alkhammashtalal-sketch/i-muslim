@@ -59,7 +59,8 @@ async function setup(page: Page, o: { at: string; wx?: Wx | 'after'; dust?: numb
       if (place) localStorage.setItem('muslim.place.v1', JSON.stringify(place))
       else localStorage.removeItem('muslim.place.v1')
       const s: Record<string, unknown> = { lang, content: lang, fontSize: 'md', simple: false }
-      if (look) s.look = look
+      // «السماء», the default this spec was written for (add220 §4); the default is «السماء في المحراب» since add255 §2
+      s.look = look ?? 'sky'
       if (history) s.lookHistory = history
       localStorage.setItem('imuslim.settings.v1', JSON.stringify(s))
     },
@@ -321,8 +322,9 @@ test('«مظهر يومك»: seven looks, «الشكل السابق» with «ا�
   await page.locator('.topbar.v2 .v2-icon-btn').last().click()
   const sheet = page.locator('[data-testid=home-look-settings]')
   await sheet.scrollIntoViewIfNeeded()
-  await expect(sheet.locator('[role=radio]')).toHaveCount(7)
-  await expect(sheet.locator('.v2-look-name')).toHaveText(['السماء', 'الأصلي', 'السماء المرسومة', 'عنكبوت خليل', 'حلقة محمد زمان', 'العنكبوت المغربي', 'السماء كلها'])
+  // the seven of add255 first (web/src/v2/home/sky/look.ts HOME_LOOKS), then these seven as they were
+  await expect(sheet.locator('[role=radio]')).toHaveCount(14)
+  expect((await sheet.locator('.v2-look-name').allTextContents()).slice(7)).toEqual(['السماء', 'الأصلي', 'السماء المرسومة', 'عنكبوت خليل', 'حلقة محمد زمان', 'العنكبوت المغربي', 'السماء كلها'])
   await expect(page.locator('[data-testid=look-prev]')).toContainText('السماء')
   await expect(page.locator('[data-testid=look-prev]')).toContainText('وقبله: الأصلي')
   const back = (await page.locator('[data-testid=look-back]').boundingBox())!

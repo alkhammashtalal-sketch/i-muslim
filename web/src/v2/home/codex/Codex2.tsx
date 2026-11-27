@@ -17,7 +17,7 @@ import { prayerState } from '../../daily/prayer-state'
 import { cardName } from '../yourday/names'
 import type { CardId } from '../yourday/model'
 import type { YourDaySkin } from '../sections/context'
-import { FIT_MIN, useFit } from '../mihrab/fit'
+import { FIT_MIN, laidOut, useFit } from '../mihrab/fit'
 import { KINDS, THEMES } from '../mihrab/sunpath'
 import type { PrayerKey } from '../mihrab/geo'
 import { clockOf, Framed } from '../mihrab/MihrabHome'
@@ -123,7 +123,12 @@ export function Cartouche({ title, id }: { title: string; id?: string }) {
     const el = box.current
     const sp = span.current
     if (!el || !sp) return
+    // in a hidden frame (a «يومك» card waiting for its text) the title has no width: the geometry stays as it is and
+    // the title is measured at once when its frame appears (as fit.ts watchFit does)
+    let hidden = false
     const measure = () => {
+      hidden = !laidOut(sp)
+      if (hidden) return
       // the room: the parent's content box (its padding is the page's margin)
       const par = el.parentElement
       const cs = par ? getComputedStyle(par) : null
@@ -155,11 +160,11 @@ export function Cartouche({ title, id }: { title: string; id?: string }) {
     // again when the column changes, and when the title's own font arrives (its box changes: Amiri is loaded on use,
     // after fonts.ready may already have settled)
     let last = ''
-    const again = () =>
-      requestAnimationFrame(() => {
-        const key = `${el.parentElement?.clientWidth}|${sp.scrollWidth}|${getComputedStyle(sp).fontFamily}`
-        if (key !== last) (last = key), measure()
-      })
+    const check = () => {
+      const key = `${el.parentElement?.clientWidth}|${sp.scrollWidth}|${getComputedStyle(sp).fontFamily}`
+      if (key !== last) (last = key), measure()
+    }
+    const again = () => (hidden ? check() : requestAnimationFrame(check))
     const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(again) : null
     if (el.parentElement) ro?.observe(el.parentElement)
     ro?.observe(sp)

@@ -1,4 +1,9 @@
 import { expect, test } from '@playwright/test'
+import { pinLook } from './helpers/look'
+
+// «الأصلي»'s home (its date card `.day-date`), the look this spec was written for: the default is «السماء في المحراب»
+// since add-on 0072-add255 §2 (e2e/helpers/look.ts)
+test.beforeEach(({ page }) => pinLook(page))
 
 // The second wave of interface languages (add-on 0072-add152 §3 ب3; shared/langs.ts, wave 2): the picker finds each by
 // its own name or its English one, and picking one turns the interface into it. Central Kurdish (Sorani) is written in

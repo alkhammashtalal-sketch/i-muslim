@@ -45,7 +45,7 @@ const SCREENS: Screen[] = [
   {
     name: 'settings',
     url: '/',
-    open: async (p) => p.locator('header .v2-actions button[aria-haspopup="dialog"]').last().click(),
+    open: async (p) => p.locator('[data-testid=mihrab-settings], header .v2-actions button[aria-haspopup="dialog"]').filter({ visible: true }).last().click(),
   },
   {
     name: 'starter-sheet',

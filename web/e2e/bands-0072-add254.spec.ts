@@ -1,5 +1,6 @@
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+import { openSettings } from './helpers/look'
 
 // The ornament bands edge to edge on whole motifs, add-on 0072-add254 §2 (Talal 26 November: «أبغاه من أول الصفحة لين
 // آخرها يكون خط مكتمل»). The bands of the app:
@@ -142,7 +143,7 @@ for (const [w, h] of WIDTHS) for (const lang of w < IPAD ? ['ar'] : ['ar', 'en']
 
   if (lang === 'ar') test(`the sheets' gilded band at ${w}×${h}: the sheet's width, whole vine tiles`, async ({ page }) => {
     await open(page, w, h)
-    await page.locator('header').getByRole('button', { name: 'الإعدادات' }).click()
+    await openSettings(page)
     const sheet = page.locator('dialog.sheet[open]')
     const band = sheet.locator('.tashjir svg')
     await band.waitFor()

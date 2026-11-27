@@ -725,7 +725,16 @@ describe('A1 batch 1: the publish script', () => {
 
 describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
   it('every draft passes the checker (the Arabic of data/processed, the batch, the guard, the glossary)', async () => {
-    const r = (await checkMuyassar({ quiet: true })) as { errors: string[]; stats: Record<string, { rows: number; planned: number }> }
+    // language by language, with a breath for vitest's worker between them (the whole check is minutes of work with no
+    // turn of the event loop, which timed its reports out); the scan's common errors once
+    type Check = { errors: string[]; stats: Record<string, { rows: number; planned: number }> }
+    const r: Check = { errors: [], stats: {} }
+    for (const lang of MUYASSAR_LANGS as string[]) {
+      const one = (await checkMuyassar({ quiet: true, only: [lang] })) as Check
+      for (const e of one.errors) if (!r.errors.includes(e)) r.errors.push(e)
+      Object.assign(r.stats, one.stats)
+      await new Promise((ok) => setTimeout(ok, 0))
+    }
     expect(r.errors.slice(0, 20)).toEqual([])
     expect(Object.keys(r.stats).length).toBeGreaterThan(0)
     for (const [lang, s] of Object.entries(r.stats)) expect(s.rows, lang).toBeGreaterThan(0)

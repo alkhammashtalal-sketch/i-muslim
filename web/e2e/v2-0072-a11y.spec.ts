@@ -20,13 +20,14 @@ test.use({ serviceWorkers: 'block' })
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 type Screen = { name: string; url: string; ready: string; open?: (p: Page) => Promise<void> }
 const SCREENS: Screen[] = [
-  { name: 'today', url: '/', ready: '.day-date' },
+  // the default home, «السماء في المحراب» since add-on 0072-add255 §2 («الأصلي»'s date card is hidden under it)
+  { name: 'today', url: '/', ready: '[data-testid=mihrab-home]' },
   {
     name: 'settings',
     url: '/',
-    ready: '.day-date',
+    ready: '[data-testid=mihrab-home]',
     open: async (p) => {
-      await p.locator('header .v2-actions button[aria-haspopup="dialog"]').last().click()
+      await p.locator('[data-testid=mihrab-settings], header .v2-actions button[aria-haspopup="dialog"]').filter({ visible: true }).last().click()
       await p.locator('dialog[open] .segmented').waitFor()
     },
   },

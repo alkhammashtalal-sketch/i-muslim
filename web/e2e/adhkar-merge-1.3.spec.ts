@@ -13,6 +13,7 @@ import { expect, test, type Page } from '@playwright/test'
 import data from '../../data/mawaqif.json' with { type: 'json' }
 import { MAWAQIF } from '../src/v2/daily/mawaqif/strings-mawaqif'
 import { pastWelcome } from './past-welcome'
+import { openSettings } from './helpers/look'
 
 // At 390 px (item ب10): the phone project, as the run line above says.
 test.skip(({ isMobile }) => !isMobile, 'phone widths: the mobile project')
@@ -123,7 +124,7 @@ const lastSchedule = async (page: Page) => (await calls(page)).filter((c) => c.p
 test('settings: the calendar’s seasons off by default, on from one tap, a season off by its own switch', async ({ page }) => {
   await asIosApp(page)
   await page.goto('/?lang=ar')
-  await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+  await openSettings(page)
   const sec = page.getByTestId('alert-settings')
   await expect(sec).toBeVisible()
   const main = sec.getByTestId('alert-occasions')

@@ -1,4 +1,9 @@
 import { expect, test } from '@playwright/test'
+import { pinLook } from './helpers/look'
+
+// «الأصلي»'s home (its date card `.day-date`), the look this spec was written for: the default is «السماء في المحراب»
+// since add-on 0072-add255 §2 (e2e/helpers/look.ts)
+test.beforeEach(({ page }) => pinLook(page))
 
 // The later interface languages (shared/langs.ts; add-on 0072-add130 §2, add-on 0072-add152 §3): the language list
 // in the settings with each name in its own script and a search (§3 ب), by keyboard as well as by touch; picking a

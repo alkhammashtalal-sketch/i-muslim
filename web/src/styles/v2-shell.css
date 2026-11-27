@@ -226,6 +226,12 @@ body,
   padding-bottom: calc(var(--v2-nav-h, 60px) + 44px);
 }
 /* Narrow phones: the bar's own edge a little closer; the labels keep their 14 px sides (add-on 0072-add226 §2). */
+.v2-nav[data-wrap] a {
+  flex: 0 1 auto;
+  min-width: 0;
+  white-space: normal;
+  line-height: 1.15;
+}
 @media (max-width: 380px) {
   .v2-nav {
     padding: 5px;

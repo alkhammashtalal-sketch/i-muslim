@@ -15,6 +15,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { pastWelcome } from './past-welcome'
+import { openSettings } from './helpers/look'
 
 type File = { path: string; sha256: string; seconds: number }
 type Entry = { id: string; approved: boolean; files: { ios?: File; android?: File } }
@@ -119,7 +120,7 @@ for (const p of PRAYERS)
   test(`${p}: Egypt is not offered, and none of its files is fetched`, async ({ page }) => {
     await asIosApp(page)
     await page.goto('/')
-    await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+    await openSettings(page)
     const sec = page.getByTestId('adhan-settings')
     await sec.getByTestId(`adhan-${p}`).click()
     const panel = sec.getByTestId(`adhan-${p}-panel`)
@@ -139,7 +140,7 @@ for (const z of MUEZZINS) {
       test(`${z} × ${p} (${mode}): the right file, its fingerprint, the notification`, async ({ page }) => {
         await asIosApp(page)
         await page.goto('/')
-        await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+        await openSettings(page)
         const sec = page.getByTestId('adhan-settings')
         await sec.getByTestId(`adhan-${p}`).click()
         const panel = sec.getByTestId(`adhan-${p}-panel`)

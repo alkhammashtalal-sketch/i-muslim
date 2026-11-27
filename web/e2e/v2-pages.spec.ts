@@ -1,4 +1,9 @@
 import { expect, test, type Page } from '@playwright/test'
+import { pinLook } from './helpers/look'
+
+// «الأصلي»'s home (its date card `.day-date`), the look this spec was written for: the default is «السماء في المحراب»
+// since add-on 0072-add255 §2 (e2e/helpers/look.ts)
+test.beforeEach(({ page }) => pinLook(page))
 
 // Reply 0032 part B, «B-pages»: the home page (c01), the day cards (c02, c18; three since reply 0071 §3) and the hadith page (c03, c07, c17, c19;
 // V2 §11 for the weak). Run against a preview of next only: BASE_URL=http://localhost:8812 npx playwright test v2-pages

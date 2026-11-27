@@ -4,6 +4,7 @@ import { expect, test, type Page } from '@playwright/test'
 import { DIST, nativeApp } from './helpers/native-offline'
 import { OFFLINE_LINE } from '../src/offline-line/strings'
 import { DOWNLOADS } from '../src/quran/download-strings'
+import { openSettings } from './helpers/look'
 
 // «بلا إنترنت» (B11 of release 1.3, add-on 0072-add160 §ب11): the native build run as the iPhone app (and once as the
 // Android app) with no connection, one test per group of screens (the audit: relay/w1/0072-review-queue/offline-1.3/
@@ -40,8 +41,9 @@ test('home «يومك»: the ayah, the name of the day from the app, the salaf, 
   await nativeApp(context, page, { lang: 'ar' })
   await open(page, '/?lang=ar')
   await expect(page.locator('.banner-offline')).toBeVisible()
-  await expect(page.locator('.dc-ayah-card')).toBeVisible()
-  await expect(page.getByTestId('name-day').first()).toBeVisible()
+  // «يومك»'s paper cards since add-on 0072-add220 §3: each card's header, folded
+  await expect(page.locator('.yd-frame[data-card="ayah"] > [data-yd-head]')).toBeVisible()
+  await expect(page.locator('.yd-frame[data-card="name"] > [data-yd-head]')).toBeVisible()
   await noAlert(page)
 })
 
@@ -53,11 +55,11 @@ test('home: the day’s hadith read once with a connection shows again with none
     net: (u) => (u.pathname === '/api/today' ? { body: JSON.stringify({ day, hadith: { ar: rowAs('5503') } }) } : null),
   })
   await open(page, '/?lang=ar')
-  await expect(page.locator('.dc-hadith-card')).toBeVisible()
+  await expect(page.locator('.yd-frame[data-card="hadith"] > [data-yd-head]')).toBeVisible()
   await page.waitForTimeout(1500)
   await offline()
   await open(page, '/?lang=ar')
-  await expect(page.locator('.dc-hadith-card')).toBeVisible()
+  await expect(page.locator('.yd-frame[data-card="hadith"] > [data-yd-head]')).toBeVisible()
 })
 
 test('the Quran: a sura, the ayah sheet with al-Muyassar, a mushaf page; the recitation’s calm line', async ({ context, page }) => {
@@ -147,7 +149,7 @@ test('prayer times, qibla, calendar, Ramadan, goals open with no connection', as
 test('settings with the adhan’s choices (the app’s own list of sounds), sources and «عن الترجمات»', async ({ context, page }) => {
   await nativeApp(context, page, { lang: 'en' })
   await open(page, '/?lang=en')
-  await page.getByRole('button', { name: 'Settings' }).first().click()
+  await openSettings(page)
   const adhan = page.getByTestId('adhan-settings')
   await adhan.scrollIntoViewIfNeeded()
   await expect(adhan).toBeVisible()

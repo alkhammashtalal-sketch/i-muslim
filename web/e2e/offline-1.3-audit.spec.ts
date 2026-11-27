@@ -15,7 +15,7 @@ test.skip(!OUT, 'OFFLINE_AUDIT=<dir> only')
 test.use({ serviceWorkers: 'block' })
 test.setTimeout(600_000)
 
-const settings = (p: Page) => p.locator('header .v2-actions button[aria-haspopup="dialog"]').last().click()
+const settings = (p: Page) => p.locator('[data-testid=mihrab-settings], header .v2-actions button[aria-haspopup="dialog"]').filter({ visible: true }).last().click()
 /** The page's own scrolling boxes moved down by `y` (the home page scrolls inside its frame, not the window). */
 const scrollAll = (p: Page, y: number) =>
   p.evaluate((dy) => {

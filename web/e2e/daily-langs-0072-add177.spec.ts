@@ -1,8 +1,12 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
-import { NAME_CARD } from '../src/v2/daily/names/strings-name-card'
 import { namesRoute } from './names-stub'
+import { pinLook } from './helpers/look'
+
+// «الأصلي»'s home (its date card `.day-date`), the look this spec was written for: the default is «السماء في المحراب»
+// since add-on 0072-add255 §2 (e2e/helpers/look.ts)
+test.beforeEach(({ page }) => pinLook(page))
 
 // Add-on 0072-add177 §2 (Talal, 15 November 20:44): no orphan Arabic text in the daily path for a reader of another
 // language. For each of the 32 languages, 30 days on a clock stub, from the real data files (data/processed/hadith.jsonl,
@@ -119,14 +123,6 @@ test('D: 30 days in each of the 31 languages, the hadith of the day and the sala
   console.log(`orphan hadith days in ${DAYS} under the Arabic cycle before add177: ${JSON.stringify(before)}`)
 })
 
-/** «الشرح بالعربية» in the language: the ten's table, or the later language's pack (web/src/i18n/packs). */
-const sharhInArabic = (lang: string) => {
-  const pack = path.join(ROOT, `web/src/i18n/packs/${lang}.json`)
-  return fs.existsSync(pack)
-    ? (JSON.parse(fs.readFileSync(pack, 'utf8'))['web/src/v2/daily/names/strings-name-card.ts#NAME_CARD'].sharhInArabic as string)
-    : NAME_CARD[lang as keyof typeof NAME_CARD].sharhInArabic
-}
-
 /** The day's texts: the ayah from the samples, the hadith pair the Worker gives the language that day from the rows. */
 async function stub(page: Page) {
   const q = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/samples/quran.sample.jsonl'), 'utf8').split('\n')[0])
@@ -182,12 +178,13 @@ for (const lang of LANGS)
     const hadithHead = page.locator('.yd-frame[data-card="hadith"] > .yd-kc')
     await expect(hadithHead).toBeVisible({ timeout: 15000 })
     await hadithHead.click()
-    const card = page.locator('.yd-frame[data-card="hadith"] .yd-body .dc-hadith-card')
+    // the open card is the widget's paper card since add-on 0072-add220 §3 (DayCard.tsx HadithBody)
+    const card = page.locator('.yd-frame[data-card="hadith"] .yd-body').getByTestId('wc-hadith-body')
     await expect(card).toBeVisible()
     if (lang !== 'ar') {
       const id = dayId(lang, START)!
       const human = humanText(lang, id)
-      if (human) await expect(card.getByTestId('day-hadith-tr').locator('.dc-tr-text')).toHaveText(human)
+      if (human) await expect(card.getByTestId('day-hadith-tr').locator(`span[lang="${lang}"]`)).toHaveText(human)
       else await expect(card.getByTestId('day-hadith-m2')).toBeVisible()
     }
     // the salaf card: in Arabic, and in each language with reviewed rows, its meaning under the saying; elsewhere absent
@@ -203,10 +200,9 @@ for (const lang of LANGS)
     const nameHead = page.locator('.yd-frame[data-card="name"] > .yd-kc')
     await expect(nameHead).toBeVisible()
     await nameHead.click()
-    const nc = page.locator('.yd-frame[data-card="name"] .yd-body [data-testid="name-day"]')
+    // since add-on 0072-add220 §3 the open card is the paper card of the name and its ayah (NameOfDay.tsx), with no
+    // explanation in it at all: its sharh, Arabic or translated, is on the name's page (e2e/v2-0072-names-pages.spec.ts)
+    const nc = page.locator('.yd-frame[data-card="name"] .yd-body').getByTestId('wc-name-body')
     await expect(nc).toBeVisible()
-    if (lang !== 'ar') {
-      await expect(nc.locator('[data-sec="salaf"], [data-sec="heart"], [data-part="khilaf"]')).toHaveCount(0)
-      await expect(nc.getByTestId('name-sharh-ar')).toHaveText(sharhInArabic(lang))
-    } else await expect(nc.getByTestId('name-sharh-ar')).toHaveCount(0)
+    await expect(nc.locator('[data-sec="salaf"], [data-sec="heart"], [data-part="khilaf"], [data-testid="name-sharh-ar"]')).toHaveCount(0)
   })

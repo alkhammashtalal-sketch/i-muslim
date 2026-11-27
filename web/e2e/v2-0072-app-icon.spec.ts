@@ -7,6 +7,7 @@ import { expect, test, type Page } from '@playwright/test'
 import { STRINGS } from '../src/i18n'
 import { APP_ICON_TEXT } from '../src/native/app-icon-strings'
 import { pastWelcome } from './past-welcome'
+import { openSettings } from './helpers/look'
 
 const SHOTS = process.env.ICON_SHOTS ?? ''
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
@@ -53,7 +54,7 @@ test.describe('0072-add32 §3: «أيقونة التطبيق», four', () => {
   test('the four, «المورّقة» chosen by default; a tap asks iOS for the alternate and the mark follows', async ({ page }) => {
     await asApp(page, 'ios', null)
     await page.goto('/')
-    await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+    await openSettings(page)
     const sec = page.getByTestId('app-icon-settings')
     await expect(sec).toBeVisible()
     await expect(sec.getByRole('heading', { name: 'أيقونة التطبيق' })).toBeVisible()
@@ -85,14 +86,14 @@ test.describe('0072-add32 §3: «أيقونة التطبيق», four', () => {
   test('the icon on the Home Screen is the one marked when the settings open', async ({ page }) => {
     await asApp(page, 'ios', 'AppIconIvory')
     await page.goto('/')
-    await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+    await openSettings(page)
     await expect(page.getByTestId('app-icon-ivory')).toHaveAttribute('aria-checked', 'true')
   })
 
   test('a refusal keeps the mark where it was, with a calm line', async ({ page }) => {
     await asApp(page, 'ios', null, true)
     await page.goto('/')
-    await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+    await openSettings(page)
     const sec = page.getByTestId('app-icon-settings')
     await sec.getByTestId('app-icon-ivory').click()
     await expect(sec.getByRole('status')).toHaveText('تعذّر تغيير الأيقونة الآن.')
@@ -104,7 +105,7 @@ test.describe('0072-add32 §3: «أيقونة التطبيق», four', () => {
     for (const l of LANGS) {
       const t = APP_ICON_TEXT[l]
       await page.goto(`/?lang=${l}&theme=light`)
-      await page.getByRole('button', { name: STRINGS[l].settings }).first().click()
+      await openSettings(page)
       const sec = page.getByTestId('app-icon-settings')
       await expect(sec, l).toBeVisible()
       await expect(sec.getByRole('heading'), l).toHaveText(t.section)
@@ -119,7 +120,7 @@ test.describe('0072-add32 §3: «أيقونة التطبيق», four', () => {
   test('not on Android', async ({ page }) => {
     await asApp(page, 'android', null)
     await page.goto('/')
-    await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+    await openSettings(page)
     await expect(page.getByTestId('alert-settings')).toBeVisible()
     await expect(page.getByTestId('app-icon-settings')).toHaveCount(0)
     expect(await setCalls(page)).toEqual([])
@@ -127,7 +128,7 @@ test.describe('0072-add32 §3: «أيقونة التطبيق», four', () => {
 
   test('not in the browser', async ({ page }) => {
     await page.goto('/')
-    await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+    await openSettings(page)
     await expect(page.locator('dialog[open]')).toBeVisible()
     await expect(page.getByTestId('app-icon-settings')).toHaveCount(0)
     await expect(page.getByRole('heading', { name: 'أيقونة التطبيق' })).toHaveCount(0)

@@ -69,14 +69,17 @@ export function AskCard({
     if (!el) return
     el.style.height = 'auto'
     let h = el.scrollHeight
-    if (!el.value) {
+    const empty = !el.value
+    if (empty) {
       for (const text of [...list, t.placeholder]) {
         el.value = text
         h = Math.max(h, el.scrollHeight)
       }
       el.value = ''
     }
-    el.style.height = `${Math.min(h, 140)}px`
+    // a typed question scrolls past 140 px; a suggestion, shown as the placeholder, cannot scroll, so the empty box
+    // holds the longest whole (the default look's narrower frame at 320 px needs ~200 in English, v2-0070-fit)
+    el.style.height = `${Math.min(h, empty ? 260 : 140)}px`
   }, [list, t.placeholder])
   useLayoutEffect(fit, [fit, value])
   // Again when the width changes (rotation), when the text size changes (--phone-scale and the size classes on the root,

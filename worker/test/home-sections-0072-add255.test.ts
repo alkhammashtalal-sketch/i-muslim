@@ -58,7 +58,8 @@ describe('the section registry (add255 §1)', () => {
   })
   it('the look loads in its own chunk: App.tsx imports MihrabHome lazily, never statically', () => {
     const app = fs.readFileSync(path.resolve(__dirname, '../../web/src/App.tsx'), 'utf8')
-    expect(app).toMatch(/lazy\(\(\) => import\('\.\/v2\/home\/mihrab\/MihrabHome'\)\)/)
+    // lazily, and waiting for the connection on a first visit offline (whenOnline, lazy-screens.tsx; the regression of 27 Nov)
+    expect(app).toMatch(/lazy\(whenOnline\(\(\) => import\('\.\/v2\/home\/mihrab\/MihrabHome'\)\)\)/)
     expect(app).not.toMatch(/from '\.\/v2\/home\/mihrab\//)
   })
 })
@@ -110,7 +111,7 @@ describe('the other looks (add255 §3)', () => {
       expect(src.includes(`'${k.id}'`), `${k.id} in ${f}`).toBe(true)
     }
     const home = fs.readFileSync(path.join(HOME, 'mihrab/MihrabHome.tsx'), 'utf8')
-    for (const [c, f] of Object.entries(CHUNK_FILE)) expect(home, c).toContain(`${c}: () => import('../${f.replace(/\.tsx$/, '')}')`)
+    for (const [c, f] of Object.entries(CHUNK_FILE)) expect(home, c).toContain(`${c}: whenOnline(() => import('../${f.replace(/\.tsx$/, '')}'))`)
   })
   it('the builder can list the skins by its steps: the hero’s two tabs, and the Codex and Sky heroes', () => {
     expect(skinsOf('hero').filter((k) => k.tab === 'arch').map((k) => k.id)).toEqual(['mihrab-lobed', 'mihrab-iwan', 'mihrab-band'])

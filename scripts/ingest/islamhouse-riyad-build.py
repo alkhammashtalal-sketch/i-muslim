@@ -335,9 +335,10 @@ def build(lang, cfg, rows, num, ed, dump=False):
             for g, w in GLYPHS[lang].items():
                 text = text.replace(g, w)
             text = re.sub(r' +', ' ', text)
-            if ODD.search(text):
-                why['a symbol glyph left in the translation'] += 1
-                continue
+        # a symbol-font glyph left in any language's text (Turkish 5907's «ε» in the 1.3.1 regression): not shown
+        if ODD.search(text):
+            why['a symbol glyph left in the translation'] += 1
+            continue
         text = cut_tail(text)
         if lang != 'en' and re.search(r'[:：]\s*$', text):
             # the text itself ends on a lead-in whose verse (a symbol font) was lost: half a text is not shown

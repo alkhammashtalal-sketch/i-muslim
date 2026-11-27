@@ -5,6 +5,7 @@
 //   BASE_URL=http://localhost:5199 ALERT_SHOTS=<dir> npx playwright test e2e/v2-0072-alerts.spec.ts --project mobile
 import { expect, test, type Page } from '@playwright/test'
 import { pastWelcome } from './past-welcome'
+import { openSettings } from './helpers/look'
 
 const SHOTS = process.env.ALERT_SHOTS ?? ''
 const shot = async (page: Page, name: string, el?: ReturnType<Page['locator']>) => {
@@ -50,7 +51,7 @@ test.describe('0072-add18: «التنبيهات» in the app’s settings', () =
     await asIosApp(page)
     await page.route('**/sounds/manifest.json', (r) => r.fulfill({ json: { v: 1, sounds: [] } }))
     await page.goto('/')
-    await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+    await openSettings(page)
     const sec = page.getByTestId('alert-settings')
     await expect(sec).toBeVisible()
     await expect(sec.getByRole('radio', { name: 'صوت النظام' })).toHaveAttribute('aria-checked', 'true')
@@ -72,7 +73,7 @@ test.describe('0072-add18: «التنبيهات» in the app’s settings', () =
       localStorage.setItem('muslim.place.v1', JSON.stringify({ lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', source: 'city', name: 'الرياض' }))
     })
     await page.goto('/')
-    await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+    await openSettings(page)
     const sec = page.getByTestId('alert-settings')
     await sec.getByRole('switch', { name: 'تذكير أذكار الصباح' }).click()
     await expect(sec.getByRole('switch', { name: 'تذكير أذكار الصباح' })).toHaveAttribute('aria-checked', 'true')
@@ -95,7 +96,7 @@ test.describe('0072-add18: «التنبيهات» in the app’s settings', () =
   test('the server’s own manifest (approved, add-on 0072-add24 §1) offers the adhan, with «يُسمع عند دخول وقت الصلاة فقط»', async ({ page }) => {
     await asIosApp(page)
     await page.goto('/')
-    await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+    await openSettings(page)
     const sec = page.getByTestId('alert-settings')
     await expect(sec.getByRole('radio', { name: 'مطلع الأذان' })).toBeVisible()
     await expect(sec.getByText('يُسمع عند دخول وقت الصلاة فقط')).toBeVisible()

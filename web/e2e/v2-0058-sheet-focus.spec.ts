@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test'
+import { openSettings } from './helpers/look'
 
 // Reply 0058 §2 on a preview of next (never the live link): a sheet opened by a press takes the focus itself, so no
 // ring is drawn around its «×» (WebKit drew one, as it did around «ابدأ», 0055 ب); the modal sheet keeps the focus
@@ -29,7 +30,7 @@ test('the ayah sheet opened by a press: the focus on the sheet, no ring on «×�
 
 test('the settings sheet too: the focus on the sheet, no ring on «×»', async ({ page }) => {
   await page.goto('/?lang=ar')
-  await page.locator('header').getByRole('button', { name: 'الإعدادات' }).click()
+  await openSettings(page)
   const sheet = page.locator('dialog.sheet[open]')
   await expect(sheet).toBeVisible()
   await expect.poll(() => page.evaluate(() => document.activeElement?.tagName)).toBe('DIALOG')

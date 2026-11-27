@@ -3,10 +3,11 @@
 // own chunk, so the default look never loads the instruments' engine and an instrument never loads the full sky.
 // While a chunk loads, a skeleton of the date block (add223 «States»: loading), still under reduced motion.
 import { lazy, Suspense } from 'react'
+import { whenOnline } from '../../../lazy-screens'
 import { isInstrument, type HomeLook, type NewLook, type QiblaStyle } from './look'
 
-const Instruments = lazy(() => import('./SkyTop'))
-const Full = lazy(() => import('./full/SkyFull'))
+const Instruments = lazy(whenOnline(() => import('./SkyTop')))
+const Full = lazy(whenOnline(() => import('./full/SkyFull')))
 
 const bar = (w: string, h: number, mt: number) => <span style={{ display: 'block', width: w, height: h, margin: `${mt}px auto 0`, borderRadius: h / 2, background: 'rgba(255,255,255,0.28)' }} />
 /** The date block's skeleton on the sky's own blue: city, day, month, date. No motion (the shimmer is the cards'). */

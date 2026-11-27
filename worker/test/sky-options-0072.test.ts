@@ -215,7 +215,7 @@ describe('«مظهر يومك» (improvement 6; since add-on 0072-add220 §4 «�
   })
   it('App.tsx imports the sky lazily and draws it only for a chosen option', () => {
     const app = fs.readFileSync(path.join(WEB, 'src/App.tsx'), 'utf8')
-    expect(app).toMatch(/const SkyTop = lazy\(\(\) => import\('\.\/v2\/home\/sky\/HomeSky'\)\)/)
+    expect(app).toMatch(/const SkyTop = lazy\(whenOnline\(\(\) => import\('\.\/v2\/home\/sky\/HomeSky'\)\)\)/)
     expect(app).toMatch(/const look = homeLookOf\(settings\.look\)/)
     // add255 §3: the looks of add255 (built from section skins) never draw the sky's engine
     expect(app).toMatch(/look !== 'original' && !isNewLook\(look\) && \(/)

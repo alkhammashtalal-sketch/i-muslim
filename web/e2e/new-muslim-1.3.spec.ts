@@ -5,6 +5,7 @@ import pathData from '../src/starter/new-muslim/path.json' with { type: 'json' }
 import base from '../src/starter/new-muslim/texts/base.json' with { type: 'json' }
 import en from '../src/starter/new-muslim/texts/en.json' with { type: 'json' }
 import fr from '../src/starter/new-muslim/texts/fr.json' with { type: 'json' }
+import { openSettings } from './helpers/look'
 
 // «المسلم الجديد» and «أول 30 يومًا» (add-on 0072-add160 §ج2; add-on 0072-add163 §٥ #5), at 390 px in Arabic and English,
 // on the app's own build with no server (every text is in the page's chunk, from our data):
@@ -145,7 +146,7 @@ test('the way in: the starting path’s sheet; the settings only with «شرح �
   await page.goto('/?lang=ar&theme=light')
   await expect(page.locator('.dt-today')).toBeVisible()
   await expect(page.getByText('المسلم الجديد', { exact: false })).toHaveCount(0)
-  await page.locator('.home-tile.is-starter').click()
+  await page.getByTestId('home-starter').click() // «مسار البداية», its own card since add220 §3
   const entry = page.getByTestId('nm-entry')
   await expect(entry).toHaveText('المسلم الجديد: خطوات قصيرة وخطة لأول ٣٠ يومًا')
   await shot(page, 'ar-starter-sheet')
@@ -154,7 +155,7 @@ test('the way in: the starting path’s sheet; the settings only with «شرح �
   await expect(page.getByTestId('nm-index')).toBeVisible()
   // the settings: nothing until the reader turns «شرح مبسّط للجديد على الإسلام» on
   await page.goto('/?lang=ar&theme=light')
-  await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+  await openSettings(page)
   await expect(page.getByTestId('nm-entry-settings')).toHaveCount(0)
   await page.getByRole('switch', { name: 'شرح مبسّط للجديد على الإسلام' }).click()
   await expect(page.getByTestId('nm-entry-settings')).toBeVisible()
@@ -173,7 +174,7 @@ test('English: the index and the sheet’s line', async ({ page }) => {
   await noSideScroll(page)
   await shot(page, 'en-index', true)
   await page.goto('/?lang=en&theme=light')
-  await page.locator('.home-tile.is-starter').click()
+  await page.getByTestId('home-starter').click() // «مسار البداية», its own card since add220 §3
   await expect(page.getByTestId('nm-entry')).toHaveText('The new Muslim: short steps and a plan for the first 30 days')
 })
 

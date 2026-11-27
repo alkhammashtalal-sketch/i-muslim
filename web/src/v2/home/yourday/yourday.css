@@ -601,6 +601,15 @@ div.yd-kc {
   font-size: 0.84375rem;
   cursor: pointer;
 }
+/* 44 pt to the touch (add252 §3.3): the 3 px of the pill's padding above and below are the button's too; nothing drawn changes */
+.yd-seg button {
+  position: relative;
+}
+.yd-seg button::after {
+  content: '';
+  position: absolute;
+  inset: -3px 0;
+}
 .yd-seg button.is-on {
   background: var(--tint-blue);
   color: var(--primary);

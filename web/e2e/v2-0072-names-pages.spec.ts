@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Locator, type Page } from '@playwright/test'
 import { DATA, namesRoute, shown } from './names-stub'
+import { workerRoutes } from './helpers/worker-data'
 
 // «اسم الله لليوم» in its own interface (add-on 0072-add1): the short card on the home page under «يومك», the name's
 // own page (/today/name/<n>) in the approved look with «الاسم السابق / التالي», and the one «أسماء الله» page
@@ -11,6 +12,11 @@ import { DATA, namesRoute, shown } from './names-stub'
 //   BASE_URL=http://localhost:8841 npx playwright test v2-0072-names-pages --project=mobile
 // Screenshots at 390 in Arabic and English go to SHOTS_DIR (default out/shots/0072-names).
 test.use({ serviceWorkers: 'block' })
+// the ayat, the hadiths and their pages from the rows D1 is loaded from (data/processed, PROCESSED_DIR), so the spec runs on
+// a preview of this branch's build with no server (e2e/helpers/worker-data.ts; the server's answer where there are no rows)
+test.beforeEach(({ page }) => workerRoutes(page))
+/** A route of the server under test, asked from the page (its answer through the same routes as the app's). */
+const api = <T,>(page: Page, url: string) => page.evaluate((u) => fetch(u).then((r) => r.json()), url) as Promise<T>
 const SHOTS = process.env.SHOTS_DIR ?? path.resolve(import.meta.dirname, '../../out/shots/0072-names')
 const EPOCH = Date.parse('2026-10-22T09:00:00Z')
 const dayOf = (n: number) => new Date(EPOCH + (n - 1) * 86_400_000)
@@ -61,6 +67,10 @@ async function home(page: Page, lang: string, n: number) {
   await namesRoute(page)
   await page.clock.setFixedTime(dayOf(n))
   await page.goto(`/?lang=${lang}&theme=light`)
+  // «يومك» shows its cards folded (add-on 0072-add163): the card «هو الله» opens from its header, as a reader opens it
+  const head = page.locator('[data-yd-head][aria-expanded="false"]').filter({ hasText: lang === 'ar' ? 'هو الله' : 'He is Allah' }).first()
+  await head.scrollIntoViewIfNeeded()
+  await head.click()
   const card = page.getByTestId('name-day')
   await expect(card).toBeVisible()
   await expect(card).toHaveAttribute('data-n', String(n))
@@ -81,20 +91,24 @@ async function namePage(page: Page, lang: string, n: number) {
 async function allNames(page: Page, lang: string, opts: { readings?: boolean } = {}) {
   await namesRoute(page, opts)
   await page.goto(`/today/names?lang=${lang}&theme=light`)
-  await expect(page.getByTestId('names-list').locator('li')).toHaveCount(96)
+  await expect(page.getByTestId('names-list').locator('li')).toHaveCount(DATA.entries.length)
 }
 
 // Since add-on 0072-add11 §1 the home card is the luxury card, opening in place (e2e/v2-0072-names-luxury.spec.ts has
 // the whole of it); here what this page's tests asked of it before: the name and its ayah from D1, and the name's page
 // from its footer.
 test.describe('the home card', () => {
-  test('ar: the name and its ayah from D1, no tafsir and no readings before «أكمل القراءة», and the page from its footer', async ({ page, request }) => {
+  // Retired: since add-on 0072-add220 §3 (decision 260(ج)) and add177 §0 the home's «هو الله» is «يومك»'s folded paper card,
+  // opening in place to its paged short view (e2e/daily-short-0072-add177.spec.ts, e2e/home-wcard-0072-add220.spec.ts),
+  // not this NameCard; the NameCard and its ayah, hadith and pages are checked on the name's page below.
+  test.skip(true, 'the home card is the folded paper card since add220 §3 / add177 §0 (their own specs)')
+  test('ar: the name and its ayah from D1, no tafsir and no readings before «أكمل القراءة», and the page from its footer', async ({ page }) => {
     const card = await home(page, 'ar', 2)
     await expect(card.locator('.nd-name')).toHaveText('الحفيظ')
     await expect(card.getByTestId('name-title')).toContainText('هو الله')
     const q = card.locator('[data-part="ayah"]')
     await expect(q).toHaveAttribute('data-id', 'quran:11:57')
-    const p = (await (await request.get('/api/passage/quran:11:57')).json()) as { text: string }
+    const p = await api<{ text: string }>(page, '/api/passage/quran:11:57')
     expect(((await q.locator('.nd-ayah').textContent()) ?? '').startsWith(p.text.trimEnd())).toBe(true)
     await expect(card.locator('[data-part="tafsir"]')).toHaveCount(0)
     await expect(card.getByTestId('name-day-readings')).toHaveCount(0)
@@ -117,13 +131,13 @@ test.describe('the home card', () => {
     await shoot(page, card, 'home-card-en-390.png')
   })
 
-  test('an entry whose evidence is a hadith and that lists no ayah shows its hadith, grade and takhrij as stored', async ({ page, request }) => {
+  test('an entry whose evidence is a hadith and that lists no ayah shows its hadith, grade and takhrij as stored', async ({ page }) => {
     const n = DATA.entries.find((e) => !e.ayah && !e.meaningAyah && !(e.duas ?? []).some((d) => d.kind === 'ayah'))
     test.skip(!n, 'every entry lists an ayah')
     const card = await home(page, 'ar', n!.n)
     const q = card.locator('[data-part="hadith"]')
     const id = (await q.getAttribute('data-id'))!
-    const h = (await (await request.get(`/api/adhkar/hadith/${id}?lang=ar`)).json()) as { text: string; grade: string; attribution: string }
+    const h = await api<{ text: string; grade: string; attribution: string }>(page, `/api/adhkar/hadith/${id}?lang=ar`)
     await expect(q.locator('.tool-text')).toHaveText(h.text)
     await expect(q.locator('.tool-meta')).toContainText(h.grade)
   })
@@ -147,7 +161,7 @@ test.describe('the name’s page', () => {
     await expect(page.getByTestId('name-sheet').locator('.tool-text')).toBeVisible()
     await page.keyboard.press('Escape')
     await expect(p.getByTestId('name-prev')).toContainText('الاسم السابق')
-    await expect(p.getByTestId('name-prev')).toContainText('الصمد')
+    await expect(p.getByTestId('name-prev')).toContainText(DATA.entries[0].name)
     await expect(p.getByTestId('name-next')).toContainText(DATA.entries[2].name)
     await shoot(page, p, 'name-page-ar-390.png')
     await p.getByTestId('name-next').click()
@@ -156,10 +170,10 @@ test.describe('the name’s page', () => {
     await page.getByTestId('name-prev').click()
     await page.getByTestId('name-prev').click()
     await expect(page).toHaveURL(/\/today\/name\/1(\?|$)/)
-    await expect(page.getByTestId('name-prev')).toContainText(DATA.entries[95].name)
+    await expect(page.getByTestId('name-prev')).toContainText(DATA.entries[DATA.entries.length - 1].name)
     await page.getByTestId('name-all').click()
     await expect(page).toHaveURL(/\/today\/names(\?|$)/)
-    await expect(page.getByTestId('names-list').locator('li')).toHaveCount(96)
+    await expect(page.getByTestId('names-list').locator('li')).toHaveCount(DATA.entries.length)
   })
 
   test('en: the labels in English, the readings in Arabic under the line, the name in Arabic alone', async ({ page }) => {
@@ -188,7 +202,7 @@ test.describe('the name’s page', () => {
     await expect(p.locator('h2.nd-name')).toHaveText('الستير')
     await expect(p.getByTestId('name-book')).toHaveCount(0)
     await expect(p.getByTestId('name-day-readings')).toHaveCount(0)
-    await expect(p.getByTestId('name-next')).toContainText('الصمد')
+    await expect(p.getByTestId('name-next')).toContainText(DATA.entries[96].name)
   })
 })
 
@@ -196,7 +210,7 @@ test.describe('«أسماء الله», one page', () => {
   test('ar: the book’s parts kept, the 96 in the card’s order, the search, and the appendix with its notes', async ({ page }) => {
     await allNames(page, 'ar')
     await expect(page.locator('.tool-head h1')).toHaveText('هو الله')
-    await expect(page.getByTestId('names-order')).toContainText('٩٨')
+    await expect(page.getByTestId('names-order')).toContainText(DATA.entries.length.toLocaleString('ar-SA'))
     // The order is the card's, and each row opens its page.
     const rows = page.getByTestId('names-list').locator('li a')
     expect(await rows.locator('.nm-name').allTextContents()).toEqual(DATA.entries.map((e) => e.name))
@@ -207,10 +221,10 @@ test.describe('«أسماء الله», one page', () => {
     // The Sheikh's words on the well-known list, kept.
     await page.getByTestId('why-not-famous').click()
     await expect(page.getByTestId('why-quote')).toContainText('والحديث المروي عنه تعيينها ضعيف')
-    // The appendix: six, under the file's heading, each with its note in Arabic.
+    // The appendix (four since add-on 0072-add157 §1), under the file's heading, each with its note in Arabic.
     const app = page.getByTestId('names-appendix')
     await expect(app.locator('h2')).toHaveText('أسماء مضافة أو مختلف في عدّها')
-    await expect(app.locator('li')).toHaveCount(6)
+    await expect(app.locator('li')).toHaveCount(DATA.appendix.length)
     expect(await app.locator('li .nm-name').allTextContents()).toEqual(DATA.appendix.map((a) => a.name))
     for (const [i, a] of DATA.appendix.entries()) await expect(app.locator('li').nth(i).locator('.nm-note')).toContainText(shown(a.note))
     await expect(app.locator('a.nd-cite[data-cite="quran:22:54"]')).toHaveText('الحج: 54')
@@ -219,15 +233,10 @@ test.describe('«أسماء الله», one page', () => {
     await page.getByRole('searchbox').fill('الرحمن')
     await expect(rows).toHaveCount(1)
     await expect(app).toHaveCount(0)
-    // «الحفي» is in «الحفيظ» too: one row of the order, and الحفي in the appendix.
+    // «الحفي» is in «الحفيظ» too: since add-on 0072-add157 §1 الحفي is a card of the order (97), so two rows and no appendix
     await page.getByRole('searchbox').fill('الحفي')
-    expect(await rows.locator('.nm-name').allTextContents()).toEqual(['الحفيظ'])
-    await expect(app.locator('li')).toHaveCount(1)
-    // الحفي is in the book's list: its sheet, as the page had it, with its ayah from D1.
-    await app.getByRole('button').click()
-    await expect(page.getByTestId('name-sheet')).toBeVisible()
-    expect(((await page.getByTestId('name-sheet').locator('.tool-text').textContent()) ?? '').replace(/[\u064B-\u0652\u0670\u06D6-\u06ED]/g, '')).toContain('انه كان بي حفيا'.replace('انه', 'إنه'))
-    await page.keyboard.press('Escape')
+    expect(await rows.locator('.nm-name').allTextContents()).toEqual(['الحفيظ', 'الحفي'])
+    await expect(app).toHaveCount(0)
     await page.getByRole('searchbox').fill('الرحمن')
     await rows.first().click()
     await expect(page).toHaveURL(/\/today\/name\/\d+(\?|$)/)
@@ -236,8 +245,8 @@ test.describe('«أسماء الله», one page', () => {
 
   test('en: the labels in English, the names in Arabic, the notes in Arabic under the line', async ({ page }) => {
     await allNames(page, 'en')
-    await expect(page.locator('.tool-head h1')).toHaveText('The Beautiful Names')
-    await expect(page.getByTestId('names-order')).toContainText('96')
+    await expect(page.locator('.tool-head h1')).toHaveText('He is Allah')
+    await expect(page.getByTestId('names-order')).toContainText(String(DATA.entries.length))
     const app = page.getByTestId('names-appendix')
     await expect(app.locator('h2')).toHaveText('Names in construct form, or whose counting is disputed')
     await expect(app.locator('.nm-in-ar')).toHaveText('The explanation is available in Arabic')
@@ -247,7 +256,7 @@ test.describe('«أسماء الله», one page', () => {
 
   test('the switch off: the appendix’s six without notes; a server without the list: the book’s 99 as before', async ({ page }) => {
     await allNames(page, 'ar', { readings: false })
-    await expect(page.getByTestId('names-appendix').locator('li')).toHaveCount(6)
+    await expect(page.getByTestId('names-appendix').locator('li')).toHaveCount(DATA.appendix.length)
     await expect(page.getByTestId('names-appendix').locator('.nm-note')).toHaveCount(0)
     await page.route('**/api/names/list', (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }))
     await page.goto('/today/names?lang=ar&theme=light')
@@ -271,8 +280,6 @@ test('320 at 130% text: none of the three scrolls sideways', async ({ page }) =>
       mo.observe(document, { childList: true, subtree: true })
     }
   })
-  const card = await home(page, 'ar', 2)
-  await noSideways(card, 320)
   await namePage(page, 'ar', 2)
   await noSideways(page.getByTestId('name-page'), 320)
   await allNames(page, 'ar')

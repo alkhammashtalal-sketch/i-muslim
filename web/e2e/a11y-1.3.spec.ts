@@ -11,9 +11,13 @@ import { expect, test, type Page } from '@playwright/test'
 import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
 import { noTip } from './helpers/no-tip'
 import { pastWelcome } from './past-welcome'
+import { workerRoutes } from './helpers/worker-data'
 
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
 test.use({ serviceWorkers: 'block' })
+// the reader's /api reads (the suras, the ayat and their tafsir, the hadiths) from the rows D1 is loaded from (data/processed,
+// PROCESSED_DIR): a preview of this branch's build answers them with no server (e2e/helpers/worker-data.ts)
+test.beforeEach(({ page }) => workerRoutes(page))
 
 const REPORT = process.env.A11Y_REPORT ?? ''
 const ONLY = process.env.A11Y_ONLY ? new Set(process.env.A11Y_ONLY.split(',')) : null
@@ -21,10 +25,11 @@ const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'ا�
 const MANIFEST = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../public/sounds/manifest.json'), 'utf8'))
 
 type Screen = { name: string; url: string; ready?: string; app?: boolean; open?: (p: Page) => Promise<unknown> }
-const settings = (p: Page) => p.locator('header .v2-actions button[aria-haspopup="dialog"]').last().click()
+const settings = (p: Page) => p.locator('[data-testid=mihrab-settings], header .v2-actions button[aria-haspopup="dialog"]').filter({ visible: true }).last().click()
 const sheet = (p: Page) => p.locator('dialog.sheet[open]').first().waitFor({ timeout: 15000 })
 const SCREENS: Screen[] = [
-  { name: 'home', url: '/', ready: '.day-date' },
+  // the default home, «السماء في المحراب» since add-on 0072-add255 §2 («الأصلي»'s date card is hidden under it)
+  { name: 'home', url: '/', ready: '[data-testid=mihrab-home]' },
   { name: 'settings', url: '/', open: async (p) => (await settings(p), await p.locator('dialog[open] .segmented').first().waitFor()) },
   {
     name: 'adhan-settings',
