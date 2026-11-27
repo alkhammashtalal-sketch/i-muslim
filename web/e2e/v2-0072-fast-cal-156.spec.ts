@@ -4,6 +4,7 @@ import readline from 'node:readline'
 import { expect, test, type Page } from '@playwright/test'
 import { FAST } from '../src/v2/daily/strings-fasting'
 import fasting from '../../data/fasting-days.json' with { type: 'json' }
+import { pinLook } from './helpers/look'
 
 // The fasting calendar (add-on 0072-add156 §2) in the app's own build (vite preview of build or build:native): the
 // marks on the days (a gold dot «يُستحب», a grey bar «لا يُصام», a ring «يُكره إفراده») and their legend, the sheet a
@@ -214,6 +215,8 @@ test('the date card: no «غدًا» line in the default build; with the switch 
   await page.clock.setFixedTime(new Date('2026-10-25T10:00:00+03:00'))
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route(/\/api\//, (r) => r.abort())
+  // «الأصلي»'s date card, the look this test was written for (the default is «السماء في المحراب» since add255 §2)
+  await pinLook(page)
   await page.goto('/?lang=ar')
   await expect(page.locator('.day-date')).toBeVisible()
   if (process.env.FAST_TOMORROW_CARD !== '1') {
