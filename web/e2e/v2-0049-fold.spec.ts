@@ -85,13 +85,14 @@ test('closing from below keeps the card\'s head in view', async ({ page }) => {
   expect(top).toBeGreaterThanOrEqual(-1)
 })
 
+// (the sura's section: its ayat carry data-sura too since add-on 0072-add76 §4, each opening the reader's ayah sheet)
 test('a recitation: the suras shown, the hadith alone folded; a link to a hadith opens its card', async ({ page }) => {
   await open(page, 'lang=ar&part=morning')
   const c = page.locator('[data-hadith="6082"]')
-  await expect(c.locator('.dhikr-quran [data-sura="112"]')).toBeVisible()
+  await expect(c.locator('.dhikr-quran section[data-sura="112"]')).toBeVisible()
   await c.locator('.dhikr-more').click()
   await expect(c.locator('.dhikr-fold .tool-text')).toBeVisible()
-  await expect(c.locator('.dhikr-quran [data-sura="112"]')).toBeVisible()
+  await expect(c.locator('.dhikr-quran section[data-sura="112"]')).toBeVisible()
   await shoot(page, 'card-6082-open-ar.png', '[data-hadith="6082"]')
   await open(page, 'lang=ar&part=evening&hadith=5490')
   await expect(page.locator('[data-hadith="5490"] .dhikr-more')).toHaveAttribute('aria-expanded', 'true')

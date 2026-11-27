@@ -89,7 +89,8 @@ async function checkCard(page: Page, c: Card) {
   await expect(link).toHaveAttribute('target', '_blank')
   await expect(link).toHaveAttribute('rel', 'noopener noreferrer')
   const lb = (await link.boundingBox())!
-  expect(lb.height).toBeGreaterThanOrEqual(44)
+  // 44 px, read back through the layout's sub-pixel units (43.99997 is 44)
+  expect(lb.height).toBeGreaterThanOrEqual(44 - 0.01)
   // The saying in the text face and the page's text ink; no motion.
   const st = await card.locator('.sl-text').evaluate((el) => {
     const s = getComputedStyle(el)
@@ -155,7 +156,7 @@ for (const width of [390, 320]) {
     await box.locator('summary').click()
     await expect(box.locator('.sl-explain-text')).toContainText(`قال ابن رجب: «${c.explain.text}»`)
     await expect(box.locator('a.sl-link')).toHaveAttribute('href', c.explain.url)
-    expect((await box.locator('summary').boundingBox())!.height).toBeGreaterThanOrEqual(44)
+    expect((await box.locator('summary').boundingBox())!.height).toBeGreaterThanOrEqual(44 - 0.01)
     expect(await cutOf(page)).toEqual([])
     if (width === 390) await shoot(page, 'card-25-390-explain.png')
   })

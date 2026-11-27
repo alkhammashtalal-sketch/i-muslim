@@ -24,7 +24,17 @@ async function captureAll(browser: Browser, baseURL: string, colorScheme: 'light
     await page.goto(url, { waitUntil: 'networkidle' })
     await page.evaluate(() => document.fonts.ready)
     await page.waitForTimeout(800)
-    shots.push({ theme: await page.locator('html').getAttribute('data-theme'), png: await page.screenshot() })
+    // the page settled: on a busy machine the default look's sky was still being drawn 800 ms in, and the day and night
+    // captures caught it at different moments (the home's sky 171,623 pixels apart up to 74 of 255 in the full run with
+    // the weather refused). Two captures 400 ms apart that are the same byte for byte, five tries at the most.
+    let png = await page.screenshot()
+    for (let k = 0; k < 5; k++) {
+      await page.waitForTimeout(400)
+      const again = await page.screenshot()
+      if (again.equals(png)) break
+      png = again
+    }
+    shots.push({ theme: await page.locator('html').getAttribute('data-theme'), png })
     await page.close()
   }
   await ctx.close()
