@@ -2710,10 +2710,19 @@ function heroCardIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, p: Ext
   const top = box.top
   const bottom = box.bottom
   const room = bottom - top
-  const plan = heroPlan(ctx, d, b, width, room, room, cfg, hLh + footH)
+  // the heading's ink over its line (Amiri's «من أقوال السلف» rises 4 px over a line of 1.45 at 40 px): kept in the frame
+  // (cards255: «تذهيب»'s story, saying 32, its heading 4 px over the window's top)
+  let headUp = 0
+  if (hFont) {
+    ctx.font = hFont
+    ctx.direction = 'rtl'
+    ctx.textBaseline = 'middle'
+    headUp = Math.max(0, Math.ceil(ctx.measureText(heading).actualBoundingBoxAscent - (hLh - cfg.head!.gap * k) / 2))
+  }
+  const plan = heroPlan(ctx, d, b, width, room, room, cfg, hLh + footH + headUp)
   if (!plan) return false
   const cx = (box.x0 + box.x1) / 2
-  let y = top + (room - plan.h) / 2
+  let y = top + Math.max(headUp, (room - plan.h + headUp) / 2)
   const draw: LinesDraw = (c, role, lines, x, y0, lh, font, color, align) => {
     inkHalo = cfg.halo ?? null
     inkShadow = cfg.shadow ?? null
@@ -2747,7 +2756,10 @@ function footPair(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, slot: Slo
     const m = ctx.measureText(t)
     return m.actualBoundingBoxLeft + m.actualBoundingBoxRight
   }
-  while (px > CHROME && wOf(o.appName) + gap() + wOf(num) > slot.w) px -= 1
+  const over = () => wOf(o.appName) + gap() + wOf(num) > slot.w
+  // «مسلم» never under 40 px (add-on 0072-add199 §1)
+  const least = Math.max(CHROME, 40)
+  while (px > least && over()) px -= 1
   const wa = wOf(o.appName)
   const wn = wOf(num)
   const total = wa + gap() + wn
