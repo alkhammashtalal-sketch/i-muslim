@@ -3,18 +3,20 @@
 // drawn at a time, off screen, by the home's own page (MihrabHome in preview mode); once its chunks are in, the section's
 // box is copied as still markup and the live page goes, so a row of options costs one live page at most. Kept per skin,
 // language and size (and the city: a new city or language draws them again). Lazy: only the options on screen and one
-// beyond ask for a drawing; until theirs is ready, a paper placeholder.
+// beyond ask for a drawing; until theirs is ready, a paper placeholder. The same pictures serve «مظهر يومك» (thumbs255):
+// its looks of add255, «تصميمي» and the entry card's two pages (sky/LookSettings.tsx), so no look is a picture of text.
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from 'react'
 import { usePlace } from '../../daily/place'
 import type { LookDef } from '../sections/registry'
-import { defOf, type Design } from './model'
+import './thumbs.css'
 
 type Shot = { html: string; top: number; height: number }
-/** The cache: by `${skins}|${section}|${lang}|${city}` (the size is the scale it is shown at, so one drawing serves
+/** The cache: by `${look}:${skins}|${section}|${lang}|${city}` (the size is the scale it is shown at, so one drawing serves
  *  every size of the same section). Bounded: the oldest go first. */
 const cache = new Map<string, Shot>()
 const CACHE_MAX = 48
-const queue: { key: string; design: Design; section: string }[] = []
+type Job = { key: string; def: LookDef; section: string }
+const queue: Job[] = []
 const subs = new Set<() => void>()
 let version = 0
 const tell = () => {
@@ -27,9 +29,9 @@ const snap = () => version
 /** For the tests: how many drawings are kept. */
 export const thumbCacheSize = () => cache.size
 
-function want(key: string, design: Design, section: string) {
+function want(key: string, def: LookDef, section: string) {
   if (cache.has(key) || queue.some((q) => q.key === key)) return
-  queue.push({ key, design, section })
+  queue.push({ key, def, section })
   tell()
 }
 function drop(key: string) {
@@ -37,13 +39,14 @@ function drop(key: string) {
   if (i >= 0) queue.splice(i, 1)
 }
 
-const keyOf = (design: Design, section: string, lang: string, city: string) => `${Object.values(defOf(design).skins).join(',')}|${section}|${lang}|${city}`
+const keyOf = (def: LookDef, section: string, lang: string, city: string) => `${def.id}:${Object.values(def.skins).join(',')}|${section}|${lang}|${city}`
 
-/** One option's picture: the section of `design`'s page, scaled to `w`×`h`. */
-export function Thumb({ design, section, lang, w, h }: { design: Design; section: string; lang: string; w: number; h: number }) {
+/** One picture: the section of the look `def`'s page ('page': the page from its top), scaled to `w`×`h`. Used by the
+ *  builder's options (with builder/model.ts defOf) and by «مظهر يومك»'s looks and entry card (LookSettings.tsx). */
+export function Thumb({ def, section, lang, w, h }: { def: LookDef; section: string; lang: string; w: number; h: number }) {
   const [place] = usePlace()
   const city = place ? `${place.lat.toFixed(2)},${place.lng.toFixed(2)}` : '-'
-  const key = keyOf(design, section, lang, city)
+  const key = keyOf(def, section, lang, city)
   useSyncExternalStore(subscribe, snap)
   const shot = cache.get(key)
   const box = useRef<HTMLSpanElement>(null)
@@ -58,7 +61,7 @@ export function Thumb({ design, section, lang, w, h }: { design: Design; section
   }, [w])
   useEffect(() => {
     if (!seen || shot) return
-    want(key, design, section)
+    want(key, def, section)
     return () => drop(key)
   }, [seen, shot, key]) // eslint-disable-line react-hooks/exhaustive-deps
   // the drawn width (a card that grows with the screen: its own width)
@@ -111,9 +114,8 @@ export function ThumbFactory({ page }: { page: (def: LookDef) => ReactNode }) {
   return job ? <Drawing key={job.key} job={job} page={page} /> : null
 }
 
-function Drawing({ job, page }: { job: { key: string; design: Design; section: string }; page: (def: LookDef) => ReactNode }) {
+function Drawing({ job, page }: { job: Job; page: (def: LookDef) => ReactNode }) {
   const ref = useRef<HTMLDivElement>(null)
-  const def = defOf(job.design)
   useLayoutEffect(() => {
     let alive = true
     let tries = 0
@@ -156,7 +158,7 @@ function Drawing({ job, page }: { job: { key: string; design: Design; section: s
   }, [job.key]) // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div ref={ref} className="bd-factory bd-page" inert aria-hidden="true">
-      {page(def)}
+      {page(job.def)}
     </div>
   )
 }

@@ -246,7 +246,7 @@ function BaseStep({ b, d, lang, onBase }: { b: BuilderText; d: Design; lang: str
           return (
             <button key={base} type="button" role="radio" aria-checked={on} className={`bd-opt is-big${on ? ' is-on' : ''}`} onClick={() => onBase(base)} aria-label={fillB(b.optionAria, { name, state: on ? b.selected : b.notSelected, n: new Intl.NumberFormat(numberLocale(lang)).format(1), total: new Intl.NumberFormat(numberLocale(lang)).format(total) })} data-testid={`builder-base-${base}`}>
               <span className="bd-opt-pic">
-                <Thumb design={DEFAULTS[base]} section="page" lang={lang} w={183} h={340} />
+                <Thumb def={defOf(DEFAULTS[base])} section="page" lang={lang} w={183} h={340} />
                 {on && <Tick />}
               </span>
               <span className="bd-opt-name">
@@ -312,7 +312,7 @@ function StepView({ b, step, id, d, def, lang, tab, setTab, page, changed, onPic
             return (
               <button key={o} type="button" className={`bd-opt${on ? ' is-on' : ''}${ok ? '' : ' is-off'}`} onClick={() => onPick(key, o)} aria-label={fillB(b.optionAria, { name, state: on ? b.selected : b.notSelected, n: num(step + 1), total: num(STEPS.length) }) + (ok ? '' : `، ${base === 'sky' ? b.withSky : b.withPaper}`)} data-testid={`builder-opt-${o}`} data-fits={ok ? '1' : '0'}>
                 <span className="bd-opt-pic">
-                  <Thumb design={thumbD} section={key === 'crest' ? 'hero' : id} lang={lang} w={84} h={124} />
+                  <Thumb def={defOf(thumbD)} section={key === 'crest' ? 'hero' : id} lang={lang} w={84} h={124} />
                   {on && <Tick />}
                 </span>
                 <span className="bd-opt-name">

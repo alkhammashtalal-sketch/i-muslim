@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest'
+import fs from 'node:fs'
+import path from 'node:path'
 import { DEFAULTS, DESIGN_KEYS, OPTIONS, STEPS, choose, defOf, designOf, draftOf, fits, optionsOf, rebase, startOf } from '../../web/src/v2/home/builder/model'
 import { builderText, BUILDER_KEYS, fillB } from '../../web/src/v2/home/builder/strings'
 import SO_PACK from '../../web/src/i18n/packs/so.json'
@@ -118,5 +120,33 @@ describe('the lines (add256 §6)', () => {
     expect(builderText('so').title).not.toBe(builderText('en').title)
     expect(BUILDER_KEYS.length).toBe(45)
     expect(fillB(builderText('ar').optionAria, { name: 'س', state: 'محدد', n: '٣', total: '٧' })).toBe('س، محدد، الخطوة ٣ من ٧')
+  })
+})
+
+// thumbs255 (add256 §4 in «مظهر يومك»): the looks of add255, «تصميمي» and the entry card's two pages are drawn live from
+// their skins (builder/Thumbs.tsx), never a picture with Arabic text; the earlier looks keep their pictures for now.
+describe('«مظهر يومك»: the new looks drawn live (thumbs255)', () => {
+  const WEB = path.resolve(__dirname, '../../web')
+  const src = (f: string) => fs.readFileSync(path.join(WEB, f), 'utf8')
+  it('LookSettings draws the add255 looks, «تصميمي» and the entry card with Thumb, and keeps no picture of them', () => {
+    const s = src('src/v2/home/sky/LookSettings.tsx')
+    expect(s).toMatch(/isNewLook\(id\) \? <Thumb def=\{lookOf\(id, variantSkins\(id, arch, crest\)\)\} section="page"/)
+    expect(s).toMatch(/<Thumb def=\{defOf\(designOf\(mine\) \?\? DEFAULTS\.paper\)\} section="page"/)
+    expect(s).toMatch(/<Thumb def=\{lookOf\('mihrab'\)\} section="page"/)
+    expect(s).toMatch(/<Thumb def=\{lookOf\('sky1'\)\} section="page"/)
+    expect(s).not.toMatch(/thumb-(mihrab|codex|sky\d)/)
+    // the drawings are made only while the settings show
+    expect(s).toMatch(/\{open && page && createPortal\(<ThumbFactory page=\{page\} \/>, document\.body\)\}/)
+    for (const id of ['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3']) expect(fs.existsSync(path.join(WEB, `public/sky/thumb-${id}.webp`)), id).toBe(false)
+  })
+  it('the entry card and the grid draw the same page for the two bases as the builder’s first step (one drawing each)', () => {
+    expect(defOf(DEFAULTS.paper).skins).toEqual(LOOKS.mihrab.skins)
+    expect(defOf(DEFAULTS.sky).skins).toEqual(LOOKS.sky1.skins)
+  })
+  it('Thumbs takes a look, not the builder’s design, so «مظهر يومك» needs no builder screen; its styles travel with it', () => {
+    const t = src('src/v2/home/builder/Thumbs.tsx')
+    expect(t).not.toMatch(/from '\.\/model'/)
+    expect(t).toMatch(/import '\.\/thumbs\.css'/)
+    expect(src('src/v2/home/builder/thumbs.css')).toMatch(/\.bd-factory \{/)
   })
 })

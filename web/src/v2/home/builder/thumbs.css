@@ -1,0 +1,33 @@
+/* The live thumbnails (Thumbs.tsx, add-on 0072-add256 §4), shared by «صمّم صفحتك» and «مظهر يومك» (LookSettings.tsx). */
+/* a thumbnail: paper until its drawing is ready */
+.bd-thumb {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: radial-gradient(120% 80% at 50% 0%, #fbf5e6, #efe3c6);
+}
+.bd-thumb-in {
+  position: absolute;
+  top: 0;
+  inset-inline-start: 0;
+  width: 430px;
+  transform-origin: top left;
+  pointer-events: none;
+}
+[dir='rtl'] .bd-thumb-in {
+  transform-origin: top right;
+}
+
+/* the page at the board's 430 (the builder's preview and the drawings) */
+.bd-page {
+  width: 430px;
+  pointer-events: none;
+  user-select: none;
+}
+/* where each drawing is made: off screen, unseen */
+.bd-factory {
+  position: fixed;
+  top: 0;
+  left: -10000px;
+  visibility: hidden;
+}
