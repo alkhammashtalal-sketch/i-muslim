@@ -7,7 +7,7 @@
 //     from its side, a short lapis rule between texts;
 //   C «الهندسة»: a colour by what the card holds (./model.ts Tone), the eight-pointed star in a faint lattice and one
 //     large, a band on the reading side with the number, the references in chips.
-// The only pictures are the painting's own (welcome-B4.webp: its lapis, its corner spandrel) and its shamsa
+// The only pictures are the painting's own (welcome-B5.webp since add257: its lapis, its corner spandrel) and its shamsa
 // (medallion.png), drawn from the app's files: nothing from the network. The splitting, the sources, «١ من ٦», the
 // closing card with the icon and the QR code, and the three sizes are the same in the three; on the story and the square
 // the space is laid out anew, nothing is stretched. Every text is drawn as it was given: lines break between words only,
@@ -75,8 +75,10 @@ export const LAPIS_SOLID = '#1a2e56'
 /** The ornament palette of the app (styles/tokens.css). */
 const ORN = { gold: '#c9a24a', goldDark: '#8c6d2a', azure: '#1e3a6b', white: '#fbf7ec', teal: '#3a8c84', coral: '#b5523a', ink: '#2a1e14' }
 
-/** The welcome painting (1320 × 2857) and the parts of it the cards take, drawn from it as they are. */
-const PAINTING_SRC = '/art/welcome-B4.webp'
+/** The welcome painting (1320 × 2857) and the parts of it the cards take, drawn from it as they are. Since add-on
+ *  0072-add257 the app carries welcome-B5 alone (B4 left the bundle): its lapis under the flowers is B4's to the pixel,
+ *  its spandrel not (the lowered arch); used only behind the development switch above, never in a build. */
+const PAINTING_SRC = '/art/welcome-B5.webp'
 /** Its lapis with no star or flower: the ground under the flowers. */
 const LAPIS = { x: 110, y: 2540, w: 1100, h: 200 }
 /** Its arabesque spandrel in the top corner, above the arch. */

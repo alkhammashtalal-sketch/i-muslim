@@ -1,11 +1,13 @@
 # The widgets' and the name card's sky texture (add-on 0072-add53, Talal's decision of 31 October): the lapis of the
-# approved welcome painting (web/public/art/welcome-B4.webp, 1320 x 2857) cut at its own resolution from the largest
+# approved welcome painting (welcome-B4.webp, 1320 x 2857; since add-on 0072-add257 the app carries welcome-B5.webp,
+# whose pixels in this region are B4's to the pixel: B5 differs from B4 only in x 100..1219, y 79..1504) cut at its own
+# resolution from the largest
 # region with no star, no gold and no plant in it: the ground under the garden, inside the inner gold frame
 # (x 100..1221, y 2511..2764; 1121 x 253 px). Its tone is the date card's sky's own (mean RGB 26/46/85 against 23/45/90).
 # Nothing is painted over, scaled or recompressed: the output is lossless PNG, every pixel the painting's. Drawn once
 # as cover (never tiled); the stars are drawn over it in code (Theme.swift SkyStars, WidgetPainter.java skyStars,
 # web/src/v2/daily/names/sky-stars.ts with SkyStarsLayer in NameCard.tsx).
-# Usage: python3 web/scripts/sky-lapis-cut.py web/public/art/welcome-B4.webp <out.png> [<out.png> ...]
+# Usage: python3 web/scripts/sky-lapis-cut.py web/public/art/welcome-B5.webp <out.png> [<out.png> ...]
 import sys
 import numpy as np
 from PIL import Image

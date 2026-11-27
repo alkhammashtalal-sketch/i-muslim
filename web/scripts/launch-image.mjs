@@ -2,7 +2,9 @@
 // Talal's two marks, without what changes with the language (the tagline, the pill, «ابدأ»). Drawn by WebKit, the
 // iPhone's engine, on a preview of next (never the live link), at the painting's own size, 1320 × 2857 (the 3× of
 // 440 × 952.33), so the painting's pixels stay its own; then checked in the same page: every pixel outside «مسلم» and
-// the marks is the painting's (/art/welcome-B4.webp), or nothing is written.
+// the marks is the painting's (/art/welcome-B5.webp since add-on 0072-add257), or nothing is written.
+// Since add257 the reference under the ring, the pill and «ابدأ» are what is left out (the tagline is gone), and the
+// island's rim (drawn only in the app, on the Dynamic Island phones).
 //   node web/scripts/launch-image.mjs <https preview>   (WebKit wants https here: wr.sh dev --env next --local-protocol https)
 import fs from 'node:fs'
 import path from 'node:path'
@@ -16,7 +18,7 @@ const browser = await webkit.launch()
 const ctx = await browser.newContext({ viewport: { width: 1320, height: 2857 }, deviceScaleFactor: 1, serviceWorkers: 'block', ignoreHTTPSErrors: true, bypassCSP: true })
 const page = await ctx.newPage()
 await page.goto(`${BASE}/?lang=ar`, { waitUntil: 'domcontentloaded' })
-await page.addStyleTag({ content: '.wl-tagline, .wl-lang, .wl-start { visibility: hidden !important; }' })
+await page.addStyleTag({ content: '.wl-ref, .wl-lang, .wl-start, .wl-isle { visibility: hidden !important; }' })
 await page.locator('.wl-drawn').waitFor()
 await page.evaluate(() => document.fonts.ready)
 await page.waitForTimeout(500)
@@ -32,7 +34,7 @@ const outside = await page.evaluate(async (data) => {
     return g.getImageData(0, 0, 1320, 2857).data
   }
   const a = pixels(await load(data))
-  const b = pixels(await load('/art/welcome-B4.webp'))
+  const b = pixels(await load('/art/welcome-B5.webp'))
   const boxes = [...document.querySelectorAll('.wl-name, .wl-mark')].map((el) => {
     const r = el.getBoundingClientRect()
     const m = el.matches('.wl-name') ? parseFloat(getComputedStyle(el).fontSize) / 2 : 4
