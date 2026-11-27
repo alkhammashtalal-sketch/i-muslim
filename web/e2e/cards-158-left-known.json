@@ -379,15 +379,13 @@
    "hadith"
   ],
   "hadith en tadhhib post": [
-   "hadith",
-   "meaning-tr"
+   "hadith"
   ],
   "hadith en tadhhib story": [
    "hadith"
   ],
   "hadith en tadhhib square": [
-   "hadith",
-   "meaning-tr"
+   "hadith"
   ],
   "hadith en goldleaf post": [
    "hadith"
@@ -707,6 +705,18 @@
   ],
   "hadith hi tashjir story": [
    "hadith"
+  ],
+  "hadith ar goldleaf story": [
+   "hadith"
+  ],
+  "hadith ar kufic story": [
+   "hadith"
+  ],
+  "hadith en goldleaf story": [
+   "hadith"
+  ],
+  "hadith en kufic story": [
+   "hadith"
   ]
  },
  "newly_left_add258_add259": {
@@ -719,8 +729,13 @@
    "hadith hi mamluk story": "the hadith: held on rc3 (room 849, 9 cards), no cut the rules allow now (room 1202) (add258)",
    "hadith hi tashjir story": "the hadith: held on rc3 (room 822, 9 cards), no cut the rules allow now (room 1158) (add258)",
    "name en goldleaf square": "the tafsir: held on rc3 (room 506), not held now (room 547): a piece of 10 letters in the cut; Ibn Kathir now held (add259 §1)",
-   "name hi goldleaf square": "the tafsir: held on rc3 (room 506), not held now (room 547): a piece of 10 letters in the cut (add259 §1)"
+   "name hi goldleaf square": "the tafsir: held on rc3 (room 506), not held now (room 547): a piece of 10 letters in the cut (add259 §1)",
+   "hadith ar kufic story": "the hadith (HadeethEnc, 455 letters, isnad 63): held on rc3 (room 859, 5 cards), no cut the rules allow now (room 1192) (add258)",
+   "hadith ar goldleaf story": "the hadith: held on rc3, no cut the rules allow now (add258; measured by the spec with the data, 28 November)",
+   "hadith en goldleaf story": "the hadith: held on rc3, no cut the rules allow now (add258; measured by the spec with the data, 28 November)",
+   "hadith en kufic story": "the hadith: held on rc3, no cut the rules allow now (add258; measured by the spec with the data, 28 November)"
   },
-  "outside_this_spec": "HadeethEnc 3041 on «إزنيق» post (Arabic): held on rc3 (its meaning 65, 61, 97, 57, 63 letters, room 762), not now (101, 25, …, room 804): drawn in «المخطوطة» (add259 §1)"
+  "outside_this_spec": "HadeethEnc 3041 on «إزنيق» post (Arabic): held on rc3 (its meaning 65, 61, 97, 57, 63 letters, room 762), not now (101, 25, …, room 804): drawn in «المخطوطة» (add259 §1)",
+  "held_now": "«تذهيب» post and square, the English hadith set: its HadeethEnc translation («meaning-tr») now held (add259)"
  }
 }
