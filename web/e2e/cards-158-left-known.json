@@ -137,7 +137,8 @@
    "saadi"
   ],
   "ayah hi mamluk square": [
-   "ayah"
+   "ayah",
+   "saadi"
   ],
   "ayah hi zellige post": [
    "ayah"
@@ -546,7 +547,7 @@
   "name en goldleaf square": [
    "evidence",
    "heart",
-   "katheer"
+   "tafsir"
   ],
   "name en tashjir post": [
    "heart"
@@ -589,7 +590,8 @@
   ],
   "name hi goldleaf square": [
    "evidence",
-   "heart"
+   "heart",
+   "tafsir"
   ],
   "name hi tashjir post": [
    "heart"
@@ -693,6 +695,32 @@
   ],
   "salaf hi kufic square": [
    "saying"
+  ],
+  "hadith hi goldleaf story": [
+   "hadith"
+  ],
+  "hadith hi kufic story": [
+   "hadith"
+  ],
+  "hadith hi mamluk story": [
+   "hadith"
+  ],
+  "hadith hi tashjir story": [
+   "hadith"
   ]
+ },
+ "newly_left_add258_add259": {
+  "decision": "Decision 382 (the coordinator, 28 November 2026): added as measured, the layout not tuned to hold them. Decision 83: a set the design cannot hold is drawn in «المخطوطة» with the builder's line.",
+  "measured": "28 November 2026, vite dev, model.layoutSectionX on the builder's own set (e2e/zz probe), rc3 (65d6ada52) against cards258-1.3.1; room = the card's room for text in px",
+  "sets": {
+   "ayah hi mamluk square": "al-Saʿdi: held on rc3 (room 448, 33 cards), not held now (room 498): one piece of 25 letters in the cut (add259 §1)",
+   "hadith hi goldleaf story": "the hadith: held on rc3 (room 843, 10 cards), no cut the rules allow now (room 1087) (add258)",
+   "hadith hi kufic story": "the hadith: held on rc3 (room 859, 8 cards), no cut the rules allow now (room 1192) (add258)",
+   "hadith hi mamluk story": "the hadith: held on rc3 (room 849, 9 cards), no cut the rules allow now (room 1202) (add258)",
+   "hadith hi tashjir story": "the hadith: held on rc3 (room 822, 9 cards), no cut the rules allow now (room 1158) (add258)",
+   "name en goldleaf square": "the tafsir: held on rc3 (room 506), not held now (room 547): a piece of 10 letters in the cut; Ibn Kathir now held (add259 §1)",
+   "name hi goldleaf square": "the tafsir: held on rc3 (room 506), not held now (room 547): a piece of 10 letters in the cut (add259 §1)"
+  },
+  "outside_this_spec": "HadeethEnc 3041 on «إزنيق» post (Arabic): held on rc3 (its meaning 65, 61, 97, 57, 63 letters, room 762), not now (101, 25, …, room 804): drawn in «المخطوطة» (add259 §1)"
  }
 }
