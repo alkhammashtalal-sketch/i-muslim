@@ -6,9 +6,9 @@ import { openCard } from './helpers/yourday-open'
 
 // «من أقوال السلف» on the home page (reply 0072 item 11; add-on 0072-add4): one card a day by the Riyadh date, under
 // «يومك» after «اسم من أسماء الله», in the Arabic interface only. By a fixed clock: day 0 (1 January 2026) is card 32
-// (عوف بن مالك, add-on 0072-add157 §5.1: it replaced the «يُروى عن» card 1, with «ثبوت الإسناد»), day 5 a «قال» card (8,
-// طلق بن حبيب), day 3 card 35 (ابن عمر, with «التوضيح» to HadeethEnc 4704), day 21 the gloss (23), day 10 «المَلِك»
-// (13). The source line «الكتاب» لمؤلفه، ج…، ص… (add-on 0072-add7 §3.4). At 390 and 320, at 100% and 135% text: the card whole and nothing of it cut; the link a 44 px target opening
+// (عوف بن مالك, add-on 0072-add157 §5.1: it replaced the «يُروى عن» card 1, with «ثبوت الإسناد»); each other card on its
+// own day, its place in the list (dayOf): a «قال» card (8, طلق بن حبيب), card 35 (ابن عمر, with «التوضيح» to HadeethEnc
+// 4704), the gloss (23), «المَلِك» (13). The source line «الكتاب» لمؤلفه، ج…، ص… (add-on 0072-add7 §3.4). At 390 and 320, at 100% and 135% text: the card whole and nothing of it cut; the link a 44 px target opening
 // outside; the eight languages whose method 2 rows were drafts (am, ha, ku, ml, ps, so, ta, yo) with the card since their rows' review by another model (add-on 0072-add181 §5; before it, add-on 0072-add163 §ب kept it off). The card needs no server: its words are data/salaf-daily.json's.
 //   npx vite preview --port 4193 && BASE_URL=http://127.0.0.1:4193 npx playwright test e2e/v2-0072-salaf.spec.ts --project=mobile
 // SHOTS=<dir> also saves the card at 390 (ar, by day and with the phone on dark: the app is day only, reply 0043-add7)
@@ -22,6 +22,10 @@ const HEIGHT: Record<number, number> = { 390: 844, 320: 568 }
 /** Noon in Riyadh, `d` days after the rotation's epoch. */
 const dayAt = (d: number) => new Date(Date.parse(`${data.epoch}T09:00:00Z`) + d * 86_400_000)
 const cardOf = (n: number) => data.cards.find((c) => c.n === n) as Card
+/** A card's day: its place in the list (salaf-model.ts salafIndex). Read from the list, not written as a number: the
+ *  reviews withdrew cards before some of these (decisions 41 and 51: cards 34 and 45 among them, eed486f0a), moving
+ *  their days and not the cards. */
+const dayOf = (n: number) => data.cards.findIndex((c) => c.n === n)
 const EIGHT = ['am', 'ha', 'ku', 'ml', 'ps', 'so', 'ta', 'yo']
 type M2Salaf = { salaf: { labels: { title: string }; cards: Record<string, { text: string }> } }
 const M2 = (lang: string) => JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, `../../data/method2/web/${lang}.json`), 'utf8')) as M2Salaf
@@ -85,7 +89,8 @@ async function checkCard(page: Page, c: Card) {
   await expect(link).toHaveAttribute('target', '_blank')
   await expect(link).toHaveAttribute('rel', 'noopener noreferrer')
   const lb = (await link.boundingBox())!
-  expect(lb.height).toBeGreaterThanOrEqual(44)
+  // 44 px, read back through the layout's sub-pixel units (43.99997 is 44)
+  expect(lb.height).toBeGreaterThanOrEqual(44 - 0.01)
   // The saying in the text face and the page's text ink; no motion.
   const st = await card.locator('.sl-text').evaluate((el) => {
     const s = getComputedStyle(el)
@@ -124,14 +129,15 @@ for (const width of [390, 320]) {
     if (width === 390) await shoot(page, 'card-32-390-day.png')
   })
 
-  test(`ar at ${width}: day 3, card 35 (ابن عمر): «التوضيح» opens HadeethEnc 4704 in the app`, async ({ page }) => {
-    await open(page, 'ar', width, 3)
+  test(`ar at ${width}: card 35 (ابن عمر): «التوضيح» opens HadeethEnc 4704 in the app`, async ({ page }) => {
+    await open(page, 'ar', width, dayOf(35))
     await checkCard(page, cardOf(35))
     const proof = page.getByTestId('salaf-proof')
     await expect(proof).toHaveText('ثبوت الإسناد')
     await expect(proof).toHaveAttribute('href', 'https://hadeethenc.com/ar/browse/hadith/4704')
     await expect(proof).toHaveAttribute('target', '_blank')
-    expect((await proof.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+    // 44 px, read back through the layout's sub-pixel units (43.99997 is 44)
+    expect((await proof.boundingBox())!.height).toBeGreaterThanOrEqual(44 - 0.01)
     const ex = page.getByTestId('salaf-explain')
     await expect(ex).toHaveText('التوضيح')
     await expect(ex).toHaveAttribute('href', '/hadith/4704')
@@ -141,8 +147,8 @@ for (const width of [390, 320]) {
     await expect(page).toHaveURL(/\/hadith\/4704(\?|$)/)
   })
 
-  test(`ar at ${width}: day 20, card 25 (مطرف): «التوضيح» opens Ibn Rajab's words from the same page`, async ({ page }) => {
-    await open(page, 'ar', width, 20)
+  test(`ar at ${width}: card 25 (مطرف): «التوضيح» opens Ibn Rajab's words from the same page`, async ({ page }) => {
+    await open(page, 'ar', width, dayOf(25))
     const c = cardOf(25) as Card & { explain: { text: string; url: string } }
     await checkCard(page, c)
     const box = page.getByTestId('salaf-explain-quote')
@@ -150,13 +156,13 @@ for (const width of [390, 320]) {
     await box.locator('summary').click()
     await expect(box.locator('.sl-explain-text')).toContainText(`قال ابن رجب: «${c.explain.text}»`)
     await expect(box.locator('a.sl-link')).toHaveAttribute('href', c.explain.url)
-    expect((await box.locator('summary').boundingBox())!.height).toBeGreaterThanOrEqual(44)
+    expect((await box.locator('summary').boundingBox())!.height).toBeGreaterThanOrEqual(44 - 0.01)
     expect(await cutOf(page)).toEqual([])
     if (width === 390) await shoot(page, 'card-25-390-explain.png')
   })
 
-  test(`ar at ${width}: a «قال» day (6 January, card 8)`, async ({ page }) => {
-    await open(page, 'ar', width, 5)
+  test(`ar at ${width}: a «قال» day (card 8)`, async ({ page }) => {
+    await open(page, 'ar', width, dayOf(8))
     await checkCard(page, cardOf(8))
     expect(await cutOf(page)).toEqual([])
     if (width === 390) await shoot(page, 'qala-8-390-day.png')
@@ -170,14 +176,16 @@ for (const width of [390, 320]) {
   })
 
   test(`ar at ${width}: the gloss lighter (card 23) and «المَلِك» (card 13)`, async ({ page }) => {
-    await open(page, 'ar', width, 21)
+    await open(page, 'ar', width, dayOf(23))
     await checkCard(page, cardOf(23))
     const gloss = page.getByTestId('salaf-day').locator('.sl-gloss')
     await expect(gloss).toHaveText('-يعني: كتبه-')
     expect(await gloss.evaluate((el) => getComputedStyle(el).color)).toBe('rgb(107, 97, 83)')
     if (width === 390) await shoot(page, 'gloss-23-390-day.png')
-    await page.clock.setFixedTime(dayAt(10))
+    await page.clock.setFixedTime(dayAt(dayOf(13)))
     await page.reload()
+    // folded again after the reload (add-on 0072-add177 §0): opened as the reader does
+    await openCard(page, 'salaf')
     await checkCard(page, cardOf(13))
     expect(await cutOf(page)).toEqual([])
     if (width === 390) await shoot(page, 'malik-13-390-day.png')
@@ -185,7 +193,7 @@ for (const width of [390, 320]) {
 
   for (const scale of ['130%', '135%'])
     test(`ar at ${width}, text ${scale}: the longest saying whole (card 11)`, async ({ page }) => {
-      await open(page, 'ar', width, 8, scale)
+      await open(page, 'ar', width, dayOf(11), scale)
       expect(await page.evaluate(() => document.documentElement.style.fontSize)).toBe(scale)
       await checkCard(page, cardOf(11))
       expect(await cutOf(page)).toEqual([])
@@ -223,12 +231,13 @@ for (const width of [390, 320]) {
 }
 
 test('ar at 390 with the phone on dark: the same day look (the app is day only, reply 0043-add7)', async ({ page }) => {
-  await open(page, 'ar', 390, 5, undefined, true)
+  await open(page, 'ar', 390, dayOf(8), undefined, true)
   await checkCard(page, cardOf(8))
   expect(await cutOf(page)).toEqual([])
   await shoot(page, 'qala-8-390-dark.png')
   await page.clock.setFixedTime(dayAt(0))
   await page.reload()
+  await openCard(page, 'salaf')
   await checkCard(page, cardOf(32))
   await shoot(page, 'card-32-390-dark.png')
 })

@@ -27,6 +27,9 @@ const SOURCES = registry.sources as Src[]
 const CHECKED = { checked_at: '2026-11-01', pending: [], meaning: null, mukhtasar: null }
 async function stubStatus(page: Page, body: unknown = CHECKED) {
   await page.route('**/api/sources/status*', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(body) }))
+  // Quran Foundation's extras off, as these checks are written («off here» below): the server's QF_EXTRAS (GET
+  // /api/qf/extras, add-on 0072-add71) is a setting of the server under test, and next has it on
+  await page.route('**/api/qf/extras', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ reciters: false, pages: false, sync: false, wbw: false }) }))
 }
 async function catchReports(page: Page) {
   const sent: unknown[] = []

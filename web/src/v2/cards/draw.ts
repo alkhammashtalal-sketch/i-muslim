@@ -2163,7 +2163,10 @@ const TADHHIB_INK = '#1c1206'
 const TADHHIB_HALO = 'rgba(255, 244, 214, 0.75)'
 /** «تشجير»'s inks (add-on 0072-add186 §3): an ivory white with a faint dark shadow under its letters, the labels a light
  *  gold. */
-const TASHJIR = { ink: '#fbf5e4', label: '#ecd89a', shadow: 'rgba(28, 20, 0, 0.55)' }
+// `cover`: the cover's labels in the shamsa («من أقوال السلف» over the title, «مسلم» under it), a lighter tone of the
+// labels' gold: in the label gold they read 4.07–4.38:1 on the shamsa's worst ground under them, by title and language
+// (e2e/v2-0072-cards-158, F-reg2), under AA (CLAUDE.md §8) and the 4.5:1 add-on 0072-add199 asks of «مسلم»
+const TASHJIR = { ink: '#fbf5e4', label: '#ecd89a', cover: '#f8edcc', shadow: 'rgba(28, 20, 0, 0.55)' }
 /** «النجمة المملوكية»'s inks, as its art writes them (./designs-r7.ts MP). */
 const MAMLUK_INK = { gold: MP.goldLight, ivory: MP.ivory }
 /** «زليج»'s inks (add-on 0072-add188 §6): the text a dark green, the kicker and the foot a turquoise of the zellige. */
@@ -2208,7 +2211,7 @@ const COVER_ILL: Partial<Record<Style, CoverIll>> = {
   mamluk: { title: FACES.reemB, kick: FACES.reemB, titleMax: 118, lines: 2, kickPx: 44 },
   // add-on 0072-add186 §1: the title on two large lines (about two and a half times) in the middle of the shamsa, the
   // kicker over it and «مسلم» under it, all inside the shamsa clear of its top
-  tashjir: { titleMax: 116, lines: 2, kickPx: 42, appPx: SIGN_PX, ink: TASHJIR.ink, small: TASHJIR.label, shadow: TASHJIR.shadow, box: (d) => ({ x0: d.box.x0, x1: d.box.x1, top: d.ill!.crown.y0 + 10, bottom: d.ill!.foot.y1 - 2 }) },
+  tashjir: { titleMax: 116, lines: 2, kickPx: 42, appPx: SIGN_PX, ink: TASHJIR.ink, small: TASHJIR.cover, shadow: TASHJIR.shadow, box: (d) => ({ x0: d.box.x0, x1: d.box.x1, top: d.ill!.crown.y0 + 10, bottom: d.ill!.foot.y1 - 2 }) },
   // add-on 0072-add185 §1: the block in the middle of the gold the cartouche shows (it runs past the card's edge, so not the
   // card's middle), the kicker over the title, the title about two and a half times larger in Amiri bold, «مسلم» under it
   goldleaf: { title: FACES.amiriB, kick: FACES.amiriB, app: FACES.amiriB, titleMax: 124, lines: 2, kickPx: 46, appPx: SIGN_PX, ink: TADHHIB_INK, small: TADHHIB_INK, halo: TADHHIB_HALO, center: true, box: (d) => ({ x0: d.box.x0 + 80, x1: d.box.x1 + 80, top: d.box.top, bottom: d.box.bottom }) },

@@ -9,8 +9,8 @@ import { HAS_HADITH, hadithLinesOf } from '../../worker/test/hadith-data'
 // German at 390: on a hadith page, its share card, a dhikr and the salaf card. HadeethEnc 3008 has rows in English,
 // Urdu and French (their grade and takhrij shown as they are, unmarked) and none in German (the reviewed method 2 line,
 // marked «ترجمة آلية»); the Arabic grade and takhrij stay verbatim everywhere, and the Arabic page is as it was. The
-// salaf card: day 3 is card 35, Ibn ʿUmar's words in HadeethEnc's own translation (4704) under the Arabic; day 0 is
-// card 32, our translation, marked. A language still in draft (Amharic) has no card.
+// salaf card: card 35 (day 2 since decision 51), Ibn ʿUmar's words in HadeethEnc's own translation (4704) under the
+// Arabic; day 0 is card 32, our translation, marked. A language still in draft (Amharic) has no card.
 //   npx vite preview --port 4161 && BASE_URL=http://localhost:4161 SHOTS=<dir> npx playwright test e2e/method2-wired-0072-add163.spec.ts --project=mobile
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.skip(!HAS_HADITH, 'data/processed/hadith.jsonl absent')
@@ -162,10 +162,14 @@ for (const lang of LANGS)
 const dayAt = (d: number) => new Date(Date.parse(`${salafData.epoch}T09:00:00Z`) + d * 86_400_000)
 const cardOf = (n: number) => salafData.cards.find((c) => c.n === n)!
 
+// The day of a card is its place in the list (salaf-model.ts salafIndex; every card of the list has its meaning in
+// these four languages, so the same card in each). Card 35 was day 3 until decision 51 (eed486f0a) withdrew card 34
+// before it; its place is read from the list, so a later withdrawal moves the day and not the card.
+const dayOfCard = (n: number) => salafData.cards.findIndex((c) => c.n === n)
 for (const lang of LANGS)
   for (const [day, n] of [
-    [3, 35],
-    [0, 32],
+    [dayOfCard(35), 35],
+    [dayOfCard(32), 32],
   ] as const)
     test(`${lang} at 390: the salaf card ${n}`, async ({ page }) => {
       await quiet(page)

@@ -2,6 +2,7 @@ import { expect, test, type Page } from '@playwright/test'
 import fatwas from '../../data/fatwas.json' with { type: 'json' }
 import { TODAY } from '../src/v2/daily/strings-today'
 import { FAST } from '../src/v2/daily/strings-fasting'
+import { pinLook } from './helpers/look'
 
 // The daily screens, part D items 1-4, 7, 9 (reply 0032; boards out/design-v2/daily HomeToday, PrayerTimes, Qibla,
 // Calendar, Goals, Mosques). The place is set on the device (localStorage) or by emulated geolocation; /api/mosques and
@@ -56,7 +57,10 @@ async function pageCheck(page: Page) {
   expect(r).toEqual([])
 }
 
+// The next-prayer line `a.dt-nextline` is «الأصلي»'s home, the look these two were written for: the default is «السماء في
+// المحراب» since add-on 0072-add255 §2 (e2e/helpers/look.ts), whose hero draws the next prayer itself.
 test('home: the next-prayer line opens the times; the «يومك» grid has the eight tools', async ({ page }) => {
+  await pinLook(page)
   await setup(page)
   await page.goto('/?lang=ar&shortcuts=off')
   const line = page.locator('a.dt-nextline')
@@ -75,6 +79,7 @@ test('home: the next-prayer line opens the times; the «يومك» grid has the 
 })
 
 test('home without a place asks for the city', async ({ page }) => {
+  await pinLook(page)
   await setup(page, { place: false })
   await page.goto('/?lang=ar')
   await expect(page.locator('a.dt-nextline')).toContainText(ar.setCity)
@@ -85,6 +90,8 @@ test('prayer times: six times, the next prayer, the night, forbidden times with 
   // next has its VAPID keys since add16 §8: the bells' absence is checked with the key route answering 404, as before
   // they were set (their presence is v2-push.spec.ts).
   await page.route('**/api/push/key', (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_configured' } }))
+  // A Thursday: on a Friday the noon row is «الجمعة» (its own spec), and the six names below are a weekday's
+  await page.clock.setFixedTime(new Date('2026-10-22T06:00:00Z'))
   await page.goto('/today/times?lang=ar')
   const times = page.locator('.dt-time')
   await expect(times).toHaveCount(6)

@@ -10,6 +10,11 @@ const PAGES = ['/?lang=ar', '/?lang=en', '/today?lang=ar', '/today/qibla?lang=ar
 async function captureAll(browser: Browser, baseURL: string, colorScheme: 'light' | 'dark') {
   const ctx = await browser.newContext({ baseURL, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, colorScheme, reducedMotion: 'reduce', serviceWorkers: 'block' })
   await ctx.addInitScript((p) => localStorage.setItem('muslim.place.v1', JSON.stringify(p)), RIYADH)
+  // Nothing from another origin: the default look («السماء في المحراب», add-on 0072-add255 §2) draws its sky by the
+  // place's weather (Open-Meteo, web/src/v2/home/sky/weather.ts), asked live; answered at one moment for the day
+  // captures and at another for the night ones, the home's sky differed (175,429 pixels up to 74 of 255) whatever the
+  // phone's setting. Refused here, both captures draw the same clear sky.
+  await ctx.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   // A returning reader: the welcome page (0048-add2) is the first run's only.
   await ctx.addInitScript(() => localStorage.setItem('muslim.welcome.v1', '1'))
   const shots: { theme: string | null; png: Buffer }[] = []
@@ -19,7 +24,17 @@ async function captureAll(browser: Browser, baseURL: string, colorScheme: 'light
     await page.goto(url, { waitUntil: 'networkidle' })
     await page.evaluate(() => document.fonts.ready)
     await page.waitForTimeout(800)
-    shots.push({ theme: await page.locator('html').getAttribute('data-theme'), png: await page.screenshot() })
+    // the page settled: on a busy machine the default look's sky was still being drawn 800 ms in, and the day and night
+    // captures caught it at different moments (the home's sky 171,623 pixels apart up to 74 of 255 in the full run with
+    // the weather refused). Two captures 400 ms apart that are the same byte for byte, five tries at the most.
+    let png = await page.screenshot()
+    for (let k = 0; k < 5; k++) {
+      await page.waitForTimeout(400)
+      const again = await page.screenshot()
+      if (again.equals(png)) break
+      png = again
+    }
+    shots.push({ theme: await page.locator('html').getAttribute('data-theme'), png })
     await page.close()
   }
   await ctx.close()

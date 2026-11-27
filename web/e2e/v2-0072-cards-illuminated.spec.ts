@@ -57,9 +57,9 @@ async function throughBuilder(page: Page, lang: 'ar' | 'en' | 'ur') {
         continue
       }
       // every design's cover in the picker: twenty since add-on 0072-add163 §4 (the ten of 0072-add162 §4 beside the ten),
-      // eighteen in the square
+      // twenty-two with «الأندلس» (add203) and «المسجد النبوي» (add204), twenty in the square
       await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(Number(await page.getByTestId('cards-styles').getAttribute('data-count')), { timeout: 45_000 })
-      expect(Number(await page.getByTestId('cards-styles').getAttribute('data-count'))).toBe(shape === 'square' ? 18 : 20)
+      expect(Number(await page.getByTestId('cards-styles').getAttribute('data-count'))).toBe(shape === 'square' ? 20 : 22)
       // decision 72: a design whose frame does not hold the set says so on its swatch before it is chosen, and only then
       await expect(page.getByTestId('cards-styles')).toHaveAttribute('data-measured', 'true', { timeout: 60_000 })
       const said = (await radio.getAttribute('data-fits')) === 'false'
@@ -82,6 +82,13 @@ async function throughBuilder(page: Page, lang: 'ar' | 'en' | 'ur') {
 
 /** The measures of every card of the set in both designs at the three sizes, checked; the cards the boards want kept. */
 async function measured(page: Page, name: string, picks: [string, Pick][]) {
+  // The builder closed once it has made the set (window.__cardsDeck): open, it goes on drawing its own cards (the fan,
+  // and each design's swatch measured in turn, add-on 0072-add253 §1.4) into the same development log (draw.ts
+  // __cardsLog) while the checks draw the set, and their lines would be read as the checked cards'.
+  if (await page.getByTestId('cards-sheet').isVisible()) {
+    await page.keyboard.press('Escape')
+    await expect(page.getByTestId('cards-sheet')).toBeHidden()
+  }
   // First every card measured (which finds the picked cards' pages), then the boards' cards drawn again.
   const r = await page.evaluate(illCheck, { styles: [...STYLES], shapes: [...SHAPES] })
   const at = (style: string, shape: string, p: Pick) => {

@@ -3,10 +3,14 @@ import { RAMADAN } from '../src/v2/daily/ramadan/strings-ramadan'
 import { TODAY } from '../src/v2/daily/strings-today'
 import { pastWelcome } from './past-welcome'
 import { pinLook } from './helpers/look'
+import { expandCard } from './helpers/yourday-open'
 
 // «الأصلي»'s home (its date card `.day-date`), the look this spec was written for: the default is «السماء في المحراب»
 // since add-on 0072-add255 §2 (e2e/helpers/look.ts)
 test.beforeEach(({ page }) => pinLook(page))
+// The home card with its phase (`data-phase`) is the expanded size's: «يومك» draws every card compact since add-on
+// 0072-add177 §0, the compact card a link with the same words (e2e/helpers/yourday-open.ts expandCard)
+test.beforeEach(({ page }) => expandCard(page, 'ramadan'))
 
 // «رمضان» (add-ons 0072-add26 §4, 0072-add34 §ب8): the page at /today/ramadan and its card on the home, in the three
 // states of the year by the fake clock: before Sha'ban (no card), in Sha'ban (the countdown to Ramadan), in Ramadan

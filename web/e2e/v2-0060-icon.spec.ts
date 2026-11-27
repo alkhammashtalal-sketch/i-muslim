@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test } from '@playwright/test'
 import { MAWAQIF } from '../src/v2/daily/mawaqif/strings-mawaqif'
+import { expandCard } from './helpers/yourday-open'
 
 // Reply 0060 on a preview of next (never the live link): the home card «أذكار» with the raised hands on gold, apart
 // from the tile «الأذكار» (the book on light green) above it: another drawing and another ground. At 375 wide and 135%
@@ -10,6 +11,11 @@ import { MAWAQIF } from '../src/v2/daily/mawaqif/strings-mawaqif'
 //   cd web && BASE_URL=… npx playwright test e2e/v2-0060-icon.spec.ts --workers=2
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.use({ serviceWorkers: 'block' })
+// The card with its icon box (`.dt-tool-ic`, the hands on gold) is the expanded size's: «يومك» draws every card compact
+// since add-on 0072-add177 §0, the compact card its hands in the seal (e2e/v2-0059-name.spec.ts; helpers/yourday-open.ts).
+// With ?shortcuts=off the card stands under the eight tools of «يومك»'s grid (HomeSlots.tsx), inside the grid's own
+// card: both at the expanded size, as a reader who chose it.
+test.beforeEach(({ page }) => expandCard(page, 'mawaqif', 'shortcuts'))
 
 const SHOTS = process.env.SHOTS
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const

@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test'
 import { pinLook } from './helpers/look'
+import { expandCard } from './helpers/yourday-open'
 
 // «الأصلي»'s home (its date card `.day-date`), the look this spec was written for: the default is «السماء في المحراب»
 // since add-on 0072-add255 §2 (e2e/helpers/look.ts)
@@ -62,7 +63,10 @@ test.describe('home (c01)', () => {
     await expect(page.locator('.composer')).toHaveCount(0)
     // One filled button in the ask card (V2 rule 4).
     await expect(ask.locator('.ask-now')).toHaveCount(1)
-    await expect(page.locator('.home-tile')).toHaveCount(3)
+    // The sections: «مسار البداية» one composition on the lapis since add-on 0072-add220 §3 (b2320fdde), then the two
+    // tiles «القرآن الكريم» and «مكتبة العقيدة»
+    await expect(page.locator('.home-sections > [data-testid="home-starter"]')).toHaveCount(1)
+    await expect(page.locator('.home-sections > .home-tile')).toHaveCount(2)
     await expect(page.locator('.footer-marks')).toBeVisible()
     await pageCheck(page)
   })
@@ -78,6 +82,11 @@ test.describe('home (c01)', () => {
 
 test.describe('the day cards (c02, c18; reply 0071 §3: the date, «آية اليوم», «حديث اليوم»)', () => {
   test('c02: articles, not links; the hadith and its badge open the hadith page; no share button on the cards (reply 0043 ب)', async ({ page }) => {
+    // The ayah and hadith articles are the expanded size's since add-on 0072-add220 §3 (folded, the paper cards; their
+    // own specs); the day's hadith from /api/today, the route read here, with the build's day-hadith files (add-on
+    // 0072-add236 §2, read before it) left out, as e2e/daily-short-0072-add177.spec.ts does
+    await expandCard(page, 'ayah', 'hadith')
+    await page.route('**/hadith-day/**', (r) => r.fulfill({ status: 404, body: '' }))
     await page.goto('/?lang=ar&theme=light')
     const today = (await (await page.request.get('/api/today?lang=ar')).json()) as { hadith: { ar: { id: string; grade: string; attribution: string } } | null }
     test.skip(!today.hadith, 'no hadith of the day in this database')

@@ -7,6 +7,7 @@
 //   BASE_URL=http://localhost:4111 LATIN_SHOTS=<dir> npx playwright test e2e/v2-0072-latin-leaks-add160.spec.ts --project mobile
 import { expect, test, type Page } from '@playwright/test'
 import { pastWelcome } from './past-welcome'
+import { pinLook } from './helpers/look'
 // Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
 // under /src/api/ and the page never started (release 1.3's e2e pass).
 const API = /^https?:\/\/[^/]+\/api\//
@@ -33,6 +34,9 @@ for (const lang of ['ur', 'bn', 'hi'] as const)
     test.use({ viewport: { width: 390, height: 844 } })
 
     test('the home’s next-prayer line: the prayer and its time in the language’s letters', async ({ page }) => {
+      // the line `a.dt-nextline` is «الأصلي»'s home, the look this was written for (the default is «السماء في المحراب»
+      // since add-on 0072-add255 §2; e2e/helpers/look.ts)
+      await pinLook(page)
       await setUp(page)
       await page.goto(`/?lang=${lang}`)
       const line = page.locator('a.dt-nextline')

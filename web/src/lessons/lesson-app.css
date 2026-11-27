@@ -170,6 +170,9 @@
   color: var(--text);
   text-align: start;
   unicode-bidi: isolate;
+  /* a word longer than the line (a Tamil word of HadeethEnc's, prayer step 20 at 320 px and the largest text: 12 px out
+     of its box) breaks inside rather than running past the card, as the lesson's other texts do */
+  overflow-wrap: anywhere;
 }
 :is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .rl-text[dir='rtl'],
 :is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .rl-notes[dir='rtl'] {

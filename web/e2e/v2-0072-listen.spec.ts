@@ -6,6 +6,7 @@ import data from '../src/lessons/wudu-data.json' with { type: 'json' }
 import { HAVE_DATA, openLesson } from './lesson-helpers'
 import { fakeRecitation } from './helpers/fake-recitation'
 import { noTip } from './helpers/no-tip'
+import { expandCard } from './helpers/yourday-open'
 
 // The listen button under each text (add-on 0072-add14), on the screens it was placed in first: «آية اليوم» and the
 // name of the day on the home page, the «اسأل» answer, the ayah's panel, and a step of «علّمني الوضوء». The device's
@@ -236,6 +237,9 @@ async function shot(page: Page, el: ReturnType<Page['locator']>, name: string) {
 test.beforeEach(async ({ page }) => {
   await noTip(page)
   await page.clock.setFixedTime(DAY)
+  // «آية اليوم» (article.dc-ayah-card) and the name's card with their listen buttons, as this spec reads them, are the
+  // expanded size's since add-on 0072-add220 §3 (folded, the paper cards; e2e/helpers/yourday-open.ts expandCard)
+  await expandCard(page, 'ayah', 'name')
 })
 
 for (const lang of ['ar', 'en'] as const) {

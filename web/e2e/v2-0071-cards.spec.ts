@@ -3,10 +3,17 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { WELCOMED } from '../playwright.config'
 import { pinLook } from './helpers/look'
+import { expandCard } from './helpers/yourday-open'
 
 // «الأصلي»'s home (its date card `.day-date`), the look this spec was written for: the default is «السماء في المحراب»
 // since add-on 0072-add255 §2 (e2e/helpers/look.ts)
 test.beforeEach(({ page }) => pinLook(page))
+// «آية اليوم» and «حديث اليوم» as the articles of reply 0071 §3 (.dc-ayah, .dc-hadith) are the expanded size's since
+// add-on 0072-add220 §3 (folded, the paper cards; helpers/yourday-open.ts expandCard)
+test.beforeEach(({ page }) => expandCard(page, 'ayah', 'hadith'))
+// the day's hadith from /api/today, which these tests read and stub: the build's day-hadith files (add-on 0072-add236 §2,
+// read before it) left out, as e2e/daily-short-0072-add177.spec.ts does
+test.beforeEach(({ page }) => page.route('**/hadith-day/**', (r) => r.fulfill({ status: 404, body: '' })))
 
 // Reply 0071 §3, a prototype for Talal's word: the day's three cards on the home page, in this order: the date (B4's
 // sky and shamsa cut at the painting's own gold separator, its own bottom frame closed under it), «آية اليوم», «حديث
@@ -87,18 +94,28 @@ const contrasts = (page: Page) =>
     }
     const lum = ([r, g, b]: number[]) => 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b)
     const over = (top: number[], under: number[]) => [0, 1, 2].map((k) => top[k] * top[3] + under[k] * (1 - top[3])).concat(1)
-    const under = (el: Element): number[] => {
-      const layers: number[][] = []
+    // The ground under a text: the backgrounds down to the first opaque one. A gradient (the sura's cartouche in the
+    // expanded ayah card, lapis #2c4f8f to #1e3a6b under its light name) is read by its colour stops, each its own ground
+    // (the worst counts); read as no background, the light name was measured against white (1.13:1).
+    const unders = (el: Element): number[][] => {
+      const layers: number[][][] = []
       for (let e: Element | null = el; e; e = e.parentElement) {
-        const c = parse(getComputedStyle(e).backgroundColor)
+        const cs = getComputedStyle(e)
+        const stops = /gradient/.test(cs.backgroundImage) ? (cs.backgroundImage.match(/rgba?\([^)]+\)/g) ?? []).map((x) => parse(x)!).filter(Boolean) : []
+        if (stops.length) {
+          layers.push(stops)
+          if (stops.every((st) => st[3] >= 1)) break
+          continue
+        }
+        const c = parse(cs.backgroundColor)
         if (c && c[3] > 0) {
-          layers.push(c)
+          layers.push([c])
           if (c[3] >= 1) break
         }
       }
-      let bg = [255, 255, 255, 1]
-      for (const l of layers.reverse()) bg = over(l, bg)
-      return bg
+      let bgs = [[255, 255, 255, 1]]
+      for (const l of layers.reverse()) bgs = l.flatMap((st) => bgs.map((b) => over(st, b)))
+      return bgs
     }
     const out: { text: string; ratio: number; need: number }[] = []
     for (const card of document.querySelectorAll('.dc-card')) {
@@ -109,12 +126,16 @@ const contrasts = (page: Page) =>
         if (!text || !el || !el.getClientRects().length) continue
         const cs = getComputedStyle(el)
         const fg = parse(cs.color)!
-        const bg = under(el)
-        const f = over(fg, bg)
-        const [hi, lo] = [lum(f), lum(bg)].sort((x, y) => y - x)
+        const ratio = Math.min(
+          ...unders(el).map((bg) => {
+            const f = over(fg, bg)
+            const [hi, lo] = [lum(f), lum(bg)].sort((x, y) => y - x)
+            return (hi + 0.05) / (lo + 0.05)
+          }),
+        )
         const size = parseFloat(cs.fontSize)
         const large = size >= 24 || (size >= 18.66 && Number(cs.fontWeight) >= 700)
-        out.push({ text: text.slice(0, 24), ratio: Math.round(((hi + 0.05) / (lo + 0.05)) * 100) / 100, need: large ? 3 : 4.5 })
+        out.push({ text: text.slice(0, 24), ratio: Math.round(ratio * 100) / 100, need: large ? 3 : 4.5 })
       }
     }
     return out

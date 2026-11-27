@@ -4,6 +4,7 @@ import { expect, test, type Locator, type Page } from '@playwright/test'
 import { NAME_CARD } from '../src/v2/daily/names/strings-name-card'
 import { NAME_DAY } from '../src/v2/daily/names/strings-name-day'
 import { ENRICHED, namesRoute } from './names-stub'
+import { expandCard } from './helpers/yourday-open'
 
 // Add-on 0072-add23 on the luxury name card (the web: NameCard, NamePage, NameOfDay; not the widgets or the share image):
 // - §1 الشافي: Ibn Baz's two sentences from «حكم التداوي من الأمراض» last in «معنى الاسم», «قال ابن باز», the book
@@ -33,6 +34,8 @@ async function namePage(page: Page, n: number, lang = 'ar', o: { time?: string; 
     [RIYADH, o.offset ?? null] as const,
   )
   await page.clock.setFixedTime(at(n, o.time))
+  // the whole card on the home is the expanded size's since add-on 0072-add220 §3 (helpers/yourday-open.ts expandCard)
+  if (o.home) await expandCard(page, 'name')
   await page.goto(o.home ? `/?lang=${lang}&theme=light` : `/today/name/${n}?lang=${lang}&theme=light`)
   const card = o.home ? page.getByTestId('name-day') : page.getByTestId('name-page').getByTestId('name-day')
   await expect(card).toHaveAttribute('data-n', String(n))
@@ -56,10 +59,13 @@ async function shoot(page: Page, card: Locator, name: string) {
   await page.setViewportSize(size)
 }
 
-test('§1 الشافي: Ibn Baz’s two sentences last in «معنى الاسم», with the fatwa’s link with its title', async ({ page }) => {
+test('§1 الشافي: Ibn Baz’s two sentences last of the scholars’ quotes in «معنى الاسم», with the fatwa’s link with its title', async ({ page }) => {
   test.skip(((ENRICHED?.['4'] as { meaning?: unknown[] } | undefined)?.meaning?.length ?? 0) < 4, 'the batch with Ibn Baz (NAMES_ENRICHED_FILE)')
   const card = await namePage(page, 4)
-  const qs = card.locator('[data-sec="meaning"] [data-part="quote"]')
+  // The scholars' quotes the server sends on the meaning (the enriched batch): since add-on 0072-add157 §1.2 the card's
+  // rewritten readings follow them in «معنى الاسم» as its last parts (`[data-part^="quoted-"]`, their own quotes), so
+  // Ibn Baz's two are the last of these four, before them
+  const qs = card.locator('[data-sec="meaning"] [data-part="quote"]:not([data-part^="quoted-"] *)')
   await expect(qs).toHaveCount(4)
   for (const [i, text] of [
     [2, 'الصواب في التداوي أنه مستحب ومشروع'],
@@ -113,9 +119,14 @@ test('§4.4–4.5 Arabic: no «·» beside an Arabic-Indic digit anywhere in the
   }
   const c4 = await namePage(page, 4)
   await expect(c4.locator('[data-sec="meaning"] [data-part="quote"]').nth(1).locator('.nc-src')).toContainText(/ج١، ص٢١٩⁠–⁠٢٢٠/)
-  // The hadith's source line beside its number: the star.
-  await expect(c4.locator('[data-part="hadith"] .tool-source')).toContainText('✦')
-  await expect(c4.locator('[data-part="hadith"] .tool-source')).not.toContainText('·')
+  // The hadith's source line beside its number: the star; on each of the card's hadiths (the evidence and the dua, and
+  // since add-on 0072-add157 §1.2 the same two cited in «قراءة أعمق»)
+  const hs = c4.locator('[data-part="hadith"] .tool-source')
+  expect(await hs.count()).toBeGreaterThan(0)
+  for (const h of await hs.all()) {
+    await expect(h).toContainText('✦')
+    await expect(h).not.toContainText('·')
+  }
 })
 
 test('§4.5 outside Arabic: the quotes’ volume and page as sent, Western digits; the ayah’s place with « · »', async ({ page }) => {

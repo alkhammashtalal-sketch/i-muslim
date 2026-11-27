@@ -92,9 +92,13 @@ test('§2 one size a section: Ayat al-Kursi’s cards and al-Saʿdi’s at one s
     }
     // the cut Kursi's cards at one size; in a design drawn from the art the short ayah alone is larger than they are
     // (the seven drawn from the art grow a short ayah alone; the ten of ./styles draw it at its size, add-on 0072-add163 §٤)
-    if (['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'].includes(f.form)) expect(f.ikhlas, f.form).toBeGreaterThan(Number(f.sizes.ayah[0].split('/')[0]))
+    // (a design that cannot hold Ayat al-Kursi lays out no card of it, the builder giving the set to «المخطوطة»:
+    // decision 72, b51c47b8f; its Kursi has no size to compare)
+    if (['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'].includes(f.form) && f.sizes.ayah) expect(f.ikhlas, f.form).toBeGreaterThan(Number(f.sizes.ayah[0].split('/')[0]))
   }
   test.info().annotations.push({ type: 'sizes', description: JSON.stringify(r) })
+  // and the comparison made: in the designs drawn from the art that hold Kursi (b51c47b8f: «ورق الذهب» and «كوفي»)
+  expect(r.filter((f) => ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'].includes(f.form) && f.sizes.ayah).length).toBeGreaterThan(0)
 })
 
 test('§3 Urdu: the footnotes of the translation on a card after the ayah, and its letters as large as English', async ({ page }) => {
@@ -112,11 +116,15 @@ test('§3 Urdu: the footnotes of the translation on a card after the ayah, and i
     const ids = ur.sections.map((s: { id: string }) => s.id)
     const blocks = [...ur.sections[0].blocks, ...(ur.sections.find((s: { id: string }) => s.id === 'footnotes')?.blocks ?? [])]
     const out: { style: string; notes: boolean; urPx: number; enPx: number; body: number; xh: number }[] = []
-    // a design drawn from the art: «كوفي» (add-on 0072-add162 §1: at the least sizes «إزنيق»'s frame no longer holds
-    // the Urdu footnotes, and the builder draws them in «المخطوطة»)
-    for (const style of ['manuscript', 'kufic']) {
-      const pick = (deck: any) => deck.sections.filter((s: { id: string }) => s.id === 'ayah' || s.id === 'footnotes')
-      const run = async (deck: any) => {
+    // and a design drawn from the art: the first that lays out the ayah and its footnotes in Urdu (add-on 0072-add162 §1:
+    // at the least sizes a frame that cannot hold them gives the set to «المخطوطة», as «إزنيق»'s) with lines to measure;
+    // «كوفي», which this checked before, no longer has any
+    const pick = (deck: any) => deck.sections.filter((s: { id: string }) => s.id === 'ayah' || s.id === 'footnotes')
+    const holds = (style: string) => {
+      const ids = new Set(draw.layoutFor(ur, 'post', pick(ur), style).filter((pg: { kind: string }) => pg.kind === 'body').map((pg: { section: { id: string } }) => pg.section.id))
+      return ids.has('ayah') && ids.has('footnotes')
+    }
+    const run = async (deck: any, style: string) => {
         const pages = draw.layoutFor(deck, 'post', pick(deck), style)
         g.__cardsLog = []
         await draw.drawCards({ deck, shape: 'post', style, pages, corner: '{i} / {n}', appName: 'Muslim', storeLine: 'x', storeUrl: 'https://apps.apple.com/app/id6822315551', scanHint: '' }, 1)
@@ -124,8 +132,21 @@ test('§3 Urdu: the footnotes of the translation on a card after the ayah, and i
         g.__cardsLog = undefined
         return log
       }
-      const lu = await run(ur)
-      const le = await run(en)
+    // the meaning's lines: the Urdu letters (U+0600–U+06FF) not in the Hafs face, a line's worth (over 30 letters)
+    const urLines = (log: { font: string; text: string }[]) => log.filter((e) => !/Cards Hafs/.test(e.font) && /[؀-ۿ]/.test(e.text) && e.text.length > 30)
+    // (a design that holds them but writes no Urdu line over 30 letters, as «كوفي» on 27 November, has none to measure)
+    let art: string | undefined
+    for (const st of ['kufic', 'goldleaf', 'tadhhib', 'tashjir', 'mamluk', 'zellige', 'iznik'])
+      if (holds(st) && urLines(await run(ur, st)).length) {
+        art = st
+        break
+      }
+    for (const style of ['manuscript', ...(art ? [art] : [])]) {
+      const run2 = async (deck: any) => {
+        return run(deck, style)
+      }
+      const lu = await run2(ur)
+      const le = await run2(en)
       // the meaning's lines: the Urdu letters (U+0600–U+06FF) not in the Hafs face; the English Latin lines
       const urPx = Math.min(...lu.filter((e) => !/Cards Hafs/.test(e.font) && /[؀-ۿ]/.test(e.text) && e.text.length > 30).map((e) => e.px))
       const enPx = Math.min(...le.filter((e) => /^[\x20-\x7e’‘“”—–]+$/.test(e.text) && e.text.length > 30).map((e) => e.px))
@@ -137,13 +158,16 @@ test('§3 Urdu: the footnotes of the translation on a card after the ayah, and i
       const xh = c.measureText('xxxx').actualBoundingBoxAscent
       out.push({ style, notes: lu.some((e) => e.text.startsWith('[1]')), urPx, enPx, body, xh })
     }
-    return { ids, kinds: blocks.map((b: { kind: string }) => b.kind), notes: blocks[1]?.text?.slice(0, 3), markKept: /\[1\]/.test(blocks[0].meaning.text), out }
+    return { ids, kinds: blocks.map((b: { kind: string }) => b.kind), notes: blocks[1]?.text?.slice(0, 3), markKept: /\[1\]/.test(blocks[0].meaning.text), out, art }
   })
   expect(r.ids.slice(0, 2)).toEqual(['ayah', 'footnotes'])
   expect(r.kinds).toEqual(['ayah', 'quote'])
   expect(r.notes).toBe('[1]')
   expect(r.markKept).toBe(true)
+  // a design drawn from the art holds them
+  expect(r.art, 'a design drawn from the art that lays out the Urdu ayah with its footnotes').toBeTruthy()
   for (const x of r.out) {
+    expect(Number.isFinite(x.urPx), `${x.style}: the Urdu meaning's lines drawn`).toBe(true)
     expect(x.notes, x.style).toBe(true)
     expect(x.urPx, x.style).toBeGreaterThan(x.enPx)
     expect(x.body, `${x.style}: the Urdu body ${x.body} against the English x-height ${x.xh}`).toBeGreaterThanOrEqual(x.xh - 0.5)

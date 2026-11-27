@@ -153,11 +153,15 @@ for (const [lang, n] of [['en', 99], ['tr', 86], ['fr', 85], ['fr', 33]] as cons
       const b = blocks.nth(k)
       await expect(b, w.key).toHaveAttribute('lang', f.tag)
       await expect(b).toHaveAttribute('dir', 'ltr')
-      await expect(b).toHaveAttribute('data-machine', 'true')
+      // a unit carried from a human translation (IslamHouse's «القواعد المثلى», add-on 0072-add232 §3) is marked human, not
+      // machine; every other unit «ترجمة آلية»
+      const isHuman = !!(w.unit as { human?: boolean }).human
+      if (isHuman) await expect(b).toHaveAttribute('data-human', 'true')
+      else await expect(b).toHaveAttribute('data-machine', 'true')
       // the words around the quotes are the file's, and each quote stands between « »
       const around = (w.unit.quotes ?? []).reduce((t, x) => t.split(`«${x.text}»`).join('\u0000'), w.unit.tr)
       for (const piece of around.split('\u0000').map((s) => s.trim()).filter((s) => s.length > 3)) await expect(b.locator('.nc-tr-text')).toContainText(piece)
-      await expect(b.getByTestId('m2-mark')).toHaveCount(1)
+      await expect(b.getByTestId('m2-mark')).toHaveCount(isHuman ? 0 : 1)
       const hs = b.getByTestId('name-sharh-human')
       const as = b.locator('.nc-tr-ar')
       const quotes = w.unit.quotes ?? []
@@ -240,10 +244,12 @@ for (const [lang, n] of [['en', 99], ['tr', 86], ['fr', 85], ['fr', 33]] as cons
     await shot(page, `name-${n}-${lang}-last`)
   })
 
-test('ur at 390 (right to left, no reviewed file): the Arabic alone as before, nothing broken', async ({ page }) => {
+// Urdu has its reviewed file since d1b0aeeff (the names sharh review), and every served language has one now: the
+// right-to-left page with no file of its own is Arabic's, where the scholars' words stand alone.
+test('ar at 390 (right to left, no reviewed file): the Arabic alone as before, nothing broken', async ({ page }) => {
   const errors: string[] = []
-  expect(fs.existsSync(path.join(ROOT, 'data/names-sharh/ur.json'))).toBe(false)
-  const p = await openName(page, 99, 'ur', errors)
+  expect(fs.existsSync(path.join(ROOT, 'data/names-sharh/ar.json'))).toBe(false)
+  const p = await openName(page, 99, 'ar', errors)
   await expect(p.getByTestId('name-sharh')).toHaveCount(0)
   await expect(p.locator('.nc-quote').first()).toBeVisible()
   expect(await page.evaluate(() => document.documentElement.dir)).toBe('rtl')
@@ -258,5 +264,5 @@ test('ur at 390 (right to left, no reviewed file): the Arabic alone as before, n
   expect(sw).toBeLessThanOrEqual(iw)
   expect(errors).toEqual([])
   await p.getByTestId('name-quoted-meaning').first().scrollIntoViewIfNeeded()
-  await shot(page, 'name-99-ur')
+  await shot(page, 'name-99-ar')
 })

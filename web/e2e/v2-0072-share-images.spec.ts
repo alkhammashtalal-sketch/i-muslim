@@ -3,6 +3,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import salaf from '../../data/salaf-daily.json' with { type: 'json' }
 import { DATA, namesRoute } from './names-stub'
+import { openCard } from './helpers/yourday-open'
 
 // Add-on 0072-add10 §3: the share images of «اسم الله لليوم» and «من أقوال السلف», on the ayah's share sheet, and the
 // widgets' links that open them directly: imuslim://today/name/<n>/share → /today/name/<n>/share, and
@@ -97,7 +98,8 @@ test.describe('«اسم الله لليوم» as an image', () => {
 })
 
 test.describe('«من أقوال السلف» as an image', () => {
-  for (const n of [1, 8, 23]) {
+  // card 32 in card 1's place: add-on 0072-add157 §5.1 replaced that «يُروى عن» card with it (data/salaf-daily.json)
+  for (const n of [32, 8, 23]) {
     test(`the widget's link /today/salaf/${n}/share opens the saying with its image, in its four forms`, async ({ page }) => {
       await page.clock.setFixedTime(salafDay(n))
       await page.goto(`/today/salaf/${n}/share?lang=ar&theme=light`)
@@ -110,6 +112,8 @@ test.describe('«من أقوال السلف» as an image', () => {
   test('the home card has «شارك»', async ({ page }) => {
     await page.clock.setFixedTime(salafDay(8))
     await page.goto('/?lang=ar&theme=light')
+    // «يومك» folds every card since add-on 0072-add177 §0: the card opened as the reader does
+    await openCard(page, 'salaf')
     const card = page.getByTestId('salaf-day')
     await expect(card).toHaveAttribute('data-n', '8')
     const btn = card.getByTestId('salaf-share')

@@ -130,9 +130,12 @@ export async function illCheck(arg: IllArg): Promise<IllResult> {
   const amissOf = (p: { kind: string; pieces?: { block: any; text: string; last: boolean; parts: number }[] }, log: Log[], style: string) => {
     if (p.kind !== 'body' || !p.pieces) return []
     const out: string[] = []
-    const all = flat(log.map((e) => e.text).join(' '))
+    // a source or a by-line set on lines of their own at its stars (add-on 0072-add180, «the by-line and the source on
+    // lines of their own»; draw.ts heroPlan): the words compared, the star between two parts being the line's end
+    const words = (t: string) => flat(t.replace(/\s*✦\s*/g, ' '))
+    const all = words(log.map((e) => e.text).join(' '))
     const need = (what: string, t: string | undefined) => {
-      if (t && t.trim() && !all.includes(flat(t))) out.push(`${what} «${flat(t).slice(0, 40)}» not on the card`)
+      if (t && t.trim() && !all.includes(words(t))) out.push(`${what} «${flat(t).slice(0, 40)}» not on the card`)
     }
     for (const pc of p.pieces) {
       const b = pc.block
@@ -179,9 +182,14 @@ export async function illCheck(arg: IllArg): Promise<IllResult> {
       const cards: HTMLCanvasElement[] = await draw.drawCards(opts, 1)
       const logs = g.__cardsLog
       g.__cardsLog = undefined
-      // the ground with no text, for the contrast (the designs drawn from the art)
+      // the ground with no text, for the contrast (the designs drawn from the art). With a log open: draw.ts withholds
+      // the lines a design writes with ctx.fillText only while it logs them (drawPage's patch), and since the rounds of
+      // add-ons 0072-add180 to 0072-add204 the covers and closing cards write theirs so («مسلم», the kicker, the title);
+      // without it they stayed on the ground and were measured against themselves (contrast 1). That log is dropped.
       g.__cardsNoText = true
+      g.__cardsLog = []
       const grounds: HTMLCanvasElement[] = arg.frameOnly ? cards.map(() => document.createElement('canvas')) : await draw.drawCards(opts, 1)
+      g.__cardsLog = undefined
       g.__cardsNoText = false
       // `full`: every section laid out, those left out, each text whole on its cards, a hadith past its isnad
       const left: string[] = []
@@ -262,7 +270,13 @@ export async function illCheck(arg: IllArg): Promise<IllResult> {
           const own = (pages[k].kind === 'body' && draw.textShape ? draw.textShape(style, shape, W, H) : null) ?? shp!
           const slot = e.role === 'corner' ? own.crown : e.role === 'app' ? own.foot : null
           const rect = slot ? { x0: slot.cx - slot.w / 2, x1: slot.cx + slot.w / 2, top: slot.y0, bottom: slot.y1 } : own.body
-          if (!inR(b, rect)) outside.push(`${e.role}:${e.text.slice(0, 24)} [${Math.round(b.x0)},${Math.round(b.x1)}]×[${Math.round(b.y0)},${Math.round(b.y1)}]`)
+          // The rounds' covers (add-ons 0072-add184 §1 to 0072-add204; draw.ts drawCoverIll, COVER_ILL) set their block
+          // (the kicker, the title, «مسلم») in a place of their own, and «مسلم» in the middle of the foot's band where a
+          // round says so (midFoot, add188 §1): the design's writing frame names these places (draw.ts writingFrame).
+          // And since the rounds, «مسلم» on a text card stands under its source inside the frame (add184 §2 to add190:
+          // «مسلم» and the number under them), in the reader's script («मुस्लिम» is wider than the foot's slot).
+          const coverOk = (pages[k].kind === 'cover' || (pages[k].kind === 'body' && e.role === 'app')) && frame.some((r) => inR(b, r))
+          if (!inR(b, rect) && !coverOk) outside.push(`${e.role}:${e.text.slice(0, 24)} [${Math.round(b.x0)},${Math.round(b.x1)}]×[${Math.round(b.y0)},${Math.round(b.y1)}]`)
         }
         const { minGap, gapAt } = gapOf(lines)
         const q = (a: number[], p: number) => {

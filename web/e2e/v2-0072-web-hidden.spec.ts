@@ -12,6 +12,8 @@
 import { expect, test, type Page } from '@playwright/test'
 import { DATA, fromData } from './names-stub'
 import { ABOUT } from '../src/components/about-strings'
+import { openSettings as openSettledSettings } from './helpers/look'
+import { pastWelcome } from './past-welcome'
 
 test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 test.describe.configure({ timeout: 120_000 })
@@ -25,7 +27,9 @@ const IN_RAMADAN = '2027-02-10T10:00:00+03:00'
 const WORDS = {
   // «سيري» as a word (not inside another, e.g. «تيسيري» in a day's text): no Arabic letter on either side.
   ar: /ويدجت|الودجت|منبّه الفجر|منبه الفجر|شاشة القفل|(?<![\u0621-\u064A])(ل|ب)?سيري(?![\u0621-\u064A])|«الاختصارات»|أيقونة التطبيق|آي كلاود|iCloud|افتحها تلقائيًا/,
-  en: /widget|Fajr alarm|Lock Screen|Siri|Shortcuts|App icon|app’s icon|iCloud|Open it by itself|Open them automatically/i,
+  // Apple's Shortcuts app by its own phrases (strings-mawaqif.ts: «Open Shortcuts», «in Shortcuts», «New Automation»);
+  // «Shortcuts» and «All shortcuts (12)» alone are the app's own quick-access tiles in «يومك», on the web too
+  en: /widget|Fajr alarm|Lock Screen|Siri|Open Shortcuts|in Shortcuts|New Automation|App icon|app’s icon|iCloud|Open it by itself|Open them automatically/i,
 }
 /** The sections and buttons of the six (their data-testid in web/src). */
 const IDS = ['alert-settings', 'alarm-settings', 'app-icon-settings', 'backup-settings', 'lock-countdown', 'lock-countdown-btn', 'tasbih-lock', 'tasbih-lock-start', 'ramadan-lock', 'mawaqif-auto', 'way-voice', 'open-shortcuts']
@@ -81,8 +85,10 @@ async function seen(page: Page) {
   }, IDS)
 }
 
+/** The settings from the page as it stands (e2e/helpers/look.ts: the default look's hero draws its own button). */
 async function openSettings(page: Page, lang: 'ar' | 'en') {
-  await page.locator('header').getByRole('button', { name: lang === 'ar' ? 'الإعدادات' : 'Settings' }).first().click()
+  await expect(page.getByRole('button', { name: lang === 'ar' ? 'الإعدادات' : 'Settings' }).first()).toBeAttached()
+  await openSettledSettings(page)
   await expect(page.locator('dialog.sheet[open]')).toBeVisible()
 }
 
@@ -160,6 +166,8 @@ for (const lang of ['ar', 'en'] as const) {
 }
 
 test.describe('in the iPhone app (Capacitor «ios», plugins answered here): all of them still there', () => {
+  // the app shows the welcome page on every launch on its home (add-on 0072-add62 §1): «ابدأ» pressed, as the reader does
+  test.beforeEach(({ page }) => pastWelcome(page))
   test('the settings: «التنبيهات», «منبّه الفجر», «أيقونة التطبيق», «بياناتك»', async ({ page }) => {
     await asIosApp(page)
     await setup(page)

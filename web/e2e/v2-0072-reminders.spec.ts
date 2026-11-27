@@ -9,6 +9,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { pastWelcome } from './past-welcome'
+import { openSettings as openSettledSettings } from './helpers/look'
 
 const SHOTS = process.env.REMINDER_SHOTS ?? ''
 // The hadiths are behind REMINDER_VIRTUE (web/src/native/reminders.ts), on since their approval (add-on 0072-add48).
@@ -68,8 +69,11 @@ const calls = (page: Page) => page.evaluate(() => (window as unknown as { __call
 const lastSchedule = async (page: Page) => (await calls(page)).filter((c) => c.plugin === 'LocalNotifications' && c.method === 'schedule').pop()?.options.notifications ?? []
 
 async function openSettings(page: Page, lang: 'ar' | 'en') {
+  // the settings from the page as it stands (the default look draws its own button, helpers/look.ts); the welcome page
+  // is passed by asIosApp's pastWelcome
   await page.goto(`/?lang=${lang}`)
-  await page.getByRole('button', { name: lang === 'ar' ? 'الإعدادات' : 'Settings' }).first().click()
+  await expect(page.getByRole('button', { name: lang === 'ar' ? 'الإعدادات' : 'Settings' }).first()).toBeAttached()
+  await openSettledSettings(page)
   const sec = page.getByTestId('alert-settings')
   await expect(sec).toBeVisible()
   return sec

@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test } from '@playwright/test'
 import { MAWAQIF } from '../src/v2/daily/mawaqif/strings-mawaqif'
+import { expandCard } from './helpers/yourday-open'
 
 // Reply 0059 on a preview of next (never the live link): «أذكار المواقف» named «أذكار», as its widget, in the ten
 // languages. At 375 wide and 135% text, the home card, the page's title and its back button are whole: nothing wider
@@ -31,10 +32,19 @@ for (const lang of LANGS) {
     await page.setViewportSize({ width: 375, height: 812 })
     await page.goto(`/?lang=${lang}`)
     await page.evaluate(() => (document.documentElement.style.fontSize = '135%'))
+    // «يومك»'s compact card (add-on 0072-add161 §2, every card compact since add-on 0072-add177 §0): its title and line
+    // on the ivory card, a link to the page as before (HomeSlots.tsx MawaqifCard). In the default look («السماء في
+    // المحراب», add-on 0072-add255 §2) the title is drawn on the card's band (TitleBand), the card's own kept for screen
+    // readers alone (mihrab.css), so the band's is the one checked whole.
     const card = page.getByTestId('home-mawaqif')
     await card.scrollIntoViewIfNeeded()
-    await expect(card.locator('b')).toHaveText(MAWAQIF[lang].title)
-    expect(await page.evaluate(cut, { root: '[data-testid="home-mawaqif"]', selectors: ['b', '.dt-mawaqif-text', '.dt-mawaqif-text span'] })).toEqual([])
+    await expect(card.locator('.yd-k1')).toHaveText(MAWAQIF[lang].title)
+    const band = page.locator('[data-testid="mihrab-card-mawaqif"] .mh-band-h')
+    if (await band.count()) {
+      await expect(band).toHaveText(MAWAQIF[lang].title)
+      expect(await page.evaluate(cut, { root: '[data-testid="mihrab-card-mawaqif"]', selectors: ['.mh-band-h'] })).toEqual([])
+      expect(await page.evaluate(cut, { root: '[data-testid="home-mawaqif"]', selectors: ['.yd-tx', '.yd-k2'] })).toEqual([])
+    } else expect(await page.evaluate(cut, { root: '[data-testid="home-mawaqif"]', selectors: ['.yd-tx', '.yd-k1', '.yd-k2'] })).toEqual([])
     expect(await page.evaluate(cut, { root: '', selectors: ['[data-testid="home-mawaqif"]'] })).toEqual([])
     // One adhkar page (add-on 0072-add160 §ب10): the card opens the adhkar page's tab «المواقف».
     await page.goto(`/mawaqif?lang=${lang}`)
@@ -51,6 +61,8 @@ for (const lang of LANGS) {
 test('the home where «أذكار» and «الأذكار» both show (0059 §2), Arabic and English, for the report', async ({ page }) => {
   for (const lang of ['ar', 'en'] as const) {
     await page.setViewportSize({ width: 393, height: 852 })
+    // the grid's card and the card «أذكار» under it at the expanded size (e2e/v2-0060-icon.spec.ts says why)
+    if (lang === 'ar') await expandCard(page, 'mawaqif', 'shortcuts')
     await page.goto(`/?lang=${lang}&shortcuts=off`)
     const grid = page.locator('.dt-today-grid')
     await grid.scrollIntoViewIfNeeded()

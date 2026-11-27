@@ -44,7 +44,7 @@ const askCard = async (page: Page, lang = 'ar') => {
 
 for (const lang of ['ar', 'en', 'ur']) {
   test(`off (${lang}): no explain button on the card, under a source, or in the ayah sheet; the rest is there`, async ({ page }) => {
-    await setup(page, false, lang)
+    const posted = await setup(page, false, lang)
     const card = await askCard(page, lang)
     await expect(card.getByRole('tab')).toHaveCount(3)
     await expect(card.locator('.tafsir-excerpt').first()).toBeVisible()
@@ -61,7 +61,14 @@ for (const lang of ['ar', 'en', 'ur']) {
     const sheet = page.locator('dialog.sheet[open]')
     await expect(sheet.locator('.sacred')).toBeVisible()
     await page.waitForTimeout(500)
-    await expect(sheet.locator('button.explain-btn')).toHaveCount(0)
+    // Outside Arabic the tafsir from human sources in the reader's language (al-Mukhtasar, al-Saʿdi's translation, the
+    // translator's footnotes, from QuranEnc: trust/ReviewedBox.tsx) opens behind a button of the same look and words,
+    // whatever the explain switch says (Urdu has them for 2:255). Such a button opens them and asks for no explanation.
+    const btns = sheet.locator('button.explain-btn')
+    if (lang !== 'ur') await expect(btns).toHaveCount(0)
+    for (const b of await btns.all()) await b.click()
+    await page.waitForTimeout(500)
+    expect(posted).toEqual([])
     await expect(sheet.locator('.tafsir').first()).toBeVisible()
   })
 }

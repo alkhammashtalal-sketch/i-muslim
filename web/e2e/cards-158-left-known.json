@@ -1,0 +1,884 @@
+{
+ "measured": "27 November 2026 (F-reg2, regfinal3-1.3.1 on f8411d940), vite dev, e2e/v2-0072-cards-158.spec.ts",
+ "why": "The sections the seven designs drawn from the art leave out at the least sizes since the rounds of add-ons 0072-add180 to 0072-add190 redrew them (each design's saying in three even lines about 1.5 larger, its cover a block of its own, «مسلم» at 44 by add199). A set a design cannot hold goes to the first of «المخطوطة», «الورق», «الهندسة» that holds it, with the line «لا يسع هذه المجموعة» (add162 §2, add172 §٤, decision 72). Exactly these, so a section newly left out, or one now held, shows in the spec.",
+ "left": {
+  "ayah ar tadhhib post": [
+   "ayah"
+  ],
+  "ayah ar tadhhib story": [
+   "ayah"
+  ],
+  "ayah ar tadhhib square": [
+   "ayah"
+  ],
+  "ayah ar goldleaf post": [
+   "ayah"
+  ],
+  "ayah ar goldleaf story": [
+   "ayah"
+  ],
+  "ayah ar goldleaf square": [
+   "ayah"
+  ],
+  "ayah ar tashjir post": [
+   "ayah",
+   "saadi"
+  ],
+  "ayah ar tashjir story": [
+   "ayah"
+  ],
+  "ayah ar tashjir square": [
+   "ayah",
+   "saadi"
+  ],
+  "ayah ar mamluk post": [
+   "ayah"
+  ],
+  "ayah ar mamluk square": [
+   "ayah"
+  ],
+  "ayah ar zellige post": [
+   "ayah"
+  ],
+  "ayah ar zellige story": [
+   "ayah"
+  ],
+  "ayah ar zellige square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "ayah ar iznik post": [
+   "ayah"
+  ],
+  "ayah ar iznik story": [
+   "ayah"
+  ],
+  "ayah ar iznik square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "ayah en tadhhib post": [
+   "ayah",
+   "saadi"
+  ],
+  "ayah en tadhhib story": [
+   "ayah"
+  ],
+  "ayah en tadhhib square": [
+   "ayah",
+   "saadi"
+  ],
+  "ayah en goldleaf post": [
+   "ayah"
+  ],
+  "ayah en goldleaf story": [
+   "ayah"
+  ],
+  "ayah en goldleaf square": [
+   "ayah"
+  ],
+  "ayah en tashjir post": [
+   "ayah",
+   "saadi"
+  ],
+  "ayah en tashjir story": [
+   "ayah"
+  ],
+  "ayah en tashjir square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "ayah en mamluk post": [
+   "ayah"
+  ],
+  "ayah en mamluk story": [
+   "ayah"
+  ],
+  "ayah en mamluk square": [
+   "ayah",
+   "saadi"
+  ],
+  "ayah en zellige post": [
+   "ayah"
+  ],
+  "ayah en zellige story": [
+   "ayah"
+  ],
+  "ayah en zellige square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "ayah en iznik post": [
+   "ayah",
+   "saadi"
+  ],
+  "ayah en iznik story": [
+   "ayah"
+  ],
+  "ayah en iznik square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "ayah hi tadhhib post": [
+   "ayah"
+  ],
+  "ayah hi tadhhib story": [
+   "ayah"
+  ],
+  "ayah hi tadhhib square": [
+   "ayah",
+   "saadi"
+  ],
+  "ayah hi goldleaf post": [
+   "ayah"
+  ],
+  "ayah hi goldleaf story": [
+   "ayah"
+  ],
+  "ayah hi goldleaf square": [
+   "ayah"
+  ],
+  "ayah hi tashjir post": [
+   "ayah",
+   "saadi"
+  ],
+  "ayah hi tashjir story": [
+   "ayah"
+  ],
+  "ayah hi tashjir square": [
+   "ayah",
+   "saadi"
+  ],
+  "ayah hi mamluk post": [
+   "ayah"
+  ],
+  "ayah hi mamluk story": [
+   "ayah"
+  ],
+  "ayah hi mamluk square": [
+   "ayah"
+  ],
+  "ayah hi zellige post": [
+   "ayah"
+  ],
+  "ayah hi zellige story": [
+   "ayah"
+  ],
+  "ayah hi zellige square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "ayah hi iznik post": [
+   "ayah",
+   "saadi"
+  ],
+  "ayah hi iznik story": [
+   "ayah"
+  ],
+  "ayah hi iznik square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "daily ar tadhhib post": [
+   "ayah"
+  ],
+  "daily ar tadhhib story": [
+   "ayah"
+  ],
+  "daily ar tadhhib square": [
+   "ayah"
+  ],
+  "daily ar goldleaf post": [
+   "ayah"
+  ],
+  "daily ar goldleaf story": [
+   "ayah"
+  ],
+  "daily ar goldleaf square": [
+   "ayah"
+  ],
+  "daily ar tashjir post": [
+   "ayah"
+  ],
+  "daily ar tashjir story": [
+   "ayah"
+  ],
+  "daily ar tashjir square": [
+   "ayah"
+  ],
+  "daily ar mamluk post": [
+   "ayah"
+  ],
+  "daily ar mamluk story": [
+   "ayah"
+  ],
+  "daily ar mamluk square": [
+   "ayah"
+  ],
+  "daily ar zellige post": [
+   "ayah"
+  ],
+  "daily ar zellige story": [
+   "ayah"
+  ],
+  "daily ar zellige square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "daily ar iznik post": [
+   "ayah"
+  ],
+  "daily ar iznik story": [
+   "ayah"
+  ],
+  "daily ar iznik square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "daily en tadhhib post": [
+   "ayah"
+  ],
+  "daily en tadhhib story": [
+   "ayah"
+  ],
+  "daily en tadhhib square": [
+   "ayah"
+  ],
+  "daily en goldleaf post": [
+   "ayah"
+  ],
+  "daily en goldleaf story": [
+   "ayah"
+  ],
+  "daily en goldleaf square": [
+   "ayah"
+  ],
+  "daily en tashjir post": [
+   "ayah"
+  ],
+  "daily en tashjir story": [
+   "ayah"
+  ],
+  "daily en tashjir square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "daily en mamluk post": [
+   "ayah"
+  ],
+  "daily en mamluk story": [
+   "ayah"
+  ],
+  "daily en mamluk square": [
+   "ayah"
+  ],
+  "daily en zellige post": [
+   "ayah"
+  ],
+  "daily en zellige story": [
+   "ayah"
+  ],
+  "daily en zellige square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "daily en iznik post": [
+   "ayah"
+  ],
+  "daily en iznik story": [
+   "ayah"
+  ],
+  "daily en iznik square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "daily hi tadhhib post": [
+   "ayah"
+  ],
+  "daily hi tadhhib story": [
+   "ayah"
+  ],
+  "daily hi tadhhib square": [
+   "ayah"
+  ],
+  "daily hi goldleaf post": [
+   "ayah"
+  ],
+  "daily hi goldleaf story": [
+   "ayah"
+  ],
+  "daily hi goldleaf square": [
+   "ayah"
+  ],
+  "daily hi tashjir post": [
+   "ayah"
+  ],
+  "daily hi tashjir story": [
+   "ayah"
+  ],
+  "daily hi tashjir square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "daily hi mamluk post": [
+   "ayah"
+  ],
+  "daily hi mamluk story": [
+   "ayah"
+  ],
+  "daily hi mamluk square": [
+   "ayah"
+  ],
+  "daily hi zellige post": [
+   "ayah"
+  ],
+  "daily hi zellige story": [
+   "ayah"
+  ],
+  "daily hi zellige square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "daily hi iznik post": [
+   "ayah"
+  ],
+  "daily hi iznik story": [
+   "ayah"
+  ],
+  "daily hi iznik square": [
+   "ayah",
+   "muyassar",
+   "saadi"
+  ],
+  "hadith ar tadhhib post": [
+   "hadith"
+  ],
+  "hadith ar tadhhib story": [
+   "hadith"
+  ],
+  "hadith ar tadhhib square": [
+   "hadith"
+  ],
+  "hadith ar goldleaf post": [
+   "hadith"
+  ],
+  "hadith ar goldleaf square": [
+   "hadith"
+  ],
+  "hadith ar tashjir post": [
+   "hadith"
+  ],
+  "hadith ar tashjir story": [
+   "hadith"
+  ],
+  "hadith ar tashjir square": [
+   "hadith",
+   "meaning",
+   "benefits"
+  ],
+  "hadith ar mamluk post": [
+   "hadith"
+  ],
+  "hadith ar mamluk story": [
+   "hadith"
+  ],
+  "hadith ar mamluk square": [
+   "hadith"
+  ],
+  "hadith ar zellige post": [
+   "hadith"
+  ],
+  "hadith ar zellige story": [
+   "hadith"
+  ],
+  "hadith ar zellige square": [
+   "hadith",
+   "meaning",
+   "benefits"
+  ],
+  "hadith ar iznik post": [
+   "hadith"
+  ],
+  "hadith ar iznik story": [
+   "hadith"
+  ],
+  "hadith ar iznik square": [
+   "hadith",
+   "meaning",
+   "benefits"
+  ],
+  "hadith ar kufic post": [
+   "hadith"
+  ],
+  "hadith en tadhhib post": [
+   "hadith",
+   "meaning-tr"
+  ],
+  "hadith en tadhhib story": [
+   "hadith"
+  ],
+  "hadith en tadhhib square": [
+   "hadith",
+   "meaning-tr"
+  ],
+  "hadith en goldleaf post": [
+   "hadith"
+  ],
+  "hadith en goldleaf square": [
+   "hadith",
+   "meaning-tr"
+  ],
+  "hadith en tashjir post": [
+   "hadith"
+  ],
+  "hadith en tashjir story": [
+   "hadith"
+  ],
+  "hadith en tashjir square": [
+   "hadith",
+   "meaning-tr",
+   "meaning",
+   "benefits"
+  ],
+  "hadith en mamluk post": [
+   "hadith"
+  ],
+  "hadith en mamluk story": [
+   "hadith"
+  ],
+  "hadith en mamluk square": [
+   "hadith",
+   "meaning-tr"
+  ],
+  "hadith en zellige post": [
+   "hadith"
+  ],
+  "hadith en zellige story": [
+   "hadith"
+  ],
+  "hadith en zellige square": [
+   "hadith",
+   "meaning-tr",
+   "meaning",
+   "benefits"
+  ],
+  "hadith en iznik post": [
+   "hadith"
+  ],
+  "hadith en iznik story": [
+   "hadith"
+  ],
+  "hadith en iznik square": [
+   "hadith",
+   "meaning-tr",
+   "meaning",
+   "benefits"
+  ],
+  "hadith en kufic post": [
+   "hadith"
+  ],
+  "hadith en kufic square": [
+   "hadith"
+  ],
+  "hadith hi tadhhib post": [
+   "hadith"
+  ],
+  "hadith hi tadhhib story": [
+   "hadith"
+  ],
+  "hadith hi tadhhib square": [
+   "hadith"
+  ],
+  "hadith hi goldleaf post": [
+   "hadith"
+  ],
+  "hadith hi goldleaf square": [
+   "hadith"
+  ],
+  "hadith hi tashjir post": [
+   "hadith"
+  ],
+  "hadith hi tashjir square": [
+   "hadith",
+   "meaning",
+   "benefits"
+  ],
+  "hadith hi mamluk post": [
+   "hadith"
+  ],
+  "hadith hi mamluk square": [
+   "hadith"
+  ],
+  "hadith hi zellige post": [
+   "hadith"
+  ],
+  "hadith hi zellige story": [
+   "hadith"
+  ],
+  "hadith hi zellige square": [
+   "hadith",
+   "meaning",
+   "benefits"
+  ],
+  "hadith hi iznik post": [
+   "hadith"
+  ],
+  "hadith hi iznik story": [
+   "hadith"
+  ],
+  "hadith hi iznik square": [
+   "hadith",
+   "meaning",
+   "benefits"
+  ],
+  "hadith hi kufic post": [
+   "hadith"
+  ],
+  "name ar tadhhib post": [
+   "evidence",
+   "heart"
+  ],
+  "name ar tadhhib square": [
+   "evidence",
+   "heart"
+  ],
+  "name ar goldleaf square": [
+   "evidence",
+   "heart"
+  ],
+  "name ar tashjir post": [
+   "evidence",
+   "heart"
+  ],
+  "name ar tashjir story": [
+   "heart"
+  ],
+  "name ar tashjir square": [
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "name ar mamluk square": [
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "name ar zellige post": [
+   "evidence",
+   "heart"
+  ],
+  "name ar zellige square": [
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "name ar iznik post": [
+   "evidence",
+   "heart"
+  ],
+  "name ar iznik story": [
+   "evidence",
+   "heart"
+  ],
+  "name ar iznik square": [
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "name en tadhhib post": [
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "name en tadhhib story": [
+   "evidence",
+   "heart"
+  ],
+  "name en tadhhib square": [
+   "evidence",
+   "heart",
+   "tafsir"
+  ],
+  "name en goldleaf post": [
+   "evidence"
+  ],
+  "name en goldleaf story": [
+   "evidence"
+  ],
+  "name en goldleaf square": [
+   "evidence",
+   "heart",
+   "katheer"
+  ],
+  "name en tashjir post": [
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "name en tashjir story": [
+   "heart"
+  ],
+  "name en tashjir square": [
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "name en mamluk post": [
+   "evidence"
+  ],
+  "name en mamluk square": [
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "name en zellige post": [
+   "evidence",
+   "heart"
+  ],
+  "name en zellige story": [
+   "evidence"
+  ],
+  "name en zellige square": [
+   "gloss",
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "name en iznik post": [
+   "evidence",
+   "heart"
+  ],
+  "name en iznik story": [
+   "evidence",
+   "heart"
+  ],
+  "name en iznik square": [
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "name hi tadhhib post": [
+   "evidence",
+   "heart"
+  ],
+  "name hi tadhhib story": [
+   "evidence"
+  ],
+  "name hi tadhhib square": [
+   "evidence",
+   "heart"
+  ],
+  "name hi goldleaf post": [
+   "evidence"
+  ],
+  "name hi goldleaf story": [
+   "evidence"
+  ],
+  "name hi goldleaf square": [
+   "evidence",
+   "heart"
+  ],
+  "name hi tashjir post": [
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "name hi tashjir story": [
+   "heart"
+  ],
+  "name hi tashjir square": [
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "name hi mamluk post": [
+   "evidence"
+  ],
+  "name hi mamluk square": [
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "name hi zellige post": [
+   "evidence",
+   "heart"
+  ],
+  "name hi zellige story": [
+   "evidence"
+  ],
+  "name hi zellige square": [
+   "gloss",
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "name hi iznik post": [
+   "evidence",
+   "heart"
+  ],
+  "name hi iznik story": [
+   "evidence",
+   "heart"
+  ],
+  "name hi iznik square": [
+   "evidence",
+   "heart",
+   "tafsir",
+   "katheer"
+  ],
+  "salaf ar tadhhib post": [
+   "saying"
+  ],
+  "salaf ar tadhhib story": [
+   "saying"
+  ],
+  "salaf ar tadhhib square": [
+   "saying"
+  ],
+  "salaf ar goldleaf square": [
+   "saying"
+  ],
+  "salaf ar tashjir post": [
+   "saying"
+  ],
+  "salaf ar tashjir square": [
+   "saying"
+  ],
+  "salaf ar mamluk square": [
+   "saying"
+  ],
+  "salaf ar zellige post": [
+   "saying"
+  ],
+  "salaf ar zellige square": [
+   "saying"
+  ],
+  "salaf ar iznik post": [
+   "saying"
+  ],
+  "salaf ar iznik story": [
+   "saying"
+  ],
+  "salaf ar iznik square": [
+   "saying"
+  ],
+  "salaf en tadhhib post": [
+   "saying"
+  ],
+  "salaf en tadhhib story": [
+   "saying"
+  ],
+  "salaf en tadhhib square": [
+   "saying"
+  ],
+  "salaf en goldleaf square": [
+   "saying"
+  ],
+  "salaf en tashjir post": [
+   "saying"
+  ],
+  "salaf en tashjir story": [
+   "saying"
+  ],
+  "salaf en tashjir square": [
+   "saying"
+  ],
+  "salaf en mamluk post": [
+   "saying"
+  ],
+  "salaf en mamluk square": [
+   "saying"
+  ],
+  "salaf en zellige post": [
+   "saying"
+  ],
+  "salaf en zellige square": [
+   "saying"
+  ],
+  "salaf en iznik post": [
+   "saying"
+  ],
+  "salaf en iznik story": [
+   "saying"
+  ],
+  "salaf en iznik square": [
+   "saying"
+  ],
+  "salaf en kufic square": [
+   "saying"
+  ],
+  "salaf hi tadhhib post": [
+   "saying"
+  ],
+  "salaf hi tadhhib story": [
+   "saying"
+  ],
+  "salaf hi tadhhib square": [
+   "saying"
+  ],
+  "salaf hi goldleaf square": [
+   "saying"
+  ],
+  "salaf hi tashjir post": [
+   "saying"
+  ],
+  "salaf hi tashjir story": [
+   "saying"
+  ],
+  "salaf hi tashjir square": [
+   "saying"
+  ],
+  "salaf hi mamluk post": [
+   "saying"
+  ],
+  "salaf hi mamluk square": [
+   "saying"
+  ],
+  "salaf hi zellige post": [
+   "saying"
+  ],
+  "salaf hi zellige square": [
+   "saying"
+  ],
+  "salaf hi iznik post": [
+   "saying"
+  ],
+  "salaf hi iznik story": [
+   "saying"
+  ],
+  "salaf hi iznik square": [
+   "saying"
+  ],
+  "salaf hi kufic square": [
+   "saying"
+  ]
+ }
+}

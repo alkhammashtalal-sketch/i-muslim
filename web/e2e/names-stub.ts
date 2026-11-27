@@ -73,7 +73,7 @@ export const ENRICHED: Record<string, Enriched> | null = process.env.NAMES_ENRIC
   ? (JSON.parse(fs.readFileSync(process.env.NAMES_ENRICHED_FILE, 'utf8')) as { entries: Record<string, Enriched> }).entries
   : null
 
-export async function namesRoute(page: Page, { readings = true, enriched = false, heart = false } = {}) {
+export async function namesRoute(page: Page, { readings = true, enriched = false, heart = false, quoted = true, plain = false } = {}) {
   await page.route('**/api/names/**', async (route) => {
     const u = new URL(route.request().url())
     // A request still in flight when the test ends has nowhere to go.
@@ -104,6 +104,16 @@ export async function namesRoute(page: Page, { readings = true, enriched = false
       if (name && KHILAF.has(name)) r.body.khilaf = KHILAF.get(name)
     }
     if (heart && r.status === 200 && n != null && !real) r.body.heart = PLACEHOLDER_HEART
+    // `plain`: the server with NAMES_ENRICHED off (worker/src/names-day.ts): none of the reviewed batch's fields
+    if (plain && r.status === 200) for (const k of ['meaning', 'meaningHadith', 'salaf', 'heart', 'khilaf']) delete r.body[k]
+    // `quoted: false`: a card whose rewritten readings (add-on 0072-add157 §1.2, data/names-quoted.json) have not passed
+    // their checks: the server sends no `quoted`, and its old reading from data/names-daily.json as `readings`
+    // (worker/src/names-day.ts readingsFor; that file's own rule)
+    if (!quoted && r.status === 200 && 'quoted' in r.body) {
+      delete r.body.quoted
+      const old = n != null ? DATA.entries.find((e) => e.n === n)?.readings : undefined
+      if (old && r.body.readings) r.body.readings = old
+    }
     if (!readings) {
       delete r.body.readings
       if (Array.isArray(r.body.appendix)) r.body.appendix = (r.body.appendix as { n: number; name: string }[]).map(({ n, name }) => ({ n, name }))
