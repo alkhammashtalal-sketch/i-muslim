@@ -49,6 +49,8 @@ const settle = (page: Page) =>
   })
 
 async function setup(page: Page, o: { place?: object | null; prefs?: object } = {}) {
+  // the pages made here are not the fixture's: «الأصلي» pinned on each (the date card's look)
+  await pinLook(page)
   await page.addInitScript(
     ([place, prefs]) => {
       localStorage.setItem('muslim.welcome.v1', '1')
