@@ -608,14 +608,16 @@ describe('building and running the iOS app with no keychain and no window (reply
     expect(sb).toMatch(/<imageView [^>]*contentMode="scaleToFill"[^>]*image="LaunchWelcomeFull"[^>]*translatesAutoresizingMaskIntoConstraints="NO"/)
     expect(sb).toMatch(/firstAttribute="width" relation="lessThanOrEqual" secondItem="snD-IY-ifK" secondAttribute="height" multiplier="0\.462254"/)
     expect(sb).toMatch(/firstAttribute="width" relation="greaterThanOrEqual" secondItem="snD-IY-ifK" secondAttribute="height" multiplier="0\.452783"/)
-    // 0072-add3: the box is the safe area's (under the Dynamic Island or the notch, above the home indicator), as the
-    // page's (Welcome.tsx artBox with env(safe-area-inset-*)); the view itself only gives its colour around it.
-    expect(sb).toContain('<viewLayoutGuide key="safeArea" id="Lw0-61-Saf"/>')
-    expect(sb).not.toMatch(/firstItem="snD-IY-ifK"[^>]*secondItem="Lw0-61-Sky"/)
-    expect(sb).toMatch(/firstItem="snD-IY-ifK" firstAttribute="width" secondItem="Lw0-61-Saf" secondAttribute="width" priority="750"/)
-    expect(sb).toMatch(/firstItem="snD-IY-ifK" firstAttribute="height" secondItem="Lw0-61-Saf" secondAttribute="height" priority="750"/)
-    for (const a of ['width', 'height']) expect(sb).toMatch(new RegExp(`firstItem="snD-IY-ifK" firstAttribute="${a}" relation="lessThanOrEqual" secondItem="Lw0-61-Saf" secondAttribute="${a}"`))
-    for (const a of ['centerX', 'centerY']) expect(sb).toMatch(new RegExp(`firstItem="snD-IY-ifK" firstAttribute="${a}" secondItem="Lw0-61-Saf" secondAttribute="${a}"`))
+    // 0072-add257 §3 (in place of add3 §2 there): on an iPhone with a Dynamic Island or a notch the page runs edge to
+    // edge (Welcome.tsx artBox with no insets), so the box is the whole screen's, the view's own. The SE launches with
+    // no status bar and no home indicator (Info.plist UIStatusBarHidden), so its safe area is the whole screen: the
+    // same box as before. The app is the iPhone's alone (TARGETED_DEVICE_FAMILY 1).
+    expect(sb).not.toMatch(/firstItem="snD-IY-ifK"[^>]*secondItem="Lw0-61-Saf"/)
+    expect(sb).toMatch(/firstItem="snD-IY-ifK" firstAttribute="width" secondItem="Lw0-61-Sky" secondAttribute="width" priority="750"/)
+    expect(sb).toMatch(/firstItem="snD-IY-ifK" firstAttribute="height" secondItem="Lw0-61-Sky" secondAttribute="height" priority="750"/)
+    for (const a of ['width', 'height']) expect(sb).toMatch(new RegExp(`firstItem="snD-IY-ifK" firstAttribute="${a}" relation="lessThanOrEqual" secondItem="Lw0-61-Sky" secondAttribute="${a}"`))
+    for (const a of ['centerX', 'centerY']) expect(sb).toMatch(new RegExp(`firstItem="snD-IY-ifK" firstAttribute="${a}" secondItem="Lw0-61-Sky" secondAttribute="${a}"`))
+    expect(read('ios/App/App.xcodeproj/project.pbxproj')).not.toMatch(/TARGETED_DEVICE_FAMILY = "?1,2/)
     const AR = 1320 / 2857
     expect(0.462254 / AR).toBeCloseTo(1.0005, 4)
     expect(0.452783 / AR).toBeCloseTo(0.98, 4)
@@ -628,18 +630,21 @@ describe('building and running the iOS app with no keychain and no window (reply
     expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1320, 2857])
     const set = JSON.parse(read('ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/Contents.json')) as { images: { filename: string; scale: string }[] }
     expect(set.images).toEqual([{ filename: 'launch-welcome@3x.png', idiom: 'universal', scale: '3x' }])
-    expect(read('scripts/launch-image.mjs')).toContain("'.wl-tagline, .wl-lang, .wl-start { visibility: hidden !important; }'")
+    expect(read('scripts/launch-image.mjs')).toContain("'.wl-ref, .wl-lang, .wl-start, .wl-isle { visibility: hidden !important; }'")
+    expect(read('scripts/launch-image.mjs')).toContain("load('/art/welcome-B5.webp')")
     const sky = JSON.parse(read('ios/App/App/Assets.xcassets/LaunchWelcomeSky.colorset/Contents.json')) as { colors: { color: { components: { red: string; green: string; blue: string } } }[] }
     expect(sky.colors.map((c) => [c.color.components.red, c.color.components.green, c.color.components.blue].map((x) => x.slice(2).toLowerCase()).join(''))).toEqual(['182c57'])
     // The page goes under it only once it is the same (Welcome.tsx): the painting an <img> decoded, the marks decoded, the
     // fonts named and loaded; and what changes with the language comes in after (welcome.css).
     const wl = read('src/v2/welcome/Welcome.tsx')
-    expect(wl).toContain('<img className="wl-paint" ref={paint} src="/art/welcome-B4.webp" alt="" aria-hidden="true" decoding="sync"')
+    expect(wl).toContain('<img className="wl-paint" ref={paint} src="/art/welcome-B5.webp" alt="" aria-hidden="true" decoding="sync"')
+    // add257 §1: B4 left the bundle; nothing in the app names it.
+    expect(fs.existsSync(path.join(WEB, 'public/art/welcome-B4.webp'))).toBe(false)
     expect(wl).toContain('paint.current?.decode()')
     for (const m of ["decoded('/brand/logo-i.png')", "decoded('/brand/logo-palm.png')", "font(`700 50px ${TEXT_FONT}`, 'مسلم')"]) expect(wl).toContain(m)
     const css = read('src/v2/welcome/welcome.css')
-    expect(css).not.toContain("background: url('/art/welcome-B4.webp')")
-    expect(css).toMatch(/\.wl-tagline,\n\.wl-lang,\n\.wl-start \{\n  opacity: 0;\n  transition: opacity 200ms ease-out;/)
+    expect(css).not.toContain('welcome-B4.webp')
+    expect(css).toMatch(/\.wl-ref,\n\.wl-lang,\n\.wl-start,\n\.wl-isle \{\n  opacity: 0;\n  transition: opacity 200ms ease-out;/)
     // @capacitor/splash-screen keeps the launch screen over the web view until the welcome (or the page) is drawn, then
     // goes at once; by itself after four seconds otherwise.
     const pkg = JSON.parse(read('package.json')) as { dependencies: Record<string, string> }

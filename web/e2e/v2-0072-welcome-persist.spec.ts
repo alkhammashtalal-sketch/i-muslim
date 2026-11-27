@@ -32,7 +32,7 @@ async function shape(page: Page, lang: 'ar' | 'en') {
   await expect(page.getByTestId('welcome-lang')).toBeVisible()
   await expect(page.getByTestId('welcome-lang')).toContainText(lang === 'ar' ? 'العربية' : 'English')
   await expect(welcome(page).locator('button')).toHaveCount(2)
-  await expect(welcome(page).locator('img.wl-paint')).toHaveAttribute('src', '/art/welcome-B4.webp')
+  await expect(welcome(page).locator('img.wl-paint')).toHaveAttribute('src', '/art/welcome-B5.webp')
   await expect(page.locator('.wl-mark-i')).toBeVisible()
   await expect(page.locator('.wl-mark-palm')).toBeVisible()
 }

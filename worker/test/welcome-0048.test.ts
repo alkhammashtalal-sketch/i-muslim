@@ -7,7 +7,10 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { firstRunLanguage } from '../../web/src/v2/lang/first-run'
 import { isInterfaceLang, LANG_REGISTRY } from '../../shared/langs'
-import { ART_RATIO, artBox } from '../../web/src/v2/welcome/Welcome'
+import { ART_RATIO, artBox, EDGE_TOP, edgeToEdge, ringRef } from '../../web/src/v2/welcome/Welcome'
+import { RING_AYAH } from '../../web/src/v2/welcome/ring-ayah'
+import { ISLANDS, islandOf, leafPath } from '../../web/src/v2/welcome/island'
+import { createHash } from 'node:crypto'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const TEN = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
@@ -38,9 +41,10 @@ describe('the welcome painting on the screen', () => {
     expect(b.width).toBe(360)
     expect(b.width / b.height).toBeCloseTo(ART_RATIO, 6)
   })
-  // 0072-add3: on the iPhone the painting is inside the safe area (the Dynamic Island or the notch above, the home
-  // indicator below; the status bar hidden on this page), whole at that area's height, centred, in its exact shape.
-  it('an iPhone with a Dynamic Island or a notch: under it, above the home indicator, never cut nor stretched', () => {
+  // 0072-add3: artBox inside the safe area (the inset above, the home indicator below; the status bar hidden on this
+  // page), whole at that area's height, centred, in its exact shape. Since add257 §3 the Dynamic Island and notch
+  // phones take it with no insets (Welcome.tsx edgeToEdge); the function itself is as it was.
+  it('inside a safe area: under the inset, above the home indicator, never cut nor stretched', () => {
     for (const [w, h, top, bottom] of [
       [402, 874, 62, 34], // iPhone 16 Pro
       [440, 956, 62, 34], // iPhone 16 Pro Max
@@ -56,6 +60,61 @@ describe('the welcome painting on the screen', () => {
   })
   it('no insets (a browser): as before', () => {
     expect(artBox(402, 874, { top: 0, right: 0, bottom: 0, left: 0 })).toEqual(artBox(402, 874))
+  })
+})
+
+// add-on 0072-add257 (Talal, 27 November 17:12): the painting welcome-B5, the page edge to edge on an iPhone with a
+// Dynamic Island or a notch, the ayah round the shamsa for the screen reader with its reference, the island's rim.
+describe('the welcome page of add257', () => {
+  const PROCESSED = process.env.PROCESSED_DIR ? path.resolve(process.env.PROCESSED_DIR) : path.join(ROOT, 'data/processed')
+  it('the painting: welcome-B5, lossless (VP8L), 1320 × 2857, byte for byte the approved file; B4 out of the bundle', () => {
+    const b5 = fs.readFileSync(path.join(ROOT, 'web/public/art/welcome-B5.webp'))
+    expect(createHash('sha256').update(b5).digest('hex')).toBe('a0717bf379f6c38b55ed4e1e75e60495bcff777777bc1d3f6192ccc7f9113435')
+    expect(b5.subarray(12, 16).toString('latin1')).toBe('VP8L')
+    const bits = b5.readUInt32LE(21)
+    expect([(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1]).toEqual([1320, 2857])
+    expect(fs.existsSync(path.join(ROOT, 'web/public/art/welcome-B4.webp'))).toBe(false)
+  })
+  it('edge to edge on an iPhone whose top inset is 44 or more; the SE, Android and the web inside the safe area', () => {
+    expect(EDGE_TOP).toBe(44)
+    for (const top of [44, 47, 50, 59, 62, 68]) expect(edgeToEdge(true, top), String(top)).toBe(true)
+    for (const top of [0, 20, 24]) expect(edgeToEdge(true, top), String(top)).toBe(false)
+    expect(edgeToEdge(false, 62)).toBe(false)
+    // edge to edge: artBox with no insets, the 2% rule as before (the 16 Pro Max: the whole screen)
+    expect(artBox(440, 956)).toEqual({ left: 0, top: 0, width: 440, height: 956 })
+  })
+  it('the ayah round the shamsa: ring-ayah.txt byte for byte (its sha256), and the last 17 words of 13:17 in quran.jsonl', () => {
+    expect(createHash('sha256').update(RING_AYAH.text, 'utf8').digest('hex')).toBe('5f3d2576c0e166ef53bfd81b57443e51fa01cddca89cde84bd96bf3d79dae167')
+    expect(RING_AYAH.text.split(' ')).toHaveLength(17)
+    const file = path.join(PROCESSED, 'quran.jsonl')
+    if (!fs.existsSync(file)) return
+    const row = fs
+      .readFileSync(file, 'utf8')
+      .split('\n')
+      .find((l) => l.startsWith('{"id":"quran:13:17"'))
+    const r = JSON.parse(row!) as { text: string; sura_name: string }
+    expect(r.text.split(' ').slice(-17).join(' ')).toBe(RING_AYAH.text)
+    expect(r.sura_name).toBe(RING_AYAH.suraName)
+  })
+  it('the reference as the ayah panel writes it: «الرعد ١٧» in Arabic, the panel\'s title elsewhere', () => {
+    expect(ringRef('ar', { ayahSheetTitle: '{name}: {a}' })).toBe('الرعد ١٧')
+    expect(ringRef('en', { ayahSheetTitle: 'Surah {s}, ayah {a}' })).toBe('Surah 13, ayah 17')
+  })
+  it('the island\'s rim only on a measured Dynamic Island phone, and its leaf the approved ornament\'s', () => {
+    expect(ISLANDS.length).toBeGreaterThan(0)
+    for (const i of ISLANDS) {
+      expect(islandOf(i.w, i.h, i.top)).toEqual(i.island)
+      // centred on the screen, under its top edge
+      expect(Math.abs(i.island.x + i.island.w / 2 - i.w / 2)).toBeLessThan(0.5)
+      expect(i.island.y).toBeGreaterThan(5)
+    }
+    // a phone not in the table, the SE, a notch phone: nothing
+    expect(islandOf(375, 667, 0)).toBeNull()
+    expect(islandOf(375, 812, 50)).toBeNull()
+    expect(islandOf(390, 844, 47)).toBeNull()
+    // island-ornament.svg: the island at x 37, its centre at 29.5, the left leaf and the right one
+    expect(leafPath(37, 29.5, -1)).toBe('M30 29.5 C25 25 19 26 16 29.5 C19 33 25 34 30 29.5 Z')
+    expect(leafPath(163, 29.5, 1)).toBe('M170 29.5 C175 25 181 26 184 29.5 C181 33 175 34 170 29.5 Z')
   })
 })
 

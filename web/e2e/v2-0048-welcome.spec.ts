@@ -3,6 +3,8 @@ import path from "node:path";
 import { expect, test, type Page } from "@playwright/test";
 import { WELCOME } from "../src/v2/welcome/strings";
 import { BRIEF_WELCOME } from "../src/v2/welcome/seen";
+import { RING_AYAH } from "../src/v2/welcome/ring-ayah";
+import { SERVED } from "../src/v2/lang/served";
 
 // The welcome page (0048-add2, add3) on a preview of next (never the live link), from nothing, as a first run:
 // the painting's box, each element at the board's place, the language pill between the moon and the sun in the ten
@@ -38,7 +40,11 @@ const SIZES = [
   [393, 852],
   [375, 667],
 ] as const;
-// The moon and the sun with its rays, in the painting (measured from welcome-B4's gold, scripts in the report).
+// The moon and the sun with its rays, in the painting (measured from welcome-B4's gold, scripts in the report; B5's
+// moon and sun are the same pixels).
+// add257: the lamp's foot and the ring's top in welcome-B5 (add-on 0072-add257 §2.2): the pill between them.
+const LAMP_FOOT = 0.1399;
+const RING_TOP = 0.1919;
 const MOON = { x0: 0.239, x1: 0.327, y0: 0.153, y1: 0.203 };
 const SUN = { x0: 0.631, x1: 0.765, y0: 0.149, y1: 0.211 };
 
@@ -53,7 +59,7 @@ const painted = (page: Page) =>
         const i = new Image();
         i.onload = () => r();
         i.onerror = () => r();
-        i.src = "/art/welcome-B4.webp";
+        i.src = "/art/welcome-B5.webp";
       }),
   );
 const rel = (b: Box, a: Box) => ({
@@ -85,13 +91,22 @@ test("the first run: the painting, and each element at the board's place", async
     const name = await at(".wl-name");
     expect(Math.abs((name.x0 + name.x1) / 2 - 0.499)).toBeLessThan(0.01);
     expect(Math.abs((name.y0 + name.y1) / 2 - 0.359)).toBeLessThan(0.01);
-    expect(Math.abs((await at(".wl-tagline")).y0 - 0.51)).toBeLessThan(0.005);
+    // add257 §2.1: no tagline; §2.3: the reference's line from 53.53%, centred, within 60% of the painting's width.
+    await expect(page.locator(".wl-tagline")).toHaveCount(0);
+    const ref = await at(".wl-ref");
+    expect(Math.abs(ref.y0 - 0.5353)).toBeLessThan(0.005);
+    expect(Math.abs((ref.x0 + ref.x1) / 2 - 0.5)).toBeLessThan(0.005);
+    expect(ref.x1 - ref.x0).toBeLessThanOrEqual(0.6 + 0.001);
+    await expect(page.locator(".wl-ref")).toHaveText("الرعد ١٧");
     const start = await at(".wl-start");
     expect(Math.abs((start.x0 + start.x1) / 2 - 0.477)).toBeLessThan(0.005);
     expect(Math.abs(start.y0 - 0.9)).toBeLessThan(0.005);
     const pill = await at(".wl-lang-pill");
     expect(Math.abs((pill.x0 + pill.x1) / 2 - 0.5)).toBeLessThan(0.005);
-    expect(Math.abs((pill.y0 + pill.y1) / 2 - 0.178)).toBeLessThan(0.005);
+    // add257 §2.2: the pill's centre at (50%, 16.49%), between the lamp's foot and the ring's top.
+    expect(Math.abs((pill.y0 + pill.y1) / 2 - 0.1649)).toBeLessThan(0.005);
+    expect(pill.y0).toBeGreaterThan(LAMP_FOOT);
+    expect(pill.y1).toBeLessThan(RING_TOP);
     const i = await at(".wl-mark-i");
     const palm = await at(".wl-mark-palm");
     expect(
@@ -128,8 +143,8 @@ test("the language pill sits between the moon and the sun, whole, in the ten lan
       expect(p.x1 - p.x0, `${lang} ${w}: at most 104/440`).toBeLessThanOrEqual(
         104 / 440 + 0.001,
       );
-      // Whole: nothing of its name cut, and «ابدأ» and the tagline not cut either.
-      for (const sel of [".wl-lang-pill", ".wl-start", ".wl-tagline"])
+      // Whole: nothing of its name cut, and «ابدأ» and the reference under the ring (add257) not cut either.
+      for (const sel of [".wl-lang-pill", ".wl-start", ".wl-ref"])
         expect(
           await page
             .locator(sel)
@@ -452,7 +467,8 @@ test.describe("a Persian phone", () => {
 });
 
 // Reply 0061: the launch screen is this page as first drawn (the painting, «مسلم», the marks); the page's own first frame
-// is the same, never an empty medallion, and what changes with the language (the tagline; the pill and «ابدأ» on the
+// is the same, never an empty medallion, and what changes with the language (the reference under the ring since add257,
+// the tagline before it; the pill and «ابدأ» on the
 // first run) comes in once the page is drawn, in 200 ms, at once with reduced motion. Every frame of the welcome is
 // sampled from the page's start (requestAnimationFrame).
 type Frame = { name: boolean; img: boolean; drawn: boolean; tag: number; start: number };
@@ -473,7 +489,7 @@ const sampleFrames = (page: Page) =>
           name: !!n && !!cs && n.textContent?.trim() === "مسلم" && cs.opacity === "1" && cs.visibility === "visible" && n.getBoundingClientRect().width > 0,
           img: !!wl.querySelector(".wl-paint"),
           drawn: wl.classList.contains("wl-drawn"),
-          tag: op(".wl-tagline"),
+          tag: op(".wl-ref"),
           start: op(".wl-start"),
         });
       }
@@ -485,7 +501,7 @@ const frames = (page: Page) =>
   page.evaluate(() => (window as unknown as { __frames: Frame[] }).__frames);
 
 test.describe("the first frame is the full welcome (0061)", () => {
-  test("no frame with an empty medallion: «مسلم» from the first; the tagline, the pill and «ابدأ» after the page is drawn", async ({
+  test("no frame with an empty medallion: «مسلم» from the first; the reference, the pill and «ابدأ» after the page is drawn", async ({
     page,
   }) => {
     await sampleFrames(page);
@@ -500,10 +516,10 @@ test.describe("the first frame is the full welcome (0061)", () => {
     expect([f.at(-1)!.tag, f.at(-1)!.start]).toEqual([1, 1]);
     // In between, a soft fade (some frame part way), 200 ms.
     expect(f.some((x) => x.tag > 0 && x.tag < 1)).toBe(true);
-    expect(await page.locator(".wl-tagline").evaluate((el) => getComputedStyle(el).transitionDuration)).toBe("0.2s");
+    expect(await page.locator(".wl-ref").evaluate((el) => getComputedStyle(el).transitionDuration)).toBe("0.2s");
   });
   // In the app the page waits for it to be decoded (seen in the simulator, relay/w1/0055-report.md); in a browser tab
-  // nothing covers the page and the tagline waits 0.8 s at most, so here only what it is.
+  // nothing covers the page and the reference waits 0.8 s at most, so here only what it is.
   test("the painting is an <img decoding=sync>, not a CSS background", async ({
     page,
   }) => {
@@ -525,7 +541,7 @@ test.describe("the first frame is the full welcome (0061)", () => {
     const i = (await page.locator(".wl-paint").boundingBox())!;
     expect([i.x, i.y, i.width, i.height]).toEqual([a.x, a.y, a.width, a.height]);
   });
-  test("with reduced motion: the tagline at once, no frame part way", async ({ page }) => {
+  test("with reduced motion: the reference at once, no frame part way", async ({ page }) => {
     await page.emulateMedia({ reducedMotion: "reduce" });
     await sampleFrames(page);
     await page.goto("/?lang=ar");
@@ -541,7 +557,7 @@ test.describe("the first frame is the full welcome (0061)", () => {
       await page.locator(".wl-drawn").waitFor();
       await page.evaluate(() => document.fonts.ready);
       return page.evaluate(() =>
-        [".wl-art", ".wl-name", ".wl-tagline", ".wl-lang-pill", ".wl-start", ".wl-mark-i", ".wl-mark-palm"].map((s) => {
+        [".wl-art", ".wl-name", ".wl-ref", ".wl-lang-pill", ".wl-start", ".wl-mark-i", ".wl-mark-palm"].map((s) => {
           const r = document.querySelector(s)!.getBoundingClientRect();
           return [s, Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)];
         }),
@@ -569,7 +585,7 @@ test.describe("a later launch, its first frame (0061)", () => {
           : mm(q);
     });
   });
-  test("the brief welcome: no frame with an empty medallion, the tagline after the page is drawn", async ({ page }) => {
+  test("the brief welcome: no frame with an empty medallion, the reference after the page is drawn", async ({ page }) => {
     await sampleFrames(page);
     await page.goto("/?lang=ar");
     await expect(page.getByTestId("welcome")).toHaveAttribute("data-mode", "brief");
@@ -581,4 +597,79 @@ test.describe("a later launch, its first frame (0061)", () => {
     for (const x of f.filter((x) => !x.drawn)) expect(x.tag).toBe(0);
     expect(f.at(-1)!.tag).toBe(1);
   });
+});
+
+// add-on 0072-add257 §2.4: for VoiceOver the painting stays hidden, and after «مسلم» a paragraph in Arabic holds the
+// ayah painted round the shamsa, word for word as ring-ayah.txt (quran.jsonl's own), then its reference.
+test("the ayah round the shamsa for the screen reader, after «مسلم», with its reference (add257 §2.4)", async ({ page }) => {
+  await page.goto("/?lang=ar");
+  await page.locator(".wl-drawn").waitFor();
+  const sr = page.getByTestId("welcome-ayah");
+  await expect(sr).toHaveAttribute("lang", "ar");
+  const text = (await sr.textContent())!;
+  expect(text).toBe(`${RING_AYAH.text} الرعد ١٧`);
+  // read after «مسلم»: the next in the page's order, and not seen
+  const order = await page.evaluate(() => {
+    const n = document.querySelector(".wl-name")!;
+    const p = document.querySelector("[data-testid=welcome-ayah]")!;
+    return !!(n.compareDocumentPosition(p) & Node.DOCUMENT_POSITION_FOLLOWING);
+  });
+  expect(order).toBe(true);
+  const box = (await sr.boundingBox())!;
+  expect(box.width * box.height).toBeLessThanOrEqual(1);
+  await expect(page.locator(".wl-paint")).toHaveAttribute("aria-hidden", "true");
+  await expect(page.locator(".wl-ref")).toHaveAttribute("aria-hidden", "true");
+  // in English: the reference in the panel's words
+  await page.goto("/?lang=en");
+  await page.locator(".wl-drawn").waitFor();
+  await expect(page.locator(".wl-ref")).toHaveText("Surah 13, ayah 17");
+  await expect(page.getByTestId("welcome-ayah")).toHaveText(`${RING_AYAH.text} Surah 13, ayah 17`);
+  // no island rim in a browser
+  await expect(page.getByTestId("welcome-island")).toHaveCount(0);
+});
+
+// add-on 0072-add257 §5.4 (add255 §5): the pill's name, «ابدأ» and the reference whole in their frames, in every served
+// language, at 375 and 430.
+test.describe("text in its frame on the welcome page, every served language (add257 §5.4)", () => {
+  const rows: { lang: string; width: number; bad: string[] }[] = [];
+  for (const width of [375, 430])
+    test(`at ${width}`, async ({ page }) => {
+      test.setTimeout(600_000);
+      await page.setViewportSize({ width, height: Math.round(width / 0.4602) });
+      for (const lang of SERVED.map((l) => l.code)) {
+        await page.goto(`/?lang=${lang}`);
+        await page.locator(".wl-drawn").waitFor();
+        await page.evaluate(() => document.fonts.ready);
+        await page.waitForTimeout(100);
+        const bad = await page.evaluate(() => {
+          const out: string[] = [];
+          const art = document.querySelector(".wl-art")!.getBoundingClientRect();
+          const inFrame = (sel: string, frame: DOMRect) => {
+            const el = document.querySelector<HTMLElement>(sel)!;
+            const r = el.getBoundingClientRect();
+            if (r.left < frame.left - 1 || r.right > frame.right + 1 || r.top < frame.top - 1 || r.bottom > frame.bottom + 1) out.push(`${sel} out of its frame`);
+            if (el.scrollWidth > el.clientWidth + 1) out.push(`${sel} cut (${el.scrollWidth} > ${el.clientWidth})`);
+          };
+          inFrame(".wl-lang-pill", document.querySelector(".wl-lang")!.getBoundingClientRect());
+          // «ابدأ» between the two marks
+          const i = document.querySelector(".wl-mark-i")!.getBoundingClientRect();
+          const palm = document.querySelector(".wl-mark-palm")!.getBoundingClientRect();
+          const s = document.querySelector(".wl-start")!.getBoundingClientRect();
+          if (s.left < i.right || s.right > palm.left) out.push(".wl-start over a mark");
+          inFrame(".wl-start", art);
+          // the reference: one line, within 60% of the painting's width
+          const ref = document.querySelector<HTMLElement>(".wl-ref")!;
+          const rr = ref.getBoundingClientRect();
+          if (rr.width > art.width * 0.6 + 1) out.push(`.wl-ref wider than 60% (${Math.round(rr.width)} of ${Math.round(art.width)})`);
+          const lh = parseFloat(getComputedStyle(ref).lineHeight);
+          if (rr.height > lh * 1.5) out.push(".wl-ref on more than one line");
+          inFrame(".wl-ref", art);
+          return out;
+        });
+        rows.push({ lang, width, bad });
+      }
+      const failed = rows.filter((r) => r.width === width && r.bad.length);
+      console.log(`${width}: ${rows.filter((r) => r.width === width).length} languages, ${failed.length} with text out of its frame`);
+      expect(failed).toEqual([]);
+    });
 });
