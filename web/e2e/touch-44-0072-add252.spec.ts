@@ -40,6 +40,17 @@ const SCREENS: Screen[] = [
       await p.getByTestId('yd-arrange').waitFor()
     },
   },
+  {
+    // «الحديث القدسي لليوم» open: its header stays the card's control above its text
+    name: 'qudsi-open',
+    url: '/',
+    open: async (p) => {
+      const head = p.locator('.yd-frame[data-card="qudsi"] > .yd-kc[aria-expanded="false"]').first()
+      await head.scrollIntoViewIfNeeded()
+      await head.click()
+      await p.locator('.yd-frame[data-card="qudsi"] .yd-body').waitFor()
+    },
+  },
   { name: 'names', url: '/today/names' },
   { name: 'reader-library', url: '/quran' },
   { name: 'reader-sura', url: '/quran/2' },

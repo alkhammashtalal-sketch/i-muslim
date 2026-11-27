@@ -18,6 +18,7 @@ export function fitBar(nav: HTMLElement) {
   const items = [...nav.querySelectorAll<HTMLElement>('a')]
   for (const a of items) a.style.removeProperty('font-size')
   delete nav.dataset[FIT]
+  delete nav.dataset.wrap
   // the room: the bar's own most (its max-width), less its padding; the need: what its children take now
   const cs = getComputedStyle(nav)
   const pad = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight)
@@ -36,4 +37,7 @@ export function fitBar(nav: HTMLElement) {
   const next = fitSize(size, need - fixed, room - fixed)
   nav.dataset[FIT] = String(next)
   for (const a of items) a.style.setProperty('font-size', `${next}px`)
+  // Still too wide at the least size (Tamil or Amharic on a 320 px screen): the labels wrap inside the bar rather than
+  // run off the screen, as the text-in-frame rule has it (add-on 0072-add255 §5: shrink, then wrap; never cut)
+  if (((need - fixed) * next) / size > room - fixed + 0.5) nav.dataset.wrap = ''
 }

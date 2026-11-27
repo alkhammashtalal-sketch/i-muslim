@@ -3,6 +3,12 @@ import path from 'node:path'
 import { expect, test, type Locator, type Page } from '@playwright/test'
 import { namesRoute } from './names-stub'
 import { narratorLine, takhrijSaid } from '../../worker/src/qudsi-text'
+import { pinLook } from './helpers/look'
+
+// «السماء», the default this spec was written for (add-on 0072-add220 §4): under «السماء في المحراب» (add255 §2) the cards
+// stand in the mihrab's frames with their own headers, held by e2e/home-mihrab-0072-add255.spec.ts (text in frame),
+// e2e/touch-44-0072-add252.spec.ts (44 pt hit areas) and e2e/a11y-1.3.spec.ts
+test.beforeEach(({ page }) => pinLook(page, 'sky'))
 
 // «يومك»'s cards from the widget's pieces (add-on 0072-add220 §3, add-on 0072-add223, add-on 0072-add225) and the
 // bottom bar's one-line labels (add-on 0072-add226 §2), on a preview at the phone's width:

@@ -1007,7 +1007,9 @@
 .mh-page .mh-card .wc-sky .wc-skyline {
   background: none;
   box-shadow: none;
-  color: #8a5a1c;
+  /* a shade under the board's #8a5a1c: on the card's paper the qudsi count read 4.47–4.49:1 (AA 4.5, e2e
+   * home-wcard-0072-add220's measure of the worst tenth of the ground); #7f5318 holds ≈5:1 */
+  color: #7f5318;
   font: 600 13px var(--mh-plex);
 }
 .mh-page .mh-card .wc-skytitle,
@@ -1076,4 +1078,20 @@
 .mh-page .sc-arrange,
 .mh-page .wc-link {
   position: relative;
+}
+/* An open card's header in this skin is its count line alone (31 px at 390): its hit area runs 44 pt tall, over the
+ * band's lower edge and the body's top padding, which hold no control. Nothing drawn changes: the header's sky and
+ * light are not drawn in this skin, so it need not clip. */
+.mh-page .mh-card .wc.yd-kc {
+  overflow: visible;
+}
+.mh-page .mh-card .wc.yd-kc::before {
+  content: '';
+  position: absolute;
+  z-index: 6;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: max(100%, 44px);
+  transform: translateY(-50%);
 }
