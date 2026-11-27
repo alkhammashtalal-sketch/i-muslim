@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { LANG_PICKER } from '../src/v2/lang/strings'
-import { pinLook } from './helpers/look'
+import { openSettings, pinLook } from './helpers/look'
 
 // The badges as built from the data (scripts/daily/served-langs-build.mjs), read as a file: Playwright's loader asks
 // an import attribute of a JSON module outside web/.
@@ -57,7 +57,7 @@ async function withPrevious(page: Page, prev = 'en') {
 }
 async function openFromSettings(page: Page, query = '?lang=ar&theme=light') {
   await page.goto(`/${query}`)
-  await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
+  await openSettings(page)
   await page.locator('dialog[open] .v2-set-row', { hasText: 'اللغة' }).click()
   await expect(page).toHaveURL(/\/language/)
   await expect(page.getByRole('heading', { level: 1, name: AR.title })).toBeVisible()

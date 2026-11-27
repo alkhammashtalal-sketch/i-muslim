@@ -4,6 +4,7 @@ import { expect, test, type Page } from '@playwright/test'
 import { DIST, nativeApp } from './helpers/native-offline'
 import { OFFLINE_LINE } from '../src/offline-line/strings'
 import { DOWNLOADS } from '../src/quran/download-strings'
+import { openSettings } from './helpers/look'
 
 // «بلا إنترنت» (B11 of release 1.3, add-on 0072-add160 §ب11): the native build run as the iPhone app (and once as the
 // Android app) with no connection, one test per group of screens (the audit: relay/w1/0072-review-queue/offline-1.3/
@@ -148,7 +149,7 @@ test('prayer times, qibla, calendar, Ramadan, goals open with no connection', as
 test('settings with the adhan’s choices (the app’s own list of sounds), sources and «عن الترجمات»', async ({ context, page }) => {
   await nativeApp(context, page, { lang: 'en' })
   await open(page, '/?lang=en')
-  await page.getByRole('button', { name: 'Settings' }).filter({ visible: true }).first().click()
+  await openSettings(page)
   const adhan = page.getByTestId('adhan-settings')
   await adhan.scrollIntoViewIfNeeded()
   await expect(adhan).toBeVisible()

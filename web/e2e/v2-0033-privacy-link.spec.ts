@@ -4,6 +4,7 @@ import { expect, test } from '@playwright/test'
 import { STRINGS } from '../src/i18n'
 import { registerPack, type Pack } from '../src/i18n/pack-core'
 import { SITE_LINKS } from '../src/v2/site/strings'
+import { openSettings } from './helpers/look'
 
 // «سياسة الخصوصية» in the settings (reply 0033 §ج; Apple guideline 5.1.1): a plain link to the site's page in the
 // interface language (Arabic, the language's own page for the ten of CLAUDE.md §4 (add-on 0072-add158 §3.4), English
@@ -31,7 +32,7 @@ for (const c of CASES) {
       return r.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: '<!doctype html><title>stub</title>' })
     })
     await page.goto(`/?lang=${c.lang}&theme=light`)
-    await page.getByRole('button', { name: STRINGS[c.lang].settings }).filter({ visible: true }).first().click()
+    await openSettings(page)
     const link = page.locator('dialog[open]').getByRole('link', { name: SITE_LINKS[c.lang].privacy })
     await expect(link).toBeVisible()
     await expect(link).toHaveAttribute('href', c.page)
@@ -55,7 +56,7 @@ for (const c of [
   test(`${c.lang}: «تواصل معنا» in the settings opens ${c.page.replace(SITE, '')}, next to the privacy policy`, async ({ page, context }) => {
     await context.route(`${SITE}/**`, (r) => r.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: '<!doctype html><title>stub</title>' }))
     await page.goto(`/?lang=${c.lang}&theme=light`)
-    await page.getByRole('button', { name: STRINGS[c.lang].settings }).filter({ visible: true }).first().click()
+    await openSettings(page)
     const dialog = page.locator('dialog[open]')
     const link = dialog.getByRole('link', { name: SITE_LINKS[c.lang].contact })
     await expect(link).toBeVisible()

@@ -6,6 +6,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { pastWelcome } from './past-welcome'
+import { openSettings } from './helpers/look'
 
 const SHOTS = process.env.ADHAN_SHOTS ?? ''
 const MANIFEST = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../public/sounds/manifest.json'), 'utf8'))
@@ -67,7 +68,7 @@ for (const lang of ['ar', 'en', 'ur'] as const) {
   test(`«لكل صلاة صوتها»: defaults as before, a prayer’s own choice stored, the iqama reminder (${lang}, 390)`, async ({ page }) => {
     await asIosApp(page, lang)
     await page.goto('/')
-    await page.getByRole('button', { name: t.settings }).filter({ visible: true }).first().click()
+    await openSettings(page)
     const sec = page.getByTestId('adhan-settings')
     await expect(sec).toBeVisible()
     await expect(sec.getByText(t.section, { exact: true })).toBeVisible()

@@ -1,5 +1,6 @@
 import { expect, test, type Locator, type Page } from '@playwright/test'
 import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
+import { openSettings } from './helpers/look'
 
 // The answer screen of the second version (reply 0032 B; docs/V2_UI_SPEC.md §5-10): one test per modification
 // (c04-c06, c08-c15, c18, c20, c21), and the page checks (no horizontal scroll, no text under 13 px, no target under
@@ -174,7 +175,7 @@ test('c12: the approved answer stays (level, verified, the text from the server)
 
 test('c13: pinning per type in Settings, saved on the device; the pinned source comes first with a pin', async ({ page }) => {
   await ask(page)
-  await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
+  await openSettings(page)
   const settings = page.locator('dialog.sheet[open]')
   await expect(settings.getByRole('heading', { name: 'مصادر الإجابة' })).toBeVisible()
   await expect(settings.getByRole('heading', { name: 'القراءة' })).toBeVisible()
@@ -211,7 +212,7 @@ test('c14: choosing the same non-best source in two answers suggests pinning it 
 
 test('c15: the pin sheet is one list, rows of 56, saved at once without «حفظ», with the note under it', async ({ page }) => {
   await ask(page)
-  await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
+  await openSettings(page)
   await page.locator('dialog.sheet[open]').getByRole('button', { name: /تفسير الآيات/ }).click()
   const pin = page.locator('dialog.v2-sheet[open]')
   await expect(pin.getByRole('heading', { name: 'مصدر التفسير' })).toBeVisible()

@@ -6,6 +6,7 @@ import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
 import { noTip } from './helpers/no-tip'
 import { TODAY } from '../src/v2/daily/strings-today'
 import { SOURCES_UI } from '../src/v2/sources/strings'
+import { openSettings } from './helpers/look'
 
 // «المصادر والشكر» and «أبلغ عن خطأ» (reply 0033 §أ3; boards Sources and SourcesN), on a preview of next (never the
 // live link). next lacks migration 0014 until the orchestrator applies it, so the status route answers «no check yet»
@@ -369,7 +370,7 @@ test.describe('«أبلغ عن خطأ»', () => {
 test('the settings lead to the page, and back returns', async ({ page }) => {
   await stubStatus(page)
   await page.goto('/?lang=ar&theme=light')
-  await page.getByRole('button', { name: 'الإعدادات' }).filter({ visible: true }).first().click()
+  await openSettings(page)
   await page.locator('dialog[open]').getByRole('button', { name: ar.title }).click()
   await expect(page).toHaveURL(/\/sources/)
   await expect(page.getByRole('heading', { level: 1, name: ar.title })).toBeVisible()
