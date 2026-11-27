@@ -34,9 +34,14 @@ textarea,
 
 /* A page turned by the finger (paging/usePageTurn.ts; Talal 26 Nov 23:03): the page goes across with the finger, and the
  * view around it clips it across only (no scroll across, the scroll down untouched), out to the screen's gutter so the
- * page's own shadows are not cut. The page keeps the scroll down and the pinch, never the double tap. */
+ * page's own shadows are not cut. The view keeps the scroll down and the pinch, never the double tap. The touch-action
+ * is the view's, which does not move, never the page's: WebKit on iOS held the first frame of every drag for about a
+ * second when the element moved by a transform carries a touch-action of its own (the simulator soak of 27 November:
+ * 930–1590 ms; the same transform with the page's touch-action auto: one frame). A page's touches take the view's value
+ * (touch-action is the intersection of an element's and its ancestors'). */
 .pg-view {
   overflow-x: clip;
+  touch-action: pan-y pinch-zoom;
 }
 .dt-main > .pg-view {
   margin-inline: -16px;
@@ -45,9 +50,6 @@ textarea,
 .sheet-body > .pg-view {
   margin-inline: -20px;
   padding-inline: 20px;
-}
-.pg-turn {
-  touch-action: pan-y pinch-zoom;
 }
 
 body {

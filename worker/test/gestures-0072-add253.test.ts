@@ -149,10 +149,12 @@ describe('the page turns follow the finger by the fan’s gesture system (Talal 
   })
 
   it('keeps the scroll down and the pinch where they were, and never the double tap', () => {
-    expect(appCss).toMatch(/\.pg-turn \{\s*touch-action: pan-y pinch-zoom;\s*\}/)
-    expect(appCss).toMatch(/\.pg-view \{\s*overflow-x: clip;\s*\}/)
+    // on the still view, never on the page that moves (WebKit held the first frame of each drag about a second when the
+    // moving element had its own touch-action: the iOS simulator soak of 27 November)
+    expect(appCss).toMatch(/\.pg-view \{\s*overflow-x: clip;\s*touch-action: pan-y pinch-zoom;\s*\}/)
+    expect(appCss).not.toMatch(/\.pg-turn \{/)
     const mcss = web('src/quran/mushaf/mushaf.css')
     expect(mcss).toMatch(/\.mr-pages \{[^}]*touch-action: pan-y;/)
-    expect(mcss).toMatch(/\.mr-turn \{[^}]*touch-action: pan-y;/)
+    expect(mcss).not.toMatch(/\.mr-turn \{[^}]*touch-action/)
   })
 })

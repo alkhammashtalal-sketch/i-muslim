@@ -528,7 +528,10 @@ test('the Names pages: the page follows the finger 1:1, settles back or turns to
   await page.goto('/today/name/5?lang=ar&theme=light')
   const place = namePlace(page, 1)
   await expect(place.target).toHaveAttribute('data-n', '5', { timeout: 30_000 })
-  expect(await place.target.evaluate((x) => getComputedStyle(x).touchAction)).toBe('pan-y pinch-zoom')
+  // the scroll down and the pinch from the still view around the page; the page that moves carries no touch-action of
+  // its own (WebKit held a drag's first frame about a second for that, the iOS simulator soak of 27 November)
+  expect(await place.target.evaluate((x) => getComputedStyle(x.parentElement!).touchAction)).toBe('pan-y pinch-zoom')
+  expect(await place.target.evaluate((x) => getComputedStyle(x).touchAction)).toBe('auto')
   const { on } = await measureTurns(page, place, NAME_SEL, 'turn-names')
   // in Arabic the finger to the right is the next name
   expect(on.id1).toBe('6')
@@ -574,7 +577,10 @@ test('the ayah sheet: the ayah follows the finger 1:1, settles back or turns to 
   // al-Fatiha: whole in the repository's samples too (a turn needs the sura's next ayah)
   await page.goto('/quran/1/3?lang=ar&theme=light')
   const place = await ayahPlace(page)
-  expect(await place.target.evaluate((x) => getComputedStyle(x).touchAction)).toBe('pan-y pinch-zoom')
+  // the scroll down and the pinch from the still view around the page; the page that moves carries no touch-action of
+  // its own (WebKit held a drag's first frame about a second for that, the iOS simulator soak of 27 November)
+  expect(await place.target.evaluate((x) => getComputedStyle(x.parentElement!).touchAction)).toBe('pan-y pinch-zoom')
+  expect(await place.target.evaluate((x) => getComputedStyle(x).touchAction)).toBe('auto')
   const { on } = await measureTurns(page, place, AYAH_SEL, 'turn-ayah')
   expect(on.id1).toBe('quran:1:4')
   // the sheet's own scroll down is kept
