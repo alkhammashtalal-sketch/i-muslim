@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Locator, type Page } from '@playwright/test'
-import { openCard } from './helpers/yourday-open'
+import { expandCard } from './helpers/yourday-open'
 import { DATA, namesRoute } from './names-stub'
 
 // The Beautiful Names outside Arabic (add-on 0072-add177 §3د, add-on 0072-add178 §3.4; decisions 132–135 of 1.3) at
@@ -50,7 +50,9 @@ async function noSideScroll(page: Page) {
 async function stacked(boxes: Locator[]) {
   for (const b of boxes) await expect(b).toBeVisible()
   const page = boxes[0].page()
-  await page.waitForFunction(() => document.getAnimations().every((a) => a.playState !== 'running'))
+  // a running animation with an end (a sheet sliding in); the default look's sky keeps its endless ones (add-on
+  // 0072-add255 §2), which never settle and move nothing measured here
+  await page.waitForFunction(() => document.getAnimations().every((a) => a.playState !== 'running' || a.effect?.getComputedTiming().iterations === Infinity))
   const handles = await Promise.all(boxes.map((b) => b.elementHandle()))
   const got = await page.evaluate(
     (els) =>
@@ -184,9 +186,10 @@ for (const lang of ['fa', 'en', 'th'])
     test(`the home card «اسم الله اليوم»: the same under the name`, async ({ page }) => {
       await namesRoute(page)
       await page.clock.setFixedTime(dayOf(N))
+      // «يومك» folds every card since add-on 0072-add177 §0, and the folded card opens on the large widget's pages since
+      // add-on 0072-add220 §3 (its own specs): the whole card «اسم الله اليوم» is the expanded size's, the reader's choice
+      await expandCard(page, 'name')
       await page.goto(`/?lang=${lang}&theme=light`)
-      // «يومك» folds every card since add-on 0072-add177 §0: open it as the reader does
-      await openCard(page, 'name')
       const card = page.getByTestId('name-day')
       await expect(card).toHaveAttribute('data-mode', 'home')
       await expect(card).toHaveAttribute('data-n', String(N))

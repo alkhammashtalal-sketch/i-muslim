@@ -5,8 +5,7 @@ import { namesRoute } from './names-stub'
 import { pinLook } from './helpers/look'
 
 // «الأصلي»'s home (its date card `.day-date`), the look this spec was written for: the default is «السماء في المحراب»
-// since add-on 0072-add255 §2 (e2e/helpers/look.ts)
-test.beforeEach(({ page }) => pinLook(page))
+// since add-on 0072-add255 §2 (e2e/helpers/look.ts). Pinned in setup(), after its own seeding, which clears the storage.
 
 // «يومك وحفظك» (add-ons 0072-add153, 0072-add154, 0072-add163 §٢; boards relay/w1/0072-review-queue/yomak-hifz/), on a
 // preview (never a deployed link), in Arabic and English at 390 and 360:
@@ -79,6 +78,7 @@ async function setup(page: Page, o: { at?: Date; seed?: Record<string, unknown> 
     },
     [RIYADH, o.seed ?? {}] as const,
   )
+  await pinLook(page)
 }
 const go = async (page: Page, lang: string, width: number, p: string) => {
   await page.setViewportSize({ width, height: 844 })
@@ -194,7 +194,8 @@ for (const [lang, width] of COMBOS)
       await expect(page.locator('.wd-row[data-part="new"]')).toBeVisible()
       await expect(page.locator('.wd-row[data-part="review"]')).toBeVisible()
       await expect(page.locator('.wd-row[data-part="khatma"]')).toBeVisible()
-      await page.getByTestId('wird-card').scrollIntoViewIfNeeded()
+      // the card opened: its header (the compact line, data-testid wird-card) and the card under it, the same id
+      await page.getByTestId('yd-body').getByTestId('wird-card').scrollIntoViewIfNeeded()
       await shot(page, 'A1', lang, width, false)
       await go(page, lang, width, '/today/wird')
       await page.getByTestId('open-pause').click()

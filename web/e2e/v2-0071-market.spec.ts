@@ -58,10 +58,12 @@ test.describe('§3 the next occasion under the date card', () => {
     // Its name for a screen reader: what it is, what it shows, where it goes.
     // (The line's parts are flex items, so a space may come before the full stop; a no-break space binds «·» to the name.)
     await expect(line).toHaveAccessibleName(/^المناسبة: الأيام البيض\s· بعد يومين ?\. يفتح دليلها من الحديث$/)
-    await expect(page.locator('.dc-ayah-card')).toBeVisible()
+    // What follows the line: «يومك» (its first section, the quick-access grid), where the day's ayah card is since
+    // add-on 0072-add220 §3 (the paper cards; the date card's own ayah card `.dc-ayah-card` is gone)
+    await expect(page.locator('section.dt-today').first()).toBeVisible()
     const box = await page.evaluate(() => {
       const r = (q: string) => document.querySelector(q)!.getBoundingClientRect()
-      return { card: r('.day-date'), line: r('a.dc-occasion'), ayah: r('.dc-ayah-card') }
+      return { card: r('.day-date'), line: r('a.dc-occasion'), ayah: r('section.dt-today') }
     })
     expect(box.line.top).toBeGreaterThanOrEqual(box.card.bottom - 0.5)
     expect(box.line.bottom).toBeLessThanOrEqual(box.ayah.top + 0.5)
@@ -140,7 +142,7 @@ test.describe('§3 the next occasion under the date card', () => {
             })
             const line = document.querySelector('a.dc-occasion')!.getBoundingClientRect()
             const under = document.querySelector('.dd-under')?.getBoundingClientRect()
-            const ayah = document.querySelector('.dc-ayah-card')?.getBoundingClientRect()
+            const ayah = document.querySelector('section.dt-today')?.getBoundingClientRect()
             const s = document.querySelector<HTMLElement>('.scroll')!
             return {
               page: document.documentElement.scrollWidth - document.documentElement.clientWidth,
