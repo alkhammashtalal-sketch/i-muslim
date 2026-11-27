@@ -150,7 +150,7 @@ test.describe('the list (LangPicker, LangPickerN)', () => {
     const all = page.locator('.lp-card').nth(1).locator('.lp-row')
     await expect(all).toHaveCount(33)
     const more = page.getByTestId('lp-meanings-only').locator('.lp-row')
-    await expect(more).toHaveCount(28)
+    await expect(more).toHaveCount(35)
     // Swahili has HadeethEnc's rows since add-on 0072-add158 §1.6: some hadiths in Arabic, no longer all
     await expect(more.filter({ hasText: 'Kiswahili' }).locator('.lp-badge')).toHaveText([AR.badgeNoTafsir, AR.badgeSomeHadithAr])
     // Ordered by the Arabic name with the browser's Intl.Collator('ar'); line 2 hidden where it equals line 1
