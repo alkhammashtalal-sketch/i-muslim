@@ -379,7 +379,8 @@ for (const [lang, width] of COMBOS) {
     })
 
     test('N: the new cards from «أضف كرتًا», each with its preview; the next-prayer line stays as it is', async ({ page }) => {
-      await setup(page)
+      // «الأصلي»'s next-prayer line (.dt-nextline), the look this test was written for
+      await setup(page, { look: 'original' })
       await open(page, lang, width)
       const line = await page.locator('.dt-nextline').innerHTML()
       await page.getByTestId('yd-add').click()

@@ -163,7 +163,8 @@ test.describe('reading additions (0032 C)', () => {
     await page.goto('/quran?lang=ar')
     await expect(page.locator('.rd-reminder')).toContainText('ورد اليوم ينتظرك')
     const stored = await page.evaluate((k) => JSON.parse(localStorage.getItem(k)!), KEY)
-    expect(Object.keys(stored.ward).sort()).toEqual(['days', 'done', 'reminder'])
+    // `since`: when this round began (add174 #7, web/src/v2/reading/store.ts), a date and not a counter
+    expect(Object.keys(stored.ward).sort()).toEqual(['days', 'done', 'reminder', 'since'])
   })
 
   test('C6 reciters: riwaya under each name, favourites, filter, the choice kept', async ({ page }) => {
@@ -200,7 +201,8 @@ test.describe('reading additions (0032 C)', () => {
 
   test('C8 sajda: the mark from the Mushaf text, «place of a prostration of recitation», no ruling', async ({ page }) => {
     await page.goto('/quran/7/206?lang=ar')
-    await expect(sheet(page).locator('.rd-ayah-box [lang=ar]').first()).toContainText('۩')
+    // the ayah's own words (the box opens with its sura's head since the frame of the Complex's pages)
+    await expect(sheet(page).locator('.rd-ayah-box [data-testid=ayah-words]').first()).toContainText('۩')
     await expect(sheet(page).locator('.rd-sajda')).toHaveText(/موضع سجدة تلاوة/)
     await expect(sheet(page).locator('.rd-sajda')).not.toContainText(/واجب|سنة|مستحب/)
     await page.goto('/quran/7/205?lang=ar')
