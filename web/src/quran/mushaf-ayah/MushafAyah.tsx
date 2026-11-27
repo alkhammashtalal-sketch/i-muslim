@@ -127,7 +127,7 @@ export function MushafAyah(props: AyahProps) {
   return (
     <>
       {ayah}
-      <span className="small word-source ma-source" lang={lang}>
+      <span className="word-source ma-source" lang={lang}>
         {WORD[lang].source}
       </span>
     </>
