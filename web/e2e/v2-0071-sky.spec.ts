@@ -2,6 +2,11 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { TODAY } from '../src/v2/daily/strings-today'
+import { pinLook } from './helpers/look'
+
+// «الأصلي»'s home (its date card `.day-date`), the look this spec was written for: the default is «السماء في المحراب»
+// since add-on 0072-add255 §2 (e2e/helpers/look.ts)
+test.beforeEach(({ page }) => pinLook(page))
 
 // The sky with the time of day (add-on 0071-add16), Team B's page tests (relay/w1/0071-market/sky-review/sky-teamB.md):
 //   T3 the line and the sky change in the same frame, one write of data-sky;  T4 the fade, none with reduced motion, none

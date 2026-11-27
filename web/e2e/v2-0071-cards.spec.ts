@@ -2,6 +2,11 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { WELCOMED } from '../playwright.config'
+import { pinLook } from './helpers/look'
+
+// «الأصلي»'s home (its date card `.day-date`), the look this spec was written for: the default is «السماء في المحراب»
+// since add-on 0072-add255 §2 (e2e/helpers/look.ts)
+test.beforeEach(({ page }) => pinLook(page))
 
 // Reply 0071 §3, a prototype for Talal's word: the day's three cards on the home page, in this order: the date (B4's
 // sky and shamsa cut at the painting's own gold separator, its own bottom frame closed under it), «آية اليوم», «حديث

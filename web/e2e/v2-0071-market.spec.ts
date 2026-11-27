@@ -1,4 +1,9 @@
 import { expect, test, type Page } from '@playwright/test'
+import { pinLook } from './helpers/look'
+
+// «الأصلي»'s home (its date card `.day-date`), the look this spec was written for: the default is «السماء في المحراب»
+// since add-on 0072-add255 §2 (e2e/helpers/look.ts)
+test.beforeEach(({ page }) => pinLook(page))
 
 // Add-on 0071-add13 (the competing app's ideas), items 3 and 7 as built; item 4 (the live countdown) was compared and
 // left as it is, so its check here is that the next-prayer card stays still: no live region, no second ticking.

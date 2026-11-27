@@ -2,6 +2,11 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test } from '@playwright/test'
 import { load, setup } from './helpers/audit-screens'
+import { pinLook } from './helpers/look'
+
+// «الأصلي»'s home (its date card `.day-date`), the look this spec was written for: the default is «السماء في المحراب»
+// since add-on 0072-add255 §2 (e2e/helpers/look.ts)
+test.beforeEach(({ page }) => pinLook(page))
 
 // Pashto, Hausa, Somali and Bosnian dates in this Chrome, which (as Android's web view) has no data for them (add-on
 // 0072-add159): the FormatJS polyfill writes them (web/src/i18n/intl-polyfill.ts). For each language, the date card
