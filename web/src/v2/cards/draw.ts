@@ -899,14 +899,17 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
     words: true,
     // a window's text card of a word or two is no card (add-on 0072-add171, decision 72)
     minWords: d.text ? 6 : undefined,
-    // a short matn is drawn whole in the set's last resort where this design cannot hold it on one card (add-on 0072-add172
-    // §٤): «المخطوطة», else «الورق» or «الهندسة», the builder's own order (CardsSheet FALLBACK)
+    // a short text is drawn whole, its isnad with its matn, in the set's last resort where this design cannot hold it on
+    // one card (add-on 0072-add172 §٤, add-on 0072-add111 §1): «المخطوطة», else «الورق» or «الهندسة», the builder's own
+    // order (CardsSheet FALLBACK, model.ts drawnIn)
     wholeElsewhere: (block, text, section) =>
       LAST_RESORT.some((st) => {
         if (st === style) return false
         const x = measureFor(deck, shape, st, opt)
-        return x.piece(block, text, false, section) <= x.room || (x.fitsWhole ?? x.fits)(block, text, false, section)
+        return x.piece(block, text, true, section) <= x.room || (x.fitsWhole ?? x.fits)(block, text, true, section)
       }),
+    // and the last resorts themselves hold every text (add-on 0072-add158 §2.3): cut where another holds it whole
+    lastResort: LAST_RESORT.includes(style),
     piece: (block, text, first, section) =>
       once(heights, block, keyOf(text, first, section), () => {
         const h = (dd: Spec) => {

@@ -116,13 +116,14 @@ describe('nothing left out (add-ons 0072-add162 §2, 0072-add163 §٤)', () => {
     // «الأندلس» (add-on 0072-add203) 55: its text in the arch's opening, 606 px between its jambs by the round's frame.
     // «الروشان» (add-on 0072-add202) 25: its text in the shutter's panel, 676 px wide by the round's frame (the longest
     // ayah, hadith and saying, and the square's sets, go to «المخطوطة»)
-    // Add-ons 0072-add258 (the story's bands 250 / 340) and 0072-add259 (the six windows' 44 px margin, their texts at 46)
-    // gave the cards more room, and each of the six holds more sets (rc3 → 28 November: tadhhib 76 → 65, goldleaf 71 → 67,
-    // tashjir 80 → 67, mamluk 60 → 46, zellige 79 → 75, iznik 84 → 77); a set a design now cuts into a piece the rules
-    // do not allow (a short matn whole on one card, the isnad never alone, no card of a word or two) goes to the last
-    // resort, decision 83, as the coordinator's decision 382 records them without tuning: «المخطوطة» 19 → 23, «كوفي»
-    // 19 → 23, «الليل» 45 → 50, «الروشان» 25 → 28, «المسجد النبوي» 27 → 28 (measured on 28 November with the data)
-    const WINDOW: Partial<Record<Style, number>> = { tadhhib: 76, goldleaf: 71, tashjir: 80, mamluk: 60, zellige: 79, iznik: 84, night: 50, marble: 30, manuscript: 23, kufic: 23, mihrab: 26, desert: 17, oasis: 25, roshan: 28, andalus: 55, madinah: 28 }
+    // cards255 a1a73b172 (Talal, 28 November: «نعم دخله»): the three last resorts hold every set again (add-on 0072-add158
+    // §2.3), and the isnad is never alone on a card (add-on 0072-add111 §1). Add-ons 0072-add258 (the story's bands
+    // 250 / 340) and 0072-add259 (the six windows' 44 px margin, their texts at 46) gave the cards more room: the six hold
+    // more sets (rc3 → 28 November: tadhhib 76 → 62, goldleaf 71 → 66, tashjir 80 → 66, mamluk 60 → 43, zellige 79 → 74,
+    // iznik 84 → 77); a set a design now cuts into a piece the rules do not allow goes to the last resort (decision 83,
+    // decisions 382 and 385: «كوفي» 19 → 24, «الليل» 45 → 49, «الرخام» 30 → 31, «الروشان» 25 → 31, «المسجد النبوي»
+    // 27 → 28, measured with the data after a1a73b172)
+    const WINDOW: Partial<Record<Style, number>> = { tadhhib: 76, goldleaf: 71, tashjir: 80, mamluk: 60, zellige: 79, iznik: 84, night: 49, marble: 31, manuscript: 0, paper: 0, geometry: 0, kufic: 24, mihrab: 26, desert: 17, oasis: 25, roshan: 31, andalus: 55, madinah: 28 }
     for (const style of model.STYLES) expect(count[style] ?? 0, style).toBeLessThanOrEqual(WINDOW[style] ?? 12)
   }, 600_000)
 })

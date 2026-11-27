@@ -449,10 +449,16 @@ export type Measure = {
    *  each of its cards but the last holds this many words at the least. A card of a word or two is no card: the set is
    *  drawn in the design that holds it (the builder's last resort, with its line), decision 72. */
   minWords?: number
-  /** Whether another of the set's last resorts («المخطوطة», «الورق», «الهندسة», add-on 0072-add172 §٤) holds a matn
-   *  whole on one card, at its least sizes if it must: a design that cannot does not hold the section, and the set is
-   *  drawn in the first that does (decision 83). Where none does, the matn is cut inside it in every design. */
+  /** Whether another of the set's last resorts («المخطوطة», «الورق», «الهندسة», add-on 0072-add172 §٤) holds a text
+   *  whole on one card (its isnad with its matn), at its least sizes if it must: a design that cannot does not hold the
+   *  section, and the set is drawn in the first that does (decision 83). Where none does, the matn is cut inside it in
+   *  every design, the isnad on its first card (add-on 0072-add111 §1). */
   wholeElsewhere?: (block: Block, text: string, section: Section) => boolean
+  /** One of the three last resorts themselves («المخطوطة», «الورق», «الهندسة»): they hold every text at their least
+   *  sizes (add-on 0072-add158 §2.3, add-on 0072-add162 §2), so where another of them holds a text whole and this one
+   *  cannot, it still lays it out, cut as any text no card holds whole, and says so (`elsewhere`): the builder then
+   *  draws the set in the one that holds it whole (unfitIn `whole`), and here only when none does (cards255). */
+  lastResort?: boolean
   /** `fits` for a whole matn (add-on 0072-add172 §٤): as `fits`, but an ayah in a design whose short lines are drawn
    *  larger is held only at its least (64 px), so it stays the card's largest text (CLAUDE.md §11). */
   fitsWhole?: (block: Block, text: string, first: boolean, section: Section) => boolean
@@ -470,10 +476,14 @@ export const unitsOf = (b: Block): string[] => (b.kind === 'ayah' ? [b.text] : s
 /** Each section's layout for a measure, laid out once: the default choice, the sections left out and the set all ask
  *  for it (add-on 0072-add134: the builder laid every section out four times at each design). A Measure is a pure
  *  function of its design, size and set (./draw.ts measureFor keeps one for each). */
-const layouts = new WeakMap<Measure, WeakMap<Section, { cards: Piece[][]; fits: boolean }>>()
+const layouts = new WeakMap<Measure, WeakMap<Section, Layout>>()
+
+/** A section's layout: its cards, whether every unit of it fits a card, and (a last resort's, Measure `lastResort`)
+ *  whether a text of it is cut here that another last resort holds whole on one card. */
+export type Layout = { cards: Piece[][]; fits: boolean; elsewhere?: boolean }
 
 /** A section's cards, and whether every unit of it fits a card (else it is left out of the set). */
-export function layoutSectionX(section: Section, m: Measure): { cards: Piece[][]; fits: boolean } {
+export function layoutSectionX(section: Section, m: Measure): Layout {
   let bySection = layouts.get(m)
   if (!bySection) layouts.set(m, (bySection = new WeakMap()))
   let got = bySection.get(section)
@@ -483,11 +493,12 @@ export function layoutSectionX(section: Section, m: Measure): { cards: Piece[][]
 
 /** A section's layout, not kept (layoutSectionX keeps it); `sound` false lays it out as before decisions 75, 81 and
  *  83 (add-on 0072-add172 §٤), for the tests that compare the two. */
-export function layoutOf(section: Section, m: Measure, sound = true): { cards: Piece[][]; fits: boolean } {
+export function layoutOf(section: Section, m: Measure, sound = true): Layout {
   const cards: Piece[][] = []
   let cur: Piece[] = []
   let used = 0
   let fits = true
+  let elsewhere = false
   const close = () => {
     if (cur.length) cards.push(cur)
     cur = []
@@ -508,19 +519,24 @@ export function layoutOf(section: Section, m: Measure, sound = true): { cards: P
     /** Whether a card holds each unit, drawn smaller if it must. Once one is found that none does, the others are not
      *  tried at every smaller size (add-on 0072-add134). */
     const held = (us: string[]) => us.every((u, k) => m.piece(block, u, k === 0, section) <= m.room || m.fits(block, u, k === 0, section))
-    // A short matn is never cut (add-on 0072-add172 §٤, decision 83): a hadith's or a saying's (a quote in the large face,
-    // after its isnad) or an ayah that one card holds, at the least sizes if it must (45 px), goes whole on one card: the
-    // whole text on one card; else the isnad on one card and the matn whole on the next; else, where «المخطوطة» holds it
-    // so, this design does not hold the section (the set drawn there). Only a matn no card holds is cut inside it, at
-    // its stops (decision 75), the isnad then never alone (add-on 0072-add111 §1, decision 81).
+    // A short matn is never cut (add-on 0072-add172 §٤, decision 83): a hadith's or a saying's (a quote in the large face)
+    // or an ayah that one card holds, at the least sizes if it must (45 px), goes whole on one card, its isnad with it:
+    // the whole text on one card; else, where another last resort holds it so, this design does not hold the section
+    // (the set drawn there). The isnad is never alone on a card (add-on 0072-add111 §1, Talal's rule: cards255 took out
+    // §٤'s third step, «the isnad on one card and the matn whole on the next», which left 10108's isnad alone on its
+    // first card in «الهندسة» and «الورق»). Only a text no card holds whole is cut inside its matn, at its stops
+    // (decision 75), the isnad on its first card (decision 81). The three last resorts never leave it out for that: they
+    // cut it as well and say so (Measure `lastResort`, add-on 0072-add158 §2.3).
     const matnAt = block.kind === 'ayah' ? 0 : block.kind === 'quote' && block.big ? isnadEnd(block.text) : -1
     let whole: string[] | null = null
     if (sound && fits && matnAt >= 0) {
       const t = block.text
       const holds = (x: string, first: boolean) => m.piece(block, x, first, section) <= m.room || (m.fitsWhole ?? m.fits)(block, x, first, section)
       if (holds(t, true)) whole = [t]
-      else if (matnAt > 0 && holds(t.slice(matnAt), false)) whole = [t.slice(0, matnAt), t.slice(matnAt)]
-      else if (m.wholeElsewhere?.(block, t.slice(matnAt), section)) return { cards: [], fits: false }
+      else if (m.wholeElsewhere?.(block, t, section)) {
+        if (!m.lastResort) return { cards: [], fits: false }
+        elsewhere = true
+      }
     }
     let units = whole ?? cut(false)
     let speech = false
@@ -622,7 +638,7 @@ export function layoutOf(section: Section, m: Measure, sound = true): { cards: P
     })
   }
   close()
-  return { cards, fits }
+  return elsewhere ? { cards, fits, elsewhere } : { cards, fits }
 }
 
 /** Units from..total in exactly k runs, each at most `room` high: the highest run as low as can be, then the longest
@@ -707,8 +723,27 @@ export const postRanges = (pages: Page[]): { post: number; posts: number; from: 
 
 /** The sections of a choice that no card holds at this size and design (a unit longer than the frame holds at the
  *  least sizes, with no cut the rules allow): never dropped from the set silently; the builder offers only the designs
- *  that hold every section chosen (add-on 0072-add162 §2). */
-export const unfitIn = (sections: Section[], m: Measure): string[] => sections.filter((s) => !layoutSectionX(s, m).fits).map((s) => s.id)
+ *  that hold every section chosen (add-on 0072-add162 §2). `whole`: and those a last resort holds only cut where
+ *  another holds their text whole on one card (Layout `elsewhere`, decision 83). */
+export const unfitIn = (sections: Section[], m: Measure, whole = false): string[] =>
+  sections
+    .filter((s) => {
+      const x = layoutSectionX(s, m)
+      return !x.fits || (whole && !!x.elsewhere)
+    })
+    .map((s) => s.id)
+
+/** The design a set is drawn in (add-on 0072-add162 §2, add-on 0072-add172 §٤): the chosen one where it holds every
+ *  section, each text whole where any last resort holds it whole; else the first of the last resorts, in their order,
+ *  that holds the set so; else the first that holds it at all (the chosen one if it does), its texts cut. `unfit`: the
+ *  chosen design's sections, for the builder's line («لا يسع هذه المجموعة»), empty when it is drawn in the chosen one. */
+export function drawnIn<S extends string>(sections: Section[], style: S, lastResorts: readonly S[], measure: (style: S) => Measure): { drawn: S; unfit: string[] } {
+  const mine = unfitIn(sections, measure(style), true)
+  if (!mine.length) return { drawn: style, unfit: [] }
+  const other = lastResorts.find((st) => st !== style && !unfitIn(sections, measure(st), true).length) ?? [style, ...lastResorts].find((st) => !unfitIn(sections, measure(st)).length)
+  if (other === style) return { drawn: style, unfit: [] }
+  return { drawn: other ?? style, unfit: mine }
+}
 
 /** Whether the sheet can show its set (device pass add158 §2.2): only once the set has come AND its faces are loaded,
  *  since the sections are listed and chosen only then. Before that it says «تُصنع الكروت…»; on Android 10 the faces

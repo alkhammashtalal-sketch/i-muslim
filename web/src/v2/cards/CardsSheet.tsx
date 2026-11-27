@@ -29,7 +29,7 @@ import { APP_NAME_ON_IMAGE } from '../reading/store-mark'
 import { closingLines } from './closing'
 import { IcDownload, IcShare } from '../reading/icons'
 import { Tabs, useToast } from '../reading/ui'
-import { DEFAULT_OPTS, defaultChoice, postRanges, setReady, SIZES, STYLES, unfitIn, type Block, type CardOpts, type Deck, type FontSize, type Page, type Shape, type Style, type UrduFace } from './model'
+import { DEFAULT_OPTS, defaultChoice, drawnIn, postRanges, setReady, SIZES, STYLES, unfitIn, type Block, type CardOpts, type Deck, type FontSize, type Page, type Shape, type Style, type UrduFace } from './model'
 import { drawCards, drawCover, layoutFor, loadFonts, loadKit, makeFiles, measureFor } from './draw'
 import { cardsStrings, countLine, fill } from './strings'
 import { fanStrings } from './strings-fan'
@@ -299,11 +299,9 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const { drawn, unfit } = useMemo(() => {
     const none = { drawn: style, unfit: [] as string[] }
     if (!deck || fontsFor !== deck || !kitReady || !chosen.length) return none
-    const mine = unfitIn(chosen, measureFor(deck, shape, style, opt))
-    if (!mine.length) return none
-    // the last resort only (add-on 0072-add163 §٤): every design holds the sets the app makes at the comfortable sizes
-    const other = FALLBACK.find((st) => st !== style && !unfitIn(chosen, measureFor(deck, shape, st, opt)).length)
-    return { drawn: other ?? style, unfit: mine }
+    // the last resort only (add-on 0072-add163 §٤): every design holds the sets the app makes at the comfortable sizes;
+    // a text another last resort holds whole is drawn there whole (decision 83, model.ts drawnIn)
+    return drawnIn(chosen, style, FALLBACK, (st) => measureFor(deck, shape, st, opt))
   }, [deck, fontsFor, kitReady, shape, style, opt, chosen])
   const pages = useMemo(() => (deck && fontsFor === deck && kitReady && chosen.length ? layoutFor(deck, shape, chosen, drawn, opt) : []), [deck, fontsFor, kitReady, shape, chosen, drawn, opt])
   // The designs offered at this shape (decision 72: not «زليج» and «إزنيق» in the square). A design chosen at another
@@ -335,7 +333,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
         for (const sec of chosen) {
           await calm()
           if (!alive) return
-          if (unfitIn([sec], measureFor(deck, shape, st, opt)).length) {
+          if (unfitIn([sec], measureFor(deck, shape, st, opt), true).length) {
             short = true
             break
           }
