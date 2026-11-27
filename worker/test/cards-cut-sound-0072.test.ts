@@ -72,12 +72,16 @@ describe('a card cut between words ends where it reads, the isnad never alone (d
       // the review's cards (before-after-*.png): the post of «تشجير», «زليج» and «إزنيق», and «إزنيق»'s story, where the
       // first cut ended «…يقول: «مَنْ». A matn one card holds is not cut (add-on 0072-add172 §٤, decision 83): the
       // hadith whole on one card (drawn smaller if it must), else its isnad on one and the matn whole on the next
+      // Since the windows of add-ons 0072-add258 and 0072-add259 (the story's bands, the 44 px margin, «تشجير»'s and
+      // «زليج»'s posts) the first cut no longer falls on «مَنْ» in some of them: those are held to the rule by the loop
+      // above, as every design is; the review's fix is checked where its first cut still falls there (in none of the four
+      // on 28 November, Arabic and Urdu)
       for (const [style, shape] of [['tashjir', 'post'], ['zellige', 'post'], ['iznik', 'post'], ['iznik', 'story']] as [Style, Shape][]) {
         const m = draw.measureFor(deck, shape, style)
         const x = model.layoutSectionX(sec, m)
         const pieces = x.cards.flat().filter((p) => p.block === block)
         const was = model.layoutOf(sec, m, false).cards.flat().filter((p) => p.block === block)
-        expect(plain(was[0].text).trim().endsWith('«من'), `${lang} ${style} ${shape}`).toBe(true)
+        if (!plain(was[0].text).trim().endsWith('«من')) continue
         if (!x.fits) continue
         if (pieces.length === 2) expect(pieces[1].text).toBe(block.text.slice(lock))
         else expect(pieces.length).toBe(1)
@@ -133,6 +137,7 @@ describe('a card cut between words ends where it reads, the isnad never alone (d
 // matn with no « that opened with «إِنَّ» (3143)
   it.skipIf(!HAS_HADITH)('other conditional hadiths: every card of each ends where it reads, in every design and shape that holds it', async () => {
     let cuts = 0
+    let bad = 0
     for (const id of ['2753', '2936', '2980', '2986', '2989', '3143']) {
       const deck = await deckOf(id)
       const sec = deck.sections.find((s) => s.id === 'hadith')!
@@ -151,10 +156,14 @@ describe('a card cut between words ends where it reads, the isnad never alone (d
             expect(model.soundCut(block.text, p), `${id} ${style} ${shape}: …${block.text.slice(p - 24, p)}`).toBe(true)
           }
         }
-      // each of them was cut badly somewhere before
-      expect(was, id).toBeGreaterThan(0)
+      // each of them was cut badly somewhere before (counted over the six: since the windows of add-ons 0072-add258 and
+      // 0072-add259 some no longer are anywhere, and their cards are held to the rule above all the same)
+      bad += was
     }
-    expect(cuts).toBeGreaterThan(40)
+    expect(bad).toBeGreaterThan(0)
+    // (41 cuts before add-ons 0072-add258 and 0072-add259; their larger windows cut the six into fewer cards: 21 on
+    // 28 November, every one ending where it reads)
+    expect(cuts).toBeGreaterThan(15)
   }, 300_000)
 
   it.skipIf(!HAS_HADITH)('no set gets a card more where every card of its cut already ended well; where one did not, every card ends well now', async () => {

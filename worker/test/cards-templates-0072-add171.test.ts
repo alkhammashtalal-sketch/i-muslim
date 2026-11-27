@@ -56,9 +56,10 @@ describe('the text cards of the designs drawn from the art: the cover grown (add
         const frames = draw.writingFrame(style, shape).rects
         // and, for a cover a round places in its own part of the art, that place (add-on 0072-add185 §1: «ورق الذهب»'s
         // gold; add-on 0072-add186 §1: «تشجير»'s shamsa from its crown to its foot; add-on 0072-add188 §1: «زليج»'s
-        // opening and its band's middle), after the six
+        // opening and its band's middle), after the six; and «زليج»'s slots' row, where its foot's pair is drawn (cards255
+        // b34843ec9, taken by decision 382): one more there
         expect(frames.length).toBeGreaterThanOrEqual(6)
-        expect(frames.length).toBeLessThanOrEqual(8)
+        expect(frames.length).toBeLessThanOrEqual(style === 'zellige' ? 9 : 8)
         expect(frames[0]).toEqual(t.body)
       })
 
