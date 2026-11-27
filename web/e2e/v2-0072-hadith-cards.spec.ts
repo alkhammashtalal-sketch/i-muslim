@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Download, type Page } from '@playwright/test'
-import { openCard } from './helpers/yourday-open'
+import { expandCard } from './helpers/yourday-open'
 
 // Add-on 0072-add104 §2 and §4, «اصنع كروت»:
 //   §2 the hadith page's button and its set (the hadith with its grade and takhrij, «المعنى الإجمالي», «من فوائد
@@ -60,6 +60,8 @@ async function stub(page: Page, over: Record<string, unknown> = {}) {
     return r.fulfill({ json: pairOf(lang, over) })
   })
   await page.route('**/api/today?*', (r) => r.fulfill({ json: { day: '2026-11-02', hadith: pairOf(new URL(r.request().url()).searchParams.get('lang') ?? 'ar') } }))
+  // the build's day-hadith files come before /api/today (add-on 0072-add236 §2): left out, so the route stubbed here is read
+  await page.route('**/hadith-day/**', (r) => r.fulfill({ status: 404, body: '' }))
 }
 
 async function builder(page: Page) {
@@ -133,10 +135,12 @@ test.describe('§2 the hadith page', () => {
 })
 
 test.describe('home', () => {
+  // The articles with the hadith's link, «a.dc-zone» and «التفسير» are the expanded size's since add-on 0072-add220 §3
+  // (opened in place, the folded paper card draws the widget's pages: their own specs); helpers/yourday-open.ts
+  test.beforeEach(({ page }) => expandCard(page, 'ayah', 'hadith'))
   test('§2 «حديث اليوم»: its page, then its set', async ({ page }) => {
     await stub(page)
     await page.goto('/?lang=ar&theme=light')
-    await openCard(page, 'hadith')
     const card = page.locator('article.dc-hadith-card')
     await expect(card).toBeVisible({ timeout: 20_000 })
     await card.locator('a.dc-hadith').click()
@@ -149,7 +153,6 @@ test.describe('home', () => {
   test('§4 «آية اليوم»: one tap opens the ayah’s panel, with «اصنع كروت» in it', async ({ page }) => {
     await stub(page)
     await page.goto('/?lang=ar&theme=light')
-    await openCard(page, 'ayah')
     const card = page.locator('article.dc-ayah-card')
     await expect(card).toBeVisible({ timeout: 20_000 })
     const id = await card.locator('[data-ayah]').getAttribute('data-ayah')
@@ -168,7 +171,6 @@ test.describe('home', () => {
   test('§4 «التفسير» under «آية اليوم» opens the same panel', async ({ page }) => {
     await stub(page)
     await page.goto('/?lang=ar&theme=light')
-    await openCard(page, 'ayah')
     const card = page.locator('article.dc-ayah-card')
     await expect(card).toBeVisible({ timeout: 20_000 })
     await card.locator('.dc-pill').click()

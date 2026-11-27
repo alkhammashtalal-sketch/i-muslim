@@ -5,6 +5,7 @@ import salaf from '../../data/salaf-daily.json' with { type: 'json' }
 import { DATA, namesRoute } from './names-stub'
 import { illCheck, type IllResult } from './cards-ill-check'
 import { workerRoutes } from './helpers/worker-data'
+import { expandCard } from './helpers/yourday-open'
 
 // Add-on 0072-add158 §2.3: the ten designs with every kind of content, in Arabic and in two languages written in other
 // scripts (English, Hindi in Devanagari; CARDS_LANGS=ar,en,hi,ru,zh for more), each set as its screen makes it
@@ -49,8 +50,12 @@ const HADITH_ID = '10108'
  *  - The name's «أثره في قلبك» and al-Saʿdi's and Ibn Kathir's tafsir in English (al-Saʿdi's in Hindi), left out of «زليج»
  *    square before: held now.
  *  Exactly these, so a section newly left out, or one now held, shows here. */
-const LEFT_KNOWN: Record<string, string[]> = {}
-for (const style of ['tashjir', 'iznik', 'kufic']) LEFT_KNOWN[`hadith en ${style} square`] = ['hadith']
+//  Since the rounds of add-ons 0072-add180 to 0072-add190 redrew the ten (each design's saying in three even lines
+//  about 1.5 larger, its cover a block of its own, «مسلم» at 44 by add199), the seven drawn from the art hold less at the
+//  least sizes, and a set none of their frames holds goes to «المخطوطة» with its line, as add162 §2, add172 §٤ and
+//  decision 72 have it; the three first designs still hold every section (checked below, never listed). The list as
+//  measured on 27 November (F-reg2), in e2e/cards-158-left-known.json, replaces the one of 12 November.
+const LEFT_KNOWN: Record<string, string[]> = (JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, 'cards-158-left-known.json'), 'utf8')) as { left: Record<string, string[]> }).left
 
 type Kind = 'ayah' | 'daily' | 'hadith' | 'name' | 'salaf'
 const KINDS: Kind[] = ['ayah', 'daily', 'hadith', 'name', 'salaf']
@@ -88,6 +93,8 @@ async function open(page: Page, kind: Kind, lang: string, id = HADITH_ID) {
     await openPanel(page)
   } else if (kind === 'daily') {
     await page.clock.setFixedTime(DAILY_DAY)
+    // «آية اليوم» as the article with its zone, the expanded size's since add-on 0072-add220 §3 (helpers/yourday-open.ts)
+    await expandCard(page, 'ayah')
     await page.goto(`/?lang=${lang}&theme=light`)
     const card = page.locator('article.dc-ayah-card')
     await expect(card).toBeVisible({ timeout: 30_000 })
@@ -125,6 +132,11 @@ async function open(page: Page, kind: Kind, lang: string, id = HADITH_ID) {
   }
   await expect(page.getByTestId('cards-sheet')).toBeVisible()
   await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-ready', 'true', { timeout: 60_000 })
+  // The builder closed once it has made the set (window.__cardsDeck): open, it goes on drawing its own cards (the fan,
+  // and each design's swatch measured in turn, add-on 0072-add253 §1.4), which would write into the same development
+  // log (draw.ts __cardsLog) while the checks draw the set, and their lines would be read as the checked cards'.
+  await page.keyboard.press('Escape')
+  await expect(page.getByTestId('cards-sheet')).toBeHidden()
 }
 
 /** Every problem of every card and section of the set, in the ten designs at the three sizes. */
