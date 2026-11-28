@@ -388,8 +388,9 @@ describe('a hadith: its isnad never alone on a card, the matn from the same card
       const pieces = x.cards.flat()
       expect(pieces.map((p) => p.text).join('')).toBe(h.hadeeth)
       const lock = isnadEnd(h.hadeeth)
-      // add-on 0072-add172 §٤ (decision 83): the isnad alone only with the whole matn on the next card
-      if (lock && !(pieces.length === 2 && pieces[1].text === h.hadeeth.slice(lock))) expect(pieces[0].text.length, h.hadeeth.slice(0, 80)).toBeGreaterThan(lock)
+      // never the isnad alone (add-on 0072-add111 §1; cards255 took out add-on 0072-add172 §٤'s «the isnad on one card and
+      // the matn whole on the next»)
+      if (lock) expect(pieces[0].text.length, h.hadeeth.slice(0, 80)).toBeGreaterThan(lock)
     }
     expect(n).toBeGreaterThan(1000)
     // a hadith no card holds is left out of its set, never cut off: under 2% here

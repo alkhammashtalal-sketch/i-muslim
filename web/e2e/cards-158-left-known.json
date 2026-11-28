@@ -1,5 +1,5 @@
 {
- "measured": "27 November 2026 (F-reg2, regfinal3-1.3.1 on f8411d940), vite dev, e2e/v2-0072-cards-158.spec.ts; the sections now held removed on 27 November 2026 (add-ons 0072-add258 and 0072-add259, cards258-1.3.1, vite dev); the six sets newly left out are not added here (they fail the spec, for the coordinator)",
+ "measured": "27 November 2026 (F-reg2, regfinal3-1.3.1 on f8411d940), vite dev, e2e/v2-0072-cards-158.spec.ts; the sections now held removed on 27 November 2026 (add-ons 0072-add258 and 0072-add259, cards258-1.3.1, vite dev); the six sets newly left out are not added here (they fail the spec, for the coordinator); after cards255 a1a73b172 (28 November): HadeethEnc 10108 now held on the post by «ورق الذهب», «كوفي», «النجمة المملوكية» (en, hi), «تشجير» and «زليج» (hi), its isnad never alone",
  "why": "The sections the seven designs drawn from the art leave out at the least sizes since the rounds of add-ons 0072-add180 to 0072-add190 redrew them (each design's saying in three even lines about 1.5 larger, its cover a block of its own, «مسلم» at 44 by add199). A set a design cannot hold goes to the first of «المخطوطة», «الورق», «الهندسة» that holds it, with the line «لا يسع هذه المجموعة» (add162 §2, add172 §٤, decision 72). Exactly these, so a section newly left out, or one now held, shows in the spec.",
  "left": {
   "ayah ar tadhhib post": [
@@ -387,9 +387,6 @@
   "hadith en tadhhib square": [
    "hadith"
   ],
-  "hadith en goldleaf post": [
-   "hadith"
-  ],
   "hadith en goldleaf square": [
    "hadith",
    "meaning-tr"
@@ -405,9 +402,6 @@
    "meaning-tr",
    "meaning",
    "benefits"
-  ],
-  "hadith en mamluk post": [
-   "hadith"
   ],
   "hadith en mamluk story": [
    "hadith"
@@ -440,9 +434,6 @@
    "meaning",
    "benefits"
   ],
-  "hadith en kufic post": [
-   "hadith"
-  ],
   "hadith en kufic square": [
    "hadith"
   ],
@@ -455,13 +446,7 @@
   "hadith hi tadhhib square": [
    "hadith"
   ],
-  "hadith hi goldleaf post": [
-   "hadith"
-  ],
   "hadith hi goldleaf square": [
-   "hadith"
-  ],
-  "hadith hi tashjir post": [
    "hadith"
   ],
   "hadith hi tashjir square": [
@@ -469,13 +454,7 @@
    "meaning",
    "benefits"
   ],
-  "hadith hi mamluk post": [
-   "hadith"
-  ],
   "hadith hi mamluk square": [
-   "hadith"
-  ],
-  "hadith hi zellige post": [
    "hadith"
   ],
   "hadith hi zellige story": [
@@ -496,9 +475,6 @@
    "hadith",
    "meaning",
    "benefits"
-  ],
-  "hadith hi kufic post": [
-   "hadith"
   ],
   "name ar tadhhib square": [
    "evidence",
@@ -737,101 +713,5 @@
   },
   "outside_this_spec": "HadeethEnc 3041 on «إزنيق» post (Arabic): held on rc3 (its meaning 65, 61, 97, 57, 63 letters, room 762), not now (101, 25, …, room 804): drawn in «المخطوطة» (add259 §1)",
   "held_now": "«تذهيب» post and square, the English hadith set: its HadeethEnc translation («meaning-tr») now held (add259)"
- },
- "classic": {
-  "why": "The three last resorts («المخطوطة», «الورق», «الهندسة») must hold every text; these sets of HadeethEnc 10108 (data/processed) they do not hold as the rules stand, or hold only with the isnad alone on a card: the conflict of add-on 0072-add172 §٤ step 3 with add-on 0072-add111 §1, which cards255 a1a73b172 resolves, for Talal (decisions 378 and 385). rc3 has the post ones; add258 added the story ones. Measured 28 November 2026 with the data, vite dev. Exactly these, so a change shows.",
-  "sets": {
-   "hadith ar geometry post": {
-    "whole": [
-     "hadith: the isnad alone on its first card"
-    ],
-    "reason": "add172 §٤ step 3 vs add111, decision for Talal (decisions 378/385)",
-    "since": "rc3"
-   },
-   "hadith ar geometry story": {
-    "whole": [
-     "hadith: the isnad alone on its first card"
-    ],
-    "reason": "add172 §٤ step 3 vs add111, decision for Talal (decisions 378/385)",
-    "since": "add258 (the story's room)"
-   },
-   "hadith ar manuscript post": {
-    "left": [
-     "hadith"
-    ],
-    "reason": "add172 §٤ step 3 vs add111, decision for Talal (decisions 378/385)",
-    "since": "rc3"
-   },
-   "hadith en geometry post": {
-    "left": [
-     "hadith"
-    ],
-    "reason": "add172 §٤ step 3 vs add111, decision for Talal (decisions 378/385)",
-    "since": "rc3"
-   },
-   "hadith en geometry story": {
-    "left": [
-     "hadith"
-    ],
-    "reason": "add172 §٤ step 3 vs add111, decision for Talal (decisions 378/385)",
-    "since": "add258 (the story's room)"
-   },
-   "hadith en manuscript post": {
-    "left": [
-     "hadith"
-    ],
-    "reason": "add172 §٤ step 3 vs add111, decision for Talal (decisions 378/385)",
-    "since": "rc3"
-   },
-   "hadith en manuscript story": {
-    "whole": [
-     "hadith: the isnad alone on its first card"
-    ],
-    "reason": "add172 §٤ step 3 vs add111, decision for Talal (decisions 378/385)",
-    "since": "add258 (the story's room)"
-   },
-   "hadith en paper post": {
-    "whole": [
-     "hadith: the isnad alone on its first card"
-    ],
-    "reason": "add172 §٤ step 3 vs add111, decision for Talal (decisions 378/385)",
-    "since": "rc3"
-   },
-   "hadith hi geometry post": {
-    "left": [
-     "hadith"
-    ],
-    "reason": "add172 §٤ step 3 vs add111, decision for Talal (decisions 378/385)",
-    "since": "rc3"
-   },
-   "hadith hi geometry story": {
-    "left": [
-     "hadith"
-    ],
-    "reason": "add172 §٤ step 3 vs add111, decision for Talal (decisions 378/385)",
-    "since": "add258 (the story's room)"
-   },
-   "hadith hi manuscript post": {
-    "left": [
-     "hadith"
-    ],
-    "reason": "add172 §٤ step 3 vs add111, decision for Talal (decisions 378/385)",
-    "since": "rc3"
-   },
-   "hadith hi manuscript story": {
-    "whole": [
-     "hadith: the isnad alone on its first card"
-    ],
-    "reason": "add172 §٤ step 3 vs add111, decision for Talal (decisions 378/385)",
-    "since": "add258 (the story's room)"
-   },
-   "hadith hi paper post": {
-    "whole": [
-     "hadith: the isnad alone on its first card"
-    ],
-    "reason": "add172 §٤ step 3 vs add111, decision for Talal (decisions 378/385)",
-    "since": "rc3"
-   }
-  }
  }
 }
