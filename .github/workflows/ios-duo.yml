@@ -118,7 +118,8 @@ jobs:
               at(49000, 'settings', function () { go('/'); setTimeout(function () { var b = btn(/settings|الإعدادات/i); if (b) b.click() }, 800) })
               at(64000, 'close', function () { document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); var c = document.querySelector('dialog[open] .sheet-head button, dialog[open] button[aria-label]'); if (c) c.click() })
             }
-            addEventListener('resize', function () { var w = innerWidth > innerHeight; if (w !== wide) { wide = w; run() } })
+            // Run 46196281317: no 'resize' reached the page on a posture change, so the shape is polled.
+            setInterval(function () { var w = innerWidth > innerHeight; if (w !== wide) { wide = w; console.log('DUO-STEP posture ' + (w ? 'wide' : 'narrow') + ' ' + Date.now()); run() } }, 250)
           })()
           EOF
           sed -i '' 's#</head>#<script src="./duo-probe.js"></script></head>#' $P/index.html
