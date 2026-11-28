@@ -36,11 +36,24 @@ export function currentBleed(el: Element): Bleed | null {
 
 export const BLEED_EVENT = 'muslim:bleed'
 
+/** An iPhone app's scene wider than tall: iPhone Duo's inner display, open (add-on 0072-add260 §2.3: 951 × 669 pt on the
+ *  iOS 27.1 simulator, the status bar on the right). The app is portrait-only, so no other iPhone has one; not the iPad,
+ *  not Android, not a browser (`cap`: Capacitor's platform, 'ios' in the iPhone app). Measured on the scene itself, not on
+ *  screen.width (which the simulator leaves at the outer display's 466 × 678 when it opens). */
+export const wideIPhoneScene = (w: number, h: number, ua: string, cap: string | undefined): boolean =>
+  cap === 'ios' && /\biPhone\b/.test(ua) && w > h
+
+const capPlatform = (): string | undefined =>
+  (globalThis as { Capacitor?: { getPlatform?: () => string } }).Capacitor?.getPlatform?.()
+
 /** Measures `col` against the screen (and the side panel beside it) on every resize; returns the stop. */
 export function watchBleed(col: HTMLElement): () => void {
   const root = document.documentElement
   let last = ''
   const run = () => {
+    // data-wide-scene (app.css): the column's side safe areas belong to the screen's edges there (add260 §2.3)
+    const wide = wideIPhoneScene(root.clientWidth, root.clientHeight, navigator.userAgent, capPlatform())
+    if (wide !== root.hasAttribute('data-wide-scene')) root.toggleAttribute('data-wide-scene', wide)
     const r = col.getBoundingClientRect()
     const aside = col.parentElement?.querySelector<HTMLElement>(':scope > .aside')
     const p = aside && getComputedStyle(aside).display !== 'none' ? aside.getBoundingClientRect() : null
@@ -70,6 +83,7 @@ export function watchBleed(col: HTMLElement): () => void {
     root.style.removeProperty('--bleed-l')
     root.style.removeProperty('--bleed-r')
     root.removeAttribute('data-bleed')
+    root.removeAttribute('data-wide-scene')
   }
 }
 

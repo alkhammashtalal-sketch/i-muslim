@@ -122,6 +122,16 @@ a {
   z-index: 1;
 }
 
+/* iPhone Duo's inner display, open (add-on 0072-add260 §2.3; components/bleed.ts wideIPhoneScene): a scene wider than
+ * tall, the column in its middle as on the iPad, and the status bar on the right edge (a side inset of 84 px). The side
+ * insets are the screen's edges': the column keeps them only where it reaches them (its gap beside it, --bleed-l and
+ * --bleed-r, smaller than the inset), so it stays whole and centred, and the bands that run out to the edges (app.css,
+ * mihrab.css) go on under the status bar. Nowhere else is data-wide-scene set: no other iPhone, no iPad, no Android. */
+:root[data-wide-scene][data-bleed] .column {
+  padding-left: max(var(--folio), calc(env(safe-area-inset-left) + var(--folio) - var(--bleed-l, 0px)));
+  padding-right: max(var(--folio), calc(env(safe-area-inset-right) + var(--folio) - var(--bleed-r, 0px)));
+}
+
 @media (min-width: 1000px) {
   .shell {
     gap: 56px;
