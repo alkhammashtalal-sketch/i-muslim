@@ -2707,12 +2707,27 @@ function footPair(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, slot: Slo
   const rtl = dir === 'rtl'
   const xa = rtl ? slot.cx + total / 2 - wa / 2 : slot.cx - total / 2 + wa / 2
   const xn = rtl ? slot.cx - total / 2 + wn / 2 : slot.cx + total / 2 - wn / 2
-  for (const [t, x] of [[o.appName, xa], [num, xn]] as const) {
+  const items = ([[o.appName, xa], [num, xn]] as const).map(([t, x]) => {
     const font = fontIn(face(t), px, 'chrome')
     ctx.font = font
     const m = ctx.measureText(t)
+    const at = x - (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2
+    // its ink as drawn centred at `at`
+    ctx.save()
+    ctx.textAlign = 'center'
+    ctx.direction = dir
+    const c = ctx.measureText(t)
+    ctx.restore()
+    return { t, font, m, at, x0: at - c.actualBoundingBoxLeft, x1: at + c.actualBoundingBoxRight }
+  })
+  // a pair in a slots' row (./templates.ts fitText `pair`, «زليج»): its ink kept inside the row (decision 382: «مسلم»
+  // passed the row's end by 47 px, on rc3's story and now on the post)
+  const lo = Math.min(...items.map((it) => it.x0))
+  const hi = Math.max(...items.map((it) => it.x1))
+  const shift = slot.row ? Math.min(Math.max(0, slot.row.x0 - lo), slot.row.x1 - hi) : 0
+  for (const { t, font, m, at } of items) {
     const yy = inkWithin(ctx, t, font, dir, y, slot.y0, slot.y1)
-    inkText(ctx, t === num ? 'corner' : 'app', t, x - (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2, yy + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2, font, 'center', dir, 'alphabetic', foot.ink)
+    inkText(ctx, t === num ? 'corner' : 'app', t, at + shift, yy + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2, font, 'center', dir, 'alphabetic', foot.ink)
   }
 }
 
