@@ -161,35 +161,29 @@ jobs:
             { echo "== $n"; osascript -e "tell application \"System Events\" to tell process \"$SIMPROC\" to get name of every menu item of menu 1 of menu bar item \"$n\" of menu bar 1"; } >> $D/sim-menu-items.txt 2>&1 || true
           done
           cat $D/sim-menus.txt $D/sim-menu-items.txt || true
-          fold () {  # $1: a regex for the menu item; clicks the first match in any menu
-            osascript - "$1" "$SIMPROC" <<'OSA' >> $D/fold.txt 2>&1 || echo "fold: osascript failed for $1" >> $D/fold.txt
-          on run argv
-            set pat to item 1 of argv
-            set pn to item 2 of argv
-            tell application "System Events" to tell process pn
-              repeat with mb in menu bar items of menu bar 1
-                if {"Device", "Controls", "View", "I/O", "Features"} contains (name of mb) then
-                try
-                  repeat with mi in menu items of menu 1 of mb
-                    set nm to name of mi
-                    if nm is not missing value then
-                      if (do shell script "echo " & quoted form of nm & " | grep -i -E " & quoted form of pat & " >/dev/null && echo y || echo n") is "y" then
-                        click mi
-                        return "clicked: " & (name of mb) & " > " & nm
-                      end if
-                    end if
-                  end repeat
-                end try
-                end if
-              end repeat
-            end tell
-            return "no menu item matches " & pat
-          end run
-          OSA
+          # Runs 46171280821, 46172593165: System Events sees no window or menu in Device Hub (-1719), though GUI
+          # scripting is on. So the posture buttons under the device (Device Hub's toolbar, seen in the runner's screen
+          # capture, 1024 x 768 points) are clicked with CGEvent: closed (675, 679), then the two others (709 and 743).
+          cat > "$RUNNER_TEMP/click.swift" <<'SW'
+          import CoreGraphics
+          import Foundation
+          let p = CGPoint(x: Double(CommandLine.arguments[1])!, y: Double(CommandLine.arguments[2])!)
+          for t in [CGEventType.mouseMoved, .leftMouseDown, .leftMouseUp] {
+            CGEvent(mouseEventSource: nil, mouseType: t, mouseCursorPosition: p, mouseButton: .left)!.post(tap: .cghidEventTap)
+            usleep(150_000)
           }
-          fold 'unfold|^open|fold open|flat|open device'; sleep 8; pose open; shot primary-1 open-inner; shot primary open-outer; probe open
-          fold 'half'; sleep 8; pose half; shot primary-1 half-inner; probe half
-          fold '^fold$|close|fold closed|^fold '; sleep 8; pose closed; shot primary closed-outer; probe closed
+          SW
+          xcrun swiftc -O -o "$RUNNER_TEMP/click" "$RUNNER_TEMP/click.swift" >> $D/fold.txt 2>&1 || echo "click: no build" >> $D/fold.txt
+          posture () {  # $1 name, $2 x, $3 y
+            osascript -e 'tell application "DeviceHub" to activate' >> $D/fold.txt 2>&1 || true; sleep 2
+            "$RUNNER_TEMP/click" "$2" "$3" >> $D/fold.txt 2>&1 || echo "click failed at $2,$3" >> $D/fold.txt
+            sleep 10; pose "$1"; screencapture -x "$D/mac-$1.png" 2>> $D/fold.txt || true
+            shot primary "$1-outer"; shot primary-1 "$1-inner"; probe "$1"
+          }
+          screencapture -x "$D/mac-before.png" || true
+          posture b 709 679
+          posture c 743 679
+          posture closed 675 679
           cat $D/fold.txt || true
           xcrun simctl io "$UDID" enumerate > $D/io-enumerate-after.txt 2>&1 || true
           echo "--- probe"; cat $D/probe.txt || true
