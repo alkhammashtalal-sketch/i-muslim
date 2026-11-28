@@ -136,7 +136,7 @@ jobs:
           pose launch; shot primary launch-primary; probe launch
           # Run 46144941144: `simctl io screenConfig power` only blanks a display (the app stops), it is not a fold, and
           # simctl has no fold or posture command. So the fold is looked for in Simulator.app's menus (System Events).
-          open -a Simulator --args -CurrentDeviceUDID "$UDID"; sleep 20
+          open "$XCODE_APP/Contents/Developer/Applications/Simulator.app" --args -CurrentDeviceUDID "$UDID" || echo "Simulator.app did not open" >> $D/fold.txt; sleep 25
           osascript -e 'tell application "System Events" to tell process "Simulator" to get name of every menu bar item of menu bar 1' > $D/sim-menus.txt 2>&1 || true
           for m in $(tr ',' '\n' < $D/sim-menus.txt | sed 's/^ *//' | grep -v -E '^(Apple|Simulator|Edit|Window|Help)$' | tr ' ' '_'); do
             n=$(echo "$m" | tr '_' ' ')
