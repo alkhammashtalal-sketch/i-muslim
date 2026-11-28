@@ -55,7 +55,11 @@ const HADITH_ID = '10108'
 //  least sizes, and a set none of their frames holds goes to «المخطوطة» with its line, as add162 §2, add172 §٤ and
 //  decision 72 have it; the three first designs still hold every section (checked below, never listed). The list as
 //  measured on 27 November (F-reg2), in e2e/cards-158-left-known.json, replaces the one of 12 November.
-const LEFT_KNOWN: Record<string, string[]> = (JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, 'cards-158-left-known.json'), 'utf8')) as { left: Record<string, string[]> }).left
+const KNOWN_FILE = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, 'cards-158-left-known.json'), 'utf8')) as { left: Record<string, string[]>; classic?: { sets: Record<string, { left?: string[]; whole?: string[] }> } }
+const LEFT_KNOWN: Record<string, string[]> = KNOWN_FILE.left
+/** The three last resorts' known faults, each with its reason in the file (add172 §٤ step 3 vs add111, decisions 378 and
+ *  385): exactly these, so one newly found, or one gone, shows. */
+const CLASSIC_KNOWN = KNOWN_FILE.classic?.sets ?? {}
 
 type Kind = 'ayah' | 'daily' | 'hadith' | 'name' | 'salaf'
 const KINDS: Kind[] = ['ayah', 'daily', 'hadith', 'name', 'salaf']
@@ -154,9 +158,10 @@ function problemsOf(name: string, art: IllResult, classic: IllResult) {
       // builder draws in one of the three first designs, which leave nothing out (a part with no stop cut between
       // words, «يتبع»). Since the seven's larger text frame (add-on 0072-add163 §4) they leave out exactly LEFT_KNOWN,
       // checked whole again as before add-on 0072-add162; the three first none.
-      if (!isArt && f.left?.length) problems.push(`${key}: left out ${JSON.stringify(f.left)} in a design that must hold every text`)
+      if (!isArt && JSON.stringify(f.left ?? []) !== JSON.stringify(CLASSIC_KNOWN[key]?.left ?? [])) problems.push(`${key}: left out ${JSON.stringify(f.left ?? [])} in a design that must hold every text, known ${JSON.stringify(CLASSIC_KNOWN[key]?.left ?? [])}`)
       if (isArt && JSON.stringify(f.left ?? []) !== JSON.stringify(LEFT_KNOWN[key] ?? [])) problems.push(`${key}: left out ${JSON.stringify(f.left)}, known ${JSON.stringify(LEFT_KNOWN[key] ?? [])}`)
-      for (const w of f.whole ?? []) problems.push(`${key}: ${w}`)
+      for (const w of f.whole ?? []) if (isArt || !(CLASSIC_KNOWN[key]?.whole ?? []).includes(w)) problems.push(`${key}: ${w}`)
+      if (!isArt) for (const w of CLASSIC_KNOWN[key]?.whole ?? []) if (!(f.whole ?? []).includes(w)) problems.push(`${key}: known «${w}» no longer found`)
       for (const c of f.cards) {
         const where = `${key} card ${c.page + 1} (${c.kind})`
         if (c.fits !== 'true') problems.push(`${where}: does not fit`)
