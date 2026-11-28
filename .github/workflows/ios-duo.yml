@@ -101,21 +101,24 @@ jobs:
               console.log('DUO-PROBE ' + JSON.stringify(r))
             }
             setInterval(function () { m('tick') }, 3000)
-            // CI-only driver (never in the app): «Start» on the first run's welcome (the welcome itself is in earlier
-            // runs' images), then what the workflow asks through the app's own links: ?duo=settings opens the settings
-            // sheet, ?duo=close closes a sheet.
+            // CI-only driver (never in the app). «Start» on the first run's welcome (the welcome itself is in earlier
+            // runs' images). Then, each time the scene turns wide or narrow (a posture), the same screens on a fixed
+            // clock the workflow follows: home at 4 s, the reader (al-Baqarah) at 19 s, a share card (the name's page
+            // with its share image) at 34 s, the settings at 49 s, closed at 64 s. (simctl openurl asks «Open in …?».)
             var btn = function (re) { return Array.prototype.find.call(document.querySelectorAll('button'), function (b) { return re.test((b.getAttribute('aria-label') || '') + ' ' + b.textContent.trim()) }) }
+            var go = function (path) { history.pushState(null, '', path); window.dispatchEvent(new PopStateEvent('popstate')) }
             setTimeout(function () { var b = btn(/^\s*(Start|ابدأ)\s*$/); if (b) { b.click(); console.log('DUO-STEP start') } }, 6000)
-            var done = ''
-            setInterval(function () {
-              var q = (location.search.match(/duo=([a-z]+)/) || [])[1] || ''
-              if (!q || q === done) return
-              done = q
-              if (q === 'settings') { var b = btn(/settings|الإعدادات/i); if (b) b.click() }
-              if (q === 'close') { document.activeElement && document.activeElement.blur(); var c = btn(/^(close|إغلاق|done|تم)\b/i); if (c) c.click(); document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })) }
-              console.log('DUO-STEP ' + q + ' ' + (b ? 'ok' : ''))
-            }, 500)
-            addEventListener('resize', function () { setTimeout(function () { m('resize') }, 400) })
+            var wide = innerWidth > innerHeight, timers = []
+            var run = function () {
+              timers.forEach(clearTimeout); timers = []
+              var at = function (ms, name, f) { timers.push(setTimeout(function () { f(); console.log('DUO-STEP ' + name + ' ' + Date.now()) }, ms)) }
+              at(4000, 'home', function () { go('/') })
+              at(19000, 'reader', function () { go('/quran/2') })
+              at(34000, 'share', function () { go('/today/name/1/share') })
+              at(49000, 'settings', function () { go('/'); setTimeout(function () { var b = btn(/settings|الإعدادات/i); if (b) b.click() }, 800) })
+              at(64000, 'close', function () { document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); var c = document.querySelector('dialog[open] .sheet-head button, dialog[open] button[aria-label]'); if (c) c.click() })
+            }
+            addEventListener('resize', function () { var w = innerWidth > innerHeight; if (w !== wide) { wide = w; run() } })
           })()
           EOF
           sed -i '' 's#</head>#<script src="./duo-probe.js"></script></head>#' $P/index.html
@@ -195,20 +198,16 @@ jobs:
             shot primary "$1-outer"; shot primary-1 "$1-inner"; probe "$1"
           }
           screencapture -x "$D/mac-before.png" || true
-          # The screens of add260 §2.3 in each pose, through the app's own links (imuslim://…, NativeDevice.tsx widgetPath):
-          # home, the reader (al-Baqarah), a share card (the name's page with its share image), and the settings.
-          screens () {  # $1: the pose
-            for st in "home|imuslim://" "reader|imuslim://quran/2" "share|imuslim://today/name/1/share" "settings|imuslim://?duo=settings"; do
-              n=${st%%|*}; u=${st#*|}
-              xcrun simctl openurl "$UDID" "$u" 2>> $D/fold.txt || echo "openurl $u failed" >> $D/fold.txt
-              sleep 12; pose "$1-$n"; shot "$2" "$1-$n"; probe "$1-$n"
-            done
-            xcrun simctl openurl "$UDID" "imuslim://?duo=close" 2>> $D/fold.txt || true; sleep 4
+          # The screens of add260 §2.3 in each pose, on the driver's clock from the posture's click (the probe above).
+          screens () {  # $1 the pose, $2 its display, $3 $4 the posture button
+            osascript -e 'tell application "DeviceHub" to activate' >> $D/fold.txt 2>&1 || true; sleep 2
+            "$RUNNER_TEMP/click" "$3" "$4" >> $D/fold.txt 2>&1 || echo "click failed at $3,$4" >> $D/fold.txt
+            sleep 12; pose "$1-home"; shot "$2" "$1-home"; probe "$1-home"
+            for n in reader share settings; do sleep 15; pose "$1-$n"; shot "$2" "$1-$n"; probe "$1-$n"; done
+            sleep 10; screencapture -x "$D/mac-$1.png" 2>/dev/null || true
           }
-          screens closed primary
-          posture open 743 679
-          screens open primary-1
-          posture closed 675 679
+          screens open primary-1 743 679
+          screens closed primary 675 679
           cat $D/fold.txt || true
           xcrun simctl io "$UDID" enumerate > $D/io-enumerate-after.txt 2>&1 || true
           echo "--- probe"; cat $D/probe.txt || true
