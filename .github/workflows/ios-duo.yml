@@ -137,9 +137,11 @@ jobs:
           # Run 46144941144: `simctl io screenConfig power` only blanks a display (the app stops), it is not a fold, and
           # simctl has no fold or posture command. So the fold is looked for in Simulator.app's menus (System Events).
           # Xcode 27's simulator window may be «Device Hub» rather than Simulator.app (Apple's iPhone Duo page): find it.
-          { ls "$XCODE_APP/Contents/Applications" "$XCODE_APP/Contents/Developer/Applications" 2>&1; mdfind 'kMDItemContentType == "com.apple.application-bundle"' 2>/dev/null | grep -i -E 'simulator|device ?hub'; } > $D/sim-apps.txt
+          { ls "$XCODE_APP/Contents/Applications" "$XCODE_APP/Contents/Developer/Applications" 2>&1; } > $D/sim-apps.txt || true
           cat $D/sim-apps.txt
-          SIMAPP=$(find "$XCODE_APP/Contents" -maxdepth 3 -name '*.app' \( -iname '*Simulator*' -o -iname '*Device*Hub*' \) | head -1)
+          # Run 46167587909: Xcode 27.1 has no Developer/Applications/Simulator.app; its simulator app is
+          # Contents/Applications/DeviceHub.app.
+          SIMAPP="$XCODE_APP/Contents/Applications/DeviceHub.app"
           SIMPROC=$(basename "$SIMAPP" .app); echo "app: $SIMAPP ($SIMPROC)" | tee -a $D/fold.txt
           open "$SIMAPP" --args -CurrentDeviceUDID "$UDID" >> $D/fold.txt 2>&1 || echo "$SIMPROC did not open" >> $D/fold.txt; sleep 25
           osascript -e 'tell application "System Events" to get name of every process whose background only is false' >> $D/fold.txt 2>&1 || true
