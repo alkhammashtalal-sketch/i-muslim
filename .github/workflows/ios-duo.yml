@@ -142,19 +142,21 @@ jobs:
           # Run 46167587909: Xcode 27.1 has no Developer/Applications/Simulator.app; its simulator app is
           # Contents/Applications/DeviceHub.app.
           SIMAPP="$XCODE_APP/Contents/Applications/DeviceHub.app"
-          SIMPROC=$(basename "$SIMAPP" .app); echo "app: $SIMAPP ($SIMPROC)" | tee -a $D/fold.txt
+          # Run 46171280821: the process is "Device Hub" (with a space; its menus: Device, Controls), and GUI scripting
+          # is allowed for osascript on this runner (TCC).
+          SIMPROC="Device Hub"; echo "app: $SIMAPP ($SIMPROC)" | tee -a $D/fold.txt
           open "$SIMAPP" --args -CurrentDeviceUDID "$UDID" >> $D/fold.txt 2>&1 || echo "$SIMPROC did not open" >> $D/fold.txt; sleep 25
           osascript -e 'tell application "System Events" to get name of every process whose background only is false' >> $D/fold.txt 2>&1 || true
           # Run 46169013594: DeviceHub runs but System Events saw no menu bar (-1719): bring it to the front, wait, and
           # record whether GUI scripting is allowed on this runner and what windows it has.
           osascript -e 'tell application "DeviceHub" to activate' >> $D/fold.txt 2>&1 || true; sleep 10
           osascript -e 'tell application "System Events" to get UI elements enabled' >> $D/fold.txt 2>&1 || true
-          osascript -e 'tell application "System Events" to tell process "DeviceHub" to get {frontmost, count of windows, count of menu bars}' >> $D/fold.txt 2>&1 || true
-          osascript -e 'tell application "System Events" to tell process "DeviceHub" to get name of every UI element of window 1' >> $D/fold.txt 2>&1 || true
+          osascript -e 'tell application "System Events" to tell process "Device Hub" to get {frontmost, count of windows, count of menu bars}' >> $D/fold.txt 2>&1 || true
+          osascript -e 'tell application "System Events" to tell process "Device Hub" to get name of every UI element of window 1' >> $D/fold.txt 2>&1 || true
           sqlite3 "/Library/Application Support/com.apple.TCC/TCC.db" "select client, auth_value from access where service='kTCCServiceAccessibility'" >> $D/fold.txt 2>&1 || true
           screencapture -x $D/mac-screen.png 2>> $D/fold.txt || true
           osascript -e "tell application \"System Events\" to tell process \"$SIMPROC\" to get name of every menu bar item of menu bar 1" > $D/sim-menus.txt 2>&1 || true
-          for m in $(tr ',' '\n' < $D/sim-menus.txt | sed 's/^ *//' | grep -v -E '^(Apple|Simulator|Edit|Window|Help)$' | tr ' ' '_'); do
+          for m in $(tr ',' '\n' < $D/sim-menus.txt | sed 's/^ *//' | grep -v -E '^(Apple|Device Hub|File|Edit|Window|Help)$' | tr ' ' '_'); do
             n=$(echo "$m" | tr '_' ' ')
             { echo "== $n"; osascript -e "tell application \"System Events\" to tell process \"$SIMPROC\" to get name of every menu item of menu 1 of menu bar item \"$n\" of menu bar 1"; } >> $D/sim-menu-items.txt 2>&1 || true
           done
@@ -166,7 +168,7 @@ jobs:
             set pn to item 2 of argv
             tell application "System Events" to tell process pn
               repeat with mb in menu bar items of menu bar 1
-                if {"Device", "I/O", "Features", "Hardware"} contains (name of mb) then
+                if {"Device", "Controls", "View", "I/O", "Features"} contains (name of mb) then
                 try
                   repeat with mi in menu items of menu 1 of mb
                     set nm to name of mi
