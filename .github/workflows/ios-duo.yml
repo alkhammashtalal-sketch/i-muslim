@@ -101,6 +101,20 @@ jobs:
               console.log('DUO-PROBE ' + JSON.stringify(r))
             }
             setInterval(function () { m('tick') }, 3000)
+            // CI-only driver (never in the app): «Start» on the first run's welcome (the welcome itself is in earlier
+            // runs' images), then what the workflow asks through the app's own links: ?duo=settings opens the settings
+            // sheet, ?duo=close closes a sheet.
+            var btn = function (re) { return Array.prototype.find.call(document.querySelectorAll('button'), function (b) { return re.test((b.getAttribute('aria-label') || '') + ' ' + b.textContent.trim()) }) }
+            setTimeout(function () { var b = btn(/^\s*(Start|ابدأ)\s*$/); if (b) { b.click(); console.log('DUO-STEP start') } }, 6000)
+            var done = ''
+            setInterval(function () {
+              var q = (location.search.match(/duo=([a-z]+)/) || [])[1] || ''
+              if (!q || q === done) return
+              done = q
+              if (q === 'settings') { var b = btn(/settings|الإعدادات/i); if (b) b.click() }
+              if (q === 'close') { document.activeElement && document.activeElement.blur(); var c = btn(/^(close|إغلاق|done|تم)\b/i); if (c) c.click(); document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })) }
+              console.log('DUO-STEP ' + q + ' ' + (b ? 'ok' : ''))
+            }, 500)
             addEventListener('resize', function () { setTimeout(function () { m('resize') }, 400) })
           })()
           EOF
@@ -181,8 +195,19 @@ jobs:
             shot primary "$1-outer"; shot primary-1 "$1-inner"; probe "$1"
           }
           screencapture -x "$D/mac-before.png" || true
-          posture b 709 679
-          posture c 743 679
+          # The screens of add260 §2.3 in each pose, through the app's own links (imuslim://…, NativeDevice.tsx widgetPath):
+          # home, the reader (al-Baqarah), a share card (the name's page with its share image), and the settings.
+          screens () {  # $1: the pose
+            for st in "home|imuslim://" "reader|imuslim://quran/2" "share|imuslim://today/name/1/share" "settings|imuslim://?duo=settings"; do
+              n=${st%%|*}; u=${st#*|}
+              xcrun simctl openurl "$UDID" "$u" 2>> $D/fold.txt || echo "openurl $u failed" >> $D/fold.txt
+              sleep 12; pose "$1-$n"; shot "$2" "$1-$n"; probe "$1-$n"
+            done
+            xcrun simctl openurl "$UDID" "imuslim://?duo=close" 2>> $D/fold.txt || true; sleep 4
+          }
+          screens closed primary
+          posture open 743 679
+          screens open primary-1
           posture closed 675 679
           cat $D/fold.txt || true
           xcrun simctl io "$UDID" enumerate > $D/io-enumerate-after.txt 2>&1 || true
