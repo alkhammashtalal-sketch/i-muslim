@@ -1,0 +1,167 @@
+# iPhone Duo with the iOS 27.1 SDK (add-on 0072-add260 §1, changed 28 Nov: the Mac is a 2019 Intel MacBook Pro, and
+# Xcode 27 runs only on Apple silicon). The runner: GitHub's `xcode-27` image (arm64; github.com/actions/runner-images,
+# images/macos/xcode-27-arm64-Readme.md, image 20261123: Xcode 27.1 is the default at /Applications/Xcode_27.1.app, with
+# the iphoneos27.1 SDK and an «iPhone Duo» simulator under the iOS 27.1 runtime).
+#
+# It mirrors web/scripts/ios-build.sh: the web build for the app, `cap sync ios`, Package.swift restored, xcodebuild.
+#
+# THE DATA: data/processed and data/raw are not in git and never will be (CLAUDE.md §7, full source texts stay out of
+# the public repository), so this runner builds the app WITHOUT them: no offline copy (scripts/native-offline.mjs),
+# no qudsi or «حديث اليوم» file, no Uthmanic, tajweed or roots files. The app it builds is the real interface,
+# online-only. It is NOT build 33: the archive and the upload below run only when the bundle is complete (the
+# offline-bundle-check passes) AND the App Store Connect secrets exist, which the data-less runner never reaches.
+# Nothing from data/ is uploaded as an artifact (artifacts of a public repository can be downloaded by anyone).
+#
+# THE KEY: ASC_KEY_ID, ASC_ISSUER_ID and ASC_KEY_P8 are GitHub secrets set by Talal. The .p8 is written to a file in the
+# runner's temp folder (mode 600), passed to xcodebuild only by -authenticationKeyPath, and deleted in an always() step.
+# No `set -x` anywhere in this file; the key is never echoed.
+name: ios-duo
+on:
+  push:
+    branches: ['build33-1.3.1']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ios-duo
+  cancel-in-progress: false
+env:
+  XCODE_APP: /Applications/Xcode_27.1.app
+  BUNDLE_ID: com.alkhammashtalal.imuslim
+jobs:
+  duo:
+    runs-on: xcode-27
+    timeout-minutes: 150
+    env:
+      HAS_ASC: ${{ secrets.ASC_KEY_ID != '' && secrets.ASC_ISSUER_ID != '' && secrets.ASC_KEY_P8 != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '24' }
+
+      - name: Xcode 27.1
+        run: |
+          sudo xcode-select -s "$XCODE_APP/Contents/Developer"
+          xcode-select -p
+          xcodebuild -version
+          xcodebuild -showsdks | grep -E 'iphone(os|simulator)'
+          sw_vers
+          mkdir -p out/duo/discovery
+          { xcode-select -p; xcodebuild -version; xcodebuild -showsdks; sw_vers; uname -m; } > out/duo/discovery/toolchain.txt 2>&1
+
+      - name: Discovery (simulators, iPhone Duo profile, simctl commands)
+        run: |
+          D=out/duo/discovery
+          xcrun simctl list runtimes > $D/runtimes.txt 2>&1
+          xcrun simctl list devicetypes > $D/devicetypes.txt 2>&1
+          xcrun simctl list devices available > $D/devices.txt 2>&1
+          xcrun simctl help > $D/simctl-help.txt 2>&1 || true
+          for c in io ui boot create launch status_bar; do xcrun simctl help $c > $D/simctl-help-$c.txt 2>&1 || true; done
+          ls "$XCODE_APP/Contents/Developer/usr/bin" > $D/xcode-bin.txt 2>&1 || true
+          find "$XCODE_APP/Contents/Developer/Platforms" /Library/Developer/CoreSimulator -maxdepth 12 -iname '*Duo*' > $D/duo-paths.txt 2>/dev/null || true
+          while read -r p; do
+            case "$p" in *.simdevicetype)
+              for f in "$p/Contents/Resources/profile.plist" "$p/Contents/Resources/capabilities.plist" "$p/Contents/Info.plist"; do
+                [ -f "$f" ] && { echo "== $f"; plutil -p "$f"; } >> $D/duo-profile.txt 2>&1
+              done ;;
+            esac
+          done < $D/duo-paths.txt
+          grep -i duo $D/devicetypes.txt $D/devices.txt || echo "::error::no iPhone Duo device type or device on this runner"
+          grep -i -E 'fold|posture|hinge|display|duo' $D/simctl-help*.txt || true
+
+      - name: Web build for the app (data-less, see the header)
+        run: |
+          cd web && npm ci
+          npx tsc -b
+          node ../scripts/i18n/complete-gate.mjs
+          npx vite build --mode native
+          node scripts/reminders-dist-check.mjs
+          if node scripts/offline-bundle-check.mjs; then echo "BUNDLE_COMPLETE=true" >> "$GITHUB_ENV"
+          else echo "::warning::data-less bundle: no offline copy, no qudsi or day-hadith file (not build 33)"; echo "BUNDLE_COMPLETE=false" >> "$GITHUB_ENV"; fi
+
+      - name: cap sync ios, Package.swift restored
+        run: |
+          cd web
+          npx cap sync ios
+          git checkout -- ios/App/CapApp-SPM/Package.swift
+          git status --short ios
+          npx cap --version
+
+      - name: Probe (CI copy only, invisible, logs the page's size and safe-area insets)
+        run: |
+          P=web/ios/App/App/public
+          cat > $P/duo-probe.js <<'EOF'
+          (function () {
+            function m(tag) {
+              var d = document.createElement('div')
+              d.style.cssText = 'position:fixed;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)'
+              document.documentElement.appendChild(d)
+              var s = getComputedStyle(d)
+              var r = { tag: tag, t: s.paddingTop, r: s.paddingRight, b: s.paddingBottom, l: s.paddingLeft,
+                iw: innerWidth, ih: innerHeight, cw: document.documentElement.clientWidth, ch: document.documentElement.clientHeight,
+                sw: screen.width, sh: screen.height, dpr: devicePixelRatio,
+                portrait: matchMedia('(orientation: portrait)').matches, so: (screen.orientation && screen.orientation.type) || '',
+                path: location.pathname + location.hash, sy: Math.round(scrollY) }
+              d.remove()
+              console.log('DUO-PROBE ' + JSON.stringify(r))
+            }
+            setInterval(function () { m('tick') }, 3000)
+            addEventListener('resize', function () { setTimeout(function () { m('resize') }, 400) })
+          })()
+          EOF
+          sed -i '' 's#</head>#<script src="./duo-probe.js"></script></head>#' $P/index.html
+          grep -c duo-probe $P/index.html
+
+      - name: Build for the simulator (iphonesimulator27.1)
+        run: |
+          set -o pipefail
+          bash web/scripts/ios-build.sh sim 2>&1 | tee out/duo/xcodebuild-sim.log | grep -E 'warning:|error:|BUILD (SUCCEEDED|FAILED)' | sort -u | tail -200
+          grep -E 'warning:' out/duo/xcodebuild-sim.log | sed -E 's#^.*/(SourcePackages|App)/#\1/#' | sort -u > out/duo/warnings.txt || true
+          echo "warnings: $(wc -l < out/duo/warnings.txt)"
+
+      - name: iPhone Duo simulator
+        run: |
+          D=out/duo
+          UDID=$(xcrun simctl list devices available -j | python3 -c 'import json,sys; d=json.load(sys.stdin)["devices"]; print(next(x["udid"] for k,v in d.items() if "iOS-27-1" in k for x in v if "Duo" in x["name"]))')
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+          echo "iPhone Duo: $UDID"
+          xcrun simctl boot "$UDID"
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState charged --batteryLevel 100 || true
+          APP=web/ios/App/build/DerivedData-sim/Build/Products/Debug-iphonesimulator/App.app
+          xcrun simctl install "$UDID" "$APP"
+          (xcrun simctl launch --console-pty --terminate-running-process "$UDID" "$BUNDLE_ID" > $D/console-1.log 2>&1 &)
+          sleep 40
+          xcrun simctl io "$UDID" screenshot $D/duo-launch.png
+          sleep 10
+          grep 'DUO-PROBE' $D/console-1.log | tail -3 || true
+          xcrun simctl spawn "$UDID" log show --last 3m --style compact --predicate 'process == "App"' 2>/dev/null | grep DUO-PROBE | tail -5 > $D/oslog-probe.txt || true
+          cat $D/oslog-probe.txt
+          sips -g pixelWidth -g pixelHeight $D/duo-launch.png
+
+      - name: Archive and upload (only with the secrets AND a complete bundle)
+        if: env.HAS_ASC == 'true' && env.BUNDLE_COMPLETE == 'true'
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          cp web/dist/index.html web/ios/App/App/public/index.html && rm -f web/ios/App/App/public/duo-probe.js
+          umask 077
+          mkdir -p "$RUNNER_TEMP/asc"
+          printf '%s\n' "$ASC_KEY_P8" > "$RUNNER_TEMP/asc/AuthKey.p8"
+          export ASC_KEY_PATH="$RUNNER_TEMP/asc/AuthKey.p8"
+          bash web/scripts/ios-build.sh archive-signed
+          /usr/libexec/PlistBuddy -c 'Print :DTSDKName' web/ios/App/build/App.xcarchive/Products/Applications/App.app/Info.plist | tee out/duo/DTSDKName.txt
+          bash web/scripts/ios-build.sh upload
+
+      - name: Delete the key
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/asc"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: duo-out
+          path: out/duo/
+          retention-days: 14
