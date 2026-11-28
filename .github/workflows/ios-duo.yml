@@ -145,6 +145,14 @@ jobs:
           SIMPROC=$(basename "$SIMAPP" .app); echo "app: $SIMAPP ($SIMPROC)" | tee -a $D/fold.txt
           open "$SIMAPP" --args -CurrentDeviceUDID "$UDID" >> $D/fold.txt 2>&1 || echo "$SIMPROC did not open" >> $D/fold.txt; sleep 25
           osascript -e 'tell application "System Events" to get name of every process whose background only is false' >> $D/fold.txt 2>&1 || true
+          # Run 46169013594: DeviceHub runs but System Events saw no menu bar (-1719): bring it to the front, wait, and
+          # record whether GUI scripting is allowed on this runner and what windows it has.
+          osascript -e 'tell application "DeviceHub" to activate' >> $D/fold.txt 2>&1 || true; sleep 10
+          osascript -e 'tell application "System Events" to get UI elements enabled' >> $D/fold.txt 2>&1 || true
+          osascript -e 'tell application "System Events" to tell process "DeviceHub" to get {frontmost, count of windows, count of menu bars}' >> $D/fold.txt 2>&1 || true
+          osascript -e 'tell application "System Events" to tell process "DeviceHub" to get name of every UI element of window 1' >> $D/fold.txt 2>&1 || true
+          sqlite3 "/Library/Application Support/com.apple.TCC/TCC.db" "select client, auth_value from access where service='kTCCServiceAccessibility'" >> $D/fold.txt 2>&1 || true
+          screencapture -x $D/mac-screen.png 2>> $D/fold.txt || true
           osascript -e "tell application \"System Events\" to tell process \"$SIMPROC\" to get name of every menu bar item of menu bar 1" > $D/sim-menus.txt 2>&1 || true
           for m in $(tr ',' '\n' < $D/sim-menus.txt | sed 's/^ *//' | grep -v -E '^(Apple|Simulator|Edit|Window|Help)$' | tr ' ' '_'); do
             n=$(echo "$m" | tr '_' ' ')
