@@ -203,9 +203,14 @@ jobs:
           screens () {  # $1 the pose, $2 its display, $3 $4 the posture button
             osascript -e 'tell application "DeviceHub" to activate' >> $D/fold.txt 2>&1 || true; sleep 2
             "$RUNNER_TEMP/click" "$3" "$4" >> $D/fold.txt 2>&1 || echo "click failed at $3,$4" >> $D/fold.txt
-            sleep 12; pose "$1-home"; shot "$2" "$1-home"; probe "$1-home"
-            for n in reader share settings; do sleep 15; pose "$1-$n"; shot "$2" "$1-$n"; probe "$1-$n"; done
-            sleep 10; screencapture -x "$D/mac-$1.png" 2>/dev/null || true
+            # Run 46198385963: the shots drifted a step late (each probe waits 7 s); now each on its own mark from the click.
+            t0=$(date +%s); k=0
+            for n in home reader share settings; do
+              target=$((t0 + 12 + 15 * k)); now=$(date +%s); [ $now -lt $target ] && sleep $((target - now))
+              pose "$1-$n"; shot "$2" "$1-$n"; grep 'DUO-PROBE' $D/console-1.log | tail -1 | sed "s/^/$1-$n /" >> $D/probe.txt || true
+              k=$((k + 1))
+            done
+            sleep 12; screencapture -x "$D/mac-$1.png" 2>/dev/null || true
           }
           screens open primary-1 743 679
           screens closed primary 675 679
