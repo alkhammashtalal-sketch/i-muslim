@@ -71,7 +71,8 @@ jobs:
 
       - name: Web build for the app (data-less, see the header)
         run: |
-          cd web && npm ci
+          cd worker && npm ci
+          cd ../web && npm ci
           npx tsc -b
           node ../scripts/i18n/complete-gate.mjs
           npx vite build --mode native
@@ -97,7 +98,7 @@ jobs:
               d.style.cssText = 'position:fixed;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)'
               document.documentElement.appendChild(d)
               var s = getComputedStyle(d)
-              var r = { tag: tag, t: s.paddingTop, r: s.paddingRight, b: s.paddingBottom, l: s.paddingLeft,
+              var r = { tag: tag, at: Date.now(), t: s.paddingTop, r: s.paddingRight, b: s.paddingBottom, l: s.paddingLeft,
                 iw: innerWidth, ih: innerHeight, cw: document.documentElement.clientWidth, ch: document.documentElement.clientHeight,
                 sw: screen.width, sh: screen.height, dpr: devicePixelRatio,
                 portrait: matchMedia('(orientation: portrait)').matches, so: (screen.orientation && screen.orientation.type) || '',
@@ -130,14 +131,28 @@ jobs:
           xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState charged --batteryLevel 100 || true
           APP=web/ios/App/build/DerivedData-sim/Build/Products/Debug-iphonesimulator/App.app
           xcrun simctl install "$UDID" "$APP"
+          xcrun simctl io "$UDID" enumerate > $D/io-enumerate.txt 2>&1 || true
           (xcrun simctl launch --console-pty --terminate-running-process "$UDID" "$BUNDLE_ID" > $D/console-1.log 2>&1 &)
-          sleep 40
-          xcrun simctl io "$UDID" screenshot $D/duo-launch.png
-          sleep 10
-          grep 'DUO-PROBE' $D/console-1.log | tail -3 || true
-          xcrun simctl spawn "$UDID" log show --last 3m --style compact --predicate 'process == "App"' 2>/dev/null | grep DUO-PROBE | tail -5 > $D/oslog-probe.txt || true
-          cat $D/oslog-probe.txt
-          sips -g pixelWidth -g pixelHeight $D/duo-launch.png
+          sleep 45
+          # The two displays (profile.plist): "primary" = the outer, 1398 x 2034 @3x; "primary-1" = the inner,
+          # 2007 x 2853 @3x. A pose is set by powering one on and the other off (simctl io screenConfig power).
+          shot () { xcrun simctl io "$UDID" screenshot --display="$1" --mask=black "$D/$2.png" 2>> $D/io-errors.txt || echo "no shot $2 on $1" >> $D/io-errors.txt; }
+          pose () { echo "POSE $1 $(date +%s)000" >> $D/poses.txt; }
+          probe () { sleep 7; grep 'DUO-PROBE' $D/console-1.log | tail -1 | sed "s/^/$1 /" >> $D/probe.txt || true; }
+          pose launch; shot primary launch-primary; shot primary-1 launch-primary-1; probe launch
+          for i in 1 2; do
+            xcrun simctl io "$UDID" screenConfig --display=primary-1 power on 2>> $D/io-errors.txt || true
+            xcrun simctl io "$UDID" screenConfig --display=primary power off 2>> $D/io-errors.txt || true
+            sleep 6; pose "open-$i"; shot primary-1 "open-$i"; probe "open-$i"
+            xcrun simctl io "$UDID" screenConfig --display=primary power on 2>> $D/io-errors.txt || true
+            xcrun simctl io "$UDID" screenConfig --display=primary-1 power off 2>> $D/io-errors.txt || true
+            sleep 6; pose "closed-$i"; shot primary "closed-$i"; probe "closed-$i"
+          done
+          xcrun simctl io "$UDID" enumerate > $D/io-enumerate-after.txt 2>&1 || true
+          echo "--- probe"; cat $D/probe.txt || true
+          echo "--- io errors"; cat $D/io-errors.txt 2>/dev/null || true
+          for f in $D/*.png; do echo "$f $(sips -g pixelWidth -g pixelHeight "$f" | tail -2 | awk '{print $2}' | xargs)"; done
+          xcrun simctl spawn "$UDID" log show --last 10m --style compact --predicate 'process == "App"' 2>/dev/null | grep DUO-PROBE | tail -40 > $D/oslog-probe.txt || true
 
       - name: Archive and upload (only with the secrets AND a complete bundle)
         if: env.HAS_ASC == 'true' && env.BUNDLE_COMPLETE == 'true'
