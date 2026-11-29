@@ -225,6 +225,11 @@ body,
 .has-v2-nav .scroll {
   padding-bottom: calc(var(--v2-nav-h, 60px) + 44px);
 }
+/* Add-on 0072-add263 §1/§2: «عن التطبيق» scrolls in its own .page (About.tsx), whose 40 px left its last line, the
+ * version, under the floating bar at the page's end. The same room as every other page under the bar. */
+.has-v2-nav main.page {
+  padding-bottom: calc(var(--v2-nav-h, 60px) + 44px);
+}
 /* Narrow phones: the bar's own edge a little closer; the labels keep their 14 px sides (add-on 0072-add226 §2). */
 .v2-nav[data-wrap] a {
   flex: 0 1 auto;
