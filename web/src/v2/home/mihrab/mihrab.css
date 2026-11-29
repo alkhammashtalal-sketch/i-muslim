@@ -54,6 +54,19 @@
   position: relative;
   z-index: 1;
 }
+/* Add-on 0072-add263 §2: the gold palmette at the end of each section's band (TitleBand.tsx) hangs on the right rule;
+ * drawn over it, it cut the rule. The rules now run over the page's sections, so the palmette hangs on an unbroken
+ * rule; nothing else of a section reaches them (the cards keep 24 px from the sides), and the whole-width bands, the
+ * colophon's included, stay over the rules as before. */
+.mh-page.is-paper::before,
+.mh-page.is-paper::after {
+  z-index: 2;
+}
+.mh-page.is-paper > .mh-orn-band,
+.mh-page.is-paper > .mh-colophon,
+.mh-page.is-paper > .mh-bandrow {
+  z-index: 3;
+}
 
 /* ---- the home under this look: the hero's own header in place of the app's top bar, the page from the screen's top */
 :root[data-home-mihrab] .column > .topbar.v2,
