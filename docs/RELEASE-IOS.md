@@ -72,7 +72,35 @@
 
 ## 4. الرفع
 
-(يكتبه المنسّق.)
+**الطريق الذي نجح (البناء 33، 29 نوفمبر 19:16–19:21):** التصدير من الأرشيف بحساب Xcode، لا بمفتاح API.
+
+1. **حساب Apple في Xcode:** يكون مسجّلًا في Xcode ← Settings ← Apple Accounts، بحساب صاحب الفريق Z5XP77C6S7. لا يُكتب بريده في المستودع.
+2. **ملف خيارات التصدير:** يُكتب خارج المستودع (مجلد مؤقت) بهذه القيم:
+
+   | المفتاح | القيمة |
+   | --- | --- |
+   | `method` | `app-store-connect` |
+   | `destination` | `upload` |
+   | `teamID` | `Z5XP77C6S7` |
+   | `signingStyle` | `automatic` |
+   | `testFlightInternalTestingOnly` | `true` |
+   | `uploadSymbols` | `true` |
+   | `manageAppVersionAndBuildNumber` | `false` |
+
+3. **الأمر:**
+   ```
+   xcodebuild -exportArchive -archivePath "<الأرشيف .xcarchive>" -exportOptionsPlist "<ملف الخيارات>" -exportPath "<مجلد مؤقت>" -allowProvisioningUpdates
+   ```
+   **بلا** `-authenticationKeyPath` ولا `-authenticationKeyID` ولا `-authenticationKeyIssuerID`، حتى يوقّع ويرفع بحساب Xcode.
+4. **النتيجة المتوقعة:** «Uploaded App» ثم «** EXPORT SUCCEEDED **».
+   - لم يطلب Keychain إذنًا في البناء 33.
+   - إن طلب («codesign wants to access key»)، فهي لطلال وحده: «Always Allow» بيده، ولا تحايل.
+   - تحذير البناء 33: «SDK version issue. This app was built with the iOS 26.2 SDK. Starting April 2027, iOS and iPadOS apps must be built with the iOS 27 SDK or later». فالأرشيف من الماك Intel بـ Xcode 26 مقبول اليوم، وبعد أبريل 2027 يلزم iOS 27 SDK، أي بناء السحابة في §2.
+5. **لماذا فشل البناءان 31 و32 من سطر الأوامر:** مرّا بمفتاحَي API (Developer وApp Manager)، ولا يملكان توقيع التوزيع السحابي.
+6. **الرفع داخلي فقط:**
+   - TestFlight للمختبرين الداخليين؛
+   - **ولا «Submit for Review» ولا مختبرين خارجيين** بلا أمر طلال المكتوب.
+7. **هذا الطريق يحتاج الماك وحساب Xcode المسجّل عليه.** فليس طريق الجوال وحده؛ المقارنة بينهما في `relay/w1/0072-review-queue/cloud-release/report.md`.
 
 ## 5. بعد الرفع
 
