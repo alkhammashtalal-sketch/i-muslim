@@ -1,0 +1,85 @@
+# إصدار iOS: البناء والتوقيع والرفع خطوة بخطوة
+
+لمن يُصدر «مسلم» للآيفون. أمر طلال (29 نوفمبر 17:15، go.md):
+- **الرفع داخلي إلى TestFlight وحده.** لا إرسال للمراجعة العامة، ولا مختبرين خارجيين، ولا نشر، إلا بموافقته المكتوبة.
+- **لا تُكشف مفاتيح التوقيع ولا تُتجاوز ضوابط الأمان.**
+
+## أين تُحفظ الأسرار
+
+- **شهادة التوقيع (Apple Development، وApple Distribution إن أُنشئت) ومفتاحها الخاص:** في Keychain الماك وحده، أو تديرها أبل سحابيًا مع حساب Xcode. لا تُصدَّر إلى ملف في المستودع، ولا تُرسل في رسالة.
+- **ملفات Provisioning:** يديرها Xcode في مجلده هو خارج المستودع، ولا تُنسخ إلى المستودع.
+- **مفاتيح App Store Connect API (ملفات ‎.p8):** خارج المستودع، في مجلد خاص بصاحب الحساب بإذن 600:
+  - لا يُكتب في المستودع رقم مفتاح ولا مسار ملفه.
+  - لا يُفتح الملف ولا يُطبع.
+  - ولا يدخل git أبدًا: `.gitignore` لا يكفي، فالقاعدة ألا يوضع الملف داخل مجلد المشروع أصلًا.
+- **أسرار GitHub** (إن استُعملت): في المستودع الخاص `i-muslim-bundle` وحده، بأسمائها فقط، ولا يشير إليها أي سير عمل في المستودع العام.
+- **فحص قبل كل دفع:**
+  - `git log -p` على الفروق، مع البحث عن أنماط المفاتيح؛
+  - ولا ملفات `*.p8` ولا `*.p12` ولا `*.mobileprovision` في الفرع.
+
+## 1. البناء (على الماك)
+
+المتطلبات: Xcode الحالي (26 على الماك Intel)، وNode 24، وبيانات `data/processed` و`data/raw` و`data/sources` في النسخة الرئيسية (خارج git).
+
+1. **الفرع والوسم:**
+   - البناء من وسم المرشح (مثل `candidate-1.3.1-rc4`) في شجرة عمل نظيفة: `git worktree add …`، والروابط إلى `node_modules` والبيانات كما في الأشجار الأخرى.
+   - ثم البوابة كاملة: tsc، والوحدات، وPlaywright، وقفل الشاشة الأولى. بلا فشل جديد.
+2. **رقم البناء:** `CURRENT_PROJECT_VERSION` و`MARKETING_VERSION` في `web/ios/App/App.xcodeproj`، ويفحصهما `worker/test/native-shell.test.ts`.
+3. **الويب للتطبيق:** في `web/`:
+   ```
+   DATA_DIR=<النسخة الرئيسية>/data npm run build:native
+   npx cap sync ios
+   git checkout -- ios/App/CapApp-SPM/Package.swift
+   ```
+   - `build:native` يبني نص المجمع وQUL والجذور والتحفة والقدسي وحديث اليوم والنسخة دون اتصال.
+   - ويفحص `offline-bundle-check` أنها كلها في الحزمة.
+4. **الأرشيف:** بقفل `~/.lock-sim` (المهارة heavy-locks):
+   ```
+   bash web/scripts/ios-build.sh archive-signed
+   ```
+   - هذا موقّع آليًا بالفريق Z5XP77C6S7.
+   - أو `archive` غير موقّع، ثم التوقيع عند التصدير.
+   - السكربت يرفض الأرشفة إن لم يكن `App/public` هو `web/dist` الأصلي.
+5. **التحقق من الأرشيف:**
+   - `CFBundleVersion` هو الرقم المطلوب.
+   - و`DTSDKName` (‏`iphoneos26.2` على الماك Intel، و`iphoneos27.1` على مشغّل `xcode-27` في GitHub).
+   - وAPP Group في التطبيق والودجت.
+6. **ليظهر في Organizer:** نسخة الأرشيف إلى `~/Library/Developer/Xcode/Archives/<التاريخ>/`.
+
+## 2. البناء في السحابة (اختياري)
+
+المستودع الخاص `alkhammashtalal-sketch/i-muslim-bundle`، سير العمل «build»، بالتشغيل اليدوي وحده (Actions ← Run workflow).
+- **المدخلات:** `public_ref`، و`build_number`، و`upload` (مطفأ افتراضيًا)، و`offline_check`.
+- **ما يفعله:**
+  - يفك البيانات ويطابق بصماتها مع الماك (`MANIFEST.sha256`)؛
+  - ويبني بـ Xcode 27.1 (iOS 27.1 SDK، ومعه شارة iPhone Duo)؛
+  - ويفحص الحزمة.
+- **التوقيع والرفع فيه ساكنان حتى توجد أسرارهما.** والتفصيل في `relay/w1/0072-review-queue/cloud-release/`.
+
+## 3. التوقيع
+
+- **اليوم:** توقيع آلي (`signingStyle = automatic`) بحساب Xcode المسجّل في Xcode ← Settings ← Accounts.
+  - شهادة التوزيع يديرها حساب أبل سحابيًا، فلا ملف شهادة على الماك ولا في المستودع.
+  - ملفات App Store (للتطبيق `com.alkhammashtalal.imuslim` والودجت `com.alkhammashtalal.imuslim.widgets`) يديرها Xcode.
+- **مفتاح API بدور Developer أو App Manager لا يملك التوقيع السحابي للتوزيع.**
+  - رُفض به البناءان 31 و32: «Cloud signing permission error» و«403 … cloud-managed distribution certificates».
+  - فلا يُستعمل للتوقيع.
+- **طريق بلا حساب Xcode (عند قرار طلال):**
+  - شهادة «Apple Distribution» في Keychain؛
+  - وملفّا App Store يدويان؛
+  - وتصدير بـ `signingStyle = manual`.
+  - وفي CI تُحمَّل الشهادة إلى Keychain مؤقت يُحذف بعد التشغيل.
+
+## 4. الرفع
+
+(يكتبه المنسّق.)
+
+## 5. بعد الرفع
+
+- في App Store Connect ← TestFlight: يظهر البناء بعد المعالجة، للمختبرين الداخليين وحدهم.
+- **لا** «Submit for Review»، **ولا** مجموعة مختبرين خارجيين، **ولا** تغيير في بيانات المتجر، بلا أمر طلال المكتوب.
+- يُكتب في `relay/w1/0072-review-queue/decisions-1.3.md`:
+  - رقم البناء؛
+  - ووقت الرفع؛
+  - وحالة المعالجة؛
+  - و`DTSDKName`.
