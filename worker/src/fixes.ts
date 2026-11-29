@@ -28,9 +28,12 @@
 //               table (src/retrieve.ts), so «كيف يصلي المريض؟» offers «صل قائما، فإن لم تستطع فقاعدا…» (eval s155-02).
 //   followup:   add-on 0072-add157 §4.3: a question asked in the same conversation, with the question before it and the
 //               ids its card showed (`prev`), read in its light (src/followup.ts). Without `prev`, nothing differs.
+//   clarify:    add-on 0072-add262 §1: an abstain stays as it is, and may carry stored questions and near texts the model
+//               chose by label (src/clarify.ts); with «followup», a question after an abstain (a `prev` with no ids) is
+//               searched with the one before it. Never cached; not part of the key.
 import type { Env } from './index'
 
-export const FIXES = ['level', 'phrase', 'understand', 'grade-tr', 'grade-near', 'evidence', 'hadith-answer', 'fatwa-ref', 'same-matter', 'all-evidence', 'followup', 'hadith-lex'] as const
+export const FIXES = ['level', 'phrase', 'understand', 'grade-tr', 'grade-near', 'evidence', 'hadith-answer', 'fatwa-ref', 'same-matter', 'all-evidence', 'followup', 'hadith-lex', 'clarify'] as const
 export type Fix = (typeof FIXES)[number]
 export type Fixes = ReadonlySet<Fix>
 
@@ -45,6 +48,6 @@ export function fixesOf(env: Env, override?: unknown): Fixes {
 /** The fixes that change only what is never cached (a referral, a disputed matter: rule 8), or nothing without a key of
  *  their own (followup: the earlier question is part of the key itself, src/ask.ts): not part of the key, so turning one
  *  on does not set every cached answer aside (add-on 0072-add69 §2: fatwa-ref on next without emptying «اسأل»'s cache). */
-const REFERRAL_ONLY: readonly Fix[] = ['fatwa-ref', 'all-evidence', 'followup']
+const REFERRAL_ONLY: readonly Fix[] = ['fatwa-ref', 'all-evidence', 'followup', 'clarify']
 /** Part of the answers' cache key, so an answer made with a fix is never served without it, nor the other way round. */
 export const fixesKey = (f: Fixes) => [...f].filter((x) => !REFERRAL_ONLY.includes(x)).sort().join(',')

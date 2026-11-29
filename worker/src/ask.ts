@@ -2,6 +2,7 @@
 // Religious text in a reply always comes from D1 by id. Neither the question nor the IP is stored or logged.
 import type {
   AbstainResponse,
+  Clarify,
   FatwaQuote,
   ExplainMode,
   AnswerResponse,
@@ -52,6 +53,7 @@ import { d1Lookup, guardReferralFatwa, guardSentences, logGuard, type GuardNote 
 import { hadithRetrievalOn, retrieve, searchBase, type RetrieveResult, type SearchBase } from './retrieve'
 import { callFailed, NeedModel, QUEUE_NAME, queueOn, type JobInput } from './queue'
 import { verify } from './verify'
+import { clarifyCandidates, clarifyChosen, clarifyMessages } from './clarify'
 
 export const ALIFTA_URL = 'https://www.alifta.gov.sa'
 // Every language of the registry (shared/langs.ts): the ten, and the later ones whose few texts the Worker sends are in
@@ -363,6 +365,49 @@ async function gateCReply(
   return { res, note: { reason: 'gate', ...(fnote ? { fatwas: fnote } : {}) } }
 }
 
+/** What the evaluation runner reads of the fix «clarify»: the route the abstain came by, how many of each were offered,
+ *  the labels' result, the call's tokens, and why none was asked for or none came back. */
+type ClarifyNote = { route: 'threshold' | 'answerable' | 'card'; offered: { questions: number; aspects: number }; chosen: { choices: string[]; near: string[] }; usage?: { in: number; out: number }; error?: string }
+
+/** Fix «clarify» (add-on 0072-add262 §1; src/clarify.ts): the abstain as it is, then, from what its own search found,
+ *  stored questions and near texts chosen by one small call by label (after the new-call limits). The choices' text is
+ *  the stored text itself; the near texts are quotes built from D1 like every quote, `verified`. No candidate, refused,
+ *  the call failed, or none chosen: the abstain as before. Never cached (an abstain is not, rule 8). `searchQ`: the
+ *  question as searched (with the one before it for a follow-up); `asked`: this question alone, the `prev` a choice
+ *  comes back with (one step only). */
+async function withClarify(
+  env: Env,
+  deps: AskDeps,
+  refuse: () => Promise<NewCallRefusal | null>,
+  searchQ: string,
+  asked: string,
+  lang: Lang,
+  ml: string,
+  r: RetrieveResult,
+  route: ClarifyNote['route'],
+): Promise<{ res: AbstainResponse; note: ClarifyNote }> {
+  const base = abstain(lang)
+  const note: ClarifyNote = { route, offered: { questions: 0, aspects: 0 }, chosen: { choices: [], near: [] } }
+  const c = await clarifyCandidates(env, searchQ, lang, r)
+  note.offered = { questions: c.questions.length, aspects: c.aspects.length }
+  if (c.fatwaError) note.error = `fatwa_search: ${c.fatwaError}`
+  if (!c.questions.length && !c.aspects.length) return { res: base, note }
+  if (await refuse()) return { res: base, note: { ...note, error: 'limits' } }
+  const res = await deps.callLlm(env, clarifyMessages(searchQ, c), [...c.questions.map((x) => x.id), ...c.aspects.map((x) => x.id)], lang, llmConfig.maxTokensClarify, defaultSettings())
+  note.usage = res.usage
+  if (res.raw === null) return { res: base, note: { ...note, error: res.error ?? 'llm_failed' } }
+  const chosen = clarifyChosen(res.raw, c)
+  const rows = await loadRows(env, chosen.near)
+  const near = await Promise.all(chosen.near.filter((i) => rows.has(i)).map((i) => quoteOf(rows.get(i)!)))
+  const meanings = await meaningsOf(env, near.filter((x) => x.kind === 'ayah').map((x) => x.id), ml)
+  for (const x of near) if (meanings.has(x.id)) x.meaning = meanings.get(x.id)
+  const shown = near.filter((x) => x.verified)
+  note.chosen = { choices: chosen.choices.map((x) => x.id), near: shown.map((x) => x.id) }
+  if (!chosen.choices.length && !shown.length) return { res: base, note }
+  const clarify: Clarify = { choices: chosen.choices, ...(shown.length ? { near: shown } : {}), prev: { q: asked, ids: [] } }
+  return { res: { ...base, clarify }, note }
+}
+
 async function disputedReferral(env: Env, lang: Lang, ids: string[], ml: string = lang): Promise<ReferralResponse> {
   const rows = await loadRows(env, ids)
   const quotes = await Promise.all(ids.filter((i) => rows.has(i)).map((i) => quoteOf(rows.get(i)!)))
@@ -526,7 +571,9 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
   // Fix «followup» (add-on 0072-add157 §4.3; src/followup.ts): the earlier question and its texts, for a question that
   // leans on it; a new question in the same conversation is read alone, with its own cache key as before.
   const prev: Prev | null = fixes.has('followup') ? prevOf(body?.prev) : null
-  const follow = prev && isFollowUp(q) ? prev : null
+  // Fix «clarify» (add-on 0072-add262 §1): a question after an abstain (a `prev` with no ids: an abstain shows no text,
+  // and a choice tapped on it comes back so) is searched with the one before it, through every step below.
+  const follow = prev && (isFollowUp(q) || (fixes.has('clarify') && !prev.ids.length)) ? prev : null
   const searchQ = searchTextOf(q, follow, !!follow)
   const v2 = typeof body?.v === 'number' && body.v >= 2
 
@@ -674,7 +721,13 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
   // A follow-up keeps the texts its earlier card showed among those offered (fix «followup»): «وما الدليل؟» is answered
   // from them even when the search on the two questions finds nothing above the threshold.
   const prevIds = follow?.ids ?? []
-  if ((r.abstain || r.passages.length === 0) && !hadithAlone && !prevIds.length) return json(isEval && understood ? ({ ...abstain(lang), eval: { understood } } as unknown as AskResponse) : abstain(lang))
+  if ((r.abstain || r.passages.length === 0) && !hadithAlone && !prevIds.length) {
+    if (fixes.has('clarify')) {
+      const cl = await withClarify(env, deps, refuse, searchQ, q, lang, ml, r, 'threshold')
+      return json(isEval ? ({ ...cl.res, eval: { verdict: 'abstain', reason: 'threshold', clarify: cl.note, ...(understood ? { understood } : {}) } } as unknown as AskResponse) : cl.res)
+    }
+    return json(isEval && understood ? ({ ...abstain(lang), eval: { understood } } as unknown as AskResponse) : abstain(lang))
+  }
   const found = r.abstain ? [] : r.passages.map((p) => p.id)
   const considered = [...found, ...prevIds.filter((i) => !i.startsWith('hadith:') && !found.includes(i))]
 
@@ -768,6 +821,10 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
         return out(c, { verdict: 'answer', reason: 'hadith_block' })
       }
     }
+    if (fixes.has('clarify')) {
+      const cl = await withClarify(env, deps, refuse, searchQ, q, lang, ml, r, 'answerable')
+      return out(cl.res, { verdict: 'abstain', reason: v.reason, clarify: cl.note })
+    }
     return out(abstain(lang), { verdict: 'abstain', reason: v.reason })
   }
   if (v.kind === 'referral') {
@@ -822,7 +879,13 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
   // The fatwa guard before the cache too, so what is kept holds no fatwa number that is not ours (card guards again).
   const plan = await guardPlan(env, unguarded)
   const c = await card(env, plan, lang, false, undefined, ml, true)
-  if (!c) return out(abstain(lang), { verdict: 'abstain', reason: 'card_failed' })
+  if (!c) {
+    if (fixes.has('clarify')) {
+      const cl = await withClarify(env, deps, refuse, searchQ, q, lang, ml, r, 'card')
+      return out(cl.res, { verdict: 'abstain', reason: 'card_failed', clarify: cl.note })
+    }
+    return out(abstain(lang), { verdict: 'abstain', reason: 'card_failed' })
+  }
   if (settings) return out(c, { verdict: 'answer' })
   // Mock-mode rows are marked "<lang>~mock" (as in explain_cache) so they can be cleared when the model goes live.
   await env.DB.prepare('INSERT OR REPLACE INTO cache (key, lang, level, answer) VALUES (?, ?, ?, ?)')
