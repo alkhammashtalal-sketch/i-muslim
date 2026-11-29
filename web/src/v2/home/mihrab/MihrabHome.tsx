@@ -315,10 +315,10 @@ function StatusVeil({ base }: { base: 'paper' | 'sky' }) {
 }
 
 /** The Name's niche (§2.7): the lobed arch with night inside and the shamsa, round the Name card as «يومك» draws it. */
-function Niche({ children }: { children: ReactNode }) {
+function Niche({ children, first = false }: { children: ReactNode; first?: boolean }) {
   const id = 'mh-niche'
   return (
-    <Framed className="mh-niche" testId="mihrab-name">
+    <Framed className={`mh-niche${first ? ' is-first' : ''}`} testId="mihrab-name">
       <svg className="mh-niche-svg" viewBox="0 0 390 401" preserveAspectRatio="none" aria-hidden="true" focusable="false">
         <defs>
           <LapisPattern id={`${id}l`} w={390} h={380} />
@@ -397,7 +397,7 @@ function useYourDaySkin(lang: string, def: LookDef): YourDaySkin | null {
           ) : (
             card
           )
-        if (id === 'name') return name === 'name-niche' ? <Niche>{card}</Niche> : card
+        if (id === 'name') return name === 'name-niche' || name === 'name-niche-first' ? <Niche first={name === 'name-niche-first'}>{card}</Niche> : card
         if (cards !== 'cards-surah') return card
         return (
           <Framed className="mh-sec mh-card" cardSkin={id} testId={`mihrab-card-${id}`}>

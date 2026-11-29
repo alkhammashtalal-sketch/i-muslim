@@ -88,6 +88,9 @@ export const SKINS: readonly SkinDef[] = [
   skin('tiles', 'tiles-squircle', 'sky', 'arc'),
   skin('tiles', 'legacy-yourday', 'both', 'main', { legacy: true }),
   skin('name', 'name-niche', 'paper', 'mihrab'),
+  // add-on 0072-add263 §2: «محراب الاسم» as build 33 drew it (the card over the niche, the arch above it and the niche's
+  // foot under it), kept as a choice (no design is thrown away); 'name-niche' now holds the card inside the niche
+  skin('name', 'name-niche-first', 'paper', 'mihrab'),
   skin('name', 'name-panel', 'paper', 'codex'),
   skin('name', 'name-lapis', 'sky', 'glass'),
   skin('name', 'name-arch', 'paper', 'codex2'),

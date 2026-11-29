@@ -7,6 +7,7 @@
 // Opus translations, Sonnet review pending (stage E2). The names are the board's own (Builder, go.md 15:33).
 import type { Lang } from '../../../../../shared/api'
 import { withPacks } from '../../../i18n/pack-core'
+import { SKY_TEXT } from '../sky/strings'
 
 export type BuilderText = {
   title: string
@@ -901,6 +902,13 @@ export const BUILDER_TEXT_TABLE_ID = 'web/src/v2/home/builder/strings.ts#BUILDER
 /** Through `withPacks` (add-on 0072-add256): the eight here, the later languages in their packs. */
 const BUILDER_TEXT = withPacks<BuilderText>(BUILDER_TEXT_TABLE_ID, { ar: AR, en: EN, ur: B_UR, id: B_ID, ms: B_MS, tr: B_TR, fr: B_FR, es: B_ES, bn: B_BN, hi: B_HI })
 /** The language's lines: its own table, else the English (never the Arabic). */
-export const builderText = (lang: Lang | string): BuilderText => (BUILDER_TEXT as Record<string, BuilderText | undefined>)[lang] ?? BUILDER_TEXT.en
+const builderBase = (lang: Lang | string): BuilderText => (BUILDER_TEXT as Record<string, BuilderText | undefined>)[lang] ?? BUILDER_TEXT.en
+/** Add-on 0072-add263 §2: the first «محراب الاسم» (build 33's, kept as a choice) is named from two strings every
+ *  language already has: the niche's own name and the sky's «الأصلي» («محراب الاسم · الأصلي»), no new translation. */
+export const builderText = (lang: Lang | string): BuilderText => {
+  const b = builderBase(lang)
+  const original = (SKY_TEXT as Record<string, { names: { original: string } } | undefined>)[lang]?.names.original ?? SKY_TEXT.en.names.original
+  return { ...b, names: { ...b.names, 'name-niche-first': `${b.names['name-niche']} · ${original}` } }
+}
 export const BUILDER_KEYS = Object.keys(AR) as (keyof BuilderText)[]
 export const fillB = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''))

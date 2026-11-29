@@ -900,9 +900,17 @@
   margin-top: 14px;
 }
 
-/* ---- the Name in its lobed niche, night inside */
+/* ---- the Name in its lobed niche, night inside. Add-on 0072-add263 §2: the card sits wholly inside the niche's night,
+ * 10 px of it showing on each side as under the card (the niche's lapis runs 7.44 % in from its box on each side,
+ * geometry.gen.json nicheCusped), so the arch reads as the card's mihrab, not as a card behind it; the niche keeps
+ * 24 px from the page's sides, inside the margin rules. Build 33's niche (the card over it, the arch above and the
+ * niche's foot under it) stays as the choice «محراب الاسم · الأصلي» (.is-first, name-niche-first). */
 .mh-niche {
   position: relative;
+  margin: 50px 24px 0;
+  padding: 92px calc((100% - 48px) * 0.0744 + 10px) 30px;
+}
+.mh-niche.is-first {
   margin: 50px 20px 0;
   padding: 92px 22px 30px;
 }
