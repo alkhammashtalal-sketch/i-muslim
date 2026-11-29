@@ -884,6 +884,21 @@
 .mh-sec.mh-tiles > .yd-frame {
   margin: 0 8px;
 }
+/* Add-on 0072-add263 §2: a compact card's frame has no box of its own (.yd-frame: display: contents, yourday.css), so
+ * the 14 × 24 px above went nowhere and the card ran from the screen's edge to its edge, over both margin rules and
+ * flush under its band. The card takes the frame's margin itself; an opened frame (a box again) keeps it as before. */
+.mh-page .mh-card > .yd-frame:not(.yd-opened) > * {
+  margin: 14px 24px 0;
+}
+/* The same for what follows the day's cards on the paper (Home.tsx): «جديد على الإسلام», the Quran and library tiles,
+ * and «+ أضف كرتًا», inside the margin rules, with the cards' 14 px between them and what is above. Their own
+ * drawing is unchanged. */
+.mh-page.is-paper .mh-body .home-sections {
+  margin: 14px 24px 0;
+}
+.mh-page.is-paper .mh-body .yd-add {
+  margin-top: 14px;
+}
 
 /* ---- the Name in its lobed niche, night inside */
 .mh-niche {
