@@ -96,27 +96,32 @@ jobs:
                 iw: innerWidth, ih: innerHeight, cw: document.documentElement.clientWidth, ch: document.documentElement.clientHeight,
                 sw: screen.width, sh: screen.height, dpr: devicePixelRatio,
                 portrait: matchMedia('(orientation: portrait)').matches, so: (screen.orientation && screen.orientation.type) || '',
-                path: location.pathname + location.hash, sy: Math.round(scrollY) }
+                path: location.pathname + location.hash, sy: Math.round(scrollY), step: window.__duoStep || '', sheet: !!document.querySelector('dialog[open]') }
               d.remove()
               console.log('DUO-PROBE ' + JSON.stringify(r))
             }
-            setInterval(function () { m('tick') }, 3000)
+            setInterval(function () { m('tick') }, 1000)
             // CI-only driver (never in the app). «Start» on the first run's welcome (the welcome itself is in earlier
-            // runs' images). Then, each time the scene turns wide or narrow (a posture), the same screens on a fixed
-            // clock the workflow follows: home at 4 s, the reader (al-Baqarah) at 19 s, a share card (the name's page
-            // with its share image) at 34 s, the settings at 49 s, closed at 64 s. (simctl openurl asks «Open in …?».)
+            // runs' images). Then, from each change of the scene's shape (a posture), the screens in a loop, 25 s each:
+            // home, the reader (al-Baqarah), a share card (the name's page with its share image), the settings, closed.
+            // Its step is in every tick (`step`), and the workflow waits for a step before its shot (run 46200912670:
+            // a fixed clock drifted when the simulator's screenshots slowed down). (simctl openurl asks «Open in …?».)
             var btn = function (re) { return Array.prototype.find.call(document.querySelectorAll('button'), function (b) { return re.test((b.getAttribute('aria-label') || '') + ' ' + b.textContent.trim()) }) }
             var go = function (path) { history.pushState(null, '', path); window.dispatchEvent(new PopStateEvent('popstate')) }
             setTimeout(function () { var b = btn(/^\s*(Start|ابدأ)\s*$/); if (b) { b.click(); console.log('DUO-STEP start') } }, 6000)
-            var wide = innerWidth > innerHeight, timers = []
+            var wide = innerWidth > innerHeight, loop = null
+            var STEPS = [
+              ['home', function () { go('/') }],
+              ['reader', function () { go('/quran/2') }],
+              ['share', function () { go('/today/name/1/share') }],
+              ['settings', function () { go('/'); setTimeout(function () { var b = btn(/settings|الإعدادات/i); if (b) b.click() }, 800) }],
+              ['close', function () { document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); var c = document.querySelector('dialog[open] .sheet-head button, dialog[open] button[aria-label]'); if (c) c.click() }],
+            ]
             var run = function () {
-              timers.forEach(clearTimeout); timers = []
-              var at = function (ms, name, f) { timers.push(setTimeout(function () { f(); console.log('DUO-STEP ' + name + ' ' + Date.now()) }, ms)) }
-              at(4000, 'home', function () { go('/') })
-              at(19000, 'reader', function () { go('/quran/2') })
-              at(34000, 'share', function () { go('/today/name/1/share') })
-              at(49000, 'settings', function () { go('/'); setTimeout(function () { var b = btn(/settings|الإعدادات/i); if (b) b.click() }, 800) })
-              at(64000, 'close', function () { document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); var c = document.querySelector('dialog[open] .sheet-head button, dialog[open] button[aria-label]'); if (c) c.click() })
+              if (loop) clearInterval(loop)
+              var i = 0
+              var next = function () { var s = STEPS[i % STEPS.length]; i++; window.__duoStep = ''; s[1](); setTimeout(function () { window.__duoStep = s[0] }, 4000); console.log('DUO-STEP ' + s[0] + ' ' + Date.now()) }
+              setTimeout(function () { next(); loop = setInterval(next, 25000) }, 3000)
             }
             // Run 46196281317: no 'resize' reached the page on a posture change, so the shape is polled.
             setInterval(function () { var w = innerWidth > innerHeight; if (w !== wide) { wide = w; console.log('DUO-STEP posture ' + (w ? 'wide' : 'narrow') + ' ' + Date.now()); run() } }, 250)
@@ -148,7 +153,8 @@ jobs:
           sleep 45
           # The two displays (profile.plist): "primary" = the outer, 1398 x 2034 @3x; "primary-1" = the inner,
           # 2007 x 2853 @3x. A pose is set by powering one on and the other off (simctl io screenConfig power).
-          shot () { xcrun simctl io "$UDID" screenshot --display="$1" --mask=black "$D/$2.png" 2>> $D/io-errors.txt || echo "no shot $2 on $1" >> $D/io-errors.txt; }
+          # (perl's alarm: a screenshot that hangs is given up after 60 s; run 46200912670 hung on one for 20 minutes)
+          shot () { perl -e 'alarm 60; exec @ARGV' xcrun simctl io "$UDID" screenshot --display="$1" --mask=black "$D/$2.png" 2>> $D/io-errors.txt || echo "no shot $2 on $1" >> $D/io-errors.txt; }
           pose () { echo "POSE $1 $(date +%s)000" >> $D/poses.txt; }
           probe () { sleep 7; grep 'DUO-PROBE' $D/console-1.log | tail -1 | sed "s/^/$1 /" >> $D/probe.txt || true; }
           pose launch; shot primary launch-primary; probe launch
@@ -203,12 +209,26 @@ jobs:
           screens () {  # $1 the pose, $2 its display, $3 $4 the posture button
             osascript -e 'tell application "DeviceHub" to activate' >> $D/fold.txt 2>&1 || true; sleep 2
             "$RUNNER_TEMP/click" "$3" "$4" >> $D/fold.txt 2>&1 || echo "click failed at $3,$4" >> $D/fold.txt
-            # Run 46198385963: the shots drifted a step late (each probe waits 7 s); now each on its own mark from the click.
-            t0=$(date +%s); k=0
+            # The scene's shape changed? (the tick's width; once more if not, within 30 s each)
+            for try in 1 2; do
+              for i in $(seq 1 30); do
+                w=$(grep 'DUO-PROBE' $D/console-1.log | tail -1 | sed -E 's/.*"iw":([0-9]+).*/\1/')
+                { [ "$1" = open ] && [ "${w:-0}" -gt 700 ]; } || { [ "$1" != open ] && [ "${w:-999}" -lt 700 ]; } && break 2
+                sleep 1
+              done
+              echo "posture $1: the scene is still ${w}px wide, clicking again" >> $D/fold.txt
+              osascript -e 'tell application "DeviceHub" to activate' >> $D/fold.txt 2>&1 || true; sleep 2
+              "$RUNNER_TEMP/click" "$3" "$4" >> $D/fold.txt 2>&1 || true
+            done
+            # Each shot once the driver says its step is on screen (the last tick's "step"), within 90 s.
             for n in home reader share settings; do
-              target=$((t0 + 12 + 15 * k)); now=$(date +%s); [ $now -lt $target ] && sleep $((target - now))
-              pose "$1-$n"; shot "$2" "$1-$n"; grep 'DUO-PROBE' $D/console-1.log | tail -1 | sed "s/^/$1-$n /" >> $D/probe.txt || true
-              k=$((k + 1))
+              ok=0
+              for i in $(seq 1 90); do
+                grep 'DUO-PROBE' $D/console-1.log | tail -1 | grep -q "\"step\":\"$n\"" && { ok=1; break; }
+                sleep 1
+              done
+              pose "$1-$n"; shot "$2" "$1-$n"
+              grep 'DUO-PROBE' $D/console-1.log | tail -1 | sed "s/^/$1-$n (waited $i s, ok $ok) /" >> $D/probe.txt || true
             done
             sleep 12; screencapture -x "$D/mac-$1.png" 2>/dev/null || true
           }
