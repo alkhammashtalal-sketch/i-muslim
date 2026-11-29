@@ -29,8 +29,8 @@
 //   followup:   add-on 0072-add157 §4.3: a question asked in the same conversation, with the question before it and the
 //               ids its card showed (`prev`), read in its light (src/followup.ts). Without `prev`, nothing differs.
 //   clarify:    add-on 0072-add262 §1: an abstain stays as it is, and may carry stored questions and near texts the model
-//               chose by label (src/clarify.ts); with «followup», a question after an abstain (a `prev` with no ids) is
-//               searched with the one before it. Never cached; not part of the key.
+//               chose by label (src/clarify.ts); with «followup», a choice tapped on them (its `prev` marked clarify) is
+//               searched with the question before it. Never cached; not part of the key.
 import type { Env } from './index'
 
 export const FIXES = ['level', 'phrase', 'understand', 'grade-tr', 'grade-near', 'evidence', 'hadith-answer', 'fatwa-ref', 'same-matter', 'all-evidence', 'followup', 'hadith-lex', 'clarify'] as const

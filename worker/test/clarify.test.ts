@@ -121,7 +121,7 @@ describe('fix «clarify»: the abstain that helps, from stored text only', () =>
     expect(user).not.toContain('fatwa:binbaz:2001')
     // Unknown labels and ids dropped, each label once.
     const c = r.clarify!
-    expect(c.prev).toEqual({ q: 'الصلاه', ids: [] })
+    expect(c.prev).toEqual({ q: 'الصلاه', ids: [], clarify: true })
     expect(c.choices).toEqual([
       { id: 'fatwa:binbaz:2001', text: 'حكم تارك الصلاة', src: 'fatwa', lang: 'ar' },
       { id: 'hadith:3011', text: 'بني الإسلام على خمس', src: 'hadith', lang: 'ar' },
@@ -215,23 +215,26 @@ describe('fix «clarify»: the abstain that helps, from stored text only', () =>
     expect(r.clarify!.choices.map((x) => x.id)).toEqual(['fatwa:binbaz:2001'])
   })
 
-  it('`prev` (the fix «followup»\'s own): a question after an abstain is searched with it; one step only', async () => {
+  it('`prev` (the fix «followup»\'s own, marked clarify): a tapped choice is searched with it; one step only', async () => {
     const searched: string[] = []
-    const r = await ask({ q: 'حكم تارك الصلاة', prev: { q: 'الصلاه', ids: [] } }, env, deps({ questions: ['Q1'] }, [], BELOW, searched))
+    const r = await ask({ q: 'حكم تارك الصلاة', prev: { q: 'الصلاه', ids: [], clarify: true } }, env, deps({ questions: ['Q1'] }, [], BELOW, searched))
     expect(searched).toEqual(['الصلاه\nحكم تارك الصلاة'])
     // The abstain of the follow-up offers the follow-up alone as `prev`.
-    expect(r.clarify!.prev).toEqual({ q: 'حكم تارك الصلاة', ids: [] })
+    expect(r.clarify!.prev).toEqual({ q: 'حكم تارك الصلاة', ids: [], clarify: true })
     searched.length = 0
-    // After a card with texts, «followup»'s own rule as before: a new question is read alone; and a `prev` too long or
-    // not of its shape is none.
-    await ask({ q: 'حكم تارك الصلاة', prev: { q: 'الصلاه', ids: ['quran:2:43'] } }, env, deps({ questions: [] }, [], BELOW, searched))
-    await ask({ q: 'حكم تارك الصلاة', prev: { q: 'x'.repeat(501), ids: [] } }, env, deps({ questions: [] }, [], BELOW, searched))
+    // Without the mark, «followup»'s own rule as before: the apps send `prev` with no ids after any reply that showed no
+    // text (a referral of a personal case too), and a new question is read alone; a `prev` too long or not of its shape
+    // is none.
+    await ask({ q: 'حكم تارك الصلاة', prev: { q: 'توفي أبي وترك بيتًا، كم نصيبي؟', ids: [] } }, env, deps({ questions: [] }, [], BELOW, searched))
+    await ask({ q: 'حكم تارك الصلاة', prev: { q: 'الصلاه', ids: ['quran:2:43'], clarify: true } }, { ...env, ASK_FIXES: 'level,followup' } as Env, deps({ questions: [] }, [], BELOW, searched))
+    await ask({ q: 'حكم تارك الصلاة', prev: { q: 'x'.repeat(501), ids: [], clarify: true } }, env, deps({ questions: [] }, [], BELOW, searched))
     await ask({ q: 'حكم تارك الصلاة', prev: 'الصلاه' }, env, deps({ questions: [] }, [], BELOW, searched))
-    expect(searched).toEqual(['حكم تارك الصلاة', 'حكم تارك الصلاة', 'حكم تارك الصلاة'])
-    // Without «clarify», «followup» as before: the same question after an abstain is read alone.
-    searched.length = 0
-    await ask({ q: 'حكم تارك الصلاة', prev: { q: 'الصلاه', ids: [] } }, { ...env, ASK_FIXES: 'level,followup' } as Env, deps({ questions: [] }, [], BELOW, searched))
-    expect(searched).toEqual(['حكم تارك الصلاة'])
+    expect(searched).toEqual(['حكم تارك الصلاة', 'حكم تارك الصلاة', 'حكم تارك الصلاة', 'حكم تارك الصلاة'])
+  })
+
+  it('a personal case\'s referral, then a new question: not read with the case, so not referred for it', async () => {
+    const r = await ask({ q: 'ما حكم إقامة الصلاة؟', prev: { q: 'توفي أبي وترك بيتًا، كم نصيبي؟', ids: [] } }, env, deps({ level: 'A', answerable: true, disputed: false, answer_lang: 'ar', used_passages: ['quran:2:43'] }, [], ANSWERS))
+    expect(r.type).toBe('answer')
   })
 
   it('the evaluation runner reads the route, the offer and the tokens', async () => {

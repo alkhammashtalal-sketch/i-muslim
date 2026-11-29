@@ -7,7 +7,7 @@ export type { Lang }
 /** prev: the question before this one in the same conversation and the ids of the texts its card showed (add-on
  *  0072-add157 §4.3, worker/src/followup.ts). v: the ask protocol the app knows (2: a disputed matter as an answer card
  *  with its fatwas, add-on 0072-add157 §4.1). */
-export type AskRequest = { q: string; lang: Lang; simple?: boolean; ml?: string; canWait?: boolean; prev?: { q: string; ids: Cite[] }; v?: number }
+export type AskRequest = { q: string; lang: Lang; simple?: boolean; ml?: string; canWait?: boolean; prev?: { q: string; ids: Cite[]; clarify?: true }; v?: number }
 export type Cite = string // passage id, e.g. "quran:2:255"
 export type Sentence = { text: string; cites: Cite[] }
 export type Quote = {
@@ -86,13 +86,13 @@ export type FatwaQuote = {
 /** clarify (add-on 0072-add262 §1, fix «clarify», off by default): the abstain as it is, with what may bring the reader
  *  closer, all stored text: `choices` questions and titles read from D1 or the app's fixed suggestions letter for letter
  *  (the model only chose their ids), `near` the nearest ayat and hadiths verbatim from D1 with `verified`, and `prev`
- *  the AskRequest.prev to send with a choice (the fix «followup»'s own, with no ids: an abstain showed none). Apps that
+ *  the AskRequest.prev to send with a choice (the fix «followup»'s own, no ids, marked clarify). Apps that
  *  do not know the field ignore it. */
 export type AbstainResponse = { type: 'abstain'; message: string; link: string; clarify?: Clarify }
 /** src: where the text is stored. fatwa: a general fatwa's own title (fatwas.title); hadith: HadeethEnc's own title of
  *  the hadith in the reader's language (hadiths.title); suggestion: the app's suggested questions. */
 export type ClarifyChoice = { id: string; text: string; src: 'fatwa' | 'hadith' | 'suggestion'; lang: string }
-export type Clarify = { choices: ClarifyChoice[]; near?: Quote[]; prev: { q: string; ids: Cite[] } }
+export type Clarify = { choices: ClarifyChoice[]; near?: Quote[]; prev: { q: string; ids: Cite[]; clarify: true } }
 /** «هل حديث كذا صحيح؟» (reply 0048, Talal 14 October 09:25): the hadith the question quotes, found in HadeethEnc,
  *  with its grade as written there, its takhrij and its link; no judgement of ours and no model. `message` is the
  *  fixed line «درجته في موسوعة الأحاديث النبوية: …» in the interface language. A quote not found → a referral. */

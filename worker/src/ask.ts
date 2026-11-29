@@ -404,7 +404,7 @@ async function withClarify(
   const shown = near.filter((x) => x.verified)
   note.chosen = { choices: chosen.choices.map((x) => x.id), near: shown.map((x) => x.id) }
   if (!chosen.choices.length && !shown.length) return { res: base, note }
-  const clarify: Clarify = { choices: chosen.choices, ...(shown.length ? { near: shown } : {}), prev: { q: asked, ids: [] } }
+  const clarify: Clarify = { choices: chosen.choices, ...(shown.length ? { near: shown } : {}), prev: { q: asked, ids: [], clarify: true } }
   return { res: { ...base, clarify }, note }
 }
 
@@ -571,9 +571,10 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
   // Fix «followup» (add-on 0072-add157 §4.3; src/followup.ts): the earlier question and its texts, for a question that
   // leans on it; a new question in the same conversation is read alone, with its own cache key as before.
   const prev: Prev | null = fixes.has('followup') ? prevOf(body?.prev) : null
-  // Fix «clarify» (add-on 0072-add262 §1): a question after an abstain (a `prev` with no ids: an abstain shows no text,
-  // and a choice tapped on it comes back so) is searched with the one before it, through every step below.
-  const follow = prev && (isFollowUp(q) || (fixes.has('clarify') && !prev.ids.length)) ? prev : null
+  // Fix «clarify» (add-on 0072-add262 §1): a choice tapped on an abstain's suggestions comes back with the abstain's own
+  // `prev` (marked clarify), and is searched with the question before it, through every step below. Only that mark: the
+  // apps send a `prev` with no ids after any reply that showed no text (a referral too), read as before.
+  const follow = prev && (isFollowUp(q) || (fixes.has('clarify') && prev.clarify === true)) ? prev : null
   const searchQ = searchTextOf(q, follow, !!follow)
   const v2 = typeof body?.v === 'number' && body.v >= 2
 

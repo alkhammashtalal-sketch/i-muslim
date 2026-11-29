@@ -9,8 +9,8 @@
 // One small model call may only CHOOSE among them by label (Q1…, A1…); a label it was not shown is dropped, and it
 // writes nothing that is shown. No candidate, the new-call limits refused, the call failed or none chosen: the abstain
 // as before. Never cached (an abstain is not). Off unless named (src/fixes.ts). A choice tapped comes back with the fix
-// «followup»'s own `prev` (src/followup.ts), with no ids: with «clarify» on, a question after an abstain is searched
-// with the one before it (src/ask.ts).
+// «followup»'s own `prev` (src/followup.ts), with no ids and marked clarify: with «clarify» on, it is searched with the
+// question before it (src/ask.ts).
 import type { ClarifyChoice, Lang } from '../../shared/api'
 import { SUGGESTIONS } from '../../web/src/config/suggestions'
 import { findFatwas } from './fatwa'
