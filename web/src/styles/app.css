@@ -127,7 +127,7 @@ a {
  * insets are the screen's edges': the column keeps them only where it reaches them (its gap beside it, --bleed-l and
  * --bleed-r, smaller than the inset), so it stays whole and centred, and the bands that run out to the edges (app.css,
  * mihrab.css) go on under the status bar. Nowhere else is data-wide-scene set: no other iPhone, no iPad, no Android. */
-:root[data-wide-scene][data-bleed] .column {
+:root[data-bleed][data-wide-scene] .column {
   padding-left: max(var(--folio), calc(env(safe-area-inset-left) + var(--folio) - var(--bleed-l, 0px)));
   padding-right: max(var(--folio), calc(env(safe-area-inset-right) + var(--folio) - var(--bleed-r, 0px)));
 }

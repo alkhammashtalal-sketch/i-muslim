@@ -26,7 +26,7 @@ describe('wideIPhoneScene (add-on 0072-add260 §2.3)', () => {
     const css = fs.readFileSync(path.resolve(import.meta.dirname, '../../web/src/styles/app.css'), 'utf8')
     const rules = [...css.matchAll(/([^{}]*data-wide-scene[^{}]*)\{([^}]*)\}/g)]
     expect(rules.length).toBe(1)
-    expect(rules[0][1].replace(/\/\*[\s\S]*?\*\//g, '').trim()).toBe(':root[data-wide-scene][data-bleed] .column')
+    expect(rules[0][1].replace(/\/\*[\s\S]*?\*\//g, '').trim()).toBe(':root[data-bleed][data-wide-scene] .column')
     expect(rules[0][2].match(/^\s*([a-z-]+):/gm)?.map((x) => x.trim())).toEqual(['padding-left:', 'padding-right:'])
   })
 })
