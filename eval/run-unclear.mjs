@@ -11,6 +11,9 @@
 // these requests only (honoured only while ADMIN_ENABLED=true on the Worker, with the token); --clarify adds «clarify».
 // Every request carries `llm: {}`: it neither reads nor writes the answers' cache. Six requests a minute by default
 // (--per-minute): Workers AI's limits are the account's.
+// Each question is answered in the reply (its model calls take their places in the queue's window, src/llm.ts); --wait
+// sends canWait, so it waits its turn in the queue as the app does. --cache drops `llm: {}`, so an answer may come from
+// the answers' cache (the regression sets: «clarify» changes only an abstain, never cached, which runs its whole path).
 // Never the live link, and never next while FREEZE_NEXT exists or its admin routes are closed (next's ADMIN_ENABLED is
 // "false": it gives no route and counts the daily limit; measure on an env with the same code, v11).
 //
@@ -132,7 +135,7 @@ const before = usage()
 const rows = []
 for (const it of items) {
   const t0 = performance.now()
-  const body = await settled(await post('/api/ask', { q: it.q, lang: it.lang, ...(args.wait ? { canWait: true } : {}), hadith: true, llm: {}, fixes }))
+  const body = await settled(await post('/api/ask', { q: it.q, lang: it.lang, ...(args.wait ? { canWait: true } : {}), hadith: true, ...(args.cache ? {} : { llm: {} }), fixes }))
   const ms = Math.round(performance.now() - t0)
   const choices = body.clarify?.choices ?? []
   const near = body.clarify?.near ?? []
