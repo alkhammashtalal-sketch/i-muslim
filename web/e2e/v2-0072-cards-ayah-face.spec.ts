@@ -134,6 +134,10 @@ const MARK_STYLES = (process.env.CARDS_MARKS_STYLES ? process.env.CARDS_MARKS_ST
 const MARK_SHAPES = (process.env.CARDS_MARKS_SHAPES ?? 'post,story,square').split(',')
 /** For a quick look after a change to how a short ayah grows: the ayat of at most this many letters only (unset: all). */
 const MARK_MAX_LEN = Number(process.env.CARDS_MARKS_MAX_LEN ?? Infinity)
+// The ayat laid out in one page.evaluate (the «as drawn» parts): 640 by default; fewer where the browser's memory is
+// smaller (a private repository's Linux runner has 8 GB, and «mamluk square» took Chrome's page to 5.8 GB on 640: run
+// 46283231674). The same ayat, the same checks, in more and smaller passes.
+const MARK_CHUNK = Number(process.env.CARDS_MARKS_CHUNK ?? 640)
 
 async function marksDrawn(arg: { ayat: Ayah[]; style: string; shape: string; sample: string }) {
   const load = new Function('u', 'return import(u)') as (u: string) => Promise<Record<string, any>>
@@ -280,12 +284,12 @@ for (const style of MARK_STYLES)
       let maxOut = -1e9
       const bad: string[] = []
       const left: string[] = []
-      for (let i = 0; i < ayat.length; i += 640) {
+      for (let i = 0; i < ayat.length; i += MARK_CHUNK) {
         // the development server reloads its pages when a file it serves changes: the part again on a fresh page
         let r: Awaited<ReturnType<typeof marksDrawn>> | null = null
         for (let t = 0; !r; t++)
           try {
-            r = await page.evaluate(marksDrawn, { ayat: ayat.slice(i, i + 640), style, shape, sample: KURSI.slice(0, 60) })
+            r = await page.evaluate(marksDrawn, { ayat: ayat.slice(i, i + MARK_CHUNK), style, shape, sample: KURSI.slice(0, 60) })
           } catch (e) {
             if (t >= 2 || !/context was destroyed|navigation/.test(String(e))) throw e
             await page.goto('/?lang=ar&theme=light')
