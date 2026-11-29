@@ -132,7 +132,7 @@ const before = usage()
 const rows = []
 for (const it of items) {
   const t0 = performance.now()
-  const body = await settled(await post('/api/ask', { q: it.q, lang: it.lang, canWait: true, hadith: true, llm: {}, fixes }))
+  const body = await settled(await post('/api/ask', { q: it.q, lang: it.lang, ...(args.wait ? { canWait: true } : {}), hadith: true, llm: {}, fixes }))
   const ms = Math.round(performance.now() - t0)
   const choices = body.clarify?.choices ?? []
   const near = body.clarify?.near ?? []
