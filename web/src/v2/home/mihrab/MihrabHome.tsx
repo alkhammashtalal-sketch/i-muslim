@@ -283,6 +283,37 @@ export function Framed({ className, testId, cardSkin, children }: { className: s
   )
 }
 
+/** Add-on 0072-add263 §2 (Talal on build 33: «كأن التصاميم راكبة فوق بعض»): under this look the page runs from the
+ *  screen's top (the hero's own header in place of the app's bar), so the page's text passed under the status bar's
+ *  clock and signal with nothing behind them once it moved. A veil the height of the status bar's safe area covers that
+ *  strip as soon as the page has moved: in the hero's lapis while the hero still fills the strip, then in the page's
+ *  own ground (the paper, or the lapis on the sky bases) with a soft edge. At rest at the top nothing is drawn (the
+ *  first screen as locked). Fixed, never touched (pointer-events: none), not read by screen readers. */
+function StatusVeil({ base }: { base: 'paper' | 'sky' }) {
+  const ref = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const el = ref.current
+    const sc = el?.closest('main') ?? null
+    if (!el || !sc) return
+    const push = () => {
+      const top = el.getBoundingClientRect().height
+      // the hero mounts with its look's chunk: looked up each time
+      const h = el.parentElement?.querySelector('[data-testid=mihrab-hero-box]')?.getBoundingClientRect()
+      el.classList.toggle('is-on', top > 0 && sc.scrollTop > 0.5)
+      // while the hero still fills the strip, the veil takes the hero's lapis; once it has gone up, the page's ground
+      el.classList.toggle('is-hero', !!h && h.bottom > top + 0.5)
+    }
+    push()
+    sc.addEventListener('scroll', push, { passive: true })
+    window.addEventListener('resize', push)
+    return () => {
+      sc.removeEventListener('scroll', push)
+      window.removeEventListener('resize', push)
+    }
+  }, [])
+  return <div ref={ref} className={`mh-sbveil is-${base}`} data-cover="" data-decor="" aria-hidden="true" />
+}
+
 /** The Name's niche (§2.7): the lobed arch with night inside and the shamsa, round the Name card as «يومك» draws it. */
 function Niche({ children }: { children: ReactNode }) {
   const id = 'mh-niche'
@@ -616,6 +647,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   return (
     <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : S.base.startsWith('sky-page') ? ' is-skyall2' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" style={{ ['--s' as string]: s430, ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}) } as CSSProperties}>
       {home && basePart?.kind === 'base' && <basePart.C sky={sky} />}
+      {home && !preview && <StatusVeil base={S.base === 'paper' ? 'paper' : 'sky'} />}
       {home && (
         <>
           <Sec k="hero">

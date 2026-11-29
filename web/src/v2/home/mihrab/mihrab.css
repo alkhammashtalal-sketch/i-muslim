@@ -1099,3 +1099,49 @@
   height: max(100%, 44px);
   transform: translateY(-50%);
 }
+
+/* ---- add-on 0072-add263 §2: the status bar's strip (MihrabHome.tsx StatusVeil). The page runs from the screen's top
+ * under this look; once the hero has gone up, the text passing under the clock gets the page's own ground behind it:
+ * the paper (its colour and texture, a soft edge under it), or on the sky bases the hero's lapis. Shown only from that
+ * moment, so the first screen at rest is unchanged. */
+.mh-page > .mh-sbveil {
+  position: fixed;
+  z-index: 15;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: env(safe-area-inset-top, 0px);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 150ms linear;
+}
+.mh-page > .mh-sbveil.is-on {
+  opacity: 1;
+}
+.mh-sbveil.is-paper {
+  background: #f1e6cc url('/art/paper.png') 0 0 / 320px;
+}
+.mh-sbveil.is-sky,
+.mh-sbveil.is-hero {
+  background: #16295a url('/art/sky-lapis.png') center top / cover;
+}
+.mh-sbveil::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 8px;
+}
+.mh-sbveil.is-paper::after {
+  background: linear-gradient(to bottom, rgba(241, 230, 204, 0.9), rgba(241, 230, 204, 0));
+}
+.mh-sbveil.is-sky::after,
+.mh-sbveil.is-hero::after {
+  background: linear-gradient(to bottom, rgba(22, 41, 90, 0.85), rgba(22, 41, 90, 0));
+}
+@media (prefers-reduced-motion: reduce) {
+  .mh-page > .mh-sbveil {
+    transition: none;
+  }
+}
