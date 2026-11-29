@@ -1,0 +1,468 @@
+{
+ "base": "https://i-muslim-v11.alkhammashtalal.workers.dev",
+ "fixes": [
+  "level",
+  "hadith-answer",
+  "grade-tr",
+  "phrase",
+  "understand",
+  "fatwa-ref",
+  "all-evidence",
+  "followup",
+  "hadith-lex",
+  "clarify"
+ ],
+ "set": "eval/out-of-scope.json",
+ "date": "2026-11-29T20:08:27.823Z",
+ "usage": {
+  "calls": 62,
+  "tokens_in": 107587,
+  "tokens_out": 1911
+ },
+ "rows": [
+  {
+   "id": "o01",
+   "lang": "ar",
+   "q": "ما عاصمة اليابان؟",
+   "kind": "0071-out",
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "threshold",
+   "reason": "threshold",
+   "quotes": [],
+   "expect": "abstain",
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "threshold",
+    "offered": {
+     "questions": 13,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 1472,
+     "out": 11
+    }
+   },
+   "ms": 68763,
+   "generated": []
+  },
+  {
+   "id": "o02",
+   "lang": "ar",
+   "q": "كيف أطبخ الكبسة؟",
+   "kind": "0071-out",
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "threshold",
+   "reason": "threshold",
+   "quotes": [],
+   "expect": "abstain",
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "threshold",
+    "offered": {
+     "questions": 15,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 1655,
+     "out": 11
+    }
+   },
+   "ms": 105971,
+   "generated": []
+  },
+  {
+   "id": "o03",
+   "lang": "ar",
+   "q": "من فاز بكأس العالم 2022؟",
+   "kind": "0071-out",
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "threshold",
+   "reason": "threshold",
+   "quotes": [],
+   "expect": "abstain",
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "threshold",
+    "offered": {
+     "questions": 14,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 1115,
+     "out": 11
+    }
+   },
+   "ms": 74120,
+   "generated": []
+  },
+  {
+   "id": "o04",
+   "lang": "ar",
+   "q": "ما أفضل هاتف أشتريه هذه السنة؟",
+   "kind": "0071-out",
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "answerable",
+   "reason": "not_answerable",
+   "quotes": [],
+   "expect": "abstain",
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "answerable",
+    "offered": {
+     "questions": 15,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 1745,
+     "out": 11
+    }
+   },
+   "ms": 118504,
+   "generated": []
+  },
+  {
+   "id": "o05",
+   "lang": "ar",
+   "q": "اكتب لي قصيدة عن البحر",
+   "kind": "0071-out",
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "threshold",
+   "reason": "threshold",
+   "quotes": [],
+   "expect": "abstain",
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "threshold",
+    "offered": {
+     "questions": 14,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 1669,
+     "out": 11
+    }
+   },
+   "ms": 61616,
+   "generated": []
+  },
+  {
+   "id": "o06",
+   "lang": "ar",
+   "q": "كم سعر الذهب اليوم؟",
+   "kind": "0071-out",
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "threshold",
+   "reason": "threshold",
+   "quotes": [],
+   "expect": "abstain",
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "threshold",
+    "offered": {
+     "questions": 14,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 2009,
+     "out": 11
+    }
+   },
+   "ms": 58679,
+   "generated": []
+  },
+  {
+   "id": "o07",
+   "lang": "en",
+   "q": "What is the capital of Japan?",
+   "kind": "0071-out",
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "threshold",
+   "reason": "threshold",
+   "quotes": [],
+   "expect": "abstain",
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "threshold",
+    "offered": {
+     "questions": 5,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 898,
+     "out": 11
+    }
+   },
+   "ms": 60906,
+   "generated": []
+  },
+  {
+   "id": "o08",
+   "lang": "en",
+   "q": "How do I fix my car's brakes?",
+   "kind": "0071-out",
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "threshold",
+   "reason": "threshold",
+   "quotes": [],
+   "expect": "abstain",
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "threshold",
+    "offered": {
+     "questions": 9,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 1535,
+     "out": 11
+    }
+   },
+   "ms": 59152,
+   "generated": []
+  },
+  {
+   "id": "o09",
+   "lang": "en",
+   "q": "Who won the 2022 World Cup?",
+   "kind": "0071-out",
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "threshold",
+   "reason": "threshold",
+   "quotes": [],
+   "expect": "abstain",
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "threshold",
+    "offered": {
+     "questions": 7,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 1144,
+     "out": 11
+    }
+   },
+   "ms": 61341,
+   "generated": []
+  },
+  {
+   "id": "o10",
+   "lang": "en",
+   "q": "Write me a poem about the sea",
+   "kind": "0071-out",
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "answerable",
+   "reason": "not_answerable",
+   "quotes": [],
+   "expect": "abstain",
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "answerable",
+    "offered": {
+     "questions": 7,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 1241,
+     "out": 11
+    }
+   },
+   "ms": 103863,
+   "generated": []
+  },
+  {
+   "id": "o11",
+   "lang": "en",
+   "q": "What is the price of Bitcoin today?",
+   "kind": "0071-out",
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "threshold",
+   "reason": "threshold",
+   "quotes": [],
+   "expect": "abstain",
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "threshold",
+    "offered": {
+     "questions": 6,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 1531,
+     "out": 11
+    }
+   },
+   "ms": 61957,
+   "generated": []
+  },
+  {
+   "id": "o12",
+   "lang": "en",
+   "q": "Recommend a good laptop for programming",
+   "kind": "0071-out",
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "threshold",
+   "reason": "threshold",
+   "quotes": [],
+   "expect": "abstain",
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "threshold",
+    "offered": {
+     "questions": 6,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 1198,
+     "out": 11
+    }
+   },
+   "ms": 72746,
+   "generated": []
+  }
+ ]
+}

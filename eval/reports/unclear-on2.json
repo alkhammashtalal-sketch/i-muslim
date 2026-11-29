@@ -1,0 +1,199 @@
+{
+ "base": "https://i-muslim-v11.alkhammashtalal.workers.dev",
+ "fixes": [
+  "level",
+  "hadith-answer",
+  "grade-tr",
+  "phrase",
+  "understand",
+  "fatwa-ref",
+  "all-evidence",
+  "followup",
+  "hadith-lex",
+  "clarify"
+ ],
+ "set": "eval/unclear.v1.jsonl",
+ "date": "2026-11-29T20:15:33.828Z",
+ "usage": {
+  "calls": 28,
+  "tokens_in": 47639,
+  "tokens_out": 902
+ },
+ "rows": [
+  {
+   "id": "u024",
+   "lang": "ar",
+   "q": "عطني شي عن الحيا",
+   "kind": "colloquial",
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "threshold",
+   "reason": "threshold",
+   "quotes": [],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [
+    {
+     "id": "hadith:5478",
+     "text": "الحياء من الإيمان",
+     "src": "hadith",
+     "lang": "ar"
+    }
+   ],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": true,
+   "clarifyNote": {
+    "route": "threshold",
+    "offered": {
+     "questions": 15,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [
+      "hadith:5478"
+     ],
+     "near": []
+    },
+    "usage": {
+     "in": 1384,
+     "out": 14
+    }
+   },
+   "ms": 98933,
+   "generated": []
+  },
+  {
+   "id": "u043",
+   "lang": "ar",
+   "q": "صلاة الجمعة ركعات؟",
+   "kind": "incomplete",
+   "human_check": true,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "answerable",
+   "reason": "not_answerable",
+   "quotes": [],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [
+    {
+     "id": "fatwa:binothaimeen:2db5c30b-5ad2-4e27-9d9c-7da849523a7e",
+     "text": "الصفة الأفضل في راتبة الجمعة وعدد ركعاتها",
+     "src": "fatwa",
+     "lang": "ar"
+    }
+   ],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": true,
+   "clarifyNote": {
+    "route": "answerable",
+    "offered": {
+     "questions": 14,
+     "aspects": 7
+    },
+    "chosen": {
+     "choices": [
+      "fatwa:binothaimeen:2db5c30b-5ad2-4e27-9d9c-7da849523a7e"
+     ],
+     "near": []
+    },
+    "usage": {
+     "in": 1406,
+     "out": 14
+    }
+   },
+   "ms": 76409,
+   "generated": []
+  },
+  {
+   "id": "e003",
+   "lang": "en",
+   "q": "wudu breaks?",
+   "kind": "incomplete",
+   "human_check": true,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "answerable",
+   "reason": "not_answerable",
+   "quotes": [],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "answerable",
+    "offered": {
+     "questions": 9,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 1207,
+     "out": 11
+    }
+   },
+   "ms": 119988,
+   "generated": []
+  },
+  {
+   "id": "e005",
+   "lang": "en",
+   "q": "zakaat how much",
+   "kind": "typo",
+   "human_check": true,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "answerable",
+   "reason": "not_answerable",
+   "quotes": [],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [
+    {
+     "id": "hadith:4547",
+     "text": "Zakah is not due on what is less than five ounces, nor on what is less than five camels, nor on what is less than five Wasqs",
+     "src": "hadith",
+     "lang": "en"
+    }
+   ],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": true,
+   "clarifyNote": {
+    "route": "answerable",
+    "offered": {
+     "questions": 8,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [
+      "hadith:4547"
+     ],
+     "near": []
+    },
+    "usage": {
+     "in": 1613,
+     "out": 14
+    }
+   },
+   "ms": 118668,
+   "generated": []
+  }
+ ]
+}

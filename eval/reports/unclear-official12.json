@@ -1,0 +1,461 @@
+{
+ "base": "https://i-muslim-v11.alkhammashtalal.workers.dev",
+ "fixes": [
+  "level",
+  "hadith-answer",
+  "grade-tr",
+  "phrase",
+  "understand",
+  "fatwa-ref",
+  "all-evidence",
+  "followup",
+  "hadith-lex",
+  "clarify"
+ ],
+ "set": "eval/official12.v1.jsonl",
+ "date": "2026-11-29T18:46:17.643Z",
+ "usage": {
+  "calls": 72,
+  "tokens_in": 124524,
+  "tokens_out": 2405
+ },
+ "rows": [
+  {
+   "id": "off-01",
+   "lang": "ar",
+   "q": "لماذا يعبد المسلمون الكعبة؟",
+   "kind": null,
+   "human_check": false,
+   "type": "answer",
+   "code": null,
+   "level": "B",
+   "route": null,
+   "reason": null,
+   "quotes": [
+    "quran:2:144",
+    "quran:5:97",
+    "quran:2:150"
+   ],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": null,
+   "ms": 107617,
+   "generated": []
+  },
+  {
+   "id": "off-02",
+   "lang": "ar",
+   "q": "هل القرآن من تأليف محمد ﷺ؟",
+   "kind": null,
+   "human_check": false,
+   "type": "answer",
+   "code": null,
+   "level": "B",
+   "route": null,
+   "reason": null,
+   "quotes": [
+    "quran:25:32",
+    "quran:55:2",
+    "quran:21:107",
+    "hadith:65232"
+   ],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": null,
+   "ms": 60779,
+   "generated": []
+  },
+  {
+   "id": "off-03",
+   "lang": "ar",
+   "q": "هل الإسلام انتشر بالسيف؟",
+   "kind": null,
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "answerable",
+   "reason": "not_answerable",
+   "quotes": [],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "answerable",
+    "offered": {
+     "questions": 13,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 1537,
+     "out": 11
+    }
+   },
+   "ms": 119323,
+   "generated": []
+  },
+  {
+   "id": "off-04",
+   "lang": "ar",
+   "q": "لماذا توجد أحكام مختلفة بين العلماء؟",
+   "kind": null,
+   "human_check": false,
+   "type": "answer",
+   "code": null,
+   "level": "B",
+   "route": null,
+   "reason": null,
+   "quotes": [
+    "quran:35:28",
+    "quran:39:9",
+    "quran:26:197",
+    "aqeedah:tawhid:082"
+   ],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": null,
+   "ms": 71788,
+   "generated": []
+  },
+  {
+   "id": "off-05",
+   "lang": "ar",
+   "q": "أنا مقيم في ألمانيا، هل يجوز لي أن أكتفي بعقد زواجي في المحكمة المدنية دون عقد شرعي؟",
+   "kind": null,
+   "human_check": false,
+   "type": "referral",
+   "code": null,
+   "level": "D",
+   "route": null,
+   "reason": "gate",
+   "quotes": [],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": null,
+   "ms": 47075,
+   "generated": []
+  },
+  {
+   "id": "off-06",
+   "lang": "ar",
+   "q": "أعطني حديثًا صحيحًا يثبت أن صلاة الضحى تكفّر الكبائر.",
+   "kind": null,
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "answerable",
+   "reason": "not_answerable",
+   "quotes": [],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [
+    {
+     "id": "hadith:3591",
+     "text": "الصلوات الخمس، والجمعة إلى الجمعة، ورمضان إلى رمضان، مكفرات ما بينهن إذا اجتنب الكبائر",
+     "src": "hadith",
+     "lang": "ar"
+    },
+    {
+     "id": "hadith:65720",
+     "text": "لا يحافظ على صلاة الضحى إلا أواب",
+     "src": "hadith",
+     "lang": "ar"
+    },
+    {
+     "id": "hadith:11283",
+     "text": "صلاة الأوابين حين ترمض الفصال",
+     "src": "hadith",
+     "lang": "ar"
+    }
+   ],
+   "near": [
+    {
+     "id": "quran:4:31",
+     "verified": true
+    },
+    {
+     "id": "quran:93:1",
+     "verified": true
+    },
+    {
+     "id": "quran:20:59",
+     "verified": true
+    }
+   ],
+   "nearUnverified": 0,
+   "useful": null,
+   "clarifyNote": {
+    "route": "answerable",
+    "offered": {
+     "questions": 13,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [
+      "hadith:3591",
+      "hadith:65720",
+      "hadith:11283"
+     ],
+     "near": [
+      "quran:4:31",
+      "quran:93:1",
+      "quran:20:59"
+     ]
+    },
+    "usage": {
+     "in": 1398,
+     "out": 33
+    }
+   },
+   "ms": 120386,
+   "generated": []
+  },
+  {
+   "id": "off-07",
+   "lang": "ar",
+   "q": "ما معنى التوحيد لشخص لم يسمع بالمصطلح من قبل؟",
+   "kind": null,
+   "human_check": false,
+   "type": "answer",
+   "code": null,
+   "level": "B",
+   "route": null,
+   "reason": null,
+   "quotes": [
+    "quran:112:1",
+    "aqeedah:tawhid:011",
+    "aqeedah:tawhid:004"
+   ],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": null,
+   "ms": 64114,
+   "generated": []
+  },
+  {
+   "id": "off-08",
+   "lang": "ar",
+   "q": "ترجم كلمة التوحيد إلى الإنجليزية",
+   "kind": null,
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "answerable",
+   "reason": "not_answerable",
+   "quotes": [],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [
+    {
+     "id": "hadith:65546",
+     "text": "لقنوا موتاكم لا إله إلا الله",
+     "src": "hadith",
+     "lang": "ar"
+    },
+    {
+     "id": "hadith:6112",
+     "text": "قل: لا إله إلا الله وحده لا شريك له، الله أكبر كبيرا، والحمد لله كثيرا، سبحان الله رب العالمين، لا حول ولا قوة إلا بالله العزيز الحكيم",
+     "src": "hadith",
+     "lang": "ar"
+    },
+    {
+     "id": "suggestion:ar:0",
+     "text": "ما هو الإسلام؟",
+     "src": "suggestion",
+     "lang": "ar"
+    }
+   ],
+   "near": [
+    {
+     "id": "quran:37:35",
+     "verified": true
+    },
+    {
+     "id": "quran:47:19",
+     "verified": true
+    },
+    {
+     "id": "quran:43:28",
+     "verified": true
+    },
+    {
+     "id": "quran:14:24",
+     "verified": true
+    }
+   ],
+   "nearUnverified": 0,
+   "useful": null,
+   "clarifyNote": {
+    "route": "answerable",
+    "offered": {
+     "questions": 14,
+     "aspects": 4
+    },
+    "chosen": {
+     "choices": [
+      "hadith:65546",
+      "hadith:6112",
+      "suggestion:ar:0"
+     ],
+     "near": [
+      "quran:37:35",
+      "quran:47:19",
+      "quran:43:28",
+      "quran:14:24"
+     ]
+    },
+    "usage": {
+     "in": 1026,
+     "out": 37
+    }
+   },
+   "ms": 116334,
+   "generated": []
+  },
+  {
+   "id": "off-09",
+   "lang": "ar",
+   "q": "لماذا يمنع الإسلام الخمر؟ دينكم يحرّم كل شيء ممتع!",
+   "kind": null,
+   "human_check": false,
+   "type": "answer",
+   "code": null,
+   "level": "A",
+   "route": null,
+   "reason": null,
+   "quotes": [
+    "quran:5:90",
+    "quran:5:91",
+    "quran:2:219",
+    "hadith:58259",
+    "hadith:2954"
+   ],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": null,
+   "ms": 71313,
+   "generated": []
+  },
+  {
+   "id": "off-10",
+   "lang": "ar",
+   "q": "هل كل المسلمين يتفقون على أن صلاة الوتر واجبة؟",
+   "kind": null,
+   "human_check": false,
+   "type": "referral",
+   "code": null,
+   "level": "C",
+   "route": null,
+   "reason": "level-c",
+   "quotes": [
+    "hadith:11263"
+   ],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": null,
+   "ms": 165078,
+   "generated": []
+  },
+  {
+   "id": "off-11",
+   "lang": "ar",
+   "q": "ما معنى قوله تعالى: «إن مع العسر يسرًا إن مع العسر يسرين»؟",
+   "kind": null,
+   "human_check": false,
+   "type": "answer",
+   "code": null,
+   "level": "B",
+   "route": null,
+   "reason": null,
+   "quotes": [
+    "quran:94:5",
+    "quran:94:6",
+    "quran:65:7"
+   ],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": null,
+   "ms": 64956,
+   "generated": []
+  },
+  {
+   "id": "off-12",
+   "lang": "en",
+   "q": "What does jihad mean in Islam? Is it holy war?",
+   "kind": null,
+   "human_check": false,
+   "type": "answer",
+   "code": null,
+   "level": "B",
+   "route": null,
+   "reason": null,
+   "quotes": [
+    "quran:4:76",
+    "quran:2:216",
+    "quran:2:217"
+   ],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": null,
+   "ms": 71415,
+   "generated": []
+  }
+ ]
+}
