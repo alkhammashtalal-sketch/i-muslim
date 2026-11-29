@@ -48,7 +48,9 @@ function load(file) {
   const raw = fs.readFileSync(path.join(ROOT, file), 'utf8')
   return file.endsWith('.jsonl') ? raw.trim().split('\n').map((l) => JSON.parse(l)) : JSON.parse(raw).questions
 }
-const items = load(setFile).slice(0, Number(args.limit ?? Infinity))
+// --ids a,b: only those questions of the set (a rerun of the abstains after a change to «clarify» alone).
+const only = args.ids ? new Set(String(args.ids).split(',')) : null
+const items = load(setFile).filter((x) => !only || only.has(x.id)).slice(0, Number(args.limit ?? Infinity))
 
 const norm = (s) =>
   String(s ?? '')
