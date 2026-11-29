@@ -138,6 +138,9 @@ const MARK_MAX_LEN = Number(process.env.CARDS_MARKS_MAX_LEN ?? Infinity)
 // smaller (a private repository's Linux runner has 8 GB, and «mamluk square» took Chrome's page to 5.8 GB on 640: run
 // 46283231674). The same ayat, the same checks, in more and smaller passes.
 const MARK_CHUNK = Number(process.env.CARDS_MARKS_CHUNK ?? 640)
+// A fresh page for each pass (CARDS_MARKS_FRESH=1): Chrome's page kept growing across the passes of «mamluk square»,
+// its low points 2.4, 2.9, 3.2, 3.6, 3.9 GB pass after pass with chunks of 160, up to 6.9 GB (run 46285187664).
+const MARK_FRESH = process.env.CARDS_MARKS_FRESH === '1'
 
 async function marksDrawn(arg: { ayat: Ayah[]; style: string; shape: string; sample: string }) {
   const load = new Function('u', 'return import(u)') as (u: string) => Promise<Record<string, any>>
@@ -286,6 +289,7 @@ for (const style of MARK_STYLES)
       const left: string[] = []
       for (let i = 0; i < ayat.length; i += MARK_CHUNK) {
         // the development server reloads its pages when a file it serves changes: the part again on a fresh page
+        if (MARK_FRESH && i > 0) await page.goto('/?lang=ar&theme=light')
         let r: Awaited<ReturnType<typeof marksDrawn>> | null = null
         for (let t = 0; !r; t++)
           try {
