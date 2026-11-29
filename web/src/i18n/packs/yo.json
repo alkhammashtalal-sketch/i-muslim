@@ -3073,7 +3073,8 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadiisi Qudsi ti oni",
   "of": "{n} nínú {m}",
-  "count": "Hadiisi {n} nínú {m}"
+  "count": "Hadiisi {n} nínú {m}",
+  "none": "Hadiisi yìí kò tíì ní ìtumọ̀ tàbí àlàyé tí a fọwọ́ sí ní èdè rẹ, nítorí náà a kò fi hàn níbí."
  },
  "web/src/v2/pending/strings.ts#PENDING_TR": {
   "note": "Ìtumọ̀ ọ̀rọ̀ yìí sí èdè yín ń lọ lọ́wọ́",

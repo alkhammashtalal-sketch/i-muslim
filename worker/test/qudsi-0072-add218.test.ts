@@ -175,7 +175,7 @@ describe('the card in «يومك»', () => {
     expect(read('web/src/v2/home/yourday/names.ts')).toMatch(/case 'qudsi':\s+return QUDSI\[lang\]\.title/)
   })
   it('the interface lines in the 32 languages: the title, «{n} من {m}» and the count line (no book since add-on 0072-add225)', () => {
-    expect(QUDSI.ar).toEqual({ title: 'الحديث القدسي لليوم', of: '{n} من {m}', count: 'حديث {n} من {m}' })
+    expect(QUDSI.ar).toEqual({ title: 'الحديث القدسي لليوم', of: '{n} من {m}', count: 'حديث {n} من {m}', none: 'ليس لهذا الحديث ترجمة ولا شرح معتمد بلغتك بعد، فلا يُعرض هنا.' })
     const codes = LANG_REGISTRY.map((l) => l.code)
     expect(codes.length).toBeGreaterThanOrEqual(32)
     for (const code of codes) {
@@ -186,6 +186,9 @@ describe('the card in «يومك»', () => {
       expect(s.of, code).toMatch(/\{m\}/)
       expect(s.title.trim(), code).not.toBe('')
       expect(s.count.trim(), code).not.toBe('')
+      // the qudsi page's line where the language cannot show the hadith: calm, no exclamation mark (CLAUDE.md §11)
+      expect((s as { none?: string }).none?.trim(), code).toBeTruthy()
+      expect((s as { none: string }).none, code).not.toMatch(/[!！¡]/)
     }
   })
 })

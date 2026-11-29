@@ -3017,7 +3017,8 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Günün qüdsi hədisi",
   "of": "{m} hədisdən {n}",
-  "count": "{m} hədisdən {n}-ci hədis"
+  "count": "{m} hədisdən {n}-ci hədis",
+  "none": "Bu hədisin dilinizdə hələ təsdiqlənmiş tərcüməsi və ya izahı yoxdur, ona görə burada göstərilmir."
  },
  "web/src/v2/pending/strings.ts#PENDING_TR": {
   "note": "Bu mətnin sizin dilinizə tərcüməsi hazırlanır",

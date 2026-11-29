@@ -2993,7 +2993,8 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "د ورځې قدسي حدیث",
   "of": "له {m} څخه {n}",
-  "count": "له {m} څخه {n}م حدیث"
+  "count": "له {m} څخه {n}م حدیث",
+  "none": "دا حدیث لا تر اوسه ستاسو په ژبه منل شوې ژباړه یا شرح نه لري، نو دلته نه ښودل کېږي."
  },
  "web/src/v2/pending/strings.ts#PENDING_TR": {
   "note": "د دې متن ستاسو ژبې ته ژباړه روانه ده",

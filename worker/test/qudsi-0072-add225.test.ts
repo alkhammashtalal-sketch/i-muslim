@@ -82,7 +82,8 @@ describe('no book in the app', () => {
       const s = (QUDSI as Record<string, Record<string, string>>)[l.code]
       const pack = fs.existsSync(path.join(ROOT, `web/src/i18n/packs/${l.code}.json`)) ? JSON.parse(read(`web/src/i18n/packs/${l.code}.json`))['web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI'] : null
       for (const t of [s, pack].filter(Boolean)) {
-        expect(Object.keys(t).sort(), l.code).toEqual(['count', 'of', 'title'])
+        // `none`: the qudsi page's line where the language cannot show the hadith (build 34, qudsi-line-34)
+        expect(Object.keys(t).sort(), l.code).toEqual(['count', 'none', 'of', 'title'])
         expect(t.count, l.code).toMatch(/\{n\}/)
         expect(t.count, l.code).toMatch(/\{m\}/)
       }

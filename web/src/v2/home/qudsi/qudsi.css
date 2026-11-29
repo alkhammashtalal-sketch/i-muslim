@@ -105,3 +105,13 @@
   font-weight: 600;
   cursor: pointer;
 }
+/* The qudsi page's line where the reader's language has no approved translation or explanation of the hadith yet
+ * (QudsiOfDay `why`): quiet text, centred, in the page's own margins. */
+.qd-none {
+  margin: 24px 0;
+  padding: 0 8px;
+  text-align: center;
+  font-size: 0.9375rem;
+  line-height: 1.8;
+  color: var(--muted);
+}

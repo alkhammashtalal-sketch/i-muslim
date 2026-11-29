@@ -3161,7 +3161,8 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadith qudsi do dia",
   "of": "{n} de {m}",
-  "count": "Hadith {n} de {m}"
+  "count": "Hadith {n} de {m}",
+  "none": "Este hadith ainda não tem tradução nem explicação reconhecida no seu idioma, por isso não é mostrado aqui."
  },
  "web/src/v2/pending/strings.ts#PENDING_TR": {
   "note": "A tradução deste texto para o seu idioma está em andamento",

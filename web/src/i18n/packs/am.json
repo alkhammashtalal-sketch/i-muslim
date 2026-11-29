@@ -2993,7 +2993,8 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "የዕለቱ ቁድሲ ሐዲሥ",
   "of": "ከ{m} ውስጥ {n}",
-  "count": "ሐዲሥ {n} ከ{m}"
+  "count": "ሐዲሥ {n} ከ{m}",
+  "none": "ይህ ሐዲሥ በቋንቋዎ የጸደቀ ትርጉም ወይም ማብራሪያ ገና የለውም፣ ስለዚህ እዚህ አይታይም።"
  },
  "web/src/v2/pending/strings.ts#PENDING_TR": {
   "note": "የዚህ ጽሑፍ ትርጉም ወደ ቋንቋዎ እየተዘጋጀ ነው",

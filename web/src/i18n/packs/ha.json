@@ -3057,7 +3057,8 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadisin Ƙudusi na yini",
   "of": "{n} cikin {m}",
-  "count": "Hadisi na {n} cikin {m}"
+  "count": "Hadisi na {n} cikin {m}",
+  "none": "Wannan hadisin bai riga ya sami fassara ko sharhi da aka amince da shi a harshenka ba, don haka ba a nuna shi a nan ba."
  },
  "web/src/v2/pending/strings.ts#PENDING_TR": {
   "note": "Ana ci gaba da fassara wannan rubutu zuwa harshenku",

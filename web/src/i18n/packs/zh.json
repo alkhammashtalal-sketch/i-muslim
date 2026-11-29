@@ -2965,7 +2965,8 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "每日神圣圣训",
   "of": "第{n}则（共{m}则）",
-  "count": "第{n}则圣训（共{m}则）"
+  "count": "第{n}则圣训（共{m}则）",
+  "none": "这段圣训尚无你的语言的认可译文或解释，因此这里不显示。"
  },
  "web/src/v2/pending/strings.ts#PENDING_TR": {
   "note": "本段文字的译文正在准备中",

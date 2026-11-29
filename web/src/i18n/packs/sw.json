@@ -3046,7 +3046,8 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadithi Qudsi ya siku",
   "of": "{n} kati ya {m}",
-  "count": "Hadithi ya {n} kati ya {m}"
+  "count": "Hadithi ya {n} kati ya {m}",
+  "none": "Hadithi hii bado haina tafsiri wala maelezo yaliyoidhinishwa kwa lugha yako, hivyo haionyeshwi hapa."
  },
  "web/src/v2/pending/strings.ts#PENDING_TR": {
   "note": "Tafsiri ya maandishi haya kwa lugha yako inaendelea",

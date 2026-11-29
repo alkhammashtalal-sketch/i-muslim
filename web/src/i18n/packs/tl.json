@@ -3092,7 +3092,8 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Ḥadīth Qudsī ng araw",
   "of": "{n} sa {m}",
-  "count": "Ḥadīth {n} sa {m}"
+  "count": "Ḥadīth {n} sa {m}",
+  "none": "Wala pang kinikilalang salin o paliwanag ang ḥadīth na ito sa wika mo, kaya hindi ito ipinapakita rito."
  },
  "web/src/v2/pending/strings.ts#PENDING_TR": {
   "note": "Isinasalin pa ang tekstong ito sa iyong wika",

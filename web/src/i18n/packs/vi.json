@@ -3095,7 +3095,8 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadith Qudsi trong ngày",
   "of": "{n} trên {m}",
-  "count": "Hadith {n} trên {m}"
+  "count": "Hadith {n} trên {m}",
+  "none": "Hadith này chưa có bản dịch hoặc lời giải thích được công nhận bằng ngôn ngữ của bạn, nên không được hiển thị ở đây."
  },
  "web/src/v2/pending/strings.ts#PENDING_TR": {
   "note": "Bản dịch đoạn văn này sang ngôn ngữ của bạn đang được thực hiện",

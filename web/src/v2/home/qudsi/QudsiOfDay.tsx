@@ -47,8 +47,12 @@ import { QUDSI } from './strings-qudsi'
 import './qudsi.css'
 
 /** `n`: the book's hadith n rather than the day's (/today/qudsi/<n>, a «قصة وفائدة» notification's tap, add-on
- *  0072-add246 §4.3), by the same rule; it is always shown whole there (no «يومك» frame). */
-export function QudsiOfDay({ n }: { n?: number } = {}) {
+ *  0072-add246 §4.3), by the same rule; it is always shown whole there (no «يومك» frame).
+ *  `why`: the qudsi page only. Where the language rule hides the hadith (no HadeethEnc translation and no reviewed
+ *  «معناه» in the reader's language), one calm line says so instead of a blank page, once the lookups have finished
+ *  (never while they load). The rule is the same: no Arabic hadith without its meaning, no machine translation. The
+ *  home card keeps hiding itself. */
+export function QudsiOfDay({ n, why = false }: { n?: number; why?: boolean } = {}) {
   const { t, lang, content } = useI18n()
   const s = QUDSI[lang]
   const h = HADITH[lang]
@@ -79,11 +83,20 @@ export function QudsiOfDay({ n }: { n?: number } = {}) {
       alive = false
     }
   }, [needM2, he, content])
-  if (!day || !item || !day.n) return null
+  if (!day) return null
+  // The page's line where the language cannot show this hadith: only for a number the book has (a build without the
+  // files gives m 0, and a number past the book is no hadith at all), and never in Arabic, which always shows it.
+  const hiddenLine =
+    why && content !== 'ar' && day.m > 0 && (n === undefined || n <= day.m) ? (
+      <p className="qd-none" data-testid="qudsi-none">
+        {s.none}
+      </p>
+    ) : null
+  if (!item || !day.n) return hiddenLine
   const m2File = needM2 ? (m2?.id === he!.ar.id ? m2.file : undefined) : null
   const m2Row = m2File?.rows.sharh ?? null
-  // outside Arabic: nothing until the meaning is known, and nothing at all without one
-  if (content !== 'ar' && !tr && (m2File === undefined || !m2Row)) return null
+  // outside Arabic: nothing until the meaning is known, and nothing at all without one (the page: its line, once known)
+  if (content !== 'ar' && !tr && (m2File === undefined || !m2Row)) return m2File === undefined ? null : hiddenLine
   const num = numFmt(lang)
   const mode = wModeOf(view)
   if (mode !== 'old') return <QudsiW day={day} item={item} tr={tr} mode={mode} m2={m2File && m2Row ? { file: m2File, row: m2Row } : null} />

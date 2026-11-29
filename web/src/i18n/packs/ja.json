@@ -2978,7 +2978,8 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "今日のハディース・クドスィー",
   "of": "{m}のうち{n}",
-  "count": "ハディース {n}（全{m}）"
+  "count": "ハディース {n}（全{m}）",
+  "none": "このハディースには、あなたの言語での認められた翻訳や解説がまだないため、ここには表示していません。"
  },
  "web/src/v2/pending/strings.ts#PENDING_TR": {
   "note": "このテキストの翻訳を準備中です",

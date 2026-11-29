@@ -2992,7 +2992,8 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "حدیث قدسی روز",
   "of": "{n} از {m}",
-  "count": "حدیث {n} از {m}"
+  "count": "حدیث {n} از {m}",
+  "none": "این حدیث هنوز ترجمه یا شرح معتبری به زبان شما ندارد، از این رو اینجا نشان داده نمی‌شود."
  },
  "web/src/v2/pending/strings.ts#PENDING_TR": {
   "note": "ترجمهٔ این متن به زبان شما در حال انجام است",
