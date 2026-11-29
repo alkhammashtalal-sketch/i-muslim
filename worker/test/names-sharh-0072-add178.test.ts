@@ -1,9 +1,15 @@
 // Add-on 0072-add178 §3.4 (tier 3 of the Beautiful Names, decision 39): the full explanation of each name in the reader's
 // language by method 2, checked by scripts/names/sharh-check.mjs and read by the app through scripts/names/sharh-build.mjs.
+import fs from 'node:fs'
+import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { persons, checkAll, expand, failed, footnoteText, footnoteWarnings, humanOf, itemFaults, marksOfSpan, readFile, runsFor, scope, shownOf, stats, textId, unitFaults, COMMON_PERSON, LANGS } from '../../scripts/names/sharh-check.mjs'
 import { runsOf, contentWords, ALSO, FORCE, NOT_QUOTE, norm } from '../../scripts/names/sharh-runs.mjs'
 import { buildAll, showable, webOf } from '../../scripts/names/sharh-build.mjs'
+
+// Without data/processed (GitHub's runners: gate-web.yml) these tests skip, as the other data tests do (add-on 0072-add260).
+const DATA_ROOT = path.resolve(import.meta.dirname, '../..')
+const HAVE_DATA = ['data/processed/quran.jsonl', 'data/processed/hadith.jsonl', 'data/processed/ayah_translations.jsonl', 'data/raw/quranenc/MANIFEST.json'].every((f) => fs.existsSync(path.join(DATA_ROOT, f)))
 
 type Card = { n: number; name: string; items: any[] }
 const sc = scope()
@@ -26,7 +32,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect(items.every((i: any) => i.ar && textId(i.ar) === i.tid)).toBe(true)
   })
 
-  it('every language file passes the checker (the Arabic now, the runs, the name as pronounced, the scripts, the marks)', async () => {
+  it.skipIf(!HAVE_DATA)('every language file passes the checker (the Arabic now, the runs, the name as pronounced, the scripts, the marks)', async () => {
     // language by language, with a breath for vitest's worker between them (minutes of work with no turn of the event
     // loop timed its reports out)
     const faults: string[] = []
@@ -50,7 +56,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect(LANGS).toContain('en')
   })
 
-  it('the review of batch 1 tightened rule A: a hadith said again in the third person, a three-word hadith, a lemma before «أي:», no run over a full stop, a whole ayah before a part, «ف» before the first word', async () => {
+  it.skipIf(!HAVE_DATA)('the review of batch 1 tightened rule A: a hadith said again in the third person, a three-word hadith, a lemma before «أي:», no run over a full stop, a whole ayah before a part, «ف» before the first word', async () => {
     // decisions-1.3 #114: a change of person does not end the run (the short meaning of 15 quotes the same words)
     expect((await runsOf('هو الأول الذي ليس قبله شيء'))[0]).toMatchObject({ kind: 'hadith', id: '6335', text: 'ليس قبله شيء' })
     expect((await runsOf('الحيي يحب الحياء والستر.'))[0]).toMatchObject({ kind: 'hadith', id: '8292' })
@@ -90,7 +96,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     for (const n of NOT_QUOTE) expect(all.some((ar: string) => ar.includes(n)), n).toBe(true)
   })
 
-  it('an ayah run is quoted in the human text the app shows in the language: QuranEnc for id and tr, a verbatim span for a part (#133 (ب))', async () => {
+  it.skipIf(!HAVE_DATA)('an ayah run is quoted in the human text the app shows in the language: QuranEnc for id and tr, a verbatim span for a part (#133 (ب))', async () => {
     expect((await humanOf('tr', 'quran:26:80'))!.text).toBe('"Hastalandığımda da O bana şifa verir."')
     expect((await humanOf('id', 'quran:20:5'))!.text).not.toMatch(/\[\d+\]/)
     const ar = 'الرحمن الرحيم: اسمان دالان على أنه تعالى ذو الرحمة الواسعة العظيمة التي وسعت كل شيء، وعمت كل مخلوق'
@@ -112,7 +118,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect((await itemFaults('en', { ...f, status: 'reviewed', reviewer: 'r', back: 'b' }, i, c)).join()).toMatch(/failed and reviewed/)
   })
 
-  it('finds the runs of three words or more of an ayah or a hadith (rule A), and not a common collocation', async () => {
+  it.skipIf(!HAVE_DATA)('finds the runs of three words or more of an ayah or a hadith (rule A), and not a common collocation', async () => {
     const hadith = await runsOf('أنت الأول فليس قبلك شيء، وأنت الآخر فليس بعدك شيء')
     expect(hadith.some((r: any) => r.kind === 'hadith' && r.words >= 4)).toBe(true)
     const ayah = await runsOf('وإذا مرضت فهو يشفين')
@@ -122,7 +128,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect(contentWords(['علي', 'ان', 'لا'])).toBe(0)
   })
 
-  it('a whole ayah is its human translation in the language, verbatim; a part of one or a hadith run stays Arabic', async () => {
+  it.skipIf(!HAVE_DATA)('a whole ayah is its human translation in the language, verbatim; a part of one or a hadith run stays Arabic', async () => {
     const ar = 'وقال إبراهيم عليه السلام: وإذا مرضت فهو يشفين، فنسب المرض إلى نفسه أدبًا.'
     const en = await expand('en', ar, 'Ibrahim said: {1}, attributing the illness to himself.')
     expect(en.faults).toEqual([])
@@ -133,7 +139,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect((await expand('en', ar, 'no placeholder')).faults.join()).toMatch(/placeholder \{1\} missing/)
   })
 
-  it('the checker refuses a translation that drops the name, keeps Arabic outside a quote, or loses a run', async () => {
+  it.skipIf(!HAVE_DATA)('the checker refuses a translation that drops the name, keeps Arabic outside a quote, or loses a run', async () => {
     const c = card(1)
     const row = (lang: string, i: number, tr: string, quotes: any[] = []) => ({ ...c.items[i], tr, quotes, mark: 'machine', label: 'ترجمة آلية', translator: 'x', status: 'draft', reviewer: null })
     const plain = c.items.findIndex((i: any) => i.kind === 'simple' && !i.basis?.ar?.includes('﴿'))
@@ -152,7 +158,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect((await unitFaults('en', 'x', { ar, tr: 'He said «غير»', quotes: [arabic] }, card(4))).join()).toMatch(/not the run/)
   })
 
-  it('«الله» is the glossary’s, a stale Arabic or an unreviewed mark is refused, and a reviewed item needs its reviewer and back-translation', async () => {
+  it.skipIf(!HAVE_DATA)('«الله» is the glossary’s, a stale Arabic or an unreviewed mark is refused, and a reviewed item needs its reviewer and back-translation', async () => {
     const c = card(2)
     const i = c.items.find((x: any) => x.kind === 'quote' && /الله/.test(x.ar.replace(/صلى الله عليه وسلم/g, '')))!
     const ok = { ...i, tr: 'x', quotes: [], mark: 'machine', label: 'ترجمة آلية', translator: 't', status: 'draft', reviewer: null }
@@ -163,7 +169,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect((await itemFaults('en', { ...ok, status: 'reviewed', reviewer: null, back: 'b' }, i, c)).join()).toMatch(/reviewer/)
   })
 
-  it('decision 135 (ب): where a language has no human translation of a hadith run, the Arabic stays between « » and HadeethEnc’s English goes beside it, verbatim', async () => {
+  it.skipIf(!HAVE_DATA)('decision 135 (ب): where a language has no human translation of a hadith run, the Arabic stays between « » and HadeethEnc’s English goes beside it, verbatim', async () => {
     const ar = 'لا مانع لما أعطى، ولا معطي لما منع'
     const runs = await runsFor(ar)
     expect(runs.some((r: any) => r.kind === 'hadith' && r.id === '65102')).toBe(true)
@@ -184,7 +190,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect(withEn.every((q: any) => q.kind === 'arabic' && q.en.source.startsWith('hadeethenc:'))).toBe(true)
   })
 
-  it('the review of batch 2: the same words in another HadeethEnc hadith where the run’s own has no translation of them (ALSO), and no hadith run left Arabic alone', async () => {
+  it.skipIf(!HAVE_DATA)('the review of batch 2: the same words in another HadeethEnc hadith where the run’s own has no translation of them (ALSO), and no hadith run left Arabic alone', async () => {
     // 65102's Turkish only transliterates the supplication; 10924, the same words after the bowing, translates them
     const ar = 'لا مانع لما أعطى، ولا معطي لما منع'
     const [run] = await runsFor(ar)
@@ -217,14 +223,14 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     }
   }, 300000)
 
-  it('a person of the glossary is written as the glossary writes him (the review of batch 1: «ابن عباس» is «Ibn Abbas»)', async () => {
+  it.skipIf(!HAVE_DATA)('a person of the glossary is written as the glossary writes him (the review of batch 1: «ابن عباس» is «Ibn Abbas»)', async () => {
     const c = card(1)
     const u = (tr: string) => unitFaults('en', 'x', { ar: 'قال عكرمة، عن ابن عباس: يعني الذي يصمد الخلائق إليه', tr, quotes: [] }, c)
     expect((await u('Ikrimah said, on the authority of Ibn ʿAbbās: it means the One turned to.')).join()).toMatch(/«ابن عباس» is not written «Ibn Abbas»/)
     expect((await u('Ikrimah said, on the authority of Ibn Abbas: it means the One turned to.')).join()).not.toMatch(/Ibn Abbas/)
   })
 
-  it('a person of the glossary right after «و», «ف» or «ب» is still checked (decision 166: «وابن عباس»)', async () => {
+  it.skipIf(!HAVE_DATA)('a person of the glossary right after «و», «ف» or «ب» is still checked (decision 166: «وابن عباس»)', async () => {
     const c = card(1)
     const u = (ar: string, tr: string) => unitFaults('en', 'x', { ar, tr, quotes: [] }, c)
     for (const pre of ['و', 'ف', 'ب']) {
@@ -234,7 +240,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect((await u('قال عكرمة، وابن عباس: يعني الذي يصمد الخلائق إليه', 'Ikrimah said, and Ibn Abbas: it means the One turned to.')).join()).not.toMatch(/the person/)
   })
 
-  it('a person name that is also an ordinary word does not fire where the word is the common noun (decision 157: «عطاء» is Ata, but «من عطاء أو منع» is giving)', async () => {
+  it.skipIf(!HAVE_DATA)('a person name that is also an ordinary word does not fire where the word is the common noun (decision 157: «عطاء» is Ata, but «من عطاء أو منع» is giving)', async () => {
     const c = card(99)
     const common = 'وما قدره الله من عطاء أو منع لا راد له'
     const u = (ar: string, tr: string) => unitFaults('bn', 'x', { ar, tr, quotes: [] }, c)
@@ -247,7 +253,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect(COMMON_PERSON.get(textId(common))?.has('عطاء')).toBe(true)
   })
 
-  it('the builder writes reviewed items only, keyed by tier and position: no draft, no failed item', async () => {
+  it.skipIf(!HAVE_DATA)('the builder writes reviewed items only, keyed by tier and position: no draft, no failed item', async () => {
     const files = await buildAll()
     for (const lang of ['en', 'id', 'tr']) {
       const w = webOf(lang)!
@@ -284,7 +290,7 @@ describe('footnote marks in the human quotes of the full explanation (decisions-
     expect(footnoteText(notes, '2')).toBe('Outra nota, com [vírgula].')
     expect(footnoteText(notes, 4)).toBeNull()
   })
-  it('the real files: every warning carries its footnote, and every one is judged (a review naming the mark) or its item failed', async () => {
+  it.skipIf(!HAVE_DATA)('the real files: every warning carries its footnote, and every one is judged (a review naming the mark) or its item failed', async () => {
     const ws = await footnoteWarnings()
     expect(ws.length).toBeGreaterThan(0)
     expect(ws.find((w: any) => w.lang === 'fr' && w.source === 'quran:2:255' && w.n === '158')?.footnote).toMatch(/Repose-Pied/)

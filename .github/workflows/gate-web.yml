@@ -13,6 +13,10 @@ on:
     paths: ['web/src/v2/cards/**', 'worker/test/cards-*', '.github/workflows/gate-web.yml']
   workflow_dispatch:
     inputs:
+      ref:
+        description: 'a commit, branch or tag to check instead of the one the run is on (e.g. 65d6ada52, rc3: already on origin as an ancestor of build33-1.3.1)'
+        type: string
+        default: ''
       cards_full:
         description: 'the cards check on its full matrix (the sizes «كبير» and «أكبر», Urdu in Nastaliq, a name of two words)'
         type: boolean
@@ -30,7 +34,7 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 2 }
+        with: { ref: '${{ inputs.ref || github.sha }}', fetch-depth: 2 }
       - uses: actions/setup-node@v4
         with: { node-version: '24' }
       - run: cd web && npm ci
@@ -48,36 +52,42 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      # the whole history: adhkar-grade-langs-0072-add160 reads files as they were at 9a44ce3f (git show)
       - uses: actions/checkout@v4
+        with: { ref: '${{ inputs.ref || github.sha }}', fetch-depth: 0 }
       - uses: actions/setup-node@v4
         with: { node-version: '24' }
       - run: cd web && npm ci && npx tsc -b
       - run: cd worker && npm ci && npm run typecheck && npx vitest run
+  # Eight shards and three hours each (gate 46186222488 on build 33: two of four shards were cancelled at 90 minutes, the
+  # lessons' specs taking some 8 minutes a language); 8 + 2 jobs stay under the Free plan's 20 concurrent jobs.
   playwright:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4]
+        shard: [1, 2, 3, 4, 5, 6, 7, 8]
     steps:
       - uses: actions/checkout@v4
+        with: { ref: '${{ inputs.ref || github.sha }}' }
       - uses: actions/setup-node@v4
         with: { node-version: '24' }
       - run: cd web && npm ci && npx playwright install --with-deps chrome
       - name: Specs on vite with the v11 server
         run: |
           cd web
-          DEVS=$(for f in e2e/*.spec.ts; do head -40 "$f" | grep -q "vite preview" || echo "$f"; done)
+          DEVS=$(for f in e2e/*.spec.ts; do if ! head -40 "$f" | grep -q "vite preview"; then echo "$f"; fi; done)
           (VITE_API_PROXY=https://i-muslim-v11.alkhammashtalal.workers.dev npx vite --port 8802 --strictPort &) ; sleep 8
-          BASE_URL=http://localhost:8802 npx playwright test $DEVS --shard=${{ matrix.shard }}/4 --retries=1 --reporter=list,json > ../pw-dev-${{ matrix.shard }}.json || echo "dev specs failed" >> ../failed.txt
+          BASE_URL=http://localhost:8802 npx playwright test $DEVS --shard=${{ matrix.shard }}/8 --retries=1 --reporter=list,json > ../pw-dev-${{ matrix.shard }}.json || echo "dev specs failed" >> ../failed.txt
       - name: Specs on vite preview of the build
         run: |
           cd web
-          PREV=$(for f in e2e/*.spec.ts; do head -40 "$f" | grep -q "vite preview" && [ "$f" != e2e/v2-0072-first-screen-lock.spec.ts ] && echo "$f"; done)
+          # (an if, not a chain of &&: under bash -e a last file that does not match ended the step, run 46186222488)
+          PREV=$(for f in e2e/*.spec.ts; do if head -40 "$f" | grep -q "vite preview" && [ "$f" != e2e/v2-0072-first-screen-lock.spec.ts ]; then echo "$f"; fi; done)
           npm run build
           (npx vite preview --port 8804 --strictPort &) ; sleep 4
-          BASE_URL=http://localhost:8804 npx playwright test $PREV --shard=${{ matrix.shard }}/4 --retries=1 --reporter=list,json > ../pw-prev-${{ matrix.shard }}.json || echo "preview specs failed" >> ../failed.txt
+          BASE_URL=http://localhost:8804 npx playwright test $PREV --shard=${{ matrix.shard }}/8 --retries=1 --reporter=list,json > ../pw-prev-${{ matrix.shard }}.json || echo "preview specs failed" >> ../failed.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:

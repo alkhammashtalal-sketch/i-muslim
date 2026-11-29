@@ -10,6 +10,8 @@ import { ownAyahRuns, neighbourhood, wordingRuns, wholeAyahRuns, declaredSpans, 
 import { checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms } from '../../scripts/translate/check.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
+// Without data/processed (GitHub's runners: gate-web.yml) these tests skip, as the other data tests do (add-on 0072-add260).
+const HAVE_QURAN = fs.existsSync(path.join(ROOT, 'data/processed/quran.jsonl'))
 const AYAT: Record<string, string> = {
   '34:1': 'الْحَمْدُ لِلَّهِ الَّذِي لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَلَهُ الْحَمْدُ فِي الْآخِرَةِ',
   '1:1': 'الف باء جيم دال هاء راء وقد زاي',
@@ -210,7 +212,7 @@ describe('decision 177: the explained ayah and the four on each side', () => {
     expect(declaredSpans({ ar: 'قال «دال هاء» وانتهى', partialQuotes: ['1:1'] }, q.ayahText).map((s: { words: string[] }) => s.words.join(' '))).toEqual(['دال هاء'])
   })
 
-  it('check.mjs: the row gets a warning with the language, the ayah, the run and the file state, never an error', async () => {
+  it.skipIf(!HAVE_QURAN)('check.mjs: the row gets a warning with the language, the ayah, the run and the file state, never an error', async () => {
     const AR = 'وقال الف باء جيم دال هاء راء وقد زاي لقومه.'
     const DE = ['Und er sagte zu seinem Volk etwas, das sie nicht verstanden und das sie ablehnten.']
     const gl = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/translate/glossary/de.json'), 'utf8'))

@@ -74,8 +74,9 @@ describe('the tafsir place', () => {
 })
 
 describe.skipIf(!fs.existsSync(STAGED))('the staged translation (data/raw/staging-1.3, outside git)', () => {
-  const manifest = JSON.parse(fs.readFileSync(STAGED, 'utf8'))
-  const rows = rowsOf('sw') as { lang: string; sura: number; aya: number; text: string; version: string; source_key: string }[]
+  // the describe's body runs at collection even when skipped: nothing is read without the file
+  const manifest = fs.existsSync(STAGED) ? JSON.parse(fs.readFileSync(STAGED, 'utf8')) : null
+  const rows = (fs.existsSync(STAGED) ? rowsOf('sw') : []) as { lang: string; sura: number; aya: number; text: string; version: string; source_key: string }[]
   it('its version and title are QuranEnc\'s; the translator is the part of the title after « - »', () => {
     expect(manifest.list_entry.version).toBe(CONFIG.langs.sw.version)
     expect(manifest.list_entry.title).toBe(CONFIG.langs.sw.title)

@@ -10,6 +10,8 @@ import { crossSuraRuns, quranRunIndex, quotedSpans, humanQuoteSpans, rowRuns, sc
 import { checkMuyassarRow, humanQuoteArErrors, AR_PENDING_LANGS, muyassarEntries, muyassarGlossaryTerms } from '../../scripts/translate/check.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
+// Without data/processed (GitHub's runners: gate-web.yml) these tests skip, as the other data tests do (add-on 0072-add260).
+const HAVE_QURAN = fs.existsSync(path.join(ROOT, 'data/processed/quran.jsonl'))
 const rows = [
   { sura: 2, aya: 1, text: 'اول ثاني ثالث رابع خامس سادس سابع' },
   { sura: 2, aya: 2, text: 'ثامن تاسع عاشر' },
@@ -51,7 +53,7 @@ describe('A1 batch 31 (decision 156): the Muyassar against the whole Quran', () 
     expect(quotedSpans({ partialQuotes: ['2:1'] }, ayahText)[0].words).toHaveLength(7)
   })
 
-  it('the row checker: an error in a new or changed row, a warning in a published one as it is', async () => {
+  it.skipIf(!HAVE_QURAN)('the row checker: an error in a new or changed row, a warning in a published one as it is', async () => {
     const AR = 'وقال اول ثاني ثالث رابع خامس سادس سابع لقومه.'
     const DE = ['Und er sagte zu seinem Volk etwas, das sie nicht verstanden und das sie ablehnten.']
     const ayahText = (ref: string) => rows.find((r) => `${r.sura}:${r.aya}` === ref)?.text

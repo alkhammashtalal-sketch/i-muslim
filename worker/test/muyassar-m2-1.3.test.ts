@@ -36,7 +36,10 @@ const read = (p: string) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8
 
 // decision 163: each humanQuotes entry names the Arabic it says; these tests quote real ayat of the data by a human text of their own
 let realAyah: Map<string, string> | null = null
+// Without data/processed (GitHub's runners: gate-web.yml) these tests skip, as the other data tests do (add-on 0072-add260).
+const HAVE_QURAN = fs.existsSync(path.join(ROOT, 'data/processed/quran.jsonl'))
 const ayahOf = (ref: string) => {
+  if (!HAVE_QURAN) return '' // a describe's body calls it at collection; its tests skip below
   if (!realAyah) {
     realAyah = new Map()
     for (const l of fs.readFileSync(path.join(ROOT, 'data/processed/quran.jsonl'), 'utf8').split('\n')) if (l.trim()) { const r = JSON.parse(l); realAyah.set(`${r.sura}:${r.aya}`, r.text) }
@@ -142,7 +145,7 @@ describe('A1 batch 1: the checker of the Muyassar drafts', () => {
     expect((await errorsOf(row('am', 'quran:1:1', ar, ['እንዲሁም Allah መሐሪና አዛኝ ነው።'], back, G), 'am', c)).join()).toMatch(/Latin letters in Amharic/)
   })
 
-  it('gives an ayah the Muyassar quotes by its human translation from our data, never translated', async () => {
+  it.skipIf(!HAVE_QURAN)('gives an ayah the Muyassar quotes by its human translation from our data, never translated', async () => {
     const ar = 'ثم قال تعالى: {رَبَّنَا ظَلَمْنَا أَنْفُسَنَا (7:23)} فتاب الله عليه.'
     const human = 'Unser Herr, wir haben uns selbst Unrecht zugefügt.'
     const c = ctxFor('de', { 'quran:1:1': ar }, { '7:23': `Sie (beide) sagten: „${human} Und …“` })
@@ -154,7 +157,7 @@ describe('A1 batch 1: the checker of the Muyassar drafts', () => {
     expect((await errorsOf(row('de', 'quran:1:1', ar, s, b, { humanQuotes: [{ ...q, text: 'Unser Herr, wir haben gesündigt.' }] }), 'de', c)).join()).toMatch(/not in german_rwwad 7:23|verbatim/)
   })
 
-  it('review 34 (ms 3:168): a span cited by its reference in the text with no humanQuotes or partialQuotes entry is refused', async () => {
+  it.skipIf(!HAVE_QURAN)('review 34 (ms 3:168): a span cited by its reference in the text with no humanQuotes or partialQuotes entry is refused', async () => {
     // made-up Muyassar-like text with no braces: the Muyassar repeats the ayah's words unmarked, and the translation cites a human span
     const ar = 'ثم دعا الأبوان ربهما معترفين بذنبهما نادمين على ما كان منهما، فتاب الله عليهما وغفر لهما.'
     const human = 'Unser Herr, wir haben uns selbst Unrecht zugefügt.'
@@ -199,7 +202,7 @@ describe('A1 batch 1: the checker of the Muyassar drafts', () => {
   })
 })
 
-describe('A1 batch 5 (decision 47): a verbatim human translation of a quoted ayah is exempt from the exclamation and length guards', () => {
+describe.skipIf(!HAVE_QURAN)('A1 batch 5 (decision 47): a verbatim human translation of a quoted ayah is exempt from the exclamation and length guards', () => {
   // made-up Muyassar-like text with a made-up quoted ayah (not a source text)
   const ar = 'فقال الله تعالى: {نص آية مصطنع قصير (7:23)} فاستجاب له.'
   // the human text: long, with an exclamation mark, as a human translator may write it
@@ -259,7 +262,7 @@ describe('A1 batch 5 (decision 47): a verbatim human translation of a quoted aya
   })
 })
 
-describe('A1 batch 8 (decision 65): the Muyassar repeats a whole ayah with no mark', () => {
+describe.skipIf(!HAVE_QURAN)('A1 batch 8 (decision 65): the Muyassar repeats a whole ayah with no mark', () => {
   // a made-up Muyassar-like sentence repeating the made-up AYAH whole, then explaining it (not source texts)
   const ar = 'نص آية مصطنع للاختبار وحده، أي: كلام كتبناه للتجربة وحدها لا لغيرها من الأغراض.'
   const human = { ms: 'Teks ayat rekaan untuk ujian sahaja', ur: 'صرف آزمائش کے لیے بنائی گئی آیت کا متن' }
@@ -302,11 +305,11 @@ describe('A1 batch 9 (decision 74): a human translation with a footnote mark is 
       expect(shownMeaning(t), t).toBe(meaningOf({ meaning: { lang: 'pt', text: t, translator: 'x', footnotes: null }, text_en: null }, 'pt')!.text)
   })
 
-  it('passes the quote equal to the shown form, its exclamation mark exempt (decision 47)', async () => {
+  it.skipIf(!HAVE_QURAN)('passes the quote equal to the shown form, its exclamation mark exempt (decision 47)', async () => {
     expect(await errorsOf(mk(shown), 'pt', c)).toEqual([])
   })
 
-  it('refuses the quote cut before the mark (a prefix), and the quote with the mark left in', async () => {
+  it.skipIf(!HAVE_QURAN)('refuses the quote cut before the mark (a prefix), and the quote with the mark left in', async () => {
     const cut = (await errorsOf(mk('Texto de prova;'), 'pt', c)).join()
     expect(cut).toMatch(/not the whole of portuguese_nasr 1:1 as the app shows it/)
     const kept = (await errorsOf(mk(raw), 'pt', c)).join()
@@ -348,7 +351,7 @@ describe('decision 160: a part of a human translation with a footnote mark is ac
     expect(partOfMarked(t, 'Depois vem')).toBe(false) // a mark with a space before and none after: refused on both sides
   })
 
-  it('the checker passes such a part, and still refuses a span that holds a mark or stops at one', async () => {
+  it.skipIf(!HAVE_QURAN)('the checker passes such a part, and still refuses a span that holds a mark or stops at one', async () => {
     expect(await errorsOf(mk('Primeira parte do texto de prova,'), 'pt', c)).toEqual([])
     expect(await errorsOf(mk('terceira parte do'), 'pt', c)).toEqual([])
     expect((await errorsOf(mk('segunda parte'), 'pt', c)).join()).toMatch(/not the whole of portuguese_nasr 1:1/)
