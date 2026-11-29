@@ -33,9 +33,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { ref: '${{ inputs.ref || github.sha }}', fetch-depth: 2 }
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with: { node-version: '24' }
       - run: cd web && npm ci
       - run: cd worker && npm ci
@@ -53,9 +53,9 @@ jobs:
     timeout-minutes: 30
     steps:
       # the whole history: adhkar-grade-langs-0072-add160 reads files as they were at 9a44ce3f (git show)
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { ref: '${{ inputs.ref || github.sha }}', fetch-depth: 0 }
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with: { node-version: '24' }
       - run: cd web && npm ci && npx tsc -b
       - run: cd worker && npm ci && npm run typecheck && npx vitest run
@@ -69,9 +69,9 @@ jobs:
       matrix:
         shard: [1, 2, 3, 4, 5, 6, 7, 8]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { ref: '${{ inputs.ref || github.sha }}' }
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with: { node-version: '24' }
       - run: cd web && npm ci && npx playwright install --with-deps chrome
       - name: Specs on vite with the v11 server
@@ -88,7 +88,7 @@ jobs:
           npm run build
           (npx vite preview --port 8804 --strictPort &) ; sleep 4
           BASE_URL=http://localhost:8804 npx playwright test $PREV --shard=${{ matrix.shard }}/8 --retries=1 --reporter=list,json > ../pw-prev-${{ matrix.shard }}.json || echo "preview specs failed" >> ../failed.txt
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:
           name: playwright-shard-${{ matrix.shard }}
