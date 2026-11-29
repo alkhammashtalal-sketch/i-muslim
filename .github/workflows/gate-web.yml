@@ -59,11 +59,12 @@ jobs:
         with: { node-version: '24' }
       - run: cd web && npm ci && npx tsc -b
       - run: cd worker && npm ci && npm run typecheck && npx vitest run
-  # Eight shards and three hours each (gate 46186222488 on build 33: two of four shards were cancelled at 90 minutes, the
-  # lessons' specs taking some 8 minutes a language); 8 + 2 jobs stay under the Free plan's 20 concurrent jobs.
+  # Eight shards of up to 350 minutes (GitHub's limit is 6 hours a job): a spec file stays in one shard, and the
+  # lessons' specs take some 8 minutes a language, so shards 1 and 4 ran past 90 (run 46186222488) and 180 minutes
+  # (run 46267668948). 8 + 2 jobs stay under the Free plan's 20 concurrent jobs.
   playwright:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 350
     strategy:
       fail-fast: false
       matrix:
@@ -73,6 +74,8 @@ jobs:
         with: { ref: '${{ inputs.ref || github.sha }}' }
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with: { node-version: '24' }
+      # the worker's packages too: npm run build (the preview pass) runs the i18n gate, which needs them (run 46267668948)
+      - run: cd worker && npm ci
       - run: cd web && npm ci && npx playwright install --with-deps chrome
       - name: Specs on vite with the v11 server
         run: |
