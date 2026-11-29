@@ -2,7 +2,9 @@ export type Lang = 'ar' | 'en' | 'ur' | 'id' | 'ms' | 'tr' | 'fr' | 'es' | 'bn' 
 /** `ml`: the content language of the ayat's meanings when it differs from the interface language (reply 0033 §أ1). */
 /** canWait: the client understands «in review» (PendingResponse) and asks by the id. Without it (the apps released before
  *  the queue: iOS 1.0.0) the answer comes in the reply as before, never «pending» (worker/src/queue.ts). */
-export type AskRequest = { q: string; lang: Lang; simple?: boolean; ml?: string; canWait?: boolean }
+/** prev (add-on 0072-add262 §1, fix «clarify»): the one question asked just before, when the reader taps a suggestion of
+ *  an abstain's `clarify`; searched with q, the answer verified in full. One step only, no memory beyond it. */
+export type AskRequest = { q: string; lang: Lang; simple?: boolean; ml?: string; canWait?: boolean; prev?: string }
 export type Cite = string // passage id, e.g. "quran:2:255"
 export type Sentence = { text: string; cites: Cite[] }
 export type Quote = {
@@ -67,7 +69,15 @@ export type FatwaQuote = {
   url: string
   series?: string // where it was given («نور على الدرب», «لقاء الباب المفتوح [104]»)
 }
-export type AbstainResponse = { type: 'abstain'; message: string; link: string }
+/** clarify (add-on 0072-add262 §1, fix «clarify», off by default): the abstain as it is, with what may bring the reader
+ *  closer, all stored text: `choices` questions and titles read from D1 or the app's fixed suggestions letter for letter
+ *  (the model only chose their ids), `near` the nearest ayat and hadiths verbatim from D1 with `verified`, and `prev`
+ *  the question to send back as AskRequest.prev with a choice. Apps that do not know the field ignore it. */
+export type AbstainResponse = { type: 'abstain'; message: string; link: string; clarify?: Clarify }
+/** src: where the text is stored. fatwa: a general fatwa's own title (fatwas.title); hadith: HadeethEnc's own title of
+ *  the hadith in the reader's language, else Arabic (hadiths.title); suggestion: the app's suggested questions. */
+export type ClarifyChoice = { id: string; text: string; src: 'fatwa' | 'hadith' | 'suggestion'; lang: string }
+export type Clarify = { choices: ClarifyChoice[]; near?: Quote[]; prev: string }
 /** «هل حديث كذا صحيح؟» (reply 0048, Talal 14 October 09:25): the hadith the question quotes, found in HadeethEnc,
  *  with its grade as written there, its takhrij and its link; no judgement of ours and no model. `message` is the
  *  fixed line «درجته في موسوعة الأحاديث النبوية: …» in the interface language. A quote not found → a referral. */

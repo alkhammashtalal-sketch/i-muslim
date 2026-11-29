@@ -12,5 +12,7 @@
   "maxTokensBlock": 60,
   "maxTokensUnderstand": 160,
   "_maxTokensUnderstand": "Reply 0071 §2.3, fix «understand»: the search step returns {kind, terms, quote}, Arabic search words only.",
-  "_maxTokensBlock": "0048-add8: the hadiths' block call returns {\"ids\": [...]} only, at most two ids."
+  "_maxTokensBlock": "0048-add8: the hadiths' block call returns {\"ids\": [...]} only, at most two ids.",
+  "maxTokensClarify": 80,
+  "_maxTokensClarify": "Add-on 0072-add262 §1, fix «clarify»: on an abstain only, {\"questions\": [labels], \"aspects\": [labels]}, at most 3 and 4 short labels."
 }

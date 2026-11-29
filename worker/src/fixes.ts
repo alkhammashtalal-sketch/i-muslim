@@ -10,9 +10,12 @@
 //   hadith-answer: the hadiths the block kept answer alone when the ayat and creed passages do not (0071 §2.1, measured)
 //   fatwa-ref:  a personal case stays referred, with one published fatwa on a general question of the same matter,
 //               chosen by the model among those found and shown verbatim (reply 0072 item 13, 0069-add6 §2 ب; src/fatwa.ts)
+//   clarify:    an abstain stays as it is, and may carry stored questions and near texts the model chose by label, and a
+//               tapped choice comes back with the question before it, `prev`, searched with it (add-on 0072-add262 §1;
+//               src/clarify.ts)
 import type { Env } from './index'
 
-export const FIXES = ['level', 'phrase', 'understand', 'grade-tr', 'grade-near', 'evidence', 'hadith-answer', 'fatwa-ref'] as const
+export const FIXES = ['level', 'phrase', 'understand', 'grade-tr', 'grade-near', 'evidence', 'hadith-answer', 'fatwa-ref', 'clarify'] as const
 export type Fix = (typeof FIXES)[number]
 export type Fixes = ReadonlySet<Fix>
 
@@ -24,8 +27,9 @@ export function fixesOf(env: Env, override?: unknown): Fixes {
   return parse((env.ASK_FIXES ?? '').split(','))
 }
 
-/** The fixes that change only a referral, which is never cached (rule 8): not part of the key, so turning one on does
- *  not set every cached answer aside (add-on 0072-add69 §2: fatwa-ref on next without emptying «اسأل»'s cache). */
-const REFERRAL_ONLY: readonly Fix[] = ['fatwa-ref']
+/** The fixes that change only a referral or an abstain, which are never cached (rule 8): not part of the key, so turning
+ *  one on does not set every cached answer aside (add-on 0072-add69 §2: fatwa-ref on next without emptying «اسأل»'s
+ *  cache). «clarify» (add262): its follow-up is searched as `prev` and the question together, a key of their own. */
+const REFERRAL_ONLY: readonly Fix[] = ['fatwa-ref', 'clarify']
 /** Part of the answers' cache key, so an answer made with a fix is never served without it, nor the other way round. */
 export const fixesKey = (f: Fixes) => [...f].filter((x) => !REFERRAL_ONLY.includes(x)).sort().join(',')

@@ -24,6 +24,9 @@ export type RetrieveResult = {
   topHadithScore?: number
   /** The hadiths' block (0048-add8): its candidates, apart from the passages; empty with the hadiths off. */
   hadiths?: Retrieved[]
+  /** The hadiths nearest by meaning whatever their score (add-on 0072-add262 §1, fix «clarify»): offered to the reader
+   *  as near texts when the question abstains, never to an answer; empty with the hadiths off. */
+  nearHadiths?: string[]
   topics: string[]
   rowsRead: number
 }
@@ -332,6 +335,7 @@ function fuse(b: SearchBase, ul: UnderstoodLists, opts: RetrieveOptions): Retrie
     topVectorScore,
     topHadithScore,
     hadiths,
+    nearHadiths: withHadith ? [...hbest.keys()].slice(0, cfg.hadithBlock.candidates) : [],
     topics: b.topics,
     rowsRead: b.rowsRead + ul.read,
   }
