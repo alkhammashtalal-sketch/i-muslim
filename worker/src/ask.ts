@@ -53,7 +53,7 @@ import { d1Lookup, guardReferralFatwa, guardSentences, logGuard, type GuardNote 
 import { hadithRetrievalOn, retrieve, searchBase, type RetrieveResult, type SearchBase } from './retrieve'
 import { callFailed, NeedModel, QUEUE_NAME, queueOn, type JobInput } from './queue'
 import { verify } from './verify'
-import { clarifyCandidates, clarifyChosen, clarifyMessages } from './clarify'
+import { clarifyAspects, clarifyCandidates, clarifyChosen, clarifyMessages } from './clarify'
 
 export const ALIFTA_URL = 'https://www.alifta.gov.sa'
 // Every language of the registry (shared/langs.ts): the ten, and the later ones whose few texts the Worker sends are in
@@ -367,7 +367,7 @@ async function gateCReply(
 
 /** What the evaluation runner reads of the fix «clarify»: the route the abstain came by, how many of each were offered,
  *  the labels' result, the call's tokens, and why none was asked for or none came back. */
-type ClarifyNote = { route: 'threshold' | 'answerable' | 'card'; offered: { questions: number; aspects: number }; chosen: { choices: string[]; near: string[] }; usage?: { in: number; out: number }; error?: string }
+type ClarifyNote = { route: 'threshold' | 'answerable' | 'card'; offered: { questions: number; aspects: number }; chosen: { choices: string[]; near: string[]; aspects?: string[] }; usage?: { in: number; out: number }; error?: string }
 
 /** Fix «clarify» (add-on 0072-add262 §1; src/clarify.ts): the abstain as it is, then, from what its own search found,
  *  stored questions and near texts chosen by one small call by label (after the new-call limits). The choices' text is
@@ -402,9 +402,11 @@ async function withClarify(
   const meanings = await meaningsOf(env, near.filter((x) => x.kind === 'ayah').map((x) => x.id), ml)
   for (const x of near) if (meanings.has(x.id)) x.meaning = meanings.get(x.id)
   const shown = near.filter((x) => x.verified)
-  note.chosen = { choices: chosen.choices.map((x) => x.id), near: shown.map((x) => x.id) }
+  // The chosen fatwas' own subtopics, the aspects of «يسأل ليفهم ثم يجيب» (add-on 0072-add265); no call of their own.
+  const aspects = clarifyAspects(chosen.choices, c.categories, asked)
+  note.chosen = { choices: chosen.choices.map((x) => x.id), near: shown.map((x) => x.id), ...(aspects.length ? { aspects: aspects.map((x) => x.id) } : {}) }
   if (!chosen.choices.length && !shown.length) return { res: base, note }
-  const clarify: Clarify = { choices: chosen.choices, ...(shown.length ? { near: shown } : {}), prev: { q: asked, ids: [], clarify: true } }
+  const clarify: Clarify = { choices: chosen.choices, ...(aspects.length ? { aspects } : {}), ...(shown.length ? { near: shown } : {}), prev: { q: asked, ids: [], clarify: true } }
   return { res: { ...base, clarify }, note }
 }
 

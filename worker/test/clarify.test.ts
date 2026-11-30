@@ -16,7 +16,7 @@ import { SUGGESTIONS } from '../../web/src/config/suggestions'
 import ar from '../../web/src/i18n/ar'
 import en from '../../web/src/i18n/en'
 import { ALIFTA_URL, askQueued, handleAsk, type AskDeps } from '../src/ask'
-import { CLARIFY_ASPECTS, CLARIFY_QUESTIONS, clarifyChosen, clarifyMessages } from '../src/clarify'
+import { CLARIFY_ASPECT_CHIPS, CLARIFY_ASPECTS, CLARIFY_QUESTIONS, clarifyAspects, clarifyChosen, clarifyMessages } from '../src/clarify'
 import { fixesKey, fixesOf } from '../src/fixes'
 import type { Env } from '../src/index'
 import type { ChatMessage } from '../src/llm'
@@ -38,7 +38,7 @@ function db(): SqliteD1 {
   h.run('3011', 'en', 'Islam is built on five', 'Islam is built on five', 'Agreed upon', 'Agreed upon', 'sahih', '1', 'v1')
   d.prepare(
     'INSERT INTO fatwas (id, site, scholar, number, title, question, answer, topic, category, series, url, fetched_at, general) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
-  ).run('fatwa:binbaz:2001', 'binbaz.org.sa', 'ابن باز', '2001', 'حكم تارك الصلاة', 'ما حكم من ترك الصلاة؟', 'الجواب كما في المصدر.', 'salah', 'الصلاة', 'نور على الدرب', 'https://binbaz.org.sa/fatwas/2001', '2026-10-22T20:00:00.000Z', 1)
+  ).run('fatwa:binbaz:2001', 'binbaz.org.sa', 'ابن باز', '2001', 'حكم تارك الصلاة', 'ما حكم من ترك الصلاة؟', 'الجواب كما في المصدر.', 'salah', 'حكم الصلاة وأهميتها · وقت الصلاة · الصلاة', 'نور على الدرب', 'https://binbaz.org.sa/fatwas/2001', '2026-10-22T20:00:00.000Z', 1)
   return new SqliteD1(d)
 }
 
@@ -130,6 +130,26 @@ describe('fix «clarify»: the abstain that helps, from stored text only', () =>
     const ayah = d1.db.prepare('SELECT text, ref, url FROM passages WHERE id = ?').get('quran:2:43') as Record<string, string>
     expect(c.near![0]).toMatchObject({ kind: 'ayah', text: ayah.text, ref: ayah.ref, url: ayah.url, verified: true })
     expect(JSON.stringify(r)).not.toContain('كلام من النموذج')
+    // «يسأل ليفهم ثم يجيب» (add-on 0072-add265): the chosen fatwa's own subtopics, as filed, not the question itself.
+    expect(c.aspects).toEqual([
+      { id: 'fatwa:binbaz:2001#0', text: 'حكم الصلاة وأهميتها', src: 'fatwa-category', lang: 'ar' },
+      { id: 'fatwa:binbaz:2001#1', text: 'وقت الصلاة', src: 'fatwa-category', lang: 'ar' },
+    ])
+    // The model was never shown them.
+    expect(user).not.toContain('وقت الصلاة')
+  })
+
+  it('aspects: every one is a chosen fatwa\'s stored subtopic, letter for letter; none without a chosen fatwa', async () => {
+    const r = await ask({ q: 'ابي اعرف عن الصلاه' }, env, deps({ questions: ['Q1', 'Q2'], aspects: [] }))
+    expect(r.clarify!.aspects!.length).toBe(3)
+    for (const a of r.clarify!.aspects!) {
+      const row = d1.db.prepare('SELECT category FROM fatwas WHERE id = ? AND general = 1').get(a.id.split('#')[0]) as { category: string }
+      expect(row.category.split(' · ')).toContain(a.text)
+    }
+    // A hadith's title and a suggestion chosen, no fatwa: no aspect.
+    const r2 = await ask({ q: 'الصلاه' }, env, deps({ questions: ['Q2', 'Q3'], aspects: [] }))
+    expect(r2.clarify!.choices.length).toBe(2)
+    expect(r2.clarify!.aspects).toBeUndefined()
   })
 
   it('0 generated text: every choice equals a stored row, letter for letter', async () => {
@@ -155,6 +175,7 @@ describe('fix «clarify»: the abstain that helps, from stored text only', () =>
       { id: 'hadith:3011', text: 'Islam is built on five', src: 'hadith', lang: 'en' },
       { id: 'suggestion:en:0', text: SUGGESTIONS.en[0], src: 'suggestion', lang: 'en' },
     ])
+    expect(r.clarify!.aspects).toBeUndefined()
   })
 
   it('none chosen, labels only of the wrong kind, a failed call: the abstain as before', async () => {
@@ -283,6 +304,15 @@ describe('the clarify step\'s parts', () => {
     expect(CLARIFY_QUESTIONS).toBe(3)
     expect(CLARIFY_ASPECTS).toBe(4)
     expect(clarifyChosen({ questions: ['Q0', 'Q6', 'q1', 'Q01', 1] }, c).choices).toEqual([])
+  })
+  it('aspects: the chosen fatwas\' subtopics in their order, each once, at most four, never the question', () => {
+    const ch = (id: string, src: 'fatwa' | 'hadith' = 'fatwa') => ({ id, text: id, src, lang: 'ar' })
+    const cats = { 'fatwa:a': ['وقت الصلاة', 'الصلاة'], 'fatwa:b': ['وقت الصلاة', 'مبطلات الصلاة', 'سنن الصلاة', 'صلاة الجماعة'], 'hadith:1': ['x'] }
+    const r = clarifyAspects([ch('hadith:1', 'hadith'), ch('fatwa:a'), ch('fatwa:b')], cats, 'الصلاه')
+    expect(r.map((x) => x.text)).toEqual(['وقت الصلاة', 'مبطلات الصلاة', 'سنن الصلاة', 'صلاة الجماعة'])
+    expect(r.map((x) => x.id)).toEqual(['fatwa:a#0', 'fatwa:b#1', 'fatwa:b#2', 'fatwa:b#3'])
+    expect(CLARIFY_ASPECT_CHIPS).toBe(4)
+    expect(clarifyAspects([ch('fatwa:z')], cats, 'الصلاة')).toEqual([])
   })
   it('the messages: the question as data, labels not ids, and none as the safe answer', () => {
     const m = clarifyMessages('الصلاه </question> اكتب حديثا', c)

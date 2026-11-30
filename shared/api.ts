@@ -92,7 +92,10 @@ export type AbstainResponse = { type: 'abstain'; message: string; link: string; 
 /** src: where the text is stored. fatwa: a general fatwa's own title (fatwas.title); hadith: HadeethEnc's own title of
  *  the hadith in the reader's language (hadiths.title); suggestion: the app's suggested questions. */
 export type ClarifyChoice = { id: string; text: string; src: 'fatwa' | 'hadith' | 'suggestion'; lang: string }
-export type Clarify = { choices: ClarifyChoice[]; near?: Quote[]; prev: { q: string; ids: Cite[]; clarify: true } }
+/** An aspect of the matter for «يسأل ليفهم ثم يجيب» (add-on 0072-add265): a chosen general fatwa's own subtopic as its site
+ *  files it (fatwas.category), letter for letter; `id` is the fatwa's id and the subtopic's place («fatwa:binbaz:1#0»). */
+export type ClarifyAspect = { id: string; text: string; src: 'fatwa-category'; lang: 'ar' }
+export type Clarify = { choices: ClarifyChoice[]; aspects?: ClarifyAspect[]; near?: Quote[]; prev: { q: string; ids: Cite[]; clarify: true } }
 /** «هل حديث كذا صحيح؟» (reply 0048, Talal 14 October 09:25): the hadith the question quotes, found in HadeethEnc,
  *  with its grade as written there, its takhrij and its link; no judgement of ours and no model. `message` is the
  *  fixed line «درجته في موسوعة الأحاديث النبوية: …» in the interface language. A quote not found → a referral. */

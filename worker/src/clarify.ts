@@ -11,9 +11,10 @@
 // as before. Never cached (an abstain is not). Off unless named (src/fixes.ts). A choice tapped comes back with the fix
 // «followup»'s own `prev` (src/followup.ts), with no ids and marked clarify: with «clarify» on, it is searched with the
 // question before it (src/ask.ts).
-import type { ClarifyChoice, Lang } from '../../shared/api'
+import type { ClarifyAspect, ClarifyChoice, Lang } from '../../shared/api'
 import { SUGGESTIONS } from '../../web/src/config/suggestions'
 import { findFatwas } from './fatwa'
+import { normalizeArabic } from './lib/normalize'
 import type { Env } from './index'
 import type { ChatMessage } from './llm'
 import type { RetrieveResult } from './retrieve'
@@ -24,12 +25,16 @@ export const CLARIFY_ASPECTS = 4
 export const CLARIFY_NEAR = 8
 /** How many hadiths' titles are offered as questions. */
 export const CLARIFY_TITLES = 5
+/** How many aspects (the chosen fatwas' own subtopics) are returned for «يسأل ليفهم ثم يجيب». */
+export const CLARIFY_ASPECT_CHIPS = 4
 
 /** A question offered: its text as stored, where it is stored, and in which language. */
 export type QCandidate = ClarifyChoice
 /** A text offered: a passage of D1 by its id (an ayah or a hadith), with what the model reads of it. */
 export type ACandidate = { id: string; text: string; textEn: string | null }
-export type Candidates = { questions: QCandidate[]; aspects: ACandidate[]; rowsRead: number; fatwaError?: string }
+/** categories: each offered fatwa's own subtopics as its site files it (fatwas.category, « · »-joined), by its id: the
+ *  aspects of a chosen fatwa (clarifyAspects), never offered to the model. */
+export type Candidates = { questions: QCandidate[]; aspects: ACandidate[]; categories: Record<string, string[]>; rowsRead: number; fatwaError?: string }
 
 type PassageRow = { id: string; kind: string; text: string; text_en: string | null }
 
@@ -42,6 +47,7 @@ export async function clarifyCandidates(env: Env, q: string, lang: Lang, r: Retr
   let rowsRead = 0
   let fatwaError: string | undefined
   const questions: QCandidate[] = []
+  const categories: Record<string, string[]> = {}
 
   // (أ) The general fatwas nearest the question, their own titles. Arabic only: they are in Arabic, and a reader of
   // another language would meet a text in a language not theirs (CLAUDE.md §1).
@@ -49,7 +55,11 @@ export async function clarifyCandidates(env: Env, q: string, lang: Lang, r: Retr
     try {
       const f = await findFatwas(env, q)
       rowsRead += f.rowsRead
-      for (const row of f.rows) if (row.title.trim()) questions.push({ id: row.id, text: row.title, src: 'fatwa', lang: 'ar' })
+      for (const row of f.rows) {
+        if (!row.title.trim()) continue
+        questions.push({ id: row.id, text: row.title, src: 'fatwa', lang: 'ar' })
+        categories[row.id] = (row.category ?? '').split(' · ').filter((x) => x.trim())
+      }
     } catch (e) {
       fatwaError = String(e instanceof Error ? e.message : e).slice(0, 80)
     }
@@ -86,7 +96,7 @@ export async function clarifyCandidates(env: Env, q: string, lang: Lang, r: Retr
       if (row && ['ayah', 'hadith'].includes(row.kind)) aspects.push({ id: row.id, text: row.text, textEn: row.text_en })
     }
   }
-  return { questions, aspects, rowsRead, ...(fatwaError ? { fatwaError } : {}) }
+  return { questions, aspects, categories, rowsRead, ...(fatwaError ? { fatwaError } : {}) }
 }
 
 const clip = (s: string, n: number) => (s.length > n ? `${s.slice(0, n)} …` : s)
@@ -135,4 +145,21 @@ export function clarifyChosen(raw: unknown, c: Pick<Candidates, 'questions' | 'a
     choices: labels(o.questions, 'Q', c.questions.length, CLARIFY_QUESTIONS).map((i) => c.questions[i]),
     near: labels(o.aspects, 'A', c.aspects.length, CLARIFY_ASPECTS).map((i) => c.aspects[i].id),
   }
+}
+
+/** «يسأل ليفهم ثم يجيب» (Talal's vote, add-on 0072-add265: «الجوانب من عناوين الأبواب في المصادر»): the aspects of the
+ *  matter are the chosen general fatwas' own subtopics, as their site files them (fatwas.category, letter for letter),
+ *  in the order of the choices, each once, at most CLARIFY_ASPECT_CHIPS; none that is the question itself. Only of a
+ *  fatwa the model chose (so only in Arabic, where fatwas are offered); nothing written, no call of its own. */
+export function clarifyAspects(choices: QCandidate[], categories: Record<string, string[]>, q: string): ClarifyAspect[] {
+  const asked = normalizeArabic(q)
+  const out: ClarifyAspect[] = []
+  for (const ch of choices) {
+    if (ch.src !== 'fatwa') continue
+    ;(categories[ch.id] ?? []).forEach((text, i) => {
+      if (normalizeArabic(text) === asked || out.some((x) => x.text === text) || out.length >= CLARIFY_ASPECT_CHIPS) return
+      out.push({ id: `${ch.id}#${i}`, text, src: 'fatwa-category', lang: 'ar' })
+    })
+  }
+  return out
 }
