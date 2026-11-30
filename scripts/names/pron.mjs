@@ -283,7 +283,7 @@ export function cyrlUz(ph) {
 const DEVA = { b: 'ब', t: 'त', ṯ: 'स', j: 'ज', ḥ: 'ह', ḫ: 'ख़', d: 'द', ḏ: 'ज़', r: 'र', z: 'ज़', s: 'स', š: 'श', ṣ: 'स', ḍ: 'ज़', ṭ: 'त', ẓ: 'ज़', ġ: 'ग़', f: 'फ़', q: 'क़', k: 'क', l: 'ल', m: 'म', n: 'न', h: 'ह', w: 'व', y: 'य' }
 const DEVA_IND = { a: ['अ', 'आ'], i: ['इ', 'ई'], u: ['उ', 'ऊ'] }
 const DEVA_SIGN = { a: ['', 'ा'], i: ['ि', 'ी'], u: ['ु', 'ू'] }
-export function deva(ph) {
+export function deva(ph, opts = {}) {
   let s = ''
   const steps = walk(ph)
   for (let i = 0; i < steps.length; i++) {
@@ -293,7 +293,9 @@ export function deva(ph) {
     else if (x.c === 'ʾ' || x.c === 'ʿ') s += x.kind === 'cv' ? DEVA_IND[x.v][+x.long] : x.end ? '' : 'अ'
     else if (x.kind === 'cv') s += DEVA[x.c] + DEVA_SIGN[x.v][+x.long]
     // the virama on a doubled consonant, and in a cluster that ends the word («मुल्क», «वित्र»)
-    else s += DEVA[x.c] + (x.gem || (steps[i + 1]?.kind === 'coda') ? '्' : '')
+    // `opts.coda` (a dhikr's sentence, add-on 0072-add266 §2ج): the virama on every consonant with no vowel inside a
+    // word too («अस्तव्दिउ»), so no inherent a is read between two consonants; a name keeps its reviewed spelling
+    else s += DEVA[x.c] + (x.gem || (steps[i + 1]?.kind === 'coda') || (opts.coda && !x.end) ? '्' : '')
   }
   return s
 }
@@ -304,7 +306,7 @@ export function deva(ph) {
 const BENG = { b: 'ব', t: 'ত', ṯ: 'স', j: 'জ', ḥ: 'হ', ḫ: 'খ', d: 'দ', ḏ: 'য', r: 'র', z: 'য', s: 'স', š: 'শ', ṣ: 'স', ḍ: 'য', ṭ: 'ত', ẓ: 'য', ġ: 'গ', f: 'ফ', q: 'ক', k: 'ক', l: 'ল', m: 'ম', n: 'ন', h: 'হ' }
 const BENG_IND = { a: ['আ', 'আ'], i: ['ই', 'ঈ'], u: ['উ', 'ঊ'] }
 const BENG_SIGN = { a: ['া', 'া'], i: ['ি', 'ী'], u: ['ু', 'ূ'] }
-export function beng(ph) {
+export function beng(ph, opts = {}) {
   let s = ''
   let lastV = ''
   const steps = walk(ph)
@@ -339,7 +341,9 @@ export function beng(ph) {
       const iyy = finalIyy(i)
       s += BENG[x.c] + (iyy ? 'ী' : BENG_SIGN[x.v][+x.long])
       if (iyy) i += 2
-    } else s += BENG[x.c] + (x.gem ? '্' : '')
+    // `opts.coda` (a dhikr's sentence, add-on 0072-add266 §2ج): the hasanta on every consonant with no vowel inside a
+    // word too, so the inherent ô is not read there; a name keeps its reviewed spelling
+    } else s += BENG[x.c] + (x.gem || (opts.coda && !x.end) ? '্' : '')
   }
   return s
 }
