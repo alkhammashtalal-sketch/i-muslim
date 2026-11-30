@@ -99,7 +99,8 @@ for (const lang of ['ar', 'en'] as const) {
     // «صوت تنبيه الصلاة»: the three, each with «استمع».
     for (const c of ['system', 'calm', 'adhan']) await expect(alerts.getByTestId(`alert-sound-${c}-listen`)).toBeVisible()
     // Fajr: the seven choices, «استمع» beside the five that make a sound, none beside vibrate and silent.
-    await expect(panel.getByRole('radio')).toHaveCount(7)
+    // (the muezzin's choice below is a radio too: the seven are the sound rows)
+    await expect(panel.locator('.sound-rows').getByRole('radio')).toHaveCount(7)
     for (const m of ['system', 'full', 'short', 'calm', 'spoken']) await expect(panel.getByTestId(`adhan-fajr-mode-${m}-listen`)).toBeVisible()
     for (const m of ['vibrate', 'silent']) await expect(panel.getByTestId(`adhan-fajr-mode-${m}-listen`)).toHaveCount(0)
     // Every «استمع» is at least 44 px to touch, and nothing is wider than the screen.
