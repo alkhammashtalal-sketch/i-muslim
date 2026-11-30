@@ -501,14 +501,17 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
     if (preview) return
     const root = document.documentElement
     root.dataset.homeLook = 'mihrab'
+    // add265 §2: the page's ground under the scroll as well (mihrab.css), for the bounce past its ends
+    root.dataset.homeBase = S.base === 'paper' ? 'paper' : 'sky'
     // the hero's own header replaces the app's top bar only when this look's hero is drawn
     if (home && (S.hero.startsWith('mihrab-') || skinOf('hero', S.hero)?.chunk !== 'main')) root.dataset.homeMihrab = ''
     else delete root.dataset.homeMihrab
     return () => {
       delete root.dataset.homeLook
+      delete root.dataset.homeBase
       delete root.dataset.homeMihrab
     }
-  }, [home, S.hero, preview])
+  }, [home, S.hero, S.base, preview])
 
   // the scale: the board's 430 to the column's width; motion only on screen, in front, and not at rest
   const outer = useRef<HTMLDivElement>(null)
