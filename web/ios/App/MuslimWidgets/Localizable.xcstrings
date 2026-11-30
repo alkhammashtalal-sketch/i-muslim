@@ -482,235 +482,235 @@
         "ak" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Paw adhkar a wopɛ sɛ ɛbɛda adi no, na hyehyɛ wɔn sɛdeɛ wopɛ."
+            "value" : "Paw adhkar a wopɛ sɛ ɛbɛda adi no, anaa nnpaw biara na ne nyinaa bɛda adi. Wɔn nhyehyɛeɛ yɛ deɛ wode si hɔ wɔ app no mu."
           }
         },
         "am" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "የሚታዩትን አዝካሮች ይምረጡ እና በሚፈልጉት ቅደም ተከተል ያስቀምጧቸው።"
+            "value" : "የሚታዩትን አዝካሮች ይምረጡ፣ ወይም ሁሉም እንዲታዩ ምንም አይምረጡ። ቅደም ተከተላቸው በመተግበሪያው ውስጥ ያስቀመጡት ነው።"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "اختر الأذكار التي تظهر، ورتّبها كما تحب."
+            "value" : "اختر الأذكار التي تظهر، أو لا تختر شيئًا لتظهر كلها. وترتيبها هو الذي تضعه في التطبيق."
           }
         },
         "az" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Göstəriləcək zikrləri seçin və istədiyiniz sıraya düzün."
+            "value" : "Göstəriləcək zikrləri seçin, ya da hamısı üçün heç birini seçməyin. Onların sırası tətbiqdə təyin etdiyiniz sıradır."
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "কোন যিকির দেখাবে তা বেছে নিন এবং আপনার পছন্দমতো সাজান।"
+            "value" : "কোন যিকির দেখাবে তা বেছে নিন, অথবা সবগুলো দেখাতে কোনোটিই বাছবেন না। এদের ক্রম আপনি অ্যাপে যেভাবে সাজান সেভাবেই।"
           }
         },
         "bs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Izaberite zikre koje želite prikazati i poredajte ih kako želite."
+            "value" : "Izaberite zikre koje želite prikazati ili nijedan da se prikažu svi. Njihov redoslijed je onaj koji postavite u aplikaciji."
           }
         },
         "ckb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ئەو زیکرانە هەڵبژێرە کە دەتەوێت پیشانی بدرێن، و بە ڕیزبەندی خۆت ڕیزیان بکە."
+            "value" : "ئەو زیکرانە هەڵبژێرە کە دەتەوێت پیشانی بدرێن، یان هیچیان هەڵمەبژێرە بۆ ئەوەی هەموویان پیشان بدرێن. ڕیزبەندییان ئەوەیە کە لە ئەپەکەدا دایدەنێیت."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wählen Sie die Adhkar aus, die angezeigt werden sollen, und ordnen Sie sie, wie Sie möchten."
+            "value" : "Wählen Sie die Adhkar aus, die angezeigt werden sollen, oder keine, um alle zu zeigen. Ihre Reihenfolge legen Sie in der App fest."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choose the adhkar to show and put them in the order you like."
+            "value" : "Choose the adhkar to show, or none for all of them. Their order is the one you set in the app."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elija los adhkar que quiere mostrar y ordénelos como prefiera."
+            "value" : "Elija los adhkar que quiere mostrar, o ninguno para mostrarlos todos. Su orden es el que usted fija en la aplicación."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "اذکاری را که می‌خواهید نشان داده شود انتخاب کنید و به ترتیب دلخواه بچینید."
+            "value" : "اذکاری را که می‌خواهید نشان داده شود انتخاب کنید، یا هیچ‌کدام را انتخاب نکنید تا همه نشان داده شوند. ترتیب آن‌ها همان است که در برنامه می‌چینید."
           }
         },
         "ff" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suɓo jikruuji ɗi feeñata, feewnu doggol majji no njiɗ-ɗaa."
+            "value" : "Suɓo jikruuji ɗi feeñata, walla hoto suɓo hay huunde ngam fof feeña. Doggol majji ko ngol mbaɗ-ɗaa e jaaɓngal ngal."
           }
         },
         "fil" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Piliin ang adhkar na ipapakita at ayusin ayon sa gusto mo."
+            "value" : "Piliin ang adhkar na ipapakita, o huwag pumili para maipakita lahat. Ang pagkakasunod-sunod nila ay ang itinakda mo sa app."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisissez les adhkar à afficher et classez-les comme vous le souhaitez."
+            "value" : "Choisissez les adhkar à afficher, ou aucun pour les afficher tous. Leur ordre est celui que vous fixez dans l’application."
           }
         },
         "ha" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zaɓi zikiran da za a nuna, kuma ka tsara su yadda kake so."
+            "value" : "Zaɓi zikiran da za a nuna, ko kada ka zaɓi kowanne don a nuna su duka. Tsarinsu shi ne wanda ka saita a cikin manhajar."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "दिखाने वाले अज़कार चुनें और उन्हें अपनी पसंद के क्रम में रखें।"
+            "value" : "दिखाने वाले अज़कार चुनें, या सब दिखाने के लिए कोई न चुनें। उनका क्रम वही है जो आप ऐप में रखते हैं।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pilih zikir yang ingin ditampilkan, lalu urutkan sesuai keinginan Anda."
+            "value" : "Pilih zikir yang ingin ditampilkan, atau jangan pilih apa pun untuk menampilkan semuanya. Urutannya mengikuti yang Anda atur di aplikasi."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scegli gli adhkar da mostrare e ordinali come preferisci."
+            "value" : "Scegli gli adhkar da mostrare, o nessuno per mostrarli tutti. Il loro ordine è quello che imposti nell’app."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "表示するズィクルを選び、好きな順に並べてください。"
+            "value" : "表示するズィクルを選んでください。何も選ばなければすべて表示されます。順番はアプリで設定したとおりです。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "보여 줄 아드카르를 고르고, 원하는 순서로 배열하세요."
+            "value" : "보여 줄 아드카르를 고르세요. 고르지 않으면 모두 보여 줍니다. 순서는 앱에서 정한 순서를 따릅니다."
           }
         },
         "lg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Londa adhkar ze gonjoolwa okulaga, obitegeke nga bw'oyagala."
+            "value" : "Londa adhkar ze gonjoolwa okulaga, oba tolondako n'emu zonna zirabikire. Engeri gye zitegekeddwamu y'eyo gy'oteeka mu appu."
           }
         },
         "ln" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pona adhkar oyo olingi komonisama, mpe tia yango na ndenge olingi."
+            "value" : "Pona adhkar oyo olingi komonisama, to kopona eloko te mpo ete nyonso emonana. Molongo na yango ezali oyo otii na application."
           }
         },
         "ml" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "കാണിക്കേണ്ട അദ്കാർ തിരഞ്ഞെടുത്ത് ഇഷ്ടമുള്ള ക്രമത്തിൽ ക്രമീകരിക്കുക."
+            "value" : "കാണിക്കേണ്ട അദ്കാർ തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ എല്ലാം കാണിക്കാൻ ഒന്നും തിരഞ്ഞെടുക്കാതിരിക്കുക. അവയുടെ ക്രമം ആപ്പിൽ നിങ്ങൾ നിശ്ചയിക്കുന്നതാണ്."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pilih zikir untuk dipaparkan dan susunkannya mengikut turutan yang anda mahu."
+            "value" : "Pilih zikir untuk dipaparkan, atau jangan pilih apa-apa untuk memaparkan semuanya. Susunannya ialah yang anda tetapkan dalam aplikasi."
           }
         },
         "om" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Adhkaar agarsiifamuu barbaaddu filadhu, akkuma barbaaddu qindeessi."
+            "value" : "Adhkaar agarsiifamuu barbaaddu filadhu, yookaan hunduu akka mul'atuuf homaa hin filatin. Tartiibni isaanii kan ati appii keessatti kaa'attu dha."
           }
         },
         "ps" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "هغه اذکار وټاکئ چې ښودل یې غواړئ، او په خپل خوښ ترتیب کې یې وګورئ."
+            "value" : "هغه اذکار وټاکئ چې ښودل یې غواړئ، یا هېڅ مه ټاکئ چې ټول وښودل شي. د هغوی ترتیب هغه دی چې تاسو یې په اپ کې ټاکئ."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escolha os adhkar que quer mostrar e organize-os como preferir."
+            "value" : "Escolha os adhkar que quer mostrar, ou nenhum para mostrar todos. A ordem deles é a que você define no aplicativo."
           }
         },
         "rn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hitamwo adhkar ushaka ko zerekanwa, uzishire mu buryo ushaka."
+            "value" : "Hitamwo adhkar ushaka ko zerekanwa, canke ntuhitemwo na kimwe kugira zose zerekanwe. Uburyo zikurikirana ni ubwo ushira muri porogaramu."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выберите азкары для показа и расставьте их в удобном порядке."
+            "value" : "Выберите азкары для показа или не выбирайте ни одного, чтобы показать все. Их порядок задаётся в приложении."
           }
         },
         "so" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dooro adkaarta aad rabto in la muujiyo oo u dhig sida aad jeclaato."
+            "value" : "Dooro adkaarta aad rabto in la muujiyo, ama midna ha dooran si dhammaan loo muujiyo. Kala horreyntoodu waa tan aad ku dejiso app-ka."
           }
         },
         "sw" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chagua adhkari za kuonyesha na uzipange upendavyo."
+            "value" : "Chagua adhkari za kuonyesha, au usichague yoyote ili zote zionyeshwe. Mpangilio wake ni ule unaouweka kwenye programu."
           }
         },
         "ta" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "காட்ட விரும்பும் அத்காரைத் தேர்ந்தெடுத்து உங்கள் விருப்பப்படி வரிசைப்படுத்துங்கள்."
+            "value" : "காட்ட விரும்பும் அத்காரைத் தேர்ந்தெடுங்கள், அல்லது அனைத்தையும் காட்ட எதையும் தேர்ந்தெடுக்க வேண்டாம். அவற்றின் வரிசை செயலியில் நீங்கள் அமைப்பதே."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เลือกอัซการที่ต้องการแสดง และจัดเรียงตามที่คุณต้องการ"
+            "value" : "เลือกอัซการที่ต้องการแสดง หรือไม่เลือกเลยเพื่อแสดงทั้งหมด ลำดับเป็นไปตามที่คุณตั้งไว้ในแอป"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gösterilecek zikirleri seçin ve istediğiniz sıraya koyun."
+            "value" : "Gösterilecek zikirleri seçin ya da hepsi için hiçbirini seçmeyin. Sıraları, uygulamada belirlediğiniz sıradır."
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "دکھانے کے لیے اذکار چنیں، اور انہیں اپنی پسند کی ترتیب میں رکھیں۔"
+            "value" : "دکھانے کے لیے اذکار چنیں، یا سب دکھانے کے لیے کوئی نہ چنیں۔ ان کی ترتیب وہی ہے جو آپ ایپ میں رکھیں۔"
           }
         },
         "uz-Cyrl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Кўрсатиладиган зикрларни танланг ва уларни ўзингиз хоҳлаган тартибда жойлаштиринг."
+            "value" : "Кўрсатиладиган зикрларни танланг ёки ҳаммаси кўрсатилиши учун ҳеч бирини танламанг. Уларнинг тартиби иловада ўзингиз белгилаган тартибдир."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chọn các azkar muốn hiển thị và sắp xếp theo thứ tự bạn thích."
+            "value" : "Chọn các azkar muốn hiển thị, hoặc không chọn gì để hiển thị tất cả. Thứ tự của chúng là thứ tự bạn đặt trong ứng dụng."
           }
         },
         "yo" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yan awọn iranti tí o fẹ́ kí a fihàn, kí o sì tò wọ́n gẹ́gẹ́ bí o ṣe fẹ́."
+            "value" : "Yan àwọn ìrántí tí o fẹ́ kí a fihàn, tàbí má ṣe yan ọ̀kankan kí gbogbo wọn lè hàn. Ètò wọn ni èyí tí o ṣètò nínú áàpù."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "选择要显示的记念词，并按您喜欢的顺序排列。"
+            "value" : "选择要显示的记念词，或不选以显示全部。它们的顺序按您在应用中的设置。"
           }
         }
       }

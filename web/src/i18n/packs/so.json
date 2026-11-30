@@ -1803,7 +1803,8 @@
   "loading": "Xadiiska ayaa la soo rarayaa…",
   "failed": "Xadiiska hadda lama soo rari karo.",
   "retry": "Mar kale isku day",
-  "empty": "Weli dikri uma jiro xilligan."
+  "empty": "Weli dikri uma jiro xilligan.",
+  "widgetOrder": "Kala horreynta xilliyada ee widget-ka"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "Waa Allaah",
@@ -3121,7 +3122,7 @@
   "widget.page.step": "Tallaabo",
   "widget.adhkar.category": "Adkaarta",
   "widget.adhkar.config.title": "Adkaarta",
-  "widget.adhkar.config.desc": "Dooro adkaarta aad rabto in la muujiyo oo u dhig sida aad jeclaato.",
+  "widget.adhkar.config.desc": "Dooro adkaarta aad rabto in la muujiyo, ama midna ha dooran si dhammaan loo muujiyo. Kala horreyntoodu waa tan aad ku dejiso app-ka.",
   "widget.adhkar.config.cats": "Adkaarta, si isdaba joog ah",
   "adhkarWidget.countLabel": "{n} jeer"
  },

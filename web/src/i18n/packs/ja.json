@@ -1749,7 +1749,8 @@
   "loading": "ハディースを読み込み中…",
   "failed": "いまはハディースを読み込めませんでした。",
   "retry": "もう一度試す",
-  "empty": "この場面のズィクルはまだありません。"
+  "empty": "この場面のズィクルはまだありません。",
+  "widgetOrder": "ウィジェットでの場面の順番"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "かれはアッラー",
@@ -3060,7 +3061,7 @@
   "widget.page.step": "ステップ",
   "widget.adhkar.category": "ズィクル",
   "widget.adhkar.config.title": "ズィクル",
-  "widget.adhkar.config.desc": "表示するズィクルを選び、好きな順に並べてください。",
+  "widget.adhkar.config.desc": "表示するズィクルを選んでください。何も選ばなければすべて表示されます。順番はアプリで設定したとおりです。",
   "widget.adhkar.config.cats": "ズィクル（順番どおり）",
   "adhkarWidget.countLabel": "{n}回"
  },

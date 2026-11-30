@@ -1757,7 +1757,8 @@
   "loading": "ሐዲሡን በመጫን ላይ…",
   "failed": "ሐዲሡ አሁን ሊጫን አልቻለም።",
   "retry": "እንደገና ይሞክሩ",
-  "empty": "ለዚህ አጋጣሚ እስካሁን ዚክር የለም።"
+  "empty": "ለዚህ አጋጣሚ እስካሁን ዚክር የለም።",
+  "widgetOrder": "በዊጀቱ ውስጥ የአጋጣሚዎች ቅደም ተከተል"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "እርሱ አላህ ነው",
@@ -3075,7 +3076,7 @@
   "widget.page.step": "ደረጃ",
   "widget.adhkar.category": "አዝካር",
   "widget.adhkar.config.title": "አዝካር",
-  "widget.adhkar.config.desc": "የሚታዩትን አዝካሮች ይምረጡ እና በሚፈልጉት ቅደም ተከተል ያስቀምጧቸው።",
+  "widget.adhkar.config.desc": "የሚታዩትን አዝካሮች ይምረጡ፣ ወይም ሁሉም እንዲታዩ ምንም አይምረጡ። ቅደም ተከተላቸው በመተግበሪያው ውስጥ ያስቀመጡት ነው።",
   "widget.adhkar.config.cats": "አዝካሮች፣ በቅደም ተከተል",
   "adhkarWidget.countLabel": "{n} ጊዜ"
  },

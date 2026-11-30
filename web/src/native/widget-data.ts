@@ -45,7 +45,7 @@ import { isFridayYmd, sunanLine, sunanRowLabel, sunanRowName, type SunanPart } f
 import { cardHijri, occasionWhen } from '../v2/home/occasions'
 import { HOME } from '../v2/home/strings'
 import { buildMore, type WidgetMore } from './widget-more'
-import { saveAdhkarOrder } from './widget-adhkar'
+import { MAWAQIF_WIDGET } from './adhkar-order'
 
 
 /** The Complex's Uthmanic text of an ayah and its sura's title, from the Complex's file the app carries (add-on
@@ -126,7 +126,7 @@ type AdhkarPart = { title: string; progress: string; none: string; fraction: num
 export type MawaqifButton = { id: string; name: string; url: string }
 
 /** The widget's buttons in their order (reply 0051 §3); the last opens the grid of every situation. */
-export const MAWAQIF_WIDGET = ['travel', 'sleep', 'waking', 'home', 'mosque', 'food', 'distress'] as const
+export { MAWAQIF_WIDGET }
 export function mawaqifButtons(lang: Lang): MawaqifButton[] {
   return [
     ...MAWAQIF_WIDGET.map((id) => ({ id, name: mawaqifName(id, lang), url: `imuslim://mawaqif/${id}` })),
@@ -407,8 +407,8 @@ export function syncWidgets(): Promise<void> {
         deviceStorage.setItem(TASBIH_KEY, JSON.stringify({ ...st, n: prev.tasbih.n, step: prev.tasbih.step, total: prev.tasbih.total, day: prev.tasbih.day }))
         window.dispatchEvent(new Event('muslim:tasbih'))
       }
-      // The adhkar widget's order, as the reader set it in the widget, kept by the app (widget-adhkar.ts).
-      if (platform() === 'ios') saveAdhkarOrder(await WidgetBridge.adhkarOrder?.().then((r) => r.order, () => null))
+      // The adhkar widget's order is the one the reader sets in the app (add-on 0072-add264, mawaqif/WidgetOrder.tsx);
+      // the widget no longer writes one back (build 33 did, through the bridge's adhkarOrder).
       const data = await buildWidgetData(new Date(), { previous: prev })
       await WidgetBridge.write({ json: JSON.stringify(data) })
     } catch {

@@ -1856,7 +1856,8 @@
   "loading": "Nilo-load ang ḥadīth…",
   "failed": "Hindi ma-load ang ḥadīth ngayon.",
   "retry": "Subukang muli",
-  "empty": "Wala pang dhikr para sa sandaling ito."
+  "empty": "Wala pang dhikr para sa sandaling ito.",
+  "widgetOrder": "Pagkakasunod-sunod ng mga sandali sa widget"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "Siya ay si Allāh",
@@ -3174,7 +3175,7 @@
   "widget.page.step": "Hakbang",
   "widget.adhkar.category": "Adhkar",
   "widget.adhkar.config.title": "Adhkar",
-  "widget.adhkar.config.desc": "Piliin ang adhkar na ipapakita at ayusin ayon sa gusto mo.",
+  "widget.adhkar.config.desc": "Piliin ang adhkar na ipapakita, o huwag pumili para maipakita lahat. Ang pagkakasunod-sunod nila ay ang itinakda mo sa app.",
   "widget.adhkar.config.cats": "Adhkar, ayon sa ayos",
   "adhkarWidget.countLabel": "{n} beses"
  },

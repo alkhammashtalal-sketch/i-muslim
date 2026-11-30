@@ -36,6 +36,8 @@ export type MawaqifStrings = {
   failed: string
   retry: string
   empty: string
+  /** The folded list that sets the order of the iPhone widget «أذكار» (add-on 0072-add264, WidgetOrder.tsx). */
+  widgetOrder: string
   /** Over a hadith's own wording of what to do, where it gives no words to say (0050-add1 أ). */
   hadithWording: string
 }
@@ -74,6 +76,7 @@ const ar: MawaqifStrings = {
   failed: 'تعذّر تحميل الحديث الآن.',
   retry: 'حاول مرة أخرى',
   empty: 'لا يوجد ذكر لهذا الموقف بعد.',
+  widgetOrder: 'ترتيب المواقف في الويدجت',
 }
 const en: MawaqifStrings = {
   hadithWording: 'In the hadith\'s words',
@@ -109,6 +112,7 @@ const en: MawaqifStrings = {
   failed: 'The hadith could not be loaded just now.',
   retry: 'Try again',
   empty: 'No dhikr for this moment yet.',
+  widgetOrder: 'Order of the moments in the widget',
 }
 const ur: MawaqifStrings = {
   ...en,
@@ -145,6 +149,7 @@ const ur: MawaqifStrings = {
   failed: 'حدیث ابھی لوڈ نہیں ہو سکی۔',
   retry: 'دوبارہ کوشش کریں',
   empty: 'اس موقع کا ذکر ابھی نہیں۔',
+  widgetOrder: 'ویجیٹ میں مواقع کی ترتیب',
 }
 const id: MawaqifStrings = {
   ...en,
@@ -181,6 +186,7 @@ const id: MawaqifStrings = {
   failed: 'Hadis belum bisa dimuat sekarang.',
   retry: 'Coba lagi',
   empty: 'Belum ada zikir untuk situasi ini.',
+  widgetOrder: 'Urutan situasi di widget',
 }
 const ms: MawaqifStrings = {
   ...id,
@@ -210,6 +216,7 @@ const ms: MawaqifStrings = {
   loading: 'Memuatkan hadis…',
   failed: 'Hadis belum dapat dimuatkan sekarang.',
   empty: 'Belum ada zikir untuk keadaan ini.',
+  widgetOrder: 'Susunan keadaan dalam widget',
   retry: 'Cuba lagi',
   hadithNo: 'Hadis {n}',
   awake: 'Skrin kekal menyala',
@@ -253,6 +260,7 @@ const tr: MawaqifStrings = {
   failed: 'Hadis şu an yüklenemedi.',
   retry: 'Tekrar deneyin',
   empty: 'Bu durum için henüz zikir yok.',
+  widgetOrder: 'Widget’taki durumların sırası',
 }
 const fr: MawaqifStrings = {
   ...en,
@@ -289,6 +297,7 @@ const fr: MawaqifStrings = {
   failed: 'Le hadith n’a pas pu être chargé pour l’instant.',
   retry: 'Réessayer',
   empty: 'Pas encore de dhikr pour ce moment.',
+  widgetOrder: 'Ordre des moments dans le widget',
 }
 const es: MawaqifStrings = {
   ...en,
@@ -325,6 +334,7 @@ const es: MawaqifStrings = {
   failed: 'No se pudo cargar el hadiz ahora.',
   retry: 'Intentar de nuevo',
   empty: 'Aún no hay dhikr para este momento.',
+  widgetOrder: 'Orden de los momentos en el widget',
 }
 const bn: MawaqifStrings = {
   ...en,
@@ -361,6 +371,7 @@ const bn: MawaqifStrings = {
   failed: 'এখন হাদীস লোড করা যায়নি।',
   retry: 'আবার চেষ্টা করুন',
   empty: 'এই মুহূর্তের যিকির এখনো নেই।',
+  widgetOrder: 'উইজেটে মুহূর্তগুলোর ক্রম',
 }
 const hi: MawaqifStrings = {
   ...en,
@@ -397,6 +408,7 @@ const hi: MawaqifStrings = {
   failed: 'अभी हदीस लोड नहीं हो सकी।',
   retry: 'फिर कोशिश करें',
   empty: 'इस मौक़े का ज़िक्र अभी नहीं।',
+  widgetOrder: 'विजेट में मौक़ों का क्रम',
 }
 
 export const MAWAQIF: Record<Lang, MawaqifStrings> = withPacks<MawaqifStrings>('web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

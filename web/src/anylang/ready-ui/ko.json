@@ -3585,7 +3585,7 @@
 "widget.page.step": "단계",
 "widget.adhkar.category": "아드카르",
 "widget.adhkar.config.title": "아드카르",
-"widget.adhkar.config.desc": "보여 줄 아드카르를 고르고, 원하는 순서로 배열하세요.",
+"widget.adhkar.config.desc": "보여 줄 아드카르를 고르세요. 고르지 않으면 모두 보여 줍니다. 순서는 앱에서 정한 순서를 따릅니다.",
 "widget.adhkar.config.cats": "아드카르, 순서대로",
 "adhkarWidget.countLabel": "{n}회"
 },

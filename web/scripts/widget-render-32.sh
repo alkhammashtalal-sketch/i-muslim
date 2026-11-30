@@ -27,7 +27,7 @@ mkdir -p "$(dirname "$MAIN")" && cp "$HERE/widget-render-32.swift" "$MAIN" && rm
 ARCH="$(uname -m)"; [ "$ARCH" = arm64 ] || ARCH=x86_64
 xcrun --sdk iphonesimulator swiftc -O -target "$ARCH-apple-ios17.0-simulator" -sdk "$SDK" -o "$BIN" \
   "$W/Theme.swift" "$W/Views.swift" "$W/WidgetData.swift" "$W/NameViews.swift" "$W/MoreViews.swift" "$W/WeatherFetch.swift" \
-  "$W/CountdownViews.swift" "$W/Paging.swift" "$W/PagedViews.swift" "$MAIN" 2>&1 | grep -v "^$" || true
+  "$W/CountdownViews.swift" "$W/Paging.swift" "$W/PagedViews.swift" "$W/AdhkarNav.swift" "$MAIN" 2>&1 | grep -v "^$" || true
 [ -x "$BIN" ] || { echo "widget-render-32: the build failed" >&2; exit 1; }
 
 device() {

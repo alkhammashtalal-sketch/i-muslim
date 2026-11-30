@@ -1754,7 +1754,8 @@
   "loading": "กำลังโหลดหะดีษ…",
   "failed": "โหลดหะดีษไม่ได้ในตอนนี้",
   "retry": "ลองอีกครั้ง",
-  "empty": "ยังไม่มีซิกิรสำหรับสถานการณ์นี้"
+  "empty": "ยังไม่มีซิกิรสำหรับสถานการณ์นี้",
+  "widgetOrder": "ลำดับสถานการณ์ในวิดเจ็ต"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "พระองค์คืออัลลอฮ์",
@@ -3065,7 +3066,7 @@
   "widget.page.step": "ขั้นตอน",
   "widget.adhkar.category": "อัซการ",
   "widget.adhkar.config.title": "อัซการ",
-  "widget.adhkar.config.desc": "เลือกอัซการที่ต้องการแสดง และจัดเรียงตามที่คุณต้องการ",
+  "widget.adhkar.config.desc": "เลือกอัซการที่ต้องการแสดง หรือไม่เลือกเลยเพื่อแสดงทั้งหมด ลำดับเป็นไปตามที่คุณตั้งไว้ในแอป",
   "widget.adhkar.config.cats": "อัซการ เรียงตามลำดับ",
   "adhkarWidget.countLabel": "{n} ครั้ง"
  },

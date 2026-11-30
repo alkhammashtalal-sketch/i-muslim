@@ -122,16 +122,16 @@ describe('the adhkar widget’s pages (add247 §1.4)', () => {
     expect(MAWAQIF_WIDGET[0]).toBe('travel')
   })
 
-  it('the order set in the widget comes back to the app through the App Group, and is kept', () => {
+  it('the order is kept on the device and written to the widget (add264: set in the app, no longer read back from the widget)', () => {
     localStorage.clear()
     expect(saveAdhkarOrder(null)).toBe(false)
     expect(saveAdhkarOrder('sleep,travel')).toBe(true)
     expect(loadAdhkarOrder()).toEqual(['sleep', 'travel'])
     expect(saveAdhkarOrder('sleep,travel')).toBe(false)
     expect(adhkarBlock('ar')!.order.slice(0, 2)).toEqual(['sleep', 'travel'])
-    expect(read('web/ios/App/App/WidgetBridgePlugin.swift')).toContain('UserDefaults(suiteName: Self.group)?.string(forKey: "adhkarWidget.order")')
-    expect(read(`${W}/PageIntents.swift`)).toContain('static let key = "adhkarWidget.order"')
-    expect(read('web/src/native/widget-data.ts')).toContain("if (platform() === 'ios') saveAdhkarOrder(await WidgetBridge.adhkarOrder?.().then((r) => r.order, () => null))")
+    // add-on 0072-add264: the widget writes no order back and the app reads none (widget-adhkar-nav-0072-add264.test.ts)
+    expect(read(`${W}/PageIntents.swift`)).not.toContain('adhkarWidget.order')
+    expect(read('web/src/native/widget-data.ts')).not.toContain('WidgetBridge.adhkarOrder?.()')
   })
 
   it('iOS 17: an AppIntentConfiguration of the same kind as the grid; before it, the grid', () => {
@@ -164,7 +164,7 @@ describe('the Swift side: paging, buttons, direction (add247 §1.2–§1.5)', ()
     const i = read(`${W}/PageIntents.swift`)
     expect(i).toContain('struct TurnWidgetPageIntent: AppIntent')
     expect(i).toContain('static let openAppWhenRun: Bool = false')
-    expect(i).toMatch(/if #available\(iOS 17\.0, \*\) \{\s*self\.environment\(\\\.mwInteractive, true\)\.environment\(\\\.mwTurnButton, MWTurnButtons\.make\(\)\)\s*\} else \{\s*self\.environment\(\\\.mwInteractive, false\)/)
+    expect(i).toMatch(/if #available\(iOS 17\.0, \*\) \{\s*self\.environment\(\\\.mwInteractive, true\)\.environment\(\\\.mwTurnButton, MWTurnButtons\.make\(\)\)(?:\s*\.environment\(\\\.mwAdhkarButton, AdhkarNavIntent\.button\))?\s*\} else \{\s*self\.environment\(\\\.mwInteractive, false\)/)
     expect(read(`${W}/MoreWidgets.swift`)).toContain('.mwPaging()')
     expect(paging).toContain('let current = interactive ? min(max(0, override ?? storedPage), count - 1) : 0')
   })

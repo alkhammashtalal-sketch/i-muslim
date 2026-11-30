@@ -1821,7 +1821,8 @@
   "loading": "Ana loda hadisin…",
   "failed": "Ba a iya loda hadisin yanzu ba.",
   "retry": "Sake gwadawa",
-  "empty": "Babu zikiri don wannan lokaci tukuna."
+  "empty": "Babu zikiri don wannan lokaci tukuna.",
+  "widgetOrder": "Jerin lokuta a cikin widget"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "Shi ne Allah",
@@ -3139,7 +3140,7 @@
   "widget.page.step": "Mataki",
   "widget.adhkar.category": "Zikiri",
   "widget.adhkar.config.title": "Zikiri",
-  "widget.adhkar.config.desc": "Zaɓi zikiran da za a nuna, kuma ka tsara su yadda kake so.",
+  "widget.adhkar.config.desc": "Zaɓi zikiran da za a nuna, ko kada ka zaɓi kowanne don a nuna su duka. Tsarinsu shi ne wanda ka saita a cikin manhajar.",
   "widget.adhkar.config.cats": "Zikiri, cikin tsari",
   "adhkarWidget.countLabel": "sau {n}"
  },

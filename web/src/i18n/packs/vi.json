@@ -1866,7 +1866,8 @@
   "loading": "Đang tải Hadith…",
   "failed": "Hiện không thể tải Hadith.",
   "retry": "Thử lại",
-  "empty": "Chưa có Zikr cho thời điểm này."
+  "empty": "Chưa có Zikr cho thời điểm này.",
+  "widgetOrder": "Thứ tự các thời điểm trong tiện ích"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "Ngài là Allah",
@@ -3177,7 +3178,7 @@
   "widget.page.step": "Bước",
   "widget.adhkar.category": "Azkar",
   "widget.adhkar.config.title": "Azkar",
-  "widget.adhkar.config.desc": "Chọn các azkar muốn hiển thị và sắp xếp theo thứ tự bạn thích.",
+  "widget.adhkar.config.desc": "Chọn các azkar muốn hiển thị, hoặc không chọn gì để hiển thị tất cả. Thứ tự của chúng là thứ tự bạn đặt trong ứng dụng.",
   "widget.adhkar.config.cats": "Azkar, theo thứ tự",
   "adhkarWidget.countLabel": "{n} lần"
  },

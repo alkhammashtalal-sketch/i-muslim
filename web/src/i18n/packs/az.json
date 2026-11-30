@@ -1781,7 +1781,8 @@
   "loading": "Hədis yüklənir…",
   "failed": "Hədisi indi yükləmək mümkün olmadı.",
   "retry": "Yenidən cəhd edin",
-  "empty": "Bu an üçün hələ zikr yoxdur."
+  "empty": "Bu an üçün hələ zikr yoxdur.",
+  "widgetOrder": "Vidcetdə anların sırası"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "هو الله (Huwa Allāh)",
@@ -3099,7 +3100,7 @@
   "widget.page.step": "Addım",
   "widget.adhkar.category": "Zikrlər",
   "widget.adhkar.config.title": "Zikrlər",
-  "widget.adhkar.config.desc": "Göstəriləcək zikrləri seçin və istədiyiniz sıraya düzün.",
+  "widget.adhkar.config.desc": "Göstəriləcək zikrləri seçin, ya da hamısı üçün heç birini seçməyin. Onların sırası tətbiqdə təyin etdiyiniz sıradır.",
   "widget.adhkar.config.cats": "Zikrlər, sıra ilə",
   "adhkarWidget.countLabel": "{n} dəfə"
  },

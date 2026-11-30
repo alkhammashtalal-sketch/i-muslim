@@ -1736,7 +1736,8 @@
   "loading": "正在加载圣训…",
   "failed": "目前无法加载圣训。",
   "retry": "重试",
-  "empty": "这个场合暂时还没有记念词。"
+  "empty": "这个场合暂时还没有记念词。",
+  "widgetOrder": "小组件中场合的顺序"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "他是安拉",
@@ -3047,7 +3048,7 @@
   "widget.page.step": "步骤",
   "widget.adhkar.category": "记念词",
   "widget.adhkar.config.title": "记念词",
-  "widget.adhkar.config.desc": "选择要显示的记念词，并按您喜欢的顺序排列。",
+  "widget.adhkar.config.desc": "选择要显示的记念词，或不选以显示全部。它们的顺序按您在应用中的设置。",
   "widget.adhkar.config.cats": "记念词，按顺序",
   "adhkarWidget.countLabel": "{n} 次"
  },

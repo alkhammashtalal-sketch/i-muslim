@@ -1758,7 +1758,8 @@
   "loading": "فەرموودەکە بار دەکرێت…",
   "failed": "ئێستا فەرموودەکە بار نەکرا.",
   "retry": "دووبارە هەوڵ بدەنەوە",
-  "empty": "هێشتا هیچ زیکرێک بۆ ئەم بارە نییە."
+  "empty": "هێشتا هیچ زیکرێک بۆ ئەم بارە نییە.",
+  "widgetOrder": "ڕیزبەندی بارەکان لە ویجێتدا"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "هو الله",
@@ -3076,7 +3077,7 @@
   "widget.page.step": "هەنگاو",
   "widget.adhkar.category": "زیکرەکان",
   "widget.adhkar.config.title": "زیکرەکان",
-  "widget.adhkar.config.desc": "ئەو زیکرانە هەڵبژێرە کە دەتەوێت پیشانی بدرێن، و بە ڕیزبەندی خۆت ڕیزیان بکە.",
+  "widget.adhkar.config.desc": "ئەو زیکرانە هەڵبژێرە کە دەتەوێت پیشانی بدرێن، یان هیچیان هەڵمەبژێرە بۆ ئەوەی هەموویان پیشان بدرێن. ڕیزبەندییان ئەوەیە کە لە ئەپەکەدا دایدەنێیت.",
   "widget.adhkar.config.cats": "زیکرەکان، بە ڕیز",
   "adhkarWidget.countLabel": "{n} جار"
  },

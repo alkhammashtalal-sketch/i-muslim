@@ -1844,7 +1844,8 @@
   "loading": "A n gbe hadiisi naa wọle…",
   "failed": "A ko le gbe hadiisi naa wọle nisinsinyi.",
   "retry": "Tun gbiyanju",
-  "empty": "Ko si iranti fun asiko yii sibẹ."
+  "empty": "Ko si iranti fun asiko yii sibẹ.",
+  "widgetOrder": "Ètò àwọn asiko nínú widget"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "Òun ni Allāhu",
@@ -3155,7 +3156,7 @@
   "widget.page.step": "Igbesẹ",
   "widget.adhkar.category": "Awọn iranti",
   "widget.adhkar.config.title": "Awọn iranti",
-  "widget.adhkar.config.desc": "Yan awọn iranti tí o fẹ́ kí a fihàn, kí o sì tò wọ́n gẹ́gẹ́ bí o ṣe fẹ́.",
+  "widget.adhkar.config.desc": "Yan àwọn ìrántí tí o fẹ́ kí a fihàn, tàbí má ṣe yan ọ̀kankan kí gbogbo wọn lè hàn. Ètò wọn ni èyí tí o ṣètò nínú áàpù.",
   "widget.adhkar.config.cats": "Awọn iranti, ní ìtòlẹ́sẹẹsẹ",
   "adhkarWidget.countLabel": "ìgbà {n}"
  },

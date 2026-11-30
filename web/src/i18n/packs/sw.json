@@ -1810,7 +1810,8 @@
   "loading": "Inapakia hadithi…",
   "failed": "Hadithi haikuweza kupakiwa sasa hivi.",
   "retry": "Jaribu tena",
-  "empty": "Bado hakuna dhikri ya hali hii."
+  "empty": "Bado hakuna dhikri ya hali hii.",
+  "widgetOrder": "Mpangilio wa hali kwenye wijeti"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "Yeye ndiye Mwenyezi Mungu",
@@ -3128,7 +3129,7 @@
   "widget.page.step": "Hatua",
   "widget.adhkar.category": "Adhkari",
   "widget.adhkar.config.title": "Adhkari",
-  "widget.adhkar.config.desc": "Chagua adhkari za kuonyesha na uzipange upendavyo.",
+  "widget.adhkar.config.desc": "Chagua adhkari za kuonyesha, au usichague yoyote ili zote zionyeshwe. Mpangilio wake ni ule unaouweka kwenye programu.",
   "widget.adhkar.config.cats": "Adhkari, kwa mpangilio",
   "adhkarWidget.countLabel": "mara {n}"
  },

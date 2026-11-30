@@ -2,8 +2,8 @@ import AppIntents
 import SwiftUI
 import WidgetKit
 
-// «السابق» and «التالي» in the text widgets (add-on 0072-add247 §1.2, iOS 17+), and the adhkar widget's choice of
-// categories in their order (§1.4). As the name's (NameIntent.swift): they run in the extension, turn the page kept in
+// «السابق» and «التالي» in the text widgets (add-on 0072-add247 §1.2, iOS 17+), the adhkar widget's choice of
+// categories (§1.4), and its list, sections and pages (add-on 0072-add264, AdhkarNav.swift). As the name's (NameIntent.swift): they run in the extension, turn the page kept in
 // the App Group, and reload the widget; nothing opens and nothing leaves the device. Every title is a key with its
 // English default (ITMS-90626), the keys in relay/w1/0072-review-queue/add247-widget-strings.json.
 
@@ -58,24 +58,62 @@ extension View {
     @ViewBuilder func mwPaging() -> some View {
         if #available(iOS 17.0, *) {
             self.environment(\.mwInteractive, true).environment(\.mwTurnButton, MWTurnButtons.make())
+                .environment(\.mwAdhkarButton, AdhkarNavIntent.button)
         } else {
             self.environment(\.mwInteractive, false)
         }
     }
 }
 
-// MARK: - The adhkar widget's categories (add247 §1.4)
+// MARK: - The adhkar widget: its list, a section, its pages (add-on 0072-add264)
 
-/// The order the reader chose in the widget, kept in the App Group for the app (WidgetBridgePlugin `adhkarOrder`,
-/// web/src/native/widget-adhkar.ts), which writes it back as the order of new widgets.
-enum AdhkarOrderShare {
-    static let key = "adhkarWidget.order"
+/// A tap in the adhkar widget: open a section, back to the list, «التالي» or «السابق» (AdhkarNav.swift). It changes
+/// the state kept in the App Group for this widget's size and choice, and reloads the widget; nothing opens. Its titles
+/// are the page turn's keys (the String Catalog's, add247), never shown: the intent is not discoverable.
+@available(iOS 17.0, *)
+struct AdhkarNavIntent: AppIntent {
+    static let title = LocalizedStringResource("widget.page.turn.title", defaultValue: "Turn the page")
+    static let isDiscoverable: Bool = false
+    static let openAppWhenRun: Bool = false
 
-    static func save(_ ids: [String]) {
-        guard !ids.isEmpty else { return }
-        UserDefaults(suiteName: WidgetStore.group)?.set(ids.joined(separator: ","), forKey: key)
+    @Parameter(title: LocalizedStringResource("widget.page.kind", defaultValue: "Widget")) var scope: String
+    @Parameter(title: LocalizedStringResource("widget.page.step", defaultValue: "Step")) var verb: String
+    @Parameter(title: LocalizedStringResource("widget.page.item", defaultValue: "Item")) var item: String
+    @Parameter(title: LocalizedStringResource("widget.name.page.pages", defaultValue: "Pages")) var pages: Int
+
+    init() {}
+
+    init(scope: String, action: AdhkarNavAction) {
+        self.scope = scope
+        self.verb = action.verb
+        switch action {
+        case .open(let id):
+            self.item = id
+            self.pages = 0
+        case .back:
+            self.item = ""
+            self.pages = 0
+        case .next(let n), .prev(let n):
+            self.item = ""
+            self.pages = n
+        }
+    }
+
+    func perform() async throws -> some IntentResult {
+        if let a = AdhkarNavAction.from(verb: verb, item: item, pages: pages) {
+            AdhkarNavStore.apply(a, scope, UserDefaults(suiteName: WidgetStore.group))
+            WidgetCenter.shared.reloadTimelines(ofKind: MuslimKind.mawaqif)
+        }
+        return .result()
+    }
+
+    /// A button's face wrapped in this intent (PagedViews.swift AdhkarPagesView, through the environment).
+    static let button: (String, AdhkarNavAction, AnyView) -> AnyView = { scope, action, face in
+        AnyView(Button(intent: AdhkarNavIntent(scope: scope, action: action)) { face }.buttonStyle(.plain))
     }
 }
+
+// MARK: - The adhkar widget's categories (add247 §1.4; their order from the app since add264)
 
 @available(iOS 17.0, *)
 struct AdhkarCategoryEntity: AppEntity {
@@ -87,7 +125,7 @@ struct AdhkarCategoryEntity: AppEntity {
 
     var displayRepresentation: DisplayRepresentation { DisplayRepresentation(title: "\(name)") }
 
-    /// Every category the app wrote, in its order; before the app writes them, the grid's seven.
+    /// Every category the app wrote, in the order the reader set in the app; before the app writes them, the grid's seven.
     static func all() -> [AdhkarCategoryEntity] {
         if let a = WidgetStore.load()?.more?.adhkar {
             let byId = Dictionary(a.cats.map { ($0.id, $0) }, uniquingKeysWith: { x, _ in x })
@@ -112,9 +150,10 @@ struct AdhkarCategoryQuery: EntityQuery {
 struct AdhkarWidgetIntent: WidgetConfigurationIntent {
     static let title = LocalizedStringResource("widget.adhkar.config.title", defaultValue: "Adhkar")
     static let description = IntentDescription(LocalizedStringResource("widget.adhkar.config.desc",
-                                                                       defaultValue: "Choose the adhkar to show and put them in the order you like."))
+                                                                       defaultValue: "Choose the adhkar to show, or none for all of them. Their order is the one you set in the app."))
 
-    /// The chosen categories, in the order the reader set (the list in the widget's settings can be reordered).
+    /// The chosen categories: none is all of them; one is that one alone, as build 33. Shown in the order the reader
+    /// set in the app (add264: Apple documents no reordering of a list in «Edit Widget», so the order is the app's).
     @Parameter(title: LocalizedStringResource("widget.adhkar.config.cats", defaultValue: "Adhkar, in order"))
     var categories: [AdhkarCategoryEntity]?
 
@@ -138,7 +177,6 @@ struct AdhkarPagesProvider: AppIntentTimelineProvider {
 
     func timeline(for configuration: AdhkarWidgetIntent, in context: Context) async -> Timeline<AdhkarEntry> {
         let ids = configuration.categories?.map(\.id) ?? []
-        AdhkarOrderShare.save(ids)
         let data = WidgetStore.load()
         let now = Date()
         // The app's file changes with the language: read again at each day's start.
@@ -147,8 +185,9 @@ struct AdhkarPagesProvider: AppIntentTimelineProvider {
     }
 }
 
-/// «أذكار» on iOS 17+ (add247 §1.4): the same kind as the grid of iOS 15–16 (MawaqifWidget), so a widget already placed
-/// keeps its place; the categories chosen and ordered in its settings, their adhkar page by page.
+/// «أذكار» on iOS 17+ (add247 §1.4, add264): the same kind as the grid of iOS 15–16 (MawaqifWidget), so a widget already
+/// placed keeps its place; the list of the sections chosen in its settings (all of them when none), a section's adhkar
+/// page by page, and back to the list; small, medium and large.
 @available(iOS 17.0, *)
 struct MawaqifPagesWidget: Widget {
     var body: some WidgetConfiguration {
@@ -160,18 +199,18 @@ struct MawaqifPagesWidget: Widget {
         }
         .configurationDisplayName(Gallery.name(MuslimKindName.mawaqif))
         .description(Gallery.desc(MuslimKindName.mawaqif))
-        .supportedFamilies([.systemMedium, .systemLarge])
+        .supportedFamilies([.systemSmall, .systemMedium, .systemLarge])
         .muslimNoMargins()
     }
 }
 
-/// The medium draws the medium board, the large the large.
+/// Each size draws its own board.
 @available(iOS 17.0, *)
 struct AdhkarPagesEntryView: View {
     var entry: AdhkarEntry
     @Environment(\.widgetFamily) private var family
 
     var body: some View {
-        Looked { AdhkarPagesView(data: entry.data, ids: entry.ids, large: family != .systemMedium) }
+        Looked { AdhkarPagesView(data: entry.data, ids: entry.ids, family: family == .systemSmall ? "small" : family == .systemMedium ? "medium" : "large") }
     }
 }

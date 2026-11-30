@@ -1908,7 +1908,8 @@
   "loading": "Caricamento dell’hadith…",
   "failed": "Non è stato possibile caricare l’hadith proprio ora.",
   "retry": "Riprova",
-  "empty": "Ancora nessun dhikr per questo momento."
+  "empty": "Ancora nessun dhikr per questo momento.",
+  "widgetOrder": "Ordine dei momenti nel widget"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "Lui è Allāh",
@@ -3233,7 +3234,7 @@
   "widget.page.step": "Passo",
   "widget.adhkar.category": "Adhkar",
   "widget.adhkar.config.title": "Adhkar",
-  "widget.adhkar.config.desc": "Scegli gli adhkar da mostrare e ordinali come preferisci.",
+  "widget.adhkar.config.desc": "Scegli gli adhkar da mostrare, o nessuno per mostrarli tutti. Il loro ordine è quello che imposti nell’app.",
   "widget.adhkar.config.cats": "Adhkar, in ordine",
   "adhkarWidget.countLabel": "{n} volte"
  },

@@ -1756,7 +1756,8 @@
   "loading": "در حال بارگذاری حدیث…",
   "failed": "اکنون نتوانستیم حدیث را بارگذاری کنیم.",
   "retry": "دوباره امتحان کنید",
-  "empty": "هنوز ذکری برای این موقعیت نیست."
+  "empty": "هنوز ذکری برای این موقعیت نیست.",
+  "widgetOrder": "ترتیب موقعیت‌ها در ویجت"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "او الله است",
@@ -3074,7 +3075,7 @@
   "widget.page.step": "گام",
   "widget.adhkar.category": "اذکار",
   "widget.adhkar.config.title": "اذکار",
-  "widget.adhkar.config.desc": "اذکاری را که می‌خواهید نشان داده شود انتخاب کنید و به ترتیب دلخواه بچینید.",
+  "widget.adhkar.config.desc": "اذکاری را که می‌خواهید نشان داده شود انتخاب کنید، یا هیچ‌کدام را انتخاب نکنید تا همه نشان داده شوند. ترتیب آن‌ها همان است که در برنامه می‌چینید.",
   "widget.adhkar.config.cats": "اذکار، به ترتیب",
   "adhkarWidget.countLabel": "{n} بار"
  },

@@ -1798,7 +1798,8 @@
   "loading": "Učitava se hadis…",
   "failed": "Hadis se sada nije mogao učitati.",
   "retry": "Pokušaj ponovo",
-  "empty": "Za ovaj trenutak još nema zikra."
+  "empty": "Za ovaj trenutak još nema zikra.",
+  "widgetOrder": "Redoslijed trenutaka u widgetu"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "On je Allah",
@@ -3123,7 +3124,7 @@
   "widget.page.step": "Korak",
   "widget.adhkar.category": "Zikri",
   "widget.adhkar.config.title": "Zikri",
-  "widget.adhkar.config.desc": "Izaberite zikre koje želite prikazati i poredajte ih kako želite.",
+  "widget.adhkar.config.desc": "Izaberite zikre koje želite prikazati ili nijedan da se prikažu svi. Njihov redoslijed je onaj koji postavite u aplikaciji.",
   "widget.adhkar.config.cats": "Zikri, po redu",
   "adhkarWidget.countLabel": "{n} puta"
  },

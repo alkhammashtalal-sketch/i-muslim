@@ -1763,7 +1763,8 @@
   "loading": "Ҳадис юкланмоқда…",
   "failed": "Ҳозир ҳадисни юклаб бўлмади.",
   "retry": "Қайта уриниш",
-  "empty": "Бу ҳолат учун ҳали зикр йўқ."
+  "empty": "Бу ҳолат учун ҳали зикр йўқ.",
+  "widgetOrder": "Виджетдаги ҳолатлар тартиби"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "هو الله (Ҳува Аллоҳ)",
@@ -3081,7 +3082,7 @@
   "widget.page.step": "Қадам",
   "widget.adhkar.category": "Зикрлар",
   "widget.adhkar.config.title": "Зикрлар",
-  "widget.adhkar.config.desc": "Кўрсатиладиган зикрларни танланг ва уларни ўзингиз хоҳлаган тартибда жойлаштиринг.",
+  "widget.adhkar.config.desc": "Кўрсатиладиган зикрларни танланг ёки ҳаммаси кўрсатилиши учун ҳеч бирини танламанг. Уларнинг тартиби иловада ўзингиз белгилаган тартибдир.",
   "widget.adhkar.config.cats": "Зикрлар, тартиб билан",
   "adhkarWidget.countLabel": "{n} марта"
  },

@@ -1776,7 +1776,8 @@
   "loading": "Загружаем хадис…",
   "failed": "Сейчас не удалось загрузить хадис.",
   "retry": "Попробовать ещё раз",
-  "empty": "Для этой ситуации пока нет зикра."
+  "empty": "Для этой ситуации пока нет зикра.",
+  "widgetOrder": "Порядок ситуаций в виджете"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "Он — Аллах",
@@ -3108,7 +3109,7 @@
   "widget.page.step": "Шаг",
   "widget.adhkar.category": "Азкары",
   "widget.adhkar.config.title": "Азкары",
-  "widget.adhkar.config.desc": "Выберите азкары для показа и расставьте их в удобном порядке.",
+  "widget.adhkar.config.desc": "Выберите азкары для показа или не выбирайте ни одного, чтобы показать все. Их порядок задаётся в приложении.",
   "widget.adhkar.config.cats": "Азкары по порядку",
   "adhkarWidget.countLabel": "{n} раз"
  },

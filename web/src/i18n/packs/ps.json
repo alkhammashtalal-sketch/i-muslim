@@ -1757,7 +1757,8 @@
   "loading": "حدیث پورته کېږي…",
   "failed": "حدیث اوس پورته نه شو.",
   "retry": "بیا هڅه",
-  "empty": "د دې شېبې لپاره لا ذکر نشته."
+  "empty": "د دې شېبې لپاره لا ذکر نشته.",
+  "widgetOrder": "په ویجیټ کې د شېبو ترتیب"
  },
  "web/src/v2/daily/names/strings-name-card.ts#NAME_CARD": {
   "today": "هو الله",
@@ -3075,7 +3076,7 @@
   "widget.page.step": "مخکینی یا راتلونکی",
   "widget.adhkar.category": "اذکار",
   "widget.adhkar.config.title": "اذکار",
-  "widget.adhkar.config.desc": "هغه اذکار وټاکئ چې ښودل یې غواړئ، او په خپل خوښ ترتیب کې یې وګورئ.",
+  "widget.adhkar.config.desc": "هغه اذکار وټاکئ چې ښودل یې غواړئ، یا هېڅ مه ټاکئ چې ټول وښودل شي. د هغوی ترتیب هغه دی چې تاسو یې په اپ کې ټاکئ.",
   "widget.adhkar.config.cats": "اذکار، په ترتیب سره",
   "adhkarWidget.countLabel": "{n} ځله"
  },

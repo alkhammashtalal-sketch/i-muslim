@@ -1,14 +1,14 @@
 // The adhkar widget's pages (add-on 0072-add247 §1.4; web/ios/App/MuslimWidgets/PagedViews.swift AdhkarPagesView): the
 // categories of «أذكار المواقف» (data/mawaqif.json, the reviewed table), each dhikr in the hadith's own words (Arabic in
 // every language, never translated), with the count the hadith states and our line before it in the app's language,
-// and the categories' order. The widget turns through the categories the reader chose in its settings, in the order set
-// there (iOS 17's AppIntentConfiguration); that order comes back to the app through the App Group
-// (WidgetBridgePlugin `adhkarOrder`) and is kept here, so the app and its next widgets have the same order.
+// and the categories' order. The widget lists the categories the reader chose in its settings (iOS 17's
+// AppIntentConfiguration; none is all of them), opens one with a tap and turns its pages (add-on 0072-add264). Their
+// order is the one the reader sets in the app (mawaqif/WidgetOrder.tsx), kept here and written to the widget: Apple
+// documents no reordering of a list in «Edit Widget», so the order is set where it can be.
 import type { Lang } from '../../../shared/api'
 import { boxText, situations, type Situation } from '../v2/daily/mawaqif/mawaqif-model'
-import { deviceStorage } from '../storage/device'
 import { withPacks } from '../i18n/pack-core'
-import { MAWAQIF_WIDGET } from './widget-data'
+import { adhkarOrder, loadAdhkarOrder } from './adhkar-order'
 
 export type WidgetAdhkarItem = { text: string; count: number | null; intro: string | null; attribution: string | null }
 export type WidgetAdhkarCat = { id: string; name: string; url: string; items: WidgetAdhkarItem[] }
@@ -31,7 +31,7 @@ export type AdhkarWidgetStrings = {
 const ar: AdhkarWidgetStrings = {
   widget: {
     page: { turn: { title: 'اقلب الصفحة' }, kind: 'الأداة', item: 'المحتوى', step: 'الاتجاه' },
-    adhkar: { category: 'الأذكار', config: { title: 'أذكار', desc: 'اختر الأذكار التي تظهر، ورتّبها كما تحب.', cats: 'الأذكار بترتيبها' } },
+    adhkar: { category: 'الأذكار', config: { title: 'أذكار', desc: 'اختر الأذكار التي تظهر، أو لا تختر شيئًا لتظهر كلها. وترتيبها هو الذي تضعه في التطبيق.', cats: 'الأذكار بترتيبها' } },
   },
   adhkarWidget: { countLabel: 'عدد المرات: {n}' },
 }
@@ -39,7 +39,7 @@ const ar: AdhkarWidgetStrings = {
 const en: AdhkarWidgetStrings = {
   widget: {
     page: { turn: { title: 'Turn the page' }, kind: 'Widget', item: 'Item', step: 'Step' },
-    adhkar: { category: 'Adhkar', config: { title: 'Adhkar', desc: 'Choose the adhkar to show and put them in the order you like.', cats: 'Adhkar, in order' } },
+    adhkar: { category: 'Adhkar', config: { title: 'Adhkar', desc: 'Choose the adhkar to show, or none for all of them. Their order is the one you set in the app.', cats: 'Adhkar, in order' } },
   },
   adhkarWidget: { countLabel: '{n} times' },
 }
@@ -58,7 +58,7 @@ const ur: AdhkarWidgetStrings = {
       category: 'اذکار',
       config: {
         title: 'اذکار',
-        desc: 'دکھانے کے لیے اذکار چنیں، اور انہیں اپنی پسند کی ترتیب میں رکھیں۔',
+        desc: 'دکھانے کے لیے اذکار چنیں، یا سب دکھانے کے لیے کوئی نہ چنیں۔ ان کی ترتیب وہی ہے جو آپ ایپ میں رکھیں۔',
         cats: 'ترتیب کے ساتھ اذکار',
       },
     },
@@ -82,7 +82,7 @@ const id: AdhkarWidgetStrings = {
       category: 'Zikir',
       config: {
         title: 'Zikir',
-        desc: 'Pilih zikir yang ingin ditampilkan, lalu urutkan sesuai keinginan Anda.',
+        desc: 'Pilih zikir yang ingin ditampilkan, atau jangan pilih apa pun untuk menampilkan semuanya. Urutannya mengikuti yang Anda atur di aplikasi.',
         cats: 'Zikir, sesuai urutan',
       },
     },
@@ -106,7 +106,7 @@ const ms: AdhkarWidgetStrings = {
       category: 'Zikir',
       config: {
         title: 'Zikir',
-        desc: 'Pilih zikir untuk dipaparkan dan susunkannya mengikut turutan yang anda mahu.',
+        desc: 'Pilih zikir untuk dipaparkan, atau jangan pilih apa-apa untuk memaparkan semuanya. Susunannya ialah yang anda tetapkan dalam aplikasi.',
         cats: 'Zikir, mengikut susunan',
       },
     },
@@ -130,7 +130,7 @@ const tr: AdhkarWidgetStrings = {
       category: 'Zikirler',
       config: {
         title: 'Zikirler',
-        desc: 'Gösterilecek zikirleri seçin ve istediğiniz sıraya koyun.',
+        desc: 'Gösterilecek zikirleri seçin ya da hepsi için hiçbirini seçmeyin. Sıraları, uygulamada belirlediğiniz sıradır.',
         cats: 'Zikirler, sıraya göre',
       },
     },
@@ -154,7 +154,7 @@ const fr: AdhkarWidgetStrings = {
       category: 'Adhkar',
       config: {
         title: 'Adhkar',
-        desc: 'Choisissez les adhkar à afficher et classez-les comme vous le souhaitez.',
+        desc: 'Choisissez les adhkar à afficher, ou aucun pour les afficher tous. Leur ordre est celui que vous fixez dans l’application.',
         cats: 'Adhkar, dans l’ordre',
       },
     },
@@ -178,7 +178,7 @@ const es: AdhkarWidgetStrings = {
       category: 'Adhkar',
       config: {
         title: 'Adhkar',
-        desc: 'Elija los adhkar que quiere mostrar y ordénelos como prefiera.',
+        desc: 'Elija los adhkar que quiere mostrar, o ninguno para mostrarlos todos. Su orden es el que usted fija en la aplicación.',
         cats: 'Adhkar, en orden',
       },
     },
@@ -202,7 +202,7 @@ const bn: AdhkarWidgetStrings = {
       category: 'যিকির',
       config: {
         title: 'যিকির',
-        desc: 'কোন যিকির দেখাবে তা বেছে নিন এবং আপনার পছন্দমতো সাজান।',
+        desc: 'কোন যিকির দেখাবে তা বেছে নিন, অথবা সবগুলো দেখাতে কোনোটিই বাছবেন না। এদের ক্রম আপনি অ্যাপে যেভাবে সাজান সেভাবেই।',
         cats: 'যিকির, ক্রম অনুযায়ী',
       },
     },
@@ -226,7 +226,7 @@ const hi: AdhkarWidgetStrings = {
       category: 'अज़कार',
       config: {
         title: 'अज़कार',
-        desc: 'दिखाने वाले अज़कार चुनें और उन्हें अपनी पसंद के क्रम में रखें।',
+        desc: 'दिखाने वाले अज़कार चुनें, या सब दिखाने के लिए कोई न चुनें। उनका क्रम वही है जो आप ऐप में रखते हैं।',
         cats: 'अज़कार, क्रम से',
       },
     },
@@ -241,36 +241,7 @@ export const ADHKAR_WIDGET_TABLE_ID = 'web/src/native/widget-adhkar.ts#ADHKAR_WI
 export const ADHKAR_WIDGET_STRINGS: Record<Lang, AdhkarWidgetStrings> = withPacks<AdhkarWidgetStrings>(ADHKAR_WIDGET_TABLE_ID, { ar, en, ur, id, ms, tr, fr, es, bn, hi })
 export const adhkarWidgetStrings = (lang: Lang): AdhkarWidgetStrings => ADHKAR_WIDGET_STRINGS[lang] ?? en
 
-/** The order the reader set in the widget (ids joined by commas in the App Group), kept on the device. */
-export const ADHKAR_ORDER_KEY = 'muslim.adhkarWidget.order.v1'
-
-export function loadAdhkarOrder(): string[] {
-  try {
-    const raw = deviceStorage.getItem(ADHKAR_ORDER_KEY)
-    const v = raw ? (JSON.parse(raw) as unknown) : null
-    return Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : []
-  } catch {
-    return []
-  }
-}
-
-/** The widget's order as the App Group holds it («travel,sleep»); an empty or unknown value keeps what is stored. */
-export function saveAdhkarOrder(raw: string | null | undefined): boolean {
-  const ids = (raw ?? '').split(',').map((x) => x.trim()).filter((x) => /^[a-z_]+$/.test(x))
-  if (!ids.length) return false
-  const prev = loadAdhkarOrder()
-  if (prev.join(',') === ids.join(',')) return false
-  deviceStorage.setItem(ADHKAR_ORDER_KEY, JSON.stringify(ids))
-  return true
-}
-
-/** Every category in order: the reader's chosen ones first as set, then the grid's seven, then the rest as the table has them. */
-export function adhkarOrder(all: string[], chosen: string[]): string[] {
-  const known = new Set(all)
-  const out: string[] = []
-  for (const id of [...chosen, ...MAWAQIF_WIDGET, ...all]) if (known.has(id) && !out.includes(id)) out.push(id)
-  return out
-}
+export { ADHKAR_ORDER_KEY, adhkarOrder, loadAdhkarOrder, moveAdhkar, saveAdhkarOrder, writeAdhkarOrder } from './adhkar-order'
 
 /** One category's adhkar: the items with words to say (an action alone, with nothing to say, is not a page). */
 export function adhkarCat(s: Situation, lang: Lang): WidgetAdhkarCat {
