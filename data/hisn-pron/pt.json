@@ -1,0 +1,79 @@
+{
+ "_about": "Add-on 0072-add264: the reading (pronunciation) Hisn al-Muslim prints for each dhikr of «أذكار المواقف», in this language's edition on IslamHouse (the same item, file and version as data/hisn-meanings/pt.json), verbatim, for the rows whose meaning matched. Built by scripts/ingest/islamhouse-hisn-pron.py from data/raw/staging-1.3/islamhouse-hisn (outside git).",
+ "lang": "pt",
+ "source": {
+  "item": 344717,
+  "url": "https://islamhouse.com/pt/books/344717/",
+  "title": "Fortaleza do Muçulmano",
+  "by": "Ali muhammad abduni, Luís emílio bulssona",
+  "file": "pt-fortificac-o-do-muculmano.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/pt/ih_books/single/pt-fortificac-o-do-muculmano.pdf",
+  "version": "2023-02-20",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "mq:anger-0": {
+   "text": "A³uzhu billahi min ashsheit́ááni arrajiimi."
+  },
+  "mq:calamity-0": {
+   "text": "Inna lilAllahi wa innaa ilaihi raaji³uuna. Allahumma ajurnii fii muśiibatii wakhluf lii khairan minhaa."
+  },
+  "mq:clothes-0": {
+   "text": "Allahumma lakal hamdu Anta kasautaniihi as‘áluka min khairihi wa khairi maa śuni³a lahu, wa a³uzhu bika min sherrihi wa sherri maa śuni³a lahu."
+  },
+  "mq:distress-1": {
+   "text": "Laa ilaaha illa Anta subháanaka innii kuntu minal dhaalimíína."
+  },
+  "mq:fasting-2": {
+   "text": "Zháhaba adhamaa‘u, wa abtállatil ³uruuqu, wa thábatal ajru in sha‘a Allahu."
+  },
+  "mq:fasting-3": {
+   "text": "Aft́ara ³índakum aśśaa‘ímuuna wa ákala t́³aámakumul abrááru, wa śallat ³aleikumul mala‘íkatu."
+  },
+  "mq:fear-0": {
+   "text": "Allahumma innaa naj³áluka fii nuhúrihim wa na³uuzhu bika min shurúurihim."
+  },
+  "mq:food-2": {
+   "text": "Alhámdulillahi allazhíí at́³amaníí haazhaa wa razaqaniihi min gueira haulin minníí wa laa qúwatin."
+  },
+  "mq:food-3": {
+   "text": "Alhámdulillahi hamdan kathiiran t́aiiban mubárikan fiihi gueira mákfii wa laa muwadda³in wa laa mustagnaa ³anhu rabbunaa."
+  },
+  "mq:food-7": {
+   "text": "Allahumma baarik lahum fiimaa razaqtahum, wagfir lahum war hamhum."
+  },
+  "mq:home-1": {
+   "text": "Bismillahi tauakaltu ³alaa Allah wa laa haula wa laa quuwata illa bil-lahi."
+  },
+  "mq:iftar-0": {
+   "text": "Zháhaba adhamaa‘u, wa abtállatil ³uruuqu, wa thábatal ajru in sha‘a Allahu."
+  },
+  "mq:marriage-0": {
+   "text": "Bááraka Allahu laka, wa bááraka Allahu ³aleika, wa jama³a beinákumaa fii kheirin."
+  },
+  "mq:rain-0": {
+   "text": "Allahumma śaiííban nááfi³an."
+  },
+  "mq:sleep-0": {
+   "text": "Bismika Allahumma amuutu wa ahiaa."
+  },
+  "mq:sleep-5": {
+   "text": "Allahumma innaka khalaqta nafsii wa Anta tauafaahaa laka mamaatuha wa mahiaahaa in ahiaitahaa faahfadhhaa wa in amattahaa faagfir lahaa Allahumma innii as‘alukal ³aafiata."
+  },
+  "mq:toilet-0": {
+   "text": "[Bismillah] Allahumma innii ³auzhu bika min al khubthi wal khabaa‘ith."
+  },
+  "mq:toilet-2": {
+   "text": "Gufránaka."
+  },
+  "mq:travel-8": {
+   "text": "Astaudi³u Allaha díínaka wa amaanátaika wa khawaatiima ³amálika."
+  },
+  "mq:waking-0": {
+   "text": "Alhamdulillah allazhíí ahiaanaa ba³ada maa amáatana wa ileihin-nushur."
+  },
+  "mq:wind-0": {
+   "text": "Allahumma innii as‘áluka khéiraha wa khéira maa fiiha, wa kheira maa úrsilat bihi wa a³uzhu bika min shérriha, wa sherri maa fiiha wa sherri maa úrsilat bihi."
+  }
+ }
+}

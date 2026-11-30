@@ -225,12 +225,12 @@ def lex_score(lang, t):
 USED = {}  # a paragraph's first line -> the lines it took (for the OCR confidence check)
 
 
-def pdf_para(cfg, lines, b, blocks_start, limit):
+def pdf_paras(cfg, lines, b, blocks_start, limit):
     """add-on 0072-add177 §3أ: the paragraphs after a block, up to the next Arabic block, a page's footnotes and its
     number left out. A paragraph opens on a line that starts with a space or an opening mark (the PDFs set each
     paragraph's first line in by one space) and closes on a line that ends with a closing mark or a sentence end with
-    its footnote mark, or at a blank line. The translation is the first paragraph that is not the transliteration,
-    not a short lead-in and (where the edition has one) opens with an opening mark."""
+    its footnote mark, or at a blank line. (Apart from pdf_para since add-on 0072-add264's pronunciation line: the
+    transliteration is the paragraph pdf_para passes over, scripts/ingest/islamhouse-hisn-pron.py.)"""
     # a paragraph runs over a page: the blank line, the page's footnotes, its mark and number between its two halves
     # do not close it (the PDFs set the footnotes after a blank line, and the page number after the mark)
     paras, cur, skip, j, seen, blank, paged = [], None, False, b['end'] + 1, 0, False, False
@@ -265,6 +265,13 @@ def pdf_para(cfg, lines, b, blocks_start, limit):
             cur['lines'].append(l); cur['idx'].append(j - 1)
         if re.search(cfg['close'], l) if cfg.get('close') else CLOSE.search(l):
             cur = None
+    return paras
+
+
+def pdf_para(cfg, lines, b, blocks_start, limit):
+    """add-on 0072-add177 §3أ: the translation is the first paragraph after the block (pdf_paras) that is not the
+    transliteration, not a short lead-in and (where the edition has one) opens with an opening mark."""
+    paras = pdf_paras(cfg, lines, b, blocks_start, limit)
     sep = cfg.get('sep', ' ')
     # the translation is the first or second paragraph (after the transliteration); a later one is another text's
     for p in paras[:cfg.get('maxPara', 2)]:

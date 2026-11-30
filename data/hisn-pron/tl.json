@@ -1,0 +1,97 @@
+{
+ "_about": "Add-on 0072-add264: the reading (pronunciation) Hisn al-Muslim prints for each dhikr of «أذكار المواقف», in this language's edition on IslamHouse (the same item, file and version as data/hisn-meanings/tl.json), verbatim, for the rows whose meaning matched. Built by scripts/ingest/islamhouse-hisn-pron.py from data/raw/staging-1.3/islamhouse-hisn (outside git).",
+ "lang": "tl",
+ "source": {
+  "item": 2846945,
+  "url": "https://islamhouse.com/tl/books/2846945/",
+  "title": "Ang Muog ng Muslim Mula sa mga Dhikr ng Qur'ān at Sunnah",
+  "by": "Message of The Two Holy Mosques",
+  "file": "risala_tl_hisnulmuslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/tl/ih_books/single/risala_tl_hisnulmuslim.pdf",
+  "version": "tl24v5.0 - 11/10/2026",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "mq:calamity-0": {
+   "text": "Inna lillāhi wa-innā ilayhi rāji`ūn. Allāhumma - 'jurnī fī muṣībatī wa-akhlif lī khayram minhā."
+  },
+  "mq:clothes-0": {
+   "text": "Allāhumma laka -lḥamdu anta kasawtanīhi. As'aluka min khayrihi wa-khayri mā ṣuni`a lahu wa-a`ūdhu bika min sharrihi wa-sharri mā ṣuni`a lahu."
+  },
+  "mq:fasting-2": {
+   "text": "Dhahaba -ḏḏama'u wa-btallati -l`urūqu wa-thabata -l'ajru in shā'a llāh."
+  },
+  "mq:fasting-3": {
+   "text": "Afṭara `indakumu -ṣṣā'imūna wa-akala ṭa`āmakumu -l'abrāru wa-ṣallat `alaykumu - lmalā'ikah."
+  },
+  "mq:fear-0": {
+   "text": "Allāhumma innā naj`aluka fī nuḥūrihim wa-na`ūdhu bika min shurūrihim."
+  },
+  "mq:food-2": {
+   "text": "Alḥamdu lillāhi -lladhī aṭ`amanī hādhā, wa-razaqanīhi min ghayri ḥawlim minnī wa-lā qūwah."
+  },
+  "mq:food-6": {
+   "text": "Allāhumma bārik lanā fīhi wa-zidnā minhu."
+  },
+  "mq:food-7": {
+   "text": "Allāhumma bārik lahum fīmā razaqtahum wa-ghfir lahum wa-rḥamhum."
+  },
+  "mq:home-1": {
+   "text": "Bismi -llāh, tawakkaltu `ala -llāh, wa-lā ḥawla wa-lā qūwata illā bi-llāh."
+  },
+  "mq:iftar-0": {
+   "text": "Dhahaba -ḏḏama'u wa-btallati -l`urūqu wa-thabata -l'ajru in shā'a llāh."
+  },
+  "mq:marriage-0": {
+   "text": "Bāraka -llāhu laka, wa-bāraka `alayka, wa-jama`a baynakumā fī khayr."
+  },
+  "mq:mosque-0": {
+   "text": "Allāhumma -ftaḥ lī abwāba raḥmatik."
+  },
+  "mq:mosque-1": {
+   "text": "A`ūdhu bi-llāhi -l`aḏīm, wa-bi-wajhihi -lkarīm, wa-sulṭānihi -lqadīm, mina -shshayṭāni -rrajīm."
+  },
+  "mq:pain-1": {
+   "text": "A`ūdhu bi-llāhi wa-qudratihi min sharri mā ajidu wa-uḥādhir."
+  },
+  "mq:rain-0": {
+   "text": "Allāhumma ṣayyiban nāfi`ā."
+  },
+  "mq:rain-1": {
+   "text": "Muṭirnā bi-faḍli -llāhi wa-raḥmatihi."
+  },
+  "mq:sick-0": {
+   "text": "As'alu -llāha -l`aḏīma rabba -l`arshi -l`aḏīmi an yashfiyak."
+  },
+  "mq:sleep-0": {
+   "text": "Bi-smika -llāhumma, amūtu wa-aḥyā."
+  },
+  "mq:sleep-6": {
+   "text": "Alḥamdu lillāhi -lladhī aṭ`amanā wa-saqānā wa-kafānā wa-āwānā, fa-kam mimman lā kāfiya lahu wa-lā mu'wiya."
+  },
+  "mq:sneeze-1": {
+   "text": "Yahdīkumu -llāhu wa-yuṣliḥu bālakum."
+  },
+  "mq:toilet-0": {
+   "text": "[Bismi -llāh,] Allāhumma innī a`ūdhu bika mina - lkhubthi wa-lkhabā'ith."
+  },
+  "mq:toilet-2": {
+   "text": "Ghufrānak."
+  },
+  "mq:travel-10": {
+   "text": "Āyibūna, tā'ibūna, `ābidūna, li-rabbinā ḥāmidūn."
+  },
+  "mq:travel-7": {
+   "text": "A`ūdhu bi-kalimāti -llāhi -ttāmmāti min sharri mā khalaq."
+  },
+  "mq:travel-8": {
+   "text": "Astawdi`u -llāha dīnak, wa-amānatak, wa-khawātīma `amalik."
+  },
+  "mq:waking-0": {
+   "text": "Alḥamdu lillāhi -lladhī aḥyānā ba`da mā amātanā wa-ilayhi -nnushūr."
+  },
+  "mq:wind-0": {
+   "text": "Allāhumma innī as'aluka khayrahā, wa-khayra mā fīhā, wa-khayra mā ursilat bihi, wa-a`ūdhu bika min sharrihā, wa-sharri mā fīhā, wa-sharri mā ursilat bih."
+  }
+ }
+}

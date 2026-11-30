@@ -1,0 +1,94 @@
+{
+ "_about": "Add-on 0072-add264: the reading (pronunciation) Hisn al-Muslim prints for each dhikr of «أذكار المواقف», in this language's edition on IslamHouse (the same item, file and version as data/hisn-meanings/en.json), verbatim, for the rows whose meaning matched. Built by scripts/ingest/islamhouse-hisn-pron.py from data/raw/staging-1.3/islamhouse-hisn (outside git).",
+ "lang": "en",
+ "source": {
+  "item": 2846907,
+  "url": "https://islamhouse.com/en/books/2846907/",
+  "title": "Hisn Al-Muslim  (Fortress of the Muslim) Supplications from the Qur’an and Sunnah",
+  "by": "Message of The Two Holy Mosques",
+  "file": "risala_en_hisnulmuslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/en/ih_books/single/risala_en_hisnulmuslim.pdf",
+  "version": "en24v5.0 - 04/10/2026",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "mq:adhan-0": {
+   "text": "Wa ana ash-hadu alla ilāha illallāh wahdahu la sharīka lah wa anna Muhammadan ‘abduhu wa rasūluh, radītu billāhi rabban wa bi Muhammadin rasūlan wa bil-islāmi dīnan."
+  },
+  "mq:calamity-0": {
+   "text": "Inna lillāhi wa inna ilayhi rāji‘ūn, allāhumma ’jurni fi musībati, wa a’khlif li khayran minha."
+  },
+  "mq:clothes-0": {
+   "text": "Allāhumma lakal hamdu anta kasawtanīhi, as’aluka khayrahu wa khayra ma suni‘a lahu wa a‘ūdhu bika min sharrihi wa sharri ma suni‘a lah."
+  },
+  "mq:debt-0": {
+   "text": "Allāhumma ikfini bihalālika ‘an harāmika, wa aghnini bi fadlika ‘amman siwāk."
+  },
+  "mq:distress-0": {
+   "text": "La ilāha illallāhu al-‘azhīmu al-halīm, la ilāha illallāhu rabbu al-‘arshi al-‘azhīm, la ilāha illallāhu rabbu as-samāwāti wa rabbu al-ardi wa rabbu al- ‘arshi al-karīm."
+  },
+  "mq:fasting-2": {
+   "text": "Dhahaba azh-zhama’u wabtallat al-‘urūq, wa thabata al-ajru in shā’allāh."
+  },
+  "mq:fasting-3": {
+   "text": "Aftara ‘indakum as-sā’imūn, wa akala ta‘āmakum al-abrār, wa sallat ‘alaykum al-malā’ikah."
+  },
+  "mq:fear-0": {
+   "text": "Allāhumma inna naj‘aluka fi nuhūrihim, wa na‘ūdhu bika min shurūrihim."
+  },
+  "mq:food-2": {
+   "text": "Al-hamdulillāhi alladhi at‘amani hādha, wa razaqanīhi, min ghayri hawlin minni wala quwwah."
+  },
+  "mq:food-7": {
+   "text": "Allāhumma bārik lahum fīma razaqtahum, waghfir lahum warhamhum."
+  },
+  "mq:home-1": {
+   "text": "Bismillāhi tawakkaltu ‘alallāh wala hawla wala quwwata illa billāh."
+  },
+  "mq:iftar-0": {
+   "text": "Dhahaba azh-zhama’u wabtallat al-‘urūq, wa thabata al-ajru in shā’allāh."
+  },
+  "mq:marriage-0": {
+   "text": "Bārakallāhu laka, wa bāraka ‘alayka, wa jama‘a baynakuma fi khayr."
+  },
+  "mq:mosque-0": {
+   "text": "Allāhumma iftah li abwāba rahmatik"
+  },
+  "mq:mosque-1": {
+   "text": "A‘ūdhu billāh-il ‘azhīm, wa bi-wajhihi-l-karīm, wa sultānihi-l-qadīm, min-ash-shaytān-ir-rajīm."
+  },
+  "mq:rain-0": {
+   "text": "Allāhumma sayyiban nāfi‘an."
+  },
+  "mq:rain-1": {
+   "text": "Mutirna bifadlillāhi wa rahmatih."
+  },
+  "mq:sick-0": {
+   "text": "As’alullāha al-‘azhīm, rabbal-‘arshi al-‘azhīm an yashfiyak."
+  },
+  "mq:sleep-0": {
+   "text": "Bismika allāhumma amūtu wa ahya."
+  },
+  "mq:sleep-5": {
+   "text": "Allāhumma innaka khalaqta nafsi wa anta tawaffāha, laka mamātuha wa mahyāha, in ahyaytaha fahfazhha, wa in amattaha faghfir laha. Allāhumma inni as’aluka al-‘āfiyah."
+  },
+  "mq:sleep-6": {
+   "text": "Al-hamdulillāhi alladhi at‘amana wa saqāna, wa kafāna, wa-āwāna, fa kam mimman la kāfiya lahu wa-la mu’wi."
+  },
+  "mq:toilet-0": {
+   "text": "[Bismillāh] Allāhumma innī a‘ūdhu bika min al-khubthi wa al-khabā’ith."
+  },
+  "mq:toilet-2": {
+   "text": "Ghufrānaka."
+  },
+  "mq:travel-10": {
+   "text": "Āyibūn, tā’ibūn, ‘ābidūn, lirabbina hāmidūn"
+  },
+  "mq:travel-8": {
+   "text": "Astawdi‘ullāha dīnaka, wa amānataka, wa khawātīma ‘amalik"
+  },
+  "mq:waking-0": {
+   "text": "Al-hamdu lillāhi alladhi ahyāna ba‘da ma amātana, wa ilayhin-nushūr."
+  }
+ }
+}

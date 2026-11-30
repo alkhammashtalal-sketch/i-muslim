@@ -1,0 +1,94 @@
+{
+ "_about": "Add-on 0072-add264: the reading (pronunciation) Hisn al-Muslim prints for each dhikr of «أذكار المواقف», in this language's edition on IslamHouse (the same item, file and version as data/hisn-meanings/sw.json), verbatim, for the rows whose meaning matched. Built by scripts/ingest/islamhouse-hisn-pron.py from data/raw/staging-1.3/islamhouse-hisn (outside git).",
+ "lang": "sw",
+ "source": {
+  "item": 2846929,
+  "url": "https://islamhouse.com/sw/books/2846929/",
+  "title": "Hisnu Al-Muslim Kutoka Katika Nyiradi Za Kitabu Na Sunna",
+  "by": "Message of The Two Holy Mosques",
+  "file": "risala_sw_hisnulmuslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/sw/ih_books/single/risala_sw_hisnulmuslim.pdf",
+  "version": "sw24v5.0 - 11/10/2026",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "mq:adhan-0": {
+   "text": "Wa ana ashhadu an laa ilaha illallahu wahdahu laa sharika lahu wa anna muhammadan abduhu wa rasuluhu, radhitu billahi rabban, wa bi muhammadin rasulan, wa bil islami diinan."
+  },
+  "mq:calamity-0": {
+   "text": "Inna lillahi wa inna ileyhi rajiun. Allahumma jurni fi musibati, wa akhlif li kheiran minha."
+  },
+  "mq:debt-0": {
+   "text": "Allahumma ikfini bihalalika an haramika, wa aghnini bifadhlika amman siwak."
+  },
+  "mq:distress-0": {
+   "text": "La ilaha illa allah al-adhim alhalim, la ilaha illa allah rabbul-arshir adhim, la ilaha illa allah rabbus-samawat warabbul-ardh warabbul-arsh alkarim"
+  },
+  "mq:distress-1": {
+   "text": "Laa ilaha illa anta subhaanaka inni kuntu minadh-dhaalimiin"
+  },
+  "mq:fasting-2": {
+   "text": "Dhahaba adh-dhamau, wabtallatil uruku, wa thabatal ajru, in shaa Allah."
+  },
+  "mq:fasting-3": {
+   "text": "Aftara indakumus swaaimuun, wa akala taamakumul abraar, wa swallat alaikumul malaaikah."
+  },
+  "mq:fear-0": {
+   "text": "Allahumma inna naj'aluka fi nuhurihim, wa na'udhu bika min shururihim"
+  },
+  "mq:food-2": {
+   "text": "Alhamdu lillahi alladhi at'amani hadha, wa razakanihi, min ghairi haulin minni wala kuwwa"
+  },
+  "mq:food-3": {
+   "text": "Alhamdu lillahi hamdan kathiran tayyiban mubarakan fihi, ghaira makfiyyin wala muwaddain, wala mustaghnan anhu rabbana"
+  },
+  "mq:food-6": {
+   "text": "Allahumma baarik lanaa fiihi wa zidnaa minh"
+  },
+  "mq:food-7": {
+   "text": "Allahumma barik lahum fima razaktahum, waghfir lahum warhamhum."
+  },
+  "mq:iftar-0": {
+   "text": "Dhahaba adh-dhamau, wabtallatil uruku, wa thabatal ajru, in shaa Allah."
+  },
+  "mq:marriage-0": {
+   "text": "Barakallahu laka, wa baraka alaika, wa jamaa bainakuma fi khair."
+  },
+  "mq:mosque-0": {
+   "text": "Allahumma iftah li abwaba rahmatik"
+  },
+  "mq:mosque-1": {
+   "text": "Audhu billahil adhiim, wa bi wajhihil kariim, wa sultanihil qadiim, minash shaitanir rajiim."
+  },
+  "mq:pain-1": {
+   "text": "Audhu billahi wa kudratihi min sharri ma ajidu wa uhadhir"
+  },
+  "mq:rain-0": {
+   "text": "Allahumma swayyiban naafian"
+  },
+  "mq:rain-1": {
+   "text": "Mutirna bifadhlillahi wa rahmatih"
+  },
+  "mq:sick-0": {
+   "text": "As'alul-lahal adhima rabbal arshil adhimi an yashfiyak"
+  },
+  "mq:sleep-0": {
+   "text": "Bismika Allahumma amutu wa ahya"
+  },
+  "mq:sleep-5": {
+   "text": "Allahumma innaka khalakta nafsi wa anta tawaffaha, laka mamatuha wa mahyaha, in ahyaytaha fahfadh-ha, wa in amattaha faghfir laha, Allahumma inni as-aluka al-afiya."
+  },
+  "mq:sleep-6": {
+   "text": "Alhamdu lillahi alladhi at'amana wa saqana, wa kafana, wa awana, fakam mimman la kafiya lahu wala muuwi."
+  },
+  "mq:travel-10": {
+   "text": "Aayibuna, taaibuna, aabiduna, lirabbina haamidun."
+  },
+  "mq:travel-8": {
+   "text": "Astawdiullaha dinaka, wa amanataka, wa khawatima amalik."
+  },
+  "mq:wind-0": {
+   "text": "Allahumma inni as'aluka khairaha, wa khaira ma fiha, wa khaira ma ursilat bihi, wa audhu bika min sharriha, wa sharri ma fiha, wa sharri ma ursilat bih."
+  }
+ }
+}
