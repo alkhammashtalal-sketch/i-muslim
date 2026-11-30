@@ -30,7 +30,7 @@ export const OPTIONS = {
   next: ['next-glyphs', 'next-lattice', 'next-simple', 'next-glass-strip', 'next-glass-arc', 'next-glass-ring'],
   ask: ['ask-capsule', 'ask-codex1', 'ask-codex2', 'ask-corners', 'ask-glass-bar'],
   tiles: ['tiles-stars', 'tiles-shamsa', 'tiles-khatam', 'tiles-squircle'],
-  name: ['name-niche', 'name-panel', 'name-arch', 'name-lapis'],
+  name: ['name-niche', 'name-dome-pointed', 'name-dome-four', 'name-niche-first', 'name-panel', 'name-arch', 'name-lapis'],
   cards: ['cards-surah', 'cards-codex1', 'cards-codex2', 'cards-glass'],
 } as const
 

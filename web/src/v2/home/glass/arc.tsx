@@ -287,8 +287,8 @@ function NamePanel({ children }: { children: ReactNode }) {
           <path key={i} d={dd} fill="#fff" opacity={o} />
         ))}
       </svg>
-      <div className="g2-name-veil" aria-hidden="true" />
-      <div className="g2-name-glow" aria-hidden="true" />
+      <div className="g2-name-veil" aria-hidden="true" data-decor="" />
+      <div className="g2-name-glow" aria-hidden="true" data-decor="" />
       <div className="g2-name-in">{children}</div>
     </Framed>
   )

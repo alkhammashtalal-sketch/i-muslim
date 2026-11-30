@@ -33,7 +33,8 @@
   content: '';
   position: absolute;
   top: calc(var(--mh-rules-top, 635px) * var(--s, 1) + var(--mh-extra));
-  bottom: 0;
+  /* add265 §2: the page runs on under the floating bar to the screen's edge; the rules end where its content ends */
+  bottom: var(--mh-rails-bottom, 0px);
   width: 8px;
   pointer-events: none;
   z-index: 0;
@@ -53,6 +54,19 @@
 .mh-page > * {
   position: relative;
   z-index: 1;
+}
+/* Add-on 0072-add263 §2: the gold palmette at the end of each section's band (TitleBand.tsx) hangs on the right rule;
+ * drawn over it, it cut the rule. The rules now run over the page's sections, so the palmette hangs on an unbroken
+ * rule; nothing else of a section reaches them (the cards keep 24 px from the sides), and the whole-width bands, the
+ * colophon's included, stay over the rules as before. */
+.mh-page.is-paper::before,
+.mh-page.is-paper::after {
+  z-index: 2;
+}
+.mh-page.is-paper > .mh-orn-band,
+.mh-page.is-paper > .mh-colophon,
+.mh-page.is-paper > .mh-bandrow {
+  z-index: 3;
 }
 
 /* ---- the home under this look: the hero's own header in place of the app's top bar, the page from the screen's top */
@@ -331,45 +345,59 @@
 }
 
 
-/* ---- the band with the golden Kaaba (§2.6) */
+/* ---- the band with the golden Kaaba (§2.6). Add-on 0072-add265 §4 (Talal, 30 November: «احذف الأنبوب الذهبي … الشريط
+ * الزهري نفسه يصير حامل البوصلة»): no gold tube over the band. The floral band is the row itself, the screen's width, on
+ * the paper (which covers the hero's last 8 px as the tube did), 4 px of paper above and under it; it runs in two halves
+ * from the medallion each way, each closed by a fine frame (the margin rules' pair: a #b8913f line, the #e2c27c one
+ * inside it) on its long sides and at the medallion's end, so the ornament ends at the medallion instead of running
+ * under it. The medallion keeps its size and its behaviour, on the band's middle line. */
 .mh-bandrow {
   position: relative;
-  height: calc(43px * var(--s, 1));
+  height: calc(30px * var(--s, 1));
   margin-top: calc(-8px * var(--s, 1));
   z-index: 2;
-}
-.mh-goldbar {
-  position: absolute;
-  inset: 0 0 auto 0;
-  height: calc(18px * var(--s, 1));
-  background: linear-gradient(180deg, #8f6a26, #f0d58f 45%, #8f6a26);
+  background: #f1e6cc url('/art/paper.png') 0 0 / 320px;
 }
 .mh-orn {
   position: absolute;
   left: 0;
   right: 0;
-  top: calc(18px * var(--s, 1));
+  top: calc(4px * var(--s, 1));
   height: calc(22px * var(--s, 1));
-  background: url('/art/band.webp') center / auto 100% repeat-x;
 }
-.mh-goldline {
+.mh-orn-half {
   position: absolute;
-  left: 0;
-  right: 0;
-  top: calc(40px * var(--s, 1));
-  height: calc(3px * var(--s, 1));
-  background: #b8913f;
+  top: -1.5px;
+  bottom: -1.5px;
+  border: 1.5px solid #b8913f;
+  box-shadow: inset 0 0 0 0.8px #e2c27c;
+  background: url('/art/band.webp') 0 0 / auto 100% repeat-x;
+}
+.mh-orn-half.is-l {
+  left: -2px;
+  right: calc(50% + 40px * var(--s, 1));
+  background-position: right center;
+}
+.mh-orn-half.is-r {
+  left: calc(50% + 40px * var(--s, 1));
+  right: -2px;
+  background-position: left center;
 }
 .mh-medal-at {
   position: absolute;
   left: 50%;
-  top: calc(-17px * var(--s, 1));
+  top: calc(-23px * var(--s, 1));
   width: 76px;
   height: 76px;
   margin-left: -38px;
   transform: scale(var(--s, 1));
   transform-origin: 50% 0;
   filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35));
+}
+/* the margin rules start under the row (30 px now, 43 with the tube): 13 px of the board higher on the looks with it */
+.mh-page.is-paper[data-skins~='band-kaaba']::before,
+.mh-page.is-paper[data-skins~='band-kaaba']::after {
+  top: calc((var(--mh-rules-top, 635px) - 13px) * var(--s, 1) + var(--mh-extra));
 }
 /* On the iPad (Talal's decision 4, 26 November: «شريط الزخرفة في الآيباد من حافة الشاشة للحافة والمحتوى في العمود»;
  * components/bleed.ts): the row goes out to the screen's two edges, the scroll reaching them (app.css); the band.webp
@@ -380,10 +408,18 @@
   margin-left: calc(-1 * var(--bleed-l, 0px));
   margin-right: calc(-1 * var(--bleed-r, 0px));
 }
+/* (add265 §4: there the band stays one line of whole motifs from the left edge, as decision 4 measured it, in the row's
+ * fine gold rules above and under it; the halves are the phone's) */
 :root[data-bleed] .scroll.is-home .mh-orn {
-  top: calc(29px * var(--s, 1) - var(--band-h, calc(22px * var(--s, 1))) / 2);
+  top: calc(15px * var(--s, 1) - var(--band-h, calc(22px * var(--s, 1))) / 2);
   height: var(--band-h, calc(22px * var(--s, 1)));
-  background-position: 0 0;
+  background: url('/art/band.webp') 0 0 / auto 100% repeat-x;
+  box-shadow:
+    0 -1.5px 0 #b8913f,
+    0 1.5px 0 #b8913f;
+}
+:root[data-bleed] .scroll.is-home .mh-orn-half {
+  display: none;
 }
 :root[data-bleed] .scroll.is-home .mh-medal-at {
   left: calc(50% + (var(--bleed-l, 0px) - var(--bleed-r, 0px)) / 2);
@@ -402,7 +438,8 @@
   display: block;
 }
 .mh-body-top {
-  padding-top: calc(25px * var(--s, 1));
+  /* the medallion hangs 23 px under the 30 px row (add265 §4); its label 9 px under it, as before */
+  padding-top: calc(32px * var(--s, 1));
   text-align: center;
 }
 .mh-qlabel {
@@ -884,10 +921,35 @@
 .mh-sec.mh-tiles > .yd-frame {
   margin: 0 8px;
 }
+/* Add-on 0072-add263 §2: a compact card's frame has no box of its own (.yd-frame: display: contents, yourday.css), so
+ * the 14 × 24 px above went nowhere and the card ran from the screen's edge to its edge, over both margin rules and
+ * flush under its band. The card takes the frame's margin itself; an opened frame (a box again) keeps it as before. */
+.mh-page .mh-card > .yd-frame:not(.yd-opened) > * {
+  margin: 14px 24px 0;
+  /* the card's own width: 100% would run past the start margin (in RTL, over the left rule) */
+  width: calc(100% - 48px);
+}
+/* The same for what follows the day's cards on the paper (Home.tsx): «جديد على الإسلام», the Quran and library tiles,
+ * and «+ أضف كرتًا», inside the margin rules, with the cards' 14 px between them and what is above. Their own
+ * drawing is unchanged. */
+.mh-page.is-paper .mh-body .home-sections {
+  margin: 14px 24px 0;
+}
+.mh-page.is-paper .mh-body .yd-add {
+  margin-top: 14px;
+}
 
-/* ---- the Name in its lobed niche, night inside */
+/* ---- the Name in its lobed niche, night inside. Add-on 0072-add263 §2: the card sits wholly inside the niche's night,
+ * 10 px of it showing on each side as under the card (the niche's lapis runs 7.44 % in from its box on each side,
+ * geometry.gen.json nicheCusped), so the arch reads as the card's mihrab, not as a card behind it; the niche keeps
+ * 24 px from the page's sides, inside the margin rules. Build 33's niche (the card over it, the arch above and the
+ * niche's foot under it) stays as the choice «محراب الاسم · الأصلي» (.is-first, name-niche-first). */
 .mh-niche {
   position: relative;
+  margin: 50px 24px 0;
+  padding: 92px calc((100% - 48px) * 0.0744 + 10px) 30px;
+}
+.mh-niche.is-first {
   margin: 50px 20px 0;
   padding: 92px 22px 30px;
 }
@@ -899,6 +961,40 @@
 }
 .mh-niche-in {
   position: relative;
+}
+
+/* ---- the Name as one dome (add-on 0072-add265 §5, NameDome.tsx): the card is the dome, 24 px from the page's sides
+ * as the niche was, nothing behind it. The card's own box gives way to the dome's outline (cut by its mask): no corners,
+ * no shadow of its own, its 6 px rule drawn by the dome's line instead; the dome casts the card's shadow. The sky
+ * reaches up into the arch (--dome-pad, 30 % of the rise above the shamsa). */
+.mh-dome {
+  position: relative;
+  margin: 46px 24px 0;
+  filter: drop-shadow(0 1px 1px rgba(60, 40, 10, 0.18)) drop-shadow(0 14px 14px rgba(20, 28, 60, 0.3));
+}
+.mh-dome-in {
+  position: relative;
+}
+.mh-dome-line {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+.mh-dome .wc,
+.mh-dome .wc.yd-kc,
+.mh-dome .wc.yd-kc.is-top,
+.mh-dome .wc.is-top,
+.mh-dome .wc-bottom {
+  border-radius: 0;
+  box-shadow: none;
+}
+.mh-dome .wc::after {
+  display: none;
+}
+.mh-dome .wc-namesky {
+  padding-top: var(--dome-pad, 40px);
 }
 
 /* ---- the colophon (the band, the disclosure narrowing as a triangle, the rosette, the marks) */
@@ -933,6 +1029,62 @@
 }
 .mh-colophon .footer-marks {
   margin-top: 12px;
+}
+/* Add-on 0072-add265 §1 (Talal on IMG_1427: the «i» and the palm under «مساعد معرفي …» are gone): the colophon drew
+ * BrandMarks with the welcome page's class, which app.css hides on every phone taller than 700 pt (b139c8673), and
+ * since the default home became this look (bdf642596, 26 November) no rule showed them here; on the SE alone they
+ * came back, 22 px in the muted grey. Now on every phone, by day and at night: «i» left and the palm right, no dot
+ * between, in one colour (the colophon's lapis), 34 px high, the palm at its own full proportion (72 × 88), so it has
+ * a real presence (the i brand's rule). */
+.mh-colophon .footer-marks.marks-welcome {
+  display: flex;
+  gap: 16px;
+  margin-top: 14px;
+  padding-top: 0;
+  color: #1b3466;
+}
+.mh-colophon .footer-marks .mark {
+  height: 34px;
+}
+.mh-colophon .footer-marks .mark-i {
+  width: 10px;
+}
+.mh-colophon .footer-marks .mark-palm {
+  width: 28px;
+}
+.mh-colophon .footer-marks .sep {
+  display: none;
+}
+/* Add-on 0072-add265 §3 (Talal: the floral band at the page's end ran over the two gold rails, «خارج الإطار»): on the
+ * paper, the colophon's band stands between the rails, 24 px from the sides as every section, in the band row's fine
+ * frame (§4); the rails then close under the marks with a rule of the same three lines, so the colophon is held in the
+ * page's frame. On the iPad the bands keep going from edge to edge (decision 4, the bleed rule above wins). */
+.mh-page.is-paper > .mh-colophon .mh-orn-band {
+  height: 25px;
+  margin-inline: 24px;
+  border: 1.5px solid #b8913f;
+  box-shadow: inset 0 0 0 0.8px #e2c27c;
+}
+:root[data-bleed] .scroll.is-home .mh-colophon .mh-orn-band {
+  border: 0;
+  box-shadow:
+    0 -1.5px 0 #b8913f,
+    0 1.5px 0 #b8913f;
+}
+.mh-page.is-paper > .mh-colophon {
+  padding-bottom: 22px;
+}
+.mh-page.is-paper > .mh-colophon::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 0;
+  height: 8px;
+  border-bottom: 2px solid #b8913f;
+  box-shadow: inset 0 -4px 0 -3px rgba(19, 48, 107, 0.45);
+  background: linear-gradient(to top, transparent 6px, #e2c27c 6px, #e2c27c 6.8px, transparent 6.8px);
+  pointer-events: none;
 }
 .mh-page.has-colophon .mh-body .home-footer,
 .mh-page.has-colophon .mh-body .footer-marks {
@@ -1099,3 +1251,72 @@
   height: max(100%, 44px);
   transform: translateY(-50%);
 }
+
+/* ---- add-on 0072-add263 §2: the status bar's strip (MihrabHome.tsx StatusVeil). The page runs from the screen's top
+ * under this look; once the hero has gone up, the text passing under the clock gets the page's own ground behind it:
+ * the paper (its colour and texture, a soft edge under it), or on the sky bases the hero's lapis. Shown only from that
+ * moment, so the first screen at rest is unchanged. */
+.mh-page > .mh-sbveil {
+  position: fixed;
+  z-index: 15;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: env(safe-area-inset-top, 0px);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 150ms linear;
+}
+.mh-page > .mh-sbveil.is-on {
+  opacity: 1;
+}
+.mh-sbveil.is-paper {
+  background: #f1e6cc url('/art/paper.png') 0 0 / 320px;
+}
+.mh-sbveil.is-sky,
+.mh-sbveil.is-hero {
+  background: #16295a url('/art/sky-lapis.png') center top / cover;
+}
+.mh-sbveil::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 8px;
+}
+.mh-sbveil.is-paper::after {
+  background: linear-gradient(to bottom, rgba(241, 230, 204, 0.9), rgba(241, 230, 204, 0));
+}
+.mh-sbveil.is-sky::after,
+.mh-sbveil.is-hero::after {
+  background: linear-gradient(to bottom, rgba(22, 41, 90, 0.85), rgba(22, 41, 90, 0));
+}
+@media (prefers-reduced-motion: reduce) {
+  .mh-page > .mh-sbveil {
+    transition: none;
+  }
+}
+
+/* ---- Add-on 0072-add265 §2 (Talal on IMG_1426: under the floating bar the page was cut, and a white-grey strip ran to
+ * the screen's edge, «لون مختلف تماما عن التصميم»): the scroll keeps its room under the bar (v2-shell.css, the bar's
+ * height and 44 px), and the page's own ground now fills that room, to the screen's bottom edge behind the bar and the
+ * home indicator's safe area, in every look of this page (the paper, or a sky look's backdrop), by day and at night.
+ * Its content still ends above the bar (the same room, now inside the page). */
+/* the scroll down to the screen's edge (the column keeps the home indicator's safe area as padding: the scroll goes
+ * over it, as it goes under the status bar at the top above), its room under the bar grown by as much */
+:root[data-home-look='mihrab'] .has-v2-nav .scroll.is-home {
+  margin-bottom: calc(-1 * env(safe-area-inset-bottom, 0px));
+  padding-bottom: calc(var(--v2-nav-h, 60px) + 44px + env(safe-area-inset-bottom, 0px));
+}
+.has-v2-nav .scroll.is-home > .mh-page {
+  --mh-foot-room: calc(var(--v2-nav-h, 60px) + 44px + env(safe-area-inset-bottom, 0px));
+  --mh-rails-bottom: calc(var(--mh-foot-room) + 8px);
+  margin-bottom: calc(-1 * var(--mh-foot-room));
+  padding-bottom: calc(var(--mh-foot-room) + 8px);
+}
+/* on paper, the paper under the scroll too, for the bounce past the page's ends */
+:root[data-home-base='paper'] .has-v2-nav .scroll.is-home {
+  background: #f1e6cc url('/art/paper.png') 0 0 / 320px;
+}
+

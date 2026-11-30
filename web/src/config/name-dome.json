@@ -1,0 +1,9 @@
+{
+  "default": "name-dome-pointed",
+  "choices": [
+    "name-niche",
+    "name-dome-pointed",
+    "name-dome-four"
+  ],
+  "why": "Add-on 0072-add265 §5: the Name of the day's skin in the default look (and in المخطوطة ٣, which shares it). Talal's vote (30 Nov 22:00, votes/add265): dome 1, the pointed arch, as the default; his note: keep both domes as the user's free choice, so name-dome-four, the current niche and build 33's stay as looks in «صمّم صفحتك» (decision 408). Read by web/src/v2/home/sections/registry.ts (an unknown value falls back to name-niche)."
+}
