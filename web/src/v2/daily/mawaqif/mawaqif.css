@@ -285,3 +285,63 @@
   line-height: 1.7;
   color: var(--muted);
 }
+
+/* The order of the widget «أذكار» (add-on 0072-add264, WidgetOrder.tsx): folded under the grid, a row per situation
+   with «قدّم» and «أخّر», as the cards' sections (cards-fan.css .cd-row). */
+.mq-order {
+  margin: 16px 0 0;
+}
+.mq-order summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text);
+}
+.mq-order ol {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--card);
+}
+.mq-order-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 52px;
+  padding-inline: 14px 6px;
+}
+.mq-order-row + .mq-order-row {
+  border-top: 1px solid var(--border);
+}
+.mq-order-row span {
+  flex: 1;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+.mq-move {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+.mq-move:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+.mq-move:focus-visible,
+.mq-order summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}

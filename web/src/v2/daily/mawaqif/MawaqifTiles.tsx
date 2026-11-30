@@ -7,6 +7,7 @@ import { openToday } from '../Screen'
 import { IcCarAuto, SituationIcon } from './icons'
 import { situations } from './mawaqif-model'
 import { MAWAQIF } from './strings-mawaqif'
+import { WidgetOrder } from './WidgetOrder'
 import './mawaqif.css'
 
 /** The situations' grid with «افتحها تلقائيًا» above it, inside the adhkar page's tab «المواقف» (add-on 0072-add160 §ب10). */
@@ -44,6 +45,8 @@ export function MawaqifTiles() {
           ))}
         </ul>
       )}
+      {/* The order of the iPhone widget «أذكار» (add-on 0072-add264): the iPhone app only. */}
+      {list.length > 0 && <WidgetOrder />}
     </div>
   )
 }
