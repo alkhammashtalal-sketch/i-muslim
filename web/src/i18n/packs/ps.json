@@ -1984,7 +1984,7 @@
   "hisnLabel": "د ذکر مانا",
   "hisnBook": "حصن المسلم",
   "humanTr": "د خلکو ژباړه",
-  "sayAuto": "اتومات تلفظ"
+  "noApprovedTr": "د دې ذکر په ستاسو ژبه تر اوسه منل شوې ژباړه نشته"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "خپل پوهېدل وازمویئ",

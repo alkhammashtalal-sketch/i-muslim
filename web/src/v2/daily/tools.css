@@ -97,8 +97,13 @@
 .dhikr-hisn .src a + a {
   margin-inline-start: 14px;
 }
-.dhikr-hisn .say .m2-mark {
-  margin-inline-start: 6px;
+/* Add-on 0072-add266 §3: where the reader's language has no approved translation of the dhikr, one quiet line (as the
+   qudsi's), before the English edition's meaning where there is one. */
+.dhikr-hisn .none {
+  margin: 0 0 4px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
 }
 .dhikr-hisn .txt {
   margin: 2px 0 0;
@@ -716,4 +721,18 @@
 .words-row .m {
   font-size: 0.8125rem;
   color: var(--muted);
+}
+
+/* Add-on 0072-add266: a tasbih word's reading inside its chip, and under a step after the prayer (outside Arabic). */
+.tool-chip .tool-chip-say {
+  display: block;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.tasbih-steps .tasbih-step-say {
+  overflow-wrap: anywhere;
+  display: block;
+  font-size: 0.75rem;
 }

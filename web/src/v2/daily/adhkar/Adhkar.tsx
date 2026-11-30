@@ -22,9 +22,9 @@ import { ADHKAR_SECTIONS, isSection, sectionItems, sectionsShown, situation, typ
 import { fill } from '../strings-tools'
 import { buzz } from '../../../native/haptics'
 import { QuranBox } from './QuranBox'
-import { HisnMeaning, useHisn, type HisnFile } from './hisn'
 import { DhikrSay } from '../mawaqif/DhikrSay'
 import { useSayFiles } from '../mawaqif/say-load'
+import type { SayFiles } from '../mawaqif/say-model'
 import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isNightDhikr, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
 
 export { CATS }
@@ -59,7 +59,7 @@ function Counter({ h, part }: { h: ToolHadith; part: AdhkarPart | null }) {
  *  a box, the list's segments of the hadith's own text in their order (3008's morning built from them by the
  *  replacements its text and explanation name, 0049-add1 أ), or the ayat when the dhikr is reading the Quran (0049-add1
  *  ب). The hadith follows whole. */
-function SayBox({ h, part, hisn }: { h: AdhkarItem; part: AdhkarPart; hisn: HisnFile | null }) {
+function SayBox({ h, part, say }: { h: AdhkarItem; part: AdhkarPart; say: SayFiles | null }) {
   const { s, num } = useTools()
   if (!h.box.length && !h.quran) return null
   const n = h.count?.n
@@ -85,8 +85,9 @@ function SayBox({ h, part, hisn }: { h: AdhkarItem; part: AdhkarPart; hisn: Hisn
           ({boxText(h.box)})
         </p>
       )}
-      {/* Decision 15 of 1.3: the box's meaning from Hisn al-Muslim, in the reader's language, where it matched. */}
-      {!h.quran && <HisnMeaning file={hisn} k={`${part}:${h.id}`} />}
+      {/* Decision 15 of 1.3 and add-on 0072-add266: under the box, outside Arabic, how to say it and its meaning
+          (Hisn al-Muslim, HadeethEnc, else the line that none is approved in the reader's language yet). */}
+      {!h.quran && <DhikrSay files={say} k={`${part}:${h.id}`} />}
       {/* 0072-add79 §1: the narration whose wording the box takes, with its page. */}
       {h.wording && (
         <p className="dhikr-wording" data-testid={`wording-${h.id}`}>
@@ -97,6 +98,13 @@ function SayBox({ h, part, hisn }: { h: AdhkarItem; part: AdhkarPart; hisn: Hisn
       )}
     </>
   )
+}
+
+/** The adhkar categories' card is titled by HadeethEnc's translation of the hadith's title (ToolParts HadithTitle):
+ *  where that title is the dhikr's own meaning (data/hadeethenc-dhikr), it is not said twice under the words. */
+function titleIsMeaning(say: SayFiles | null, k: string, h: { translation?: { title: string | null } | null }) {
+  const row = say?.hde?.rows[k]
+  return !!row?.meaning && !say?.hisn?.rows[k] && h.translation?.title?.trim() === row.meaning.trim()
 }
 
 /** «الحديث كاملًا» (0049-add2): under the box, the source line that never folds (the grade, the attribution and the
@@ -267,7 +275,7 @@ export function Adhkar() {
   const { content } = useI18n()
   // the reviewed method 2 line where HadeethEnc's row gives no grade or takhrij (add-on 0072-add163 §ب)
   const m2 = useMethod2(lang !== 'ar' ? content : 'ar')
-  const hisn = useHisn()
+  const say = useSayFiles()
   // The two lists, when reviewed (0048-add1 §ب): the one the time asks for, or the one a link names (?part=).
   const [cat, setCatState] = useState<Chip>(() => {
     const asked = new URLSearchParams(location.search).get('part')
@@ -363,7 +371,7 @@ export function Adhkar() {
                   labelled={!!(h as AdhkarItem).box.length && !(h as AdhkarItem).quran}
                   label={fill(s.hadithNo, { n: num(Number(h.id)) })}
                   open={opened === h.id}
-                  head={<SayBox h={h as AdhkarItem} part={part} hisn={hisn} />}
+                  head={<SayBox h={h as AdhkarItem} part={part} say={say} />}
                   grade={h.grade}
                   tier={h.tier}
                   attribution={h.attribution}
@@ -381,7 +389,9 @@ export function Adhkar() {
                 <section className="tool-card" data-hadith={h.id} aria-labelledby={`adhkar-${h.id}`}>
                   <HadithTitle h={h} id={`adhkar-${h.id}`} />
                   <HadithBlock h={h} trGrade>
-                    {(h.highlights?.length ?? 0) > 0 && <HisnMeaning file={hisn} k={h.id} />}
+                    {/* add-on 0072-add266: the highlighted words' reading, and their meaning unless the card's title
+                        already is HadeethEnc's own translation of the same words */}
+                    {(h.highlights?.length ?? 0) > 0 && <DhikrSay files={say} k={h.id} meaning={!titleIsMeaning(say, h.id, h)} />}
                     {h.count && <Counter key={h.id} h={h} part={null} />}
                   </HadithBlock>
                 </section>

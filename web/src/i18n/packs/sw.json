@@ -2037,7 +2037,7 @@
   "hisnLabel": "Maana ya dhikri",
   "hisnBook": "Ngome ya Muislamu",
   "humanTr": "Imetafsiriwa na watu",
-  "sayAuto": "Matamshi ya kiotomatiki"
+  "noApprovedTr": "Bado hakuna tafsiri iliyoidhinishwa ya dhikri hii kwa lugha yako"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Pima uelewa wako",

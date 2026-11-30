@@ -71,7 +71,10 @@ export const CLOSE = {
   'adhkar.meaning': 'حصن المسلم المترجم (IslamHouse) ذكرًا ذكرًا؛ ثم HadeethEnc؛ وإلا الطريقة 2 (add160 §أ3)',
   'adhkar.grade': 'درجة صف HadeethEnc وتخريجه بلغة القارئ بجانب العربي حيث وُجد الصف (أُنجز: tr-source.ts)؛ وإلا قاموس الدرجات بالطريقة 2',
   'adhkar.mawaqif': 'حصن المسلم المترجم (IslamHouse)؛ ثم HadeethEnc؛ وإلا الطريقة 2',
-  'adhkar.mawaqifSay': 'النطق المطبوع في حصن المسلم المترجم (IslamHouse) بلغة القارئ، أو طبعته الإنجليزية للحروف اللاتينية (add264)؛ وإلا المحوّل الآلي من النص المشكول موسومًا بعد قرار طلال (AUTO_SAY)',
+  'adhkar.mawaqifSay': 'النطق المطبوع في حصن المسلم المترجم (IslamHouse) أو عنوان HadeethEnc بلغة القارئ، أو الإنجليزي للحروف اللاتينية (add264)؛ وإلا المحوّل القواعدي من نسخة مشكولة معتمدة (add266)',
+  'adhkar.say': 'كما adhkar.mawaqifSay، تحت صناديق الصباح والمساء والكلمات المظللة (add266 §4)',
+  'adhkar.tasbihSay': 'كما adhkar.mawaqifSay، تحت كلمات المسبحة وخطواتها (add266 §4)',
+  'adhkar.quranSay': 'النطق اللاتيني من Quran Foundation (ك)؛ وإلا المحوّل القواعدي على نص المصحف المشكول (add266 §2ب)',
   'adhkar.mawaqifGrade': 'درجة صف HadeethEnc وتخريجه بلغة القارئ (data/mawaqif-grades، أُنجز)؛ وإلا قاموس الدرجات بالطريقة 2',
   'adhkar.tasbih': 'حصن المسلم المترجم (IslamHouse)؛ وإلا معنى بالطريقة 2',
   'names.evidence': 'QuranEnc للآية، HadeethEnc للحديث',
@@ -546,8 +549,29 @@ export async function audit(opts = {}) {
         return [l, has(f) ? readJson(f).rows : {}]
       }),
     )
+    // Add-on 0072-add266: HadeethEnc's own title of each dhikr's hadith per language (data/hadeethenc-dhikr), and the
+    // rule's readings per script (data/dhikr-say-auto/<Script>.json), on while AUTO_SAY is (say-model.ts).
+    const hde = Object.fromEntries(
+      NON_AR.map((l) => {
+        const f = P('data/hadeethenc-dhikr', `${l}.json`)
+        return [l, has(f) ? readJson(f).rows : {}]
+      }),
+    )
     const sayAuto = /export const AUTO_SAY = true/.test(fs.readFileSync(P('web/src/v2/daily/mawaqif/say-model.ts'), 'utf8'))
-    const autoSay = has(P('data/mawaqif-say-auto.json')) ? readJson(P('data/mawaqif-say-auto.json')).rows : {}
+    const autoOf = {}
+    for (const sc of new Set(Object.values(SCRIPT_OF))) if (sc !== 'Arab' && has(P('data/dhikr-say-auto', `${sc}.json`))) autoOf[sc] = readJson(P('data/dhikr-say-auto', `${sc}.json`)).rows
+    // How to say a dhikr in the reader's letters (say-model.ts sayLine): printed in an approved book (Hisn al-Muslim's
+    // edition, HadeethEnc's title, for Latin letters the English ones), or an Arabic-script reader who reads the Arabic
+    // letters: human; the rule's reading: machine; else the Arabic alone.
+    const sayCls = (l, k) =>
+      l === 'ar' || SCRIPT_OF[l] === 'Arab' || !!pron[l][k] || !!hde[l][k]?.say || (SCRIPT_OF[l] === 'Latn' && (!!pron.en[k] || !!hde.en[k]?.say))
+        ? 'human'
+        : sayAuto && autoOf[SCRIPT_OF[l]]?.[k]
+          ? 'machine'
+          : 'arabicOnly'
+    // add266 §4: the reading under the morning and evening boxes and the other categories' highlighted words
+    for (const [, ks] of boxes) for (const k of ks) each('adhkar', 'say', 1, (l) => sayCls(l, k))
+    for (const id of dhikr) if (arRows.get(id)?.highlit && !boxes.has(id)) each('adhkar', 'say', 1, (l) => sayCls(l, id))
     const mqTr = Object.fromEntries(
       NON_AR.map((l) => {
         const f = P('data/mawaqif-grades', `${l}.json`)
@@ -559,24 +583,21 @@ export async function audit(opts = {}) {
           each('adhkar', 'mawaqif', 1, (l) => (hasTr(l, it.hadith) || (l !== 'ar' && !!hisn[l][`mq:${s.id}-${i}`]) ? 'human' : 'arabicOnly'))
           each('adhkar', 'mawaqifGrade', 1, (l) => lineCls(l, it, mqTr[l][String(it.hadith)] ?? null) ?? 'arabicOnly')
           if (it.note) each('adhkar', 'mawaqif', 1, () => 'arabicOnly')
-          // Add-on 0072-add264 (Talal 30 Nov): how to say the dhikr, in the reader's letters, under its Arabic
-          // (web/src/v2/daily/mawaqif/say-model.ts): Hisn al-Muslim's printed reading in the reader's edition
-          // (data/hisn-pron/<code>.json) or, for Latin letters, the English edition's: human; an Arabic-script reader
-          // reads the Arabic letters: human; the rule's reading (data/mawaqif-say-auto.json) only while AUTO_SAY is
-          // on: machine; else the Arabic alone.
-          if (it.kind === 'say' && it.segments?.join('').trim()) {
-            const k = `mq:${s.id}-${i}`
-            each('adhkar', 'mawaqifSay', 1, (l) =>
-              l === 'ar' || SCRIPT_OF[l] === 'Arab' || !!pron[l][k] || (SCRIPT_OF[l] === 'Latn' && !!pron.en[k])
-                ? 'human'
-                : sayAuto && autoSay[k]?.ph
-                  ? 'machine'
-                  : 'arabicOnly',
-            )
-          }
+          // Add-ons 0072-add264 and 0072-add266 (Talal 30 Nov): how to say the dhikr, in the reader's letters, under
+          // its Arabic (sayCls above).
+          if (it.kind === 'say' && it.segments?.join('').trim()) each('adhkar', 'mawaqifSay', 1, (l) => sayCls(l, `mq:${s.id}-${i}`))
         }
     const tas = readJson(P('data/tasbih-after-prayer.json'))
-    each('adhkar', 'tasbih', tas.words.length + tas.steps.length, () => 'arabicOnly')
+    // add266: a tasbih word's meaning is its hadith's own title where the title holds it (data/hadeethenc-dhikr
+    // «tasbih:w<i>»); the steps after the prayer are the words of hadith 10948, whose translation the screen shows
+    tas.words.forEach((_, i) => each('adhkar', 'tasbih', 1, (l) => (l !== 'ar' && hde[l][`tasbih:w${i}`]?.meaning ? 'human' : 'arabicOnly')))
+    each('adhkar', 'tasbih', tas.steps.length, (l) => (hasTr(l, tas.id) ? 'human' : 'arabicOnly'))
+    tas.words.forEach((_, i) => each('adhkar', 'tasbihSay', 1, (l) => sayCls(l, `tasbih:w${i}`)))
+    tas.steps.forEach((_, i) => each('adhkar', 'tasbihSay', 1, (l) => sayCls(l, `tasbih:s${i}`)))
+    // the ayat QuranBox recites (the three Quls, al-Baqara 285–286): Quran Foundation's transliteration for Latin
+    // letters (published), the rule on the Mushaf's text for the other scripts
+    for (const k of Object.keys(autoOf.Latn ?? {}).filter((x) => /^q:\d/.test(x)))
+      each('adhkar', 'quranSay', 1, (l) => (l === 'ar' || SCRIPT_OF[l] === 'Arab' || SCRIPT_OF[l] === 'Latn' ? 'human' : sayAuto && autoOf[SCRIPT_OF[l]]?.[k] ? 'machine' : 'arabicOnly'))
   }
 
   // == names: «اسم من أسماء الله» (web/src/v2/daily/names; worker/src/names-day.ts with NAMES_READINGS and

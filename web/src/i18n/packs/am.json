@@ -1984,7 +1984,7 @@
   "hisnLabel": "የዚክሩ ትርጉም",
   "hisnBook": "ሒስኑል ሙስሊም",
   "humanTr": "በሰዎች የተተረጎመ",
-  "sayAuto": "ራስ-ሰር አነባበብ"
+  "noApprovedTr": "የዚህ ዚክር በቋንቋዎ የጸደቀ ትርጉም ገና የለም"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "መረዳትዎን ያረጋግጡ",

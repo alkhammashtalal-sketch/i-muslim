@@ -14,6 +14,7 @@ import { getToolHadith, type ToolHadith } from '../api'
 import { namePath } from '../names/name-day-api'
 import { openToday, Screen } from '../Screen'
 import { Failed, HadithBlock, HadithTitle, Loading } from '../ToolParts'
+import { NameGloss, useNamesI18n } from '../names/NameGloss'
 import '../tools.css'
 import './reminders.css'
 
@@ -62,15 +63,20 @@ function OptionalReminderPage() {
   const line = kind === 'friday' ? rt.fridayLine : kind === 'fastBid' ? rt.bidDays : kind === 'fastMonThu' ? rt.monThuDays : null
   const note = kind === 'fastBid' || kind === 'fastMonThu' ? rt.fastNote : null
   const name = kind === 'nameDay' ? nameOfRiyadhDay(riyadhDay(Date.now())) : null
+  // add-on 0072-add266: outside Arabic, the name's pronunciation and meaning under it, as on the name's own card
+  const gloss = useNamesI18n()
   return (
     <Screen title={title}>
       <section className="tool-card pad" data-testid="reminder-page" aria-label={title}>
         {line && <p className="tool-note reminder-line">{line}</p>}
         {note && <p className="tool-note">{note}</p>}
         {name && (
-          <p className="reminder-name" lang="ar" dir="rtl" data-testid="reminder-name">
-            {name}
-          </p>
+          <>
+            <p className="reminder-name" lang="ar" dir="rtl" data-testid="reminder-name">
+              {name}
+            </p>
+            <NameGloss name={name} place="head" file={gloss.file} lang={gloss.lang} />
+          </>
         )}
         {kind === 'friday' && FRIDAY_EVIDENCE && (
           // Abu Dawud 1047 (add-on 0072-add99 §3): the quote, its grade with who graded it and the book with its number as

@@ -13,10 +13,10 @@ import SwiftUI
 
 enum TasbihNow {
     /// The step shown, its count and target (0: a free count with no end), from the shared counter (widgets.json).
-    static func of(_ t: WidgetData.Tasbih) -> (zikr: String, n: Int, target: Int)? {
+    static func of(_ t: WidgetData.Tasbih) -> (zikr: String, n: Int, target: Int, say: String?)? {
         guard !t.steps.isEmpty else { return nil }
         let s = t.steps[min(max(0, t.step), t.steps.count - 1)]
-        return (s.zikr, t.n, s.target)
+        return (s.zikr, t.n, s.target, s.say)
     }
 
     /// The ring: the count of the target; a free count goes round every 33.
@@ -79,6 +79,13 @@ struct TasbihRectangularView: View {
                             .lineLimit(1)
                             .minimumScaleFactor(0.5)
                             .environment(\.layoutDirection, MWScript.direction(now.zikr))
+                        // add-on 0072-add266: outside Arabic, its reading in the reader's letters, one small line
+                        if let say = now.say, !say.isEmpty {
+                            Text(verbatim: say)
+                                .font(MWFont.plex(11 * s, .medium))
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.6)
+                        }
                         Text(verbatim: count)
                             .font(MWFont.plex(20 * s, .bold))
                             .lineLimit(1)
@@ -177,8 +184,15 @@ struct SessionModel {
     var doneText: String
     var digits: String
     var rtl: Bool
+    /// Add-on 0072-add266: each step's reading outside Arabic (none in Arabic), in the steps' order.
+    var says: [String?] = []
 
     var current: (zikr: String, target: Int) { steps.isEmpty ? ("", 1) : steps[min(max(0, step), steps.count - 1)] }
+    var currentSay: String? {
+        guard !done, !steps.isEmpty else { return nil }
+        let i = min(max(0, step), steps.count - 1)
+        return i < says.count ? says[i] : nil
+    }
     func num(_ v: Int) -> String { MWDigits.write(v, digits) }
     /// «١٢ / ٣٣», kept left to right.
     var count: String { "\u{2066}\(num(done ? current.target : n)) / \(num(current.target))\u{2069}" }
@@ -212,6 +226,14 @@ struct SessionCardView<Plus: View>: View {
                         .lineLimit(1)
                         .minimumScaleFactor(0.5)
                         .environment(\.layoutDirection, MWScript.direction(m.done ? m.doneText : m.current.zikr))
+                    // add-on 0072-add266: outside Arabic, the step's reading under its words
+                    if let say = m.currentSay, !say.isEmpty {
+                        Text(verbatim: say)
+                            .font(MWFont.plex(12, .medium))
+                            .foregroundColor(MW.paper.opacity(0.85))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.6)
+                    }
                     Text(verbatim: m.count)
                         .font(MWFont.plex(26, .bold))
                         .foregroundColor(MW.countdown)
@@ -292,6 +314,14 @@ struct SessionExpandedCenter: View {
                 .foregroundColor(MW.paper)
                 .lineLimit(1)
                 .minimumScaleFactor(0.5)
+            // add-on 0072-add266: outside Arabic, the step's reading
+            if let say = m.currentSay, !say.isEmpty {
+                Text(verbatim: say)
+                    .font(MWFont.plex(11, .medium))
+                    .foregroundColor(MW.paper.opacity(0.85))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
+            }
             Text(verbatim: m.count)
                 .font(MWFont.plex(20, .bold))
                 .foregroundColor(MW.countdown)

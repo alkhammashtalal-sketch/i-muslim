@@ -583,10 +583,14 @@ struct AdhkarPagesView: View {
             // as a long dhikr does, and the band's «٢ / ٧» stays this dhikr's.
             let gloss: CGFloat = (large ? 13 : small ? 10.5 : 11.5) * s
             if let say = item.say, !say.isEmpty {
-                var runs = [MWRun(text: say, bold: true)]
-                if let mark = item.sayAuto, !mark.isEmpty { runs.append(MWRun(text: " · \(mark)", dim: true)) }
-                blocks.append(MWBlock(part: part, runs: runs, face: .plex(.medium), size: gloss, lineGap: 1.5 * s,
+                blocks.append(MWBlock(part: part, runs: [MWRun(text: say, bold: true)], face: .plex(.medium), size: gloss, lineGap: 1.5 * s,
                                       rtl: item.sayDir == "rtl", center: true, gap: 6 * s))
+                tails.append(AnyView(EmptyView()))
+            }
+            // add-on 0072-add266 §3: no approved translation in the reader's language, said in one quiet line
+            if let note = item.meaningNote, !note.isEmpty {
+                blocks.append(MWBlock(part: part, runs: [MWRun(text: note, dim: true)], face: .plex(.regular), size: gloss - 1.5 * s,
+                                      lineGap: 1 * s, rtl: data.rtl, center: true, gap: 4 * s))
                 tails.append(AnyView(EmptyView()))
             }
             if let meaning = item.meaning, !meaning.isEmpty {

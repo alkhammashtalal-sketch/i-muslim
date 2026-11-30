@@ -11,7 +11,8 @@ import data from '../../../data/tasbih-after-prayer.json'
 import type { AlertText } from './alert-strings'
 
 export type Narration = 'hundred' | 'thirtyFour'
-export type SessionStep = { zikr: string; target: number }
+/** `say`: outside Arabic, the step's reading in the reader's letters (add-on 0072-add266, say-model.ts sayLine). */
+export type SessionStep = { zikr: string; target: number; say?: string }
 export type SessionStart = {
   title: string
   steps: SessionStep[]
@@ -33,10 +34,14 @@ export const TasbihSession = registerPlugin<Plugin>('TasbihSession')
 export const NARRATION_ID: Record<Narration, string> = { hundred: data.id, thirtyFour: TASBIH_ALT_ID }
 
 /** The steps of a narration, each word from its hadith's text; null when a word is not found (then no session). */
-export function sessionSteps(n: Narration, texts: Record<string, { text: string }>): SessionStep[] | null {
+export function sessionSteps(n: Narration, texts: Record<string, { text: string }>, sayOf?: (key: string) => string | null): SessionStep[] | null {
   if (!texts[NARRATION_ID[n]]) return null
   const steps = n === 'hundred' ? tasbihSteps(texts) : tasbihAltSteps(texts)
-  const out = steps.map((x) => ({ zikr: x.label ?? x.words ?? '', target: x.count }))
+  // each step's reading by its key in the readings' files («tasbih:s<i>», «tasbih:a<i>»; scripts/mawaqif/say-auto.mjs)
+  const out = steps.map((x, i) => {
+    const say = sayOf?.(`tasbih:${n === 'hundred' ? 's' : 'a'}${i}`)
+    return { zikr: x.label ?? x.words ?? '', target: x.count, ...(say ? { say } : {}) }
+  })
   return out.every((x) => x.zikr && x.target > 0) ? out : null
 }
 

@@ -1978,7 +1978,7 @@
   "hisnLabel": "ความหมายของซิกิร",
   "hisnBook": "หิศนุลมุสลิม",
   "humanTr": "แปลโดยคน",
-  "sayAuto": "การออกเสียงอัตโนมัติ"
+  "noApprovedTr": "ยังไม่มีคำแปลที่ได้รับการรับรองของซิกิรนี้ในภาษาของคุณ"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "ตรวจสอบความเข้าใจของคุณ",

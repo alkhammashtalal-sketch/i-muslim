@@ -44,7 +44,9 @@ public class TasbihSessionPlugin: CAPPlugin, CAPBridgedPlugin {
         let raw = call.getArray("steps", JSObject.self) ?? []
         let steps = raw.compactMap { o -> TasbihSessionAttributes.Step? in
             guard let z = o["zikr"] as? String, !z.isEmpty, let t = (o["target"] as? NSNumber)?.intValue, t > 0 else { return nil }
-            return .init(zikr: z, target: t)
+            // add-on 0072-add266: the step's reading outside Arabic, when the app sends one
+            let say = (o["say"] as? String).flatMap { $0.isEmpty ? nil : $0 }
+            return .init(zikr: z, target: t, say: say)
         }
         guard !steps.isEmpty, steps.count == raw.count, let title = call.getString("title") else {
             call.resolve(["ok": false, "error": "input"])

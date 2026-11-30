@@ -34,6 +34,8 @@ import { TODAY } from '../v2/daily/strings-today'
 import { getAdhkar, getToolHadith } from '../v2/daily/api'
 import { ADHKAR_SPLIT, countKey, loadCounts, MORNING_EVENING, partItems, type AdhkarPart as ListPart } from '../v2/daily/adhkar/adhkar-model'
 import { loadTasbih, TASBIH_HADITHS, TASBIH_KEY, tasbihSteps, tasbihToday, tasbihWords } from '../v2/daily/tasbih/tasbih-model'
+import { loadSayFiles } from '../v2/daily/mawaqif/say-load'
+import { sayLine } from '../v2/daily/mawaqif/say-model'
 import countsData from '../../../data/adhkar-counts.json'
 import { isAndroid, platform } from './platform'
 import { WIDGET_STRINGS, type WidgetKind } from './widget-strings'
@@ -97,7 +99,7 @@ export type WidgetDay = {
   occasion?: string
 }
 export type WidgetSky = { state: SkyState; at: number }
-export type WidgetTasbih = { steps: { zikr: string; target: number }[]; step: number; n: number; after: boolean; total: number; day: string; digits: string; changedByWidget?: boolean }
+export type WidgetTasbih = { steps: { zikr: string; target: number; say?: string }[]; step: number; n: number; after: boolean; total: number; day: string; digits: string; changedByWidget?: boolean }
 export type WidgetData = {
   v: 1
   lang: Lang
@@ -299,8 +301,17 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
   const words = haveTexts ? tasbihWords(byId) : []
   const stepsAfter = haveTexts ? tasbihSteps(byId) : []
   const free = st.word < words.length ? words[st.word] : st.custom
+  // add-on 0072-add266: outside Arabic, each step's (or the word's) reading in the reader's letters (say-model.ts)
+  const sayFiles = content !== 'ar' ? await loadSayFiles(content).catch(() => null) : null
+  const sayOf = (k: string | null) => {
+    const t = k && sayFiles ? sayLine(k, sayFiles).say?.text : undefined
+    return t ? { say: t } : {}
+  }
+  const freeKey = st.word < words.length ? `tasbih:w${st.word}` : free ? null : 'tasbih:w0'
   const tasbih: WidgetTasbih = {
-    steps: st.after ? stepsAfter.map((x) => ({ zikr: x.label ?? x.words ?? '', target: x.count })) : [{ zikr: free || words[0] || '', target: st.limit }],
+    steps: st.after
+      ? stepsAfter.map((x, i) => ({ zikr: x.label ?? x.words ?? '', target: x.count, ...sayOf(`tasbih:s${i}`) }))
+      : [{ zikr: free || words[0] || '', target: st.limit, ...sayOf(freeKey) }],
     step: st.after ? st.step : 0,
     n: st.n,
     after: st.after,

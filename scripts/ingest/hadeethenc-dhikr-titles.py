@@ -53,8 +53,15 @@ def opens_reading(t):
 is_reading = lambda t: reading_share(t) >= 0.5 and opens_reading(t)
 
 
+ARABIC_SCRIPT = {'ur', 'fa', 'ps', 'ku'}
+
+
 def split(lang, title):
     t = re.sub(r'\s+', ' ', title).strip()
+    # Urdu, Persian, Pashto and Kurdish write their translation in Arabic letters: the title is the meaning (no
+    # reading line for them, say-model.ts); any other language's title with Arabic letters in it is not taken
+    if lang in ARABIC_SCRIPT:
+        return None, t
     if ARABIC.search(t):
         return None, None
     m = PAIR.match(t)
@@ -94,8 +101,28 @@ def main():
             if meaning:
                 row['meaning'] = meaning
             out[lang][e['key']] = row
+    # The tasbih's words (data/tasbih-after-prayer.json, cut from their hadiths): a word is a few letters of its hadith,
+    # never 75% of a title; where the hadith's title holds the word (5475: «أحب الكلام إلى الله أربع: سبحان الله، والحمد
+    # لله، ولا إله إلا الله، والله أكبر»), that title, whole and verbatim, is the word's meaning: the hadith's own words
+    # with each phrase's translation in them.
+    tas = json.load(open(os.path.join(ROOT, 'data/tasbih-after-prayer.json')))
+    for i, w in enumerate(tas['words']):
+        h = rows.get(str(w['id']), {})
+        ar = h.get('ar')
+        if not ar or hb.norm(w.get('cut') or w['phrase']) not in hb.norm(ar.get('title') or ''):
+            continue
+        for lang, r in h.items():
+            if lang != 'ar' and r.get('title') and (lang in ARABIC_SCRIPT or not ARABIC.search(r['title'])):
+                out[lang][f'tasbih:w{i}'] = {'hadith': str(w['id']), 'version': r.get('version'), 'meaning': re.sub(r'\s+', ' ', r['title']).strip()}
     os.makedirs(OUT, exist_ok=True)
+    # the app's 32 languages only (shared/langs.ts), Arabic aside
+    ours = set('en ur id ms tr fr es bn hi am az bs de fa ha it ja ku ml ps pt ru so sw ta th tl uz vi yo zh'.split())
+    for f in os.listdir(OUT):
+        if f[:-5] not in ours:
+            os.remove(os.path.join(OUT, f))
     for lang, rs in sorted(out.items()):
+        if lang not in ours:
+            continue
         doc = {
             '_about': "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
             'lang': lang,

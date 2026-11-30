@@ -18,12 +18,13 @@ export type WidgetAdhkarItem = {
   count: number | null
   intro: string | null
   attribution: string | null
-  /** Add-on 0072-add264, outside Arabic only (say-model.ts): how to say it in the reader's letters and what it means,
-   *  from Hisn al-Muslim on IslamHouse; null with its reason in `why` where no approved source has it. `sayAuto`: the
-   *  mark of a reading by rule (AUTO_SAY, off). `credit`: the editions, as IslamHouse asks. */
+  /** Add-ons 0072-add264 and 0072-add266, outside Arabic only (say-model.ts): how to say it in the reader's letters
+   *  (printed, else by rule, unmarked) and what it means, from Hisn al-Muslim on IslamHouse or HadeethEnc; null with its
+   *  reason in `why` where no approved source has it. `meaningNote`: the line «no approved translation in your language
+   *  yet», with the English edition's meaning after it where there is one. `credit`: the editions, as they ask. */
   say?: string | null
   sayDir?: 'ltr' | 'rtl'
-  sayAuto?: string
+  meaningNote?: string
   meaning?: string | null
   meaningLang?: string
   meaningDir?: 'ltr' | 'rtl'
@@ -289,14 +290,19 @@ export function adhkarCat(s: Situation, lang: Lang, say: SayFiles | null = null)
  *  «La Citadelle du musulman / Hisn al-Muslim · Message of The Two Holy Mosques · IslamHouse». */
 function widgetCredit(src: ReturnType<typeof glossSources>, s: (typeof TOOLS)[Lang]): string {
   const by = new Map<string, string[]>()
+  let hde = false
   for (const x of src) {
+    if (x.source.kind !== 'hisn') {
+      hde = true
+      continue
+    }
     const book = (TOOLS[x.edition as Lang] ?? s).hisnBook
     const k = x.source.by ?? ''
     const books = by.get(k) ?? []
     if (!books.includes(book)) books.push(book)
     by.set(k, books)
   }
-  return [...by].map(([who, books]) => hisnCredit(books.join(' / '), who || null)).join(' · ')
+  return [...[...by].map(([who, books]) => hisnCredit(books.join(' / '), who || null)), ...(hde ? ['HadeethEnc'] : [])].join(' · ')
 }
 
 /** A dhikr's two lines for the widget, or the reason each is missing. */
@@ -312,7 +318,7 @@ function glossFields(key: string, kind: string, say: SayFiles, lang: Lang): Part
   return {
     say: g.say?.text ?? null,
     ...(g.say ? { sayDir: g.say.dir } : {}),
-    ...(g.say?.from === 'auto' ? { sayAuto: s.sayAuto } : {}),
+    ...(g.meaningNone ? { meaningNote: s.noApprovedTr } : {}),
     meaning: g.meaning?.text ?? null,
     ...(g.meaning ? { meaningLang: g.meaning.lang, meaningDir: g.meaning.dir } : {}),
     credit: src.length ? widgetCredit(src, s) : null,

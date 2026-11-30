@@ -2083,7 +2083,7 @@
   "hisnLabel": "Kahulugan ng dhikr",
   "hisnBook": "Hisnul Muslim",
   "humanTr": "Isinalin ng mga tao",
-  "sayAuto": "Awtomatikong bigkas"
+  "noApprovedTr": "Wala pang kinikilalang salin ng dhikr na ito sa iyong wika"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Suriin ang pag-unawa mo",

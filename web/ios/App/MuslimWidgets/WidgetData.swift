@@ -232,7 +232,8 @@ struct WidgetData: Codable {
         var digits: String
         /// Set by the widget when it counts; the app clears it after reading.
         var changedByWidget: Bool?
-        struct Step: Codable { var zikr: String; var target: Int }
+        /// `say`: outside Arabic, the words' reading in the reader's letters (add-on 0072-add266, widget-data.ts).
+        struct Step: Codable { var zikr: String; var target: Int; var say: String? }
     }
 
     /// The adhkar of the time: the morning's after fajr, the evening's after asr (the rule shown on the board; no ruling
@@ -291,12 +292,13 @@ struct WidgetData: Codable {
         var count: Int?
         var intro: String?           // «تقول إذا وضعت رجلك في الركاب:», in the app's language
         var attribution: String?
-        /// Add-on 0072-add264, outside Arabic only (web/src/native/widget-adhkar.ts): how to say it in the reader's
-        /// letters and what it means, from Hisn al-Muslim on IslamHouse, and the editions' credit; absent in Arabic and
-        /// where no approved source has them. `sayAuto`: the mark of a reading by rule (off). `*Dir`: «rtl» or «ltr».
+        /// Add-ons 0072-add264 and 0072-add266, outside Arabic only (web/src/native/widget-adhkar.ts): how to say it in
+        /// the reader's letters and what it means, from Hisn al-Muslim on IslamHouse or HadeethEnc (the reading by rule
+        /// where none prints one, unmarked), and the editions' credit; absent in Arabic. `meaningNote`: «no approved
+        /// translation in your language yet», the English edition's meaning after it where there is one. `*Dir`: «rtl» or «ltr».
         var say: String?
         var sayDir: String?
-        var sayAuto: String?
+        var meaningNote: String?
         var meaning: String?
         var meaningDir: String?
         var credit: String?
