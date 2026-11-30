@@ -736,3 +736,12 @@
   display: block;
   font-size: 0.75rem;
 }
+
+/* Add-on 0072-add266: the ayat under a recited box, one reading and meaning each, its sura and ayah before the reading */
+.dhikr-ayat-say .ayah-gloss + .ayah-gloss {
+  margin-top: 10px;
+}
+.dhikr-ayat-say .ayah-ref {
+  font-weight: 500;
+  color: var(--muted);
+}

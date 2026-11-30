@@ -5,7 +5,7 @@ import { expect, test, type Page } from '@playwright/test'
 // Add-on 0072-add264 (Talal's vote 30 Nov): under each Arabic dhikr of «أذكار المواقف», outside Arabic, how to say it
 // in the reader's letters and its meaning in the reader's language, in the block the adhkar already use for Hisn
 // al-Muslim's meaning (.dhikr-hisn), the Arabic above as it is. English (Hisn al-Muslim's printed reading and its
-// meaning) and Hindi (no edition prints a reading in Devanagari: the meaning alone, the rule's reading being off), at
+// meaning) and Hindi (no edition prints a reading in Devanagari: the rule's reading, on since add266, and the meaning), at
 // 390 px: the situation's page and the adhkar page's section «النوم». No request leaves the page.
 //   cd web && BASE_URL=http://localhost:<port> npx playwright test e2e/adhkar-say-0072-add264.spec.ts --project=mobile
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
@@ -44,9 +44,12 @@ for (const lang of ['en', 'hi'] as const)
       if (pron?.rows[KEY]) {
         await expect(say).toHaveText(pron.rows[KEY].text)
         await expect(say).toHaveAttribute('data-from', 'book')
-      } else await expect(say).toHaveCount(0)
+      } else {
+        // add-on 0072-add266: no edition prints a Devanagari reading: HadeethEnc's, else the rule's, unmarked
+        await expect(say).toHaveAttribute('data-from', /^(hadeethenc|auto)$/)
+        await expect(say).not.toContainText('·')
+      }
       await expect(block.getByTestId('dhikr-meaning')).toHaveText(meaning)
-      await expect(block.getByTestId('say-auto')).toHaveCount(0)
       await expect(block.getByTestId('hisn-credit').first()).toHaveAttribute('href', (own?.rows[KEY] ? own : en).source.url)
       // inside the screen at 390 px
       const box = await block.boundingBox()

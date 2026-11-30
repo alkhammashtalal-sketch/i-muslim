@@ -188,7 +188,8 @@ function AyatSay({ id, ranges }: { id: string; ranges: QuranRange[] }) {
         <div key={`${r.s}:${r.a}`} className="ayah-gloss" data-ayah={`${r.s}:${r.a}`}>
           {r.say && (
             <p className="say" lang={script === 'Latn' ? 'en-Latn' : content} dir="ltr" data-testid="dhikr-say" data-from={r.from ?? undefined}>
-              {num(r.a)}. {r.say}
+              {/* the sura and the ayah, as the box holds several suras (the Quls): «113:1» */}
+              <bdi className="ayah-ref">{`${num(r.s)}:${num(r.a)}`}</bdi> {r.say}
             </p>
           )}
           {r.meaning && (
