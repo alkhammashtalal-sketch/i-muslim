@@ -37,6 +37,7 @@ import { pathToFileURL } from 'node:url'
 // reads it): a dhikr of the other categories shows its Hisn al-Muslim meaning only under its highlighted box.
 import { highlightFor } from '../../worker/src/adhkar-rules.ts'
 import { MEANING_EXCLUSIONS, meaningExcluded } from '../index/meaning-exclusions.mjs'
+import { SCRIPT_OF } from '../names/pron.mjs'
 
 export const ROOT = path.resolve(import.meta.dirname, '../..')
 // PROCESSED_DIR=<dir> reads data/processed from another checkout (a worktree has none of its own).
@@ -70,6 +71,7 @@ export const CLOSE = {
   'adhkar.meaning': 'حصن المسلم المترجم (IslamHouse) ذكرًا ذكرًا؛ ثم HadeethEnc؛ وإلا الطريقة 2 (add160 §أ3)',
   'adhkar.grade': 'درجة صف HadeethEnc وتخريجه بلغة القارئ بجانب العربي حيث وُجد الصف (أُنجز: tr-source.ts)؛ وإلا قاموس الدرجات بالطريقة 2',
   'adhkar.mawaqif': 'حصن المسلم المترجم (IslamHouse)؛ ثم HadeethEnc؛ وإلا الطريقة 2',
+  'adhkar.mawaqifSay': 'النطق المطبوع في حصن المسلم المترجم (IslamHouse) بلغة القارئ، أو طبعته الإنجليزية للحروف اللاتينية (add264)؛ وإلا المحوّل الآلي من النص المشكول موسومًا بعد قرار طلال (AUTO_SAY)',
   'adhkar.mawaqifGrade': 'درجة صف HadeethEnc وتخريجه بلغة القارئ (data/mawaqif-grades، أُنجز)؛ وإلا قاموس الدرجات بالطريقة 2',
   'adhkar.tasbih': 'حصن المسلم المترجم (IslamHouse)؛ وإلا معنى بالطريقة 2',
   'names.evidence': 'QuranEnc للآية، HadeethEnc للحديث',
@@ -538,6 +540,14 @@ export async function audit(opts = {}) {
       each('adhkar', 'grade', 1, (l) => lineCls(l, a, hasTr(l, id) ? trOf(l, id) : null) ?? 'arabicOnly')
     }
     const mawaqif = readJson(P('data/mawaqif.json'))
+    const pron = Object.fromEntries(
+      NON_AR.map((l) => {
+        const f = P('data/hisn-pron', `${l}.json`)
+        return [l, has(f) ? readJson(f).rows : {}]
+      }),
+    )
+    const sayAuto = /export const AUTO_SAY = true/.test(fs.readFileSync(P('web/src/v2/daily/mawaqif/say-model.ts'), 'utf8'))
+    const autoSay = has(P('data/mawaqif-say-auto.json')) ? readJson(P('data/mawaqif-say-auto.json')).rows : {}
     const mqTr = Object.fromEntries(
       NON_AR.map((l) => {
         const f = P('data/mawaqif-grades', `${l}.json`)
@@ -549,6 +559,21 @@ export async function audit(opts = {}) {
           each('adhkar', 'mawaqif', 1, (l) => (hasTr(l, it.hadith) || (l !== 'ar' && !!hisn[l][`mq:${s.id}-${i}`]) ? 'human' : 'arabicOnly'))
           each('adhkar', 'mawaqifGrade', 1, (l) => lineCls(l, it, mqTr[l][String(it.hadith)] ?? null) ?? 'arabicOnly')
           if (it.note) each('adhkar', 'mawaqif', 1, () => 'arabicOnly')
+          // Add-on 0072-add264 (Talal 30 Nov): how to say the dhikr, in the reader's letters, under its Arabic
+          // (web/src/v2/daily/mawaqif/say-model.ts): Hisn al-Muslim's printed reading in the reader's edition
+          // (data/hisn-pron/<code>.json) or, for Latin letters, the English edition's: human; an Arabic-script reader
+          // reads the Arabic letters: human; the rule's reading (data/mawaqif-say-auto.json) only while AUTO_SAY is
+          // on: machine; else the Arabic alone.
+          if (it.kind === 'say' && it.segments?.join('').trim()) {
+            const k = `mq:${s.id}-${i}`
+            each('adhkar', 'mawaqifSay', 1, (l) =>
+              l === 'ar' || SCRIPT_OF[l] === 'Arab' || !!pron[l][k] || (SCRIPT_OF[l] === 'Latn' && !!pron.en[k])
+                ? 'human'
+                : sayAuto && autoSay[k]?.ph
+                  ? 'machine'
+                  : 'arabicOnly',
+            )
+          }
         }
     const tas = readJson(P('data/tasbih-after-prayer.json'))
     each('adhkar', 'tasbih', tas.words.length + tas.steps.length, () => 'arabicOnly')
