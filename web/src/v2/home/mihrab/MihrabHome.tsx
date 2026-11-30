@@ -355,11 +355,18 @@ export function OrnBand({ cls = '' }: { cls?: string }) {
   return <div ref={ref} className={`mh-orn-band${cls ? ` ${cls}` : ''}`} aria-hidden="true" />
 }
 
-/** The band of the golden Kaaba's row (§2.6): 22 px of the board, scaled with the hero (--s). */
+/** The band of the golden Kaaba's row (§2.6): 22 px of the board, scaled with the hero (--s). Add-on 0072-add265 §4
+ *  (Talal: «الشريط الزهري نفسه يصير حامل البوصلة»): the band itself holds the compass, in two halves that start from the
+ *  medallion each way, each in its own fine gold frame, so the ornament ends at the medallion instead of running under it. */
 function KaabaOrn({ s }: { s: number }) {
   const ref = useRef<HTMLDivElement>(null)
   useBleedBand(ref, 22 * s)
-  return <div ref={ref} className="mh-orn" aria-hidden="true" />
+  return (
+    <div ref={ref} className="mh-orn" aria-hidden="true">
+      <span className="mh-orn-half is-l" />
+      <span className="mh-orn-half is-r" />
+    </div>
+  )
 }
 
 /** The colophon (§2.7): the band, the disclosure in a narrowing triangle, the rosette, then the app's own marks. */
@@ -616,9 +623,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
     S.band === 'band-kaaba' ? (
       <>
         <div className="mh-bandrow">
-          <div className="mh-goldbar" aria-hidden="true" />
           <KaabaOrn s={s430} />
-          <div className="mh-goldline" aria-hidden="true" />
           <div className="mh-medal-at">
             <KaabaMedal place={place} lang={lang} onLabel={setKaaba} />
           </div>

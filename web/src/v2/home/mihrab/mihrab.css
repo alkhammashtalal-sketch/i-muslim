@@ -344,45 +344,59 @@
 }
 
 
-/* ---- the band with the golden Kaaba (§2.6) */
+/* ---- the band with the golden Kaaba (§2.6). Add-on 0072-add265 §4 (Talal, 30 November: «احذف الأنبوب الذهبي … الشريط
+ * الزهري نفسه يصير حامل البوصلة»): no gold tube over the band. The floral band is the row itself, the screen's width, on
+ * the paper (which covers the hero's last 8 px as the tube did), 4 px of paper above and under it; it runs in two halves
+ * from the medallion each way, each closed by a fine frame (the margin rules' pair: a #b8913f line, the #e2c27c one
+ * inside it) on its long sides and at the medallion's end, so the ornament ends at the medallion instead of running
+ * under it. The medallion keeps its size and its behaviour, on the band's middle line. */
 .mh-bandrow {
   position: relative;
-  height: calc(43px * var(--s, 1));
+  height: calc(30px * var(--s, 1));
   margin-top: calc(-8px * var(--s, 1));
   z-index: 2;
-}
-.mh-goldbar {
-  position: absolute;
-  inset: 0 0 auto 0;
-  height: calc(18px * var(--s, 1));
-  background: linear-gradient(180deg, #8f6a26, #f0d58f 45%, #8f6a26);
+  background: #f1e6cc url('/art/paper.png') 0 0 / 320px;
 }
 .mh-orn {
   position: absolute;
   left: 0;
   right: 0;
-  top: calc(18px * var(--s, 1));
+  top: calc(4px * var(--s, 1));
   height: calc(22px * var(--s, 1));
-  background: url('/art/band.webp') center / auto 100% repeat-x;
 }
-.mh-goldline {
+.mh-orn-half {
   position: absolute;
-  left: 0;
-  right: 0;
-  top: calc(40px * var(--s, 1));
-  height: calc(3px * var(--s, 1));
-  background: #b8913f;
+  top: -1.5px;
+  bottom: -1.5px;
+  border: 1.5px solid #b8913f;
+  box-shadow: inset 0 0 0 0.8px #e2c27c;
+  background: url('/art/band.webp') 0 0 / auto 100% repeat-x;
+}
+.mh-orn-half.is-l {
+  left: -2px;
+  right: calc(50% + 40px * var(--s, 1));
+  background-position: right center;
+}
+.mh-orn-half.is-r {
+  left: calc(50% + 40px * var(--s, 1));
+  right: -2px;
+  background-position: left center;
 }
 .mh-medal-at {
   position: absolute;
   left: 50%;
-  top: calc(-17px * var(--s, 1));
+  top: calc(-23px * var(--s, 1));
   width: 76px;
   height: 76px;
   margin-left: -38px;
   transform: scale(var(--s, 1));
   transform-origin: 50% 0;
   filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35));
+}
+/* the margin rules start under the row (30 px now, 43 with the tube): 13 px of the board higher on the looks with it */
+.mh-page.is-paper[data-skins~='band-kaaba']::before,
+.mh-page.is-paper[data-skins~='band-kaaba']::after {
+  top: calc((var(--mh-rules-top, 635px) - 13px) * var(--s, 1) + var(--mh-extra));
 }
 /* On the iPad (Talal's decision 4, 26 November: «شريط الزخرفة في الآيباد من حافة الشاشة للحافة والمحتوى في العمود»;
  * components/bleed.ts): the row goes out to the screen's two edges, the scroll reaching them (app.css); the band.webp
@@ -393,10 +407,18 @@
   margin-left: calc(-1 * var(--bleed-l, 0px));
   margin-right: calc(-1 * var(--bleed-r, 0px));
 }
+/* (add265 §4: there the band stays one line of whole motifs from the left edge, as decision 4 measured it, in the row's
+ * fine gold rules above and under it; the halves are the phone's) */
 :root[data-bleed] .scroll.is-home .mh-orn {
-  top: calc(29px * var(--s, 1) - var(--band-h, calc(22px * var(--s, 1))) / 2);
+  top: calc(15px * var(--s, 1) - var(--band-h, calc(22px * var(--s, 1))) / 2);
   height: var(--band-h, calc(22px * var(--s, 1)));
-  background-position: 0 0;
+  background: url('/art/band.webp') 0 0 / auto 100% repeat-x;
+  box-shadow:
+    0 -1.5px 0 #b8913f,
+    0 1.5px 0 #b8913f;
+}
+:root[data-bleed] .scroll.is-home .mh-orn-half {
+  display: none;
 }
 :root[data-bleed] .scroll.is-home .mh-medal-at {
   left: calc(50% + (var(--bleed-l, 0px) - var(--bleed-r, 0px)) / 2);
@@ -415,7 +437,8 @@
   display: block;
 }
 .mh-body-top {
-  padding-top: calc(25px * var(--s, 1));
+  /* the medallion hangs 23 px under the 30 px row (add265 §4); its label 9 px under it, as before */
+  padding-top: calc(32px * var(--s, 1));
   text-align: center;
 }
 .mh-qlabel {
