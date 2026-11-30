@@ -1991,7 +1991,8 @@
   "close": "மூடு",
   "hisnLabel": "திக்ரின் பொருள்",
   "hisnBook": "ஹிஸ்னுல் முஸ்லிம்",
-  "humanTr": "மனிதர்கள் மொழிபெயர்த்தவை"
+  "humanTr": "மனிதர்கள் மொழிபெயர்த்தவை",
+  "sayAuto": "தானியங்கி உச்சரிப்பு"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "உங்கள் புரிதலைச் சரிபாருங்கள்",

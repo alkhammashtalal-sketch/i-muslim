@@ -2008,7 +2008,8 @@
   "tasbihUnit": "тасбих: {n}",
   "hisnLabel": "Смысл зикра",
   "hisnBook": "Крепость мусульманина",
-  "humanTr": "Перевели люди"
+  "humanTr": "Перевели люди",
+  "sayAuto": "Автоматическое произношение"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Проверьте своё понимание",

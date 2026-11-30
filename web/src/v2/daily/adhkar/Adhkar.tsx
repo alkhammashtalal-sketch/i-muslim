@@ -23,6 +23,8 @@ import { fill } from '../strings-tools'
 import { buzz } from '../../../native/haptics'
 import { QuranBox } from './QuranBox'
 import { HisnMeaning, useHisn, type HisnFile } from './hisn'
+import { DhikrSay } from '../mawaqif/DhikrSay'
+import { useSayFiles } from '../mawaqif/say-load'
 import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isNightDhikr, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
 
 export { CATS }
@@ -214,7 +216,7 @@ function SectionCards({ k }: { k: AdhkarSection }) {
   const { content } = useI18n()
   const trFile = useMawaqifTr(content)
   const m2 = useMethod2(content)
-  const hisn = useHisn()
+  const say = useSayFiles()
   const opened = new URLSearchParams(location.search).get('hadith')
   return (
     <>
@@ -238,7 +240,8 @@ function SectionCards({ k }: { k: AdhkarSection }) {
                 <>
                   <p className="dhikr-intro">{it.intro[lang]}</p>
                   <Words item={it} id={`adhkar-${id}`} open="(" close=")" boxClass="dhikr-words" textClass="dhikr-box" />
-                  <HisnMeaning file={hisn} k={`mq:${id}`} />
+                  {/* add-on 0072-add264: how to say it and its meaning, outside Arabic */}
+                  {it.kind === 'say' && <DhikrSay files={say} k={`mq:${id}`} />}
                   {it.note && (
                     <p className="mq-note" lang="ar" dir="rtl">
                       {it.note}

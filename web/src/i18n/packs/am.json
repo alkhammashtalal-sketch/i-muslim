@@ -1983,7 +1983,8 @@
   "close": "ዝጋ",
   "hisnLabel": "የዚክሩ ትርጉም",
   "hisnBook": "ሒስኑል ሙስሊም",
-  "humanTr": "በሰዎች የተተረጎመ"
+  "humanTr": "በሰዎች የተተረጎመ",
+  "sayAuto": "ራስ-ሰር አነባበብ"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "መረዳትዎን ያረጋግጡ",

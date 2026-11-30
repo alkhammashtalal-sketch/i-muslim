@@ -1984,7 +1984,8 @@
   "close": "داخستن",
   "hisnLabel": "واتای زیکر",
   "hisnBook": "حصن المسلم",
-  "humanTr": "وەرگێڕانی مرۆڤ"
+  "humanTr": "وەرگێڕانی مرۆڤ",
+  "sayAuto": "دەربڕینی خۆکار"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "تێگەیشتنتان پشتڕاست بکەنەوە",

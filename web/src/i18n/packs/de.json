@@ -2102,7 +2102,8 @@
   "tasbihUnit": "{n} Tasbih",
   "hisnLabel": "Bedeutung des Dhikr",
   "hisnBook": "Die Festung des Muslims",
-  "humanTr": "Von Menschen übersetzt"
+  "humanTr": "Von Menschen übersetzt",
+  "sayAuto": "Automatische Aussprache"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Prüfen Sie Ihr Verständnis",

@@ -2027,7 +2027,8 @@
   "tasbihUnit": "{n} tesbiha",
   "hisnLabel": "Značenje zikra",
   "hisnBook": "Hisnul-muslim",
-  "humanTr": "Preveli ljudi"
+  "humanTr": "Preveli ljudi",
+  "sayAuto": "Automatski izgovor"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Provjerite svoje razumijevanje",

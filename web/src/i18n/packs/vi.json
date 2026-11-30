@@ -2089,7 +2089,8 @@
   "close": "Đóng",
   "hisnLabel": "Ý nghĩa của lời tụng niệm",
   "hisnBook": "Hisnul Muslim",
-  "humanTr": "Do con người dịch"
+  "humanTr": "Do con người dịch",
+  "sayAuto": "Cách đọc tự động"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Kiểm tra sự hiểu biết của bạn",

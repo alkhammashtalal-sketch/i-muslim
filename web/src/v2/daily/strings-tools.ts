@@ -56,6 +56,8 @@ export type ToolStrings = {
   hisnLabel: string
   hisnBook: string
   humanTr: string
+  /** Beside a dhikr's pronunciation read by rule from the vowelled Arabic (add-on 0072-add264; AUTO_SAY, off). */
+  sayAuto: string
   tapHint: string
   limitNone: string
   reset: string
@@ -131,6 +133,7 @@ const ar: ToolStrings = {
   hisnLabel: 'معنى الذكر',
   hisnBook: 'حصن المسلم',
   humanTr: 'ترجمة بشرية',
+  sayAuto: 'نطق آلي',
   tapHint: 'اضغط على الدائرة، أو على أي مكان في الشاشة',
   limitNone: 'بلا حد',
   reset: 'صفّر',
@@ -205,6 +208,7 @@ const en: ToolStrings = {
   hisnLabel: 'Meaning of the dhikr',
   hisnBook: 'Hisn al-Muslim',
   humanTr: 'Translated by people',
+  sayAuto: 'Automatic pronunciation',
   tapHint: 'Tap the circle, or anywhere on the screen',
   limitNone: 'No limit',
   reset: 'Reset',
@@ -280,6 +284,7 @@ const ur: ToolStrings = {
   hisnLabel: 'ذکر کا معنی',
   hisnBook: 'حصن المسلم',
   humanTr: 'انسانی ترجمہ',
+  sayAuto: 'خودکار تلفظ',
   tapHint: 'دائرے پر یا اسکرین پر کہیں بھی دبائیں',
   limitNone: 'بغیر حد',
   reset: 'صفر کریں',
@@ -355,6 +360,7 @@ const id: ToolStrings = {
   hisnLabel: 'Makna zikir',
   hisnBook: 'Hisnul Muslim',
   humanTr: 'Diterjemahkan oleh manusia',
+  sayAuto: 'Pelafalan otomatis',
   tapHint: 'Tekan lingkaran, atau di mana saja di layar',
   limitNone: 'Tanpa batas',
   reset: 'Atur ulang',
@@ -455,6 +461,7 @@ const ms: ToolStrings = {
   hisnLabel: 'Makna zikir',
   hisnBook: 'Hisnul Muslim',
   humanTr: 'Diterjemahkan oleh manusia',
+  sayAuto: 'Sebutan automatik',
   retry: 'Cuba lagi',
   loading: 'Memuatkan…',
   done: 'Selesai',
@@ -505,6 +512,7 @@ const tr: ToolStrings = {
   hisnLabel: 'Zikrin anlamı',
   hisnBook: 'Hısnu’l-Müslim',
   humanTr: 'İnsan çevirisi',
+  sayAuto: 'Otomatik telaffuz',
   tapHint: 'Daireye ya da ekranın herhangi bir yerine dokunun',
   limitNone: 'Sınırsız',
   reset: 'Sıfırla',
@@ -580,6 +588,7 @@ const fr: ToolStrings = {
   hisnLabel: 'Sens du dhikr',
   hisnBook: 'La Citadelle du musulman',
   humanTr: 'Traduit par des personnes',
+  sayAuto: 'Prononciation automatique',
   tapHint: 'Touchez le cercle, ou n’importe où sur l’écran',
   limitNone: 'Sans limite',
   reset: 'Remettre à zéro',
@@ -655,6 +664,7 @@ const es: ToolStrings = {
   hisnLabel: 'Significado del dhikr',
   hisnBook: 'La fortaleza del musulmán',
   humanTr: 'Traducido por personas',
+  sayAuto: 'Pronunciación automática',
   tapHint: 'Toca el círculo, o cualquier lugar de la pantalla',
   limitNone: 'Sin límite',
   reset: 'Poner a cero',
@@ -731,6 +741,7 @@ const bn: ToolStrings = {
   hisnLabel: 'যিকিরের অর্থ',
   hisnBook: 'হিসনুল মুসলিম',
   humanTr: 'মানুষের অনুবাদ',
+  sayAuto: 'স্বয়ংক্রিয় উচ্চারণ',
   tapHint: 'বৃত্তে বা পর্দার যেকোনো স্থানে চাপুন',
   limitNone: 'সীমা নেই',
   reset: 'শূন্য করুন',
@@ -806,6 +817,7 @@ const hi: ToolStrings = {
   hisnLabel: 'ज़िक्र का अर्थ',
   hisnBook: 'हिस्नुल मुस्लिम',
   humanTr: 'लोगों द्वारा अनुवाद',
+  sayAuto: 'स्वचालित उच्चारण',
   tapHint: 'वृत्त पर या स्क्रीन पर कहीं भी दबाएँ',
   limitNone: 'कोई सीमा नहीं',
   reset: 'शून्य करें',

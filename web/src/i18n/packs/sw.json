@@ -2036,7 +2036,8 @@
   "tasbihUnit": "tasbihi {n}",
   "hisnLabel": "Maana ya dhikri",
   "hisnBook": "Ngome ya Muislamu",
-  "humanTr": "Imetafsiriwa na watu"
+  "humanTr": "Imetafsiriwa na watu",
+  "sayAuto": "Matamshi ya kiotomatiki"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Pima uelewa wako",

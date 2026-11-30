@@ -1983,7 +1983,8 @@
   "tasbihUnit": "{n} تسبیح",
   "hisnLabel": "د ذکر مانا",
   "hisnBook": "حصن المسلم",
-  "humanTr": "د خلکو ژباړه"
+  "humanTr": "د خلکو ژباړه",
+  "sayAuto": "اتومات تلفظ"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "خپل پوهېدل وازمویئ",

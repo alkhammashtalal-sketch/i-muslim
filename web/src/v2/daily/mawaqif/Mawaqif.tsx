@@ -20,7 +20,8 @@ import { Screen } from '../Screen'
 import { mawaqifTabPath } from './mawaqif-tab'
 import { fill } from '../format'
 import { IcCarAuto, IcMic, IcNfc } from './icons'
-import { HisnMeaning, useHisn } from '../adhkar/hisn'
+import { DhikrSay } from './DhikrSay'
+import { useSayFiles } from './say-load'
 import { firstStep, mawaqifRoute, situation, situations, stepsOf, type MawaqifItem, type Situation } from './mawaqif-model'
 import { mawaqifTrOf, useMawaqifTr } from './mawaqif-langs'
 import { keepScreenOn } from './keep-awake'
@@ -91,7 +92,8 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
   const trFile = useMawaqifTr(content)
   // and the reviewed method 2 line where HadeethEnc has none (add-on 0072-add163 §ب)
   const m2 = useMethod2(lang !== 'ar' ? content : 'ar')
-  const hisn = useHisn()
+  // add-on 0072-add264: how to say each dhikr and its meaning, outside Arabic
+  const say = useSayFiles()
   const steps = useMemo(() => stepsOf(sit), [sit])
   const first = firstStep(steps, step, dhikr)
   const [at, setAt] = useState(first)
@@ -144,8 +146,9 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
         <section className="mq-card" {...(item.kind === 'quran' ? { 'aria-label': item.intro[lang] } : { 'aria-labelledby': 'mq-box' })} data-hadith={item.hadith} data-step={cur.index}>
           <p className="mq-intro">{item.intro[lang]}</p>
           <Words item={item} id="mq-box" open="«" close="»" boxClass="mq-box" textClass="mq-words" />
-          {/* Decision 15 of 1.3: the words' meaning from Hisn al-Muslim in the reader's language, where it matched. */}
-          <HisnMeaning file={hisn} k={`mq:${sit.id}-${cur.index}`} />
+          {/* Decision 15 of 1.3 and add-on 0072-add264: how to say the words in the reader's letters, and their meaning
+              from Hisn al-Muslim in the reader's language (else its English), where an approved source has them. */}
+          {item.kind === 'say' && <DhikrSay files={say} k={`mq:${sit.id}-${cur.index}`} />}
           {item.note && (
             <p className="mq-note" lang="ar" dir="rtl" data-testid="mq-note">
               {item.note}

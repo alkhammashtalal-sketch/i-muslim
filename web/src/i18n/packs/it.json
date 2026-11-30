@@ -2137,7 +2137,8 @@
   "close": "Chiudi",
   "hisnLabel": "Significato del dhikr",
   "hisnBook": "La fortezza del musulmano",
-  "humanTr": "Tradotto da persone"
+  "humanTr": "Tradotto da persone",
+  "sayAuto": "Pronuncia automatica"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Verifica la tua comprensione",

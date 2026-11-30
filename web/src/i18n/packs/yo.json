@@ -2067,7 +2067,8 @@
   "close": "Pa a de",
   "hisnLabel": "Ìtumọ̀ àdúà náà",
   "hisnBook": "Hisnul Muslim",
-  "humanTr": "Ìtumọ̀ ènìyàn"
+  "humanTr": "Ìtumọ̀ ènìyàn",
+  "sayAuto": "Ìpè aládàáṣe"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Ṣayẹwo oye yin",

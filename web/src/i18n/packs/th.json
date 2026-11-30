@@ -1977,7 +1977,8 @@
   "close": "ปิด",
   "hisnLabel": "ความหมายของซิกิร",
   "hisnBook": "หิศนุลมุสลิม",
-  "humanTr": "แปลโดยคน"
+  "humanTr": "แปลโดยคน",
+  "sayAuto": "การออกเสียงอัตโนมัติ"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "ตรวจสอบความเข้าใจของคุณ",

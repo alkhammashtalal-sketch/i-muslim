@@ -95,7 +95,8 @@ for (const c of CASES)
     const mq = page.locator('.mq-card')
     await expect(mq).toBeVisible()
     await expect(mq.getByTestId(`hisn-${c.mq.key}`).locator('.txt')).toHaveText(file.rows[c.mq.key].text)
-    await expect(mq.getByTestId('hisn-credit')).toHaveAttribute('href', file.source.url)
+    // add-on 0072-add264: the reading may come from another edition, credited beside it; the meaning's edition is first
+    await expect(mq.getByTestId('hisn-credit').first()).toHaveAttribute('href', file.source.url)
     await page.screenshot({ path: path.join(SHOTS, `${c.lang}-mawaqif-${c.mq.sit}-390.png`) })
   })
 

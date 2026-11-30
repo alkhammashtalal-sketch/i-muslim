@@ -2047,7 +2047,8 @@
   "tasbihUnit": "tasbihi {n}",
   "hisnLabel": "Ma’anar zikiri",
   "hisnBook": "Garkuwar Musulmi",
-  "humanTr": "Fassarar mutane"
+  "humanTr": "Fassarar mutane",
+  "sayAuto": "Furucin atomatik"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Gwada fahimtarka",

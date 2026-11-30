@@ -2007,7 +2007,8 @@
   "close": "Bağla",
   "hisnLabel": "Zikrin mənası",
   "hisnBook": "Müsəlmanın qalası",
-  "humanTr": "İnsanların tərcüməsi"
+  "humanTr": "İnsanların tərcüməsi",
+  "sayAuto": "Avtomatik tələffüz"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Anlamanızı yoxlayın",

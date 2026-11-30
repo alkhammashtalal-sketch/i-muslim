@@ -2029,7 +2029,8 @@
   "tasbihUnit": "{n} tasbiix",
   "hisnLabel": "Macnaha dikriga",
   "hisnBook": "Xisnul Muslim",
-  "humanTr": "Waxa dad tarjumay"
+  "humanTr": "Waxa dad tarjumay",
+  "sayAuto": "Ku dhawaaqid otomaatig ah"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Hubi fahamkaaga",

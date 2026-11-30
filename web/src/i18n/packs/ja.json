@@ -1972,7 +1972,8 @@
   "close": "閉じる",
   "hisnLabel": "ズィクルの意味",
   "hisnBook": "ムスリムの砦",
-  "humanTr": "人による翻訳"
+  "humanTr": "人による翻訳",
+  "sayAuto": "自動の発音表記"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "理解を確かめる",
