@@ -9,8 +9,27 @@ import type { Lang } from '../../../shared/api'
 import { boxText, situations, type Situation } from '../v2/daily/mawaqif/mawaqif-model'
 import { withPacks } from '../i18n/pack-core'
 import { adhkarOrder, loadAdhkarOrder } from './adhkar-order'
+import { dhikrGloss, glossSources, type SayFiles, type SayWhy } from '../v2/daily/mawaqif/say-model'
+import { hisnCredit } from '../v2/daily/adhkar/hisn-model'
+import { TOOLS } from '../v2/daily/strings-tools'
 
-export type WidgetAdhkarItem = { text: string; count: number | null; intro: string | null; attribution: string | null }
+export type WidgetAdhkarItem = {
+  text: string
+  count: number | null
+  intro: string | null
+  attribution: string | null
+  /** Add-on 0072-add264, outside Arabic only (say-model.ts): how to say it in the reader's letters and what it means,
+   *  from Hisn al-Muslim on IslamHouse; null with its reason in `why` where no approved source has it. `sayAuto`: the
+   *  mark of a reading by rule (AUTO_SAY, off). `credit`: the editions, as IslamHouse asks. */
+  say?: string | null
+  sayDir?: 'ltr' | 'rtl'
+  sayAuto?: string
+  meaning?: string | null
+  meaningLang?: string
+  meaningDir?: 'ltr' | 'rtl'
+  credit?: string | null
+  why?: { say?: SayWhy | 'not-said'; meaning?: 'no-source' | 'not-said' }
+}
 export type WidgetAdhkarCat = { id: string; name: string; url: string; items: WidgetAdhkarItem[] }
 /** countLabel: the screen reader's «عدد المرات: {n}» for «×٣» (relay/w1/0072-review-queue/add247-widget-strings.json
  *  adhkarWidget.countLabel), in the reader's language (ADHKAR_WIDGET_STRINGS); the widget fills {n} in the app's digits. */
@@ -243,11 +262,15 @@ export const adhkarWidgetStrings = (lang: Lang): AdhkarWidgetStrings => ADHKAR_W
 
 export { ADHKAR_ORDER_KEY, adhkarOrder, loadAdhkarOrder, moveAdhkar, saveAdhkarOrder, writeAdhkarOrder } from './adhkar-order'
 
-/** One category's adhkar: the items with words to say (an action alone, with nothing to say, is not a page). */
-export function adhkarCat(s: Situation, lang: Lang): WidgetAdhkarCat {
+/** One category's adhkar: the items with words to say (an action alone, with nothing to say, is not a page). `say`: the
+ *  files of the two lines under each dhikr outside Arabic (say-load.ts, the content language's; add-on 0072-add264). */
+export function adhkarCat(s: Situation, lang: Lang, say: SayFiles | null = null): WidgetAdhkarCat {
   const items: WidgetAdhkarItem[] = []
+  let index = -1
   for (const st of s.stages)
     for (const it of st.items) {
+      // the dhikr's key in the files is its place among all the situation's items (Mawaqif.tsx `mq:<id>-<index>`)
+      index++
       const text = boxText(it.segments ?? [])
       if (!text.trim()) continue
       items.push({
@@ -256,16 +279,52 @@ export function adhkarCat(s: Situation, lang: Lang): WidgetAdhkarCat {
         intro: it.intro?.[lang] ?? it.intro?.en ?? null,
         // The takhrij as the table writes it is Arabic: shown in Arabic only (the app shows HadeethEnc's own elsewhere).
         attribution: lang === 'ar' ? it.attribution : null,
+        ...(say && say.lang !== 'ar' && lang !== 'ar' ? glossFields(`mq:${s.id}-${index}`, it.kind, say, lang) : {}),
       })
     }
   return { id: s.id, name: s.name[lang] ?? s.name.en, url: `imuslim://mawaqif/${s.id}`, items }
 }
 
+/** The editions' credit in one short line: the books (each in its edition's language) of one publisher together,
+ *  «La Citadelle du musulman / Hisn al-Muslim · Message of The Two Holy Mosques · IslamHouse». */
+function widgetCredit(src: ReturnType<typeof glossSources>, s: (typeof TOOLS)[Lang]): string {
+  const by = new Map<string, string[]>()
+  for (const x of src) {
+    const book = (TOOLS[x.edition as Lang] ?? s).hisnBook
+    const k = x.source.by ?? ''
+    const books = by.get(k) ?? []
+    if (!books.includes(book)) books.push(book)
+    by.set(k, books)
+  }
+  return [...by].map(([who, books]) => hisnCredit(books.join(' / '), who || null)).join(' · ')
+}
+
+/** A dhikr's two lines for the widget, or the reason each is missing. */
+function glossFields(key: string, kind: string, say: SayFiles, lang: Lang): Partial<WidgetAdhkarItem> {
+  const g = kind === 'say' ? dhikrGloss(key, say) : null
+  // a hadith's wording of what to do, or a recitation: no words to say, so neither line
+  if (!g) return { say: null, meaning: null, credit: null, why: { say: 'not-said', meaning: 'not-said' } }
+  const s = TOOLS[lang] ?? TOOLS.en
+  const src = glossSources(g)
+  const why: WidgetAdhkarItem['why'] = {}
+  if (g.sayWhy) why.say = g.sayWhy
+  if (g.meaningWhy) why.meaning = g.meaningWhy
+  return {
+    say: g.say?.text ?? null,
+    ...(g.say ? { sayDir: g.say.dir } : {}),
+    ...(g.say?.from === 'auto' ? { sayAuto: s.sayAuto } : {}),
+    meaning: g.meaning?.text ?? null,
+    ...(g.meaning ? { meaningLang: g.meaning.lang, meaningDir: g.meaning.dir } : {}),
+    credit: src.length ? widgetCredit(src, s) : null,
+    ...(Object.keys(why).length ? { why } : {}),
+  }
+}
+
 /** The widget's block, or null before the table is reviewed. */
-export function adhkarBlock(lang: Lang, chosen: string[] = loadAdhkarOrder()): WidgetAdhkar | null {
+export function adhkarBlock(lang: Lang, chosen: string[] = loadAdhkarOrder(), say: SayFiles | null = null): WidgetAdhkar | null {
   const all = situations()
   if (!all.length) return null
-  const cats = all.map((s) => adhkarCat(s, lang)).filter((c) => c.items.length > 0)
+  const cats = all.map((s) => adhkarCat(s, lang, say)).filter((c) => c.items.length > 0)
   return {
     order: adhkarOrder(cats.map((c) => c.id), chosen),
     cats,

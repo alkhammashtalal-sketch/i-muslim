@@ -291,6 +291,15 @@ struct WidgetData: Codable {
         var count: Int?
         var intro: String?           // «تقول إذا وضعت رجلك في الركاب:», in the app's language
         var attribution: String?
+        /// Add-on 0072-add264, outside Arabic only (web/src/native/widget-adhkar.ts): how to say it in the reader's
+        /// letters and what it means, from Hisn al-Muslim on IslamHouse, and the editions' credit; absent in Arabic and
+        /// where no approved source has them. `sayAuto`: the mark of a reading by rule (off). `*Dir`: «rtl» or «ltr».
+        var say: String?
+        var sayDir: String?
+        var sayAuto: String?
+        var meaning: String?
+        var meaningDir: String?
+        var credit: String?
     }
     struct MoreLabels: Codable {
         var lastReading: String      // «آخر قراءة {t}»
