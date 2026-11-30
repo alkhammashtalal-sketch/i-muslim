@@ -1,0 +1,5 @@
+{
+  "default": "name-niche",
+  "choices": ["name-niche", "name-dome-pointed", "name-dome-four"],
+  "why": "Add-on 0072-add265 §5: the Name of the day's skin in the default look (and in المخطوطة ٣, which shares it). Talal picks one of the two domes; the coordinator then sets default to it. Until then it stays name-niche, as on overlap263-34 9e66229ff. Read by web/src/v2/home/sections/registry.ts (an unknown value falls back to name-niche)."
+}

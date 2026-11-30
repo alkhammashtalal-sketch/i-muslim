@@ -963,6 +963,40 @@
   position: relative;
 }
 
+/* ---- the Name as one dome (add-on 0072-add265 §5, NameDome.tsx): the card is the dome, 24 px from the page's sides
+ * as the niche was, nothing behind it. The card's own box gives way to the dome's outline (cut by its mask): no corners,
+ * no shadow of its own, its 6 px rule drawn by the dome's line instead; the dome casts the card's shadow. The sky
+ * reaches up into the arch (--dome-pad, 30 % of the rise above the shamsa). */
+.mh-dome {
+  position: relative;
+  margin: 46px 24px 0;
+  filter: drop-shadow(0 1px 1px rgba(60, 40, 10, 0.18)) drop-shadow(0 14px 14px rgba(20, 28, 60, 0.3));
+}
+.mh-dome-in {
+  position: relative;
+}
+.mh-dome-line {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+.mh-dome .wc,
+.mh-dome .wc.yd-kc,
+.mh-dome .wc.yd-kc.is-top,
+.mh-dome .wc.is-top,
+.mh-dome .wc-bottom {
+  border-radius: 0;
+  box-shadow: none;
+}
+.mh-dome .wc::after {
+  display: none;
+}
+.mh-dome .wc-namesky {
+  padding-top: var(--dome-pad, 40px);
+}
+
 /* ---- the colophon (the band, the disclosure narrowing as a triangle, the rosette, the marks) */
 .mh-orn-band {
   height: 22px;

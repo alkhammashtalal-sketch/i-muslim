@@ -8,6 +8,7 @@
 import type { Lang } from '../../../../../shared/api'
 import { withPacks } from '../../../i18n/pack-core'
 import { SKY_TEXT } from '../sky/strings'
+import { numberLocale } from '../../../i18n/digits'
 
 export type BuilderText = {
   title: string
@@ -908,7 +909,11 @@ const builderBase = (lang: Lang | string): BuilderText => (BUILDER_TEXT as Recor
 export const builderText = (lang: Lang | string): BuilderText => {
   const b = builderBase(lang)
   const original = (SKY_TEXT as Record<string, { names: { original: string } } | undefined>)[lang]?.names.original ?? SKY_TEXT.en.names.original
-  return { ...b, names: { ...b.names, 'name-niche-first': `${b.names['name-niche']} · ${original}` } }
+  // Add-on 0072-add265 §5: the two domes for Talal's choice, numbered after the niche as the looks are («المخطوطة ١»):
+  // «محراب الاسم ٢» (the pointed arch) and «محراب الاسم ٣» (the four-centred arch), in the language's digits; no new
+  // translation.
+  const n = (k: number) => new Intl.NumberFormat(numberLocale(String(lang))).format(k)
+  return { ...b, names: { ...b.names, 'name-niche-first': `${b.names['name-niche']} · ${original}`, 'name-dome-pointed': `${b.names['name-niche']} ${n(2)}`, 'name-dome-four': `${b.names['name-niche']} ${n(3)}` } }
 }
 export const BUILDER_KEYS = Object.keys(AR) as (keyof BuilderText)[]
 export const fillB = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''))

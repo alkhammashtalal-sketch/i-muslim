@@ -38,6 +38,7 @@ import { G, G2, GD, LAP, starPts, glyphRays, type PrayerKey } from './geo'
 import { HB, Hero, LapisPattern, type ArchKind, type CrestKind, type HeroData } from './Hero'
 import { KaabaMedal } from './Kaaba'
 import { TitleBand } from './TitleBand'
+import { NameDome } from './NameDome'
 import { useFit } from './fit'
 import { degIso } from './strings'
 import { KINDS, nextOf, phaseOf, skyOf, type Times } from './sunpath'
@@ -404,7 +405,10 @@ function useYourDaySkin(lang: string, def: LookDef): YourDaySkin | null {
           ) : (
             card
           )
-        if (id === 'name') return name === 'name-niche' || name === 'name-niche-first' ? <Niche first={name === 'name-niche-first'}>{card}</Niche> : card
+        if (id === 'name') {
+          if (name === 'name-dome-pointed' || name === 'name-dome-four') return <NameDome kind={name === 'name-dome-pointed' ? 'pointed' : 'four'}>{card}</NameDome>
+          return name === 'name-niche' || name === 'name-niche-first' ? <Niche first={name === 'name-niche-first'}>{card}</Niche> : card
+        }
         if (cards !== 'cards-surah') return card
         return (
           <Framed className="mh-sec mh-card" cardSkin={id} testId={`mihrab-card-${id}`}>
