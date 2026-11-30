@@ -995,6 +995,62 @@
 .mh-colophon .footer-marks {
   margin-top: 12px;
 }
+/* Add-on 0072-add265 §1 (Talal on IMG_1427: the «i» and the palm under «مساعد معرفي …» are gone): the colophon drew
+ * BrandMarks with the welcome page's class, which app.css hides on every phone taller than 700 pt (b139c8673), and
+ * since the default home became this look (bdf642596, 26 November) no rule showed them here; on the SE alone they
+ * came back, 22 px in the muted grey. Now on every phone, by day and at night: «i» left and the palm right, no dot
+ * between, in one colour (the colophon's lapis), 34 px high, the palm at its own full proportion (72 × 88), so it has
+ * a real presence (the i brand's rule). */
+.mh-colophon .footer-marks.marks-welcome {
+  display: flex;
+  gap: 16px;
+  margin-top: 14px;
+  padding-top: 0;
+  color: #1b3466;
+}
+.mh-colophon .footer-marks .mark {
+  height: 34px;
+}
+.mh-colophon .footer-marks .mark-i {
+  width: 10px;
+}
+.mh-colophon .footer-marks .mark-palm {
+  width: 28px;
+}
+.mh-colophon .footer-marks .sep {
+  display: none;
+}
+/* Add-on 0072-add265 §3 (Talal: the floral band at the page's end ran over the two gold rails, «خارج الإطار»): on the
+ * paper, the colophon's band stands between the rails, 24 px from the sides as every section, in the band row's fine
+ * frame (§4); the rails then close under the marks with a rule of the same three lines, so the colophon is held in the
+ * page's frame. On the iPad the bands keep going from edge to edge (decision 4, the bleed rule above wins). */
+.mh-page.is-paper > .mh-colophon .mh-orn-band {
+  height: 25px;
+  margin-inline: 24px;
+  border: 1.5px solid #b8913f;
+  box-shadow: inset 0 0 0 0.8px #e2c27c;
+}
+:root[data-bleed] .scroll.is-home .mh-colophon .mh-orn-band {
+  border: 0;
+  box-shadow:
+    0 -1.5px 0 #b8913f,
+    0 1.5px 0 #b8913f;
+}
+.mh-page.is-paper > .mh-colophon {
+  padding-bottom: 22px;
+}
+.mh-page.is-paper > .mh-colophon::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 0;
+  height: 8px;
+  border-bottom: 2px solid #b8913f;
+  box-shadow: inset 0 -4px 0 -3px rgba(19, 48, 107, 0.45);
+  background: linear-gradient(to top, transparent 6px, #e2c27c 6px, #e2c27c 6.8px, transparent 6.8px);
+  pointer-events: none;
+}
 .mh-page.has-colophon .mh-body .home-footer,
 .mh-page.has-colophon .mh-body .footer-marks {
   display: none;
