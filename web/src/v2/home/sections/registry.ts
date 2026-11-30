@@ -119,8 +119,8 @@ export const SKINS: readonly SkinDef[] = [
 export type SkinIds = Record<SectionId, string>
 export type LookDef = { id: HomeLook; base: Base; skins: SkinIds }
 
-/** The flag for the Name's skin in the default look (config/name-dome.json, add265 §5): 'name-niche' until Talal picks
- *  one of the two domes; the coordinator switches it there. Only a name skin of the default's own chunk is taken. */
+/** The flag for the Name's skin in the default look (config/name-dome.json, add265 §5): Talal's pick (dome 1) since decision 408
+ *  (votes/add265); the other domes and niches stay looks. Only a name skin of the default's own chunk is taken. */
 export const NAME_DEFAULT: string = ['name-niche', 'name-dome-pointed', 'name-dome-four'].includes(NAME_DOME.default) ? NAME_DOME.default : 'name-niche'
 
 const LEGACY_BODY = { tiles: 'legacy-yourday', name: 'legacy-yourday', cards: 'legacy-yourday', footer: 'legacy-footer', nav: 'app-nav' } as const
