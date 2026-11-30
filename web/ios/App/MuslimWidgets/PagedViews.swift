@@ -610,7 +610,8 @@ struct AdhkarPagesView: View {
     private func band(title: String, count: (Int, Int)?, back scope: String?, _ data: WidgetData, _ s: CGFloat, height: CGFloat) -> some View {
         VStack(spacing: 0) {
             ZStack {
-                if fullColor { SkyBackground(s: s, clear: [.rect(0, 0, 0.7, 1)], seed: 13) }
+                // no star on the name, nor on «٢ / ٧» at the end
+                if fullColor { SkyBackground(s: s, clear: count == nil ? [.rect(0, 0, 0.7, 1)] : [.rect(0, 0, 0.7, 1), .rect(0.76, 0, 0.24, 1)], seed: 13) }
                 HStack(spacing: (small ? 6 : 8) * s) {
                     if let scope = scope { listButton(scope, data, s) }
                     Text(title)

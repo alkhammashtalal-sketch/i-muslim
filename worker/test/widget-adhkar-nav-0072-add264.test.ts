@@ -9,7 +9,16 @@ import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
-import { beforeAll, describe, expect, it } from 'vitest'
+import { beforeAll, describe, expect, it, vi } from 'vitest'
+
+class MemStorage {
+  m = new Map<string, string>()
+  getItem = (k: string) => this.m.get(k) ?? null
+  setItem = (k: string, v: string) => void this.m.set(k, v)
+  removeItem = (k: string) => void this.m.delete(k)
+  clear = () => this.m.clear()
+}
+vi.stubGlobal('localStorage', new MemStorage())
 
 const ROOT = path.resolve(__dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
@@ -186,5 +195,31 @@ describe('the wiring (add264)', () => {
     const pbx = read('web/ios/App/App.xcodeproj/project.pbxproj')
     expect(pbx).toContain('/* AdhkarNav.swift in Sources */ = {isa = PBXBuildFile;')
     expect(pbx).toMatch(/\t\t\t\t\w+ \/\* AdhkarNav\.swift in Sources \*\/,\n/)
+  })
+})
+
+describe('the app’s order of the sections (add264, mawaqif/WidgetOrder.tsx)', () => {
+  it('«قدّم» and «أخّر» move one place; nothing moves past either end; the order is kept and goes to the widget', async () => {
+    const { moveAdhkar, writeAdhkarOrder, loadAdhkarOrder } = await import('../../web/src/native/adhkar-order')
+    const { adhkarBlock } = await import('../../web/src/native/widget-adhkar')
+    const o = ['travel', 'sleep', 'waking']
+    expect(moveAdhkar(o, 'sleep', -1)).toEqual(['sleep', 'travel', 'waking'])
+    expect(moveAdhkar(o, 'sleep', 1)).toEqual(['travel', 'waking', 'sleep'])
+    expect(moveAdhkar(o, 'travel', -1)).toBe(o)
+    expect(moveAdhkar(o, 'waking', 1)).toBe(o)
+    expect(moveAdhkar(o, 'gone', 1)).toBe(o)
+    localStorage.clear()
+    writeAdhkarOrder(['food', 'sleep', 'travel'])
+    expect(loadAdhkarOrder()).toEqual(['food', 'sleep', 'travel'])
+    expect(adhkarBlock('ar')!.order.slice(0, 3)).toEqual(['food', 'sleep', 'travel'])
+    localStorage.clear()
+  })
+
+  it('shown in the iPhone app only, under the moments’ grid, with the cards’ words in every language', () => {
+    const c = read('web/src/v2/daily/mawaqif/WidgetOrder.tsx')
+    expect(c).toContain("if (!force && platform() !== 'ios') return null")
+    expect(c).toContain('fill(c.moveUp, { name })')
+    expect(c).toContain("window.dispatchEvent(new Event('muslim:widgets'))")
+    expect(read('web/src/v2/daily/mawaqif/MawaqifTiles.tsx')).toContain('<WidgetOrder />')
   })
 })

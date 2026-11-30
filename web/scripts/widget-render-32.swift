@@ -182,9 +182,12 @@ MainActor.assumeIsolated {
                     }
                 }
             }
-            pages("adhkar", fam, lang, item: [:], size) { LookMat(board: board(large)) { AdhkarPagesView(data: d, ids: [], large: large) } }
+            // add-on 0072-add264: the widget opens on its list; a section's pages are what turn (here «السفر», opened)
+            pages("adhkar", fam, lang, item: [:], size) {
+                LookMat(board: board(large)) { AdhkarPagesView(data: d, ids: [], family: fam, nav: AdhkarNavState(section: "travel")) }
+            }
         }
-        // The categories chosen in the widget's settings, in the reader's order: sleep, then waking.
+        // The categories chosen in the widget's settings (add264: their list, in the app's order).
         if device.name == "16promax" {
             save(draw(LookMat(board: Board.large) { AdhkarPagesView(data: d, ids: ["sleep", "waking"], large: true) }, device.large, page: 0),
                  "adhkar-large-\(lang)-chosen-sleep-waking")
