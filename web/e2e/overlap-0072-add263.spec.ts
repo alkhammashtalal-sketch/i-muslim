@@ -16,6 +16,12 @@ import { namesRoute } from './names-stub'
 //            shows past the one in front on one to three sides only (a card peeking from behind a card, an arch
 //            behind a card); a box that frames another on all four sides is a frame, not a ride;
 //   glued    two neighbouring blocks of the page (whole-width painted boxes, one under the other) with no gap at all.
+// Add-on 0072-add265 §6 (Talal, 30 November, on IMG_1426 and IMG_1427), two more, on the home's screens:
+//   marks    at the home's end, the «i» and the palm (BrandMarks) drawn, at least 20 px high, on screen and not under the
+//            floating bar;
+//   ground   at the home's end, under the floating bar down to the screen's bottom edge (the bar, the gap under it and the
+//            home indicator's safe area), the first painted thing behind the bar is the page's own ground (the look's
+//            page: its paper or its backdrop), never the column's or the body's colour.
 // Intended ornament is marked data-decor in the app and excluded; DECOR below names the ornaments that were already
 // whole-width by design (the hero, the bands, the colophon).
 //
@@ -110,10 +116,10 @@ const DECOR = [
   '.sky-full',
 ].join(',')
 
-type Finding = { kind: 'status' | 'nav' | 'rail' | 'ride' | 'glued'; screen: string; at: number; detail: string }
+type Finding = { kind: 'status' | 'nav' | 'rail' | 'ride' | 'glued' | 'marks' | 'ground'; screen: string; at: number; detail: string }
 
 /** Runs in the page: the findings at the current scroll position. */
-function scan(o: { top: number; screen: string; at: number; decor: string; end: boolean }) {
+function scan(o: { top: number; screen: string; at: number; decor: string; end: boolean; home?: boolean }) {
   const W = innerWidth
   const out: { kind: string; screen: string; at: number; detail: string }[] = []
   const name = (e: Element) => {
@@ -242,6 +248,43 @@ function scan(o: { top: number; screen: string; at: number; decor: string; end: 
       if (x.r.bottom > b.top + 1 && x.r.top < b.bottom - 1 && x.r.right > b.left + 1 && x.r.left < b.right - 1)
         out.push({ kind: 'nav', screen: o.screen, at: o.at, detail: `«${x.t}» ${name(x.el)} under the floating bar at the page's end` })
     }
+  }
+
+  // ---- marks (add265 §6): at the home's end, the «i» and the palm drawn, on screen, clear of the floating bar
+  if (o.end && o.home) {
+    const bar = nav && shown(nav) && !nav.classList.contains('is-hidden') ? nav.getBoundingClientRect() : null
+    for (const [cls, label] of [['mark-i', '«i»'], ['mark-palm', 'the palm']] as const) {
+      const m = [...document.querySelectorAll(`main .footer-marks .${cls}`)].find((e) => shown(e) && e.getBoundingClientRect().height > 0)
+      const r = m?.getBoundingClientRect()
+      const under = r && bar && r.bottom > bar.top + 1 && r.top < bar.bottom - 1 && r.right > bar.left + 1 && r.left < bar.right - 1
+      if (!m || !r) out.push({ kind: 'marks', screen: o.screen, at: o.at, detail: `${label} not drawn at the home's end` })
+      else if (r.height < 20) out.push({ kind: 'marks', screen: o.screen, at: o.at, detail: `${label} ${Math.round(r.height)} px high (under 20)` })
+      else if (r.bottom <= 0 || r.top >= innerHeight) out.push({ kind: 'marks', screen: o.screen, at: o.at, detail: `${label} off screen at the home's end` })
+      else if (under) out.push({ kind: 'marks', screen: o.screen, at: o.at, detail: `${label} under the floating bar` })
+    }
+  }
+  // ---- ground (add265 §6): under the floating bar, to the screen's bottom edge, the page's own ground
+  const ground = [...document.querySelectorAll('main .mh-page')].find((e) => shown(e) && e.getBoundingClientRect().width >= W * 0.9) ?? null
+  if (o.end && o.home && nav && shown(nav) && ground) {
+    const b = nav.getBoundingClientRect()
+    const ys = [b.top + 3, (b.top + b.bottom) / 2, b.bottom - 3, (b.bottom + innerHeight) / 2, innerHeight - 1].filter((y) => y < innerHeight)
+    const xs = [3, W * 0.25, W / 2, W * 0.75, W - 3]
+    const seen = new Set<Element>()
+    // the page's own painted layers (a backdrop drawn under everything is pointer-events: none, which elementsFromPoint
+    // passes over): a point they cover is the page's ground
+    const painted = (e: Element) => alpha(getComputedStyle(e).backgroundColor) > 0.05 || getComputedStyle(e).backgroundImage !== 'none'
+    const layers = [ground, ...ground.querySelectorAll('*')].filter((e) => painted(e) && getComputedStyle(e).pointerEvents === 'none' && shown(e) && !e.closest('[data-decor]'))
+    const ownLayer = (x: number, y: number) => layers.some((e) => {
+      const r = e.getBoundingClientRect()
+      return r.width >= W * 0.9 && r.left <= x && x <= r.right && r.top <= y && y <= r.bottom
+    })
+    for (const y of ys)
+      for (const x of xs) {
+        const hit = document.elementsFromPoint(x, y).find((e) => !nav.contains(e) && !e.closest('[data-decor]') && (alpha(getComputedStyle(e).backgroundColor) > 0.05 || getComputedStyle(e).backgroundImage !== 'none' || e === document.documentElement))
+        if (!hit || ground.contains(hit) || seen.has(hit) || ownLayer(x, y)) continue
+        seen.add(hit)
+        out.push({ kind: 'ground', screen: o.screen, at: o.at, detail: `${name(hit)} (${getComputedStyle(hit).backgroundColor}) under the floating bar, not the page's ground` })
+      }
   }
 
   // ---- painted boxes: elements with a background, a border, a shadow or an image; and each svg's drawn shapes
@@ -458,7 +501,7 @@ for (const d of devices)
             })
             await page.evaluate(() => document.querySelector('.v2-nav')?.classList.remove('is-hidden'))
             await page.waitForTimeout(350)
-            found.push(...((await page.evaluate(scan, { top: d.top, screen: s.name, at: last, decor: DECOR, end: true })) as Finding[]))
+            found.push(...((await page.evaluate(scan, { top: d.top, screen: s.name, at: last, decor: DECOR, end: true, home: s.url === '/' && !s.open })) as Finding[]))
             // what the screen held (the cards drawn), so a missing card is seen in the report, not taken for a pass
             present[s.name] = await page.evaluate(() => [...new Set([...document.querySelectorAll('main [data-testid], main [data-card]')].map((e) => e.getAttribute('data-testid') ?? `card:${e.getAttribute('data-card')}`))].slice(0, 80) as string[])
             if (process.env.OVERLAP_SHOTS) {
