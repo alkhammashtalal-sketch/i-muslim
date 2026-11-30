@@ -109,15 +109,15 @@
    "files": {
     "ios": {
      "path": "/sounds/adhan-fajr-short.caf",
-     "sha256": "6dee51f16e842a12de033baca95585f93529dd44d1eee59bbc5f61dde8edab14",
-     "bytes": 469148,
-     "seconds": 19.85
+     "sha256": "8c660457408b55a77cd9e9e0699759ccac7d025ab1473e6df36dad6a4eeed712",
+     "bytes": 561220,
+     "seconds": 23.78
     },
     "android": {
-     "path": "/sounds/adhan-fajr-short.ogg",
-     "sha256": "a5fd7fc62b441614e75377fa78861e76ea732bd1825c05b7ab7dcc47580b8149",
-     "bytes": 243743,
-     "seconds": 19.85
+     "path": "/sounds/adhan-fajr-short.m4a",
+     "sha256": "3b6884c6970794e8fe1ea6808dd44996d7cb8e6fd5ad6dcd12a42fa616cbe5cd",
+     "bytes": 383475,
+     "seconds": 23.78
     }
    },
    "credit": {

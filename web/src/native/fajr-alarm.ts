@@ -9,6 +9,8 @@ import { deviceStorage } from '../storage/device'
 import { ALARM_TEXT } from './alarm-strings'
 import { platform } from './platform'
 import { usable, type Ready, type SoundManifest } from './alert-sounds'
+import { DEFAULT_MUEZZIN, type Muezzin } from './adhan-prefs'
+import { alarmId, shortId } from './adhan-sound'
 
 export type AlarmSound = 'default' | 'adhan'
 /** `file`: the adhan file last given to the alarm (FajrAlarm.enable / setSound), so a new edition is noticed. */
@@ -45,18 +47,21 @@ export function saveAlarmPrefs(p: AlarmPrefs) {
   } catch {}
 }
 
-/** «الأذان مرة» is offered only once our server offers the short adhan approved, as the alerts' «مطلع الأذان» is
- *  (alert-sounds.ts offeredChoices): the Fajr one, or the common one. */
+/** «الأذان مرة» is offered only once a Fajr recording is on offer (add-on 0072-add267 §1): the Fajr adhan with
+ *  «الصلاة خير من النوم» (its alarm file, which the iPhone app carries) or the Fajr clip. Never the common opening: in
+ *  build 33 a Fajr alarm could ring the four «الله أكبر» of the regular adhan. */
 export function alarmSounds(m: SoundManifest): AlarmSound[] {
-  return usable(m, 'adhan-fajr-short', 'ios') || usable(m, 'adhan-short', 'ios') ? ['default', 'adhan'] : ['default']
+  return usable(m, alarmId('fajr', DEFAULT_MUEZZIN), 'ios') || usable(m, shortId('fajr', DEFAULT_MUEZZIN), 'ios') ? ['default', 'adhan'] : ['default']
 }
 
-/** The file the alarm rings with: the verified Fajr adhan (or the common one) when chosen and on the phone; otherwise
- *  none, which is the system's alarm sound. AlarmKit wants the name with its extension. */
-export function alarmSoundFile(choice: AlarmSound, ready: Ready): string | null {
+/** The file the alarm rings with (add-on 0072-add267 §1): the Fajr adhan itself, whole, with «الصلاة خير من النوم»
+ *  twice in its place (the Fajr muezzin's alarm file, else Doha's, which the app carries), else the Fajr clip, which
+ *  holds the tathwib too; otherwise none, which is the system's alarm sound. Never the regular adhan's file. AlarmKit
+ *  wants the name with its extension. */
+export function alarmSoundFile(choice: AlarmSound, ready: Ready, z: Muezzin = DEFAULT_MUEZZIN): string | null {
   if (choice !== 'adhan') return null
-  const f = ready['adhan-fajr-short'] ?? ready['adhan-short']
-  return f && SOUND_FILE.test(f) ? f : null
+  const f = [alarmId('fajr', z), alarmId('fajr', DEFAULT_MUEZZIN), shortId('fajr', z), shortId('fajr', DEFAULT_MUEZZIN)].map((id) => ready[id]).find((x) => !!x && SOUND_FILE.test(x))
+  return f ?? null
 }
 const SOUND_FILE = /^[A-Za-z0-9._-]+\.(caf|wav|aiff?)$/
 
