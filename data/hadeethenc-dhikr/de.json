@@ -1,0 +1,56 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+ "lang": "de",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/de/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.58.0",
+   "meaning": "O Allah, ich suche Zuflucht bei Dir vor der Strafe des Grabes, vor der Strafe des Feuers, vor der Versuchung im Leben und im Tod und vor der Versuchung des falschen Messias (Dajjal)"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.58.0",
+   "meaning": "‚O Allah, ich suche Zuflucht bei Deiner Zufriedenheit vor Deinem Zorn, bei Deiner Vergebung vor Deiner Bestrafung, und ich suche Zuflucht bei Dir vor Dir. Ich kann Dein Lob nicht ermessen, Du bist, wie Du Dich Selbst gelobt hast.‘“"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.58.0",
+   "meaning": "„Mein Herr vergib mir meinen Fehler und mein Unwissen, mein Überschreiten in meiner gesamten Angelegenheit, und das, worüber Du wissender bist als ich. O Allah vergib mir meine Fehler, mein absichtliches Handeln, mein Unwissen und mein Scherzen, und all das, was bei mir ist. O Allah vergib mir, was ich begangen habe und was ich begehen werden, was ich verheimlicht habe und was ich offenkundig getan habe. Du bist derjenige, Der vorausschickt und Der Zurückhält und Du bist zu allem im Stande.“"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.58.0",
+   "meaning": "„O Allah ich suche Zuflucht bei dir vor dem Verschwinden Deiner Gnaden, und vor dem Vergehen Deines Wohlbefinden, und vor Deiner plötzlichen Strafe und vor Deinem gesamten Zorn.“"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.58.0",
+   "meaning": "„O Allah ich suche Zuflucht bei Dir vor der Überwältigung der Schuld, der Überwältigung des Feinds und der Schadenfreude der Feinde.“"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.58.0",
+   "meaning": "wenn er die Moschee betrat, sagte: „Ich suche Zuflucht bei Allah, dem Gewaltigen, und bei Seinem edlen Angesicht und Seiner ewigen Herrschaft vor dem verfluchten Satan"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.58.0",
+   "meaning": "„O Allah, durch Dich traten wir in den Morgen, durch Dich traten wir in den Abend, durch Dich leben wir, durch Dich sterben wir und zu Dir ist die Auferstehung.“"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.58.0",
+   "meaning": "„Wer, wenn er den Gebetsrufer hört, sagt: ‚Ich bezeuge, dass es keinen Gott gibt außer Allah, Er ist einzig und hat keinen Partner, und dass Muhammad Sein Diener und Gesandter ist. Ich bin zufrieden mit Allah als (meinem) Herrn, mit Muhammad als (meinem) Gesandten und mit dem Islam als (meiner) Religion.‘, dem werden seine Sünden vergeben.“"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.58.0",
+   "meaning": "wenn er die Moschee betrat, sagte: „Ich suche Zuflucht bei Allah, dem Gewaltigen, und bei Seinem edlen Angesicht und Seiner ewigen Herrschaft vor dem verfluchten Satan"
+  }
+ }
+}

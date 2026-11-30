@@ -1,0 +1,26 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+ "lang": "yo",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/yo/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.14.0",
+   "meaning": "Irẹ Ọlọhun dajudaju emi wa iṣọra pẹlu Rẹ kuro nibi iya saare, ati nibi iya ina, ati nibi fitina iṣẹmi ati iku, ati nibi fitina al-Masiihu ad-Dajjāl"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.14.0",
+   "meaning": "irẹ Ọlọhun mo sa di ìyọnu Rẹ kuro nibi ibinu Rẹ, mo si sa di amojukuro Rẹ kuro ni bi ijẹ níyà Rẹ\". Mo tun sa di irẹ Ọlọhun pẹlu araarẹ, mi o le yin ọ tán gẹlẹ bi o ṣe yin ara Rẹ"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.14.0",
+   "meaning": "Ẹni ti o ba sọ nigba ti o n gbọ oluperun pe ash-hadu an laa ilaaha illa Allāhu wahdahu laa sharika laHu, wa anna muhammadan ‘abduHu wa rosuuluhu, rodiitu bil Laahi robban wa bi muhammadin rosuulan wa bil Isilaami diina, wọn a fi ori ẹṣẹ rẹ jin in"
+  }
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+ "lang": "tr",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/tr/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "11300": {
+   "hadith": "11300",
+   "version": "v1.71.0",
+   "say": "«Allâhummec‘al fî kalbî nûran ve fî basarî nuran ve fî sem‘î nûran ve an yemînî nûran ve an yesârî nûran ve fevkî nûran ve tahtî nûran ve emâmî nûran ve halfî nûran vec‘allî nûrân.»",
+   "meaning": "Ey Allah’ım! Kalbimde bir nur, gözümde bir nur kıl. Kulağımda bir nur, sağımda bir nur, solumda bir nur kıl. Üstümde bir nur, altımda bir nur kıl. Önümde bir nur, arkamda bir nur kıl. Benim için (büyük) bir nur kıl"
+  },
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.71.0",
+   "meaning": "Allah'ım! Sana teslim oldum, Sana iman ettim, Sana tevekkül ettim, Yalnızca Sana (tövbe ile) yöneldim ve Senin (verdiğin deliller) ile (hakikati inkâr edenlere karşı) mücadele ettim. Allah'ım! Beni saptırmandan Senin izzetine sığınırım. Senden başka hiçbir hak ilah yoktur. Sen asla ölmeyecek olan Hayy (diri) olansın; cinler ve insanlar ise ölürler"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.71.0",
+   "meaning": "Allah'ım! Kabir azabından, Cehennem azabından, hayatın ve ölümün fitnesinden ve Mesih Deccal'in şerrinden sana sığınırım"
+  },
+  "3167": {
+   "hadith": "3167",
+   "version": "v1.71.0",
+   "meaning": "Yâ zelcelâli vel-ikram, duâsına devam ediniz."
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.71.0",
+   "meaning": "Allah'ım! Senin gazabından rızana, cezalandırmandan affına sığınırım. Senden yine Sana sığınırım. Seni lâyık olduğun şekilde sena etmekten (övmekten) acizim. Sen kendini nasıl övdüysen öylesin"
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.71.0",
+   "meaning": "Allahumme innî es'eluke'l-hudâ ve't-tukâ ve'l-afâfe ve'l-ğınâ» Manası: (Allahım! Senden hidayet, takva, iffet ve zenginlik isterim.)"
+  },
+  "3598": {
+   "hadith": "3598",
+   "version": "v1.71.0",
+   "meaning": "«Allahumme leke eslemtu ve bike amentu ve aleyke tevekkeltu ve ileyke enebtu ve bike hâsamtu. Allahumme eûzu bi izzetike. Lâ ilâhe illâ ente en tudillenî, ente'l-Hayyu'l-lezî lâ temûtu ve'l-cinnu ve'l-insu yemûtun.» (Allah'ım! Sana teslim oldum, sana iman ettim, sana tevekkül ettim, sana yöneldim, senin yardımınla mücadele ettim. Allah'ım! Senden başka hak ilah yoktur. Allah'ım! Beni saptırmandan izzetine sığındım. Sen, ölmeyen dirisin! Cinler ve insanlar ise ölürler.»"
+  },
+  "5024": {
+   "hadith": "5024",
+   "version": "v1.71.0",
+   "meaning": "«Ey Allahım, benim (yegâne) dayanağım ve yardımcım sensin. (Düşmanların hilesini) senin (desteğin)le önlerim. Senin (verdiğin güç)le (düşmana) saldırırım ve (yine) senin (desteğin)le (düşmana karşı) savaşırım.»"
+  },
+  "5329": {
+   "hadith": "5329",
+   "version": "v1.71.0",
+   "meaning": "Allah'ım! Kötü ahlâktan, kötü amellerden ve sapkın arzu ve heveslerden sana sığınırım"
+  },
+  "5473": {
+   "hadith": "5473",
+   "version": "v1.71.0",
+   "meaning": "«Allah'ım! Senin, onların karşısına çıkıp, bizi savunmanı ister; onların şerlerinden sana sığınırız.»"
+  },
+  "5477": {
+   "hadith": "5477",
+   "version": "v1.71.0",
+   "meaning": "Geriye kalan salih ameller; Lâ ilâhe illallah, Subhanallah, Vallahu Ekber, Elhamdulillah, Lâ havle ve lâ kuvvete illâ billâh’tir."
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.71.0",
+   "meaning": "Ey Rabbim! Benden daha iyi bildiğin hatalarımı, cahilliğimi ve işimdeki aşırılığımı bağışla! Ey Allah'ım! Bütün bende var olan, bilerek ve bilmeyerek, kasıtlı ve kasıtsız işlediğim günahlarımı bağışla! Ey Allah'ım! Senin benden daha iyi bildiğin yaptıklarımı ve yapacaklarımı, gizlediğimi ve açığa vurduklarımı bağışla! Sen, her şeyi hakkıyla önceden veren ve erteleyensin. Sen, her şeye gücü yetensin"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.71.0",
+   "meaning": "Allah'ım! Nimetinin zevalinden, afiyetin gidip de yerini hastalıklara bırakmasından, ansızın gelen azabından ve öfkene sebep olan her şeyden Sana sığınırım"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.71.0",
+   "meaning": "Allah’ım! Borcun beni ezip alt etmesinden, düşmanın galip gelmesinden ve düşmanların sevinip beni ayıplamasından Sana sığınırım"
+  },
+  "5491": {
+   "hadith": "5491",
+   "version": "v1.71.0",
+   "meaning": "Allah’ım! Yaratılışımı güzel kıldığın gibi ahlakımı da güzelleştir."
+  },
+  "5878": {
+   "hadith": "5878",
+   "version": "v1.71.0",
+   "meaning": "Allah’ım! Acizlikten ve tembellikten, korkaklıktan ve cimrilikten, ihtiyarlıktan ve kabir azabından sana sığınırım. Allah’ım! Nefsime takva ver! Nefsimi temizleyip arındır! Onu en güzel arındıracak olan sensin. Sen o nefsin dostu ve mevlasısın. Allah’ım! Fayda vermeyen ilimden, korkmayan kalpten, doymayan nefisten ve kabul olunmayan duadan sana sığınırım"
+  },
+  "5882": {
+   "hadith": "5882",
+   "version": "v1.71.0",
+   "meaning": "“Elhamdu lillâhillezî et‘amenâ ve sekânâ ve kefânâ ve âvânâ, fe–kem mimmen lâ kâfiye lehû velâ mu’vî\" Bize yedirip içiren, koruyup barındıran Allah’a hamd olsun. Koruyup barındıranı bulunmayan nice kimseler var."
+  },
+  "5883": {
+   "hadith": "5883",
+   "version": "v1.71.0",
+   "meaning": "Rasûlullah -sallallahu aleyhi ve sellem- şöyle dua ederdi: «Allah'ım! Açlıktan sana sığınırım; çünkü o kötü bir arkadaştır. Emanete ihânetten de sana sığınırım; çünkü o ne kötü bir gizli huydur.»"
+  },
+  "5884": {
+   "hadith": "5884",
+   "version": "v1.71.0",
+   "meaning": "Şöyle duâ et: «Allâhummekfinî bi-helâlike an harâmik ve ağninî bi-fadlike ammen sivâk» «Allah’ım! Haramlarından uzaklaştır, helal olana kanaat ettir. Lütfunla beni kimseye muhtaç etme!"
+  },
+  "5914": {
+   "hadith": "5914",
+   "version": "v1.71.0",
+   "meaning": "«Allahumme innî eûzü bike mine’l-aczi ve’l-keseli ve’l-cübni ve’l-heremi ve’l-buhli ve eûzü bike min azâbi’l-kabri ve eûzü bike min fitneti’l-mahyâ ve’l-memâti: Allah'ım! Âcizlikten, tembellikten, korkaklıktan, ihtiyarlayıp ele avuca düşmekten ve cimrilikten sana sığınırım. Kabir azabından sana sığınırım. Hayat ve ölüm fitnesinden sana sığınırım.»"
+  },
+  "6015": {
+   "hadith": "6015",
+   "version": "v1.71.0",
+   "meaning": "''Subbûh, Kuddûs, meleklerin ve Cebrâil'in Rabbi olan (Allah).''"
+  },
+  "6072": {
+   "hadith": "6072",
+   "version": "v1.71.0",
+   "meaning": "«Allah'ım! Ateşin fitnesinden, ateşin azabından, zenginlik ve fakirliğin şerrinden sana sığınırım.»"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.71.0",
+   "meaning": "camiye girerken: «Kovulmuş Şeytan'dan, azim olan Allah'a, O'nun kerîm vechine ve ka­dîm kuvvet ve galebesine sığınırım"
+  },
+  "8311": {
+   "hadith": "8311",
+   "version": "v1.71.0",
+   "meaning": "\"Ey Cebrâi’lin, Mikâil’in ve İsrafil’in Rabbi! Göklerin ve yerin yaratanı, gizli ve aşikarı bilen Allah’ım! Ayrılığa düştükleri şeylerde kulların arasında sen hükmedersin. İhtilafa düşülen şeyde beni, izninle Hakk’a ulaştır. Şüphesiz sen, dilediğini doğru yola iletirsin.\""
+  },
+  "8956": {
+   "hadith": "8956",
+   "version": "v1.71.0",
+   "meaning": "«Allah'ım! Senden bu rüzgarın, onun içinde bulunanın ve onunla gönderilenin hayrını isterim. Bu rüzgarın şerrinden, içinde bulunanın ve onunla gönderilenin şerrinden sana sığınırım.»"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.71.0",
+   "meaning": "Allahumme bike asbahnâ ve bike emseynâ ve bike nahyâ ve bike nemût ve ileyke’n–nuşûr» «Allah'ım! Senin lütfunla sabaha ulaştık, senin lütfunla akşama erdik. Sen isteyince dirilir, sen isteyince ölürüz. Yeniden diriltip huzurunda toplayacak olan da Sensin"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.71.0",
+   "meaning": "Kim müezzini işittiğinde: \"Ben, Allah'tan başka hak ilah olmadığına şahitlik ederim. O, tektir ve ortağı yoktur. Muhammed, O'nun kulu ve Rasûlüdür. Rab olarak Allah'ı, Rasûl olarak Muhammed'i ve din olarak İslâm'ı kabul ettim (razı oldum)\" derse günahları bağışlanır"
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "version": "v1.71.0",
+   "meaning": "Şöyle duâ et: «Allâhummekfinî bi-helâlike an harâmik ve ağninî bi-fadlike ammen sivâk» «Allah’ım! Haramlarından uzaklaştır, helal olana kanaat ettir. Lütfunla beni kimseye muhtaç etme!"
+  },
+  "mq:fasting-3": {
+   "hadith": "10110",
+   "version": "v1.71.0",
+   "meaning": "«Oruçlular yanınızda iftar etsin. Yemeğinizi iyiler yesin ve melekler sizin için dua etsin.»"
+  },
+  "mq:fear-0": {
+   "hadith": "5473",
+   "version": "v1.71.0",
+   "meaning": "«Allah'ım! Senin, onların karşısına çıkıp, bizi savunmanı ister; onların şerlerinden sana sığınırız.»"
+  },
+  "mq:graves-0": {
+   "hadith": "10407",
+   "version": "v1.71.0",
+   "meaning": "De ki: «Es-selâmu aleykum ehle'd-diyâri mine'l-mü'minîne ve'l-müslimîn, ve yerhamullâhu'l-mustekdimîne minnâ ve'l-muste'hırîn ve innâ inşâ allâhu bikum lâhıkûn.» (Selam size ey Müminlerin ve Müslümanların diyarında bulunanlar! Allah bizden önden gidenlere de geriye kalanlara da rahmet buyursun. Bizler de -inşaallah- size elbette yetişeceğiz.)"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.71.0",
+   "meaning": "camiye girerken: «Kovulmuş Şeytan'dan, azim olan Allah'a, O'nun kerîm vechine ve ka­dîm kuvvet ve galebesine sığınırım"
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.71.0",
+   "meaning": "Allah'ım! Sen insanların Rabbisin! Sıkıntıyı giderensin! Şifa ihsan et. Zira Sen eş-Şâfi'sin/şifa vericisin. Senden başka şifa verecek olan hiçbir kimse yoktur. Öyle bir şifa ver ki, hastalıktan eser kalmasın"
+  },
+  "mq:sleep-3": {
+   "hadith": "6167",
+   "version": "v1.71.0",
+   "meaning": "Allah’ım! Kullarını toplayacağın veya diriltip kaldıracağın gün beni azabından koru"
+  },
+  "mq:sleep-6": {
+   "hadith": "5882",
+   "version": "v1.71.0",
+   "meaning": "“Elhamdu lillâhillezî et‘amenâ ve sekânâ ve kefânâ ve âvânâ, fe–kem mimmen lâ kâfiye lehû velâ mu’vî\" Bize yedirip içiren, koruyup barındıran Allah’a hamd olsun. Koruyup barındıranı bulunmayan nice kimseler var."
+  },
+  "mq:travel-8": {
+   "hadith": "3058",
+   "version": "v1.71.0",
+   "say": "«Estevdiullâhe dîyneke ve emâneteke ve havâtîme amelike»",
+   "meaning": "Dinini ve emanetlerini koruması ve amellerini hayırla sonuçlandırması için seni Allah’a emanet ediyorum."
+  },
+  "mq:wind-0": {
+   "hadith": "8956",
+   "version": "v1.71.0",
+   "meaning": "«Allah'ım! Senden bu rüzgarın, onun içinde bulunanın ve onunla gönderilenin hayrını isterim. Bu rüzgarın şerrinden, içinde bulunanın ve onunla gönderilenin şerrinden sana sığınırım.»"
+  }
+ }
+}

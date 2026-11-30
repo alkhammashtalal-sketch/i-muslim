@@ -4,7 +4,8 @@
 # dhikr: where the edition prints the dhikr's reading in its own letters between the Arabic and the translation, that
 # paragraph, verbatim (only the book's numbering, its quotation marks round the whole paragraph and a PDF's broken line
 # ends are left out: layout, not wording). Taken only for a dhikr whose meaning the build matched (one confident block),
-# and only for «أذكار المواقف» (mq:<situation>-<index>), the adhkar the widget and the mawaqif pages show.
+# for every dhikr the build matched: «أذكار المواقف» (mq:<situation>-<index>), the morning and evening boxes (part:id) and
+# the other categories' highlighted words (id) (add-on 0072-add266 §4: every place, not the mawaqif alone).
 #
 # The editions that print a reading (read 30 Nov 2026): en, es, id, tl, sw (Message of The Two Holy Mosques), pt
 # 344717, it 2829400, az 43365. The others print none (fr, ru, tr, ms, am, th, fa, ...) or only by OCR (bn: not taken,
@@ -137,7 +138,7 @@ def build(lang, E, meanings, dump=False):
 
 
 if __name__ == '__main__':
-    E = [e for e in hb.entries() if e['key'].startswith('mq:')]
+    E = hb.entries()
     dump = sys.argv[sys.argv.index('--dump') + 1] if '--dump' in sys.argv else None
     report = {}
     for lang in PRON_LANGS:
@@ -150,9 +151,11 @@ if __name__ == '__main__':
         if dump:
             continue
         out = {
-            '_about': f'Add-on 0072-add264: the reading (pronunciation) Hisn al-Muslim prints for each dhikr of «أذكار المواقف», in this language\'s edition on IslamHouse (the same item, file and version as data/hisn-meanings/{lang}.json), verbatim, for the rows whose meaning matched. Built by scripts/ingest/islamhouse-hisn-pron.py from data/raw/staging-1.3/islamhouse-hisn (outside git).',
+            '_about': f'Add-on 0072-add264: the reading (pronunciation) Hisn al-Muslim prints for each of our adhkar (add-on 0072-add266: every place), in this language\'s edition on IslamHouse (the same item, file and version as data/hisn-meanings/{lang}.json), verbatim, for the rows whose meaning matched. Built by scripts/ingest/islamhouse-hisn-pron.py from data/raw/staging-1.3/islamhouse-hisn (outside git).',
             'lang': lang,
             'source': meanings['source'],
+            # add-on 0072-add266 §2: each line says where it is from (printed in an approved book)
+            'from': 'printed',
             'rows': {k: {'text': v} for k, v in sorted(rows.items())},
         }
         os.makedirs(os.path.join(ROOT, 'data/hisn-pron'), exist_ok=True)

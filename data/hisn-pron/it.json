@@ -1,5 +1,5 @@
 {
- "_about": "Add-on 0072-add264: the reading (pronunciation) Hisn al-Muslim prints for each dhikr of «أذكار المواقف», in this language's edition on IslamHouse (the same item, file and version as data/hisn-meanings/it.json), verbatim, for the rows whose meaning matched. Built by scripts/ingest/islamhouse-hisn-pron.py from data/raw/staging-1.3/islamhouse-hisn (outside git).",
+ "_about": "Add-on 0072-add264: the reading (pronunciation) Hisn al-Muslim prints for each of our adhkar (add-on 0072-add266: every place), in this language's edition on IslamHouse (the same item, file and version as data/hisn-meanings/it.json), verbatim, for the rows whose meaning matched. Built by scripts/ingest/islamhouse-hisn-pron.py from data/raw/staging-1.3/islamhouse-hisn (outside git).",
  "lang": "it",
  "source": {
   "item": 2829400,
@@ -11,7 +11,86 @@
   "version": "2020-05-28",
   "fetched": "2026-11-12"
  },
+ "from": "printed",
  "rows": {
+  "10904": {
+   "text": "Allāhumma bā°id baīnī ūa baīna khatāīāīa kamā bā°adtta baīna al-mashriqi ūa al-maghribi. Allāhumma naqqinī min khatāīāīa kamā īunaqqà al-ththaūbu al-'abīadu mina al-ddanasi, Allāhumma ighsilnī min khatāīāīa, bi-lththalji ūa al-mā'i ūa al-baradi."
+  },
+  "3104": {
+   "text": "Allāhumma bā°id baīnī ūa baīna khatāīāīa kamā bā°adtta baīna al-mashriqi ūa al-maghribi. Allāhumma naqqinī min khatāīāīa kamā īunaqqà al-ththaūbu al-'abīadu mina al-ddanasi, Allāhumma ighsilnī min khatāīāīa, bi-lththalji ūa al-mā'i ūa al-baradi."
+  },
+  "3492": {
+   "text": "Zaūūadaka Allāhu al-ttaqūà, ūa ghafara dhanbaka, ūa īassara laka al-khaīra haīthumā kunta."
+  },
+  "3504": {
+   "text": "Bismi-Allāhi, taūakkaltu °alà-Allāhi, ūa lāhaūla ūa lā quūūata 'illā bi-Llāh."
+  },
+  "3518": {
+   "text": "Allāhumma 'a°innī °alà dhikrika, ūa shukrika, ūa husni °ibādatika."
+  },
+  "3578": {
+   "text": "‘A°ūdhu billāhi mina al-shshaītāni al-rajīmi."
+  },
+  "4828": {
+   "text": "AlhamduliLlāhi hamdan kathīran taīīban mubārakan fīhi, ghaīra [makfiīīn ūa lā] muūadda°in, ūa lā mustaghnan °anhu Rabbanā."
+  },
+  "4949": {
+   "text": "Hasbuna-Allāhu ūa ni°ma al-ūakīlu."
+  },
+  "5431": {
+   "text": "Alhamdu liLlāhi alladhī ‘at°amanī hadhā, ūa razaqanīhi, min ghaīri haūlin minnī ūa lā qūūatin."
+  },
+  "5473": {
+   "text": "Allāhumma ‘innā naj°aluka fī nuhūrihim, ūa na°ūdhu bika min shurūrihim."
+  },
+  "5502": {
+   "text": "Rabbanā ‘atinā fi al-ddunīā hasanatan ūa fī al-ākhirati hasanatan ūa qinā °adhāba al-nnāri."
+  },
+  "5882": {
+   "text": "Alhamdu liLlāhi alladhī ‘at°amanā ūa saqānā, ūa kafānā, ūa ‘āūānā, fakam mmimman llā kāfiīa lahu ūa lā mu’ūīa."
+  },
+  "5884": {
+   "text": "Allāhumma-ikfinī bihalālika °an harāmika, ūa ‘aghninī bifadlika °amman siūāka."
+  },
+  "5932": {
+   "text": "'Aᵒūdhu bikalimāti Allāhi al-ttāmmāti min sharri mā khalaqa."
+  },
+  "6203": {
+   "text": "Lā ‘ilāha ‘illa-Allāhu ūahdahu lā sharīka lahu, lahu al-mulku ūa lahu al-hamdu ūa huūa °alà kulli shai’in qadīrun.Lāhaūla ūa lā qu-ūūata 'illā bi-Allāhi, lā ‘ilāha ‘illa-Allāhu, ūa lā na°budu īllā ‘iīīāhu, lahu al-nni°matu ūa lahu al-fadlu ūa lahu al-ththanā’u al-hasanu, lā ‘ilāha ‘illa-Allāhu mukhlisīna lahu al-ddīna ūa laū kariha al-kāfiruna."
+  },
+  "65461": {
+   "text": "Allāhumma 'innīzalamtu nafsīzulman kathīran, ūa lāīaghfiru al-dhdhunūba 'illā 'anta, fa-ighfir lī maghfiratan min °indika ūa-irhamnī, 'innaka 'anta al-ghafūru al-rahīmu."
+  },
+  "65511": {
+   "text": "Dhahaba al-zama’u ūa ibtallati al-°urūqu, ūa thabata al’ajru ‘in shā’a Allāhu."
+  },
+  "65527": {
+   "text": "Allāhumma saīīban nāfi°an."
+  },
+  "65873": {
+   "text": "Allāhumma isqinā ghaīthan mughīthan marī’an marī°an, nāfi°an ghaīra dārrin, °ājilan ghaīra āāgilin."
+  },
+  "8956": {
+   "text": "Allāhumma ‘innī ‘as‘aluka khaīrahā, ūa khaīra mā fīhā, ūa khaīra mā ‘ursilat bihi, ūa ‘a°ūdhu bika min sharrihā, ūa sharri mā fīhā, ūa sharri mā ‘ursilat bihi."
+  },
+  "evening:6093": {
+   "text": "BismiLlāhi alladhī lā īadurru ma°a ‘i-smihī shai‘un fi al-‘ardi ūa lā fi al-ssamā‘i ūa huūa al-ssamī°u al-°alīmu [ripetere per tre volte].."
+  },
+  "evening:66086": {
+   "text": "'Aᵒūdhu bikalimāti Allāhi al-ttāmmāti min sharri mā khalaqa."
+  },
+  "morning:3008": {
+   "text": "‘Asbahnā ūa ‘asbaha al-mulku liLlāh ūa al-hamdu liLlāhi, lā ‘ilāha ‘illa Allāhu ūahdahu lā sharīka lahu, lahu al-mulku ūa lahu al-hamdu ūa hua °alà kulli shai’in qadīrun. Rabbi ‘as’aluka khaīra mā fī hadha al-īaūmi ūa khaīra mā ba°dahu ūa ‘a°ūdhu bika min sharri mā fī hadhihi al-laīlati ūa sharri mā ba°dahā, Rabbi ‘a°udhu bika mina al-kasali ūa sū’i al-kibari, Rabbi ‘a°ūdhu bika min °adhābin fi al-nnāri ūa °adhabin fi al-qabr."
+  },
+  "morning:5490": {
+   "text": "Allāhumma bika ‘asbahnā, ūa bika ‘amsaīnā, ūa bika nahīā, ūa bika namūt ūa ‘ikaīka al-nnushūr."
+  },
+  "morning:5508": {
+   "text": "Subhāna Allāhi ūa bihamdihi °adada khalqihi ūa ridà nafsihi ūa zinata °arshihi ūa midāda kalimātihi."
+  },
+  "morning:6093": {
+   "text": "BismiLlāhi alladhī lā īadurru ma°a ‘i-smihī shai‘un fi al-‘ardi ūa lā fi al-ssamā‘i ūa huūa al-ssamī°u al-°alīmu [ripetere per tre volte].."
+  },
   "mq:adhan-1": {
    "text": "Allāhumma Rabba hādhihi-aldda°uati-alttāmmati ūa-alssalāti al-qā'imati āāti Muhammadan-al-ūasīlata ūa-alfadīlata, ūa-b°ath-hu maqāman mahmūdani-alladhī ūa°adttahu ['innaka lā tukhlifu-almī°āda]."
   },

@@ -1,0 +1,21 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+ "lang": "uz",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/uz/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.20.0",
+   "meaning": "Аллоҳим! Мен сендан қабр азобидан, дўзах азобидан, тириклик ва ўлим фитнасидан ва Масийҳ Дажжолнинг фитнасидан паноҳ сўрайман"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.20.0",
+   "meaning": "Ким муаззиннинг азонини эшитганда: « Ашҳаду аллаа илааҳа иллаллоҳу, ваҳдаҳу лаа шарийка лаҳу ва анна Муҳаммадан ъабдуҳу ва росуулуҳу. Розийту биллаҳи Роббан ва би-Муҳаммадин росуулан ва бил-ислаами дийнан» деб айтса гуноҳлари кечирилади». Маъноси: Шериги бўлмаган Аллоҳдан ўзга илоҳ йўқ ва Муҳаммад соллаллоҳу алайҳи ва саллам У Зотнинг бандаси ва пайғамбари, Аллоҳни Рабб, Муҳаммад соллаллоҳу алайҳи ва салламни пайғамбар, Исломни дин деб рози бўлдим"
+  }
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+ "lang": "tl",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/tl/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "11300": {
+   "hadith": "11300",
+   "version": "v1.51.0",
+   "meaning": "O Allah! Gawin Mong sa puso ko ay may liwanag at sa paningin ko ay may liwanag,at sa pandinig ko ay may liwanag,at sa bandang kanan ko ay may liwanag,at sa bandang kaliwa ko ay may liwanag,at sa itaas ko ay may liwanag,at sa ilalim ko ay may liwanag,at sa harapan ko ay may liwanag,at sa likod ko ay may liwanag,At gawin Mo sa akin ang liwanag"
+  },
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.51.0",
+   "meaning": "Allāhumma, laka aslamtu, wa-bika āmantu, wa-`alayka tawakkaltu, wa-ilayka anabtu, wa-bika khāṣamtu. Allāhumma, innī a`ūdhu bi-`izzatika, lā ilāha illā anta, an tuḍillanī. Anta -lḥayyu -lladhī lā yamūtu wa-ljinnu wa-l'insu yamūtūn.\" (O Allāh, sa Iyo ako nagpasakop, sa Iyo ako sumampalataya, sa Iyo ako nanalig, sa Iyo ako nagsisising nagbalik, at dahil sa Iyo ako nakipagtalo. O Allāh, tunay na ako ay nagpapakupkop sa kapangyarihan Mo – walang Diyos kundi Ikaw – na magpaligaw Ka sa akin. Ikaw ang Buhay na hindi namamatay samantalang ang jinn at ang tao ay namamatay.)\"}"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.51.0",
+   "meaning": "Allāhumma innī a`ūdhu bika min `adhābi -lqabri wa-min `adhābi -nnāri wa-min fitnati -lmaḥyā wa-lmamāti wa-min fitnati -lmasīḥi -ddajjāl"
+  },
+  "3167": {
+   "hadith": "3167",
+   "version": "v1.51.0",
+   "meaning": "Dalasan ninyo ang pagsabi ng Yā dha -ljalāli wa –l’ikrām (O Karapat-dapat sa pagpipitagan at pagpaparangal)."
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.51.0",
+   "meaning": "Allāhumma, innī a`ūdhu bi-riḍāka min sakhaṭika, wa-bimu`āfātika min `uqūbatika, wa-a`ūdhu bika minka; lā uhṣī thanā’an `alayka, anta kamā athnayta `alā nafsika. (O Allāh, tunay na ako ay nagpapakupkop sa pagkalugod Mo laban sa pagkayamot Mo at sa pagpapaumanhin Mo laban sa pagpaparusa Mo at nagpapakupkop sa Iyo laban sa Iyo. Hindi ako nakabibilang ng pagbubunyi sa Iyo. Ikaw ay kung paanong nagbunyi Ka sa sarili Mo.)\"}"
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.51.0",
+   "meaning": "Allāhumma, innī as'aluka -lhudā wat'tuqa wa-l`fāfa wa-lghinā. (O Allāh, tunay na ako ay humihiling sa Iyo ng patnubay, pangingilag magkasala, kalinisang-puri, at kawalang-pangangailangan.)\"}"
+  },
+  "3598": {
+   "hadith": "3598",
+   "version": "v1.51.0",
+   "meaning": "O Allah sa Iyo ako ay sumuko at sa Iyo ako ay naniwala at sa Iyo ako ay umaasa at sa Iyo ako ay lumingon [upang magsisi] at upang makipagtalo,O Allah! Ako ay nagpapakupkop sa Kadakilaan Mo,Wala nang Ibang Diyos na dapat sambahin maliban sa Iyo,Sa pagligaw Mo sa akin,Ikaw ang [walang hanggang] Buhay,na Hindi Namamatay; At ang mga Engkanto at mga Tao ay namamatay."
+  },
+  "5024": {
+   "hadith": "5024",
+   "version": "v1.51.0",
+   "meaning": "O Allah, Ikaw ang bisig ko, ang tagatulong ko; dahil sa Iyo, kikilos ako, lulusob ako, at makikipaglaban ako."
+  },
+  "5329": {
+   "hadith": "5329",
+   "version": "v1.51.0",
+   "meaning": "Allāhumma innī a`ūdhu bika min munkarāti -l'akhlāqi wa-l'a`māli wa-l'ahwā'. (O Allāh, tunay na ako ay nagpapakupkop sa Iyo laban sa mga nakasasama sa mga kaasalan, mga gawain, at mga pithaya.)\"}"
+  },
+  "5473": {
+   "hadith": "5473",
+   "version": "v1.51.0",
+   "say": "Allāhumma innā naj`aluka fī nuḥūrihim wa na`ūdhu bika min shurūrihim",
+   "meaning": "O Allah, tunay na kami ay naglalagay sa Iyo sa mga leeg nila at nagpapakupkop sa Iyo laban sa mga kasamaan nila"
+  },
+  "5477": {
+   "hadith": "5477",
+   "version": "v1.51.0",
+   "meaning": "Ang mga matitirang matuwid ay Lā ilāha illa –llāh (Walang Diyos kundi si Allah), Subḥāna –llāh (Napakamaluwalhati ni Allah), Al-ḥamdu lillāh (Ang papuri ay ukol kay Allah), at Lā ḥawla wa lā qūwata illā bi-llāh (Walang kapangyarihan at walang lakas kundi sa pamamagitan ni Allah)"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.51.0",
+   "meaning": "Rabbi -ghfir lī khaṭī’atī wa-jahlī wa-isrāfī fī amrī kullihi wa-mā anta a`lamu bihi minnī. Allāhumma -ghfir lī khaṭāyāya wa-`amdī wa-jahlī wa-hazlī wa-kullu dhālika `indī. Allāhumma -ghfir lī mā qaddamtu wa-mā akhkhartu, wa-mā asrartu wa-mā a`lantu. Anta -lmuqaddimu wa-anta -lmu’akhkhiru, wa-anta `alā kulli shay’in qadīr. (O Allāh, magpatawad Ka sa akin sa pagkakamali ko, pagkamangmang ko, pagpapakalabis ko sa nauukol sa akin sa kabuuan nito, at anumang Ikaw ay higit na nakaaalam niyon kaysa sa akin. O Allāh, magpatawad Ka sa akin sa mga pagkakamali ko, pananadya ko, pagkamangmang ko, at pagbibiro ko. Ang lahat ng iyon ay sa ganang akin. O Allāh, magpatawad Ka sa akin sa anumang ipinauna ko at anumang ipinahuli ko, at anumang inilihim ko at anumang inihayag ko. Ikaw ay ang Tagapagpauna at Ikaw ay ang Tagapagpahuli. Ikaw sa bawat bagay ay May-kakayahan.)\"}"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.51.0",
+   "meaning": "Allāhumma innī a`ūdhu bika min zawāli ni`matika, wa-taḥawwuli `āfiyatika, wa-fujā’ati niqmatika, wa-jamī`i sakhaṭik. (O Allāh, tunay na ako ay nagpapakupkop sa Iyo laban sa paglaho ng biyaya Mo, pagbabagong-anyo ng kagalingang dulot Mo, pambibigla ng higanti Mo, at lahat ng inis Mo.)\"}"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.51.0",
+   "meaning": "Allāhumma innī a`ūdhu bika min ghalabati -ddayni wa-ghalabati -l`adūwi wa-shamātati -l’a`dā’. (O Allāh, tunay na ako ay nagpapakupkop sa Iyo laban sa pananaig ng utang, pananaig ng kaaway, at pagkagalak ng mga kaaway.)\"}"
+  },
+  "5491": {
+   "hadith": "5491",
+   "version": "v1.51.0",
+   "meaning": "O Allāh, kung paano Mong pinaganda ang pagkalikha sa akin, pagandahin mo ang kaasalan ko."
+  },
+  "5878": {
+   "hadith": "5878",
+   "version": "v1.51.0",
+   "meaning": "Allāhumma innī a`ūdhu bika mina -l`ajzi, wa-lkasali, wa-ljubni, wa-lbukhli, wa-lharami, wa `adhābi -lqabr. Allāhumma, ātī nafsī taqwāhā, wa-zakkihā anta khayru man zakkāḥā, anta walīyuhā wa-mawlāhā. Allāhumma, innī a`ūdhu bika min `ilmin lā yanfa`, wa-min qalbin lā yakhsha`, wa-min nafsin lā tashba`, wa-min da`watin lā yustajābu lahā. (O Allāh, tunay na ako ay nagpapakupkop sa Iyo laban sa kawalang-kakayahan, katamaran, karuwagan, karamutan, pag-uulyanin, at pagdurusa sa libingan. O Allāh, magbigay Ka sa sarili ko ng pangingilag magkasala nito at magpabusilak Ka nito: Ikaw ay pinakamabuti sa sinumang nagpabusilak dito; Ikaw ay ang Katangkilik nito at ang Mapagtangkilik dito. O Allāh, tunay na ako ay nagpapakupkop sa Iyo laban sa kaalamang hindi nagpapakinabang, laban sa pusong hindi nagtataimtim, laban sa sariling hindi nabubusog, at laban sa panalanging hindi tinutugon.)\"}"
+  },
+  "5882": {
+   "hadith": "5882",
+   "version": "v1.51.0",
+   "say": "Alḥamdu lillāhi -lladhī aṭ`amanā wa saqānā wa kafānā wa āwānā, fakam mimman lā kāfiya lahu wa lā mu'wiya.",
+   "meaning": "Ang papuri ay ukol kay Allāh na nagpakain sa atin, nagpainom sa atin, nagbigay ng kasapatan sa atin, at nagpatira sa atin sapagkat kay rami ng [taong] walang nagbibigay ng kasapatan sa kanya at walang nagpapatuloy."
+  },
+  "5883": {
+   "hadith": "5883",
+   "version": "v1.51.0",
+   "say": "Allāhumma innī a`ūdhu bika mina -ljū`i fainnahu bi’sa -ḍḍajī`u wa a`ūdhu bika mina -lkhiyanati fainnahu bi’sati -lbiṭānah",
+   "meaning": "O Allāh, tunay na ako ay nagpapakupkop sa Iyo laban sa gutom sapagkat tunay na ito ay kay saklap na kasiping at nagpapakupkop sa Iyo laban sa kataksilan sapagkat tunay na ito ay kay saklap na kapalagayang-loob"
+  },
+  "5884": {
+   "hadith": "5884",
+   "version": "v1.51.0",
+   "meaning": "{Sabihin mo: \"Allāhumma -­kfinī bi-ḥalālika `an ḥarāmika, wa-aghninī bi-faḍlika `amman siwāk. (O Allāh, magbigay-kasapatan Ka sa akin sa pamamagitan ng ipinahintulot Mo sa halip ng ipinagbawal Mo at magpayaman Ka sa akin sa pamamagitan ng kabutihang-loob Mo sa halip ng sinumang iba pa sa Iyo.)\"}"
+  },
+  "5914": {
+   "hadith": "5914",
+   "version": "v1.51.0",
+   "say": "Allāhumma innī a`ūdhu bika mina -l`ajzi wa -lkasli wa -ljubni, wa -lharami, wa -lbukhl; wa a`ūdhu bika min `adhābi -lqabri; wa a`ūdhu bika min fitnati -lmaḥyā wa -lmamāti.",
+   "meaning": "O Allāh, tunay na ako ay nagpapakupkop sa Iyo laban sa kawalang-kakayahan, katamaran, karuwagan, pag-uulyanin, at karamutan; nagpapakupkop sa Iyo laban sa pagdurusa sa libingan at laban sa pagdurusa sa Impiyerno; at nagpapakupkop sa Iyon laban sa tukso ng buhay at kamatayan."
+  },
+  "6015": {
+   "hadith": "6015",
+   "version": "v1.51.0",
+   "meaning": "Napaka-maluwalhati Niya,Napaka-Banal Niya,Panginoon ng mga Anghel at ni Anghel Jibreel"
+  },
+  "6072": {
+   "hadith": "6072",
+   "version": "v1.51.0",
+   "say": "Allāhumma innī a`ūdhu bika min fitnati -nnāri wa `adhābi -nnāri wa min sharri -lghinā wa -lfaqr.",
+   "meaning": "O Allāh, tunay na ako ay nagpapakupkop sa Iyo laban sa tukso ng Impiyerno, sa pagdurusa sa Impiyerno, at sa kasamaan ng yaman at karalitaan."
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.51.0",
+   "meaning": "noon, kapag pumasok sa masjid, ay nagsasabi ng: \"A`ūdhu bi-llāhi –l`ađīm, wa-bi-wajhihi –lkarīm, wa-sulṭānihi –lqadīm, mina –shshayṭāni –rrajīm. (Nagpapakupkop ako kay Allāh, ang Sukdulan, sa mukha Niyang marangal, at sa kapamahalaan Niyang datihan, laban sa demonyong isinumpa.)"
+  },
+  "8311": {
+   "hadith": "8311",
+   "version": "v1.51.0",
+   "meaning": "Allāhumma rabba jibra'īla wa mīkā'īla wa isrāfīl, fāṭira -ssamāwāti wa -l'arḍ, `ālima -lghaybi wa -shshahādah, anta taḥkumu bayna `ibādika fīmā kānū fīhi yakhtalifūn, ihdinī lima -khtulifa fīhi mina -lḥaqqi bi'idhnika innaka tahdī man tashā'u ilā ṣirāṭim mustaqīm. (O Allāh, Panginoon nina Jibrā'īl, Mīkā'īl at Isrāfīl, Tagapaglalang ng mga langit at lupa, Nakaaalam sa Nakalingid at Nasasaksihan, Ikaw ay hahatol sa mga lingkod Mo hinggil sa anumang pinagtatalunan nila noon. Patnubayan Mo ako sa pinagtatalunan na katotohanan, ayon sa kapahintulutan Mo; tunay na Ikaw ay nagpapatnubay sa sinumang loloobin mo tungo sa isang matuwid na landasin.)"
+  },
+  "8956": {
+   "hadith": "8956",
+   "version": "v1.51.0",
+   "say": "Allāhumma innī as’aluka khayrahā, wa khayra mā fīhā, wa khayra mā ursilat bihi, wa a`ūdhu bika min sharrihā, wa sharri mā fīhā, wa sharri mā ursilat bih",
+   "meaning": "O Allah, tunay na ako ay humihingi sa Iyo ng kabutihan nito, ng kabutihan ng nasa loob nito, at ng kabutihan ng bagay na ipinadala kalakip nito; at nagpapakupkop sa Iyo laban sa kasamaan nito, sa kasamaan ng nasa loob nito, at sa kasamaan ng bagay na ipinadala kalakip nito"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.51.0",
+   "say": "Allāhumma bika aṣbaḥnā, wa-bika amsaynā, wa-bika naḥyā, wa-bika namūt, wa-ilayka -nnushūr"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.51.0",
+   "meaning": "Ang sinumang nagsabi, kapag naririnig niya ang mu'adhdhin, ng: Ashhadu an lā ilāha illa -llāhu waḥdahu lā sharīka lah, wa-anna muḥammadan `abduhu wa-rasūluh. Raḍītu bi-llāhi rabban, wa-bi-muḥammadir rasūlan, wa-bi-l'islāmi dīnā. (Sumasaksi ako na walang Diyos kundi si Allāh — tanging Siya: walang katambal sa Kanya; at na si Muḥammad ay Lingkod Niya at Sugo Niya. Nalugod ako kay Allāh bilang Panginoon, kay Muḥammad bilang Sugo, at sa Islām bilang Relihiyon.), patatawarin para sa kanya ang pagkakasala niya.\"}"
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "version": "v1.51.0",
+   "meaning": "{Sabihin mo: \"Allāhumma -­kfinī bi-ḥalālika `an ḥarāmika, wa-aghninī bi-faḍlika `amman siwāk. (O Allāh, magbigay-kasapatan Ka sa akin sa pamamagitan ng ipinahintulot Mo sa halip ng ipinagbawal Mo at magpayaman Ka sa akin sa pamamagitan ng kabutihang-loob Mo sa halip ng sinumang iba pa sa Iyo.)\"}"
+  },
+  "mq:fasting-3": {
+   "hadith": "10110",
+   "version": "v1.51.0",
+   "meaning": "Afṭara `indakumu ­ṣṣā'imūna wa akala ta`āmakumu ­l'abrāra wa ṣallat `alaykumu ­lmalā'ikah. (Nagsagawa ng ifṭār sa piling ninyo ang mga nag-aayuno, kumain ng pagkain ninyo ang mga nagpapakabuti, at dumalangin para sa inyo ang mga anghel.)"
+  },
+  "mq:fear-0": {
+   "hadith": "5473",
+   "version": "v1.51.0",
+   "say": "Allāhumma innā naj`aluka fī nuḥūrihim wa na`ūdhu bika min shurūrihim",
+   "meaning": "O Allah, tunay na kami ay naglalagay sa Iyo sa mga leeg nila at nagpapakupkop sa Iyo laban sa mga kasamaan nila"
+  },
+  "mq:graves-0": {
+   "hadith": "10407",
+   "version": "v1.51.0",
+   "meaning": "Sabihin mong;Sumainyo nawa ang kapayapaan sa mga naninirahan ng libingan na ito,mula sa mga naniniwalang Mu'min at Muslim at,Pagpalain nawa ni Allah ang mga nauna sa atin at ang pinaka-huli sa atin at katotohanan Kami sa kapahintulutan ni Allah ay susunod sa inyo))"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.51.0",
+   "meaning": "noon, kapag pumasok sa masjid, ay nagsasabi ng: \"A`ūdhu bi-llāhi –l`ađīm, wa-bi-wajhihi –lkarīm, wa-sulṭānihi –lqadīm, mina –shshayṭāni –rrajīm. (Nagpapakupkop ako kay Allāh, ang Sukdulan, sa mukha Niyang marangal, at sa kapamahalaan Niyang datihan, laban sa demonyong isinumpa.)"
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.51.0",
+   "meaning": "Adhhib -lba'sa, rabba -nnāsi, wa-shfi anta -shshāfī, lā shifā'a illā shifā'uka, shifā'an lā yughādiru saqamā. (Mag-alis Ka ng dinaramdam, Panginoon ng mga tao, at magpagaling Ka: Ikaw ang Tagapagpagaling, na walang pagpapagaling kundi ang pagpapagaling Mo, sa isang pagpapagaling na hindi nag-iiwan ng isang karamdaman.)\"}"
+  },
+  "mq:sleep-3": {
+   "hadith": "6167",
+   "version": "v1.51.0",
+   "meaning": "Allāhumma qinī `adhābaka yawma tajma`u aw tab`athu `ibādak. (O Allāh, magsanggalang Ka sa akin laban sa pagdurusang dulot Mo sa araw na magtitipon Ka o magbubuhay Ka ng mga lingkod Mo.)\"}"
+  },
+  "mq:sleep-6": {
+   "hadith": "5882",
+   "version": "v1.51.0",
+   "say": "Alḥamdu lillāhi -lladhī aṭ`amanā wa saqānā wa kafānā wa āwānā, fakam mimman lā kāfiya lahu wa lā mu'wiya.",
+   "meaning": "Ang papuri ay ukol kay Allāh na nagpakain sa atin, nagpainom sa atin, nagbigay ng kasapatan sa atin, at nagpatira sa atin sapagkat kay rami ng [taong] walang nagbibigay ng kasapatan sa kanya at walang nagpapatuloy."
+  },
+  "mq:travel-8": {
+   "hadith": "3058",
+   "version": "v1.51.0",
+   "meaning": "Ipinagtatagubilin ko kay Allah ( sa pangangalaga niya) ang Relihiyon mo,at ang Katapatan mo,at mga Huling Gawain mo))"
+  },
+  "mq:wind-0": {
+   "hadith": "8956",
+   "version": "v1.51.0",
+   "say": "Allāhumma innī as’aluka khayrahā, wa khayra mā fīhā, wa khayra mā ursilat bihi, wa a`ūdhu bika min sharrihā, wa sharri mā fīhā, wa sharri mā ursilat bih",
+   "meaning": "O Allah, tunay na ako ay humihingi sa Iyo ng kabutihan nito, ng kabutihan ng nasa loob nito, at ng kabutihan ng bagay na ipinadala kalakip nito; at nagpapakupkop sa Iyo laban sa kasamaan nito, sa kasamaan ng nasa loob nito, at sa kasamaan ng bagay na ipinadala kalakip nito"
+  }
+ }
+}

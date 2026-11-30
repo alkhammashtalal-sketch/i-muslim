@@ -1,0 +1,199 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+ "lang": "en",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/en/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "11300": {
+   "hadith": "11300",
+   "version": "v1.25.0",
+   "meaning": "O Allah, place light in my heart, light in my sight, light in my hearing, light on my right, light on my left, light above me, light below me, light in front of me, light behind me, make light for me"
+  },
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.25.0",
+   "meaning": "Allāhumma laka aslamt, wa bika āmant, wa ‘alayka tawakkalt, wa ’ilayka anabt, wa bika khāsamt. Allāhumma inni a‘ūdhu bi‘izzatika, la ilāha illa ant, an tudillani. Anta al-hayyu alladhi la yamūt, wal-jinnu wal-insu yamūtūn. (O Allah, I surrender to You, I believe in You, I rely upon You, to You I repent, and with Your help I dispute. I seek refuge in Your Might. There is no god but You, that You do not lead me astray. You are the Ever-Living Who never dies, but the Jinn and humans die)"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.25.0",
+   "meaning": "Allāuhumma inni a‘ūdhu bika min ‘adhāb al-qabr, wa min ‘adhāb an-nār, wa min fitnat al-mahya wa al-mamāt, wa min fitnat al-masīh ad-dajjāl"
+  },
+  "3167": {
+   "hadith": "3167",
+   "version": "v1.25.0",
+   "meaning": "Recite frequently: Yādha al-jalāl wa al-ikrām (O Possessor of Majesty and Bounty)"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.25.0",
+   "meaning": "O Allah, I seek refuge with Your pleasure from Your wrath, and with Your pardon from Your punishment, and I seek refuge with You from You. I cannot enumerate praise of you; You are as You have praised Yourself"
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.25.0",
+   "say": "Allāhumma inni as’aluka al-huda wa at-tuqa wa al-‘afāf wa al-ghina",
+   "meaning": "O Allah, I ask You for guidance, piety, chastity, and self-sufficiency"
+  },
+  "3598": {
+   "hadith": "3598",
+   "version": "v1.25.0",
+   "meaning": "O Allah, to You I have submitted, and in You I have believed, in You I have put my trust, to You I have turned in repentance, and for You I have argued. O Allah, I seek refuge with Your power, there is no god but You, that You lead me astray. You are the Ever Living, the One who never dies, whereas the human beings and jinn will all die"
+  },
+  "5024": {
+   "hadith": "5024",
+   "version": "v1.25.0",
+   "meaning": "O Allah, You are my Supporter and my Helper. With Your help I get strength, and with Your help I pounce upon the enemy and defeat it, and with Your help I fight"
+  },
+  "5329": {
+   "hadith": "5329",
+   "version": "v1.25.0",
+   "say": "Allāhumma inni a‘ūdhu bika min munkarāti al-akhlāqi wal-a‘māli wal-ahwā’",
+   "meaning": "O Allah, I seek refuge with You from evil morals, deeds, and desires"
+  },
+  "5473": {
+   "hadith": "5473",
+   "version": "v1.25.0",
+   "meaning": "O Allah, we ask You to ward them off (from their throats), and we seek Your protection against their evil"
+  },
+  "5477": {
+   "hadith": "5477",
+   "version": "v1.25.0",
+   "meaning": "The lasting good deeds are the statements: There is no god but Allah, glory be to Allah, Allah is the greatest, praise be to Allah, there is no power or might except with Allah"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.25.0",
+   "meaning": "O Lord, forgive me my sin, my ignorance, my excess in all of my affairs, and whatever You are better aware of than me. O Allah, forgive me my sins, my deliberate sins, my ignorant sins, my humorous sins, and all of this I have committed. O Allah, forgive what I have done and what I have left undone, what I have committed secretly and what I have committed openly; You are the Advancer and You are the Delayer, and You have absolute power over everything"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.25.0",
+   "meaning": "O Allah, I seek refuge with You from the removal of Your favor, the change of Your well-being, the suddenness of Your calamity, and all of Your wrath"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.25.0",
+   "meaning": "O Allah, I seek refuge with You from the dominance of debt, the dominance of the enemy, and the gloat of the enemies"
+  },
+  "5491": {
+   "hadith": "5491",
+   "version": "v1.25.0",
+   "meaning": "O Allah, just as You made my external form beautiful, make my character beautiful as well"
+  },
+  "5878": {
+   "hadith": "5878",
+   "version": "v1.25.0",
+   "say": "Allāhumma inni a‘ūdhu bika min al-‘ajzi wal-kasal, wal-jubni wal-bukhl, wal-harami wa ‘adhāb al-qabr. Allāhumma āti nafsi taqwāha, wa zakkiha anta khayru man zakkāha, anta waliyyuha wa mawlāha. Allāhumma inni a‘ūdhu bika min ‘ilmin la yanfa‘, wa min qalbin la yakhsha‘, wa min nafsin la tashba‘, wa min da‘watin la yustajābu laha\"",
+   "meaning": "O Allah, I seek refuge with You from inability, indolence, cowardice, miserliness, decrepitude, and torment of the grave. O Allah, grant me the sense of piety and purify my soul as You are the Best to purify it. You are its Protector and its Guardian. O Allah, I seek refuge with You from knowledge that is not beneficial, from a heart that does not fear, from a soul that is not satisfied, and from a supplication that is not answered"
+  },
+  "5882": {
+   "hadith": "5882",
+   "version": "v1.25.0",
+   "meaning": "Praise be to Allah Who gave us food and drink, provided for us sufficiently, and gave us shelter, for how many there are who have no one to provide for them or to give them shelter"
+  },
+  "5883": {
+   "hadith": "5883",
+   "version": "v1.25.0",
+   "meaning": "O Allah, I seek refuge in You from hunger, for it is an evil bed-fellow, and I seek refuge in You from treachery, for it is an evil hidden trait"
+  },
+  "5884": {
+   "hadith": "5884",
+   "version": "v1.25.0",
+   "meaning": "Say: Allāhumma ikfini bihalālika ‘an harāmik waghnini bifadlika ‘amman siwāk (O Allah, suffice me with what You have made lawful against what You have made unlawful, and make me with Your bounty in no need of anyone besides You)"
+  },
+  "5914": {
+   "hadith": "5914",
+   "version": "v1.25.0",
+   "meaning": "O Allah, I seek refuge with You from incapacity, laziness, cowardice, senility, and miserliness. And I seek refuge with You from the torment of the grave. And I seek refuge with You from the trials of life and death"
+  },
+  "6015": {
+   "hadith": "6015",
+   "version": "v1.25.0",
+   "meaning": "You are the Most Glorious, the Most Holy, and the Lord of the angels and of the Spirit"
+  },
+  "6072": {
+   "hadith": "6072",
+   "version": "v1.25.0",
+   "meaning": "O Allah, verily I seek refuge in You from the trial of the Fire, the torment of the Fire, and from the evil of affluence and poverty"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.25.0",
+   "meaning": "When the Prophet (may Allah's peace and blessings be upon him) entered the mosque, he would say: \"a‘ūdhu billāhi al-‘azhīm wa biwajhihi al-karīm wa sultānihi al-qadīm min ash-shaytān ar-rajīm\" (I seek refuge in Allah, the Majestic, and in His noble Countenance, and in His eternal dominion, from the accursed devil)"
+  },
+  "8311": {
+   "hadith": "8311",
+   "version": "v1.25.0",
+   "meaning": "O Allah, Lord of Jibrīl, Mikha'īl, and Israfil, Originator of the heavens and the earth, Knower of the unseen and the seen, You judge between Your slaves concerning that in which they used to differ. Guide me, by Your permission, to the truth about which people differ. Verily, You guide whom You will to the straight path"
+  },
+  "8956": {
+   "hadith": "8956",
+   "version": "v1.25.0",
+   "meaning": "O Allah, I ask You for its good and the good of what is in it and the good of the purpose for which it was sent; and I seek Your refuge from its evil and the evil of what is in it and the evil of the purpose for which it was sent"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.25.0",
+   "meaning": "O Allah, by You we have reached the morning, and by You we have reached the evening; by You we live, and by You we die, and to You is the Resurrection"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.25.0",
+   "meaning": "Whoever says upon hearing the muezzin: 'Ash-hadu alla ilāha illallāh wahdahu la sharīka lah wa anna Muhammadan ‘abduhu wa rasūluh, radītu billāhi rabban, wa bi Muhammadin rasūlan wa bil Islāmi dīna (I bear witness that there is no god but Allah alone without any partner and that Muhammad is His slave and messenger. I am pleased with Allah as a Lord, with Muhammad as a messenger, and with Islam as a religion), his sins will be forgiven)"
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "version": "v1.25.0",
+   "meaning": "Say: Allāhumma ikfini bihalālika ‘an harāmik waghnini bifadlika ‘amman siwāk (O Allah, suffice me with what You have made lawful against what You have made unlawful, and make me with Your bounty in no need of anyone besides You)"
+  },
+  "mq:fasting-3": {
+   "hadith": "10110",
+   "version": "v1.25.0",
+   "meaning": "May the fasting people break their fast in your house, and may the righteous eat your food, and may the angels ask forgiveness and mercy for you"
+  },
+  "mq:fear-0": {
+   "hadith": "5473",
+   "version": "v1.25.0",
+   "meaning": "O Allah, we ask You to ward them off (from their throats), and we seek Your protection against their evil"
+  },
+  "mq:graves-0": {
+   "hadith": "10407",
+   "version": "v1.25.0",
+   "meaning": "Say: Peace be upon the inhabitants of this place among the believers and Muslims. May Allah have mercy upon those who have gone on ahead of us and those who come later on, and we will join you, if Allah wills"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.25.0",
+   "meaning": "When the Prophet (may Allah's peace and blessings be upon him) entered the mosque, he would say: \"a‘ūdhu billāhi al-‘azhīm wa biwajhihi al-karīm wa sultānihi al-qadīm min ash-shaytān ar-rajīm\" (I seek refuge in Allah, the Majestic, and in His noble Countenance, and in His eternal dominion, from the accursed devil)"
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.25.0",
+   "meaning": "Adh-hib al-ba’sa rabb an-nās washfi anta ash-shāfi la shifā’ illa shifā’uk shifā’an la yughādiru saqama (Remove the harm, Lord of the people, and heal, for You are the Healer. There is no healing except Your healing, a healing that leaves behind no illness)"
+  },
+  "mq:sleep-3": {
+   "hadith": "6167",
+   "version": "v1.25.0",
+   "meaning": "Allāhumma qini ‘adhābaka yawma tajma‘u or tab‘athu ‘ibādak (O Allah, protect me from Your punishment on the Day You gather or resurrect Your servants)"
+  },
+  "mq:sleep-6": {
+   "hadith": "5882",
+   "version": "v1.25.0",
+   "meaning": "Praise be to Allah Who gave us food and drink, provided for us sufficiently, and gave us shelter, for how many there are who have no one to provide for them or to give them shelter"
+  },
+  "mq:travel-8": {
+   "hadith": "3058",
+   "version": "v1.25.0",
+   "meaning": "I entrust Allah with your religion, your trusts, and your last deeds"
+  },
+  "mq:wind-0": {
+   "hadith": "8956",
+   "version": "v1.25.0",
+   "meaning": "O Allah, I ask You for its good and the good of what is in it and the good of the purpose for which it was sent; and I seek Your refuge from its evil and the evil of what is in it and the evil of the purpose for which it was sent"
+  }
+ }
+}
