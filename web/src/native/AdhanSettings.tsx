@@ -1,12 +1,12 @@
 // «لكل صلاة صوتها» in the settings of the iOS/Android app (add-ons 0072-add161 §١, 0072-add163 §٣): under «صوت تنبيه
 // الصلاة», each of the five prayers with its own choice of seven (the phone's sound, the full adhan, its opening, the calm
-// tone, the spoken reminder, vibrate only, silent), its muezzin named by place, a «استمع» for every sound, the volume,
-// and the iqama reminder. A prayer the person has not touched shows, and rings, the setting above it, as before.
+// tone, the spoken reminder, vibrate only, silent), its muezzin named by place, a «استمع» beside every choice that makes
+// a sound (add-on 0072-add267 §3, SoundRows.tsx and sound-listen.ts), the volume, and the iqama reminder. A prayer the person has not touched shows, and rings, the setting above it, as before.
 // The device code is imported when used, so the web bundle never runs it.
 import { useEffect, useState } from 'react'
 import type { Lang } from '../../../shared/api'
 import { num } from '../v2/daily/format'
-import { stopAdhan, toggleAdhan, useAdhan } from '../v2/daily/adhan-player'
+import { stopAdhan, useAdhan } from '../v2/daily/adhan-player'
 import { EMPTY_MANIFEST, usable, type SoundChoice, type SoundManifest } from './alert-sounds'
 import type { DeviceVoice } from './alert-sounds-device'
 import { ADHAN_MODES, IQAMA_MINUTES, loadAdhanPrefs, modeFor, muezzinFor, PRAYERS, VOLUME_STEPS, withMode, withMuezzin, type AdhanMode, type AdhanPrefs, type Muezzin, type Prayer } from './adhan-prefs'
@@ -15,9 +15,11 @@ import { ADHAN_TEXT, prayerName } from './adhan-strings'
 import { isAndroid, platform } from './platform'
 import { ALERT_TEXT, withMin } from './alert-strings'
 import { numberLocale } from '../i18n'
-import { anyPrayerBell, previewOpts, TEST_SECONDS } from './adhan-try'
+import { anyPrayerBell, TEST_SECONDS } from './adhan-try'
 import { ADHAN_TRY_TEXT } from './adhan-try-strings'
 import { loadPushPrefs } from '../v2/daily/push'
+import { SoundRows } from './SoundRows'
+import type { Listen } from './sound-listen'
 import './adhan-settings.css'
 
 /** The modes a prayer may take on this phone: the recorded ones only when a recording for it is offered. */
@@ -138,51 +140,44 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
     }
   }
 
-  /** «استمع»: the recorded ones stream from our server inside the app (the short one is the recording's opening); the
-   *  calm tone and the spoken reminder play from the phone. Pressed again, it stops. On the iPhone (add-on 0072-add248
-   *  §2.1) all play natively under .playback: the opening from its file on the phone (the Doha one is carried in the
-   *  app, so no connection is needed), the full adhan streamed with that opening behind it. */
+  /** «استمع» beside a choice (add-on 0072-add267 §3): the phone's sound, the calm tone, the prayer's own clip and full
+   *  adhan (Fajr's with «الصلاة خير من النوم», never the regular one), and the spoken reminder made on the phone first.
+   *  All through the app's one player (sound-listen.ts): one sound at a time, a second tap stops it, and on the iPhone
+   *  natively under .playback, so the silent switch does not mute it. */
+  const listenOf = (p: Prayer, mode: AdhanMode): Listen | 'spoken' | null => {
+    const z = muezzinFor(prefs, p)
+    if (mode === 'system' || mode === 'calm') return { kind: mode }
+    if (mode === 'full' || mode === 'short') return { kind: mode, prayer: p, muezzin: z }
+    return mode === 'spoken' ? 'spoken' : null
+  }
+  const keyOf = (p: Prayer, mode: AdhanMode) => `preview-${p}-${mode}`
   const preview = async (p: Prayer, mode: AdhanMode) => {
-    const key = `preview-${p}-${mode}`
+    const key = keyOf(p, mode)
     if (busy === key || playing?.prayer === key) {
       stopAdhan()
       setBusy(null)
-      void import('./alert-sounds-device').then((d) => d.AlertSounds.stopPreview()).catch(() => undefined)
       return
     }
     setMsg(null)
-    const z = muezzinFor(prefs, p)
-    if (mode === 'full' || mode === 'short') {
-      const full = usable(m, fullId(p, z), nos) ?? usable(m, fullId(p, 'doha'), nos)
-      const f = full?.files.ios ?? full?.files.android
-      const clip = usable(m, shortId(p, z), nos)?.files[nos]
-      if (nos === 'ios') {
-        const ready = await import('./adhan-try-device').then((d) => d.readyNow(), () => ({}) as Record<string, string>)
-        const o = previewOpts(mode, p, z, ready, clip?.seconds, prefs.volume)
-        if (!f && !('local' in o) && !('fallback' in o)) return setMsg(t.previewFailed)
-        toggleAdhan(key, f?.path ?? '', o)
-        return
-      }
-      if (!f) return setMsg(t.previewFailed)
-      toggleAdhan(key, f.path, { volume: prefs.volume, stopAfter: mode === 'short' ? (clip?.seconds ?? 20) : undefined })
+    const what = listenOf(p, mode)
+    if (!what) return
+    const sl = await import('./sound-listen')
+    if (what !== 'spoken') {
+      if (!(await sl.listen(key, what, prefs.volume))) setMsg(t.previewFailed)
       return
     }
     stopAdhan()
     setBusy(key)
     try {
-      const d = await import('./alert-sounds-device')
-      if (mode === 'calm') await d.AlertSounds.preview({ calm: true, volume: prefs.volume })
-      if (mode === 'spoken') {
-        const a = await import('./adhan-device')
-        const ready = await a.makeSpoken(p, lang, prefs.voice[lang], {})
-        const name = ready[`spoken-${p}-${lang}`]
-        if (!name) throw new Error('no voice')
-        await d.AlertSounds.preview({ name, volume: prefs.volume })
-      }
-    } catch {
-      setMsg(mode === 'spoken' ? t.noVoice : t.previewFailed)
-    } finally {
+      const a = await import('./adhan-device')
+      const ready = await a.makeSpoken(p, lang, prefs.voice[lang], {})
+      const name = ready[`spoken-${p}-${lang}`]
+      if (!name) throw new Error('no voice')
       setBusy(null)
+      if (!(await sl.listen(key, { kind: 'file', name }, prefs.volume))) setMsg(t.previewFailed)
+    } catch {
+      setBusy(null)
+      setMsg(t.noVoice)
     }
   }
 
@@ -198,7 +193,8 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
     setTrying(true)
     setTryMsg(null)
     const d = await import('./adhan-try-device')
-    const r = await d.testAdhanNow(lang).catch(() => 'error' as const)
+    // The open prayer's own sound (Fajr its clip with «الصلاة خير من النوم», add-on 0072-add267 §1), else Dhuhr's.
+    const r = await d.testAdhanNow(lang, open ?? 'dhuhr').catch(() => 'error' as const)
     setTrying(false)
     const a = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
     if (r === 'soundOff') setSoundOff(true)
@@ -212,19 +208,17 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
     const places = muezzinsFor(m, p, nos)
     const z = muezzinFor(prefs, p)
     const id = `adhan-${p}`
-    const canHear = shown === 'full' || shown === 'short' || shown === 'calm' || shown === 'spoken'
-    const hearing = busy === `preview-${p}-${shown}` || playing?.prayer === `preview-${p}-${shown}`
+    const hearing = (x: AdhanMode) => busy === keyOf(p, x) || (playing?.prayer === keyOf(p, x) && playing.status !== 'error')
     return (
       <div className="adhan-panel" id={`${id}-panel`} data-testid={`${id}-panel`}>
-        <div className="row row-seg-only">
-          <div className="segmented" role="radiogroup" aria-labelledby={`${id}-label`}>
-            {modes.map((x) => (
-              <button key={x} type="button" role="radio" aria-checked={shown === x} data-testid={`${id}-mode-${x}`} onClick={() => pickMode(p, x)}>
-                {t.modes[x]}
-              </button>
-            ))}
-          </div>
-        </div>
+        <SoundRows
+          labelledBy={`${id}-label`}
+          value={shown}
+          onPick={(x) => pickMode(p, x as AdhanMode)}
+          preview={t.preview}
+          stopPreview={t.stopPreview}
+          rows={modes.map((x) => ({ value: x, label: t.modes[x], testid: `${id}-mode-${x}`, hearing: hearing(x), ...(listenOf(p, x) ? { listen: () => void preview(p, x) } : {}) }))}
+        />
         {(shown === 'full' || shown === 'short') && places.length > 0 && (
           <>
             <div className="row">
@@ -263,13 +257,6 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
               </div>
             </div>
           </>
-        )}
-        {canHear && (
-          <div className="row adhan-hear">
-            <button type="button" className="text-link" aria-pressed={hearing} data-testid={`${id}-preview`} onClick={() => void preview(p, shown)}>
-              {hearing ? t.stopPreview : t.preview}
-            </button>
-          </div>
         )}
         {shown === 'full' && <p className="v2-set-hint">{fullHint(p)}</p>}
         {shown === 'spoken' && <p className="v2-set-hint">{voices && voices.length === 0 ? t.noVoice : t.spokenHint}</p>}

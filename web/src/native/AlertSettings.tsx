@@ -28,6 +28,11 @@ import { ADHAN_SHEET_TEXT } from './adhan-sheet-strings'
 import { WIRD_MINUTES, WIRD_PRAYERS, type WirdReminder } from './wird-reminder'
 import { WIRD_REMINDER_TEXT } from './wird-reminder-strings'
 import { StorySettings } from './StorySettings'
+import { SoundRows } from './SoundRows'
+import { ADHAN_TEXT } from './adhan-strings'
+import { loadAdhanPrefs } from './adhan-prefs'
+import { stopAdhan, useAdhan } from '../v2/daily/adhan-player'
+import type { Listen } from './sound-listen'
 
 export function AlertSettings({ lang }: { lang: Lang }) {
   const t = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
@@ -79,6 +84,19 @@ export function AlertSettings({ lang }: { lang: Lang }) {
   // of guidance stands (adhan-sheet.ts silentLine).
   const silent = silentLine(null, ADHAN_SHEET_TEXT[lang] ?? ADHAN_SHEET_TEXT.ar)
   const labels: Record<SoundChoice, string> = { system: t.system, calm: t.calm, adhan: t.adhan }
+
+  // «استمع» beside each of the three (add-on 0072-add267 §3): the phone's sound, the calm tone, and the adhan's clip as
+  // the four prayers ring it (Fajr rings its own, heard in its row below).
+  const at = ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar
+  const playing = useAdhan()
+  const listenKey = (c: SoundChoice) => `alert-sound-${c}`
+  const listenOf = (c: SoundChoice): Listen => (c === 'adhan' ? { kind: 'short', prayer: 'dhuhr', muezzin: 'doha' } : { kind: c })
+  const hear = async (c: SoundChoice) => {
+    setMsg(null)
+    if (playing?.prayer === listenKey(c) && playing.status !== 'error') return stopAdhan()
+    const sl = await import('./sound-listen')
+    if (!(await sl.listen(listenKey(c), listenOf(c), loadAdhanPrefs().volume))) setMsg(at.previewFailed)
+  }
 
   const pick = async (c: SoundChoice) => {
     setChoice(c)
@@ -205,15 +223,14 @@ export function AlertSettings({ lang }: { lang: Lang }) {
             {t.prayerSound}
           </span>
         </div>
-        <div className="row row-seg-only">
-          <div className="segmented" role="radiogroup" aria-labelledby="alert-sound">
-            {offered.map((c) => (
-              <button key={c} type="button" role="radio" aria-checked={shown === c} data-testid={`alert-sound-${c}`} onClick={() => pick(c)}>
-                {labels[c]}
-              </button>
-            ))}
-          </div>
-        </div>
+        <SoundRows
+          labelledBy="alert-sound"
+          value={shown}
+          onPick={(c) => void pick(c as SoundChoice)}
+          preview={at.preview}
+          stopPreview={at.stopPreview}
+          rows={offered.map((c) => ({ value: c, label: labels[c], testid: `alert-sound-${c}`, hearing: playing?.prayer === listenKey(c) && playing.status !== 'error', listen: () => void hear(c) }))}
+        />
         {offered.includes('adhan') && <p className="v2-set-hint">{t.adhanNote}</p>}
         {silent && (
           <p className="v2-set-hint" data-testid="alert-silent">
