@@ -1584,6 +1584,20 @@
   "disputedEvidence": "Các bằng chứng trong vấn đề này",
   "disputedViews": "Lời các học giả về vấn đề này"
  },
+ "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
+  "understand": "Hãy giúp tôi hiểu câu hỏi của bạn",
+  "aspects": "Bạn hỏi về khía cạnh nào?",
+  "aspectsSrc": "Các khía cạnh này là tiêu đề chương của những Fatwa đã công bố trong các nguồn được công nhận",
+  "write": "Hãy viết điều bạn muốn hỏi",
+  "writeOr": "Hoặc viết điều bạn muốn hỏi",
+  "keep": "Tôi sẽ tìm câu hỏi đầu tiên của bạn “{q}” cùng với điều bạn viết.",
+  "didYouMean": "Có phải bạn muốn hỏi một trong những câu này?",
+  "fromFatwas": "Từ các câu hỏi của những Fatwa đã công bố",
+  "fromHadiths": "Từ các tiêu đề của Bách khoa toàn thư Hadith của Nabi được dịch",
+  "fromApp": "Từ các câu hỏi gợi ý của ứng dụng",
+  "nearBadge": "Gần với câu hỏi của bạn, không phải câu trả lời trực tiếp",
+  "askThis": "Hỏi: {q}"
+ },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Chia sẻ kiến thức",
   "sheetTitle": "Chia sẻ kiến thức",

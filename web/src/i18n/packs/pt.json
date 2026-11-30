@@ -1636,6 +1636,20 @@
   "disputedEvidence": "As provas nesta questão",
   "disputedViews": "O que os sábios dizem sobre esta questão"
  },
+ "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
+  "understand": "Ajude-me a entender a sua pergunta",
+  "aspects": "Sobre qual aspecto é a sua pergunta?",
+  "aspectsSrc": "Estes aspectos são títulos de capítulos de fatwas publicadas nas fontes reconhecidas",
+  "write": "Escreva o que quer dizer",
+  "writeOr": "Ou escreva o que quer dizer",
+  "keep": "Vou pesquisar a sua primeira pergunta «{q}» junto com o que escrever.",
+  "didYouMean": "Quis dizer uma destas perguntas?",
+  "fromFatwas": "Das perguntas de fatwas publicadas",
+  "fromHadiths": "Dos títulos da Enciclopédia dos Hadiths Proféticos Traduzidos",
+  "fromApp": "Das perguntas sugeridas pelo aplicativo",
+  "nearBadge": "Próximo da sua pergunta, não é uma resposta direta",
+  "askThis": "Perguntar: {q}"
+ },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Compartilhe conhecimento",
   "sheetTitle": "Compartilhe conhecimento",

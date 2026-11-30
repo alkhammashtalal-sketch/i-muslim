@@ -1574,6 +1574,20 @@
   "disputedEvidence": "Ang mga patunay sa usaping ito",
   "disputedViews": "Ang sinasabi ng mga iskolar sa usaping ito"
  },
+ "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
+  "understand": "Tulungan mo akong maunawaan ang tanong mo",
+  "aspects": "Tungkol sa aling aspekto ang tanong mo?",
+  "aspectsSrc": "Ang mga aspektong ito ay mga pamagat ng kabanata ng mga fatwā na nailathala sa mga kinikilalang sanggunian",
+  "write": "Isulat ang ibig mong sabihin",
+  "writeOr": "O isulat ang ibig mong sabihin",
+  "keep": "Hahanapin ko ang una mong tanong na “{q}” kasama ng isusulat mo.",
+  "didYouMean": "Isa ba sa mga tanong na ito ang ibig mong sabihin?",
+  "fromFatwas": "Mula sa mga tanong ng mga nailathalang fatwā",
+  "fromHadiths": "Mula sa mga pamagat ng Ensiklopedya ng mga Isinaling Ḥadīth ng Propeta",
+  "fromApp": "Mula sa mga iminungkahing tanong ng app",
+  "nearBadge": "Malapit sa tanong mo, hindi tuwirang sagot",
+  "askThis": "Itanong: {q}"
+ },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Ibahagi ang kaalaman",
   "sheetTitle": "Ibahagi ang kaalaman",

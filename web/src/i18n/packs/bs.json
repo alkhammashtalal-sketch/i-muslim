@@ -1516,6 +1516,20 @@
   "disputedEvidence": "Dokazi o ovom pitanju",
   "disputedViews": "Šta učenjaci kažu o ovom pitanju"
  },
+ "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
+  "understand": "Pomozite mi da razumijem vaše pitanje",
+  "aspects": "O kojem aspektu pitate?",
+  "aspectsSrc": "Ovi aspekti su naslovi poglavlja fetvi objavljenih u priznatim izvorima",
+  "write": "Napišite šta mislite",
+  "writeOr": "Ili napišite šta mislite",
+  "keep": "Pretražit ću vaše prvo pitanje „{q}“ zajedno s onim što napišete.",
+  "didYouMean": "Jeste li mislili na neko od ovih pitanja?",
+  "fromFatwas": "Iz pitanja objavljenih fetvi",
+  "fromHadiths": "Iz naslova Enciklopedije prevedenih poslaničkih hadisa",
+  "fromApp": "Iz pitanja koja predlaže aplikacija",
+  "nearBadge": "Blizu vašeg pitanja, nije direktan odgovor",
+  "askThis": "Pitajte: {q}"
+ },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Podijeli znanje",
   "sheetTitle": "Podijeli znanje",
