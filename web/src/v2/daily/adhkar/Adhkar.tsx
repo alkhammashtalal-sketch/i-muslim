@@ -391,7 +391,7 @@ export function Adhkar() {
                   <HadithBlock h={h} trGrade>
                     {/* add-on 0072-add266: the highlighted words' reading, and their meaning unless the card's title
                         already is HadeethEnc's own translation of the same words */}
-                    {(h.highlights?.length ?? 0) > 0 && <DhikrSay files={say} k={h.id} meaning={!titleIsMeaning(say, h.id, h)} />}
+                    {(h.highlights?.length ?? 0) > 0 && <DhikrSay files={say} k={h.id} meaning={!titleIsMeaning(say, h.id, h)} none={!(h.translation?.text && h.translation.lang === content)} />}
                     {h.count && <Counter key={h.id} h={h} part={null} />}
                   </HadithBlock>
                 </section>

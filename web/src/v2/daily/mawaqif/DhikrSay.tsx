@@ -18,12 +18,15 @@ export function glossCredit(source: GlossSource, edition: string, s: (typeof TOO
 }
 
 /** The two lines of a gloss already made (the tasbih passes one per word). `meaning={false}`: the reading alone (a
- *  card whose title already is the meaning, HadeethEnc's own, as the adhkar categories show it). */
-export function GlossLines({ g, k, meaning = true }: { g: DhikrGloss | null; k: string; meaning?: boolean }) {
+ *  card whose title already is the meaning, HadeethEnc's own, as the adhkar categories show it). `none={false}`: no
+ *  «no approved translation» line, where the hadith's own translation in the reader's language is shown in the same
+ *  card, right under these words (the adhkar categories' HadithBlock). */
+export function GlossLines({ g, k, meaning = true, none: noneLine = true }: { g: DhikrGloss | null; k: string; meaning?: boolean; none?: boolean }) {
   const { s } = useTools()
   if (!g) return null
-  const m = meaning ? g.meaning : null
-  const none = meaning && g.meaningNone
+  const none = meaning && noneLine && g.meaningNone
+  // the English edition's meaning comes only with the line that says the reader's language has none
+  const m = meaning && (!g.meaningNone || none) ? g.meaning : null
   if (!g.say && !m && !none) return null
   const src = glossSources({ ...g, meaning: m })
   return (
@@ -61,6 +64,6 @@ export function GlossLines({ g, k, meaning = true }: { g: DhikrGloss | null; k: 
   )
 }
 
-export function DhikrSay({ files, k, meaning = true }: { files: SayFiles | null; k: string; meaning?: boolean }) {
-  return <GlossLines g={files ? dhikrGloss(k, files) : null} k={k} meaning={meaning} />
+export function DhikrSay({ files, k, meaning = true, none = true }: { files: SayFiles | null; k: string; meaning?: boolean; none?: boolean }) {
+  return <GlossLines g={files ? dhikrGloss(k, files) : null} k={k} meaning={meaning} none={none} />
 }

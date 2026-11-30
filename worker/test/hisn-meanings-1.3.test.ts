@@ -179,7 +179,7 @@ describe('Hisn al-Muslim from IslamHouse (decision 15 of 1.3)', () => {
     const adhkar = read('web/src/v2/daily/adhkar/Adhkar.tsx')
     // add-on 0072-add266: the lists and the categories ask by the same keys through DhikrSay too
     expect(adhkar).toMatch(/<DhikrSay files=\{say\} k=\{`\$\{part\}:\$\{h\.id\}`\} \/>/)
-    expect(adhkar).toMatch(/<DhikrSay files=\{say\} k=\{h\.id\} meaning=\{!titleIsMeaning\(say, h\.id, h\)\} \/>/)
+    expect(adhkar).toMatch(/<DhikrSay files=\{say\} k=\{h\.id\} meaning=\{!titleIsMeaning\(say, h\.id, h\)\} none=\{!\(h\.translation\?\.text && h\.translation\.lang === content\)\} \/>/)
     // add-on 0072-add264: «أذكار المواقف» ask by the same keys through DhikrSay (the reading, then this meaning)
     expect(adhkar).toMatch(/<DhikrSay files=\{say\} k=\{`mq:\$\{id\}`\} \/>/)
     expect(read('web/src/v2/daily/mawaqif/Mawaqif.tsx')).toMatch(/<DhikrSay files=\{say\} k=\{`mq:\$\{sit\.id\}-\$\{cur\.index\}`\} \/>/)
