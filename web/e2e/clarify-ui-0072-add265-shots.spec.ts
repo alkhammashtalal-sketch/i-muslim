@@ -10,7 +10,8 @@ import { noTip } from './helpers/no-tip'
 //      the next worker (read-only POSTs; no `canWait`, so the reply comes whole and nothing is polled); the replies
 //      kept in $CLARIFY_SHOTS/live/ and counted. The card must draw what came, letter for letter.
 //   2. CLARIFY_SHOTS=<dir>: before (today's abstain: the same reply without `clarify`) and after, 390×844 and 375×667,
-//      ar and en, day and night (the phone in dark: the app keeps its day page, reply 0043-add7), full page.
+//      ar and en, day and night (the phone in dark: the app keeps its day page, reply 0043-add7): the first frame, and the
+//      whole card in a frame made as tall as the conversation.
 //   LIVE_NEXT=1 CLARIFY_SHOTS=… BASE_URL=http://127.0.0.1:5241 npx playwright test e2e/clarify-ui-0072-add265-shots.spec.ts --project=mobile
 const NEXT = 'https://i-muslim-next.alkhammashtalal.workers.dev'
 const OUT = process.env.CLARIFY_SHOTS ?? ''
@@ -109,7 +110,19 @@ test.describe('before and after, for the board', () => {
             await page.waitForTimeout(400)
             const dir = path.join(OUT, when)
             fs.mkdirSync(dir, { recursive: true })
-            await page.screenshot({ path: path.join(dir, `${when}-${c.name}-${w}x${h}-${theme}.png`), fullPage: true })
+            // the frame as the reader first sees it
+            await page.screenshot({ path: path.join(dir, `${when}-${c.name}-${w}x${h}-${theme}.png`) })
+            // and the whole card: the conversation scrolls inside the page, so the frame is made as tall as it
+            const extra = await page.evaluate(() =>
+              Math.max(0, ...[...document.querySelectorAll<HTMLElement>('*')].filter((e) => /auto|scroll/.test(getComputedStyle(e).overflowY)).map((e) => e.scrollHeight - e.clientHeight)),
+            )
+            if (extra > 0) {
+              await page.setViewportSize({ width: w, height: h + extra })
+              await page.waitForTimeout(300)
+              await page.locator('.turn').last().scrollIntoViewIfNeeded()
+              await page.screenshot({ path: path.join(dir, `${when}-${c.name}-${w}x${h}-${theme}-full.png`) })
+              await page.setViewportSize({ width: w, height: h })
+            }
           }
         }
       })
