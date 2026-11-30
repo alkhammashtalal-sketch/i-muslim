@@ -301,7 +301,9 @@ function scan(o: { top: number; screen: string; at: number; decor: string; end: 
         const part = [...page.children].find((c) => c.contains(e))
         return part ? parseFloat(getComputedStyle(part).zIndex) || 0 : 0
       }
-      const over = boxes.filter((b) => b.el !== page && page.contains(b.el) && b.r.bottom > rl.top + 1 && b.r.left < rl.r - 0.5 && b.r.right > rl.l + 0.5 && zOf(b.el) >= rl.z)
+      // a card-scale box over a rule's place is a finding wherever it stacks (the rule then runs over the card, or the
+      // card over the rule); a small ornament only where it is drawn over the rule
+      const over = boxes.filter((b) => b.el !== page && page.contains(b.el) && b.r.bottom > rl.top + 1 && b.r.left < rl.r - 0.5 && b.r.right > rl.l + 0.5 && (b.full.width >= W * 0.35 || zOf(b.el) >= rl.z))
       for (const b of over)
         if (!over.some((c) => c !== b && c.el.contains(b.el)))
           out.push({ kind: 'rail', screen: o.screen, at: o.at, detail: `${name(b.el)} [${Math.round(b.r.left)}–${Math.round(b.r.right)}] over the rail at ${Math.round(rl.l)}–${Math.round(rl.r)}` })

@@ -902,6 +902,8 @@
  * flush under its band. The card takes the frame's margin itself; an opened frame (a box again) keeps it as before. */
 .mh-page .mh-card > .yd-frame:not(.yd-opened) > * {
   margin: 14px 24px 0;
+  /* the card's own width: 100% would run past the start margin (in RTL, over the left rule) */
+  width: calc(100% - 48px);
 }
 /* The same for what follows the day's cards on the paper (Home.tsx): «جديد على الإسلام», the Quran and library tiles,
  * and «+ أضف كرتًا», inside the margin rules, with the cards' 14 px between them and what is above. Their own
