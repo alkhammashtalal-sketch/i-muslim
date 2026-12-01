@@ -22,11 +22,13 @@ blocks = H.blocks_of(lines, voweled)
 for b in blocks:
     b['s'] = H.skel(b['n'])
 need = set()
-for e in H.entries():
+E = H.entries()
+others = sorted({H.norm(x['ar']) for x in E})
+for e in E:
     en = H.norm(e['ar'])
-    for b in blocks:
-        if H.matches(en, b) or H.skel_matches(en, b):
-            p = page_of[b['start']]
-            need |= {p, p + 1}
+    hits = [b for b in blocks if H.matches(en, b) or H.skel_matches(en, b)] or H.fuzzy_hits(en, blocks, others)
+    for b in hits:
+        p = page_of[b['start']]
+        need |= {p, p + 1}
 last = max(page_of) if page_of else 0
 print(' '.join(str(p) for p in sorted(need) if p <= last))

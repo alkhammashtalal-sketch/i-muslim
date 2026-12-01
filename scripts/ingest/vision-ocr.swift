@@ -47,6 +47,10 @@ for i in from...to {
     req.recognitionLevel = .accurate
     req.recognitionLanguages = langs
     req.usesLanguageCorrection = false
+    if ProcessInfo.processInfo.environment["OCR_BOX"] == "1" {
+      // add-on 0072-add269: small print (a line under 1/32 of the page's height) is read too
+      req.minimumTextHeight = 0.005
+    }
     try? VNImageRequestHandler(cgImage: cg, options: [:]).perform([req])
     let obs = (req.results ?? []).sorted { $0.boundingBox.midY > $1.boundingBox.midY }
     if ProcessInfo.processInfo.environment["OCR_BOX"] == "1" {
