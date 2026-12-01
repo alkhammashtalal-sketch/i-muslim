@@ -560,6 +560,27 @@ BW34 = {
            # taken; a meaning the page cut (no closing stop before its footnote marks) is not taken either
            'translit': r"[^\s]*[âûîÂÛÎ´][^\s]*", 'reject': r'^\S+\s+wa\s', 'mustEnd': r'[.!?”"\]\)]\s*\d{0,3}(\s+\d{1,3})*\s*$'},
 }
+# binwahaf.com's scanned editions (or with a broken text layer), read by two OCR engines line by line as add-on
+# 0072-add269's (scripts/ingest/ocr-compare.py beside the book; a row enters only when every line of it is accepted)
+BWOCR = {**BW, 'pick': 'ocr-para', 'ext': '.ocr2.txt', 'fuzzy': True, 'ocr': True}
+BW34.update({
+    # Khmer (160 pages, a legacy font in the text layer): «Arabic» [source], then «N-មានន័យថាៈ meaning» (N the Arabic
+    # original's, proved), to the paragraph's last stop «។» before the next block
+    'km@bw': {**BWOCR, 'lang': 'km', 'file': 'binwahaf-hisn-km-kh.pdf', 'ocr2': TESS.format('khm') + ' and Surya 0.4.15 (km), line by line',
+              'start': r'^[០-៩\d]{1,3}\s*[-–]', 'trNum': r'^([០-៩\d]{1,3})\s*[-–]', 'numPrefix': r'^[០-៩\d]{1,3}\s*[-–]\s*(មានន័យថា\s*[:ៈ]?\s*)?',
+              'end': r'។\s*$', 'limit': 30},
+    # Malayalam (105 pages, another edition than IslamHouse 1083): the meaning after the Arabic to the source in [ ]
+    'ml@bw': {**BWOCR, 'lang': 'ml', 'file': 'binwahaf-hisn-ml-in.pdf', 'ocr2': TESS.format('mal') + ' and Surya 0.4.15 (ml), line by line',
+              'end': r'\]\s*\.?$', 'tail': r'\s*\[[^\[\]]*\]\s*\.?$', 'limit': 12},
+    # Japanese (169 pages): «N-((Arabic))», the katakana reading, then «「meaning」»; N the Arabic original's
+    'ja@bw': {**BWOCR, 'lang': 'ja', 'file': 'binwahaf-hisn-ja.pdf', 'ocr2': TESS.format('jpn') + ' and macOS Vision (ja-JP), line by line',
+              'num': r'^\W{0,3}(\d{1,3})\s*-', 'start': r'^「', 'end': r'」\s*[。.]?\s*$', 'sep': '', 'ratio': (0.15, 2.5), 'limit': 20},
+    # Hindi (209 pages, another edition than the risala one): «N - ((Arabic))», then «<N in Devanagari>. meaning
+    # (source)»; N the Arabic original's, proved
+    'hi@bw': {**BWOCR, 'lang': 'hi', 'file': 'binwahaf-hisn-hi.pdf', 'ocr2': TESS.format('hin') + ' and EasyOCR 1.7.2 (devanagari), line by line',
+              'start': r'^[०-९\d]{1,3}\s*\.', 'trNum': r'^([०-९\d]{1,3})\s*\.', 'numPrefix': r'^[०-९\d]{1,3}\s*\.\s*',
+              'end': r'[\d०-९]\s*\)\s*[।.]?\s*$', 'tail': r'\s*\([^()]*\)\s*[।.]?\s*$', 'limit': 20},
+})
 LANGS.update(BW34)
 QOPEN, QCLOSE = '“"«', r'[”"»]\s*[.,;]?\s*(\(\s*\d{0,3}\s*\))?\s*$'
 
@@ -1376,7 +1397,7 @@ if __name__ == '__main__':
             for k, v in sorted(rows.items()):
                 rv += [f'## {k} — page {v["page"]}', '', f'> {ar_of[k]}', '', v['text'], '']
             os.makedirs(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3'), exist_ok=True)
-            open(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3', f'ocr-review-{lang}.md'), 'w').write('\n'.join(rv))
+            open(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3', f'ocr-review-{lang}{"-binwahaf" if bw else ""}.md'), 'w').write('\n'.join(rv))
         out = {
             '_about': f'Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item {it["id"]}, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr\'s number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.',
             'lang': lang,
@@ -1410,13 +1431,16 @@ if __name__ == '__main__':
     if not dump and OCR2:
         # add-on 0072-add269: the report, and for each language the adhkar whose lines wait on the review
         base = os.path.join(ROOT, 'relay/w1/0072-review-queue/add269')
-        for lang in report['langs']:
-            os.makedirs(os.path.join(base, 'ocr-diff', lang), exist_ok=True)
-            with open(os.path.join(base, 'ocr-diff', lang, 'pending.json'), 'w') as fh:
+        for key in report['langs']:
+            # a binwahaf.com edition's queue apart from IslamHouse's (Talal, 1 Dec 2026 10:33): ocr-diff/<lang>-binwahaf
+            lang = LANGS[key].get('lang', key)
+            qd = f'{lang}-binwahaf' if LANGS[key].get('site') == 'binwahaf.com' else lang
+            os.makedirs(os.path.join(base, 'ocr-diff', qd), exist_ok=True)
+            with open(os.path.join(base, 'ocr-diff', qd, 'pending.json'), 'w') as fh:
                 json.dump(PENDING.get(lang, {}), fh, ensure_ascii=False, indent=1, sort_keys=True); fh.write('\n')
-            with open(os.path.join(base, 'ocr-diff', lang, 'accepted-lines.json'), 'w') as fh:
+            with open(os.path.join(base, 'ocr-diff', qd, 'accepted-lines.json'), 'w') as fh:
                 json.dump(ACCEPTED.get(lang, {}), fh, ensure_ascii=False, indent=1, sort_keys=True); fh.write('\n')
-        old = os.path.join(base, 'build-report.json')
+        old = os.path.join(base, 'bw34-build-report.json' if isBW else 'build-report.json')
         prev = json.load(open(old)) if os.path.exists(old) else {'langs': {}}
         prev.update({k: v for k, v in report.items() if k != 'langs'}); prev['langs'].update(report['langs'])
         with open(old, 'w') as fh:
