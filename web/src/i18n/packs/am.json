@@ -2697,7 +2697,7 @@
   "stop": "አቁም",
   "channel": "{p}: {s}",
   "sources": "የአዛን ቅጂዎች፣ ሁሉም በገጾቻቸው እንደተገለጸው በክፍት ፈቃድ የታተሙ፦",
-  "sourcesPermission": "የሁለቱ ቅዱስ መስጊዶች ሙአዚኖች ቅጂዎች፣ በፈቃድ የሚጠቀሙ፦"
+  "sourcesPermission": "የሁለቱ ቅዱሳን መስጊዶች የሙአዚኖች ቅጂዎች፣ በፈቃድ የምንጠቀምባቸው፦"
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "የሶላት ወቅት ሲገባ በየትኛው ድምፅ እንዲያሳውቅዎት ይፈልጋሉ?",

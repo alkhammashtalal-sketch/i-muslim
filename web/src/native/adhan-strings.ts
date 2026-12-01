@@ -288,7 +288,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     stop: 'Durdur',
     channel: '{p}: {s}',
     sources: 'Ezan kayıtları; hepsi sayfalarında görüldüğü gibi açık lisansla yayımlanmıştır:',
-    sourcesPermission: 'Harameyn müezzinlerinin kayıtları, izinle kullanılmaktadır:',
+    sourcesPermission: 'İki Kutsal Mescid müezzinlerinin kayıtları, izinle kullanılmaktadır:',
   },
   fr: {
     section: 'Un son pour chaque prière',
