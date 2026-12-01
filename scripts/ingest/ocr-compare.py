@@ -27,6 +27,7 @@ book, lang, fa, fb, far = sys.argv[1:6]
 VOWELED = '--voweled' in sys.argv
 RTL = '--rtl' in sys.argv
 INDIAN = lang in ('hi', 'bn', 'ta', 'ml')
+ARABIC_SCRIPT = lang in ('ur', 'ps', 'fa', 'ku')
 VERD = sys.argv[sys.argv.index('--verdicts') + 1] if '--verdicts' in sys.argv else None
 NUMS = sys.argv[sys.argv.index('--num') + 1] if '--num' in sys.argv else None
 NUM = re.compile(r'^\W{0,3}(\d{1,3})\s*[-–]\s*\((\d{1,3})\)')
@@ -47,6 +48,7 @@ OPEN = r'(\[{«“‘'
 
 def arabic(t):
     """A line of the dhikr's Arabic: mostly Arabic letters (and voweled, where the translation is in Arabic letters)."""
+    t = unicodedata.normalize('NFKC', t)  # presentation forms (ﺍﻟﻠﻬﻢ) are Arabic letters too
     a = len(AR.findall(t)); n = len(LET.findall(t))
     if not n or a / n < 0.5:
         return False
@@ -54,10 +56,21 @@ def arabic(t):
 
 
 def key(t):
-    t = unicodedata.normalize('NFC', t or '')
+    # NFC; and for the scripts in Arabic letters NFKC, since one engine (Surya) writes them in presentation forms (ﻣﻐﻔﺮﺕ
+    # for مغفرت): the same letters
+    t = unicodedata.normalize('NFKC' if ARABIC_SCRIPT else 'NFC', t or '')
+    if ARABIC_SCRIPT:
+        # the tatweel the page stretches its words with to justify the line («الــهي»): layout, not a letter
+        t = t.replace('\u0640', '')
     t = INDIC.sub('।', t)
     t = t.replace('।।', '॥')
     t = re.sub(r'\s+', ' ', t).strip()
+    if lang == 'ml':
+        # Malayalam's chillu letters written two ways for one letter (ന്‍ with ZWJ, or the atomic ൻ of Unicode 5.1), and
+        # a ZWNJ after the virama at a word's end that changes nothing on the page: the atomic letter, no ZWNJ there
+        for seq, ch in (('ണ്\u200d', 'ൺ'), ('ന്\u200d', 'ൻ'), ('ര്\u200d', 'ർ'), ('ല്\u200d', 'ൽ'), ('ള്\u200d', 'ൾ'), ('ക്\u200d', 'ൿ')):
+            t = t.replace(seq, ch)
+        t = re.sub('\u0d4d\u200c(?=[\\s,.;:!?)\\]]|$)', '\u0d4d', t)
     if INDIAN:
         t = FOOT_MID.sub('', FOOT_END.sub('', t)).strip()
     t = re.sub(r'\s+(?=[' + re.escape(CLOSE) + '])', '', t)
