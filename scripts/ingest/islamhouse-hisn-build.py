@@ -223,6 +223,7 @@ def lex_score(lang, t):
 
 
 USED = {}  # a paragraph's first line -> the lines it took (for the OCR confidence check)
+ALT = {}  # add-on 0072-add269: line -> engine B's reading, where it differs from the text's (engine A's)
 PENDING = {}  # add-on 0072-add269: lang -> dhikr key -> its OCR lines waiting on review
 
 
@@ -549,6 +550,9 @@ def ocr_para(cfg, lines, b, blocks_start, limit=40):
     next Arabic block; a page's header, number or footnotes between its two halves are passed over (cfg['skip']; a
     footnote, cfg['foot'], is skipped to the page's end). A paragraph that never reaches its end is none."""
     j, idx, on, skip = b['end'] + 1, [], False, False
+    # a line the two engines read differently is held back anyway; for the paragraph's bounds either reading counts, so
+    # the dhikr still reaches the review queue
+    hit = lambda rx, i, l: re.search(rx, l) or (i in ALT and re.search(rx, ALT[i].strip()))
     while j < len(lines) and j not in blocks_start and j <= b['end'] + limit:
         l = lines[j].strip(); i = j; j += 1
         if PAGE.match(l):
@@ -561,13 +565,13 @@ def ocr_para(cfg, lines, b, blocks_start, limit=40):
                 skip = True
             continue
         if not on:
-            if cfg.get('start') and not re.search(cfg['start'], l):
+            if cfg.get('start') and not hit(cfg['start'], i, l):
                 continue
             on = True
-        elif cfg.get('stop') and re.search(cfg['stop'], l):
+        elif cfg.get('stop') and hit(cfg['stop'], i, l):
             break
         idx.append(i)
-        if cfg.get('end') and re.search(cfg['end'], l):
+        if cfg.get('end') and hit(cfg['end'], i, l):
             USED[idx[0]] = idx
             t = ' '.join(lines[x].strip() for x in idx)
             if cfg.get('cutAfter'):
@@ -869,6 +873,9 @@ def build(lang, cfg, E, dump=False):
     conf = json.load(open(os.path.join(STAGE, lang, cfg['file'] + '.ocrm.conf.json'))) if cfg.get('ext') == '.ocrm.txt' else None
     # add-on 0072-add269: two OCR engines line by line (scripts/ingest/ocr-compare.py); each line's status beside the text
     ocr2 = json.load(open(os.path.join(STAGE, lang, cfg['file'] + '.ocr2.json'))) if cfg.get('ocr2') else None
+    ALT.clear()
+    if ocr2:
+        ALT.update({i: m['b'] for i, m in enumerate(ocr2) if m and m.get('status') == 'diff' and m.get('b')})
     USED.clear()
     lines = open(src).read().split('\n')
     if cfg.get('nfkc'):
