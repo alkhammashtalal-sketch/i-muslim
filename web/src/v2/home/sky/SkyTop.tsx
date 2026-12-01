@@ -39,6 +39,8 @@ import './sky-top.css'
 import { numberLocale } from '../../../i18n/digits'
 
 const SkyViewer = lazy(() => import('./SkyViewer'))
+// decision 410 (Talal, 1 Dec): the reading and the meaning under the rain's lines, outside Arabic, loaded when it rains
+const SkyRainSay = lazy(() => import('./SkyRainSay'))
 /** The temperature in the reader's digits, rounded, °C (a true minus sign below zero). */
 const tempText = (lang: string, c: number) => {
   const n = Math.round(c)
@@ -655,6 +657,11 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
           </span>
         </a>
       )}
+      {wx?.state === 'rain' && lang !== 'ar' && (
+        <Suspense fallback={null}>
+          <SkyRainSay when="rain" />
+        </Suspense>
+      )}
       {wx && wx.state !== 'rain' && wx.afterRain && (
         // after the rain (the Sharia review, add-on 0072-add155 §2.3; Talal, 0072-add156 §1.4): the believer's words in
         // HadeethEnc 65010 as our data holds them (data/sky-after-rain.json), its grade and takhrij; the whole hadith,
@@ -665,6 +672,11 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
             {AFTER_RAIN.grade} · {AFTER_RAIN.attribution}
           </span>
         </a>
+      )}
+      {wx && wx.state !== 'rain' && wx.afterRain && lang !== 'ar' && (
+        <Suspense fallback={null}>
+          <SkyRainSay when="after" />
+        </Suspense>
       )}
     </>
   )

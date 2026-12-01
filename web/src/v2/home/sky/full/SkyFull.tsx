@@ -56,6 +56,8 @@ import './sky-full.css'
 
 // the viewer's own chunk: loaded when its pill is pressed, never with the home (budget-0072-add160)
 const SkyWhole = lazy(() => import('../viewer/SkyWhole'))
+// decision 410 (Talal, 1 Dec): the reading and the meaning under the rain's lines, outside Arabic, loaded when it rains
+const SkyRainSay = lazy(() => import('../SkyRainSay'))
 
 /** What fades as it slides under the header: the date block's lines and the marks over the sky. */
 const FADED = '.sf-date > *, .sf-moon-tap, .sf-qgem-btn, .sf-line, .sf-open-viewer'
@@ -692,6 +694,11 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
             </span>
           </a>
         ) : null}
+        {lang !== 'ar' && (wx === 'rain' || wx === 'thunder' || wx === 'after') && (
+          <Suspense fallback={null}>
+            <SkyRainSay when={wx === 'after' ? 'after' : 'rain'} full />
+          </Suspense>
+        )}
         {viewer && look === 'sky' && (
           // the look «السماء كلها» (release 1.3.1): the pill that opens the full sky viewer; 44 px, at the sky's bottom edge
           <button ref={pillRef} type="button" className="sf-open-viewer" onClick={() => setWhole(true)} aria-haspopup="dialog" data-testid="sky-open-whole">
