@@ -43,10 +43,11 @@
   "yo": {
     "file": "yo/yo-bn-hisn754.pdf",
     "engineA": "yor",
-    "engineB": "easyocr:vi,en",
+    "engineB": "none: macOS Vision (en-US), EasyOCR 1.7.2 latin_g2 (vi charset) and Surya 0.4.15 (en) tried",
     "arabic": "vision",
     "flags": [],
-    "note": "EasyOCR has no Yoruba; its Latin model (latin_g2) with the Vietnamese character set, which holds ẹ ọ Ẹ Ọ (not ṣ: a line with ṣ never agrees, and goes to the review)"
+    "note": "No second engine reads Yoruba's letters: on the test pages (82, 86) Vision, EasyOCR and Surya all dropped the dot below (Ọlọhun read Olohun/Qlohun, ẹ as e/ę), so no line with ẹ, ọ or ṣ could agree with tesseract (yor), and nearly every line has one. Not entered; the edition waits for an engine with a Yoruba model.",
+    "entered": false
   },
   "vi": {
     "file": "vi/vi-hisn-almuslim.pdf",

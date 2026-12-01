@@ -396,7 +396,10 @@ LANGS = {
            # the meaning opens after the transliteration (all capitals) with «((» or «« », and closes with «))» or « »» before
            # its source; a line of lower-case letters starts it
            'start': r'[a-zẹọṣ]{3,}', 'startLower': 0.6, 'end': r'(\)\)|»|l[\'’]o gb[eé] [eéc] jad)', 'cutAfter': r'(\)\)|»)', 'numPrefix': r'^(\(\(|«)\s*',
-           'tail': r"\s*\)?\.?\s*[A-Z][\w'’ -]{0,60}l['’]o gb[eé] [eéc] jade.*$", 'limit': 20, 'by': 'Sharafuddeen Gbadebọ Raji'},
+           'tail': r"\s*\)?\.?\s*[A-Z][\w'’ -]{0,60}l['’]o gb[eé] [eéc] jade.*$", 'limit': 20, 'by': 'Sharafuddeen Gbadebọ Raji',
+           # no second engine reads Yoruba's letters ẹ ọ ṣ: macOS Vision, EasyOCR (latin_g2) and Surya all drop the dot
+           # below (scripts/ingest/ocr2-books.json), so nothing of this edition enters (add-on 0072-add269)
+           'noEngine': True},
     # bn: the risala edition; «N-(k) “…”।», N and k the Arabic original's (proved, trNum); the Arabic, printed light, read
     # by Vision at the text layer's places (scripts/ingest/ocr-mask-arabic.py)
     'bn': {'item': 2842275, 'file': 'risala_bn_hisn_almuslim.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['bn'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'num': None, 'ocr': True,
@@ -1087,7 +1090,7 @@ if __name__ == '__main__':
             continue
         if only is not None and lang not in only:
             continue
-        if OCR2 and (not cfg.get('ocr2') or (ocr2_only and lang not in ocr2_only)):
+        if OCR2 and (not cfg.get('ocr2') or cfg.get('noEngine') or (ocr2_only and lang not in ocr2_only)):
             continue
         if not OCR2 and not dump and cfg.get('ocr2'):
             # built with --ocr2, its report apart (add-on 0072-add269)
