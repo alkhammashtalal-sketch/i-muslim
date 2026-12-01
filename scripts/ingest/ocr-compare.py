@@ -55,6 +55,9 @@ def arabic(t):
     return not VOWELED or len(DIA.findall(t)) >= 0.25 * a
 
 
+FN_AR = re.compile(r'\(\s*[\d\u06f0-\u06f9\u0660-\u0669؟]{1,2}\s*\)\s*[.،]?\s*$')
+
+
 def key(t):
     # NFC; and for the scripts in Arabic letters NFKC, since one engine (Surya) writes them in presentation forms (ﻣﻐﻔﺮﺕ
     # for مغفرت): the same letters
@@ -62,6 +65,9 @@ def key(t):
     if ARABIC_SCRIPT:
         # the tatweel the page stretches its words with to justify the line («الــهي»): layout, not a letter
         t = t.replace('\u0640', '')
+        # the footnote's mark «(۱)» closing the meaning, and the full stop after it: the build leaves them out (its
+        # tail), so they are not compared either
+        t = re.sub(r'\s*\(\s*[\d\u06f0-\u06f9\u0660-\u0669؟]{1,2}\s*\)\s*[.،]?\s*$', '', t)
     t = INDIC.sub('।', t)
     t = t.replace('।।', '॥')
     t = re.sub(r'\s+', ' ', t).strip()
@@ -195,7 +201,11 @@ for p in sorted(set(A) | set(B)):
                 stats['bOnly'] += 1
             elif not kb:
                 stats['aOnly'] += 1
-        out.append(text); meta.append({'id': lid, 'status': st, 'page': p, 'box': [round(v, 4) for v in box], 'a': ka, 'b': kb})
+        mt = {'id': lid, 'status': st, 'page': p, 'box': [round(v, 4) for v in box], 'a': ka, 'b': kb}
+        if ARABIC_SCRIPT and any(FN_AR.search(unicodedata.normalize('NFKC', x or '')) for x in (ta, tb)):
+            # the line closed with a footnote's mark in an engine's reading (taken away above): the paragraph ends here
+            mt['fn'] = True
+        out.append(text); meta.append(mt)
 open(book + '.ocr2.txt', 'w').write('\n'.join(out) + '\n')
 json.dump(meta, open(book + '.ocr2.json', 'w'), ensure_ascii=False)
 print(json.dumps(stats))

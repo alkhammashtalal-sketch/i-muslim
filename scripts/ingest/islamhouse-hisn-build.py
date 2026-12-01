@@ -224,6 +224,7 @@ def lex_score(lang, t):
 
 USED = {}  # a paragraph's first line -> the lines it took (for the OCR confidence check)
 ALT = {}  # add-on 0072-add269: line -> engine B's reading, where it differs from the text's (engine A's)
+FN = set()  # add-on 0072-add269: lines an engine read closing with a footnote's mark (Pashto), taken away before comparing
 PENDING = {}  # add-on 0072-add269: lang -> dhikr key -> its OCR lines waiting on review
 REGIONS = {}  # add-on 0072-add269: page -> the boxes of the dhikr lines found on it
 ACCEPTED = {}  # add-on 0072-add269: lang -> dhikr key -> its OCR lines, all accepted (before the later gates)
@@ -412,7 +413,7 @@ LANGS = {
     # ps: 727736, «N-(k)» before the Arabic (its number from the text layer, arNum), the Pashto after it to its footnote
     # mark «(1)»; the page's notes («(1) …», «= …») never taken
     'ps': {'item': 727736, 'file': 'ps-fortress.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['ps'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'harakat': True, 'num': None, 'ocr': True, 'arNum': True,
-           'end': r'\(\s*[\d۰-۹٠-٩؟]{1,2}\s*\)\s*[.،]?\s*$', 'stop': r'^[=(]', 'tail': r'\s*\(\s*[\d۰-۹٠-٩؟]{1,2}\s*\)\s*[.،]?\s*$', 'limit': 16},
+           'end': r'\(\s*[\d۰-۹٠-٩؟]{1,2}\s*\)\s*[.،]?\s*$', 'endFn': True, 'stop': r'^[=(]', 'tail': r'\s*\(\s*[\d۰-۹٠-٩؟]{1,2}\s*\)\s*[.،]?\s*$', 'limit': 16},
     # ta: 411808 (scan), «N. பொருள்: …» after the Arabic (its own numbering, not the original's), to its source «நூல்: …»
     'ta': {'item': 411808, 'file': 'ta_hisn_almuslim2.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['ta'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'num': None, 'ocr': True,
            'start': r'^\d{1,3}\s*\.\s*பொருள்', 'stop': r'^(நூல்|பார்க்க)\s*:', 'numPrefix': r'^\d{1,3}\s*\.\s*பொருள்\s*:\s*', 'limit': 12},
@@ -585,7 +586,7 @@ def ocr_para(cfg, lines, b, blocks_start, limit=40):
         elif cfg.get('stop') and hit(cfg['stop'], i, l):
             break
         idx.append(i)
-        if cfg.get('end') and hit(cfg['end'], i, l):
+        if cfg.get('end') and (hit(cfg['end'], i, l) or (cfg.get('endFn') and i in FN)):
             USED[idx[0]] = idx
             t = ' '.join(lines[x].strip() for x in idx)
             if cfg.get('cutAfter'):
@@ -887,8 +888,9 @@ def build(lang, cfg, E, dump=False):
     conf = json.load(open(os.path.join(STAGE, lang, cfg['file'] + '.ocrm.conf.json'))) if cfg.get('ext') == '.ocrm.txt' else None
     # add-on 0072-add269: two OCR engines line by line (scripts/ingest/ocr-compare.py); each line's status beside the text
     ocr2 = json.load(open(os.path.join(STAGE, lang, cfg['file'] + '.ocr2.json'))) if cfg.get('ocr2') else None
-    ALT.clear()
+    ALT.clear(); FN.clear()
     if ocr2:
+        FN.update(i for i, m in enumerate(ocr2) if m and m.get('fn'))
         ALT.update({i: m['b'] for i, m in enumerate(ocr2) if m and m.get('status') == 'diff' and m.get('b')})
     USED.clear()
     lines = open(src).read().split('\n')
