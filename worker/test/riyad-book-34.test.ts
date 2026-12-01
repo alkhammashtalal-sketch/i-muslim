@@ -6,7 +6,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { dayEligible, firstPara, riyadDayPick, riyadOfPath, rowFor, riyadCredit, type RiyadArabic, type RiyadLang } from '../../web/src/v2/riyad/riyad-model'
+import { dayEligible, firstPara, riyadDayOn, RIYAD_DAY, riyadDayPick, riyadOfPath, rowFor, riyadCredit, type RiyadArabic, type RiyadLang } from '../../web/src/v2/riyad/riyad-model'
 import { riyadDeck } from '../../web/src/v2/cards/decks'
 import { parseRoute } from '../../web/src/quran/route'
 import { RIYAD } from '../../web/src/v2/riyad/strings-riyad'
@@ -129,6 +129,10 @@ describe('Riyad al-Salihin: the screen’s rules', () => {
       for (const k of keys) expect(String(RIYAD[l][k as keyof typeof RIYAD.ar]).trim().length, `${l}.${k}`).toBeGreaterThan(0)
     }
     expect(firstPara({ text: 'a\nb' })).toBe('a')
+    // the day's card: off by default, a preview by its address only
+    expect(RIYAD_DAY).toBe(false)
+    expect(riyadDayOn('')).toBe(false)
+    expect(riyadDayOn('?lang=en&riyadDay=1')).toBe(true)
   })
 })
 

@@ -74,13 +74,6 @@ export function riyadDayPick(book: Pick<RiyadArabic, 'hadiths'>, riyadhDay: stri
 }
 
 /** RIYAD_DAY: the day's card at the top of the book, off until the coordinator turns it on (decision 420 §4). A device
- *  may preview it with localStorage «riyad-day» = «1». */
+ *  preview opens it with «?riyadDay=1» in the address (nothing stored). */
 export const RIYAD_DAY = false
-export function riyadDayOn(): boolean {
-  if (RIYAD_DAY) return true
-  try {
-    return localStorage.getItem('riyad-day') === '1'
-  } catch {
-    return false
-  }
-}
+export const riyadDayOn = (search: string) => RIYAD_DAY || new URLSearchParams(search).get('riyadDay') === '1'

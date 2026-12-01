@@ -23,11 +23,11 @@ import {
   firstPara,
   riyadBabPath,
   riyadCredit,
-  riyadDayOn,
   riyadDayPick,
   riyadHadithPath,
   riyadOfPath,
   rowFor,
+  riyadDayOn,
   type RiyadArabic,
   type RiyadBab,
   type RiyadHadith,
@@ -228,7 +228,7 @@ function Index({ book, own, en }: { book: RiyadArabic; own: RiyadLang | null; en
           </p>
         )}
       </section>
-      {riyadDayOn() && <DayCard book={book} own={own} en={en} />}
+      {riyadDayOn(location.search) && <DayCard book={book} own={own} en={en} />}
       <section className="tool-card pad">
         <button type="button" className="ry-fold" aria-expanded={intro} onClick={() => setIntro(!intro)}>
           {s.authorIntro}
