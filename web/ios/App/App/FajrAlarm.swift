@@ -18,10 +18,10 @@ import AlarmKit
 //     times are the app's own, from widgets.json (60 days ahead; PrayerPlan.swift). The alarms are renewed on every
 //     open, whenever the app writes its widgets' data, in a background refresh, and each time the alarm is stopped
 //     (its stopIntent runs in the app's process).
-//   - The sound: the system's alarm sound, or «الأذان مرة»: the short Fajr adhan the alerts use (alert-sounds.ts),
-//     once it is on the phone, verified, in Library/Sounds («the name of the sound file, which should be either in your
-//     app's main bundle or Library/Sounds folder of your app's data container», WWDC25), named with its extension.
-//     It plays once: a sound file under 30 seconds does not repeat (developer forums 807752, November 2025).
+//   - The sound: the system's alarm sound, or «الأذان مرة»: the Fajr adhan whole, with «الصلاة خير من النوم» (the
+//     carried adhan-alarm-fajr, add-on 0072-add267 §1), else the Fajr clip (fajr-alarm.ts alarmSoundFile), from the
+//     bundle or verified in Library/Sounds («the name of the sound file, which should be either in your app's main
+//     bundle or Library/Sounds folder of your app's data container», WWDC25), named with its extension.
 //   - No countdown, no snooze: so no Live Activity of AlarmKit is needed in the widget extension («AlarmKit expects a
 //     widget extension if an app supports a countdown presentation»).
 // Before iOS 26 nothing here runs: the Fajr bell (a notification) is what the phone has.
@@ -81,12 +81,11 @@ enum FajrAlarmScheduler {
 
     static func ours() -> [Alarm] { ((try? AlarmManager.shared.alarms) ?? []).filter { PrayerPlan.isOurs($0.id) } }
 
-    /// The chosen file is in Library/Sounds now (a new edition of the short adhan deletes the old one).
+    /// The chosen file is on the phone now: in Library/Sounds (a new edition of the short adhan deletes the old one), or
+    /// carried in the bundle, as the full Fajr adhan is (add-on 0072-add267 §1: in build 33 the carried Fajr file was not
+    /// looked for here, so «الأذان مرة» rang the system's alarm sound). The same lookup as the adhan's alarms.
     static func soundPresent(_ cfg: FajrAlarmConfig.Saved) -> Bool {
-        guard let name = cfg.sound, !name.isEmpty, !name.contains("/"),
-              let lib = FileManager.default.urls(for: .libraryDirectory, in: .userDomainMask).first
-        else { return false }
-        return FileManager.default.fileExists(atPath: lib.appendingPathComponent("Sounds").appendingPathComponent(name).path)
+        AdhanAlarmConfig.present(cfg.sound)
     }
 
     /// The alarm's sound: the verified file when it is there, otherwise the system's alarm sound.

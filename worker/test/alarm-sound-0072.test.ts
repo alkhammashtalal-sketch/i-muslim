@@ -46,7 +46,7 @@ describe('the Fajr alarm takes a new short adhan on the way back to the app', ()
   })
 
   it('an alarm set before the file was recorded (1.1 before this): given once, then recorded', async () => {
-    const p = phone({ prefs: { on: true, sound: 'adhan' }, ready: { 'adhan-short': OLD } })
+    const p = phone({ prefs: { on: true, sound: 'adhan' }, ready: { 'adhan-fajr-short': OLD } })
     expect(await refreshAlarmSound('Stop', p.deps)).toBe(true)
     expect(sets(p.calls)[0].o).toEqual({ sound: OLD, stop: 'Stop' })
     expect(await refreshAlarmSound('Stop', p.deps)).toBe(false)

@@ -89,7 +89,8 @@ for (const lang of ['ar', 'en', 'ur'] as const) {
     await expect(panel.getByRole('radio', { name: t.full })).toHaveAttribute('aria-checked', 'true')
     await expect(panel.getByRole('radio', { name: t.doha })).toHaveAttribute('aria-checked', 'true')
     await expect(panel.getByText(t.fallback)).toBeVisible()
-    await expect(panel.getByTestId('adhan-dhuhr-preview')).toBeVisible()
+    // add267 §3: «استمع» beside each choice that makes a sound.
+    await expect(panel.getByTestId('adhan-dhuhr-mode-full-listen')).toBeVisible()
     await expect.poll(() => page.evaluate(() => localStorage.getItem('muslim.adhan.v1'))).toBe(JSON.stringify({ modes: { dhuhr: 'full' } }))
     // The other four untouched.
     await expect(sec.getByTestId('adhan-asr')).toContainText(t.system)

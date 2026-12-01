@@ -136,7 +136,8 @@ describe('the prayer alert sound (add-on 0072-add18 §1)', () => {
   it('the adhan only for the prayers, only once its verified file is on the phone; otherwise the system sound', () => {
     const ready = { 'adhan-short': 'muslim-adhan-short-0123456789ab.caf' }
     expect(toNotification(prayer, false, 'ios', { choice: 'adhan', ready })).toMatchObject({ sound: ready['adhan-short'] })
-    expect(toNotification(fajr, false, 'ios', { choice: 'adhan', ready })).toMatchObject({ sound: ready['adhan-short'] })
+    // add267 §1: Fajr never rings the regular opening; without its own clip, the phone's sound.
+    expect(toNotification(fajr, false, 'ios', { choice: 'adhan', ready })).toMatchObject({ sound: 'default' })
     expect(toNotification(fajr, false, 'ios', { choice: 'adhan', ready: { ...ready, 'adhan-fajr-short': 'muslim-adhan-fajr-short-ba9876543210.caf' } })).toMatchObject({
       sound: 'muslim-adhan-fajr-short-ba9876543210.caf',
     })
