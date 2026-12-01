@@ -1,7 +1,0 @@
-/* A source line's book name, linked to its entry (BookLink.tsx): the line's own look, underlined. */
-a.book-link {
-  color: inherit;
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
-}

@@ -438,3 +438,9 @@ a.sr-row {
   outline: 2px solid var(--primary);
   outline-offset: -2px;
 }
+
+/* A source line's book name, linked to its entry in «المكتبة» (web/src/library/BookLink.tsx; here, a first-screen sheet). */
+a.book-link {
+  color: inherit;
+  text-underline-offset: 3px;
+}

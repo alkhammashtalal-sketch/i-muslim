@@ -5,7 +5,6 @@ import { useI18n } from '../i18n'
 import { navigate } from '../quran/route'
 import { libraryPath } from './library-path'
 import { LIB } from './strings-library'
-import './book-link.css'
 
 export function BookLink({ id, to, className, onGo, children }: { id: string | null | undefined; to?: string; className?: string; onGo?: () => void; children: ReactNode }) {
   const { lang } = useI18n()

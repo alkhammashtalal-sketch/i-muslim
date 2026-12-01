@@ -1,26 +1,4 @@
-/* «اقرأ المزيد» of «اسم من أسماء الله» (NameMore.tsx): the link under the card and its sheet. Sizes in rem, 44 px the
- * smallest target, colours from the tokens. Lines never touch (CLAUDE.md §8): Arabic at 2 line-height. */
-.nm-wrap {
-  margin: 8px 0 0;
-  display: flex;
-  justify-content: center;
-}
-.nm-more {
-  min-height: 44px;
-  padding: 0 18px;
-  border-radius: 22px;
-  border: 1px solid var(--gold-line, var(--border));
-  background: transparent;
-  color: var(--primary);
-  font: inherit;
-  font-size: 0.9375rem;
-  font-weight: 600;
-  cursor: pointer;
-}
-.nm-more:focus-visible {
-  outline: 2px solid var(--primary);
-  outline-offset: 2px;
-}
+/* The sheet of «اقرأ المزيد» (NameMoreSheet.tsx), in its chunk. Lines never touch (CLAUDE.md §8): Arabic at 2. */
 .nm-body {
   display: flex;
   flex-direction: column;

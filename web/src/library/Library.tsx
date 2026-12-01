@@ -14,6 +14,7 @@ import { openToday } from '../v2/daily/Screen'
 import { SOURCES_PATH } from '../v2/sources/paths'
 import { langName } from '../v2/sources/registry'
 import '../v2/sources/sources.css'
+import './library-books.css'
 import { LibraryTabs } from './LibraryTabs'
 import { LIB, type LibStrings } from './strings-library'
 
