@@ -24,6 +24,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   add254?: { approval: string; approvedBy: string; relay: string; date: string; words: string; from: string; files: Record<string, string>; above: string; note?: string }
   add257?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; kept: string }
   add255?: { approval: string; approvedBy: string; relay: string; date: string; words: { date: string; words: string }[]; from: string; files: Record<string, string>; kept: string; crescent?: { note: string; date: string; order: string; from: string; previous: Record<string, string>; changed: string } }
+  add265?: { approval: string; approvedBy: string; date: string; relay: string[]; words: string; contrast: { approvedBy: string; date: string; decision: string; rule: string; change: string; inTheseImages: string }; from: string; files: Record<string, string>; previous: Record<string, string>; changed: string; kept: string }
 }
 /** The references a later approval line took again: their hashes are that line's, not home-1.3's. */
 const LATER = new Set([...Object.keys(LOCK['merge32-1.3.1']?.files ?? {}), ...Object.keys(LOCK.add254?.files ?? {})])
@@ -31,6 +32,9 @@ const LATER = new Set([...Object.keys(LOCK['merge32-1.3.1']?.files ?? {}), ...Ob
 const BEFORE_257: Record<string, string> = { ...LOCK.files, ...(LOCK.add257?.previous ?? {}) }
 /** Taken again after merge32-1.3.1 (add254): their hashes are add254's. */
 const AFTER_MERGE32 = new Set(Object.keys(LOCK.add254?.files ?? {}))
+/** The «السماء في المحراب» references as add255 left them (add265 took them again, its `previous`): the earlier entries'
+ *  checks are on these. */
+const BEFORE_265: Record<string, string> = { ...LOCK.files, ...(LOCK.add265?.previous ?? {}) }
 
 describe('the first screens are locked to their approved references', () => {
   it('the record names its approval and the build the references come from', () => {
@@ -134,7 +138,7 @@ describe('the first screens are locked to their approved references', () => {
       { date: '2026-11-26T14:25+03:00', words: 'نضيفها في 1.3.1' },
     ])
     expect(Object.keys(a.files).sort()).toEqual(['today-mihrab-16promax-mobile-darwin.png', 'today-mihrab-se-mobile-darwin.png'])
-    for (const [f, hash] of Object.entries(a.files)) expect(LOCK.files[f], f).toBe(hash)
+    for (const [f, hash] of Object.entries(a.files)) expect(BEFORE_265[f], f).toBe(hash)
     // the crescent correction (Talal, 26 November 21:20): the two references taken again under this same entry
     expect(a.crescent?.note).toBe('تصحيح الهلال، طلال 26 نوفمبر 21:20')
     expect(a.crescent?.date).toBe('2026-11-26T21:20+03:00')
@@ -171,7 +175,29 @@ describe('the first screens are locked to their approved references', () => {
     expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
     for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
     for (const f of ['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add254!.files[f])
-    for (const f of ['today-mihrab-16promax-mobile-darwin.png', 'today-mihrab-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add255!.files[f])
+    for (const f of ['today-mihrab-16promax-mobile-darwin.png', 'today-mihrab-se-mobile-darwin.png']) expect(BEFORE_265[f], f).toBe(LOCK.add255!.files[f])
+  })
+  // Add-on 0072-add265 §4 (Talal's vote of 30 November 22:11, decision 408: the qibla band «موافق»): the band holds the
+  // Kaaba compass, the gold tube gone. Only the two «السماء في المحراب» references are taken again, add255's kept as
+  // `previous`; the coordinator's contrast fix of the prayer card (decision 428, CLAUDE.md §8) recorded beside it.
+  it('the qibla band (add265 §4): only the two «السماء في المحراب» references, under Talal’s vote, the old ones kept', () => {
+    const a = LOCK.add265!
+    expect(a.approvedBy).toBe('Talal')
+    expect(a.date).toBe('2026-11-30T22:11+03:00')
+    expect(a.relay).toEqual(['relay/w1/0072-add265.md §4', 'relay/w1/0072-review-queue/decisions-1.3.md 408'])
+    expect(a.words).toMatch(/وشريط القبلة «موافق»/)
+    expect(a.contrast).toMatchObject({ approvedBy: 'w1-coordinator', date: '2026-12-01', decision: 'decision 428', rule: 'CLAUDE.md §8 «تباين AA لكل نص»' })
+    expect(a.from).toMatch(/^[0-9a-f]{7,}$/)
+    expect(Object.keys(a.files).sort()).toEqual(['today-mihrab-16promax-mobile-darwin.png', 'today-mihrab-se-mobile-darwin.png'])
+    for (const [f, hash] of Object.entries(a.files)) expect(LOCK.files[f], f).toBe(hash)
+    expect(a.previous).toEqual(LOCK.add255!.files)
+    for (const f of Object.keys(a.files)) expect(a.files[f], f).not.toBe(a.previous[f])
+    // nothing else changed
+    expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
+    expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
+    for (const f of ['welcome-16promax-mobile-darwin.png', 'welcome-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add257!.files[f])
+    for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
+    for (const f of ['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add254!.files[f])
   })
   it('the eight references (three screens of build 17 and the folded cards, two phones) are there, each with the hash the record approves', () => {
     const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.png')).sort()
