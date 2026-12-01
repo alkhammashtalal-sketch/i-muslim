@@ -76,6 +76,8 @@ def key(t):
         t = t.replace('\u0bcd\u200c', '\u0bcd')
     if INDIAN:
         t = FOOT_MID.sub('', FOOT_END.sub('', t)).strip()
+        # (Bengali) the footnote's mark between the closing quotation mark and the danda: «…চাই”১০।»
+        t = re.sub(r'(?<=[”"])\s?[*\d\u09e6-\u09ef\u0966-\u096f]{1,3}(?=\s?।)', '', t)
     t = re.sub(r'\s+(?=[' + re.escape(CLOSE) + '])', '', t)
     t = re.sub(r'(?<=[' + re.escape(OPEN) + r'])\s+', '', t)
     # a straight quotation mark that closes (after the sentence's end, before a space or the line's end): no space before it
