@@ -44,7 +44,7 @@ describe('the names’ pronunciation (add-on 0072-add177 §3د)', () => {
   it('each script writes only its own letters (and the hyphen, the space, the middle dot)', () => {
     const only: Record<string, RegExp> = {
       Latn: /^[A-Za-zāīūĀĪŪʿʾ\- ]+$/u,
-      Cyrl: /^[А-Яа-яЁё\- ]+$/u,
+      Cyrl: /^[А-Яа-яЁё‘’\- ]+$/u, // ‘ ʿayn, ’ a hamza (decision 410)
       CyrlUz: /^[А-Яа-яЁёҲҳҚқҒғЎў\- ]+$/u,
       Deva: /^[ऀ-ॿ\- ]+$/u,
       Beng: /^[ঀ-৿’\- ]+$/u,
@@ -72,7 +72,8 @@ describe('the names’ pronunciation (add-on 0072-add177 §3د)', () => {
     expect(cyrlUz('al-jabbār')).toBe('Ал-Жаббор')
     expect(cyrlUz('allāh')).toBe('Аллоҳ')
     expect(deva('al-jabbār')).toBe('अल-जब्बार')
-    expect(beng('ar-raḥmān')).toBe('আর-রাহমান')
+    // decision 410: the hasanta on every consonant with no vowel inside a word, the Names too (a bare হ is read «ô»)
+    expect(beng('ar-raḥmān')).toBe('আর-রাহ্মান')
     expect(hani('ar-raḥmān')).toBe('阿尔·拉赫曼')
     expect(hani('allāh')).toBe('安拉')
     expect(kana('ar-raḥmān')).toBe('アッ・ラフマーン')
@@ -84,7 +85,8 @@ describe('the names’ pronunciation (add-on 0072-add177 §3د)', () => {
     expect(taml('al-ḥayy')).toBe('அல்-ஹய்')
     expect(taml('al-ḫabīr')).not.toBe(taml('al-kabīr'))
     expect(taml('ḏul-jalāli wal-ʾikrām')).toBe('துல்-ஜலாலி வல்-இக்ராம்')
-    expect(thai('ar-raḥmān')).toBe('อัร-เราะห์มาน')
+    // decision 410: the phinthu, as Hisn al-Muslim's Thai prints «เราะหฺมาน» (the thanthakhat silences its letter)
+    expect(thai('ar-raḥmān')).toBe('อัร-เราะหฺมาน')
     expect(thai('aṣ-ṣamad')).toBe('อัศ-เศาะมัด')
     expect(thai('al-muʾmin')).toBe('อัล-มุอ์มิน')
     expect(thai('as-samīʿ')).toBe('อัส-สะมีอฺ')

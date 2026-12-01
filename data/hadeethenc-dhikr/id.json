@@ -1,0 +1,221 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
+ "lang": "id",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/id/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "11300": {
+   "hadith": "11300",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah! Jadikanlah dalam hatiku cahaya, dalam penglihatanku cahaya, dalam pendengaranku cahaya, di sebelah kananku cahaya, di sebelah kiriku cahaya, di atasku cahaya, di bawahku cahaya, di depanku cahaya, di belakangku cahaya dan jadikanlah untukku cahaya."
+  },
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah! Hanya kepada-Mu aku berserah diri, kepada-Mu aku beriman, kepada-Mu aku bertawakal, kepada-Mu aku kembali, dan dengan-Mu aku melawan. Ya Allah! Aku berlindung dengan kemuliaan-Mu, tidak ada sembahan yang benar kecuali Engkau, janganlah Engkau menyesatkanku. Engkau Yang Mahahidup yang tidak akan mati, sedangkan jin dan manusia pasti akan mati"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.22.0",
+   "say": "Allāhumma innī a'ūżu bika min 'ażābil-qabri, wa min 'ażābin-nār, wa min fitnatil-maḥyā wal-mamāt, wa min fitnatil-masīḥ ad-dajjāl",
+   "meaning": "Ya Allah! Sesungguhnya aku berlindung kepada-Mu dari azab kubur, azab neraka, fitnah ketika hidup dan mati, dan dari fitnah Almasih Dajal"
+  },
+  "3167": {
+   "hadith": "3167",
+   "version": "v1.22.0",
+   "meaning": "Perbanyaklah mengucapkan, 'Yā żal jalāli wal ikrām (Wahai pemilik keagungan dan kemuliaan)"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.22.0",
+   "say": "Allāhumma innī a'ūżu bi riḍāka min sakhaṭika, wa bi mu'āfātika min 'uqūbatika, wa a'ūżu bika minka, lā uḥṣī ṡanā`an 'alaika anta kamā aṡnaita 'alā nafsika",
+   "meaning": "Ya Allah! Aku berlindung dengan keridaan-Mu dari kemurkaan-Mu, dengan pengampunan-Mu dari hukuman-Mu. Aku berlindung kepada-Mu dari siksaan-Mu. Aku tidak mampu menghitung pujian dan sanjungan kepada-Mu, Engkau adalah sebagaimana yang Engkau sanjungkan kepada diri-Mu sendiri"
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah! Sesungguhnya aku memohon kepada-Mu petunjuk, ketakwaan, kesucian diri, dan kecukupan"
+  },
+  "3598": {
+   "hadith": "3598",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah! Hanya kepada-Mu aku berserah diri, kepada-Mu aku beriman, kepada-Mu aku bertawakal, kepada-Mu aku kembali, karena-Mu aku bertikai dengan musuh. Ya Allah! Aku berlindung dengan kemuliaan-Mu -tiada sesembahan yang benar selain Engkau- dari Engkau sesatkan aku. Engkau Maha Hidup yang tidak akan mati, sedang Jin dan manusia mati semua."
+  },
+  "5024": {
+   "hadith": "5024",
+   "version": "v1.22.0",
+   "meaning": "“Ya Allah, Engkaulah Penguat dan Penolongku. Dengan-Mu aku bergerak, dan dengan-Mu aku berjalan, serta dengan-Mu aku berperang.”"
+  },
+  "5329": {
+   "hadith": "5329",
+   "version": "v1.22.0",
+   "meaning": "Allāhumma innī a'ūżu bika min munkarātil-akhlāq wal-a'māl wal-ahwā`\" Artinya: \"Ya Allah, aku berlindung kepada-Mu dari akhlak dan amal perbuatan yang mungkar serta hawa nafsu"
+  },
+  "5473": {
+   "hadith": "5473",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah! Sesungguhnya kami menjadikan-Mu dileher mereka dan kami berlindung kepada-Mu dari berbagai kejahatan mereka."
+  },
+  "5477": {
+   "hadith": "5477",
+   "version": "v1.22.0",
+   "meaning": "Amalan-amalan yang kekal lagi saleh adalah (ucapan): Lā ilāha illallāh, wa subḥānallāh, wallāhu akbar, walḥamdulillāh, wa lā ḥaula wa lā quwwata illā billāh. (Tidak ada tuhan yang berhak disembah selain Allah. Mahasuci Allah. Allah Mahabesar. Segala puji bagi Allah. Tidak ada daya dan upaya kecuali dengan (daya dan upaya) Allah)"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.22.0",
+   "say": "Rabbi-gfir lī khaṭī`atī wa jahlī, wa isrāfī fī amrī kullihi, wa mā anta a'lamu bihi minnī. Allāhumma-gfir lī khaṭāyāya, wa 'amdī wa jahlī wa hazlī, wa kullu żālika 'indī. Allāhumma-gfir lī mā qaddamtu wa mā akhkhartu, wa mā asrartu wa mā a'lantu, Antal-muqaddimu wa Antal-mu`akhkhiru, wa Anta alā kulli syai`in qadīr",
+   "meaning": "Ya Tuhanku! Ampuni kesalahanku, kebodohanku, perbuatanku yang terlalu berlebihan dalam urusanku seluruhnya, dan semua yang Engkau lebih mengetahuinya dariku. Ya Allah! Ampunilah kesalahanku dan kesengajaanku, seriusku dan main-mainku; karena semua itu ada padaku. Ya Allah! Ampunilah dosaku yang telah lalu dan yang akan datang, yang kurahasiakan dan yang kutampakkan. Engkau Yang mendahulukan dan Engkau yang mengakhirkan; Engkau Mahakuasa atas segala sesuatu"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah! Sesungguhnya aku berlindung kepada-Mu dari hilangnya nikmat-Mu, berubahnya keselamatan dari-Mu, siksa-Mu yang tiba-tiba, dan semua murka-Mu"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah! Sesungguhnya aku berlindung kepadamu dari jeratan hutang, kemenangan lawan, dan kegembiraan musuh"
+  },
+  "5491": {
+   "hadith": "5491",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah, sebagaimana Engkau telah memperindah fisikku, perbaguslah akhlakku."
+  },
+  "5878": {
+   "hadith": "5878",
+   "version": "v1.22.0",
+   "meaning": "Allāhumma innī a'ūżu bika minal-'ajzi wal-kasali, wal-jubni wal-bukhli, wal-harami, wa 'ażābil-qabri. Allāhumma āti nafsī taqwāhā, wa zakkihā anta khairu man zakkāhā, anta waliyyuhā wa maulāhā. Allāhumma innī a'ūżu bika min 'ilmin lā yanfa' wa min qalbin lā yakhsya' wa min nafsin lā tasyba' wa min da'watin lā yustajābu lahā. Artinya: Ya Allah, sesungguhnya aku berlindung kepada-Mu dari sifat lemah dan malas, dari sifat takut dan bakhil, serta pikun dan azab kubur. Ya Allah, berilah jiwaku ketakwaan serta sucikanlah ia, sesungguhnya Engkau sebaik-baik yang menyucikannya. Engkaulah pelindung dan penolongnya. Ya Allah, sesungguhnya aku berlindung kepada-Mu dari ilmu yang tidak bermanfaat, hati yang tidak khusyuk, nafsu yang tidak bisa puas, dan doa yang tidak terkabul"
+  },
+  "5882": {
+   "hadith": "5882",
+   "version": "v1.22.0",
+   "meaning": "Segala puji bagi Allah yang telah memberi kami makan, minum, kecukupan dan perlindungan. Betapa banyak orang yang tidak memiliki kecukupan dan perlindungan"
+  },
+  "5883": {
+   "hadith": "5883",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah! Aku berlindung kepada-Mu dari kelaparan karena sesungguhnya ia adalah sejelek-jelek teman tidur, dan aku berlindung kepada-Mu dari khianat karena sesungguhnya ia adalah sejelek-jelek kawan dekat."
+  },
+  "5884": {
+   "hadith": "5884",
+   "version": "v1.22.0",
+   "say": "Allāhumma-kfinī biḥalālika 'an ḥarāmika, wa a'innī bifaḍlika 'amman siwāka",
+   "meaning": "Ya Allah! Cukupkanlah aku dengan rezeki-Mu yang halal hingga aku terhindar dari yang Engkau haramkan. Ya Allah! Berilah aku kecukupan dengan karunia-Mu hingga aku tidak meminta kepada selain Engkau"
+  },
+  "5914": {
+   "hadith": "5914",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah! Seungguhnya aku mohon perlindungan kepada-Mu dari ketidak berdayaan, kemalasan, rasa takut (sifat pengecut), kepikunan dan kebakhilan. Dan aku memohon perlindungan kepadaMu dari siksa kubur serta aku memohon perlindungan kepadaMu dari fitnah hidup dan mati"
+  },
+  "6015": {
+   "hadith": "6015",
+   "version": "v1.22.0",
+   "meaning": "Maha Suci lagi Maha Bersih, Rabb-nya para malaikat dan Ruh (Jibril)"
+  },
+  "6072": {
+   "hadith": "6072",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah! Aku berlindung kepada-Mu dari fitnah neraka dan azab neraka, juga dari fitnah kekayaan dan kefakiran."
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.22.0",
+   "meaning": "Nabi ﷺ ketika masuk masjid membaca, \"A'ūżu billāhil-'aẓīm wa biwajhihil-karīm wa sulṭānihil-qadīm minasy-syaiṭānir-rajīm (Aku berlindung kepada Allah Yang Mahaagung dan dengan wajah-Nya yang mulia serta kekuasaan-Nya yang kidam (tak bermula) dari setan yang terkutuk)"
+  },
+  "8311": {
+   "hadith": "8311",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah! Tuhan Jibril, Mikail dan Israfil. Pencipta langit dan bumi, Zat Yang mengetahui perkara gaib dan tampak. Engkaulah yang menetapkan keputusan apa yang diperselisihkan di antara hamba-hamba-Mu. Tunjukkanlah aku kepada kebenaran yang diperselisihkan (manusia) dengan izin-Mu. Sesungguhnya Engkau menunjukkan siapa saja yang Engkau kehendaki ke jalan yang lurus."
+  },
+  "8956": {
+   "hadith": "8956",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah! Sesungguhnya aku meminta kepada-Mu kebaikannya, kebaikan yang terkandung di dalamnya, dan kebaikan tujuan dikirimkannya angin tersebut. Aku berlindung kepada-Mu dari keburukannya, keburukan yang terkandung di dalamnya, dan keburukan tujuan dikirimkannya angin tersebut."
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.22.0",
+   "say": "Allāhumma bika aṣbaḥnā, wa bika amsainā, wa bika naḥyā, wa bika namūtu, wa ilaikan-nusyūr"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.22.0",
+   "meaning": "Siapa yang mendengar muazin lalu mengucapkan, 'Asyhadu allā ilāha illallāhu waḥdahū lā syarīkalah, wa anna muḥammadan 'abduhū wa rasūluh, raḍītu billāhi rabban, wa bi muḥammadin rasūlan, wa bil-islāmi dīnan (Aku bersaksi bahwa tidak ada Tuhan yang hak selain Allah semata, tidak ada sekutu bagi-Nya. Aku juga bersaksi bahwa Muhammad adalah hamba dan rasul-Nya. Aku rida Allah sebagai Tuhanku, Muhammad sebagai rasulku, dan Islam sebagai agamaku),' maka dosanya akan diampuni"
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "version": "v1.22.0",
+   "say": "Allāhumma-kfinī biḥalālika 'an ḥarāmika, wa a'innī bifaḍlika 'amman siwāka",
+   "meaning": "Ya Allah! Cukupkanlah aku dengan rezeki-Mu yang halal hingga aku terhindar dari yang Engkau haramkan. Ya Allah! Berilah aku kecukupan dengan karunia-Mu hingga aku tidak meminta kepada selain Engkau"
+  },
+  "mq:fasting-3": {
+   "hadith": "10110",
+   "version": "v1.22.0",
+   "meaning": "Orang-orang yang berpuasa telah berbuka di tempat kalian dan orang-orang baik telah memakan makanan kalian serta para malaikat mendoakan kalian"
+  },
+  "mq:fear-0": {
+   "hadith": "5473",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah! Sesungguhnya kami menjadikan-Mu dileher mereka dan kami berlindung kepada-Mu dari berbagai kejahatan mereka."
+  },
+  "mq:graves-0": {
+   "hadith": "10407",
+   "version": "v1.22.0",
+   "meaning": "Katakanlah, \"As-salāmu 'alā ahlid-diyāri minal-mu`minīna wal-Muslimīn, wa yarḥamullāhu al-mustaqdimīna min kum wal-musta`khirīn, wa innā in syā` Allāhu bikum lāḥiqūn\" (Keselamatan untuk kalian wahai penghuni tempat tinggal (kuburan) ini, dari kalangan kaum Mukminin dan Muslimin dan semoga Allah merahmati orang-orang yang mendahului kami dan orang-orang yang akan menyusul kami, dan kami insya Allah akan menyusul kalian)."
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.22.0",
+   "meaning": "Nabi ﷺ ketika masuk masjid membaca, \"A'ūżu billāhil-'aẓīm wa biwajhihil-karīm wa sulṭānihil-qadīm minasy-syaiṭānir-rajīm (Aku berlindung kepada Allah Yang Mahaagung dan dengan wajah-Nya yang mulia serta kekuasaan-Nya yang kidam (tak bermula) dari setan yang terkutuk)"
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.22.0",
+   "meaning": "Ażhibil-ba`sa, rabban-nās, wa-syfi antasy-syāfī, lā syifā`a illā syifā`uka, syifā`an lā yugādiru saqaman (Hilangkanlah penyakit ini, wahai Tuhan manusia! Sembuhkanlah ia, karena Engkaulah Yang Maha Menyembuhkan, tiada kesembuhan selain kesembuhan-Mu, dengan kesembuhan yang tidak meninggalkan penyakit)"
+  },
+  "mq:sleep-3": {
+   "hadith": "6167",
+   "version": "v1.22.0",
+   "meaning": "Allāhumma qinī 'ażābaka yauma tajma'u -aw tab'aṡu- 'ibādaka.\" Artinya: \"Ya Allah, jagalah diriku dari siksa-Mu pada hari Engkau mengumpulkan -atau membangkitkan- hamba-hamba-Mu"
+  },
+  "mq:sleep-6": {
+   "hadith": "5882",
+   "version": "v1.22.0",
+   "meaning": "Segala puji bagi Allah yang telah memberi kami makan, minum, kecukupan dan perlindungan. Betapa banyak orang yang tidak memiliki kecukupan dan perlindungan"
+  },
+  "mq:travel-8": {
+   "hadith": "3058",
+   "version": "v1.22.0",
+   "meaning": "Aku titipkan kepada Allah (pemeliharaan) agamamu, amanahmu dan akhir penutup amalmu"
+  },
+  "mq:wind-0": {
+   "hadith": "8956",
+   "version": "v1.22.0",
+   "meaning": "Ya Allah! Sesungguhnya aku meminta kepada-Mu kebaikannya, kebaikan yang terkandung di dalamnya, dan kebaikan tujuan dikirimkannya angin tersebut. Aku berlindung kepada-Mu dari keburukannya, keburukan yang terkandung di dalamnya, dan keburukan tujuan dikirimkannya angin tersebut."
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.22.0",
+   "meaning": "Perkataan yang paling dicintai Allah ada empat: subḥānallāh (Mahasuci Allah), alḥamdulillāh (segala puji bagi Allah), lā ilāha illallāh (tiada tuhan yang berhak disembah kecuali Allah), dan allāhu akbar (Allah Mahabesar). Tidak masalah dari mana pun engkau memulai"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.22.0",
+   "meaning": "Perkataan yang paling dicintai Allah ada empat: subḥānallāh (Mahasuci Allah), alḥamdulillāh (segala puji bagi Allah), lā ilāha illallāh (tiada tuhan yang berhak disembah kecuali Allah), dan allāhu akbar (Allah Mahabesar). Tidak masalah dari mana pun engkau memulai"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.22.0",
+   "meaning": "Perkataan yang paling dicintai Allah ada empat: subḥānallāh (Mahasuci Allah), alḥamdulillāh (segala puji bagi Allah), lā ilāha illallāh (tiada tuhan yang berhak disembah kecuali Allah), dan allāhu akbar (Allah Mahabesar). Tidak masalah dari mana pun engkau memulai"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.22.0",
+   "meaning": "Perkataan yang paling dicintai Allah ada empat: subḥānallāh (Mahasuci Allah), alḥamdulillāh (segala puji bagi Allah), lā ilāha illallāh (tiada tuhan yang berhak disembah kecuali Allah), dan allāhu akbar (Allah Mahabesar). Tidak masalah dari mana pun engkau memulai"
+  }
+ }
+}

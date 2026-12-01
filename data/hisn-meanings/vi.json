@@ -1,0 +1,122 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 193987, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "vi",
+ "source": {
+  "item": 193987,
+  "url": "https://islamhouse.com/vi/books/193987/",
+  "title": "Hisnul Muslim",
+  "by": "MÁCH ZÊN (Abu Hisaan Ibnu Ysa), Văn phòng Al-Rabwah",
+  "file": "vi-hisn-almuslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/vi/ih_books/single/vi-hisn-almuslim.pdf",
+  "version": "2026-11-08",
+  "fetched": "2026-11-12",
+  "ocr": "the edition's PDF text layer and macOS Vision (vi-VT), line by line, add-on 0072-add269"
+ },
+ "rows": {
+  "3504": {
+   "text": "Lạy Allah, Bề tôi cầu xin Ngài che chở tránh khỏi lầm lạc hoặc bị làm cho lầm lạc hoặc làm sai hoặc bị hướng dẫn sai hoặc làm điều bất công hoặc bị ép buộc làm điều bất công hoặc làm điều ngu muội hoặc bị hướng dẫn làm điều ngu đần."
+  },
+  "3518": {
+   "text": "Lạy Allah, bề tôi cầu xin Ngài che chở tránh khỏi sự keo kiệt, bần tiện, nhúc nhát, tránh khỏi sự yếu ớt khi về già, tránh khỏi sự thử thách của Dajjaal và tránh khỏi sự hành phạt ở dưới mộ."
+  },
+  "4828": {
+   "text": "Lạy Allah, xin hãy ban phúc lành cho họ trong những bổng lộc mà Ngài đã cung cấp, xin hãy tha thứ và thương yêu họ."
+  },
+  "5141": {
+   "text": "Lạy Allah, bề tôi hi vọng được Ngài thương xót, xin đừng bỏ mặt bề tôi dù chỉ trong nháy mắt và xin hãy cải thiện mọi vụ việc của bề tôi. Không có Thượng Đế nào đích thực ngoại trừ Ngài."
+  },
+  "5431": {
+   "text": "Mọi lời ca ngợi, tán dương đều kính dâng Al- lah, chỉ vì Ngài thành tâm ca ngợi, tán dương, ngày càng nhiều hơn và vô tận không bao giờ ngưng cũng không bao giờ đủ."
+  },
+  "5473": {
+   "text": "Lạy Allah, Ngài là niềm chiến thắng của bề tôi, Ngài là Đấng phù hộ của bề tôi, chỉ vì Ngài bề tôi cử động và chỉ vì Ngài bề tôi Jihaad với kẻ thù."
+  },
+  "5882": {
+   "text": "Lạy Allah, Đấng am tường mọi việc huyền bí và hiện tại, Đấng tạo dựng lên trời đất, Thượng Đế của tất cả vạn vật và quyền cai quản thuộc về Ngài, bề tôi xin tuyên thệ không có Thượng Đế nào đích thực ngoại trừ Ngài, bề tôi cầu xin Ngài che chở tránh mọi điều xấu của bản thân, của Shayton và sự tổ hợp của hắn, và cầu xin hãy bao dung khi bề tôi phạm tội và truyền bá (tội lỗi đó) cho người Muslim khác."
+  },
+  "65511": {
+   "text": "Lạy Allah, thỉnh cầu sự khoan dung, độ lượng của Ngài bao trùm tất cả, xin hãy tha thứ cho bề tôi."
+  },
+  "65527": {
+   "text": "Mưa rơi xuống là đặt ân và lòng khoan dung của Allah cho bầy tôi."
+  },
+  "66069": {
+   "text": "Lạy Allah, xin hãy ban cho bề tôi sức sống nếu cuộc sống tốt hơn (cái chết), ngược lại nếu cái chết thoải mái, nhẹ nhỏm hơn thì hãy cho bề tôi được chết."
+  },
+  "8311": {
+   "text": "Allah vĩ đại nhất, Allah vĩ đại nhất, Allah vĩ đại nhất; tất cả mọi lời ca ngợi tán dương đều là của Ngài, tất cả mọi lời ca ngợi tán dương đều là của Ngài, tất cả mọi lời ca ngợi tán dương đều là của Ngài; vinh quang thay Allah từ sáng đến chiều, vinh quang thay Allah từ sáng đến chiều, vinh quang thay Allah từ sáng đến chiều; cầu xin Allah che chở tránh khỏi sự thổi phù phép và lời xúi giục của Shayton."
+  },
+  "8956": {
+   "text": "Vinh quang thay Đấng mọi lời ca ngợi tán dương là của Ngài, Đấng mà Thần Sấm luôn ca tụng tán dương và tất cả Thiên Thần vì Ngài mà khiếp sợ."
+  },
+  "morning:5490": {
+   "text": "Mỗi sáng bình minh lên và mỗi chiều hoàng hôn xuống bầy tôi nằm trong sự bảo vệ của Ngài. Ngài ban cho bầy tôi sự sống và làm cho bầy tôi chết rồi sau đó Ngài phục sinh bầy tôi lại (để phán xử)."
+  },
+  "morning:5508": {
+   "text": "Vinh quang thay Allah, với muôn vạn tạo hóa của Ngài, sự tự hài lòng của Ngài cũng như sự vĩ đại chiếc ngai vương của Ngài cùng với sự phong phú ngôn từ của Ngài, xin kính dâng lên Ngài mọi ca ngợi và tán dương."
+  },
+  "mq:calamity-0": {
+   "text": "Lạy Allah, xin hãy dung thứ tội lỗi cho người chết, xin hãy nâng cao địa vị của ông ấy (bà ấy) trong số người được hướng dẫn, xin hãy thay đổi kết cuộc của ông ta tốt hơn những người còn lại, xin hãy dung thứ tội lỗi cho bầy tôi và cho ông ta, lạy Thượng Đế của vũ trụ. Và hãy nới rộng ngôi mộ của ông ta và ban ánh sáng trong ngôi mộ ông ta."
+  },
+  "mq:clothes-0": {
+   "text": "Cầu xin Allah, Đấng Tối Cao ban cho anh sống thọ để được mặc áo đến cũ, sau đó thay cho anh áo khác tốt hơn nó."
+  },
+  "mq:distress-0": {
+   "text": "Lạy Allah, bề tôi hi vọng được Ngài thương xót, xin đừng bỏ mặt bề tôi dù chỉ trong nháy mắt và xin hãy cải thiện mọi vụ việc của bề tôi. Không có Thượng Đế nào đích thực ngoại trừ Ngài."
+  },
+  "mq:distress-1": {
+   "text": "Lạy Allah, Lạy Allah, Ngài là Thượng Đế của bề tôi và bề tôi sẽ không bao giờ tổ hợp Ngài với bất cứ ai hay vật gì."
+  },
+  "mq:fasting-2": {
+   "text": "Lạy Allah, thỉnh cầu sự khoan dung, độ lượng của Ngài bao trùm tất cả, xin hãy tha thứ cho bề tôi."
+  },
+  "mq:fear-0": {
+   "text": "Lạy Allah, Ngài là niềm chiến thắng của bề tôi, Ngài là Đấng phù hộ của bề tôi, chỉ vì Ngài bề tôi cử động và chỉ vì Ngài bề tôi Jihaad với kẻ thù."
+  },
+  "mq:food-2": {
+   "text": "Mọi lời ca ngợi, tán dương đều kính dâng Al- lah, chỉ vì Ngài thành tâm ca ngợi, tán dương, ngày càng nhiều hơn và vô tận không bao giờ ngưng cũng không bao giờ đủ."
+  },
+  "mq:food-3": {
+   "text": "Lạy Allah, xin hãy ban phúc lành cho họ trong những bổng lộc mà Ngài đã cung cấp, xin hãy tha thứ và thương yêu họ."
+  },
+  "mq:food-6": {
+   "text": "Mọi lời ca ngợi, tán dương kính dâng lên Al- lah, Đấng đã ban cho thức ăn này và cung cấp nó cho bề tôi trong khi bề tôi không có khả năng tạo ra nó."
+  },
+  "mq:food-7": {
+   "text": "Lạy Allah, xin hãy cung cấp thức ăn, thức uống cho ai đã cung cấp thức ăn, thức uống cho bề tôi."
+  },
+  "mq:home-1": {
+   "text": "Lạy Allah, Bề tôi cầu xin Ngài che chở tránh khỏi lầm lạc hoặc bị làm cho lầm lạc hoặc làm sai hoặc bị hướng dẫn sai hoặc làm điều bất công hoặc bị ép buộc làm điều bất công hoặc làm điều ngu muội hoặc bị hướng dẫn làm điều ngu đần."
+  },
+  "mq:iftar-0": {
+   "text": "Lạy Allah, thỉnh cầu sự khoan dung, độ lượng của Ngài bao trùm tất cả, xin hãy tha thứ cho bề tôi."
+  },
+  "mq:marriage-0": {
+   "text": "Lạy Allah, xin hãy ban cho bề tôi cuộc sống tốt đẹp, hạnh phúc khi chung sống với nàng và hưởng được mọi điều tốt đẹp mà Ngài đã tạo cho nàng. Và cầu xin hãy che chở tránh mọi điều xấu từ nàng và mọi điều xấu mà Ngài đã tạo cho nàng."
+  },
+  "mq:mosque-0": {
+   "text": "Cầu xin Allah Đấng Vĩ Đại, Đấng Rất Mực Rộng Lượng, Đấng có uy quyền vĩnh hằng che chở tránh xa sự cám dỗ của Shayton đáng bị nguyền rủa."
+  },
+  "mq:rain-0": {
+   "text": "Mưa rơi xuống là đặt ân và lòng khoan dung của Allah cho bầy tôi."
+  },
+  "mq:rain-1": {
+   "text": "Lạy Allah, xin hãy cho mưa xuống vườn tược, đồng ruộng, đồi núi và thung lũng chứ đừng trúc xuống làng mạc."
+  },
+  "mq:sleep-0": {
+   "text": "Vinh quang thay Allah"
+  },
+  "mq:sleep-6": {
+   "text": "Lạy Allah, Đấng am tường mọi việc huyền bí và hiện tại, Đấng tạo dựng lên trời đất, Thượng Đế của tất cả vạn vật và quyền cai quản thuộc về Ngài, bề tôi xin tuyên thệ không có Thượng Đế nào đích thực ngoại trừ Ngài, bề tôi cầu xin Ngài che chở tránh mọi điều xấu của bản thân, của Shayton và sự tổ hợp của hắn, và cầu xin hãy bao dung khi bề tôi phạm tội và truyền bá (tội lỗi đó) cho người Muslim khác."
+  },
+  "mq:toilet-0": {
+   "text": "Cầu xin sự tha thứ của Ngài."
+  },
+  "mq:travel-8": {
+   "text": "Cầu xin Allah ban cho anh thêm lòng kính sợ, tha thứ tội lỗi cho anh và làm cho nơi anh ở mọi việc đều dễ dàng thuận lợi tốt đẹp."
+  },
+  "mq:wind-0": {
+   "text": "Vinh quang thay Đấng mọi lời ca ngợi tán dương là của Ngài, Đấng mà Thần Sấm luôn ca tụng tán dương và tất cả Thiên Thần vì Ngài mà khiếp sợ."
+  }
+ }
+}

@@ -269,7 +269,7 @@ function NameArch({ children }: { children: ReactNode }) {
             <path key={i} d={dd} fill="#fff" opacity={o} />
           ))}
         </svg>
-        <div className="c2-arch-glow" aria-hidden="true" />
+        <div className="c2-arch-glow" aria-hidden="true" data-decor="" />
         <div className="c2-arch-in">{children}</div>
       </div>
     </Framed>

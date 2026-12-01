@@ -15,3 +15,8 @@ export const HADEETHENC_LANGS = [...TEN, ...MORE, ...LATER]
 // apart (hadeethenc-build.mjs --add216 → data/processed/hadith-add216.jsonl and hadith_weak-add216.jsonl), so the
 // files the other languages use stay as they are.
 export const ADD216 = ['ak', 'ln', 'mos', 'om', 'rn', 'yao']
+// ADD269: the served languages (data/served-langs.json) HadeethEnc offers that had no row (add-on 0072-add269, Talal 1
+// December 2026 02:37: «HadeethEnc (every hadith in the app that HadeethEnc has, in every language it offers)»; every one in
+// https://hadeethenc.com/api/v1/languages, read 1 December 2026). Fetched with --langs gu,kn,lt,mk,nl,pa,ro,rw,sq,sv,tg
+// and built apart (hadeethenc-build.mjs --add269 → data/processed/hadith-add269.jsonl and hadith_weak-add269.jsonl).
+export const ADD269 = ['gu', 'kn', 'lt', 'mk', 'nl', 'pa', 'ro', 'rw', 'sq', 'sv', 'tg']

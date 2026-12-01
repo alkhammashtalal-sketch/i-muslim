@@ -1996,6 +1996,15 @@ struct TasbihView<Plus: View>: View {
                             .lineLimit(3)
                             .minimumScaleFactor(0.45)
                             .environment(\.layoutDirection, MWScript.direction(step.zikr))
+                        // add-on 0072-add266: outside Arabic, the words' reading in the reader's letters
+                        if let say = step.say, !say.isEmpty {
+                            Text(verbatim: say)
+                                .font(MWFont.plex(11 * s, .medium))
+                                .foregroundColor(MW.paper.opacity(0.85))
+                                .multilineTextAlignment(.center)
+                                .lineLimit(2)
+                                .minimumScaleFactor(0.6)
+                        }
                         Text(verbatim: MWDigits.write(t.n, t.digits))
                             .font(MWFont.plex(34 * s, .bold))
                             .foregroundColor(MW.countdown)

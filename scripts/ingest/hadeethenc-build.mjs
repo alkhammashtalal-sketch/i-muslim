@@ -23,18 +23,25 @@
 // Add-on 0072-add216 §1: the six languages of ADD216 alone, by the same rules, into files of their own
 // (hadith-add216.jsonl, hadith_weak-add216.jsonl, hadith_excluded-add216.json); the files above stay as they are.
 //   node scripts/ingest/hadeethenc-build.mjs --add216
+// Add-on 0072-add269: the eleven served languages of ADD269 the same way (hadith-add269.jsonl, …):
+//   node scripts/ingest/hadeethenc-build.mjs --add269
 import fs from 'node:fs'
 import path from 'node:path'
-import { ADD216, HADEETHENC_LANGS } from './lib/hadeethenc-langs.mjs'
+import { ADD216, ADD269, HADEETHENC_LANGS } from './lib/hadeethenc-langs.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const RAW = path.join(ROOT, 'data/raw/hadeethenc')
 const OUT = path.join(ROOT, 'data/processed')
 const MAP_FILE = path.join(ROOT, 'data/hadith-grade-map.json')
 // The ten and, since reply 0033-add2 §2, the 21 other content languages; a language not fetched is skipped below.
-const IS_ADD216 = process.argv.includes('--add216')
-const LANGS = IS_ADD216 ? ADD216 : HADEETHENC_LANGS
-const SUFFIX = IS_ADD216 ? '-add216' : ''
+const IS_ADD269 = process.argv.includes('--add269')
+// a part built apart (add216, add269): its own files, no grade table
+const IS_ADD216 = process.argv.includes('--add216') || IS_ADD269
+// add269 also takes, in every language fetched before (HADEETHENC_LANGS, ADD216), the rows HadeethEnc has added since for
+// a hadith the app shows in Arabic (fetched again with --fresh-versions, their version from `versions269`), and only those
+const OLD = [...HADEETHENC_LANGS, ...ADD216].filter((l) => l !== 'ar')
+const LANGS = IS_ADD269 ? [...ADD269, ...OLD] : IS_ADD216 ? ADD216 : HADEETHENC_LANGS
+const SUFFIX = IS_ADD269 ? '-add269' : IS_ADD216 ? '-add216' : ''
 
 const strip = (s) => (s ?? '').replace(/[\u064B-\u0652\u0670\u0640]/g, '').trim()
 export const WEAK = /ضعيف|موضوع|منكر|لا يصح/
@@ -76,7 +83,23 @@ function build() {
   const excluded = []
   const grades = {}
   const counts = {}
+  // add269: the rows the app has already (lang:id), and the hadiths it shows in Arabic
+  const have = new Set()
+  const shownAr = new Set()
+  if (IS_ADD269)
+    for (const f of ['hadith.jsonl', 'hadith_weak.jsonl', 'hadith-add216.jsonl', 'hadith_weak-add216.jsonl']) {
+      const p = path.join(OUT, f)
+      if (!fs.existsSync(p)) continue
+      for (const line of fs.readFileSync(p, 'utf8').split('\n')) {
+        const m = line.match(/^\{"lang":"([a-z]+)","version":(?:"[^"]*"|null),"id":"(\d+)"/)
+        if (!m) continue
+        have.add(`${m[1]}:${m[2]}`)
+        if (m[1] === 'ar') shownAr.add(m[2])
+      }
+    }
   for (const lang of LANGS) {
+    const old = IS_ADD269 && OLD.includes(lang)
+    if (old && !manifest.versions269?.[lang]?.version) continue
     const dir = path.join(RAW, lang)
     if (!fs.existsSync(dir)) continue
     // A language whose fetch stopped or has not finished is left out whole (reply 0033-add2 §2), never in part.
@@ -88,6 +111,7 @@ function build() {
     const c = (counts[lang] = { total: 0, 1: 0, 2: 0, 3: 0, X: 0, weak: 0, mawdu: 0, mixed: 0, review: 0 })
     for (const f of fs.readdirSync(dir).filter((x) => /^\d+\.json$/.test(x)).sort((a, b) => Number.parseInt(a) - Number.parseInt(b))) {
       const r = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))
+      if (old && (have.has(`${lang}:${r.id}`) || !shownAr.has(String(r.id)))) continue
       const gradeAr = lang === 'ar' ? r.grade : r.grade_ar
       const attributionAr = lang === 'ar' ? r.attribution : r.attribution_ar
       const { class: cls, tier, mawquf } = classify(gradeAr, attributionAr, map)
@@ -98,7 +122,7 @@ function build() {
         grades[k] ??= { grade: k, count: 0, class: cls, tier, mapped: Boolean(map[k]), ...(mawquf ? { mawquf } : {}) }
         grades[k].count++
       }
-      const rec = { lang, version: manifest.versions?.[lang]?.version ?? null, ...r, class: cls, tier, mawquf: Boolean(mawquf) }
+      const rec = { lang, version: (old ? manifest.versions269[lang].version : manifest.versions?.[lang]?.version) ?? null, ...r, class: cls, tier, mawquf: Boolean(mawquf) }
       if (tier !== 'X') kept.push(rec)
       else if (cls === 'review') {
         c.review++

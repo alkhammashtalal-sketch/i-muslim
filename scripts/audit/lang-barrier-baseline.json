@@ -1448,6 +1448,222 @@
     "to": 3,
     "why": "stage E (strings255, 26 Nov 2026): the 100 lines of add255 §2 (7), §3 (14) and add256 §6 (79) translated in this language (relay/w1/0072-review-queue/strings255/), so the line is back to its value before stage A."
    }
+  },
+  {
+   "lang": "en",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 58,
+   "now": 99,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 26 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 41 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "id",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 57,
+   "now": 94,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 30 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 37 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "ms",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 179,
+   "now": 220,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 26 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 41 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "tr",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 59,
+   "now": 100,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 26 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 41 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "fr",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 113,
+   "now": 154,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 26 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 41 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "es",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 58,
+   "now": 96,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 29 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 38 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "bn",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 76,
+   "now": 143,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 0 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 67 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "hi",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 69,
+   "now": 136,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 0 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 67 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "ru",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 59,
+   "now": 126,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 0 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 67 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "zh",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 67,
+   "now": 134,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 0 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 67 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "sw",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 115,
+   "now": 151,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 31 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 36 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "ha",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 183,
+   "now": 224,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 26 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 41 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "de",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 141,
+   "now": 182,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 26 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 41 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "uz",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 166,
+   "now": 233,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 0 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 67 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "bs",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 65,
+   "now": 106,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 26 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 41 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "so",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 357,
+   "now": 398,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 26 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 41 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "am",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 246,
+   "now": 313,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 0 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 67 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "yo",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 351,
+   "now": 392,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 26 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 41 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "tl",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 62,
+   "now": 98,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 31 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 36 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "ta",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 276,
+   "now": 343,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 0 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 67 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "ml",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 340,
+   "now": 407,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 0 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 67 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "th",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 115,
+   "now": 182,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 0 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 67 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "vi",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 117,
+   "now": 158,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 26 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 41 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "ja",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 183,
+   "now": 250,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 0 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 67 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "pt",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 107,
+   "now": 144,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 30 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 37 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "it",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 161,
+   "now": 193,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 35 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 32 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "az",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 152,
+   "now": 189,
+   "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 30 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 37 without one count as Arabic alone. Nothing shown got worse."
   }
  ],
  "written": "2026-11-11",
@@ -1572,7 +1788,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 58,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1768,7 +1984,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 57,
+    "arabicOnly": 94,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1866,7 +2082,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 179,
+    "arabicOnly": 220,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1964,7 +2180,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 59,
+    "arabicOnly": 100,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2062,7 +2278,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 113,
+    "arabicOnly": 154,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2160,7 +2376,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 58,
+    "arabicOnly": 96,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2258,7 +2474,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 76,
+    "arabicOnly": 143,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2356,7 +2572,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 69,
+    "arabicOnly": 136,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2552,7 +2768,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 59,
+    "arabicOnly": 126,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2650,7 +2866,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 67,
+    "arabicOnly": 134,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2748,7 +2964,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 115,
+    "arabicOnly": 151,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2846,7 +3062,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 183,
+    "arabicOnly": 224,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2944,7 +3160,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 141,
+    "arabicOnly": 182,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3140,7 +3356,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 166,
+    "arabicOnly": 233,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3238,7 +3454,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 65,
+    "arabicOnly": 106,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3336,7 +3552,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 357,
+    "arabicOnly": 398,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3434,7 +3650,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 246,
+    "arabicOnly": 313,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3532,7 +3748,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 351,
+    "arabicOnly": 392,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3630,7 +3846,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 62,
+    "arabicOnly": 98,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3728,7 +3944,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 276,
+    "arabicOnly": 343,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3826,7 +4042,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 340,
+    "arabicOnly": 407,
     "absent": 0,
     "latinLeak": 0
    },
@@ -4022,7 +4238,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 115,
+    "arabicOnly": 182,
     "absent": 0,
     "latinLeak": 0
    },
@@ -4120,7 +4336,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 117,
+    "arabicOnly": 158,
     "absent": 0,
     "latinLeak": 0
    },
@@ -4218,7 +4434,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 183,
+    "arabicOnly": 250,
     "absent": 0,
     "latinLeak": 0
    },
@@ -4316,7 +4532,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 107,
+    "arabicOnly": 144,
     "absent": 0,
     "latinLeak": 0
    },
@@ -4414,7 +4630,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 161,
+    "arabicOnly": 193,
     "absent": 0,
     "latinLeak": 0
    },
@@ -4512,7 +4728,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 152,
+    "arabicOnly": 189,
     "absent": 0,
     "latinLeak": 0
    },

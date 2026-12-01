@@ -1152,7 +1152,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1160,10 +1160,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 842,
+    "explained": 842,
+    "of_arabic": 842,
+    "percent": 23.6
    }
   },
   {
@@ -1248,7 +1248,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1256,10 +1256,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 842,
+    "explained": 842,
+    "of_arabic": 842,
+    "percent": 23.6
    }
   },
   {
@@ -1312,7 +1312,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1320,10 +1320,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 548,
+    "explained": 548,
+    "of_arabic": 548,
+    "percent": 15.3
    }
   },
   {
@@ -1376,7 +1376,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1384,10 +1384,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 841,
+    "explained": 841,
+    "of_arabic": 841,
+    "percent": 23.5
    }
   },
   {
@@ -1440,7 +1440,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1448,10 +1448,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 842,
+    "explained": 842,
+    "of_arabic": 842,
+    "percent": 23.6
    }
   },
   {
@@ -1536,7 +1536,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1544,10 +1544,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 841,
+    "explained": 841,
+    "of_arabic": 841,
+    "percent": 23.5
    }
   },
   {
@@ -1632,7 +1632,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1640,10 +1640,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 768,
+    "explained": 768,
+    "of_arabic": 768,
+    "percent": 21.5
    }
   },
   {
@@ -1664,7 +1664,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1672,10 +1672,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 562,
+    "explained": 562,
+    "of_arabic": 562,
+    "percent": 15.7
    }
   },
   {
@@ -1728,7 +1728,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1736,10 +1736,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 735,
+    "explained": 735,
+    "of_arabic": 735,
+    "percent": 20.6
    }
   },
   {
@@ -1760,7 +1760,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1768,10 +1768,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 633,
+    "explained": 633,
+    "of_arabic": 633,
+    "percent": 17.7
    }
   },
   {
@@ -1824,7 +1824,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1832,10 +1832,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 588,
+    "explained": 588,
+    "of_arabic": 588,
+    "percent": 16.5
    }
   },
   {

@@ -1475,6 +1475,20 @@
   "disputedEvidence": "በዚህ ጉዳይ ላይ ያሉ ማስረጃዎች",
   "disputedViews": "ዑለማዎች በዚህ ጉዳይ ላይ የሚሉት"
  },
+ "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
+  "understand": "ጥያቄዎን እንድረዳ ይርዱኝ",
+  "aspects": "ስለ የትኛው ገጽታ ነው የሚጠይቁት?",
+  "aspectsSrc": "እነዚህ ገጽታዎች በተረጋገጡ ምንጮች የታተሙ የፈትዋ ምዕራፎች ርዕሶች ናቸው",
+  "write": "ማለት የፈለጉትን ይጻፉ",
+  "writeOr": "ወይም ማለት የፈለጉትን ይጻፉ",
+  "keep": "የመጀመሪያ ጥያቄዎን «{q}» ከጻፉት ጋር አብሬ እፈልጋለሁ።",
+  "didYouMean": "ከእነዚህ ጥያቄዎች አንዱን ማለትዎ ነው?",
+  "fromFatwas": "ከታተሙ የፈትዋ ጥያቄዎች",
+  "fromHadiths": "ከ«የተተረጎሙ የነቢዩ ሐዲሦች ኢንሳይክሎፒዲያ» ርዕሶች",
+  "fromApp": "በመተግበሪያው ከተጠቆሙ ጥያቄዎች",
+  "nearBadge": "ለጥያቄዎ ቅርብ ነው፣ ቀጥተኛ መልስ አይደለም",
+  "askThis": "ይጠይቁ፦ {q}"
+ },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "እውቀትን አጋራ",
   "sheetTitle": "እውቀትን አጋራ",
@@ -1983,7 +1997,8 @@
   "close": "ዝጋ",
   "hisnLabel": "የዚክሩ ትርጉም",
   "hisnBook": "ሒስኑል ሙስሊም",
-  "humanTr": "በሰዎች የተተረጎመ"
+  "humanTr": "በሰዎች የተተረጎመ",
+  "noApprovedTr": "የዚህ ዚክር በቋንቋዎ የጸደቀ ትርጉም ገና የለም"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "መረዳትዎን ያረጋግጡ",

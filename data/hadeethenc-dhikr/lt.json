@@ -1,0 +1,76 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
+ "lang": "lt",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/lt/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.27.0",
+   "meaning": "Allahuma inni audhu bika min adhabil-kabr, va min adhabin-nar, va min fitnatil-mahja val-mamat, va min fitnatil-masihid-dadžal"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.27.0",
+   "meaning": "„O Allahe, aš ieškau prieglobsčio Tavo malonėje nuo Tavo rūstybės, ir Tavo atleidime – nuo Tavo bausmės, ir ieškau prieglobsčio pas Tave nuo Tavęs paties. Aš negaliu išvardyti visų pagyrų Tau, kurių Tu esi vertas. Tu esi toks, koks pats Save pagyrei.“"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.27.0",
+   "meaning": "„Viešpatie, atleisk man mano nuodėmes, mano neišmanymą, mano perteklių visuose mano reikaluose ir viską, ką Tu žinai geriau už mane. O Allahe, atleisk man mano nuodėmes – tyčines, padarytas netyčia ar juokais – ir visas, kurias aš padariau. O Allahe, atleisk tai, ką padariau, ir tai, ko nepadariau, tai, ką padariau slapta, ir tai, ką padariau viešai. Tu esi Įvertintojas ir Atidedantis. Tu esi Visagalis.“"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.27.0",
+   "meaning": "„O Allahe, aš ieškau prieglobsčio pas Tave nuo Tavo palaimos atėmimo, nuo Tavo ramybės virsmo, nuo netikėtos Tavo bausmės ir nuo visko, kas Tau nepatinka.“"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.27.0",
+   "meaning": "„O Allahe, ieškau prieglobsčio pas Tave nuo to, kad būčiau nugalėtas skolų, nugalėtas priešų ir nuo mano priešų pasitenkinimo mano nesėkme.“"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.27.0",
+   "meaning": "įeidavo į mečetę, jis sakydavo: „Aūzu billahil-azym, ua biuadžhihil-karym, ua sultanihil-kadym minaš-šaitanir-radžym“ (ieškau prieglobsčio pas Allahą, Didįjį, Jo kilnų Veidą ir amžiną valdžią nuo prakeiktojo šėtono)"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.27.0",
+   "meaning": "„O Allahe, Tavo dėka mes įžengiam rytan, ir Tavo dėka mes įžengiam vakaran, Tavo dėka mes gyvenam ir Tavo dėka mes mirštam, ir mūsų prisikėlimas pas Tave"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.27.0",
+   "meaning": "„Kas išgirdęs muaziną (kviečiantįjį maldai) pasako: „Aš-hadu allia ilaha illallah vahdahu la šarika lah va anna Muchammadan abduhu va rasuluh, raditu billahi rabban, va bi Muchammadin rasulan va bil Islami dinan (aš liudiju, kad nėra jokio kito dievo, išskyrus Allahą, vieną, be partnerio ir kad Muchammedas yra Jo tarnas ir Pasiuntinys, esu patenkintas Allahu kaip Viešpačiu, Muchammedu kaip Pasiuntiniu ir islamu kaip religija), jo nuodėmės bus atleistos.“"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.27.0",
+   "meaning": "įeidavo į mečetę, jis sakydavo: „Aūzu billahil-azym, ua biuadžhihil-karym, ua sultanihil-kadym minaš-šaitanir-radžym“ (ieškau prieglobsčio pas Allahą, Didįjį, Jo kilnų Veidą ir amžiną valdžią nuo prakeiktojo šėtono)"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.27.0",
+   "meaning": "„Mylimiausi posakiai Allahui yra ketveri: subchan-Allah (šlovė Allahui), al-chamdu-lilliah (dėka Allahui), lia iliaha illia-llah (nėra jokio kito dievo, išskyrus Allahą) ir Allahu akbar (Allahas yra Didžiausiasis), ir nesvarbu, nuo kurio iš jų pradedate.“"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.27.0",
+   "meaning": "„Mylimiausi posakiai Allahui yra ketveri: subchan-Allah (šlovė Allahui), al-chamdu-lilliah (dėka Allahui), lia iliaha illia-llah (nėra jokio kito dievo, išskyrus Allahą) ir Allahu akbar (Allahas yra Didžiausiasis), ir nesvarbu, nuo kurio iš jų pradedate.“"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.27.0",
+   "meaning": "„Mylimiausi posakiai Allahui yra ketveri: subchan-Allah (šlovė Allahui), al-chamdu-lilliah (dėka Allahui), lia iliaha illia-llah (nėra jokio kito dievo, išskyrus Allahą) ir Allahu akbar (Allahas yra Didžiausiasis), ir nesvarbu, nuo kurio iš jų pradedate.“"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.27.0",
+   "meaning": "„Mylimiausi posakiai Allahui yra ketveri: subchan-Allah (šlovė Allahui), al-chamdu-lilliah (dėka Allahui), lia iliaha illia-llah (nėra jokio kito dievo, išskyrus Allahą) ir Allahu akbar (Allahas yra Didžiausiasis), ir nesvarbu, nuo kurio iš jų pradedate.“"
+  }
+ }
+}

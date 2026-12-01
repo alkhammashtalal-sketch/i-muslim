@@ -15,6 +15,14 @@ import { AyahNumber } from '../../../quran/SuraView'
 import { useSuras } from '../../reading/useSuraNames'
 import { openToday } from '../Screen'
 import type { QuranRange } from './adhkar-model'
+import { contentDir } from '../../lang/served'
+import { fetchTranslit } from '../../../quran/mushaf/translit'
+import { MORE } from '../../../quran/mushaf/strings'
+import { namedTranslator, quranEncUrl } from '../../../quran/meaning-credit'
+import { useSayFiles } from '../mawaqif/say-load'
+import { SCRIPT_OF } from '../mawaqif/say-model'
+import { useTools } from '../ToolParts'
+import '../tools.css'
 
 /** A dhikr that is reading the Quran (0049-add1 ب): the ayat from the app's own Mushaf data as the reader shows them (the
  *  basmala before a whole sura, each ayah with its marker), the sura's name opening it in the reader; a long sura is a
@@ -59,6 +67,7 @@ export function QuranBox({ h }: { h: { id: string; quran?: QuranRange[]; quranLi
       </div>
     )
   return (
+    <>
     <div className="dhikr-box dhikr-quran" id={`adhkar-${h.id}`} lang="ar" dir="rtl" data-testid={`box-${h.id}`}>
       {(h.quran ?? []).map((r) => {
         const x = suras[r.s]
@@ -130,6 +139,76 @@ export function QuranBox({ h }: { h: { id: string; quran?: QuranRange[]; quranLi
           </div>,
           document.body,
         )}
+    </div>
+    {/* add-on 0072-add266: outside Arabic, under the box, each ayah's reading and meaning */}
+    <AyatSay id={h.id} ranges={JSON.parse(ranges) as QuranRange[]} />
+    </>
+  )
+}
+
+/** Under a recited box, outside Arabic (add-on 0072-add266 §2ب, §3): each ayah's reading, then its meaning. The reading:
+ *  Quran Foundation's published transliteration (source ك, as the reader shows it under the ayah: Latin letters) for a
+ *  Latin-script reader, else the rule's reading of the Mushaf's own vowelled text in the reader's script
+ *  (data/dhikr-say-auto, «q:<s>:<a>»); none for the Arabic-script languages. The meaning: QuranEnc's in the reader's
+ *  language (source ط) as the reader gives it, else Sahih International's English (CLAUDE.md §4), with their credit. */
+function AyatSay({ id, ranges }: { id: string; ranges: QuranRange[] }) {
+  const { content } = useI18n()
+  const { s, num, lang } = useTools()
+  const say = useSayFiles()
+  const script = SCRIPT_OF[content] ?? 'Latn'
+  const [suras, setSuras] = useState<Record<number, SuraResponse | null>>({})
+  const [tr, setTr] = useState<Record<number, Record<number, string> | null>>({})
+  const key = JSON.stringify(ranges)
+  useEffect(() => {
+    if (content === 'ar') return
+    let alive = true
+    for (const r of JSON.parse(key) as QuranRange[]) {
+      void getSura(r.s, true, content).then((x) => alive && setSuras((m) => ({ ...m, [r.s]: x })))
+      if (script === 'Latn') void fetchTranslit(r.s).then((x) => alive && setTr((m) => ({ ...m, [r.s]: x })))
+    }
+    return () => {
+      alive = false
+    }
+  }, [key, content, script])
+  if (content === 'ar' || !ranges.length) return null
+  const rows: { s: number; a: number; say: string | null; from: 'quran-foundation' | 'auto' | null; meaning: string | null; mlang: string }[] = []
+  for (const r of ranges) {
+    const x = suras[r.s]
+    for (const a of x?.ayat.filter((y) => y.aya >= (r.from ?? 1) && y.aya <= (r.to ?? Infinity)) ?? []) {
+      const qf = script === 'Latn' ? tr[r.s]?.[a.aya] : undefined
+      const rule = script !== 'Arab' ? say?.auto?.rows[`q:${r.s}:${a.aya}`] : undefined
+      rows.push({ s: r.s, a: a.aya, say: qf ?? rule ?? null, from: qf ? 'quran-foundation' : rule ? 'auto' : null, meaning: a.meaning ?? a.text_en ?? null, mlang: a.meaning ? (x?.meaning_lang ?? content) : 'en' })
+    }
+  }
+  if (!rows.some((r) => r.say || r.meaning)) return null
+  const meta = Object.values(suras).find((x) => x?.meaning_translator)
+  return (
+    <div className="dhikr-hisn dhikr-ayat-say" data-testid={`ayat-say-${id}`}>
+      {rows.map((r) => (
+        <div key={`${r.s}:${r.a}`} className="ayah-gloss" data-ayah={`${r.s}:${r.a}`}>
+          {r.say && (
+            <p className="say" lang={script === 'Latn' ? 'en-Latn' : content} dir="ltr" data-testid="dhikr-say" data-from={r.from ?? undefined}>
+              {/* the sura and the ayah, as the box holds several suras (the Quls): «113:1» */}
+              <bdi className="ayah-ref">{`${num(r.s)}:${num(r.a)}`}</bdi> {r.say}
+            </p>
+          )}
+          {r.meaning && (
+            <p className="txt" lang={r.mlang} dir={contentDir(r.mlang)} data-testid="dhikr-meaning">
+              {r.meaning}
+            </p>
+          )}
+        </div>
+      ))}
+      <p className="src">
+        {meta?.meaning_translator ? (
+          <a href={meta.meaning_key ? quranEncUrl(meta.meaning_key, lang) : 'https://quranenc.com/'} target="_blank" rel="noopener noreferrer" data-testid="hisn-credit">
+            {namedTranslator({ lang: meta.meaning_lang ?? '', translator: meta.meaning_translator, source_key: meta.meaning_key }) ?? s.hisnLabel} · QuranEnc
+          </a>
+        ) : (
+          <span lang="en" dir="ltr">Sahih International</span>
+        )}
+        {rows.some((r) => r.from === 'quran-foundation') && <span>{MORE[lang].translitSource}</span>}
+      </p>
     </div>
   )
 }

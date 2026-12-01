@@ -1,0 +1,116 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
+ "lang": "sw",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/sw/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.18.0",
+   "meaning": "Ewe Mwenyezi Mungu kwa ajili yako nimejisalimisha, na kwako nimeamini, na juu yako nimetegemea, na kwako nimejisogeza, na kwa ajili yako napambana. Ewe Mwenyezi Mungu hakika mimi najikinga kwako kwa utukufu wako hapana mola apasaye kuabudiwa kwa haki isipokuwa wewe najikinga kwa kuto nipoteza, wewe ndiye uliye hai ambaye hafi, na majini na watu wanakufa"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.18.0",
+   "meaning": "Allaahumma inniy a'udhubika min adhaabil Qabri, wa min adhaabin naari, wamin fitnatil mahyaa wal mamaati, wamin sharri fitnatil masiihiddajjaali"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.18.0",
+   "meaning": "Ewe Mwenyezi Mungu ninajilinda kwa radhi zako kutokana na hasira zako, na salama yako dhidi ya adhabu zako, na ninajilinda kwako kutokana nawe, siwezi kuzidhibiti sifa zako kwa idadi maalum kama ambavyo wewe ulivyoisifu nafsi yako"
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.18.0",
+   "meaning": "Ewe Mwenyezi Mungu hakika mimi nakuomba uongofu na uchamungu na kujizuia na machafu nakuwa ni mwenye kutosheka"
+  },
+  "5329": {
+   "hadith": "5329",
+   "version": "v1.18.0",
+   "meaning": "Ewe Mwenyezi Mungu hakika mimi ninajikinga kwako kutokana na tabia mbaya na matendo mabaya, na matamanio mabaya"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.18.0",
+   "meaning": "Ewe Mola wangu Mlezi nisamehe mimi makosa yangu, na ujinga wangu, na ubadhirifu wangu katika jambo langu lote, na yale unayoyajua kutoka kwangu, ewe Mola wangu nisamehe makosa yangu, na yale ya makusudi na ujinga wangu na mzaha wangu, na hayo yote yaliyo kwangu, ewe Mola wangu nisamehe niliyoyatanguliza na niliyoyachelewesha, na niliyoyaficha na niliyoyatangaza, wewe ndiye muwahishaji na wewe ndiye mcheleweshaji, na wewe juu ya kila kitu ni muweza"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.18.0",
+   "meaning": "Ewe Mwenyezi Mungu hakika mimi najikinga kwako kutokana na kuondokewa neema zako, na kubadilika kwa afya yako, na kufikiwa ghafla na adhabu zako, na kila aina ya hasira zako"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.18.0",
+   "meaning": "Ewe Mwenyezi Mungu hakika mimi ninajikinga kwako kutokana na kushindwa kulipa deni, na kushindwa na maadui, na kutukanwa na maadui"
+  },
+  "5878": {
+   "hadith": "5878",
+   "version": "v1.18.0",
+   "meaning": "Ewe Mwenyezi Mungu hakika mimi najikinga kwako kutokana na kushindwa, na uvivu, na uoga, na ubahili, na ukongwe, na adhabu ya kaburi, Ewe Mwenyezi Mungu ipe nafsi yangu uchamungu wake, na uitakase kwani wewe ndiye mbora wa kuitakasa, wewe ndiye msimamizi wa nafsi na mtawala wake. Ewe Mwenyezi Mungu hakika mimi ninajikinga kwako kutokana na elimu isiyo na manufaa, na moyo usiyo nyenyekea, na nafsi isiyo tosheka, na maombi yasiyo jibiwa"
+  },
+  "5884": {
+   "hadith": "5884",
+   "version": "v1.18.0",
+   "meaning": "Sema: Allaahumma kfinii bihalaalika an haraamika, wa aghninii bifadhlika amman siwaaka\". Tafsiri: Ewe Mwenyezi Mungu nitosheleze kwa halali yako dhidi ya haramu yako, na unitajirishe kwa fadhila zako nisimuhitaji yeyote asiyekuwa wewe"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.18.0",
+   "meaning": "alikuwa anapoingia msikitini anasema: \"Najilinda kwa Mwenyezi Mungu Mtukufu, na kwa uso wake mkarimu, na kwa mamlaka yake ya tangu, kutokana na shetani aliyelaaniwa"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.18.0",
+   "meaning": "Ewe Mwenyezi Mungu kwako tumeamka, na kwako tunashinda, na kwako tunakuwa hai, na kwako tutakufa, na kwako tutafufuliwa"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.18.0",
+   "meaning": "Atakayesema wakati anamsikia muadhini: Ninashuhudia kuwa hapana Mola apasaye kuabudiwa kwa haki isipokuwa Mwenyezi Mungu yeye pekee asiye na mshirika nakuwa Muhammadi ni mja wake na ni Mtume wake, nimeridhia kuwa Mwenyezi Mungu ni Mola wangu na Muhammadi kuwa ni Mtume na Uislamu kuwa ni dini, atasamehewa dhambi zake"
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "version": "v1.18.0",
+   "meaning": "Sema: Allaahumma kfinii bihalaalika an haraamika, wa aghninii bifadhlika amman siwaaka\". Tafsiri: Ewe Mwenyezi Mungu nitosheleze kwa halali yako dhidi ya haramu yako, na unitajirishe kwa fadhila zako nisimuhitaji yeyote asiyekuwa wewe"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.18.0",
+   "meaning": "alikuwa anapoingia msikitini anasema: \"Najilinda kwa Mwenyezi Mungu Mtukufu, na kwa uso wake mkarimu, na kwa mamlaka yake ya tangu, kutokana na shetani aliyelaaniwa"
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.18.0",
+   "meaning": "Ondosha tatizo, ewe Mola wa watu, na ponya kwani wewe ndiye mponyaji, hakuna ponyo ila ponyo lako, ponyo lisiloacha ugonjwa"
+  },
+  "mq:sleep-3": {
+   "hadith": "6167",
+   "version": "v1.18.0",
+   "meaning": "Ewe Mwenyezi Mungu nikinge na adhabu yako siku utakapowakusanya au kuwafufua waja wako"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.18.0",
+   "meaning": "Maneno yanayopendeka zaidi kwa Allah ni manne: Sub-haanallah, Al-hamdulillaah, na Laa ilaaha illa llaah, na Allahu Akbar, haidhuru ikiwa utaanza na lolote kati ya hao"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.18.0",
+   "meaning": "Maneno yanayopendeka zaidi kwa Allah ni manne: Sub-haanallah, Al-hamdulillaah, na Laa ilaaha illa llaah, na Allahu Akbar, haidhuru ikiwa utaanza na lolote kati ya hao"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.18.0",
+   "meaning": "Maneno yanayopendeka zaidi kwa Allah ni manne: Sub-haanallah, Al-hamdulillaah, na Laa ilaaha illa llaah, na Allahu Akbar, haidhuru ikiwa utaanza na lolote kati ya hao"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.18.0",
+   "meaning": "Maneno yanayopendeka zaidi kwa Allah ni manne: Sub-haanallah, Al-hamdulillaah, na Laa ilaaha illa llaah, na Allahu Akbar, haidhuru ikiwa utaanza na lolote kati ya hao"
+  }
+ }
+}

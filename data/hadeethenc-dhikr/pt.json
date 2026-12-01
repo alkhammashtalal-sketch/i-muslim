@@ -1,0 +1,136 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
+ "lang": "pt",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/pt/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.29.0",
+   "meaning": "Ó Allah, a Ti me submeto, em Ti creio, tenho fé, e a Ti me encomendo. A Ti me volto em adoração, e por Ti discordo (dos incrédulos)! Allah meu, refugio-me em Teu sublime poderio - pois não existe outro senhor que não sejas Tu - não me faças extraviar. Tu és o Vivente, que jamais morre, porquanto tanto os humanos como os génios morrem!"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.29.0",
+   "meaning": "Alláhumma inni audhu bika min adhabil-Qabr, wa min adhabin-Nar, wa min fitnatil-mahya wa mamati wa min fitnatil-masihid-dajjal. (Ó ALLAH, eu busco refúgio em Ti do castigo do túmulo, do castigo do Fogo, da tentação da vida e da morte, e da tentação do falso Messias (Al-Masih ad-Dajjal)"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.29.0",
+   "meaning": "“Ó Allah, busco refúgio em Tua satisfação contra Tua ira, e em Tua misericórdia contra Tua punição, e busco refúgio em Ti de Ti mesmo. Não posso enumerar louvores a Ti; Tu és como louvaste a Ti mesmo.”"
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.29.0",
+   "meaning": "Ó Allah, peço-Te a orientação e a virtuosidade, a castidade e a independência"
+  },
+  "5329": {
+   "hadith": "5329",
+   "version": "v1.29.0",
+   "meaning": "Ó Allah, solicito a Tua proteção contra os maus modos, as más ações e os desejos passionais!"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.29.0",
+   "meaning": "Ó meu Senhor, perdoa-me meu erro, minha ignorância, meu excesso em meus assuntos e o que Tu sabes melhor do que eu. Ó Allah, perdoa meus pecados, minhas falhas, minha ignorância, minhas brincadeiras, e tudo isso é de minha responsabilidade. Ó Allah, perdoa o que fiz no passado e o que farei no futuro, o que fiz em segredo e o que fiz em público. Tu és o que antecipa e o que retarda, e Tu tens poder sobre todas as coisas"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.29.0",
+   "meaning": "Ó Allah,imploro o Teu refúgio contra a declinação das Tuas bondades, a troca da Tua segurança, a Tua inesperada ira e todas as Tuas zangas!"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.29.0",
+   "meaning": "Ó Allah, busco refúgio em Ti contra ser vencido por dívidas, vencido por inimigos e contra alegria dos meus inimigos com a minha desgraça."
+  },
+  "5878": {
+   "hadith": "5878",
+   "version": "v1.29.0",
+   "meaning": "Ó Allah, eu busco refúgio em Ti da fraqueza, da preguiça, do medo, da avareza, da velhice, e do castigo da sepultura. Ó Allah, concede à minha alma sua piedade e purifica-a; Tu és o melhor quem purifica. Tu és seu Protetor e Mestre. Ó Allah, eu busco refúgio em Ti de um conhecimento que não traz benefício, de um coração que não se humilha, de uma alma que não se satisfaz, e de uma oração que não é aceita"
+  },
+  "5882": {
+   "hadith": "5882",
+   "version": "v1.29.0",
+   "meaning": "Todos os louvores pertencem a Allah, que nos deu de comer e beber, que nos deu suficiência e o refúgio, pois são tantos os que não possuem alguém que os satisfaça ou que lhes dê o abrigo"
+  },
+  "5884": {
+   "hadith": "5884",
+   "version": "v1.29.0",
+   "meaning": "Ó Allah, satisfaz-me com o que é lícito, de forma que eu não precise do que é ilícito, e enriquece-me, com a Tua generosidade, para que eu não dependa de ninguém além de Ti.”"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.29.0",
+   "meaning": "costumava dizer ao entrar na Mesquita: “Aūdhu billahi Al-‘Azhím wa biwajhihi Al-karím wa sultánihi Al-qadím minash-shaytán ar-rajím (Busco refúgio em Allah, o Majestoso, e em Seu Nobre Semblante, e em Seu domínio eterno, do Satanás o amaldiçoado)”"
+  },
+  "8956": {
+   "hadith": "8956",
+   "version": "v1.29.0",
+   "meaning": "\"Ó Allah eu imploro-Te pelo bem, e pelo bem que nele está, e pelo bem que foi enviado com ele, eu protejo-me em Ti de seu mal, do mal que está nele, e do que foi enviado nele\""
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.29.0",
+   "meaning": "Ó Allah, por Ti começamos o nosso dia, e por Ti terminamos o nosso dia, e por Ti vivemos, e por Ti morremos, e a Ti será a Ressurreição"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.29.0",
+   "meaning": "Quem disser quando escutar o Muazhin: 'Testemunho que não há deus senão Allah , único, sem qualquer parceiro, e que Muhammad é Seu servo e Mensageiro. Estou satisfeito com ALLAH como Senhor, com Muhammad como Mensageiro e com o Isslam como religião, 'seus pecados serão perdoados. ”"
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "version": "v1.29.0",
+   "meaning": "Ó Allah, satisfaz-me com o que é lícito, de forma que eu não precise do que é ilícito, e enriquece-me, com a Tua generosidade, para que eu não dependa de ninguém além de Ti.”"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.29.0",
+   "meaning": "costumava dizer ao entrar na Mesquita: “Aūdhu billahi Al-‘Azhím wa biwajhihi Al-karím wa sultánihi Al-qadím minash-shaytán ar-rajím (Busco refúgio em Allah, o Majestoso, e em Seu Nobre Semblante, e em Seu domínio eterno, do Satanás o amaldiçoado)”"
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.29.0",
+   "meaning": "Ó Allah, remova o sofrimento, Senhor da humanidade! Cure, pois Tu és o Curador; não há cura senão a Tua, uma cura que não deixa vestígios de doença"
+  },
+  "mq:sleep-3": {
+   "hadith": "6167",
+   "version": "v1.29.0",
+   "meaning": "Ó Allah, protege-me do Teu castigo no dia em que reunires ou ressuscitares Teus servos"
+  },
+  "mq:sleep-6": {
+   "hadith": "5882",
+   "version": "v1.29.0",
+   "meaning": "Todos os louvores pertencem a Allah, que nos deu de comer e beber, que nos deu suficiência e o refúgio, pois são tantos os que não possuem alguém que os satisfaça ou que lhes dê o abrigo"
+  },
+  "mq:wind-0": {
+   "hadith": "8956",
+   "version": "v1.29.0",
+   "meaning": "\"Ó Allah eu imploro-Te pelo bem, e pelo bem que nele está, e pelo bem que foi enviado com ele, eu protejo-me em Ti de seu mal, do mal que está nele, e do que foi enviado nele\""
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.29.0",
+   "meaning": "As palavras mais queridas perante ALLAH são quatro: Subhanallah (Glorificado seja ALLAH), wal-Hamdulillah (todo louvor pertence a ALLAH), walá iláha illallah (e não há divindade digna de adoração senão ALLAH), wallahu Akbar (e ALLAH é o Maior). Não importa com qual delas começares"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.29.0",
+   "meaning": "As palavras mais queridas perante ALLAH são quatro: Subhanallah (Glorificado seja ALLAH), wal-Hamdulillah (todo louvor pertence a ALLAH), walá iláha illallah (e não há divindade digna de adoração senão ALLAH), wallahu Akbar (e ALLAH é o Maior). Não importa com qual delas começares"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.29.0",
+   "meaning": "As palavras mais queridas perante ALLAH são quatro: Subhanallah (Glorificado seja ALLAH), wal-Hamdulillah (todo louvor pertence a ALLAH), walá iláha illallah (e não há divindade digna de adoração senão ALLAH), wallahu Akbar (e ALLAH é o Maior). Não importa com qual delas começares"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.29.0",
+   "meaning": "As palavras mais queridas perante ALLAH são quatro: Subhanallah (Glorificado seja ALLAH), wal-Hamdulillah (todo louvor pertence a ALLAH), walá iláha illallah (e não há divindade digna de adoração senão ALLAH), wallahu Akbar (e ALLAH é o Maior). Não importa com qual delas começares"
+  }
+ }
+}

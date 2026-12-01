@@ -211,6 +211,13 @@ LEX = {
     'so': r'iyo|waxaan|ee|ku|ka|oo|Ilaahow|Eebe|baan|aan|ay|u|kaa|kuu|leh|waa',
     'yo': r'ni|ti|mo|fun|Ọlọhun|Iwọ|ati|si|mi|o|O|ẹ|rẹ|awọn|ninu|lati|kan|ki|mọ|wa',
     'ms': r'dan|yang|aku|Engkau|daripada|kepada|kami|dengan|tidak|ada|Ya|ini|itu|untuk|dalam|segala|bagi|Allah',
+    # add-on 0072-add269
+    'nl': r'de|het|een|en|van|ik|mij|mijn|U|Uw|O|is|in|op|met|voor|die|dat|niet|geen|wij|ons|ze|zij|alle|aan|uit',
+    'sq': r'e|të|dhe|në|me|i|që|nga|për|nuk|ka|O|Ti|Të|unë|më|ne|na|se|është|si|ju|u',
+    'ro': r'de|şi|și|la|în|pe|cu|că|nu|mă|mi|Tu|Ţi|Ți|Te|O|Allah|al|a|ai|lui|din|eu|ne|noi|mea|meu',
+    'sr': r'и|у|на|да|се|је|од|са|за|не|ме|ми|Ти|Те|О|Аллаху|нема|сам|нас|нам|мој|моје',
+    'mk': r'и|во|на|да|се|е|од|со|за|не|ме|ми|Ти|Те|О|Аллах|нема|сум|нас|нам|мој|мое',
+    'tg': r'ва|ба|аз|дар|ки|ин|он|ман|маро|Ту|Туро|Эй|Аллоҳ|барои|бо|ҳар|ҳеҷ|нест|аст|мо|моро',
 }
 
 
@@ -223,14 +230,19 @@ def lex_score(lang, t):
 
 
 USED = {}  # a paragraph's first line -> the lines it took (for the OCR confidence check)
+ALT = {}  # add-on 0072-add269: line -> engine B's reading, where it differs from the text's (engine A's)
+FN = set()  # add-on 0072-add269: lines an engine read closing with a footnote's mark (Pashto), taken away before comparing
+PENDING = {}  # add-on 0072-add269: lang -> dhikr key -> its OCR lines waiting on review
+REGIONS = {}  # add-on 0072-add269: page -> the boxes of the dhikr lines found on it
+ACCEPTED = {}  # add-on 0072-add269: lang -> dhikr key -> its OCR lines, all accepted (before the later gates)
 
 
-def pdf_para(cfg, lines, b, blocks_start, limit):
+def pdf_paras(cfg, lines, b, blocks_start, limit):
     """add-on 0072-add177 §3أ: the paragraphs after a block, up to the next Arabic block, a page's footnotes and its
     number left out. A paragraph opens on a line that starts with a space or an opening mark (the PDFs set each
     paragraph's first line in by one space) and closes on a line that ends with a closing mark or a sentence end with
-    its footnote mark, or at a blank line. The translation is the first paragraph that is not the transliteration,
-    not a short lead-in and (where the edition has one) opens with an opening mark."""
+    its footnote mark, or at a blank line. (Apart from pdf_para since add-on 0072-add264's pronunciation line: the
+    transliteration is the paragraph pdf_para passes over, scripts/ingest/islamhouse-hisn-pron.py.)"""
     # a paragraph runs over a page: the blank line, the page's footnotes, its mark and number between its two halves
     # do not close it (the PDFs set the footnotes after a blank line, and the page number after the mark)
     paras, cur, skip, j, seen, blank, paged = [], None, False, b['end'] + 1, 0, False, False
@@ -265,6 +277,13 @@ def pdf_para(cfg, lines, b, blocks_start, limit):
             cur['lines'].append(l); cur['idx'].append(j - 1)
         if re.search(cfg['close'], l) if cfg.get('close') else CLOSE.search(l):
             cur = None
+    return paras
+
+
+def pdf_para(cfg, lines, b, blocks_start, limit):
+    """add-on 0072-add177 §3أ: the translation is the first paragraph after the block (pdf_paras) that is not the
+    transliteration, not a short lead-in and (where the edition has one) opens with an opening mark."""
+    paras = pdf_paras(cfg, lines, b, blocks_start, limit)
     sep = cfg.get('sep', ' ')
     # the translation is the first or second paragraph (after the transliteration); a later one is another text's
     for p in paras[:cfg.get('maxPara', 2)]:
@@ -316,6 +335,9 @@ def strip_wrap(t):
     for a, z in pairs:
         if t.startswith(a) and t.endswith(z) and t.count(a) == 1 and t.count(z) == 1 and len(t) > 2:
             t = t[1:-1].strip()
+        elif t.startswith(a) and t.endswith(z + '।') and t.count(a) == 1 and t.count(z) == 1:
+            # (Bengali) «“…”।»: the quotation marks off, the sentence's danda kept, as the unquoted rows end
+            t = t[1:-2].strip() + '।'
         elif t.startswith(a) and (t.endswith(z + '.') or t.endswith(z + ',')) and t.count(a) == 1 and t.count(z) == 1:
             t = t[1:-2].strip()
     if t[:1] in '"“«' and t.rstrip('.')[-1:] in '"”»' and sum(t.count(c) for c in '"“”«»') == 2:
@@ -327,6 +349,20 @@ def strip_wrap(t):
 OCR_FOOT = r'^([!*%$#&¹²³]|\d{1,2}\s)\s*\S'
 # an OCR'd translation closes at its closing quotation mark, whatever footnote mark OCR read after it
 OCR_CLOSE = r'[»”"]\s*[?*\'!%$#&¹²³\d]{0,3}\s*$'
+
+# add-on 0072-add269: the two OCR engines of each scanned edition (names and versions; licences in docs/COMPONENTS.csv)
+TESS = 'tesseract.js 5.1.1 (tessdata_best {})'
+OCR2_ENGINES = {
+    'hi': TESS.format('hin') + ' and EasyOCR 1.7.2 (devanagari), line by line, add-on 0072-add269',
+    'bn': TESS.format('ben') + ' and EasyOCR 1.7.2 (bengali), line by line, add-on 0072-add269',
+    'ta': TESS.format('tam') + ' and EasyOCR 1.7.2 (tamil), line by line, add-on 0072-add269',
+    'ur': TESS.format('urd') + ' and EasyOCR 1.7.2 (arabic: ur), line by line, add-on 0072-add269',
+    'ps': TESS.format('pus') + ' and Surya 0.4.15 (ps), line by line, add-on 0072-add269',
+    'ml': TESS.format('mal') + ' and Surya 0.4.15 (ml), line by line, add-on 0072-add269',
+    'yo': TESS.format('yor') + ' and EasyOCR 1.7.2 (latin_g2), line by line, add-on 0072-add269',
+    'vi': "the edition's PDF text layer and macOS Vision (vi-VT), line by line, add-on 0072-add269",
+    'lg': TESS.format('Latin script') + ' and macOS Vision (en-US), line by line, add-on 0072-add269',
+}
 
 # Each language: the edition (IslamHouse item and file) and how its translation paragraph sits after the Arabic.
 #   pick 'after-translit': the first line after the block that is not a transliteration and not a short lead-in;
@@ -362,18 +398,46 @@ LANGS = {
     'de': {'item': 247027, 'file': 'de_Hisnul_ElMuslim.pdf', 'pick': 'ocr-numbered', 'num': None, 'by': 'Ministerium für islamische Angelegenheiten, Stiftungen, Da’wa und Rechtweisung'},
     # decision 134: the Arabic by Vision, the translation by tesseract.js (tessdata_best), set together by their place on
     # the page (scripts/ingest/ocr-merge.py); a translation with a line tesseract was unsure of is left out
-    'hi': {'item': 2842335, 'file': 'risala_hi_hisnul-muslim_4.0.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'ocr': True, 'foot': OCR_FOOT, 'close': OCR_CLOSE, 'by': 'Message of The Two Holy Mosques'},
-    # the Yoruba edition (1087's PDF, pages of images): the translation opens with its bracket, read by OCR as «c», and
-    # closes with the hadith's source («Muslim l'o gbe e jade»), which is the book's reference, not the meaning
-    'yo': {'item': 1087, 'file': 'yo-bn-hisn754.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'lex': 'yo', 'num': None, 'ocr': True,
-           'foot': OCR_FOOT, 'numPrefix': r'^[c(]\s+', 'tail': r"\s*\)?\.?\s*[A-Z][\w'’ -]{0,60}l['’]o gb[eé] [eéc] jade.*$", 'by': 'Sharafuddeen Gbadebọ Raji'},
-    # bn: the risala edition by OCR (ben)
-    'bn': {'item': 2842275, 'file': 'risala_bn_hisn_almuslim.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'ocr': True, 'foot': OCR_FOOT, 'close': OCR_CLOSE, 'numPrefix': r'^[০-৯\d]{1,3}\s*-\s*\([০-৯\d]{1,3}\)\s*', 'by': 'Message of The Two Holy Mosques'},
-    # ur: the risala edition by OCR (urd), its dhikr the voweled Arabic (merged with --voweled)
+    # add-on 0072-add269: read again by two engines line by line (scripts/ingest/ocr-compare.py); a row enters only when
+    # every line of it is accepted (decision 134's single-engine rows included)
+    'hi': {'item': 2842335, 'file': 'risala_hi_hisnul-muslim_4.0.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['hi'], 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'ocr': True, 'foot': OCR_FOOT, 'close': OCR_CLOSE, 'by': 'Message of The Two Holy Mosques'},
+    # add-on 0072-add269 (two engines line by line, scripts/ingest/ocr2-books.json; decision 134's single-engine configs
+    # replaced): the Yoruba edition (1087's PDF, pages of images): after the Arabic and its transliteration in [ ], the
+    # meaning in « », then the hadith's source on the same line («Muslim l'o gbe e jade»), which is not the meaning
+    'yo': {'item': 1087, 'file': 'yo-bn-hisn754.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['yo'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'lex': 'yo', 'num': None, 'ocr': True,
+           # the meaning opens after the transliteration (all capitals) with «((» or «« », and closes with «))» or « »» before
+           # its source; a line of lower-case letters starts it
+           'start': r'[a-zẹọṣ]{3,}', 'startLower': 0.6, 'end': r'(\)\)|»|l[\'’]o gb[eé] [eéc] jad)', 'cutAfter': r'(\)\)|»)', 'numPrefix': r'^(\(\(|«)\s*',
+           'tail': r"\s*\)?\.?\s*[A-Z][\w'’ -]{0,60}l['’]o gb[eé] [eéc] jade.*$", 'limit': 20, 'by': 'Sharafuddeen Gbadebọ Raji',
+           # no second engine reads Yoruba's letters ẹ ọ ṣ: macOS Vision, EasyOCR (latin_g2) and Surya all drop the dot
+           # below (scripts/ingest/ocr2-books.json), so nothing of this edition enters (add-on 0072-add269)
+           'noEngine': True},
+    # bn: the risala edition; «N-(k) “…”।», N and k the Arabic original's (proved, trNum); the Arabic, printed light, read
+    # by Vision at the text layer's places (scripts/ingest/ocr-mask-arabic.py)
+    'bn': {'item': 2842275, 'file': 'risala_bn_hisn_almuslim.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['bn'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'num': None, 'ocr': True,
+           'start': r'^[০-৯\d]{1,3}\s*[-–]', 'end': r'[”"]\s*[।.]?\s*$', 'limit': 16,
+           # «N-(k)»: an engine may drop a bracket; N and k must still both be the original's
+           'trNum': r'^([০-৯\d]{1,3})\s*[-–_]\s*\(?([০-৯\d]{1,3})?\)?', 'numPrefix': r'^[০-৯\d]{1,3}\s*[-–]\s*\([০-৯\d]{1,3}\)\s*', 'by': 'Message of The Two Holy Mosques'},
+    # ur: Nastaliq in every Urdu edition (risala 2846918, 1584 ur-fortress and its scan): no engine read it (ocr2-books.json);
+    # decision 134's config kept, unbuilt
     'ur': {'item': 2846918, 'file': 'risala_ur_hisnul_muslim.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'harakat': True, 'open': OPEN, 'num': None, 'ocr': True, 'foot': OCR_FOOT, 'close': OCR_CLOSE, 'by': 'Message of The Two Holy Mosques'},
-    # ps: 727736 by OCR (pus), its dhikr the voweled Arabic (merged with --voweled)
-    'ps': {'item': 727736, 'file': 'ps-fortress.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'harakat': True, 'num': None, 'ocr': True, 'foot': OCR_FOOT,
-           'close': r'\(\d{1,2}\)\s*[.،]?\s*$', 'numPrefix': r'^\d{1,3}-\(\d{1,3}\)', 'openStarts': False},
+    # ps: 727736, «N-(k)» before the Arabic (its number from the text layer, arNum), the Pashto after it to its footnote
+    # mark «(1)»; the page's notes («(1) …», «= …») never taken
+    'ps': {'item': 727736, 'file': 'ps-fortress.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['ps'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'harakat': True, 'num': None, 'ocr': True, 'arNum': True,
+           'end': r'\(\s*[\d۰-۹٠-٩؟]{1,2}\s*\)\s*[.،]?\s*$', 'endFn': True, 'stop': r'^[=(]', 'tail': r'\s*\(\s*[\d۰-۹٠-٩؟]{1,2}\s*\)\s*[.،]?\s*$', 'limit': 16},
+    # ta: 411808 (scan), «N. பொருள்: …» after the Arabic (its own numbering, not the original's), to its source «நூல்: …»
+    'ta': {'item': 411808, 'file': 'ta_hisn_almuslim2.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['ta'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'num': None, 'ocr': True,
+           'start': r'^\d{1,3}\s*\.\s*பொருள்', 'stop': r'^(நூல்|பார்க்க)\s*:', 'numPrefix': r'^\d{1,3}\s*\.\s*பொருள்\s*:\s*', 'limit': 12},
+    # ml: 1083 (its PDF), the Malayalam after the Arabic to the reference in [ ] that closes it (its own numbering)
+    'ml': {'item': 1083, 'file': 'ml_Muslim_bastion.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['ml'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'num': None, 'ocr': True,
+           'end': r'\]\s*\.?$', 'tail': r'\s*\[[^\[\]]*\]\s*\.?$', 'limit': 12},
+    # add-on 0072-add269 (inv269's later queue): Luganda 1594 (pages of images): «N - ((Arabic))», «N - ((transliteration))»,
+    # «Amakulu:» and the meaning in one bracket «( … )»; N the Arabic original's where Vision keeps it
+    'lg': {'item': 1594, 'file': 'lg_hisn_muslim.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['lg'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'ocr': True,
+           'num': r'^\W{0,3}([٠-٩\d]{1,3})\s*[-–]', 'start': r'^\((?!\()', 'balanced': '()', 'unwrapOuter': '()', 'limit': 40},
+    # add-on 0072-add269: Vietnamese 193987, each meaning a footnote of its reading («1 Ý nghĩa: (…)»), read by two engines
+    'vi': {'item': 193987, 'file': 'vi-hisn-almuslim.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['vi'], 'pick': 'foot-meaning', 'skeleton': True, 'num': None, 'ocr': True,
+           'footRef': r'[”"]\s*\((\d{1,2})\)', 'footNote': r'^%s\s*Ý\s*nghĩa\s*:', 'numPrefix': r'^\d{1,2}\s*Ý\s*nghĩa\s*:\s*', 'unwrapOuter': '()', 'by': 'MÁCH ZÊN (Abu Hisaan Ibnu Ysa), Văn phòng Al-Rabwah'},
     'zh': {'item': 2846954, 'file': 'risala_zh-hisnul_muslim.pdf', 'pick': 'quote-before', 'skeleton': True, 'sep': '', 'ratio': (0.15, 2.5), 'num': None, 'by': 'Message of The Two Holy Mosques'},
     'uz': {'item': 2809940, 'file': 'uz_Musulmonning_qorgoni.docx', 'pick': 'prefix:\\d{1,3}-\\d{1,3}\\.', 'num': r'^\s*(\d{1,3}) -'},
 }
@@ -408,6 +472,47 @@ ADD216 = {
     'om': {'item': 2819940, 'file': 'or_Hisnul_muslim.docx', 'pick': 'para-quote', 'num': r'^\s*(\d{1,3})\s*-', 'strict': True},
 }
 LANGS.update(ADD216)
+
+# Add-on 0072-add269 (Talal, 1 December 2026 02:37: «كل طبعات حصن المسلم بكل لغاتها»): the served languages' editions
+# that had none (fetched with --items into MANIFEST-add269.json), and a second edition where a language has two. A key
+# «xx#2» is a second edition of language xx (`lang`): its rows go to data/hisn-meanings-2/xx.json, only for the adhkar
+# the first edition lacks (say-model.ts reads it after the first). Built alone: --add269.
+# the books' source lines after a meaning (the collectors, as each edition writes them): left out, never the meaning
+KY_REF = 'Абу Дауд|Тирмизи|Ахмад|Хааким|Муслим|Бухари|Насаи|Нисаи|Табараани|Ибн Хиббан|Ибн Мажжа|Ибн Мажа'
+SI_REF = 'අබූ ?දාවූද්|අහ්මද්|තිර්මිදි|තිරිමිදි|ඉබ්නු මාජා|නසාඊ|අල්-ජාමිඋ|හාකිම්|බුහාරි|මුස්ලිම්'
+RISALA = {'pick': 'pdf-para', 'kit': True, 'skeleton': True, 'open': OPEN, 'num': None, 'by': 'Message of The Two Holy Mosques'}
+ADD269 = {
+    # Kyrgyz 191619 (DOCX): «N- <Arabic>», the reading in Cyrillic in «», then «N. «meaning»»
+    # (a reference after the meaning, «(Тирмизи, Ахмад, Хааким)», is the book's source line, not the meaning: left out)
+    'ky': {'item': 191619, 'file': 'ky-hisn-almuslim.docx', 'pick': 'prefix:\\d{1,3}\\.\\s', 'num': r'^\s*(\d{1,3})\s*-',
+           'tail': r'(?<=[”"»!?.])\s*\((?:%s|Бакара сүрөсү, \d+-аят)(?:[,.]\s*(?:%s))*\)\s*\.?$' % (KY_REF, KY_REF), 'rewrap': True},
+    # Gujarati 2836845 (DOCX): «N- ((Arabic))», then «<N in Gujarati digits>- ((meaning))»
+    'gu': {'item': 2836845, 'file': 'gu-hisn-almuslim.docx', 'pick': 'prefix:[૦-૯]{1,3}\\s*-', 'num': r'^\s*(\d{1,3})\s*-',
+           'numPrefix': r'^[૦-૯]{1,3}\s*-\s*(\(\(\s*)?', 'tail': r'\s*\)\)\s*\.?\s*$'},
+    # Sinhala 431306 (DOC): the Arabic, «N. <reading>», then «තේරුමඃ <meaning>» («meaning:»)
+    'si': {'item': 431306, 'file': 'si_hesn_muslem.doc', 'pick': 'prefix:තේරුම', 'num': None, 'numPrefix': r'^තේරුම\s*ඃ?\s*:?\s*',
+           'tail': r'\s*\((?:%s)(?:\s*,\s*(?:%s))*\)\s*\.?$' % (SI_REF, SI_REF), 'rewrap': True},
+    # Albanian 354804 (DOCX): the Arabic, the reading, then «(meaning)»
+    'sq': {'item': 354804, 'file': 'sq_mburoja_muslimanit.docx', 'pick': 'paren', 'num': None, 'outerParen': True},
+    # Romanian 1097 (PDF with a text layer): the Arabic, «N. <reading>», then «N. „meaning”»
+    'ro': {'kit': True, 'lex': 'ro', 'maxPara': 3, 'item': 1097, 'file': 'ro-fortareata-musulmanului.pdf', 'pick': 'pdf-para', 'skeleton': True,
+           'numPrefix': r'^\d{1,3}\.\s*', 'openStarts': False, 'open': OPEN, 'num': None, 'mustEnd': r'”\s*\.?$', 'lead': r'^„\s*', 'tail': r'\s*”\s*\.?$'},
+    # «Message of The Two Holy Mosques» editions (risala.prh.gov.sa) whose own script's layer is clean
+    'nl': {**RISALA, 'lex': 'nl', 'item': 2846933, 'file': 'risala_nl-hisnul_muslim.pdf'},
+    # Macedonian and Serbian: a meaning in „…“ carries the reading before it or a count or lead-in after it: only the
+    # paragraphs without quotation marks or a reading's apostrophe are taken
+    'mk': {**RISALA, 'lex': 'mk', 'item': 2846947, 'file': 'risala_mk_hisnulmusim.pdf', 'reject': r"[„“”\"]|\w['’]\w"},
+    'tg': {**RISALA, 'lex': 'tg', 'item': 2846944, 'file': 'risala_tg-hisnul_muslim.pdf'},
+    'sr': {**RISALA, 'lex': 'sr', 'item': 2846940, 'file': 'risala_sr_hisnulmuslim.pdf', 'reject': r"[„“”\"]|\w['’]\w"},
+    'sq#2': {**RISALA, 'lang': 'sq', 'lex': 'sq', 'item': 2846932, 'file': 'risala_sq-hisnul_muslim.pdf'},
+    # Russian 888254 (DOCX, «Дуа из Корана и Сунны»): the reading in "…", the Arabic, then «Перевод: <meaning>»
+    # (a note after the meaning's closing quotation mark, «…Знающий!" ( Эти слова следует повторять трижды…»: not taken)
+    'ru#2': {'lang': 'ru', 'item': 888254, 'file': 'ru_Dua_iz_korana_i_sunny.docx', 'pick': 'prefix:Перевод\\s*:', 'num': None, 'numPrefix': r'^Перевод\s*:\s*',
+             'reject': r'["”»]\s*\S'},
+    # (the Azerbaijani risala edition 2846520 was read and left out: its text layer splits words, «q ədər», «v ə»)
+    'tr#2': {**RISALA, 'lang': 'tr', 'item': 2846936, 'file': 'risala_tr-hisnul_muslim.pdf'},
+}
+LANGS.update(ADD269)
 QOPEN, QCLOSE = '“"«', r'[”"»]\s*[.,;]?\s*(\(\s*\d{0,3}\s*\))?\s*$'
 
 
@@ -504,6 +609,93 @@ def quote_before(lines, b, blocks):
     return at, q.group(1) or q.group(2)
 
 
+def ocr_para(cfg, lines, b, blocks_start, limit=40):
+    """Add-on 0072-add269: the translation paragraph of an edition read by two OCR engines, where the page has no
+    indent or blank line to tell paragraphs apart: after the block (and the transliteration), from the first line that
+    matches cfg['start'] (default: any) to the first that matches cfg['end'] (taken) or cfg['stop'] (not taken), or the
+    next Arabic block; a page's header, number or footnotes between its two halves are passed over (cfg['skip']; a
+    footnote, cfg['foot'], is skipped to the page's end). A paragraph that never reaches its end is none."""
+    j, idx, on, skip = b['end'] + 1, [], False, False
+    # a line the two engines read differently is held back anyway; for the paragraph's bounds either reading counts, so
+    # the dhikr still reaches the review queue
+    hit = lambda rx, i, l: re.search(rx, l) or (i in ALT and re.search(rx, ALT[i].strip()))
+    while j < len(lines) and j not in blocks_start and j <= b['end'] + limit:
+        l = lines[j].strip(); i = j; j += 1
+        if PAGE.match(l):
+            skip = False
+            continue
+        if skip or not l or PNUM.match(l) or (cfg.get('skip') and re.match(cfg['skip'], l)):
+            continue
+        if cfg.get('foot') and re.match(cfg['foot'], l):
+            if on:
+                skip = True
+            continue
+        if not on:
+            if cfg.get('start') and not hit(cfg['start'], i, l):
+                continue
+            # (Yoruba) the meaning is in lower case, the transliteration before it in capitals: by the accepted reading
+            # or engine A's, never by B's alone
+            letters = [c for c in l if c.isalpha()]
+            if cfg.get('startLower') and (not letters or sum(c.islower() for c in letters) / len(letters) < cfg['startLower']):
+                continue
+            on = True
+        elif cfg.get('stop') and hit(cfg['stop'], i, l):
+            break
+        idx.append(i)
+        if cfg.get('balanced'):
+            # (Luganda) the meaning is one bracket «( … )» with brackets inside it: it ends where they balance
+            o, c = cfg['balanced']
+            depth = sum(lines[x].count(o) - lines[x].count(c) for x in idx)
+            if depth <= 0 and lines[idx[0]].strip().startswith(o) and hit(re.escape(c) + r'\s*\.?$', i, l):
+                USED[idx[0]] = idx
+                return idx[0], ' '.join(lines[x].strip() for x in idx)
+            continue
+        if cfg.get('end') and (hit(cfg['end'], i, l) or (cfg.get('endFn') and i in FN)):
+            USED[idx[0]] = idx
+            t = ' '.join(lines[x].strip() for x in idx)
+            if cfg.get('cutAfter'):
+                # the edition's closing mark ends the meaning; what follows it on the line is the hadith's source
+                m = re.search(cfg['cutAfter'], t)
+                t = t[:m.end()] if m else t
+            return idx[0], t
+    if idx and not cfg.get('end'):
+        USED[idx[0]] = idx
+        return idx[0], ' '.join(lines[x].strip() for x in idx)
+    return None
+
+
+def foot_meaning(cfg, lines, b, blocks_start, limit=40):
+    """Add-on 0072-add269: the Vietnamese edition (193987) prints each dhikr's meaning as a footnote of its reading: the
+    reading after the Arabic ends with the note's mark («…ri.”(1)»), and the page's note «1 Ý nghĩa: (…)» is the meaning.
+    The first mark after the block (before the next Arabic block), then that page's note of the same number, its lines
+    to the next note or the page's end. A note that only points elsewhere («Xem ý nghĩa ở Hadith số 71») is none."""
+    j, page, k = b['end'] + 1, None, None
+    while j < len(lines) and j not in blocks_start and j < b['end'] + limit:
+        m = re.search(cfg['footRef'], lines[j])
+        if m:
+            k, page = m.group(1), page_of(lines, j)
+            break
+        j += 1
+    if k is None:
+        return None
+    start = next((i for i, l in enumerate(lines) if re.match(r'^\f?\[\[page %d\]\]$' % page, l.strip())), None)
+    if start is None:
+        return None
+    i = start + 1
+    while i < len(lines) and not PAGE.match(lines[i].strip()):
+        if re.match(cfg['footNote'] % k, lines[i].strip()):
+            idx = [i]
+            for i2 in range(i + 1, len(lines)):
+                l2 = lines[i2].strip()
+                if PAGE.match(l2) or re.match(r'^\d{1,2}\s+\S', l2) or i2 in blocks_start:
+                    break
+                idx.append(i2)
+            USED[i] = idx
+            return i, ' '.join(lines[x].strip() for x in idx)
+        i += 1
+    return None
+
+
 def pick_translation(cfg, after):
     p = cfg['pick']
     if p == 'after-translit':
@@ -547,7 +739,11 @@ def arabic_original():
     for l in lines:
         m = re.match(r'^\s*(\d+)\s*-\s*(\(\d+\))?\s*(.*)$', l)
         if m and int(m.group(1)) <= 267 and (cur is None or int(m.group(1)) == cur + 1):
-            cur = int(m.group(1)); out[cur] = m.group(3); continue
+            cur = int(m.group(1)); out[cur] = m.group(3)
+            if m.group(2):
+                # add-on 0072-add269: «N-(k)», the dhikr's place in its chapter, to prove an edition numbers as this one
+                AR_K[cur] = int(m.group(2).strip('()'))
+            continue
         if re.match(r'^\s*\d+\s*ـ', l):
             cur = None if cur is None else cur
             continue
@@ -561,6 +757,7 @@ def arabic_original():
 
 
 AR_MAP = {}
+AR_K = {}
 
 
 KIT = {}
@@ -614,6 +811,15 @@ def clean(cfg, raw):
             # a footnote mark OCR read as «?», «*», «!» or «%» after the closing quotation mark
             t = re.sub(r'(?<=[»”"])\s*[?*\'!%$#&¹²³\d]+\s*$', '', t).strip()
             t = re.sub(r'(?<=[।.!])\s*[?*\'%$#&¹²³]+\s*$', '', t).strip()
+        if cfg.get('ocr2') and t.startswith("''") and t.count("''") == 1:
+            # (Tamil) «''…''»: the closing pair was taken with the footnote mark after the full stop; the opening pair off too
+            t = t[2:].strip()
+        if cfg.get('unwrapOuter'):
+            # (Luganda) the meaning's own bracket round the whole of it, with brackets inside: the outer pair only
+            o, c = cfg['unwrapOuter']
+            m2 = re.fullmatch(re.escape(o) + r'(.*)' + re.escape(c) + r'\s*\.?', t, re.S)
+            if m2 and t.count(o) == t.count(c):
+                t = m2.group(1).strip()
         # a paragraph the edition sets in brackets or quotation marks as a whole, with the full stop after them
         m = re.fullmatch(r'[(«“"]([^()«»“”"]*)[)»”"]+\s*[.,]?', t)
         if m:
@@ -622,6 +828,10 @@ def clean(cfg, raw):
             t = t[1:].strip()
         if t[-1:] == '"' and t.count('"') == 1:
             t = t[:-1].strip()
+    # (Sinhala, decision 418) the edition's text layer writes the rakaransaya and yansaya as consonant + ZWJ + al-lakuna
+    # + ZWJ + ra/ya; Unicode's form is consonant + al-lakuna + ZWJ + ra/ya. The first ZWJ breaks the shaping in WebKit and
+    # Chromium («ප ාණය») while the page prints the conjunct: the stray ZWJ before the al-lakuna goes. Encoding, not wording.
+    t = re.sub('([ක-ෆ])‍(්)', r'\1\2', t)
     return t
 
 
@@ -709,6 +919,37 @@ def ocr_numbered(lang, cfg, E, dump=False):
     return rows, misses
 
 
+def fuzzy_cover(en, bn):
+    """How much of the entry's letters, and of the block's, one alignment covers (difflib, no junk heuristic)."""
+    import difflib
+    sm = difflib.SequenceMatcher(None, en, bn, autojunk=False)
+    m = sum(x.size for x in sm.get_matching_blocks())
+    return m / max(1, len(en)), m / max(1, len(bn))
+
+
+def fuzzy_hits(en, blocks, others, need=0.92, block_need=0.7, margin=0.03):
+    """Add-on 0072-add269: an Arabic block read by OCR (Vision) where a letter or two went wrong, so neither the exact
+    nor the skeleton containment holds. The block is the entry's only where the alignment covers at least 92% of the
+    entry's letters and 70% of the block's (its number, «رواه مسلم» and the like are the rest), and no other entry with
+    other words (the morning twin of an evening dhikr, أصبحنا / أمسينا) comes within three points of it on that block.
+    Proof by the text itself, its OCR slips allowed for; and where the edition numbers as the Arabic original, the number
+    must agree too (arNum / trNum)."""
+    if len(en) < 12:
+        return []
+    out = []
+    for b in blocks:
+        bn = b['n']
+        if not bn or len(bn) < 0.5 * len(en):
+            continue
+        fe, fb = fuzzy_cover(en, bn)
+        if fe < need or fb < block_need:
+            continue
+        if any(c[0] >= fe - margin and c[1] >= block_need for c in (fuzzy_cover(o, bn) for o in others if o != en and abs(len(o) - len(en)) < 0.3 * len(en))):
+            continue
+        out.append(b)
+    return out
+
+
 def page_of(lines, j):
     for k in range(j, -1, -1):
         m = re.match(r'^\f?\[\[page (\d+)\]\]$', lines[k].strip())
@@ -722,6 +963,12 @@ def build(lang, cfg, E, dump=False):
         return ocr_numbered(lang, cfg, E, dump)
     src = os.path.join(STAGE, lang, cfg['file'] + cfg.get('ext', '.txt'))
     conf = json.load(open(os.path.join(STAGE, lang, cfg['file'] + '.ocrm.conf.json'))) if cfg.get('ext') == '.ocrm.txt' else None
+    # add-on 0072-add269: two OCR engines line by line (scripts/ingest/ocr-compare.py); each line's status beside the text
+    ocr2 = json.load(open(os.path.join(STAGE, lang, cfg['file'] + '.ocr2.json'))) if cfg.get('ocr2') else None
+    ALT.clear(); FN.clear()
+    if ocr2:
+        FN.update(i for i, m in enumerate(ocr2) if m and m.get('fn'))
+        ALT.update({i: m['b'] for i, m in enumerate(ocr2) if m and m.get('status') == 'diff' and m.get('b')})
     USED.clear()
     lines = open(src).read().split('\n')
     if cfg.get('nfkc'):
@@ -739,6 +986,8 @@ def build(lang, cfg, E, dump=False):
         b['s'] = skel(b['n'])
     starts = {i for b in blocks for i in range(b['start'], b['end'] + 1)}
     rows, misses = {}, Counter()
+    # add-on 0072-add269: the other entries' Arabic, to keep a fuzzy match from taking a twin's block
+    others = sorted({norm(x['ar']) for x in E})
     for e in E:
         en = norm(e['ar'])
         hits = [b for b in blocks if matches(en, b)]
@@ -746,15 +995,31 @@ def build(lang, cfg, E, dump=False):
         if not hits and cfg.get('skeleton'):
             hits = [b for b in blocks if skel_matches(en, b)]
             how = 's'
+        if not hits and cfg.get('fuzzy'):
+            hits = fuzzy_hits(en, blocks, others)
+            how = 'n'
         if not hits:
             misses['no Arabic block'] += 1
             continue
+        if ocr2 is not None:
+            # the places of the lines after each matched block, to the next block (scripts/ingest/ocr-regions.py: engine B
+            # reads those bands), whether or not engine A's reading lets the paragraph be found
+            for hb in hits:
+                for i in range(hb['end'] + 1, min(len(lines), hb['end'] + 1 + cfg.get('limit', 40))):
+                    if i in starts:
+                        break
+                    if i < len(ocr2) and ocr2[i] and 'box' in ocr2[i]:
+                        REGIONS.setdefault(ocr2[i]['page'], []).append(ocr2[i]['box'])
         got = []
         for b in hits:
             if cfg['pick'] == 'pdf-para':
                 t = pdf_para(cfg, lines, b, starts, cfg.get('limit', 40))
             elif cfg['pick'] in ('para-quote', 'numbered-para'):
                 t = para_quote(cfg, lines, b, starts, cfg.get('limit', 40))
+            elif cfg['pick'] == 'ocr-para':
+                t = ocr_para(cfg, lines, b, starts, cfg.get('limit', 40))
+            elif cfg['pick'] == 'foot-meaning':
+                t = foot_meaning(cfg, lines, b, starts)
             elif cfg['pick'] == 'quote-before':
                 t = quote_before(lines, b, blocks)
             else:
@@ -783,9 +1048,59 @@ def build(lang, cfg, E, dump=False):
                 if dump:
                     print('  UNSURE', e['key'], [c for c in cs], raw[:120])
                 continue
-        if conf is not None and not re.search(r'[.!?।॥»”"\)]$', text):
+        n_proved = None
+        if ocr2 is not None and (cfg.get('arNum') or cfg.get('trNum')) and e['key'] in AR_MAP:
+            # add-on 0072-add269: an edition that numbers its adhkar as the Arabic original (item 2522, «N-(k)»): the
+            # dhikr is proved by its number too — read from the PDF's text layer beside the Arabic (arNum), or from the
+            # translation's own opening (trNum) — N must be one of the entry's numbers in the original, and k (where
+            # printed) its place in the chapter there. While the opening line waits on the review, N from either engine
+            # queues it; once the line is accepted, N and k are checked on the accepted reading. (An entry the original
+            # holds only as part of a longer dhikr has no number of its own: its Arabic match is the proof, as in the
+            # editions that do not number.)
+            nk, final = None, True
+            if cfg.get('arNum'):
+                nk = next((ocr2[i]['num'] for i in range(b['start'], b['end'] + 1) if ocr2[i] and ocr2[i].get('num')), None)
+            else:
+                first = ocr2[j] if j < len(ocr2) and ocr2[j] and 'status' in ocr2[j] else None
+                final = bool(first) and first['status'] in ('ok', 'verdict')
+                m = re.match(cfg['trNum'], raw.strip()) or (j in ALT and re.match(cfg['trNum'], ALT[j].strip()))
+                if not m and not final and j in ALT:
+                    m = re.match(cfg['trNum'], ALT[j].strip())
+                if m:
+                    nk = [int(m.group(1)), int(m.group(2)) if m.lastindex and m.lastindex > 1 and m.group(2) else None]
+            ok_n = bool(nk) and nk[0] in AR_MAP[e['key']]
+            if ok_n and final and nk[1] is not None:
+                ok_n = AR_K.get(nk[0]) == nk[1]
+            if not ok_n:
+                misses['number not proved against the Arabic original'] += 1
+                if dump:
+                    print('  NUMBER', e['key'], nk, sorted(AR_MAP.get(e['key'], ())))
+                continue
+            n_proved = nk[0]
+        if ocr2 is not None:
+            # add-on 0072-add269: a translation enters only when every one of its lines is accepted — both engines read
+            # it the same, or an independent review against the page chose one engine's reading; any other line holds
+            # the whole dhikr back, and its lines go to the review queue
+            idx = USED.get(j, [j])
+            st = [ocr2[i] for i in idx if i < len(ocr2) and ocr2[i] and 'status' in ocr2[i]]
+            waiting = [x for x in st if x['status'] not in ('ok', 'verdict')]
+            if not st or waiting:
+                misses['OCR lines waiting on review' if st else 'no OCR line'] += 1
+                if st:
+                    PENDING.setdefault(lang, {})[e['key']] = {'lines': [x['id'] for x in st], 'waiting': [x['id'] for x in waiting],
+                                                              'page': st[0]['page'], 'hisn': sorted(AR_MAP.get(e['key'], []))}
+                if dump:
+                    print('  WAITING', e['key'], [x['id'] for x in waiting])
+                continue
+            ACCEPTED.setdefault(lang, {})[e['key']] = [x['id'] for x in st]
+        # the paragraph as read (before the edition's own wrapping marks are taken off, after its reference tail): a
+        # paragraph that closes «…”।» or «… [source]» is whole
+        whole = re.sub(cfg['tail'], '', raw.strip()).strip() if cfg.get('tail') else raw.strip()
+        if (conf is not None or ocr2 is not None) and not cfg.get('balanced') and not re.search(r'[.!?।॥»”"\)]$', text) and not re.search(r'[.!?।॥»”"\)]$', whole):
             # an OCR'd translation that stops mid-sentence (a line or a page lost): left out
             misses['OCR text ends mid-sentence'] += 1
+            if dump:
+                print('  MIDSENT', e['key'], text[-80:])
             continue
         if cfg.get('kit'):
             text = respace(os.path.join(STAGE, lang, cfg['file']), text)
@@ -816,13 +1131,42 @@ def build(lang, cfg, E, dump=False):
             if n is not None and e['key'] in AR_MAP and n not in AR_MAP[e['key']]:
                 misses['number differs from the Arabic original'] += 1
                 continue
+        if n is None and n_proved:
+            n = n_proved
+        if cfg.get('reject') and re.search(cfg['reject'], text):
+            # add-on 0072-add269: a paragraph whose layout this edition does not hold to one rule (a reading run into the
+            # meaning, a count or a lead-in after its closing quotation mark): not taken
+            misses['layout not sure'] += 1
+            continue
+        if cfg.get('mustEnd') and not re.search(cfg['mustEnd'], raw.strip()):
+            # add-on 0072-add269: an edition that closes each meaning with its quotation mark: one without it was cut
+            # (a page or a paragraph lost), never shown in part
+            misses['ends mid-sentence'] += 1
+            continue
+        if cfg.get('lead'):
+            # add-on 0072-add269: the opening quotation mark of a meaning whose closing one the tail takes («„…”»)
+            text = re.sub(cfg['lead'], '', text).strip()
         if cfg.get('tail'):
             text = re.sub(cfg['tail'], '', text).strip()
+            if cfg.get('rewrap'):
+                # add-on 0072-add269: the quotation marks round the meaning, once the reference after them is out
+                text = strip_wrap(text)
+        if cfg.get('outerParen') and text[:1] == '(':
+            # add-on 0072-add269: the brackets the edition sets round the whole meaning, when the first one closes at its
+            # end (a meaning with brackets inside it, «(… rrizk (furnizim) …)»)
+            depth, end = 0, None
+            for i_, ch in enumerate(text):
+                depth += ch == '('
+                depth -= ch == ')'
+                if depth == 0:
+                    end = i_; break
+            if end is not None and text[end + 1:].strip() in ('', '.'):
+                text = text[1:end].strip()
         # a transliteration taken for the translation, or a paragraph far longer or shorter than the dhikr (another
         # dhikr's): not taken
         ratio = len(text) / max(1, len(e['ar']))
         lo, hi = cfg.get('ratio', (0.4, 5))
-        if (cfg['pick'] in ('after-translit', 'second', 'quoted', 'pdf-quote', 'pdf-para') and translit_score(text) >= 0.3) or not lo <= ratio <= hi:
+        if (cfg['pick'] in ('after-translit', 'second', 'quoted', 'pdf-quote', 'pdf-para', 'ocr-para', 'foot-meaning') and translit_score(text) >= 0.3) or not lo <= ratio <= hi:
             misses['not the translation (length or transliteration)'] += 1
             if dump:
                 print('  REJECT', e['key'], round(ratio, 1), text[:160])
@@ -852,6 +1196,16 @@ if __name__ == '__main__':
             AR_MAP[e['key']] = ns
     dump = sys.argv[sys.argv.index('--dump') + 1] if '--dump' in sys.argv else None
     only = set(sys.argv[sys.argv.index('--only') + 1].split(',')) if '--only' in sys.argv else None
+    # add-on 0072-add269: the editions read by two OCR engines, built alone (the other languages' files and reports stay
+    # as they are); --ocr2 hi,bn builds those of them only
+    OCR2 = '--ocr2' in sys.argv
+    if OCR2:
+        nxt = sys.argv[sys.argv.index('--ocr2') + 1] if sys.argv.index('--ocr2') + 1 < len(sys.argv) else ''
+        ocr2_only = set(nxt.split(',')) if nxt and not nxt.startswith('--') else None
+    # add-on 0072-add269: its editions alone, their report apart
+    is269 = '--add269' in sys.argv
+    if is269:
+        only = set(ADD269) if only is None else only
     manifest = json.load(open(os.path.join(STAGE, 'MANIFEST.json')))
     items = {(i['lang'], i['id']): dict(i, fetched=manifest['fetched']) for i in manifest['items']}
     # add-on 0072-add216 §1: the items fetched with --items into their own manifest
@@ -859,28 +1213,49 @@ if __name__ == '__main__':
     if os.path.exists(m216):
         m2 = json.load(open(m216))
         items.update({(i['lang'], i['id']): dict(i, fetched=m2['fetched']) for i in m2['items']})
+    # add-on 0072-add269: an item of inv269's later queue, its IslamHouse record beside its file (item-<id>.json)
+    m269 = os.path.join(STAGE, 'MANIFEST-add269.json')
+    if os.path.exists(m269):
+        m3 = json.load(open(m269))
+        items.update({(i['lang'], i['id']): dict(i, fetched=m3['fetched']) for i in m3['items']})
     if only:
-        manifest = m2
+        manifest = m3 if is269 else m2
     report = {'built': manifest['fetched'], 'entries': len(E), 'langs': {}}
-    for lang, cfg in LANGS.items():
-        if dump and lang != dump:
+    for key, cfg in LANGS.items():
+        # a second edition's key is «xx#2», its language `lang` (add-on 0072-add269)
+        lang = cfg.get('lang', key)
+        second = key != lang
+        if dump and key != dump:
             continue
-        if only is not None and lang not in only:
+        if only is not None and key not in only:
             continue
-        if only is None and not dump and lang in ADD216:
-            # built with --only, its report apart
+        if OCR2 and (not cfg.get('ocr2') or cfg.get('noEngine') or (ocr2_only and lang not in ocr2_only)):
+            continue
+        if not OCR2 and not dump and cfg.get('ocr2'):
+            # built with --ocr2, its report apart (add-on 0072-add269)
+            continue
+        if only is None and not dump and (key in ADD216 or key in ADD269):
+            # built with --only or --add269, its report apart
             continue
         rows, misses = build(lang, cfg, E, dump=bool(dump))
-        print(lang, len(rows), 'of', len(E), dict(misses))
+        if second:
+            # only the adhkar the first edition lacks
+            fp1 = os.path.join(ROOT, 'data/hisn-meanings', f'{lang}.json')
+            first = json.load(open(fp1))['rows'] if os.path.exists(fp1) else {}
+            rows = {k: v for k, v in rows.items() if k not in first}
+        print(key, len(rows), 'of', len(E), dict(misses))
         if dump:
             continue
-        if len(rows) <= 10:
+        OUTD = 'data/hisn-meanings-2' if second else 'data/hisn-meanings'
+        if second and rows:
+            pass
+        elif len(rows) <= (0 if cfg.get('ocr2') else 10):
             # decision 134: too few sure rows to be worth a language's file (the test asks for more than ten): none
-            for d_ in ('data/hisn-meanings', 'data/samples/islamhouse-hisn'):
+            for d_ in (OUTD, 'data/samples/islamhouse-hisn'):
                 fp = os.path.join(ROOT, d_, f'{lang}.json')
                 if os.path.exists(fp):
                     os.remove(fp)
-            report['langs'][lang] = {'item': cfg['item'], 'file': cfg['file'], 'matched': len(rows), 'of': len(E), 'notTaken': dict(misses), 'written': False}
+            report['langs'][key] = {'item': cfg['item'], 'file': cfg['file'], 'matched': len(rows), 'of': len(E), 'notTaken': dict(misses), 'written': False}
             continue
         it = items[(lang, cfg['item'])]
         f = next(x for x in it['files'] if x['name'] == cfg['file'])
@@ -898,7 +1273,7 @@ if __name__ == '__main__':
             # IslamHouse's version mark: the edition's own (risala «fr24v5.0 - 04/10/2026»), else the file's update date
             'version': mark.group(1) if mark else f['updated_at'][:10],
             'fetched': it['fetched'],
-            **({'ocr': 'tesseract.js (tessdata_best) and macOS Vision, decision 134'} if cfg.get('ocr') else {}),
+            **({'ocr': cfg['ocr2']} if cfg.get('ocr2') else {'ocr': 'tesseract.js (tessdata_best) and macOS Vision, decision 134'} if cfg.get('ocr') else {}),
         }
         if cfg.get('ocr'):
             # decision 134: each OCR'd row for a person to check against the book's page
@@ -915,8 +1290,10 @@ if __name__ == '__main__':
             'source': src,
             'rows': {k: {'text': v['text'], **({'hisn': v['hisn']} if v['hisn'] else {})} for k, v in sorted(rows.items())},
         }
-        os.makedirs(os.path.join(ROOT, 'data/hisn-meanings'), exist_ok=True)
-        with open(os.path.join(ROOT, 'data/hisn-meanings', f'{lang}.json'), 'w') as fh:
+        if second:
+            out['_about'] += ' Add-on 0072-add269: a second edition in this language, only the adhkar its first edition (data/hisn-meanings) lacks.'
+        os.makedirs(os.path.join(ROOT, OUTD), exist_ok=True)
+        with open(os.path.join(ROOT, OUTD, f'{lang}.json'), 'w') as fh:
             json.dump(out, fh, ensure_ascii=False, indent=1); fh.write('\n')
         sample = {
             '_about': f'Up to 20 rows of data/hisn-meanings/{lang}.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/{lang}/{cfg["file"]}.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item {it["id"]}, {it["url"]}.',
@@ -924,11 +1301,28 @@ if __name__ == '__main__':
             'rows': [{'key': k, 'text': v['text'], 'line': v['line'], 'arLine': v['arLine']} for k, v in sorted(rows.items())[:20]],
         }
         os.makedirs(os.path.join(ROOT, 'data/samples/islamhouse-hisn'), exist_ok=True)
-        with open(os.path.join(ROOT, 'data/samples/islamhouse-hisn', f'{lang}.json'), 'w') as fh:
+        with open(os.path.join(ROOT, 'data/samples/islamhouse-hisn', f'{lang}{"-2" if second else ""}.json'), 'w') as fh:
             json.dump(sample, fh, ensure_ascii=False, indent=1); fh.write('\n')
-        report['langs'][lang] = {'item': it['id'], 'file': cfg['file'], 'matched': len(rows), 'of': len(E), 'notTaken': dict(misses),
+        report['langs'][key] = {'item': it['id'], 'file': cfg['file'], 'matched': len(rows), 'of': len(E), 'notTaken': dict(misses),
                                  'unmatched': sorted(e['key'] for e in E if e['key'] not in rows and e['key'] in AR_MAP)}
-    if not dump:
+    if os.environ.get('OCR2_REGIONS'):
+        with open(os.environ['OCR2_REGIONS'], 'w') as fh:
+            json.dump(REGIONS, fh)
+    if not dump and OCR2:
+        # add-on 0072-add269: the report, and for each language the adhkar whose lines wait on the review
+        base = os.path.join(ROOT, 'relay/w1/0072-review-queue/add269')
+        for lang in report['langs']:
+            os.makedirs(os.path.join(base, 'ocr-diff', lang), exist_ok=True)
+            with open(os.path.join(base, 'ocr-diff', lang, 'pending.json'), 'w') as fh:
+                json.dump(PENDING.get(lang, {}), fh, ensure_ascii=False, indent=1, sort_keys=True); fh.write('\n')
+            with open(os.path.join(base, 'ocr-diff', lang, 'accepted-lines.json'), 'w') as fh:
+                json.dump(ACCEPTED.get(lang, {}), fh, ensure_ascii=False, indent=1, sort_keys=True); fh.write('\n')
+        old = os.path.join(base, 'build-report.json')
+        prev = json.load(open(old)) if os.path.exists(old) else {'langs': {}}
+        prev.update({k: v for k, v in report.items() if k != 'langs'}); prev['langs'].update(report['langs'])
+        with open(old, 'w') as fh:
+            json.dump(prev, fh, ensure_ascii=False, indent=1); fh.write('\n')
+    elif not dump:
         os.makedirs(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3'), exist_ok=True)
-        with open(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3', 'report-add216.json' if only else 'report.json'), 'w') as fh:
+        with open(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3', 'report-add269.json' if is269 else 'report-add216.json' if only else 'report.json'), 'w') as fh:
             json.dump(report, fh, ensure_ascii=False, indent=1); fh.write('\n')

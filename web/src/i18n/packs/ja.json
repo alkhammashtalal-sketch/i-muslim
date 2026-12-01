@@ -1467,6 +1467,20 @@
   "disputedEvidence": "この問題の典拠",
   "disputedViews": "この問題についての学者の言葉"
  },
+ "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
+  "understand": "ご質問の意図を教えてください",
+  "aspects": "どの面についてのご質問ですか？",
+  "aspectsSrc": "これらは、認められた出典で公開されたファトワーの章題です",
+  "write": "お知りになりたいことを書いてください",
+  "writeOr": "または、お知りになりたいことを書いてください",
+  "keep": "最初のご質問「{q}」と、書かれた内容を合わせて検索します。",
+  "didYouMean": "こちらのいずれかのご質問ですか？",
+  "fromFatwas": "公開されたファトワーの質問から",
+  "fromHadiths": "『翻訳された預言者のハディース百科事典』の題名から",
+  "fromApp": "アプリのおすすめの質問から",
+  "nearBadge": "ご質問に近い内容で、直接の答えではありません",
+  "askThis": "質問する：{q}"
+ },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "知識を分かち合う",
   "sheetTitle": "知識を分かち合う",
@@ -1972,7 +1986,8 @@
   "close": "閉じる",
   "hisnLabel": "ズィクルの意味",
   "hisnBook": "ムスリムの砦",
-  "humanTr": "人による翻訳"
+  "humanTr": "人による翻訳",
+  "noApprovedTr": "このズィクルには、あなたの言語で認められた翻訳がまだありません"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "理解を確かめる",

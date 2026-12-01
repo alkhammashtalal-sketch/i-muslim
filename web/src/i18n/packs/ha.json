@@ -1539,6 +1539,20 @@
   "disputedEvidence": "Dalilai a wannan mas'ala",
   "disputedViews": "Abin da malamai suka faɗa a wannan mas'ala"
  },
+ "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
+  "understand": "Ka taimaka min in fahimci tambayarka",
+  "aspects": "Wane fanni kake tambaya a kai?",
+  "aspectsSrc": "Waɗannan fannoni taken babobin fatawowin da aka wallafa ne a cikin ingantattun madogarai",
+  "write": "Rubuta abin da kake nufi",
+  "writeOr": "Ko ka rubuta abin da kake nufi",
+  "keep": "Zan nemi tambayarka ta farko «{q}» tare da abin da ka rubuta.",
+  "didYouMean": "Shin ɗaya daga cikin waɗannan tambayoyi kake nufi?",
+  "fromFatwas": "Daga tambayoyin fatawowin da aka wallafa",
+  "fromHadiths": "Daga taken Kundin Hadisan Annabi da aka Fassara",
+  "fromApp": "Daga tambayoyin da manhajar ta ba da shawara",
+  "nearBadge": "Kusa da tambayarka, ba amsa kai tsaye ba ce",
+  "askThis": "Tambayi: {q}"
+ },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Raba ilimi",
   "sheetTitle": "Raba ilimi",
@@ -2047,7 +2061,8 @@
   "tasbihUnit": "tasbihi {n}",
   "hisnLabel": "Ma’anar zikiri",
   "hisnBook": "Garkuwar Musulmi",
-  "humanTr": "Fassarar mutane"
+  "humanTr": "Fassarar mutane",
+  "noApprovedTr": "Har yanzu babu fassarar da aka amince da ita ta wannan zikiri a harshenku"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Gwada fahimtarka",

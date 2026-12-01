@@ -38,6 +38,7 @@ import { G, G2, GD, LAP, starPts, glyphRays, type PrayerKey } from './geo'
 import { HB, Hero, LapisPattern, type ArchKind, type CrestKind, type HeroData } from './Hero'
 import { KaabaMedal } from './Kaaba'
 import { TitleBand } from './TitleBand'
+import { NameDome } from './NameDome'
 import { useFit } from './fit'
 import { degIso } from './strings'
 import { KINDS, nextOf, phaseOf, skyOf, type Times } from './sunpath'
@@ -283,11 +284,42 @@ export function Framed({ className, testId, cardSkin, children }: { className: s
   )
 }
 
+/** Add-on 0072-add263 §2 (Talal on build 33: «كأن التصاميم راكبة فوق بعض»): under this look the page runs from the
+ *  screen's top (the hero's own header in place of the app's bar), so the page's text passed under the status bar's
+ *  clock and signal with nothing behind them once it moved. A veil the height of the status bar's safe area covers that
+ *  strip as soon as the page has moved: in the hero's lapis while the hero still fills the strip, then in the page's
+ *  own ground (the paper, or the lapis on the sky bases) with a soft edge. At rest at the top nothing is drawn (the
+ *  first screen as locked). Fixed, never touched (pointer-events: none), not read by screen readers. */
+function StatusVeil({ base }: { base: 'paper' | 'sky' }) {
+  const ref = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const el = ref.current
+    const sc = el?.closest('main') ?? null
+    if (!el || !sc) return
+    const push = () => {
+      const top = el.getBoundingClientRect().height
+      // the hero mounts with its look's chunk: looked up each time
+      const h = el.parentElement?.querySelector('[data-testid=mihrab-hero-box]')?.getBoundingClientRect()
+      el.classList.toggle('is-on', top > 0 && sc.scrollTop > 0.5)
+      // while the hero still fills the strip, the veil takes the hero's lapis; once it has gone up, the page's ground
+      el.classList.toggle('is-hero', !!h && h.bottom > top + 0.5)
+    }
+    push()
+    sc.addEventListener('scroll', push, { passive: true })
+    window.addEventListener('resize', push)
+    return () => {
+      sc.removeEventListener('scroll', push)
+      window.removeEventListener('resize', push)
+    }
+  }, [])
+  return <div ref={ref} className={`mh-sbveil is-${base}`} data-cover="" data-decor="" aria-hidden="true" />
+}
+
 /** The Name's niche (§2.7): the lobed arch with night inside and the shamsa, round the Name card as «يومك» draws it. */
-function Niche({ children }: { children: ReactNode }) {
+function Niche({ children, first = false }: { children: ReactNode; first?: boolean }) {
   const id = 'mh-niche'
   return (
-    <Framed className="mh-niche" testId="mihrab-name">
+    <Framed className={`mh-niche${first ? ' is-first' : ''}`} testId="mihrab-name">
       <svg className="mh-niche-svg" viewBox="0 0 390 401" preserveAspectRatio="none" aria-hidden="true" focusable="false">
         <defs>
           <LapisPattern id={`${id}l`} w={390} h={380} />
@@ -324,11 +356,18 @@ export function OrnBand({ cls = '' }: { cls?: string }) {
   return <div ref={ref} className={`mh-orn-band${cls ? ` ${cls}` : ''}`} aria-hidden="true" />
 }
 
-/** The band of the golden Kaaba's row (§2.6): 22 px of the board, scaled with the hero (--s). */
+/** The band of the golden Kaaba's row (§2.6): 22 px of the board, scaled with the hero (--s). Add-on 0072-add265 §4
+ *  (Talal: «الشريط الزهري نفسه يصير حامل البوصلة»): the band itself holds the compass, in two halves that start from the
+ *  medallion each way, each in its own fine gold frame, so the ornament ends at the medallion instead of running under it. */
 function KaabaOrn({ s }: { s: number }) {
   const ref = useRef<HTMLDivElement>(null)
   useBleedBand(ref, 22 * s)
-  return <div ref={ref} className="mh-orn" aria-hidden="true" />
+  return (
+    <div ref={ref} className="mh-orn" aria-hidden="true">
+      <span className="mh-orn-half is-l" />
+      <span className="mh-orn-half is-r" />
+    </div>
+  )
 }
 
 /** The colophon (§2.7): the band, the disclosure in a narrowing triangle, the rosette, then the app's own marks. */
@@ -366,7 +405,10 @@ function useYourDaySkin(lang: string, def: LookDef): YourDaySkin | null {
           ) : (
             card
           )
-        if (id === 'name') return name === 'name-niche' ? <Niche>{card}</Niche> : card
+        if (id === 'name') {
+          if (name === 'name-dome-pointed' || name === 'name-dome-four') return <NameDome kind={name === 'name-dome-pointed' ? 'pointed' : 'four'}>{card}</NameDome>
+          return name === 'name-niche' || name === 'name-niche-first' ? <Niche first={name === 'name-niche-first'}>{card}</Niche> : card
+        }
         if (cards !== 'cards-surah') return card
         return (
           <Framed className="mh-sec mh-card" cardSkin={id} testId={`mihrab-card-${id}`}>
@@ -463,14 +505,17 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
     if (preview) return
     const root = document.documentElement
     root.dataset.homeLook = 'mihrab'
+    // add265 §2: the page's ground under the scroll as well (mihrab.css), for the bounce past its ends
+    root.dataset.homeBase = S.base === 'paper' ? 'paper' : 'sky'
     // the hero's own header replaces the app's top bar only when this look's hero is drawn
     if (home && (S.hero.startsWith('mihrab-') || skinOf('hero', S.hero)?.chunk !== 'main')) root.dataset.homeMihrab = ''
     else delete root.dataset.homeMihrab
     return () => {
       delete root.dataset.homeLook
+      delete root.dataset.homeBase
       delete root.dataset.homeMihrab
     }
-  }, [home, S.hero, preview])
+  }, [home, S.hero, S.base, preview])
 
   // the scale: the board's 430 to the column's width; motion only on screen, in front, and not at rest
   const outer = useRef<HTMLDivElement>(null)
@@ -585,9 +630,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
     S.band === 'band-kaaba' ? (
       <>
         <div className="mh-bandrow">
-          <div className="mh-goldbar" aria-hidden="true" />
           <KaabaOrn s={s430} />
-          <div className="mh-goldline" aria-hidden="true" />
           <div className="mh-medal-at">
             <KaabaMedal place={place} lang={lang} onLabel={setKaaba} />
           </div>
@@ -616,6 +659,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   return (
     <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : S.base.startsWith('sky-page') ? ' is-skyall2' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" style={{ ['--s' as string]: s430, ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}) } as CSSProperties}>
       {home && basePart?.kind === 'base' && <basePart.C sky={sky} />}
+      {home && !preview && <StatusVeil base={S.base === 'paper' ? 'paper' : 'sky'} />}
       {home && (
         <>
           <Sec k="hero">

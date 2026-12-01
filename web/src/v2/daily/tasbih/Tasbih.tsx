@@ -15,6 +15,9 @@ import { platform } from '../../../native/platform'
 import { TasbihLockSession } from '../../../native/TasbihLockSession'
 import { langMeta } from '../../../i18n'
 import { deviceStorage } from '../../../storage/device'
+import { DhikrSay } from '../mawaqif/DhikrSay'
+import { useSayFiles } from '../mawaqif/say-load'
+import { sayLine } from '../mawaqif/say-model'
 
 type Saved = TasbihSaved
 const KEY = TASBIH_KEY
@@ -58,6 +61,10 @@ export function Tasbih() {
     [texts],
   )
 
+  // Add-on 0072-add266: outside Arabic, each word's reading (and the current one's meaning) under its Arabic
+  const say = useSayFiles()
+  const sayOf = (k: string) => (say ? sayLine(k, say).say : null)
+  const currentKey = st.after ? `tasbih:s${st.step}` : st.word < words.length ? `tasbih:w${st.word}` : null
   const limit = st.after ? (steps[st.step]?.count ?? 33) : st.limit
   const current = st.after ? (steps[st.step]?.label ?? steps[st.step]?.words) : st.word < words.length ? words[st.word] : st.custom
   const tap = useCallback(() => {
@@ -106,6 +113,11 @@ export function Tasbih() {
                 {words.map((w, i) => (
                   <button key={i} type="button" className="tool-chip" lang="ar" aria-pressed={!st.after && st.word === i} onClick={() => setSt((v) => ({ ...v, after: false, word: i, n: 0 }))}>
                     {w}
+                    {sayOf(`tasbih:w${i}`) && (
+                      <span className="tool-chip-say" lang={sayOf(`tasbih:w${i}`)!.lang} dir="ltr" data-testid="chip-say">
+                        {sayOf(`tasbih:w${i}`)!.text}
+                      </span>
+                    )}
                   </button>
                 ))}
                 <button type="button" className="tool-chip" aria-pressed={!st.after && st.word === words.length} onClick={() => setSt((v) => ({ ...v, after: false, word: words.length, n: 0 }))}>
@@ -127,6 +139,8 @@ export function Tasbih() {
               <p className="tasbih-word" lang="ar" dir="rtl" data-testid="tasbih-word">
                 {current || ' '}
               </p>
+              {/* the steps after the prayer: their words' meaning is the hadith's translation at the screen's end */}
+              {currentKey && <DhikrSay files={say} k={currentKey} meaning={!st.after} />}
               <button
                 type="button"
                 className="tasbih-ring"
@@ -165,6 +179,11 @@ export function Tasbih() {
                     <span className="w" lang="ar" dir="rtl">
                       {x.label ?? x.words}
                     </span>
+                    {sayOf(`tasbih:s${i}`) && (
+                      <span className="tool-muted tasbih-step-say" lang={sayOf(`tasbih:s${i}`)!.lang} dir="ltr">
+                        {sayOf(`tasbih:s${i}`)!.text}
+                      </span>
+                    )}
                     <span className="tool-muted">{st.after && st.step === i ? `${num(st.n)}/${num(x.count)}` : num(x.count)}</span>
                   </span>
                 ))}

@@ -1521,6 +1521,20 @@
   "disputedEvidence": "Caddaymaha arrintan",
   "disputedViews": "Waxa culimadu ka yiraahdeen arrintan"
  },
+ "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
+  "understand": "Iga caawi inaan fahmo su'aashaada",
+  "aspects": "Dhinacee ayaad ka weydiinaysaa?",
+  "aspectsSrc": "Dhinacyadani waa cinwaannada cutubyada fatwooyinka lagu daabacay ilaha la aqoonsan yahay",
+  "write": "Qor waxaad ula jeeddo",
+  "writeOr": "Ama qor waxaad ula jeeddo",
+  "keep": "Su'aashaada koowaad «{q}» iyo waxaad qorto ayaan wada raadin doonaa.",
+  "didYouMean": "Ma mid ka mid ah su'aalahan ayaad ula jeeddaa?",
+  "fromFatwas": "Laga soo qaaday su'aalaha fatwooyinka la daabacay",
+  "fromHadiths": "Laga soo qaaday cinwaannada Insaykloobiidiyada Axaadiista Nabiga ee la Turjumay",
+  "fromApp": "Laga soo qaaday su'aalaha uu soo jeediyay barnaamijku",
+  "nearBadge": "U dhow su'aashaada, ma aha jawaab toos ah",
+  "askThis": "Weydii: {q}"
+ },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "La wadaag aqoonta",
   "sheetTitle": "La wadaag aqoonta",
@@ -2029,7 +2043,8 @@
   "tasbihUnit": "{n} tasbiix",
   "hisnLabel": "Macnaha dikriga",
   "hisnBook": "Xisnul Muslim",
-  "humanTr": "Waxa dad tarjumay"
+  "humanTr": "Waxa dad tarjumay",
+  "noApprovedTr": "Dikrigan weli uma jirto tarjumaad la ansixiyey oo luqaddaada ah"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Hubi fahamkaaga",

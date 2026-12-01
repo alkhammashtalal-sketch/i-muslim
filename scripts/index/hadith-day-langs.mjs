@@ -31,7 +31,7 @@ const nonEmpty = (s) => typeof s === 'string' && s.trim().length > 0
 
 const ar = new Map()
 const tr = new Map(LANGS.map((l) => [l, new Set()]))
-for (const f of ['hadith.jsonl', 'hadith-add216.jsonl']) {
+for (const f of ['hadith.jsonl', 'hadith-add216.jsonl', 'hadith-add269.jsonl']) {
   if (f !== 'hadith.jsonl' && !fs.existsSync(path.join(PROCESSED, f))) continue
   const rl = readline.createInterface({ input: fs.createReadStream(path.join(PROCESSED, f)), crlfDelay: Infinity })
   for await (const line of rl) {

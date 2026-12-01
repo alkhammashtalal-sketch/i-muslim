@@ -1528,6 +1528,20 @@
   "disputedEvidence": "Dalili katika suala hili",
   "disputedViews": "Wanazuoni wanasema nini katika suala hili"
  },
+ "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
+  "understand": "Nisaidie kuelewa swali lako",
+  "aspects": "Unauliza kuhusu upande upi?",
+  "aspectsSrc": "Pande hizi ni vichwa vya milango ya fatwa zilizochapishwa katika vyanzo vinavyotambulika",
+  "write": "Andika unachomaanisha",
+  "writeOr": "Au andika unachomaanisha",
+  "keep": "Nitatafuta swali lako la kwanza «{q}» pamoja na unachoandika.",
+  "didYouMean": "Je, ulimaanisha mojawapo ya maswali haya?",
+  "fromFatwas": "Kutoka kwa maswali ya fatwa zilizochapishwa",
+  "fromHadiths": "Kutoka kwa vichwa vya Ensaiklopidia ya Hadithi za Mtume Zilizotafsiriwa",
+  "fromApp": "Kutoka kwa maswali yaliyopendekezwa na programu",
+  "nearBadge": "Karibu na swali lako, si jibu la moja kwa moja",
+  "askThis": "Uliza: {q}"
+ },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Shiriki elimu",
   "sheetTitle": "Shiriki elimu",
@@ -2036,7 +2050,8 @@
   "tasbihUnit": "tasbihi {n}",
   "hisnLabel": "Maana ya dhikri",
   "hisnBook": "Ngome ya Muislamu",
-  "humanTr": "Imetafsiriwa na watu"
+  "humanTr": "Imetafsiriwa na watu",
+  "noApprovedTr": "Bado hakuna tafsiri iliyoidhinishwa ya dhikri hii kwa lugha yako"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Pima uelewa wako",

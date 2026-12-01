@@ -12,7 +12,8 @@ import WidgetKit
 
 @available(iOS 16.1, *)
 struct TasbihSessionAttributes: ActivityAttributes {
-    struct Step: Codable, Hashable { var zikr: String; var target: Int }
+    /// `say`: outside Arabic, the step's reading in the reader's letters (add-on 0072-add266, web/src/native/tasbih-session.ts).
+    struct Step: Codable, Hashable { var zikr: String; var target: Int; var say: String? }
 
     struct ContentState: Codable, Hashable {
         var step: Int

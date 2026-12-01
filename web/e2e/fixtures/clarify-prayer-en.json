@@ -1,0 +1,65 @@
+{
+ "type": "abstain",
+ "message": "I could not find a text in the approved sources that matches your question, and I do not create texts of my own.",
+ "link": "https://www.alifta.gov.sa",
+ "clarify": {
+  "choices": [
+   {
+    "id": "hadith:65000",
+    "text": "Islam is built on five",
+    "src": "hadith",
+    "lang": "en"
+   },
+   {
+    "id": "suggestion:en:1",
+    "text": "What are the pillars of Islam?",
+    "src": "suggestion",
+    "lang": "en"
+   }
+  ],
+  "near": [
+   {
+    "id": "quran:2:43",
+    "kind": "ayah",
+    "text": "وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَارْكَعُوا مَعَ الرَّاكِعِينَ",
+    "ref": "البقرة: 43",
+    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya43.html",
+    "verified": true,
+    "text_en": "And establish prayer and give zakah and bow with those who bow [in worship and obedience].",
+    "tafsirExcerpt": "وادخلوا في دين الإسلام: بأن تقيموا الصلاة على الوجه الصحيح، كما جاء بها نبي الله ورسوله محمد صلى الله عليه وسلم، وتؤدوا الزكاة المفروضة على الوجه المشروع، وتكونوا مع الراكعين من أمته صلى الله عليه وسلم."
+   },
+   {
+    "id": "quran:4:103",
+    "kind": "ayah",
+    "text": "فَإِذَا قَضَيْتُمُ الصَّلَاةَ فَاذْكُرُوا اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِكُمْ ۚ فَإِذَا اطْمَأْنَنتُمْ فَأَقِيمُوا الصَّلَاةَ ۚ إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا",
+    "ref": "النساء: 103",
+    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya103.html",
+    "verified": true,
+    "text_en": "And when you have completed the prayer, remember Allah standing, sitting, or [lying] on your sides. But when you become secure, re-establish [regular] prayer. Indeed, prayer has been decreed upon the believers a decree of specified times.",
+    "tafsirExcerpt": "فإذا أدَّيتم الصلاة، فأديموا ذكر الله في جميع أحوالكم، فإذا زال الخوف فأدُّوا الصلاة كاملة، ولا تفرِّطوا فيها فإنها واجبة في أوقات معلومة في الشرع."
+   },
+   {
+    "id": "hadith:65000",
+    "kind": "hadith",
+    "text": "عَنْ عَبْدِ اللهِ بنِ عُمَر رضي الله عنهما قال: قال رسولُ الله صلى الله عليه وسلم: «بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَحَجِّ الْبَيْتِ، وَصَوْمِ رَمَضَانَ».",
+    "text_en": "‘Abdullah ibn ‘Umar (may Allah be pleased with him and his father) reported that the Messenger of Allah (may Allah's peace and blessings be upon him) said: \"Islam is built on five: testifying that there is no god but Allah and that Muhammad is His slave and Messenger, establishing prayer, giving Zakah, performing Hajj to the (Sacred) House, and fasting Ramadān.\"",
+    "ref": "متفق عليه",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65000",
+    "verified": true,
+    "grade": "صحيح",
+    "hadith": {
+     "id": "65000",
+     "class": "sahih",
+     "tier": "1",
+     "attribution": "متفق عليه",
+     "title": "بني الإسلام على خمس"
+    }
+   }
+  ],
+  "prev": {
+   "q": "prayer",
+   "ids": [],
+   "clarify": true
+  }
+ }
+}

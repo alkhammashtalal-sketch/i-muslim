@@ -1,0 +1,2075 @@
+{
+ "_about": "Add-on 0072-add266 (add264): the pronunciation of every dhikr by rule from its vowelled Arabic, for the languages and adhkar no approved source prints one for; shown after the printed readings (web/src/v2/daily/mawaqif/say-model.ts AUTO_SAY). Built by scripts/mawaqif/say-auto.mjs (its rules are there). `ph` the phonemic form (DIN 31635 letters (phonemic form of scripts/names/pron.mjs), spelt by its reviewed per-script schemes), `vowels` which approved copies gave the marks (own: the stored text; hisn: Hisn al-Muslim's Arabic, IslamHouse 2522; mushaf: source أ; hadeethenc: source ب), `quran` the ayat in it. 169 of 193 read; the rest say why.",
+ "scheme": "DIN 31635 letters (phonemic form of scripts/names/pron.mjs), spelt by its reviewed per-script schemes",
+ "from": "auto",
+ "rows": {
+  "3056": {
+   "ph": [
+    "allāhumma laka ʾaslamt",
+    "wabika ʾāmant",
+    "waʿalayka tawakkalt",
+    "waʾilayka ʾanabt",
+    "wabika ḫāṣamt",
+    "allāhumma ʾinnī ʾaʿūḏu biʿizzatik",
+    "lā ʾilāha ʾillā ʾanta ʾan tuḍillanī",
+    "ʾantal-ḥayyillaḏī lā yamūt",
+    "wal-jinnu wal-ʾinsu yamūtūn"
+   ],
+   "vowels": {
+    "own": 25,
+    "mushaf": 4
+   },
+   "quran": [
+    "25:58"
+   ]
+  },
+  "3057": {
+   "ph": [
+    "allāhumma ʾinnī ʾasʾalukal-hudā",
+    "wat-tuqā",
+    "wal-ʿafāf",
+    "wal-ġinā"
+   ],
+   "vowels": {
+    "own": 5,
+    "hisn": 2
+   }
+  },
+  "3103": {
+   "ph": [
+    "allāhumma ʾinnī ʾaʿūḏu bika min ʿaḏābil-qabr",
+    "wamin ʿaḏābin-nār",
+    "wamin fitnatil-maḥyā wal-mamāt",
+    "wamin fitnatil-masīḥid-dajjāl"
+   ],
+   "vowels": {
+    "own": 18
+   }
+  },
+  "3104": {
+   "ph": [
+    "allāhumma bāʿid baynī wabayna ḫaṭāyāya kamā bāʿadta baynal-mašriqi wal-maġrib",
+    "allāhumma naqqinī min ḫaṭāyāya kamā yunaqqaṯ-ṯawbul-ʾabyaḍu minad-danas",
+    "allāhummaġsilnī min ḫaṭāyāya biṯ-ṯalji wal-māʾi wal-barad"
+   ],
+   "vowels": {
+    "own": 27
+   }
+  },
+  "3142": {
+   "ph": [
+    "yā muqallibal-qulūbi ṯabbit qalbī ʿalā dīnik"
+   ],
+   "vowels": {
+    "own": 7
+   }
+  },
+  "3167": {
+   "ph": [
+    "yāḏal-jalāli wal-ʾikrām"
+   ],
+   "vowels": {
+    "own": 2,
+    "word": 1
+   }
+  },
+  "3492": {
+   "ph": [
+    "zawwadakallāh at-taqwā",
+    "waġafara ḏanbak",
+    "wayassara lakal-ḫayra ḥayṯumā kunt"
+   ],
+   "vowels": {
+    "own": 5,
+    "hisn": 4,
+    "word": 1
+   }
+  },
+  "3504": {
+   "ph": [
+    "bismillāh tawakkaltu ʿalallāh",
+    "walā ḥawla walā quwwah ʾillā billāh"
+   ],
+   "vowels": {
+    "hisn": 5,
+    "own": 6
+   }
+  },
+  "3518": {
+   "ph": [
+    "allāhumma ʾaʿinnī ʿalā ḏikrika wašukrika waḥusni ʿibādatik"
+   ],
+   "vowels": {
+    "own": 7
+   }
+  },
+  "3566": {
+   "ph": [
+    "allāhumma ʾaʿūḏu biriḍāka min saḫaṭik",
+    "wabimuʿāfātika min ʿuqūbatik",
+    "waʾaʿūḏu bika minka lā ʾuḥṣī ṯanāʾan ʿalayka ʾanta kamā ʾaṯnayta ʿalā nafsik"
+   ],
+   "vowels": {
+    "own": 20
+   }
+  },
+  "3567": {
+   "ph": [
+    "lā ʾilāha ʾillallāh",
+    "al-ḥamdu lillāh"
+   ],
+   "vowels": {
+    "own": 6
+   }
+  },
+  "3578": {
+   "ph": [
+    "ʾaʿūḏu billāhi minaš-šayṭān"
+   ],
+   "vowels": {
+    "own": 4
+   }
+  },
+  "3596": {
+   "ph": [
+    "allāhumma ʾinnī ʾasʾalukal-hudā wat-tuqā",
+    "wal-ʿafāfa wal-ġinā"
+   ],
+   "vowels": {
+    "own": 7
+   }
+  },
+  "3598": {
+   "none": "not vowelled",
+   "word": "أن"
+  },
+  "4826": {
+   "ph": [
+    "subḥānaka rabbanā wabiḥamdik",
+    "allāhummaġfir lī",
+    "subḥānakallāhumma rabbanā wabiḥamdik",
+    "allāhummaġfir lī",
+    "subḥānakallāhumma wabiḥamdika ʾastaġfiruka waʾatūbu ʾilayk",
+    "subḥānallāhi wabiḥamdihi ʾastaġfirullāha waʾatūbu ʾilayh"
+   ],
+   "vowels": {
+    "own": 25,
+    "hisn": 1
+   }
+  },
+  "4828": {
+   "ph": [
+    "al-ḥamdu lillāhi ḥamdan kaṯīran ṭayyiban mubārakan fīh",
+    "ġayra makfiyy",
+    "walā muwaddaʿ",
+    "walā mustaġnan ʿanhu rabbanā"
+   ],
+   "vowels": {
+    "own": 15
+   }
+  },
+  "4949": {
+   "ph": [
+    "ḥasbunallāhu waniʿmal-wakīl"
+   ],
+   "vowels": {
+    "mushaf": 4
+   },
+   "quran": [
+    "3:173"
+   ]
+  },
+  "5024": {
+   "none": "not vowelled",
+   "word": "ونَصِيرِي"
+  },
+  "5141": {
+   "ph": [
+    "lā ʾilāha ʾillallāhul-ʿaẓīmul-ḥalīm",
+    "lā ʾilāha ʾillallāhu rabbul-ʿaršil-ʿaẓīm",
+    "lā ʾilāha ʾillallāhu rabbis-samāwāti warabbil-ʾarḍi warabbul-ʿaršil-karīm"
+   ],
+   "vowels": {
+    "own": 20,
+    "mushaf": 4
+   },
+   "quran": [
+    "45:36"
+   ]
+  },
+  "5212": {
+   "ph": [
+    "subḥānaka rabbanā wabiḥamdikallāhummaġfir lī",
+    "subḥānakallāhumma rabbanā wabiḥamdik",
+    "allāhummaġfir lī"
+   ],
+   "vowels": {
+    "own": 13
+   }
+  },
+  "5329": {
+   "ph": [
+    "allāhumma ʾinnī ʾaʿūḏu bika min munkarātil-ʾaḫlāqi wal-ʾaʿmāli wal-ʾahwāʾ"
+   ],
+   "vowels": {
+    "own": 9
+   }
+  },
+  "5377": {
+   "ph": [
+    "allāhumma ṣalli ʿalā muḥammadin waʿalā ʾāli muḥammad",
+    "kamā ṣallayta ʿalā ʾāli ʾibrāhīm",
+    "ʾinnaka ḥamīdun majīd",
+    "allāhumma bārik ʿalā muḥammadin waʿalā ʾāli muḥammad",
+    "kamā bārakta ʿalā ʾāli ʾibrāhīm",
+    "ʾinnaka ḥamīdun majīd"
+   ],
+   "vowels": {
+    "own": 30
+   }
+  },
+  "5431": {
+   "ph": [
+    "al-ḥamdu lillāhillaḏī ʾaṭʿamanī hāḏā warazaqanīhi min ġayri ḥawlin minnī walā quwwah"
+   ],
+   "vowels": {
+    "own": 12
+   }
+  },
+  "5473": {
+   "ph": [
+    "allāhumma ʾinnā najʿaluka fī nuḥūrihim",
+    "wanaʿūḏu bika min šurūrihim"
+   ],
+   "vowels": {
+    "own": 7,
+    "hisn": 2
+   }
+  },
+  "5475": {
+   "ph": [
+    "subḥānallāh",
+    "wal-ḥamdu lillāh",
+    "walā ʾilāha ʾillallāh",
+    "wallāhu ʾakbar"
+   ],
+   "vowels": {
+    "own": 10
+   }
+  },
+  "5477": {
+   "ph": [
+    "lā ʾilāha ʾillallāh",
+    "wasubḥānallāh",
+    "wallāhu ʾakbar",
+    "wal-ḥamdu lillāh",
+    "walā ḥawla walā quwwata ʾillā billāh"
+   ],
+   "vowels": {
+    "own": 13,
+    "hisn": 3
+   }
+  },
+  "5482": {
+   "ph": [
+    "allāhumma ʾaṣliḥ lī dīnillaḏī huwa ʿiṣmatu ʾamrī",
+    "waʾaṣliḥ lī dunyāyallatī fīhā maʿāšī",
+    "waʾaṣliḥ lī ʾāḫiratillatī fīhā maʿādī",
+    "wajʿalil-ḥayāta ziyādatan lī fī kulli ḫayr",
+    "wajʿalil-mawta rāḥatan lī min kulli šarr"
+   ],
+   "vowels": {
+    "own": 34
+   }
+  },
+  "5483": {
+   "ph": [
+    "rabbiġfir lī ḫaṭīʾatī wajahlī",
+    "waʾisrāfī fī ʾamrī kullih",
+    "wamā ʾanta ʾaʿlamu bihi minnī",
+    "allāhummaġfir lī ḫaṭāyāy",
+    "waʿamdī wajahlī wahazlī",
+    "wakullu ḏālika ʿindī",
+    "allāhummaġfir lī mā qaddamtu wamā ʾaḫḫart",
+    "wamā ʾasrartu wamā ʾaʿlant",
+    "ʾantal-muqaddimu waʾantal-muʾaḫḫir",
+    "waʾanta ʿalā kulli šayʾin qadīr"
+   ],
+   "vowels": {
+    "own": 39,
+    "mushaf": 5
+   },
+   "quran": [
+    "11:4",
+    "16:77",
+    "2:106",
+    "2:109",
+    "2:148",
+    "2:20",
+    "2:259",
+    "2:284",
+    "3:165",
+    "3:189",
+    "3:26",
+    "3:29",
+    "5:117",
+    "5:120",
+    "5:17",
+    "5:19",
+    "5:40",
+    "6:17",
+    "8:41",
+    "9:39"
+   ]
+  },
+  "5485": {
+   "ph": [
+    "allāhumma ʾinnī ʾasʾalukal-ʿāfiyata fid-dunyā wal-ʾāḫirah",
+    "allāhumma ʾinnī ʾasʾalukal-ʿafwa wal-ʿāfiyata fī dīnī wadunyāya waʾahlī wamālī",
+    "allāhummastur ʿawratī",
+    "waʾāmin rawʿātī",
+    "allāhummaḥfaẓnī min bayni yadayy",
+    "wamin ḫalfī",
+    "waʿan yamīnī",
+    "waʿan šimālī",
+    "wamin fawqī",
+    "waʾaʿūḏu biʿaẓamatika ʾan ʾuġtāla min taḥtī"
+   ],
+   "vowels": {
+    "own": 41
+   }
+  },
+  "5487": {
+   "ph": [
+    "allāhumma ʾinnī ʾasʾaluka min al-ḫayri kullih",
+    "ʿājilihi waʾājilih",
+    "mā ʿalimtu minhu wamā lam ʾaʿlam",
+    "waʾaʿūḏu bika min aš-šarri kullih",
+    "ʿājilihi waʾājilih",
+    "mā ʿalimtu minhu wamā lam ʾaʿlam",
+    "allāhumma ʾinnī ʾasʾaluka min ḫayri mā saʾalaka ʿabduka wanabiyyuk",
+    "waʾaʿūḏu bika min šarri mā ʿāḏa bihi ʿabduka wanabiyyuk",
+    "allāhumma ʾinnī ʾasʾalukal-jannah",
+    "wamā qarraba ʾilayhā min qawlin ʾaw ʿamal",
+    "waʾaʿūḏu bika min an-nār",
+    "wamā qarraba ʾilayhā min qawlin ʾaw ʿamal",
+    "waʾasʾaluka ʾan tajʿala kulla qaḍāʾin qaḍaytahu lī ḫayrā"
+   ],
+   "vowels": {
+    "own": 75
+   }
+  },
+  "5488": {
+   "ph": [
+    "allāhumma ʾinnī ʾaʿūḏu bika min zawāli niʿmatik",
+    "wataḥawwuli ʿāfiyatik",
+    "wafujāʾati niqmatik",
+    "wajamīʿi saḫaṭik"
+   ],
+   "vowels": {
+    "own": 13
+   }
+  },
+  "5489": {
+   "ph": [
+    "allāhumma ʾinnī ʾaʿūḏu bika min ġalabatid-dayn",
+    "waġalabatil-ʿaduww",
+    "wašamātatil-ʾaʿdāʾ"
+   ],
+   "vowels": {
+    "own": 11
+   }
+  },
+  "5491": {
+   "ph": [
+    "allāhumma kamā ḥassant ḫalqī faḥassin ḫuluqī"
+   ],
+   "vowels": {
+    "own": 5,
+    "word": 1
+   }
+  },
+  "5502": {
+   "ph": [
+    "allāhumma rabbanā ʾātinā fid-dunyā ḥasanah",
+    "wafil-ʾāḫirati ḥasanah",
+    "waqinā ʿaḏāban-nār"
+   ],
+   "vowels": {
+    "own": 1,
+    "mushaf": 11
+   },
+   "quran": [
+    "2:200",
+    "2:201",
+    "7:156"
+   ]
+  },
+  "5507": {
+   "ph": [
+    "subḥānallāhil-ʿaẓīm",
+    "subḥānallāhi wabiḥamdih"
+   ],
+   "vowels": {
+    "own": 6
+   }
+  },
+  "5878": {
+   "ph": [
+    "allāhumma ʾinnī ʾaʿūḏu bika minal-ʿajzi wal-kasali wal-jubni wal-buḫli wal-harami waʿaḏābil-qabr",
+    "allāhumma ʾāti nafsī taqwāhā",
+    "wazakkihā ʾanta ḫayru man zakkāhā",
+    "ʾanta waliyyuhā wamawlāhā",
+    "allāhumma ʾinnī ʾaʿūḏu bika min ʿilmin lā yanfaʿ",
+    "wamin qalbin lā yaḫšaʿ",
+    "wamin nafsin lā tašbaʿ",
+    "wamin daʿwatin lā yustajābu lahā"
+   ],
+   "vowels": {
+    "own": 45
+   }
+  },
+  "5882": {
+   "ph": [
+    "al-ḥamdu lillāh allaḏī ʾaṭʿamanā wasaqānā",
+    "wakafānā waʾāwānā",
+    "fakam mimman lā kāfiya lahu walā muʾwiy"
+   ],
+   "vowels": {
+    "hisn": 7,
+    "own": 7
+   }
+  },
+  "5883": {
+   "ph": [
+    "allāhumma ʾinnī ʾaʿūḏu bika minal-jūʿ",
+    "faʾinnahu biʾsaḍ-ḍajīʿ",
+    "waʾaʿūḏu bika min al-ḫiyānah",
+    "faʾinnahā biʾsatil-biṭānah"
+   ],
+   "vowels": {
+    "own": 7,
+    "hisn": 6,
+    "hadeethenc": 3
+   }
+  },
+  "5884": {
+   "ph": [
+    "allāhummakfinī biḥalālika ʿan ḥarāmik",
+    "waʾaġninī bifaḍlika ʿamman siwāk"
+   ],
+   "vowels": {
+    "own": 9
+   }
+  },
+  "5914": {
+   "ph": [
+    "allāhumma ʾinnī ʾaʿūḏu bika minal-ʿajz",
+    "wal-kasal",
+    "wal-jubn",
+    "wal-haram",
+    "wal-buḫl",
+    "waʾaʿūḏu bika min ʿaḏābil-qabr",
+    "waʾaʿūḏ bika min fitnatil-maḥyā wal-mamāt",
+    "waḍalaʿid-dayn",
+    "waġalabatir-rijāl"
+   ],
+   "vowels": {
+    "own": 9,
+    "hisn": 14,
+    "word": 2
+   }
+  },
+  "5915": {
+   "ph": [
+    "allāhummahdinī wasaddidnī"
+   ],
+   "vowels": {
+    "own": 3
+   }
+  },
+  "5932": {
+   "ph": [
+    "ʾaʿūḏu bikalimātillāhit-tāmmāti min šarri mā ḫalaq"
+   ],
+   "vowels": {
+    "own": 4,
+    "mushaf": 4
+   },
+   "quran": [
+    "113:2"
+   ]
+  },
+  "5976": {
+   "ph": [
+    "allāhumma ʾinnā nasʾaluka min ḫayri hāḏihir-rīḥi waḫayri mā fīhā waḫayri mā ʾumirat bih",
+    "wanaʿūḏu bika min šarri hāḏihir-rīḥi wašarri mā fīhā wašarri mā ʾumirat bih"
+   ],
+   "vowels": {
+    "own": 27
+   }
+  },
+  "6015": {
+   "ph": [
+    "subbuwuḥun quddūsun rabbul-malāʾikati war-rūḥ"
+   ],
+   "vowels": {
+    "hisn": 1,
+    "own": 4
+   }
+  },
+  "6034": {
+   "none": "not vowelled",
+   "word": "إن"
+  },
+  "6047": {
+   "none": "not vowelled",
+   "word": "الأسْقَامِ"
+  },
+  "6072": {
+   "none": "not vowelled",
+   "word": "ومن"
+  },
+  "6102": {
+   "none": "not vowelled",
+   "word": "البُعدَ"
+  },
+  "6112": {
+   "ph": [
+    "lā ʾilāha ʾillallāhu waḥdahu lā šarīka lah",
+    "allāhu ʾakbaru kabīrā",
+    "wal-ḥamdu lillāhi kaṯīrā",
+    "subḥānallāhi rabbil-ʿālamīn",
+    "lā ḥawla walā quwwata ʾillā billāhil-ʿazīzil-ḥakīm",
+    "allāhummaġfir lī warḥamnī wahdinī warzuqnī"
+   ],
+   "vowels": {
+    "own": 32
+   }
+  },
+  "6163": {
+   "none": "not vowelled",
+   "word": "ومن"
+  },
+  "6177": {
+   "ph": [
+    "allāhumma ʾahillahu ʿalaynā bil-ʾamni wal-ʾīmān",
+    "was-salāmati wal-ʾislām",
+    "rabbī warabbukallāh",
+    "hilālu rušdin waḫayr"
+   ],
+   "vowels": {
+    "own": 5,
+    "hisn": 5,
+    "word": 3
+   }
+  },
+  "6203": {
+   "ph": [
+    "lā ʾilāha ʾillallāhu waḥdahu lā šarīka lah",
+    "lahul-mulku walahul-ḥamdu wahuwa ʿalā kulli šayʾin qadīr",
+    "lā ḥawla walā quwwata ʾillā billāh",
+    "lā ʾilāha ʾillallāh",
+    "walā naʿbudu ʾillā ʾiyyāh",
+    "lahun-niʿmatu walahul-faḍlu walahuṯ-ṯanāʾul-ḥasan",
+    "lā ʾilāha ʾillallāha muḫliṣīna lahud-dīna walaw karihal-kāfirūn"
+   ],
+   "vowels": {
+    "own": 32,
+    "mushaf": 16
+   },
+   "quran": [
+    "10:22",
+    "11:4",
+    "16:77",
+    "29:65",
+    "2:106",
+    "2:109",
+    "2:148",
+    "2:20",
+    "2:259",
+    "2:284",
+    "30:50",
+    "31:32",
+    "34:47",
+    "39:62",
+    "3:165",
+    "3:189",
+    "3:26",
+    "3:29",
+    "40:14",
+    "42:9",
+    "57:2",
+    "5:120",
+    "5:17",
+    "5:19",
+    "5:40",
+    "64:1",
+    "67:1",
+    "6:102",
+    "6:17",
+    "8:41",
+    "98:5",
+    "9:39"
+   ]
+  },
+  "6211": {
+   "ph": [
+    "subḥānallāh",
+    "wal-ḥamdu lillāh",
+    "walā ʾilāha ʾillallāh",
+    "wallāhu ʾakbar"
+   ],
+   "vowels": {
+    "own": 10
+   }
+  },
+  "6273": {
+   "ph": [
+    "lā ʾilāha ʾillallāh wallāh ʾakbar",
+    "lā ʾilāha ʾillallāh waḥdahu lā šarīka lah",
+    "lā ʾilāha ʾillallāh lahul-mulku walahul-ḥamd",
+    "lā ʾilāha ʾillallāh walā ḥawla walā quwwata ʾillā billāh"
+   ],
+   "vowels": {
+    "own": 11,
+    "hisn": 17,
+    "mushaf": 4
+   },
+   "quran": [
+    "64:1"
+   ]
+  },
+  "6331": {
+   "ph": [
+    "allāhumma muṣarrifal-qulūbi ṣarrif qulūbanā ʿalā ṭāʿatik"
+   ],
+   "vowels": {
+    "own": 7
+   }
+  },
+  "6335": {
+   "ph": [
+    "allāhumma rabbis-samāwāti warabbil-ʾarḍi warabbal-ʿaršil-ʿaẓīm",
+    "rabbanā warabba kulli šayʾ",
+    "fal-qal-ḥabbi wan-nawā",
+    "wamunzilat-tawrāti wal-ʾinjīli wal-furqān",
+    "ʾaʿūḏu bika min šarri kulli šayʾin ʾanta ʾāḫiḏun bināṣiyatih",
+    "allāhumma ʾantal-ʾawwalu falaysa qablaka šayʾ",
+    "waʾantal-ʾāḫiru falays baʿdaka šayʾ",
+    "waʾantaẓ-ẓāhiru falaysa fawqaka šayʾ",
+    "waʾantal-bāṭinu falaysa dūnaka šayʾ",
+    "iqḍi ʿannad-dīn",
+    "waʾaġninā minal-faqr"
+   ],
+   "vowels": {
+    "own": 6,
+    "mushaf": 4,
+    "hisn": 44,
+    "word": 1
+   },
+   "quran": [
+    "45:36"
+   ]
+  },
+  "8280": {
+   "none": "not vowelled",
+   "word": "ربنا"
+  },
+  "8281": {
+   "ph": [
+    "subḥāna ḏil-jabarūti wal-malakūti wal-kibriyāʾi wal-ʿaẓamah"
+   ],
+   "vowels": {
+    "hisn": 6
+   }
+  },
+  "8294": {
+   "ph": [
+    "ʾaʿūḏu billāh al-ʿaẓīm",
+    "wabiwajhihil-karīm",
+    "wasulṭānihil-qadīm",
+    "minaš-šayṭānir-rajīm"
+   ],
+   "vowels": {
+    "hisn": 8,
+    "own": 2
+   }
+  },
+  "8311": {
+   "none": "not vowelled",
+   "word": "مستقيمٍ"
+  },
+  "8956": {
+   "ph": [
+    "allāhumma ʾinnī ʾasʾaluka ḫayrahā waḫayra mā fīhā waḫayra mā ʾursilat bih",
+    "waʾaʿūḏu bika min šarrihā wašarri mā fīhā wašarri mā ʾursilat bih"
+   ],
+   "vowels": {
+    "own": 5,
+    "hisn": 17
+   }
+  },
+  "10410": {
+   "none": "not vowelled",
+   "word": "ولا"
+  },
+  "10903": {
+   "none": "not vowelled",
+   "word": "ربَّنا"
+  },
+  "10904": {
+   "ph": [
+    "allāhumma bāʿid baynī wabayna ḫaṭāyāy kamā bāʿadt baynal-mašriq wal-maġrib",
+    "allāhumma naqqiniya min ḫaṭāyāya kamā yunaqqaṯ-ṯawbul-ʾabyaḍu minad-danas",
+    "allāhummaġsilnī min ḫaṭāyāy biṯ-ṯalji wal-māʾ wal-barad"
+   ],
+   "vowels": {
+    "own": 14,
+    "hisn": 13
+   }
+  },
+  "10905": {
+   "none": "not vowelled",
+   "word": "من"
+  },
+  "10915": {
+   "ph": [
+    "subḥānallāh",
+    "wal-ḥamdu lillāh",
+    "walā ʾilāha ʾillallāh",
+    "wallāh ʾakbar",
+    "walā ḥawla walā quwwata ʾillā billāh al-ʿaliyyil-ʿaẓīm",
+    "allāhummarḥamnī warzuqnī waʿāfinī wahdinī"
+   ],
+   "vowels": {
+    "hisn": 12,
+    "own": 10,
+    "word": 1
+   }
+  },
+  "10930": {
+   "ph": [
+    "allāhummaġfir lī",
+    "warḥamnī",
+    "waʿāfinī",
+    "wahdinī",
+    "warzuqnī"
+   ],
+   "vowels": {
+    "own": 3,
+    "hisn": 1,
+    "word": 3
+   }
+  },
+  "10943": {
+   "none": "not vowelled",
+   "word": "المباركات"
+  },
+  "10947": {
+   "ph": [
+    "allāhumma ʾantas-salām",
+    "waminkas-salām",
+    "tabārakta ḏal-jalāli wal-ʾikrām",
+    "ʾastaġfirullāh",
+    "ʾastaġfirullāh"
+   ],
+   "vowels": {
+    "own": 13
+   }
+  },
+  "11300": {
+   "none": "not vowelled",
+   "word": "يساري"
+  },
+  "65092": {
+   "ph": [
+    "allāhummaftaḥ lī ʾabwāba raḥmatik",
+    "allāhumma ʾinnī ʾasʾaluka min faḍlik"
+   ],
+   "vowels": {
+    "own": 10
+   }
+  },
+  "65101": {
+   "ph": [
+    "samiʿallāhu liman ḥamidah",
+    "allāhumma rabbanā lakal-ḥamd",
+    "milʾas-samāwāti wamilʾal-ʾarḍi wamilʾa mā šiʾta min šayʾin baʿd"
+   ],
+   "vowels": {
+    "own": 18
+   }
+  },
+  "65102": {
+   "ph": [
+    "lā ʾilāha ʾillallāhu waḥdahu lā šarīka lah",
+    "lahul-mulku walahul-ḥamd",
+    "wahuwa ʿalā kulli šayʾin qadīr",
+    "allāhumma lā māniʿa limā ʾaʿṭayt",
+    "walā muʿṭiya limā manaʿt",
+    "walā yanfaʿu ḏal-jaddi minkal-jadd"
+   ],
+   "vowels": {
+    "own": 23,
+    "mushaf": 9
+   },
+   "quran": [
+    "11:4",
+    "16:77",
+    "2:106",
+    "2:109",
+    "2:148",
+    "2:20",
+    "2:259",
+    "2:284",
+    "30:50",
+    "34:47",
+    "39:62",
+    "3:165",
+    "3:189",
+    "3:26",
+    "3:29",
+    "42:9",
+    "57:2",
+    "5:120",
+    "5:17",
+    "5:19",
+    "5:40",
+    "64:1",
+    "67:1",
+    "6:102",
+    "6:17",
+    "8:41",
+    "9:39"
+   ]
+  },
+  "65461": {
+   "none": "not vowelled",
+   "word": "الرحيم"
+  },
+  "65511": {
+   "ph": [
+    "ḏahabaẓ-ẓamaʾ",
+    "wabtallatil-ʿurūq",
+    "waṯabatal-ʾajru ʾin šāʾ allāh"
+   ],
+   "vowels": {
+    "hisn": 7,
+    "own": 2
+   }
+  },
+  "65527": {
+   "ph": [
+    "allāhumma ṣayyiban nāfiʿā"
+   ],
+   "vowels": {
+    "own": 2,
+    "hisn": 1
+   }
+  },
+  "65528": {
+   "none": "not vowelled",
+   "word": "عقيمًا"
+  },
+  "65873": {
+   "ph": [
+    "allāhummasqinā ġayṯan muġīṯā",
+    "marīʾan marīʿā",
+    "nāfiʿan ġayra ḍārr",
+    "ʿājilan ġayra ʾājil"
+   ],
+   "vowels": {
+    "own": 12
+   }
+  },
+  "65876": {
+   "ph": [
+    "allāhumma rabbas-samāwātis-sabʿi wamā ʾaẓlaln",
+    "warabbal-ʾaraḍīna wamā ʾaqlaln",
+    "warabbaš-šayāṭīna wamā ʾaḍlaln",
+    "warabbar-riyāḥi wamā ḏarayn",
+    "faʾinnā nasʾaluka ḫayra hāḏihil-qaryati waḫayra ʾahlihā",
+    "wanaʿūḏu bika min šarrihā",
+    "wašarri ʾahlihā",
+    "wašarri mā fīhā"
+   ],
+   "vowels": {
+    "own": 34
+   }
+  },
+  "65906": {
+   "ph": [
+    "raḍītu billāhi rabbā",
+    "wabilʾislāmi dīnā",
+    "wabimuḥammadin rasūlā"
+   ],
+   "vowels": {
+    "own": 7
+   }
+  },
+  "65910": {
+   "ph": [
+    "allāhummaġfir lī warḥamnī wahdinī waʿāfinī warzuqnī",
+    "allāhummaġfir lī warḥamnī waʿāfinī warzuqnī"
+   ],
+   "vowels": {
+    "own": 13
+   }
+  },
+  "65923": {
+   "ph": [
+    "subḥānakallāhumma wabiḥamdik",
+    "ʾastaġfiruka waʾatūbu ʾilayk"
+   ],
+   "vowels": {
+    "own": 5,
+    "hisn": 1
+   }
+  },
+  "66011": {
+   "ph": [
+    "allāhumma bārik lanā fīh",
+    "warzuqnā ḫayran minh",
+    "allāhumma bārik lanā fīh",
+    "wazidnā minh"
+   ],
+   "vowels": {
+    "own": 13
+   }
+  },
+  "66012": {
+   "ph": [
+    "allāhumma ʾinnī ʾaʿūḏu bika minal-jūʿ",
+    "faʾinnahu biʾsaḍ-ḍajīʿ",
+    "waʾaʿūḏu bika minal-ḫiyānah",
+    "faʾinnahā biʾsatil-biṭānah"
+   ],
+   "vowels": {
+    "own": 16
+   }
+  },
+  "66069": {
+   "ph": [
+    "allāhumma ʾaḥyinī mā kānatil-ḥayātu ḫayran lī",
+    "watawaffanī ʾiḏā kānatil-wafātu ḫayran lī"
+   ],
+   "vowels": {
+    "own": 13
+   }
+  },
+  "66257": {
+   "ph": [
+    "subḥānakallāhumma wabiḥamdik",
+    "ʾašhadu ʾan lā ʾilāha ʾillā ʾant",
+    "ʾastaġfiruka waʾatūbu ʾilayk"
+   ],
+   "vowels": {
+    "own": 7,
+    "mushaf": 5
+   },
+   "quran": [
+    "21:87"
+   ]
+  },
+  "morning:3008": {
+   "ph": [
+    "ʾaṣbaḥnā waʾaṣbaḥal-mulku lillāh",
+    "wal-ḥamdu lillāh",
+    "lā ʾilāha ʾillallāh waḥdahu lā šarīk lah",
+    "lahul-mulku walahul-ḥamdu wahuwa ʿalā kulli šayʾin qadīr",
+    "rabbi ʾasʾaluka ḫayra mā fī hāḏal-yawmi waḫayr mā baʿdah",
+    "waʾaʿūḏu bika min šarri mā fī hāḏal-yawmi wašarri mā baʿdah",
+    "rabbi ʾaʿūḏu bika min al-kasal",
+    "wasūʾil-kibar",
+    "rabbi ʾaʿūḏu bika min ʿaḏābin fin-nār",
+    "waʿaḏābin fil-qabr"
+   ],
+   "vowels": {
+    "hisn": 29,
+    "own": 13,
+    "word": 2,
+    "mushaf": 17
+   },
+   "quran": [
+    "11:4",
+    "16:77",
+    "23:97",
+    "2:106",
+    "2:109",
+    "2:148",
+    "2:20",
+    "2:259",
+    "2:284",
+    "30:50",
+    "34:47",
+    "39:62",
+    "3:165",
+    "3:189",
+    "3:26",
+    "3:29",
+    "42:9",
+    "57:2",
+    "5:120",
+    "5:17",
+    "5:19",
+    "5:40",
+    "64:1",
+    "67:1",
+    "6:102",
+    "6:17",
+    "8:41",
+    "9:39"
+   ]
+  },
+  "evening:3008": {
+   "none": "not vowelled",
+   "word": "وأمسى"
+  },
+  "morning:5490": {
+   "ph": [
+    "allāhumma bika ʾaṣbaḥnā",
+    "wabika ʾamsaynā",
+    "wabika naḥyā",
+    "wabika namūt",
+    "waʾilaykan-nušūr"
+   ],
+   "vowels": {
+    "own": 11
+   }
+  },
+  "evening:5490": {
+   "ph": [
+    "allāhumma bika ʾamsaynā",
+    "wabika ʾaṣbaḥnā",
+    "wabika naḥyā",
+    "wabika namūt",
+    "waʾilaykan-nušūr"
+   ],
+   "vowels": {
+    "own": 11
+   }
+  },
+  "morning:5503": {
+   "ph": [
+    "allāhumma ʾanta rabbī lā ʾilāha ʾillā ʾant",
+    "ḫalaqtanī waʾanā ʿabduk",
+    "waʾanā ʿalā ʿahdika wawaʿdika mastaṭaʿt",
+    "ʾaʿūḏu bika min šarri mā ṣanaʿt",
+    "ʾabūʾu laka biniʿmatika ʿalayy",
+    "waʾabūʾu laka biḏanbī faġfir lī",
+    "faʾinnahu lā yaġfiruḏ-ḏunūba ʾillā ʾant"
+   ],
+   "vowels": {
+    "own": 33,
+    "mushaf": 4
+   },
+   "quran": [
+    "13:30"
+   ]
+  },
+  "evening:5503": {
+   "ph": [
+    "allāhumma ʾanta rabbī lā ʾilāha ʾillā ʾant",
+    "ḫalaqtanī waʾanā ʿabduk",
+    "waʾanā ʿalā ʿahdika wawaʿdika mastaṭaʿt",
+    "ʾaʿūḏu bika min šarri mā ṣanaʿt",
+    "ʾabūʾu laka biniʿmatika ʿalayy",
+    "waʾabūʾu laka biḏanbī faġfir lī",
+    "faʾinnahu lā yaġfiruḏ-ḏunūba ʾillā ʾant"
+   ],
+   "vowels": {
+    "own": 33,
+    "mushaf": 4
+   },
+   "quran": [
+    "13:30"
+   ]
+  },
+  "morning:5508": {
+   "ph": [
+    "subḥānallāhi wabiḥamdih",
+    "ʿadada ḫalqihi wariḍā nafsihi wazinata ʿaršihi wamidāda kalimātih"
+   ],
+   "vowels": {
+    "own": 11
+   }
+  },
+  "morning:6093": {
+   "ph": [
+    "bismillāhillaḏī lā yaḍurru maʿasmihi šayʾ",
+    "fil-ʾarḍ",
+    "walā fis-samāʾ",
+    "wahuwas-samīʿul-ʿalīm"
+   ],
+   "vowels": {
+    "own": 10,
+    "mushaf": 6
+   },
+   "quran": [
+    "10:61",
+    "14:38",
+    "29:22",
+    "3:5",
+    "57:22"
+   ]
+  },
+  "evening:6093": {
+   "ph": [
+    "bismillāhillaḏī lā yaḍurru maʿasmihi šayʾ",
+    "fil-ʾarḍ",
+    "walā fis-samāʾ",
+    "wahuwas-samīʿul-ʿalīm"
+   ],
+   "vowels": {
+    "own": 10,
+    "mushaf": 6
+   },
+   "quran": [
+    "10:61",
+    "14:38",
+    "29:22",
+    "3:5",
+    "57:22"
+   ]
+  },
+  "evening:66086": {
+   "ph": [
+    "ʾaʿūḏu bikalimātillāhit-tāmmāti min šarri mā ḫalaq"
+   ],
+   "vowels": {
+    "own": 4,
+    "mushaf": 4
+   },
+   "quran": [
+    "113:2"
+   ]
+  },
+  "mq:travel-0": {
+   "ph": [
+    "bismillāh"
+   ],
+   "vowels": {
+    "hisn": 1,
+    "own": 1
+   }
+  },
+  "mq:travel-1": {
+   "ph": [
+    "al-ḥamdu lillāh allaḏī saḫḫara lanā hāḏā wamā kunnā lahu muqrinīn",
+    "waʾinnā ʾilā rabbinā lamunqalibūn"
+   ],
+   "vowels": {
+    "hisn": 1,
+    "own": 1,
+    "mushaf": 12
+   },
+   "quran": [
+    "43:13",
+    "43:14"
+   ]
+  },
+  "mq:travel-2": {
+   "ph": [
+    "al-ḥamda lillāh"
+   ],
+   "vowels": {
+    "hisn": 1,
+    "own": 1
+   }
+  },
+  "mq:travel-3": {
+   "ph": [
+    "allāh ʾakbar"
+   ],
+   "vowels": {
+    "own": 1,
+    "hisn": 1
+   }
+  },
+  "mq:travel-4": {
+   "none": "not vowelled",
+   "word": "سبحانك"
+  },
+  "mq:travel-5": {
+   "none": "not vowelled",
+   "word": "والخليفة"
+  },
+  "mq:travel-7": {
+   "ph": [
+    "ʾaʿūḏu bikalimātillāhit-tāmmāti min šarri mā ḫalaq"
+   ],
+   "vowels": {
+    "own": 4,
+    "mushaf": 4
+   },
+   "quran": [
+    "113:2"
+   ]
+  },
+  "mq:travel-8": {
+   "ph": [
+    "ʾastawdiʿullāh dīnak",
+    "waʾamānatak",
+    "waḫawātīma ʿamalik"
+   ],
+   "vowels": {
+    "own": 6
+   }
+  },
+  "mq:travel-9": {
+   "none": "not vowelled",
+   "word": "البُعدَ"
+  },
+  "mq:travel-10": {
+   "ph": [
+    "ʾāyibūna tāʾibūna ʿābidūna lirabbinā ḥāmidūn"
+   ],
+   "vowels": {
+    "hisn": 5
+   }
+  },
+  "mq:travel-11": {
+   "none": "not vowelled",
+   "word": "ساجدون"
+  },
+  "mq:sleep-0": {
+   "ph": [
+    "bismikallāhumma ʾamūtu waʾaḥyā"
+   ],
+   "vowels": {
+    "own": 4
+   }
+  },
+  "mq:sleep-1": {
+   "none": "not vowelled",
+   "word": "إن"
+  },
+  "mq:sleep-2": {
+   "ph": [
+    "allāhumma ʾaslamtu wajhī ʾilayk",
+    "wafawwaḍtu ʾamrī ʾilayk",
+    "waʾaljaʾtu ẓahrī ʾilayk",
+    "raġbatan warahbatan ʾilayk",
+    "lā maljaʾa walā manjā minka ʾillā ʾilayk",
+    "allāhumma ʾāmantu bikitābikallaḏī ʾanzalt",
+    "wabinabiyyikallaḏī ʾarsalt"
+   ],
+   "vowels": {
+    "own": 28
+   }
+  },
+  "mq:sleep-3": {
+   "ph": [
+    "allāhumma qinī ʿaḏābaka yawma tajmaʿu ʾaw tabʿaṯu ʿibādak"
+   ],
+   "vowels": {
+    "own": 8
+   }
+  },
+  "mq:sleep-4": {
+   "ph": [
+    "allāhumma fāṭiras-samāwāti wal-ʾarḍi ʿālimal-ġaybi waš-šahādah",
+    "rabba kulli šayʾin wamalīkah",
+    "ʾašhadu ʾan lā ʾilāha ʾillā ʾant",
+    "ʾaʿūḏu bika min šarri nafsī wašarriš-šayṭāni wašarakihi waʾan ʾaqtarifa ʿalā nafsī sūʾan ʾaw ʾajurrahu ʾilā muslim"
+   ],
+   "vowels": {
+    "mushaf": 12,
+    "hisn": 20,
+    "own": 1,
+    "word": 1
+   },
+   "quran": [
+    "21:87",
+    "39:46"
+   ]
+  },
+  "mq:sleep-5": {
+   "ph": [
+    "allāhumma ḫalaqta nafsī waʾanta tawaffāhā",
+    "laka mamātuhā wamaḥyāhā",
+    "ʾin ʾaḥyaytahā faḥfaẓhā",
+    "waʾin ʾamattahā faġfir lahā",
+    "allāhumma ʾinnī ʾasʾalukal-ʿāfiyah"
+   ],
+   "vowels": {
+    "own": 19
+   }
+  },
+  "mq:sleep-6": {
+   "ph": [
+    "al-ḥamdu lillāh allaḏī ʾaṭʿamanā wasaqānā",
+    "wakafānā waʾāwānā",
+    "fakam mimman lā kāfiya lahu walā muʾwiy"
+   ],
+   "vowels": {
+    "hisn": 7,
+    "own": 7
+   }
+  },
+  "mq:waking-0": {
+   "ph": [
+    "al-ḥamdu lillāhillaḏī ʾaḥyānā baʿdamā ʾamātanā",
+    "waʾilayhin-nušūr"
+   ],
+   "vowels": {
+    "own": 8
+   }
+  },
+  "mq:waking-1": {
+   "ph": [
+    "lā ʾilāha ʾillallāh waḥdahu lā šarīk lah",
+    "lahul-mulku walahul-ḥamd",
+    "wahuwa ʿalā kulli šayʾin qadīr",
+    "al-ḥamd lillāh",
+    "wasubḥān allāh",
+    "walā ʾilāha ʾillallāh",
+    "wallāh ʾakbar",
+    "walā ḥawla walā quwwata ʾillā billāh"
+   ],
+   "vowels": {
+    "own": 8,
+    "hisn": 12,
+    "word": 4,
+    "mushaf": 9
+   },
+   "quran": [
+    "11:4",
+    "16:77",
+    "2:106",
+    "2:109",
+    "2:148",
+    "2:20",
+    "2:259",
+    "2:284",
+    "30:50",
+    "34:47",
+    "39:62",
+    "3:165",
+    "3:189",
+    "3:26",
+    "3:29",
+    "42:9",
+    "57:2",
+    "5:120",
+    "5:17",
+    "5:19",
+    "5:40",
+    "64:1",
+    "67:1",
+    "6:102",
+    "6:17",
+    "8:41",
+    "9:39"
+   ]
+  },
+  "mq:waking-2": {
+   "ph": [
+    "allāhummaġfir lī"
+   ],
+   "vowels": {
+    "own": 1,
+    "hisn": 2
+   }
+  },
+  "mq:home-1": {
+   "ph": [
+    "bismillāh tawakkaltu ʿalallāh",
+    "walā ḥawla walā quwwah ʾillā billāh"
+   ],
+   "vowels": {
+    "hisn": 5,
+    "own": 6
+   }
+  },
+  "mq:mosque-0": {
+   "ph": [
+    "allāhummaftaḥ lī ʾabwāba raḥmatik"
+   ],
+   "vowels": {
+    "own": 5
+   }
+  },
+  "mq:mosque-1": {
+   "ph": [
+    "ʾaʿūḏu billāh al-ʿaẓīm",
+    "wabiwajhihil-karīm",
+    "wasulṭānihil-qadīm",
+    "minaš-šayṭānir-rajīm"
+   ],
+   "vowels": {
+    "hisn": 8,
+    "own": 2
+   }
+  },
+  "mq:mosque-2": {
+   "ph": [
+    "allāhumma ʾinnī ʾasʾaluka min faḍlik"
+   ],
+   "vowels": {
+    "own": 5
+   }
+  },
+  "mq:toilet-0": {
+   "ph": [
+    "allāhumma ʾinnī ʾaʿūḏu bika minal-ḫubuṯi wal-ḫabāʾiṯ"
+   ],
+   "vowels": {
+    "own": 7
+   }
+  },
+  "mq:toilet-1": {
+   "ph": [
+    "ʾaʿūḏu billāhi minal-ḫubuṯi wal-ḫabāʾiṯ"
+   ],
+   "vowels": {
+    "hisn": 2,
+    "own": 3
+   }
+  },
+  "mq:toilet-2": {
+   "ph": [
+    "ġufrānak"
+   ],
+   "vowels": {
+    "own": 1
+   }
+  },
+  "mq:food-1": {
+   "ph": [
+    "bismillāhi ʾawwalahu waʾāḫirah"
+   ],
+   "vowels": {
+    "own": 4
+   }
+  },
+  "mq:food-2": {
+   "ph": [
+    "al-ḥamdu lillāhillaḏī ʾaṭʿamanī hāḏā warazaqanīhi min ġayri ḥawlin minnī walā quwwah"
+   ],
+   "vowels": {
+    "own": 12
+   }
+  },
+  "mq:food-3": {
+   "ph": [
+    "al-ḥamdu lillāhi ḥamdan kaṯīran ṭayyiban mubārakan fīh",
+    "ġayra makfiyy",
+    "walā muwaddaʿ",
+    "walā mustaġnan ʿanhu rabbanā"
+   ],
+   "vowels": {
+    "own": 15
+   }
+  },
+  "mq:food-4": {
+   "ph": [
+    "al-ḥamdu lillāhillaḏī ʾaṭʿama wasaqā wasawwaġahu wajaʿala lahu maḫrajā"
+   ],
+   "vowels": {
+    "own": 9
+   }
+  },
+  "mq:food-5": {
+   "ph": [
+    "allāhumma bārik lanā fīh",
+    "warzuqnā ḫayran minh"
+   ],
+   "vowels": {
+    "own": 7
+   }
+  },
+  "mq:food-6": {
+   "ph": [
+    "allāhumma bārik lanā fīh",
+    "wazidnā minh"
+   ],
+   "vowels": {
+    "own": 6
+   }
+  },
+  "mq:food-7": {
+   "ph": [
+    "allāhumma bārik lahum fī mā razaqtahum",
+    "waġfir lahum warḥamhum"
+   ],
+   "vowels": {
+    "own": 9
+   }
+  },
+  "mq:adhan-0": {
+   "ph": [
+    "ʾašhadu ʾan lā ʾilāha ʾillallāhu waḥdahu lā šarīka lah",
+    "waʾanna muḥammadan ʿabduhu warasūluh",
+    "raḍītu billāhi rabban wabimuḥammadin rasūlā",
+    "wabilʾislāmi dīnā"
+   ],
+   "vowels": {
+    "own": 17,
+    "mushaf": 4
+   },
+   "quran": [
+    "21:87"
+   ]
+  },
+  "mq:adhan-1": {
+   "ph": [
+    "allāhumma rabba hāḏihid-daʿwatit-tāmmah",
+    "waṣ-ṣalātil-qāʾimah",
+    "ʾāti muḥammadan al-wasīlata wal-faḍīlah",
+    "wabʿaṯhu maqāman maḥmūdan allaḏī waʿadtah"
+   ],
+   "vowels": {
+    "own": 16
+   }
+  },
+  "mq:iftar-0": {
+   "ph": [
+    "ḏahabaẓ-ẓamaʾ",
+    "wabtallatil-ʿurūq",
+    "waṯabatal-ʾajru ʾin šāʾ allāh"
+   ],
+   "vowels": {
+    "hisn": 7,
+    "own": 2
+   }
+  },
+  "mq:fasting-0": {
+   "ph": [
+    "ʾinnī ṣāʾim"
+   ],
+   "vowels": {
+    "hisn": 2
+   }
+  },
+  "mq:fasting-1": {
+   "ph": [
+    "ʾinnimruʾun ṣāʾim"
+   ],
+   "vowels": {
+    "own": 3
+   }
+  },
+  "mq:fasting-2": {
+   "ph": [
+    "ḏahabaẓ-ẓamaʾ",
+    "wabtallatil-ʿurūq",
+    "waṯabatal-ʾajru ʾin šāʾ allāh"
+   ],
+   "vowels": {
+    "hisn": 7,
+    "own": 2
+   }
+  },
+  "mq:fasting-3": {
+   "ph": [
+    "ʾafṭara ʿindakumuṣ-ṣāʾimūn",
+    "waʾakala ṭaʿāmakumul-ʾabrār",
+    "waṣallat ʿalaykumul-malāʾikah"
+   ],
+   "vowels": {
+    "hisn": 3,
+    "own": 6
+   }
+  },
+  "mq:clothes-0": {
+   "ph": [
+    "allāhumma lakal-ḥamd",
+    "ʾanta kasawtanīh",
+    "ʾasʾaluka min ḫayrihi waḫayri mā ṣuniʿa lah",
+    "waʾaʿūḏu bika min šarrihi wašarri mā ṣuniʿa lah"
+   ],
+   "vowels": {
+    "own": 20
+   }
+  },
+  "mq:rain-0": {
+   "ph": [
+    "allāhumma ṣayyiban nāfiʿā"
+   ],
+   "vowels": {
+    "own": 2,
+    "hisn": 1
+   }
+  },
+  "mq:rain-1": {
+   "ph": [
+    "muṭirnā bifaḍlillāhi waraḥmatih"
+   ],
+   "vowels": {
+    "own": 4
+   }
+  },
+  "mq:wind-0": {
+   "ph": [
+    "allāhumma ʾinnī ʾasʾaluka ḫayrahā waḫayra mā fīhā waḫayra mā ʾursilat bih",
+    "waʾaʿūḏu bika min šarrihā wašarri mā fīhā wašarri mā ʾursilat bih"
+   ],
+   "vowels": {
+    "own": 5,
+    "hisn": 17
+   }
+  },
+  "mq:wind-1": {
+   "ph": [
+    "allāhumma ʾinnā nasʾaluka min ḫayri hāḏihir-rīḥi waḫayri mā fīhā waḫayri mā ʾumirat bih",
+    "wanaʿūḏu bika min šarri hāḏihir-rīḥi wašarri mā fīhā wašarri mā ʾumirat bih"
+   ],
+   "vowels": {
+    "own": 27
+   }
+  },
+  "mq:wind-2": {
+   "none": "not vowelled",
+   "word": "عقيمًا"
+  },
+  "mq:crescent-0": {
+   "ph": [
+    "allāhumma ʾahillahu ʿalaynā bil-ʾamni wal-ʾīmān",
+    "was-salāmati wal-ʾislām",
+    "rabbī warabbukallāh"
+   ],
+   "vowels": {
+    "own": 3,
+    "hisn": 5,
+    "word": 2
+   }
+  },
+  "mq:sneeze-0": {
+   "ph": [
+    "al-ḥamda lillāh"
+   ],
+   "vowels": {
+    "hisn": 1,
+    "own": 1
+   }
+  },
+  "mq:sneeze-1": {
+   "ph": [
+    "yahdīkumullāh",
+    "wayuṣliḥu bālakum"
+   ],
+   "vowels": {
+    "hisn": 3,
+    "own": 1
+   }
+  },
+  "mq:sneeze-2": {
+   "ph": [
+    "yarḥamukallāh"
+   ],
+   "vowels": {
+    "hisn": 1,
+    "own": 1
+   }
+  },
+  "mq:anger-0": {
+   "ph": [
+    "ʾaʿūḏu billāhi minaš-šayṭān"
+   ],
+   "vowels": {
+    "own": 4
+   }
+  },
+  "mq:distress-0": {
+   "ph": [
+    "lā ʾilāha ʾillallāhul-ʿaẓīmul-ḥalīm",
+    "lā ʾilāha ʾillallāhu rabbul-ʿaršil-ʿaẓīm",
+    "lā ʾilāha ʾillallāhu rabbis-samāwāti warabbil-ʾarḍi warabbul-ʿaršil-karīm"
+   ],
+   "vowels": {
+    "own": 20,
+    "mushaf": 4
+   },
+   "quran": [
+    "45:36"
+   ]
+  },
+  "mq:distress-1": {
+   "ph": [
+    "lā ʾilāha ʾillā ʾanta subḥānak",
+    "ʾinnī kuntu minaẓ-ẓālimīn"
+   ],
+   "vowels": {
+    "own": 1,
+    "mushaf": 8
+   },
+   "quran": [
+    "21:87"
+   ]
+  },
+  "mq:fear-0": {
+   "ph": [
+    "allāhumma ʾinnā najʿaluka fī nuḥūrihim",
+    "wanaʿūḏu bika min šurūrihim"
+   ],
+   "vowels": {
+    "own": 7,
+    "hisn": 2
+   }
+  },
+  "mq:debt-0": {
+   "ph": [
+    "allāhummakfinī biḥalālika ʿan ḥarāmik",
+    "waʾaġninī bifaḍlika ʿamman siwāk"
+   ],
+   "vowels": {
+    "own": 9
+   }
+  },
+  "mq:istikhara-0": {
+   "ph": [
+    "allāhumma ʾinnī ʾastaḫīruka biʿilmika waʾastaqdiruka biqudratik",
+    "waʾasʾaluka min faḍlikal-ʿaẓīm",
+    "faʾinnaka taqdiru walā ʾaqdir",
+    "wataʿlamu walā ʾaʿlam",
+    "waʾanta ʿallāmul-ġuyūb",
+    "allāhumma ʾin kunta taʿlamu ʾanna hāḏal-ʾamra ḫayrun lī fī dīnī",
+    "wamaʿāšī",
+    "waʿāqibati ʾamrī",
+    "ʾaw qāl",
+    "ʿājili ʾamrī waʾājilih",
+    "faqdurhu lī wayassirhu lī ṯumma bārik lī fīh",
+    "waʾin kunta taʿlamu ʾanna hāḏal-ʾamra šarrun lī fī dīnī wamaʿāšī waʿāqibati ʾamrī",
+    "ʾaw qāl",
+    "fī ʿājili ʾamrī waʾājilih",
+    "faṣrifhu ʿannī waṣrifnī ʿanh",
+    "waqdur lil-ḫayra ḥayṯu kān",
+    "ṯumma ʾarḍinī",
+    "wayusammī ḥājatah"
+   ],
+   "vowels": {
+    "own": 79
+   }
+  },
+  "mq:calamity-0": {
+   "ph": [
+    "ʾinnā lillāhi waʾinnā ʾilayhi rājiʿūn",
+    "allāhummaʾjurnī fī muṣībatī",
+    "waʾaḫlif lī ḫayran minhā"
+   ],
+   "vowels": {
+    "mushaf": 5,
+    "own": 8
+   },
+   "quran": [
+    "2:156"
+   ]
+  },
+  "mq:condolence-0": {
+   "ph": [
+    "ʾinna lillāh mā ʾaḫaḏ walahu mā ʾaʿṭā",
+    "wakullu šayʾin ʿindahu biʾajalin musammā"
+   ],
+   "vowels": {
+    "hisn": 8,
+    "own": 4
+   }
+  },
+  "mq:sick-0": {
+   "ph": [
+    "ʾasʾalullāhal-ʿaẓīma rabbal-ʿaršil-ʿaẓīmi ʾan yašfiyak"
+   ],
+   "vowels": {
+    "own": 8
+   }
+  },
+  "mq:sick-1": {
+   "ph": [
+    "ʾaḏhibil-bās",
+    "rabban-nās",
+    "wašfi ʾantaš-šāfī",
+    "lā šifāʾa ʾillā šifāʾuk",
+    "šifāʾan lā yuġādiru saqamā"
+   ],
+   "vowels": {
+    "own": 15
+   }
+  },
+  "mq:pain-0": {
+   "ph": [
+    "bismillāh"
+   ],
+   "vowels": {
+    "own": 2
+   }
+  },
+  "mq:pain-1": {
+   "ph": [
+    "ʾaʿūḏu billāhi waqudratihi min šarri mā ʾajidu waʾuḥāḏir"
+   ],
+   "vowels": {
+    "own": 8
+   }
+  },
+  "mq:majlis-0": {
+   "ph": [
+    "subḥānakallāhumma wabiḥamdik",
+    "ʾašhadu ʾan lā ʾilāha ʾillā ʾant",
+    "ʾastaġfiruka waʾatūbu ʾilayk"
+   ],
+   "vowels": {
+    "own": 7,
+    "mushaf": 5
+   },
+   "quran": [
+    "21:87"
+   ]
+  },
+  "mq:graves-0": {
+   "none": "not vowelled",
+   "word": "على"
+  },
+  "mq:marriage-0": {
+   "ph": [
+    "bārakallāhu lak",
+    "wabāraka ʿalayk",
+    "wajamaʿa baynakumā fī ḫayr"
+   ],
+   "vowels": {
+    "own": 9
+   }
+  },
+  "tasbih:w0": {
+   "ph": [
+    "subḥānallāh"
+   ],
+   "vowels": {
+    "own": 2
+   }
+  },
+  "tasbih:w1": {
+   "ph": [
+    "al-ḥamdu lillāh"
+   ],
+   "vowels": {
+    "own": 2
+   }
+  },
+  "tasbih:w2": {
+   "ph": [
+    "allāhu ʾakbar"
+   ],
+   "vowels": {
+    "own": 2
+   }
+  },
+  "tasbih:w3": {
+   "ph": [
+    "lā ʾilāha ʾillallāh"
+   ],
+   "vowels": {
+    "own": 4
+   }
+  },
+  "tasbih:w4": {
+   "ph": [
+    "ʾastaġfirullāh"
+   ],
+   "vowels": {
+    "own": 2
+   }
+  },
+  "tasbih:s0": {
+   "ph": [
+    "sabbaḥallāh"
+   ],
+   "vowels": {
+    "own": 2
+   }
+  },
+  "tasbih:s1": {
+   "ph": [
+    "ḥamidallāh"
+   ],
+   "vowels": {
+    "own": 2
+   }
+  },
+  "tasbih:s2": {
+   "ph": [
+    "kabbarallāh"
+   ],
+   "vowels": {
+    "own": 2
+   }
+  },
+  "tasbih:s3": {
+   "ph": [
+    "tamāmal-miʾah"
+   ],
+   "vowels": {
+    "own": 2
+   }
+  },
+  "tasbih:a0": {
+   "ph": [
+    "tasbīḥah"
+   ],
+   "vowels": {
+    "own": 1
+   }
+  },
+  "tasbih:a1": {
+   "ph": [
+    "taḥmīdah"
+   ],
+   "vowels": {
+    "own": 1
+   }
+  },
+  "tasbih:a2": {
+   "ph": [
+    "takbīrah"
+   ],
+   "vowels": {
+    "own": 1
+   }
+  },
+  "q:basmala": {
+   "ph": [
+    "bismillāhir-raḥmānir-raḥīm"
+   ],
+   "vowels": {
+    "mushaf": 4
+   }
+  },
+  "q:112:1": {
+   "ph": [
+    "qul huwallāhu ʾaḥad"
+   ],
+   "vowels": {
+    "mushaf": 4
+   }
+  },
+  "q:112:2": {
+   "ph": [
+    "allāhuṣ-ṣamad"
+   ],
+   "vowels": {
+    "mushaf": 2
+   }
+  },
+  "q:112:3": {
+   "ph": [
+    "lam yalid walam yūlad"
+   ],
+   "vowels": {
+    "mushaf": 4
+   }
+  },
+  "q:112:4": {
+   "ph": [
+    "walam yakun lahu kufuwan ʾaḥad"
+   ],
+   "vowels": {
+    "mushaf": 5
+   }
+  },
+  "q:113:1": {
+   "ph": [
+    "qul ʾaʿūḏu birabbil-falaq"
+   ],
+   "vowels": {
+    "mushaf": 4
+   }
+  },
+  "q:113:2": {
+   "ph": [
+    "min šarri mā ḫalaq"
+   ],
+   "vowels": {
+    "mushaf": 4
+   }
+  },
+  "q:113:3": {
+   "ph": [
+    "wamin šarri ġāsiqin ʾiḏā waqab"
+   ],
+   "vowels": {
+    "mushaf": 5
+   }
+  },
+  "q:113:4": {
+   "ph": [
+    "wamin šarrin-naffāṯāti fil-ʿuqad"
+   ],
+   "vowels": {
+    "mushaf": 5
+   }
+  },
+  "q:113:5": {
+   "ph": [
+    "wamin šarri ḥāsidin ʾiḏā ḥasad"
+   ],
+   "vowels": {
+    "mushaf": 5
+   }
+  },
+  "q:114:1": {
+   "ph": [
+    "qul ʾaʿūḏu birabbin-nās"
+   ],
+   "vowels": {
+    "mushaf": 4
+   }
+  },
+  "q:114:2": {
+   "ph": [
+    "malikin-nās"
+   ],
+   "vowels": {
+    "mushaf": 2
+   }
+  },
+  "q:114:3": {
+   "ph": [
+    "ʾilāhin-nās"
+   ],
+   "vowels": {
+    "mushaf": 2
+   }
+  },
+  "q:114:4": {
+   "ph": [
+    "min šarril-waswāsil-ḫannās"
+   ],
+   "vowels": {
+    "mushaf": 4
+   }
+  },
+  "q:114:5": {
+   "ph": [
+    "allaḏī yuwaswisu fī ṣudūrin-nās"
+   ],
+   "vowels": {
+    "mushaf": 5
+   }
+  },
+  "q:114:6": {
+   "ph": [
+    "minal-jinnati wan-nās"
+   ],
+   "vowels": {
+    "mushaf": 3
+   }
+  },
+  "q:2:285": {
+   "ph": [
+    "ʾāmanar-rasūlu bimā ʾunzila ʾilayhi min rabbihi wal-muʾminūna kullun ʾāmana billāhi wamalāʾikatihi wakutubihi warusulihi lā nufarriqu bayna ʾaḥadin min rusulihi waqālū samiʿnā waʾaṭaʿnā ġufrānaka rabbanā waʾilaykal-maṣīr"
+   ],
+   "vowels": {
+    "mushaf": 27
+   }
+  },
+  "q:2:286": {
+   "ph": [
+    "lā yukallifullāhu nafsan ʾillā wusʿahā lahā mā kasabat waʿalayhā maktasabat rabbanā lā tuʾāḫiḏnā ʾin nasīnā ʾaw ʾaḫṭaʾnā rabbanā walā taḥmil ʿalaynā ʾiṣran kamā ḥamaltahu ʿalallaḏīna min qablinā rabbanā walā tuḥammilnā mā lā ṭāqata lanā bihi waʿfu ʿannā waġfir lanā warḥamnā ʾanta mawlānā fanṣurnā ʿalal-qawmil-kāfirīn"
+   ],
+   "vowels": {
+    "mushaf": 49
+   }
+  }
+ }
+}

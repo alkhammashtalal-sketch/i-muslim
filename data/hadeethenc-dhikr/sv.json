@@ -1,0 +1,91 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
+ "lang": "sv",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/sv/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.24.0",
+   "meaning": "”Allah! Till dig har jag underkastat mig, på dig tror jag, på dig litar jag, till dig vänder jag mig, och med din hjälp argumenterar jag. Allah! Jag söker skydd i din makt, det finns ingen gud [värd dyrkan] utom du, från att du låter mig gå vilse. Du är den Levande som aldrig dör, medan både jinner och människor dör.”"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.24.0",
+   "meaning": "Allahumma inni a'udhu bika min 'adhabil-qabr, wa min 'adhabin-nar, wa min fitnatil-mayha wal-mamat, wa min fitnatil-Masihid-Dajjal"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.24.0",
+   "meaning": "'Allah! Jag söker skydd hos din belåtenhet från din vrede, hos din förlåtelse från ditt straff. Jag söker skydd hos dig från dig själv. Jag kan inte räkna ditt lov; du är på det vis som du har prisat dig själv.'"
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.24.0",
+   "meaning": "”Allah! Jag ber dig om vägledning, gudsfruktan, återhållsamhet och [inre] rikedom.”"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.24.0",
+   "meaning": "Herre! Förlåt mig min synd, min okunskap och mina övertramp i allt jag gör, och det du vet mer om än jag. Allah! Förlåt mig mina synder, både de jag begått medvetet och omedvetet, då jag har varit allvarlig eller har skämtat – allt detta har jag begått. Allah! Förlåt mig det jag har gjort i det förgångna och det jag kommer att göra i framtiden, det jag gjort i hemlighet och det jag gjort öppet. Du är den som låter vissa gå före och du är den som låter andra komma efter, och du har makt över allting"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.24.0",
+   "meaning": "Allah! Jag söker skydd hos dig från att de välsignelser du skänkt försvinner, att den goda välmåga du gett förändras, att ditt straff drabbar plötsligt, och från allt som väcker din vrede"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.24.0",
+   "meaning": "Allah! Jag söker skydd hos dig från att överväldigas av skulder, från att besegras av fienden och från fiendernas skadeglädje"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.24.0",
+   "meaning": "När profeten ﷺ gick in i moskén, brukade han säga: \"A'udhu billahil-'Adhim, wa bi wajhihil-Karim, wa sultanihil-Qadim, minal-shaytanil-rajim\" (Jag söker skydd hos Allah den Väldige, hos hans ärofulla ansikte och hans eviga makt, från den förkastade djävulen)"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.24.0",
+   "meaning": "Allah! Med din välsignelse träder vi in i dagen, och med din välsignelse träder vi in i kvällen. Med din välsignelse lever vi och dör vi, och till dig återuppstår vi"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.24.0",
+   "meaning": "Han som, efter han hört bönekallet, säger: 'Ash-hadu an la ilaha illallah, wahdahu la sharika lah, wa ash-hadu anna Muhammadan 'abduhu wa rasuluh. Raditu billahi Rabba, wa bi Muhammadin rassla, wa bil-islami dina' (Jag bär vittne att det inte finns någon sann gud utom Allah, ensam utan partner, och att Muhammed är Allahs tjänare och sändebud. Jag är nöjd med Allah som Herre, Muhammed som sändebud, och islam som religion) - kommer att få sin synd förlåten"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.24.0",
+   "meaning": "När profeten ﷺ gick in i moskén, brukade han säga: \"A'udhu billahil-'Adhim, wa bi wajhihil-Karim, wa sultanihil-Qadim, minal-shaytanil-rajim\" (Jag söker skydd hos Allah den Väldige, hos hans ärofulla ansikte och hans eviga makt, från den förkastade djävulen)"
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.24.0",
+   "meaning": "’Ta bort sjukdomen, människornas Herre! Bota, det är du som botar. Det är endast du som kan bota, ett botande som inte lämnar några spår av sjukdom kvar.’”"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.24.0",
+   "meaning": "Det mest älskade talet av Allah är fyra; 'Subhanallah (Allah är fri från brister), Alhamdulillah (lov och pris tillkommer Allah), La ilaha illallah (det finns ingen sann gud utom Allah) och Allahu akbar (Allah är större)'. Det spelar ingen roll med vilken av fraserna du inleder"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.24.0",
+   "meaning": "Det mest älskade talet av Allah är fyra; 'Subhanallah (Allah är fri från brister), Alhamdulillah (lov och pris tillkommer Allah), La ilaha illallah (det finns ingen sann gud utom Allah) och Allahu akbar (Allah är större)'. Det spelar ingen roll med vilken av fraserna du inleder"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.24.0",
+   "meaning": "Det mest älskade talet av Allah är fyra; 'Subhanallah (Allah är fri från brister), Alhamdulillah (lov och pris tillkommer Allah), La ilaha illallah (det finns ingen sann gud utom Allah) och Allahu akbar (Allah är större)'. Det spelar ingen roll med vilken av fraserna du inleder"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.24.0",
+   "meaning": "Det mest älskade talet av Allah är fyra; 'Subhanallah (Allah är fri från brister), Alhamdulillah (lov och pris tillkommer Allah), La ilaha illallah (det finns ingen sann gud utom Allah) och Allahu akbar (Allah är större)'. Det spelar ingen roll med vilken av fraserna du inleder"
+  }
+ }
+}

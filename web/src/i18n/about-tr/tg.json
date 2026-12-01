@@ -12,7 +12,11 @@
   "ayat": 29
  },
  "saadi": null,
- "hadith": null,
+ "hadith": {
+  "rows": 588,
+  "explained": 588,
+  "version": null
+ },
  "wbw": null,
  "muyassarMt": 0,
  "audit": null

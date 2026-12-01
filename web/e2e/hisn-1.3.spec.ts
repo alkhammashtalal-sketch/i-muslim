@@ -76,13 +76,19 @@ for (const c of CASES)
           await expect(m.locator('.txt')).toHaveText(file.rows[k].text)
           await expect(m.locator('.txt')).toHaveAttribute('lang', c.lang)
           await expect(m.locator('[data-human]')).toBeVisible()
-          const a = m.getByTestId('hisn-credit')
+          // add-on 0072-add266: the meaning's edition is credited first; a reading from another edition after it
+          const a = m.getByTestId('hisn-credit').first()
           await expect(a).toHaveText(credit)
           await expect(a).toHaveAttribute('href', file.source.url)
           // inside the card at 390 px: no line runs past the screen
           const box = await m.boundingBox()
           expect(box!.x + box!.width).toBeLessThanOrEqual(390)
-        } else await expect(m).toHaveCount(0)
+        } else {
+          // add-on 0072-add266: no approved meaning in the reader's language: the line that says so, never another
+          // language's text as if it were the reader's (the English edition's follows, marked English)
+          await expect(m.getByTestId('dhikr-none')).toBeVisible()
+          if (await m.locator('.txt').count()) await expect(m.locator('.txt')).toHaveAttribute('lang', 'en')
+        }
       }
       fs.mkdirSync(SHOTS, { recursive: true })
       if (part === 'morning') {
@@ -95,7 +101,8 @@ for (const c of CASES)
     const mq = page.locator('.mq-card')
     await expect(mq).toBeVisible()
     await expect(mq.getByTestId(`hisn-${c.mq.key}`).locator('.txt')).toHaveText(file.rows[c.mq.key].text)
-    await expect(mq.getByTestId('hisn-credit')).toHaveAttribute('href', file.source.url)
+    // add-on 0072-add264: the reading may come from another edition, credited beside it; the meaning's edition is first
+    await expect(mq.getByTestId('hisn-credit').first()).toHaveAttribute('href', file.source.url)
     await page.screenshot({ path: path.join(SHOTS, `${c.lang}-mawaqif-${c.mq.sit}-390.png`) })
   })
 

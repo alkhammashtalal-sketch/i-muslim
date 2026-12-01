@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { worldLang } from '../../../shared/world-langs'
-import type { AnswerResponse, Cite, FatwaQuote, Quote, ReferralResponse, Sentence } from '../../../shared/api'
+import type { AbstainResponse, AnswerResponse, Cite, FatwaQuote, Quote, ReferralResponse, Sentence } from '../../../shared/api'
 import { ALIFTA_URL, USE_MOCK } from '../api/client'
 import { LANGS, levelLabel, numberLocale, useI18n } from '../i18n'
 import { IconExternal, IconLock } from './Icons'
@@ -41,6 +41,8 @@ import { answerDeck } from '../v2/cards/decks'
 import type { Deck } from '../v2/cards/model'
 import { getHadith } from '../v2/hadith/api'
 import { MoreHelp } from '../v2/answer/MoreHelp'
+import { ClarifyParts, type ClarifyAsk } from '../v2/answer/Clarify'
+import { clarifyView } from '../v2/answer/clarify-model'
 
 /** The sura and ayah of an ayah's id («quran:14:37»), or null. */
 const ayahPos = (id: string): [number, number] | null => {
@@ -563,8 +565,12 @@ function FatwaBlock({ fatwa, titled = false }: { fatwa: FatwaQuote; titled?: boo
   )
 }
 
-export function AbstainCard({ link }: { link: string }) {
+/** The abstain (rule 3): its fixed text and the authority's link, as they are. With the fix «clarify»'s parts in the
+ *  reply (add-ons 0072-add262, 0072-add265) and a way to ask, they follow under it (v2/answer/Clarify.tsx); without them
+ *  (an older worker, the fix off, nothing usable), the card is the same as before, element for element. */
+export function AbstainCard({ link, res, onAsk, busy }: { link: string; res?: AbstainResponse; onAsk?: ClarifyAsk; busy?: boolean }) {
   const { t } = useI18n()
+  const view = onAsk ? clarifyView(res) : null
   return (
     <article className="card" aria-label={t.abstainTitle}>
       <div className="badges">
@@ -576,6 +582,7 @@ export function AbstainCard({ link }: { link: string }) {
       <a className="text-link" href={link || ALIFTA_URL} target="_blank" rel="noopener noreferrer">
         {t.abstainButton}
       </a>
+      {view && onAsk && <ClarifyParts view={view} onAsk={onAsk} busy={busy} />}
     </article>
   )
 }

@@ -1,0 +1,176 @@
+{
+ "_about": "Add-on 0072-add264: the reading (pronunciation) Hisn al-Muslim prints for each of our adhkar (add-on 0072-add266: every place), in this language's edition on IslamHouse (the same item, file and version as data/hisn-meanings/id.json), verbatim, for the rows whose meaning matched. Built by scripts/ingest/islamhouse-hisn-pron.py from data/raw/staging-1.3/islamhouse-hisn (outside git).",
+ "lang": "id",
+ "source": {
+  "item": 2846946,
+  "url": "https://islamhouse.com/id/books/2846946/",
+  "title": "ḤIṢNUL MUSLIM KUMPULAN ZIKIR DARI AL-QUR`AN DAN SUNNAH",
+  "by": "Message of The Two Holy Mosques",
+  "file": "risala_id_hisnulmuslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/id/ih_books/single/risala_id_hisnulmuslim.pdf",
+  "version": "id24v5.0 - 04/10/2026",
+  "fetched": "2026-11-12"
+ },
+ "from": "printed",
+ "rows": {
+  "10904": {
+   "text": "Allāhumma bā'id bainī wa baina khaṭāyāya kamā bā'adta bainal-masyriqi wal-magrib. Allāhumma naqqinī min khaṭāyāya kamā yunaqqaṡ-ṡaubul-abyaḍu minad-danas. Allāhummagsilnī min khaṭāyāya biṡ-ṡalji wal-mā`i wal-barad."
+  },
+  "3104": {
+   "text": "Allāhumma bā'id bainī wa baina khaṭāyāya kamā bā'adta bainal-masyriqi wal-magrib. Allāhumma naqqinī min khaṭāyāya kamā yunaqqaṡ-ṡaubul-abyaḍu minad-danas. Allāhummagsilnī min khaṭāyāya biṡ-ṡalji wal-mā`i wal-barad."
+  },
+  "3492": {
+   "text": "Zawwadakallāhut-taqwā, wa gafara żanbaka, wa yassara lakal-khaira ḥaiṡu mā kunta."
+  },
+  "3504": {
+   "text": "Bismillāh, tawakkaltu 'alallāh, wa lā ḥaula wa lā quwwata illā billāh."
+  },
+  "3518": {
+   "text": "Allāhumma a'innī 'alā żikrika wa syukrika wa ḥusni 'ibādatika."
+  },
+  "4949": {
+   "text": "Ḥasbunallāhi wa ni'mal-wakīl."
+  },
+  "5141": {
+   "text": "Lā ilāha illallahul-'aẓīmul-ḥalīm, lā ilāha illallāhu rabbul-'arsyil-'aẓīm, lā ilāha illallāhu rabbus-samāwāti wa rabbul-'arḍi wa rabbul-'arsyil-karīm."
+  },
+  "5431": {
+   "text": "Alḥamdulillāhillażī aṭ'amanī hāżā wa razaqanīhi min gairi ḥaulin minnī wa lā quwwah."
+  },
+  "5473": {
+   "text": "Allāhumma innā naj'aluka fī nuḥūrihim, wa na'ūżu bika min syurūrihim."
+  },
+  "5882": {
+   "text": "Al-ḥamdulillāhil-lażī aṭ'amanā wa saqānā, wa kafānā wa āwānā, fakam mim man lā kāfiya lahu wa lā mu`wī."
+  },
+  "5884": {
+   "text": "Allāhumma-kfinī biḥalālika 'an ḥarāmika wa agninī bifaḍlika 'amman siwāka."
+  },
+  "6203": {
+   "text": "Lā ilāha illallāhu waḥdahu lā syarīka lah, lahul-mulku wa lahul-ḥamdu, wa huwa 'alā kulli syai`in qadīr. Lā ḥaula wa lā quwwata illā billāh. Lā ilāha illallāh, wa lā na'budu illā iyyāhu, lahun-ni'matu wa lahul-faḍlu, wa lahuṡ-ṡanā`ul-ḥasan. Lā ilāha illallāhu mukhliṣīna lahud-dīn wa law karihal-kāfirūn."
+  },
+  "65461": {
+   "text": "Allāhumma innī ẓalamtu nafsī ẓulman kaṡīran, wa lā yagfiruż-żunūba illā anta, fa-gfir lī magfiratan min 'indika, wa-rḥamnī, innaka antal-gafūrur-raḥīm."
+  },
+  "65511": {
+   "text": "Żahabaẓ-ẓama`u wa-btallatil-'urūqu wa ṡabatal-ajru insyā`allāh."
+  },
+  "65527": {
+   "text": "Allāhumma ṣayyiban nāfi'an."
+  },
+  "65873": {
+   "text": "Allāhumma-sqinā gai ṡan mugī ṡan marī`an marī'an, nāfi'an gaira ḍārrin, 'ājilan gaira ājil."
+  },
+  "8294": {
+   "text": "A'udzu billahil 'azhim, wa biwajhihil karim, wa sulthanihil qadim, minasy syaithanir rajim"
+  },
+  "8956": {
+   "text": "Allāhumma innī as`aluka khairahā, wa khaira mā fīhā, wa khaira mā ursilat bih. Wa a'ūżu bika min syarrihā, wa syarri mā fīhā, wa syarri mā ursilat bih."
+  },
+  "evening:6093": {
+   "text": "Bismillāhillaẓī lā yaḍurru ma'a-smihi syai`un fil-arḍi walā fis-samā`i wa huwas-samī'ul-'alīm."
+  },
+  "morning:3008": {
+   "text": "Aṣbaḥnā wa aṣbaḥal-mulku lillāhi, wal-ḥamdu lillāh. Lā ilāha illallāhu waḥdahū lā syarīka lahū, lahul-mulku wa lahul-ḥamdu wa huwa ‘alā kulli syai’in qadīr. Rabbi as`aluka khaira mā fī hāżal-yaumi wa khaira mā ba‘dahū, wa a‘ūżu bika min syarri mā fī hāżal-yaumi wa syarri mā ba‘dahū. Rabbi a‘ūżu bika minal-kasali wa sū`il-kibar. Rabbi a‘ūżu bika min ‘ażābin fin-nāri wa ‘ażābin fil-qabri."
+  },
+  "morning:5490": {
+   "text": "Allāhumma bika aṣbaḥnā, wa bika amsainā, wa bika naḥyā, wa bika namūtu, wa ilaikan-nusyūr."
+  },
+  "morning:5508": {
+   "text": "Subḥānallāhi wa biḥamdihi: 'adada khalqihi, wa riḍā nafsihi, wa zinata 'arsyihi, wa midāda kalimātih."
+  },
+  "morning:6093": {
+   "text": "Bismillāhillaẓī lā yaḍurru ma'a-smihi syai`un fil-arḍi walā fis-samā`i wa huwas-samī'ul-'alīm."
+  },
+  "mq:adhan-0": {
+   "text": "Wa ana asyhadu allā ilāha illallāhu waḥdahū lā syarīka lah, wa anna muḥammadan 'abduhū wa rasūluh. Raḍītu billāhi rabban, wa bi muḥammadin rasūlan, wa bil-islāmi dīnan."
+  },
+  "mq:calamity-0": {
+   "text": "Innā lillāhi wa innā ilaihi rāji'ūn. Allāhumma`- jurnī fī muṣībatī wa akhlif lī khairan minhā."
+  },
+  "mq:clothes-0": {
+   "text": "Allāhumma lakal-ḥamdu anta kasautanīhi. As`aluka min khairihi wa khairi mā ṣuni'a lahu, wa a'ūżubika min syarrihi wa syarri mā ṣuni'a lahu."
+  },
+  "mq:debt-0": {
+   "text": "Allāhumma-kfinī biḥalālika 'an ḥarāmika wa agninī bifaḍlika 'amman siwāka."
+  },
+  "mq:distress-0": {
+   "text": "Lā ilāha illallahul-'aẓīmul-ḥalīm, lā ilāha illallāhu rabbul-'arsyil-'aẓīm, lā ilāha illallāhu rabbus-samāwāti wa rabbul-'arḍi wa rabbul-'arsyil-karīm."
+  },
+  "mq:fasting-2": {
+   "text": "Żahabaẓ-ẓama`u wa-btallatil-'urūqu wa ṡabatal-ajru insyā`allāh."
+  },
+  "mq:fasting-3": {
+   "text": "Afṭara 'indakumuṣ-ṣā`imūn, wa akala ṭa'āmakumul-abrār, wa ṣallat 'alaikumul-malā`ikah."
+  },
+  "mq:fear-0": {
+   "text": "Allāhumma innā naj'aluka fī nuḥūrihim, wa na'ūżu bika min syurūrihim."
+  },
+  "mq:food-2": {
+   "text": "Alḥamdulillāhillażī aṭ'amanī hāżā wa razaqanīhi min gairi ḥaulin minnī wa lā quwwah."
+  },
+  "mq:food-6": {
+   "text": "Allāhumma bārik lanā fīhi wa zidnā minhu."
+  },
+  "mq:food-7": {
+   "text": "Allāhumma bārik lahum fī mā razaqtahum wa-gfir lahum war-ḥamhum."
+  },
+  "mq:home-1": {
+   "text": "Bismillāh, tawakkaltu 'alallāh, wa lā ḥaula wa lā quwwata illā billāh."
+  },
+  "mq:iftar-0": {
+   "text": "Żahabaẓ-ẓama`u wa-btallatil-'urūqu wa ṡabatal-ajru insyā`allāh."
+  },
+  "mq:marriage-0": {
+   "text": "Bārakallāhu laka wa bāraka 'alaika wa jama'a bainakumā fī khair."
+  },
+  "mq:mosque-0": {
+   "text": "Allāhummaf-taḥ lī abwāba raḥmatik"
+  },
+  "mq:mosque-1": {
+   "text": "A'udzu billahil 'azhim, wa biwajhihil karim, wa sulthanihil qadim, minasy syaithanir rajim"
+  },
+  "mq:pain-1": {
+   "text": "A'ūżu billāhi wa qudratihi min syarri mā ajidu wa uḥāżir."
+  },
+  "mq:rain-0": {
+   "text": "Allāhumma ṣayyiban nāfi'an."
+  },
+  "mq:rain-1": {
+   "text": "Muṭirnā bi faḍlillāhi wa raḥmatih."
+  },
+  "mq:sick-0": {
+   "text": "As`alullāhal-'aẓīm, rabbal 'arsyil 'aẓīm, an yasyfiyaka."
+  },
+  "mq:sleep-0": {
+   "text": "Bismikallāhumma amūtu wa aḥyā."
+  },
+  "mq:sleep-5": {
+   "text": "Allāhumma innaka khalaqta nafsī wa anta tawaffāhā, laka mamātuhā wa maḥyāhā, in aḥyaitahā faḥfaẓhā, wa in amattahā fagfir lahā. Allāhumma innī as`alukal-'āfiyah."
+  },
+  "mq:sleep-6": {
+   "text": "Al-ḥamdulillāhil-lażī aṭ'amanā wa saqānā, wa kafānā wa āwānā, fakam mim man lā kāfiya lahu wa lā mu`wī."
+  },
+  "mq:sneeze-1": {
+   "text": "Yahdīkumullāhu wa yuṣliḥu bālakum."
+  },
+  "mq:toilet-0": {
+   "text": "[Bismillāh] allāhumma innī a'użubika minal-khubuṡi wal-khabā`iṡ."
+  },
+  "mq:toilet-2": {
+   "text": "Gufrānaka"
+  },
+  "mq:travel-10": {
+   "text": "Āyibūna tā`ibūna 'ābidūna li rabbinā ḥāmidūn."
+  },
+  "mq:travel-8": {
+   "text": "Astaudi'ullāha dīnaka wa amānataka wa khawātīma 'amalika."
+  },
+  "mq:waking-0": {
+   "text": "Alḥamdulillāhillażī aḥyānā ba'da mā amātanā wa ilaihin-nusyūr"
+  },
+  "mq:wind-0": {
+   "text": "Allāhumma innī as`aluka khairahā, wa khaira mā fīhā, wa khaira mā ursilat bih. Wa a'ūżu bika min syarrihā, wa syarri mā fīhā, wa syarri mā ursilat bih."
+  }
+ }
+}

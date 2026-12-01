@@ -1562,6 +1562,20 @@
   "disputedEvidence": "Awọn ẹri ninu ọrọ yii",
   "disputedViews": "Ohun ti awọn onimọ sọ lori ọrọ yii"
  },
+ "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
+  "understand": "Ẹ ran mi lọwọ lati loye ibeere yin",
+  "aspects": "Abala wo ni ẹ n beere nipa rẹ?",
+  "aspectsSrc": "Awọn abala wọnyi ni akọle awọn ori fatwa ti a tẹjade ninu awọn orisun ti a fọwọsi",
+  "write": "Ẹ kọ ohun ti ẹ n tumọ si",
+  "writeOr": "Tabi ẹ kọ ohun ti ẹ n tumọ si",
+  "keep": "Emi yoo wa ibeere akọkọ yin «{q}» papọ mọ ohun ti ẹ kọ.",
+  "didYouMean": "Ṣe ọkan ninu awọn ibeere wọnyi ni ẹ n tumọ si?",
+  "fromFatwas": "Lati inu awọn ibeere fatwa ti a tẹjade",
+  "fromHadiths": "Lati inu awọn akọle Iwe-imọ Awọn Hadiisi Anọbi ti a Tumọ",
+  "fromApp": "Lati inu awọn ibeere ti app naa daba",
+  "nearBadge": "O sunmọ ibeere yin, kii ṣe idahun taara",
+  "askThis": "Ẹ beere: {q}"
+ },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Ẹ pín ìmọ̀",
   "sheetTitle": "Ẹ pín ìmọ̀",
@@ -2067,7 +2081,8 @@
   "close": "Pa a de",
   "hisnLabel": "Ìtumọ̀ àdúà náà",
   "hisnBook": "Hisnul Muslim",
-  "humanTr": "Ìtumọ̀ ènìyàn"
+  "humanTr": "Ìtumọ̀ ènìyàn",
+  "noApprovedTr": "Kò tíì sí ìtumọ̀ tí a fọwọ́ sí fún ìrántí yìí ní èdè rẹ"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Ṣayẹwo oye yin",

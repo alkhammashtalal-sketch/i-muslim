@@ -1,0 +1,181 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
+ "lang": "ha",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/ha/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.25.0",
+   "meaning": "Ya Allah gareKa na miƙa wuya, kuma da Kai ne na yi imani, gareka ne na dogara, gareKa ne na dawo, saboda Kai ne na yi husuma, Ya Allah lallai ni ina neman tsari da buwayarKa, babu abin bautawa da gaskiya sai Kai (kada) Ka ɓatar da ni, Kaine Rayayye wanda ba zai mutu ba, aljanu da mutane kuwa zasu mutu"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.25.0",
+   "meaning": "Ya Allah ni ina neman tsarinka daga azabar kabari, da azabar wuta, da fitinar rayuwa da mutuwa, da fitinar Mai yawan yawo makaryaci (Jujal)"
+  },
+  "3167": {
+   "hadith": "3167",
+   "version": "v1.25.0",
+   "meaning": "Ku kama kafa da fadin Ya Ma'abocin Girma da Daukaka"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.25.0",
+   "meaning": "Ya Allah ina neman tsari da yardarKa daga fushinKa, da kuma rangwaminKa daga uƙubarKa, kuma ina neman tsari da Kai daga gareKa ba zan iya ƙididdige yabo gareKa ba kamar yadda Ka yabi kanKa"
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.25.0",
+   "meaning": "Ya Ubangiji ina roƙonKa shiriya da tsoron Allah, da kamewa, da wadata"
+  },
+  "3598": {
+   "hadith": "3598",
+   "version": "v1.25.0",
+   "meaning": "Ya Allah, na musulunta, kuma na yi imani da kai, kuma a kan ka na dogara, kuma zuwa gare ka na hayayyafa, kuma da kai na yi rigima Ya Allah ina neman tsarinka. Babu wani abin bauta sai kai ka batar da ni, kai rayayye ne da ba ya mutuwa, kuma aljannu da mutane suna mutuwa"
+  },
+  "5024": {
+   "hadith": "5024",
+   "version": "v1.25.0",
+   "meaning": "Ya Allah, kai ne hannu na kuma mai taimako na, kai ne ƙarfina, adalcin ka, kuma za ka yi yaƙi\""
+  },
+  "5329": {
+   "hadith": "5329",
+   "version": "v1.25.0",
+   "meaning": "Ya Allah lallai ni ina neman tsarinKa, daga munanan ɗabi'u da ayyuka da soye-soyen rayuka"
+  },
+  "5473": {
+   "hadith": "5473",
+   "version": "v1.25.0",
+   "meaning": "Ya Allah, mun sanya ka a cikin kankan da kai, kuma muna neman tsarinka daga sharrinsu"
+  },
+  "5477": {
+   "hadith": "5477",
+   "version": "v1.25.0",
+   "meaning": "Sauran mutanen kirki babu abin bauta sai Allah kuma tsarki ya tabbata ga Allah, Allah ya fi girma kuma godiya ta tabbata ga Allah kuma babu wani karfi a kusa kuma babu wani karfi sai Allah"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.25.0",
+   "meaning": "Ya Ubangiji Ka gafarta mini kuskurena da wautata, da wuce gona da irina a cikin dukkan al'amarina, da abinda Kaine Mafi sani da shi daga gareni, ya Allah Ka gafarta mini kurakuraina, da gangancina da jahilcina da kakacina, dukkan hakan daga garenin ne, ya Allah Ka gafarta mini abinda na gabatar da abinda na jinkirtar, da abinda na ɓoye da abinda na bayyana, kaine Mai gabatarwa kuma Kaine Mai jinkirtarwa, kuma kaine Mai iko akan dukkan komai"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.25.0",
+   "meaning": "Ya Allah ina neman tsarinKa daga gushewar ni'imarKa, da juyawar lafiyarKa, da shammatar azabarKa, da dukkan fushinKa"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.25.0",
+   "meaning": "Ya Allah ni ina neman tsarinKa daga rinjayar bashi, da rinjayar maƙiyi, da dariyar maƙiya"
+  },
+  "5491": {
+   "hadith": "5491",
+   "version": "v1.25.0",
+   "meaning": "Ya Allah kamar yadda na kyautata halaye na, haka kuma na kyautata halaye na"
+  },
+  "5878": {
+   "hadith": "5878",
+   "version": "v1.25.0",
+   "meaning": "‌Ya Allah ! Ina neman tsarinKa daga gajiyawa, da kasala, da tsoro da rowa, da tsufa, da azabar ƙabari, ya Allah Ka baiwa raina tsoranta, Ka tsarkaketa, Kai ne mafificin Mai tsarkaketa, Kai ne majiɓincin lamarinta kuma shugabanta, Ya Allah ina neman tsarinKa daga ilimin da ba shi da amfani, da zuciyar da bata risina, da zuciyar da ba ta ƙoshi, da addu'ar da ba'a amsarta"
+  },
+  "5882": {
+   "hadith": "5882",
+   "version": "v1.25.0",
+   "meaning": "\"Godiya ta tabbata ga Allah wanda ya ciyar da mu kuma ya Shayar da mu, kuma ya isar mana kuma ya bamu Makwanci, Saboda da yawa wanda babu mai isar masa ko mai bashi makwanci\""
+  },
+  "5883": {
+   "hadith": "5883",
+   "version": "v1.25.0",
+   "meaning": "\"Ya Ubangiji ina neman tsari da kai daga yinwa, saboda cewa ita ce mafi muni daga..., kuma ina neman daga kai daga Ha'inci domin wadan sune Sharrin Abokan sirri\""
+  },
+  "5884": {
+   "hadith": "5884",
+   "version": "v1.25.0",
+   "meaning": "Ka ce : Ya Allah Ka wadatar da ni da halalinKa daga barin haram ɗinKa, kuma Ka wadatani da falalarKa daga wanda ba Kai ba"
+  },
+  "5914": {
+   "hadith": "5914",
+   "version": "v1.25.0",
+   "meaning": "\"Ya Ubangiji ni ina neman tsarinka daga gajiyawa, da Kasala, da Tsoro, da Tsufa, da Rowa, kuma ina neman tsarinka daga Azabar Kabari, Kuma ina neman tsarinka daga fitinar Rayuwa da ta Mutuwa\""
+  },
+  "6072": {
+   "hadith": "6072",
+   "version": "v1.25.0",
+   "meaning": "\"Ya Ubangiji ina neman tsarinka daga fitinar Wuta, da Azabar Wuta, da kuma Sharrin Wadata da talauci\""
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.25.0",
+   "meaning": "ya kasance idan ya shiga masallaci sai ya ce: \"Ina neman tsarin Allah Mai girma, da fuskarSa Mai girma, da sarautarSa daɗaɗɗiya, daga Shaiɗan abin jefewa"
+  },
+  "8311": {
+   "hadith": "8311",
+   "version": "v1.25.0",
+   "meaning": "Ya Ubangijin jibrila da Mika'ila, da isarafilu, wanada ya halicci sammai da Qasa, wanda ya ke masanin gaibu da fili, kai ne wanda kake yin hukunci a tsakanin bayinka cikin abunda suka sabawa a cikinsa, ka shiryar da ni cikin abunda suka sava a cikinsa na gaskiya da ikonka, lallai kai ne Mai shiryar da wanda ka so zuwa tafarki madaidaici"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.25.0",
+   "meaning": "Ya Allah da (kiyayyewar) Ka ne muka wayi gari, kuma da (kiyayewar) Ka ne muka shiga maraice, da (al'amarin) Ka ne muka rayu, kuma da (al'amarin) Ka ne zamu mutu, kuma tashi (daga ƙabari) yana gareKa"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.25.0",
+   "meaning": "Wanda ya ce lokacin da ya ji mai kiran sallah: Ina shaidawa babu abin bautawa da gaskiya sai Allah Shi kadai, baShi da abokin tarayya, kuma cewa (Annabi) Muhammad bawanSa ne kuma ManzonSa ne, na yadda da Allah Shi ne Ubangiji kuma (Annabi) Muhammad Manzo ne, kuma Musulunci shi ne Addini. Za’a gafarta masa zunubinsa"
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "version": "v1.25.0",
+   "meaning": "Ka ce : Ya Allah Ka wadatar da ni da halalinKa daga barin haram ɗinKa, kuma Ka wadatani da falalarKa daga wanda ba Kai ba"
+  },
+  "mq:fear-0": {
+   "hadith": "5473",
+   "version": "v1.25.0",
+   "meaning": "Ya Allah, mun sanya ka a cikin kankan da kai, kuma muna neman tsarinka daga sharrinsu"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.25.0",
+   "meaning": "ya kasance idan ya shiga masallaci sai ya ce: \"Ina neman tsarin Allah Mai girma, da fuskarSa Mai girma, da sarautarSa daɗaɗɗiya, daga Shaiɗan abin jefewa"
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.25.0",
+   "meaning": "Ya Ubangijin mutane Ka tafiyar da tsanani, Ka warkar, Kai ne Mai warkarwa, babu wata waraka sai warakarKa, warakar da bata barin wata masassara"
+  },
+  "mq:sleep-3": {
+   "hadith": "6167",
+   "version": "v1.25.0",
+   "meaning": "‌Ya Allah Ka kareni azabarKa ranar da zaKa tara ko zaka tashi bayinKa"
+  },
+  "mq:sleep-6": {
+   "hadith": "5882",
+   "version": "v1.25.0",
+   "meaning": "\"Godiya ta tabbata ga Allah wanda ya ciyar da mu kuma ya Shayar da mu, kuma ya isar mana kuma ya bamu Makwanci, Saboda da yawa wanda babu mai isar masa ko mai bashi makwanci\""
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.25.0",
+   "meaning": "Mafi soyuwar zance ga Allah huɗu ne: Tsarki ya tabbata ga Allah, godiya ta tabbata ga Allah, babu abin bautawa da gaskiya sai Allah, Allah ne mafi girma, da kowanne ka fara daga cikinsu ba ya cutar da kai"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.25.0",
+   "meaning": "Mafi soyuwar zance ga Allah huɗu ne: Tsarki ya tabbata ga Allah, godiya ta tabbata ga Allah, babu abin bautawa da gaskiya sai Allah, Allah ne mafi girma, da kowanne ka fara daga cikinsu ba ya cutar da kai"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.25.0",
+   "meaning": "Mafi soyuwar zance ga Allah huɗu ne: Tsarki ya tabbata ga Allah, godiya ta tabbata ga Allah, babu abin bautawa da gaskiya sai Allah, Allah ne mafi girma, da kowanne ka fara daga cikinsu ba ya cutar da kai"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.25.0",
+   "meaning": "Mafi soyuwar zance ga Allah huɗu ne: Tsarki ya tabbata ga Allah, godiya ta tabbata ga Allah, babu abin bautawa da gaskiya sai Allah, Allah ne mafi girma, da kowanne ka fara daga cikinsu ba ya cutar da kai"
+  }
+ }
+}
