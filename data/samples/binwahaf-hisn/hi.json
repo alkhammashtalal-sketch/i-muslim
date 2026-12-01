@@ -1,0 +1,13 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings-bw/hi.json with where each stands in the staged text (data/raw/staging-1.3/binwahaf/hi/binwahaf-hisn-hi.pdf.ocr2.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. binwahaf.com, https://binwahaf.com/hi/book/854/.",
+ "lang": "hi",
+ "staged": "data/raw/staging-1.3/binwahaf/hi/binwahaf-hisn-hi.pdf.ocr2.txt",
+ "rows": [
+  {
+   "key": "4949",
+   "text": "हमारे लिए अल्लाह काफ़ी है और वह उत्तम संरक्षक है।",
+   "line": 471,
+   "arLine": 470
+  }
+ ]
+}

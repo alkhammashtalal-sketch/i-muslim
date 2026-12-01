@@ -87,6 +87,10 @@ def key(t):
         # the apostrophe of elision (Luganda «n’», Vietnamese readings «a’») printed curly; one engine writes it straight:
         # the same mark, written as the page prints it
         t = t.replace("'", '’')
+    if lang == 'km':
+        # decision 429: Khmer's zero-width space (U+200B), which one engine writes between words and the page does not
+        # show, is not compared, as a ZWNJ is not; and the text is stored without it
+        t = t.replace('\u200b', '')
     if lang == 'ta':
         # a ZWNJ after the Tamil pulli (one engine writes «நூல்\u200c»): Tamil joins no letters there, so the page is the same
         t = t.replace('\u0bcd\u200c', '\u0bcd')
