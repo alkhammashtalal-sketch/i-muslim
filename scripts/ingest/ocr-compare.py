@@ -68,7 +68,8 @@ def key(t):
         # the footnote's mark «(۱)» closing the meaning, and the full stop after it: the build leaves them out (its
         # tail), so they are not compared either
         t = re.sub(r'\s*\(\s*[\d\u06f0-\u06f9\u0660-\u0669؟]{1,2}\s*\)\s*[.،]?\s*$', '', t)
-    t = INDIC.sub('।', t)
+    # decision 417: the Bengali danda's own code point (৷, U+09F7) is the danda too
+    t = INDIC.sub('।', t.replace('\u09f7', '।'))
     t = t.replace('।।', '॥')
     t = re.sub(r'\s+', ' ', t).strip()
     if lang == 'ml':
@@ -77,6 +78,9 @@ def key(t):
         for seq, ch in (('ണ്\u200d', 'ൺ'), ('ന്\u200d', 'ൻ'), ('ര്\u200d', 'ർ'), ('ല്\u200d', 'ൽ'), ('ള്\u200d', 'ൾ'), ('ക്\u200d', 'ൿ')):
             t = t.replace(seq, ch)
         t = re.sub('\u0d4d\u200c(?=[\\s,.;:!?)\\]]|$)', '\u0d4d', t)
+        # decision 417: «ൻെറ» / «ൻേറ» put the vowel sign before the റ it belongs to (an invalid order that shows a dotted
+        # circle); the standard order is «ൻറെ» / «ൻറേ» (encoding order only, the same letters)
+        t = t.replace('ൻെറ', 'ൻറെ').replace('ൻേറ', 'ൻറേ')
     if lang in ('lg', 'vi'):
         # the apostrophe of elision (Luganda «n’», Vietnamese readings «a’») printed curly; one engine writes it straight:
         # the same mark, written as the page prints it
@@ -92,6 +96,19 @@ def key(t):
     t = re.sub(r'(?<=[' + re.escape(OPEN) + r'])\s+', '', t)
     # a straight quotation mark that closes (after the sentence's end, before a space or the line's end): no space before it
     t = re.sub(r'(?<=[।॥.!?,;])\s+(?="(\s|$))', '', t)
+    return t
+
+
+YEH_KAF = re.compile(r'[يی](?=[^\W\d_])|[كک](?=[^\W\d_])')
+
+
+def same(t):
+    """Decision 417: what two readings must share to be the same line, beyond key(): a ZWNJ (invisible) is not compared;
+    in Pashto (and the other Arabic-script translations) an initial or medial ي/ی or ك/ک looks the same on the page, so
+    they compare as one (the final forms differ visibly and stay apart)."""
+    t = t.replace('\u200c', '')
+    if ARABIC_SCRIPT:
+        t = YEH_KAF.sub(lambda m: 'ی' if m.group(0) in 'يی' else 'ک', t)
     return t
 
 
@@ -191,12 +208,15 @@ for p in sorted(set(A) | set(B)):
         n += 1
         lid = f'{lang}-p{p:04d}-l{n:02d}'
         ka, kb = key(ta), key(tb)
+        ca, cb = same(ka), same(kb)
+        cv = same(key(verdicts[lid])) if lid in verdicts else None
         stats['lines'] += 1
-        if ka and ka == kb:
+        if ka and ca == cb:
             st, text = 'ok', ka
             stats['agreed'] += 1
-        elif lid in verdicts and key(verdicts[lid]) in (ka, kb) and key(verdicts[lid]):
-            st, text = 'verdict', key(verdicts[lid])
+        elif cv and cv in (ca, cb):
+            # the text stored is the engine's reading the verdict equals (decision 417: in its standard order)
+            st, text = 'verdict', ka if cv == ca else kb
             stats['verdict'] += 1
         else:
             st, text = 'diff', ka or kb

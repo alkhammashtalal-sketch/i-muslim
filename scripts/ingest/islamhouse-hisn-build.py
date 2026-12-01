@@ -328,7 +328,10 @@ def strip_wrap(t):
     for a, z in pairs:
         if t.startswith(a) and t.endswith(z) and t.count(a) == 1 and t.count(z) == 1 and len(t) > 2:
             t = t[1:-1].strip()
-        elif t.startswith(a) and (t.endswith(z + '.') or t.endswith(z + ',') or t.endswith(z + '।')) and t.count(a) == 1 and t.count(z) == 1:
+        elif t.startswith(a) and t.endswith(z + '।') and t.count(a) == 1 and t.count(z) == 1:
+            # (Bengali) «“…”।»: the quotation marks off, the sentence's danda kept, as the unquoted rows end
+            t = t[1:-2].strip() + '।'
+        elif t.startswith(a) and (t.endswith(z + '.') or t.endswith(z + ',')) and t.count(a) == 1 and t.count(z) == 1:
             t = t[1:-2].strip()
     if t[:1] in '"“«' and t.rstrip('.')[-1:] in '"”»' and sum(t.count(c) for c in '"“”«»') == 2:
         t = t[1:].rstrip('.')[:-1].strip()
@@ -427,7 +430,7 @@ LANGS = {
            'num': r'^\W{0,3}([٠-٩\d]{1,3})\s*[-–]', 'start': r'^\((?!\()', 'balanced': '()', 'unwrapOuter': '()', 'limit': 40},
     # add-on 0072-add269: Vietnamese 193987, each meaning a footnote of its reading («1 Ý nghĩa: (…)»), read by two engines
     'vi': {'item': 193987, 'file': 'vi-hisn-almuslim.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['vi'], 'pick': 'foot-meaning', 'skeleton': True, 'num': None, 'ocr': True,
-           'footRef': r'[”"]\s*\((\d{1,2})\)', 'footNote': r'^%s\s*Ý\s*nghĩa\s*:', 'numPrefix': r'^\d{1,2}\s*Ý\s*nghĩa\s*:\s*', 'by': 'MÁCH ZÊN (Abu Hisaan Ibnu Ysa), Văn phòng Al-Rabwah'},
+           'footRef': r'[”"]\s*\((\d{1,2})\)', 'footNote': r'^%s\s*Ý\s*nghĩa\s*:', 'numPrefix': r'^\d{1,2}\s*Ý\s*nghĩa\s*:\s*', 'unwrapOuter': '()', 'by': 'MÁCH ZÊN (Abu Hisaan Ibnu Ysa), Văn phòng Al-Rabwah'},
     'zh': {'item': 2846954, 'file': 'risala_zh-hisnul_muslim.pdf', 'pick': 'quote-before', 'skeleton': True, 'sep': '', 'ratio': (0.15, 2.5), 'num': None, 'by': 'Message of The Two Holy Mosques'},
     'uz': {'item': 2809940, 'file': 'uz_Musulmonning_qorgoni.docx', 'pick': 'prefix:\\d{1,3}-\\d{1,3}\\.', 'num': r'^\s*(\d{1,3}) -'},
 }
@@ -760,6 +763,9 @@ def clean(cfg, raw):
             # a footnote mark OCR read as «?», «*», «!» or «%» after the closing quotation mark
             t = re.sub(r'(?<=[»”"])\s*[?*\'!%$#&¹²³\d]+\s*$', '', t).strip()
             t = re.sub(r'(?<=[।.!])\s*[?*\'%$#&¹²³]+\s*$', '', t).strip()
+        if cfg.get('ocr2') and t.startswith("''") and t.count("''") == 1:
+            # (Tamil) «''…''»: the closing pair was taken with the footnote mark after the full stop; the opening pair off too
+            t = t[2:].strip()
         if cfg.get('unwrapOuter'):
             # (Luganda) the meaning's own bracket round the whole of it, with brackets inside: the outer pair only
             o, c = cfg['unwrapOuter']
@@ -1035,7 +1041,10 @@ def build(lang, cfg, E, dump=False):
                     print('  WAITING', e['key'], [x['id'] for x in waiting])
                 continue
             ACCEPTED.setdefault(lang, {})[e['key']] = [x['id'] for x in st]
-        if (conf is not None or ocr2 is not None) and not cfg.get('balanced') and not re.search(r'[.!?।॥»”"\)]$', text):
+        # the paragraph as read (before the edition's own wrapping marks are taken off, after its reference tail): a
+        # paragraph that closes «…”।» or «… [source]» is whole
+        whole = re.sub(cfg['tail'], '', raw.strip()).strip() if cfg.get('tail') else raw.strip()
+        if (conf is not None or ocr2 is not None) and not cfg.get('balanced') and not re.search(r'[.!?।॥»”"\)]$', text) and not re.search(r'[.!?।॥»”"\)]$', whole):
             # an OCR'd translation that stops mid-sentence (a line or a page lost): left out
             misses['OCR text ends mid-sentence'] += 1
             if dump:
