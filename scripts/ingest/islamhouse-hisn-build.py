@@ -226,6 +226,8 @@ LEX = {
     'uz': r'ва|Эй|Аллоҳ|мен|Сен|Сенга|Сендан|Сени|бу|ҳам|учун|билан|йўқ|деб|ҳар|бир|ёки|менга|мени|бизни|биз|ўз|ҳеч',
     'tr': r've|bir|bu|ile|için|Allah|Allah’ım|Sen|Senden|Sana|Seni|ben|beni|bana|bizi|bize|her|hiçbir|olan|de|da|ki|ey|Ey|O|yoktur',
     'bs': r'i|u|na|da|se|je|od|sa|za|ne|me|mi|Ti|Te|Tebi|O|Allahu|nema|sam|nas|nam|moj|moje|koji|što',
+    # Talal, 1 December 2026 21:01 (binwahaf.com's French edition)
+    'fr': r'de|la|le|les|et|à|en|du|des|que|qui|je|me|mon|ma|mes|Tu|Te|Toi|Ton|Ta|Tes|Ô|nous|il|un|une|pour|par|dans|est|pas|ne|Allah',
 }
 
 
@@ -551,6 +553,24 @@ BW34 = {
     'sq@bw': {**BW, 'lang': 'sq', 'file': 'binwahaf-hisn-sq.pdf', 'lex': 'sq', 'maxPara': 3},
     'id@bw': {**BW, 'lang': 'id', 'file': 'binwahaf-hisn-id.pdf', 'lex': 'id', 'numPrefix': r'^\d{1,3}\.\s*', 'openStarts': False},
     'bs@bw': {**BW, 'lang': 'bs', 'file': 'binwahaf-hisn-bs.pdf', 'lex': 'bs', 'nfkc': True, 'rtlWords': True},
+    # Talal, 1 December 2026 21:01 («نعم»; decision 433): the English and French editions, credited to binwahaf.com (the
+    # same files as IslamHouse 39062 and 1566). «N- «Arabic»» or «N-(k) «Arabic»» (N the Arabic original's, checked), the
+    # reading in “…”, then the meaning, closed by its footnote's mark «(n)»; PDFKit's text (pypdf cannot open the files).
+    # Only the adhkar the IslamHouse editions (risala) lack, as every binwahaf.com edition here.
+    'en@bw': {**BW, 'lang': 'en', 'file': 'binwahaf-hisn-en.pdf', 'ext': '.kit.txt', 'lex': 'en', 'open': None, 'num': r'^\s*(\d{1,3})\s*-', 'fuzzy': True, 'numBack': 3,
+              'mustEnd': r'\(\d{1,2}\)\s*\.?\s*$',
+              # read row by row against our Arabic (the bwenfr-34 agent, 1 Dec 2026): the book's meaning says more
+              'drop': {'5475': '«…is dearer to me than all that the sun rises upon»: the hadith round the dhikr',
+                       '6211': 'as 5475',
+                       'mq:adhan-1': '«Truly, You do not break promises»: إنك لا تخلف الميعاد, not in our dhikr',
+                       'mq:condolence-0': '«So be patient and seek reward»: فلتصبر ولتحتسب, not in our dhikr',
+                       'mq:travel-11': 'the book\'s Arabic and meaning without ساجدون',
+                       'mq:waking-1': '«…the Most High, the Almighty. My Lord, forgive me»: العلي العظيم، رب اغفر لي, not in our dhikr'}},
+    'fr@bw': {**BW, 'lang': 'fr', 'file': 'binwahaf-hisn-fr.pdf', 'ext': '.kit.txt', 'lex': 'fr', 'open': None, 'num': r'^\s*(\d{1,3})\s*-', 'fuzzy': True, 'numBack': 3,
+              'mustEnd': r'\(\d{1,2}\)\s*\.?\s*$',
+              'drop': {'mq:adhan-0': '«Moi aussi j\'atteste»: وأنا أشهد, our dhikr opens أشهد',
+                       'mq:adhan-1': '«(Car Tu ne manques jamais à Ta promesse)»: not in our dhikr',
+                       'mq:sleep-2': 'the hadith\'s instruction before the dhikr («Lorsque tu désires gagner ta couche…»)'}},
     # islam.nu's Swedish edition (IslamHouse 2833377): «N.», the Arabic (its shadda printed as ه, matched on the
     # skeleton), the reading, then the meaning, a footnote's mark glued to its words
     'sv': {'item': 2833377, 'file': 'sv-hisnul-muslim.pdf', 'pick': 'pdf-para', 'kit': True, 'skeleton': True, 'lex': 'sv', 'num': None,
@@ -1201,6 +1221,15 @@ def build(lang, cfg, E, dump=False):
                 continue
         if cfg.get('num'):
             m = re.match(cfg['num'], lines[b['start']].strip())
+            if not m and cfg.get('numBack'):
+                # (binwahaf.com's en and fr) the number on a heading line just before the Arabic («77-(3) In the
+                # morning, recite…»): the nearest «N-» line within numBack lines, no other Arabic block between
+                for i_ in range(b['start'] - 1, max(-1, b['start'] - 1 - cfg['numBack']), -1):
+                    if i_ in starts:
+                        break
+                    m = re.match(cfg['num'], lines[i_].strip())
+                    if m:
+                        break
             if tr_n is not None and (not m or int(m.group(1)) != tr_n):
                 # add-on 0072-add216 §1: the block's number and the meaning's are one
                 misses['number differs from the Arabic original'] += 1
@@ -1220,6 +1249,11 @@ def build(lang, cfg, E, dump=False):
             # add-on 0072-add269: an edition that closes each meaning with its quotation mark: one without it was cut
             # (a page or a paragraph lost), never shown in part
             misses['ends mid-sentence'] += 1
+            continue
+        if e['key'] in cfg.get('drop', {}):
+            # (binwahaf.com's en and fr, Talal 1 Dec 2026 21:01) read row by row against our Arabic: a meaning that says
+            # more than our dhikr (the book's longer wording, or the hadith's words round it) is not this dhikr's
+            misses['the meaning is a longer text than our dhikr (review)'] += 1
             continue
         if cfg.get('lead'):
             # add-on 0072-add269: the opening quotation mark of a meaning whose closing one the tail takes («„…”»)
