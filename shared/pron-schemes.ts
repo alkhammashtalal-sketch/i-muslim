@@ -476,19 +476,21 @@ export function ethi(ph: string): string {
   return s
 }
 
-/** The script each language reads, and its scheme. Arabic script (ur fa ps ku): the vowelled Arabic itself. */
-export const SCRIPT_OF: Record<string, string> = {
-  en: 'Latn', id: 'Latn', ms: 'Latn', tr: 'Latn', fr: 'Latn', es: 'Latn', sw: 'Latn', ha: 'Latn', de: 'Latn', bs: 'Latn', so: 'Latn', yo: 'Latn', tl: 'Latn', vi: 'Latn', pt: 'Latn', it: 'Latn', az: 'Latn',
-  ru: 'Cyrl',
-  uz: 'CyrlUz',
-  hi: 'Deva',
-  bn: 'Beng',
-  ur: 'Arab', fa: 'Arab', ps: 'Arab', ku: 'Arab',
-  zh: 'Hani',
-  ja: 'Kana',
-  th: 'Thai',
-  ta: 'Taml',
-  ml: 'Mlym',
-  am: 'Ethi',
-}
+/** The script each language reads, and its scheme. Arabic script (ur fa ps ku): the vowelled Arabic itself. Written by
+ *  script (codes, not words: a table keyed by language would read as interface text to scripts/i18n/inventory.mjs). */
+const BY_SCRIPT: [string, string[]][] = [
+  ['Latn', ['en', 'id', 'ms', 'tr', 'fr', 'es', 'sw', 'ha', 'de', 'bs', 'so', 'yo', 'tl', 'vi', 'pt', 'it', 'az']],
+  ['Cyrl', ['ru']],
+  ['CyrlUz', ['uz']],
+  ['Deva', ['hi']],
+  ['Beng', ['bn']],
+  ['Arab', ['ur', 'fa', 'ps', 'ku']],
+  ['Hani', ['zh']],
+  ['Kana', ['ja']],
+  ['Thai', ['th']],
+  ['Taml', ['ta']],
+  ['Mlym', ['ml']],
+  ['Ethi', ['am']],
+]
+export const SCRIPT_OF: Record<string, string> = Object.fromEntries(BY_SCRIPT.flatMap(([sc, ls]) => ls.map((l) => [l, sc])))
 export const SCHEMES: Record<string, (ph: string) => string> = { Latn: latn, Cyrl: cyrl, CyrlUz: cyrlUz, Deva: deva, Beng: beng, Hani: hani, Kana: kana, Thai: thai, Taml: taml, Mlym: mlym, Ethi: ethi }
