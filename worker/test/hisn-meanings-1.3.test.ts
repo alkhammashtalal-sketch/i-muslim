@@ -47,7 +47,9 @@ const KEYS = new Set<string>([
 ])
 
 /** Spaces and line breaks taken away: the letters alone, in their order. */
-const fold = (s: string) => s.replace(/\s+/g, '')
+// spaces are layout; and (decision 418) the Sinhala edition's stray ZWJ before the al-lakuna is encoding, which the
+// build drops (islamhouse-hisn-build.py clean())
+const fold = (s: string) => s.replace(/\s+/g, '').replace(/([ක-ෆ])‍(්)/g, '$1$2')
 /** add-on 0072-add177 §3أ: the row's letters as at most three runs of the book's, in order and close together (a
  *  paragraph that runs over one or two pages, whose footnotes, page number and page mark sit between its parts, in
  *  whatever form the edition writes them). */
