@@ -5,8 +5,8 @@ import { DATA, namesRoute } from './names-stub'
 import { illCheck, type IllResult } from './cards-ill-check'
 import { workerRoutes } from './helpers/worker-data'
 
-// Talal, 1 December 10:28 (relay/w1/go.md): «إزنيق» bettered, its old frame kept as a choice. «إزنيق ٢» (iznik2,
-// web/src/v2/cards/designs-r7.ts iznikFrame) beside «إزنيق» (iznik, as it was):
+// Talal, 1 December 10:28 and 15:32 (relay/w1/go.md): «إزنيق» bettered, its old frame kept as «إزنيق الكلاسيكي». «إزنيق» (iznik2,
+// web/src/v2/cards/designs-r7.ts iznikFrame) beside «إزنيق الكلاسيكي» (iznik, as it was):
 //   frames  each design's cover and text card grounds at the post, the story and the square, with no text: the text
 //           card's window is the old one point for point (the same outline), and inside it, round every text frame
 //           (the body, the crown's and the foot's slots) and 20 px past it, nothing but the cobalt field: no ornament
@@ -154,7 +154,7 @@ for (const lang of ['ar', 'en', 'ur'] as const)
     })
 
 // IZNIK_BOARD=<png>: Talal's before/after board, the ayah's set in Arabic (Ayat al-Kursi): each size a row, «إزنيق» as
-// it was (its cover and first text card) on the right, «إزنيق ٢» on the left.
+// it was, now «إزنيق الكلاسيكي» (its cover and first text card), on the right, the new «إزنيق» on the left.
 test('the before/after board', async ({ page }) => {
   test.skip(!process.env.IZNIK_BOARD, 'IZNIK_BOARD names the board')
   await workerRoutes(page, ['passage', 'sura', 'hadith'])
@@ -188,8 +188,8 @@ test('the before/after board', async ({ page }) => {
     x.direction = 'rtl'
     x.font = '600 34px "IBM Plex Sans Arabic", sans-serif'
     const mid = W / 2
-    x.fillText('بعد: «إزنيق ٢» (إطار كامل)', mid / 2 + 40, 48)
-    x.fillText('قبل: «إزنيق» كما هو', mid + mid / 2 - 40, 48)
+    x.fillText('بعد: «إزنيق» الجديد (إطار كامل)', mid / 2 + 40, 48)
+    x.fillText('قبل: «إزنيق الكلاسيكي» (يبقى خيارًا)', mid + mid / 2 - 40, 48)
     let y = HEAD
     const NAMES: Record<string, string> = { post: 'منشور ٣:٤', story: 'قصة', square: 'مربع' }
     for (const shape of rows) {

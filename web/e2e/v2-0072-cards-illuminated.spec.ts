@@ -29,9 +29,9 @@ const BOARD = process.env.CARDS_ILL_BOARD ?? ''
 const STYLES = (process.env.CARDS_ILL_ONLY ? process.env.CARDS_ILL_ONLY.split(',') : ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2', 'kufic']) as ('tadhhib' | 'goldleaf' | 'tashjir' | 'mamluk' | 'zellige' | 'iznik' | 'iznik2' | 'kufic')[]
 const SHAPES = ['post', 'story', 'square'] as const
 const NAME = {
-  ar: { tadhhib: 'تذهيب', goldleaf: 'ورق الذهب', tashjir: 'تشجير', mamluk: 'النجمة المملوكية', zellige: 'زليج', iznik: 'إزنيق', iznik2: 'إزنيق ٢', kufic: 'كوفي' },
-  en: { tadhhib: 'Illumination', goldleaf: 'Gold leaf', tashjir: 'Floral Gilding', mamluk: 'Mamluk Star', zellige: 'Zellige', iznik: 'Iznik', iznik2: 'Iznik 2', kufic: 'Kufic' },
-  ur: { tadhhib: 'تذہیب', goldleaf: 'سونے کا ورق', tashjir: 'تشجیر', mamluk: 'مملوک ستارہ', zellige: 'کاشی کاری', iznik: 'ازنیق کاشی', iznik2: 'ازنیق کاشی ۲', kufic: 'کوفی خط' },
+  ar: { tadhhib: 'تذهيب', goldleaf: 'ورق الذهب', tashjir: 'تشجير', mamluk: 'النجمة المملوكية', zellige: 'زليج', iznik: 'إزنيق الكلاسيكي', iznik2: 'إزنيق', kufic: 'كوفي' },
+  en: { tadhhib: 'Illumination', goldleaf: 'Gold leaf', tashjir: 'Floral Gilding', mamluk: 'Mamluk Star', zellige: 'Zellige', iznik: 'Iznik · Classic', iznik2: 'Iznik', kufic: 'Kufic' },
+  ur: { tadhhib: 'تذہیب', goldleaf: 'سونے کا ورق', tashjir: 'تشجیر', mamluk: 'مملوک ستارہ', zellige: 'کاشی کاری', iznik: 'ازنیق کاشی · کلاسیک', iznik2: 'ازنیق کاشی', kufic: 'کوفی خط' },
 } as const
 const SHAPE = { ar: { post: 'منشور ٣:٤', story: 'قصة إنستغرام', square: 'مربع' }, en: { post: 'Post 3:4', story: 'Instagram story', square: 'Square' }, ur: { post: '', story: '', square: '' } } as const
 
@@ -57,7 +57,7 @@ async function throughBuilder(page: Page, lang: 'ar' | 'en' | 'ur') {
         continue
       }
       // every design's cover in the picker: twenty since add-on 0072-add163 §4 (the ten of 0072-add162 §4 beside the ten),
-      // twenty-two with «الأندلس» (add203) and «المسجد النبوي» (add204), twenty-three with «إزنيق ٢», twenty in the square
+      // twenty-two with «الأندلس» (add203) and «المسجد النبوي» (add204), twenty-three with the new «إزنيق» beside «إزنيق الكلاسيكي», twenty in the square
       await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(Number(await page.getByTestId('cards-styles').getAttribute('data-count')), { timeout: 45_000 })
       expect(Number(await page.getByTestId('cards-styles').getAttribute('data-count'))).toBe(shape === 'square' ? 20 : 23)
       // decision 72: a design whose frame does not hold the set says so on its swatch before it is chosen, and only then

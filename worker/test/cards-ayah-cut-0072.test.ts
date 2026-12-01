@@ -41,7 +41,7 @@ describe('an ayah longer than a card in the three designs: cut after a waqf mark
   // 1.1.2 (add-on 0072-add134 §1): the three of 1.1 first, then the seven of cards-styles-0072, no other; the seven's
   // cut is tested in worker/test/cards-illuminated-0072.test.ts.
   it('the three designs of 1.1, then the seven of 1.1.2, no other', () => {
-    expect(STYLES.slice(0, 11)).toEqual(['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2', 'kufic'])
+    expect(STYLES.slice(0, 11)).toEqual(['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik2', 'iznik', 'kufic'])
     // and the ten of add-on 0072-add162 §٤ after them (add-on 0072-add163 §٤): twenty
     expect(STYLES.slice(11)).toEqual(['roshan', 'ruqaa', 'night', 'mihrab', 'marble', 'desert', 'simple', 'dawn', 'oasis', 'nastaliq', 'andalus', 'madinah'])
   })

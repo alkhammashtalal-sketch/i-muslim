@@ -2181,7 +2181,7 @@ function iznikRosette(ctx: CanvasRenderingContext2D, cx: number, cy: number, r: 
   ctx.fill()
   ctx.restore()
 }
-/** The rosette's colours: «إزنيق»'s, turquoise and pink; «إزنيق ٢»'s, turquoise and white about a coral heart. */
+/** The rosette's colours: «إزنيق الكلاسيكي»'s, turquoise and pink; «إزنيق» (iznik2)'s, turquoise and white about a coral heart. */
 const IZNIK_ROSE = { even: '#4fb3bd', odd: '#b98a9a', heart: '#1f4fa0', eye: '#e8f4f5' }
 const IZNIK2_ROSE = { even: '#4fb3bd', odd: '#f2f0e8', heart: '#c4432d', eye: '#fdfcf7' }
 /** The verse rosette of Kufic Qurans (add-on 0072-add190 §1): a gold disc in a ring, red and green dots round it. */
@@ -2236,7 +2236,7 @@ const iznikSep = (ctx: CanvasRenderingContext2D, cx: number, y: number) => {
   fadeRules(ctx, cx, y, 120, 24, IZNIK_INK.rule)
   iznikRosette(ctx, cx, y, 13)
 }
-/** «إزنيق ٢»'s: the same rules, its rosette (Talal, 1 December 10:28). */
+/** «إزنيق» (iznik2)'s: the same rules, its rosette (Talal, 1 December 10:28). */
 const iznik2Sep = (ctx: CanvasRenderingContext2D, cx: number, y: number) => {
   fadeRules(ctx, cx, y, 120, 24, IZNIK_INK.rule)
   iznikRosette(ctx, cx, y, 13, IZNIK2_ROSE)
@@ -2255,7 +2255,7 @@ const COVER_ILL: Partial<Record<Style, CoverIll>> = {
   // add-on 0072-add189 §1: a small rosette over the kicker, the title on two large lines (about two and a half times),
   // the separator, «مسلم»; no number
   iznik: { titleMax: 112, lines: 2, kickPx: 40, appPx: SIGN_PX, ink: IZNIK_INK.ink, small: IZNIK_INK.turq, top: { h: 70, draw: (ctx, cx, cy) => iznikRosette(ctx, cx, cy, 24) }, under: { h: 56, draw: iznikSep } },
-  // «إزنيق ٢»: «إزنيق»'s, its rosette's colours
+  // «إزنيق» (iznik2): «إزنيق الكلاسيكي»'s, its rosette's colours
   iznik2: { titleMax: 112, lines: 2, kickPx: 40, appPx: SIGN_PX, ink: IZNIK_INK.ink, small: IZNIK_INK.turq, top: { h: 70, draw: (ctx, cx, cy) => iznikRosette(ctx, cx, cy, 24, IZNIK2_ROSE) }, under: { h: 56, draw: iznik2Sep } },
   // add-on 0072-add188 §1, §4-§6: the kicker and the title in the same Maghribi face, larger (the title about twice),
   // in the middle of the arch's opening; a small zellige star over the kicker, the separator under the title; «مسلم»
@@ -3621,7 +3621,7 @@ export type Diamond = { x: number; y: number; half: number; color: string }
 export function diamondColor(style: Style, kind: Page['kind']): string {
   const kit = kitOf(style)
   if (kit.look) return kit.look.pal.label
-  // «إزنيق ٢»: the tile's turquoise, its corner jewel over the border (Talal, 1 December 10:28: no gold on the tile)
+  // «إزنيق» (iznik2): the tile's turquoise, its corner jewel over the border (Talal, 1 December 10:28: no gold on the tile)
   if (style === 'iznik2') return '#2a9ea4'
   if (isIlluminated(style)) return ILL_GOLD
   if (style === 'manuscript') return ORN.gold

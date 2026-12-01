@@ -27,7 +27,7 @@ describe('the least sizes (add-on 0072-add162 §1)', () => {
     expect([L.minPx('body'), L.minPx('source'), L.minPx('chrome')]).toEqual([45, 34, 31])
     for (const r of ['body', 'source', 'chrome'] as const) expect((L.minPx(r) * 390) / 1080).toBeGreaterThanOrEqual(L.MIN_PT[r])
     expect(L.floorPx('source', 17)).toBe(34)
-    expect(model.STYLES.length).toBe(23) // «السدو» out, «الروشان», «الأندلس», «المسجد النبوي» in (add-ons 0072-add202 to 0072-add204), «إزنيق ٢» in (Talal, 1 December 10:28)
+    expect(model.STYLES.length).toBe(23) // «السدو» out, «الروشان», «الأندلس», «المسجد النبوي» in (add-ons 0072-add202 to 0072-add204), the whole Iznik frame in (Talal, 1 December 10:28)
     for (const st of model.STYLES)
       for (const sh of model.SHAPES)
         for (const size of ['normal', 'large', 'larger'] as const) {
@@ -125,7 +125,7 @@ describe('nothing left out (add-ons 0072-add162 §2, 0072-add163 §٤)', () => {
     // 27 → 28, measured with the data after a1a73b172)
     const WINDOW: Partial<Record<Style, number>> = { tadhhib: 76, goldleaf: 71, tashjir: 80, mamluk: 60, zellige: 79, iznik: 84, iznik2: 84, night: 49, marble: 31, manuscript: 0, paper: 0, geometry: 0, kufic: 24, mihrab: 26, desert: 17, oasis: 25, roshan: 31, andalus: 55, madinah: 28 }
     for (const style of model.STYLES) expect(count[style] ?? 0, style).toBeLessThanOrEqual(WINDOW[style] ?? 12)
-    // «إزنيق ٢» (Talal, 1 December 10:28): «إزنيق»'s window point for point, so the very same count, never more
+    // the new «إزنيق» (iznik2, Talal 1 December 10:28 and 15:32): «إزنيق الكلاسيكي»'s window point for point, so the very same count
     expect(count.iznik2 ?? 0).toBe(count.iznik ?? 0)
   }, 600_000)
 })

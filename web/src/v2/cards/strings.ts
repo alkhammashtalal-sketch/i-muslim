@@ -4,7 +4,7 @@
 import type { Lang } from '../../../../shared/api'
 import { withPacks } from '../../i18n/pack-core'
 import type { BaseLang } from '../../../../shared/langs'
-import { numberLocale } from '../../i18n/digits'
+import { APP_ICON_TEXT } from '../../native/app-icon-strings'
 import type { Style } from './model'
 
 export type CardsStrings = {
@@ -828,18 +828,16 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
 export const CARDS: Record<Lang, CardsStrings> = withPacks<CardsStrings>('web/src/v2/cards/strings.ts#CARDS', CARDS_BASE)
 
 export const cardsStrings = (lang: string): CardsStrings => CARDS[lang as Lang] ?? CARDS.ar
-/** A design's name. «إزنيق ٢» (Talal, 1 December 10:28: «إزنيق» bettered, its old frame kept as a choice) is «إزنيق»'s
- *  own name and the number 2 in the interface's digits, as «المخطوطة المذهّبة ٢» and «السماء الممتدّة ٢» are named: no
- *  new word to translate. */
+/** A design's name. Talal, 1 December 15:32 (relay/w1/go.md, item 2): the whole frame (`iznik2`) takes «إزنيق»'s
+ *  place and name, and the first design (`iznik`, kept as a choice, a reader's saved choice untouched) is «إزنيق
+ *  الكلاسيكي». Outside Arabic it is named from two strings every language already has: «Iznik» and the app icon's
+ *  «Classic» («Iznik · Classic»), as the first forms of the home are («… · الأصلي»): no new translation. */
 export const styleName = (s: CardsStrings, st: Style, lang: string): string => {
-  if (st !== 'iznik2') return s[st]
-  let two = '2'
-  try {
-    two = new Intl.NumberFormat(numberLocale(lang), { useGrouping: false }).format(2)
-  } catch {
-    // the Latin digit
-  }
-  return `${s.iznik} ${two}`
+  if (st === 'iznik2') return s.iznik
+  if (st !== 'iznik') return s[st]
+  if (lang.split('-')[0] === 'ar') return `${s.iznik} الكلاسيكي`
+  const icon = (APP_ICON_TEXT as Record<string, { names: { classic: string } } | undefined>)[lang] ?? APP_ICON_TEXT.en
+  return `${s.iznik} · ${icon.names.classic}`
 }
 export const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k: string) => String(v[k] ?? `{${k}}`))
 

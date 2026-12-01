@@ -1199,7 +1199,7 @@ function iznikShape(shape: Shape, W: number, H: number, style: 'iznik' | 'iznik2
     rule: I.turqLight,
     key: `text|${shape}`,
     draw(ctx, W, H) {
-      // «إزنيق ٢» (Talal, 1 December 10:28): the same window, its lines at their places, in the whole frame
+      // «إزنيق» (iznik2) (Talal, 1 December 10:28): the same window, its lines at their places, in the whole frame
       if (style === 'iznik2') {
         const pearls: P[] = []
         for (let i = 0; i < n; i++) {

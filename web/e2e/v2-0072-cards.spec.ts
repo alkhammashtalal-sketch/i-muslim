@@ -70,7 +70,7 @@ async function allForms(page: Page, base: string, lang: 'ar' | 'en' = 'ar') {
       await expect(sheet.getByRole('radio', { name: styles[style], exact: true })).toHaveAttribute('aria-checked', 'true')
       // Each design's choice shows its cover.
       // the twenty-two designs' covers (the twenty of add-on 0072-add163 §٤, «الأندلس» of add203 and «المسجد النبوي» of
-      // add204, and «إزنيق ٢»: twenty-three; this spec walks the ten it has always walked), twenty in the square (decision 72)
+      // add204, and the new «إزنيق» beside «إزنيق الكلاسيكي»: twenty-three; this spec walks the ten it has always walked), twenty in the square (decision 72)
       await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(shape === 'square' ? 20 : 23, { timeout: 90_000 })
       const strip = page.getByTestId('cards-preview')
       await expect(strip).toHaveAttribute('data-shape', shape)

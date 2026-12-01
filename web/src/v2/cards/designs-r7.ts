@@ -1100,7 +1100,7 @@ export function iznikGround(ctx: CanvasRenderingContext2D, W: number, H: number,
   ctx.strokeRect(BORDER + 4.5, BORDER + 4.5, W - 2 * BORDER - 9, H - 2 * BORDER - 9)
 }
 
-// MARK: - D2. «إزنيق ٢»
+// MARK: - D2. «إزنيق» (iznik2)
 
 // Talal, 1 December 10:28 (relay/w1/go.md): «لا بالنسبة للتصميم حسنه، لا تخليه زي ما هو.» The tile of «إزنيق» made a
 // whole frame: a cobalt border with its white running scroll all round, a guard of the bole's coral red, a band of the
@@ -1111,7 +1111,7 @@ export function iznikGround(ctx: CanvasRenderingContext2D, W: number, H: number,
 // «إزنيق»'s own, point for point, and their cobalt field the same colour: the text's room, place and ground unchanged
 // (./templates.ts). Drawn by code, every motif its own measured path; no person and no animal.
 
-/** «إزنيق ٢»'s colours: the cobalt field of «إزنيق» (the text's ground, unchanged); the tile's white; cobalt, turquoise
+/** «إزنيق» (iznik2)'s colours: the cobalt field of «إزنيق الكلاسيكي» (the text's ground, unchanged); the tile's white; cobalt, turquoise
  *  and the emerald of the saz leaves; the bole's coral red in touches (the guard, a hairline in the window's edge, the
  *  carnations, the pomegranates' seeds, a rosette's heart); every shape outlined in the tile's near-black. */
 export const I2 = { field: I.cobalt, ground: '#f5f3ec', cobalt: '#173f86', blue: '#2b63b0', turq: '#2a9ea4', turqLight: '#93d3cf', red: '#c4432d', green: '#2f7d50', greenDark: '#1c5233', line: '#15191d', white: '#fdfcf7' }
@@ -1119,7 +1119,7 @@ export const I2 = { field: I.cobalt, ground: '#f5f3ec', cobalt: '#173f86', blue:
  *  edges) and the band's inner rule. */
 export const F2 = { border: 46, guard: 52, band0: 58, band1: 136, rule: 141 }
 
-/** The motifs of «إزنيق ٢», each in a unit box (its base at the origin, its head up to y = −1), drawn at a place, size
+/** The motifs of «إزنيق» (iznik2), each in a unit box (its base at the origin, its head up to y = −1), drawn at a place, size
  *  and turn by `at`; outlines in card px whatever the size. */
 export function iznikMotifs(ctx: CanvasRenderingContext2D) {
   let unit = 1
@@ -1330,7 +1330,7 @@ export function iznikMotifs(ctx: CanvasRenderingContext2D) {
   return { at, ink, hair, dot, tulip, carnation, pomegranate, rosette, saz, palmette, get unit() { return unit } }
 }
 
-/** «إزنيق ٢»'s tile: the ground, the band of the running scroll down every side, the corner pieces (`kind`: the text
+/** «إزنيق» (iznik2)'s tile: the ground, the band of the running scroll down every side, the corner pieces (`kind`: the text
  *  card's quarter medallions; the cover's, with their sprays, kept clear of its oval `oval` [a, b] round C), the window
  *  or the oval (`cartouche`, drawn over the field), and over all the border, its scroll, the guard and the rules. */
 export function iznikFrame(ctx: CanvasRenderingContext2D, W: number, H: number, kind: 'cover' | 'text', C: P, oval: [number, number] | null, cartouche: (ctx: CanvasRenderingContext2D) => void) {
@@ -1621,7 +1621,7 @@ export function iznikFrame(ctx: CanvasRenderingContext2D, W: number, H: number, 
   ctx.restore()
 }
 
-/** The lobed edge of «إزنيق ٢»'s window and oval: «إزنيق»'s three lobed lines at their places, in the new colours — a
+/** The lobed edge of «إزنيق» (iznik2)'s window and oval: «إزنيق الكلاسيكي»'s three lobed lines at their places, in the new colours — a
  *  turquoise band with a white pearl in each lobe, a band of the tile's white with the coral hairline in it, and the
  *  cobalt field. `lobed(o, depth)` traces a lobed line `o` px out from the frame's own line; `pearl(i)` the middle of
  *  lobe i, 24 px out; `n` lobes. */

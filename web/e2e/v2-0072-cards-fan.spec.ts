@@ -242,7 +242,7 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
     const group = page.getByTestId('cards-styles')
     await expect(page.locator('.cd-pick-title')).toHaveText('اختر تصميمك')
     // twenty-two designs: the twenty, «الأندلس» (add-on 0072-add203) and «المدينة» (add-on 0072-add204) after them
-    // (cards/model.ts STYLES); the test said twenty from before those two; twenty-three with «إزنيق ٢» (Talal, 1 December)
+    // (cards/model.ts STYLES); the test said twenty from before those two; twenty-three with the new «إزنيق» beside «إزنيق الكلاسيكي» (Talal, 1 December)
     await expect(group.getByRole('radio')).toHaveCount(23)
     await expect(group.locator('img')).toHaveCount(23, { timeout: 90_000 })
     // each: its middle card an <img> (drawSwatch), the two beside it CSS backgrounds of its own card
@@ -270,13 +270,13 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
       await no.first().scrollIntoViewIfNeeded()
       await page.locator('.cd-pick').screenshot({ path: path.join(SHOTS, 'strip-nofit-ar-390.png') })
     }
-    // the square: twenty (the twenty-three without «زليج», «إزنيق» and «إزنيق ٢», CardsSheet.tsx NOT_SQUARE)
+    // the square: twenty (the twenty-three without «زليج», «إزنيق» and «إزنيق الكلاسيكي», CardsSheet.tsx NOT_SQUARE)
     await page.locator('.cd-pick .rd-tabs').first().getByRole('tab').nth(3).click()
     await expect(group).toHaveAttribute('data-count', '20')
     const names = await group.locator('.cd-style-name').allTextContents()
     expect(names).not.toContain('زليج')
     expect(names).not.toContain('إزنيق')
-    expect(names).not.toContain('إزنيق ٢')
+    expect(names).not.toContain('إزنيق الكلاسيكي')
   })
 })
 
