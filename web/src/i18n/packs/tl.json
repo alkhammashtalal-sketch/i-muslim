@@ -39,6 +39,7 @@
    "web/src/i18n#STRINGS/tafsirSaadi",
    "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS/dir",
    "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS/pageRef",
+   "web/src/library/strings-library.ts#LIB/groups.hadith",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
    "web/src/native/alert-strings.ts#ALERT_TEXT/minutes",

@@ -137,8 +137,15 @@ function resolve(b) {
   }
   out.editions = (out.editions ?? []).map(({ item: _i, ...e }) => e)
   delete out.item
-  delete out.lang
-  return Object.fromEntries(Object.entries(out).filter(([, v]) => v !== undefined))
+  // Flat fields, not language-keyed objects: titles and names are the books' own, never interface strings to translate.
+  const own = b.lang ?? 'ar'
+  const flat = (t, k) => {
+    if (!t) return {}
+    const first = t[own] ?? t.ar ?? Object.values(t)[0]
+    return { [k]: first, ...(t.en && t.en !== first ? { [`${k}En`]: t.en } : {}) }
+  }
+  const r = { id: out.id, group: out.group, ...(own !== 'ar' ? { lang: own } : {}), ...flat(out.title, 'title'), ...flat(out.author, 'author'), ...flat(out.publisher, 'publisher'), url: out.url, ...(out.reader ? { reader: out.reader } : {}), editions: out.editions, uses: out.uses }
+  return Object.fromEntries(Object.entries(r).filter(([, v]) => v !== undefined))
 }
 
 const library = {

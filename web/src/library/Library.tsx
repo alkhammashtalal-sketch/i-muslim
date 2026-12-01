@@ -17,19 +17,18 @@ import '../v2/sources/sources.css'
 import { LibraryTabs } from './LibraryTabs'
 import { LIB, type LibStrings } from './strings-library'
 
-type Text = Partial<Record<string, string>>
 export type Edition = { lang: string; title: string; by?: string; url: string; file?: string }
-export type Book = { id: string; group: keyof LibStrings['groups']; title: Text; author?: Text; publisher?: Text; url: string; reader?: string; editions: Edition[]; uses?: string[] }
+export type Book = { id: string; group: keyof LibStrings['groups']; lang?: string; title: string; titleEn?: string; author?: string; authorEn?: string; publisher?: string; publisherEn?: string; url: string; reader?: string; editions: Edition[]; uses?: string[] }
 export const BOOKS = data.books as unknown as Book[]
 export const GROUPS = data.groups as (keyof LibStrings['groups'])[]
 
 const RTL = new Set(['ar', 'ur', 'fa', 'ps', 'ku', 'ug', 'sd'])
 const dirOf = (l: string) => (RTL.has(l) ? 'rtl' : 'ltr')
-/** A registry text in the interface language, else English, else the book's own (Arabic, or its one language). */
-function inLang(t: Text | undefined, lang: Lang): { text: string; lang: string } | null {
-  if (!t) return null
-  for (const l of [lang, 'en', 'ar', ...Object.keys(t)]) if (t[l]) return { text: t[l]!, lang: l }
-  return null
+/** The book's own words (Arabic, or its one language) in the Arabic interface or where there is no English form;
+ *  else the English form the book or its site gives (a name in Latin letters, the same in every language). */
+function pick(own: string | undefined, en: string | undefined, bookLang: string, lang: Lang): { text: string; lang: string } | null {
+  if (!own) return null
+  return lang === 'ar' || !en ? { text: own, lang: bookLang } : { text: en, lang: 'en' }
 }
 const host = (url: string) => {
   try {
@@ -52,21 +51,20 @@ function BookCard({ b, focus }: { b: Book; focus: boolean }) {
     ref.current.scrollIntoView({ block: 'center' })
     ref.current.focus({ preventScroll: true })
   }, [focus])
-  const own = b.title.ar ? { text: b.title.ar, lang: 'ar' } : inLang(b.title, lang)
-  const second = b.title.ar && lang !== 'ar' ? inLang({ ...b.title, ar: undefined }, lang) : null
-  const author = inLang(b.author, lang)
-  const publisher = inLang(b.publisher, lang)
+  const bl = b.lang ?? 'ar'
+  const own = { text: b.title, lang: bl }
+  const second = lang !== 'ar' && b.titleEn ? { text: b.titleEn, lang: 'en' } : null
+  const author = pick(b.author, b.authorEn, bl, lang)
+  const publisher = pick(b.publisher, b.publisherEn, bl, lang)
   const mine = b.editions.filter((e) => e.lang === content && content !== 'ar')
   const others = b.editions.filter((e) => e.lang !== content)
   return (
     <article ref={ref} className={`lib-book${focus ? ' is-focus' : ''}`} id={`book-${b.id}`} tabIndex={-1} data-testid="library-book" data-book={b.id} aria-labelledby={`book-${b.id}-t`}>
       <h3 id={`book-${b.id}-t`} className="lib-title">
-        {own && (
-          <span lang={own.lang} dir={dirOf(own.lang)}>
-            {own.text}
-          </span>
-        )}
-        {second && second.text !== own?.text && (
+        <span lang={own.lang} dir={dirOf(own.lang)}>
+          {own.text}
+        </span>
+        {second && second.text !== own.text && (
           <span className="lib-title-2" lang={second.lang} dir={dirOf(second.lang)}>
             {second.text}
           </span>

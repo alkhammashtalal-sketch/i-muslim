@@ -14,62 +14,44 @@
   {
    "id": "mushaf",
    "group": "quran",
-   "title": {
-    "ar": "المصحف الشريف",
-    "en": "The Noble Quran"
-   },
-   "author": {
-    "ar": "نص مصحف المدينة النبوية، رواية حفص عن عاصم",
-    "en": "The Madinah Mushaf text, Hafs from Asim"
-   },
-   "publisher": {
-    "ar": "جامعة الملك سعود، مشروع آيات؛ ومجمع الملك فهد لطباعة المصحف الشريف",
-    "en": "King Saud University, the Ayat project; King Fahd Complex for the Printing of the Holy Quran"
-   },
+   "title": "المصحف الشريف",
+   "titleEn": "The Noble Quran",
+   "author": "نص مصحف المدينة النبوية، رواية حفص عن عاصم",
+   "authorEn": "The Madinah Mushaf text, Hafs from Asim",
+   "publisher": "جامعة الملك سعود، مشروع آيات؛ ومجمع الملك فهد لطباعة المصحف الشريف",
+   "publisherEn": "King Saud University, the Ayat project; King Fahd Complex for the Printing of the Holy Quran",
    "url": "https://quran.ksu.edu.sa/",
    "reader": "/quran",
+   "editions": [],
    "uses": [
     "quran"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "muyassar",
    "group": "quran",
-   "title": {
-    "ar": "التفسير الميسر",
-    "en": "At-Tafsir al-Muyassar"
-   },
-   "author": {
-    "ar": "نخبة من العلماء",
-    "en": "A group of scholars"
-   },
-   "publisher": {
-    "ar": "مجمع الملك فهد لطباعة المصحف الشريف، عبر مشروع آيات",
-    "en": "King Fahd Complex, via the Ayat project"
-   },
+   "title": "التفسير الميسر",
+   "titleEn": "At-Tafsir al-Muyassar",
+   "author": "نخبة من العلماء",
+   "authorEn": "A group of scholars",
+   "publisher": "مجمع الملك فهد لطباعة المصحف الشريف، عبر مشروع آيات",
+   "publisherEn": "King Fahd Complex, via the Ayat project",
    "url": "https://quran.ksu.edu.sa/tafseer/muyassar/sura1-aya1.html",
    "reader": "/quran",
+   "editions": [],
    "uses": [
     "tafsir"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "saadi",
    "group": "quran",
-   "title": {
-    "ar": "تيسير الكريم الرحمن في تفسير كلام المنان",
-    "en": "Taysir al-Karim ar-Rahman (Tafsir as-Saʿdi)"
-   },
-   "author": {
-    "ar": "عبد الرحمن بن ناصر السعدي",
-    "en": "Abd ar-Rahman ibn Nasir as-Saʿdi"
-   },
-   "publisher": {
-    "ar": "مشروع آيات، جامعة الملك سعود",
-    "en": "The Ayat project, King Saud University"
-   },
+   "title": "تيسير الكريم الرحمن في تفسير كلام المنان",
+   "titleEn": "Taysir al-Karim ar-Rahman (Tafsir as-Saʿdi)",
+   "author": "عبد الرحمن بن ناصر السعدي",
+   "authorEn": "Abd ar-Rahman ibn Nasir as-Saʿdi",
+   "publisher": "مشروع آيات، جامعة الملك سعود",
+   "publisherEn": "The Ayat project, King Saud University",
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya1.html",
    "reader": "/quran",
    "editions": [
@@ -112,18 +94,12 @@
   {
    "id": "katheer",
    "group": "quran",
-   "title": {
-    "ar": "تفسير القرآن العظيم",
-    "en": "Tafsir al-Quran al-ʿAzim (Tafsir Ibn Kathir)"
-   },
-   "author": {
-    "ar": "ابن كثير",
-    "en": "Ibn Kathir"
-   },
-   "publisher": {
-    "ar": "مشروع آيات، جامعة الملك سعود",
-    "en": "The Ayat project, King Saud University"
-   },
+   "title": "تفسير القرآن العظيم",
+   "titleEn": "Tafsir al-Quran al-ʿAzim (Tafsir Ibn Kathir)",
+   "author": "ابن كثير",
+   "authorEn": "Ibn Kathir",
+   "publisher": "مشروع آيات، جامعة الملك سعود",
+   "publisherEn": "The Ayat project, King Saud University",
    "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya1.html",
    "reader": "/quran",
    "editions": [
@@ -142,39 +118,27 @@
   {
    "id": "tabari",
    "group": "quran",
-   "title": {
-    "ar": "جامع البيان عن تأويل آي القرآن",
-    "en": "Jamiʿ al-Bayan (Tafsir at-Tabari)"
-   },
-   "author": {
-    "ar": "ابن جرير الطبري",
-    "en": "Ibn Jarir at-Tabari"
-   },
-   "publisher": {
-    "ar": "مشروع آيات، جامعة الملك سعود",
-    "en": "The Ayat project, King Saud University"
-   },
+   "title": "جامع البيان عن تأويل آي القرآن",
+   "titleEn": "Jamiʿ al-Bayan (Tafsir at-Tabari)",
+   "author": "ابن جرير الطبري",
+   "authorEn": "Ibn Jarir at-Tabari",
+   "publisher": "مشروع آيات، جامعة الملك سعود",
+   "publisherEn": "The Ayat project, King Saud University",
    "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura1-aya1.html",
+   "editions": [],
    "uses": [
     "names"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "mukhtasar",
    "group": "quran",
-   "title": {
-    "ar": "المختصر في تفسير القرآن الكريم",
-    "en": "Al-Mukhtasar in the Tafsir of the Noble Quran"
-   },
-   "author": {
-    "ar": "مركز تفسير للدراسات القرآنية",
-    "en": "Tafsir Center for Quranic Studies"
-   },
-   "publisher": {
-    "ar": "موسوعة القرآن الكريم",
-    "en": "The Noble Quran Encyclopedia"
-   },
+   "title": "المختصر في تفسير القرآن الكريم",
+   "titleEn": "Al-Mukhtasar in the Tafsir of the Noble Quran",
+   "author": "مركز تفسير للدراسات القرآنية",
+   "authorEn": "Tafsir Center for Quranic Studies",
+   "publisher": "موسوعة القرآن الكريم",
+   "publisherEn": "The Noble Quran Encyclopedia",
    "url": "https://quranenc.com/ar/browse/arabic_mokhtasar",
    "editions": [
     {
@@ -280,39 +244,26 @@
   {
    "id": "tuhfa",
    "group": "quran",
-   "title": {
-    "ar": "تحفة الأطفال والغلمان في تجويد القرآن",
-    "en": "Tuhfat al-Atfal"
-   },
-   "author": {
-    "ar": "سليمان بن حسين الجمزوري",
-    "en": "Sulayman al-Jamzuri"
-   },
-   "publisher": {
-    "ar": "المكتبة الشاملة",
-    "en": "Al-Maktaba al-Shamela"
-   },
+   "title": "تحفة الأطفال والغلمان في تجويد القرآن",
+   "titleEn": "Tuhfat al-Atfal",
+   "author": "سليمان بن حسين الجمزوري",
+   "authorEn": "Sulayman al-Jamzuri",
+   "publisher": "المكتبة الشاملة",
+   "publisherEn": "Al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/9632",
+   "editions": [],
    "uses": [
     "lessons"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "tajweed-ih",
    "group": "quran",
-   "title": {
-    "ar": "كتب التجويد المترجمة",
-    "en": "Tajweed books in translation"
-   },
-   "author": {
-    "ar": "لكل كتاب مؤلفه ومترجمه",
-    "en": "Each book by its author and translator"
-   },
-   "publisher": {
-    "ar": "IslamHouse.com",
-    "en": "IslamHouse.com"
-   },
+   "title": "كتب التجويد المترجمة",
+   "titleEn": "Tajweed books in translation",
+   "author": "لكل كتاب مؤلفه ومترجمه",
+   "authorEn": "Each book by its author and translator",
+   "publisher": "IslamHouse.com",
    "url": "https://islamhouse.com/ar/category/152181/",
    "editions": [
     {
@@ -403,18 +354,11 @@
   {
    "id": "hadeethenc",
    "group": "hadith",
-   "title": {
-    "ar": "موسوعة الأحاديث النبوية المترجمة",
-    "en": "Encyclopedia of Translated Prophetic Hadiths"
-   },
-   "author": {
-    "ar": "مركز رواد الترجمة",
-    "en": "Rowad Translation Center"
-   },
-   "publisher": {
-    "ar": "hadeethenc.com",
-    "en": "hadeethenc.com"
-   },
+   "title": "موسوعة الأحاديث النبوية المترجمة",
+   "titleEn": "Encyclopedia of Translated Prophetic Hadiths",
+   "author": "مركز رواد الترجمة",
+   "authorEn": "Rowad Translation Center",
+   "publisher": "hadeethenc.com",
    "url": "https://hadeethenc.com/",
    "editions": [
     {
@@ -708,18 +652,11 @@
   {
    "id": "riyad",
    "group": "hadith",
-   "title": {
-    "ar": "رياض الصالحين",
-    "en": "Riyad as-Salihin"
-   },
-   "author": {
-    "ar": "يحيى بن شرف النووي",
-    "en": "Imam an-Nawawi"
-   },
-   "publisher": {
-    "ar": "IslamHouse.com",
-    "en": "IslamHouse.com"
-   },
+   "title": "رياض الصالحين",
+   "titleEn": "Riyad as-Salihin",
+   "author": "يحيى بن شرف النووي",
+   "authorEn": "Imam an-Nawawi",
+   "publisher": "IslamHouse.com",
    "url": "https://islamhouse.com/ar/books/111275/",
    "reader": "/today/riyad",
    "editions": [
@@ -752,18 +689,11 @@
   {
    "id": "forty",
    "group": "hadith",
-   "title": {
-    "ar": "الأربعون النووية",
-    "en": "An-Nawawi’s Forty Hadith"
-   },
-   "author": {
-    "ar": "يحيى بن شرف النووي",
-    "en": "Imam an-Nawawi"
-   },
-   "publisher": {
-    "ar": "IslamHouse.com",
-    "en": "IslamHouse.com"
-   },
+   "title": "الأربعون النووية",
+   "titleEn": "An-Nawawi’s Forty Hadith",
+   "author": "يحيى بن شرف النووي",
+   "authorEn": "Imam an-Nawawi",
+   "publisher": "IslamHouse.com",
    "url": "https://islamhouse.com/ar/books/340528/",
    "reader": "/today/forty",
    "editions": [
@@ -822,18 +752,11 @@
   {
    "id": "bulugh",
    "group": "hadith",
-   "title": {
-    "ar": "بلوغ المرام من أدلة الأحكام",
-    "en": "Bulugh al-Maram"
-   },
-   "author": {
-    "ar": "ابن حجر العسقلاني",
-    "en": "Ibn Hajar al-ʿAsqalani"
-   },
-   "publisher": {
-    "ar": "IslamHouse.com",
-    "en": "IslamHouse.com"
-   },
+   "title": "بلوغ المرام من أدلة الأحكام",
+   "titleEn": "Bulugh al-Maram",
+   "author": "ابن حجر العسقلاني",
+   "authorEn": "Ibn Hajar al-ʿAsqalani",
+   "publisher": "IslamHouse.com",
    "url": "https://islamhouse.com/fa/books/255802/",
    "editions": [
     {
@@ -851,40 +774,28 @@
   {
    "id": "qudsi",
    "group": "hadith",
-   "title": {
-    "ar": "الصحيح المسند من الأحاديث القدسية",
-    "en": "As-Sahih al-Musnad min al-Ahadith al-Qudsiyya"
-   },
-   "author": {
-    "ar": "مصطفى العدوي",
-    "en": "Mustafa al-ʿAdawi"
-   },
-   "publisher": {
-    "ar": "دار الصحابة للتراث، عبر المكتبة الشاملة",
-    "en": "Dar as-Sahaba, via al-Maktaba al-Shamela"
-   },
+   "title": "الصحيح المسند من الأحاديث القدسية",
+   "titleEn": "As-Sahih al-Musnad min al-Ahadith al-Qudsiyya",
+   "author": "مصطفى العدوي",
+   "authorEn": "Mustafa al-ʿAdawi",
+   "publisher": "دار الصحابة للتراث، عبر المكتبة الشاملة",
+   "publisherEn": "Dar as-Sahaba, via al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/9230",
    "reader": "/today/qudsi/1",
+   "editions": [],
    "uses": [
     "qudsi"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "hisn",
    "group": "adhkar",
-   "title": {
-    "ar": "حصن المسلم من أذكار الكتاب والسنة",
-    "en": "Fortress of the Muslim (Hisn al-Muslim)"
-   },
-   "author": {
-    "ar": "سعيد بن علي بن وهف القحطاني",
-    "en": "Saʿid ibn ʿAli ibn Wahf al-Qahtani"
-   },
-   "publisher": {
-    "ar": "موقع المؤلف وIslamHouse.com",
-    "en": "The author’s site and IslamHouse.com"
-   },
+   "title": "حصن المسلم من أذكار الكتاب والسنة",
+   "titleEn": "Fortress of the Muslim (Hisn al-Muslim)",
+   "author": "سعيد بن علي بن وهف القحطاني",
+   "authorEn": "Saʿid ibn ʿAli ibn Wahf al-Qahtani",
+   "publisher": "موقع المؤلف وIslamHouse.com",
+   "publisherEn": "The author’s site and IslamHouse.com",
    "url": "https://binwahaf.com/",
    "reader": "/today/adhkar",
    "editions": [
@@ -1204,16 +1115,9 @@
   {
    "id": "dhikr-bn",
    "group": "adhkar",
-   "uses": [
-    "adhkar"
-   ],
-   "title": {
-    "bn": "মুমিনের দুআ"
-   },
-   "publisher": {
-    "ar": "IslamHouse.com",
-    "en": "IslamHouse.com"
-   },
+   "lang": "bn",
+   "title": "মুমিনের দুআ",
+   "publisher": "IslamHouse.com",
    "url": "https://islamhouse.com/bn/books/2838069/",
    "editions": [
     {
@@ -1221,24 +1125,18 @@
      "title": "মুমিনের দুআ",
      "url": "https://islamhouse.com/bn/books/2838069/"
     }
+   ],
+   "uses": [
+    "adhkar"
    ]
   },
   {
    "id": "dhikr-yo",
    "group": "adhkar",
-   "uses": [
-    "adhkar"
-   ],
-   "title": {
-    "yo": "AWON ADUA TI WON JE AABO FUN MUSULUMI LATI INU AL-QUR’AANI ATI SUNNA"
-   },
-   "author": {
-    "yo": "Sa’id Bn Ali Bn Wahf Al-Qahtaani"
-   },
-   "publisher": {
-    "ar": "IslamHouse.com",
-    "en": "IslamHouse.com"
-   },
+   "lang": "yo",
+   "title": "AWON ADUA TI WON JE AABO FUN MUSULUMI LATI INU AL-QUR’AANI ATI SUNNA",
+   "author": "Sa’id Bn Ali Bn Wahf Al-Qahtaani",
+   "publisher": "IslamHouse.com",
    "url": "https://islamhouse.com/yo/books/2835436/",
    "editions": [
     {
@@ -1247,24 +1145,18 @@
      "by": "Sa’id Bn Ali Bn Wahf Al-Qahtaani",
      "url": "https://islamhouse.com/yo/books/2835436/"
     }
+   ],
+   "uses": [
+    "adhkar"
    ]
   },
   {
    "id": "dhikr-es",
    "group": "adhkar",
-   "uses": [
-    "adhkar"
-   ],
-   "title": {
-    "es": "Magnificas Reliquias"
-   },
-   "author": {
-    "es": "Abdul Aziz ibn Abdullah ibn Baaz"
-   },
-   "publisher": {
-    "ar": "IslamHouse.com",
-    "en": "IslamHouse.com"
-   },
+   "lang": "es",
+   "title": "Magnificas Reliquias",
+   "author": "Abdul Aziz ibn Abdullah ibn Baaz",
+   "publisher": "IslamHouse.com",
    "url": "https://islamhouse.com/es/books/324616/",
    "editions": [
     {
@@ -1273,23 +1165,20 @@
      "by": "Abdul Aziz ibn Abdullah ibn Baaz",
      "url": "https://islamhouse.com/es/books/324616/"
     }
+   ],
+   "uses": [
+    "adhkar"
    ]
   },
   {
    "id": "asma-saadi",
    "group": "names",
-   "title": {
-    "ar": "تفسير أسماء الله الحسنى",
-    "en": "Tafsir Asmaʾ Allah al-Husna"
-   },
-   "author": {
-    "ar": "عبد الرحمن بن ناصر السعدي",
-    "en": "Abd ar-Rahman ibn Nasir as-Saʿdi"
-   },
-   "publisher": {
-    "ar": "المكتبة الشاملة",
-    "en": "Al-Maktaba al-Shamela"
-   },
+   "title": "تفسير أسماء الله الحسنى",
+   "titleEn": "Tafsir Asmaʾ Allah al-Husna",
+   "author": "عبد الرحمن بن ناصر السعدي",
+   "authorEn": "Abd ar-Rahman ibn Nasir as-Saʿdi",
+   "publisher": "المكتبة الشاملة",
+   "publisherEn": "Al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/10090",
    "reader": "/today/names",
    "editions": [
@@ -1313,18 +1202,12 @@
   {
    "id": "qawaid-muthla",
    "group": "names",
-   "title": {
-    "ar": "القواعد المثلى في صفات الله وأسمائه الحسنى",
-    "en": "Al-Qawaʿid al-Muthla"
-   },
-   "author": {
-    "ar": "محمد بن صالح العثيمين",
-    "en": "Muhammad ibn Salih al-ʿUthaymin"
-   },
-   "publisher": {
-    "ar": "المكتبة الشاملة",
-    "en": "Al-Maktaba al-Shamela"
-   },
+   "title": "القواعد المثلى في صفات الله وأسمائه الحسنى",
+   "titleEn": "Al-Qawaʿid al-Muthla",
+   "author": "محمد بن صالح العثيمين",
+   "authorEn": "Muhammad ibn Salih al-ʿUthaymin",
+   "publisher": "المكتبة الشاملة",
+   "publisherEn": "Al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/8874",
    "editions": [
     {
@@ -1366,19 +1249,10 @@
   {
    "id": "names-qahtani",
    "group": "names",
-   "uses": [
-    "names"
-   ],
-   "title": {
-    "fa": "شرح اسمای حسنی در پرتو قرآن و سنت"
-   },
-   "author": {
-    "fa": "سعيد بن علي بن وهف القحطاني · محمد گل گمشادزهی"
-   },
-   "publisher": {
-    "ar": "IslamHouse.com",
-    "en": "IslamHouse.com"
-   },
+   "lang": "fa",
+   "title": "شرح اسمای حسنی در پرتو قرآن و سنت",
+   "author": "سعيد بن علي بن وهف القحطاني · محمد گل گمشادزهی",
+   "publisher": "IslamHouse.com",
    "url": "https://islamhouse.com/fa/books/255829/",
    "editions": [
     {
@@ -1387,24 +1261,18 @@
      "by": "سعيد بن علي بن وهف القحطاني · محمد گل گمشادزهی",
      "url": "https://islamhouse.com/fa/books/255829/"
     }
+   ],
+   "uses": [
+    "names"
    ]
   },
   {
    "id": "names-tuwaijri-ja",
    "group": "names",
-   "uses": [
-    "names"
-   ],
-   "title": {
-    "ja": "アッラーの美名"
-   },
-   "author": {
-    "ja": "ムハンマド・ブン・イブラーヒーム・アッ＝トゥワイジリー · サイード佐藤"
-   },
-   "publisher": {
-    "ar": "IslamHouse.com",
-    "en": "IslamHouse.com"
-   },
+   "lang": "ja",
+   "title": "アッラーの美名",
+   "author": "ムハンマド・ブン・イブラーヒーム・アッ＝トゥワイジリー · サイード佐藤",
+   "publisher": "IslamHouse.com",
    "url": "https://islamhouse.com/ja/books/2816969/",
    "editions": [
     {
@@ -1413,24 +1281,18 @@
      "by": "ムハンマド・ブン・イブラーヒーム・アッ＝トゥワイジリー · サイード佐藤",
      "url": "https://islamhouse.com/ja/books/2816969/"
     }
+   ],
+   "uses": [
+    "names"
    ]
   },
   {
    "id": "names-tuwaijri-si",
    "group": "names",
-   "uses": [
-    "names"
-   ],
-   "title": {
-    "si": "මුහ්තසර් අල්-ෆික්හුල් ඉස්ලාම් පිටුව 54 – 65"
-   },
-   "author": {
-    "si": "මුහම්මද් ඉබ්නු ඉබ්‍රාහීම් අත්-තුවයිජිරී · මාහිර් රම්ඩීන්"
-   },
-   "publisher": {
-    "ar": "IslamHouse.com",
-    "en": "IslamHouse.com"
-   },
+   "lang": "si",
+   "title": "මුහ්තසර් අල්-ෆික්හුල් ඉස්ලාම් පිටුව 54 – 65",
+   "author": "මුහම්මද් ඉබ්නු ඉබ්‍රාහීම් අත්-තුවයිජිරී · මාහිර් රම්ඩීන්",
+   "publisher": "IslamHouse.com",
    "url": "https://islamhouse.com/si/books/736004/",
    "editions": [
     {
@@ -1439,24 +1301,18 @@
      "by": "මුහම්මද් ඉබ්නු ඉබ්‍රාහීම් අත්-තුවයිජිරී · මාහිර් රම්ඩීන්",
      "url": "https://islamhouse.com/si/books/736004/"
     }
+   ],
+   "uses": [
+    "names"
    ]
   },
   {
    "id": "names-tl",
    "group": "names",
-   "uses": [
-    "names"
-   ],
-   "title": {
-    "tl": "Ang mga Epekto sa mga Napakakagandang Pangalan ni Allah sa Buhay ko"
-   },
-   "author": {
-    "tl": "FATIMA ABUBAKR BASIHI"
-   },
-   "publisher": {
-    "ar": "IslamHouse.com",
-    "en": "IslamHouse.com"
-   },
+   "lang": "tl",
+   "title": "Ang mga Epekto sa mga Napakakagandang Pangalan ni Allah sa Buhay ko",
+   "author": "FATIMA ABUBAKR BASIHI",
+   "publisher": "IslamHouse.com",
    "url": "https://islamhouse.com/tl/books/2817067/",
    "editions": [
     {
@@ -1465,24 +1321,18 @@
      "by": "FATIMA ABUBAKR BASIHI",
      "url": "https://islamhouse.com/tl/books/2817067/"
     }
+   ],
+   "uses": [
+    "names"
    ]
   },
   {
    "id": "names-es",
    "group": "names",
-   "uses": [
-    "names"
-   ],
-   "title": {
-    "es": "Este es mi Señor"
-   },
-   "author": {
-    "es": "Dr.Ahmad Abdo"
-   },
-   "publisher": {
-    "ar": "IslamHouse.com",
-    "en": "IslamHouse.com"
-   },
+   "lang": "es",
+   "title": "Este es mi Señor",
+   "author": "Dr.Ahmad Abdo",
+   "publisher": "IslamHouse.com",
    "url": "https://islamhouse.com/es/books/2838142/",
    "editions": [
     {
@@ -1491,160 +1341,119 @@
      "by": "Dr.Ahmad Abdo",
      "url": "https://islamhouse.com/es/books/2838142/"
     }
+   ],
+   "uses": [
+    "names"
    ]
   },
   {
    "id": "usul",
    "group": "aqeedah",
-   "title": {
-    "ar": "الأصول الثلاثة",
-    "en": "Thalathat al-Usul (The Three Fundamentals)"
-   },
-   "author": {
-    "ar": "محمد بن عبد الوهاب",
-    "en": "Muhammad ibn ʿAbd al-Wahhab"
-   },
-   "publisher": {
-    "ar": "وزارة الشؤون الإسلامية، ط1 1421هـ، عبر المكتبة الشاملة",
-    "en": "Ministry of Islamic Affairs, 1st ed. 1421 AH, via al-Maktaba al-Shamela"
-   },
+   "title": "الأصول الثلاثة",
+   "titleEn": "Thalathat al-Usul (The Three Fundamentals)",
+   "author": "محمد بن عبد الوهاب",
+   "authorEn": "Muhammad ibn ʿAbd al-Wahhab",
+   "publisher": "وزارة الشؤون الإسلامية، ط1 1421هـ، عبر المكتبة الشاملة",
+   "publisherEn": "Ministry of Islamic Affairs, 1st ed. 1421 AH, via al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/239",
    "reader": "/book/usul",
+   "editions": [],
    "uses": [
     "books",
     "answers"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "shurut",
    "group": "aqeedah",
-   "title": {
-    "ar": "شروط الصلاة وأركانها وواجباتها",
-    "en": "Shurut as-Salah (The Conditions of Prayer)"
-   },
-   "author": {
-    "ar": "محمد بن عبد الوهاب",
-    "en": "Muhammad ibn ʿAbd al-Wahhab"
-   },
-   "publisher": {
-    "ar": "وزارة الشؤون الإسلامية، ط1 1421هـ، عبر المكتبة الشاملة",
-    "en": "Ministry of Islamic Affairs, 1st ed. 1421 AH, via al-Maktaba al-Shamela"
-   },
+   "title": "شروط الصلاة وأركانها وواجباتها",
+   "titleEn": "Shurut as-Salah (The Conditions of Prayer)",
+   "author": "محمد بن عبد الوهاب",
+   "authorEn": "Muhammad ibn ʿAbd al-Wahhab",
+   "publisher": "وزارة الشؤون الإسلامية، ط1 1421هـ، عبر المكتبة الشاملة",
+   "publisherEn": "Ministry of Islamic Affairs, 1st ed. 1421 AH, via al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/239/26",
    "reader": "/book/shurut",
+   "editions": [],
    "uses": [
     "books",
     "answers",
     "lessons"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "qawaid-arba",
    "group": "aqeedah",
-   "title": {
-    "ar": "القواعد الأربع",
-    "en": "Al-Qawaʿid al-Arbaʿ (The Four Principles)"
-   },
-   "author": {
-    "ar": "محمد بن عبد الوهاب",
-    "en": "Muhammad ibn ʿAbd al-Wahhab"
-   },
-   "publisher": {
-    "ar": "وزارة الشؤون الإسلامية، ط1 1421هـ، عبر المكتبة الشاملة",
-    "en": "Ministry of Islamic Affairs, 1st ed. 1421 AH, via al-Maktaba al-Shamela"
-   },
+   "title": "القواعد الأربع",
+   "titleEn": "Al-Qawaʿid al-Arbaʿ (The Four Principles)",
+   "author": "محمد بن عبد الوهاب",
+   "authorEn": "Muhammad ibn ʿAbd al-Wahhab",
+   "publisher": "وزارة الشؤون الإسلامية، ط1 1421هـ، عبر المكتبة الشاملة",
+   "publisherEn": "Ministry of Islamic Affairs, 1st ed. 1421 AH, via al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/239",
    "reader": "/book/qawaid",
+   "editions": [],
    "uses": [
     "books",
     "answers"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "tawhid",
    "group": "aqeedah",
-   "title": {
-    "ar": "كتاب التوحيد",
-    "en": "Kitab at-Tawhid"
-   },
-   "author": {
-    "ar": "محمد بن عبد الوهاب",
-    "en": "Muhammad ibn ʿAbd al-Wahhab"
-   },
-   "publisher": {
-    "ar": "جامعة الإمام محمد بن سعود الإسلامية، عبر المكتبة الشاملة",
-    "en": "Imam Muhammad ibn Saud Islamic University, via al-Maktaba al-Shamela"
-   },
+   "title": "كتاب التوحيد",
+   "titleEn": "Kitab at-Tawhid",
+   "author": "محمد بن عبد الوهاب",
+   "authorEn": "Muhammad ibn ʿAbd al-Wahhab",
+   "publisher": "جامعة الإمام محمد بن سعود الإسلامية، عبر المكتبة الشاملة",
+   "publisherEn": "Imam Muhammad ibn Saud Islamic University, via al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/11318",
    "reader": "/book/tawhid",
+   "editions": [],
    "uses": [
     "books",
     "answers"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "mumti",
    "group": "aqeedah",
-   "title": {
-    "ar": "الشرح الممتع على زاد المستقنع",
-    "en": "Ash-Sharh al-Mumtiʿ"
-   },
-   "author": {
-    "ar": "محمد بن صالح العثيمين",
-    "en": "Muhammad ibn Salih al-ʿUthaymin"
-   },
-   "publisher": {
-    "ar": "المكتبة الشاملة",
-    "en": "Al-Maktaba al-Shamela"
-   },
+   "title": "الشرح الممتع على زاد المستقنع",
+   "titleEn": "Ash-Sharh al-Mumtiʿ",
+   "author": "محمد بن صالح العثيمين",
+   "authorEn": "Muhammad ibn Salih al-ʿUthaymin",
+   "publisher": "المكتبة الشاملة",
+   "publisherEn": "Al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/10649/1319#p2",
+   "editions": [],
    "uses": [
     "times"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "binbaz-fatawa",
    "group": "aqeedah",
-   "title": {
-    "ar": "فتاوى الشيخ ابن باز",
-    "en": "Fatwas of Sheikh Ibn Baz"
-   },
-   "author": {
-    "ar": "عبد العزيز بن عبد الله بن باز",
-    "en": "ʿAbd al-ʿAziz ibn Baz"
-   },
-   "publisher": {
-    "ar": "موقع الشيخ عبدالعزيز بن باز",
-    "en": "binbaz.org.sa"
-   },
+   "title": "فتاوى الشيخ ابن باز",
+   "titleEn": "Fatwas of Sheikh Ibn Baz",
+   "author": "عبد العزيز بن عبد الله بن باز",
+   "authorEn": "ʿAbd al-ʿAziz ibn Baz",
+   "publisher": "موقع الشيخ عبدالعزيز بن باز",
+   "publisherEn": "binbaz.org.sa",
    "url": "https://binbaz.org.sa/",
+   "editions": [],
    "uses": [
     "times",
     "ramadan",
     "occasions"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "sahih-intl",
    "group": "translations",
-   "title": {
-    "ar": "Sahih International",
-    "en": "Sahih International"
-   },
-   "author": {
-    "ar": "Sahih International",
-    "en": "Sahih International"
-   },
-   "publisher": {
-    "ar": "مشروع آيات، جامعة الملك سعود",
-    "en": "The Ayat project, King Saud University"
-   },
+   "title": "Sahih International",
+   "author": "Sahih International",
+   "publisher": "مشروع آيات، جامعة الملك سعود",
+   "publisherEn": "The Ayat project, King Saud University",
    "url": "https://quran.ksu.edu.sa/",
    "reader": "/quran",
    "editions": [
@@ -1661,18 +1470,12 @@
   {
    "id": "quranenc",
    "group": "translations",
-   "title": {
-    "ar": "ترجمات معاني القرآن الكريم",
-    "en": "Translations of the meanings of the Noble Quran"
-   },
-   "author": {
-    "ar": "لكل ترجمة مترجمها",
-    "en": "Each translation by its translator"
-   },
-   "publisher": {
-    "ar": "موسوعة القرآن الكريم (QuranEnc)",
-    "en": "The Noble Quran Encyclopedia (QuranEnc)"
-   },
+   "title": "ترجمات معاني القرآن الكريم",
+   "titleEn": "Translations of the meanings of the Noble Quran",
+   "author": "لكل ترجمة مترجمها",
+   "authorEn": "Each translation by its translator",
+   "publisher": "موسوعة القرآن الكريم (QuranEnc)",
+   "publisherEn": "The Noble Quran Encyclopedia (QuranEnc)",
    "url": "https://quranenc.com/",
    "reader": "/quran",
    "editions": [
@@ -1824,39 +1627,24 @@
   {
    "id": "qf-translit",
    "group": "pron",
-   "title": {
-    "ar": "النطق اللاتيني للآيات",
-    "en": "Transliteration of the ayat"
-   },
-   "author": {
-    "ar": "Quran Foundation",
-    "en": "Quran Foundation"
-   },
-   "publisher": {
-    "ar": "Quran Foundation",
-    "en": "Quran Foundation"
-   },
+   "title": "النطق اللاتيني للآيات",
+   "titleEn": "Transliteration of the ayat",
+   "author": "Quran Foundation",
+   "publisher": "Quran Foundation",
    "url": "https://api-docs.quran.foundation/",
+   "editions": [],
    "uses": [
     "pron"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "hisn-pron",
    "group": "pron",
-   "title": {
-    "ar": "النطق المطبوع في طبعات حصن المسلم",
-    "en": "The readings printed in the editions of Hisn al-Muslim"
-   },
-   "author": {
-    "ar": "سعيد بن علي بن وهف القحطاني، والمترجمون",
-    "en": "Saʿid al-Qahtani and the translators"
-   },
-   "publisher": {
-    "ar": "IslamHouse.com",
-    "en": "IslamHouse.com"
-   },
+   "title": "النطق المطبوع في طبعات حصن المسلم",
+   "titleEn": "The readings printed in the editions of Hisn al-Muslim",
+   "author": "سعيد بن علي بن وهف القحطاني، والمترجمون",
+   "authorEn": "Saʿid al-Qahtani and the translators",
+   "publisher": "IslamHouse.com",
    "url": "https://islamhouse.com/",
    "editions": [
     {
@@ -1949,154 +1737,106 @@
   {
    "id": "salaf-8494",
    "group": "salaf",
-   "title": {
-    "ar": "الزهد"
-   },
-   "author": {
-    "ar": "الإمام أحمد بن حنبل"
-   },
-   "publisher": {
-    "ar": "المكتبة الشاملة",
-    "en": "Al-Maktaba al-Shamela"
-   },
+   "title": "الزهد",
+   "author": "الإمام أحمد بن حنبل",
+   "publisher": "المكتبة الشاملة",
+   "publisherEn": "Al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/8494",
+   "editions": [],
    "uses": [
     "salaf"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "salaf-10495",
    "group": "salaf",
-   "title": {
-    "ar": "حلية الأولياء"
-   },
-   "author": {
-    "ar": "أبو نعيم الأصبهاني"
-   },
-   "publisher": {
-    "ar": "المكتبة الشاملة",
-    "en": "Al-Maktaba al-Shamela"
-   },
+   "title": "حلية الأولياء",
+   "author": "أبو نعيم الأصبهاني",
+   "publisher": "المكتبة الشاملة",
+   "publisherEn": "Al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/10495",
+   "editions": [],
    "uses": [
     "salaf"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "salaf-12031",
    "group": "salaf",
-   "title": {
-    "ar": "صفة الصفوة"
-   },
-   "author": {
-    "ar": "ابن الجوزي"
-   },
-   "publisher": {
-    "ar": "المكتبة الشاملة",
-    "en": "Al-Maktaba al-Shamela"
-   },
+   "title": "صفة الصفوة",
+   "author": "ابن الجوزي",
+   "publisher": "المكتبة الشاملة",
+   "publisherEn": "Al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/12031",
+   "editions": [],
    "uses": [
     "salaf"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "salaf-10906",
    "group": "salaf",
-   "title": {
-    "ar": "سير أعلام النبلاء"
-   },
-   "author": {
-    "ar": "الذهبي"
-   },
-   "publisher": {
-    "ar": "المكتبة الشاملة",
-    "en": "Al-Maktaba al-Shamela"
-   },
+   "title": "سير أعلام النبلاء",
+   "author": "الذهبي",
+   "publisher": "المكتبة الشاملة",
+   "publisherEn": "Al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/10906",
+   "editions": [],
    "uses": [
     "salaf"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "salaf-11363",
    "group": "salaf",
-   "title": {
-    "ar": "لطائف المعارف"
-   },
-   "author": {
-    "ar": "ابن رجب الحنبلي"
-   },
-   "publisher": {
-    "ar": "المكتبة الشاملة",
-    "en": "Al-Maktaba al-Shamela"
-   },
+   "title": "لطائف المعارف",
+   "author": "ابن رجب الحنبلي",
+   "publisher": "المكتبة الشاملة",
+   "publisherEn": "Al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/11363",
+   "editions": [],
    "uses": [
     "salaf"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "salaf-9944",
    "group": "salaf",
-   "title": {
-    "ar": "المصنف"
-   },
-   "author": {
-    "ar": "ابن أبي شيبة"
-   },
-   "publisher": {
-    "ar": "المكتبة الشاملة",
-    "en": "Al-Maktaba al-Shamela"
-   },
+   "title": "المصنف",
+   "author": "ابن أبي شيبة",
+   "publisher": "المكتبة الشاملة",
+   "publisherEn": "Al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/9944",
+   "editions": [],
    "uses": [
     "salaf"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "salaf-13028",
    "group": "salaf",
-   "title": {
-    "ar": "الزهد والرقائق"
-   },
-   "author": {
-    "ar": "عبد الله بن المبارك"
-   },
-   "publisher": {
-    "ar": "المكتبة الشاملة",
-    "en": "Al-Maktaba al-Shamela"
-   },
+   "title": "الزهد والرقائق",
+   "author": "عبد الله بن المبارك",
+   "publisher": "المكتبة الشاملة",
+   "publisherEn": "Al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/13028",
+   "editions": [],
    "uses": [
     "salaf"
-   ],
-   "editions": []
+   ]
   },
   {
    "id": "salaf-333",
    "group": "salaf",
-   "title": {
-    "ar": "المصنف"
-   },
-   "author": {
-    "ar": "ابن أبي شيبة"
-   },
-   "publisher": {
-    "ar": "المكتبة الشاملة",
-    "en": "Al-Maktaba al-Shamela"
-   },
+   "title": "المصنف",
+   "author": "ابن أبي شيبة",
+   "publisher": "المكتبة الشاملة",
+   "publisherEn": "Al-Maktaba al-Shamela",
    "url": "https://shamela.ws/book/333",
+   "editions": [],
    "uses": [
     "salaf"
-   ],
-   "editions": []
+   ]
   }
  ]
 }

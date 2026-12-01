@@ -36,6 +36,7 @@
    "web/src/i18n#STRINGS/navLabel",
    "web/src/i18n#STRINGS/versionLine",
    "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS/dir",
+   "web/src/library/strings-library.ts#LIB/groups.hadith",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
    "web/src/native/android/hijri-names.ts#HIJRI_NAMES/long.0",
