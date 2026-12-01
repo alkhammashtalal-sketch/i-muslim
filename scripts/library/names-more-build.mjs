@@ -224,7 +224,8 @@ const IH_BOOKS = [
         if (i < 420 || !l) continue
         const names = arabicNames(l)
         if (ARABIC_ONLY.test(l) && !PERSIAN.test(l) && names.length && l.length < 70 && l.split(/[\s،,]+/).filter(Boolean).every((w) => letters(w.replace(/[(),،]/g, '')).startsWith('ال') || w === 'و')) {
-          if (cur && !cur.paras.length) cur.names.push(...names)
+          // A heading on the line after another (no body line between: «العزيز، القدير، …» over two lines) is the same one.
+          if (cur && !cur.body) cur.names.push(...names)
           else {
             cur = { names, heading: l, paras: [] }
             out.push(cur)
@@ -232,6 +233,7 @@ const IH_BOOKS = [
           continue
         }
         if (!cur) continue
+        cur.body = true
         if (ARABIC_ONLY.test(l) && !PERSIAN.test(l)) continue
         // The edition's Quran and honorifics in a symbol font («® ⎞≅⎝%», «Ψ», «ρ») cannot be read as letters: the
         // paragraph is left out, never re-lettered by us.
