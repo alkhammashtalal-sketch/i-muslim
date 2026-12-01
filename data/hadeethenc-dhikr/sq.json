@@ -1,0 +1,101 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
+ "lang": "sq",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/sq/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.40.0",
+   "meaning": "“Allahumme leke eslemtu, ve bike amentu, ve alejke tevekkeltu, ve ilejke enebtu, ve bike hasamtu, Allahumme inni eudhu bi izzetike, la ilahe il-la Ente en tuddileni, Entel hajju el-ledhi la jemut, vel xhinu vel insu jemutune\", - O Allah, Ty të jam dorëzuar, Ty të kam besuar, në Ty jam mbështetur, te Ti pendohem dhe për Ty armiqësohem! O Allah, kërkoj mbrojtje përmes krenarisë Sate, - nuk ka të adhuruar të denjë përveç Teje, - të më ruash nga devijimi! Ti je i Gjalli që nuk vdes, ndërsa xhinët dhe njerëzit vdesin!”"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.40.0",
+   "meaning": "O Allah, kërkoj mbrojtjen Tënde nga dënimi në varr dhe dënimi në Zjarr! Kërkoj mbrojtjen Tënde nga sprova e jetës dhe e vdekjes, si dhe nga sprova e mesihut Dexhall!"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.40.0",
+   "meaning": "O Allah, kërkoj mbrojtje me kënaqësinë Tënde nga zemërimi Yt, me faljen Tënde nga dënimi Yt, dhe kërkoj mbrojtjen Tënde nga Ti! Unë nuk di të të lavdëroj siç e meriton, Ti je ashtu siç e ke lavdëruar Veten)!”"
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.40.0",
+   "meaning": "“O Allah, unë kërkoj prej Teje udhëzimin, devotshmërinë, dëlirësinë dhe vetëmjaftueshmërinë!”"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.40.0",
+   "meaning": "“Rabi gfir li hatieti ve xhehli, ve israfi fi emri kulihi, ve ma Ente alemu bihi mini! Allahumme, igfir li hatajaje ve amdi, ve xhehli ve xhiddi ve hezli, ve kul-lu dhalike indi! Allahumme, igfir li ma kaddemtu ve ma ahhartu, ve ma esrartu ve ma alentu; Entel mukadimu ve Entel muahhiru, ve Ente ala kul-li shejin kadir (Zoti im, falma mëkatin tim, paditurinë time, teprimin tim në çdo punë dhe atë që Ti e di më mirë se unë! O Allah, m'i fal gabimet e mia, ato që i bëj me qëllim, nga padituria ose ato që i bëj me shaka, se të gjitha gjenden tek unë! O Allah, m'i fal mëkatet e kaluara dhe të tashmet, të fshehurat dhe ato që i kam shfaqur! Ti je i Pari dhe i Fundit, Ti ke fuqi për çdo gjë)!”"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.40.0",
+   "meaning": "“O Allah, kërkoj mbrojtjen Tënde nga humbja e begative të Tua, nga largimi i shëndetit që ma ke dhënë, nga zemërimi Yt i befasishëm dhe nga gjithë hidhërimi Yt!”"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.40.0",
+   "meaning": "O Allah, kërkoj mbrojtjen Tënde nga barra e rëndë e borxhit, nga mbizotërimi i armikut dhe nga gëzimi i armiqve (për fatkeqësinë time!)"
+  },
+  "5884": {
+   "hadith": "5884",
+   "version": "v1.40.0",
+   "meaning": "Thuaj: Allahummekfini bihalalike an haramike, ue agnini bifadlike ammen siuake. (O Allah, më mjafto me atë që Ti e ke bërë hallall, që të mos kem nevojë për atë që Ti e ke bërë haram, dhe me mirësinë Tënde më bëj të mos kem nevojë për askënd tjetër veç Teje.)"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.40.0",
+   "meaning": "kur Profeti ﷺ hynte në xhami, thoshte: “Eudhu bilahil adhim, ve bivexhhihil kerim, ve sultanihil kadim, minesh shejtani err rraxhim (I kërkoj mbrojtje Allahut të Madhërishëm me Fytyrën e Tij Fisnike dhe pushtetin e Tij të lashtë nga shejtani i mallkuar!)”"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.40.0",
+   "meaning": "O Allah, me emrin Tënd e arrijmë mëngjesin dhe me emrin Tënd e arrijmë mbrëmjen, me emrin Tënd ngjallemi dhe me emrin Tënd vdesim dhe tek Ti është ringjallja"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.40.0",
+   "meaning": "I falen mëkatet atij njeriu i cili i thotë këto fjalë kur dëgjon muezinin: Dëshmoj se nuk ka të adhuruar tjetër veç Allahut, i Cili është i vetëm dhe nuk ka ortak dhe se Muhamedi është rob dhe i dërguari i Tij. Jam i kënaqur me Allahun si Zot dhe me Muhamedin si Pejgamber dhe me Islamin si fe"
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "version": "v1.40.0",
+   "meaning": "Thuaj: Allahummekfini bihalalike an haramike, ue agnini bifadlike ammen siuake. (O Allah, më mjafto me atë që Ti e ke bërë hallall, që të mos kem nevojë për atë që Ti e ke bërë haram, dhe me mirësinë Tënde më bëj të mos kem nevojë për askënd tjetër veç Teje.)"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.40.0",
+   "meaning": "kur Profeti ﷺ hynte në xhami, thoshte: “Eudhu bilahil adhim, ve bivexhhihil kerim, ve sultanihil kadim, minesh shejtani err rraxhim (I kërkoj mbrojtje Allahut të Madhërishëm me Fytyrën e Tij Fisnike dhe pushtetin e Tij të lashtë nga shejtani i mallkuar!)”"
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.40.0",
+   "meaning": "“Edhhibil be's Rabben-nas, veshfi, Entesh-Shafi, la shifae il-la shifauke, shifaen la jugadiru sekamen (O Zoti i njerëzve! Largoje dhimbjen! Shëro, sepse Ti je Shëruesi, nuk ka shërim përpos shërimit Tënd, shërim i cili nuk lë sëmundje)!”"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.40.0",
+   "meaning": "“Fjalët më të mira tek Allahu janë katër: subhanallah (i Lartësuar është Allahu), elhamdulilah (lavdfalënderimi i takon Allahut), la ilahe il-lallah (s'ka të adhuruar të denjë përveç Allahut) dhe Allahu Ekber (Allahu është më i madhi). Nuk prish punë se me cilën fillon"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.40.0",
+   "meaning": "“Fjalët më të mira tek Allahu janë katër: subhanallah (i Lartësuar është Allahu), elhamdulilah (lavdfalënderimi i takon Allahut), la ilahe il-lallah (s'ka të adhuruar të denjë përveç Allahut) dhe Allahu Ekber (Allahu është më i madhi). Nuk prish punë se me cilën fillon"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.40.0",
+   "meaning": "“Fjalët më të mira tek Allahu janë katër: subhanallah (i Lartësuar është Allahu), elhamdulilah (lavdfalënderimi i takon Allahut), la ilahe il-lallah (s'ka të adhuruar të denjë përveç Allahut) dhe Allahu Ekber (Allahu është më i madhi). Nuk prish punë se me cilën fillon"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.40.0",
+   "meaning": "“Fjalët më të mira tek Allahu janë katër: subhanallah (i Lartësuar është Allahu), elhamdulilah (lavdfalënderimi i takon Allahut), la ilahe il-lallah (s'ka të adhuruar të denjë përveç Allahut) dhe Allahu Ekber (Allahu është më i madhi). Nuk prish punë se me cilën fillon"
+  }
+ }
+}
