@@ -2558,7 +2558,12 @@
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, über Wikimedia Commons",
   "sources.islamhouse.take": "Die Festung des Muslims, die Vierzig Hadithe von an-Nawawi und Riyad as-Salihin in Ihrer Sprache, von Menschen übersetzt: die Bedeutung jedes Dhikr und jedes Hadith unter seinem arabischen Text, wo seine Nummer und sein arabischer Text mit unseren übereinstimmen",
-  "sources.islamhouse.terms": "Ihre schriftliche Richtlinie erlaubt die Weiterveröffentlichung, auch in Apps, ohne vorherige Erlaubnis, unter Bedingungen, darunter: der Text bleibt unverändert; die Quelle wird mit Übersetzer oder Verlag genannt; die Version wird bewahrt und aktualisiert; und keine unpassende Werbung neben Koran und Hadith."
+  "sources.islamhouse.terms": "Ihre schriftliche Richtlinie erlaubt die Weiterveröffentlichung, auch in Apps, ohne vorherige Erlaubnis, unter Bedingungen, darunter: der Text bleibt unverändert; die Quelle wird mit Übersetzer oder Verlag genannt; die Version wird bewahrt und aktualisiert; und keine unpassende Werbung neben Koran und Hadith.",
+  "sources.binwahaf.by": "Die offizielle Website von Scheich Saʿid ibn ʿAli ibn Wahf al-Qahtani, dem Verfasser der Festung des Muslims",
+  "sources.binwahaf.take": "Die Festung des Muslims in Ihrer Sprache von der Website ihres Verfassers, von Menschen übersetzt: die Bedeutung eines Dhikr unter seinem arabischen Text, wo sein arabischer Text mit unserem übereinstimmt, für die Adhkar, die keine frühere Ausgabe bietet",
+  "sources.binwahaf.terms": "Die Website hat keine Seite mit Nutzungsbedingungen und verbietet die Weiterveröffentlichung nicht. Wir zeigen den Text, wie er ist, unverändert, mit Angabe der Website und einem Link zur Seite des Buches.",
+  "sources.islam-nu.take": "Die Festung des Muslims auf Schwedisch, von Menschen übersetzt, über IslamHouse: die Bedeutung eines Dhikr unter seinem arabischen Text, wo sein arabischer Text mit unserem übereinstimmt",
+  "sources.islam-nu.terms": "In der Datei: «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (ein Geschenkexemplar, nicht zum Verkauf), und die App ist kostenlos. Wir zeigen den Text, wie er ist, mit Angabe des Herausgebers und von IslamHouse."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Quellen und Dank",

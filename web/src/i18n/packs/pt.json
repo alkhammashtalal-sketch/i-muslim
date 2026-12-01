@@ -2606,7 +2606,12 @@
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, via Wikimedia Commons",
   "sources.islamhouse.take": "A fortificação do muçulmano, os Quarenta hadices de an-Nawawi e Riyad as-Salihin na sua língua, traduzidos por pessoas: o significado de cada dhikr e de cada hadith sob o seu texto árabe, onde o seu número e o seu texto árabe coincidem com os nossos",
-  "sources.islamhouse.terms": "A sua política escrita permite republicar, também em aplicações, sem permissão prévia, sob condições, entre elas: o texto inalterado; a fonte citada com o tradutor ou o editor; a versão mantida e atualizada; e nenhum anúncio inadequado junto do Alcorão e do hadith."
+  "sources.islamhouse.terms": "A sua política escrita permite republicar, também em aplicações, sem permissão prévia, sob condições, entre elas: o texto inalterado; a fonte citada com o tradutor ou o editor; a versão mantida e atualizada; e nenhum anúncio inadequado junto do Alcorão e do hadith.",
+  "sources.binwahaf.by": "O site oficial do xeique Saʿid ibn ʿAli ibn Wahf al-Qahtani, autor da Fortaleza do Muçulmano",
+  "sources.binwahaf.take": "A Fortaleza do Muçulmano na sua língua, do site do seu autor, traduzida por pessoas: o significado de um dhikr sob o seu texto árabe, onde o seu texto árabe coincide com o nosso, para os adhkar que nenhuma edição anterior traz",
+  "sources.binwahaf.terms": "O site não tem página de termos e não proíbe a republicação. Mostramos o texto tal como é, sem alterações, citando o site com um link para a página do livro.",
+  "sources.islam-nu.take": "A Fortaleza do Muçulmano em sueco, traduzida por pessoas, através da IslamHouse: o significado de um dhikr sob o seu texto árabe, onde o seu texto árabe coincide com o nosso",
+  "sources.islam-nu.terms": "No ficheiro: «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (exemplar de oferta, não para venda), e a aplicação é gratuita. Mostramos o texto tal como é, citando o editor e a IslamHouse."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Fontes e agradecimentos",

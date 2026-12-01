@@ -2492,7 +2492,12 @@
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, kupitia Wikimedia Commons",
   "sources.islamhouse.take": "Ngome ya Muislamu, Hadithi Arobaini za an-Nawawi na Riyadh as-Salihin kwa lugha yako, zilizotafsiriwa na watu: maana ya kila dhikri na kila hadithi chini ya maandishi yake ya Kiarabu, pale nambari yake na maandishi yake ya Kiarabu yanapolingana na yetu",
-  "sources.islamhouse.terms": "Sera yao iliyoandikwa inaruhusu kuchapisha upya, hata katika programu, bila ruhusa ya awali, kwa masharti, yakiwemo: maandishi hayabadilishwi; chanzo kinatajwa pamoja na mtafsiri au mchapishaji; toleo linahifadhiwa na kusasishwa; na hakuna matangazo yasiyofaa kando ya Qur’ani na hadithi."
+  "sources.islamhouse.terms": "Sera yao iliyoandikwa inaruhusu kuchapisha upya, hata katika programu, bila ruhusa ya awali, kwa masharti, yakiwemo: maandishi hayabadilishwi; chanzo kinatajwa pamoja na mtafsiri au mchapishaji; toleo linahifadhiwa na kusasishwa; na hakuna matangazo yasiyofaa kando ya Qur’ani na hadithi.",
+  "sources.binwahaf.by": "Tovuti rasmi ya Sheikh Said bin Ali bin Wahf al-Qahtani, mwandishi wa Hisnul Muslim",
+  "sources.binwahaf.take": "Hisnul Muslim kwa lugha yako kutoka tovuti ya mwandishi wake, imetafsiriwa na watu: maana ya dhikri chini ya maandishi yake ya Kiarabu, pale maandishi yake ya Kiarabu yanapolingana na yetu, kwa adhkari ambazo hakuna toleo la awali linalozitoa",
+  "sources.binwahaf.terms": "Tovuti haina ukurasa wa masharti na haikatazi kuchapisha upya. Tunaonyesha maandishi kama yalivyo, bila kubadilishwa, tukiitaja tovuti pamoja na kiungo cha ukurasa wa kitabu.",
+  "sources.islam-nu.take": "Hisnul Muslim kwa Kiswidi, imetafsiriwa na watu, kupitia IslamHouse: maana ya dhikri chini ya maandishi yake ya Kiarabu, pale maandishi yake ya Kiarabu yanapolingana na yetu",
+  "sources.islam-nu.terms": "Katika faili: «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (nakala ya zawadi, si ya kuuzwa), na programu ni bure. Tunaonyesha maandishi kama yalivyo, tukimtaja mchapishaji na IslamHouse."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Vyanzo na shukrani",

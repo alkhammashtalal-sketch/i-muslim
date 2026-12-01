@@ -2412,7 +2412,12 @@
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons（维基共享资源）",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih，CC BY-SA 4.0，经由 Wikimedia Commons",
   "sources.islamhouse.take": "您的语言的《穆斯林的堡垒》、脑威《四十段圣训》和《正义者园地》，人工翻译：凡编号与阿拉伯文原文与我们一致的记念词和圣训，其意思都在阿拉伯文原文之下",
-  "sources.islamhouse.terms": "他们的书面政策允许在无需事先许可的情况下转载，包括在应用中使用，但有条件，其中包括：不改动文本；注明出处及译者或出版者；保留并更新版本；在古兰经和圣训旁不放置不当广告。"
+  "sources.islamhouse.terms": "他们的书面政策允许在无需事先许可的情况下转载，包括在应用中使用，但有条件，其中包括：不改动文本；注明出处及译者或出版者；保留并更新版本；在古兰经和圣训旁不放置不当广告。",
+  "sources.binwahaf.by": "《穆斯林的堡垒》作者赛义德·本·阿里·本·瓦赫夫·盖赫塔尼谢赫的官方网站",
+  "sources.binwahaf.take": "来自作者网站的您所用语言的《穆斯林的堡垒》，由人翻译：在阿拉伯原文与我们的相符之处，将记念词的含义置于其阿拉伯原文之下，用于此前任何版本都未提供的记念词",
+  "sources.binwahaf.terms": "该网站没有使用条款页面，也不禁止转载。我们按原样、不作修改地显示文本，注明该网站并附上该书页面的链接。",
+  "sources.islam-nu.take": "瑞典语的《穆斯林的堡垒》，由人翻译，经由 IslamHouse ：在阿拉伯原文与我们的相符之处，将记念词的含义置于其阿拉伯原文之下",
+  "sources.islam-nu.terms": "文件中注明这是出版方的赠阅本，非卖品，而本应用免费。我们按原样显示文本，并注明出版方和 IslamHouse 。"
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "来源与致谢",

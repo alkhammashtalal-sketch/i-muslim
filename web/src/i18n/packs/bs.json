@@ -2486,7 +2486,12 @@
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, preko Wikimedia Commons",
   "sources.islamhouse.take": "Hisnul-muslim, Nevevijevih četrdeset hadisa i Rijadus-salihin na vašem jeziku, u prijevodu ljudi: značenje svakog zikra i hadisa ispod arapskog teksta, gdje se njegov broj i arapski tekst poklapaju s našim",
-  "sources.islamhouse.terms": "Njihova pisana politika dozvoljava ponovno objavljivanje, i u aplikacijama, bez prethodne dozvole, uz uslove, među kojima: tekst se ne mijenja; izvor se navodi s prevodiocem ili izdavačem; verzija se čuva i ažurira; i nema neprikladnih reklama uz Kur’an i hadis."
+  "sources.islamhouse.terms": "Njihova pisana politika dozvoljava ponovno objavljivanje, i u aplikacijama, bez prethodne dozvole, uz uslove, među kojima: tekst se ne mijenja; izvor se navodi s prevodiocem ili izdavačem; verzija se čuva i ažurira; i nema neprikladnih reklama uz Kur’an i hadis.",
+  "sources.binwahaf.by": "Službena stranica šejha Seida ibn Alija ibn Vehfa el-Kahtanija, autora Tvrđave muslimana",
+  "sources.binwahaf.take": "Tvrđava muslimana na vašem jeziku sa stranice njenog autora, prevod ljudi: značenje zikra ispod njegovog arapskog teksta, gdje se njegov arapski tekst slaže s našim, za zikrove koje nijedno ranije izdanje ne daje",
+  "sources.binwahaf.terms": "Stranica nema stranicu s uslovima i ne zabranjuje ponovno objavljivanje. Tekst prikazujemo onakav kakav jeste, bez izmjena, uz navođenje stranice i link na stranicu knjige.",
+  "sources.islam-nu.take": "Tvrđava muslimana na švedskom, prevod ljudi, preko IslamHousea: značenje zikra ispod njegovog arapskog teksta, gdje se njegov arapski tekst slaže s našim",
+  "sources.islam-nu.terms": "U datoteci: «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (poklon-primjerak, nije za prodaju), a aplikacija je besplatna. Tekst prikazujemo onakav kakav jeste, uz navođenje izdavača i IslamHousea."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Izvori i zahvale",
