@@ -17,7 +17,7 @@ test.skip(({ isMobile }) => !isMobile, 'phone widths: the mobile project')
 test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 test.setTimeout(180_000)
 
-type Book = { hadiths: Record<string, { n: number; text: string; takhrij?: string }>; babs: { n: number; title: string; hadiths: number[] }[] }
+type Book = { hadiths: Record<string, { n: number; text: string; grade?: string; attribution?: string; weak?: boolean }>; babs: { n: number; title: string; hadiths: number[] }[] }
 const ar = have ? (JSON.parse(fs.readFileSync(path.join(DIR, 'riyad-book-ar.json'), 'utf8')) as Book) : { hadiths: {}, babs: [] }
 const en = have ? (JSON.parse(fs.readFileSync(path.join(DIR, 'riyad-book-en.json'), 'utf8')) as { rows: Record<string, string> }) : { rows: {} }
 const trBook = have && fs.existsSync(path.join(DIR, 'riyad-book-tr.json')) ? (JSON.parse(fs.readFileSync(path.join(DIR, 'riyad-book-tr.json'), 'utf8')) as { rows: Record<string, string> }) : { rows: {} }
@@ -100,11 +100,28 @@ test('a hadith opened by its path, and «اصنع كروت» makes its set with 
   await shot(page, 'en-cards-7')
 })
 
-test('a hadith the takhrij calls weak: its badge, and no cards (rule 10)', async ({ page }) => {
-  const weak = Object.values(ar.hadiths).find((h) => (h as { weak?: boolean }).weak)!
-  const bab = ar.babs.find((b) => b.hadiths.includes(weak.n))!
-  await open(page, 'ar', `/today/riyad/${bab.n}/${weak.n}`)
-  await expect(page.getByTestId(`riyad-weak-${weak.n}`)).toBeVisible({ timeout: 60_000 })
-  await expect(page.getByTestId(`riyad-cards-${weak.n}`)).toHaveCount(0)
-  await shot(page, `ar-weak-${weak.n}`)
+test('the takhrij line is HadeethEnc’s grade and attribution, letter for letter; none where HadeethEnc has the hadith not', async ({ page }) => {
+  const graded = Object.values(ar.hadiths).find((h) => h.grade && h.attribution && !h.weak)!
+  const bare = Object.values(ar.hadiths).find((h) => !h.grade && !h.attribution)!
+  const babOf = (n: number) => ar.babs.find((b) => b.hadiths.includes(n))!.n
+  await open(page, 'ar', `/today/riyad/${babOf(graded.n)}/${graded.n}`)
+  const line = page.getByTestId(`riyad-grade-${graded.n}`)
+  await expect(line).toBeVisible({ timeout: 60_000 })
+  await expect(line).toContainText(graded.grade!)
+  await expect(line).toContainText(graded.attribution!)
+  await expect(page.locator('.ry-text').first()).not.toContainText('أخرجه :')
+  await line.scrollIntoViewIfNeeded()
+  await shot(page, `ar-grade-${graded.n}`)
+  await open(page, 'ar', `/today/riyad/${babOf(bare.n)}/${bare.n}`)
+  await expect(page.locator(`[data-riyad="${bare.n}"]`)).toBeVisible({ timeout: 60_000 })
+  await expect(page.getByTestId(`riyad-grade-${bare.n}`)).toHaveCount(0)
+})
+
+test('a hadith HadeethEnc grades weak: its badge, and no cards (rule 10)', async ({ page }) => {
+  const weak = Object.values(ar.hadiths).find((h) => h.weak)
+  test.skip(!weak, 'no hadith of the book is matched to a weak HadeethEnc row')
+  const bab = ar.babs.find((b) => b.hadiths.includes(weak!.n))!
+  await open(page, 'ar', `/today/riyad/${bab.n}/${weak!.n}`)
+  await expect(page.getByTestId(`riyad-grade-${weak!.n}`)).toHaveAttribute('data-weak', '', { timeout: 60_000 })
+  await expect(page.getByTestId(`riyad-cards-${weak!.n}`)).toHaveCount(0)
 })

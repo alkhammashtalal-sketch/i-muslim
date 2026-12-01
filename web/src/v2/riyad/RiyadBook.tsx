@@ -1,10 +1,10 @@
 // «رياض الصالحين» in the library (Talal 1 Dec 10:33, decision 420): the book read by its chapters, at /today/riyad
 // (its books and chapters), /today/riyad/<bab> (a chapter: its title, its opening ayat and an-Nawawi's words, its
 // hadiths) and /today/riyad/<bab>/<n> (that chapter at hadith n). Every religious text is the book's own, letter for
-// letter, from its files (./riyad-model.ts): the Arabic from IslamHouse's Arabic edition, each hadith with the
-// editor's takhrij as printed; under it, outside Arabic, the same hadith from the reader's language's book on
+// letter, from its files (./riyad-model.ts): the Arabic from IslamHouse's Arabic edition, an-Nawawi's text alone, each
+// hadith with HadeethEnc's grade and attribution where HadeethEnc has it (never the editor's footnotes); under it, outside Arabic, the same hadith from the reader's language's book on
 // IslamHouse, a human translation, with its credit and link; with none in the language, the English book's, so marked
-// (Talal 1 Dec 02:37). A hadith the takhrij calls weak carries the weak badge (CLAUDE.md §3.10) and has no cards.
+// (Talal 1 Dec 02:37). A hadith HadeethEnc grades weak carries the weak badge (CLAUDE.md §3.10) and has no cards.
 // «اصنع كروت» makes the hadith's set with its chapter (../cards/decks.ts riyadDeck). The day's hadith from the book
 // sits at the top of the index behind RIYAD_DAY (off; decision 420 §4).
 import { useEffect, useMemo, useState } from 'react'
@@ -18,6 +18,7 @@ import type { Deck } from '../cards/model'
 import { num } from '../daily/format'
 import { openToday, Screen } from '../daily/Screen'
 import { contentDir } from '../lang/served'
+import { GradeBadge } from '../hadith/GradeBadge'
 import { useRiyad } from './riyad-data'
 import {
   firstPara,
@@ -52,20 +53,19 @@ function Hadith({ h, book, own, en, focus }: { h: RiyadHadith; book: RiyadArabic
   return (
     <li className={`ry-hadith${focus ? ' is-focus' : ''}`} id={`h${h.n}`} data-riyad={h.n}>
       <p className="ry-num">{fillR(s.hadithN, { n: num(h.n, lang) })}</p>
-      {h.weak && (
-        <p className="grade-badge is-weak ry-weak" data-testid={`riyad-weak-${h.n}`}>
-          <span className="grade-text">{s.weak}</span>
-        </p>
-      )}
       <blockquote className="dt-hadith-text ry-text" lang="ar" dir="rtl">
         {h.text}
       </blockquote>
-      {h.takhrij && (
-        <p className="ry-takhrij">
-          <span className="ry-lbl">{s.takhrij}</span>{' '}
-          <span lang="ar" dir="rtl">
-            {h.takhrij}
-          </span>
+      {/* The takhrij: HadeethEnc's grade and attribution of the same hadith, letter for letter (Talal 1 Dec 15:32; the
+          editor's footnotes are not in the book); a weak grade in its badge (rule 10). None where HadeethEnc has it not. */}
+      {(h.grade || h.attribution) && (
+        <p className="ry-takhrij" data-testid={`riyad-grade-${h.n}`} data-weak={h.weak ? '' : undefined}>
+          {h.grade && <GradeBadge h={{ grade: h.grade, class: h.weak ? 'weak' : 'sahih' }} />}
+          {h.attribution && (
+            <span className="ry-attr" lang="ar" dir="rtl">
+              {h.attribution}
+            </span>
+          )}
         </p>
       )}
       {content !== 'ar' &&

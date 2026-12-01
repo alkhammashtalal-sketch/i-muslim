@@ -46,10 +46,8 @@
 }
 .ry-hadith.is-focus { border-color: var(--gold); }
 .ry-num { margin: 0 0 6px; font-size: 0.8125rem; font-weight: 600; color: var(--gold-dark); }
-.ry-weak { margin: 0 0 8px; }
 .ry-text { text-align: start; white-space: pre-line; }
-.ry-takhrij { margin: 10px 0 0; font-size: 0.8125rem; line-height: 1.8; color: var(--muted); }
-.ry-lbl { font-weight: 600; }
+.ry-takhrij { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 10px 0 0; font-size: 0.8125rem; line-height: 1.8; color: var(--muted); }
 .ry-tr { margin: 12px 0 0; }
 .ry-tr .txt { white-space: pre-line; }
 .ry-none { margin: 12px 0 0; }

@@ -3,15 +3,17 @@
 //
 //   node scripts/index/riyad-passages.mjs [--measure]
 //
-// Which hadiths: the edition's hadiths in al-Bukhari's or Muslim's Sahih by its takhrij (data/processed/riyad-book,
-// scripts/ingest/riyad-book-build.py), not weak by the editor's word, and not already a passage of «اسأل» as a
+// Which hadiths: the edition's hadiths in al-Bukhari's or Muslim's Sahih by an-Nawawi's own words or HadeethEnc's
+// attribution (data/processed/riyad-book, scripts/ingest/riyad-book-build.py; never the editor's takhrij), not weak,
+// and not already a passage of «اسأل» as a
 // HadeethEnc hadith (the edition hadiths whose Arabic is a HadeethEnc row are left to that row: one passage per hadith).
 // The passage (worker/src/hadith-index.ts's shape, kind 'hadith', id riyad:<n>):
 //   text        the hadith's own paragraph as the edition prints it (an-Nawawi's attribution at its end), byte for byte;
 //   text_en     the English book's translation of the same hadith (IslamHouse 290639), verbatim, where it is proved;
 //   ref         «رياض الصالحين – <the chapter's title> – <n>» (CLAUDE.md §3 rule 1: the book, the chapter, the number);
 //   url         the edition's page on IslamHouse;
-//   extra       { riyad, bab, attribution: the editor's takhrij as printed, class 'sahih', tier '3' (after HadeethEnc's tiers 1–2 in the answer's order) }.
+//   extra       { riyad, bab, attribution: HadeethEnc's where it has one (none: the passages leave out the hadiths it has),
+//               class 'sahih', tier '3' (after HadeethEnc's tiers 1–2 in the answer's order) }.
 // Writes data/processed/riyad-book/riyad-passages.sql (passages, hadith_fts, hadith_en_fts; each FTS row written and
 // replaced by the passage's rowid, looked up by its primary key, CLAUDE.md §12) and riyad-passages.ids.json (the ids for
 // POST /api/admin/riyad-index, which embeds each passage's embed_text from D1 into imuslim-next-hadiths).
@@ -48,7 +50,7 @@ const passages = Object.values(book.hadiths)
       text_en: textEn,
       text_search: ftsIndexText(text),
       embed_text: [bab.title, text, textEn].filter(Boolean).join('\n').slice(0, EMBED_MAX),
-      extra: JSON.stringify({ riyad: h.n, bab: h.bab, attribution: h.takhrij ?? null, class: 'sahih', tier: '3' }),
+      extra: JSON.stringify({ riyad: h.n, bab: h.bab, attribution: h.attribution ?? null, class: 'sahih', tier: '3' }),
     }
   })
 

@@ -11,7 +11,8 @@
 #     nearest checked hadith before and after it (no more than 6 numbers away), and its length is that of a translation.
 #     A hadith whose companion does not stand there breaks the run around it.
 # Also: each edition hadith's HadeethEnc id where HadeethEnc has the hadith from Riyad al-Salihin and its Arabic is the
-# edition's (80% of the letters, the matn in it, no rival: number_app of the older build).
+# edition's (80% of the letters, the matn in it, no rival: number_app of the older build), with that row's grade and
+# attribution letter for letter (the hadith's takhrij in the book: never the editor's).
 #
 #   python3 -I scripts/ingest/riyad-book-langs.py [--only <lang>]   (one language, the HadeethEnc ids kept)
 # Writes data/processed/riyad-book/riyad-book-<lang>.json and the HadeethEnc ids into riyad-book-ar.json (outside git),
@@ -152,14 +153,46 @@ def main():
     for hid, n in num.items():
         he.setdefault(str(n), []).append(hid)
     # written into the Arabic book itself: each hadith's HadeethEnc ids (the page links to them; «اسأل» reads them)
+    # and its grade and takhrij as HadeethEnc gives them, letter for letter (Talal 1 Dec 15:32: the takhrij from the
+    # encyclopedia, never the editor's): the row of the lowest tier, then the smallest id. Its attribution adds to
+    # an-Nawawi's own words for «in the two Sahihs»; its class marks a weak hadith (none of the matched rows is).
+    herows = {}
+    if not only:
+        for line in open(os.path.join(ROOT, 'data/processed/hadith.jsonl'), encoding='utf-8'):
+            if '"lang":"ar"' not in line and '"lang": "ar"' not in line:
+                continue
+            r = json.loads(line)
+            if r['lang'] == 'ar':
+                herows[str(r['id'])] = r
     for k, h in ([] if only else book['hadiths'].items()):
-        h.pop('he', None)
+        for f in ('he', 'grade', 'attribution', 'weak'):
+            h.pop(f, None)
         if k in he:
             h['he'] = sorted(he[k], key=int)
+            matched = sorted((herows[i] for i in h['he'] if i in herows), key=lambda r: (str(r.get('tier')), int(r['id'])))
+            if matched:
+                r = matched[0]
+                if r.get('grade'):
+                    h['grade'] = r['grade']
+                if r.get('attribution'):
+                    h['attribution'] = r['attribution']
+                if r.get('class') in ('weak', 'mawdu', 'mixed', 'daif'):
+                    h['weak'] = True
+                a = DIA.sub('', r.get('attribution') or '')
+                bu = 'البخاري' in a or 'متفق عليه' in a
+                mu = 'مسلم' in a or 'متفق عليه' in a
+                was = h.get('sahihayn')
+                bu = bu or was in ('both', 'bukhari')
+                mu = mu or was in ('both', 'muslim')
+                if bu or mu:
+                    h['sahihayn'] = 'both' if bu and mu else 'bukhari' if bu else 'muslim'
     if not only:
         json.dump(book, open(os.path.join(OUT, 'riyad-book-ar.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     if not only:
-        report['hadeethenc'] = {'appRowsNamingRiyad': len(rows), 'matched': len(num), 'editionHadiths': len(he), 'notMatched': dict(nwhy)}
+        hs = book['hadiths'].values()
+        report['hadeethenc'] = {'appRowsNamingRiyad': len(rows), 'matched': len(num), 'editionHadiths': len(he), 'notMatched': dict(nwhy),
+                                'gradeFromHadeethEnc': sum(1 for h in hs if h.get('grade')), 'weak': sum(1 for h in hs if h.get('weak')),
+                                'sahihayn': dict(Counter(h.get('sahihayn', '-') for h in hs))}
         print('hadeethenc', report['hadeethenc'])
 
     def write(lang, it, fname, got):

@@ -2,9 +2,9 @@
 // the screen, the cards and the tests share, apart from React. The files are built outside git
 // (data/processed/riyad-book/riyad-book-<lang>.json; scripts/ingest/riyad-book-build.py and riyad-book-langs.py):
 //   ar    IslamHouse's Arabic edition (item 111275): the books, the chapters with their opening ayat and an-Nawawi's
-//         words, and the 1,896 hadiths by the edition's numbers, each with the editor's takhrij as printed, the flags
-//         the takhrij gives (in al-Bukhari's or Muslim's Sahih; weak by the editor's word) and the HadeethEnc ids whose
-//         Arabic is that hadith;
+//         words, and the 1,896 hadiths by the edition's numbers, an-Nawawi's text alone (the editor's footnotes, takhrij
+//         and comments are left out: Talal 1 Dec 15:32), with the HadeethEnc ids whose Arabic is that hadith and that
+//         row's grade and attribution as the hadith's takhrij;
 //   <xx>  a language's Riyad al-Salihin on IslamHouse, a human translation: each hadith's text verbatim, by the
 //         edition's number, where the text proves it is the same hadith.
 
@@ -13,12 +13,14 @@ export type RiyadHadith = {
   bab: number
   /** an-Nawawi's text as the edition prints it: the hadith, his grading and attribution, his notes after it */
   text: string
-  /** the editor's takhrij footnote of that number, as printed (its sources and grading only) */
-  takhrij?: string
-  /** in al-Bukhari's Sahih, Muslim's, or both, by the takhrij's first sources */
+  /** in al-Bukhari's Sahih, Muslim's, or both: by an-Nawawi's own words at its end («متفق عليه», «رواه البخاري»,
+   *  «رواه مسلم»), or by HadeethEnc's attribution of the same hadith; never by the editor's takhrij */
   sahihayn?: 'both' | 'bukhari' | 'muslim'
-  /** weak by the editor's word in the takhrij (CLAUDE.md §3.10: shown with its badge, never an answer, never the day's) */
+  /** weak by HadeethEnc's grade of the same hadith (CLAUDE.md §3.10: shown with its badge, never an answer, never the day's) */
   weak?: boolean
+  /** HadeethEnc's grade and attribution of the same hadith, letter for letter (the book's takhrij line; none without a match) */
+  grade?: string
+  attribution?: string
   /** HadeethEnc's ids whose Arabic is this hadith */
   he?: string[]
 }
@@ -57,7 +59,7 @@ export const riyadCredit = (s: RiyadSource) => [s.title, s.by, 'IslamHouse'].fil
 export const firstPara = (h: Pick<RiyadHadith, 'text'>) => h.text.split('\n')[0]
 
 /** Whether a hadith may be the day's (CLAUDE.md §3.10: only the agreed-upon and what al-Bukhari or Muslim narrated),
- *  by the edition's own takhrij; never a weak one; never a long one (the card holds a short text). */
+ *  by an-Nawawi's words or HadeethEnc's attribution; never a weak one; never a long one (the card holds a short text). */
 export const dayEligible = (h: RiyadHadith, max = 600) => !h.weak && !!h.sahihayn && firstPara(h).length <= max
 
 const DAY = 86_400_000

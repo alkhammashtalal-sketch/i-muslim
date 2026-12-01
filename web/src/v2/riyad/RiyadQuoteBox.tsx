@@ -1,5 +1,5 @@
 // A hadith of Riyad al-Salihin in an answer (decision 420 §5; worker/src/ask.ts quoteOf, `riyad`): under its text, the
-// editor's takhrij as the edition prints it, and the hadith in the book (/today/riyad/<bab>/<n>), where its chapter,
+// HadeethEnc's attribution of the same hadith where it has one (never the editor's footnotes), and the hadith in the book (/today/riyad/<bab>/<n>), where its chapter,
 // its translation by people and its cards are. No «بسّط لي» on a hadith (reply 0048).
 import type { Quote } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
