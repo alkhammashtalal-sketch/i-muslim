@@ -64,7 +64,7 @@ def rows_of(d, l):
     p = os.path.join(ROOT, d, f'{l}.json')
     return json.load(open(p))['rows'] if os.path.exists(p) else {}
 
-HISN = {l: rows_of('data/hisn-meanings', l) for l in SERVED}
+HISN = {l: {**rows_of('data/hisn-meanings-2', l), **rows_of('data/hisn-meanings', l)} for l in SERVED}
 HDE = {l: rows_of('data/hadeethenc-dhikr', l) for l in SERVED}
 EN_HAS = lambda k: bool(HISN['en'].get(k)) or bool((HDE['en'].get(k) or {}).get('meaning'))
 

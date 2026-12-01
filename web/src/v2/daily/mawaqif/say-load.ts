@@ -5,10 +5,13 @@
 import { useEffect, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { loadHisn } from '../adhkar/hisn'
+import type { HisnFile } from '../adhkar/hisn-model'
 import { AUTO_SAY, SCRIPT_OF, type AutoFile, type HdeFile, type PronFile, type SayFiles } from './say-model'
 
 const PRON = import.meta.glob<PronFile>('../../../../../data/hisn-pron/*.json', { import: 'default' })
 const HDE = import.meta.glob<HdeFile>('../../../../../data/hadeethenc-dhikr/*.json', { import: 'default' })
+// add-on 0072-add269: second editions of Hisn al-Muslim in a language (the same shape as data/hisn-meanings)
+const HISN2 = import.meta.glob<HisnFile>('../../../../../data/hisn-meanings-2/*.json', { import: 'default' })
 const AUTO = import.meta.glob<AutoFile>('../../../../../data/dhikr-say-auto/[A-Z]*.json', { import: 'default' })
 
 /** One chunk of a glob, once (null: none for that name, or it could not be read: the next opening tries again). */
@@ -25,15 +28,17 @@ function once<T>(glob: Record<string, () => Promise<T>>, dir: string) {
   }
 }
 const loadPron = once(PRON, 'hisn-pron')
+const loadHisn2 = once(HISN2, 'hisn-meanings-2')
 const loadHde = once(HDE, 'hadeethenc-dhikr')
 const loadAuto = once(AUTO, 'dhikr-say-auto')
 
 /** The files for `lang` (a content language): none read in Arabic. */
 export async function loadSayFiles(lang: string, auto = AUTO_SAY): Promise<SayFiles> {
-  if (lang === 'ar') return { lang, hisn: null, hisnEn: null, pron: null, pronEn: null, hde: null, hdeEn: null, auto: null }
+  if (lang === 'ar') return { lang, hisn: null, hisn2: null, hisnEn: null, pron: null, pronEn: null, hde: null, hdeEn: null, auto: null }
   const script = SCRIPT_OF[lang] ?? 'Latn'
-  const [hisn, hisnEn, pron, pronEn, hde, hdeEn, a] = await Promise.all([
+  const [hisn, hisn2, hisnEn, pron, pronEn, hde, hdeEn, a] = await Promise.all([
     loadHisn(lang),
+    loadHisn2(lang),
     loadHisn('en'),
     loadPron(lang),
     loadPron('en'),
@@ -41,7 +46,7 @@ export async function loadSayFiles(lang: string, auto = AUTO_SAY): Promise<SayFi
     loadHde('en'),
     auto && script !== 'Arab' ? loadAuto(script) : null,
   ])
-  return { lang, hisn, hisnEn, pron, pronEn, hde, hdeEn, auto: a }
+  return { lang, hisn, hisn2, hisnEn, pron, pronEn, hde, hdeEn, auto: a }
 }
 
 const READY = new Map<string, SayFiles>()

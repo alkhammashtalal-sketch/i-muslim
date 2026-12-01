@@ -15,7 +15,9 @@
 //               saying `from: 'auto'`;
 //            Arabic-script readers (ur fa ps ku, and ug since add269) read the Arabic letters themselves, with their marks, as they read the
 //            Quran: no line (add266 §2ج; relay/w1/0072-review-queue/widget-say/places.md says why).
-//   meaning  1. Hisn al-Muslim in the reader's language (data/hisn-meanings/<lang>.json, decision 15 of 1.3);
+//   meaning  1. Hisn al-Muslim in the reader's language (data/hisn-meanings/<lang>.json, decision 15 of 1.3), then
+//               another edition of it in the same language for the adhkar the first lacks (data/hisn-meanings-2,
+//               add-on 0072-add269: «كل طبعة», each with its own item and credit);
 //            2. HadeethEnc's own title of the dhikr's hadith in the reader's language (data/hadeethenc-dhikr, `meaning`);
 //            3. none in the reader's language: the line «لا ترجمة معتمدة لهذا الذكر بلغتك بعد» (TOOLS.noApprovedTr), and
 //               under it the English edition's (1, then 2) where there is one (CLAUDE.md §4: a language with no
@@ -54,6 +56,8 @@ export const SCRIPT_OF: Record<string, string> = Object.fromEntries(BY_SCRIPT.fl
 export type SayFiles = {
   lang: string
   hisn: HisnFile | null
+  /** add-on 0072-add269: a second edition in the reader's language (data/hisn-meanings-2/<lang>.json) */
+  hisn2?: HisnFile | null
   hisnEn: HisnFile | null
   pron: PronFile | null
   pronEn: PronFile | null
@@ -106,6 +110,8 @@ export function meaningLine(key: string, f: SayFiles): { meaning: GlossLine | nu
   if (f.lang === 'ar') return { meaning: null, none: false }
   const own = f.hisn?.rows[key]
   if (own) return { meaning: { text: own.text, lang: f.hisn!.lang, dir: dirOf(f.hisn!.lang), from: 'book', source: hisnSrc(f.hisn!), edition: f.hisn!.lang }, none: false }
+  const two = f.hisn2?.rows[key]
+  if (two) return { meaning: { text: two.text, lang: f.hisn2!.lang, dir: dirOf(f.hisn2!.lang), from: 'book', source: hisnSrc(f.hisn2!), edition: f.hisn2!.lang }, none: false }
   const hde = f.hde?.rows[key]?.meaning
   if (hde) return { meaning: { text: hde, lang: f.lang, dir: dirOf(f.lang), from: 'hadeethenc', source: hdeSrc(f.hde!, key), edition: f.lang }, none: false }
   if (f.lang === 'en') return { meaning: null, none: true }

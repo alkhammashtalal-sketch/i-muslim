@@ -528,7 +528,9 @@ export async function audit(opts = {}) {
     const hisn = Object.fromEntries(
       NON_AR.map((l) => {
         const f = P('data/hisn-meanings', `${l}.json`)
-        return [l, has(f) ? readJson(f).rows : {}]
+        // add-on 0072-add269: a second edition in the language fills the adhkar the first lacks (say-model.ts)
+        const f2 = P('data/hisn-meanings-2', `${l}.json`)
+        return [l, { ...(has(f2) ? readJson(f2).rows : {}), ...(has(f) ? readJson(f).rows : {}) }]
       }),
     )
     const split = readJson(P('data/adhkar-split.json'))
