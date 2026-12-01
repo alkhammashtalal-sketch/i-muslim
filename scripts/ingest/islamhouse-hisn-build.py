@@ -455,6 +455,12 @@ ADD269 = {
     'tg': {**RISALA, 'lex': 'tg', 'item': 2846944, 'file': 'risala_tg-hisnul_muslim.pdf'},
     'sr': {**RISALA, 'lex': 'sr', 'item': 2846940, 'file': 'risala_sr_hisnulmuslim.pdf', 'reject': r"[„“”\"]|\w['’]\w"},
     'sq#2': {**RISALA, 'lang': 'sq', 'lex': 'sq', 'item': 2846932, 'file': 'risala_sq-hisnul_muslim.pdf'},
+    # Russian 888254 (DOCX, «Дуа из Корана и Сунны»): the reading in "…", the Arabic, then «Перевод: <meaning>»
+    # (a note after the meaning's closing quotation mark, «…Знающий!" ( Эти слова следует повторять трижды…»: not taken)
+    'ru#2': {'lang': 'ru', 'item': 888254, 'file': 'ru_Dua_iz_korana_i_sunny.docx', 'pick': 'prefix:Перевод\\s*:', 'num': None, 'numPrefix': r'^Перевод\s*:\s*',
+             'reject': r'["”»]\s*\S'},
+    # (the Azerbaijani risala edition 2846520 was read and left out: its text layer splits words, «q ədər», «v ə»)
+    'tr#2': {**RISALA, 'lang': 'tr', 'item': 2846936, 'file': 'risala_tr-hisnul_muslim.pdf'},
 }
 LANGS.update(ADD269)
 QOPEN, QCLOSE = '“"«', r'[”"»]\s*[.,;]?\s*(\(\s*\d{0,3}\s*\))?\s*$'

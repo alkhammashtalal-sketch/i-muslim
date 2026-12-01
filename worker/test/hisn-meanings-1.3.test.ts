@@ -191,3 +191,29 @@ describe('Hisn al-Muslim from IslamHouse (decision 15 of 1.3)', () => {
     expect(fs.existsSync(P(DIR, 'ar.json'))).toBe(false)
   })
 })
+
+// add-on 0072-add269: a second edition in a language (data/hisn-meanings-2), only for the adhkar the first lacks
+describe('Hisn al-Muslim, second editions (add-on 0072-add269)', () => {
+  const DIR2 = 'data/hisn-meanings-2'
+  const FILES2 = fs.existsSync(P(DIR2)) ? fs.readdirSync(P(DIR2)).filter((f) => f.endsWith('.json')).map((f) => json<HisnFile>(`${DIR2}/${f}`)) : []
+  it('each is another IslamHouse item of a served language, and adds only what the first edition lacks', () => {
+    for (const f of FILES2) {
+      expect(SERVED_CODES.has(f.lang), f.lang).toBe(true)
+      expect(f.source.url, f.lang).toBe(`https://islamhouse.com/${f.lang}/books/${f.source.item}/`)
+      const first = FILES.find((x) => x.lang === f.lang)
+      expect(first, f.lang).toBeTruthy()
+      expect(f.source.item, f.lang).not.toBe(first!.source.item)
+      for (const [k, row] of Object.entries(f.rows)) {
+        expect(KEYS.has(k), `${f.lang} ${k}`).toBe(true)
+        expect(first!.rows[k], `${f.lang} ${k}`).toBeUndefined()
+        expect(row.text.trim(), `${f.lang} ${k}`).toBe(row.text)
+        expect((row.text.match(/[ء-ي]/g) ?? []).length, `${f.lang} ${k}`).toBeLessThan(4)
+      }
+      const s = json<Sample>(`data/samples/islamhouse-hisn/${f.lang}-2.json`)
+      for (const r of s.rows) expect(f.rows[r.key]?.text, `${f.lang} ${r.key}`).toBe(r.text)
+      if (!fs.existsSync(P(s.staged))) continue
+      const plain = fold(read(s.staged))
+      for (const [k, row] of Object.entries(f.rows)) expect(plain.includes(fold(row.text)) || inRuns(plain, fold(row.text)), `${f.lang} ${k}`).toBe(true)
+    }
+  })
+})
