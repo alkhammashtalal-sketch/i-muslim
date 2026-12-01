@@ -358,17 +358,21 @@
   z-index: 2;
   background: #f1e6cc url('/art/paper.png') 0 0 / 320px;
 }
+/* Decision 432 (3): the halves' outer frame sides sit 2 px past the screen's edges (off screen by design), which gave
+ * the phone page 2 px of sideways scroll. The row now clips them at its own sides: it is 1.5 px taller each way so the
+ * frame's long sides stay whole, and the halves keep the same place on screen; nothing drawn changes. */
 .mh-orn {
   position: absolute;
   left: 0;
   right: 0;
-  top: calc(4px * var(--s, 1));
-  height: calc(22px * var(--s, 1));
+  top: calc(4px * var(--s, 1) - 1.5px);
+  height: calc(22px * var(--s, 1) + 3px);
+  overflow: hidden;
 }
 .mh-orn-half {
   position: absolute;
-  top: -1.5px;
-  bottom: -1.5px;
+  top: 0;
+  bottom: 0;
   border: 1.5px solid #b8913f;
   box-shadow: inset 0 0 0 0.8px #e2c27c;
   background: url('/art/band.webp') 0 0 / auto 100% repeat-x;
@@ -411,6 +415,7 @@
 /* (add265 §4: there the band stays one line of whole motifs from the left edge, as decision 4 measured it, in the row's
  * fine gold rules above and under it; the halves are the phone's) */
 :root[data-bleed] .scroll.is-home .mh-orn {
+  overflow: visible;
   top: calc(15px * var(--s, 1) - var(--band-h, calc(22px * var(--s, 1))) / 2);
   height: var(--band-h, calc(22px * var(--s, 1)));
   background: url('/art/band.webp') 0 0 / auto 100% repeat-x;
