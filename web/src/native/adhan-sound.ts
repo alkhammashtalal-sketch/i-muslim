@@ -6,7 +6,7 @@
 // choice of another kind gets Android channels of its own (`p-<prayer>-…`: the sound belongs to the channel), made only
 // once that choice is made.
 import { CALM, soundFor, usable, type Ready, type SoundId, type SoundManifest } from './alert-sounds'
-import { DEFAULT_MUEZZIN, MUEZZINS, PRAYERS, type AdhanMode, type Muezzin, type Prayer } from './adhan-prefs'
+import { DEFAULT_MUEZZIN, FULL_ONLY, MUEZZINS, PRAYERS, type AdhanMode, type Muezzin, type Prayer } from './adhan-prefs'
 
 /** A silent CAF in the iPhone app's bundle (web/ios/App/App/muslim-silence.caf, 0.5 s of silence): a notification that
  *  plays it vibrates by the phone's own «Sounds & Haptics» settings and makes no sound. iOS has no other way for a
@@ -27,14 +27,19 @@ export const spokenId = (p: Prayer, lang: string) => `spoken-${p}-${lang}`
  *  system (the alarm file too on the iPhone). Never a Fajr recording in another voice, never a spliced tathwib: the
  *  manifest lists only recordings that passed the segment check (scripts/adhan/check_segments.ts). */
 export function isComplete(m: SoundManifest, z: Muezzin, os: 'ios' | 'android'): boolean {
-  return PRAYERS.every((p) => !!usable(m, shortId(p, z), os) && !!usable(m, fullId(p, z), os) && (os === 'android' || !!usable(m, alarmId(p, z), os)))
+  // A full-only muezzin (decision 425): his full adhan (and alarm file) for the five, his clip for the four; no Fajr clip.
+  const clip = (p: Prayer) => (FULL_ONLY.includes(z) && p === 'fajr') || !!usable(m, shortId(p, z), os)
+  return PRAYERS.every((p) => clip(p) && !!usable(m, fullId(p, z), os) && (os === 'android' || !!usable(m, alarmId(p, z), os)))
 }
 
-/** The muezzins that can ring this prayer on this system. Another muezzin than Doha's is offered only when complete
+/** The muezzins that can ring this prayer on this system (with `mode`, for that mode: a full-only muezzin under
+ *  «الأذان كاملًا» alone). Another muezzin than Doha's is offered only when complete
  *  (add176 §٢), for every prayer alike, so whoever is chosen for Fajr rings his own Fajr recording and the four his
  *  ordinary one; Doha's, the default since 1.1, as before: those of its files that are usable for this prayer. */
-export function muezzinsFor(m: SoundManifest, p: Prayer, os: 'ios' | 'android'): Muezzin[] {
-  return MUEZZINS.filter((z) => (z === DEFAULT_MUEZZIN ? !!usable(m, fullId(p, z), os) || !!usable(m, shortId(p, z), os) : isComplete(m, z, os)))
+export function muezzinsFor(m: SoundManifest, p: Prayer, os: 'ios' | 'android', mode?: AdhanMode): Muezzin[] {
+  return MUEZZINS.filter((z) =>
+    z === DEFAULT_MUEZZIN ? !!usable(m, fullId(p, z), os) || !!usable(m, shortId(p, z), os) : isComplete(m, z, os) && (mode === undefined || mode === 'full' || !FULL_ONLY.includes(z)),
+  )
 }
 
 /** What the phone can do for the full adhan of one prayer now: ring it as an alarm (iOS 26 AlarmKit allowed, with the

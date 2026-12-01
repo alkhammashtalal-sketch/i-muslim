@@ -108,7 +108,7 @@ describe('the choices', () => {
     // Without the full recordings (or one prayer missing, or not approved): three choices.
     const noFull = { ...shipped, sounds: shipped.sounds.filter((s) => !s.id.startsWith('adhan-full')) }
     expect(fullOffered(noFull, 'ios')).toBe(false)
-    const noIsha = { ...shipped, sounds: shipped.sounds.filter((s) => s.id !== 'adhan-full-isha') }
+    const noIsha = { ...shipped, sounds: shipped.sounds.filter((s) => s.id !== 'adhan-full-isha' && !s.id.startsWith('adhan-full--')) }
     expect(fullOffered(noIsha, 'android')).toBe(false)
     const unapproved = { ...shipped, sounds: shipped.sounds.map((s) => (s.id.startsWith('adhan-full') ? { ...s, approved: false } : s)) }
     expect(fullOffered(unapproved, 'ios')).toBe(false)

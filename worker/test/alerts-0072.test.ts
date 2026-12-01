@@ -185,17 +185,26 @@ describe('the sounds’ manifest (add-on 0072-add20 §1)', () => {
     const doha = ['adhan-fajr-short', 'adhan-full-asr', 'adhan-full-dhuhr', 'adhan-full-fajr', 'adhan-full-isha', 'adhan-full-maghrib', 'adhan-short']
     const alarms = ['adhan-alarm-asr', 'adhan-alarm-dhuhr', 'adhan-alarm-fajr', 'adhan-alarm-isha', 'adhan-alarm-maghrib']
     const egypt = ['adhan-alarm--egypt', 'adhan-full--egypt', 'adhan-short--egypt']
-    expect(shipped.sounds.map((s) => s.id).sort()).toEqual([...doha, ...alarms, ...egypt].sort())
+    // Decision 425: the Two Holy Mosques' muezzins, each his clip, full adhan and alarm file, regular and Fajr; Hakim no
+    // Fajr clip (his tathwib takes 43 s).
+    const named = ['daghriri', 'khoj', 'afifi', 'surayhi', 'hakim'].flatMap((z) =>
+      ['short', 'full', 'alarm', 'fajr-short', 'fajr-full', 'fajr-alarm'].filter((x) => !(z === 'hakim' && x === 'fajr-short')).map((x) => `adhan-${x}--${z}`),
+    )
+    expect(shipped.sounds.map((s) => s.id).sort()).toEqual([...doha, ...alarms, ...egypt, ...named].sort())
     const paths = new Set<string>()
     for (const e of shipped.sounds) {
       // Egypt's stays unapproved (never offered) until the coordinator has listened: its whole-file transcript was
       // borderline (add-on 0072-add163 §٣.5; adhan-1.3/transcripts/).
       expect(e.approved, e.id).toBe(!e.id.endsWith('--egypt'))
-      expect(e.credit).toEqual(
-        e.id.endsWith('--egypt')
-          ? { source: 'Adhan From Egypt Abdulnasser Harak', url: 'https://archive.org/details/adhan-from-egypt-abdulnasser-harak', license: 'Public Domain Mark 1.0' }
-          : { source: 'Adhan Recordings from Doha, Qatar', url: 'https://archive.org/details/adhan.recordings.from.doha.qatar', license: 'Public Domain Mark 1.0' },
-      )
+      if (/--(daghriri|khoj|afifi|surayhi|hakim)$/.test(e.id)) {
+        expect(e.credit.license, e.id).toBe('Used with permission (decision 425, 1 Dec 2026)')
+        expect(e.credit.url, e.id).toMatch(/^https:\/\/archive\.org\/details\//)
+      } else
+        expect(e.credit).toEqual(
+          e.id.endsWith('--egypt')
+            ? { source: 'Adhan From Egypt Abdulnasser Harak', url: 'https://archive.org/details/adhan-from-egypt-abdulnasser-harak', license: 'Public Domain Mark 1.0' }
+            : { source: 'Adhan Recordings from Doha, Qatar', url: 'https://archive.org/details/adhan.recordings.from.doha.qatar', license: 'Public Domain Mark 1.0' },
+        )
       for (const f of Object.values(e.files)) {
         const b = fs.readFileSync(path.join(ROOT, 'web/public', f.path))
         expect(b.length, f.path).toBe(f.bytes)
@@ -204,7 +213,7 @@ describe('the sounds’ manifest (add-on 0072-add20 §1)', () => {
       }
     }
     // The alert clips are under Apple's 30 seconds; nothing in the folder that the manifest does not list.
-    for (const id of ['adhan-short', 'adhan-fajr-short', 'adhan-short--egypt']) expect(shipped.sounds.find((s) => s.id === id)!.files.ios!.seconds).toBeLessThan(MAX_ALERT_SECONDS)
+    for (const e of shipped.sounds.filter((s) => /short/.test(s.id))) for (const f of Object.values(e.files)) expect(f.seconds, e.id).toBeLessThan(MAX_ALERT_SECONDS)
     expect(fs.readdirSync(path.join(ROOT, 'web/public/sounds')).sort()).toEqual([...paths, 'manifest.json'].sort())
   })
 

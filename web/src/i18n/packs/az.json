@@ -2686,6 +2686,8 @@
   "muezzin": "Azan haradan",
   "places.doha": "Doha",
   "places.egypt": "Misir",
+  "mosques.makkah": "Məscidulharam",
+  "mosques.madinah": "Məscidi-Nəbəvi",
   "preview": "Dinlə",
   "stopPreview": "Dayandır",
   "previewFailed": "Səs indi başlamadı; bir azdan yenidən cəhd edin",
@@ -2713,7 +2715,8 @@
   "playing": "{p} azanı",
   "stop": "Dayandır",
   "channel": "{p}: {s}",
-  "sources": "Azan yazıları; hamısı səhifələrində göstərildiyi kimi açıq lisenziya ilə dərc olunub:"
+  "sources": "Azan yazıları; hamısı səhifələrində göstərildiyi kimi açıq lisenziya ilə dərc olunub:",
+  "sourcesPermission": "İki Müqəddəs Məscidin müəzzinlərinin yazıları, icazə ilə istifadə olunur:"
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "Namaz vaxtı sizə hansı səslə xəbər verilsin?",

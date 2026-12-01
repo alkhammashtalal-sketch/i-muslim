@@ -2765,6 +2765,8 @@
   "muezzin": "Adhan từ",
   "places.doha": "Doha",
   "places.egypt": "Ai Cập",
+  "mosques.makkah": "Masjid Haram",
+  "mosques.madinah": "Thánh đường của Nabi",
   "preview": "Nghe",
   "stopPreview": "Dừng",
   "previewFailed": "Âm thanh chưa phát được lúc này; vui lòng thử lại sau ít phút",
@@ -2792,7 +2794,8 @@
   "playing": "Adhan giờ {p}",
   "stop": "Dừng",
   "channel": "{p}: {s}",
-  "sources": "Các bản ghi Adhan, tất cả được công bố theo giấy phép mở như ghi trên trang của chúng:"
+  "sources": "Các bản ghi Adhan, tất cả được công bố theo giấy phép mở như ghi trên trang của chúng:",
+  "sourcesPermission": "Các bản ghi của các muezzin hai Thánh đường linh thiêng, được dùng với sự cho phép:"
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "Bạn muốn được báo bằng âm thanh nào khi đến giờ lễ nguyện Salah?",

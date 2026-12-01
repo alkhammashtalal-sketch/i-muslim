@@ -2662,6 +2662,8 @@
   "muezzin": "اذان له",
   "places.doha": "دوحه",
   "places.egypt": "مصر",
+  "mosques.makkah": "مسجد الحرام",
+  "mosques.madinah": "مسجد نبوي",
   "preview": "واورئ",
   "stopPreview": "ودرول",
   "previewFailed": "غږ اوس پیل نه شو؛ لږ وروسته بیا هڅه وکړئ",
@@ -2689,7 +2691,8 @@
   "playing": "د {p} اذان",
   "stop": "ودرول",
   "channel": "{p}: {s}",
-  "sources": "د اذان ثبتونه، ټول د خلاص جواز سره خپاره شوي لکه څنګه چې یې په پاڼو کې راغلي:"
+  "sources": "د اذان ثبتونه، ټول د خلاص جواز سره خپاره شوي لکه څنګه چې یې په پاڼو کې راغلي:",
+  "sourcesPermission": "د دواړو سپېڅلو جوماتونو د مؤذنانو ثبتونه، په اجازې کارول شوي:"
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "د لمانځه پر وخت په کوم غږ خبر شئ؟",

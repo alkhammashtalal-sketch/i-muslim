@@ -2634,6 +2634,8 @@
   "muezzin": "宣礼词来自",
   "places.doha": "多哈",
   "places.egypt": "埃及",
+  "mosques.makkah": "禁寺",
+  "mosques.madinah": "先知寺",
   "preview": "试听",
   "stopPreview": "停止",
   "previewFailed": "声音刚才未能播放；请稍后再试",
@@ -2661,7 +2663,8 @@
   "playing": "{p}宣礼词",
   "stop": "停止",
   "channel": "{p}：{s}",
-  "sources": "宣礼词录音，均按其页面所示以开放许可发布："
+  "sources": "宣礼词录音，均按其页面所示以开放许可发布：",
+  "sourcesPermission": "两圣寺宣礼员的录音，经许可使用："
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "礼拜时间到时，用哪种声音提醒你？",

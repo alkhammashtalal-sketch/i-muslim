@@ -45,8 +45,15 @@ export const VOLUME_STEPS = [0.25, 0.5, 0.75, 1] as const
  *  the person's name, when the source page gives one, is on the sources page alone («عن التطبيق», About.tsx). Doha:
  *  the five prayers, Fajr with «الصلاة خير من النوم»; Egypt: the four (its recording is not a Fajr adhan). The other
  *  candidates of add-on 0072-add163 §٣.4 did not pass the wording check (relay/w1/0072-review-queue/adhan-1.3/build.md). */
-export const MUEZZINS = ['doha', 'egypt'] as const
+//
+// Decision 425 (Talal 1 Dec 15:32: «حطهم كلهم بأسمائهم وصورهم … زي ما احنا مسويين مع القراء»): the muezzins of the Two
+// Holy Mosques of decision 411 join, each by his name and mosque (muezzins.ts) as the reciters are named; Doha stays the
+// default until the person chooses. Hakim's Fajr tathwib takes 43 s, past a notification's 30 s: he is offered for
+// «الأذان كاملًا» alone (FULL_ONLY), never as an alert clip for Fajr.
+export const MUEZZINS = ['doha', 'egypt', 'daghriri', 'khoj', 'afifi', 'surayhi', 'hakim'] as const
 export type Muezzin = (typeof MUEZZINS)[number]
+/** Muezzins offered for the full adhan only (adhan-sound.ts muezzinsFor). */
+export const FULL_ONLY: readonly Muezzin[] = ['hakim']
 export const isMuezzin = (m: unknown): m is Muezzin => (MUEZZINS as readonly unknown[]).includes(m)
 export const DEFAULT_MUEZZIN: Muezzin = 'doha'
 

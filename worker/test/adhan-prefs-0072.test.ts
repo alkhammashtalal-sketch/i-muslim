@@ -242,9 +242,13 @@ describe('a complete muezzin only (add-on 0072-add176 §٢)', () => {
     expect(isComplete(noAlarm, 'egypt', 'ios')).toBe(false)
     expect(isComplete(noAlarm, 'egypt', 'android')).toBe(true)
   })
-  it('the shipped manifest: Doha is the one muezzin offered, for every prayer', () => {
+  it('the shipped manifest: Doha and the Two Holy Mosques\' muezzins of decision 425; Hakim for the full adhan alone', () => {
     const shipped = parseManifest(JSON.parse(fs.readFileSync(path.join(ROOT, 'web/public/sounds/manifest.json'), 'utf8')))
-    for (const os of ['ios', 'android'] as const) for (const p of PRAYERS) expect(muezzinsFor(shipped, p, os)).toEqual(['doha'])
+    for (const os of ['ios', 'android'] as const)
+      for (const p of PRAYERS) {
+        expect(muezzinsFor(shipped, p, os, 'full')).toEqual(['doha', 'daghriri', 'khoj', 'afifi', 'surayhi', 'hakim'])
+        expect(muezzinsFor(shipped, p, os, 'short')).toEqual(['doha', 'daghriri', 'khoj', 'afifi', 'surayhi'])
+      }
   })
 })
 
@@ -279,8 +283,9 @@ describe('the strings', () => {
       expect(ADHAN_TEXT[f.replace('.json', '')].modes.full).toBe(t['modes.full'])
     }
   })
-  it('the muezzins by place only (CLAUDE.md §14), and the spoken words in every language name the prayer', () => {
-    expect(Object.keys(ADHAN_TEXT.ar.places).sort()).toEqual([...MUEZZINS].sort())
+  it('Doha and Egypt by their place, the others by name (decision 425), and the spoken words in every language name the prayer', async () => {
+    const { MUEZZIN_INFO } = await import('../../web/src/native/muezzins')
+    expect([...Object.keys(ADHAN_TEXT.ar.places), ...Object.keys(MUEZZIN_INFO)].sort()).toEqual([...MUEZZINS].sort())
     for (const n of Object.values(ADHAN_TEXT.ar.places)) expect(n).not.toMatch(/فؤاد|حارك|عبدالناصر|عبد الناصر/)
     expect(spokenText('ar', 'dhuhr')).toBe('حان الآن موعد صلاة الظهر')
     expect(spokenText('en', 'isha')).toBe('It is now time for Isha prayer')
