@@ -66,7 +66,7 @@ echo "deploy: $ENV_NAME serves $PREV now; commit $SHA from a clean worktree"
 (cd "$WT/web" && npm ci --silent)
 (cd "$WT/worker" && npm ci --silent)
 # 1. The checks, then 2. the build.
-(cd "$WT/worker" && npm run typecheck && npm test)
+(cd "$WT/worker" && npm run typecheck && nice -n 5 npm test -- --maxWorkers=2)  # the load rules (Talal 29 Nov 23:01): two workers, not one per core
 (cd "$WT/web" && npm run build)
 
 # A commit older than env v11 has no v11 section: it takes HEAD's file for the deploy alone (as scripts/deploy-v11.sh).
