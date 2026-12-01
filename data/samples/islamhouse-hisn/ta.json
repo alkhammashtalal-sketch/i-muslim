@@ -1,0 +1,13 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/ta.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/ta/ta_hisn_almuslim2.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 411808, https://islamhouse.com/ta/books/411808/.",
+ "lang": "ta",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/ta/ta_hisn_almuslim2.pdf.ocr2.txt",
+ "rows": [
+  {
+   "key": "5024",
+   "text": "யா அல்லாஹ்! நீயே எனக்கு பக்கபலம். நீயே எனக்கு உதவி செய்பவன். உனது உதவி கொண்டே நான் சுற்றிச் சுழல்கிறேன். மேலும் உன் உதவி கொண்டே தாக்குதல் தொடுக்கிறேன். உனது உதவி கொண்டே (எதிரிக ளுடன்) போரிடுகிறேன்.",
+   "line": 494,
+   "arLine": 492
+  }
+ ]
+}

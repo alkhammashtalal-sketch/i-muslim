@@ -1,0 +1,37 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/bn.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/bn/risala_bn_hisn_almuslim.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 2842275, https://islamhouse.com/bn/books/2842275/.",
+ "lang": "bn",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/bn/risala_bn_hisn_almuslim.pdf.ocr2.txt",
+ "rows": [
+  {
+   "key": "65527",
+   "text": "হে আল্লাহ! মুষলধারায় উপকারী বৃষ্টি বর্ষণ করুন।",
+   "line": 1163,
+   "arLine": 1161
+  },
+  {
+   "key": "mq:clothes-0",
+   "text": "হে আল্লাহ! আপনারই জন্য সকল হাম্দ-প্রশংসা। আপনিই এটি আমাকে পরিয়েছেন। আমি আপনার কাছে এর কল্যাণ ও এটি যে উদ্দেশ্যে তৈরি হয়েছে তার কল্যাণ প্রার্থনা করি। আর আমি এর অনিষ্ট এবং এটি যে জন্য তৈরি করা হয়েছে তার অনিষ্ট থেকে আপনার আশ্রয় চাই।",
+   "line": 54,
+   "arLine": 50
+  },
+  {
+   "key": "mq:fasting-3",
+   "text": "আপনাদের কাছে সাওম পালনকারীরা ইফতার করুন, আপনাদের খাবার যেন সৎলোকেরা খায়, আর আপনাদের জন্য ফিরিশতারা ক্ষমা প্রার্থনা করুন।",
+   "line": 1261,
+   "arLine": 1258
+  },
+  {
+   "key": "mq:rain-0",
+   "text": "হে আল্লাহ! মুষলধারায় উপকারী বৃষ্টি বর্ষণ করুন।",
+   "line": 1163,
+   "arLine": 1161
+  },
+  {
+   "key": "mq:rain-1",
+   "text": "আল্লাহর অনুগ্রহ ও দয়ায় আমাদের উপর বৃষ্টি বর্ষিত হয়েছে।",
+   "line": 1167,
+   "arLine": 1165
+  }
+ ]
+}
