@@ -34,7 +34,8 @@ describe('the steps and their options (add256 §2)', () => {
   it('the header: on paper the crests and the shapes with the Codex heroes; on the sky the Sky heroes', () => {
     expect(optionsOf('hero', 'paper', 'crest')).toEqual(['crest-dawn', 'crest-crown', 'crest-icon'])
     expect(optionsOf('hero', 'paper', 'arch')).toEqual(['mihrab-lobed', 'mihrab-iwan', 'mihrab-band', 'codex1-hero', 'codex2-hero', 'codex3-hero'])
-    expect(optionsOf('hero', 'sky')).toEqual(['sky1-hero', 'sky2-hero', 'sky3-hero'])
+    // decision 411/5: ٢ and ٣ each followed by its first form (build 34's), kept as a choice
+    expect(optionsOf('hero', 'sky')).toEqual(['sky1-hero', 'sky2-hero', 'sky2-hero-first', 'sky3-hero', 'sky3-hero-first'])
   })
   it('each step’s default comes first (add256 §2)', () => {
     expect(OPTIONS.next[0]).toBe(DEFAULTS.paper.next)
@@ -55,6 +56,8 @@ describe('the defaults and the drawn look', () => {
     expect(defOf(choose(DEFAULTS.paper, 'hero', 'codex3-hero')).skins.band).toBe('band-kaaba')
     expect(defOf(choose(DEFAULTS.sky, 'hero', 'sky2-hero')).skins.base).toBe('sky-page2')
     expect(defOf(choose(DEFAULTS.sky, 'hero', 'sky3-hero')).skins.base).toBe('sky-page3')
+    expect(defOf(choose(DEFAULTS.sky, 'hero', 'sky2-hero-first')).skins.base).toBe('sky-page2')
+    expect(defOf(choose(DEFAULTS.sky, 'hero', 'sky3-hero-first')).skins.base).toBe('sky-page3')
   })
   it('the crest goes with a mihrab hero only', () => {
     const c = choose(DEFAULTS.paper, 'hero', 'codex2-hero')

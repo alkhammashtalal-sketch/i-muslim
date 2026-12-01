@@ -113,13 +113,13 @@ for (const c of CASES)
 // ---- 2. every new skin, chosen in code
 const NEW_SKINS: [string, string[]][] = [
   ['base', ['sky-page', 'sky-page2', 'sky-page3']],
-  ['hero', ['mihrab-iwan', 'mihrab-band', 'codex1-hero', 'codex2-hero', 'codex3-hero', 'sky1-hero', 'sky2-hero', 'sky3-hero']],
+  ['hero', ['mihrab-iwan', 'mihrab-band', 'codex1-hero', 'codex2-hero', 'codex3-hero', 'sky1-hero', 'sky2-hero', 'sky3-hero', 'sky2-hero-first', 'sky3-hero-first']],
   ['crest', ['crest-dawn', 'crest-icon', 'crest-crown', 'none']],
-  ['next', ['next-simple', 'next-gilded', 'next-lattice', 'next-glass-arc', 'next-glass-ring', 'next-glass-strip']],
+  ['next', ['next-simple', 'next-gilded', 'next-lattice', 'next-glass-arc', 'next-glass-ring', 'next-glass-ring-first', 'next-glass-strip']],
   ['ask', ['ask-codex1', 'ask-codex2', 'ask-corners', 'ask-glass', 'ask-glass-bar', 'ask-glass-chip']],
   ['tiles', ['tiles-shamsa', 'tiles-khatam', 'tiles-glass', 'tiles-squircle']],
   ['name', ['name-panel', 'name-arch', 'name-lapis', 'name-lapis-2']],
-  ['cards', ['cards-codex1', 'cards-codex2', 'cards-glass', 'cards-glass-stack']],
+  ['cards', ['cards-codex1', 'cards-codex2', 'cards-glass', 'cards-glass-stack', 'cards-glass-stack-first']],
   ['footer', ['footer-codex', 'footer-glass']],
 ]
 test.describe('every new skin in its section, through the registry', () => {

@@ -114,7 +114,7 @@ const R3 = [
 ]
 
 /** The hero (the header, the date, the arc over the ridges). */
-export function ArcHero({ d, v }: { d: HeroInfo; v: V }) {
+export function ArcHero({ d, v, first = false }: { d: HeroInfo; v: V; first?: boolean }) {
   const btnRef = useRef<HTMLSpanElement>(null)
   useFit(btnRef, undefined, [d.lang])
   const id = useId().replace(/:/g, '')
@@ -169,6 +169,17 @@ export function ArcHero({ d, v }: { d: HeroInfo; v: V }) {
     </>
   )
   const dark = (y: number) => v === 3 && y > b.hy - 40 && isDay(d.sky)
+  const sunEl = (
+    <>
+      {sun?.kind === 'sun' && (
+        <g className={v === 3 ? 'g2-sun' : undefined} data-testid="mihrab-sun" data-sun="lit">
+          <circle cx={sun.x.toFixed(1)} cy={sun.y.toFixed(1)} r={v === 3 ? 42 : 34} fill={`url(#${id}sg)`} />
+          <circle cx={sun.x.toFixed(1)} cy={sun.y.toFixed(1)} r={v === 3 ? 9.5 : 8} fill="#fff7e2" />
+        </g>
+      )}
+      {sun?.kind === 'dim' && <circle cx={sun.x.toFixed(1)} cy={sun.y.toFixed(1)} r="6" fill="#ffd9a0" opacity=".6" data-testid="mihrab-sun" data-sun="dim" />}
+    </>
+  )
   const path = t && (
     <svg className="g2-arc" width="430" height={H} viewBox={`0 0 430 ${H}`} aria-hidden="true" style={{ direction: 'ltr' }} data-testid="mihrab-sunpath" data-u={nowU.toFixed(3)}>
       <defs>
@@ -194,18 +205,15 @@ export function ArcHero({ d, v }: { d: HeroInfo; v: V }) {
           )
         return <circle key={k} cx={x.toFixed(1)} cy={y.toFixed(1)} r={nx ? 6.5 : 4.5} fill={nx ? '#ffcf8a' : 'rgba(255,255,255,.9)'} stroke="#fff" strokeWidth="1.5" data-prayer={k} />
       })}
+      {/* decision 411/5: the sun under the prayers' names (they are read over its glow, never covered by it); over them
+          only in build 34's form (`first`) */}
+      {!first && sunEl}
       {labels.map((l) => (
         <text key={l.k} x={l.x.toFixed(1)} y={l.y.toFixed(1)} textAnchor={l.anchor} fontFamily="var(--mh-plex)" fontWeight="700" fontSize="12.5" fill={dark(l.y) ? '#2a3350' : '#fff'} stroke={dark(l.y) ? 'rgba(255,244,228,.85)' : v === 3 ? 'rgba(40,35,80,.55)' : 'rgba(15,35,80,.6)'} strokeWidth={v === 3 ? 3.5 : 3} paintOrder="stroke" data-label={l.k}>
           {tt.prayers[l.k]} {d.at[l.k]}
         </text>
       ))}
-      {sun?.kind === 'sun' && (
-        <g className={v === 3 ? 'g2-sun' : undefined} data-testid="mihrab-sun" data-sun="lit">
-          <circle cx={sun.x.toFixed(1)} cy={sun.y.toFixed(1)} r={v === 3 ? 42 : 34} fill={`url(#${id}sg)`} />
-          <circle cx={sun.x.toFixed(1)} cy={sun.y.toFixed(1)} r={v === 3 ? 9.5 : 8} fill="#fff7e2" />
-        </g>
-      )}
-      {sun?.kind === 'dim' && <circle cx={sun.x.toFixed(1)} cy={sun.y.toFixed(1)} r="6" fill="#ffd9a0" opacity=".6" data-testid="mihrab-sun" data-sun="dim" />}
+      {first && sunEl}
     </svg>
   )
   return (
@@ -294,6 +302,9 @@ function NamePanel({ children }: { children: ReactNode }) {
   )
 }
 
+/** The first form of the glass cards (build 34's, two pages drawn under each card), kept as a choice (decision 411/5). */
+export const STACK_FIRST = 'cards-glass-stack-first'
+
 /** «يومك» framed by these looks: the squircles in their glass panel, the Name on its lapis panel, each card as glass
  *  with the paper inside and two pages under it; the card itself as «يومك» draws it (add225 §1 kept). */
 export function arcSkin(lang: string, skins: { tiles: string; name: string; cards: string }): YourDaySkin {
@@ -309,11 +320,15 @@ export function arcSkin(lang: string, skins: { tiles: string; name: string; card
           card
         )
       if (id === 'name') return skins.name === 'name-lapis-2' ? <NamePanel>{card}</NamePanel> : card
-      if (skins.cards !== 'cards-glass-stack') return card
+      if (skins.cards !== 'cards-glass-stack' && skins.cards !== STACK_FIRST) return card
+      // add-on 0072-add265's rule on «السماء الممتدّة ٢ و٣» (decision 411/5, Talal 1 December 03:03): no card under a card.
+      // The two pages under each card are drawn only by the first form, kept as the choice «… · الأصلي»
+      // (`cards-glass-stack-first`); the looks' own skin is the glass card alone.
+      const pages = skins.cards === STACK_FIRST
       return (
         <Framed className="g2-stack mh-card" cardSkin={id} testId={`mihrab-card-${id}`}>
-          <span className="g2-page is-2" aria-hidden="true" />
-          <span className="g2-page is-1" aria-hidden="true" />
+          {pages && <span className="g2-page is-2" aria-hidden="true" />}
+          {pages && <span className="g2-page is-1" aria-hidden="true" />}
           <div className="g2-glass g2-card">
             <span className="g2-hair" aria-hidden="true" />
             <h2 className="g2-lbl">
@@ -335,5 +350,5 @@ export const PARTS: LookChunk['PARTS'] = {
   'ask-glass-bar': { kind: 'ask', C: AskBar2, band: 'is-arc' },
   'ask-glass-chip': { kind: 'ask', C: AskBar3, band: 'is-arc' },
 }
-export const BODY = ['tiles-squircle', 'name-lapis-2', 'cards-glass-stack'] as const
+export const BODY = ['tiles-squircle', 'name-lapis-2', 'cards-glass-stack', STACK_FIRST] as const
 export const bodySkin = arcSkin
