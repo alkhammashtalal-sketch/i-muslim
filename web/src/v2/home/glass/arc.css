@@ -686,9 +686,18 @@
 .g2-glass-d {
   background-color: rgba(12, 30, 74, 0.34);
 }
-/* ٣'s pills keep their white sheen over the tint */
+/* ٣'s pills keep their white sheen over the tint. Decision 432 (2): the rim's gradient (the border-box layer) is drawn
+ * under the whole pill, so its white washed the tint inside to 3.1–4.2:1 (skyext, 1 December). The same night blue is
+ * laid once more inside the rim (padding-box), between the sheen and the rim's white: the rim keeps its light, the
+ * letters keep 4.5:1 over any hour's sky. */
 .g2-hero-in.is-v3 .g2-glass-d {
   background-color: rgba(12, 30, 74, 0.62);
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1)),
+    linear-gradient(rgba(12, 30, 74, 0.5), rgba(12, 30, 74, 0.5)),
+    linear-gradient(150deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.15) 45%, rgba(255, 255, 255, 0.55));
+  background-clip: padding-box, padding-box, border-box;
+  background-origin: padding-box, padding-box, border-box;
 }
 /* the city and the Gregorian date on the sky's lighter band (3.7–4.4:1): add220 §4's veil at a line's size, as the cards'
  * small lines on the sky have it (wcard.css .wc-skyline.is-veiled) */
@@ -723,6 +732,25 @@
 .mh-page .g3-kaaba .mh-qlabel,
 .mh-page.is-skyall2 .g1-foot .mh-colophon-t {
   color: #4a5161;
+}
+/* Decision 432 (2), the one-off findings of skyext on 1 December, each one shade darker (or lighter on the night blue)
+ * of its own colour, nothing moved:
+ *   «11:40», the next prayer's time in the card's night sky, 4.2–4.5:1 where the day sky shows through: white;
+ *   «Kıbleyi…», the qibla's note at the screen's foot by the floating bar, 4.3:1: #3c4350 (#4a5161 above);
+ *   «صحيح», the hadith's grade pill under the floating bar's edge, 3.95:1: the green one shade darker;
+ *   «شاركهم الأجر»'s line (yd-k2 in a line card) under the bar's edge, 2.7–3.7:1: the brown one shade darker. */
+.mh-page.is-skyall2 .wc-prayer-at {
+  color: #fff;
+}
+.mh-page.is-skyall2 .g2-under .mh-qlabel,
+.mh-page.is-skyall2 .g3-kaaba .mh-qlabel {
+  color: #3c4350;
+}
+.mh-page.is-skyall2 .wc-badge {
+  color: #1f5236;
+}
+.mh-page.is-skyall2 .yd-kc.is-line .yd-k2 {
+  color: #433a2d;
 }
 /* «الصلاة القادمة» and «المتبقي» in the prayer card's own night sky: the paper's brown (mihrab.css, for the cards' paper
  * headers) read 1.1–1.7:1 there; the card's gold and its veil on the lapis, as «يومك» draws them (wcard.css) */
