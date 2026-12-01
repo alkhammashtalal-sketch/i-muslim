@@ -94,11 +94,11 @@ test('§2 one size a section: Ayat al-Kursi’s cards and al-Saʿdi’s at one s
     // (the seven drawn from the art grow a short ayah alone; the ten of ./styles draw it at its size, add-on 0072-add163 §٤)
     // (a design that cannot hold Ayat al-Kursi lays out no card of it, the builder giving the set to «المخطوطة»:
     // decision 72, b51c47b8f; its Kursi has no size to compare)
-    if (['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'].includes(f.form) && f.sizes.ayah) expect(f.ikhlas, f.form).toBeGreaterThan(Number(f.sizes.ayah[0].split('/')[0]))
+    if (['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2', 'kufic'].includes(f.form) && f.sizes.ayah) expect(f.ikhlas, f.form).toBeGreaterThan(Number(f.sizes.ayah[0].split('/')[0]))
   }
   test.info().annotations.push({ type: 'sizes', description: JSON.stringify(r) })
   // and the comparison made: in the designs drawn from the art that hold Kursi (b51c47b8f: «ورق الذهب» and «كوفي»)
-  expect(r.filter((f) => ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'].includes(f.form) && f.sizes.ayah).length).toBeGreaterThan(0)
+  expect(r.filter((f) => ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2', 'kufic'].includes(f.form) && f.sizes.ayah).length).toBeGreaterThan(0)
 })
 
 test('§3 Urdu: the footnotes of the translation on a card after the ayah, and its letters as large as English', async ({ page }) => {

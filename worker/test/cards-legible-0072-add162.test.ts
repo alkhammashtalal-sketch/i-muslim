@@ -27,7 +27,7 @@ describe('the least sizes (add-on 0072-add162 §1)', () => {
     expect([L.minPx('body'), L.minPx('source'), L.minPx('chrome')]).toEqual([45, 34, 31])
     for (const r of ['body', 'source', 'chrome'] as const) expect((L.minPx(r) * 390) / 1080).toBeGreaterThanOrEqual(L.MIN_PT[r])
     expect(L.floorPx('source', 17)).toBe(34)
-    expect(model.STYLES.length).toBe(22) // «السدو» out, «الروشان», «الأندلس», «المسجد النبوي» in (add-ons 0072-add202 to 0072-add204)
+    expect(model.STYLES.length).toBe(23) // «السدو» out, «الروشان», «الأندلس», «المسجد النبوي» in (add-ons 0072-add202 to 0072-add204), «إزنيق ٢» in (Talal, 1 December 10:28)
     for (const st of model.STYLES)
       for (const sh of model.SHAPES)
         for (const size of ['normal', 'large', 'larger'] as const) {
@@ -123,13 +123,15 @@ describe('nothing left out (add-ons 0072-add162 §2, 0072-add163 §٤)', () => {
     // iznik 84 → 77); a set a design now cuts into a piece the rules do not allow goes to the last resort (decision 83,
     // decisions 382 and 385: «كوفي» 19 → 24, «الليل» 45 → 49, «الرخام» 30 → 31, «الروشان» 25 → 31, «المسجد النبوي»
     // 27 → 28, measured with the data after a1a73b172)
-    const WINDOW: Partial<Record<Style, number>> = { tadhhib: 76, goldleaf: 71, tashjir: 80, mamluk: 60, zellige: 79, iznik: 84, night: 49, marble: 31, manuscript: 0, paper: 0, geometry: 0, kufic: 24, mihrab: 26, desert: 17, oasis: 25, roshan: 31, andalus: 55, madinah: 28 }
+    const WINDOW: Partial<Record<Style, number>> = { tadhhib: 76, goldleaf: 71, tashjir: 80, mamluk: 60, zellige: 79, iznik: 84, iznik2: 84, night: 49, marble: 31, manuscript: 0, paper: 0, geometry: 0, kufic: 24, mihrab: 26, desert: 17, oasis: 25, roshan: 31, andalus: 55, madinah: 28 }
     for (const style of model.STYLES) expect(count[style] ?? 0, style).toBeLessThanOrEqual(WINDOW[style] ?? 12)
+    // «إزنيق ٢» (Talal, 1 December 10:28): «إزنيق»'s window point for point, so the very same count, never more
+    expect(count.iznik2 ?? 0).toBe(count.iznik ?? 0)
   }, 600_000)
 })
 
 /** The six whose text cards are their cover's shape grown (add-on 0072-add171, decision 72). */
-const WINDOWS: Style[] = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik']
+const WINDOWS: Style[] = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2']
 
 describe('a text with no stop a card holds (add-on 0072-add162 §2)', () => {
   // the shape of Ibn Kathir on 5:92: a chain of narrators thousands of letters long, with no stop, clause or pause

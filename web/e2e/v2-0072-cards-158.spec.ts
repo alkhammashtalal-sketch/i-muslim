@@ -33,7 +33,7 @@ test.describe.configure({ timeout: 2_400_000 })
 
 const OUT = process.env.CARDS_158 ?? ''
 const LANGS = (process.env.CARDS_LANGS ?? 'ar,en,hi').split(',')
-const ART = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic']
+const ART = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2', 'kufic']
 const CLASSIC = ['manuscript', 'paper', 'geometry']
 const SHAPES = ['post', 'story', 'square']
 /** The three first designs' text since add-on 0072-add158 §2.3: 4 px of ink at the least (draw.ts CLASSIC_GAP). */
@@ -57,6 +57,8 @@ const HADITH_ID = '10108'
 //  measured on 27 November (F-reg2), in e2e/cards-158-left-known.json, replaces the one of 12 November.
 const KNOWN_FILE = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, 'cards-158-left-known.json'), 'utf8')) as { left: Record<string, string[]>; classic?: { sets: Record<string, { left?: string[]; whole?: string[] }> } }
 const LEFT_KNOWN: Record<string, string[]> = KNOWN_FILE.left
+// «إزنيق ٢» (Talal, 1 December 10:28) has «إزنيق»'s window point for point: it leaves out exactly what «إزنيق» does
+for (const [k, v] of Object.entries(KNOWN_FILE.left)) if (/ iznik /.test(k)) LEFT_KNOWN[k.replace(' iznik ', ' iznik2 ')] = v
 /** The three last resorts' known faults, each with its reason in the file (add172 §٤ step 3 vs add111, decisions 378 and
  *  385): exactly these, so one newly found, or one gone, shows. */
 const CLASSIC_KNOWN = KNOWN_FILE.classic?.sets ?? {}
@@ -205,7 +207,7 @@ for (const lang of LANGS)
 // the cover and the closing card, the builder's default), found by laying out the 3,571 Arabic hadiths of
 // data/processed/hadith.jsonl on the post in the ten designs (README); its whole set drawn and checked as above, at the
 // three sizes (a size whose set is over 20 cards is laid out and checked whole, not drawn).
-const LONGEST: Record<string, string> = { manuscript: '66354', paper: '66354', geometry: '66354', tadhhib: '66167', goldleaf: '8272', tashjir: '66331', mamluk: '8345', zellige: '66350', iznik: '66309', kufic: '66354' }
+const LONGEST: Record<string, string> = { manuscript: '66354', paper: '66354', geometry: '66354', tadhhib: '66167', goldleaf: '8272', tashjir: '66331', mamluk: '8345', zellige: '66350', iznik: '66309', iznik2: '66309', kufic: '66354' }
 for (const style of [...CLASSIC, ...ART])
   test(`the longest hadith «${style}» lays out on one post (${LONGEST[style]}): every card checked (add-on 0072-add158 §2.3)`, async ({ page }) => {
     test.skip(!fs.existsSync(HADITH), 'data/processed/hadith.jsonl (source (ب)) is not in this tree')

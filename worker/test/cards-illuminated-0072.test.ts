@@ -15,7 +15,7 @@ import { describe, expect, it } from 'vitest'
 import { isnadEnd, layoutSectionX, MIN_SCALE, spansOf, STYLES, type Block, type Measure, type Section } from '../../web/src/v2/cards/model'
 import { ART, illShape, illSizes, isIlluminated, katibehFor, type IllStyle } from '../../web/src/v2/cards/illuminated'
 import { R7_STYLES } from '../../web/src/v2/cards/designs-r7'
-import { CARDS } from '../../web/src/v2/cards/strings'
+import { CARDS, styleName } from '../../web/src/v2/cards/strings'
 import { SIZES } from '../../web/src/v2/cards/model'
 import { hadithLines } from './hadith-data'
 
@@ -79,13 +79,13 @@ const cutOk = (text: string, at: number) => text[at - 1] === ' ' && /[ۖۗۘۚ]/
 
 describe('the two designs: in STYLES, named in the ten languages', () => {
   it('ten designs, none removed: the three, «تذهيب» and «ورق الذهب», and the five of r7, «تشجير» as r8 drew it (add-ons 0072-add107, 0072-add110); and the ten of add-on 0072-add162 §٤ after them (add-on 0072-add163 §٤; «السدو» replaced by «الروشان», add-on 0072-add202), then «الأندلس» and «المسجد النبوي» (add-ons 0072-add203, 0072-add204)', () => {
-    expect(STYLES).toEqual(['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic', 'roshan', 'ruqaa', 'night', 'mihrab', 'marble', 'desert', 'simple', 'dawn', 'oasis', 'nastaliq', 'andalus', 'madinah'])
-    expect(STYLES.filter(isIlluminated)).toEqual(['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'])
-    expect(R7_STYLES).toEqual(['tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'])
-    expect(STYLES.map((x) => CARDS.ar[x])).toEqual(['المخطوطة', 'الورق', 'الهندسة', 'تذهيب', 'ورق الذهب', 'تشجير', 'النجمة المملوكية', 'زليج', 'إزنيق', 'كوفي', 'الروشان', 'الرقعة', 'الليل', 'المحراب', 'الرخام', 'الصحراء', 'البسيط', 'الفجر', 'الواحة', 'النستعليق', 'الأندلس', 'المسجد النبوي'])
-    expect(STYLES.map((x) => CARDS.en[x])).toEqual(['Manuscript', 'Paper', 'Geometry', 'Illumination', 'Gold leaf', 'Floral Gilding', 'Mamluk Star', 'Zellige', 'Iznik', 'Kufic', 'Roshan', 'Ruqʿa', 'Night', 'Mihrab', 'Marble', 'Desert', 'Simple', 'Dawn', 'Oasis', 'Nastaliq', 'Andalus', "The Prophet's Mosque"])
+    expect(STYLES).toEqual(['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2', 'kufic', 'roshan', 'ruqaa', 'night', 'mihrab', 'marble', 'desert', 'simple', 'dawn', 'oasis', 'nastaliq', 'andalus', 'madinah'])
+    expect(STYLES.filter(isIlluminated)).toEqual(['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2', 'kufic'])
+    expect(R7_STYLES).toEqual(['tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2', 'kufic'])
+    expect(STYLES.map((x) => styleName(CARDS.ar, x, 'ar'))).toEqual(['المخطوطة', 'الورق', 'الهندسة', 'تذهيب', 'ورق الذهب', 'تشجير', 'النجمة المملوكية', 'زليج', 'إزنيق', 'إزنيق ٢', 'كوفي', 'الروشان', 'الرقعة', 'الليل', 'المحراب', 'الرخام', 'الصحراء', 'البسيط', 'الفجر', 'الواحة', 'النستعليق', 'الأندلس', 'المسجد النبوي'])
+    expect(STYLES.map((x) => styleName(CARDS.en, x, 'en'))).toEqual(['Manuscript', 'Paper', 'Geometry', 'Illumination', 'Gold leaf', 'Floral Gilding', 'Mamluk Star', 'Zellige', 'Iznik', 'Iznik 2', 'Kufic', 'Roshan', 'Ruqʿa', 'Night', 'Mihrab', 'Marble', 'Desert', 'Simple', 'Dawn', 'Oasis', 'Nastaliq', 'Andalus', "The Prophet's Mosque"])
     for (const [lang, s] of Object.entries(CARDS)) {
-      const names = STYLES.map((x) => s[x].trim())
+      const names = STYLES.map((x) => styleName(s, x, lang).trim())
       expect(names.every(Boolean), lang).toBe(true)
       expect(new Set(names).size, lang).toBe(STYLES.length)
       expect(s.stylePreview, lang).toContain('{name}')
