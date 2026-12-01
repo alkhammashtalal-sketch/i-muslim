@@ -3290,5 +3290,28 @@
   "index": "Cutubyada",
   "dayTitle": "Xadiiska maanta ee Riyaad Saalixiin",
   "missing": "Kitaabkan kuma jiro noocan barnaamijka."
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "Buugaag",
+  "title": "Buugaagta aan ka soo xiganno",
+  "intro": "Buug kasta oo app-ku ka soo xigto, magaciisa, qoraaga iyo linkigiisa. Kuwa qoraalkooda aan hayno halkan ayaa lagu akhriyaa; inta kale waxay ka furmaan boggooda.",
+  "groups.quran": "Quraanka iyo tafsiirkiisa",
+  "groups.hadith": "Xadiis",
+  "groups.adhkar": "Adkaar",
+  "groups.names": "Magacyada quruxda badan ee Alle",
+  "groups.aqeedah": "Caqiido iyo fiqi",
+  "groups.salaf": "Hadallada salafka",
+  "groups.translations": "Turjumaadda macnaha",
+  "groups.pron": "Ku dhawaaqid",
+  "read": "Akhri",
+  "openSource": "Fur isha",
+  "yourEdition": "Luqaddaada",
+  "otherLangs": "Luqado kale",
+  "sitesThanks": "Bogag, adeegyo iyo mahadnaq",
+  "inLibrary": "Ka fur buugga maktabadda",
+  "more": "Akhri wax dheeraad ah",
+  "moreTitle": "Magacan buugaagta dhexdooda",
+  "arabicFrom": "Carabi ahaan, buugga kaarku ka soo xigtay",
+  "noBook": "Weli ma jiro buug luqaddaada ku sharxaya magacan; kani waa qoraalkiisa Carabiga."
  }
 }

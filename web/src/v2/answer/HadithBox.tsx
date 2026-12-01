@@ -5,6 +5,7 @@
 //   HadithText: the text as stored; a long one folds under «النص كاملًا», whole one press away (as the day card).
 //   GradeCard: the hadith the question quotes, the fixed line «درجته في موسوعة الأحاديث النبوية: …», its badge and
 //   takhrij, its page here and on HadeethEnc. Nothing of ours is said about it.
+import { BookLink } from '../../library/BookLink'
 import { useEffect, useId, useState, type MouseEvent } from 'react'
 import type { GradeResponse, Quote } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
@@ -137,7 +138,7 @@ export function GradeCard({ res }: { res: GradeResponse }) {
         )}
       </div>
       <p className="small hd-grade-src">
-        {s.sourceName} ·{' '}
+        <BookLink id="hadeethenc">{s.sourceName}</BookLink> ·{' '}
         <a href={h.url} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">
           {a.openHadith}
         </a>

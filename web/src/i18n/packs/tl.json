@@ -39,6 +39,7 @@
    "web/src/i18n#STRINGS/tafsirSaadi",
    "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS/dir",
    "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS/pageRef",
+   "web/src/library/strings-library.ts#LIB/groups.hadith",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
    "web/src/native/alert-strings.ts#ALERT_TEXT/minutes",
@@ -3343,5 +3344,28 @@
   "index": "Mga kabanata",
   "dayTitle": "Ḥadīth ng araw mula sa Riyād As-Sālihīn",
   "missing": "Wala ang aklat na ito sa bersiyong ito ng app."
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "Mga Aklat",
+  "title": "Ang mga aklat na sinisipi namin",
+  "intro": "Bawat aklat na sinisipi ng app, kasama ang pamagat, may-akda at link nito. Ang may teksto sa amin ay binabasa rito; ang iba ay bumubukas sa sarili nitong site.",
+  "groups.quran": "Ang Qur’an at ang tafsir nito",
+  "groups.hadith": "Hadith",
+  "groups.adhkar": "Mga dhikr",
+  "groups.names": "Ang magagandang pangalan ni Allah",
+  "groups.aqeedah": "Paniniwala at fiqh",
+  "groups.salaf": "Mga sinabi ng Salaf",
+  "groups.translations": "Mga salin ng kahulugan",
+  "groups.pron": "Pagbigkas",
+  "read": "Basahin",
+  "openSource": "Buksan ang pinagmulan",
+  "yourEdition": "Sa iyong wika",
+  "otherLangs": "Sa ibang wika",
+  "sitesThanks": "Mga site, serbisyo at pasasalamat",
+  "inLibrary": "Buksan ang aklat sa aklatan",
+  "more": "Magbasa pa",
+  "moreTitle": "Ang pangalang ito sa mga aklat",
+  "arabicFrom": "Sa Arabe, mula sa aklat na sinisipi ng card",
+  "noBook": "Wala pang aklat sa iyong wika na nagpapaliwanag sa pangalang ito; ito ang tekstong Arabe nito."
  }
 }

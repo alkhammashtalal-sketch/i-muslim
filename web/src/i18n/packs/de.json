@@ -36,6 +36,7 @@
    "web/src/i18n#STRINGS/navLabel",
    "web/src/i18n#STRINGS/versionLine",
    "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS/dir",
+   "web/src/library/strings-library.ts#LIB/groups.hadith",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
    "web/src/native/android/hijri-names.ts#HIJRI_NAMES/long.0",
@@ -3365,5 +3366,28 @@
   "index": "Kapitel",
   "dayTitle": "Hadith des Tages aus Riyad as-Salihin",
   "missing": "Das Buch ist in dieser Version der App nicht enthalten."
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "Bücher",
+  "title": "Die Bücher, die wir zitieren",
+  "intro": "Jedes Buch, das die App zitiert, mit Titel, Autor und Link. Was wir als Text haben, wird hier gelesen; das Übrige öffnet sich auf seiner eigenen Seite.",
+  "groups.quran": "Der Koran und seine Auslegung",
+  "groups.hadith": "Hadith",
+  "groups.adhkar": "Dhikr",
+  "groups.names": "Die schönsten Namen Allahs",
+  "groups.aqeedah": "Glaube und Fiqh",
+  "groups.salaf": "Aussprüche der Salaf",
+  "groups.translations": "Übersetzungen der Bedeutungen",
+  "groups.pron": "Aussprache",
+  "read": "Lesen",
+  "openSource": "Quelle öffnen",
+  "yourEdition": "In Ihrer Sprache",
+  "otherLangs": "In anderen Sprachen",
+  "sitesThanks": "Websites, Dienste und Dank",
+  "inLibrary": "Buch in der Bibliothek öffnen",
+  "more": "Weiterlesen",
+  "moreTitle": "Dieser Name in den Büchern",
+  "arabicFrom": "Auf Arabisch, aus dem Buch, das die Karte zitiert",
+  "noBook": "Noch erklärt kein Buch in Ihrer Sprache diesen Namen; hier ist sein arabischer Text."
  }
 }

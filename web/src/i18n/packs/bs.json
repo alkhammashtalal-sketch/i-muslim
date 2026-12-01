@@ -3292,5 +3292,28 @@
   "index": "Poglavlja",
   "dayTitle": "Hadis dana iz Rijadus-salihina",
   "missing": "Knjiga nije u ovoj verziji aplikacije."
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "Knjige",
+  "title": "Knjige koje citiramo",
+  "intro": "Svaka knjiga koju aplikacija citira, s naslovom, autorom i linkom. Ono čiji tekst imamo čita se ovdje; ostalo se otvara na svojoj stranici.",
+  "groups.quran": "Kur’an i njegov tefsir",
+  "groups.hadith": "Hadis",
+  "groups.adhkar": "Zikrovi",
+  "groups.names": "Allahova lijepa imena",
+  "groups.aqeedah": "Akida i fikh",
+  "groups.salaf": "Riječi selefa",
+  "groups.translations": "Prijevodi značenja",
+  "groups.pron": "Izgovor",
+  "read": "Čitaj",
+  "openSource": "Otvori izvor",
+  "yourEdition": "Na vašem jeziku",
+  "otherLangs": "Na drugim jezicima",
+  "sitesThanks": "Stranice, usluge i zahvale",
+  "inLibrary": "Otvori knjigu u biblioteci",
+  "more": "Pročitaj više",
+  "moreTitle": "Ovo ime u knjigama",
+  "arabicFrom": "Na arapskom, iz knjige koju kartica citira",
+  "noBook": "Još nijedna knjiga na vašem jeziku ne objašnjava ovo ime; ovo je njegov arapski tekst."
  }
 }

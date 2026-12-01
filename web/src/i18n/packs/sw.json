@@ -3297,5 +3297,28 @@
   "index": "Milango",
   "dayTitle": "Hadithi ya leo kutoka Riyaadh Swalihiin",
   "missing": "Kitabu hiki hakipo katika toleo hili la programu."
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "Vitabu",
+  "title": "Vitabu tunavyonukuu",
+  "intro": "Kila kitabu ambacho programu inanukuu, pamoja na jina lake, mwandishi na kiungo. Tulicho nacho maandishi yake kinasomwa hapa; vingine hufunguka kwenye tovuti yake.",
+  "groups.quran": "Qur’ani na tafsiri yake",
+  "groups.hadith": "Hadithi",
+  "groups.adhkar": "Adhkari",
+  "groups.names": "Majina mazuri ya Allah",
+  "groups.aqeedah": "Itikadi na fiqhi",
+  "groups.salaf": "Maneno ya Salaf",
+  "groups.translations": "Tafsiri za maana",
+  "groups.pron": "Matamshi",
+  "read": "Soma",
+  "openSource": "Fungua chanzo",
+  "yourEdition": "Kwa lugha yako",
+  "otherLangs": "Kwa lugha nyingine",
+  "sitesThanks": "Tovuti, huduma na shukrani",
+  "inLibrary": "Fungua kitabu katika maktaba",
+  "more": "Soma zaidi",
+  "moreTitle": "Jina hili katika vitabu",
+  "arabicFrom": "Kwa Kiarabu, kutoka kitabu ambacho kadi inanukuu",
+  "noBook": "Bado hakuna kitabu kwa lugha yako kinachoeleza jina hili; haya ni maandishi yake ya Kiarabu."
  }
 }

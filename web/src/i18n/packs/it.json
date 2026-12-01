@@ -51,6 +51,7 @@
    "web/src/i18n#STRINGS/tafsirMuyassar",
    "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS/dir",
    "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS/pageRef",
+   "web/src/library/strings-library.ts#LIB/groups.hadith",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
    "web/src/native/alert-strings.ts#ALERT_TEXT/minutes",
@@ -3404,5 +3405,28 @@
   "index": "Capitoli",
   "dayTitle": "L’hadith del giorno da Riyad as-Salihin",
   "missing": "Il libro non è in questa versione dell’app."
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "Libri",
+  "title": "I libri che citiamo",
+  "intro": "Ogni libro citato dall'app, con titolo, autore e link. Ciò di cui abbiamo il testo si legge qui; il resto si apre sul suo sito.",
+  "groups.quran": "Il Corano e la sua esegesi",
+  "groups.hadith": "Hadith",
+  "groups.adhkar": "Invocazioni",
+  "groups.names": "I bellissimi nomi di Allah",
+  "groups.aqeedah": "Credo e fiqh",
+  "groups.salaf": "Detti dei Salaf",
+  "groups.translations": "Traduzioni dei significati",
+  "groups.pron": "Pronuncia",
+  "read": "Leggi",
+  "openSource": "Apri la fonte",
+  "yourEdition": "Nella tua lingua",
+  "otherLangs": "In altre lingue",
+  "sitesThanks": "Siti, servizi e ringraziamenti",
+  "inLibrary": "Apri il libro nella biblioteca",
+  "more": "Leggi di più",
+  "moreTitle": "Questo nome nei libri",
+  "arabicFrom": "In arabo, dal libro che la scheda cita",
+  "noBook": "Nessun libro nella tua lingua spiega ancora questo nome; ecco il suo testo arabo."
  }
 }

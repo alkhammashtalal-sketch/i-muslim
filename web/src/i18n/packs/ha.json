@@ -3308,5 +3308,28 @@
   "index": "Babobi",
   "dayTitle": "Hadisin yau daga Riyadus Salihin",
   "missing": "Babu wannan littafin a wannan sigar manhajar."
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "Littattafai",
+  "title": "Littattafan da muke ambato",
+  "intro": "Kowane littafi da manhajar ke ambato, da sunansa, marubucinsa da mahaɗinsa. Wanda muke da rubutunsa ana karanta shi a nan; sauran suna buɗewa a shafinsu.",
+  "groups.quran": "Alƙur’ani da tafsirinsa",
+  "groups.hadith": "Hadisi",
+  "groups.adhkar": "Zikirai",
+  "groups.names": "Kyawawan sunayen Allah",
+  "groups.aqeedah": "Aƙida da fiƙihu",
+  "groups.salaf": "Maganganun magabata",
+  "groups.translations": "Fassarar ma’anoni",
+  "groups.pron": "Furuci",
+  "read": "Karanta",
+  "openSource": "Buɗe tushen",
+  "yourEdition": "A harshenka",
+  "otherLangs": "A wasu harsuna",
+  "sitesThanks": "Shafuka, ayyuka da godiya",
+  "inLibrary": "Buɗe littafin a ɗakin karatu",
+  "more": "Ƙara karantawa",
+  "moreTitle": "Wannan suna a littattafai",
+  "arabicFrom": "Da Larabci, daga littafin da katin ke ambato",
+  "noBook": "Har yanzu babu littafi a harshenka da ke bayanin wannan suna; ga rubutunsa na Larabci."
  }
 }

@@ -1,4 +1,7 @@
 // Small shared pieces of the reader's V2 screens: the page head, the source line, tabs, chips and a short toast.
+import { BookLink } from '../../library/BookLink'
+import { bookIdOfSourceKey } from '../../library/library-path'
+import { LIB } from '../../library/strings-library'
 import { useEffect, useId, useState, type ReactNode } from 'react'
 import { useI18n } from '../../i18n'
 import { fmt } from '../../quran/format'
@@ -34,6 +37,7 @@ export type SourceKey = 'mushaf' | 'muyassar' | 'saadi' | 'katheer' | 'mp3quran'
  *  `end` gives the line of board AsbabAyah: the open book at its start and the chevron at its end. */
 export function SourceLine({ k, name, via, url, loc, end }: { k: SourceKey; name: string; via: string; url?: string; loc?: ReportLoc; end?: boolean }) {
   const r = useReadingStrings()
+  const { lang } = useI18n()
   const [open, setOpen] = useState(false)
   const id = useId()
   const press = () => {
@@ -65,6 +69,13 @@ export function SourceLine({ k, name, via, url, loc, end }: { k: SourceKey; name
             <a href={url} target="_blank" rel="noopener noreferrer">
               {fmt(r.openSourceSite, { name })}
             </a>
+          )}
+          {/* The book in «المكتبة» (Talal 1 Dec 10:33, item 4). */}
+          {bookIdOfSourceKey[k] && (
+            <>
+              {' '}
+              <BookLink id={bookIdOfSourceKey[k]}>{LIB[lang].inLibrary}</BookLink>
+            </>
           )}
         </div>
       )}

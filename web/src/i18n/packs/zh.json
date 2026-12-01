@@ -3216,5 +3216,28 @@
   "index": "章节目录",
   "dayTitle": "利雅得圣训集每日圣训",
   "missing": "此版本的应用中没有这本书。"
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "书籍",
+  "title": "我们引用的书籍",
+  "intro": "应用引用的每一本书，附书名、作者和链接。我们有原文的可在此阅读，其余在其网站上打开。",
+  "groups.quran": "古兰经及其注释",
+  "groups.hadith": "圣训",
+  "groups.adhkar": "记念词",
+  "groups.names": "安拉的美名",
+  "groups.aqeedah": "信仰与教法",
+  "groups.salaf": "先贤的言论",
+  "groups.translations": "意义的翻译",
+  "groups.pron": "发音",
+  "read": "阅读",
+  "openSource": "打开来源",
+  "yourEdition": "您的语言",
+  "otherLangs": "其他语言",
+  "sitesThanks": "网站、服务与致谢",
+  "inLibrary": "在书库中打开此书",
+  "more": "阅读更多",
+  "moreTitle": "书中的这个尊名",
+  "arabicFrom": "阿拉伯语，出自卡片引用的书",
+  "noBook": "目前还没有以您的语言解释这个尊名的书；这是它的阿拉伯语原文。"
  }
 }

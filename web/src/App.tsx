@@ -665,6 +665,7 @@ export default function App() {
                 <Books
                   book={route.book}
                   seg={route.seg}
+                  entry={route.entry}
                   onAsk={(text) => {
                     navigate('/')
                     setDraft({ text, n: Date.now() })
