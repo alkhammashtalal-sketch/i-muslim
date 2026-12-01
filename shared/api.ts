@@ -22,11 +22,14 @@ export type Quote = {
   tafsirExcerpt?: string // al-Muyassar for this ayah, verbatim from D1 (rule 12: text and its tafsir first)
   meaning?: Meaning // the ayah's meaning in the reader's language, a human translation from the Ayat archive (command 22)
   hadith?: QuoteHadith // a HadeethEnc hadith (reply 0048): its own fields as stored, for its box in the card
+  riyad?: QuoteRiyad // a hadith of Riyad al-Salihin (decision 420; worker/src/hadith-index.ts handleRiyadIndex): its place in the book
   block?: boolean // in the hadiths' block (0048-add8): after the ayat, under «من السنة»
 }
 /** A hadith in an answer (reply 0048): HadeethEnc's id, class and tier (for the badge and the order), its takhrij
  *  and title as stored. Its translation and explanation are read from GET /api/hadith/:id in the reader's language. */
 export type QuoteHadith = { id: string; class: string; tier: string; attribution: string | null; title: string | null }
+/** A Riyad al-Salihin passage (riyad:<n>): its number and chapter in IslamHouse's Arabic edition, and the editor's takhrij as printed. */
+export type QuoteRiyad = { n: number; bab: number; attribution: string | null }
 /** The meaning of an ayah in the reader's language, with its translator: from QuranEnc (source ط, reply 0032 A) with
  *  its version, footnotes and translation key, or from the Ayat archive (Bengali, Malay) without them. English is
  *  Sahih International (text_en); Arabic has none. */

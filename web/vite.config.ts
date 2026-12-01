@@ -240,11 +240,12 @@ export default defineConfig(({ mode }) => {
               maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
               // The large icons are fetched by the browser when installing; precaching them would add ~650 KB to the first visit.
               // The shamsa of the share images (620 KB, add-on 0072-add10 §3) is fetched when a sheet opens.
+              // «رياض الصالحين» (decision 420): the book's files (1.9 MB Arabic, up to 1.5 MB a language) when the book opens.
               // The app icons' thumbnails (add-on 0072-add31 §2) are the iPhone app's settings only; the web never shows them.
               // Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2, about 94 MB): each page's font when «صفحة» shows it.
               // The Intl polyfill's chunks (intl-*, about 1.6 MB for the four languages): only where the engine lacks the
               // chosen language, so no other reader downloads them (add-on 0072-add159).
-              globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/assets/intl-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*'],
+              globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/assets/intl-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*', '**/assets/riyad-book-*'],
               navigateFallbackDenylist: [/^\/api\//],
               // Prayer bells and the portion reminder (reply 0032 part E): the push and notification-click handlers.
               importScripts: ['push-sw.js'],

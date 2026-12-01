@@ -1526,7 +1526,8 @@
   "bodyEG": "Dar al-Ifta ya Misri",
   "bodyJO": "Idara Kuu ya Ifta ya Jordan",
   "disputedEvidence": "Dalili katika suala hili",
-  "disputedViews": "Wanazuoni wanasema nini katika suala hili"
+  "disputedViews": "Wanazuoni wanasema nini katika suala hili",
+  "viaIslamHouse": "IslamHouse, toleo la Kiarabu"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Nisaidie kuelewa swali lako",
@@ -2710,6 +2711,7 @@
   "modes.spoken": "Ukumbusho wa sauti",
   "modes.vibrate": "Mtetemo tu",
   "modes.silent": "Kimya",
+  "fajrShort": "Mwanzo wa adhana ya Alfajiri",
   "muezzin": "Adhana kutoka",
   "places.doha": "Doha",
   "places.egypt": "Misri",
@@ -3275,5 +3277,25 @@
   "names.cards-codex1": "Sehemu za mswada 1",
   "names.cards-codex2": "Sehemu za mswada 2",
   "names.cards-glass": "Kadi za kioo"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "Riyaadh Swalihiin",
+  "author": "cha Imamu an-Nawawi",
+  "intro": "Kitabu kizima kwa vitabu, milango na hadithi zake, kwa maandishi yake ya Kiarabu kama yalivyochapishwa katika toleo lake, na chini ya kila hadithi tafsiri yake iliyofanywa na watu kwa lugha yako pale ilipo.",
+  "edition": "Maandishi ya Kiarabu kutoka toleo la IslamHouse",
+  "firstPart": "Milango ya kwanza",
+  "authorIntro": "Utangulizi wa mwandishi",
+  "babN": "Mlango {n}",
+  "hadithN": "Hadithi {n}",
+  "countN": "Hadithi: {n}",
+  "humanTr": "Imetafsiriwa na watu",
+  "english": "Bado hakuna tafsiri ya watu ya hadithi hii kwa lugha yako; hii ni tafsiri yake ya Kiingereza.",
+  "noTr": "Bado hakuna tafsiri ya watu ya hadithi hii kwa lugha yako.",
+  "hadeethenc": "Maelezo yake katika Ensaiklopidia ya Hadithi",
+  "prev": "Mlango uliopita",
+  "next": "Mlango unaofuata",
+  "index": "Milango",
+  "dayTitle": "Hadithi ya leo kutoka Riyaadh Swalihiin",
+  "missing": "Kitabu hiki hakipo katika toleo hili la programu."
  }
 }

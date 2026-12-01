@@ -1473,7 +1473,8 @@
   "bodyEG": "የግብጽ ዳሩል ኢፍታእ",
   "bodyJO": "የዮርዳኖስ ጠቅላላ የኢፍታእ መምሪያ",
   "disputedEvidence": "በዚህ ጉዳይ ላይ ያሉ ማስረጃዎች",
-  "disputedViews": "ዑለማዎች በዚህ ጉዳይ ላይ የሚሉት"
+  "disputedViews": "ዑለማዎች በዚህ ጉዳይ ላይ የሚሉት",
+  "viaIslamHouse": "IslamHouse፣ የዐረብኛ እትም"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "ጥያቄዎን እንድረዳ ይርዱኝ",
@@ -2657,6 +2658,7 @@
   "modes.spoken": "በድምፅ ማስታወሻ",
   "modes.vibrate": "ንዝረት ብቻ",
   "modes.silent": "ፀጥታ",
+  "fajrShort": "የፈጅር አዛን መክፈቻ",
   "muezzin": "አዛኑ ከ",
   "places.doha": "ዶሃ",
   "places.egypt": "ግብፅ",
@@ -3222,5 +3224,25 @@
   "names.cards-codex1": "የእጅ ጽሑፍ ክፍሎች 1",
   "names.cards-codex2": "የእጅ ጽሑፍ ክፍሎች 2",
   "names.cards-glass": "የመስታወት ካርዶች"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "ሪያዱ ሷሊሒን",
+  "author": "የኢማም አን-ነወዊ",
+  "intro": "መጽሐፉ በሙሉ፣ በመጽሐፎቹ፣ በምዕራፎቹና በሐዲሶቹ፣ እትሙ እንዳተመው በዐረብኛ ጽሑፉ፣ በእያንዳንዱ ሐዲስ ስርም በቋንቋዎ ሰዎች የተረጎሙት ትርጉሙ ባለበት።",
+  "edition": "የዐረብኛው ጽሑፍ ከኢስላም ሀውስ እትም",
+  "firstPart": "የመጀመሪያዎቹ ምዕራፎች",
+  "authorIntro": "የደራሲው መግቢያ",
+  "babN": "ምዕራፍ {n}",
+  "hadithN": "ሐዲስ {n}",
+  "countN": "ሐዲሶች፦ {n}",
+  "humanTr": "ሰዎች የተረጎሙት",
+  "english": "የዚህ ሐዲስ በቋንቋዎ ሰዎች የተረጎሙት ትርጉም ገና የለም፤ ይህ የእንግሊዝኛ ትርጉሙ ነው።",
+  "noTr": "የዚህ ሐዲስ በቋንቋዎ ሰዎች የተረጎሙት ትርጉም ገና የለም።",
+  "hadeethenc": "በሐዲስ ኢንሳይክሎፒዲያ ያለው ማብራሪያው",
+  "prev": "ያለፈው ምዕራፍ",
+  "next": "ቀጣዩ ምዕራፍ",
+  "index": "ምዕራፎች",
+  "dayTitle": "የዛሬው ሐዲስ ከሪያዱ ሷሊሒን",
+  "missing": "ይህ መጽሐፍ በዚህ የመተግበሪያው ስሪት ውስጥ የለም።"
  }
 }

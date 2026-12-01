@@ -100,7 +100,8 @@ test('the adhan\'s preview («استمع») in the settings: the app\'s own soun
   // «استمع» shows for a sound the app can play (since add248 the phone's own sound, the default, has none): the
   // adhan's opening, which the app carries (sounds/adhan-short)
   await panel.getByRole('radio', { name: 'مطلع الأذان' }).click()
-  const play = panel.getByTestId('adhan-dhuhr-preview')
+  // add267 §3: «استمع» sits beside each choice that makes a sound
+  const play = panel.getByTestId('adhan-dhuhr-mode-short-listen')
   await play.scrollIntoViewIfNeeded()
   // what the home asked before (its network-first reads, offline.ts) is not the preview's
   const before = refused.length

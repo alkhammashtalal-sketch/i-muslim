@@ -170,6 +170,7 @@
    "web/src/v2/reading/strings.ts#READING/shapeStory",
    "web/src/v2/reading/strings.ts#READING/srcMuyassar",
    "web/src/v2/reading/strings.ts#READING/tafsirHeading",
+   "web/src/v2/riyad/strings-riyad.ts#RIYAD/title",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.adhkar",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.fatwas",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/hadithN",
@@ -1634,7 +1635,8 @@
   "bodyEG": "Dar al-Ifta do Egito",
   "bodyJO": "Departamento Geral de Ifta da Jordânia",
   "disputedEvidence": "As provas nesta questão",
-  "disputedViews": "O que os sábios dizem sobre esta questão"
+  "disputedViews": "O que os sábios dizem sobre esta questão",
+  "viaIslamHouse": "IslamHouse, edição árabe"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Ajude-me a entender a sua pergunta",
@@ -2825,6 +2827,7 @@
   "modes.spoken": "Lembrete falado",
   "modes.vibrate": "Só vibrar",
   "modes.silent": "Silencioso",
+  "fajrShort": "Início do adhan do Fajr",
   "muezzin": "Adhan de",
   "places.doha": "Doha",
   "places.egypt": "Egito",
@@ -3390,5 +3393,25 @@
   "names.cards-codex1": "Seções do manuscrito 1",
   "names.cards-codex2": "Seções do manuscrito 2",
   "names.cards-glass": "Cartões de vidro"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "Riyad as-Salihin",
+  "author": "do imam an-Nawawi",
+  "intro": "O livro inteiro, pelos seus livros, capítulos e hadices, no seu texto árabe tal como a edição o imprime, e sob cada hadice a sua tradução feita por pessoas no seu idioma, onde existir.",
+  "edition": "O texto árabe da edição da IslamHouse",
+  "firstPart": "Os primeiros capítulos",
+  "authorIntro": "A introdução do autor",
+  "babN": "Capítulo {n}",
+  "hadithN": "Hadice {n}",
+  "countN": "Hadices: {n}",
+  "humanTr": "Traduzido por pessoas",
+  "english": "Ainda não há tradução feita por pessoas deste hadice no seu idioma; esta é a sua tradução em inglês.",
+  "noTr": "Ainda não há tradução feita por pessoas deste hadice no seu idioma.",
+  "hadeethenc": "A sua explicação na Enciclopédia de Hadices",
+  "prev": "Capítulo anterior",
+  "next": "Capítulo seguinte",
+  "index": "Capítulos",
+  "dayTitle": "O hadice do dia de Riyad as-Salihin",
+  "missing": "O livro não está nesta versão da aplicação."
  }
 }

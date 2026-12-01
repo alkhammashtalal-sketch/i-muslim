@@ -380,16 +380,20 @@ describe('the settings’ rules (fajr-alarm.ts) and the times page’s (prayer-c
     expect(alarmSounds(not)).toEqual(['default'])
     const yes: SoundManifest = { v: 1, sounds: [{ id: 'adhan-fajr-short', approved: true, files: { ios: file }, credit }] }
     expect(alarmSounds(yes)).toEqual(['default', 'adhan'])
+    // add267 §1: the regular opening alone is not a Fajr adhan; the Fajr adhan's alarm file is.
     const common: SoundManifest = { v: 1, sounds: [{ id: 'adhan-short', approved: true, files: { ios: { ...file, path: '/sounds/adhan-short.caf' } }, credit }] }
-    expect(alarmSounds(common)).toEqual(['default', 'adhan'])
+    expect(alarmSounds(common)).toEqual(['default'])
+    const whole: SoundManifest = { v: 1, sounds: [{ id: 'adhan-alarm-fajr', approved: true, files: { ios: { ...file, path: '/sounds/adhan-alarm-fajr.caf', seconds: 162 } }, credit }] }
+    expect(alarmSounds(whole)).toEqual(['default', 'adhan'])
     // Android files only: not for the iPhone's alarm.
     expect(alarmSounds({ v: 1, sounds: [{ id: 'adhan-fajr-short', approved: true, files: { android: { ...file, path: '/sounds/a.ogg' } }, credit }] })).toEqual(['default'])
     expect(alarmSoundFile('default', { 'adhan-fajr-short': 'muslim-adhan-fajr-short-6dee51f16e84.caf' })).toBeNull()
     expect(alarmSoundFile('adhan', { 'adhan-fajr-short': 'muslim-adhan-fajr-short-6dee51f16e84.caf', 'adhan-short': 'muslim-adhan-short-1.caf' })).toBe('muslim-adhan-fajr-short-6dee51f16e84.caf')
-    expect(alarmSoundFile('adhan', { 'adhan-short': 'muslim-adhan-short-6dee51f16e84.caf' })).toBe('muslim-adhan-short-6dee51f16e84.caf')
+    expect(alarmSoundFile('adhan', { 'adhan-short': 'muslim-adhan-short-6dee51f16e84.caf' })).toBeNull()
+    expect(alarmSoundFile('adhan', { 'adhan-fajr-short': 'muslim-adhan-fajr-short-6dee51f16e84.caf', 'adhan-alarm-fajr': 'muslim-adhan-alarm-fajr-77c4aff10043.caf' })).toBe('muslim-adhan-alarm-fajr-77c4aff10043.caf')
     expect(alarmSoundFile('adhan', {})).toBeNull()
-    expect(alarmSoundFile('adhan', { 'adhan-short': '../x.caf' })).toBeNull()
-    expect(alarmSoundFile('adhan', { 'adhan-short': 'muslim-adhan-short.m4a' })).toBeNull()
+    expect(alarmSoundFile('adhan', { 'adhan-fajr-short': '../x.caf' })).toBeNull()
+    expect(alarmSoundFile('adhan', { 'adhan-fajr-short': 'muslim-adhan-fajr-short.m4a' })).toBeNull()
   })
 
   it('the answers of a tap become the settings’ lines', () => {

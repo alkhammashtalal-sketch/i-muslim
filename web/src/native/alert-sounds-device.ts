@@ -29,7 +29,7 @@ type Plugin = {
   /** Plays a kept or carried file (`name`), the app's calm tone (`calm`), or our server's recording (`url`, streamed),
    *  inside the app at `volume`, under the .playback session (the silent switch does not mute it; add-on 0072-add248
    *  §2.1); `seconds`: its length (0 when unknown); `route`: where it plays. stopPreview ends it. */
-  preview(o: { name?: string; calm?: boolean; url?: string; volume: number }): Promise<{ ok: boolean; seconds?: number; route?: string; from?: string }>
+  preview(o: { name?: string; calm?: boolean; system?: boolean; url?: string; volume: number }): Promise<{ ok: boolean; seconds?: number; route?: string; from?: string }>
   stopPreview(): Promise<void>
   /** iOS, «جرّب الأذان الآن» (add-on 0072-add248 §2.4): a real local notification in `seconds` with `sound`. `found`:
    *  where the file is (library, bundle, none: the default sound then); `sound`: the system's sound setting for the app. */

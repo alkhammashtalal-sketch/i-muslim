@@ -52,6 +52,9 @@ export const SKINS: readonly SkinDef[] = [
   // السماء الممتدّة ٢ و٣ (boards PremiumSky2, PremiumSky3): the big arc over the ridges
   skin('hero', 'sky2-hero', 'sky', 'sky2'),
   skin('hero', 'sky3-hero', 'sky', 'sky3'),
+  // decision 411/5: the two heroes as build 34 drew them (the sun's glow over the prayers' names), kept as choices
+  skin('hero', 'sky2-hero-first', 'sky', 'sky2'),
+  skin('hero', 'sky3-hero-first', 'sky', 'sky3'),
   skin('hero', 'legacy-sky', 'sky', 'main', { legacy: true }),
   skin('hero', 'legacy-instrument', 'sky', 'main', { legacy: true }),
   skin('hero', 'none', 'both', 'main', { none: true }),
@@ -70,6 +73,8 @@ export const SKINS: readonly SkinDef[] = [
   skin('next', 'next-gilded', 'paper', 'codex2'),
   skin('next', 'next-lattice', 'paper', 'codex3'),
   skin('next', 'next-glass-ring', 'sky', 'sky2'),
+  // decision 411/5: «الصلاة القادمة» of ٢ as build 34 drew it (the prayer's time running under the Kaaba), kept as a choice
+  skin('next', 'next-glass-ring-first', 'sky', 'sky2'),
   skin('next', 'next-glass-strip', 'sky', 'sky3'),
   skin('next', 'legacy-line', 'both', 'main', { legacy: true }),
   // the question box (AskCard's behaviour, its voice session included, lives once; a skin only frames it)
@@ -106,6 +111,9 @@ export const SKINS: readonly SkinDef[] = [
   skin('cards', 'cards-glass', 'sky', 'glass'),
   skin('cards', 'cards-codex2', 'paper', 'codex2'),
   skin('cards', 'cards-glass-stack', 'sky', 'arc'),
+  // decision 411/5 (Talal 1 December 03:03, «السماء الممتدّة ٢ و٣»): the glass cards with the two pages under each, as
+  // build 34 drew them, kept as a choice; 'cards-glass-stack' is now the glass card alone (no card under a card)
+  skin('cards', 'cards-glass-stack-first', 'sky', 'arc'),
   skin('cards', 'legacy-yourday', 'both', 'main', { legacy: true }),
   // the page's foot
   skin('footer', 'footer-colophon', 'paper', 'mihrab'),

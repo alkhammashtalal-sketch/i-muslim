@@ -1497,7 +1497,8 @@
   "bodyEG": "Misir Darul-İftası",
   "bodyJO": "İordaniya Ümumi İfta İdarəsi",
   "disputedEvidence": "Bu məsələnin dəlilləri",
-  "disputedViews": "Alimlərin bu məsələdə dedikləri"
+  "disputedViews": "Alimlərin bu məsələdə dedikləri",
+  "viaIslamHouse": "IslamHouse, ərəbcə nəşr"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Sualınızı anlamağa kömək edin",
@@ -2681,6 +2682,7 @@
   "modes.spoken": "Səsli xatırlatma",
   "modes.vibrate": "Yalnız titrəmə",
   "modes.silent": "Səssiz",
+  "fajrShort": "Sübh azanının başlanğıcı",
   "muezzin": "Azan haradan",
   "places.doha": "Doha",
   "places.egypt": "Misir",
@@ -3246,5 +3248,25 @@
   "names.cards-codex1": "Əlyazma bölmələri 1",
   "names.cards-codex2": "Əlyazma bölmələri 2",
   "names.cards-glass": "Şüşə kartlar"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "Riyadus-Salihin",
+  "author": "İmam ən-Nəvəvinin",
+  "intro": "Kitabın tamamı, kitabları, fəsilləri və hədisləri ilə, nəşrdə çap olunduğu kimi ərəbcə mətni ilə, və hər hədisin altında, olduğu yerdə, dilinizdə insanların etdiyi tərcüməsi.",
+  "edition": "Ərəbcə mətn IslamHouse nəşrindən",
+  "firstPart": "İlk fəsillər",
+  "authorIntro": "Müəllifin girişi",
+  "babN": "Fəsil {n}",
+  "hadithN": "Hədis {n}",
+  "countN": "Hədislər: {n}",
+  "humanTr": "İnsanlar tərəfindən tərcümə",
+  "english": "Bu hədisin dilinizdə insanların etdiyi tərcüməsi hələ yoxdur; bu, onun ingiliscə tərcüməsidir.",
+  "noTr": "Bu hədisin dilinizdə insanların etdiyi tərcüməsi hələ yoxdur.",
+  "hadeethenc": "Hədislər Ensiklopediyasındakı izahı",
+  "prev": "Əvvəlki fəsil",
+  "next": "Növbəti fəsil",
+  "index": "Fəsillər",
+  "dayTitle": "Riyadus-Salihindən günün hədisi",
+  "missing": "Bu kitab tətbiqin bu versiyasında yoxdur."
  }
 }

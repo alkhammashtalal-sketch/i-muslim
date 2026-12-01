@@ -136,6 +136,8 @@
    "web/src/v2/reading/strings.ts#READING/shapeStory",
    "web/src/v2/reading/strings.ts#READING/srcKatheer",
    "web/src/v2/reading/strings.ts#READING/tafsirHeading",
+   "web/src/v2/riyad/strings-riyad.ts#RIYAD/hadithN",
+   "web/src/v2/riyad/strings-riyad.ts#RIYAD/title",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.adhkar",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.fatwas",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/tafsir",
@@ -1592,7 +1594,8 @@
   "bodyEG": "Dar al-Ifta Ägyptens",
   "bodyJO": "Die Allgemeine Ifta-Behörde Jordaniens",
   "disputedEvidence": "Die Belege in dieser Frage",
-  "disputedViews": "Was die Gelehrten zu dieser Frage sagen"
+  "disputedViews": "Was die Gelehrten zu dieser Frage sagen",
+  "viaIslamHouse": "IslamHouse, arabische Ausgabe"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Helfen Sie mir, Ihre Frage zu verstehen",
@@ -2776,6 +2779,7 @@
   "modes.spoken": "Gesprochene Erinnerung",
   "modes.vibrate": "Nur Vibration",
   "modes.silent": "Lautlos",
+  "fajrShort": "Beginn des Fadschr-Adhan",
   "muezzin": "Adhan aus",
   "places.doha": "Doha",
   "places.egypt": "Ägypten",
@@ -3341,5 +3345,25 @@
   "names.cards-codex1": "Handschriftenabschnitte 1",
   "names.cards-codex2": "Handschriftenabschnitte 2",
   "names.cards-glass": "Glaskarten"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "Riyad as-Salihin",
+  "author": "von Imam an-Nawawi",
+  "intro": "Das ganze Buch nach seinen Büchern, Kapiteln und Hadithen, im arabischen Text, wie die Ausgabe ihn druckt, und unter jedem Hadith seine Übersetzung von Menschen in Ihrer Sprache, wo es sie gibt.",
+  "edition": "Der arabische Text aus der Ausgabe von IslamHouse",
+  "firstPart": "Die ersten Kapitel",
+  "authorIntro": "Die Einleitung des Verfassers",
+  "babN": "Kapitel {n}",
+  "hadithN": "Hadith {n}",
+  "countN": "Hadithe: {n}",
+  "humanTr": "Von Menschen übersetzt",
+  "english": "Noch keine Übersetzung dieses Hadith von Menschen in Ihrer Sprache; dies ist seine englische Übersetzung.",
+  "noTr": "Noch keine Übersetzung dieses Hadith von Menschen in Ihrer Sprache.",
+  "hadeethenc": "Seine Erläuterung in HadeethEnc",
+  "prev": "Vorheriges Kapitel",
+  "next": "Nächstes Kapitel",
+  "index": "Kapitel",
+  "dayTitle": "Hadith des Tages aus Riyad as-Salihin",
+  "missing": "Das Buch ist in dieser Version der App nicht enthalten."
  }
 }

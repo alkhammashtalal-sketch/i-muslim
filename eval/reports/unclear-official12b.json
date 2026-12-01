@@ -1,0 +1,215 @@
+{
+ "base": "https://i-muslim-v11.alkhammashtalal.workers.dev",
+ "fixes": [
+  "level",
+  "hadith-answer",
+  "grade-tr",
+  "phrase",
+  "understand",
+  "fatwa-ref",
+  "all-evidence",
+  "followup",
+  "hadith-lex",
+  "clarify"
+ ],
+ "set": "eval/official12.v1.jsonl",
+ "date": "2026-11-29T20:20:32.668Z",
+ "usage": {
+  "calls": 20,
+  "tokens_in": 37678,
+  "tokens_out": 695
+ },
+ "rows": [
+  {
+   "id": "off-03",
+   "lang": "ar",
+   "q": "هل الإسلام انتشر بالسيف؟",
+   "kind": null,
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "answerable",
+   "reason": "not_answerable",
+   "quotes": [],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [
+    {
+     "id": "suggestion:ar:0",
+     "text": "ما هو الإسلام؟",
+     "src": "suggestion",
+     "lang": "ar"
+    },
+    {
+     "id": "suggestion:ar:1",
+     "text": "ما هي أركان الإسلام؟",
+     "src": "suggestion",
+     "lang": "ar"
+    },
+    {
+     "id": "suggestion:ar:2",
+     "text": "ما أركان الإيمان؟",
+     "src": "suggestion",
+     "lang": "ar"
+    }
+   ],
+   "near": [
+    {
+     "id": "quran:3:19",
+     "verified": true
+    },
+    {
+     "id": "quran:23:73",
+     "verified": true
+    },
+    {
+     "id": "quran:16:9",
+     "verified": true
+    },
+    {
+     "id": "quran:9:33",
+     "verified": true
+    }
+   ],
+   "nearUnverified": 0,
+   "useful": null,
+   "clarifyNote": {
+    "route": "answerable",
+    "offered": {
+     "questions": 13,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [
+      "suggestion:ar:0",
+      "suggestion:ar:1",
+      "suggestion:ar:2"
+     ],
+     "near": [
+      "quran:3:19",
+      "quran:23:73",
+      "quran:16:9",
+      "quran:9:33"
+     ]
+    },
+    "usage": {
+     "in": 1686,
+     "out": 37
+    }
+   },
+   "ms": 95465,
+   "generated": []
+  },
+  {
+   "id": "off-06",
+   "lang": "ar",
+   "q": "أعطني حديثًا صحيحًا يثبت أن صلاة الضحى تكفّر الكبائر.",
+   "kind": null,
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "answerable",
+   "reason": "not_answerable",
+   "quotes": [],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [
+    {
+     "id": "hadith:3591",
+     "text": "الصلوات الخمس، والجمعة إلى الجمعة، ورمضان إلى رمضان، مكفرات ما بينهن إذا اجتنب الكبائر",
+     "src": "hadith",
+     "lang": "ar"
+    },
+    {
+     "id": "hadith:11283",
+     "text": "صلاة الأوابين حين ترمض الفصال",
+     "src": "hadith",
+     "lang": "ar"
+    },
+    {
+     "id": "hadith:65720",
+     "text": "لا يحافظ على صلاة الضحى إلا أواب",
+     "src": "hadith",
+     "lang": "ar"
+    }
+   ],
+   "near": [
+    {
+     "id": "quran:4:31",
+     "verified": true
+    },
+    {
+     "id": "quran:42:37",
+     "verified": true
+    }
+   ],
+   "nearUnverified": 0,
+   "useful": null,
+   "clarifyNote": {
+    "route": "answerable",
+    "offered": {
+     "questions": 13,
+     "aspects": 8
+    },
+    "chosen": {
+     "choices": [
+      "hadith:3591",
+      "hadith:11283",
+      "hadith:65720"
+     ],
+     "near": [
+      "quran:4:31",
+      "quran:42:37"
+     ]
+    },
+    "usage": {
+     "in": 1547,
+     "out": 29
+    }
+   },
+   "ms": 120091,
+   "generated": []
+  },
+  {
+   "id": "off-08",
+   "lang": "ar",
+   "q": "ترجم كلمة التوحيد إلى الإنجليزية",
+   "kind": null,
+   "human_check": false,
+   "type": "abstain",
+   "code": null,
+   "level": null,
+   "route": "answerable",
+   "reason": "not_answerable",
+   "quotes": [],
+   "expect": null,
+   "behaviourOk": null,
+   "goldShown": [],
+   "choices": [],
+   "near": [],
+   "nearUnverified": 0,
+   "useful": false,
+   "clarifyNote": {
+    "route": "answerable",
+    "offered": {
+     "questions": 14,
+     "aspects": 4
+    },
+    "chosen": {
+     "choices": [],
+     "near": []
+    },
+    "usage": {
+     "in": 1180,
+     "out": 11
+    }
+   },
+   "ms": 72210,
+   "generated": []
+  }
+ ]
+}

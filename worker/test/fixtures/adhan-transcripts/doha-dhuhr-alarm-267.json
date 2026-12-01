@@ -1,0 +1,69 @@
+{
+ "file": "web/ios/App/App/muslim-adhan-alarm-dhuhr-11f37fde635e.caf",
+ "sha256": "11f37fde635eb64280d0e3a9c4a5da3754d085377de8d86666031c4dd72fdff9",
+ "model": "openai-whisper large-v3-turbo, Arabic, temperature 0, no prompt, no conditioning on previous text, word timestamps; input: the shipped file decoded by afconvert to 16 kHz mono (add-on 0072-add267 §1)",
+ "seconds": 139.72,
+ "text": "الله أكبر الله أكبر الله أكبر الله أكبر أشهد أن لا إله إلا الله أشهد أن لا إله إلا الله أشهد أن محمد رسول الله أشهد أن محمد رسول الله حيا على الصلاة حيا على الصلاة حي على الفلاح حي على الفلاح الله أكبر الله أكبر لا إله إلا الله",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.98,
+   "text": "الله أكبر الله أكبر"
+  },
+  {
+   "start": 10.16,
+   "end": 17.64,
+   "text": "الله أكبر الله أكبر"
+  },
+  {
+   "start": 19.44,
+   "end": 26.38,
+   "text": "أشهد أن لا إله إلا الله"
+  },
+  {
+   "start": 31.2,
+   "end": 41.36,
+   "text": "أشهد أن لا إله إلا الله"
+  },
+  {
+   "start": 44.28,
+   "end": 51.68,
+   "text": "أشهد أن محمد رسول الله"
+  },
+  {
+   "start": 56.44,
+   "end": 65.04,
+   "text": "أشهد أن محمد رسول الله"
+  },
+  {
+   "start": 70.6,
+   "end": 75.46,
+   "text": "حيا على الصلاة"
+  },
+  {
+   "start": 78.28,
+   "end": 85.38,
+   "text": "حيا على الصلاة"
+  },
+  {
+   "start": 93.58,
+   "end": 99.08,
+   "text": "حي على الفلاح"
+  },
+  {
+   "start": 101.34,
+   "end": 111.08,
+   "text": "حي على الفلاح"
+  },
+  {
+   "start": 117.96,
+   "end": 124.96,
+   "text": "الله أكبر الله أكبر"
+  },
+  {
+   "start": 131.04,
+   "end": 136.3,
+   "text": "لا إله إلا الله"
+  }
+ ]
+}

@@ -677,3 +677,64 @@
 .mh-page .g2-stack .yd-frame {
   margin: 0;
 }
+
+/* ---- Decision 411/5 (Talal, 1 December 03:03: «عالج وحسّن» by add265's rules): AA for the looks' own small text, measured
+ * by e2e/overlap-0072-skyext.spec.ts on the 16 Pro, 16e and SE, day and night, in eight languages. Colours only, each a
+ * shade of the board's own; nothing moves. */
+/* the language and settings pills: white on a clear glass over the bright day sky read 2.3–3.8:1; the glass takes a
+ * night-blue tint, so the white keeps 4.5:1 over any hour's sky */
+.g2-glass-d {
+  background-color: rgba(12, 30, 74, 0.34);
+}
+/* ٣'s pills keep their white sheen over the tint */
+.g2-hero-in.is-v3 .g2-glass-d {
+  background-color: rgba(12, 30, 74, 0.62);
+}
+/* the city and the Gregorian date on the sky's lighter band (3.7–4.4:1): add220 §4's veil at a line's size, as the cards'
+ * small lines on the sky have it (wcard.css .wc-skyline.is-veiled) */
+.g2-city,
+.g2-gdate {
+  width: fit-content;
+  max-width: calc(100% - 80px);
+  margin-inline: auto !important;
+  border-radius: 999px;
+  background: rgba(12, 24, 62, 0.3);
+  box-shadow: 0 0 14px 10px rgba(12, 24, 62, 0.3);
+}
+/* the veil hugs the line: the city's own 40 px sides become the box's room */
+.g2-city {
+  padding: 0 12px;
+}
+.g2-gdate {
+  opacity: 1;
+}
+/* the gold labels over the glass at night (3.6–4.2:1) and the strip's times on its grey glass (2.2:1, 3 needed) */
+.g2-lbl,
+.g3-lbl {
+  color: #5e4418;
+}
+.mh-page .g3-cell .g3-cell-name,
+.mh-page .g3-cell .g3-cell-time {
+  color: #5c4d39;
+}
+/* the grey notes on the light glass and the warm foot (4.1–4.4:1): one shade darker */
+.g2-ask .ask-note,
+.mh-page .g2-under .mh-qlabel,
+.mh-page .g3-kaaba .mh-qlabel,
+.mh-page.is-skyall2 .g1-foot .mh-colophon-t {
+  color: #4a5161;
+}
+/* «الصلاة القادمة» and «المتبقي» in the prayer card's own night sky: the paper's brown (mihrab.css, for the cards' paper
+ * headers) read 1.1–1.7:1 there; the card's gold and its veil on the lapis, as «يومك» draws them (wcard.css) */
+.mh-page .g2-stack .wc-prayer-top .wc-skyline {
+  color: #e2c27c;
+  background: rgba(12, 24, 62, 0.42);
+  box-shadow: 0 0 14px 10px rgba(12, 24, 62, 0.42);
+}
+/* «مسار البداية» on the starter's lapis where the page's sky shows through (2.8–3.4:1): the same veil */
+.mh-page.is-skyall2 .wc-starter .wc-skyline {
+  width: fit-content;
+  border-radius: 999px;
+  background: rgba(12, 24, 62, 0.42);
+  box-shadow: 0 0 14px 10px rgba(12, 24, 62, 0.42);
+}

@@ -22,10 +22,12 @@ import { shortId } from './adhan-sound'
 /** «جرّب الأذان الآن»: the alert comes this many seconds after the tap (§2.4). */
 export const TEST_SECONDS = 10
 
-/** The test alert's sound: the opening Dhuhr rings with (its muezzin's clip when on the phone), else the one the app
- *  carries, so it is exactly what a prayer's notification plays. */
-export function tryOpening(ready: Ready, z: Muezzin): string {
-  return ready[shortId('dhuhr', z)] ?? ready['adhan-short'] ?? (BUNDLED_SOUNDS.ios['adhan-short'] as string)
+/** The test alert's sound: the clip the prayer rings with (its muezzin's when on the phone), else Doha's, else the one
+ *  the app carries, so it is exactly what that prayer's notification plays. Dhuhr by default; Fajr (the settings' Fajr
+ *  row open) its own clip with «الصلاة خير من النوم», never the regular one (add-on 0072-add267 §1). */
+export function tryOpening(ready: Ready, z: Muezzin, prayer: Prayer = 'dhuhr'): string {
+  const doha = shortId(prayer, 'doha')
+  return ready[shortId(prayer, z)] ?? ready[doha] ?? (BUNDLED_SOUNDS.ios[doha] as string)
 }
 
 /** What «استمع» gives the native player for a prayer: the opening plays from its file (no connection needed); the full

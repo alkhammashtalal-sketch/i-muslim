@@ -913,7 +913,24 @@ export const builderText = (lang: Lang | string): BuilderText => {
   // «محراب الاسم ٢» (the pointed arch) and «محراب الاسم ٣» (the four-centred arch), in the language's digits; no new
   // translation.
   const n = (k: number) => new Intl.NumberFormat(numberLocale(String(lang))).format(k)
-  return { ...b, names: { ...b.names, 'name-niche-first': `${b.names['name-niche']} · ${original}`, 'name-dome-pointed': `${b.names['name-niche']} ${n(2)}`, 'name-dome-four': `${b.names['name-niche']} ${n(3)}` } }
+  // Decision 411/5 (Talal 1 December 03:03, «السماء الممتدّة ٢ و٣»): the glass cards of ٢ and ٣ numbered after the glass
+  // cards as the domes are («بطاقات الزجاج ٢»), and each first form named as the niche's is («… · الأصلي»); no new
+  // translation.
+  const stack = `${b.names['cards-glass']} ${n(2)}`
+  return {
+    ...b,
+    names: {
+      ...b.names,
+      'name-niche-first': `${b.names['name-niche']} · ${original}`,
+      'name-dome-pointed': `${b.names['name-niche']} ${n(2)}`,
+      'name-dome-four': `${b.names['name-niche']} ${n(3)}`,
+      'next-glass-ring-first': `${b.names['next-glass-ring']} · ${original}`,
+      'sky2-hero-first': `${b.names['sky2-hero']} · ${original}`,
+      'sky3-hero-first': `${b.names['sky3-hero']} · ${original}`,
+      'cards-glass-stack': stack,
+      'cards-glass-stack-first': `${stack} · ${original}`,
+    },
+  }
 }
 export const BUILDER_KEYS = Object.keys(AR) as (keyof BuilderText)[]
 export const fillB = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''))
