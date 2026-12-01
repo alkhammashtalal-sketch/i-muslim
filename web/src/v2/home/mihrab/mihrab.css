@@ -1168,6 +1168,14 @@
   color: #7f5318;
   font: 600 13px var(--mh-plex);
 }
+/* fixes-34, fix 1 (decision 428, CLAUDE.md §8 «تباين AA لكل نص»): the prayer card keeps its own lapis sky in this skin,
+ * where the paper's brown above read 1.1–2.2:1 («الصلاة القادمة», «المتبقي»). The card's gold and its veil on the lapis,
+ * as «يومك» draws them (wcard.css) and as skyext set them for «السماء الممتدة ٢ و٣» (glass/arc.css). Colours only. */
+.mh-page .mh-card .wc-prayer-top .wc-skyline {
+  color: #e2c27c;
+  background: rgba(12, 24, 62, 0.42);
+  box-shadow: 0 0 14px 10px rgba(12, 24, 62, 0.42);
+}
 .mh-page .mh-card .wc-skytitle,
 .mh-page .mh-card .wc-headrow > .wc-h:first-child,
 .mh-page .mh-card .yd-kc .yd-k1 {

@@ -26,8 +26,8 @@
     "today-se-mobile-darwin.png": "b5231d7092fb23ae7926283a9eee83fcb387f2c6821dcf878519dabb2290434c",
     "welcome-16promax-mobile-darwin.png": "36d1b2869a983c0fe88a41a09225e1dabcec11ff55633abf8582786864081019",
     "welcome-se-mobile-darwin.png": "ba030191013c1932951dffbe2c900fecc2112f6de72f0237259aa879fedc59e3",
-    "today-mihrab-16promax-mobile-darwin.png": "c0b61fe289c06661e0f59c9a80ec6c769f70597c9963af210bdda40aa6eeded0",
-    "today-mihrab-se-mobile-darwin.png": "2d14943708c22b38fa6142787239db9862f14d973a3ae85581269f9b47aeb448"
+    "today-mihrab-16promax-mobile-darwin.png": "be51f2f1dc98daec61bf1367cbf9cfa3232e60dbb4d12e9564f1cf86a5179b5f",
+    "today-mihrab-se-mobile-darwin.png": "d068e118d30b6e962ea79446acef1827c5ef638b617a3709051f0d03fc8176e8"
   },
   "add177": {
     "approval": "قرار طلال 15/11 20:44 (0072-add177 §٠)",
@@ -177,5 +177,34 @@
       "made": "web/scripts/launch-image.mjs from welcome-B5 (version 2, sha256 0d4612a4…a1eb), its check: every pixel outside «مسلم» and the marks the painting's own"
     },
     "kept": "Only the two welcome references are taken again (the painting B5 version 2, no tagline, the pill at 16.49%, the reference «الرعد ١٧»). The language picker and every «يومك» reference pass unchanged: above the top's foot 0 of 193,160 pixels (16 Pro Max) and 0 of 142,500 (SE) differ, checked in the spec on 27 Nov 2026."
+  },
+  "add265": {
+    "approval": "المنسّق 1 ديسمبر (fixes-34): صورتا «السماء في المحراب» وحدهما، لشريط القبلة والكعبة من add265 §4 بتصويت طلال (القرار 408)",
+    "approvedBy": "Talal",
+    "date": "2026-11-30T22:11+03:00",
+    "relay": [
+      "relay/w1/0072-add265.md §4",
+      "relay/w1/0072-review-queue/decisions-1.3.md 408"
+    ],
+    "words": "آخر الصفحة «موافق»، وشريط القبلة «موافق»، وبطاقة الاسم «القبة ١: قوس مدبّب»، والدمج «نعم». ملاحظته بحروفها: «ابغا احتفظ بالتصميمين الجديدة حقة القبه ١ و ٢ ويكون المستخدم له حرية الاختيار».",
+    "contrast": {
+      "approvedBy": "w1-coordinator",
+      "date": "2026-12-01",
+      "decision": "decision 428",
+      "rule": "CLAUDE.md §8 «تباين AA لكل نص»",
+      "change": "web/src/v2/home/mihrab/mihrab.css: «الصلاة القادمة» and «المتبقي» on the prayer card's lapis in the gold #e2c27c with the card's veil (was the paper brown #7f5318): 1.11–2.23 → 4.57–9.16 to 1 on the 16 Pro, 16e and SE, 10:00 and 22:00, ar and en, by skyext's pixel method",
+      "inTheseImages": "none: the lock's setup has no city, so the card there reads «حدّد مدينتك لمواقيت الصلاة» and draws neither label; the two images differ by add265 §4 alone"
+    },
+    "from": "1fc1e11c2",
+    "files": {
+      "today-mihrab-16promax-mobile-darwin.png": "be51f2f1dc98daec61bf1367cbf9cfa3232e60dbb4d12e9564f1cf86a5179b5f",
+      "today-mihrab-se-mobile-darwin.png": "d068e118d30b6e962ea79446acef1827c5ef638b617a3709051f0d03fc8176e8"
+    },
+    "previous": {
+      "today-mihrab-16promax-mobile-darwin.png": "c0b61fe289c06661e0f59c9a80ec6c769f70597c9963af210bdda40aa6eeded0",
+      "today-mihrab-se-mobile-darwin.png": "2d14943708c22b38fa6142787239db9862f14d973a3ae85581269f9b47aeb448"
+    },
+    "changed": "The qibla band of add265 §4 (overlap263-34, merged in 34): the gold tube above the rose band removed, the band itself the Kaaba compass's holder edge to edge, and what stands under it (the qibla hint, the white-days chip, «الصلاة القادمة» band, the city button) a few pixels higher with it. Rendered from build:native of fixes-34 at 1fc1e11c2, vite preview, the spec's own devices (16 Pro Max 440×956 @3, SE 375×667 @2).",
+    "kept": "The welcome, the language picker and the «السماء» references (today-*, today-cards-*) pass unchanged; only the two today-mihrab-* references are taken again, the add255 hashes kept here as previous."
   }
 }
