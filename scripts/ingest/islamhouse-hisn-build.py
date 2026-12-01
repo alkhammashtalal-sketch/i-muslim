@@ -226,6 +226,7 @@ USED = {}  # a paragraph's first line -> the lines it took (for the OCR confiden
 ALT = {}  # add-on 0072-add269: line -> engine B's reading, where it differs from the text's (engine A's)
 PENDING = {}  # add-on 0072-add269: lang -> dhikr key -> its OCR lines waiting on review
 REGIONS = {}  # add-on 0072-add269: page -> the boxes of the dhikr lines found on it
+ACCEPTED = {}  # add-on 0072-add269: lang -> dhikr key -> its OCR lines, all accepted (before the later gates)
 
 
 def pdf_paras(cfg, lines, b, blocks_start, limit):
@@ -993,6 +994,7 @@ def build(lang, cfg, E, dump=False):
                 if dump:
                     print('  WAITING', e['key'], [x['id'] for x in waiting])
                 continue
+            ACCEPTED.setdefault(lang, {})[e['key']] = [x['id'] for x in st]
         if (conf is not None or ocr2 is not None) and not re.search(r'[.!?।॥»”"\)]$', text):
             # an OCR'd translation that stops mid-sentence (a line or a page lost): left out
             misses['OCR text ends mid-sentence'] += 1
@@ -1161,6 +1163,8 @@ if __name__ == '__main__':
             os.makedirs(os.path.join(base, 'ocr-diff', lang), exist_ok=True)
             with open(os.path.join(base, 'ocr-diff', lang, 'pending.json'), 'w') as fh:
                 json.dump(PENDING.get(lang, {}), fh, ensure_ascii=False, indent=1, sort_keys=True); fh.write('\n')
+            with open(os.path.join(base, 'ocr-diff', lang, 'accepted-lines.json'), 'w') as fh:
+                json.dump(ACCEPTED.get(lang, {}), fh, ensure_ascii=False, indent=1, sort_keys=True); fh.write('\n')
         old = os.path.join(base, 'build-report.json')
         prev = json.load(open(old)) if os.path.exists(old) else {'langs': {}}
         prev.update({k: v for k, v in report.items() if k != 'langs'}); prev['langs'].update(report['langs'])
