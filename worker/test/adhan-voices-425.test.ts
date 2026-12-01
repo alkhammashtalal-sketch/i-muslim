@@ -81,8 +81,9 @@ describe('the picker and its words', () => {
     expect(src).toContain('{info && <span className="muezzin-sub">{t.mosques[info.mosque]}</span>}')
     expect(src).toContain('{FULL_ONLY.includes(y) && <span className="muezzin-sub">{t.modes.full}</span>}')
     expect(src).toContain('data-testid={`${id}-muezzin-${y}-listen`}')
-    const css = read('web/src/native/adhan-settings.css')
-    expect(css.slice(css.indexOf('.muezzin-pick {'))).toMatch(/min-height: 52px/)
+    // The sound rows' own row and radio (44 px to touch), with the medallion and the mosque.
+    expect(src).toContain('<div className="sound-rows" role="radiogroup" aria-labelledby={`${id}-muezzin`}')
+    expect(src).toContain('className="sound-pick muezzin-pick"')
   })
 
   it('«عن التطبيق» credits each with his recordings’ pages, under «used with permission»', () => {

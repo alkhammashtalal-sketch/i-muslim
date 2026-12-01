@@ -156,59 +156,17 @@
   line-height: 1.6;
 }
 
-/* The muezzins (decision 425): a list like the reciters' — the medallion, the name and the mosque — each row a radio
- * with its own «استمع». */
-.muezzin-list {
-  display: flex;
-  flex-direction: column;
-  margin: 4px 14px 10px;
-}
-.muezzin-row {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  border-top: 1px solid var(--line, rgba(0, 0, 0, 0.08));
-}
-.muezzin-row:first-child {
-  border-top: 0;
-}
+/* The muezzins (decision 425): the sound rows with the reciters' medallion, the name, and the mosque under it. */
 .muezzin-pick {
-  flex: 1 1 auto;
-  min-width: 0;
-  min-height: 52px;
-  padding: 6px 0;
-  background: none;
-  border: 0;
-  color: inherit;
-  font: inherit;
-  line-height: 1.6;
-  text-align: start;
-  display: flex;
-  align-items: center;
   gap: 10px;
-  border-radius: 10px;
-}
-.muezzin-pick[aria-checked='true'] .rd-avatar {
-  border: 2px solid var(--primary);
-}
-.muezzin-pick[aria-checked='true'] .muezzin-name {
-  color: var(--primary);
-  font-weight: 700;
-}
-.muezzin-pick:focus-visible {
-  outline: 2px solid var(--primary);
-  outline-offset: 2px;
 }
 .muezzin-text {
   display: flex;
   flex-direction: column;
   min-width: 0;
-}
-.muezzin-name {
   overflow-wrap: anywhere;
 }
 .muezzin-sub {
   font-size: 0.875rem;
-  color: var(--muted, inherit);
-  overflow-wrap: anywhere;
+  color: var(--muted);
 }

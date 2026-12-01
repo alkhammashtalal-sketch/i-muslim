@@ -249,15 +249,15 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
             </div>
             {/* Like the reciters' list (decision 425): each muezzin by his name and his mosque beside his medallion, Doha's
                 recording (the default) by its place; «استمع» plays his own clip or full adhan for this prayer. */}
-            <div className="muezzin-list" role="radiogroup" aria-labelledby={`${id}-muezzin`} data-testid={`${id}-muezzins`}>
+            <div className="sound-rows" role="radiogroup" aria-labelledby={`${id}-muezzin`} data-testid={`${id}-muezzins`}>
               {places.map((y: Muezzin) => {
                 const name = muezzinName(y, lang) ?? t.places[y as 'doha' | 'egypt']
                 const info = MUEZZIN_INFO[y]
                 const lk = `${keyOf(p, shown)}-${y}`
                 const on = busy === lk || (playing?.prayer === lk && playing.status !== 'error')
                 return (
-                  <div key={y} className="muezzin-row">
-                    <button type="button" role="radio" className="muezzin-pick" aria-checked={(places.includes(z) ? z : places[0]) === y} data-testid={`${id}-muezzin-${y}`} onClick={() => void apply(withMuezzin(prefs, p, y))}>
+                  <div key={y} className="sound-row">
+                    <button type="button" role="radio" className="sound-pick muezzin-pick" aria-checked={(places.includes(z) ? z : places[0]) === y} data-testid={`${id}-muezzin-${y}`} onClick={() => void apply(withMuezzin(prefs, p, y))}>
                       <span className="rd-avatar is-small" aria-hidden="true" data-initial={name.trim().replace(/^ال/, '').charAt(0)} />
                       <span className="muezzin-text">
                         <span className="muezzin-name">{name}</span>
