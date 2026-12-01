@@ -1,0 +1,85 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/sq.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/sq/risala_sq-hisnul_muslim.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 2846932, https://islamhouse.com/sq/books/2846932/.",
+ "lang": "sq",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/sq/risala_sq-hisnul_muslim.pdf.txt",
+ "rows": [
+  {
+   "key": "3518",
+   "text": "O Allah! Më ndihmo të të përmend, të të falënderoj dhe të të adhuroj në mënyrën më të mirë!",
+   "line": 1140,
+   "arLine": 1137
+  },
+  {
+   "key": "5141",
+   "text": "S'ka të adhuruar përveç Allahut, Madhështorit, të Butit. S'ka të adhuruar përveç Allahut, Zotit të Arshit të Madh. S'ka të adhuruar përveç Allahut, Zotit të qiejve, Zotit të Tokës dhe Zotit të Arshit fisnik.",
+   "line": 2428,
+   "arLine": 2413
+  },
+  {
+   "key": "5932",
+   "text": "Kërkoj mbrojtje me fjalët e përsosura të Allahut prej së keqes së çdo gjëje që Ai ka krijuar!",
+   "line": 1981,
+   "arLine": 1978
+  },
+  {
+   "key": "6015",
+   "text": "I Dëlirë nga çdo mangësi, i Shenjtë, Zoti i melekëve dhe Xhibrilit!",
+   "line": 845,
+   "arLine": 831
+  },
+  {
+   "key": "6203",
+   "text": "S'ka të adhuruar përveç Allahut, të Vetmit, që nuk ka ortak. Atij i takon sundimi dhe lavdia, Ai është i Plotfuqishëm për çdo gjë. S'ka ndryshim e as fuqi, përveçse me Allahun. S'ka të adhuruar përveç Allahut dhe nuk adhurojmë askënd përveç Tij. E Tija është çdo mirësi, e Tija është çdo vlerë dhe Atij i takon lavdërimi më i mirë. S'ka të adhuruar përveç Allahut, vetëm Atij i përkushtohemi në fenë e drejtë, edhe nëse jobesimtarët e urrejnë këtë.",
+   "line": 1302,
+   "arLine": 1293
+  },
+  {
+   "key": "65873",
+   "text": "O Allah, na jep shi shpëtues, të këndshëm e të bollshëm, të dobishëm e jo të dëmshëm, të shpejtë e jo të vonuar!",
+   "line": 3070,
+   "arLine": 3067
+  },
+  {
+   "key": "8281",
+   "text": "I Dëlirë nga të metat është Ai që posedon pushtetin, sundimin, krenarinë dhe madhështinë!",
+   "line": 859,
+   "arLine": 856
+  },
+  {
+   "key": "8311",
+   "text": "O Allah, Zoti i Xhebrailit, i Mikailit dhe i Israfilit, Krijuesi i qiejve dhe i Tokës, Njohësi i së dukshmes e i së padukshmes, o Ti do të gjykosh mes robërve të Tu për kundërshtitë që kanë pasur, më udhëzo, me lejen Tënde, tek e vërteta për të cilën ka pasur kundërshti! Vërtet, Ti udhëzon atë që do në rrugën e drejtë!",
+   "line": 715,
+   "arLine": 706
+  },
+  {
+   "key": "evening:66086",
+   "text": "Kërkoj mbrojtje me fjalët e përsosura të Allahut prej së keqes së çdo gjëje që Ai ka krijuar!",
+   "line": 1981,
+   "arLine": 1978
+  },
+  {
+   "key": "mq:distress-0",
+   "text": "S'ka të adhuruar përveç Allahut, Madhështorit, të Butit. S'ka të adhuruar përveç Allahut, Zotit të Arshit të Madh. S'ka të adhuruar përveç Allahut, Zotit të qiejve, Zotit të Tokës dhe Zotit të Arshit fisnik.",
+   "line": 2428,
+   "arLine": 2413
+  },
+  {
+   "key": "mq:mosque-0",
+   "text": "O Allah! M'i hap dyert e mëshirës Sate!",
+   "line": 546,
+   "arLine": 544
+  },
+  {
+   "key": "mq:sleep-5",
+   "text": "O Allah, Ti e krijove shpirtin tim dhe Ti ia merr; Ty të përket vdekja dhe jeta e tij. Nëse e lë të jetojë, ruaje atë, e nëse i jep vdekjen, fale atë! O Allah, unë kërkoj nga Ti mirëqenie!",
+   "line": 2106,
+   "arLine": 2100
+  },
+  {
+   "key": "mq:travel-7",
+   "text": "Kërkoj mbrojtje me fjalët e përsosura të Allahut prej së keqes së çdo gjëje që Ai ka krijuar!",
+   "line": 1981,
+   "arLine": 1978
+  }
+ ]
+}

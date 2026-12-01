@@ -1,0 +1,22 @@
+{
+ "_about": "Add-on 0072-add269: other IslamHouse books of adhkar in this language, each row a dhikr's meaning in the book (`item`, a key of `sources`), verbatim, for the adhkar with no human meaning here from Hisn al-Muslim or HadeethEnc. Keys as data/hisn-meanings. Built by scripts/ingest/islamhouse-dhikr-books-build.py from data/raw/staging-1.3/islamhouse-dhikr (outside git); checked by worker/test/dhikr-books-0072-add269.test.ts.",
+ "lang": "es",
+ "sources": {
+  "324616": {
+   "item": 324616,
+   "url": "https://islamhouse.com/es/books/324616/",
+   "title": "Magnificas Reliquias",
+   "by": "Abdul Aziz ibn Abdullah ibn Baaz",
+   "file": "es_Magnificas_Reliquias.doc",
+   "fileUrl": "https://d1.islamhouse.com/data/es/ih_books/single/es_Magnificas_Reliquias.doc",
+   "version": "2019-11-30",
+   "fetched": "2026-12-01"
+  }
+ },
+ "rows": {
+  "mq:waking-1": {
+   "text": "No hay deidad salvo Allah, Único, no tiene coparticipe, Suyo es el dominio y Suyas son las alabanzas, y es sobre toda cosa poderoso. Todas las alabanzas son para Allah, glorificado sea Allah, no existe deidad excepto Allah, Allah es el Grandísimo, No hay poder ni fuerza salvo en Allah.",
+   "item": 324616
+  }
+ }
+}

@@ -142,6 +142,15 @@ export function collectLinks(root = ROOT) {
     const j = JSON.parse(fs.readFileSync(f, 'utf8'))
     if (typeof j.source?.url === 'string') add(j.source.url, rel(f))
   }
+  // add-on 0072-add269: the second editions (data/hisn-meanings-2) and the other books of adhkar (data/dhikr-books)
+  for (const f of listFiles(path.join(root, 'data/hisn-meanings-2'), /\.json$/)) {
+    const j = JSON.parse(fs.readFileSync(f, 'utf8'))
+    if (typeof j.source?.url === 'string') add(j.source.url, rel(f))
+  }
+  for (const f of listFiles(path.join(root, 'data/dhikr-books'), /\.json$/)) {
+    const j = JSON.parse(fs.readFileSync(f, 'utf8'))
+    for (const s of Object.values(j.sources ?? {})) if (typeof s?.url === 'string') add(s.url, rel(f))
+  }
   // 2. the lessons' data: Ibn Baz's words with their links, and the HadeethEnc rows each lesson shows
   for (const f of listFiles(path.join(root, 'web/src/lessons'), /\.json$/)) {
     const j = JSON.parse(fs.readFileSync(f, 'utf8'))

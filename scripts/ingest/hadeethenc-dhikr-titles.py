@@ -17,6 +17,7 @@
 import importlib.util, json, os, re, collections
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+PROC = os.environ.get('PROCESSED_DIR') or os.path.join(ROOT, 'data/processed')
 spec = importlib.util.spec_from_file_location('hisn_build', os.path.join(ROOT, 'scripts/ingest/islamhouse-hisn-build.py'))
 hb = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(hb)
@@ -53,7 +54,8 @@ def opens_reading(t):
 is_reading = lambda t: reading_share(t) >= 0.5 and opens_reading(t)
 
 
-ARABIC_SCRIPT = {'ur', 'fa', 'ps', 'ku'}
+# Uyghur too (add-on 0072-add269: every served language; web/src/v2/lang/served.ts RTL)
+ARABIC_SCRIPT = {'ur', 'fa', 'ps', 'ku', 'ug'}
 
 
 def split(lang, title):
@@ -75,9 +77,14 @@ def split(lang, title):
 def main():
     E = hb.entries()
     rows = collections.defaultdict(dict)
-    for line in open(os.path.join(ROOT, 'data/processed/hadith.jsonl')):
-        r = json.loads(line)
-        rows[str(r['id'])][r['lang']] = r
+    # add-on 0072-add269: with the languages built apart (add216's six, add269's eleven) where present
+    for f in ('hadith.jsonl', 'hadith-add216.jsonl', 'hadith-add269.jsonl'):
+        p = os.path.join(PROC, f)
+        if f != 'hadith.jsonl' and not os.path.exists(p):
+            continue
+        for line in open(p):
+            r = json.loads(line)
+            rows[str(r['id'])][r['lang']] = r
     out = collections.defaultdict(dict)
     matched = 0
     for e in E:
@@ -115,8 +122,8 @@ def main():
             if lang != 'ar' and r.get('title') and (lang in ARABIC_SCRIPT or not ARABIC.search(r['title'])):
                 out[lang][f'tasbih:w{i}'] = {'hadith': str(w['id']), 'version': r.get('version'), 'meaning': re.sub(r'\s+', ' ', r['title']).strip()}
     os.makedirs(OUT, exist_ok=True)
-    # the app's 32 languages only (shared/langs.ts), Arabic aside
-    ours = set('en ur id ms tr fr es bn hi am az bs de fa ha it ja ku ml ps pt ru so sw ta th tl uz vi yo zh'.split())
+    # every served language (data/served-langs.json: a reader's content language, add-on 0072-add269), Arabic aside
+    ours = {l['code'] for l in json.load(open(os.path.join(ROOT, 'data/served-langs.json')))['langs']} - {'ar'}
     for f in os.listdir(OUT):
         if f[:-5] not in ours:
             os.remove(os.path.join(OUT, f))
@@ -124,7 +131,7 @@ def main():
         if lang not in ours:
             continue
         doc = {
-            '_about': "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+            '_about': "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
             'lang': lang,
             'source': {'name': 'HadeethEnc', 'url': f'https://hadeethenc.com/{lang}/browse/hadith/', 'from': 'printed'},
             'rows': {k: rs[k] for k in sorted(rs)},

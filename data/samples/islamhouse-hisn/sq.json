@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/sq.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/sq/sq_mburoja_muslimanit.docx.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 354804, https://islamhouse.com/sq/books/354804/.",
+ "lang": "sq",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/sq/sq_mburoja_muslimanit.docx.txt",
+ "rows": [
+  {
+   "key": "10904",
+   "text": "O Allah, largomë prej gjynaheve, ashtu siç ke larguar lindjen prej perëndimit! O Allah, pastromë prej gjynaheve, ashtu siç pastrohen rrobat e bardha prej ndyrësisë! O Allah, pastromë prej gjynaheve me borë, ujë dhe breshër!",
+   "line": 208,
+   "arLine": 206
+  },
+  {
+   "key": "3104",
+   "text": "O Allah, largomë prej gjynaheve, ashtu siç ke larguar lindjen prej perëndimit! O Allah, pastromë prej gjynaheve, ashtu siç pastrohen rrobat e bardha prej ndyrësisë! O Allah, pastromë prej gjynaheve me borë, ujë dhe breshër!",
+   "line": 208,
+   "arLine": 206
+  },
+  {
+   "key": "3492",
+   "text": "Allahu të pajistë me devotshmëri! Allahu të faltë gjynahun! Allahu ta bëftë mbarë të mirën, kudo qofsh!",
+   "line": 1082,
+   "arLine": 1080
+  },
+  {
+   "key": "3504",
+   "text": "Në emër të Allahut! Jam mbështetur tek Allahu! S’mund të bëhet asnjë lëvizje dhe s’ka fuqi për asgjë veçse me ndihmën e Allahut",
+   "line": 159,
+   "arLine": 157
+  },
+  {
+   "key": "4828",
+   "text": "Lavdia i takon Allahut! Atij i bëjmë shumë lavdi të dëlira (pa syfaqësi) dhe të bekuara (të vazhdueshme)! Këto lavdi nuk mjaftojnë për t’i bërë lavdi si duhet Allahut, por megjithëkëtë ne nuk kemi për t’i lënë ato. Ne do të kemi nevojë për t’i bërë lavdi Allahut në vazhdimësi e në çdo gjendje. O Zoti ynë, pranoje lavdërimin tonë",
+   "line": 917,
+   "arLine": 914
+  },
+  {
+   "key": "4949",
+   "text": "Na mjafton Allahu, dhe Ai për ne është Rregulluesi më i mirë i punëve!",
+   "line": 668,
+   "arLine": 666
+  },
+  {
+   "key": "5431",
+   "text": "Lavdia i takon Allahut, i Cili më ushqeu dhe më furnizoi me këtë ushqim, pa asnjë manovrim nga unë dhe pa aspak fuqi të timen!",
+   "line": 913,
+   "arLine": 911
+  },
+  {
+   "key": "5473",
+   "text": "O Allah, të lutemi të na i shmangësh ata dhe të na ruash prej të këqijave të tyre",
+   "line": 662,
+   "arLine": 660
+  },
+  {
+   "key": "5502",
+   "text": "Zoti ynë, na jep të mira në këtë jetë, dhe në jetën e fundit na jep të mira, dhe na ruaj prej dënimit në Zjarr!",
+   "line": 1171,
+   "arLine": 1169
+  },
+  {
+   "key": "5882",
+   "text": "Lavdia i përket Allahut, i Cili na ushqeu dhe na dha për të pirë, na ruajti nga dëmi i keqbërësve, na kreu punët, na plotësoi nevojat, na dha banesë për strehim! Sa e sa njerëz ka që Allahu nuk i ka mbrojtur nga keqbërësit dhe nuk u ka dhënë banesë për strehim!",
+   "line": 587,
+   "arLine": 585
+  },
+  {
+   "key": "5884",
+   "text": "O Allah, më ruaj me rrizk (furnizim) të mjaftueshëm hallall nga harami, dhe m’i plotëso nevojat me mirësinë Tënde, që të mos kem nevojë për askënd  tjetër veç Teje",
+   "line": 708,
+   "arLine": 706
+  },
+  {
+   "key": "65102",
+   "text": "S’ka të adhuruar me të drejtë veç Allahut, Një dhe i Pashoq! Atij i takon sundimi dhe lavdia, dhe Ai është i Plotfuqishëm për çdo gjë!",
+   "line": 354,
+   "arLine": 352
+  },
+  {
+   "key": "65461",
+   "text": "O Allah! Unë i kam bërë shumë padrejtësi vetes. Askush veç Teje nuk i fal gjynahet, ndaj më fal mua me mirësinë Tënde dhe më mëshiro, se Ti je Falës dhe Mëshirues!",
+   "line": 318,
+   "arLine": 316
+  },
+  {
+   "key": "65511",
+   "text": "Shkoi etja, arriti uji në damarët e gjakut dhe u arrit shpërblimi, në dashtë Allahu!",
+   "line": 887,
+   "arLine": 885
+  },
+  {
+   "key": "65527",
+   "text": "O Allah, bëje shi të dobishëm!",
+   "line": 867,
+   "arLine": 865
+  },
+  {
+   "key": "8294",
+   "text": "Kërkoj nga Allahu i Madhërishëm, me Fytyrën e Tij Fisnike dhe me fuqinë e pushtetin e Tij të përhershëm, të më mbrojë nga shejtani i mallkuar!",
+   "line": 178,
+   "arLine": 176
+  },
+  {
+   "key": "8956",
+   "text": "O Allah, të lutem të më japësh të mirën e kësaj ere, të mirën që ajo përmban dhe të mirën për të cilën ajo është dërguar! Të lutem të më mbrosh nga e keqja e kësaj ere, e keqja që ajo përmban dhe e keqja për të cilën ajo është dërguar!",
+   "line": 845,
+   "arLine": 843
+  },
+  {
+   "key": "evening:6093",
+   "text": "Kërkoj mbrojtje me emrin e Allahut nga çdo keqbërës, emër ky me përmendjen e të cilit nuk mund të bëjë dëm asgjë në tokë dhe asnjë sprovë që zbret nga qielli! Allahu është ai i Cili i dëgjon të gjitha thëniet dhe i di të gjitha gjendjet!",
+   "line": 490,
+   "arLine": 488
+  },
+  {
+   "key": "morning:3008",
+   "text": "U gdhimë dhe ndërkohë ne jemi në dorë të Allahut! I gjithë sundimi i përket Allahut dhe e gjithë lavdia i takon Atij! Nuk ka të adhuruar me të drejtë përveç Allahut, i Cili është Një dhe i Pashoq! Atij i takon sundimi dhe Lavdia! Ai është i fuqishëm për çdo gjë! O Zoti im! Unë të kërkoj të mirën që do të krijohet dhe do të ndodhë në këtë ditë, dhe të mirën që do të krijohet në ditët e tjera pas saj! Ty të lutem të më mbrosh nga sherri i gjithçkaje që ndodh në këtë ditë dhe sherri i gjithçkaje në ditët pas saj! O Zoti im! Kërkoj të më ruash nga përtacia, dhe pleqëria e keqe (si matufosja etj.)! O Zot im! Kërkoj të më mbrosh nga dënimi në Zjarr dhe dënimi në varr!",
+   "line": 463,
+   "arLine": 461
+  },
+  {
+   "key": "morning:5490",
+   "text": "O Allah! U gdhimë duke qenë nën kujdesin Tënd dhe u ngrysëm nën kujdesin Tënd! Ti na ngjall dhe Ti na vdes, dhe pas ringjalljes, tek Ti do të kthehemi!",
+   "line": 466,
+   "arLine": 464
+  }
+ ]
+}

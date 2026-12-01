@@ -1,0 +1,55 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/tr.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/tr/risala_tr-hisnul_muslim.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 2846936, https://islamhouse.com/tr/books/2846936/.",
+ "lang": "tr",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/tr/risala_tr-hisnul_muslim.pdf.txt",
+ "rows": [
+  {
+   "key": "5141",
+   "text": "Azîm ve Halîm olan Allah’tan başka hak ilah yoktur. Yüce Arş’ın Rabbi olan Allah’tan başka hak ilah yoktur. Göklerin ve Kerîm Arş’ın Rabbi olan Allah’tan başka hak ilah yoktur.",
+   "line": 2162,
+   "arLine": 2149
+  },
+  {
+   "key": "65873",
+   "text": "Allah'ım! Bize hemen, geciktirmeden, faydalı, zararsız, bereketli, hazmı kolay ve imdadımıza yetişen bir yağmur ver.",
+   "line": 2748,
+   "arLine": 2747
+  },
+  {
+   "key": "8294",
+   "text": "Allah’ın rahmetinden kovulmuş Şeytan'dan yüce Allah’a, O’nun kerîm vechine ve ezelî hükümranlığına sığınırım.",
+   "line": 529,
+   "arLine": 528
+  },
+  {
+   "key": "evening:3008",
+   "text": "Biz Allah'ın kulu olarak geceledik. Bütün mülk de Allah’ın olarak geceledi. Hamt Allah’a mahsustur. Allah’tan başka hak ilah yoktur. O tektir, O’nun ortağı yoktur. Mülk O’nundur. Hamt O’nadır. O her şeye kadirdir. Rabbim! Senden bu gecedeki hayrı ve bundan sonraki gecelerdeki hayrı isterim. Bu gecedeki şerden ve bundan sonraki gecelerdeki şerden Sana sığınırım. Rabbim! Tembellikten, kocamaktan ve bunamaktan sana sığınırım. Rabbim! Cehennem'deki azaptan ve kabirdeki azaptan sana sığınırım.",
+   "line": 1439,
+   "arLine": 1436
+  },
+  {
+   "key": "mq:distress-0",
+   "text": "Azîm ve Halîm olan Allah’tan başka hak ilah yoktur. Yüce Arş’ın Rabbi olan Allah’tan başka hak ilah yoktur. Göklerin ve Kerîm Arş’ın Rabbi olan Allah’tan başka hak ilah yoktur.",
+   "line": 2162,
+   "arLine": 2149
+  },
+  {
+   "key": "mq:mosque-0",
+   "text": "Allah'ım! Bana rahmetinin kapılarını aç.",
+   "line": 556,
+   "arLine": 555
+  },
+  {
+   "key": "mq:mosque-1",
+   "text": "Allah’ın rahmetinden kovulmuş Şeytan'dan yüce Allah’a, O’nun kerîm vechine ve ezelî hükümranlığına sığınırım.",
+   "line": 529,
+   "arLine": 528
+  },
+  {
+   "key": "mq:sleep-5",
+   "text": "Allah'ım! Nefsimi sen yarattın, onu vefat ettirecek olan da sensin. Onun ölümü de hayatı da sana aittir. Onu yaşatırsan muhafaza et, öldürürsen de bağışla. Allah'ım! Senden afiyet dilerim.",
+   "line": 1889,
+   "arLine": 1887
+  }
+ ]
+}

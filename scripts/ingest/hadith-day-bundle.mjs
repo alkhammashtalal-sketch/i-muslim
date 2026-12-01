@@ -17,6 +17,7 @@ const ROOT = path.resolve(import.meta.dirname, '../..')
 const DATA = process.env.DATA_DIR ?? path.join(ROOT, 'data')
 const HADITHS = process.env.HADITH_JSONL ?? path.join(DATA, 'processed/hadith.jsonl')
 const HADITHS2 = process.env.HADITH_JSONL_2 ?? path.join(DATA, 'processed/hadith-add216.jsonl') // the six later languages (add-on 0072-add216 §1)
+const HADITHS3 = process.env.HADITH_JSONL_3 ?? path.join(DATA, 'processed/hadith-add269.jsonl') // the eleven served languages of add-on 0072-add269
 const DAYSQL = path.join(DATA, 'processed/hadith-day.sql')
 const OUT = path.join(ROOT, 'web/public/hadith-day')
 if (process.argv.includes('--if-data') && !(fs.existsSync(HADITHS) && fs.existsSync(DAYSQL))) {
@@ -53,7 +54,7 @@ const toHadith = (r) => ({
   mawquf: r.mawquf === true || r.mawquf === 1, url: `https://hadeethenc.com/${r.lang}/browse/hadith/${r.id}`,
 })
 const rows = new Map()
-for (const file of [HADITHS, HADITHS2]) {
+for (const file of [HADITHS, HADITHS2, HADITHS3]) {
   if (!fs.existsSync(file)) continue
   const rl = readline.createInterface({ input: fs.createReadStream(file), crlfDelay: Infinity })
   for await (const line of rl) {

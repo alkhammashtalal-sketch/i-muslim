@@ -1,0 +1,151 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 1097, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "ro",
+ "source": {
+  "item": 1097,
+  "url": "https://islamhouse.com/ro/books/1097/",
+  "title": "Fortăreața musulmanului rugi și pomeniri din Coran și Sunnah",
+  "by": null,
+  "file": "ro-fortareata-musulmanului.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/ro/ih_books/single/ro-fortareata-musulmanului.pdf",
+  "version": "2021-03-28",
+  "fetched": "2026-12-01"
+ },
+ "rows": {
+  "10904": {
+   "text": "O, Allah, îndepărtează-mă pe mine de păcatele mele aşa cum ai îndepărtat Estul de Vest. O, Allah, curăţă-mă [și purifică-mă] de păcate aşa cum o haină albă este curățată de murdărie. O, Allah, curăţă-mă de păcate cu zăpadă, apă şi grindină."
+  },
+  "3104": {
+   "text": "O, Allah, îndepărtează-mă pe mine de păcatele mele aşa cum ai îndepărtat Estul de Vest. O, Allah, curăţă-mă [și purifică-mă] de păcate aşa cum o haină albă este curățată de murdărie. O, Allah, curăţă-mă de păcate cu zăpadă, apă şi grindină."
+  },
+  "3492": {
+   "text": "Allah să-ţi sporească evlavia [şi teama de Allah], să-ţi ierte păcatele şi să-ţi faciliteze şi să înlesnească pentru tine  numai ce este bun, oriunde te-ai afla!"
+  },
+  "3504": {
+   "text": "În numele lui Allah! Mă încred în Allah şi [mărturisesc că] nu există forţă sau putere decât cu Allah!"
+  },
+  "3518": {
+   "text": "O, Allah, ajută-mă să Te pomenesc, să-Ţi mulţumesc şi să Te ador [supunându-mă Ţie] în cel mai frumos şi bun mod cu putinţă."
+  },
+  "4828": {
+   "text": "Toată Lauda I se cuvine lui Allah, Domnul nostru, o Laudă abundentă, plăcută şi binecuvântată, care niciodată nu va fi îndeajuns, şi niciodată nu va fi sfârşită şi nici de prisos."
+  },
+  "4949": {
+   "text": "Allah ne este de ajuns [şi El este Atotsuficient pentru noi], căci El este Cel mai bun Ocrotitor."
+  },
+  "5141": {
+   "text": "Nu există altă divinitate demnă de a fi adorată în afară de Allah, Cel Măreţ, Cel Blând. Nu există altă divinitate demnă de a fi adorată în afară de Allah, Stăpânul mărețului Tron! Nu există altă divinitate demnă de a fi adorată în afară de Allah, Stăpânul Cerurilor, Stăpânul Pământului şi Stăpânul nobilului Tron."
+  },
+  "5431": {
+   "text": "Laudă lui Allah, Cel care m-a hrănit şi m-a îndestulat cu această hrană, fără ca eu să am vreo forţă sau vreo putere [întru aceasta]."
+  },
+  "5473": {
+   "text": "O Allah, Te punem pe Tine înaintea lor şi căutăm adăpost la Tine de răul lor."
+  },
+  "5502": {
+   "text": "O, Domnul nostru, dă-ne tot ce e mai bun în această viaţă şi tot ce e mai bun în Viaţa de Apoi şi fereşte-ne de pedeapsa Focului."
+  },
+  "5882": {
+   "text": "Laudă lui Allah, Care ne-a hrănit şi ne-a dat de băut, Care ne este îndeajuns şi  Care ne-a adăpostit, căci mulţi sunt cei ce n-au îndestulare şi nici adăpost."
+  },
+  "5884": {
+   "text": "O, Allah, fă suficient pentru mine ceea ce este bun şi permis [îndestulându-mă cu el], pentru a mă depărta de la ceea ce Tu ai oprit şi interzis, şi prin harul [şi binecuvântarea Ta] fă-mă mai presus de a avea nevoie de oricine altcineva în afară de Tine."
+  },
+  "5932": {
+   "text": "Caut adăpost în Cuvintele Perfecte ale lui Allah de răul a ceea ce El a creat."
+  },
+  "65461": {
+   "text": "O, Allah, cu adevărat, mi-am nedreptăţit prea mult sufletul şi nimeni nu poate ierta păcatul în afară de Tine, aşadar, dăruiește-mi mie de la Tine iertare şi ai milă de mine. Cu adevărat, Tu eşti Cel mai Iertător, Cel mai Îndurător!"
+  },
+  "65511": {
+   "text": "Setea a trecut, venele s-au umezit şi răsplata este sigură, cu voia lui Allah."
+  },
+  "65527": {
+   "text": "O, Allah, [fă-l] un nor de ploaie binefăcătoare."
+  },
+  "65873": {
+   "text": "O, Allah, trimite asupra noastră o ploaie abundentă, binefăcătoare şi bună, care să nu ne aducă nouă nicio daună. Și trimite-o acum şi nu mai târziu."
+  },
+  "8956": {
+   "text": "O, Allah, Îţi cer Ţie binele lui [al acestui vânt] şi binele din el, precum şi binele a ceea ce a fost trimis împreună cu el, şi caut adăpost la Tine de răul lui şi de răul din el, precum şi de răul a ceea ce a fost trimis împreună cu el."
+  },
+  "evening:66086": {
+   "text": "Caut adăpost în Cuvintele Perfecte ale lui Allah de răul a ceea ce El a creat."
+  },
+  "morning:5490": {
+   "text": "O, Allah, prin Voia Ta am ajuns dimineaţa şi prin Voia Ta am înserat şi pe calea Ta trăim şi murim şi la Tine este învierea noastră!"
+  },
+  "mq:calamity-0": {
+   "text": "Cu adevărat noi suntem ai lui Allah şi, cu adevărat la El ne întoarcem. O Allah, răsplăteşte-mă pentru necazul meu şi înlocuieşte-l cu ceva mai bun."
+  },
+  "mq:clothes-0": {
+   "text": "O Allah, a Ta este toată Lauda, Tu m-ai îmbrăcat cu acest [veşmânt]. Îţi cer din binele lui şi din binele din care a fost făcut acesta şi caut adăpost la Tine de răul lui şi de răul din care a fost făcut acesta."
+  },
+  "mq:debt-0": {
+   "text": "O, Allah, fă suficient pentru mine ceea ce este bun şi permis [îndestulându-mă cu el], pentru a mă depărta de la ceea ce Tu ai oprit şi interzis, şi prin harul [şi binecuvântarea Ta] fă-mă mai presus de a avea nevoie de oricine altcineva în afară de Tine."
+  },
+  "mq:distress-0": {
+   "text": "Nu există altă divinitate demnă de a fi adorată în afară de Allah, Cel Măreţ, Cel Blând. Nu există altă divinitate demnă de a fi adorată în afară de Allah, Stăpânul mărețului Tron! Nu există altă divinitate demnă de a fi adorată în afară de Allah, Stăpânul Cerurilor, Stăpânul Pământului şi Stăpânul nobilului Tron."
+  },
+  "mq:distress-1": {
+   "text": "Nu există altă divinitate demnă de a fi adorată în afară de Tine! Cât de Măreţ şi Perfect eşti Tu! Cu adevărat, am fost eu dintre cei ce au făcut nedreptate!"
+  },
+  "mq:fasting-2": {
+   "text": "Setea a trecut, venele s-au umezit şi răsplata este sigură, cu voia lui Allah."
+  },
+  "mq:fasting-3": {
+   "text": "Cei care au postit şi-au încheiat postul cu voi şi cei supuşi şi dreptcredincioşi au mâncat mâncarea voastră, iar Îngerii s-au rugat pentru voi!"
+  },
+  "mq:fear-0": {
+   "text": "O Allah, Te punem pe Tine înaintea lor şi căutăm adăpost la Tine de răul lor."
+  },
+  "mq:food-2": {
+   "text": "Laudă lui Allah, Cel care m-a hrănit şi m-a îndestulat cu această hrană, fără ca eu să am vreo forţă sau vreo putere [întru aceasta]."
+  },
+  "mq:food-3": {
+   "text": "Toată Lauda I se cuvine lui Allah, Domnul nostru, o Laudă abundentă, plăcută şi binecuvântată, care niciodată nu va fi îndeajuns, şi niciodată nu va fi sfârşită şi nici de prisos."
+  },
+  "mq:food-7": {
+   "text": "O, Allah, binecuvântează pentru ei ceea ce Tu le-ai dăruit, Iartă-i şi fii Milostiv cu ei."
+  },
+  "mq:home-1": {
+   "text": "În numele lui Allah! Mă încred în Allah şi [mărturisesc că] nu există forţă sau putere decât cu Allah!"
+  },
+  "mq:iftar-0": {
+   "text": "Setea a trecut, venele s-au umezit şi răsplata este sigură, cu voia lui Allah."
+  },
+  "mq:marriage-0": {
+   "text": "Allah să-l binecuvânteze pentru tine (pe soţul / soţia ta) şi să te binecuvânteze şi pe tine şi să vă unească în tot ceea ce e bun."
+  },
+  "mq:rain-0": {
+   "text": "O, Allah, [fă-l] un nor de ploaie binefăcătoare."
+  },
+  "mq:rain-1": {
+   "text": "Ploaia a fost revărsată asupra noastră prin Harul [binecuvântarea] şi Îndurarea lui Allah!"
+  },
+  "mq:sleep-0": {
+   "text": "În numele Tău, O, Allah, mor şi trăiesc [adorm şi mă trezesc]!"
+  },
+  "mq:sleep-5": {
+   "text": "O, Allah, cu adevărat, Tu mi-ai creat sufletul şi Tu îi vei lua viaţa. Ţie îţi aparţine viaţa şi moartea lui! Dacă îmi vei ţine sufletul în viaţă, protejează-l, iar dacă îi vei  lua viaţa, iartă-l. O, Allah, cu adevărat îţi cer Ţie o stare bună de sănătate!"
+  },
+  "mq:sleep-6": {
+   "text": "Laudă lui Allah, Care ne-a hrănit şi ne-a dat de băut, Care ne este îndeajuns şi  Care ne-a adăpostit, căci mulţi sunt cei ce n-au îndestulare şi nici adăpost."
+  },
+  "mq:toilet-0": {
+   "text": "(În numele lui Allah!) O, Allah, caut adăpost la Tine de necurat şi de necurate [de diavoli]!"
+  },
+  "mq:travel-0": {
+   "text": "În numele lui Allah!"
+  },
+  "mq:travel-7": {
+   "text": "Caut adăpost în Cuvintele Perfecte ale lui Allah de răul a ceea ce El a creat."
+  },
+  "mq:waking-0": {
+   "text": "Laudă lui Allah, Care ne-a dăruit viaţa după ce ne-a luat-o şi la El este Învierea!"
+  },
+  "mq:wind-0": {
+   "text": "O, Allah, Îţi cer Ţie binele lui [al acestui vânt] şi binele din el, precum şi binele a ceea ce a fost trimis împreună cu el, şi caut adăpost la Tine de răul lui şi de răul din el, precum şi de răul a ceea ce a fost trimis împreună cu el."
+  }
+ }
+}

@@ -107,28 +107,32 @@ const failed = new Set()
 }
 
 // 1. The version of each language, from the header of its official Excel file.
+// Add-on 0072-add269 (--fresh-versions): the languages fetched before read their Excel again, into `versions269`
+// (excel-269/<lang>.xlsx), so the rows fetched now carry the version they were fetched in; `versions` stays as it is.
+const FRESH = args.includes('--fresh-versions')
+const VERSIONS = FRESH ? (manifest.versions269 ??= {}) : manifest.versions
 if (!args.includes('--skip-excel')) {
   for (const lang of LANGS) {
-    if (manifest.versions[lang] || failed.has(lang)) continue
+    if (VERSIONS[lang] || failed.has(lang)) continue
     current = lang
-    const rel = `excel/${lang}.xlsx`
+    const rel = FRESH ? `excel-269/${lang}.xlsx` : `excel/${lang}.xlsx`
     try {
       const buf = await get(`https://hadeethenc.com/browse/download/${lang}`)
       if (!buf) {
-        manifest.versions[lang] = { error: 'no Excel file (404)' }
+        VERSIONS[lang] = { error: 'no Excel file (404)' }
         continue
       }
       keep(rel, buf)
       const strings = execFileSync('unzip', ['-p', path.join(OUT, rel), 'xl/sharedStrings.xml'], { maxBuffer: 1 << 30 }).toString('utf8')
       const header = (strings.match(/<t[^>]*>([^<]*)<\/t>/) ?? [])[1] ?? ''
       const m = header.match(/Last update:\s*([0-9-]+ [0-9:]+)\s*\((v[0-9.]+)\)/)
-      manifest.versions[lang] = m ? { version: m[2], last_update: m[1], header } : { error: 'no version in the header', header }
+      VERSIONS[lang] = m ? { version: m[2], last_update: m[1], header, ...(FRESH ? { read: new Date().toISOString() } : {}) } : { error: 'no version in the header', header }
     } catch (e) {
       if (e.fatal) stopped(lang, e, 'excel')
-      manifest.versions[lang] = { error: `the Excel file: ${e.message.split('\n')[0]}` }
+      VERSIONS[lang] = { error: `the Excel file: ${e.message.split('\n')[0]}` }
     }
     saveManifest()
-    console.log(`${lang}: ${manifest.versions[lang].version ?? manifest.versions[lang].error}`)
+    console.log(`${lang}: ${VERSIONS[lang].version ?? VERSIONS[lang].error}`)
   }
 }
 

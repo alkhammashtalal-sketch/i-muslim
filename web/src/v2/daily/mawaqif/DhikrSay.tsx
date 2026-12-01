@@ -12,8 +12,10 @@ import { dhikrGloss, glossSources, type DhikrGloss, type GlossSource, type SayFi
 import '../tools.css'
 import '../../method2/m2.css'
 
-/** The credit of one source: «<book> · <translator or publisher> · IslamHouse», or «HadeethEnc». */
+/** The credit of one source: «<book> · <translator or publisher> · IslamHouse», or «HadeethEnc». Another IslamHouse
+ *  book (add-on 0072-add269) by its own title as IslamHouse gives it. */
 export function glossCredit(source: GlossSource, edition: string, s: (typeof TOOLS)[Lang]): string {
+  if (source.kind === 'book') return hisnCredit(source.title, source.by)
   return source.kind === 'hisn' ? hisnCredit((TOOLS[edition as Lang] ?? s).hisnBook, source.by) : 'HadeethEnc'
 }
 

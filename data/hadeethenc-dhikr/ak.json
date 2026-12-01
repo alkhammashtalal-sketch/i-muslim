@@ -1,0 +1,31 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
+ "lang": "ak",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/ak/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.20.0",
+   "meaning": "Nsɛmfua a Allah ani gye ho pa ara yɛ ɛnan: (Subhanallah) Animmuonyam nka Allah, (Alhamdulillah) Aseda ne ayeyi wɔ Allah, (Laa ilaha illa llahu) Onyame biara nni hɔ gye Allah, (Allahu akbar) Allah yɛ Ɔkɛseɛ, ɛmfa ho ne deɛ wode bɛhyɛ aseɛ biara"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.20.0",
+   "meaning": "Nsɛmfua a Allah ani gye ho pa ara yɛ ɛnan: (Subhanallah) Animmuonyam nka Allah, (Alhamdulillah) Aseda ne ayeyi wɔ Allah, (Laa ilaha illa llahu) Onyame biara nni hɔ gye Allah, (Allahu akbar) Allah yɛ Ɔkɛseɛ, ɛmfa ho ne deɛ wode bɛhyɛ aseɛ biara"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.20.0",
+   "meaning": "Nsɛmfua a Allah ani gye ho pa ara yɛ ɛnan: (Subhanallah) Animmuonyam nka Allah, (Alhamdulillah) Aseda ne ayeyi wɔ Allah, (Laa ilaha illa llahu) Onyame biara nni hɔ gye Allah, (Allahu akbar) Allah yɛ Ɔkɛseɛ, ɛmfa ho ne deɛ wode bɛhyɛ aseɛ biara"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.20.0",
+   "meaning": "Nsɛmfua a Allah ani gye ho pa ara yɛ ɛnan: (Subhanallah) Animmuonyam nka Allah, (Alhamdulillah) Aseda ne ayeyi wɔ Allah, (Laa ilaha illa llahu) Onyame biara nni hɔ gye Allah, (Allahu akbar) Allah yɛ Ɔkɛseɛ, ɛmfa ho ne deɛ wode bɛhyɛ aseɛ biara"
+  }
+ }
+}

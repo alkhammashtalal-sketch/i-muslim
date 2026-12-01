@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/nl.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/nl/risala_nl-hisnul_muslim.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 2846933, https://islamhouse.com/nl/books/2846933/.",
+ "lang": "nl",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/nl/risala_nl-hisnul_muslim.pdf.txt",
+ "rows": [
+  {
+   "key": "3492",
+   "text": "Mag Allah je voorzien van vroomheid, je zonden vergeven en het goede voor je vergemakkelijken, waar je ook bent",
+   "line": 3169,
+   "arLine": 3168
+  },
+  {
+   "key": "3504",
+   "text": "In de naam van Allah, ik stel mijn vertrouwen op Allah, er is geen macht en geen kracht behalve door Allah",
+   "line": 484,
+   "arLine": 483
+  },
+  {
+   "key": "3518",
+   "text": "O Allah, help mij om U te gedenken, om U te danken en om U op de beste manier te aanbidden",
+   "line": 1041,
+   "arLine": 1040
+  },
+  {
+   "key": "4949",
+   "text": "Allah is genoeg voor ons en Hij is de beste Beschermer",
+   "line": 2189,
+   "arLine": 2188
+  },
+  {
+   "key": "5141",
+   "text": "Er is geen god dan Allah, de Majesteit, de Tolerante. Er is geen god dan Allah, de Heer van de Majesteit van de Troon. Er is geen god dan Allah, de Heer van de hemelen en de Heer van de aarde en de Heer van de edele Troon",
+   "line": 2139,
+   "arLine": 2137
+  },
+  {
+   "key": "5431",
+   "text": "Prijs Allah Die mij dit heeft gegeven om te eten en het mij heeft verleend, zonder dat het door mijn eigen kracht of vermogen kwam",
+   "line": 2786,
+   "arLine": 2785
+  },
+  {
+   "key": "5473",
+   "text": "O Allah, wij plaatsen U in hun nekken en wij zoeken bescherming bij U tegen hun kwade daden",
+   "line": 2169,
+   "arLine": 2168
+  },
+  {
+   "key": "5882",
+   "text": "Alle lof is aan Allah, Die ons voorzag van zowel eten als drinken, ons beschermde en ons beschutte. Er zijn zoveel mensen die niemand hebben die hun beschermt of beschut",
+   "line": 1950,
+   "arLine": 1948
+  },
+  {
+   "key": "5884",
+   "text": "O Allah, vervul mijn behoeften met hetgeen dat toegestaan is en behoed mij voor het verboden en maak mij rijk met Uw genade, zodat ik geen behoefte heb aan anderen dan U",
+   "line": 2261,
+   "arLine": 2260
+  },
+  {
+   "key": "65461",
+   "text": "O Allah, ik heb mezelf veel onrecht aangedaan en niemand vergeeft de zonden behalve U, vergeef mij dan een vergiffenis van U en wees mij genadig, voorwaar, U bent de Meest Vergevende, de Meest Barmhartige",
+   "line": 1020,
+   "arLine": 1018
+  },
+  {
+   "key": "65511",
+   "text": "Het dorst is voorbij, de aderen zijn bevochtigd en de beloning is bevestigd, als Allah het wil",
+   "line": 2737,
+   "arLine": 2736
+  },
+  {
+   "key": "65527",
+   "text": "O Allah, een nuttige regen",
+   "line": 2705,
+   "arLine": 2704
+  },
+  {
+   "key": "65873",
+   "text": "O Allah, geef ons regen die verkwikkend, verfrissend, heilzaam, niet schadelijk, onmiddellijk en niet uitstelbaar is",
+   "line": 2681,
+   "arLine": 2680
+  },
+  {
+   "key": "8294",
+   "text": "Hij begint met zijn rechtervoet\", en hij zegt: Ik zoek toevlucht bij Allah de Almachtige, en bij Zijn nobele gelaat, en bij Zijn oude heerschappij, tegen de vervloekte satan",
+   "line": 551,
+   "arLine": 550
+  },
+  {
+   "key": "8956",
+   "text": "O Allah, ik vraag U haar goede, en het goede van wat erin zit, en het goede van wat ermee is gezonden en ik zoek toevlucht bij U tegen haar kwaad en het kwaad van wat erin zit en het kwaad van wat ermee is gezonden",
+   "line": 2669,
+   "arLine": 2667
+  },
+  {
+   "key": "evening:6093",
+   "text": "In de naam van Allah, bij wiens naam niets in de aarde noch in de hemel schade kan toebrengen en Hij is de Alhorende, de Alwetende.",
+   "line": 1588,
+   "arLine": 1586
+  },
+  {
+   "key": "morning:3008",
+   "text": "Wij zijn de ochtend ingegaan en het koninkrijk behoort aan Allah, en alle lof is voor Allah. Er is geen god dan Allah, de Enige, zonder deelgenoot. Van Hem is het koninkrijk en van Hem is de lof en Hij is over alles machtig. Mijn Heer, ik vraag U het beste van deze dag en het beste van wat erna komt, en ik zoek toevlucht bij U voor het kwaad van deze dag en het kwaad van wat erna komt. Mijn Heer, ik zoek toevlucht bij U voor luiheid en de slechte eigenschappen van ouderdom. Mijn Heer, ik zoek toevlucht bij U voor de straf in het Vuur en de straf in het graf",
+   "line": 1403,
+   "arLine": 1399
+  },
+  {
+   "key": "morning:5490",
+   "text": "O Allah, door U zijn wij de ochtend ingegaan, door U zijn wij de avond ingegaan, door U leven wij, door U sterven wij en tot U is de opstanding",
+   "line": 1438,
+   "arLine": 1437
+  },
+  {
+   "key": "morning:5508",
+   "text": "Glorifieer Allah en prijst Hem: het aantal van Zijn schepselen, en Zijn welbehagen, en het gewicht van Zijn Troon, en de inkt van Zijn Woorden",
+   "line": 1711,
+   "arLine": 1710
+  },
+  {
+   "key": "morning:6093",
+   "text": "In de naam van Allah, bij wiens naam niets in de aarde noch in de hemel schade kan toebrengen en Hij is de Alhorende, de Alwetende.",
+   "line": 1588,
+   "arLine": 1586
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
+ "lang": "mos",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/mos/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.30.0",
+   "meaning": "Allaahumma laka aslamtu, wabika aamantu, wa ʿalayka tawakkaltu, wa ilayka anabtu, wabika ẖaasamtu, Allaahumma innii aʿʋʋzu bi ʿizzatika; laa ilaaha illaa anta an tuḍillanii, anta al-hayyʋ allazɩɩ laa yamuutu, wal-ǧinnu wal insu yamuutuuna =M soab a Wẽnde! M lebsa m meng Fo nengẽ, m zaba Fo yĩnga. M Soab A Wẽnd! M kot-F-la gũudum ne F zɩslemã, soab sẽn na n tũ n tɩlg ka be rẽnda Foom, tɩ F ra menes-m ye, Foom la Vɩt ning sẽn ka kiidã, la zĩn-rãmb la ninsaalbã kiidame"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.30.0",
+   "meaning": "Allahumma ɩnnɩɩ a’ʋʋzʋ bɩka min ʿazaabɩ l-ƙabrɩ, wa min ʿazaabɩ annaarɩ, wa min fɩtnatɩ l-mahyaa wa l-mamaatɩ, wa min fɩtnatɩ l-masɩɩh d-daggεεl"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.30.0",
+   "meaning": "allaahumma aʿʋʋḏʋ biriḍaaka min saẖatika, wabimuʿaafaatika min ʿʋƙʋʋbatika, wa aʿʋʋḏʋ bika minka, laa ʿuhsii ṯana’an ʿalayka anta kamaa aṯnayta ʿalaa nafsika= M Soab a Wẽnde! M kota gũudum ne Fo yardã n yi F gẽegã, la F laafɩ wã n yi F namsgã, la m kot F gũudum n yi-Fo, mam ka tõe n tigim pẽgr Fo zug ye, la ad Fo yaa wala F sẽn pẽg F Mengã"
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.30.0",
+   "meaning": "Allaahumma innii as'aluka al-hudaa, wa at-tuƙaa, wa al-ʿafaafa, wa al-ginaa= M Soab a Wẽnde, m kot-F-la kãndagre, la Wẽn-zoεεga, la yõk-f-menga, la sek-m-menga"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.30.0",
+   "meaning": "M Soab A Wẽnde, yaaf-ma m sẽn tudgi la m sẽn zɩ la m maan-n-zʋʋkã m yellã fãa pʋgẽ, la Fo sẽn mi bũmb ninga n yɩɩd maam. M Soab A Wẽnde, yaaf-ma m sẽn tudgi la m pʋ-toogo, la m zɩɩlem la m reem, la woto fãa gill yii mam nengẽ. M Soab A Wẽnde, yaaf-ma m sẽn tʋm tɩ reng taoore, lɑ m sẽn yɑoolge, lɑ m sẽn solge la m sẽn vẽnege, Foom A Wẽnd la Lʋɩɩs taoor Naaba, la Foom la Yaoolgda, la Foom la bũmbã fãa gill Tõogda"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.30.0",
+   "meaning": "M Soab A Wẽnde, m kot-F-la gũudum n yi Fo neemã wã wa gõbg n bas-ma la Fo laafɩ wã wa wẽnems m bas-ma, la Fo sɩbgrã lingri, la Fo gẽegã fãa"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.30.0",
+   "meaning": "M Soab A Wẽnde, m kot-F-la gũudum n yi samd wilbu, la bε wilbu, la bεεb laada"
+  },
+  "5884": {
+   "hadith": "5884",
+   "version": "v1.30.0",
+   "meaning": "M Soab a Wẽnde, sek-ma ne F halaalã n yi F haraamã, la F sek maam ne F yɩɩdlemã n yi zẽng sẽn pa foom"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.30.0",
+   "meaning": "rag n yɩɩme t'a sã n kẽ miisrã, a yetame: «Aʿʋʋzʋ Billaahɩ Al-ʿAẓɩɩm, Wabɩ waghɩhɩɩ Alkarɩɩm, wa sʋlṭaanɩhɩɩ Alƙadɩɩm, Min Aš-šayṭaan Arragɩɩm= m kota gũudum ne Wẽnd sẽn Zɩsã, la ne A Nengã sẽn yaa Wagellã, la A Naamã sẽn yaa kʋdrã, n yi a sʋɩtãan b sẽn lobã"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.30.0",
+   "meaning": "M Soab A Wẽnde, d vẽega beoog ne Fo yʋʋrã, la d ta zaabr ne Fo yʋʋrã, la ne Fo yʋʋrã la d vɩ la ne Fo yʋʋrã la d kiida, la d lebgr zĩig yaa Fo nengẽ"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.30.0",
+   "meaning": "Ned ning sẽn yeele, a sẽn wat n wʋm laandãanã: Aš-hadu an laa ɩlaaha ɩlla Allaah, wahdahʋʋ laa šarɩɩka lahʋʋ Wa anna Mʋhammadan ʿAbdʋhuu warasʋʋlʋhuu, Radiitu billaah rabban, Wa bi Mʋhammadɩ Rasʋʋlan, Wa bil ɩslaami diinan, b yaafda a zũnuubã"
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "version": "v1.30.0",
+   "meaning": "M Soab a Wẽnde, sek-ma ne F halaalã n yi F haraamã, la F sek maam ne F yɩɩdlemã n yi zẽng sẽn pa foom"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.30.0",
+   "meaning": "rag n yɩɩme t'a sã n kẽ miisrã, a yetame: «Aʿʋʋzʋ Billaahɩ Al-ʿAẓɩɩm, Wabɩ waghɩhɩɩ Alkarɩɩm, wa sʋlṭaanɩhɩɩ Alƙadɩɩm, Min Aš-šayṭaan Arragɩɩm= m kota gũudum ne Wẽnd sẽn Zɩsã, la ne A Nengã sẽn yaa Wagellã, la A Naamã sẽn yaa kʋdrã, n yi a sʋɩtãan b sẽn lobã"
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.30.0",
+   "meaning": "Azhib al-ba'sa, rabbi an-naasi, wa ašfɩ, anta aš-šaafɩɩ, laa šɩfaa'a illaa šɩfaa'aka, šɩifaa'an laa yʋgaadirʋ saƙaman= Loog ne bãagã, Fo sẽn yaa nebã Soabã, la F sigsi, tɩ ad Foom la Tɩpda, tɩpg ka be rẽnda fo tɩpgã, bɩ F tɩp-a tɩpg sẽn ka loogd n bas bãaga"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.30.0",
+   "meaning": "Goamã sẽn tʋg n noom Wẽnd n yɩɩd yaa naase: Sʋbhaanallaah, wa Alhamdu lillaah, wa laa'ɩlaaha ɩllallaah, la Allaahʋ Akbarʋ, fo sẽn reng a soab n sɩng fãa, a ka sãam ye"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.30.0",
+   "meaning": "Goamã sẽn tʋg n noom Wẽnd n yɩɩd yaa naase: Sʋbhaanallaah, wa Alhamdu lillaah, wa laa'ɩlaaha ɩllallaah, la Allaahʋ Akbarʋ, fo sẽn reng a soab n sɩng fãa, a ka sãam ye"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.30.0",
+   "meaning": "Goamã sẽn tʋg n noom Wẽnd n yɩɩd yaa naase: Sʋbhaanallaah, wa Alhamdu lillaah, wa laa'ɩlaaha ɩllallaah, la Allaahʋ Akbarʋ, fo sẽn reng a soab n sɩng fãa, a ka sãam ye"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.30.0",
+   "meaning": "Goamã sẽn tʋg n noom Wẽnd n yɩɩd yaa naase: Sʋbhaanallaah, wa Alhamdu lillaah, wa laa'ɩlaaha ɩllallaah, la Allaahʋ Akbarʋ, fo sẽn reng a soab n sɩng fãa, a ka sãam ye"
+  }
+ }
+}

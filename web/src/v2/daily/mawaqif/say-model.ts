@@ -13,10 +13,14 @@
 //            4. by rule from the vowelled Arabic (data/dhikr-say-auto/<Script>.json, scripts/mawaqif/say-auto.mjs) in
 //               the reader's script, shown without a mark (add266 §2: «ويُعرض الآلي بلا وسم إن اجتاز الفحص»), the data
 //               saying `from: 'auto'`;
-//            Arabic-script readers (ur fa ps ku) read the Arabic letters themselves, with their marks, as they read the
+//            Arabic-script readers (ur fa ps ku, and ug since add269) read the Arabic letters themselves, with their marks, as they read the
 //            Quran: no line (add266 §2ج; relay/w1/0072-review-queue/widget-say/places.md says why).
-//   meaning  1. Hisn al-Muslim in the reader's language (data/hisn-meanings/<lang>.json, decision 15 of 1.3);
+//   meaning  1. Hisn al-Muslim in the reader's language (data/hisn-meanings/<lang>.json, decision 15 of 1.3), then
+//               another edition of it in the same language for the adhkar the first lacks (data/hisn-meanings-2,
+//               add-on 0072-add269: «كل طبعة», each with its own item and credit);
 //            2. HadeethEnc's own title of the dhikr's hadith in the reader's language (data/hadeethenc-dhikr, `meaning`);
+//            2b. another IslamHouse book of adhkar in the reader's language that prints the dhikr (data/dhikr-books,
+//               add-on 0072-add269), for a dhikr neither Hisn al-Muslim nor HadeethEnc has there, credited by its title;
 //            3. none in the reader's language: the line «لا ترجمة معتمدة لهذا الذكر بلغتك بعد» (TOOLS.noApprovedTr), and
 //               under it the English edition's (1, then 2) where there is one (CLAUDE.md §4: a language with no
 //               translation shows the English). Never machine translated.
@@ -30,6 +34,13 @@ export const AUTO_SAY = true
 export type PronFile = HisnFile & { from?: 'printed' }
 /** data/hadeethenc-dhikr/<lang>.json: HadeethEnc's own title of each dhikr's hadith in a language. */
 export type HdeFile = { lang: string; source: { name: string; url: string }; rows: Record<string, { hadith: string; version: string | null; say?: string; meaning?: string }> }
+/** data/dhikr-books/<lang>.json (add-on 0072-add269): other IslamHouse books of adhkar in a language, each row the book's
+ *  meaning of one dhikr, verbatim, and the book (`item`, a key of `sources`) it is from. */
+export type BooksFile = {
+  lang: string
+  sources: Record<string, { item: number; url: string; title: string; by: string | null; version: string }>
+  rows: Record<string, { text: string; item: number }>
+}
 /** data/dhikr-say-auto/<Script>.json: per dhikr its reading by rule in that script. */
 export type AutoFile = { script: string; from: 'auto'; rows: Record<string, string> }
 
@@ -41,7 +52,7 @@ const BY_SCRIPT: [string, string[]][] = [
   ['CyrlUz', ['uz']],
   ['Deva', ['hi']],
   ['Beng', ['bn']],
-  ['Arab', ['ur', 'fa', 'ps', 'ku']],
+  ['Arab', ['ur', 'fa', 'ps', 'ku', 'ug']],
   ['Hani', ['zh']],
   ['Kana', ['ja']],
   ['Thai', ['th']],
@@ -54,11 +65,15 @@ export const SCRIPT_OF: Record<string, string> = Object.fromEntries(BY_SCRIPT.fl
 export type SayFiles = {
   lang: string
   hisn: HisnFile | null
+  /** add-on 0072-add269: a second edition in the reader's language (data/hisn-meanings-2/<lang>.json) */
+  hisn2?: HisnFile | null
   hisnEn: HisnFile | null
   pron: PronFile | null
   pronEn: PronFile | null
   hde?: HdeFile | null
   hdeEn?: HdeFile | null
+  /** add-on 0072-add269: other IslamHouse books of adhkar in the reader's language */
+  books?: BooksFile | null
   auto: AutoFile | null
 }
 
@@ -66,14 +81,18 @@ export type SayFiles = {
  *  stored Arabic (a word no approved vowelled copy marks). */
 export type SayWhy = 'arabic-script' | 'no-source' | 'not-vowelled'
 /** Where a line is from: a book's print (Hisn al-Muslim, IslamHouse), HadeethEnc's title, or the rule. */
-export type GlossSource = { kind: 'hisn'; url: string; by: string | null } | { kind: 'hadeethenc'; url: string; version: string | null }
+export type GlossSource =
+  | { kind: 'hisn'; url: string; by: string | null }
+  | { kind: 'hadeethenc'; url: string; version: string | null }
+  | { kind: 'book'; url: string; title: string; by: string | null }
 /** `edition`: the language of the edition the line is from (its credit names the book in that language). */
 export type GlossLine = { text: string; lang: string; dir: 'ltr' | 'rtl'; from: 'book' | 'hadeethenc' | 'auto'; source: GlossSource | null; edition: string | null }
 /** `meaningNone`: the reader's language has no approved translation of this dhikr (the line says so); `meaning` is
  *  then the English edition's, where there is one. */
 export type DhikrGloss = { say: GlossLine | null; sayWhy: SayWhy | null; meaning: GlossLine | null; meaningNone: boolean; meaningWhy: 'no-source' | null }
 
-const RTL = new Set(['ur', 'fa', 'ps', 'ku'])
+// the right-to-left content languages (web/src/v2/lang/served.ts RTL): Uyghur and N'Ko too (add-on 0072-add269)
+const RTL = new Set(['ur', 'fa', 'ps', 'ku', 'ug', 'nqo'])
 const dirOf = (lang: string) => (RTL.has(lang) ? 'rtl' : 'ltr')
 const hisnSrc = (f: HisnFile): GlossSource => ({ kind: 'hisn', url: f.source.url, by: f.source.by })
 const hdeSrc = (f: HdeFile, k: string): GlossSource => ({ kind: 'hadeethenc', url: `https://hadeethenc.com/${f.lang}/browse/hadith/${f.rows[k].hadith}`, version: f.rows[k].version })
@@ -105,8 +124,14 @@ export function meaningLine(key: string, f: SayFiles): { meaning: GlossLine | nu
   if (f.lang === 'ar') return { meaning: null, none: false }
   const own = f.hisn?.rows[key]
   if (own) return { meaning: { text: own.text, lang: f.hisn!.lang, dir: dirOf(f.hisn!.lang), from: 'book', source: hisnSrc(f.hisn!), edition: f.hisn!.lang }, none: false }
+  const two = f.hisn2?.rows[key]
+  if (two) return { meaning: { text: two.text, lang: f.hisn2!.lang, dir: dirOf(f.hisn2!.lang), from: 'book', source: hisnSrc(f.hisn2!), edition: f.hisn2!.lang }, none: false }
   const hde = f.hde?.rows[key]?.meaning
   if (hde) return { meaning: { text: hde, lang: f.lang, dir: dirOf(f.lang), from: 'hadeethenc', source: hdeSrc(f.hde!, key), edition: f.lang }, none: false }
+  const bk = f.books?.rows[key]
+  const bs = bk ? f.books!.sources[String(bk.item)] : undefined
+  if (bk && bs)
+    return { meaning: { text: bk.text, lang: f.books!.lang, dir: dirOf(f.books!.lang), from: 'book', source: { kind: 'book', url: bs.url, title: bs.title, by: bs.by }, edition: f.books!.lang }, none: false }
   if (f.lang === 'en') return { meaning: null, none: true }
   const en = f.hisnEn?.rows[key]
   if (en) return { meaning: { text: en.text, lang: 'en', dir: 'ltr', from: 'book', source: hisnSrc(f.hisnEn!), edition: 'en' }, none: true }
