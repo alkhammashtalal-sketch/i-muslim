@@ -103,6 +103,13 @@ for (const lang of ['ar', 'en'] as const) {
     await expect(panel.locator('.sound-rows').getByRole('radio')).toHaveCount(7)
     for (const m of ['system', 'full', 'short', 'calm', 'spoken']) await expect(panel.getByTestId(`adhan-fajr-mode-${m}-listen`)).toBeVisible()
     for (const m of ['vibrate', 'silent']) await expect(panel.getByTestId(`adhan-fajr-mode-${m}-listen`)).toHaveCount(0)
+    // Decision 411 item 1 (Talal 1 Dec 03:03): Fajr's short choice is «مطلع أذان الفجر»; the other prayers keep «مطلع الأذان».
+    const OPENING = { ar: ['مطلع أذان الفجر', 'مطلع الأذان'], en: ['Opening of the Fajr adhan', 'Opening of the adhan'] }[lang]
+    await expect(panel.getByTestId('adhan-fajr-mode-short')).toContainText(OPENING[0])
+    await sec.getByTestId('adhan-dhuhr').click()
+    await expect(sec.getByTestId('adhan-dhuhr-mode-short')).toContainText(OPENING[1])
+    await expect(sec.getByTestId('adhan-dhuhr-mode-short')).not.toContainText(OPENING[0])
+    await sec.getByTestId('adhan-fajr').click()
     // Every «استمع» is at least 44 px to touch, and nothing is wider than the screen.
     for (const b of await page.locator('.sound-listen').all()) {
       const box = (await b.boundingBox())!
