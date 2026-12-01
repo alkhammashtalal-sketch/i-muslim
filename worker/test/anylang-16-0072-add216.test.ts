@@ -210,8 +210,9 @@ describe('the content: the language’s own human translation where there is one
   it('Hisn al-Muslim: the language’s own file where one is built (data/hisn-meanings), else none', () => {
     const have = new Set(fs.readdirSync(path.join(ROOT, 'data/hisn-meanings')).map((f) => f.replace(/\.json$/, '')))
     // decision 235 (ب): IslamHouse's items for aa, ilp, kbd, ko, lg, nqo and om, built by islamhouse-hisn-build.py
-    // --only; lg (a scan with no text layer) and nqo (N'Ko written with Arabic code points by a legacy font) stopped
-    const BUILT: Record<string, number> = { aa: 886880, ilp: 2332, kbd: 196561, ko: 2839838, om: 2819940 }
+    // --only; lg (a scan with no text layer) and nqo (N'Ko written with Arabic code points by a legacy font) stopped.
+    // Add-on 0072-add269: lg's scan read by two OCR engines line by line (islamhouse-hisn-build.py --ocr2 lg)
+    const BUILT: Record<string, number> = { aa: 886880, ilp: 2332, kbd: 196561, ko: 2839838, om: 2819940, lg: 1594 }
     for (const c of SIXTEEN) expect(have.has(c), c).toBe(c in BUILT)
     for (const [c, item] of Object.entries(BUILT)) {
       const f = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/hisn-meanings', `${c}.json`), 'utf8')) as HisnFile
