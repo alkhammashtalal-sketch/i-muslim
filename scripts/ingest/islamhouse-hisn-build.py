@@ -404,7 +404,8 @@ LANGS = {
     # by Vision at the text layer's places (scripts/ingest/ocr-mask-arabic.py)
     'bn': {'item': 2842275, 'file': 'risala_bn_hisn_almuslim.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['bn'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'num': None, 'ocr': True,
            'start': r'^[০-৯\d]{1,3}\s*[-–]', 'end': r'[”"]\s*[।.]?\s*$', 'limit': 16,
-           'trNum': r'^([০-৯\d]{1,3})\s*[-–]\s*\(([০-৯\d]{1,3})\)', 'numPrefix': r'^[০-৯\d]{1,3}\s*[-–]\s*\([০-৯\d]{1,3}\)\s*', 'by': 'Message of The Two Holy Mosques'},
+           # «N-(k)»: an engine may drop a bracket; N and k must still both be the original's
+           'trNum': r'^([০-৯\d]{1,3})\s*[-–]\s*\(?([০-৯\d]{1,3})\)', 'numPrefix': r'^[০-৯\d]{1,3}\s*[-–]\s*\(?[০-৯\d]{1,3}\)\s*', 'by': 'Message of The Two Holy Mosques'},
     # ur: Nastaliq in every Urdu edition (risala 2846918, 1584 ur-fortress and its scan): no engine read it (ocr2-books.json);
     # decision 134's config kept, unbuilt
     'ur': {'item': 2846918, 'file': 'risala_ur_hisnul_muslim.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'harakat': True, 'open': OPEN, 'num': None, 'ocr': True, 'foot': OCR_FOOT, 'close': OCR_CLOSE, 'by': 'Message of The Two Holy Mosques'},
