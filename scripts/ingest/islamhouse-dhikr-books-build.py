@@ -29,6 +29,10 @@ BOOKS = [
     # Spanish 324616 «Magníficas Reliquias» (DOC): the Arabic, the reading in “…”, then the meaning in “…”, its source
     # in [ ] after it at times («[Muslim]»): the source left out
     {'lang': 'es', 'item': 324616, 'pick': 'after-translit', 'num': None, 'tail': r'\s*\[[^\[\]]{1,80}\]\s*\.?$', 'rewrap': True},
+    # Yoruba 2835436 «Adua» (DOC): «((Arabic))», «[READING]», then «« meaning »» and the source after it («Muslim l’o gbe e
+    # jade»): the meaning is between « and its last »; lines open with a right-to-left mark (U+200F), layout
+    # (its DOC writes some letters in a symbol font, «k∫ si» for «kò sí», «ρ» for ﷺ: a meaning with one of them is left out)
+    {'lang': 'yo', 'item': 2835436, 'pick': 'prefix:\u200f?\\s*«', 'num': None, 'mustEnd': r'»', 'lead': r'^\u200f?\s*«\s*', 'tail': r'\s*»[^»]*$', 'reject': r'[∫ρ]'},
     # Read and left out (add-on 0072-add269): «The Prophet's daily sunnahs and adhkar» (السنن والأذكار اليومية; bs 2829803,
     # am 2829868, bn 2829839, de 2829802) sets «N “meaning” (source)» before the Arabic, but the last quotation before a
     # dhikr is at times a grading or an ayah, and the Amharic one runs its reading into the meaning: no rule is sure.

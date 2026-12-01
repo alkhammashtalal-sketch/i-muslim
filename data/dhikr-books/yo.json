@@ -1,0 +1,102 @@
+{
+ "_about": "Add-on 0072-add269: other IslamHouse books of adhkar in this language, each row a dhikr's meaning in the book (`item`, a key of `sources`), verbatim, for the adhkar with no human meaning here from Hisn al-Muslim or HadeethEnc. Keys as data/hisn-meanings. Built by scripts/ingest/islamhouse-dhikr-books-build.py from data/raw/staging-1.3/islamhouse-dhikr (outside git); checked by worker/test/dhikr-books-0072-add269.test.ts.",
+ "lang": "yo",
+ "sources": {
+  "2835436": {
+   "item": 2835436,
+   "url": "https://islamhouse.com/yo/books/2835436/",
+   "title": "AWON ADUA TI WON JE AABO FUN MUSULUMI LATI INU AL-QUR’AANI ATI SUNNA",
+   "by": "Sa’id Bn Ali Bn Wahf Al-Qahtaani",
+   "file": "yo-adua.doc",
+   "fileUrl": "https://d1.islamhouse.com/data/yo/ih_books/single/yo-adua.doc",
+   "version": "2022-10-10",
+   "fetched": "2026-12-01"
+  }
+ },
+ "rows": {
+  "10904": {
+   "text": "Olohun gbe mi jinna si awon asise mi gege bi O ti se gbe ibula oorun jinna si ibuwo re, Olohun fo mi mo kuro ninu awon asise mi gege bi a ti maa n fo aso funfun mo kuro ninu gbogbo idoti, Olohun we mi kuro ninu awon asise mi pelu omi tutu ati omi ati omi ojo",
+   "item": 2835436
+  },
+  "3104": {
+   "text": "Olohun gbe mi jinna si awon asise mi gege bi O ti se gbe ibula oorun jinna si ibuwo re, Olohun fo mi mo kuro ninu awon asise mi gege bi a ti maa n fo aso funfun mo kuro ninu gbogbo idoti, Olohun we mi kuro ninu awon asise mi pelu omi tutu ati omi ati omi ojo",
+   "item": 2835436
+  },
+  "3492": {
+   "text": "Olohun O pese ipaya [Re] fun o, yoo si dari ese re jin o, yoo wa se oore ni irorun fun o ni ibikibi ti o ba wa",
+   "item": 2835436
+  },
+  "5473": {
+   "text": "Iwo Olohun, a n fi O si ookan aya won -a n be O pe ki O ba ni di igba-aya won, ma je ki won o le de odo wa rara-, a si n sadi Re nibi awon aburu won",
+   "item": 2835436
+  },
+  "5882": {
+   "text": "Ope ni fun Olohun ti O fun wa ni jije ati mimu, ti O si to wa, ti O si fun wa ni ibugbe, meloomeloo ni eni ti ko ni eni ti yoo to o, ti ko si ni eni ti yoo fun un ni ibugbe",
+   "item": 2835436
+  },
+  "5884": {
+   "text": "Iwo Olohun, to mi pelu ohun ti O se ni eto kuro nidi ohun ti O se leewo, si ro mi loro pelu ola Re kuro ni odo elomiran yato si O",
+   "item": 2835436
+  },
+  "5932": {
+   "text": "Mo n fi awon gbolohun Olohun ti won pe wa isadi nibi aburu ohun ti O da",
+   "item": 2835436
+  },
+  "65461": {
+   "text": "Dajudaju Iwo Olohun, mo ti se abosi fun ori ara mi ni abosi ti o tobi, enikan ki i si se aforijin ese fun ni yato si O, se aforijin fun mi ni aforijin kan lati odo Re, k’O si ke mi, dajudaju Iwo ni Alaforijin Alaaanu",
+   "item": 2835436
+  },
+  "8311": {
+   "text": "Olohun Oba Malaika Jibreel ati Mikaa’i’eel ati Israafeel, Olupileda awon sanma ati ile, Olumo ikoko ati gbangba, Iwo ni O se idajo laarin awon eru Re nipa ohun ti won n se iyapa-enu le lori. Fi ona mo mi pelu iyonda Re lo sidi ohun ti o je ododo ninu ohun ti won n se iyapa-enu le lori, dajudaju Iwo ni O maa N fi ona mo eni ti O ba fe lo si ona ti o dogba",
+   "item": 2835436
+  },
+  "evening:66086": {
+   "text": "Mo n fi awon gbolohun Olohun ti won pe wa isadi nibi aburu ohun ti O da",
+   "item": 2835436
+  },
+  "morning:5490": {
+   "text": "Iwo Olohun l’O mu wa ji saye, Iwo Naa l’O mu wa di irowo, Iwo l’O N mu wa semi, Iwo naa l’O pa wa, bee ni odo Re ni igbende gbogbo eda yoo je",
+   "item": 2835436
+  },
+  "mq:adhan-1": {
+   "text": "Iwo Olohun Oba ti O ni ipe pipe yii, ati irun ti a gbe duro yii, fun Anabi Muhammad ni Al-Wasila [aye ola nla kan ninu Al-Janna -ogba idera- ti Olohun pa lese kale fun okan ninu awon eru Re], ati ajulo, ki O si gbe e dide ni aye eyin ti O se ladehun fun un. Dajudaju Iwo ki I ye adehun rara",
+   "item": 2835436
+  },
+  "mq:calamity-0": {
+   "text": "Dajudaju ti Olohun ni awa i se, ati pe odo Re ni a o pada si, Olohun san mi lesan -suuru mi ati idaamu mi lori- adanwo ti o se mi, wa fi ohun ti o loore ju u lo jaaro re fun mi",
+   "item": 2835436
+  },
+  "mq:clothes-0": {
+   "text": "Ope ni fun Iwo Olohun, Iwo l’O fun mi ni aso yii wo, mo n toro oore re lodo Re ati oore ohun ti a se e fun, mo si n fi O wa isadi nibi aburu re ati aburu ohun ti a se e fun",
+   "item": 2835436
+  },
+  "mq:debt-0": {
+   "text": "Iwo Olohun, to mi pelu ohun ti O se ni eto kuro nidi ohun ti O se leewo, si ro mi loro pelu ola Re kuro ni odo elomiran yato si O",
+   "item": 2835436
+  },
+  "mq:fear-0": {
+   "text": "Iwo Olohun, a n fi O si ookan aya won -a n be O pe ki O ba ni di igba-aya won, ma je ki won o le de odo wa rara-, a si n sadi Re nibi awon aburu won",
+   "item": 2835436
+  },
+  "mq:food-7": {
+   "text": "Olohun fi oore si ohun ti O fi ro won loro, si se aforijin fun won, ki O si ke won",
+   "item": 2835436
+  },
+  "mq:sleep-6": {
+   "text": "Ope ni fun Olohun ti O fun wa ni jije ati mimu, ti O si to wa, ti O si fun wa ni ibugbe, meloomeloo ni eni ti ko ni eni ti yoo to o, ti ko si ni eni ti yoo fun un ni ibugbe",
+   "item": 2835436
+  },
+  "mq:travel-10": {
+   "text": "A pada de, a n ronupiwada lo si odo Olohun, a n josin fun Olohun, a si n fi ope fun Oluwa wa nikan",
+   "item": 2835436
+  },
+  "mq:travel-7": {
+   "text": "Mo n fi awon gbolohun Olohun ti won pe wa isadi nibi aburu ohun ti O da",
+   "item": 2835436
+  },
+  "mq:waking-0": {
+   "text": "Ope ni fun Olohun ti O ta wa ji leyin pipa ti O pa wa, odo Re si ni igbende gbogbo eda yoo je",
+   "item": 2835436
+  }
+ }
+}
