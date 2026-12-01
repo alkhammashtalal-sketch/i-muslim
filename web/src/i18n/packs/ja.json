@@ -2647,6 +2647,8 @@
   "muezzin": "アザーンの録音",
   "places.doha": "ドーハ",
   "places.egypt": "エジプト",
+  "mosques.makkah": "ハラーム・マスジド",
+  "mosques.madinah": "預言者のモスク",
   "preview": "聴く",
   "stopPreview": "停止",
   "previewFailed": "いま音が始まりませんでした。少ししてからもう一度お試しください",
@@ -2674,7 +2676,8 @@
   "playing": "{p}のアザーン",
   "stop": "停止",
   "channel": "{p}：{s}",
-  "sources": "アザーンの録音。いずれも各ページのとおりオープンライセンスで公開されています："
+  "sources": "アザーンの録音。いずれも各ページのとおりオープンライセンスで公開されています：",
+  "sourcesPermission": "二聖モスクのムアッジンの録音。許可を得て使用しています："
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "礼拝の時刻をどの音でお知らせしますか？",

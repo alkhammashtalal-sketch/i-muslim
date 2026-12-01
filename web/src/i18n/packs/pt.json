@@ -2832,6 +2832,8 @@
   "muezzin": "Adhan de",
   "places.doha": "Doha",
   "places.egypt": "Egito",
+  "mosques.makkah": "A Mesquita Sagrada",
+  "mosques.madinah": "A Mesquita do Profeta",
   "preview": "Ouvir",
   "stopPreview": "Parar",
   "previewFailed": "O som não começou agora; tente novamente daqui a pouco",
@@ -2859,7 +2861,8 @@
   "playing": "Adhan do {p}",
   "stop": "Parar",
   "channel": "{p}: {s}",
-  "sources": "As gravações do adhan, todas publicadas com licença aberta como consta nas suas páginas:"
+  "sources": "As gravações do adhan, todas publicadas com licença aberta como consta nas suas páginas:",
+  "sourcesPermission": "As gravações dos muezins das duas Mesquitas Sagradas, usadas com permissão:"
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "Com que som avisamos você na hora da oração?",

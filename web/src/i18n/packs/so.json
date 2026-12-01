@@ -2708,6 +2708,8 @@
   "muezzin": "Aadaanka laga qaaday",
   "places.doha": "Doxa",
   "places.egypt": "Masar",
+  "mosques.makkah": "Masjidka Xurmadda",
+  "mosques.madinah": "Masjidka Nabiga",
   "preview": "Dhegeyso",
   "stopPreview": "Jooji",
   "previewFailed": "Codku hadda ma bilaabmin; mar kale isku day wax yar kadib",
@@ -2735,7 +2737,8 @@
   "playing": "Aadaanka {p}",
   "stop": "Jooji",
   "channel": "{p}: {s}",
-  "sources": "Duubisyada aadaanka, dhammaan waxaa lagu daabacay shati furan sida ku qoran boggooda:"
+  "sources": "Duubisyada aadaanka, dhammaan waxaa lagu daabacay shati furan sida ku qoran boggooda:",
+  "sourcesPermission": "Duubisyada mu’addinnada Labada Masjid ee Barakaysan, waxaa loo isticmaalay ogolaansho:"
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "Cod noocee ah ayaan kugu ogeysiinnaa waqtiga salaadda?",

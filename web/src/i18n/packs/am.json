@@ -2662,6 +2662,8 @@
   "muezzin": "አዛኑ ከ",
   "places.doha": "ዶሃ",
   "places.egypt": "ግብፅ",
+  "mosques.makkah": "ተከበረው መስጊድ",
+  "mosques.madinah": "የነቢዩ መስጊድ",
   "preview": "ያዳምጡ",
   "stopPreview": "አቁም",
   "previewFailed": "ድምፁ አሁን አልጀመረም፤ ትንሽ ቆይተው እንደገና ይሞክሩ",
@@ -2689,7 +2691,8 @@
   "playing": "የ{p} አዛን",
   "stop": "አቁም",
   "channel": "{p}: {s}",
-  "sources": "የአዛን ቅጂዎች፣ ሁሉም በገጾቻቸው እንደተገለጸው በክፍት ፈቃድ የታተሙ፦"
+  "sources": "የአዛን ቅጂዎች፣ ሁሉም በገጾቻቸው እንደተገለጸው በክፍት ፈቃድ የታተሙ፦",
+  "sourcesPermission": "የሁለቱ ቅዱስ መስጊዶች ሙአዚኖች ቅጂዎች፣ በፈቃድ የሚጠቀሙ፦"
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "የሶላት ወቅት ሲገባ በየትኛው ድምፅ እንዲያሳውቅዎት ይፈልጋሉ?",

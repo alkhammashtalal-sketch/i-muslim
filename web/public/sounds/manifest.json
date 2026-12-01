@@ -2,6 +2,40 @@
  "v": 1,
  "sounds": [
   {
+   "id": "adhan-alarm--afifi",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-alarm--afifi.caf",
+     "sha256": "6159fa69dd42de692f3c7b42846ce13b8eef523cbbb67559c215092a5cd21c9d",
+     "bytes": 1753124,
+     "seconds": 149.31
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-1-1445_202307 (Dhuhr, 1 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-1-1445_202307",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-alarm--daghriri",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-alarm--daghriri.caf",
+     "sha256": "d4b3598f656228b48294e17587884354b232b19d8f46146e4d679290396eef9b",
+     "bytes": 1870288,
+     "seconds": 159.31
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-1-1445 (Dhuhr, 1 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-1-1445",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
    "id": "adhan-alarm--egypt",
    "approved": false,
    "files": {
@@ -16,6 +50,57 @@
     "source": "Adhan From Egypt Abdulnasser Harak",
     "url": "https://archive.org/details/adhan-from-egypt-abdulnasser-harak",
     "license": "Public Domain Mark 1.0"
+   }
+  },
+  {
+   "id": "adhan-alarm--hakim",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-alarm--hakim.caf",
+     "sha256": "1dfd5144713c5694bd46087e145ab03179145d7378a0469b7e3aabe693cf669f",
+     "bytes": 2993648,
+     "seconds": 255.21
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: yt5s_io (Isha, 8 Sha'ban 1445)",
+    "url": "https://archive.org/details/yt5s_io________8__1445_1080p",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-alarm--khoj",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-alarm--khoj.caf",
+     "sha256": "b4c2bd4b453311a5a18f4a9e02b05f92ba5ce8c7ba71c72403adf2d0608f2317",
+     "bytes": 1785696,
+     "seconds": 152.09
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-2-1445_20230722 (Dhuhr, 2 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-2-1445_20230722",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-alarm--surayhi",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-alarm--surayhi.caf",
+     "sha256": "7faa1f4585c4d24988a00a49a00cc0c9fbccdea8e87a9724cc796755d1c94011",
+     "bytes": 2881074,
+     "seconds": 245.6
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: Beautiful Madinah Adhan Al-Asr 15th Jan '15",
+    "url": "https://archive.org/details/BeautifulMadinahAdhanAlAsr15thJan15BySHeikhSurayhi",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
    }
   },
   {
@@ -104,6 +189,206 @@
    }
   },
   {
+   "id": "adhan-fajr-alarm--afifi",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-alarm--afifi.caf",
+     "sha256": "ac06f84158eb46714abbafb5885e138740f012f39245aca8236dcbb0df33912e",
+     "bytes": 2724946,
+     "seconds": 232.27
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-2-1445_202307 (Fajr, 2 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-2-1445_202307",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-fajr-alarm--daghriri",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-alarm--daghriri.caf",
+     "sha256": "005fa13827b38a4a8214e1a98a9142bf2c0cb1760a1303620922beefd3f2cd10",
+     "bytes": 2274990,
+     "seconds": 193.86
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-1-1445 (Fajr, 1 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-1-1445",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-fajr-alarm--hakim",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-alarm--hakim.caf",
+     "sha256": "c2c53f0d70acee689f4ea84b60803485764400eceb173f76802328b959e078ed",
+     "bytes": 4011132,
+     "seconds": 342.07
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-1-1445_20230719_2224 (Fajr, 1 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-1-1445_20230719_2224",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-fajr-alarm--khoj",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-alarm--khoj.caf",
+     "sha256": "fdccfbbb25278c8686f1da9cb2454eec81045f1055e126633dbbd65fb40349eb",
+     "bytes": 2848536,
+     "seconds": 242.82
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: Adhaan From The Haramain (Fajr, 25 Feb 2014)",
+    "url": "https://archive.org/details/Adhaan",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-fajr-alarm--surayhi",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-alarm--surayhi.caf",
+     "sha256": "fc3076ca7f45d11d7ece30d38e314c675654717da8a2b1e46ecdf06ab01bc6b6",
+     "bytes": 2427412,
+     "seconds": 206.87
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: 2-14455 (Fajr, 2 Sha'ban 1445)",
+    "url": "https://archive.org/details/2-14455",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-fajr-full--afifi",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-full--afifi.m4a",
+     "sha256": "d4ef6a13a68bc77427b63ff42969acd170d34b7f17a1bf39742c27fc5f71f76b",
+     "bytes": 3692149,
+     "seconds": 232.27
+    },
+    "android": {
+     "path": "/sounds/adhan-fajr-full--afifi.m4a",
+     "sha256": "d4ef6a13a68bc77427b63ff42969acd170d34b7f17a1bf39742c27fc5f71f76b",
+     "bytes": 3692149,
+     "seconds": 232.27
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-2-1445_202307 (Fajr, 2 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-2-1445_202307",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-fajr-full--daghriri",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-full--daghriri.m4a",
+     "sha256": "1f70a546f8758fb5b60adba207dc6d33533bfaf3d66a44b582bef8ae13b08092",
+     "bytes": 3084119,
+     "seconds": 193.86
+    },
+    "android": {
+     "path": "/sounds/adhan-fajr-full--daghriri.m4a",
+     "sha256": "1f70a546f8758fb5b60adba207dc6d33533bfaf3d66a44b582bef8ae13b08092",
+     "bytes": 3084119,
+     "seconds": 193.86
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-1-1445 (Fajr, 1 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-1-1445",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-fajr-full--hakim",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-full--hakim.m4a",
+     "sha256": "237544d7a9e9c3b451d34db6162f2b272ebc4828d7bd010319d02f298a005998",
+     "bytes": 4673973,
+     "seconds": 342.07
+    },
+    "android": {
+     "path": "/sounds/adhan-fajr-full--hakim.m4a",
+     "sha256": "237544d7a9e9c3b451d34db6162f2b272ebc4828d7bd010319d02f298a005998",
+     "bytes": 4673973,
+     "seconds": 342.07
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-1-1445_20230719_2224 (Fajr, 1 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-1-1445_20230719_2224",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-fajr-full--khoj",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-full--khoj.m4a",
+     "sha256": "435bb29265619a6e2d8c097165cc09087e83888c273c8a1638b19589e771a6d5",
+     "bytes": 3837657,
+     "seconds": 242.82
+    },
+    "android": {
+     "path": "/sounds/adhan-fajr-full--khoj.m4a",
+     "sha256": "435bb29265619a6e2d8c097165cc09087e83888c273c8a1638b19589e771a6d5",
+     "bytes": 3837657,
+     "seconds": 242.82
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: Adhaan From The Haramain (Fajr, 25 Feb 2014)",
+    "url": "https://archive.org/details/Adhaan",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-fajr-full--surayhi",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-full--surayhi.m4a",
+     "sha256": "9cba06492fec4b921623b91e0901f39775925507abf346e229f2e868e46c68cc",
+     "bytes": 3266492,
+     "seconds": 206.87
+    },
+    "android": {
+     "path": "/sounds/adhan-fajr-full--surayhi.m4a",
+     "sha256": "9cba06492fec4b921623b91e0901f39775925507abf346e229f2e868e46c68cc",
+     "bytes": 3266492,
+     "seconds": 206.87
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: 2-14455 (Fajr, 2 Sha'ban 1445)",
+    "url": "https://archive.org/details/2-14455",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
    "id": "adhan-fajr-short",
    "approved": true,
    "files": {
@@ -127,6 +412,144 @@
    }
   },
   {
+   "id": "adhan-fajr-short--afifi",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-short--afifi.caf",
+     "sha256": "e824596ccc81e63dd04577406c8d2fd7ee9860075e5e8e48c64b066eca49377c",
+     "bytes": 690556,
+     "seconds": 29.3
+    },
+    "android": {
+     "path": "/sounds/adhan-fajr-short--afifi.m4a",
+     "sha256": "bdb28eab2a5c05bc681ca95ce9642dc64b48edfde4f2e46b1f4ad653884068a8",
+     "bytes": 465787,
+     "seconds": 29.3
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-2-1445_202307 (Fajr, 2 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-2-1445_202307",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-fajr-short--daghriri",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-short--daghriri.caf",
+     "sha256": "d83d83c96c826c5ed9448473a023434476c8b54207225c42f85b055f2a02a127",
+     "bytes": 553026,
+     "seconds": 23.43
+    },
+    "android": {
+     "path": "/sounds/adhan-fajr-short--daghriri.m4a",
+     "sha256": "e789744760bc44b70198c05a8f738aae09be1f31b36e222f2d3a6ade8ff1fa44",
+     "bytes": 371923,
+     "seconds": 23.43
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-1-1445 (Fajr, 1 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-1-1445",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-fajr-short--khoj",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-short--khoj.caf",
+     "sha256": "47b4db33d0d6f3ffa40f4810044af40efa4e21261e561b363ada918c6d0e2b8f",
+     "bytes": 641834,
+     "seconds": 27.22
+    },
+    "android": {
+     "path": "/sounds/adhan-fajr-short--khoj.m4a",
+     "sha256": "882a032615c81e1abfba92b36f2f927272240f9eaeab05185e09a21f92888ddc",
+     "bytes": 434663,
+     "seconds": 27.22
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: Adhaan From The Haramain (Fajr, 25 Feb 2014)",
+    "url": "https://archive.org/details/Adhaan",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-fajr-short--surayhi",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-short--surayhi.caf",
+     "sha256": "899ea097b977983b7181ce47982a1115d3bb8806be833b654d2c261a31be5dc3",
+     "bytes": 625650,
+     "seconds": 26.53
+    },
+    "android": {
+     "path": "/sounds/adhan-fajr-short--surayhi.m4a",
+     "sha256": "323d6a8c110b031043e3c49de6baf6e4a36f0418e855afb000593a0330c70259",
+     "bytes": 422037,
+     "seconds": 26.53
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: 2-14455 (Fajr, 2 Sha'ban 1445)",
+    "url": "https://archive.org/details/2-14455",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-full--afifi",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-full--afifi.m4a",
+     "sha256": "c6a7505d389bfa2bc6c31d897e1854b2d5a9d08493de5e74fa8135d9007eee75",
+     "bytes": 2358037,
+     "seconds": 149.31
+    },
+    "android": {
+     "path": "/sounds/adhan-full--afifi.m4a",
+     "sha256": "c6a7505d389bfa2bc6c31d897e1854b2d5a9d08493de5e74fa8135d9007eee75",
+     "bytes": 2358037,
+     "seconds": 149.31
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-1-1445_202307 (Dhuhr, 1 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-1-1445_202307",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-full--daghriri",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-full--daghriri.m4a",
+     "sha256": "4edcae2f448eef44c160e7b38d938141be4908304b77c6fd3479be218b9a35fa",
+     "bytes": 2530667,
+     "seconds": 159.31
+    },
+    "android": {
+     "path": "/sounds/adhan-full--daghriri.m4a",
+     "sha256": "4edcae2f448eef44c160e7b38d938141be4908304b77c6fd3479be218b9a35fa",
+     "bytes": 2530667,
+     "seconds": 159.31
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-1-1445 (Dhuhr, 1 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-1-1445",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
    "id": "adhan-full--egypt",
    "approved": false,
    "files": {
@@ -147,6 +570,75 @@
     "source": "Adhan From Egypt Abdulnasser Harak",
     "url": "https://archive.org/details/adhan-from-egypt-abdulnasser-harak",
     "license": "Public Domain Mark 1.0"
+   }
+  },
+  {
+   "id": "adhan-full--hakim",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-full--hakim.m4a",
+     "sha256": "e99e9c9fc6517c62c8414f785c06762c032120f4fd2cbeb9c07d68e219f153ab",
+     "bytes": 3989321,
+     "seconds": 255.21
+    },
+    "android": {
+     "path": "/sounds/adhan-full--hakim.m4a",
+     "sha256": "e99e9c9fc6517c62c8414f785c06762c032120f4fd2cbeb9c07d68e219f153ab",
+     "bytes": 3989321,
+     "seconds": 255.21
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: yt5s_io (Isha, 8 Sha'ban 1445)",
+    "url": "https://archive.org/details/yt5s_io________8__1445_1080p",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-full--khoj",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-full--khoj.m4a",
+     "sha256": "4a82c931f81f27be5007935949dac272e6cd2084677e49ff36d6d9f27fba85fa",
+     "bytes": 2412849,
+     "seconds": 152.09
+    },
+    "android": {
+     "path": "/sounds/adhan-full--khoj.m4a",
+     "sha256": "4a82c931f81f27be5007935949dac272e6cd2084677e49ff36d6d9f27fba85fa",
+     "bytes": 2412849,
+     "seconds": 152.09
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-2-1445_20230722 (Dhuhr, 2 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-2-1445_20230722",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-full--surayhi",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-full--surayhi.m4a",
+     "sha256": "d4ece8d72c52d7467413a7fd0e1eebfab946d8f9b5c1cb546cb1a422533ad22a",
+     "bytes": 3896797,
+     "seconds": 245.6
+    },
+    "android": {
+     "path": "/sounds/adhan-full--surayhi.m4a",
+     "sha256": "d4ece8d72c52d7467413a7fd0e1eebfab946d8f9b5c1cb546cb1a422533ad22a",
+     "bytes": 3896797,
+     "seconds": 245.6
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: Beautiful Madinah Adhan Al-Asr 15th Jan '15",
+    "url": "https://archive.org/details/BeautifulMadinahAdhanAlAsr15thJan15BySHeikhSurayhi",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
    }
   },
   {
@@ -288,6 +780,52 @@
    }
   },
   {
+   "id": "adhan-short--afifi",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-short--afifi.caf",
+     "sha256": "b7a5f43f7c7ba0784e787f0cb42902115da6a53c32a3788745d5cdc359b985e7",
+     "bytes": 445722,
+     "seconds": 18.85
+    },
+    "android": {
+     "path": "/sounds/adhan-short--afifi.m4a",
+     "sha256": "9f4bdbe7c5bb001c27a3e479b4aff0405ef9ec50535f47a7ac990b323dfae592",
+     "bytes": 301795,
+     "seconds": 18.85
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-1-1445_202307 (Dhuhr, 1 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-1-1445_202307",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-short--daghriri",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-short--daghriri.caf",
+     "sha256": "0654bed8114f0eebffa5a5c3729711db638c1a29532ad73798802f8faa95cba6",
+     "bytes": 479926,
+     "seconds": 20.31
+    },
+    "android": {
+     "path": "/sounds/adhan-short--daghriri.m4a",
+     "sha256": "eb8096fbd230642e9ed8dc0338a57277ce676484e8b00d5ffec8ddcbb2fd9ab2",
+     "bytes": 324192,
+     "seconds": 20.31
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-1-1445 (Dhuhr, 1 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-1-1445",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
    "id": "adhan-short--egypt",
    "approved": false,
    "files": {
@@ -308,6 +846,75 @@
     "source": "Adhan From Egypt Abdulnasser Harak",
     "url": "https://archive.org/details/adhan-from-egypt-abdulnasser-harak",
     "license": "Public Domain Mark 1.0"
+   }
+  },
+  {
+   "id": "adhan-short--hakim",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-short--hakim.caf",
+     "sha256": "9deb57db5074fb4b4d78bf6f8e6ccc7b9a17eb97f01d7e180b5b5d009b619cb5",
+     "bytes": 437290,
+     "seconds": 18.49
+    },
+    "android": {
+     "path": "/sounds/adhan-short--hakim.m4a",
+     "sha256": "aa778dc61bee181a1c3c38b7d3c8f007a22a26d14f06f296f07c235fc0c42b7b",
+     "bytes": 287620,
+     "seconds": 18.49
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: yt5s_io (Isha, 8 Sha'ban 1445)",
+    "url": "https://archive.org/details/yt5s_io________8__1445_1080p",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-short--khoj",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-short--khoj.caf",
+     "sha256": "5167f0233a701ea862042835b038b7f71dd3b56d4d08cc0d131f87750fe0c100",
+     "bytes": 553026,
+     "seconds": 23.43
+    },
+    "android": {
+     "path": "/sounds/adhan-short--khoj.m4a",
+     "sha256": "6760dcb52d7acd285b288fe1d4a47ea4840c750ca6a33627721d79f2c86cc442",
+     "bytes": 371764,
+     "seconds": 23.43
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-2-1445_20230722 (Dhuhr, 2 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-2-1445_20230722",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
+   "id": "adhan-short--surayhi",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-short--surayhi.caf",
+     "sha256": "60cd4aeac8136ff952592464b2c0199c0640bd514c7fa9e6d766eb0847c48b5a",
+     "bytes": 389282,
+     "seconds": 16.44
+    },
+    "android": {
+     "path": "/sounds/adhan-short--surayhi.m4a",
+     "sha256": "4fae1958e4a2120988770e77e21c21c056297ad35c7dc91e70410eab0dd3afa6",
+     "bytes": 266680,
+     "seconds": 16.44
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: Beautiful Madinah Adhan Al-Asr 15th Jan '15",
+    "url": "https://archive.org/details/BeautifulMadinahAdhanAlAsr15thJan15BySHeikhSurayhi",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
    }
   }
  ]

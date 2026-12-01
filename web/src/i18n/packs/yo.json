@@ -2742,6 +2742,8 @@
   "muezzin": "Adhan lati",
   "places.doha": "Doha",
   "places.egypt": "Ijipti",
+  "mosques.makkah": "Mọ́sálásí Haram",
+  "mosques.madinah": "Mọ́sálásí Ànábì",
   "preview": "Tẹti si",
   "stopPreview": "Duro",
   "previewFailed": "Ohun naa ko bẹrẹ nisinsinyi; tun gbiyanju laipẹ",
@@ -2769,7 +2771,8 @@
   "playing": "Adhan {p}",
   "stop": "Duro",
   "channel": "{p}: {s}",
-  "sources": "Awọn gbigbasilẹ adhan, gbogbo wọn ni a tẹjade labẹ iwe-aṣẹ ṣiṣi bi o ti wa lori awọn oju-iwe wọn:"
+  "sources": "Awọn gbigbasilẹ adhan, gbogbo wọn ni a tẹjade labẹ iwe-aṣẹ ṣiṣi bi o ti wa lori awọn oju-iwe wọn:",
+  "sourcesPermission": "Awọn gbigbasilẹ awọn muezzin Mọ́sálásí Mímọ́ Méjì, a lo wọn pẹlu igbanilaaye:"
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "Ohun wo ni ka fi sọ fun ọ nigba ti akoko irun ba to?",

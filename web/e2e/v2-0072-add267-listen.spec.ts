@@ -100,7 +100,7 @@ for (const lang of ['ar', 'en'] as const) {
     for (const c of ['system', 'calm', 'adhan']) await expect(alerts.getByTestId(`alert-sound-${c}-listen`)).toBeVisible()
     // Fajr: the seven choices, «استمع» beside the five that make a sound, none beside vibrate and silent.
     // (the muezzin's choice below is a radio too: the seven are the sound rows)
-    await expect(panel.locator('.sound-rows').getByRole('radio')).toHaveCount(7)
+    await expect(panel.locator('.sound-rows').first().getByRole('radio')).toHaveCount(7)
     for (const m of ['system', 'full', 'short', 'calm', 'spoken']) await expect(panel.getByTestId(`adhan-fajr-mode-${m}-listen`)).toBeVisible()
     for (const m of ['vibrate', 'silent']) await expect(panel.getByTestId(`adhan-fajr-mode-${m}-listen`)).toHaveCount(0)
     // Decision 411 item 1 (Talal 1 Dec 03:03): Fajr's short choice is «مطلع أذان الفجر»; the other prayers keep «مطلع الأذان».

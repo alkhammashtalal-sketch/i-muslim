@@ -2710,6 +2710,8 @@
   "muezzin": "Ezan iz",
   "places.doha": "Doha",
   "places.egypt": "Egipat",
+  "mosques.makkah": "Časna džamija",
+  "mosques.madinah": "Poslanikova džamija",
   "preview": "Poslušaj",
   "stopPreview": "Zaustavi",
   "previewFailed": "Zvuk sada nije počeo; pokušajte ponovo malo kasnije",
@@ -2737,7 +2739,8 @@
   "playing": "Ezan: {p}",
   "stop": "Zaustavi",
   "channel": "{p}: {s}",
-  "sources": "Snimci ezana, svi objavljeni pod otvorenom licencom kako piše na njihovim stranicama:"
+  "sources": "Snimci ezana, svi objavljeni pod otvorenom licencom kako piše na njihovim stranicama:",
+  "sourcesPermission": "Snimci mujezina dviju Časnih džamija, korišteni uz dozvolu:"
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "Kojim zvukom da vas obavijestimo u vrijeme namaza?",

@@ -16,6 +16,9 @@ export type AdhanText = {
   muezzin: string
   /** The muezzins by their place (CLAUDE.md §14: no person's name in the interface). */
   places: { doha: string; egypt: string }
+  /** The Two Holy Mosques under a muezzin's name (decision 425): «المسجد النبوي» as the cards name it (CARDS.madinah),
+   *  «المسجد الحرام» as each language's human Quran translation writes it at 2:144. */
+  mosques: { makkah: string; madinah: string }
   preview: string
   stopPreview: string
   previewFailed: string
@@ -50,6 +53,8 @@ export type AdhanText = {
   channel: string
   /** «عن التطبيق»: the recordings, one line each after it. */
   sources: string
+  /** «عن التطبيق»: the Two Holy Mosques' muezzins (decision 425), not under an open licence: used with permission. */
+  sourcesPermission: string
 }
 
 const AR: AdhanText = {
@@ -59,6 +64,7 @@ const AR: AdhanText = {
   fajrShort: 'مطلع أذان الفجر',
   muezzin: 'الأذان من',
   places: { doha: 'الدوحة', egypt: 'مصر' },
+  mosques: { makkah: 'المسجد الحرام', madinah: 'المسجد النبوي' },
   preview: 'استمع',
   stopPreview: 'أوقف',
   previewFailed: 'لم يبدأ الصوت الآن، حاول بعد قليل',
@@ -87,6 +93,7 @@ const AR: AdhanText = {
   stop: 'إيقاف',
   channel: '{p}: {s}',
   sources: 'تسجيلات الأذان، وكلها منشورة برخصة مفتوحة كما في صفحاتها:',
+  sourcesPermission: 'وتسجيلات مؤذني الحرمين الشريفين، تُستعمل بإذن:',
 }
 
 const EN: AdhanText = {
@@ -96,6 +103,7 @@ const EN: AdhanText = {
   fajrShort: 'Opening of the Fajr adhan',
   muezzin: 'Adhan from',
   places: { doha: 'Doha', egypt: 'Egypt' },
+  mosques: { makkah: 'Al-Masjid al-Haram', madinah: 'The Prophet\'s Mosque' },
   preview: 'Listen',
   stopPreview: 'Stop',
   previewFailed: 'The sound did not start just now; please try again shortly',
@@ -124,6 +132,7 @@ const EN: AdhanText = {
   stop: 'Stop',
   channel: '{p}: {s}',
   sources: 'The adhan recordings, all published under an open licence as shown on their pages:',
+  sourcesPermission: 'The recordings of the muezzins of the Two Holy Mosques, used with permission:',
 }
 
 const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
@@ -136,6 +145,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     fajrShort: 'فجر کی اذان کا آغاز',
     muezzin: 'اذان کہاں سے',
     places: { doha: 'دوحہ', egypt: 'مصر' },
+    mosques: { makkah: 'مسجد حرام', madinah: 'مسجدِ نبوی' },
     preview: 'سنیں',
     stopPreview: 'روکیں',
     previewFailed: 'آواز ابھی شروع نہیں ہوئی، تھوڑی دیر بعد کوشش کریں',
@@ -164,6 +174,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     stop: 'روکیں',
     channel: '{p}: {s}',
     sources: 'اذان کی ریکارڈنگز، سب کھلے لائسنس کے تحت شائع شدہ جیسا کہ ان کے صفحات پر ہے:',
+    sourcesPermission: 'حرمین شریفین کے مؤذنین کی ریکارڈنگز، اجازت سے استعمال شدہ:',
   },
   id: {
     section: 'Suara untuk setiap salat',
@@ -172,6 +183,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     fajrShort: 'Awal azan Subuh',
     muezzin: 'Azan dari',
     places: { doha: 'Doha', egypt: 'Mesir' },
+    mosques: { makkah: 'Masjidilharam', madinah: 'Masjid Nabawi' },
     preview: 'Dengarkan',
     stopPreview: 'Hentikan',
     previewFailed: 'Suara belum dimulai; coba lagi sebentar lagi',
@@ -200,6 +212,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     stop: 'Hentikan',
     channel: '{p}: {s}',
     sources: 'Rekaman azan, semuanya diterbitkan dengan lisensi terbuka seperti tertera di halamannya:',
+    sourcesPermission: 'Rekaman para muazin Dua Masjid Suci, digunakan dengan izin:',
   },
   ms: {
     section: 'Bunyi untuk setiap solat',
@@ -208,6 +221,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     fajrShort: 'Permulaan azan Subuh',
     muezzin: 'Azan dari',
     places: { doha: 'Doha', egypt: 'Mesir' },
+    mosques: { makkah: 'Masjid Al-Haraam', madinah: 'Masjid Nabawi' },
     preview: 'Dengar',
     stopPreview: 'Henti',
     previewFailed: 'Bunyi belum bermula; cuba sebentar lagi',
@@ -236,6 +250,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     stop: 'Henti',
     channel: '{p}: {s}',
     sources: 'Rakaman azan, semuanya diterbitkan dengan lesen terbuka seperti di halamannya:',
+    sourcesPermission: 'Rakaman para muazin Dua Masjid Suci, digunakan dengan kebenaran:',
   },
   tr: {
     section: 'Her namaz için ayrı ses',
@@ -244,6 +259,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     fajrShort: 'Sabah ezanının başı',
     muezzin: 'Ezan nereden',
     places: { doha: 'Doha', egypt: 'Mısır' },
+    mosques: { makkah: 'Mescid-i Haram', madinah: 'Mescid-i Nebevî' },
     preview: 'Dinle',
     stopPreview: 'Durdur',
     previewFailed: 'Ses şu an başlamadı; biraz sonra yeniden deneyin',
@@ -272,6 +288,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     stop: 'Durdur',
     channel: '{p}: {s}',
     sources: 'Ezan kayıtları; hepsi sayfalarında görüldüğü gibi açık lisansla yayımlanmıştır:',
+    sourcesPermission: 'Harameyn müezzinlerinin kayıtları, izinle kullanılmaktadır:',
   },
   fr: {
     section: 'Un son pour chaque prière',
@@ -280,6 +297,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     fajrShort: 'Début de l’adhan du Fajr',
     muezzin: 'Adhan de',
     places: { doha: 'Doha', egypt: 'Égypte' },
+    mosques: { makkah: 'La Mosquée sacrée', madinah: 'La Mosquée du Prophète' },
     preview: 'Écouter',
     stopPreview: 'Arrêter',
     previewFailed: 'Le son n’a pas démarré ; réessayez dans un instant',
@@ -308,6 +326,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     stop: 'Arrêter',
     channel: '{p} : {s}',
     sources: 'Les enregistrements de l’adhan, tous publiés sous licence ouverte comme indiqué sur leurs pages :',
+    sourcesPermission: 'Les enregistrements des muezzins des deux Saintes Mosquées, utilisés avec permission :',
   },
   es: {
     section: 'Un sonido para cada oración',
@@ -316,6 +335,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     fajrShort: 'Inicio del adhan del Fayr',
     muezzin: 'Adhan de',
     places: { doha: 'Doha', egypt: 'Egipto' },
+    mosques: { makkah: 'La Mezquita Sagrada', madinah: 'La Mezquita del Profeta' },
     preview: 'Escuchar',
     stopPreview: 'Detener',
     previewFailed: 'El sonido no empezó ahora; inténtalo de nuevo en un momento',
@@ -344,6 +364,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     stop: 'Detener',
     channel: '{p}: {s}',
     sources: 'Las grabaciones del adhan, todas publicadas con licencia abierta como figura en sus páginas:',
+    sourcesPermission: 'Las grabaciones de los muecines de las dos Mezquitas Sagradas, usadas con permiso:',
   },
   bn: {
     section: 'প্রতিটি নামাজের নিজস্ব আওয়াজ',
@@ -352,6 +373,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     fajrShort: 'ফজরের আজানের শুরু',
     muezzin: 'আজান কোথা থেকে',
     places: { doha: 'দোহা', egypt: 'মিশর' },
+    mosques: { makkah: 'মসজিদুল-হারাম', madinah: 'মসজিদে নববী' },
     preview: 'শুনুন',
     stopPreview: 'থামান',
     previewFailed: 'আওয়াজ এখন শুরু হয়নি; একটু পরে আবার চেষ্টা করুন',
@@ -380,6 +402,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     stop: 'থামান',
     channel: '{p}: {s}',
     sources: 'আজানের রেকর্ডিংগুলো, সবই তাদের পৃষ্ঠায় যেমন আছে তেমন উন্মুক্ত লাইসেন্সে প্রকাশিত:',
+    sourcesPermission: 'দুই পবিত্র মসজিদের মুয়াজ্জিনদের রেকর্ডিং, অনুমতি নিয়ে ব্যবহৃত:',
   },
   hi: {
     section: 'हर नमाज़ की अपनी आवाज़',
@@ -388,6 +411,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     fajrShort: 'फ़ज्र की अज़ान की शुरुआत',
     muezzin: 'अज़ान कहाँ से',
     places: { doha: 'दोहा', egypt: 'मिस्र' },
+    mosques: { makkah: 'मस्जिदे ह़राम', madinah: 'मस्जिद-ए-नबवी' },
     preview: 'सुनें',
     stopPreview: 'रोकें',
     previewFailed: 'आवाज़ अभी शुरू नहीं हुई; थोड़ी देर बाद फिर कोशिश करें',
@@ -416,6 +440,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     stop: 'रोकें',
     channel: '{p}: {s}',
     sources: 'अज़ान की रिकॉर्डिंग, सभी अपने पन्नों के अनुसार खुले लाइसेंस के तहत प्रकाशित:',
+    sourcesPermission: 'दोनों पवित्र मस्जिदों के मुअज़्ज़िनों की रिकॉर्डिंग, अनुमति से प्रयुक्त:',
   },
 }
 

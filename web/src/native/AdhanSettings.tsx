@@ -9,9 +9,11 @@ import { num } from '../v2/daily/format'
 import { stopAdhan, useAdhan } from '../v2/daily/adhan-player'
 import { EMPTY_MANIFEST, usable, type SoundChoice, type SoundManifest } from './alert-sounds'
 import type { DeviceVoice } from './alert-sounds-device'
-import { ADHAN_MODES, IQAMA_MINUTES, loadAdhanPrefs, modeFor, muezzinFor, PRAYERS, VOLUME_STEPS, withMode, withMuezzin, type AdhanMode, type AdhanPrefs, type Muezzin, type Prayer } from './adhan-prefs'
+import { ADHAN_MODES, DEFAULT_MUEZZIN, FULL_ONLY, IQAMA_MINUTES, loadAdhanPrefs, modeFor, muezzinFor, PRAYERS, VOLUME_STEPS, withMode, withMuezzin, type AdhanMode, type AdhanPrefs, type Muezzin, type Prayer } from './adhan-prefs'
 import { alarmId, fullId, muezzinsFor, shortId } from './adhan-sound'
 import { ADHAN_TEXT, prayerName } from './adhan-strings'
+import { MUEZZIN_INFO, muezzinName } from './muezzins'
+import '../v2/reading/ReciterAvatar.css'
 import { isAndroid, platform } from './platform'
 import { ALERT_TEXT, withMin } from './alert-strings'
 import { numberLocale } from '../i18n'
@@ -128,7 +130,9 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
   }
 
   const pickMode = (p: Prayer, mode: AdhanMode) => {
-    const next = withMode(prefs, p, mode)
+    // A full-only muezzin (decision 425) leaves with «الأذان كاملًا»: the other modes ring Doha's, the default.
+    const z = muezzinFor(prefs, p)
+    const next = withMode(mode !== 'full' && FULL_ONLY.includes(z) ? withMuezzin(prefs, p, DEFAULT_MUEZZIN) : prefs, p, mode)
     if (mode === 'full' && isAndroid() && exact === false) setExplain(true)
     void apply(next, mode === 'full')
   }
@@ -186,6 +190,18 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
     }
   }
 
+  /** «استمع» beside a muezzin (decision 425): his clip or full adhan for this prayer, whoever is chosen. */
+  const previewMuezzin = async (p: Prayer, mode: 'full' | 'short', y: Muezzin) => {
+    const key = `${keyOf(p, mode)}-${y}`
+    if (playing?.prayer === key) {
+      stopAdhan()
+      return
+    }
+    setMsg(null)
+    const sl = await import('./sound-listen')
+    if (!(await sl.listen(key, { kind: mode, prayer: p, muezzin: y }, prefs.volume))) setMsg(t.previewFailed)
+  }
+
   // The alarm is said only when it can ring: AlarmKit allowed and the prayer's alarm file offered (add-on 0072-add248 §1.4:
   // build 31 said «بمنبّه من النظام» while the manifest held no alarm file, so the opening alone rang).
   const fullHint = (p: Prayer) => {
@@ -210,7 +226,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
     const mode = modeFor(prefs, p, legacy)
     const modes = offeredModes(m, p, nos)
     const shown = modes.includes(mode) ? mode : 'system'
-    const places = muezzinsFor(m, p, nos)
+    const places = muezzinsFor(m, p, nos, shown)
     const z = muezzinFor(prefs, p)
     const id = `adhan-${p}`
     const hearing = (x: AdhanMode) => busy === keyOf(p, x) || (playing?.prayer === keyOf(p, x) && playing.status !== 'error')
@@ -231,14 +247,30 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
                 {t.muezzin}
               </span>
             </div>
-            <div className="row row-seg-only">
-              <div className="segmented" role="radiogroup" aria-labelledby={`${id}-muezzin`}>
-                {places.map((y: Muezzin) => (
-                  <button key={y} type="button" role="radio" aria-checked={(places.includes(z) ? z : places[0]) === y} data-testid={`${id}-muezzin-${y}`} onClick={() => void apply(withMuezzin(prefs, p, y))}>
-                    {t.places[y]}
-                  </button>
-                ))}
-              </div>
+            {/* Like the reciters' list (decision 425): each muezzin by his name and his mosque beside his medallion, Doha's
+                recording (the default) by its place; «استمع» plays his own clip or full adhan for this prayer. */}
+            <div className="sound-rows" role="radiogroup" aria-labelledby={`${id}-muezzin`} data-testid={`${id}-muezzins`}>
+              {places.map((y: Muezzin) => {
+                const name = muezzinName(y, lang) ?? t.places[y as 'doha' | 'egypt']
+                const info = MUEZZIN_INFO[y]
+                const lk = `${keyOf(p, shown)}-${y}`
+                const on = busy === lk || (playing?.prayer === lk && playing.status !== 'error')
+                return (
+                  <div key={y} className="sound-row">
+                    <button type="button" role="radio" className="sound-pick muezzin-pick" aria-checked={(places.includes(z) ? z : places[0]) === y} data-testid={`${id}-muezzin-${y}`} onClick={() => void apply(withMuezzin(prefs, p, y))}>
+                      <span className="rd-avatar is-small" aria-hidden="true" data-initial={name.trim().replace(/^ال/, '').charAt(0)} />
+                      <span className="muezzin-text">
+                        <span className="muezzin-name">{name}</span>
+                        {info && <span className="muezzin-sub">{t.mosques[info.mosque]}</span>}
+                        {FULL_ONLY.includes(y) && <span className="muezzin-sub">{t.modes.full}</span>}
+                      </span>
+                    </button>
+                    <button type="button" className="text-link sound-listen" aria-pressed={on} aria-label={`${on ? t.stopPreview : t.preview}: ${name}`} data-testid={`${id}-muezzin-${y}-listen`} onClick={() => void previewMuezzin(p, shown as 'full' | 'short', y)}>
+                      {on ? t.stopPreview : t.preview}
+                    </button>
+                  </div>
+                )
+              })}
             </div>
           </>
         )}

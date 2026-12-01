@@ -1,5 +1,6 @@
 import { ADHAN_CREDIT, ALERT_TEXT } from '../native/alert-strings'
 import { ADHAN_SOURCES, ADHAN_TEXT } from '../native/adhan-strings'
+import { MUEZZIN_CREDITS, muezzinName } from '../native/muezzins'
 import { levelLabel, machineUi, useI18n } from '../i18n'
 import { isNative } from '../native/platform'
 import { fmt, numFmt } from '../quran/format'
@@ -130,6 +131,23 @@ export function About() {
                 {x.name}
               </a>
               {` · ${x.mark}`}
+            </span>
+          </p>
+        ))}
+        {/* The Two Holy Mosques' muezzins (decision 425): by name and mosque, with the pages their recordings came from. */}
+        <p data-testid="about-adhan-permission">{(ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar).sourcesPermission}</p>
+        {MUEZZIN_CREDITS.map((x) => (
+          <p key={x.key}>
+            <span>{`${muezzinName(x.key, lang)} (${(ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar).mosques[x.mosque]}): `}</span>
+            <span dir="ltr" lang="en">
+              {x.pages.map((u, n) => (
+                <span key={u}>
+                  {n > 0 && ' · '}
+                  <a className="text-link" href={u} target="_blank" rel="noopener noreferrer">
+                    {u.replace('https://', '')}
+                  </a>
+                </span>
+              ))}
             </span>
           </p>
         ))}

@@ -43,7 +43,19 @@
    "status": 200,
    "ok": true
   },
+  "https://archive.org/details/2-14455": {
+   "status": 200,
+   "ok": true
+  },
   "https://archive.org/details/AAlexandrina-046441": {
+   "status": 200,
+   "ok": true
+  },
+  "https://archive.org/details/Adhaan": {
+   "status": 200,
+   "ok": true
+  },
+  "https://archive.org/details/BeautifulMadinahAdhanAlAsr15thJan15BySHeikhSurayhi": {
    "status": 200,
    "ok": true
   },
@@ -52,6 +64,30 @@
    "ok": true
   },
   "https://archive.org/details/adhan.recordings.from.doha.qatar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://archive.org/details/y-2mate.com-1-1445": {
+   "status": 200,
+   "ok": true
+  },
+  "https://archive.org/details/y-2mate.com-1-1445_202307": {
+   "status": 200,
+   "ok": true
+  },
+  "https://archive.org/details/y-2mate.com-1-1445_20230719_2224": {
+   "status": 200,
+   "ok": true
+  },
+  "https://archive.org/details/y-2mate.com-2-1445_202307": {
+   "status": 200,
+   "ok": true
+  },
+  "https://archive.org/details/y-2mate.com-2-1445_20230722": {
+   "status": 200,
+   "ok": true
+  },
+  "https://archive.org/details/yt5s_io________8__1445_1080p": {
    "status": 200,
    "ok": true
   },

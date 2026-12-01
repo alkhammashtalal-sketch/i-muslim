@@ -2784,6 +2784,8 @@
   "muezzin": "Adhan aus",
   "places.doha": "Doha",
   "places.egypt": "Ägypten",
+  "mosques.makkah": "Die geschützte Gebetsstätte",
+  "mosques.madinah": "Die Prophetenmoschee",
   "preview": "Anhören",
   "stopPreview": "Stopp",
   "previewFailed": "Der Ton ist gerade nicht gestartet; bitte versuchen Sie es gleich noch einmal",
@@ -2811,7 +2813,8 @@
   "playing": "{p}-Adhan",
   "stop": "Stopp",
   "channel": "{p}: {s}",
-  "sources": "Die Adhan-Aufnahmen, alle unter einer offenen Lizenz veröffentlicht, wie auf ihren Seiten angegeben:"
+  "sources": "Die Adhan-Aufnahmen, alle unter einer offenen Lizenz veröffentlicht, wie auf ihren Seiten angegeben:",
+  "sourcesPermission": "Die Aufnahmen der Muezzine der beiden Heiligen Moscheen, mit Erlaubnis verwendet:"
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "Mit welchem Ton sollen wir Sie zur Gebetszeit erinnern?",

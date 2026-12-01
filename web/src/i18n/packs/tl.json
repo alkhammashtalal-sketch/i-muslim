@@ -2762,6 +2762,8 @@
   "muezzin": "Adhān mula sa",
   "places.doha": "Doha",
   "places.egypt": "Ehipto",
+  "mosques.makkah": "Masjid na Pinakababanal",
+  "mosques.madinah": "Masjid ng Propeta",
   "preview": "Pakinggan",
   "stopPreview": "Ihinto",
   "previewFailed": "Hindi nagsimula ang tunog ngayon; pakisubukang muli maya-maya",
@@ -2789,7 +2791,8 @@
   "playing": "Adhān ng {p}",
   "stop": "Ihinto",
   "channel": "{p}: {s}",
-  "sources": "Ang mga rekording ng adhān, lahat ay inilathala sa bukás na lisensiya ayon sa kanilang mga pahina:"
+  "sources": "Ang mga rekording ng adhān, lahat ay inilathala sa bukás na lisensiya ayon sa kanilang mga pahina:",
+  "sourcesPermission": "Ang mga rekording ng mga muezzin ng Dalawang Banal na Masjid, ginamit nang may pahintulot:"
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "Anong tunog ang gusto mong magpaalala sa oras ng ṣalāh?",

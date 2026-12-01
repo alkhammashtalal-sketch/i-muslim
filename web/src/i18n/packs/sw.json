@@ -2715,6 +2715,8 @@
   "muezzin": "Adhana kutoka",
   "places.doha": "Doha",
   "places.egypt": "Misri",
+  "mosques.makkah": "Msikiti Mtakatifu",
+  "mosques.madinah": "Msikiti wa Mtume",
   "preview": "Sikiliza",
   "stopPreview": "Simamisha",
   "previewFailed": "Sauti haikuanza sasa hivi; jaribu tena baada ya muda mfupi",
@@ -2742,7 +2744,8 @@
   "playing": "Adhana ya {p}",
   "stop": "Simamisha",
   "channel": "{p}: {s}",
-  "sources": "Rekodi za adhana, zote zimechapishwa kwa leseni huria kama ilivyo kwenye kurasa zake:"
+  "sources": "Rekodi za adhana, zote zimechapishwa kwa leseni huria kama ilivyo kwenye kurasa zake:",
+  "sourcesPermission": "Rekodi za waadhini wa Misikiti Miwili Mitukufu, zinatumiwa kwa idhini:"
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "Ungependa kuarifiwa kwa sauti gani wakati wa Swala?",

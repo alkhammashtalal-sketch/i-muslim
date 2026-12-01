@@ -2823,6 +2823,8 @@
   "muezzin": "Adhan da",
   "places.doha": "Doha",
   "places.egypt": "Egitto",
+  "mosques.makkah": "La Sacra Moschea",
+  "mosques.madinah": "La Moschea del Profeta",
   "preview": "Ascolta",
   "stopPreview": "Ferma",
   "previewFailed": "Il suono non è partito ora; riprova tra poco",
@@ -2850,7 +2852,8 @@
   "playing": "Adhan del {p}",
   "stop": "Ferma",
   "channel": "{p}: {s}",
-  "sources": "Le registrazioni dell’adhan, tutte pubblicate con licenza aperta come indicato nelle loro pagine:"
+  "sources": "Le registrazioni dell’adhan, tutte pubblicate con licenza aperta come indicato nelle loro pagine:",
+  "sourcesPermission": "Le registrazioni dei muezzin delle due Sacre Moschee, usate con permesso:"
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "Con quale suono ti avvisiamo all’ora della preghiera?",

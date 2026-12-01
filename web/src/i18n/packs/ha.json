@@ -2726,6 +2726,8 @@
   "muezzin": "Kiran sallah daga",
   "places.doha": "Doha",
   "places.egypt": "Masar",
+  "mosques.makkah": "Masallãci Tsararre",
+  "mosques.madinah": "Masallacin Annabi",
   "preview": "Saurara",
   "stopPreview": "Tsaya",
   "previewFailed": "Sautin bai fara yanzu ba; sake gwadawa nan ba da jimawa ba",
@@ -2753,7 +2755,8 @@
   "playing": "Kiran sallar {p}",
   "stop": "Tsaya",
   "channel": "{p}: {s}",
-  "sources": "Rakodin kiran sallah, duk an wallafa su da lasisi a buɗe kamar yadda yake a shafukansu:"
+  "sources": "Rakodin kiran sallah, duk an wallafa su da lasisi a buɗe kamar yadda yake a shafukansu:",
+  "sourcesPermission": "Rakodin ladanan Masallatai Biyu Masu Alfarma, ana amfani da su da izini:"
  },
  "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
   "title": "Da wane sauti za a sanar da ku lokacin sallah?",

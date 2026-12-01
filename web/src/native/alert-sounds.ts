@@ -65,8 +65,9 @@ export type SoundId = SoundSlot | `${SoundSlot}-${string}`
 
 /** The longest alert file, in seconds: Apple's limit is «less than 30 seconds». */
 export const MAX_ALERT_SECONDS = 30
-/** The longest full adhan kept for an alarm (AlarmKit on the iPhone, the adhan service on Android). */
-export const MAX_ALARM_SECONDS = 300
+/** The longest full adhan kept for an alarm (AlarmKit on the iPhone, the adhan service on Android). Our own line, not
+ *  Apple's: 360 since decision 425, for the slow Madinah adhan (Hakim's Fajr, 342 s). */
+export const MAX_ALARM_SECONDS = 360
 /** The calm tone inside the app: web/ios/App/App/muslim-calm.caf, web/android/app/src/main/res/raw/muslim_calm.ogg. */
 export const CALM = { ios: 'muslim-calm.caf', android: 'muslim_calm' } as const
 /** The server's list of sounds: a static file of the Worker (web/public/sounds/manifest.json). */
