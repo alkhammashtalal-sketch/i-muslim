@@ -11,7 +11,7 @@ import { namesRoute } from './names-stub'
 //             metrics in the word's font) keeps at least 1 px from the ink of any word on another line over it or under it;
 //   contrast  AA for every text: 4.5 to 1 (3 to 1 at 24 px, or 18.7 px bold), the text's colour against the ground drawn
 //             round its line (read from a screenshot of the page as it stands: the ring's pixels, the letters' own ink left
-//             out, a third of the way from the worst);
+//             out, a third of the way from the worst; a drawn label's halo, its stroke under its fill, is its ground);
 //   cut       nothing off screen: no text runs past the screen's sides, nor is cut by a box that clips it, nor ends in an
 //             ellipsis (a horizontal scroller's own row is its own: it is read when scrolled to);
 //   covered   nothing covers a text, the verse and the Name first: each line's letters are the topmost thing where they
@@ -41,14 +41,14 @@ const LOOKS = ['sky2', 'sky3']
 const ALL_CARDS = ['wird', 'shortcuts', 'name', 'qudsi', 'ayah', 'hadith', 'salaf', 'mawaqif', 'ramadan', 'shareAjr', 'nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'weather']
 
 type Finding = { kind: 'lines' | 'contrast' | 'cut' | 'covered'; screen: string; at: number; detail: string; box: { x: number; y: number; w: number; h: number } }
-type Run = { el: string; t: string; color: string; large: boolean; r: { left: number; top: number; right: number; bottom: number } }
+type Run = { el: string; t: string; color: string; halo?: string; large: boolean; r: { left: number; top: number; right: number; bottom: number } }
 
 /** Runs in the page: the findings at the current scroll position, and each text line's box and colour for the contrast. */
 function scan(o: { top: number; screen: string; at: number }) {
   const W = innerWidth
   const H = innerHeight
   const out: { kind: string; screen: string; at: number; detail: string; box: { x: number; y: number; w: number; h: number } }[] = []
-  const runs: { el: string; t: string; color: string; large: boolean; r: { left: number; top: number; right: number; bottom: number } }[] = []
+  const runs: { el: string; t: string; color: string; halo?: string; large: boolean; r: { left: number; top: number; right: number; bottom: number } }[] = []
   const name = (e: Element) => {
     const c = typeof (e as HTMLElement).className === 'string' ? (e as HTMLElement).className.trim().split(/\s+/).slice(0, 3).join('.') : ''
     const t = e.getAttribute('data-testid') ?? e.closest('[data-testid]')?.getAttribute('data-testid')
@@ -101,7 +101,8 @@ function scan(o: { top: number; screen: string; at: number }) {
     const s = getComputedStyle(el)
     // the colour the letters are painted in (-webkit-text-fill-color wins over color); a text painted by its background
     // (background-clip: text) is read by its colour's absence and left out
-    const ink = s.webkitTextFillColor && s.webkitTextFillColor !== s.color ? s.webkitTextFillColor : s.color
+    // (an svg text is painted in its fill)
+    const ink = el.closest('svg') ? s.fill : s.webkitTextFillColor && s.webkitTextFillColor !== s.color ? s.webkitTextFillColor : s.color
     if (ink === 'transparent' || /rgba\([^)]*,\s*0\)$/.test(ink)) continue
     const size = parseFloat(s.fontSize)
     ctx.font = fontOf(s)
@@ -125,9 +126,12 @@ function scan(o: { top: number; screen: string; at: number }) {
       // the cover, not the ground
       const bar = document.querySelector('.v2-nav:not(.is-hidden)')?.getBoundingClientRect()
       const underBar = !!bar && bar.height > 0 && c.bottom > bar.top && c.top < bar.bottom && c.right > bar.left && c.left < bar.right
-      if (visible && c.top >= o.top && c.bottom <= H && !underBar) {
+      // (the status bar's cover ends in a soft edge some 10 px under it; a line cut by the screen's edge is read when whole)
+      if (visible && c.top >= o.top + 12 && c.bottom <= H && c.bottom - c.top >= r.height * 0.6 && !underBar) {
         const bold = parseInt(s.fontWeight) >= 700
-        runs.push({ el: name(el), t, color: ink, large: size >= 24 || (bold && size >= 18.66), r: { left: Math.max(0, c.left), top: c.top, right: Math.min(W, c.right), bottom: c.bottom } })
+        // a drawn label's halo (an svg text's stroke painted under its fill, 2 px or more): the ground its letters stand on
+        const halo = el.closest('svg') && s.stroke !== 'none' && parseFloat(s.strokeWidth) >= 2 && /^stroke/.test(s.paintOrder) ? s.stroke : undefined
+        runs.push({ el: name(el), t, color: ink, halo, large: size >= 24 || (bold && size >= 18.66), r: { left: Math.max(0, c.left), top: c.top, right: Math.min(W, c.right), bottom: c.bottom } })
       }
     }
     // the ellipsis: the element ends its line with «…» in place of its text
@@ -234,6 +238,7 @@ async function contrastOf(o: { png: string; runs: Run[] }) {
   const res: { i: number; ratio: number; need: number; ground: string }[] = []
   o.runs.forEach((run, i) => {
     const fg = parse(run.color)
+    const hl = run.halo ? parse(run.halo) : null
     // the ring just inside the line's box and 2 px outside it: the ground the letters stand on
     const L = Math.max(0, Math.floor(run.r.left) - 2)
     const R = Math.min(cv.width - 1, Math.ceil(run.r.right) + 1)
@@ -248,16 +253,17 @@ async function contrastOf(o: { png: string; runs: Run[] }) {
     const at = (x: number, y: number) => {
       const k = (y * w + x) * 4
       // the text over this ground, with its own alpha
-      const br = d[k]
-      const bg = d[k + 1]
-      const bb = d[k + 2]
+      // under a halo, the halo over the pixel
+      const br = hl ? hl.r * hl.a + d[k] * (1 - hl.a) : d[k]
+      const bg = hl ? hl.g * hl.a + d[k + 1] * (1 - hl.a) : d[k + 1]
+      const bb = hl ? hl.b * hl.a + d[k + 2] * (1 - hl.a) : d[k + 2]
       const tr = fg.r * fg.a + br * (1 - fg.a)
       const tg = fg.g * fg.a + bg * (1 - fg.a)
       const tb = fg.b * fg.a + bb * (1 - fg.a)
-      const q: [number, string] = [ratio(lum(tr, tg, tb), lum(br, bg, bb)), `rgb(${br},${bg},${bb})`]
+      const q: [number, string] = [ratio(lum(tr, tg, tb), lum(br, bg, bb)), `rgb(${Math.round(br)},${Math.round(bg)},${Math.round(bb)})`]
       all.push(q)
       // a pixel of the text's own colour is a neighbouring letter's ink (the word beside it on the line), not ground
-      if (Math.abs(br - fg.r) + Math.abs(bg - fg.g) + Math.abs(bb - fg.b) > 24) ground.push(q)
+      if (Math.abs(d[k] - fg.r) + Math.abs(d[k + 1] - fg.g) + Math.abs(d[k + 2] - fg.b) > 24) ground.push(q)
     }
     for (let x = 0; x < w; x += 2) (at(x, 0), at(x, 1), at(x, h - 1), at(x, h - 2))
     for (let y = 0; y < h; y += 2) (at(0, y), at(1, y), at(w - 1, y), at(w - 2, y))
@@ -333,7 +339,8 @@ for (const d of devices)
             const stops = [...new Set([...Array.from({ length: Math.ceil(max / step) + 1 }, (_, k) => Math.min(max, k * step)), max])]
             for (const at of stops) {
               await scroller.evaluate((e, at) => ((e as HTMLElement).scrollTop = at), at)
-              await page.waitForTimeout(300)
+              // the cards fade in as they come on screen: read them settled
+              await page.waitForTimeout(900)
               const { out, runs } = (await page.evaluate(scan, { top: d.top, screen, at })) as { out: Finding[]; runs: Run[] }
               const shot = await page.screenshot()
               if (SHOTS) fs.writeFileSync(path.join(SHOTS, `${d.name}-${time}-${lang}`, `${screen}-at${String(at).padStart(5, '0')}.png`), shot)
