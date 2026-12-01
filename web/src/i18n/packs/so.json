@@ -2030,7 +2030,7 @@
   "hisnLabel": "Macnaha dikriga",
   "hisnBook": "Xisnul Muslim",
   "humanTr": "Waxa dad tarjumay",
-  "noApprovedTr": "Weli ma jiro tarjumad la ansixiyey oo dikrigan ah oo luqaddaada ku qoran"
+  "noApprovedTr": "Dikrigan weli uma jirto tarjumaad la ansixiyey oo luqaddaada ah"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Hubi fahamkaaga",

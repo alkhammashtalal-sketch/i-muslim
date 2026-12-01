@@ -1973,7 +1973,7 @@
   "hisnLabel": "ズィクルの意味",
   "hisnBook": "ムスリムの砦",
   "humanTr": "人による翻訳",
-  "noApprovedTr": "このズィクルの、あなたの言語による公認の翻訳はまだありません"
+  "noApprovedTr": "このズィクルには、あなたの言語で認められた翻訳がまだありません"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "理解を確かめる",
