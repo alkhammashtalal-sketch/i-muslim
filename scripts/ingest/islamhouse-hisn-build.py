@@ -1351,7 +1351,7 @@ if __name__ == '__main__':
             pass
         elif len(rows) <= (0 if cfg.get('ocr2') else 10):
             # decision 134: too few sure rows to be worth a language's file (the test asks for more than ten): none
-            for d_ in (OUTD, 'data/samples/islamhouse-hisn'):
+            for d_ in (OUTD, 'data/samples/binwahaf-hisn' if bw else 'data/samples/islamhouse-hisn'):
                 fp = os.path.join(ROOT, d_, f'{lang}.json')
                 if os.path.exists(fp):
                     os.remove(fp)
