@@ -828,6 +828,10 @@ def clean(cfg, raw):
             t = t[1:].strip()
         if t[-1:] == '"' and t.count('"') == 1:
             t = t[:-1].strip()
+    # (Sinhala, decision 418) the edition's text layer writes the rakaransaya and yansaya as consonant + ZWJ + al-lakuna
+    # + ZWJ + ra/ya; Unicode's form is consonant + al-lakuna + ZWJ + ra/ya. The first ZWJ breaks the shaping in WebKit and
+    # Chromium («ප ාණය») while the page prints the conjunct: the stray ZWJ before the al-lakuna goes. Encoding, not wording.
+    t = re.sub('([ක-ෆ])‍(්)', r'\1\2', t)
     return t
 
 
