@@ -147,7 +147,7 @@ struct QiblaControl: ControlWidget {
 extension SessionModel {
     init(_ a: TasbihSessionAttributes, _ s: TasbihSessionAttributes.ContentState) {
         self.init(title: a.title, steps: a.steps.map { ($0.zikr, $0.target) }, step: s.step, n: s.n, done: s.done,
-                  source: a.source, doneText: a.doneText, digits: a.digits, rtl: a.rtl)
+                  source: a.source, doneText: a.doneText, digits: a.digits, rtl: a.rtl, says: a.steps.map { $0.say })
     }
 }
 

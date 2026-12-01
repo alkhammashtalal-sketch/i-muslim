@@ -2061,7 +2061,8 @@
   "tasbihUnit": "tasbihi {n}",
   "hisnLabel": "Ma’anar zikiri",
   "hisnBook": "Garkuwar Musulmi",
-  "humanTr": "Fassarar mutane"
+  "humanTr": "Fassarar mutane",
+  "noApprovedTr": "Har yanzu babu fassarar da aka amince da ita ta wannan zikiri a harshenku"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Gwada fahimtarka",

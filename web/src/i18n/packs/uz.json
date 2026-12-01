@@ -2003,7 +2003,8 @@
   "tasbihUnit": "{n} тасбеҳ",
   "hisnLabel": "Зикрнинг маъноси",
   "hisnBook": "Мусулмон қўрғони",
-  "humanTr": "Одамлар таржимаси"
+  "humanTr": "Одамлар таржимаси",
+  "noApprovedTr": "Бу зикрнинг тилингиздаги эътироф этилган таржимаси ҳали йўқ"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Тушунганингизни текширинг",

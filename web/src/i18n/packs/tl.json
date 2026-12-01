@@ -2096,7 +2096,8 @@
   "close": "Isara",
   "hisnLabel": "Kahulugan ng dhikr",
   "hisnBook": "Hisnul Muslim",
-  "humanTr": "Isinalin ng mga tao"
+  "humanTr": "Isinalin ng mga tao",
+  "noApprovedTr": "Wala pang kinikilalang salin ng dhikr na ito sa iyong wika"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Suriin ang pag-unawa mo",

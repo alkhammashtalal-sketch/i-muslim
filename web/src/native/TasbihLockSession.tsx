@@ -7,12 +7,16 @@ import { getToolHadith, type ToolHadith } from '../v2/daily/api'
 import { ALERT_TEXT } from './alert-strings'
 import { NARRATION_ID, sessionSource, sessionSteps, TasbihSession, type Narration } from './tasbih-session'
 import { digitsOf } from './widget-data'
+import { useSayFiles } from '../v2/daily/mawaqif/say-load'
+import { sayLine } from '../v2/daily/mawaqif/say-model'
 
 export function TasbihLockSession({ lang, texts, rtl }: { lang: Lang; texts: Record<string, ToolHadith>; rtl: boolean }) {
   const t = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
   const [ok, setOk] = useState<{ supported: boolean; enabled: boolean } | null>(null)
   const [active, setActive] = useState(false)
   const [narration, setNarration] = useState<Narration>('hundred')
+  // add-on 0072-add266: outside Arabic, each step's reading on the Lock Screen too
+  const say = useSayFiles()
   const [all, setAll] = useState<Record<string, ToolHadith>>(texts)
   const [msg, setMsg] = useState<string | null>(null)
   useEffect(() => {
@@ -29,7 +33,7 @@ export function TasbihLockSession({ lang, texts, rtl }: { lang: Lang; texts: Rec
 
   const start = async () => {
     setMsg(null)
-    const steps = sessionSteps(narration, all)
+    const steps = sessionSteps(narration, all, (k) => (say ? (sayLine(k, say).say?.text ?? null) : null))
     const h = all[NARRATION_ID[narration]]
     if (!steps || !h) return
     const r = await TasbihSession.start({ title: t.sessionTitle, steps, source: sessionSource(h, t), done: t.done, digits: digitsOf(lang), rtl }).catch(() => ({ ok: false, error: 'failed' }))

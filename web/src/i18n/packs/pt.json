@@ -2161,7 +2161,8 @@
   "close": "Fechar",
   "hisnLabel": "Significado do dhikr",
   "hisnBook": "A fortificação do muçulmano",
-  "humanTr": "Traduzido por pessoas"
+  "humanTr": "Traduzido por pessoas",
+  "noApprovedTr": "Ainda não há uma tradução reconhecida deste dhikr na sua língua"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Verifique a sua compreensão",

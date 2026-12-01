@@ -56,6 +56,8 @@ import './sky-full.css'
 
 // the viewer's own chunk: loaded when its pill is pressed, never with the home (budget-0072-add160)
 const SkyWhole = lazy(() => import('../viewer/SkyWhole'))
+// decision 410 (Talal, 1 Dec): the reading and the meaning under the rain's lines, outside Arabic, loaded when it rains
+const SkyRainSay = lazy(() => import('../SkyRainSay'))
 
 /** What fades as it slides under the header: the date block's lines and the marks over the sky. */
 const FADED = '.sf-date > *, .sf-moon-tap, .sf-qgem-btn, .sf-line, .sf-open-viewer'
@@ -704,6 +706,13 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
         )}
         {card && <SkyCard board lang={lang} card={card} close={t.close} source={t.source} allSources={t.allSources} onSources={toSources} onClose={() => setCard(null)} />}
       </section>
+      {lang !== 'ar' && (wx === 'rain' || wx === 'thunder' || wx === 'after') && (
+        // under the sky, not on it (inside it the block reached the horizon's marks, the qibla gem at night), on the
+        // line's ivory card as under the instruments (sky-top.css .sky-rain-say)
+        <Suspense fallback={null}>
+          <SkyRainSay when={wx === 'after' ? 'after' : 'rain'} />
+        </Suspense>
+      )}
       {whole && (
         <Suspense fallback={null}>
           <SkyWhole

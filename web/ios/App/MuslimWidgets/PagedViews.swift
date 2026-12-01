@@ -578,6 +578,32 @@ struct AdhkarPagesView: View {
             }
             .frame(maxWidth: .infinity)
             .environment(\.layoutDirection, .rightToLeft)))
+            // Add-on 0072-add264: outside Arabic, under the Arabic and its count and source, how to say it (in the
+            // reader's letters) and what it means, smaller; they flow on to the next page where the size has no room,
+            // as a long dhikr does, and the band's «٢ / ٧» stays this dhikr's.
+            let gloss: CGFloat = (large ? 13 : small ? 10.5 : 11.5) * s
+            if let say = item.say, !say.isEmpty {
+                blocks.append(MWBlock(part: part, runs: [MWRun(text: say, bold: true)], face: .plex(.medium), size: gloss, lineGap: 1.5 * s,
+                                      rtl: item.sayDir == "rtl", center: true, gap: 6 * s))
+                tails.append(AnyView(EmptyView()))
+            }
+            // add-on 0072-add266 §3: no approved translation in the reader's language, said in one quiet line
+            if let note = item.meaningNote, !note.isEmpty {
+                blocks.append(MWBlock(part: part, runs: [MWRun(text: note, dim: true)], face: .plex(.regular), size: gloss - 1.5 * s,
+                                      lineGap: 1 * s, rtl: data.rtl, center: true, gap: 4 * s))
+                tails.append(AnyView(EmptyView()))
+            }
+            if let meaning = item.meaning, !meaning.isEmpty {
+                blocks.append(MWBlock(part: part, runs: [MWRun(text: meaning)], face: .plex(.regular), size: gloss - 0.5 * s,
+                                      lineGap: 1.5 * s, rtl: item.meaningDir == "rtl", center: true, gap: 4 * s))
+                tails.append(AnyView(EmptyView()))
+            }
+            // the editions, as IslamHouse asks (the book, its translator or publisher, IslamHouse), in the app's language
+            if let credit = item.credit, !credit.isEmpty, (item.say ?? item.meaning) != nil {
+                blocks.append(MWBlock(part: part, runs: [MWRun(text: credit, dim: true)], face: .plex(.regular), size: gloss - 2 * s,
+                                      lineGap: 1 * s, rtl: data.rtl, center: true, gap: 3 * s))
+                tails.append(AnyView(EmptyView()))
+            }
         }
         let topH: CGFloat = (large ? 58 : small ? 34 : 40) * s
         let pad: CGFloat = (large ? 20 : small ? 10 : 16) * s

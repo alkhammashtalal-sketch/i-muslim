@@ -2041,7 +2041,8 @@
   "tasbihUnit": "{n} tesbiha",
   "hisnLabel": "Značenje zikra",
   "hisnBook": "Hisnul-muslim",
-  "humanTr": "Preveli ljudi"
+  "humanTr": "Preveli ljudi",
+  "noApprovedTr": "Ovaj zikr još nema priznat prijevod na vašem jeziku"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Provjerite svoje razumijevanje",

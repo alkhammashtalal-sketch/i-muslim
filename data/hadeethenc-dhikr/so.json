@@ -1,0 +1,41 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+ "lang": "so",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/so/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.19.0",
+   "meaning": "Allahayow waxaan kaa magan gelayaa Cadaabta Qabriga, iyo Cadaabta Naarta, fitnada nolosha iyo dhimashada, iyo fitnada Masiixu Dajaal"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.19.0",
+   "meaning": "{Qofka dhaha markuu maqlo mu'adinka: Waxaan qirayaa inuusan jirin Ilaah xaq lagu caabudo Ilaahay mooyee oo uu kali yahay oo cid wax la wadaagta aysan jirin, Maxamedna uu yahay adoonkiisii iyo Rasuulkiisii, waxaan raali ka ahayn inaan Ilaahay Rabi ka dhigto oo Maxamed aan ka dhigto Rasuul oo aan Islaamkana ka dhigto diin, danbigiisa waa la dhaafaa}"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.19.0",
+   "meaning": "Ilaahay hadalka wuxuu u jecel yahay Afar: subxaana Allaah, Alxamdu lilaah, laa ilaaha ilaa Allaah, Allaahu akbar, dhib maleh tii aad ka bilowdaa"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.19.0",
+   "meaning": "Ilaahay hadalka wuxuu u jecel yahay Afar: subxaana Allaah, Alxamdu lilaah, laa ilaaha ilaa Allaah, Allaahu akbar, dhib maleh tii aad ka bilowdaa"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.19.0",
+   "meaning": "Ilaahay hadalka wuxuu u jecel yahay Afar: subxaana Allaah, Alxamdu lilaah, laa ilaaha ilaa Allaah, Allaahu akbar, dhib maleh tii aad ka bilowdaa"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.19.0",
+   "meaning": "Ilaahay hadalka wuxuu u jecel yahay Afar: subxaana Allaah, Alxamdu lilaah, laa ilaaha ilaa Allaah, Allaahu akbar, dhib maleh tii aad ka bilowdaa"
+  }
+ }
+}

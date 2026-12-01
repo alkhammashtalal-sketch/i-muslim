@@ -1,0 +1,31 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+ "lang": "ja",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/ja/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.8.0",
+   "meaning": "アッラーに最も愛される言葉は４つである。そのいずれで始めても、害することはない：スブハーナッラー、アル＝ハムドリッラー、ラー・イラーハ・イッラッラーフ、アッラーフ・アクバル。"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.8.0",
+   "meaning": "アッラーに最も愛される言葉は４つである。そのいずれで始めても、害することはない：スブハーナッラー、アル＝ハムドリッラー、ラー・イラーハ・イッラッラーフ、アッラーフ・アクバル。"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.8.0",
+   "meaning": "アッラーに最も愛される言葉は４つである。そのいずれで始めても、害することはない：スブハーナッラー、アル＝ハムドリッラー、ラー・イラーハ・イッラッラーフ、アッラーフ・アクバル。"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.8.0",
+   "meaning": "アッラーに最も愛される言葉は４つである。そのいずれで始めても、害することはない：スブハーナッラー、アル＝ハムドリッラー、ラー・イラーハ・イッラッラーフ、アッラーフ・アクバル。"
+  }
+ }
+}

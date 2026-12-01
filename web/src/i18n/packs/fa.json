@@ -1996,7 +1996,8 @@
   "tasbihUnit": "{n} تسبیح",
   "hisnLabel": "معنای ذکر",
   "hisnBook": "حصن المسلم",
-  "humanTr": "ترجمهٔ انسانی"
+  "humanTr": "ترجمهٔ انسانی",
+  "noApprovedTr": "هنوز ترجمهٔ معتبری از این ذکر به زبان شما نیست"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "فهم خود را بسنجید",

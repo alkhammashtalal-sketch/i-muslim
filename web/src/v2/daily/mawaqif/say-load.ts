@@ -1,0 +1,66 @@
+// The files of the two lines under a dhikr (say-model.ts, add-ons 0072-add264 and 0072-add266): the reader's Hisn
+// al-Muslim meanings and readings, HadeethEnc's titles, the English ones for the fallback, and the rule's readings in
+// the reader's script. Each language (and each script) is its own chunk, read when it is the reader's (as hisn.tsx and
+// data/mawaqif-grades): the main bundle carries none.
+import { useEffect, useState } from 'react'
+import { useI18n } from '../../../i18n'
+import { loadHisn } from '../adhkar/hisn'
+import { AUTO_SAY, SCRIPT_OF, type AutoFile, type HdeFile, type PronFile, type SayFiles } from './say-model'
+
+const PRON = import.meta.glob<PronFile>('../../../../../data/hisn-pron/*.json', { import: 'default' })
+const HDE = import.meta.glob<HdeFile>('../../../../../data/hadeethenc-dhikr/*.json', { import: 'default' })
+const AUTO = import.meta.glob<AutoFile>('../../../../../data/dhikr-say-auto/[A-Z]*.json', { import: 'default' })
+
+/** One chunk of a glob, once (null: none for that name, or it could not be read: the next opening tries again). */
+function once<T>(glob: Record<string, () => Promise<T>>, dir: string) {
+  const memo = new Map<string, Promise<T | null>>()
+  return (name: string): Promise<T | null> => {
+    let p = memo.get(name)
+    if (!p) {
+      const f = glob[`../../../../../data/${dir}/${name}.json`]
+      p = f ? f().catch(() => (memo.delete(name), null)) : Promise.resolve(null)
+      memo.set(name, p)
+    }
+    return p
+  }
+}
+const loadPron = once(PRON, 'hisn-pron')
+const loadHde = once(HDE, 'hadeethenc-dhikr')
+const loadAuto = once(AUTO, 'dhikr-say-auto')
+
+/** The files for `lang` (a content language): none read in Arabic. */
+export async function loadSayFiles(lang: string, auto = AUTO_SAY): Promise<SayFiles> {
+  if (lang === 'ar') return { lang, hisn: null, hisnEn: null, pron: null, pronEn: null, hde: null, hdeEn: null, auto: null }
+  const script = SCRIPT_OF[lang] ?? 'Latn'
+  const [hisn, hisnEn, pron, pronEn, hde, hdeEn, a] = await Promise.all([
+    loadHisn(lang),
+    loadHisn('en'),
+    loadPron(lang),
+    loadPron('en'),
+    loadHde(lang),
+    loadHde('en'),
+    auto && script !== 'Arab' ? loadAuto(script) : null,
+  ])
+  return { lang, hisn, hisnEn, pron, pronEn, hde, hdeEn, auto: a }
+}
+
+const READY = new Map<string, SayFiles>()
+
+/** The reader's content language's files, once read (the Arabic shows at once; the lines join it). */
+export function useSayFiles(): SayFiles | null {
+  const { content } = useI18n()
+  const [got, setGot] = useState<SayFiles | null>(() => READY.get(content) ?? null)
+  useEffect(() => {
+    let alive = true
+    if (READY.has(content)) setGot(READY.get(content)!)
+    else
+      void loadSayFiles(content).then((f) => {
+        READY.set(content, f)
+        if (alive) setGot(f)
+      })
+    return () => {
+      alive = false
+    }
+  }, [content])
+  return got?.lang === content ? got : null
+}

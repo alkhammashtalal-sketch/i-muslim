@@ -1,0 +1,151 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+ "lang": "vi",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/vi/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.19.0",
+   "meaning": "{Ol lo hum ma la ka as lâm tu, wa bi ka a manh tu, wa 'a lây ka ta wak kal tu, wa i lây ka a nab tu, wa bi ka kho sâm tu. Ol lo hum ma in ni a 'u zdu bi 'iz za ti ka, la i la ha il la anh ta an tu dhil la ni, anh tal hây dul la zdi la da mut, wal jin nu wal in su da mu tu-n.}"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.19.0",
+   "meaning": "Ol lo hum ma in ni a ‘u zdu bi ka min ‘a zdaa bil qab ri, wa min ‘a zdaa bin n.ã.r, wa min fit na til mah yaa, wal ma m.a.t, wa min fit na til ma si hid daj j.ã.l"
+  },
+  "3167": {
+   "hadith": "3167",
+   "version": "v1.19.0",
+   "meaning": "Hãy thường xuyên cầu xin bằng câu: Ya zal ja laa li wal ik rom."
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.19.0",
+   "meaning": "{Ol lo hum ma a 'u zdu bi ri dho ka min sa kho tik, wa bi mu 'a fa ti ka min 'u qu ba tik, wa a 'u zdu bi ka min ka la uh si tha na anh 'a lây ka anh ta ka ma ath nây ta 'a la naf si ka.}"
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.19.0",
+   "meaning": "{Ol lo hum ma in ni as a lu kal hu đa, wat tu qo, wal 'a faf, wal ghi na.}"
+  },
+  "3598": {
+   "hadith": "3598",
+   "version": "v1.19.0",
+   "meaning": "<< Lạy Allah, vì Ngài bề tôi đã nộp mình phục tùng, vì Ngài bề tôi đã tin tưởng nơi Ngài, vì Ngài bề tôi đã phó thác những sự việc của bề tôi cho Ngài, vì Ngài bề tôi đã quay về sám hối với Ngài, vì Ngài bề tôi đã Thánh chiến. Lạy Allah bề tôi tìm kiếm nơi trú ẩn qua sự hùng mạnh của Ngài, Ngài là Đấng Thượng Đế duy nhất xứng đáng được thờ phụng, xin Ngài che chở cho bề tôi khỏi lầm lạc, bởi Ngài là Đấng vĩnh cửu không bao giờ chết còn loài ma quỉ và loài người đều phải chết.>>"
+  },
+  "5024": {
+   "hadith": "5024",
+   "version": "v1.19.0",
+   "meaning": "Lạy Allah, Ngài là nguồn trợ lực của bề tôi, chỉ có Ngài làm cho bề tôi có sức mạnh, chỉ có Ngài làm cho bề tôi không khuất phục trước kẻ thù và chỉ có Ngài là động cơ để bề tôi chiến đấu"
+  },
+  "5329": {
+   "hadith": "5329",
+   "version": "v1.19.0",
+   "meaning": "Ol lo hum ma in ni a 'u zdu bi ka min mun ka ra til akh la qi, wal 'a ma li, wal ah wa i"
+  },
+  "5473": {
+   "hadith": "5473",
+   "version": "v1.19.0",
+   "meaning": "Ol lo hum ma in naa naj 'a lu ka fi nu hu ri him wa na 'u zu bi ka min shu ru ri him"
+  },
+  "5477": {
+   "hadith": "5477",
+   "version": "v1.19.0",
+   "meaning": "Những việc hành đạo được lưu trữ gồm: Laa i laa ha il lol loh, sub ha nol loh, wol lo hu ak bar, al ham du lil lah, laa haw la wa laa qu wa ta il la bil lah"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.19.0",
+   "meaning": "{Rab bigh fir li kho ti a ti wa jah li, wa is ro fi fi âm ri kul li hi, wa ma anh ta a' la mu bi hi min ni. Ol lo hum magh fir li kho to ya ya, wa 'âm di wa jah li wa haz li, wa kul lu zda li ka 'in di. Ol lo hum magh fir li ma qod đâm tu wa ma akh khar tu, wa ma as rar tu wa ma 'a lanh tu, anh tal mu qod đi mu wa anh ta mu akh khi ru, wa anh ta 'a la kul li shây in qo dir.}"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.19.0",
+   "meaning": "{Ol lo hum ma in ni a 'u zdu bi ka min za wa li ne' ma tik, wa ta hâu wu li 'a fi da tik, wa fu ja a ti niq ma tik, wa ja mi 'i sa kho tik.}"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.19.0",
+   "meaning": "{Ol lo hum ma in ni a 'u zdu bi ka min gho la ba tid dain, wa gho la ba til 'a đu, wa sha ma ta til 'a da'.}"
+  },
+  "5878": {
+   "hadith": "5878",
+   "version": "v1.19.0",
+   "meaning": "Ol lo hum ma in ni a 'u zdu bi ka mi nal 'aj zi wal kas li wal jub ni wal bukh li wal ha ram wa 'a zda bil qab ri. Ol lo hum ma a ti naf si taq wa ha, wa zak ki ha an ta khoi ru ma zak ka ha, an ta wa li du ha wa mâu la ha. Ol lo hum ma in ni a 'u zdu bi ka mi 'il min la dan fa', wa min qol bin la yakh sha', wa min naf sin la tash ba', wa min đa' wa tin la dus ta ja bu la ha"
+  },
+  "5884": {
+   "hadith": "5884",
+   "version": "v1.19.0",
+   "meaning": "Hãy nói: Ol lo hum mak fi ni bi ha la li ka an ha ra mi ka, wa aghnini bi fadh li ka am man si wa ka"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.19.0",
+   "meaning": ", Người nói: {A 'u zdu bil la hil 'a zhim, wa bi waj hil ka rim, wa sul to ni hil qo đim, mi nash shay to nir ro jim}"
+  },
+  "8311": {
+   "hadith": "8311",
+   "version": "v1.19.0",
+   "meaning": "Lạy Allah, Thượng Đế của Đại Thiên Thần Jibra-il, Mi-ka-il và Isra-fil, Đấng Tạo Hóa các tầng trời và trái đất, Đấng biết điều vô hình và hữu hình, Ngài phán xét và phân xử giữa đám bề tôi của Ngài về những gì họ bất đồng và tranh chấp, với phép của Ngài xin Ngài hãy hướng dẫn bề tôi đến với chân lý trong những điều mà họ bất đồng và tranh chấp, quả thật Ngài hướng dẫn ai Ngài muốn đến với con đường Ngay Chính."
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.19.0",
+   "meaning": "{Ol lo hum ma bi ka os bah na, wa bi ka âm sây na, wa bi ka nah ya, wa bi ka na mut, wa i lây kan nu shur}"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.19.0",
+   "meaning": "{Khi nghe Muazddzin, bất cứ ai nói: 'Ash ha du al la ila ha il lol loh wah da hu la sha ri ka lah, wa an na mu ham ma dan ab du hu wa ro su luh, ro dhi tu bil la rab ba, wa bi mu ham ma din ro su lan, wa bil is la mi di nan ‘ - 'Tôi chứng nhận không có Thượng Đế nào đích thực ngoài Allah, và Muhammad là người bề tôi và Thiên Sứ của Ngài, tôi hài lòng Allah là Thượng Đế, Muhammad là Thiên Sứ và Islam là tôn giáo' thì tội lỗi của anh ta sẽ được tha thứ.}"
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "version": "v1.19.0",
+   "meaning": "Hãy nói: Ol lo hum mak fi ni bi ha la li ka an ha ra mi ka, wa aghnini bi fadh li ka am man si wa ka"
+  },
+  "mq:fear-0": {
+   "hadith": "5473",
+   "version": "v1.19.0",
+   "meaning": "Ol lo hum ma in naa naj 'a lu ka fi nu hu ri him wa na 'u zu bi ka min shu ru ri him"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.19.0",
+   "meaning": ", Người nói: {A 'u zdu bil la hil 'a zhim, wa bi waj hil ka rim, wa sul to ni hil qo đim, mi nash shay to nir ro jim}"
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.19.0",
+   "meaning": "{Azd hi bil ba sa, rab ban nas, wash fi an tash sha fi, la shi fa a il la shi fa u ka, shi fa an la du gho đi ru sa qo man.}"
+  },
+  "mq:sleep-3": {
+   "hadith": "6167",
+   "version": "v1.19.0",
+   "meaning": "Ol lo hum ma qi ni a zda ba ka dâu ma taj ma 'u (hoặc tab 'a thu) 'i ba đa ka"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.19.0",
+   "meaning": "{Lời được yêu thương nhất đối với Allah có bốn: Sub ha nol loh, Al ham du lil lah, La i la ha il lol loh, và Ol la hu ak bar. Bắt đầu với bất cứ lời nào cũng được (không cần theo trình tự như đã nêu).}"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.19.0",
+   "meaning": "{Lời được yêu thương nhất đối với Allah có bốn: Sub ha nol loh, Al ham du lil lah, La i la ha il lol loh, và Ol la hu ak bar. Bắt đầu với bất cứ lời nào cũng được (không cần theo trình tự như đã nêu).}"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.19.0",
+   "meaning": "{Lời được yêu thương nhất đối với Allah có bốn: Sub ha nol loh, Al ham du lil lah, La i la ha il lol loh, và Ol la hu ak bar. Bắt đầu với bất cứ lời nào cũng được (không cần theo trình tự như đã nêu).}"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.19.0",
+   "meaning": "{Lời được yêu thương nhất đối với Allah có bốn: Sub ha nol loh, Al ham du lil lah, La i la ha il lol loh, và Ol la hu ak bar. Bắt đầu với bất cứ lời nào cũng được (không cần theo trình tự như đã nêu).}"
+  }
+ }
+}

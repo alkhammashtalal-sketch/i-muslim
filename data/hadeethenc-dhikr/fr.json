@@ -1,0 +1,136 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+ "lang": "fr",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/fr/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "11300": {
+   "hadith": "11300",
+   "version": "v1.17.0",
+   "meaning": "Ô Allah ! Mets de la lumière dans mon cœur, de la lumière dans ma vue, de la lumière dans mon ouïe, de la lumière à ma droite, de la lumière à ma gauche, de la lumière au-dessus de moi, de la lumière en-dessous de moi, de la lumière devant moi, de la lumière derrière moi et donne-moi de la lumière !"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.17.0",
+   "meaning": "Ô Allah ! Je me réfugie auprès de toi contre le châtiment de la tombe, contre le châtiment de l'Enfer, contre l'épreuve de la vie et de la mort et contre la tentation du Faux-Messie"
+  },
+  "3167": {
+   "hadith": "3167",
+   "version": "v1.17.0",
+   "meaning": "Répétez abondamment dans vos invocations : Ô Toi qui possède la Majesté et la Générosité !"
+  },
+  "3598": {
+   "hadith": "3598",
+   "version": "v1.17.0",
+   "meaning": "Ô Allah ! C’est à Toi que je me soumets, c'est en Toi que je crois, à Toi que je m’en remets (en qui je place ma confiance), à Toi que je me repens et en Ton Nom que je dispute ! Ô Allah ! Je me réfugie auprès de Ta puissance, il n’y a aucune divinité - digne d’adoration - en dehors de Toi, afin que Tu ne m’égares pas ! Tu es le Vivant, Celui qui ne meurt pas, alors que les djinns et les hommes, eux, meurent."
+  },
+  "5024": {
+   "hadith": "5024",
+   "version": "v1.17.0",
+   "meaning": "Ô Allah ! Tu es mon appui et mon secours ! C’est par Toi que je passe d'un état à un autre, par Toi que j’assaille et par Toi que je combats !"
+  },
+  "5473": {
+   "hadith": "5473",
+   "version": "v1.17.0",
+   "meaning": "Ô Allah ! Nous Te plaçons dans leurs gorges et nous nous réfugions auprès de Toi contre leurs maux."
+  },
+  "5477": {
+   "hadith": "5477",
+   "version": "v1.17.0",
+   "meaning": "Les bonnes œuvres qui perdurent sont : « Lâ Ilâha illaLlâh » (Il n'est de divinité [digne d’adoration], excepté Allah), « SubḥânaLlâh ! » (Gloire et Pureté à Allah !), • « Allâhu Akbar ! » (Allah est plus Grand [que tout] ! ), « Al-ḤamduliLlâh » (Louange à Allah !) et « Lâ Ḥawla wa lâ Quwwata illâ biLlâh » (Il n’y a de force et de puissance qu’en Allah)."
+  },
+  "5491": {
+   "hadith": "5491",
+   "version": "v1.17.0",
+   "meaning": "Ô Allah ! De la même façon que tu as parfait ma création, parfais mon comportement !"
+  },
+  "5882": {
+   "hadith": "5882",
+   "version": "v1.17.0",
+   "meaning": "Louange à Allah qui nous a nourris, nous a abreuvés, nous suffit et nous abrite ! Et combien de gens n’ont personne pour leur suffire ou les abriter !"
+  },
+  "5883": {
+   "hadith": "5883",
+   "version": "v1.17.0",
+   "meaning": "Ô Allah ! Je me réfugie auprès de Toi contre la faim, car c’est un bien mauvais compagnon de lit et je me réfugie auprès de Toi contre la traîtrise, car c’est un bien mauvais caractère !"
+  },
+  "5914": {
+   "hadith": "5914",
+   "version": "v1.17.0",
+   "meaning": "Ô Allah ! Je me réfugie auprès de Toi contre l’incapacité, la paresse, la lâcheté, la sénilité et l’avarice. Je me réfugie auprès de Toi contre le châtiment de la tombe et je me réfugie auprès de Toi contre l’épreuve de la vie et de la mort."
+  },
+  "6015": {
+   "hadith": "6015",
+   "version": "v1.17.0",
+   "meaning": "Glorifié, Sanctifié, Le Seigneur des Anges et de l'Esprit !"
+  },
+  "6072": {
+   "hadith": "6072",
+   "version": "v1.17.0",
+   "meaning": "Ô Allah ! Je me réfugie auprès de Toi contre l’épreuve de l’Enfer et le châtiment de l’Enfer, et contre le mal de la richesse et de la pauvreté."
+  },
+  "8311": {
+   "hadith": "8311",
+   "version": "v1.17.0",
+   "meaning": "Ô, Allah ! Seigneur de Jibrîl, Mîkâ`îl et Isrâfîl, Créateur des cieux et de la terre, Connaisseur de l'invisible et du visible, c'est Toi qui jugeras entre Tes créatures au sujet de leurs divergences ; guide-moi vers la vérité, au sujet de laquelle les gens ont divergé, par Ta permission, car Tu guides qui Tu veux vers le droit chemin."
+  },
+  "8956": {
+   "hadith": "8956",
+   "version": "v1.17.0",
+   "meaning": "Ô Allah ! Je Te demande son bien, le bien qu’il contient et le bien avec lequel il a été envoyé ! Je cherche refuge auprès de Toi contre son mal, le mal qu’il contient et le mal avec lequel il a été envoyé !"
+  },
+  "mq:fasting-3": {
+   "hadith": "10110",
+   "version": "v1.17.0",
+   "meaning": "Que les jeûneurs rompent leur jeûne chez vous ; que les pieux mangent de votre nourriture et que les Anges prient sur vous !"
+  },
+  "mq:fear-0": {
+   "hadith": "5473",
+   "version": "v1.17.0",
+   "meaning": "Ô Allah ! Nous Te plaçons dans leurs gorges et nous nous réfugions auprès de Toi contre leurs maux."
+  },
+  "mq:graves-0": {
+   "hadith": "10407",
+   "version": "v1.17.0",
+   "meaning": "Dis : ' Paix aux occupants de ces demeures, croyants et musulmans ! Qu'Allah fasse miséricorde à nos devanciers et à nos successeurs ! Et nous allons certes, si Allah le veut, certainement vous rejoindre.'"
+  },
+  "mq:sleep-6": {
+   "hadith": "5882",
+   "version": "v1.17.0",
+   "meaning": "Louange à Allah qui nous a nourris, nous a abreuvés, nous suffit et nous abrite ! Et combien de gens n’ont personne pour leur suffire ou les abriter !"
+  },
+  "mq:travel-8": {
+   "hadith": "3058",
+   "version": "v1.17.0",
+   "meaning": "Je confie à Allah ta religion, le dépôt dont tu es chargé ainsi que tes œuvres finales."
+  },
+  "mq:wind-0": {
+   "hadith": "8956",
+   "version": "v1.17.0",
+   "meaning": "Ô Allah ! Je Te demande son bien, le bien qu’il contient et le bien avec lequel il a été envoyé ! Je cherche refuge auprès de Toi contre son mal, le mal qu’il contient et le mal avec lequel il a été envoyé !"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.17.0",
+   "meaning": "Les paroles les plus aimées d'Allah sont au nombre de quatre : \" Gloire et Pureté à Allah \" ; \" La louange revient à Allah \" ; \" Il n'est de divinité [digne d’adoration] qu'Allah \" ; et \"Allah est plus Grand [que tout] ! \" ; que tu commences par l'une ou l'autre ne te nuira en rien."
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.17.0",
+   "meaning": "Les paroles les plus aimées d'Allah sont au nombre de quatre : \" Gloire et Pureté à Allah \" ; \" La louange revient à Allah \" ; \" Il n'est de divinité [digne d’adoration] qu'Allah \" ; et \"Allah est plus Grand [que tout] ! \" ; que tu commences par l'une ou l'autre ne te nuira en rien."
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.17.0",
+   "meaning": "Les paroles les plus aimées d'Allah sont au nombre de quatre : \" Gloire et Pureté à Allah \" ; \" La louange revient à Allah \" ; \" Il n'est de divinité [digne d’adoration] qu'Allah \" ; et \"Allah est plus Grand [que tout] ! \" ; que tu commences par l'une ou l'autre ne te nuira en rien."
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.17.0",
+   "meaning": "Les paroles les plus aimées d'Allah sont au nombre de quatre : \" Gloire et Pureté à Allah \" ; \" La louange revient à Allah \" ; \" Il n'est de divinité [digne d’adoration] qu'Allah \" ; et \"Allah est plus Grand [que tout] ! \" ; que tu commences par l'une ou l'autre ne te nuira en rien."
+  }
+ }
+}

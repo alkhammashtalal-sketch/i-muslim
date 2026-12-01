@@ -1973,7 +1973,8 @@
   "tasbihUnit": "{n} 次赞颂",
   "hisnLabel": "记念词的意思",
   "hisnBook": "穆斯林的堡垒",
-  "humanTr": "人工翻译"
+  "humanTr": "人工翻译",
+  "noApprovedTr": "这段记念词尚无您所用语言的认可译文"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "检查您的理解",

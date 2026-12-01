@@ -2103,7 +2103,8 @@
   "close": "Đóng",
   "hisnLabel": "Ý nghĩa của lời tụng niệm",
   "hisnBook": "Hisnul Muslim",
-  "humanTr": "Do con người dịch"
+  "humanTr": "Do con người dịch",
+  "noApprovedTr": "Zikr này chưa có bản dịch được công nhận bằng ngôn ngữ của bạn"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Kiểm tra sự hiểu biết của bạn",

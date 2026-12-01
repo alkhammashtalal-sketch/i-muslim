@@ -56,6 +56,9 @@ export type ToolStrings = {
   hisnLabel: string
   hisnBook: string
   humanTr: string
+  /** Under a dhikr whose meaning has no approved (human) translation in the reader's language (add-on 0072-add266 §3,
+   *  as the qudsi's `none`); the English edition's follows where there is one. */
+  noApprovedTr: string
   tapHint: string
   limitNone: string
   reset: string
@@ -131,6 +134,7 @@ const ar: ToolStrings = {
   hisnLabel: 'معنى الذكر',
   hisnBook: 'حصن المسلم',
   humanTr: 'ترجمة بشرية',
+  noApprovedTr: 'لا ترجمة معتمدة لهذا الذكر بلغتك بعد',
   tapHint: 'اضغط على الدائرة، أو على أي مكان في الشاشة',
   limitNone: 'بلا حد',
   reset: 'صفّر',
@@ -205,6 +209,7 @@ const en: ToolStrings = {
   hisnLabel: 'Meaning of the dhikr',
   hisnBook: 'Hisn al-Muslim',
   humanTr: 'Translated by people',
+  noApprovedTr: 'No approved translation of this dhikr in your language yet',
   tapHint: 'Tap the circle, or anywhere on the screen',
   limitNone: 'No limit',
   reset: 'Reset',
@@ -280,6 +285,7 @@ const ur: ToolStrings = {
   hisnLabel: 'ذکر کا معنی',
   hisnBook: 'حصن المسلم',
   humanTr: 'انسانی ترجمہ',
+  noApprovedTr: 'اس ذکر کا آپ کی زبان میں ابھی کوئی معتمد ترجمہ نہیں',
   tapHint: 'دائرے پر یا اسکرین پر کہیں بھی دبائیں',
   limitNone: 'بغیر حد',
   reset: 'صفر کریں',
@@ -355,6 +361,7 @@ const id: ToolStrings = {
   hisnLabel: 'Makna zikir',
   hisnBook: 'Hisnul Muslim',
   humanTr: 'Diterjemahkan oleh manusia',
+  noApprovedTr: 'Belum ada terjemahan yang diakui untuk zikir ini dalam bahasa Anda',
   tapHint: 'Tekan lingkaran, atau di mana saja di layar',
   limitNone: 'Tanpa batas',
   reset: 'Atur ulang',
@@ -455,6 +462,7 @@ const ms: ToolStrings = {
   hisnLabel: 'Makna zikir',
   hisnBook: 'Hisnul Muslim',
   humanTr: 'Diterjemahkan oleh manusia',
+  noApprovedTr: 'Belum ada terjemahan yang diiktiraf bagi zikir ini dalam bahasa anda',
   retry: 'Cuba lagi',
   loading: 'Memuatkan…',
   done: 'Selesai',
@@ -505,6 +513,7 @@ const tr: ToolStrings = {
   hisnLabel: 'Zikrin anlamı',
   hisnBook: 'Hısnu’l-Müslim',
   humanTr: 'İnsan çevirisi',
+  noApprovedTr: 'Bu zikrin dilinizde henüz onaylı bir tercümesi yok',
   tapHint: 'Daireye ya da ekranın herhangi bir yerine dokunun',
   limitNone: 'Sınırsız',
   reset: 'Sıfırla',
@@ -580,6 +589,7 @@ const fr: ToolStrings = {
   hisnLabel: 'Sens du dhikr',
   hisnBook: 'La Citadelle du musulman',
   humanTr: 'Traduit par des personnes',
+  noApprovedTr: 'Pas encore de traduction reconnue de ce dhikr dans votre langue',
   tapHint: 'Touchez le cercle, ou n’importe où sur l’écran',
   limitNone: 'Sans limite',
   reset: 'Remettre à zéro',
@@ -655,6 +665,7 @@ const es: ToolStrings = {
   hisnLabel: 'Significado del dhikr',
   hisnBook: 'La fortaleza del musulmán',
   humanTr: 'Traducido por personas',
+  noApprovedTr: 'Aún no hay una traducción reconocida de este dhikr en tu idioma',
   tapHint: 'Toca el círculo, o cualquier lugar de la pantalla',
   limitNone: 'Sin límite',
   reset: 'Poner a cero',
@@ -731,6 +742,7 @@ const bn: ToolStrings = {
   hisnLabel: 'যিকিরের অর্থ',
   hisnBook: 'হিসনুল মুসলিম',
   humanTr: 'মানুষের অনুবাদ',
+  noApprovedTr: 'এই যিকিরের এখনো আপনার ভাষায় কোনো স্বীকৃত অনুবাদ নেই',
   tapHint: 'বৃত্তে বা পর্দার যেকোনো স্থানে চাপুন',
   limitNone: 'সীমা নেই',
   reset: 'শূন্য করুন',
@@ -806,6 +818,7 @@ const hi: ToolStrings = {
   hisnLabel: 'ज़िक्र का अर्थ',
   hisnBook: 'हिस्नुल मुस्लिम',
   humanTr: 'लोगों द्वारा अनुवाद',
+  noApprovedTr: 'इस ज़िक्र का अभी आपकी भाषा में कोई मान्य अनुवाद नहीं है',
   tapHint: 'वृत्त पर या स्क्रीन पर कहीं भी दबाएँ',
   limitNone: 'कोई सीमा नहीं',
   reset: 'शून्य करें',

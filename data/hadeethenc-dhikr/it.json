@@ -1,0 +1,36 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+ "lang": "it",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/it/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.14.0",
+   "meaning": "Chiunque pronuncia, quando ode il richiamo alla preghiera: «Ashhadu an lā ilāha illā Llāhu waḥdahu lā sharīka lah, wa anna Muḥammadan ʿabduhu wa-rasūluh, raḍītu bi-Llāhi rabban wa-bi-Muḥammadin rasūlan, wa-bi-l-islāmi dīna, ghufira lahu dhanbuh (Testimonio che non v'è divinità eccetto Allāh, Unico senza associati, e che Muḥammad è Suo servo e Messaggero; accetto Allāh come Signore, Muḥammad come Messaggero e l'Islām come religione, gli saranno perdonati i peccati)"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.14.0",
+   "meaning": "Le frasi più amate da Allah sono quattro: 'Subhan-Allah' (Gloria a Allah), 'Alhamdu li-Llah' (Lode ad Allah), 'La ilaha illa Allah' (Non c'è divinità all'infuori di Allah) e 'Allahu Akbar' (Allah è il più grande). Non fa differenza con quale di esse tu inizi"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.14.0",
+   "meaning": "Le frasi più amate da Allah sono quattro: 'Subhan-Allah' (Gloria a Allah), 'Alhamdu li-Llah' (Lode ad Allah), 'La ilaha illa Allah' (Non c'è divinità all'infuori di Allah) e 'Allahu Akbar' (Allah è il più grande). Non fa differenza con quale di esse tu inizi"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.14.0",
+   "meaning": "Le frasi più amate da Allah sono quattro: 'Subhan-Allah' (Gloria a Allah), 'Alhamdu li-Llah' (Lode ad Allah), 'La ilaha illa Allah' (Non c'è divinità all'infuori di Allah) e 'Allahu Akbar' (Allah è il più grande). Non fa differenza con quale di esse tu inizi"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.14.0",
+   "meaning": "Le frasi più amate da Allah sono quattro: 'Subhan-Allah' (Gloria a Allah), 'Alhamdu li-Llah' (Lode ad Allah), 'La ilaha illa Allah' (Non c'è divinità all'infuori di Allah) e 'Allahu Akbar' (Allah è il più grande). Non fa differenza con quale di esse tu inizi"
+  }
+ }
+}

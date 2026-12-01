@@ -85,6 +85,26 @@
   font-size: 0.8125rem;
   color: var(--muted);
 }
+/* Add-on 0072-add264: how to say the dhikr, in the reader's letters, first and unlabelled (as a name's pronunciation
+   under the name, NameGloss .ng-pron); the meaning's label and text under it. */
+.dhikr-hisn .say {
+  margin: 0 0 6px;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.7;
+  color: var(--text);
+}
+.dhikr-hisn .src a + a {
+  margin-inline-start: 14px;
+}
+/* Add-on 0072-add266 §3: where the reader's language has no approved translation of the dhikr, one quiet line (as the
+   qudsi's), before the English edition's meaning where there is one. */
+.dhikr-hisn .none {
+  margin: 0 0 4px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
 .dhikr-hisn .txt {
   margin: 2px 0 0;
   font-size: 0.9375rem;
@@ -700,5 +720,28 @@
 }
 .words-row .m {
   font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+/* Add-on 0072-add266: a tasbih word's reading inside its chip, and under a step after the prayer (outside Arabic). */
+.tool-chip .tool-chip-say {
+  display: block;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.tasbih-steps .tasbih-step-say {
+  overflow-wrap: anywhere;
+  display: block;
+  font-size: 0.75rem;
+}
+
+/* Add-on 0072-add266: the ayat under a recited box, one reading and meaning each, its sura and ayah before the reading */
+.dhikr-ayat-say .ayah-gloss + .ayah-gloss {
+  margin-top: 10px;
+}
+.dhikr-ayat-say .ayah-ref {
+  font-weight: 500;
   color: var(--muted);
 }

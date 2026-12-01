@@ -1,0 +1,216 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+ "lang": "es",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/es/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "11300": {
+   "hadith": "11300",
+   "version": "v1.23.0",
+   "meaning": "¡Oh Al-lah, llena mi corazón, mi vista y mi oído de luz, y haz la luz a mi derecha, a mi izquierda, encima de mí y debajo de mí, delante de mí y detrás, y otórgame un luz!"
+  },
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.23.0",
+   "meaning": "¡Al-lah, me someto completamente a Ti, creo en Ti, me encomiendo a Ti, me vuelvo a Ti, por Ti he discutido! ¡Oh Al-lah, me refugio en Tu fuerza, no hay más divinidad excepto Tu, me refugio en Ti del desvío Tú eres el Viviente que no muere mientras que los genios y hombres si mueren!."
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.23.0",
+   "meaning": "¡Oh, Al-lah!, me refugio en Ti del castigo de la tumba, del tormento del fuego, de las pruebas y tribulaciones de la vida y la muerte y de la prueba del falso mesías (Ad-Dayyal)"
+  },
+  "3167": {
+   "hadith": "3167",
+   "version": "v1.23.0",
+   "meaning": "¡Repitan abundantemente!: ¡Ya dhal yalali wal ikram! (¡Oh, dotado de Majestad y Honorabilidad!)."
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.23.0",
+   "meaning": "Oh Al-lah, ciertamente me refugio en tu satistacción de tu ira, en tu perdón de tu castigo, y me refugio en tí de tí. No tengo capacidad de alabarte la cantidad de veces que tus favores merecen como tu te has alabado."
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.23.0",
+   "meaning": "¡Oh Al-lah! te pido la guía, el temor a Ti, la honradez y la riqueza."
+  },
+  "3598": {
+   "hadith": "3598",
+   "version": "v1.23.0",
+   "meaning": "¡Al-lah, me someto completamente a Ti, creo en Ti, me encomiendo a Ti, me vuelvo a Ti, por Ti he discutido! ¡Oh Al-lah, me refugio en Tu fuerza, no hay más divinidad excepto Tu, me refugio en Ti del desvío Tú eres el Viviente que no muere mientras que los genios y hombres si mueren!."
+  },
+  "5024": {
+   "hadith": "5024",
+   "version": "v1.23.0",
+   "meaning": "Oh Al-lah, eres mi apoyo, el que me otorga el triunfo, mi protector, por Ti humillo al enemigo y por Ti lucho."
+  },
+  "5329": {
+   "hadith": "5329",
+   "version": "v1.23.0",
+   "meaning": "Oh Al-lah, busco refugio en Ti de los malos modales, de las malas acciones, de las pasiones y las enfermedades."
+  },
+  "5473": {
+   "hadith": "5473",
+   "version": "v1.23.0",
+   "meaning": "¡Al-lah! te ponemos al frente de sus pechos (en contra de ellos) y nos refugiamos en Ti de su mal."
+  },
+  "5477": {
+   "hadith": "5477",
+   "version": "v1.23.0",
+   "meaning": "Las buenas obras que perduran; No hay más dios que Al-lah; Glorificado sea Al-lah; Al-lah es el más grande, Alabado sea Al-lah; y no hay poder ni fuerza excepto en Al-lah."
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.23.0",
+   "meaning": "Oh Al-lah, perdona mis faltas, mi ignorancia, la dejadez en mis obligaciones y todo cuanto Tú conoces mejor que yo."
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.23.0",
+   "meaning": "¡Oh Al-lah, en Ti me refugio de la desaparición de tu bendición, de cualquier cambio en el bienestar que me concedes, de tu venganza repentina y de todo cuanto provoque tu condena!"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.23.0",
+   "meaning": "Oh Al-lah, busco refugio en Ti de caer en el endeudamiento, del dominio del enemigo, y del escarnio de los enemigos."
+  },
+  "5491": {
+   "hadith": "5491",
+   "version": "v1.23.0",
+   "meaning": "¡Oh Al-lah, así como has embellecido mi cuerpo, embellece también mi carácter!"
+  },
+  "5878": {
+   "hadith": "5878",
+   "version": "v1.23.0",
+   "meaning": "¡Oh, Al-lah! En Ti me refugio de la incapacidad, la pereza, la vejez y la tortura de la tumba."
+  },
+  "5882": {
+   "hadith": "5882",
+   "version": "v1.23.0",
+   "meaning": "¡Alabanzas para Al-lah, Aquel que nos ha dado de comer y de beber, y nos ha dado lo necesario y nos ha dado cobijo! ¡¿Pues, cuántos hay que no tienen quien cubra sus necesidades ni les dé cobijo?"
+  },
+  "5883": {
+   "hadith": "5883",
+   "version": "v1.23.0",
+   "meaning": "Oh Al-lah, en Ti me refugio del hambre, puesto que es la peor compañía, y en Ti me refugio de la traición, puesto que es la peor confidencialidad."
+  },
+  "5884": {
+   "hadith": "5884",
+   "version": "v1.23.0",
+   "meaning": "¿No te gustaría que te enseñara unas palabras que me enseñó el Mensajero de Al-lah, Él le bendiga y le dé paz, y que aunque tuvieras una deuda tan grande como una montaña, Al-lah la saldaría en tu lugar? Di: ‘Allahumma akfiní bi yalálika an harámika, wa agniní bi fadlika an man siwák’ (¡Oh Al-lah confórmame con aquello que has establecido lícito en lugar de lo has establecido ilícito; y bástame con Tu favor para poder prescindir de todos, excepto de Ti!)."
+  },
+  "5914": {
+   "hadith": "5914",
+   "version": "v1.23.0",
+   "meaning": "¡Oh, Al-lah! En Ti me refugio de la incapacidad, la pereza, la cobardía, la tacañería, la vejez, la tortura de la tumba y de la fitna (tribulación y conflicto) de la vida y la muerte."
+  },
+  "6015": {
+   "hadith": "6015",
+   "version": "v1.23.0",
+   "meaning": "\"Subbuhun quddusun,rabb al malaa’ykati wa al ruh\",(Supremamente Glorificado, Santísimo, Señor de los ángeles y el espíritu (Yibril))."
+  },
+  "6072": {
+   "hadith": "6072",
+   "version": "v1.23.0",
+   "meaning": "¡Oh Al-láh! me refugio en Ti del conflicto (fitnah) del Fuego, del castigo del Fuego y de la maldad en la riqueza y la pobreza."
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.23.0",
+   "meaning": "Que el Mensajero de Al-lah, Él le bendiga y le dé paz, cuando entraba en la mezquita decía: “Me refugio en Al-lah el Magnánimo (Audhu bi Al-lah Al-Adhim) y en Su generoso Rostro (wa bi Wayhihi Al-Karim) y su Inmemorial Dominio (wa Sultanihi al-Qadím), de Satán, el maldito (min Achaitan Ar-rayím)”."
+  },
+  "8311": {
+   "hadith": "8311",
+   "version": "v1.23.0",
+   "meaning": "¡Oh, Al-lah, Señor de Yibrail, Mikail e Israfil, Creador del cielo y de la tierra, Conocedor de todo lo visible e invisible! Tú eres el Juez en los asuntos en los que Tus siervos difieren. Guíame en relación a los asuntos en disputa de la verdad con Tu permiso, pues Tú eres Quien guía a quien quieres por el camino recto."
+  },
+  "8956": {
+   "hadith": "8956",
+   "version": "v1.23.0",
+   "meaning": "¡Oh Alah! Te pido su bien, el beneficio que tiene y el bien que Has enviado con él, y me refugio en Ti de su mal, el mal que encierra y el mal que has enviado con él."
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.23.0",
+   "meaning": "El Mensajero de Al-lah -la paz y las bendiciones de Al-lah sean con él- solía decir por la mañana: ‘¡Al-lahumma bika asbahna wa bika amsaina; wa bika nahiá wa bika namút, wa ilaika an-nushúr!’ (¡Oh Al-lah, por Ti hemos amanecido y por Ti hemos anochecido; por Ti vivimos y por Ti morimos; y a Ti seremos congregados!). Y al anochecer decía lo mismo excepto en la última parte dijo: ‘¡wa ilaikal masír!’ (Y a Ti será el retorno!)."
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.23.0",
+   "meaning": "Quien diga al oír al muecín \"Ash-hadu al-la ilaha il-la-l-lahu wahdahu la sharika lah wa anna Muhammadan ‘abduhu wa rasuluh, raditu bi-l-lahi rabba wa bi Muhammadin rasula wa bi-l islami dina\" (Atestiguo que no hay más divinidad que Al-lah, sin copartícipes, y que Muhammad es Su siervo y mensajero. Me complazco en Al-lah como Señor, en Muhammad como enviado y en el islam como religión) obtendrá el perdón de sus pecados"
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "version": "v1.23.0",
+   "meaning": "¿No te gustaría que te enseñara unas palabras que me enseñó el Mensajero de Al-lah, Él le bendiga y le dé paz, y que aunque tuvieras una deuda tan grande como una montaña, Al-lah la saldaría en tu lugar? Di: ‘Allahumma akfiní bi yalálika an harámika, wa agniní bi fadlika an man siwák’ (¡Oh Al-lah confórmame con aquello que has establecido lícito en lugar de lo has establecido ilícito; y bástame con Tu favor para poder prescindir de todos, excepto de Ti!)."
+  },
+  "mq:fasting-3": {
+   "hadith": "10110",
+   "version": "v1.23.0",
+   "meaning": "En su hogar los ayunantes han interrumpido el ayuno y los virtuosos han comido su aliment, y sobre ustedes rezan los ángeles."
+  },
+  "mq:fear-0": {
+   "hadith": "5473",
+   "version": "v1.23.0",
+   "meaning": "¡Al-lah! te ponemos al frente de sus pechos (en contra de ellos) y nos refugiamos en Ti de su mal."
+  },
+  "mq:graves-0": {
+   "hadith": "10407",
+   "version": "v1.23.0",
+   "meaning": "Di: “la paz sea con los que habitan esta morada de entre los creyentes y musulmanes. Oh Al-ah, colma con tu misericordia los que hayan perecido y los que aún están por morir. Si Al-lah quiere, seguiremos sus pasos”."
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.23.0",
+   "meaning": "Que el Mensajero de Al-lah, Él le bendiga y le dé paz, cuando entraba en la mezquita decía: “Me refugio en Al-lah el Magnánimo (Audhu bi Al-lah Al-Adhim) y en Su generoso Rostro (wa bi Wayhihi Al-Karim) y su Inmemorial Dominio (wa Sultanihi al-Qadím), de Satán, el maldito (min Achaitan Ar-rayím)”."
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.23.0",
+   "meaning": "Oh Al-lah, Señor de la humanidad, Quítale el sufrimiento (al enfermo) y cúralo, porque Tú eres el que todo lo cura."
+  },
+  "mq:sleep-3": {
+   "hadith": "6167",
+   "version": "v1.23.0",
+   "meaning": "Que el Mensajero de Al-lah, Él le bendiga y le dé paz, cuando se disponía a dormir, solía colocar su mano derecha debajo de la mejilla y después decir: “Allahumma qiní adhábika yauma tabazu ibádika” (¡Oh Allah, protégeme de Tu castigo el Día que resucites a Tus siervos!)"
+  },
+  "mq:sleep-6": {
+   "hadith": "5882",
+   "version": "v1.23.0",
+   "meaning": "¡Alabanzas para Al-lah, Aquel que nos ha dado de comer y de beber, y nos ha dado lo necesario y nos ha dado cobijo! ¡¿Pues, cuántos hay que no tienen quien cubra sus necesidades ni les dé cobijo?"
+  },
+  "mq:travel-8": {
+   "hadith": "3058",
+   "version": "v1.23.0",
+   "meaning": "Que Al-lah preserve tu religión, tus asuntos y tus obras finales."
+  },
+  "mq:wind-0": {
+   "hadith": "8956",
+   "version": "v1.23.0",
+   "meaning": "¡Oh Alah! Te pido su bien, el beneficio que tiene y el bien que Has enviado con él, y me refugio en Ti de su mal, el mal que encierra y el mal que has enviado con él."
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.23.0",
+   "meaning": "las expresiones más queridas por Al-lah son cuatro: Subhan Al-lah, Alhamduli-lah, La ilaha i-lal-lah y Al-lahu akbar; y no importa cuál pronuncias primero"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.23.0",
+   "meaning": "las expresiones más queridas por Al-lah son cuatro: Subhan Al-lah, Alhamduli-lah, La ilaha i-lal-lah y Al-lahu akbar; y no importa cuál pronuncias primero"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.23.0",
+   "meaning": "las expresiones más queridas por Al-lah son cuatro: Subhan Al-lah, Alhamduli-lah, La ilaha i-lal-lah y Al-lahu akbar; y no importa cuál pronuncias primero"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.23.0",
+   "meaning": "las expresiones más queridas por Al-lah son cuatro: Subhan Al-lah, Alhamduli-lah, La ilaha i-lal-lah y Al-lahu akbar; y no importa cuál pronuncias primero"
+  }
+ }
+}

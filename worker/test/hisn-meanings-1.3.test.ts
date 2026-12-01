@@ -177,10 +177,12 @@ describe('Hisn al-Muslim from IslamHouse (decision 15 of 1.3)', () => {
     }
     expect(hisnRow(null, 'morning:3008')).toBeNull()
     const adhkar = read('web/src/v2/daily/adhkar/Adhkar.tsx')
-    expect(adhkar).toMatch(/<HisnMeaning file=\{hisn\} k=\{`\$\{part\}:\$\{h\.id\}`\} \/>/)
-    expect(adhkar).toMatch(/<HisnMeaning file=\{hisn\} k=\{h\.id\} \/>/)
-    expect(adhkar).toMatch(/<HisnMeaning file=\{hisn\} k=\{`mq:\$\{id\}`\} \/>/)
-    expect(read('web/src/v2/daily/mawaqif/Mawaqif.tsx')).toMatch(/<HisnMeaning file=\{hisn\} k=\{`mq:\$\{sit\.id\}-\$\{cur\.index\}`\} \/>/)
+    // add-on 0072-add266: the lists and the categories ask by the same keys through DhikrSay too
+    expect(adhkar).toMatch(/<DhikrSay files=\{say\} k=\{`\$\{part\}:\$\{h\.id\}`\} \/>/)
+    expect(adhkar).toMatch(/<DhikrSay files=\{say\} k=\{h\.id\} meaning=\{!titleIsMeaning\(say, h\.id, h\)\} none=\{!\(h\.translation\?\.text && h\.translation\.lang === content\)\} \/>/)
+    // add-on 0072-add264: «أذكار المواقف» ask by the same keys through DhikrSay (the reading, then this meaning)
+    expect(adhkar).toMatch(/<DhikrSay files=\{say\} k=\{`mq:\$\{id\}`\} \/>/)
+    expect(read('web/src/v2/daily/mawaqif/Mawaqif.tsx')).toMatch(/<DhikrSay files=\{say\} k=\{`mq:\$\{sit\.id\}-\$\{cur\.index\}`\} \/>/)
     // each language its own chunk, Arabic none
     expect(read('web/src/v2/daily/adhkar/hisn.tsx')).toMatch(/import\.meta\.glob<HisnFile>\('\.\.\/\.\.\/\.\.\/\.\.\/\.\.\/data\/hisn-meanings\/\*\.json', \{ import: 'default' \}\)/)
     expect(fs.existsSync(P(DIR, 'ar.json'))).toBe(false)

@@ -2050,7 +2050,8 @@
   "tasbihUnit": "tasbihi {n}",
   "hisnLabel": "Maana ya dhikri",
   "hisnBook": "Ngome ya Muislamu",
-  "humanTr": "Imetafsiriwa na watu"
+  "humanTr": "Imetafsiriwa na watu",
+  "noApprovedTr": "Bado hakuna tafsiri iliyoidhinishwa ya dhikri hii kwa lugha yako"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Pima uelewa wako",

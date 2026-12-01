@@ -1,0 +1,51 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+ "lang": "az",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/az/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.31.0",
+   "meaning": "Allahım qəbr əzabından, cəhənnəm əzabından, həyatın və ölümün fitnəsindən və məsih dəccəlin fitnəsindən Sənə sığınıram"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.31.0",
+   "meaning": "məscidə daxil olanda belə deyərdi: “ Əuzu billəhil-Azim və bivəchihil-kərim və sultanihil-qadim, minəşşeytanir-racim"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.31.0",
+   "meaning": "Kim müəzzini eşitdikdə, \"Əşhədu əllə iləhə illallah vəhdəhu lə şərikə ləhu və ənnə Muhəmmədən əbduhu və rasuluhu, radiytu bi-Lləhi Rabbən və bi-Muhəmmədin rasulən, və bil-İsləmi dinən\" (şəhadət verirəm ki, Allahdan başqa haqq məbud yoxdur. O, təkdir və şəriki yoxdur, Muhəmməd Onun qulu və elçisidir. Mən Rəbb olaraq Allahdan, rəsul olaraq Muhəmməddən, din olaraq İslamdan razıyam) deyərsə, onun günahları bağışlanar"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.31.0",
+   "meaning": "məscidə daxil olanda belə deyərdi: “ Əuzu billəhil-Azim və bivəchihil-kərim və sultanihil-qadim, minəşşeytanir-racim"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.31.0",
+   "meaning": "Allaha ən sevimli olan dörd kəlimə vardır: Subhanallah (Allah nöqsanlardan pakdır), əlhəmdulilləh (həmd yalnız Allaha məxsusdur), ləə iləhə illəllah (Allahdan başqa ibadətə layiq ilah yoxdur), Allahu əkbər (Allah ən böyükdür). Hansıyla başlasan zərəri olmaz"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.31.0",
+   "meaning": "Allaha ən sevimli olan dörd kəlimə vardır: Subhanallah (Allah nöqsanlardan pakdır), əlhəmdulilləh (həmd yalnız Allaha məxsusdur), ləə iləhə illəllah (Allahdan başqa ibadətə layiq ilah yoxdur), Allahu əkbər (Allah ən böyükdür). Hansıyla başlasan zərəri olmaz"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.31.0",
+   "meaning": "Allaha ən sevimli olan dörd kəlimə vardır: Subhanallah (Allah nöqsanlardan pakdır), əlhəmdulilləh (həmd yalnız Allaha məxsusdur), ləə iləhə illəllah (Allahdan başqa ibadətə layiq ilah yoxdur), Allahu əkbər (Allah ən böyükdür). Hansıyla başlasan zərəri olmaz"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.31.0",
+   "meaning": "Allaha ən sevimli olan dörd kəlimə vardır: Subhanallah (Allah nöqsanlardan pakdır), əlhəmdulilləh (həmd yalnız Allaha məxsusdur), ləə iləhə illəllah (Allahdan başqa ibadətə layiq ilah yoxdur), Allahu əkbər (Allah ən böyükdür). Hansıyla başlasan zərəri olmaz"
+  }
+ }
+}

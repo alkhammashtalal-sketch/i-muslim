@@ -1,0 +1,173 @@
+{
+ "_about": "Add-on 0072-add264: the reading (pronunciation) Hisn al-Muslim prints for each of our adhkar (add-on 0072-add266: every place), in this language's edition on IslamHouse (the same item, file and version as data/hisn-meanings/es.json), verbatim, for the rows whose meaning matched. Built by scripts/ingest/islamhouse-hisn-pron.py from data/raw/staging-1.3/islamhouse-hisn (outside git).",
+ "lang": "es",
+ "source": {
+  "item": 2846934,
+  "url": "https://islamhouse.com/es/books/2846934/",
+  "title": "La fortaleza del musulmán: súplicas del Corán y la Sunnah",
+  "by": "Message of The Two Holy Mosques",
+  "file": "risala_es_hisnul_muslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/es/ih_books/single/risala_es_hisnul_muslim.pdf",
+  "version": "es24v5.0 - 10/10/2026",
+  "fetched": "2026-11-12"
+ },
+ "from": "printed",
+ "rows": {
+  "10904": {
+   "text": "(Alahuma báid beini wa beina jatayaya cama báadta beinal máshriqui wal mágrib, Alahuma náquini min jatayaya cama yunáqa az zaubul ábiadu minad danas, Alahuma igsilni min jatayaya, biz zalchi wal mai wal barad)"
+  },
+  "3104": {
+   "text": "(Alahuma báid beini wa beina jatayaya cama báadta beinal máshriqui wal mágrib, Alahuma náquini min jatayaya cama yunáqa az zaubul ábiadu minad danas, Alahuma igsilni min jatayaya, biz zalchi wal mai wal barad)"
+  },
+  "3492": {
+   "text": "Zauádakal lájut tácua, ua gáfara dámbaka, ua iássara lákal jáira jéisu ma kunta"
+  },
+  "3504": {
+   "text": "(Bismil-laji, tauák-kaltu alal-laji, ua la jaula ua la kú-uata il-la bil-laj)"
+  },
+  "3518": {
+   "text": "(Alahúmma aínni ala díkrika, ua shúkrika, ua júsni ibadátik)"
+  },
+  "4949": {
+   "text": "Jásbunal láju ua nímal uaquíl"
+  },
+  "5141": {
+   "text": "La ilaha ila lah, al azimul jalim, la ilaha ila lah, rabul arshil azim, la ilaha ila lah, rabus samauati ua rabul ardi ua rabul arshil karim.!"
+  },
+  "5431": {
+   "text": "Al jámdu lil-láji al-ladí at-amáni jáda, ua rasacaníji, min gáiri jáulin mín-ni ua la cú-ua"
+  },
+  "5473": {
+   "text": "Al-lajumma inna nay'aluka fi nujurijim, wa naudu bika min shururijim"
+  },
+  "5882": {
+   "text": "Al jamdu lil laji al ladi at amana wa sakana, wa kafana, wa awana, fa kam mimman la kafiya laju wa la m'uwi"
+  },
+  "5884": {
+   "text": "Alahúmma ikfíni bi jalálika an jarámika, wa agníni bi fádlika ámman siwák"
+  },
+  "6203": {
+   "text": "(La ilaja il-la Al-lah uajdaju la sharika laju, lajul mulku, ua lajul jamdu, ua jua ala kuli shayin kadir, la jaula ua la kuata il-la bil-lah, la ilaja il-la Al-lah, ua la nabudu il-la iyaju lajun niamatu ua lajul fadlu ua lajuz zanaul jasan, la ilaja il-la Al-lah mujlisina lajud din ua lau karijal kafirun)"
+  },
+  "65461": {
+   "text": "(Alahumma inni zalamtu nafsi zulman kaziran, wa la yagfiru ad dunuba ila anta, fagfir li magfiratan min indika warjamni, innaka anta al gafuru ar rajim)"
+  },
+  "65511": {
+   "text": "Dájaba ad-dámau uab-tál-latil urúk, ua zábatal áchru in sháa Al-láj"
+  },
+  "65527": {
+   "text": "Al-lajumma sáyiban náfian"
+  },
+  "65873": {
+   "text": "Alajumma isquina gaizan muguizan marían marían, nafian gaira darrin, áyilan gaira áyil"
+  },
+  "8294": {
+   "text": "(Aúdu billájil adím, wa bi wáshjijil carím, wa sultánijil cadím, minash shaitánir rayím)"
+  },
+  "8311": {
+   "text": "(Alahúmma rábba Yibraíla, wa Mikaíla, wa Israfíla, Fátiras samawáti wal árdi, álimal gáibi wash-shahádati ánta tajkúmu báina ibádika fíma kánu fíhi yajtalifúna, ihdíni límaj túlifa fíhi minal jákki bi-ídnika ínnaka tahdí man tasháu íla sirátin mustakím)"
+  },
+  "8956": {
+   "text": "Alahúmma ínni as-áluka jáiraha, wa jáira ma fíha, wa jáira ma úrsilat bíhi, wa aúdu bíka min shárriha, wa shárri ma fíha, wa shárri ma úrsilat bih"
+  },
+  "evening:6093": {
+   "text": "(Bismil lajil ladi la iadurru ma asmiji shai un fil ardi ua la fis samai, uajuuas samiul alim)"
+  },
+  "morning:3008": {
+   "text": "(Asbajna ua asbajal mulku lil laji, ual jamdu lil laji, la ilaja il lal laju uajdaju la sharika laju, lajul mulku ua lajul jamdu ua jua ala kul li shein kadir, rabi asaluka jeira ma fi jadal iaum ua jeira ma badaju, ua audu bika min sharri ma fi jadal iaum ua sharri ma badaju, rabi audu bika minal kasali ua suil kibari, rabi audu bika min adabin fin nari ua adabin fil kabr)"
+  },
+  "morning:5490": {
+   "text": "(Al-lajumma bika asbajna, wa bika amsaina, wa bika najya, wa bika namutu wa ilaikan nushur)"
+  },
+  "morning:5508": {
+   "text": "Subjánal láji wa bi jámdiji: ádada jálkiji, wa ridá náfsiji, wa zínata árshiji, wa midáda kalimátij"
+  },
+  "morning:6093": {
+   "text": "(Bismil lajil ladi la iadurru ma asmiji shai un fil ardi ua la fis samai, uajuuas samiul alim)"
+  },
+  "mq:adhan-0": {
+   "text": "(Wa aná áshjadu an la ilaja il-lal-laj wájdaju la sharika laju wa anna mujámmadan ábduju wa rasúluju, raditu bil-laji rabban, wa bi mujámmadin rasulan, wa bil islami dinan)"
+  },
+  "mq:calamity-0": {
+   "text": "Inna lil-laji wa inna ilaiji rayiún, Al-lajumma uyurni fi musíbati, wa ájlif li jairan minjá"
+  },
+  "mq:clothes-0": {
+   "text": "(Al lajumma laka al jamdu, anta kasautániji, asáluka min jáiriji ua jairi ma súnia laju, ua aúdu bika min shárriji ua sharri ma súnia laj)"
+  },
+  "mq:debt-0": {
+   "text": "Alahúmma ikfíni bi jalálika an jarámika, wa agníni bi fádlika ámman siwák"
+  },
+  "mq:distress-0": {
+   "text": "La ilaha ila lah, al azimul jalim, la ilaha ila lah, rabul arshil azim, la ilaha ila lah, rabus samauati ua rabul ardi ua rabul arshil karim.!"
+  },
+  "mq:fasting-2": {
+   "text": "Dájaba ad-dámau uab-tál-latil urúk, ua zábatal áchru in sháa Al-láj"
+  },
+  "mq:fasting-3": {
+   "text": "Áftara índakumus sáimun, ua ákala taámakumul abrár, ua sálat aláikumul maláika"
+  },
+  "mq:fear-0": {
+   "text": "Al-lajumma inna nay'aluka fi nujurijim, wa naudu bika min shururijim"
+  },
+  "mq:food-2": {
+   "text": "Al jámdu lil-láji al-ladí at-amáni jáda, ua rasacaníji, min gáiri jáulin mín-ni ua la cú-ua"
+  },
+  "mq:food-6": {
+   "text": "Al-lahúmma bárik lana fíhi wa zidna minh"
+  },
+  "mq:food-7": {
+   "text": "Al lájumma bárik lájum fima rasáktajum, wágfir lájum warjámjum."
+  },
+  "mq:home-1": {
+   "text": "(Bismil-laji, tauák-kaltu alal-laji, ua la jaula ua la kú-uata il-la bil-laj)"
+  },
+  "mq:iftar-0": {
+   "text": "Dájaba ad-dámau uab-tál-latil urúk, ua zábatal áchru in sháa Al-láj"
+  },
+  "mq:marriage-0": {
+   "text": "Bárakal-lahu laka, wa báraka alaika, wa yámaa bainakumá fi jair"
+  },
+  "mq:mosque-0": {
+   "text": "(Alajumma iftaj li abuába rajmátik)"
+  },
+  "mq:mosque-1": {
+   "text": "(Aúdu billájil adím, wa bi wáshjijil carím, wa sultánijil cadím, minash shaitánir rayím)"
+  },
+  "mq:pain-1": {
+   "text": "Aúdu bil láji ua kúdratiji, min sharri ma áyidu ua ujádir"
+  },
+  "mq:rain-0": {
+   "text": "Al-lajumma sáyiban náfian"
+  },
+  "mq:rain-1": {
+   "text": "Mutirna bi fádlil láji ua rájmatij"
+  },
+  "mq:sick-0": {
+   "text": "Ása'lul lájal adíma, rábbal árshil adími, an yashfíyak"
+  },
+  "mq:sleep-0": {
+   "text": "Bísmica alahuma amutu wa ajia"
+  },
+  "mq:sleep-5": {
+   "text": "Al-lahúmma ínnaka jalakta nafsí wa anta tawaffáha, laka mamátuha wa majyáha, in ajyaytáha fajfád-ha, wa in amattáha fágfir laha, Al - lahúmma inní as-áluka al áfia"
+  },
+  "mq:sleep-6": {
+   "text": "Al jamdu lil laji al ladi at amana wa sakana, wa kafana, wa awana, fa kam mimman la kafiya laju wa la m'uwi"
+  },
+  "mq:toilet-0": {
+   "text": "(Bismilá,h Alahúma íni aúdu bica minal júbzi ual jabáiz)"
+  },
+  "mq:toilet-2": {
+   "text": "(Gufrának)"
+  },
+  "mq:travel-10": {
+   "text": "Aibuna, taibuna, abiduna, li rabbina jamidún"
+  },
+  "mq:travel-8": {
+   "text": "Astáudiu Al-láha dínaka, wa amanátaka, wa jawatíma ámalik"
+  },
+  "mq:wind-0": {
+   "text": "Alahúmma ínni as-áluka jáiraha, wa jáira ma fíha, wa jáira ma úrsilat bíhi, wa aúdu bíka min shárriha, wa shárri ma fíha, wa shárri ma úrsilat bih"
+  }
+ }
+}

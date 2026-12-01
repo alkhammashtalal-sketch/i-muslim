@@ -32,6 +32,7 @@ import { deviceStorage } from '../storage/device'
 import { changesSkyOnly, homeLookOf } from '../v2/home/sky/look'
 import { moreStrings, type MoreKind } from './widget-strings-131'
 import { adhkarBlock, type WidgetAdhkar } from './widget-adhkar'
+import { loadSayFiles } from '../v2/daily/mawaqif/say-load'
 
 const DAY = 86_400_000
 const round1 = (x: number) => Math.round(x * 10) / 10
@@ -306,6 +307,7 @@ export async function buildMore(
     fasting: fastingDays(days, hijriOffset, lang),
     links: widgetLinks(lang),
     share: { url: 'imuslim://card/shareAjr' },
-    adhkar: adhkarBlock(lang),
+    // add-on 0072-add264: under each dhikr outside Arabic, how to say it and its meaning (the content language's files)
+    adhkar: adhkarBlock(lang, undefined, await loadSayFiles(content).catch(() => null)),
   }
 }

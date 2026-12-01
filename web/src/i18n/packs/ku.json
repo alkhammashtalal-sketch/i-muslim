@@ -1998,7 +1998,8 @@
   "close": "داخستن",
   "hisnLabel": "واتای زیکر",
   "hisnBook": "حصن المسلم",
-  "humanTr": "وەرگێڕانی مرۆڤ"
+  "humanTr": "وەرگێڕانی مرۆڤ",
+  "noApprovedTr": "هێشتا وەرگێڕانێکی پەسەندکراوی ئەم زیکرە بە زمانەکەت نییە"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "تێگەیشتنتان پشتڕاست بکەنەوە",

@@ -2021,7 +2021,8 @@
   "close": "Bağla",
   "hisnLabel": "Zikrin mənası",
   "hisnBook": "Müsəlmanın qalası",
-  "humanTr": "İnsanların tərcüməsi"
+  "humanTr": "İnsanların tərcüməsi",
+  "noApprovedTr": "Bu zikrin dilinizdə hələ təsdiqlənmiş tərcüməsi yoxdur"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Anlamanızı yoxlayın",

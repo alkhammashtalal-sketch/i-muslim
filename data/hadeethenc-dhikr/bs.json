@@ -1,0 +1,216 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl.",
+ "lang": "bs",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/bs/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "11300": {
+   "hadith": "11300",
+   "version": "v1.45.0",
+   "meaning": "Allahu, učini da u mome srcu bude svjetlo, i u mojim očima svjetlo, i u mojim ušima svjetlo, i s moje desne strane svjetlo, i s moje lijeve strane svjetlo, i iznad mene svjetlo, i ispod mene svjetlo, i ispred mene svjetlo, i iza mene svjetlo, i obasjaj me svjetlom!'"
+  },
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.45.0",
+   "meaning": "„Allahumme leke eslemtu, ve bike amentu, ve 'alejke tevekkeltu, ve ilejke enebtu, ve bike hasamtu. Allahumme e'uzu bi 'izzetike, la ilahe illa ente, en tudilleni, ente-l-Hajjullezi la jemutu ve-l-džinnu ve-l-insu jemutune Allahu moj, Tebi se predajem, u Tebe vjerujem, u Tebe se uzdam, Tebi se vraćam i samo se u ime Tvoje borim i parničim. Allahu moj, tražim Ti Tvojim dostojanstvom, nema boga osim Tebe, da me sačuvaš od zablude, Ti si vječno Živi, Besmrtni, a svi džini i ljudi su smrtnici"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.45.0",
+   "meaning": "Allahumme inni e'uzu bike min 'azabi-l-kabri ve min 'azabi džehenneme ve min fitneti-l-mahja ve-l-memati ve min šerri fitneti-l-mesihi-d-dedžali"
+  },
+  "3167": {
+   "hadith": "3167",
+   "version": "v1.45.0",
+   "meaning": "\"Čvrsto se držite i puno učite riječi: 'Ja zel-Dželali vel-ikram - O Uzvišeni i Plemeniti!'\""
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.45.0",
+   "meaning": "‘Allahumme e'uzu bi ridake min sehatike, ve bi mu'afatike min 'ukubetike, ve e'uzu bike minke, la uhsi senaen 'alejke, ente kema esnejte 'ala nefsike!’ (‘Zaštiti me Tvojim zadovoljstvom od Tvoje srdžbe, Tvojim oprostom od Tvoje kazne, Tobom od Tebe. Ja ne umijem izraziti svoju hvalu prema Tebi, Ti si onakav kako si Sebe pohvalio!’)"
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.45.0",
+   "meaning": "Allahu moj, tražim od Tebe uputu, bogobojaznost, suzdržanost od činjenja grijeha i nedoličnih stvari, i da budem nezavisan od ljudi"
+  },
+  "3598": {
+   "hadith": "3598",
+   "version": "v1.45.0",
+   "meaning": "Allahu dragi, Tebi se pokoravam, u Tebe vjerujem, u Tebe se uzdam, Tebi se vraćam i samo se u ime Tvoje borim i parničim! Allahu moj, utječem se Tvojim dostojanstvom i snagom, nema drugog boga osim Tebe, da me sačuvaš od zablude! Ti si vječno Živi, Besmrtni, a svi džini i ljudi su smrtnici!"
+  },
+  "5024": {
+   "hadith": "5024",
+   "version": "v1.45.0",
+   "meaning": "\"Allahu, Ti si moj oslonac i pomagač, uz Tvoju pomoć izbjegavam njihove spletke, u ime Tvoje krećem u borbu, i u Tvoje ime se borim.“"
+  },
+  "5329": {
+   "hadith": "5329",
+   "version": "v1.45.0",
+   "meaning": "\"Allahu, udalji me od lošeg ponašanja, loših djela, strasti i bolesti.\""
+  },
+  "5473": {
+   "hadith": "5473",
+   "version": "v1.45.0",
+   "meaning": "\"Allahu moj, Tebe stavljamo (kao zaštitu) pred njih i Tebi se utječemo od njihovih zala.\""
+  },
+  "5477": {
+   "hadith": "5477",
+   "version": "v1.45.0",
+   "meaning": "\"Dobra djela koja vječno ostaju: la ilahe illellahu, ve subhanallahi, vallahu ekber, vel hamdu lillahi, ve la havle ve la kuvvete illa billahi.\""
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.45.0",
+   "meaning": "Gospodaru, oprosti mi moje grijehe i moje neznanje, moj prijestup u svemu što činim, kao i ono što Ti znaš bolje od mene samog. Gospodaru, oprosti mi moje grijehe, bilo s namjerom ili u neznanju ili one koji su učinjeni u šali, a sve to imam pri sebi. Allahu, oprosti mi moje prošle i buduće grijehe, ono što sam učinio tajno i javno. Ti približavaš onoga koga hoćeš i udaljavaš onoga koga hoćeš, i Ti si nad svim moćan"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.45.0",
+   "meaning": "'Allahumme inni e'uzu bike min zevali n'imetike ve tehavvuli 'afijetike ve fudža'eti nikmetike ve džemi'i sehatike / Allahu moj, utječem Ti se od nestanka Tvoje blagodati, i od toga da se blagostanje koje daješ izmijeni, i od Tvoje iznenadne kazne, i od svake Tvoje srdžbe.'"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.45.0",
+   "meaning": "Allahumme inni e'uzu bike min galebetid-dejni, ve galebetil-'aduvvi, ve šematetil-e'adai – Allahu moj, utječem Ti se od toga da me nadvlada dug, da me nadvlada neprijatelj i od likovanja neprijatelja"
+  },
+  "5491": {
+   "hadith": "5491",
+   "version": "v1.45.0",
+   "meaning": "Allahu, kao što si uljepšao moje stvaranje, uljepšaj i moj moral."
+  },
+  "5878": {
+   "hadith": "5878",
+   "version": "v1.45.0",
+   "meaning": "Allahov Poslanik, sallallahu alejhi ve sellem, bi učio: \"Gospodaru, zaštiti me od nemoći i lijenosti, škrtosti, duboke starosti i kazne u kaburu. Gospodaru, dušu mi nadahni bogobojaznošću i od grijeha je očisti, jer samo je Ti od grijeha možeš očistiti; Ti si njen zaštitnik i njeno utočište! Gospodaru, utječem Ti se od beskorisnog znanja, neskrušenog srca, nezasitne duše i dove koju Ti ne primaš.\""
+  },
+  "5882": {
+   "hadith": "5882",
+   "version": "v1.45.0",
+   "meaning": "Hvaljen neka je Allah Koji nas je nahranio i napojio, zaštitio i utočište nam dao. Koliko je onih koji nemaju ni zaštitnika ni utočišta!"
+  },
+  "5883": {
+   "hadith": "5883",
+   "version": "v1.45.0",
+   "meaning": "\"Gospodaru moj, utječem Ti se od gladi, doista je ona loš sudrug; i utječem Ti se od hijaneta (izdaje i pronevjere), doista je ona loša pratnja.\""
+  },
+  "5884": {
+   "hadith": "5884",
+   "version": "v1.45.0",
+   "meaning": "Reci: 'Allahummekfini bi halalike 'an haramike ve agnini bi fadlike 'an men sivake /Allahu moj, učini mi dovoljnim ono što je dozvoljeno (halal) da ne posegnem za onim što je zabranjeno (haramom), i učini me Svojom dobrotom neovisnim od bilo koga drugog osim Tebe.'"
+  },
+  "5914": {
+   "hadith": "5914",
+   "version": "v1.45.0",
+   "meaning": "\"Gospodaru, utječem Ti se od nemoći, lijenosti, straha, duboke starosti i škrtosti, i utječem Ti se od kazne u kaburu i iskušenja u životu i poslije smrti.\""
+  },
+  "6015": {
+   "hadith": "6015",
+   "version": "v1.45.0",
+   "meaning": "Subbuhun Kuddusun, Rabbul-mela'iketi ver-ruh (Sveti i Slavljeni, Gospodar meleka i Džibrila)."
+  },
+  "6072": {
+   "hadith": "6072",
+   "version": "v1.45.0",
+   "meaning": "\"Gospodaru moj, zaštiti me od iskušenja Džehennema, kazne u njemu, i zla bogatstva i siromaštva.\""
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.45.0",
+   "meaning": "kada bi ulazio u džamiju učio: \"Utječem se Allahu Veličanstvenom, Njegovom licu plemenitom i Njegovoj oduvijek postojećoj vlasti, protiv šejtana prokletog"
+  },
+  "8311": {
+   "hadith": "8311",
+   "version": "v1.45.0",
+   "meaning": "Allahumme Rabbe Džebraile ve Mikaile ve Israfile, fatires-semavati vel-erd, 'alimel-gajbi veš-šehadeti. Ente tahkumu bejne 'ibadike fi ma kanu fihi jahtelifun. Ihdini lima-htulife fihi minel-hakki bi iznike. Inneke tehdi men teša'u ila siratin mustekim - Allahu moj, Gospodaru Džebraila, i Mikaila i Israfila, Stvaratelju nebesa i Zemlje, Znalče skrivenog i vidljivog, Ti sudiš među robovima Svojim u pitanjima u kojima se oni razilaze. Razluči mi istinu od neistine, jer samo Ti na Pravi put upućuješ onoga koga Ti hoćeš."
+  },
+  "8956": {
+   "hadith": "8956",
+   "version": "v1.45.0",
+   "meaning": "Aiša, radijallahu anha, prenosi da je Allahov Poslanik, sallallahu alejhi ve sellem, učio ovu dovu kada zapuše vjetar: „Gospodaru, ja Te molim za dobro ovoga vjetra, za dobro koje nosi i za dobro s kojim je poslan, a utječem Ti se od njegovog zla, zla koje nosi i zla sa kojim je poslan.“ (Muslim)"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.45.0",
+   "meaning": "Allahumme bike asbahna ve bike emsejna ve bike nahja ve bike nemutu ve ilejken-nušur – Allahu, Ti daješ da osvanemo, Ti daješ da omrknemo, Ti daješ da živimo, Ti daješ da umiremo, i Tebi se vraćamo)"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.45.0",
+   "meaning": "Ko kaže kada čuje mujezina sljedeće riječi: 'Ešhedu en la ilahe illallahu wahdehu la šerike lehu, we enne Muhammeden 'abduhu we resuluhu, raditu billahi rabben we bi Muhammedin resulen we bil islami dinen' (Svjedočim da nema istinskog boga mimo Allaha, jedinog koji nema saučesnika i da je Muhammed Njegov rob i poslanik. Zadovoljan sam Allahom kao Gospodarom, Muhammedom kao poslanikom i islamom kao vjerom), biće mu oprošteni grijesi"
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "version": "v1.45.0",
+   "meaning": "Reci: 'Allahummekfini bi halalike 'an haramike ve agnini bi fadlike 'an men sivake /Allahu moj, učini mi dovoljnim ono što je dozvoljeno (halal) da ne posegnem za onim što je zabranjeno (haramom), i učini me Svojom dobrotom neovisnim od bilo koga drugog osim Tebe.'"
+  },
+  "mq:fasting-3": {
+   "hadith": "10110",
+   "version": "v1.45.0",
+   "meaning": "\"Neka se kod vas iftare postači i neka vašu hranu jedu pobožni i neka za vas istigfar čine meleki!\""
+  },
+  "mq:fear-0": {
+   "hadith": "5473",
+   "version": "v1.45.0",
+   "meaning": "\"Allahu moj, Tebe stavljamo (kao zaštitu) pred njih i Tebi se utječemo od njihovih zala.\""
+  },
+  "mq:graves-0": {
+   "hadith": "10407",
+   "version": "v1.45.0",
+   "meaning": "Reci: \"Es-selamu 'ala ehlid-dijari minel-mu'minine vel-muslimine, ve jerhamullahul-mustakdimine minna vel-muste'hirine, ve inna inša Allahu bikum lelahikun - Neka je mir i spas na vjernike muslimane koji su u ovom mezarju! Neka se Allah smiluje onima koji su prije kao i onima koji će poslije u njega doći. I mi ćemo vam se kad Allah htjedne pridružiti!\""
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.45.0",
+   "meaning": "kada bi ulazio u džamiju učio: \"Utječem se Allahu Veličanstvenom, Njegovom licu plemenitom i Njegovoj oduvijek postojećoj vlasti, protiv šejtana prokletog"
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.45.0",
+   "meaning": "'Ezhibil-be'se, rabben-nasi, vešfi, enteš-šafi la šifae illa šifauke, šifaen la jugadiru sekama (Otkloni tegobu, Gospodaru ljudi, izliječi, Ti liječiš, nema lijeka osim Tvoga, izliječi lijekom poslije koga nema bola).'"
+  },
+  "mq:sleep-3": {
+   "hadith": "6167",
+   "version": "v1.45.0",
+   "meaning": "Allahov Poslanik, sallallahu alejhi ve sellem, kada bi htio spavati stavio bi svoju desnu ruku ispod obraza a zatim bi rekao: \"Allahu moj, sačuvaj me Tvoje kazne na dan kada budeš proživio Svoje robove.\""
+  },
+  "mq:sleep-6": {
+   "hadith": "5882",
+   "version": "v1.45.0",
+   "meaning": "Hvaljen neka je Allah Koji nas je nahranio i napojio, zaštitio i utočište nam dao. Koliko je onih koji nemaju ni zaštitnika ni utočišta!"
+  },
+  "mq:travel-8": {
+   "hadith": "3058",
+   "version": "v1.45.0",
+   "meaning": "\"Povjeravam tvoju vjeru, tvoje emanete i završetak tvojih djela Uzvišenom Allahu.\""
+  },
+  "mq:wind-0": {
+   "hadith": "8956",
+   "version": "v1.45.0",
+   "meaning": "Aiša, radijallahu anha, prenosi da je Allahov Poslanik, sallallahu alejhi ve sellem, učio ovu dovu kada zapuše vjetar: „Gospodaru, ja Te molim za dobro ovoga vjetra, za dobro koje nosi i za dobro s kojim je poslan, a utječem Ti se od njegovog zla, zla koje nosi i zla sa kojim je poslan.“ (Muslim)"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.45.0",
+   "meaning": "Najdraži govor Allahu su četiri riječi, bez obzira kojom od njih započeo: subhanallah, elhamdulillah, la ilahe illallah i Allahu ekber"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.45.0",
+   "meaning": "Najdraži govor Allahu su četiri riječi, bez obzira kojom od njih započeo: subhanallah, elhamdulillah, la ilahe illallah i Allahu ekber"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.45.0",
+   "meaning": "Najdraži govor Allahu su četiri riječi, bez obzira kojom od njih započeo: subhanallah, elhamdulillah, la ilahe illallah i Allahu ekber"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.45.0",
+   "meaning": "Najdraži govor Allahu su četiri riječi, bez obzira kojom od njih započeo: subhanallah, elhamdulillah, la ilahe illallah i Allahu ekber"
+  }
+ }
+}

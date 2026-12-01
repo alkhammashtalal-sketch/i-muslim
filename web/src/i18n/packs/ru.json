@@ -2022,7 +2022,8 @@
   "tasbihUnit": "тасбих: {n}",
   "hisnLabel": "Смысл зикра",
   "hisnBook": "Крепость мусульманина",
-  "humanTr": "Перевели люди"
+  "humanTr": "Перевели люди",
+  "noApprovedTr": "Признанного перевода этого зикра на вашем языке пока нет"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Проверьте своё понимание",
