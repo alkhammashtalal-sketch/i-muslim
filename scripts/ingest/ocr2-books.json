@@ -69,5 +69,14 @@
     ],
     "entered": false,
     "note": "Nastaliq: on two test pages neither tesseract (urd) nor EasyOCR (ur) nor Surya (ur) read one line alike (0 of 30 and 0 of 32), and neither engine's reading was right letter for letter; the other Urdu files (ur_Hisnul_Muslim.pdf, risala 2846918) are Nastaliq too. Not entered."
+  },
+  "lg": {
+    "file": "lg/lg_hisn_muslim.pdf",
+    "engineA": "Latin (tessdata_best script/Latin)",
+    "engineB": "vision:en-US",
+    "arabic": "vision",
+    "flags": [],
+    "queue": "inv269 scan-queue.md",
+    "note": "Luganda has no tessdata_best model; the Latin-script model reads its letters. IslamHouse record from inv269's item-1594.json, in staging MANIFEST-add269.json."
   }
 }

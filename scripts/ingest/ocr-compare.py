@@ -77,6 +77,10 @@ def key(t):
         for seq, ch in (('ണ്\u200d', 'ൺ'), ('ന്\u200d', 'ൻ'), ('ര്\u200d', 'ർ'), ('ല്\u200d', 'ൽ'), ('ള്\u200d', 'ൾ'), ('ക്\u200d', 'ൿ')):
             t = t.replace(seq, ch)
         t = re.sub('\u0d4d\u200c(?=[\\s,.;:!?)\\]]|$)', '\u0d4d', t)
+    if lang in ('lg', 'vi'):
+        # the apostrophe of elision (Luganda «n’», Vietnamese readings «a’») printed curly; one engine writes it straight:
+        # the same mark, written as the page prints it
+        t = t.replace("'", '’')
     if lang == 'ta':
         # a ZWNJ after the Tamil pulli (one engine writes «நூல்\u200c»): Tamil joins no letters there, so the page is the same
         t = t.replace('\u0bcd\u200c', '\u0bcd')

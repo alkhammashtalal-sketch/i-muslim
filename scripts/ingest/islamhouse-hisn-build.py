@@ -351,6 +351,7 @@ OCR2_ENGINES = {
     'ml': TESS.format('mal') + ' and Surya 0.4.15 (ml), line by line, add-on 0072-add269',
     'yo': TESS.format('yor') + ' and EasyOCR 1.7.2 (latin_g2), line by line, add-on 0072-add269',
     'vi': "the edition's PDF text layer and macOS Vision (vi-VT), line by line, add-on 0072-add269",
+    'lg': TESS.format('Latin script') + ' and macOS Vision (en-US), line by line, add-on 0072-add269',
 }
 
 # Each language: the edition (IslamHouse item and file) and how its translation paragraph sits after the Arabic.
@@ -420,6 +421,10 @@ LANGS = {
     # ml: 1083 (its PDF), the Malayalam after the Arabic to the reference in [ ] that closes it (its own numbering)
     'ml': {'item': 1083, 'file': 'ml_Muslim_bastion.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['ml'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'num': None, 'ocr': True,
            'end': r'\]\s*\.?$', 'tail': r'\s*\[[^\[\]]*\]\s*\.?$', 'limit': 12},
+    # add-on 0072-add269 (inv269's later queue): Luganda 1594 (pages of images): «N - ((Arabic))», «N - ((transliteration))»,
+    # «Amakulu:» and the meaning in one bracket «( … )»; N the Arabic original's where Vision keeps it
+    'lg': {'item': 1594, 'file': 'lg_hisn_muslim.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['lg'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'ocr': True,
+           'num': r'^\W{0,3}([٠-٩\d]{1,3})\s*[-–]', 'start': r'^\((?!\()', 'balanced': '()', 'unwrapOuter': '()', 'limit': 40},
     # add-on 0072-add269: Vietnamese 193987, each meaning a footnote of its reading («1 Ý nghĩa: (…)»), read by two engines
     'vi': {'item': 193987, 'file': 'vi-hisn-almuslim.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['vi'], 'pick': 'foot-meaning', 'skeleton': True, 'num': None, 'ocr': True,
            'footRef': r'[”"]\s*\((\d{1,2})\)', 'footNote': r'^%s\s*Ý\s*nghĩa\s*:', 'numPrefix': r'^\d{1,2}\s*Ý\s*nghĩa\s*:\s*', 'by': 'MÁCH ZÊN (Abu Hisaan Ibnu Ysa), Văn phòng Al-Rabwah'},
@@ -586,6 +591,14 @@ def ocr_para(cfg, lines, b, blocks_start, limit=40):
         elif cfg.get('stop') and hit(cfg['stop'], i, l):
             break
         idx.append(i)
+        if cfg.get('balanced'):
+            # (Luganda) the meaning is one bracket «( … )» with brackets inside it: it ends where they balance
+            o, c = cfg['balanced']
+            depth = sum(lines[x].count(o) - lines[x].count(c) for x in idx)
+            if depth <= 0 and lines[idx[0]].strip().startswith(o) and hit(re.escape(c) + r'\s*\.?$', i, l):
+                USED[idx[0]] = idx
+                return idx[0], ' '.join(lines[x].strip() for x in idx)
+            continue
         if cfg.get('end') and (hit(cfg['end'], i, l) or (cfg.get('endFn') and i in FN)):
             USED[idx[0]] = idx
             t = ' '.join(lines[x].strip() for x in idx)
@@ -747,6 +760,12 @@ def clean(cfg, raw):
             # a footnote mark OCR read as «?», «*», «!» or «%» after the closing quotation mark
             t = re.sub(r'(?<=[»”"])\s*[?*\'!%$#&¹²³\d]+\s*$', '', t).strip()
             t = re.sub(r'(?<=[।.!])\s*[?*\'%$#&¹²³]+\s*$', '', t).strip()
+        if cfg.get('unwrapOuter'):
+            # (Luganda) the meaning's own bracket round the whole of it, with brackets inside: the outer pair only
+            o, c = cfg['unwrapOuter']
+            m2 = re.fullmatch(re.escape(o) + r'(.*)' + re.escape(c) + r'\s*\.?', t, re.S)
+            if m2 and t.count(o) == t.count(c):
+                t = m2.group(1).strip()
         # a paragraph the edition sets in brackets or quotation marks as a whole, with the full stop after them
         m = re.fullmatch(r'[(«“"]([^()«»“”"]*)[)»”"]+\s*[.,]?', t)
         if m:
@@ -1016,9 +1035,11 @@ def build(lang, cfg, E, dump=False):
                     print('  WAITING', e['key'], [x['id'] for x in waiting])
                 continue
             ACCEPTED.setdefault(lang, {})[e['key']] = [x['id'] for x in st]
-        if (conf is not None or ocr2 is not None) and not re.search(r'[.!?।॥»”"\)]$', text):
+        if (conf is not None or ocr2 is not None) and not cfg.get('balanced') and not re.search(r'[.!?।॥»”"\)]$', text):
             # an OCR'd translation that stops mid-sentence (a line or a page lost): left out
             misses['OCR text ends mid-sentence'] += 1
+            if dump:
+                print('  MIDSENT', e['key'], text[-80:])
             continue
         if cfg.get('kit'):
             text = respace(os.path.join(STAGE, lang, cfg['file']), text)
@@ -1100,6 +1121,11 @@ if __name__ == '__main__':
     if os.path.exists(m216):
         m2 = json.load(open(m216))
         items.update({(i['lang'], i['id']): dict(i, fetched=m2['fetched']) for i in m2['items']})
+    # add-on 0072-add269: an item of inv269's later queue, its IslamHouse record beside its file (item-<id>.json)
+    m269 = os.path.join(STAGE, 'MANIFEST-add269.json')
+    if os.path.exists(m269):
+        m3 = json.load(open(m269))
+        items.update({(i['lang'], i['id']): dict(i, fetched=m3['fetched']) for i in m3['items']})
     if only:
         manifest = m2
     report = {'built': manifest['fetched'], 'entries': len(E), 'langs': {}}
