@@ -20,7 +20,11 @@ const { createWorker } = require(process.env.TESSERACT_JS || 'tesseract.js')
     const page = Number(path.basename(img).replace(/\D/g, ''))
     if (done.has(page)) continue
     const { data } = await worker.recognize(img)
-    const H = data.imageSize?.height || (data.blocks?.[0]?.bbox?.y1 ?? 1)
+    // the page's own size, from the PNG header (tesseract.js does not return it)
+    const hdr = fs.readFileSync(img).subarray(16, 24)
+    const Wd = hdr.readUInt32BE(0), H = hdr.readUInt32BE(4)
+    // add-on 0072-add269: each line's box as fractions of the page (x0, y0, x1, y1), to set it against a second engine's
+    const box = (b) => [b.x0 / Wd, b.y0 / H, b.x1 / Wd, b.y1 / H].map((v) => Math.round(v * 10000) / 10000)
     const lines = []
     for (const b of data.blocks ?? [])
       for (const p of b.paragraphs ?? [])
@@ -28,7 +32,7 @@ const { createWorker } = require(process.env.TESSERACT_JS || 'tesseract.js')
           // the confidences of the words with letters: a quotation mark or a footnote mark alone is not a word read
           const ws = (l.words ?? []).filter((w) => /\p{L}/u.test(w.text))
           if (!ws.length) continue
-          lines.push({ top: l.bbox.y0 / H, text: l.text.replace(/\n$/, ''), min: Math.min(...ws.map((w) => w.confidence)), mean: ws.reduce((a, w) => a + w.confidence, 0) / ws.length, words: ws.map((w) => [w.text, Math.round(w.confidence)]) })
+          lines.push({ top: l.bbox.y0 / H, box: box(l.bbox), text: l.text.replace(/\n$/, ''), min: Math.min(...ws.map((w) => w.confidence)), mean: ws.reduce((a, w) => a + w.confidence, 0) / ws.length, words: ws.map((w) => [w.text, Math.round(w.confidence)]) })
         }
     fs.appendFileSync(out, JSON.stringify({ page, lines }) + '\n')
   }
