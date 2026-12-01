@@ -57,6 +57,13 @@ for (const lang of LANGS)
       await quiet(page, [])
       await page.goto(`/mawaqif/${sit}?lang=${lang}`)
       const m = page.locator('.mq-card').getByTestId(`hisn-${mq}`)
+      // the page shows one item at a time: «next» until the item's meaning is on it
+      await expect(page.locator('.mq-card')).toBeVisible()
+      for (let n = 0; n < 16 && !(await m.count()); n++) {
+        const next = page.getByTestId('mq-next')
+        if (!(await next.count())) break
+        await next.click()
+      }
       await expect(m.locator('.txt')).toHaveText(file.rows[mq].text)
       await expect(m.getByTestId('hisn-credit').first()).toHaveAttribute('href', file.source.url)
       await m.scrollIntoViewIfNeeded()
