@@ -210,3 +210,25 @@ describe('the Fajr ids', () => {
     expect(shortId('fajr', 'egypt')).toBe('adhan-fajr-short--egypt')
   })
 })
+
+describe('«مطلع أذان الفجر» (Talal 1 Dec 03:03, decision 411 item 1)', () => {
+  it('Fajr’s short choice is named for Fajr in every language; every other prayer keeps «مطلع الأذان»', async () => {
+    const { modeLabel } = await import('../../web/src/native/AdhanSettings')
+    const { ADHAN_TEXT } = await import('../../web/src/native/adhan-strings')
+    const { BASE_LANGS, PACK_LANGS, INTERFACE_LANGS } = await import('../../shared/langs')
+    expect(ADHAN_TEXT.ar.fajrShort).toBe('مطلع أذان الفجر')
+    for (const l of BASE_LANGS) {
+      const t = ADHAN_TEXT[l]
+      expect(modeLabel(t, 'fajr', 'short'), l).toBe(t.fajrShort)
+      expect(t.fajrShort, l).not.toBe(t.modes.short)
+      for (const p of PRAYERS.filter((x) => x !== 'fajr')) expect(modeLabel(t, p, 'short'), `${l} ${p}`).toBe(t.modes.short)
+      expect(modeLabel(t, 'fajr', 'full'), l).toBe(t.modes.full)
+    }
+    for (const l of PACK_LANGS) {
+      const pack = JSON.parse(read(`web/src/i18n/packs/${l}.json`))['web/src/native/adhan-strings.ts#ADHAN_TEXT'] as Record<string, string>
+      expect(pack.fajrShort, l).toBeTruthy()
+      expect(pack.fajrShort, l).not.toBe(pack['modes.short'])
+    }
+    expect(BASE_LANGS.length + PACK_LANGS.length).toBeGreaterThanOrEqual(INTERFACE_LANGS.length)
+  })
+})

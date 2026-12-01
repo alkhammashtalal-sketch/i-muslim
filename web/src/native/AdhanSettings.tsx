@@ -28,6 +28,11 @@ export function offeredModes(m: SoundManifest, prayer: Prayer, os: 'ios' | 'andr
   return ADHAN_MODES.filter((x) => (x === 'full' ? z.some((y) => usable(m, fullId(prayer, y), os)) : x === 'short' ? z.some((y) => usable(m, shortId(prayer, y), os)) : true))
 }
 
+/** A mode's name in a prayer's row: Fajr's short clip is «مطلع أذان الفجر», since it carries «الصلاة خير من النوم»
+ *  (add-on 0072-add267 §1, Talal 1 Dec 03:03); every other row keeps «مطلع الأذان». */
+export const modeLabel = (t: (typeof ADHAN_TEXT)['ar'], prayer: Prayer, mode: AdhanMode): string =>
+  prayer === 'fajr' && mode === 'short' ? t.fajrShort : t.modes[mode]
+
 /** The voice's label without its name (CLAUDE.md §14: no person's name; a system voice is called by one): «رجل ١ · محسّن». */
 export function voiceLabels(voices: DeviceVoice[], t: (typeof ADHAN_TEXT)['ar'], lang: Lang): { id: string; label: string }[] {
   const seen: Record<string, number> = {}
@@ -217,7 +222,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
           onPick={(x) => pickMode(p, x as AdhanMode)}
           preview={t.preview}
           stopPreview={t.stopPreview}
-          rows={modes.map((x) => ({ value: x, label: t.modes[x], testid: `${id}-mode-${x}`, hearing: hearing(x), ...(listenOf(p, x) ? { listen: () => void preview(p, x) } : {}) }))}
+          rows={modes.map((x) => ({ value: x, label: modeLabel(t, p, x), testid: `${id}-mode-${x}`, hearing: hearing(x), ...(listenOf(p, x) ? { listen: () => void preview(p, x) } : {}) }))}
         />
         {(shown === 'full' || shown === 'short') && places.length > 0 && (
           <>
@@ -310,7 +315,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
               <span className="row-label" id={`adhan-${p}-label`}>
                 {prayerName(lang, p)}
               </span>
-              <span className="adhan-now">{t.modes[offeredModes(m, p, nos).includes(mode) ? mode : 'system']}</span>
+              <span className="adhan-now">{modeLabel(t, p, offeredModes(m, p, nos).includes(mode) ? mode : 'system')}</span>
             </button>
             {isOpen && panel(p)}
           </div>
