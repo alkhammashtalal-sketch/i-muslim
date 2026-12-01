@@ -90,6 +90,12 @@ describe('the wird, the khatma and the fasting days (add246 §2.3)', () => {
       expect(l.name).not.toMatch(/\n/)
     }
   })
+
+  it('the library shortcut reads «المكتبة» as the home tile does, not «مكتبة العقيدة» (decision 432 (1))', () => {
+    const name = (lang: 'ar' | 'en') => more.widgetLinks(lang).find((l) => l.id === 'books')!.name
+    expect(name('ar')).toBe('المكتبة')
+    expect(name('en')).toBe('Library')
+  })
 })
 
 describe('the weather the widget starts from, and its look', () => {

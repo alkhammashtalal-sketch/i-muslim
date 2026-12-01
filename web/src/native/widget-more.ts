@@ -23,6 +23,7 @@ import { QUDSI } from '../v2/home/qudsi/strings-qudsi'
 import { creditText } from '../v2/home/sky/weather-credit'
 import { keptHours, type Weather } from '../v2/home/sky/weather'
 import { HOME } from '../v2/home/strings'
+import { STRINGS } from '../i18n'
 import { HOME_CARDS } from '../v2/home/yourday/strings'
 import { portions } from '../v2/reading/meta'
 import { duePages } from '../quran/mushaf/hifz-keys'
@@ -234,6 +235,7 @@ export function widgetLinks(lang: Lang): WidgetLink[] {
   const T = TODAY[lang] ?? TODAY.en
   const S = SHORTCUTS[lang] ?? SHORTCUTS.en
   const H = HOME[lang] ?? HOME.en
+  const U = STRINGS[lang] ?? STRINGS.en
   const lesson = (id: 'prayer' | 'wudu') => (hasLesson(id) ? (LESSONS[id].title[lang] ?? LESSONS[id].title.en) : null)
   const one = (s: string) => s.replace(/\s*\n\s*/g, ' ')
   const links: (WidgetLink | null)[] = [
@@ -242,7 +244,8 @@ export function widgetLinks(lang: Lang): WidgetLink[] {
     lesson('wudu') ? { id: 'wuduLesson', name: S.wuduLesson, url: 'imuslim://today/lesson/wudu', symbol: 'drop' } : null,
     { id: 'ask', name: S.ask, url: 'imuslim://ask', symbol: 'text.bubble' },
     { id: 'quran', name: S.quran, url: 'imuslim://quran', symbol: 'book' },
-    { id: 'books', name: one(H.aqeedah), url: 'imuslim://books', symbol: 'books.vertical' },
+    // «المكتبة», the 32-language word the home tile uses (Home.tsx, decision 432 (1)), not «مكتبة العقيدة»
+    { id: 'books', name: one(U.navLibrary), url: 'imuslim://books', symbol: 'books.vertical' },
     { id: 'starter', name: one(H.starterTitle).split(/[?؟]/)[0] + (lang === 'ar' || lang === 'ur' ? '؟' : '?'), url: 'imuslim://start/islam', symbol: 'sparkles' },
     { id: 'times', name: T.tools.times, url: 'imuslim://today/times', symbol: 'clock' },
   ]
