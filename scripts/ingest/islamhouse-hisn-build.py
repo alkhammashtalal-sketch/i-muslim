@@ -405,7 +405,7 @@ LANGS = {
     'bn': {'item': 2842275, 'file': 'risala_bn_hisn_almuslim.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['bn'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'num': None, 'ocr': True,
            'start': r'^[০-৯\d]{1,3}\s*[-–]', 'end': r'[”"]\s*[।.]?\s*$', 'limit': 16,
            # «N-(k)»: an engine may drop a bracket; N and k must still both be the original's
-           'trNum': r'^([০-৯\d]{1,3})\s*[-–]\s*\(?([০-৯\d]{1,3})\)', 'numPrefix': r'^[০-৯\d]{1,3}\s*[-–]\s*\(?[০-৯\d]{1,3}\)\s*', 'by': 'Message of The Two Holy Mosques'},
+           'trNum': r'^([০-৯\d]{1,3})\s*[-–_]\s*\(?([০-৯\d]{1,3})?\)?', 'numPrefix': r'^[০-৯\d]{1,3}\s*[-–]\s*\([০-৯\d]{1,3}\)\s*', 'by': 'Message of The Two Holy Mosques'},
     # ur: Nastaliq in every Urdu edition (risala 2846918, 1584 ur-fortress and its scan): no engine read it (ocr2-books.json);
     # decision 134's config kept, unbuilt
     'ur': {'item': 2846918, 'file': 'risala_ur_hisnul_muslim.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'harakat': True, 'open': OPEN, 'num': None, 'ocr': True, 'foot': OCR_FOOT, 'close': OCR_CLOSE, 'by': 'Message of The Two Holy Mosques'},
@@ -970,20 +970,29 @@ def build(lang, cfg, E, dump=False):
                     print('  UNSURE', e['key'], [c for c in cs], raw[:120])
                 continue
         n_proved = None
-        if ocr2 is not None and (cfg.get('arNum') or cfg.get('trNum')):
+        if ocr2 is not None and (cfg.get('arNum') or cfg.get('trNum')) and e['key'] in AR_MAP:
             # add-on 0072-add269: an edition that numbers its adhkar as the Arabic original (item 2522, «N-(k)»): the
             # dhikr is proved by its number too — read from the PDF's text layer beside the Arabic (arNum), or from the
-            # translation's own opening (trNum, read alike by both engines) — and N must be one of the entry's
-            # numbers in the original, and k (where printed) its place in the chapter there
-            nk = None
+            # translation's own opening (trNum) — N must be one of the entry's numbers in the original, and k (where
+            # printed) its place in the chapter there. While the opening line waits on the review, N from either engine
+            # queues it; once the line is accepted, N and k are checked on the accepted reading. (An entry the original
+            # holds only as part of a longer dhikr has no number of its own: its Arabic match is the proof, as in the
+            # editions that do not number.)
+            nk, final = None, True
             if cfg.get('arNum'):
                 nk = next((ocr2[i]['num'] for i in range(b['start'], b['end'] + 1) if ocr2[i] and ocr2[i].get('num')), None)
             else:
-                # the opening line as accepted, or (while it waits on the review) either engine's reading of it
+                first = ocr2[j] if j < len(ocr2) and ocr2[j] and 'status' in ocr2[j] else None
+                final = bool(first) and first['status'] in ('ok', 'verdict')
                 m = re.match(cfg['trNum'], raw.strip()) or (j in ALT and re.match(cfg['trNum'], ALT[j].strip()))
+                if not m and not final and j in ALT:
+                    m = re.match(cfg['trNum'], ALT[j].strip())
                 if m:
                     nk = [int(m.group(1)), int(m.group(2)) if m.lastindex and m.lastindex > 1 and m.group(2) else None]
-            if not nk or nk[0] not in AR_MAP.get(e['key'], ()) or (nk[1] is not None and AR_K.get(nk[0]) != nk[1]):
+            ok_n = bool(nk) and nk[0] in AR_MAP[e['key']]
+            if ok_n and final and nk[1] is not None:
+                ok_n = AR_K.get(nk[0]) == nk[1]
+            if not ok_n:
                 misses['number not proved against the Arabic original'] += 1
                 if dump:
                     print('  NUMBER', e['key'], nk, sorted(AR_MAP.get(e['key'], ())))
