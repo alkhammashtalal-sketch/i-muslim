@@ -26,7 +26,55 @@ BN_REF = r'’[^’]*$'
 BOOKS = [
     # Bengali 2838069 «মুমিনের দু‘আ» (DOCX): the Arabic, then the meaning in ‘…’ with its reference after it
     {'lang': 'bn', 'item': 2838069, 'pick': 'prefix:‘', 'num': None, 'mustEnd': r'’', 'lead': r'^‘\s*', 'tail': BN_REF},
+    # Spanish 324616 «Magníficas Reliquias» (DOC): the Arabic, the reading in “…”, then the meaning in “…”, its source
+    # in [ ] after it at times («[Muslim]»): the source left out
+    {'lang': 'es', 'item': 324616, 'pick': 'after-translit', 'num': None, 'tail': r'\s*\[[^\[\]]{1,80}\]\s*\.?$', 'rewrap': True},
+    # Read and left out (add-on 0072-add269): «The Prophet's daily sunnahs and adhkar» (السنن والأذكار اليومية; bs 2829803,
+    # am 2829868, bn 2829839, de 2829802) sets «N “meaning” (source)» before the Arabic, but the last quotation before a
+    # dhikr is at times a grading or an ayah, and the Amharic one runs its reading into the meaning: no rule is sure.
+    # «Ṣaḥīḥ reporting in supplication» (doa-<lang>.pdf, 2836xxx, ~20 languages) runs its notes into the meaning
+    # without a mark («It is a supplication which to be said in prostration»): not taken either.
 ]
+
+_quote_before = hb.quote_before
+JOIN = {'sep': ''}
+
+
+def quote_before(lines, b, blocks):
+    """hb.quote_before with the book's lines joined by a space (a language with spaces between words): the same text,
+    its line breaks read as the spaces they are."""
+    if JOIN['sep'] == '':
+        return _quote_before(lines, b, blocks)
+    prev = max((x['end'] for x in blocks if x['end'] < b['start']), default=-1)
+    keep, skip = [], False
+    for j in range(prev + 1, b['start']):
+        l = lines[j].strip()
+        if hb.PAGE.match(l):
+            skip = False
+            continue
+        if skip:
+            continue
+        if not l:
+            skip = True
+            continue
+        if hb.PNUM.match(l):
+            continue
+        keep.append((j, l))
+    text = ' '.join(l for _, l in keep)
+    qs = list(re.finditer(r'“([^“”]+)”', text))
+    if not qs:
+        return None
+    q = qs[-1]
+    pos, at = 0, keep[0][0]
+    for j, l in keep:
+        if pos + len(l) + 1 > q.start():
+            at = j
+            break
+        pos += len(l) + 1
+    return at, re.sub(r'\s+', ' ', q.group(1)).strip()
+
+
+hb.quote_before = quote_before
 
 
 def ensure_file(b):
@@ -49,7 +97,13 @@ def main():
         if dump and key != dump:
             continue
         man = ensure_file(b)
+        JOIN['sep'] = b.get('join', '')
         rows, misses = hb.build(b['lang'], b, E, dump=bool(dump))
+        if b['lang'] in hb.LEX:
+            # a Latin-letter language: the meaning has the language's own small words (a reading or a narration has few)
+            for k in [k for k, v in rows.items() if hb.lex_score(b['lang'], v['text']) < 0.1]:
+                del rows[k]
+                misses['not in the language (its small words)'] += 1
         it = next(x for x in cat['langs'][b['lang']]['items'] if x['id'] == b['item'])
         report['books'][key] = {'title': it['title'], 'matched': len(rows), 'of': len(E), 'notTaken': dict(misses)}
         print(key, len(rows), 'of', len(E), dict(misses))
@@ -69,9 +123,11 @@ def main():
         smp = samples.setdefault(lang, [])
         tr = [p['title'] for p in it['prepared_by'] if p['kind'] == 'translator' and p.get('title')]
         pub = [p['title'] for p in it['prepared_by'] if p['kind'] in ('publisher', 'source') and p.get('title')]
+        # a book written in the language (no translator): its author or compiler as IslamHouse names them
+        aut = [p['title'] for p in it['prepared_by'] if p['kind'] == 'author' and p.get('title')]
         doc['sources'][str(b['item'])] = {
             'item': b['item'], 'url': f"https://islamhouse.com/{lang}/books/{b['item']}/", 'title': it['title'],
-            'by': ', '.join(tr) if tr else (pub[0] if pub else None), 'file': os.path.basename(man['file']), 'fileUrl': man['url'],
+            'by': ', '.join(tr) if tr else ', '.join(aut) if aut else (pub[0] if pub else None), 'file': os.path.basename(man['file']), 'fileUrl': man['url'],
             'version': (it.get('update_date') or it.get('add_date') or man['fetched']), 'fetched': man['fetched'],
         }
         taken = 0
