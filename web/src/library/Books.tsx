@@ -1,15 +1,15 @@
 import { useEffect, useRef, useState } from 'react'
 import { bookPath, isCurrentPath, navigate } from '../quran/route'
 import '../quran/quran.css'
-import { BooksIndex } from './BooksIndex'
 import { BookView } from './BookView'
+import { Library } from './Library'
 import './library.css'
 import { SegmentSheet } from './SegmentSheet'
 
-type Props = { book?: string; seg?: string; onAsk: (draft: string) => void }
+type Props = { book?: string; seg?: string; entry?: string; onAsk: (draft: string) => void }
 
-/** The "Aqeedah books" tab: the three books, one book, and a segment sheet. Mirrors the Quran reader. */
-export function Books({ book, seg, onAsk }: Props) {
+/** The «الكتب» tab: every book the app quotes (Library.tsx), one aqeedah book, and a segment sheet. */
+export function Books({ book, seg, entry, onAsk }: Props) {
   const [name, setName] = useState<{ key: string; name: string } | null>(null)
   const [open, setOpen] = useState<string | null>(null)
   const [scrollTo, setScrollTo] = useState<string | undefined>(seg)
@@ -25,7 +25,7 @@ export function Books({ book, seg, onAsk }: Props) {
     setOpen(seg ?? null)
   }, [book, seg])
 
-  if (!book) return <BooksIndex />
+  if (!book) return <Library entry={entry} />
 
   const select = (id: string | null) => {
     setOpen(id)

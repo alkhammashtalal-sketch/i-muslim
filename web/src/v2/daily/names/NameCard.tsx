@@ -65,6 +65,7 @@ import { AnyRich } from '../../../anylang/AnyRich'
 import { sharhOf, type NamesSharhFile } from './name-sharh'
 import { glossOf } from './name-i18n'
 import { NameBooks } from './NameBooks'
+import { NameMore } from './NameMore'
 import { CardsSheet } from '../../cards/LazyCardsSheet'
 import { MakeCardsButton } from '../../cards/MakeCardsButton'
 import { nameDeck } from '../../cards/decks'
@@ -860,6 +861,8 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
             <TafsirFolds part={tafsir} />
           </Section>
         )}
+        {/* «اقرأ المزيد» (Talal 1 Dec 10:33, item 2(3)): the full paragraph from the Names books, with its source (NameMore.tsx). */}
+        <NameMore n={e.n} name={e.name} />
         {arabicElsewhere && (
           <p className="nc-ar-link-wrap">
             <a className="nc-ar-link" href={namePath(e.n)} onClick={go(namePath(e.n), home)} data-testid="name-sharh-ar">

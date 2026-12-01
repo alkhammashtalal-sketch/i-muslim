@@ -3245,5 +3245,28 @@
   "index": "ምዕራፎች",
   "dayTitle": "የዛሬው ሐዲስ ከሪያዱ ሷሊሒን",
   "missing": "ይህ መጽሐፍ በዚህ የመተግበሪያው ስሪት ውስጥ የለም።"
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "መጻሕፍት",
+  "title": "የምንጠቅሳቸው መጻሕፍት",
+  "intro": "መተግበሪያው የሚጠቅሰው እያንዳንዱ መጽሐፍ፣ ከርዕሱ፣ ከደራሲውና ከአገናኙ ጋር። ጽሑፉ ያለን እዚሁ ይነበባል፤ ሌሎቹ በራሳቸው ድረ-ገጽ ይከፈታሉ።",
+  "groups.quran": "ቁርኣንና ተፍሲሩ",
+  "groups.hadith": "ሐዲስ",
+  "groups.adhkar": "ዚክሮች",
+  "groups.names": "የአላህ መልካም ስሞች",
+  "groups.aqeedah": "ዐቂዳና ፊቅህ",
+  "groups.salaf": "የሰለፎች ንግግሮች",
+  "groups.translations": "የትርጉም ትርጉሞች",
+  "groups.pron": "አጠራር",
+  "read": "አንብብ",
+  "openSource": "ምንጩን ክፈት",
+  "yourEdition": "በቋንቋዎ",
+  "otherLangs": "በሌሎች ቋንቋዎች",
+  "sitesThanks": "ድረ-ገጾች፣ አገልግሎቶችና ምስጋና",
+  "inLibrary": "መጽሐፉን በቤተ-መጻሕፍት ክፈት",
+  "more": "ተጨማሪ አንብብ",
+  "moreTitle": "ይህ ስም በመጻሕፍት ውስጥ",
+  "arabicFrom": "በዐረብኛ፣ ካርዱ ከሚጠቅሰው መጽሐፍ",
+  "noBook": "እስካሁን ይህን ስም የሚያብራራ መጽሐፍ በቋንቋዎ የለም፤ ይህ የዐረብኛ ጽሑፉ ነው።"
  }
 }

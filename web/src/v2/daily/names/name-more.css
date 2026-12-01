@@ -1,0 +1,86 @@
+/* «اقرأ المزيد» of «اسم من أسماء الله» (NameMore.tsx): the link under the card and its sheet. Sizes in rem, 44 px the
+ * smallest target, colours from the tokens. Lines never touch (CLAUDE.md §8): Arabic at 2 line-height. */
+.nm-wrap {
+  margin: 8px 0 0;
+  display: flex;
+  justify-content: center;
+}
+.nm-more {
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 22px;
+  border: 1px solid var(--gold-line, var(--border));
+  background: transparent;
+  color: var(--primary);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.nm-more:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+.nm-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-bottom: 12px;
+}
+.nm-name {
+  margin: 0;
+  font-family: var(--font-quran, inherit);
+  font-size: 1.5rem;
+  text-align: center;
+}
+.nm-sec {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.96875rem;
+  line-height: 1.8;
+}
+.nm-sec p {
+  margin: 0;
+}
+.nm-ar {
+  line-height: 2;
+}
+.nm-book {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.nm-book-t {
+  font-weight: 600;
+  color: var(--text);
+}
+.nm-h {
+  font-weight: 600;
+}
+.nm-part + .nm-part {
+  border-top: 1px solid var(--border);
+  padding-top: 8px;
+}
+.nm-q {
+  margin: 0;
+  padding: 10px 14px;
+  border-inline-start: 3px solid var(--gold-line, var(--border));
+  background: var(--card);
+  border-radius: 10px;
+}
+.nm-src {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 0.8125rem;
+  color: var(--primary);
+}
+.nm-k,
+.nm-note {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--muted);
+}

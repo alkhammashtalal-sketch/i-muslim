@@ -3269,5 +3269,28 @@
   "index": "Fəsillər",
   "dayTitle": "Riyadus-Salihindən günün hədisi",
   "missing": "Bu kitab tətbiqin bu versiyasında yoxdur."
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "Kitablar",
+  "title": "Sitat gətirdiyimiz kitablar",
+  "intro": "Tətbiqin sitat gətirdiyi hər kitab, adı, müəllifi və linki ilə. Mətni bizdə olan burada oxunur; qalanları öz saytında açılır.",
+  "groups.quran": "Quran və onun təfsiri",
+  "groups.hadith": "Hədis",
+  "groups.adhkar": "Zikrlər",
+  "groups.names": "Allahın gözəl adları",
+  "groups.aqeedah": "Əqidə və fiqh",
+  "groups.salaf": "Sələfin sözləri",
+  "groups.translations": "Mənaların tərcümələri",
+  "groups.pron": "Tələffüz",
+  "read": "Oxu",
+  "openSource": "Mənbəni aç",
+  "yourEdition": "Sizin dilinizdə",
+  "otherLangs": "Başqa dillərdə",
+  "sitesThanks": "Saytlar, xidmətlər və təşəkkür",
+  "inLibrary": "Kitabı kitabxanada aç",
+  "more": "Daha çox oxu",
+  "moreTitle": "Bu ad kitablarda",
+  "arabicFrom": "Ərəbcə, kartın sitat gətirdiyi kitabdan",
+  "noBook": "Hələ sizin dilinizdə bu adı izah edən kitab yoxdur; bu onun ərəbcə mətnidir."
  }
 }

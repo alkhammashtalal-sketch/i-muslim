@@ -3348,5 +3348,28 @@
   "index": "Các chương",
   "dayTitle": "Hadith hôm nay từ Riyad As-Salihin",
   "missing": "Quyển sách không có trong phiên bản này của ứng dụng."
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "Sách",
+  "title": "Những cuốn sách chúng tôi trích dẫn",
+  "intro": "Mỗi cuốn sách ứng dụng trích dẫn, kèm tựa đề, tác giả và đường dẫn. Cuốn nào chúng tôi có văn bản thì đọc tại đây; những cuốn khác mở trên trang của chúng.",
+  "groups.quran": "Kinh Qur’an và phần giải thích",
+  "groups.hadith": "Hadith",
+  "groups.adhkar": "Lời tụng niệm",
+  "groups.names": "Những đại danh tốt đẹp của Allah",
+  "groups.aqeedah": "Đức tin và fiqh",
+  "groups.salaf": "Lời của các Salaf",
+  "groups.translations": "Bản dịch ý nghĩa",
+  "groups.pron": "Cách phát âm",
+  "read": "Đọc",
+  "openSource": "Mở nguồn",
+  "yourEdition": "Bằng ngôn ngữ của bạn",
+  "otherLangs": "Bằng ngôn ngữ khác",
+  "sitesThanks": "Trang web, dịch vụ và lời cảm ơn",
+  "inLibrary": "Mở sách trong thư viện",
+  "more": "Đọc thêm",
+  "moreTitle": "Đại danh này trong các sách",
+  "arabicFrom": "Bằng tiếng Ả Rập, từ cuốn sách mà thẻ trích dẫn",
+  "noBook": "Chưa có sách bằng ngôn ngữ của bạn giải thích đại danh này; đây là văn bản tiếng Ả Rập."
  }
 }

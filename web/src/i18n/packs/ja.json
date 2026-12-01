@@ -3230,5 +3230,28 @@
   "index": "章の一覧",
   "dayTitle": "リヤードッ・サーリヒーンから今日のハディース",
   "missing": "このバージョンのアプリにはこの本はありません。"
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "本",
+  "title": "引用している本",
+  "intro": "アプリが引用するすべての本を、題名・著者・リンクとともに。本文を持つものはここで読め、その他はそのサイトで開きます。",
+  "groups.quran": "クルアーンとその解釈",
+  "groups.hadith": "ハディース",
+  "groups.adhkar": "ズィクル",
+  "groups.names": "アッラーの美名",
+  "groups.aqeedah": "信条とフィクフ",
+  "groups.salaf": "サラフの言葉",
+  "groups.translations": "意味の翻訳",
+  "groups.pron": "発音",
+  "read": "読む",
+  "openSource": "出典を開く",
+  "yourEdition": "あなたの言語で",
+  "otherLangs": "他の言語で",
+  "sitesThanks": "サイト・サービス・謝辞",
+  "inLibrary": "本をライブラリで開く",
+  "more": "続きを読む",
+  "moreTitle": "本の中のこの御名",
+  "arabicFrom": "アラビア語で、カードが引用する本から",
+  "noBook": "この御名を説明する本はあなたの言語ではまだありません。これはそのアラビア語の本文です。"
  }
 }
