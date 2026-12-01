@@ -7971,6 +7971,10 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/bn/books/2842275/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/bs/books/47933/": {
    "status": 200,
    "ok": true
@@ -8031,6 +8035,10 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/ml/books/1083/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/ms/books/1121/": {
    "status": 200,
    "ok": true
@@ -8055,6 +8063,10 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/ta/books/411808/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/th/books/2791322/": {
    "status": 200,
    "ok": true
@@ -8068,6 +8080,10 @@
    "ok": true
   },
   "https://islamhouse.com/uz/books/2809940/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/vi/books/193987/": {
    "status": 200,
    "ok": true
   },
