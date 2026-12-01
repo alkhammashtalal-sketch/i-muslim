@@ -530,7 +530,9 @@ export async function audit(opts = {}) {
         const f = P('data/hisn-meanings', `${l}.json`)
         // add-on 0072-add269: a second edition in the language fills the adhkar the first lacks (say-model.ts)
         const f2 = P('data/hisn-meanings-2', `${l}.json`)
-        return [l, { ...(has(f2) ? readJson(f2).rows : {}), ...(has(f) ? readJson(f).rows : {}) }]
+        // and another IslamHouse book of adhkar in the language (data/dhikr-books), after HadeethEnc in the app
+        const f3 = P('data/dhikr-books', `${l}.json`)
+        return [l, { ...(has(f3) ? readJson(f3).rows : {}), ...(has(f2) ? readJson(f2).rows : {}), ...(has(f) ? readJson(f).rows : {}) }]
       }),
     )
     const split = readJson(P('data/adhkar-split.json'))

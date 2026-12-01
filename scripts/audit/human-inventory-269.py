@@ -66,6 +66,7 @@ def rows_of(d, l):
 
 HISN = {l: {**rows_of('data/hisn-meanings-2', l), **rows_of('data/hisn-meanings', l)} for l in SERVED}
 HDE = {l: rows_of('data/hadeethenc-dhikr', l) for l in SERVED}
+BOOKS = {l: rows_of('data/dhikr-books', l) for l in SERVED}
 EN_HAS = lambda k: bool(HISN['en'].get(k)) or bool((HDE['en'].get(k) or {}).get('meaning'))
 
 def adhkar_cls(l, e):
@@ -74,6 +75,8 @@ def adhkar_cls(l, e):
         return 'book'
     if (HDE[l].get(k) or {}).get('meaning'):
         return 'hde'
+    if BOOKS[l].get(k):
+        return 'book'
     if l == 'en':
         return 'none'
     return 'en' if EN_HAS(k) else 'none'

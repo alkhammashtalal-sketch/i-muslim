@@ -291,7 +291,14 @@ export function adhkarCat(s: Situation, lang: Lang, say: SayFiles | null = null)
 function widgetCredit(src: ReturnType<typeof glossSources>, s: (typeof TOOLS)[Lang]): string {
   const by = new Map<string, string[]>()
   let hde = false
+  const other: string[] = []
   for (const x of src) {
+    if (x.source.kind === 'book') {
+      // add-on 0072-add269: another IslamHouse book, by its own title
+      const c = hisnCredit(x.source.title, x.source.by)
+      if (!other.includes(c)) other.push(c)
+      continue
+    }
     if (x.source.kind !== 'hisn') {
       hde = true
       continue
@@ -302,7 +309,7 @@ function widgetCredit(src: ReturnType<typeof glossSources>, s: (typeof TOOLS)[La
     if (!books.includes(book)) books.push(book)
     by.set(k, books)
   }
-  return [...[...by].map(([who, books]) => hisnCredit(books.join(' / '), who || null)), ...(hde ? ['HadeethEnc'] : [])].join(' · ')
+  return [...[...by].map(([who, books]) => hisnCredit(books.join(' / '), who || null)), ...other, ...(hde ? ['HadeethEnc'] : [])].join(' · ')
 }
 
 /** A dhikr's two lines for the widget, or the reason each is missing. */
