@@ -8,8 +8,8 @@
 # the other categories' highlighted words (id) (add-on 0072-add266 §4: every place, not the mawaqif alone).
 #
 # The editions that print a reading (read 30 Nov 2026): en, es, id, tl, sw (Message of The Two Holy Mosques), pt
-# 344717, it 2829400, az 43365. The others print none (fr, ru, tr, ms, am, th, fa, ...) or only by OCR (bn: not taken,
-# the OCR of its reading is not sure), and get no row here.
+# 344717, it 2829400, az 43365; and in the reader's own letters (decision 410, 1 Dec: SCRIPT_LANGS below) th, ja, ru,
+# am, zh, and by OCR bn and hi. The others print none (fr, tr, ms, fa, ...) and get no row here.
 #
 #   python3 scripts/ingest/islamhouse-hisn-pron.py            writes data/hisn-pron/<lang>.json
 #   python3 scripts/ingest/islamhouse-hisn-pron.py --dump en  prints each row with its block and paragraph
@@ -23,6 +23,17 @@ hb = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(hb)
 
 PRON_LANGS = ['en', 'es', 'id', 'tl', 'sw', 'pt', 'it', 'az']
+# Decision 410 (the coordinator, 1 Dec, on «المطبوع أولًا»): the editions that print the reading in the reader's own
+# letters, not Latin: Thai (a line after the Arabic, before the translation in brackets), Japanese (the katakana
+# paragraph before the translation), Russian (after the translation, between slashes), Amharic (the paragraph before the
+# translation), Chinese (the characters' lines after the Arabic), Bengali and Hindi (scanned: the paragraph before the
+# translation, taken only where the two OCR engines read it letter for letter alike, decision 413's rule). The same
+# block and numbering as the meaning (one confident block, the build's match); then the reading is proven the dhikr's:
+# its letters are the script's, none Arabic, and it reads as the same words (difflib ratio to the rule's own reading of
+# the same vowelled Arabic, data/dhikr-say-auto, at least SAME). Verbatim: never corrected.
+SCRIPT_LANGS = {'th': 'Thai', 'ja': 'Kana', 'ru': 'Cyrl', 'am': 'Ethi', 'zh': 'Hani', 'bn': 'Beng', 'hi': 'Deva'}
+SCRIPT_RE = {'Thai': r'[\u0E00-\u0E7F]', 'Kana': r'[\u30A0-\u30FF]', 'Cyrl': r'[\u0400-\u04FF]', 'Ethi': r'[\u1200-\u137F]', 'Hani': r'[\u4E00-\u9FFF]', 'Beng': r'[\u0980-\u09FF]', 'Deva': r'[\u0900-\u097F]'}
+SAME = 0.45
 ARABIC = re.compile(r'[؀-ۿ]')
 AZ_READ = re.compile(r'^\s*\d{1,3}\.\s*\[(.+)\]\s*$')
 
@@ -88,6 +99,133 @@ def reading(lang, cfg, lines, b, starts):
     return None
 
 
+def native_reading(lang, cfg, lines, b, starts):
+    """The reading in the edition's own letters after (or, for Russian, inside) the dhikr's block, or None."""
+    if lang == 'th':
+        # the line(s) after the Arabic, up to the translation in brackets
+        out = []
+        for _, l in hb.following(lines, b, starts, limit=6):
+            if l.startswith('('):
+                break
+            out.append(l)
+        return ' '.join(out) if out else None
+    if lang == 'ru':
+        got = hb.pdf_quote(hb.following(lines, b, starts, limit=cfg.get('limit', 40)))
+        m = re.search(r'/([^/]+)/', got[1]) if got else None
+        return m.group(1).strip() if m else None
+    if lang == 'zh':
+        # the lines of syllable characters after the Arabic (spaced, and none of the translation's punctuation but the comma)
+        out = []
+        for _, l in hb.following(lines, b, starts, limit=12):
+            if re.search(r'[《》「」：；。“”？！\d]', l) or not re.search(SCRIPT_RE['Hani'], l):
+                if out:
+                    break
+                continue
+            out.append(l)
+        return ''.join(out) if out else None
+    return reading(lang, cfg, lines, b, starts)
+
+
+def norm_sounds(t):
+    return re.sub(r'[\s\-‐·・,，.。、:;!?«»"“”()\'’‘ʼ]', '', unicodedata.normalize('NFC', t)).lower()
+
+
+def ocr_agrees(lang, cfg, t):
+    """Decision 413: a scanned line is taken only where the two engines read it alike, letter for letter (after NFC and
+    the spaces): the reading must stand in the second engine's text too."""
+    other = os.path.join(hb.STAGE, lang, cfg['file'] + '.ocry.txt')
+    if not os.path.exists(other):
+        return False
+    key = lambda x: re.sub(r'\s+', '', unicodedata.normalize('NFC', x))
+    return key(t) in key(open(other).read())
+
+
+def build_native(lang, E, meanings, dump=False):
+    import difflib
+    cfg = hb.LANGS[lang]
+    script = SCRIPT_LANGS[lang]
+    rule = json.load(open(os.path.join(ROOT, 'data/dhikr-say-auto', f'{script}.json')))['rows']
+    src = os.path.join(hb.STAGE, lang, cfg['file'] + cfg.get('ext', '.txt'))
+    lines = open(src).read().split('\n')
+    blocks = hb.blocks_of(lines, cfg.get('harakat', False), cfg.get('join', True))
+    for b in blocks:
+        b['s'] = hb.skel(b['n'])
+    starts = {i for b in blocks for i in range(b['start'], b['end'] + 1)}
+    rows, misses, pending, spans = {}, {}, [], []
+    miss = lambda why: misses.__setitem__(why, misses.get(why, 0) + 1)
+    for e in E:
+        if e['key'] not in meanings['rows']:
+            continue
+        en = hb.norm(e['ar'])
+        hits = [b for b in blocks if hb.matches(en, b)] or ([b for b in blocks if hb.skel_matches(en, b)] if cfg.get('skeleton') else [])
+        texts = {unwrap(cfg, t) if t else None for t in (native_reading(lang, cfg, lines, b, starts) for b in hits)}
+        if not hits or None in texts:
+            miss('no reading paragraph')
+            continue
+        if len(texts) > 1:
+            miss('more than one block')
+            continue
+        t = texts.pop()
+        letters = [c for c in t if c.isalpha()]
+        own = sum(1 for c in letters if re.match(SCRIPT_RE[script], c))
+        if ARABIC.search(t) or not letters or own / len(letters) < 0.9:
+            miss('not in the script')
+            continue
+        r = rule.get(e['key'])
+        if not r:
+            # no reading by rule (a word no approved copy vowels): proven by its length against the Arabic, within the
+            # span the proven rows of the same edition have (second pass, below)
+            pending.append((e, t))
+            continue
+        same = difflib.SequenceMatcher(None, norm_sounds(t), norm_sounds(r)).ratio() if r else None
+        # the whole reading, not a part of it: about as long as the rule's reading of the same words
+        size = len(norm_sounds(t)) / max(1, len(norm_sounds(r))) if r else 0
+        if r and not 0.7 <= size <= 1.45:
+            miss('not the whole reading (length)')
+            if dump:
+                print('  LENGTH', e['key'], round(size, 2), t[:100])
+            continue
+        # Chinese: the lines run over a page (a reading that stops on a comma, or much shorter than the words, lost its end)
+        if lang == 'zh' and (t.rstrip().endswith('，') or not 0.85 <= size <= 1.3):
+            miss('not the whole reading (a page break)')
+            continue
+        # Russian: a hyphen with a space on one side is the PDF's line break inside a word («би - Лляхи»), not the book's
+        if lang == 'ru' and re.search(r'\s-|-\s', t):
+            miss('the text layer broke a word')
+            if dump:
+                print('  BROKEN', e['key'], t[:100])
+            continue
+        # Japanese: a space against ッ, ー or a small kana is the text layer's line break inside a word, not the book's
+        if lang == 'ja' and re.search(r'\s[ッーァィゥェォャュョ]|ッ\s', t):
+            miss('the text layer broke a word')
+            if dump:
+                print('  BROKEN', e['key'], t[:100])
+            continue
+        if same is None or same < SAME:
+            miss('does not read as the same words' if r else 'no reading by rule to prove it against')
+            if dump:
+                print('  REJECT', e['key'], same and round(same, 2), t[:100], '|', (r or '')[:100])
+            continue
+        if cfg.get('ocr') and not ocr_agrees(lang, cfg, t):
+            miss('the two OCR engines differ')
+            if dump:
+                print('  OCR', e['key'], t[:100])
+            continue
+        rows[e['key']] = t
+        spans.append(len(norm_sounds(t)) / max(1, len(hb.norm(e['ar']).replace(' ', ''))))
+        if dump:
+            print(f"== {e['key']} {round(same, 2)}\n   RD: {t}\n   RU: {r}")
+    for e, t in pending:
+        k = len(norm_sounds(t)) / max(1, len(hb.norm(e['ar']).replace(' ', '')))
+        if len(spans) >= 10 and min(spans) <= k <= max(spans) and not (cfg.get('ocr') and not ocr_agrees(lang, cfg, t)):
+            rows[e['key']] = t
+            if dump:
+                print(f"== {e['key']} (no rule reading; length {round(k, 2)} within the edition's {round(min(spans), 2)}–{round(max(spans), 2)})\n   RD: {t}")
+        else:
+            miss('no reading by rule, and its length is not the edition\'s')
+    return rows, misses
+
+
 def build(lang, E, meanings, dump=False):
     cfg = hb.LANGS[lang]
     src = os.path.join(hb.STAGE, lang, cfg['file'] + cfg.get('ext', '.txt'))
@@ -141,14 +279,19 @@ if __name__ == '__main__':
     E = hb.entries()
     dump = sys.argv[sys.argv.index('--dump') + 1] if '--dump' in sys.argv else None
     report = {}
-    for lang in PRON_LANGS:
+    for lang in PRON_LANGS + list(SCRIPT_LANGS):
         if dump and lang != dump:
             continue
-        meanings = json.load(open(os.path.join(ROOT, 'data/hisn-meanings', f'{lang}.json')))
-        rows, misses = build(lang, E, meanings, dump=bool(dump))
+        mf = os.path.join(ROOT, 'data/hisn-meanings', f'{lang}.json')
+        if not os.path.exists(mf):
+            # no dhikr of this edition matched its Arabic block (bn: the scan's Arabic): no reading can be tied to a dhikr
+            print(lang, 0, 'no meaning matched: no block to take a reading from')
+            continue
+        meanings = json.load(open(mf))
+        rows, misses = (build_native if lang in SCRIPT_LANGS else build)(lang, E, meanings, dump=bool(dump))
         print(lang, len(rows), 'of', sum(1 for e in E if e['key'] in meanings['rows']), 'with a meaning', misses)
         report[lang] = {'rows': len(rows), 'notTaken': misses}
-        if dump:
+        if dump or not rows:
             continue
         out = {
             '_about': f'Add-on 0072-add264: the reading (pronunciation) Hisn al-Muslim prints for each of our adhkar (add-on 0072-add266: every place), in this language\'s edition on IslamHouse (the same item, file and version as data/hisn-meanings/{lang}.json), verbatim, for the rows whose meaning matched. Built by scripts/ingest/islamhouse-hisn-pron.py from data/raw/staging-1.3/islamhouse-hisn (outside git).',
