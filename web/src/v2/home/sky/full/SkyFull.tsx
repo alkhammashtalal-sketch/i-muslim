@@ -694,11 +694,6 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
             </span>
           </a>
         ) : null}
-        {lang !== 'ar' && (wx === 'rain' || wx === 'thunder' || wx === 'after') && (
-          <Suspense fallback={null}>
-            <SkyRainSay when={wx === 'after' ? 'after' : 'rain'} full />
-          </Suspense>
-        )}
         {viewer && look === 'sky' && (
           // the look «السماء كلها» (release 1.3.1): the pill that opens the full sky viewer; 44 px, at the sky's bottom edge
           <button ref={pillRef} type="button" className="sf-open-viewer" onClick={() => setWhole(true)} aria-haspopup="dialog" data-testid="sky-open-whole">
@@ -711,6 +706,13 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
         )}
         {card && <SkyCard board lang={lang} card={card} close={t.close} source={t.source} allSources={t.allSources} onSources={toSources} onClose={() => setCard(null)} />}
       </section>
+      {lang !== 'ar' && (wx === 'rain' || wx === 'thunder' || wx === 'after') && (
+        // under the sky, not on it (inside it the block reached the horizon's marks, the qibla gem at night), on the
+        // line's ivory card as under the instruments (sky-top.css .sky-rain-say)
+        <Suspense fallback={null}>
+          <SkyRainSay when={wx === 'after' ? 'after' : 'rain'} />
+        </Suspense>
+      )}
       {whole && (
         <Suspense fallback={null}>
           <SkyWhole
