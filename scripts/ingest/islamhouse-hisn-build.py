@@ -1167,7 +1167,7 @@ def build(lang, cfg, E, dump=False):
         # the paragraph as read (before the edition's own wrapping marks are taken off, after its reference tail): a
         # paragraph that closes «…”।» or «… [source]» is whole
         whole = re.sub(cfg['tail'], '', raw.strip()).strip() if cfg.get('tail') else raw.strip()
-        if (conf is not None or ocr2 is not None) and not cfg.get('balanced') and not re.search(r'[.!?।॥»”"\)]$', text) and not re.search(r'[.!?।॥»”"\)]$', whole):
+        if (conf is not None or ocr2 is not None) and not cfg.get('balanced') and not re.search(r'[.!?।॥»”"\)。」]$', text) and not re.search(r'[.!?।॥»”"\)。」]$', whole):
             # an OCR'd translation that stops mid-sentence (a line or a page lost): left out
             misses['OCR text ends mid-sentence'] += 1
             if dump:
