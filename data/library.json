@@ -1022,6 +1022,13 @@
      "file": "https://d1.islamhouse.com/data/sr/ih_books/single/risala_sr_hisnulmuslim.pdf"
     },
     {
+     "lang": "sv",
+     "title": "Hisnul Muslim",
+     "by": "islam.nu",
+     "url": "https://islamhouse.com/sv/books/2833377/",
+     "file": "https://d1.islamhouse.com/data/sv/ih_books/single/sv-hisnul-muslim.pdf"
+    },
+    {
      "lang": "sw",
      "title": "Hisnu Al-Muslim Kutoka Katika Nyiradi Za Kitabu Na Sunna",
      "by": "Message of The Two Holy Mosques",
@@ -1103,6 +1110,18 @@
      "by": "Message of The Two Holy Mosques",
      "url": "https://islamhouse.com/tr/books/2846936/",
      "file": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf"
+    },
+    {
+     "lang": "tr",
+     "title": "حصن المسلم من أذكار الكتاب والسنة",
+     "url": "https://binwahaf.com/tr/book/854/",
+     "file": "https://cdn.binwahaf.com/uploads/2026/01/%D8%AD%D8%B5%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85-%D8%AA%D8%B1%D9%83%D9%8A.pdf"
+    },
+    {
+     "lang": "uz",
+     "title": "حصن المسلم من أذكار الكتاب والسنة",
+     "url": "https://binwahaf.com/uz/book/854/",
+     "file": "https://cdn.binwahaf.com/uploads/2026/01/%D8%AD%D8%B5%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85-%D8%A3%D9%88%D8%B2%D8%A8%D9%83%D9%8A.pdf"
     }
    ],
    "uses": [

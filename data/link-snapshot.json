@@ -976,7 +976,27 @@
    "status": 200,
    "ok": true
   },
+  "https://binwahaf.com/en/book/854/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://binwahaf.com/tr/book/854/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://binwahaf.com/uz/book/854/": {
+   "status": 200,
+   "ok": true
+  },
   "https://capacitorjs.com/docs/guides/storage": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.binwahaf.com/uploads/2026/01/%D8%AD%D8%B5%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85-%D8%A3%D9%88%D8%B2%D8%A8%D9%83%D9%8A.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.binwahaf.com/uploads/2026/01/%D8%AD%D8%B5%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85-%D8%AA%D8%B1%D9%83%D9%8A.pdf": {
    "status": 200,
    "ok": true
   },
@@ -2153,6 +2173,10 @@
    "ok": true
   },
   "https://d1.islamhouse.com/data/sr/ih_books/single/risala_sr_hisnulmuslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/sv/ih_books/single/sv-hisnul-muslim.pdf": {
    "status": 200,
    "ok": true
   },
@@ -8733,6 +8757,10 @@
    "ok": true
   },
   "https://islamhouse.com/sr/books/2846940/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/sv/books/2833377/": {
    "status": 200,
    "ok": true
   },

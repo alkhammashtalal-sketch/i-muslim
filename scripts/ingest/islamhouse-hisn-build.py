@@ -23,11 +23,14 @@
 #   python3 scripts/ingest/islamhouse-hisn-build.py --only ilp,kbd,ko,om
 # Writes data/hisn-meanings/<lang>.json (what the app shows), data/samples/islamhouse-hisn/<lang>.json (up to 20 rows
 # with the staged file and line, for the unit test) and relay/w1/0072-review-queue/hisn-1.3/report.json.
-import json, os, re, sys, unicodedata
+import json, os, re, sys, time, unicodedata
 from collections import Counter
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 STAGE = os.path.join(ROOT, 'data/raw/staging-1.3/islamhouse-hisn')
+# Talal, 1 December 2026 10:33 (binwahaf.com, the author's own site): its editions, staged apart (outside git)
+STAGE_BW = os.path.join(ROOT, 'data/raw/staging-1.3/binwahaf')
+stage_of = lambda cfg: cfg.get('stage', STAGE)
 J = lambda p: json.load(open(os.path.join(ROOT, p)))
 DIA = re.compile(r'[ؐ-ًؚ-ٰٟۖ-ۭـ]')
 
@@ -218,6 +221,11 @@ LEX = {
     'sr': r'и|у|на|да|се|је|од|са|за|не|ме|ми|Ти|Те|О|Аллаху|нема|сам|нас|нам|мој|моје',
     'mk': r'и|во|на|да|се|е|од|со|за|не|ме|ми|Ти|Те|О|Аллах|нема|сум|нас|нам|мој|мое',
     'tg': r'ва|ба|аз|дар|ки|ин|он|ман|маро|Ту|Туро|Эй|Аллоҳ|барои|бо|ҳар|ҳеҷ|нест|аст|мо|моро',
+    # Talal, 1 December 2026 10:33 (binwahaf.com and islam.nu)
+    'sv': r'och|att|det|som|en|ett|är|jag|mig|min|mitt|Du|Dig|Din|Ditt|Allah|på|av|för|med|till|från|inte|den|de|vi|oss|vår|Han|Honom|Hans|O',
+    'uz': r'ва|Эй|Аллоҳ|мен|Сен|Сенга|Сендан|Сени|бу|ҳам|учун|билан|йўқ|деб|ҳар|бир|ёки|менга|мени|бизни|биз|ўз|ҳеч',
+    'tr': r've|bir|bu|ile|için|Allah|Allah’ım|Sen|Senden|Sana|Seni|ben|beni|bana|bizi|bize|her|hiçbir|olan|de|da|ki|ey|Ey|O|yoktur',
+    'bs': r'i|u|na|da|se|je|od|sa|za|ne|me|mi|Ti|Te|Tebi|O|Allahu|nema|sam|nas|nam|moj|moje|koji|što',
 }
 
 
@@ -292,6 +300,8 @@ def pdf_para(cfg, lines, b, blocks_start, limit):
             t = re.sub(r'(\w) -(\w)', r'\1-\2', t)
         head = re.sub(cfg.get('numPrefix') or r'$^', '', t).lstrip()
         if translit_score(head) >= 0.3 or (head.endswith(':') and len(head) < 60):
+            continue
+        if cfg.get('translit') and len(re.findall(cfg['translit'], head)) >= 0.15 * max(1, len(head.split())):
             continue
         if cfg.get('open') and head[:1] not in cfg['open']:
             continue
@@ -513,6 +523,65 @@ ADD269 = {
     'tr#2': {**RISALA, 'lang': 'tr', 'item': 2846936, 'file': 'risala_tr-hisnul_muslim.pdf'},
 }
 LANGS.update(ADD269)
+
+# Talal, 1 December 2026 10:33 (relay/w1/go.md: «binwahaf.com نعم»; «السويدية islam.nu نعم»; .claude/skills/sources-terms):
+# Hisn al-Muslim from its author's own site, binwahaf.com (the book 854 in each of its languages, one PDF each, staged in
+# data/raw/staging-1.3/binwahaf/<lang>/ with MANIFEST-binwahaf.json, outside git), matched by the same rule as every
+# edition here; and the Swedish edition of islam.nu (IslamHouse 2833377, MANIFEST-bw34.json). Built alone: --bw34.
+# A binwahaf.com key «xx@bw» writes data/hisn-meanings-bw/xx.json, only for the adhkar no IslamHouse edition gives in the
+# language (data/hisn-meanings, data/hisn-meanings-2): say-model.ts reads it after them. Which of the site's editions
+# are here, and why the others are not, is in relay/w1/0072-review-queue/add269/binwahaf-catalog.md.
+BW = {'stage': STAGE_BW, 'site': 'binwahaf.com', 'item': 854, 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None}
+# a meaning the page did not cut: it closes with its quotation mark or a stop, then at most its footnote's mark
+BW_END = r'([.!?)]|[”"»])\s*[.,]?\s*(\(\d{1,2}\))?\s*[.,]?\s*$'
+BW_QCLOSE = r'[”"ˮ»]\s*[.,]?\s*(\(\d{1,2}\))?\s*[.,]?\s*$'
+# a footnote's mark inside a meaning, after a stop («…akşamlarız.(1) Senin…»)
+BW_INMARK = r'(?<=[.!?,;:”"])\(\d{1,2}\)'
+FOOTMARK = r'(?<=[^\W\d_])\d{1,3}(?=[\s.,;:!?”"»)]|$)|(?<=[.!?,;:”"»])\d{1,3}(?:\s+\d{1,3})*(?=\s|$)'
+BW34 = {
+    # the «Message of The Two Holy Mosques» layout: «N-(k) «Arabic»», then the reading and the meaning, each in “…”; N
+    # the Arabic original's, checked; PDFKit's text (pypdf reads the Arabic runs out of order)
+    'uz@bw': {**BW, 'lang': 'uz', 'file': 'binwahaf-hisn-uz.pdf', 'ext': '.kit.txt', 'maxPara': 3, 'num': r'^\s*(\d{1,3})\s*-\s*\(',
+              # the reading in Cyrillic («Аллооҳумма, маа амсаа бий…»): its doubled vowels
+              'translit': r'аа|оо|уу|ии|ээ|ъа|ъу|ъи',
+              # each paragraph in “…” (closed by ” or ˮ, then its footnote's mark): a bracket at a line's end does not
+              # close it, and a meaning the page cut (no closing mark) is not taken
+              'open': '“"«', 'close': BW_QCLOSE, 'mustEnd': BW_QCLOSE, 'footMarks': BW_INMARK},
+    'tr@bw': {**BW, 'lang': 'tr', 'file': 'binwahaf-hisn-tr.pdf', 'ext': '.kit.txt', 'lex': 'tr', 'num': r'^\s*(\d{1,3})\s*-\s*\(', 'open': '“"«', 'close': BW_QCLOSE, 'mustEnd': BW_QCLOSE, 'footMarks': BW_INMARK},
+    'sq@bw': {**BW, 'lang': 'sq', 'file': 'binwahaf-hisn-sq.pdf', 'lex': 'sq', 'maxPara': 3},
+    'id@bw': {**BW, 'lang': 'id', 'file': 'binwahaf-hisn-id.pdf', 'lex': 'id', 'numPrefix': r'^\d{1,3}\.\s*', 'openStarts': False},
+    'bs@bw': {**BW, 'lang': 'bs', 'file': 'binwahaf-hisn-bs.pdf', 'lex': 'bs', 'nfkc': True, 'rtlWords': True},
+    # islam.nu's Swedish edition (IslamHouse 2833377): «N.», the Arabic (its shadda printed as ه, matched on the
+    # skeleton), the reading, then the meaning, a footnote's mark glued to its words
+    'sv': {'item': 2833377, 'file': 'sv-hisnul-muslim.pdf', 'pick': 'pdf-para', 'kit': True, 'skeleton': True, 'lex': 'sv', 'num': None,
+           'footMarks': FOOTMARK, 'by': 'islam.nu',
+           # the reading, in Latin letters with â û î and ´ («A'ûthu bikalimâtil-lâhit-tâmmâti…»), set without a blank line
+           # before the meaning at places: a paragraph with many such words is the reading (or both run together), not
+           # taken; a meaning the page cut (no closing stop before its footnote marks) is not taken either
+           'translit': r"[^\s]*[âûîÂÛÎ´][^\s]*", 'reject': r'^\S+\s+wa\s', 'mustEnd': r'[.!?”"\]\)]\s*\d{0,3}(\s+\d{1,3})*\s*$'},
+}
+# binwahaf.com's scanned editions (or with a broken text layer), read by two OCR engines line by line as add-on
+# 0072-add269's (scripts/ingest/ocr-compare.py beside the book; a row enters only when every line of it is accepted)
+BWOCR = {**BW, 'pick': 'ocr-para', 'ext': '.ocr2.txt', 'fuzzy': True, 'ocr': True}
+BW34.update({
+    # Khmer (160 pages, a legacy font in the text layer): «Arabic» [source], then «N-មានន័យថាៈ meaning» (N the Arabic
+    # original's, proved), to the paragraph's last stop «។» before the next block
+    'km@bw': {**BWOCR, 'lang': 'km', 'file': 'binwahaf-hisn-km-kh.pdf', 'ocr2': TESS.format('khm') + ' and Surya 0.4.15 (km), line by line',
+              'start': r'^[០-៩\d]{1,3}\s*[-–]', 'trNum': r'^([០-៩\d]{1,3})\s*[-–]', 'numPrefix': r'^[០-៩\d]{1,3}\s*[-–]\s*(មានន័យថា\s*[:ៈ]?\s*)?',
+              'end': r'។\s*$', 'limit': 30},
+    # Malayalam (105 pages, another edition than IslamHouse 1083): the meaning after the Arabic to the source in [ ]
+    'ml@bw': {**BWOCR, 'lang': 'ml', 'file': 'binwahaf-hisn-ml-in.pdf', 'ocr2': TESS.format('mal') + ' and Surya 0.4.15 (ml), line by line',
+              'end': r'\]\s*\.?$', 'tail': r'\s*\[[^\[\]]*\]\s*\.?$', 'limit': 12},
+    # Japanese (169 pages): «N-((Arabic))», the katakana reading, then «「meaning」»; N the Arabic original's
+    'ja@bw': {**BWOCR, 'lang': 'ja', 'file': 'binwahaf-hisn-ja.pdf', 'ocr2': TESS.format('jpn') + ' and macOS Vision (ja-JP), line by line',
+              'num': r'^\W{0,3}(\d{1,3})\s*-', 'start': r'^「', 'end': r'」\s*[。.]?\s*$', 'sep': '', 'ratio': (0.15, 2.5), 'limit': 20},
+    # Hindi (209 pages, another edition than the risala one): «N - ((Arabic))», then «<N in Devanagari>. meaning
+    # (source)»; N the Arabic original's, proved
+    'hi@bw': {**BWOCR, 'lang': 'hi', 'file': 'binwahaf-hisn-hi.pdf', 'ocr2': TESS.format('hin') + ' and EasyOCR 1.7.2 (devanagari), line by line',
+              'start': r'^[०-९\d]{1,3}\s*\.', 'trNum': r'^([०-९\d]{1,3})\s*\.', 'numPrefix': r'^[०-९\d]{1,3}\s*\.\s*',
+              'end': r'[\d०-९]\s*\)\s*[।.]?\s*$', 'tail': r'\s*\([^()]*\)\s*[।.]?\s*$', 'limit': 20},
+})
+LANGS.update(BW34)
 QOPEN, QCLOSE = '“"«', r'[”"»]\s*[.,;]?\s*(\(\s*\d{0,3}\s*\))?\s*$'
 
 
@@ -961,10 +1030,10 @@ def page_of(lines, j):
 def build(lang, cfg, E, dump=False):
     if cfg.get('pick') == 'ocr-numbered':
         return ocr_numbered(lang, cfg, E, dump)
-    src = os.path.join(STAGE, lang, cfg['file'] + cfg.get('ext', '.txt'))
-    conf = json.load(open(os.path.join(STAGE, lang, cfg['file'] + '.ocrm.conf.json'))) if cfg.get('ext') == '.ocrm.txt' else None
+    src = os.path.join(stage_of(cfg), lang, cfg['file'] + cfg.get('ext', '.txt'))
+    conf = json.load(open(os.path.join(stage_of(cfg), lang, cfg['file'] + '.ocrm.conf.json'))) if cfg.get('ext') == '.ocrm.txt' else None
     # add-on 0072-add269: two OCR engines line by line (scripts/ingest/ocr-compare.py); each line's status beside the text
-    ocr2 = json.load(open(os.path.join(STAGE, lang, cfg['file'] + '.ocr2.json'))) if cfg.get('ocr2') else None
+    ocr2 = json.load(open(os.path.join(stage_of(cfg), lang, cfg['file'] + '.ocr2.json'))) if cfg.get('ocr2') else None
     ALT.clear(); FN.clear()
     if ocr2:
         FN.update(i for i, m in enumerate(ocr2) if m and m.get('fn'))
@@ -1028,6 +1097,8 @@ def build(lang, cfg, E, dump=False):
         texts = {clean(cfg, t[1]) if t else None for _, t in got}
         if None in texts:
             misses['no translation paragraph'] += 1
+            if dump:
+                print('  NOPARA', e['key'], [b['start'] + 1 for b, _ in got])
             continue
         if len(texts) > 1 or len({b[how] for b, _ in got}) > 1:
             misses['more than one block'] += 1
@@ -1103,7 +1174,7 @@ def build(lang, cfg, E, dump=False):
                 print('  MIDSENT', e['key'], text[-80:])
             continue
         if cfg.get('kit'):
-            text = respace(os.path.join(STAGE, lang, cfg['file']), text)
+            text = respace(os.path.join(stage_of(cfg), lang, cfg['file']), text)
             # a hyphen at a line's end is the word's own («kesalahan-kesalahanku»): the line break is not a space
             text = re.sub(r'(\w)- (\w)', r'\1-\2', text)
         if cfg.get('sep') == '':
@@ -1111,6 +1182,13 @@ def build(lang, cfg, E, dump=False):
             text = re.sub(r'\s+(?=[\u3000-\u9fff\uff00-\uffef①-⑳])|(?<=[\u3000-\u9fff\uff00-\uffef①-⑳])\s+', '', text)
             m = re.fullmatch(r'「([^「」]*)」', text)
             text = (m.group(1) if m else text).strip()
+        if cfg.get('footMarks'):
+            # the edition's footnote marks glued to a word inside the paragraph («från Dig81. Jag»): layout, not wording
+            text = re.sub(cfg['footMarks'], '', text).strip()
+        if cfg.get('translit') and len(re.findall(cfg['translit'], text)) >= 0.15 * max(1, len(text.split())):
+            # a transliteration in the language's own letters («Аллооҳумма, маа амсаа…»): not the meaning
+            misses['not the translation (length or transliteration)'] += 1
+            continue
         if len(text) < 3:
             misses['empty'] += 1
             continue
@@ -1206,6 +1284,9 @@ if __name__ == '__main__':
     is269 = '--add269' in sys.argv
     if is269:
         only = set(ADD269) if only is None else only
+    isBW = '--bw34' in sys.argv
+    if isBW:
+        only = set(BW34) if only is None else only
     manifest = json.load(open(os.path.join(STAGE, 'MANIFEST.json')))
     items = {(i['lang'], i['id']): dict(i, fetched=manifest['fetched']) for i in manifest['items']}
     # add-on 0072-add216 §1: the items fetched with --items into their own manifest
@@ -1218,8 +1299,18 @@ if __name__ == '__main__':
     if os.path.exists(m269):
         m3 = json.load(open(m269))
         items.update({(i['lang'], i['id']): dict(i, fetched=m3['fetched']) for i in m3['items']})
+    # Talal, 1 December 2026 10:33: islam.nu's Swedish edition (IslamHouse) and binwahaf.com's editions
+    mbw = os.path.join(STAGE, 'MANIFEST-bw34.json')
+    if os.path.exists(mbw):
+        m4 = json.load(open(mbw))
+        items.update({(i['lang'], i['id']): dict(i, fetched=m4['fetched']) for i in m4['items']})
+    msite = os.path.join(STAGE_BW, 'MANIFEST-binwahaf.json')
+    BWITEMS = {}
+    if os.path.exists(msite):
+        m5 = json.load(open(msite))
+        BWITEMS = {i['lang']: dict(i, fetched=m5['fetched']) for i in m5['items']}
     if only:
-        manifest = m3 if is269 else m2
+        manifest = m4 if isBW else m3 if is269 else m2
     report = {'built': manifest['fetched'], 'entries': len(E), 'langs': {}}
     for key, cfg in LANGS.items():
         # a second edition's key is «xx#2», its language `lang` (add-on 0072-add269)
@@ -1234,11 +1325,20 @@ if __name__ == '__main__':
         if not OCR2 and not dump and cfg.get('ocr2'):
             # built with --ocr2, its report apart (add-on 0072-add269)
             continue
-        if only is None and not dump and (key in ADD216 or key in ADD269):
+        if only is None and not dump and (key in ADD216 or key in ADD269 or key in BW34):
             # built with --only or --add269, its report apart
             continue
         rows, misses = build(lang, cfg, E, dump=bool(dump))
-        if second:
+        bw = cfg.get('site') == 'binwahaf.com'
+        if bw:
+            # only the adhkar no IslamHouse edition gives in the language
+            have = set()
+            for d_ in ('data/hisn-meanings', 'data/hisn-meanings-2'):
+                fp_ = os.path.join(ROOT, d_, f'{lang}.json')
+                if os.path.exists(fp_):
+                    have |= set(json.load(open(fp_))['rows'])
+            rows = {k: v for k, v in rows.items() if k not in have}
+        elif second:
             # only the adhkar the first edition lacks
             fp1 = os.path.join(ROOT, 'data/hisn-meanings', f'{lang}.json')
             first = json.load(open(fp1))['rows'] if os.path.exists(fp1) else {}
@@ -1246,23 +1346,23 @@ if __name__ == '__main__':
         print(key, len(rows), 'of', len(E), dict(misses))
         if dump:
             continue
-        OUTD = 'data/hisn-meanings-2' if second else 'data/hisn-meanings'
-        if second and rows:
+        OUTD = 'data/hisn-meanings-bw' if bw else 'data/hisn-meanings-2' if second else 'data/hisn-meanings'
+        if (second or bw) and rows:
             pass
         elif len(rows) <= (0 if cfg.get('ocr2') else 10):
             # decision 134: too few sure rows to be worth a language's file (the test asks for more than ten): none
-            for d_ in (OUTD, 'data/samples/islamhouse-hisn'):
+            for d_ in (OUTD, 'data/samples/binwahaf-hisn' if bw else 'data/samples/islamhouse-hisn'):
                 fp = os.path.join(ROOT, d_, f'{lang}.json')
                 if os.path.exists(fp):
                     os.remove(fp)
             report['langs'][key] = {'item': cfg['item'], 'file': cfg['file'], 'matched': len(rows), 'of': len(E), 'notTaken': dict(misses), 'written': False}
             continue
-        it = items[(lang, cfg['item'])]
+        it = BWITEMS[lang] if bw else items[(lang, cfg['item'])]
         f = next(x for x in it['files'] if x['name'] == cfg['file'])
-        staged = open(os.path.join(STAGE, lang, cfg['file'] + cfg.get('ext', '.txt'))).read()
+        staged = open(os.path.join(stage_of(cfg), lang, cfg['file'] + cfg.get('ext', '.txt'))).read()
         mark = re.search(r'\b([a-z]{2}\d+v[\d.]+\s*-\s*\d{2}/\d{2}/\d{4})', staged)
-        tr_names = [x for x in it['translator'] if x]
-        by = cfg.get('by') or (', '.join(tr_names) if tr_names else next((x for x in it['publisher'] if x), None))
+        tr_names = [x for x in it.get('translator', []) if x]
+        by = cfg.get('by') if bw else cfg.get('by') or (', '.join(tr_names) if tr_names else next((x for x in it['publisher'] if x), None))
         src = {
             'item': it['id'],
             'url': it['url'],
@@ -1273,6 +1373,20 @@ if __name__ == '__main__':
             # IslamHouse's version mark: the edition's own (risala «fr24v5.0 - 04/10/2026»), else the file's update date
             'version': mark.group(1) if mark else f['updated_at'][:10],
             'fetched': it['fetched'],
+        } if not bw else {
+            # binwahaf.com: the book's page in the language, the site named in the credit; the file's date on the site
+            'item': it['id'],
+            'url': it['url'],
+            'title': it['title'],
+            'by': by,
+            'site': 'binwahaf.com',
+            'file': cfg['file'],
+            'fileUrl': f['url'],
+            'version': time.strftime('%Y-%m-%d', time.strptime(f['lastModified'], '%a, %d %b %Y %H:%M:%S GMT')),
+            'fetched': it['fetched'],
+        }
+        src = {
+            **src,
             **({'ocr': cfg['ocr2']} if cfg.get('ocr2') else {'ocr': 'tesseract.js (tessdata_best) and macOS Vision, decision 134'} if cfg.get('ocr') else {}),
         }
         if cfg.get('ocr'):
@@ -1283,7 +1397,7 @@ if __name__ == '__main__':
             for k, v in sorted(rows.items()):
                 rv += [f'## {k} — page {v["page"]}', '', f'> {ar_of[k]}', '', v['text'], '']
             os.makedirs(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3'), exist_ok=True)
-            open(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3', f'ocr-review-{lang}.md'), 'w').write('\n'.join(rv))
+            open(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3', f'ocr-review-{lang}{"-binwahaf" if bw else ""}.md'), 'w').write('\n'.join(rv))
         out = {
             '_about': f'Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item {it["id"]}, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr\'s number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.',
             'lang': lang,
@@ -1292,6 +1406,8 @@ if __name__ == '__main__':
         }
         if second:
             out['_about'] += ' Add-on 0072-add269: a second edition in this language, only the adhkar its first edition (data/hisn-meanings) lacks.'
+        if bw:
+            out['_about'] = (f'Talal, 1 December 2026 10:33 («binwahaf.com نعم»; .claude/skills/sources-terms): Hisn al-Muslim in this language from its author\'s own site, binwahaf.com ({it["url"]}), the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim, only for the adhkar no IslamHouse edition gives in the language (data/hisn-meanings, data/hisn-meanings-2). Keys as there. Built by scripts/ingest/islamhouse-hisn-build.py --bw34 from data/raw/staging-1.3/binwahaf (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.')
         os.makedirs(os.path.join(ROOT, OUTD), exist_ok=True)
         with open(os.path.join(ROOT, OUTD, f'{lang}.json'), 'w') as fh:
             json.dump(out, fh, ensure_ascii=False, indent=1); fh.write('\n')
@@ -1300,8 +1416,12 @@ if __name__ == '__main__':
             'lang': lang, 'staged': f'data/raw/staging-1.3/islamhouse-hisn/{lang}/{cfg["file"]}{cfg.get("ext", ".txt")}',
             'rows': [{'key': k, 'text': v['text'], 'line': v['line'], 'arLine': v['arLine']} for k, v in sorted(rows.items())[:20]],
         }
-        os.makedirs(os.path.join(ROOT, 'data/samples/islamhouse-hisn'), exist_ok=True)
-        with open(os.path.join(ROOT, 'data/samples/islamhouse-hisn', f'{lang}{"-2" if second else ""}.json'), 'w') as fh:
+        SAMPLES = 'data/samples/binwahaf-hisn' if bw else 'data/samples/islamhouse-hisn'
+        if bw:
+            sample['_about'] = f'Up to 20 rows of data/hisn-meanings-bw/{lang}.json with where each stands in the staged text (data/raw/staging-1.3/binwahaf/{lang}/{cfg["file"]}{cfg.get("ext", ".txt")}, outside git): for worker/test/hisn-meanings-1.3.test.ts. binwahaf.com, {it["url"]}.'
+            sample['staged'] = f'data/raw/staging-1.3/binwahaf/{lang}/{cfg["file"]}{cfg.get("ext", ".txt")}'
+        os.makedirs(os.path.join(ROOT, SAMPLES), exist_ok=True)
+        with open(os.path.join(ROOT, SAMPLES, f'{lang}{"-2" if second and not bw else ""}.json'), 'w') as fh:
             json.dump(sample, fh, ensure_ascii=False, indent=1); fh.write('\n')
         report['langs'][key] = {'item': it['id'], 'file': cfg['file'], 'matched': len(rows), 'of': len(E), 'notTaken': dict(misses),
                                  'unmatched': sorted(e['key'] for e in E if e['key'] not in rows and e['key'] in AR_MAP)}
@@ -1311,18 +1431,21 @@ if __name__ == '__main__':
     if not dump and OCR2:
         # add-on 0072-add269: the report, and for each language the adhkar whose lines wait on the review
         base = os.path.join(ROOT, 'relay/w1/0072-review-queue/add269')
-        for lang in report['langs']:
-            os.makedirs(os.path.join(base, 'ocr-diff', lang), exist_ok=True)
-            with open(os.path.join(base, 'ocr-diff', lang, 'pending.json'), 'w') as fh:
+        for key in report['langs']:
+            # a binwahaf.com edition's queue apart from IslamHouse's (Talal, 1 Dec 2026 10:33): ocr-diff/<lang>-binwahaf
+            lang = LANGS[key].get('lang', key)
+            qd = f'{lang}-binwahaf' if LANGS[key].get('site') == 'binwahaf.com' else lang
+            os.makedirs(os.path.join(base, 'ocr-diff', qd), exist_ok=True)
+            with open(os.path.join(base, 'ocr-diff', qd, 'pending.json'), 'w') as fh:
                 json.dump(PENDING.get(lang, {}), fh, ensure_ascii=False, indent=1, sort_keys=True); fh.write('\n')
-            with open(os.path.join(base, 'ocr-diff', lang, 'accepted-lines.json'), 'w') as fh:
+            with open(os.path.join(base, 'ocr-diff', qd, 'accepted-lines.json'), 'w') as fh:
                 json.dump(ACCEPTED.get(lang, {}), fh, ensure_ascii=False, indent=1, sort_keys=True); fh.write('\n')
-        old = os.path.join(base, 'build-report.json')
+        old = os.path.join(base, 'bw34-build-report.json' if isBW else 'build-report.json')
         prev = json.load(open(old)) if os.path.exists(old) else {'langs': {}}
         prev.update({k: v for k, v in report.items() if k != 'langs'}); prev['langs'].update(report['langs'])
         with open(old, 'w') as fh:
             json.dump(prev, fh, ensure_ascii=False, indent=1); fh.write('\n')
     elif not dump:
         os.makedirs(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3'), exist_ok=True)
-        with open(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3', 'report-add269.json' if is269 else 'report-add216.json' if only else 'report.json'), 'w') as fh:
+        with open(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3', 'report-bw34.json' if isBW else 'report-add269.json' if is269 else 'report-add216.json' if only else 'report.json'), 'w') as fh:
             json.dump(report, fh, ensure_ascii=False, indent=1); fh.write('\n')

@@ -109,7 +109,8 @@ const BOOKS = [
 for (const [id, b] of salafBooks)
   BOOKS.push({ id: `salaf-${id}`, group: 'salaf', title: { ar: b.title }, author: { ar: b.author }, publisher: { ar: 'المكتبة الشاملة', en: 'Al-Maktaba al-Shamela' }, url: `https://shamela.ws/book/${id}`, uses: ['salaf'] })
 
-const HISN = [...editionsFrom('hisn-meanings'), ...editionsFrom('hisn-meanings-2')]
+// (Talal, 1 Dec 2026 10:33: and binwahaf.com's editions, the author's own site)
+const HISN = [...editionsFrom('hisn-meanings'), ...editionsFrom('hisn-meanings-2'), ...(fs.existsSync(P('data/hisn-meanings-bw')) ? editionsFrom('hisn-meanings-bw') : [])]
 const PRON = fs.existsSync(P('data/hisn-pron')) ? editionsFrom('hisn-pron') : []
 const RIYAD = editionsFrom('riyad-meanings', { processed: true })
 const FORTY = editionsFrom('forty-meanings', { processed: true })

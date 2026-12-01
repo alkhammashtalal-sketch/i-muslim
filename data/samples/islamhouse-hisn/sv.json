@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/sv.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/sv/sv-hisnul-muslim.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 2833377, https://islamhouse.com/sv/books/2833377/.",
+ "lang": "sv",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/sv/sv-hisnul-muslim.pdf.txt",
+ "rows": [
+  {
+   "key": "10904",
+   "text": "Allah! Avlägsna mina synder från mig så som du avlägsnat öst från väst. Allah! Rena mig från mina synder så som det vita plagget renas från fläckar. Allah! Tvätta bort mina synder med is, vatten och snö.",
+   "line": 1233,
+   "arLine": 1212
+  },
+  {
+   "key": "3104",
+   "text": "Allah! Avlägsna mina synder från mig så som du avlägsnat öst från väst. Allah! Rena mig från mina synder så som det vita plagget renas från fläckar. Allah! Tvätta bort mina synder med is, vatten och snö.",
+   "line": 1233,
+   "arLine": 1212
+  },
+  {
+   "key": "3492",
+   "text": "Må Allah förse dig med gudsfruktan som din proviant, förlåta dina synder, samt underlätta det goda för dig var du än befinner dig.",
+   "line": 5054,
+   "arLine": 5049
+  },
+  {
+   "key": "3504",
+   "text": "I Allahs Namn. Jag har satt all min tillit till Allah. Det finns ingen rörelse och ingen styrka förutom med Allahs hjälp och vilja.",
+   "line": 989,
+   "arLine": 984
+  },
+  {
+   "key": "5431",
+   "text": "Alla lovprisningar tillkommer Allah som gett mig detta att äta och sörjt för mig. Min rörelse och styrka är endast med Allahs vilja.",
+   "line": 4483,
+   "arLine": 4476
+  },
+  {
+   "key": "5473",
+   "text": "Allah! Skydda oss från det håll de attackerar oss ifrån! Vi söker skydd hos Dig från deras ondska.",
+   "line": 3547,
+   "arLine": 3542
+  },
+  {
+   "key": "5884",
+   "text": "Allah! Håll mig genom det Du gjort lovligt borta från det Du gjort olovligt, och berika mig [med Din ynnest] så att jag inte behöver någon annan än Dig.",
+   "line": 3718,
+   "arLine": 3713
+  },
+  {
+   "key": "65461",
+   "text": "Allah! Jag har förtryckt mig själv [med] mycket [synder och brister] och ingen förlåter synder utom Du; så förlåt mig och var mig nådig, säkerligen är Du Den Förlåtande, Den Nåderike.",
+   "line": 1828,
+   "arLine": 1821
+  },
+  {
+   "key": "65511",
+   "text": "Törsten har försvunnit, venerna återfuktats och belöningen bekräftats, om Allah vill.",
+   "line": 4402,
+   "arLine": 4397
+  },
+  {
+   "key": "65527",
+   "text": "Allah! [Jag ber att det ska vara] ett gynnande regn.",
+   "line": 4344,
+   "arLine": 4340
+  },
+  {
+   "key": "8311",
+   "text": "Allah! Djibrâîl, Mîka’îl och Israfîls Herre. Himlarna och jordens Skapare. Den som känner allt det som är dolt för människor liksom det som de kan bevittna. Du dömer mellan Dina tjänare i det som de är oense om. Vägled mig genom Din tillåtelse till sanningen i det som de är oense om, sannerligen vägleder Du den Du vill till en rak väg.",
+   "line": 1324,
+   "arLine": 1313
+  },
+  {
+   "key": "evening:6093",
+   "text": "I Allahs namn [söker jag skydd]; Den i vars namn ingenting på jorden eller i himlarna [kan] skadas och Han är as-Samî´u [Den som Hör allt] al-´Alîm [Den Allvetande].",
+   "line": 2678,
+   "arLine": 2673
+  },
+  {
+   "key": "morning:5508",
+   "text": "Fri är Allah från alla brister och prisad vare Han; lika många gånger som Sin skapelse, lika många gånger som gör Honom nöjd, lika mycket som Hans tron väger, och lika många gånger som Hans ords vida antal.",
+   "line": 2852,
+   "arLine": 2845
+  },
+  {
+   "key": "morning:6093",
+   "text": "I Allahs namn [söker jag skydd]; Den i vars namn ingenting på jorden eller i himlarna [kan] skadas och Han är as-Samî´u [Den som Hör allt] al-´Alîm [Den Allvetande].",
+   "line": 2678,
+   "arLine": 2673
+  },
+  {
+   "key": "mq:calamity-0",
+   "text": "Vi tillhör Allah och till Honom skall vi återvända. Allah! Belöna mig för denna sorgliga händelse och ge mig något bättre efter [den].",
+   "line": 3977,
+   "arLine": 3971
+  },
+  {
+   "key": "mq:clothes-0",
+   "text": "Allah! Dig tillkommer alla lovprisningar. Du har klätt mig med detta plagg. Jag ber Dig om dess godhet och det goda som det gjorts för och jag söker Ditt skydd från det onda i det och det onda som det gjorts för.",
+   "line": 862,
+   "arLine": 847
+  },
+  {
+   "key": "mq:debt-0",
+   "text": "Allah! Håll mig genom det Du gjort lovligt borta från det Du gjort olovligt, och berika mig [med Din ynnest] så att jag inte behöver någon annan än Dig.",
+   "line": 3718,
+   "arLine": 3713
+  },
+  {
+   "key": "mq:distress-1",
+   "text": "Ingen har rätt att dyrkas förutom Du! Fri är Du från alla brister! Jag har gjort orätt mot mig själv.",
+   "line": 3523,
+   "arLine": 3519
+  },
+  {
+   "key": "mq:fasting-2",
+   "text": "Törsten har försvunnit, venerna återfuktats och belöningen bekräftats, om Allah vill.",
+   "line": 4402,
+   "arLine": 4397
+  },
+  {
+   "key": "mq:fear-0",
+   "text": "Allah! Skydda oss från det håll de attackerar oss ifrån! Vi söker skydd hos Dig från deras ondska.",
+   "line": 3547,
+   "arLine": 3542
+  }
+ ]
+}

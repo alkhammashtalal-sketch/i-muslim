@@ -2545,7 +2545,12 @@
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, qua Wikimedia Commons",
   "sources.islamhouse.take": "Hisnul Muslim, Bốn mươi Hadith của an-Nawawi và Riyad as-Salihin bằng ngôn ngữ của bạn, do con người dịch: ý nghĩa của từng lời tụng niệm và từng Hadith dưới văn bản tiếng Ả Rập, nơi số thứ tự và văn bản tiếng Ả Rập trùng với của chúng tôi",
-  "sources.islamhouse.terms": "Chính sách bằng văn bản của họ cho phép tái xuất bản, kể cả trong ứng dụng, không cần xin phép trước, với các điều kiện, trong đó: không thay đổi văn bản; ghi nguồn cùng người dịch hoặc nhà xuất bản; giữ và cập nhật phiên bản; và không có quảng cáo không phù hợp bên cạnh Qur’an và hadith."
+  "sources.islamhouse.terms": "Chính sách bằng văn bản của họ cho phép tái xuất bản, kể cả trong ứng dụng, không cần xin phép trước, với các điều kiện, trong đó: không thay đổi văn bản; ghi nguồn cùng người dịch hoặc nhà xuất bản; giữ và cập nhật phiên bản; và không có quảng cáo không phù hợp bên cạnh Qur’an và hadith.",
+  "sources.binwahaf.by": "Trang web chính thức của Sheikh Sa'id bin Ali bin Wahf al-Qahtani, tác giả cuốn Hisnul Muslim",
+  "sources.binwahaf.take": "Hisnul Muslim bằng ngôn ngữ của bạn từ trang web của tác giả, do con người dịch: ý nghĩa của câu dhikr dưới văn bản tiếng Ả Rập, ở nơi văn bản tiếng Ả Rập trùng với của chúng tôi, cho những câu adhkar mà không ấn bản nào trước đó có",
+  "sources.binwahaf.terms": "Trang web không có trang điều khoản và không cấm đăng lại. Chúng tôi hiển thị văn bản đúng như vốn có, không thay đổi, ghi rõ trang web kèm liên kết đến trang của cuốn sách.",
+  "sources.islam-nu.take": "Hisnul Muslim bằng tiếng Thụy Điển, do con người dịch, qua IslamHouse: ý nghĩa của câu dhikr dưới văn bản tiếng Ả Rập, ở nơi văn bản tiếng Ả Rập trùng với của chúng tôi",
+  "sources.islam-nu.terms": "Trong tệp: «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (bản tặng, không bán), và ứng dụng miễn phí. Chúng tôi hiển thị văn bản đúng như vốn có, ghi rõ nhà xuất bản và IslamHouse."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Nguồn và lời cảm ơn",

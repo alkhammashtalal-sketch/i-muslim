@@ -2504,7 +2504,12 @@
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, ta hanyar Wikimedia Commons",
   "sources.islamhouse.take": "Garkuwar Musulmi, Hadisai Arba’in na Nawawi da Riyadus Salihin da harshenka, fassarar mutane: ma’anar kowane zikiri da hadisi a ƙarƙashin rubutunsa na Larabci, inda lambarsa da rubutunsa na Larabci suka dace da namu",
-  "sources.islamhouse.terms": "Rubutacciyar manufarsu ta halatta sake wallafawa, har a manhajoji, ba tare da izini tun farko ba, bisa sharuɗɗa, daga ciki: ba a canza rubutun ba; ana ambaton tushe tare da mai fassara ko mawallafi; ana adana sigar kuma a sabunta ta; kuma babu tallace-tallacen da ba su dace ba kusa da Alƙur’ani da hadisi."
+  "sources.islamhouse.terms": "Rubutacciyar manufarsu ta halatta sake wallafawa, har a manhajoji, ba tare da izini tun farko ba, bisa sharuɗɗa, daga ciki: ba a canza rubutun ba; ana ambaton tushe tare da mai fassara ko mawallafi; ana adana sigar kuma a sabunta ta; kuma babu tallace-tallacen da ba su dace ba kusa da Alƙur’ani da hadisi.",
+  "sources.binwahaf.by": "Shafin hukuma na Shaikh Sa'id bin Ali bin Wahf al-Qahtani, marubucin Hisnul Muslim",
+  "sources.binwahaf.take": "Hisnul Muslim a harshenka daga shafin marubucinsa, mutane suka fassara: ma'anar zikiri a ƙarƙashin rubutunsa na Larabci, inda rubutunsa na Larabci ya yi daidai da namu, ga zikirin da babu bugun da ya gabata da ya kawo su",
+  "sources.binwahaf.terms": "Shafin ba shi da shafin sharuɗɗa kuma bai hana sake wallafawa ba. Muna nuna rubutun yadda yake, ba tare da canji ba, tare da ambaton shafin da mahaɗin shafin littafin.",
+  "sources.islam-nu.take": "Hisnul Muslim a harshen Sweden, mutane suka fassara, ta IslamHouse: ma'anar zikiri a ƙarƙashin rubutunsa na Larabci, inda rubutunsa na Larabci ya yi daidai da namu",
+  "sources.islam-nu.terms": "A cikin fayil ɗin: «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (kwafin kyauta, ba na sayarwa ba), kuma manhajar kyauta ce. Muna nuna rubutun yadda yake, tare da ambaton mawallafin da IslamHouse."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Majiyoyi da godiya",

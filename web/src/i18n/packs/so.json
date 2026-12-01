@@ -2486,7 +2486,12 @@
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, iyadoo loo marayo Wikimedia Commons",
   "sources.islamhouse.take": "Xisnul Muslim, Afartanka Xadiis ee Nawawi iyo Riyaadu Saalixiin oo luqaddaada ah, oo dad tarjumeen: macnaha dikri iyo xadiis kasta oo hoos yimaada qoraalkiisa Carabiga, meesha lambarkiisa iyo qoraalkiisa Carabigu ay la mid yihiin kuwayaga",
-  "sources.islamhouse.terms": "Siyaasaddooda qoran waxay oggolaanaysaa dib-u-daabacaad, xataa barnaamijyada, iyada oo aan oggolaansho hore loo baahnayn, shuruudo la socda, oo ay ka mid yihiin: qoraalka lama beddelo; isha waxaa lagu xusaa turjumaha ama daabacaha; nuqulka waa la ilaaliyaa oo la cusboonaysiiyaa; xayaysiis aan habboonayna laguma dhejiyo Qur’aanka iyo xadiiska agtooda."
+  "sources.islamhouse.terms": "Siyaasaddooda qoran waxay oggolaanaysaa dib-u-daabacaad, xataa barnaamijyada, iyada oo aan oggolaansho hore loo baahnayn, shuruudo la socda, oo ay ka mid yihiin: qoraalka lama beddelo; isha waxaa lagu xusaa turjumaha ama daabacaha; nuqulka waa la ilaaliyaa oo la cusboonaysiiyaa; xayaysiis aan habboonayna laguma dhejiyo Qur’aanka iyo xadiiska agtooda.",
+  "sources.binwahaf.by": "Bogga rasmiga ah ee Sheekh Saciid bin Cali bin Wahf al-Qaxdaani, qoraaga Xisnul Muslim",
+  "sources.binwahaf.take": "Xisnul Muslim oo luqaddaada ah, laga soo qaaday bogga qoraagiisa, ay dad turjumeen: macnaha dhikriga oo hoos yaal qoraalkiisa Carabiga, meesha qoraalkiisa Carabiga uu la mid yahay kayaga, dhikriyada aysan bixin daabacaad hore",
+  "sources.binwahaf.terms": "Boggu ma laha bog shuruudo ah mana mamnuucayo dib u daabacaadda. Qoraalka sidiisa ayaan u soo bandhignaa, isbeddel la'aan, annagoo xusayna bogga iyo xiriirka bogga kitaabka.",
+  "sources.islam-nu.take": "Xisnul Muslim oo af Iswiidhish ah, ay dad turjumeen, iyadoo loo marayo IslamHouse: macnaha dhikriga oo hoos yaal qoraalkiisa Carabiga, meesha qoraalkiisa Carabiga uu la mid yahay kayaga",
+  "sources.islam-nu.terms": "Faylka dhexdiisa: «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (nuqul hadiyad ah, lama iibiyo), barnaamijkuna waa bilaash. Qoraalka sidiisa ayaan u soo bandhignaa, annagoo xusayna daabacaha iyo IslamHouse."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Ilaha iyo mahadnaqa",

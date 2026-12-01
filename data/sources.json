@@ -455,10 +455,88 @@
     "hi": "उनकी लिखित नीति पूर्व अनुमति के बिना पुनः प्रकाशन और ऐप में उपयोग की अनुमति देती है, कुछ शर्तों पर, जैसे: पाठ में कोई बदलाव नहीं; अनुवादक या प्रकाशक के साथ स्रोत का उल्लेख; संस्करण सुरक्षित और अद्यतन; और क़ुरआन और हदीस के पास अनुचित विज्ञापन नहीं।"
    },
    "termsUrl": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
-   "versions": { "aa": "2019-02-05", "am": "am24v5.0 - 08/09/2026", "az": "2019-02-05", "bn": "2026-04-08", "bs": "2019-02-05", "de": "2019-02-05", "en": "en24v5.0 - 04/10/2026", "es": "es24v5.0 - 10/10/2026", "fa": "2019-02-05", "fr": "fr24v5.0 - 04/10/2026", "gu": "2023-05-19", "ha": "2019-02-05", "hi": "2026-04-08", "id": "id24v5.0 - 04/10/2026", "ilp": "2019-02-05", "it": "2020-05-28", "ja": "2019-02-05", "kbd": "2019-02-05", "ko": "2025-01-04", "ky": "2022-03-16", "lg": "2019-02-05", "mk": "mk24v5.0 - 08/09/2026", "ml": "2019-02-05", "ms": "2026-10-14", "nl": "nl24v5.0 - 08/09/2026", "om": "2026-10-23", "pt": "2023-02-20", "ro": "2021-03-28", "ru": "ru24v5.0 - 08/09/2026", "si": "2019-02-05", "so": "2019-02-05", "sq": "2019-02-05", "sr": "sr24v5.0 - 08/09/2026", "sw": "sw24v5.0 - 11/10/2026", "ta": "2019-02-05", "tg": "tg24v5.0 - 08/09/2026", "th": "2019-02-05", "tl": "tl24v5.0 - 11/10/2026", "tr": "2019-02-05", "uz": "2026-11-07", "vi": "2026-11-08", "zh": "zh24v5.0 - 14/09/2026" },
+   "versions": { "aa": "2019-02-05", "am": "am24v5.0 - 08/09/2026", "az": "2019-02-05", "bn": "2026-04-08", "bs": "2019-02-05", "de": "2019-02-05", "en": "en24v5.0 - 04/10/2026", "es": "es24v5.0 - 10/10/2026", "fa": "2019-02-05", "fr": "fr24v5.0 - 04/10/2026", "gu": "2023-05-19", "ha": "2019-02-05", "hi": "2026-04-08", "id": "id24v5.0 - 04/10/2026", "ilp": "2019-02-05", "it": "2020-05-28", "ja": "2019-02-05", "kbd": "2019-02-05", "ko": "2025-01-04", "ky": "2022-03-16", "lg": "2019-02-05", "mk": "mk24v5.0 - 08/09/2026", "ml": "2019-02-05", "ms": "2026-10-14", "nl": "nl24v5.0 - 08/09/2026", "om": "2026-10-23", "pt": "2023-02-20", "ro": "2021-03-28", "ru": "ru24v5.0 - 08/09/2026", "si": "2019-02-05", "so": "2019-02-05", "sq": "2019-02-05", "sr": "sr24v5.0 - 08/09/2026", "sv": "2022-01-29", "sw": "sw24v5.0 - 11/10/2026", "ta": "2019-02-05", "tg": "tg24v5.0 - 08/09/2026", "th": "2019-02-05", "tl": "tl24v5.0 - 11/10/2026", "tr": "2019-02-05", "uz": "2026-11-07", "vi": "2026-11-08", "zh": "zh24v5.0 - 14/09/2026" },
    "fetched": ["2026-11-12", "2026-11-20"],
    "site": "https://islamhouse.com/",
    "resources": ["رياض الصالحين (111275)", "Gardens of the Righteous (290639)", "Riyazus-Salihin (900)", "ترجمه فارسی ریاض الصالحین (255798)", "Сады праведных (65200)"]
+  },
+  {
+   "id": "binwahaf",
+   "group": "hadith",
+   "name": "binwahaf.com",
+   "by": {
+    "ar": "الموقع الرسمي للشيخ سعيد بن علي بن وهف القحطاني، مؤلف «حصن المسلم»",
+    "en": "The official site of Sheikh Saʿid ibn ʿAli ibn Wahf al-Qahtani, the author of Hisn al-Muslim",
+    "ur": "حصن المسلم کے مؤلف شیخ سعید بن علی بن وہف القحطانی کی سرکاری ویب سائٹ",
+    "id": "Situs resmi Syekh Said bin Ali bin Wahf al-Qahthani, penulis Hisnul Muslim",
+    "ms": "Laman rasmi Syeikh Said bin Ali bin Wahf al-Qahtani, pengarang Hisnul Muslim",
+    "tr": "Hısnu’l-Müslim’in yazarı Şeyh Saîd b. Ali b. Vehf el-Kahtânî’nin resmî sitesi",
+    "fr": "Le site officiel du cheikh Saʿid ibn ʿAli ibn Wahf al-Qahtani, l’auteur de la Citadelle du musulman",
+    "es": "El sitio oficial del jeque Saʿid ibn ʿAli ibn Wahf al-Qahtani, autor de La fortaleza del musulmán",
+    "bn": "হিসনুল মুসলিমের লেখক শাইখ সাঈদ ইবনে আলী ইবনে ওয়াহফ আল-কাহতানীর অফিসিয়াল সাইট",
+    "hi": "हिस्नुल मुस्लिम के लेखक शेख़ सईद बिन अली बिन वह्फ़ अल-क़हतानी की आधिकारिक साइट"
+   },
+   "take": {
+    "ar": "«حصن المسلم» بلغتك من موقع مؤلفه، بترجمة بشرية: معنى الذكر تحت نصه العربي، حيث طابق نصه العربي ما عندنا، للأذكار التي لا معنى لها في طبعة سابقة",
+    "en": "Hisn al-Muslim in your language from its author’s site, translated by people: a dhikr’s meaning under its Arabic, where its Arabic matches ours, for the adhkar no earlier edition gives",
+    "ur": "آپ کی زبان میں حصن المسلم اس کے مؤلف کی سائٹ سے، انسانی ترجمہ: ذکر کا معنی اس کے عربی متن کے نیچے، جہاں اس کا عربی متن ہمارے متن سے ملے، ان اذکار کے لیے جن کا معنی کسی پچھلے ایڈیشن میں نہیں",
+    "id": "Hisnul Muslim dalam bahasa Anda dari situs penulisnya, diterjemahkan oleh manusia: makna zikir di bawah teks Arabnya, bila teks Arabnya sama dengan milik kami, untuk zikir yang tidak ada maknanya di edisi sebelumnya",
+    "ms": "Hisnul Muslim dalam bahasa anda dari laman pengarangnya, diterjemahkan oleh manusia: makna zikir di bawah teks Arabnya, apabila teks Arabnya sama dengan milik kami, bagi zikir yang tiada maknanya dalam edisi terdahulu",
+    "tr": "Kendi dilinizde, yazarının sitesinden, insan çevirisiyle Hısnu’l-Müslim: Arapça metni bizimkiyle örtüşen zikrin anlamı, Arapça metninin altında; önceki bir baskının vermediği zikirler için",
+    "fr": "La Citadelle du musulman dans votre langue, depuis le site de son auteur, traduite par des personnes : le sens d’un dhikr sous son texte arabe, là où son texte arabe correspond au nôtre, pour les adhkar qu’aucune édition précédente ne donne",
+    "es": "La fortaleza del musulmán en tu idioma, desde el sitio de su autor, traducida por personas: el significado de un dhikr bajo su texto árabe, donde su texto árabe coincide con el nuestro, para los adhkar que ninguna edición anterior da",
+    "bn": "আপনার ভাষায় হিসনুল মুসলিম, এর লেখকের সাইট থেকে, মানুষের অনুবাদ: যিকিরের অর্থ তার আরবি পাঠের নিচে, যেখানে তার আরবি পাঠ আমাদের সাথে মেলে, সেই যিকিরগুলোর জন্য যার অর্থ আগের কোনো সংস্করণে নেই",
+    "hi": "आपकी भाषा में हिस्नुल मुस्लिम, उसके लेखक की साइट से, लोगों द्वारा अनुवादित: ज़िक्र का अर्थ उसके अरबी पाठ के नीचे, जहाँ उसका अरबी पाठ हमारे से मिले, उन अज़कार के लिए जिनका अर्थ किसी पिछले संस्करण में नहीं"
+   },
+   "terms": {
+    "ar": "لا صفحة شروط في الموقع، ولا منع فيه لإعادة النشر. ونعرض النص كما هو بلا تعديل، منسوبًا إليه برابط صفحة الكتاب.",
+    "en": "The site has no terms page and does not forbid republishing. We show the text as it is, unchanged, credited to it with a link to the book’s page.",
+    "ur": "سائٹ پر شرائط کا کوئی صفحہ نہیں، اور دوبارہ اشاعت کی ممانعت نہیں۔ ہم متن جوں کا توں، بغیر تبدیلی، کتاب کے صفحے کے ربط کے ساتھ اسی کی نسبت سے دکھاتے ہیں۔",
+    "id": "Situs ini tidak memiliki halaman ketentuan dan tidak melarang penerbitan ulang. Kami menampilkan teks apa adanya, tanpa diubah, dengan menyebut situsnya dan tautan ke halaman bukunya.",
+    "ms": "Laman ini tiada halaman syarat dan tidak melarang penerbitan semula. Kami memaparkan teks seadanya, tanpa diubah, dengan menyebut lamannya dan pautan ke halaman bukunya.",
+    "tr": "Sitede kullanım şartları sayfası yok ve yeniden yayımlamayı yasaklamıyor. Metni olduğu gibi, değiştirmeden, kitabın sayfasına bağlantıyla siteye nispet ederek gösteriyoruz.",
+    "fr": "Le site n’a pas de page de conditions et n’interdit pas la republication. Nous montrons le texte tel quel, sans modification, en le citant avec un lien vers la page du livre.",
+    "es": "El sitio no tiene página de condiciones y no prohíbe republicar. Mostramos el texto tal cual, sin cambios, citándolo con un enlace a la página del libro.",
+    "bn": "সাইটে শর্তাবলির কোনো পাতা নেই, এবং পুনঃপ্রকাশ নিষেধ করে না। আমরা পাঠ যেমন আছে তেমনই, অপরিবর্তিত, বইয়ের পাতার লিংকসহ তার নামে দেখাই।",
+    "hi": "साइट पर शर्तों का कोई पेज नहीं है, और वह पुनः प्रकाशन से मना नहीं करती। हम पाठ जैसा है वैसा, बिना बदलाव, किताब के पेज के लिंक के साथ उसी के नाम से दिखाते हैं।"
+   },
+   "fetched": [
+    "2026-12-01"
+   ],
+   "site": "https://binwahaf.com/en/book/854/"
+  },
+  {
+   "id": "islam-nu",
+   "group": "hadith",
+   "name": "islam.nu",
+   "take": {
+    "ar": "«حصن المسلم» بالسويدية، بترجمة بشرية عبر IslamHouse: معنى الذكر تحت نصه العربي، حيث طابق نصه العربي ما عندنا",
+    "en": "Hisn al-Muslim in Swedish, translated by people, through IslamHouse: a dhikr’s meaning under its Arabic, where its Arabic matches ours",
+    "ur": "سویڈش میں حصن المسلم، انسانی ترجمہ، IslamHouse کے ذریعے: ذکر کا معنی اس کے عربی متن کے نیچے، جہاں اس کا عربی متن ہمارے متن سے ملے",
+    "id": "Hisnul Muslim dalam bahasa Swedia, diterjemahkan oleh manusia, melalui IslamHouse: makna zikir di bawah teks Arabnya, bila teks Arabnya sama dengan milik kami",
+    "ms": "Hisnul Muslim dalam bahasa Sweden, diterjemahkan oleh manusia, melalui IslamHouse: makna zikir di bawah teks Arabnya, apabila teks Arabnya sama dengan milik kami",
+    "tr": "İsveççe Hısnu’l-Müslim, insan çevirisiyle, IslamHouse aracılığıyla: Arapça metni bizimkiyle örtüşen zikrin anlamı, Arapça metninin altında",
+    "fr": "La Citadelle du musulman en suédois, traduite par des personnes, via IslamHouse : le sens d’un dhikr sous son texte arabe, là où son texte arabe correspond au nôtre",
+    "es": "La fortaleza del musulmán en sueco, traducida por personas, a través de IslamHouse: el significado de un dhikr bajo su texto árabe, donde su texto árabe coincide con el nuestro",
+    "bn": "সুইডিশ ভাষায় হিসনুল মুসলিম, মানুষের অনুবাদ, IslamHouse-এর মাধ্যমে: যিকিরের অর্থ তার আরবি পাঠের নিচে, যেখানে তার আরবি পাঠ আমাদের সাথে মেলে",
+    "hi": "स्वीडिश में हिस्नुल मुस्लिम, लोगों द्वारा अनुवादित, IslamHouse के ज़रिए: ज़िक्र का अर्थ उसके अरबी पाठ के नीचे, जहाँ उसका अरबी पाठ हमारे से मिले"
+   },
+   "terms": {
+    "ar": "في الملف أنه نسخة هدية من ناشره لا للبيع، والتطبيق مجاني. ونعرض النص كما هو، منسوبًا إلى ناشره وإلى IslamHouse.",
+    "en": "In the file: «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (a gift copy, not for sale), and the app is free. We show the text as it is, credited to it and to IslamHouse.",
+    "ur": "فائل میں لکھا ہے کہ یہ ناشر کا ہدیہ نسخہ ہے، فروخت کے لیے نہیں، اور ایپ مفت ہے۔ ہم متن جوں کا توں، ناشر اور IslamHouse کی نسبت سے دکھاتے ہیں۔",
+    "id": "Di dalam berkas: «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (salinan hadiah, tidak untuk dijual), dan aplikasi ini gratis. Kami menampilkan teks apa adanya, dengan menyebutnya dan IslamHouse.",
+    "ms": "Dalam fail: «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (naskhah hadiah, bukan untuk dijual), dan aplikasi ini percuma. Kami memaparkan teks seadanya, dengan menyebutnya dan IslamHouse.",
+    "tr": "Dosyada: «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (hediye nüsha, satılık değildir) ve uygulama ücretsizdir. Metni olduğu gibi, ona ve IslamHouse’a nispet ederek gösteriyoruz.",
+    "fr": "Dans le fichier : «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (exemplaire offert, ne pas vendre), et l’application est gratuite. Nous montrons le texte tel quel, en le citant avec IslamHouse.",
+    "es": "En el archivo: «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (ejemplar de regalo, no a la venta), y la aplicación es gratuita. Mostramos el texto tal cual, citándolo junto con IslamHouse.",
+    "bn": "ফাইলে লেখা আছে এটি প্রকাশকের উপহার কপি, বিক্রির জন্য নয়, আর অ্যাপটি বিনামূল্যে। আমরা পাঠ যেমন আছে তেমনই, প্রকাশক ও IslamHouse-এর নামে দেখাই।",
+    "hi": "फ़ाइल में लिखा है कि यह प्रकाशक की उपहार प्रति है, बिक्री के लिए नहीं, और ऐप मुफ़्त है। हम पाठ जैसा है वैसा, प्रकाशक और IslamHouse के नाम से दिखाते हैं।"
+   },
+   "fetched": [
+    "2026-12-01"
+   ],
+   "site": "https://islamhouse.com/sv/books/2833377/"
   },
   {
    "id": "shamela",

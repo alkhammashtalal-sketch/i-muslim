@@ -2600,7 +2600,12 @@
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, via Wikimedia Commons",
   "sources.islamhouse.take": "La fortezza del musulmano, i Quaranta hadith di an-Nawawi e Riyad as-Salihin nella tua lingua, tradotti da persone: il significato di ogni dhikr e di ogni hadith sotto il suo testo arabo, dove il suo numero e il suo testo arabo corrispondono ai nostri",
-  "sources.islamhouse.terms": "La loro politica scritta consente di ripubblicare, anche nelle app, senza permesso preventivo, a condizioni, tra cui: il testo invariato; la fonte citata con il traduttore o l’editore; la versione conservata e aggiornata; e nessuna pubblicità inappropriata accanto al Corano e agli hadith."
+  "sources.islamhouse.terms": "La loro politica scritta consente di ripubblicare, anche nelle app, senza permesso preventivo, a condizioni, tra cui: il testo invariato; la fonte citata con il traduttore o l’editore; la versione conservata e aggiornata; e nessuna pubblicità inappropriata accanto al Corano e agli hadith.",
+  "sources.binwahaf.by": "Il sito ufficiale dello sceicco Saʿid ibn ʿAli ibn Wahf al-Qahtani, autore della Fortezza del musulmano",
+  "sources.binwahaf.take": "La Fortezza del musulmano nella tua lingua dal sito del suo autore, tradotta da persone: il significato di un dhikr sotto il suo testo arabo, dove il suo testo arabo coincide con il nostro, per gli adhkar che nessuna edizione precedente offre",
+  "sources.binwahaf.terms": "Il sito non ha una pagina di condizioni e non vieta la ripubblicazione. Mostriamo il testo così com’è, senza modifiche, citando il sito con un link alla pagina del libro.",
+  "sources.islam-nu.take": "La Fortezza del musulmano in svedese, tradotta da persone, tramite IslamHouse: il significato di un dhikr sotto il suo testo arabo, dove il suo testo arabo coincide con il nostro",
+  "sources.islam-nu.terms": "Nel file: «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (copia in dono, non in vendita), e l’app è gratuita. Mostriamo il testo così com’è, citando l’editore e IslamHouse."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Fonti e ringraziamenti",

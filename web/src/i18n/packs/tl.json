@@ -2540,7 +2540,12 @@
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, sa pamamagitan ng Wikimedia Commons",
   "sources.islamhouse.take": "Ang Hisnul Muslim, ang Apatnapung Hadith ni an-Nawawi at ang Riyad as-Salihin sa iyong wika, isinalin ng mga tao: ang kahulugan ng bawat dhikr at hadith sa ilalim ng tekstong Arabe nito, kung saan tumutugma ang numero at tekstong Arabe nito sa amin",
-  "sources.islamhouse.terms": "Pinapayagan ng kanilang nakasulat na patakaran ang muling paglalathala, pati sa mga app, nang walang paunang pahintulot, sa ilang kondisyon, kabilang ang: hindi binabago ang teksto; binabanggit ang pinagmulan kasama ang tagasalin o tagapaglathala; iniingatan at ina-update ang bersyon; at walang di-angkop na patalastas sa tabi ng Qur’an at hadith."
+  "sources.islamhouse.terms": "Pinapayagan ng kanilang nakasulat na patakaran ang muling paglalathala, pati sa mga app, nang walang paunang pahintulot, sa ilang kondisyon, kabilang ang: hindi binabago ang teksto; binabanggit ang pinagmulan kasama ang tagasalin o tagapaglathala; iniingatan at ina-update ang bersyon; at walang di-angkop na patalastas sa tabi ng Qur’an at hadith.",
+  "sources.binwahaf.by": "Ang opisyal na site ni Shaykh Saʿid ibn ʿAli ibn Wahf al-Qahtani, ang may-akda ng Hisnul Muslim",
+  "sources.binwahaf.take": "Ang Hisnul Muslim sa iyong wika mula sa site ng may-akda nito, isinalin ng mga tao: ang kahulugan ng dhikr sa ilalim ng tekstong Arabe nito, kung saan tumutugma ang tekstong Arabe nito sa amin, para sa mga adhkar na walang naunang edisyon ang nagbibigay",
+  "sources.binwahaf.terms": "Walang pahina ng mga tuntunin ang site at hindi nito ipinagbabawal ang muling paglalathala. Ipinapakita namin ang teksto kung ano ito, nang walang pagbabago, binabanggit ang site kasama ang link sa pahina ng aklat.",
+  "sources.islam-nu.take": "Ang Hisnul Muslim sa Swedish, isinalin ng mga tao, sa pamamagitan ng IslamHouse: ang kahulugan ng dhikr sa ilalim ng tekstong Arabe nito, kung saan tumutugma ang tekstong Arabe nito sa amin",
+  "sources.islam-nu.terms": "Sa file: «Copyright © 2020 www.islam.nu · Gåvoexemplar – ej till försäljning» (kopyang regalo, hindi ipinagbibili), at libre ang app. Ipinapakita namin ang teksto kung ano ito, binabanggit ang tagapaglathala at ang IslamHouse."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Mga sanggunian at pasasalamat",

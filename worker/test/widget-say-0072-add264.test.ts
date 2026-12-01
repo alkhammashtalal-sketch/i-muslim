@@ -88,6 +88,8 @@ describe('the widget’s data: two lines under each dhikr outside Arabic (add264
       const mean = opt(`data/hisn-meanings/${lang}.json`)
       // add-on 0072-add269: a second edition after the first, another IslamHouse book after HadeethEnc
       const mean2 = opt(`data/hisn-meanings-2/${lang}.json`)
+      // Talal, 1 Dec 2026 10:33: binwahaf.com's edition after the two
+      const meanBw = opt(`data/hisn-meanings-bw/${lang}.json`)
       const books = opt(`data/dhikr-books/${lang}.json`)
       const auto = SCRIPT_OF[lang] === 'Arab' ? {} : json(`data/dhikr-say-auto/${SCRIPT_OF[lang]}.json`).rows
       for (const { key } of sayKeys()) {
@@ -95,7 +97,7 @@ describe('the widget’s data: two lines under each dhikr outside Arabic (add264
         const latin = SCRIPT_OF[lang] === 'Latn'
         const want = SCRIPT_OF[lang] === 'Arab' ? null : (pron[key]?.text ?? hde[key]?.say ?? (latin ? (enPron[key]?.text ?? enHde[key]?.say) : undefined) ?? auto[key] ?? null)
         expect(g.say?.text ?? null, `${lang} ${key}`).toBe(want)
-        const mine = mean[key]?.text ?? mean2[key]?.text ?? hde[key]?.meaning ?? books[key]?.text
+        const mine = mean[key]?.text ?? mean2[key]?.text ?? meanBw[key]?.text ?? hde[key]?.meaning ?? books[key]?.text
         expect(g.meaning?.text ?? null).toBe(mine ?? enMean[key]?.text ?? enHde[key]?.meaning ?? null)
         expect(g.meaningNone).toBe(!mine)
       }
@@ -192,7 +194,8 @@ describe('every line has its source (add266 §5)', () => {
       for (const k of keys()) {
         const m = meaningLine(k, f).meaning
         if (m) expect(['book', 'hadeethenc'], `${lang} ${k}`).toContain(m.from)
-        if (m) expect(m.source?.url).toMatch(/^https:\/\/(islamhouse\.com|hadeethenc\.com)\//)
+        // (Talal, 1 Dec 2026 10:33: and Hisn al-Muslim's author's own site, binwahaf.com)
+        if (m) expect(m.source?.url).toMatch(/^https:\/\/(islamhouse\.com|hadeethenc\.com|binwahaf\.com)\//)
       }
     }
   })
