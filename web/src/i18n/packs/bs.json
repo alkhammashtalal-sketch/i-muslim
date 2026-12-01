@@ -3270,5 +3270,27 @@
   "names.cards-codex1": "Dijelovi rukopisa 1",
   "names.cards-codex2": "Dijelovi rukopisa 2",
   "names.cards-glass": "Staklene kartice"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "Rijadus-salihin",
+  "author": "imama en-Nevevija",
+  "intro": "Cijela knjiga po svojim knjigama, poglavljima i hadisima, na arapskom tekstu kako ga izdanje štampa, a ispod svakog hadisa njegov prijevod koji su uradili ljudi na vašem jeziku, gdje postoji.",
+  "edition": "Arapski tekst iz izdanja IslamHouse",
+  "firstPart": "Prva poglavlja",
+  "authorIntro": "Autorov uvod",
+  "babN": "Poglavlje {n}",
+  "hadithN": "Hadis {n}",
+  "countN": "Hadisi: {n}",
+  "takhrij": "Izvori u izdanju",
+  "weak": "Slab prema izvorima izdanja",
+  "humanTr": "Preveli ljudi",
+  "english": "Još nema prijevoda ovog hadisa koji su uradili ljudi na vašem jeziku; ovo je njegov engleski prijevod.",
+  "noTr": "Još nema prijevoda ovog hadisa koji su uradili ljudi na vašem jeziku.",
+  "hadeethenc": "Njegovo objašnjenje u Enciklopediji hadisa",
+  "prev": "Prethodno poglavlje",
+  "next": "Sljedeće poglavlje",
+  "index": "Poglavlja",
+  "dayTitle": "Hadis dana iz Rijadus-salihina",
+  "missing": "Knjiga nije u ovoj verziji aplikacije."
  }
 }

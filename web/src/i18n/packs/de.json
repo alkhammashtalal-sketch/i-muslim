@@ -3341,5 +3341,27 @@
   "names.cards-codex1": "Handschriftenabschnitte 1",
   "names.cards-codex2": "Handschriftenabschnitte 2",
   "names.cards-glass": "Glaskarten"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "Riyad as-Salihin",
+  "author": "von Imam an-Nawawi",
+  "intro": "Das ganze Buch nach seinen Büchern, Kapiteln und Hadithen, im arabischen Text, wie die Ausgabe ihn druckt, und unter jedem Hadith seine Übersetzung von Menschen in Ihrer Sprache, wo es sie gibt.",
+  "edition": "Der arabische Text aus der Ausgabe von IslamHouse",
+  "firstPart": "Die ersten Kapitel",
+  "authorIntro": "Die Einleitung des Verfassers",
+  "babN": "Kapitel {n}",
+  "hadithN": "Hadith {n}",
+  "countN": "Hadithe: {n}",
+  "takhrij": "Quellenangaben der Ausgabe",
+  "weak": "Schwach nach den Quellenangaben der Ausgabe",
+  "humanTr": "Von Menschen übersetzt",
+  "english": "Noch keine Übersetzung dieses Hadith von Menschen in Ihrer Sprache; dies ist seine englische Übersetzung.",
+  "noTr": "Noch keine Übersetzung dieses Hadith von Menschen in Ihrer Sprache.",
+  "hadeethenc": "Seine Erläuterung in HadeethEnc",
+  "prev": "Vorheriges Kapitel",
+  "next": "Nächstes Kapitel",
+  "index": "Kapitel",
+  "dayTitle": "Hadith des Tages aus Riyad as-Salihin",
+  "missing": "Das Buch ist in dieser Version der App nicht enthalten."
  }
 }

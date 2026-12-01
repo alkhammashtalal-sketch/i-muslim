@@ -1,0 +1,59 @@
+/* «رياض الصالحين» in the library (decision 420): tokens only (night follows), sizes in rem so the phone's text size
+ * applies; the hadith in the text face, its lines never touching (line-height 1.9, CLAUDE.md §8). */
+.ry-screen { padding-top: 4px; }
+.ry-by { margin: 0 0 4px; font-weight: 600; color: var(--gold-dark); }
+.ry-credit { margin: 8px 0 0; font-size: 0.8125rem; line-height: 1.7; color: var(--muted); }
+.ry-credit a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.ry-fold {
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  text-align: start;
+  cursor: pointer;
+}
+.ry-kitab-card h2 { margin: 0 0 8px; font-size: 1.0625rem; color: var(--gold-dark); }
+.ry-babs { list-style: none; margin: 0; padding: 0; }
+.ry-babs li + li { border-top: 1px solid var(--hairline); }
+.ry-babs a {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 12px;
+  align-items: baseline;
+  min-height: 44px;
+  padding: 10px 2px;
+  color: var(--text);
+  text-decoration: none;
+}
+.ry-babs-n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.875rem; }
+.ry-babs-t { line-height: 1.8; }
+.ry-babs-c { grid-column: 2; font-size: 0.8125rem; color: var(--muted); }
+.ry-head .ry-kitab { margin: 0; font-size: 0.875rem; color: var(--gold-dark); font-weight: 600; }
+.ry-babn { margin: 2px 0 0; font-size: 0.8125rem; color: var(--muted); }
+.ry-head .ry-bab { margin: 4px 0 6px; font-size: 1.1875rem; line-height: 1.9; color: var(--text); font-weight: 600; }
+.ry-sub { font-weight: 500; }
+.ry-intro { margin: 8px 0 0; font-family: var(--font-text); font-size: 1.0625rem; line-height: 2; white-space: pre-line; }
+.ry-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.ry-hadith {
+  background: var(--card);
+  border-radius: 22px;
+  border: 1px solid var(--hairline);
+  padding: 14px 16px 12px;
+  scroll-margin-top: 80px;
+}
+.ry-hadith.is-focus { border-color: var(--gold); }
+.ry-num { margin: 0 0 6px; font-size: 0.8125rem; font-weight: 600; color: var(--gold-dark); }
+.ry-weak { margin: 0 0 8px; }
+.ry-text { text-align: start; white-space: pre-line; }
+.ry-takhrij { margin: 10px 0 0; font-size: 0.8125rem; line-height: 1.8; color: var(--muted); }
+.ry-lbl { font-weight: 600; }
+.ry-tr { margin: 12px 0 0; }
+.ry-tr .txt { white-space: pre-line; }
+.ry-none { margin: 12px 0 0; }
+.ry-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 10px; }
+.ry-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 16px 0 0; }
+.ry-day h2 { margin-bottom: 10px; }
+.ry-day .ry-hadith { border: 0; padding: 0; background: none; }

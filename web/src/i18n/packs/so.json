@@ -3268,5 +3268,27 @@
   "names.cards-codex1": "Qaybaha qoraalka gacmeed 1",
   "names.cards-codex2": "Qaybaha qoraalka gacmeed 2",
   "names.cards-glass": "Kaararka muraayadda"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "Riyaad Saalixiin",
+  "author": "Imaam an-Nawawi",
+  "intro": "Kitaabka oo dhan, kutubtiisa, cutubyadiisa iyo xadiisyadiisa, qoraalkiisa Carabiga sida daabacaaddu u qortay, iyo xadiis kasta hoostiisa turjumaaddiisa dad sameeyeen oo luqaddaada ah, meeshii ay jirto.",
+  "edition": "Qoraalka Carabiga ee daabacaadda IslamHouse",
+  "firstPart": "Cutubyada hore",
+  "authorIntro": "Hordhaca qoraaga",
+  "babN": "Cutubka {n}",
+  "hadithN": "Xadiiska {n}",
+  "countN": "Xadiisyo: {n}",
+  "takhrij": "Tixraacyada daabacaadda",
+  "weak": "Daciif sida tixraacyada daabacaadda",
+  "humanTr": "Dad baa turjumay",
+  "english": "Xadiiskan wali ma laha turjumaad dad sameeyeen oo luqaddaada ah; kani waa turjumaaddiisa Ingiriisiga.",
+  "noTr": "Xadiiskan wali ma laha turjumaad dad sameeyeen oo luqaddaada ah.",
+  "hadeethenc": "Sharraxaaddiisa Encyclopedia-da Xadiiska",
+  "prev": "Cutubkii hore",
+  "next": "Cutubka xiga",
+  "index": "Cutubyada",
+  "dayTitle": "Xadiiska maanta ee Riyaad Saalixiin",
+  "missing": "Kitaabkan kuma jiro noocan barnaamijka."
  }
 }
