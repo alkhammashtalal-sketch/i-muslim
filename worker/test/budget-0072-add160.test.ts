@@ -43,6 +43,12 @@ export const MEASURED = {
   ios: { mainGzip: 235_641, bootGzip: 752_529, cssGzip: 46_908, assets: 143_592_132 },
   android: { mainGzip: 238_784, bootGzip: 759_739, cssGzip: 52_219, assets: 128_364_619 },
 } as const
+/** The apps' folders, raised by Talal on 1 December 2026 21:01 (relay/w1/go.md; coordinator decision 430, build34-1.3.1
+ *  cc87950c9 measured iPhone 151.9 MB, Android 136.7 MB against 147.9 / 132.2): approved content (Riyad al-Salihin,
+ *  the Library, Hisn al-Muslim editions), Talal 1 Dec 21:01. iPhone 160 MB; Android by the same ratio,
+ *  132.2 x 160 / 147.9 = 143.0 MB (Talal wrote «~140»; the ratio is used). Bytes, decimal MB. The trace is in
+ *  relay/w1/0072-review-queue/budget34.md. */
+export const FOLDER_LIMIT = { ios: 160_000_000, android: 143_000_000 } as const
 /** The budget: what was measured, plus 3%. */
 export const BUDGET_MARGIN = 0.03
 const budget = (n: number) => Math.ceil(n * (1 + BUDGET_MARGIN))
@@ -94,8 +100,11 @@ describe('the size budget (add-on 0072-add160 §ب12)', () => {
         check(`${k} before the first screen (gzip)`, r[k].boot.gzip, MEASURED[k].bootGzip)
         check(`${k} first screen's CSS (gzip)`, r[k].css.gzip, MEASURED[k].cssGzip)
       }
-      check('iPhone app folder', r.ios.assets, MEASURED.ios.assets)
-      check('Android app folder', r.android.assets, MEASURED.android.assets)
+      const limit = (what: string, got: number, max: number) => {
+        if (got > max) over.push(`${what}: ${got} bytes, over the limit of ${max} (Talal 1 Dec 21:01)`)
+      }
+      limit('iPhone app folder', r.ios.assets, FOLDER_LIMIT.ios)
+      limit('Android app folder', r.android.assets, FOLDER_LIMIT.android)
       expect(over).toEqual([])
     },
     900_000,

@@ -132,7 +132,7 @@ and fails when any of these is more than **3%** over what was measured after thi
 | Main (gzip) | 444,063 → 457,385 | 235,641 → 242,711 | 238,784 → 245,948 |
 | Before the first screen (gzip) | 729,765 → 751,658 | 752,529 → 775,105 | 759,739 → 782,532 |
 | First-screen CSS (gzip) | 46,829 → 48,234 | 46,908 → 48,316 | 52,219 → 53,786 |
-| App folder without the offline copy (bytes) | — | 143,592,132 → 147,899,896 | 128,364,619 → 132,215,558 |
+| App folder without the offline copy (bytes) | — | 143,592,132 → **160,000,000** | 128,364,619 → **143,000,000** |
 
 **Measured again on 26 November 2026** (the 1.3.1 candidate, add-on 0072-add252 §3.3, decision 351): the lines of 12
 November (web 360,710 / 616,315 / 41,048; iPhone 200,210 / 633,631 / 41,102 / 83,916,404; Android 202,319 / 639,129 /
@@ -140,6 +140,12 @@ November (web 360,710 / 616,315 / 41,048; iPhone 200,210 / 633,631 / 41,102 / 83
 `relay/w1/0072-review-queue/final-1.3.1/budget.md`; the one thing not ordered by any add-on, the apps' first screen
 loading three style sheets (wcard.css, share-ajr.css and pending.css left out of `boot-css-native.ts`), was fixed at
 its root, so the first screen is one style sheet again.
+
+**The apps' folders raised on 1 December 2026** (Talal 21:01, relay/w1/go.md; coordinator decision 430): build 34
+(build34-1.3.1 cc87950c9) measured iPhone 151.9 MB and Android 136.7 MB against 147.9 / 132.2. Approved content
+(Riyad al-Salihin, the Library, Hisn al-Muslim editions). The iPhone line is 160 MB; Android by the same ratio,
+132.2 × 160 / 147.9 = 143.0 MB (Talal wrote «~140»; the ratio is used). These two lines are fixed limits, not
+measured + 3%.
 
 It also holds the first screen to one style sheet in the order of the two lists, and App.tsx's screens to `lazy()`.
 The folders count what the checkout has (public/'s data built from data/raw); the offline copy (15.0 MB, made from
