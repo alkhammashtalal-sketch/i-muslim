@@ -94,7 +94,8 @@ describe('Hisn al-Muslim from IslamHouse (decision 15 of 1.3)', () => {
       expect(f.lang).not.toBe('ar')
       expect(f.source.url, f.lang).toBe(`https://islamhouse.com/${f.lang}/books/${f.source.item}/`)
       expect(f.source.version, f.lang).toMatch(/^(\d{4}-\d{2}-\d{2}|[a-z]{2}\d+v[\d.]+ - \d{2}\/\d{2}\/\d{4})$/)
-      expect(Object.keys(f.rows).length, f.lang).toBeGreaterThan(10)
+      // add-on 0072-add269: an edition read by two OCR engines keeps every dhikr whose lines were all accepted, however few
+      expect(Object.keys(f.rows).length, f.lang).toBeGreaterThan(/add-on 0072-add269/.test((f.source as { ocr?: string }).ocr ?? '') ? 0 : 10)
     }
   })
 
@@ -117,7 +118,8 @@ describe('Hisn al-Muslim from IslamHouse (decision 15 of 1.3)', () => {
       expect(s.rows.length, f.lang).toBeGreaterThan(0)
       expect(s.rows.length, f.lang).toBeLessThanOrEqual(20)
       // the book's text, or (decision 134) its OCR merged from tesseract.js and Vision
-      expect([`data/raw/staging-1.3/islamhouse-hisn/${f.lang}/${f.source.file}.txt`, `data/raw/staging-1.3/islamhouse-hisn/${f.lang}/${f.source.file}.ocrm.txt`]).toContain(s.staged)
+      // (add-on 0072-add269) the two engines' accepted lines
+      expect([`data/raw/staging-1.3/islamhouse-hisn/${f.lang}/${f.source.file}.txt`, `data/raw/staging-1.3/islamhouse-hisn/${f.lang}/${f.source.file}.ocrm.txt`, `data/raw/staging-1.3/islamhouse-hisn/${f.lang}/${f.source.file}.ocr2.txt`]).toContain(s.staged)
       for (const r of s.rows) expect(f.rows[r.key]?.text, `${f.lang} ${r.key}`).toBe(r.text)
       if (!fs.existsSync(P(s.staged))) continue
       staged++
