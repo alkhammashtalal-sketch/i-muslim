@@ -2,7 +2,7 @@
 # dhikr with no human meaning in a language, with the places searched (relay/w1/0072-review-queue/add269/search.json,
 # written by the search). Python standard library only; reads the two inventory files.
 #   python3 scripts/audit/human-inventory-269-report.py <before.json> <after.json> <search.json> <out.md> <out-noedition.md> [--pending ur,bn,…]
-import json, sys
+import json, os, sys
 
 before, after, search = (json.load(open(p)) for p in sys.argv[1:4])
 out_md, out_ne = sys.argv[4], sys.argv[5]
@@ -79,5 +79,16 @@ for l in langs:
         ar = x['ar'][:60] + ('…' if len(x['ar']) > 60 else '')
         ne.append(f"| {x['key']} | {x['hadith']} | {ar} | {'card only' if x['hadithTr'] else 'none'}{' (EN under the line)' if x['line'] == 'en' else ''} |")
     ne.append('')
+# the qudsi of the day: the book's hadiths with no reviewed HadeethEnc match have no human translation in any language
+qr = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../data/qudsi-1.3.json')))['rows']
+nomatch = [r['n'] for r in qr if not r.get('hadeethenc')]
+ne.append('## The qudsi of the day (al-ʿAdawī, 164)')
+ne.append(f'- No HadeethEnc match (and no translation of the book found anywhere searched): {len(nomatch)} hadiths, by the book\'s numbers: '
+          + ', '.join(map(str, nomatch)) + '. Shown in Arabic with the qudsi line in every language.')
+ne.append('- Per language, the qudsi with no human translation (none / English under the line): '
+          + ', '.join(f"{l} {t(after, 'qudsi', l)['none']}/{t(after, 'qudsi', l)['en']}" for l in langs) + '.')
+ne.append('')
+ne.append('## The hadiths shown (3,573), per language with no HadeethEnc row')
+ne.append(', '.join(f"{l} {t(after, 'hadith', l)['none']}" for l in langs) + '. (HadeethEnc is the only fixed source of hadith translations; the ids are in inventory.json.)')
 open(out_ne, 'w').write('\n'.join(ne) + '\n')
 print('written', out_md, out_ne)
