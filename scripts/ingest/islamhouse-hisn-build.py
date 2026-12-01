@@ -921,6 +921,15 @@ def build(lang, cfg, E, dump=False):
         if not hits:
             misses['no Arabic block'] += 1
             continue
+        if ocr2 is not None:
+            # the places of the lines after each matched block, to the next block (scripts/ingest/ocr-regions.py: engine B
+            # reads those bands), whether or not engine A's reading lets the paragraph be found
+            for hb in hits:
+                for i in range(hb['end'] + 1, min(len(lines), hb['end'] + 1 + cfg.get('limit', 40))):
+                    if i in starts:
+                        break
+                    if i < len(ocr2) and ocr2[i] and 'box' in ocr2[i]:
+                        REGIONS.setdefault(ocr2[i]['page'], []).append(ocr2[i]['box'])
         got = []
         for b in hits:
             if cfg['pick'] == 'pdf-para':
@@ -985,9 +994,6 @@ def build(lang, cfg, E, dump=False):
             # the whole dhikr back, and its lines go to the review queue
             idx = USED.get(j, [j])
             st = [ocr2[i] for i in idx if i < len(ocr2) and ocr2[i] and 'status' in ocr2[i]]
-            for x in st:
-                # the places of every dhikr's lines, for scripts/ingest/ocr-regions.py (engine B reads those parts)
-                REGIONS.setdefault(x['page'], []).append(x['box'])
             waiting = [x for x in st if x['status'] not in ('ok', 'verdict')]
             if not st or waiting:
                 misses['OCR lines waiting on review' if st else 'no OCR line'] += 1
