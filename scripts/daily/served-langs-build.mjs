@@ -44,7 +44,8 @@ const MEANINGS_ADD216 = PROC('meanings-add216.jsonl')
 const HADITH = PROC('hadith.jsonl')
 const HADITH_WEAK = PROC('hadith_weak.jsonl')
 // HadeethEnc's six of the 16 (add-on 0072-add216 §1), built apart (hadeethenc-build.mjs --add216); read when present
-const HADITH_216 = [PROC('hadith-add216.jsonl'), PROC('hadith_weak-add216.jsonl')].filter((f) => fs.existsSync(f))
+// and the eleven served languages of add-on 0072-add269 (hadeethenc-build.mjs --add269), the same way
+const HADITH_216 = [PROC('hadith-add216.jsonl'), PROC('hadith_weak-add216.jsonl'), PROC('hadith-add269.jsonl'), PROC('hadith_weak-add269.jsonl')].filter((f) => fs.existsSync(f))
 const MOKHTASAR = P('data/raw/quranenc-mokhtasar')
 const OUT = P('data/served-langs.json')
 

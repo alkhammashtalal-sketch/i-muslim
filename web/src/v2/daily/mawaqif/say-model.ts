@@ -13,7 +13,7 @@
 //            4. by rule from the vowelled Arabic (data/dhikr-say-auto/<Script>.json, scripts/mawaqif/say-auto.mjs) in
 //               the reader's script, shown without a mark (add266 §2: «ويُعرض الآلي بلا وسم إن اجتاز الفحص»), the data
 //               saying `from: 'auto'`;
-//            Arabic-script readers (ur fa ps ku) read the Arabic letters themselves, with their marks, as they read the
+//            Arabic-script readers (ur fa ps ku, and ug since add269) read the Arabic letters themselves, with their marks, as they read the
 //            Quran: no line (add266 §2ج; relay/w1/0072-review-queue/widget-say/places.md says why).
 //   meaning  1. Hisn al-Muslim in the reader's language (data/hisn-meanings/<lang>.json, decision 15 of 1.3);
 //            2. HadeethEnc's own title of the dhikr's hadith in the reader's language (data/hadeethenc-dhikr, `meaning`);
@@ -41,7 +41,7 @@ const BY_SCRIPT: [string, string[]][] = [
   ['CyrlUz', ['uz']],
   ['Deva', ['hi']],
   ['Beng', ['bn']],
-  ['Arab', ['ur', 'fa', 'ps', 'ku']],
+  ['Arab', ['ur', 'fa', 'ps', 'ku', 'ug']],
   ['Hani', ['zh']],
   ['Kana', ['ja']],
   ['Thai', ['th']],
@@ -73,7 +73,8 @@ export type GlossLine = { text: string; lang: string; dir: 'ltr' | 'rtl'; from: 
  *  then the English edition's, where there is one. */
 export type DhikrGloss = { say: GlossLine | null; sayWhy: SayWhy | null; meaning: GlossLine | null; meaningNone: boolean; meaningWhy: 'no-source' | null }
 
-const RTL = new Set(['ur', 'fa', 'ps', 'ku'])
+// the right-to-left content languages (web/src/v2/lang/served.ts RTL): Uyghur and N'Ko too (add-on 0072-add269)
+const RTL = new Set(['ur', 'fa', 'ps', 'ku', 'ug', 'nqo'])
 const dirOf = (lang: string) => (RTL.has(lang) ? 'rtl' : 'ltr')
 const hisnSrc = (f: HisnFile): GlossSource => ({ kind: 'hisn', url: f.source.url, by: f.source.by })
 const hdeSrc = (f: HdeFile, k: string): GlossSource => ({ kind: 'hadeethenc', url: `https://hadeethenc.com/${f.lang}/browse/hadith/${f.rows[k].hadith}`, version: f.rows[k].version })

@@ -23,18 +23,22 @@
 // Add-on 0072-add216 §1: the six languages of ADD216 alone, by the same rules, into files of their own
 // (hadith-add216.jsonl, hadith_weak-add216.jsonl, hadith_excluded-add216.json); the files above stay as they are.
 //   node scripts/ingest/hadeethenc-build.mjs --add216
+// Add-on 0072-add269: the eleven served languages of ADD269 the same way (hadith-add269.jsonl, …):
+//   node scripts/ingest/hadeethenc-build.mjs --add269
 import fs from 'node:fs'
 import path from 'node:path'
-import { ADD216, HADEETHENC_LANGS } from './lib/hadeethenc-langs.mjs'
+import { ADD216, ADD269, HADEETHENC_LANGS } from './lib/hadeethenc-langs.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const RAW = path.join(ROOT, 'data/raw/hadeethenc')
 const OUT = path.join(ROOT, 'data/processed')
 const MAP_FILE = path.join(ROOT, 'data/hadith-grade-map.json')
 // The ten and, since reply 0033-add2 §2, the 21 other content languages; a language not fetched is skipped below.
-const IS_ADD216 = process.argv.includes('--add216')
-const LANGS = IS_ADD216 ? ADD216 : HADEETHENC_LANGS
-const SUFFIX = IS_ADD216 ? '-add216' : ''
+const IS_ADD269 = process.argv.includes('--add269')
+// a part built apart (add216, add269): its own files, no grade table
+const IS_ADD216 = process.argv.includes('--add216') || IS_ADD269
+const LANGS = IS_ADD269 ? ADD269 : IS_ADD216 ? ADD216 : HADEETHENC_LANGS
+const SUFFIX = IS_ADD269 ? '-add269' : IS_ADD216 ? '-add216' : ''
 
 const strip = (s) => (s ?? '').replace(/[\u064B-\u0652\u0670\u0640]/g, '').trim()
 export const WEAK = /ضعيف|موضوع|منكر|لا يصح/
