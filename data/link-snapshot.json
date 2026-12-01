@@ -980,6 +980,14 @@
    "status": 200,
    "ok": true
   },
+  "https://binwahaf.com/hi/book/854/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://binwahaf.com/ja/book/854/": {
+   "status": 200,
+   "ok": true
+  },
   "https://binwahaf.com/tr/book/854/": {
    "status": 200,
    "ok": true
@@ -997,6 +1005,14 @@
    "ok": true
   },
   "https://cdn.binwahaf.com/uploads/2026/01/%D8%AD%D8%B5%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85-%D8%AA%D8%B1%D9%83%D9%8A.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.binwahaf.com/uploads/2026/01/%D8%AD%D8%B5%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85-%D9%87%D9%86%D8%AF%D9%8A.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.binwahaf.com/uploads/2026/01/%D8%AD%D8%B5%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85-%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A-1.pdf": {
    "status": 200,
    "ok": true
   },
