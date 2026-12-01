@@ -8,6 +8,7 @@
 // Pure: no React (the renderers are in HomeSections.tsx and each look's own chunk). Tested in
 // worker/test/home-sections-0072-add255.test.ts.
 import type { HomeLook } from '../sky/look'
+import NAME_DOME from '../../../config/name-dome.json'
 
 // `crest`: the hero's ornament over the mihrab (add255 §3 «زينة الرأس», the builder's second tab of «الرأس», add256 §2):
 // drawn only by a mihrab hero; 'none' under every other hero.
@@ -88,6 +89,13 @@ export const SKINS: readonly SkinDef[] = [
   skin('tiles', 'tiles-squircle', 'sky', 'arc'),
   skin('tiles', 'legacy-yourday', 'both', 'main', { legacy: true }),
   skin('name', 'name-niche', 'paper', 'mihrab'),
+  // add-on 0072-add263 §2: «محراب الاسم» as build 33 drew it (the card over the niche, the arch above it and the niche's
+  // foot under it), kept as a choice (no design is thrown away); 'name-niche' now holds the card inside the niche
+  skin('name', 'name-niche-first', 'paper', 'mihrab'),
+  // add-on 0072-add265 §5 (Talal: the card and the dome as one): the card itself in the shape of a dome, nothing behind
+  // it; two arches for his choice (mihrab/NameDome.tsx)
+  skin('name', 'name-dome-pointed', 'paper', 'mihrab'),
+  skin('name', 'name-dome-four', 'paper', 'mihrab'),
   skin('name', 'name-panel', 'paper', 'codex'),
   skin('name', 'name-lapis', 'sky', 'glass'),
   skin('name', 'name-arch', 'paper', 'codex2'),
@@ -111,6 +119,10 @@ export const SKINS: readonly SkinDef[] = [
 export type SkinIds = Record<SectionId, string>
 export type LookDef = { id: HomeLook; base: Base; skins: SkinIds }
 
+/** The flag for the Name's skin in the default look (config/name-dome.json, add265 §5): Talal's pick (dome 1) since decision 408
+ *  (votes/add265); the other domes and niches stay looks. Only a name skin of the default's own chunk is taken. */
+export const NAME_DEFAULT: string = ['name-niche', 'name-dome-pointed', 'name-dome-four'].includes(NAME_DOME.default) ? NAME_DOME.default : 'name-niche'
+
 const LEGACY_BODY = { tiles: 'legacy-yourday', name: 'legacy-yourday', cards: 'legacy-yourday', footer: 'legacy-footer', nav: 'app-nav' } as const
 const legacy = (id: HomeLook, hero: string): LookDef => ({
   id,
@@ -124,7 +136,7 @@ export const LOOKS: Record<HomeLook, LookDef> = {
   mihrab: {
     id: 'mihrab',
     base: 'paper',
-    skins: { base: 'paper', hero: 'mihrab-lobed', crest: 'crest-dawn', band: 'band-kaaba', next: 'next-glyphs', ask: 'ask-capsule', tiles: 'tiles-stars', name: 'name-niche', cards: 'cards-surah', footer: 'footer-colophon', nav: 'app-nav' },
+    skins: { base: 'paper', hero: 'mihrab-lobed', crest: 'crest-dawn', band: 'band-kaaba', next: 'next-glyphs', ask: 'ask-capsule', tiles: 'tiles-stars', name: NAME_DEFAULT, cards: 'cards-surah', footer: 'footer-colophon', nav: 'app-nav' },
   },
   // add255 §3: المخطوطة المذهّبة ١ (board PremiumCodex), on paper
   codex1: {
@@ -143,7 +155,7 @@ export const LOOKS: Record<HomeLook, LookDef> = {
   codex3: {
     id: 'codex3',
     base: 'paper',
-    skins: { base: 'paper', hero: 'codex3-hero', crest: 'none', band: 'band-kaaba', next: 'next-lattice', ask: 'ask-corners', tiles: 'tiles-stars', name: 'name-niche', cards: 'cards-surah', footer: 'footer-colophon', nav: 'app-nav' },
+    skins: { base: 'paper', hero: 'codex3-hero', crest: 'none', band: 'band-kaaba', next: 'next-lattice', ask: 'ask-corners', tiles: 'tiles-stars', name: NAME_DEFAULT, cards: 'cards-surah', footer: 'footer-colophon', nav: 'app-nav' },
   },
   // add255 §3: السماء الممتدّة ١ (board PremiumSky), on the sky
   sky1: {

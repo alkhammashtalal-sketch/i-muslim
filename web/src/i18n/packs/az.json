@@ -1499,6 +1499,20 @@
   "disputedEvidence": "Bu məsələnin dəlilləri",
   "disputedViews": "Alimlərin bu məsələdə dedikləri"
  },
+ "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
+  "understand": "Sualınızı anlamağa kömək edin",
+  "aspects": "Hansı tərəfi barədə soruşursunuz?",
+  "aspectsSrc": "Bu tərəflər etibarlı mənbələrdə dərc olunmuş fətvaların bölmə başlıqlarıdır",
+  "write": "Nəyi nəzərdə tutduğunuzu yazın",
+  "writeOr": "Və ya nəyi nəzərdə tutduğunuzu yazın",
+  "keep": "İlk sualınızı «{q}» yazdığınızla birlikdə axtaracağam.",
+  "didYouMean": "Bu suallardan birini nəzərdə tuturdunuz?",
+  "fromFatwas": "Dərc olunmuş fətvaların suallarından",
+  "fromHadiths": "Tərcümə olunmuş Peyğəmbər hədisləri ensiklopediyasının başlıqlarından",
+  "fromApp": "Tətbiqin təklif etdiyi suallardan",
+  "nearBadge": "Sualınıza yaxındır, birbaşa cavab deyil",
+  "askThis": "Soruşun: {q}"
+ },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Elmi paylaş",
   "sheetTitle": "Elmi paylaş",

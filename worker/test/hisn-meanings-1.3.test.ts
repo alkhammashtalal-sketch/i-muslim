@@ -23,6 +23,7 @@ const P = (...x: string[]) => path.join(ROOT, ...x)
 const read = (f: string) => fs.readFileSync(P(f), 'utf8')
 const json = <T>(f: string) => JSON.parse(read(f)) as T
 
+const SERVED_CODES = new Set(json<{ langs: { code: string }[] }>('data/served-langs.json').langs.map((l) => l.code))
 const DIR = 'data/hisn-meanings'
 const FILES = fs
   .readdirSync(P(DIR))
@@ -87,8 +88,9 @@ describe('Hisn al-Muslim from IslamHouse (decision 15 of 1.3)', () => {
   it('has languages, each of ours, with its IslamHouse item, page and version', () => {
     expect(FILES.length).toBeGreaterThanOrEqual(10)
     for (const f of FILES) {
-      // ours, or (add-on 0072-add216 §1) one of the languages with the English interface, its content in itself
-      expect((ALL_LANGS as readonly string[]).includes(f.lang) || isEnglishUi(f.lang), f.lang).toBe(true)
+      // ours, or (add-on 0072-add216 §1) one of the languages with the English interface, its content in itself, or
+      // (add-on 0072-add269) any served content language (data/served-langs.json)
+      expect((ALL_LANGS as readonly string[]).includes(f.lang) || isEnglishUi(f.lang) || SERVED_CODES.has(f.lang), f.lang).toBe(true)
       expect(f.lang).not.toBe('ar')
       expect(f.source.url, f.lang).toBe(`https://islamhouse.com/${f.lang}/books/${f.source.item}/`)
       expect(f.source.version, f.lang).toMatch(/^(\d{4}-\d{2}-\d{2}|[a-z]{2}\d+v[\d.]+ - \d{2}\/\d{2}\/\d{4})$/)
@@ -152,8 +154,9 @@ describe('Hisn al-Muslim from IslamHouse (decision 15 of 1.3)', () => {
       for (const k of ['hisnLabel', 'hisnBook', 'humanTr'] as const) expect(s[k]?.trim(), `${code}.${k}`).toBeTruthy()
     }
     for (const f of FILES) {
-      // the English interface's strings for a language with the English interface (add-on 0072-add216 §1)
-      const credit = hisnCredit(TOOLS[(isEnglishUi(f.lang) ? 'en' : f.lang) as keyof typeof TOOLS].hisnBook, f.source.by)
+      // the English interface's strings for a language with the English interface (add-on 0072-add216 §1), and for a
+      // served content language outside the 32 (add-on 0072-add269: DhikrSay glossCredit falls back to the interface's)
+      const credit = hisnCredit((TOOLS[(isEnglishUi(f.lang) ? 'en' : f.lang) as keyof typeof TOOLS] ?? TOOLS.en).hisnBook, f.source.by)
       expect(credit, f.lang).toMatch(/ · IslamHouse$/)
       if (f.source.by) expect(credit, f.lang).toContain(` · ${f.source.by} · `)
     }
@@ -188,5 +191,31 @@ describe('Hisn al-Muslim from IslamHouse (decision 15 of 1.3)', () => {
     // each language its own chunk, Arabic none
     expect(read('web/src/v2/daily/adhkar/hisn.tsx')).toMatch(/import\.meta\.glob<HisnFile>\('\.\.\/\.\.\/\.\.\/\.\.\/\.\.\/data\/hisn-meanings\/\*\.json', \{ import: 'default' \}\)/)
     expect(fs.existsSync(P(DIR, 'ar.json'))).toBe(false)
+  })
+})
+
+// add-on 0072-add269: a second edition in a language (data/hisn-meanings-2), only for the adhkar the first lacks
+describe('Hisn al-Muslim, second editions (add-on 0072-add269)', () => {
+  const DIR2 = 'data/hisn-meanings-2'
+  const FILES2 = fs.existsSync(P(DIR2)) ? fs.readdirSync(P(DIR2)).filter((f) => f.endsWith('.json')).map((f) => json<HisnFile>(`${DIR2}/${f}`)) : []
+  it('each is another IslamHouse item of a served language, and adds only what the first edition lacks', () => {
+    for (const f of FILES2) {
+      expect(SERVED_CODES.has(f.lang), f.lang).toBe(true)
+      expect(f.source.url, f.lang).toBe(`https://islamhouse.com/${f.lang}/books/${f.source.item}/`)
+      const first = FILES.find((x) => x.lang === f.lang)
+      expect(first, f.lang).toBeTruthy()
+      expect(f.source.item, f.lang).not.toBe(first!.source.item)
+      for (const [k, row] of Object.entries(f.rows)) {
+        expect(KEYS.has(k), `${f.lang} ${k}`).toBe(true)
+        expect(first!.rows[k], `${f.lang} ${k}`).toBeUndefined()
+        expect(row.text.trim(), `${f.lang} ${k}`).toBe(row.text)
+        expect((row.text.match(/[ء-ي]/g) ?? []).length, `${f.lang} ${k}`).toBeLessThan(4)
+      }
+      const s = json<Sample>(`data/samples/islamhouse-hisn/${f.lang}-2.json`)
+      for (const r of s.rows) expect(f.rows[r.key]?.text, `${f.lang} ${r.key}`).toBe(r.text)
+      if (!fs.existsSync(P(s.staged))) continue
+      const plain = fold(read(s.staged))
+      for (const [k, row] of Object.entries(f.rows)) expect(plain.includes(fold(row.text)) || inRuns(plain, fold(row.text)), `${f.lang} ${k}`).toBe(true)
+    }
   })
 })

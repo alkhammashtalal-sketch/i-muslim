@@ -1,0 +1,116 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
+ "lang": "nl",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/nl/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.13.0",
+   "meaning": "O Allah, aan U heb ik mij overgegeven, in U heb ik geloofd, op U heb ik vertrouwd, naar U keer ik terug en voor U ga ik in discussie. O Allah, ik zoek toevlucht bij Uw majesteit, want er is geen god behalve U, dat U mij niet misleidt. U bent de Levende, die nooit sterft, terwijl de djinn en de mensen sterven"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.13.0",
+   "meaning": "O Allah, ik zoek toevlucht bij U tegen de bestraffing van het graf, tegen de bestraffing van het vuur, tegen de beproevingen van het leven en de dood, en tegen de beproeving van de valse Messias (de Antichrist)"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.13.0",
+   "meaning": "O Allah, ik zoek toevlucht in Uw tevredenheid tegen Uw ontevredenheid, in Uw vergeving tegen Uw straf en ik zoek toevlucht in U tegen Uzelf. Ik kan U niet genoeg prijzen, U bent zoals U Uzelf geprezen hebt"
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.13.0",
+   "meaning": "O Allah, ik vraag U om leiding, vroomheid, kuisheid en welvaart.’"
+  },
+  "5329": {
+   "hadith": "5329",
+   "version": "v1.13.0",
+   "meaning": "O Allah, ik zoek mijn toevlucht bij U tegen alle afkeurenswaardige gedragskenmerken, daden en begeerten"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.13.0",
+   "meaning": "O mijn Heer, vergeef mij mijn zonden en mijn onwetendheid, mijn buitensporigheid in al mijn zaken, waarvan U beter op de hoogte bent dan ik. O Allah, vergeef mij mijn fouten, mijn opzettelijke daden en mijn onwetendheden en alles wat bij mij is. O Allah, vergeef mij wat ik in het verleden heb gedaan en wat ik in de toekomst zal doen, wat ik openlijk heb gedaan en wat ik in het geheim heb gedaan. U bent de Eerste en de Laatste, en U hebt macht over alle dingen"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.13.0",
+   "meaning": "O Allah, ik zoek toevlucht bij U tegen het verlies van Uw genade, het veranderen van Uw welzijn, de plotselinge komst van Uw straf en al Uw ontevredenheid"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.13.0",
+   "meaning": "O Allah, ik zoek toevlucht bij U tegen het overweldigende van schulden, het overweldigende van vijanden, en de vreugde van de tegenstanders"
+  },
+  "5878": {
+   "hadith": "5878",
+   "version": "v1.13.0",
+   "meaning": "“O Allah, ik zoek mijn toevlucht bij U tegen onbekwaamheid, luiheid, lafheid, gierigheid, ouderdomsgebreken en de bestraffing van het graf. O Allah, schenk mijn ziel haar godsvrucht, zuiver haar. U bent de Beste die haar kan zuiveren, U bent haar Beschermer en haar Meester. O Allah, ik zoek mijn toevlucht bij U tegen kennis die geen nut brengt, tegen een hart dat geen ontzag kent, tegen een ziel die nooit verzadigd raakt en tegen een smeekbede waaraan geen gehoor wordt gegeven.”"
+  },
+  "5884": {
+   "hadith": "5884",
+   "version": "v1.13.0",
+   "meaning": "Zeg: ‘O Allah, voorzie mij van het geoorloofde en behoed mij voor het verboden en verrijk mij door Uw gunst zodat ik niemand anders dan U nodig heb"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.13.0",
+   "meaning": "wanneer hij de moskee betrad, plechtig reciteerde: \"Ik zoek bescherming bij Allah, de Almachtige, bij Zijn edele gelaat en Zijn eeuwige heerschappij, tegen de gestenigde duivel"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.13.0",
+   "meaning": "O Allah, met U beginnen wij de ochtend, met U gaan wij de avond in, met U leven wij, met U sterven wij, en tot U is de opstanding"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.13.0",
+   "meaning": "Degene die, wanneer hij de oproep tot het gebed hoort, zegt: 'Ik getuig dat er geen god is dan Allah, Hij is Enige, Hij heeft geen deelgenoten, en dat Mohammad Zijn dienaar en boodschapper is. Ik ben tevreden met Allah als Heer, met Mohammad als boodschapper, en met de Islam als religie', zullen zijn zonden vergeven worden"
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "version": "v1.13.0",
+   "meaning": "Zeg: ‘O Allah, voorzie mij van het geoorloofde en behoed mij voor het verboden en verrijk mij door Uw gunst zodat ik niemand anders dan U nodig heb"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.13.0",
+   "meaning": "wanneer hij de moskee betrad, plechtig reciteerde: \"Ik zoek bescherming bij Allah, de Almachtige, bij Zijn edele gelaat en Zijn eeuwige heerschappij, tegen de gestenigde duivel"
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.13.0",
+   "meaning": "Verwijder de pijn, Heer der mensen, genees U bent de genezer. Er is geen genezing behalve Uw genezing, een genezing die geen ziekte achterlaat"
+  },
+  "mq:sleep-3": {
+   "hadith": "6167",
+   "version": "v1.13.0",
+   "meaning": "O Allah, behoed mij voor Uw bestraffing op de Dag waarop U Uw dienaren zult verzamelen of zult doen opstaan"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.13.0",
+   "meaning": "De meest geliefde woorden bij Allah zijn vier: SubhannAllah (Glorie zij Allah), Allahamdullilah (lof zij Allah), La illahi illa Allah (er is geen God die het recht heeft om aanbeden te worden, behalve Allah), Allahu Akbar (God is groot). Het maakt niet uit met welke je begint"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.13.0",
+   "meaning": "De meest geliefde woorden bij Allah zijn vier: SubhannAllah (Glorie zij Allah), Allahamdullilah (lof zij Allah), La illahi illa Allah (er is geen God die het recht heeft om aanbeden te worden, behalve Allah), Allahu Akbar (God is groot). Het maakt niet uit met welke je begint"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.13.0",
+   "meaning": "De meest geliefde woorden bij Allah zijn vier: SubhannAllah (Glorie zij Allah), Allahamdullilah (lof zij Allah), La illahi illa Allah (er is geen God die het recht heeft om aanbeden te worden, behalve Allah), Allahu Akbar (God is groot). Het maakt niet uit met welke je begint"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.13.0",
+   "meaning": "De meest geliefde woorden bij Allah zijn vier: SubhannAllah (Glorie zij Allah), Allahamdullilah (lof zij Allah), La illahi illa Allah (er is geen God die het recht heeft om aanbeden te worden, behalve Allah), Allahu Akbar (God is groot). Het maakt niet uit met welke je begint"
+  }
+ }
+}

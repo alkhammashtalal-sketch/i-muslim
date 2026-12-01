@@ -6,9 +6,9 @@
 // vowel marks, and writes the sounds those marks give. One standard scheme: the letters of DIN 31635 (the ISO 233 family:
 // ʾ b t ṯ j ḥ ḫ d ḏ r z s š ṣ ḍ ṭ ẓ ʿ ġ f q k l m n h w y, a i u and ā ī ū), as the phonemic form of the Beautiful Names
 // (scripts/names/pron.mjs, add-on 0072-add177 §3د); that form is then spelt in the reader's script by the Names' reviewed
-// schemes (pron.mjs SCHEMES: Latin, Cyrillic, Devanagari, Bengali, ...), so a dhikr reads in each script as the Names
-// already do; Devanagari and Bengali with the virama (hasanta) on every consonant with no vowel inside a word (add266
-// §2ج: the Hindi viramas). Arabic-script languages (ur, fa, ps, ku) read the vowelled Arabic.
+// schemes (shared/pron-schemes.ts SCHEMES: Latin, Cyrillic, Devanagari, Bengali, ...), so a dhikr reads in each script as
+// the Names do: one rule set (decision 410: the virama, hasanta, pulli, phinthu on every consonant with no vowel inside a
+// word, doubled consonants twice, the hamza and ʿayn). Arabic-script languages (ur, fa, ps, ku) read the vowelled Arabic.
 //
 // The rules (connected speech, as the adhkar are said): each consonant with its mark; the shadda doubles it; a long
 // vowel from fatha + alif (or alif maqsura), kasra + ya, damma + waw; the dagger alif ā; madda ʾā; tanween -an -in -un
@@ -138,6 +138,13 @@ export function word(w0, afterVowel, pause) {
     if (rest.fault) return rest
     return { ph: pre + rest.ph, endsVowel: rest.endsVowel }
   }
+  // «و» or «ف» with no mark before a bare alif and a letter with the sukun («وارْحَمْنِي», «فاغْفِرْ»): the conjunction wa, fa
+  // and a verb whose hamzat al-wasl is not said after it (decision 410: it was read «wrḥamnī»)
+  if (L.length > 3 && (L[0].ch === 'و' || L[0].ch === 'ف') && !vowelOf(L[0].m) && !L[0].m.includes(SHADDA) && (L[1].ch === 'ا' || L[1].ch === 'ٱ') && !vowelOf(L[1].m) && L[2].m.includes(SUKUN)) {
+    const rest = word(L.slice(1).map((x) => x.ch + x.m).join(''), true, pause)
+    if (rest.fault) return rest
+    return { ph: PRE[L[0].ch] + rest.ph, endsVowel: rest.endsVowel }
+  }
   // the article «ال»: al-, or assimilated before a sun letter with the shadda; its alif not said after a vowel
   if (L.length > 2 && (L[0].ch === 'ا' || L[0].ch === 'ٱ') && L[1].ch === 'ل' && L[1].m.includes(SHADDA) && vowelOf(L[1].m) && !L[0].m.replace(/[ْ]/g, '')) {
     // the article with a lam that carries the shadda and a vowel («الَّذِي», «اللَّيْلِ»): al- with the l doubled into the word
@@ -145,7 +152,9 @@ export function word(w0, afterVowel, pause) {
     i = 1
   } else if (L.length > 2 && (L[0].ch === 'ا' || L[0].ch === 'ٱ') && L[1].ch === 'ل' && !vowelOf(L[1].m) && !L[0].m.replace(/[ْ]/g, '')) {
     const next = L[2]
-    const sun = SUN.has(next.ch) && next.m.includes(SHADDA) && next.ch !== 'ل'
+    // a sun letter after the article takes it in, its shadda written or not («النار» an-nār); a lām with its sukun
+    // written before it is not the article's («الْتَقَى»)
+    const sun = SUN.has(next.ch) && next.ch !== 'ل' && (next.m.includes(SHADDA) || !L[1].m.includes(SUKUN))
     out = (afterVowel ? '' : 'a') + (sun ? CONS[next.ch] : 'l') + '-'
     i = 2
     if (sun) L[2] = { ch: next.ch, m: next.m.replace(SHADDA, '') }
@@ -230,6 +239,9 @@ export function word(w0, afterVowel, pause) {
   return { ph: out, endsVowel: /[aiuāīū]$/.test(out) }
 }
 
+/** The form starts with a lone consonant before the article's hyphen, or with two consonants. */
+const startsClustered = (ph) => /^[ʾbtṯjḥḫdḏrzsšṣḍṭẓʿġfqklmnhwy](-|[ʾbtṯjḥḫdḏrzsšṣḍṭẓʿġfqklmnhwy])/.test(ph)
+
 /** A dhikr's phrases (the Arabic's own commas and stops) in the phonemic form, or the reason none. */
 export function phrases(text) {
   const parts = text.replace(/[«»"()[\]{}]/g, ' ').split(/[،,؛;.!؟?:]+/).map((p) => p.trim()).filter(Boolean)
@@ -241,9 +253,14 @@ export function phrases(text) {
     for (let k = 0; k < words.length; k++) {
       const r = word(words[k], afterVowel, k === words.length - 1)
       if (r.fault) return { fault: r.fault, word: words[k] }
-      // the Name after a vowel, its alif not said, is written joined to the word before («subḥānallāh», «bismillāh»), as
-      // the printed readings and HadeethEnc's own translators write it, so no word starts with «ll»
-      ph += (ph && !ph.endsWith('-') && !(afterVowel && r.ph.startsWith('ll')) ? ' ' : '') + r.ph
+      // a word whose first vowel is not said after a vowel (the article's «l-», hamzat al-wasl: «ġfir», «ʾjurnī», the
+      // Name's «llāh») is written joined to the word before («subḥānallāh», «baynal-mašriq», «allāhummaġfir»), as the
+      // printed readings write it («wal-maghrib», «Allāhumma'jurnī»), so no word starts with a lone consonant or two
+      // (decision 410: a script with an inherent vowel reads one there, «ล-มัช์ริก»); a long vowel before the two
+      // consonants is said short there («fī s-samāʾ» → «fis-samāʾ»)
+      const join = afterVowel && ph && !ph.endsWith('-') && startsClustered(r.ph)
+      if (join) ph = ph.replace(/[āīū]$/, (v) => ({ ā: 'a', ī: 'i', ū: 'u' })[v])
+      ph += (ph && !ph.endsWith('-') && !join ? ' ' : '') + r.ph
       afterVowel = r.endsVowel
     }
     if (ph) out.push(ph.replace(/-$/, ''))
@@ -268,9 +285,10 @@ export function spell(phs, script) {
       .join(', ')
       .toLowerCase()
       .replace(/(^|[\s-])(а?л)(лах|лоҳ)/gu, (_, a, b, c) => a + b.charAt(0).toUpperCase() + b.slice(1) + c)
-      .replace(/^(\p{L})/u, (c) => c.toUpperCase())
-  // Devanagari and Bengali: the virama on every consonant with no vowel inside a word (add-on 0072-add266 §2ج)
-  return phs.map((p) => SCHEMES[script](p, { coda: true })).join(', ')
+      .replace(/^([‘’]?)(\p{L})/u, (_, a, c) => a + c.toUpperCase())
+  // every other script: its scheme as it is (the virama, the hasanta, the pulli, the phinthu on every consonant with no
+  // vowel inside a word, the Names' rule too since decision 410)
+  return phs.map((p) => SCHEMES[script](p)).join(', ')
 }
 
 // ---------------------------------------------------------------------------------------------------------------- vowels

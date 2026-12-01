@@ -750,7 +750,9 @@
   justify-content: center;
   min-height: 52px;
   min-width: 0;
-  padding: 0;
+  /* add-on 0072-add263 §2: the fasting marks (4 px from the foot) reached 1 px over the Gregorian number; the numbers
+   * sit 3 px higher in every cell, so a mark always has its gap under them */
+  padding: 0 0 6px;
   border: 0;
   border-radius: 14px;
   background: transparent;

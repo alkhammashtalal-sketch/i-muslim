@@ -86,13 +86,16 @@ describe('the widget’s data: two lines under each dhikr outside Arabic (add264
       const pron = opt(`data/hisn-pron/${lang}.json`)
       const hde = opt(`data/hadeethenc-dhikr/${lang}.json`)
       const mean = opt(`data/hisn-meanings/${lang}.json`)
+      // add-on 0072-add269: a second edition after the first, another IslamHouse book after HadeethEnc
+      const mean2 = opt(`data/hisn-meanings-2/${lang}.json`)
+      const books = opt(`data/dhikr-books/${lang}.json`)
       const auto = SCRIPT_OF[lang] === 'Arab' ? {} : json(`data/dhikr-say-auto/${SCRIPT_OF[lang]}.json`).rows
       for (const { key } of sayKeys()) {
         const g = dhikrGloss(key, f)!
         const latin = SCRIPT_OF[lang] === 'Latn'
         const want = SCRIPT_OF[lang] === 'Arab' ? null : (pron[key]?.text ?? hde[key]?.say ?? (latin ? (enPron[key]?.text ?? enHde[key]?.say) : undefined) ?? auto[key] ?? null)
         expect(g.say?.text ?? null, `${lang} ${key}`).toBe(want)
-        const mine = mean[key]?.text ?? hde[key]?.meaning
+        const mine = mean[key]?.text ?? mean2[key]?.text ?? hde[key]?.meaning ?? books[key]?.text
         expect(g.meaning?.text ?? null).toBe(mine ?? enMean[key]?.text ?? enHde[key]?.meaning ?? null)
         expect(g.meaningNone).toBe(!mine)
       }

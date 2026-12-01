@@ -75,21 +75,23 @@ describe('the names file (names-ar.json)', () => {
   })
 })
 
+// decision 410 (Talal, 1 Dec): the sky's names are spelt by the one rule set of the Names and the adhkar
+// (shared/pron-schemes.ts): the Latin with its length and ʿayn, the article's capital, Chinese in its characters
 describe('the pronunciation in each language’s letters', () => {
   const SCRIPT: Partial<Record<Lang, RegExp>> = {
-    hi: /^[ऀ-ॿ \-]+$/, bn: /^[ঀ-৿ \-]+$/, ta: /^[஀-௿ \-]+$/, ml: /^[ഀ-ൿ \-]+$/, th: /^[฀-๿ \-]+$/,
-    am: /^[ሀ-፿ \-]+$/, ja: /^[゠-ヿ・]+$/, ru: /^[Ѐ-ӿ \-]+$/, uz: /^[Ѐ-ӿ \-]+$/,
+    hi: /^[ऀ-ॿ \-]+$/, bn: /^[ঀ-৿’ \-]+$/, ta: /^[஀-௿ \-]+$/, ml: /^[ഀ-ൿ \-]+$/, th: /^[฀-๿ \-]+$/,
+    am: /^[ሀ-፿ \-]+$/, ja: /^[゠-ヿ・]+$/, ru: /^[Ѐ-ӿ‘’ \-]+$/, uz: /^[Ѐ-ӿ \-]+$/, zh: /^[一-鿿·]+$/,
   }
   const ARABIC = new Set(['ar', 'ur', 'fa', 'ps', 'ku'])
   it('a few names read as expected', () => {
-    expect(pronounce('الدَّبَرَان', 'en')).toBe('ad-Dabaran')
-    expect(pronounce('الشِّعْرَى اليَمَانِيَّة', 'en')).toBe("ash-Shi'ra al-Yamaniyya")
+    expect(pronounce('الدَّبَرَان', 'en')).toBe('Ad-Dabarān')
+    expect(pronounce('الشِّعْرَى اليَمَانِيَّة', 'en')).toBe('Ash-Shiʿrā al-Yamāniyya')
     expect(pronounce('سُهَيْل', 'en')).toBe('Suhayl')
-    expect(pronounce('الكَلْب الأَكْبَر', 'tr')).toBe('al-Kalb al-Akbar')
-    expect(pronounce('الشِّعْرَى اليَمَانِيَّة', 'tr')).toBe("aş-Şi'ra al-Yamaniyya")
-    expect(pronounce('الإِكْلِيل الشَّمَالِيّ', 'en')).toBe('al-Iklil ash-Shamali')
-    expect(pronounce('الدَّبَرَان', 'ja')).toBe('アド・ダバラーン')
-    expect(pronounce('سُهَيْل', 'ru')).toBe('Сухайл')
+    expect(pronounce('الكَلْب الأَكْبَر', 'tr')).toBe('Al-Kalb al-Akbar')
+    expect(pronounce('الشِّعْرَى اليَمَانِيَّة', 'tr')).toBe('Ash-Shiʿrā al-Yamāniyya')
+    expect(pronounce('الإِكْلِيل الشَّمَالِيّ', 'en')).toBe('Al-Iklīl ash-Shamālī')
+    expect(pronounce('الدَّبَرَان', 'ja')).toBe('アッ・ダバラーン')
+    expect(pronounce('سُهَيْل', 'ru')).toBe('Сухайль')
     expect(pronounce('الدَّبَرَان', 'ur')).toBe('الدَّبَرَان')
   })
   it('every Arabic name of every star and constellation, in every language, in that language’s letters', () => {
@@ -100,7 +102,7 @@ describe('the pronunciation in each language’s letters', () => {
         expect(p, `${lang} ${v}`).not.toBe('')
         if (ARABIC.has(lang)) expect(p).toBe(v.replace(/\s+[0-9]+$/, ''))
         else if (SCRIPT[lang]) expect(p, `${lang} ${v} → ${p}`).toMatch(SCRIPT[lang]!)
-        else expect(p, `${lang} ${v} → ${p}`).toMatch(/^[A-Za-zÀ-ɏḀ-ỿ' \-]+$/)
+        else expect(p, `${lang} ${v} → ${p}`).toMatch(/^[A-Za-zÀ-ɏḀ-ỿʿʾ· \-]+$/)
       }
     }
   }, 300_000)
@@ -116,9 +118,9 @@ describe('the star card and the map labels in every language', () => {
     const at = (hip: number) => stars.hip.indexOf(hip)
     const en = starCard(stars, at(21421), names, cons, src, 'en')
     expect(en.title).toBe('الدبران')
-    expect(en.lines).toEqual(['ad-Dabaran'])
+    expect(en.lines).toEqual(['Ad-Dabarān'])
     expect(en.rows[0].value).toBe('الدبران')
-    expect(en.rows[0].sub).toBe('ad-Dabaran')
+    expect(en.rows[0].sub).toBe('Ad-Dabarān')
     expect(en.rows[1].value).toBe('Aldebaran')
     expect(starLabel(stars, at(32349), names, 'hi')).toBe(pronounce('الشِّعْرَى اليَمَانِيَّة', 'hi'))
     expect(starCard(stars, at(30438), names, cons, src, 'ja').title).toBe('سهيل')
@@ -127,8 +129,8 @@ describe('the star card and the map labels in every language', () => {
     expect(starCard(stars, at(62434), names, cons, src, 'en').title).toBe('Mimosa')
   })
   it('the constellation in Arabic first, then its pronunciation and its own name when that is no myth’s', () => {
-    expect(consName('CMa', cons, names, 'en')).toBe('الكلب الأكبر · al-Kalb al-Akbar · Great Dog')
-    expect(consName('Ori', cons, names, 'en')).toBe('الجبار · al-Jabbar')
+    expect(consName('CMa', cons, names, 'en')).toBe('الكلب الأكبر · Al-Kalb al-Akbar · Great Dog')
+    expect(consName('Ori', cons, names, 'en')).toBe('الجبار · Al-Jabbār')
     expect(consName('Ind', cons, names, 'hi')).toBe(`الهندي · ${pronounce('الهِنْدِيّ', 'hi')}`)
     expect(consName('Hya', cons, names, 'ar')).toBe('الشجاع')
     expect(consName('Vel', cons, names, 'en')).toBe('Sails')

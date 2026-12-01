@@ -7971,6 +7971,10 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/bn/books/2838069/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/bn/books/2842275/": {
    "status": 200,
    "ok": true
@@ -7991,11 +7995,19 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/es/books/324616/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/fa/books/647/": {
    "status": 200,
    "ok": true
   },
   "https://islamhouse.com/fr/books/2846930/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/gu/books/2836845/": {
    "status": 200,
    "ok": true
   },
@@ -8031,7 +8043,15 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/ky/books/191619/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/lg/books/1594/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/mk/books/2846947/": {
    "status": 200,
    "ok": true
   },
@@ -8043,6 +8063,10 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/nl/books/2846933/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/om/books/2819940/": {
    "status": 200,
    "ok": true
@@ -8051,11 +8075,35 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/ro/books/1097/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/ru/books/2846938/": {
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/ru/books/888254/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/si/books/431306/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/so/books/380108/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/sq/books/2846932/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/sq/books/354804/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/sr/books/2846940/": {
    "status": 200,
    "ok": true
   },
@@ -8067,11 +8115,19 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/tg/books/2846944/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/th/books/2791322/": {
    "status": 200,
    "ok": true
   },
   "https://islamhouse.com/tl/books/2846945/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/tr/books/2846936/": {
    "status": 200,
    "ok": true
   },
@@ -8084,6 +8140,10 @@
    "ok": true
   },
   "https://islamhouse.com/vi/books/193987/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/yo/books/2835436/": {
    "status": 200,
    "ok": true
   },

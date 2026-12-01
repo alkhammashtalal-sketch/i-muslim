@@ -1,0 +1,166 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 2846933, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "nl",
+ "source": {
+  "item": 2846933,
+  "url": "https://islamhouse.com/nl/books/2846933/",
+  "title": "Hiesn moslim de adhkar(gedenkingen) uit de Koran en de Soenna",
+  "by": "Message of The Two Holy Mosques",
+  "file": "risala_nl-hisnul_muslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/nl/ih_books/single/risala_nl-hisnul_muslim.pdf",
+  "version": "nl24v5.0 - 08/09/2026",
+  "fetched": "2026-12-01"
+ },
+ "rows": {
+  "3492": {
+   "text": "Mag Allah je voorzien van vroomheid, je zonden vergeven en het goede voor je vergemakkelijken, waar je ook bent"
+  },
+  "3504": {
+   "text": "In de naam van Allah, ik stel mijn vertrouwen op Allah, er is geen macht en geen kracht behalve door Allah"
+  },
+  "3518": {
+   "text": "O Allah, help mij om U te gedenken, om U te danken en om U op de beste manier te aanbidden"
+  },
+  "4949": {
+   "text": "Allah is genoeg voor ons en Hij is de beste Beschermer"
+  },
+  "5141": {
+   "text": "Er is geen god dan Allah, de Majesteit, de Tolerante. Er is geen god dan Allah, de Heer van de Majesteit van de Troon. Er is geen god dan Allah, de Heer van de hemelen en de Heer van de aarde en de Heer van de edele Troon"
+  },
+  "5431": {
+   "text": "Prijs Allah Die mij dit heeft gegeven om te eten en het mij heeft verleend, zonder dat het door mijn eigen kracht of vermogen kwam"
+  },
+  "5473": {
+   "text": "O Allah, wij plaatsen U in hun nekken en wij zoeken bescherming bij U tegen hun kwade daden"
+  },
+  "5882": {
+   "text": "Alle lof is aan Allah, Die ons voorzag van zowel eten als drinken, ons beschermde en ons beschutte. Er zijn zoveel mensen die niemand hebben die hun beschermt of beschut"
+  },
+  "5884": {
+   "text": "O Allah, vervul mijn behoeften met hetgeen dat toegestaan is en behoed mij voor het verboden en maak mij rijk met Uw genade, zodat ik geen behoefte heb aan anderen dan U"
+  },
+  "65461": {
+   "text": "O Allah, ik heb mezelf veel onrecht aangedaan en niemand vergeeft de zonden behalve U, vergeef mij dan een vergiffenis van U en wees mij genadig, voorwaar, U bent de Meest Vergevende, de Meest Barmhartige"
+  },
+  "65511": {
+   "text": "Het dorst is voorbij, de aderen zijn bevochtigd en de beloning is bevestigd, als Allah het wil"
+  },
+  "65527": {
+   "text": "O Allah, een nuttige regen"
+  },
+  "65873": {
+   "text": "O Allah, geef ons regen die verkwikkend, verfrissend, heilzaam, niet schadelijk, onmiddellijk en niet uitstelbaar is"
+  },
+  "8294": {
+   "text": "Hij begint met zijn rechtervoet\", en hij zegt: Ik zoek toevlucht bij Allah de Almachtige, en bij Zijn nobele gelaat, en bij Zijn oude heerschappij, tegen de vervloekte satan"
+  },
+  "8956": {
+   "text": "O Allah, ik vraag U haar goede, en het goede van wat erin zit, en het goede van wat ermee is gezonden en ik zoek toevlucht bij U tegen haar kwaad en het kwaad van wat erin zit en het kwaad van wat ermee is gezonden"
+  },
+  "evening:6093": {
+   "text": "In de naam van Allah, bij wiens naam niets in de aarde noch in de hemel schade kan toebrengen en Hij is de Alhorende, de Alwetende."
+  },
+  "morning:3008": {
+   "text": "Wij zijn de ochtend ingegaan en het koninkrijk behoort aan Allah, en alle lof is voor Allah. Er is geen god dan Allah, de Enige, zonder deelgenoot. Van Hem is het koninkrijk en van Hem is de lof en Hij is over alles machtig. Mijn Heer, ik vraag U het beste van deze dag en het beste van wat erna komt, en ik zoek toevlucht bij U voor het kwaad van deze dag en het kwaad van wat erna komt. Mijn Heer, ik zoek toevlucht bij U voor luiheid en de slechte eigenschappen van ouderdom. Mijn Heer, ik zoek toevlucht bij U voor de straf in het Vuur en de straf in het graf"
+  },
+  "morning:5490": {
+   "text": "O Allah, door U zijn wij de ochtend ingegaan, door U zijn wij de avond ingegaan, door U leven wij, door U sterven wij en tot U is de opstanding"
+  },
+  "morning:5508": {
+   "text": "Glorifieer Allah en prijst Hem: het aantal van Zijn schepselen, en Zijn welbehagen, en het gewicht van Zijn Troon, en de inkt van Zijn Woorden"
+  },
+  "morning:6093": {
+   "text": "In de naam van Allah, bij wiens naam niets in de aarde noch in de hemel schade kan toebrengen en Hij is de Alhorende, de Alwetende."
+  },
+  "mq:adhan-0": {
+   "text": "En ik getuig dat er geen god is behalve Allah, de Enige, zonder deelgenoot en dat Mohammed Zijn dienaar en boodschapper is. Ik ben tevreden met Allah als mijn Heer, met Mohammed als boodschapper en met de Islam als mijn religie."
+  },
+  "mq:calamity-0": {
+   "text": "Voorwaar, wij behoren tot Allah en voorwaar, tot Hem keren wij terug. O Allah, beloon mij in mijn tegenslag en vervang het met iets beters"
+  },
+  "mq:clothes-0": {
+   "text": "O Allah, aan U behoort alle lof. U bent het die mij dit hebt bekleed. Ik vraag U om het goede ervan en het goede waarvoor het is gemaakt en ik zoek mijn toevlucht bij U tegen het kwaad ervan en het kwaad waarvoor het is gemaakt"
+  },
+  "mq:debt-0": {
+   "text": "O Allah, vervul mijn behoeften met hetgeen dat toegestaan is en behoed mij voor het verboden en maak mij rijk met Uw genade, zodat ik geen behoefte heb aan anderen dan U"
+  },
+  "mq:distress-0": {
+   "text": "Er is geen god dan Allah, de Majesteit, de Tolerante. Er is geen god dan Allah, de Heer van de Majesteit van de Troon. Er is geen god dan Allah, de Heer van de hemelen en de Heer van de aarde en de Heer van de edele Troon"
+  },
+  "mq:distress-1": {
+   "text": "Er is geen god dan U, Heilig Bent U, ik was werkelijk een van de onrechtplegers"
+  },
+  "mq:fasting-2": {
+   "text": "Het dorst is voorbij, de aderen zijn bevochtigd en de beloning is bevestigd, als Allah het wil"
+  },
+  "mq:fasting-3": {
+   "text": "De vastenden hebben het bij jullie verbroken, de rechtvaardigen hebben van jullie voedsel gegeten en de engelen hebben voor jullie gebeden"
+  },
+  "mq:fear-0": {
+   "text": "O Allah, wij plaatsen U in hun nekken en wij zoeken bescherming bij U tegen hun kwade daden"
+  },
+  "mq:food-2": {
+   "text": "Prijs Allah Die mij dit heeft gegeven om te eten en het mij heeft verleend, zonder dat het door mijn eigen kracht of vermogen kwam"
+  },
+  "mq:food-6": {
+   "text": "O Allah, zegen ons erin en geef ons er meer van"
+  },
+  "mq:food-7": {
+   "text": "O Allah, zegen hen in hetgeen U hen hebt geschonken, vergeef hen en wees hen genadig"
+  },
+  "mq:home-1": {
+   "text": "In de naam van Allah, ik stel mijn vertrouwen op Allah, er is geen macht en geen kracht behalve door Allah"
+  },
+  "mq:iftar-0": {
+   "text": "Het dorst is voorbij, de aderen zijn bevochtigd en de beloning is bevestigd, als Allah het wil"
+  },
+  "mq:marriage-0": {
+   "text": "Moge Allah zegenen wat voor jou is, moge Allah zegenen wat op jou rust en moge Hij jullie beiden bijeenbrengen in het goede"
+  },
+  "mq:mosque-0": {
+   "text": "O Allah, open voor mij de poorten van Uw genade"
+  },
+  "mq:mosque-1": {
+   "text": "Hij begint met zijn rechtervoet\", en hij zegt: Ik zoek toevlucht bij Allah de Almachtige, en bij Zijn nobele gelaat, en bij Zijn oude heerschappij, tegen de vervloekte satan"
+  },
+  "mq:pain-1": {
+   "text": "Ik zoek toevlucht bij Allah en Zijn macht tegen het kwaad van wat ik voel en vrees"
+  },
+  "mq:rain-0": {
+   "text": "O Allah, een nuttige regen"
+  },
+  "mq:rain-1": {
+   "text": "Wij zijn neergeregend door de genade en barmhartigheid van Allah"
+  },
+  "mq:sick-0": {
+   "text": "Ik vraag Allah, de Almachtige, de Heer van de Grote Troon, om jou genezing te schenken"
+  },
+  "mq:sleep-0": {
+   "text": "In Uw naam, O Allah, sterf ik en leef ik"
+  },
+  "mq:sleep-6": {
+   "text": "Alle lof is aan Allah, Die ons voorzag van zowel eten als drinken, ons beschermde en ons beschutte. Er zijn zoveel mensen die niemand hebben die hun beschermt of beschut"
+  },
+  "mq:sneeze-1": {
+   "text": "Moge Allah jullie leiden en jullie zaken verbeteren"
+  },
+  "mq:toilet-0": {
+   "text": "[In de naam van Allah] O Allah, ik zoek toevlucht bij U tegen het kwaad en de kwaadaardige wezens"
+  },
+  "mq:toilet-2": {
+   "text": "Uw vergiffenis o Allah"
+  },
+  "mq:travel-10": {
+   "text": "Wij keren terug, wij bekennen onze zonden, wij aanbidden, wij prijzen onze Heer"
+  },
+  "mq:travel-8": {
+   "text": "Ik vertrouw Allah jullie religie, jullie vertrouwen en het einde van jullie daden toe"
+  },
+  "mq:waking-0": {
+   "text": "Alle lof behoort aan Allah, Die ons tot leven heeft gewekt nadat Hij ons deed sterven en tot Hem is de wederopstanding"
+  },
+  "mq:wind-0": {
+   "text": "O Allah, ik vraag U haar goede, en het goede van wat erin zit, en het goede van wat ermee is gezonden en ik zoek toevlucht bij U tegen haar kwaad en het kwaad van wat erin zit en het kwaad van wat ermee is gezonden"
+  }
+ }
+}

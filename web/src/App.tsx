@@ -1,6 +1,6 @@
 import { startGpsRefresh } from './daily/location'
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import type { AnswerResponse, AskResponse, Quote } from '../../shared/api'
+import type { AnswerResponse, AskRequest, AskResponse, Quote } from '../../shared/api'
 import { ask, awaitAnswer, NetworkError, pendingAsks, USE_MOCK, type DemoKind } from './api/client'
 import { prevTurnOf } from './api/followup'
 import { Composer, type Draft } from './components/Composer'
@@ -89,7 +89,9 @@ const Builder = lazy(whenOnline(() => import('./v2/home/builder/Builder')))
 const Verify = import.meta.env.MODE === 'native' ? null : lazy(() => import('./verify/Verify').then((m) => ({ default: m.Verify })))
 
 /** stage: what is under way while loading (add-on 0071-add4 §2): the search, then the texts in review. */
-type Turn = { id: number; q: string; demo?: DemoKind; status: 'loading' | 'done' | 'network' | 'offline'; stage?: AskStage; res?: AskResponse; off?: OfflineFound }
+/** prev: a question asked from an abstain's clarify parts (add-ons 0072-add262, 0072-add265) goes with the abstained
+ *  question, marked clarify, for one search together; any other question takes the conversation's own (prevTurnOf). */
+type Turn = { id: number; q: string; demo?: DemoKind; status: 'loading' | 'done' | 'network' | 'offline'; stage?: AskStage; res?: AskResponse; off?: OfflineFound; prev?: AskRequest['prev'] }
 
 type SheetName = 'settings' | 'install' | 'full' | 'report' | 'starter' | 'howfound' | null
 
@@ -282,7 +284,7 @@ export default function App() {
   }, [lang, dir, rootLayout, packGen, settings.fontSize, t.appName])
 
   const run = useCallback(
-    async (id: number, q: string, demo?: DemoKind) => {
+    async (id: number, q: string, demo?: DemoKind, clarifyPrev?: AskRequest['prev']) => {
       setTurns((ts) => ts.map((x) => (x.id === id ? { ...x, status: 'loading', stage: 'search', res: undefined, off: undefined } : x)))
       // No connection, or the request cut by it: a search by words in what the app carries, never an answer (reply
       // 0056 ب), when config/offline-search.json turns it on (off in the first version, 0057-add1); else, and for a
@@ -307,7 +309,7 @@ export default function App() {
         }
         // A question in the same conversation goes with the one before it and the texts its card showed (add-on
         // 0072-add157 §4.3): the server reads it in their light when it leans on them; nothing else is sent.
-        const prev = prevTurnOf(turnsRef.current, id)
+        const prev = clarifyPrev ?? prevTurnOf(turnsRef.current, id)
         const res = await ask({ q, lang, simple: settings.simple, ...(content !== lang ? { ml: content } : {}), ...(prev ? { prev } : {}) }, demo, review)
         setTurns((ts) => ts.map((x) => (x.id === id ? { ...x, status: 'done', res } : x)))
         announceReply(res)
@@ -322,11 +324,11 @@ export default function App() {
   )
 
   const submit = useCallback(
-    (q: string, demo?: DemoKind) => {
+    (q: string, demo?: DemoKind, prev?: AskRequest['prev']) => {
       const id = nextId.current++
-      setTurns((ts) => [...ts, { id, q, demo, status: 'loading', stage: 'search' }])
+      setTurns((ts) => [...ts, { id, q, demo, status: 'loading', stage: 'search', ...(prev ? { prev } : {}) }])
       if (location.hash) history.replaceState(null, '', location.pathname + location.search)
-      void run(id, q, demo)
+      void run(id, q, demo, prev)
     },
     [run],
   )
@@ -451,8 +453,8 @@ export default function App() {
 
   const renderRes = (turn: Turn) => {
     if (turn.status === 'loading') return <Loading stage={turn.stage ?? 'search'} />
-    if (turn.status === 'offline' && turn.off) return <OfflineCard found={turn.off} onRetry={() => run(turn.id, turn.q, turn.demo)} />
-    if (turn.status === 'network') return <ErrorCard code="network" onRetry={() => run(turn.id, turn.q, turn.demo)} />
+    if (turn.status === 'offline' && turn.off) return <OfflineCard found={turn.off} onRetry={() => run(turn.id, turn.q, turn.demo, turn.prev)} />
+    if (turn.status === 'network') return <ErrorCard code="network" onRetry={() => run(turn.id, turn.q, turn.demo, turn.prev)} />
     const res = turn.res!
     switch (res.type) {
       case 'answer':
@@ -480,11 +482,12 @@ export default function App() {
       case 'referral':
         return <ReferralCard res={res} />
       case 'abstain':
-        return <AbstainCard link={res.link} />
+        // A chip or a clarification from its clarify parts: a new question with this one kept (Clarify.tsx).
+        return <AbstainCard link={res.link} res={res} onAsk={(q, prev) => submit(q, undefined, prev)} busy={busy} />
       case 'grade':
         return <GradeCard res={res} />
       case 'error':
-        return <ErrorCard code={res.code} onRetry={() => run(turn.id, turn.q, turn.demo)} suggestions={suggestionChips} />
+        return <ErrorCard code={res.code} onRetry={() => run(turn.id, turn.q, turn.demo, turn.prev)} suggestions={suggestionChips} />
     }
   }
 

@@ -1,0 +1,102 @@
+/* The unclear question's parts under the abstain (Clarify.tsx; add-ons 0072-add262, 0072-add265). The card's own tokens
+   and classes only (.chip, .badge, .section-label, .small): no colour or font of its own. Every target at least 44 px. */
+.clr {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+}
+.clr-part {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.clr-badge {
+  border: 1px solid var(--gold);
+  color: var(--gold-dark);
+  background: transparent;
+}
+.clr-chips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+}
+.clr-chips.is-column {
+  flex-direction: column;
+}
+.clr .chip.clr-chip {
+  width: auto;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 8px 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.clr-chips.is-column .chip.clr-chip {
+  width: 100%;
+}
+.clr .chip.clr-chip:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.clr-write {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+.clr-write-row {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+.clr-input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  font: inherit;
+  /* 16 px at the least, so iOS does not zoom the page on focus */
+  font-size: max(1rem, 16px);
+  color: var(--text);
+  background: var(--field);
+  border: 1.2px solid var(--border);
+  border-radius: 22px;
+  padding: 0 14px;
+}
+.clr-send {
+  min-height: 44px;
+  min-width: 44px;
+  font: inherit;
+  font-size: 0.9375rem;
+  border: 0;
+  border-radius: 22px;
+  padding: 0 16px;
+  background: var(--primary);
+  color: var(--on-primary);
+  cursor: pointer;
+}
+.clr-send:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.clr-input:focus-visible,
+.clr-send:focus-visible,
+.clr .chip.clr-chip:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+.clr-near {
+  width: 100%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .clr .chip.clr-chip,
+  .clr-send {
+    transition: background-color 0.15s ease, opacity 0.15s ease;
+  }
+}

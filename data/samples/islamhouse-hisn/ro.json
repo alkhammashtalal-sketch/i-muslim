@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/ro.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/ro/ro-fortareata-musulmanului.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 1097, https://islamhouse.com/ro/books/1097/.",
+ "lang": "ro",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/ro/ro-fortareata-musulmanului.pdf.txt",
+ "rows": [
+  {
+   "key": "10904",
+   "text": "O, Allah, îndepărtează-mă pe mine de păcatele mele aşa cum ai îndepărtat Estul de Vest. O, Allah, curăţă-mă [și purifică-mă] de păcate aşa cum o haină albă este curățată de murdărie. O, Allah, curăţă-mă de păcate cu zăpadă, apă şi grindină.",
+   "line": 994,
+   "arLine": 984
+  },
+  {
+   "key": "3104",
+   "text": "O, Allah, îndepărtează-mă pe mine de păcatele mele aşa cum ai îndepărtat Estul de Vest. O, Allah, curăţă-mă [și purifică-mă] de păcate aşa cum o haină albă este curățată de murdărie. O, Allah, curăţă-mă de păcate cu zăpadă, apă şi grindină.",
+   "line": 994,
+   "arLine": 984
+  },
+  {
+   "key": "3492",
+   "text": "Allah să-ţi sporească evlavia [şi teama de Allah], să-ţi ierte păcatele şi să-ţi faciliteze şi să înlesnească pentru tine  numai ce este bun, oriunde te-ai afla!",
+   "line": 4701,
+   "arLine": 4696
+  },
+  {
+   "key": "3504",
+   "text": "În numele lui Allah! Mă încred în Allah şi [mărturisesc că] nu există forţă sau putere decât cu Allah!",
+   "line": 775,
+   "arLine": 771
+  },
+  {
+   "key": "3518",
+   "text": "O, Allah, ajută-mă să Te pomenesc, să-Ţi mulţumesc şi să Te ador [supunându-mă Ţie] în cel mai frumos şi bun mod cu putinţă.",
+   "line": 1612,
+   "arLine": 1608
+  },
+  {
+   "key": "4828",
+   "text": "Toată Lauda I se cuvine lui Allah, Domnul nostru, o Laudă abundentă, plăcută şi binecuvântată, care niciodată nu va fi îndeajuns, şi niciodată nu va fi sfârşită şi nici de prisos.",
+   "line": 4173,
+   "arLine": 4164
+  },
+  {
+   "key": "4949",
+   "text": "Allah ne este de ajuns [şi El este Atotsuficient pentru noi], căci El este Cel mai bun Ocrotitor.",
+   "line": 3284,
+   "arLine": 3282
+  },
+  {
+   "key": "5141",
+   "text": "Nu există altă divinitate demnă de a fi adorată în afară de Allah, Cel Măreţ, Cel Blând. Nu există altă divinitate demnă de a fi adorată în afară de Allah, Stăpânul mărețului Tron! Nu există altă divinitate demnă de a fi adorată în afară de Allah, Stăpânul Cerurilor, Stăpânul Pământului şi Stăpânul nobilului Tron.",
+   "line": 3219,
+   "arLine": 3212
+  },
+  {
+   "key": "5431",
+   "text": "Laudă lui Allah, Cel care m-a hrănit şi m-a îndestulat cu această hrană, fără ca eu să am vreo forţă sau vreo putere [întru aceasta].",
+   "line": 4159,
+   "arLine": 4154
+  },
+  {
+   "key": "5473",
+   "text": "O Allah, Te punem pe Tine înaintea lor şi căutăm adăpost la Tine de răul lor.",
+   "line": 3268,
+   "arLine": 3264
+  },
+  {
+   "key": "5502",
+   "text": "O, Domnul nostru, dă-ne tot ce e mai bun în această viaţă şi tot ce e mai bun în Viaţa de Apoi şi fereşte-ne de pedeapsa Focului.",
+   "line": 5017,
+   "arLine": 5012
+  },
+  {
+   "key": "5882",
+   "text": "Laudă lui Allah, Care ne-a hrănit şi ne-a dat de băut, Care ne este îndeajuns şi  Care ne-a adăpostit, căci mulţi sunt cei ce n-au îndestulare şi nici adăpost.",
+   "line": 2926,
+   "arLine": 2921
+  },
+  {
+   "key": "5884",
+   "text": "O, Allah, fă suficient pentru mine ceea ce este bun şi permis [îndestulându-mă cu el], pentru a mă depărta de la ceea ce Tu ai oprit şi interzis, şi prin harul [şi binecuvântarea Ta] fă-mă mai presus de a avea nevoie de oricine altcineva în afară de Tine.",
+   "line": 3417,
+   "arLine": 3413
+  },
+  {
+   "key": "5932",
+   "text": "Caut adăpost în Cuvintele Perfecte ale lui Allah de răul a ceea ce El a creat.",
+   "line": 2647,
+   "arLine": 2644
+  },
+  {
+   "key": "65461",
+   "text": "O, Allah, cu adevărat, mi-am nedreptăţit prea mult sufletul şi nimeni nu poate ierta păcatul în afară de Tine, aşadar, dăruiește-mi mie de la Tine iertare şi ai milă de mine. Cu adevărat, Tu eşti Cel mai Iertător, Cel mai Îndurător!",
+   "line": 1571,
+   "arLine": 1564
+  },
+  {
+   "key": "65511",
+   "text": "Setea a trecut, venele s-au umezit şi răsplata este sigură, cu voia lui Allah.",
+   "line": 4106,
+   "arLine": 4102
+  },
+  {
+   "key": "65527",
+   "text": "O, Allah, [fă-l] un nor de ploaie binefăcătoare.",
+   "line": 4052,
+   "arLine": 4050
+  },
+  {
+   "key": "65873",
+   "text": "O, Allah, trimite asupra noastră o ploaie abundentă, binefăcătoare şi bună, care să nu ne aducă nouă nicio daună. Și trimite-o acum şi nu mai târziu.",
+   "line": 4020,
+   "arLine": 4015
+  },
+  {
+   "key": "8956",
+   "text": "O, Allah, Îţi cer Ţie binele lui [al acestui vânt] şi binele din el, precum şi binele a ceea ce a fost trimis împreună cu el, şi caut adăpost la Tine de răul lui şi de răul din el, precum şi de răul a ceea ce a fost trimis împreună cu el.",
+   "line": 3989,
+   "arLine": 3979
+  },
+  {
+   "key": "evening:66086",
+   "text": "Caut adăpost în Cuvintele Perfecte ale lui Allah de răul a ceea ce El a creat.",
+   "line": 2647,
+   "arLine": 2644
+  }
+ ]
+}

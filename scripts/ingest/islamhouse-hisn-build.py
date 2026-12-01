@@ -211,6 +211,13 @@ LEX = {
     'so': r'iyo|waxaan|ee|ku|ka|oo|Ilaahow|Eebe|baan|aan|ay|u|kaa|kuu|leh|waa',
     'yo': r'ni|ti|mo|fun|Ọlọhun|Iwọ|ati|si|mi|o|O|ẹ|rẹ|awọn|ninu|lati|kan|ki|mọ|wa',
     'ms': r'dan|yang|aku|Engkau|daripada|kepada|kami|dengan|tidak|ada|Ya|ini|itu|untuk|dalam|segala|bagi|Allah',
+    # add-on 0072-add269
+    'nl': r'de|het|een|en|van|ik|mij|mijn|U|Uw|O|is|in|op|met|voor|die|dat|niet|geen|wij|ons|ze|zij|alle|aan|uit',
+    'sq': r'e|të|dhe|në|me|i|që|nga|për|nuk|ka|O|Ti|Të|unë|më|ne|na|se|është|si|ju|u',
+    'ro': r'de|şi|și|la|în|pe|cu|că|nu|mă|mi|Tu|Ţi|Ți|Te|O|Allah|al|a|ai|lui|din|eu|ne|noi|mea|meu',
+    'sr': r'и|у|на|да|се|је|од|са|за|не|ме|ми|Ти|Те|О|Аллаху|нема|сам|нас|нам|мој|моје',
+    'mk': r'и|во|на|да|се|е|од|со|за|не|ме|ми|Ти|Те|О|Аллах|нема|сум|нас|нам|мој|мое',
+    'tg': r'ва|ба|аз|дар|ки|ин|он|ман|маро|Ту|Туро|Эй|Аллоҳ|барои|бо|ҳар|ҳеҷ|нест|аст|мо|моро',
 }
 
 
@@ -465,6 +472,47 @@ ADD216 = {
     'om': {'item': 2819940, 'file': 'or_Hisnul_muslim.docx', 'pick': 'para-quote', 'num': r'^\s*(\d{1,3})\s*-', 'strict': True},
 }
 LANGS.update(ADD216)
+
+# Add-on 0072-add269 (Talal, 1 December 2026 02:37: «كل طبعات حصن المسلم بكل لغاتها»): the served languages' editions
+# that had none (fetched with --items into MANIFEST-add269.json), and a second edition where a language has two. A key
+# «xx#2» is a second edition of language xx (`lang`): its rows go to data/hisn-meanings-2/xx.json, only for the adhkar
+# the first edition lacks (say-model.ts reads it after the first). Built alone: --add269.
+# the books' source lines after a meaning (the collectors, as each edition writes them): left out, never the meaning
+KY_REF = 'Абу Дауд|Тирмизи|Ахмад|Хааким|Муслим|Бухари|Насаи|Нисаи|Табараани|Ибн Хиббан|Ибн Мажжа|Ибн Мажа'
+SI_REF = 'අබූ ?දාවූද්|අහ්මද්|තිර්මිදි|තිරිමිදි|ඉබ්නු මාජා|නසාඊ|අල්-ජාමිඋ|හාකිම්|බුහාරි|මුස්ලිම්'
+RISALA = {'pick': 'pdf-para', 'kit': True, 'skeleton': True, 'open': OPEN, 'num': None, 'by': 'Message of The Two Holy Mosques'}
+ADD269 = {
+    # Kyrgyz 191619 (DOCX): «N- <Arabic>», the reading in Cyrillic in «», then «N. «meaning»»
+    # (a reference after the meaning, «(Тирмизи, Ахмад, Хааким)», is the book's source line, not the meaning: left out)
+    'ky': {'item': 191619, 'file': 'ky-hisn-almuslim.docx', 'pick': 'prefix:\\d{1,3}\\.\\s', 'num': r'^\s*(\d{1,3})\s*-',
+           'tail': r'(?<=[”"»!?.])\s*\((?:%s|Бакара сүрөсү, \d+-аят)(?:[,.]\s*(?:%s))*\)\s*\.?$' % (KY_REF, KY_REF), 'rewrap': True},
+    # Gujarati 2836845 (DOCX): «N- ((Arabic))», then «<N in Gujarati digits>- ((meaning))»
+    'gu': {'item': 2836845, 'file': 'gu-hisn-almuslim.docx', 'pick': 'prefix:[૦-૯]{1,3}\\s*-', 'num': r'^\s*(\d{1,3})\s*-',
+           'numPrefix': r'^[૦-૯]{1,3}\s*-\s*(\(\(\s*)?', 'tail': r'\s*\)\)\s*\.?\s*$'},
+    # Sinhala 431306 (DOC): the Arabic, «N. <reading>», then «තේරුමඃ <meaning>» («meaning:»)
+    'si': {'item': 431306, 'file': 'si_hesn_muslem.doc', 'pick': 'prefix:තේරුම', 'num': None, 'numPrefix': r'^තේරුම\s*ඃ?\s*:?\s*',
+           'tail': r'\s*\((?:%s)(?:\s*,\s*(?:%s))*\)\s*\.?$' % (SI_REF, SI_REF), 'rewrap': True},
+    # Albanian 354804 (DOCX): the Arabic, the reading, then «(meaning)»
+    'sq': {'item': 354804, 'file': 'sq_mburoja_muslimanit.docx', 'pick': 'paren', 'num': None, 'outerParen': True},
+    # Romanian 1097 (PDF with a text layer): the Arabic, «N. <reading>», then «N. „meaning”»
+    'ro': {'kit': True, 'lex': 'ro', 'maxPara': 3, 'item': 1097, 'file': 'ro-fortareata-musulmanului.pdf', 'pick': 'pdf-para', 'skeleton': True,
+           'numPrefix': r'^\d{1,3}\.\s*', 'openStarts': False, 'open': OPEN, 'num': None, 'mustEnd': r'”\s*\.?$', 'lead': r'^„\s*', 'tail': r'\s*”\s*\.?$'},
+    # «Message of The Two Holy Mosques» editions (risala.prh.gov.sa) whose own script's layer is clean
+    'nl': {**RISALA, 'lex': 'nl', 'item': 2846933, 'file': 'risala_nl-hisnul_muslim.pdf'},
+    # Macedonian and Serbian: a meaning in „…“ carries the reading before it or a count or lead-in after it: only the
+    # paragraphs without quotation marks or a reading's apostrophe are taken
+    'mk': {**RISALA, 'lex': 'mk', 'item': 2846947, 'file': 'risala_mk_hisnulmusim.pdf', 'reject': r"[„“”\"]|\w['’]\w"},
+    'tg': {**RISALA, 'lex': 'tg', 'item': 2846944, 'file': 'risala_tg-hisnul_muslim.pdf'},
+    'sr': {**RISALA, 'lex': 'sr', 'item': 2846940, 'file': 'risala_sr_hisnulmuslim.pdf', 'reject': r"[„“”\"]|\w['’]\w"},
+    'sq#2': {**RISALA, 'lang': 'sq', 'lex': 'sq', 'item': 2846932, 'file': 'risala_sq-hisnul_muslim.pdf'},
+    # Russian 888254 (DOCX, «Дуа из Корана и Сунны»): the reading in "…", the Arabic, then «Перевод: <meaning>»
+    # (a note after the meaning's closing quotation mark, «…Знающий!" ( Эти слова следует повторять трижды…»: not taken)
+    'ru#2': {'lang': 'ru', 'item': 888254, 'file': 'ru_Dua_iz_korana_i_sunny.docx', 'pick': 'prefix:Перевод\\s*:', 'num': None, 'numPrefix': r'^Перевод\s*:\s*',
+             'reject': r'["”»]\s*\S'},
+    # (the Azerbaijani risala edition 2846520 was read and left out: its text layer splits words, «q ədər», «v ə»)
+    'tr#2': {**RISALA, 'lang': 'tr', 'item': 2846936, 'file': 'risala_tr-hisnul_muslim.pdf'},
+}
+LANGS.update(ADD269)
 QOPEN, QCLOSE = '“"«', r'[”"»]\s*[.,;]?\s*(\(\s*\d{0,3}\s*\))?\s*$'
 
 
@@ -1081,8 +1129,35 @@ def build(lang, cfg, E, dump=False):
                 continue
         if n is None and n_proved:
             n = n_proved
+        if cfg.get('reject') and re.search(cfg['reject'], text):
+            # add-on 0072-add269: a paragraph whose layout this edition does not hold to one rule (a reading run into the
+            # meaning, a count or a lead-in after its closing quotation mark): not taken
+            misses['layout not sure'] += 1
+            continue
+        if cfg.get('mustEnd') and not re.search(cfg['mustEnd'], raw.strip()):
+            # add-on 0072-add269: an edition that closes each meaning with its quotation mark: one without it was cut
+            # (a page or a paragraph lost), never shown in part
+            misses['ends mid-sentence'] += 1
+            continue
+        if cfg.get('lead'):
+            # add-on 0072-add269: the opening quotation mark of a meaning whose closing one the tail takes («„…”»)
+            text = re.sub(cfg['lead'], '', text).strip()
         if cfg.get('tail'):
             text = re.sub(cfg['tail'], '', text).strip()
+            if cfg.get('rewrap'):
+                # add-on 0072-add269: the quotation marks round the meaning, once the reference after them is out
+                text = strip_wrap(text)
+        if cfg.get('outerParen') and text[:1] == '(':
+            # add-on 0072-add269: the brackets the edition sets round the whole meaning, when the first one closes at its
+            # end (a meaning with brackets inside it, «(… rrizk (furnizim) …)»)
+            depth, end = 0, None
+            for i_, ch in enumerate(text):
+                depth += ch == '('
+                depth -= ch == ')'
+                if depth == 0:
+                    end = i_; break
+            if end is not None and text[end + 1:].strip() in ('', '.'):
+                text = text[1:end].strip()
         # a transliteration taken for the translation, or a paragraph far longer or shorter than the dhikr (another
         # dhikr's): not taken
         ratio = len(text) / max(1, len(e['ar']))
@@ -1123,6 +1198,10 @@ if __name__ == '__main__':
     if OCR2:
         nxt = sys.argv[sys.argv.index('--ocr2') + 1] if sys.argv.index('--ocr2') + 1 < len(sys.argv) else ''
         ocr2_only = set(nxt.split(',')) if nxt and not nxt.startswith('--') else None
+    # add-on 0072-add269: its editions alone, their report apart
+    is269 = '--add269' in sys.argv
+    if is269:
+        only = set(ADD269) if only is None else only
     manifest = json.load(open(os.path.join(STAGE, 'MANIFEST.json')))
     items = {(i['lang'], i['id']): dict(i, fetched=manifest['fetched']) for i in manifest['items']}
     # add-on 0072-add216 §1: the items fetched with --items into their own manifest
@@ -1136,32 +1215,43 @@ if __name__ == '__main__':
         m3 = json.load(open(m269))
         items.update({(i['lang'], i['id']): dict(i, fetched=m3['fetched']) for i in m3['items']})
     if only:
-        manifest = m2
+        manifest = m3 if is269 else m2
     report = {'built': manifest['fetched'], 'entries': len(E), 'langs': {}}
-    for lang, cfg in LANGS.items():
-        if dump and lang != dump:
+    for key, cfg in LANGS.items():
+        # a second edition's key is «xx#2», its language `lang` (add-on 0072-add269)
+        lang = cfg.get('lang', key)
+        second = key != lang
+        if dump and key != dump:
             continue
-        if only is not None and lang not in only:
+        if only is not None and key not in only:
             continue
         if OCR2 and (not cfg.get('ocr2') or cfg.get('noEngine') or (ocr2_only and lang not in ocr2_only)):
             continue
         if not OCR2 and not dump and cfg.get('ocr2'):
             # built with --ocr2, its report apart (add-on 0072-add269)
             continue
-        if only is None and not dump and lang in ADD216:
-            # built with --only, its report apart
+        if only is None and not dump and (key in ADD216 or key in ADD269):
+            # built with --only or --add269, its report apart
             continue
         rows, misses = build(lang, cfg, E, dump=bool(dump))
-        print(lang, len(rows), 'of', len(E), dict(misses))
+        if second:
+            # only the adhkar the first edition lacks
+            fp1 = os.path.join(ROOT, 'data/hisn-meanings', f'{lang}.json')
+            first = json.load(open(fp1))['rows'] if os.path.exists(fp1) else {}
+            rows = {k: v for k, v in rows.items() if k not in first}
+        print(key, len(rows), 'of', len(E), dict(misses))
         if dump:
             continue
-        if len(rows) <= (0 if cfg.get('ocr2') else 10):
+        OUTD = 'data/hisn-meanings-2' if second else 'data/hisn-meanings'
+        if second and rows:
+            pass
+        elif len(rows) <= (0 if cfg.get('ocr2') else 10):
             # decision 134: too few sure rows to be worth a language's file (the test asks for more than ten): none
-            for d_ in ('data/hisn-meanings', 'data/samples/islamhouse-hisn'):
+            for d_ in (OUTD, 'data/samples/islamhouse-hisn'):
                 fp = os.path.join(ROOT, d_, f'{lang}.json')
                 if os.path.exists(fp):
                     os.remove(fp)
-            report['langs'][lang] = {'item': cfg['item'], 'file': cfg['file'], 'matched': len(rows), 'of': len(E), 'notTaken': dict(misses), 'written': False}
+            report['langs'][key] = {'item': cfg['item'], 'file': cfg['file'], 'matched': len(rows), 'of': len(E), 'notTaken': dict(misses), 'written': False}
             continue
         it = items[(lang, cfg['item'])]
         f = next(x for x in it['files'] if x['name'] == cfg['file'])
@@ -1196,8 +1286,10 @@ if __name__ == '__main__':
             'source': src,
             'rows': {k: {'text': v['text'], **({'hisn': v['hisn']} if v['hisn'] else {})} for k, v in sorted(rows.items())},
         }
-        os.makedirs(os.path.join(ROOT, 'data/hisn-meanings'), exist_ok=True)
-        with open(os.path.join(ROOT, 'data/hisn-meanings', f'{lang}.json'), 'w') as fh:
+        if second:
+            out['_about'] += ' Add-on 0072-add269: a second edition in this language, only the adhkar its first edition (data/hisn-meanings) lacks.'
+        os.makedirs(os.path.join(ROOT, OUTD), exist_ok=True)
+        with open(os.path.join(ROOT, OUTD, f'{lang}.json'), 'w') as fh:
             json.dump(out, fh, ensure_ascii=False, indent=1); fh.write('\n')
         sample = {
             '_about': f'Up to 20 rows of data/hisn-meanings/{lang}.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/{lang}/{cfg["file"]}.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item {it["id"]}, {it["url"]}.',
@@ -1205,9 +1297,9 @@ if __name__ == '__main__':
             'rows': [{'key': k, 'text': v['text'], 'line': v['line'], 'arLine': v['arLine']} for k, v in sorted(rows.items())[:20]],
         }
         os.makedirs(os.path.join(ROOT, 'data/samples/islamhouse-hisn'), exist_ok=True)
-        with open(os.path.join(ROOT, 'data/samples/islamhouse-hisn', f'{lang}.json'), 'w') as fh:
+        with open(os.path.join(ROOT, 'data/samples/islamhouse-hisn', f'{lang}{"-2" if second else ""}.json'), 'w') as fh:
             json.dump(sample, fh, ensure_ascii=False, indent=1); fh.write('\n')
-        report['langs'][lang] = {'item': it['id'], 'file': cfg['file'], 'matched': len(rows), 'of': len(E), 'notTaken': dict(misses),
+        report['langs'][key] = {'item': it['id'], 'file': cfg['file'], 'matched': len(rows), 'of': len(E), 'notTaken': dict(misses),
                                  'unmatched': sorted(e['key'] for e in E if e['key'] not in rows and e['key'] in AR_MAP)}
     if os.environ.get('OCR2_REGIONS'):
         with open(os.environ['OCR2_REGIONS'], 'w') as fh:
@@ -1228,5 +1320,5 @@ if __name__ == '__main__':
             json.dump(prev, fh, ensure_ascii=False, indent=1); fh.write('\n')
     elif not dump:
         os.makedirs(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3'), exist_ok=True)
-        with open(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3', 'report-add216.json' if only else 'report.json'), 'w') as fh:
+        with open(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3', 'report-add269.json' if is269 else 'report-add216.json' if only else 'report.json'), 'w') as fh:
             json.dump(report, fh, ensure_ascii=False, indent=1); fh.write('\n')

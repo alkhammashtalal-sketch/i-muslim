@@ -11,6 +11,8 @@
 // Add-on 0072-add216 §1 (decision 235 (ب) of 1.3): named items of languages outside shared/langs.ts, alone, into their
 // own manifest, so the first run's MANIFEST.json and translations-2522.json stay as they are:
 //   node scripts/ingest/islamhouse-hisn-fetch.mjs --items 886880:aa,2332:ilp,… --manifest MANIFEST-add216.json
+// Add-on 0072-add269 (every edition in every served language): the same, with its own manifest and case:
+//   node scripts/ingest/islamhouse-hisn-fetch.mjs --items 2846933:nl,… --manifest MANIFEST-add269.json --case add269
 import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -25,7 +27,7 @@ const arg = (k) => (process.argv.includes(`--${k}`) ? process.argv[process.argv.
 const ITEMS = arg('items')?.split(',').map((x) => {
   const [id, slang] = x.split(':')
   if (!/^\d+$/.test(id) || !/^[a-z]{2,3}$/.test(slang ?? '')) throw new Error(`--items: «${x}» is not id:lang`)
-  return { id: Number(id), slang, case: 'add216' }
+  return { id: Number(id), slang, case: arg('case') ?? 'add216' }
 })
 const MANIFEST_NAME = arg('manifest') ?? 'MANIFEST.json'
 if (!/^MANIFEST[\w-]*\.json$/.test(MANIFEST_NAME)) throw new Error(`--manifest: «${MANIFEST_NAME}» is not MANIFEST*.json`)

@@ -1,0 +1,31 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
+ "lang": "rn",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/rn/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.7.0",
+   "meaning": "Amajambo akundwa cane n'Imana Allah gusumba ayandi, ni ane: ukuvuga uti: \"SUB-HAANA LLAAH\", na \"AL-HAMDU LILLAAH\", na \"LAA ILAAHA ILLA LLAAH\", hamwe rero na \"ALLAHU AKBAR\", uguhera kw'ijambo iryo ari ryo ryose rero muri yo, nta co bigutwara"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.7.0",
+   "meaning": "Amajambo akundwa cane n'Imana Allah gusumba ayandi, ni ane: ukuvuga uti: \"SUB-HAANA LLAAH\", na \"AL-HAMDU LILLAAH\", na \"LAA ILAAHA ILLA LLAAH\", hamwe rero na \"ALLAHU AKBAR\", uguhera kw'ijambo iryo ari ryo ryose rero muri yo, nta co bigutwara"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.7.0",
+   "meaning": "Amajambo akundwa cane n'Imana Allah gusumba ayandi, ni ane: ukuvuga uti: \"SUB-HAANA LLAAH\", na \"AL-HAMDU LILLAAH\", na \"LAA ILAAHA ILLA LLAAH\", hamwe rero na \"ALLAHU AKBAR\", uguhera kw'ijambo iryo ari ryo ryose rero muri yo, nta co bigutwara"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.7.0",
+   "meaning": "Amajambo akundwa cane n'Imana Allah gusumba ayandi, ni ane: ukuvuga uti: \"SUB-HAANA LLAAH\", na \"AL-HAMDU LILLAAH\", na \"LAA ILAAHA ILLA LLAAH\", hamwe rero na \"ALLAHU AKBAR\", uguhera kw'ijambo iryo ari ryo ryose rero muri yo, nta co bigutwara"
+  }
+ }
+}

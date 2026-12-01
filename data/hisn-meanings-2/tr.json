@@ -1,0 +1,40 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 2846936, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts. Add-on 0072-add269: a second edition in this language, only the adhkar its first edition (data/hisn-meanings) lacks.",
+ "lang": "tr",
+ "source": {
+  "item": 2846936,
+  "url": "https://islamhouse.com/tr/books/2846936/",
+  "title": "Hisnu'l-Muslim (Kur'an ve Sünnetteki Zikirlerden Müslümanın Sığınağı)",
+  "by": "Message of The Two Holy Mosques",
+  "file": "risala_tr-hisnul_muslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+  "version": "tr24v5.0 - 08/09/2026",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "5141": {
+   "text": "Azîm ve Halîm olan Allah’tan başka hak ilah yoktur. Yüce Arş’ın Rabbi olan Allah’tan başka hak ilah yoktur. Göklerin ve Kerîm Arş’ın Rabbi olan Allah’tan başka hak ilah yoktur."
+  },
+  "65873": {
+   "text": "Allah'ım! Bize hemen, geciktirmeden, faydalı, zararsız, bereketli, hazmı kolay ve imdadımıza yetişen bir yağmur ver."
+  },
+  "8294": {
+   "text": "Allah’ın rahmetinden kovulmuş Şeytan'dan yüce Allah’a, O’nun kerîm vechine ve ezelî hükümranlığına sığınırım."
+  },
+  "evening:3008": {
+   "text": "Biz Allah'ın kulu olarak geceledik. Bütün mülk de Allah’ın olarak geceledi. Hamt Allah’a mahsustur. Allah’tan başka hak ilah yoktur. O tektir, O’nun ortağı yoktur. Mülk O’nundur. Hamt O’nadır. O her şeye kadirdir. Rabbim! Senden bu gecedeki hayrı ve bundan sonraki gecelerdeki hayrı isterim. Bu gecedeki şerden ve bundan sonraki gecelerdeki şerden Sana sığınırım. Rabbim! Tembellikten, kocamaktan ve bunamaktan sana sığınırım. Rabbim! Cehennem'deki azaptan ve kabirdeki azaptan sana sığınırım."
+  },
+  "mq:distress-0": {
+   "text": "Azîm ve Halîm olan Allah’tan başka hak ilah yoktur. Yüce Arş’ın Rabbi olan Allah’tan başka hak ilah yoktur. Göklerin ve Kerîm Arş’ın Rabbi olan Allah’tan başka hak ilah yoktur."
+  },
+  "mq:mosque-0": {
+   "text": "Allah'ım! Bana rahmetinin kapılarını aç."
+  },
+  "mq:mosque-1": {
+   "text": "Allah’ın rahmetinden kovulmuş Şeytan'dan yüce Allah’a, O’nun kerîm vechine ve ezelî hükümranlığına sığınırım."
+  },
+  "mq:sleep-5": {
+   "text": "Allah'ım! Nefsimi sen yarattın, onu vefat ettirecek olan da sensin. Onun ölümü de hayatı da sana aittir. Onu yaşatırsan muhafaza et, öldürürsen de bağışla. Allah'ım! Senden afiyet dilerim."
+  }
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 354804, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "sq",
+ "source": {
+  "item": 354804,
+  "url": "https://islamhouse.com/sq/books/354804/",
+  "title": "Mburoja e muslimanit - Lutje nga Kurani dhe Suneti",
+  "by": null,
+  "file": "sq_mburoja_muslimanit.docx",
+  "fileUrl": "https://d1.islamhouse.com/data/sq/ih_books/single/sq_mburoja_muslimanit.docx",
+  "version": "2019-02-05",
+  "fetched": "2026-12-01"
+ },
+ "rows": {
+  "10904": {
+   "text": "O Allah, largomë prej gjynaheve, ashtu siç ke larguar lindjen prej perëndimit! O Allah, pastromë prej gjynaheve, ashtu siç pastrohen rrobat e bardha prej ndyrësisë! O Allah, pastromë prej gjynaheve me borë, ujë dhe breshër!"
+  },
+  "3104": {
+   "text": "O Allah, largomë prej gjynaheve, ashtu siç ke larguar lindjen prej perëndimit! O Allah, pastromë prej gjynaheve, ashtu siç pastrohen rrobat e bardha prej ndyrësisë! O Allah, pastromë prej gjynaheve me borë, ujë dhe breshër!"
+  },
+  "3492": {
+   "text": "Allahu të pajistë me devotshmëri! Allahu të faltë gjynahun! Allahu ta bëftë mbarë të mirën, kudo qofsh!"
+  },
+  "3504": {
+   "text": "Në emër të Allahut! Jam mbështetur tek Allahu! S’mund të bëhet asnjë lëvizje dhe s’ka fuqi për asgjë veçse me ndihmën e Allahut"
+  },
+  "4828": {
+   "text": "Lavdia i takon Allahut! Atij i bëjmë shumë lavdi të dëlira (pa syfaqësi) dhe të bekuara (të vazhdueshme)! Këto lavdi nuk mjaftojnë për t’i bërë lavdi si duhet Allahut, por megjithëkëtë ne nuk kemi për t’i lënë ato. Ne do të kemi nevojë për t’i bërë lavdi Allahut në vazhdimësi e në çdo gjendje. O Zoti ynë, pranoje lavdërimin tonë"
+  },
+  "4949": {
+   "text": "Na mjafton Allahu, dhe Ai për ne është Rregulluesi më i mirë i punëve!"
+  },
+  "5431": {
+   "text": "Lavdia i takon Allahut, i Cili më ushqeu dhe më furnizoi me këtë ushqim, pa asnjë manovrim nga unë dhe pa aspak fuqi të timen!"
+  },
+  "5473": {
+   "text": "O Allah, të lutemi të na i shmangësh ata dhe të na ruash prej të këqijave të tyre"
+  },
+  "5502": {
+   "text": "Zoti ynë, na jep të mira në këtë jetë, dhe në jetën e fundit na jep të mira, dhe na ruaj prej dënimit në Zjarr!"
+  },
+  "5882": {
+   "text": "Lavdia i përket Allahut, i Cili na ushqeu dhe na dha për të pirë, na ruajti nga dëmi i keqbërësve, na kreu punët, na plotësoi nevojat, na dha banesë për strehim! Sa e sa njerëz ka që Allahu nuk i ka mbrojtur nga keqbërësit dhe nuk u ka dhënë banesë për strehim!"
+  },
+  "5884": {
+   "text": "O Allah, më ruaj me rrizk (furnizim) të mjaftueshëm hallall nga harami, dhe m’i plotëso nevojat me mirësinë Tënde, që të mos kem nevojë për askënd  tjetër veç Teje"
+  },
+  "65102": {
+   "text": "S’ka të adhuruar me të drejtë veç Allahut, Një dhe i Pashoq! Atij i takon sundimi dhe lavdia, dhe Ai është i Plotfuqishëm për çdo gjë!"
+  },
+  "65461": {
+   "text": "O Allah! Unë i kam bërë shumë padrejtësi vetes. Askush veç Teje nuk i fal gjynahet, ndaj më fal mua me mirësinë Tënde dhe më mëshiro, se Ti je Falës dhe Mëshirues!"
+  },
+  "65511": {
+   "text": "Shkoi etja, arriti uji në damarët e gjakut dhe u arrit shpërblimi, në dashtë Allahu!"
+  },
+  "65527": {
+   "text": "O Allah, bëje shi të dobishëm!"
+  },
+  "8294": {
+   "text": "Kërkoj nga Allahu i Madhërishëm, me Fytyrën e Tij Fisnike dhe me fuqinë e pushtetin e Tij të përhershëm, të më mbrojë nga shejtani i mallkuar!"
+  },
+  "8956": {
+   "text": "O Allah, të lutem të më japësh të mirën e kësaj ere, të mirën që ajo përmban dhe të mirën për të cilën ajo është dërguar! Të lutem të më mbrosh nga e keqja e kësaj ere, e keqja që ajo përmban dhe e keqja për të cilën ajo është dërguar!"
+  },
+  "evening:6093": {
+   "text": "Kërkoj mbrojtje me emrin e Allahut nga çdo keqbërës, emër ky me përmendjen e të cilit nuk mund të bëjë dëm asgjë në tokë dhe asnjë sprovë që zbret nga qielli! Allahu është ai i Cili i dëgjon të gjitha thëniet dhe i di të gjitha gjendjet!"
+  },
+  "morning:3008": {
+   "text": "U gdhimë dhe ndërkohë ne jemi në dorë të Allahut! I gjithë sundimi i përket Allahut dhe e gjithë lavdia i takon Atij! Nuk ka të adhuruar me të drejtë përveç Allahut, i Cili është Një dhe i Pashoq! Atij i takon sundimi dhe Lavdia! Ai është i fuqishëm për çdo gjë! O Zoti im! Unë të kërkoj të mirën që do të krijohet dhe do të ndodhë në këtë ditë, dhe të mirën që do të krijohet në ditët e tjera pas saj! Ty të lutem të më mbrosh nga sherri i gjithçkaje që ndodh në këtë ditë dhe sherri i gjithçkaje në ditët pas saj! O Zoti im! Kërkoj të më ruash nga përtacia, dhe pleqëria e keqe (si matufosja etj.)! O Zot im! Kërkoj të më mbrosh nga dënimi në Zjarr dhe dënimi në varr!"
+  },
+  "morning:5490": {
+   "text": "O Allah! U gdhimë duke qenë nën kujdesin Tënd dhe u ngrysëm nën kujdesin Tënd! Ti na ngjall dhe Ti na vdes, dhe pas ringjalljes, tek Ti do të kthehemi!"
+  },
+  "morning:5508": {
+   "text": "Them shprehjen e lartësimit se Allahu është pa të meta dhe i bëj lavdi Atij: aq sa numri i krijesave të Tij, aq sa pëlqen Ai, aq sa peshon arshi i Tij, aq sa numri i shumtë dhe i pafundmë i fjalëve të Tij"
+  },
+  "morning:6093": {
+   "text": "Kërkoj mbrojtje me emrin e Allahut nga çdo keqbërës, emër ky me përmendjen e të cilit nuk mund të bëjë dëm asgjë në tokë dhe asnjë sprovë që zbret nga qielli! Allahu është ai i Cili i dëgjon të gjitha thëniet dhe i di të gjitha gjendjet!"
+  },
+  "mq:adhan-0": {
+   "text": "Edhe unë dëshmoj se nuk ka të adhuruar me të drejtë përveç Allahut, Një dhe i Pashoq, dhe se Muhamedi është rob dhe i Dërguari i Allahut. Jam i kënaqur me Allahun si Zot, me Muhamedin si të Dërguar dhe me Islamin si fe"
+  },
+  "mq:adhan-1": {
+   "text": "O Allah! Zoti i kësaj thirrjeje të përkryer e të pandryshueshme dhe i namazit që do të falet! Jepi Muhamedit Uesile-n (pozitën më të lartë në Xhenet) dhe Fadile-n (gradën e epërsisë ndaj të tëra krijesave) dhe ngrije atë në vendin e lavdishëm (ndërmjetësimin e madh në Ditën e Gjykimit). [Vërtet, Ti nuk e shkel premtimin!]"
+  },
+  "mq:calamity-0": {
+   "text": "Ne jemi të Allahut dhe, pa dyshim, tek Ai do të kthehemi! O Allah! Më shpërble mua për fatkeqësinë time, dhe ma zëvendëso atë me diçka më të mirë se ajo"
+  },
+  "mq:clothes-0": {
+   "text": "O Allah! Ty të takon lavdia! Ti më bëre rrizk këtë veshje. Të kërkoj të ma bësh të dobishme dhe të më mundësosh përdorimin e saj në të mirën për të cilën është prodhuar! Kërkoj të më mbrosh nga sherri i saj dhe nga përdorimi i saj për gjynahe!"
+  },
+  "mq:debt-0": {
+   "text": "O Allah, më ruaj me rrizk (furnizim) të mjaftueshëm hallall nga harami, dhe m’i plotëso nevojat me mirësinë Tënde, që të mos kem nevojë për askënd  tjetër veç Teje"
+  },
+  "mq:distress-1": {
+   "text": "Nuk ka të adhuruar me të drejtë veç Teje! I dëlirë je Ti nga çdo e metë! Vërtet, unë jam gjynahqar!"
+  },
+  "mq:fasting-2": {
+   "text": "Shkoi etja, arriti uji në damarët e gjakut dhe u arrit shpërblimi, në dashtë Allahu!"
+  },
+  "mq:fasting-3": {
+   "text": "Bëfshin iftar te ju agjëruesit, ushqimin tuaj e ngrënshin njerëzit e mirë dhe për ju bëfshin lutje melekët"
+  },
+  "mq:fear-0": {
+   "text": "O Allah, të lutemi të na i shmangësh ata dhe të na ruash prej të këqijave të tyre"
+  },
+  "mq:food-2": {
+   "text": "Lavdia i takon Allahut, i Cili më ushqeu dhe më furnizoi me këtë ushqim, pa asnjë manovrim nga unë dhe pa aspak fuqi të timen!"
+  },
+  "mq:food-3": {
+   "text": "Lavdia i takon Allahut! Atij i bëjmë shumë lavdi të dëlira (pa syfaqësi) dhe të bekuara (të vazhdueshme)! Këto lavdi nuk mjaftojnë për t’i bërë lavdi si duhet Allahut, por megjithëkëtë ne nuk kemi për t’i lënë ato. Ne do të kemi nevojë për t’i bërë lavdi Allahut në vazhdimësi e në çdo gjendje. O Zoti ynë, pranoje lavdërimin tonë"
+  },
+  "mq:food-6": {
+   "text": "O Allah! Na e bëj të begatshëm dhe na e shto!"
+  },
+  "mq:food-7": {
+   "text": "O Allah! Bëje të begatshëm rrizkun (furnizimin) që u ke dhënë, fali dhe mëshiroji"
+  },
+  "mq:home-1": {
+   "text": "Në emër të Allahut! Jam mbështetur tek Allahu! S’mund të bëhet asnjë lëvizje dhe s’ka fuqi për asgjë veçse me ndihmën e Allahut"
+  },
+  "mq:iftar-0": {
+   "text": "Shkoi etja, arriti uji në damarët e gjakut dhe u arrit shpërblimi, në dashtë Allahu!"
+  },
+  "mq:marriage-0": {
+   "text": "Allahu të begatoftë me këtë grua, të dhëntë bollëk për ta mbajtur e ushqyer, dhe ju bashkoftë të dy në të mirë!"
+  },
+  "mq:mosque-1": {
+   "text": "Kërkoj nga Allahu i Madhërishëm, me Fytyrën e Tij Fisnike dhe me fuqinë e pushtetin e Tij të përhershëm, të më mbrojë nga shejtani i mallkuar!"
+  },
+  "mq:pain-1": {
+   "text": "Kërkoj mbrojtje tek Allahu dhe me pushtetin e tij nga e keqja që po vuaj dhe nga e cila po bëhem merak!"
+  },
+  "mq:rain-0": {
+   "text": "O Allah, bëje shi të dobishëm!"
+  },
+  "mq:rain-1": {
+   "text": "Reshjet e shiut ranë me mirësinë e Allahut dhe mëshirën e Tij"
+  },
+  "mq:sick-0": {
+   "text": "Lus Allahun e Madhërishëm, Zotin e arshit madhështor, që të të shërojë"
+  },
+  "mq:sleep-0": {
+   "text": "Duke përmendur emrin Tënd, o Allah, vdes dhe jetoj!"
+  },
+  "mq:sleep-6": {
+   "text": "Lavdia i përket Allahut, i Cili na ushqeu dhe na dha për të pirë, na ruajti nga dëmi i keqbërësve, na kreu punët, na plotësoi nevojat, na dha banesë për strehim! Sa e sa njerëz ka që Allahu nuk i ka mbrojtur nga keqbërësit dhe nuk u ka dhënë banesë për strehim!"
+  },
+  "mq:sneeze-0": {
+   "text": "Lavdia i takon Allahut"
+  },
+  "mq:sneeze-2": {
+   "text": "Të mëshiroftë Allahu!"
+  },
+  "mq:toilet-0": {
+   "text": "Me emrin e Allahut. O Allah! Të lutem më mbroj nga shejtanët dhe shejtanet!"
+  },
+  "mq:toilet-2": {
+   "text": "Kërkoj faljen Tënde, o Zot!"
+  },
+  "mq:travel-10": {
+   "text": "Po kthehemi nga udhëtimi të penduar për gjynahet, adhurues, dhe falënderues ndaj Zotit tonë!"
+  },
+  "mq:travel-2": {
+   "text": "Lavdia i takon Allahut"
+  },
+  "mq:travel-3": {
+   "text": "Allahu është më i Madhi!"
+  },
+  "mq:travel-8": {
+   "text": "Po i lë amanet Allahut fenë tënde, amanetin tënd dhe përfundimin e veprave të tua!"
+  },
+  "mq:waking-0": {
+   "text": "Lavdia i takon Allahut, i Cili na ngjalli pasi na vdiq dhe si të ringjallemi tek Ai do të tubohemi"
+  },
+  "mq:wind-0": {
+   "text": "O Allah, të lutem të më japësh të mirën e kësaj ere, të mirën që ajo përmban dhe të mirën për të cilën ajo është dërguar! Të lutem të më mbrosh nga e keqja e kësaj ere, e keqja që ajo përmban dhe e keqja për të cilën ajo është dërguar!"
+  }
+ }
+}

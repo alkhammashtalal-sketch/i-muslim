@@ -1,0 +1,116 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
+ "lang": "ro",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/ro/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3056": {
+   "hadith": "3056",
+   "version": "v1.28.0",
+   "meaning": "„O Allah, m-am supus Ție, cred în Tine, mă încred în Tine, la Tine mă întorc, și pentru Tine mă lupt. O, Allah, caut refugiu sub Marea Ta Putere, nu există alt dumnezeu demn de a fi adorat în afară de Tine, nu mă duce în rătăcire. Tu ești Cel Veșnic Viu, Cel care nu moare, în timp ce djinnii și oamenii mor.”"
+  },
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.28.0",
+   "meaning": "O Doamne, caut refugiu la Tine de chinurile mormântului și de chinurile Focului și de încercările vieții și a morții și de amăgirea Anticristului"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.28.0",
+   "meaning": "O, Allah, caut adăpost în Mulțumirea Ta față de Mânia Ta, și în Iertarea Ta față de Pedeapsa Ta, și caut adăpost la Tine de Tine. Eu nu Te pot Lăuda pe măsura ce Ți se cuvine; Tu ești așa cum Te-ai Elogiat și Preamărit pe Tine Însuți.”"
+  },
+  "3596": {
+   "hadith": "3596",
+   "version": "v1.28.0",
+   "meaning": "„Allahumma inni as’aluka al-huda ua at-tuqa ua al-‘afaf ua al-ghina.” Adică: „O, Allah, eu Îți cer Ție călăuzirea, pioșenia, castitatea și bunăstarea.”"
+  },
+  "5329": {
+   "hadith": "5329",
+   "version": "v1.28.0",
+   "meaning": "„O, Allah, caut adăpost la Tine de urâțenia comportamentelor, faptelor și dorințelor nestăpânite.”"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.28.0",
+   "meaning": "„Domnul meu, iartă-mi păcatele, ignoranța, extravaganța în toate chestiunile și ceea ce Tu Știi mai bine ca mine. O, Allah, iartă-mi păcatele, ce am făcut intenționat și ce am făcut din ignoranță sau în glumă. O, Allah, iartă-mă pentru ce am făcut în trecut și pentru ce voi face în viitor, pentru ce am făcut în secret și în public. Tu ești Primul și Ultimul și Atotputernicul.”"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.28.0",
+   "meaning": "„O, Allah, caut adăpost la Tine de încetarea Binecuvântărilor Tale, de încetarea Protecției Tale (de sărăcie sau boală), de grăbirea Pedepsei Tale și de orice Îți displace!”"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.28.0",
+   "meaning": "„O, Allah, mă refugiez la Tine de a fi copleșit de datorii, de a fi învins de dușmani și de a fi subiectul batjocurii celor care-mi poartă dușmănie.”"
+  },
+  "5878": {
+   "hadith": "5878",
+   "version": "v1.28.0",
+   "meaning": "„O, Allah, caut adăpost la Tine de neputință, lene, lașitate, zgârcenie, slăbiciunea bătrâneții și pedeapsa mormântului. O, Allah, dă sufletului meu evlavia sa și curățește-l, căci Tu ești Cel mai Bun care-l poate curăți. Tu ești Ocrotitorul și Stăpânul său. O, Allah, caut adăpost la Tine de știința care nu folosește, de inima care nu se smerește, de sufletul care nu se satură și de ruga care nu este ascultată.”"
+  },
+  "5884": {
+   "hadith": "5884",
+   "version": "v1.28.0",
+   "meaning": "„Spune: O, Allah, fă-mă să fiu mulțumit cu ceea ce este permis de la Tine, și astfel să nu am nevoie de ceea ce este interzis, și îmbogățește-mă prin Generozitatea Ta, astfel încât să nu depind de altcineva în afară de Tine.”"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.28.0",
+   "meaning": "Când Profetul (Pacea și binecuvântarea lui Allah fie asupra sa) intra în moschee, obișnuia să spună: „A’udzu billahi al-'adhim ua bi-uajhihi al-karim ua sultanihi al-qadim min aș-șaytan ir-ragim” (Caut adăpost în Allah, Preamărețul, și în Preanobila Sa Față, și în Stăpânirea Sa veșnică, de diavolul cel alungat cu blestem)"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.28.0",
+   "meaning": "„O, Allah, prin Voia Ta am ajuns dimineaţa şi prin Voia Ta am înserat şi pe Calea Ta trăim şi murim şi la Tine este Învierea noastră.” Iar înainte de a se culca spunea: „O, Allah, prin Voia Ta am ajuns seara şi prin Voia Ta am ajuns dimineața şi pe Calea Ta trăim şi murim şi la Tine este întoarcerea noastră!”"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.28.0",
+   "meaning": "„Cel care spune, atunci când îl aude pe muezin: „Ua ana Aș-hadu an la ilaha illallah uahdahu la șarika lahu, ua aș-hadu anna Muhammadan 'abduhu wa rasuluhu, radaytu Billahi rabban ua bil-islami dinan ua bi muhammadin nabiyyan (Mărturisesc că nimeni nu merită a fi adorat decât Allah Singurul, care nu are partener și mărturisesc că Mohammed este Robul și Mesagerul Său și că Allah este Domnul meu, Islamul este religia mea și Mohammed este Profetul meu), va avea păcatele iertate.”"
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "version": "v1.28.0",
+   "meaning": "„Spune: O, Allah, fă-mă să fiu mulțumit cu ceea ce este permis de la Tine, și astfel să nu am nevoie de ceea ce este interzis, și îmbogățește-mă prin Generozitatea Ta, astfel încât să nu depind de altcineva în afară de Tine.”"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.28.0",
+   "meaning": "Când Profetul (Pacea și binecuvântarea lui Allah fie asupra sa) intra în moschee, obișnuia să spună: „A’udzu billahi al-'adhim ua bi-uajhihi al-karim ua sultanihi al-qadim min aș-șaytan ir-ragim” (Caut adăpost în Allah, Preamărețul, și în Preanobila Sa Față, și în Stăpânirea Sa veșnică, de diavolul cel alungat cu blestem)"
+  },
+  "mq:sick-1": {
+   "hadith": "5542",
+   "version": "v1.28.0",
+   "meaning": "Adhhibi al-ba'sa, Rabba an-nasi, uașfi anta aș-șafi, la șifa’a illa șifa’uka, șifa’an la yughadiru saqaman - Îndepărtează suferința, Stăpân al oamenilor și vindecă-l, căci Tu ești Vindecătorul. Nu există vindecare în afară de Vindecarea de la Tine, o vindecare care nu lasă nicio boală.”"
+  },
+  "mq:sleep-3": {
+   "hadith": "6167",
+   "version": "v1.28.0",
+   "meaning": "O, Allah, ferește-mă de pedeapsa Ta în Ziua în care îi vei aduna sau îi vei învia pe robii Tăi.»”"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.28.0",
+   "meaning": "„Cele mai plăcute vorbe pentru Allah sunt: Subhan Allah (Slavă lui Allah), Alhamdulillah (Laudă lui Allah), La ilaha illa Allah (Nu există altă divinitate demnă de a fi adorată în afară de Allah) și Allahu Akbar (Allah este Cel mai Măreț), indiferent cu care dintre acestea ai începe.”"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.28.0",
+   "meaning": "„Cele mai plăcute vorbe pentru Allah sunt: Subhan Allah (Slavă lui Allah), Alhamdulillah (Laudă lui Allah), La ilaha illa Allah (Nu există altă divinitate demnă de a fi adorată în afară de Allah) și Allahu Akbar (Allah este Cel mai Măreț), indiferent cu care dintre acestea ai începe.”"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.28.0",
+   "meaning": "„Cele mai plăcute vorbe pentru Allah sunt: Subhan Allah (Slavă lui Allah), Alhamdulillah (Laudă lui Allah), La ilaha illa Allah (Nu există altă divinitate demnă de a fi adorată în afară de Allah) și Allahu Akbar (Allah este Cel mai Măreț), indiferent cu care dintre acestea ai începe.”"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.28.0",
+   "meaning": "„Cele mai plăcute vorbe pentru Allah sunt: Subhan Allah (Slavă lui Allah), Alhamdulillah (Laudă lui Allah), La ilaha illa Allah (Nu există altă divinitate demnă de a fi adorată în afară de Allah) și Allahu Akbar (Allah este Cel mai Măreț), indiferent cu care dintre acestea ai începe.”"
+  }
+ }
+}

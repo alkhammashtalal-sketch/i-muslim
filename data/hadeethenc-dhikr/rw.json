@@ -1,0 +1,71 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
+ "lang": "rw",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/rw/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.25.0",
+   "meaning": "ALLAHUMA INI AUDHU BIKA MIN ADHABIL QAB'RI, WA MIN ADHABI NARI, WA MIN FATINATIL MAH'YA WAL MAMATI, WA MIN FITINATIL MASIHI DADJALI: Mana Nyagasani nkwikinzeho ngo undinde ibihano byo mu mva, n'ibihano by'umuriro, n'ibigeragezo byo mu buzima no mu gupfa, n'ibigeragezo bya Masihi A-Dadjali"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.25.0",
+   "meaning": "Mana Nyagasani nikinze ku kwishimirwa nawe ngo undinde uburakari bwawe, no kurokora kwawe ngo undinde ibihano byawe, kandi nanakwikinzeho ngo undinde ibibi byambaho biguturutseho, sinarondora ibisingizo ukwiye, ahubwo bingana nk'uko wabyivugiye ubwawe"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.25.0",
+   "meaning": "RABI GH'FIR LII KHATWII-ATII WA DJAH'LII, WA ISRAFII FII AMRII KULIHI, WA MA ANTA A'ALAM BIHI MINI. ALLAHUMA GH'FIR LII KHATWAYAYA, WA AMDII WA DJIDII WA HAZ'LII, WA KULU DHALIKA INDII. ALLAHUMA GH'FIR LII MA QADAMTU WA MA AKHARTU, WA MA AS'RARTU WAMA A'ALANTU, ANTAL MUQADIMU WA ANTAL MU-AKHIRU, WA ANTA ALA KULI SHAY'IN QADIIR: Nyagasani Mana mbabarira amakosa yanjye, n'ubujiji bwanjye, no kurengera kwanjye mu byo nkora byose, n'ibyo nkora uzi neza kundusha. Mana Nyagasani mbabarira amakosa yanjye, n'ibyo nkora ngambiriye, n'ibyo nkora bya kijiji, n'ibyo nkora ndi gukina, kandi byose bikorwa nanjye. Mana Nyagasani mbabarira ibyo nakoze byabanje, n'ibyaherutse, n'ibyo nakoze mu ibanga no ku mugaragaro, Ni wowe wabanje ni nawe uzaheruka, kandi ni wowe ufite ubushobozi kuri buri kintu"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.25.0",
+   "meaning": "“Mana Nyagasani nkwikinzeho ngo undinde gusumbirizwa n’ideni, no kuneshwa n’umwanzi, no gushinyagurirwa n’abanzi.”"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.25.0",
+   "meaning": "Iyo yinjiraga mu musigiti yaravugaga iti: AWUDHUBILLAHIL ADHWIM, WA BIWAJ'HIHIL KARIM, WA SULTWANIHIL QADIM, MINA SHAYTWANI RADJIIM: Nikinze ku izina rya Allah rihambaye, n'uburanga bwe butagatifu, n'ubutware bwe budafite intangiriro ngo andinde Shitani wavumwe"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.25.0",
+   "meaning": "ALLAHUMA BIKA ASW’BAH’NA, WA BIKA AM’SAY’NA , WA BIKA NAH’YA, WA BIKA NAMUTU, WA ILAYKA NUSHURU: Mana Nyagasani twabyutse ku bw’ububasha bwawe, no ku bubasha bwawe tugejeje ku mugoroba, no ku bwawe turiho no ku bwawe tuzapfa, ndetse no ku bw'igeno ryawe tuzazurwa ku munsi w’imperuka"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.25.0",
+   "meaning": "Uzumva umuntu uhamagarira iswalat (Adhana) maze akavuga ati: ASHAHADU AN LA ILAHA ILA LLAHU WAHDAHU LA SHARIKA LAHU, WA ANA MUHAMADAN ABDUHU WA RASULUHU, RADWITU BILLAHI RABAN, WA BIMUHAMADIN RASULAN, WA BIL ISLAMI DINAN: Ndahamya ko ari nta wundi ukwiye kugaragirwa uretse Allah wenyine, udafite uwo abangikanye nawe, ndanahamya kandi ko Muhamadi ari umugaragu we ndetse akaba n'intumwa ye. Nishimiye ko Allah ari we Nyagasani wanjye, na Muhamadi akaba Intumwa yanjye, na Isilamu ikaba idini ryanjye\", uzavuga aya magambo azababarirwa ibyaha bye"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.25.0",
+   "meaning": "Iyo yinjiraga mu musigiti yaravugaga iti: AWUDHUBILLAHIL ADHWIM, WA BIWAJ'HIHIL KARIM, WA SULTWANIHIL QADIM, MINA SHAYTWANI RADJIIM: Nikinze ku izina rya Allah rihambaye, n'uburanga bwe butagatifu, n'ubutware bwe budafite intangiriro ngo andinde Shitani wavumwe"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.25.0",
+   "meaning": "Amagambo Allah akunda akanishimira kurusha andi ni ane: SUB'HANALLAH (Ubutagatifu ni ubwa Allah), WAL HAMDULILLAH (Ikuzo n'ishimwe ni ibya Allah), WALA ILAHA ILA LLAH (Nta yindi mana ikwiye gusengwa by'ukuri uretse Allah), WALLAHU AKBAR (Imana niyo nkuru), ntacyo byaba bitwaye iryo waheraho ryose muri yo"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.25.0",
+   "meaning": "Amagambo Allah akunda akanishimira kurusha andi ni ane: SUB'HANALLAH (Ubutagatifu ni ubwa Allah), WAL HAMDULILLAH (Ikuzo n'ishimwe ni ibya Allah), WALA ILAHA ILA LLAH (Nta yindi mana ikwiye gusengwa by'ukuri uretse Allah), WALLAHU AKBAR (Imana niyo nkuru), ntacyo byaba bitwaye iryo waheraho ryose muri yo"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.25.0",
+   "meaning": "Amagambo Allah akunda akanishimira kurusha andi ni ane: SUB'HANALLAH (Ubutagatifu ni ubwa Allah), WAL HAMDULILLAH (Ikuzo n'ishimwe ni ibya Allah), WALA ILAHA ILA LLAH (Nta yindi mana ikwiye gusengwa by'ukuri uretse Allah), WALLAHU AKBAR (Imana niyo nkuru), ntacyo byaba bitwaye iryo waheraho ryose muri yo"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.25.0",
+   "meaning": "Amagambo Allah akunda akanishimira kurusha andi ni ane: SUB'HANALLAH (Ubutagatifu ni ubwa Allah), WAL HAMDULILLAH (Ikuzo n'ishimwe ni ibya Allah), WALA ILAHA ILA LLAH (Nta yindi mana ikwiye gusengwa by'ukuri uretse Allah), WALLAHU AKBAR (Imana niyo nkuru), ntacyo byaba bitwaye iryo waheraho ryose muri yo"
+  }
+ }
+}

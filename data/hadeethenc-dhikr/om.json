@@ -1,0 +1,76 @@
+{
+ "_about": "Add-on 0072-add266 §3: HadeethEnc's own title of each dhikr's hadith in this language, verbatim, where the Arabic row's title is the dhikr itself (the Hisn build's match). `meaning` its translation, `say` the reading the row writes before it (Latin letters), each as the row gives it. Built by scripts/ingest/hadeethenc-dhikr-titles.py from data/processed/hadith.jsonl (and the parts built apart, add216 and add269).",
+ "lang": "om",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/om/browse/hadith/",
+  "from": "printed"
+ },
+ "rows": {
+  "3103": {
+   "hadith": "3103",
+   "version": "v1.25.0",
+   "meaning": "Yaa Rabbi! azaaba qabrii, gidira ibiddaa, rakkina jireenyaa, rakkina du’aati fi qormaata masiih addajjaal irraahiin sitti maganfadha"
+  },
+  "3566": {
+   "hadith": "3566",
+   "version": "v1.25.0",
+   "meaning": "Yaa Rabbi, dheekkamsa kee irraa jaalala keetti, adabbii kee irraas nagaa keetti maganfadha, ammas si irraan sitti maganfadha, akka ati of faarsitetti faaruu kee lakkaa'ee fixuu hin danda'u"
+  },
+  "5483": {
+   "hadith": "5483",
+   "version": "v1.25.0",
+   "meaning": "Yaa Rabbii koo, dilii koo fi wallaalummaa koo naaf dhiisi, dhimma koo hunda keessattis garmalee waa qisaasessuus naaf dhiisi, waan ati ana irraa beektus naaf dhiisi, Yaa Rabbi dilii koo, waan beekaa dalage, waan wallaalummaan dalagee fi qoosaa koo naaf dhiisi, hundi ana bira jira, Yaa Rabbi waan dursee fi waan hafees naaf dhiisi, waan dhoksee dalagee fi ifaatti dalages naaf dhiisi, ati (abbaafeete) dursaa dha, ati (abbaafeete) boodattis hanbisaadha, ati waan hunda irratti danda'aadha"
+  },
+  "5488": {
+   "hadith": "5488",
+   "version": "v1.25.0",
+   "meaning": "Yaa Rabbi, qananiin kee baduu irraa, fayyaan jijjiiramuu irraa, balaa tasaa fi dallansuu kee hundumaa irraa sitti maganfadha"
+  },
+  "5489": {
+   "hadith": "5489",
+   "version": "v1.25.0",
+   "meaning": "Yaa Rabbi! liqaan moo’amuu , diinaan moo’amuu fi diinni namatti gammaduu irraa sitti maganfadha"
+  },
+  "8294": {
+   "hadith": "8294",
+   "version": "v1.25.0",
+   "meaning": "yeroo masjiida seenanitti akkas jedhu ture: «A'uuzu billaahil Aziim, wo bi wojhilkariim, wo sulxaanihil qadiim, minasheyxaanirrajiim"
+  },
+  "morning:5490": {
+   "hadith": "5490",
+   "version": "v1.25.0",
+   "meaning": "Yaa Rabbi siin bariisifanne, siin galgaleefanne, siin jiraanna, siin duuna, deebiin garuma keeti"
+  },
+  "mq:adhan-0": {
+   "hadith": "6272",
+   "version": "v1.25.0",
+   "meaning": "“Namni yeroo mu'azzina dhaga’u akkana jedhe: \"Ashahadu an laa ilaaha illallaahu wahdahuu laa shariika lah, wa anna Muhammadan abduhuu wa rasuuluh, radiitu billaahi rabban wabimuhammadin rasuulaa, wabil islaami diinaa\" diliin isaa isaaf dhiifama, hiikni isaas: Rabbii tokkicha hiriyaa hin qabne malee haqaan gabbaramaan hin jiruu, Muhammad gabrichaa fi Ergamaa Isaa ta'uu ragaa ba'a, Rabbiin Gooftaa ta'uu, Muhammad ergamaa ta'uu, Islaamummaan immoo amantii ta'uu jaaladhe jechuudha”"
+  },
+  "mq:mosque-1": {
+   "hadith": "8294",
+   "version": "v1.25.0",
+   "meaning": "yeroo masjiida seenanitti akkas jedhu ture: «A'uuzu billaahil Aziim, wo bi wojhilkariim, wo sulxaanihil qadiim, minasheyxaanirrajiim"
+  },
+  "tasbih:w0": {
+   "hadith": "5475",
+   "version": "v1.25.0",
+   "meaning": "Rabbiin biratti Irra jaallatamaan haasaadhaa afuri: Subhaanallaah (Allaahaan qulqullaa'e), Wal hamdu lillaah (faaruun kan Allaahaati), Wa laa ilaaha illallaah (haqaan gabbaramaan Allaaha malee hi jiru), Wallaahu akbar (Allaahaan waa hinda irra guddaadha), kamii isaanitiinuu eegaltu si hin miidhu"
+  },
+  "tasbih:w1": {
+   "hadith": "5475",
+   "version": "v1.25.0",
+   "meaning": "Rabbiin biratti Irra jaallatamaan haasaadhaa afuri: Subhaanallaah (Allaahaan qulqullaa'e), Wal hamdu lillaah (faaruun kan Allaahaati), Wa laa ilaaha illallaah (haqaan gabbaramaan Allaaha malee hi jiru), Wallaahu akbar (Allaahaan waa hinda irra guddaadha), kamii isaanitiinuu eegaltu si hin miidhu"
+  },
+  "tasbih:w2": {
+   "hadith": "5475",
+   "version": "v1.25.0",
+   "meaning": "Rabbiin biratti Irra jaallatamaan haasaadhaa afuri: Subhaanallaah (Allaahaan qulqullaa'e), Wal hamdu lillaah (faaruun kan Allaahaati), Wa laa ilaaha illallaah (haqaan gabbaramaan Allaaha malee hi jiru), Wallaahu akbar (Allaahaan waa hinda irra guddaadha), kamii isaanitiinuu eegaltu si hin miidhu"
+  },
+  "tasbih:w3": {
+   "hadith": "5475",
+   "version": "v1.25.0",
+   "meaning": "Rabbiin biratti Irra jaallatamaan haasaadhaa afuri: Subhaanallaah (Allaahaan qulqullaa'e), Wal hamdu lillaah (faaruun kan Allaahaati), Wa laa ilaaha illallaah (haqaan gabbaramaan Allaaha malee hi jiru), Wallaahu akbar (Allaahaan waa hinda irra guddaadha), kamii isaanitiinuu eegaltu si hin miidhu"
+  }
+ }
+}
