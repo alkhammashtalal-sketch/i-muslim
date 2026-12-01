@@ -391,7 +391,10 @@ LANGS = {
     # replaced): the Yoruba edition (1087's PDF, pages of images): after the Arabic and its transliteration in [ ], the
     # meaning in « », then the hadith's source on the same line («Muslim l'o gbe e jade»), which is not the meaning
     'yo': {'item': 1087, 'file': 'yo-bn-hisn754.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['yo'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'lex': 'yo', 'num': None, 'ocr': True,
-           'start': r'^[«"“]', 'end': r'»', 'cutAfter': r'»', 'limit': 16, 'by': 'Sharafuddeen Gbadebọ Raji'},
+           # the meaning opens after the transliteration (all capitals) with «((» or «« », and closes with «))» or « »» before
+           # its source; a line of lower-case letters starts it
+           'start': r'[a-zẹọṣ]{3,}', 'startLower': 0.6, 'end': r'(\)\)|»|l[\'’]o gb[eé] [eéc] jad)', 'cutAfter': r'(\)\)|»)', 'numPrefix': r'^(\(\(|«)\s*',
+           'tail': r"\s*\)?\.?\s*[A-Z][\w'’ -]{0,60}l['’]o gb[eé] [eéc] jade.*$", 'limit': 20, 'by': 'Sharafuddeen Gbadebọ Raji'},
     # bn: the risala edition; «N-(k) “…”।», N and k the Arabic original's (proved, trNum); the Arabic, printed light, read
     # by Vision at the text layer's places (scripts/ingest/ocr-mask-arabic.py)
     'bn': {'item': 2842275, 'file': 'risala_bn_hisn_almuslim.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['bn'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'num': None, 'ocr': True,
@@ -566,6 +569,11 @@ def ocr_para(cfg, lines, b, blocks_start, limit=40):
             continue
         if not on:
             if cfg.get('start') and not hit(cfg['start'], i, l):
+                continue
+            # (Yoruba) the meaning is in lower case, the transliteration before it in capitals: by the accepted reading
+            # or engine A's, never by B's alone
+            letters = [c for c in l if c.isalpha()]
+            if cfg.get('startLower') and (not letters or sum(c.islower() for c in letters) / len(letters) < cfg['startLower']):
                 continue
             on = True
         elif cfg.get('stop') and hit(cfg['stop'], i, l):
