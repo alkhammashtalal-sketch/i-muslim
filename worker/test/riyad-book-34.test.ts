@@ -35,7 +35,8 @@ describe('Riyad al-Salihin: the Arabic edition (samples)', () => {
     expect(ns.length).toBeLessThanOrEqual(20)
     expect(ns[0]).toBe(1)
     expect(s.babs[0].title).toBe('باب الإخلاص وإحضار النية')
-    expect(s.hadiths['1'].takhrij).toContain('البخاري')
+    expect(s.hadiths['1'].text).toContain('صحيحيهما')
+    expect(s.hadiths['1'].sahihayn).toBe('both') // an-Nawawi's own «مُتَّفَقٌ عَلَى صِحَّتِهِ»
   })
   it.skipIf(!has(`${STAGE}/ar/ar_Riyad_usSaliheen.doc.txt`))('each hadith is in the staged text letter for letter', () => {
     let t = fs.readFileSync(P(`${STAGE}/ar/ar_Riyad_usSaliheen.doc.txt`), 'utf8')
@@ -43,8 +44,11 @@ describe('Riyad al-Salihin: the Arabic edition (samples)', () => {
     const L = letters(t)
     for (const h of Object.values(s.hadiths)) for (const para of h.text.split('\n')) expect(L.includes(letters(para)), `hadith ${h.n}`).toBe(true)
   })
-  it('no takhrij carries the commentary quoted from Ibn Uthaymeen’s sharh (source ز, awaiting permission)', () => {
-    for (const h of Object.values(s.hadiths)) expect(h.takhrij ?? '').not.toMatch(/شرح رياض|عثيمين/)
+  it('nothing of the editor’s footnotes (Talal 1 Dec 15:32): no takhrij field, no «أخرجه»', () => {
+    for (const h of Object.values(s.hadiths)) {
+      expect((h as Record<string, unknown>).takhrij).toBeUndefined()
+      expect(h.text).not.toMatch(/أخرجه\s*:|شرح رياض|عثيمين/)
+    }
   })
 })
 
@@ -65,9 +69,11 @@ describe.skipIf(!has(`${BUILT}/riyad-book-ar.json`))('Riyad al-Salihin: the buil
     }
     expect(last).toBe(1896)
   })
-  it('no takhrij quotes the sharh (source ز); weak hadiths are never the day’s', () => {
+  it('nothing of the editor’s footnotes; a grade only from HadeethEnc (with its ids); weak hadiths never the day’s', () => {
     for (const h of Object.values(b.hadiths)) {
-      expect(h.takhrij ?? '').not.toMatch(/شرح رياض|عثيمين/)
+      expect((h as Record<string, unknown>).takhrij).toBeUndefined()
+      expect(h.text).not.toMatch(/أخرجه\s*:|شرح رياض|عثيمين/)
+      if (h.grade || h.attribution || h.weak) expect(h.he?.length).toBeGreaterThan(0)
       if (h.weak) expect(dayEligible(h)).toBe(false)
     }
   })
@@ -110,13 +116,14 @@ describe('Riyad al-Salihin: the screen’s rules', () => {
     expect(rowFor(3, own, en)).toBeNull()
     expect(riyadCredit({ ...src, by: 'X' })).toBe('T · X · IslamHouse')
   })
-  it('a card set carries the chapter and the takhrij; none for a weak hadith (rule 10)', () => {
-    const h = { n: 7, text: 'وعن أبي هريرة …', takhrij: 'أخرجه : مسلم 8/11' }
+  it('a card set carries the chapter and HadeethEnc’s grade and attribution; none for a weak hadith (rule 10)', () => {
+    const h = { n: 7, text: 'وعن أبي هريرة …', grade: 'صحيح', attribution: 'رواه مسلم' }
     const d = riyadDeck(h, { kitab: null, bab: 'باب الإخلاص', babN: 1 }, 'en', { title: 'Riyad as-Salihin', hadithN: 'Hadith 7', tr: { text: 'Abu Hurairah reported…', lang: 'en', credit: 'Gardens · IslamHouse', label: 'Translated by people' } })!
     expect(d.title).toBe('باب الإخلاص')
     const [arQ, trQ] = d.sections[0].blocks as { text: string; source: string; by?: string }[]
     expect(arQ.text).toBe(h.text)
-    expect(arQ.by).toBe(h.takhrij)
+    expect(arQ.by).toContain('صحيح')
+    expect(arQ.by).toContain('رواه مسلم')
     expect(arQ.source).toContain('رياض الصالحين')
     expect(arQ.source).toContain('باب الإخلاص')
     expect(trQ.source).toBe('Gardens · IslamHouse')

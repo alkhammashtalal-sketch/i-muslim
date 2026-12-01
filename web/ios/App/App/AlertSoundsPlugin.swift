@@ -1,4 +1,5 @@
 import AVFoundation
+import AudioToolbox
 import Capacitor
 import CryptoKit
 import Foundation
@@ -326,6 +327,14 @@ public class AlertSoundsPlugin: CAPPlugin, CAPBridgedPlugin {
         player = nil
     }
 
+    /// The phone's notification sound as a file the player can read, when iOS keeps it where it has (none on the simulator).
+    static func systemSound() -> URL? {
+        for p in ["/System/Library/Audio/UISounds/sms-received1.caf", "/System/Library/Audio/UISounds/Modern/sms_alert_note.caf"] {
+            if FileManager.default.isReadableFile(atPath: p) { return URL(fileURLWithPath: p) }
+        }
+        return nil
+    }
+
     /// A kept file of Library/Sounds, else the same name carried in the bundle (bundled()), with where it was found.
     static func soundFile(_ name: String) -> (url: URL, from: String)? {
         guard pattern.firstMatch(in: name, range: NSRange(name.startIndex..., in: name)) != nil else { return nil }
@@ -350,6 +359,23 @@ public class AlertSoundsPlugin: CAPPlugin, CAPBridgedPlugin {
         if call.getBool("calm") == true {
             url = Bundle.main.url(forResource: "muslim-calm", withExtension: "caf")
             from = "bundle"
+        } else if call.getBool("system") == true {
+            // «صوت النظام» heard from the settings (add-on 0072-add267 §3): the phone's own notification sound file, read
+            // where iOS keeps it (Tri-tone, what UNNotificationSound.default has long been), under .playback like the
+            // rest, so the silent switch does not mute it. If iOS keeps it elsewhere, the system sound itself (it
+            // follows the switch).
+            if let f = Self.systemSound() {
+                url = f
+                from = "system"
+            } else {
+                DispatchQueue.main.async {
+                    Self.stopAll()
+                    AudioServicesPlaySystemSound(1007)
+                    NSLog("[adhan] preview system=id1007")
+                    call.resolve(["ok": true, "seconds": 1.5, "route": Self.route(), "from": "systemSound"])
+                }
+                return
+            }
         } else if let name = call.getString("name"), let f = Self.soundFile(name) {
             url = f.url
             from = f.from

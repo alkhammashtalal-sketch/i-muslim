@@ -88,13 +88,18 @@ let cut: ReturnType<typeof setTimeout> | null = null
 /** The iPhone app plays the adhan natively (add-on 0072-add248 §2.1); Android and the browser, the web view's player. */
 export const nativeAdhan = () => platform() === 'ios'
 
-type NativeOpts = { volume?: number; stopAfter?: number; local?: string; fallback?: string }
+/** `calm`: the calm tone the app carries; `system`: the phone's own notification sound (add-on 0072-add267 §3, «استمع»
+ *  beside every sound in the settings). Both play through the native player, as the recordings do. */
+export type NativeOpts = { volume?: number; stopAfter?: number; local?: string; fallback?: string; calm?: boolean; system?: boolean }
+type Step = { name: string } | { url: string } | { calm: true } | { system: true }
 /** What the native player is asked, in order: the kept/carried file first when given; else, for a full adhan, the same
  *  recording's alarm file on the phone (`ready`: the full Doha adhan carried in the app, add-on 0072-add251 §1.2, or a
  *  verified download), so it plays with no connection; else our server's recording; then the opening carried in the app
  *  when the stream cannot start. Pure (worker/test/adhan-248.test.ts, fulladhan-251.test.ts). */
-export function nativeSteps(path: string, opts: NativeOpts, ready: Ready = {}): ({ name: string } | { url: string })[] {
-  const out: ({ name: string } | { url: string })[] = []
+export function nativeSteps(path: string, opts: NativeOpts, ready: Ready = {}): Step[] {
+  if (opts.calm) return [{ calm: true }]
+  if (opts.system) return [{ system: true }]
+  const out: Step[] = []
   const alarm = alarmOfFull(path)
   const whole = alarm ? ready[alarm] : undefined
   if (opts.local) out.push({ name: opts.local })
@@ -145,7 +150,7 @@ function playNative(prayer: string, path: string, opts: NativeOpts) {
 export function stopAdhan() {
   if (cut) clearTimeout(cut)
   cut = null
-  if (nativeAdhan()) {
+  if (nativeAdhan() || (state && !audio?.src)) {
     run++
     if (state) void import('../../native/alert-sounds-device').then((d) => d.AlertSounds.stopPreview()).catch(() => undefined)
   }
@@ -174,7 +179,9 @@ export function toggleAdhan(prayer: string, path: string, opts: NativeOpts = {})
   } finally {
     starting = false
   }
-  if (nativeAdhan()) return playNative(prayer, path, opts)
+  // The calm tone, the phone's sound and a file kept on the phone with no recording behind it (the spoken reminder)
+  // play natively on Android too (AlertSoundsPlugin.preview); the recordings there stream in the web view's player.
+  if (nativeAdhan() || opts.calm || opts.system || (opts.local && !path)) return playNative(prayer, path, opts)
   audio ??= new Audio()
   const a = audio
   a.preload = 'auto'

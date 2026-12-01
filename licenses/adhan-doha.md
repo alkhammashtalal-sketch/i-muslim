@@ -5,10 +5,10 @@ prayer's full adhan `adhan-full-*`, served from our server (`web/public/sounds/`
 their SHA-256).
 
 Since 1.3.1 (add-on 0072-add245 §1.3) the alert clip is also carried inside the iPhone app, so the default adhan rings
-with no connection on a fresh install: `web/ios/App/App/muslim-adhan-short-6dee51f16e84.caf` and
-`muslim-adhan-fajr-short-6dee51f16e84.caf` (469,148 bytes each, byte for byte the server's `adhan-short.caf` /
-`adhan-fajr-short.caf`, SHA-256 `6dee51f1…dab14`). The Public Domain Mark places no condition on copying or
-redistribution.
+with no connection on a fresh install: `web/ios/App/App/muslim-adhan-short-6dee51f16e84.caf` (469,148 bytes, byte for
+byte the server's `adhan-short.caf`, SHA-256 `6dee51f1…dab14`) and, since add-on 0072-add267 §1, the Fajr clip
+`muslim-adhan-fajr-short-8c660457408b.caf` (561,220 bytes, byte for byte the server's `adhan-fajr-short.caf`, SHA-256
+`8c660457…eed712`). The Public Domain Mark places no condition on copying or redistribution.
 
 Since 1.3.1 (add-on 0072-add251 §1.2) the full adhan of each of the five prayers is carried in the iPhone app too, as
 the alarm's sound and the in-app full adhan, with no server and no connection: `muslim-adhan-alarm-fajr-77c4aff10043.caf`,
@@ -27,7 +27,11 @@ server, downloaded when chosen.
 - Trimmed to the words of the adhan only (the du'a, the announcer and the music after it removed).
 - Level-matched (linear gain to about -16 LUFS); no limiter, compressor or noise reduction.
 - Converted to CAF (IMA4) and OGG for the alert clip, and M4A (AAC) for the full adhans.
-- The alert clip (19.85 s) is the opening of the Asr adhan, cut at the end of a phrase; Fajr uses the same clip.
+- The alert clip (19.85 s) is the opening of the Asr adhan, cut at the end of a phrase.
+- The Fajr alert clip (23.78 s, add-on 0072-add267 §1; until then Fajr used the same opening) is one continuous stretch
+  of the Fajr adhan, 117.41–141.19 s of `adhan-full-fajr.m4a`: «الصلاة خير من النوم» twice, in their place, cut in the
+  pauses around them, nothing spliced or moved, no change of tempo or pitch; one linear gain to -16 LUFS; CAF (IMA4) for
+  the iPhone and M4A (AAC) for Android (`scripts/adhan/fajr_clip.py`).
 - The Fajr full adhan joins phrases 1–10 of the Asr file (the same recording and muezzin) with the Fajr file from
   «الصلاة خير من النوم» onward, to replace a 0.28 s dropout in the Fajr file.
 

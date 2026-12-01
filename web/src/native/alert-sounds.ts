@@ -179,7 +179,9 @@ export const channelOf = (key: string, file?: string) => `alert-${key}${file ? `
 export const BUNDLED_SOUNDS: { ios: Partial<Record<SoundId, string>>; android: Partial<Record<SoundId, string>> } = {
   ios: {
     'adhan-short': 'muslim-adhan-short-6dee51f16e84.caf',
-    'adhan-fajr-short': 'muslim-adhan-fajr-short-6dee51f16e84.caf',
+    // The Fajr clip is its own since add-on 0072-add267 §1: «الصلاة خير من النوم» twice, a continuous stretch of the
+    // Fajr recording (scripts/adhan/fajr_clip.py, 23.78 s), no longer a copy of the regular opening.
+    'adhan-fajr-short': 'muslim-adhan-fajr-short-8c660457408b.caf',
     // The full Doha adhan, one recording per prayer as on the server (add-on 0072-add251 §1.2: «بلا نشر على الخادم»,
     // the offline rule of add236 §2): byte for byte web/public/sounds/adhan-alarm-<prayer>.caf (CAF IMA4, 22.05 kHz
     // mono, 139–162 s, under MAX_ALARM_SECONDS), the AlarmKit alarm's sound by this name and the in-app full adhan's file.
@@ -279,7 +281,9 @@ export function soundFor(kind: AlertSoundKind, choice: SoundChoice, os: 'ios' | 
   const system = os === 'ios' ? { sound: 'default' } : (channel('system') ?? {})
   if (choice === 'calm') return os === 'ios' ? { sound: CALM.ios } : (channel('calm') ?? system)
   if (choice === 'adhan' && (kind === 'prayer' || kind === 'fajr')) {
-    const id = kind === 'fajr' && ready['adhan-fajr-short'] ? 'adhan-fajr-short' : 'adhan-short'
+    // Fajr rings its own clip, with «الصلاة خير من النوم» (add-on 0072-add267 §1), or the phone's sound: never the
+    // regular adhan's opening, which build 33 could ring at Fajr.
+    const id = kind === 'fajr' ? 'adhan-fajr-short' : 'adhan-short'
     const file = ready[id]
     if (!file) return system
     return os === 'ios' ? { sound: file } : (channel(id) ?? system)

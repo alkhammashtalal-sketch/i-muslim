@@ -89,10 +89,13 @@ describe('«استمع» goes native on the iPhone (§1.1, §2.1)', () => {
   })
   it('the player and the settings take the native path on iOS; Swift plays under .playback and logs the route', () => {
     const player = read('web/src/v2/daily/adhan-player.ts')
-    expect(player).toMatch(/if \(nativeAdhan\(\)\) return playNative\(prayer, path, opts\)/)
+    // add267 §3: the calm tone, the phone's sound and a kept file go native on Android too.
+    expect(player).toMatch(/if \(nativeAdhan\(\) \|\| opts\.calm \|\| opts\.system \|\| \(opts\.local && !path\)\) return playNative\(prayer, path, opts\)/)
     expect(player).toMatch(/nativeAdhan = \(\) => platform\(\) === 'ios'/)
     const settings = read('web/src/native/AdhanSettings.tsx')
-    expect(settings).toMatch(/if \(nos === 'ios'\) \{[\s\S]*previewOpts\(mode, p, z, ready/)
+    // add267 §3: every «استمع» of the settings goes through sound-listen.ts, which plays through this same player.
+    expect(settings).toMatch(/sl\.listen\(key, what, prefs\.volume\)/)
+    expect(read('web/src/native/sound-listen.ts')).toContain('toggleAdhan(key, plan.path, plan.opts)')
     const swift = read(`${APP}/AlertSoundsPlugin.swift`)
     expect(swift).toContain('setCategory(.playback')
     expect(swift).toMatch(/Self\.fetch\(stream\)/)
