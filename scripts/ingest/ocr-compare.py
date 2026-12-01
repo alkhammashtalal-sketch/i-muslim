@@ -40,7 +40,9 @@ INDIC = re.compile(r'(?<=[ऀ-෿])\s?[|Il](?![A-Za-z])')
 # a footnote's superscript mark is not the translation's text (the build leaves it out as it is: islamhouse-hisn-build.py
 # clean()): read as «'», «?», «*», «!», a digit … after the sentence's end at the line's end, or glued to a word of an
 # Indian script (they have no apostrophe) — taken away on both sides before they are compared
-FOOT_END = re.compile(r'(?<=[।॥.!?"”»’ऀ-෿])\s?[?\'’`!*%$#&¹²³⁴⁵⁶⁷⁸⁹⁰\d०-९০-৯௦-௯൦-൯]{1,3}$')
+# (after a letter, «!» and «?» are the sentence's own and stay: «ऐ अल्लाह!»; after the sentence's end they are the mark)
+FOOT_END = re.compile(r'(?<=[।॥.!?"”»’])\s?[?\'’`!*%$#&¹²³⁴⁵⁶⁷⁸⁹⁰\d\u0966-\u096f\u09e6-\u09ef\u0be6-\u0bef\u0d66-\u0d6f]{1,3}$'
+                      r'|(?<=[\u0900-\u0dff])\s?[\'’`*¹²³⁴⁵⁶⁷⁸⁹⁰\d\u0966-\u096f\u09e6-\u09ef\u0be6-\u0bef\u0d66-\u0d6f]{1,3}$')
 FOOT_MID = re.compile(r'(?<=[\u0900-\u0dff])[\'’`¹²³⁴⁵⁶⁷⁸⁹⁰]+(?=[\s,;।"”]|$)|(?<=।)\s?[\'’`¹²³⁴⁵⁶⁷⁸⁹⁰]+(?=\s)')
 CLOSE = r',.;:!?)\]}।॥»”’،؛'
 OPEN = r'(\[{«“‘'
