@@ -15,7 +15,7 @@ import type { Deck, Section, Shape, Style } from '../../web/src/v2/cards/model'
 
 beforeAll(load)
 
-const WINDOWS: Style[] = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik']
+const WINDOWS: Style[] = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2']
 const SHAPES: Shape[] = ['post', 'story', 'snap', 'square']
 type Row = Record<string, unknown>
 const asHadith = (r: Row) => ({ id: String(r.id), lang: String(r.lang), title: (r.title as string) ?? null, text: String(r.hadeeth), intro: null, attribution: (r.attribution as string) ?? null, grade: (r.grade as string) ?? null, explanation: (r.explanation as string) ?? null, hints: ((r.hints as string[]) ?? []).filter((h) => h.trim()), words: [], reference: null, categories: [], class: null, tier: null, version: (r.version as string) ?? null, mawquf: false, url: '' })

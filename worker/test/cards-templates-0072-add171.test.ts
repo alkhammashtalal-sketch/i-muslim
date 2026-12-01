@@ -14,7 +14,7 @@ import path from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
 import { draw, I, L, load, model, ROOT, T } from './cards-harness'
 
-const ART = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik'] as const
+const ART = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2'] as const
 
 beforeAll(load)
 
