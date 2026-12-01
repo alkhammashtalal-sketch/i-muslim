@@ -31,6 +31,8 @@ export type FatwaRow = {
   question: string
   answer: string
   topic: string
+  /** The site's own subtopics, « · »-joined (migration 0018); read by findFatwas only, for the fix «clarify»'s aspects. */
+  category?: string
   series: string | null
   url: string
 }
@@ -59,7 +61,7 @@ export async function findFatwas(env: Env, q: string): Promise<{ rows: FatwaRow[
   const scores = Object.fromEntries(v.matches.filter((m) => ids.includes(m.id)).map((m) => [m.id, Math.round(m.score * 1000) / 1000]))
   if (!ids.length) return { rows: [], rowsRead: kw?.meta.rows_read ?? 0, scores }
   const r = await env.DB.prepare(
-    `SELECT id, site, scholar, number, title, question, answer, topic, series, url FROM fatwas WHERE id IN (${ids.map(() => '?').join(',')}) AND general = 1`,
+    `SELECT id, site, scholar, number, title, question, answer, topic, category, series, url FROM fatwas WHERE id IN (${ids.map(() => '?').join(',')}) AND general = 1`,
   )
     .bind(...ids)
     .all<FatwaRow>()

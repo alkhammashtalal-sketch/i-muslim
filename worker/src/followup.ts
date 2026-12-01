@@ -7,7 +7,9 @@
 // the question asked alone, nor the other way round. Neither question is stored or logged.
 import { isStopword, tokenize } from './lib/normalize.ts'
 
-export type Prev = { q: string; ids: string[] }
+/** clarify: the question is a choice tapped on an abstain's suggestions (fix «clarify», add-on 0072-add262 §1), sent back
+ *  with the abstain's own `prev`; the apps before it never send it. */
+export type Prev = { q: string; ids: string[]; clarify?: true }
 
 /** The ids a card may name: an ayah, a HadeethEnc hadith, a creed passage. */
 const ID = /^(quran:\d{1,3}:\d{1,3}|hadith:\d{1,7}|aqeedah:[a-z0-9_:-]{1,40})$/
@@ -17,11 +19,11 @@ const MAX_CHARS = 500
 /** The request's `prev`, checked: a question of at most 500 characters and at most six known ids; anything else, none. */
 export function prevOf(x: unknown): Prev | null {
   if (!x || typeof x !== 'object') return null
-  const o = x as { q?: unknown; ids?: unknown }
+  const o = x as { q?: unknown; ids?: unknown; clarify?: unknown }
   const q = typeof o.q === 'string' ? o.q.trim() : ''
   if (!q || q.length > MAX_CHARS) return null
   const ids = (Array.isArray(o.ids) ? o.ids : []).filter((i): i is string => typeof i === 'string' && ID.test(i))
-  return { q, ids: [...new Set(ids)].slice(0, PREV_MAX_IDS) }
+  return { q, ids: [...new Set(ids)].slice(0, PREV_MAX_IDS), ...(o.clarify === true ? { clarify: true as const } : {}) }
 }
 
 /** Words a follow-up opens with, normalized (Arabic and English; the other languages are read by the model). */
