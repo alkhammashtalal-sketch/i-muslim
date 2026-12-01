@@ -91,7 +91,7 @@ describe('the files carried in the app', () => {
   it('stay out of the web copy and of Android (§14), and are in the register with their licence', () => {
     expect(BUNDLED_SOUNDS.android).toEqual({})
     expect(read('docs/COMPONENTS.csv')).toMatch(/muslim-adhan-short-6dee51f16e84\.caf.*Public Domain Mark 1\.0/)
-    expect(read('licenses/adhan-doha.md')).toContain('muslim-adhan-fajr-short-6dee51f16e84.caf')
+    expect(read('licenses/adhan-doha.md')).toContain(IOS['adhan-fajr-short'])
   })
 })
 

@@ -10,7 +10,7 @@ import { platform } from './platform'
 
 /** «جرّب الأذان الآن»: asks for the permission when not answered yet, then a real alert in ten seconds with the sound the
  *  prayers ring. `soundOff`: the system has the app's notification sounds off. */
-export async function testAdhanNow(lang: string): Promise<'ok' | 'denied' | 'soundOff' | 'error'> {
+export async function testAdhanNow(lang: string, prayer: Prayer = 'dhuhr'): Promise<'ok' | 'denied' | 'soundOff' | 'error'> {
   if (platform() !== 'ios') return 'error'
   try {
     let perm = (await LocalNotifications.checkPermissions()).display
@@ -18,7 +18,7 @@ export async function testAdhanNow(lang: string): Promise<'ok' | 'denied' | 'sou
     if (perm !== 'granted') return 'denied'
     const { ready } = await deviceReady().catch(() => ({ ready: {} }))
     const t = ADHAN_TRY_TEXT[lang] ?? ADHAN_TRY_TEXT.ar
-    const sound = tryOpening(ready, muezzinFor(loadAdhanPrefs(), 'dhuhr'))
+    const sound = tryOpening(ready, muezzinFor(loadAdhanPrefs(), prayer), prayer)
     const r = await AlertSounds.testAlert({ seconds: TEST_SECONDS, sound, title: t.testTitle, body: t.testBody, extra: { url: '/today/times', kind: 'test' } })
     if (!r.ok) return r.error === 'denied' ? 'denied' : 'error'
     return r.sound === 'disabled' ? 'soundOff' : 'ok'

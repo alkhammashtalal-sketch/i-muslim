@@ -1,5 +1,6 @@
 // The light source line under each part (V2 rule 1, c09), and the two bottom sheets of the answer screen: «عن المصدر»
 // (SourceAfter) and the pin sheet (PinAfter, c13/c15). Sheets are <dialog> elements (focus trap, Esc closes).
+import { bookOfSource } from '../../library/library-path'
 import { useEffect, useId, useRef, type ReactNode } from 'react'
 import { useI18n } from '../../i18n'
 import { fmt } from '../../quran/format'
@@ -106,7 +107,7 @@ export function SourceSheet({ open, onClose, source, name, url, loc }: { open: b
             {a[info.open]}
             <IconExternalV2 size={17} />
           </a>
-          <SourceFoot loc={loc} onLeave={onClose} />
+          <SourceFoot loc={loc} onLeave={onClose} book={bookOfSource(source, name, loc?.id)} />
         </>
       )}
     </V2Sheet>

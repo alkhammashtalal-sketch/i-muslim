@@ -3,6 +3,8 @@
 // note of up to 500 characters with «لا تكتب اسمك ولا أي بيانات عنك.» under it. Sent to POST /api/report with `kind`;
 // the server keeps these and the day only. Also the line that ends each «عن المصدر» sheet: «أبلغ عن خطأ» there, with
 // the place, and the link to «المصادر والشكر».
+import { BookLink } from '../../library/BookLink'
+import { LIB } from '../../library/strings-library'
 import { useId, useState } from 'react'
 import type { SourceReportKind } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
@@ -148,12 +150,19 @@ function ReportForm({ loc, start }: { loc: ReportLoc | null; start: SourceReport
 }
 
 /** The line at the foot of an «عن المصدر» sheet: «أبلغ عن خطأ» with the place, and «كل المصادر والشكر». */
-export function SourceFoot({ loc, onLeave }: { loc?: ReportLoc | null; onLeave: () => void }) {
+/** `book`: the source's book in «المكتبة» (Talal 1 Dec 10:33, item 4), its entry or the passage in its reader. */
+export function SourceFoot({ loc, onLeave, book }: { loc?: ReportLoc | null; onLeave: () => void; book?: { id: string; to?: string } | null }) {
   const { lang } = useI18n()
   const s = SOURCES_UI[lang]
   const [open, setOpen] = useState(false)
   return (
     <div className="sr-foot">
+      {book && (
+        <BookLink id={book.id} to={book.to} className="sr-foot-btn" onGo={onLeave}>
+          <IconOpenBook size={17} />
+          {LIB[lang].inLibrary}
+        </BookLink>
+      )}
       {loc && (
         <button type="button" className="sr-foot-btn" aria-haspopup="dialog" onClick={() => setOpen(true)}>
           <IconFlag size={17} />

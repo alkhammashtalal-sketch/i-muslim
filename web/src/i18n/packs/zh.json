@@ -1452,7 +1452,8 @@
   "bodyEG": "埃及教法判令院",
   "bodyJO": "约旦教法判令总署",
   "disputedEvidence": "此问题的证据",
-  "disputedViews": "学者们对此问题的说法"
+  "disputedViews": "学者们对此问题的说法",
+  "viaIslamHouse": "IslamHouse 阿拉伯文版"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "请帮我理解您的问题",
@@ -2634,6 +2635,7 @@
   "modes.spoken": "语音提醒",
   "modes.vibrate": "仅振动",
   "modes.silent": "静音",
+  "fajrShort": "晨礼宣礼词开头",
   "muezzin": "宣礼词来自",
   "places.doha": "多哈",
   "places.egypt": "埃及",
@@ -3199,5 +3201,48 @@
   "names.cards-codex1": "手抄本分区 1",
   "names.cards-codex2": "手抄本分区 2",
   "names.cards-glass": "玻璃卡片"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "利雅得圣训集",
+  "author": "伊玛目努威",
+  "intro": "全书按卷、章和圣训排列，阿拉伯文照版本原样呈现；每段圣训下方，如有您语言的人工翻译，即附于其下。",
+  "edition": "阿拉伯文出自 IslamHouse 的版本",
+  "firstPart": "前面各章",
+  "authorIntro": "作者序言",
+  "babN": "第{n}章",
+  "hadithN": "圣训 {n}",
+  "countN": "圣训：{n}",
+  "humanTr": "人工翻译",
+  "english": "这段圣训暂无您语言的人工翻译；这是其英文翻译。",
+  "noTr": "这段圣训暂无您语言的人工翻译。",
+  "hadeethenc": "圣训百科中的解释",
+  "prev": "上一章",
+  "next": "下一章",
+  "index": "章节目录",
+  "dayTitle": "利雅得圣训集每日圣训",
+  "missing": "此版本的应用中没有这本书。"
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "书籍",
+  "title": "我们引用的书籍",
+  "intro": "应用引用的每一本书，附书名、作者和链接。我们有原文的可在此阅读，其余在其网站上打开。",
+  "groups.quran": "古兰经及其注释",
+  "groups.hadith": "圣训",
+  "groups.adhkar": "记念词",
+  "groups.names": "安拉的美名",
+  "groups.aqeedah": "信仰与教法",
+  "groups.salaf": "先贤的言论",
+  "groups.translations": "意义的翻译",
+  "groups.pron": "发音",
+  "read": "阅读",
+  "openSource": "打开来源",
+  "yourEdition": "您的语言",
+  "otherLangs": "其他语言",
+  "sitesThanks": "网站、服务与致谢",
+  "inLibrary": "在书库中打开此书",
+  "more": "阅读更多",
+  "moreTitle": "书中的这个尊名",
+  "arabicFrom": "阿拉伯语，出自卡片引用的书",
+  "noBook": "目前还没有以您的语言解释这个尊名的书；这是它的阿拉伯语原文。"
  }
 }

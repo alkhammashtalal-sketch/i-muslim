@@ -8,7 +8,7 @@ export type ReaderPage = 'saved' | 'ward' | 'reciters' | 'downloads' | 'display'
 export type Route =
   | { view: 'chat' }
   | { view: 'quran'; sura?: number; aya?: number; page?: ReaderPage; mushafPage?: number }
-  | { view: 'books'; book?: string; seg?: string }
+  | { view: 'books'; book?: string; seg?: string; entry?: string }
   | { view: 'verify' }
   | { view: 'tools'; tool: 'adhkar' | 'tasbih' | 'names' | 'words' } // reply 0032 D-5, D-6, D-8, D-11
   | { view: 'today'; tool: string }
@@ -43,6 +43,8 @@ export function parseRoute(rawPath: string): Route {
   if (/^\/today\/reminder\/[a-zA-Z]{3,12}\/?$/.test(pathname)) return { view: 'today', tool: 'reminder' }
   // «علّمني» lessons (add-on 0072): /today/lesson/prayer, /today/lesson/wudu (web/src/lessons/registry.ts).
   if (/^\/today\/lesson\/[a-z]{2,20}\/?$/.test(pathname)) return { view: 'today', tool: 'lesson' }
+  // «رياض الصالحين» in the library (decision 420): /today/riyad/<bab> and /today/riyad/<bab>/<n> (web/src/v2/riyad).
+  if (/^\/today\/riyad\/\d{1,3}(\/\d{1,4})?\/?$/.test(pathname)) return { view: 'today', tool: 'riyad' }
   // «المسلم الجديد» (add-on 0072-add160 §ج2): /today/newmuslim/<step> (web/src/starter/new-muslim/data.ts).
   if (/^\/today\/newmuslim\/[a-z]{2,20}\/?$/.test(pathname)) return { view: 'today', tool: 'newmuslim' }
   const tool = pathname.match(/^\/today\/(adhkar|tasbih|names|words)\/?$/)
@@ -51,6 +53,9 @@ export function parseRoute(rawPath: string): Route {
   const td = pathname.match(/^\/today\/([a-z]{2,20})\/?$/)
   if (td) return { view: 'today', tool: td[1] }
   if (/^\/books\/?$/.test(pathname)) return { view: 'books' }
+  // «المكتبة» at a book's entry (Talal 1 Dec 10:33, item 4): /books/<id>, an id of data/library.json.
+  const le = pathname.match(/^\/books\/([a-z0-9-]{2,30})\/?$/)
+  if (le) return { view: 'books', entry: le[1] }
   // A step of the starting path (reply 0036 part ب): /start/salah, the step's id in web/src/config/starter-path.json.
   const st = pathname.match(/^\/start\/([a-z]{2,20})\/?$/)
   if (st) return { view: 'starter', step: st[1] }

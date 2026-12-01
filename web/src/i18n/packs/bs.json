@@ -1514,7 +1514,8 @@
   "bodyEG": "Darul-ifta Egipta",
   "bodyJO": "Opća uprava za ifta Jordana",
   "disputedEvidence": "Dokazi o ovom pitanju",
-  "disputedViews": "Šta učenjaci kažu o ovom pitanju"
+  "disputedViews": "Šta učenjaci kažu o ovom pitanju",
+  "viaIslamHouse": "IslamHouse, arapsko izdanje"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Pomozite mi da razumijem vaše pitanje",
@@ -2710,6 +2711,7 @@
   "modes.spoken": "Izgovoreni podsjetnik",
   "modes.vibrate": "Samo vibracija",
   "modes.silent": "Bez zvuka",
+  "fajrShort": "Početak sabahskog ezana",
   "muezzin": "Ezan iz",
   "places.doha": "Doha",
   "places.egypt": "Egipat",
@@ -3275,5 +3277,48 @@
   "names.cards-codex1": "Dijelovi rukopisa 1",
   "names.cards-codex2": "Dijelovi rukopisa 2",
   "names.cards-glass": "Staklene kartice"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "Rijadus-salihin",
+  "author": "imama en-Nevevija",
+  "intro": "Cijela knjiga po svojim knjigama, poglavljima i hadisima, na arapskom tekstu kako ga izdanje štampa, a ispod svakog hadisa njegov prijevod koji su uradili ljudi na vašem jeziku, gdje postoji.",
+  "edition": "Arapski tekst iz izdanja IslamHouse",
+  "firstPart": "Prva poglavlja",
+  "authorIntro": "Autorov uvod",
+  "babN": "Poglavlje {n}",
+  "hadithN": "Hadis {n}",
+  "countN": "Hadisi: {n}",
+  "humanTr": "Preveli ljudi",
+  "english": "Još nema prijevoda ovog hadisa koji su uradili ljudi na vašem jeziku; ovo je njegov engleski prijevod.",
+  "noTr": "Još nema prijevoda ovog hadisa koji su uradili ljudi na vašem jeziku.",
+  "hadeethenc": "Njegovo objašnjenje u Enciklopediji hadisa",
+  "prev": "Prethodno poglavlje",
+  "next": "Sljedeće poglavlje",
+  "index": "Poglavlja",
+  "dayTitle": "Hadis dana iz Rijadus-salihina",
+  "missing": "Knjiga nije u ovoj verziji aplikacije."
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "Knjige",
+  "title": "Knjige koje citiramo",
+  "intro": "Svaka knjiga koju aplikacija citira, s naslovom, autorom i linkom. Ono čiji tekst imamo čita se ovdje; ostalo se otvara na svojoj stranici.",
+  "groups.quran": "Kur’an i njegov tefsir",
+  "groups.hadith": "Hadis",
+  "groups.adhkar": "Zikrovi",
+  "groups.names": "Allahova lijepa imena",
+  "groups.aqeedah": "Akida i fikh",
+  "groups.salaf": "Riječi selefa",
+  "groups.translations": "Prijevodi značenja",
+  "groups.pron": "Izgovor",
+  "read": "Čitaj",
+  "openSource": "Otvori izvor",
+  "yourEdition": "Na vašem jeziku",
+  "otherLangs": "Na drugim jezicima",
+  "sitesThanks": "Stranice, usluge i zahvale",
+  "inLibrary": "Otvori knjigu u biblioteci",
+  "more": "Pročitaj više",
+  "moreTitle": "Ovo ime u knjigama",
+  "arabicFrom": "Na arapskom, iz knjige koju kartica citira",
+  "noBook": "Još nijedna knjiga na vašem jeziku ne objašnjava ovo ime; ovo je njegov arapski tekst."
  }
 }

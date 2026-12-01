@@ -22,7 +22,7 @@
 		0072F242000000000000A001 /* OnDeviceTranslationPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072F242000000000000F001 /* OnDeviceTranslationPlugin.swift */; };
 		0072AD16300000000000A003 /* muslim-silence.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072AD16300000000000F003 /* muslim-silence.caf */; };
 		0072D0A131000000000A0001 /* muslim-adhan-short-6dee51f16e84.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A131000000000F0001 /* muslim-adhan-short-6dee51f16e84.caf */; };
-		0072D0A131000000000A0002 /* muslim-adhan-fajr-short-6dee51f16e84.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A131000000000F0002 /* muslim-adhan-fajr-short-6dee51f16e84.caf */; };
+		0072D0A131000000000A0002 /* muslim-adhan-fajr-short-8c660457408b.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A131000000000F0002 /* muslim-adhan-fajr-short-8c660457408b.caf */; };
 		0072D0A131000000000A0003 /* muslim-adhan-alarm-fajr-77c4aff10043.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A131000000000F0003 /* muslim-adhan-alarm-fajr-77c4aff10043.caf */; };
 		0072D0A131000000000A0004 /* muslim-adhan-alarm-dhuhr-11f37fde635e.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A131000000000F0004 /* muslim-adhan-alarm-dhuhr-11f37fde635e.caf */; };
 		0072D0A131000000000A0005 /* muslim-adhan-alarm-asr-ca4bea51e9c0.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A131000000000F0005 /* muslim-adhan-alarm-asr-ca4bea51e9c0.caf */; };
@@ -143,7 +143,7 @@
 		0072F242000000000000F001 /* OnDeviceTranslationPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnDeviceTranslationPlugin.swift; sourceTree = "<group>"; };
 		0072AD16300000000000F003 /* muslim-silence.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-silence.caf"; sourceTree = "<group>"; };
 		0072D0A131000000000F0001 /* muslim-adhan-short-6dee51f16e84.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-short-6dee51f16e84.caf"; sourceTree = "<group>"; };
-		0072D0A131000000000F0002 /* muslim-adhan-fajr-short-6dee51f16e84.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-fajr-short-6dee51f16e84.caf"; sourceTree = "<group>"; };
+		0072D0A131000000000F0002 /* muslim-adhan-fajr-short-8c660457408b.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-fajr-short-8c660457408b.caf"; sourceTree = "<group>"; };
 		0072D0A131000000000F0003 /* muslim-adhan-alarm-fajr-77c4aff10043.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-alarm-fajr-77c4aff10043.caf"; sourceTree = "<group>"; };
 		0072D0A131000000000F0004 /* muslim-adhan-alarm-dhuhr-11f37fde635e.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-alarm-dhuhr-11f37fde635e.caf"; sourceTree = "<group>"; };
 		0072D0A131000000000F0005 /* muslim-adhan-alarm-asr-ca4bea51e9c0.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-alarm-asr-ca4bea51e9c0.caf"; sourceTree = "<group>"; };
@@ -408,7 +408,7 @@
 				0072A1800000000000000005 /* muslim-calm.caf */,
 				0072AD16300000000000F003 /* muslim-silence.caf */,
 				0072D0A131000000000F0001 /* muslim-adhan-short-6dee51f16e84.caf */,
-				0072D0A131000000000F0002 /* muslim-adhan-fajr-short-6dee51f16e84.caf */,
+				0072D0A131000000000F0002 /* muslim-adhan-fajr-short-8c660457408b.caf */,
 				0072D0A131000000000F0003 /* muslim-adhan-alarm-fajr-77c4aff10043.caf */,
 				0072D0A131000000000F0004 /* muslim-adhan-alarm-dhuhr-11f37fde635e.caf */,
 				0072D0A131000000000F0005 /* muslim-adhan-alarm-asr-ca4bea51e9c0.caf */,
@@ -639,7 +639,7 @@
 				0072A1800000000000000015 /* muslim-calm.caf in Resources */,
 				0072AD16300000000000A003 /* muslim-silence.caf in Resources */,
 				0072D0A131000000000A0001 /* muslim-adhan-short-6dee51f16e84.caf in Resources */,
-				0072D0A131000000000A0002 /* muslim-adhan-fajr-short-6dee51f16e84.caf in Resources */,
+				0072D0A131000000000A0002 /* muslim-adhan-fajr-short-8c660457408b.caf in Resources */,
 				0072D0A131000000000A0003 /* muslim-adhan-alarm-fajr-77c4aff10043.caf in Resources */,
 				0072D0A131000000000A0004 /* muslim-adhan-alarm-dhuhr-11f37fde635e.caf in Resources */,
 				0072D0A131000000000A0005 /* muslim-adhan-alarm-asr-ca4bea51e9c0.caf in Resources */,

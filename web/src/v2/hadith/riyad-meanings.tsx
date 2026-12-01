@@ -4,6 +4,8 @@
 // (outside git; scripts/ingest/islamhouse-riyad-build.py), matched by the book's number for it and its Arabic text.
 // Shown under the Arabic, which stays; credited with the book's title, its translator and IslamHouse, linked to the
 // item's page (.claude/skills/sources-terms). Each language its own chunk; Arabic reads nothing.
+import { BookLink } from '../../library/BookLink'
+import { LIB } from '../../library/strings-library'
 import { useEffect, useState } from 'react'
 import { useI18n } from '../../i18n'
 import { contentDir } from '../lang/served'
@@ -35,6 +37,7 @@ export function useRiyadMeanings(): RiyadFile | null {
 
 export function RiyadMeaning({ file, id }: { file: RiyadFile | null; id: string }) {
   const { s } = useTools()
+  const { lang } = useI18n()
   const row = riyadRow(file, id)
   if (!file || !row) return null
   return (
@@ -49,6 +52,9 @@ export function RiyadMeaning({ file, id }: { file: RiyadFile | null; id: string 
         <a href={file.source.url} target="_blank" rel="noopener noreferrer" data-testid="riyad-credit">
           {riyadCredit(file)}
         </a>
+        {/* The book in «المكتبة» (Talal 1 Dec 10:33, item 4): this card shows Bulugh al-Maram's file too (bulugh-meanings.tsx). */}
+        {' · '}
+        <BookLink id={file.source.url.includes('/books/255802/') ? 'bulugh' : 'riyad'}>{LIB[lang].inLibrary}</BookLink>
       </p>
     </div>
   )

@@ -1560,7 +1560,8 @@
   "bodyEG": "Dar al-Ifta ti Egipti",
   "bodyJO": "Ẹka Ifta Gbogbogbo ti Jọdani",
   "disputedEvidence": "Awọn ẹri ninu ọrọ yii",
-  "disputedViews": "Ohun ti awọn onimọ sọ lori ọrọ yii"
+  "disputedViews": "Ohun ti awọn onimọ sọ lori ọrọ yii",
+  "viaIslamHouse": "IslamHouse, atẹjade Larubawa"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Ẹ ran mi lọwọ lati loye ibeere yin",
@@ -2742,6 +2743,7 @@
   "modes.spoken": "Iranti ohun",
   "modes.vibrate": "Gbigbọn nikan",
   "modes.silent": "Idakẹjẹ",
+  "fajrShort": "Ibẹrẹ adhan Subhi",
   "muezzin": "Adhan lati",
   "places.doha": "Doha",
   "places.egypt": "Ijipti",
@@ -3307,5 +3309,48 @@
   "names.cards-codex1": "Àwọn apá iwe afọwọkọ 1",
   "names.cards-codex2": "Àwọn apá iwe afọwọkọ 2",
   "names.cards-glass": "Àwọn káàdì dígí"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "Riyadu-s-Salihin",
+  "author": "ti Imam an-Nawawi",
+  "intro": "Gbogbo iwe naa pẹlu awọn iwe rẹ, awọn ori rẹ ati awọn hadiisi rẹ, ninu ọrọ Larubawa rẹ gẹgẹ bi atẹjade ti tẹ ẹ, ati labẹ hadiisi kọọkan itumọ rẹ ti eniyan ṣe ni ede rẹ nibi ti o wa.",
+  "edition": "Ọrọ Larubawa lati atẹjade IslamHouse",
+  "firstPart": "Awọn ori akọkọ",
+  "authorIntro": "Ifihan onkọwe",
+  "babN": "Ori {n}",
+  "hadithN": "Hadiisi {n}",
+  "countN": "Awọn hadiisi: {n}",
+  "humanTr": "Eniyan lo tumọ rẹ",
+  "english": "Ko tii si itumọ hadiisi yii ti eniyan ṣe ni ede rẹ; eyi ni itumọ rẹ ni Gẹẹsi.",
+  "noTr": "Ko tii si itumọ hadiisi yii ti eniyan ṣe ni ede rẹ.",
+  "hadeethenc": "Alaye rẹ ninu Iwe-ìmọ̀ Hadiisi",
+  "prev": "Ori ti tẹlẹ",
+  "next": "Ori ti o tẹle",
+  "index": "Awọn ori",
+  "dayTitle": "Hadiisi oni lati Riyadu-s-Salihin",
+  "missing": "Iwe yii ko si ninu ẹya app yii."
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "Àwọn ìwé",
+  "title": "Àwọn ìwé tí a ń fà yọ láti inú wọn",
+  "intro": "Gbogbo ìwé tí áàpù ń fà yọ láti inú rẹ̀, pẹ̀lú àkọlé, òǹkọ̀wé àti ìjápọ̀ rẹ̀. Èyí tí a ní ọ̀rọ̀ rẹ̀ ni a ń kà níbí; àwọn yòókù ń ṣí lórí ojú-òpó tiwọn.",
+  "groups.quran": "Al-Kurani àti tafsiri rẹ̀",
+  "groups.hadith": "Hadiisi",
+  "groups.adhkar": "Àwọn àdúà ìrántí",
+  "groups.names": "Àwọn orúkọ dáradára Allāhu",
+  "groups.aqeedah": "Àdìsọ́kàn àti fiqh",
+  "groups.salaf": "Ọ̀rọ̀ àwọn Salaf",
+  "groups.translations": "Ìtúmọ̀ àwọn ìtumọ̀",
+  "groups.pron": "Pípè",
+  "read": "Kà á",
+  "openSource": "Ṣí orísun",
+  "yourEdition": "Ní èdè rẹ",
+  "otherLangs": "Ní àwọn èdè mìíràn",
+  "sitesThanks": "Àwọn ojú-òpó, iṣẹ́ àti ọpẹ́",
+  "inLibrary": "Ṣí ìwé náà nínú ilé-ìkàwé",
+  "more": "Ka sí i",
+  "moreTitle": "Orúkọ yìí nínú àwọn ìwé",
+  "arabicFrom": "Ní èdè Lárúbáwá, láti inú ìwé tí káàdì náà ń fà yọ",
+  "noBook": "Kò tíì sí ìwé ní èdè rẹ tí ó ṣàlàyé orúkọ yìí; èyí ni ọ̀rọ̀ Lárúbáwá rẹ̀."
  }
 }

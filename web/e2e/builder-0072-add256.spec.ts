@@ -115,12 +115,12 @@ test('step 2, the header: tabs on paper, the Sky heroes on the sky; the frame tu
   await page.locator('[data-testid=builder-tab-arch]').click()
   await page.locator('[data-testid=builder-opt-codex3-hero]').click()
   await expect(page.locator('[data-testid=builder-preview] [data-testid=mihrab-home]')).toHaveAttribute('data-hero', 'codex3-hero')
-  // on the sky: the three Sky heroes, no tabs
+  // on the sky: the three Sky heroes and the first forms of ٢ and ٣ (decision 411/5), no tabs
   await page.locator('[data-testid=builder-prev]').click()
   await page.locator('[data-testid=builder-base-sky]').click()
   await toStep(page, 1)
   await expect(page.locator('[data-testid=builder-tab-crest]')).toHaveCount(0)
-  await expect(page.locator('[data-testid^=builder-opt-]')).toHaveCount(3)
+  await expect(page.locator('[data-testid^=builder-opt-]')).toHaveCount(5)
   await page.locator('[data-testid=builder-opt-sky2-hero]').click()
   await expect(page.locator('[data-testid=builder-preview] [data-testid=mihrab-home]')).toHaveAttribute('data-hero', 'sky2-hero')
 })

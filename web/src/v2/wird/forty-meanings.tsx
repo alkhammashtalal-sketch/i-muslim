@@ -4,6 +4,8 @@
 // the hadith's number and its Arabic text. Shown under the Arabic, which stays; credited with the book's title, its
 // translator and IslamHouse, linked to the item's page, as IslamHouse's policy asks (.claude/skills/sources-terms).
 // Each language its own chunk, read when the Forty opens in it; Arabic reads nothing.
+import { BookLink } from '../../library/BookLink'
+import { LIB } from '../../library/strings-library'
 import { useEffect, useState } from 'react'
 import { useI18n } from '../../i18n'
 import { contentDir } from '../lang/served'
@@ -35,6 +37,7 @@ export function useFortyMeanings(): FortyFile | null {
 
 export function FortyMeaning({ file, id }: { file: FortyFile | null; id: string }) {
   const { s } = useTools()
+  const { lang } = useI18n()
   const row = fortyRow(file, id)
   if (!file || !row) return null
   return (
@@ -49,6 +52,9 @@ export function FortyMeaning({ file, id }: { file: FortyFile | null; id: string 
         <a href={file.source.url} target="_blank" rel="noopener noreferrer" data-testid="forty-credit">
           {fortyCredit(file)}
         </a>
+        {/* The book in «المكتبة» (Talal 1 Dec 10:33, item 4). */}
+        {' · '}
+        <BookLink id="forty">{LIB[lang].inLibrary}</BookLink>
       </p>
     </div>
   )

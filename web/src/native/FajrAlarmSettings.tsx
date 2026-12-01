@@ -9,6 +9,10 @@ import { num } from '../v2/daily/format'
 import { ALARM_TEXT } from './alarm-strings'
 import { platform } from './platform'
 import { alarmSoundFile, alarmSounds, enableResult, FajrAlarm, loadAlarmPrefs, saveAlarmPrefs, type AlarmPrefs, type AlarmSound } from './fajr-alarm'
+import { SoundRows } from './SoundRows'
+import { ADHAN_TEXT } from './adhan-strings'
+import { loadAdhanPrefs, muezzinFor } from './adhan-prefs'
+import { stopAdhan, useAdhan } from '../v2/daily/adhan-player'
 
 export function FajrAlarmSettings({ lang }: { lang: Lang }) {
   const t = ALARM_TEXT[lang] ?? ALARM_TEXT.ar
@@ -18,6 +22,7 @@ export function FajrAlarmSettings({ lang }: { lang: Lang }) {
   const [sounds, setSounds] = useState<AlarmSound[]>(['default'])
   const [busy, setBusy] = useState(false)
   const [msg, setMsg] = useState<string | null>(null)
+  const playing = useAdhan()
 
   useEffect(() => {
     let alive = true
@@ -46,7 +51,7 @@ export function FajrAlarmSettings({ lang }: { lang: Lang }) {
   const fileFor = async (s: AlarmSound): Promise<string | null> => {
     if (s !== 'adhan') return null
     const d = await import('./alert-sounds-device')
-    const file = alarmSoundFile('adhan', await d.prepareSounds('adhan', lang))
+    const file = alarmSoundFile('adhan', await d.prepareSounds('adhan', lang), muezzinFor(loadAdhanPrefs(), 'fajr'))
     if (!file) setMsg(t.adhanFailed)
     return file
   }
@@ -96,6 +101,18 @@ export function FajrAlarmSettings({ lang }: { lang: Lang }) {
     }
   }
 
+  // «استمع» beside «الأذان مرة» (add-on 0072-add267 §3): the Fajr adhan the alarm rings, with «الصلاة خير من النوم».
+  // The phone's own alarm sound has no file the app can play, so it has none.
+  const a = ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar
+  const LISTEN_KEY = 'alarm-sound-adhan'
+  const hearing = playing?.prayer === LISTEN_KEY && playing.status !== 'error'
+  const hear = async () => {
+    setMsg(null)
+    if (hearing) return stopAdhan()
+    const sl = await import('./sound-listen')
+    if (!(await sl.listen(LISTEN_KEY, { kind: 'full', prayer: 'fajr', muezzin: muezzinFor(loadAdhanPrefs(), 'fajr') }, loadAdhanPrefs().volume))) setMsg(a.previewFailed)
+  }
+
   const shown: AlarmSound = sounds.includes(prefs.sound) ? prefs.sound : 'default'
   const labels: Record<AlarmSound, string> = { default: t.soundDefault, adhan: t.soundAdhan }
   return (
@@ -121,15 +138,14 @@ export function FajrAlarmSettings({ lang }: { lang: Lang }) {
                 {t.sound}
               </span>
             </div>
-            <div className="row row-seg-only">
-              <div className="segmented" role="radiogroup" aria-labelledby="alarm-sound">
-                {sounds.map((s) => (
-                  <button key={s} type="button" role="radio" aria-checked={shown === s} data-testid={`alarm-sound-${s}`} onClick={() => pick(s)}>
-                    {labels[s]}
-                  </button>
-                ))}
-              </div>
-            </div>
+            <SoundRows
+              labelledBy="alarm-sound"
+              value={shown}
+              onPick={(s) => void pick(s as AlarmSound)}
+              preview={a.preview}
+              stopPreview={a.stopPreview}
+              rows={sounds.map((s) => ({ value: s, label: labels[s], testid: `alarm-sound-${s}`, ...(s === 'adhan' ? { hearing, listen: () => void hear() } : {}) }))}
+            />
             {shown === 'adhan' && <p className="v2-set-hint">{t.adhanNote}</p>}
           </>
         )}

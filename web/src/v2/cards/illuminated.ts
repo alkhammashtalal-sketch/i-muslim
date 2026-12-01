@@ -16,8 +16,8 @@ import { SAFE } from './legible'
 
 /** The designs drawn from the art, every text inside the work's own frame: the two of r3, and the five of r7
  *  (add-on 0072-add107 §1, ./designs-r7.ts). */
-export type IllStyle = 'tadhhib' | 'goldleaf' | 'tashjir' | 'mamluk' | 'zellige' | 'iznik' | 'kufic'
-export const ILL_STYLES: IllStyle[] = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic']
+export type IllStyle = 'tadhhib' | 'goldleaf' | 'tashjir' | 'mamluk' | 'zellige' | 'iznik' | 'iznik2' | 'kufic'
+export const ILL_STYLES: IllStyle[] = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2', 'kufic']
 export const isIlluminated = (s: Style): s is IllStyle => (ILL_STYLES as Style[]).includes(s)
 
 /** The ink: the work's lapis at its darkest (r3), with a light hair under it. */

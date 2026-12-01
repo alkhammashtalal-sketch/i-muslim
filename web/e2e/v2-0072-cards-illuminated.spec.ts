@@ -26,12 +26,12 @@ test.describe.configure({ timeout: 900_000 })
 const BOARD = process.env.CARDS_ILL_BOARD ?? ''
 /** The designs drawn from the art: the two of r3 (add-on 0072-add104 §1) and the five of r7 (add-on 0072-add107),
  *  «تشجير» as r8 drew it (add-ons 0072-add108 §1, 0072-add110). */
-const STYLES = (process.env.CARDS_ILL_ONLY ? process.env.CARDS_ILL_ONLY.split(',') : ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic']) as ('tadhhib' | 'goldleaf' | 'tashjir' | 'mamluk' | 'zellige' | 'iznik' | 'kufic')[]
+const STYLES = (process.env.CARDS_ILL_ONLY ? process.env.CARDS_ILL_ONLY.split(',') : ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2', 'kufic']) as ('tadhhib' | 'goldleaf' | 'tashjir' | 'mamluk' | 'zellige' | 'iznik' | 'iznik2' | 'kufic')[]
 const SHAPES = ['post', 'story', 'square'] as const
 const NAME = {
-  ar: { tadhhib: 'تذهيب', goldleaf: 'ورق الذهب', tashjir: 'تشجير', mamluk: 'النجمة المملوكية', zellige: 'زليج', iznik: 'إزنيق', kufic: 'كوفي' },
-  en: { tadhhib: 'Illumination', goldleaf: 'Gold leaf', tashjir: 'Floral Gilding', mamluk: 'Mamluk Star', zellige: 'Zellige', iznik: 'Iznik', kufic: 'Kufic' },
-  ur: { tadhhib: 'تذہیب', goldleaf: 'سونے کا ورق', tashjir: 'تشجیر', mamluk: 'مملوک ستارہ', zellige: 'کاشی کاری', iznik: 'ازنیق کاشی', kufic: 'کوفی خط' },
+  ar: { tadhhib: 'تذهيب', goldleaf: 'ورق الذهب', tashjir: 'تشجير', mamluk: 'النجمة المملوكية', zellige: 'زليج', iznik: 'إزنيق الكلاسيكي', iznik2: 'إزنيق', kufic: 'كوفي' },
+  en: { tadhhib: 'Illumination', goldleaf: 'Gold leaf', tashjir: 'Floral Gilding', mamluk: 'Mamluk Star', zellige: 'Zellige', iznik: 'Iznik · Classic', iznik2: 'Iznik', kufic: 'Kufic' },
+  ur: { tadhhib: 'تذہیب', goldleaf: 'سونے کا ورق', tashjir: 'تشجیر', mamluk: 'مملوک ستارہ', zellige: 'کاشی کاری', iznik: 'ازنیق کاشی · کلاسیک', iznik2: 'ازنیق کاشی', kufic: 'کوفی خط' },
 } as const
 const SHAPE = { ar: { post: 'منشور ٣:٤', story: 'قصة إنستغرام', square: 'مربع' }, en: { post: 'Post 3:4', story: 'Instagram story', square: 'Square' }, ur: { post: '', story: '', square: '' } } as const
 
@@ -52,14 +52,14 @@ async function throughBuilder(page: Page, lang: 'ar' | 'en' | 'ur') {
     for (const style of STYLES) {
       const radio = sheet.getByRole('radio', { name: NAME[lang][style], exact: true })
       // decision 72 (the review of add-on 0072-add171): «زليج» and «إزنيق» are not offered in the square
-      if (shape === 'square' && (style === 'zellige' || style === 'iznik')) {
+      if (shape === 'square' && (style === 'zellige' || style === 'iznik' || style === 'iznik2')) {
         await expect(radio).toHaveCount(0)
         continue
       }
       // every design's cover in the picker: twenty since add-on 0072-add163 §4 (the ten of 0072-add162 §4 beside the ten),
-      // twenty-two with «الأندلس» (add203) and «المسجد النبوي» (add204), twenty in the square
+      // twenty-two with «الأندلس» (add203) and «المسجد النبوي» (add204), twenty-three with the new «إزنيق» beside «إزنيق الكلاسيكي», twenty in the square
       await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(Number(await page.getByTestId('cards-styles').getAttribute('data-count')), { timeout: 45_000 })
-      expect(Number(await page.getByTestId('cards-styles').getAttribute('data-count'))).toBe(shape === 'square' ? 20 : 22)
+      expect(Number(await page.getByTestId('cards-styles').getAttribute('data-count'))).toBe(shape === 'square' ? 20 : 23)
       // decision 72: a design whose frame does not hold the set says so on its swatch before it is chosen, and only then
       await expect(page.getByTestId('cards-styles')).toHaveAttribute('data-measured', 'true', { timeout: 60_000 })
       const said = (await radio.getAttribute('data-fits')) === 'false'
@@ -217,7 +217,7 @@ test.describe('the illuminated designs in every set', () => {
     // a little more room (r7 spec §0.6). Where it is cut, only after a waqf mark (worker/test/cards-illuminated-0072).
     // The six whose text cards are their cover's window (add-on 0072-add171): where its window holds no part of it
     // («زليج»'s square), the builder draws the set in «المخطوطة» with its line (decision 72; throughBuilder checks it).
-    const WINDOWS = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik']
+    const WINDOWS = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2']
     for (const f of r.forms) if (!WINDOWS.includes(f.style)) expect(f.cards.filter((c) => c.kind === 'ayah').length, `${f.style} ${f.shape}`).toBeGreaterThanOrEqual(1)
     // Since add-on 0072-add163 §4 a text card of the seven is drawn in its panel, the larger frame of its own size, not in
     // r3's one cartouche: so «تذهيب» and «ورق الذهب» no longer cut it the same at the three sizes (the count by size kept

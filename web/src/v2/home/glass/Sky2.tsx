@@ -20,10 +20,23 @@ import { ARC_HB, ArcBackdrop, ArcHero } from './arc'
 import type { SkyKey } from '../mihrab/sunpath'
 import './sky2.css'
 
-function Fit({ className, children, room, words }: { className: string; children: ReactNode; room?: string; words?: boolean }) {
+/** The room from a text's start edge to the near edge of `stop` (a box of the same card the text must keep clear of,
+ *  `gap` px from it), or the card's far edge (fit.ts roomTo) when the card has no such box. */
+export function roomBefore(el: HTMLElement, frame: string, stop: string, gap: number): number {
+  const room = roomTo(el, frame)
+  const s = el.parentElement?.closest(frame)?.querySelector(stop)
+  if (!s) return room
+  const a = s.getBoundingClientRect()
+  const e = el.getBoundingClientRect()
+  const clear = getComputedStyle(el).direction === 'rtl' ? e.right - a.right - gap : a.left - e.left - gap
+  return Math.max(0, Math.min(room, clear))
+}
+
+function Fit({ className, children, room, words, stop }: { className: string; children: ReactNode; room?: string; words?: boolean; stop?: string }) {
   const r = useRef<HTMLSpanElement>(null)
-  // room: a selector of the card whose far edge the text may run to (fit.ts roomTo)
-  useFit(r, room ? () => (r.current ? roomTo(r.current, room) : 0) : undefined, [children], words)
+  // room: a selector of the card whose far edge the text may run to (fit.ts roomTo); stop: a box of that card the text
+  // ends before (the Kaaba, decision 411/5)
+  useFit(r, room ? () => (r.current ? (stop ? roomBefore(r.current, room, stop, 10) : roomTo(r.current, room)) : 0) : undefined, [children], words)
   return (
     <span ref={r} className={`${className} mh-fit`}>
       {children}
@@ -47,7 +60,16 @@ export function passedOf(times: Record<PrayerKey, Date>, next: PrayerKey, nextAt
   return span > 0 ? Math.min(1, Math.max(0, (now.getTime() - prev) / span)) : 0
 }
 
-export function Sky2Next({ lang, times, now, onCity, kaaba, kaabaLabel, occasion }: NextProps) {
+/** «الصلاة القادمة» of «السماء الممتدّة ٢»: the ring, the prayer and its time, the Kaaba. Decision 411/5 (Talal 1 December
+ *  03:03): the prayer's name and time run to the Kaaba's edge, 10 px clear of it, and wrap between their words there, as
+ *  the board writes them on two lines, never under the Kaaba. `first`: build 34's form, the text running to the card's
+ *  edge under the Kaaba, kept as the choice «… · الأصلي» (`next-glass-ring-first`). */
+export function Sky2Next(props: NextProps) {
+  return <Sky2NextOf {...props} first={false} />
+}
+export const Sky2NextFirst = (props: NextProps) => <Sky2NextOf {...props} first />
+
+function Sky2NextOf({ lang, times, now, onCity, kaaba, kaabaLabel, occasion, first }: NextProps & { first: boolean }) {
   const tt = TODAY[lang as keyof typeof TODAY] ?? TODAY.en
   const line = useDayLine()
   const place = line.place
@@ -89,7 +111,7 @@ export function Sky2Next({ lang, times, now, onCity, kaaba, kaabaLabel, occasion
             <Fit className="g2-lbl-t">{title}</Fit>
           </span>
           <span className="g2-next-name mh-next-name">
-            <Fit className="g2-next-name-t" room=".g2-next" words>
+            <Fit className="g2-next-name-t" room=".g2-next" stop={first ? undefined : '.g2-kaaba'} words>
               {tt.prayers[next]} {clockOf(times[next], lang, place.timeZone)}
             </Fit>
           </span>
@@ -108,12 +130,15 @@ export function Sky2Next({ lang, times, now, onCity, kaaba, kaabaLabel, occasion
 }
 
 export const Sky2Hero = ({ d }: { d: HeroInfo }) => <ArcHero d={d} v={2} />
+export const Sky2HeroFirst = ({ d }: { d: HeroInfo }) => <ArcHero d={d} v={2} first />
 export const Sky2Base = ({ sky }: { sky: SkyKey }) => <ArcBackdrop sky={sky} v={2} />
 
 export const PARTS: LookChunk['PARTS'] = {
   'sky-page2': { kind: 'base', C: Sky2Base },
   'sky2-hero': { kind: 'hero', C: Sky2Hero, height: ARC_HB[2], cls: 'g2-hero' },
+  'sky2-hero-first': { kind: 'hero', C: Sky2HeroFirst, height: ARC_HB[2], cls: 'g2-hero' },
   'next-glass-ring': { kind: 'next', C: Sky2Next, qibla: true },
+  'next-glass-ring-first': { kind: 'next', C: Sky2NextFirst, qibla: true },
 }
 export const BODY = [] as const
 export const bodySkin = () => ({ frame: (_id: string, card: ReactNode) => card })

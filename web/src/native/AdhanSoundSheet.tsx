@@ -1,5 +1,6 @@
 // «بأي صوت ينبّهك وقت الصلاة؟» (add-on 0072-add172 §٣; the rules in adhan-sheet.ts): the app's own bottom sheet
-// (components/Sheet.tsx) with the choices as radio buttons, «استمع» beside «مطلع الأذان» (never playing by itself),
+// (components/Sheet.tsx) with the choices as radio buttons, «استمع» beside each of them (never playing by itself; add-on
+// 0072-add267 §3 added it beside the phone's sound, the calm tone and the full adhan),
 // «يُنزَّل الآن» while its file is on its way, and «تم». Closing it (×, Escape, the backdrop) changes nothing. Mounted by
 // NativeDevice.tsx inside the app only, loaded when it first opens; its device code is imported when used.
 import { useEffect, useRef, useState } from 'react'
@@ -69,6 +70,18 @@ export function AdhanSoundSheet({ lang, open, onClose }: { lang: Lang; open: boo
     }
   }
 
+  // «استمع» beside the other choices (add-on 0072-add267 §3), through the app's one player (sound-listen.ts).
+  const otherKey = (c: SheetChoice) => `sheet-${c}`
+  const otherOn = (c: SheetChoice) => playing?.prayer === otherKey(c) && playing.status !== 'error'
+  const listenOther = async (c: SheetChoice) => {
+    setMsg(null)
+    if (otherOn(c)) return stop()
+    if (local) stop()
+    const sl = await import('./sound-listen')
+    const what = c === 'full' ? ({ kind: 'full', prayer: 'dhuhr', muezzin: 'doha' } as const) : c === 'calm' ? ({ kind: 'calm' } as const) : ({ kind: 'system' } as const)
+    if (!(await sl.listen(otherKey(c), what, loadAdhanPrefs().volume))) setMsg(a.previewFailed)
+  }
+
   const close = () => {
     stop()
     onClose()
@@ -107,9 +120,13 @@ export function AdhanSoundSheet({ lang, open, onClose }: { lang: Lang; open: boo
                     )}
                   </span>
                 </label>
-                {c === 'adhan' && (
+                {c === 'adhan' ? (
                   <button type="button" className="text-link adhan-sheet-listen" aria-pressed={hearing} aria-label={`${hearing ? a.stopPreview : a.preview}: ${a.modes.short}`} data-testid="adhan-sheet-listen" onClick={() => void listen()}>
                     {hearing ? a.stopPreview : a.preview}
+                  </button>
+                ) : (
+                  <button type="button" className="text-link adhan-sheet-listen" aria-pressed={otherOn(c)} aria-label={`${otherOn(c) ? a.stopPreview : a.preview}: ${a.modes[SHEET_MODE[c]]}`} data-testid={`adhan-sheet-listen-${c}`} onClick={() => void listenOther(c)}>
+                    {otherOn(c) ? a.stopPreview : a.preview}
                   </button>
                 )}
               </div>

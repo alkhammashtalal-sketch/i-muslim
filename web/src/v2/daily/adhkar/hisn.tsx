@@ -4,6 +4,8 @@
 // «Hisn al-Muslim · <translator or publisher> · IslamHouse» with the item's page, as IslamHouse's policy asks
 // (.claude/skills/sources-terms). A dhikr with no confident match shows what it showed before. Each language is its own
 // chunk, read when it is the reader's (as data/mawaqif-grades): the main bundle carries none, and Arabic reads nothing.
+import { BookLink } from '../../../library/BookLink'
+import { LIB } from '../../../library/strings-library'
 import { useEffect, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { contentDir } from '../../lang/served'
@@ -57,6 +59,7 @@ export function useHisn(): HisnFile | null {
  *  file has no row for it. */
 export function HisnMeaning({ file, k }: { file: HisnFile | null; k: string }) {
   const { s } = useTools()
+  const { lang } = useI18n()
   const row = hisnRow(file, k)
   if (!file || !row) return null
   return (
@@ -71,6 +74,9 @@ export function HisnMeaning({ file, k }: { file: HisnFile | null; k: string }) {
         <a href={file.source.url} target="_blank" rel="noopener noreferrer" data-testid="hisn-credit">
           {hisnCredit(s.hisnBook, file.source.by)}
         </a>
+        {/* The book in «المكتبة» (Talal 1 Dec 10:33, item 4). */}
+        {' · '}
+        <BookLink id="hisn">{LIB[lang].inLibrary}</BookLink>
       </p>
     </div>
   )

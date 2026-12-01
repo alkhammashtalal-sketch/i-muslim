@@ -1519,7 +1519,8 @@
   "bodyEG": "Daarul Iftaa ee Masar",
   "bodyJO": "Waaxda Guud ee Iftaa ee Urdun",
   "disputedEvidence": "Caddaymaha arrintan",
-  "disputedViews": "Waxa culimadu ka yiraahdeen arrintan"
+  "disputedViews": "Waxa culimadu ka yiraahdeen arrintan",
+  "viaIslamHouse": "IslamHouse, daabacaadda Carabiga"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Iga caawi inaan fahmo su'aashaada",
@@ -2708,6 +2709,7 @@
   "modes.spoken": "Xasuusin cod ah",
   "modes.vibrate": "Gariir keliya",
   "modes.silent": "Aamus",
+  "fajrShort": "Bilowga aadaanka Subaxa",
   "muezzin": "Aadaanka laga qaaday",
   "places.doha": "Doxa",
   "places.egypt": "Masar",
@@ -3273,5 +3275,48 @@
   "names.cards-codex1": "Qaybaha qoraalka gacmeed 1",
   "names.cards-codex2": "Qaybaha qoraalka gacmeed 2",
   "names.cards-glass": "Kaararka muraayadda"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "Riyaad Saalixiin",
+  "author": "Imaam an-Nawawi",
+  "intro": "Kitaabka oo dhan, kutubtiisa, cutubyadiisa iyo xadiisyadiisa, qoraalkiisa Carabiga sida daabacaaddu u qortay, iyo xadiis kasta hoostiisa turjumaaddiisa dad sameeyeen oo luqaddaada ah, meeshii ay jirto.",
+  "edition": "Qoraalka Carabiga ee daabacaadda IslamHouse",
+  "firstPart": "Cutubyada hore",
+  "authorIntro": "Hordhaca qoraaga",
+  "babN": "Cutubka {n}",
+  "hadithN": "Xadiiska {n}",
+  "countN": "Xadiisyo: {n}",
+  "humanTr": "Dad baa turjumay",
+  "english": "Xadiiskan wali ma laha turjumaad dad sameeyeen oo luqaddaada ah; kani waa turjumaaddiisa Ingiriisiga.",
+  "noTr": "Xadiiskan wali ma laha turjumaad dad sameeyeen oo luqaddaada ah.",
+  "hadeethenc": "Sharraxaaddiisa Encyclopedia-da Xadiiska",
+  "prev": "Cutubkii hore",
+  "next": "Cutubka xiga",
+  "index": "Cutubyada",
+  "dayTitle": "Xadiiska maanta ee Riyaad Saalixiin",
+  "missing": "Kitaabkan kuma jiro noocan barnaamijka."
+ },
+ "web/src/library/strings-library.ts#LIB": {
+  "tab": "Buugaag",
+  "title": "Buugaagta aan ka soo xiganno",
+  "intro": "Buug kasta oo app-ku ka soo xigto, magaciisa, qoraaga iyo linkigiisa. Kuwa qoraalkooda aan hayno halkan ayaa lagu akhriyaa; inta kale waxay ka furmaan boggooda.",
+  "groups.quran": "Quraanka iyo tafsiirkiisa",
+  "groups.hadith": "Xadiis",
+  "groups.adhkar": "Adkaar",
+  "groups.names": "Magacyada quruxda badan ee Alle",
+  "groups.aqeedah": "Caqiido iyo fiqi",
+  "groups.salaf": "Hadallada salafka",
+  "groups.translations": "Turjumaadda macnaha",
+  "groups.pron": "Ku dhawaaqid",
+  "read": "Akhri",
+  "openSource": "Fur isha",
+  "yourEdition": "Luqaddaada",
+  "otherLangs": "Luqado kale",
+  "sitesThanks": "Bogag, adeegyo iyo mahadnaq",
+  "inLibrary": "Ka fur buugga maktabadda",
+  "more": "Akhri wax dheeraad ah",
+  "moreTitle": "Magacan buugaagta dhexdooda",
+  "arabicFrom": "Carabi ahaan, buugga kaarku ka soo xigtay",
+  "noBook": "Weli ma jiro buug luqaddaada ku sharxaya magacan; kani waa qoraalkiisa Carabiga."
  }
 }

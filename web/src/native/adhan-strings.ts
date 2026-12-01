@@ -10,6 +10,9 @@ export type AdhanText = {
   section: string
   intro: string
   modes: { system: string; full: string; short: string; calm: string; spoken: string; vibrate: string; silent: string }
+  /** «مطلع أذان الفجر»: the short choice in Fajr's own row, whose clip carries «الصلاة خير من النوم» twice (add-on
+   *  0072-add267 §1, Talal 1 Dec 03:03). Composed of the language's «مطلع الأذان» and «أذان الفجر» strings. */
+  fajrShort: string
   muezzin: string
   /** The muezzins by their place (CLAUDE.md §14: no person's name in the interface). */
   places: { doha: string; egypt: string }
@@ -53,6 +56,7 @@ const AR: AdhanText = {
   section: 'لكل صلاة صوتها',
   intro: 'اختر ما يُسمع عند دخول وقت كل صلاة، ومن أي تسجيل.',
   modes: { system: 'صوت النظام', full: 'الأذان كاملًا', short: 'مطلع الأذان', calm: 'نغمة هادئة', spoken: 'تذكير بالصوت', vibrate: 'اهتزاز فقط', silent: 'صامت' },
+  fajrShort: 'مطلع أذان الفجر',
   muezzin: 'الأذان من',
   places: { doha: 'الدوحة', egypt: 'مصر' },
   preview: 'استمع',
@@ -89,6 +93,7 @@ const EN: AdhanText = {
   section: 'A sound for each prayer',
   intro: 'Choose what you hear when each prayer time begins, and from which recording.',
   modes: { system: 'System sound', full: 'Full adhan', short: 'Opening of the adhan', calm: 'Calm tone', spoken: 'Spoken reminder', vibrate: 'Vibrate only', silent: 'Silent' },
+  fajrShort: 'Opening of the Fajr adhan',
   muezzin: 'Adhan from',
   places: { doha: 'Doha', egypt: 'Egypt' },
   preview: 'Listen',
@@ -128,6 +133,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     section: 'ہر نماز کی اپنی آواز',
     intro: 'ہر نماز کا وقت داخل ہونے پر کیا سنائی دے اور کس ریکارڈنگ سے، یہ منتخب کریں۔',
     modes: { system: 'سسٹم کی آواز', full: 'مکمل اذان', short: 'اذان کا آغاز', calm: 'پرسکون دھن', spoken: 'آواز میں یاد دہانی', vibrate: 'صرف ارتعاش', silent: 'خاموش' },
+    fajrShort: 'فجر کی اذان کا آغاز',
     muezzin: 'اذان کہاں سے',
     places: { doha: 'دوحہ', egypt: 'مصر' },
     preview: 'سنیں',
@@ -163,6 +169,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     section: 'Suara untuk setiap salat',
     intro: 'Pilih apa yang terdengar saat masuk waktu setiap salat, dan dari rekaman mana.',
     modes: { system: 'Suara sistem', full: 'Azan lengkap', short: 'Awal azan', calm: 'Nada tenang', spoken: 'Pengingat suara', vibrate: 'Getar saja', silent: 'Senyap' },
+    fajrShort: 'Awal azan Subuh',
     muezzin: 'Azan dari',
     places: { doha: 'Doha', egypt: 'Mesir' },
     preview: 'Dengarkan',
@@ -198,6 +205,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     section: 'Bunyi untuk setiap solat',
     intro: 'Pilih apa yang kedengaran apabila masuk waktu setiap solat, dan daripada rakaman mana.',
     modes: { system: 'Bunyi sistem', full: 'Azan penuh', short: 'Permulaan azan', calm: 'Nada tenang', spoken: 'Peringatan suara', vibrate: 'Getar sahaja', silent: 'Senyap' },
+    fajrShort: 'Permulaan azan Subuh',
     muezzin: 'Azan dari',
     places: { doha: 'Doha', egypt: 'Mesir' },
     preview: 'Dengar',
@@ -233,6 +241,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     section: 'Her namaz için ayrı ses',
     intro: 'Her namaz vakti girdiğinde ne duyulacağını ve hangi kayıttan olacağını seçin.',
     modes: { system: 'Sistem sesi', full: 'Ezanın tamamı', short: 'Ezanın başı', calm: 'Sakin ton', spoken: 'Sesli hatırlatma', vibrate: 'Yalnızca titreşim', silent: 'Sessiz' },
+    fajrShort: 'Sabah ezanının başı',
     muezzin: 'Ezan nereden',
     places: { doha: 'Doha', egypt: 'Mısır' },
     preview: 'Dinle',
@@ -268,6 +277,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     section: 'Un son pour chaque prière',
     intro: 'Choisissez ce que vous entendez à l’entrée de chaque prière, et quel enregistrement.',
     modes: { system: 'Son du système', full: 'Adhan complet', short: 'Début de l’adhan', calm: 'Tonalité douce', spoken: 'Rappel vocal', vibrate: 'Vibreur seul', silent: 'Silencieux' },
+    fajrShort: 'Début de l’adhan du Fajr',
     muezzin: 'Adhan de',
     places: { doha: 'Doha', egypt: 'Égypte' },
     preview: 'Écouter',
@@ -303,6 +313,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     section: 'Un sonido para cada oración',
     intro: 'Elige qué se oye al entrar cada oración y de qué grabación.',
     modes: { system: 'Sonido del sistema', full: 'Adhan completo', short: 'Inicio del adhan', calm: 'Tono suave', spoken: 'Aviso hablado', vibrate: 'Solo vibración', silent: 'Silencio' },
+    fajrShort: 'Inicio del adhan del Fayr',
     muezzin: 'Adhan de',
     places: { doha: 'Doha', egypt: 'Egipto' },
     preview: 'Escuchar',
@@ -338,6 +349,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     section: 'প্রতিটি নামাজের নিজস্ব আওয়াজ',
     intro: 'প্রতিটি নামাজের সময় শুরু হলে কী শোনা যাবে, আর কোন রেকর্ডিং থেকে, তা বেছে নিন।',
     modes: { system: 'সিস্টেমের আওয়াজ', full: 'পূর্ণ আজান', short: 'আজানের শুরু', calm: 'শান্ত সুর', spoken: 'কণ্ঠে স্মরণ', vibrate: 'শুধু কম্পন', silent: 'নীরব' },
+    fajrShort: 'ফজরের আজানের শুরু',
     muezzin: 'আজান কোথা থেকে',
     places: { doha: 'দোহা', egypt: 'মিশর' },
     preview: 'শুনুন',
@@ -373,6 +385,7 @@ const ADHAN_TEXT_BASE: Record<BaseLang, AdhanText> = {
     section: 'हर नमाज़ की अपनी आवाज़',
     intro: 'हर नमाज़ का वक़्त शुरू होने पर क्या सुनाई दे और किस रिकॉर्डिंग से, यह चुनें।',
     modes: { system: 'सिस्टम की आवाज़', full: 'पूरी अज़ान', short: 'अज़ान की शुरुआत', calm: 'शांत धुन', spoken: 'आवाज़ में याद दिलाना', vibrate: 'केवल कंपन', silent: 'मौन' },
+    fajrShort: 'फ़ज्र की अज़ान की शुरुआत',
     muezzin: 'अज़ान कहाँ से',
     places: { doha: 'दोहा', egypt: 'मिस्र' },
     preview: 'सुनें',

@@ -412,11 +412,19 @@ public class AlertSoundsPlugin extends Plugin {
         final float volume = (float) Math.max(0, Math.min(1, call.getDouble("volume", 1.0)));
         final String name = call.getString("name");
         final boolean calm = Boolean.TRUE.equals(call.getBoolean("calm", false));
+        // «صوت النظام» heard from the settings (add-on 0072-add267 §3): the phone's default notification sound.
+        final boolean system = Boolean.TRUE.equals(call.getBoolean("system", false));
         new Handler(Looper.getMainLooper()).post(() -> {
             stopPlayer();
             try {
                 MediaPlayer p;
-                if (calm) {
+                if (system) {
+                    android.net.Uri uri = android.media.RingtoneManager.getDefaultUri(android.media.RingtoneManager.TYPE_NOTIFICATION);
+                    if (uri == null) throw new Exception("system");
+                    p = new MediaPlayer();
+                    p.setDataSource(getContext(), uri);
+                    p.prepare();
+                } else if (calm) {
                     int res = getContext().getResources().getIdentifier("muslim_calm", "raw", getContext().getPackageName());
                     p = MediaPlayer.create(getContext(), res);
                 } else {
@@ -432,6 +440,7 @@ public class AlertSoundsPlugin extends Plugin {
                 player = p;
                 JSObject ok = new JSObject();
                 ok.put("ok", true);
+                ok.put("seconds", Math.max(0, p.getDuration()) / 1000.0);
                 call.resolve(ok);
             } catch (Exception e) {
                 JSObject r = new JSObject();

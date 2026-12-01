@@ -135,6 +135,27 @@ export async function handleHadithIndex(request: Request, env: Env): Promise<Res
   return json({ ok: true, indexed: rows.length, chunks: items.length - rows.length, skipped, ...sum([ar, en, ...w1, back, ...w2]) })
 }
 
+/** «رياض الصالحين» in the answers (decision 420 §5): the vectors of the book's passages, once the coordinator has loaded
+ *  their rows from data/processed/riyad-book/riyad-passages.sql (scripts/index/riyad-passages.mjs). Each is embedded
+ *  from its own row in D1 (by primary key, riyad:<n>), so nothing of the text is sent from outside; into the hadiths'
+ *  index (imuslim-next-hadiths), as a HadeethEnc hadith is.
+ *    POST /api/admin/riyad-index  { ids: ["riyad:1", …] } (1..20) */
+export async function handleRiyadIndex(request: Request, env: Env): Promise<Response> {
+  if (!env.VECTORIZE_HADITH) return json({ ok: false, error: 'no VECTORIZE_HADITH binding (env next only)' }, 400)
+  const body = (await request.json().catch(() => null)) as { ids?: unknown } | null
+  const ids = [...new Set(Array.isArray(body?.ids) ? body.ids.map(String) : [])]
+  if (!ids.length || ids.length > MAX_IDS || ids.some((i) => !/^riyad:\d{1,4}$/.test(i))) return json({ ok: false, error: `ids must be 1..${MAX_IDS} riyad:<n>` }, 400)
+  const got = await env.DB.prepare(`SELECT id, embed_text FROM passages WHERE id IN (${ids.map(() => '?').join(',')})`)
+    .bind(...ids)
+    .all<{ id: string; embed_text: string }>()
+  const rows = got.results
+  if (rows.length) {
+    const vectors = await embed(env, rows.map((r) => r.embed_text))
+    await env.VECTORIZE_HADITH.upsert(rows.map((r, j) => ({ id: r.id, values: vectors[j], metadata: { kind: 'hadith', source: 'islamhouse' } })))
+  }
+  return json({ ok: true, indexed: rows.length, skipped: ids.filter((i) => !rows.some((r) => r.id === i)), ...sum([got]) })
+}
+
 /** Every Arabic row whatever its class (the weak included: their grade is given as written, rule 10). */
 export async function handleHadithGradeIndex(request: Request, env: Env): Promise<Response> {
   const ids = await readIds(request)

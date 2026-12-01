@@ -13,6 +13,10 @@
    "ok": true,
    "final": "https://openfontlicense.org/"
   },
+  "https://api-docs.quran.foundation/": {
+   "status": 200,
+   "ok": true
+  },
   "https://api-docs.quran.foundation/docs/quickstart/migration/": {
    "status": 200,
    "ok": true
@@ -932,6 +936,10 @@
     "98fc556a4a91c940": true
    }
   },
+  "https://binwahaf.com/": {
+   "status": 200,
+   "ok": true
+  },
   "https://binwahaf.com/en/book/854/": {
    "status": 200,
    "ok": true
@@ -945,6 +953,14 @@
    "ok": true
   },
   "https://capacitorjs.com/docs/guides/storage": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.binwahaf.com/uploads/2026/01/%D8%AD%D8%B5%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85-%D8%A3%D9%88%D8%B2%D8%A8%D9%83%D9%8A.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.binwahaf.com/uploads/2026/01/%D8%AD%D8%B5%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85-%D8%AA%D8%B1%D9%83%D9%8A.pdf": {
    "status": 200,
    "ok": true
   },
@@ -1956,6 +1972,234 @@
    "status": 200,
    "ok": true
   },
+  "https://d1.islamhouse.com/data/aa/ih_books/single/aa_hesn_Almoslem.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/am/ih_books/single/risala_am_hisnulmuslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/az/ih_books/parts/Musalmanin_qalas/az_Musalmanin_qalas2.doc": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/bn/ih_books/single/bn_an_nawawir_40_hadith.doc": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/bn/ih_books/single/risala_bn_hisn_almuslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.doc": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/de/ih_books/single/de-40-annawawy-und-ahadith-von-ibn-rajab.docx": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/de/ih_books/single/de_Hisnul_ElMuslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/en/ih_books/single/en_Riyad_us_Saliheen.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/en/ih_books/single/risala_en_hisnulmuslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/es/ih_books/single/risala_es_hisnul_muslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/fa/ih_books/chain/fa_Riyad_AlSaliheen/fa_01_reyaz_al_saleheen_Hewari_nasab.doc": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/fa/ih_books/single/fa_bologh_almaram.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/fa/ih_books/single/fa_hisn_muslim.docx": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/fa/ih_books/single4/fa_forty_Hadith_nawawi.docx": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/fr/ih_books/single/risala_fr_hisnulmuslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/gu/ih_books/single/gu-hisn-almuslim.docx": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ha/ih_books/single/ha_garkuwan_musulmi.docx": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/hi/ih_books/single/risala_hi_hisnul-muslim_4.0.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/id/ih_books/single/risala_id_hisnulmuslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ilp/ih_books/single/ir_Hisnul_Muslim.doc": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/it/ih_books/single/it-fortezza-del-musulmano-finale.docx": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ja/ih_books/single/ja_Hisn_Almuslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/kbd/ih_books/single/ci_hisn_muslim.doc": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ko/ih_books/single/ko-hisn-almuslim-in-korean.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ky/ih_books/single/ky-hisn-almuslim.docx": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/lg/ih_books/single/lg_hisn_muslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/mk/ih_books/single/risala_mk_hisnulmusim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ml/ih_books/single/ml_Muslim_bastion.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ms/ih_books/single/ms-invocations.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/nl/ih_books/single/risala_nl-hisnul_muslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/om/ih_books/single/or_Hisnul_muslim.docx": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/pt/ih_books/single/pt-fortificac-o-do-muculmano.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ro/ih_books/single/ro-fortareata-musulmanului.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ru/ih_books/single/risala_ru-hisnul_muslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ru/ih_books/single/ru-40-nawawee.doc": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ru/ih_books/single/ru_Dua_iz_korana_i_sunny.docx": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/si/ih_books/single/si_hesn_muslem.doc": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/so/ih_books/single/so_Xisnul_Muslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/sq/ih_books/single/risala_sq-hisnul_muslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/sq/ih_books/single/sq_mburoja_muslimanit.docx": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/sr/ih_books/single/risala_sr_hisnulmuslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/sv/ih_books/single/sv-hisnul-muslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/sw/ih_books/single/risala_sw_hisnulmuslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ta/ih_books/single/ta_hisn_almuslim2.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ta/ih_books/single/ta_the_forty_hadith.doc": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/tg/ih_books/single/risala_tg-hisnul_muslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/th/ih_books/single/th_hisnu_muslim.docx": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/th/ih_books/th_40_hadis_annawawi.doc": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/tl/ih_books/single/risala_tl_hisnulmuslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/tr/ih_books/single/tk_Riad_righteous.doc": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/tr/ih_books/single/tr-40-hadis-imam-nevevi.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/tr/ih_books/single/tr_Hisnul_Muslim.doc": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/uz/ih_books/single/uz_Musulmonning_qorgoni.docx": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/vi/ih_books/single/vi-hisn-almuslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/zh/ih_books/single/risala_zh-hisnul_muslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf": {
    "status": 0,
    "ok": false,
@@ -2108,6 +2352,14 @@
    "status": 200,
    "ok": true,
    "final": "https://hadeethenc.com/ar/home"
+  },
+  "https://hadeethenc.com/ak/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/am/home": {
+   "status": 200,
+   "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/10010": {
    "status": 200,
@@ -7430,6 +7682,26 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/as/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/az/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/bn/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/bs/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/de/home": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/en/browse/hadith/10010": {
    "status": 200,
    "ok": true
@@ -7962,6 +8234,202 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/en/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/es/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/fa/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ff/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/fr/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/gu/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ha/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/hi/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/id/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/it/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ja/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/km/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/kn/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ku/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ky/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ln/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/lt/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/mk/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ml/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/mos/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ms/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/nl/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/om/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/pa/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ps/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/pt/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/rn/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ro/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ru/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/rw/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/si/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/so/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/sq/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/sr/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/sv/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/sw/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ta/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/te/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/tg/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/th/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/tl/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/tr/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ug/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ur/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/uz/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/vi/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/yao/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/yo/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/zh/home": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/": {
    "status": 200,
    "ok": true,
@@ -7975,11 +8443,32 @@
    "status": 200,
    "ok": true
   },
-  "https://islamhouse.com/ar/books/5271/": {
+  "https://islamhouse.com/ar/books/111275/": {
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/ar/books/340528/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/ar/category/152181/": {
+   "status": 200,
+   "ok": true,
+   "final": "https://islamhouse.com/ar/main"
+  },
   "https://islamhouse.com/az/books/43365/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/bn/books/172432/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/bn/books/2828614/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/bn/books/2830219/": {
    "status": 200,
    "ok": true
   },
@@ -7991,6 +8480,22 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/bn/books/340528/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/bn/books/373482/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/bn/books/460991/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/bn/books/899830/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/bs/books/47933/": {
    "status": 200,
    "ok": true
@@ -7999,7 +8504,39 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/de/books/2828850/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/en/books/178975/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/en/books/2828018/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/en/books/2846907/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/en/books/290639/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/en/books/396784/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/es/books/2831679/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/es/books/2838142/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/es/books/2843491/": {
    "status": 200,
    "ok": true
   },
@@ -8007,7 +8544,31 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/es/books/314960/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/es/books/324616/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/es/books/51273/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/fa/books/253853/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/fa/books/255798/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/fa/books/255802/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/fa/books/255829/": {
    "status": 200,
    "ok": true
   },
@@ -8015,7 +8576,19 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/fa/books/665/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/fr/books/2846930/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/fr/books/327124/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/fr/books/377519/": {
    "status": 200,
    "ok": true
   },
@@ -8031,7 +8604,19 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/hi/books/340030/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/id/books/2837763/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/id/books/2846946/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/id/books/99489/": {
    "status": 200,
    "ok": true
   },
@@ -8040,6 +8625,10 @@
    "ok": true
   },
   "https://islamhouse.com/it/books/2829400/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/ja/books/2816969/": {
    "status": 200,
    "ok": true
   },
@@ -8075,6 +8664,10 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/ms/books/2829096/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/nl/books/2846933/": {
    "status": 200,
    "ok": true
@@ -8091,7 +8684,15 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/ru/books/2834298/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/ru/books/2846938/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/ru/books/289735/": {
    "status": 200,
    "ok": true
   },
@@ -8100,6 +8701,10 @@
    "ok": true
   },
   "https://islamhouse.com/si/books/431306/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/si/books/736004/": {
    "status": 200,
    "ok": true
   },
@@ -8131,6 +8736,10 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/ta/books/733334/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/tg/books/2846944/": {
    "status": 200,
    "ok": true
@@ -8139,7 +8748,19 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/th/books/292014/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/tl/books/2817067/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/tl/books/2846945/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/tr/books/144106/": {
    "status": 200,
    "ok": true
   },
@@ -8147,7 +8768,23 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/tr/books/69068/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/tr/books/861/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/tr/books/900/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/ur/books/252115/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/ur/books/289467/": {
    "status": 200,
    "ok": true
   },
@@ -8213,6 +8850,11 @@
    "status": 200,
    "ok": true
   },
+  "https://quran.com/1:1/tafsirs/en-tafisr-ibn-kathir": {
+   "status": 200,
+   "ok": true,
+   "final": "https://quran.com/ar/al-fatihah/1/tafsirs/en-tafisr-ibn-kathir"
+  },
   "https://quran.foundation": {
    "status": 200,
    "ok": true,
@@ -8223,6 +8865,10 @@
    "ok": true
   },
   "https://quran.ksu.edu.sa/ayat/?pg=patches": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya1.html": {
    "status": 200,
    "ok": true
   },
@@ -8878,6 +9524,10 @@
    "status": 200,
    "ok": true
   },
+  "https://quran.ksu.edu.sa/tafseer/tabary/sura1-aya1.html": {
+   "status": 200,
+   "ok": true
+  },
   "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya25.html": {
    "status": 200,
    "ok": true
@@ -8923,6 +9573,10 @@
    "ok": true,
    "final": "https://quranenc.com/ar/home"
   },
+  "https://quranenc.com/ar/browse/arabic_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
   "https://quranenc.com/ar/home": {
    "status": 200,
    "ok": true
@@ -8931,7 +9585,67 @@
    "status": 200,
    "ok": true
   },
+  "https://quranenc.com/en/browse/amharic_sadiq": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/azeri_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/azeri_musayev": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/bosnian_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/bosnian_rwwad": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/chinese_makin": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/chinese_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
   "https://quranenc.com/en/browse/chinese_saadi": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/french_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/french_rashid": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/german_rwwad": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/hausa_gummi": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/hindi_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/hindi_omari": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/indonesian_affairs": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/indonesian_mokhtasar": {
    "status": 200,
    "ok": true
   },
@@ -8939,7 +9653,63 @@
    "status": 200,
    "ok": true
   },
+  "https://quranenc.com/en/browse/italian_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/italian_rwwad": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/japanese_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/japanese_saeedsato": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/kurdish_bamoki": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/kurdish_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/malayalam_kunhi": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/malayalam_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/pashto_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/pashto_rwwad": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/persian_ih": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/persian_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
   "https://quranenc.com/en/browse/persian_saadi": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/portuguese_nasr": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/russian_rwwad": {
    "status": 200,
    "ok": true
   },
@@ -8947,7 +9717,55 @@
    "status": 200,
    "ok": true
   },
+  "https://quranenc.com/en/browse/somali_yacob": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/spanish_garcia": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/spanish_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/swahili_rwwad": {
+   "status": 200,
+   "ok": true
+  },
   "https://quranenc.com/en/browse/swahili_saadi": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/tagalog_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/tagalog_rwwad": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/tamil_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/tamil_omar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/thai_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/thai_rwwad": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/turkish_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/turkish_rwwad": {
    "status": 200,
    "ok": true
   },
@@ -8955,11 +9773,39 @@
    "status": 200,
    "ok": true
   },
+  "https://quranenc.com/en/browse/urdu_junagarhi": {
+   "status": 200,
+   "ok": true
+  },
   "https://quranenc.com/en/browse/urdu_saadi": {
    "status": 200,
    "ok": true
   },
+  "https://quranenc.com/en/browse/uzbek_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/uzbek_rwwad": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/vietnamese_mokhtasar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/vietnamese_rwwad": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/yoruba_mikail": {
+   "status": 200,
+   "ok": true
+  },
   "https://shamela.ws/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://shamela.ws/book/10090": {
    "status": 200,
    "ok": true
   },
@@ -10802,6 +11648,10 @@
    "ok": true,
    "final": "https://shamela.ws/book/10443/1096"
   },
+  "https://shamela.ws/book/10495": {
+   "status": 200,
+   "ok": true
+  },
   "https://shamela.ws/book/10495/1069#p6": {
    "status": 200,
    "ok": true,
@@ -10856,6 +11706,10 @@
    "status": 200,
    "ok": true,
    "final": "https://shamela.ws/book/10649/1319"
+  },
+  "https://shamela.ws/book/10906": {
+   "status": 200,
+   "ok": true
   },
   "https://shamela.ws/book/10906/3343#p5": {
    "status": 200,
@@ -10914,6 +11768,10 @@
    }
   },
   "https://shamela.ws/book/11318": {
+   "status": 200,
+   "ok": true
+  },
+  "https://shamela.ws/book/11363": {
    "status": 200,
    "ok": true
   },
@@ -11019,6 +11877,10 @@
    "ok": true,
    "final": "https://shamela.ws/book/1186/9"
   },
+  "https://shamela.ws/book/12031": {
+   "status": 200,
+   "ok": true
+  },
   "https://shamela.ws/book/12031/1095#p3": {
    "status": 200,
    "ok": true,
@@ -11058,6 +11920,10 @@
    "quotes": {
     "3a104480129f6f42": true
    }
+  },
+  "https://shamela.ws/book/13028": {
+   "status": 200,
+   "ok": true
   },
   "https://shamela.ws/book/13028/170#p1": {
    "status": 200,
@@ -11124,6 +11990,10 @@
    "ok": true,
    "final": "https://shamela.ws/book/239/14"
   },
+  "https://shamela.ws/book/239/26": {
+   "status": 200,
+   "ok": true
+  },
   "https://shamela.ws/book/251/133#p1": {
    "status": 200,
    "ok": true,
@@ -11149,6 +12019,10 @@
     "cb8b486d195fa7b0": true
    }
   },
+  "https://shamela.ws/book/333": {
+   "status": 200,
+   "ok": true
+  },
   "https://shamela.ws/book/333/43340#p1": {
    "status": 200,
    "ok": true,
@@ -11170,13 +12044,6 @@
    "ok": true,
    "quotes": {
     "92c1519a7ecad1b6": true
-   }
-  },
-  "https://shamela.ws/book/37620/436": {
-   "status": 200,
-   "ok": true,
-   "quotes": {
-    "064801be056f1cdf": true
    }
   },
   "https://shamela.ws/book/42/2115#p4": {
@@ -11257,13 +12124,6 @@
    "final": "https://shamela.ws/book/43/11089",
    "quotes": {
     "2d2fa5f6f4d1fea0": true
-   }
-  },
-  "https://shamela.ws/book/711/21": {
-   "status": 200,
-   "ok": true,
-   "quotes": {
-    "eaee6568d9a5227b": true
    }
   },
   "https://shamela.ws/book/711/5429": {
@@ -11402,6 +12262,10 @@
     "4fe1ffee2cd28579": true
    }
   },
+  "https://shamela.ws/book/8494": {
+   "status": 200,
+   "ok": true
+  },
   "https://shamela.ws/book/8494/105#p1": {
    "status": 200,
    "ok": true,
@@ -11432,22 +12296,6 @@
    "final": "https://shamela.ws/book/8494/1387",
    "quotes": {
     "e9baf3658415d42a": true
-   }
-  },
-  "https://shamela.ws/book/8494/1417#p1": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8494/1417",
-   "quotes": {
-    "1b4f6f35a2062732": true
-   }
-  },
-  "https://shamela.ws/book/8494/1419#p1": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8494/1419",
-   "quotes": {
-    "4a49a8a08c9916b8": true
    }
   },
   "https://shamela.ws/book/8494/1497#p1": {
@@ -11498,14 +12346,6 @@
     "16baff6458337652": true
    }
   },
-  "https://shamela.ws/book/8494/1835#p1": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8494/1835",
-   "quotes": {
-    "7518087f60924d6a": true
-   }
-  },
   "https://shamela.ws/book/8494/1836#p1": {
    "status": 200,
    "ok": true,
@@ -11528,14 +12368,6 @@
    "final": "https://shamela.ws/book/8494/2127",
    "quotes": {
     "650806d9e5e1f6ec": true
-   }
-  },
-  "https://shamela.ws/book/8494/2142#p1": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8494/2142",
-   "quotes": {
-    "d7780ffd01e0fbf5": true
    }
   },
   "https://shamela.ws/book/8494/2362#p1": {
@@ -11586,28 +12418,12 @@
     "93cae96ac27ded8f": true
    }
   },
-  "https://shamela.ws/book/8494/811#p1": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8494/811",
-   "quotes": {
-    "22a46dac96c7c882": true
-   }
-  },
   "https://shamela.ws/book/8494/850#p1": {
    "status": 200,
    "ok": true,
    "final": "https://shamela.ws/book/8494/850",
    "quotes": {
     "7b118f20eb73d442": true
-   }
-  },
-  "https://shamela.ws/book/8494/937#p1": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8494/937",
-   "quotes": {
-    "9e14ce82c38bce99": true
    }
   },
   "https://shamela.ws/book/8609/102#p7": {
@@ -11671,14 +12487,6 @@
    "final": "https://shamela.ws/book/8609/139",
    "quotes": {
     "ca86f60dbf83c187": true
-   }
-  },
-  "https://shamela.ws/book/8609/140#p13": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8609/140",
-   "quotes": {
-    "70227f04ea505a94": true
    }
   },
   "https://shamela.ws/book/8609/160#p4": {
@@ -11864,14 +12672,6 @@
     "43f032ae09284c2a": true
    }
   },
-  "https://shamela.ws/book/8609/282#p3": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8609/282",
-   "quotes": {
-    "a7d259d1e565aae0": true
-   }
-  },
   "https://shamela.ws/book/8609/299#p11": {
    "status": 200,
    "ok": true,
@@ -11936,27 +12736,12 @@
     "f710eed93397680b": true
    }
   },
-  "https://shamela.ws/book/8609/349": {
-   "status": 200,
-   "ok": true,
-   "quotes": {
-    "dcd63d265a5e2fd0": true
-   }
-  },
   "https://shamela.ws/book/8609/352#p3": {
    "status": 200,
    "ok": true,
    "final": "https://shamela.ws/book/8609/352",
    "quotes": {
     "12c1fc7e5410efea": true
-   }
-  },
-  "https://shamela.ws/book/8609/353#p13": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8609/353",
-   "quotes": {
-    "ed9fe4aece4ae9b6": true
    }
   },
   "https://shamela.ws/book/8609/356#p9": {
@@ -11971,8 +12756,7 @@
    "status": 200,
    "ok": true,
    "quotes": {
-    "1a5b6fdfd9eb9978": true,
-    "f1653ad329f6bf5d": true
+    "1a5b6fdfd9eb9978": true
    }
   },
   "https://shamela.ws/book/8609/359#p11": {
@@ -12013,14 +12797,6 @@
    "final": "https://shamela.ws/book/8609/380",
    "quotes": {
     "187513b3f08a1b97": true
-   }
-  },
-  "https://shamela.ws/book/8609/382#p15": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8609/382",
-   "quotes": {
-    "46d1d7aa4146708f": true
    }
   },
   "https://shamela.ws/book/8609/409#p1": {
@@ -12077,14 +12853,6 @@
     "52956d3ba104805a": true
    }
   },
-  "https://shamela.ws/book/8609/454#p8": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8609/454",
-   "quotes": {
-    "8f0fdec091736acf": true
-   }
-  },
   "https://shamela.ws/book/8609/460#p9": {
    "status": 200,
    "ok": true,
@@ -12115,29 +12883,6 @@
     "db45250513a31e53": true
    }
   },
-  "https://shamela.ws/book/8609/475#p10": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8609/475",
-   "quotes": {
-    "2ab888c9765d44c7": true
-   }
-  },
-  "https://shamela.ws/book/8609/500#p11": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8609/500",
-   "quotes": {
-    "b5a0677c1605cc5a": true
-   }
-  },
-  "https://shamela.ws/book/8609/507": {
-   "status": 200,
-   "ok": true,
-   "quotes": {
-    "cfa3867b28180a0f": true
-   }
-  },
   "https://shamela.ws/book/8609/507#p7": {
    "status": 200,
    "ok": true,
@@ -12146,28 +12891,12 @@
     "cfa3867b28180a0f": true
    }
   },
-  "https://shamela.ws/book/8609/509#p10": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8609/509",
-   "quotes": {
-    "493bdb889225202c": true
-   }
-  },
   "https://shamela.ws/book/8609/510#p2": {
    "status": 200,
    "ok": true,
    "final": "https://shamela.ws/book/8609/510",
    "quotes": {
     "b39c00751d59cfcd": true
-   }
-  },
-  "https://shamela.ws/book/8609/517#p2": {
-   "status": 200,
-   "ok": true,
-   "final": "https://shamela.ws/book/8609/517",
-   "quotes": {
-    "bdbd2f8f2666ab13": true
    }
   },
   "https://shamela.ws/book/8609/526#p8": {
@@ -12912,6 +13641,14 @@
    "quotes": {
     "bd84e336be7c81fc": true
    }
+  },
+  "https://shamela.ws/book/9632": {
+   "status": 200,
+   "ok": true
+  },
+  "https://shamela.ws/book/9944": {
+   "status": 200,
+   "ok": true
   },
   "https://shamela.ws/book/9944/39468#p2": {
    "status": 200,
