@@ -126,6 +126,8 @@ def native_reading(lang, cfg, lines, b, starts):
     return reading(lang, cfg, lines, b, starts)
 
 
+# difflib's ratio with autojunk off: a reading over 200 letters would otherwise lose its commonest letters as «junk»
+# and read as other words (Russian 6203 scored 0.07 against its own words)
 def norm_sounds(t):
     return re.sub(r'[\s\-‐·・,，.。、:;!?«»"“”()\'’‘ʼ]', '', unicodedata.normalize('NFC', t)).lower()
 
@@ -177,7 +179,7 @@ def build_native(lang, E, meanings, dump=False):
             # span the proven rows of the same edition have (second pass, below)
             pending.append((e, t))
             continue
-        same = difflib.SequenceMatcher(None, norm_sounds(t), norm_sounds(r)).ratio() if r else None
+        same = difflib.SequenceMatcher(None, norm_sounds(t), norm_sounds(r), autojunk=False).ratio() if r else None
         # the whole reading, not a part of it: about as long as the rule's reading of the same words
         size = len(norm_sounds(t)) / max(1, len(norm_sounds(r))) if r else 0
         if r and not 0.7 <= size <= 1.45:
@@ -275,6 +277,59 @@ def build(lang, E, meanings, dump=False):
     return rows, misses
 
 
+# Readings another build already matched to our adhkar by their Arabic (the Hisn build's rule), from a Hisn edition the
+# meanings' build does not read for readings: Russian 888254 («Молитвы из Корана и Сунны», al-Qahtani's Hisn al-Muslim
+# in Russian; scripts/ingest/islamhouse-ru-888254-readings.py, add-on 0072-add269). Each goes through the same proofs as
+# build_native's (the script's letters, none Arabic, the same words as the rule's reading and about its length, no PDF
+# break), verbatim; the rejected ones say why (relay/w1/0072-review-queue/say410/ru-888254-rejected.json).
+CANDIDATES = {'ru': 'data/hisn-pron-candidates/ru-888254.json'}
+
+
+def prove(lang, t, r):
+    """Why the reading `t` is not taken against the rule's reading `r`, or None."""
+    import difflib
+    script = SCRIPT_LANGS[lang]
+    letters = [c for c in t if c.isalpha()]
+    if ARABIC.search(t) or not letters or sum(1 for c in letters if re.match(SCRIPT_RE[script], c)) / len(letters) < 0.9:
+        return 'not in the script'
+    if not r:
+        return 'no reading by rule to prove it against'
+    size = len(norm_sounds(t)) / max(1, len(norm_sounds(r)))
+    if not 0.7 <= size <= 1.45:
+        return f'not the whole reading (length {size:.2f} of the rule\'s)'
+    if re.search(r'\s-|-\s', t):
+        return 'the text broke a word (a hyphen with a space)'
+    same = difflib.SequenceMatcher(None, norm_sounds(t), norm_sounds(r), autojunk=False).ratio()
+    if same < SAME:
+        return f'does not read as the same words ({same:.2f})'
+    return None
+
+
+def from_candidates(lang):
+    c = json.load(open(os.path.join(ROOT, CANDIDATES[lang])))
+    rule = json.load(open(os.path.join(ROOT, 'data/dhikr-say-auto', f'{SCRIPT_LANGS[lang]}.json')))['rows']
+    ar = {e['key']: e['ar'] for e in hb.entries()}
+    span = lambda k, t: len(norm_sounds(t)) / max(1, len(hb.norm(ar[k]).replace(' ', '')))
+    rows, rejected, spans = {}, {}, []
+    for k, v in c['rows'].items():
+        why = prove(lang, v['reading'], rule.get(k))
+        if why:
+            rejected[k] = {'reading': v['reading'], 'why': why}
+        else:
+            rows[k] = v['reading']
+            spans.append(span(k, v['reading']))
+    # no reading by rule: proven by its length against the Arabic, within the span of the edition's proven rows (as
+    # build_native), and the other proofs
+    for k, r in list(rejected.items()):
+        if r['why'] != 'no reading by rule to prove it against' or k not in ar or len(spans) < 10:
+            continue
+        t = r['reading']
+        if min(spans) <= span(k, t) <= max(spans) and not re.search(r'\s-|-\s', t) and not prove(lang, t, t):
+            rows[k] = t
+            del rejected[k]
+    return c, rows, rejected
+
+
 if __name__ == '__main__':
     E = hb.entries()
     dump = sys.argv[sys.argv.index('--dump') + 1] if '--dump' in sys.argv else None
@@ -302,6 +357,33 @@ if __name__ == '__main__':
             'rows': {k: {'text': v} for k, v in sorted(rows.items())},
         }
         os.makedirs(os.path.join(ROOT, 'data/hisn-pron'), exist_ok=True)
+        with open(os.path.join(ROOT, 'data/hisn-pron', f'{lang}.json'), 'w') as fh:
+            json.dump(out, fh, ensure_ascii=False, indent=1)
+            fh.write('\n')
+    for lang in CANDIDATES:
+        if dump and lang != dump or report.get(lang, {}).get('rows'):
+            continue  # the meanings' own edition prints readings: it is the one
+        c, rows, rejected = from_candidates(lang)
+        print(lang, len(rows), 'of', len(c['rows']), 'candidates from', c['source']['item'], {r['why'].split(' (')[0]: sum(1 for x in rejected.values() if x['why'].split(' (')[0] == r['why'].split(' (')[0]) for r in rejected.values()})
+        if dump:
+            for k, r in rejected.items():
+                print('  REJECT', k, r['why'], r['reading'][:100])
+            continue
+        relay = os.environ.get('RELAY_DIR')
+        if relay:
+            with open(os.path.join(relay, f'{lang}-{c["source"]["item"]}-rejected.json'), 'w') as fh:
+                json.dump(rejected, fh, ensure_ascii=False, indent=1)
+                fh.write('\n')
+        if not rows:
+            continue
+        src = {k: c['source'][k] for k in ('item', 'url', 'title', 'by', 'file') if k in c['source']}
+        out = {
+            '_about': f'Decision 410 (printed first): the reading Hisn al-Muslim prints for each of our adhkar in IslamHouse {src["item"]} ({src["title"]}, al-Qahtani\'s Hisn al-Muslim in this language), verbatim, matched by the dhikr\'s Arabic ({CANDIDATES[lang]}) and proven by scripts/ingest/islamhouse-hisn-pron.py prove(). Not the edition of data/hisn-meanings/{lang}.json.',
+            'lang': lang,
+            'source': src,
+            'from': 'printed',
+            'rows': {k: {'text': v} for k, v in sorted(rows.items())},
+        }
         with open(os.path.join(ROOT, 'data/hisn-pron', f'{lang}.json'), 'w') as fh:
             json.dump(out, fh, ensure_ascii=False, indent=1)
             fh.write('\n')
