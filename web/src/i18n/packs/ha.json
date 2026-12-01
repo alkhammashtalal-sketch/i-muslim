@@ -1537,7 +1537,8 @@
   "bodyEG": "Dar al-Ifta ta Masar",
   "bodyJO": "Sashen Ifta na Gabaɗaya na Jordan",
   "disputedEvidence": "Dalilai a wannan mas'ala",
-  "disputedViews": "Abin da malamai suka faɗa a wannan mas'ala"
+  "disputedViews": "Abin da malamai suka faɗa a wannan mas'ala",
+  "viaIslamHouse": "IslamHouse, bugun Larabci"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Ka taimaka min in fahimci tambayarka",
@@ -3287,5 +3288,25 @@
   "names.cards-codex1": "Sassan rubutun hannu 1",
   "names.cards-codex2": "Sassan rubutun hannu 2",
   "names.cards-glass": "Katunan gilashi"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "Riyadus Salihin",
+  "author": "na Imam an-Nawawi",
+  "intro": "Littafin gaba ɗaya da littattafansa, babobinsa da hadisansa, da rubutunsa na Larabci kamar yadda aka buga shi, kuma a ƙarƙashin kowane hadisi fassararsa da mutane suka yi da harshenka inda take.",
+  "edition": "Rubutun Larabci daga bugun IslamHouse",
+  "firstPart": "Babobin farko",
+  "authorIntro": "Gabatarwar marubuci",
+  "babN": "Babi na {n}",
+  "hadithN": "Hadisi na {n}",
+  "countN": "Hadisai: {n}",
+  "humanTr": "Fassarar mutane",
+  "english": "Babu fassarar mutane ta wannan hadisin da harshenka tukuna; wannan ita ce fassararsa ta Turanci.",
+  "noTr": "Babu fassarar mutane ta wannan hadisin da harshenka tukuna.",
+  "hadeethenc": "Bayaninsa a cikin Kundin Hadisai",
+  "prev": "Babin da ya gabata",
+  "next": "Babi na gaba",
+  "index": "Babobi",
+  "dayTitle": "Hadisin yau daga Riyadus Salihin",
+  "missing": "Babu wannan littafin a wannan sigar manhajar."
  }
 }

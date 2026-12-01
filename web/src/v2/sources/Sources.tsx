@@ -14,6 +14,8 @@ import { getSourcesStatus } from './api'
 import { GroupIconOf, IconFlag, IconHeart, IconSync } from './icons'
 import { dateText, GROUPS, isProper, SOURCES, takeText, text, type Source } from './registry'
 import { TRANSLATIONS_PATH } from './place'
+import { RIYAD_PATH } from '../riyad/riyad-model'
+import { RIYAD } from '../riyad/strings-riyad'
 import { ReportErrorSheet } from './ReportError'
 import { SourceInfoSheet } from './SourceInfoSheet'
 import { SOURCES_UI, type SourcesStrings } from './strings'
@@ -123,6 +125,28 @@ export function Sources() {
             <span className="sr-row-text">
               <span className="sr-row-name">{s.aboutTr}</span>
               <span className="sr-row-sub">{s.aboutTrSub}</span>
+            </span>
+            <span className="sr-row-chev">
+              <IconChevronEnd />
+            </span>
+          </span>
+        </a>
+      </div>
+      {/* The books the app reads in full (decision 420): «رياض الصالحين», opened by its own path (../riyad). */}
+      <div className="sr-card sr-list">
+        <a
+          className="sr-row"
+          href={RIYAD_PATH}
+          data-testid="riyad-entry"
+          onClick={(e) => {
+            e.preventDefault()
+            openToday(RIYAD_PATH)
+          }}
+        >
+          <span className="sr-row-in">
+            <span className="sr-row-text">
+              <span className="sr-row-name">{RIYAD[lang].title}</span>
+              <span className="sr-row-sub">{RIYAD[lang].author}</span>
             </span>
             <span className="sr-row-chev">
               <IconChevronEnd />

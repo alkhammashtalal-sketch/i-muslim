@@ -156,8 +156,10 @@ export function answerDeck(res: AnswerResponse, question: string, lang: string, 
       if (tr?.text) blocks.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: dirOf(tr.lang), source: a.srcHadith, label: L(TOOLS, lang).translationLabel, speech: true })
     } else {
       const src = sourceOfQuote(q)
-      const book = src === 'book239' || src === 'tawhid' ? bookTitle(q.ref) : ''
-      blocks.push({ kind: 'quote', text: q.text, lang: 'ar', dir: 'rtl', by: q.grade || (book ? undefined : label), source: book ? `${label}${sepOf(lang)}${a.viaShamela}` : a.srcHadith })
+      const book = src === 'book239' || src === 'tawhid' || src === 'riyad' ? bookTitle(q.ref) : ''
+      // a hadith of Riyad al-Salihin (decision 420): HadeethEnc's attribution where it has one, the book and IslamHouse's edition
+      const via = src === 'riyad' ? a.viaIslamHouse : a.viaShamela
+      blocks.push({ kind: 'quote', text: q.text, lang: 'ar', dir: 'rtl', by: q.riyad?.attribution || q.grade || (book ? undefined : label), source: book ? `${label}${sepOf(lang)}${via}` : a.srcHadith })
     }
     // its place in the app (add-on 0072-add169 §١): the ayah in the Mushaf, the hadith on its page
     const at = blocks[0]?.kind === 'ayah' ? blocks[0].at : undefined
@@ -306,4 +308,29 @@ export function hadithDeck(pair: HadithPair, lang: string, opts: { today?: boole
   // The cover: HadeethEnc's own title of the hadith (the translated row's outside Arabic, when it has one).
   const title = (tr?.title?.trim() || ar.title?.trim() || h.hadith) as string
   return base(lang, title, `muslim-cards-hadith-${ar.id}`, sections, { kicker: opts.today ? L(HOME, lang).hadithDayTitle : h.sourceName, tone: 'hadith', ...(/^\d{1,7}$/.test(ar.id) ? { href: hadithPath(ar.id) } : {}) })
+}
+
+// MARK: - «رياض الصالحين» in the library (decision 420)
+
+/** A hadith of Riyad al-Salihin as a set (Talal 1 Dec 10:33: «كروت المشاركة: الحديث بأبوابه»): the hadith's Arabic as
+ *  the edition prints it, with its number, its chapter's title (the book's and the chapter's, the edition's words) and
+ *  HadeethEnc's grade and attribution of the same hadith where it has one (never the editor's footnotes); under it, outside Arabic, the human translation of the same hadith from that
+ *  language's book (or the English book's, so marked by the screen's `trNote`), with its book's credit. Nothing is
+ *  machine translated or rewritten. A hadith HadeethEnc grades weak has no set (rule 10). */
+export function riyadDeck(
+  h: { n: number; text: string; grade?: string; attribution?: string; weak?: boolean },
+  where: { kitab: string | null; bab: string; babN: number },
+  lang: string,
+  opts: { title: string; hadithN: string; tr?: { text: string; lang: string; credit: string; label: string } | null; href?: string },
+): Deck | null {
+  if (h.weak || !h.text.trim()) return null
+  const source = `${['رياض الصالحين', where.kitab, where.bab].filter(Boolean).join(AR_SEP)}${AR_SEP}${arabicIndicIn(String(h.n))}`
+  const by = [h.grade, h.attribution].filter(Boolean).join(AR_SEP)
+  const blocks: Block[] = [{ kind: 'quote', text: h.text, lang: 'ar', dir: 'rtl', by: by || undefined, source, big: true }]
+  if (opts.tr?.text.trim()) blocks.push({ kind: 'quote', text: opts.tr.text, lang: opts.tr.lang, dir: contentDir(opts.tr.lang), source: opts.tr.credit, label: opts.tr.label, speech: true })
+  return base(lang, where.bab, `muslim-cards-riyad-${h.n}`, [{ id: 'hadith', label: opts.hadithN, heading: opts.hadithN, blocks, tone: 'hadith' }], {
+    kicker: opts.title,
+    tone: 'hadith',
+    ...(opts.href ? { href: opts.href } : {}),
+  })
 }

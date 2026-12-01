@@ -1572,7 +1572,8 @@
   "bodyEG": "Dar al-Ifta ng Ehipto",
   "bodyJO": "Pangkalahatang Kagawaran ng Ifta ng Jordan",
   "disputedEvidence": "Ang mga patunay sa usaping ito",
-  "disputedViews": "Ang sinasabi ng mga iskolar sa usaping ito"
+  "disputedViews": "Ang sinasabi ng mga iskolar sa usaping ito",
+  "viaIslamHouse": "IslamHouse, edisyong Arabe"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Tulungan mo akong maunawaan ang tanong mo",
@@ -3322,5 +3323,25 @@
   "names.cards-codex1": "Mga seksyon ng manuskrito 1",
   "names.cards-codex2": "Mga seksyon ng manuskrito 2",
   "names.cards-glass": "Mga kard na salamin"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "Riyād As-Sālihīn",
+  "author": "ni Imām An-Nawawīy",
+  "intro": "Ang buong aklat ayon sa mga aklat, mga kabanata at mga ḥadīth nito, sa tekstong Arabe nito gaya ng nakalimbag sa edisyon, at sa ilalim ng bawat ḥadīth ang salin nito ng mga tao sa wika mo kung mayroon.",
+  "edition": "Ang tekstong Arabe mula sa edisyon ng IslamHouse",
+  "firstPart": "Ang mga unang kabanata",
+  "authorIntro": "Ang panimula ng may-akda",
+  "babN": "Kabanata {n}",
+  "hadithN": "Ḥadīth {n}",
+  "countN": "Mga ḥadīth: {n}",
+  "humanTr": "Isinalin ng mga tao",
+  "english": "Wala pang salin ng mga tao ng ḥadīth na ito sa wika mo; ito ang salin nito sa Ingles.",
+  "noTr": "Wala pang salin ng mga tao ng ḥadīth na ito sa wika mo.",
+  "hadeethenc": "Ang paliwanag nito sa Ensiklopedya ng Ḥadīth",
+  "prev": "Nakaraang kabanata",
+  "next": "Susunod na kabanata",
+  "index": "Mga kabanata",
+  "dayTitle": "Ḥadīth ng araw mula sa Riyād As-Sālihīn",
+  "missing": "Wala ang aklat na ito sa bersiyong ito ng app."
  }
 }

@@ -22,6 +22,7 @@ import { quranPath } from '../quran/route'
 import { IconCheck, IconCopy, IconThumbDown, IconThumbUp } from '../v2/answer/icons'
 import { SourceLine, SourceSheet } from '../v2/answer/SourceSheets'
 import { HadithBox, HadithText } from '../v2/answer/HadithBox'
+import { RiyadQuoteBox } from '../v2/riyad/RiyadQuoteBox'
 import { HADITH } from '../v2/hadith/strings'
 import { bookTitle, sourceOfQuote, type SourceKey } from '../v2/answer/sources'
 import { ANSWER } from '../v2/answer/strings'
@@ -326,8 +327,9 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
                     })()}
                   </div>
                 </div>
-                <SourceLine source={source} name={source === 'book239' || source === 'tawhid' ? bookTitle(q.ref) : undefined} onOpen={(s, n) => openSource(s, n, q.url, q)} />
+                <SourceLine source={source} name={source === 'book239' || source === 'tawhid' || source === 'riyad' ? bookTitle(q.ref) : undefined} onOpen={(s, n) => openSource(s, n, q.url, q)} />
                 {q.hadith && <HadithBox q={q} />}
+                {q.riyad && <RiyadQuoteBox q={q} />}
                 {q.meaning && <MeaningBlock meaning={q.meaning} textEn={q.text_en} />}
                 {showEnglish && !q.meaning && !q.hadith && q.text_en && (
                   <div className="section">
@@ -344,7 +346,7 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
                 {/* «ترجمة فورية»'s result under al-Muyassar's Arabic (add-on 0072-add242 §2.4). */}
                 {q.kind === 'ayah' && lang !== 'ar' && <InstantResult type="tafsir" id={ayahRef(q.id)} />}
                 {/* No «بسّط لي» on a hadith: HadeethEnc's explanation, as stored, is in its box (reply 0048). */}
-                {res.explain_mode === 'on_demand' && !q.hadith && (
+                {res.explain_mode === 'on_demand' && !q.hadith && !q.riyad && (
                   <ExplainBox
                     id={q.id}
                     sourceName={q.kind === 'ayah' ? t.tafsirMuyassar : displayRef(q.ref, lang)}

@@ -4,7 +4,7 @@ import type { Quote } from '../../../../shared/api'
 import type { AnswerStrings } from './strings'
 
 type Key = keyof AnswerStrings
-export type SourceKey = 'mushaf' | 'muyassar' | 'saadi' | 'katheer' | 'book239' | 'tawhid' | 'hadeethenc'
+export type SourceKey = 'mushaf' | 'muyassar' | 'saadi' | 'katheer' | 'book239' | 'tawhid' | 'hadeethenc' | 'riyad'
 export type SourceRow = { label: 'rowPrepared' | 'rowPublished' | 'rowVia' | 'rowShown'; value: Key }
 export type SourceInfo = {
   /** The full name (a string key); books carry their own title instead (from the passage). */
@@ -42,6 +42,8 @@ export const SOURCES: Record<SourceKey, SourceInfo> = {
   tawhid: { via: 'viaShamela', rows: [{ label: 'rowPublished', value: 'factImamUniv' }, { label: 'rowVia', value: 'viaShamela' }, asIs], open: 'openBook', home: 'https://shamela.ws/book/11318' },
   // CLAUDE.md §2 (ب): HadeethEnc through its API, without change.
   hadeethenc: { name: 'srcHadith', via: 'srcHadith', rows: [{ label: 'rowVia', value: 'viaHadeethenc' }, asIs], open: 'openHadith', home: 'https://hadeethenc.com/' },
+  // Decision 420: «رياض الصالحين» from IslamHouse's Arabic edition (item 111275); a book, so its title is the passage's own.
+  riyad: { via: 'viaIslamHouse', rows: [{ label: 'rowVia', value: 'viaIslamHouse' }, asIs], open: 'openBook', home: 'https://islamhouse.com/ar/books/111275/' },
 }
 
 /** The source of a quoted text (not of its tafsir). */
@@ -49,6 +51,7 @@ export function sourceOfQuote(q: Pick<Quote, 'id' | 'kind'>): SourceKey {
   if (q.kind === 'ayah') return 'mushaf'
   if (q.id.startsWith('aqeedah:tawhid')) return 'tawhid'
   if (q.id.startsWith('aqeedah:')) return 'book239'
+  if (q.id.startsWith('riyad:')) return 'riyad'
   return 'hadeethenc'
 }
 

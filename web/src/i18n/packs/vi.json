@@ -136,6 +136,7 @@
    "web/src/v2/reading/strings.ts#READING/srcMuyassar",
    "web/src/v2/reading/strings.ts#READING/srcSaadi",
    "web/src/v2/reading/strings.ts#READING/tafsirHeading",
+   "web/src/v2/riyad/strings-riyad.ts#RIYAD/hadithN",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/tafsir",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
    "web/src/v2/sources/strings.ts#SOURCES_UI/whereHadith",
@@ -1582,7 +1583,8 @@
   "bodyEG": "Dar al-Ifta Ai Cập",
   "bodyJO": "Cục Ifta Tổng hợp Jordan",
   "disputedEvidence": "Các bằng chứng trong vấn đề này",
-  "disputedViews": "Lời các học giả về vấn đề này"
+  "disputedViews": "Lời các học giả về vấn đề này",
+  "viaIslamHouse": "IslamHouse, ấn bản tiếng Ả Rập"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Hãy giúp tôi hiểu câu hỏi của bạn",
@@ -3325,5 +3327,25 @@
   "names.cards-codex1": "Phần bản chép tay 1",
   "names.cards-codex2": "Phần bản chép tay 2",
   "names.cards-glass": "Thẻ kính"
+ },
+ "web/src/v2/riyad/strings-riyad.ts#RIYAD": {
+  "title": "Riyad As-Salihin",
+  "author": "của Imam An-Nawawi",
+  "intro": "Toàn bộ quyển sách theo các phần, các chương và các Hadith, bằng văn bản tiếng Ả Rập như ấn bản đã in, và dưới mỗi Hadith là bản dịch do con người thực hiện bằng ngôn ngữ của bạn nếu có.",
+  "edition": "Văn bản tiếng Ả Rập từ ấn bản của IslamHouse",
+  "firstPart": "Các chương đầu",
+  "authorIntro": "Lời mở đầu của tác giả",
+  "babN": "Chương {n}",
+  "hadithN": "Hadith {n}",
+  "countN": "Hadith: {n}",
+  "humanTr": "Do con người dịch",
+  "english": "Hadith này chưa có bản dịch do con người thực hiện bằng ngôn ngữ của bạn; đây là bản dịch tiếng Anh.",
+  "noTr": "Hadith này chưa có bản dịch do con người thực hiện bằng ngôn ngữ của bạn.",
+  "hadeethenc": "Lời giải thích trong Bách khoa Hadith",
+  "prev": "Chương trước",
+  "next": "Chương sau",
+  "index": "Các chương",
+  "dayTitle": "Hadith hôm nay từ Riyad As-Salihin",
+  "missing": "Quyển sách không có trong phiên bản này của ứng dụng."
  }
 }

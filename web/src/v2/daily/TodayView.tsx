@@ -19,6 +19,7 @@ import { RamadanPage } from './ramadan/RamadanPage'
 import { FiveMinutesScreen, FortyScreen, SelfTestScreen, WirdPlanScreen } from '../wird/wird-lazy'
 import { NewMuslimScreen } from '../../starter/new-muslim/lazy'
 import { QudsiPage } from '../home/qudsi/QudsiPage'
+import { RiyadScreen } from '../riyad/riyad-lazy'
 
 export const TODAY_SCREENS: Record<string, ComponentType> = {
   times: PrayerTimes,
@@ -40,6 +41,7 @@ export const TODAY_SCREENS: Record<string, ComponentType> = {
   wirdfive: FiveMinutesScreen, // «جلسة خمس دقائق»
   selftest: SelfTestScreen, // «اختبر حفظك»
   forty: FortyScreen, // «أحاديث للحفظ: من الأربعين النووية»
+  riyad: RiyadScreen, // «رياض الصالحين» in the library at /today/riyad, …/<bab>, …/<bab>/<n> (decision 420; web/src/v2/riyad)
   newmuslim: NewMuslimScreen, // «المسلم الجديد» and «أول 30 يومًا» (add-on 0072-add160 §ج2; web/src/starter/new-muslim)
 }
 

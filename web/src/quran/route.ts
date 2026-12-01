@@ -43,6 +43,8 @@ export function parseRoute(rawPath: string): Route {
   if (/^\/today\/reminder\/[a-zA-Z]{3,12}\/?$/.test(pathname)) return { view: 'today', tool: 'reminder' }
   // «علّمني» lessons (add-on 0072): /today/lesson/prayer, /today/lesson/wudu (web/src/lessons/registry.ts).
   if (/^\/today\/lesson\/[a-z]{2,20}\/?$/.test(pathname)) return { view: 'today', tool: 'lesson' }
+  // «رياض الصالحين» in the library (decision 420): /today/riyad/<bab> and /today/riyad/<bab>/<n> (web/src/v2/riyad).
+  if (/^\/today\/riyad\/\d{1,3}(\/\d{1,4})?\/?$/.test(pathname)) return { view: 'today', tool: 'riyad' }
   // «المسلم الجديد» (add-on 0072-add160 §ج2): /today/newmuslim/<step> (web/src/starter/new-muslim/data.ts).
   if (/^\/today\/newmuslim\/[a-z]{2,20}\/?$/.test(pathname)) return { view: 'today', tool: 'newmuslim' }
   const tool = pathname.match(/^\/today\/(adhkar|tasbih|names|words)\/?$/)
