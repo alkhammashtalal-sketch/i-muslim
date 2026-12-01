@@ -403,7 +403,7 @@ LANGS = {
     # ps: 727736, «N-(k)» before the Arabic (its number from the text layer, arNum), the Pashto after it to its footnote
     # mark «(1)»; the page's notes («(1) …», «= …») never taken
     'ps': {'item': 727736, 'file': 'ps-fortress.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['ps'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'harakat': True, 'num': None, 'ocr': True, 'arNum': True,
-           'end': r'\(\s*[\d۰-۹٠-٩]{1,2}\s*\)\s*[.،]?\s*$', 'stop': r'^[=(]', 'tail': r'\s*\(\s*[\d۰-۹٠-٩]{1,2}\s*\)\s*[.،]?\s*$', 'limit': 16},
+           'end': r'\(\s*[\d۰-۹٠-٩؟]{1,2}\s*\)\s*[.،]?\s*$', 'stop': r'^[=(]', 'tail': r'\s*\(\s*[\d۰-۹٠-٩؟]{1,2}\s*\)\s*[.،]?\s*$', 'limit': 16},
     # ta: 411808 (scan), «N. பொருள்: …» after the Arabic (its own numbering, not the original's), to its source «நூல்: …»
     'ta': {'item': 411808, 'file': 'ta_hisn_almuslim2.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['ta'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'num': None, 'ocr': True,
            'start': r'^\d{1,3}\s*\.\s*பொருள்', 'stop': r'^(நூல்|பார்க்க)\s*:', 'numPrefix': r'^\d{1,3}\s*\.\s*பொருள்\s*:\s*', 'limit': 12},
@@ -946,6 +946,26 @@ def build(lang, cfg, E, dump=False):
                 if dump:
                     print('  UNSURE', e['key'], [c for c in cs], raw[:120])
                 continue
+        n_proved = None
+        if ocr2 is not None and (cfg.get('arNum') or cfg.get('trNum')):
+            # add-on 0072-add269: an edition that numbers its adhkar as the Arabic original (item 2522, «N-(k)»): the
+            # dhikr is proved by its number too — read from the PDF's text layer beside the Arabic (arNum), or from the
+            # translation's own opening (trNum, read alike by both engines) — and N must be one of the entry's
+            # numbers in the original, and k (where printed) its place in the chapter there
+            nk = None
+            if cfg.get('arNum'):
+                nk = next((ocr2[i]['num'] for i in range(b['start'], b['end'] + 1) if ocr2[i] and ocr2[i].get('num')), None)
+            else:
+                # the opening line as accepted, or (while it waits on the review) either engine's reading of it
+                m = re.match(cfg['trNum'], raw.strip()) or (j in ALT and re.match(cfg['trNum'], ALT[j].strip()))
+                if m:
+                    nk = [int(m.group(1)), int(m.group(2)) if m.lastindex and m.lastindex > 1 and m.group(2) else None]
+            if not nk or nk[0] not in AR_MAP.get(e['key'], ()) or (nk[1] is not None and AR_K.get(nk[0]) != nk[1]):
+                misses['number not proved against the Arabic original'] += 1
+                if dump:
+                    print('  NUMBER', e['key'], nk, sorted(AR_MAP.get(e['key'], ())))
+                continue
+            n_proved = nk[0]
         if ocr2 is not None:
             # add-on 0072-add269: a translation enters only when every one of its lines is accepted — both engines read
             # it the same, or an independent review against the page chose one engine's reading; any other line holds
@@ -961,25 +981,6 @@ def build(lang, cfg, E, dump=False):
                 if dump:
                     print('  WAITING', e['key'], [x['id'] for x in waiting])
                 continue
-        n_proved = None
-        if ocr2 is not None and (cfg.get('arNum') or cfg.get('trNum')):
-            # add-on 0072-add269: an edition that numbers its adhkar as the Arabic original (item 2522, «N-(k)»): the
-            # dhikr is proved by its number too — read from the PDF's text layer beside the Arabic (arNum), or from the
-            # translation's own opening (trNum, read alike by both engines) — and N must be one of the entry's
-            # numbers in the original, and k (where printed) its place in the chapter there
-            nk = None
-            if cfg.get('arNum'):
-                nk = next((ocr2[i]['num'] for i in range(b['start'], b['end'] + 1) if ocr2[i] and ocr2[i].get('num')), None)
-            else:
-                m = re.match(cfg['trNum'], raw.strip())
-                if m:
-                    nk = [int(m.group(1)), int(m.group(2)) if m.lastindex and m.lastindex > 1 and m.group(2) else None]
-            if not nk or nk[0] not in AR_MAP.get(e['key'], ()) or (nk[1] is not None and AR_K.get(nk[0]) != nk[1]):
-                misses['number not proved against the Arabic original'] += 1
-                if dump:
-                    print('  NUMBER', e['key'], nk, sorted(AR_MAP.get(e['key'], ())))
-                continue
-            n_proved = nk[0]
         if (conf is not None or ocr2 is not None) and not re.search(r'[.!?।॥»”"\)]$', text):
             # an OCR'd translation that stops mid-sentence (a line or a page lost): left out
             misses['OCR text ends mid-sentence'] += 1
