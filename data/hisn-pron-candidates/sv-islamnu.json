@@ -1,0 +1,214 @@
+{
+ "_about": "Talal, 1 Dec 2026 10:33: the reading this edition prints before each of our adhkar it holds, verbatim, matched by the dhikr's Arabic as its meaning is (scripts/ingest/islamhouse-hisn-build.py). Candidates for the printed-first rule (decision 410); not read by the app. `same`: closeness to the rule's own reading (data/dhikr-say-auto/Latn.json), for the reviewer. Built by scripts/ingest/bw34-readings.py from the staged text (outside git).",
+ "lang": "sv",
+ "source": {
+  "item": 2833377,
+  "url": "https://islamhouse.com/sv/books/2833377/",
+  "by": "islam.nu",
+  "file": "sv-hisnul-muslim.pdf",
+  "staged": "data/raw/staging-1.3/islamhouse-hisn/sv/sv-hisnul-muslim.pdf.txt"
+ },
+ "rows": {
+  "10904": {
+   "hadith": "10904",
+   "reading": "Allahumma bâ'id baynî wa bayna khatâyâya kamâ bâ'adta baynal-mashriqi walmaghrib, Allahumma naqqinî min khatâyâya kamâ yunaqqath-thawbul- abyadhu minad-danas, Allahum-maghsilnî min khatâyây, bith-thaldji walmâ´i walbarad.",
+   "line": 1227,
+   "page": 45,
+   "same": 0.88
+  },
+  "3104": {
+   "hadith": "3104",
+   "reading": "Allahumma bâ'id baynî wa bayna khatâyâya kamâ bâ'adta baynal-mashriqi walmaghrib, Allahumma naqqinî min khatâyâya kamâ yunaqqath-thawbul- abyadhu minad-danas, Allahum-maghsilnî min khatâyây, bith-thaldji walmâ´i walbarad.",
+   "line": 1227,
+   "page": 45,
+   "same": 0.89
+  },
+  "3492": {
+   "hadith": "3492",
+   "reading": "Zawwadakal-lâhut-taqwâ, wa ghafara thanbak, wa yassara lakal-khayra haythu mâ kunt.",
+   "line": 5051,
+   "page": 184,
+   "same": 0.93
+  },
+  "3504": {
+   "hadith": "3504",
+   "reading": "Bismillâh, tawakkaltu 'alâ-Allâhi, wa lâ hawla wa lâ quwwata illâ billâh.",
+   "line": 986,
+   "page": 36,
+   "same": 0.84
+  },
+  "5431": {
+   "hadith": "5431",
+   "reading": "Alhamdu lillâhil-lathî at'amanî hâthâ, wa razaqanîh, min ghayri hawlin minnî wa lâ quwwah.",
+   "line": 4479,
+   "page": 163,
+   "same": 0.85
+  },
+  "5473": {
+   "hadith": "5473",
+   "reading": "Allahumma innâ nadj'aluka fî nuhûrihim wa na'ûthu bika min shurûrihim.",
+   "line": 3544,
+   "page": 130,
+   "same": 0.85
+  },
+  "5884": {
+   "hadith": "5884",
+   "reading": "Allahummak-finî bihalâlika 'an harâmik, wa 'aghninî bifadhlika 'amman siwâk.",
+   "line": 3715,
+   "page": 136,
+   "same": 0.87
+  },
+  "65461": {
+   "hadith": "65461",
+   "reading": "Allahumma innî dhalamtu nafsî dhulman kathîra, wa lâ yaghfiruth-thunûba illâ Ant, faghfir lî maghfiratan min 'indik warhamnî innaka Antal- Ghafûrur-Rahîm.",
+   "line": 1823,
+   "page": 67
+  },
+  "65511": {
+   "hadith": "65511",
+   "reading": "Thahabadh-dhama wabtallatil-'urûq, wa thabatal- adjru inshâ´Allah.",
+   "line": 4399,
+   "page": 160,
+   "same": 0.83
+  },
+  "65527": {
+   "hadith": "65527",
+   "reading": "Allahumma sayyiban nâfi'an.",
+   "line": 4342,
+   "page": 158,
+   "same": 0.83
+  },
+  "8311": {
+   "hadith": "8311",
+   "reading": "Allahumma Rabba Djibrâîl, wa-Mîkâîl, wa-Isrâfîl fâtiras-samâwati wal ardh, 'âlimal-ghaybi washshahâdah, Anta tahkumu bayna 'ibâdika fîmâ kânû fîhi yakhtalifûn. Ihdinî limakh-tulifa fîhi minal-haqqi bi-ithnik, innaka tahdî man tashâ´u ilâ sirâtim-mustaqîm.",
+   "line": 1317,
+   "page": 48
+  },
+  "evening:6093": {
+   "hadith": "6093",
+   "reading": "Bismillâhil-lathî lâ yadhurru ma'as-mihi shay'un fil-ardhi wa lâ fis-samâ wa Huwas-Samî' ul-'Alîm.",
+   "line": 2675,
+   "page": 99,
+   "same": 0.83
+  },
+  "morning:5508": {
+   "hadith": "5508",
+   "reading": "SubhânAllahi wa bihamdih, 'adada khalqih, wa ridhâ nafsih, wa zinata 'arshih wa midâda kalimâtih.",
+   "line": 2848,
+   "page": 105,
+   "same": 0.9
+  },
+  "morning:6093": {
+   "hadith": "6093",
+   "reading": "Bismillâhil-lathî lâ yadhurru ma'as-mihi shay'un fil-ardhi wa lâ fis-samâ wa Huwas-Samî' ul-'Alîm.",
+   "line": 2675,
+   "page": 99,
+   "same": 0.83
+  },
+  "mq:calamity-0": {
+   "hadith": "65772",
+   "reading": "Innâ lillâhi wa innâ ilayhi râdji'ûn, Allahumma- djurni fî musîbatî wa akhliflî khayran minhâ.",
+   "line": 3974,
+   "page": 145,
+   "same": 0.81
+  },
+  "mq:clothes-0": {
+   "hadith": "66058",
+   "reading": "Allahumma lakal-hamdu Anta kasawtanîh, as´aluka min khayrihi wa khayri mâ suni'a lah, wa a'ûthu bika min sharrihi wa sharri ma suni'a lah.",
+   "line": 850,
+   "page": 31,
+   "same": 0.92
+  },
+  "mq:debt-0": {
+   "hadith": "5884",
+   "reading": "Allahummak-finî bihalâlika 'an harâmik, wa 'aghninî bifadhlika 'amman siwâk.",
+   "line": 3715,
+   "page": 136,
+   "same": 0.87
+  },
+  "mq:distress-1": {
+   "hadith": "65919",
+   "reading": "Lâ ilâha illâ Anta subhânaka innî kuntu minadh- dhâlimîn.",
+   "line": 3520,
+   "page": 129,
+   "same": 0.77
+  },
+  "mq:fasting-2": {
+   "hadith": "65511",
+   "reading": "Thahabadh-dhama wabtallatil-'urûq, wa thabatal- adjru inshâ´Allah.",
+   "line": 4399,
+   "page": 160,
+   "same": 0.83
+  },
+  "mq:fear-0": {
+   "hadith": "5473",
+   "reading": "Allahumma innâ nadj'aluka fî nuhûrihim wa na'ûthu bika min shurûrihim.",
+   "line": 3544,
+   "page": 130,
+   "same": 0.85
+  },
+  "mq:food-2": {
+   "hadith": "5431",
+   "reading": "Alhamdu lillâhil-lathî at'amanî hâthâ, wa razaqanîh, min ghayri hawlin minnî wa lâ quwwah.",
+   "line": 4479,
+   "page": 163,
+   "same": 0.85
+  },
+  "mq:home-1": {
+   "hadith": "3504",
+   "reading": "Bismillâh, tawakkaltu 'alâ-Allâhi, wa lâ hawla wa lâ quwwata illâ billâh.",
+   "line": 986,
+   "page": 36,
+   "same": 0.84
+  },
+  "mq:iftar-0": {
+   "hadith": "65511",
+   "reading": "Thahabadh-dhama wabtallatil-'urûq, wa thabatal- adjru inshâ´Allah.",
+   "line": 4399,
+   "page": 160,
+   "same": 0.83
+  },
+  "mq:marriage-0": {
+   "hadith": "65951",
+   "reading": "BârakAllahu lak, wa bâraka 'alayk, wa djama'a baynakumâ fî khayr.",
+   "line": 4634,
+   "page": 169,
+   "same": 0.87
+  },
+  "mq:pain-1": {
+   "hadith": "6018",
+   "reading": "A'ûthu billâhi wa qudratihi min sharri mâ adjidu wa uhâthir.",
+   "line": 5515,
+   "page": 201,
+   "same": 0.85
+  },
+  "mq:rain-0": {
+   "hadith": "65527",
+   "reading": "Allahumma sayyiban nâfi'an.",
+   "line": 4342,
+   "page": 158,
+   "same": 0.83
+  },
+  "mq:sick-0": {
+   "hadith": "6270",
+   "reading": "As´alullâhal-'Adhîma Rabbal-'arshil-'adhîm an yashfiyak.",
+   "line": 3872,
+   "page": 141,
+   "same": 0.82
+  },
+  "mq:sleep-0": {
+   "hadith": "65913",
+   "reading": "Bismika Allahumma amûtu wa ahyâ.",
+   "line": 3119,
+   "page": 115,
+   "same": 0.85
+  },
+  "mq:toilet-2": {
+   "hadith": "10046",
+   "reading": "Ghufrânak.",
+   "line": 921,
+   "page": 34,
+   "same": 0.89
+  }
+ }
+}
