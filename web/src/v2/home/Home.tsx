@@ -91,7 +91,9 @@ export function Home({ onStarter, children }: { onStarter: () => void; children?
         <a className="home-tile" href="/books" onClick={(e) => (e.preventDefault(), navigate('/books'))}>
           <span className="tile-glow tint-green" aria-hidden="true" />
           <span className="tile-in is-row">
-            <span className="tile-title">{lines(s.aqeedah)}</span>
+            {/* «المكتبة»: the tile opens every book the app quotes since library-34 (fixes-34, fix 3), named by the app's own
+                32-language word for it (t.navLibrary), so no new translation */}
+            <span className="tile-title">{t.navLibrary}</span>
             <span className="tile-icon">
               <IconBooks />
             </span>

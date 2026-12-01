@@ -64,7 +64,7 @@ test.describe('home (c01)', () => {
     // One filled button in the ask card (V2 rule 4).
     await expect(ask.locator('.ask-now')).toHaveCount(1)
     // The sections: «مسار البداية» one composition on the lapis since add-on 0072-add220 §3 (b2320fdde), then the two
-    // tiles «القرآن الكريم» and «مكتبة العقيدة»
+    // tiles «القرآن الكريم» and «المكتبة»
     await expect(page.locator('.home-sections > [data-testid="home-starter"]')).toHaveCount(1)
     await expect(page.locator('.home-sections > .home-tile')).toHaveCount(2)
     await expect(page.locator('.footer-marks')).toBeVisible()

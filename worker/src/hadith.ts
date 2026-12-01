@@ -8,7 +8,7 @@
 //                                         than Arabic, each hadith also carries `tr`, HadeethEnc's own row in it, for
 //                                         the meaning under the Arabic in the medium widget: decision 17, decisions-1.3)
 //   GET /api/hadith/:id/quiz?lang=xx   → { id, lang, questions }       (primary key (id, lang); hadith-quiz.ts)
-// Texts are returned as stored, never edited. Weak, mawdu and mixed rows come back with their class, so the page shows
+// Texts are returned as stored, never edited (one encoding fix on the way out for Sinhala, siDisplay; decision 418). Weak, mawdu and mixed rows come back with their class, so the page shows
 // their badge (rule 10, V2 §11); they are never the hadith of the day (tier 1 only).
 import dayConfig from './config/hadith-day.json'
 import dayExclude from './config/hadith-day-exclude.json'
@@ -95,19 +95,37 @@ const list = <T>(s: string | null): T[] => {
 /** The page of the hadith on HadeethEnc, in the row's language. */
 export const hadithUrl = (id: string, lang: string) => `https://hadeethenc.com/${lang}/browse/hadith/${id}`
 
+/** Sinhala's rakaransaya, as the display needs it (decision 418; fixes-34, fix 4): one HadeethEnc Sinhala row (8265,
+ *  its explanation) writes a stray zero-width joiner before the al-lakuna («න + ZWJ + ්»), which breaks the conjunct
+ *  in WebKit and Chromium. The joiner is dropped there, `([ක-ෆ])ZWJ(්)` → `$1$2`: an encoding fix, not wording, as
+ *  `clean()` does for data/hisn-meanings/si.json. Only on the way out, for a Sinhala row: D1 and data/processed keep
+ *  the source's text letter for letter. Every HadeethEnc row reaches a screen through here (toHadith, the same-topic
+ *  list, and the app's offline copy, which web/scripts/native-offline-gen.ts builds with these same functions). */
+const SI_ZWJ_LAKUNA = /([\u0D9A-\u0DC6])\u200D(\u0DCA)/g
+export function siDisplay(s: string, lang: string): string
+export function siDisplay(s: string | null, lang: string): string | null
+export function siDisplay(s: string | null, lang: string): string | null {
+  return lang === 'si' && s ? s.replace(SI_ZWJ_LAKUNA, '$1$2') : s
+}
+
 export function toHadith(r: Row): Hadith {
+  const si = <T extends string | null>(s: T) => siDisplay(s, r.lang) as T
   return {
     id: r.id,
     lang: r.lang,
-    title: r.title,
-    text: r.text,
-    intro: r.intro,
-    attribution: r.attribution,
-    grade: r.grade,
-    explanation: r.explanation,
-    hints: list<string>(r.hints).filter((h) => typeof h === 'string' && h.trim()),
-    words: list<{ word: string; meaning: string }>(r.words_meanings).filter((w) => w && typeof w.word === 'string'),
-    reference: r.reference,
+    title: si(r.title),
+    text: si(r.text),
+    intro: si(r.intro),
+    attribution: si(r.attribution),
+    grade: si(r.grade),
+    explanation: si(r.explanation),
+    hints: list<string>(r.hints)
+      .filter((h) => typeof h === 'string' && h.trim())
+      .map(si),
+    words: list<{ word: string; meaning: string }>(r.words_meanings)
+      .filter((w) => w && typeof w.word === 'string')
+      .map((w) => ({ ...w, word: si(w.word), meaning: typeof w.meaning === 'string' ? si(w.meaning) : w.meaning })),
+    reference: si(r.reference),
     categories: list<string | number>(r.categories).map(String),
     class: r.class,
     tier: r.tier,
@@ -278,7 +296,7 @@ export async function sameTopic(env: Env, id: string, lang = 'ar'): Promise<Hadi
   const trs = await env.DB.batch(items.map((x) => env.DB.prepare(`SELECT text FROM hadiths WHERE id = ? AND lang = ?`).bind(x.id, lang)))
   return items.map((x, k) => {
     const t = (trs[k].results as { text: string | null }[])[0]?.text
-    return t && t.trim() ? { ...x, tr: { lang, text: t } } : x
+    return t && t.trim() ? { ...x, tr: { lang, text: siDisplay(t, lang) } } : x
   })
 }
 

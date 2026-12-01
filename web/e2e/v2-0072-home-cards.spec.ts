@@ -49,8 +49,9 @@ const DEFAULT_ORDER = () => ['shortcuts', 'name', 'qudsi', 'ayah', 'hadith', 'sa
 /** EXPANDED's own order, a reader's saved one: kept, with «الحديث القدسي لليوم» right after «اسم الله لليوم» (add-on
  *  0072-add220 §2); «شاركهم الأجر» hidden. */
 const SAVED_ORDER = () => ['shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', 'qudsi', 'salaf']
-/** The reference build's words that Talal renamed since: «كتب العقيدة» → «مكتبة العقيدة» (add-on 0072-add220 §2). */
-const RENAMED = (line: string) => line.replace('كتبالعقيدة', 'مكتبةالعقيدة').replace('Books ofcreed', 'Library ofcreed')
+/** The reference build's words renamed since: «كتب العقيدة» → «مكتبة العقيدة» (add-on 0072-add220 §2) → «المكتبة», the
+ *  app's own word, once the tile opened every book (library-34; fixes-34, fix 3). */
+const RENAMED = (line: string) => line.replace('كتبالعقيدة', 'المكتبة').replace('Books ofcreed', 'Library')
 const COMBOS = [
   ['ar', 390],
   ['ar', 360],
