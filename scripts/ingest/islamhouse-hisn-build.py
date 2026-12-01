@@ -225,6 +225,7 @@ def lex_score(lang, t):
 USED = {}  # a paragraph's first line -> the lines it took (for the OCR confidence check)
 ALT = {}  # add-on 0072-add269: line -> engine B's reading, where it differs from the text's (engine A's)
 PENDING = {}  # add-on 0072-add269: lang -> dhikr key -> its OCR lines waiting on review
+REGIONS = {}  # add-on 0072-add269: page -> the boxes of the dhikr lines found on it
 
 
 def pdf_paras(cfg, lines, b, blocks_start, limit):
@@ -980,6 +981,9 @@ def build(lang, cfg, E, dump=False):
             # the whole dhikr back, and its lines go to the review queue
             idx = USED.get(j, [j])
             st = [ocr2[i] for i in idx if i < len(ocr2) and ocr2[i] and 'status' in ocr2[i]]
+            for x in st:
+                # the places of every dhikr's lines, for scripts/ingest/ocr-regions.py (engine B reads those parts)
+                REGIONS.setdefault(x['page'], []).append(x['box'])
             waiting = [x for x in st if x['status'] not in ('ok', 'verdict')]
             if not st or waiting:
                 misses['OCR lines waiting on review' if st else 'no OCR line'] += 1
@@ -1147,6 +1151,9 @@ if __name__ == '__main__':
             json.dump(sample, fh, ensure_ascii=False, indent=1); fh.write('\n')
         report['langs'][lang] = {'item': it['id'], 'file': cfg['file'], 'matched': len(rows), 'of': len(E), 'notTaken': dict(misses),
                                  'unmatched': sorted(e['key'] for e in E if e['key'] not in rows and e['key'] in AR_MAP)}
+    if os.environ.get('OCR2_REGIONS'):
+        with open(os.environ['OCR2_REGIONS'], 'w') as fh:
+            json.dump(REGIONS, fh)
     if not dump and OCR2:
         # add-on 0072-add269: the report, and for each language the adhkar whose lines wait on the review
         base = os.path.join(ROOT, 'relay/w1/0072-review-queue/add269')
