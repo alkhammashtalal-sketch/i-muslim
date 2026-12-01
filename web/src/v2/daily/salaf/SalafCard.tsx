@@ -10,6 +10,8 @@
 // (data/method2/web), the card shows too, in that language's words, with the Arabic saying always and its meaning
 // under it: HadeethEnc's own human words where it has the saying (card 35, attributed), else our translation marked
 // «ترجمة آلية». The Arabic card is unchanged, letter for letter.
+import { BookLink } from '../../../library/BookLink'
+import { bookIdOfShamela } from '../../../library/library-path'
 import { lazy, useMemo, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { IcShare } from '../../reading/icons'
@@ -68,7 +70,10 @@ export function SalafCardView({ card, onShare, onCards, tr }: { card: Card; onSh
       </blockquote>
       <p className="sl-sayer">{salafAttribution(card)}</p>
       <p className="sl-ref">
-        <span className="sl-source">{salafSource(card)}</span>
+        {/* The book in «المكتبة» (Talal 1 Dec 10:33, item 4). */}
+        <BookLink id={bookIdOfShamela(card.url)}>
+          <span className="sl-source">{salafSource(card)}</span>
+        </BookLink>
         <span aria-hidden="true"> · </span>
         <a className="sl-link" href={card.url} target="_blank" rel="noopener noreferrer">
           {SHAMELA}

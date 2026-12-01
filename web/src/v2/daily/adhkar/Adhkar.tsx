@@ -194,7 +194,7 @@ function FoldBody({ h }: { h: ToolHadith }) {
           {tr.text}
         </p>
       )}
-      <SourceLine name={s.hadithSource} detail={fill(s.hadithNo, { n: num(Number(h.id)) })} href={hadeethEncUrl(h.id, lang)}>
+      <SourceLine name={s.hadithSource} detail={fill(s.hadithNo, { n: num(Number(h.id)) })} href={hadeethEncUrl(h.id, lang)} book="hadeethenc">
         <p className="small">{h.version ? `${s.hadithSource} · ${h.version}` : s.hadithSource}</p>
       </SourceLine>
     </>

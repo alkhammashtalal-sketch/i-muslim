@@ -24,6 +24,8 @@
 // - The listen button (add-on 0072-add14, its own branch) in its two places: under the name, «استمع» to the name in its
 //   evidence ayah, and under the evidence ayah, its recitation (name-card-listen.tsx; `data-listen-slot`). Empty, and
 //   not drawn, while the button is not in the build or has nothing to say.
+import { BookLink } from '../../../library/BookLink'
+import { bookIdOfShamela, bookIdOfTitle } from '../../../library/library-path'
 import { Fragment, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode } from 'react'
 import type { PassageResponse, TafsirText } from '../../../../../shared/api'
 import { Mkp } from '../../../components/Ornaments'
@@ -387,7 +389,10 @@ function Quote({ q }: { q: NameQuote }) {
         <p className="nc-src">
           {/* The volume and page in Arabic-Indic digits in the Arabic interface (add-on 0072-add23 §4.5), and the star
               before the site: the line is Arabic in every interface (§4.4). */}
-          <span>{quoteSource(q, lang === 'ar')}</span>
+          {/* The book in «المكتبة» (Talal 1 Dec 10:33, item 4). */}
+          <BookLink id={bookIdOfTitle(q.book) ?? bookIdOfShamela(q.url)}>
+            <span>{quoteSource(q, lang === 'ar')}</span>
+          </BookLink>
           {site && (
             <span className="nc-src-site">
               <Sep />

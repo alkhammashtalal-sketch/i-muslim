@@ -7,7 +7,7 @@ import { libraryPath } from './library-path'
 import { LIB } from './strings-library'
 import './book-link.css'
 
-export function BookLink({ id, to, className, children }: { id: string | null | undefined; to?: string; className?: string; children: ReactNode }) {
+export function BookLink({ id, to, className, onGo, children }: { id: string | null | undefined; to?: string; className?: string; onGo?: () => void; children: ReactNode }) {
   const { lang } = useI18n()
   if (!id) return <>{children}</>
   const href = to ?? libraryPath(id)
@@ -15,6 +15,7 @@ export function BookLink({ id, to, className, children }: { id: string | null | 
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
     e.preventDefault()
     e.stopPropagation()
+    onGo?.()
     navigate(href)
   }
   return (

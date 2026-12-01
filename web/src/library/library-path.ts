@@ -54,3 +54,14 @@ export const bookIdOfSourceKey: Record<string, string> = {
   hadeethenc: 'hadeethenc',
   riyad: 'riyad',
 }
+
+const AQEEDAH: Record<string, string> = { usul: 'usul', shurut: 'shurut', qawaid: 'qawaid-arba', tawhid: 'tawhid' }
+/** The book of an «عن المصدر» sheet in «المكتبة»: its entry, or the passage in the book's reader where the app has
+ *  one (an aqeedah book's segment, `aqeedah:<book>:NNN`, at /book/<book>/<id>). */
+export function bookOfSource(source: string | null | undefined, name?: string, placeId?: string): { id: string; to?: string } | null {
+  if (!source) return null
+  const seg = placeId?.match(/^aqeedah:([a-z]{1,20}):/)
+  if (seg && AQEEDAH[seg[1]]) return { id: AQEEDAH[seg[1]], to: `/book/${seg[1]}/${placeId}` }
+  const id = bookIdOfTitle(name) ?? bookIdOfSourceKey[source] ?? null
+  return id ? { id } : null
+}

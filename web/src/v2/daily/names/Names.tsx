@@ -93,14 +93,14 @@ export function NameSheet({ n, onClose, suras }: { n: Name | null; onClose: () =
                       {ayah.text}
                     </p>
                   </div>
-                  <SourceLine name={s.mushafText} detail={s.ekfu} href={ayah.url} />
+                  <SourceLine name={s.mushafText} detail={s.ekfu} href={ayah.url} book="mushaf" />
                   {muyassar && (
                     <div style={{ borderTop: '1px solid var(--border)', paddingTop: 10 }}>
                       <p className="tool-label">{s.tafsirOfAyah}</p>
                       <p className="tool-tafsir" lang="ar" dir="rtl">
                         {muyassar.text}
                       </p>
-                      <SourceLine name={s.muyassar} detail={s.ekfu} href={muyassar.url} />
+                      <SourceLine name={s.muyassar} detail={s.ekfu} href={muyassar.url} book="muyassar" />
                     </div>
                   )}
                 </>
@@ -124,7 +124,7 @@ export function NameSheet({ n, onClose, suras }: { n: Name | null; onClose: () =
               {fill(s.bookRef, { r: n.book_reference })}
             </p>
           )}
-          <SourceLine name={s.bookName} detail={fill(s.bookPage, { p: pageLabel(n.page, num) })} href={n.url} />
+          <SourceLine name={s.bookName} detail={fill(s.bookPage, { p: pageLabel(n.page, num) })} href={n.url} book="qawaid-muthla" />
         </div>
       )}
     </Sheet>
@@ -215,7 +215,7 @@ export function Names() {
               </a>
             </blockquote>
           )}
-          <SourceLine name={s.bookName} detail={s.bookBy} href={names.book.url} />
+          <SourceLine name={s.bookName} detail={s.bookBy} href={names.book.url} book="qawaid-muthla" />
         </section>
         <div role="search">
           <input className="tool-field" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={s.searchName} aria-label={s.searchName} />

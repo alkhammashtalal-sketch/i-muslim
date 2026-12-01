@@ -2,6 +2,8 @@
 // (HadeethEnc's own, reply 0031-add16 §2), and the hadith block (the text in its gold frame, verbatim, with the
 // highlighted words; its grade and attribution as in HadeethEnc; the encyclopedia's translation for the other
 // languages; the source line). V2 rules 1, 4, 8.
+import { BookLink } from '../../library/BookLink'
+import { LIB } from '../../library/strings-library'
 import { useState, type ReactNode } from 'react'
 import { IconChevronBack } from '../../components/Icons'
 import { Sheet } from '../../components/Sheet'
@@ -39,8 +41,9 @@ export function ToolHead({ title, sub }: { title: string; sub?: string }) {
 
 /** One light line under each part (V2 rule 1); a tap opens «عن المصدر», where the link to the site lives. */
 /** `sep`: between the name and the detail, «·» by default; the name card gives «✦» beside Arabic-Indic digits (add-on 0072-add23 §4.4). */
-export function SourceLine({ name, detail, href, children, sep = '·' }: { name: string; detail?: string; href?: string; children?: ReactNode; sep?: string }) {
+export function SourceLine({ name, detail, href, children, sep = '·', book }: { name: string; detail?: string; href?: string; children?: ReactNode; sep?: string; book?: string | null }) {
   const { s } = useTools()
+  const { lang } = useI18n()
   const [open, setOpen] = useState(false)
   return (
     <>
@@ -57,6 +60,14 @@ export function SourceLine({ name, detail, href, children, sep = '·' }: { name:
             <a className="text-link" href={href} target="_blank" rel="noopener noreferrer">
               {s.openSource} ↗
             </a>
+          </p>
+        )}
+        {/* The book in «المكتبة» (Talal 1 Dec 10:33, item 4). */}
+        {book && (
+          <p>
+            <BookLink id={book} className="text-link" onGo={() => setOpen(false)}>
+              {LIB[lang].inLibrary}
+            </BookLink>
           </p>
         )}
       </Sheet>
