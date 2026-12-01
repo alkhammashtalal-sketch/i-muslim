@@ -51,7 +51,7 @@ const DEFAULT_ORDER = () => ['shortcuts', 'name', 'qudsi', 'ayah', 'hadith', 'sa
 const SAVED_ORDER = () => ['shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', 'qudsi', 'salaf']
 /** The reference build's words renamed since: «كتب العقيدة» → «مكتبة العقيدة» (add-on 0072-add220 §2) → «المكتبة», the
  *  app's own word, once the tile opened every book (library-34; fixes-34, fix 3). */
-const RENAMED = (line: string) => line.replace('كتبالعقيدة', 'المكتبة').replace('Books ofcreed', 'Library')
+const RENAMED = (line: string) => line.replace(/م?كتبة?العقيدة/, 'المكتبة').replace(/(Books|Library) ofcreed/, 'Library')
 const COMBOS = [
   ['ar', 390],
   ['ar', 360],
