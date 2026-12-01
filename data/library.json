@@ -1,0 +1,2102 @@
+{
+ "_about": "Every book the app quotes (Talal 1 Dec 10:33, item 4), written by scripts/library/library-build.mjs: its title, author and link, the in-app path where we hold its text (`reader`), and its editions in other languages as the files the app took its texts from record them. Shown by web/src/library/Library.tsx; every source line links here (web/src/library/BookLink.tsx). Inventory: relay/w1/0072-review-queue/library/inventory.md.",
+ "groups": [
+  "quran",
+  "hadith",
+  "adhkar",
+  "names",
+  "aqeedah",
+  "salaf",
+  "translations",
+  "pron"
+ ],
+ "books": [
+  {
+   "id": "mushaf",
+   "group": "quran",
+   "title": {
+    "ar": "المصحف الشريف",
+    "en": "The Noble Quran"
+   },
+   "author": {
+    "ar": "نص مصحف المدينة النبوية، رواية حفص عن عاصم",
+    "en": "The Madinah Mushaf text, Hafs from Asim"
+   },
+   "publisher": {
+    "ar": "جامعة الملك سعود، مشروع آيات؛ ومجمع الملك فهد لطباعة المصحف الشريف",
+    "en": "King Saud University, the Ayat project; King Fahd Complex for the Printing of the Holy Quran"
+   },
+   "url": "https://quran.ksu.edu.sa/",
+   "reader": "/quran",
+   "uses": [
+    "quran"
+   ],
+   "editions": []
+  },
+  {
+   "id": "muyassar",
+   "group": "quran",
+   "title": {
+    "ar": "التفسير الميسر",
+    "en": "At-Tafsir al-Muyassar"
+   },
+   "author": {
+    "ar": "نخبة من العلماء",
+    "en": "A group of scholars"
+   },
+   "publisher": {
+    "ar": "مجمع الملك فهد لطباعة المصحف الشريف، عبر مشروع آيات",
+    "en": "King Fahd Complex, via the Ayat project"
+   },
+   "url": "https://quran.ksu.edu.sa/tafseer/muyassar/sura1-aya1.html",
+   "reader": "/quran",
+   "uses": [
+    "tafsir"
+   ],
+   "editions": []
+  },
+  {
+   "id": "saadi",
+   "group": "quran",
+   "title": {
+    "ar": "تيسير الكريم الرحمن في تفسير كلام المنان",
+    "en": "Taysir al-Karim ar-Rahman (Tafsir as-Saʿdi)"
+   },
+   "author": {
+    "ar": "عبد الرحمن بن ناصر السعدي",
+    "en": "Abd ar-Rahman ibn Nasir as-Saʿdi"
+   },
+   "publisher": {
+    "ar": "مشروع آيات، جامعة الملك سعود",
+    "en": "The Ayat project, King Saud University"
+   },
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya1.html",
+   "reader": "/quran",
+   "editions": [
+    {
+     "lang": "fa",
+     "title": "persian_saadi",
+     "url": "https://quranenc.com/en/browse/persian_saadi"
+    },
+    {
+     "lang": "id",
+     "title": "indonesian_saadi",
+     "url": "https://quranenc.com/en/browse/indonesian_saadi"
+    },
+    {
+     "lang": "ru",
+     "title": "russian_saadi",
+     "url": "https://quranenc.com/en/browse/russian_saadi"
+    },
+    {
+     "lang": "sw",
+     "title": "swahili_saadi",
+     "url": "https://quranenc.com/en/browse/swahili_saadi"
+    },
+    {
+     "lang": "tr",
+     "title": "turkish_saadi",
+     "url": "https://quranenc.com/en/browse/turkish_saadi"
+    },
+    {
+     "lang": "zh",
+     "title": "chinese_saadi",
+     "url": "https://quranenc.com/en/browse/chinese_saadi"
+    }
+   ],
+   "uses": [
+    "tafsir",
+    "names"
+   ]
+  },
+  {
+   "id": "katheer",
+   "group": "quran",
+   "title": {
+    "ar": "تفسير القرآن العظيم",
+    "en": "Tafsir al-Quran al-ʿAzim (Tafsir Ibn Kathir)"
+   },
+   "author": {
+    "ar": "ابن كثير",
+    "en": "Ibn Kathir"
+   },
+   "publisher": {
+    "ar": "مشروع آيات، جامعة الملك سعود",
+    "en": "The Ayat project, King Saud University"
+   },
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya1.html",
+   "reader": "/quran",
+   "editions": [
+    {
+     "lang": "en",
+     "title": "Ibn Kathir (Abridged)",
+     "by": "Quran Foundation",
+     "url": "https://quran.com/1:1/tafsirs/en-tafisr-ibn-kathir"
+    }
+   ],
+   "uses": [
+    "tafsir",
+    "names"
+   ]
+  },
+  {
+   "id": "tabari",
+   "group": "quran",
+   "title": {
+    "ar": "جامع البيان عن تأويل آي القرآن",
+    "en": "Jamiʿ al-Bayan (Tafsir at-Tabari)"
+   },
+   "author": {
+    "ar": "ابن جرير الطبري",
+    "en": "Ibn Jarir at-Tabari"
+   },
+   "publisher": {
+    "ar": "مشروع آيات، جامعة الملك سعود",
+    "en": "The Ayat project, King Saud University"
+   },
+   "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura1-aya1.html",
+   "uses": [
+    "names"
+   ],
+   "editions": []
+  },
+  {
+   "id": "mukhtasar",
+   "group": "quran",
+   "title": {
+    "ar": "المختصر في تفسير القرآن الكريم",
+    "en": "Al-Mukhtasar in the Tafsir of the Noble Quran"
+   },
+   "author": {
+    "ar": "مركز تفسير للدراسات القرآنية",
+    "en": "Tafsir Center for Quranic Studies"
+   },
+   "publisher": {
+    "ar": "موسوعة القرآن الكريم",
+    "en": "The Noble Quran Encyclopedia"
+   },
+   "url": "https://quranenc.com/ar/browse/arabic_mokhtasar",
+   "editions": [
+    {
+     "lang": "id",
+     "title": "indonesian_mokhtasar",
+     "url": "https://quranenc.com/en/browse/indonesian_mokhtasar"
+    },
+    {
+     "lang": "tr",
+     "title": "turkish_mokhtasar",
+     "url": "https://quranenc.com/en/browse/turkish_mokhtasar"
+    },
+    {
+     "lang": "fr",
+     "title": "french_mokhtasar",
+     "url": "https://quranenc.com/en/browse/french_mokhtasar"
+    },
+    {
+     "lang": "es",
+     "title": "spanish_mokhtasar",
+     "url": "https://quranenc.com/en/browse/spanish_mokhtasar"
+    },
+    {
+     "lang": "hi",
+     "title": "hindi_mokhtasar",
+     "url": "https://quranenc.com/en/browse/hindi_mokhtasar"
+    },
+    {
+     "lang": "fa",
+     "title": "persian_mokhtasar",
+     "url": "https://quranenc.com/en/browse/persian_mokhtasar"
+    },
+    {
+     "lang": "zh",
+     "title": "chinese_mokhtasar",
+     "url": "https://quranenc.com/en/browse/chinese_mokhtasar"
+    },
+    {
+     "lang": "ps",
+     "title": "pashto_mokhtasar",
+     "url": "https://quranenc.com/en/browse/pashto_mokhtasar"
+    },
+    {
+     "lang": "uz",
+     "title": "uzbek_mokhtasar",
+     "url": "https://quranenc.com/en/browse/uzbek_mokhtasar"
+    },
+    {
+     "lang": "bs",
+     "title": "bosnian_mokhtasar",
+     "url": "https://quranenc.com/en/browse/bosnian_mokhtasar"
+    },
+    {
+     "lang": "tl",
+     "title": "tagalog_mokhtasar",
+     "url": "https://quranenc.com/en/browse/tagalog_mokhtasar"
+    },
+    {
+     "lang": "ta",
+     "title": "tamil_mokhtasar",
+     "url": "https://quranenc.com/en/browse/tamil_mokhtasar"
+    },
+    {
+     "lang": "ml",
+     "title": "malayalam_mokhtasar",
+     "url": "https://quranenc.com/en/browse/malayalam_mokhtasar"
+    },
+    {
+     "lang": "ku",
+     "title": "kurdish_mokhtasar",
+     "url": "https://quranenc.com/en/browse/kurdish_mokhtasar"
+    },
+    {
+     "lang": "th",
+     "title": "thai_mokhtasar",
+     "url": "https://quranenc.com/en/browse/thai_mokhtasar"
+    },
+    {
+     "lang": "vi",
+     "title": "vietnamese_mokhtasar",
+     "url": "https://quranenc.com/en/browse/vietnamese_mokhtasar"
+    },
+    {
+     "lang": "ja",
+     "title": "japanese_mokhtasar",
+     "url": "https://quranenc.com/en/browse/japanese_mokhtasar"
+    },
+    {
+     "lang": "it",
+     "title": "italian_mokhtasar",
+     "url": "https://quranenc.com/en/browse/italian_mokhtasar"
+    },
+    {
+     "lang": "az",
+     "title": "azeri_mokhtasar",
+     "url": "https://quranenc.com/en/browse/azeri_mokhtasar"
+    }
+   ],
+   "uses": [
+    "explain"
+   ]
+  },
+  {
+   "id": "tuhfa",
+   "group": "quran",
+   "title": {
+    "ar": "تحفة الأطفال والغلمان في تجويد القرآن",
+    "en": "Tuhfat al-Atfal"
+   },
+   "author": {
+    "ar": "سليمان بن حسين الجمزوري",
+    "en": "Sulayman al-Jamzuri"
+   },
+   "publisher": {
+    "ar": "المكتبة الشاملة",
+    "en": "Al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/9632",
+   "uses": [
+    "lessons"
+   ],
+   "editions": []
+  },
+  {
+   "id": "tajweed-ih",
+   "group": "quran",
+   "title": {
+    "ar": "كتب التجويد المترجمة",
+    "en": "Tajweed books in translation"
+   },
+   "author": {
+    "ar": "لكل كتاب مؤلفه ومترجمه",
+    "en": "Each book by its author and translator"
+   },
+   "publisher": {
+    "ar": "IslamHouse.com",
+    "en": "IslamHouse.com"
+   },
+   "url": "https://islamhouse.com/ar/category/152181/",
+   "editions": [
+    {
+     "lang": "en",
+     "title": "IslamHouse 2828018",
+     "url": "https://islamhouse.com/en/books/2828018/"
+    },
+    {
+     "lang": "en",
+     "title": "IslamHouse 396784",
+     "url": "https://islamhouse.com/en/books/396784/"
+    },
+    {
+     "lang": "en",
+     "title": "IslamHouse 178975",
+     "url": "https://islamhouse.com/en/books/178975/"
+    },
+    {
+     "lang": "ur",
+     "title": "IslamHouse 252115",
+     "url": "https://islamhouse.com/ur/books/252115/"
+    },
+    {
+     "lang": "id",
+     "title": "IslamHouse 99489",
+     "url": "https://islamhouse.com/id/books/99489/"
+    },
+    {
+     "lang": "ms",
+     "title": "IslamHouse 2829096",
+     "url": "https://islamhouse.com/ms/books/2829096/"
+    },
+    {
+     "lang": "tr",
+     "title": "IslamHouse 144106",
+     "url": "https://islamhouse.com/tr/books/144106/"
+    },
+    {
+     "lang": "fr",
+     "title": "IslamHouse 377519",
+     "url": "https://islamhouse.com/fr/books/377519/"
+    },
+    {
+     "lang": "fr",
+     "title": "IslamHouse 327124",
+     "url": "https://islamhouse.com/fr/books/327124/"
+    },
+    {
+     "lang": "es",
+     "title": "IslamHouse 2843491",
+     "url": "https://islamhouse.com/es/books/2843491/"
+    },
+    {
+     "lang": "es",
+     "title": "IslamHouse 314960",
+     "url": "https://islamhouse.com/es/books/314960/"
+    },
+    {
+     "lang": "bn",
+     "title": "IslamHouse 899830",
+     "url": "https://islamhouse.com/bn/books/899830/"
+    },
+    {
+     "lang": "bn",
+     "title": "IslamHouse 2828614",
+     "url": "https://islamhouse.com/bn/books/2828614/"
+    },
+    {
+     "lang": "bn",
+     "title": "IslamHouse 373482",
+     "url": "https://islamhouse.com/bn/books/373482/"
+    },
+    {
+     "lang": "bn",
+     "title": "IslamHouse 172432",
+     "url": "https://islamhouse.com/bn/books/172432/"
+    },
+    {
+     "lang": "hi",
+     "title": "IslamHouse 340030",
+     "url": "https://islamhouse.com/hi/books/340030/"
+    }
+   ],
+   "uses": [
+    "lessons"
+   ]
+  },
+  {
+   "id": "hadeethenc",
+   "group": "hadith",
+   "title": {
+    "ar": "موسوعة الأحاديث النبوية المترجمة",
+    "en": "Encyclopedia of Translated Prophetic Hadiths"
+   },
+   "author": {
+    "ar": "مركز رواد الترجمة",
+    "en": "Rowad Translation Center"
+   },
+   "publisher": {
+    "ar": "hadeethenc.com",
+    "en": "hadeethenc.com"
+   },
+   "url": "https://hadeethenc.com/",
+   "editions": [
+    {
+     "lang": "en",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/en/home"
+    },
+    {
+     "lang": "fr",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/fr/home"
+    },
+    {
+     "lang": "es",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/es/home"
+    },
+    {
+     "lang": "tr",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/tr/home"
+    },
+    {
+     "lang": "id",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/id/home"
+    },
+    {
+     "lang": "ur",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ur/home"
+    },
+    {
+     "lang": "hi",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/hi/home"
+    },
+    {
+     "lang": "fa",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/fa/home"
+    },
+    {
+     "lang": "ps",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ps/home"
+    },
+    {
+     "lang": "ug",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ug/home"
+    },
+    {
+     "lang": "ku",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ku/home"
+    },
+    {
+     "lang": "zh",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/zh/home"
+    },
+    {
+     "lang": "ta",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ta/home"
+    },
+    {
+     "lang": "ml",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ml/home"
+    },
+    {
+     "lang": "ff",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ff/home"
+    },
+    {
+     "lang": "ja",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ja/home"
+    },
+    {
+     "lang": "vi",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/vi/home"
+    },
+    {
+     "lang": "th",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/th/home"
+    },
+    {
+     "lang": "km",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/km/home"
+    },
+    {
+     "lang": "tl",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/tl/home"
+    },
+    {
+     "lang": "bs",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/bs/home"
+    },
+    {
+     "lang": "sr",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/sr/home"
+    },
+    {
+     "lang": "az",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/az/home"
+    },
+    {
+     "lang": "uz",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/uz/home"
+    },
+    {
+     "lang": "ky",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ky/home"
+    },
+    {
+     "lang": "si",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/si/home"
+    },
+    {
+     "lang": "te",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/te/home"
+    },
+    {
+     "lang": "as",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/as/home"
+    },
+    {
+     "lang": "bn",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/bn/home"
+    },
+    {
+     "lang": "ms",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ms/home"
+    },
+    {
+     "lang": "ak",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ak/home"
+    },
+    {
+     "lang": "am",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/am/home"
+    },
+    {
+     "lang": "de",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/de/home"
+    },
+    {
+     "lang": "gu",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/gu/home"
+    },
+    {
+     "lang": "ha",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ha/home"
+    },
+    {
+     "lang": "kn",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/kn/home"
+    },
+    {
+     "lang": "ln",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ln/home"
+    },
+    {
+     "lang": "lt",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/lt/home"
+    },
+    {
+     "lang": "mk",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/mk/home"
+    },
+    {
+     "lang": "mos",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/mos/home"
+    },
+    {
+     "lang": "nl",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/nl/home"
+    },
+    {
+     "lang": "om",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/om/home"
+    },
+    {
+     "lang": "pa",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/pa/home"
+    },
+    {
+     "lang": "pt",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/pt/home"
+    },
+    {
+     "lang": "rn",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/rn/home"
+    },
+    {
+     "lang": "ro",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ro/home"
+    },
+    {
+     "lang": "rw",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/rw/home"
+    },
+    {
+     "lang": "so",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/so/home"
+    },
+    {
+     "lang": "sq",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/sq/home"
+    },
+    {
+     "lang": "sv",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/sv/home"
+    },
+    {
+     "lang": "sw",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/sw/home"
+    },
+    {
+     "lang": "tg",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/tg/home"
+    },
+    {
+     "lang": "yo",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/yo/home"
+    },
+    {
+     "lang": "ru",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/ru/home"
+    },
+    {
+     "lang": "it",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/it/home"
+    },
+    {
+     "lang": "yao",
+     "title": "HadeethEnc",
+     "url": "https://hadeethenc.com/yao/home"
+    }
+   ],
+   "uses": [
+    "hadith",
+    "answers",
+    "adhkar",
+    "names"
+   ]
+  },
+  {
+   "id": "riyad",
+   "group": "hadith",
+   "title": {
+    "ar": "رياض الصالحين",
+    "en": "Riyad as-Salihin"
+   },
+   "author": {
+    "ar": "يحيى بن شرف النووي",
+    "en": "Imam an-Nawawi"
+   },
+   "publisher": {
+    "ar": "IslamHouse.com",
+    "en": "IslamHouse.com"
+   },
+   "url": "https://islamhouse.com/ar/books/111275/",
+   "reader": "/today/riyad",
+   "editions": [
+    {
+     "lang": "en",
+     "title": "Gardens of the Righteous",
+     "url": "https://islamhouse.com/en/books/290639/",
+     "file": "https://d1.islamhouse.com/data/en/ih_books/single/en_Riyad_us_Saliheen.pdf"
+    },
+    {
+     "lang": "fa",
+     "title": "ترجمه فارسی ریاض الصالحین",
+     "by": "سایت عقیده www.aqeedeh.com",
+     "url": "https://islamhouse.com/fa/books/255798/",
+     "file": "https://d1.islamhouse.com/data/fa/ih_books/chain/fa_Riyad_AlSaliheen/fa_01_reyaz_al_saleheen_Hewari_nasab.doc"
+    },
+    {
+     "lang": "tr",
+     "title": "Riyazus-Salihin",
+     "url": "https://islamhouse.com/tr/books/900/",
+     "file": "https://d1.islamhouse.com/data/tr/ih_books/single/tk_Riad_righteous.doc"
+    }
+   ],
+   "uses": [
+    "hadith",
+    "answers",
+    "cards"
+   ]
+  },
+  {
+   "id": "forty",
+   "group": "hadith",
+   "title": {
+    "ar": "الأربعون النووية",
+    "en": "An-Nawawi’s Forty Hadith"
+   },
+   "author": {
+    "ar": "يحيى بن شرف النووي",
+    "en": "Imam an-Nawawi"
+   },
+   "publisher": {
+    "ar": "IslamHouse.com",
+    "en": "IslamHouse.com"
+   },
+   "url": "https://islamhouse.com/ar/books/340528/",
+   "reader": "/today/forty",
+   "editions": [
+    {
+     "lang": "bn",
+     "title": "আন্‌-নওয়াবীর চল্লিশ হাদীস",
+     "by": "নিযামুদ্দীন মোল্লা",
+     "url": "https://islamhouse.com/bn/books/340528/",
+     "file": "https://d1.islamhouse.com/data/bn/ih_books/single/bn_an_nawawir_40_hadith.doc"
+    },
+    {
+     "lang": "de",
+     "title": "Fassung der Vierzig An-Nawawiyyah (Aḥādīth) und den zusätzlichen acht Aḥādīth von Ibn Rajab",
+     "by": "Abu Suleyman",
+     "url": "https://islamhouse.com/de/books/2828850/",
+     "file": "https://d1.islamhouse.com/data/de/ih_books/single/de-40-annawawy-und-ahadith-von-ibn-rajab.docx"
+    },
+    {
+     "lang": "fa",
+     "title": "چهل حدیث نبوی - اربعین نووی",
+     "by": "اسحاق بن عبدالله دبيرى العوضى",
+     "url": "https://islamhouse.com/fa/books/665/",
+     "file": "https://d1.islamhouse.com/data/fa/ih_books/single4/fa_forty_Hadith_nawawi.docx"
+    },
+    {
+     "lang": "ru",
+     "title": "Сорок хадисов имама ан-Навави",
+     "url": "https://islamhouse.com/ru/books/2834298/",
+     "file": "https://d1.islamhouse.com/data/ru/ih_books/single/ru-40-nawawee.doc"
+    },
+    {
+     "lang": "ta",
+     "title": "அல்அர்பவூன அந்நவ்விய்யா",
+     "by": "முஹம்மத் இம்தியாஸ்",
+     "url": "https://islamhouse.com/ta/books/733334/",
+     "file": "https://d1.islamhouse.com/data/ta/ih_books/single/ta_the_forty_hadith.doc"
+    },
+    {
+     "lang": "th",
+     "title": "40 หะดีษอิมามอัน-นะวะวีย์",
+     "by": "ฟัยซอล อับดุลฮาดี",
+     "url": "https://islamhouse.com/th/books/292014/",
+     "file": "https://d1.islamhouse.com/data/th/ih_books/th_40_hadis_annawawi.doc"
+    },
+    {
+     "lang": "tr",
+     "title": "Nevevi Kırk Hadis",
+     "url": "https://islamhouse.com/tr/books/69068/",
+     "file": "https://d1.islamhouse.com/data/tr/ih_books/single/tr-40-hadis-imam-nevevi.pdf"
+    }
+   ],
+   "uses": [
+    "hifz"
+   ]
+  },
+  {
+   "id": "bulugh",
+   "group": "hadith",
+   "title": {
+    "ar": "بلوغ المرام من أدلة الأحكام",
+    "en": "Bulugh al-Maram"
+   },
+   "author": {
+    "ar": "ابن حجر العسقلاني",
+    "en": "Ibn Hajar al-ʿAsqalani"
+   },
+   "publisher": {
+    "ar": "IslamHouse.com",
+    "en": "IslamHouse.com"
+   },
+   "url": "https://islamhouse.com/fa/books/255802/",
+   "editions": [
+    {
+     "lang": "fa",
+     "title": "بلوغ المرام من أدلة الأحکام",
+     "by": "حسین تاجی گله داری",
+     "url": "https://islamhouse.com/fa/books/255802/",
+     "file": "https://d1.islamhouse.com/data/fa/ih_books/single/fa_bologh_almaram.pdf"
+    }
+   ],
+   "uses": [
+    "hadith"
+   ]
+  },
+  {
+   "id": "qudsi",
+   "group": "hadith",
+   "title": {
+    "ar": "الصحيح المسند من الأحاديث القدسية",
+    "en": "As-Sahih al-Musnad min al-Ahadith al-Qudsiyya"
+   },
+   "author": {
+    "ar": "مصطفى العدوي",
+    "en": "Mustafa al-ʿAdawi"
+   },
+   "publisher": {
+    "ar": "دار الصحابة للتراث، عبر المكتبة الشاملة",
+    "en": "Dar as-Sahaba, via al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/9230",
+   "reader": "/today/qudsi/1",
+   "uses": [
+    "qudsi"
+   ],
+   "editions": []
+  },
+  {
+   "id": "hisn",
+   "group": "adhkar",
+   "title": {
+    "ar": "حصن المسلم من أذكار الكتاب والسنة",
+    "en": "Fortress of the Muslim (Hisn al-Muslim)"
+   },
+   "author": {
+    "ar": "سعيد بن علي بن وهف القحطاني",
+    "en": "Saʿid ibn ʿAli ibn Wahf al-Qahtani"
+   },
+   "publisher": {
+    "ar": "موقع المؤلف وIslamHouse.com",
+    "en": "The author’s site and IslamHouse.com"
+   },
+   "url": "https://binwahaf.com/",
+   "reader": "/today/adhkar",
+   "editions": [
+    {
+     "lang": "aa",
+     "title": "cisnul muslim kitaaba",
+     "by": "daqwata kee tawqiyat catotta abah yan maktabaay rabwa xiqsittek madabah yan",
+     "url": "https://islamhouse.com/aa/books/886880/",
+     "file": "https://d1.islamhouse.com/data/aa/ih_books/single/aa_hesn_Almoslem.pdf"
+    },
+    {
+     "lang": "am",
+     "title": "የሙስሊም ምሽግ ከቁርኣንና ሐዲሥ የተውጣጡ ዚክሮች",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/am/books/2846941/",
+     "file": "https://d1.islamhouse.com/data/am/ih_books/single/risala_am_hisnulmuslim.pdf"
+    },
+    {
+     "lang": "az",
+     "title": "Müsəlmanın qalası",
+     "by": "Əlixan Musayev",
+     "url": "https://islamhouse.com/az/books/43365/",
+     "file": "https://d1.islamhouse.com/data/az/ih_books/parts/Musalmanin_qalas/az_Musalmanin_qalas2.doc"
+    },
+    {
+     "lang": "bn",
+     "title": "কুরআন-সুন্নাহ’র যিকির সংবলিত হিসনুল মুসলিম [মুসলিমের দুর্গ]",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/bn/books/2842275/",
+     "file": "https://d1.islamhouse.com/data/bn/ih_books/single/risala_bn_hisn_almuslim.pdf"
+    },
+    {
+     "lang": "bs",
+     "title": "Hisnul-Muslimi ( zaštita svakog muslimana )",
+     "by": "Pomoćni ured za islamsko misionarstvo - Rebva",
+     "url": "https://islamhouse.com/bs/books/47933/",
+     "file": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.doc"
+    },
+    {
+     "lang": "de",
+     "title": "Hisnul Muslim – Bittgebete aus dem Qur’an und der Sunnah",
+     "by": "Ministerium für islamische Angelegenheiten, Stiftungen, Da’wa und Rechtweisung",
+     "url": "https://islamhouse.com/de/books/247027/",
+     "file": "https://d1.islamhouse.com/data/de/ih_books/single/de_Hisnul_ElMuslim.pdf"
+    },
+    {
+     "lang": "en",
+     "title": "Hisn Al-Muslim  (Fortress of the Muslim) Supplications from the Qur’an and Sunnah",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/en/books/2846907/",
+     "file": "https://d1.islamhouse.com/data/en/ih_books/single/risala_en_hisnulmuslim.pdf"
+    },
+    {
+     "lang": "es",
+     "title": "La fortaleza del musulmán: súplicas del Corán y la Sunnah",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/es/books/2846934/",
+     "file": "https://d1.islamhouse.com/data/es/ih_books/single/risala_es_hisnul_muslim.pdf"
+    },
+    {
+     "lang": "fa",
+     "title": "پناهگاه مسلمان [ حصن المسلم ]",
+     "by": "یونس یزدان پرست",
+     "url": "https://islamhouse.com/fa/books/647/",
+     "file": "https://d1.islamhouse.com/data/fa/ih_books/single/fa_hisn_muslim.docx"
+    },
+    {
+     "lang": "fr",
+     "title": "La Citadelle du Musulman, issue des invocations du Coran et de la Tradition Prophétique",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/fr/books/2846930/",
+     "file": "https://d1.islamhouse.com/data/fr/ih_books/single/risala_fr_hisnulmuslim.pdf"
+    },
+    {
+     "lang": "gu",
+     "title": "હિસનુલ્ મુસ્લિમ",
+     "url": "https://islamhouse.com/gu/books/2836845/",
+     "file": "https://d1.islamhouse.com/data/gu/ih_books/single/gu-hisn-almuslim.docx"
+    },
+    {
+     "lang": "ha",
+     "title": "garkuwan musulmi",
+     "url": "https://islamhouse.com/ha/books/2781708/",
+     "file": "https://d1.islamhouse.com/data/ha/ih_books/single/ha_garkuwan_musulmi.docx"
+    },
+    {
+     "lang": "hi",
+     "title": "हिस्नुल्-मुस्लिम (कुरान एवं हदीस की दुआएं)",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/hi/books/2842335/",
+     "file": "https://d1.islamhouse.com/data/hi/ih_books/single/risala_hi_hisnul-muslim_4.0.pdf"
+    },
+    {
+     "lang": "id",
+     "title": "ḤIṢNUL MUSLIM KUMPULAN ZIKIR DARI AL-QUR`AN DAN SUNNAH",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/id/books/2846946/",
+     "file": "https://d1.islamhouse.com/data/id/ih_books/single/risala_id_hisnulmuslim.pdf"
+    },
+    {
+     "lang": "ilp",
+     "title": "KOTA O MUSLIM",
+     "by": "لجنة الترجمة بجمعية الوقف الإسلامي في الفلبين",
+     "url": "https://islamhouse.com/ilp/books/2332/",
+     "file": "https://d1.islamhouse.com/data/ilp/ih_books/single/ir_Hisnul_Muslim.doc"
+    },
+    {
+     "lang": "it",
+     "title": "La fortezza del Musulmano-Raccolta di invocazioni tratte dal Qur'an e dalla Sunnahh",
+     "url": "https://islamhouse.com/it/books/2829400/",
+     "file": "https://d1.islamhouse.com/data/it/ih_books/single/it-fortezza-del-musulmano-finale.docx"
+    },
+    {
+     "lang": "ja",
+     "title": "ムスリムの砦",
+     "by": "サイード佐藤",
+     "url": "https://islamhouse.com/ja/books/45218/",
+     "file": "https://d1.islamhouse.com/data/ja/ih_books/single/ja_Hisn_Almuslim.pdf"
+    },
+    {
+     "lang": "kbd",
+     "title": "МУСЛЪЫМЭНЫМ И БЫДАПIЭ",
+     "url": "https://islamhouse.com/kbd/books/196561/",
+     "file": "https://d1.islamhouse.com/data/kbd/ih_books/single/ci_hisn_muslim.doc"
+    },
+    {
+     "lang": "ko",
+     "title": "히스눌무쓸림 (무슬림의 요새) 꾸란과 쑨나(하디스)에 근거한 하나님을 떠올리는 방법",
+     "url": "https://islamhouse.com/ko/books/2839838/",
+     "file": "https://d1.islamhouse.com/data/ko/ih_books/single/ko-hisn-almuslim-in-korean.pdf"
+    },
+    {
+     "lang": "ky",
+     "title": "Мусулман Коргону",
+     "by": "Шамсуддин Абдыкалык уулу",
+     "url": "https://islamhouse.com/ky/books/191619/",
+     "file": "https://d1.islamhouse.com/data/ky/ih_books/single/ky-hisn-almuslim.docx"
+    },
+    {
+     "lang": "lg",
+     "title": "EKIGO KY’OMUSIRAAMU",
+     "url": "https://islamhouse.com/lg/books/1594/",
+     "file": "https://d1.islamhouse.com/data/lg/ih_books/single/lg_hisn_muslim.pdf"
+    },
+    {
+     "lang": "mk",
+     "title": "Хиснул-Муслим: Заштита на муслиманот со зикрови од Куранот и Сунетот",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/mk/books/2846947/",
+     "file": "https://d1.islamhouse.com/data/mk/ih_books/single/risala_mk_hisnulmusim.pdf"
+    },
+    {
+     "lang": "ml",
+     "title": "മുസ്ലിമിന്‍റെ രക്ഷാകവചം (ദുആകള്‍, ദിക്‌റുകള്‍)",
+     "by": "മുഹ്’യുദ്ദീന്‍ ഫൈസി, തരിയോട്",
+     "url": "https://islamhouse.com/ml/books/1083/",
+     "file": "https://d1.islamhouse.com/data/ml/ih_books/single/ml_Muslim_bastion.pdf"
+    },
+    {
+     "lang": "ms",
+     "title": "Perisai Muslim Himpunan doa dan zikir dari Al-Quran dan As-Sunnah",
+     "by": "Abdul Basit Bin Abdul Rahman",
+     "url": "https://islamhouse.com/ms/books/1121/",
+     "file": "https://d1.islamhouse.com/data/ms/ih_books/single/ms-invocations.pdf"
+    },
+    {
+     "lang": "nl",
+     "title": "Hiesn moslim de adhkar(gedenkingen) uit de Koran en de Soenna",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/nl/books/2846933/",
+     "file": "https://d1.islamhouse.com/data/nl/ih_books/single/risala_nl-hisnul_muslim.pdf"
+    },
+    {
+     "lang": "om",
+     "title": "Hisnul muslim",
+     "by": "Biiroo daiwaa Rabwaa",
+     "url": "https://islamhouse.com/om/books/2819940/",
+     "file": "https://d1.islamhouse.com/data/om/ih_books/single/or_Hisnul_muslim.docx"
+    },
+    {
+     "lang": "pt",
+     "title": "Fortaleza do Muçulmano",
+     "by": "Ali muhammad abduni, Luís emílio bulssona",
+     "url": "https://islamhouse.com/pt/books/344717/",
+     "file": "https://d1.islamhouse.com/data/pt/ih_books/single/pt-fortificac-o-do-muculmano.pdf"
+    },
+    {
+     "lang": "ro",
+     "title": "Fortăreața musulmanului rugi și pomeniri din Coran și Sunnah",
+     "url": "https://islamhouse.com/ro/books/1097/",
+     "file": "https://d1.islamhouse.com/data/ro/ih_books/single/ro-fortareata-musulmanului.pdf"
+    },
+    {
+     "lang": "ru",
+     "title": "КРЕПОСТЬ МУСУЛЬМАНИНА ИЗ ПОМИНАНИЙ, УПОМЯНУТЫХ В КОРАНЕ И СУННЕ",
+     "by": "Послание Двух Святынь",
+     "url": "https://islamhouse.com/ru/books/2846938/",
+     "file": "https://d1.islamhouse.com/data/ru/ih_books/single/risala_ru-hisnul_muslim.pdf"
+    },
+    {
+     "lang": "si",
+     "title": "හිස්නුල් මුස්ලිම්",
+     "by": "මාහිර් රම්ඩීන්",
+     "url": "https://islamhouse.com/si/books/431306/",
+     "file": "https://d1.islamhouse.com/data/si/ih_books/single/si_hesn_muslem.doc"
+    },
+    {
+     "lang": "so",
+     "title": "XISNUL MUSLIM DHUFEYSKA MUSLINKA",
+     "url": "https://islamhouse.com/so/books/380108/",
+     "file": "https://d1.islamhouse.com/data/so/ih_books/single/so_Xisnul_Muslim.pdf"
+    },
+    {
+     "lang": "sq",
+     "title": "Mburoja e muslimanit - Lutje nga Kurani dhe Suneti",
+     "url": "https://islamhouse.com/sq/books/354804/",
+     "file": "https://d1.islamhouse.com/data/sq/ih_books/single/sq_mburoja_muslimanit.docx"
+    },
+    {
+     "lang": "sr",
+     "title": "Тврђава муслимана из Књиге зикрова и Суннета",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/sr/books/2846940/",
+     "file": "https://d1.islamhouse.com/data/sr/ih_books/single/risala_sr_hisnulmuslim.pdf"
+    },
+    {
+     "lang": "sw",
+     "title": "Hisnu Al-Muslim Kutoka Katika Nyiradi Za Kitabu Na Sunna",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/sw/books/2846929/",
+     "file": "https://d1.islamhouse.com/data/sw/ih_books/single/risala_sw_hisnulmuslim.pdf"
+    },
+    {
+     "lang": "ta",
+     "title": "ஹுஸ்ன் அல் முஸலிம் முஸ்லிமின்கோட்டை",
+     "by": "மஸ்தான் அலி அபூ காலித் அல் அம்ரீ",
+     "url": "https://islamhouse.com/ta/books/411808/",
+     "file": "https://d1.islamhouse.com/data/ta/ih_books/single/ta_hisn_almuslim2.pdf"
+    },
+    {
+     "lang": "tg",
+     "title": "Сипари мусалмон аз зикрҳои Китобу Суннат",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/tg/books/2846944/",
+     "file": "https://d1.islamhouse.com/data/tg/ih_books/single/risala_tg-hisnul_muslim.pdf"
+    },
+    {
+     "lang": "th",
+     "title": "หิศนุลมุสลิม บทซิกิรจากอัลกุรอานและสุนนะฮฺ",
+     "by": "แวมูฮัมหมัดซาบรี แวยะโก๊ะ",
+     "url": "https://islamhouse.com/th/books/2791322/",
+     "file": "https://d1.islamhouse.com/data/th/ih_books/single/th_hisnu_muslim.docx"
+    },
+    {
+     "lang": "tl",
+     "title": "Ang Muog ng Muslim Mula sa mga Dhikr ng Qur'ān at Sunnah",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/tl/books/2846945/",
+     "file": "https://d1.islamhouse.com/data/tl/ih_books/single/risala_tl_hisnulmuslim.pdf"
+    },
+    {
+     "lang": "tr",
+     "title": "Hısnul-Müslim",
+     "by": "İsmail Yaşa",
+     "url": "https://islamhouse.com/tr/books/861/",
+     "file": "https://d1.islamhouse.com/data/tr/ih_books/single/tr_Hisnul_Muslim.doc"
+    },
+    {
+     "lang": "uz",
+     "title": "Мусулмон қўрғони",
+     "by": "Абдуллоҳ Шариф",
+     "url": "https://islamhouse.com/uz/books/2809940/",
+     "file": "https://d1.islamhouse.com/data/uz/ih_books/single/uz_Musulmonning_qorgoni.docx"
+    },
+    {
+     "lang": "vi",
+     "title": "Hisnul Muslim",
+     "by": "MÁCH ZÊN (Abu Hisaan Ibnu Ysa), Văn phòng Al-Rabwah",
+     "url": "https://islamhouse.com/vi/books/193987/",
+     "file": "https://d1.islamhouse.com/data/vi/ih_books/single/vi-hisn-almuslim.pdf"
+    },
+    {
+     "lang": "zh",
+     "title": "《穆斯林的堡垒》——源自 《古兰经》和圣训的记主词",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/zh/books/2846954/",
+     "file": "https://d1.islamhouse.com/data/zh/ih_books/single/risala_zh-hisnul_muslim.pdf"
+    },
+    {
+     "lang": "ru",
+     "title": "Молитвы Из Корана и Сунны",
+     "url": "https://islamhouse.com/ru/books/888254/",
+     "file": "https://d1.islamhouse.com/data/ru/ih_books/single/ru_Dua_iz_korana_i_sunny.docx"
+    },
+    {
+     "lang": "sq",
+     "title": "Fortesa e Muslimanit – Lutje nga Kurani dhe Suneti",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/sq/books/2846932/",
+     "file": "https://d1.islamhouse.com/data/sq/ih_books/single/risala_sq-hisnul_muslim.pdf"
+    },
+    {
+     "lang": "tr",
+     "title": "Hisnu'l-Muslim (Kur'an ve Sünnetteki Zikirlerden Müslümanın Sığınağı)",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/tr/books/2846936/",
+     "file": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf"
+    }
+   ],
+   "uses": [
+    "adhkar",
+    "mawaqif",
+    "widgets",
+    "pron"
+   ]
+  },
+  {
+   "id": "dhikr-bn",
+   "group": "adhkar",
+   "uses": [
+    "adhkar"
+   ],
+   "title": {
+    "bn": "মুমিনের দুআ"
+   },
+   "publisher": {
+    "ar": "IslamHouse.com",
+    "en": "IslamHouse.com"
+   },
+   "url": "https://islamhouse.com/bn/books/2838069/",
+   "editions": [
+    {
+     "lang": "bn",
+     "title": "মুমিনের দুআ",
+     "url": "https://islamhouse.com/bn/books/2838069/"
+    }
+   ]
+  },
+  {
+   "id": "dhikr-yo",
+   "group": "adhkar",
+   "uses": [
+    "adhkar"
+   ],
+   "title": {
+    "yo": "AWON ADUA TI WON JE AABO FUN MUSULUMI LATI INU AL-QUR’AANI ATI SUNNA"
+   },
+   "author": {
+    "yo": "Sa’id Bn Ali Bn Wahf Al-Qahtaani"
+   },
+   "publisher": {
+    "ar": "IslamHouse.com",
+    "en": "IslamHouse.com"
+   },
+   "url": "https://islamhouse.com/yo/books/2835436/",
+   "editions": [
+    {
+     "lang": "yo",
+     "title": "AWON ADUA TI WON JE AABO FUN MUSULUMI LATI INU AL-QUR’AANI ATI SUNNA",
+     "by": "Sa’id Bn Ali Bn Wahf Al-Qahtaani",
+     "url": "https://islamhouse.com/yo/books/2835436/"
+    }
+   ]
+  },
+  {
+   "id": "dhikr-es",
+   "group": "adhkar",
+   "uses": [
+    "adhkar"
+   ],
+   "title": {
+    "es": "Magnificas Reliquias"
+   },
+   "author": {
+    "es": "Abdul Aziz ibn Abdullah ibn Baaz"
+   },
+   "publisher": {
+    "ar": "IslamHouse.com",
+    "en": "IslamHouse.com"
+   },
+   "url": "https://islamhouse.com/es/books/324616/",
+   "editions": [
+    {
+     "lang": "es",
+     "title": "Magnificas Reliquias",
+     "by": "Abdul Aziz ibn Abdullah ibn Baaz",
+     "url": "https://islamhouse.com/es/books/324616/"
+    }
+   ]
+  },
+  {
+   "id": "asma-saadi",
+   "group": "names",
+   "title": {
+    "ar": "تفسير أسماء الله الحسنى",
+    "en": "Tafsir Asmaʾ Allah al-Husna"
+   },
+   "author": {
+    "ar": "عبد الرحمن بن ناصر السعدي",
+    "en": "Abd ar-Rahman ibn Nasir as-Saʿdi"
+   },
+   "publisher": {
+    "ar": "المكتبة الشاملة",
+    "en": "Al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/10090",
+   "reader": "/today/names",
+   "editions": [
+    {
+     "lang": "bn",
+     "title": "আল্লাহর সুন্দর নামসমূহের ব্যাখ্যা",
+     "by": "আব্দুল্লাহ আল-মামুন আল-আযহারী · ড: ‘উবাইদুল্লাহ ইবন ‘আলী আল ‘উবাইদ",
+     "url": "https://islamhouse.com/bn/books/2830219/"
+    },
+    {
+     "lang": "es",
+     "title": "La explicación de los bellos y perfectos nombres de Alá",
+     "by": "Abdurrahman ibn Nassir As-Sadi · Muhammad Isa Garcia",
+     "url": "https://islamhouse.com/es/books/51273/"
+    }
+   ],
+   "uses": [
+    "names"
+   ]
+  },
+  {
+   "id": "qawaid-muthla",
+   "group": "names",
+   "title": {
+    "ar": "القواعد المثلى في صفات الله وأسمائه الحسنى",
+    "en": "Al-Qawaʿid al-Muthla"
+   },
+   "author": {
+    "ar": "محمد بن صالح العثيمين",
+    "en": "Muhammad ibn Salih al-ʿUthaymin"
+   },
+   "publisher": {
+    "ar": "المكتبة الشاملة",
+    "en": "Al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/8874",
+   "editions": [
+    {
+     "lang": "bn",
+     "title": "আল্লাহ তা‘আলার নান্দনিক নাম ও গুণসমগ্র: কিছু আদর্শিক নীতিমালা",
+     "by": "মুহাম্মাদ শামসুল হক সিদ্দিক",
+     "url": "https://islamhouse.com/bn/books/460991/"
+    },
+    {
+     "lang": "ru",
+     "title": "Идеальные правила к прекрасным Именам и Атрибутам Аллаха",
+     "url": "https://islamhouse.com/ru/books/289735/"
+    },
+    {
+     "lang": "ur",
+     "title": "القواعد المثلى",
+     "url": "https://islamhouse.com/ur/books/289467/"
+    },
+    {
+     "lang": "id",
+     "title": "NAMA-NAMA DAN SIFAT-SIFAT ALLAH",
+     "url": "https://islamhouse.com/id/books/2837763/"
+    },
+    {
+     "lang": "es",
+     "title": "Los nombres y los atributos de Al-láh",
+     "url": "https://islamhouse.com/es/books/2831679/"
+    },
+    {
+     "lang": "fa",
+     "title": "اسماء و صفات خداوند متعال",
+     "url": "https://islamhouse.com/fa/books/253853/"
+    }
+   ],
+   "uses": [
+    "names"
+   ]
+  },
+  {
+   "id": "names-qahtani",
+   "group": "names",
+   "uses": [
+    "names"
+   ],
+   "title": {
+    "fa": "شرح اسمای حسنی در پرتو قرآن و سنت"
+   },
+   "author": {
+    "fa": "سعيد بن علي بن وهف القحطاني · محمد گل گمشادزهی"
+   },
+   "publisher": {
+    "ar": "IslamHouse.com",
+    "en": "IslamHouse.com"
+   },
+   "url": "https://islamhouse.com/fa/books/255829/",
+   "editions": [
+    {
+     "lang": "fa",
+     "title": "شرح اسمای حسنی در پرتو قرآن و سنت",
+     "by": "سعيد بن علي بن وهف القحطاني · محمد گل گمشادزهی",
+     "url": "https://islamhouse.com/fa/books/255829/"
+    }
+   ]
+  },
+  {
+   "id": "names-tuwaijri-ja",
+   "group": "names",
+   "uses": [
+    "names"
+   ],
+   "title": {
+    "ja": "アッラーの美名"
+   },
+   "author": {
+    "ja": "ムハンマド・ブン・イブラーヒーム・アッ＝トゥワイジリー · サイード佐藤"
+   },
+   "publisher": {
+    "ar": "IslamHouse.com",
+    "en": "IslamHouse.com"
+   },
+   "url": "https://islamhouse.com/ja/books/2816969/",
+   "editions": [
+    {
+     "lang": "ja",
+     "title": "アッラーの美名",
+     "by": "ムハンマド・ブン・イブラーヒーム・アッ＝トゥワイジリー · サイード佐藤",
+     "url": "https://islamhouse.com/ja/books/2816969/"
+    }
+   ]
+  },
+  {
+   "id": "names-tuwaijri-si",
+   "group": "names",
+   "uses": [
+    "names"
+   ],
+   "title": {
+    "si": "මුහ්තසර් අල්-ෆික්හුල් ඉස්ලාම් පිටුව 54 – 65"
+   },
+   "author": {
+    "si": "මුහම්මද් ඉබ්නු ඉබ්‍රාහීම් අත්-තුවයිජිරී · මාහිර් රම්ඩීන්"
+   },
+   "publisher": {
+    "ar": "IslamHouse.com",
+    "en": "IslamHouse.com"
+   },
+   "url": "https://islamhouse.com/si/books/736004/",
+   "editions": [
+    {
+     "lang": "si",
+     "title": "මුහ්තසර් අල්-ෆික්හුල් ඉස්ලාම් පිටුව 54 – 65",
+     "by": "මුහම්මද් ඉබ්නු ඉබ්‍රාහීම් අත්-තුවයිජිරී · මාහිර් රම්ඩීන්",
+     "url": "https://islamhouse.com/si/books/736004/"
+    }
+   ]
+  },
+  {
+   "id": "names-tl",
+   "group": "names",
+   "uses": [
+    "names"
+   ],
+   "title": {
+    "tl": "Ang mga Epekto sa mga Napakakagandang Pangalan ni Allah sa Buhay ko"
+   },
+   "author": {
+    "tl": "FATIMA ABUBAKR BASIHI"
+   },
+   "publisher": {
+    "ar": "IslamHouse.com",
+    "en": "IslamHouse.com"
+   },
+   "url": "https://islamhouse.com/tl/books/2817067/",
+   "editions": [
+    {
+     "lang": "tl",
+     "title": "Ang mga Epekto sa mga Napakakagandang Pangalan ni Allah sa Buhay ko",
+     "by": "FATIMA ABUBAKR BASIHI",
+     "url": "https://islamhouse.com/tl/books/2817067/"
+    }
+   ]
+  },
+  {
+   "id": "names-es",
+   "group": "names",
+   "uses": [
+    "names"
+   ],
+   "title": {
+    "es": "Este es mi Señor"
+   },
+   "author": {
+    "es": "Dr.Ahmad Abdo"
+   },
+   "publisher": {
+    "ar": "IslamHouse.com",
+    "en": "IslamHouse.com"
+   },
+   "url": "https://islamhouse.com/es/books/2838142/",
+   "editions": [
+    {
+     "lang": "es",
+     "title": "Este es mi Señor",
+     "by": "Dr.Ahmad Abdo",
+     "url": "https://islamhouse.com/es/books/2838142/"
+    }
+   ]
+  },
+  {
+   "id": "usul",
+   "group": "aqeedah",
+   "title": {
+    "ar": "الأصول الثلاثة",
+    "en": "Thalathat al-Usul (The Three Fundamentals)"
+   },
+   "author": {
+    "ar": "محمد بن عبد الوهاب",
+    "en": "Muhammad ibn ʿAbd al-Wahhab"
+   },
+   "publisher": {
+    "ar": "وزارة الشؤون الإسلامية، ط1 1421هـ، عبر المكتبة الشاملة",
+    "en": "Ministry of Islamic Affairs, 1st ed. 1421 AH, via al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/239",
+   "reader": "/book/usul",
+   "uses": [
+    "books",
+    "answers"
+   ],
+   "editions": []
+  },
+  {
+   "id": "shurut",
+   "group": "aqeedah",
+   "title": {
+    "ar": "شروط الصلاة وأركانها وواجباتها",
+    "en": "Shurut as-Salah (The Conditions of Prayer)"
+   },
+   "author": {
+    "ar": "محمد بن عبد الوهاب",
+    "en": "Muhammad ibn ʿAbd al-Wahhab"
+   },
+   "publisher": {
+    "ar": "وزارة الشؤون الإسلامية، ط1 1421هـ، عبر المكتبة الشاملة",
+    "en": "Ministry of Islamic Affairs, 1st ed. 1421 AH, via al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/239/26",
+   "reader": "/book/shurut",
+   "uses": [
+    "books",
+    "answers",
+    "lessons"
+   ],
+   "editions": []
+  },
+  {
+   "id": "qawaid-arba",
+   "group": "aqeedah",
+   "title": {
+    "ar": "القواعد الأربع",
+    "en": "Al-Qawaʿid al-Arbaʿ (The Four Principles)"
+   },
+   "author": {
+    "ar": "محمد بن عبد الوهاب",
+    "en": "Muhammad ibn ʿAbd al-Wahhab"
+   },
+   "publisher": {
+    "ar": "وزارة الشؤون الإسلامية، ط1 1421هـ، عبر المكتبة الشاملة",
+    "en": "Ministry of Islamic Affairs, 1st ed. 1421 AH, via al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/239",
+   "reader": "/book/qawaid",
+   "uses": [
+    "books",
+    "answers"
+   ],
+   "editions": []
+  },
+  {
+   "id": "tawhid",
+   "group": "aqeedah",
+   "title": {
+    "ar": "كتاب التوحيد",
+    "en": "Kitab at-Tawhid"
+   },
+   "author": {
+    "ar": "محمد بن عبد الوهاب",
+    "en": "Muhammad ibn ʿAbd al-Wahhab"
+   },
+   "publisher": {
+    "ar": "جامعة الإمام محمد بن سعود الإسلامية، عبر المكتبة الشاملة",
+    "en": "Imam Muhammad ibn Saud Islamic University, via al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/11318",
+   "reader": "/book/tawhid",
+   "uses": [
+    "books",
+    "answers"
+   ],
+   "editions": []
+  },
+  {
+   "id": "mumti",
+   "group": "aqeedah",
+   "title": {
+    "ar": "الشرح الممتع على زاد المستقنع",
+    "en": "Ash-Sharh al-Mumtiʿ"
+   },
+   "author": {
+    "ar": "محمد بن صالح العثيمين",
+    "en": "Muhammad ibn Salih al-ʿUthaymin"
+   },
+   "publisher": {
+    "ar": "المكتبة الشاملة",
+    "en": "Al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/10649/1319#p2",
+   "uses": [
+    "times"
+   ],
+   "editions": []
+  },
+  {
+   "id": "binbaz-fatawa",
+   "group": "aqeedah",
+   "title": {
+    "ar": "فتاوى الشيخ ابن باز",
+    "en": "Fatwas of Sheikh Ibn Baz"
+   },
+   "author": {
+    "ar": "عبد العزيز بن عبد الله بن باز",
+    "en": "ʿAbd al-ʿAziz ibn Baz"
+   },
+   "publisher": {
+    "ar": "موقع الشيخ عبدالعزيز بن باز",
+    "en": "binbaz.org.sa"
+   },
+   "url": "https://binbaz.org.sa/",
+   "uses": [
+    "times",
+    "ramadan",
+    "occasions"
+   ],
+   "editions": []
+  },
+  {
+   "id": "sahih-intl",
+   "group": "translations",
+   "title": {
+    "ar": "Sahih International",
+    "en": "Sahih International"
+   },
+   "author": {
+    "ar": "Sahih International",
+    "en": "Sahih International"
+   },
+   "publisher": {
+    "ar": "مشروع آيات، جامعة الملك سعود",
+    "en": "The Ayat project, King Saud University"
+   },
+   "url": "https://quran.ksu.edu.sa/",
+   "reader": "/quran",
+   "editions": [
+    {
+     "lang": "en",
+     "title": "Sahih International",
+     "url": "https://quran.ksu.edu.sa/"
+    }
+   ],
+   "uses": [
+    "meanings"
+   ]
+  },
+  {
+   "id": "quranenc",
+   "group": "translations",
+   "title": {
+    "ar": "ترجمات معاني القرآن الكريم",
+    "en": "Translations of the meanings of the Noble Quran"
+   },
+   "author": {
+    "ar": "لكل ترجمة مترجمها",
+    "en": "Each translation by its translator"
+   },
+   "publisher": {
+    "ar": "موسوعة القرآن الكريم (QuranEnc)",
+    "en": "The Noble Quran Encyclopedia (QuranEnc)"
+   },
+   "url": "https://quranenc.com/",
+   "reader": "/quran",
+   "editions": [
+    {
+     "lang": "ur",
+     "title": "urdu_junagarhi",
+     "url": "https://quranenc.com/en/browse/urdu_junagarhi"
+    },
+    {
+     "lang": "id",
+     "title": "indonesian_affairs",
+     "url": "https://quranenc.com/en/browse/indonesian_affairs"
+    },
+    {
+     "lang": "tr",
+     "title": "turkish_rwwad",
+     "url": "https://quranenc.com/en/browse/turkish_rwwad"
+    },
+    {
+     "lang": "fr",
+     "title": "french_rashid",
+     "url": "https://quranenc.com/en/browse/french_rashid"
+    },
+    {
+     "lang": "es",
+     "title": "spanish_garcia",
+     "url": "https://quranenc.com/en/browse/spanish_garcia"
+    },
+    {
+     "lang": "hi",
+     "title": "hindi_omari",
+     "url": "https://quranenc.com/en/browse/hindi_omari"
+    },
+    {
+     "lang": "fa",
+     "title": "persian_ih",
+     "url": "https://quranenc.com/en/browse/persian_ih"
+    },
+    {
+     "lang": "ru",
+     "title": "russian_rwwad",
+     "url": "https://quranenc.com/en/browse/russian_rwwad"
+    },
+    {
+     "lang": "zh",
+     "title": "chinese_makin",
+     "url": "https://quranenc.com/en/browse/chinese_makin"
+    },
+    {
+     "lang": "sw",
+     "title": "swahili_rwwad",
+     "url": "https://quranenc.com/en/browse/swahili_rwwad"
+    },
+    {
+     "lang": "ha",
+     "title": "hausa_gummi",
+     "url": "https://quranenc.com/en/browse/hausa_gummi"
+    },
+    {
+     "lang": "de",
+     "title": "german_rwwad",
+     "url": "https://quranenc.com/en/browse/german_rwwad"
+    },
+    {
+     "lang": "ps",
+     "title": "pashto_rwwad",
+     "url": "https://quranenc.com/en/browse/pashto_rwwad"
+    },
+    {
+     "lang": "uz",
+     "title": "uzbek_rwwad",
+     "url": "https://quranenc.com/en/browse/uzbek_rwwad"
+    },
+    {
+     "lang": "bs",
+     "title": "bosnian_rwwad",
+     "url": "https://quranenc.com/en/browse/bosnian_rwwad"
+    },
+    {
+     "lang": "so",
+     "title": "somali_yacob",
+     "url": "https://quranenc.com/en/browse/somali_yacob"
+    },
+    {
+     "lang": "am",
+     "title": "amharic_sadiq",
+     "url": "https://quranenc.com/en/browse/amharic_sadiq"
+    },
+    {
+     "lang": "yo",
+     "title": "yoruba_mikail",
+     "url": "https://quranenc.com/en/browse/yoruba_mikail"
+    },
+    {
+     "lang": "tl",
+     "title": "tagalog_rwwad",
+     "url": "https://quranenc.com/en/browse/tagalog_rwwad"
+    },
+    {
+     "lang": "ta",
+     "title": "tamil_omar",
+     "url": "https://quranenc.com/en/browse/tamil_omar"
+    },
+    {
+     "lang": "ml",
+     "title": "malayalam_kunhi",
+     "url": "https://quranenc.com/en/browse/malayalam_kunhi"
+    },
+    {
+     "lang": "ku",
+     "title": "kurdish_bamoki",
+     "url": "https://quranenc.com/en/browse/kurdish_bamoki"
+    },
+    {
+     "lang": "th",
+     "title": "thai_rwwad",
+     "url": "https://quranenc.com/en/browse/thai_rwwad"
+    },
+    {
+     "lang": "vi",
+     "title": "vietnamese_rwwad",
+     "url": "https://quranenc.com/en/browse/vietnamese_rwwad"
+    },
+    {
+     "lang": "ja",
+     "title": "japanese_saeedsato",
+     "url": "https://quranenc.com/en/browse/japanese_saeedsato"
+    },
+    {
+     "lang": "pt",
+     "title": "portuguese_nasr",
+     "url": "https://quranenc.com/en/browse/portuguese_nasr"
+    },
+    {
+     "lang": "it",
+     "title": "italian_rwwad",
+     "url": "https://quranenc.com/en/browse/italian_rwwad"
+    },
+    {
+     "lang": "az",
+     "title": "azeri_musayev",
+     "url": "https://quranenc.com/en/browse/azeri_musayev"
+    }
+   ],
+   "uses": [
+    "meanings"
+   ]
+  },
+  {
+   "id": "qf-translit",
+   "group": "pron",
+   "title": {
+    "ar": "النطق اللاتيني للآيات",
+    "en": "Transliteration of the ayat"
+   },
+   "author": {
+    "ar": "Quran Foundation",
+    "en": "Quran Foundation"
+   },
+   "publisher": {
+    "ar": "Quran Foundation",
+    "en": "Quran Foundation"
+   },
+   "url": "https://api-docs.quran.foundation/",
+   "uses": [
+    "pron"
+   ],
+   "editions": []
+  },
+  {
+   "id": "hisn-pron",
+   "group": "pron",
+   "title": {
+    "ar": "النطق المطبوع في طبعات حصن المسلم",
+    "en": "The readings printed in the editions of Hisn al-Muslim"
+   },
+   "author": {
+    "ar": "سعيد بن علي بن وهف القحطاني، والمترجمون",
+    "en": "Saʿid al-Qahtani and the translators"
+   },
+   "publisher": {
+    "ar": "IslamHouse.com",
+    "en": "IslamHouse.com"
+   },
+   "url": "https://islamhouse.com/",
+   "editions": [
+    {
+     "lang": "az",
+     "title": "Müsəlmanın qalası",
+     "by": "Əlixan Musayev",
+     "url": "https://islamhouse.com/az/books/43365/",
+     "file": "https://d1.islamhouse.com/data/az/ih_books/parts/Musalmanin_qalas/az_Musalmanin_qalas2.doc"
+    },
+    {
+     "lang": "en",
+     "title": "Hisn Al-Muslim  (Fortress of the Muslim) Supplications from the Qur’an and Sunnah",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/en/books/2846907/",
+     "file": "https://d1.islamhouse.com/data/en/ih_books/single/risala_en_hisnulmuslim.pdf"
+    },
+    {
+     "lang": "es",
+     "title": "La fortaleza del musulmán: súplicas del Corán y la Sunnah",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/es/books/2846934/",
+     "file": "https://d1.islamhouse.com/data/es/ih_books/single/risala_es_hisnul_muslim.pdf"
+    },
+    {
+     "lang": "id",
+     "title": "ḤIṢNUL MUSLIM KUMPULAN ZIKIR DARI AL-QUR`AN DAN SUNNAH",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/id/books/2846946/",
+     "file": "https://d1.islamhouse.com/data/id/ih_books/single/risala_id_hisnulmuslim.pdf"
+    },
+    {
+     "lang": "it",
+     "title": "La fortezza del Musulmano-Raccolta di invocazioni tratte dal Qur'an e dalla Sunnahh",
+     "url": "https://islamhouse.com/it/books/2829400/",
+     "file": "https://d1.islamhouse.com/data/it/ih_books/single/it-fortezza-del-musulmano-finale.docx"
+    },
+    {
+     "lang": "ja",
+     "title": "ムスリムの砦",
+     "by": "サイード佐藤",
+     "url": "https://islamhouse.com/ja/books/45218/",
+     "file": "https://d1.islamhouse.com/data/ja/ih_books/single/ja_Hisn_Almuslim.pdf"
+    },
+    {
+     "lang": "pt",
+     "title": "Fortaleza do Muçulmano",
+     "by": "Ali muhammad abduni, Luís emílio bulssona",
+     "url": "https://islamhouse.com/pt/books/344717/",
+     "file": "https://d1.islamhouse.com/data/pt/ih_books/single/pt-fortificac-o-do-muculmano.pdf"
+    },
+    {
+     "lang": "ru",
+     "title": "Молитвы Из Корана и Сунны",
+     "by": "Саид ибн Али ибн Вахб",
+     "url": "https://islamhouse.com/ru/books/888254/"
+    },
+    {
+     "lang": "sw",
+     "title": "Hisnu Al-Muslim Kutoka Katika Nyiradi Za Kitabu Na Sunna",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/sw/books/2846929/",
+     "file": "https://d1.islamhouse.com/data/sw/ih_books/single/risala_sw_hisnulmuslim.pdf"
+    },
+    {
+     "lang": "th",
+     "title": "หิศนุลมุสลิม บทซิกิรจากอัลกุรอานและสุนนะฮฺ",
+     "by": "แวมูฮัมหมัดซาบรี แวยะโก๊ะ",
+     "url": "https://islamhouse.com/th/books/2791322/",
+     "file": "https://d1.islamhouse.com/data/th/ih_books/single/th_hisnu_muslim.docx"
+    },
+    {
+     "lang": "tl",
+     "title": "Ang Muog ng Muslim Mula sa mga Dhikr ng Qur'ān at Sunnah",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/tl/books/2846945/",
+     "file": "https://d1.islamhouse.com/data/tl/ih_books/single/risala_tl_hisnulmuslim.pdf"
+    },
+    {
+     "lang": "zh",
+     "title": "《穆斯林的堡垒》——源自 《古兰经》和圣训的记主词",
+     "by": "Message of The Two Holy Mosques",
+     "url": "https://islamhouse.com/zh/books/2846954/",
+     "file": "https://d1.islamhouse.com/data/zh/ih_books/single/risala_zh-hisnul_muslim.pdf"
+    }
+   ],
+   "uses": [
+    "pron"
+   ]
+  },
+  {
+   "id": "salaf-8494",
+   "group": "salaf",
+   "title": {
+    "ar": "الزهد"
+   },
+   "author": {
+    "ar": "الإمام أحمد بن حنبل"
+   },
+   "publisher": {
+    "ar": "المكتبة الشاملة",
+    "en": "Al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/8494",
+   "uses": [
+    "salaf"
+   ],
+   "editions": []
+  },
+  {
+   "id": "salaf-10495",
+   "group": "salaf",
+   "title": {
+    "ar": "حلية الأولياء"
+   },
+   "author": {
+    "ar": "أبو نعيم الأصبهاني"
+   },
+   "publisher": {
+    "ar": "المكتبة الشاملة",
+    "en": "Al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/10495",
+   "uses": [
+    "salaf"
+   ],
+   "editions": []
+  },
+  {
+   "id": "salaf-12031",
+   "group": "salaf",
+   "title": {
+    "ar": "صفة الصفوة"
+   },
+   "author": {
+    "ar": "ابن الجوزي"
+   },
+   "publisher": {
+    "ar": "المكتبة الشاملة",
+    "en": "Al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/12031",
+   "uses": [
+    "salaf"
+   ],
+   "editions": []
+  },
+  {
+   "id": "salaf-10906",
+   "group": "salaf",
+   "title": {
+    "ar": "سير أعلام النبلاء"
+   },
+   "author": {
+    "ar": "الذهبي"
+   },
+   "publisher": {
+    "ar": "المكتبة الشاملة",
+    "en": "Al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/10906",
+   "uses": [
+    "salaf"
+   ],
+   "editions": []
+  },
+  {
+   "id": "salaf-11363",
+   "group": "salaf",
+   "title": {
+    "ar": "لطائف المعارف"
+   },
+   "author": {
+    "ar": "ابن رجب الحنبلي"
+   },
+   "publisher": {
+    "ar": "المكتبة الشاملة",
+    "en": "Al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/11363",
+   "uses": [
+    "salaf"
+   ],
+   "editions": []
+  },
+  {
+   "id": "salaf-9944",
+   "group": "salaf",
+   "title": {
+    "ar": "المصنف"
+   },
+   "author": {
+    "ar": "ابن أبي شيبة"
+   },
+   "publisher": {
+    "ar": "المكتبة الشاملة",
+    "en": "Al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/9944",
+   "uses": [
+    "salaf"
+   ],
+   "editions": []
+  },
+  {
+   "id": "salaf-13028",
+   "group": "salaf",
+   "title": {
+    "ar": "الزهد والرقائق"
+   },
+   "author": {
+    "ar": "عبد الله بن المبارك"
+   },
+   "publisher": {
+    "ar": "المكتبة الشاملة",
+    "en": "Al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/13028",
+   "uses": [
+    "salaf"
+   ],
+   "editions": []
+  },
+  {
+   "id": "salaf-333",
+   "group": "salaf",
+   "title": {
+    "ar": "المصنف"
+   },
+   "author": {
+    "ar": "ابن أبي شيبة"
+   },
+   "publisher": {
+    "ar": "المكتبة الشاملة",
+    "en": "Al-Maktaba al-Shamela"
+   },
+   "url": "https://shamela.ws/book/333",
+   "uses": [
+    "salaf"
+   ],
+   "editions": []
+  }
+ ]
+}
