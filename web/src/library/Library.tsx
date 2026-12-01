@@ -75,13 +75,12 @@ function BookCard({ b, focus }: { b: Book; focus: boolean }) {
           {author.text}
         </p>
       )}
+      {publisher && (
+        <p className="lib-pub" lang={publisher.lang} dir={dirOf(publisher.lang)}>
+          {publisher.text}
+        </p>
+      )}
       <p className="lib-pub">
-        {publisher && (
-          <span lang={publisher.lang} dir={dirOf(publisher.lang)}>
-            {publisher.text}
-          </span>
-        )}
-        {publisher && ' · '}
         <a className="sr-inline-link" href={b.url} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">
           <bdi dir="ltr">{host(b.url)}</bdi>
         </a>
