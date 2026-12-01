@@ -33,7 +33,11 @@ describe('the language-barrier audit (add-on 0072-add160)', () => {
   })
 
   it('no barrier, absent or Latin count rises above the baseline (it only goes down, to zero)', () => {
-    const { above } = compare(r, baseline) as { above: Diff[] }
+    // Without data/processed (a clean deploy worktree, scripts/deploy.sh), the fasting days' hadith rows and the
+    // per-ayah al-Mukhtasar (data/raw) cannot be read, so those two kinds count as untranslated though nothing changed;
+    // they are measured where the data is (the coordinator's gate, decision 420), like the hadiths above.
+    const { above: all } = compare(r, baseline) as { above: Diff[] }
+    const above = DATA ? all : all.filter((x) => x.kind !== 'fasting' && x.kind !== 'tafsir')
     expect(
       above.slice(0, 30).map((x) => `${x.lang} ${x.kind} ${x.count}: ${x.now} > ${x.baseline}`),
       'translate or show the meaning; the baseline is not to be raised',
