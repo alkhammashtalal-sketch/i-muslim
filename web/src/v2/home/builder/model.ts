@@ -26,12 +26,14 @@ export const STEPS: readonly StepId[] = ['base', 'hero', 'next', 'ask', 'tiles',
 export const OPTIONS = {
   crest: ['crest-dawn', 'crest-crown', 'crest-icon'],
   heroPaper: ['mihrab-lobed', 'mihrab-iwan', 'mihrab-band', 'codex1-hero', 'codex2-hero', 'codex3-hero'],
-  heroSky: ['sky1-hero', 'sky2-hero', 'sky3-hero'],
-  next: ['next-glyphs', 'next-lattice', 'next-simple', 'next-glass-strip', 'next-glass-arc', 'next-glass-ring'],
+  // decision 411/5: each of ٢ and ٣ followed by its first form (build 34's), kept as a choice
+  heroSky: ['sky1-hero', 'sky2-hero', 'sky2-hero-first', 'sky3-hero', 'sky3-hero-first'],
+  next: ['next-glyphs', 'next-lattice', 'next-simple', 'next-glass-strip', 'next-glass-arc', 'next-glass-ring', 'next-glass-ring-first'],
   ask: ['ask-capsule', 'ask-codex1', 'ask-codex2', 'ask-corners', 'ask-glass-bar'],
   tiles: ['tiles-stars', 'tiles-shamsa', 'tiles-khatam', 'tiles-squircle'],
   name: ['name-dome-pointed', 'name-dome-four', 'name-niche', 'name-niche-first', 'name-panel', 'name-arch', 'name-lapis'],
-  cards: ['cards-surah', 'cards-codex1', 'cards-codex2', 'cards-glass'],
+  // decision 411/5: «السماء الممتدّة ٢ و٣»'s glass cards, and their first form (two pages under each card) kept as a choice
+  cards: ['cards-surah', 'cards-codex1', 'cards-codex2', 'cards-glass', 'cards-glass-stack', 'cards-glass-stack-first'],
 } as const
 
 /** A step's options on a base (the hero's tab on paper: 'crest' or 'arch'). */
@@ -83,7 +85,7 @@ export function rebase(d: Design, base: Base): { design: Design; changed: Design
 export function defOf(d: Design): LookDef {
   const look = d.base === 'paper' ? 'mihrab' : 'sky1'
   const band = d.hero === 'codex1-hero' || d.base === 'sky' ? 'none' : 'band-kaaba'
-  const base = d.base === 'paper' ? 'paper' : d.hero === 'sky2-hero' ? 'sky-page2' : d.hero === 'sky3-hero' ? 'sky-page3' : 'sky-page'
+  const base = d.base === 'paper' ? 'paper' : d.hero.startsWith('sky2-hero') ? 'sky-page2' : d.hero.startsWith('sky3-hero') ? 'sky-page3' : 'sky-page'
   const footer = d.base === 'paper' ? 'footer-colophon' : 'footer-glass'
   const skins: Partial<SkinIds> = { base, hero: d.hero, crest: d.crest, band, next: d.next, ask: d.ask, tiles: d.tiles, name: d.name, cards: d.cards, footer }
   return lookOf(look, skins)

@@ -385,11 +385,12 @@ function scan(o: { top: number; screen: string; at: number; decor: string; end: 
       if (inside && (frames || peeks === 0)) continue
       out.push({ kind: 'ride', screen: o.screen, at: o.at, detail: `${name(back.el)} behind ${name(front.el)}: ${inside ? `shows past it on ${peeks} side(s)` : 'partly over each other'}` })
     }
-  // the glass cards' stack (the sky looks' «cards-glass-stack»: two pages drawn under each card), a card under a card by
-  // that skin's design: listed, so the decision is seen
+  // the glass cards' stack (two pages drawn under each card): a card under a card. Since decision 411/5 (Talal, 1 December
+  // 03:03) «السماء الممتدّة ٢ و٣» draw the glass card alone and only the choice `cards-glass-stack-first` draws the pages, so
+  // on the looks' screens it is an open finding (e2e/overlap-0072-skyext.spec.ts measures the rest of §8 on them)
   for (const g of document.querySelectorAll('main .g2-page'))
     if (shown(g) && opacityOf(g) > 0.05 && g.getBoundingClientRect().height > 0) {
-      out.push({ kind: 'ride', screen: o.screen, at: o.at, detail: `${name(g)} under a card (the stack of cards-glass-stack)` })
+      out.push({ kind: 'ride', screen: o.screen, at: o.at, detail: `${name(g)} under a card (the stack of the glass cards' first form)` })
       break
     }
   // ---- glued: neighbouring cards, one under the other, with no gap (or touching by up to 3 px)

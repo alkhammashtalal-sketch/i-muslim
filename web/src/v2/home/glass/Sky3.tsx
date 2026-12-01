@@ -107,11 +107,13 @@ export function Sky3Next({ lang, times, now, onCity, kaaba, kaabaLabel, occasion
 }
 
 export const Sky3Hero = ({ d }: { d: HeroInfo }) => <ArcHero d={d} v={3} />
+export const Sky3HeroFirst = ({ d }: { d: HeroInfo }) => <ArcHero d={d} v={3} first />
 export const Sky3Base = ({ sky }: { sky: SkyKey }) => <ArcBackdrop sky={sky} v={3} />
 
 export const PARTS: LookChunk['PARTS'] = {
   'sky-page3': { kind: 'base', C: Sky3Base },
   'sky3-hero': { kind: 'hero', C: Sky3Hero, height: ARC_HB[3], cls: 'g2-hero' },
+  'sky3-hero-first': { kind: 'hero', C: Sky3HeroFirst, height: ARC_HB[3], cls: 'g2-hero' },
   'next-glass-strip': { kind: 'next', C: Sky3Next, qibla: true },
 }
 export const BODY = [] as const
