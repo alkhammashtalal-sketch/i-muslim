@@ -9,22 +9,26 @@
   "Cyrl": {
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-   "note": "passed for Russian alone (Uzbek now reads CyrlUz): unchanged since the first review, which judged it right for Russian as written; the Russian Islamic books drop length and ʿayn, so الحفيظ/الحافظ («Аль-Хафиз»), الملك/المليك («Аль-Малик»), العالم/العليم («Аль-Алим»), القادر/القدير («Аль-Кадир») read alike, accepted for ru with the Arabic name shown above"
+   "note": "passed for Russian alone (Uzbek now reads CyrlUz): unchanged since the first review, which judged it right for Russian as written; the Russian Islamic books drop length and ʿayn, so الحفيظ/الحافظ («Аль-Хафиз»), الملك/المليك («Аль-Малик»), العالم/العليم («Аль-Алим»), القادر/القدير («Аль-Кадир») read alike, accepted for ru with the Arabic name shown above",
+   "rule410": "Decision 410 (1 Dec): 19 of 110 re-spelt by the fixed rule set (shared/pron-schemes.ts); the rows before and after in relay/w1/0072-review-queue/say410/names-diff.md, for a re-read"
   },
   "CyrlUz": {
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-   "note": "passed: reads as the Uzbek Islamic books write the names (ҳ қ ғ ж, о for ā, ий for ī, ъ for ʿayn and an inner hamza, «Ал-», «Аллоҳ» as the uz glossary), and length is kept, so no two of the 110 names collide (Ал-Ҳафийз/Ал-Ҳофиз, Ал-Малик/Ал-Малийк, Ал-Олим/Ал-Алийм, Ал-Қодир/Ал-Қадийр). Noted, not failed: a final hamza is dropped («Ал-Бори», books also «Ал-Бориъ»), and the short a after an emphatic is «а» where some books write «о» («Ас-Самад»/«Ас-Сомад»)"
+   "note": "passed: reads as the Uzbek Islamic books write the names (ҳ қ ғ ж, о for ā, ий for ī, ъ for ʿayn and an inner hamza, «Ал-», «Аллоҳ» as the uz glossary), and length is kept, so no two of the 110 names collide (Ал-Ҳафийз/Ал-Ҳофиз, Ал-Малик/Ал-Малийк, Ал-Олим/Ал-Алийм, Ал-Қодир/Ал-Қадийр). Noted, not failed: a final hamza is dropped («Ал-Бори», books also «Ал-Бориъ»), and the short a after an emphatic is «а» where some books write «о» («Ас-Самад»/«Ас-Сомад»)",
+   "rule410": "Decision 410 (1 Dec): 1 of 110 re-spelt by the fixed rule set (shared/pron-schemes.ts); the rows before and after in relay/w1/0072-review-queue/say410/names-diff.md, for a re-read"
   },
   "Deva": {
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "note": "the Hindi of Muslim writing, ʿayn and hamza as अ as Hindi writes them («मुअमिन», «मअरूफ़»)"
+   "note": "the Hindi of Muslim writing, ʿayn and hamza as अ as Hindi writes them («मुअमिन», «मअरूफ़»)",
+   "rule410": "Decision 410 (1 Dec): 11 of 110 re-spelt by the fixed rule set (shared/pron-schemes.ts); the rows before and after in relay/w1/0072-review-queue/say410/names-diff.md, for a re-read"
   },
   "Beng": {
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-   "note": "passed: the first review's rows are fixed as asked: final -iyy as ী («আল-আলী», «আল-গানী», «আল-কাওয়ী», «আল-ওয়ালী», «আল-হাফী», «আল-হায়ী»), a coda ʿayn or hamza inside a word as an apostrophe («আল-আ’লা», «আল-মু’মিন», «আল-মু’তী», «আল-মুসা’ইর»), «আল-মুসাওয়্যির»; «আল-ওয়িতর» for الوتر; no two names collide"
+   "note": "passed: the first review's rows are fixed as asked: final -iyy as ী («আল-আলী», «আল-গানী», «আল-কাওয়ী», «আল-ওয়ালী», «আল-হাফী», «আল-হায়ী»), a coda ʿayn or hamza inside a word as an apostrophe («আল-আ’লা», «আল-মু’মিন», «আল-মু’তী», «আল-মুসা’ইর»), «আল-মুসাওয়্যির»; «আল-ওয়িতর» for الوتر; no two names collide",
+   "rule410": "Decision 410 (1 Dec): 11 of 110 re-spelt by the fixed rule set (shared/pron-schemes.ts); the rows before and after in relay/w1/0072-review-queue/say410/names-diff.md, for a re-read"
   },
   "Arab": {
    "status": "reviewed",
@@ -39,27 +43,32 @@
   "Kana": {
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "note": "the Japanese Muslim style, length and doubling kept, so no two names collide"
+   "note": "the Japanese Muslim style, length and doubling kept, so no two names collide",
+   "rule410": "Decision 410 (1 Dec): 1 of 110 re-spelt by the fixed rule set (shared/pron-schemes.ts); the rows before and after in relay/w1/0072-review-queue/say410/names-diff.md, for a re-read"
   },
   "Thai": {
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
-   "note": "passed: the three failed rules are fixed as asked, and no other form changed (22 of 110 changed, each one of the three rules or the space): (1) the closed short vowel after ร ศ ฎ ฏ ซ is «-็อ-» («อัล-อักร็อม», «อัร-ร็อซซาก», «อัร-ร็อบ», «อัฏ-ฏ็อยยิบ»), «เ-าะ» stays in an open syllable («อัศ-เศาะมัด», «อัร-เราะกีบ», «อัร-เราะอูฟ») and before the silent ห์ («อัร-เราะห์มาน»); (2) the diphthong aw is «เ-า» («อัล-เมาลา», «อัล-เอาวัล», «อัต-เตาวาบ», «อัล-มุเศาวิร»), a doubled w keeping its second half; (3) a final ซ ฟ ส ษ ฏ ฎ is written bare and so is sounded («อัล-อะซีซ», «อัล-ละฏีฟ», «อัล-กุดดูส», «อัล-มุหีฏ», «อัล-วาริษ», «อัล-กอบิฎ»), the thanthakhat stays on ห ฮ («อัล-อิลาฮ์», «อัล-ฟัตตาห์», «อัส-สุบบูห์»); a space between words is a space («อัล-กอบิฎ อัล-บาสิฏ», «มาลิก อัล-มุลก»). No two names collide but the two written twice in the data (الحيي/الحييُ, السبوح/السُّبوح). Noted, not failed: a word-final cluster cannot be held by Thai, so «อัล-วิตร» may be read like «มิตร» with the r silent, and «มุลก» is unclear; Thai Muslim writing marks the vowelless consonant with the phinthu («วิตรฺ», «มุลกฺ»), as the scheme already does for the ʿayn («อฺ»): an improvement for later, with the Arabic name shown above"
+   "note": "passed: the three failed rules are fixed as asked, and no other form changed (22 of 110 changed, each one of the three rules or the space): (1) the closed short vowel after ร ศ ฎ ฏ ซ is «-็อ-» («อัล-อักร็อม», «อัร-ร็อซซาก», «อัร-ร็อบ», «อัฏ-ฏ็อยยิบ»), «เ-าะ» stays in an open syllable («อัศ-เศาะมัด», «อัร-เราะกีบ», «อัร-เราะอูฟ») and before the silent ห์ («อัร-เราะห์มาน»); (2) the diphthong aw is «เ-า» («อัล-เมาลา», «อัล-เอาวัล», «อัต-เตาวาบ», «อัล-มุเศาวิร»), a doubled w keeping its second half; (3) a final ซ ฟ ส ษ ฏ ฎ is written bare and so is sounded («อัล-อะซีซ», «อัล-ละฏีฟ», «อัล-กุดดูส», «อัล-มุหีฏ», «อัล-วาริษ», «อัล-กอบิฎ»), the thanthakhat stays on ห ฮ («อัล-อิลาฮ์», «อัล-ฟัตตาห์», «อัส-สุบบูห์»); a space between words is a space («อัล-กอบิฎ อัล-บาสิฏ», «มาลิก อัล-มุลก»). No two names collide but the two written twice in the data (الحيي/الحييُ, السبوح/السُّبوح). Noted, not failed: a word-final cluster cannot be held by Thai, so «อัล-วิตร» may be read like «มิตร» with the r silent, and «มุลก» is unclear; Thai Muslim writing marks the vowelless consonant with the phinthu («วิตรฺ», «มุลกฺ»), as the scheme already does for the ʿayn («อฺ»): an improvement for later, with the Arabic name shown above",
+   "rule410": "Decision 410 (1 Dec): 8 of 110 re-spelt by the fixed rule set (shared/pron-schemes.ts); the rows before and after in relay/w1/0072-review-queue/say410/names-diff.md, for a re-read"
   },
   "Taml": {
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-   "note": "passed: the first review's rows are fixed as asked: a doubled consonant at a word's end once («அல்-ஹய்», «அல்-ஹக்», «அல்-பர்», «அர்-ரப்», «அல்-அலிய்»), ḫ as ஹ so الخبير «அல்-ஹபீர்» and الكبير «அல்-கபீர்» differ, ذ as த («துல்-ஜலாலி»); no two names collide. Noted, not failed (as for Mlym): a coda ʿayn or hamza is dropped («அல்-அலா», «அல்-முமின்», «அல்-முதீ») where Tamil Muslim books write the aytham («அல்-அஃலா», «அல்-முஃமின்», «அல்-முஃதீ»): an improvement for later"
+   "note": "passed: the first review's rows are fixed as asked: a doubled consonant at a word's end once («அல்-ஹய்», «அல்-ஹக்», «அல்-பர்», «அர்-ரப்», «அல்-அலிய்»), ḫ as ஹ so الخبير «அல்-ஹபீர்» and الكبير «அல்-கபீர்» differ, ذ as த («துல்-ஜலாலி»); no two names collide. Noted, not failed (as for Mlym): a coda ʿayn or hamza is dropped («அல்-அலா», «அல்-முமின்», «அல்-முதீ») where Tamil Muslim books write the aytham («அல்-அஃலா», «அல்-முஃமின்», «அல்-முஃதீ»): an improvement for later",
+   "rule410": "Decision 410 (1 Dec): 8 of 110 re-spelt by the fixed rule set (shared/pron-schemes.ts); the rows before and after in relay/w1/0072-review-queue/say410/names-diff.md, for a re-read"
   },
   "Mlym": {
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "note": "the Malayalam Muslim writing (ള for ض ظ, ഖ for ق, chillu letters); a coda ʿayn or hamza is dropped («അൽ-മുമിൻ» where books write «മുഅ്മിൻ»), noted, not failed"
+   "note": "the Malayalam Muslim writing (ള for ض ظ, ഖ for ق, chillu letters); a coda ʿayn or hamza is dropped («അൽ-മുമിൻ» where books write «മുഅ്മിൻ»), noted, not failed",
+   "rule410": "Decision 410 (1 Dec): 8 of 110 re-spelt by the fixed rule set (shared/pron-schemes.ts); the rows before and after in relay/w1/0072-review-queue/say410/names-diff.md, for a re-read"
   },
   "Ethi": {
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "note": "the Ethiopian Muslim writing; Geʿez does not mark i length or gemination, so الملك/المليك are both «አል-መሊክ», accepted as the script’s limit"
+   "note": "the Ethiopian Muslim writing; Geʿez does not mark i length or gemination, so الملك/المليك are both «አል-መሊክ», accepted as the script’s limit",
+   "rule410": "Decision 410 (1 Dec): 23 of 110 re-spelt by the fixed rule set (shared/pron-schemes.ts); the rows before and after in relay/w1/0072-review-queue/say410/names-diff.md, for a re-read"
   }
  },
  "names": {
