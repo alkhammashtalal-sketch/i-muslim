@@ -348,7 +348,7 @@ OCR2_ENGINES = {
     'ps': TESS.format('pus') + ' and Surya 0.4.15 (ps), line by line, add-on 0072-add269',
     'ml': TESS.format('mal') + ' and Surya 0.4.15 (ml), line by line, add-on 0072-add269',
     'yo': TESS.format('yor') + ' and EasyOCR 1.7.2 (latin_g2), line by line, add-on 0072-add269',
-    'vi': TESS.format('vie') + ' and macOS Vision (vi-VT), line by line, add-on 0072-add269',
+    'vi': "the edition's PDF text layer and macOS Vision (vi-VT), line by line, add-on 0072-add269",
 }
 
 # Each language: the edition (IslamHouse item and file) and how its translation paragraph sits after the Arabic.
