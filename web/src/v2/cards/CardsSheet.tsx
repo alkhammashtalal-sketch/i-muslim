@@ -31,8 +31,8 @@ import { IcDownload, IcShare } from '../reading/icons'
 import { Tabs, useToast } from '../reading/ui'
 import { DEFAULT_OPTS, defaultChoice, drawnIn, postRanges, setReady, SIZES, STYLES, unfitIn, type Block, type CardOpts, type Deck, type FontSize, type Page, type Shape, type Style, type UrduFace } from './model'
 import { drawCards, drawCover, layoutFor, loadFonts, loadKit, makeFiles, measureFor } from './draw'
-import { cardsStrings, countLine, fill } from './strings'
-import { fanStrings } from './strings-fan'
+import { cardsStrings, countLine, fill, styleName } from './strings'
+import { aboutOf, fanStrings } from './strings-fan'
 import './cards.css'
 import './cards-fan.css'
 import { numberLocale } from '../../i18n/digits'
@@ -123,9 +123,9 @@ function keep(key: string, v: string) {
 const FALLBACK: Style[] = ['manuscript', 'paper', 'geometry']
 /** The designs not offered in the square (decision 72, the review of add-on 0072-add171): their windows, the arch and the
  *  lobed oval at their cover's composition, hold no set there, so choosing one gave «المخطوطة» every time. */
-const NOT_SQUARE: Style[] = ['zellige', 'iznik']
+const NOT_SQUARE: Style[] = ['zellige', 'iznik', 'iznik2']
 /** The designs measured first for their swatch's line: the six whose text cards are their cover's window (decision 72). */
-const WINDOWS: Style[] = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik']
+const WINDOWS: Style[] = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2']
 /** Whether a set has Urdu text: the toggle «خط الأردو» is shown only then. */
 const hasUrdu = (d: Deck) => d.lang === 'ur' || d.sections.some((x) => x.blocks.some((b) => (b.kind === 'ayah' ? b.meaning?.lang === 'ur' : b.lang === 'ur')))
 function savedStyle(): Style {
@@ -689,7 +689,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
         )}
         {unfit.length > 0 && (
           <p className="cd-warn" role="note" data-testid="cards-style-unfit" data-drawn={drawn}>
-            {drawn !== style ? fill(s.styleTooSmall, { name: s[style], other: s[drawn] }) : s.noStyleHolds}
+            {drawn !== style ? fill(s.styleTooSmall, { name: styleName(s, style, lang), other: styleName(s, drawn, lang) }) : s.noStyleHolds}
           </p>
         )}
         {/* one row under the fan, as the approved board (decision 103): «احفظ الكل»، «حفظ فيديو»، «شارك» the filled one */}
@@ -752,7 +752,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
           </h3>
           <div ref={stylesRef} className="cd-styles" role="radiogroup" aria-labelledby={`${nofitId}-title`} data-testid="cards-styles" data-count={offered.length} data-measured={noFit?.key === fitKey && noFit.deck === deck && noFit.done ? 'true' : 'false'} onKeyDown={onStyleKey}>
             {offered.map((st) => (
-              <button key={st} type="button" role="radio" aria-checked={picked === st} tabIndex={picked === st ? 0 : -1} className="cd-style" data-style={st} data-drawn={st === drawn ? 'true' : undefined} data-fits={unfitStyles.has(st) ? 'false' : undefined} aria-label={s[st]} aria-describedby={unfitStyles.has(st) ? `${nofitId}-${st}` : undefined} onClick={() => pickStyle(st)}>
+              <button key={st} type="button" role="radio" aria-checked={picked === st} tabIndex={picked === st ? 0 : -1} className="cd-style" data-style={st} data-drawn={st === drawn ? 'true' : undefined} data-fits={unfitStyles.has(st) ? 'false' : undefined} aria-label={styleName(s, st, lang)} aria-describedby={unfitStyles.has(st) ? `${nofitId}-${st}` : undefined} onClick={() => pickStyle(st)}>
                 <span className="cd-minifan" data-shape={shape} aria-hidden="true">
                   {coversFor?.[st] ? (
                     <>
@@ -764,8 +764,8 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
                     <span className="cd-mini is-mid cd-style-wait" />
                   )}
                 </span>
-                <span className="cd-style-name">{s[st]}</span>
-                <span className="cd-style-about">{f.about[st]}</span>
+                <span className="cd-style-name">{styleName(s, st, lang)}</span>
+                <span className="cd-style-about">{aboutOf(f, st)}</span>
                 {unfitStyles.has(st) && (
                   <span className="cd-style-unfit" id={`${nofitId}-${st}`} data-testid="cards-style-nofit">
                     {s.styleNoFit}

@@ -4,6 +4,8 @@
 import type { Lang } from '../../../../shared/api'
 import { withPacks } from '../../i18n/pack-core'
 import type { BaseLang } from '../../../../shared/langs'
+import { numberLocale } from '../../i18n/digits'
+import type { Style } from './model'
 
 export type CardsStrings = {
   /** The button under every text that opens the builder. */
@@ -826,6 +828,19 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
 export const CARDS: Record<Lang, CardsStrings> = withPacks<CardsStrings>('web/src/v2/cards/strings.ts#CARDS', CARDS_BASE)
 
 export const cardsStrings = (lang: string): CardsStrings => CARDS[lang as Lang] ?? CARDS.ar
+/** A design's name. «إزنيق ٢» (Talal, 1 December 10:28: «إزنيق» bettered, its old frame kept as a choice) is «إزنيق»'s
+ *  own name and the number 2 in the interface's digits, as «المخطوطة المذهّبة ٢» and «السماء الممتدّة ٢» are named: no
+ *  new word to translate. */
+export const styleName = (s: CardsStrings, st: Style, lang: string): string => {
+  if (st !== 'iznik2') return s[st]
+  let two = '2'
+  try {
+    two = new Intl.NumberFormat(numberLocale(lang), { useGrouping: false }).format(2)
+  } catch {
+    // the Latin digit
+  }
+  return `${s.iznik} ${two}`
+}
 export const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k: string) => String(v[k] ?? `{${k}}`))
 
 /** «{n} كروت» with the Arabic number's own form: كرت واحد، كرتان، ٣–١٠ كروت، ١١ فأكثر كرتًا. */

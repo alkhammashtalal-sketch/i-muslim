@@ -19,7 +19,7 @@
 import { isStory, type Shape } from './model'
 import { SAFE } from './legible'
 import { ILL_GOLD, ILL_INK, ILL_SHADOW, illShape, KATIBEH_FACE, type IllShape, type IllStyle, type Rect, type Slot } from './illuminated'
-import { BETA, darkenCanvas, G, I, IZNIK, iznikGround, MP, TASHJIR_TOP, tashjirPage, Z } from './designs-r7'
+import { BETA, darkenCanvas, G, I, I2, IZNIK, iznikEdge, iznikFrame, iznikGround, MP, TASHJIR_TOP, tashjirPage, Z } from './designs-r7'
 import { quiltLeaf, quiltRows } from './quilt'
 
 export type P = [number, number]
@@ -1126,8 +1126,8 @@ function zelligeShape(shape: Shape, W: number, H: number): TextShape {
  *  and its lobed oval grown into a rectangle with arched corners in the middle: the same three lobed lines (turquoise,
  *  the rose's, the cobalt field's edge) and the white line inside, the lobes as large as the cover's (its 30 round the
  *  oval: more round the longer frame). */
-function iznikShape(shape: Shape, W: number, H: number): TextShape {
-  const base = illShape('iznik', shape, W, H)
+function iznikShape(shape: Shape, W: number, H: number, style: 'iznik' | 'iznik2' = 'iznik'): TextShape {
+  const base = illShape(style, shape, W, H)
   const band = bandOf(shape, H)
   // the window in the middle of the band of flowers (iznikGround's `band`): its turquoise line's lobes 118 px from the
   // card's edge across (the flowers on their stem by the border), 124 down from the top and up from the foot (under the
@@ -1199,6 +1199,29 @@ function iznikShape(shape: Shape, W: number, H: number): TextShape {
     rule: I.turqLight,
     key: `text|${shape}`,
     draw(ctx, W, H) {
+      // «إزنيق ٢» (Talal, 1 December 10:28): the same window, its lines at their places, in the whole frame
+      if (style === 'iznik2') {
+        const pearls: P[] = []
+        for (let i = 0; i < n; i++) {
+          const [p, nn] = at(((i + 0.5) * per) / n)
+          pearls.push([p[0] + nn[0] * 26, p[1] + nn[1] * 26])
+        }
+        iznikFrame(ctx, W, H, 'text', C, null, (ctx) => {
+          iznikEdge(ctx, (o, depth) => lobed(ctx, o, depth), pearls)
+          ctx.beginPath()
+          for (let i = 0; i <= 400; i++) {
+            const [p, nn] = at((i * per) / 400)
+            const q: P = [p[0] - nn[0] * 26, p[1] - nn[1] * 26]
+            if (i) ctx.lineTo(...q)
+            else ctx.moveTo(...q)
+          }
+          ctx.closePath()
+          ctx.lineWidth = 2.5
+          ctx.strokeStyle = I2.white
+          ctx.stroke()
+        })
+        return
+      }
       iznikGround(ctx, W, H, shape, C, (ctx, ink) => {
         ctx.beginPath()
         lobed(ctx, 18, 16)
@@ -1240,7 +1263,7 @@ export function textShape(style: IllStyle, shape: Shape, W: number, H: number): 
   else if (style === 'tashjir') t = tashjirShape(shape, W, H)
   else if (style === 'mamluk') t = mamlukShape(shape, W, H)
   else if (style === 'zellige') t = zelligeShape(shape, W, H)
-  else if (style === 'iznik') t = iznikShape(shape, W, H)
+  else if (style === 'iznik' || style === 'iznik2') t = iznikShape(shape, W, H, style)
   shapes.set(key, t)
   return t
 }

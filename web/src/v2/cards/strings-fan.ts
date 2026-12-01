@@ -35,7 +35,7 @@ export type CardsFanStrings = {
    *  it was ««مسلم» ✦ App Store»): the code opens the site's page /get, not a store. */
   getApp: string
   /** A short line under each design's name in the strip: what it looks like. */
-  about: Record<Style, string>
+  about: Record<Exclude<Style, 'iznik2'>, string>
 }
 
 const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
@@ -412,3 +412,5 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
 }
 export const CARDS_FAN: Record<Lang, CardsFanStrings> = withPacks<CardsFanStrings>('web/src/v2/cards/strings-fan.ts#CARDS_FAN', CARDS_FAN_BASE)
 export const fanStrings = (lang: string): CardsFanStrings => CARDS_FAN[lang as Lang] ?? CARDS_FAN.ar
+/** The line under a design's name: «إزنيق ٢» says what «إزنيق» says (the same tile, its frame whole). */
+export const aboutOf = (f: CardsFanStrings, st: Style): string => f.about[st === 'iznik2' ? 'iznik' : st]

@@ -77,6 +77,7 @@ ILL_SIZES.tashjir = SIZES(40, true)
 ILL_SIZES.mamluk = SIZES(46)
 ILL_SIZES.zellige = SIZES(46)
 ILL_SIZES.iznik = SIZES(44)
+ILL_SIZES.iznik2 = SIZES(44)
 ILL_SIZES.kufic = SIZES(64)
 
 const base = (style: IllStyle, body: Rect, crown: Slot, foot: Slot, x: Partial<IllShape>): IllShape => ({
@@ -1099,6 +1100,601 @@ export function iznikGround(ctx: CanvasRenderingContext2D, W: number, H: number,
   ctx.strokeRect(BORDER + 4.5, BORDER + 4.5, W - 2 * BORDER - 9, H - 2 * BORDER - 9)
 }
 
+// MARK: - D2. «إزنيق ٢»
+
+// Talal, 1 December 10:28 (relay/w1/go.md): «لا بالنسبة للتصميم حسنه، لا تخليه زي ما هو.» The tile of «إزنيق» made a
+// whole frame: a cobalt border with its white running scroll all round, a guard of the bole's coral red, a band of the
+// saz style's running scroll on the tile's white down every side (its tulips, carnations, pomegranates and hatayi
+// rosettes in the pockets of the wave, a saz leaf at each turn, a rosette at each corner), and in the field round the
+// window quarter medallions at the corners (on the cover, a spray of a tulip, two carnations and saz leaves beyond each,
+// and a hanging medallion where the story leaves room above and under the oval). The window and the cover's oval are
+// «إزنيق»'s own, point for point, and their cobalt field the same colour: the text's room, place and ground unchanged
+// (./templates.ts). Drawn by code, every motif its own measured path; no person and no animal.
+
+/** «إزنيق ٢»'s colours: the cobalt field of «إزنيق» (the text's ground, unchanged); the tile's white; cobalt, turquoise
+ *  and the emerald of the saz leaves; the bole's coral red in touches (the guard, a hairline in the window's edge, the
+ *  carnations, the pomegranates' seeds, a rosette's heart); every shape outlined in the tile's near-black. */
+export const I2 = { field: I.cobalt, ground: '#f5f3ec', cobalt: '#173f86', blue: '#2b63b0', turq: '#2a9ea4', turqLight: '#93d3cf', red: '#c4432d', green: '#2f7d50', greenDark: '#1c5233', line: '#15191d', white: '#fdfcf7' }
+/** The frame's measures, card px from the edge: the border, the guard's line, the band of the running scroll (its two
+ *  edges) and the band's inner rule. */
+export const F2 = { border: 46, guard: 52, band0: 58, band1: 136, rule: 141 }
+
+/** The motifs of «إزنيق ٢», each in a unit box (its base at the origin, its head up to y = −1), drawn at a place, size
+ *  and turn by `at`; outlines in card px whatever the size. */
+export function iznikMotifs(ctx: CanvasRenderingContext2D) {
+  let unit = 1
+  const at = (x: number, y: number, s: number, rot: number, f: () => void) => {
+    const was = unit
+    ctx.save()
+    ctx.translate(x, y)
+    ctx.rotate(rot)
+    ctx.scale(s, s)
+    unit = was * s
+    f()
+    unit = was
+    ctx.restore()
+  }
+  const ink = (fill: string, lw = 1.6) => {
+    ctx.fillStyle = fill
+    ctx.fill()
+    ctx.lineWidth = lw / unit
+    ctx.strokeStyle = I2.line
+    ctx.lineJoin = 'round'
+    ctx.stroke()
+  }
+  const hair = (color: string, lw: number) => {
+    ctx.lineWidth = lw / unit
+    ctx.strokeStyle = color
+    ctx.lineCap = 'round'
+    ctx.stroke()
+  }
+  const dot = (x: number, y: number, r: number, fill: string, lw = 0) => {
+    ctx.beginPath()
+    ctx.arc(x, y, r, 0, 2 * Math.PI)
+    if (lw) ink(fill, lw)
+    else {
+      ctx.fillStyle = fill
+      ctx.fill()
+    }
+  }
+  /** Two small sepals at a flower's foot. */
+  const sepals = () => {
+    for (const s of [-1, 1]) {
+      ctx.beginPath()
+      ctx.moveTo(0, 0)
+      ctx.bezierCurveTo(s * 0.08, -0.02, s * 0.2, -0.06, s * 0.26, -0.2)
+      ctx.bezierCurveTo(s * 0.16, -0.16, s * 0.06, -0.14, 0, -0.1)
+      ctx.closePath()
+      ink(I2.green, 1.2)
+    }
+  }
+  /** The Ottoman tulip: three petals, the outer two curling out to points, the middle one the tallest. */
+  const tulip = (body: string, heart: string) => {
+    sepals()
+    ctx.beginPath()
+    ctx.moveTo(-0.08, -0.06)
+    ctx.bezierCurveTo(-0.3, -0.12, -0.4, -0.5, -0.31, -0.9)
+    ctx.bezierCurveTo(-0.25, -0.74, -0.19, -0.66, -0.12, -0.62)
+    ctx.bezierCurveTo(-0.13, -0.8, -0.08, -0.94, 0, -1.03)
+    ctx.bezierCurveTo(0.08, -0.94, 0.13, -0.8, 0.12, -0.62)
+    ctx.bezierCurveTo(0.19, -0.66, 0.25, -0.74, 0.31, -0.9)
+    ctx.bezierCurveTo(0.4, -0.5, 0.3, -0.12, 0.08, -0.06)
+    ctx.closePath()
+    ink(body)
+    // the middle petal's lens over the others
+    ctx.beginPath()
+    ctx.moveTo(0, -0.16)
+    ctx.bezierCurveTo(-0.13, -0.32, -0.12, -0.7, 0, -0.9)
+    ctx.bezierCurveTo(0.12, -0.7, 0.13, -0.32, 0, -0.16)
+    ctx.closePath()
+    ink(heart, 1.1)
+    ctx.beginPath()
+    ctx.moveTo(0, -0.24)
+    ctx.lineTo(0, -0.78)
+    hair(I2.white, 1.1)
+  }
+  /** The carnation: a cup, and a fan of five toothed petals over it. */
+  const carnation = () => {
+    ctx.beginPath()
+    ctx.moveTo(-0.08, 0)
+    ctx.lineTo(-0.12, -0.26)
+    ctx.quadraticCurveTo(0, -0.31, 0.12, -0.26)
+    ctx.lineTo(0.08, 0)
+    ctx.closePath()
+    ink(I2.green, 1.2)
+    const cy = -0.32
+    const a0 = Math.PI + 0.28
+    const a1 = 2 * Math.PI - 0.28
+    ctx.beginPath()
+    ctx.moveTo(-0.13, cy + 0.04)
+    for (let i = 0; i <= 150; i++) {
+      const t = i / 150
+      const a = a0 + (a1 - a0) * t
+      const lobe = Math.abs(Math.sin(5 * Math.PI * t))
+      const tooth = i % 6 < 3 ? 0.035 : 0
+      const r = 0.5 * (0.78 + 0.22 * Math.sqrt(lobe)) + tooth
+      ctx.lineTo(r * Math.cos(a), cy + r * Math.sin(a))
+    }
+    ctx.lineTo(0.13, cy + 0.04)
+    ctx.closePath()
+    ink(I2.red)
+    // the petals' white veins from the cup, one to each lobe
+    ctx.beginPath()
+    for (let k = 0; k < 5; k++) {
+      const a = a0 + ((a1 - a0) * (k + 0.5)) / 5
+      ctx.moveTo(0.2 * Math.cos(a), cy + 0.2 * Math.sin(a))
+      ctx.lineTo(0.4 * Math.cos(a), cy + 0.4 * Math.sin(a))
+    }
+    hair(I2.white, 1.2)
+    ctx.beginPath()
+    ctx.arc(0, cy, 0.19, Math.PI, 2 * Math.PI)
+    ctx.closePath()
+    ink(I2.cobalt, 1.2)
+  }
+  /** The pomegranate: its crown of three points, its cobalt rind, and in it a coral window of seeds. */
+  const pomegranate = () => {
+    sepals()
+    ctx.beginPath()
+    ctx.moveTo(-0.13, -0.68)
+    ctx.lineTo(-0.22, -0.93)
+    ctx.lineTo(-0.07, -0.81)
+    ctx.lineTo(0, -1.0)
+    ctx.lineTo(0.07, -0.81)
+    ctx.lineTo(0.22, -0.93)
+    ctx.lineTo(0.13, -0.68)
+    ctx.closePath()
+    ink(I2.turq, 1.3)
+    ctx.beginPath()
+    ctx.moveTo(0, -0.08)
+    ctx.bezierCurveTo(-0.26, -0.1, -0.38, -0.32, -0.36, -0.46)
+    ctx.bezierCurveTo(-0.34, -0.64, -0.2, -0.74, 0, -0.73)
+    ctx.bezierCurveTo(0.2, -0.74, 0.34, -0.64, 0.36, -0.46)
+    ctx.bezierCurveTo(0.38, -0.32, 0.26, -0.1, 0, -0.08)
+    ctx.closePath()
+    ink(I2.cobalt)
+    ctx.beginPath()
+    ctx.moveTo(0, -0.18)
+    ctx.bezierCurveTo(-0.2, -0.26, -0.22, -0.56, 0, -0.65)
+    ctx.bezierCurveTo(0.22, -0.56, 0.2, -0.26, 0, -0.18)
+    ctx.closePath()
+    ink(I2.red, 1.1)
+    for (const [x, y] of [
+      [0, -0.3],
+      [-0.07, -0.4],
+      [0.07, -0.4],
+      [0, -0.5],
+      [-0.06, -0.58],
+      [0.06, -0.58],
+    ])
+      dot(x, y, 0.032, I2.white)
+  }
+  /** The hatayi rosette: eight petals round a turquoise heart, coral at its middle. */
+  const rosette = (petal: string = I2.cobalt) => {
+    for (let k = 0; k < 8; k++) {
+      ctx.save()
+      ctx.rotate((k * Math.PI) / 4)
+      ctx.beginPath()
+      ctx.moveTo(0, -0.14)
+      ctx.bezierCurveTo(-0.17, -0.22, -0.16, -0.44, 0, -0.5)
+      ctx.bezierCurveTo(0.16, -0.44, 0.17, -0.22, 0, -0.14)
+      ctx.closePath()
+      ink(petal, 1.3)
+      ctx.restore()
+    }
+    dot(0, 0, 0.2, I2.turq, 1.3)
+    dot(0, 0, 0.08, I2.red)
+    for (let k = 0; k < 8; k++) dot(0.36 * Math.cos(((k + 0.5) * Math.PI) / 4), 0.36 * Math.sin(((k + 0.5) * Math.PI) / 4), 0.035, I2.turqLight)
+  }
+  /** A saz leaf from its foot (0, 0) to its tip (1, 0): curved, its upper edge toothed, its vein darker. */
+  const saz = (fill: string = I2.green) => {
+    ctx.beginPath()
+    ctx.moveTo(0, 0)
+    const n = 40
+    for (let i = 1; i <= n; i++) {
+      const t = i / n
+      const u = 1 - t
+      const x = 3 * u * u * t * 0.25 + 3 * u * t * t * 0.7 + t * t * t
+      const y = 3 * u * u * t * -0.24 + 3 * u * t * t * -0.26
+      const tooth = i < n && i % 4 === 2 ? -0.03 * Math.sin(Math.PI * t) : 0
+      ctx.lineTo(x, y + tooth)
+    }
+    ctx.bezierCurveTo(0.72, -0.03, 0.32, 0.07, 0, 0)
+    ctx.closePath()
+    ink(fill, 1.2)
+    ctx.beginPath()
+    ctx.moveTo(0.06, -0.03)
+    ctx.bezierCurveTo(0.35, -0.12, 0.7, -0.12, 0.95, -0.01)
+    hair(I2.greenDark, 1)
+  }
+  /** A palmette for the medallions, white on the cobalt: five lobes over a turquoise heart. */
+  const palmette = () => {
+    ctx.beginPath()
+    ctx.moveTo(-0.14, 0)
+    for (let i = 0; i <= 100; i++) {
+      const t = i / 100
+      const a = Math.PI + 0.2 + (Math.PI - 0.4) * t
+      const r = 0.52 * (0.74 + 0.26 * Math.sqrt(Math.abs(Math.sin(5 * Math.PI * t))))
+      ctx.lineTo(r * Math.cos(a), -0.12 + r * Math.sin(a))
+    }
+    ctx.lineTo(0.14, 0)
+    ctx.closePath()
+    ink(I2.white, 1.3)
+    ctx.beginPath()
+    ctx.moveTo(-0.1, -0.02)
+    ctx.bezierCurveTo(-0.2, -0.2, -0.12, -0.4, 0, -0.48)
+    ctx.bezierCurveTo(0.12, -0.4, 0.2, -0.2, 0.1, -0.02)
+    ctx.closePath()
+    ink(I2.turq, 1.1)
+    dot(0, -0.2, 0.06, I2.red)
+  }
+  return { at, ink, hair, dot, tulip, carnation, pomegranate, rosette, saz, palmette, get unit() { return unit } }
+}
+
+/** «إزنيق ٢»'s tile: the ground, the band of the running scroll down every side, the corner pieces (`kind`: the text
+ *  card's quarter medallions; the cover's, with their sprays, kept clear of its oval `oval` [a, b] round C), the window
+ *  or the oval (`cartouche`, drawn over the field), and over all the border, its scroll, the guard and the rules. */
+export function iznikFrame(ctx: CanvasRenderingContext2D, W: number, H: number, kind: 'cover' | 'text', C: P, oval: [number, number] | null, cartouche: (ctx: CanvasRenderingContext2D) => void) {
+  const m = iznikMotifs(ctx)
+  const { band0, band1, rule, border, guard } = F2
+  ctx.save()
+  ctx.fillStyle = I2.ground
+  ctx.fillRect(0, 0, W, H)
+  // MARK: the band, side by side: u along the side, v across it (0 at its outer edge)
+  const h = band1 - band0
+  const c = h / 2
+  const A = 16
+  const run = (L: number) => {
+    // the run between the corner blocks, a whole number of half waves, mirrored about its middle
+    const a = band1
+    const b = L - band1
+    const n = Math.max(3, Math.round((b - a) / 74))
+    const half = (b - a) / n
+    const mid = (a + b) / 2
+    const v = (u: number) => c + A * Math.cos((Math.PI * (u - mid)) / half)
+    // the stem, from the corner block's middle at each end
+    ctx.beginPath()
+    ctx.moveTo(band0 + c, c)
+    ctx.quadraticCurveTo(a - 6, v(a), a, v(a))
+    for (let u = a; u <= b; u += 2) ctx.lineTo(u, v(u))
+    ctx.lineTo(b, v(b))
+    ctx.quadraticCurveTo(b + 6, v(b), L - band0 - c, c)
+    ctx.lineCap = 'round'
+    ctx.lineJoin = 'round'
+    ctx.lineWidth = 6
+    ctx.strokeStyle = I2.line
+    ctx.stroke()
+    ctx.lineWidth = 3.4
+    ctx.strokeStyle = I2.green
+    ctx.stroke()
+    const J = Math.floor((n - 1) / 2)
+    // a saz leaf at each turn of the wave, along the stem, away from the middle
+    for (let j = -J - 1; j <= J; j++) {
+      const u = mid + (j + 0.5) * half
+      if (u < a + 8 || u > b - 8) continue
+      const away = u > mid ? 1 : -1
+      const slope = (v(u + 1) - v(u - 1)) / 2
+      const ang = Math.atan2(slope * away, away)
+      const side = v(u + away * half * 0.5) > c ? -1 : 1
+      m.at(u, c, 40, ang, () => {
+        ctx.rotate(side * away * -0.42)
+        ctx.scale(1, side * away)
+        m.saz()
+      })
+    }
+    // the flowers in the wave's pockets: the pomegranate in the middle, then tulip, carnation, rosette in turn
+    for (let j = -J; j <= J; j++) {
+      const u = mid + j * half
+      const inner = j % 2 === 0
+      const v0 = inner ? c + A : c - A
+      const k = Math.abs(j)
+      const which = k === 0 ? 'pom' : (['tulip', 'carn', 'ros'] as const)[(k - 1) % 3]
+      const rot = inner ? 0 : Math.PI
+      if (which === 'ros') m.at(u, inner ? v0 - 22 : v0 + 22, 40, 0, () => m.rosette())
+      else
+        m.at(u, v0 + (inner ? -2 : 2), which === 'pom' ? 46 : 44, rot, () => {
+          if (which === 'pom') m.pomegranate()
+          else if (which === 'tulip') m.tulip(I2.cobalt, I2.turq)
+          else m.carnation()
+        })
+    }
+  }
+  const sides: [number, number, number, number, number, number, number][] = [
+    // L, then the transform from (u, v) to the card
+    [W, 1, 0, 0, 1, 0, band0],
+    [W, 1, 0, 0, -1, 0, H - band0],
+    [H, 0, 1, 1, 0, band0, 0],
+    [H, 0, 1, -1, 0, W - band0, 0],
+  ]
+  for (const [L, a, b, cc, d, e, f] of sides) {
+    ctx.save()
+    ctx.transform(a, b, cc, d, e, f)
+    run(L)
+    ctx.restore()
+  }
+  // the corner blocks' rosettes, where the stems meet
+  for (const [x, y] of [
+    [band0 + c, band0 + c],
+    [W - band0 - c, band0 + c],
+    [band0 + c, H - band0 - c],
+    [W - band0 - c, H - band0 - c],
+  ])
+    m.at(x, y, 62, Math.PI / 8, () => m.rosette(I2.blue))
+  // the band's edges: a fine line at its outer edge, the cobalt rule and a turquoise hairline at its inner edge
+  ctx.lineJoin = 'miter'
+  ctx.strokeStyle = I2.line
+  ctx.lineWidth = 1.6
+  ctx.strokeRect(band0, band0, W - 2 * band0, H - 2 * band0)
+  ctx.strokeRect(band1, band1, W - 2 * band1, H - 2 * band1)
+  ctx.strokeStyle = I2.cobalt
+  ctx.lineWidth = 4
+  ctx.strokeRect(rule - 2, rule - 2, W - 2 * rule + 4, H - 2 * rule + 4)
+  ctx.strokeStyle = I2.turq
+  ctx.lineWidth = 1.6
+  ctx.strokeRect(rule + 3.5, rule + 3.5, W - 2 * rule - 7, H - 2 * rule - 7)
+  // MARK: the corner pieces: a quarter medallion at each inner corner of the band; on the cover a spray beyond it
+  const R = kind === 'cover' ? 96 : 68
+  const clear = (x: number, y: number, gap: number) => !oval || ((x - C[0]) / (oval[0] + gap)) ** 2 + ((y - C[1]) / (oval[1] + gap)) ** 2 > 1
+  const p0 = rule + 5.5
+  const D = Math.PI / 4
+  const pol = (d: number, a: number): P => [d * Math.cos(a), d * Math.sin(a)]
+  const stem = (pts: P[]) => {
+    ctx.beginPath()
+    ctx.moveTo(...pts[0])
+    ctx.bezierCurveTo(...pts[1], ...pts[2], ...pts[3])
+    ctx.lineCap = 'round'
+    ctx.lineWidth = 5.5
+    ctx.strokeStyle = I2.line
+    ctx.stroke()
+    ctx.lineWidth = 3
+    ctx.strokeStyle = I2.green
+    ctx.stroke()
+  }
+  for (const [sx, sy] of [
+    [1, 1],
+    [-1, 1],
+    [1, -1],
+    [-1, -1],
+  ]) {
+    const ox = sx > 0 ? p0 : W - p0
+    const oy = sy > 0 ? p0 : H - p0
+    const card = ([x, y]: P): P => [ox + sx * x, oy + sy * y]
+    ctx.save()
+    ctx.translate(ox, oy)
+    ctx.scale(sx, sy)
+    // the cover's spray, clear of the oval by 14 px or not drawn: a tulip on the diagonal, a carnation on each side on
+    // its curved stalk, a saz leaf between, all from under the medallion
+    const tips: P[] = [pol(R + 38 + 58, D), pol(R + 48 + 46, D + 0.5), pol(R + 48 + 46, D - 0.5), pol(R + 2 + 64, D + 0.24), pol(R + 2 + 64, D - 0.24)]
+    if (kind === 'cover' && tips.every((t) => clear(...card(t), 14))) {
+      stem([pol(R - 8, D), pol(R + 10, D), pol(R + 26, D), pol(R + 38, D)])
+      for (const s of [-1, 1]) {
+        const a = D + s * 0.5
+        stem([pol(R - 8, D + s * 0.1), pol(R + 18, D + s * 0.28), pol(R + 36, a), pol(R + 48, a)])
+        const la = D + s * 0.24
+        m.at(...pol(R + 2, la), 64, la, () => {
+          ctx.scale(1, -s)
+          m.saz()
+        })
+        m.at(...pol(R + 48, a), 46, a + Math.PI / 2, () => m.carnation())
+      }
+      m.at(...pol(R + 38, D), 58, D + Math.PI / 2, () => m.tulip(I2.cobalt, I2.turq))
+    }
+    // the quarter medallion: four lobes over the quarter, a turquoise line inside them; a palmette on the diagonal, a
+    // white trefoil on each side, coral at the corner
+    const lobes = (r: number, depth: number) => {
+      ctx.beginPath()
+      ctx.moveTo(0, 0)
+      ctx.lineTo(r, 0)
+      for (let i = 0; i < 4; i++) {
+        const t0 = (i / 4) * (Math.PI / 2)
+        const t1 = ((i + 1) / 4) * (Math.PI / 2)
+        const tm = (t0 + t1) / 2
+        const rm = r + depth
+        ctx.quadraticCurveTo(2 * rm * Math.cos(tm) - (r * Math.cos(t0) + r * Math.cos(t1)) / 2, 2 * rm * Math.sin(tm) - (r * Math.sin(t0) + r * Math.sin(t1)) / 2, r * Math.cos(t1), r * Math.sin(t1))
+      }
+      ctx.closePath()
+    }
+    lobes(R, 10)
+    m.ink(I2.field, 2)
+    lobes(R - 9, 7)
+    ctx.lineWidth = 1.6
+    ctx.strokeStyle = I2.turqLight
+    ctx.stroke()
+    m.at(...pol(R * 0.1, D), R * 0.74, D + Math.PI / 2, () => m.palmette())
+    for (const s of [-1, 1]) {
+      const a = D + s * 0.56
+      const [tx, ty] = pol(R * 0.66, a)
+      const [ux, uy] = [Math.cos(a), Math.sin(a)]
+      m.dot(tx + ux * R * 0.05, ty + uy * R * 0.05, R * 0.075, I2.white)
+      for (const k of [-1, 1]) m.dot(tx - ux * R * 0.03 - k * uy * R * 0.075, ty - uy * R * 0.03 + k * ux * R * 0.075, R * 0.055, I2.white)
+    }
+    m.dot(0, 0, R * 0.08, I2.red)
+    ctx.restore()
+  }
+  // the cover's hanging medallions above and under its oval, where the story leaves room
+  if (kind === 'cover' && oval)
+    for (const sy of [-1, 1]) {
+      const edge = sy < 0 ? rule + 5.5 : H - rule - 5.5
+      const room = sy < 0 ? C[1] - oval[1] - edge : edge - (C[1] + oval[1])
+      if (room < 100) continue
+      const r = Math.min(70, room - 34)
+      // a half medallion of six lobes hanging from the band's rule into the field
+      ctx.save()
+      ctx.translate(C[0], edge)
+      ctx.scale(1, -sy)
+      ctx.beginPath()
+      ctx.moveTo(r, 0)
+      for (let i = 0; i < 6; i++) {
+        const t0 = (i / 6) * Math.PI
+        const t1 = ((i + 1) / 6) * Math.PI
+        const tm = (t0 + t1) / 2
+        const rm = r + 9
+        ctx.quadraticCurveTo(2 * rm * Math.cos(tm) - (r * Math.cos(t0) + r * Math.cos(t1)) / 2, 2 * rm * Math.sin(tm) - (r * Math.sin(t0) + r * Math.sin(t1)) / 2, r * Math.cos(t1), r * Math.sin(t1))
+      }
+      ctx.closePath()
+      m.ink(I2.field, 2)
+      m.at(0, r * 0.06, r * 0.86, Math.PI, () => m.palmette())
+      for (const s of [-1, 1]) {
+        const f = Math.PI / 2 + s * 0.95
+        m.at(r * 0.56 * Math.cos(f), r * 0.56 * Math.sin(f), r * 0.4, f + Math.PI / 2, () => m.tulip(I2.white, I2.turq))
+      }
+      ctx.restore()
+    }
+  cartouche(ctx)
+  // MARK: the border: cobalt, a white running scroll with its trefoils
+  ctx.beginPath()
+  ctx.rect(0, 0, W, H)
+  ctx.rect(border, border, W - 2 * border, H - 2 * border)
+  ctx.fillStyle = I2.field
+  ctx.fill('evenodd')
+  const bc = border / 2
+  const brun = (L: number) => {
+    const a = border
+    const b = L - border
+    const n = Math.max(4, 2 * Math.round((b - a) / 76))
+    const half = (b - a) / n
+    const mid = (a + b) / 2
+    const v = (u: number) => bc + 8 * Math.cos((Math.PI * (u - mid)) / half)
+    ctx.beginPath()
+    for (let u = a + 4; u <= b - 4; u += 2) {
+      if (u === a + 4) ctx.moveTo(u, v(u))
+      else ctx.lineTo(u, v(u))
+    }
+    ctx.lineWidth = 2.6
+    ctx.strokeStyle = I2.white
+    ctx.lineCap = 'round'
+    ctx.stroke()
+    for (let j = -Math.floor(n / 2); j <= Math.floor(n / 2); j++) {
+      const u = mid + j * half
+      if (u < a + 14 || u > b - 14) continue
+      const up = j % 2 === 0
+      // a trefoil in the wave's pocket, its head across the border
+      ctx.save()
+      ctx.translate(u, v(u))
+      ctx.scale(1, up ? -1 : 1)
+      ctx.beginPath()
+      ctx.moveTo(0, 0)
+      ctx.lineTo(0, 7)
+      ctx.lineWidth = 2
+      ctx.strokeStyle = I2.white
+      ctx.stroke()
+      for (const [x, y, r] of [
+        [0, 12.5, 4],
+        [-4.6, 9, 3],
+        [4.6, 9, 3],
+      ]) {
+        ctx.beginPath()
+        ctx.arc(x, y, r, 0, 2 * Math.PI)
+        ctx.fillStyle = I2.white
+        ctx.fill()
+      }
+      ctx.restore()
+      // a turquoise seed at the turn
+      ctx.beginPath()
+      ctx.arc(u + half / 2, bc, 2.6, 0, 2 * Math.PI)
+      ctx.fillStyle = I2.turqLight
+      if (u + half / 2 < b - 10) ctx.fill()
+    }
+  }
+  for (const [L, a, b, cc, d, e, f] of [
+    [W, 1, 0, 0, 1, 0, 0],
+    [W, 1, 0, 0, -1, 0, H],
+    [H, 0, 1, 1, 0, 0, 0],
+    [H, 0, 1, -1, 0, W, 0],
+  ]) {
+    ctx.save()
+    ctx.transform(a, b, cc, d, e, f)
+    brun(L)
+    ctx.restore()
+  }
+  // the corners are the cards' own: a turquoise diamond there (draw.ts diamondColor)
+  ctx.lineJoin = 'miter'
+  ctx.strokeStyle = I2.turq
+  ctx.lineWidth = 2
+  ctx.strokeRect(5, 5, W - 10, H - 10)
+  ctx.strokeStyle = I2.line
+  ctx.lineWidth = 2.4
+  ctx.strokeRect(border, border, W - 2 * border, H - 2 * border)
+  // the guard: the bole's coral line between the border and the band
+  ctx.strokeStyle = I2.red
+  ctx.lineWidth = 3
+  ctx.strokeRect(guard, guard, W - 2 * guard, H - 2 * guard)
+  ctx.restore()
+}
+
+/** The lobed edge of «إزنيق ٢»'s window and oval: «إزنيق»'s three lobed lines at their places, in the new colours — a
+ *  turquoise band with a white pearl in each lobe, a band of the tile's white with the coral hairline in it, and the
+ *  cobalt field. `lobed(o, depth)` traces a lobed line `o` px out from the frame's own line; `pearl(i)` the middle of
+ *  lobe i, 24 px out; `n` lobes. */
+export function iznikEdge(ctx: CanvasRenderingContext2D, lobed: (o: number, depth: number) => void, pearls: P[]) {
+  const ink = (fill: string, lw: number) => {
+    ctx.fillStyle = fill
+    ctx.fill()
+    ctx.lineWidth = lw
+    ctx.strokeStyle = I2.line
+    ctx.lineJoin = 'round'
+    ctx.stroke()
+  }
+  ctx.beginPath()
+  lobed(18, 16)
+  ink(I2.turq, 2.6)
+  ctx.beginPath()
+  lobed(2, 12)
+  ink(I2.ground, 1.8)
+  ctx.beginPath()
+  lobed(-3, 11)
+  ctx.lineWidth = 2.4
+  ctx.strokeStyle = I2.red
+  ctx.stroke()
+  ctx.beginPath()
+  lobed(-8, 10)
+  ink(I2.field, 2)
+  for (const [x, y] of pearls) {
+    ctx.beginPath()
+    ctx.arc(x, y, 4, 0, 2 * Math.PI)
+    ink(I2.white, 1.3)
+  }
+}
+
+R7.iznik2 = (shape, W) => {
+  // «إزنيق»'s own oval, body, slots and inks (its text unchanged); its drawing the new frame's
+  const old = R7.iznik!(shape, W, 0)
+  const C: P = [W / 2, IZNIK[shape].cy]
+  const EA = 352
+  const EB = IZNIK[shape].eb
+  const lobedAt = (ctx: CanvasRenderingContext2D, a: number, b: number, n: number, depth: number) => {
+    for (let i = 0; i < n; i++) {
+      const t0 = (i / n) * 2 * Math.PI - Math.PI / 2
+      const t1 = ((i + 1) / n) * 2 * Math.PI - Math.PI / 2
+      const tm = (t0 + t1) / 2
+      const p0: P = [C[0] + a * Math.cos(t0), C[1] + b * Math.sin(t0)]
+      const p1: P = [C[0] + a * Math.cos(t1), C[1] + b * Math.sin(t1)]
+      const pm: P = [C[0] + (a + depth) * Math.cos(tm), C[1] + (b + depth) * Math.sin(tm)]
+      if (i === 0) ctx.moveTo(...p0)
+      ctx.quadraticCurveTo(2 * pm[0] - (p0[0] + p1[0]) / 2, 2 * pm[1] - (p0[1] + p1[1]) / 2, ...p1)
+    }
+    ctx.closePath()
+  }
+  const pearls: P[] = []
+  for (let i = 0; i < 30; i++) {
+    const tm = ((i + 0.5) / 30) * 2 * Math.PI - Math.PI / 2
+    pearls.push([C[0] + (EA + 26) * Math.cos(tm), C[1] + (EB + 26) * Math.sin(tm)])
+  }
+  return {
+    ...old,
+    style: 'iznik2',
+    draw(ctx, W, H) {
+      iznikFrame(ctx, W, H, 'cover', C, [EA + 34, EB + 34], (ctx) => {
+        iznikEdge(ctx, (o, depth) => lobedAt(ctx, EA + o, EB + o, 30, depth), pearls)
+        ctx.beginPath()
+        ctx.ellipse(C[0], C[1], EA - 26, EB - 26, 0, 0, 2 * Math.PI)
+        ctx.lineWidth = 2.5
+        ctx.strokeStyle = I2.white
+        ctx.stroke()
+      })
+    },
+  }
+}
+
 // MARK: - E. «كوفي»
 
 const K = { parch: '#e2d8c7', parchDark: '#c5b5a0', parchLight: '#e9e2d4', gold: '#f8d26b', goldDark: '#d1a64e', ink: '#644426', inkDark: '#462f1c', red: '#a85d3f', green: '#798259', blue: '#455065' }
@@ -1396,4 +1992,4 @@ R7.kufic = (shape, _W, H) => {
 }
 
 /** Loaded for its registrations (R7, ILL_SIZES). */
-export const R7_STYLES: IllStyle[] = ['tashjir', 'mamluk', 'zellige', 'iznik', 'kufic']
+export const R7_STYLES: IllStyle[] = ['tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2', 'kufic']

@@ -2162,25 +2162,28 @@ function zelligeStar(ctx: CanvasRenderingContext2D, cx: number, cy: number, r: n
 }
 
 /** A small rosette of the tiles (add-on 0072-add189 §1): eight petals turquoise and pink about a blue heart. */
-function iznikRosette(ctx: CanvasRenderingContext2D, cx: number, cy: number, r: number) {
+function iznikRosette(ctx: CanvasRenderingContext2D, cx: number, cy: number, r: number, c = IZNIK_ROSE) {
   ctx.save()
   for (let k = 0; k < 8; k++) {
     const a = (k * Math.PI) / 4 - Math.PI / 2
     ctx.beginPath()
     ctx.ellipse(cx + Math.cos(a) * r * 0.58, cy + Math.sin(a) * r * 0.58, r * 0.4, r * 0.24, a, 0, Math.PI * 2)
-    ctx.fillStyle = k % 2 ? '#b98a9a' : '#4fb3bd'
+    ctx.fillStyle = k % 2 ? c.odd : c.even
     ctx.fill()
   }
   ctx.beginPath()
   ctx.arc(cx, cy, r * 0.3, 0, Math.PI * 2)
-  ctx.fillStyle = '#1f4fa0'
+  ctx.fillStyle = c.heart
   ctx.fill()
   ctx.beginPath()
   ctx.arc(cx, cy, r * 0.12, 0, Math.PI * 2)
-  ctx.fillStyle = '#e8f4f5'
+  ctx.fillStyle = c.eye
   ctx.fill()
   ctx.restore()
 }
+/** The rosette's colours: «إزنيق»'s, turquoise and pink; «إزنيق ٢»'s, turquoise and white about a coral heart. */
+const IZNIK_ROSE = { even: '#4fb3bd', odd: '#b98a9a', heart: '#1f4fa0', eye: '#e8f4f5' }
+const IZNIK2_ROSE = { even: '#4fb3bd', odd: '#f2f0e8', heart: '#c4432d', eye: '#fdfcf7' }
 /** The verse rosette of Kufic Qurans (add-on 0072-add190 §1): a gold disc in a ring, red and green dots round it. */
 function kuficRosette(ctx: CanvasRenderingContext2D, cx: number, cy: number, r: number) {
   ctx.save()
@@ -2233,6 +2236,11 @@ const iznikSep = (ctx: CanvasRenderingContext2D, cx: number, y: number) => {
   fadeRules(ctx, cx, y, 120, 24, IZNIK_INK.rule)
   iznikRosette(ctx, cx, y, 13)
 }
+/** «إزنيق ٢»'s: the same rules, its rosette (Talal, 1 December 10:28). */
+const iznik2Sep = (ctx: CanvasRenderingContext2D, cx: number, y: number) => {
+  fadeRules(ctx, cx, y, 120, 24, IZNIK_INK.rule)
+  iznikRosette(ctx, cx, y, 13, IZNIK2_ROSE)
+}
 /** «كوفي»'s inks: its own ink, the kicker a gold brown (add-on 0072-add190 §1). */
 const KUFIC_INK = { ink: '#3b2717', gold: '#5c3c0f', rule: '#b08a3e' }
 /** The separator of Kufic Qurans: two fading gold rules and the verse rosette (add-on 0072-add190 §1). */
@@ -2247,6 +2255,8 @@ const COVER_ILL: Partial<Record<Style, CoverIll>> = {
   // add-on 0072-add189 §1: a small rosette over the kicker, the title on two large lines (about two and a half times),
   // the separator, «مسلم»; no number
   iznik: { titleMax: 112, lines: 2, kickPx: 40, appPx: SIGN_PX, ink: IZNIK_INK.ink, small: IZNIK_INK.turq, top: { h: 70, draw: (ctx, cx, cy) => iznikRosette(ctx, cx, cy, 24) }, under: { h: 56, draw: iznikSep } },
+  // «إزنيق ٢»: «إزنيق»'s, its rosette's colours
+  iznik2: { titleMax: 112, lines: 2, kickPx: 40, appPx: SIGN_PX, ink: IZNIK_INK.ink, small: IZNIK_INK.turq, top: { h: 70, draw: (ctx, cx, cy) => iznikRosette(ctx, cx, cy, 24, IZNIK2_ROSE) }, under: { h: 56, draw: iznik2Sep } },
   // add-on 0072-add188 §1, §4-§6: the kicker and the title in the same Maghribi face, larger (the title about twice),
   // in the middle of the arch's opening; a small zellige star over the kicker, the separator under the title; «مسلم»
   // in the middle of the lower band, no number
@@ -2650,6 +2660,7 @@ const HERO: Partial<Record<Style, HeroCfg>> = {
   // add-on 0072-add189 §2, §3: three even lines («من» with «الخير»), the rosette's separator, the by-line, the source on
   // two lines in a light blue, «مسلم» and the number under them
   iznik: { max: 68, lines: [3, 4], fill: 1, lh: 1.58, byPx: 40, srcPx: 34, sepH: 52, gapBy: 0, gapSrc: 4, ink: { quote: IZNIK_INK.ink, by: IZNIK_INK.ink, src: IZNIK_INK.src }, sep: iznikSep, head: { face: FACES.sheh, px: 38, ink: IZNIK_INK.turq, gap: 6 }, foot: { face: FACES.sheh, px: SIGN_PX, ink: IZNIK_INK.turq } },
+  iznik2: { max: 68, lines: [3, 4], fill: 1, lh: 1.58, byPx: 40, srcPx: 34, sepH: 52, gapBy: 0, gapSrc: 4, ink: { quote: IZNIK_INK.ink, by: IZNIK_INK.ink, src: IZNIK_INK.src }, sep: iznik2Sep, head: { face: FACES.sheh, px: 38, ink: IZNIK_INK.turq, gap: 6 }, foot: { face: FACES.sheh, px: SIGN_PX, ink: IZNIK_INK.turq } },
   // add-on 0072-add188 §2, §5-§7: three even lines a little larger, the separator between the saying and its source, the
   // by-line and the source in the wide naskh (bold for the by-line) with room between them, the foot in the middle of
   // the arch's foot
@@ -3610,6 +3621,8 @@ export type Diamond = { x: number; y: number; half: number; color: string }
 export function diamondColor(style: Style, kind: Page['kind']): string {
   const kit = kitOf(style)
   if (kit.look) return kit.look.pal.label
+  // «إزنيق ٢»: the tile's turquoise, its corner jewel over the border (Talal, 1 December 10:28: no gold on the tile)
+  if (style === 'iznik2') return '#2a9ea4'
   if (isIlluminated(style)) return ILL_GOLD
   if (style === 'manuscript') return ORN.gold
   if (style === 'paper') return PAPER_GOLD
