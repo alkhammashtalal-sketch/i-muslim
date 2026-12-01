@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings-bw/fr.json with where each stands in the staged text (data/raw/staging-1.3/binwahaf/fr/binwahaf-hisn-fr.pdf.kit.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. binwahaf.com, https://binwahaf.com/fr/book/854/.",
+ "lang": "fr",
+ "staged": "data/raw/staging-1.3/binwahaf/fr/binwahaf-hisn-fr.pdf.kit.txt",
+ "rows": [
+  {
+   "key": "3103",
+   "text": "Ô Seigneur! Je cherche protection auprès de Toi contre les tourments de la tombe, contre le supplice de l’Enfer, contre la tentation de la vie et de la mort et contre le mal de la tentation de l’Antéchrist (Dajjal).",
+   "line": 1099,
+   "arLine": 1093
+  },
+  {
+   "key": "3504",
+   "text": "Au nom d’Allah, je m’en remets à Allah, il n’y a de force et de puissance que par Allah.",
+   "line": 455,
+   "arLine": 452
+  },
+  {
+   "key": "5024",
+   "text": "Ô Seigneur! Tu es mon soutien et mon allié! C’est en Ton Nom que j’effectue ma surveillance, que je lance mon assaut et que je combats.",
+   "line": 2601,
+   "arLine": 2596
+  },
+  {
+   "key": "5141",
+   "text": "Nulle divinité n’est digne d’être adorée en dehors d’Allah, Le Très Grand, Le Doux. Nulle divinité n’est digne d’être adorée en dehors d’Allah, Maître de l’immense Trône. Nulle divinité n’est digne d’être adorée en dehors d’Allah, Maître des cieux, Maître de la terre et Maître du sublime Trône.",
+   "line": 2549,
+   "arLine": 2537
+  },
+  {
+   "key": "5431",
+   "text": "Louange à Allah Qui m’a accordé ce repas et m’en a pourvu sans le moindre effort de ma part.",
+   "line": 3367,
+   "arLine": 3362
+  },
+  {
+   "key": "5475",
+   "text": "Gloire et pureté à Allah, la louange est à Allah, il n’y a de divinité qu’Allah et Allah est le Plus Grand",
+   "line": 4476,
+   "arLine": 4473
+  },
+  {
+   "key": "5882",
+   "text": "Louange à Allah qui nous a nourris, abreuvés, épargnés et abrités. Car combien n’ont personne qui puisse leur suffire et leur offrir asile.",
+   "line": 2305,
+   "arLine": 2300
+  },
+  {
+   "key": "5884",
+   "text": "Ô Seigneur! Place dans ce que Tu as rendu licite de quoi me passer de l’illicite et dispense-moi, par Ta grâce, du recours à autre que Toi.",
+   "line": 2721,
+   "arLine": 2716
+  },
+  {
+   "key": "6211",
+   "text": "Gloire et pureté à Allah, la louange est à Allah, il n’y a de divinité qu’Allah et Allah est le Plus Grand",
+   "line": 4476,
+   "arLine": 4473
+  },
+  {
+   "key": "65511",
+   "text": "La soif est dissipée, les veines sont alimentées, et la récompense nous sera fermement accordée si Allah le veut.",
+   "line": 3314,
+   "arLine": 3310
+  },
+  {
+   "key": "65873",
+   "text": "Ô Seigneur! Abreuve-nous d’une pluie abondante, saine et salvatrice, bénéfique et non nuisible, proche et non tardive.",
+   "line": 3245,
+   "arLine": 3240
+  },
+  {
+   "key": "evening:6093",
+   "text": "Au Nom d’Allah dont la mention empêche toute chose de nuire, tant sur la terre que dans le ciel, et Il est l’Audient et l’Omniscient..",
+   "line": 1880,
+   "arLine": 1872
+  },
+  {
+   "key": "morning:6093",
+   "text": "Au Nom d’Allah dont la mention empêche toute chose de nuire, tant sur la terre que dans le ciel, et Il est l’Audient et l’Omniscient..",
+   "line": 1880,
+   "arLine": 1872
+  },
+  {
+   "key": "mq:condolence-0",
+   "text": "À Allah appartient ce qu’Il a repris et à Lui appartient ce dont Il a fait don. Et toute chose, auprès de Lui, un terme bien déterminé.",
+   "line": 3146,
+   "arLine": 3132
+  },
+  {
+   "key": "mq:debt-0",
+   "text": "Ô Seigneur! Place dans ce que Tu as rendu licite de quoi me passer de l’illicite et dispense-moi, par Ta grâce, du recours à autre que Toi.",
+   "line": 2721,
+   "arLine": 2716
+  },
+  {
+   "key": "mq:distress-0",
+   "text": "Nulle divinité n’est digne d’être adorée en dehors d’Allah, Le Très Grand, Le Doux. Nulle divinité n’est digne d’être adorée en dehors d’Allah, Maître de l’immense Trône. Nulle divinité n’est digne d’être adorée en dehors d’Allah, Maître des cieux, Maître de la terre et Maître du sublime Trône.",
+   "line": 2549,
+   "arLine": 2537
+  },
+  {
+   "key": "mq:fasting-2",
+   "text": "La soif est dissipée, les veines sont alimentées, et la récompense nous sera fermement accordée si Allah le veut.",
+   "line": 3314,
+   "arLine": 3310
+  },
+  {
+   "key": "mq:fasting-3",
+   "text": "Que ceux qui jeûnent rompent auprès de vous, que les vertueux mangent de votre nourriture et que les Anges implorent pour vous la bénédiction d’Allah.",
+   "line": 3414,
+   "arLine": 3407
+  },
+  {
+   "key": "mq:food-2",
+   "text": "Louange à Allah Qui m’a accordé ce repas et m’en a pourvu sans le moindre effort de ma part.",
+   "line": 3367,
+   "arLine": 3362
+  },
+  {
+   "key": "mq:home-1",
+   "text": "Au nom d’Allah, je m’en remets à Allah, il n’y a de force et de puissance que par Allah.",
+   "line": 455,
+   "arLine": 452
+  }
+ ]
+}
