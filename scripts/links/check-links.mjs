@@ -147,6 +147,11 @@ export function collectLinks(root = ROOT) {
     const j = JSON.parse(fs.readFileSync(f, 'utf8'))
     if (typeof j.source?.url === 'string') add(j.source.url, rel(f))
   }
+  // Talal, 1 Dec 2026 10:33: Hisn al-Muslim from its author's own site, binwahaf.com (data/hisn-meanings-bw)
+  for (const f of listFiles(path.join(root, 'data/hisn-meanings-bw'), /\.json$/)) {
+    const j = JSON.parse(fs.readFileSync(f, 'utf8'))
+    if (typeof j.source?.url === 'string') add(j.source.url, rel(f))
+  }
   for (const f of listFiles(path.join(root, 'data/dhikr-books'), /\.json$/)) {
     const j = JSON.parse(fs.readFileSync(f, 'utf8'))
     for (const s of Object.values(j.sources ?? {})) if (typeof s?.url === 'string') add(s.url, rel(f))

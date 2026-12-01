@@ -932,6 +932,18 @@
     "98fc556a4a91c940": true
    }
   },
+  "https://binwahaf.com/en/book/854/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://binwahaf.com/tr/book/854/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://binwahaf.com/uz/book/854/": {
+   "status": 200,
+   "ok": true
+  },
   "https://capacitorjs.com/docs/guides/storage": {
    "status": 200,
    "ok": true
@@ -8104,6 +8116,10 @@
    "ok": true
   },
   "https://islamhouse.com/sr/books/2846940/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/sv/books/2833377/": {
    "status": 200,
    "ok": true
   },

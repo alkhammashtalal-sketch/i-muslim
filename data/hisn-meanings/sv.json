@@ -1,0 +1,106 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 2833377, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "sv",
+ "source": {
+  "item": 2833377,
+  "url": "https://islamhouse.com/sv/books/2833377/",
+  "title": "Hisnul Muslim",
+  "by": "islam.nu",
+  "file": "sv-hisnul-muslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/sv/ih_books/single/sv-hisnul-muslim.pdf",
+  "version": "2022-01-29",
+  "fetched": "2026-12-01"
+ },
+ "rows": {
+  "10904": {
+   "text": "Allah! Avlägsna mina synder från mig så som du avlägsnat öst från väst. Allah! Rena mig från mina synder så som det vita plagget renas från fläckar. Allah! Tvätta bort mina synder med is, vatten och snö."
+  },
+  "3104": {
+   "text": "Allah! Avlägsna mina synder från mig så som du avlägsnat öst från väst. Allah! Rena mig från mina synder så som det vita plagget renas från fläckar. Allah! Tvätta bort mina synder med is, vatten och snö."
+  },
+  "3492": {
+   "text": "Må Allah förse dig med gudsfruktan som din proviant, förlåta dina synder, samt underlätta det goda för dig var du än befinner dig."
+  },
+  "3504": {
+   "text": "I Allahs Namn. Jag har satt all min tillit till Allah. Det finns ingen rörelse och ingen styrka förutom med Allahs hjälp och vilja."
+  },
+  "5431": {
+   "text": "Alla lovprisningar tillkommer Allah som gett mig detta att äta och sörjt för mig. Min rörelse och styrka är endast med Allahs vilja."
+  },
+  "5473": {
+   "text": "Allah! Skydda oss från det håll de attackerar oss ifrån! Vi söker skydd hos Dig från deras ondska."
+  },
+  "5884": {
+   "text": "Allah! Håll mig genom det Du gjort lovligt borta från det Du gjort olovligt, och berika mig [med Din ynnest] så att jag inte behöver någon annan än Dig."
+  },
+  "65461": {
+   "text": "Allah! Jag har förtryckt mig själv [med] mycket [synder och brister] och ingen förlåter synder utom Du; så förlåt mig och var mig nådig, säkerligen är Du Den Förlåtande, Den Nåderike."
+  },
+  "65511": {
+   "text": "Törsten har försvunnit, venerna återfuktats och belöningen bekräftats, om Allah vill."
+  },
+  "65527": {
+   "text": "Allah! [Jag ber att det ska vara] ett gynnande regn."
+  },
+  "8311": {
+   "text": "Allah! Djibrâîl, Mîka’îl och Israfîls Herre. Himlarna och jordens Skapare. Den som känner allt det som är dolt för människor liksom det som de kan bevittna. Du dömer mellan Dina tjänare i det som de är oense om. Vägled mig genom Din tillåtelse till sanningen i det som de är oense om, sannerligen vägleder Du den Du vill till en rak väg."
+  },
+  "evening:6093": {
+   "text": "I Allahs namn [söker jag skydd]; Den i vars namn ingenting på jorden eller i himlarna [kan] skadas och Han är as-Samî´u [Den som Hör allt] al-´Alîm [Den Allvetande]."
+  },
+  "morning:5508": {
+   "text": "Fri är Allah från alla brister och prisad vare Han; lika många gånger som Sin skapelse, lika många gånger som gör Honom nöjd, lika mycket som Hans tron väger, och lika många gånger som Hans ords vida antal."
+  },
+  "morning:6093": {
+   "text": "I Allahs namn [söker jag skydd]; Den i vars namn ingenting på jorden eller i himlarna [kan] skadas och Han är as-Samî´u [Den som Hör allt] al-´Alîm [Den Allvetande]."
+  },
+  "mq:calamity-0": {
+   "text": "Vi tillhör Allah och till Honom skall vi återvända. Allah! Belöna mig för denna sorgliga händelse och ge mig något bättre efter [den]."
+  },
+  "mq:clothes-0": {
+   "text": "Allah! Dig tillkommer alla lovprisningar. Du har klätt mig med detta plagg. Jag ber Dig om dess godhet och det goda som det gjorts för och jag söker Ditt skydd från det onda i det och det onda som det gjorts för."
+  },
+  "mq:debt-0": {
+   "text": "Allah! Håll mig genom det Du gjort lovligt borta från det Du gjort olovligt, och berika mig [med Din ynnest] så att jag inte behöver någon annan än Dig."
+  },
+  "mq:distress-1": {
+   "text": "Ingen har rätt att dyrkas förutom Du! Fri är Du från alla brister! Jag har gjort orätt mot mig själv."
+  },
+  "mq:fasting-2": {
+   "text": "Törsten har försvunnit, venerna återfuktats och belöningen bekräftats, om Allah vill."
+  },
+  "mq:fear-0": {
+   "text": "Allah! Skydda oss från det håll de attackerar oss ifrån! Vi söker skydd hos Dig från deras ondska."
+  },
+  "mq:food-2": {
+   "text": "Alla lovprisningar tillkommer Allah som gett mig detta att äta och sörjt för mig. Min rörelse och styrka är endast med Allahs vilja."
+  },
+  "mq:home-1": {
+   "text": "I Allahs Namn. Jag har satt all min tillit till Allah. Det finns ingen rörelse och ingen styrka förutom med Allahs hjälp och vilja."
+  },
+  "mq:iftar-0": {
+   "text": "Törsten har försvunnit, venerna återfuktats och belöningen bekräftats, om Allah vill."
+  },
+  "mq:marriage-0": {
+   "text": "Må Allah välsigna dig, och skänka dig Hans välsignelser samt ena er i gott."
+  },
+  "mq:pain-1": {
+   "text": "Jag söker skydd hos Allah och Hans förmåga från det onda jag känner och befarar."
+  },
+  "mq:rain-0": {
+   "text": "Allah! [Jag ber att det ska vara] ett gynnande regn."
+  },
+  "mq:sick-0": {
+   "text": "Jag ber Allah den Väldige, den väldiga tronens Herre, att bota dig."
+  },
+  "mq:sleep-0": {
+   "text": "I Ditt namn, Allah, dör jag och lever jag."
+  },
+  "mq:toilet-2": {
+   "text": "Jag ber om Din förlåtelse."
+  },
+  "mq:travel-3": {
+   "text": "Allah är störst!"
+  }
+ }
+}

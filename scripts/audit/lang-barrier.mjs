@@ -532,7 +532,9 @@ export async function audit(opts = {}) {
         const f2 = P('data/hisn-meanings-2', `${l}.json`)
         // and another IslamHouse book of adhkar in the language (data/dhikr-books), after HadeethEnc in the app
         const f3 = P('data/dhikr-books', `${l}.json`)
-        return [l, { ...(has(f3) ? readJson(f3).rows : {}), ...(has(f2) ? readJson(f2).rows : {}), ...(has(f) ? readJson(f).rows : {}) }]
+        // Talal, 1 Dec 2026 10:33: the edition of the author's own site, binwahaf.com (data/hisn-meanings-bw)
+        const f4 = P('data/hisn-meanings-bw', `${l}.json`)
+        return [l, { ...(has(f3) ? readJson(f3).rows : {}), ...(has(f4) ? readJson(f4).rows : {}), ...(has(f2) ? readJson(f2).rows : {}), ...(has(f) ? readJson(f).rows : {}) }]
       }),
     )
     const split = readJson(P('data/adhkar-split.json'))

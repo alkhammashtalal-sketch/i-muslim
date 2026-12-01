@@ -1,0 +1,43 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings-bw/tr.json with where each stands in the staged text (data/raw/staging-1.3/binwahaf/tr/binwahaf-hisn-tr.pdf.kit.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. binwahaf.com, https://binwahaf.com/tr/book/854/.",
+ "lang": "tr",
+ "staged": "data/raw/staging-1.3/binwahaf/tr/binwahaf-hisn-tr.pdf.kit.txt",
+ "rows": [
+  {
+   "key": "3578",
+   "text": "Allah’ın rahmetinden kovulmuş şeytandan, Allah’a sığınırım.",
+   "line": 2549,
+   "arLine": 2548
+  },
+  {
+   "key": "5932",
+   "text": "Yarattıklarının şerrinden, Allah’ın noksansız sözlerine sığınırım.",
+   "line": 2810,
+   "arLine": 2809
+  },
+  {
+   "key": "evening:66086",
+   "text": "Yarattıklarının şerrinden, Allah’ın noksansız sözlerine sığınırım.",
+   "line": 2810,
+   "arLine": 2809
+  },
+  {
+   "key": "mq:anger-0",
+   "text": "Allah’ın rahmetinden kovulmuş şeytandan, Allah’a sığınırım.",
+   "line": 2549,
+   "arLine": 2548
+  },
+  {
+   "key": "mq:clothes-0",
+   "text": "Allah’ım! Hamd Sana aittir. Bu elbiseyi bana giydiren Sensin. Elbisenin ve hangi amaçla üretildiyse onun hayrını Senden isterim. Onun ve amacı doğrultusundaki şerrinden de Sana sığınırım.",
+   "line": 344,
+   "arLine": 342
+  },
+  {
+   "key": "mq:travel-7",
+   "text": "Yarattıklarının şerrinden, Allah’ın noksansız sözlerine sığınırım.",
+   "line": 2810,
+   "arLine": 2809
+  }
+ ]
+}

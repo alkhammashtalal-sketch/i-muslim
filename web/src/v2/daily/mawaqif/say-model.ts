@@ -17,7 +17,8 @@
 //            Quran: no line (add266 §2ج; relay/w1/0072-review-queue/widget-say/places.md says why).
 //   meaning  1. Hisn al-Muslim in the reader's language (data/hisn-meanings/<lang>.json, decision 15 of 1.3), then
 //               another edition of it in the same language for the adhkar the first lacks (data/hisn-meanings-2,
-//               add-on 0072-add269: «كل طبعة», each with its own item and credit);
+//               add-on 0072-add269: «كل طبعة», each with its own item and credit), then the edition of the author's own
+//               site, binwahaf.com, for the adhkar neither gives (data/hisn-meanings-bw, Talal 1 Dec 2026 10:33);
 //            2. HadeethEnc's own title of the dhikr's hadith in the reader's language (data/hadeethenc-dhikr, `meaning`);
 //            2b. another IslamHouse book of adhkar in the reader's language that prints the dhikr (data/dhikr-books,
 //               add-on 0072-add269), for a dhikr neither Hisn al-Muslim nor HadeethEnc has there, credited by its title;
@@ -67,6 +68,8 @@ export type SayFiles = {
   hisn: HisnFile | null
   /** add-on 0072-add269: a second edition in the reader's language (data/hisn-meanings-2/<lang>.json) */
   hisn2?: HisnFile | null
+  /** Talal, 1 Dec 2026 10:33: binwahaf.com's edition in the reader's language (data/hisn-meanings-bw/<lang>.json) */
+  hisnBw?: HisnFile | null
   hisnEn: HisnFile | null
   pron: PronFile | null
   pronEn: PronFile | null
@@ -82,7 +85,7 @@ export type SayFiles = {
 export type SayWhy = 'arabic-script' | 'no-source' | 'not-vowelled'
 /** Where a line is from: a book's print (Hisn al-Muslim, IslamHouse), HadeethEnc's title, or the rule. */
 export type GlossSource =
-  | { kind: 'hisn'; url: string; by: string | null }
+  | { kind: 'hisn'; url: string; by: string | null; site?: string }
   | { kind: 'hadeethenc'; url: string; version: string | null }
   | { kind: 'book'; url: string; title: string; by: string | null }
 /** `edition`: the language of the edition the line is from (its credit names the book in that language). */
@@ -94,7 +97,7 @@ export type DhikrGloss = { say: GlossLine | null; sayWhy: SayWhy | null; meaning
 // the right-to-left content languages (web/src/v2/lang/served.ts RTL): Uyghur and N'Ko too (add-on 0072-add269)
 const RTL = new Set(['ur', 'fa', 'ps', 'ku', 'ug', 'nqo'])
 const dirOf = (lang: string) => (RTL.has(lang) ? 'rtl' : 'ltr')
-const hisnSrc = (f: HisnFile): GlossSource => ({ kind: 'hisn', url: f.source.url, by: f.source.by })
+const hisnSrc = (f: HisnFile): GlossSource => ({ kind: 'hisn', url: f.source.url, by: f.source.by, ...(f.source.site ? { site: f.source.site } : {}) })
 const hdeSrc = (f: HdeFile, k: string): GlossSource => ({ kind: 'hadeethenc', url: `https://hadeethenc.com/${f.lang}/browse/hadith/${f.rows[k].hadith}`, version: f.rows[k].version })
 
 /** The reading in the reader's script for `key` («part:id», «id», «mq:<situation>-<index>», «tasbih:w<i>», «q:<s>:<a>»):
@@ -126,6 +129,8 @@ export function meaningLine(key: string, f: SayFiles): { meaning: GlossLine | nu
   if (own) return { meaning: { text: own.text, lang: f.hisn!.lang, dir: dirOf(f.hisn!.lang), from: 'book', source: hisnSrc(f.hisn!), edition: f.hisn!.lang }, none: false }
   const two = f.hisn2?.rows[key]
   if (two) return { meaning: { text: two.text, lang: f.hisn2!.lang, dir: dirOf(f.hisn2!.lang), from: 'book', source: hisnSrc(f.hisn2!), edition: f.hisn2!.lang }, none: false }
+  const bw = f.hisnBw?.rows[key]
+  if (bw) return { meaning: { text: bw.text, lang: f.hisnBw!.lang, dir: dirOf(f.hisnBw!.lang), from: 'book', source: hisnSrc(f.hisnBw!), edition: f.hisnBw!.lang }, none: false }
   const hde = f.hde?.rows[key]?.meaning
   if (hde) return { meaning: { text: hde, lang: f.lang, dir: dirOf(f.lang), from: 'hadeethenc', source: hdeSrc(f.hde!, key), edition: f.lang }, none: false }
   const bk = f.books?.rows[key]

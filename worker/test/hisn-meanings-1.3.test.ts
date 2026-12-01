@@ -17,6 +17,8 @@ import { isEnglishUi } from '../../shared/world-langs'
 import { hisnCredit, hisnRow, type HisnFile } from '../../web/src/v2/daily/adhkar/hisn-model'
 import { TOOLS } from '../../web/src/v2/daily/strings-tools'
 import { registerPack } from '../../web/src/i18n/pack-core'
+import { glossCredit } from '../../web/src/v2/daily/mawaqif/DhikrSay'
+import { meaningLine, type SayFiles } from '../../web/src/v2/daily/mawaqif/say-model'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const P = (...x: string[]) => path.join(ROOT, ...x)
@@ -219,5 +221,71 @@ describe('Hisn al-Muslim, second editions (add-on 0072-add269)', () => {
       const plain = fold(read(s.staged))
       for (const [k, row] of Object.entries(f.rows)) expect(plain.includes(fold(row.text)) || inRuns(plain, fold(row.text)), `${f.lang} ${k}`).toBe(true)
     }
+  })
+})
+
+// Talal, 1 Dec 2026 10:33 («binwahaf.com نعم»; .claude/skills/sources-terms): Hisn al-Muslim from its author's own site,
+// only for the adhkar no IslamHouse edition gives in the language, credited to the site with the book's page there
+describe('Hisn al-Muslim from binwahaf.com (Talal, 1 Dec 2026 10:33)', () => {
+  const DIRB = 'data/hisn-meanings-bw'
+  const FILESB = fs.existsSync(P(DIRB)) ? fs.readdirSync(P(DIRB)).filter((f) => f.endsWith('.json')).map((f) => json<HisnFile>(`${DIRB}/${f}`)) : []
+  const SECOND = (l: string) => (fs.existsSync(P('data/hisn-meanings-2', `${l}.json`)) ? json<HisnFile>(`data/hisn-meanings-2/${l}.json`) : null)
+  it('each is the site\'s book 854 in a served language, and adds only what the IslamHouse editions lack', () => {
+    expect(FILESB.length).toBeGreaterThan(0)
+    for (const f of FILESB) {
+      expect(SERVED_CODES.has(f.lang), f.lang).toBe(true)
+      expect(f.source.site, f.lang).toBe('binwahaf.com')
+      expect(f.source.item, f.lang).toBe(854)
+      expect(f.source.url, f.lang).toMatch(/^https:\/\/binwahaf\.com\/[a-z]{2,3}(-[a-z]+)?\/book\/854\/$/)
+      expect(f.source.fileUrl, f.lang).toMatch(/^https:\/\/cdn\.binwahaf\.com\/uploads\/\d{4}\/\d{2}\/[^/]+\.pdf$/)
+      expect(f.source.version, f.lang).toMatch(/^\d{4}-\d{2}-\d{2}$/)
+      const first = FILES.find((x) => x.lang === f.lang)
+      const second = SECOND(f.lang)
+      expect(Object.keys(f.rows).length, f.lang).toBeGreaterThan(0)
+      for (const [k, row] of Object.entries(f.rows)) {
+        expect(KEYS.has(k), `${f.lang} ${k}`).toBe(true)
+        expect(first?.rows[k], `${f.lang} ${k}`).toBeUndefined()
+        expect(second?.rows[k], `${f.lang} ${k}`).toBeUndefined()
+        expect(row.text.trim(), `${f.lang} ${k}`).toBe(row.text)
+        expect(row.text.length, `${f.lang} ${k}`).toBeGreaterThan(2)
+        expect((row.text.match(/[ء-ي]/g) ?? []).length, `${f.lang} ${k}`).toBeLessThan(4)
+      }
+      const s = json<Sample>(`data/samples/binwahaf-hisn/${f.lang}.json`)
+      expect(s.staged.startsWith(`data/raw/staging-1.3/binwahaf/${f.lang}/${f.source.file}`), f.lang).toBe(true)
+      for (const r of s.rows) expect(f.rows[r.key]?.text, `${f.lang} ${r.key}`).toBe(r.text)
+      if (!fs.existsSync(P(s.staged))) continue
+      const plain = fold(read(s.staged))
+      for (const [k, row] of Object.entries(f.rows)) expect(plain.includes(fold(row.text)) || inRuns(plain, fold(row.text)), `${f.lang} ${k}`).toBe(true)
+    }
+  })
+
+  it('the app shows it after the IslamHouse editions and before HadeethEnc, credited to binwahaf.com with the book\'s page', () => {
+    for (const f of FILESB) {
+      const files: SayFiles = { lang: f.lang, hisn: null, hisn2: null, hisnBw: f, hisnEn: null, pron: null, pronEn: null, hde: null, hdeEn: null, books: null, auto: null }
+      for (const [k, row] of Object.entries(f.rows)) {
+        const m = meaningLine(k, files)
+        expect(m.none, `${f.lang} ${k}`).toBe(false)
+        expect(m.meaning?.text).toBe(row.text)
+        expect(m.meaning?.source).toMatchObject({ kind: 'hisn', url: f.source.url, site: 'binwahaf.com' })
+        expect(glossCredit(m.meaning!.source!, f.lang, TOOLS.en)).toMatch(/ · binwahaf\.com$/)
+        // an IslamHouse edition's row for the same key comes first
+        const ih = { ...f, source: { ...f.source, site: undefined }, rows: { [k]: { text: 'IH' } } }
+        expect(meaningLine(k, { ...files, hisn: ih }).meaning?.text).toBe('IH')
+      }
+    }
+  })
+
+  it('credits the book and binwahaf.com, with the book\'s page there; the sources page lists the site and islam.nu', () => {
+    for (const f of FILESB) expect(hisnCredit('Hisn al-Muslim', f.source.by, f.source.site)).toMatch(/ · binwahaf\.com$/)
+    expect(hisnCredit('Hisn al-Muslim', null)).toBe('Hisn al-Muslim · IslamHouse')
+    expect(read('web/src/v2/daily/mawaqif/DhikrSay.tsx')).toMatch(/hisnCredit\(\(TOOLS\[edition as Lang\] \?\? s\)\.hisnBook, source\.by, source\.site\)/)
+    expect(read('web/src/v2/daily/mawaqif/say-load.ts')).toMatch(/data\/hisn-meanings-bw\/\*\.json/)
+    const sources = json<{ sources: { id: string; name: unknown; site?: string }[] }>('data/sources.json').sources
+    expect(sources.find((x) => x.id === 'binwahaf')?.site).toBe('https://binwahaf.com/en/book/854/')
+    expect(sources.find((x) => x.id === 'islam-nu')?.site).toBe('https://islamhouse.com/sv/books/2833377/')
+    // the Swedish edition (islam.nu, IslamHouse 2833377): its publisher in the credit
+    const sv = FILES.find((x) => x.lang === 'sv')
+    expect(sv?.source.by).toBe('islam.nu')
+    expect(hisnCredit('Hisnul Muslim', sv!.source.by)).toBe('Hisnul Muslim · islam.nu · IslamHouse')
   })
 })
