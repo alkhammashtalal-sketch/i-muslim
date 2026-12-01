@@ -324,7 +324,7 @@ def strip_wrap(t):
     for a, z in pairs:
         if t.startswith(a) and t.endswith(z) and t.count(a) == 1 and t.count(z) == 1 and len(t) > 2:
             t = t[1:-1].strip()
-        elif t.startswith(a) and (t.endswith(z + '.') or t.endswith(z + ',')) and t.count(a) == 1 and t.count(z) == 1:
+        elif t.startswith(a) and (t.endswith(z + '.') or t.endswith(z + ',') or t.endswith(z + '।')) and t.count(a) == 1 and t.count(z) == 1:
             t = t[1:-2].strip()
     if t[:1] in '"“«' and t.rstrip('.')[-1:] in '"”»' and sum(t.count(c) for c in '"“”«»') == 2:
         t = t[1:].rstrip('.')[:-1].strip()
@@ -386,17 +386,29 @@ LANGS = {
     # add-on 0072-add269: read again by two engines line by line (scripts/ingest/ocr-compare.py); a row enters only when
     # every line of it is accepted (decision 134's single-engine rows included)
     'hi': {'item': 2842335, 'file': 'risala_hi_hisnul-muslim_4.0.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['hi'], 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'ocr': True, 'foot': OCR_FOOT, 'close': OCR_CLOSE, 'by': 'Message of The Two Holy Mosques'},
-    # the Yoruba edition (1087's PDF, pages of images): the translation opens with its bracket, read by OCR as «c», and
-    # closes with the hadith's source («Muslim l'o gbe e jade»), which is the book's reference, not the meaning
-    'yo': {'item': 1087, 'file': 'yo-bn-hisn754.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'lex': 'yo', 'num': None, 'ocr': True,
-           'foot': OCR_FOOT, 'numPrefix': r'^[c(]\s+', 'tail': r"\s*\)?\.?\s*[A-Z][\w'’ -]{0,60}l['’]o gb[eé] [eéc] jade.*$", 'by': 'Sharafuddeen Gbadebọ Raji'},
-    # bn: the risala edition by OCR (ben)
-    'bn': {'item': 2842275, 'file': 'risala_bn_hisn_almuslim.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'ocr': True, 'foot': OCR_FOOT, 'close': OCR_CLOSE, 'numPrefix': r'^[০-৯\d]{1,3}\s*-\s*\([০-৯\d]{1,3}\)\s*', 'by': 'Message of The Two Holy Mosques'},
-    # ur: the risala edition by OCR (urd), its dhikr the voweled Arabic (merged with --voweled)
+    # add-on 0072-add269 (two engines line by line, scripts/ingest/ocr2-books.json; decision 134's single-engine configs
+    # replaced): the Yoruba edition (1087's PDF, pages of images): after the Arabic and its transliteration in [ ], the
+    # meaning in « », then the hadith's source on the same line («Muslim l'o gbe e jade»), which is not the meaning
+    'yo': {'item': 1087, 'file': 'yo-bn-hisn754.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['yo'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'lex': 'yo', 'num': None, 'ocr': True,
+           'start': r'^[«"“]', 'end': r'»', 'cutAfter': r'»', 'limit': 16, 'by': 'Sharafuddeen Gbadebọ Raji'},
+    # bn: the risala edition; «N-(k) “…”।», N and k the Arabic original's (proved, trNum); the Arabic, printed light, read
+    # by Vision at the text layer's places (scripts/ingest/ocr-mask-arabic.py)
+    'bn': {'item': 2842275, 'file': 'risala_bn_hisn_almuslim.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['bn'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'num': None, 'ocr': True,
+           'start': r'^[০-৯\d]{1,3}\s*[-–]', 'end': r'[”"]\s*[।.]?\s*$', 'limit': 16,
+           'trNum': r'^([০-৯\d]{1,3})\s*[-–]\s*\(([০-৯\d]{1,3})\)', 'numPrefix': r'^[০-৯\d]{1,3}\s*[-–]\s*\([০-৯\d]{1,3}\)\s*', 'by': 'Message of The Two Holy Mosques'},
+    # ur: Nastaliq in every Urdu edition (risala 2846918, 1584 ur-fortress and its scan): no engine read it (ocr2-books.json);
+    # decision 134's config kept, unbuilt
     'ur': {'item': 2846918, 'file': 'risala_ur_hisnul_muslim.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'harakat': True, 'open': OPEN, 'num': None, 'ocr': True, 'foot': OCR_FOOT, 'close': OCR_CLOSE, 'by': 'Message of The Two Holy Mosques'},
-    # ps: 727736 by OCR (pus), its dhikr the voweled Arabic (merged with --voweled)
-    'ps': {'item': 727736, 'file': 'ps-fortress.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'harakat': True, 'num': None, 'ocr': True, 'foot': OCR_FOOT,
-           'close': r'\(\d{1,2}\)\s*[.،]?\s*$', 'numPrefix': r'^\d{1,3}-\(\d{1,3}\)', 'openStarts': False},
+    # ps: 727736, «N-(k)» before the Arabic (its number from the text layer, arNum), the Pashto after it to its footnote
+    # mark «(1)»; the page's notes («(1) …», «= …») never taken
+    'ps': {'item': 727736, 'file': 'ps-fortress.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['ps'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'harakat': True, 'num': None, 'ocr': True, 'arNum': True,
+           'end': r'\(\s*[\d۰-۹٠-٩]{1,2}\s*\)\s*[.،]?\s*$', 'stop': r'^[=(]', 'tail': r'\s*\(\s*[\d۰-۹٠-٩]{1,2}\s*\)\s*[.،]?\s*$', 'limit': 16},
+    # ta: 411808 (scan), «N. பொருள்: …» after the Arabic (its own numbering, not the original's), to its source «நூல்: …»
+    'ta': {'item': 411808, 'file': 'ta_hisn_almuslim2.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['ta'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'num': None, 'ocr': True,
+           'start': r'^\d{1,3}\s*\.\s*பொருள்', 'stop': r'^(நூல்|பார்க்க)\s*:', 'numPrefix': r'^\d{1,3}\s*\.\s*பொருள்\s*:\s*', 'limit': 12},
+    # ml: 1083 (its PDF), the Malayalam after the Arabic to the reference in [ ] that closes it (its own numbering)
+    'ml': {'item': 1083, 'file': 'ml_Muslim_bastion.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['ml'], 'pick': 'ocr-para', 'skeleton': True, 'fuzzy': True, 'num': None, 'ocr': True,
+           'end': r'\]\s*\.?$', 'tail': r'\s*\[[^\[\]]*\]\s*\.?$', 'limit': 12},
     # add-on 0072-add269: Vietnamese 193987, each meaning a footnote of its reading («1 Ý nghĩa: (…)»), read by two engines
     'vi': {'item': 193987, 'file': 'vi-hisn-almuslim.pdf', 'ext': '.ocr2.txt', 'ocr2': OCR2_ENGINES['vi'], 'pick': 'foot-meaning', 'skeleton': True, 'num': None, 'ocr': True,
            'footRef': r'[”"]\s*\((\d{1,2})\)', 'footNote': r'^%s\s*Ý\s*nghĩa\s*:', 'numPrefix': r'^\d{1,2}\s*Ý\s*nghĩa\s*:\s*', 'by': 'MÁCH ZÊN (Abu Hisaan Ibnu Ysa), Văn phòng Al-Rabwah'},
@@ -557,7 +569,12 @@ def ocr_para(cfg, lines, b, blocks_start, limit=40):
         idx.append(i)
         if cfg.get('end') and re.search(cfg['end'], l):
             USED[idx[0]] = idx
-            return idx[0], ' '.join(lines[x].strip() for x in idx)
+            t = ' '.join(lines[x].strip() for x in idx)
+            if cfg.get('cutAfter'):
+                # the edition's closing mark ends the meaning; what follows it on the line is the hadith's source
+                m = re.search(cfg['cutAfter'], t)
+                t = t[:m.end()] if m else t
+            return idx[0], t
     if idx and not cfg.get('end'):
         USED[idx[0]] = idx
         return idx[0], ' '.join(lines[x].strip() for x in idx)
@@ -997,7 +1014,7 @@ def build(lang, cfg, E, dump=False):
         # dhikr's): not taken
         ratio = len(text) / max(1, len(e['ar']))
         lo, hi = cfg.get('ratio', (0.4, 5))
-        if (cfg['pick'] in ('after-translit', 'second', 'quoted', 'pdf-quote', 'pdf-para') and translit_score(text) >= 0.3) or not lo <= ratio <= hi:
+        if (cfg['pick'] in ('after-translit', 'second', 'quoted', 'pdf-quote', 'pdf-para', 'ocr-para', 'foot-meaning') and translit_score(text) >= 0.3) or not lo <= ratio <= hi:
             misses['not the translation (length or transliteration)'] += 1
             if dump:
                 print('  REJECT', e['key'], round(ratio, 1), text[:160])

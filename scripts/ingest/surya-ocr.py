@@ -3,14 +3,14 @@
 # waiver for small organisations) — its own line detector and a transformer recogniser, a different engine from
 # tesseract's LSTM. On the same rendered pages as scripts/ingest/tesseract-ocr.cjs; each page's lines as JSON lines in
 # the same shape: {"page": N, "lines": [{"box": [x0, y0, x1, y1] (fractions of the page), "text": "…", "conf": …}]}.
-# Not a dependency of the repository: Surya is installed in a scratch virtualenv (torch on CPU, two threads), its
+# Not a dependency of the repository: Surya is installed in a scratch virtualenv (torch on CPU, one thread unless OCR_THREADS says otherwise), its
 # models in HF_HOME:
 #   HF_HOME=<dir> <venv>/bin/python -I scripts/ingest/surya-ocr.py <lang[,lang]> <out.jsonl> <page.png …>
 import json, os, sys
 
 import torch
 
-torch.set_num_threads(2)
+torch.set_num_threads(int(os.environ.get("OCR_THREADS", "1")))
 from PIL import Image  # noqa: E402
 from surya.model.detection.model import load_model as load_det, load_processor as load_det_proc  # noqa: E402
 from surya.model.recognition.model import load_model as load_rec  # noqa: E402

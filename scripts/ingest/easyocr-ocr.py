@@ -3,14 +3,14 @@
 # on the same rendered pages as scripts/ingest/tesseract-ocr.cjs. Each page's lines as JSON lines, in the same shape:
 #   {"page": N, "lines": [{"box": [x0, y0, x1, y1] (fractions of the page), "text": "…", "conf": <mean of its boxes>}]}
 # A line is EasyOCR's boxes that share the line's height, set in reading order (right to left for Urdu), joined with
-# one space. Not a dependency of the repository: EasyOCR is installed in a scratch virtualenv (torch on CPU, two
-# threads), its models in a local folder:
+# one space. Not a dependency of the repository: EasyOCR is installed in a scratch virtualenv (torch on CPU, one thread unless
+# OCR_THREADS says otherwise), its models in a local folder:
 #   <venv>/bin/python -I scripts/ingest/easyocr-ocr.py <lang[,lang]> <model-dir> <out.jsonl> <page.png …>
 import json, os, sys
 
 import torch
 
-torch.set_num_threads(2)
+torch.set_num_threads(int(os.environ.get("OCR_THREADS", "1")))
 import easyocr  # noqa: E402
 
 langs, model_dir, out, *imgs = sys.argv[1:]
