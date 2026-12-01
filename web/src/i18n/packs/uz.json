@@ -1479,7 +1479,8 @@
   "bodyEG": "Миср Дорул ифтоси",
   "bodyJO": "Иордания Умумий ифто бошқармаси",
   "disputedEvidence": "Бу масаланинг далиллари",
-  "disputedViews": "Уламоларнинг бу масаладаги сўзлари"
+  "disputedViews": "Уламоларнинг бу масаладаги сўзлари",
+  "viaIslamHouse": "IslamHouse, арабча нашр"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Саволингизни тушунишимга ёрдам беринг",

@@ -147,6 +147,9 @@ const extraOf = (r: Row) =>
     grade?: string
     // A HadeethEnc hadith (reply 0048, worker/src/hadith-index.ts): its own fields as stored.
     hadith?: string
+    // A hadith of Riyad al-Salihin (decision 420, scripts/index/riyad-passages.mjs): its number and chapter.
+    riyad?: number
+    bab?: number
     attribution?: string | null
     title?: string | null
     class?: string
@@ -171,6 +174,7 @@ async function quoteOf(r: Row, expectedHash?: string): Promise<Quote> {
     ...(r.kind === 'hadith' && e.hadith
       ? { hadith: { id: e.hadith, class: e.class ?? '', tier: e.tier ?? '', attribution: e.attribution ?? null, title: e.title ?? null } }
       : {}),
+    ...(r.kind === 'hadith' && e.riyad && e.bab ? { riyad: { n: e.riyad, bab: e.bab, attribution: e.attribution ?? null } } : {}),
   }
 }
 

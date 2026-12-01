@@ -1452,7 +1452,8 @@
   "bodyEG": "埃及教法判令院",
   "bodyJO": "约旦教法判令总署",
   "disputedEvidence": "此问题的证据",
-  "disputedViews": "学者们对此问题的说法"
+  "disputedViews": "学者们对此问题的说法",
+  "viaIslamHouse": "IslamHouse 阿拉伯文版"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "请帮我理解您的问题",

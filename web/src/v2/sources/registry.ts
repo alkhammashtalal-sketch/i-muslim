@@ -91,5 +91,6 @@ export const REGISTRY_OF: Record<string, string> = {
   book239: 'shamela',
   tawhid: 'shamela',
   hadeethenc: 'hadeethenc',
+  riyad: 'islamhouse',
   mp3quran: 'mp3quran',
 }

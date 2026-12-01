@@ -1465,7 +1465,8 @@
   "bodyEG": "エジプト・ファトワー庁",
   "bodyJO": "ヨルダン一般ファトワー局",
   "disputedEvidence": "この問題の典拠",
-  "disputedViews": "この問題についての学者の言葉"
+  "disputedViews": "この問題についての学者の言葉",
+  "viaIslamHouse": "IslamHouse のアラビア語版"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "ご質問の意図を教えてください",

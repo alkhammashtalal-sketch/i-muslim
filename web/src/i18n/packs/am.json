@@ -1473,7 +1473,8 @@
   "bodyEG": "የግብጽ ዳሩል ኢፍታእ",
   "bodyJO": "የዮርዳኖስ ጠቅላላ የኢፍታእ መምሪያ",
   "disputedEvidence": "በዚህ ጉዳይ ላይ ያሉ ማስረጃዎች",
-  "disputedViews": "ዑለማዎች በዚህ ጉዳይ ላይ የሚሉት"
+  "disputedViews": "ዑለማዎች በዚህ ጉዳይ ላይ የሚሉት",
+  "viaIslamHouse": "IslamHouse፣ የዐረብኛ እትም"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "ጥያቄዎን እንድረዳ ይርዱኝ",

@@ -1497,7 +1497,8 @@
   "bodyEG": "Misir Darul-İftası",
   "bodyJO": "İordaniya Ümumi İfta İdarəsi",
   "disputedEvidence": "Bu məsələnin dəlilləri",
-  "disputedViews": "Alimlərin bu məsələdə dedikləri"
+  "disputedViews": "Alimlərin bu məsələdə dedikləri",
+  "viaIslamHouse": "IslamHouse, ərəbcə nəşr"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Sualınızı anlamağa kömək edin",

@@ -1572,7 +1572,8 @@
   "bodyEG": "Dar al-Ifta ng Ehipto",
   "bodyJO": "Pangkalahatang Kagawaran ng Ifta ng Jordan",
   "disputedEvidence": "Ang mga patunay sa usaping ito",
-  "disputedViews": "Ang sinasabi ng mga iskolar sa usaping ito"
+  "disputedViews": "Ang sinasabi ng mga iskolar sa usaping ito",
+  "viaIslamHouse": "IslamHouse, edisyong Arabe"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Tulungan mo akong maunawaan ang tanong mo",

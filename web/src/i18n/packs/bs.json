@@ -1514,7 +1514,8 @@
   "bodyEG": "Darul-ifta Egipta",
   "bodyJO": "Opća uprava za ifta Jordana",
   "disputedEvidence": "Dokazi o ovom pitanju",
-  "disputedViews": "Šta učenjaci kažu o ovom pitanju"
+  "disputedViews": "Šta učenjaci kažu o ovom pitanju",
+  "viaIslamHouse": "IslamHouse, arapsko izdanje"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Pomozite mi da razumijem vaše pitanje",

@@ -1537,7 +1537,8 @@
   "bodyEG": "Dar al-Ifta ta Masar",
   "bodyJO": "Sashen Ifta na Gabaɗaya na Jordan",
   "disputedEvidence": "Dalilai a wannan mas'ala",
-  "disputedViews": "Abin da malamai suka faɗa a wannan mas'ala"
+  "disputedViews": "Abin da malamai suka faɗa a wannan mas'ala",
+  "viaIslamHouse": "IslamHouse, bugun Larabci"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Ka taimaka min in fahimci tambayarka",

@@ -1472,7 +1472,8 @@
   "bodyEG": "دار الإفتاء مصر",
   "bodyJO": "اداره عمومی افتای اردن",
   "disputedEvidence": "دلیل‌های این مسئله",
-  "disputedViews": "سخن اهل علم در این مسئله"
+  "disputedViews": "سخن اهل علم در این مسئله",
+  "viaIslamHouse": "اسلام‌هاوس، چاپ عربی"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "کمکم کنید پرسش شما را بفهمم",

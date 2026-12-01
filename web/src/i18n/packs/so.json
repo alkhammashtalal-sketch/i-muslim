@@ -1519,7 +1519,8 @@
   "bodyEG": "Daarul Iftaa ee Masar",
   "bodyJO": "Waaxda Guud ee Iftaa ee Urdun",
   "disputedEvidence": "Caddaymaha arrintan",
-  "disputedViews": "Waxa culimadu ka yiraahdeen arrintan"
+  "disputedViews": "Waxa culimadu ka yiraahdeen arrintan",
+  "viaIslamHouse": "IslamHouse, daabacaadda Carabiga"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Iga caawi inaan fahmo su'aashaada",

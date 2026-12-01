@@ -1526,7 +1526,8 @@
   "bodyEG": "Dar al-Ifta ya Misri",
   "bodyJO": "Idara Kuu ya Ifta ya Jordan",
   "disputedEvidence": "Dalili katika suala hili",
-  "disputedViews": "Wanazuoni wanasema nini katika suala hili"
+  "disputedViews": "Wanazuoni wanasema nini katika suala hili",
+  "viaIslamHouse": "IslamHouse, toleo la Kiarabu"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Nisaidie kuelewa swali lako",

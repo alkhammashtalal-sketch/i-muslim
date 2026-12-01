@@ -156,8 +156,10 @@ export function answerDeck(res: AnswerResponse, question: string, lang: string, 
       if (tr?.text) blocks.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: dirOf(tr.lang), source: a.srcHadith, label: L(TOOLS, lang).translationLabel, speech: true })
     } else {
       const src = sourceOfQuote(q)
-      const book = src === 'book239' || src === 'tawhid' ? bookTitle(q.ref) : ''
-      blocks.push({ kind: 'quote', text: q.text, lang: 'ar', dir: 'rtl', by: q.grade || (book ? undefined : label), source: book ? `${label}${sepOf(lang)}${a.viaShamela}` : a.srcHadith })
+      const book = src === 'book239' || src === 'tawhid' || src === 'riyad' ? bookTitle(q.ref) : ''
+      // a hadith of Riyad al-Salihin (decision 420): the editor's takhrij as printed, the book and IslamHouse's edition
+      const via = src === 'riyad' ? a.viaIslamHouse : a.viaShamela
+      blocks.push({ kind: 'quote', text: q.text, lang: 'ar', dir: 'rtl', by: q.riyad?.attribution || q.grade || (book ? undefined : label), source: book ? `${label}${sepOf(lang)}${via}` : a.srcHadith })
     }
     // its place in the app (add-on 0072-add169 §١): the ayah in the Mushaf, the hadith on its page
     const at = blocks[0]?.kind === 'ayah' ? blocks[0].at : undefined

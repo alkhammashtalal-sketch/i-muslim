@@ -1473,7 +1473,8 @@
   "bodyEG": "د مصر دار الافتاء",
   "bodyJO": "د اردن د افتاء عمومي اداره",
   "disputedEvidence": "د دې مسئلې دلیلونه",
-  "disputedViews": "په دې مسئله کې د علماوو وینا"
+  "disputedViews": "په دې مسئله کې د علماوو وینا",
+  "viaIslamHouse": "اسلام هاوس، عربي چاپ"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "زما سره مرسته وکړئ چې ستاسو پوښتنه پوه شم",

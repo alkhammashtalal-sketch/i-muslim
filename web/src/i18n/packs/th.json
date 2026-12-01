@@ -1470,7 +1470,8 @@
   "bodyEG": "ดารุลอิฟตาอ์แห่งอียิปต์",
   "bodyJO": "กรมอิฟตาอ์ทั่วไปแห่งจอร์แดน",
   "disputedEvidence": "หลักฐานในประเด็นนี้",
-  "disputedViews": "คำกล่าวของนักวิชาการในประเด็นนี้"
+  "disputedViews": "คำกล่าวของนักวิชาการในประเด็นนี้",
+  "viaIslamHouse": "IslamHouse ฉบับภาษาอาหรับ"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "ช่วยให้ฉันเข้าใจคำถามของคุณ",

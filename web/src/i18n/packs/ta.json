@@ -1481,7 +1481,8 @@
   "bodyEG": "எகிப்தின் தாருல் இஃப்தா",
   "bodyJO": "ஜோர்டானின் பொது இஃப்தா துறை",
   "disputedEvidence": "இந்த விஷயத்தின் ஆதாரங்கள்",
-  "disputedViews": "இந்த விஷயத்தில் அறிஞர்கள் கூறுவது"
+  "disputedViews": "இந்த விஷயத்தில் அறிஞர்கள் கூறுவது",
+  "viaIslamHouse": "IslamHouse, அரபுப் பதிப்பு"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "உங்கள் கேள்வியைப் புரிந்துகொள்ள எனக்கு உதவுங்கள்",

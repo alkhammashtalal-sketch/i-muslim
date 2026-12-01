@@ -1560,7 +1560,8 @@
   "bodyEG": "Dar al-Ifta ti Egipti",
   "bodyJO": "Ẹka Ifta Gbogbogbo ti Jọdani",
   "disputedEvidence": "Awọn ẹri ninu ọrọ yii",
-  "disputedViews": "Ohun ti awọn onimọ sọ lori ọrọ yii"
+  "disputedViews": "Ohun ti awọn onimọ sọ lori ọrọ yii",
+  "viaIslamHouse": "IslamHouse, atẹjade Larubawa"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Ẹ ran mi lọwọ lati loye ibeere yin",

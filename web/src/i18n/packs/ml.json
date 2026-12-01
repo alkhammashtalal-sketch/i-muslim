@@ -1481,7 +1481,8 @@
   "bodyEG": "ഈജിപ്തിലെ ദാറുൽ ഇഫ്താ",
   "bodyJO": "ജോർദാനിലെ പൊതു ഇഫ്താ വകുപ്പ്",
   "disputedEvidence": "ഈ വിഷയത്തിലെ തെളിവുകൾ",
-  "disputedViews": "ഈ വിഷയത്തിൽ പണ്ഡിതന്മാർ പറയുന്നത്"
+  "disputedViews": "ഈ വിഷയത്തിൽ പണ്ഡിതന്മാർ പറയുന്നത്",
+  "viaIslamHouse": "IslamHouse, അറബി പതിപ്പ്"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "നിങ്ങളുടെ ചോദ്യം മനസ്സിലാക്കാൻ എന്നെ സഹായിക്കൂ",

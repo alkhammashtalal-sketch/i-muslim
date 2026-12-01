@@ -1582,7 +1582,8 @@
   "bodyEG": "Dar al-Ifta Ai Cập",
   "bodyJO": "Cục Ifta Tổng hợp Jordan",
   "disputedEvidence": "Các bằng chứng trong vấn đề này",
-  "disputedViews": "Lời các học giả về vấn đề này"
+  "disputedViews": "Lời các học giả về vấn đề này",
+  "viaIslamHouse": "IslamHouse, ấn bản tiếng Ả Rập"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Hãy giúp tôi hiểu câu hỏi của bạn",

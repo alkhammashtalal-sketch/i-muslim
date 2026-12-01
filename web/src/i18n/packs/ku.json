@@ -1474,7 +1474,8 @@
   "bodyEG": "دار الإفتای میسر",
   "bodyJO": "بەڕێوەبەرایەتیی گشتیی ئیفتای ئوردن",
   "disputedEvidence": "بەڵگەکانی ئەم مەسەلەیە",
-  "disputedViews": "وتەی زانایان لەم مەسەلەیەدا"
+  "disputedViews": "وتەی زانایان لەم مەسەلەیەدا",
+  "viaIslamHouse": "ئیسلام هاوس، چاپی عەرەبی"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "یارمەتیم بدەن تا پرسیارەکەتان تێبگەم",

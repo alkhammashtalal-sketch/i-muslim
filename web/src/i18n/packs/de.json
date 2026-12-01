@@ -1592,7 +1592,8 @@
   "bodyEG": "Dar al-Ifta Ägyptens",
   "bodyJO": "Die Allgemeine Ifta-Behörde Jordaniens",
   "disputedEvidence": "Die Belege in dieser Frage",
-  "disputedViews": "Was die Gelehrten zu dieser Frage sagen"
+  "disputedViews": "Was die Gelehrten zu dieser Frage sagen",
+  "viaIslamHouse": "IslamHouse, arabische Ausgabe"
  },
  "web/src/v2/answer/strings-clarify.ts#CLARIFY": {
   "understand": "Helfen Sie mir, Ihre Frage zu verstehen",
