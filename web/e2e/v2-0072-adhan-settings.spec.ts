@@ -85,9 +85,9 @@ for (const lang of ['ar', 'en', 'ur'] as const) {
     const panel = sec.getByTestId('adhan-dhuhr-panel')
     await expect(panel.getByRole('radio')).toHaveCount(7)
     await expect(panel.getByRole('radio', { name: t.system })).toHaveAttribute('aria-checked', 'true')
-    await panel.getByRole('radio', { name: t.full }).click()
-    await expect(panel.getByRole('radio', { name: t.full })).toHaveAttribute('aria-checked', 'true')
-    await expect(panel.getByRole('radio', { name: t.doha })).toHaveAttribute('aria-checked', 'true')
+    await panel.getByRole('radio', { name: t.full, exact: true }).click()
+    await expect(panel.getByRole('radio', { name: t.full, exact: true })).toHaveAttribute('aria-checked', 'true')
+    await expect(panel.getByRole('radio', { name: t.doha, exact: true })).toHaveAttribute('aria-checked', 'true')
     await expect(panel.getByText(t.fallback)).toBeVisible()
     // add267 §3: «استمع» beside each choice that makes a sound.
     await expect(panel.getByTestId('adhan-dhuhr-mode-full-listen')).toBeVisible()

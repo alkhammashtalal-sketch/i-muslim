@@ -77,7 +77,7 @@ describe('the picker and its words', () => {
   it('the settings list them like the reciters: a medallion with the initial, the name, the mosque, «الأذان كاملًا» under Hakim, and «استمع»', () => {
     const src = read('web/src/native/AdhanSettings.tsx')
     expect(src).toContain('muezzinsFor(m, p, nos, shown)')
-    expect(src).toContain('className="rd-avatar is-small" aria-hidden="true" data-initial={name.trim().charAt(0)}')
+    expect(src).toContain(`className="rd-avatar is-small" aria-hidden="true" data-initial={name.trim().replace(/^ال/, '').charAt(0)}`)
     expect(src).toContain('{info && <span className="muezzin-sub">{t.mosques[info.mosque]}</span>}')
     expect(src).toContain('{FULL_ONLY.includes(y) && <span className="muezzin-sub">{t.modes.full}</span>}')
     expect(src).toContain('data-testid={`${id}-muezzin-${y}-listen`}')

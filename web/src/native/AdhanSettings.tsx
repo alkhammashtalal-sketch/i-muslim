@@ -258,7 +258,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
                 return (
                   <div key={y} className="muezzin-row">
                     <button type="button" role="radio" className="muezzin-pick" aria-checked={(places.includes(z) ? z : places[0]) === y} data-testid={`${id}-muezzin-${y}`} onClick={() => void apply(withMuezzin(prefs, p, y))}>
-                      <span className="rd-avatar is-small" aria-hidden="true" data-initial={name.trim().charAt(0)} />
+                      <span className="rd-avatar is-small" aria-hidden="true" data-initial={name.trim().replace(/^ال/, '').charAt(0)} />
                       <span className="muezzin-text">
                         <span className="muezzin-name">{name}</span>
                         {info && <span className="muezzin-sub">{t.mosques[info.mosque]}</span>}
