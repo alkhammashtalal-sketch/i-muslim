@@ -136,6 +136,7 @@
    "web/src/v2/reading/strings.ts#READING/srcMuyassar",
    "web/src/v2/reading/strings.ts#READING/srcSaadi",
    "web/src/v2/reading/strings.ts#READING/tafsirHeading",
+   "web/src/v2/riyad/strings-riyad.ts#RIYAD/hadithN",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/tafsir",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
    "web/src/v2/sources/strings.ts#SOURCES_UI/whereHadith",

@@ -136,6 +136,8 @@
    "web/src/v2/reading/strings.ts#READING/shapeStory",
    "web/src/v2/reading/strings.ts#READING/srcKatheer",
    "web/src/v2/reading/strings.ts#READING/tafsirHeading",
+   "web/src/v2/riyad/strings-riyad.ts#RIYAD/hadithN",
+   "web/src/v2/riyad/strings-riyad.ts#RIYAD/title",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.adhkar",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.fatwas",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/tafsir",

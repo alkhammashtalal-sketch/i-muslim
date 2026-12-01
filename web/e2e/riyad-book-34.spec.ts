@@ -20,6 +20,9 @@ test.setTimeout(180_000)
 type Book = { hadiths: Record<string, { n: number; text: string; takhrij?: string }>; babs: { n: number; title: string; hadiths: number[] }[] }
 const ar = have ? (JSON.parse(fs.readFileSync(path.join(DIR, 'riyad-book-ar.json'), 'utf8')) as Book) : { hadiths: {}, babs: [] }
 const en = have ? (JSON.parse(fs.readFileSync(path.join(DIR, 'riyad-book-en.json'), 'utf8')) as { rows: Record<string, string> }) : { rows: {} }
+const trBook = have && fs.existsSync(path.join(DIR, 'riyad-book-tr.json')) ? (JSON.parse(fs.readFileSync(path.join(DIR, 'riyad-book-tr.json'), 'utf8')) as { rows: Record<string, string> }) : { rows: {} }
+/** The first hadith a language's book (or, with none of its own, the English book) has: the one the test opens. */
+const firstOf = (rows: Record<string, string>) => Math.min(...Object.keys(rows).map(Number))
 const norm = (t: string) => t.replace(/\s+/g, ' ').trim()
 const SHOTS = process.env.SHOTS ?? ''
 
@@ -59,19 +62,27 @@ for (const lang of ['ar', 'en', 'ur', 'id', 'tr'] as const) {
     await shot(page, `${lang}-index`)
     await page.getByTestId('riyad-bab-1').click()
     await expect(page.getByTestId('riyad-chapter')).toHaveAttribute('data-bab', '1')
-    const first = page.locator('[data-riyad="1"]')
-    await expect(first.locator('blockquote')).toHaveText(ar.hadiths['1'].text, { useInnerText: true })
-    if (lang === 'ar') await expect(first.getByTestId('riyad-tr-1')).toHaveCount(0)
-    else {
-      const tr = first.getByTestId('riyad-tr-1')
-      await expect(tr).toBeVisible()
-      // the English book's own text for English, and for a language with no book of its own (so marked)
-      if (lang === 'en' || lang === 'ur' || lang === 'id') expect(norm(await tr.locator('.txt').innerText())).toBe(norm(en.rows['1']))
-      if (lang === 'ur' || lang === 'id') await expect(tr).toHaveAttribute('data-fallback', '')
-      if (lang === 'en' || lang === 'tr') await expect(tr).not.toHaveAttribute('data-fallback', '')
-      await expect(tr.locator('.src a')).toHaveAttribute('href', /^https:\/\/islamhouse\.com\//)
-    }
+    await expect(page.locator('[data-riyad="1"] blockquote')).toHaveText(ar.hadiths['1'].text, { useInnerText: true })
     await shot(page, `${lang}-chapter-1`)
+    if (lang === 'ar') {
+      await expect(page.locator('[data-testid^="riyad-tr-"]')).toHaveCount(0)
+      return
+    }
+    // a hadith the language's book has (Turkish), or the English book has (English, and Urdu and Indonesian, which have no book)
+    const rows = lang === 'tr' ? trBook.rows : en.rows
+    const n = firstOf(rows)
+    const bab = ar.babs.find((b) => b.hadiths.includes(n))!
+    await open(page, lang, `/today/riyad/${bab.n}/${n}`)
+    const h = page.locator(`[data-riyad="${n}"]`)
+    await expect(h.locator('blockquote')).toHaveText(ar.hadiths[String(n)].text, { useInnerText: true, timeout: 60_000 })
+    const tr = h.getByTestId(`riyad-tr-${n}`)
+    await expect(tr).toBeVisible()
+    expect(norm(await tr.locator('.txt').innerText())).toBe(norm(rows[String(n)]))
+    if (lang === 'ur' || lang === 'id') await expect(tr).toHaveAttribute('data-fallback', '')
+    else await expect(tr).not.toHaveAttribute('data-fallback', '')
+    await expect(tr.locator('.src a')).toHaveAttribute('href', /^https:\/\/islamhouse\.com\//)
+    await h.scrollIntoViewIfNeeded()
+    await shot(page, `${lang}-hadith-${n}`)
   })
 }
 
@@ -80,8 +91,12 @@ test('a hadith opened by its path, and «اصنع كروت» makes its set with 
   const h = page.locator('[data-riyad="7"]')
   await expect(h).toHaveClass(/is-focus/, { timeout: 60_000 })
   await h.getByTestId('riyad-cards-7').click()
-  const sheet = page.getByRole('dialog')
-  await expect(sheet).toBeVisible({ timeout: 60_000 })
+  await expect(page.getByTestId('cards-sheet')).toBeVisible({ timeout: 60_000 })
+  const preview = page.getByTestId('cards-preview')
+  await expect(preview).toHaveAttribute('data-ready', 'true', { timeout: 60_000 })
+  // the hadith, then the cover and the closing card: three at least
+  expect(Number(await preview.getAttribute('data-count'))).toBeGreaterThanOrEqual(3)
+  await page.waitForTimeout(1500)
   await shot(page, 'en-cards-7')
 })
 
