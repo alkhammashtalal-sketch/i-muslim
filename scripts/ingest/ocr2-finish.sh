@@ -6,7 +6,7 @@
 # Not run by any test or build; outputs: data/raw/staging-1.3/islamhouse-hisn/<lang>/<file>.ocr2.{txt,json} (outside git),
 # data/hisn-meanings/<lang>.json, relay/w1/0072-review-queue/add269/ocr-diff/<lang>/{pending.json,diff.jsonl,crops/}.
 set -e
-S=${OCR2_WORK:-/private/tmp/claude-501/-Users-talal-i-muslim/6fc53cb9-13ae-4010-8e9a-c4adc20e8235/scratchpad/ocr269}
+S=${OCR2_WORK:?set OCR2_WORK to the OCR scratch folder}
 W=$(cd "$(dirname $0)/../.." && pwd)
 ST=$W/data/raw/staging-1.3/islamhouse-hisn
 l=$1
