@@ -21,7 +21,7 @@
 # build proves the dhikr by it.
 #   python3 -I scripts/ingest/ocr-compare.py <book.pdf> <lang> <a.jsonl> <b.jsonl> <ar.jsonl> [--voweled] [--rtl]
 #     [--verdicts <verdicts.jsonl>] [--num <text-layer.jsonl>]
-import json, re, sys, unicodedata
+import json, os, re, sys, unicodedata
 
 book, lang, fa, fb, far = sys.argv[1:6]
 VOWELED = '--voweled' in sys.argv
@@ -134,6 +134,14 @@ def hov(a, b):
 
 
 A, B, V = load(fa), load(fb), load(far)
+# lines held out by the coordinator after a look at the page although the engines agree (holds.jsonl beside the
+# verdicts: {"id", "why"}), e.g. a word space the two engines both missed
+holds = set()
+if VERD:
+    try:
+        holds = {json.loads(l)['id'] for l in open(os.path.join(os.path.dirname(VERD), 'holds.jsonl')) if l.strip()}
+    except FileNotFoundError:
+        pass
 T = load(NUMS) if NUMS else {}
 verdicts = {}
 if VERD:
@@ -213,7 +221,10 @@ for p in sorted(set(A) | set(B)):
         ca, cb = same(ka), same(kb)
         cv = same(key(verdicts[lid])) if lid in verdicts else None
         stats['lines'] += 1
-        if ka and ca == cb:
+        if lid in holds:
+            st, text = 'diff', ka or kb
+            stats['diff'] += 1
+        elif ka and ca == cb:
             st, text = 'ok', ka
             stats['agreed'] += 1
         elif cv and cv in (ca, cb):
