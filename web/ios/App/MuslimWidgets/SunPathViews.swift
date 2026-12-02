@@ -60,6 +60,8 @@ struct SunDay {
     var next: WidgetData.NextPrayer
     var nextKey: String
     var sky: String
+    /// The prayer whose time is current, or the wait (add-on 0072-add271 §4), as the app wrote it; nil in an older file.
+    var line: String? = nil
 
     static func resolve(_ data: WidgetData?, _ date: Date) -> SunDay? {
         guard let data = data, data.place != nil, let day = data.day(at: date), let next = data.nextPrayer(after: date) else { return nil }
@@ -67,7 +69,7 @@ struct SunDay {
         guard let f = at("fajr"), let r = at("sunrise"), let d = at("dhuhr"), let a = at("asr"), let m = at("maghrib"), let i = at("isha") else { return nil }
         let t = SunPath.Times(fajr: f.at, sunrise: r.at, dhuhr: d.at, asr: a.at, maghrib: m.at, isha: i.at)
         return SunDay(data: data, day: day, times: t, five: [f, d, a, m, i], next: next, nextKey: SunPath.next(t, date.ms),
-                      sky: SunPath.widgetSky(t, date.ms))
+                      sky: SunPath.widgetSky(t, date.ms), line: data.window(at: date)?.line)
     }
 
     var place: String { data.place?.name ?? "" }
@@ -448,6 +450,13 @@ struct SunPathSmallView: View {
                             .lineLimit(1)
                             .minimumScaleFactor(0.7)
                             .environment(\.locale, MWDigits.locale(d.digits))
+                        if let line = d.line {
+                            Text(verbatim: line)
+                                .font(MWFont.plex(11 * s, .semibold))
+                                .opacity(0.9)
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.6)
+                        }
                         Spacer(minLength: 0)
                         Text(verbatim: d.place + d.sep + d.hijriShort)
                             .font(MWFont.plex(11 * s, .semibold))
@@ -501,7 +510,7 @@ struct SunPathMediumView: View {
                             Spacer(minLength: 0)
                             VStack(alignment: .trailing, spacing: 0) {
                                 Text(d.place)
-                                Text(d.hijriShort)
+                                Text(verbatim: d.line ?? d.hijriShort)
                             }
                             .font(MWFont.plex(11.5 * s, .semibold))
                             .multilineTextAlignment(.trailing)
@@ -570,6 +579,13 @@ struct SunPathLargeView: View {
                                 .lineLimit(1)
                                 .minimumScaleFactor(0.7)
                                 .padding(.top, -4 * s)
+                        }
+                        if let line = d.line {
+                            Text(verbatim: line)
+                                .font(MWFont.plex(12.5 * s, .semibold))
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.7)
+                                .padding(.top, 2 * s)
                         }
                         Spacer(minLength: 0)
                         SunStrip(d: d, style: style, large: true, s: s)

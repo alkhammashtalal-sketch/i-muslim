@@ -883,7 +883,9 @@ struct NextPrayerInline: View {
         case .quiet(let text), .noPlace(let text):
             Text(text)
         case let .ready(data, day, next):
-            Text(verbatim: "\(next.time.name) \(next.time.text)\(data.rtl ? "، " : ", ")\(day.hijri.day) \(day.hijri.month)")
+            // The prayer whose time is current, or the wait, then the next (add-on 0072-add271 §4); the date in an older file.
+            let tail = data.window(at: date)?.line ?? "\(day.hijri.day) \(day.hijri.month)"
+            Text(verbatim: "\(next.time.name) \(next.time.text)\(data.rtl ? "، " : ", ")\(tail)")
                 .environment(\.layoutDirection, data.rtl ? .rightToLeft : .leftToRight)
         }
     }
@@ -910,7 +912,9 @@ struct NextPrayerRectangular: View {
                     let digits = MWDigits.of(next.time.text)
                     let parts = data.labels.after.components(separatedBy: "{t}")
                     VStack(alignment: .leading, spacing: 0) {
-                        Text(data.labels.nextPrayer)
+                        // The prayer whose time is current, or the wait (add-on 0072-add271 §4), above the next prayer;
+                        // the label «الصلاة القادمة» in an older file.
+                        Text(verbatim: data.window(at: date)?.line ?? data.labels.nextPrayer)
                             .font(MWFont.plex(13 * s, .semibold))
                             .opacity(0.85)
                             .lineLimit(1)

@@ -16,6 +16,8 @@ struct CountdownModel {
     var stale: Bool
     var digits: String
     var rtl: Bool
+    /// The prayer whose time is current at the start, or the wait (add-on 0072-add271 §4); nil in an older file.
+    var line: String? = nil
     /// The pictures only (web/scripts/countdown-render.swift): the moment drawn, for the bar and the ring, which
     /// ImageRenderer cannot draw as live timers. Never set by the widget extension, so the phone shows the system's own.
     var still: Date? = nil
@@ -116,6 +118,14 @@ struct CountdownCardView: View {
                     CountdownTimerText(m: m, size: 32)
                         .multilineTextAlignment(.trailing)
                         .frame(maxWidth: 170, alignment: .trailing)
+                }
+                if let line = m.line {
+                    Text(verbatim: line)
+                        .font(MWFont.plex(13, .medium))
+                        .foregroundColor(MW.gold2)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                 }
                 CountdownBar(m: m)
             }

@@ -13,7 +13,9 @@ enum PrayerPlan {
         struct Place: Decodable { var name: String }
         struct Labels: Decodable { var nextPrayer: String }
         struct Time: Decodable { var key: String; var name: String; var at: Double; var text: String; var prayer: Bool }
-        struct Day: Decodable { var date: String; var start: Double; var end: Double; var times: [Time] }
+        struct Day: Decodable { var date: String; var start: Double; var end: Double; var times: [Time]; var windows: [Window]? }
+        /// The prayer state the app wrote (add-on 0072-add271 §1): from, to, and its line, ready to show.
+        struct Window: Decodable { var from: Double; var to: Double; var line: String }
         struct Tasbih: Decodable { var digits: String }
         var lang: String
         var rtl: Bool
@@ -62,6 +64,16 @@ enum PrayerPlan {
     }
 
     typealias Time = File.Time
+
+    /// The line of the prayer whose time is current, or of the wait, at `now` (ms), as the app wrote it (add-on
+    /// 0072-add271 §4: the Live Activity says it as the widgets do); nil in a file written before 1.3.2.
+    static func line(_ f: File?, now: Double) -> String? {
+        guard let f = f else { return nil }
+        for day in f.days where day.start <= now && now < day.end {
+            return day.windows?.first { $0.from <= now && now < $0.to }?.line
+        }
+        return nil
+    }
 
     /// Apple (Displaying live data with Live Activities): «A Live Activity can be active for up to eight hours», then
     /// the system ends it and removes it from the Dynamic Island, and it «remains on the Lock Screen … for up to four

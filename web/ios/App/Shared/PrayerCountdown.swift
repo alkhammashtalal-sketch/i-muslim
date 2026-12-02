@@ -24,6 +24,9 @@ struct PrayerCountdownAttributes: ActivityAttributes {
         var at: Date
         var text: String        // «٣:٢٥ م»
         var start: Date         // when the countdown began (the ring's start)
+        /// The prayer whose time is current at the start, or the wait (add-on 0072-add271 §4), from the app's file;
+        /// absent in a file written before 1.3.2.
+        var line: String? = nil
     }
 
     var title: String           // «الصلاة القادمة» (the widgets' own label)
@@ -226,7 +229,8 @@ enum PrayerCountdownRunner {
         let attrs = PrayerCountdownAttributes(title: f.labels.nextPrayer, place: f.place?.name ?? "",
                                               nowFormat: CountdownText.of(f.lang).now, digits: f.digits, lang: f.lang, rtl: f.rtl)
         let at = Date(timeIntervalSince1970: next.at / 1000)
-        let state = PrayerCountdownAttributes.ContentState(key: next.key, name: next.name, at: at, text: next.text, start: now)
+        let state = PrayerCountdownAttributes.ContentState(key: next.key, name: next.name, at: at, text: next.text, start: now,
+                                                           line: PrayerPlan.line(f, now: now.timeIntervalSince1970 * 1000))
         // At the prayer's time the card becomes stale: «At the specified date, the activityState changes to stale and
         // isStale changes to true», and the view says «حان وقت …».
         let content = ActivityContent(state: state, staleDate: at)

@@ -13,7 +13,7 @@ import WidgetKit
 extension CountdownModel {
     init(_ a: PrayerCountdownAttributes, _ s: PrayerCountdownAttributes.ContentState, stale: Bool) {
         self.init(title: a.title, place: a.place, name: s.name, text: s.text, nowText: PrayerPlan.fill(a.nowFormat, s.name),
-                  start: s.start, at: s.at, stale: stale || s.at <= Date(), digits: a.digits, rtl: a.rtl)
+                  start: s.start, at: s.at, stale: stale || s.at <= Date(), digits: a.digits, rtl: a.rtl, line: s.line)
     }
 }
 
