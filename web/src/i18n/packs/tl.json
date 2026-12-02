@@ -1169,13 +1169,11 @@
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Direksiyon sa Apple Maps papunta sa {m}",
   "privacyMosquesApple": "Napupunta sa Apple Maps ang tinatayang lokasyon, mga isang kilometro, kapag naghahanap ka, at hindi ito nakararating sa amin. Inaayos namin ang mga masjid ayon sa layo sa telepono mo, at bubukas ang direksiyon sa Google Maps o Apple Maps.",
-  "currentLine": "Oras ngayon ng {p} — magtatapos sa {t} ({r})",
-  "afterSunriseLine": "Walang farḍ na ṣalāh ngayon; hinihintay ang pagpasok ng oras ng {p}",
-  "afterMidnightLine": "Lumipas na ang kalagitnaan ng gabi: wakas ng piniling oras ng {p}",
   "nowShort": "Oras ng {p} hanggang {t}",
   "afterSunriseShort": "Walang farḍ na ṣalāh ngayon",
   "afterMidnightShort": "Lampas na ang kalagitnaan ng gabi",
-  "nowTag": "Ngayon"
+  "asrShort": "{p}: pinili hanggang manilaw ang araw, pangangailangan hanggang {t}",
+  "ishaShort": "{p}: pinili hanggang {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Paano kinakalkula ang mga oras",
@@ -3382,5 +3380,16 @@
   "moreTitle": "Ang pangalang ito sa mga aklat",
   "arabicFrom": "Sa Arabe, mula sa aklat na sinisipi ng card",
   "noBook": "Wala pang aklat sa iyong wika na nagpapaliwanag sa pangalang ito; ito ang tekstong Arabe nito."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "Oras ngayon ng {p} — magtatapos sa {t} ({r})",
+  "afterSunriseLine": "Walang farḍ na ṣalāh ngayon; hinihintay ang pagpasok ng oras ng {p}",
+  "afterMidnightLine": "Lumipas na ang kalagitnaan ng gabi: wakas ng piniling oras ng {p}",
+  "nowTag": "Ngayon",
+  "asrLine": "Oras ngayon ng {p} — ang piniling oras ay hanggang manilaw ang araw, at ang oras ng pangangailangan ay hanggang {m} {t}",
+  "ishaLine": "Oras ngayon ng {p} — ang piniling oras ay hanggang {r} {t}",
+  "afterMidnightQ": "At pagkalipas ng kalagitnaan ng gabi?",
+  "ishaDifferTopic": "Ang oras ng ‘Ishā’ pagkalipas ng kalagitnaan ng gabi",
+  "duhaLine": "Ang ṣalāh ng Ḍuḥā (kusang-loob): mula {a} hanggang {b}"
  }
 }

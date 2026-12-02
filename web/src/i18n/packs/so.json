@@ -1115,13 +1115,11 @@
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Tilmaamaha jidka Apple Maps ee {m}",
   "privacyMosquesApple": "Goob qiyaas ah, ilaa hal kiiloomitir, ayaa u gudubta Apple Maps marka aad raadiso, nama soo gaarto. Masaajidda waxaan ku kala horreysiinaa masaafada taleefankaaga, tilmaamaha jidkuna waxay ka furmaan Google Maps ama Apple Maps.",
-  "currentLine": "Hadda waa waqtiga {p} — wuxuu dhammaanayaa {t} ({r})",
-  "afterSunriseLine": "Hadda ma jiro waqti salaad faral ah; waxaa la sugayaa waqtiga {p}",
-  "afterMidnightLine": "Badhka habeenka waa la dhaafay: dhammaadka waqtiga la doorbiday ee {p}",
   "nowShort": "Waqtiga {p} ilaa {t}",
   "afterSunriseShort": "Hadda salaad faral ah ma jirto",
   "afterMidnightShort": "Badhka habeenka waa la dhaafay",
-  "nowTag": "Hadda"
+  "asrShort": "{p}: la doorbiday ilaa qorraxdu huruddo, baahi ilaa {t}",
+  "ishaShort": "{p}: la doorbiday ilaa {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Sida waqtiyada loo xisaabiyo",
@@ -3328,5 +3326,16 @@
   "moreTitle": "Magacan buugaagta dhexdooda",
   "arabicFrom": "Carabi ahaan, buugga kaarku ka soo xigtay",
   "noBook": "Weli ma jiro buug luqaddaada ku sharxaya magacan; kani waa qoraalkiisa Carabiga."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "Hadda waa waqtiga {p} — wuxuu dhammaanayaa {t} ({r})",
+  "afterSunriseLine": "Hadda ma jiro waqti salaad faral ah; waxaa la sugayaa waqtiga {p}",
+  "afterMidnightLine": "Badhka habeenka waa la dhaafay: dhammaadka waqtiga la doorbiday ee {p}",
+  "nowTag": "Hadda",
+  "asrLine": "Hadda waa waqtiga {p} — waqtiga la doorbiday waa ilaa qorraxdu ka huruddo, waqtiga baahiduna waa ilaa {m} {t}",
+  "ishaLine": "Hadda waa waqtiga {p} — waqtiga la doorbiday waa ilaa {r} {t}",
+  "afterMidnightQ": "Oo badhka habeenka kadib?",
+  "ishaDifferTopic": "Waqtiga Cishaha badhka habeenka kadib",
+  "duhaLine": "Salaadda Duhaa (sunno): laga bilaabo {a} ilaa {b}"
  }
 }

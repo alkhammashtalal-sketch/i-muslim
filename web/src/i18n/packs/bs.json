@@ -1110,13 +1110,11 @@
   "appleMapsLink": "Apple Karte",
   "appleDirectionsTo": "Upute do {m} u Apple Kartama",
   "privacyMosquesApple": "Pri pretrazi približna lokacija, s tačnošću od oko kilometra, ide u Apple Karte i ne stiže do nas. Džamije sortiramo po udaljenosti na vašem telefonu, a upute se otvaraju u Google Maps ili Apple Kartama.",
-  "currentLine": "Sada je vrijeme namaza {p} — završava {t} ({r})",
-  "afterSunriseLine": "Sada nije vrijeme nijednog farz-namaza; čeka se vrijeme namaza {p}",
-  "afterMidnightLine": "Prošla je polovina noći: kraj odabranog vremena namaza {p}",
   "nowShort": "Vrijeme namaza {p} do {t}",
   "afterSunriseShort": "Sada nije vrijeme farz-namaza",
   "afterMidnightShort": "Prošla je polovina noći",
-  "nowTag": "Sada"
+  "asrShort": "{p}: odabrano dok sunce ne požuti, nužda do {t}",
+  "ishaShort": "{p}: odabrano do {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Kako se računaju vremena",
@@ -3330,5 +3328,16 @@
   "moreTitle": "Ovo ime u knjigama",
   "arabicFrom": "Na arapskom, iz knjige koju kartica citira",
   "noBook": "Još nijedna knjiga na vašem jeziku ne objašnjava ovo ime; ovo je njegov arapski tekst."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "Sada je vrijeme namaza {p} — završava {t} ({r})",
+  "afterSunriseLine": "Sada nije vrijeme nijednog farz-namaza; čeka se vrijeme namaza {p}",
+  "afterMidnightLine": "Prošla je polovina noći: kraj odabranog vremena namaza {p}",
+  "nowTag": "Sada",
+  "asrLine": "Sada je vrijeme namaza {p} — odabrano vrijeme traje dok sunce ne požuti, a vrijeme nužde do {m} {t}",
+  "ishaLine": "Sada je vrijeme namaza {p} — odabrano vrijeme traje do {r} {t}",
+  "afterMidnightQ": "A poslije polovine noći?",
+  "ishaDifferTopic": "Vrijeme jacije poslije polovine noći",
+  "duhaLine": "Duha-namaz (dobrovoljni): od {a} do {b}"
  }
 }

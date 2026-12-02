@@ -1133,13 +1133,11 @@
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Kwatancen Apple Maps zuwa {m}",
   "privacyMosquesApple": "Wuri na kusa-kusa, kusan kilomita ɗaya, yana zuwa Apple Maps idan ka yi bincike, kuma ba ya isowa gare mu. Muna jera masallatai bisa nisa a wayarka, kuma kwatance yana buɗewa a Google Maps ko Apple Maps.",
-  "currentLine": "Yanzu lokacin {p} ne — zai ƙare {t} ({r})",
-  "afterSunriseLine": "Babu sallar farilla a yanzu; ana jiran shigar lokacin {p}",
-  "afterMidnightLine": "Tsakiyar dare ta wuce: ƙarshen lokacin zaɓi na {p}",
   "nowShort": "Lokacin {p} har zuwa {t}",
   "afterSunriseShort": "Babu sallar farilla yanzu",
   "afterMidnightShort": "Tsakiyar dare ta wuce",
-  "nowTag": "Yanzu"
+  "asrShort": "{p}: zaɓi har rana ta yi rawaya, lalura har {t}",
+  "ishaShort": "{p}: zaɓi har {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Yadda ake lissafa lokuta",
@@ -3346,5 +3344,16 @@
   "moreTitle": "Wannan suna a littattafai",
   "arabicFrom": "Da Larabci, daga littafin da katin ke ambato",
   "noBook": "Har yanzu babu littafi a harshenka da ke bayanin wannan suna; ga rubutunsa na Larabci."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "Yanzu lokacin {p} ne — zai ƙare {t} ({r})",
+  "afterSunriseLine": "Babu sallar farilla a yanzu; ana jiran shigar lokacin {p}",
+  "afterMidnightLine": "Tsakiyar dare ta wuce: ƙarshen lokacin zaɓi na {p}",
+  "nowTag": "Yanzu",
+  "asrLine": "Yanzu lokacin {p} ne — lokacin zaɓi har rana ta yi rawaya, lokacin lalura kuma har {m} {t}",
+  "ishaLine": "Yanzu lokacin {p} ne — lokacin zaɓi har {r} {t}",
+  "afterMidnightQ": "To bayan tsakiyar dare fa?",
+  "ishaDifferTopic": "Lokacin Isha bayan tsakiyar dare",
+  "duhaLine": "Sallar Walaha (nafila): daga {a} zuwa {b}"
  }
 }

@@ -6,8 +6,16 @@ import type { PrayerWindow } from '../../daily/prayer-window'
 import { fill, timeOf } from './format'
 import { TODAY } from './strings-today'
 
-export function nowShortText(w: Pick<PrayerWindow, 'current' | 'currentEndsAt' | 'period'>, lang: Lang, timeZone: string, prayerName?: (n: NonNullable<PrayerWindow['current']>) => string): string {
+// Asr and Isha are never said to «end» (go.md §1): their chosen time, and Asr's time of necessity until Maghrib, so
+// whoever has not prayed yet never reads that the time is gone (docs/prayer-windows.md).
+export function nowShortText(w: Pick<PrayerWindow, 'current' | 'currentEndsAt' | 'endReason' | 'period'>, lang: Lang, timeZone: string, prayerName?: (n: NonNullable<PrayerWindow['current']>) => string): string {
   const s = TODAY[lang]
-  if (w.current) return fill(s.nowShort, { p: prayerName ? prayerName(w.current) : s.prayers[w.current], t: timeOf(w.currentEndsAt!, lang, timeZone) })
+  if (w.current) {
+    const p = prayerName ? prayerName(w.current) : s.prayers[w.current]
+    const t = timeOf(w.currentEndsAt!, lang, timeZone)
+    if (w.current === 'asr') return fill(s.asrShort, { p, t })
+    if (w.current === 'isha' && w.endReason === 'midnight') return fill(s.ishaShort, { p, t })
+    return fill(s.nowShort, { p, t })
+  }
   return w.period === 'after_midnight' ? s.afterMidnightShort : s.afterSunriseShort
 }

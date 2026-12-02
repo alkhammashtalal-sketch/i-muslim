@@ -11,6 +11,7 @@
 // P271_LOOK=1 takes the pictures only (the same scenes on the build before the change, for the before/after pairs).
 import { expect, test, type Page } from '@playwright/test'
 import { TODAY } from '../src/v2/daily/strings-today'
+import { PRAYER_NOW } from '../src/v2/daily/strings-prayer-now'
 import { pastWelcome } from './past-welcome'
 
 test.skip(({ isMobile }) => !isMobile, 'phone-sized only')
@@ -75,7 +76,7 @@ for (const lang of ['ar', 'en', 'ur'] as L[])
         await expect(card).toHaveAttribute('data-current', sc.current)
         await expect(line).not.toHaveClass(/is-wait/)
         // The row of the current prayer, today's, carries «الآن».
-        if (sc.key !== 'night-0200') await expect(page.locator('.dt-time.is-current .dt-now-tag')).toHaveText(s.nowTag)
+        if (sc.key !== 'night-0200') await expect(page.locator('.dt-time.is-current .dt-now-tag')).toHaveText(PRAYER_NOW[lang].nowTag)
       } else {
         await expect(line).toHaveClass(/is-wait/)
         await expect(page.locator('.dt-time.is-current')).toHaveCount(0)
@@ -90,7 +91,7 @@ for (const lang of ['ar', 'en', 'ur'] as L[])
         await expect(page.locator('.dt-time.is-current')).toHaveCount(1)
         await expect(page.locator('.dt-time.is-current .dt-time-name')).toHaveAttribute('data-row-name', 'fajr')
       }
-      if (sc.key === 'wait-0800') await expect(line).toHaveText(s.afterSunriseLine.replace('{p}', s.prayers.dhuhr))
+      if (sc.key === 'wait-0800') await expect(line).toHaveText(PRAYER_NOW[lang].afterSunriseLine.replace('{p}', s.prayers.dhuhr))
       // The bar fills from the line's start: the right edge in Arabic and Urdu, the left in English.
       const g = await bar.evaluate((b) => {
         const f = b.querySelector('span')!.getBoundingClientRect()

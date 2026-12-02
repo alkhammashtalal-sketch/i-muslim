@@ -1069,13 +1069,11 @@
   "appleMapsLink": "የአፕል ካርታዎች",
   "appleDirectionsTo": "በአፕል ካርታዎች ወደ {m} አቅጣጫዎች",
   "privacyMosquesApple": "ሲፈልጉ እስከ አንድ ኪሎ ሜትር ገደማ የሚደርስ ግምታዊ አካባቢ ወደ አፕል ካርታዎች ይሄዳል፤ ወደ እኛ አይደርስም። መስጂዶቹን በርቀት የምንደረድረው በስልክዎ ላይ ነው፤ አቅጣጫዎች በጉግል ካርታዎች ወይም በአፕል ካርታዎች ይከፈታሉ።",
-  "currentLine": "አሁን የ{p} ወቅት ነው — የሚያበቃው {t} ({r})",
-  "afterSunriseLine": "አሁን የፈርድ ሶላት ወቅት የለም፤ የ{p} ወቅት እስኪገባ መጠበቅ",
-  "afterMidnightLine": "የሌሊቱ እኩሌታ አልፏል፤ የ{p} ተመራጭ ወቅት መጨረሻ",
   "nowShort": "የ{p} ወቅት እስከ {t}",
   "afterSunriseShort": "አሁን የፈርድ ሶላት የለም",
   "afterMidnightShort": "የሌሊቱ እኩሌታ አልፏል",
-  "nowTag": "አሁን"
+  "asrShort": "{p}፦ ተመራጭ ፀሐይ እስክትገረጣ፣ አስገዳጅ እስከ {t}",
+  "ishaShort": "{p}፦ ተመራጭ እስከ {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "ወቅቶቹ እንዴት ይሰላሉ",
@@ -3282,5 +3280,16 @@
   "moreTitle": "ይህ ስም በመጻሕፍት ውስጥ",
   "arabicFrom": "በዐረብኛ፣ ካርዱ ከሚጠቅሰው መጽሐፍ",
   "noBook": "እስካሁን ይህን ስም የሚያብራራ መጽሐፍ በቋንቋዎ የለም፤ ይህ የዐረብኛ ጽሑፉ ነው።"
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "አሁን የ{p} ወቅት ነው — የሚያበቃው {t} ({r})",
+  "afterSunriseLine": "አሁን የፈርድ ሶላት ወቅት የለም፤ የ{p} ወቅት እስኪገባ መጠበቅ",
+  "afterMidnightLine": "የሌሊቱ እኩሌታ አልፏል፤ የ{p} ተመራጭ ወቅት መጨረሻ",
+  "nowTag": "አሁን",
+  "asrLine": "አሁን የ{p} ወቅት ነው — ተመራጩ ወቅት ፀሐይ እስክትገረጣ፣ የአስገዳጅ ሁኔታ ወቅት እስከ {m} {t}",
+  "ishaLine": "አሁን የ{p} ወቅት ነው — ተመራጩ ወቅት እስከ {r} {t}",
+  "afterMidnightQ": "ከሌሊቱ እኩሌታ በኋላስ?",
+  "ishaDifferTopic": "ከሌሊቱ እኩሌታ በኋላ የዒሻ ወቅት",
+  "duhaLine": "የዱሓ ሶላት (ትርፍ)፦ ከ{a} እስከ {b}"
  }
 }

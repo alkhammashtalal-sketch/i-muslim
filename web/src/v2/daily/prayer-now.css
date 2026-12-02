@@ -44,3 +44,63 @@
 .dt-sunan-side:not(.dt-sunan-sep) {
   white-space: nowrap;
 }
+
+/* Duha's line under the wait, and «وما بعد منتصف الليل؟» folded under Isha's line and the line after midnight (go.md
+ * §1): the box of rule 11 the lessons and the names use (NameKhilafBox), drawn here with the page's own tokens. */
+.dt-now-sub {
+  margin-top: 4px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.dt-differ {
+  margin-top: 4px;
+  font-size: 0.875rem;
+}
+.dt-differ summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+  color: var(--primary);
+  font-weight: 600;
+}
+.dt-differ .nc-khilaf {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.dt-differ p {
+  margin: 0 0 4px;
+  line-height: 1.8;
+}
+.dt-differ .nc-khilaf-badge {
+  display: inline-block;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.8125rem;
+}
+.dt-differ .nc-khilaf-topic,
+.dt-differ .nc-khilaf-head {
+  font-weight: 700;
+}
+.dt-differ .nc-view + .nc-view {
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+}
+.dt-differ .nc-view-quote {
+  font-family: var(--font-text);
+}
+.dt-differ .nc-src {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.dt-differ .nc-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 4px;
+  color: var(--primary);
+  text-decoration: underline;
+}

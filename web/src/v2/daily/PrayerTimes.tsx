@@ -31,6 +31,7 @@ import { alertsAvailable, alertsChanged, applyAlerts, deniedIn, iosNeedsHomeScre
 import { BD_FAJR_LEAST, adjustHint, tableNote } from '../../daily/method-auto'
 import { MY_MINUTES_MAX, MY_PRAYERS, loadPrayerChoices, resolvePrayer, savePrayerPrefs, type MyMinutes, type PrayerChoices } from './store'
 import { TODAY } from './strings-today'
+import { PRAYER_NOW } from './strings-prayer-now'
 import { SUNAN_FRIDAY_SOURCES, SUNAN_SOURCES, isFridayYmd, sunanHadithTitle, sunanLine, sunanRowName } from './sunan'
 import { sepOf } from './arabic-marks'
 import { WIDGET_STRINGS } from '../../native/widget-strings'
@@ -41,15 +42,20 @@ import type { EndReason } from '../../daily/prayer-window'
 import { CityPrompt, TimesExplainBody } from './TimesExplain'
 import { TIMES_EXPLAIN } from './strings-times-explain'
 import './prayer-now.css'
+import { NameKhilafBox } from './names/NameKhilaf'
+import type { NameView } from './names/name-day-api'
+import disputed from '../../../../data/disputed-views.json'
 
 // The home page's line and cards read these without this screen's code (add-on 0072-add160 §ب12).
 export { prayerState, useNow }
 
 const SIX = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const
+const ISHA_DIFFER = (disputed as unknown as { places: { key: string; where: string[]; views: unknown[] }[] }).places.find((p) => p.where.includes('times:isha-after-midnight'))
 
 export function PrayerTimes() {
   const { lang } = useI18n()
   const s = TODAY[lang]
+  const pn = PRAYER_NOW[lang]
   const [place, setPlace] = usePlace()
   const placeName = usePlaceName(place)
   const [choices, setChoices] = useState<PrayerChoices>(loadPrayerChoices)
@@ -198,7 +204,7 @@ export function PrayerTimes() {
                 <span className="dt-time-name" data-row-name={n}>
                   <span className="dt-time-title">
                     {sunanRowName(n, s.prayers[n], lang, friday)}
-                    {isCurrentRow(n) && <span className="dt-now-tag">{s.nowTag}</span>}
+                    {isCurrentRow(n) && <span className="dt-now-tag">{pn.nowTag}</span>}
                   </span>
                   <SunanLineView prayer={n} friday={friday} />
                 </span>
@@ -384,6 +390,7 @@ export function PrayerTimes() {
 function NextCard({ state, now, t, friday }: { state: ReturnType<typeof prayerState>; now: Date; t: (d: Date) => string; friday: boolean }) {
   const { lang } = useI18n()
   const s = TODAY[lang]
+  const pn = PRAYER_NOW[lang]
   const { next } = state
   const cur = state.now
   // «الجمعة» for a Friday's Dhuhr, as its row (add-on 0072-add67 §1).
@@ -395,9 +402,21 @@ function NextCard({ state, now, t, friday }: { state: ReturnType<typeof prayerSt
   // none is; the bar measures that span (its start at the line's start, in either direction), then the next prayer.
   const ends = (r: EndReason) => (r === 'midnight' ? WIDGET_STRINGS[lang].midnight : r === 'sunrise' ? s.prayers.sunrise : nameOf(r))
   const wait = cur.bar.kind === 'wait'
-  const line = cur.current
-    ? fill(s.currentLine, { p: nameOf(cur.current), t: t(cur.currentEndsAt!), r: ends(cur.endReason!) })
-    : fill(cur.period === 'after_midnight' ? s.afterMidnightLine : s.afterSunriseLine, { p: cur.period === 'after_midnight' ? s.prayers.isha : nameOf(next.name) })
+  // Asr and Isha by their chosen time, and Asr's necessity until Maghrib, never «ends» (go.md §1): whoever has not
+  // prayed yet must not read that the time is gone.
+  const line = !cur.current
+    ? fill(cur.period === 'after_midnight' ? pn.afterMidnightLine : pn.afterSunriseLine, { p: cur.period === 'after_midnight' ? s.prayers.isha : nameOf(next.name) })
+    : cur.current === 'asr'
+      ? fill(pn.asrLine, { p: nameOf('asr'), m: s.prayers.maghrib, t: t(cur.currentEndsAt!) })
+      : cur.current === 'isha'
+        ? fill(pn.ishaLine, { p: nameOf('isha'), r: ends(cur.endReason!), t: t(cur.currentEndsAt!) })
+        : fill(pn.currentLine, { p: nameOf(cur.current), t: t(cur.currentEndsAt!), r: ends(cur.endReason!) })
+  // Duha (voluntary) in the wait after sunrise: from the end of the time after sunrise to the start of the time before
+  // the zawal, the app's own two bounds (forbidden.ts), as Ibn Baz 14700 gives them (docs/prayer-windows.md §8).
+  const [afterSunrise, beforeZawal] = forbiddenWindows(state.today)
+  const duha = cur.period === 'after_sunrise' && now < beforeZawal.from ? fill(pn.duhaLine, { a: t(afterSunrise.to), b: t(beforeZawal.from) }) : null
+  // After midnight, more than one saying (rule 11): under Isha's line, and under the line after midnight.
+  const differ = cur.current === 'isha' || cur.period === 'after_midnight'
   const fromName = cur.current ? nameOf(cur.current) : cur.period === 'after_midnight' ? WIDGET_STRINGS[lang].midnight : s.prayers.sunrise
   const toName = cur.current ? ends(cur.endReason!) : nameOf(next.name)
   const pct = Math.round(cur.done * 100)
@@ -406,6 +425,12 @@ function NextCard({ state, now, t, friday }: { state: ReturnType<typeof prayerSt
       <div className={`dt-now-line${wait ? ' is-wait' : ''}`} data-testid="prayer-now-line">
         {line}
       </div>
+      {duha && (
+        <div className="dt-now-sub" data-testid="prayer-duha">
+          {duha}
+        </div>
+      )}
+      {differ && <IshaAfterMidnight />}
       <div
         className={`dt-progress${wait ? ' is-wait' : ''}`}
         role="progressbar"
@@ -439,6 +464,22 @@ function NextCard({ state, now, t, friday }: { state: ReturnType<typeof prayerSt
         </div>
       )}
     </section>
+  )
+}
+
+/** «وما بعد منتصف الليل؟» (go.md §1, CLAUDE.md §3 rule 11): the badge and the fixed sentence of rule 11, then each
+ *  sheikh's saying in his own words with its link, Ibn Baz then Ibn Uthaymeen, no choice of ours — the box the lessons
+ *  and the names use (NameKhilafBox), from data/disputed-views.json («وقت العشاء بعد منتصف الليل»). Folded. */
+function IshaAfterMidnight() {
+  const { lang } = useI18n()
+  const pn = PRAYER_NOW[lang]
+  const place = ISHA_DIFFER
+  if (!place) return null
+  return (
+    <details className="dt-differ" data-testid="isha-differ">
+      <summary>{pn.afterMidnightQ}</summary>
+      <NameKhilafBox khilaf={{ topic: { ar: PRAYER_NOW.ar.ishaDifferTopic, en: PRAYER_NOW.en.ishaDifferTopic, [lang]: pn.ishaDifferTopic }, views: place.views as NameView[] }} />
+    </details>
   )
 }
 

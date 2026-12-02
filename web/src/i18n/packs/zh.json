@@ -1048,13 +1048,11 @@
   "appleMapsLink": "Apple 地图",
   "appleDirectionsTo": "在 Apple 地图中前往{m}的路线",
   "privacyMosquesApple": "搜索时，大约一公里精度的大致位置会发送给 Apple 地图，不会传给我们。我们在您的手机上按距离为清真寺排序，路线会在 Google 地图或 Apple 地图中打开。",
-  "currentLine": "现在是{p}的时间 — {t}结束（{r}）",
-  "afterSunriseLine": "现在没有到时的主命拜；等待{p}时间进入",
-  "afterMidnightLine": "午夜已过：{p}的优选时间已结束",
   "nowShort": "{p}时间至{t}",
   "afterSunriseShort": "现在没有主命拜",
   "afterMidnightShort": "午夜已过",
-  "nowTag": "现在"
+  "asrShort": "{p}：优选至太阳发黄，必要时至{t}",
+  "ishaShort": "{p}：优选至{t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "礼拜时间如何计算",
@@ -3254,5 +3252,16 @@
   "moreTitle": "书中的这个尊名",
   "arabicFrom": "阿拉伯语，出自卡片引用的书",
   "noBook": "目前还没有以您的语言解释这个尊名的书；这是它的阿拉伯语原文。"
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "现在是{p}的时间 — {t}结束（{r}）",
+  "afterSunriseLine": "现在没有到时的主命拜；等待{p}时间进入",
+  "afterMidnightLine": "午夜已过：{p}的优选时间已结束",
+  "nowTag": "现在",
+  "asrLine": "现在是{p}的时间 — 优选时间到太阳发黄为止，必要时间到{m} {t}为止",
+  "ishaLine": "现在是{p}的时间 — 优选时间到{r} {t}为止",
+  "afterMidnightQ": "午夜之后呢？",
+  "ishaDifferTopic": "午夜之后的宵礼时间",
+  "duhaLine": "上午拜（副功）：{a}至{b}"
  }
 }

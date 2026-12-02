@@ -1232,13 +1232,11 @@
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Rotas do Apple Maps até {m}",
   "privacyMosquesApple": "Uma localização aproximada, de cerca de um quilômetro, vai para o Apple Maps quando você busca, e não chega até nós. Ordenamos as mesquitas pela distância no seu celular, e as rotas se abrem no Google Maps ou no Apple Maps.",
-  "currentLine": "Agora é o tempo de {p} — termina às {t} ({r})",
-  "afterSunriseLine": "Nenhuma oração obrigatória é devida agora; aguarda-se o tempo de {p}",
-  "afterMidnightLine": "A meia-noite passou: fim do tempo preferido de {p}",
   "nowShort": "Tempo de {p} até {t}",
   "afterSunriseShort": "Nenhuma oração obrigatória agora",
   "afterMidnightShort": "Meia-noite passada",
-  "nowTag": "Agora"
+  "asrShort": "{p}: preferido até o sol amarelar, necessidade até {t}",
+  "ishaShort": "{p}: preferido até {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Como os horários são calculados",
@@ -3452,5 +3450,16 @@
   "moreTitle": "Este nome nos livros",
   "arabicFrom": "Em árabe, do livro que o cartão cita",
   "noBook": "Ainda não há livro no seu idioma que explique este nome; este é o seu texto árabe."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "Agora é o tempo de {p} — termina às {t} ({r})",
+  "afterSunriseLine": "Nenhuma oração obrigatória é devida agora; aguarda-se o tempo de {p}",
+  "afterMidnightLine": "A meia-noite passou: fim do tempo preferido de {p}",
+  "nowTag": "Agora",
+  "asrLine": "Agora é o tempo de {p} — o tempo preferido vai até o sol amarelar, e o tempo de necessidade até {m} {t}",
+  "ishaLine": "Agora é o tempo de {p} — o tempo preferido vai até {r} {t}",
+  "afterMidnightQ": "E depois da meia-noite?",
+  "ishaDifferTopic": "O tempo do Isha depois da meia-noite",
+  "duhaLine": "A oração de Duha (voluntária): das {a} às {b}"
  }
 }

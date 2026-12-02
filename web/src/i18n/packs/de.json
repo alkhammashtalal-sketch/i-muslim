@@ -1191,13 +1191,11 @@
   "appleMapsLink": "Apple Karten",
   "appleDirectionsTo": "Route zu {m} in Apple Karten",
   "privacyMosquesApple": "Bei der Suche geht ein ungefährer Standort, auf etwa einen Kilometer genau, an Apple Karten und erreicht uns nicht. Wir sortieren die Moscheen auf Ihrem Handy nach Entfernung, und Routen öffnen sich in Google Maps oder Apple Karten.",
-  "currentLine": "Jetzt ist die Zeit von {p} — sie endet um {t} ({r})",
-  "afterSunriseLine": "Jetzt ist kein Pflichtgebet fällig; Warten auf die Zeit von {p}",
-  "afterMidnightLine": "Mitternacht ist vorbei: das Ende der bevorzugten Zeit von {p}",
   "nowShort": "Zeit von {p} bis {t}",
   "afterSunriseShort": "Jetzt kein Pflichtgebet",
   "afterMidnightShort": "Nach Mitternacht",
-  "nowTag": "Jetzt"
+  "asrShort": "{p}: bevorzugt bis die Sonne gelb wird, Notwendigkeit bis {t}",
+  "ishaShort": "{p}: bevorzugt bis {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Wie die Gebetszeiten berechnet werden",
@@ -3404,5 +3402,16 @@
   "moreTitle": "Dieser Name in den Büchern",
   "arabicFrom": "Auf Arabisch, aus dem Buch, das die Karte zitiert",
   "noBook": "Noch erklärt kein Buch in Ihrer Sprache diesen Namen; hier ist sein arabischer Text."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "Jetzt ist die Zeit von {p} — sie endet um {t} ({r})",
+  "afterSunriseLine": "Jetzt ist kein Pflichtgebet fällig; Warten auf die Zeit von {p}",
+  "afterMidnightLine": "Mitternacht ist vorbei: das Ende der bevorzugten Zeit von {p}",
+  "nowTag": "Jetzt",
+  "asrLine": "Jetzt ist die Zeit von {p} — die bevorzugte Zeit dauert, bis die Sonne gelb wird, die Zeit der Notwendigkeit bis {m} {t}",
+  "ishaLine": "Jetzt ist die Zeit von {p} — die bevorzugte Zeit dauert bis {r} {t}",
+  "afterMidnightQ": "Und nach Mitternacht?",
+  "ishaDifferTopic": "Die Zeit von Isha nach Mitternacht",
+  "duhaLine": "Das Duha-Gebet (freiwillig): von {a} bis {b}"
  }
 }

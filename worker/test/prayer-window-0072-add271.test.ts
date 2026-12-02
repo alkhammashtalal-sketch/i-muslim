@@ -233,3 +233,40 @@ describe('prayerNow guards', () => {
     expect(prayerNow(y, odd, tm, at(odd.isha, 5 * MIN)).current).toBe('isha')
   })
 })
+
+describe('the words of the ends (go.md §1): Asr and Isha never «end»', () => {
+  const d = { y: 2026, m: 12, d: 2 }
+  const t = times(TAIF, d)
+  it('Asr: the chosen time until the yellowing, in words with no clock time, and necessity until Maghrib with its time', async () => {
+    const { TODAY } = await import('../../web/src/v2/daily/strings-today')
+    const { PRAYER_NOW } = await import('../../web/src/v2/daily/strings-prayer-now')
+    const s = state(TAIF, at(t.asr, 30 * MIN))
+    const ar = nowShortText(s.now, 'ar', TAIF.timeZone)
+    expect(ar).toContain('اصفرار الشمس')
+    expect(ar).toContain('الضرورة')
+    expect(ar).not.toContain('ينتهي')
+    expect(nowShortText(s.now, 'en', TAIF.timeZone)).not.toMatch(/\bends?\b/)
+    for (const k of ['asrShort', 'ishaShort'] as const) {
+      expect(TODAY.ar[k]).not.toContain('ينتهي')
+      expect(TODAY.en[k]).not.toMatch(/\bends?\b/)
+    }
+    for (const k of ['asrLine', 'ishaLine'] as const) {
+      expect(PRAYER_NOW.ar[k]).not.toContain('ينتهي')
+      expect(PRAYER_NOW.en[k]).not.toMatch(/\bends?\b/)
+    }
+    expect(PRAYER_NOW.ar.asrLine).toContain('آخر الوقت المختار: اصفرار الشمس، ووقت الضرورة إلى {m} {t}')
+  })
+  it('Isha: the chosen time until the middle of the night, with its time', () => {
+    const s = state(TAIF, at(t.isha, 30 * MIN))
+    const ar = nowShortText(s.now, 'ar', TAIF.timeZone)
+    expect(ar).toContain('المختار')
+    expect(ar).not.toContain('ينتهي')
+  })
+  it('after midnight: both sayings, Ibn Baz then Ibn Uthaymeen, each with its link, no choice of ours', async () => {
+    const disputed = (await import('../../data/disputed-views.json')).default as unknown as { places: { where: string[]; views: { by_en: string; url: string; quote: string }[] }[] }
+    const p = disputed.places.find((x) => x.where.includes('times:isha-after-midnight'))!
+    expect(p.views.map((v) => v.by_en)).toEqual(['Ibn Baz', 'Ibn Uthaymeen'])
+    expect(p.views[0].url).toMatch(/^https:\/\/binbaz\.org\.sa\/fatwas\/31571\//)
+    expect(p.views[1].url).toMatch(/^https:\/\/binothaimeen\.net\/ar\/voice_library\/lessonDetails\/.+\/36716d0b-/)
+  })
+})
