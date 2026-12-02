@@ -47,6 +47,10 @@
   "6211": {
    "text": "Gloire et pureté à Allah, la louange est à Allah, il n’y a de divinité qu’Allah et Allah est le Plus Grand"
   },
+  "65461": {
+   "text": "Ô Seigneur! Je me suis fait beaucoup de tort à moi-même et il n’y a personne qui puisse pardonner les péchés sauf Toi. Pardonne-moi donc d’un pardon de Ta part et accorde-moi Ta miséricorde. Certes, c’est Toi le Pardonneur, le Très Miséricordieux.",
+   "hisn": 57
+  },
   "65511": {
    "text": "La soif est dissipée, les veines sont alimentées, et la récompense nous sera fermement accordée si Allah le veut.",
    "hisn": 176
@@ -55,9 +59,21 @@
    "text": "Ô Seigneur! Abreuve-nous d’une pluie abondante, saine et salvatrice, bénéfique et non nuisible, proche et non tardive.",
    "hisn": 169
   },
+  "evening:3008": {
+   "text": "Nous voilà au soir et le règne appartient à Allah. Louange à Allah, Il n’y a aucune divinité [digne d’être adorée] en dehors d’Allah, Seul, sans associé. À Lui la royauté, à Lui la louange et Il est capable de toute chose. Seigneur! Je Te demande le bien que contient cette nuit et le bien qui vient après. Et je cherche refuge auprès de Toi contre le mal que contient cette nuit et le mal qui vient après. Seigneur! Je cherche refuge auprès de Toi contre la paresse et les maux de la vieillesse. Je cherche refuge auprès de Toi contre le châtiment de l’Enfer et contre les tourments de la tombe.",
+   "hisn": 77
+  },
   "evening:6093": {
    "text": "Au Nom d’Allah dont la mention empêche toute chose de nuire, tant sur la terre que dans le ciel, et Il est l’Audient et l’Omniscient..",
    "hisn": 86
+  },
+  "evening:66086": {
+   "text": "Je me réfugie auprès des paroles parfaites d’Allah contre le mal de ce qu’Il a créé .",
+   "hisn": 97
+  },
+  "morning:3008": {
+   "text": "Nous voilà au matin et le règne appartient à Allah. Louange à Allah, Il n’y a aucune divinité [digne d’être adorée] en dehors d’Allah, Seul, sans associé. À Lui la royauté, à Lui la louange et Il est capable de toute chose. Seigneur! Je Te demande le bien que contient ce jour et le bien qui vient après. Et je cherche refuge auprès de Toi contre le mal que contient ce jour et le mal qui vient après. Seigneur! Je cherche refuge auprès de Toi contre la paresse et les maux de la vieillesse. Je cherche refuge auprès de Toi contre le châtiment de l’Enfer et contre les tourments de la tombe.",
+   "hisn": 77
   },
   "morning:6093": {
    "text": "Au Nom d’Allah dont la mention empêche toute chose de nuire, tant sur la terre que dans le ciel, et Il est l’Audient et l’Omniscient..",
@@ -95,9 +111,17 @@
    "text": "La soif est dissipée, les veines sont alimentées, et la récompense nous sera fermement accordée si Allah le veut.",
    "hisn": 176
   },
+  "mq:majlis-0": {
+   "text": "Gloire, pureté et louange à Toi, Ô Seigneur! J’atteste que nulle divinité n’est digne d’être adorée en dehors de Toi, j’implore Ton pardon et je me repens à Toi.",
+   "hisn": 196
+  },
   "mq:sleep-6": {
    "text": "Louange à Allah qui nous a nourris, abreuvés, épargnés et abrités. Car combien n’ont personne qui puisse leur suffire et leur offrir asile.",
    "hisn": 108
+  },
+  "mq:travel-7": {
+   "text": "Je me réfugie auprès des paroles parfaites d'Allah contre le mal de ce qu'Il a créé.",
+   "hisn": 216
   }
  }
 }
