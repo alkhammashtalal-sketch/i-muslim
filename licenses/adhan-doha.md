@@ -6,9 +6,9 @@ their SHA-256).
 
 Since 1.3.1 (add-on 0072-add245 §1.3) the alert clip is also carried inside the iPhone app, so the default adhan rings
 with no connection on a fresh install: `web/ios/App/App/muslim-adhan-short-6dee51f16e84.caf` (469,148 bytes, byte for
-byte the server's `adhan-short.caf`, SHA-256 `6dee51f1…dab14`) and, since add-on 0072-add267 §1, the Fajr clip
-`muslim-adhan-fajr-short-8c660457408b.caf` (561,220 bytes, byte for byte the server's `adhan-fajr-short.caf`, SHA-256
-`8c660457…eed712`). The Public Domain Mark places no condition on copying or redistribution.
+byte the server's `adhan-short.caf`, SHA-256 `6dee51f1…dab14`) and, since add-on 0072-add275, the Fajr clip
+`muslim-adhan-fajr-short-269013e1affc.caf` (537,114 bytes, byte for byte the repository's `adhan-fajr-short.caf`, SHA-256
+`269013e1…b008e`): «الصلاة خير من النوم» twice, cut from the Fajr recording itself (117.70–140.45 s), nothing else. The Public Domain Mark places no condition on copying or redistribution.
 
 Since 1.3.1 (add-on 0072-add251 §1.2) the full adhan of each of the five prayers is carried in the iPhone app too, as
 the alarm's sound and the in-app full adhan, with no server and no connection: `muslim-adhan-alarm-fajr-77c4aff10043.caf`,

@@ -21,6 +21,10 @@ export type Listen =
   /** A file made on the phone (the spoken reminder). */
   | { kind: 'file'; name: string }
 
+/** The Fajr clip for playing inside the app (add-on 0072-add275): the muezzin's two tathwibs when the app carries them
+ *  apart from his notification clip (adhan-fajr-tathwib--<muezzin>, Hakim's); otherwise none (his clip is both). */
+export const fajrInApp = (prayer: Prayer, z: Muezzin, ready: Ready): string | undefined => (prayer === 'fajr' && z !== DEFAULT_MUEZZIN ? ready[`adhan-fajr-tathwib--${z}`] : undefined)
+
 /** What the player is asked: a recording's path on our server (none for the tones and the phone's own files), and the
  *  native player's options. */
 export type ListenPlan = { path: string; opts: NativeOpts }
@@ -43,8 +47,11 @@ export function listenPlan(l: Listen, os: 'ios' | 'android', m: SoundManifest, r
       for (const z of muezzins(l.muezzin)) {
         const id = shortId(l.prayer, z)
         const f = usable(m, id, os)?.files[os]
-        const local = os === 'ios' ? ready[id] : undefined
-        if (local) return { path: '', opts: { volume: v, local, ...(f ? { stopAfter: f.seconds } : {}) } }
+        // Fajr in the app: his «الصلاة خير من النوم» twice, even past a notification's 30 s (add-on 0072-add275: Hakim's
+        // two take 39.7 s, his notification rings the first). A file on the phone plays to its own end (the player knows
+        // its length), so a stale manifest length never cuts it.
+        const local = os === 'ios' ? (fajrInApp(l.prayer, z, ready) ?? ready[id]) : undefined
+        if (local) return { path: '', opts: { volume: v, local } }
         if (f) return { path: f.path, opts: { volume: v, stopAfter: f.seconds } }
       }
       return null

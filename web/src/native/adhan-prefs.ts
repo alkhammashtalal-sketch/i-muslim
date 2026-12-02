@@ -74,6 +74,9 @@ export type AdhanPrefs = {
 
 export const ADHAN_DEFAULTS: AdhanPrefs = { modes: {}, muezzin: {}, volume: 1, iqama: { on: false, min: { ...IQAMA_DEFAULTS } }, voice: {} }
 
+/** The mark of add-on 0072-add275's one-time move of Fajr from the whole adhan to its tathwib clip (readAdhanPrefs). */
+export const FAJR_MOVED = 'fajr275'
+
 /** In the storage layer like the other settings, and copied to the person's iCloud (storage/cloud.ts CLOUD_KEYS). */
 export const ADHAN_KEY = 'muslim.adhan.v1'
 
@@ -88,6 +91,10 @@ export function readAdhanPrefs(raw: unknown): AdhanPrefs {
     if (isMode(m[p])) modes[p] = m[p] as AdhanMode
     if (isMuezzin(z[p])) muezzin[p] = z[p] as Muezzin
   }
+  // The Fajr is «الصلاة خير من النوم» alone (add-on 0072-add275, Talal 2 Dec 18:30): a Fajr saved as «الأذان كاملًا»
+  // before it moves, once, to that clip («short», now the tathwib); a choice saved since carries the mark (FAJR_MOVED)
+  // and stands, so the person can go back to the whole adhan.
+  if (modes.fajr === 'full' && v[FAJR_MOVED as keyof typeof v] !== true) modes.fajr = 'short'
   const volume = typeof v.volume === 'number' && (VOLUME_STEPS as readonly number[]).includes(v.volume) ? v.volume : ADHAN_DEFAULTS.volume
   const iq = (v.iqama && typeof v.iqama === 'object' ? v.iqama : {}) as { on?: unknown; min?: Record<string, unknown> }
   const min = { ...IQAMA_DEFAULTS }
@@ -114,6 +121,7 @@ export function loadAdhanPrefs(): AdhanPrefs {
 export function adhanStored(p: AdhanPrefs): Record<string, unknown> | null {
   const out: Record<string, unknown> = {}
   if (Object.keys(p.modes).length) out.modes = p.modes
+  if (p.modes.fajr) out[FAJR_MOVED] = true
   if (Object.keys(p.muezzin).length) out.muezzin = p.muezzin
   if (p.volume !== ADHAN_DEFAULTS.volume) out.volume = p.volume
   const minChanged = PRAYERS.some((x) => p.iqama.min[x] !== IQAMA_DEFAULTS[x])
@@ -124,7 +132,8 @@ export function adhanStored(p: AdhanPrefs): Record<string, unknown> | null {
 
 export function saveAdhanPrefs(p: AdhanPrefs) {
   try {
-    const s = adhanStored(readAdhanPrefs(p))
+    // what is saved now is the person's choice: never moved again (FAJR_MOVED)
+    const s = adhanStored(readAdhanPrefs({ ...p, [FAJR_MOVED]: true }))
     if (s) deviceStorage.setItem(ADHAN_KEY, JSON.stringify(s))
     else deviceStorage.removeItem(ADHAN_KEY)
   } catch {}

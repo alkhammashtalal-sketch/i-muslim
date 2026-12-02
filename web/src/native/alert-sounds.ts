@@ -31,6 +31,9 @@ export const SOUND_SLOTS = {
   'adhan-fajr-short': 'alert',
   'adhan-full': 'inApp',
   'adhan-fajr-full': 'inApp',
+  // «الصلاة خير من النوم» twice, longer than a notification's 30 s (add-on 0072-add275: Hakim's, 39.7 s), carried in
+  // the iPhone app for its own playback only; his notification rings his first tathwib (adhan-fajr-short--hakim).
+  'adhan-fajr-tathwib': 'inApp',
   // Each prayer's own full adhan, as the Doha recordings come (add-on 0072-add21 §4: «لكل صلاة أذانها»).
   'adhan-full-fajr': 'inApp',
   'adhan-full-dhuhr': 'inApp',
@@ -180,9 +183,18 @@ export const channelOf = (key: string, file?: string) => `alert-${key}${file ? `
 export const BUNDLED_SOUNDS: { ios: Partial<Record<SoundId, string>>; android: Partial<Record<SoundId, string>> } = {
   ios: {
     'adhan-short': 'muslim-adhan-short-6dee51f16e84.caf',
-    // The Fajr clip is its own since add-on 0072-add267 §1: «الصلاة خير من النوم» twice, a continuous stretch of the
-    // Fajr recording (scripts/adhan/fajr_clip.py, 23.78 s), no longer a copy of the regular opening.
-    'adhan-fajr-short': 'muslim-adhan-fajr-short-8c660457408b.caf',
+    // The Fajr clip (add-ons 0072-add267 §1, 0072-add275, Talal 2 Dec 18:30: «أبغى بس المقطع حق الصلاة خير من النوم»):
+    // «الصلاة خير من النوم» twice and nothing else, cut from each muezzin's own Fajr adhan where his voice starts and
+    // after the echo of the second «النوم» dies (relay/w1/0072-review-queue/adhan275/clips.md), under 30 s. Every
+    // muezzin's is carried, so the Fajr rings his voice offline and with no server deploy. Hakim's two take 39.7 s:
+    // his notification rings his first one (15.2 s), the app plays both (adhan-fajr-tathwib--hakim).
+    'adhan-fajr-short': 'muslim-adhan-fajr-short-269013e1affc.caf',
+    'adhan-fajr-short--daghriri': 'muslim-adhan-fajr-short--daghriri-3f96b59c0bf5.caf',
+    'adhan-fajr-short--khoj': 'muslim-adhan-fajr-short--khoj-0fcb04e5f855.caf',
+    'adhan-fajr-short--afifi': 'muslim-adhan-fajr-short--afifi-6437ca5bfb4a.caf',
+    'adhan-fajr-short--surayhi': 'muslim-adhan-fajr-short--surayhi-437b36ed51c0.caf',
+    'adhan-fajr-short--hakim': 'muslim-adhan-fajr-short--hakim-2a2c6a638c40.caf',
+    'adhan-fajr-tathwib--hakim': 'muslim-adhan-fajr-tathwib--hakim-15b6e17539d6.caf',
     // The full Doha adhan, one recording per prayer as on the server (add-on 0072-add251 §1.2: «بلا نشر على الخادم»,
     // the offline rule of add236 §2): byte for byte web/public/sounds/adhan-alarm-<prayer>.caf (CAF IMA4, 22.05 kHz
     // mono, 139–162 s, under MAX_ALARM_SECONDS), the AlarmKit alarm's sound by this name and the in-app full adhan's file.
@@ -196,11 +208,11 @@ export const BUNDLED_SOUNDS: { ios: Partial<Record<SoundId, string>>; android: P
 }
 
 const DOHA_CREDIT = { source: 'Adhan Recordings from Doha, Qatar', url: 'https://archive.org/details/adhan.recordings.from.doha.qatar', license: 'Public Domain Mark 1.0' }
-const carried = (id: string, path: string, sha256: string, bytes: number, seconds: number): SoundEntry => ({
+const carried = (id: string, path: string, sha256: string, bytes: number, seconds: number, credit = DOHA_CREDIT): SoundEntry => ({
   id: id as SoundId,
   approved: true,
   files: { ios: { path, sha256, bytes, seconds } },
-  credit: DOHA_CREDIT,
+  credit,
 })
 /** The manifest's entries of the full Doha adhan the iPhone app carries (add-on 0072-add251 §1.2), exactly as in the
  *  repository's web/public/sounds/manifest.json (worker/test/fulladhan-251.test.ts): each prayer's alarm file (in the
@@ -217,6 +229,9 @@ export const CARRIED_ENTRIES: readonly SoundEntry[] = [
   carried('adhan-full-asr', '/sounds/adhan-full-asr.m4a', '7760c09b8dfffe39eae857c945c85650a973cd049e58933e461d88f276c38042', 2253149, 139.204),
   carried('adhan-full-maghrib', '/sounds/adhan-full-maghrib.m4a', 'b9a341cb20f414a77d4ec76566cf617c0d484504f86fe01c40126728834899d0', 2266292, 140.017),
   carried('adhan-full-isha', '/sounds/adhan-full-isha.m4a', 'df1f49632a8ddc0c00e7de9e6275927bfb4f980f97ee5d99087945b53a7edde2', 2257279, 139.459),
+  // Hakim's Fajr clip (add-on 0072-add275): new in the repository's manifest, not yet on the server's, and carried in
+  // the app, so his Fajr is offered and rings in his voice before any deploy.
+  carried('adhan-fajr-short--hakim', '/sounds/adhan-fajr-short--hakim.caf', '2a2c6a638c402a495bb97b26e228e8d7cfa0ad4d6e2df2514f35b3f6b12305cd', 360212, 15.2, { source: 'Internet Archive: y-2mate.com-1-1445_20230719_2224 (Fajr, 1 Muharram 1445)', url: 'https://archive.org/details/y-2mate.com-1-1445_20230719_2224', license: 'Used with permission (decision 425, 1 Dec 2026)' }),
 ]
 
 /** The alarm file's slot of an in-app full adhan's path: /sounds/adhan-full-dhuhr.m4a → adhan-alarm-dhuhr, and another

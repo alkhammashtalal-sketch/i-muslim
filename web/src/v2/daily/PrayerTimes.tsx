@@ -23,7 +23,9 @@ import { PlaceSheet, usePlace, usePlaceName } from './place'
 import { adhanManifest, fullAdhanPath, stopAdhan, toggleAdhan, useAdhan } from './adhan-player'
 import { ADHAN_CREDIT, ALERT_TEXT } from '../../native/alert-strings'
 import { isNative, platform } from '../../native/platform'
-import { isPrayer, loadAdhanPrefs, muezzinFor } from '../../native/adhan-prefs'
+import { isPrayer, loadAdhanPrefs, muezzinFor, type Muezzin } from '../../native/adhan-prefs'
+import { usable } from '../../native/alert-sounds'
+import { shortId } from '../../native/adhan-sound'
 import { SHEET_EVENT } from '../../native/adhan-sheet'
 import { writtenInLatin } from '../../../../shared/langs'
 import { LockCountdown } from '../../native/LockCountdown'
@@ -45,6 +47,9 @@ import { TIMES_EXPLAIN } from './strings-times-explain'
 export { prayerState, useNow }
 
 const SIX = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const
+
+/** The Fajr clip's path on the server for Android (add-on 0072-add275): the muezzin's «الصلاة خير من النوم». */
+const fajrClipPath = (m: SoundManifest, z: Muezzin): string | null => usable(m, shortId('fajr', z), 'android')?.files.android?.path ?? null
 
 export function PrayerTimes() {
   const { lang } = useI18n()
@@ -125,15 +130,22 @@ export function PrayerTimes() {
   const adhanOf = (n: string) => (adhans ? fullAdhanPath(adhans, n) : null)
   const anyAdhan = SIX.some((n) => adhanOf(n))
   /** The prayer's own adhan inside the app. On the iPhone in the muezzin chosen in the settings (add-on 0072-add273 §1:
-   *  build 34 played the Doha recording here whoever was chosen), Fajr his Fajr adhan (sound-listen.ts, never another
-   *  prayer's file); with Doha, or where his recording cannot play, the Doha recording as before. */
+   *  build 34 played the Doha recording here whoever was chosen). Fajr is «الصلاة خير من النوم» alone, twice, in his
+   *  voice (add-on 0072-add275, Talal 2 Dec 18:30: «ما أبغى الأذان يكون من أول … في الفجر»), never the whole Fajr
+   *  adhan, which stays a choice in the settings; the four their full adhan; with Doha, or where his recording cannot
+   *  play, the Doha recording as before. */
   const playAdhan = (n: string, path: string) => {
-    if (platform() === 'ios' && isPrayer(n)) {
+    if (isPrayer(n) && platform() !== 'web') {
       const prefs = loadAdhanPrefs()
       const z = muezzinFor(prefs, n)
-      if (z !== 'doha') {
+      if (n === 'fajr' && platform() === 'android') {
+        // Android plays from the server, in the tap itself: his Fajr clip, else Doha's.
+        const clip = adhans && (fajrClipPath(adhans, z) ?? fajrClipPath(adhans, 'doha'))
+        return toggleAdhan(n, clip || path, { volume: prefs.volume })
+      }
+      if (n === 'fajr' || z !== 'doha') {
         void import('../../native/sound-listen')
-          .then((sl) => sl.listen(n, { kind: 'full', prayer: n, muezzin: z }, prefs.volume))
+          .then((sl) => sl.listen(n, { kind: n === 'fajr' ? 'short' : 'full', prayer: n, muezzin: z }, prefs.volume))
           .then((ok) => !ok && toggleAdhan(n, path), () => toggleAdhan(n, path))
         return
       }

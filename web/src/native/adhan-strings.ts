@@ -461,3 +461,9 @@ export function spokenText(lang: string, prayer: string): string {
   return (lang === 'ar' ? SPOKEN_AR : lang === 'en' ? SPOKEN_EN : s.now).replace('{p}', name)
 }
 export const prayerName = (lang: string, prayer: string) => (PUSH_TEXT[lang] ?? PUSH_TEXT.ar).prayer[prayer] ?? prayer
+
+/** The Fajr clip's name (add-on 0072-add275, the coordinator's word): the adhan's own words, never translated, in Arabic
+ *  letters in every language; outside Arabic after the language's own name of Fajr (its push text), the Arabic isolated
+ *  (U+2068 … U+2069) so a left-to-right line keeps it whole. No new string to translate. */
+export const TATHWIB_AR = 'الصلاة خير من النوم'
+export const tathwibLabel = (lang: string) => (lang === 'ar' ? TATHWIB_AR : `${prayerName(lang, 'fajr')}: \u2068${TATHWIB_AR}\u2069`)

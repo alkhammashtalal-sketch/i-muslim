@@ -121,7 +121,8 @@ describe('the choices', () => {
     expect(settingsOf('adhan', own).sound).toBe('adhan')
     const f = settingsOf('full', own)
     expect(f.sound).toBe('adhan')
-    for (const p of PRAYERS) expect(f.prefs.modes[p]).toBe('full')
+    // add275: Fajr takes its «الصلاة خير من النوم»; the four the whole adhan
+    for (const p of PRAYERS) expect(f.prefs.modes[p]).toBe(p === 'fajr' ? 'short' : 'full')
     expect(f.prefs.muezzin).toEqual({ dhuhr: 'egypt' })
     expect(f.prefs.volume).toBe(0.5)
     expect(needsOpening('adhan') && needsOpening('full') && !needsOpening('calm') && !needsOpening('system')).toBe(true)

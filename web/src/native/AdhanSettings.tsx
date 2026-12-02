@@ -9,9 +9,9 @@ import { num } from '../v2/daily/format'
 import { stopAdhan, useAdhan } from '../v2/daily/adhan-player'
 import { EMPTY_MANIFEST, usable, type SoundChoice, type SoundManifest } from './alert-sounds'
 import type { DeviceVoice } from './alert-sounds-device'
-import { ADHAN_MODES, DEFAULT_MUEZZIN, FULL_ONLY, IQAMA_MINUTES, loadAdhanPrefs, modeFor, MUEZZINS, muezzinFor, PRAYERS, VOLUME_STEPS, withMode, withMuezzin, type AdhanMode, type AdhanPrefs, type Muezzin, type Prayer } from './adhan-prefs'
-import { alarmId, fullId, muezzinsFor, shortId } from './adhan-sound'
-import { ADHAN_TEXT, prayerName } from './adhan-strings'
+import { ADHAN_MODES, DEFAULT_MUEZZIN, IQAMA_MINUTES, loadAdhanPrefs, modeFor, MUEZZINS, muezzinFor, PRAYERS, VOLUME_STEPS, withMode, withMuezzin, type AdhanMode, type AdhanPrefs, type Muezzin, type Prayer } from './adhan-prefs'
+import { alarmId, fullId, fullOnly, muezzinsFor, shortId } from './adhan-sound'
+import { ADHAN_TEXT, prayerName, tathwibLabel } from './adhan-strings'
 import { MUEZZIN_INFO, muezzinName } from './muezzins'
 import '../v2/reading/ReciterAvatar.css'
 import { isAndroid, platform } from './platform'
@@ -63,8 +63,8 @@ export const fajrListenMode = (m: SoundManifest, z: Muezzin, os: 'ios' | 'androi
 
 /** A mode's name in a prayer's row: Fajr's short clip is «مطلع أذان الفجر», since it carries «الصلاة خير من النوم»
  *  (add-on 0072-add267 §1, Talal 1 Dec 03:03); every other row keeps «مطلع الأذان». */
-export const modeLabel = (t: (typeof ADHAN_TEXT)['ar'], prayer: Prayer, mode: AdhanMode): string =>
-  prayer === 'fajr' && mode === 'short' ? t.fajrShort : t.modes[mode]
+export const modeLabel = (t: (typeof ADHAN_TEXT)['ar'], prayer: Prayer, mode: AdhanMode, lang = 'ar'): string =>
+  prayer === 'fajr' && mode === 'short' ? tathwibLabel(lang) : t.modes[mode]
 
 /** The voice's label without its name (CLAUDE.md §14: no person's name; a system voice is called by one): «رجل ١ · محسّن». */
 export function voiceLabels(voices: DeviceVoice[], t: (typeof ADHAN_TEXT)['ar'], lang: Lang): { id: string; label: string }[] {
@@ -163,7 +163,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
   const pickMode = (p: Prayer, mode: AdhanMode) => {
     // A full-only muezzin (decision 425) leaves with «الأذان كاملًا»: the other modes ring Doha's, the default.
     const z = muezzinFor(prefs, p)
-    const next = withMode(mode !== 'full' && FULL_ONLY.includes(z) ? withMuezzin(prefs, p, DEFAULT_MUEZZIN) : prefs, p, mode)
+    const next = withMode(mode !== 'full' && fullOnly(m, z, nos) ? withMuezzin(prefs, p, DEFAULT_MUEZZIN) : prefs, p, mode)
     if (mode === 'full' && isAndroid() && exact === false) setExplain(true)
     void apply(next, mode === 'full')
   }
@@ -269,7 +269,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
           onPick={(x) => pickMode(p, x as AdhanMode)}
           preview={t.preview}
           stopPreview={t.stopPreview}
-          rows={modes.map((x) => ({ value: x, label: modeLabel(t, p, x), testid: `${id}-mode-${x}`, hearing: hearing(x), ...(listenOf(p, x) ? { listen: () => void preview(p, x) } : {}) }))}
+          rows={modes.map((x) => ({ value: x, label: modeLabel(t, p, x, lang), testid: `${id}-mode-${x}`, hearing: hearing(x), ...(listenOf(p, x) ? { listen: () => void preview(p, x) } : {}) }))}
         />
         {(shown === 'full' || shown === 'short') && places.length > 0 && (
           <>
@@ -293,7 +293,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
                       <span className="muezzin-text">
                         <span className="muezzin-name">{name}</span>
                         {info && <span className="muezzin-sub">{t.mosques[info.mosque]}</span>}
-                        {FULL_ONLY.includes(y) && <span className="muezzin-sub">{t.modes.full}</span>}
+                        {fullOnly(m, y, nos) && <span className="muezzin-sub">{t.modes.full}</span>}
                       </span>
                     </button>
                     <button type="button" className="text-link sound-listen" aria-pressed={on} aria-label={`${on ? t.stopPreview : t.preview}: ${name}`} data-testid={`${id}-muezzin-${y}-listen`} onClick={() => void previewMuezzin(p, shown as 'full' | 'short', y)}>
@@ -387,7 +387,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
               const name = muezzinName(y, lang) ?? t.places[y as 'doha' | 'egypt']
               const info = MUEZZIN_INFO[y]
               const fm = fajrListenMode(m, y, nos)
-              const fajrLabel = fm === 'short' ? t.fajrShort : prayerName(lang, 'fajr')
+              const fajrLabel = tathwibLabel(lang)
               const k1 = `${keyOf('dhuhr', 'short')}-${y}`
               const k2 = `${keyOf('fajr', fm)}-${y}`
               const on1 = playing?.prayer === k1 && playing.status !== 'error'
@@ -436,7 +436,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
               <span className="row-label" id={`adhan-${p}-label`}>
                 {prayerName(lang, p)}
               </span>
-              <span className="adhan-now">{modeLabel(t, p, offeredModes(m, p, nos).includes(mode) ? mode : 'system')}</span>
+              <span className="adhan-now">{modeLabel(t, p, offeredModes(m, p, nos).includes(mode) ? mode : 'system', lang)}</span>
             </button>
             {isOpen && panel(p)}
           </div>

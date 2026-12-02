@@ -8,7 +8,13 @@ const SHOTS = process.env.ADHAN_SHOTS ?? ''
 const MANIFEST = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../public/sounds/manifest.json'), 'utf8'))
 const CARRIED = {
   'adhan-short': 'muslim-adhan-short-6dee51f16e84.caf',
-  'adhan-fajr-short': 'muslim-adhan-fajr-short-8c660457408b.caf',
+  'adhan-fajr-short': 'muslim-adhan-fajr-short-269013e1affc.caf',
+  'adhan-fajr-short--daghriri': 'muslim-adhan-fajr-short--daghriri-3f96b59c0bf5.caf',
+  'adhan-fajr-short--khoj': 'muslim-adhan-fajr-short--khoj-0fcb04e5f855.caf',
+  'adhan-fajr-short--afifi': 'muslim-adhan-fajr-short--afifi-6437ca5bfb4a.caf',
+  'adhan-fajr-short--surayhi': 'muslim-adhan-fajr-short--surayhi-437b36ed51c0.caf',
+  'adhan-fajr-short--hakim': 'muslim-adhan-fajr-short--hakim-2a2c6a638c40.caf',
+  'adhan-fajr-tathwib--hakim': 'muslim-adhan-fajr-tathwib--hakim-15b6e17539d6.caf',
   'adhan-alarm-fajr': 'muslim-adhan-alarm-fajr-77c4aff10043.caf',
   'adhan-alarm-dhuhr': 'muslim-adhan-alarm-dhuhr-11f37fde635e.caf',
   'adhan-alarm-asr': 'muslim-adhan-alarm-asr-ca4bea51e9c0.caf',
@@ -106,10 +112,10 @@ for (const lang of ['ar', 'en', 'ur'] as const) {
       await panel.scrollIntoViewIfNeeded()
       await panel.screenshot({ path: `${SHOTS}/muezzins-full-${lang}.png` })
     }
-    // «مطلع أذان الفجر»: Hakim is not offered (his tathwib clip passes 30 s); the other five are.
+    // «الصلاة خير من النوم» (add275): Hakim is offered too, his first tathwib carried as his Fajr clip.
     await panel.getByTestId('adhan-fajr-mode-short').click()
-    await expect(list.getByRole('radio')).toHaveCount(5)
-    await expect(panel.getByTestId('adhan-fajr-muezzin-hakim')).toHaveCount(0)
+    await expect(list.getByRole('radio')).toHaveCount(6)
+    await expect(panel.getByTestId('adhan-fajr-muezzin-hakim')).toHaveCount(1)
     if (SHOTS) await panel.screenshot({ path: `${SHOTS}/muezzins-short-${lang}.png` })
   })
 }

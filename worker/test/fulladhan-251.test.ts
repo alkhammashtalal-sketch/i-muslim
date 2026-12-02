@@ -113,14 +113,15 @@ describe('the five full Doha adhan files carried in the app', () => {
     }
     expect(bytes).toBe(8_459_926)
   })
-  it('the carried entries are the repository manifest’s own, approved, with the Doha credit', () => {
+  it('the carried entries are the repository manifest’s own, approved, with their credit', () => {
     for (const e of CARRIED_ENTRIES) {
       const r = REPO.sounds.find((s) => s.id === e.id)!
       expect(e.approved).toBe(true)
       expect(e.files.ios).toEqual(r.files.ios)
       expect(e.credit).toEqual(r.credit)
     }
-    expect(CARRIED_ENTRIES.map((e) => e.id).sort()).toEqual([...ALARMS, ...PRAYERS.map((p) => fullId(p, 'doha'))].sort())
+    // add275: and Hakim's Fajr clip, his first tathwib, before the server lists it
+    expect(CARRIED_ENTRIES.map((e) => e.id).sort()).toEqual([...ALARMS, ...PRAYERS.map((p) => fullId(p, 'doha')), 'adhan-fajr-short--hakim'].sort())
   })
 })
 
@@ -145,7 +146,8 @@ describe('offered from the bundle when the server lists none (pure)', () => {
     expect(withCarried(REPO, { ...IOS })).toBe(REPO)
   })
   it('another muezzin keeps its download path: nothing of his is carried', () => {
-    expect(CARRIED_ENTRIES.some((e) => e.id.includes('--'))).toBe(false)
+    // Only Hakim's Fajr clip (add275), carried until the server lists it; his and the others' other files download.
+    expect(CARRIED_ENTRIES.filter((e) => e.id.includes('--')).map((e) => e.id)).toEqual(['adhan-fajr-short--hakim'])
     expect(alarmOfFull('/sounds/adhan-full--egypt.m4a')).toBe('adhan-alarm--egypt')
     expect(alarmOfFull('/sounds/adhan-fajr-full--egypt.m4a')).toBe('adhan-fajr-alarm--egypt')
     expect(alarmOfFull('/sounds/adhan-full-fajr.m4a')).toBe('adhan-alarm-fajr')

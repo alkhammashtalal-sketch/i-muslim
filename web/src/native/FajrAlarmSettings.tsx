@@ -110,7 +110,7 @@ export function FajrAlarmSettings({ lang }: { lang: Lang }) {
     setMsg(null)
     if (hearing) return stopAdhan()
     const sl = await import('./sound-listen')
-    if (!(await sl.listen(LISTEN_KEY, { kind: 'full', prayer: 'fajr', muezzin: muezzinFor(loadAdhanPrefs(), 'fajr') }, loadAdhanPrefs().volume))) setMsg(a.previewFailed)
+    if (!(await sl.listen(LISTEN_KEY, { kind: 'short', prayer: 'fajr', muezzin: muezzinFor(loadAdhanPrefs(), 'fajr') }, loadAdhanPrefs().volume))) setMsg(a.previewFailed)
   }
 
   const shown: AlarmSound = sounds.includes(prefs.sound) ? prefs.sound : 'default'

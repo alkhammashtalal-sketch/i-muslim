@@ -26,6 +26,11 @@ export const spokenId = (p: Prayer, lang: string) => `spoken-${p}-${lang}`
  *  and his ordinary adhan for the four, each as the full adhan and as its opening clip, all approved and usable on this
  *  system (the alarm file too on the iPhone). Never a Fajr recording in another voice, never a spliced tathwib: the
  *  manifest lists only recordings that passed the segment check (scripts/adhan/check_segments.ts). */
+/** A muezzin of FULL_ONLY (decision 425) is offered for the full adhan alone while no Fajr clip of his is offered. Since
+ *  add-on 0072-add275 Hakim's is his first «الصلاة خير من النوم» (15.2 s; both take 39.7 s, past a notification's 30 s),
+ *  carried in the iPhone app (alert-sounds.ts CARRIED_ENTRIES), so there he is offered for every mode. */
+export const fullOnly = (m: SoundManifest, z: Muezzin, os: 'ios' | 'android'): boolean => FULL_ONLY.includes(z) && !usable(m, shortId('fajr', z), os)
+
 export function isComplete(m: SoundManifest, z: Muezzin, os: 'ios' | 'android'): boolean {
   // A full-only muezzin (decision 425): his full adhan (and alarm file) for the five, his clip for the four; no Fajr clip.
   const clip = (p: Prayer) => (FULL_ONLY.includes(z) && p === 'fajr') || !!usable(m, shortId(p, z), os)
@@ -38,7 +43,7 @@ export function isComplete(m: SoundManifest, z: Muezzin, os: 'ios' | 'android'):
  *  ordinary one; Doha's, the default since 1.1, as before: those of its files that are usable for this prayer. */
 export function muezzinsFor(m: SoundManifest, p: Prayer, os: 'ios' | 'android', mode?: AdhanMode): Muezzin[] {
   return MUEZZINS.filter((z) =>
-    z === DEFAULT_MUEZZIN ? !!usable(m, fullId(p, z), os) || !!usable(m, shortId(p, z), os) : isComplete(m, z, os) && (mode === undefined || mode === 'full' || !FULL_ONLY.includes(z)),
+    z === DEFAULT_MUEZZIN ? !!usable(m, fullId(p, z), os) || !!usable(m, shortId(p, z), os) : isComplete(m, z, os) && (mode === undefined || mode === 'full' || !fullOnly(m, z, os)),
   )
 }
 

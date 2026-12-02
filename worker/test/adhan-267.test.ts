@@ -31,7 +31,7 @@ const M_IOS = withCarried(MANIFEST, READY_IOS)
 const entry = (id: string) => MANIFEST.sounds.find((s) => s.id === id)!
 /** Every name the regular adhan's files go by: Fajr must never ring one of them. */
 const REGULAR = new Set([IOS['adhan-short'], entry('adhan-short').files.ios!.path, entry('adhan-short').files.android!.path])
-const tx = (f: string) => JSON.parse(read(`worker/test/fixtures/adhan-transcripts/${f}`)) as { sha256?: string; seconds: number; text: string; segments: { start: number; end: number; text: string }[] }
+const tx = (f: string) => JSON.parse(read(`worker/test/fixtures/adhan-transcripts/${f}`)) as { sha256?: string; seconds: number; text: string; halves_text?: string; segments: { start: number; end: number; text: string }[] }
 const TATHWIB = /الصلاة\s*خير\s*من\s*النوم/g
 const norm = (s: string) => s.replace(/[ً-ْٰ]/g, '').replace(/[أإآ]/g, 'ا')
 
@@ -54,9 +54,9 @@ describe('§1 the Fajr files themselves', () => {
   })
 
   it('Whisper hears «الصلاة خير من النوم» twice in the Fajr clip that ships, and in the Fajr adhan, and in no other', () => {
-    const clip = tx('doha-fajr-clip-267.json')
+    const clip = tx('doha-fajr-clip-275.json') // add275's cut: «الصلاة خير من النوم» twice and nothing else
     expect(clip.sha256).toBe(entry('adhan-fajr-short').files.ios!.sha256)
-    expect(norm(clip.text).match(TATHWIB)?.length).toBe(2)
+    expect(norm(clip.halves_text!).match(TATHWIB)?.length).toBe(2)
     const full = tx('doha-fajr-alarm-267.json')
     expect(full.sha256).toBe(sha(`${APP}/${IOS['adhan-alarm-fajr']}`))
     expect(norm(full.text).match(TATHWIB)?.length).toBe(2)
@@ -97,7 +97,8 @@ describe('§1 every path rings Fajr with a Fajr file', () => {
       { prayer: 'fajr', sound: IOS['adhan-alarm-fajr'] },
       { prayer: 'dhuhr', sound: IOS['adhan-alarm-dhuhr'] },
     ])
-    expect(alarmSoundFile('adhan', both)).toBe(IOS['adhan-alarm-fajr'])
+    // add275: «منبّه الفجر» rings the Fajr clip, «الصلاة خير من النوم» alone, no longer the whole adhan.
+    expect(alarmSoundFile('adhan', both)).toBe(IOS['adhan-fajr-short'])
     expect(alarmSoundFile('adhan', { 'adhan-fajr-short': IOS['adhan-fajr-short'], 'adhan-short': IOS['adhan-short'] })).toBe(IOS['adhan-fajr-short'])
     expect(alarmSoundFile('adhan', { 'adhan-short': IOS['adhan-short'] })).toBeNull()
     expect(alarmSoundFile('default', both)).toBeNull()
@@ -180,7 +181,7 @@ describe('§3 «استمع» beside every sound of the settings', () => {
     expect(alert).toContain('<SoundRows')
     expect(alert).toContain('listen: () => void hear(c) }))}')
     const alarm = read('web/src/native/FajrAlarmSettings.tsx')
-    expect(alarm).toContain("{ kind: 'full', prayer: 'fajr'")
+    expect(alarm).toContain("{ kind: 'short', prayer: 'fajr'")
     const sheet = read('web/src/native/AdhanSoundSheet.tsx')
     expect(sheet).toContain('data-testid={`adhan-sheet-listen-${c}`}')
     // 44 px to touch, at least.
@@ -220,7 +221,8 @@ describe('«مطلع أذان الفجر» (Talal 1 Dec 03:03, decision 411 item
     expect(ADHAN_TEXT.ar.fajrShort).toBe('مطلع أذان الفجر')
     for (const l of BASE_LANGS) {
       const t = ADHAN_TEXT[l]
-      expect(modeLabel(t, 'fajr', 'short'), l).toBe(t.fajrShort)
+      // add275: the adhan's own words, «الصلاة خير من النوم», in every language (tathwibLabel), never translated
+      expect(modeLabel(t, 'fajr', 'short', l), l).toContain('الصلاة خير من النوم')
       expect(t.fajrShort, l).not.toBe(t.modes.short)
       for (const p of PRAYERS.filter((x) => x !== 'fajr')) expect(modeLabel(t, p, 'short'), `${l} ${p}`).toBe(t.modes.short)
       expect(modeLabel(t, 'fajr', 'full'), l).toBe(t.modes.full)

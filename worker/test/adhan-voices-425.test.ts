@@ -26,12 +26,13 @@ describe('the recordings', () => {
           expect(usable(M, fullId(p, z), os), `${z} ${p}`).toBeTruthy()
           if (os === 'ios') expect(usable(M, alarmId(p, z), os)!.files.ios!.seconds).toBeLessThan(MAX_ALARM_SECONDS)
           const clip = usable(M, shortId(p, z), os)
-          if (z === 'hakim' && p === 'fajr') expect(clip).toBeNull()
-          else expect(clip!.files[os]!.seconds, `${z} ${p}`).toBeLessThan(MAX_ALERT_SECONDS)
+          // add275: Hakim's Fajr clip is his first tathwib alone (15.2 s); both take 39.7 s, past 30
+          expect(clip!.files[os]!.seconds, `${z} ${p}`).toBeLessThan(MAX_ALERT_SECONDS)
         }
       }
     expect(FULL_ONLY).toEqual(['hakim'])
-    expect(muezzinsFor(M, 'fajr', 'ios', 'short')).not.toContain('hakim')
+    // full-only no more, once his Fajr clip is offered (adhan-sound.ts fullOnly)
+    expect(muezzinsFor(M, 'fajr', 'ios', 'short')).toContain('hakim')
     expect(muezzinsFor(M, 'fajr', 'ios', 'full')).toContain('hakim')
   })
 
@@ -79,7 +80,7 @@ describe('the picker and its words', () => {
     expect(src).toContain('muezzinsFor(m, p, nos, shown)')
     expect(src).toContain(`className="rd-avatar is-small" aria-hidden="true" data-initial={name.trim().replace(/^ال/, '').charAt(0)}`)
     expect(src).toContain('{info && <span className="muezzin-sub">{t.mosques[info.mosque]}</span>}')
-    expect(src).toContain('{FULL_ONLY.includes(y) && <span className="muezzin-sub">{t.modes.full}</span>}')
+    expect(src).toContain('{fullOnly(m, y, nos) && <span className="muezzin-sub">{t.modes.full}</span>}')
     expect(src).toContain('data-testid={`${id}-muezzin-${y}-listen`}')
     // The sound rows' own row and radio (44 px to touch), with the medallion and the mosque.
     expect(src).toContain('<div className="sound-rows" role="radiogroup" aria-labelledby={`${id}-muezzin`}')

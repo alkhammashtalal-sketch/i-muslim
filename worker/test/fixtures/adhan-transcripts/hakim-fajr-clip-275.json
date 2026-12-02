@@ -1,0 +1,62 @@
+{
+ "what": "hakim-one: «الصلاة خير من النوم» cut from his own Fajr adhan (adhan-fajr-full--hakim.m4a, 255.85–271.05 s), add-on 0072-add275",
+ "sha256": "2a2c6a638c402a495bb97b26e228e8d7cfa0ad4d6e2df2514f35b3f6b12305cd",
+ "seconds": 15.2,
+ "cut_s": [
+  255.85,
+  271.05
+ ],
+ "model": "openai-whisper large-v3-turbo, Arabic, temperature 0, no prompt, no conditioning, word timestamps; the CAF decoded by afconvert to 16 kHz mono; whole, and in two halves split at the quietest 100 ms of the middle third",
+ "text": "الصلاة خير من النوم",
+ "halves_text": "الصلاة أعطيت خير من النوم",
+ "split_s": 9.3,
+ "words": [
+  {
+   "w": "الصلاة",
+   "start": 10.24,
+   "end": 11.64
+  },
+  {
+   "w": "خير",
+   "start": 11.64,
+   "end": 13.04
+  },
+  {
+   "w": "من",
+   "start": 13.04,
+   "end": 13.58
+  },
+  {
+   "w": "النوم",
+   "start": 13.58,
+   "end": 14.56
+  }
+ ],
+ "halves": [
+  {
+   "w": "الصلاة",
+   "start": 1.5,
+   "end": 2.9
+  },
+  {
+   "w": "أعطيت",
+   "start": 10.94,
+   "end": 12.34
+  },
+  {
+   "w": "خير",
+   "start": 12.34,
+   "end": 13.02
+  },
+  {
+   "w": "من",
+   "start": 13.02,
+   "end": 13.58
+  },
+  {
+   "w": "النوم",
+   "start": 13.58,
+   "end": 14.48
+  }
+ ]
+}

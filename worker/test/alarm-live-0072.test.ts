@@ -390,7 +390,8 @@ describe('the settings’ rules (fajr-alarm.ts) and the times page’s (prayer-c
     expect(alarmSoundFile('default', { 'adhan-fajr-short': 'muslim-adhan-fajr-short-6dee51f16e84.caf' })).toBeNull()
     expect(alarmSoundFile('adhan', { 'adhan-fajr-short': 'muslim-adhan-fajr-short-6dee51f16e84.caf', 'adhan-short': 'muslim-adhan-short-1.caf' })).toBe('muslim-adhan-fajr-short-6dee51f16e84.caf')
     expect(alarmSoundFile('adhan', { 'adhan-short': 'muslim-adhan-short-6dee51f16e84.caf' })).toBeNull()
-    expect(alarmSoundFile('adhan', { 'adhan-fajr-short': 'muslim-adhan-fajr-short-6dee51f16e84.caf', 'adhan-alarm-fajr': 'muslim-adhan-alarm-fajr-77c4aff10043.caf' })).toBe('muslim-adhan-alarm-fajr-77c4aff10043.caf')
+    // add275: the Fajr clip, «الصلاة خير من النوم» alone, even when the whole Fajr adhan is on the phone
+    expect(alarmSoundFile('adhan', { 'adhan-fajr-short': 'muslim-adhan-fajr-short-6dee51f16e84.caf', 'adhan-alarm-fajr': 'muslim-adhan-alarm-fajr-77c4aff10043.caf' })).toBe('muslim-adhan-fajr-short-6dee51f16e84.caf')
     expect(alarmSoundFile('adhan', {})).toBeNull()
     expect(alarmSoundFile('adhan', { 'adhan-fajr-short': '../x.caf' })).toBeNull()
     expect(alarmSoundFile('adhan', { 'adhan-fajr-short': 'muslim-adhan-fajr-short.m4a' })).toBeNull()

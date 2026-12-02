@@ -54,13 +54,13 @@ export function alarmSounds(m: SoundManifest): AlarmSound[] {
   return usable(m, alarmId('fajr', DEFAULT_MUEZZIN), 'ios') || usable(m, shortId('fajr', DEFAULT_MUEZZIN), 'ios') ? ['default', 'adhan'] : ['default']
 }
 
-/** The file the alarm rings with (add-on 0072-add267 §1): the Fajr adhan itself, whole, with «الصلاة خير من النوم»
- *  twice in its place (the Fajr muezzin's alarm file, else Doha's, which the app carries), else the Fajr clip, which
- *  holds the tathwib too; otherwise none, which is the system's alarm sound. Never the regular adhan's file. AlarmKit
- *  wants the name with its extension. */
+/** The file the alarm rings with: the Fajr clip, «الصلاة خير من النوم» twice in the muezzin's voice (add-on
+ *  0072-add275, Talal 2 Dec 18:30: the Fajr is that and nothing else), else Doha's, which the app carries; otherwise
+ *  none, which is the system's alarm sound. Never the regular adhan's file, and not the whole Fajr adhan any more
+ *  (add267 rang it). AlarmKit wants the name with its extension. */
 export function alarmSoundFile(choice: AlarmSound, ready: Ready, z: Muezzin = DEFAULT_MUEZZIN): string | null {
   if (choice !== 'adhan') return null
-  const f = [alarmId('fajr', z), alarmId('fajr', DEFAULT_MUEZZIN), shortId('fajr', z), shortId('fajr', DEFAULT_MUEZZIN)].map((id) => ready[id]).find((x) => !!x && SOUND_FILE.test(x))
+  const f = [shortId('fajr', z), shortId('fajr', DEFAULT_MUEZZIN)].map((id) => ready[id]).find((x) => !!x && SOUND_FILE.test(x))
   return f ?? null
 }
 const SOUND_FILE = /^[A-Za-z0-9._-]+\.(caf|wav|aiff?)$/

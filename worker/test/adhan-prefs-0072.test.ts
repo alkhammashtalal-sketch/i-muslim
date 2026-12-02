@@ -250,7 +250,8 @@ describe('a complete muezzin only (add-on 0072-add176 §٢)', () => {
     for (const os of ['ios', 'android'] as const)
       for (const p of PRAYERS) {
         expect(muezzinsFor(shipped, p, os, 'full')).toEqual(['doha', 'daghriri', 'khoj', 'afifi', 'surayhi', 'hakim'])
-        expect(muezzinsFor(shipped, p, os, 'short')).toEqual(['doha', 'daghriri', 'khoj', 'afifi', 'surayhi'])
+        // add275: Hakim's Fajr clip (his first tathwib, 15.2 s) is in the manifest, so he rings «مطلع الأذان» too
+        expect(muezzinsFor(shipped, p, os, 'short')).toEqual(['doha', 'daghriri', 'khoj', 'afifi', 'surayhi', 'hakim'])
       }
   })
 })

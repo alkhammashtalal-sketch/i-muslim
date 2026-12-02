@@ -1,0 +1,97 @@
+{
+ "what": "surayhi: «الصلاة خير من النوم» cut from his own Fajr adhan (adhan-fajr-full--surayhi.m4a, 151.95–178.1 s), add-on 0072-add275",
+ "sha256": "437b36ed51c0855d827f2cdfdce12543a568712ffdfb85025dfaf683f823176d",
+ "seconds": 26.15,
+ "cut_s": [
+  151.95,
+  178.1
+ ],
+ "model": "openai-whisper large-v3-turbo, Arabic, temperature 0, no prompt, no conditioning, word timestamps; the CAF decoded by afconvert to 16 kHz mono; whole, and in two halves split at the quietest 100 ms of the middle third",
+ "text": "الصلاة خير من النوم الصلاة خير من النوم",
+ "halves_text": "الصلاة خير من النوم الصلاة خير من النوم",
+ "split_s": 14.0,
+ "words": [
+  {
+   "w": "الصلاة",
+   "start": 5.68,
+   "end": 7.08
+  },
+  {
+   "w": "خير",
+   "start": 7.08,
+   "end": 7.94
+  },
+  {
+   "w": "من",
+   "start": 7.94,
+   "end": 8.5
+  },
+  {
+   "w": "النوم",
+   "start": 8.5,
+   "end": 10.2
+  },
+  {
+   "w": "الصلاة",
+   "start": 20.94,
+   "end": 22.34
+  },
+  {
+   "w": "خير",
+   "start": 22.34,
+   "end": 23.74
+  },
+  {
+   "w": "من",
+   "start": 23.74,
+   "end": 24.18
+  },
+  {
+   "w": "النوم",
+   "start": 24.18,
+   "end": 25.38
+  }
+ ],
+ "halves": [
+  {
+   "w": "الصلاة",
+   "start": 5.68,
+   "end": 7.08
+  },
+  {
+   "w": "خير",
+   "start": 7.08,
+   "end": 7.92
+  },
+  {
+   "w": "من",
+   "start": 7.92,
+   "end": 8.5
+  },
+  {
+   "w": "النوم",
+   "start": 8.5,
+   "end": 10.14
+  },
+  {
+   "w": "الصلاة",
+   "start": 21.5,
+   "end": 22.9
+  },
+  {
+   "w": "خير",
+   "start": 22.9,
+   "end": 23.72
+  },
+  {
+   "w": "من",
+   "start": 23.72,
+   "end": 24.24
+  },
+  {
+   "w": "النوم",
+   "start": 24.24,
+   "end": 25.34
+  }
+ ]
+}

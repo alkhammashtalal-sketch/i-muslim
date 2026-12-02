@@ -150,18 +150,17 @@ const count = (s: string) => norm(s).match(TATHWIB)?.length ?? 0
 const tathwibAt = (segs: Tx['segments']) => segs.filter((s) => count(s.text) > 0).map((s) => s.start)
 
 describe('add273 §1.2 the Fajr recordings keep «الصلاة خير من النوم»', () => {
-  it('the Fajr clip the app carries: same bytes as the server’s, 23.78 s, the tathwib heard twice', () => {
+  it('the Fajr clip the app carries (add275): same bytes as the repository’s, 22.75 s, the tathwib heard twice', () => {
     const name = IOS['adhan-fajr-short']
     const e = M.sounds.find((s) => s.id === 'adhan-fajr-short')!
     expect(sha(`${APP}/${name}`)).toBe(e.files.ios!.sha256)
     expect(sha(`web/public${e.files.ios!.path}`)).toBe(e.files.ios!.sha256)
-    expect(cafSeconds(`${APP}/${name}`)).toBeCloseTo(23.78, 1)
-    expect(e.files.ios!.seconds).toBeCloseTo(23.78, 1)
-    const t = tx('doha-fajr-clip-273.json')
+    expect(cafSeconds(`${APP}/${name}`)).toBeCloseTo(22.75, 1)
+    expect(e.files.ios!.seconds).toBeCloseTo(22.75, 1)
+    const t = JSON.parse(read('worker/test/fixtures/adhan-transcripts/doha-fajr-clip-275.json')) as { sha256: string; halves_text: string }
     expect(t.sha256).toBe(e.files.ios!.sha256)
     // Whisper writes the second one only when the clip is read in two halves (its known drop after a long pause).
-    expect(count(t.halves!.map((s) => s.text).join(' '))).toBe(2)
-    expect(count(t.text)).toBeGreaterThanOrEqual(1)
+    expect(count(t.halves_text)).toBe(2)
   })
 
   it('the full Fajr adhan the app carries (in-app button, AlarmKit): 162 s, the tathwib twice after «حي على الفلاح»', () => {
@@ -198,11 +197,12 @@ describe('add273 §1.2 the Fajr recordings keep «الصلاة خير من ال�
 describe('add273 §1.3 the muezzin choice is visible and works', () => {
   const doha5 = ['doha', 'daghriri', 'khoj', 'afifi', 'surayhi']
   it('offered for the five at once whatever the prayers’ sound (the default «صوت النظام» too)', () => {
-    for (const legacy of ['system', 'calm', 'adhan'] as SoundChoice[]) expect(allMuezzins(M, ADHAN_DEFAULTS, legacy, 'ios')).toEqual(doha5)
+    // add275: Hakim's first tathwib is his Fajr clip (carried in the iPhone app), so he is offered for every mode.
+    for (const legacy of ['system', 'calm', 'adhan'] as SoundChoice[]) expect(allMuezzins(M, ADHAN_DEFAULTS, legacy, 'ios')).toEqual([...doha5, 'hakim'])
     const full: AdhanPrefs = { ...ADHAN_DEFAULTS, modes: Object.fromEntries(PRAYERS.map((p) => [p, 'full'])) }
     expect(allMuezzins(M, full, 'adhan', 'ios')).toEqual([...doha5, 'hakim'])
-    // Android (its own files, no alarm files needed): the same men.
-    expect(allMuezzins(M, ADHAN_DEFAULTS, 'adhan', 'android')).toEqual(doha5)
+    // Android (its own files, no alarm files needed): the same men, Hakim once the server lists his clip (as here).
+    expect(allMuezzins(M, ADHAN_DEFAULTS, 'adhan', 'android')).toEqual([...doha5, 'hakim'])
   })
   it('a choice applies to the five, and the list marks it', () => {
     expect(sharedMuezzin(ADHAN_DEFAULTS)).toBe('doha')
@@ -226,14 +226,13 @@ describe('add273 §1.3 the muezzin choice is visible and works', () => {
     expect(src).toContain('data-testid="adhan-fajr-full-listen" onClick={() => void previewMuezzin(\'fajr\', \'full\', fajrZ)}')
     expect(src.indexOf('data-testid="adhan-fajr-full-row"')).toBeLessThan(src.indexOf('{PRAYERS.map((p) => {\n        const mode = modeFor(prefs, p, legacy)'))
   })
-  it('each muezzin’s Fajr «استمع» plays his own Fajr file, with the tathwib', () => {
+  it('each muezzin’s Fajr «استمع» plays his own Fajr clip, «الصلاة خير من النوم» twice, from the app (add275)', () => {
     for (const z of [...doha5, 'hakim'] as const) {
-      const mode = fajrListenMode(M, z, 'ios')
-      expect(mode).toBe(z === 'hakim' ? 'full' : 'short')
-      const plan = listenPlan({ kind: mode, prayer: 'fajr' as Prayer, muezzin: z }, 'ios', M, BUNDLED, 1)!
-      const own = mode === 'short' ? usable(M, shortId('fajr', z), 'ios')! : usable(M, fullId('fajr', z), 'ios')!
-      if (z === 'doha') expect(plan.opts.local).toBe(IOS['adhan-fajr-short'])
-      else expect(plan.path).toBe(own.files.ios!.path)
+      expect(fajrListenMode(M, z, 'ios')).toBe('short')
+      const plan = listenPlan({ kind: 'short', prayer: 'fajr' as Prayer, muezzin: z }, 'ios', M, BUNDLED, 1)!
+      expect(plan.path, z).toBe('')
+      expect(plan.opts.local, z).toBe(z === 'hakim' ? IOS['adhan-fajr-tathwib--hakim'] : IOS[shortId('fajr', z)])
+      expect(plan.opts.stopAfter, z).toBeUndefined()
     }
   })
   it('the list is drawn at the top of the adhan settings, not inside a closed prayer row or behind a mode', () => {
@@ -247,7 +246,7 @@ describe('add273 §1.3 the muezzin choice is visible and works', () => {
   })
   it('the in-app adhan on the times page plays the chosen muezzin on the iPhone', () => {
     const src = read('web/src/v2/daily/PrayerTimes.tsx')
-    expect(src).toContain("sl.listen(n, { kind: 'full', prayer: n, muezzin: z }, prefs.volume)")
+    expect(src).toContain("sl.listen(n, { kind: n === 'fajr' ? 'short' : 'full', prayer: n, muezzin: z }, prefs.volume)")
     expect(src).toContain('onClick={() => playAdhan(n, adhanOf(n)!)}')
   })
 })

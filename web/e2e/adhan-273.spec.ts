@@ -15,7 +15,13 @@ const SHOTS = process.env.ADHAN_SHOTS ?? ''
 const MANIFEST = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../public/sounds/manifest.json'), 'utf8'))
 const CARRIED = {
   'adhan-short': 'muslim-adhan-short-6dee51f16e84.caf',
-  'adhan-fajr-short': 'muslim-adhan-fajr-short-8c660457408b.caf',
+  'adhan-fajr-short': 'muslim-adhan-fajr-short-269013e1affc.caf',
+  'adhan-fajr-short--daghriri': 'muslim-adhan-fajr-short--daghriri-3f96b59c0bf5.caf',
+  'adhan-fajr-short--khoj': 'muslim-adhan-fajr-short--khoj-0fcb04e5f855.caf',
+  'adhan-fajr-short--afifi': 'muslim-adhan-fajr-short--afifi-6437ca5bfb4a.caf',
+  'adhan-fajr-short--surayhi': 'muslim-adhan-fajr-short--surayhi-437b36ed51c0.caf',
+  'adhan-fajr-short--hakim': 'muslim-adhan-fajr-short--hakim-2a2c6a638c40.caf',
+  'adhan-fajr-tathwib--hakim': 'muslim-adhan-fajr-tathwib--hakim-15b6e17539d6.caf',
   'adhan-alarm-fajr': 'muslim-adhan-alarm-fajr-77c4aff10043.caf',
   'adhan-alarm-dhuhr': 'muslim-adhan-alarm-dhuhr-11f37fde635e.caf',
   'adhan-alarm-asr': 'muslim-adhan-alarm-asr-ca4bea51e9c0.caf',
@@ -93,7 +99,8 @@ test('(a) «الأذان كاملًا» with AlarmKit allowed: every prayer’s 
   for (const n of notes) expect(n.sound, n.extra.kind).toBe(n.extra.kind === 'fajr' ? CARRIED['adhan-fajr-short'] : CARRIED['adhan-short'])
   // and the alarm is still asked for the five (the whole adhan where AlarmKit plays it)
   const conf = (await calls(page)).filter((c) => c.plugin === 'AdhanAlarm' && c.method === 'configure').at(-1)!
-  expect((conf.options as { prayers: { prayer: string }[] }).prayers.map((x) => x.prayer).sort()).toEqual([...FIVE].sort())
+  // add275: a Fajr saved as the whole adhan moves to its «الصلاة خير من النوم» once, so the alarm is for the four
+  expect((conf.options as { prayers: { prayer: string }[] }).prayers.map((x) => x.prayer).sort()).toEqual(FIVE.filter((p) => p !== 'fajr').sort())
 })
 
 for (const lang of ['ar', 'en'] as const) {
@@ -104,7 +111,7 @@ for (const lang of ['ar', 'en'] as const) {
     const sec = page.getByTestId('adhan-settings')
     const list = sec.getByTestId('adhan-muezzins')
     await expect(list).toBeVisible()
-    await expect(list.getByRole('radio')).toHaveCount(5)
+    await expect(list.getByRole('radio')).toHaveCount(6) // add275: Hakim too, his Fajr clip carried
     await expect(sec.getByTestId('adhan-muezzin-doha')).toHaveAttribute('aria-checked', 'true')
     for (const b of await list.locator('.muezzin-pick, .sound-listen').all()) expect((await b.boundingBox())!.height).toBeGreaterThanOrEqual(44)
     expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0)
@@ -127,7 +134,7 @@ for (const lang of ['ar', 'en'] as const) {
     await expect.poll(async () => String((await previews(page)).at(-1)?.url ?? '')).toMatch(/\/sounds\/adhan-fajr-full--khoj\.m4a$/)
     await sec.getByTestId('adhan-fajr-full-listen').click()
     await sec.getByTestId('adhan-muezzin-khoj-fajr').click()
-    await expect.poll(async () => String((await previews(page)).at(-1)?.url ?? '')).toMatch(/\/sounds\/adhan-fajr-short--khoj\.caf$/)
+    await expect.poll(async () => (await previews(page)).at(-1)?.name).toBe(CARRIED['adhan-fajr-short--khoj']) // add275: carried
     await sec.getByTestId('adhan-muezzin-khoj-fajr').click()
     await sec.getByTestId('adhan-muezzin-khoj-listen').click()
     await expect.poll(async () => String((await previews(page)).at(-1)?.url ?? '')).toMatch(/\/sounds\/adhan-short--khoj\.caf$/)
@@ -152,17 +159,18 @@ test('(c) the narrowest phone (320): the list fits, nothing scrolls sideways', a
   }
 })
 
-test('(b)(c) the times page: Fajr’s adhan button plays the chosen muezzin’s own Fajr adhan', async ({ page }) => {
+test('(b)(c) the times page: Fajr’s button plays the chosen muezzin’s own «الصلاة خير من النوم»', async ({ page }) => {
   await asIosApp(page, 'ar', { adhan: { muezzin: Object.fromEntries(FIVE.map((p) => [p, 'afifi'])) } })
   await page.goto('/today/times')
   await page.getByTestId('adhan-fajr').click()
-  await expect.poll(async () => String((await previews(page)).at(-1)?.url ?? ''), { timeout: 20_000 }).toMatch(/\/sounds\/adhan-fajr-full--afifi\.m4a$/)
+  // add275: «الصلاة خير من النوم» alone, in his voice, from the app; never the whole Fajr adhan
+  await expect.poll(async () => (await previews(page)).at(-1)?.name, { timeout: 20_000 }).toBe(CARRIED['adhan-fajr-short--afifi'])
 })
 
-test('(b) the times page with Doha: Fajr’s button plays the full Fajr adhan the app carries (the tathwib at 118.8 s)', async ({ page }) => {
+test('(b) the times page with Doha: Fajr’s button plays «الصلاة خير من النوم» alone, the clip the app carries (add275)', async ({ page }) => {
   await asIosApp(page, 'ar')
   await page.goto('/today/times')
   await page.getByTestId('adhan-fajr').click()
-  await expect.poll(async () => (await previews(page)).at(-1)?.name, { timeout: 20_000 }).toBe(CARRIED['adhan-alarm-fajr'])
+  await expect.poll(async () => (await previews(page)).at(-1)?.name, { timeout: 20_000 }).toBe(CARRIED['adhan-fajr-short'])
   if (SHOTS) await page.locator('section.dt-rows').screenshot({ path: `${SHOTS}/times-fajr-playing-ar.png` })
 })

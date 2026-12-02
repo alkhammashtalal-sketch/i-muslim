@@ -36,7 +36,7 @@ export const fullOffered = (m: SoundManifest, os: 'ios' | 'android' | 'web'): bo
 /** The choice marked when the sheet opens: «مطلع الأذان», unless the person had already chosen a sound other than the
  *  phone's own (then theirs stays marked, so «تم» never changes it unawares). */
 export function markedChoice(current: SoundChoice, prefs: AdhanPrefs, full: boolean): SheetChoice {
-  if (full && PRAYERS.every((p) => prefs.modes[p] === 'full')) return 'full'
+  if (full && PRAYERS.every((p) => prefs.modes[p] === 'full' || (p === 'fajr' && prefs.modes[p] === 'short'))) return 'full'
   return current === 'system' ? 'adhan' : current
 }
 
@@ -44,7 +44,8 @@ export function markedChoice(current: SoundChoice, prefs: AdhanPrefs, full: bool
  *  all five, so a prayer's own choice gives way to it (the muezzin, the volume, the iqama and the voice stay); «الأذان
  *  كاملًا» sets the five to it, with «مطلع الأذان» under it where the full one cannot ring (adhan-sound.ts entrySound). */
 export function settingsOf(choice: SheetChoice, prefs: AdhanPrefs): { sound: SoundChoice; prefs: AdhanPrefs } {
-  if (choice === 'full') return { sound: 'adhan', prefs: { ...prefs, modes: Object.fromEntries(PRAYERS.map((p) => [p, 'full'])) as Record<Prayer, AdhanMode> } }
+  // Fajr takes its «الصلاة خير من النوم» (add-on 0072-add275): the whole Fajr adhan is a choice of the Fajr row alone.
+  if (choice === 'full') return { sound: 'adhan', prefs: { ...prefs, modes: Object.fromEntries(PRAYERS.map((p) => [p, p === 'fajr' ? 'short' : 'full'])) as Record<Prayer, AdhanMode> } }
   return { sound: choice, prefs: { ...prefs, modes: {} } }
 }
 
