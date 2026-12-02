@@ -290,8 +290,8 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     // Debug and Release of the app, then of the widget extension (reply 0046), whose id starts with the app's.
     const WIDGETS = `${APP_ID}.widgets`
     expect(pbx.match(/PRODUCT_BUNDLE_IDENTIFIER = [^;]+;/g)).toEqual([APP_ID, APP_ID, WIDGETS, WIDGETS].map((id) => `PRODUCT_BUNDLE_IDENTIFIER = ${id};`))
-    expect(pbx.match(/MARKETING_VERSION = [^;]+;/g)).toEqual(Array(4).fill('MARKETING_VERSION = 1.3.1;'))
-    expect(pbx.match(/CURRENT_PROJECT_VERSION = [^;]+;/g)).toEqual(Array(4).fill('CURRENT_PROJECT_VERSION = 34;')) // 1.3.1 (34): Talal 1 Dec 15:58 and 17:07, decision 438
+    expect(pbx.match(/MARKETING_VERSION = [^;]+;/g)).toEqual(Array(4).fill('MARKETING_VERSION = 1.3.2;'))
+    expect(pbx.match(/CURRENT_PROJECT_VERSION = [^;]+;/g)).toEqual(Array(4).fill('CURRENT_PROJECT_VERSION = 35;')) // 1.3.2 (35): the adhan and cards hotfix, add-on 0072-add273 §2 (coordinator's go, Talal 17:15)
     // The ten languages' permission texts (0048-add2 §6), so iOS offers the app's language and the App Store lists them.
     // …and the later built languages by their Apple tags (add-on 0072-add158 §1.8: their native strings)
     // …and ko, ak, ff, lg, ln, om, rn for the widget extension's String Catalog alone (MuslimWidgets/Localizable.xcstrings,
@@ -660,7 +660,7 @@ describe('«عن التطبيق» for the store (reply 0042)', () => {
   const read = (p: string) => fs.readFileSync(path.join(WEB, p), 'utf8')
   it('the version shown is the build\'s: web/package.json equals MARKETING_VERSION, through __APP_VERSION__', () => {
     const v = (JSON.parse(read('package.json')) as { version: string }).version
-    expect(v).toBe('1.3.1')
+    expect(v).toBe('1.3.2')
     for (const m of read('ios/App/App.xcodeproj/project.pbxproj').matchAll(/MARKETING_VERSION = ([^;]+);/g)) expect(m[1]).toBe(v)
     expect(read('vite.config.ts')).toContain('__APP_VERSION__: JSON.stringify(pkg.version)')
     expect(read('src/components/About.tsx')).toContain('fmt(t.versionLine, { v: __APP_VERSION__ })')
