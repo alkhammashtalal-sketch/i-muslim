@@ -146,7 +146,8 @@ describe('§1 Friday in the sunnahs’ line', () => {
   it('the times page and both widgets draw the row’s own name and the day’s line', () => {
     const page = read('web/src/v2/daily/PrayerTimes.tsx')
     expect(page).toMatch(/const friday = isFridayYmd\(ymdIn\(now, tz\)\)/)
-    expect(page).toMatch(/\{sunanRowName\(n, s\.prayers\[n\], lang, friday\)\}\s*<SunanLineView prayer=\{n\} friday=\{friday\} \/>/)
+    // The name, then (add-on 0072-add271 §2) the «now» tag of the current prayer's row, then the line.
+    expect(page).toMatch(/\{sunanRowName\(n, s\.prayers\[n\], lang, friday\)\}\s*\{isCurrentRow\(n\) && <span className=\"dt-now-tag\">\{s\.nowTag\}<\/span>\}\s*<\/span>\s*<SunanLineView prayer=\{n\} friday=\{friday\} \/>/)
     expect(page).toMatch(/sunanLine\(n, lang, friday\)!\.spoken/)
     expect(page).toMatch(/const line = sunanLine\(prayer, lang, friday\)/)
     // iOS: the file's row name, optional (a file written before it still reads); the spoken label is the file's.

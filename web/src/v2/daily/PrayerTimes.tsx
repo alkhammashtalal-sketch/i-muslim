@@ -37,8 +37,10 @@ import { WIDGET_STRINGS } from '../../native/widget-strings'
 import { HOME } from '../home/strings'
 import { hadithPath, navigate } from '../../quran/route'
 import { prayerState, useNow, type Five } from './prayer-state'
+import type { EndReason } from '../../daily/prayer-window'
 import { CityPrompt, TimesExplainBody } from './TimesExplain'
 import { TIMES_EXPLAIN } from './strings-times-explain'
+import './prayer-now.css'
 
 // The home page's line and cards read these without this screen's code (add-on 0072-add160 §ب12).
 export { prayerState, useNow }
@@ -136,6 +138,8 @@ export function PrayerTimes() {
   const state = useMemo(() => (place ? prayerState(place, now, choices) : null), [place, now, choices])
   const tz = place?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
   const t = (d: Date) => timeOf(d, lang, tz)
+  // The row of the prayer whose time is current, today's (add-on 0072-add271 §2): not yesterday's Isha after midnight.
+  const isCurrentRow = (n: string) => !!state && state.now.current === n && state.now.currentStart!.getTime() === state.today[n as Five].getTime()
   // Friday in the place's own date (add-on 0072-add67 §1): the Dhuhr row is «الجمعة», «الفرض ٢ ✦ ٤ بعدها» under it.
   const friday = isFridayYmd(ymdIn(now, tz))
   const setP = (c: PrayerChoices) => {
@@ -187,9 +191,15 @@ export function PrayerTimes() {
           {isNative() && <LockCountdown lang={lang} />}
           <section className="dt-card dt-rows" aria-label={s.timesTitle}>
             {SIX.map((n) => (
-              <div key={n} className={`dt-time${state.next.name === n && state.next.at.getTime() === state.today[n].getTime() ? ' is-next' : ''}${sunanLine(n, lang, friday) ? ' has-sunan' : ''}`}>
+              <div
+                key={n}
+                className={`dt-time${state.next.name === n && state.next.at.getTime() === state.today[n].getTime() ? ' is-next' : ''}${isCurrentRow(n) ? ' is-current' : ''}${sunanLine(n, lang, friday) ? ' has-sunan' : ''}`}
+              >
                 <span className="dt-time-name" data-row-name={n}>
-                  {sunanRowName(n, s.prayers[n], lang, friday)}
+                  <span className="dt-time-title">
+                    {sunanRowName(n, s.prayers[n], lang, friday)}
+                    {isCurrentRow(n) && <span className="dt-now-tag">{s.nowTag}</span>}
+                  </span>
                   <SunanLineView prayer={n} friday={friday} />
                 </span>
                 <span className="dt-time-at">{t(state.today[n])}</span>
@@ -374,17 +384,49 @@ export function PrayerTimes() {
 function NextCard({ state, now, t, friday }: { state: ReturnType<typeof prayerState>; now: Date; t: (d: Date) => string; friday: boolean }) {
   const { lang } = useI18n()
   const s = TODAY[lang]
-  const { next, prev } = state
-  // «الجمعة» for a Friday's Dhuhr, as its row (add-on 0072-add67 §1); the previous and the next of the five are both
-  // today's whenever either is Dhuhr.
+  const { next } = state
+  const cur = state.now
+  // «الجمعة» for a Friday's Dhuhr, as its row (add-on 0072-add67 §1).
   const nameOf = (n: Five) => sunanRowName(n, s.prayers[n], lang, friday)
-  const span = next.at.getTime() - prev.at.getTime()
-  const done = Math.min(1, Math.max(0, (now.getTime() - prev.at.getTime()) / span))
   // Add-on 0071-add13 §7: in the two short windows (after sunrise, before the zawal) one calm line says so, with its
   // end; the window after Asr depends on the user's own prayer, so it is marked on its row below only.
   const forbidden = forbiddenNow(state.today, now)
+  // Add-on 0072-add271 §2: the prayer whose time is current and its end (docs/prayer-windows.md), or the wait when
+  // none is; the bar measures that span (its start at the line's start, in either direction), then the next prayer.
+  const ends = (r: EndReason) => (r === 'midnight' ? WIDGET_STRINGS[lang].midnight : r === 'sunrise' ? s.prayers.sunrise : nameOf(r))
+  const wait = cur.bar.kind === 'wait'
+  const line = cur.current
+    ? fill(s.currentLine, { p: nameOf(cur.current), t: t(cur.currentEndsAt!), r: ends(cur.endReason!) })
+    : fill(cur.period === 'after_midnight' ? s.afterMidnightLine : s.afterSunriseLine, { p: cur.period === 'after_midnight' ? s.prayers.isha : nameOf(next.name) })
+  const fromName = cur.current ? nameOf(cur.current) : cur.period === 'after_midnight' ? WIDGET_STRINGS[lang].midnight : s.prayers.sunrise
+  const toName = cur.current ? ends(cur.endReason!) : nameOf(next.name)
+  const pct = Math.round(cur.done * 100)
   return (
-    <section className="dt-card dt-next">
+    <section className="dt-card dt-next" data-period={cur.period} data-current={cur.current ?? undefined}>
+      <div className={`dt-now-line${wait ? ' is-wait' : ''}`} data-testid="prayer-now-line">
+        {line}
+      </div>
+      <div
+        className={`dt-progress${wait ? ' is-wait' : ''}`}
+        role="progressbar"
+        aria-label={line}
+        aria-valuemin={0}
+        aria-valuemax={100}
+        aria-valuenow={pct}
+        aria-valuetext={`${fromName} ${t(cur.bar.from)} – ${toName} ${t(cur.bar.to)}`}
+        data-testid="prayer-bar"
+      >
+        <span style={{ width: `${pct}%` }} />
+      </div>
+      <div className="dt-next-ends" aria-hidden="true">
+        <span>
+          {fromName} {t(cur.bar.from)}
+        </span>
+        <span>
+          {toName} {t(cur.bar.to)}
+        </span>
+      </div>
+      <div className="dt-next-sep" />
       <div className="dt-muted">{s.nextPrayer}</div>
       <div className="dt-next-row">
         <span className="dt-next-name">{nameOf(next.name)}</span>
@@ -396,17 +438,6 @@ function NextCard({ state, now, t, friday }: { state: ReturnType<typeof prayerSt
           {fill(s.forbiddenNowLine, { b: t(forbidden.to) })}
         </div>
       )}
-      <div className="dt-progress" role="presentation">
-        <span style={{ width: `${Math.round(done * 100)}%` }} />
-      </div>
-      <div className="dt-next-ends">
-        <span>
-          {nameOf(prev.name)} {t(prev.at)}
-        </span>
-        <span>
-          {nameOf(next.name)} {t(next.at)}
-        </span>
-      </div>
     </section>
   )
 }
@@ -421,7 +452,7 @@ function SunanLineView({ prayer, friday }: { prayer: string; friday: boolean }) 
     <span className="dt-sunan" aria-hidden="true" data-sunan={prayer} data-friday={friday && prayer === 'dhuhr' ? '' : undefined}>
       {line.parts.map((p, i) => (
         <span key={p.kind}>
-          {i > 0 && <span className="dt-sunan-side">{line.sep}</span>}
+          {i > 0 && <span className="dt-sunan-side dt-sunan-sep">{line.sep}</span>}
           <span className={p.kind === 'fard' ? 'dt-sunan-fard' : 'dt-sunan-side'}>{p.text}</span>
         </span>
       ))}
