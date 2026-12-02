@@ -190,8 +190,8 @@
   pointer-events: none;
 }
 /* zoomed: only the card (the mark and the arrows back when it is whole again) */
-.cv[data-zoom]:not([data-zoom='1']) .cv-check,
-.cv[data-zoom]:not([data-zoom='1']) .cv-arrow {
+.cv[data-zoomed='true'] .cv-check,
+.cv[data-zoomed='true'] .cv-arrow {
   opacity: 0;
   pointer-events: none;
 }

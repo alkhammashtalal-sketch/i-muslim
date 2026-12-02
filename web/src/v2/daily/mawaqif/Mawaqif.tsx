@@ -6,6 +6,7 @@
 // One adhkar page (add-on 0072-add160 §ب10): the grid is the tab «المواقف» of the adhkar page (adhkar/Adhkar.tsx,
 // /today/adhkar?part=mawaqif); the old address /mawaqif (the home card, the iPhone's control imuslim://mawaqif, old
 // links) and /mawaqif/auto in a browser go there, the address replaced.
+import { notMine } from '../../../paging/covered'
 import { AnyRich } from '../../../anylang/AnyRich'
 import { useEffect, useMemo, useRef, useState, type ReactNode, type TouchEvent } from 'react'
 import { useI18n } from '../../../i18n'
@@ -109,11 +110,13 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
   // A swipe between the stages and adhkar, as pages turn: the finger moving right is the next in Arabic, left in English.
   const touch = useRef<{ x: number; y: number } | null>(null)
   const rtl = document.documentElement.dir === 'rtl'
-  const onStart = (e: TouchEvent) => (touch.current = { x: e.touches[0].clientX, y: e.touches[0].clientY })
+  // A touch in a sheet opened from this page (its events pass up through React to here, a portal too), or while any sheet
+  // or dialog is open over it: never a step (Talal 2 December 18:55, add-on 0072-add273 §4).
+  const onStart = (e: TouchEvent) => (touch.current = notMine(e.currentTarget as Element, e.target) ? null : { x: e.touches[0].clientX, y: e.touches[0].clientY })
   const onEnd = (e: TouchEvent) => {
     const t = touch.current
     touch.current = null
-    if (!t) return
+    if (!t || notMine(e.currentTarget as Element, e.target)) return
     const dx = e.changedTouches[0].clientX - t.x
     const dy = e.changedTouches[0].clientY - t.y
     if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy) * 1.5) return

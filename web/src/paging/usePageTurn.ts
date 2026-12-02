@@ -13,6 +13,7 @@
 import { useDrag } from '@use-gesture/react'
 import { useEffect, useLayoutEffect, useRef, useState, type RefObject } from 'react'
 import { lockAcross, releaseTo, TURN_EASE, TURN_MOTION } from './drag'
+import { coveredBySheet, notMine } from './covered'
 
 type Step = 1 | -1
 
@@ -153,6 +154,9 @@ export function usePageTurn<T extends HTMLElement>(ref: RefObject<T | null>, opt
       if (!el) return
       if (first) {
         if (s.phase === 'out' || s.phase === 'wait') return
+        // a sheet or a dialog over the page, or a move from inside one (Talal 18:55, add-on 0072-add273 §4): never a turn
+        const page = ref.current
+        if (!page || notMine(page, (event as Event).target)) return
         if (!latest.current.mouse && (event as PointerEvent).pointerType === 'mouse') return
         window.clearTimeout(s.t)
         // caught mid-settle: from where it is drawn
@@ -166,6 +170,11 @@ export function usePageTurn<T extends HTMLElement>(ref: RefObject<T | null>, opt
         put(el, s.base)
       }
       if (s.phase !== 'drag') return
+      // a sheet opened while the finger was on the page: the page goes back, and turns nothing
+      if (coveredBySheet(ref.current)) {
+        settleBack(el)
+        return
+      }
       if (tap) {
         settleBack(el)
         return
@@ -189,7 +198,7 @@ export function usePageTurn<T extends HTMLElement>(ref: RefObject<T | null>, opt
       const q = (off * side) / s.w
       const v = canceled ? 0 : (side * vx * dx) / s.w
       const to = Math.max(-1, Math.min(1, releaseTo(q, 0, v, Math.abs(vx))))
-      if (to !== 0 && latest.current.can(to as Step)) commit(el, to as Step, q)
+      if (to !== 0 && latest.current.can(to as Step) && !coveredBySheet(ref.current)) commit(el, to as Step, q)
       else settleBack(el)
     },
     { target: ref, enabled: on, axis: 'x', filterTaps: true, pointer: { keys: false } },
@@ -205,7 +214,7 @@ export function usePageTurn<T extends HTMLElement>(ref: RefObject<T | null>, opt
     offs.current = null
     bound.current = el
     if (!el) return
-    const unlock = lockAcross(el)
+    const unlock = lockAcross(el, { mine: (e) => !notMine(el, e.target) })
     const click = (e: MouseEvent) => {
       if (!st.current.moved) return
       st.current.moved = false

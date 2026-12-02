@@ -8,6 +8,7 @@ import { useEffect, useMemo, useRef, useState, type MouseEvent } from 'react'
 import { useI18n } from '../../../i18n'
 import { navigate } from '../../../quran/route'
 import { usePageTurn } from '../../../paging/usePageTurn'
+import { coveredBySheet } from '../../../paging/covered'
 import { Screen } from '../Screen'
 import { Failed, Loading } from '../ToolParts'
 import { getNameDay, getNameEntry, isNameShare, nameOfPath, namePath, NAMES_PATH, riyadhDate, type NameEntryDay } from './name-day-api'
@@ -84,7 +85,9 @@ export function NamePage() {
   const pageRef = useRef<HTMLDivElement>(null)
   const { turning } = usePageTurn(pageRef, {
     page: ready && !('error' in ready) && ready.d ? ready.d.entry.n : null,
-    can: (k) => !sharing && !!(k > 0 ? shown?.next : shown?.prev),
+    // no turn under any open sheet or dialog (Talal 2 December 18:55, add-on 0072-add273 §4: the cards sheet's strip turned
+    // the name behind it), nor under the share sheet
+    can: (k) => !sharing && !coveredBySheet(pageRef.current) && !!(k > 0 ? shown?.next : shown?.prev),
     turn: (k) => {
       const to = k > 0 ? shown?.next : shown?.prev
       if (!to) return

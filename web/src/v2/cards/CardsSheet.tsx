@@ -258,12 +258,21 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const [fontsFor, setFontsFor] = useState<Deck | null>(null)
   const [toast, say] = useToast()
 
+  // The set the sheet opened with, held while it is open (Talal 2 December 18:54, add-on 0072-add273 §4 on the phone):
+  // whatever happens to the page under the sheet (its name turned, its data drawn again), the set, its count and its
+  // pictures stay those the person opened; the next opening takes the screen's set as it is then.
+  const [held, setHeld] = useState<Props['deck']>(null)
+  useEffect(() => {
+    if (!open) setHeld(null)
+    else if (given) setHeld((h) => h ?? given)
+  }, [open, given])
+
   // The set: when it comes, every section in its order, all kept (add-on 0072-add162 §2).
   useEffect(() => {
-    if (!open) return
+    if (!open || !held) return
     let alive = true
     setPreview(null)
-    void Promise.resolve(given).then(async (g) => {
+    void Promise.resolve(held).then(async (g) => {
       // its ayat in their pages' font where the reader has it (add-on 0072-add167), not waited for long
       const d = g ? await withPageFaces(g) : g
       if (!alive) return
@@ -281,7 +290,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     return () => {
       alive = false
     }
-  }, [open, given])
+  }, [open, held])
 
   // The development server only: the set the screen gave, for the illuminated designs' measures (e2e/cards-ill-check.ts).
   useEffect(() => {

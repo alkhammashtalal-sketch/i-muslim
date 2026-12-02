@@ -26,13 +26,13 @@ export function releaseTo(p: number, from: number, v: number, speed: number): nu
  *  touch is the drag's alone (a non-passive touchmove that prevents the scroll; iOS scrolled the sheet under the fan with
  *  the same finger, Talal's recording of 26 November, 0.80 s). Down first: the scroll's. `down` and `up` say when a
  *  finger is on and off. Returns the function that stops listening. */
-export function lockAcross(el: HTMLElement, on: { down?: () => void; up?: () => void } = {}): () => void {
+export function lockAcross(el: HTMLElement, on: { down?: () => void; up?: () => void; /** a touch that is not `el`'s own (a sheet over it): left alone */ mine?: (e: TouchEvent) => boolean } = {}): () => void {
   let sx = 0
   let sy = 0
   let lock: 'x' | 'y' | null = null
   const start = (e: TouchEvent) => {
     on.down?.()
-    lock = e.touches.length === 1 ? null : 'y'
+    lock = e.touches.length === 1 && (on.mine?.(e) ?? true) ? null : 'y'
     sx = e.touches[0]?.clientX ?? 0
     sy = e.touches[0]?.clientY ?? 0
   }

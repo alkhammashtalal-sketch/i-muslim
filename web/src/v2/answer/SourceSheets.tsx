@@ -2,6 +2,7 @@
 // (SourceAfter) and the pin sheet (PinAfter, c13/c15). Sheets are <dialog> elements (focus trap, Esc closes).
 import { bookOfSource } from '../../library/library-path'
 import { useEffect, useId, useRef, type ReactNode } from 'react'
+import { stopUp } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
 import { fmt } from '../../quran/format'
 import { IconChevronEnd, IconExternalV2, IconOpenBook, IconPin, IconRadio, IconX } from './icons'
@@ -39,6 +40,14 @@ export function V2Sheet({ open, onClose, title, label, children }: { open: boole
       // A sheet opened from inside this one (the report form) closes alone: React passes its close event up the tree.
       onClose={(e) => e.target === ref.current && openRef.current && onClose()}
       onClick={(e) => e.target === ref.current && onClose()}
+      // Its touches are its own (Talal 2 December 18:55, add-on 0072-add273 §4): a sheet's moves never pass up React's tree
+      // to a page that turns under it (a page's own touch handlers, as «أذكار المواقف»'s), the sheet a portal or not.
+      onTouchStart={stopUp}
+      onTouchMove={stopUp}
+      onTouchEnd={stopUp}
+      onPointerDown={stopUp}
+      onPointerMove={stopUp}
+      onPointerUp={stopUp}
     >
       {open && (
         <div className="v2-sheet-body">

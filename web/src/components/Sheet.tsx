@@ -1,9 +1,12 @@
-import { useEffect, useId, useRef, type ReactNode } from 'react'
+import { useEffect, useId, useRef, type ReactNode, type SyntheticEvent } from 'react'
 import { useI18n } from '../i18n'
 import { IconClose } from './Icons'
 import { Tashjir } from './Ornaments'
 
 type Props = { open: boolean; onClose: () => void; title: string; /** A small line under the title. */ sub?: string; children: ReactNode }
+
+/** Stops a React event at the sheet: React passes a portal's and a dialog's events up its own tree, not the page's. */
+export const stopUp = (e: SyntheticEvent) => e.stopPropagation()
 
 export function Sheet({ open, onClose, title, sub, children }: Props) {
   const ref = useRef<HTMLDialogElement>(null)
@@ -40,6 +43,14 @@ export function Sheet({ open, onClose, title, sub, children }: Props) {
       onClick={(e) => {
         if (e.target === ref.current) onClose()
       }}
+      // Its touches are its own (Talal 2 December 18:55, add-on 0072-add273 §4): a sheet's moves never pass up React's tree
+      // to a page that turns under it (a page's own touch handlers, as «أذكار المواقف»'s), the sheet a portal or not.
+      onTouchStart={stopUp}
+      onTouchMove={stopUp}
+      onTouchEnd={stopUp}
+      onPointerDown={stopUp}
+      onPointerMove={stopUp}
+      onPointerUp={stopUp}
     >
       {open && (
         <>

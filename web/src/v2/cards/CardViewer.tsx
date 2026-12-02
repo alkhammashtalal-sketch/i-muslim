@@ -458,6 +458,7 @@ function Viewer(props: Props & { at: number }) {
       data-at={at}
       data-total={total}
       data-zoom={zoomed}
+      data-zoomed={zoomed !== 1 ? 'true' : undefined}
       data-kept={kept ? 'true' : 'false'}
       data-final={cur ? 'true' : 'false'}
       onCancel={(e) => {

@@ -22,18 +22,34 @@ export function ownSwipe(target, root) {
   return false
 }
 
+/** A sheet or a dialog open over `el` (one that does not hold it): its page never turns under it (Talal 2 December 18:55,
+ *  add-on 0072-add273 §4; paging/covered.ts says the same for the React pages). */
+export function coveredBySheet(el) {
+  if (typeof document === 'undefined') return false
+  for (const d of document.querySelectorAll('dialog[open], [data-sheet-open="true"]')) {
+    let modal = true
+    try {
+      modal = d.tagName !== 'DIALOG' || d.matches(':modal')
+    } catch {
+      // no :modal: every open dialog counts
+    }
+    if (modal && !d.contains(el)) return true
+  }
+  return false
+}
+
 /** Swipes on `el` turn its pages: `turn(+1)` the next, `turn(-1)` the previous; `rtl()` the reading direction now.
  *  Returns the function that stops listening. */
 export function attachSwipe(el, turn, rtl) {
   let start = null
   const down = (e) => {
     const t = e.touches[0]
-    start = e.touches.length === 1 && !ownSwipe(e.target, el) ? { x: t.clientX, y: t.clientY } : null
+    start = e.touches.length === 1 && !ownSwipe(e.target, el) && !coveredBySheet(el) ? { x: t.clientX, y: t.clientY } : null
   }
   const up = (e) => {
     const s = start
     start = null
-    if (!s) return
+    if (!s || coveredBySheet(el)) return
     const t = e.changedTouches[0]
     const k = swipeStep(t.clientX - s.x, t.clientY - s.y, rtl())
     if (k) turn(k)
