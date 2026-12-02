@@ -1060,7 +1060,14 @@
   "sourceAppleMaps": "典拠：Apple マップ",
   "appleMapsLink": "Apple マップ",
   "appleDirectionsTo": "Apple マップで {m} への経路",
-  "privacyMosquesApple": "検索すると、約 1 キロメートル単位のおおよその位置が Apple マップに送られ、私たちには届きません。モスクはスマートフォンの中で距離順に並べ、経路は Google Maps または Apple マップで開きます。"
+  "privacyMosquesApple": "検索すると、約 1 キロメートル単位のおおよその位置が Apple マップに送られ、私たちには届きません。モスクはスマートフォンの中で距離順に並べ、経路は Google Maps または Apple マップで開きます。",
+  "currentLine": "いまは{p}の時間です — {t}まで（{r}）",
+  "afterSunriseLine": "いまは義務の礼拝の時間ではありません。{p}の時間を待っています",
+  "afterMidnightLine": "夜の半ばを過ぎました。{p}の望ましい時間の終わりです",
+  "nowShort": "{p}の時間 {t}まで",
+  "afterSunriseShort": "いまは義務の礼拝なし",
+  "afterMidnightShort": "夜の半ばを過ぎました",
+  "nowTag": "いま"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "礼拝時刻の計算方法",

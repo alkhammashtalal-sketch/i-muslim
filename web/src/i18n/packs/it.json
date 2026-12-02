@@ -1222,7 +1222,14 @@
   "sourceAppleMaps": "Fonte: Apple Maps",
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Indicazioni di Apple Maps per {m}",
-  "privacyMosquesApple": "Quando cerchi, una posizione approssimativa, di circa un chilometro, va ad Apple Maps e non ci arriva. Ordiniamo le moschee per distanza sul tuo telefono, e le indicazioni si aprono in Google Maps o in Apple Maps."
+  "privacyMosquesApple": "Quando cerchi, una posizione approssimativa, di circa un chilometro, va ad Apple Maps e non ci arriva. Ordiniamo le moschee per distanza sul tuo telefono, e le indicazioni si aprono in Google Maps o in Apple Maps.",
+  "currentLine": "Ora è il tempo di {p} — termina alle {t} ({r})",
+  "afterSunriseLine": "Ora non è dovuta alcuna preghiera obbligatoria; si attende il tempo di {p}",
+  "afterMidnightLine": "La mezzanotte è passata: fine del tempo preferito di {p}",
+  "nowShort": "Tempo di {p} fino alle {t}",
+  "afterSunriseShort": "Nessuna preghiera obbligatoria ora",
+  "afterMidnightShort": "Mezzanotte passata",
+  "nowTag": "Ora"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Come vengono calcolati gli orari",

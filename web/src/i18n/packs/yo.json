@@ -1155,7 +1155,14 @@
   "sourceAppleMaps": "Orisun: Apple Maps",
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Itọsọna Apple Maps si {m}",
-  "privacyMosquesApple": "Ipo isunmọ, to bii kilomita kan, n lọ si Apple Maps nigba ti ẹ ba wa nnkan, ko si ni de ọdọ wa. A n to awọn mọṣalaaṣi ni ibamu pẹlu ijinna lori foonu yin, itọsọna yoo si ṣi ninu Google Maps tabi Apple Maps."
+  "privacyMosquesApple": "Ipo isunmọ, to bii kilomita kan, n lọ si Apple Maps nigba ti ẹ ba wa nnkan, ko si ni de ọdọ wa. A n to awọn mọṣalaaṣi ni ibamu pẹlu ijinna lori foonu yin, itọsọna yoo si ṣi ninu Google Maps tabi Apple Maps.",
+  "currentLine": "Akoko {p} ni bayii — yoo pari ni {t} ({r})",
+  "afterSunriseLine": "Ko si irun ọranyan bayii; a n duro de akoko {p}",
+  "afterMidnightLine": "Aarin oru ti kọja: opin akoko ti o lọla julọ fun {p}",
+  "nowShort": "Akoko {p} titi di {t}",
+  "afterSunriseShort": "Ko si irun ọranyan bayii",
+  "afterMidnightShort": "Aarin oru ti kọja",
+  "nowTag": "Bayii"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Bí a ṣe ń ṣírò àwọn àkókò",

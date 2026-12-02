@@ -1068,7 +1068,14 @@
   "sourceAppleMaps": "سرچینه: د Apple نقشې",
   "appleMapsLink": "د Apple نقشې",
   "appleDirectionsTo": "د Apple په نقشو کې {m} ته لارښوونه",
-  "privacyMosquesApple": "کله چې لټون کوئ، نږدې ځای، شاوخوا تر یو کیلومتره، د Apple نقشو ته ځي، او موږ ته نه رسېږي. موږ جوماتونه ستاسو په موبایل کې د واټن له مخې ترتیبوو، او لارښوونه په Google Maps یا د Apple په نقشو کې پرانیستل کېږي."
+  "privacyMosquesApple": "کله چې لټون کوئ، نږدې ځای، شاوخوا تر یو کیلومتره، د Apple نقشو ته ځي، او موږ ته نه رسېږي. موږ جوماتونه ستاسو په موبایل کې د واټن له مخې ترتیبوو، او لارښوونه په Google Maps یا د Apple په نقشو کې پرانیستل کېږي.",
+  "currentLine": "اوس د {p} وخت دی — پای {t} ({r})",
+  "afterSunriseLine": "اوس د هېڅ فرض لمانځه وخت نه دی؛ د {p} وخت ته انتظار",
+  "afterMidnightLine": "د شپې نیمایي تېره شوه: د {p} د غوره وخت پای",
+  "nowShort": "د {p} وخت تر {t}",
+  "afterSunriseShort": "اوس فرض لمونځ نشته",
+  "afterMidnightShort": "د شپې نیمایي تېره شوه",
+  "nowTag": "اوس"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "وختونه څنګه حسابېږي",

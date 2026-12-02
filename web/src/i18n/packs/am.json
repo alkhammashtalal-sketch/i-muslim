@@ -1068,7 +1068,14 @@
   "sourceAppleMaps": "ምንጭ፦ የአፕል ካርታዎች",
   "appleMapsLink": "የአፕል ካርታዎች",
   "appleDirectionsTo": "በአፕል ካርታዎች ወደ {m} አቅጣጫዎች",
-  "privacyMosquesApple": "ሲፈልጉ እስከ አንድ ኪሎ ሜትር ገደማ የሚደርስ ግምታዊ አካባቢ ወደ አፕል ካርታዎች ይሄዳል፤ ወደ እኛ አይደርስም። መስጂዶቹን በርቀት የምንደረድረው በስልክዎ ላይ ነው፤ አቅጣጫዎች በጉግል ካርታዎች ወይም በአፕል ካርታዎች ይከፈታሉ።"
+  "privacyMosquesApple": "ሲፈልጉ እስከ አንድ ኪሎ ሜትር ገደማ የሚደርስ ግምታዊ አካባቢ ወደ አፕል ካርታዎች ይሄዳል፤ ወደ እኛ አይደርስም። መስጂዶቹን በርቀት የምንደረድረው በስልክዎ ላይ ነው፤ አቅጣጫዎች በጉግል ካርታዎች ወይም በአፕል ካርታዎች ይከፈታሉ።",
+  "currentLine": "አሁን የ{p} ወቅት ነው — የሚያበቃው {t} ({r})",
+  "afterSunriseLine": "አሁን የፈርድ ሶላት ወቅት የለም፤ የ{p} ወቅት እስኪገባ መጠበቅ",
+  "afterMidnightLine": "የሌሊቱ እኩሌታ አልፏል፤ የ{p} ተመራጭ ወቅት መጨረሻ",
+  "nowShort": "የ{p} ወቅት እስከ {t}",
+  "afterSunriseShort": "አሁን የፈርድ ሶላት የለም",
+  "afterMidnightShort": "የሌሊቱ እኩሌታ አልፏል",
+  "nowTag": "አሁን"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "ወቅቶቹ እንዴት ይሰላሉ",

@@ -1179,7 +1179,14 @@
   "sourceAppleMaps": "Nguồn: Apple Maps",
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Chỉ đường Apple Maps đến {m}",
-  "privacyMosquesApple": "Khi bạn tìm kiếm, một vị trí gần đúng, khoảng một kilômét, được gửi đến Apple Maps và không đến với chúng tôi. Chúng tôi sắp xếp các Masjid theo khoảng cách trên điện thoại của bạn, và chỉ đường mở trong Google Maps hoặc Apple Maps."
+  "privacyMosquesApple": "Khi bạn tìm kiếm, một vị trí gần đúng, khoảng một kilômét, được gửi đến Apple Maps và không đến với chúng tôi. Chúng tôi sắp xếp các Masjid theo khoảng cách trên điện thoại của bạn, và chỉ đường mở trong Google Maps hoặc Apple Maps.",
+  "currentLine": "Bây giờ là giờ {p} — kết thúc lúc {t} ({r})",
+  "afterSunriseLine": "Hiện không có lễ nguyện Fard nào; đang chờ đến giờ {p}",
+  "afterMidnightLine": "Đã qua giữa đêm: hết thời gian ưu tiên của {p}",
+  "nowShort": "Giờ {p} đến {t}",
+  "afterSunriseShort": "Hiện không có lễ nguyện Fard",
+  "afterMidnightShort": "Đã qua giữa đêm",
+  "nowTag": "Bây giờ"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Cách tính giờ lễ nguyện",

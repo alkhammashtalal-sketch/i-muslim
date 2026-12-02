@@ -1231,7 +1231,14 @@
   "sourceAppleMaps": "Fonte: Apple Maps",
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Rotas do Apple Maps até {m}",
-  "privacyMosquesApple": "Uma localização aproximada, de cerca de um quilômetro, vai para o Apple Maps quando você busca, e não chega até nós. Ordenamos as mesquitas pela distância no seu celular, e as rotas se abrem no Google Maps ou no Apple Maps."
+  "privacyMosquesApple": "Uma localização aproximada, de cerca de um quilômetro, vai para o Apple Maps quando você busca, e não chega até nós. Ordenamos as mesquitas pela distância no seu celular, e as rotas se abrem no Google Maps ou no Apple Maps.",
+  "currentLine": "Agora é o tempo de {p} — termina às {t} ({r})",
+  "afterSunriseLine": "Nenhuma oração obrigatória é devida agora; aguarda-se o tempo de {p}",
+  "afterMidnightLine": "A meia-noite passou: fim do tempo preferido de {p}",
+  "nowShort": "Tempo de {p} até {t}",
+  "afterSunriseShort": "Nenhuma oração obrigatória agora",
+  "afterMidnightShort": "Meia-noite passada",
+  "nowTag": "Agora"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Como os horários são calculados",

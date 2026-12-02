@@ -1168,7 +1168,14 @@
   "sourceAppleMaps": "Pinagmulan: Apple Maps",
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Direksiyon sa Apple Maps papunta sa {m}",
-  "privacyMosquesApple": "Napupunta sa Apple Maps ang tinatayang lokasyon, mga isang kilometro, kapag naghahanap ka, at hindi ito nakararating sa amin. Inaayos namin ang mga masjid ayon sa layo sa telepono mo, at bubukas ang direksiyon sa Google Maps o Apple Maps."
+  "privacyMosquesApple": "Napupunta sa Apple Maps ang tinatayang lokasyon, mga isang kilometro, kapag naghahanap ka, at hindi ito nakararating sa amin. Inaayos namin ang mga masjid ayon sa layo sa telepono mo, at bubukas ang direksiyon sa Google Maps o Apple Maps.",
+  "currentLine": "Oras ngayon ng {p} — magtatapos sa {t} ({r})",
+  "afterSunriseLine": "Walang farḍ na ṣalāh ngayon; hinihintay ang pagpasok ng oras ng {p}",
+  "afterMidnightLine": "Lumipas na ang kalagitnaan ng gabi: wakas ng piniling oras ng {p}",
+  "nowShort": "Oras ng {p} hanggang {t}",
+  "afterSunriseShort": "Walang farḍ na ṣalāh ngayon",
+  "afterMidnightShort": "Lampas na ang kalagitnaan ng gabi",
+  "nowTag": "Ngayon"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Paano kinakalkula ang mga oras",

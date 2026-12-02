@@ -1065,7 +1065,14 @@
   "sourceAppleMaps": "แหล่งที่มา: แผนที่ Apple",
   "appleMapsLink": "แผนที่ Apple",
   "appleDirectionsTo": "เส้นทางไปยัง {m} ในแผนที่ Apple",
-  "privacyMosquesApple": "เมื่อคุณค้นหา ตำแหน่งโดยประมาณราวหนึ่งกิโลเมตรจะส่งไปยังแผนที่ Apple และไม่มาถึงเรา เราเรียงมัสยิดตามระยะทางบนโทรศัพท์ของคุณ และเส้นทางจะเปิดใน Google Maps หรือแผนที่ Apple"
+  "privacyMosquesApple": "เมื่อคุณค้นหา ตำแหน่งโดยประมาณราวหนึ่งกิโลเมตรจะส่งไปยังแผนที่ Apple และไม่มาถึงเรา เราเรียงมัสยิดตามระยะทางบนโทรศัพท์ของคุณ และเส้นทางจะเปิดใน Google Maps หรือแผนที่ Apple",
+  "currentLine": "ขณะนี้เป็นเวลา{p} — สิ้นสุด {t} ({r})",
+  "afterSunriseLine": "ขณะนี้ไม่มีละหมาดฟัรฎูที่ถึงเวลา รอเข้าเวลา{p}",
+  "afterMidnightLine": "เลยเที่ยงคืนแล้ว สิ้นสุดเวลาที่ประเสริฐของ{p}",
+  "nowShort": "เวลา{p} ถึง {t}",
+  "afterSunriseShort": "ขณะนี้ไม่มีละหมาดฟัรฎู",
+  "afterMidnightShort": "เลยเที่ยงคืนแล้ว",
+  "nowTag": "ขณะนี้"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "คำนวณเวลาละหมาดอย่างไร",

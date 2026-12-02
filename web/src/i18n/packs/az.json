@@ -1092,7 +1092,14 @@
   "sourceAppleMaps": "Mənbə: Apple Maps",
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Apple Maps-də {m} üçün istiqamət",
-  "privacyMosquesApple": "Axtarış zamanı təxmini yer, təxminən bir kilometr dəqiqliklə, Apple Maps-ə gedir və bizə çatmır. Məscidləri telefonunuzda məsafəyə görə sıralayırıq, istiqamət isə Google Maps və ya Apple Maps-də açılır."
+  "privacyMosquesApple": "Axtarış zamanı təxmini yer, təxminən bir kilometr dəqiqliklə, Apple Maps-ə gedir və bizə çatmır. Məscidləri telefonunuzda məsafəyə görə sıralayırıq, istiqamət isə Google Maps və ya Apple Maps-də açılır.",
+  "currentLine": "İndi {p} vaxtıdır — bitir {t} ({r})",
+  "afterSunriseLine": "İndi fərz namaz vaxtı deyil; {p} vaxtının girməsi gözlənilir",
+  "afterMidnightLine": "Gecənin ortası keçdi: {p} üçün seçilmiş vaxtın sonu",
+  "nowShort": "{p} vaxtı, bitir {t}",
+  "afterSunriseShort": "İndi fərz namaz yoxdur",
+  "afterMidnightShort": "Gecənin ortası keçdi",
+  "nowTag": "İndi"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Vaxtlar necə hesablanır",

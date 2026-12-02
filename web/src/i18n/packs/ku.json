@@ -1069,7 +1069,14 @@
   "sourceAppleMaps": "سەرچاوە: نەخشەی Apple",
   "appleMapsLink": "نەخشەی Apple",
   "appleDirectionsTo": "ئاراستەکان بۆ {m} لە نەخشەی Apple ـدا",
-  "privacyMosquesApple": "کاتێک دەگەڕێن، شوێنێکی نزیکەیی، بە وردیی نزیکەی کیلۆمەترێک، دەچێت بۆ نەخشەی Apple و ناگاتە ئێمە. مزگەوتەکان بەپێی دووری لەسەر مۆبایلەکەتان ڕیز دەکەین، و ئاراستەکان لە Google Maps یان نەخشەی Apple ـدا دەکرێنەوە."
+  "privacyMosquesApple": "کاتێک دەگەڕێن، شوێنێکی نزیکەیی، بە وردیی نزیکەی کیلۆمەترێک، دەچێت بۆ نەخشەی Apple و ناگاتە ئێمە. مزگەوتەکان بەپێی دووری لەسەر مۆبایلەکەتان ڕیز دەکەین، و ئاراستەکان لە Google Maps یان نەخشەی Apple ـدا دەکرێنەوە.",
+  "currentLine": "ئێستا کاتی نوێژی {p} — تا {t} ({r})",
+  "afterSunriseLine": "ئێستا کاتی هیچ نوێژێکی فەرز نییە؛ چاوەڕوانی کاتی {p}",
+  "afterMidnightLine": "نیوەی شەو تێپەڕی: کۆتایی کاتی هەڵبژێردراوی {p}",
+  "nowShort": "کاتی {p} تا {t}",
+  "afterSunriseShort": "ئێستا نوێژی فەرز نییە",
+  "afterMidnightShort": "نیوەی شەو تێپەڕی",
+  "nowTag": "ئێستا"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "کاتەکان چۆن هەژمار دەکرێن",

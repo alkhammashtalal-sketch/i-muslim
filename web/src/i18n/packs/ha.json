@@ -1132,7 +1132,14 @@
   "sourceAppleMaps": "Majiya: Apple Maps",
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Kwatancen Apple Maps zuwa {m}",
-  "privacyMosquesApple": "Wuri na kusa-kusa, kusan kilomita ɗaya, yana zuwa Apple Maps idan ka yi bincike, kuma ba ya isowa gare mu. Muna jera masallatai bisa nisa a wayarka, kuma kwatance yana buɗewa a Google Maps ko Apple Maps."
+  "privacyMosquesApple": "Wuri na kusa-kusa, kusan kilomita ɗaya, yana zuwa Apple Maps idan ka yi bincike, kuma ba ya isowa gare mu. Muna jera masallatai bisa nisa a wayarka, kuma kwatance yana buɗewa a Google Maps ko Apple Maps.",
+  "currentLine": "Yanzu lokacin {p} ne — zai ƙare {t} ({r})",
+  "afterSunriseLine": "Babu sallar farilla a yanzu; ana jiran shigar lokacin {p}",
+  "afterMidnightLine": "Tsakiyar dare ta wuce: ƙarshen lokacin zaɓi na {p}",
+  "nowShort": "Lokacin {p} har zuwa {t}",
+  "afterSunriseShort": "Babu sallar farilla yanzu",
+  "afterMidnightShort": "Tsakiyar dare ta wuce",
+  "nowTag": "Yanzu"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Yadda ake lissafa lokuta",

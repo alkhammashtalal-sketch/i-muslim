@@ -1121,7 +1121,14 @@
   "sourceAppleMaps": "Chanzo: Ramani za Apple",
   "appleMapsLink": "Ramani za Apple",
   "appleDirectionsTo": "Maelekezo ya Ramani za Apple hadi {m}",
-  "privacyMosquesApple": "Mahali pa kukadiria, kwa usahihi wa takriban kilomita moja, huenda kwa Ramani za Apple unapotafuta, na hapatufikii. Tunapanga misikiti kwa umbali kwenye simu yako, na maelekezo hufunguka katika Google Maps au Ramani za Apple."
+  "privacyMosquesApple": "Mahali pa kukadiria, kwa usahihi wa takriban kilomita moja, huenda kwa Ramani za Apple unapotafuta, na hapatufikii. Tunapanga misikiti kwa umbali kwenye simu yako, na maelekezo hufunguka katika Google Maps au Ramani za Apple.",
+  "currentLine": "Sasa ni wakati wa {p} — unaisha {t} ({r})",
+  "afterSunriseLine": "Hakuna swala ya faradhi sasa; tunasubiri kuingia kwa wakati wa {p}",
+  "afterMidnightLine": "Nusu ya usiku imepita: mwisho wa wakati unaopendelewa wa {p}",
+  "nowShort": "Wakati wa {p} hadi {t}",
+  "afterSunriseShort": "Hakuna swala ya faradhi sasa",
+  "afterMidnightShort": "Nusu ya usiku imepita",
+  "nowTag": "Sasa"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Jinsi nyakati zinavyohesabiwa",
