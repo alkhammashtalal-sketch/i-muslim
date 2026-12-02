@@ -5,6 +5,7 @@
 // رمضان»). Dhuhr is adhan's solar transit (the zawal) rounded to the nearest minute: up to 30 s before the zawal.
 import { CalculationMethod, Coordinates, HighLatitudeRule, Madhab, PolarCircleResolution, PrayerTimes, SunnahTimes } from 'adhan'
 import { hijriParts } from './hijri'
+import { prayerNow } from './prayer-window'
 
 export const METHODS = ['UmmAlQura', 'MuslimWorldLeague', 'Egyptian', 'Karachi', 'Dubai', 'Kuwait', 'Qatar', 'Singapore', 'Turkey', 'Tehran', 'NorthAmerica', 'MoonsightingCommittee'] as const
 export type Method = (typeof METHODS)[number]
@@ -110,16 +111,18 @@ export function isRamadan(day: Ymd): boolean {
   return h?.month === 9
 }
 
-/** The next of the five prayers (sunrise excluded) after `now`, looking into tomorrow after Isha. */
+/** The next of the five prayers (sunrise excluded) after `now`, looking into tomorrow after Isha: from the one source of
+ *  the prayer state (add-on 0072-add271 §1, prayer-window.ts), with the days either side of today's noon at the place
+ *  (the old look-ahead of 36 hours skipped to the day after tomorrow after an early Isha). */
 export function nextPrayer(at: LatLng, now: Date, timeZone: string, opts: PrayerOptions = {}): { name: 'fajr' | 'dhuhr' | 'asr' | 'maghrib' | 'isha'; at: Date } {
-  const today = ymdIn(now, timeZone)
-  for (const offset of [0, 1]) {
-    const d = offset ? ymdIn(new Date(now.getTime() + 36 * 3600 * 1000), timeZone) : today
-    const t = dayTimes(at, d, opts)
-    for (const name of ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as const) if (t[name] > now) return { name, at: t[name] }
-  }
-  throw new Error('no next prayer')
+  const today = dayTimes(at, ymdIn(now, timeZone), opts)
+  const noon = today.dhuhr.getTime()
+  const yesterday = dayTimes(at, ymdIn(new Date(noon - DAY_MS), timeZone), opts)
+  const tomorrow = dayTimes(at, ymdIn(new Date(noon + DAY_MS), timeZone), opts)
+  const w = prayerNow(yesterday, today, tomorrow, now)
+  return { name: w.next, at: w.nextAt }
 }
+const DAY_MS = 86_400_000
 
 /** "HH:MM" in the place's time zone (24-hour, Latin digits; the interface localises). */
 export const hhmm = (d: Date, timeZone: string) =>
