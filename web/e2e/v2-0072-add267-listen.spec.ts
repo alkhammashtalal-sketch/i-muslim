@@ -111,10 +111,11 @@ for (const lang of ['ar', 'en'] as const) {
     for (const m of ['vibrate', 'silent']) await expect(panel.getByTestId(`adhan-fajr-mode-${m}-listen`)).toHaveCount(0)
     // Decision 411 item 1 (Talal 1 Dec 03:03): Fajr's short choice is «مطلع أذان الفجر»; the other prayers keep «مطلع الأذان».
     const OPENING = { ar: ['مطلع أذان الفجر', 'مطلع الأذان'], en: ['Opening of the Fajr adhan', 'Opening of the adhan'] }[lang]
-    await expect(panel.getByTestId('adhan-fajr-mode-short')).toContainText(OPENING[0])
+    // add275: the Fajr clip is named by the adhan's own words, in Arabic letters in every language
+    await expect(panel.getByTestId('adhan-fajr-mode-short')).toContainText('الصلاة خير من النوم')
     await sec.getByTestId('adhan-dhuhr').click()
     await expect(sec.getByTestId('adhan-dhuhr-mode-short')).toContainText(OPENING[1])
-    await expect(sec.getByTestId('adhan-dhuhr-mode-short')).not.toContainText(OPENING[0])
+    await expect(sec.getByTestId('adhan-dhuhr-mode-short')).not.toContainText('الصلاة خير من النوم')
     await sec.getByTestId('adhan-fajr').click()
     // Every «استمع» is at least 44 px to touch, and nothing is wider than the screen.
     for (const b of await page.locator('.sound-listen').all()) {
