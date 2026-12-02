@@ -73,3 +73,13 @@ describe('the sheet and the designs (add-on 0072-add273 §4)', () => {
     expect(s).toMatch(/<NameCard mode="page" day=\{cur\.today\} parts=\{cur\.parts\} data=\{data \?\? /)
   })
 })
+
+describe('a pack made before «count» became a plural (add-on 0072-add273 §4)', () => {
+  it('its one line is kept for every number, not English forms', async () => {
+    const { withPacks, registerPack: reg } = await import('../../web/src/i18n/pack-core')
+    const base = { en: { count: { one: '{n} card', other: '{n} cards' } } } as unknown as Parameters<typeof withPacks>[1]
+    const t = withPacks<{ count: Record<string, string> }>('test#COUNT-274', base as never)
+    reg('sw', { 'test#COUNT-274': { count: 'Kadi {n}' } } as never)
+    expect((t as Record<string, { count: Record<string, string> }>).sw.count).toEqual({ other: 'Kadi {n}' })
+  })
+})
