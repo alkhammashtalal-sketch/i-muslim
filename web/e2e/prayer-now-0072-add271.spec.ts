@@ -91,7 +91,33 @@ for (const lang of ['ar', 'en', 'ur'] as L[])
         await expect(page.locator('.dt-time.is-current')).toHaveCount(1)
         await expect(page.locator('.dt-time.is-current .dt-time-name')).toHaveAttribute('data-row-name', 'fajr')
       }
-      if (sc.key === 'wait-0800') await expect(line).toHaveText(PRAYER_NOW[lang].afterSunriseLine.replace('{p}', s.prayers.dhuhr))
+      if (sc.key === 'wait-0800') {
+        await expect(line).toHaveText(PRAYER_NOW[lang].afterSunriseLine.replace('{p}', s.prayers.dhuhr))
+        // Duha (voluntary) in the wait, from Ibn Baz's two bounds (docs/prayer-windows.md §7)
+        await expect(page.getByTestId('prayer-duha')).toBeVisible()
+      }
+      // go.md §1: Asr and Isha never «end»: their chosen time, and Asr's necessity until Maghrib
+      if (sc.key === 'asr-1600') {
+        await expect(line).toContainText('اصفرار الشمس')
+        await expect(line).toContainText('الضرورة')
+        await expect(line).toContainText(s.prayers.maghrib)
+        await expect(line).not.toContainText('ينتهي')
+      }
+      if (sc.key === 'isha-2000') {
+        await expect(line).toContainText('آخر الوقت المختار')
+        await expect(line).not.toContainText('ينتهي')
+      }
+      // after midnight, more than one saying (rule 11): folded under Isha's line and the line after midnight, both sayings
+      // with their links, Ibn Baz first
+      if (sc.key === 'isha-2000' || sc.key === 'night-0200') {
+        const box = page.getByTestId('isha-differ')
+        await box.locator('summary').click()
+        await expect(box.locator('.nc-view')).toHaveCount(2)
+        await expect(box.locator('.nc-view').nth(0)).toHaveAttribute('data-view', '31571')
+        await expect(box.locator('a[href^="https://binbaz.org.sa/fatwas/31571/"]')).toHaveCount(1)
+        await expect(box.locator('a[href*="36716d0b-d7e7-4df4-8fe4-4049cd5d2e28"]')).toHaveCount(1)
+        await shot(page, `times-${lang}-${sc.key}-differ-open`, true)
+      } else await expect(page.getByTestId('isha-differ')).toHaveCount(0)
       // The bar fills from the line's start: the right edge in Arabic and Urdu, the left in English.
       const g = await bar.evaluate((b) => {
         const f = b.querySelector('span')!.getBoundingClientRect()
