@@ -3452,5 +3452,23 @@
   "afterMidnightQ": "E dopo mezzanotte?",
   "ishaDifferTopic": "Il tempo dell’Isha dopo mezzanotte",
   "duhaLine": "La preghiera del Duha (volontaria): dalle {a} alle {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Che cosa significa ihsan?",
+  "1": "Come si fa il wudu (abluzione)?",
+  "2": "Quali sono le condizioni della preghiera?",
+  "3": "Quali sono i pilastri della preghiera?",
+  "4": "Quali sono gli orari delle cinque preghiere?",
+  "5": "Come si fa il tayammum?",
+  "6": "Che cosa significa «non c’è divinità all’infuori di Allah»?",
+  "7": "Chi è il Profeta Muhammad?",
+  "8": "Che cos’è lo shirk?",
+  "9": "Perché i musulmani digiunano nel Ramadan?",
+  "10": "Che cos’è la zakat?",
+  "11": "Che cos’è l’Hajj?",
+  "12": "Chi è Gesù (la pace sia su di lui) nell’islam?",
+  "13": "Qual è il giudizio sulla bontà verso i genitori?",
+  "14": "Che cos’è Laylat al-Qadr?",
+  "15": "Allah perdona tutti i peccati?"
  }
 }

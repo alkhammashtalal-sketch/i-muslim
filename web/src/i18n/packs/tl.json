@@ -3391,5 +3391,23 @@
   "afterMidnightQ": "At pagkalipas ng kalagitnaan ng gabi?",
   "ishaDifferTopic": "Ang oras ng ‘Ishā’ pagkalipas ng kalagitnaan ng gabi",
   "duhaLine": "Ang ṣalāh ng Ḍuḥā (kusang-loob): mula {a} hanggang {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Ano ang kahulugan ng iḥsān?",
+  "1": "Paano ako magsasagawa ng wuḍū’ (paghuhugas)?",
+  "2": "Ano ang mga kondisyon ng ṣalāh?",
+  "3": "Ano ang mga haligi ng ṣalāh?",
+  "4": "Ano ang mga oras ng limang ṣalāh?",
+  "5": "Paano ako magsasagawa ng tayammum?",
+  "6": "Ano ang kahulugan ng «walang diyos kundi si Allāh»?",
+  "7": "Sino si Propeta Muḥammad?",
+  "8": "Ano ang shirk?",
+  "9": "Bakit nag-aayuno ang mga Muslim sa Ramaḍān?",
+  "10": "Ano ang zakāh?",
+  "11": "Ano ang Ḥajj?",
+  "12": "Sino si Jesus (sumakanya ang kapayapaan) sa Islām?",
+  "13": "Ano ang patakaran sa pagmamabuti sa mga magulang?",
+  "14": "Ano ang Laylat al-Qadr?",
+  "15": "Pinatatawad ba ni Allāh ang lahat ng kasalanan?"
  }
 }

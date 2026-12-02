@@ -3339,5 +3339,23 @@
   "afterMidnightQ": "A poslije polovine noći?",
   "ishaDifferTopic": "Vrijeme jacije poslije polovine noći",
   "duhaLine": "Duha-namaz (dobrovoljni): od {a} do {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Šta znači ihsan?",
+  "1": "Kako se uzima abdest?",
+  "2": "Koji su šarti namaza?",
+  "3": "Koji su ruknovi namaza?",
+  "4": "Koja su vremena pet dnevnih namaza?",
+  "5": "Kako se uzima tejemmum?",
+  "6": "Šta znači «nema boga osim Allaha»?",
+  "7": "Ko je Poslanik Muhammed?",
+  "8": "Šta je širk?",
+  "9": "Zašto muslimani poste ramazan?",
+  "10": "Šta je zekat?",
+  "11": "Šta je hadž?",
+  "12": "Ko je Isa, a.s., u islamu?",
+  "13": "Koji je propis o dobročinstvu prema roditeljima?",
+  "14": "Šta je Lejletul-kadr?",
+  "15": "Da li Allah oprašta sve grijehe?"
  }
 }

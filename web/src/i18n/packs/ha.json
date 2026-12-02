@@ -3355,5 +3355,23 @@
   "afterMidnightQ": "To bayan tsakiyar dare fa?",
   "ishaDifferTopic": "Lokacin Isha bayan tsakiyar dare",
   "duhaLine": "Sallar Walaha (nafila): daga {a} zuwa {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Mene ne ma’anar Ihsani?",
+  "1": "Yaya zan yi alwala?",
+  "2": "Mene ne sharuɗɗan sallah?",
+  "3": "Mene ne rukunan sallah?",
+  "4": "Mene ne lokutan salloli biyar?",
+  "5": "Yaya zan yi taimama?",
+  "6": "Mene ne ma’anar «Babu abin bauta da gaskiya sai Allah»?",
+  "7": "Wane ne Annabi Muhammadu?",
+  "8": "Mene ne shirka?",
+  "9": "Me ya sa Musulmi ke azumin Ramadan?",
+  "10": "Mene ne zakka?",
+  "11": "Mene ne aikin Hajji?",
+  "12": "Wane ne Annabi Isa (amincin Allah ya tabbata a gare shi) a Musulunci?",
+  "13": "Mene ne hukuncin kyautata wa iyaye?",
+  "14": "Mene ne Lailatul Ƙadri?",
+  "15": "Shin Allah yana gafarta dukan zunubai?"
  }
 }

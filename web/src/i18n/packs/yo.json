@@ -3371,5 +3371,23 @@
   "afterMidnightQ": "Ati lẹyin aarin oru?",
   "ishaDifferTopic": "Akoko Isha lẹyin aarin oru",
   "duhaLine": "Irun Duha (aṣegbọrẹ): lati {a} titi di {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Kini itumọ ihsan?",
+  "1": "Bawo ni mo ṣe le ṣe aluwala?",
+  "2": "Kini awọn majẹmu irun?",
+  "3": "Kini awọn opo irun?",
+  "4": "Kini awọn akoko irun marun?",
+  "5": "Bawo ni mo ṣe le ṣe taimọmu?",
+  "6": "Kini itumọ «Ko si ọlọhun ti a gbọdọ jọsin fun lododo ayafi Allah»?",
+  "7": "Ta ni Anabi Muhammad?",
+  "8": "Kini ṣirku?",
+  "9": "Ki lo de ti awọn Musulumi fi n gba aawẹ Ramadan?",
+  "10": "Kini saka?",
+  "11": "Kini Hajj?",
+  "12": "Ta ni Anabi Isa (ki ọla Allah maa ba a) ninu Islam?",
+  "13": "Kini idajọ ṣiṣe daradara si awọn obi?",
+  "14": "Kini Laylatul Qadr?",
+  "15": "Ṣe Allah maa n ṣe aforijin gbogbo ẹṣẹ?"
  }
 }

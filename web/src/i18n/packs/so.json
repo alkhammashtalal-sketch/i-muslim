@@ -3337,5 +3337,23 @@
   "afterMidnightQ": "Oo badhka habeenka kadib?",
   "ishaDifferTopic": "Waqtiga Cishaha badhka habeenka kadib",
   "duhaLine": "Salaadda Duhaa (sunno): laga bilaabo {a} ilaa {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Waa maxay macnaha ihsaanku?",
+  "1": "Sidee baan u qaataa weysada?",
+  "2": "Waa maxay shuruudaha salaadda?",
+  "3": "Waa maxay tiirarka salaadda?",
+  "4": "Waa goorma waqtiyada shanta salaadood?",
+  "5": "Sidee baan u sameeyaa tayammumka?",
+  "6": "Waa maxay macnaha «Ilaah xaq lagu caabudo ma jiro Allah mooyee»?",
+  "7": "Waa kuma Nabi Muxammad?",
+  "8": "Waa maxay shirkigu?",
+  "9": "Muslimiintu maxay u soomaan Ramadaanka?",
+  "10": "Waa maxay sakadu?",
+  "11": "Waa maxay Xajku?",
+  "12": "Waa kuma Ciise (nabadgelyo korkiisa ha ahaato) Islaamka dhexdiisa?",
+  "13": "Waa maxay xukunka u wanaagsanaanta waalidka?",
+  "14": "Waa maxay Laylatul Qadar?",
+  "15": "Allah ma dambi dhaafaa dhammaan dembiyada?"
  }
 }

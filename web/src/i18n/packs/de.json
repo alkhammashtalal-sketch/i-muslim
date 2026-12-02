@@ -3413,5 +3413,23 @@
   "afterMidnightQ": "Und nach Mitternacht?",
   "ishaDifferTopic": "Die Zeit von Isha nach Mitternacht",
   "duhaLine": "Das Duha-Gebet (freiwillig): von {a} bis {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Was bedeutet Ihsan?",
+  "1": "Wie vollziehe ich das Wudu (die Gebetswaschung)?",
+  "2": "Was sind die Bedingungen des Gebets?",
+  "3": "Was sind die Säulen des Gebets?",
+  "4": "Wann sind die Zeiten der fünf Gebete?",
+  "5": "Wie vollziehe ich Tayammum?",
+  "6": "Was bedeutet „Es gibt keinen Gott außer Allah“?",
+  "7": "Wer ist der Prophet Muhammad?",
+  "8": "Was ist Schirk?",
+  "9": "Warum fasten Muslime im Ramadan?",
+  "10": "Was ist die Zakat?",
+  "11": "Was ist der Hadsch?",
+  "12": "Wer ist Jesus (Friede sei mit ihm) im Islam?",
+  "13": "Was ist das Urteil über die Güte zu den Eltern?",
+  "14": "Was ist Laylat al-Qadr?",
+  "15": "Vergibt Allah alle Sünden?"
  }
 }

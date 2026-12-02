@@ -871,6 +871,39 @@
   padding: 4px 14px;
   font-size: 14px;
 }
+/* The strip of suggested questions under the box (add-on 0072-add271, go.md 09:10): dragged by the finger, one chip at a
+ * time to the line's start (scroll-snap), from the right in Arabic; its end faded where more follow; each chip 44 pt tall,
+ * whole on one line, growing with the text. Inside the frame, clear of its corners. */
+.mh-strip {
+  display: flex;
+  gap: 8px;
+  margin: 14px -4px 0;
+  padding: 2px 4px 4px;
+  /* the last chip, at the end of the drag, clear of the fade */
+  padding-inline-end: 36px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 4px;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+}
+[dir='rtl'] .mh-strip {
+  -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 32px), transparent);
+  mask-image: linear-gradient(to left, #000 calc(100% - 32px), transparent);
+}
+.mh-strip::-webkit-scrollbar {
+  display: none;
+}
+.mh-strip .mh-chip {
+  flex: none;
+  margin: 0;
+  max-width: none;
+  min-height: 44px;
+  white-space: nowrap;
+  scroll-snap-align: start;
+}
 
 /* ---- «يومك»: the tiles as filled lapis stars (the board's 74 px, the 38 px cream heart, the line drawings) */
 .mh-body {

@@ -3395,5 +3395,23 @@
   "afterMidnightQ": "Còn sau giữa đêm?",
   "ishaDifferTopic": "Giờ Isha sau giữa đêm",
   "duhaLine": "Lễ nguyện Duha (tự nguyện): từ {a} đến {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Ihsan nghĩa là gì?",
+  "1": "Tôi lấy wudu (tiểu tịnh) như thế nào?",
+  "2": "Các điều kiện của lễ nguyện Salah là gì?",
+  "3": "Các trụ cột của lễ nguyện Salah là gì?",
+  "4": "Giờ của năm lễ nguyện Salah là khi nào?",
+  "5": "Tôi làm tayammum như thế nào?",
+  "6": "«Không có Thượng Đế nào khác ngoài Allah» nghĩa là gì?",
+  "7": "Nabi Muhammad là ai?",
+  "8": "Shirk là gì?",
+  "9": "Vì sao người Muslim nhịn chay tháng Ramadan?",
+  "10": "Zakat là gì?",
+  "11": "Hajj là gì?",
+  "12": "Trong Islam, Isa (cầu xin bằng an cho Người) là ai?",
+  "13": "Giáo luật về hiếu thảo với cha mẹ là gì?",
+  "14": "Laylatul Qadr là gì?",
+  "15": "Allah có tha thứ mọi tội lỗi không?"
  }
 }

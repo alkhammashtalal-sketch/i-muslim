@@ -3315,5 +3315,23 @@
   "afterMidnightQ": "Bəs gecənin ortasından sonra?",
   "ishaDifferTopic": "Gecənin ortasından sonra işa vaxtı",
   "duhaLine": "Duha namazı (nafilə): {a} – {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "İhsan nə deməkdir?",
+  "1": "Dəstəmazı necə alım?",
+  "2": "Namazın şərtləri hansılardır?",
+  "3": "Namazın rüknləri hansılardır?",
+  "4": "Beş vaxt namazın vaxtları hansılardır?",
+  "5": "Təyəmmümü necə edim?",
+  "6": "«La ilahə illəllah» nə deməkdir?",
+  "7": "Peyğəmbər Məhəmməd kimdir?",
+  "8": "Şirk nədir?",
+  "9": "Müsəlmanlar Ramazanda niyə oruc tuturlar?",
+  "10": "Zəkat nədir?",
+  "11": "Həcc nədir?",
+  "12": "İslamda İsa əleyhissəlam kimdir?",
+  "13": "Valideynə yaxşılığın hökmü nədir?",
+  "14": "Qədr gecəsi nədir?",
+  "15": "Allah bütün günahları bağışlayırmı?"
  }
 }
