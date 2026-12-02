@@ -3387,5 +3387,15 @@
   "timesNote": "Idan ka danna «An gama» a kan ɗaya daga cikinsu, sauran na ranar ba za su zo ba.",
   "summary": "{t}, {r}",
   "privacy": "Ana saita tunatarwa a wayarka kaɗai, kuma babu wani abu game da su da ke isowa gare mu."
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Lokutan sallah na wata",
+  "prev": "Watan da ya gabata",
+  "next": "Wata mai zuwa",
+  "thisMonth": "Wannan wata",
+  "colDate": "Kwanan wata",
+  "colHijri": "Hijira",
+  "share": "Raba jadawalin",
+  "shareTitle": "Lokutan sallah — {m}"
  }
 }

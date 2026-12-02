@@ -16,6 +16,7 @@ import { SalafPage } from './salaf/SalafPage'
 import { LessonScreen } from '../../lessons/LessonScreen'
 import { ReminderPage } from './reminders/ReminderPage'
 import { RamadanPage } from './ramadan/RamadanPage'
+import { MonthScreen } from './month/month-lazy'
 import { FiveMinutesScreen, FortyScreen, SelfTestScreen, WirdPlanScreen } from '../wird/wird-lazy'
 import { NewMuslimScreen } from '../../starter/new-muslim/lazy'
 import { QudsiPage } from '../home/qudsi/QudsiPage'
@@ -36,6 +37,7 @@ export const TODAY_SCREENS: Record<string, ComponentType> = {
   lesson: LessonScreen, // «علّمني» lessons at /today/lesson/<id> (add-on 0072; web/src/lessons)
   reminder: ReminderPage, // an optional reminder's page at /today/reminder/<kind> (add-on 0072-add30 §5)
   ramadan: RamadanPage, // «رمضان» at /today/ramadan and imuslim://today/ramadan (add-on 0072-add34 §ب8)
+  month: MonthScreen, // «جدول مواقيت الشهر» at /today/month, from the times screen (add-on 0072-add68 §2, scope-1.3.2 row 2.5)
   // «يومك وحفظك» (add-on 0072-add163 §٢; web/src/v2/wird), a chunk of their own
   wird: WirdPlanScreen, // «خطتي»
   wirdfive: FiveMinutesScreen, // «جلسة خمس دقائق»

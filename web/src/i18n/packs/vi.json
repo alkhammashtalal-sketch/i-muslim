@@ -3426,5 +3426,15 @@
   "timesNote": "Nếu bạn nhấn «Đã xong» ở một trong số đó, phần còn lại của ngày hôm đó sẽ không đến.",
   "summary": "{t}, {r}",
   "privacy": "Lời nhắc chỉ được đặt trên điện thoại của bạn, và không có gì về chúng đến với chúng tôi."
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Giờ lễ nguyện Salah trong tháng",
+  "prev": "Tháng trước",
+  "next": "Tháng sau",
+  "thisMonth": "Tháng này",
+  "colDate": "Ngày",
+  "colHijri": "Lịch Hijri",
+  "share": "Chia sẻ lịch giờ",
+  "shareTitle": "Giờ lễ nguyện Salah — {m}"
  }
 }

@@ -3294,5 +3294,15 @@
   "timesNote": "在其中一条上点“已完成”，当天其余的就不会再来。",
   "summary": "{t}，{r}",
   "privacy": "提醒只在您的手机上设置，任何相关内容都不会传给我们。"
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "本月礼拜时间表",
+  "prev": "上个月",
+  "next": "下个月",
+  "thisMonth": "本月",
+  "colDate": "日期",
+  "colHijri": "伊斯兰历",
+  "share": "分享时间表",
+  "shareTitle": "礼拜时间 — {m}"
  }
 }

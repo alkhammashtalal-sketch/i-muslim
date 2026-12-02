@@ -1,0 +1,59 @@
+/* «جدول مواقيت الشهر» (scope-1.3.2 row 2.5): the Ramadan table's shape (ramadan.css .rm-table, .rm-scroll), the month
+ * and its two arrows above it. The table scrolls inside its card on a narrow phone, never the page; its date column
+ * stays in place while the times scroll. */
+.mt-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.mt-titles {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+.mt-titles h2 {
+  margin: 0;
+}
+.mt-hijri {
+  margin: 2px 0 0;
+  color: var(--gold-dark);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+.mt-arrow {
+  flex: none;
+  justify-content: center;
+  min-width: 44px;
+  padding: 0;
+  font-size: 1.375rem;
+  line-height: 1;
+}
+.mt-head .dt-textbtn {
+  display: block;
+  margin: 6px auto 0;
+}
+.mt-table .mt-stick {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  background: var(--card);
+}
+.mt-table tbody th {
+  text-align: start;
+}
+.mt-table tr.is-today > .mt-stick {
+  background: linear-gradient(rgba(250, 226, 168, 0.45), rgba(250, 226, 168, 0.45)), var(--card);
+}
+.mt-table .mt-hmonth {
+  color: var(--gold-dark);
+  font-weight: 600;
+}
+.mt-table .mt-faint {
+  color: var(--muted);
+}
+.mt-table tr.is-friday > th {
+  color: var(--primary);
+}
+.mt-preview {
+  max-height: 56vh;
+}

@@ -3485,5 +3485,15 @@
   "timesNote": "Se premi «Fatto» su uno di essi, il resto della giornata resta in silenzio.",
   "summary": "{t}, {r}",
   "privacy": "I promemoria sono impostati solo sul tuo telefono, e nulla di loro ci arriva."
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Orari della preghiera del mese",
+  "prev": "Mese precedente",
+  "next": "Mese successivo",
+  "thisMonth": "Questo mese",
+  "colDate": "Data",
+  "colHijri": "Egira",
+  "share": "Condividi gli orari",
+  "shareTitle": "Orari della preghiera — {m}"
  }
 }

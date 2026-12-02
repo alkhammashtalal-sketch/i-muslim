@@ -3445,5 +3445,15 @@
   "timesNote": "Tippen Sie bei einer davon auf „Erledigt“, bleibt der Rest des Tages still.",
   "summary": "{t}, {r}",
   "privacy": "Erinnerungen werden nur auf Ihrem Handy eingestellt, und nichts davon erreicht uns."
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Gebetszeiten des Monats",
+  "prev": "Vorheriger Monat",
+  "next": "Nächster Monat",
+  "thisMonth": "Dieser Monat",
+  "colDate": "Datum",
+  "colHijri": "Hidschri",
+  "share": "Zeitplan teilen",
+  "shareTitle": "Gebetszeiten — {m}"
  }
 }

@@ -3323,5 +3323,15 @@
   "timesNote": "ከነሱ በአንዱ ላይ «ተጠናቋል» ከጫኑ የዚያ ቀን ቀሪዎቹ አይመጡም።",
   "summary": "{t}፣ {r}",
   "privacy": "ማስታወሻዎች በስልክዎ ላይ ብቻ ይዘጋጃሉ፤ ስለእነሱ ምንም ነገር ወደ እኛ አይደርስም።"
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "የወሩ የሶላት ሰዓታት",
+  "prev": "ያለፈው ወር",
+  "next": "የሚቀጥለው ወር",
+  "thisMonth": "ይህ ወር",
+  "colDate": "ቀን",
+  "colHijri": "ሂጅሪ",
+  "share": "ሰንጠረዡን አጋራ",
+  "shareTitle": "የሶላት ሰዓታት — {m}"
  }
 }

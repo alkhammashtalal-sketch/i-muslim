@@ -3376,5 +3376,15 @@
   "timesNote": "Ukibonyeza «Nimemaliza» kwenye kimoja wapo, vilivyobaki vya siku hiyo havitakuja.",
   "summary": "{t}, {r}",
   "privacy": "Vikumbusho vinawekwa kwenye simu yako pekee, na hakuna chochote kuvihusu kinachotufikia."
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Nyakati za swala za mwezi",
+  "prev": "Mwezi uliopita",
+  "next": "Mwezi ujao",
+  "thisMonth": "Mwezi huu",
+  "colDate": "Tarehe",
+  "colHijri": "Hijria",
+  "share": "Shiriki ratiba",
+  "shareTitle": "Nyakati za swala — {m}"
  }
 }

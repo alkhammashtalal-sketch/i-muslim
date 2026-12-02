@@ -3402,5 +3402,15 @@
   "timesNote": "Tí o bá tẹ «Ó ti parí» lórí ọ̀kan nínú wọn, àwọn tó kù ní ọjọ́ náà kò ní dé.",
   "summary": "{t}, {r}",
   "privacy": "Orí fóònù rẹ nìkan ni a ti ń ṣètò àwọn ìrántí, kò sì sí nǹkan kan nípa wọn tó ń dé ọ̀dọ̀ wa."
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Awọn akoko irun oṣù",
+  "prev": "Oṣù tó kọjá",
+  "next": "Oṣù tó ń bọ̀",
+  "thisMonth": "Oṣù yìí",
+  "colDate": "Ọjọ́",
+  "colHijri": "Hijra",
+  "share": "Pín àtẹ àkókò",
+  "shareTitle": "Awọn akoko irun — {m}"
  }
 }

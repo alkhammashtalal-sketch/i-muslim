@@ -3423,5 +3423,15 @@
   "timesNote": "Kapag pinindot mo ang «Tapos na» sa isa sa mga ito, hindi na darating ang iba sa araw na iyon.",
   "summary": "{t}, {r}",
   "privacy": "Sa telepono mo lang itinatakda ang mga paalala, at walang anuman tungkol dito ang nakararating sa amin."
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Mga oras ng ṣalāh sa buwan",
+  "prev": "Nakaraang buwan",
+  "next": "Susunod na buwan",
+  "thisMonth": "Ngayong buwan",
+  "colDate": "Petsa",
+  "colHijri": "Petsang Hijri",
+  "share": "Ibahagi ang talaorasan",
+  "shareTitle": "Mga oras ng ṣalāh — {m}"
  }
 }

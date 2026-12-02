@@ -3372,5 +3372,15 @@
   "timesNote": "Ako na jednom od njih pritisnete «Gotovo», ostali tog dana ne dolaze.",
   "summary": "{t}, {r}",
   "privacy": "Podsjetnici se podešavaju samo na vašem telefonu, i ništa o njima ne stiže do nas."
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Namaska vremena za mjesec",
+  "prev": "Prethodni mjesec",
+  "next": "Sljedeći mjesec",
+  "thisMonth": "Ovaj mjesec",
+  "colDate": "Datum",
+  "colHijri": "Hidžretski",
+  "share": "Podijeli raspored",
+  "shareTitle": "Namaska vremena — {m}"
  }
 }
