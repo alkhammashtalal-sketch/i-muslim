@@ -1492,7 +1492,7 @@
   "iznik": "伊兹尼克",
   "kufic": "库法体",
   "stylePreview": "预览：{name}",
-  "count": "{n} 张卡片",
+  "count.other": "{n} 张卡片",
   "none": "请至少选择一个板块。",
   "saveAll": "全部保存",
   "share": "分享",

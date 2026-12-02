@@ -4,7 +4,7 @@
 // the daily order (round from the last to the first), also by a swipe either way (add-on 0072-add54) that follows the finger (Talal's decision of 26 Nov 23:03,
 // paging/usePageTurn.ts), and «كل الأسماء». The page stays for the widgets and links.
 import { showNamePart } from '../../../native/widget-links'
-import { useEffect, useRef, useState, type MouseEvent } from 'react'
+import { useEffect, useMemo, useRef, useState, type MouseEvent } from 'react'
 import { useI18n } from '../../../i18n'
 import { navigate } from '../../../quran/route'
 import { usePageTurn } from '../../../paging/usePageTurn'
@@ -96,6 +96,9 @@ export function NamePage() {
     on: !!shown,
   })
   const cur = ready ?? (turning ? held.current : null)
+  // The card's data, one object while the page is the same (add-on 0072-add273 §4): a new one at each render made the card's
+  // set of cards anew (NameCard's deck), and the cards sheet open over it started again with every render of this page.
+  const data = useMemo(() => (cur && !('error' in cur) && cur.d ? { ...cur.d, sunnah: cur.sunnah } : null), [cur])
   // The names either side asked for ahead, once this one is drawn and the page is idle, so a turn finds them here.
   useEffect(() => {
     const d = ready && !('error' in ready) ? ready.d : null
@@ -126,7 +129,7 @@ export function NamePage() {
       ) : (
         <div className="pg-view">
           <div className="nd-page pg-turn" data-testid="name-page" data-n={cur.d.entry.n} ref={pageRef}>
-            <NameCard mode="page" day={cur.today} parts={cur.parts} data={{ ...cur.d, sunnah: cur.sunnah }} />
+            <NameCard mode="page" day={cur.today} parts={cur.parts} data={data ?? { ...cur.d, sunnah: cur.sunnah }} />
             <NameShareSheet open={sharing} onClose={closeShare} entry={cur.d.entry} parts={cur.parts} day={cur.today} />
           </div>
         </div>

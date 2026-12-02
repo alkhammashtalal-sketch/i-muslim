@@ -121,8 +121,10 @@ function keep(key: string, v: string) {
 /** The designs a set is drawn in when the chosen one cannot hold a section (the last resort, add-on 0072-add163 §٤),
  *  their faces loaded with the sheet. */
 const FALLBACK: Style[] = ['manuscript', 'paper', 'geometry']
-/** The designs not offered in the square (decision 72, the review of add-on 0072-add171): their windows, the arch and the
- *  lobed oval at their cover's composition, hold no set there, so choosing one gave «المخطوطة» every time. */
+/** The designs that do not suit the square (decision 72, the review of add-on 0072-add171): their windows, the arch and
+ *  the lobed oval at their cover's composition, hold no set there. Still shown and chosen there, with their line «لا يسع
+ *  هذه المجموعة» (add-on 0072-add273 §4: every approved design in every size, none taken away); chosen, the set is drawn
+ *  in the last resort, with the line that says so. */
 const NOT_SQUARE: Style[] = ['zellige', 'iznik', 'iznik2']
 /** The designs measured first for their swatch's line: the six whose text cards are their cover's window (decision 72). */
 const WINDOWS: Style[] = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2']
@@ -301,12 +303,16 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     if (!deck || fontsFor !== deck || !kitReady || !chosen.length) return none
     // the last resort only (add-on 0072-add163 §٤): every design holds the sets the app makes at the comfortable sizes;
     // a text another last resort holds whole is drawn there whole (decision 83, model.ts drawnIn)
-    return drawnIn(chosen, style, FALLBACK, (st) => measureFor(deck, shape, st, opt))
+    const measure = (st: Style) => measureFor(deck, shape, st, opt)
+    // a design that does not suit the square (decision 72): the set in the last resort, every section said
+    if (shape === 'square' && NOT_SQUARE.includes(style)) return { drawn: drawnIn(chosen, FALLBACK[0], FALLBACK, measure).drawn, unfit: chosen.map((x) => x.id) }
+    return drawnIn(chosen, style, FALLBACK, measure)
   }, [deck, fontsFor, kitReady, shape, style, opt, chosen])
   const pages = useMemo(() => (deck && fontsFor === deck && kitReady && chosen.length ? layoutFor(deck, shape, chosen, drawn, opt) : []), [deck, fontsFor, kitReady, shape, chosen, drawn, opt])
-  // The designs offered at this shape (decision 72: not «زليج» and «إزنيق» in the square). A design chosen at another
-  // shape and not offered here is kept for the next set; its cards are drawn in «المخطوطة» with the line, as ever.
-  const offered = useMemo(() => (shape === 'square' ? STYLES.filter((st) => !NOT_SQUARE.includes(st)) : STYLES), [shape])
+  // Every approved design at every shape (add-on 0072-add273 §4; the square left out «زليج» and the two «إزنيق», decision
+  // 72): one that does not suit this shape is shown with its line, and chosen, the set is drawn in the last resort with
+  // the line that says so.
+  const offered = STYLES
   const picked = offered.includes(style) ? style : drawn
   // The designs whose frame does not hold this set at this shape and size (decision 72): said on each one's swatch
   // before it is chosen («لا يسع هذه المجموعة»), measured after the fan's own cards, one design at a time (its faces loaded
@@ -321,7 +327,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     if (!open || !deck || fontsFor !== deck || !fitKey || !previewIn) return
     let alive = true
     const out: Style[] = []
-    const todo = [...WINDOWS, ...offered.filter((st) => !WINDOWS.includes(st))].filter((st) => offered.includes(st))
+    const todo = [...WINDOWS, ...offered.filter((st) => !WINDOWS.includes(st))].filter((st) => !(shape === 'square' && NOT_SQUARE.includes(st)))
     void (async () => {
       for (const [k, st] of todo.entries()) {
         // one design, then one section, at a time, each when the fan is calm (add-on 0072-add253 §1.4: measured at once,
@@ -349,6 +355,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   }, [open, deck, fontsFor, fitKey, previewIn, shape, offered, chosen, opt])
   const unfitStyles = new Set<Style>(noFit?.key === fitKey && noFit.deck === deck ? noFit.styles : [])
   if (unfit.length) unfitStyles.add(style)
+  if (shape === 'square') for (const st of NOT_SQUARE) unfitStyles.add(st)
   const posts = useMemo(() => postRanges(pages), [pages])
   // the video's clips: 20 cards of 3 s to a clip of 60 s at most (./video/timeline.ts clipRanges, its unit test holds
   // this count; not imported, so the video's code stays in its own chunk, loaded when the button is pressed)
@@ -671,7 +678,8 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
           )}
         </div>
         <p className="cd-count" role="status" data-testid="cards-count">
-          {chosen.length ? countLine(lang, pages.length, new Intl.NumberFormat(numberLocale(lang)).format(pages.length)) : s.none}
+          {/* never «٠ كرت» while the chosen design's faces load (add-on 0072-add273 §4): «تُصنع الكروت…» until laid out */}
+          {!chosen.length ? s.none : pages.length ? countLine(lang, pages.length, nf.format(pages.length)) : s.making}
         </p>
         {/* Over 20 cards a post (add-on 0072-add162 §2): the posts it is made as, each its cover and closing card;
             «احفظ الكل» saves them all. A story is posted card by card: one run. */}

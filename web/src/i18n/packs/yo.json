@@ -1600,7 +1600,7 @@
   "iznik": "Iznik",
   "kufic": "Kufi",
   "stylePreview": "Awotẹlẹ: {name}",
-  "count": "Kaadi {n}",
+  "count.other": "Kaadi {n}",
   "none": "Ẹ yan abala kan o kere tan.",
   "saveAll": "Fi gbogbo rẹ pamọ",
   "share": "Pin",
