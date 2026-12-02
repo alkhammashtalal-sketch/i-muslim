@@ -86,7 +86,8 @@ async function textInk(page: Page) {
         bottom = y
         break
       }
-  return { top: top / scale, bottom: bottom / scale, height: png.height / scale }
+  // `foot`: from the ink's last row to the box's foot; `mid`: the ink's middle from the field's top
+  return { top: top / scale, bottom: bottom / scale, foot: (png.height - bottom - 1) / scale, height: png.height / scale, mid: (top + bottom + 1) / 2 / scale }
 }
 
 /** The round buttons of the box, in their order on the screen, with the bounding box of each icon's ink. */
@@ -149,14 +150,29 @@ for (const lang of ['ar', 'en', 'ur'] as L[])
         const lh = await box.evaluate((e) => parseFloat(getComputedStyle(e).lineHeight))
         const lines = Math.round((ink.bottom - ink.top) / lh + 0.4)
         const gaps = bs.slice(1).map((b, k) => b.box.x - (bs[k].box.x + bs[k].box.width))
-        report[tag] = { ink, lines, gaps, icons: bs.map((b) => ({ name: b.name, dx: +b.ink.cx.toFixed(2), dy: +b.ink.cy.toFixed(2) })) }
+        report[tag] = { ink, lines, stacked: await page.locator('.ask-card form').evaluate((f) => f.classList.contains('is-stacked')), gaps, icons: bs.map((b) => ({ name: b.name, dx: +b.ink.cx.toFixed(2), dy: +b.ink.cy.toFixed(2) })) }
         if (LOOK) return
         expect(ink.top, 'text ink found').toBeGreaterThanOrEqual(0)
         // never touching the capsule's top or foot
         expect(ink.top).toBeGreaterThanOrEqual(8)
         expect(ink.height - ink.bottom).toBeGreaterThanOrEqual(8)
-        // one line: in the middle (the ink's own middle; Arabic's dots and tails make it lean by a few px at most)
-        if (lines <= 1) expect(Math.abs((ink.top + ink.bottom) / 2 - ink.height / 2)).toBeLessThanOrEqual(4)
+        // one line: its ink in the middle of the field (|top − foot| ≤ 1 px), and, in the one-row capsule, on the
+        // buttons' centre line
+        const stacked = await page.locator('.ask-card form').evaluate((f) => f.classList.contains('is-stacked'))
+        if (lines <= 1) {
+          expect(Math.abs(ink.top - ink.foot), `ink top ${ink.top} foot ${ink.foot}`).toBeLessThanOrEqual(1)
+          if (!stacked) {
+            // the buttons' centres from the field's top, in one reading of the page
+            const centres = await page.locator('.ask-card form').evaluate((f) => {
+              const top = f.querySelector('textarea')!.getBoundingClientRect().top
+              return [...f.querySelectorAll('.voice-toggle, .mic-btn, .ask-now.send')].map((b) => {
+                const r = b.getBoundingClientRect()
+                return r.top + r.height / 2 - top
+              })
+            })
+            for (const c of centres) expect(Math.abs(ink.mid - c), `centre line ${ink.mid} / ${c}`).toBeLessThanOrEqual(1)
+          }
+        }
         // the round buttons (three where the browser can record, the mic hidden where it cannot) at one gap, as circles
         expect(bs.length).toBeGreaterThanOrEqual(2)
         for (const g of gaps) expect(Math.abs(g - gaps[0])).toBeLessThanOrEqual(1)

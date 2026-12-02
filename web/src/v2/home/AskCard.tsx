@@ -6,6 +6,8 @@ import { VoiceChat } from '../../voice/VoiceChat'
 import { HOME } from './strings'
 import { Rose } from '../../components/Ornaments'
 
+/** The field's end padding in the one-row capsule (mihrab.css `.mh-ask textarea`), apart from the buttons. */
+const INLINE_END = 4
 const MAX = 500
 
 function IconArrow() {
@@ -64,48 +66,52 @@ export function AskCard({
     return () => window.clearInterval(id)
   }, [value, reduced, list.length])
 
-  // The box is as tall as its text, and while empty as tall as the longest suggestion that turns in it: a placeholder
-  // does not count in scrollHeight, so on build 16 «What are the pillars of faith?» was cut on its second line in a
-  // one-line box (0069-add4), and sizing to the one shown would make the box jump every 4 seconds. Measured with each
-  // suggestion as the value for a moment, then emptied again (no input event, so React's state is untouched).
-  // The suggestion shown sits in the middle of that box (add-on 0072-add271, go.md §3: a one-line suggestion in a box
-  // sized for a two-line one sat at its top), by a top padding of half the difference; a typed question starts at the top.
+  // The box is as tall as the text it shows: the question typed, or the suggestion shown as the placeholder (a placeholder
+  // does not count in scrollHeight, so it is measured as the value for a moment, then emptied again: no input event, so
+  // React's state is untouched; on build 16 «What are the pillars of faith?» was cut on its second line in a one-line
+  // box, 0069-add4). Add-on 0072-add271 (go.md §3, the coordinator's fix): the layout follows that same text, never the
+  // longest suggestion: on one line beside the buttons it stays one row, its ink in the capsule's middle (the font's own
+  // ink, from the canvas, against its line box: Arabic's dots and tails sit it off the line's centre by a pixel or two);
+  // only a text that wraps beside the buttons takes the capsule's width with the buttons under it, and the box grows.
   const shown = list[i % list.length] ?? ''
   const fit = useCallback(() => {
     const el = ref.current
     if (!el) return
     el.style.height = 'auto'
     el.style.paddingTop = ''
-    let h = el.scrollHeight
+    el.style.paddingBottom = ''
     const empty = !el.value
-    let own = 0
-    if (empty) {
-      const ph = shown || t.placeholder
-      for (const text of [...list, t.placeholder]) {
-        el.value = text
-        h = Math.max(h, el.scrollHeight)
-        if (text === ph) own = el.scrollHeight
-      }
-      el.value = ''
-    }
-    // a typed question scrolls past 140 px; a suggestion, shown as the placeholder, cannot scroll, so the empty box
-    // holds the longest whole (the default look's narrower frame at 320 px needs ~200 in English, v2-0070-fit)
+    const text = el.value || shown || t.placeholder
+    if (empty) el.value = text
+    const cs = getComputedStyle(el)
+    const ctx = document.createElement('canvas').getContext('2d')
+    if (ctx) ctx.font = cs.font
+    // beside the buttons, or under them: the text's widest line against the room the row leaves it
     const form = el.form
     const actions = form?.querySelector<HTMLElement>('.ask-actions')
-    if (form && actions) {
-      const cs = getComputedStyle(el)
-      const ctx = document.createElement('canvas').getContext('2d')
-      if (ctx) {
-        ctx.font = cs.font
-        const wide = Math.max(...[...list, t.placeholder].map((x) => ctx.measureText(x).width))
-        const room = form.clientWidth - actions.offsetWidth - parseFloat(cs.paddingInlineStart) - parseFloat(cs.paddingInlineEnd)
-        setStacked(wide > room)
-      }
+    if (form && actions && ctx) {
+      const wide = Math.max(...text.split('\n').map((x) => ctx.measureText(x).width))
+      const room = form.clientWidth - actions.offsetWidth - parseFloat(cs.paddingInlineStart) - INLINE_END
+      setStacked(wide > room)
     }
+    const h = el.scrollHeight
+    if (empty) el.value = ''
+    // a typed question scrolls past 140 px; a suggestion, shown as the placeholder, cannot scroll, so it is held whole
     const box = Math.min(h, empty ? 260 : 140)
     el.style.height = `${box}px`
-    if (empty && own && own < box) el.style.paddingTop = `${parseFloat(getComputedStyle(el).paddingTop) + (box - own) / 2}px`
-  }, [list, t.placeholder, shown])
+    // one line: its ink at the line's middle, by moving the text within the same height
+    const pt = parseFloat(cs.paddingTop)
+    const pb = parseFloat(cs.paddingBottom)
+    const lh = parseFloat(cs.lineHeight)
+    const m = ctx?.measureText(text.split('\n')[0])
+    if (m && lh && Math.round((h - pt - pb) / lh) <= 1 && m.fontBoundingBoxAscent !== undefined) {
+      const base = (lh - (m.fontBoundingBoxAscent + m.fontBoundingBoxDescent)) / 2 + m.fontBoundingBoxAscent
+      const off = (base - m.actualBoundingBoxAscent + base + m.actualBoundingBoxDescent) / 2 - lh / 2
+      const k = Math.max(-pt + 2, Math.min(pb - 2, off))
+      el.style.paddingTop = `${pt - k}px`
+      el.style.paddingBottom = `${pb + k}px`
+    }
+  }, [t.placeholder, shown])
   useLayoutEffect(fit, [fit, value])
   // Again when the width changes (rotation), when the text size changes (--phone-scale and the size classes on the root,
   // src/text-size.ts) and once the fonts are in.
