@@ -8,6 +8,7 @@ import { IcBook, IcCalendar, IcChevron, IcClock, IcMosque, IcQibla, IcStar, IcTa
 import { useDayLine } from './day-clock'
 import { usePlaceName } from './place'
 import { prayerState } from './prayer-state'
+import { nowShortText } from './prayer-now-text'
 import { openToday } from './Screen'
 import { TODAY } from './strings-today'
 import { mawaqifShown } from './mawaqif/mawaqif-shown'
@@ -58,13 +59,17 @@ export function NextPrayerLine() {
     )
   const at = timeOf(state.next.at, lang, place.timeZone)
   const when = fill(s.inDuration, { d: duration(state.next.at.getTime() - now.getTime(), lang, s) })
+  // The prayer whose time is current, or the wait (add-on 0072-add271 §4), in the sub-line before the place.
+  const nowText = nowShortText(state.now, lang, place.timeZone)
+  const sub = [when, nowText, placeName].filter(Boolean).join(' · ')
   return (
     <a
       className="dt-nextline"
       href={TODAY_PATHS.times}
       onClick={go(TODAY_PATHS.times)}
       // Every word shown is in the name, the place too (WCAG 2.5.3 «Label in Name»: Voice Control says what it sees).
-      aria-label={fill(s.nextLineLabel, { prayer: `${s.prayers[state.next.name]} ${at}`, when: placeName ? `${when} · ${placeName}` : when })}
+      aria-label={fill(s.nextLineLabel, { prayer: `${s.prayers[state.next.name]} ${at}`, when: sub })}
+      data-period={state.now.period}
     >
       <span className="dt-nextline-ic">
         <IcClock size={20} />
@@ -74,10 +79,7 @@ export function NextPrayerLine() {
           {s.prayers[state.next.name]} {at}
         </span>{' '}
         {/* a space between the two lines (both blocks, so nothing on the screen): read as two words, not «AMin» */}
-        <span className="dt-nextline-sub">
-          {when}
-          {placeName ? ` · ${placeName}` : ''}
-        </span>
+        <span className="dt-nextline-sub">{sub}</span>
       </span>
       <IcChevron />
     </a>

@@ -25,7 +25,8 @@ export function leftText(ms: number, lang: string): string {
   return `${h}:${m}`
 }
 
-export function PrayerCard({ today, next, now, timeZone, testId }: { today: DayTimes; next: { name: Five; at: Date }; now: Date; timeZone: string; testId?: string }) {
+/** `nowText` (add-on 0072-add271 §4): the prayer whose time is current, or the wait, as the home's line writes it. */
+export function PrayerCard({ today, next, now, timeZone, nowText, testId }: { today: DayTimes; next: { name: Five; at: Date }; now: Date; timeZone: string; nowText?: string; testId?: string }) {
   const { lang } = useI18n()
   const s = TODAY[lang]
   const w = WIDGET_STRINGS[lang]
@@ -33,7 +34,7 @@ export function PrayerCard({ today, next, now, timeZone, testId }: { today: DayT
   const at = timeOf(next.at, lang, timeZone)
   const left = leftText(next.at.getTime() - now.getTime(), lang)
   const rawatib = sunanLine(next.name, lang, friday)
-  const label = [w.nextPrayer, `${s.prayers[next.name]} ${at}`, `${w.remaining} ${left}`, rawatib?.spoken].filter(Boolean).join('، ')
+  const label = [nowText, w.nextPrayer, `${s.prayers[next.name]} ${at}`, `${w.remaining} ${left}`, rawatib?.spoken].filter(Boolean).join('، ')
   return (
     <a
       className="wc wc-prayer"
@@ -61,6 +62,12 @@ export function PrayerCard({ today, next, now, timeZone, testId }: { today: DayT
             </span>
             <span className="wc-prayer-name">{s.prayers[next.name]}</span>
             <span className="wc-prayer-at">{at}</span>
+            {nowText && (
+              // Its style here, as the label's above: the first screen's style sheet keeps its budget (add-on 0072-add160 §ب12).
+              <span className="wc-skyline" style={{ marginTop: 4, fontWeight: 500 }} data-testid="wc-prayer-now">
+                {nowText}
+              </span>
+            )}
           </span>
           <span className="wc-prayer-left">
             <span className="wc-prayer-count">{left}</span>
