@@ -89,7 +89,8 @@ describe('§1 every path rings Fajr with a Fajr file', () => {
     const base = { prayer: 'fajr' as Prayer, muezzin: 'doha' as const, lang: 'ar', os: 'ios' as const, ready: both, own: true }
     expect(entrySound({ ...base, mode: 'short', caps: { alarm: {} } }).sound).toBe(IOS['adhan-fajr-short'])
     expect(entrySound({ ...base, mode: 'full', caps: { alarm: {} } })).toEqual({ sound: IOS['adhan-fajr-short'], plays: 'short' })
-    expect(entrySound({ ...base, mode: 'full', caps: { alarm: { fajr: true } } })).toEqual({ alarm: true, plays: 'full' })
+    // add273 §1: the alarm adds the whole adhan; the notification still rings the Fajr clip (build 34 rang nothing).
+    expect(entrySound({ ...base, mode: 'full', caps: { alarm: { fajr: true } } })).toEqual({ sound: IOS['adhan-fajr-short'], alarm: true, plays: 'full' })
   })
   it('the adhan’s alarm (AlarmKit) and «منبّه الفجر»: the Fajr adhan whole', () => {
     expect(alarmPrayers(ADHAN_DEFAULTS, ['fajr', 'dhuhr'], both)).toEqual([

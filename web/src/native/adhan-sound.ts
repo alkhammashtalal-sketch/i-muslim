@@ -47,7 +47,7 @@ export function muezzinsFor(m: SoundManifest, p: Prayer, os: 'ios' | 'android', 
 export type Caps = { alarm: Partial<Record<Prayer, boolean>> }
 
 export type EntrySound = {
-  /** iOS: the notification's sound file name ('default' for the system's); absent: no sound. */
+  /** iOS: the notification's sound file name ('default' for the system's); absent: no sound (only «صامت» chooses that). */
   sound?: string
   /** Android: the channel's id. */
   channelId?: string
@@ -89,9 +89,16 @@ export function entrySound(o: { prayer: Prayer; mode: AdhanMode; muezzin: Muezzi
       const c = channel(prayerChannel(prayer, `short-${z}`))
       return c ? { ...c, plays: 'short' } : { ...legacy('adhan'), plays: 'short' }
     }
-    case 'full':
-      if (o.caps.alarm[prayer]) return os === 'ios' ? { alarm: true, plays: 'full' } : { alarm: true, plays: 'full' }
-      return { ...entrySound({ ...o, mode: 'short' }), plays: 'short' }
+    case 'full': {
+      // The notification always carries the prayer's clip on the iPhone (add-on 0072-add273 §1): build 34 scheduled the
+      // full adhan's notification with no sound at all and left the adhan to an AlarmKit alarm whose 140–342 s file was
+      // never heard on a phone (and which skips Fajr while «منبّه الفجر» is on), so the prayer came in silent. The clip
+      // (< 30 s, Apple's limit for a notification sound) rings with it; the alarm, where AlarmKit allows it, adds the
+      // whole adhan. Android keeps its adhan service, which shows its own notification.
+      const clip = entrySound({ ...o, mode: 'short' })
+      if (o.caps.alarm[prayer]) return os === 'ios' ? { ...(clip.sound ? { sound: clip.sound } : {}), alarm: true, plays: 'full' } : { alarm: true, plays: 'full' }
+      return { ...clip, plays: 'short' }
+    }
     case 'spoken': {
       const file = ready[spokenId(prayer, o.lang)]
       if (!file) return { ...entrySound({ ...o, mode: 'calm' }), plays: 'calm' }

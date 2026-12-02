@@ -1,0 +1,80 @@
+{
+ "file": "adhan-fajr-full--daghriri.m4a",
+ "what": "his full Fajr adhan as served by i-muslim-next /sounds (manifest entry adhan-fajr-full--daghriri)",
+ "sha256": "1f70a546f8758fb5b60adba207dc6d33533bfaf3d66a44b582bef8ae13b08092",
+ "model": "openai-whisper large-v3-turbo, Arabic, temperature 0, no prompt, no conditioning, word timestamps; input decoded by afconvert to 16 kHz mono LEI16 (add-on 0072-add273 §0)",
+ "seconds": 193.86,
+ "text": "الله أكبر الله أكبر الله أكبر الله أكبر أشهد أن لا إله إلا الله أشهد أن لا إله إلا الله أشهد أن محمد رسول الله أشهد أن محمد رسول الله حي على الصنام حيا على الصلاة حيا على الفلاح حي على الفلاح أصلاة خير من النوم الصلاة خير من النوم الله أكبر الله أكبر لا إله إلا الله",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.46,
+   "text": "الله أكبر الله أكبر"
+  },
+  {
+   "start": 12.98,
+   "end": 18.38,
+   "text": "الله أكبر الله أكبر"
+  },
+  {
+   "start": 20.86,
+   "end": 28.46,
+   "text": "أشهد أن لا إله إلا الله"
+  },
+  {
+   "start": 39.46,
+   "end": 46.38,
+   "text": "أشهد أن لا إله إلا الله"
+  },
+  {
+   "start": 62.78,
+   "end": 69.36,
+   "text": "أشهد أن محمد رسول الله"
+  },
+  {
+   "start": 77.14,
+   "end": 83.48,
+   "text": "أشهد أن محمد رسول الله"
+  },
+  {
+   "start": 93.84,
+   "end": 98.78,
+   "text": "حي على الصنام"
+  },
+  {
+   "start": 115.5,
+   "end": 122.54,
+   "text": "حيا على الصلاة"
+  },
+  {
+   "start": 130.74,
+   "end": 137.06,
+   "text": "حيا على الفلاح"
+  },
+  {
+   "start": 142.2,
+   "end": 151.52,
+   "text": "حي على الفلاح"
+  },
+  {
+   "start": 157.78,
+   "end": 164.32,
+   "text": "أصلاة خير من النوم"
+  },
+  {
+   "start": 170.74,
+   "end": 176.36,
+   "text": "الصلاة خير من النوم"
+  },
+  {
+   "start": 178.78,
+   "end": 184.02,
+   "text": "الله أكبر الله أكبر"
+  },
+  {
+   "start": 184.02,
+   "end": 191.24,
+   "text": "لا إله إلا الله"
+  }
+ ]
+}

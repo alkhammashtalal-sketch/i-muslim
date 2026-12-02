@@ -177,7 +177,10 @@ describe('what each choice rings with (adhan-sound.ts)', () => {
     expect(o({ mode: 'short', muezzin: 'egypt', ready: READIES.doha })).toEqual({ sound: READIES.doha['adhan-short'], plays: 'short' })
     expect(o({ mode: 'spoken' })).toEqual({ sound: 'muslim-calm.caf', plays: 'calm' })
     expect(o({ mode: 'full', ready: READIES.doha })).toEqual({ sound: READIES.doha['adhan-short'], plays: 'short' })
-    expect(o({ mode: 'full', caps: { alarm: { dhuhr: true } } })).toEqual({ alarm: true, plays: 'full' })
+    // add273 §1: with the alarm the iPhone's notification still rings (the clip, here none on the phone: the system's).
+    expect(o({ mode: 'full', caps: { alarm: { dhuhr: true } } })).toEqual({ sound: 'default', alarm: true, plays: 'full' })
+    expect(o({ mode: 'full', ready: READIES.doha, caps: { alarm: { dhuhr: true } } })).toEqual({ sound: READIES.doha['adhan-short'], alarm: true, plays: 'full' })
+    expect(o({ os: 'android', mode: 'full', caps: { alarm: { dhuhr: true } } })).toEqual({ alarm: true, plays: 'full' })
   })
   it('Android: the old channels for what the old setting had; a prayer’s own channel for the new kinds once made', () => {
     const r = READIES.android

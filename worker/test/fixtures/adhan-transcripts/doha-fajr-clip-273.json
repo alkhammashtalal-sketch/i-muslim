@@ -1,0 +1,27 @@
+{
+ "file": "muslim-adhan-fajr-short-8c660457408b.caf",
+ "what": "the Fajr clip carried in build 34 (App.app root)",
+ "sha256": "8c660457408b55a77cd9e9e0699759ccac7d025ab1473e6df36dad6a4eeed712",
+ "model": "openai-whisper large-v3-turbo, Arabic, temperature 0, no prompt, no conditioning, word timestamps; input decoded by afconvert to 16 kHz mono LEI16 (add-on 0072-add273 §0)",
+ "seconds": 23.78,
+ "text": "الصلاة خير من النوم",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 9.22,
+   "text": "الصلاة خير من النوم"
+  }
+ ],
+ "halves": [
+  {
+   "start": 0.0,
+   "end": 7.74,
+   "text": "الصلاة خير من النوم"
+  },
+  {
+   "start": 13.38,
+   "end": 20.0,
+   "text": "الصلاة خير من النوم"
+  }
+ ]
+}

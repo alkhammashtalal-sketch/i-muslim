@@ -9,7 +9,7 @@ import { num } from '../v2/daily/format'
 import { stopAdhan, useAdhan } from '../v2/daily/adhan-player'
 import { EMPTY_MANIFEST, usable, type SoundChoice, type SoundManifest } from './alert-sounds'
 import type { DeviceVoice } from './alert-sounds-device'
-import { ADHAN_MODES, DEFAULT_MUEZZIN, FULL_ONLY, IQAMA_MINUTES, loadAdhanPrefs, modeFor, muezzinFor, PRAYERS, VOLUME_STEPS, withMode, withMuezzin, type AdhanMode, type AdhanPrefs, type Muezzin, type Prayer } from './adhan-prefs'
+import { ADHAN_MODES, DEFAULT_MUEZZIN, FULL_ONLY, IQAMA_MINUTES, loadAdhanPrefs, modeFor, MUEZZINS, muezzinFor, PRAYERS, VOLUME_STEPS, withMode, withMuezzin, type AdhanMode, type AdhanPrefs, type Muezzin, type Prayer } from './adhan-prefs'
 import { alarmId, fullId, muezzinsFor, shortId } from './adhan-sound'
 import { ADHAN_TEXT, prayerName } from './adhan-strings'
 import { MUEZZIN_INFO, muezzinName } from './muezzins'
@@ -29,6 +29,37 @@ export function offeredModes(m: SoundManifest, prayer: Prayer, os: 'ios' | 'andr
   const z = muezzinsFor(m, prayer, os)
   return ADHAN_MODES.filter((x) => (x === 'full' ? z.some((y) => usable(m, fullId(prayer, y), os)) : x === 'short' ? z.some((y) => usable(m, shortId(prayer, y), os)) : true))
 }
+
+/** The muezzins offered for the five prayers at once, at the top of the adhan settings (add-on 0072-add273 §1, Talal 2 Dec
+ *  15:30: «ما في أي اختيار لأي مؤذن آخر»). In build 34 the choice was only inside a prayer's closed row, and only while
+ *  that prayer's sound was «الأذان كاملًا» or «مطلع الأذان» (so never under «صوت النظام», the default). Here: whoever
+ *  can ring every prayer in its own mode (a full-only muezzin while all five are «الأذان كاملًا»), Fajr by his own Fajr
+ *  recording. Pure: worker/test/adhan-273.test.ts. */
+export function allMuezzins(m: SoundManifest, prefs: AdhanPrefs, legacy: SoundChoice, os: 'ios' | 'android'): Muezzin[] {
+  return MUEZZINS.filter((z) => PRAYERS.every((p) => muezzinsFor(m, p, os, modeFor(prefs, p, legacy) === 'full' ? 'full' : 'short').includes(z)))
+}
+
+/** The muezzin the five share, or null when they differ (no row is marked then). */
+export function sharedMuezzin(prefs: AdhanPrefs): Muezzin | null {
+  const zs = new Set(PRAYERS.map((p) => muezzinFor(prefs, p)))
+  return zs.size === 1 ? [...zs][0] : null
+}
+
+/** A muezzin picked at the top: his for the five prayers; and a prayer still on «صوت النظام» takes his opening clip
+ *  («مطلع الأذان», under 30 s), since picking a voice means wanting to hear it (add-on 0072-add273 §1, the
+ *  coordinator's direction). The calm tone, the spoken reminder, vibrate and silent stay as chosen. */
+export function withMuezzinAll(prefs: AdhanPrefs, legacy: SoundChoice, z: Muezzin): AdhanPrefs {
+  let next = prefs
+  for (const p of PRAYERS) {
+    next = withMuezzin(next, p, z)
+    if (modeFor(next, p, legacy) === 'system') next = withMode(next, p, 'short')
+  }
+  return next
+}
+
+/** What his Fajr «استمع» plays: his Fajr clip, «الصلاة خير من النوم» twice (add-on 0072-add267 §1), or his full Fajr
+ *  adhan when he has no clip (a full-only muezzin); never another voice's or the regular adhan's. */
+export const fajrListenMode = (m: SoundManifest, z: Muezzin, os: 'ios' | 'android'): 'short' | 'full' => (usable(m, shortId('fajr', z), os) ? 'short' : 'full')
 
 /** A mode's name in a prayer's row: Fajr's short clip is «مطلع أذان الفجر», since it carries «الصلاة خير من النوم»
  *  (add-on 0072-add267 §1, Talal 1 Dec 03:03); every other row keeps «مطلع الأذان». */
@@ -302,6 +333,10 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
     )
   }
 
+  const all = allMuezzins(m, prefs, legacy, nos)
+  const shared = sharedMuezzin(prefs)
+  const fajrZ = muezzinFor(prefs, 'fajr')
+  const onFull = playing?.prayer === `${keyOf('fajr', 'full')}-${fajrZ}` && playing.status !== 'error'
   const pct = (v: number) => new Intl.NumberFormat(numberLocale(lang), { style: 'percent' }).format(v)
   return (
     <div className="v2-set-group adhan-settings" data-testid="adhan-settings">
@@ -336,6 +371,60 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
               {tryMsg}
             </p>
           )}
+        </>
+      )}
+      {all.length > 1 && (
+        <>
+          <div className="row">
+            <span className="row-label" id="adhan-muezzin-all">
+              {t.muezzin}
+            </span>
+          </div>
+          {/* The muezzin for the five prayers (add-on 0072-add273 §1), whatever each prayer's sound: his opening and his
+              Fajr (with «الصلاة خير من النوم») each have their own «استمع»; a prayer's row below can still differ. */}
+          <div className="sound-rows" role="radiogroup" aria-labelledby="adhan-muezzin-all" data-testid="adhan-muezzins">
+            {all.map((y: Muezzin) => {
+              const name = muezzinName(y, lang) ?? t.places[y as 'doha' | 'egypt']
+              const info = MUEZZIN_INFO[y]
+              const fm = fajrListenMode(m, y, nos)
+              const fajrLabel = fm === 'short' ? t.fajrShort : prayerName(lang, 'fajr')
+              const k1 = `${keyOf('dhuhr', 'short')}-${y}`
+              const k2 = `${keyOf('fajr', fm)}-${y}`
+              const on1 = playing?.prayer === k1 && playing.status !== 'error'
+              const on2 = playing?.prayer === k2 && playing.status !== 'error'
+              return (
+                <div key={y} className="sound-row">
+                  <button type="button" role="radio" className="sound-pick muezzin-pick" aria-checked={shared === y} data-testid={`adhan-muezzin-${y}`} onClick={() => void apply(withMuezzinAll(prefs, legacy, y))}>
+                    <span className="rd-avatar is-small" aria-hidden="true" data-initial={name.trim().replace(/^ال/, '').charAt(0)} />
+                    <span className="muezzin-text">
+                      <span className="muezzin-name">{name}</span>
+                      {info && <span className="muezzin-sub">{t.mosques[info.mosque]}</span>}
+                    </span>
+                  </button>
+                  <span className="muezzin-text">
+                    <button type="button" className="text-link sound-listen" aria-pressed={on1} aria-label={`${on1 ? t.stopPreview : t.preview}: ${name}`} data-testid={`adhan-muezzin-${y}-listen`} onClick={() => void previewMuezzin('dhuhr', 'short', y)}>
+                      {on1 ? t.stopPreview : t.preview}
+                    </button>
+                    <button type="button" className="text-link sound-listen" aria-pressed={on2} aria-label={`${on2 ? t.stopPreview : t.preview}: ${name} · ${fajrLabel}`} data-testid={`adhan-muezzin-${y}-fajr`} onClick={() => void previewMuezzin('fajr', fm, y)}>
+                      {on2 ? t.stopPreview : fajrLabel}
+                    </button>
+                  </span>
+                </div>
+              )
+            })}
+          </div>
+          {/* The whole Fajr adhan of the chosen muezzin, reachable at once (add-on 0072-add273 §1): «الصلاة خير من
+              النوم» comes after «حي على الفلاح», about two minutes in (118.8 s in Doha's). */}
+          <div className="sound-rows" data-testid="adhan-fajr-full-row">
+            <div className="sound-row">
+              <span className="muezzin-text" id="adhan-fajr-full-label" style={{ flex: '1 1 auto', minHeight: 44, justifyContent: 'center' }}>
+                {`${prayerName(lang, 'fajr')}: ${t.modes.full}`}
+              </span>
+              <button type="button" className="text-link sound-listen" aria-pressed={onFull} aria-label={`${onFull ? t.stopPreview : t.preview}: ${prayerName(lang, 'fajr')}: ${t.modes.full}`} data-testid="adhan-fajr-full-listen" onClick={() => void previewMuezzin('fajr', 'full', fajrZ)}>
+                {onFull ? t.stopPreview : t.preview}
+              </button>
+            </div>
+          </div>
         </>
       )}
       {PRAYERS.map((p) => {

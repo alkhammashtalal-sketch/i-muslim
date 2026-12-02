@@ -1,0 +1,80 @@
+{
+ "file": "adhan-fajr-full--khoj.m4a",
+ "what": "his full Fajr adhan as served by i-muslim-next /sounds (manifest entry adhan-fajr-full--khoj)",
+ "sha256": "435bb29265619a6e2d8c097165cc09087e83888c273c8a1638b19589e771a6d5",
+ "model": "openai-whisper large-v3-turbo, Arabic, temperature 0, no prompt, no conditioning, word timestamps; input decoded by afconvert to 16 kHz mono LEI16 (add-on 0072-add273 §0)",
+ "seconds": 242.82,
+ "text": "الله أكبر الله أكبر الله أكبر الله أكبر اشهد على الله أشهد أن لا إله إلا الله أشهد أن محمد رسول الله أشهد أن محمد رسول الله حيال الصلاة حيال الصلاة حيا على الفلاح حيال الفلاح الصلاة خير من النوم الصلاة خير من النوم الله أكبر الله أكبر لا إله إلا الله",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 8.26,
+   "text": "الله أكبر الله أكبر"
+  },
+  {
+   "start": 8.26,
+   "end": 28.1,
+   "text": "الله أكبر الله أكبر"
+  },
+  {
+   "start": 37.22,
+   "end": 40.76,
+   "text": "اشهد على الله"
+  },
+  {
+   "start": 60.0,
+   "end": 67.02,
+   "text": "أشهد أن لا إله إلا الله"
+  },
+  {
+   "start": 79.32,
+   "end": 85.22,
+   "text": "أشهد أن محمد رسول الله"
+  },
+  {
+   "start": 98.8,
+   "end": 106.08,
+   "text": "أشهد أن محمد رسول الله"
+  },
+  {
+   "start": 119.8,
+   "end": 122.6,
+   "text": "حيال الصلاة"
+  },
+  {
+   "start": 135.96,
+   "end": 138.76,
+   "text": "حيال الصلاة"
+  },
+  {
+   "start": 150.74,
+   "end": 159.52,
+   "text": "حيا على الفلاح"
+  },
+  {
+   "start": 173.6,
+   "end": 176.4,
+   "text": "حيال الفلاح"
+  },
+  {
+   "start": 188.08,
+   "end": 193.2,
+   "text": "الصلاة خير من النوم"
+  },
+  {
+   "start": 204.82,
+   "end": 210.26,
+   "text": "الصلاة خير من النوم"
+  },
+  {
+   "start": 218.74,
+   "end": 226.84,
+   "text": "الله أكبر الله أكبر"
+  },
+  {
+   "start": 233.04,
+   "end": 238.34,
+   "text": "لا إله إلا الله"
+  }
+ ]
+}

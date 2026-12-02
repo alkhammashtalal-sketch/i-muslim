@@ -1,0 +1,32 @@
+{
+ "file": "muslim-adhan-short-6dee51f16e84.caf",
+ "what": "the regular Doha opening carried in build 34",
+ "sha256": "6dee51f16e842a12de033baca95585f93529dd44d1eee59bbc5f61dde8edab14",
+ "model": "openai-whisper large-v3-turbo, Arabic, temperature 0, no prompt, no conditioning, word timestamps; input decoded by afconvert to 16 kHz mono LEI16 (add-on 0072-add273 §0)",
+ "seconds": 19.85,
+ "text": "الله أكبر الله أكبر الله أكبر الله أكبر",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.94,
+   "text": "الله أكبر الله أكبر"
+  },
+  {
+   "start": 10.16,
+   "end": 17.6,
+   "text": "الله أكبر الله أكبر"
+  }
+ ],
+ "halves": [
+  {
+   "start": 0.0,
+   "end": 6.94,
+   "text": "الله أكبر الله أكبر"
+  },
+  {
+   "start": 11.0,
+   "end": 17.58,
+   "text": "الله أكبر الله أكبر"
+  }
+ ]
+}

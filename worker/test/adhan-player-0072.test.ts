@@ -42,7 +42,9 @@ describe('the full adhan of each prayer (add-on 0072-add24 §1)', () => {
   it('shown inside the app only, played only from a tap, giving way to any other sound', () => {
     const page = read('web/src/v2/daily/PrayerTimes.tsx')
     expect(page).toContain('if (!isNative()) return')
-    expect(page).toContain('onClick={() => toggleAdhan(n, adhanOf(n)!)}')
+    // add273 §1: the tap plays the chosen muezzin on the iPhone (playAdhan), else exactly as before (toggleAdhan).
+    expect(page).toContain('onClick={() => playAdhan(n, adhanOf(n)!)}')
+    expect(page).toContain('    toggleAdhan(n, path)\n  }')
     const player = read('web/src/v2/daily/adhan-player.ts')
     expect(player).toContain("window.addEventListener('recitation-start', giveWay)")
     expect(player).toContain("window.addEventListener('listen-start', giveWay)")

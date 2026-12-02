@@ -22,7 +22,8 @@ import { Privacy, Screen } from './Screen'
 import { PlaceSheet, usePlace, usePlaceName } from './place'
 import { adhanManifest, fullAdhanPath, stopAdhan, toggleAdhan, useAdhan } from './adhan-player'
 import { ADHAN_CREDIT, ALERT_TEXT } from '../../native/alert-strings'
-import { isNative } from '../../native/platform'
+import { isNative, platform } from '../../native/platform'
+import { isPrayer, loadAdhanPrefs, muezzinFor } from '../../native/adhan-prefs'
 import { SHEET_EVENT } from '../../native/adhan-sheet'
 import { writtenInLatin } from '../../../../shared/langs'
 import { LockCountdown } from '../../native/LockCountdown'
@@ -123,6 +124,22 @@ export function PrayerTimes() {
   }, [bells, place, method, prefs.asr, adjustKey, lang])
   const adhanOf = (n: string) => (adhans ? fullAdhanPath(adhans, n) : null)
   const anyAdhan = SIX.some((n) => adhanOf(n))
+  /** The prayer's own adhan inside the app. On the iPhone in the muezzin chosen in the settings (add-on 0072-add273 §1:
+   *  build 34 played the Doha recording here whoever was chosen), Fajr his Fajr adhan (sound-listen.ts, never another
+   *  prayer's file); with Doha, or where his recording cannot play, the Doha recording as before. */
+  const playAdhan = (n: string, path: string) => {
+    if (platform() === 'ios' && isPrayer(n)) {
+      const prefs = loadAdhanPrefs()
+      const z = muezzinFor(prefs, n)
+      if (z !== 'doha') {
+        void import('../../native/sound-listen')
+          .then((sl) => sl.listen(n, { kind: 'full', prayer: n, muezzin: z }, prefs.volume))
+          .then((ok) => !ok && toggleAdhan(n, path), () => toggleAdhan(n, path))
+        return
+      }
+    }
+    toggleAdhan(n, path)
+  }
   const toggleBell = async (n: Bell) => {
     const next = { ...push, bells: push.bells.includes(n) ? push.bells.filter((b) => b !== n) : [...push.bells, n] }
     const r = await applyAlerts(next, { place, method, asr: prefs.asr, adjust: prefs.adjust, lang })
@@ -204,7 +221,7 @@ export function PrayerTimes() {
                     aria-label={fill(playing?.prayer === n && playing.status !== 'error' ? al.stopAdhan : al.listenAdhan, { p: s.prayers[n] })}
                     aria-pressed={playing?.prayer === n && playing.status !== 'error'}
                     data-testid={`adhan-${n}`}
-                    onClick={() => toggleAdhan(n, adhanOf(n)!)}
+                    onClick={() => playAdhan(n, adhanOf(n)!)}
                   >
                     <AdhanIcon on={playing?.prayer === n && playing.status !== 'error'} />
                   </button>
