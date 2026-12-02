@@ -41,6 +41,15 @@ extension WidgetData {
     }
 
     var timeZone: TimeZone { place.flatMap { TimeZone(identifier: $0.tz) } ?? .current }
+
+    /// The prayer state at this moment as the app wrote it (add-on 0072-add271 §1), or nil in an older file.
+    func window(at now: Date) -> Window? {
+        let t = now.ms
+        for day in days where day.start <= t && t < day.end {
+            return day.windows?.first { $0.from <= t && t < $0.to }
+        }
+        return nil
+    }
 }
 
 /// The digits the app writes (WidgetData.Tasbih.digits: ten characters for 0…9).
@@ -830,6 +839,15 @@ struct NextPrayerSmall: View {
                             .foregroundColor(MW.paper.opacity(0.92))
                             .lineLimit(1)
                             .minimumScaleFactor(0.6)
+                        // The prayer whose time is current, or the wait (add-on 0072-add271 §4), from the app's file.
+                        if let w = data.window(at: date) {
+                            Text(w.line)
+                                .font(MWFont.plex(11 * s, .medium))
+                                .foregroundColor(MW.gold2)
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.6)
+                                .padding(.top, 2 * s)
+                        }
                         Spacer(minLength: 0)
                         Countdown.text(to: next.at, now: date, live: live)
                             .font(MWFont.plex(24 * s, .semibold))
@@ -934,9 +952,13 @@ struct NextPrayerCircular: View {
                 Image(systemName: "moon.stars")
                     .font(.system(size: 24 * s, weight: .medium))
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
-            case let .ready(_, day, next):
-                let start = next.previous ?? Date(ms: day.start)
-                let span = max(1, next.at.timeIntervalSince(start))
+            case let .ready(data, day, next):
+                // The ring measures the current prayer's time, or the wait (add-on 0072-add271 §2), as the app wrote it;
+                // in an older file, from the prayer before to the next as before.
+                let w = data.window(at: date)
+                let start = w.map { Date(ms: $0.barFrom) } ?? next.previous ?? Date(ms: day.start)
+                let end = w.map { Date(ms: $0.barTo) } ?? next.at
+                let span = max(1, end.timeIntervalSince(start))
                 let done = min(1, max(0, date.timeIntervalSince(start) / span))
                 let digits = MWDigits.of(next.time.text)
                 ZStack {
@@ -1040,6 +1062,16 @@ struct TodayTimesView: View {
                         .foregroundColor(MW.gold2)
                         .lineLimit(1)
                         .minimumScaleFactor(0.6)
+                    // The prayer whose time is current, or the wait (add-on 0072-add271 §4), from the app's file:
+                    // under the time left, clear of the dates at the header's foot.
+                    if let w = data.window(at: date) {
+                        Text(w.line)
+                            .font(MWFont.plex(11.5 * s, .medium))
+                            .foregroundColor(MW.paper.opacity(0.9))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.6)
+                            .padding(.top, 4 * s)
+                    }
                 }
                 .padding(.top, 24 * s)
                 .frame(width: (size.width - 44 * s) * 0.5)
