@@ -4,8 +4,9 @@
 // approved, relay/w1/0072-review-queue/cards-fan-1.3/fan-mockup.dc.html): the card shown in the middle, the others
 // leaning on either side; it turns by itself every 3.4 s, stops while the finger, the pointer or the focus is on it, a
 // card is open, the files are made or the cards turn over; the finger drags it to a card; «تقليل الحركة» stills it.
-// A tap on a card opens a sheet with what the card holds and two buttons: «افتحه في التطبيق» (its place in the app) and
-// «تابع العرض». Then «احفظ الكل» (Photos), «حفظ فيديو» (the fan as a vertical video made on the device, add-on 0072-add169
+// A tap on a card opens it on the whole screen (add-on 0072-add276, ./CardViewer.tsx: the very file saved, the next and
+// the previous by a move across, «احفظ هذا الكرت» and «شارك هذا الكرت», its mark that keeps it in the set or leaves it
+// out; what the card holds is read there to a screen reader, with «افتحه في التطبيق»; it was a sheet with those). Then «احفظ الكل» (Photos), «حفظ فيديو» (the fan as a vertical video made on the device, add-on 0072-add169
 // §٢: ./video, loaded when pressed) and «شارك» (the system sheet with all the cards at once). «اختر تصميمك»: the twenty designs (add-on 0072-add163
 // §٤), each a small fan of three cards in its colours and frame, a word in its face on the middle one, its name and a
 // short line under it; choosing one turns the large cards over to it one after another. Before saving, the person keeps
@@ -29,8 +30,9 @@ import { APP_NAME_ON_IMAGE } from '../reading/store-mark'
 import { closingLines } from './closing'
 import { IcDownload, IcShare } from '../reading/icons'
 import { Tabs, useToast } from '../reading/ui'
-import { DEFAULT_OPTS, defaultChoice, drawnIn, postRanges, setReady, SIZES, STYLES, unfitIn, type Block, type CardOpts, type Deck, type FontSize, type Page, type Shape, type Style, type UrduFace } from './model'
-import { drawCards, drawCover, layoutFor, loadFonts, loadKit, makeFiles, measureFor } from './draw'
+import { cardKeys, DEFAULT_OPTS, defaultChoice, drawnIn, keepCards, postRanges, setReady, SIZES, STYLES, unfitIn, type Block, type CardOpts, type Deck, type FontSize, type Page, type Shape, type Style, type UrduFace } from './model'
+import { cardDrawer, drawCards, drawCover, layoutFor, loadFonts, loadKit, makeFiles, measureFor, toPng, type DrawOpts } from './draw'
+import { CardViewer, type FinalCard } from './CardViewer'
 import { cardsStrings, countLine, fill, styleName } from './strings'
 import { aboutOf, fanStrings } from './strings-fan'
 import './cards.css'
@@ -183,6 +185,8 @@ type Props = {
 }
 
 const PREVIEW = 0.3
+/** Each set of cards drawn, a new key: the whole screen draws its cards again (add-on 0072-add276). */
+let renders = 0
 
 /** A drawn card as a picture for the sheet: its PNG made off the main thread (toBlob), not in it (toDataURL froze the
  *  sheet at each design, add-on 0072-add134), then read as a data: URL. Not a blob: URL: the app's CSP (img-src 'self'
@@ -202,13 +206,16 @@ const pictureOf = (c: HTMLCanvasElement) =>
 type Preview = { key: string; style: Style; shape: Shape; urls: string[]; scale: string[]; single: string[]; fits: string[] }
 
 export function CardsSheet({ open, onClose, deck: given }: Props) {
-  const { lang } = useI18n()
+  const { lang, t } = useI18n()
   const s = cardsStrings(lang)
   const f = fanStrings(lang)
   const still = useStill()
   const [deck, setDeck] = useState<Deck | null>(null)
   const [order, setOrder] = useState<string[]>([])
   const [kept, setKept] = useState<Set<string>>(new Set())
+  // The cards the person unchecked on the whole screen (add-on 0072-add276 §8), by their keys (model.ts cardKeys): left
+  // out of «احفظ الكل», «شارك» and the video. None at first: every card in.
+  const [out, setOut] = useState<Set<string>>(new Set())
   const [shape, setShape] = useState<Shape>('post')
   const [style, setStyleState] = useState<Style>(savedStyle)
   const setStyle = (v: Style) => {
@@ -269,6 +276,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
       setFontsFor(d)
       setOrder(d.sections.map((x) => x.id))
       setKept(new Set(defaultChoice(d.sections)))
+      setOut(new Set())
     })
     return () => {
       alive = false
@@ -356,15 +364,28 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const unfitStyles = new Set<Style>(noFit?.key === fitKey && noFit.deck === deck ? noFit.styles : [])
   if (unfit.length) unfitStyles.add(style)
   if (shape === 'square') for (const st of NOT_SQUARE) unfitStyles.add(st)
-  const posts = useMemo(() => postRanges(pages), [pages])
+  // The set as saved and shared: the cards the person left out taken away, each card numbered again among the rest
+  // (model.ts keepCards); the very same pages when none is left out. The fan shows every card, as before.
+  const keys = useMemo(() => cardKeys(pages), [pages])
+  const keptCard = (i: number) => !out.has(keys[i])
+  const final = useMemo(() => keepCards(pages, (i) => !out.has(keys[i])), [pages, keys, out])
+  // each card's place in the set saved, -1 when left out
+  const finalAt = useMemo(() => {
+    let j = 0
+    return keys.map((k) => (out.has(k) ? -1 : j++))
+  }, [keys, out])
+  const posts = useMemo(() => postRanges(final), [final])
   // the video's clips: 20 cards of 3 s to a clip of 60 s at most (./video/timeline.ts clipRanges, its unit test holds
   // this count; not imported, so the video's code stays in its own chunk, loaded when the button is pressed)
-  const clips = Math.ceil(pages.length / 20)
+  const clips = Math.ceil(final.length / 20)
   const opts = useMemo(
     () => (deck ? { deck, shape, style: drawn, pages, corner: s.of, appName: appNameOn(lang), ...closingLines(lang), partOf: s.partOf, opt } : null),
     [deck, shape, drawn, pages, s.of, f.scanHint, s.partOf, lang, opt],
   )
+  // what «احفظ الكل», «شارك» and «حفظ فيديو» make, and the whole screen shows: the kept cards
+  const finalOpts = useMemo(() => (opts && final !== pages ? { ...opts, pages: final } : opts), [opts, final, pages])
   const key = `${shape}|${drawn}|${size}|${urdu}|${chosen.map((x) => x.id).join(',')}`
+  const outKey = keys.filter((k) => out.has(k)).join(',')
 
   useEffect(() => {
     if (!open || !opts || !pages.length) return
@@ -448,7 +469,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   }, [open, near, deck, fontsFor, previewIn, shape, lang, opt, s.of, s.partOf, f.scanHint])
 
   const files = async (signal: AbortSignal) => {
-    const blobs = await makeFiles(opts!, { signal, progress: (p) => {
+    const blobs = await makeFiles(finalOpts!, { signal, progress: (p) => {
         setMade(p.fraction)
         // The development server only: each stage's time, for the weights' measurement (cards-progress.md).
         if (import.meta.env.DEV) (globalThis as { __cardsMakeMs?: unknown }).__cardsMakeMs = p.ms
@@ -458,7 +479,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     return blobs.map((blob, i) => ({ blob, name: `${deck!.fileBase}-${shape}-${drawn}-${String(i + 1).padStart(w, '0')}.png` }))
   }
   const run = async (what: 'save' | 'share') => {
-    if (!opts || busy) return
+    if (!finalOpts || !final.length || busy) return
     setBusy(true)
     setMaking('files')
     setMade(0)
@@ -479,7 +500,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
 
   // «حفظ فيديو»: the fan as clips of 60 s at most, saved to Photos (a download in a browser); then «شارك» passes the files.
   const runVideo = async () => {
-    if (!opts || busy) return
+    if (!finalOpts || !final.length || busy) return
     setBusy(true)
     setMaking('video')
     setMade(0)
@@ -489,11 +510,11 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     stop.current = ctl
     try {
       const v = await import('./video/export')
-      const made = await v.makeVideos({ o: opts, still, side: side as 1 | -1, fan: FAN, css: FAN_CARD[shape], base: `${deck!.fileBase}-${shape}-${drawn}-video`, signal: ctl.signal, progress: setMade })
+      const made = await v.makeVideos({ o: finalOpts, still, side: side as 1 | -1, fan: FAN, css: FAN_CARD[shape], base: `${deck!.fileBase}-${shape}-${drawn}-video`, signal: ctl.signal, progress: setMade })
       const saved = await v.saveVideos(made)
-      setVideo({ key, files: made, saved })
+      setVideo({ key: `${key}|${outKey}`, files: made, saved })
     } catch (e) {
-      if ((e as Error)?.name !== 'AbortError') setVideoFailed(key)
+      if ((e as Error)?.name !== 'AbortError') setVideoFailed(`${key}|${outKey}`)
     } finally {
       stop.current = null
       setBusy(false)
@@ -606,6 +627,46 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const turnLabel = (b: string, to: number) => fill(s.navCard, { b, card: fill(s.cardAlt, { i: nf.format(to + 1), n: nf.format(total) }) })
 
   const page = card != null ? pages[card] : undefined
+  // MARK: the card on the whole screen (add-on 0072-add276)
+  const [origin, setOrigin] = useState<DOMRect | null>(null)
+  // A card as it is saved: drawn at its full size by the drawing «احفظ الكل» uses (draw.ts cardDrawer is makeFiles'
+  // drawPage at scale 1, same faces and pictures), in the set saved (its number among the kept cards), made the PNG that
+  // is saved and shared; a card left out, in the whole set, as the fan shows it.
+  const drawers = useRef(new WeakMap<DrawOpts, Promise<(i: number) => HTMLCanvasElement>>())
+  const imageOf = async (i: number): Promise<FinalCard> => {
+    const j = finalAt[i] ?? -1
+    const o = (j >= 0 ? finalOpts : opts) as DrawOpts
+    const n = j >= 0 ? final.length : pages.length
+    let d = drawers.current.get(o)
+    if (!d) drawers.current.set(o, (d = cardDrawer(o, 1)))
+    const canvas = (await d)(j >= 0 ? j : i)
+    const blob = await toPng(canvas)
+    canvas.width = canvas.height = 0
+    const url = await new Promise<string>((ok, no) => {
+      const r = new FileReader()
+      r.onload = () => ok(String(r.result))
+      r.onerror = () => no(r.error)
+      r.readAsDataURL(blob)
+    })
+    // the name «احفظ الكل» gives the same card (as many digits as the set's count needs)
+    return { url, blob, name: `${deck!.fileBase}-${shape}-${drawn}-${String((j >= 0 ? j : i) + 1).padStart(Math.max(2, String(n).length), '0')}.png` }
+  }
+  const renderKey = useMemo(() => String(++renders), [opts, finalOpts])
+  // its own short line: the sheet's toast lies under the whole screen
+  const [vStatus, setVStatus] = useState<string | null>(null)
+  useEffect(() => {
+    if (!vStatus) return
+    const h = window.setTimeout(() => setVStatus(null), 1800)
+    return () => window.clearTimeout(h)
+  }, [vStatus])
+  const saveOne = async (c: FinalCard) => {
+    const r = await saveImages([{ blob: c.blob, name: c.name }], deck!.title)
+    if (r === 'saved') setVStatus(f.savedOne)
+  }
+  const shareOne = async (c: FinalCard) => {
+    const r = await shareImages([{ blob: c.blob, name: c.name }], deck!.title)
+    if (r === 'none') await saveImages([{ blob: c.blob, name: c.name }], deck!.title)
+  }
   const place = deck ? placeOf(deck, page) : undefined
   const openInApp = () => {
     setCard(null)
@@ -647,10 +708,13 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
             by={by}
             urls={shown ? shown.urls : null}
             meta={shown}
+            out={keys.map((k) => out.has(k))}
             alt={(k) => fill(s.cardAlt, { i: nf.format(k + 1), n: nf.format(total) })}
             onDragging={setDragging}
             onTurn={turnBy}
             onOpen={(k) => {
+              // the whole screen grows from the card where it lies now (add-on 0072-add276 §1)
+              setOrigin(fanRef.current?.querySelector(`[data-card="${k}"]`)?.getBoundingClientRect() ?? null)
               setAt(k)
               setCard(k)
             }}
@@ -679,7 +743,8 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
         </div>
         <p className="cd-count" role="status" data-testid="cards-count">
           {/* never «٠ كرت» while the chosen design's faces load (add-on 0072-add273 §4): «تُصنع الكروت…» until laid out */}
-          {!chosen.length ? s.none : pages.length ? countLine(lang, pages.length, nf.format(pages.length)) : s.making}
+          {/* the cards left out on the whole screen are not counted (add-on 0072-add276 §8) */}
+          {!chosen.length ? s.none : !pages.length ? s.making : final.length ? countLine(lang, final.length, nf.format(final.length)) : s.none}
         </p>
         {/* Over 20 cards a post (add-on 0072-add162 §2): the posts it is made as, each its cover and closing card;
             «احفظ الكل» saves them all. A story is posted card by card: one run. */}
@@ -702,17 +767,17 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
         )}
         {/* one row under the fan, as the approved board (decision 103): «احفظ الكل»، «حفظ فيديو»، «شارك» the filled one */}
         <div className="rd-share-buttons cd-buttons">
-          <button type="button" className="rd-secondary" onClick={() => void run('save')} disabled={!pages.length || busy} data-testid="cards-save">
+          <button type="button" className="rd-secondary" onClick={() => void run('save')} disabled={!final.length || busy} data-testid="cards-save">
             <IcDownload />
             {s.saveAll}
           </button>
           {SAVE_VIDEO && (
-            <button type="button" className="rd-secondary" onClick={() => void runVideo()} disabled={!pages.length || busy} data-testid="cards-video">
+            <button type="button" className="rd-secondary" onClick={() => void runVideo()} disabled={!final.length || busy} data-testid="cards-video">
               <IcVideo />
               {f.saveVideo}
             </button>
           )}
-          <button type="button" className="rd-primary" onClick={() => void run('share')} disabled={!pages.length || busy} data-testid="cards-share">
+          <button type="button" className="rd-primary" onClick={() => void run('share')} disabled={!final.length || busy} data-testid="cards-share">
             <IcShare />
             {s.share}
           </button>
@@ -735,7 +800,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
             {f.videoClips}
           </p>
         )}
-        {video?.key === key && !busy && (
+        {video?.key === `${key}|${outKey}` && !busy && (
           <div className="cd-video-done" data-testid="cards-video-done" data-saved={video.saved} data-count={video.files.length} data-type={video.files[0]?.type}>
             {(video.saved === 'saved' || video.saved === 'downloaded') && <p className="rd-status" role="status">{video.saved === 'saved' ? f.videoSaved : f.videoDownloaded}</p>}
             <button type="button" className="rd-secondary" onClick={() => void shareVideo()} data-testid="cards-video-share">
@@ -744,7 +809,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
             </button>
           </div>
         )}
-        {videoFailed === key && !busy && (
+        {videoFailed === `${key}|${outKey}` && !busy && (
           <p className="rd-status" role="status" data-testid="cards-video-failed">
             {f.videoFailed}
           </p>
@@ -852,22 +917,59 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
         {body}
       </div>
       {toast}
-      {/* The card opened (add-on 0072-add169 §١): what it holds, and its two buttons; the fan waits under it. */}
-      <Sheet open={card != null && !!page && !!deck} onClose={() => setCard(null)} title={page && deck ? titleOf(page, deck) : ''} sub={card != null ? fill(s.cardAlt, { i: nf.format(card + 1), n: nf.format(total) }) : undefined}>
-        {page && deck && (
-          <div className="cd-card-sheet" data-testid="cards-card-sheet" data-card={card ?? undefined} data-kind={page.kind}>
-            <CardText page={page} deck={deck} appName={appNameOn(lang)} scanHint={f.scanHint} />
-            <div className="cd-card-buttons">
-              <button type="button" className="rd-primary" onClick={openInApp} data-testid="cards-open-in-app" data-href={place ?? ''}>
-                {f.openInApp}
-              </button>
-              <button type="button" className="rd-secondary" onClick={() => setCard(null)} data-testid="cards-resume">
-                {f.resume}
-              </button>
-            </div>
-          </div>
-        )}
-      </Sheet>
+      {/* The card opened on the whole screen (add-on 0072-add276; it was a sheet with its text and two buttons, add-on
+          0072-add169 §١): its own <dialog> in <body>, over this one; the fan waits under it, turned to the card shown. */}
+      <CardViewer
+        at={card != null && deck && total ? card : null}
+        total={total}
+        size={SIZES[shape]}
+        side={side}
+        still={still}
+        previews={shown ? shown.urls : null}
+        kept={keptCard}
+        image={imageOf}
+        renderKey={renderKey}
+        origin={origin}
+        backTo={() => fanRef.current?.querySelector('.cd-card.is-on')?.getBoundingClientRect() ?? null}
+        labels={{
+          counter: (i) => fill(s.of, { i: nf.format(i + 1), n: nf.format(total) }),
+          spoken: (i) => fill(s.cardAlt, { i: nf.format(i + 1), n: nf.format(total) }),
+          close: t.close,
+          prev: s.prev,
+          next: s.next,
+          save: f.saveThis,
+          share: f.shareThis,
+          inSet: f.inSet,
+          openInApp: f.openInApp,
+        }}
+        status={vStatus}
+        busy={busy}
+        text={
+          page && deck ? (
+            <>
+              <p>{titleOf(page, deck)}</p>
+              <CardText page={page} deck={deck} appName={appNameOn(lang)} scanHint={f.scanHint} />
+            </>
+          ) : null
+        }
+        onAt={(i) => {
+          by.current = 'user'
+          setAt(i)
+          setCard(i)
+        }}
+        onClose={() => setCard(null)}
+        onToggle={(i) =>
+          setOut((o) => {
+            const n = new Set(o)
+            if (n.has(keys[i])) n.delete(keys[i])
+            else n.add(keys[i])
+            return n
+          })
+        }
+        onSave={saveOne}
+        onShare={shareOne}
+        onOpenInApp={place ? openInApp : null}
+      />
     </Sheet>
   )
 }
@@ -990,6 +1092,8 @@ type FanProps = {
   by: MutableRefObject<'user' | 'auto'>
   urls: string[] | null
   meta: Preview | null
+  /** the cards left out of the set on the whole screen (add-on 0072-add276 §8): dimmed in the fan, nothing else */
+  out: boolean[]
   alt: (k: number) => string
   onDragging: (on: boolean) => void
   onTurn: (k: number) => void
@@ -1202,6 +1306,7 @@ function FanStage(props: FanProps) {
             type="button"
             className={k === cur ? 'cd-card is-on' : 'cd-card'}
             data-card={k}
+            data-out={props.out[k] ? 'true' : undefined}
             tabIndex={k === cur ? 0 : -1}
             aria-hidden={away ? true : undefined}
             style={{ width: size.w, height: size.h, marginInlineStart: -size.w / 2 }}

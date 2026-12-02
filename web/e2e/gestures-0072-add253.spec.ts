@@ -113,7 +113,8 @@ test('a quick flick carries the fan on by its speed; a tap still opens the card'
   await expect(fan).not.toHaveAttribute('data-at', String(at))
   await page.waitForTimeout(400)
   await page.locator('.cd-card.is-on').tap()
-  await expect(page.getByTestId('cards-card-sheet')).toBeVisible()
+  // the card on the whole screen (add-on 0072-add276; it was the card sheet)
+  await expect(page.getByTestId('cards-viewer')).toBeVisible()
 })
 
 test('«التالي» settles in 250–350 ms by transform and opacity, only the cards near the middle are drawn, and «تقليل الحركة» turns at once', async ({ page }) => {

@@ -64,7 +64,8 @@ describe('the sheet and the designs (add-on 0072-add273 §4)', () => {
     expect(s).not.toMatch(/STYLES\.filter\(/)
     expect(s).toMatch(/if \(shape === 'square'\) for \(const st of NOT_SQUARE\) unfitStyles\.add\(st\)/)
     // never «٠ كرت» while the faces load
-    expect(s).toMatch(/!chosen\.length \? s\.none : pages\.length \? countLine\(lang, pages\.length, nf\.format\(pages\.length\)\) : s\.making/)
+    // (add-on 0072-add276 §8: the count is of the cards kept, those left out on the whole screen not counted)
+    expect(s).toMatch(/!chosen\.length \? s\.none : !pages\.length \? s\.making : final\.length \? countLine\(lang, final\.length, nf\.format\(final\.length\)\) : s\.none/)
   })
 
   it("the name's page gives its card one data object a page (not a new one at each render)", () => {
