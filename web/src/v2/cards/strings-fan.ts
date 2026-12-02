@@ -34,6 +34,15 @@ export type CardsFanStrings = {
   /** The closing card's line over the code: «حمّل «مسلم»», with no Latin in the Arabic line (add-on 0072-add180 §٣ 7;
    *  it was ««مسلم» ✦ App Store»): the code opens the site's page /get, not a store. */
   getApp: string
+  /** The card on the whole screen (add-on 0072-add276 §7): its own file saved, as «احفظ الكل» saves the set's. */
+  saveThis: string
+  /** …and shared alone, as «شارك» shares the set. */
+  shareThis: string
+  /** The mark in the card's corner (add-on 0072-add276 §8), read as a checkbox: checked, the card is in the set saved,
+   *  shared and made a video; unchecked, it is left out. */
+  inSet: string
+  /** The one card saved, in the app (as «saved» for the set). */
+  savedOne: string
   /** A short line under each design's name in the strip: what it looks like. */
   about: Record<Exclude<Style, 'iznik2'>, string>
 }
@@ -51,6 +60,10 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoFailed: 'تعذّر صنع الفيديو هذه المرة، ويمكنك حفظ الكروت صورًا.',
     scanHint: 'امسح الرمز لتحميل التطبيق',
     getApp: 'حمّل «مسلم»',
+    saveThis: 'احفظ هذا الكرت',
+    shareThis: 'شارك هذا الكرت',
+    inSet: 'ضمن المجموعة',
+    savedOne: 'حُفظ الكرت في الصور',
     about: {
       manuscript: 'إطار ذهبي مزدوج',
       paper: 'ورق مكتوب بعناية',
@@ -88,6 +101,10 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoFailed: 'The video could not be made this time. You can still save the cards as images.',
     scanHint: 'Scan the code to download the app',
     getApp: 'Get the Muslim app',
+    saveThis: 'Save this card',
+    shareThis: 'Share this card',
+    inSet: 'In the set',
+    savedOne: 'The card is saved to Photos',
     about: {
       manuscript: 'A double gold frame',
       paper: 'Paper written with care',
@@ -125,6 +142,10 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoFailed: 'اس بار ویڈیو نہیں بن سکی۔ آپ کارڈ تصاویر کے طور پر محفوظ کر سکتے ہیں۔',
     scanHint: 'ایپ ڈاؤن لوڈ کرنے کے لیے کوڈ اسکین کریں',
     getApp: '«مسلم» ڈاؤن لوڈ کریں',
+    saveThis: 'یہ کارڈ محفوظ کریں',
+    shareThis: 'یہ کارڈ شیئر کریں',
+    inSet: 'مجموعے میں شامل',
+    savedOne: 'کارڈ تصاویر میں محفوظ ہو گیا',
     about: {
       manuscript: 'دوہرا سنہری فریم',
       paper: 'احتیاط سے لکھا کاغذ',
@@ -162,6 +183,10 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoFailed: 'Video tidak dapat dibuat kali ini. Anda tetap dapat menyimpan kartu sebagai gambar.',
     scanHint: 'Pindai kodenya untuk mengunduh aplikasi',
     getApp: 'Unduh aplikasi Muslim',
+    saveThis: 'Simpan kartu ini',
+    shareThis: 'Bagikan kartu ini',
+    inSet: 'Termasuk dalam set',
+    savedOne: 'Kartu tersimpan di Foto',
     about: {
       manuscript: 'Bingkai emas ganda',
       paper: 'Kertas yang ditulis dengan cermat',
@@ -199,6 +224,10 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoFailed: 'Video tidak dapat dibuat kali ini. Anda masih boleh menyimpan kad sebagai gambar.',
     scanHint: 'Imbas kod untuk memuat turun aplikasi',
     getApp: 'Muat turun aplikasi Muslim',
+    saveThis: 'Simpan kad ini',
+    shareThis: 'Kongsi kad ini',
+    inSet: 'Dalam set',
+    savedOne: 'Kad disimpan dalam Foto',
     about: {
       manuscript: 'Bingkai emas berganda',
       paper: 'Kertas yang ditulis dengan teliti',
@@ -236,6 +265,10 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoFailed: 'Video bu sefer hazırlanamadı. Kartları yine de resim olarak kaydedebilirsiniz.',
     scanHint: 'Uygulamayı indirmek için kodu tarayın',
     getApp: 'Muslim uygulamasını indirin',
+    saveThis: 'Bu kartı kaydet',
+    shareThis: 'Bu kartı paylaş',
+    inSet: 'Sette',
+    savedOne: 'Kart Fotoğraflar’a kaydedildi',
     about: {
       manuscript: 'Çift altın çerçeve',
       paper: 'Özenle yazılmış kâğıt',
@@ -273,6 +306,10 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoFailed: 'La vidéo n’a pas pu être créée cette fois. Vous pouvez toujours enregistrer les cartes en images.',
     scanHint: 'Scannez le code pour télécharger l’application',
     getApp: 'Téléchargez l’application Muslim',
+    saveThis: 'Enregistrer cette carte',
+    shareThis: 'Partager cette carte',
+    inSet: 'Dans l’ensemble',
+    savedOne: 'La carte est enregistrée dans Photos',
     about: {
       manuscript: 'Un double cadre doré',
       paper: 'Un papier écrit avec soin',
@@ -310,6 +347,10 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoFailed: 'No se pudo crear el vídeo esta vez. Puedes guardar las tarjetas como imágenes.',
     scanHint: 'Escanea el código para descargar la app',
     getApp: 'Descarga la app Muslim',
+    saveThis: 'Guardar esta tarjeta',
+    shareThis: 'Compartir esta tarjeta',
+    inSet: 'En el conjunto',
+    savedOne: 'La tarjeta se guardó en Fotos',
     about: {
       manuscript: 'Un doble marco dorado',
       paper: 'Papel escrito con esmero',
@@ -347,6 +388,10 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoFailed: 'এবার ভিডিওটি তৈরি করা যায়নি। আপনি কার্ডগুলো ছবি হিসেবে সংরক্ষণ করতে পারেন।',
     scanHint: 'অ্যাপটি ডাউনলোড করতে কোডটি স্ক্যান করুন',
     getApp: 'মুসলিম অ্যাপ ডাউনলোড করুন',
+    saveThis: 'এই কার্ডটি সংরক্ষণ করুন',
+    shareThis: 'এই কার্ডটি শেয়ার করুন',
+    inSet: 'সেটের মধ্যে',
+    savedOne: 'কার্ডটি ফটোতে সংরক্ষিত হয়েছে',
     about: {
       manuscript: 'দ্বিগুণ সোনালি ফ্রেম',
       paper: 'যত্নে লেখা কাগজ',
@@ -384,6 +429,10 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoFailed: 'इस बार वीडियो नहीं बन सका। आप कार्ड तस्वीरों के रूप में सहेज सकते हैं।',
     scanHint: 'ऐप डाउनलोड करने के लिए कोड स्कैन करें',
     getApp: 'मुस्लिम ऐप डाउनलोड करें',
+    saveThis: 'यह कार्ड सहेजें',
+    shareThis: 'यह कार्ड साझा करें',
+    inSet: 'सेट में शामिल',
+    savedOne: 'कार्ड फ़ोटो में सहेजा गया',
     about: {
       manuscript: 'दोहरा सुनहरा फ़्रेम',
       paper: 'सावधानी से लिखा काग़ज़',

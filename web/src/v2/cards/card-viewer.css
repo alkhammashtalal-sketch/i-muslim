@@ -1,0 +1,267 @@
+/* A card of the fan on the whole screen (add-on 0072-add276, ./CardViewer.tsx). A dark, calm ground of its own, Talal's
+ * (not the app's dark look: the same in the light and the dark), the card in the middle at its own proportions, «٣ من
+ * ٢١» over it, the two buttons under it. Its touches are its own: `touch-action: none` on the whole of it, and no
+ * scroll goes past it. Every motion 200 ms at most, set inline by the viewer, none under «تقليل الحركة». */
+.cv {
+  --cv-ground: #0d1016;
+  --cv-ink: #f3efe6;
+  --cv-soft: rgba(243, 239, 230, 0.74);
+  --cv-btn: rgba(255, 255, 255, 0.1);
+  --cv-btn-line: rgba(255, 255, 255, 0.18);
+  --cv-main: #e9dfc6;
+  --cv-on-main: #14171d;
+  --cv-check: #2f8f6e;
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--cv-ink);
+  overflow: hidden;
+  overscroll-behavior: contain;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  display: flex;
+  flex-direction: column;
+  outline: none;
+}
+.cv:not([open]) {
+  display: none;
+}
+.cv::backdrop {
+  background: transparent;
+}
+.cv-ground {
+  position: absolute;
+  inset: 0;
+  background: var(--cv-ground);
+}
+.cv-bars {
+  position: relative;
+  z-index: 2;
+}
+.cv-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: calc(env(safe-area-inset-top, 0px) + 8px) 12px 4px;
+}
+.cv-icon,
+.cv-icon-space {
+  width: 44px;
+  height: 44px;
+  flex: none;
+}
+.cv-icon {
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 999px;
+  background: var(--cv-btn);
+  color: var(--cv-ink);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.cv-count {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--cv-soft);
+  font-variant-numeric: tabular-nums;
+}
+.cv-stage {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  touch-action: none;
+}
+.cv-track {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+}
+.cv-slide {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: 0;
+  translate: -50% -50%;
+}
+.cv-lift {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  will-change: transform;
+}
+.cv-zoom {
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 50%;
+  will-change: transform;
+}
+.cv-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5);
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+.cv-img[data-kept='false'] {
+  opacity: 0.42;
+}
+.cv-wait {
+  background: rgba(255, 255, 255, 0.06);
+}
+/* The mark in the card's corner: in the set (filled), or left out of it (an empty ring, the card dimmed). 44 px to touch,
+ * centred on the corner itself, so it covers the frame's corner and none of the card's number or text. */
+.cv-check {
+  position: absolute;
+  top: -22px;
+  inset-inline-end: -22px;
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.cv-check::before {
+  content: '';
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  border: 2px solid #fff;
+  background: rgba(13, 16, 22, 0.45);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
+}
+.cv-check svg {
+  position: relative;
+  visibility: hidden;
+}
+.cv-check[aria-checked='true']::before {
+  background: var(--cv-check);
+}
+.cv-check[aria-checked='true'] svg {
+  visibility: visible;
+}
+.cv-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 3;
+  width: 36px;
+  height: 36px;
+  margin-top: -18px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(13, 16, 22, 0.6);
+  color: var(--cv-ink);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.cv-arrow.is-prev {
+  inset-inline-start: 2px;
+}
+.cv-arrow.is-next {
+  inset-inline-end: 2px;
+}
+.cv-arrow:disabled {
+  opacity: 0;
+  pointer-events: none;
+}
+/* zoomed: only the card (the mark and the arrows back when it is whole again) */
+.cv[data-zoom]:not([data-zoom='1']) .cv-check,
+.cv[data-zoom]:not([data-zoom='1']) .cv-arrow {
+  opacity: 0;
+  pointer-events: none;
+}
+[dir='ltr'] .cv-chev {
+  transform: scaleX(-1);
+}
+.cv-foot {
+  padding: 8px 16px calc(env(safe-area-inset-bottom, 0px) + 10px);
+}
+.cv-buttons {
+  display: flex;
+  gap: 10px;
+}
+.cv-btn {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 12px;
+  border: 1px solid var(--cv-btn-line);
+  border-radius: 999px;
+  background: var(--cv-btn);
+  color: var(--cv-ink);
+  font: inherit;
+  font-size: 0.96875rem;
+  font-weight: 500;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.cv-btn.is-main {
+  border-color: transparent;
+  background: var(--cv-main);
+  color: var(--cv-on-main);
+}
+.cv-btn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.cv-link {
+  display: block;
+  margin: 6px auto 0;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  background: transparent;
+  color: var(--cv-soft);
+  font: inherit;
+  font-size: 0.9375rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.cv-status {
+  min-height: 1.4em;
+  margin: 2px 0 0;
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--cv-soft);
+}
+.cv :focus-visible {
+  outline: 2px solid var(--cv-main);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cv,
+  .cv * {
+    transition: none !important;
+  }
+}

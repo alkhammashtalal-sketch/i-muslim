@@ -538,3 +538,9 @@
     transition: none !important;
   }
 }
+
+/* A card left out of the set on the whole screen (add-on 0072-add276 §8, ./CardViewer.tsx): dimmed in the fan, which
+ * moves and turns as before. */
+.cd-card[data-out='true'] .cd-thumb {
+  opacity: 0.42;
+}

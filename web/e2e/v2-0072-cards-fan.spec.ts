@@ -9,8 +9,8 @@ import { workerRoutes } from './helpers/worker-data'
 //     the next one at the reading's end (the left in Arabic);
 //   - it turns by itself every 3.4 s; it stops while the pointer or the focus is on it and while a card is open;
 //   - the finger drags it to a card, in both reading directions (the board's drag fixed: handoff 3b0afdba §3);
-//   - a tap on a card opens its sheet: what it holds (the ayah in the Complex's Hafs face), «افتحه في التطبيق» with its
-//     place, «تابع العرض»;
+//   - a tap on a card opens it on the whole screen (add-on 0072-add276; it was its sheet): what it holds read to a screen
+//     reader (the ayah in the Complex's Hafs face), «افتحه في التطبيق» with its place; closed, the fan on the same card;
 //   - choosing a design turns the cards over to it (rotateY, one after another, data-flip 1 then 2 then 0);
 //   - «تقليل الحركة»: no turning and no turning over;
 //   - «اختر تصميمك»: the twenty-two designs (add-ons 0072-add203/add204), each a small fan of three cards (the middle one an <img> drawn by drawSwatch,
@@ -122,17 +122,17 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
     const gap = turns[1][0] - turns[0][0]
     expect(gap).toBeGreaterThanOrEqual(3350)
     expect(gap).toBeLessThan(5000)
-    // a tap on the card: its sheet, and the fan still
+    // a tap on the card: the card on the whole screen (add-on 0072-add276), and the fan still
     await fan.locator('.cd-card.is-on').click()
-    const sheet = page.getByTestId('cards-card-sheet')
+    const sheet = page.getByTestId('cards-viewer')
     await expect(sheet).toBeVisible()
     await expect(fan).toHaveAttribute('data-turning', 'false')
     const at = await fan.getAttribute('data-at')
     await page.waitForTimeout(3800)
     await expect(fan).toHaveAttribute('data-at', at!)
-    await page.getByTestId('cards-resume').click()
+    await page.getByTestId('cards-viewer-close').click()
     await expect(sheet).toHaveCount(0)
-    // «تابع العرض»: it turns again (the pointer off it)
+    // closed: it turns again (the pointer off it)
     await page.mouse.move(2, 2)
     await expect(fan).toHaveAttribute('data-turning', 'true')
   })
@@ -165,29 +165,31 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
       await expect(fan).toHaveAttribute('data-at', '2')
     })
 
-  test('a tap on a card opens its sheet: its text (the ayah in Hafs), its source, «افتحه في التطبيق» and «تابع العرض»', async ({ page }) => {
+  test('a tap on a card opens it on the whole screen: the card as saved, what it holds read aloud, «افتحه في التطبيق»', async ({ page }) => {
     const fan = await open(page, 'ar', { still: true })
     await expect(fan).toHaveAttribute('data-at', '1')
     await fan.locator('.cd-card.is-on').click()
-    const sheet = page.getByTestId('cards-card-sheet')
-    await expect(sheet).toBeVisible()
-    await expect(sheet).toHaveAttribute('data-kind', 'body')
-    const ayah = sheet.locator('.cd-card-ayah').first()
-    await expect(ayah).toBeVisible()
+    // add-on 0072-add276: the card sheet of add-on 0072-add169 §١ became the whole screen; its text is there for a screen
+    // reader (the ayah in Hafs), and «افتحه في التطبيق» is kept
+    const viewer = page.getByTestId('cards-viewer')
+    await expect(viewer).toBeVisible()
+    await expect(viewer).toHaveAttribute('data-at', '1')
+    await expect(viewer).toHaveAttribute('data-final', 'true', { timeout: 30_000 })
+    const ayah = viewer.locator('.sr-only .cd-card-ayah').first()
+    await expect(ayah).toHaveCount(1)
     expect(await ayah.evaluate((x) => getComputedStyle(x).fontFamily)).toMatch(/Cards Hafs/)
-    await expect(sheet.locator('.cd-card-source').first()).not.toBeEmpty()
-    const openIn = page.getByTestId('cards-open-in-app')
+    await expect(viewer.locator('.sr-only .cd-card-source').first()).not.toBeEmpty()
+    const openIn = page.getByTestId('cards-viewer-open-in-app')
     await expect(openIn).toHaveText('افتحه في التطبيق')
-    await expect(openIn).toHaveAttribute('data-href', '/quran/2/255')
-    await expect(page.getByTestId('cards-resume')).toHaveText('تابع العرض')
-    await shot(page, 'card-sheet-ar-390', undefined, false)
-    // «تابع العرض»: back to the fan
-    await page.getByTestId('cards-resume').click()
-    await expect(sheet).toHaveCount(0)
+    await shot(page, 'card-viewer-ar-390', undefined, false)
+    // closed: back to the fan, on the same card
+    await page.getByTestId('cards-viewer-close').click()
+    await expect(viewer).toHaveCount(0)
     await expect(page.getByTestId('cards-sheet')).toBeVisible()
+    await expect(fan).toHaveAttribute('data-at', '1')
     // «افتحه في التطبيق» from the ayah's own page: the builder closes on the place it came from
     await fan.locator('.cd-card.is-on').click()
-    await page.getByTestId('cards-open-in-app').click()
+    await page.getByTestId('cards-viewer-open-in-app').click()
     await expect(page.getByTestId('cards-sheet')).toHaveCount(0)
     await expect(page).toHaveURL(/\/quran\/2\/255/)
   })
@@ -270,13 +272,11 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
       await no.first().scrollIntoViewIfNeeded()
       await page.locator('.cd-pick').screenshot({ path: path.join(SHOTS, 'strip-nofit-ar-390.png') })
     }
-    // the square: twenty (the twenty-three without «زليج», «إزنيق» and «إزنيق الكلاسيكي», CardsSheet.tsx NOT_SQUARE)
+    // the square: all twenty-three (add-on 0072-add273 §4, the test left at twenty then), «زليج» and the two «إزنيق»
+    // with their line «لا يسع هذه المجموعة» (CardsSheet.tsx NOT_SQUARE)
     await page.locator('.cd-pick .rd-tabs').first().getByRole('tab').nth(3).click()
-    await expect(group).toHaveAttribute('data-count', '20')
-    const names = await group.locator('.cd-style-name').allTextContents()
-    expect(names).not.toContain('زليج')
-    expect(names).not.toContain('إزنيق')
-    expect(names).not.toContain('إزنيق الكلاسيكي')
+    await expect(group).toHaveAttribute('data-count', '23')
+    for (const st of ['zellige', 'iznik', 'iznik2']) await expect(group.locator(`.cd-style[data-style="${st}"]`).getByTestId('cards-style-nofit')).toHaveCount(1)
   })
 })
 

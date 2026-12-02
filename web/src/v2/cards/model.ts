@@ -711,6 +711,40 @@ export const numberIn = (pages: Page[], i: number): { i: number; n: number } => 
   return pos ? { i: pos.at + 1, n: pos.size } : { i: i + 1, n: pages.length }
 }
 
+/** Each card's own key in the set (add-on 0072-add276 §8): the cover and the closing card by their post, a text card by
+ *  its section and its first words; the same key again gets its count. A card left out of the set keeps its key while
+ *  the person changes the design or the size, as long as the same card is laid out. */
+export function cardKeys(pages: Page[]): string[] {
+  const seen = new Map<string, number>()
+  return pages.map((p) => {
+    const base =
+      p.kind === 'body'
+        ? `body|${p.section.id}|${p.pieces.length}|${p.pieces[0]?.part ?? 0}|${(p.pieces[0]?.text ?? '').slice(0, 32)}`
+        : `${p.kind}|${p.pos?.post ?? 1}`
+    const k = seen.get(base) ?? 0
+    seen.set(base, k + 1)
+    return k ? `${base}#${k}` : base
+  })
+}
+
+/** The set as it is saved and shared, the cards the person unchecked left out (add-on 0072-add276 §8): every card its
+ *  number again within what is kept («٣ من ٢٠» counts the kept cards), each post its own count, an empty post gone and
+ *  the posts counted again. Nothing left out: the same array, so nothing is drawn again. */
+export function keepCards(pages: Page[], keep: (i: number) => boolean): Page[] {
+  const kept = pages.map((p, i) => ({ p, i })).filter((x) => keep(x.i))
+  if (kept.length === pages.length) return pages
+  if (!kept.some((x) => x.p.pos)) return kept.map((x) => x.p)
+  const postOf = (p: Page) => p.pos?.post ?? 1
+  const posts = [...new Set(kept.map((x) => postOf(x.p)))]
+  const out: Page[] = []
+  posts.forEach((post, k) => {
+    const run = kept.filter((x) => postOf(x.p) === post)
+    const first = out.length + 1
+    run.forEach((x, at) => out.push({ ...x.p, pos: { post: k + 1, posts: posts.length, at, size: run.length, first } }))
+  })
+  return out
+}
+
 /** The posts of a set: each its number, its first and last card in the whole set, for the builder's list. */
 export const postRanges = (pages: Page[]): { post: number; posts: number; from: number; to: number }[] => {
   const out: { post: number; posts: number; from: number; to: number }[] = []
