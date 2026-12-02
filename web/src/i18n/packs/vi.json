@@ -1624,7 +1624,7 @@
   "iznik": "Iznik",
   "kufic": "Kufi",
   "stylePreview": "Xem trước: {name}",
-  "count": "{n} thẻ",
+  "count.other": "{n} thẻ",
   "none": "Chọn ít nhất một phần.",
   "saveAll": "Lưu tất cả",
   "share": "Chia sẻ",

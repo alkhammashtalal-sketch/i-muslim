@@ -71,6 +71,9 @@ function translate(en: unknown, flat: PackTable | undefined, prefix: string): un
         out.other ??= en.other
         return out
       }
+      // a pack made while the string was one line (a world language's pack the Worker made before it became a plural,
+      // add-on 0072-add273 §4 «count»): that line for every number, not English's forms
+      if (typeof flat[prefix] === 'string') return { other: flat[prefix] }
     }
     const out: Record<string, unknown> = {}
     for (const [k, v] of Object.entries(en)) out[k] = translate(v, flat, join(prefix, k))

@@ -7,6 +7,9 @@ import type { BaseLang } from '../../../../shared/langs'
 import { APP_ICON_TEXT } from '../../native/app-icon-strings'
 import type { Style } from './model'
 
+/** Plural forms by Intl.PluralRules; only `other` is required. */
+export type Plural = Partial<Record<'zero' | 'one' | 'two' | 'few' | 'many', string>> & { other: string }
+
 export type CardsStrings = {
   /** The button under every text that opens the builder. */
   make: string
@@ -39,7 +42,8 @@ export type CardsStrings = {
   /** Over the larger picture of the chosen design, beside the buttons: «المعاينة: {name}». */
   stylePreview: string
   /** «{n} كروت» */
-  count: string
+  /** «{n} كروت» by the language's plural rules (Intl.PluralRules; add-on 0072-add273 §4: «١٠٠ كرت», not «١٠٠ كرتًا»). */
+  count: Plural
   none: string
   saveAll: string
   share: string
@@ -137,7 +141,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'إزنيق',
     kufic: 'كوفي',
     stylePreview: 'المعاينة: {name}',
-    count: '{n} كروت',
+    count: { zero: '{n} كرت', one: 'كرت واحد', two: 'كرتان', few: '{n} كروت', many: '{n} كرتًا', other: '{n} كرت' },
     none: 'اختر قسمًا واحدًا على الأقل.',
     saveAll: 'احفظ الكل',
     share: 'شارك',
@@ -208,7 +212,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'Iznik',
     kufic: 'Kufic',
     stylePreview: 'Preview: {name}',
-    count: '{n} cards',
+    count: { one: '{n} card', other: '{n} cards' },
     none: 'Choose at least one section.',
     saveAll: 'Save all',
     share: 'Share',
@@ -279,7 +283,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'ازنیق کاشی',
     kufic: 'کوفی خط',
     stylePreview: 'پیش نظارہ: {name}',
-    count: '{n} کارڈ',
+    count: { one: '{n} کارڈ', other: '{n} کارڈ' },
     none: 'کم از کم ایک حصہ منتخب کریں۔',
     saveAll: 'سب محفوظ کریں',
     share: 'شیئر کریں',
@@ -350,7 +354,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'Iznik',
     kufic: 'Kufi',
     stylePreview: 'Pratinjau: {name}',
-    count: '{n} kartu',
+    count: { other: '{n} kartu' },
     none: 'Pilih setidaknya satu bagian.',
     saveAll: 'Simpan semua',
     share: 'Bagikan',
@@ -421,7 +425,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'Iznik',
     kufic: 'Kufi',
     stylePreview: 'Pratonton: {name}',
-    count: '{n} kad',
+    count: { other: '{n} kad' },
     none: 'Pilih sekurang-kurangnya satu bahagian.',
     saveAll: 'Simpan semua',
     share: 'Kongsi',
@@ -492,7 +496,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'İznik',
     kufic: 'Kûfî',
     stylePreview: 'Önizleme: {name}',
-    count: '{n} kart',
+    count: { one: '{n} kart', other: '{n} kart' },
     none: 'En az bir bölüm seçin.',
     saveAll: 'Tümünü kaydet',
     share: 'Paylaş',
@@ -563,7 +567,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'Iznik',
     kufic: 'Coufique',
     stylePreview: 'Aperçu : {name}',
-    count: '{n} cartes',
+    count: { one: '{n} carte', many: '{n} de cartes', other: '{n} cartes' },
     none: 'Choisissez au moins une section.',
     saveAll: 'Tout enregistrer',
     share: 'Partager',
@@ -634,7 +638,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'Iznik',
     kufic: 'Cúfico',
     stylePreview: 'Vista previa: {name}',
-    count: '{n} tarjetas',
+    count: { one: '{n} tarjeta', many: '{n} de tarjetas', other: '{n} tarjetas' },
     none: 'Elige al menos una sección.',
     saveAll: 'Guardar todo',
     share: 'Compartir',
@@ -705,7 +709,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'ইজনিক টালি',
     kufic: 'কুফি লিপি',
     stylePreview: 'প্রিভিউ: {name}',
-    count: '{n}টি কার্ড',
+    count: { one: '{n}টি কার্ড', other: '{n}টি কার্ড' },
     none: 'অন্তত একটি অংশ বেছে নিন।',
     saveAll: 'সব সংরক্ষণ করুন',
     share: 'শেয়ার করুন',
@@ -776,7 +780,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'इज़निक टाइल',
     kufic: 'कूफ़ी लिपि',
     stylePreview: 'पूर्वावलोकन: {name}',
-    count: '{n} कार्ड',
+    count: { one: '{n} कार्ड', other: '{n} कार्ड' },
     none: 'कम से कम एक भाग चुनें।',
     saveAll: 'सब सहेजें',
     share: 'साझा करें',
@@ -841,8 +845,15 @@ export const styleName = (s: CardsStrings, st: Style, lang: string): string => {
 }
 export const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k: string) => String(v[k] ?? `{${k}}`))
 
-/** «{n} كروت» with the Arabic number's own form: كرت واحد، كرتان، ٣–١٠ كروت، ١١ فأكثر كرتًا. */
+/** «{n} كروت» by the language's plural rules (add-on 0072-add273 §4): in Arabic كرت واحد، كرتان، ٣–١٠ كروت، ١١–٩٩ كرتًا،
+ *  ١٠٠ كرت (and ١٠٣ كروت، ١١١ كرتًا: the last two digits decide, Intl.PluralRules' few, many and other). */
 export function countLine(lang: string, n: number, digits: string): string {
-  if (lang === 'ar') return n === 1 ? 'كرت واحد' : n === 2 ? 'كرتان' : n >= 3 && n <= 10 ? `${digits} كروت` : `${digits} كرتًا`
-  return fill(cardsStrings(lang).count, { n: digits })
+  const forms = cardsStrings(lang).count
+  let form: keyof Plural = 'other'
+  try {
+    form = new Intl.PluralRules(lang).select(n) as keyof Plural
+  } catch {
+    // a language the engine has no rules for: its `other`
+  }
+  return fill(forms[form] ?? forms.other, { n: digits })
 }
