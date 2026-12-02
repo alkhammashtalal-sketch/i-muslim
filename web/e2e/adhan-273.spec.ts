@@ -109,8 +109,8 @@ for (const lang of ['ar', 'en'] as const) {
     for (const b of await list.locator('.muezzin-pick, .sound-listen').all()) expect((await b.boundingBox())!.height).toBeGreaterThanOrEqual(44)
     expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0)
     if (SHOTS) {
-      await list.scrollIntoViewIfNeeded()
-      await sec.screenshot({ path: `${SHOTS}/settings-muezzins-${lang}-390.png` })
+      await list.evaluate((e) => e.scrollIntoView({ block: 'center' }))
+      await page.screenshot({ path: `${SHOTS}/settings-muezzins-${lang}-390.png` })
     }
     // (b) Doha's Fajr «استمع»: the Fajr clip the app carries, which opens on «الصلاة خير من النوم».
     await sec.getByTestId('adhan-muezzin-doha-fajr').click()
@@ -131,7 +131,10 @@ for (const lang of ['ar', 'en'] as const) {
     await sec.getByTestId('adhan-muezzin-khoj-fajr').click()
     await sec.getByTestId('adhan-muezzin-khoj-listen').click()
     await expect.poll(async () => String((await previews(page)).at(-1)?.url ?? '')).toMatch(/\/sounds\/adhan-short--khoj\.caf$/)
-    if (SHOTS) await sec.screenshot({ path: `${SHOTS}/settings-muezzins-khoj-${lang}-390.png` })
+    if (SHOTS) {
+      await list.evaluate((e) => e.scrollIntoView({ block: 'center' }))
+      await page.screenshot({ path: `${SHOTS}/settings-muezzins-khoj-${lang}-390.png` })
+    }
   })
 }
 
@@ -144,8 +147,8 @@ test('(c) the narrowest phone (320): the list fits, nothing scrolls sideways', a
   await expect(list).toBeVisible()
   expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0)
   if (SHOTS) {
-    await list.scrollIntoViewIfNeeded()
-    await page.getByTestId('adhan-settings').screenshot({ path: `${SHOTS}/settings-muezzins-ar-320.png` })
+    await list.evaluate((e) => e.scrollIntoView({ block: 'center' }))
+    await page.screenshot({ path: `${SHOTS}/settings-muezzins-ar-320.png` })
   }
 })
 
