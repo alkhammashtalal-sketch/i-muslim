@@ -735,7 +735,7 @@
   width: 100%;
   min-height: 54px;
   margin: 0;
-  padding: 14px 4px 0 0;
+  padding: 14px 4px 14px 0;
   padding-inline-start: 16px;
   border: 0;
   border-radius: 999px;
@@ -809,6 +809,61 @@
 .mh-ask .ask-now.send svg {
   width: 17px;
   height: 17px;
+}
+/* Add-on 0072-add271 (go.md §3, IMG_0410): the capsule grows with a wrapped question as a rounded box (a pill of 54 at one
+ * line), its text clear of the foot (the padding above and below); the three buttons are 40 px circles at one gap; the
+ * send's arrow at its circle's centre (its hidden label's flex gap had pushed it 4 px aside). */
+.mh-ask .ask-card form::before {
+  border-radius: 27px;
+}
+.mh-ask .ask-actions,
+.mh-ask .voice {
+  gap: 6px;
+}
+.mh-ask .voice-toggle,
+.mh-ask .mic-btn,
+.mh-ask .ask-now.send {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  min-height: 40px;
+  margin: 0;
+  padding: 0;
+  border-radius: 50%;
+}
+/* the mic drawn at 40 as the other two, its touch still 44 pt (add-on 0072-add252 §3.3): an invisible box centred on it,
+ * ::before, since its ::after is the recording ring (voice.css) */
+.mh-ask .mic-btn {
+  position: relative;
+}
+.mh-ask .mic-btn::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
+}
+.mh-ask .ask-now.send {
+  gap: 0;
+}
+/* The buttons under the question, at the capsule's end, when the longest suggestion would not stand on one line beside
+ * them (AskCard.tsx `stacked`): the field takes the capsule's whole width. */
+.mh-ask .ask-card form.is-stacked {
+  grid-template-columns: minmax(0, 1fr);
+}
+.mh-ask .ask-card form.is-stacked::before {
+  grid-row: 2 / span 2;
+}
+.mh-ask form.is-stacked textarea {
+  padding-inline-end: 16px;
+}
+.mh-ask form.is-stacked .ask-actions {
+  grid-column: 1;
+  grid-row: 3;
+  padding: 0 5px 7px;
 }
 .mh-chip {
   margin-top: 14px;

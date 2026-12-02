@@ -42,6 +42,10 @@ export function AskCard({
   const [value, setValue] = useState(() => (draft?.text ?? '').slice(0, MAX))
   const [i, setI] = useState(0)
   const ref = useRef<HTMLTextAreaElement>(null)
+  // The buttons under the question, inside the same capsule, when the longest suggestion would not stand on one line
+  // beside them (add-on 0072-add271, go.md §3: «What / is / Islam?» in a field of 80 px at 320). Measured on the text's
+  // own width against the room beside the buttons, so it never depends on the layout it chooses.
+  const [stacked, setStacked] = useState(false)
   const draftN = useRef(draft?.n ?? 0)
 
   useEffect(() => {
@@ -64,23 +68,44 @@ export function AskCard({
   // does not count in scrollHeight, so on build 16 «What are the pillars of faith?» was cut on its second line in a
   // one-line box (0069-add4), and sizing to the one shown would make the box jump every 4 seconds. Measured with each
   // suggestion as the value for a moment, then emptied again (no input event, so React's state is untouched).
+  // The suggestion shown sits in the middle of that box (add-on 0072-add271, go.md §3: a one-line suggestion in a box
+  // sized for a two-line one sat at its top), by a top padding of half the difference; a typed question starts at the top.
+  const shown = list[i % list.length] ?? ''
   const fit = useCallback(() => {
     const el = ref.current
     if (!el) return
     el.style.height = 'auto'
+    el.style.paddingTop = ''
     let h = el.scrollHeight
     const empty = !el.value
+    let own = 0
     if (empty) {
+      const ph = shown || t.placeholder
       for (const text of [...list, t.placeholder]) {
         el.value = text
         h = Math.max(h, el.scrollHeight)
+        if (text === ph) own = el.scrollHeight
       }
       el.value = ''
     }
     // a typed question scrolls past 140 px; a suggestion, shown as the placeholder, cannot scroll, so the empty box
     // holds the longest whole (the default look's narrower frame at 320 px needs ~200 in English, v2-0070-fit)
-    el.style.height = `${Math.min(h, empty ? 260 : 140)}px`
-  }, [list, t.placeholder])
+    const form = el.form
+    const actions = form?.querySelector<HTMLElement>('.ask-actions')
+    if (form && actions) {
+      const cs = getComputedStyle(el)
+      const ctx = document.createElement('canvas').getContext('2d')
+      if (ctx) {
+        ctx.font = cs.font
+        const wide = Math.max(...[...list, t.placeholder].map((x) => ctx.measureText(x).width))
+        const room = form.clientWidth - actions.offsetWidth - parseFloat(cs.paddingInlineStart) - parseFloat(cs.paddingInlineEnd)
+        setStacked(wide > room)
+      }
+    }
+    const box = Math.min(h, empty ? 260 : 140)
+    el.style.height = `${box}px`
+    if (empty && own && own < box) el.style.paddingTop = `${parseFloat(getComputedStyle(el).paddingTop) + (box - own) / 2}px`
+  }, [list, t.placeholder, shown])
   useLayoutEffect(fit, [fit, value])
   // Again when the width changes (rotation), when the text size changes (--phone-scale and the size classes on the root,
   // src/text-size.ts) and once the fonts are in.
@@ -103,7 +128,6 @@ export function AskCard({
     }
   }, [fit])
 
-  const shown = list[i % list.length] ?? ''
   const submit = () => {
     // The suggestion shown stands in for an empty box only on a press of «اسأل الآن», never for a voice turn.
     const q = (value.trim() || (dormant ? '' : shown)).slice(0, MAX)
@@ -127,6 +151,7 @@ export function AskCard({
   return (
     <section className="ask-card" aria-labelledby={dormant ? undefined : 'ask-card-h'} hidden={dormant}>
       <form
+        className={stacked ? 'is-stacked' : undefined}
         onSubmit={(e) => {
           e.preventDefault()
           submit()
