@@ -17,6 +17,7 @@ import { duration, fill } from '../../daily/format'
 import { openToday } from '../../daily/Screen'
 import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
+import { nowShortText } from '../../daily/prayer-now-text'
 import { cardHijri, occasionWhen } from '../occasions'
 import { HOME } from '../strings'
 import { hadithPath, navigate } from '../../../quran/route'
@@ -207,6 +208,10 @@ function NextPrayer({ lang, times, now, place, onCity }: { lang: string; times: 
         <span className="mh-next-name">{tt.prayers[next]}</span> <span className="mh-next-in">{when}</span>
       </a>
       {sunan && <p className="mh-next-sunan">{sunan.text}</p>}
+      {/* the prayer whose time is current, or the wait (add-on 0072-add271 §4) */}
+      <p className="mh-next-sunan" data-testid="home-prayer-now">
+        {nowShortText(state.now, lang as never, place.timeZone)}
+      </p>
       <div className="mh-table" data-testid="mihrab-table">
         {/* order B in every language: Fajr on the left, Isha the last on the right */}
         <div className="mh-cells" dir="ltr">

@@ -16,6 +16,7 @@ import { duration, fill } from '../../daily/format'
 import { openToday } from '../../daily/Screen'
 import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
+import { nowShortText } from '../../daily/prayer-now-text'
 import { cardName } from '../yourday/names'
 import type { CardId } from '../yourday/model'
 import type { YourDaySkin } from '../sections/context'
@@ -184,6 +185,10 @@ export function Sky1Next({ lang, times, now, onCity }: { lang: string; times: Ti
           <Fit className="g1-lbl-t">{title}</Fit>
         </h2>
         {sunan && <p className="g1-sunan">{sunan.text}</p>}
+        {/* the prayer whose time is current, or the wait (add-on 0072-add271 §4) */}
+        <p className="g1-sunan" data-testid="home-prayer-now">
+          {nowShortText(state.now, lang as never, place.timeZone)}
+        </p>
       </div>
       <a className="g1-next-main mh-next-main" href="/today/times" onClick={(e) => (e.preventDefault(), openToday('/today/times'))}>
         <span className="g1-next-name mh-next-name">

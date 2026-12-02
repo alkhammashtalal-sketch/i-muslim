@@ -10,6 +10,7 @@ import { TODAY } from '../../daily/strings-today'
 import { openToday } from '../../daily/Screen'
 import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
+import { nowShortText } from '../../daily/prayer-now-text'
 import { cardName } from '../yourday/names'
 import { roomTo, useFit } from '../mihrab/fit'
 import { KINDS } from '../mihrab/sunpath'
@@ -116,6 +117,10 @@ function Sky2NextOf({ lang, times, now, onCity, kaaba, kaabaLabel, occasion, fir
             </Fit>
           </span>
           {sunan && <span className="g2-sunan">{sunan.text}</span>}
+          {/* the prayer whose time is current, or the wait (add-on 0072-add271 §4) */}
+          <span className="g2-sunan" data-testid="home-prayer-now">
+            {nowShortText(state.now, lang as never, place.timeZone)}
+          </span>
         </a>
         {kaaba && <div className="g2-kaaba">{kaaba}</div>}
       </section>

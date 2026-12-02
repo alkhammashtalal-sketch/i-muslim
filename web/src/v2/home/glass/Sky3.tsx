@@ -12,6 +12,7 @@ import { duration, fill } from '../../daily/format'
 import { openToday } from '../../daily/Screen'
 import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
+import { nowShortText } from '../../daily/prayer-now-text'
 import { cardName } from '../yourday/names'
 import { roomTo, useFit } from '../mihrab/fit'
 import { KINDS, type SkyKey } from '../mihrab/sunpath'
@@ -79,6 +80,10 @@ export function Sky3Next({ lang, times, now, onCity, kaaba, kaabaLabel, occasion
               </span> <span className="g3-next-in mh-next-in">{when}</span>
             </span>
             {sunan && <span className="g3-sunan">{sunan.text}</span>}
+            {/* the prayer whose time is current, or the wait (add-on 0072-add271 §4) */}
+            <span className="g3-sunan" data-testid="home-prayer-now">
+              {nowShortText(state.now, lang as never, place.timeZone)}
+            </span>
           </a>
           {kaaba && (
             <div className="g3-kaaba">
