@@ -142,7 +142,7 @@ describe('iOS', () => {
   })
   it('the prayer widgets: built again after the next prayer, the entries running past it', () => {
     const w = read('web/ios/App/MuslimWidgets/Widgets.swift')
-    expect(w).toContain('policy = .after(Date(ms: WidgetReload.after(prayers: prayers, entries: dates.map { $0.ms }, now: now.ms)))')
+    expect(w).toContain('policy = .after(Date(ms: WidgetReload.capped(WidgetReload.after(prayers: prayers, entries: dates.map { $0.ms }, now: now.ms), now: now.ms)))') // add279: at most 3 h
     expect(w).toContain('let horizon = t0 + 36 * hour')
   })
 })

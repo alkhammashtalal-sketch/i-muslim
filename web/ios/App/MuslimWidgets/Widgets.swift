@@ -183,12 +183,13 @@ struct MuslimProvider: TimelineProvider {
             // documentation: «generate a timeline for as many future dates as possible»), so a reload the system puts
             // off never leaves a past prayer shown as the next. (No address here: the extension holds none.)
             let prayers = data?.days.flatMap { $0.times.filter { $0.prayer }.map { $0.at } } ?? []
-            policy = .after(Date(ms: WidgetReload.after(prayers: prayers, entries: dates.map { $0.ms }, now: now.ms)))
+            policy = .after(Date(ms: WidgetReload.capped(WidgetReload.after(prayers: prayers, entries: dates.map { $0.ms }, now: now.ms), now: now.ms)))
         default:
+            // Never more than three hours (add-on 0072-add279 §1): a render that failed is asked for again soon.
             if let last = dates.last, last > now {
-                policy = .after(last)
+                policy = .after(Date(ms: WidgetReload.capped(last.ms, now: now.ms)))
             } else {
-                policy = .after(now.addingTimeInterval(6 * 3600))
+                policy = .after(Date(ms: now.ms + WidgetReload.cap))
             }
         }
         completion(Timeline(entries: entries, policy: policy))
@@ -260,6 +261,14 @@ enum WidgetReload {
         if let last = entries.max(), last > now { return last }
         return now + 6 * 3_600_000
     }
+
+    /// The longest a widget waits before its timeline is built again (add-on 0072-add279 §1). A widget the system could
+    /// not draw (its extension stopped while drawing, as one stopped for memory is) stays blank, black in the dark,
+    /// until its timeline is asked for again: the adhkar widget's was the next midnight, the daily ones' up to three
+    /// days. Three hours at most: eight times a day, inside the 40 to 70 Apple's «Keeping a widget up to date» gives a
+    /// widget that is seen often.
+    static let cap = 3 * 3_600_000.0
+    static func capped(_ at: Double, now: Double) -> Double { min(at, now + cap) }
 }
 
 // MARK: - Container background and margins (iOS 17)

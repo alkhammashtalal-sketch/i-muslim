@@ -1,3 +1,4 @@
+import CoreText
 import SwiftUI
 #if os(iOS)
 import WidgetKit
@@ -52,14 +53,16 @@ enum MWFont {
 
     /// IBM Plex Sans Arabic, the interface. Fixed sizes: a widget's space is fixed, so the board's proportions hold.
     static func plex(_ size: CGFloat, _ weight: Weight = .regular) -> Font {
-        let name: String
+        Font.custom(plexName(weight), fixedSize: size)
+    }
+
+    static func plexName(_ weight: Weight) -> String {
         switch weight {
-        case .regular: name = "IBMPlexSansArabic-Regular"
-        case .medium: name = "IBMPlexSansArabic-Medium"
-        case .semibold: name = "IBMPlexSansArabic-SemiBold"
-        case .bold: name = "IBMPlexSansArabic-Bold"
+        case .regular: return "IBMPlexSansArabic-Regular"
+        case .medium: return "IBMPlexSansArabic-Medium"
+        case .semibold: return "IBMPlexSansArabic-SemiBold"
+        case .bold: return "IBMPlexSansArabic-Bold"
         }
-        return Font.custom(name, fixedSize: size)
     }
 
     /// Amiri, for the ayah, the hadith and the zikr.
@@ -77,6 +80,24 @@ enum MWFont {
     /// Amiri's own line is 1.758 em (ascent 1.124 + descent 0.634); the board's CSS line-height L needs this much more.
     static func amiriLineSpacing(_ size: CGFloat, cssLineHeight: CGFloat) -> CGFloat {
         max(0, (cssLineHeight - 1.758) * size)
+    }
+}
+
+// MARK: - Centred by the ink (CLAUDE.md §8, Talal 3 Dec 09:43; add-on 0072-add279 §1)
+
+enum MWInk {
+    /// How far to move a one-line text so its real ink, not its line box, sits in the middle of its frame: the line box
+    /// of a custom font is ascent + descent, and IBM Plex Sans Arabic keeps room above for the marks, so a word such as
+    /// «التالي» or «صحيح» drew 5–8 px low in its pill (measured on the simulator). Positive is down.
+    static func offset(_ text: String, font name: String, _ size: CGFloat) -> CGFloat {
+        guard !text.isEmpty, size > 0 else { return 0 }
+        let font = CTFontCreateWithName(name as CFString, size, nil)
+        let key = NSAttributedString.Key(kCTFontAttributeName as String)
+        let line = CTLineCreateWithAttributedString(NSAttributedString(string: text, attributes: [key: font]))
+        let ink = CTLineGetBoundsWithOptions(line, .useGlyphPathBounds)
+        guard ink.height > 0, ink.height.isFinite else { return 0 }
+        let ascent = CTFontGetAscent(font), descent = CTFontGetDescent(font)
+        return (descent - ascent) / 2 + (ink.maxY + ink.minY) / 2
     }
 }
 
@@ -487,6 +508,7 @@ struct GradeBadge: View {
             .font(MWFont.plex(11 * s, .semibold))
             .foregroundColor(Color(hex: 0x2f6b4a))
             .lineLimit(1)
+            .offset(y: MWInk.offset(text, font: MWFont.plexName(.semibold), 11 * s))     // centred by its ink (CLAUDE.md §8, add279)
             .padding(.horizontal, 10 * s)
             .padding(.vertical, 2 * s)
             .background(Capsule().fill(Color(hex: 0xdcefe3)))

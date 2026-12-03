@@ -178,13 +178,27 @@ describe('the black adhkar widget (add279 §1): the Swift compiled on the Mac', 
     expect(run('shown', '', 'travel:0,sleep:0', '')).toBe('') // nothing to show: the fixed dhikr
   })
 
-  it.runIf(canSwift)('reload: the next day’s start (crossing midnight, two days on); with nothing to show, in 30 minutes', () => {
+  it.runIf(canSwift)('reload: the next day’s start or 3 hours, whichever is first (across midnight, two days on); nothing to show: 30 minutes', () => {
     const day = 86_400_000
+    const h = 3_600_000
     const mid1 = Date.UTC(2026, 11, 2, 21) // 3 Dec 00:00 in Riyadh
     const now = mid1 - 11 * 60_000 // 2 Dec 23:49, Talal's screenshot
-    expect(Number(run('reload', '1', [mid1 - day, mid1, mid1 + day].join(','), String(now)))).toBe(mid1)
-    expect(Number(run('reload', '1', [mid1 - day, mid1, mid1 + day].join(','), String(mid1 + 1)))).toBe(mid1 + day)
-    expect(Number(run('reload', '1', [mid1 - day].join(','), String(now)))).toBe(now + 6 * 3_600_000)
+    const days = [mid1 - day, mid1, mid1 + day, mid1 + 2 * day].join(',')
+    expect(Number(run('reload', '1', days, String(now)))).toBe(mid1) // midnight first
+    expect(Number(run('reload', '1', days, String(mid1 + 1)))).toBe(mid1 + 1 + 3 * h) // then every 3 h, not 24
+    // walked on two days from 23:49: never more than 3 h apart, and each midnight is a reload
+    let t = now
+    const seen: number[] = []
+    while (t < now + 2 * day) {
+      const n = Number(run('reload', '1', days, String(t)))
+      expect(n - t).toBeLessThanOrEqual(3 * h)
+      expect(n).toBeGreaterThan(t)
+      seen.push(n)
+      t = n
+    }
+    expect(seen).toContain(mid1)
+    expect(seen).toContain(mid1 + day)
+    expect(Number(run('reload', '1', [mid1 - day].join(','), String(now)))).toBe(now + 3 * h)
     expect(Number(run('reload', '0', [mid1].join(','), String(now)))).toBe(now + 30 * 60_000)
   })
 
@@ -244,6 +258,14 @@ describe('the wiring (read from the Swift)', () => {
     const theme = read(`${W}/Theme.swift`)
     expect(theme).toContain('.resizable(resizingMode: .tile)')
     expect(theme).toContain('images.named[name] == nil ? MWTile.image(name, tile: CGSize(width: w, height: h)) : nil')
+  })
+
+  it('§8: the pager’s pill and the grade badge are centred by their ink, measured with CoreText in the fonts they draw', () => {
+    const theme = read(`${W}/Theme.swift`)
+    expect(theme).toContain('let ink = CTLineGetBoundsWithOptions(line, .useGlyphPathBounds)')
+    expect(theme).toContain('return (descent - ascent) / 2 + (ink.maxY + ink.minY) / 2')
+    expect(theme).toContain('.offset(y: MWInk.offset(text, font: MWFont.plexName(.semibold), 11 * s))')
+    expect(read(`${W}/NameViews.swift`)).toContain('.offset(y: MWInk.offset(text, font: MWFont.plexName(.semibold), 12 * s))')
   })
 
   it('the home screen’s countdown is in the reader’s digits, as the lock screen’s and every other number (Talal’s «5:29:46»)', () => {

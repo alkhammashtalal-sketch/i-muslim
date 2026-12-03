@@ -42,13 +42,13 @@ struct SunPathProvider: TimelineProvider {
         let data = WidgetStore.load()
         let now = Date()
         guard let data = data, let day = data.day(at: now) else {
-            completion(Timeline(entries: [MuslimEntry(date: now, data: data)], policy: .after(now.addingTimeInterval(6 * 3600))))
+            completion(Timeline(entries: [MuslimEntry(date: now, data: data)], policy: .after(Date(ms: now.ms + WidgetReload.cap))))
             return
         }
         let prayers = data.days.flatMap { $0.times.filter { $0.prayer }.map { $0.at } }
         let dates = SunPath.entries(now: now.ms, until: day.end + 6 * 3_600_000, prayers: prayers)
         completion(Timeline(entries: dates.map { MuslimEntry(date: Date(ms: $0), data: data) },
-                            policy: .after(Date(ms: day.end + 1000))))       // just after the place's midnight
+                            policy: .after(Date(ms: WidgetReload.capped(day.end + 1000, now: now.ms)))))   // the place's midnight, or 3 hours (add279)
     }
 }
 

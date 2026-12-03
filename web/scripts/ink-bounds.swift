@@ -6,6 +6,8 @@
 //       frame's centre (px, + is right/down), dy as % of the frame's height, and pass (|dy| ≤ max(1.5 px at 390 wide
 //       scaled to the image, 4% of the frame) and the same for dx unless --start: an intended alignment to the start).
 //   swift web/scripts/ink-bounds.swift diff <a.png> <b.png> <x> <y> <w> <h> → pixels whose channels differ by > 24.
+//   swift web/scripts/ink-bounds.swift frame <png> <x> <y> [tolerance=22] → the box of the fill around (x, y): every
+//     pixel joined to it whose colour is within the tolerance of its colour (a tile, a pill, a band), then `ink` in it.
 import CoreGraphics
 import Foundation
 import ImageIO
@@ -69,6 +71,22 @@ case "diff":
         }
     }
     out(["differing": n, "of": fw * fh, "pct": (Double(n) / Double(fw * fh) * 10000).rounded() / 100])
+case "frame":
+    let b = Bitmap(a[2])
+    let sx = int(3), sy = int(4), tol = a.count > 5 ? Int(a[5])! : 22
+    let seed = b.rgb(sx, sy)
+    var seen = [Bool](repeating: false, count: b.w * b.h)
+    var stack = [(sx, sy)]
+    var minX = sx, maxX = sx, minY = sy, maxY = sy
+    while let (x, y) = stack.popLast() {
+        guard x >= 0, y >= 0, x < b.w, y < b.h, !seen[y * b.w + x] else { continue }
+        let c = b.rgb(x, y)
+        guard max(abs(c.0 - seed.0), abs(c.1 - seed.1), abs(c.2 - seed.2)) <= tol else { continue }
+        seen[y * b.w + x] = true
+        minX = min(minX, x); maxX = max(maxX, x); minY = min(minY, y); maxY = max(maxY, y)
+        stack.append((x + 1, y)); stack.append((x - 1, y)); stack.append((x, y + 1)); stack.append((x, y - 1))
+    }
+    print("\(minX) \(minY) \(maxX - minX + 1) \(maxY - minY + 1)")
 default:
-    print("ink-bounds.swift ink|diff …")
+    print("ink-bounds.swift ink|diff|frame …")
 }

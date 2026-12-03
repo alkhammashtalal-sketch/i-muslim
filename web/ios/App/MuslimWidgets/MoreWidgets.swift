@@ -105,7 +105,7 @@ struct MoreProvider: TimelineProvider {
             let dates = MoreProvider.dates(schedule, data: data, now: now)
             let last = dates.last ?? now
             completion(Timeline(entries: dates.map { MuslimEntry(date: $0, data: data) },
-                                policy: .after(last > now ? last : now.addingTimeInterval(6 * 3600))))
+                                policy: .after(Date(ms: WidgetReload.capped(last > now ? last.ms : now.ms + WidgetReload.cap, now: now.ms)))))
             return
         }
         // «اليوم»: the weather asked when due (at most every 30 minutes), then the entries; built again in 30 minutes.

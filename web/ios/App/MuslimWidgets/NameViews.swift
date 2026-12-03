@@ -371,6 +371,7 @@ struct NamePill: View {
                     .font(MWFont.plex(12 * s, .semibold))
                     .lineLimit(1)
                     .minimumScaleFactor(0.7)
+                    .offset(y: MWInk.offset(text, font: MWFont.plexName(.semibold), 12 * s))     // centred by its ink (§8)
                 if turn > 0 { chevron("chevron.forward") }
             }
         }

@@ -144,7 +144,8 @@ describe('the widget «مسار الشمس» (§4)', () => {
   })
   it('the timeline: ten-minute steps up to six hours past the place’s midnight, built again just after it', () => {
     expect(src).toContain('SunPath.entries(now: now.ms, until: day.end + 6 * 3_600_000, prayers: prayers)')
-    expect(src).toContain('policy: .after(Date(ms: day.end + 1000))')
+    // add279 §1: just after the place's midnight, or in three hours if that comes first (a failed render heals)
+    expect(src).toContain('policy: .after(Date(ms: WidgetReload.capped(day.end + 1000, now: now.ms)))')
   })
   it('the gallery name and description: keys in the String Catalog, Arabic and English by hand, every locale of the catalog translated (stage E)', () => {
     const cat = JSON.parse(read(`${W}/Localizable.xcstrings`)) as { strings: Record<string, { localizations: Record<string, { stringUnit: { value: string } }> }> }

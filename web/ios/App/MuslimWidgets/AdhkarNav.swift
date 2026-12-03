@@ -141,12 +141,14 @@ enum AdhkarNav {
         ordered(order: order, all: sections.filter(\.filled).map(\.id), chosen: chosen)
     }
 
-    /// When the widget reads the file again (ms since 1970): the next day's start; with nothing of the app's to show
-    /// (the fixed dhikr shows), in 30 minutes, so it comes back once the app has written its file; with no day ahead
-    /// in the file, in six hours.
+    /// When the widget reads the file again (ms since 1970): the next day's start or three hours, whichever is first;
+    /// with nothing of the app's to show (the fixed dhikr shows), in 30 minutes, so it comes back once the app has
+    /// written its file.
     static func reloadAfter(hasSections: Bool, dayStarts: [Double], now: Double) -> Double {
         if !hasSections { return now + 30 * 60_000 }
-        return dayStarts.filter { $0 > now }.min() ?? now + 6 * 3_600_000
+        // never more than three hours, as every widget (Widgets.swift WidgetReload.cap): a render that failed is asked
+        // for again soon, not at the next midnight as before
+        return min(dayStarts.filter { $0 > now }.min() ?? .infinity, now + 3 * 3_600_000)
     }
 }
 
