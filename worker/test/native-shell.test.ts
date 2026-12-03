@@ -391,7 +391,7 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     expect(p).not.toMatch(/<true\/>/)
   })
 
-  it('iOS widget privacy manifest: its own bundle, no tracking; coarse location only (the weather of «اليوم», add-on 0072-add246 §2.1), not linked; UserDefaults of the App Group only (1C8F.1), in the extension\'s resources', () => {
+  it('iOS widget privacy manifest: its own bundle, no tracking; coarse location only (the weather of «اليوم», add-on 0072-add246 §2.1), not linked; UserDefaults of the App Group only (1C8F.1) and widgets.json\'s file stamp in the App Group only (C617.1, add-on 0072-add279 §1), in the extension\'s resources', () => {
     const p = read('ios/App/MuslimWidgets/PrivacyInfo.xcprivacy')
     expect(p).toMatch(/<key>NSPrivacyTracking<\/key>\s*<false\/>/)
     expect(p).toMatch(/<key>NSPrivacyTrackingDomains<\/key>\s*<array\/>/)
@@ -399,8 +399,8 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     expect(collected).toEqual(['NSPrivacyCollectedDataTypeCoarseLocation'])
     expect(p).toMatch(/<key>NSPrivacyCollectedDataTypeLinked<\/key>\s*<false\/>/)
     const api = p.slice(p.indexOf('<key>NSPrivacyAccessedAPITypes</key>'), p.indexOf('<key>NSPrivacyCollectedDataTypes</key>'))
-    expect([...api.matchAll(/<string>(NSPrivacyAccessedAPICategory[A-Za-z]+)<\/string>/g)].map((m) => m[1])).toEqual(['NSPrivacyAccessedAPICategoryUserDefaults'])
-    expect([...api.matchAll(/<string>([0-9A-F]{4}\.\d)<\/string>/g)].map((m) => m[1])).toEqual(['1C8F.1'])
+    expect([...api.matchAll(/<string>(NSPrivacyAccessedAPICategory[A-Za-z]+)<\/string>/g)].map((m) => m[1])).toEqual(['NSPrivacyAccessedAPICategoryUserDefaults', 'NSPrivacyAccessedAPICategoryFileTimestamp'])
+    expect([...api.matchAll(/<string>([0-9A-F]{4}\.\d)<\/string>/g)].map((m) => m[1])).toEqual(['1C8F.1', 'C617.1'])
     expect(p).not.toMatch(/<true\/>/)
     // The reason holds only while the extension's UserDefaults are the App Group's suite, never .standard.
     const swift = ['MuslimWidgets', 'Shared'].flatMap((d) =>
@@ -409,7 +409,15 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     const uses = swift.flatMap((s) => [...s.matchAll(/UserDefaults[.(][^\n]*/g)].map((m) => m[0]))
     expect(uses.length).toBeGreaterThan(0)
     for (const u of uses) expect(u).toMatch(/^UserDefaults\(suiteName: WidgetStore\.group\)/)
-    for (const s of swift) expect(s).not.toMatch(/attributesOfItem|creationDate|modificationDate|systemUptime|mach_absolute_time|volumeAvailableCapacity|activeInputModes/)
+    for (const s of swift) expect(s).not.toMatch(/creationDate|systemUptime|mach_absolute_time|volumeAvailableCapacity|activeInputModes/)
+    // C617.1 holds only while the one file-metadata read is WidgetFileStamp's, of a file in the App Group's container
+    // (add-on 0072-add279 §1): one attributesOfItem in all the extension's Swift, inside WidgetFileStamp.
+    const stampUses = swift.flatMap((s) => [...s.matchAll(/attributesOfItem|modificationDate|fileModificationDate|contentModificationDate|\bstat\(/g)].map((m) => m[0]))
+    expect(stampUses).toEqual(['attributesOfItem', 'modificationDate'])
+    const wd = read('ios/App/MuslimWidgets/WidgetData.swift')
+    const stamp = wd.slice(wd.indexOf('enum WidgetFileStamp'), wd.indexOf('final class WidgetDecodeCache'))
+    expect(stamp).toContain('attributesOfItem')
+    expect(stamp).toContain('modificationDate')
     // In the widget target's Resources phase (7A1C0E87…), not the app's.
     const pbx = read('ios/App/App.xcodeproj/project.pbxproj')
     const phase = pbx.slice(pbx.indexOf('7A1C0E872F8D4A0100C0FFEE /* Resources */ = {'))

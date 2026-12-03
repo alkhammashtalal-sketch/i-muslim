@@ -9,13 +9,15 @@
   «اليوم» asks api.open-meteo.com for the weather of the place the app saved, its latitude and longitude rounded to
   0.1° (about 11 km), at most every 30 minutes, with no cookie, account or identifier and nothing to our server.
 
-  Required-reason APIs: one. NamePageStore (NameViews.swift) keeps the «اسم الله لليوم» widget's page per size in
+  Required-reason APIs: two. NamePageStore (NameViews.swift) keeps the «اسم الله لليوم» widget's page per size in
   UserDefaults(suiteName: "group.com.alkhammashtalal.imuslim"), the App Group the app and the extension share, so the
   user-defaults category is declared with reason 1C8F.1: information only the members of the same App Group read and
   write (https://developer.apple.com/documentation/bundleresources/app-privacy-configuration/nsprivacyaccessedapitypes/nsprivacyaccessedapitype).
   The rest reads and writes JSON files in that App Group's container (FileManager.containerURL, Data(contentsOf:),
-  Data.write), which asks for no file date or size: no file-timestamp category. No disk space, system boot time or
-  active keyboard API.
+  Data.write). And WidgetFileStamp (WidgetData.swift, add-on 0072-add279 §1) reads widgets.json's modification date,
+  size and file number with FileManager.attributesOfItem, only for that file in the App Group's container, to know when
+  the one shared decoded copy is stale: the file-timestamp category with reason C617.1 (metadata of files inside the
+  app group container; nothing leaves the device). No disk space, system boot time or active keyboard API.
 
   Collected data: coarse location, as the app declares it (App/PrivacyInfo.xcprivacy): Open-Meteo's terms say it keeps
   server logs, which may hold the rounded coordinates, for 90 days, and links no address to anyone. Not linked to the
@@ -35,6 +37,14 @@
 			<key>NSPrivacyAccessedAPITypeReasons</key>
 			<array>
 				<string>1C8F.1</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryFileTimestamp</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>C617.1</string>
 			</array>
 		</dict>
 	</array>
