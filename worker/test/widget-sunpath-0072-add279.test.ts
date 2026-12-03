@@ -129,8 +129,9 @@ describe('the wiring (read from the Swift)', () => {
     expect(read(`${W}/SunPathViews.swift`)).toContain('Text(timerInterval: min(now, d.next.at)...d.next.at, countsDown: true)')
   })
   it('the name of the day’s ayah page: the Complex’s Uthmanic text in its Hafs font where the app wrote it (waqf marks on their words)', () => {
-    expect(read(`${W}/NameViews.swift`)).toContain('.font(page.uthmani != nil ? MWFont.hafs(a) : MWFont.amiri(a))')
-    expect(read(`${W}/PagedViews.swift`)).toContain('runs: [MWRun(text: p.uthmani ?? p.text ?? "")], face: p.uthmani != nil ? .hafs : .amiri')
+    // its size and lines since Talal's 4 Dec decision: widget-name-waqf-0072-add279.test.ts
+    expect(read(`${W}/NameViews.swift`)).toContain('.font(NameAyahType.face(page).font(a))')
+    expect(read(`${W}/PagedViews.swift`)).toContain('runs: [MWRun(text: uthmani ?? p.text ?? "")], face: uthmani != nil ? .hafs : .amiri')
     const names = read('web/src/native/widget-names.ts')
     expect(names).toContain('const cx = isAndroid() ? null : await complexOf(Number(m[1]), Number(m[2]))')
     expect(names).toContain('...(cx && { uthmani: cx.text }),')

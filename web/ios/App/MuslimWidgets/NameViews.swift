@@ -455,6 +455,47 @@ struct PartLabel: View {
     }
 }
 
+// MARK: - The ayah's type (add-on 0072-add279 §1-ب; Talal 4 Dec: the waqf fix without losing 1.3.2's size)
+
+/// The name of the day's ayah: the Complex's Uthmanic text exactly as the app wrote it (`uthmani`), in the Complex's
+/// Hafs font, its waqf marks on their words; else the reading text in Amiri, as 1.3.2. The Hafs face draws its letters
+/// smaller than Amiri at the same point size (alef 0.63 em against 0.72; an ayah's letters 1.13 to 1.23 times smaller,
+/// measured with CoreText on the two font files), so at Amiri's 19 / 16 points the ayah read smaller and fitted on one
+/// line. It takes up to `hafsScale` more points, never fewer than Amiri's, and wraps over as many lines as it needs at
+/// word breaks (the pages divide it, MWPaginate): no line limit, no shrinking to one line, and the text is never touched.
+enum NameAyahType {
+    /// Letter for letter as large as Amiri's (measured on the simulator: «الذي له ملك السماوات والأرض والله على كل»
+    /// 778 px wide in Amiri 19, 809 in Hafs 22.4; its letters as tall).
+    static let hafsScale: CGFloat = 1.18
+    /// The sizes tried, largest first; the last is Amiri's own point size, the floor.
+    static let steps: [CGFloat] = [hafsScale, 1.12, 1.06, 1]
+
+    /// An ayah that 1.3.2's Amiri showed whole on its first page of this box stays whole there: the largest step that
+    /// keeps it there (the medium's 85:9 at 1.12, instead of leaving «شَهِيدٌ» alone on a second page); its meaning, outside
+    /// Arabic, follows on the pages after it as before. One that 1.3.2 already divided takes the full size and the pages
+    /// it needs.
+    static func scale(day: WidgetData.NameDay, labels: WidgetData.Labels, s: CGFloat, base: CGFloat, fullColor: Bool,
+                      size: CGSize, foot: CGFloat, firstShrink: CGFloat, onFirst: Bool) -> CGFloat {
+        guard day.pages.contains(where: { $0.kind == "ayah" && $0.uthmani != nil }) else { return hafsScale }
+        func pages(_ nb: NameBlocks) -> Int {
+            guard let i = nb.ayahBlock else { return 0 }
+            return MWPagedRegion.pages([nb.blocks[i]], size: size, top: 0, foot: foot, inset: EdgeInsets(),
+                                       firstShrink: firstShrink, onFirstLayout: onFirst).count
+        }
+        let was = pages(NameBlocks(day: day, labels: labels, s: s, base: base, fullColor: fullColor, reading: true))
+        guard was <= 1 else { return hafsScale }
+        for k in steps.dropLast() where pages(NameBlocks(day: day, labels: labels, s: s, base: base, fullColor: fullColor, hafs: k)) <= 1 {
+            return k
+        }
+        return steps[steps.count - 1]
+    }
+
+    static func text(_ p: WidgetData.NamePage) -> String { p.uthmani ?? p.text ?? "" }
+    static func face(_ p: WidgetData.NamePage) -> MWFace { p.uthmani != nil ? .hafs : .amiri }
+    /// The ayah's point size from the board's Amiri size `a` (already scaled to the widget).
+    static func size(_ p: WidgetData.NamePage, _ a: CGFloat) -> CGFloat { p.uthmani != nil ? a * hafsScale : a }
+}
+
 // MARK: - One page's content (large and medium)
 
 /// A page of the name's day, as large as fits in its box: the ayah never cut, the others cut at a whole sentence.
@@ -484,7 +525,7 @@ struct NamePageContent: View {
     // The ayah: whole at 1 … 0.7, its meaning with it while it fits (else the ayah alone), else its place.
     @ViewBuilder private var ayah: some View {
         // the Complex's Uthmanic text in its Hafs font where the app wrote it (add279 §1-ب: the waqf marks on their words)
-        let text = page.uthmani ?? page.text ?? ""
+        let text = NameAyahType.text(page)
         if #available(iOS 16.0, macOS 13.0, *) {
             ViewThatFits(in: .vertical) {
                 ForEach(MWTry.scales("am", [1, 0.9, 0.8, 0.7])) { t in ayahBlock(text, t.k, meaning: true) }
@@ -499,12 +540,12 @@ struct NamePageContent: View {
     }
 
     private func ayahBlock(_ text: String, _ k: CGFloat, meaning: Bool) -> some View {
-        let a = base * s * k
+        let a = NameAyahType.size(page, base * s * k)
         return VStack(spacing: 4 * s) {
             PartLabel(text: page.label, s: s)
             note
             Text(text)
-                .font(page.uthmani != nil ? MWFont.hafs(a) : MWFont.amiri(a))
+                .font(NameAyahType.face(page).font(a))
                 .lineSpacing(MWFont.amiriLineSpacing(a, cssLineHeight: 1.75))
                 .accessibilityLabel(page.text ?? text)       // VoiceOver reads the reading text, as «آية اليوم»
                 .foregroundColor(ink)
