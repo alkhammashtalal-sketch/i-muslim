@@ -474,11 +474,18 @@ struct MWPagedRegion: View {
         }
     }
 
+    /// The pages of `blocks` in a region of this size, as `layout` divides them (the name widget's ayah measures its
+    /// size with it: NameViews.swift NameAyahType.scale).
+    static func pages(_ blocks: [MWBlock], size: CGSize, top: CGFloat, foot: CGFloat, inset: EdgeInsets, firstShrink: CGFloat,
+                      onFirstLayout: Bool) -> [[MWFragment]] {
+        let h = size.height - top - foot - inset.top - inset.bottom
+        let first = onFirstLayout ? h : h - firstShrink, rest = onFirstLayout ? h + firstShrink : h
+        return MWPaginate.pages(blocks, width: size.width - inset.leading - inset.trailing, first: first, rest: rest)
+    }
+
     private func layout(_ size: CGSize) -> (page: [MWFragment], state: MWPagerState, footer: Bool) {
         func pages(_ foot: CGFloat) -> [[MWFragment]] {
-            let h = size.height - top - foot - inset.top - inset.bottom
-            let first = onFirstLayout ? h : h - firstShrink, rest = onFirstLayout ? h + firstShrink : h
-            return MWPaginate.pages(blocks, width: size.width - inset.leading - inset.trailing, first: first, rest: rest)
+            MWPagedRegion.pages(blocks, size: size, top: top, foot: foot, inset: inset, firstShrink: firstShrink, onFirstLayout: onFirstLayout)
         }
         var all = pages(footerAlways ? footer + footerGap : 0)
         if !footerAlways && all.count > 1 { all = pages(footer + footerGap) }
