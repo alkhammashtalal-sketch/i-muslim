@@ -443,7 +443,8 @@ describe('what the iPhone build carries', () => {
   it('the files are in their targets: the plan and the activity in both, the alarm in the app only, the views in the extension', () => {
     const pbx = read('web/ios/App/App.xcodeproj/project.pbxproj')
     const count = (name: string) => (pbx.match(new RegExp(`/\\* ${name.replace('.', '\\.')} in Sources \\*/ = \\{isa = PBXBuildFile`, 'g')) ?? []).length
-    expect(count('PrayerPlan.swift')).toBe(2)
+    // and the Apple Watch's app and its complications read the same next prayer (add-on 0072-add278 §2, Shared/WatchSlice.swift)
+    expect(count('PrayerPlan.swift')).toBe(4)
     expect(count('PrayerCountdown.swift')).toBe(2)
     for (const f of ['FajrAlarm.swift', 'FajrAlarmPlugin.swift', 'PrayerCountdownPlugin.swift', 'MuslimBackground.swift', 'CountdownViews.swift', 'CountdownWidgets.swift']) expect(count(f), f).toBe(1)
     for (const l of LANGS) expect(pbx).toContain(`path = ${l}.lproj/Countdown.strings;`)
