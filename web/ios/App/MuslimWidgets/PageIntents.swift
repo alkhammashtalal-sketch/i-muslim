@@ -127,12 +127,13 @@ struct AdhkarCategoryEntity: AppEntity {
 
     /// Every category the app wrote, in the order the reader set in the app; before the app writes them, the grid's seven.
     static func all() -> [AdhkarCategoryEntity] {
-        if let a = WidgetStore.load()?.more?.adhkar {
+        let data = WidgetStore.load()                   // the one shared copy (add-on 0072-add279 §1)
+        if let a = data?.more?.adhkar {
             let byId = Dictionary(a.cats.map { ($0.id, $0) }, uniquingKeysWith: { x, _ in x })
             let ordered = a.order.compactMap { byId[$0] } + a.cats.filter { !a.order.contains($0.id) }
             return ordered.map { AdhkarCategoryEntity(id: $0.id, name: $0.name) }
         }
-        return MawaqifView.buttons(WidgetStore.load()).filter { $0.id != "all" }.map { AdhkarCategoryEntity(id: $0.id, name: $0.name) }
+        return MawaqifView.buttons(data).filter { $0.id != "all" }.map { AdhkarCategoryEntity(id: $0.id, name: $0.name) }
     }
 }
 
@@ -179,8 +180,9 @@ struct AdhkarPagesProvider: AppIntentTimelineProvider {
         let ids = configuration.categories?.map(\.id) ?? []
         let data = WidgetStore.load()
         let now = Date()
-        // The app's file changes with the language: read again at each day's start.
-        let next = data?.days.first(where: { $0.start > now.ms }).map { Date(ms: $0.start) } ?? now.addingTimeInterval(6 * 3600)
+        // The app's file changes with the language: read again at each day's start; with no adhkar to show (no file,
+        // one that does not decode, or one older than build 32) the fixed dhikr shows and the file is read again soon.
+        let next = AdhkarPagesModel.reload(data, now: now)
         return Timeline(entries: [AdhkarEntry(date: now, data: data, ids: ids)], policy: .after(next))
     }
 }

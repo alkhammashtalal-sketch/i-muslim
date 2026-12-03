@@ -176,7 +176,9 @@ describe('the wiring (add264)', () => {
   it('small, medium and large; the configuration chooses the sections, none is all of them', () => {
     expect(intents).toContain('.supportedFamilies([.systemSmall, .systemMedium, .systemLarge])')
     expect(intents).toContain('var categories: [AdhkarCategoryEntity]?')
-    expect(views).toContain('AdhkarNav.ordered(order: a.order, all: a.cats.map(\\.id), chosen: ids)')
+    // add279 §1: through AdhkarNav.shown, which is `ordered` over the sections that have a dhikr
+    expect(views).toContain('AdhkarNav.shown(order: a.order, sections: sections, chosen: ids)')
+    expect(read(`${W}/AdhkarNav.swift`)).toContain('ordered(order: order, all: sections.filter(\\.filled).map(\\.id), chosen: chosen)')
     // build 33's stream of the first seven is gone
     expect(views).not.toContain('a.order.prefix(unconfigured)')
   })

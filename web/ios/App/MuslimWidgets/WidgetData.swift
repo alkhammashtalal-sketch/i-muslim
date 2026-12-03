@@ -13,14 +13,69 @@ enum WidgetStore {
         FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: group)?.appendingPathComponent(file)
     }
 
+    /// The file decoded once per process and shared by every widget (add-on 0072-add279 §1). One extension process draws
+    /// all of the app's widgets; before this each timeline, snapshot and the adhkar widget's settings decoded the whole
+    /// file again (about 1.5 MB held per copy of a 350 KB file, measured), so «reload all» of fourteen widgets held
+    /// fourteen copies at once and the process peaked at 31 MB in the simulator, over the widgets' ~30 MB (Apple's
+    /// forums; Apple documents no figure): a process killed while drawing leaves the widget black. Now one copy, decoded
+    /// under a lock (never two at once), read again only when the app writes a new file (its date, size or file number).
     static func load() -> WidgetData? {
-        guard let url = url, let data = try? Data(contentsOf: url) else { return nil }
-        return try? JSONDecoder().decode(WidgetData.self, from: data)
+        guard let url = url else { return nil }
+        return cache.value(stamp: WidgetFileStamp.of(url)) { decode(try? Data(contentsOf: url)) }
+    }
+
+    /// The file's bytes as the widgets read them; nil (never a crash) for no file, an empty one or one that does not
+    /// decode, and every widget then shows its own fallback.
+    static func decode(_ raw: Data?) -> WidgetData? {
+        guard let raw = raw, !raw.isEmpty else { return nil }
+        return try? JSONDecoder().decode(WidgetData.self, from: raw)
     }
 
     static func save(_ value: WidgetData) {
         guard let url = url, let data = try? JSONEncoder().encode(value) else { return }
         try? data.write(to: url, options: .atomic)
+        cache.clear()
+    }
+
+    static let cache = WidgetDecodeCache<WidgetData>()
+}
+
+/// What tells one widgets.json from the next: its modification date, size and file number (the app writes atomically,
+/// so a new file is a new file number); "" when there is no file.
+enum WidgetFileStamp {
+    static func of(_ url: URL) -> String {
+        guard let a = try? FileManager.default.attributesOfItem(atPath: url.path) else { return "" }
+        let t = (a[.modificationDate] as? Date)?.timeIntervalSince1970 ?? 0
+        let n = (a[.size] as? NSNumber)?.int64Value ?? -1
+        let f = (a[.systemFileNumber] as? NSNumber)?.int64Value ?? -1
+        return "\(t)|\(n)|\(f)"
+    }
+}
+
+/// One decoded value per process, kept while the stamp holds; the decoding runs under the lock, so callers on other
+/// threads wait for the one copy instead of decoding their own.
+final class WidgetDecodeCache<T> {
+    private let lock = NSLock()
+    private var stamp: String?
+    private var stored: T?
+    private(set) var decodes = 0
+
+    func value(stamp: String, _ decode: () -> T?) -> T? {
+        lock.lock()
+        defer { lock.unlock() }
+        if !stamp.isEmpty, stamp == self.stamp { return stored }
+        stored = nil                    // the old copy goes before the new one is made
+        stored = decode()
+        decodes += 1
+        self.stamp = stamp.isEmpty ? nil : stamp
+        return stored
+    }
+
+    func clear() {
+        lock.lock()
+        stamp = nil
+        stored = nil
+        lock.unlock()
     }
 }
 

@@ -133,6 +133,21 @@ enum AdhkarNav {
         let out = seq.filter { pick.contains($0) }
         return out.isEmpty ? seq : out
     }
+
+    /// The sections the widget shows (add-on 0072-add279 §1): `ordered`, of those with at least one dhikr only, so a
+    /// section the app wrote empty is never an empty page, and a choice of sections that no longer exist (an id
+    /// changed in an update) is every section, never nothing.
+    static func shown(order: [String], sections: [(id: String, filled: Bool)], chosen: [String]) -> [String] {
+        ordered(order: order, all: sections.filter(\.filled).map(\.id), chosen: chosen)
+    }
+
+    /// When the widget reads the file again (ms since 1970): the next day's start; with nothing of the app's to show
+    /// (the fixed dhikr shows), in 30 minutes, so it comes back once the app has written its file; with no day ahead
+    /// in the file, in six hours.
+    static func reloadAfter(hasSections: Bool, dayStarts: [Double], now: Double) -> Double {
+        if !hasSections { return now + 30 * 60_000 }
+        return dayStarts.filter { $0 > now }.min() ?? now + 6 * 3_600_000
+    }
 }
 
 /// The state kept in the App Group, one per widget size and choice of sections (a widget has no identity of its own).
@@ -140,6 +155,10 @@ enum AdhkarNavStore {
     static let key = "adhkarWidget.nav"
 
     static func scope(family: String, ids: [String]) -> String { "\(family)|\(ids.joined(separator: ","))" }
+
+    /// The fixed dhikr's own state per size (add-on 0072-add279 §1): its pages turn as a section's do.
+    static let fallbackPrefix = "fallback|"
+    static func fallbackScope(family: String) -> String { fallbackPrefix + family }
 
     static func load(_ scope: String, _ defaults: UserDefaults?) -> AdhkarNavState {
         defaults?.string(forKey: "\(key).\(scope)").flatMap { AdhkarNavState(encoded: $0) } ?? AdhkarNavState()
@@ -151,8 +170,73 @@ enum AdhkarNavStore {
 
     @discardableResult
     static func apply(_ a: AdhkarNavAction, _ scope: String, _ defaults: UserDefaults?) -> AdhkarNavState {
-        let s = AdhkarNav.apply(load(scope, defaults), a)
+        var cur = load(scope, defaults)
+        if scope.hasPrefix(fallbackPrefix) { cur.section = AdhkarFallback.id }      // one section, no list
+        let s = AdhkarNav.apply(cur, a)
         save(s, scope, defaults)
         return s
+    }
+}
+
+// MARK: - The fixed dhikr (add-on 0072-add279 §1)
+
+/// What the adhkar widget shows when it has nothing of its own to show: no file yet, one that does not decode, one
+/// written before build 32, or no section with a dhikr in it, and its placeholder. Never black, never empty. It is one
+/// of the app's own adhkar, copied byte for byte from data/mawaqif.json (situation «majlis», HadeethEnc 66257,
+/// graded صحيح), with the app's own line before it in the ten languages, its source in Arabic, and outside
+/// Arabic the English meaning of Hisn al-Muslim on IslamHouse (data/hisn-meanings/en.json «mq:majlis-0») with the
+/// edition's credit as the app writes it (hisn-model.ts hisnCredit). worker/test/widget-black-0072-add279.test.ts
+/// checks every string against those files. Nothing here is written by us or by a model.
+enum AdhkarFallback {
+    static let id = "majlis"
+    static let hadith = "66257"
+    static let grade = "صحيح"
+    static let text = "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ"
+    static let attribution = "رواه أبو داود والترمذي"
+    static let url = "imuslim://mawaqif/majlis"
+    static let names: [String: String] = [
+        "ar": "كفارة المجلس",
+        "en": "Ending a gathering",
+        "ur": "مجلس کا کفارہ",
+        "id": "Penutup majelis",
+        "ms": "Penutup majlis",
+        "tr": "Meclis keffareti",
+        "fr": "La fin d'une assemblée",
+        "es": "Al terminar una reunión",
+        "bn": "মজলিসের কাফফারা",
+        "hi": "मजलिस का कफ़्फ़ारा",
+    ]
+    static let intros: [String: String] = [
+        "ar": "تقول قبل أن تقوم من مجلسك:",
+        "en": "Before you rise from a gathering, say:",
+        "ur": "مجلس سے اٹھنے سے پہلے کہیں:",
+        "id": "Sebelum bangkit dari majelis, ucapkan:",
+        "ms": "Sebelum bangun dari majlis, ucapkan:",
+        "tr": "Meclisten kalkmadan önce şöyle deyin:",
+        "fr": "Avant de quitter une assemblée, dites :",
+        "es": "Antes de levantarte de una reunión, di:",
+        "bn": "মজলিস থেকে ওঠার আগে বলুন:",
+        "hi": "मजलिस से उठने से पहले कहें:",
+    ]
+    static let meaningEn = "Glory and praise be to You, O Allah. I testify that there is no god but You. I seek Your forgiveness and I repent to You."
+    static let creditEn = "Hisn Al-Muslim  (Fortress of the Muslim) Supplications from the Qur’an and Sunnah · Message of The Two Holy Mosques · IslamHouse"
+
+    /// The page in a language: Arabic with its source; one of the other nine with the app's line in it; any other
+    /// language with the English line. Outside Arabic the English meaning and its credit follow the Arabic.
+    struct Page: Equatable {
+        var name: String
+        var intro: String
+        var text: String
+        var attribution: String?
+        var meaning: String?
+        var credit: String?
+        var url: String
+    }
+
+    static func page(lang: String) -> Page {
+        let ar = lang == "ar"
+        let key = intros[lang] != nil ? lang : "en"
+        return Page(name: names[key] ?? "", intro: intros[key] ?? "", text: text,
+                    attribution: ar ? attribution : nil, meaning: ar ? nil : meaningEn, credit: ar ? nil : creditEn, url: url)
     }
 }

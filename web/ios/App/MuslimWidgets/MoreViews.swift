@@ -314,10 +314,11 @@ struct DayMediumView: View {
                                     Text(next.time.name + " " + next.time.text)
                                         .font(MWFont.plex(13 * s, .semibold))
                                         .foregroundColor(MW.paper)
-                                    Countdown.text(to: next.at, now: date, live: live)
+                                    Countdown.text(to: next.at, now: date, live: live, digits: live ? nil : MWDigits.of(next.time.text))
                                         .font(MWFont.plex(13 * s, .semibold))
                                         .foregroundColor(MW.countdown)
-                                        .environment(\.locale, Locale(identifier: "en_US_POSIX"))
+                                        // the reader's digits, as every other number on the widget and the lock screen (add-on 0072-add279 §1)
+                                        .environment(\.locale, MWDigits.locale(MWDigits.of(next.time.text)))
                                 }
                             } else if data.place == nil {
                                 Text(data.labels.noPlace)

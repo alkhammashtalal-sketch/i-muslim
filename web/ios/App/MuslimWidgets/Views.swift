@@ -661,8 +661,9 @@ struct MWCanvas<Content: View>: View {
     }
 }
 
-/// The countdown to a time: the system's live timer in the widget (Latin digits on the home screen, as on the board;
-/// the app's digits on the lock screen), a still picture of it in the renderer.
+/// The countdown to a time: the system's live timer in the widget, in the reader's digits on the home screen and the
+/// lock screen alike (its locale, MWDigits.locale; add-on 0072-add279 §1: Talal saw «5:29:46» in Latin among Arabic
+/// digits), a still picture of it in the renderer.
 enum Countdown {
     static func text(to target: Date, now: Date, live: Bool, digits: String? = nil) -> Text {
         if live { return Text(target, style: .timer) }
@@ -831,7 +832,7 @@ struct NextPrayerSmall: View {
                             .lineLimit(1)
                             .minimumScaleFactor(0.6)
                         Spacer(minLength: 0)
-                        Countdown.text(to: next.at, now: date, live: live)
+                        Countdown.text(to: next.at, now: date, live: live, digits: live ? nil : MWDigits.of(next.time.text))
                             .font(MWFont.plex(24 * s, .semibold))
                             .tracking(0.5 * s)
                             .foregroundColor(MW.countdown)
@@ -839,7 +840,8 @@ struct NextPrayerSmall: View {
                             .minimumScaleFactor(0.6)
                             .multilineTextAlignment(.leading)
                             .frame(maxWidth: .infinity, alignment: .leading)
-                            .environment(\.locale, Locale(identifier: "en_US_POSIX"))
+                            // the reader's digits, as every other number on the widget and the lock screen (add-on 0072-add279 §1)
+                            .environment(\.locale, MWDigits.locale(MWDigits.of(next.time.text)))
                         Text(data.place?.name ?? "")
                             .font(MWFont.plex(11 * s))
                             .foregroundColor(MW.paper.opacity(0.75))
@@ -1026,7 +1028,7 @@ struct TodayTimesView: View {
                 .padding(.top, 20 * s)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 VStack(alignment: .trailing, spacing: 0) {
-                    Countdown.text(to: next.at, now: date, live: live)
+                    Countdown.text(to: next.at, now: date, live: live, digits: live ? nil : MWDigits.of(next.time.text))
                         .font(MWFont.plex(34 * s, .semibold))
                         .tracking(0.5 * s)
                         .foregroundColor(MW.countdown)
@@ -1034,7 +1036,8 @@ struct TodayTimesView: View {
                         .minimumScaleFactor(0.5)
                         .multilineTextAlignment(.trailing)
                         .frame(maxWidth: .infinity, alignment: .trailing)
-                        .environment(\.locale, Locale(identifier: "en_US_POSIX"))
+                        // the reader's digits, as every other number on the widget and the lock screen (add-on 0072-add279 §1)
+                        .environment(\.locale, MWDigits.locale(MWDigits.of(next.time.text)))
                     Text(data.labels.remaining)
                         .font(MWFont.plex(11.5 * s))
                         .foregroundColor(MW.gold2)

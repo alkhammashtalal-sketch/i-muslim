@@ -156,12 +156,21 @@ struct TiledImage: View {
             let rows = top + Int(ceil((geo.size.height - y0) / h))
             let image = images.image(name)
             ZStack(alignment: .topLeading) {
-                ForEach(0..<max(rows, 1), id: \.self) { r in
-                    ForEach(0..<max(cols, 1), id: \.self) { c in
-                        image
-                            .resizable()
-                            .frame(width: w, height: h)
-                            .offset(x: x0 + CGFloat(c - left) * w, y: y0 + CGFloat(r - top) * h)
+                if let one = images.named[name] == nil ? MWTile.image(name, tile: CGSize(width: w, height: h)) : nil {
+                    // One picture, tiled by the renderer, from the same first tile (add-on 0072-add279 §1): nine
+                    // copies of the 600-px paper in each paper widget lifted the extension's peak by ~6 MB (measured).
+                    one
+                        .resizable(resizingMode: .tile)
+                        .frame(width: CGFloat(max(cols, 1)) * w, height: CGFloat(max(rows, 1)) * h)
+                        .offset(x: x0 - CGFloat(left) * w, y: y0 - CGFloat(top) * h)
+                } else {
+                    ForEach(0..<max(rows, 1), id: \.self) { r in
+                        ForEach(0..<max(cols, 1), id: \.self) { c in
+                            image
+                                .resizable()
+                                .frame(width: w, height: h)
+                                .offset(x: x0 + CGFloat(c - left) * w, y: y0 + CGFloat(r - top) * h)
+                        }
                     }
                 }
             }
@@ -169,6 +178,19 @@ struct TiledImage: View {
             .environment(\.layoutDirection, .leftToRight)
         }
         .clipped()
+    }
+}
+
+/// A picture of the asset catalog at a tile's size in points (its pixels over the tile's points as its scale), for
+/// `resizable(resizingMode: .tile)`; nil where there is no UIKit (the macOS renderer) or no such picture.
+enum MWTile {
+    static func image(_ name: String, tile: CGSize) -> Image? {
+        #if canImport(UIKit)
+        guard tile.width > 0, let cg = UIImage(named: name)?.cgImage else { return nil }
+        return Image(uiImage: UIImage(cgImage: cg, scale: CGFloat(cg.width) / tile.width, orientation: .up))
+        #else
+        return nil
+        #endif
     }
 }
 

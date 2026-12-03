@@ -396,8 +396,25 @@ enum AdhkarPagesModel {
     /// the app (add264; AdhkarNav.ordered); only those the app wrote.
     static func cats(_ data: WidgetData?, ids: [String]) -> [WidgetData.AdhkarCat] {
         guard let a = data?.more?.adhkar else { return [] }
+        // A section with no dhikr in it is never shown (add-on 0072-add279 §1: never an empty page).
         let byId = Dictionary(a.cats.map { ($0.id, $0) }, uniquingKeysWith: { x, _ in x })
-        return AdhkarNav.ordered(order: a.order, all: a.cats.map(\.id), chosen: ids).compactMap { byId[$0] }
+        let sections = a.cats.map { (id: $0.id, filled: $0.items.contains { !$0.text.isEmpty }) }
+        return AdhkarNav.shown(order: a.order, sections: sections, chosen: ids).compactMap { byId[$0] }
+    }
+
+    /// When the widget reads the file again: the next day's start; with no adhkar of the app's to show (the fixed
+    /// dhikr shows), in 30 minutes, so it comes back as soon as the app has written its file (add-on 0072-add279 §1).
+    static func reload(_ data: WidgetData?, now: Date) -> Date {
+        Date(ms: AdhkarNav.reloadAfter(hasSections: !cats(data, ids: []).isEmpty, dayStarts: data?.days.map(\.start) ?? [], now: now.ms))
+    }
+
+    /// The fixed dhikr as a section of one dhikr, in the reader's language (AdhkarNav.swift AdhkarFallback).
+    static func fallback(lang: String) -> WidgetData.AdhkarCat {
+        let p = AdhkarFallback.page(lang: lang)
+        return WidgetData.AdhkarCat(id: AdhkarFallback.id, name: p.name, url: p.url,
+                                    items: [WidgetData.AdhkarItem(text: p.text, count: nil, intro: p.intro, attribution: p.attribution,
+                                                                  meaning: p.meaning, meaningDir: p.meaning == nil ? nil : "ltr",
+                                                                  credit: p.credit)])
     }
 
     /// The part of a dhikr's page: «travel:3».
@@ -453,18 +470,27 @@ struct AdhkarPagesView: View {
                 ZStack {
                     if fullColor { PaperBackground(s: s) }
                     if let id = st.section, let c = cats.first(where: { $0.id == id }) {
-                        section(data, c, back: AdhkarNav.hasList(cats.map(\.id)), st, scope, s)
+                        section(AdhkarLook(data), c, back: AdhkarNav.hasList(cats.map(\.id)), st, scope, s)
                     } else {
                         list(data, cats, st, scope, s)
                     }
                     InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s)
                 }
             }
-        } else if large {
-            MawaqifView(data: data)             // a file written before build 32: the grid, as before
         } else {
-            QuietCard(text: data?.labels.openApp ?? MWFallback.openApp, ground: .paper, board: board,
-                      rtl: data?.rtl ?? MWFallback.rtl, lang: data?.lang ?? MWFallback.lang)
+            // Nothing of the app's to show (no file, one that does not decode or is older than build 32, no section
+            // with a dhikr), and the placeholder: the fixed dhikr, in the same design (add-on 0072-add279 §1).
+            let look = AdhkarLook(data)
+            let c = AdhkarPagesModel.fallback(lang: look.lang)
+            let scope = AdhkarNavStore.fallbackScope(family: family)
+            let kept = nav ?? AdhkarNavStore.load(scope, UserDefaults(suiteName: WidgetStore.group))
+            MWCanvas(board: board, rtl: look.rtl, lang: look.lang) { s, _ in
+                ZStack {
+                    if fullColor { PaperBackground(s: s) } else { Color.clear }
+                    section(look, c, back: false, interactive ? kept : AdhkarNavState(), scope, s)
+                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s)
+                }
+            }
         }
     }
 
@@ -481,7 +507,7 @@ struct AdhkarPagesView: View {
                                  turn: MWTurn(kind: MuslimKind.mawaqif, family: family, item: "list", pages: pages), part: "",
                                  url: "imuslim://mawaqif")
         return VStack(spacing: 0) {
-            band(title: listName(data), count: nil, back: nil, data, s, height: topH)
+            band(title: AdhkarLook(data).listName, count: nil, back: nil, AdhkarLook(data), s, height: topH)
             VStack(spacing: gap) {
                 ForEach(0..<g.rows, id: \.self) { r in
                     HStack(spacing: gap) {
@@ -538,13 +564,13 @@ struct AdhkarPagesView: View {
 
     // MARK: a section
 
-    private func section(_ data: WidgetData, _ c: WidgetData.AdhkarCat, back: Bool, _ st: AdhkarNavState, _ scope: String, _ s: CGFloat) -> some View {
+    private func section(_ data: AdhkarLook, _ c: WidgetData.AdhkarCat, back: Bool, _ st: AdhkarNavState, _ scope: String, _ s: CGFloat) -> some View {
         var blocks: [MWBlock] = []
         var tails: [AnyView] = []
         let ink = fullColor ? MW.hadithText : Color.white
         let muted = fullColor ? MW.muted : Color.white.opacity(0.75)
         let a: CGFloat = (large ? 20 : small ? 15 : 17) * s
-        let countLabel = data.more?.adhkar?.countLabel
+        let countLabel = data.countLabel
         for (i, item) in c.items.enumerated() where !item.text.isEmpty {
             let part = AdhkarPagesModel.part(c.id, i)
             if let intro = item.intro, !intro.isEmpty {
@@ -559,14 +585,14 @@ struct AdhkarPagesView: View {
                                   tail: hasCount || hasAttr ? (small ? 20 : 24) * s : 0, gap: 4 * s, newPage: item.intro?.isEmpty ?? true))
             tails.append(AnyView(HStack(spacing: 6 * s) {
                 if hasCount, let n = item.count {
-                    Text(verbatim: "×\(MWDigits.write(n, data.tasbih.digits))")
+                    Text(verbatim: "×\(MWDigits.write(n, data.digits))")
                         .font(MWFont.plex((small ? 10.5 : 12) * s, .bold))
                         .foregroundColor(fullColor ? MW.paper : .white)
                         .padding(.horizontal, 9 * s)
                         .padding(.vertical, 1 * s)
                         .background(Capsule().fill(fullColor ? MW.lapis : Color.white.opacity(0.2)))
                         .environment(\.layoutDirection, .leftToRight)
-                        .accessibilityLabel(Text(verbatim: (countLabel ?? "×{n}").replacingOccurrences(of: "{n}", with: MWDigits.write(n, data.tasbih.digits))))
+                        .accessibilityLabel(Text(verbatim: (countLabel ?? "×{n}").replacingOccurrences(of: "{n}", with: MWDigits.write(n, data.digits))))
                 }
                 if hasAttr {
                     Text(item.attribution ?? "")
@@ -613,7 +639,7 @@ struct AdhkarPagesView: View {
             blocks: blocks,
             link: { p, part in AdhkarPagesModel.link([c], part: part, page: p) },
             ink: ink, dim: muted,
-            tail: { tails[$0] },
+            tail: { $0 < tails.count ? tails[$0] : AnyView(EmptyView()) },
             top: topH,
             topView: { pst in
                 let k = (AdhkarPagesModel.split(pst.part)?.index ?? 0) + 1
@@ -621,7 +647,7 @@ struct AdhkarPagesView: View {
             },
             footer: (small ? 24 : 28) * s, footerGap: 4 * s,
             footerView: { pst in
-                AnyView(MWPagerRow(state: pst, labels: data.labels, digits: data.tasbih.digits, s: s * (small ? 0.8 : 0.9), rtl: data.rtl)
+                AnyView(MWPagerRow(state: pst, labels: data.labels, digits: data.digits, s: s * (small ? 0.8 : 0.9), rtl: data.rtl)
                     .frame(maxWidth: .infinity))
             },
             s: s,
@@ -633,7 +659,7 @@ struct AdhkarPagesView: View {
 
     /// The lapis band: the list's button (in a section of a widget with a list), the name, «٢ / ٧» (this dhikr of the
     /// section's) at the end.
-    private func band(title: String, count: (Int, Int)?, back scope: String?, _ data: WidgetData, _ s: CGFloat, height: CGFloat) -> some View {
+    private func band(title: String, count: (Int, Int)?, back scope: String?, _ data: AdhkarLook, _ s: CGFloat, height: CGFloat) -> some View {
         VStack(spacing: 0) {
             ZStack {
                 // no star on the name, nor on «٢ / ٧» at the end
@@ -647,7 +673,7 @@ struct AdhkarPagesView: View {
                         .minimumScaleFactor(0.6)
                     Spacer(minLength: 0)
                     if let (k, n) = count {
-                        Text(verbatim: "\(MWDigits.write(k, data.tasbih.digits)) / \(MWDigits.write(n, data.tasbih.digits))")
+                        Text(verbatim: "\(MWDigits.write(k, data.digits)) / \(MWDigits.write(n, data.digits))")
                             .font(MWFont.plex((small ? 10.5 : 12) * s, .semibold))
                             .foregroundColor(fullColor ? MW.gold2 : .white.opacity(0.85))
                             .environment(\.layoutDirection, .leftToRight)
@@ -664,7 +690,7 @@ struct AdhkarPagesView: View {
     }
 
     /// Back to the list: the list's symbol, read as the widget's name («أذكار»).
-    private func listButton(_ scope: String, _ data: WidgetData, _ s: CGFloat) -> AnyView {
+    private func listButton(_ scope: String, _ data: AdhkarLook, _ s: CGFloat) -> AnyView {
         let d: CGFloat = (large ? 30 : small ? 22 : 26) * s
         let face = Image(systemName: "list.bullet")
             .font(.system(size: d * 0.46, weight: .semibold))
@@ -674,22 +700,42 @@ struct AdhkarPagesView: View {
             .overlay(Circle().strokeBorder(fullColor ? MW.gold2.opacity(0.9) : Color.white.opacity(0.6), lineWidth: max(0.75, 1 * s)))
             .contentShape(Circle())
             .accessibilityElement(children: .ignore)
-            .accessibilityLabel(Text(listName(data)))
+            .accessibilityLabel(Text(data.listName))
             .accessibilityAddTraits(.isButton)
         if let b = adhkarButton { return b(scope, .back, AnyView(face)) }
         return AnyView(face)
     }
 
-    /// The widget's name in the app's language («أذكار»), as the gallery shows it.
-    private func listName(_ data: WidgetData) -> String {
-        if let n = data.labels.names["mawaqif"]?.name, !n.isEmpty { return n }
-        return data.lang == "ar" ? "أذكار" : "Adhkar"
-    }
 
     /// «التالي» and «السابق» of the list and of the section as this widget's own intent (the other text widgets turn
     /// their page store, TurnWidgetPageIntent); nil in the renderer.
     private func turnButton(_ scope: String) -> ((MWTurn, Int, NamePill) -> AnyView)? {
         guard let b = adhkarButton else { return nil }
         return { turn, step, face in b(scope, step < 0 ? .prev(pages: turn.pages) : .next(pages: turn.pages), AnyView(face)) }
+    }
+}
+
+/// What the adhkar widget's pages need of the app's file: the direction, language, digits, the pager's words and the
+/// count's spoken line; from the file when there is one, else the extension's own (MWFallback) for the fixed dhikr.
+struct AdhkarLook {
+    var rtl: Bool
+    var lang: String
+    var digits: String
+    var labels: WidgetData.Labels?
+    var countLabel: String?
+    var listName: String
+
+    init(_ data: WidgetData?) {
+        let lang = data?.lang ?? MWFallback.lang
+        self.lang = lang
+        rtl = data?.rtl ?? MWFallback.rtl
+        digits = data?.tasbih.digits ?? (lang == "ar" ? "٠١٢٣٤٥٦٧٨٩" : "0123456789")
+        labels = data?.labels
+        countLabel = data?.more?.adhkar?.countLabel
+        if let n = data?.labels.names["mawaqif"]?.name, !n.isEmpty {
+            listName = n
+        } else {
+            listName = lang == "ar" ? "أذكار" : "Adhkar"
+        }
     }
 }
