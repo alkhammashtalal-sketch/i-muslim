@@ -115,7 +115,8 @@ public class PrayerActionsPlugin: CAPPlugin, CAPBridgedPlugin {
     public let jsName = "PrayerActions"
     public let pluginMethods: [CAPPluginMethod] = [
         CAPPluginMethod(name: "configure", returnType: CAPPluginReturnPromise),
-        CAPPluginMethod(name: "takeInbox", returnType: CAPPluginReturnPromise)
+        CAPPluginMethod(name: "takeInbox", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "cancelReminder", returnType: CAPPluginReturnPromise)
     ]
 
     @objc func configure(_ call: CAPPluginCall) {
@@ -131,5 +132,17 @@ public class PrayerActionsPlugin: CAPPlugin, CAPBridgedPlugin {
     @objc func takeInbox(_ call: CAPPluginCall) {
         let marks = PrayerActions.shared.takeInbox().map { ["day": $0.day, "prayer": $0.prayer] }
         call.resolve(["marks": marks])
+    }
+
+    /// «صليت» ticked in the card (web/src/v2/daily/Prayed.tsx): the reminder of the same prayer and day, if one is
+    /// waiting, is no longer needed, as when «صليت» is pressed under the notification (Talal, 4 Dec: «عند الضغط على
+    /// «صليت»، يُلغى التذكير المؤجل للصلاة نفسها»).
+    @objc func cancelReminder(_ call: CAPPluginCall) {
+        guard let m = PrayerActionsCore.mark(day: call.getString("day") ?? "", prayer: call.getString("prayer") ?? "") else {
+            call.resolve()
+            return
+        }
+        UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: [PrayerActionsCore.snoozeID(m)])
+        call.resolve()
     }
 }

@@ -37,8 +37,14 @@ enum PrayerActionsCore {
     /// The prayer and day a notification carries (the plugin keeps the page's `extra` under "cap_extra").
     static func mark(userInfo: [AnyHashable: Any]) -> Mark? {
         guard let extra = userInfo["cap_extra"] as? [String: Any],
-              let prayer = extra["prayer"] as? String, five.contains(prayer),
-              let day = extra["day"] as? String, isDay(day) else { return nil }
+              let prayer = extra["prayer"] as? String,
+              let day = extra["day"] as? String else { return nil }
+        return mark(day: day, prayer: prayer)
+    }
+
+    /// A mark of one of the five on a well-formed day, else nil.
+    static func mark(day: String, prayer: String) -> Mark? {
+        guard five.contains(prayer), isDay(day) else { return nil }
         return Mark(day: day, prayer: prayer)
     }
 

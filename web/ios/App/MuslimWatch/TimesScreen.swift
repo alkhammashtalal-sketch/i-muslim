@@ -117,27 +117,34 @@ struct Quiet: View {
 struct GalleryScreen: View {
     var which: String
     var data: Data?
-    static let circular = CGSize(width: 50, height: 50)
-    static let rectangular = CGSize(width: 170, height: 72)
+    /// The families' sizes; MUSLIM_WATCH_SIZES="<circle>,<width>x<height>" sets them for a smaller or larger watch
+    /// (the Human Interface Guidelines' «Complications» table: 42 and 162x69 on 40 mm, 50 and 193x82 on 45/49 mm).
+    static var sizes: (CGFloat, CGSize) {
+        let p = (ProcessInfo.processInfo.environment["MUSLIM_WATCH_SIZES"] ?? "").split(separator: ",")
+        let wh = p.count == 2 ? p[1].split(separator: "x").compactMap { Double($0) } : []
+        guard p.count == 2, let c = Double(p[0]), wh.count == 2 else { return (50, CGSize(width: 170, height: 72)) }
+        return (CGFloat(c), CGSize(width: wh[0], height: wh[1]))
+    }
     /// The ink check measures the circle's letters without its ring (watch-ink-shots.swift).
     var noRing: Bool { ProcessInfo.processInfo.environment["MUSLIM_WATCH_NORING"] != nil }
 
     var body: some View {
         let date = ProcessInfo.processInfo.environment["MUSLIM_WATCH_NOW"].flatMap(Double.init).map { Date(timeIntervalSince1970: $0 / 1000) } ?? Date()
         let face = WatchFace(state: WatchSlice.state(data, now: date.timeIntervalSince1970 * 1000), date: date)
+        let (c, rect) = Self.sizes
         ZStack {
             Color.black.ignoresSafeArea()
             VStack(spacing: 10) {
                 switch which {
                 case "circular":
                     HStack(spacing: 16) {
-                        NextCircular(face: face, ring: !noRing).frame(width: 50, height: 50).background(Circle().fill(Color(white: 0.16)))
-                        HijriCircular(face: face).frame(width: 50, height: 50).background(Circle().fill(Color(white: 0.16)))
+                        NextCircular(face: face, ring: !noRing).frame(width: c, height: c).background(Circle().fill(Color(white: 0.16)))
+                        HijriCircular(face: face).frame(width: c, height: c).background(Circle().fill(Color(white: 0.16)))
                     }
                 case "rectangular":
-                    NextRectangular(face: face).padding(.horizontal, 6).frame(width: 170, height: 72)
+                    NextRectangular(face: face).padding(.horizontal, 6).frame(width: rect.width, height: rect.height)
                         .background(RoundedRectangle(cornerRadius: 10).fill(Color(white: 0.12)))
-                    HijriRectangular(face: face).padding(.horizontal, 6).frame(width: 170, height: 72)
+                    HijriRectangular(face: face).padding(.horizontal, 6).frame(width: rect.width, height: rect.height)
                         .background(RoundedRectangle(cornerRadius: 10).fill(Color(white: 0.12)))
                 default:
                     inline(Self.inlineSample(face, hijri: false)) { NextInline(face: face) }

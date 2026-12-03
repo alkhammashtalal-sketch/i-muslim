@@ -21,12 +21,10 @@ struct SliceProvider: TimelineProvider {
 
     func getTimeline(in context: Context, completion: @escaping (Timeline<SliceEntry>) -> Void) {
         let data = WatchSlice.load()
-        let now = Date()
-        let moments = WatchSlice.changes(data, now: now.timeIntervalSince1970 * 1000)
-        let entries = [SliceEntry(date: now, data: data)] + moments.map { SliceEntry(date: Date(timeIntervalSince1970: $0 / 1000), data: data) }
-        // After the last entry, or within a day at most, the timeline is asked for again.
-        let after = moments.last.map { Date(timeIntervalSince1970: $0 / 1000) } ?? now.addingTimeInterval(3600)
-        completion(Timeline(entries: entries, policy: .after(min(after, now.addingTimeInterval(86_400)))))
+        // An entry now and at each change; asked for again after the last one, within a day at most (WatchSlice.timeline).
+        let t = WatchSlice.timeline(data, now: Date().timeIntervalSince1970 * 1000)
+        let entries = t.entries.map { SliceEntry(date: Date(timeIntervalSince1970: $0 / 1000), data: data) }
+        completion(Timeline(entries: entries, policy: .after(Date(timeIntervalSince1970: t.reload / 1000))))
     }
 }
 

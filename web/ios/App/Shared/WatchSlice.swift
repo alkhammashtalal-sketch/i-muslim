@@ -134,6 +134,15 @@ enum WatchSlice {
         return Array(out.sorted().prefix(max))
     }
 
+    /// The complications' timeline at `now` (ms): an entry now and at each change (`changes`), and when WidgetKit asks
+    /// again: after the last entry, within a day at most; within an hour when there is nothing to show yet. No other
+    /// reload but the watch app's when a new slice arrives (MuslimWatchApp.swift).
+    static func timeline(_ data: Data?, now: Double) -> (entries: [Double], reload: Double) {
+        let moments = changes(data, now: now)
+        let after = moments.last ?? now + 3_600_000
+        return ([now] + moments, min(after, now + dayMs))
+    }
+
     /// «بعد {t}»: the label around the countdown, split at its place.
     static func around(_ after: String?) -> (String, String) {
         let parts = (after ?? "{t}").components(separatedBy: "{t}")

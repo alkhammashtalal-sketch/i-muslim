@@ -9,6 +9,7 @@ import { type Place } from '../../daily/location'
 import { dayTimes } from '../../daily/prayer'
 import { FIVE, fullDays, marksOn, prayedDay, setPrayed, type PrayedLog } from '../../daily/prayed'
 import { useI18n } from '../../i18n'
+import { platform } from '../../native/platform'
 import { fill, num, plural } from './format'
 import { IcChecked, IcClose, IcUnchecked } from './icons'
 import { usePlace } from './place'
@@ -105,7 +106,11 @@ export function PrayedCard({ log, onChange, editing }: { log: PrayedLog; onChang
               aria-checked={done}
               className={`dt-prayed-tick${done ? ' is-done' : ''}`}
               aria-label={fill(s.prayedOne, { prayer: s.prayers[p] })}
-              onClick={() => onChange(setPrayed(log, day, p, !done))}
+              onClick={() => {
+                onChange(setPrayed(log, day, p, !done))
+                // iPhone only (CLAUDE.md §14): the waiting «ذكّرني» reminder of this prayer goes (add-on 0072-add278 §1).
+                if (!done && platform() === 'ios') void import('../../native/prayer-actions').then((m) => m.cancelReminder(day, p)).catch(() => undefined)
+              }}
             >
               {done ? <IcChecked /> : <IcUnchecked />}
               <span>{s.prayers[p]}</span>
