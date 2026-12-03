@@ -122,7 +122,10 @@ export async function build() {
     const name = String(v('title')).split(' · ')[0]
     const preload = []
     const font = (f) => preload.push(`<link rel="preload" href="/fonts/${f}" as="font" type="font/woff2" crossorigin>`)
-    if (SCRIPT[code] === 'arab') font('amiri-arabic-700-normal.woff2'), font('ibm-plex-sans-arabic-arabic-400-normal.woff2')
+    // «/» opens in the visitor's language, not always Arabic: it preloads no font (a French phone would fetch Arabic
+    // faces for nothing); each language's own page /<code>/ preloads its own
+    if (code === 'ar') void 0
+    else if (SCRIPT[code] === 'arab') font('amiri-arabic-700-normal.woff2'), font('ibm-plex-sans-arabic-arabic-400-normal.woff2')
     else if (SCRIPT[code] === 'urdu') font('ibm-plex-sans-arabic-arabic-400-normal.woff2')
     else if (LATIN.has(code)) font('amiri-latin-700-normal.woff2'), font('ibm-plex-sans-arabic-latin-400-normal.woff2')
     if (code !== 'ar' && code !== 'en') preload.push(`<link rel="preload" href="/i18n/${code}.json" as="fetch" crossorigin>`)
