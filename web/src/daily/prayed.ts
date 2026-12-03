@@ -58,6 +58,26 @@ export function setPrayed(log: PrayedLog, day: string, prayer: Five, done: boole
   return { ...log, full: [...full].sort(), day, prayed }
 }
 
+/** A mark made outside the page: «صليت» under a prayer's notification (add-on 0072-add278 §1), kept by the iPhone's
+ *  own code (web/ios/App/App/PrayerActions.swift) until the page opens. `day` is the day the notification was planned
+ *  for, the log's own day (the planning day of its alert id, bells.ts alertId). */
+export type PrayedMark = { day: string; prayer: string }
+/** The page announces with this event that the log changed under it (the marks of the notifications merged). */
+export const PRAYED_EVENT = 'muslim:prayed'
+
+/** The marks of the notifications in the log, oldest day first, as if tapped in the card: a mark of a day before the
+ *  log's day is left (it would wipe that day's marks; the card keeps only the current day), a repeated one changes
+ *  nothing, and a mark of a later day starts that day. Unknown prayers and malformed days are dropped. */
+export function mergeMarks(log: PrayedLog, marks: readonly PrayedMark[]): PrayedLog {
+  let out = log
+  const sorted = marks.filter((m) => isDay(m.day) && (FIVE as readonly string[]).includes(m.prayer)).sort((a, b) => a.day.localeCompare(b.day))
+  for (const m of sorted) {
+    if (out.day && m.day < out.day) continue
+    out = setPrayed(out, m.day, m.prayer as Five, true)
+  }
+  return out
+}
+
 /** How many days all five were marked: no streaks, no reset. */
 export const fullDays = (log: PrayedLog) => new Set(log.full).size
 

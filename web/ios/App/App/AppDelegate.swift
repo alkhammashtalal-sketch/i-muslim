@@ -15,6 +15,11 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         QuickActions.install()
         // «منبّه الفجر» and «عدّاد الصلاة القادمة» kept right while the app is closed (add-on 0072-add34; MuslimBackground.swift).
         MuslimBackground.register()
+        // The prayer notifications' «صليت» and «ذكّرني بعد ١٠ دقائق» (add-on 0072-add278 §1; PrayerActions.swift): the
+        // delegate before the launch ends, so the buttons work from the Lock Screen and the watch with the app closed.
+        PrayerActions.launch()
+        // The Apple Watch's times and complications, from the widgets' file (add-on 0072-add278 §2; WatchSync.swift).
+        WatchSync.shared.start()
         #if DEBUG && canImport(AlarmKit)
         if #available(iOS 26.0, *), ProcessInfo.processInfo.environment["MUSLIM_ALARM_PROBE"] != nil { Task { await FajrAlarmProbe.run() } }
         if #available(iOS 26.0, *), let f = ProcessInfo.processInfo.environment["MUSLIM_ADHAN_PROBE"] { Task { await AdhanAlarmProbe.run(sound: f) } }

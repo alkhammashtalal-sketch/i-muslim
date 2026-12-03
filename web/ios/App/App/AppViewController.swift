@@ -66,6 +66,10 @@ class AppViewController: CAPBridgeViewController {
         // And «ترجمة فورية», Apple's on-device translation (iOS 18; add-ons 0072-add242 §2, add243 §2;
         // OnDeviceTranslationPlugin.swift).
         bridge?.registerPluginInstance(OnDeviceTranslationPlugin())
+        // And the prayer notifications' two buttons (add-on 0072-add278 §1; PrayerActions.swift): their words from the
+        // page, the marks back to it; and the app's delegate in front of Capacitor's router, which the bridge just set.
+        bridge?.registerPluginInstance(PrayerActionsPlugin())
+        PrayerActions.takeOver(from: bridge?.notificationRouter)
         // After the first page: the page's own colour behind it while the app is away (add-on 0072-add252 §2, below).
         let centre = NotificationCenter.default
         centre.addObserver(self, selector: #selector(pageColourBehind), name: UIScene.willDeactivateNotification, object: nil)

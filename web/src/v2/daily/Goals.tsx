@@ -4,10 +4,10 @@
 // were marked; the user can hide it in «عدّل الأهداف» and bring it back from «أضف هدفًا», its count kept.
 // «يومك وحفظك» (add-ons 0072-add154 §١, 0072-add163 §٢): in Ramadan «أفطرت اليوم؟», «قضاء الصيام» under the five
 // prayers, and the memorisation's entries (../wird).
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { daysDone, loadGoals, saveGoals, setDone, type Goal } from '../../daily/goals'
-import { loadPrayed, savePrayed, type PrayedLog } from '../../daily/prayed'
+import { loadPrayed, PRAYED_EVENT, savePrayed, type PrayedLog } from '../../daily/prayed'
 import { useI18n } from '../../i18n'
 import { fill, num, plural } from './format'
 import { IcChecked, IcClose, IcPlus, IcUnchecked } from './icons'
@@ -28,6 +28,12 @@ export function Goals() {
   const s = TODAY[lang]
   const [goals, setGoals] = useState<Goal[]>(loadGoals)
   const [prayed, setPrayedLog] = useState<PrayedLog>(loadPrayed)
+  // «صليت» pressed under a notification, taken in while the page is open (add-on 0072-add278 §1, prayer-actions.ts).
+  useEffect(() => {
+    const again = () => setPrayedLog(loadPrayed())
+    window.addEventListener(PRAYED_EVENT, again)
+    return () => window.removeEventListener(PRAYED_EVENT, again)
+  }, [])
   const [adding, setAdding] = useState(false)
   const qada = qadaStore.use()
   const [editing, setEditing] = useState(false)

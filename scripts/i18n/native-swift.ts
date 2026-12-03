@@ -10,6 +10,8 @@
 //     «حان وقت {p}», the control's name and description, Siri's replies) in the later languages, from
 //     scripts/i18n/native-later.json (`swift:CountdownText#…`: `from` the pack entry it repeats, or `machine`, a new
 //     machine translation listed there). The ten keep the table written by hand beside it.
+//   - web/ios/App/MuslimWatchWidgets/ComplicationViews.swift, WatchFallback (add-on 0072-add278 §2): the Apple Watch's
+//     line before the iPhone has sent its times and its complications' names, WIDGET_STRINGS' as the iPhone widgets have them.
 // No ayah or hadith text.
 //
 //   cd worker && ./node_modules/.bin/vite-node ../scripts/i18n/native-swift-cli.ts      (NATIVE_SWIFT_CHECK=1: write nothing,
@@ -24,6 +26,7 @@ import { readPack } from './pack-lib'
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const VIEWS = path.join(ROOT, 'web/ios/App/MuslimWidgets/Views.swift')
 const COUNTDOWN = path.join(ROOT, 'web/ios/App/Shared/PrayerCountdown.swift')
+const WATCH = path.join(ROOT, 'web/ios/App/MuslimWatchWidgets/ComplicationViews.swift')
 const LATER = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/i18n/native-later.json'), 'utf8')) as Record<string, Record<string, { t: string }>>
 
 /** The gallery's kinds, in the order of the table (Widgets.swift), and the controls'. */
@@ -83,7 +86,21 @@ export async function swiftTables() {
     )
   })
   const countdown = [`        ${BEGIN} (scripts/i18n/native-later.json, machine translation)`, ...words, `        ${END}`].join('\n')
-  return { views, countdown, codes }
+  const watch = [
+    `    ${BEGIN} (the app's own strings, ${codes.length} languages)`,
+    `    static let openApp: [String: String] = [`,
+    ...codes.map((l) => `        ${q(l)}: ${q(WIDGET_STRINGS[l as keyof typeof WIDGET_STRINGS].openApp)},`),
+    `    ]`,
+    `    /// The complications' names in the face's editor: «الصلاة القادمة» with its description, and «التاريخ».`,
+    `    static let names: [String: [String]] = [`,
+    ...codes.map((l) => {
+      const n = WIDGET_STRINGS[l as keyof typeof WIDGET_STRINGS].names
+      return `        ${q(l)}: [${q(n.next.name)}, ${q(n.next.desc)}, ${q(n.date.name)}],`
+    }),
+    `    ]`,
+    `    ${END}`,
+  ].join('\n')
+  return { views, countdown, watch, codes }
 }
 
 /** The file with its generated block replaced (the markers kept). */
@@ -98,11 +115,12 @@ export function place(text: string, block: string, file: string): string {
 
 /** Writes both files (or, with `check`, says which differ). Returns how many differ. */
 export async function writeSwift(check = false): Promise<number> {
-  const { views, countdown } = await swiftTables()
+  const { views, countdown, watch } = await swiftTables()
   let bad = 0
   for (const [file, block] of [
     [VIEWS, views],
     [COUNTDOWN, countdown],
+    [WATCH, watch],
   ] as const) {
     const before = fs.readFileSync(file, 'utf8')
     const after = place(before, block, file)

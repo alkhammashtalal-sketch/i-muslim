@@ -56,6 +56,8 @@ public class WidgetBridgePlugin: CAPPlugin, CAPBridgedPlugin {
         if #available(iOS 18.0, *) { ControlCenter.shared.reloadAllControls() }
         // New times: the Fajr alarms follow them at once (add-on 0072-add34 §ب6; MuslimBackground.swift).
         MuslimBackground.dataChanged()
+        // And the Apple Watch's copy of the times (add-on 0072-add278 §2; WatchSync.swift).
+        WatchSync.shared.send()
         call.resolve()
     }
 

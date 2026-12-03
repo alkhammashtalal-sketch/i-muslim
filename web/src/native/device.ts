@@ -38,6 +38,9 @@ export const adhkarTexts = (lang: string): AdhkarTexts => {
 
 const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs().prayer, stories = loadStoryPrefs().on) => {
   const p = loadPrayerPrefs(place)
+  // iPhone: the prayer notifications' buttons in the interface language, before the plan that names their category
+  // (add-on 0072-add278 §1; prayer-actions.ts). Never on Android (CLAUDE.md §14).
+  if (platform() === 'ios') await import('./prayer-actions').then((m) => m.configurePrayerActions(lang)).catch(() => undefined)
   const ready = await prepareSounds(choice, lang).catch(() => ({}))
   // The calendar's and the date card's Hijri offset (as the widgets take it, widget-data.ts), for al-ayyam al-bid.
   const hijriOffset = totalOffset(loadHijriOffset(), await loadGlobalOffset().catch(() => 0))

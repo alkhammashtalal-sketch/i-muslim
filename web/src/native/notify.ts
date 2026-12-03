@@ -21,7 +21,10 @@ import { anyExtraOn, isReminderKind, type ExtraReminders } from './reminders'
 import { isPreKind, type PreAlert } from './pre-prayer'
 import { isPrayer, modeFor, muezzinFor, type AdhanPrefs } from './adhan-prefs'
 import { entrySound, type Caps } from './adhan-sound'
-import { isIqamaKind } from './bells'
+import { DAY_SLOTS, isIqamaKind } from './bells'
+import { PUSH_TEXT } from '../daily/notify-text'
+import { timeOf } from '../v2/daily/format'
+import type { Lang } from '../../../shared/api'
 import { anyOccasionOn, type OccasionPrefs } from './occasions'
 import type { WirdReminder } from './wird-reminder'
 import { storyOn, type StoryContent, type StoryPrefs } from './story-notif'
@@ -109,9 +112,29 @@ const levelOf = (kind: string, platform?: AlertContext['platform'], ts?: AlertCo
   return level ? { interruptionLevel: level } : {}
 }
 
+/** The category of a prayer's entry notification on the iPhone (add-on 0072-add278 §1): its two buttons «صليت» and
+ *  «ذكّرني بعد ١٠ دقائق», registered and handled by the app's own code (web/ios/App/App/PrayerActions.swift), so they
+ *  work from the Lock Screen and the Apple Watch with the app closed. */
+export const PRAYER_CATEGORY = 'muslim-prayer'
+const DAY_MS = 86_400_000
+/** The civil day an alert was planned for, from its id (bells.ts alertId: the day's number × DAY_SLOTS + the kind's
+ *  slot + 1): the day «صليت» marks, the log's own day even for an Isha after midnight. */
+export const alertDay = (id: number) => new Date(Math.floor((id - 1) / DAY_SLOTS) * DAY_MS).toISOString().slice(0, 10)
+
+/** iPhone only, the five prayers' entry: the title is the prayer and its time as the app writes them («العصر ٣:٢٥ م»),
+ *  the one line the Apple Watch shows first (its short look: «the app name and icon along with the title string»,
+ *  apple-docs.md a), with the buttons' category and the prayer and day «صليت» marks. Android is left exactly as it was. */
+const prayerEntry = (a: PlannedAlert, platform?: AlertContext['platform'], lang = 'ar', tz?: string) => {
+  if (platform !== 'ios' || !isPrayer(a.kind)) return {}
+  const key = PUSH_TEXT[lang] ? lang : 'ar'
+  const name = PUSH_TEXT[key].prayer[a.kind] ?? a.kind
+  const time = tz ? timeOf(new Date(a.at), key as Lang, tz) : ''
+  return { title: time ? `${name} ${time}` : name, actionTypeId: PRAYER_CATEGORY, extra: { url: a.url, kind: a.kind, prayer: a.kind, day: alertDay(a.id) } }
+}
+
 /** The plugin's notification for one planned alert, with its sound (alert-sounds.ts soundFor): a file name on iOS, a
- *  channel on Android. */
-export const toNotification = (a: PlannedAlert, exact: boolean, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive'], lang?: string) => ({
+ *  channel on Android; on the iPhone a prayer's entry also carries its buttons (prayerEntry; `tz` the place's zone). */
+export const toNotification = (a: PlannedAlert, exact: boolean, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive'], lang?: string, tz?: string) => ({
   id: a.id,
   title: a.title,
   body: a.body,
@@ -121,6 +144,7 @@ export const toNotification = (a: PlannedAlert, exact: boolean, platform?: Alert
   ...(platform === 'android' ? ANDROID_ICON : {}),
   ...soundOf(a, platform, sound, ts, lang),
   ...levelOf(a.kind, platform, ts),
+  ...prayerEntry(a, platform, lang, tz),
 })
 
 /**
@@ -137,7 +161,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   const exact = await exactAllowed(api, ctx.platform)
   await cancelAll(api)
   const shown = plan.filter((a) => !alarmRings(a, ctx))
-  if (shown.length) await api.schedule({ notifications: shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang)) })
+  if (shown.length) await api.schedule({ notifications: shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang, ctx.place?.timeZone)) })
   // The full adhan's alarms (Android's service, from the same plan) after the notifications.
   await onPlan?.(plan)
   return shown.length

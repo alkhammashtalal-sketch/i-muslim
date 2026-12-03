@@ -16,6 +16,8 @@
 //     shortcuts open «سبّح»، «اسأل»، «القبلة»، «أذكار الوقت» in the interface language (android/shortcuts.ts, add-on
 //     0072-add30 §3; on iOS the app's own quick actions, QuickActions.swift).
 //   - «ترجمة فورية» (add-on 0072-add242 §2): registered in the iPhone app on iOS 18+ (v2/pending/instant-boot.ts).
+//   - «صليت» pressed under a prayer's notification (add-on 0072-add278 §1): taken into the log at launch and at every
+//     return, iPhone only (prayer-actions.ts).
 //   - «بأي صوت ينبّهك وقت الصلاة؟» (add-on 0072-add172 §٣, adhan-sheet.ts): once, when a prayer's alert is first switched
 //     on (the times page's event), or at the first open after the update for a person whose alerts were on, never over
 //     the welcome page; read from the storage layer alone, so nothing at start waits for it.
@@ -34,7 +36,7 @@ import { watchTime } from './time-watch'
 import { installAndroidBack } from './android/back'
 import { installAndroidMedia } from './android/media'
 import { setIconShortcuts } from './android/shortcuts'
-import { isAndroid } from './platform'
+import { isAndroid, platform } from './platform'
 import { isLang } from '../i18n'
 import { ASK_PATH } from './quick-actions'
 import { focusAskSoon } from '../v2/home/focus-ask'
@@ -43,6 +45,9 @@ import { loadPushPrefs } from '../v2/daily/push'
 import { markSoundSheetAsked, soundSheetAsked } from './alert-sounds'
 import { SHEET_EVENT, shouldAsk } from './adhan-sheet'
 import { bootInstantTranslation } from '../v2/pending/instant-boot'
+
+/** The notifications' «صليت» into the log (prayer-actions.ts), iPhone only. */
+const mergePrayed = () => import('./prayer-actions').then((m) => m.mergeInbox()).catch(() => false)
 
 const AdhanSoundSheet = lazy(() => import('./AdhanSoundSheet').then((m) => ({ default: m.AdhanSoundSheet })))
 
@@ -85,6 +90,12 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
   useEffect(() => {
     void rescheduleAlerts(lang)
   }, [lang])
+
+  // iPhone: «صليت» pressed under a prayer's notification while the app was away (add-on 0072-add278 §1), at launch and
+  // at every return (below); never on Android (CLAUDE.md §14).
+  useEffect(() => {
+    if (platform() === 'ios') void mergePrayed()
+  }, [])
 
   // An active day for the rating's 7/5 rule, and its check a minute later (add-on 0072-add26 §5, review.ts).
   useEffect(() => {
@@ -146,6 +157,7 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
       last = Date.now()
       // Then «منبّه الفجر» with «الأذان مرة» takes a new edition of the short adhan, once (fajr-alarm.ts).
       void rescheduleAlerts(now.current.lang).then(() => refreshAlarmSoundNow(now.current.lang))
+      if (platform() === 'ios') void mergePrayed()
       void offline?.ensureMeanings(now.current.content)
       void offline?.ensureDayFile(now.current.content)
       void warmKept(now.current.content)
