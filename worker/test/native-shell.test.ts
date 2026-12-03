@@ -292,8 +292,8 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     // and the Apple Watch app with its complications (add-on 0072-add278 §2), the identifiers of watch-0072, at the app's version
     const WATCH = `${APP_ID}.watchkitapp`
     expect(pbx.match(/PRODUCT_BUNDLE_IDENTIFIER = [^;]+;/g)).toEqual([APP_ID, APP_ID, WIDGETS, WIDGETS, WATCH, WATCH, `${WATCH}.widgets`, `${WATCH}.widgets`].map((id) => `PRODUCT_BUNDLE_IDENTIFIER = ${id};`))
-    expect(pbx.match(/MARKETING_VERSION = [^;]+;/g)).toEqual(Array(8).fill('MARKETING_VERSION = 1.3.2;'))
-    expect(pbx.match(/CURRENT_PROJECT_VERSION = [^;]+;/g)).toEqual(Array(8).fill('CURRENT_PROJECT_VERSION = 37;')) // 1.3.2 (37): no page turns under an open sheet (add-on 0072-add273 §4 on the phone) and the card viewer (add-on 0072-add276)
+    expect(pbx.match(/MARKETING_VERSION = [^;]+;/g)).toEqual(Array(8).fill('MARKETING_VERSION = 1.3.3;'))
+    expect(pbx.match(/CURRENT_PROJECT_VERSION = [^;]+;/g)).toEqual(Array(8).fill('CURRENT_PROJECT_VERSION = 38;')) // 1.3.3 (38): the widget fixes (add-on 0072-add279 §1, §1-ب) and the Apple Watch (add-on 0072-add278)
     // The ten languages' permission texts (0048-add2 §6), so iOS offers the app's language and the App Store lists them.
     // …and the later built languages by their Apple tags (add-on 0072-add158 §1.8: their native strings)
     // …and ko, ak, ff, lg, ln, om, rn for the widget extension's String Catalog alone (MuslimWidgets/Localizable.xcstrings,
@@ -670,7 +670,7 @@ describe('«عن التطبيق» for the store (reply 0042)', () => {
   const read = (p: string) => fs.readFileSync(path.join(WEB, p), 'utf8')
   it('the version shown is the build\'s: web/package.json equals MARKETING_VERSION, through __APP_VERSION__', () => {
     const v = (JSON.parse(read('package.json')) as { version: string }).version
-    expect(v).toBe('1.3.2')
+    expect(v).toBe('1.3.3')
     for (const m of read('ios/App/App.xcodeproj/project.pbxproj').matchAll(/MARKETING_VERSION = ([^;]+);/g)) expect(m[1]).toBe(v)
     expect(read('vite.config.ts')).toContain('__APP_VERSION__: JSON.stringify(pkg.version)')
     expect(read('src/components/About.tsx')).toContain('fmt(t.versionLine, { v: __APP_VERSION__ })')
