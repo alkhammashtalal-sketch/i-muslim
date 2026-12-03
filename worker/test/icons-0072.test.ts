@@ -60,11 +60,12 @@ describe('the web and site icons: the approved app icon scaled down (add-on 0072
       if (!f.endsWith('404.html')) expect(html, f).toContain(`<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png${V}">`)
     }
     // The home page of add-on 0072-add209 (the tour, as Talal approved it) links its own icon file and the site's
-    // apple-touch-icon, with no ?v=; en/index.html is gone (/en/ redirects to /?lang=en).
-    const home = read('site/public/index.html')
-    expect(home).toContain('<link rel="icon" href="img/icon.webp">')
-    expect(home).toContain('<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">')
-    expect(fs.existsSync(path.join(ROOT, 'site/public/en/index.html'))).toBe(false)
+    // apple-touch-icon, with no ?v=; since add-on 0072-add277 (ج11) in each of the 32 languages, from the site's root.
+    for (const f of ['index.html', ...fs.readdirSync(path.join(ROOT, 'site/public')).filter((d) => fs.existsSync(path.join(ROOT, 'site/public', d, 'index.html'))).map((d) => `${d}/index.html`)]) {
+      const home = read(`site/public/${f}`)
+      expect(home, f).toContain('<link rel="icon" href="/img/icon.webp">')
+      expect(home, f).toContain('<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">')
+    }
     const web = read('web/index.html')
     expect(web).toContain(`<link rel="icon" type="image/png" href="/icons/icon-192.png${V}" />`)
     expect(web).toContain(`<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png${V}" />`)

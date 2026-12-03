@@ -23,6 +23,11 @@ const TYPES = {
   '.svg': 'image/svg+xml',
   '.woff2': 'font/woff2',
   '.txt': 'text/plain; charset=utf-8',
+  '.xml': 'application/xml; charset=utf-8',
+  // the muezzins' clips (add-on 0072-add277 §1.4), as Cloudflare types them
+  '.m4a': 'audio/mp4',
+  '.ogg': 'audio/ogg',
+  '.caf': 'audio/x-caf',
 }
 
 /** public/_headers as [pattern RegExp, [name, value][]][] (Cloudflare's format: a path line, then indented headers). */

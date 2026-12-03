@@ -64,10 +64,13 @@ const HTML = (() => {
   const walk = (d: string): string[] => fs.readdirSync(path.join(PUBLIC, d), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.html') ? [path.join(d, e.name)] : []))
   return walk('')
 })()
-/** The home page of add-on 0072-add209 (the tour), built apart from the other pages: its own checks below. */
+/** The home page of add-on 0072-add209 (the tour), built apart from the other pages: its own checks below. Since
+ *  add-on 0072-add277 (ج11) it is written in each of the 32 languages from site/src/home.html by
+ *  site/scripts/site-build.mjs: Arabic at the root, the others at /<code>/ (worker/test/site-277.test.ts). */
 const HOME = 'index.html'
+const HOMES = HTML.filter((f) => /^(?:[a-z]{2,3}\/)?index\.html$/.test(f))
 /** Every other page: privacy, support, 404, and the old download and languages pages left in place. */
-const OLD_HTML = HTML.filter((f) => f !== HOME)
+const OLD_HTML = HTML.filter((f) => !HOMES.includes(f))
 const PAGES = [
   { file: 'privacy.html', url: '/privacy', lang: 'ar' },
   { file: 'support.html', url: '/support', lang: 'ar' },
@@ -127,16 +130,18 @@ describe('site/wrangler.jsonc', () => {
 describe('the pages', () => {
   it('are the home page, privacy and support in two languages, the two not-found pages, and the old pages left in place', () => {
     // The old download and languages pages (add-ons 0072-add81, 0072-add181 §6) are not named for removal by add209 §3;
-    // en/index.html is gone, /en/ redirects to /?lang=en.
-    expect(HTML.sort()).toEqual(['404.html', 'en/404.html', 'en/get.html', 'en/languages.html', 'en/privacy.html', 'en/support.html', 'get.html', 'index.html', 'languages.html', 'privacy.html', 'support.html', ...MACHINE.map((p) => p.file)].sort())
-    expect(fs.existsSync(path.join(PUBLIC, 'en/index.html'))).toBe(false)
+    // the home page in each of the 32 languages (add-on 0072-add277 ج11): /en/ is English's again.
+    expect(HOMES).toHaveLength(INTERFACE_LANGS.length)
+    expect(HTML.sort()).toEqual(['404.html', 'en/404.html', 'en/get.html', 'en/languages.html', 'en/privacy.html', 'en/support.html', 'get.html', 'languages.html', 'privacy.html', 'support.html', ...MACHINE.map((p) => p.file), ...HOMES].sort())
     expect(resolve('/')).toEqual({ file: path.join(PUBLIC, 'index.html') })
     for (const p of PAGES) expect(resolve(p.url), p.url).toEqual({ file: path.join(PUBLIC, p.file) })
     expect(resolve('/privacy.html')).toEqual({ redirect: '/privacy' })
     expect(resolve('/_headers')).toEqual({ notFound: true })
     expect(resolve('/_redirects')).toEqual({ notFound: true })
-    // /get and /en/ land on the home page.
-    for (const u of ['/get', '/en/', '/en']) expect(land(u), u).toEqual({ file: path.join(PUBLIC, 'index.html') })
+    // /get lands on the home page; /en/ is the English home, /en goes there.
+    expect(land('/get')).toEqual({ file: path.join(PUBLIC, 'index.html') })
+    expect(land('/en/')).toEqual({ file: path.join(PUBLIC, 'en/index.html') })
+    expect(land('/en')).toEqual({ redirect: '/en/' })
   })
 
   it.each(OLD_HTML)('%s: language, title, and nothing from another server or inline', (file) => {
@@ -202,7 +207,7 @@ describe('the pages', () => {
     const home = read(HOME)
     const a = home.indexOf(`<a class="store" href="${APP_STORE_URL}"`)
     const w = home.indexOf('<a class="store web" data-web ')
-    const p = home.indexOf('<span class="store off" aria-disabled="true">')
+    const p = home.indexOf('<span class="store off" id="playPill" aria-disabled="true">')
     expect(a).toBeGreaterThan(0)
     expect(w).toBeGreaterThan(a)
     expect(p).toBeGreaterThan(w)
@@ -231,7 +236,7 @@ describe('the pages', () => {
     const next = 'https://i-muslim-next.alkhammashtalal.workers.dev/'
     // The home page (add209): «افتحه على الويب».
     expect(read(HOME)).toContain('افتحه على الويب')
-    expect(read(HOME)).toContain(`<a class="store web" data-web href="${next}" rel="noopener">`)
+    expect(read(HOME)).toContain(`<a class="store web" data-web href="${next}" rel="noopener noreferrer">`)
     expect(read('get.html')).toContain(`<a class="btn" data-web href="${next}" rel="noopener noreferrer">افتح على الويب</a>`)
     expect(read('en/get.html')).toContain(`<a class="btn" data-web href="${next}?lang=en" rel="noopener noreferrer">Open on the web</a>`)
     for (const f of [...HTML, 'app.js']) expect(read(f), f).not.toMatch(/https:\/\/i-muslim\.alkhammashtalal/)
@@ -242,7 +247,7 @@ describe('the pages', () => {
     expect(QR_FILES.site).toBe('site/public/assets/qr-get.svg')
     expect(read('assets/qr-get.svg')).toBe(fs.readFileSync(path.join(ROOT, QR_FILES.svg), 'utf8'))
     // The home page of add209 carries its own QR codes in img/: the App Store's and the web's.
-    for (const q of ['img/qr-appstore.svg', 'img/qr-web.svg']) expect(read(HOME), q).toContain(`<img class="qr" src="${q}"`)
+    for (const q of ['img/qr-appstore.svg', 'img/qr-web.svg']) expect(read(HOME), q).toContain(`<img class="qr" src="/${q}"`)
     // The old App Store code is gone from the site.
     expect(fs.existsSync(path.join(PUBLIC, 'assets/qr-app-store.svg'))).toBe(false)
     for (const f of HTML) expect(read(f), f).not.toContain('qr-app-store')
@@ -326,21 +331,24 @@ describe('the home page of add-on 0072-add209 (index.html, tour.css, app.js, i18
     expect(html).toMatch(/^<!DOCTYPE html>\n<html lang="ar" dir="rtl">/i)
     expect(html).toMatch(/<title>مسلم[^<]*<\/title>/)
     expect(html).toContain('افتحه على الويب')
-    for (const f of ['tour.css', 'app.js', 'i18n/fr.json', 'i18n/ai/kk.json', 'img/og.jpg', 'img/qr-web.svg', 'img/qr-appstore.svg'])
+    for (const f of ['tour.css', 'app.js', 'facts.js', 'i18n/fr.json', 'i18n/ai/kk.json', 'img/og/ar.jpg', 'img/qr-web.svg', 'img/qr-appstore.svg'])
       expect(fs.existsSync(path.join(PUBLIC, f)), f).toBe(true)
-    // The link preview (og:image), 1200×630, a JPEG of this site.
-    expect(html).toContain(`<meta property="og:image" content="${SITE_ORIGIN}/img/og.jpg">`)
-    expect(fs.readFileSync(path.join(PUBLIC, 'img/og.jpg')).subarray(0, 3).equals(Buffer.from([0xff, 0xd8, 0xff]))).toBe(true)
+    // The link preview (og:image), 1200×630, a JPEG of this site, in the page's language (add-on 0072-add277 ج11).
+    expect(html).toContain(`<meta property="og:image" content="${SITE_ORIGIN}/img/og/ar.jpg">`)
+    expect(fs.readFileSync(path.join(PUBLIC, 'img/og/ar.jpg')).subarray(0, 3).equals(Buffer.from([0xff, 0xd8, 0xff]))).toBe(true)
     // Every language file is JSON; the source files of the build are not published.
     for (const d of ['i18n', 'i18n/ai']) for (const f of fs.readdirSync(path.join(PUBLIC, d)).filter((x) => x.endsWith('.json'))) expect(() => JSON.parse(read(`${d}/${f}`)), `${d}/${f}`).not.toThrow()
     for (const f of ['app.src.js', 'build.py', 'boxes.json', 'og-src.html', 'check.py']) expect(fs.existsSync(path.join(PUBLIC, f)), f).toBe(false)
   })
 
   it('no inline code or style: one script file, one stylesheet, no style attribute or handler (the CSP would block them)', () => {
-    expect(html.match(/<script\b[^>]*>/g)).toEqual(['<script src="app.js">'])
-    expect(html).not.toMatch(/<script\b(?![^>]*\ssrc=)[^>]*>/)
+    // Two script files (the app's facts, then the page), and one data block the browser never runs: the structured
+    // data (application/ld+json, add-on 0072-add277 ج12), JSON with no «<» in it.
+    expect(html.match(/<script\b[^>]*>/g)).toEqual(['<script type="application/ld+json">', '<script src="/facts.js">', '<script src="/app.js">'])
+    expect(html).not.toMatch(/<script\b(?![^>]*\ssrc=)(?![^>]*type="application\/ld\+json")[^>]*>/)
+    expect(() => JSON.parse(html.match(/<script type="application\/ld\+json">([^<]*)<\/script>/)![1])).not.toThrow()
     expect(html).not.toMatch(/<style\b|\sstyle=|\son[a-z]+=|javascript:/i)
-    expect([...html.matchAll(/<link\b[^>]*rel="stylesheet"[^>]*>/g)].map((m) => m[0])).toEqual(['<link rel="stylesheet" href="tour.css">'])
+    expect([...html.matchAll(/<link\b[^>]*rel="stylesheet"[^>]*>/g)].map((m) => m[0])).toEqual(['<link rel="stylesheet" href="/tour.css">'])
     // The script writes no style attribute or element, and runs no string as code.
     expect(js).not.toMatch(/\sstyle=|<style\b|setAttribute\(\s*['"]style|cssText|\beval\(|new Function|javascript:|\son[a-z]+=["']/i)
     expect(css).not.toMatch(/expression\(|javascript:/i)
@@ -365,14 +373,15 @@ describe('the home page of add-on 0072-add209 (index.html, tour.css, app.js, i18
     for (const u of urls) expect(fs.existsSync(path.join(PUBLIC, u)), u).toBe(true)
     // The script reads only its own language files (connect-src 'self'), by relative path.
     expect([...js.matchAll(/\bfetch\(/g)]).toHaveLength(1)
-    expect(js).toContain("var AI_URL = window.MUSLIM_I18N_AI || 'i18n/ai/';")
-    expect(js).toContain("var url = isFull(code) ? 'i18n/' + code + '.json' : AI_URL + code + '.json';")
+    // From the site's root, so a language's own page (/fr/) reads the same files (add-on 0072-add277 ج11).
+    expect(js).toContain("var AI_URL = window.MUSLIM_I18N_AI || '/i18n/ai/';")
+    expect(js).toContain("var url = isFull(code) ? '/i18n/' + code + '.json' : AI_URL + code + '.json';")
     // No font, script or style service anywhere in the new files.
     for (const [f, t] of [[HOME, html], ['tour.css', css], ['app.js', js]] as const) expect(t, f).not.toMatch(/fonts\.googleapis|fonts\.gstatic|cdn\.|cdnjs|jsdelivr|unpkg|googletagmanager|google-analytics/)
     // The only other addresses are links a visitor follows (never loaded): this site, the web app on next, the App
-    // Store, and WhatsApp's share link.
-    const hosts = new Set([...`${html}\n${js}`.matchAll(/https?:\/\/[^/"'\s)<>]+/g)].map((m) => m[0]))
-    expect([...hosts].sort()).toEqual([SITE_ORIGIN, NEXT.slice(0, -1), 'https://apps.apple.com', 'https://wa.me'].sort())
+    // Store, and WhatsApp's share link; and the structured data's vocabulary, a name, never fetched.
+    const hosts = new Set([...`${html}\n${js}`.matchAll(/https?:\/\/[^/"'\s)<>\\]+/g)].map((m) => m[0]))
+    expect([...hosts].sort()).toEqual([SITE_ORIGIN, NEXT.slice(0, -1), 'https://apps.apple.com', 'https://wa.me', 'https://schema.org'].sort())
   })
 
   it('no dark mode, the name «مسلم», and the internal identifier never shown as text (CLAUDE.md §8)', () => {
@@ -382,13 +391,13 @@ describe('the home page of add-on 0072-add209 (index.html, tour.css, app.js, i18
   })
 })
 
-describe('public/_redirects (add-on 0072-add209 §3)', () => {
-  it('exactly the three rules: /get to the home page (every printed QR code), /en/ and /en to ?lang=en, all 302', () => {
-    expect(read('_redirects')).toBe('/get / 302\n/en/ /?lang=en 302\n/en /?lang=en 302\n')
+describe('public/_redirects (add-on 0072-add209 §3; add-on 0072-add277 ج11)', () => {
+  it('exactly one rule: /get to the home page (every printed QR code), 302; /en/ is the English home again', () => {
+    expect(read('_redirects')).toBe('/get / 302\n')
     const at = (p: string) => redirectOf(REDIRECTS, new URL(p, SITE_ORIGIN))
     expect(at('/get')).toEqual({ status: 302, location: '/' })
-    expect(at('/en/')).toEqual({ status: 302, location: '/?lang=en' })
-    expect(at('/en')).toEqual({ status: 302, location: '/?lang=en' })
+    expect(at('/en/')).toBeNull()
+    expect(at('/en')).toBeNull()
     // A query on /get is carried to the page, as Cloudflare does when the target has none.
     expect(at('/get?lang=en')).toEqual({ status: 302, location: '/?lang=en' })
     // Nothing else moves: the English privacy and support pages stay where the App Store listing points.
@@ -407,6 +416,8 @@ describe('public/_headers', () => {
     expect(csp['style-src']).toEqual(["'self'"])
     expect(csp['font-src']).toEqual(["'self'"])
     expect(csp['img-src']).toEqual(["'self'"])
+    // «استمع»: the muezzins' clips, this site's copies of the app's files (add-on 0072-add277 §1.4)
+    expect(csp['media-src']).toEqual(["'self'"])
     expect(csp['frame-ancestors']).toEqual(["'none'"])
     expect(csp['form-action']).toEqual(["'none'"])
     expect(csp['base-uri']).toEqual(["'none'"])
