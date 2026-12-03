@@ -176,6 +176,10 @@ struct WidgetData: Codable {
         var kind: String
         var label: String
         var text: String?
+        /// The ayah page's Uthmanic text from the King Fahd Complex's file (add-on 0072-add279 §1-ب, widget-names.ts):
+        /// drawn in the Complex's Hafs font, its waqf marks on their words, as «آية اليوم»; absent on Android and in a
+        /// file written before it, where `text` is drawn in Amiri as before.
+        var uthmani: String?
         var ref: String?
         var grade: String?
         var attribution: String?

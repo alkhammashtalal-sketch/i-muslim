@@ -28,6 +28,8 @@ import { arabicDigits } from '../quran/format'
 import { STRINGS } from '../i18n'
 import { READING } from '../v2/reading/strings'
 import { arabicIndicIn, quoteNote, sepOf } from '../v2/daily/arabic-marks'
+import { complexOf } from './widget-complex'
+import { isAndroid } from './platform'
 
 const DAY = 86_400_000
 const RIYADH = 3 * 3600_000
@@ -43,7 +45,7 @@ export type WidgetMeaning = { text: string; lang: string; source: string }
  *  paragraph, its label first. */
 export type WidgetSentence = { part: number; text: string }
 export type WidgetNamePage =
-  | { kind: 'ayah'; label: string; text: string; ref: string; source: string; url: string; meaning: WidgetMeaning | null; inArabic: string | null }
+  | { kind: 'ayah'; label: string; text: string; ref: string; source: string; url: string; meaning: WidgetMeaning | null; inArabic: string | null; uthmani?: string }
   | { kind: 'hadith'; label: string; text: string; grade: string; attribution: string; source: string; url: string; meaning: WidgetMeaning | null; inArabic: string | null }
   | { kind: 'meaning'; label: string; paragraphs: string[]; source: string; url: string; inArabic: string | null }
   | { kind: 'reading'; label: string; inArabic: string | null; partLabels: string[]; sentences: WidgetSentence[]; url: string }
@@ -176,6 +178,10 @@ export async function namePages(d: NameDay, lang: Lang, content: string): Promis
     const m = quranId(ayahPart.id)
     if (p?.ayah && m) {
       const meaning = ayahMeaning(p, lang)
+      // iOS (add-on 0072-add279 §1-ب): the Complex's Uthmanic text of the same ayah, which the widget draws in the
+      // Complex's Hafs font as «آية اليوم» does, its waqf marks on their words; source (أ)'s text puts them on a space,
+      // and a mark on a space floated above the line. `text` stays the reading text, for VoiceOver and Android.
+      const cx = isAndroid() ? null : await complexOf(Number(m[1]), Number(m[2]))
       pages.push({
         kind: 'ayah',
         label: ayahPart.label,
@@ -185,6 +191,7 @@ export async function namePages(d: NameDay, lang: Lang, content: string): Promis
         url: `imuslim://quran/${m[1]}/${m[2]}`,
         meaning,
         inArabic: meaning ? null : note,
+        ...(cx && { uthmani: cx.text }),
       })
       // 3. The quoted meaning: al-Saʿdi's tafsir of that ayah when it is the entry's own (`tafsirOf`), as on its page.
       const saadi = e.tafsirOf === ayahPart.id ? p.tafsir?.find((x) => x.key === 'saadi' && !x.empty && x.text) : undefined

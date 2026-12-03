@@ -290,7 +290,7 @@ struct NameBlocks {
             case "ayah":
                 let (h, hh) = label(p, grade: false)
                 let a = base * s
-                add(MWBlock(part: "ayah", runs: [MWRun(text: p.text ?? "")], face: .amiri, size: a,
+                add(MWBlock(part: "ayah", runs: [MWRun(text: p.uthmani ?? p.text ?? "")], face: p.uthmani != nil ? .hafs : .amiri, size: a,
                             lineGap: MWFont.amiriLineSpacing(a, cssLineHeight: 1.75), rtl: true, center: true, head: hh,
                             tail: 11 * s * 1.7, newPage: true),
                     h, AnyView(MWLine(text: p.ref ?? "", font: MWFont.plex(11 * s, .semibold), color: gold)))

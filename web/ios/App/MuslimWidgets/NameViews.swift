@@ -483,7 +483,8 @@ struct NamePageContent: View {
 
     // The ayah: whole at 1 … 0.7, its meaning with it while it fits (else the ayah alone), else its place.
     @ViewBuilder private var ayah: some View {
-        let text = page.text ?? ""
+        // the Complex's Uthmanic text in its Hafs font where the app wrote it (add279 §1-ب: the waqf marks on their words)
+        let text = page.uthmani ?? page.text ?? ""
         if #available(iOS 16.0, macOS 13.0, *) {
             ViewThatFits(in: .vertical) {
                 ForEach(MWTry.scales("am", [1, 0.9, 0.8, 0.7])) { t in ayahBlock(text, t.k, meaning: true) }
@@ -503,8 +504,9 @@ struct NamePageContent: View {
             PartLabel(text: page.label, s: s)
             note
             Text(text)
-                .font(MWFont.amiri(a))
+                .font(page.uthmani != nil ? MWFont.hafs(a) : MWFont.amiri(a))
                 .lineSpacing(MWFont.amiriLineSpacing(a, cssLineHeight: 1.75))
+                .accessibilityLabel(page.text ?? text)       // VoiceOver reads the reading text, as «آية اليوم»
                 .foregroundColor(ink)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)

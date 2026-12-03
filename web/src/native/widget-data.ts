@@ -18,8 +18,7 @@ import { registerPlugin } from '@capacitor/core'
 import type { Lang } from '../../../shared/api'
 import { getAyah } from '../quran/api'
 import { bundledDays } from '../v2/hadith/day-bundle'
-import { uthmaniSura } from '../quran/uthmani'
-import { complexText } from '../quran/mushaf-ayah/glyphs'
+import { complexOf } from './widget-complex'
 import { api } from '../api/base'
 import { dayTimes, ymdIn, type DayTimes, type Ymd } from '../daily/prayer'
 import { savedPlace, type Place } from '../daily/location'
@@ -49,18 +48,6 @@ import { HOME } from '../v2/home/strings'
 import { buildMore, type WidgetMore } from './widget-more'
 import { MAWAQIF_WIDGET } from './adhkar-order'
 
-
-/** The Complex's Uthmanic text of an ayah and its sura's title, from the Complex's file the app carries (add-on
- *  0072-add167; the same text as «آية اليوم» draws, mushaf-ayah/glyphs.ts complexText), or null. */
-async function complexOf(sura: number, aya: number): Promise<{ text: string; title: string | null } | null> {
-  try {
-    const s = await uthmaniSura(sura, 'hafs')
-    const a = s?.ayat[aya - 1]
-    return a && a.aya === aya ? { text: complexText(a), title: s?.title ?? null } : null
-  } catch {
-    return null
-  }
-}
 
 export const WIDGET_DAYS = 60
 const DAY = 86_400_000
