@@ -1,0 +1,77 @@
+{
+ "what": "doha: «الصلاة خير من النوم» cut from his own Fajr adhan (adhan-full-fajr.m4a, 117.7–140.45 s), add-on 0072-add275",
+ "sha256": "269013e1affcbf82a7ef9a0f2da6be8c0ada57c6eb47c31cf3175ab3e84b008e",
+ "seconds": 22.75,
+ "cut_s": [
+  117.7,
+  140.45
+ ],
+ "model": "openai-whisper large-v3-turbo, Arabic, temperature 0, no prompt, no conditioning, word timestamps; the CAF decoded by afconvert to 16 kHz mono; whole, and in two halves split at the quietest 100 ms of the middle third",
+ "text": "الصلاة خير من النوم",
+ "halves_text": "الصلاة خير من النوم الصلاة خير من النوم",
+ "split_s": 11.0,
+ "words": [
+  {
+   "w": "الصلاة",
+   "start": 0.0,
+   "end": 2.46
+  },
+  {
+   "w": "خير",
+   "start": 2.46,
+   "end": 3.2
+  },
+  {
+   "w": "من",
+   "start": 3.2,
+   "end": 4.64
+  },
+  {
+   "w": "النوم",
+   "start": 4.64,
+   "end": 8.46
+  }
+ ],
+ "halves": [
+  {
+   "w": "الصلاة",
+   "start": 0.0,
+   "end": 2.48
+  },
+  {
+   "w": "خير",
+   "start": 2.48,
+   "end": 3.22
+  },
+  {
+   "w": "من",
+   "start": 3.22,
+   "end": 4.66
+  },
+  {
+   "w": "النوم",
+   "start": 4.66,
+   "end": 7.56
+  },
+  {
+   "w": "الصلاة",
+   "start": 13.08,
+   "end": 14.48
+  },
+  {
+   "w": "خير",
+   "start": 14.48,
+   "end": 15.3
+  },
+  {
+   "w": "من",
+   "start": 15.3,
+   "end": 16.9
+  },
+  {
+   "w": "النوم",
+   "start": 16.9,
+   "end": 19.42
+  }
+ ]
+}

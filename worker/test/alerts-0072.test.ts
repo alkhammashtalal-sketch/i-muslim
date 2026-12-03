@@ -188,7 +188,7 @@ describe('the sounds’ manifest (add-on 0072-add20 §1)', () => {
     // Decision 425: the Two Holy Mosques' muezzins, each his clip, full adhan and alarm file, regular and Fajr; Hakim no
     // Fajr clip (his tathwib takes 43 s).
     const named = ['daghriri', 'khoj', 'afifi', 'surayhi', 'hakim'].flatMap((z) =>
-      ['short', 'full', 'alarm', 'fajr-short', 'fajr-full', 'fajr-alarm'].filter((x) => !(z === 'hakim' && x === 'fajr-short')).map((x) => `adhan-${x}--${z}`),
+      ['short', 'full', 'alarm', 'fajr-short', 'fajr-full', 'fajr-alarm'].map((x) => `adhan-${x}--${z}`), // add275: Hakim's Fajr clip too
     )
     expect(shipped.sounds.map((s) => s.id).sort()).toEqual([...doha, ...alarms, ...egypt, ...named].sort())
     const paths = new Set<string>()

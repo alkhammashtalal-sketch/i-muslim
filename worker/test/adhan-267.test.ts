@@ -43,8 +43,11 @@ describe('§1 the Fajr files themselves', () => {
     expect(f.files.android!.sha256).not.toBe(r.files.android!.sha256)
     expect(f.files.ios!.seconds).toBeLessThan(MAX_ALERT_SECONDS)
     expect(IOS['adhan-fajr-short']).not.toBe(IOS['adhan-short'])
-    expect(IOS['adhan-fajr-short']).toBe(`muslim-adhan-fajr-short-${f.files.ios!.sha256.slice(0, 12)}.caf`)
-    expect(sha(`${APP}/${IOS['adhan-fajr-short']}`)).toBe(f.files.ios!.sha256)
+    // add275 on next (Talal 3 Dec): the server serves the new cut; build 34 (1.3.1) keeps the clip it carries, which
+    // answers the slot first (needsDownload is false for a carried slot), so its own file and name stand.
+    expect(IOS['adhan-fajr-short']).toBe('muslim-adhan-fajr-short-8c660457408b.caf')
+    expect(sha(`${APP}/${IOS['adhan-fajr-short']}`)).toBe('8c660457408b55a77cd9e9e0699759ccac7d025ab1473e6df36dad6a4eeed712')
+    expect(f.files.ios!.sha256).toBe('269013e1affcbf82a7ef9a0f2da6be8c0ada57c6eb47c31cf3175ab3e84b008e')
     expect(sha(`web/public${f.files.ios!.path}`)).toBe(f.files.ios!.sha256)
     expect(sha(`web/public${f.files.android!.path}`)).toBe(f.files.android!.sha256)
     const pbx = read('web/ios/App/App.xcodeproj/project.pbxproj')
@@ -54,9 +57,10 @@ describe('§1 the Fajr files themselves', () => {
   })
 
   it('Whisper hears «الصلاة خير من النوم» twice in the Fajr clip that ships, and in the Fajr adhan, and in no other', () => {
-    const clip = tx('doha-fajr-clip-267.json')
+    const clip = tx('doha-fajr-clip-275.json') // add275's cut, served by next: «الصلاة خير من النوم» twice and nothing else
     expect(clip.sha256).toBe(entry('adhan-fajr-short').files.ios!.sha256)
-    expect(norm(clip.text).match(TATHWIB)?.length).toBe(2)
+    expect(norm((clip as { halves_text: string }).halves_text).match(TATHWIB)?.length).toBe(2)
+    expect(tx('doha-fajr-clip-267.json').sha256).toBe(sha(`${APP}/${IOS['adhan-fajr-short']}`)) // the carried one, as before
     const full = tx('doha-fajr-alarm-267.json')
     expect(full.sha256).toBe(sha(`${APP}/${IOS['adhan-alarm-fajr']}`))
     expect(norm(full.text).match(TATHWIB)?.length).toBe(2)

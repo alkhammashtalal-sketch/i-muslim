@@ -26,8 +26,8 @@ describe('the recordings', () => {
           expect(usable(M, fullId(p, z), os), `${z} ${p}`).toBeTruthy()
           if (os === 'ios') expect(usable(M, alarmId(p, z), os)!.files.ios!.seconds).toBeLessThan(MAX_ALARM_SECONDS)
           const clip = usable(M, shortId(p, z), os)
-          if (z === 'hakim' && p === 'fajr') expect(clip).toBeNull()
-          else expect(clip!.files[os]!.seconds, `${z} ${p}`).toBeLessThan(MAX_ALERT_SECONDS)
+          // add275: Hakim's Fajr clip is his first tathwib alone (15.2 s), served by next since 3 Dec
+          expect(clip!.files[os]!.seconds, `${z} ${p}`).toBeLessThan(MAX_ALERT_SECONDS)
         }
       }
     expect(FULL_ONLY).toEqual(['hakim'])

@@ -63,11 +63,19 @@ describe('the files carried in the app', () => {
     for (const id of OPENING) {
       const name = IOS[id]
       const f = manifest.sounds.find((s) => s.id === id)!.files.ios!
-      expect(name).toBe(localName(id, f))
+      if (id !== 'adhan-fajr-short') expect(name).toBe(localName(id, f))
       const b = fs.readFileSync(path.join(ROOT, 'web/ios/App/App', name))
       const sha = crypto.createHash('sha256').update(b).digest('hex')
+      expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'web/public', f.path))).digest('hex')).toBe(f.sha256)
+      if (id === 'adhan-fajr-short') {
+        // add275 on next (Talal 3 Dec): the server's Fajr clip is the new cut; 1.3.1 keeps the one it carries, never
+        // fetching the server's (the bundle answers the slot first).
+        expect(sha).toBe('8c660457408b55a77cd9e9e0699759ccac7d025ab1473e6df36dad6a4eeed712')
+        expect(needsDownload(id, {}, withBundled({}, IOS), localName(id, f))).toBe(false)
+        expect(f.seconds).toBeLessThan(MAX_ALERT_SECONDS)
+        continue
+      }
       expect(sha).toBe(f.sha256)
-      expect(sha).toBe(crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'web/public', f.path))).digest('hex'))
       expect(b.toString('ascii', 0, 4)).toBe('caff')
       expect(b.includes(Buffer.from('ima4'))).toBe(true)
       expect(f.seconds).toBeLessThan(MAX_ALERT_SECONDS)
