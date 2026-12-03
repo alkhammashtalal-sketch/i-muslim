@@ -69,8 +69,12 @@ enum InkCentre {
     /// The gaps of `text` set in `font` at `size`: the box is the font's ascent over its descent (SwiftUI's line), the
     /// ink the glyphs' own paths (CTLineGetBoundsWithOptions with .useGlyphPathBounds).
     static func gaps(_ text: String, _ weight: WT.Weight, _ size: CGFloat) -> InkGaps {
+        gaps(text, font: CTFontCreateWithName(WT.name(weight) as CFString, size, nil))
+    }
+
+    /// The same in any font (the system's, where the face sets the inline line's).
+    static func gaps(_ text: String, font: CTFont) -> InkGaps {
         guard !text.isEmpty else { return InkGaps() }
-        let font = CTFontCreateWithName(WT.name(weight) as CFString, size, nil)
         let attr = NSAttributedString(string: text, attributes: [NSAttributedString.Key(kCTFontAttributeName as String): font])
         let line = CTLineCreateWithAttributedString(attr)
         let ink = CTLineGetBoundsWithOptions(line, .useGlyphPathBounds)

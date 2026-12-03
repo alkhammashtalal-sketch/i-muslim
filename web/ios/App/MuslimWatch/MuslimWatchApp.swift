@@ -90,7 +90,7 @@ final class DebugNotifications: NSObject, UNUserNotificationCenterDelegate {
         let c = UNUserNotificationCenter.current()
         let prayed = UNNotificationAction(identifier: "muslim.prayed", title: words[0], options: [])
         let snooze = UNNotificationAction(identifier: "muslim.snooze", title: words[1], options: [])
-        c.setNotificationCategories([UNNotificationCategory(identifier: "muslim.prayer", actions: [prayed, snooze], intentIdentifiers: [], options: [])])
+        c.setNotificationCategories([UNNotificationCategory(identifier: "muslim-prayer", actions: [prayed, snooze], intentIdentifiers: [], options: [])])
         c.delegate = shared
         c.requestAuthorization(options: [.alert, .sound]) { _, _ in }
     }

@@ -12,8 +12,8 @@ import Foundation
 
 enum PrayerActionsCore {
     /// The entry's category (web/src/native/notify.ts PRAYER_CATEGORY) and the reminder's.
-    static let category = "muslim.prayer"
-    static let laterCategory = "muslim.prayer.later"
+    static let category = "muslim-prayer"
+    static let laterCategory = "muslim-prayer-later"
     static let prayedAction = "muslim.prayed"
     static let snoozeAction = "muslim.snooze"
     static let snoozeSeconds: TimeInterval = 600

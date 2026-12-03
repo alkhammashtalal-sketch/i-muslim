@@ -289,9 +289,11 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     const pbx = read('ios/App/App.xcodeproj/project.pbxproj')
     // Debug and Release of the app, then of the widget extension (reply 0046), whose id starts with the app's.
     const WIDGETS = `${APP_ID}.widgets`
-    expect(pbx.match(/PRODUCT_BUNDLE_IDENTIFIER = [^;]+;/g)).toEqual([APP_ID, APP_ID, WIDGETS, WIDGETS].map((id) => `PRODUCT_BUNDLE_IDENTIFIER = ${id};`))
-    expect(pbx.match(/MARKETING_VERSION = [^;]+;/g)).toEqual(Array(4).fill('MARKETING_VERSION = 1.3.2;'))
-    expect(pbx.match(/CURRENT_PROJECT_VERSION = [^;]+;/g)).toEqual(Array(4).fill('CURRENT_PROJECT_VERSION = 37;')) // 1.3.2 (37): no page turns under an open sheet (add-on 0072-add273 §4 on the phone) and the card viewer (add-on 0072-add276)
+    // and the Apple Watch app with its complications (add-on 0072-add278 §2), the identifiers of watch-0072, at the app's version
+    const WATCH = `${APP_ID}.watchkitapp`
+    expect(pbx.match(/PRODUCT_BUNDLE_IDENTIFIER = [^;]+;/g)).toEqual([APP_ID, APP_ID, WIDGETS, WIDGETS, WATCH, WATCH, `${WATCH}.widgets`, `${WATCH}.widgets`].map((id) => `PRODUCT_BUNDLE_IDENTIFIER = ${id};`))
+    expect(pbx.match(/MARKETING_VERSION = [^;]+;/g)).toEqual(Array(8).fill('MARKETING_VERSION = 1.3.2;'))
+    expect(pbx.match(/CURRENT_PROJECT_VERSION = [^;]+;/g)).toEqual(Array(8).fill('CURRENT_PROJECT_VERSION = 37;')) // 1.3.2 (37): no page turns under an open sheet (add-on 0072-add273 §4 on the phone) and the card viewer (add-on 0072-add276)
     // The ten languages' permission texts (0048-add2 §6), so iOS offers the app's language and the App Store lists them.
     // …and the later built languages by their Apple tags (add-on 0072-add158 §1.8: their native strings)
     // …and ko, ak, ff, lg, ln, om, rn for the widget extension's String Catalog alone (MuslimWidgets/Localizable.xcstrings,
@@ -707,7 +709,10 @@ describe('iPhone only, portrait only (reply 0037 §3.1–2)', () => {
   it('the app target builds for iPhone alone, so the store asks for no iPad screenshots', () => {
     const fams = [...read('ios/App/App.xcodeproj/project.pbxproj').matchAll(/TARGETED_DEVICE_FAMILY = ([^;]+);/g)].map((m) => m[1])
     expect(fams.length).toBeGreaterThan(0)
-    expect(new Set(fams)).toEqual(new Set(['1']))
+    // iPhone (1) for the app and its widgets; the Apple Watch app and its complications are the watch's own (4, add-on
+    // 0072-add278 §2), never iPad (2)
+    expect(new Set(fams)).toEqual(new Set(['1', '4']))
+    expect(fams.filter((f) => f === '4')).toHaveLength(4)
   })
   it('one orientation: portrait', () => {
     const info = read('ios/App/App/Info.plist')

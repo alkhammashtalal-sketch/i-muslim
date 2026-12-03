@@ -115,7 +115,7 @@ const levelOf = (kind: string, platform?: AlertContext['platform'], ts?: AlertCo
 /** The category of a prayer's entry notification on the iPhone (add-on 0072-add278 §1): its two buttons «صليت» and
  *  «ذكّرني بعد ١٠ دقائق», registered and handled by the app's own code (web/ios/App/App/PrayerActions.swift), so they
  *  work from the Lock Screen and the Apple Watch with the app closed. */
-export const PRAYER_CATEGORY = 'muslim.prayer'
+export const PRAYER_CATEGORY = 'muslim-prayer'
 const DAY_MS = 86_400_000
 /** The civil day an alert was planned for, from its id (bells.ts alertId: the day's number × DAY_SLOTS + the kind's
  *  slot + 1): the day «صليت» marks, the log's own day even for an Isha after midnight. */

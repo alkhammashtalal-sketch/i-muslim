@@ -68,7 +68,9 @@ describe('the iPhone app icon: the approved files as they are', () => {
 
   it('the build: AppIcon primary, the three alternates by the asset catalog build setting, no other icon set shipped', () => {
     const pbx = read('web/ios/App/App.xcodeproj/project.pbxproj')
-    expect(pbx.match(/ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;/g)).toHaveLength(2)
+    // the iPhone app's two configurations, and the Apple Watch app's own catalog (web/ios/App/MuslimWatch, add-on
+    // 0072-add278 §2: the same picture, byte for byte, worker/test/watch-278.test.ts), which has no alternates
+    expect(pbx.match(/ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;/g)).toHaveLength(4)
     expect(pbx.match(/ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIconClassic AppIconFramed AppIconIvory";/g)).toHaveLength(2)
     expect(pbx.match(/ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;/g)).toHaveLength(2)
     // actool writes CFBundleAlternateIcons itself; the Info.plist has no hand-written icon dictionary to disagree.

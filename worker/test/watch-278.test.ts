@@ -257,7 +257,7 @@ describe.skipIf(!swiftc)('(1) PrayerActionsCore.swift, as the iPhone runs it', (
   })
   it('the reminder: one per prayer and day, its own text id (never one of the page’s numbered alerts), ten minutes, the calm tone, «صليت» alone', () => {
     expect(run('snooze', '2026-12-10', 'asr')).toBe('muslim.snooze.2026-12-10.asr')
-    expect(run('reminder')).toEqual({ category: PRAYER_CATEGORY, later: 'muslim.prayer.later', sound: 'muslim-calm.caf', seconds: 600, entry: ['muslim.prayed', 'muslim.snooze'], again: ['muslim.prayed'] })
+    expect(run('reminder')).toEqual({ category: PRAYER_CATEGORY, later: 'muslim-prayer-later', sound: 'muslim-calm.caf', seconds: 600, entry: ['muslim.prayed', 'muslim.snooze'], again: ['muslim.prayed'] })
     expect(fs.existsSync(path.join(IOS, 'App/muslim-calm.caf'))).toBe(true)
     // neither button opens the app, nor asks to unlock: both run in the background on the iPhone (apple-docs.md f)
     const swift = read('web/ios/App/App/PrayerActions.swift')

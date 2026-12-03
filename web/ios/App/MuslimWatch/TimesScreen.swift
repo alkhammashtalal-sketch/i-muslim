@@ -1,3 +1,4 @@
+import CoreText
 import SwiftUI
 
 // The watch app's one screen (add-on 0072-add278 §2; Talal 3 Dec 09:43): the next prayer with its time and the live
@@ -139,15 +140,25 @@ struct GalleryScreen: View {
                     HijriRectangular(face: face).padding(.horizontal, 6).frame(width: 170, height: 72)
                         .background(RoundedRectangle(cornerRadius: 10).fill(Color(white: 0.12)))
                 default:
-                    inline { NextInline(face: face) }
-                    inline { HijriInline(face: face) }
+                    inline(Self.inlineSample(face, hijri: false)) { NextInline(face: face) }
+                    inline(Self.inlineSample(face, hijri: true)) { HijriInline(face: face) }
                 }
             }
         }
     }
 
-    private func inline<V: View>(@ViewBuilder _ v: () -> V) -> some View {
-        v().font(.system(size: 15, weight: .semibold)).foregroundColor(WT.paper).lineLimit(1)
+    /// The inline line's words, to centre the gallery's line by its ink (the face draws the real one in its own font).
+    static func inlineSample(_ face: WatchFace, hijri: Bool) -> String {
+        guard case .ready(let r) = face.state else { return WatchFallback.text }
+        if hijri { return r.day.hijri?.text ?? "" }
+        return "\(r.next.name) \(r.next.text) · \(WT.countdown(to: r.next.at, now: face.ms, digits: r.model.tasbih?.digits))"
+    }
+
+    private func inline<V: View>(_ sample: String, @ViewBuilder _ v: () -> V) -> some View {
+        let font = CTFontCreateUIFontForLanguage(.system, 15, nil).map { CTFontCreateCopyWithSymbolicTraits($0, 15, nil, .traitBold, .traitBold) ?? $0 }
+        let g = font.map { InkCentre.gaps(sample, font: $0) } ?? InkGaps()
+        return v().font(.system(size: 15, weight: .semibold)).foregroundColor(WT.paper).lineLimit(1)
+            .offset(y: InkCentre.dy(first: g, last: g))
             .frame(width: 180, height: 28)
             .background(Capsule().fill(Color(white: 0.12)))
     }

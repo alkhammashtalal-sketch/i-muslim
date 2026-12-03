@@ -62,7 +62,7 @@ const d=JSON.parse(require('fs').readFileSync('$SCRATCH/widgets-ar.json','utf8')
 let b=null;for(const day of d.days)for(const t of day.times)if(t.prayer&&t.at>now&&(!b||t.at<b.at))b=t;console.log(b.name+' '+b.text)")
 NAME=${TITLE%% *}
 cat > "$SCRATCH/push.apns" <<EOF
-{"Simulator Target Bundle": "$BID", "aps": {"alert": {"title": "$TITLE", "body": "حان وقت صلاة $NAME"}, "sound": "default", "category": "muslim.prayer"}}
+{"Simulator Target Bundle": "$BID", "aps": {"alert": {"title": "$TITLE", "body": "حان وقت صلاة $NAME"}, "sound": "default", "category": "muslim-prayer"}}
 EOF
 xcrun simctl push "$UDID" "$BID" "$SCRATCH/push.apns" >/dev/null
 for t in 1 3 6 10; do
