@@ -394,15 +394,15 @@
    "files": {
     "ios": {
      "path": "/sounds/adhan-fajr-short.caf",
-     "sha256": "8c660457408b55a77cd9e9e0699759ccac7d025ab1473e6df36dad6a4eeed712",
-     "bytes": 561220,
-     "seconds": 23.78
+     "sha256": "269013e1affcbf82a7ef9a0f2da6be8c0ada57c6eb47c31cf3175ab3e84b008e",
+     "bytes": 537114,
+     "seconds": 22.75
     },
     "android": {
      "path": "/sounds/adhan-fajr-short.m4a",
-     "sha256": "3b6884c6970794e8fe1ea6808dd44996d7cb8e6fd5ad6dcd12a42fa616cbe5cd",
-     "bytes": 383475,
-     "seconds": 23.78
+     "sha256": "210c20d5162d40f9b68f4ef8f6f4da8570ad2f8be7954d42292212d7ec956005",
+     "bytes": 368708,
+     "seconds": 22.75
     }
    },
    "credit": {
@@ -417,15 +417,15 @@
    "files": {
     "ios": {
      "path": "/sounds/adhan-fajr-short--afifi.caf",
-     "sha256": "e824596ccc81e63dd04577406c8d2fd7ee9860075e5e8e48c64b066eca49377c",
-     "bytes": 690556,
-     "seconds": 29.3
+     "sha256": "6437ca5bfb4aec70deed9fd3ced4993446e2eb52685fed77032c3059230c2476",
+     "bytes": 660092,
+     "seconds": 28.0
     },
     "android": {
      "path": "/sounds/adhan-fajr-short--afifi.m4a",
-     "sha256": "bdb28eab2a5c05bc681ca95ce9642dc64b48edfde4f2e46b1f4ad653884068a8",
-     "bytes": 465787,
-     "seconds": 29.3
+     "sha256": "e89c0d1927e03625b4b0f092c417a0c54028840661e63b1eb7271839f21c5c57",
+     "bytes": 446291,
+     "seconds": 28.0
     }
    },
    "credit": {
@@ -440,15 +440,15 @@
    "files": {
     "ios": {
      "path": "/sounds/adhan-fajr-short--daghriri.caf",
-     "sha256": "d83d83c96c826c5ed9448473a023434476c8b54207225c42f85b055f2a02a127",
-     "bytes": 553026,
-     "seconds": 23.43
+     "sha256": "3f96b59c0bf56065ec393215482c09b58f394880bbe91d66e703b7065212bb56",
+     "bytes": 542962,
+     "seconds": 23.0
     },
     "android": {
      "path": "/sounds/adhan-fajr-short--daghriri.m4a",
-     "sha256": "e789744760bc44b70198c05a8f738aae09be1f31b36e222f2d3a6ade8ff1fa44",
-     "bytes": 371923,
-     "seconds": 23.43
+     "sha256": "954fe144c35d7ec6719aacd4f8eaa8cdccad72bf26d6ea652cc63207d4155ab8",
+     "bytes": 366000,
+     "seconds": 23.0
     }
    },
    "credit": {
@@ -458,20 +458,43 @@
    }
   },
   {
+   "id": "adhan-fajr-short--hakim",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-fajr-short--hakim.caf",
+     "sha256": "2a2c6a638c402a495bb97b26e228e8d7cfa0ad4d6e2df2514f35b3f6b12305cd",
+     "bytes": 360212,
+     "seconds": 15.2
+    },
+    "android": {
+     "path": "/sounds/adhan-fajr-short--hakim.m4a",
+     "sha256": "8ac3cb83b03a34c03bdf4fec459ebd196adeeb2017ad34d40496804331aeeed4",
+     "bytes": 247472,
+     "seconds": 15.2
+    }
+   },
+   "credit": {
+    "source": "Internet Archive: y-2mate.com-1-1445_20230719_2224 (Fajr, 1 Muharram 1445)",
+    "url": "https://archive.org/details/y-2mate.com-1-1445_20230719_2224",
+    "license": "Used with permission (decision 425, 1 Dec 2026)"
+   }
+  },
+  {
    "id": "adhan-fajr-short--khoj",
    "approved": true,
    "files": {
     "ios": {
      "path": "/sounds/adhan-fajr-short--khoj.caf",
-     "sha256": "47b4db33d0d6f3ffa40f4810044af40efa4e21261e561b363ada918c6d0e2b8f",
-     "bytes": 641834,
-     "seconds": 27.22
+     "sha256": "0fcb04e5f855cc5cbe169ca892e91307a7718aec1fd8b9cd7323b3cc56646ead",
+     "bytes": 626126,
+     "seconds": 26.55
     },
     "android": {
      "path": "/sounds/adhan-fajr-short--khoj.m4a",
-     "sha256": "882a032615c81e1abfba92b36f2f927272240f9eaeab05185e09a21f92888ddc",
-     "bytes": 434663,
-     "seconds": 27.22
+     "sha256": "1d137052075b2dd2abf7db85ded24ebf48744d21d7cb85c5325255557bf8d3d8",
+     "bytes": 424555,
+     "seconds": 26.55
     }
    },
    "credit": {
@@ -486,15 +509,15 @@
    "files": {
     "ios": {
      "path": "/sounds/adhan-fajr-short--surayhi.caf",
-     "sha256": "899ea097b977983b7181ce47982a1115d3bb8806be833b654d2c261a31be5dc3",
-     "bytes": 625650,
-     "seconds": 26.53
+     "sha256": "437b36ed51c0855d827f2cdfdce12543a568712ffdfb85025dfaf683f823176d",
+     "bytes": 616776,
+     "seconds": 26.15
     },
     "android": {
      "path": "/sounds/adhan-fajr-short--surayhi.m4a",
-     "sha256": "323d6a8c110b031043e3c49de6baf6e4a36f0418e855afb000593a0330c70259",
-     "bytes": 422037,
-     "seconds": 26.53
+     "sha256": "e33c08437f520e43c83cfc3ac8b37c835a224f298f94f02a727034b94cf79c0f",
+     "bytes": 417864,
+     "seconds": 26.15
     }
    },
    "credit": {
