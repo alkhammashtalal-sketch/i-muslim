@@ -6,6 +6,8 @@
 //       frame's centre (px, + is right/down), dy as % of the frame's height, and pass (|dy| ≤ max(1.5 px at 390 wide
 //       scaled to the image, 4% of the frame) and the same for dx unless --start: an intended alignment to the start).
 //   swift web/scripts/ink-bounds.swift diff <a.png> <b.png> <x> <y> <w> <h> → pixels whose channels differ by > 24.
+//   swift web/scripts/ink-bounds.swift rows <png> <x> <y> <w> <h> [threshold=60] → the runs of rows with ink in the box,
+//     and the gaps between them (px): two lines of text never touch (CLAUDE.md §8).
 //   swift web/scripts/ink-bounds.swift frame <png> <x> <y> [tolerance=22] → the box of the fill around (x, y): every
 //     pixel joined to it whose colour is within the tolerance of its colour (a tile, a pill, a band), then `ink` in it.
 import CoreGraphics
@@ -71,6 +73,24 @@ case "diff":
         }
     }
     out(["differing": n, "of": fw * fh, "pct": (Double(n) / Double(fw * fh) * 10000).rounded() / 100])
+case "rows":
+    let b = Bitmap(a[2])
+    let x0 = int(3), y0 = int(4), fw = int(5), fh = int(6)
+    let th = a.count > 7 ? Double(a[7])! : 60
+    var border: [Double] = []
+    for x in x0..<(x0 + fw) { border.append(b.lum(x, y0)); border.append(b.lum(x, y0 + fh - 1)) }
+    let bg = border.sorted()[border.count / 2]
+    var runs: [[Int]] = []
+    var start = -1
+    for y in y0..<(y0 + fh) {
+        var ink = false
+        for x in x0..<(x0 + fw) where abs(b.lum(x, y) - bg) > th { ink = true; break }
+        if ink && start < 0 { start = y }
+        if !ink && start >= 0 { runs.append([start, y - 1]); start = -1 }
+    }
+    if start >= 0 { runs.append([start, y0 + fh - 1]) }
+    let gaps = runs.count > 1 ? (1..<runs.count).map { runs[$0][0] - runs[$0 - 1][1] - 1 } : []
+    out(["bg": Int(bg), "runs": runs, "gaps": gaps])
 case "frame":
     let b = Bitmap(a[2])
     let sx = int(3), sy = int(4), tol = a.count > 5 ? Int(a[5])! : 22

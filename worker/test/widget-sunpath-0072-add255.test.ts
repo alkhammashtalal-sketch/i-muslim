@@ -143,7 +143,9 @@ describe('the widget «مسار الشمس» (§4)', () => {
     expect(['٤:٥١ ص', '4:51 AM', '۵:۰۵ سہ پہر', '17:05'].map(clock)).toEqual(['٤:٥١', '4:51', '۵:۰۵', '17:05'])
   })
   it('the timeline: ten-minute steps up to six hours past the place’s midnight, built again just after it', () => {
-    expect(src).toContain('SunPath.entries(now: now.ms, until: day.end + 6 * 3_600_000, prayers: prayers)')
+    // add279 §1-ب: ten-minute steps for three hours, half hours to twelve, every prayer and change of the sky for three
+    // days (SunPath.timeline; worker/test/widget-sunpath-0072-add279.test.ts); SunPath.entries stays for the fixture
+    expect(src).toContain('let dates = SunPath.timeline(now: now.ms, marks: SunPath.marks(days))')
     // add279 §1: just after the place's midnight, or in three hours if that comes first (a failed render heals)
     expect(src).toContain('policy: .after(Date(ms: WidgetReload.capped(day.end + 1000, now: now.ms)))')
   })

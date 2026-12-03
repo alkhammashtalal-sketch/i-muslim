@@ -115,6 +115,40 @@ enum SunPath {
         return Array(out.sorted().prefix(200))
     }
 
+    /// The widget's timeline since add-on 0072-add279 §1-ب (Talal 3 Dec 13:06: at 1:05 pm his widget still said «الظهر
+    /// بعد ٠:٠٠» on the dawn sky, the last of the 10-minute entries of a timeline built the day before, which ended at
+    /// 06:00, and its midnight rebuild of up to 180 entries never came). Now, in three grains:
+    /// - every ten minutes on the clock for the next three hours (the widget is built again within three hours);
+    /// - every half hour up to twelve hours;
+    /// - and every mark for three days: each prayer, sunrise, each change of the sky, each day's start (`marks`), so
+    ///   even when no new timeline comes the next prayer, the sun's place by the prayers and the sky are never stale.
+    /// About 75 entries where there were up to 200; at most 200.
+    static func timeline(now: Double, marks: [Double], fine: Double = 3 * 3_600_000, coarse: Double = 12 * 3_600_000,
+                         horizon: Double = 72 * 3_600_000) -> [Double] {
+        let ten = 10 * 60_000.0, half = 30 * 60_000.0
+        var out: Set<Double> = [now]
+        var x = (now / ten).rounded(.down) * ten + ten
+        while x < now + fine { out.insert(x); x += ten }
+        x = ((now + fine) / half).rounded(.down) * half + half
+        while x < now + coarse { out.insert(x); x += half }
+        for m in marks where m > now && m < now + horizon { out.insert(m) }
+        return Array(out.sorted().prefix(200))
+    }
+
+    /// The moments the widget changes on its own, from the app's days (each its start and its times by key): the day's
+    /// start, Fajr, sunrise, Dhuhr, Asr, Maghrib and Isha, and the sky's own edges an hour before Fajr and before
+    /// Maghrib (`sky`).
+    static func marks(_ days: [(start: Double, times: [String: Double])]) -> [Double] {
+        var out: [Double] = []
+        for d in days {
+            out.append(d.start)
+            for k in ["fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"] { if let t = d.times[k] { out.append(t) } }
+            if let f = d.times["fajr"] { out.append(f - 3_600_000) }
+            if let m = d.times["maghrib"] { out.append(m - 3_600_000) }
+        }
+        return out
+    }
+
     /// The qibla's bearing from a place (degrees from north, clockwise; great circle to the Kaaba, 21.4225 N 39.8262 E).
     static func qibla(lat: Double, lng: Double) -> Double {
         let r = Double.pi / 180

@@ -10,9 +10,10 @@ import WidgetKit
 //   the reading direction of the app's language.
 // - The data is the app's own file (WidgetData.swift): the times, the place and the Hijri date as the other prayer
 //   widgets read them. The qibla's bearing (the large one's corner) is worked out from the place the file holds.
-// - The sun moves in steps: an entry every ten minutes, all scheduled ahead; built again after the place's midnight, and
-//   whenever the app writes the file (a new city: WidgetBridgePlugin reloads every timeline). The countdown is the
-//   system's live timer.
+// - The sun moves in steps: an entry every ten minutes for three hours, every half hour to twelve, and at every prayer,
+//   sunrise and change of the sky for three days (SunPath.timeline, add-on 0072-add279 §1-ب); built again within three
+//   hours and after the place's midnight, and whenever the app writes the file (a new city: WidgetBridgePlugin reloads
+//   every timeline). The countdown is the system's live timer.
 // - A tap opens the app on the home.
 
 enum SunPathKind {
@@ -45,8 +46,12 @@ struct SunPathProvider: TimelineProvider {
             completion(Timeline(entries: [MuslimEntry(date: now, data: data)], policy: .after(Date(ms: now.ms + WidgetReload.cap))))
             return
         }
-        let prayers = data.days.flatMap { $0.times.filter { $0.prayer }.map { $0.at } }
-        let dates = SunPath.entries(now: now.ms, until: day.end + 6 * 3_600_000, prayers: prayers)
+        // add279 §1-ب: ten-minute steps for three hours, half hours to twelve, and every prayer, sunrise and change of the
+        // sky for three days (SunPath.timeline), built again within three hours
+        let horizon = now.ms + 72 * 3_600_000
+        let days = data.days.filter { $0.end > now.ms && $0.start < horizon }
+            .map { d in (start: d.start, times: Dictionary(d.times.map { ($0.key, $0.at) }, uniquingKeysWith: { a, _ in a })) }
+        let dates = SunPath.timeline(now: now.ms, marks: SunPath.marks(days))
         completion(Timeline(entries: dates.map { MuslimEntry(date: Date(ms: $0), data: data) },
                             policy: .after(Date(ms: WidgetReload.capped(day.end + 1000, now: now.ms)))))   // the place's midnight, or 3 hours (add279)
     }
