@@ -48,8 +48,8 @@ const nonEmpty = (v: unknown): v is string => typeof v === 'string' && v.trim() 
 describe('«أذكار المواقف»: the language row’s grade and takhrij beside the Arabic (add-on 0072-add160)', () => {
   it('the Arabic grade, takhrij and note of every item are as they were at 9a44ce3f, letter for letter', () => {
     const was = itemsOf(JSON.parse(atBase('data/mawaqif.json')) as Doc)
-    // add-on 0072-add279 (batch 2): an item proposed since (6335 in «النوم») is not of that base
-    const now = MQ.filter((x) => !(x as { proposed?: string }).proposed)
+    // add-on 0072-add279 (batch 2): the item added since, after its reviews (6335, the last of «النوم»), is not of that base
+    const now = MQ.filter((x) => x.hadith !== '6335')
     expect(now.map((x) => [x.hadith, x.grade, x.attribution, x.note ?? null])).toEqual(was.map((x) => [x.hadith, x.grade, x.attribution, x.note ?? null]))
   })
 

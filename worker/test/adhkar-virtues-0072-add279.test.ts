@@ -261,11 +261,14 @@ describe('the same words everywhere: the page and the widget (add279 §5)', () =
     expect(adhkarOrder(all, ['home', 'travel', 'sleep']).slice(0, 4)).toEqual(['morning', 'evening', 'night', 'home'])
     expect(adhkarOrder(all, ['home', 'night', 'morning', 'evening', 'travel', 'sleep'])).toEqual(['home', 'night', 'morning', 'evening', 'travel', 'sleep'])
   })
-  it('a proposed dhikr (3006, 5485) is in no list until reviewed, and the Worker serves it with 301\'s', async () => {
-    const proposed = split.items.filter((x) => x.proposed).map((x) => x.id)
-    expect(proposed).toEqual(['3006', '5485'])
-    for (const p of PARTS) for (const id of proposed) expect(partItems(rows, p).map((h) => h.id)).not.toContain(id)
+  it('3006 and 5485 in the morning and evening lists since the reviews (5 Dec), served by the Worker with 301\'s; nothing left proposed', async () => {
+    expect(split.items.filter((x) => x.proposed)).toEqual([])
+    for (const p of ['morning', 'evening'] as const) for (const id of ['3006', '5485']) expect(partItems(rows, p).map((h) => h.id), `${p} ${id}`).toContain(id)
     const { ADHKAR_EXTRA } = await import('../src/adhkar')
     expect(ADHKAR_EXTRA['301']).toEqual(['3006', '5485'])
+    // the two files reviewed, by whom and when, with the reviews' files
+    for (const d of [virtues, times] as unknown as { status: string; reviewedBy: string; reviewedAt: string; reviews: string[] }[])
+      expect(d).toMatchObject({ status: 'reviewed', reviewedBy: 'coordinator + review-1 + review-2', reviewedAt: '2026-12-05', reviews: ['relay/w1/0072-review-queue/adhkar279/review-1.md', 'relay/w1/0072-review-queue/adhkar279/review-2.md'] })
+    expect(mawaqif.situations.flatMap((x) => x.stages.flatMap((st) => st.items)).filter((it) => it.proposed)).toEqual([])
   })
 })

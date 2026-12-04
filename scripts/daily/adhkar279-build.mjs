@@ -277,15 +277,23 @@ export async function build() {
 
   const virtuesDoc = {
     _about:
-      'Add-on 0072-add279 §4: each dhikr’s virtue, by its hadith, from the fixed sources alone (scripts/daily/adhkar279-build.mjs). `stated`: the words of the dhikr’s own hadith that state its reward, as HadeethEnc writes them; `other`: those of another sahih or hasan HadeethEnc hadith; `none`: no virtue in its hadith, so the app shows the agreed line with `general` under it. `at`: the entry of that hadith’s dhikr in one situation (batch 2, 65913 on waking); `explain.from`: the other hadith whose explanation it is. `explain`: a whole hint or a whole paragraph of HadeethEnc’s explanation of the same hadith; its translations in data/adhkar-notes/<lang>.json. The conditions (the count, the list) are the dhikr’s own (data/adhkar-counts.json, data/adhkar-split.json). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).',
-    status: 'proposed',
+      'Add-on 0072-add279 §4: each dhikr’s virtue, by its hadith, from the fixed sources alone (scripts/daily/adhkar279-build.mjs). `stated`: the words of the dhikr’s own hadith that state its reward, as HadeethEnc writes them; `other`: those of another sahih or hasan HadeethEnc hadith; `none`: no virtue in its hadith, so the app shows the agreed line with `general` under it. `at`: the entry of that hadith’s dhikr in one situation (batch 2, 65913 on waking); `explain.from`: the other hadith whose explanation it is. `explain`: a whole hint or a whole paragraph of HadeethEnc’s explanation of the same hadith; its translations in data/adhkar-notes/<lang>.json. The conditions (the count, the list) are the dhikr’s own (data/adhkar-counts.json, data/adhkar-split.json). Shown since the coordinator wrote «reviewed» after the independent reviews (add279 §6; review-1 and review-2, 5 Dec 2026).',
+    status: 'reviewed',
+    // the coordinator's flip of 5 Dec 2026, after the independent reviews review-1 and review-2 (add279 §6)
+    reviewedBy: 'coordinator + review-1 + review-2',
+    reviewedAt: '2026-12-05',
+    reviews: ['relay/w1/0072-review-queue/adhkar279/review-1.md', 'relay/w1/0072-review-queue/adhkar279/review-2.md'],
     general,
     virtues,
   }
   const timesDoc = {
     _about:
-      'Add-on 0072-add279 §2: when each list is said, in the sources’ words (scripts/daily/adhkar279-build.mjs): HadeethEnc’s hints and sentences of its explanations, Sheikh Ibn Baz’s answers on binbaz.org.sa (Noor ala al-Darb, read 4 Dec 2026) and Sheikh Ibn Uthaymeen’s from binothaimeen.net’s API (read 5 Dec 2026), each with its link; the lists of batch 2 are the situations «النوم» (sleep) and «الاستيقاظ» (waking). `differ`: the sources state the list’s time differently; the app says so and shows them all, settling nothing (CLAUDE.md §3 rule 11). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).',
-    status: 'proposed',
+      'Add-on 0072-add279 §2: when each list is said, in the sources’ words (scripts/daily/adhkar279-build.mjs): HadeethEnc’s hints and sentences of its explanations, Sheikh Ibn Baz’s answers on binbaz.org.sa (Noor ala al-Darb, read 4 Dec 2026) and Sheikh Ibn Uthaymeen’s from binothaimeen.net’s API (read 5 Dec 2026), each with its link; the lists of batch 2 are the situations «النوم» (sleep) and «الاستيقاظ» (waking). `differ`: the sources state the list’s time differently; the app says so and shows them all, settling nothing (CLAUDE.md §3 rule 11). Shown since the coordinator wrote «reviewed» after the independent reviews (add279 §6; review-1 and review-2, 5 Dec 2026).',
+    status: 'reviewed',
+    // the coordinator's flip of 5 Dec 2026, after the independent reviews review-1 and review-2 (add279 §6)
+    reviewedBy: 'coordinator + review-1 + review-2',
+    reviewedAt: '2026-12-05',
+    reviews: ['relay/w1/0072-review-queue/adhkar279/review-1.md', 'relay/w1/0072-review-queue/adhkar279/review-2.md'],
     lists: times,
   }
   const noteFiles = {}

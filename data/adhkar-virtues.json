@@ -1,6 +1,12 @@
 {
- "_about": "Add-on 0072-add279 §4: each dhikr’s virtue, by its hadith, from the fixed sources alone (scripts/daily/adhkar279-build.mjs). `stated`: the words of the dhikr’s own hadith that state its reward, as HadeethEnc writes them; `other`: those of another sahih or hasan HadeethEnc hadith; `none`: no virtue in its hadith, so the app shows the agreed line with `general` under it. `at`: the entry of that hadith’s dhikr in one situation (batch 2, 65913 on waking); `explain.from`: the other hadith whose explanation it is. `explain`: a whole hint or a whole paragraph of HadeethEnc’s explanation of the same hadith; its translations in data/adhkar-notes/<lang>.json. The conditions (the count, the list) are the dhikr’s own (data/adhkar-counts.json, data/adhkar-split.json). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).",
- "status": "proposed",
+ "_about": "Add-on 0072-add279 §4: each dhikr’s virtue, by its hadith, from the fixed sources alone (scripts/daily/adhkar279-build.mjs). `stated`: the words of the dhikr’s own hadith that state its reward, as HadeethEnc writes them; `other`: those of another sahih or hasan HadeethEnc hadith; `none`: no virtue in its hadith, so the app shows the agreed line with `general` under it. `at`: the entry of that hadith’s dhikr in one situation (batch 2, 65913 on waking); `explain.from`: the other hadith whose explanation it is. `explain`: a whole hint or a whole paragraph of HadeethEnc’s explanation of the same hadith; its translations in data/adhkar-notes/<lang>.json. The conditions (the count, the list) are the dhikr’s own (data/adhkar-counts.json, data/adhkar-split.json). Shown since the coordinator wrote «reviewed» after the independent reviews (add279 §6; review-1 and review-2, 5 Dec 2026).",
+ "status": "reviewed",
+ "reviewedBy": "coordinator + review-1 + review-2",
+ "reviewedAt": "2026-12-05",
+ "reviews": [
+  "relay/w1/0072-review-queue/adhkar279/review-1.md",
+  "relay/w1/0072-review-queue/adhkar279/review-2.md"
+ ],
  "general": {
   "id": "4177",
   "words": [

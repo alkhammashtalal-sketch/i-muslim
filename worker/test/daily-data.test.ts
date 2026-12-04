@@ -42,14 +42,15 @@ describe('adhkar data', () => {
       // A hold is the question put to the coordinator, never an empty flag.
       if ('hold' in h) expect(typeof h.hold === 'string' && h.hold.trim().length > 0, h.id).toBe(true)
       // A reviewed entry quotes the coordinator's decision; an entry without segments is only one he decided so.
-      if (h.reviewed) expect(typeof h.review === 'string' && h.review.includes('0031-add17'), h.id).toBe(true)
+      // (and add-on 0072-add279's, after its independent reviews: 3006, 5485, 6335)
+      if (h.reviewed) expect(typeof h.review === 'string' && /0031-add17|0072-add279/.test(h.review), h.id).toBe(true)
       if (!h.segments.length) expect(h.reviewed, h.id).toBe(true)
       // A proposal of the second batch waits for him (add17 §1).
       // and the morning and evening lists' (add-on 0072-add279 §3: 3006, of another category, data/adhkar-split.json `extra`)
       if ('proposed' in h) expect(['0031-add17', '0072-add279'].includes(h.proposed!) && !h.reviewed, h.id).toBe(true)
     }
     // The coordinator's review of 13 October (add17 §1): the nine proposals of the first batch.
-    expect(list.filter((h) => h.reviewed).map((h) => h.id).sort()).toEqual(['10947', '10948', '3008', '3504', '4949', '5490', '5503', '5508', '65910'])
+    expect(list.filter((h) => h.reviewed).map((h) => h.id).sort()).toEqual(['10947', '10948', '3006', '3008', '3504', '4949', '5485', '5490', '5503', '5508', '6335', '65910'])
     expect(list.find((h) => h.id === '10948')!.segments).toEqual([])
   })
   it.skipIf(!has)('highlights: every segment verbatim, in order, in a sahih or hasan hadith of the adhkar categories', () => {
