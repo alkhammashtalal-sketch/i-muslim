@@ -106,7 +106,7 @@ L()
 L('## 5. الأعداد')
 L()
 L(`- في القوائم الثلاث: ${n.lists} موضعًا (${split.items.length} حديثًا؛ منها ${split.items.filter((x) => x.proposed).length} مقترحة).`)
-L(`- الفضل: ${n.virtues.stated} ثابت في حديثه، ${n.virtues.other} من حديث آخر، ${n.virtues.none} «لم يثبت له فضل خاص» بالدليل العام؛ والباقي بلا مراجعة بعد: ${n.virtues.todo} حديثًا في الأقسام الأخرى، و${n.mawaqif} عنصرًا في المواقف.`)
+L(`- الفضل: ${n.virtues.stated} ثابت في حديثه، ${n.virtues.other} من حديث آخر، ${n.virtues.none} «لم يثبت له فضل خاص» بالدليل العام؛ والباقي بلا مراجعة بعد: ${n.virtues.todo} حديثًا في الأقسام الأخرى، و${mawaqif.situations.flatMap((s) => s.stages.flatMap((st) => st.items)).filter((it) => !V.has(it.hadith)).length} عنصرًا في المواقف.`)
 L(`- الأقسام الأخرى: ${n.cats} حديثًا. المواقف: ${mawaqif.situations.length} موقفًا، ${n.mawaqif} عنصرًا.`)
 const text = `${lines.join('\n')}\n`
 if (out) fs.writeFileSync(out, text)
