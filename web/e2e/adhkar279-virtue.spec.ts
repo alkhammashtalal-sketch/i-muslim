@@ -106,3 +106,36 @@ test('a widget page opens its dhikr in the list, with its virtue (add-on 0072-ad
   await expect(page.getByTestId('fold-6274')).toBeHidden()
   await expect(page.getByTestId('virtue-65260')).toBeVisible()
 })
+
+// Batch 2: «النوم» and «الاستيقاظ» — on the adhkar page's section and on the situations' own pages, «متى تقال» and «فضله»
+// with the same rules; the new framed texts centred by their ink (CLAUDE.md §8).
+for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
+  test(`${lang}: sleep and waking, their times and virtues, on the section and the situation pages`, async ({ page }) => {
+    const s = { ...TOOLS[lang], ...VIRTUE_TEXT[lang] }
+    const bad: string[] = []
+    await open(page, lang, 'sleep')
+    for (const k of ['sleep', 'waking']) {
+      const panel = page.getByTestId(`times-${k}`)
+      await expect(panel.locator('summary')).toHaveText(s.timesLabel)
+      await panel.locator('summary').click()
+      await expect(panel.locator('li > p.src:last-child a')).toHaveCount((times.lists as Record<string, { say: unknown[] }>)[k].say.length)
+    }
+    // 65911: its reward in its words, «الوقت: عند النوم»; 65913 on waking: 3731's, no time line
+    await expect(page.getByTestId('virtue-65911').locator('.dhikr-virtue-words')).toContainText('الفِطْرَةِ')
+    await expect(page.getByTestId('virtue-cond-65911')).toContainText(s.timeName.sleep)
+    await expect(page.getByTestId('virtue-65725').first().locator('.dhikr-virtue-words')).toBeVisible()
+    expect(await noSideScroll(page)).toBe(true)
+    const summary = await inkCentred(page, page.locator('.adhkar-times summary'))
+    const links = await inkCentred(page, page.locator('.dhikr-virtue .src a, .adhkar-times .src a'))
+    expect(summary.n + links.n).toBeGreaterThan(3)
+    bad.push(...summary.bad, ...links.bad)
+    if (SHOTS) await page.screenshot({ path: path.join(SHOTS, `adhkar279-${lang}-sleep-390.png`), fullPage: true })
+    // the situation's page: its time over the dhikr, its virtue under the source line
+    await page.goto(`/mawaqif/sleep?lang=${lang}&i=2`)
+    await expect(page.getByTestId('times-sleep')).toBeVisible()
+    await expect(page.getByTestId('virtue-65911')).toBeVisible()
+    const page2 = await inkCentred(page, page.locator('.adhkar-times summary, .dhikr-virtue .src a'))
+    bad.push(...page2.bad.map((x) => `page: ${x}`))
+    expect(bad, `${lang}: off the middle by their ink`).toEqual([])
+  })
+}
