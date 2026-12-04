@@ -40,8 +40,8 @@ const WEB = path.resolve(__dirname, '../../web')
  *    (sky/ +166,432, add220–add236 §4) and the band (art/band.webp +77,632, decision 265 (أ) §7). */
 export const MEASURED = {
   web: { mainGzip: 444_063, bootGzip: 729_765, cssGzip: 46_829 },
-  ios: { mainGzip: 235_641, bootGzip: 752_529, cssGzip: 46_908, assets: 143_592_132 },
-  android: { mainGzip: 238_784, bootGzip: 759_739, cssGzip: 52_229, assets: 128_364_619 }, // cssGzip 52_219 → 52_229: raised only by the measured +10 bytes on build34-1.3.1 0058e43d9 (Android first screen 53,796 gzip; approved content, Talal 1 Dec 21:01, decision 433)
+  ios: { mainGzip: 235_641, bootGzip: 752_573, cssGzip: 46_908, assets: 143_592_132 }, // bootGzip 752_529 → 752_573: raised only by the measured +44 bytes on release-134 9f866a04e (iPhone before the first screen 775,150 gzip against 775,105; approved content, add-ons 0072-add282 and 0072-add283, Talal 4 Dec 11:06 and 11:18; coordinator decision, 4 Dec)
+  android: { mainGzip: 238_784, bootGzip: 759_785, cssGzip: 52_229, assets: 128_364_619 }, // cssGzip 52_219 → 52_229: raised only by the measured +10 bytes on build34-1.3.1 0058e43d9 (Android first screen 53,796 gzip; approved content, Talal 1 Dec 21:01, decision 433)
 } as const
 /** The apps' folders, raised by Talal on 1 December 2026 21:01 (relay/w1/go.md; coordinator decision 430, build34-1.3.1
  *  cc87950c9 measured iPhone 151.9 MB, Android 136.7 MB against 147.9 / 132.2): approved content (Riyad al-Salihin,
