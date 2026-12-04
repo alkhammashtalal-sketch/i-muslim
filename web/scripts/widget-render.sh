@@ -25,7 +25,7 @@ MAIN="$(dirname "$BIN")/widget-render-main/main.swift"
 mkdir -p "$(dirname "$MAIN")" && cp "$HERE/widget-render.swift" "$MAIN" && rm -f "$BIN"
 ARCH="$(uname -m)"; [ "$ARCH" = arm64 ] || ARCH=x86_64
 xcrun --sdk iphonesimulator swiftc -O -target "$ARCH-apple-ios17.0-simulator" -sdk "$SDK" -o "$BIN" \
-  "$W/Theme.swift" "$W/Views.swift" "$W/WidgetData.swift" "$W/NameViews.swift" "$MAIN" 2>&1 | grep -v "^$" || true
+  "$W/Theme.swift" "$W/../Shared/SkyArt.swift" "$W/Views.swift" "$W/WidgetData.swift" "$W/NameViews.swift" "$MAIN" 2>&1 | grep -v "^$" || true
 [ -x "$BIN" ] || { echo "widget-render: the build failed" >&2; exit 1; }
 
 device() { # <name> <type> → udid

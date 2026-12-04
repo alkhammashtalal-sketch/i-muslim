@@ -136,6 +136,9 @@
 		0072C278000000000000021A /* OFL-IBMPlexSansArabic.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0EB12F8D4A0100C0FFEE /* OFL-IBMPlexSansArabic.txt */; };
 		0072C278000000000000021B /* MuslimWatchWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0072C278000000000000010F /* MuslimWatchWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		0072C278000000000000021C /* MuslimWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 0072C278000000000000010E /* MuslimWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		0072C2820000000000000201 /* SkyArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000101 /* SkyArt.swift */; };
+		0072C2820000000000000202 /* SkyArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000101 /* SkyArt.swift */; };
+		0072C2820000000000000203 /* SkyArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000101 /* SkyArt.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -440,6 +443,7 @@
 		0072C278000000000000010D /* MuslimWatchWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MuslimWatchWidgets.entitlements; sourceTree = "<group>"; };
 		0072C278000000000000010E /* MuslimWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MuslimWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0072C278000000000000010F /* MuslimWatchWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MuslimWatchWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		0072C2820000000000000101 /* SkyArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyArt.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -612,6 +616,7 @@
 		0072A1800000000000000008 /* Shared */ = {
 			isa = PBXGroup;
 			children = (
+				0072C2820000000000000101 /* SkyArt.swift */,
 				0072A1800000000000000001 /* TasbihSession.swift */,
 				0072AD2600000000000000F1 /* FastingCountdown.swift */,
 				0072A1800000000000000002 /* OpenPageIntent.swift */,
@@ -657,11 +662,13 @@
 				504EC3011FED79650016851F /* Frameworks */,
 				504EC3021FED79650016851F /* Resources */,
 				7A1C0EA62F8D4A0100C0FFEE /* Embed Foundation Extensions */,
+				0072C2780000000000000220 /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 				7A1C0EA92F8D4A0100C0FFEE /* PBXTargetDependency */,
+				0072C2780000000000000229 /* PBXTargetDependency */,
 			);
 			name = App;
 			packageProductDependencies = (
@@ -943,6 +950,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0072C2820000000000000201 /* SkyArt.swift in Sources */,
 				7A1C0E982F8D4A0100C0FFEE /* WidgetData.swift in Sources */,
 				7A1C0E992F8D4A0100C0FFEE /* Theme.swift in Sources */,
 				7A1C0E9A2F8D4A0100C0FFEE /* Views.swift in Sources */,
@@ -978,6 +986,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0072C2820000000000000202 /* SkyArt.swift in Sources */,
 				0072C2780000000000000205 /* MuslimWatchApp.swift in Sources */,
 				0072C2780000000000000206 /* TimesScreen.swift in Sources */,
 				0072C2780000000000000207 /* ComplicationViews.swift in Sources */,
@@ -991,6 +1000,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0072C2820000000000000203 /* SkyArt.swift in Sources */,
 				0072C2780000000000000211 /* Complications.swift in Sources */,
 				0072C2780000000000000212 /* ComplicationViews.swift in Sources */,
 				0072C2780000000000000213 /* WatchTheme.swift in Sources */,

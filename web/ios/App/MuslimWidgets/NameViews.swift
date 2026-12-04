@@ -154,57 +154,6 @@ struct MWTry: Identifiable {
     static func counts(_ tag: String, _ ns: [Int]) -> [MWTry] { ns.map { MWTry(id: "\(tag)\($0)", n: $0) } }
 }
 
-// MARK: - The sky's light (add-on 0071-add16), over the painting's sky
-
-struct SkyLight: View {
-    var state: String
-    var s: CGFloat
-    @Environment(\.layoutDirection) private var direction
-
-    var body: some View {
-        // The east is the reading's start: right in Arabic, left otherwise.
-        let east: CGFloat = direction == .rightToLeft ? 1 : 0
-        let west: CGFloat = 1 - east
-        ZStack {
-            switch state {
-            case "fajr":
-                // A pearl band across the horizon, the night above it.
-                LinearGradient(stops: [.init(color: Color(red: 222 / 255, green: 228 / 255, blue: 244 / 255).opacity(0.42), location: 0),
-                                       .init(color: Color(red: 205 / 255, green: 214 / 255, blue: 240 / 255).opacity(0.16), location: 0.35),
-                                       .init(color: .clear, location: 0.6)],
-                               startPoint: .bottom, endPoint: .top)
-                    .blendMode(.screen)
-            case "morning":
-                RadialGradient(colors: [Color(red: 246 / 255, green: 212 / 255, blue: 150 / 255).opacity(0.38), .clear],
-                               center: UnitPoint(x: east * 0.8 + 0.1, y: 0.3), startRadius: 0, endRadius: 220 * s)
-                    .blendMode(.screen)
-                Color(red: 66 / 255, green: 96 / 255, blue: 204 / 255).opacity(0.14).blendMode(.screen)
-            case "dhuhr":
-                Color(red: 66 / 255, green: 96 / 255, blue: 204 / 255).opacity(0.26).blendMode(.screen)
-                RadialGradient(colors: [Color(red: 248 / 255, green: 226 / 255, blue: 170 / 255).opacity(0.2), .clear],
-                               center: UnitPoint(x: 0.5, y: 0), startRadius: 0, endRadius: 180 * s)
-                    .blendMode(.screen)
-            case "asr":
-                RadialGradient(colors: [Color(red: 240 / 255, green: 176 / 255, blue: 100 / 255).opacity(0.42), .clear],
-                               center: UnitPoint(x: west * 0.85 + 0.075, y: 0.78), startRadius: 0, endRadius: 200 * s)
-                    .blendMode(.screen)
-                Color(red: 66 / 255, green: 96 / 255, blue: 204 / 255).opacity(0.08).blendMode(.screen)
-            case "maghrib":
-                RadialGradient(colors: [Color(red: 232 / 255, green: 104 / 255, blue: 64 / 255).opacity(0.55),
-                                        Color(red: 150 / 255, green: 70 / 255, blue: 140 / 255).opacity(0.18), .clear],
-                               center: UnitPoint(x: west, y: 0.95), startRadius: 0, endRadius: 230 * s)
-                    .blendMode(.screen)
-                LinearGradient(colors: [Color(hex: 0x0a1640, alpha: 0.35), .clear],
-                               startPoint: UnitPoint(x: east, y: 0), endPoint: UnitPoint(x: west, y: 0.6))
-            default:
-                // The night: the field deepened from the zenith.
-                LinearGradient(colors: [Color(hex: 0x0a1640, alpha: 0.42), Color(hex: 0x0a1640, alpha: 0.1)], startPoint: .top, endPoint: .bottom)
-            }
-        }
-        .allowsHitTesting(false)
-    }
-}
-
 /// The ground of the name's widgets: the painting's sky with the time's light.
 struct NameSky: View {
     var state: String

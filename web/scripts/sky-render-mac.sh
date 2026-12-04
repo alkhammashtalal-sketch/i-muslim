@@ -12,5 +12,5 @@ TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 cp "$HERE/sky-render-mac.swift" "$TMP/main.swift"
 xcrun swiftc -O -target "$(uname -m)-apple-macos14.0" -o "$TMP/sky-render" \
-  "$W/Theme.swift" "$W/Views.swift" "$W/WidgetData.swift" "$W/NameViews.swift" "$TMP/main.swift"
+  "$W/Theme.swift" "$W/../Shared/SkyArt.swift" "$W/Views.swift" "$W/WidgetData.swift" "$W/NameViews.swift" "$TMP/main.swift"
 "$TMP/sky-render" "$W" "$SAMPLES" "$OUT"

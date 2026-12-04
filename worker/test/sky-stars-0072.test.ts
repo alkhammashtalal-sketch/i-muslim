@@ -40,7 +40,9 @@ describe('the sky’s stars (add-on 0072-add53)', () => {
   })
   it('one algorithm: the Swift and Java ports carry the same constants as sky-stars.ts', () => {
     const ts = read('web/src/v2/daily/names/sky-stars.ts')
-    const swift = read('web/ios/App/MuslimWidgets/Theme.swift')
+    // SkyStarField and SkyStarShape live in Shared/SkyArt.swift (add-on 0072-add282: the watch draws the same stars), the
+    // colours in Theme.swift.
+    const swift = read('web/ios/App/Shared/SkyArt.swift') + read('web/ios/App/MuslimWidgets/Theme.swift')
     const java = read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/widget/WidgetPainter.java')
     const between = (t: string, a: string, b: string) => {
       const i = t.indexOf(a)
