@@ -1,16 +1,24 @@
-// A goal's reminder (add-on 0072-add280 §1, §2): the sheet under the goal's bell in «أهدافي», in the iOS/Android app.
+// A goal's reminder (add-on 0072-add280 §1, §2, and Talal's 4 Dec 18:11): the sheet under the goal's bell in «أهدافي»,
+// in the iOS/Android app, for any goal, a free one with any name or one from the list. This module is loaded only when
+// «أهدافي» shows a goal in the app (Goals.tsx imports it lazily: GoalBell, GoalWhen, GoalConflict, GoalReminderSheet), so
+// nothing of it, its words or its styles comes before the first screen.
 // Each change is kept at once with the goal (on the phone and in the person's iCloud, daily/goals.ts) and the alerts are
 // planned again a moment later (native/device.ts applyGoalReminders): the notifications' permission is asked from the
 // switch turned on, AlarmKit's from «منبّه» chosen (iOS 26), never at another moment.
-// For the morning and evening adhkar as goals: «مرتبط بالوقت الشرعي» is the settings' own reminder (after sunrise, after
-// Asr, its minutes), read and written where the settings keep it; «وقت أختاره» is the goal's own. Never both: choosing
-// the goal's own time while the settings' reminder of that dhikr is on asks which stays.
+//   - one or several times a day (MAX_TIMES), «أضف وقتًا»; «تم» on one of them leaves the rest of that day quiet;
+//   - «منبّه» (AlarmKit, through the silent switch, with «غفوة») or «إشعار»; a sound, vibration only, or silent; the
+//     alert's name, as the person types it (the goal's name when empty);
+//   - the morning and evening adhkar as goals: «مرتبط بالوقت الشرعي» is the settings' own reminder (after sunrise, after
+//     Asr, its minutes), read and written where the settings keep it; «وقت أختاره» the goal's own times; «الاثنان» both,
+//     one alert per moment (goal-reminders.ts FOLD_MS: a time of one's own within half an hour of the settings' one is
+//     left to it), said in one line under the choice. Choosing «وقت أختاره» while the settings' reminder of that dhikr
+//     is on asks which stays, «الاثنان» among the answers.
 // The controls are the settings' own (.row, .switch, .segmented, SoundRows), so their ink sits as theirs does (§8).
 import { useEffect, useId, useRef, useState } from 'react'
 import type { Lang } from '../../../../shared/api'
 import { Sheet } from '../../components/Sheet'
 import type { Goal } from '../../daily/goals'
-import { adhkarOf, freeSlot, GOAL_SOUNDS, MAX_SPAN_DAYS, newReminder, reminderOf, withReminder, ymdOf, type GoalReminder, type GoalSound, type Repeat } from '../../daily/goal-reminders'
+import { adhkarOf, freeSlot, goalConflicts, GOAL_SOUNDS, keepLinked, MAX_SPAN_DAYS, MAX_TIMES, newReminder, nextTime, reminderOf, withReminder, ymdOf, type GoalReminder, type GoalSound, type Link, type Repeat } from '../../daily/goal-reminders'
 import { useI18n } from '../../i18n'
 import { isAndroid, platform } from '../../native/platform'
 import { ADHAN_TEXT } from '../../native/adhan-strings'
@@ -22,6 +30,7 @@ import type { Listen } from '../../native/sound-listen'
 import { stopAdhan, useAdhan } from './adhan-player'
 import { fill, gregorianText, num, timeOf } from './format'
 import { GOAL_REMINDER_TEXT } from './goal-reminder-strings'
+import { IcBell, IcClose } from './icons'
 import './goal-reminder.css'
 
 const REPEAT_KEYS: Record<Repeat, 'daily' | 'alternate' | 'weekdays'> = { daily: 'daily', alternate: 'alternate', weekdays: 'weekdays' }
@@ -36,12 +45,54 @@ const timeText = (hhmm: string, lang: Lang) => {
   return timeOf(new Date(Date.UTC(2026, 0, 4, h, m)), lang, 'UTC')
 }
 
-/** «٩:٠٠ ص، كل يوم» under the goal's name. */
+const listSep = (lang: string) => (lang === 'ar' || lang === 'ur' || lang === 'fa' || lang === 'ps' || lang === 'ku' ? '، ' : lang === 'zh' || lang === 'ja' ? '、' : ', ')
+
+/** «٩:٠٠ ص و١٠:٠٠ ص، كل يوم» under the goal's name. */
 export function reminderSummary(r: GoalReminder, lang: Lang): string {
   const t = GOAL_REMINDER_TEXT[lang]
   const order = Array.from({ length: 7 }, (_, i) => (firstDay(lang) + i) % 7)
-  const repeat = r.repeat === 'weekdays' ? order.filter((d) => r.weekdays.includes(d)).map((d) => weekdayName(d, lang)).join(lang === 'ar' || lang === 'ur' || lang === 'fa' ? '، ' : ', ') : t[REPEAT_KEYS[r.repeat]]
-  return fill(t.summary, { t: timeText(r.time, lang), r: repeat })
+  const repeat = r.repeat === 'weekdays' ? order.filter((d) => r.weekdays.includes(d)).map((d) => weekdayName(d, lang)).join(listSep(lang)) : t[REPEAT_KEYS[r.repeat]]
+  return fill(t.summary, { t: r.times.map((x) => timeText(x, lang)).join(listSep(lang)), r: repeat })
+}
+
+/** The bell beside a goal's name: opens its reminder; drawn full while the reminder is on. */
+export function GoalBell({ goal, onOpen }: { goal: Goal; onOpen: () => void }) {
+  const { lang } = useI18n()
+  const on = !!reminderOf(goal)?.on
+  return (
+    <button type="button" className={`dt-goal-bell${on ? ' is-on' : ''}`} aria-label={fill(GOAL_REMINDER_TEXT[lang].remindOf, { g: goal.title })} data-testid="goal-bell" onClick={onOpen}>
+      <IcBell on={on} />
+    </button>
+  )
+}
+
+/** The reminder's times and days under the goal's name (none while it is off, or only the settings' own rings). */
+export function GoalWhen({ goal }: { goal: Goal }) {
+  const { lang } = useI18n()
+  const r = reminderOf(goal)
+  if (!r?.on || (adhkarOf(goal) && (r.link ?? 'own') === 'shari')) return null
+  return (
+    <span className="dt-row-sub dt-goal-when" data-testid="goal-when">
+      {reminderSummary(r, lang)}
+    </span>
+  )
+}
+
+/** An adhkar goal at its own times while the settings' reminder of the same dhikr is on (turned on there after): asks
+ *  once which stays, when «أهدافي» opens. */
+export function GoalConflict({ goals, onChange }: { goals: Goal[]; onChange: (g: Goal) => void }) {
+  const { lang } = useI18n()
+  const [goal, setGoal] = useState<Goal | null>(() => goalConflicts(goals, loadAdhkarReminders())[0] ?? null)
+  if (!goal) return null
+  const keep = async (which: 'shari' | 'own' | 'both') => {
+    setGoal(null)
+    const part = adhkarOf(goal)
+    if (!part) return
+    if (which !== 'own') return onChange(keepLinked(goal, which))
+    const d = await import('../../native/device')
+    await d.applyAdhkarReminders({ ...loadAdhkarReminders(), [part]: false }, lang).catch(() => undefined)
+  }
+  return <ConflictSheet goal={goal} open onClose={() => setGoal(null)} onKeep={(k) => void keep(k)} />
 }
 
 export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today }: { goal: Goal | null; goals: Goal[]; open: boolean; onClose: () => void; onChange: (g: Goal) => void; today: string }) {
@@ -74,7 +125,11 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today 
   const saved = reminderOf(goal)
   // Until the person turns it on, a goal has no reminder: the sheet shows the defaults, off.
   const r: GoalReminder = saved ?? { ...newReminder(today, freeSlot(goals, goal.id), part === 'evening' ? '17:00' : part === 'morning' ? '07:00' : '09:00', part ? 'shari' : undefined), on: false }
-  const linked = !!part && (r.link ?? 'own') === 'shari'
+  const link: Link | undefined = part ? (r.link ?? 'own') : undefined
+  // «مرتبط بالوقت الشرعي» alone: the settings' reminder rings, the goal has no time of its own.
+  const linked = link === 'shari'
+  // The settings' reminder is shown for «مرتبط» and «الاثنان».
+  const legal = link === 'shari' || link === 'both'
 
   /** Plan again a moment after the last change (one plan for a run of taps). */
   const plan = () => {
@@ -98,27 +153,31 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today 
     if (res === 'denied') setNote(al.denied)
     else if (res === 'no_place') setNote(al.noPlace)
   }
-  // Linked: the settings' own switch of that dhikr, read where the settings keep it.
+  // Linked: the settings' own switch of that dhikr, read where the settings keep it; «الاثنان»: both with one switch.
   const on = linked ? ad[part!] : r.on
   const toggle = () => {
-    if (linked) {
-      put({ ...r, on: !on })
-      void putLinked({ ...ad, [part!]: !on })
-    } else put({ ...r, on: !on })
+    put({ ...r, on: !on })
+    if (legal) void putLinked({ ...ad, [part!]: !on })
   }
-  const pickLink = (l: 'shari' | 'own') => {
-    if (!part || l === (r.link ?? 'own')) return
+  const pickLink = (l: Link) => {
+    if (!part || l === link) return
     if (l === 'own' && ad[part]) return setAsk(true)
     put({ ...r, link: l, on: true })
-    if (l === 'shari') void putLinked({ ...ad, [part]: true })
+    if (l !== 'own') void putLinked({ ...ad, [part]: true })
   }
-  const keep = (which: 'shari' | 'own') => {
+  const keep = (which: Link) => {
     setAsk(false)
     if (!part) return
-    if (which === 'own') {
-      put({ ...r, link: 'own', on: true })
-      void putLinked({ ...ad, [part]: false })
-    } else put({ ...r, link: 'shari' })
+    put({ ...r, link: which, on: true })
+    void putLinked({ ...ad, [part]: which !== 'own' })
+  }
+  const setTime = (i: number, v: string) => {
+    if (!/^\d{2}:\d{2}$/.test(v) || r.times.some((x, j) => j !== i && x === v)) return
+    put({ ...r, times: r.times.map((x, j) => (j === i ? v : x)).sort() })
+  }
+  const addTime = () => {
+    const t = nextTime(r.times)
+    if (t) put({ ...r, times: [...r.times, t].sort() })
   }
   const pickStyle = async (s: 'notification' | 'alarm') => {
     put({ ...r, style: s })
@@ -129,7 +188,7 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today 
       plan()
     }
   }
-  const labels: Record<GoalSound, string> = { calm: at.modes.calm, system: at.modes.system, vibrate: at.modes.vibrate }
+  const labels: Record<GoalSound, string> = { calm: at.modes.calm, system: at.modes.system, vibrate: at.modes.vibrate, silent: at.modes.silent }
   const listenKey = (s: GoalSound) => `goal-sound-${s}`
   const hear = async (s: GoalSound) => {
     if (playing?.prayer === listenKey(s) && playing.status !== 'error') return stopAdhan()
@@ -157,16 +216,21 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today 
         {part && (
           <div className="row row-seg-only gr-seg">
             <div className="segmented" role="radiogroup" aria-label={t.remind}>
-              {(['shari', 'own'] as const).map((l) => (
-                <button key={l} type="button" role="radio" aria-checked={(r.link ?? 'own') === l} data-testid={`goal-link-${l}`} onClick={() => pickLink(l)}>
-                  {l === 'shari' ? t.linkShari : t.ownTime}
+              {(['shari', 'own', 'both'] as const).map((l) => (
+                <button key={l} type="button" role="radio" aria-checked={link === l} data-testid={`goal-link-${l}`} onClick={() => pickLink(l)}>
+                  {l === 'shari' ? t.linkShari : l === 'own' ? t.ownTime : t.both}
                 </button>
               ))}
             </div>
           </div>
         )}
+        {link === 'both' && (
+          <p className="v2-set-hint" data-testid="goal-both-note">
+            {t.bothNote}
+          </p>
+        )}
 
-        {linked && (
+        {legal && (
           <>
             <p className="v2-set-hint" data-testid="goal-linked-when">
               {withMin(part === 'morning' ? al.morningWhen : al.eveningWhen, part === 'morning' ? ad.morningMin : ad.eveningMin, lang)}
@@ -190,11 +254,28 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today 
         {!linked && (
           <>
             <div className="row">
-              <label className="row-label" htmlFor={`${id}-time`}>
-                {t.time}
-              </label>
-              <input id={`${id}-time`} className="gr-field" type="time" value={r.time} dir="ltr" data-testid="goal-reminder-time" onChange={(e) => /^\d{2}:\d{2}$/.test(e.target.value) && put({ ...r, time: e.target.value })} />
+              <span className="row-label" id={`${id}-times`}>
+                {t.times}
+              </span>
             </div>
+            <div className="gr-times" role="group" aria-labelledby={`${id}-times`}>
+              {r.times.map((x, i) => (
+                <div key={i} className="gr-time">
+                  <input className="gr-field" type="time" value={x} dir="ltr" aria-label={`${t.time} ${num(i + 1, lang)}`} data-testid={`goal-reminder-time-${i}`} onChange={(e) => setTime(i, e.target.value)} />
+                  {r.times.length > 1 && (
+                    <button type="button" className="gr-remove" aria-label={fill(t.removeTime, { t: timeText(x, lang) })} data-testid={`goal-time-remove-${i}`} onClick={() => put({ ...r, times: r.times.filter((_, j) => j !== i) })}>
+                      <IcClose />
+                    </button>
+                  )}
+                </div>
+              ))}
+              {r.times.length < MAX_TIMES && (
+                <button type="button" className="dt-textbtn gr-add" data-testid="goal-time-add" onClick={addTime}>
+                  {t.addTime}
+                </button>
+              )}
+            </div>
+            {r.times.length > 1 && <p className="v2-set-hint">{t.timesNote}</p>}
 
             <div className="row">
               <span className="row-label" id={`${id}-repeat`}>
@@ -340,7 +421,7 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today 
               onPick={(v) => put({ ...r, sound: v as GoalSound })}
               preview={at.preview}
               stopPreview={at.stopPreview}
-              rows={GOAL_SOUNDS.map((s) => ({ value: s, label: labels[s], testid: `goal-sound-${s}`, hearing: playing?.prayer === listenKey(s) && playing.status !== 'error', ...(s === 'vibrate' ? {} : { listen: () => void hear(s) }) }))}
+              rows={GOAL_SOUNDS.map((s) => ({ value: s, label: labels[s], testid: `goal-sound-${s}`, hearing: playing?.prayer === listenKey(s) && playing.status !== 'error', ...(s === 'vibrate' || s === 'silent' ? {} : { listen: () => void hear(s) }) }))}
             />
             {r.sound === 'vibrate' && platform() === 'ios' && <p className="v2-set-hint">{at.vibrateIos}</p>}
 
@@ -365,8 +446,9 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today 
   )
 }
 
-/** «أيّ التذكيرين يبقى؟» (add280 §2): the settings' reminder of the dhikr and the goal's own time are both on. */
-export function ConflictSheet({ goal, open, onClose, onKeep }: { goal: Goal; open: boolean; onClose: () => void; onKeep: (k: 'shari' | 'own') => void }) {
+/** «أيّ التذكيرين يبقى؟» (add280 §2): the settings' reminder of the dhikr and the goal's own time are both on; «يبقى
+ *  الاثنان» keeps both, one alert per moment (Talal 4 Dec 18:11). */
+export function ConflictSheet({ goal, open, onClose, onKeep }: { goal: Goal; open: boolean; onClose: () => void; onKeep: (k: Link) => void }) {
   const { lang } = useI18n()
   const t = GOAL_REMINDER_TEXT[lang]
   return (
@@ -380,6 +462,9 @@ export function ConflictSheet({ goal, open, onClose, onKeep }: { goal: Goal; ope
         </button>
         <button type="button" className="dt-btn dt-btn-wide" data-testid="goal-keep-own" onClick={() => onKeep('own')}>
           {t.keepOwn}
+        </button>
+        <button type="button" className="dt-btn dt-btn-wide" data-testid="goal-keep-both" onClick={() => onKeep('both')}>
+          {t.keepBoth}
         </button>
       </div>
     </Sheet>

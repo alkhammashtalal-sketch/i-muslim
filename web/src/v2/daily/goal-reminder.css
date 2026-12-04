@@ -33,6 +33,42 @@
   color: var(--text);
   font: inherit;
 }
+/* The times of a day (Talal 4 Dec 18:11: several for one goal), each with its remove button, and «أضف وقتًا». */
+.gr-times {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.gr-time {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.gr-time .gr-field {
+  flex: 1 1 auto;
+}
+.gr-remove {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  display: grid;
+  place-items: center;
+  padding: 0;
+  cursor: pointer;
+}
+.gr-remove svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+}
+.gr-add {
+  align-self: flex-start;
+  min-height: 44px;
+}
 .gr-num {
   min-width: 5rem;
   width: 6rem;
