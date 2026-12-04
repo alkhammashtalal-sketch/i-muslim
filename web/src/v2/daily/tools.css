@@ -124,6 +124,109 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+/* Add-on 0072-add279 §4: «فضله» under a dhikr, never folded, written with the care of the dhikr itself: the hadith's
+   words of the reward in the text face, a gold rule at the line's start, the conditions and the encyclopedia's
+   explanation under them, each source linked. */
+.dhikr-virtue {
+  margin: 4px 4px 12px;
+  padding: 10px 14px 6px;
+  border-inline-start: 3px solid var(--gold);
+  border-radius: 4px;
+}
+.dhikr-virtue .lbl {
+  margin: 0 0 4px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--gold-dark);
+}
+.dhikr-virtue-words {
+  margin: 0 0 4px;
+  font-family: var(--font-text);
+  font-size: 1.25rem;
+  line-height: 2;
+  color: var(--text);
+}
+.dhikr-virtue-none,
+.dhikr-virtue .none {
+  margin: 0 0 4px;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.dhikr-virtue .txt,
+.adhkar-times .txt {
+  margin: 2px 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.8;
+  color: var(--text);
+}
+.dhikr-virtue .src,
+.adhkar-times .src {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.dhikr-virtue .src a,
+.adhkar-times .src a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--gold-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.dhikr-virtue-cond {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 2px 0 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--text);
+}
+.dhikr-virtue-explain {
+  margin-top: 6px;
+}
+/* Add-on 0072-add279 §2: «متى تقال» at a list's head, folded; the sources' words on its time, each linked. */
+.adhkar-times {
+  margin: 0 4px 12px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.adhkar-times summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--gold-dark);
+  cursor: pointer;
+}
+.adhkar-times ul {
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+.adhkar-times li + li {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+}
+.adhkar-times-differ {
+  margin: 0 0 6px;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--text);
+}
+.adhkar-times .none {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
 /* Under the box (0049-add2): the source line that never folds, then «الحديث كاملًا», the hadith opening under it. */
 .dhikr-src {
   display: flex;

@@ -25,7 +25,9 @@ import { QuranBox } from './QuranBox'
 import { DhikrSay } from '../mawaqif/DhikrSay'
 import { useSayFiles } from '../mawaqif/say-load'
 import type { SayFiles } from '../mawaqif/say-model'
-import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isNightDhikr, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
+import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, widgetItems, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
+import { introOf } from './intro'
+import { TimesPanel, useNotes, VirtueBlock } from './Virtue'
 
 export { CATS }
 
@@ -62,19 +64,8 @@ function Counter({ h, part }: { h: ToolHadith; part: AdhkarPart | null }) {
 function SayBox({ h, part, say }: { h: AdhkarItem; part: AdhkarPart; say: SayFiles | null }) {
   const { s, num } = useTools()
   if (!h.box.length && !h.quran) return null
-  const n = h.count?.n
-  const times = n ? (s.times[n] ?? fill(s.times.n, { n: num(n) })) : ''
-  const intro = h.quran
-    ? h.read === 'night'
-      ? s.readNight
-      : h.read === 'sleep'
-        ? s.readSleep
-        : n
-          ? fill(s.readInTimes[part], { times })
-          : s.readIn[part]
-    : n
-      ? fill(s.sayInTimes[part], { times })
-      : s.sayIn[part]
+  // add-on 0072-add279 §5: the line the widget shows too (intro.ts)
+  const intro = introOf(h, part, s, num)
   return (
     <>
       <p className="dhikr-intro">{intro}</p>
@@ -120,6 +111,7 @@ function DhikrCard({
   attribution,
   tr,
   counter,
+  virtue,
   open: startOpen,
   children,
 }: {
@@ -133,6 +125,8 @@ function DhikrCard({
   /** The language row's grade and takhrij beside the Arabic (add-on 0072-add160). */
   tr: TrSource | null
   counter?: ReactNode
+  /** add-on 0072-add279 §4: «فضله», under the counter, never folded. */
+  virtue?: ReactNode
   open: boolean
   children: ReactNode
 }) {
@@ -164,6 +158,7 @@ function DhikrCard({
       </div>
       <TrSourceLine tr={tr} tier={tier} />
       {counter}
+      {virtue}
       <button type="button" className="dhikr-more" aria-expanded={open} aria-controls={foldId} onClick={toggle} data-testid={`more-${id}`}>
         <span>{s.fullHadith}</span>
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true" focusable="false">
@@ -276,6 +271,8 @@ export function Adhkar() {
   // the reviewed method 2 line where HadeethEnc's row gives no grade or takhrij (add-on 0072-add163 §ب)
   const m2 = useMethod2(lang !== 'ar' ? content : 'ar')
   const say = useSayFiles()
+  // add-on 0072-add279: the virtues' and the times' texts in the reader's language (HadeethEnc's rows)
+  const notes = useNotes()
   // The two lists, when reviewed (0048-add1 §ب): the one the time asks for, or the one a link names (?part=).
   const [cat, setCatState] = useState<Chip>(() => {
     const asked = new URLSearchParams(location.search).get('part')
@@ -321,8 +318,13 @@ export function Adhkar() {
   const chips = chipsOf()
   const sections = sectionsShown()
   const mq: Chip[] = sections.length ? [MAWAQIF_TAB, ...sections] : []
-  const allChips: Chip[] = ADHKAR_SPLIT ? [...chips.slice(0, 2), ...mq, ...chips.slice(2)] : [...chips, ...mq]
-  const opened = new URLSearchParams(location.search).get('hadith')
+  // the three lists first (add-on 0072-add279 §2), then «المواقف»
+  const allChips: Chip[] = ADHKAR_SPLIT ? [...chips.slice(0, 3), ...mq, ...chips.slice(3)] : [...chips, ...mq]
+  const q = new URLSearchParams(location.search)
+  // add-on 0072-add279 §5: the widget's page opens its dhikr (?i=<n>, its place among the widget's pages of the list)
+  const iAt = q.get('i')
+  const opened =
+    q.get('hadith') ?? (part && iAt && /^\d{1,3}$/.test(iAt) && state.items ? (widgetItems(state.items as AdhkarItem[])[Number(iAt)]?.id ?? null) : null)
   const chipName = (c: Chip) =>
     c === MAWAQIF_TAB
       ? MAWAQIF[lang].grid
@@ -343,6 +345,7 @@ export function Adhkar() {
             </button>
           ))}
         </div>
+        {part && <TimesPanel part={part} notes={notes} />}
         {cat === MAWAQIF_TAB ? (
           <MawaqifTiles />
         ) : section ? (
@@ -354,14 +357,8 @@ export function Adhkar() {
         ) : state.items.length === 0 ? (
           <p className="tool-note">{s.empty}</p>
         ) : (
-          state.items.map((h, i, all) => (
+          state.items.map((h) => (
             <Fragment key={`${cat}:${h.id}`}>
-              {/* «من أذكار الليل» (0048-add4 أ): once, over the night's adhkar at the end of the evening list. */}
-              {part === 'evening' && isNightDhikr(h.id) && !isNightDhikr(all[i - 1]?.id ?? '') && (
-                <h2 className="tool-subhead" data-testid="night-adhkar">
-                  {s.nightAdhkar}
-                </h2>
-              )}
               {part ? (
                 // In the two lists, the words to say first and the hadith folded under them (0049 د, 0049-add2).
                 <DhikrCard
@@ -377,6 +374,7 @@ export function Adhkar() {
                   attribution={h.attribution}
                   tr={lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null}
                   counter={h.count && <Counter key={`${part}:${h.id}`} h={h} part={part} />}
+                  virtue={<VirtueBlock h={h as AdhkarItem} part={part} notes={notes} />}
                 >
                   {(h as AdhkarItem).composed && (
                     <p className="dhikr-composed" data-testid={`composed-${h.id}`}>
